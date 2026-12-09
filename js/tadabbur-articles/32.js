@@ -1339,6 +1339,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "32:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Straight After the Nearer Punishment",
+          "bn": "কাছের শাস্তির ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "Wa-man azlamu mimman dhukkira bi-ayati rabbihi thumma a'rada 'anha: and who is more unjust than one who is reminded of the verses of his Lord, then turns away from them? Inna min al-mujrimina muntaqimun: indeed, from the criminals We will take retribution. The verse closes a passage that set the believer against the defiantly disobedient in 32:18, gave each an abode in 32:19 and 32:20, and in 32:21 promised the disobedient a nearer punishment short of the greater one, la'allahum yarji'un, so that perhaps they would return.",
+            "bn": "ওয়া মান আযলামু মিম্মান যুক্কিরা বিআয়াতি রাব্বিহী সুম্মা আ'রাদা আনহা: তার চেয়ে বড় যালিম আর কে, যাকে তার রবের আয়াত দিয়ে উপদেশ দেওয়া হলো, তারপর সে তা থেকে মুখ ফিরিয়ে নিল? ইন্না মিনাল মুজরিমীনা মুনতাকিমূন: নিশ্চয়ই আমি অপরাধীদের থেকে প্রতিশোধ নেব। একটা ধারাবাহিক আলোচনা এখানে এসে শেষ হচ্ছে। ৩২:১৮ আয়াতে মু'মিন আর নাফরমানকে মুখোমুখি দাঁড় করানো হয়েছে, ৩২:১৯ ও ৩২:২০ আয়াতে দুজনের ঠিকানা বলে দেওয়া হয়েছে। আর ৩২:২১ আয়াতে নাফরমানদের জন্য বড় শাস্তির আগে কাছের একটা শাস্তির ঘোষণা এসেছে: লাআল্লাহুম ইয়ারজি'ঊন, যাতে তারা হয়তো ফিরে আসে।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement explains 32:18 to 32:22 as one group, and there it gives Ibn 'Abbas on that nearer punishment: 'The near torment means diseases and problems in this world, and the things that happen to its people as a test from Allah to His servants so that they will repent to Him.' Placed in that order, the question follows straight on from a door held open. Almost the same sentence stands at 18:57, with a different ending, and the opening question has its own page at 6:21. This page stays with what the commentators say here.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ ৩২:১৮ থেকে ৩২:২২ পর্যন্ত আয়াতগুলো একসঙ্গে ব্যাখ্যা করেছে। সেখানে কাছের শাস্তি নিয়ে ইবন আব্বাস (রাঃ)-এর কথা এসেছে: কাছের শাস্তি মানে দুনিয়ার রোগব্যাধি ও নানা বিপদ, মানুষের উপর যা কিছু ঘটে, যা আল্লাহ তাঁর বান্দাদের পরীক্ষা হিসেবে পাঠান, যাতে তারা তওবা করে তাঁর দিকে ফেরে। এ ক্রমে পড়লে প্রশ্নটা আসে খোলা রাখা দরজার ঠিক পরেই। প্রায় একই বাক্য আছে ১৮:৫৭ আয়াতে, শুধু শেষটা আলাদা। আর শুরুর প্রশ্নটার আলোচনা আছে ৬:২১ আয়াতের পাতায়। এ পাতা থাকবে এখানে তাফসীরকারেরা যা বলেছেন, তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wrong That Lands at Home",
+          "bn": "যে জুলুম ফেরে নিজের দিকে"
+        },
+        "p": [
+          {
+            "en": "Three of the commentators add a phrase that the verse leaves unsaid. At-Tabari opens the question as: which of people is more unjust to himself, azlamu li-nafsihi, than one whom Allah admonished? Al-Muyassar writes that no one is more severe in wronging himself. Al-Qurtubi glosses wa-man azlamu in the same terms: no one is more unjust to himself. On their reading, the one most harmed by this turning away is the one who turns. Whatever else his refusal touches, its heaviest weight comes back upon his own soul.",
+            "bn": "তিনজন তাফসীরকার প্রশ্নটার সঙ্গে এমন একটা কথা জুড়ে দেন, যা আয়াতে উহ্য। তাবারী প্রশ্নটা খোলেন এভাবে: মানুষের মধ্যে নিজের উপর বেশি জুলুমকারী কে, আযলামু লিনাফসিহী, তার চেয়ে, যাকে আল্লাহ উপদেশ দিয়েছেন? মুয়াসসার লেখে, নিজের উপর এর চেয়ে কঠিন জুলুম আর কেউ করে না। কুরতুবীও ওয়া মান আযলামু-র ব্যাখ্যা দেন একই কথায়: নিজের উপর এর চেয়ে বড় যালিম আর কেউ নেই। তাঁদের পড়ায় এ মুখ ফেরানোর সবচেয়ে বড় ক্ষতি হয় যে মুখ ফেরায় তারই। তার প্রত্যাখ্যান আর যা-ই ছুঁয়ে যাক, সবচেয়ে ভারী বোঝাটা ফিরে আসে তার নিজের ঘাড়ে।"
+          },
+          {
+            "en": "As-Sa'di phrases it differently. No one is more unjust, he says, and no one greater in transgression, azyadu ta'addiyan, than the person reminded of his Lord's signs. The two descriptions sit side by side rather than against each other: the first says where the harm lands, the second how far the act goes. A person who turns from a reminder may feel he has only kept his own counsel and harmed nobody. These glosses name it otherwise. He has crossed a line, and he has crossed it against himself.",
+            "bn": "সা'দী কথাটা বলেন অন্যভাবে। তাঁর মতে, এর চেয়ে বড় যালিম কেউ নেই, সীমালঙ্ঘনেও এর চেয়ে এগিয়ে কেউ নেই, আযইয়াদু তা'আদ্দিয়ান। দুই বর্ণনা একে অন্যের বিরোধী নয়, পাশাপাশি চলে। প্রথমটা বলে ক্ষতিটা কোথায় গিয়ে পড়ে, দ্বিতীয়টা বলে কাজটা কতদূর গড়ায়। উপদেশ থেকে মুখ ফেরানো মানুষ হয়তো ভাবে, সে শুধু নিজের মতো থেকেছে, কারও তো ক্ষতি করেনি। এ ব্যাখ্যাগুলো ব্যাপারটার অন্য নাম দেয়। সে সীমা পার হয়েছে, আর পার হয়েছে নিজেরই বিরুদ্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proofs, a Book and Messengers",
+          "bn": "প্রমাণ, কিতাব আর রাসূল"
+        },
+        "p": [
+          {
+            "en": "What was he reminded with? The verse says bi-ayati rabbihi, with the signs or verses of his Lord, and the commentators widen the word. At-Tabari names three things through which Allah admonished him: His proofs, hujajihi, the verses of His Book, and His messengers. Then, he says, the man turned away from all of that together. Al-Qurtubi glosses the ayat as His proofs and His signs, 'alamatihi. Al-Muyassar speaks of being admonished with the indications of Allah, dala'il Allah, and of turning away from all of it.",
+            "bn": "তাকে কী দিয়ে উপদেশ দেওয়া হয়েছিল? আয়াত বলে বিআয়াতি রাব্বিহী, তার রবের আয়াত বা নিদর্শন দিয়ে। তাফসীরকারেরা শব্দটার পরিধি বাড়িয়ে দেন। তাবারী তিনটি জিনিসের নাম করেন, যা দিয়ে আল্লাহ তাকে উপদেশ দিয়েছেন: তাঁর প্রমাণ (হুজাজ), তাঁর কিতাবের আয়াত, আর তাঁর রাসূলগণ। তারপর, তাবারী বলেন, লোকটি এর সবকিছু থেকেই একসঙ্গে মুখ ফিরিয়ে নিল। কুরতুবী আয়াত শব্দের অর্থ করেন তাঁর প্রমাণ ও তাঁর আলামত। মুয়াসসার বলে আল্লাহর দলিল দিয়ে উপদেশ দেওয়ার কথা, আর সে সবকিছু থেকে মুখ ফেরানোর কথা।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic puts the reminding in Allah's own hand: no one is more unjust than the one whom Allah reminded with His signs, explained them to him and made them clear, and who after that left them and denied them, jahadaha. The verb dhukkira names no one who reminds; these glosses supply both the One who reminds and what He reminds with. The reminder, then, is more than a single verse heard once. It is argument, scripture and messengers sent in person, and the turning away is from all three.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর উপদেশ দেওয়ার কাজটা রাখে আল্লাহর নিজের হাতে: এর চেয়ে বড় যালিম কেউ নেই, যাকে আল্লাহ তাঁর আয়াত দিয়ে স্মরণ করিয়েছেন, তার কাছে তা খুলে বলেছেন, স্পষ্ট করে দিয়েছেন, আর এরপরও সে তা ছেড়ে দিয়েছে, অস্বীকার করেছে (জাহাদাহা)। যুক্কিরা শব্দে বলা নেই, কে উপদেশ দিলেন। এ ব্যাখ্যাগুলো দুটোই জানিয়ে দেয়: কে উপদেশ দেন, আর কী দিয়ে দেন। উপদেশ তাই একবার শোনা একটা আয়াতের চেয়ে বেশি কিছু। এতে আছে যুক্তি-প্রমাণ, কিতাব, আর সশরীরে পাঠানো রাসূল। মুখ ফেরানোও এই তিনটি থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Lord Who Nurtures",
+          "bn": "যে রব লালন করেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di dwells on the word rabbihi, his Lord. These are signs, he says, that his Lord conveyed to him, the Lord who wants his tarbiya, to nurture and raise him, and to complete His blessing on him at the hands of His messengers. The signs command him, remind him of what is good for him in his religion and in his worldly life, and forbid him what harms him in both. Read this way, the reminder is not an outside demand laid on a stranger. It is care, from the Lord whose aim is to raise him.",
+            "bn": "সা'দী থামেন রাব্বিহী শব্দটার কাছে, তার রব। তিনি বলেন, এ আয়াতগুলো তার কাছে পৌঁছে দিয়েছেন তার রব, যিনি তার তারবিয়াত চান, মানে তাকে লালন করে গড়ে তুলতে চান, আর নিজের রাসূলদের হাত দিয়ে তার উপর নিয়ামত পূর্ণ করতে চান। আয়াতগুলো তাকে আদেশ দেয়। দ্বীনে ও দুনিয়ায় কীসে তার কল্যাণ, তা মনে করিয়ে দেয়, আর দুই জায়গাতেই যা তার ক্ষতি করে, তা থেকে নিষেধ করে। এভাবে পড়লে উপদেশটা অচেনা কারও উপর চাপানো বাইরের দাবি নয়। এ হলো যত্ন, পাঠিয়েছেন সেই রব, যিনি তাকে গড়ে তুলতে চান।"
+          },
+          {
+            "en": "Such signs, as-Sa'di goes on, call for a particular answer: iman, taslim, inqiyad and shukr, which is faith, submission, compliance and thanks. This wrongdoer met them with the opposite of what was fitting. He did not believe in them and did not follow them; he turned away and left them behind his back. The phrase is concrete. A man faces what he wants and puts behind him what he has decided not to see. As-Sa'di's verdict follows: this one is among the greatest of the criminals, akbar al-mujrimin.",
+            "bn": "সা'দী আরও বলেন, এমন আয়াতের জবাব হওয়া উচিত নির্দিষ্ট: ঈমান, তাসলীম বা আত্মসমর্পণ, ইনকিয়াদ বা আনুগত্য, আর শোকর। এই যালিম তার জবাব দিয়েছে যা উচিত ছিল, ঠিক তার উল্টো দিয়ে। সে আয়াতগুলোতে ঈমান আনেনি, সেগুলো মেনে চলেনি। বরং মুখ ফিরিয়ে সেগুলো পিঠের পেছনে ফেলে রেখেছে। ছবিটা খুব বাস্তব। মানুষ যা চায় তার দিকে মুখ করে থাকে, আর যা দেখবে না বলে ঠিক করেছে, তা রাখে পেছনে। এরপর সা'দীর রায়: এ লোক সবচেয়ে বড় অপরাধীদের একজন, আকবারুল মুজরিমীন।"
+          },
+          {
+            "en": "The thanks in that list is worth noticing. As-Sa'di does not only say the signs called for belief and obedience; they called for thanks, and he has just described them as the means by which his Lord was completing a blessing on him. Turning away is then the refusal of a gift as well as of a command. The one who walks off from a reminder may think he is guarding his freedom. On this reading he is pushing away the hand that held out his own good, in his religion and in his worldly life.",
+            "bn": "তালিকার শোকর শব্দটা খেয়াল করার মতো। সা'দী শুধু বলেন না যে আয়াতগুলো ঈমান আর আনুগত্য দাবি করে। সেগুলো শোকরও দাবি করে। আর একটু আগেই তিনি বলেছেন, এ আয়াতগুলো দিয়েই রব তার উপর নিজের নিয়ামত পূর্ণ করছিলেন। তাহলে মুখ ফেরানো মানে শুধু একটা আদেশ অমান্য করা নয়, একটা উপহারও ফিরিয়ে দেওয়া। উপদেশ থেকে সরে যাওয়া মানুষ ভাবতে পারে, সে নিজের স্বাধীনতা রক্ষা করছে। এ ব্যাখ্যায় সে আসলে ঠেলে সরিয়ে দিচ্ছে সেই হাত, যা দ্বীনে ও দুনিয়ায় তারই কল্যাণ নিয়ে বাড়ানো ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Proud to Take the Lesson",
+          "bn": "শিক্ষা নিতে অহংকারের বাধা"
+        },
+        "p": [
+          {
+            "en": "What does the turning consist of? At-Tabari answers in two steps: he took no admonition from Allah's admonitions, fa-lam yatta'iz bi-mawa'izihi, but he was too proud for them, wa-lakinnahu istakbara 'anha. Al-Muyassar keeps the same pair, word for word. Al-Qurtubi names it by what was withheld: he turned away bi-tarki al-qabul, by not accepting. On these glosses the turning is not distraction or a slip of memory. It is a refusal to accept, and at-Tabari and al-Muyassar place the root of that refusal in pride.",
+            "bn": "মুখ ফেরানোটা আসলে কী? তাবারী উত্তর দেন দুই ধাপে: সে আল্লাহর উপদেশ থেকে শিক্ষা নেয়নি, ফালাম ইয়াত্তাইয বিমাওয়াইযিহী, বরং সেগুলোর সামনে অহংকার দেখিয়েছে, ওয়ালাকিন্নাহু ইসতাকবারা আনহা। মুয়াসসারেও হুবহু এই দুটি কথা। কুরতুবী নাম দেন যা আটকে রাখা হয়েছে তা দিয়ে: সে মুখ ফিরিয়েছে কবুল না করে, বিতারকিল কাবূল। এসব ব্যাখ্যায় মুখ ফেরানো অন্যমনস্কতা বা ভুলে যাওয়া নয়। এ হলো কবুল করতে অস্বীকার, আর তাবারী ও মুয়াসসার সে অস্বীকারের শিকড় খুঁজে পান অহংকারে।"
+          },
+          {
+            "en": "The word lands close to home in this surah. Seven verses earlier, 32:15 describes those who believe in Allah's verses: when they are reminded of them, idha dhukkiru biha, they fall down in prostration and glorify their Lord with praise, wa-hum la yastakbirun, and they are not proud. The same verb of being reminded returns in this verse, and at-Tabari's gloss on the turning uses the very word that 32:15 denies of the believers. The surah sets the two before the reader, the head that goes down and the back that turns; 32:15 has its own page.",
+            "bn": "এ সূরায় শব্দটা খুব চেনা জায়গায় এসে পড়ে। সাতটি আয়াত আগে ৩২:১৫ আয়াতে আল্লাহর আয়াতে ঈমান আনা লোকদের কথা আছে: তাদের যখন আয়াত দিয়ে উপদেশ দেওয়া হয়, ইযা যুক্কিরূ বিহা, তারা সিজদায় লুটিয়ে পড়ে, প্রশংসার সঙ্গে রবের তাসবীহ পড়ে, ওয়াহুম লা ইয়াসতাকবিরূন, আর তারা অহংকার করে না। উপদেশ দেওয়ার সেই একই ক্রিয়া এ আয়াতে ফিরে এসেছে। আর মুখ ফেরানোর ব্যাখ্যায় তাবারী ঠিক সেই শব্দটাই এনেছেন, যা ৩২:১৫ আয়াত মু'মিনদের বেলায় নাকচ করে। সূরাটি দুটি ছবি পাঠকের সামনে রাখে: নত হওয়া মাথা আর ঘুরে যাওয়া পিঠ। ৩২:১৫ আয়াতের আলাদা পাতা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Word Mujrimun Covers",
+          "bn": "মুজরিম বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "The verse ends on a plural, al-mujrimin, and the commentators fill it in differently. At-Tabari's own gloss is broad: those who earned sins and committed evil deeds, alladhina iktasabu al-athama wa-ijtarahu al-sayyi'at. Al-Baghawi gives a single word, the mushrikun, those who associate partners with Allah. Al-Muyassar ties the word to this verse itself: the criminals who turned away from Allah's signs and proofs and drew no benefit from them. Ma'arif al-Qur'an reads it as including all kinds of criminals.",
+            "bn": "আয়াত শেষ হয় একটি বহুবচন দিয়ে, আল-মুজরিমীন, আর তাফসীরকারেরা এর অর্থ পূরণ করেন ভিন্ন ভিন্নভাবে। তাবারীর নিজের ব্যাখ্যা ব্যাপক: যারা গুনাহ কামিয়েছে আর মন্দ কাজ করেছে। বাগাভী বলেন এক শব্দে: মুশরিকরা, যারা আল্লাহর সঙ্গে শরিক করে। মুয়াসসার শব্দটাকে বেঁধে দেয় এ আয়াতের সঙ্গেই: সেই অপরাধীরা, যারা আল্লাহর আয়াত ও প্রমাণ থেকে মুখ ফিরিয়েছে, সেগুলো থেকে কোনো উপকার নেয়নি। মাআরিফুল কুরআনের মতে শব্দটা সব ধরনের অপরাধীকেই শামিল করে।"
+          },
+          {
+            "en": "None of these settles the others. At-Tabari's general reading and al-Baghawi's naming of the mushrikun differ in reach; al-Muyassar binds the word to this verse's turning away. Whichever reading a reader finds stronger, the word describes the people Allah describes and will judge. It licenses nothing against any living person, community or school of thought, and it hands no one a list of whom to call a criminal.",
+            "bn": "এর কোনোটিই অন্যগুলোর মীমাংসা করে না। তাবারীর ব্যাপক অর্থ আর বাগাভীর মুশরিকদের নাম নেওয়া, দুটোর পরিধি আলাদা। মুয়াসসারের ব্যাখ্যা শব্দটাকে এ আয়াতের মুখ ফেরানোর সঙ্গে বাঁধে। পাঠক যে ব্যাখ্যাকেই জোরালো মনে করুন, শব্দটা বর্ণনা করে সেই লোকদের, যাদের আল্লাহ বর্ণনা করেছেন এবং যাদের বিচার তিনিই করবেন। আজকের কোনো জীবিত মানুষ, সম্প্রদায় বা মতাদর্শের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাকে অপরাধী বলা যাবে, তার কোনো তালিকাও কারও হাতে তুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Retribution, Here or Hereafter",
+          "bn": "প্রতিশোধ, দুনিয়ায় না আখিরাতে"
+        },
+        "p": [
+          {
+            "en": "Muntaqimun, We will take retribution. Ibn Kathir reads it as a threat to whoever does what the verse describes: I will take retribution from whoever does that, with the severest retribution, ashadd al-intiqam. As-Sa'di calls such criminals those who deserve severe retribution, shadid al-naqma. Al-Qurtubi names the cause: retribution for their denial and their turning away, li-takdhibihim wa-i'radihim. That pairing recalls 32:20, where the disobedient are told to taste the punishment of the Fire which they used to deny.",
+            "bn": "মুনতাকিমূন, আমি প্রতিশোধ নেব। ইবন কাসীর একে পড়েন, যে এ কাজ করে তার প্রতি হুমকি হিসেবে: যে এমন করবে, আমি তার থেকে প্রতিশোধ নেব, সবচেয়ে কঠিন প্রতিশোধ, আশাদ্দাল ইনতিকাম। সা'দী এমন অপরাধীদের বলেন, যারা কঠিন শাস্তির যোগ্য, শাদীদুন নাকমা। কুরতুবী কারণটা বলে দেন: প্রতিশোধ তাদের মিথ্যা বলে অস্বীকার করা আর মুখ ফেরানোর জন্য, লিতাকযীবিহিম ওয়া ই'রাদিহিম। এ জোড়া মনে করিয়ে দেয় ৩২:২০ আয়াতের কথা, যেখানে নাফরমানদের বলা হবে: আগুনের যে শাস্তিকে তোমরা মিথ্যা বলতে, এবার তার স্বাদ নাও।"
+          },
+          {
+            "en": "Where does the retribution fall? Ma'arif al-Qur'an notes that the word intiqam is general: it may come in this world, in the Hereafter, or in both. That sits easily with the verse's neighbour, since 32:21 has already spoken of a nearer punishment before the greater punishment. Ma'arif then goes a step further and says that, from some hadith accounts, it appears certain sins are punished in this world before the Hereafter. The account it means is a report that at-Tabari records under this verse as another view.",
+            "bn": "প্রতিশোধ আসবে কোথায়? মাআরিফুল কুরআন বলে, ইনতিকাম শব্দটা সাধারণ। তা দুনিয়ায় হতে পারে, আখিরাতে হতে পারে, আবার দুই জায়গাতেই হতে পারে। পাশের আয়াতের সঙ্গে কথাটা সহজেই মেলে, কারণ ৩২:২১ আয়াত আগেই বড় শাস্তির আগে কাছের শাস্তির কথা বলেছে। মাআরিফ এরপর আরেক ধাপ এগোয়। বলে, কিছু হাদীসের বর্ণনা থেকে মনে হয়, কিছু গুনাহের শাস্তি আখিরাতের আগে দুনিয়াতেই আসে। যে বর্ণনার কথা বলা হচ্ছে, তাবারী সেটি এ আয়াতের আলোচনায় আরেকটি মত হিসেবে এনেছেন।"
+          },
+          {
+            "en": "That account is a report through Mu'adh ibn Jabal, raised to the Prophet ﷺ, about deeds that make a person a mujrim, and it closes with this verse. At-Tabari carries it through Isma'il ibn 'Ayyash, and Ibn Abi Hatim by the same route. Ibn Kathir, after citing it, calls it a very gharib hadith, hadith gharib jiddan. Ma'arif's point about punishment in this world is therefore its own inference from that report, and nothing on this page rests on it. None of the commentaries fetched here attaches a sound hadith to this verse.",
+            "bn": "বর্ণনাটি মুআয ইবন জাবাল (রাঃ) থেকে, নবী ﷺ পর্যন্ত পৌঁছানো, বিষয় এমন কিছু কাজ যা মানুষকে মুজরিম বানায়, আর এর শেষে আছে এ আয়াত। তাবারী এটি এনেছেন ইসমাঈল ইবন আইয়াশের সূত্রে, ইবন আবী হাতিমও একই সূত্রে। ইবন কাসীর এটি উল্লেখ করে বলেন, এটি খুবই গরীব হাদীস, হাদীসুন গরীবুন জিদ্দান। তাই দুনিয়ার শাস্তি নিয়ে মাআরিফের কথাটা সেই বর্ণনা থেকে টানা তার নিজের অনুমান, আর এ পাতার কোনো কথাই তার উপর দাঁড়িয়ে নেই। এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada's Three Losses",
+          "bn": "কাতাদার তিন ক্ষতি"
+        },
+        "p": [
+          {
+            "en": "Between the verse's two halves Ibn Kathir places a warning from Qatada, which his Arabic gives as: 'Beware of turning away from the remembrance of Allah, for whoever turns away from His remembrance has been deceived with the greatest deception, has fallen into the direst need, and has committed one of the gravest sins' (our translation). His English abridgement renders it more loosely. Qatada's three losses, a deception, a need and a sin, all fall on the one who turns, which is the commentators' 'unjust to himself' in another form.",
+            "bn": "আয়াতের দুই অংশের মাঝখানে ইবন কাসীর কাতাদার একটি সতর্কবাণী রেখেছেন। তাঁর আরবি পাঠে কথাটা এমন: 'আল্লাহর জিকির থেকে মুখ ফেরানো থেকে সাবধান থেকো। কেননা যে তাঁর জিকির থেকে মুখ ফেরায়, সে সবচেয়ে বড় ধোঁকায় পড়েছে, সবচেয়ে কঠিন অভাবে পড়েছে, আর সবচেয়ে বড় গুনাহগুলোর একটি করেছে' (আমাদের অনুবাদ)। ইংরেজি সংক্ষিপ্ত সংস্করণে কথাটার অনুবাদ কিছুটা ঢিলেঢালা। কাতাদার তিন ক্ষতি, ধোঁকা, অভাব আর গুনাহ, তিনটিই পড়ে যে মুখ ফেরায় তার উপর। তাফসীরকারদের 'নিজের উপর জুলুম' কথাটাই এখানে অন্য চেহারায় এসেছে।"
+          },
+          {
+            "en": "That makes the verse a mirror. It describes a kind of person, not a population, and the first reader it can describe is the reader himself. Every recitation of the Qur'an, every sound proof, every correction that carries a messenger's teaching is a reminder from the reader's Lord. The question is not whether others have turned away, but whether I have set any of it behind my back. The verse describes what Allah describes and licenses nothing against any living person or community. Retribution on the criminals is His to carry out, not ours to assign.",
+            "bn": "এ আয়াত তাই এক আয়না। এটি এক ধরনের মানুষের বর্ণনা দেয়, কোনো জনগোষ্ঠীর নয়, আর প্রথম যাকে এ বর্ণনা ধরতে পারে, সে পাঠক নিজেই। কুরআনের প্রতিটি তিলাওয়াত, প্রতিটি সঠিক প্রমাণ, রাসূলের শিক্ষা বয়ে আনা প্রতিটি সংশোধন, সবই রবের পক্ষ থেকে উপদেশ। প্রশ্ন এটা নয় যে অন্যরা মুখ ফিরিয়েছে কি না। প্রশ্ন হলো, এর কোনোটা কি আমি পিঠের পেছনে ফেলে রেখেছি? আল্লাহ যা বর্ণনা করেছেন, আয়াত তা-ই বর্ণনা করে, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। অপরাধীদের থেকে প্রতিশোধ নেওয়া তাঁর কাজ, কারও উপর তা চাপিয়ে দেওয়ার দায়িত্ব আমাদের নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "32:23": {
     "sections": [
       {

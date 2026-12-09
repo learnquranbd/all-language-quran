@@ -51349,6 +51349,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every step from wind to rain is His work, and He chooses where it falls; when relief reaches you, let your gladness turn to the One who sent it.",
     "lessonBn": "বাতাস থেকে বৃষ্টি পর্যন্ত প্রতিটি ধাপ তাঁরই কাজ, কোথায় পড়বে তা-ও তিনিই ঠিক করেন। স্বস্তি যখন আপনার কাছে পৌঁছায়, আপনার খুশিকে ফিরিয়ে দিন তাঁর দিকে, যিনি তা পাঠিয়েছেন।"
+  },
+  "32:22": {
+    "reflectionEn": "The verse before promised a nearer punishment, short of the greater one, so that people might return. Then comes the question: who is more unjust than one reminded of his Lord's signs, who then turns away from them? The reminder is not a stranger's lecture. It comes from his Lord, who wants to raise him well and tells him what helps and what harms him, in his faith and in his worldly life. To turn from that is to wrong no one so much as oneself. The verse ends on a warning: from the criminals We will take retribution. So I ask myself: when a verse corrects me, do I bow to it, or does something proud in me step aside?",
+    "reflectionBn": "আগের আয়াতে আল্লাহ বলেছেন, বড় শাস্তির আগে তিনি মানুষকে কাছের একটা শাস্তির স্বাদ দেবেন, যাতে তারা ফিরে আসে। তারপরই প্রশ্ন: তার চেয়ে বড় যালিম আর কে, যাকে তার রবের আয়াত দিয়ে উপদেশ দেওয়া হলো, আর সে মুখ ফিরিয়ে নিল? এ উপদেশ অচেনা কারও ভাষণ নয়। আসছে তার রবের কাছ থেকে, যিনি তাকে যত্নে গড়ে তুলতে চান, দ্বীনে ও দুনিয়ায় কীসে তার লাভ আর কীসে ক্ষতি তা জানিয়ে দেন। এমন উপদেশ থেকে মুখ ফেরালে সবচেয়ে বড় জুলুমটা হয় নিজের উপরই। আয়াত শেষ হয় সতর্কবাণী দিয়ে: অপরাধীদের থেকে আমি প্রতিশোধ নেব। তাই নিজেকে জিজ্ঞেস করি: কোনো আয়াত যখন আমাকে শুধরে দেয়, আমি কি মাথা নত করি, নাকি ভেতরের কোনো অহংকার আমাকে পাশ কাটিয়ে সরিয়ে নেয়?",
+    "pointsEn": [
+      "When did a hardship last stop me long enough to think, and what did I do with that pause once it had passed?",
+      "Which reminder from the Qur'an have I heard many times and still left behind my back?",
+      "If the signs come from a Lord who wants my good, why do I sometimes hear them as a threat to my comfort rather than as care?",
+      "Have I ever refused a true reminder only because accepting it meant admitting I was wrong?",
+      "When I read this verse, do I think first of others who turn away, or of the turning in myself?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো বিপদ আমাকে থামিয়ে ভাবতে বাধ্য করেছিল? বিপদ কেটে যাওয়ার পর সেই থেমে থাকা সময়টুকু দিয়ে আমি কী করেছি?",
+      "কুরআনের কোন উপদেশ আমি বহুবার শুনেছি, তবু এখনো পিঠের পেছনে ফেলে রেখেছি?",
+      "আয়াতগুলো যদি এমন রবের কাছ থেকে আসে যিনি আমার ভালো চান, তবে কেন মাঝে মাঝে সেগুলোকে যত্ন না ভেবে নিজের আরামের জন্য হুমকি মনে হয়?",
+      "কখনো কি কোনো সত্য উপদেশ শুধু এজন্য ফিরিয়ে দিয়েছি যে মেনে নিলে স্বীকার করতে হতো, আমি ভুল ছিলাম?",
+      "এ আয়াত পড়ে আমার মনে আগে কারা আসে: মুখ ফিরিয়ে নেওয়া অন্য লোকেরা, নাকি আমার নিজের ভেতরের মুখ ফেরানো?"
+    ],
+    "lessonEn": "When your Lord reminds you through His verses, take the reminder as care meant for your own good, and do not let pride turn your back on it.",
+    "lessonBn": "আপনার রব যখন তাঁর আয়াত দিয়ে আপনাকে উপদেশ দেন, সেটাকে আপনার নিজের কল্যাণের জন্য পাঠানো যত্ন হিসেবে নিন, আর অহংকারকে সুযোগ দেবেন না আপনাকে তা থেকে ঘুরিয়ে দিতে।"
   }
 };
 
