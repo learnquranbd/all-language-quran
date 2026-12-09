@@ -1539,6 +1539,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Seal on the Whisper",
+          "bn": "কুমন্ত্রণার উপর সিলমোহর"
+        },
+        "p": [
+          {
+            "en": "Wa-qasamahuma inni lakuma la-mina an-nasihin: and he swore to the two of them, I am truly one of your sincere advisers. In Arabic the verse is five words. It follows straight on from 7:20, where the Shaytan told Adam (AS) and his wife that their Lord had forbidden the tree only so that they would not become angels or among those who live forever. The opening wa ties the oath to that speech, and as-Sa'di reads it so: along with saying this, he swore to them by Allah.",
+            "bn": "ওয়া কাসামাহুমা ইন্নী লাকুমা লামিনান নাসিহীন: আর সে তাদের দুজনের কাছে কসম খেল, আমি সত্যিই তোমাদের একজন আন্তরিক হিতাকাঙ্ক্ষী। আরবিতে আয়াতটি মাত্র পাঁচ শব্দের। এর ঠিক আগে ৭:২০ আয়াতে শয়তান আদম (আঃ) ও তাঁর স্ত্রীকে বলেছিল, তোমাদের রব এ গাছ নিষেধ করেছেন শুধু এ জন্য, যাতে তোমরা ফেরেশতা না হয়ে যাও বা চিরজীবীদের দলে না পড়ো। শুরুর ওয়া সেই কথার সঙ্গে কসমটাকে জুড়ে দেয়। সা'দীও এভাবেই পড়েন: এ কথা বলার সঙ্গে সঙ্গে সে আল্লাহর নামে তাদের কাছে কসম খেল।"
+          },
+          {
+            "en": "The words by Allah are not in the verse itself; the commentators supply them. Ibn Kathir glosses qasamahuma as he swore to them by Allah, and as-Sa'di says the same. Al-Muyassar puts the whole verse into one sentence: the Shaytan swore to Adam and Hawwa' by Allah that he was one of those who wished them well in his counsel to eat from the tree, and he was lying in that.",
+            "bn": "আল্লাহর নামে কথাটা আয়াতে সরাসরি নেই, তাফসীরকারেরা তা যোগ করে দেন। ইবন কাসীর কাসামাহুমার অর্থ করেন, সে আল্লাহর নামে তাদের কাছে কসম খেল। সা'দীও একই কথা বলেন। মুয়াসসার পুরো আয়াতটাকে এক বাক্যে বলে দেয়: শয়তান আদম ও হাওয়ার কাছে আল্লাহর নামে কসম খেল যে, গাছ থেকে খাওয়ার যে পরামর্শ সে দিচ্ছে, তাতে সে তাদের হিতাকাঙ্ক্ষীদেরই একজন। আর এ কথায় সে ছিল মিথ্যাবাদী।"
+          },
+          {
+            "en": "So the verse is a hinge. Before it, a claim about the tree; after it, in 7:22, fa-dallahuma bi-ghurur, he brought them down by deception, and the tasting. Between the two stands nothing but a sworn promise of goodwill. This article stays with that promise: the word for the oath, what the advice consisted of, how the commentators explain its working, and what it asks of a reader who is still offered advice, sworn or unsworn, every day.",
+            "bn": "আয়াতটি তাই দুই অংশের মাঝের কবজা। এর আগে গাছ নিয়ে একটা দাবি। এর পরে ৭:২২ আয়াতে ফাদাল্লাহুমা বিগুরূর, সে ধোঁকা দিয়ে তাদের নামিয়ে আনল, তারপর স্বাদ নেওয়া। দুইয়ের মাঝখানে আছে শুধু কসম খেয়ে দেওয়া শুভকামনার একটা প্রতিশ্রুতি। এই প্রবন্ধ সেই প্রতিশ্রুতির কাছেই থাকবে। কসমের শব্দটা কী, পরামর্শটা আসলে কী ছিল, তাফসীরকারেরা এর কাজ করার ধরন কীভাবে ব্যাখ্যা করেন, আর আজও প্রতিদিন কসম খেয়ে বা না খেয়ে যে পাঠক উপদেশ পান, তাঁর কাছে আয়াতটি কী চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Swearer, a Two-Sided Verb",
+          "bn": "কসম একজনের, ক্রিয়া দুপক্ষের"
+        },
+        "p": [
+          {
+            "en": "Qasamahuma is built on the pattern fa'ala, the mufa'ala form, which ordinarily involves two sides acting on each other. Ibn Kathir and al-Baghawi both note that here it is meant from one side only: the Shaytan swore, and nothing says they swore back. Al-Qurtubi gives the plain sense first, qasamahuma means halafa lahuma, he swore to them, and then draws a conclusion from the form: here fa'altu has come from a single party, which answers those who held that this form can only come from two.",
+            "bn": "কাসামাহুমা শব্দটি ফা-আলা ওজনের। একে বলে মুফাআলা, যাতে সাধারণত দুই পক্ষ থাকে, একে অপরের প্রতি কিছু করে। ইবন কাসীর ও বাগাভী দুজনেই বলেন, এখানে উদ্দেশ্য কেবল এক পক্ষ। কসম খেয়েছে শয়তান, তাঁরা পাল্টা কসম খেয়েছেন এমন কিছু আয়াতে নেই। কুরতুবী আগে সোজা অর্থটা দেন: কাসামাহুমা মানে হালাফা লাহুমা, সে তাদের কাছে কসম খেল। তারপর শব্দের রূপ থেকে একটা সিদ্ধান্ত টানেন। এখানে ফা-আলতু এসেছে একজনের দিক থেকে। যাঁরা বলেন এ রূপ দুজন ছাড়া হয় না, তাঁদের কথার জবাব এতেই আছে।"
+          },
+          {
+            "en": "At-Tabari supports the meaning from the Qur'an and from poetry. In 27:49 come the words taqasamu billah, which he explains as swear to one another by Allah. Then he quotes a line by Khalid ibn Zuhayr, whom Ibn Kathir calls a cousin of the poet Abu Dhu'ayb, that opens wa-qasamaha billahi jahdan, and he swore to her by Allah with all earnestness. Ibn Kathir and al-Qurtubi quote the same line. At-Tabari adds a line of al-A'sha of Banu Tha'laba about two who nursed at one mother's breast and swore never to part.",
+            "bn": "তাবারী অর্থটার পক্ষে প্রমাণ আনেন কুরআন থেকে, আবার কবিতা থেকেও। ২৭:৪৯ আয়াতে আছে তাকাসামূ বিল্লাহ, যার ব্যাখ্যা তিনি করেন: তোমরা আল্লাহর নামে পরস্পর কসম খাও। তারপর তিনি খালিদ ইবন যুহাইরের একটি পঙ্‌ক্তি উদ্ধৃত করেন। ইবন কাসীর তাঁকে কবি আবু যুআইবের চাচাতো ভাই বলেছেন। পঙ্‌ক্তিটি শুরু হয় ওয়া কাসামাহা বিল্লাহি জাহদান দিয়ে, আর সে পূর্ণ আন্তরিকতায় আল্লাহর নামে তার কাছে কসম খেল। ইবন কাসীর ও কুরতুবীও একই পঙ্‌ক্তি আনেন। তাবারী এর সঙ্গে বনু সা'লাবার কবি আ'শার একটি পঙ্‌ক্তিও যোগ করেন। সেখানে আছে একই মায়ের দুধ পান করা দুজনের কথা, যারা কসম খেয়েছিল কখনো আলাদা হবে না।"
+          },
+          {
+            "en": "Both lines use the word for an oath that binds people close: a man's earnest vow to someone he loves, two foster brothers promising never to separate. In the verse the same word is used by the one whom Allah, in the very next verse, calls a clear enemy to them. The form of closeness is all there, the swearing, the earnestness, the claim of goodwill. What is missing is the closeness itself. That gap between the form of an oath and what lies behind it is the subject of this verse.",
+            "bn": "দুটি পঙ্‌ক্তিতেই শব্দটা এসেছে কাছের মানুষকে বেঁধে রাখার কসম হিসেবে। একজন মানুষ যাকে ভালোবাসে তার কাছে আন্তরিক শপথ করছে, আর দুধভাই দুজন কথা দিচ্ছে কখনো আলাদা হবে না। আয়াতে সেই একই শব্দ ব্যবহার করছে এমন একজন, যাকে আল্লাহ ঠিক পরের আয়াতেই তাদের প্রকাশ্য দুশমন বলেছেন। ঘনিষ্ঠতার বাইরের চেহারা সবই আছে: কসম, আন্তরিকতা, শুভকামনার দাবি। নেই শুধু ঘনিষ্ঠতাটাই। কসমের বাইরের রূপ আর তার পেছনের আসল জিনিসের এই ফারাকই এ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counsel, Command and News",
+          "bn": "পরামর্শ, হুকুম আর খবর"
+        },
+        "p": [
+          {
+            "en": "What exactly did he claim to be sincere about? At-Tabari spells it out. I am one of your sincere advisers means: one who wishes you well in his counsel to you, in his command to you to eat the fruit of the tree whose fruit you were forbidden, and in the news he gave you, that if you ate it you would become angels or among those who live forever. In at-Tabari's reading the oath covers three things at once: a piece of advice, an instruction, and a report of what eating would bring.",
+            "bn": "ঠিক কোন বিষয়ে সে আন্তরিক বলে দাবি করেছিল? তাবারী খুলে বলেন। আমি তোমাদের আন্তরিক হিতাকাঙ্ক্ষী, মানে তিন জায়গায় সে তাদের ভালো চায়। প্রথমত তার পরামর্শে। দ্বিতীয়ত তার হুকুমে, যে গাছের ফল খেতে তাদের নিষেধ করা হয়েছিল, সেটা খেয়ে ফেলার হুকুম। তৃতীয়ত তার দেওয়া খবরে, যে খেলে তারা ফেরেশতা হয়ে যাবে বা চিরজীবীদের দলে পড়বে। তাবারীর পাঠে কসমটা তাই একসঙ্গে তিনটি জিনিস ঢেকে দেয়: একটা উপদেশ, একটা নির্দেশ, আর খেলে কী হবে, সে বিষয়ে একটা খবর।"
+          },
+          {
+            "en": "The others add what he offered as his grounds. Ibn Kathir puts it in the Shaytan's mouth: for I was here before you, and I know this place better. As-Sa'di reads the phrase as one of the whole company of advisers, in that I told you what I told you. Al-Qurtubi sums up the meaning of the speech as follow me and I will guide you aright, and says Qatadah mentioned it. Al-Qurtubi also relays from Hisham the grammarian that lakuma stands outside the relative clause, so the sense is I am an adviser to you, one of the advisers.",
+            "bn": "বাকিরা যোগ করেন, নিজের পক্ষে সে কী যুক্তি দেখিয়েছিল। ইবন কাসীর কথাটা শয়তানের মুখে বসিয়ে দেন: কারণ আমি তোমাদের আগে থেকে এখানে আছি, আর এই জায়গা আমি বেশি চিনি। সা'দী অংশটা পড়েন এভাবে: আমি হিতাকাঙ্ক্ষীদেরই একজন, যেহেতু তোমাদের যা বলার তা বলে দিয়েছি। কুরতুবী পুরো কথার সারমর্ম করেন: আমার অনুসরণ করো, আমি তোমাদের সঠিক পথ দেখাব। তিনি বলেন, কাতাদা এ কথা উল্লেখ করেছেন। কুরতুবী নাহুবিদ হিশামের সূত্রে আরও জানান, লাকুমা সম্বন্ধবাচক অংশের ভেতরে পড়ে না। অর্থ দাঁড়ায়: আমি তোমাদের হিতাকাঙ্ক্ষী, হিতাকাঙ্ক্ষীদের একজন।"
+          },
+          {
+            "en": "Put together, the readings show advice built entirely out of the adviser. There is no argument about the tree in the verse, only claims about the speaker: that he means them well, that he was there first, that he knows the place, that following him leads somewhere good. The listeners had no way to test any of these claims on the spot. The oath was laid on top of all of them, as if Allah's name could stand in for the evidence that was never given.",
+            "bn": "সব পাঠ একসঙ্গে রাখলে দেখা যায়, উপদেশটা পুরোটাই দাঁড়িয়ে আছে উপদেশদাতার উপর। গাছটা নিয়ে কোনো যুক্তি আয়াতে নেই। আছে শুধু বক্তার নিজের সম্পর্কে দাবি। সে তাদের ভালো চায়, সে আগে এসেছে, জায়গাটা সে চেনে, তার পেছনে চললে ভালো কোথাও পৌঁছানো যাবে। শ্রোতাদের পক্ষে এর কোনোটাই তখনই যাচাই করার উপায় ছিল না। আর এসব দাবির উপরে চাপানো হলো কসম। যেন যে প্রমাণ কখনো দেওয়া হয়নি, আল্লাহর নাম তার জায়গা নিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken In Through His Name",
+          "bn": "তাঁর নামেই ধোঁকা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the earliest comment on the verse with its chain, report 14396, from Bishr ibn Mu'adh, from Yazid, from Sa'id, from Qatadah: he swore to them by Allah until he deceived them, and a believer may be deceived through Allah. He said: I was created before you, and I know more than you, so follow me and I will guide you. Al-Baghawi quotes the same words from Qatadah, and Ibn Kathir carries them too. They are the words of Qatadah, one of the Successors, explaining the verse, not a saying of the Prophet ﷺ.",
+            "bn": "আয়াতটির সবচেয়ে পুরোনো ব্যাখ্যা তাবারী সনদসহ আনেন, বর্ণনা নং ১৪৩৯৬। বিশর ইবন মুআয, ইয়াযীদ ও সাঈদ হয়ে কাতাদা থেকে: সে আল্লাহর নামে তাদের কাছে কসম খেল, শেষে তাদের ধোঁকা দিল। আর মুমিন আল্লাহর নামেও কখনো ধোঁকা খায়। সে বলেছিল, আমাকে তোমাদের আগে সৃষ্টি করা হয়েছে, আমি তোমাদের চেয়ে বেশি জানি, অতএব আমার অনুসরণ করো, আমি তোমাদের সঠিক পথ দেখাব। বাগাভী কাতাদা থেকে একই কথা উদ্ধৃত করেন, ইবন কাসীরেও তা আছে। এ কথা তাবিঈ কাতাদার ব্যাখ্যা, নবী ﷺ-এর বাণী নয়।"
+          },
+          {
+            "en": "Qatadah's account gives the speaker two credentials: he came first, and he knows more. Earlier in the same surah, in 7:12, the same speaker refused to bow with the words I am better than him, and gave as his reason what each of them was created from. Here, in Qatadah's telling, the claim of rank returns in a new form, age and knowledge in place of fire and clay. In both scenes the claim is offered instead of obedience, and in neither does it prove anything.",
+            "bn": "কাতাদার বর্ণনায় বক্তা নিজের দুটি যোগ্যতা দেখায়: সে আগে এসেছে, আর সে বেশি জানে। একই সূরার আগের দিকে ৭:১২ আয়াতে এই বক্তাই সিজদা করতে অস্বীকার করেছিল এ কথা বলে যে, আমি তার চেয়ে উত্তম। কারণ হিসেবে দেখিয়েছিল, কাকে কী দিয়ে সৃষ্টি করা হয়েছে। কাতাদার বর্ণনায় এখানে সেই শ্রেষ্ঠত্বের দাবি ফিরে আসে নতুন চেহারায়। আগুন আর মাটির জায়গায় এবার বয়স আর জ্ঞান। দুই দৃশ্যেই দাবিটা আসে আনুগত্যের বদলে, আর কোনোটাতেই তা কিছু প্রমাণ করে না।"
+          },
+          {
+            "en": "After Qatadah's report at-Tabari adds: some of the people of knowledge used to say, whoever deceives us through Allah, we are deceived. Ibn Kathir has the same saying with one more word, khudi'na lahu: we let ourselves be deceived, for His sake. Neither names the speaker. The saying is given without comment, but set beside the oath it reads as a description of reverence: a person who honours Allah's name does not expect anyone to lie by it, and may pay for that expectation.",
+            "bn": "কাতাদার বর্ণনার পর তাবারী যোগ করেন: কোনো কোনো আলেম বলতেন, যে আমাদের আল্লাহর নামে ধোঁকা দেয়, আমরা ধোঁকা খেয়ে যাই। ইবন কাসীরে একই কথা আছে একটি শব্দ বেশি নিয়ে, খুদি'না লাহু: তাঁর খাতিরেই আমরা ধোঁকা খেয়ে নিই। কথাটা কার, দুজনের কেউই নাম বলেননি। কোনো মন্তব্য ছাড়াই কথাটা রাখা হয়েছে। তবে কসমের পাশে রাখলে এটা পড়া যায় সম্মানের ছবি হিসেবে। যে আল্লাহর নামকে সম্মান করে, সে আশা করে না কেউ সেই নামে মিথ্যা বলবে। আর এই আশার দাম তাকে কখনো দিতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First to Swear Falsely",
+          "bn": "মিথ্যা কসমের সূচনা যার হাতে"
+        },
+        "p": [
+          {
+            "en": "Why did the oath work? Al-Baghawi's text, after Qatadah's words, gives one answer: Iblis was the first to swear by Allah falsely. When he swore, Adam (AS) thought that no one would ever swear by Allah to a lie, and so he was taken in. On this account the oath succeeded because it was new. No one had yet used Allah's name to cover a falsehood, so there was nothing in experience to warn against it.",
+            "bn": "কসমটা কাজ করল কেন? বাগাভীর লেখায় কাতাদার কথার পরেই একটা উত্তর আছে: আল্লাহর নামে মিথ্যা কসম প্রথম খেয়েছিল ইবলীস। সে যখন কসম খেল, আদম (আঃ) ভাবলেন, আল্লাহর নামে কেউ কখনো মিথ্যা কসম খেতে পারে না। ফলে তিনি ধোঁকায় পড়লেন। এ ব্যাখ্যায় কসমটা সফল হলো, কারণ জিনিসটাই ছিল নতুন। আল্লাহর নাম দিয়ে মিথ্যা ঢাকার কাজ তখনো কেউ করেনি। তাই সাবধান হওয়ার মতো কোনো অভিজ্ঞতাও ছিল না।"
+          },
+          {
+            "en": "As-Sa'di gives a second answer, about the moment rather than the oath: the two of them were deceived by it, and desire overcame reason in that state. His words are fi tilka al-hal, in that state, which ties what he describes to one moment and not to a settled character. The two explanations do not compete. Al-Baghawi speaks of a trust that had no reason yet to doubt; as-Sa'di of an hour in which wanting outweighed weighing.",
+            "bn": "সা'দী দ্বিতীয় একটা উত্তর দেন, তবে কসম নিয়ে নয়, মুহূর্তটা নিয়ে: তারা দুজন এতে ধোঁকা খেলেন, আর সেই অবস্থায় কামনা বুদ্ধির উপর প্রবল হয়ে গেল। তাঁর শব্দ ফী তিলকাল হাল, সেই অবস্থায়। এতে তিনি যা বলছেন তা একটা মুহূর্তের সঙ্গে বাঁধা থাকে, স্থায়ী স্বভাবের সঙ্গে নয়। দুই ব্যাখ্যার মধ্যে কোনো বিরোধ নেই। বাগাভী বলেন এমন এক আস্থার কথা, যার তখনো সন্দেহ করার কোনো কারণ ছিল না। সা'দী বলেন এমন এক সময়ের কথা, যখন চাওয়াটা ভেবে দেখার চেয়ে ভারী হয়ে উঠেছিল।"
+          },
+          {
+            "en": "The verse's own wording places the speech, the oath and the falsehood on the swearer alone, and the swearer is the Shaytan; al-Muyassar adds that he was lying. The next verse names what he did as ghurur, deception, and makes him the subject of the verb that brought them down. What the two of them then said to their Lord is in 7:23, and is taken up there. This article reports what the commentators say of their state and adds nothing of its own.",
+            "bn": "আয়াতের নিজের শব্দই কথা, কসম আর মিথ্যা, সবকিছু রাখে শুধু কসমকারীর উপর, আর কসম খাচ্ছে শয়তান। আর মুয়াসসার যোগ করে যে সে মিথ্যা বলছিল। পরের আয়াত তার কাজকে বলে গুরূর, ধোঁকা। আর যে ক্রিয়া তাঁদের নামিয়ে আনার কথা বলে, তার কর্তাও সে-ই। এরপর তাঁরা দুজন তাঁদের রবকে কী বললেন, তা আছে ৭:২৩ আয়াতে, সেখানেই সে আলোচনা। তাঁদের অবস্থা নিয়ে তাফসীরকারেরা যা বলেছেন, এ প্রবন্ধ শুধু সেটুকুই জানায়, নিজের থেকে কিছু যোগ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Title He Claimed",
+          "bn": "যে উপাধি সে দাবি করল"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none reports an occasion of revelation. Ma'arif al-Qur'an sends its reader back to its notes on the same story in al-Baqarah. Two sound narrations bear on the verse's two themes, sincere counsel and being deceived. Neither is about this verse, and they are given here only as a measure to hold the oath against.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনো শানে নুযূলও উল্লেখ করেনি। মাআরিফুল কুরআন পাঠককে সূরা বাকারায় একই কাহিনির আলোচনার দিকে ফিরিয়ে দেয়। আয়াতের দুটি বিষয়, আন্তরিক উপদেশ আর ধোঁকা খাওয়া, এ নিয়ে দুটি সহীহ বর্ণনা আছে। কোনোটিই এ আয়াত সম্পর্কে নয়। এখানে সেগুলো আনা হলো শুধু একটা মাপকাঠি হিসেবে, যার সঙ্গে কসমটা মিলিয়ে দেখা যায়।"
+          },
+          {
+            "en": "Muslim relates in his Sahih from Tamim ad-Dari that the Prophet ﷺ said: The religion is nasihah. We said: To whom? He said: To Allah, to His Book, to His Messenger, and to the leaders of the Muslims and their common folk (our translation). Nasihah comes from the same root as an-nasihin in the verse. The Shaytan claimed the title of adviser; the hadith shows what the title is owed, and it begins with sincerity towards Allah and His word, the very thing his advice was built to undo.",
+            "bn": "মুসলিম তাঁর সহীহ গ্রন্থে তামীম আদ-দারী থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: দ্বীন হলো নসীহত। আমরা বললাম: কার জন্য? তিনি বললেন: আল্লাহর জন্য, তাঁর কিতাবের জন্য, তাঁর রাসূলের জন্য, মুসলিমদের নেতাদের জন্য এবং তাদের সাধারণ মানুষের জন্য। নসীহত শব্দটি আয়াতের আন-নাসিহীন শব্দের একই ধাতু থেকে। শয়তান হিতাকাঙ্ক্ষীর উপাধি দাবি করেছিল। হাদীস দেখায়, এই উপাধির দাবি আসলে কী। তার শুরু আল্লাহ ও তাঁর কালামের প্রতি আন্তরিকতা দিয়ে, আর শয়তানের উপদেশ বানানোই হয়েছিল ঠিক সেটা ভাঙার জন্য।"
+          },
+          {
+            "en": "Al-Bukhari relates in his Sahih from Abu Hurayrah (RA) that the Prophet ﷺ said: A believer is not stung twice from one and the same hole (our translation). Set beside Qatadah's remark that a believer may be deceived through Allah, the two describe different moments. Qatadah allows that a believer can be taken in once by someone who exploits what he holds sacred. What the hadith asks is that the same opening not work on you again.",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: মুমিন একই গর্ত থেকে দুইবার দংশিত হয় না। কাতাদার কথা ছিল, মুমিন আল্লাহর নামেও ধোঁকা খেতে পারে। দুটি কথা পাশাপাশি রাখলে দেখা যায়, তারা দুই আলাদা মুহূর্তের কথা বলছে। কাতাদার কথায় স্বীকার করা হয়েছে, মুমিনের পবিত্র জিনিসকে কাজে লাগিয়ে কেউ তাকে একবার ধোঁকা দিতে পারে। হাদীস যা চায় তা হলো, একই ফাঁক দিয়ে যেন আপনাকে আবার ঘায়েল করা না যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Advice Arrives Under Oath",
+          "bn": "উপদেশ যখন আসে কসমের সাজে"
+        },
+        "p": [
+          {
+            "en": "The measure was given before the oath. In 7:19 they had been told plainly not to approach the tree, and in 7:22 their Lord reminds them of that word and of His warning about the enemy. Advice that asks you to set aside what Allah has said is answered by what He said, however warmly it is offered, whoever offers it, and whatever name it is sworn on.",
+            "bn": "মাপকাঠি কসমের আগেই দেওয়া ছিল। ৭:১৯ আয়াতে তাঁদের পরিষ্কার বলা হয়েছিল, এ গাছের কাছে যেও না। আর ৭:২২ আয়াতে তাঁদের রব সেই কথা এবং দুশমন সম্পর্কে তাঁর সতর্কবাণী মনে করিয়ে দেন। যে উপদেশ আল্লাহর কথা সরিয়ে রাখতে বলে, তার জবাব আল্লাহর কথাতেই আছে। যত দরদ দিয়েই বলা হোক, যে-ই বলুক, আর যে নামেই কসম খাওয়া হোক।"
+          },
+          {
+            "en": "Al-Baghawi's remark also turns back on the reader. If the first false oath by Allah was the Shaytan's, every later false oath walks in his footsteps. Swear by Allah rarely, and only to what is true. And when you give advice, give it as the hadith describes: sincere towards Allah first, even to someone who would rather hear something else.",
+            "bn": "বাগাভীর কথাটা পাঠকের দিকেও ফিরে আসে। আল্লাহর নামে প্রথম মিথ্যা কসম যদি শয়তানের হয়, তবে পরের প্রতিটি মিথ্যা কসম তারই পথ ধরে চলে। আল্লাহর নামে কসম খান কম, আর খান শুধু সত্য কথায়। আর নিজে যখন উপদেশ দেবেন, দেবেন হাদীসে যেমন বলা হয়েছে তেমন করে। সবার আগে আল্লাহর প্রতি আন্তরিক থেকে, শ্রোতা অন্য কিছু শুনতে চাইলেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Listeners, One Liar",
+          "bn": "শ্রোতা দুজন, মিথ্যুক একজন"
+        },
+        "p": [
+          {
+            "en": "Every pronoun in the verse is dual: he swore to the two of them, I am an adviser to the two of you. The oath was sworn to both, and nothing in the verse singles out Hawwa' or lays more on her than on her husband. The liar in the scene is named, and he is the swearer.",
+            "bn": "আয়াতের প্রতিটি সর্বনাম দ্বিবচনে: সে দুজনের কাছে কসম খেল, আমি তোমাদের দুজনের হিতাকাঙ্ক্ষী। কসম খাওয়া হয়েছিল দুজনের কাছেই। হাওয়াকে আলাদা করে ধরার বা স্বামীর চেয়ে বেশি দায় তাঁর উপর চাপানোর কিছুই আয়াতে নেই। দৃশ্যের মিথ্যুকের পরিচয় স্পষ্ট, সে-ই কসমকারী।"
+          },
+          {
+            "en": "The verse describes what the Shaytan said to the first two people in the Garden, and licenses nothing against any living person. It gives no ground for treating everyone who swears by Allah as a liar, for mocking anyone who has been deceived, or for calling anyone today the Shaytan's own. The lie belongs to the swearer, and to him alone.",
+            "bn": "আয়াতটি বর্ণনা করে, জান্নাতে প্রথম দুই মানুষকে শয়তান কী বলেছিল। আজকের কোনো জীবিত মানুষের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আল্লাহর নামে যে-ই কসম খায় তাকে মিথ্যুক ভাবার, ধোঁকা খাওয়া কাউকে নিয়ে উপহাস করার, কিংবা আজ কাউকে শয়তানের লোক বলে দাগানোর কোনো ভিত্তি এখানে নেই। মিথ্যাটা কসমকারীর, শুধু তারই।"
+          }
+        ]
+      }
+    ]
+  },
   "7:23": {
     "sections": [
       {

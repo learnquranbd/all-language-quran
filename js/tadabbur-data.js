@@ -43639,6 +43639,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold the religion whole, as one, and leave the verdict on those who split it to Allah, who will tell each of us what we did.",
     "lessonBn": "দ্বীনকে অখণ্ড এক দ্বীন হিসেবেই ধরে রাখুন, আর যারা তা ভাগ করেছে তাদের ফয়সালা আল্লাহর উপর ছেড়ে দিন। আমরা প্রত্যেকে কী করেছি, তিনিই জানিয়ে দেবেন।"
+  },
+  "7:21": {
+    "reflectionEn": "The whisper had already offered them angelhood and a life without end. Now the speaker adds the heaviest seal he can find: he swears to them by Allah that he is only looking out for them. Five words, and every one of them is a claim about himself. He does not argue that the tree is good; he asks to be trusted. The oath was false, and the name it borrowed was the truest name there is. Advice still reaches us dressed this way, in sincere tones, religious words and a voice that seems to know better. The question the verse leaves is simple. When someone, or something inside me, swears that crossing a line is for my good, do I weigh the oath, or what Allah actually said?",
+    "reflectionBn": "কুমন্ত্রণা আগেই ফেরেশতা হওয়ার আর অনন্ত জীবনের লোভ দেখিয়েছে। এবার বক্তা তার সবচেয়ে ভারী সিলমোহরটা লাগায়। সে আল্লাহর নামে কসম খেয়ে বলে, আমি তো শুধু তোমাদের ভালোই চাই। আয়াতে শব্দ মাত্র পাঁচটি, আর প্রতিটিই নিজের সম্পর্কে তার দাবি। গাছটা যে ভালো, সে প্রমাণ সে দেয় না। সে চায় শুধু বিশ্বাস। কসমটা ছিল মিথ্যা, অথচ যে নাম সে ধার নিল, তার চেয়ে সত্য নাম আর নেই। উপদেশ আজও আমাদের কাছে এই সাজেই আসে: আন্তরিক সুর, দ্বীনের শব্দ, আর এমন গলা যেন সে বেশি জানে। আয়াতটি একটা সহজ প্রশ্ন রেখে যায়। কেউ, কিংবা আমার ভেতরের কোনো কিছু, যখন কসম করে বলে যে এই সীমা পেরোনোতেই আমার ভালো, তখন আমি কোনটা মাপি? কসমটা, নাকি আল্লাহ আসলে যা বলেছেন?",
+    "pointsEn": [
+      "Whose advice do I accept mainly because they sound sincere, seem to know more, or were here before me?",
+      "Has a voice ever used religious language with me to make a line Allah drew look like a loss?",
+      "How easily do I swear by Allah myself, and is every oath I have made one I would want weighed?",
+      "When I am urged towards something, do I check it against what Allah said before I check how kindly it was offered?",
+      "If I have been taken in once, what have I done so that the same route does not work on me twice?"
+    ],
+    "pointsBn": [
+      "কারও উপদেশ আমি কি মূলত এ জন্য মেনে নিই যে তাকে আন্তরিক শোনায়, মনে হয় সে বেশি জানে, কিংবা সে আমার আগে থেকে আছে?",
+      "কোনো কণ্ঠ কি কখনো দ্বীনের ভাষা ব্যবহার করে আল্লাহর টানা কোনো সীমাকে আমার চোখে ক্ষতি বানিয়ে দেখিয়েছে?",
+      "আমি নিজে কত সহজে আল্লাহর নামে কসম খাই? আমার খাওয়া প্রতিটি কসম কি এমন, যা ওজন করা হলে আমি খুশি থাকব?",
+      "কোনো কিছুর দিকে আমাকে ঠেলা হলে আমি আগে কোনটা যাচাই করি: কত দরদ দিয়ে বলা হলো, নাকি আল্লাহ এ বিষয়ে কী বলেছেন?",
+      "একবার যদি ধোঁকা খেয়ে থাকি, একই পথে যেন দ্বিতীয়বার না ঠকি, তার জন্য আমি কী করেছি?"
+    ],
+    "lessonEn": "An oath, a claim of seniority or a sincere tone is not evidence; weigh every piece of advice against what Allah has said, however solemnly it is sworn.",
+    "lessonBn": "কসম, আগে থাকার দাবি বা আন্তরিক সুর কোনোটাই প্রমাণ নয়। যত গম্ভীর কসম খেয়েই বলা হোক, প্রতিটি উপদেশ আল্লাহর কথার সঙ্গে মিলিয়ে দেখুন।"
   }
 };
 
