@@ -3399,6 +3399,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words to Close a Story",
+          "bn": "চার শব্দে এক কাহিনির ইতি"
+        },
+        "p": [
+          {
+            "en": "Fa-kadhdhabuhuma fa-kanu mina l-muhlakin: so they denied the two of them, and were among the destroyed. In Arabic the verse is four words, and it ends a scene that opened three verses earlier. In 23:45 Allah sent Musa and his brother Harun (AS) with His signs and a clear authority; in 23:46 the two reached Pharaoh and his chiefs, who grew arrogant. Those verses have their own pages and are not retold here. This verse gives only what the court did and what became of it.",
+            "bn": "ফাকাযযাবূহুমা ফাকানূ মিনাল মুহলাকীন: তারা দুজনকেই মিথ্যাবাদী বলল, ফলে ধ্বংসপ্রাপ্তদের অন্তর্ভুক্ত হলো। আরবিতে আয়াতটি মাত্র চারটি শব্দের। তিনটি আয়াত আগে যে দৃশ্য শুরু হয়েছিল, এখানে তার শেষ। ২৩:৪৫ আয়াতে আল্লাহ মূসা (আঃ) ও তাঁর ভাই হারূন (আঃ)-কে নিদর্শন আর সুস্পষ্ট প্রমাণ দিয়ে পাঠান। ২৩:৪৬ আয়াতে তাঁরা ফেরাউন ও তার প্রধানদের কাছে পৌঁছান, আর তারা অহংকার করে। ওই দুই আয়াতের আলোচনা আলাদা পাতায় আছে, এখানে আবার বলা হবে না। এ আয়াত শুধু জানায় দরবার কী করল, আর তাদের কী হলো।"
+          },
+          {
+            "en": "The court's reasoning sits in the verse just before, and it is quoted here only as the setting: Should we believe two men like ourselves while their people are for us in servitude? (23:47). That sentence is all argument. What the Qur'an sets after it is not a counter-argument but an outcome. The court needed seven words to explain its refusal; the account of where the refusal led needs four. The answer to a reason that sounded weighty is simply what happened next.",
+            "bn": "দরবারের যুক্তিটা আছে ঠিক আগের আয়াতে। প্রেক্ষাপট বোঝাতে শুধু সেটুকু এখানে তুলে দেওয়া হলো: আমরা কি আমাদেরই মতো দুজন মানুষের প্রতি ঈমান আনব, অথচ তাদের জাতি আমাদের দাসত্ব করে? (২৩:৪৭)। পুরো বাক্যটাই যুক্তি। কুরআন এর পরে কোনো পাল্টা যুক্তি রাখে না, রাখে পরিণতি। নিজেদের অস্বীকারের কারণ বোঝাতে দরবারের লেগেছিল সাতটি শব্দ। সেই অস্বীকার কোথায় গিয়ে ঠেকল, তা বলতে লাগল চারটি। যে যুক্তি তাদের কাছে এত ভারী ছিল, তার জবাব হলো পরে যা ঘটল, শুধু সেটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Brothers Called Liars",
+          "bn": "দুই ভাইকেই মিথ্যাবাদী বলা"
+        },
+        "p": [
+          {
+            "en": "The object of the verb is dual: -huma, the two of them. At-Tabari spells out both sides of the sentence: Pharaoh and his chiefs denied Musa and Harun. The verb is kadhdhaba, from the root k-dh-b, which carries the sense of lying; the Bengali translation used on this site renders it as rejecting them by calling them liars. Harun (AS) is not a bystander here. He was sent with his brother in 23:45, and the denial fell on him in the same word and the same measure.",
+            "bn": "ক্রিয়ার কর্ম এখানে দ্বিবচন: হুমা, তারা দুজন। তাবারী বাক্যের দুই দিকই খুলে বলেন: ফেরাউন ও তার প্রধানেরা মূসা ও হারূনকে মিথ্যাবাদী বলল। ক্রিয়াটি কাযযাবা, ক-য-ব ধাতু থেকে, যার মূলে আছে মিথ্যার অর্থ। এই সাইটে ব্যবহৃত বাংলা অনুবাদে তাই আছে: তারা তাদের দুজনকে মিথ্যে বলে প্রত্যাখ্যান করল। হারূন (আঃ) এখানে পাশে দাঁড়ানো দর্শক নন। ২৩:৪৫ আয়াতে তিনি ভাইয়ের সঙ্গেই প্রেরিত হয়েছিলেন। অস্বীকারও তাঁর উপর এসে পড়ল একই শব্দে, একই মাত্রায়।"
+          },
+          {
+            "en": "Al-Muyassar adds what the denial was about: they denied the two of them in what they had brought, fima ja'a bihi. So the refusal touched the message, the signs and the clear authority of 23:45, and not only two men. The court spoke of two men like ourselves, yet what it was really turning away was the thing those men carried. That is how the refusal kept its dignity in its own eyes: a verdict on a message dressed as an assessment of persons.",
+            "bn": "অস্বীকারটা কোন বিষয়ে ছিল, মুয়াসসার তা যোগ করে: তারা দুজন যা নিয়ে এসেছিলেন, সে বিষয়েই তাঁদের মিথ্যাবাদী বলা হলো। অর্থাৎ প্রত্যাখ্যান শুধু দুজন মানুষের উপর পড়েনি। পড়েছিল ২৩:৪৫ আয়াতের সেই বার্তা, নিদর্শন আর সুস্পষ্ট প্রমাণের উপর। দরবার মুখে বলছিল, এরা তো আমাদের মতোই দুজন মানুষ। কিন্তু আসলে তারা ফিরিয়ে দিচ্ছিল সেই জিনিস, যা ওই দুজন বয়ে এনেছিলেন। নিজের চোখে নিজের মর্যাদা রক্ষার এটাই ছিল কৌশল। বার্তার বিরুদ্ধে রায়কে তারা সাজিয়ে নিয়েছিল মানুষ যাচাইয়ের পোশাকে।"
+          },
+          {
+            "en": "The exact word fa-kadhdhabuhuma occurs in one other place in the Qur'an, 36:14, in the parable of a town to which two messengers were sent: they denied them, so We strengthened them with a third. There the sequel to denying two messengers is a third; here it is the end. The Qur'an does not set the two verses side by side, and no commentator fetched for this verse does either. They are noted together here only as a reader's observation, and the last section returns to it.",
+            "bn": "ফাকাযযাবূহুমা শব্দটি হুবহু কুরআনের আর মাত্র এক জায়গায় আছে, ৩৬:১৪ আয়াতে। সেখানে এক জনপদের দৃষ্টান্ত, যেখানে দুজন রসূল পাঠানো হয়েছিল। তারা দুজনকে মিথ্যাবাদী বলল, তখন আল্লাহ তৃতীয় একজন দিয়ে তাঁদের শক্তি বাড়ালেন। সেখানে দুই রসূলকে অস্বীকারের পরে এল তৃতীয় রসূল। এখানে এল সমাপ্তি। কুরআন নিজে আয়াত দুটিকে পাশাপাশি রাখেনি, এ আয়াতের জন্য আনা কোনো তাফসীরও রাখেনি। এখানে কেবল পাঠকের একটি পর্যবেক্ষণ হিসেবে দুটিকে একসঙ্গে উল্লেখ করা হলো। শেষ অংশে কথাটায় আবার ফেরা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mentality Seen Before",
+          "bn": "আগেও দেখা এক মানসিকতা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, in the abridged English commentary on 23:45 to 23:49, gives the reason for the refusal. Pharaoh and his people were too arrogant to follow the brothers \"because they were human beings, just as previous nations had denied the Message of the human Messengers.\" Then: \"They were of a similar mentality, so Allah destroyed Fir'awn and his chiefs.\" The \"so\" in his sentence does the joining. It runs from the reasoning of 23:47 straight into the end that 23:48 reports.",
+            "bn": "২৩:৪৫ থেকে ২৩:৪৯ আয়াতের সংক্ষিপ্ত ইংরেজি তাফসীরে ইবন কাসীর অস্বীকারের কারণ বলে দেন। ফেরাউন আর তার লোকেরা অহংকারবশে দুই ভাইয়ের অনুসরণ করেনি, কারণ তাঁরা মানুষ ছিলেন। আগের জাতিগুলোও ঠিক এভাবেই মানুষ রসূলদের বার্তা অস্বীকার করেছিল। তারপর তিনি লেখেন: তাদের মানসিকতা ছিল একই রকম, তাই আল্লাহ ফেরাউন ও তার প্রধানদের ধ্বংস করলেন। তাঁর বাক্যের এই 'তাই' শব্দটিই জোড়া লাগায়। ২৩:৪৭ আয়াতের যুক্তি থেকে সোজা চলে যায় ২৩:৪৮ আয়াতে বর্ণিত পরিণতিতে।"
+          },
+          {
+            "en": "The surah has already shown that mentality at work. In 23:33 the chiefs of an earlier people said of their messenger: This is not but a man like yourselves; he eats of that from which you eat and drinks of what you drink. The page on 23:46 treats Ibn Kathir's remark more fully. Here it is enough to see that 23:48 closes this story the way the surah's earlier stories closed: a new court and a new pair of messengers, the old objection, and the old end.",
+            "bn": "এই মানসিকতা সূরাটি আগেই দেখিয়েছে। ২৩:৩৩ আয়াতে আগের এক জাতির প্রধানেরা তাদের রসূল সম্পর্কে বলেছিল: সে তো তোমাদের মতো মানুষ ছাড়া কিছু নয়, তোমরা যা খাও সেও তা খায়, তোমরা যা পান কর সেও তা পান করে। ইবন কাসীরের মন্তব্যটি ২৩:৪৬ আয়াতের পাতায় আরও বিস্তারিত আলোচিত হয়েছে। এখানে এটুকু দেখাই যথেষ্ট যে সূরার আগের কাহিনিগুলো যেভাবে শেষ হয়েছিল, ২৩:৪৮ এই কাহিনিকেও সেভাবে শেষ করে। দরবার নতুন, রসূলের জুটিও নতুন, কিন্তু আপত্তি সেই পুরোনো, পরিণতিও সেই পুরোনো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Entered Into an Older List",
+          "bn": "পুরোনো তালিকায় নতুন নাম"
+        },
+        "p": [
+          {
+            "en": "Mina l-muhlakin: of the destroyed, among them. The verse does not say only that they were destroyed, a sentence about them alone. It says they came to be part of a company. At-Tabari draws that company out: they were among those whom Allah destroyed, \"as He destroyed the nations before them for their denying their messengers.\" In his gloss Pharaoh's court does not receive a fate of its own. It joins a line that was already long when the court arrived at its end.",
+            "bn": "মিনাল মুহলাকীন: ধ্বংসপ্রাপ্তদের মধ্য থেকে, তাদেরই একজন। আয়াতটি শুধু এটুকু বলে না যে তারা ধ্বংস হলো, যা কেবল তাদের নিয়েই একটি বাক্য হতো। বলে, তারা একটি দলের অংশ হয়ে গেল। দলটি কারা, তাবারী তা স্পষ্ট করেন: তারা তাদের অন্তর্ভুক্ত হলো, যাদের আল্লাহ ধ্বংস করেছেন, যেমন তিনি তাদের আগের জাতিগুলোকে ধ্বংস করেছিলেন রসূলদের মিথ্যাবাদী বলার কারণে। তাবারীর ব্যাখ্যায় ফেরাউনের দরবার আলাদা কোনো পরিণতি পায় না। তারা এমন এক সারিতে গিয়ে দাঁড়ায়, যা তাদের শেষের দিনেও আগে থেকেই দীর্ঘ ছিল।"
+          },
+          {
+            "en": "That line is drawn a few verses earlier, in 23:44: every time there came to a nation its messenger, they denied him, so We made them follow one another and made them narrations. That verse will have its own page; here it serves as the frame, and 23:48 is its pattern applied to one named court. Elsewhere the Qur'an names the same company: each was seized for his sin, and among them were those whom We drowned; and Allah would not have wronged them, but they were wronging themselves (29:40).",
+            "bn": "সেই সারির ছবি আঁকা আছে কয়েক আয়াত আগে, ২৩:৪৪ আয়াতে: যখনই কোনো জাতির কাছে তার রসূল এসেছে, তারা তাঁকে মিথ্যাবাদী বলেছে। ফলে আল্লাহ তাদের একের পর এক ধ্বংসের পথে পাঠিয়েছেন আর তাদের বানিয়ে দিয়েছেন কাহিনি। ওই আয়াতের আলোচনা আলাদা পাতায় আসবে। এখানে সেটি কাঠামো, আর ২৩:৪৮ সেই ছকেরই প্রয়োগ, নির্দিষ্ট একটি দরবারের উপর। অন্যত্র কুরআন এই দলের কথা আরও খোলাখুলি বলে: প্রত্যেককে তার গুনাহের জন্য পাকড়াও করা হয়েছিল, তাদের কাউকে ডুবিয়ে দেওয়া হয়েছিল। আল্লাহ তাদের উপর জুলুম করেননি, তারাই নিজেদের উপর জুলুম করছিল (২৯:৪০)।"
+          },
+          {
+            "en": "Al-muhlakin is a passive participle of ahlaka, to destroy, from the root h-l-k. The verse leaves the one who destroyed unstated; at-Tabari supplies Him: those whom Allah destroyed. Elsewhere in the Qur'an the same sequence is told in the active voice, of another people: And they denied him, so We destroyed them (26:139). This plural, al-muhlakin, occurs nowhere else in the Qur'an. Here the destroyed are named by what was done to them, as members of a class.",
+            "bn": "মুহলাক হলো আহলাকা, অর্থাৎ ধ্বংস করা, ক্রিয়ার কর্মবাচ্য বিশেষণ, ধাতু হ-ল-ক। কে ধ্বংস করলেন, আয়াত তা উল্লেখ করেনি। তাবারী তা জুড়ে দেন: যাদের আল্লাহ ধ্বংস করেছেন। কুরআনের অন্য এক জায়গায় আরেক জাতির বেলায় একই ক্রম বলা হয়েছে কর্তৃবাচ্যে: তারা তাঁকে মিথ্যাবাদী বলল, ফলে আমি তাদের ধ্বংস করলাম (২৬:১৩৯)। আল মুহলাকীন বহুবচনটি কুরআনে আর কোথাও নেই। এখানে ধ্বংসপ্রাপ্তদের পরিচয় দেওয়া হয়েছে তাদের সঙ্গে যা করা হয়েছে তা দিয়ে, একটি শ্রেণির সদস্য হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drowned in a Single Day",
+          "bn": "এক দিনেই সাগরের গ্রাসে"
+        },
+        "p": [
+          {
+            "en": "The verse does not say how they were destroyed. The commentators fetched for it agree on the manner, and there is no disagreement to report. Al-Muyassar: they were among those destroyed by drowning in the sea. Al-Qurtubi's whole comment on the verse is that same phrase, by drowning in the sea. Al-Baghawi says it in one word, bil-gharaq, by drowning. None of them treats the means as uncertain, and none offers an alternative to it.",
+            "bn": "কীভাবে তারা ধ্বংস হলো, আয়াত তা বলে না। এ আয়াতের জন্য আনা তাফসীরগুলো পদ্ধতির ব্যাপারে একমত, কোনো মতভেদ উল্লেখ করার নেই। মুয়াসসার বলে: সাগরে ডুবে তারা ধ্বংসপ্রাপ্তদের দলে গেল। এ আয়াতে কুরতুবীর পুরো মন্তব্য ওই একটি কথাই: অর্থাৎ সাগরে ডুবে। বাগাভী বলেন এক শব্দে: বিল গারাক, ডুবিয়ে। তাঁদের কেউ পদ্ধতিটাকে অনিশ্চিত বলেননি, কেউ বিকল্প কিছুও বলেননি।"
+          },
+          {
+            "en": "Two of them add a detail each. As-Sa'di: in the drowning in the sea, wa-banu isra'ila yanzurun, while the Children of Israel were looking on. Ibn Kathir, in his Arabic tafsir: Allah destroyed Pharaoh and his chiefs and drowned them in a single day, all of them; his abridged English commentary repeats it as \"drowning them all in one day.\" As-Sa'di's phrase is close to the wording of 2:50, where Allah reminds the Children of Israel that He drowned the people of Pharaoh while you were looking on.",
+            "bn": "দুজন আরও একটি করে তথ্য যোগ করেন। সা'দী বলেন: সাগরে ডুবিয়ে, আর বনী ইসরাঈল তা চেয়ে চেয়ে দেখছিল। ইবন কাসীর তাঁর আরবি তাফসীরে বলেন: আল্লাহ ফেরাউন ও তার প্রধানদের ধ্বংস করলেন, সবাইকে ডুবিয়ে দিলেন একই দিনে। তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরেও একই কথা: এক দিনেই সবাইকে ডুবিয়ে। সা'দীর কথাটি ২:৫০ আয়াতের ভাষার খুব কাছাকাছি। সেখানে আল্লাহ বনী ইসরাঈলকে মনে করিয়ে দেন, তিনি ফেরাউনের লোকদের ডুবিয়েছিলেন আর তারা তা চেয়ে চেয়ে দেখছিল।"
+          },
+          {
+            "en": "The drowning itself is told in other surahs and belongs to their pages: the sea covering Pharaoh's army (20:78), the others drowned once the sea had parted (26:63 and 26:66), Pharaoh and those with him drowned all together (17:103), and his words as the water overtook him (10:90). This surah does not retell any of it. In al-Mu'minun the whole event is held in a single participle, and that participle names a class, not a scene. The detail is elsewhere; here what matters is the company they joined.",
+            "bn": "ডুবে যাওয়ার ঘটনা বলা আছে অন্য সূরাগুলোতে, আর সেগুলোর আলোচনা সেখানকার পাতায়। সমুদ্র ফেরাউনের বাহিনীকে ঢেকে ফেলল (২০:৭৮)। সাগর দুভাগ হওয়ার পর অপর দলকে ডুবিয়ে দেওয়া হলো (২৬:৬৩ ও ২৬:৬৬)। ফেরাউন ও তার সঙ্গীদের সবাইকে একসঙ্গে ডোবানো হলো (১৭:১০৩)। পানি তাকে ধরে ফেলার মুহূর্তে সে কী বলেছিল, তাও আছে (১০:৯০)। এ সূরা তার কিছুই আবার বলে না। সূরা মুমিনূনে পুরো ঘটনাটি ধরা আছে একটিমাত্র শব্দে। সে শব্দ কোনো দৃশ্য আঁকে না, একটি শ্রেণির নাম বলে। খুঁটিনাটি অন্যত্র। এখানে আসল কথা, তারা কোন দলে গিয়ে মিশল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Messengers First, Then the End",
+          "bn": "আগে রসূল, তারপর পরিণতি"
+        },
+        "p": [
+          {
+            "en": "The order inside the verse is worth holding on to: the denial comes first, and the destruction follows it. Nothing in this passage falls on a people who were never told. Two messengers came with signs and a clear authority, and the court heard them before it answered. The Qur'an states the rule in general terms elsewhere: And never would We punish until We sent a messenger (17:15); and never would your Lord have destroyed the cities until He had sent to their mother city a messenger reciting to them Our verses (28:59).",
+            "bn": "আয়াতের ভেতরের ক্রমটা মনে রাখার মতো। আগে অস্বীকার, তারপর ধ্বংস। এই অংশে এমন কোনো জাতির উপর শাস্তি নামেনি, যাদের কাছে কখনো বার্তা পৌঁছায়নি। দুজন রসূল নিদর্শন আর সুস্পষ্ট প্রমাণ নিয়ে এসেছিলেন। দরবার জবাব দেওয়ার আগে তাঁদের কথা শুনেছিল। কুরআন অন্যত্র এ নিয়মটি সাধারণভাবে বলে দিয়েছে: রসূল না পাঠানো পর্যন্ত আমি শাস্তি দিই না (১৭:১৫)। আর আপনার রব জনপদগুলো ধ্বংস করেন না, যতক্ষণ না সেগুলোর কেন্দ্রীয় নগরে এমন রসূল পাঠান, যিনি তাদের আমার আয়াত পড়ে শোনান (২৮:৫৯)।"
+          },
+          {
+            "en": "What came after the water is the next verse, 23:49: And We certainly gave Moses the Scripture that perhaps they would be guided. That verse is not discussed here. Ibn Kathir reads the order as meaningful: Allah revealed the Torah to Musa, with its rulings, commands and prohibitions, \"after He had destroyed Fir'awn and the Egyptians.\" He adds a broader view, citing 28:43: after the Torah, Allah did not destroy a nation with an overwhelming calamity, and commanded the believers instead to fight the disbelievers. That is his reading, and the page on 23:45 sets it out.",
+            "bn": "পানির পরে কী এল, তা আছে পরের আয়াতে, ২৩:৪৯: আমি মূসাকে কিতাব দিয়েছিলাম, যাতে তারা সঠিক পথ পায়। সে আয়াতের আলোচনা এখানে নয়। ইবন কাসীর এই ক্রমকে অর্থবহ মনে করেন। তাঁর ভাষায়, আল্লাহ মূসা (আঃ)-কে বিধান, আদেশ আর নিষেধসহ তাওরাত দিলেন ফেরাউন ও মিসরবাসীদের ধ্বংস করার পরে। তিনি আরও বড় একটি মত যোগ করেন, ২৮:৪৩ আয়াত উদ্ধৃত করে: তাওরাতের পরে আল্লাহ আর কোনো জাতিকে সর্বগ্রাসী বিপর্যয়ে ধ্বংস করেননি, বরং মুমিনদের কাফিরদের বিরুদ্ধে লড়াইয়ের আদেশ দিয়েছেন। এটি তাঁর ব্যাখ্যা, আর ২৩:৪৫ আয়াতের পাতায় তা বিস্তারিত আছে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none is offered here. Nor do they report any occasion of revelation for it; the verse is read from its place, as the closing line of the account that began at 23:45. That place does the explaining: it answers the court's question in 23:47 with an outcome, and it hands the story on to the Book given to Musa in 23:49.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হয়নি। এর নাযিলের কোনো উপলক্ষও তারা উল্লেখ করেনি। আয়াতটি পড়তে হয় তার অবস্থান থেকে, ২৩:৪৫ আয়াতে শুরু হওয়া বর্ণনার শেষ বাক্য হিসেবে। অবস্থানটিই ব্যাখ্যার কাজ করে। ২৩:৪৭ আয়াতে দরবারের প্রশ্নের জবাব দেয় পরিণতি দিয়ে, আর কাহিনিটিকে এগিয়ে দেয় ২৩:৪৯ আয়াতে মূসা (আঃ)-কে দেওয়া কিতাবের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pharaoh's Name Stays His Own",
+          "bn": "ফেরাউনের নাম তারই থাক"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: one ruler and his chiefs, long gone, who were brought two messengers and clear signs, denied them, and were destroyed by Allah. It licenses nothing against any living ruler, state, people or community. To call a present-day opponent Pharaoh, or his supporters Pharaoh's chiefs, and then to read their ruin into this verse, borrows a judgement that Allah alone made, on a case that He alone saw whole, for a quarrel the verse never judged.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: বহু আগে বিগত একজন শাসক আর তার প্রধানেরা। তাদের কাছে দুজন রসূল আর সুস্পষ্ট নিদর্শন এসেছিল, তারা অস্বীকার করেছিল, আর আল্লাহ তাদের ধ্বংস করেছিলেন। জীবিত কোনো শাসক, রাষ্ট্র, জাতি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজকের কোনো প্রতিপক্ষকে ফেরাউন বলা, তার সমর্থকদের ফেরাউনের দরবার বলা, তারপর এ আয়াতে তাদের ধ্বংস খুঁজে নেওয়া মানে আল্লাহর একার রায় ধার করা। সে মামলার পুরোটা তিনি একাই দেখেছেন। আর যে বিবাদের বিচার এ আয়াত কখনো করেনি, সেই বিবাদে তাঁর রায় খরচ করা হয়।"
+          },
+          {
+            "en": "Nor does the verse make any reader the agent of its outcome. The destroying is Allah's act: at-Tabari names Him where the verse leaves the agent unstated, and in as-Sa'di's gloss the Children of Israel only looked on. Musa and Harun (AS) are not shown bringing ruin on anyone; they are shown being denied. Whatever a reader takes from these four words, it is not permission to harm a person or a people, and not a sentence to pass on anyone still alive.",
+            "bn": "আয়াতের পরিণতি কার্যকর করার দায়িত্বও কোনো পাঠককে দেওয়া হয়নি। ধ্বংস করা আল্লাহর কাজ। আয়াতে কর্তার উল্লেখ নেই, তাবারী সেখানে আল্লাহর নাম বসিয়ে দেন। আর সা'দীর ব্যাখ্যায় বনী ইসরাঈল শুধু চেয়ে চেয়ে দেখছিল। মূসা ও হারূন (আঃ)-কে এখানে কারও উপর ধ্বংস ডেকে আনতে দেখানো হয়নি, দেখানো হয়েছে তাঁদের অস্বীকৃত হতে। এই চারটি শব্দ থেকে পাঠক যা-ই নিন, তা কোনো মানুষ বা জাতির ক্ষতি করার অনুমতি নয়। জীবিত কারও উপর রায় ঘোষণার সনদও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading the List From Inside",
+          "bn": "তালিকাটা ভেতর থেকে পড়া"
+        },
+        "p": [
+          {
+            "en": "The verse's proper use is inward. The court did not see itself as one more case of an old pattern. It had reasons, particular to its own situation: these were two men like us, and their people served us. A refusal always feels original from the inside. The verse looks at it from outside and files it in a list. So the question it leaves is a personal one: where am I giving reasons, sound to me, for dismissing a truth because of who brought it?",
+            "bn": "আয়াতের আসল ব্যবহার নিজের ভেতরে। দরবার নিজেকে কোনো পুরোনো ছকের আরেকটি উদাহরণ ভাবেনি। তাদের যুক্তি ছিল, নিজেদের অবস্থার সঙ্গে মানানসই যুক্তি: এরা তো আমাদের মতোই দুজন মানুষ, আর এদের জাতি আমাদের সেবা করে। ভেতর থেকে দেখলে প্রতিটি অস্বীকারই নতুন আর আলাদা মনে হয়। আয়াত সেটাকে দেখে বাইরে থেকে, আর একটি তালিকায় তুলে রাখে। তাই আয়াত যে প্রশ্ন রেখে যায়, তা একান্ত ব্যক্তিগত। কোথায় আমি নিজের কাছে মজবুত মনে হওয়া যুক্তি দিয়ে একটি সত্যকে সরিয়ে দিচ্ছি, শুধু এ কারণে যে সেটা কে এনেছে, তা আমার পছন্দ নয়?"
+          },
+          {
+            "en": "The record also leaves room, and that is the observation from earlier. In 36:14 the same word, fa-kadhdhabuhuma, is followed by a third messenger, not by an end. In Pharaoh's own story, other surahs list the signs sent upon his people before the sea (7:133). These four words compress all of that into a single step. For someone still reading, the refusal has not yet hardened into a category. The space between hearing and the end is where the verse finds its reader, and there the outcome is still open.",
+            "bn": "কুরআনের বর্ণনায় সুযোগের জায়গাও আছে, আর আগের সেই পর্যবেক্ষণের কথা এখানেই। ৩৬:১৪ আয়াতে একই শব্দ ফাকাযযাবূহুমা, কিন্তু তার পরে আসে তৃতীয় রসূল, সমাপ্তি নয়। ফেরাউনের কাহিনিতেও অন্য সূরা জানায়, সাগরের আগে তার জাতির উপর একের পর এক নিদর্শন পাঠানো হয়েছিল (৭:১৩৩)। এই চারটি শব্দ সব কিছুকে এক ধাপে গুটিয়ে আনে। যিনি এখনো পড়ছেন, তাঁর অস্বীকার এখনো কোনো শ্রেণির নাম হয়ে যায়নি। শোনা আর পরিণতির মাঝখানের সময়টুকুতেই আয়াত তার পাঠককে খুঁজে পায়। আর সেখানে পরিণতি এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "23:50": {
     "sections": [
       {

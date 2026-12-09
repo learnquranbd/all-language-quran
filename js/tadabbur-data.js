@@ -49151,6 +49151,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Regret that comes in time can still turn you back; regret that comes with the reckoning cannot. Heed the warning during your little while, and wish that end on no one.",
     "lessonBn": "সময়মতো আসা আফসোস এখনো আপনাকে ফিরিয়ে আনতে পারে, কিন্তু হিসাবের সঙ্গে আসা আফসোস পারে না। নিজের অল্প সময়ের মধ্যেই সতর্কবাণীতে কান দিন, আর ওই পরিণতি কারও জন্য কামনা করবেন না।"
+  },
+  "23:48": {
+    "reflectionEn": "Four Arabic words close a long confrontation: so they denied the two of them, and were among the destroyed. The court had its reason ready in the verse before: shall we believe two men like ourselves, while their people serve us? To them it sounded weighty. Here it takes up no space at all; only the denial and its end remain. Even their end is not given to them as their own. They were among the destroyed, one more entry in a list that was long before they joined it. A refusal always feels original to the one making it. Seen from outside, it is a pattern with a known ending. Where am I calling a truth false only because of who brought it to me?",
+    "reflectionBn": "চারটি আরবি শব্দে দীর্ঘ এক মুখোমুখি লড়াইয়ের ইতি: তারা দুজনকেই মিথ্যাবাদী বলল, আর ধ্বংসপ্রাপ্তদের দলে মিশে গেল। আগের আয়াতেই দরবারের যুক্তি তৈরি ছিল: আমাদেরই মতো দুজন মানুষের কথা মানব, অথচ তাদের জাতি আমাদের সেবা করে? তাদের কানে যুক্তিটা ভারী শোনাত। এখানে সেটার কোনো জায়গাই নেই। রয়ে গেছে শুধু অস্বীকার আর তার পরিণতি। পরিণতিটাও তাদের একান্ত নিজের নয়। তারা ধ্বংসপ্রাপ্তদের একজন, এমন এক তালিকার নতুন নাম, যা তাদের আসার অনেক আগেই লম্বা হয়ে ছিল। যে অস্বীকার করে, তার কাছে নিজের অস্বীকারটা সবসময় নতুন আর আলাদা মনে হয়। বাইরে থেকে দেখলে সেটা পুরোনো এক ছক, যার শেষটা জানা। কোন সত্যকে আমি মিথ্যা বলছি শুধু এ কারণে যে সেটা কে এনেছে, তা আমার পছন্দ নয়?",
+    "pointsEn": [
+      "Whose advice have I waved away lately because of who they are, rather than because of what they actually said?",
+      "Which reason for refusing a truth sounds weighty to me today that might, in the end, turn out to be no reason at all?",
+      "Which of my refusals feel personal and new to me, yet follow a pattern I have watched end badly for others?",
+      "When I read of a people destroyed, do I look first for someone else who fits the story, or at myself?",
+      "Is there anyone I count as beneath me from whom I would find it hard to accept the truth?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কার পরামর্শ আমি উড়িয়ে দিয়েছি, সে আসলে কী বলেছে তা দেখে নয়, বরং সে কে তা দেখে?",
+      "সত্য না মানার কোন অজুহাত আজ আমার কাছে খুব ওজনদার মনে হয়, অথচ শেষ পর্যন্ত হয়তো তা কোনো অজুহাতই থাকবে না?",
+      "আমার কোন অস্বীকারগুলো আমার কাছে একান্ত নিজের আর নতুন মনে হয়, অথচ সেগুলো এমন এক ছক মেনে চলে, যার মন্দ পরিণতি আমি অন্যদের বেলায় দেখেছি?",
+      "কোনো জাতির ধ্বংসের কথা পড়লে আমি কি প্রথমে খুঁজি গল্পটা কার সঙ্গে মেলে, নাকি নিজের দিকে তাকাই?",
+      "এমন কেউ কি আছে, যাকে আমি নিজের চেয়ে ছোট ভাবি বলে তার মুখ থেকে সত্য মেনে নেওয়া আমার কাছে কঠিন হবে?"
+    ],
+    "lessonEn": "Do not reject a truth because of who brings it; a refusal that feels personal follows an old pattern, and the Qur'an has already recorded where it ends.",
+    "lessonBn": "কে এনেছে তা দেখে সত্যকে ফিরিয়ে দেবেন না। যে অস্বীকার একান্ত নিজের মনে হয়, তা আসলে পুরোনো এক ছক, আর কুরআন আগেই লিখে রেখেছে সেই ছকের শেষ কোথায়।"
   }
 };
 
