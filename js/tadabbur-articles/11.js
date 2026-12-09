@@ -3227,6 +3227,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "Laughter Beside an Unfinished Ship",
+          "bn": "অসমাপ্ত নৌকার পাশে হাসি"
+        },
+        "p": [
+          {
+            "en": "The ship is going up on dry land, and whenever a group of the chiefs of his people walks past, they laugh at him. That is 11:38, and it ends with Nuh (AS) beginning a reply: if you mock us, then we mock you just as you mock. Verse 39 is the rest of that reply, ten Arabic words: fa-sawfa ta'lamuna man ya'tihi 'adhabun yukhzihi wa yahillu 'alayhi 'adhabun muqim. So you will come to know who it is that a punishment comes to which disgraces him, and on whom a lasting punishment settles.",
+            "bn": "শুকনো মাটিতে নৌকা তৈরি হচ্ছে। তাঁর জাতির নেতাদের কোনো দল যখনই পাশ দিয়ে যায়, তাঁকে নিয়ে হাসে। এ হলো ১১:৩৮। আয়াতটির শেষে নূহ (আঃ) জবাব দিতে শুরু করেন: তোমরা যদি আমাদের নিয়ে ঠাট্টা কর, আমরাও তোমাদের নিয়ে ঠাট্টা করব, যেমন তোমরা করছ। ৩৯ নম্বর আয়াত সেই জবাবেরই বাকি অংশ, আরবিতে দশটি শব্দ: ফাসাওফা তা'লামূনা মাঁই ইয়া'তীহি আযাবুঁই ইউখযীহি ওয়া ইয়াহিল্লু আলাইহি আযাবুম মুকীম। অর্থাৎ তোমরা শীঘ্রই জানবে, কার কাছে এমন শাস্তি আসে যা তাকে লাঞ্ছিত করে, আর কার উপর স্থায়ী শাস্তি নেমে আসে।"
+          },
+          {
+            "en": "At-Tabari reads the sentence as Nuh speaking straight to his people: you will know, O people, when the command of Allah comes, who it is that is destroyed. Al-Qurtubi gives the opening clause a one-word label, tahdid, a threat. The English abridgement of Ibn Kathir says the chiefs teased him and rejected his warning that they would drown, and it calls his answer to them a severe threat and a serious warning. In all three, the verse is a warning about an outcome.",
+            "bn": "তাবারী বাক্যটিকে পড়েন জাতির প্রতি নূহের সরাসরি সম্বোধন হিসেবে: হে লোকসকল, আল্লাহর হুকুম যখন আসবে, তখন জানবে ধ্বংস হলো কে। কুরতুবী প্রথম অংশটির গায়ে এক শব্দের পরিচয় লাগিয়ে দেন: তাহদীদ, অর্থাৎ হুমকি। ইবন কাসীরের ইংরেজি সংক্ষেপ বলে, নেতারা তাঁকে উত্ত্যক্ত করত আর ডুবে মরার সতর্কবাণী অস্বীকার করত। তাদের প্রতি তাঁর জবাবকে সেখানে বলা হয়েছে কঠোর হুমকি ও গুরুতর সতর্কবাণী। তিনটি পাঠেই আয়াতটি এক পরিণতির বিষয়ে সাবধানবাণী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering Ridicule Without Ridiculing",
+          "bn": "ঠাট্টার জবাব, ঠাট্টা ছাড়াই"
+        },
+        "p": [
+          {
+            "en": "The words just before this verse can trouble a careful reader: did a prophet promise to mock in return? Ma'arif al-Qur'an, which treats 11:38 and 11:39 together, raises exactly this. In reality, it says, ridicule is contrary to the spiritual station of prophets, and it is not permissible for anyone at all; it is haram. It cites 49:11, where believers are told that no people should mock another people, who may be better than they are. So it will not read 11:38 as a prophet's licence to ridicule.",
+            "bn": "এ আয়াতের ঠিক আগের কথাগুলো মনোযোগী পাঠককে খটকায় ফেলতে পারে। একজন নবী কি পাল্টা ঠাট্টার কথা দিলেন? মাআরিফুল কুরআন ১১:৩৮ ও ১১:৩৯ একসঙ্গে আলোচনা করে, আর ঠিক এ প্রশ্নটাই তোলে। তার কথায়, ঠাট্টা-বিদ্রূপ নবীদের আধ্যাত্মিক মর্যাদার পরিপন্থী। আসলে কারও জন্যই তা জায়েয নয়, তা হারাম। দলিল হিসেবে আনে ৪৯:১১, যেখানে মুমিনদের বলা হয়েছে, কোনো সম্প্রদায় যেন অন্য সম্প্রদায়কে উপহাস না করে, হতে পারে তারা এদের চেয়ে উত্তম। তাই ১১:৩৮-কে সে কোনো নবীর পক্ষ থেকে উপহাসের অনুমতি হিসেবে পড়ে না।"
+          },
+          {
+            "en": "Its reading is that the mocking named there is a pragmatic response to their mockery, and it spells out the sense: when you are seized by the punishment, we shall be telling you that this was the outcome of your mockery. Conditions would change, it says, and events would unfold so that they themselves became the cause of their being laughed at. Then it points forward: this is what verse 39 goes on to say, that they would soon know whom the humbling punishment would reach.",
+            "bn": "তার ব্যাখ্যায়, সেখানে যে ঠাট্টার কথা এসেছে তা তাদের ঠাট্টার একটা বাস্তব জবাব মাত্র। অর্থটাও সে খুলে বলে: শাস্তি যখন তোমাদের পাকড়াও করবে, আমরা তখন তোমাদের বলব, এ তোমাদের ঠাট্টারই পরিণাম। অবস্থা বদলে যাবে, ঘটনা এমনভাবে গড়াবে যে তারা নিজেরাই হাসির পাত্র হওয়ার কারণ হয়ে দাঁড়াবে। তারপর সে সামনের দিকে ইশারা করে: ৩৯ নম্বর আয়াত ঠিক এ কথাই বলে, তারা শীঘ্রই জানবে লাঞ্ছনার শাস্তি কার কাছে পৌঁছায়।"
+          },
+          {
+            "en": "Read that way, the weight of the reply sits in its second half. What follows we mock you is not a counter-insult about their wealth, their looks or their wits. It is a sentence about an ending, and it leaves the naming of who is disgraced to that ending. The reply is hard, and the abridged Ibn Kathir calls it a severe threat. But its edge is an outcome that Allah brings about, not a joke made at anyone's expense on the building ground.",
+            "bn": "এভাবে পড়লে জবাবের ভার পড়ে তার দ্বিতীয় অর্ধেকে। 'আমরাও ঠাট্টা করব' কথাটির পরে যা আসে, তা তাদের সম্পদ, চেহারা বা বুদ্ধি নিয়ে কোনো পাল্টা খোঁচা নয়। সেটা এক পরিণতির কথা, আর কে লাঞ্ছিত হবে, সে নাম ঘোষণার ভার পরিণতির উপরই ছাড়া। জবাবটা কঠিন, ইবন কাসীরের সংক্ষেপ একে কঠোর হুমকিই বলে। কিন্তু এর ধার আসে আল্লাহর ঘটানো এক পরিণাম থেকে, নৌকা বানানোর মাঠে কাউকে নিয়ে করা রসিকতা থেকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom, or Which of Us",
+          "bn": "‘যে’, নাকি ‘কে’"
+        },
+        "p": [
+          {
+            "en": "The small word man carries most of the grammar. Al-Qurtubi gives three ways to take it. In his own statement it is joined to sawfa ta'lamun as the object the verb reaches: you will know whom the punishment comes to. He then allows that it may be a question: which of us will the punishment come to? And he reports, with it is said, a third: man heads its own clause as a subject, ya'tihi is its predicate, and yukhzihi describes the punishment.",
+            "bn": "ছোট্ট শব্দ মান-এর উপরই বাক্যের ব্যাকরণের বেশির ভাগ ভার। কুরতুবী একে বোঝার তিনটি পথ দেখান। নিজের বক্তব্যে তিনি একে সাওফা তা'লামূন-এর সঙ্গে জুড়ে দেন, ক্রিয়াটির কর্ম হিসেবে: তোমরা জানবে, শাস্তি যার কাছে আসে তাকে। এরপর বলেন, এটা প্রশ্নবোধকও হতে পারে: আমাদের মধ্যে কার কাছে শাস্তি আসবে? তৃতীয় মতটি তিনি আনেন 'বলা হয়' দিয়ে: মান নিজের বাক্যের শুরুতে উদ্দেশ্য, ইয়া'তীহি তার বিধেয়, আর ইউখযীহি শাস্তির বিশেষণ।"
+          },
+          {
+            "en": "The other commentaries take a side simply by how they paraphrase. At-Tabari writes al-ladhi, the one who: the one whom the punishment of Allah reaches, from among us and you. Al-Muyassar turns it into a question and ends it with a question mark. As-Sa'di adds two words after the verse: us or you. Al-Qurtubi also records how the future word was said: al-Kisa'i reported saw ta'lamun from some people of the Hijaz, the Kufans reported saf, and the Basrans knew only sawfa and sa-, two dialects, neither taken from the other.",
+            "bn": "বাকি তাফসীরগুলো কোন পথ নিল, তা বোঝা যায় তাদের ব্যাখ্যার ভাষা থেকেই। তাবারী লেখেন আল্লাযী, অর্থাৎ যে: আমাদের ও তোমাদের মধ্যে যার কাছে আল্লাহর শাস্তি পৌঁছায়। মুয়াসসার একে প্রশ্ন বানিয়ে শেষে প্রশ্নবোধক চিহ্ন বসায়। সা'দী আয়াতের পরে দুটো শব্দ যোগ করেন: আমরা, নাকি তোমরা। ভবিষ্যৎবাচক শব্দটি লোকে কীভাবে বলত, তা-ও কুরতুবী লিখে রাখেন। কিসাঈ বর্ণনা করেন, হিজাজের কিছু লোক বলত সাও তা'লামূন। কূফার আলিমরা বর্ণনা করেন সাফ। আর বসরার আলিমরা চিনতেন শুধু সাওফা ও সা-, দুটি আলাদা উপভাষা, একটি অন্যটি থেকে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Disgrace Felt in This World",
+          "bn": "দুনিয়াতেই লাঞ্ছনা"
+        },
+        "p": [
+          {
+            "en": "The first punishment is described by what it does to its target: yukhzihi, it disgraces him. The commentators gloss it with words of lowering. Al-Baghawi has yuhinuhu, it humiliates him. At-Tabari doubles it: yuhinuhu wa yudhilluhu, it humiliates him and abases him. Ibn Kathir places it: it humiliates him in this world. Al-Muyassar says the same in a fuller sentence: the one to whom the punishment of Allah comes in this world, a punishment that humiliates him. The English abridgement of Ibn Kathir has humiliate him in this life.",
+            "bn": "প্রথম শাস্তির পরিচয় দেওয়া হয়েছে সে যার উপর পড়ে তার সঙ্গে কী করে তা দিয়ে: ইউখযীহি, তাকে লাঞ্ছিত করে। তাফসীরকারেরা শব্দটি বোঝান নিচু করে দেওয়ার অর্থবোধক শব্দে। বাগাভী বলেন ইউহীনুহু, তাকে অপদস্থ করে। তাবারী দুটি শব্দ পাশাপাশি রাখেন: ইউহীনুহু ওয়া ইউযিল্লুহু, তাকে অপদস্থ ও হীন করে। ইবন কাসীর স্থানটাও বলে দেন: দুনিয়াতে তাকে অপদস্থ করে। মুয়াসসার একই কথা বলে আরও পূর্ণ বাক্যে: দুনিয়াতে আল্লাহর শাস্তি যার কাছে আসে, এমন শাস্তি যা তাকে অপদস্থ করে। ইবন কাসীরের ইংরেজি সংক্ষেপেও আছে, এ জীবনেই তাকে অপমানিত করবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says the same in its own terms: the first punishment is the one in the mortal world. For the people of Nuh (AS), that punishment is the one the following verses narrate from 11:40 onward, and it is not retold here. What the word yukhzihi adds is a public edge. The chiefs laughed in the open as they passed. The punishment answering them is described not as pain alone but as disgrace, the reverse of the standing an assembly of chiefs is used to.",
+            "bn": "মাআরিফুল কুরআনও নিজের ভাষায় একই কথা বলে: প্রথম শাস্তিটি নশ্বর দুনিয়ার শাস্তি। নূহ (আঃ)-এর জাতির বেলায় সে শাস্তির বিবরণ পরের আয়াতগুলোতে, ১১:৪০ থেকে, এখানে তা আর বলা হচ্ছে না। ইউখযীহি শব্দটি যা যোগ করে তা হলো প্রকাশ্য অপমানের দিক। নেতারা পাশ দিয়ে যেতে যেতে সবার সামনে হাসত। তাদের জবাবে যে শাস্তির কথা, তাকে কেবল কষ্ট হিসেবে নয়, লাঞ্ছনা হিসেবে বর্ণনা করা হয়েছে। নেতাদের সভা যে সম্মানে অভ্যস্ত, এ ঠিক তার উল্টো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Due, Descending, and Without End",
+          "bn": "অবধারিত, নেমে আসা, অন্তহীন"
+        },
+        "p": [
+          {
+            "en": "The second clause changes its verb. The first punishment ya'tihi, comes to him; the second yahillu 'alayhi. Al-Baghawi glosses yahillu as yajibu 'alayhi: it becomes due upon him, binding on him. Al-Qurtubi gives two senses together: it becomes due upon him and it descends on him. At-Tabari and al-Muyassar use only the second, yanzilu bihi, it comes down on him, and both say where it comes down: in the Hereafter. None of them sets these glosses against each other.",
+            "bn": "দ্বিতীয় অংশে ক্রিয়া বদলে যায়। প্রথম শাস্তি ইয়া'তীহি, তার কাছে আসে। দ্বিতীয়টি ইয়াহিল্লু আলাইহি। বাগাভী ইয়াহিল্লু-র ব্যাখ্যা দেন ইয়াজিবু আলাইহি দিয়ে: তার উপর তা অবধারিত হয়ে যায়, বাধ্যতামূলক পাওনা হয়ে দাঁড়ায়। কুরতুবী দুটি অর্থই একসঙ্গে দেন: তার উপর অবধারিত হয় এবং তার উপর নেমে আসে। তাবারী আর মুয়াসসার শুধু দ্বিতীয়টি নেন, ইয়ানযিলু বিহি, তার উপর নেমে আসে। দুজনেই জায়গাটাও বলে দেন: আখিরাতে। এ ব্যাখ্যাগুলোর কোনোটিকে কেউ অন্যটির বিপরীতে দাঁড় করান না।"
+          },
+          {
+            "en": "Then muqim, lasting. Al-Baghawi has da'im, permanent. Ibn Kathir has da'im mustamirr abadan, permanent and continuing forever. At-Tabari is the fullest: a permanent punishment with no break in it, staying on him forever. Al-Qurtubi names its place: by it He means the punishment of the Hereafter. Ma'arif al-Qur'an calls it the never-ending punishment of the Hereafter, and the English abridgement of Ibn Kathir has continuous and everlasting. On this word the commentators do not differ. They say one thing at different lengths.",
+            "bn": "এরপর মুকীম, স্থায়ী। বাগাভী বলেন দাইম, চিরস্থায়ী। ইবন কাসীর বলেন দাইমুন মুসতামিররুন আবাদান, স্থায়ী, চিরকাল চলমান। তাবারীর ব্যাখ্যা সবচেয়ে পূর্ণ: এমন স্থায়ী শাস্তি, যাতে কোনো বিরতি নেই, যা চিরকাল তার উপর থেকে যায়। কুরতুবী জায়গার নাম বলেন: এ দিয়ে আখিরাতের শাস্তিই বোঝানো হয়েছে। মাআরিফুল কুরআন একে বলে আখিরাতের অন্তহীন শাস্তি, আর ইবন কাসীরের ইংরেজি সংক্ষেপে আছে, নিরবচ্ছিন্ন ও চিরস্থায়ী। এ শব্দে তাফসীরকারদের মধ্যে কোনো মতভেদ নেই। একই কথা তাঁরা বলেন ছোট-বড় নানা বাক্যে।"
+          },
+          {
+            "en": "At-Tabari also adds two words that bind the clauses: ma'a dhalik, along with that. In his paraphrase, the one whom the disgrace reaches is the same one on whom the lasting punishment then comes down, in the Hereafter, as well. The verse sets the two side by side in one sentence about one person: a disgrace that arrives, and a punishment that settles and stays. The second, by every gloss quoted here, has no end at all.",
+            "bn": "তাবারী আরও দুটি শব্দ যোগ করেন, যা দুই অংশকে বেঁধে দেয়: মাআ যালিক, তার সঙ্গে। তাঁর ব্যাখ্যায় যার কাছে লাঞ্ছনা আসে, আখিরাতে তার উপরই সেই সঙ্গে স্থায়ী শাস্তিও নেমে আসে। আয়াতটি এক ব্যক্তিকে নিয়ে একটি বাক্যে দুটোকে পাশাপাশি রাখে: যে লাঞ্ছনা এসে পড়ে, আর যে শাস্তি নেমে এসে থেকে যায়। দ্বিতীয়টির, এখানে উদ্ধৃত প্রতিটি ব্যাখ্যা অনুযায়ী, কোনো শেষ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Knew It When It Came",
+          "bn": "এল যখন, তখনই জানল"
+        },
+        "p": [
+          {
+            "en": "Sawfa points to the future, and the commentaries say when that future arrives. At-Tabari: when the command of Allah comes. Al-Muyassar: when the command of Allah comes with that. As-Sa'di, after his us or you, closes in a single clause: and they knew it, when the punishment came down on them. For the people of Nuh (AS), the promised knowledge was not reached by argument. It arrived with the event itself, which 11:40 opens and 11:44 closes, and which those verses narrate.",
+            "bn": "সাওফা ভবিষ্যতের দিকে ইশারা করে, আর তাফসীরগুলো বলে দেয় সেই ভবিষ্যৎ কখন আসে। তাবারী: যখন আল্লাহর হুকুম আসবে। মুয়াসসার: যখন এ বিষয়ে আল্লাহর হুকুম আসবে। সা'দী 'আমরা, নাকি তোমরা' বলার পর এক বাক্যে শেষ করেন: আর শাস্তি যখন তাদের উপর নেমে এল, তখন তারা তা জেনে গেল। নূহ (আঃ)-এর জাতি প্রতিশ্রুত সেই জ্ঞানে তর্ক করে পৌঁছায়নি। তা এসেছিল ঘটনার সঙ্গেই, যার শুরু ১১:৪০-এ আর শেষ ১১:৪৪-এ, আর সেই আয়াতগুলোই তা বর্ণনা করে।"
+          },
+          {
+            "en": "None of the eight commentaries consulted attaches a hadith to this verse, and none reports an occasion of revelation for it. The English abridgement of Ibn Kathir discusses 11:36 to 11:39 as a single passage, and its reports about the ship's wood and measurements belong to 11:37, so they are left there. What this verse offers is its own wording, the reply it completes, and what the commentators say of its two punishments.",
+            "bn": "যে আটটি তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, আর কোনোটিই এর নাযিলের প্রেক্ষাপট বর্ণনা করেনি। ইবন কাসীরের ইংরেজি সংক্ষেপ ১১:৩৬ থেকে ১১:৩৯ একসঙ্গে আলোচনা করে। নৌকার কাঠ আর মাপজোখ নিয়ে সেখানকার বর্ণনাগুলো ১১:৩৭-এর বিষয়, তাই সেগুলো সেখানেই থাকল। এ আয়াতের সম্পদ তার নিজের শব্দগুলো, যে জবাব সে পূর্ণ করে সেটি, আর দুই শাস্তি নিয়ে তাফসীরকারদের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Words Given Again",
+          "bn": "একই দশ শব্দ আবার"
+        },
+        "p": [
+          {
+            "en": "These ten words are not used only here. At 39:39 and 39:40 the Prophet Muhammad ﷺ is told: say, O my people, work according to your position, I am working, so you will come to know to whom a punishment comes that disgraces him and on whom a lasting punishment settles. From fa-sawfa to muqim, the wording there matches 11:39 exactly. The sentence Nuh (AS) spoke beside his ship is given to the final Prophet ﷺ to say to his own people.",
+            "bn": "এই দশটি শব্দ শুধু এখানেই আসেনি। ৩৯:৩৯ ও ৩৯:৪০ আয়াতে নবী মুহাম্মাদ ﷺ-কে বলা হয়েছে: বলুন, হে আমার জাতি, তোমরা নিজ নিজ অবস্থানে কাজ করে যাও, আমিও কাজ করছি। তোমরা শীঘ্রই জানবে, কার কাছে এমন শাস্তি আসে যা তাকে লাঞ্ছিত করে, আর কার উপর স্থায়ী শাস্তি নেমে আসে। ফাসাওফা থেকে মুকীম পর্যন্ত সেখানকার শব্দগুলো ১১:৩৯-এর সঙ্গে হুবহু মেলে। নৌকার পাশে দাঁড়িয়ে নূহ (আঃ) যে বাক্য বলেছিলেন, শেষ নবী ﷺ-কেও নিজের জাতিকে সেটিই বলতে দেওয়া হলো।"
+          },
+          {
+            "en": "Later in this surah, at 11:93, Shu'ayb (AS) says nearly the same without the opening fa: you will come to know to whom a punishment comes that disgraces him, and who is a liar. There the lasting punishment gives way to the question of who has been lying. At 6:135 the outcome is phrased as who will have the good end of the abode, and this surah closes at 11:121 and 11:122 with work as you are able, we are working, and wait, we are waiting.",
+            "bn": "এই সূরারই পরের দিকে, ১১:৯৩-এ, শুআইব (আঃ) প্রায় একই কথা বলেন, শুরুর ফা ছাড়া: তোমরা শীঘ্রই জানবে, কার কাছে এমন শাস্তি আসে যা তাকে লাঞ্ছিত করে, আর কে মিথ্যাবাদী। সেখানে স্থায়ী শাস্তির জায়গায় এসেছে প্রশ্নটা, মিথ্যা বলছিল কে। ৬:১৩৫-এ পরিণতির কথা এসেছে এভাবে: শেষ আবাস কার জন্য শুভ হবে। আর এ সূরা শেষ হয় ১১:১২১ ও ১১:১২২-এ: তোমরা নিজ অবস্থানে কাজ করে যাও, আমরাও কাজ করছি। অপেক্ষা কর, আমরাও অপেক্ষায় আছি।"
+          },
+          {
+            "en": "In each of these, the messenger does not settle the dispute by out-talking his people; he points to its end and leaves it there. Inside the story of Nuh (AS) the warning has been building for some time. In 11:26 he says he fears for them the punishment of a painful day, and in 11:34 he reminds them that Allah is their Lord and that to Him they will be returned. Verse 39 says the same warning again, this time in the face of laughter.",
+            "bn": "প্রতিটি জায়গায় রাসূল কথার জোরে জাতিকে হারিয়ে বিবাদ মেটান না। তিনি শেষ পরিণতির দিকে ইশারা করেন, তারপর সেখানেই থেমে যান। নূহ (আঃ)-এর কাহিনিতেও সতর্কবাণীটা অনেক আগে থেকে জমে উঠছিল। ১১:২৬-এ তিনি বলেন, তিনি তাদের জন্য এক যন্ত্রণাদায়ক দিনের শাস্তির ভয় করেন। ১১:৩৪-এ মনে করিয়ে দেন, আল্লাহই তাদের রব, আর তাঁর কাছেই তাদের ফিরে যেতে হবে। ৩৯ নম্বর আয়াত সেই সতর্কবাণীই আবার শোনায়, এবার হাসি-ঠাট্টার মুখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Sentence Is Not Against",
+          "bn": "বাক্যটি যাদের বিরুদ্ধে নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports a warning given by one prophet to the chiefs of one people, a people the Qur'an then says were drowned. It describes what the text describes, and it licenses nothing against any living person or community. No one alive today is the people of Nuh (AS), and no reader is handed the right to decide who among the living is the one disgraced, or the one on whom the lasting punishment settles.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একজন নবীর সতর্কবাণী জানায়, যা তিনি দিয়েছিলেন একটি জাতির নেতাদের। কুরআন পরে জানায়, সে জাতি ডুবে গিয়েছিল। আয়াতটি কেবল তা-ই বর্ণনা করে যা তার শব্দে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজ বেঁচে থাকা কেউ নূহ (আঃ)-এর জাতি নয়। জীবিতদের মধ্যে কে লাঞ্ছিত হবে, কার উপর স্থায়ী শাস্তি নামবে, তা ঠিক করার অধিকারও কোনো পাঠককে দেওয়া হয়নি।"
+          },
+          {
+            "en": "What the verse does ask is personal. The chiefs laughed because they were sure of themselves. Ma'arif al-Qur'an pictures them saying that there is no water here even to drink, and this wise man is planning to sail a boat on dry land. Certainty that mocks is the posture this verse answers, and it can settle in anyone. Before laughing at another person's faith, effort or plainness, it is worth putting al-Muyassar's question to oneself: who is it that this will reach?",
+            "bn": "আয়াতটি যা চায়, তা একান্ত ব্যক্তিগত। নেতারা হাসত, কারণ নিজেদের নিয়ে তারা নিশ্চিত ছিল। মাআরিফুল কুরআন তাদের মুখে কথা বসিয়ে ছবিটা আঁকে: এখানে খাওয়ার পানিই নেই, আর এই জ্ঞানী লোক শুকনো ডাঙায় নৌকা ভাসানোর পরিকল্পনা করছে! ঠাট্টায় মেতে ওঠা এ নিশ্চয়তার জবাবই আয়াতটি দেয়, আর এমন নিশ্চয়তা যে কারও মনে বাসা বাঁধতে পারে। অন্যের ঈমান, চেষ্টা বা সরলতা নিয়ে হাসার আগে মুয়াসসারের প্রশ্নটা নিজেকে করে দেখা ভালো: এটা আসলে পৌঁছাবে কার কাছে?"
+          },
+          {
+            "en": "And when the laughter is aimed at you, the scene offers a pattern in two parts. The work went on: wa yasna'u al-fulk, he was building the ship as they passed, and the laughter did not stop the building. And the answer did not compete with them in ridicule; it pointed to an ending that neither side could hurry. Then the matter was left with Allah, who alone knows on whom the lasting punishment settles.",
+            "bn": "আর হাসিটা যখন আপনার দিকে, তখন এই দৃশ্য দুই ধাপের একটা পথ দেখায়। কাজ চলতেই থাকল: ওয়া ইয়াসনাউল ফুলক, তারা পাশ দিয়ে যাওয়ার সময়ও তিনি নৌকা বানাচ্ছিলেন, হাসি তাঁর কাজ থামাতে পারেনি। আর জবাবে তিনি উপহাসের পাল্লা দেননি। দেখিয়েছেন এমন এক পরিণতি, যা কোনো পক্ষই এগিয়ে আনতে পারত না। তারপর বিষয়টি ছেড়ে দেওয়া হলো আল্লাহর হাতে। কার উপর স্থায়ী শাস্তি নেমে আসবে, তা একমাত্র তিনিই জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:40": {
     "sections": [
       {

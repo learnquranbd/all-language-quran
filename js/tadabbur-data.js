@@ -45397,6 +45397,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give Allah alone your worship and leave whatever competes with Him. When you warn anyone, warn as Nuh (AS) did: afraid for the listener, never against him.",
     "lessonBn": "ইবাদত শুধু আল্লাহর জন্য রাখুন, তাঁর সঙ্গে যা পাল্লা দেয় তা ছেড়ে দিন। কাউকে সতর্ক করলে নূহ (আঃ)-এর মতো করুন: শ্রোতার জন্য ভয় নিয়ে, তার বিরুদ্ধে নয়।"
+  },
+  "11:39": {
+    "reflectionEn": "Every time the chiefs walked past the half-built ship on dry land, they laughed. Nuh (AS) kept building, and his answer was one sentence: you will come to know who it is that a disgracing punishment comes to, and on whom a lasting one settles. He names nobody. The sentence holds both sides, his and theirs, and lets the ending decide. It is not a sharper joke; it points to an outcome no one standing there could hurry. I have been laughed at for something I believed was right, and I have laughed at others. When I am mocked, do I reach for a better insult, or keep working? And when I mock, how sure am I which side of that sentence I stand on?",
+    "reflectionBn": "শুকনো মাটিতে আধা-তৈরি নৌকা। নেতারা যতবার পাশ দিয়ে যায়, ততবার হাসে। নূহ (আঃ) কাজ থামান না। জবাবে বলেন একটিমাত্র বাক্য: তোমরা শীঘ্রই জানতে পারবে, লাঞ্ছনার শাস্তি কার কাছে আসে আর স্থায়ী শাস্তি কার উপর নেমে থাকে। তিনি কারও নাম নেন না। বাক্যটার ভেতরে দুই পক্ষই আছে, তিনিও আছেন, তারাও। ফয়সালা তিনি ছেড়ে দেন শেষ পরিণতির হাতে। এটা পাল্টা কোনো খোঁচা নয়। এমন এক পরিণামের দিকে ইশারা, যা সেখানে দাঁড়ানো কেউ এগিয়ে আনতে পারত না। ঠিক মনে করে কিছু করেছি বলে আমাকেও লোকে হেসেছে, আমিও অন্যকে নিয়ে হেসেছি। কেউ আমাকে ঠাট্টা করলে আমি কি আরও ধারালো কথা খুঁজি, নাকি কাজ চালিয়ে যাই? আর আমি যখন ঠাট্টা করি, কতটা নিশ্চিত থাকি যে বাক্যটার কোন পাশে আমি দাঁড়িয়ে?",
+    "pointsEn": [
+      "The last time someone laughed at what I hold to be right, did I answer with a sharper remark, or with the next piece of work?",
+      "Whom have I mocked lately for their faith, their effort or their plainness, and how would I feel if the ending proved them right?",
+      "Do I speak about the punishment of others as though I already knew I was safe from it?",
+      "Which good task of mine is still unfinished because other people's laughter slowed me down?",
+      "Do I fear a lasting loss in the Hereafter as much as I fear a short embarrassment in front of people here?"
+    ],
+    "pointsBn": [
+      "যা আমি সঠিক বলে মানি, তা নিয়ে শেষবার কেউ যখন হেসেছিল, আমি কি আরও ধারালো কথায় জবাব দিয়েছি, নাকি পরের কাজে হাত দিয়েছি?",
+      "ইদানীং কার ঈমান, কার চেষ্টা বা কার সাদাসিধে ভাব নিয়ে আমি ঠাট্টা করেছি? শেষে যদি তাকেই সঠিক প্রমাণিত হতে দেখি, তখন কেমন লাগবে?",
+      "অন্যের শাস্তির কথা কি আমি এমনভাবে বলি, যেন নিজে যে বেঁচে যাব তা আগে থেকেই জানি?",
+      "কোন ভালো কাজটা আমার এখনো অসমাপ্ত পড়ে আছে, শুধু লোকের হাসির কারণে গতি হারিয়েছি বলে?",
+      "মানুষের সামনে অল্প সময়ের লজ্জাকে আমি যতটা ভয় পাই, আখিরাতের স্থায়ী ক্ষতিকে কি ততটা ভয় পাই?"
+    ],
+    "lessonEn": "When you are mocked for doing right, do not mock back. Keep working, and leave it to Allah to show whom disgrace will reach and on whom the lasting punishment will settle.",
+    "lessonBn": "সঠিক কাজের জন্য ঠাট্টার শিকার হলে পাল্টা ঠাট্টা করবেন না। কাজ চালিয়ে যান। লাঞ্ছনা কার কাছে পৌঁছাবে আর স্থায়ী শাস্তি কার উপর নামবে, তা দেখানোর ভার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
