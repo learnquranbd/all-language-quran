@@ -49991,6 +49991,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every step you take brings you nearer to some end; make sure the road you are pressing along leads somewhere you would want to arrive.",
     "lessonBn": "প্রতিটি পদক্ষেপ আপনাকে কোনো না কোনো পরিণতির কাছে নিয়ে যাচ্ছে। খেয়াল রাখুন, যে পথে জোর দিয়ে এগোচ্ছেন, তা যেন এমন জায়গায় পৌঁছায় যেখানে আপনি সত্যিই পৌঁছাতে চান।"
+  },
+  "26:58": {
+    "reflectionEn": "The list of what Pharaoh's people lost does not stop at gardens and springs. It goes on: treasures, and a noble station. The first is something stored away; the second is a place to sit and be honoured. An early reading says wealth earns the name of a hoard when God's due is held back from it, even if it lies in plain sight. And the noble station, on several readings, was a raised seat from which men praised a tyrant, or the fine homes their owners held dear. When they were removed, both stayed where they were. Neither went with them. What am I keeping back that God has a right in? And which seat do I love for the praise it brings me?",
+    "reflectionBn": "ফেরাউনের লোকেরা যা হারাল, তার তালিকা বাগান আর ঝর্ণাতেই থামে না। আয়াত আরও দুটি জিনিস যোগ করে: ধনভাণ্ডার, আর সম্মানের আসন। প্রথমটা জমিয়ে রাখার জিনিস, দ্বিতীয়টা বসে সম্মান কুড়ানোর জায়গা। পুরোনো এক ব্যাখ্যা বলে, যে সম্পদ থেকে আল্লাহর হক আদায় হয় না, তা চোখের সামনে পড়ে থাকলেও জমানো ধনই। আর সম্মানের আসন বলতে কয়েকটি ব্যাখ্যায় বোঝানো হয়েছে উঁচু মিম্বার, যেখানে দাঁড়িয়ে লোকেরা এক জালিমের গুণ গাইত। কারও মতে তা ছিল সেই সুন্দর বাড়িঘর, যা মালিকদের কাছে বড় আদরের ছিল। তাদের যখন বের করে দেওয়া হলো, দুটোই যেখানে ছিল সেখানেই পড়ে রইল। কোনোটাই সঙ্গে গেল না। আমি এমন কী আটকে রেখেছি, যাতে আল্লাহর হক আছে? আর কোন আসনকে আমি ভালোবাসি শুধু এজন্য যে সেখানে বসলে প্রশংসা মেলে?",
+    "pointsEn": [
+      "Is there wealth in my keeping from which God's due has not yet been paid?",
+      "Which of my possessions would I find hardest to give from, and what does that tell me about my hold on it?",
+      "Which seat, title or room do I love for the honour it brings me rather than the good I can do in it?",
+      "Have I ever praised someone powerful for what he held, when I would never have praised him for what he did?",
+      "When I admire a fine house or a full treasury, do I ever ask how it was gained and how it is spent?"
+    ],
+    "pointsBn": [
+      "আমার হাতে কি এমন সম্পদ আছে, যার থেকে আল্লাহর হক এখনো আদায় করা হয়নি?",
+      "আমার কোন জিনিস থেকে দান করা আমার কাছে সবচেয়ে কঠিন মনে হয়? আর তা থেকে বোঝা যায়, জিনিসটাকে আমি কতটা আঁকড়ে ধরে আছি?",
+      "কোন পদ, উপাধি বা আসন আমি ভালোবাসি সেখান থেকে ভালো কাজ করার সুযোগের জন্য নয়, বরং তা যে সম্মান এনে দেয় তার জন্য?",
+      "কোনো ক্ষমতাবান মানুষের প্রশংসা কি কখনো করেছি তার হাতে যা আছে তা দেখে, যদিও তার কাজ দেখে কখনো প্রশংসা করতাম না?",
+      "সুন্দর বাড়ি বা ভরা কোষাগার দেখে মুগ্ধ হলে আমি কি কখনো জিজ্ঞেস করি, এটা কীভাবে অর্জিত হলো আর কোথায় খরচ হয়?"
+    ],
+    "lessonEn": "Pay God's due from what you hold, or it becomes a hoard even in plain sight; and seek no honour from a seat you will one day be removed from.",
+    "lessonBn": "আপনার হাতে যা আছে তা থেকে আল্লাহর হক আদায় করুন, নইলে চোখের সামনে থাকলেও তা জমানো ধন হয়ে যায়। আর এমন আসন থেকে সম্মান খুঁজবেন না, যেখান থেকে একদিন আপনাকে সরিয়ে দেওয়া হবে।"
   }
 };
 

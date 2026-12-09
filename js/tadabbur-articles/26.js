@@ -4199,6 +4199,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "Treasure and a Noble Seat",
+          "bn": "ধনভাণ্ডার আর সম্মানের আসন"
+        },
+        "p": [
+          {
+            "en": "Wa-kunuzin wa-maqamin karim: and treasures and a noble station. The verse is three Arabic words and has no verb of its own. It completes the sentence begun at 26:57, so it still depends on that verse's opening: so We removed them from. Pharaoh's people were removed from gardens and springs, and from treasures and a noble station. The list that began with what grows and flows turns here to what is stored away and to where a person sits in honour. The next verse, 26:59, closes it: Thus. And We caused to inherit it the Children of Israel.",
+            "bn": "ওয়া কুনূযিন ওয়া মাকামিন কারীম: আর ধনভাণ্ডার ও সম্মানজনক অবস্থান। আরবিতে আয়াতটি মাত্র তিনটি শব্দ, এর নিজের কোনো ক্রিয়া নেই। যে বাক্য ২৬:৫৭ আয়াতে শুরু হয়েছিল, এখানে এসে তা পূর্ণ হলো। তাই আগের আয়াতের শুরুর কথাটাই এখানেও খাটে: অতঃপর আমি তাদের বের করে দিলাম। ফেরাউনের লোকদের বের করা হলো বাগান আর ঝর্ণা থেকে, আবার ধনভাণ্ডার ও সম্মানের আসন থেকেও। যে তালিকা শুরু হয়েছিল গাছপালা আর বয়ে চলা পানি দিয়ে, এখানে তা মোড় নেয় জমিয়ে রাখা সম্পদ আর সম্মানে বসার জায়গার দিকে। পরের আয়াত ২৬:৫৯ তালিকাটা গুটিয়ে আনে: এভাবেই ঘটেছিল, আমি বানী ইসরাঈলকে এসব কিছুর উত্তরাধিকারী করে দিয়েছিলাম।"
+          },
+          {
+            "en": "Two commentators paraphrase the two verses as a single list. Al-Muyassar renders this verse's nouns as treasuries of wealth and fine dwellings, after the orchards and springs of water of the land of Egypt. Ibn Kathir's Arabic tafsir says they left behind lofty dwellings, orchards and rivers, wealth and provisions, kingship and abundant rank in this world. The same words, maqam karim, return at 44:26 among the things the same people left behind. How the inheritance in 26:59 came about is taken up with 26:57 and is not retold here.",
+            "bn": "দুজন তাফসীরকার দুই আয়াতকে একটানা তালিকা ধরে নিজের ভাষায় বলেছেন। মুয়াসসার মিসরের বাগান আর পানির ঝর্ণার পর এ আয়াতের দুটি শব্দের অর্থ করে সম্পদের কোষাগার আর সুন্দর বাসগৃহ। ইবন কাসীর তাঁর আরবি তাফসীরে লেখেন, তারা পেছনে ফেলে গেল উঁচু উঁচু বাসগৃহ, বাগান আর নদী, ধনসম্পদ আর রিযিক, রাজত্ব আর দুনিয়ার বিপুল প্রতিপত্তি। মাকাম কারীম কথাটা ৪৪:২৬ আয়াতেও ফিরে আসে, একই লোকেরা যা ফেলে গিয়েছিল তার তালিকায়। ২৬:৫৯ আয়াতের উত্তরাধিকার কীভাবে এল, সে আলোচনা হয়েছে ২৬:৫৭ আয়াতের সঙ্গে। এখানে তা আর বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Treasuries, Hoards or Rivers",
+          "bn": "কোষাগার, গুপ্তধন, না নদী"
+        },
+        "p": [
+          {
+            "en": "Kunuz is the plural of kanz. Al-Qurtubi notes that he has already treated the word in Surat Bara'a, and then says what it means here: al-khaza'in, the treasuries. He records a second view with 'it was said': ad-dafa'in, buried hoards. A third he names and questions. Ad-Dahhak said the kunuz are rivers, and al-Qurtubi comments that this is open to objection, since the springs named just before already take in the rivers. So in his own reading the treasure is wealth kept in storehouses.",
+            "bn": "কুনূয শব্দটি কানয-এর বহুবচন। কুরতুবী জানান, সূরা বারাআতে শব্দটি নিয়ে তিনি আগেই আলোচনা করেছেন। তারপর বলেন, এখানে এর মানে আল-খাযাইন, অর্থাৎ কোষাগার। 'বলা হয়' কথাটি দিয়ে তিনি দ্বিতীয় একটি মত আনেন: আদ-দাফাইন, মাটিতে পুঁতে রাখা গুপ্তধন। তৃতীয় মতটি তিনি নাম ধরে উল্লেখ করেন, সঙ্গে আপত্তিও তোলেন। দাহহাক বলেছেন, কুনূয মানে নদী। কুরতুবীর মন্তব্য, এ কথা প্রশ্নসাপেক্ষ, কারণ ঠিক আগে যে ঝর্ণার কথা এসেছে, নদী তার মধ্যেই পড়ে। তাই তাঁর নিজের পাঠে এ ধন হলো কোষাগারে তুলে রাখা সম্পদ।"
+          },
+          {
+            "en": "The other commentators name the metal. At-Tabari glosses the word as treasures of gold and silver. Al-Baghawi says the same and adds a qualifier that matters: al-amwal az-zahira, the visible wealth of gold and silver. Al-Muyassar has treasuries of wealth, and Ibn Kathir's paraphrase simply says wealth. So the commentators differ on where the treasure lay. On al-Qurtubi's reading it was in storehouses; on the view he gives as 'it was said' it was buried in the ground; for al-Baghawi it was wealth in plain view.",
+            "bn": "অন্য তাফসীরকারেরা ধাতুর নাম ধরে বলেন। তাবারীর ব্যাখ্যায় এ হলো সোনা-রুপার ধনভাণ্ডার। বাগাভীও তাই বলেন, তবে একটি জরুরি বিশেষণ জুড়ে দেন: আল-আমওয়াল আয-যাহিরা, সোনা-রুপার প্রকাশ্য সম্পদ। মুয়াসসারে আছে সম্পদের কোষাগার, আর ইবন কাসীরের ভাষ্যে কেবল ধনসম্পদ। ফলে ধন কোথায় ছিল, এ নিয়ে তাঁদের কথা মেলে না। কুরতুবীর পাঠে তা ছিল কোষাগারে। যে মত তিনি 'বলা হয়' দিয়ে আনেন, তাতে তা মাটির নিচে পোঁতা। আর বাগাভীর কাছে তা খোলা চোখে দেখা যায় এমন সম্পদ।"
+          },
+          {
+            "en": "The word is not rare in the Qur'an. The same plural names the treasures given to Qarun at 28:76, whose keys alone would weigh down a band of strong men. The singular kanz is what the deniers said should have been sent down to the Prophet ﷺ, at 11:12 and 25:8, and it is what lay beneath the wall of two orphan boys at 18:82. Each of those verses has its own reflection. Here the plural comes in a list of losses, as treasure named only as something its owners were removed from.",
+            "bn": "কুরআনে শব্দটি বিরল নয়। ২৮:৭৬ আয়াতে এই বহুবচনই এসেছে কারূনকে দেওয়া ধনভাণ্ডারের বেলায়, যার চাবিগুলো বইতেই একদল বলবান লোক হিমশিম খেত। একবচনে কানয সেই জিনিস, যা নবী ﷺ-এর উপর কেন নামানো হলো না বলে অস্বীকারকারীরা আপত্তি তুলেছিল, ১১:১২ ও ২৫:৮ আয়াতে। আবার ১৮:৮২ আয়াতে এতিম দুই বালকের দেয়ালের নিচে যা লুকানো ছিল, তা-ও কানয। সেসব আয়াতের আলোচনা আলাদা। এখানে বহুবচনটি এসেছে হারানো জিনিসের তালিকায়, এমন ধন হিসেবে, যা থেকে মালিকদের বের করে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hoard in Plain Sight",
+          "bn": "চোখের সামনেই জমানো ধন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi's word visible raises a question, since a kanz is usually thought of as hidden. He answers it with a saying of Mujahid: they were called kunuz because the right of Allah was not given from them, and whatever Allah's right is not given from is a kanz, even if it lies in plain view. On this reading the word says nothing about where the gold was kept. It describes what its owners failed to do with it. A coffer standing open in a hall can still be a hoard.",
+            "bn": "বাগাভীর 'প্রকাশ্য' শব্দটা একটা প্রশ্ন জাগায়, কারণ কানয বলতে সাধারণত লুকানো ধনই মনে আসে। জবাবে তিনি মুজাহিদের একটি উক্তি আনেন: এগুলোকে কুনূয বলা হয়েছে, কারণ এর থেকে আল্লাহর হক দেওয়া হয়নি। আর যে সম্পদ থেকে আল্লাহর হক দেওয়া হয় না, তা প্রকাশ্যে থাকলেও কানয। এ ব্যাখ্যায় শব্দটি বলে না সোনা কোথায় রাখা ছিল। বলে, মালিকেরা তা দিয়ে কী করেনি। দরবারের মাঝখানে খোলা পড়ে থাকা সিন্দুকও তাই জমানো ধন হতে পারে।"
+          },
+          {
+            "en": "Mujahid's definition sits close to the language of 9:34: those who hoard gold and silver and spend it not in the way of Allah, give them tidings of a painful punishment. The verb there, yaknizuna, is from the same root as kunuz. Al-Qurtubi's pointer to Surat Bara'a leads there, and 9:34 has its own reflection. What this verse adds is where such treasure ended. On Mujahid's reading, Allah's due was never paid from it, and its owners were removed from it all the same.",
+            "bn": "মুজাহিদের এ সংজ্ঞা ৯:৩৪ আয়াতের ভাষার খুব কাছাকাছি: যারা স্বর্ণ ও রৌপ্য জমা করে আর আল্লাহর পথে তা ব্যয় করে না, তাদেরকে ভয়াবহ শাস্তির সুসংবাদ দাও। সেখানে ক্রিয়াটি ইয়াকনিযূন, কুনূয শব্দের ধাতু থেকেই তার জন্ম। সূরা বারাআর দিকে কুরতুবীর ইঙ্গিত সেখানেই নিয়ে যায়। ৯:৩৪ আয়াতের আলোচনা আলাদা হয়েছে। এ আয়াত যা যোগ করে, তা হলো এমন ধনের শেষ ঠিকানা। মুজাহিদের পাঠে এর থেকে আল্লাহর হক কখনো আদায় হয়নি, আর শেষে মালিকদেরকেই তা থেকে বের করে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pulpits and the Seats of Chiefs",
+          "bn": "মিম্বার আর সরদারদের মজলিস"
+        },
+        "p": [
+          {
+            "en": "The second phrase, maqamin karim, is a noble station. Al-Qurtubi relays from an-Nahhas that maqam can name a place or the act of standing, while muqam, with a damma, is a place of residence. On what this station was, the commentators give several readings. The first is pulpits. Al-Qurtubi reports it from Ibn 'Umar, Ibn 'Abbas and Mujahid, and his text goes on: they were a thousand pulpits for a thousand tyrants, who extolled Pharaoh and his kingdom from them. At-Tabari gives the pulpits too, introduced only with 'it was said'.",
+            "bn": "দ্বিতীয় অংশ মাকামিন কারীম, অর্থাৎ সম্মানজনক অবস্থান। কুরতুবী নাহহাস থেকে উদ্ধৃত করেন, মাকাম দিয়ে জায়গাও বোঝায়, দাঁড়ানোর কাজও বোঝায়, আর পেশ দিয়ে পড়লে মুকাম মানে থাকার জায়গা। এ অবস্থানটি আসলে কী ছিল, তা নিয়ে তাফসীরকারেরা কয়েকটি ব্যাখ্যা দেন। প্রথম ব্যাখ্যা: মিম্বার। কুরতুবী এটি বর্ণনা করেন ইবন উমার (রাঃ), ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে। তাঁর লেখায় এরপর আছে, এক হাজার জালিমের জন্য ছিল এক হাজার মিম্বার, সেখানে দাঁড়িয়ে তারা ফেরাউন আর তার রাজত্বের মহিমা গাইত। তাবারীও মিম্বারের কথা বলেন, তবে কেবল 'বলা হয়' দিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi has the pulpits from Mujahid and Sa'id ibn Jubayr. On this reading the station was noble in its height and rank, not in what was spoken from it: by al-Qurtubi's report, tyrants stood on those pulpits to extol Pharaoh. Those who magnified Pharaoh from the pulpits were removed from them, and the Lord who removed them is the Lord whose signs Pharaoh had refused earlier in this same surah.",
+            "bn": "বাগাভী মিম্বারের ব্যাখ্যা আনেন মুজাহিদ ও সাঈদ ইবন জুবাইর থেকে। এ পাঠে আসনটির মর্যাদা ছিল তার উচ্চতা আর পদমর্যাদায়, সেখান থেকে যা বলা হতো তাতে নয়। কুরতুবীর বর্ণনা অনুযায়ী জালিমেরা ওই মিম্বারে উঠে ফেরাউনের গুণগান করত। যারা মিম্বারে দাঁড়িয়ে ফেরাউনকে বড় করত, তাদের সেখান থেকেই সরিয়ে দেওয়া হলো। আর সরালেন সেই রব, যাঁর নিদর্শন এই সূরারই আগের অংশে ফেরাউন প্রত্যাখ্যান করেছিল।"
+          },
+          {
+            "en": "The second reading is the councils of chiefs and amirs. Al-Qurtubi gives it with 'it was said', notes that Ibn 'Isa reported it, and judges it close to the first. Al-Baghawi glosses the phrase as a fine sitting place, majlis hasan, and then gives this reading in the name of the commentators as a body: the councils of the amirs and chiefs, around which their followers thronged. Pulpits and councils share a picture, a raised seat with people gathered below or around it, and al-Qurtubi counts them as near neighbours.",
+            "bn": "দ্বিতীয় ব্যাখ্যা: সরদার আর আমীরদের মজলিস। কুরতুবী এটি আনেন 'বলা হয়' দিয়ে, জানান যে ইবন ঈসা এটি বর্ণনা করেছেন, আর মন্তব্য করেন যে প্রথম ব্যাখ্যার সঙ্গে এর মিল আছে। বাগাভী কথাটির অর্থ করেন মাজলিসুন হাসান, অর্থাৎ বসার সুন্দর জায়গা। তারপর তাফসীরকারদের সম্মিলিত মত হিসেবে এ ব্যাখ্যাই দেন: আমীর আর সরদারদের সেই সব মজলিস, যার চারপাশে অনুসারীরা ভিড় করে থাকত। মিম্বার আর মজলিস, দুটোতেই একই ছবি: উঁচু আসন, তাকে ঘিরে মানুষ। কুরতুবীর বিচারেও দুটি কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fine Homes, Held Dear",
+          "bn": "আদরের সুন্দর বাসগৃহ"
+        },
+        "p": [
+          {
+            "en": "The third reading is the fine dwellings, al-masakin al-hisan. Al-Qurtubi reports it from Sa'id ibn Jubayr. Here the reports part, because al-Baghawi, as seen above, names Sa'id ibn Jubayr with Mujahid for the pulpits. The two commentators attribute different readings to the same man, and each is given here as he reports it. Al-Muyassar's paraphrase arrives at the same meaning, al-manazil al-hisan, the fine dwellings, and Ibn Kathir's Arabic counts lofty dwellings among the things they left behind.",
+            "bn": "তৃতীয় ব্যাখ্যা: সুন্দর বাসগৃহ, আল-মাসাকিন আল-হিসান। কুরতুবী এটি বর্ণনা করেন সাঈদ ইবন জুবাইর থেকে। এখানে এসে বর্ণনা দুই দিকে যায়। কারণ আগেই দেখা গেছে, বাগাভী মিম্বারের ব্যাখ্যায় মুজাহিদের সঙ্গে সাঈদ ইবন জুবাইরের নামও নেন। একই মানুষের নামে দুজন তাফসীরকার দুই রকম ব্যাখ্যা বর্ণনা করছেন। এখানে দুটিই রাখা হলো, যিনি যেভাবে বর্ণনা করেছেন সেভাবে। মুয়াসসারও নিজের ভাষায় একই অর্থে পৌঁছায়: আল-মানাযিল আল-হিসান, সুন্দর বাসগৃহ। আর ইবন কাসীরের আরবি তাফসীরে তারা যা ফেলে গেল, তার মধ্যে আছে উঁচু উঁচু বাসগৃহ।"
+          },
+          {
+            "en": "Al-Qurtubi then states his own preference. After setting out every reading, he says the most apparent is that they are the fine dwellings, which were held in honour among them, kanat tukram 'alayhim. His clause suggests the dwellings are called noble for the regard in which their owners held them. That is al-Qurtubi's judgement, and he gives it as the most apparent reading, not as the only one. Al-Baghawi's own gloss points to a sitting place, and the pulpits have their authorities, so the question stays open.",
+            "bn": "এরপর কুরতুবী নিজের পছন্দের কথা জানান। সবগুলো ব্যাখ্যা সাজিয়ে রাখার পর তিনি বলেন, সবচেয়ে স্পষ্ট মত হলো, এগুলো সেই সুন্দর বাসগৃহ, যা তাদের কাছে সম্মানের বস্তু ছিল: কানাত তুকরামু আলাইহিম। তাঁর এ কথায় মনে হয়, মালিকেরা বাসগৃহগুলোর যে কদর করত, সে কারণেই সেগুলোকে মহৎ বলা হয়েছে। এটা কুরতুবীর বিবেচনা। তিনি একে সবচেয়ে স্পষ্ট পাঠ বলেছেন, একমাত্র পাঠ বলেননি। বাগাভীর নিজের ব্যাখ্যা বসার জায়গার দিকে যায়, আর মিম্বারের পক্ষেও বর্ণনাকারী আছেন। তাই প্রশ্নটা খোলাই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Without a Footing",
+          "bn": "যেসব বর্ণনার ভিত্তি নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records readings he does not prefer, and they are noted here only so the record is complete. Ibn Lahi'a says he heard that the noble station is al-Fayyum. A report given only as 'it was said' ties the word to an inscription Yusuf (AS) had made on one of his seats. Another, which al-Qurtubi credits to al-Mawardi, makes the place the stables where the chiefs kept their horses. None of these comes with a chain in the text, and this article builds nothing on them.",
+            "bn": "কুরতুবী এমন কিছু ব্যাখ্যাও লিখে রাখেন, যেগুলো তাঁর পছন্দের নয়। এখানে সেগুলোর উল্লেখ শুধু তালিকা পূর্ণ রাখার জন্য। ইবন লাহীআ বলেন, তিনি শুনেছেন সম্মানজনক অবস্থান মানে ফাইয়ুম। কেবল 'বলা হয়' দিয়ে আনা একটি বর্ণনা শব্দটিকে জুড়ে দেয় ইউসুফ (আঃ)-এর কোনো এক মজলিসে খোদাই করা লেখার সঙ্গে। আরেকটি মত, যা কুরতুবী মাওয়ার্দীর নামে উল্লেখ করেন, জায়গাটিকে বলে সেই আস্তাবল, যেখানে সরদারেরা ঘোড়া বাঁধত। লেখায় এগুলোর কোনোটির সনদ নেই, আর এ আলোচনা এগুলোর উপর কিছুই দাঁড় করায় না।"
+          },
+          {
+            "en": "Al-Baghawi too passes on lore under 'it was said' and 'some mentioned', about the size of Pharaoh's mounted retinue decked in gold and the golden chairs set before his throne for the nobles. He gives no source for either, and both are left aside. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, and none gives an occasion of revelation. The verse is read here from its own words, its place in the passage, and what the commentators say of it.",
+            "bn": "বাগাভীও 'বলা হয়' আর 'কেউ কেউ উল্লেখ করেছেন' বলে কিছু কাহিনি আনেন: সোনায় সাজানো ফেরাউনের বিশাল অশ্বারোহী বাহিনীর কথা, আর তার সিংহাসনের সামনে অভিজাতদের জন্য পাতা সোনার কুরসির কথা। কোনোটিরই সূত্র তিনি দেন না, তাই দুটোই এখানে বাদ রাখা হলো। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরই নবী ﷺ-এর কোনো হাদীস এর সঙ্গে যুক্ত করেনি, শানে নুযূলও দেয়নি। তাই আয়াতটি এখানে পড়া হচ্ছে তার নিজের শব্দ, প্রসঙ্গে তার অবস্থান আর তাফসীরকারদের কথার আলোকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Splendour That Held the Eye",
+          "bn": "চোখ ধাঁধানো জৌলুস"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not enter the debate over what the station was. He describes what it did to those who saw it. It was a station, he says, that delighted the onlookers and distracted whoever gazed on it. Its owners enjoyed it for a long age and spent a long life in its pleasures and desires, upon disbelief and corruption, upon arrogance towards Allah's servants and great vanity. His sentence separates what the word noble might join: the place was splendid to look at, and the life lived in it was spent on disbelief and arrogance.",
+            "bn": "অবস্থানটি আসলে কী ছিল, সে বিতর্কে সা'দী যান না। তিনি বলেন, যারা তা দেখত, তাদের উপর তার কী প্রভাব পড়ত। তাঁর ভাষায় এ ছিল এমন অবস্থান, যা দর্শকদের মুগ্ধ করত, আর যে-ই তাকিয়ে দেখত তাকে ভুলিয়ে রাখত। মালিকেরা দীর্ঘকাল তা ভোগ করেছে, এর আনন্দ আর কামনা-বাসনায় কাটিয়েছে লম্বা জীবন। সে জীবন কেটেছে কুফর ও ফাসাদে, আল্লাহর বান্দাদের উপর অহংকারে আর সীমাহীন দম্ভে। 'মহৎ' শব্দে যা এক হয়ে যেতে পারত, তাঁর বাক্য তা আলাদা করে দেয়। জায়গাটা দেখতে ছিল জমকালো, আর তার ভেতরের জীবন খরচ হয়েছে কুফর আর অহংকারে।"
+          },
+          {
+            "en": "Set beside the pulpits, his description fits what the surah has already shown of this court. Pharaoh met the signs of Musa (AS) with mockery and threats, and when the magicians fell in prostration before the gathered crowd, he threatened them too. Through all of it the seats and dwellings stayed fine and drew admiring eyes. Read with as-Sa'di's words, the scene shows that admiration was never the measure. A place can dazzle for a long age while those in it grow more arrogant, and its beauty says nothing of how its owners stand with Allah.",
+            "bn": "মিম্বারের ব্যাখ্যার পাশে রাখলে তাঁর বর্ণনা এই দরবারের সেই ছবির সঙ্গে মিলে যায়, যা সূরাটি আগেই দেখিয়েছে। মূসা (আঃ)-এর নিদর্শনের জবাবে ফেরাউন দিয়েছে বিদ্রূপ আর হুমকি। জমায়েত জনতার সামনে জাদুকরেরা সিজদায় লুটিয়ে পড়লে সে তাদেরও হুমকি দিয়েছে। এত কিছুর মধ্যেও আসন আর বাসগৃহগুলো জমকালোই ছিল, মানুষের মুগ্ধ দৃষ্টি টেনে নিত। সা'দীর কথার আলোয় দৃশ্যটা দেখায়, মুগ্ধতা কখনো মাপকাঠি ছিল না। কোনো জায়গা দীর্ঘকাল চোখ ধাঁধিয়ে রাখতে পারে, অথচ ভেতরের মানুষেরা দিন দিন আরও উদ্ধত হয়। জায়গার সৌন্দর্য বলে না, আল্লাহর কাছে তার মালিকদের অবস্থান কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pharaoh's Court and No Other",
+          "bn": "শুধু ফেরাউনের দরবারের কথা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what happened to Pharaoh's people, as the Qur'an describes it: they were removed from their treasures and their noble station. It licenses nothing against any living person, people or land. It gives no warrant to treat any modern country, ruler or community as Pharaoh's people, to take anyone's wealth or homes in the name of this story, or to read it as a present-day political programme. What happened to that court was Allah's doing, told so that it would be reflected on.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ফেরাউনের লোকদের সঙ্গে যা ঘটেছিল, তা-ই বর্ণনা করে, ঠিক যেভাবে কুরআন বর্ণনা করেছে: তাদের ধনভাণ্ডার আর সম্মানের আসন থেকে তাদের বের করে দেওয়া হয়েছিল। জীবিত কোনো মানুষ, জাতি বা দেশের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। আজকের কোনো রাষ্ট্র, শাসক বা সম্প্রদায়কে ফেরাউনের লোক বলে গণ্য করা, এ কাহিনির নামে কারও সম্পদ বা বাড়িঘর কেড়ে নেওয়া, কিংবা একে আজকের রাজনৈতিক কর্মসূচি হিসেবে পড়া, এর কোনোটিরই ভিত্তি এখানে নেই। ওই দরবারের সঙ্গে যা ঘটেছে, তা আল্লাহর কাজ। তা বলা হয়েছে ভেবে দেখার জন্য।"
+          },
+          {
+            "en": "The surah frames the account in the same way. Musa (AS) was told to set out by night with Allah's servants (26:52), the pursuit came at sunrise (26:60), and the pursuers were drowned at 26:66. The removal in this verse belongs to that single event, closed and complete. The treasure and the station belong to the people the text names. What the reader takes from them is a question turned inward, about what he stores and where he sits, and not a verdict to be passed on anyone else.",
+            "bn": "সূরাটিও কাহিনিটা এভাবেই সাজিয়েছে। মূসা (আঃ)-কে আল্লাহর বান্দাদের নিয়ে রাতে বেরিয়ে পড়ার নির্দেশ দেওয়া হলো (২৬:৫২), সূর্যোদয়ে শুরু হলো পশ্চাদ্ধাবন (২৬:৬০), আর ২৬:৬৬ আয়াতে পশ্চাদ্ধাবনকারীরা ডুবে গেল। এ আয়াতের বহিষ্কার সেই একটিমাত্র ঘটনারই অংশ, যা ঘটে গেছে আর শেষ হয়ে গেছে। ধনভাণ্ডার আর আসন সেই লোকদের, যাদের কথা কুরআন নাম ধরে বলেছে। পাঠক এখান থেকে যা নেবেন, তা নিজের দিকে ফেরানো প্রশ্ন: আমি কী জমাই, কোথায় বসি। অন্য কারও উপর রায় দেওয়ার উপকরণ এটা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Store, Where I Sit",
+          "bn": "কী জমাই, কোথায় বসি"
+        },
+        "p": [
+          {
+            "en": "Two questions follow from the two nouns. The first comes from Mujahid's definition. Is there wealth in my keeping from which Allah's due has not been paid? It need not be buried to be a kanz. It only has to be kept back from those it is owed to. The verse shows where such keeping ended for the people it names: they were removed from what they kept, and it stayed behind.",
+            "bn": "দুটি শব্দ থেকে দুটি প্রশ্ন ওঠে। প্রথমটি আসে মুজাহিদের সংজ্ঞা থেকে। আমার হাতে কি এমন সম্পদ আছে, যার থেকে আল্লাহর হক আদায় হয়নি? কানয হতে হলে মাটির নিচে পোঁতা থাকতে হয় না। যার হক, তার কাছ থেকে আটকে রাখলেই যথেষ্ট। আয়াতটি দেখায়, যাদের কথা সে বলে, তাদের এই আটকে রাখা কোথায় গিয়ে থামল: যা তারা ধরে রেখেছিল, তা থেকে তাদেরই বের করে দেওয়া হলো, আর সম্পদ পড়ে রইল পেছনে।"
+          },
+          {
+            "en": "The second comes from the station. Which seat, title or home do I love for the honour it brings me? The pulpits stood high, the councils were crowded with followers, and the dwellings were dear to those who lived in them. None of them went with their owners. A noble station is a gift to be used with thanks and for good. It is not proof of standing with Allah, and as this verse shows, it can be taken from under whoever sits in it.",
+            "bn": "দ্বিতীয় প্রশ্ন আসে আসনের কথা থেকে। কোন পদ, উপাধি বা বাড়িকে আমি ভালোবাসি শুধু এ কারণে যে তা আমাকে সম্মান এনে দেয়? মিম্বারগুলো ছিল উঁচু, মজলিসে ভিড় করত অনুসারীরা, আর বাসগৃহগুলো ছিল বাসিন্দাদের বড় আদরের। কোনোটাই মালিকদের সঙ্গে যায়নি। সম্মানের আসন তো নিয়ামত, শোকরের সঙ্গে আর ভালো কাজে তা ব্যবহার করার জন্য। আল্লাহর কাছে মর্যাদার প্রমাণ তা নয়। আর এ আয়াতই দেখায়, যে বসে আছে, তার নিচ থেকেও আসনটা সরিয়ে নেওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "26:60": {
     "sections": [
       {
