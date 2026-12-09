@@ -451,6 +451,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Twelve Words After the Collars",
+          "bn": "বেড়ির পরে বারোটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alna min bayni aydihim saddan wa-min khalfihim saddan fa-aghshaynahum fa-hum la yubsirun: and We have put before them a barrier and behind them a barrier and covered them, so they do not see. Twelve Arabic words. The verse continues a run that 36:6 opened, with the warning to a people whose forefathers were not warned. Then 36:7: already the word has come into effect upon most of them, so they do not believe. Then 36:8: We have put shackles on their necks, reaching to their chins, so their heads are kept aloft.",
+            "bn": "ওয়া জাআলনা মিম বাইনি আইদীহিম সাদ্দাঁও ওয়া মিন খালফিহিম সাদ্দান ফাআগশাইনাহুম ফাহুম লা ইউবসিরূন: আমি তাদের সামনে প্রাচীর দাঁড় করিয়েছি, পেছনেও প্রাচীর, তারপর তাদের ঢেকে দিয়েছি, তাই তারা দেখতে পায় না। আরবিতে বারোটি শব্দ। কথার যে ধারা ৩৬:৬ আয়াতে শুরু হয়েছিল, এটি তারই অংশ। সেখানে ছিল এমন সম্প্রদায়কে সতর্ক করার কথা, যাদের বাপদাদাদের কাছে কোনো সতর্ককারী আসেনি। তারপর ৩৬:৭: তাদের অধিকাংশের উপর বাণী সত্য হয়ে গেছে, তাই তারা ঈমান আনে না। তারপর ৩৬:৮: আমি তাদের গলায় বেড়ি পরিয়েছি, তা থুতনি পর্যন্ত ঠেকেছে, ফলে তাদের মাথা উঁচু হয়ে আছে।"
+          },
+          {
+            "en": "The next verse, 36:10, draws the conclusion: it is all the same for them whether you warn them or do not warn them; they will not believe. Between the collar and that conclusion, 36:9 adds two more pictures. A barrier stands in front and another behind, and then a covering is laid over the eyes. The last clause states the outcome without ornament: so they do not see.",
+            "bn": "পরের আয়াত, ৩৬:১০, উপসংহার টেনে দেয়: তুমি তাদের সতর্ক কর বা না কর, তাদের কাছে দুটোই সমান, তারা ঈমান আনবে না। বেড়ি আর এই উপসংহারের মাঝখানে ৩৬:৯ আরও দুটি ছবি যোগ করে। সামনে এক প্রাচীর, পেছনে আরেকটি, আর সবশেষে চোখ ঢেকে দেওয়া পর্দা। শেষ অংশটি কোনো অলংকার ছাড়াই ফলাফল জানিয়ে দেয়: তাই তারা দেখতে পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chins Raised, Hands Bound",
+          "bn": "থুতনি উঁচু, হাত বাঁধা"
+        },
+        "p": [
+          {
+            "en": "The collars of 36:8 have no article of their own, so their readings are gathered here. Ibn Kathir explains them as said of those decreed to be among the doomed, in the matter of being guided: they are made like a man with a chain round his neck and his hands tied together beneath his chin, so that his head is lifted up. The verse mentions only the neck, he notes, and the hands are understood by implication. Muqmahun, so their heads are raised up, names that forced posture.",
+            "bn": "৩৬:৮ আয়াতের বেড়ি নিয়ে আলাদা কোনো প্রবন্ধ নেই, তাই তার ব্যাখ্যাগুলো এখানেই জড়ো করা হলো। ইবন কাসীর বলেন, হিদায়াতের প্রশ্নে যাদের হতভাগাদের দলে থাকা নির্ধারিত হয়ে গেছে, এ কথা তাদের সম্পর্কে। তাদের অবস্থা এমন লোকের মতো, যার গলায় শিকল, আর হাত দুটো থুতনির নিচে একসঙ্গে বাঁধা, ফলে মাথা উপরে উঠে আছে। তিনি খেয়াল করিয়ে দেন, আয়াতে শুধু গলার কথা আছে, হাতের কথা ইঙ্গিতে বোঝা যায়। মুকমাহূন, অর্থাৎ মাথা উঁচিয়ে রাখা, সেই জোর করে আটকানো ভঙ্গিরই নাম।"
+          },
+          {
+            "en": "Ibn Kathir relays from Ibn 'Abbas (RA), through al-'Awfi, a likeness with 17:29, do not let your hand be tied to your neck: their hands are tied to their necks and they cannot stretch them forth to do any good deeds. From Mujahid he gives muqmahun as heads raised and hands placed over their mouths, so that they are restrained from doing anything good. On both readings the collar is about deeds as much as sight.",
+            "bn": "ইবন কাসীর আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে ১৭:২৯ আয়াতের সঙ্গে মিল দেখান, যেখানে বলা হয়েছে, তোমার হাত গলায় বেঁধে রেখো না। অর্থাৎ তাদের হাত গলার সঙ্গে বাঁধা, ভালো কোনো কাজের দিকে তারা হাত বাড়াতে পারে না। মুজাহিদ থেকে তিনি মুকমাহূনের অর্থ দেন: মাথা উঁচু, আর হাত মুখের উপর চাপা, ফলে কোনো ভালো কাজ করা থেকে তারা আটকে আছে। দুই ব্যাখ্যাতেই বেড়ি শুধু দৃষ্টির নয়, আমলেরও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blind to Self and Surroundings",
+          "bn": "নিজেও অদেখা, চারপাশও অদেখা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads 36:8 and 36:9 as two likenesses set side by side. In the first, people whose necks are shackled so that their faces and eyes stay upraised cannot see their way on the ground. In the second, a wall has been placed as a barrier all around someone, so that he is unaware of what is going on outside. These deniers, it says, were surrounded by their ignorance and on top of it by hostility and doggedness, as if the truth present elsewhere simply did not reach them.",
+            "bn": "মাআরিফুল কুরআন ৩৬:৮ ও ৩৬:৯ আয়াতকে পাশাপাশি রাখা দুটি উপমা হিসেবে পড়ে। প্রথমটিতে গলায় বেড়ি পরানো লোক, যার মুখ আর চোখ উপরে উঠে আছে। মাটিতে নিজের পথ সে দেখতে পায় না। দ্বিতীয়টিতে কাউকে চারদিক থেকে দেয়াল দিয়ে ঘিরে ফেলা হয়েছে, বাইরে কী হচ্ছে সে টেরই পায় না। মাআরিফুল কুরআন বলে, এই অস্বীকারকারীদের ঘিরে রেখেছিল তাদের অজ্ঞতা, তার উপর শত্রুতা আর জেদ। যেন অন্য জায়গায় সত্য হাজির থাকলেও তা তাদের কাছে পৌঁছাতই না।"
+          },
+          {
+            "en": "It then relays, from ar-Razi by way of Ruh al-Ma'ani, that there are two kinds of barrier against perception. The first keeps a person from seeing even himself; the second keeps him from seeing his surroundings. For the disbelievers, both kinds of barriers against seeing the truth were present. The collar answers the first: a man who cannot bend his neck to lower his eyes cannot see his own self or the state he is in. The walls answer the second.",
+            "bn": "এরপর মাআরিফুল কুরআন রূহুল মাআনীর মাধ্যমে রাযী থেকে বর্ণনা করে: দেখার পথে আড়াল দুই রকম। এক রকম আড়াল মানুষকে নিজেকেই দেখতে দেয় না। আরেক রকম আড়াল তাকে চারপাশ দেখতে দেয় না। অবিশ্বাসীদের বেলায় সত্য দেখার পথে দুটি আড়ালই হাজির ছিল। বেড়ি প্রথম আড়ালের ছবি। যে ঘাড় নুইয়ে চোখ নামাতে পারে না, সে নিজেকে দেখে না, নিজের হালও দেখে না। প্রাচীর দ্বিতীয় আড়ালের ছবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Likeness of Their Refusal",
+          "bn": "তাদের অস্বীকারের উপমা"
+        },
+        "p": [
+          {
+            "en": "Is this a picture or a happening? Ma'arif reports that the majority of commentators declared the verse a similitude of their disbelief and hostility only. At-Tabari reads it that way. The meaning, he says, is that He made their evil deeds fair-seeming to them, so they wander blindly, ya'mahun, see no right course and wake to no truth. He adds that the people of interpretation said much the same, and names Mujahid, Qatada and Ibn Zayd among them.",
+            "bn": "এটি কি উপমা, নাকি কোনো ঘটনার বিবরণ? মাআরিফুল কুরআন জানায়, অধিকাংশ তাফসীরকার আয়াতটিকে শুধু তাদের কুফর আর শত্রুতার উপমা বলেছেন। তাবারীও এভাবেই পড়েন। তাঁর ব্যাখ্যায় অর্থ হলো, তিনি তাদের মন্দ আমলকে তাদের চোখে সুন্দর করে দিয়েছেন। ফলে তারা অন্ধের মতো ঘুরপাক খায়, ইয়া'মাহূন, সঠিক পথ দেখে না, কোনো সত্যের দিকে সজাগ হয় না। তিনি যোগ করেন, তাফসীরের আলেমরাও প্রায় একই কথা বলেছেন, আর তাঁদের কথা তুলে ধরেন। তাঁদের মধ্যে আছেন মুজাহিদ, কাতাদা ও ইবন যায়দ।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari's report and in Ibn Kathir's, says Allah made this a barrier between them and Islam and faith, so they cannot get through to it. In at-Tabari's report he then recited 36:10, whether you warn them or not, and 10:96, those against whom the word of your Lord has come into effect will not believe. Ibn Kathir's report has him recite 10:96 and 10:97. Then he said: whoever Allah has held back is not able.",
+            "bn": "তাবারীর বর্ণনায়, ইবন কাসীরের বর্ণনাতেও, ইবন যায়দ বলেন: আল্লাহ এটিকে তাদের আর ইসলাম ও ঈমানের মাঝে প্রাচীর বানিয়েছেন, তাই তারা সেখানে পৌঁছাতে পারে না। তাবারীর বর্ণনায় এরপর তিনি পাঠ করেন ৩৬:১০: তুমি সতর্ক কর বা না কর। সঙ্গে ১০:৯৬: যাদের উপর তোমার রবের বাণী সত্য হয়ে গেছে, তারা ঈমান আনবে না। ইবন কাসীরের বর্ণনায় তিনি পাঠ করেন ১০:৯৬ ও ১০:৯৭। তারপর বলেন: আল্লাহ যাকে আটকে দিয়েছেন, সে পারে না।"
+          },
+          {
+            "en": "As-Sa'di keeps it short: a barrier that holds them back from faith, and then, on so they do not see, ignorance and wretchedness have overwhelmed them from every side, so the warning did not benefit them. Al-Muyassar puts the picture in plain terms: they are like someone whose road has been blocked in front of him and behind him. On this reading the walls are not stone. They are the state of a people who heard the call and turned from it, until the warning no longer did them any good.",
+            "bn": "সা'দী কথা সংক্ষেপে সারেন: এমন প্রাচীর, যা তাদের ঈমান থেকে আটকে রাখে। তারপর 'তাই তারা দেখতে পায় না' অংশে বলেন, অজ্ঞতা আর দুর্ভাগ্য চারদিক থেকে তাদের ডুবিয়ে দিয়েছে, তাই সতর্কবাণী তাদের কোনো কাজে আসেনি। মুয়াসসার ছবিটা সহজ ভাষায় দেয়: তারা এমন লোকের মতো, যার পথ সামনে থেকেও বন্ধ, পেছন থেকেও বন্ধ। এই পাঠে প্রাচীরগুলো ইট-পাথরের নয়। এগুলো এমন এক জনগোষ্ঠীর অবস্থা, যারা দাওয়াত শুনেছে আর মুখ ফিরিয়েছে, শেষে সতর্কবাণী তাদের আর কোনো উপকার করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Jahl and the Fallen Stone",
+          "bn": "আবু জাহল ও খসে পড়া পাথর"
+        },
+        "p": [
+          {
+            "en": "Some commentators, Ma'arif notes, took the verse instead as the description of an event: Abu Jahl and others, bent on killing or hurting the Prophet ﷺ, lunged towards him, and Allah cast a curtain over their eyes. At-Tabari, under it is mentioned, says the verse came down about Abu Jahl when he swore to kill him. He then gives 'Ikrima's report, which Ibn Kathir also carries: Abu Jahl threatened what he would do if he saw Muhammad, and when the others pointed him out, Abu Jahl could not see him.",
+            "bn": "মাআরিফুল কুরআন জানায়, কিছু তাফসীরকার আয়াতটিকে বরং এক ঘটনার বিবরণ ধরেছেন। আবু জাহল ও আরও কয়েকজন নবী ﷺ-কে হত্যা বা আঘাত করার জন্য তাঁর দিকে ছুটে গিয়েছিল, আর আল্লাহ তাদের চোখে পর্দা ফেলে দেন। তাবারী 'উল্লেখ করা হয়' বলে জানান, আবু জাহল যখন তাঁকে হত্যার কসম খেয়েছিল, তখন আয়াতটি তার সম্পর্কে নাযিল হয়। এরপর তিনি ইকরিমার বর্ণনা আনেন, যা ইবন কাসীরেও আছে। আবু জাহল হুমকি দিয়েছিল, মুহাম্মাদকে দেখলে কী করবে। অন্যরা তাঁকে দেখিয়ে দিলেও সে তাঁকে দেখতে পায়নি।"
+          },
+          {
+            "en": "Al-Qurtubi adds a report from Muqatil: after Abu Jahl came back without reaching the Prophet ﷺ, the stone having fallen from his hand, a man of Banu Makhzum took it up, and as he drew near, Allah blotted out his sight. From as-Suddi he gives what they do not see as Muhammad, when they conspired to kill him. Both he and Ibn Kathir carry an Ibn Ishaq report, Ibn Kathir's through Muhammad ibn Ka'b, al-Qurtubi's naming 'Utba and Shayba, Abu Jahl and Umayya ibn Khalaf. In both, the Prophet ﷺ came out with dust in his hand, reciting Ya Sin and this verse.",
+            "bn": "কুরতুবী মুকাতিলের একটি বর্ণনা যোগ করেন। আবু জাহল নবী ﷺ পর্যন্ত পৌঁছাতে না পেরে ফিরে আসে, পাথর তার হাত থেকে পড়ে গিয়েছিল। তখন বনু মাখযূমের এক লোক পাথরটি তুলে নেয়, আর কাছে যেতেই আল্লাহ তার দৃষ্টি মুছে দেন। সুদ্দী থেকে তিনি আনেন, তারা যাঁকে দেখতে পায় না তিনি মুহাম্মাদ, যখন তারা তাঁকে হত্যার ষড়যন্ত্র করেছিল। কুরতুবী ও ইবন কাসীর দুজনেই ইবন ইসহাকের এক বর্ণনা আনেন, ইবন কাসীর আনেন মুহাম্মাদ ইবন কা'বের সূত্রে। কুরতুবীর বর্ণনায় নাম আছে উতবা, শায়বা, আবু জাহল ও উমাইয়া ইবন খালাফের। দুই বর্ণনাতেই নবী ﷺ হাতে মাটি নিয়ে বেরিয়ে আসেন, মুখে সূরা ইয়াসীন আর এই আয়াত।"
+          },
+          {
+            "en": "The night of the watch at his door is told in the article on 8:30 and is not retold here. Ma'arif's judgement on all of these is direct: most of these are weak narrations, and the tafsir of the verse cannot be based on such sources. They come through at-Tabari's and Ibn Ishaq's chains or are cited with no chain at all, and none of the commentaries consulted here attaches a sound, graded hadith to this verse. They are mentioned as what the commentators relay, and nothing below rests on them.",
+            "bn": "তাঁর দরজায় পাহারা বসানোর সেই রাতের কাহিনি ৮:৩০ আয়াতের প্রবন্ধে আছে, এখানে আর বলা হলো না। এসব বর্ণনা নিয়ে মাআরিফুল কুরআনের রায় সোজাসাপটা: এর বেশিরভাগই দুর্বল বর্ণনা, আর এমন উৎসের উপর আয়াতের তাফসীর দাঁড় করানো যায় না। এগুলো এসেছে তাবারী ও ইবন ইসহাকের সনদে, কিছু এসেছে সনদ ছাড়াই। এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে সহীহ বলে চিহ্নিত কোনো হাদীস যুক্ত করেনি। তাই এগুলো উল্লেখ করা হলো তাফসীরকারদের বর্ণনা হিসেবেই, পরের কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This World Ahead or Behind",
+          "bn": "দুনিয়া সামনে, না পেছনে"
+        },
+        "p": [
+          {
+            "en": "What do before them and behind them stand for? Mujahid, in at-Tabari and in Ibn Kathir, says both barriers are from the truth, so they waver, yataraddadun, turning back and forth. Qatada, in the same two, calls them errors, dalalat, which Ibn Kathir's English renders as: they move from one form of misguidance to another. On these readings front and back together mean being shut in on every side.",
+            "bn": "সামনে আর পেছনে বলতে কী বোঝায়? তাবারী ও ইবন কাসীরে মুজাহিদ বলেন, দুটো প্রাচীরই সত্য থেকে আড়াল, তাই তারা দোদুল্যমান, ইয়াতারাদ্দাদূন, একবার এদিক যায়, একবার ওদিক। ওই দুই তাফসীরেই কাতাদা এগুলোকে বলেন দালালাত, নানা গোমরাহি। ইবন কাসীরের ইংরেজি সংস্করণ কথাটা এভাবে দেয়: তারা একটা গোমরাহি থেকে আরেকটায় সরে যায়। এই ব্যাখ্যাগুলোতে সামনে আর পেছন মিলে বোঝায় চারদিক থেকে আটকা পড়া।"
+          },
+          {
+            "en": "Al-Qurtubi gives from ad-Dahhak a different map: before them is this world and behind them the Hereafter. They were blind to the raising and blind to accepting the laws in this world, and 41:25 is cited beside it, explained as companions who made this world attractive to them and called them to deny the Hereafter. Two further readings follow under it is said: delusion by this world before them and denial of the Hereafter behind, or the reverse, the Hereafter before them and this world behind. The article on 41:25 lays these out.",
+            "bn": "কুরতুবী দাহহাকের কাছ থেকে আলাদা এক নকশা আনেন: সামনে দুনিয়া, পেছনে আখিরাত। তারা পুনরুত্থানের ব্যাপারে অন্ধ হয়েছে, দুনিয়াতে শরীয়ত মেনে নেওয়ার ব্যাপারেও অন্ধ হয়েছে। পাশে উদ্ধৃত হয়েছে ৪১:২৫, আর তার ব্যাখ্যা: এমন সঙ্গী, যারা দুনিয়াকে তাদের চোখে সুন্দর করে দেখিয়েছে আর আখিরাতকে মিথ্যা বলতে ডেকেছে। এরপর 'বলা হয়' দিয়ে আরও দুটি মত আসে। এক মতে সামনে দুনিয়ার ধোঁকা, পেছনে আখিরাত অস্বীকার। আরেক মতে উল্টো, সামনে আখিরাত, পেছনে দুনিয়া। ৪১:২৫ আয়াতের প্রবন্ধে এগুলো সাজানো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saddan, Suddan and Night-Blindness",
+          "bn": "সাদ্দান, সুদ্দান ও রাতকানা"
+        },
+        "p": [
+          {
+            "en": "Saddan comes twice in the verse. Al-Baghawi records that Hamza, al-Kisa'i and Hafs read it with fatha, saddan, and the others with damma, suddan; the text in the reader's hands, in the reading of Hafs, has the fatha. At-Tabari defines sadd as the barrier between two things and draws a distinction: with fatha it is a barrier made by the sons of Adam, and with damma it is a barrier made by Allah.",
+            "bn": "আয়াতে সাদ্দান শব্দটি আসে দুবার। বাগাভী জানান, হামযা, কিসাঈ ও হাফস পড়েছেন ফাতহা দিয়ে, সাদ্দান, আর বাকিরা দাম্মা দিয়ে, সুদ্দান। পাঠকের হাতে যে মুসহাফ, তা হাফসের কিরাআতে, তাতে ফাতহা। তাবারী সাদ্দের সংজ্ঞা দেন: দুটি জিনিসের মাঝখানের আড়াল। সঙ্গে একটা পার্থক্যও তুলে ধরেন। ফাতহা হলে সেটা আদমসন্তানের বানানো আড়াল, দাম্মা হলে আল্লাহর বানানো আড়াল।"
+          },
+          {
+            "en": "He gives the damma to the readers of Madina, Basra and some of Kufa, and the fatha to some Makkans and most Kufans, and states his preference openly: the damma is the more pleasing of the two readings to me, though the other is permissible and sound. Al-Qurtubi, more briefly, calls them two dialects and refers back to his discussion in al-Kahf, which the article on 18:94 takes up. Both readings are recited, and neither is a mistake.",
+            "bn": "তাবারী জানান, দাম্মা দিয়ে পড়েছেন মদীনা ও বসরার কারীরা আর কূফার কয়েকজন, আর ফাতহা দিয়ে মক্কার কয়েকজন ও কূফার অধিকাংশ কারী। নিজের পছন্দও তিনি খোলাখুলি বলেন: দুটি কিরাআতের মধ্যে দাম্মাই আমার বেশি পছন্দের, যদিও অন্যটিও বৈধ ও সঠিক। কুরতুবী সংক্ষেপে বলেন, এ দুটি দুই আঞ্চলিক রীতি, আর সূরা কাহফে তাঁর আগের আলোচনার কথা মনে করিয়ে দেন। ১৮:৯৪ আয়াতের প্রবন্ধে সেই প্রসঙ্গ আছে। দুটি কিরাআতই পড়া হয়, কোনোটিই ভুল নয়।"
+          },
+          {
+            "en": "The verb has a variant too. At-Tabari reports that Ibn 'Abbas (RA) read fa-a'shaynahum, with 'ayn, from 'asha, which is to walk by night and not see. Al-Qurtubi gives the reading to Ibn 'Abbas (RA), 'Ikrima and Yahya ibn Ya'mur, defines 'asha as weak sight that cannot see by night, cites 43:36, and concludes that the meanings are close: We blinded them. The article on 43:36 explains the word there. Al-Baghawi glosses fa-aghshaynahum, the reading in the text, the same way, We blinded them, from taghshiya, covering.",
+            "bn": "ক্রিয়াপদেও আরেকটি পাঠ আছে। তাবারী জানান, ইবন আব্বাস (রাঃ) পড়তেন ফাআ'শাইনাহুম, আইন দিয়ে। শব্দটি আল-আশা থেকে, অর্থাৎ রাতে হাঁটা অথচ কিছু না দেখা। কুরতুবী এ পাঠ ইবন আব্বাস (রাঃ), ইকরিমা ও ইয়াহইয়া ইবন ইয়া'মুরের বলে উল্লেখ করেন। তাঁর সংজ্ঞায় আল-আশা হলো চোখের দুর্বলতা, যাতে রাতে দেখা যায় না, মানে রাতকানা। তিনি ৪৩:৩৬ উদ্ধৃত করেন, তারপর বলেন, অর্থ কাছাকাছি: আমি তাদের অন্ধ করে দিয়েছি। ৪৩:৩৬ আয়াতের প্রবন্ধে শব্দটির ব্যাখ্যা আছে। মুসহাফের পাঠ ফাআগশাইনাহুম, বাগাভী তারও একই অর্থ দেন: আমি তাদের অন্ধ করেছি, তাগশিয়া থেকে, অর্থাৎ ঢেকে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Covered Eye Misses",
+          "bn": "ঢাকা চোখ যা দেখে না"
+        },
+        "p": [
+          {
+            "en": "What exactly do they not see? At-Tabari says He put a covering over their sight, so they see no guidance and draw no benefit from it, and gives the same words from Qatada. Ibn Kathir: they cannot benefit from good nor be guided to it. Al-Baghawi: the way of guidance. Al-Muyassar says their sight was blinded because of their kufr and arrogance, and closes: everyone who meets the call of Islam with turning away and obstinacy deserves this punishment. The sentence ends his comment on this audience; it names no person, and this article applies it to nobody living.",
+            "bn": "ঠিক কী তারা দেখতে পায় না? তাবারী বলেন, তিনি তাদের দৃষ্টির উপর আবরণ দিয়েছেন, তাই তারা হিদায়াত দেখে না, তা থেকে কোনো উপকারও পায় না। কাতাদা থেকেও তিনি একই কথা আনেন। ইবন কাসীর বলেন, কল্যাণ থেকে তারা উপকার পায় না, তার দিকে পথও পায় না। বাগাভীর কথায়, হিদায়াতের পথ। মুয়াসসার বলে, তাদের কুফর আর অহংকারের কারণে তাদের দৃষ্টি অন্ধ করা হয়েছে। তারপর শেষ করে এ কথায়: যে-ই ইসলামের দাওয়াতের জবাব দেয় মুখ ফিরিয়ে আর জেদ ধরে, সে এই শাস্তির যোগ্য। বাক্যটি এই শ্রোতাদের নিয়ে তার আলোচনার সমাপ্তি। এতে কারও নাম নেই, আর এ প্রবন্ধ এটি আজকের কোনো জীবিত মানুষের উপর খাটায় না।"
+          },
+          {
+            "en": "Ibn Kathir, as seen above, speaks of those decreed to be among the doomed, and on 36:10 says that Allah has decreed they will be misguided, so warning them will not help them. Ma'arif stresses choice: Allah set out two ways and let people choose, and once a person has chosen kufr and taken to it, Allah assembles for him everything he needs to achieve that end. Both views are recorded here as theirs; this article takes no side on how decree and choice meet.",
+            "bn": "ইবন কাসীর, আগেই যেমন দেখা গেছে, তাদের কথা বলেন যাদের হতভাগাদের দলে থাকা নির্ধারিত। ৩৬:১০ আয়াতে তিনি বলেন, আল্লাহ ফয়সালা করে রেখেছেন যে তারা পথভ্রষ্ট থাকবে, তাই সতর্ক করা তাদের কোনো কাজে আসবে না। মাআরিফুল কুরআন জোর দেয় বাছাইয়ের উপর। আল্লাহ দুটি পথ সামনে রেখেছেন, বেছে নেওয়ার সুযোগ দিয়েছেন। কেউ কুফর বেছে নিয়ে সে পথ ধরলে আল্লাহ তার জন্য সেই লক্ষ্যে পৌঁছানোর সব উপকরণ জুগিয়ে দেন। দুটি মতই এখানে তাঁদের মত হিসেবে রাখা হলো। তাকদীর আর ইচ্ছার স্বাধীনতা কীভাবে মেলে, সে প্রশ্নে এ প্রবন্ধ কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Past Audience, a Present Mirror",
+          "bn": "অতীতের শ্রোতা, আজকের আয়না"
+        },
+        "p": [
+          {
+            "en": "The verse describes what it describes: the mushrikun of Makkah who met the warning with refusal, with Abu Jahl and others named in the reports. It speaks of a past audience. It licenses nothing against any living person or community, and no person today may be called sealed, collared or blind on its strength. The judgement it carries belongs to Allah alone, not to the reader.",
+            "bn": "আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: মক্কার সেই মুশরিকরা, যারা সতর্কবাণীর জবাব দিয়েছিল প্রত্যাখ্যান দিয়ে, বর্ণনাগুলোতে যাদের মধ্যে আবু জাহল ও আরও কয়েকজনের নাম আসে। কথাটা অতীতের এক শ্রোতাদলের। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। এর জোরে আজ কাউকে মোহর-মারা, বেড়ি-পরা বা অন্ধ বলা যায় না। এতে যে রায়, তা কেবল আল্লাহর, পাঠকের নয়।"
+          },
+          {
+            "en": "For the reader the verse is a mirror, not a label. The two barriers Ma'arif describes ask two plain questions: can I see myself, and can I see what is around me? The next verses, 36:11 and 36:12, turn to whoever the warning does reach: the person who follows the reminder and fears the Most Merciful unseen. That door stands open to anyone still reading.",
+            "bn": "পাঠকের কাছে আয়াতটি তকমা নয়, আয়না। মাআরিফুল কুরআনের দুটি আড়াল দুটি সোজা প্রশ্ন তোলে: আমি কি নিজেকে দেখতে পাই? চারপাশে যা আছে, তা কি দেখতে পাই? পরের আয়াত ৩৬:১১ ও ৩৬:১২ ফিরে তাকায় তাদের দিকে, যাদের কাছে সতর্কবাণী সত্যিই পৌঁছায়: যে উপদেশ মেনে চলে আর না দেখেও দয়াময়কে ভয় করে। যে এখনো পড়ছে, তার জন্য সে দরজা খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "36:11-12": {
     "sections": [
       {

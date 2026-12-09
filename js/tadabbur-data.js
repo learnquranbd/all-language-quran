@@ -51849,6 +51849,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Unlike things can each be a gift: drink the sweet with thanks, take what the salt holds, and seek your living as His bounty.",
     "lessonBn": "ভিন্ন ভিন্ন জিনিসের প্রত্যেকটাই নিয়ামত হতে পারে: মিঠা পানি পান করুন শোকরের সঙ্গে, লোনা যা দেয় তা গ্রহণ করুন, আর রুজি খুঁজুন তাঁর অনুগ্রহ হিসেবে।"
+  },
+  "36:9": {
+    "reflectionEn": "A wall in front, a wall behind, and a covering laid over the eyes, so they do not see. The verse comes straight after the collars that force the chin upward, and it pictures people who had heard the warning again and again and turned from it until it no longer reached them. A person can stand in full daylight and see nothing, because what blocks the view is not in the eyes. The verse describes a past audience and gives me no right to call anyone today blind. It turns back on me instead. Which truth have I pushed away so often that I no longer notice it? What have I set up in front of me, and behind me, that hides the way?",
+    "reflectionBn": "সামনে প্রাচীর, পেছনে প্রাচীর, তার উপর চোখ ঢাকা পর্দা। তাই তারা দেখতে পায় না। আয়াতটি আসে গলার সেই বেড়ির ঠিক পরে, যা থুতনি ঠেলে উপরে তুলে রাখে। ছবিটা এমন লোকদের, যারা সতর্কবাণী বারবার শুনেছে আর বারবার মুখ ফিরিয়েছে, শেষে সে কথা আর তাদের কাছে পৌঁছায়নি। ভরদুপুরে দাঁড়িয়েও মানুষ কিছুই না দেখতে পারে, কারণ আড়ালটা চোখে নয়। আয়াতটি অতীতের এক শ্রোতাদলের কথা বলে। আজ কাউকে অন্ধ বলে দাগানোর অধিকার আমাকে দেয় না। বরং প্রশ্নটা ফিরে আসে আমার দিকেই। কোন সত্যকে আমি এত বার ঠেলে সরিয়েছি যে এখন আর চোখেই পড়ে না? নিজের সামনে আর পেছনে আমি কী দাঁড় করিয়ে রেখেছি, যা পথটা আড়াল করে দেয়?",
+    "pointsEn": [
+      "Is there a reminder I have heard so many times that it now slides past me without landing anywhere?",
+      "The collar in the verse keeps the head stiffly raised. Where has pride kept me from lowering my eyes to look honestly at myself?",
+      "What sits in front of my eyes all day, a screen, a worry, a wish, and leaves no room to see the state I am in?",
+      "When a warning reaches me, do I let it open a way, or do I treat it as something to get through and forget?",
+      "When I see someone refuse the truth, do I keep praying for them and speaking gently, or do I quietly declare them beyond reach?"
+    ],
+    "pointsBn": [
+      "এমন কোনো উপদেশ কি আছে, যা এত বার শুনেছি যে এখন কোথাও না ঠেকে পাশ কাটিয়ে চলে যায়?",
+      "আয়াতের বেড়ি মাথাটা শক্ত করে উঁচিয়ে রাখে। অহংকার কোথায় আমাকে চোখ নামিয়ে সৎভাবে নিজের দিকে তাকাতে দেয়নি?",
+      "সারা দিন আমার চোখের সামনে কী থাকে? কোনো পর্দা, কোনো দুশ্চিন্তা, কোনো বাসনা? নিজের হালটা দেখার জায়গা কি তাতে আর থাকে?",
+      "সতর্কবাণী এলে আমি কি তাকে পথ খুলে দিতে দিই, নাকি কোনোমতে পার করে ভুলে যাওয়ার মতো একটা কাজ মনে করি?",
+      "কাউকে সত্য প্রত্যাখ্যান করতে দেখলে আমি কি তার জন্য দোয়া করে নরম সুরে কথা বলে যাই, নাকি মনে মনে তাকে নাগালের বাইরে ঘোষণা করে দিই?"
+    ],
+    "lessonEn": "The verse pictures people walled off from a truth they kept refusing. Turn towards the warning while it still reaches you, and never declare anyone else beyond reach.",
+    "lessonBn": "আয়াতটি এমন লোকদের ছবি আঁকে, যারা বারবার যে সত্য ফিরিয়ে দিয়েছে তা থেকেই প্রাচীরে আটকা পড়েছে। সতর্কবাণী যতক্ষণ আপনার কাছে পৌঁছায়, তার দিকে ফিরুন, আর অন্য কাউকে কখনো নাগালের বাইরে ঘোষণা করবেন না।"
   }
 };
 
