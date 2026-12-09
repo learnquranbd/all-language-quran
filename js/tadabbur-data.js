@@ -53069,6 +53069,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Life, death and every matter, great or slight, come to be by Allah's word alone. Fear no one else over them, and bring every need to Him.",
     "lessonBn": "জীবন, মৃত্যু আর ছোট-বড় প্রতিটি বিষয় কেবল আল্লাহর এক কথাতেই হয়। এসব নিয়ে আর কাউকে ভয় করবেন না, আর প্রতিটি প্রয়োজন তাঁর কাছেই নিয়ে যান।"
+  },
+  "40:43": {
+    "reflectionEn": "A man who had hidden his faith is now saying it aloud to Pharaoh's people. You call me to one thing, he tells them, and I call you to Allah. Then he weighs the two calls. What they invite him to has no call in this world or the next: it cannot answer when called on, and it has no right to be called on. Our return is to Allah, he adds, and those who go past every limit are the people of the Fire. He does not say your return. He says ours, and counts himself with them. I am called every day by things that promise a great deal. Which of them could answer me if I called on it in need?",
+    "reflectionBn": "যে লোক এতদিন ঈমান গোপন রেখেছিলেন, তিনি এখন ফেরাউনের লোকদের সামনে খোলাখুলি কথা বলছেন। তোমরা আমাকে এক দিকে ডাকছ, আর আমি তোমাদের ডাকছি আল্লাহর দিকে। তারপর তিনি দুই ডাককে পাশাপাশি মেপে দেখেন। ওরা তাঁকে যার দিকে ডাকছে, দুনিয়াতেও তার কোনো ডাক নেই, আখিরাতেও নেই। ডাকলে সে সাড়া দিতে পারে না, আর তাকে ডাকার কোনো হকও তার নেই। তিনি আরও বলেন, আমাদের ফেরা আল্লাহর কাছেই, আর যারা সব সীমা ছাড়িয়ে যায় তারাই আগুনের বাসিন্দা। তিনি বলেননি তোমাদের ফেরা। বলেছেন আমাদের, নিজেকেও ওদের সঙ্গে গুনেছেন। প্রতিদিন কত কিছু আমাকে ডাকে, বড় বড় প্রতিশ্রুতি দেয়। বিপদে পড়ে ডাকলে এদের কোনটা আমার ডাকে সাড়া দিতে পারবে?",
+    "pointsEn": [
+      "What is calling me most loudly this week, and could it answer me if I called on it in real need?",
+      "When I am afraid or in want, where does my heart turn first: to Allah, or to something that has no answer to give?",
+      "When I warn or advise someone, do I speak as a person who will also return to Allah, or as if I stood outside the reckoning?",
+      "In which part of my life have I gone past a limit Allah drew, and started calling it normal?",
+      "If I held firmly that every road ends with Allah, which call would I stop answering today?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে সবচেয়ে জোরে কোন জিনিস আমাকে ডাকছে? সত্যিকারের প্রয়োজনে আমি তাকে ডাকলে সে কি আমার ডাকে সাড়া দিতে পারবে?",
+      "ভয় পেলে বা অভাবে পড়লে আমার মন আগে কোন দিকে ছোটে: আল্লাহর দিকে, নাকি এমন কিছুর দিকে যার দেওয়ার মতো কোনো জবাবই নেই?",
+      "কাউকে সতর্ক করার বা উপদেশ দেওয়ার সময় আমি কি এমনভাবে কথা বলি যেন আমাকেও আল্লাহর কাছে ফিরতে হবে, নাকি যেন আমি হিসাবের বাইরে দাঁড়িয়ে আছি?",
+      "জীবনের কোন জায়গায় আমি আল্লাহর টানা সীমা পেরিয়ে গেছি, আর এখন সেটাকেই স্বাভাবিক বলে চালাচ্ছি?",
+      "প্রতিটি পথ শেষে আল্লাহর কাছেই গিয়ে থামে, এ কথা মনে দৃঢ় রাখলে আজ কোন ডাকে সাড়া দেওয়া আমি বন্ধ করে দিতাম?"
+    ],
+    "lessonEn": "Test every call by asking whether it could answer you in this world or the next. Your return, like everyone's, is to Allah, so stay within His limits.",
+    "lessonBn": "প্রতিটি ডাককে এই প্রশ্নে যাচাই করুন: দুনিয়ায় বা আখিরাতে সে কি আপনার ডাকে সাড়া দিতে পারবে? সবার মতো আপনার ফেরাও আল্লাহর কাছে, তাই তাঁর সীমার ভেতরে থাকুন।"
   }
 };
 

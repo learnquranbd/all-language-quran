@@ -3291,6 +3291,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Invitations Side by Side",
+          "bn": "পাশাপাশি দুই আহ্বান"
+        },
+        "p": [
+          {
+            "en": "La jarama annama tad'unani ilayhi laysa lahu da'watun fi d-dunya wa la fi l-akhirah, wa anna maraddana ila-llah, wa anna l-musrifina hum ashabu n-nar: assuredly, what you call me to has no da'wah in this world or in the Hereafter, our return is to Allah, and the transgressors are the companions of the Fire. The believing man of Pharaoh's family, introduced in 40:28, is still speaking. At-Tabari names the people he is addressing: Pharaoh and his people.",
+            "bn": "লা জারামা আন্নামা তাদঊনানী ইলাইহি লাইসা লাহূ দাওয়াতুন ফিদ-দুনইয়া ওয়ালা ফিল-আখিরাহ, ওয়া আন্না মারাদ্দানা ইলাল্লাহ, ওয়া আন্নাল মুসরিফীনা হুম আসহাবুন নার: নিঃসন্দেহে তোমরা আমাকে যার দিকে ডাকছ, দুনিয়াতেও তার কোনো দাওয়াহ নেই, আখিরাতেও নেই। আমাদের ফেরা আল্লাহর কাছে, আর সীমালঙ্ঘনকারীরাই আগুনের বাসিন্দা। কথা বলছেন ফেরাউন পরিবারের সেই মু'মিন পুরুষ, ৪০:২৮ আয়াতে যাঁর পরিচয় এসেছে। তাঁর ভাষণ এখনো চলছে। তাবারী জানান, কথাগুলো তিনি বলছিলেন ফেরাউন আর তার জাতিকে।"
+          },
+          {
+            "en": "The two verses before it set up a contrast. In 40:41 he asks how it is that he calls them to salvation while they call him to the Fire. In 40:42 they call him to disbelieve in Allah and to associate with Him what he has no knowledge of, while he calls them to the Mighty, the Forgiving. The abridged English Ibn Kathir explains salvation as worshipping Allah alone and believing in His Messenger, and no knowledge as having no proof or evidence. Allah, he adds, for all His might, still forgives whoever repents to Him.",
+            "bn": "আগের দুই আয়াত একটা বৈপরীত্য সাজিয়ে রাখে। ৪০:৪১ আয়াতে তিনি প্রশ্ন করেন, এ কেমন কথা, আমি তোমাদের ডাকছি মুক্তির দিকে আর তোমরা আমাকে ডাকছ আগুনের দিকে? ৪০:৪২ আয়াতে বলেন, তোমরা আমাকে ডাকছ আল্লাহর সঙ্গে কুফরি করতে, আর এমন কিছুকে তাঁর শরিক বানাতে যার ব্যাপারে আমার কোনো জ্ঞান নেই। অথচ আমি তোমাদের ডাকছি মহাপরাক্রমশালী, পরম ক্ষমাশীলের দিকে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, মুক্তি মানে এক আল্লাহর ইবাদত আর তাঁর রসূলের প্রতি ঈমান। জ্ঞান না থাকা মানে কোনো দলিল-প্রমাণ না থাকা। তিনি আরও বলেন, এত পরাক্রম সত্ত্বেও যে তাঁর কাছে তওবা করে, আল্লাহ তাকে ক্ষমা করেন।"
+          },
+          {
+            "en": "Verse 40:43 closes the comparison with three statements, each opened by anna, that. The first concerns what they call him to, the second the place where every caller ends up, and the third who will be in the Fire. The root of calling, d-'-w, runs through all three verses: I call you, you call me, and now a da'wah that the thing they offer does not possess. Before the commentators explain that word, they explain the two words that open the verse.",
+            "bn": "৪০:৪৩ আয়াত এই তুলনা শেষ করে তিনটি কথায়, আর প্রতিটির শুরুতে আছে আন্না, অর্থাৎ 'যে'। প্রথমটি ওরা যার দিকে ডাকছে তার সম্পর্কে। দ্বিতীয়টি প্রত্যেক আহ্বানকারী শেষে কোথায় গিয়ে পৌঁছায় তা নিয়ে। তৃতীয়টি আগুনে কারা থাকবে তা নিয়ে। ডাকার ধাতু দাল-আইন-ওয়াও এই তিনটি আয়াত জুড়েই চলেছে: আমি তোমাদের ডাকি, তোমরা আমাকে ডাকো, আর এখন এমন এক দাওয়াহ, যা ওদের পেশ করা জিনিসটির নেই। সেই শব্দের ব্যাখ্যায় যাওয়ার আগে তাফসীরকারেরা আয়াতের প্রথম দুটি শব্দ খুলে বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truly, No Lie, Yes Indeed",
+          "bn": "সত্যিই, মিথ্যা নয়, অবশ্যই"
+        },
+        "p": [
+          {
+            "en": "La jarama is glossed in several ways, and Ibn Kathir sets out who said what. As-Suddi and Ibn Jarir, that is at-Tabari himself, take it as haqqan, truly. Ad-Dahhak says it means la kadhib, no lie. 'Ali ibn Abi Talha reports from Ibn 'Abbas (RA) that it means bala, yes indeed. At-Tabari's own gloss does open with 'truly', and al-Baghawi, al-Qurtubi and the Muyassar use the same word. As-Sa'di doubles it: truly and with certainty.",
+            "bn": "লা জারামার ব্যাখ্যা একাধিক, আর কে কী বলেছেন, ইবন কাসীর তা গুছিয়ে দেন। সুদ্দী আর ইবন জারীর, অর্থাৎ স্বয়ং তাবারী, এর অর্থ নেন হাক্কান, সত্যিই। দাহহাক বলেন, এর মানে লা কাযিব, মিথ্যা নয়। আলী ইবন আবী তালহা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এর অর্থ বালা, অবশ্যই। তাবারীর নিজের ব্যাখ্যাও 'সত্যিই' দিয়ে শুরু হয়, আর বাগাভী, কুরতুবী ও মুয়াসসারও একই শব্দ ব্যবহার করেন। সা'দী শব্দটা দ্বিগুণ করেন: সত্যিই, নিশ্চিতভাবে।"
+          },
+          {
+            "en": "Al-Qurtubi notes that he discussed the phrase earlier in his commentary, and the article on 11:22 traces its history. Here he adds two light points of grammar. The ma in annama means alladhi, that which, so the clause speaks of the thing they call him to. And on the view Sibawayh reports from al-Khalil, that la jarama is a rebuttal of what was said before it, the anna clauses can stand as the subject of an implied 'it has become binding': binding is the falsity of what you call me to, the return to Allah, and the transgressors' being people of the Fire.",
+            "bn": "কুরতুবী জানান, বাক্যাংশটি নিয়ে তিনি আগেই আলোচনা করেছেন, আর এর ইতিহাস ১১:২২ আয়াতের প্রবন্ধে আছে। এখানে তিনি ব্যাকরণের দুটি হালকা কথা যোগ করেন। আন্নামা-র মা এখানে আল্লাযী, অর্থাৎ 'যা'। তাই বাক্যটি সেই জিনিসের কথা বলছে, যার দিকে ওরা তাঁকে ডাকছে। আর সিবাওয়াইহ খলীল থেকে যে মত বর্ণনা করেন, তাতে লা জারামা আগের কথার প্রত্যাখ্যান। সে হিসেবে আন্না দিয়ে শুরু হওয়া অংশগুলোকে উহ্য 'অনিবার্য হয়ে গেছে' কথাটির কর্তা ধরা যায়। অর্থ দাঁড়ায়: অনিবার্য হয়ে গেছে তোমাদের ডাকা জিনিসের অসারতা, আল্লাহর কাছে ফেরা, আর সীমালঙ্ঘনকারীদের আগুনের বাসিন্দা হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call That Finds No Answer",
+          "bn": "ডাকলেও জবাব আসে না"
+        },
+        "p": [
+          {
+            "en": "Laysa lahu da'wah: it has no da'wah. What exactly does it lack? The commentators answer in more than a single way, and this article keeps them side by side. The first group reads da'wah as a call that gets answered. As-Suddi, quoted by Ibn Kathir, says it does not answer the person who calls on it, neither in this world nor in the Hereafter. Al-Baghawi gives as-Suddi in nearly the same words, that it responds to nobody in either world, followed by a gloss: that is, it has no answering of a call.",
+            "bn": "লাইসা লাহূ দাওয়াহ: তার কোনো দাওয়াহ নেই। ঠিক কী নেই তার? তাফসীরকারদের উত্তর একরকম নয়, আর এ প্রবন্ধ কোনোটিকে বেছে না নিয়ে সবগুলো পাশাপাশি রাখে। প্রথম দলের কাছে দাওয়াহ মানে এমন ডাক, যার সাড়া মেলে। ইবন কাসীর সুদ্দীর কথা উদ্ধৃত করেন: যে তাকে ডাকে, সে তার ডাকে সাড়া দেয় না, দুনিয়াতেও না, আখিরাতেও না। বাগাভীও প্রায় একই ভাষায় সুদ্দীর কথা আনেন, দুই জগতের কোথাও সে কারও ডাকে সাড়া দেয় না। সঙ্গে একটি ব্যাখ্যাও আছে: মানে, ডাকের কোনো জবাব তার কাছ থেকে আসে না।"
+          },
+          {
+            "en": "Al-Qurtubi gives az-Zajjaj with a qualifier: it has no answering of a call that would bring benefit. At-Tabari reads da'wah as du'a', calling, and gives his reason in a clause: the idol is lifeless matter, it does not speak and understands nothing. He then carries shorter sayings, which Ibn Kathir also gives. Mujahid: the idol is nothing. Qatada: it neither benefits nor harms. Ibn Kathir sets 46:5, 46:6 and 35:14 beside the verse, passages in which whatever is called on besides Allah does not answer.",
+            "bn": "কুরতুবী যাজ্জাজের মত আনেন একটি শর্ত জুড়ে: তার এমন কোনো সাড়া নেই, যা কোনো উপকারে আসে। তাবারী দাওয়াহ-কে পড়েন দুআ, অর্থাৎ ডাকা হিসেবে, আর কারণটা দেন এক বাক্যে: মূর্তি প্রাণহীন জড় বস্তু, কথা বলে না, কিছুই বোঝে না। এরপর তিনি কয়েকটি ছোট উক্তি আনেন, যা ইবন কাসীরেও আছে। মুজাহিদ: মূর্তি কিছুই নয়। কাতাদা: সে উপকারও করে না, ক্ষতিও না। ইবন কাসীর আয়াতটির পাশে রাখেন ৪৬:৫, ৪৬:৬ ও ৩৫:১৪, যেখানে আল্লাহ ছাড়া যাকেই ডাকা হয়, সে সাড়া দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Claim Nor Intercession",
+          "bn": "দাবিও নেই, সুপারিশও নেই"
+        },
+        "p": [
+          {
+            "en": "A second group reads da'wah not as a reply but as a standing. Al-Qurtubi gives a view from someone other than az-Zajjaj, whom he leaves unnamed: it has no da'wah that would make divinity binding for it, in this world or the next. From al-Kalbi he gives another word: it has no shafa'ah, no intercession, in this world or the next. On these readings the verse denies the idol a rank, not only a voice. It holds nothing that could make it a god, and nothing that could make it a pleader on anyone's behalf.",
+            "bn": "দ্বিতীয় দল দাওয়াহ-কে সাড়া হিসেবে নয়, মর্যাদা হিসেবে পড়ে। কুরতুবী যাজ্জাজ ছাড়া আরেকজনের মত আনেন, তাঁর নাম বলেন না: দুনিয়া বা আখিরাতে তার এমন কোনো দাওয়াহ নেই, যা তার জন্য ইলাহ হওয়াকে অনিবার্য করে। কালবী থেকে তিনি আনেন আরেকটি শব্দ: দুনিয়াতেও তার কোনো শাফাআত, অর্থাৎ সুপারিশ নেই, আখিরাতেও নেই। এ ব্যাখ্যায় আয়াতটি মূর্তির শুধু কণ্ঠ নয়, মর্যাদাও অস্বীকার করে। তাকে ইলাহ বানাতে পারে এমন কিছু তার নেই, কারও হয়ে সুপারিশ করার যোগ্যতাও নেই।"
+          },
+          {
+            "en": "Al-Baghawi records a third reading under 'it was said'. In this world the idols have no da'wah because they claim no lordship and call nobody to worship them; in the Hereafter they disown those who worshipped them. Read this way, the believer's words expose an odd imbalance. His people call him to the idol with energy, yet the idol calls no one, and when the reckoning comes it turns away from the very people who served it.",
+            "bn": "বাগাভী 'বলা হয়েছে' কথাটি দিয়ে তৃতীয় একটি ব্যাখ্যা লিখে রাখেন। দুনিয়ায় মূর্তিদের কোনো দাওয়াহ নেই, কারণ তারা রব হওয়ার দাবি করে না, কাউকে নিজের ইবাদতের দিকে ডাকেও না। আর আখিরাতে যারা তাদের ইবাদত করেছিল, তাদের সঙ্গে তারা সম্পর্ক অস্বীকার করবে। এভাবে পড়লে মু'মিন লোকটির কথায় একটা অদ্ভুত অসংগতি ধরা পড়ে। তাঁর জাতি উৎসাহ নিয়ে তাঁকে মূর্তির দিকে ডাকছে, অথচ মূর্তি নিজে কাউকে ডাকে না। আর হিসাবের দিন যারা তার সেবা করেছিল, সে তাদের দিকেই পিঠ ফেরাবে।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar read da'wah as something owed. In their wording, what you call me to does not deserve to be called to, nor to be turned to for refuge, in this world or the Hereafter, because of its incapacity and deficiency. As-Sa'di then lists what it lacks: it has no power over benefit or harm, death, life or raising. An answer, a claim, an intercession and a right: these readings are kept here as they stand. Each looks at the same emptiness from a different side, and none has to be struck out for the others to hold.",
+            "bn": "সা'দী ও মুয়াসসার দাওয়াহ-কে পড়েন এমন কিছু হিসেবে, যা কারও প্রাপ্য। তাঁদের ভাষায়, তোমরা আমাকে যার দিকে ডাকছ, দুনিয়া বা আখিরাতে তার দিকে ডাকার যোগ্যতা তার নেই, বিপদে তার আশ্রয় নেওয়ারও যোগ্যতা নেই, কারণ সে অক্ষম ও অপূর্ণ। সা'দী এরপর গুনে বলেন কী কী তার হাতে নেই: উপকার বা ক্ষতি, মৃত্যু, জীবন, পুনরুত্থান, কোনোটাই নয়। সাড়া, দাবি, সুপারিশ আর প্রাপ্য: এই ব্যাখ্যাগুলো এখানে যেমন আছে তেমনই রইল। প্রতিটি একই শূন্যতাকে দেখে ভিন্ন দিক থেকে, আর অন্যগুলো টিকে থাকার জন্য কোনোটিকে বাদ দিতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ours, Not Only Yours",
+          "bn": "শুধু তোমাদের নয়, আমাদেরও"
+        },
+        "p": [
+          {
+            "en": "Wa anna maraddana ila-llah: and that our return is to Allah. At-Tabari glosses it as our return and our turning, after our death, to Allah. Ibn Kathir places it in the abode of the Hereafter, where He requites each person by his deed. Al-Baghawi says He requites each by what he deserves. As-Sa'di and the Muyassar use a shared phrase: He requites every doer for his deed. The Muyassar also widens the subject beyond the speaker and his hearers, to the destiny of all creatures, which goes to Allah.",
+            "bn": "ওয়া আন্না মারাদ্দানা ইলাল্লাহ: আর আমাদের ফেরা আল্লাহর কাছে। তাবারীর ব্যাখ্যায়: মৃত্যুর পর আমাদের প্রত্যাবর্তন আর গন্তব্য আল্লাহর দিকে। ইবন কাসীর একে রাখেন আখিরাতের জগতে, যেখানে তিনি প্রত্যেককে তার আমল অনুযায়ী প্রতিদান দেবেন। বাগাভী বলেন, তিনি প্রত্যেককে তার প্রাপ্য অনুযায়ী প্রতিদান দেবেন। সা'দী ও মুয়াসসার একই কথা বলেন: তিনি প্রত্যেক আমলকারীকে তার আমলের প্রতিদান দেবেন। মুয়াসসার পরিধিটা বক্তা আর শ্রোতাদের ছাড়িয়ে নিয়ে যান সমস্ত সৃষ্টি পর্যন্ত: সবার শেষ গন্তব্য আল্লাহর কাছে।"
+          },
+          {
+            "en": "The pronoun is worth a pause. He does not say your return. He says maraddana, our return, and places himself in the same line as the people he is warning. He could have spoken as someone outside the reckoning, handing out verdicts; he speaks as someone inside it. None of the commentaries fetched for this verse attaches a hadith to it, and none is brought in here. The verse's own wording, a single possessive ending, carries the point.",
+            "bn": "সর্বনামটির কাছে একটু থামা দরকার। তিনি বলেননি তোমাদের ফেরা। বলেছেন মারাদ্দানা, আমাদের ফেরা। যাদের সতর্ক করছেন, নিজেকে তিনি তাদের সারিতেই দাঁড় করিয়েছেন। চাইলে তিনি হিসাবের বাইরে দাঁড়িয়ে রায় বিলাতে পারতেন, কিন্তু কথা বলছেন হিসাবের ভেতরে দাঁড়ানো মানুষ হিসেবে। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরে এর সঙ্গে যুক্ত কোনো হাদীস নেই, আর এখানেও কোনো হাদীস আনা হয়নি। আয়াতের নিজের শব্দ, একটিমাত্র সম্বন্ধসূচক প্রত্যয়, কথাটা বহন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Answers on Al-Musrifin",
+          "bn": "মুসরিফীন নিয়ে পাঁচ জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa anna l-musrifina hum ashabu n-nar: and that the transgressors are the companions of the Fire. The commentators differ over which excess the word names here. The first answer is shirk. Qatada, in at-Tabari, says: the mushrikun, those who associate partners with Allah. Al-Qurtubi gives the same from Qatada and Ibn Sirin. Al-Baghawi glosses the word directly as the mushrikin. Ibn Kathir says they will abide in the Fire for their israf, and that their israf is their shirk with Allah.",
+            "bn": "ওয়া আন্নাল মুসরিফীনা হুম আসহাবুন নার: আর সীমালঙ্ঘনকারীরাই আগুনের বাসিন্দা। শব্দটি এখানে কোন সীমালঙ্ঘনের কথা বলছে, তা নিয়ে তাফসীরকারদের মত ভিন্ন। প্রথম জবাব শিরক। তাবারীর বর্ণনায় কাতাদা বলেন: এরা মুশরিক, যারা আল্লাহর সঙ্গে শরিক করে। কুরতুবী একই কথা আনেন কাতাদা ও ইবন সীরীন থেকে। বাগাভী শব্দটির সরাসরি অর্থ করেন মুশরিকরা। ইবন কাসীর বলেন, তারা তাদের ইসরাফের কারণে চিরকাল আগুনে থাকবে, আর সেই ইসরাফ হলো আল্লাহর সঙ্গে তাদের শিরক।"
+          },
+          {
+            "en": "The second answer is bloodshed. At-Tabari gives Mujahid through three chains: they are those who shed blood without its right. Al-Qurtubi puts ash-Sha'bi beside Mujahid, with a slightly wider wording: the foolish, and those who shed blood without right. The third answer is narrow. Ibn Zayd, in at-Tabari, says Allah named them musrifin, Pharaoh and those with him. A fourth comes from 'Ikrima in al-Qurtubi: they are the tyrants and the arrogant.",
+            "bn": "দ্বিতীয় জবাব রক্তপাত। তাবারী তিনটি সনদে মুজাহিদের কথা আনেন: এরা অন্যায়ভাবে রক্ত ঝরায়। কুরতুবী মুজাহিদের পাশে শা'বীকে রাখেন, একটু বিস্তৃত ভাষায়: নির্বোধেরা, আর যারা অন্যায়ভাবে রক্ত ঝরায়। তৃতীয় জবাব সংকীর্ণ। তাবারীর বর্ণনায় ইবন যাইদ বলেন, আল্লাহ তাদের নাম দিয়েছেন মুসরিফীন: ফেরাউন আর তার সঙ্গীরা। চতুর্থটি কুরতুবীতে ইকরিমা থেকে: এরা উৎপীড়ক আর অহংকারীরা।"
+          },
+          {
+            "en": "The fifth answer comes in al-Qurtubi under 'it was said': they are those who overstepped the limits of Allah. Al-Qurtubi comments on it in his own voice: this gathers what has been mentioned. He leaves the other answers in place, and so does this article. In the same passage he inserts a short note about what Pharaoh called his people to worship over time. He names no source for it, so it is only mentioned here, and nothing is built on it. The word in the verse is a description, and the disagreement is over whom it describes.",
+            "bn": "পঞ্চম জবাব কুরতুবীতে আসে 'বলা হয়েছে' দিয়ে: এরা তারা, যারা আল্লাহর সীমা লঙ্ঘন করেছে। কুরতুবী নিজের ভাষায় মন্তব্য করেন: এ ব্যাখ্যা উল্লেখিত সবগুলোকে ধারণ করে। বাকি জবাবগুলো তিনি সরিয়ে দেন না, এ প্রবন্ধও দেয় না। একই জায়গায় তিনি ছোট্ট একটি মন্তব্য জুড়ে দেন, সময়ের সঙ্গে ফেরাউন তার লোকদের কীসের ইবাদতের দিকে ডেকেছিল তা নিয়ে। এর কোনো সূত্র তিনি উল্লেখ করেননি। তাই এখানে শুধু তার উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হয়নি। আয়াতের শব্দটি একটি বিশেষণ, আর মতভেদ হলো সেটি কাদের বর্ণনা দিচ্ছে তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Joins the Strands",
+          "bn": "তাবারী সুতোগুলো জোড়েন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari makes a choice and explains it. His gloss reads: those who associate others with Allah, overstep His limits and kill the souls Allah has forbidden to be killed. His reason is the setting. The man who said this to Pharaoh and his people, he writes, meant Pharaoh by it, for his disbelief and for his intent to kill Musa (AS). Pharaoh was high and insolent in disbelief, and shed blood he was forbidden to shed. All of that is israf, so at-Tabari chose the reading that joins them.",
+            "bn": "তাবারী একটি মত বেছে নেন এবং কারণও বলেন। তাঁর ব্যাখ্যা: যারা আল্লাহর সঙ্গে শরিক করে, তাঁর সীমা লঙ্ঘন করে, আর আল্লাহ যাদের হত্যা হারাম করেছেন সেই প্রাণ হত্যা করে। কারণটা প্রেক্ষাপটে। তিনি লেখেন, যে লোক ফেরাউন আর তার জাতিকে এ কথা বলেছিলেন, তিনি এর দ্বারা ফেরাউনকেই বুঝিয়েছিলেন। তার কুফরির জন্য, আর মূসা (আঃ)-কে হত্যার যে সংকল্প সে করেছিল তার জন্য। ফেরাউন কুফরিতে ছিল উদ্ধত ও অবাধ্য, আর যে রক্ত ঝরানো তার জন্য হারাম ছিল, তা সে ঝরাত। এর সবই ইসরাফ। তাই তাবারী সবগুলোকে এক করা ব্যাখ্যাটিই বেছে নেন।"
+          },
+          {
+            "en": "The two later commentaries also join the strands. As-Sa'di: those who were excessive against themselves by daring against their Lord, disobeying Him and disbelieving in Him, and not others. The Muyassar: those who overstepped His limits through sins, bloodshed and disbelief. The word has met the reader earlier in this surah. In 40:28 the same speaker warns that Allah does not guide whoever is musrif and a liar, and 40:34 speaks of whoever is musrif and a doubter. Those verses will have their own discussion.",
+            "bn": "পরবর্তী দুই তাফসীরও সুতোগুলো একসঙ্গে জোড়ে। সা'দী: যারা রবের নাফরমানি আর তাঁর সঙ্গে কুফরি করার দুঃসাহস দেখিয়ে নিজেদের উপর সীমালঙ্ঘন করেছে, এরাই, অন্য কেউ নয়। মুয়াসসার: যারা গুনাহ, রক্তপাত আর কুফরি দিয়ে তাঁর সীমা লঙ্ঘন করেছে। এই সূরায় শব্দটি পাঠকের সামনে আগেও এসেছে। ৪০:২৮ আয়াতে একই বক্তা সতর্ক করেন, যে মুসরিফ ও মিথ্যাবাদী, আল্লাহ তাকে পথ দেখান না। আর ৪০:৩৪ আয়াত বলে মুসরিফ ও সন্দেহবাদীর কথা। ওই আয়াতগুলোর আলোচনা আলাদা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing Every Call Received",
+          "bn": "প্রতিটি ডাক মেপে দেখা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports a believer's words to Pharaoh and his people, and 40:45 and 40:46 tell what came to that household. It describes what the text describes. It licenses nothing against any living person or community, and it gives no one a right to call a neighbour musrif or to assign anyone to the Fire. The commentators who differed over who the musrifin are were explaining a word inside a story, not drawing up a list of people in their own day.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ফেরাউন আর তার জাতির উদ্দেশে এক মু'মিনের কথা বর্ণনা করে, আর ৪০:৪৫ ও ৪০:৪৬ জানায় সেই পরিবারের পরিণতি কী হয়েছিল। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীকে মুসরিফ বলার বা কাউকে আগুনের বাসিন্দা ঘোষণা করার অধিকারও কাউকে দেয় না। মুসরিফীন কারা, তা নিয়ে যে তাফসীরকারেরা মতভেদ করেছেন, তাঁরা একটি কাহিনির ভেতরের একটি শব্দ ব্যাখ্যা করছিলেন। নিজেদের যুগের মানুষের তালিকা বানাচ্ছিলেন না।"
+          },
+          {
+            "en": "What the verse leaves for a reader is a test to apply at home. Many things call to a person: money, rank, a circle that must be kept pleased, a fear that wants obedience. The believer's measure can be laid against each of them. Could it answer me if I called on it in real need? Will it stand with me in the Hereafter, or turn away? Whatever fails that measure may still have its lawful use in a life, but it cannot be leaned on the way a heart leans on its Lord.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় এমন এক পরীক্ষা, যা নিজের উপরেই চালাতে হয়। মানুষকে কত কিছু ডাকে: টাকা, পদমর্যাদা, এমন এক মহল যাকে সবসময় খুশি রাখতে হয়, এমন এক ভয় যা আনুগত্য চায়। মু'মিন লোকটির মাপকাঠি এদের প্রত্যেকটির উপর রাখা যায়। সত্যিকারের প্রয়োজনে ডাকলে সে কি আমার ডাকে সাড়া দিতে পারবে? আখিরাতে সে কি আমার পাশে দাঁড়াবে, নাকি মুখ ফিরিয়ে নেবে? এই মাপে যা টেকে না, জীবনে তার হালাল ব্যবহার থাকতে পারে। কিন্তু অন্তর যেভাবে তার রবের উপর ভরসা করে, সেভাবে তার উপর ভরসা করা যায় না।"
+          },
+          {
+            "en": "Read as a whole, the verse gives a reader three questions in its own order. What am I calling on, and could it answer? Where am I going, and what deeds will meet me there? Which limit have I crossed, and do I still call it normal? The man put them to Pharaoh's court and, with his our, counted himself under them. A reader who warns others, or who reads these verses about Pharaoh, stands under the same questions first. The believer's closing words to his people follow in 40:44.",
+            "bn": "পুরো আয়াতটি একসঙ্গে পড়লে পাঠক আয়াতের নিজের ক্রমে সাজানো তিনটি প্রশ্ন পান। আমি কাকে ডাকছি, আর সে কি সাড়া দিতে পারবে? আমি কোথায় যাচ্ছি, আর কোন আমল সেখানে আমার সামনে আসবে? কোন সীমা আমি পেরিয়ে গেছি, আর এখনো তাকে স্বাভাবিক বলছি? মু'মিন লোকটি ফেরাউনের দরবারের সামনে এ প্রশ্নগুলো রেখেছিলেন, আর 'আমাদের' বলে নিজেকেও এর আওতায় রেখেছিলেন। যে পাঠক অন্যকে সতর্ক করেন, কিংবা ফেরাউনকে নিয়ে এ আয়াতগুলো পড়েন, তিনিও আগে এই প্রশ্নগুলোর সামনেই দাঁড়ান। জাতির উদ্দেশে মু'মিন লোকটির শেষ কথাগুলো আসে ৪০:৪৪ আয়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "40:44": {
     "sections": [
       {
