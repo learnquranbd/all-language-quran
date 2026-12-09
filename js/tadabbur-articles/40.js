@@ -3895,6 +3895,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Quarrel to Plea",
+          "bn": "বিবাদ থেকে মিনতির দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse belongs to a scene that begins at 40:47. In the Fire, the weak say to those who were arrogant: we were your followers, so will you take some share of the Fire off us? The arrogant answer in 40:48: we are all in it, and Allah has already judged between His servants. Ibn Kathir, in the abridged English edition, takes that judgement to mean that Allah has shared out the punishment among them as each deserves, and sets it beside 7:38: for each is double, but you do not know.",
+            "bn": "আয়াতটি একটি দৃশ্যের অংশ, যার শুরু ৪০:৪৭ আয়াতে। আগুনের ভেতরে দুর্বলেরা দাম্ভিকদের বলে: আমরা তো তোমাদেরই অনুসারী ছিলাম, তোমরা কি আগুনের কিছু ভাগ আমাদের উপর থেকে সরিয়ে নেবে? ৪০:৪৮ আয়াতে দাম্ভিকেরা জবাব দেয়: আমরা সবাই তো এর ভেতরেই আছি, আল্লাহ বান্দাদের মধ্যে ফয়সালা করেই ফেলেছেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ ফয়সালার অর্থ করে এভাবে: যার যা প্রাপ্য, সে অনুযায়ী আল্লাহ তাদের মধ্যে শাস্তি ভাগ করে দিয়েছেন। পাশে রাখে ৭:৩৮ আয়াত: প্রত্যেকের জন্যই দ্বিগুণ, কিন্তু তোমরা জান না।"
+          },
+          {
+            "en": "Then the quarrel turns outward. Wa-qala alladhina fi n-nari li-khazanati jahannama: and those in the Fire will say to the keepers of Jahannam, call on your Lord, that He lighten for us a day of the punishment. The two parties stop answering each other and make a single request of someone else. The keepers reply in 40:50, which this article points to rather than retells, and 40:51 leaves the Fire altogether for the help promised to the messengers. What follows stays on the request itself.",
+            "bn": "তারপর বিবাদের মুখ ঘুরে যায় বাইরের দিকে। ওয়া কালাল্লাযীনা ফিন নারি লি-খাযানাতি জাহান্নামা: আগুনের বাসিন্দারা জাহান্নামের রক্ষীদের বলবে, তোমাদের রবকে ডাকো, তিনি যেন আমাদের থেকে একদিনের শাস্তি হালকা করে দেন। দুই দল একে অপরকে জবাব দেওয়া থামিয়ে দেয়। দুই দল মিলে একটাই অনুরোধ করে, আর তা অন্য কারও কাছে। রক্ষীদের উত্তর আছে ৪০:৫০ আয়াতে, এখানে শুধু তার দিকে ইশারা থাকবে। ৪০:৫১ আয়াত আগুন ছেড়ে চলে যায় রাসূলদের প্রতি প্রতিশ্রুত সাহায্যের প্রসঙ্গে। এ লেখা থাকবে অনুরোধটুকুর উপরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Making the Request",
+          "bn": "অনুরোধ করছে কারা"
+        },
+        "p": [
+          {
+            "en": "The verse names the speakers only by where they are: alladhina fi n-nar, those in the Fire. The commentators fill the phrase in differently. Al-Qurtubi glosses it as the disbelieving nations, min al-umam al-kafira, which widens the speakers beyond the two parties just heard. Al-Muyassar and as-Sa'di both read it as the arrogant and the weak together, min al-mustakbirin wa-d-du'afa', which keeps it tied to 40:47 and 40:48. At-Tabari simply says the people of Jahannam. Ibn Kathir, in the abridged English on this passage, says Fir'awn and his people will be among those who dispute.",
+            "bn": "বক্তাদের পরিচয় আয়াত দেয় শুধু তাদের অবস্থান দিয়ে: আল্লাযীনা ফিন নার, যারা আগুনে আছে। তাফসীরকারেরা এ কথার ভেতরটা ভরাট করেন ভিন্নভাবে। কুরতুবী বলেন, এরা কাফির জাতিগুলো (মিনাল উমামিল কাফিরা)। এতে বক্তাদের পরিধি সদ্য শোনা দুই দলের বাইরেও ছড়িয়ে যায়। মুয়াসসার আর সা'দী দুজনেই বলেন, এরা দাম্ভিক আর দুর্বল, দুই দল একসাথে (মিনাল মুস্তাকবিরীনা ওয়াদ দু'আফা)। এতে কথাটা ৪০:৪৭ ও ৪০:৪৮ আয়াতের সাথেই বাঁধা থাকে। তাবারী শুধু বলেন, জাহান্নামের বাসিন্দারা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ অংশে বলে, যারা বিবাদ করবে, তাদের মধ্যে ফিরআউন ও তার লোকজনও থাকবে।"
+          },
+          {
+            "en": "The readings do not cancel each other, and the sources do not argue the point; they fill the same phrase from different distances. On as-Sa'di's and al-Muyassar's reading, the scene has a sharp edge. The followers who a moment ago asked their leaders to carry a share of the Fire, and the leaders who refused, now speak with one voice. Whatever separated them in the world, rank, following, the claim to be obeyed, has stopped mattering. They are all simply those in the Fire, asking for the same thing.",
+            "bn": "পাঠগুলো একে অপরকে বাতিল করে না, আর এ নিয়ে সূত্রগুলোর মধ্যে কোনো তর্কও নেই। একই কথাকে তাঁরা ভরাট করেছেন ভিন্ন ভিন্ন দূরত্ব থেকে। সা'দী আর মুয়াসসারের পাঠে দৃশ্যটা বেশ তীক্ষ্ণ হয়ে ওঠে। যে অনুসারীরা একটু আগে নেতাদের বলছিল আগুনের কিছু ভাগ বয়ে নিতে, আর যে নেতারা তা ফিরিয়ে দিয়েছিল, এখন তারা এক সুরে কথা বলছে। দুনিয়াতে যা তাদের আলাদা করে রেখেছিল, পদমর্যাদা, অনুসরণ, আনুগত্য পাওয়ার দাবি, তার আর কোনো মূল্য নেই। তারা সবাই এখন শুধুই আগুনের বাসিন্দা, একই জিনিস চাইছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Turn to the Keepers",
+          "bn": "রক্ষীদের কাছে কেন"
+        },
+        "p": [
+          {
+            "en": "Why address the keepers rather than Allah? Ibn Kathir answers directly. They knew that Allah, glorified is He, would not answer them or listen to their supplication, for He had already said: remain despised therein and do not speak to Me (23:108). So they asked the keepers to call on Allah for them, that He lighten the punishment for the disbelievers, even if only for a single day. He likens the keepers to gatekeepers over the people of the Fire; the abridged English renders it as jailers watching over them.",
+            "bn": "আল্লাহকে বাদ দিয়ে রক্ষীদের সম্বোধন কেন? ইবন কাসীর সোজাসুজি উত্তর দেন। তারা জানত, মহিমাময় আল্লাহ তাদের ডাকে সাড়া দেবেন না, তাদের দোয়াও শুনবেন না। কারণ তিনি আগেই বলে দিয়েছেন: তোমরা ধিকৃত অবস্থায় এখানেই পড়ে থাকো, আমার সাথে কোনো কথা বলো না (২৩:১০৮)। তাই তারা রক্ষীদের অনুরোধ করল আল্লাহকে ডাকতে, যাতে তিনি কাফিরদের শাস্তি হালকা করেন, একটিমাত্র দিনের জন্য হলেও। ইবন কাসীর রক্ষীদের তুলনা করেন আগুনের বাসিন্দাদের দারোয়ানের সাথে। সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা হয়েছে তাদের উপর নজর রাখা কারারক্ষী।"
+          },
+          {
+            "en": "At-Tabari puts the weight on motive rather than on the closed door. The people of Jahannam, he says, speak to its keepers and custodians, khazanatiha wa-qawwamiha, istighathatan bihim: seeking rescue through them from the immensity of the affliction they are in, and hoping to find some relief, faraj, with them. Al-Baghawi adds only a moment, but a telling one. They say this, he writes, when the punishment has grown severe on them. Each of the three places the centre of the request somewhere else.",
+            "bn": "তাবারী জোর দেন বন্ধ দরজার উপর নয়, উদ্দেশ্যের উপর। তাঁর ভাষায়, জাহান্নামের বাসিন্দারা কথা বলে এর রক্ষী ও তত্ত্বাবধায়কদের সাথে (খাযানাতিহা ওয়া কুওয়ামিহা)। যে ভয়াবহ বিপদে তারা আছে, তা থেকে উদ্ধার পেতে তারা রক্ষীদের কাছে ফরিয়াদ করে (ইসতিগাসা)। আশা করে, তাদের কাছে হয়তো কিছুটা মুক্তির পথ (ফারাজ) মিলবে। বাগাভী যোগ করেন শুধু একটা মুহূর্ত, তবে মুহূর্তটা অর্থবহ। তাঁর মতে তারা এ কথা বলবে তখন, যখন শাস্তি তাদের উপর কঠিন হয়ে উঠবে। তিনজনের প্রত্যেকে অনুরোধটার কেন্দ্র দেখেন আলাদা জায়গায়।"
+          },
+          {
+            "en": "Set side by side, the three readings answer three different questions. Ibn Kathir explains why the request goes to the keepers: the direct address to Allah has been shut. At-Tabari explains what drives it: the need for rescue, and a hope that has not yet died. Al-Baghawi explains when it comes: at the point where the punishment presses hardest. None of them contradicts the others. Together they draw people who have no door left but a side door, and who still knock on it.",
+            "bn": "তিনটি পাঠ পাশাপাশি রাখলে দেখা যায়, এরা তিনটি আলাদা প্রশ্নের জবাব দিচ্ছে। ইবন কাসীর বলেন অনুরোধটা রক্ষীদের কাছে কেন যায়: আল্লাহকে সরাসরি সম্বোধনের পথ বন্ধ। তাবারী বলেন এর পেছনে কী কাজ করছে: উদ্ধার পাওয়ার তাড়না, আর এমন এক আশা, যা তখনো মরে যায়নি। বাগাভী বলেন কখন: যখন শাস্তির চাপ সবচেয়ে বেশি। কেউ কারও বিরোধিতা করেন না। সব মিলিয়ে ছবিটা এমন কিছু মানুষের, যাদের সামনে পাশের একটা দরজা ছাড়া আর কোনো দরজা খোলা নেই, তবু তারা সেখানেই কড়া নাড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lighter, and Only for a Day",
+          "bn": "শুধু হালকা, শুধু একদিন"
+        },
+        "p": [
+          {
+            "en": "Look at how little they ask. Yukhaffif 'anna: that He lighten it for us, not that He lift it. Yawman: a day, not an end. Ibn Kathir's paraphrase keeps the same smallness: that He lighten it, even if only for a single day, wa-law yawman wahidan. At-Tabari glosses min al-'adhab as the punishment we are in. Al-Muyassar gives the hope behind the request: a single day, so that some rest, ba'd ar-raha, might come to us. As-Sa'di uses nearly the same words, with a note of doubt: perhaps some rest might come.",
+            "bn": "তারা কত অল্প চাইছে, খেয়াল করুন। ইউখাফফিফ আন্না: তিনি যেন আমাদের থেকে হালকা করেন, তুলে নেওয়ার কথা নেই। ইয়াওমান: একটা দিন, শেষ নয়। ইবন কাসীরের ব্যাখ্যাতেও এই ক্ষুদ্রতা থাকে: হালকা করা হোক, একটিমাত্র দিনের জন্য হলেও (ওয়া লাও ইয়াওমান ওয়াহিদান)। তাবারী মিনাল আযাবের অর্থ করেন: যে শাস্তিতে আমরা আছি। মুয়াসসার অনুরোধের পেছনের আশাটা বলে দেয়: একটা দিন, যাতে আমাদের কিছুটা আরাম (বা'দুর রাহা) মেলে। সা'দী প্রায় একই কথা বলেন, তবে খানিকটা সংশয়ের সুরে: হয়তো কিছুটা আরাম মিলবে।"
+          },
+          {
+            "en": "At-Tabari stops on what a day can mean there. His answer: the measure of one day of the days of this world. He also says why he reads it so. The Hereafter, he explains, is a day with no night in it, so there is no night to mark one day off from the next, and a request for a single day's lightening has to borrow its measure from the world they left. The small detail carries weight of its own. Even while asking, they count in the days they once had.",
+            "bn": "সেখানে একটা দিন বলতে কী বোঝায়, তাবারী এ প্রশ্নে থামেন। তাঁর উত্তর: দুনিয়ার দিনগুলোর একটা দিনের সমান সময়। কেন এভাবে পড়েন, তাও তিনি বলেন। আখিরাত এমন এক দিন, যাতে কোনো রাত নেই। তাই সেখানে একটা দিনকে পরের দিন থেকে আলাদা করার মতো কোনো রাত নেই। ফলে একদিনের শাস্তি হালকা করার অনুরোধকে তার মাপ ধার করতে হয় ফেলে আসা দুনিয়া থেকে। ছোট্ট এই খুঁটিনাটির নিজস্ব ভার আছে। চাইতে গিয়েও তারা হিসাব করছে একসময় হাতে পাওয়া দিনগুলোর মাপে।"
+          },
+          {
+            "en": "The request also shows how far things have moved. In the scene just before, these same people were still trying to shift their burden onto each other. Now no one asks for justice, or for a hearing, or to be let out. They ask for rest, and for a day of it, and they ask through others. The verse records the request and adds no comment. The answer is held back for 40:50, and for a moment the reader is left alone with the size of what they ask.",
+            "bn": "অনুরোধটা দেখায়, অবস্থা কতদূর গড়িয়েছে। ঠিক আগের দৃশ্যে এরাই একে অপরের ঘাড়ে বোঝা চাপানোর চেষ্টা করছিল। এখন কেউ ন্যায়বিচার চায় না, নিজের কথা শোনানোর সুযোগও চায় না, বেরিয়ে যাওয়ার অনুমতিও না। তারা চায় একটু আরাম, তাও একদিনের জন্য, আর চায় অন্যের মাধ্যমে। আয়াত অনুরোধটুকু তুলে ধরে, নিজে কোনো মন্তব্য করে না। উত্তর তোলা থাকে ৪০:৫০ আয়াতের জন্য। ততক্ষণ পাঠক থমকে থাকেন তাদের চাওয়ার পরিমাণ দেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plural and a Jussive",
+          "bn": "একটি বহুবচন, একটি ক্রিয়ারূপ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's comments on this verse are mostly about its language. Khazana, keepers, is the plural of khazin, he notes, and two other plural forms of the word are also in use. At-Tabari pairs the word with qawwam, those placed in charge of a place, and Ibn Kathir's comparison with gatekeepers points the same way. The request itself treats the keepers as custodians, not masters of the place. They are not asked to lighten anything themselves, only to call on their Lord.",
+            "bn": "এ আয়াতে কুরতুবীর আলোচনা মূলত এর ভাষা নিয়ে। খাযানা, অর্থাৎ রক্ষীরা, খাযিন শব্দের বহুবচন। তিনি জানান, এ শব্দের আরও দুটি বহুবচন রূপও চালু আছে। তাবারী শব্দটির পাশে বসান কুওয়াম, যাদের হাতে কোনো জায়গার দায়িত্ব দেওয়া হয়েছে। ইবন কাসীরের দারোয়ানের উপমাও একই দিকে ইশারা করে। অনুরোধটাও রক্ষীদের দেখে এভাবেই: তারা জায়গাটার মালিক নয়, তত্ত্বাবধায়ক। তাদের নিজেদের কিছু হালকা করতে বলা হচ্ছে না, বলা হচ্ছে শুধু তাদের রবকে ডাকতে।"
+          },
+          {
+            "en": "He then turns to the verb. Yukhaffif is jussive, he says, because it answers the command ud'u, call. Had it come after fa', it would have been subjunctive; but in the speech of the Arabs the answer to a command more often comes without fa', and the Qur'an came in the most eloquent usage. His witness is a line of early poetry that the printed text gives to Imru' al-Qays: qifa nabki min dhikra habibin wa-manzili, halt, you two, let us weep at the memory of a beloved and a dwelling (our translation). The grammar ties the hoped-for lightening straight to the keepers' call.",
+            "bn": "তারপর তিনি ক্রিয়াপদের দিকে যান। তাঁর মতে ইউখাফফিফ শব্দটি মাজযূম, কারণ এটি উদ'ঊ, অর্থাৎ ডাকো, এই আদেশের জবাব। ফা অক্ষরের পরে এলে এটি মানসূব হতো। কিন্তু আরবদের ভাষায় আদেশের জবাব বেশির ভাগ সময় ফা ছাড়াই আসে, আর কুরআন এসেছে সবচেয়ে প্রাঞ্জল রীতিতে। সাক্ষী হিসেবে তিনি আনেন প্রাচীন কবিতার একটি চরণ, ছাপা পাঠে যা ইমরুল কায়সের নামে: কিফা নাবকি মিন যিকরা হাবীবিন ওয়া মানযিলি, থামো তোমরা দুজন, প্রিয়জন আর তার বাসস্থানের স্মৃতিতে একটু কাঁদি (আমাদের অনুবাদ)। এই ব্যাকরণ প্রত্যাশিত হালকা হওয়াকে সরাসরি রক্ষীদের ডাকার সাথে জুড়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports, Only Mentioned",
+          "bn": "দুটি বর্ণনা, শুধু উল্লেখে"
+        },
+        "p": [
+          {
+            "en": "No commentary fetched for this verse attaches a sound hadith to it or gives a cause of revelation. Al-Qurtubi does relay two reports. The first is from Muhammad ibn Ka'b al-Qurazi, who opens it with 'it reached me, or it was mentioned to me'. Its subject is the people of the Fire seeking help from the keepers. Al-Qurtubi gives only its opening and calls the rest 'the long report'. A report that opens with 'it reached me' names no source, so it is mentioned here and nothing is built on it.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সাথে কোনো সহীহ হাদীস যুক্ত করেনি, কোনো শানে নুযূলও দেয়নি। তবে কুরতুবী দুটি বর্ণনা আনেন। প্রথমটি মুহাম্মাদ ইবন কা'ব আল-কুরাযীর, যিনি শুরু করেন এভাবে: 'আমার কাছে পৌঁছেছে, অথবা আমাকে বলা হয়েছে'। বিষয়: আগুনের বাসিন্দারা রক্ষীদের কাছে সাহায্য চাইছে। কুরতুবী এর শুধু শুরুটুকু দেন, বাকিটাকে বলেন 'দীর্ঘ বর্ণনা'। 'আমার কাছে পৌঁছেছে' বলে শুরু হওয়া বর্ণনা কোনো সূত্রের নাম বলে না। তাই এখানে এর শুধু উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "The second is from Abu ad-Darda' (RA). Al-Qurtubi gives it as his words and says at-Tirmidhi and others recorded it, without a number. Its subject is the hunger and thirst of the people of the Fire, ending in an appeal in this verse's words. At-Tirmidhi does record it, 2586, with a chain that raises it to the Prophet ﷺ. Yet at-Tirmidhi himself says it is known only as Abu ad-Darda's own saying and is not marfu', not the Prophet's words. Abdullah ibn Abd ar-Rahman, who passed it to him, adds that people do not raise it. So it too is only mentioned here.",
+            "bn": "দ্বিতীয়টি আবুদ দারদা (রাঃ)-এর। কুরতুবী একে তাঁর নিজের কথা হিসেবে আনেন, বলেন তিরমিযী ও অন্যরা এটি বর্ণনা করেছেন, কোনো নম্বর দেন না। বিষয়: আগুনের বাসিন্দাদের ক্ষুধা-তৃষ্ণা, যার শেষে এ আয়াতের ভাষায় ফরিয়াদ। তিরমিযী সত্যিই এটি বর্ণনা করেছেন, হাদীস নং ২৫৮৬, এমন এক সনদে যা কথাটিকে নবী ﷺ পর্যন্ত পৌঁছে দেয়। কিন্তু তিরমিযী নিজেই বলেন, বর্ণনাটি পরিচিত শুধু আবুদ দারদার নিজের উক্তি হিসেবে, এটি মারফূ নয়, অর্থাৎ নবী ﷺ-এর কথা নয়। যিনি তাঁকে এটি শুনিয়েছেন, সেই আবদুল্লাহ ইবন আবদুর রহমান যোগ করেন, লোকেরা এটিকে নবী ﷺ পর্যন্ত পৌঁছায় না। তাই এটিরও এখানে শুধু উল্লেখ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered With a Question",
+          "bn": "উত্তরে পাল্টা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse ends on the request, and the answer comes in 40:50, which is not treated at length here. The keepers reply with a question: did your messengers not come to you with clear proofs? They say: yes. The keepers say: then call, and the call of the disbelievers is only in error. Ibn Kathir, in the abridged English, reads this as a refusal. Was proof not established in the world on the lips of the messengers? The keepers will not pray for them, and whether they supplicate or not, Allah will not lighten it.",
+            "bn": "আয়াত শেষ হয় অনুরোধে। উত্তর আসে ৪০:৫০ আয়াতে, যা এখানে বিস্তারিত আলোচনার বিষয় নয়। রক্ষীরা পাল্টা প্রশ্ন করে: তোমাদের কাছে কি তোমাদের রাসূলরা স্পষ্ট প্রমাণ নিয়ে আসেননি? তারা বলে: হ্যাঁ। রক্ষীরা বলে: তাহলে তোমরাই ডাকো, আর কাফিরদের ডাক ব্যর্থতা ছাড়া কিছু নয়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ একে প্রত্যাখ্যান হিসেবে পড়ে। দুনিয়াতে কি রাসূলদের মুখে প্রমাণ প্রতিষ্ঠিত হয়নি? রক্ষীরা তাদের জন্য দোয়া করবে না। আর তারা দোয়া করুক বা না করুক, আল্লাহ শাস্তি হালকা করবেন না।"
+          },
+          {
+            "en": "Notice what the answer does to the request. The people of the Fire ask for relief measured in this world's days, and the keepers answer by pointing back to this world, to messengers who came with clear proofs, as the people of the Fire themselves admit. The request looks forward to a lighter day; the reply looks back to a time already gone. On Ibn Kathir's reading the refusal rests there: the proof was established in the world, on the messengers' lips. That was when it counted.",
+            "bn": "উত্তরটা অনুরোধের সাথে কী করে, খেয়াল করুন। আগুনের বাসিন্দারা স্বস্তি চায় দুনিয়ার দিনের মাপে। রক্ষীরা উত্তর দেয় সেই দুনিয়ার দিকেই আঙুল তুলে, যেখানে রাসূলরা স্পষ্ট প্রমাণ নিয়ে এসেছিলেন, আর সে কথা আগুনের বাসিন্দারা নিজেরাই স্বীকার করে। অনুরোধ তাকিয়ে আছে সামনের একটা হালকা দিনের দিকে। উত্তর তাকিয়ে আছে পেছনে, পার হয়ে যাওয়া এক সময়ের দিকে। ইবন কাসীরের পাঠে প্রত্যাখ্যানের ভিত্তি এখানেই: প্রমাণ প্রতিষ্ঠিত হয়েছিল দুনিয়াতে, রাসূলদের মুখে, আর আসল সময় ছিল সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Call Still Reaches",
+          "bn": "ডাক যখন এখনো পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes the people of the Fire, the arrogant and those who followed them, as the text describes them. It licenses nothing against any living person or community. No reader may point at anyone alive, leader or follower, and place them among the people of this verse. It is told to those who can still hear it, and its pull is inward, towards the reader's own case rather than anyone else's.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি আগুনের বাসিন্দাদের বর্ণনা দেয়, দাম্ভিকদের আর তাদের অনুসারীদের, ঠিক যেভাবে কুরআন তাদের বর্ণনা করেছে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। নেতা হোক বা অনুসারী, জীবিত কাউকে আঙুল তুলে এ আয়াতের লোকদের দলে ফেলার অধিকার কোনো পাঠকের নেই। আয়াতটি শোনানো হয়েছে তাদের, যারা এখনো শুনতে পারে। এর টান ভেতরের দিকে, অন্য কারও নয়, পাঠকের নিজের হিসাবের দিকে।"
+          },
+          {
+            "en": "The surah itself supplies a contrast a few verses on. Here the people of the Fire say: ud'u rabbakum, call on your Lord. At 40:60 the same surah says: wa-qala rabbukumu d'uni astajib lakum, and your Lord has said, call upon Me, I will respond to you. The same verb of calling and the same word, your Lord, appear in both. In one, people ask others to call on a Lord they no longer address. In the other, the Lord invites the call directly. None of the commentaries fetched for this verse draws the link; it is a reader's observation from the wording.",
+            "bn": "কয়েক আয়াত পরেই সূরাটি নিজেই একটা বৈপরীত্য সামনে আনে। এখানে আগুনের বাসিন্দারা বলছে: উদ'ঊ রাব্বাকুম, তোমাদের রবকে ডাকো। ৪০:৬০ আয়াতে এই সূরাই বলছে: ওয়া কালা রাব্বুকুমুদ'ঊনী আসতাজিব লাকুম, তোমাদের রব বলেছেন, আমাকে ডাকো, আমি তোমাদের ডাকে সাড়া দেব। দুই জায়গাতেই ডাকার একই ক্রিয়া, একই শব্দ: তোমাদের রব। এক জায়গায় মানুষ অন্যদের বলছে এমন এক রবকে ডাকতে, যাঁকে তারা নিজেরা আর সম্বোধন করে না। অন্য জায়গায় রব নিজেই সরাসরি ডাকার আহ্বান জানাচ্ছেন। এ আয়াতের জন্য সংগৃহীত তাফসীরগুলোর কোনোটিই এই সংযোগ টানেনি। এটি শব্দচয়ন দেখে পাঠকের নিজের পর্যবেক্ষণ।"
+          },
+          {
+            "en": "That is where the verse leaves its reader. Those in the Fire end up asking for the smallest mercy they can name, a single lighter day, through someone else, when the answer is already fixed. The reader still lives inside the days they would measure it by. Here the call is direct, and the Lord Himself has promised to respond. So it is worth asking Him now, in one's own words, for what matters most: forgiveness, guidance, a good end. The call still reaches Him.",
+            "bn": "আয়াত তার পাঠককে এখানেই রেখে যায়। আগুনের বাসিন্দারা শেষ পর্যন্ত চাইছে সবচেয়ে ছোট যে দয়ার নাম তারা নিতে পারে, একটিমাত্র হালকা দিন, তাও অন্যের মাধ্যমে, যখন উত্তর আগেই স্থির হয়ে গেছে। পাঠক এখনো সেই দিনগুলোর ভেতরেই আছেন, যে দিনের মাপে তারা হিসাব করছিল। এখানে ডাক সরাসরি, আর সাড়া দেওয়ার প্রতিশ্রুতি রব নিজেই দিয়েছেন। তাই এখনই নিজের ভাষায় তাঁর কাছে চেয়ে নেওয়া দরকার, যা সবচেয়ে জরুরি: মাগফিরাত, হিদায়াত, ভালো পরিণতি। ডাক এখনো তাঁর কাছে পৌঁছায়।"
+          }
+        ]
+      }
+    ]
+  },
   "40:51": {
     "sections": [
       {

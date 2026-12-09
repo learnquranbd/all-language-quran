@@ -53109,6 +53109,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the truth is threatened where you stand, speak for it, and argue with reason and gentleness so that others are given a way to step back from wrong.",
     "lessonBn": "আপনি যেখানে আছেন সেখানে সত্য হুমকির মুখে পড়লে তার পক্ষে কথা বলুন, আর যুক্তি ও কোমলতা দিয়ে বলুন, যাতে অন্যরা অন্যায় থেকে সরে আসার পথ পায়।"
+  },
+  "40:49": {
+    "reflectionEn": "A moment ago the followers and the leaders were blaming each other in the Fire. Now they speak together, and not to Allah. They turn to the keepers of Hell: call on your Lord for us, so that He lightens the punishment for us by a day. They ask for no release and no end, only one lighter day. The keepers will answer by asking about the messengers who came with clear proofs. The verse describes the people of the Fire, and it licenses nothing against anyone alive. It sends me back to my own case. Today I can still say 'my Lord' and be heard. What am I putting off asking Him for, while asking still reaches Him?",
+    "reflectionBn": "একটু আগেও আগুনের ভেতরে অনুসারীরা আর নেতারা একে অপরকে দোষ দিচ্ছিল। এখন তারা একসাথে কথা বলছে, কিন্তু আল্লাহর সাথে নয়। তারা জাহান্নামের রক্ষীদের দিকে ফিরে বলছে: তোমাদের রবকে আমাদের জন্য ডাকো, তিনি যেন একটা দিনের জন্য আমাদের শাস্তি হালকা করে দেন। তারা মুক্তি চায় না, শাস্তির শেষও চায় না। চায় শুধু একটা হালকা দিন। রক্ষীরা উত্তরে জানতে চাইবে, স্পষ্ট প্রমাণ নিয়ে রাসূলরা কি তাদের কাছে আসেননি? আয়াতটি আগুনের বাসিন্দাদের বর্ণনা দেয়, জীবিত কারও বিরুদ্ধে কোনো অনুমতি দেয় না। আমাকে বরং আমার নিজের হিসাবের দিকে ফেরায়। আজও আমি 'আমার রব' বলে ডাকতে পারি, আর সে ডাক তাঁর কাছে পৌঁছায়। ডাক যখন এখনো পৌঁছায়, তখন তাঁর কাছে কোন জিনিস চাওয়া আমি পিছিয়ে রাখছি?",
+    "pointsEn": [
+      "Do I often ask others to pray for me while I seldom ask Allah myself, in my own words?",
+      "The people who blamed each other ended by asking for the same small mercy. Whose fault am I busy with while my own account is still open?",
+      "Which reminders have already reached me, as the messengers' proofs reached the people in this verse, and what have I done with them?",
+      "If one lighter day would mean so much there, how am I spending the easy days I have here?",
+      "What would I ask Allah for today if I truly believed He is listening right now?"
+    ],
+    "pointsBn": [
+      "অন্যদের কাছে দোয়া চাইতে আমি যতটা আগ্রহী, নিজের ভাষায় নিজে আল্লাহর কাছে চাইতে কি ততটা?",
+      "যারা একে অপরকে দোষ দিচ্ছিল, শেষে তারা সবাই একই সামান্য দয়া চেয়ে বসল। আমার নিজের হিসাব যখন এখনো খোলা, তখন আমি কার দোষ খুঁজতে ব্যস্ত?",
+      "রাসূলদের প্রমাণ যেমন এ আয়াতের লোকদের কাছে পৌঁছেছিল, তেমনি কোন কোন উপদেশ আমার কাছে পৌঁছে গেছে? সেগুলো নিয়ে আমি কী করেছি?",
+      "সেখানে একটা হালকা দিনের দাম যদি এত বেশি হয়, তাহলে এখানকার সহজ দিনগুলো আমি কীভাবে কাটাচ্ছি?",
+      "আল্লাহ এই মুহূর্তে শুনছেন, এ কথা সত্যিই বিশ্বাস করলে আজ আমি তাঁর কাছে কী চাইতাম?"
+    ],
+    "lessonEn": "Turn to Allah yourself while He still hears you, and ask Him for what matters most, before the only request left is one lighter day.",
+    "lessonBn": "আল্লাহ যখন এখনো শোনেন, তখনই নিজে তাঁর দিকে ফিরুন আর সবচেয়ে জরুরি জিনিসটা চেয়ে নিন। এমন সময় আসার আগে, যখন চাওয়ার মতো বাকি থাকবে শুধু একটা হালকা দিন।"
   }
 };
 
