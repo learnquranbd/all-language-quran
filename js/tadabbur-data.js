@@ -45657,6 +45657,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Return a greeting fuller than it came, and honour a guest quickly with what you have, before you know who they are or what they bring.",
     "lessonBn": "সালামের জবাব দিন তার চেয়ে পূর্ণ করে, আর মেহমান কে বা কী নিয়ে এসেছে তা জানার আগেই হাতে যা আছে তা দিয়ে দ্রুত তার সম্মান করুন।"
+  },
+  "11:116": {
+    "reflectionEn": "The surah has told its stories, and now it asks a question that sounds close to grief: why were there not, among the generations before you, people with a remnant of sense who forbade corruption on earth? A few did, and those few were saved. The rest followed the comfort they had been given until it became their whole aim. The question does not stay with them. A remnant is what a person holds back when everything else is spent. What have I held back? When I see something wrong around me, do I speak, gently and in time, or tell myself someone else will? And is my comfort something I use, or something I have started to follow?",
+    "reflectionBn": "সূরাটি তার কাহিনিগুলো বলে শেষ করেছে। এবার সে এমন এক প্রশ্ন তোলে, যাতে আক্ষেপের সুর শোনা যায়: তোমাদের আগের প্রজন্মগুলোর মধ্যে এমন বোধসম্পন্ন লোক কেন থাকল না, যারা যমীনে ফাসাদ থেকে মানুষকে বারণ করত? অল্প কয়েকজন করেছিল, আর সেই অল্প কয়েকজনই রক্ষা পেয়েছিল। বাকিরা তাদের দেওয়া আরাম-আয়েশের পেছনে ছুটেছে, শেষে সেটাই হয়ে উঠেছে তাদের একমাত্র লক্ষ্য। প্রশ্নটা কিন্তু শুধু তাদের নিয়ে থেমে থাকে না। সব খরচ হয়ে গেলেও মানুষ যা আঁকড়ে রাখে, সেটাই তার অবশিষ্ট সম্বল। আমি কী আঁকড়ে রেখেছি? চারপাশে অন্যায় দেখলে আমি কি সময়মতো, নরম ভাষায় মুখ খুলি, নাকি নিজেকে বোঝাই যে অন্য কেউ বলবে? আর আমার আরাম কি আমার কাজে লাগে, নাকি আমিই তার পেছনে চলতে শুরু করেছি?",
+    "pointsEn": [
+      "Where at home or at work have I seen something wrong this month and said nothing, hoping someone else would speak?",
+      "What remnant of understanding do I protect in myself, and what has been slowly spending it?",
+      "Is there a comfort I have stopped using and started following, one I would no longer give up for anything?",
+      "When I do speak against a wrong, do I begin with my own faults and speak with care rather than contempt?",
+      "If the few are the ones who were saved, am I willing to be among the few rather than the comfortable many?"
+    ],
+    "pointsBn": [
+      "এ মাসে ঘরে বা কাজের জায়গায় কোথায় আমি অন্যায় দেখেও চুপ ছিলাম, এই আশায় যে অন্য কেউ বলবে?",
+      "নিজের ভেতরের কোন বোধটুকু আমি আগলে রাখি? আর কোন জিনিস তা একটু একটু করে ক্ষয় করে চলেছে?",
+      "এমন কোনো আরাম কি আছে, যা আমি আর ব্যবহার করি না, বরং যার পেছনে চলি? যা এখন আর কোনো কিছুর বিনিময়েই ছাড়তে রাজি নই?",
+      "অন্যায়ের বিরুদ্ধে যখন কথা বলি, তখন কি নিজের দোষ দিয়ে শুরু করি? কথায় কি দরদ থাকে, নাকি তাচ্ছিল্য?",
+      "রক্ষা যদি পেয়ে থাকে অল্প কয়েকজনই, তবে আরামে থাকা বহুজনের বদলে আমি কি সেই অল্পদের দলে থাকতে রাজি?"
+    ],
+    "lessonEn": "Be among the few who keep their sense and gently forbid wrong, beginning with yourself, and do not let the comfort you were given become the thing you follow.",
+    "lessonBn": "যে অল্প কয়েকজন বোধ ধরে রাখে আর নরমভাবে অন্যায় থেকে বারণ করে, নিজেকে দিয়ে শুরু করে তাদের দলে থাকুন। আর আপনাকে দেওয়া আরাম যেন আপনার পথ ঠিক করে না দেয়।"
   }
 };
 

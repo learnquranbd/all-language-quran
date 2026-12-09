@@ -9683,6 +9683,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:116": {
+    "sections": [
+      {
+        "h": {
+          "en": "Looking Back Over the Ruins",
+          "bn": "ধ্বংসস্তূপের দিকে ফিরে তাকানো"
+        },
+        "p": [
+          {
+            "en": "Four commands have just been given: stand firm as commanded (11:112), do not lean towards those who do wrong (11:113), establish the prayer (11:114) and be patient (11:115). Then the surah turns back to the stories that fill most of its length. In twenty-six Arabic words, 11:116 asks why the generations before had so few people who forbade corruption, names the few who did, and says what the rest pursued instead. The surah looks over its own ruins and asks what was missing.",
+            "bn": "এইমাত্র চারটি আদেশ এসেছে: যেভাবে আদেশ করা হয়েছে সেভাবে অবিচল থাকো (১১:১১২), যালিমদের দিকে ঝুঁকে পড়ো না (১১:১১৩), নামায কায়েম করো (১১:১১৪), আর সবর করো (১১:১১৫)। এরপর সূরাটি ফিরে তাকায় সেই কাহিনিগুলোর দিকে, যেগুলো তার বেশির ভাগ জায়গা জুড়ে আছে। আরবিতে মাত্র ছাব্বিশটি শব্দ। এর মধ্যেই ১১:১১৬ জানতে চায়, আগের প্রজন্মগুলোতে ফাসাদ থেকে বারণ করার লোক এত কম কেন ছিল। যারা বারণ করেছিল, সেই অল্প কজনের কথা বলে, আর বাকিরা কিসের পেছনে ছুটেছিল তাও জানায়। নিজের ধ্বংসস্তূপগুলোর দিকে তাকিয়ে সূরাটি যেন খোঁজে, ঘাটতিটা ছিল কোথায়।"
+          },
+          {
+            "en": "At-Tabari names the generations: those whose news I have told you in this surah, whom I destroyed for their disobedience to Me and their disbelief in My messengers. Al-Baghawi likewise reads them as the generations We destroyed, and al-Qurtubi as the nations before you. As-Sa'di places the verse after the account of nations that denied the messengers, most of whom went astray, even those given divine books, a course that would have made the religions vanish. Ma'arif al-Qur'an reads this verse with the next as giving the cause of the punishment and the way they could have stayed safe.",
+            "bn": "কোন প্রজন্মের কথা, তাবারী তা স্পষ্ট করে দেন: যাদের খবর আমি এই সূরায় তোমাকে শুনিয়েছি, আমার নাফরমানি আর আমার রাসূলদের অস্বীকারের কারণে যাদেরকে আমি ধ্বংস করেছি। বাগাভীও এদের বোঝেন ধ্বংস করে দেওয়া প্রজন্ম হিসেবে, আর কুরতুবী বলেন, তোমাদের আগের উম্মতগুলো। সা'দী আয়াতটিকে রাখেন রাসূলদের অস্বীকারকারী জাতিগুলোর ধ্বংসের বিবরণের পরে। তাদের বেশির ভাগই পথ হারিয়েছিল, আসমানি কিতাব পাওয়া লোকেরাও বাদ যায়নি। এভাবে চললে দ্বীনগুলোই মুছে যেত। মাআরিফুল কুরআন এই আয়াত আর পরেরটিকে একসঙ্গে পড়ে: এখানে আছে শাস্তি নেমে আসার কারণ, আর কোন পথে তারা বাঁচতে পারত সেই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not, or There Were None",
+          "bn": "কেন ছিল না, নাকি ছিলই না"
+        },
+        "p": [
+          {
+            "en": "Fa-lawla here does not mean if not. At-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir all gloss it as fa-halla: why then were there not? Read this way, the sentence is a reproach. Al-Qurtubi says outright that this is a rebuke of the disbelievers, since Allah had given them minds and shown them signs, and al-Baghawi states that the verse is for rebuke. On this reading the question carries its own answer: such people ought to have been there, and for the most part they were not.",
+            "bn": "এখানে ফালাওলা মানে \"যদি না\" নয়। তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর সবাই এর ব্যাখ্যা দেন ফাহাল্লা দিয়ে: তাহলে কেন ছিল না? এভাবে পড়লে বাক্যটি ভর্ৎসনা। কুরতুবী সরাসরি বলেন, এ হলো কাফিরদের প্রতি তিরস্কার, কারণ আল্লাহ তাদের বুদ্ধি দিয়েছিলেন, নিদর্শনও দেখিয়েছিলেন। বাগাভীও জানান, আয়াতটি তিরস্কারের জন্য। এই পাঠে প্রশ্নের ভেতরেই উত্তর লুকিয়ে আছে। এমন লোক থাকা উচিত ছিল, অথচ বেশির ভাগ জায়গায় তারা ছিল না।"
+          },
+          {
+            "en": "Al-Qurtubi also records a second view, introduced with it is said: that lawla here is for negation, there were not before you. He compares 10:98, fa-lawla kanat qaryatun amanat, which on this view means no town believed. Al-Baghawi holds both sides: after calling the verse a rebuke he gives its sense as jahd, denial, there were not among them people of a remnant. Qatada, in at-Tabari, paraphrases it the same way: there was not before you anyone who forbade corruption on earth, except a few. One reading asks; the other states.",
+            "bn": "কুরতুবী \"বলা হয়\" দিয়ে আরেকটি মতও আনেন: এখানে লাওলা না-বাচক, অর্থাৎ তোমাদের আগে ছিল না। তিনি তুলনা টানেন ১০:৯৮ আয়াতের সঙ্গে, ফালাওলা কানাত কারইয়াতুন আমানাত। এই মতে সেখানকার অর্থ, কোনো জনপদ ঈমান আনেনি। বাগাভী দুটো দিকই রাখেন। আয়াতটিকে তিরস্কার বলার পর তিনি এর মর্ম বলেন জাহদ, অর্থাৎ অস্বীকৃতি: তাদের মধ্যে অবশিষ্ট বোধের লোক ছিল না। তাবারীর বর্ণনায় কাতাদাও একই ভাবে বলেন: তোমাদের আগে যমীনে ফাসাদ থেকে বারণ করার কেউ ছিল না, অল্প কজন ছাড়া। এক পাঠ প্রশ্ন করে, অন্যটি খবর দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Remnant of What",
+          "bn": "কিসের অবশিষ্ট"
+        },
+        "p": [
+          {
+            "en": "Ulu baqiyya means, literally, people of a remnant. At-Tabari makes it a remnant of understanding and reason: people who take Allah's admonitions to heart and reflect on His proofs, and so know what faith holds for them and what disbelief holds against them. Al-Qurtubi gives a list: people of obedience, religion, reason and insight. Both place the remnant inside the person, in what he grasps and how he sees, before anything shows in what he does.",
+            "bn": "উলু বাকিয়্যাহ, শব্দে শব্দে অবশিষ্টের অধিকারী। তাবারী এই অবশিষ্টকে বলেন বোধ ও বুদ্ধির অবশিষ্ট। তারা আল্লাহর উপদেশ থেকে শিক্ষা নেয়, তাঁর প্রমাণগুলো নিয়ে ভাবে। ফলে বোঝে, ঈমানে তাদের কী লাভ আর কুফরে তাদের কী ক্ষতি। কুরতুবী একটা তালিকা দেন: আনুগত্য, দ্বীন, বুদ্ধি ও অন্তর্দৃষ্টির অধিকারী। দুজনেই অবশিষ্টটাকে রাখেন মানুষের ভেতরে, তার বোঝা আর দেখার মধ্যে। কাজে তা ফুটে ওঠে পরে।"
+          },
+          {
+            "en": "Al-Baghawi first says people of discernment, then gives two more views, each introduced with it is said: people of obedience, and people of good. He supports the last from usage: fulan dhu baqiyya, so-and-so has a remnant, is said when there is good in him. He records a further reading, a remnant of good, as in fulan 'ala baqiyya min al-khayr, said of someone who holds to a praiseworthy trait. On each of these the word points to some good that a person still keeps.",
+            "bn": "বাগাভী প্রথমে বলেন, পার্থক্য করার বোধসম্পন্ন লোক। তারপর \"বলা হয়\" দিয়ে আরও দুটি মত আনেন: আনুগত্যের অধিকারী, আর কল্যাণের অধিকারী। শেষ মতটির পক্ষে তিনি আরবদের ব্যবহার দেখান। কারও মধ্যে ভালো কিছু থাকলে বলা হয়, ফুলান যু বাকিয়্যাহ, অমুকের মধ্যে অবশিষ্ট আছে। আরেকটি পাঠও তিনি লিখে রাখেন: কল্যাণের অবশিষ্ট। যে প্রশংসনীয় কোনো গুণ ধরে রাখে, তার সম্পর্কে বলা হয়, ফুলান আলা বাকিয়্যাতিম মিনাল খাইর। সব কটি মতেই শব্দটি এমন কোনো ভালো জিনিসের দিকে ইশারা করে, যা মানুষ এখনো ধরে রেখেছে।"
+          },
+          {
+            "en": "Ibn Kathir and al-Muyassar render the phrase as baqaya, remnants, of the people of good, al-Muyassar adding and of righteousness; as-Sa'di uses the same words. Ma'arif al-Qur'an explains why the word fits. Baqiyya is that which remains, and it is human habit to keep back what is dearest, preserved and retrievable under all conditions; when need arises one gives away everything but that. Reason and insight are called baqiyya, it says, because they are the dearest thing one has.",
+            "bn": "ইবন কাসীর ও মুয়াসসার বাক্যাংশটির অর্থ করেন কল্যাণপন্থীদের অবশিষ্টাংশ। মুয়াসসার এর সঙ্গে নেককারদের কথাও যোগ করে, আর সা'দীও একই শব্দ ব্যবহার করেন। শব্দটি কেন মানানসই, মাআরিফুল কুরআন তা বুঝিয়ে বলে। বাকিয়্যাহ মানে যা থেকে যায়। মানুষের স্বভাব হলো, সবচেয়ে প্রিয় জিনিসটি সে সব অবস্থায় নিজের কাছে আগলে রাখে, যাতে দরকারে হাতের কাছে পায়। প্রয়োজন পড়লে সব দিয়ে দেয়, ওইটুকু ছাড়া। তাই বুদ্ধি ও অন্তর্দৃষ্টিকে বাকিয়্যাহ বলা হয়েছে, কারণ মানুষের কাছে এর চেয়ে প্রিয় কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Understanding That Speaks Up",
+          "bn": "যে বোধ মুখ খোলে"
+        },
+        "p": [
+          {
+            "en": "Yanhawna 'an al-fasadi fi l-ard: they forbid corruption on earth. At-Tabari spells out whom they forbid: the people of sins from their sins, and those who disbelieve in Allah from their disbelief, in His earth. Al-Muyassar likewise has them forbidding the people of disbelief from their disbelief and from corruption on earth. Ibn Kathir names the object as the evils, wrongs and corruption that were occurring among them. Between them, the commentators take in both disbelief and the wrongs people commit among themselves.",
+            "bn": "ইয়ানহাওনা আনিল ফাসাদি ফিল আরদ: তারা যমীনে ফাসাদ থেকে বারণ করে। কাকে বারণ করে, তাবারী তা খুলে বলেন। গুনাহগারদের তাদের গুনাহ থেকে, আর আল্লাহকে অস্বীকারকারীদের তাঁর যমীনে কুফর থেকে। মুয়াসসারও বলে, তারা কাফিরদের কুফর থেকে আর যমীনে ফাসাদ থেকে বারণ করত। ইবন কাসীরের কাছে বারণের বিষয় হলো তাদের মধ্যে ঘটতে থাকা মন্দ কাজ, অন্যায় আর বিশৃঙ্খলা। সব মিলিয়ে তাফসীরকারেরা কুফর আর মানুষের পরস্পরের প্রতি করা অন্যায়, দুটোকেই এর মধ্যে ধরেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds what equipped them: they forbade their people because of the minds Allah had given them and the signs He had shown them. Al-Baghawi has them taking up the task, yaqumuna bi-n-nahy, and as-Sa'di joins the forbidding to a calling: they called to guidance and forbade corruption and ruin. None of them makes the remnant a silent virtue. On every reading, the understanding the verse praises shows itself in words addressed to others, and those words are what the verse found missing.",
+            "bn": "তারা কিসের জোরে বারণ করত, কুরতুবী সেটাও বলেন: আল্লাহ তাদের যে বুদ্ধি দিয়েছিলেন আর যে নিদর্শন দেখিয়েছিলেন, তার জোরে তারা নিজের কওমকে বারণ করত। বাগাভীর ভাষায় তারা বারণের দায়িত্ব কাঁধে নিত, ইয়াকূমূনা বিন নাহয়ি। সা'দী বারণের সঙ্গে ডাকও জুড়ে দেন: তারা হিদায়াতের দিকে ডাকত, ফাসাদ ও ধ্বংস থেকে বারণ করত। কেউই এই অবশিষ্টকে নীরব কোনো গুণ বানাননি। যে পাঠই ধরুন, আয়াত যে বোধের প্রশংসা করছে তা প্রকাশ পায় অন্যকে বলা কথায়। আর আয়াতটি ঠিক সেই কথারই অভাব দেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Few Who Were Saved",
+          "bn": "রক্ষা পাওয়া অল্প কজন"
+        },
+        "p": [
+          {
+            "en": "Illa qalilan mimman anjayna minhum: except a few of those We saved from among them. At-Tabari, al-Qurtubi and al-Baghawi call the exception munqati', disjoined, and read it as but a few. At-Tabari explains the accusative qalilan on that ground and points to the same construction in 10:98, illa qawma Yunusa lamma amanu. In plain terms: such people were not found among those generations, except a few who did forbid corruption, and Allah saved them from His punishment when it seized those who persisted in disbelief.",
+            "bn": "ইল্লা কালীলাম মিম্মান আনজাইনা মিনহুম: তাদের মধ্য থেকে যাদের আমি রক্ষা করেছি, সেই অল্প কজন ছাড়া। তাবারী, কুরতুবী ও বাগাভী এই ব্যতিক্রমকে বলেন মুনকাতি, অর্থাৎ বিচ্ছিন্ন। তাঁদের পাঠে অর্থ দাঁড়ায়: তবে অল্প কজন ছিল। কালীলান শব্দটি কেন নসবযুক্ত, তাবারী এ দিয়েই ব্যাখ্যা করেন। একই গঠনের নজির দেখান ১০:৯৮ আয়াতে, ইল্লা কাওমা ইউনুসা লাম্মা আমানূ। সোজা কথায়, ওই প্রজন্মগুলোতে এমন লোক পাওয়া যায়নি, অল্প কজন ছাড়া। তারা সত্যিই ফাসাদ থেকে বারণ করেছিল। কুফরে অটল লোকদের যখন শাস্তি পাকড়াও করল, আল্লাহ তখন তাদের বাঁচিয়ে দিলেন।"
+          },
+          {
+            "en": "Who the few were is read two ways. At-Tabari says they were the followers of the prophets and messengers, and al-Baghawi says the same; Ma'arif al-Qur'an calls them a counted few who followed the noble prophets, and al-Muyassar the few who believed. Al-Qurtubi records two views, each with it is said: that they were the people of Yunus, because of 10:98, except the people of Yunus; or that they were the followers of the prophets and the people of truth. At-Tabari also relays from Ibn Jurayj: Allah counts them few from every people.",
+            "bn": "এই অল্প কজন কারা, তা নিয়ে দুই রকম পাঠ আছে। তাবারী বলেন, তারা নবী-রাসূলদের অনুসারী, বাগাভীও তা-ই বলেন। মাআরিফুল কুরআনের ভাষায়, তারা গোনা কয়েকজন, যারা মহান নবীদের অনুসরণ করেছিল। মুয়াসসার বলে, যারা ঈমান এনেছিল সেই অল্প কজন। কুরতুবী \"বলা হয়\" দিয়ে দুটি মত লেখেন। এক মতে তারা ইউনুস (আঃ)-এর কওম, কারণ ১০:৯৮ আয়াতে আছে, ইউনুসের কওম ছাড়া। অন্য মতে তারা নবীদের অনুসারী ও সত্যপন্থীরা। তাবারী ইবন জুরাইজের কথাও আনেন: আল্লাহ প্রত্যেক কওম থেকে তাদের সংখ্যা অল্পই গণ্য করেন।"
+          },
+          {
+            "en": "As-Sa'di draws out what the few achieved. Allah placed remnants of the people of good in past generations who called to guidance, and through their benefit the religions survived, though they were very few. They were saved by following the messengers and holding to their religion, and Allah's proof ran through their hands, so that, in words taken from 8:42, whoever perished would perish upon clear proof and whoever lived would live upon clear proof. Ibn Kathir adds that they were the ones saved when His wrath and vengeance came suddenly.",
+            "bn": "এই অল্প কজন কী করে গেছে, সা'দী তা তুলে ধরেন। আল্লাহ অতীত প্রজন্মগুলোতে কল্যাণপন্থীদের কিছু অবশিষ্ট রেখেছিলেন। তারা হিদায়াতের দিকে ডাকত, আর তাদের উপকারের ফলেই দ্বীনগুলো টিকে ছিল, যদিও তারা ছিল খুবই অল্প। রাসূলদের অনুসরণ আর নিজ দ্বীনে অটল থাকার কারণে তারা রক্ষা পেয়েছিল। আল্লাহ তাদের হাত দিয়েই তাঁর প্রমাণ জারি রেখেছিলেন। উদ্দেশ্য, ৮:৪২ আয়াতের ভাষায়, যে ধ্বংস হবে সে যেন স্পষ্ট প্রমাণের পর ধ্বংস হয়, আর যে বাঁচবে সে যেন স্পষ্ট প্রমাণ দেখে বাঁচে। ইবন কাসীর যোগ করেন, আল্লাহর ক্রোধ আর প্রতিশোধ যখন হঠাৎ নেমে এল, তখন এরাই রক্ষা পেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Comfort Taken as a Guide",
+          "bn": "আরামকেই পথপ্রদর্শক বানানো"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaba'a lladhina zalamu ma utrifu fihi: and those who wronged followed what they had been given ease in. At-Tabari reports two lines. Ibn 'Abbas, through Ibn Jurayj, said: what they were given respite in. Qatada said: their worldly life. At-Tabari suggests that both took it as the comfort and pleasures of this world their Lord had granted them time in, preferred over work for the Hereafter. Others read it with Mujahid: their kingship and their tyranny, and they abandoned the truth.",
+            "bn": "ওয়াত্তাবাআল্লাযীনা যালামূ মা উতরিফূ ফীহ: আর যারা যুলম করেছিল, তারা সেই আয়েশেরই পেছনে চলল, যা তাদের দেওয়া হয়েছিল। তাবারী দুটি ধারা বর্ণনা করেন। ইবন জুরাইজের সূত্রে ইবন আব্বাস বলেন: যাতে তাদের অবকাশ দেওয়া হয়েছিল। কাতাদা বলেন: তাদের দুনিয়া। তাবারীর ধারণা, দুজনেই এভাবে বুঝেছেন: রব তাদের যে দুনিয়াবি নিয়ামত ও ভোগের অবকাশ দিয়েছিলেন, তারা আখিরাতের আমলের চেয়ে সেটাকেই বড় করে দেখেছে। অন্যরা মুজাহিদের মতো পড়েন: তাদের রাজত্ব আর স্বেচ্ছাচার, আর তারা সত্য ছেড়ে দিয়েছিল।"
+          },
+          {
+            "en": "At-Tabari's own preference joins the two. The wrongdoers of every nation that has passed followed the worldly pleasures they were given respite in, then grew proud, acted as tyrants and turned away from His path. He grounds this in the word: in the speech of the Arabs al-mutraf is the one pampered, nourished on pleasures, and he cites a line of rajaz to show the usage. Al-Qurtubi reads those who wronged as those who associated partners and disobeyed, and what they followed as preoccupation with wealth and pleasures, preferred over the Hereafter.",
+            "bn": "তাবারী নিজে দুটি মতকে মিলিয়ে নেন। গত হয়ে যাওয়া প্রতিটি উম্মতের যালিমরা দুনিয়ার যে ভোগে অবকাশ পেয়েছিল, তারই পেছনে ছুটেছে। তারপর অহংকারী হয়েছে, স্বেচ্ছাচারী হয়েছে, আর আল্লাহর পথ থেকে মুখ ফিরিয়েছে। এর ভিত্তি তিনি খোঁজেন শব্দটির মধ্যে। আরবদের ভাষায় মুতরাফ সেই লোক, যাকে আদরে-আয়েশে রাখা হয়েছে, ভোগবিলাসে যে বেড়ে উঠেছে। এই ব্যবহার দেখাতে তিনি রাজায ছন্দের একটি পঙক্তিও আনেন। কুরতুবীর কাছে যারা যুলম করেছিল তারা হলো শিরক ও নাফরমানিতে লিপ্ত লোকেরা। আর তারা যার পেছনে চলেছিল, তা সম্পদ ও ভোগে ডুবে থাকা, আখিরাতের উপরে সেটাকেই প্রাধান্য দেওয়া।"
+          },
+          {
+            "en": "Al-Baghawi defines al-mutraf as a person granted blessings, and relays Muqatil ibn Hayyan, they were given possession, and al-Farra', what they had grown used to of comfort and pleasure and preferring this world over the next. Ibn Kathir reads it as persisting in sins, paying no attention to the protest of the few, until the punishment took them unawares. Then wa-kanu mujrimin, and they were criminals: earners of disbelief in Allah, says at-Tabari; disbelievers, says al-Baghawi. As-Sa'di and al-Muyassar place the crime in the following itself, and so the punishment became their due.",
+            "bn": "বাগাভীর সংজ্ঞায় মুতরাফ মানে যাকে নিয়ামত দেওয়া হয়েছে। মুকাতিল ইবন হাইয়ানের কথা তিনি আনেন: তাদের মালিকানা দেওয়া হয়েছিল। ফাররার কথাও আনেন: আরাম-আয়েশ আর ভোগে তারা যেভাবে অভ্যস্ত হয়ে পড়েছিল, আখিরাতের উপর দুনিয়াকে বেছে নিয়েছিল। ইবন কাসীরের পাঠে, তারা গুনাহ আর মন্দ কাজে লেগেই রইল। ওই অল্প কজনের আপত্তিতে কান দিল না, শেষে আচমকা আযাব এসে ধরল। তারপর ওয়া কানূ মুজরিমীন, আর তারা ছিল অপরাধী। তাবারী বলেন, আল্লাহকে অস্বীকার করে কুফর কামাইকারী। বাগাভী সোজা বলেন, কাফির। সা'দী ও মুয়াসসার অপরাধটা দেখেন ওই অনুসরণের মধ্যেই, আর সে কারণেই শাস্তি তাদের প্রাপ্য হয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Wrong Goes Unchanged",
+          "bn": "অন্যায় যখন বদলানো হয় না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir draws a consequence: for this reason Allah commanded this Umma to have among it those who enjoin the good and forbid the wrong, citing 3:104. He then adds a saying introduced only with in the hadith, naming no collection. Its wording is found in Sunan Ibn Majah (4005): Qais ibn Abi Hazim reports that Abu Bakr stood, praised Allah, and said that people recite 5:105, but he had heard the Messenger of Allah ﷺ say: \"If people see some evil but do not change it, soon Allah will send His punishment upon them all.\"",
+            "bn": "ইবন কাসীর এখান থেকে একটি সিদ্ধান্ত টানেন: এ কারণেই আল্লাহ এই উম্মতকে আদেশ করেছেন, তাদের মধ্যে যেন এমন লোক থাকে যারা ভালো কাজের আদেশ দেবে আর মন্দ কাজে বাধা দেবে। সঙ্গে তিনি ৩:১০৪ আয়াত উল্লেখ করেন। তারপর শুধু \"হাদীসে আছে\" বলে একটি বাণী আনেন, কোনো গ্রন্থের নাম বলেন না। কথাটি পাওয়া যায় সুনানে ইবন মাজাহয় (৪০০৫)। কাইস ইবন আবী হাযিম বর্ণনা করেন, আবু বকর (রাঃ) দাঁড়িয়ে আল্লাহর হামদ ও সানা করলেন। তারপর বললেন, তোমরা ৫:১০৫ আয়াত পড়ে থাকো, অথচ আমি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছি: \"মানুষ যখন মন্দ কাজ দেখেও তা বদলায় না, তখন অচিরেই আল্লাহ তাঁর শাস্তি দিয়ে তাদের সবাইকে ঘিরে ফেলবেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Ibn Majah gives no grading on it. At-Tirmidhi (2168) relates it from Abu Bakr by way of Isma'il ibn Abi Khalid and Qais, in a wording about seeing the wrongdoer and not taking him by the hand, calls that hadith sahih, and notes that some transmitters raise it to the Prophet ﷺ while others stop it at Abu Bakr. Two cautions follow. The saying is a general narration, spoken about 5:105 and not attached to this verse; Ibn Kathir sets it here as a parallel. None of the commentaries read for 11:116 attaches a sound hadith or an occasion of revelation to the verse itself.",
+            "bn": "ইবন মাজাহ এর কোনো মান উল্লেখ করেননি। তিরমিযী (২১৬৮) ইসমাঈল ইবন আবী খালিদ ও কাইসের সূত্রে আবু বকর (রাঃ) থেকেই এটি বর্ণনা করেছেন, তবে ভিন্ন শব্দে: মানুষ যালিমকে দেখেও তার হাত চেপে না ধরলে। তিনি সেই হাদীসকে সহীহ বলেছেন। সঙ্গে জানিয়েছেন, কোনো কোনো বর্ণনাকারী একে নবী ﷺ পর্যন্ত পৌঁছিয়েছেন, আর কেউ কেউ আবু বকর (রাঃ)-এ থামিয়ে দিয়েছেন। এখানে দুটি সতর্কতা দরকার। বাণীটি একটি সাধারণ বর্ণনা, বলা হয়েছিল ৫:১০৫ প্রসঙ্গে, এ আয়াতের সঙ্গে যুক্ত নয়। ইবন কাসীর একে এখানে এনেছেন সমান্তরাল কথা হিসেবে। আর ১১:১১৬ নিয়ে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস বা শানে নুযূল যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Checked at Home First",
+          "bn": "আগে নিজের ঘরে যাচাই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes generations that have passed: those who wronged then, followed what they were pampered in, and met the end the surah has narrated. It describes what the text describes and licenses nothing against any living person or community. It names no present people as its wrongdoers, and gives no one a warrant to call a neighbour, a rival or a nation the pampered criminals of this verse. The next verse, 11:117, takes up its own point: your Lord would not destroy towns unjustly while their people were reformers.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি গত হয়ে যাওয়া প্রজন্মগুলোর বর্ণনা দেয়। তখন যারা যুলম করেছিল, তাদের দেওয়া আয়েশের পেছনে চলেছিল, আর সূরায় বর্ণিত পরিণতিতে পৌঁছেছিল। পাঠ যা বর্ণনা করে, আয়াত শুধু সেটুকুই বলে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে সে কোনো অনুমতি দেয় না। বর্তমানের কোনো জাতিকে সে যালিম বলে চিহ্নিত করে না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো জাতিকে এ আয়াতের আয়েশি অপরাধী বলে দাগানোর অধিকারও কাউকে দেয় না। পরের আয়াত ১১:১১৭ নিজের কথা বলে: অধিবাসীরা সংশোধনকারী থাকলে তোমার রব অন্যায়ভাবে জনপদ ধ্বংস করেন না।"
+          },
+          {
+            "en": "Where the commentators turn the verse forward, they turn it inward. As-Sa'di reads in it an urging to this Umma to have among it remnants of reformers when people have gone wrong, standing by Allah's religion, calling the astray to guidance, bearing their harm patiently and helping them see out of blindness. He calls this the highest state anyone could wish for; its holder becomes a leader in religion, provided he makes his work sincerely for the Lord of the worlds. The condition matters as much as the praise.",
+            "bn": "তাফসীরকারেরা আয়াতটিকে যখন সামনের দিকে টানেন, তখন টানেন নিজেদের ভেতরের দিকে। সা'দী এখানে দেখেন এই উম্মতের প্রতি এক তাগিদ। মানুষ যখন বিগড়ে যায়, তখন উম্মতের মধ্যে যেন সংশোধনকারী কিছু অবশিষ্ট লোক থাকে। তারা আল্লাহর দ্বীনের উপর দাঁড়িয়ে থাকবে, পথহারাদের হিদায়াতের দিকে ডাকবে, তাদের দেওয়া কষ্ট সবরের সঙ্গে সইবে, অন্ধত্ব থেকে তাদের চোখ খুলে দেবে। তাঁর মতে আকাঙ্ক্ষা করার মতো এর চেয়ে উঁচু অবস্থা আর নেই। এমন লোক দ্বীনের ইমাম হয়ে ওঠে, যদি সে তার আমল খাঁটিভাবে রাব্বুল আলামীনের জন্য করে। প্রশংসার মতোই শর্তটাও জরুরি।"
+          },
+          {
+            "en": "Al-Muyassar reads the verse as a lesson and an admonition for the disobedient among the Muslims, since they are not free of wronging themselves. That sends the reader to his own record first. On Ma'arif's account the remnant is the reason and insight a person keeps back; on every reading the forbidding is spoken to the people around you; and what ruined the rest was following comfort they had been given. Each of these can be checked in your own house before it is looked for in anyone else's.",
+            "bn": "মুয়াসসার আয়াতটিকে পড়ে মুসলিমদের মধ্যে যারা নাফরমানি করে, তাদের জন্য শিক্ষা ও উপদেশ হিসেবে, কারণ নিজের উপর যুলম থেকে তারা মুক্ত নয়। এ কথা পাঠককে আগে নিজের আমলনামার দিকে পাঠায়। মাআরিফুলের ব্যাখ্যায় অবশিষ্ট হলো সেই বুদ্ধি ও অন্তর্দৃষ্টি, যা মানুষ আগলে রাখে। সব পাঠেই বারণের কথা বলা হয় যাদের মধ্যে বাস, তাদের উদ্দেশে। আর বাকিদের যা ডুবিয়েছিল, তা হলো পাওয়া আরামের পেছনে চলা। এর প্রতিটি অন্যের ঘরে খোঁজার আগে নিজের ঘরেই যাচাই করে দেখা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "11:118": {
     "sections": [
       {
