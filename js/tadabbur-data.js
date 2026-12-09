@@ -44319,6 +44319,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not set terms for the sign you will accept; the Qur'an you already have is insight from your Lord, so follow it as the Prophet ﷺ did.",
     "lessonBn": "কোন নিদর্শন মানবেন, তার শর্ত নিজে ঠিক করে দেবেন না। যে কুরআন আপনার হাতে আছে, তা-ই আপনার রবের পক্ষ থেকে অন্তর্দৃষ্টি। নবী ﷺ যেভাবে তার অনুসরণ করেছেন, আপনিও তেমনি করুন।"
+  },
+  "8:6": {
+    "reflectionEn": "They had set out for a caravan, and the road turned toward an army. Some of the believers argued: you never told us there would be fighting, or we would have come ready. The verse does not mock their fear; it names it exactly. They felt like men being marched toward a death they could already see. Yet the matter was no longer unclear. Argument has its place while the right course is hidden; once it is plain, what remains is to go. Many did not argue at all, and those who did went on to obey and stand firm. The verse asks me something quieter: when my path is already clear, do I keep reopening it only because it frightens me?",
+    "reflectionBn": "বেরিয়েছিলেন একটা কাফেলার খোঁজে, অথচ পথ গিয়ে ঠেকল একটা সেনাবাহিনীর সামনে। মুমিনদের একদল তর্ক জুড়ে দিলেন: লড়াই হবে, এ কথা তো আগে বলেননি, বললে আমরা প্রস্তুত হয়ে আসতাম। আয়াতটি তাঁদের ভয় নিয়ে উপহাস করে না, ভয়টাকে ঠিক ঠিক নাম দেয়। তাঁদের মনে হচ্ছিল, যেন তাঁদের এমন এক মৃত্যুর দিকে হাঁকিয়ে নেওয়া হচ্ছে, যা তাঁরা চোখের সামনে দেখতে পাচ্ছেন। অথচ ব্যাপারটা তখন আর অস্পষ্ট ছিল না। সঠিক পথ যতক্ষণ আড়ালে, ততক্ষণ তর্কের জায়গা আছে। পথ স্পষ্ট হয়ে গেলে বাকি থাকে শুধু এগিয়ে যাওয়া। অনেকে মোটেই তর্ক করেননি, আর যাঁরা করেছিলেন, তাঁরাও পরে পুরোপুরি মেনে নিয়ে অটল থেকেছেন। আয়াতটি আমাকে নিচু গলায় একটা প্রশ্ন করে: আমার পথ যখন আগেই পরিষ্কার, শুধু ভয় লাগছে বলে কি আমি বারবার সেটা নিয়ে নতুন করে তর্ক তুলি?",
+    "pointsEn": [
+      "What do I already know to be right, yet keep debating only because doing it is hard?",
+      "When a plan I agreed to turns out harder than I expected, do I ask honestly, or argue to find a way out?",
+      "Which fear in my life feels like a death I can see coming, and how much of what I see is real?",
+      "When Allah's word reproaches me, do I remember that this reproach reached people who then obeyed in full, so that it opens a door rather than closing one?",
+      "When others hesitate before a hard duty, do I help them toward it, or quietly look down on them?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা ঠিক বলে আমি আগেই জানি, তবু শুধু কঠিন বলে তা নিয়ে তর্ক চালিয়ে যাই?",
+      "যে পরিকল্পনায় রাজি হয়েছিলাম, তা যখন ভাবনার চেয়ে কঠিন হয়ে দাঁড়ায়, তখন আমি কি সৎভাবে প্রশ্ন করি, নাকি সরে পড়ার পথ খুঁজতে তর্ক করি?",
+      "আমার জীবনের কোন ভয়টা চোখের সামনে দেখা মৃত্যুর মতো লাগে? আর যা দেখছি, তার কতটুকু আসলে সত্য?",
+      "আল্লাহর কালাম যখন আমাকে তিরস্কার করে, তখন কি মনে রাখি যে এমন তিরস্কার এমন মানুষদের কাছেও এসেছিল, যাঁরা পরে পুরোপুরি মেনে নিয়েছিলেন? তাহলে তো তা দরজা বন্ধ করে না, খুলে দেয়।",
+      "কঠিন কোনো দায়িত্বের সামনে অন্যরা যখন দ্বিধায় পড়ে, আমি কি তাদের এগিয়ে যেতে সাহায্য করি, নাকি মনে মনে তাদের ছোট করে দেখি?"
+    ],
+    "lessonEn": "Ask while a matter is still unclear; once the right course is plain, stop arguing with it and go forward, even with a heavy heart.",
+    "lessonBn": "বিষয় অস্পষ্ট থাকতে প্রশ্ন করুন। সঠিক পথ স্পষ্ট হয়ে গেলে তা নিয়ে তর্ক থামান, মন ভারী থাকলেও এগিয়ে যান।"
   }
 };
 

@@ -159,6 +159,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Finishing the Sentence of 8:5",
+          "bn": "৮:৫ আয়াতের বাক্যের শেষাংশ"
+        },
+        "p": [
+          {
+            "en": "Yujadilunaka fi l-haqqi ba'da ma tabayyana: they argue with you about the truth after it had become clear. The verse is 11 Arabic words in three movements: the argument, the moment it came, and a picture of how it felt. It completes a sentence that 8:5 begins. After 8:2 to 8:4 portray the believers who are believers in truth, 8:5 opens with kama, just as: your Lord brought you out of your home with the truth, while a party of the believers disliked it.",
+            "bn": "ইউজাদিলূনাকা ফিল হাক্কি বা'দা মা তাবাইয়ানা: সত্য স্পষ্ট হয়ে যাওয়ার পরও তারা সে বিষয়ে তোমার সঙ্গে তর্ক করে। আরবিতে আয়াতটি ১১ শব্দের, আর তাতে তিনটি ধাপ: তর্ক, তর্কের সময়টা, আর সে মুহূর্তে মনের অবস্থার একটি ছবি। যে বাক্যের শুরু ৮:৫ আয়াতে, তার শেষ এখানে। ৮:২ থেকে ৮:৪ আয়াতে প্রকৃত মুমিনদের পরিচয় দেওয়ার পর ৮:৫ শুরু হয় 'কামা' দিয়ে, মানে ঠিক যেমন: তোমার রব তোমাকে সত্যসহ তোমার ঘর থেকে বের করে এনেছিলেন, অথচ মুমিনদের একটি দল তা পছন্দ করেনি।"
+          },
+          {
+            "en": "The setting is Badr. Ibn Ishaq's account, which at-Tabari and Ibn Kathir both carry from Ibn 'Abbas, has the Prophet ﷺ calling the Muslims out to a Quraysh trading caravan on its way back from Syria. Some answered readily and some held back, because, the report says, they did not think he would meet a war. This is a sira report that none of the commentators grades, and the words it gives him are not quoted here. Our verse belongs to a later moment, when the people learned that Quraysh had marched out against them.",
+            "bn": "ঘটনাস্থল বদর। ইবন ইসহাকের বর্ণনা, যা তাবারী ও ইবন কাসীর দুজনেই ইবন আব্বাস (রাঃ) থেকে এনেছেন, বলে: সিরিয়া থেকে ফেরা কুরাইশের এক বাণিজ্য কাফেলার দিকে নবী ﷺ মুসলমানদের বেরোতে ডাক দিলেন। কেউ তাড়াতাড়ি সাড়া দিলেন, কেউ পিছিয়ে রইলেন। বর্ণনার ভাষায়, তাঁরা ভাবেননি যে তিনি যুদ্ধের মুখোমুখি হবেন। এটি সীরাতের বর্ণনা, কোনো তাফসীরকার এর মান নির্ণয় করেননি। তাই এতে তাঁর মুখে যে কথা দেওয়া আছে, তা এখানে উদ্ধৃত করা হলো না। আমাদের আয়াতটি পরের এক মুহূর্তের, যখন লোকেরা জানতে পারলেন যে কুরাইশ তাঁদের বিরুদ্ধে বেরিয়ে পড়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arguing Over the Fighting",
+          "bn": "তর্কটা ছিল লড়াই নিয়ে"
+        },
+        "p": [
+          {
+            "en": "What did they argue about? Mujahid, by three chains in at-Tabari, answers in a single word: al-haqq here is al-qital, the fighting. Al-Qurtubi, al-Baghawi and the Muyassar take the same line. The truth in question was not a doctrine anyone doubted; it was a battle they had not expected. Al-Qurtubi sets the scene: he had called them out for the caravan, the caravan slipped past, he ordered them to fight, and they had little equipment with them, so the order weighed on them.",
+            "bn": "তর্কটা কী নিয়ে? তাবারীতে তিনটি সূত্রে মুজাহিদের জবাব মাত্র একটি শব্দে: এখানে আল-হাক্ক মানে আল-কিতাল, অর্থাৎ লড়াই। কুরতুবী, বাগাভী ও মুয়াসসারও একই পথে গেছেন। তাহলে যে সত্য নিয়ে তর্ক, তা কোনো আকীদার প্রশ্ন নয়, যাতে কারও সন্দেহ ছিল। তা ছিল এমন এক যুদ্ধ, যার কথা তাঁরা ভাবেননি। কুরতুবী দৃশ্যটা এঁকে দেন: তিনি তাঁদের ডেকেছিলেন কাফেলার জন্য, কাফেলা হাতছাড়া হয়ে গেল, তিনি লড়াইয়ের আদেশ দিলেন, অথচ তাঁদের সঙ্গে প্রস্তুতি সামান্য। ফলে আদেশটা তাঁদের কাছে ভারী ঠেকল।"
+          },
+          {
+            "en": "Their protest survives in nearly the same words in each source. In al-Qurtubi they said: had you told us of fighting, we would have taken up our gear. In al-Baghawi: you did not let us know we would meet the enemy so that we could prepare; we came out only for the caravan. At-Tabari, stating his own conclusion, words it almost identically. Al-Baghawi places the protest after they had become certain the fighting would come.",
+            "bn": "তাঁদের আপত্তির ভাষা প্রায় প্রতিটি সূত্রে একই রকম। কুরতুবীতে তাঁরা বলছেন: লড়াইয়ের কথা আগে জানালে আমরা অস্ত্রশস্ত্র নিয়ে আসতাম। বাগাভীতে: শত্রুর মুখোমুখি হব, এ কথা আপনি আমাদের জানাননি, জানালে প্রস্তুতি নিতাম। আমরা তো বেরিয়েছি শুধু কাফেলার জন্য। তাবারী নিজের সিদ্ধান্ত জানাতে গিয়ে প্রায় হুবহু একই কথা লেখেন। বাগাভীর মতে আপত্তিটা উঠেছিল লড়াই যে হবেই, এ বিষয়ে নিশ্চিত হওয়ার পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believers, or Those Called to Islam",
+          "bn": "মুমিনরা, নাকি দাওয়াত পাওয়া মুশরিকরা"
+        },
+        "p": [
+          {
+            "en": "Who was arguing? At-Tabari records two answers. The first is that they were a party of the believers with the Prophet ﷺ on the way to Badr. He gives it from Ibn 'Abbas in a report that after the consultation that day the people were ordered to make ready for battle, and the people of faith disliked it; he gives that chain no grading. Ibn Ishaq says the same: dislike of meeting the enemy, and dismay at the news that Quraysh had marched.",
+            "bn": "তর্ক করছিলেন কারা? তাবারী দুটি জবাব লিপিবদ্ধ করেছেন। প্রথম জবাব: বদরের পথে নবী ﷺ-এর সঙ্গে থাকা মুমিনদের একটি দল। ইবন আব্বাস (রাঃ) থেকে তিনি একটি বর্ণনা আনেন: সেদিন পরামর্শের পর লোকদের যুদ্ধের জন্য প্রস্তুত হতে বলা হলো, আর ঈমানদারেরা তা অপছন্দ করলেন। এ সূত্রের মান তিনি জানাননি। ইবন ইসহাকও একই কথা বলেন: শত্রুর মুখোমুখি হতে অনীহা, আর কুরাইশের বেরিয়ে পড়ার খবরে অস্বস্তি।"
+          },
+          {
+            "en": "The other answer is Ibn Zayd's. For him the arguers are the idolaters: they disputed the truth with the Prophet ﷺ, and they felt driven toward death whenever they were called to Islam. This, he says, is not a description of the others mentioned before; it is a fresh description of the people of unbelief. Al-Baghawi reports Ibn Zayd's view after giving his own explanation and adds no judgement of it. At-Tabari, however, does not leave the question open.",
+            "bn": "দ্বিতীয় জবাব ইবন যায়দের। তাঁর মতে তর্ককারীরা মুশরিক। সত্য নিয়ে তারা নবী ﷺ-এর সঙ্গে বিতণ্ডা করত, আর ইসলামের দিকে ডাকা হলেই তাদের মনে হতো, যেন মৃত্যুর দিকে হাঁকিয়ে নেওয়া হচ্ছে। তিনি বলেন, এ আগের লোকদের বর্ণনা নয়, কুফরের লোকদের নিয়ে নতুন করে শুরু হওয়া এক বর্ণনা। বাগাভী নিজের ব্যাখ্যা দেওয়ার পর ইবন যায়দের মতটি উল্লেখ করেন, কিন্তু তার উপর কোনো রায় দেন না। তাবারী অবশ্য প্রশ্নটা খোলা রাখেন না।"
+          },
+          {
+            "en": "At-Tabari judges the correct view to be that of Ibn 'Abbas and Ibn Ishaq, and gives two reasons. The first is 8:7: and you wished that the unarmed party, ghayra dhati sh-shawka, would be yours. That, he says, is clear proof that the people disliked the armed party and that their argument was about the fighting. The second is context: what precedes the verse speaks of the believers and what follows speaks of them, so it is better read as about them than about people not yet mentioned. Ibn Kathir, quoting him, calls this the truth that the context points to.",
+            "bn": "তাবারীর রায়: সঠিক মত ইবন আব্বাস (রাঃ) ও ইবন ইসহাকের। কারণ তিনি দেখান দুটি। প্রথমটি ৮:৭ আয়াত: আর তোমরা চাইছিলে, অস্ত্রহীন দলটি, গাইরা যাতিশ শাওকা, যেন তোমাদের ভাগে আসে। তাঁর মতে এতেই পরিষ্কার প্রমাণ যে লোকেরা সশস্ত্র দলটিকে অপছন্দ করছিলেন, আর তাঁদের তর্ক ছিল লড়াই নিয়েই। দ্বিতীয় কারণ প্রসঙ্গ। আয়াতের আগের কথা মুমিনদের নিয়ে, পরের কথাও তাঁদের নিয়ে। তাই যাদের কথা এখনো ওঠেইনি, তাদের চেয়ে মুমিনদের প্রসঙ্গে পড়াই উত্তম। ইবন কাসীর তাঁকে উদ্ধৃত করে বলেন, এটাই সত্য, প্রসঙ্গ এদিকেই ইঙ্গিত করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kama Is Tied To",
+          "bn": "কামা শব্দের বাঁধন কোথায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out the grammarians' views on the kama of 8:5. Some Kufan grammarians read it as a command to the Prophet ﷺ to carry out his decision on the spoils despite his Companions' dislike, just as he carried out his going from home. Others tied it to the spoils dispute: they ask you about the anfal in argument, as they argued with you at Badr. A Basran grammarian linked it to the believers in truth of 8:4; others made it an oath.",
+            "bn": "৮:৫ আয়াতের 'কামা' নিয়ে ব্যাকরণবিদদের মতগুলো তাবারী সাজিয়ে দিয়েছেন। কূফার কিছু ব্যাকরণবিদের মতে এটি নবী ﷺ-এর প্রতি আদেশ: সাহাবীদের অপছন্দ সত্ত্বেও গনীমতের বিষয়ে নিজের সিদ্ধান্ত কার্যকর করো, যেমন ঘর থেকে বেরোনোর সময় করেছিলে। তাঁদের অন্যরা একে জুড়েছেন আনফালের বিতর্কের সঙ্গে: তারা আনফাল নিয়ে তর্ক করে তোমাকে প্রশ্ন করে, যেমন বদরের দিন তোমার সঙ্গে তর্ক করেছিল। বসরার এক ব্যাকরণবিদ একে জুড়েছেন ৮:৪ আয়াতের প্রকৃত মুমিনদের সঙ্গে। কেউ কেউ একে শপথ ধরেছেন।"
+          },
+          {
+            "en": "At-Tabari prefers the reading that follows Mujahid: as your Lord brought you out with the truth while a party of the believers disliked it, so they argue with you about the truth after it had become clear. His reason is that both things really happened, the reluctant departure from Madinah and the argument about meeting the enemy as the two forces drew near, and comparing events so close together is better than comparing either with something further off. The spoils question belongs to 8:1.",
+            "bn": "তাবারী পছন্দ করেন মুজাহিদের পথ ধরে আসা ব্যাখ্যা: যেমন তোমার রব তোমাকে সত্যসহ বের করে এনেছিলেন, অথচ মুমিনদের একটি দল তা অপছন্দ করছিল, তেমনি সত্য স্পষ্ট হওয়ার পরও তারা সে বিষয়ে তোমার সঙ্গে তর্ক করে। তাঁর যুক্তি, দুটো ঘটনাই সত্যি ঘটেছিল। মদীনা থেকে অনিচ্ছা নিয়ে বেরোনো, আর দুই বাহিনী কাছাকাছি আসার সময় শত্রুর মুখোমুখি হওয়া নিয়ে তর্ক। এত কাছাকাছি দুটি ঘটনার একটিকে অন্যটির সঙ্গে তুলনা করা দূরের কোনো কিছুর সঙ্গে তুলনার চেয়ে উত্তম। গনীমতের প্রশ্নটা ৮:১ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once the Matter Was Plain",
+          "bn": "বিষয়টা পরিষ্কার হওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "Ba'da ma tabayyana: after it had become clear. Clear what? As-Suddi, in at-Tabari and Ibn Kathir, says: after it had become clear to them that you do nothing except what Allah commands you. Al-Qurtubi gives the same sense, that you command nothing except by Allah's leave, and al-Baghawi adds a second half: and your truthfulness in the promise had become clear. The Muyassar reads it more simply: after it had become clear to them that the fighting would take place.",
+            "bn": "বা'দা মা তাবাইয়ানা: স্পষ্ট হয়ে যাওয়ার পর। কী স্পষ্ট হয়েছিল? তাবারী ও ইবন কাসীরে সুদ্দীর জবাব: তাঁদের কাছে স্পষ্ট হয়ে গিয়েছিল যে আল্লাহ যা আদেশ করেন, তুমি তা ছাড়া কিছুই করো না। কুরতুবীও একই অর্থ দেন: আল্লাহর অনুমতি ছাড়া তুমি কোনো কিছুর আদেশ দাও না। বাগাভী এর সঙ্গে আরেকটি অংশ যোগ করেন: আর প্রতিশ্রুতির ব্যাপারে তোমার সত্যবাদিতাও স্পষ্ট হয়ে গিয়েছিল। মুয়াসসার আরও সহজ করে পড়ে: লড়াই যে হবেই, এ কথা তাঁদের কাছে স্পষ্ট হয়ে যাওয়ার পর।"
+          },
+          {
+            "en": "Al-Qurtubi also records, introduced with 'it is said', a reading drawn from 8:7: Allah had promised them either the caravan or victory over the people of Makkah, and once the caravan had gone, it had to be the people of Makkah. He then names the verse's tone: the sense of the speech is disapproval of their arguing. At-Tabari lists a further reading, after you had been commanded to fight, under the chain of al-Kalbi from Abu Salih from Ibn 'Abbas, but he gives the chain alone without its wording, so it is only mentioned here.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে ৮:৭ আয়াত থেকে নেওয়া আরেকটি ব্যাখ্যাও আনেন: আল্লাহ তাঁদের প্রতিশ্রুতি দিয়েছিলেন, হয় কাফেলা, নয়তো মক্কাবাসীর উপর বিজয়। কাফেলা যখন চলে গেল, তখন মক্কাবাসী ছাড়া আর কিছু বাকি থাকল না। এরপর তিনি আয়াতের সুরটা চিনিয়ে দেন: কথাটার মর্ম তাঁদের তর্কের প্রতি অসন্তোষ। তাবারী আরেকটি ব্যাখ্যার উল্লেখ করেন, তোমাকে লড়াইয়ের আদেশ দেওয়ার পর। সেটি কালবী থেকে, আবূ সালিহ হয়ে, ইবন আব্বাস (রাঃ) পর্যন্ত সূত্রে। কিন্তু তিনি শুধু সূত্রটা দিয়েছেন, মূল কথাগুলো দেননি। তাই এখানে কেবল উল্লেখেই থামা হলো।"
+          },
+          {
+            "en": "As-Sa'di draws a principle out of the phrase. Argument, he writes, has its place and its use when the truth is obscure and the matter confused; once it is plain and evident, there is nothing but compliance and submission. Their going out, he says, had been shown to be with the truth, something Allah commanded and was pleased with, so argument had no room in that situation. On his reading, the fault the verse names is not asking a question. It is arguing with an answer that has already been given.",
+            "bn": "এ বাক্যাংশ থেকে সা'দী একটি নীতি বের করে আনেন। তিনি লেখেন, তর্কের জায়গা আর উপকারিতা তখনই, যখন সত্য অস্পষ্ট আর বিষয়টা জট পাকানো। সত্য যখন পরিষ্কার ও প্রকাশ্য, তখন মেনে নেওয়া আর মাথা নোয়ানো ছাড়া কিছু থাকে না। তাঁর কথায়, তাঁদের বের হওয়াটা যে সত্যসহ, আল্লাহর আদেশে ও তাঁর সন্তুষ্টিতে, তা ততক্ষণে স্পষ্ট হয়ে গিয়েছিল। তাই সে অবস্থায় তর্কের কোনো অবকাশ ছিল না। তাঁর পাঠ অনুযায়ী আয়াত যে দোষ ধরিয়ে দেয়, তা প্রশ্ন করা নয়। দোষটা হলো, যে জবাব আগেই এসে গেছে, তার সঙ্গে তর্ক করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Driven, With Eyes Open",
+          "bn": "খোলা চোখে মৃত্যুর পথে"
+        },
+        "p": [
+          {
+            "en": "Ka'annama yusaquna ila l-mawti wa hum yanzurun: as if they were being driven to death while they looked on. Yusaquna is passive: they are herded along, not walking of their own accord. At-Tabari explains the picture from inside them: those who argued about meeting the enemy, out of their dislike of meeting them when called to fight, were as if being driven to death. Al-Baghawi speaks of the intensity of their dislike for the fighting.",
+            "bn": "কাআন্নামা ইউসাকূনা ইলাল মাওতি ওয়া হুম ইয়ানযুরূন: যেন তাদের মৃত্যুর দিকে হাঁকিয়ে নেওয়া হচ্ছে, আর তারা তা চেয়ে চেয়ে দেখছে। ইউসাকূনা কর্মবাচ্য, অর্থাৎ তারা নিজের পায়ে হাঁটছে না, তাদের তাড়িয়ে নেওয়া হচ্ছে। তাবারী ছবিটা ব্যাখ্যা করেন তাঁদের ভেতরের দিক থেকে। লড়াইয়ের ডাক এলে শত্রুর মুখোমুখি হওয়ার প্রতি অনীহার কারণে যাঁরা তর্ক করছিলেন, তাঁদের অবস্থা ছিল যেন মৃত্যুর দিকে হাঁকিয়ে নেওয়া মানুষের মতো। বাগাভী বলেন লড়াইয়ের প্রতি তাঁদের তীব্র অপছন্দের কথা।"
+          },
+          {
+            "en": "The last clause, wa hum yanzurun, is read two ways. Al-Qurtubi takes the looking as knowing: they knew it would befall them, and he cites 78:40, the day a man will look on what his hands have sent ahead, as an instance of looking that means knowing. The Muyassar keeps the eyes: they were looking at it plainly, 'iyanan. Al-Baghawi notes a transposition, reading the verse with 8:5's karihun. Either way, the death is what they felt; 8:7 says what Allah willed.",
+            "bn": "শেষ অংশ ওয়া হুম ইয়ানযুরূন দুইভাবে পড়া হয়েছে। কুরতুবী এখানে দেখা মানে জানা ধরেছেন: তারা জানত যে তা তাদের উপর ঘটবেই। প্রমাণ হিসেবে তিনি ৭৮:৪০ আয়াত আনেন, যেদিন মানুষ দেখবে নিজের হাতে আগে পাঠানো আমল, যেখানে দেখা মানে জানা। মুয়াসসার চোখের দেখাই রাখে: তারা তা স্পষ্ট চোখে দেখছিল, ইয়ানান। বাগাভী এখানে আগে-পরে সাজানোর কথা বলেন, আয়াতটিকে ৮:৫ আয়াতের 'কারিহূন' শব্দের সঙ্গে মিলিয়ে পড়েন। যেভাবেই পড়ুন, মৃত্যুটা ছিল তাঁদের অনুভূতিতে। আল্লাহ আসলে কী চেয়েছিলেন, তা বলে ৮:৭ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reproach, Not a Verdict",
+          "bn": "তিরস্কার, চূড়ান্ত রায় নয়"
+        },
+        "p": [
+          {
+            "en": "How should a reader hold this verse about the Companions? Many of the believers, as-Sa'di writes, had no part in this arguing and did not dislike meeting their enemy. And those whom Allah reproached submitted to the fighting with the fullest submission; Allah made them firm and gave them means by which their hearts were set at rest. Ma'arif al-Qur'an adds that the Companions had disobeyed no command given to them; what they said was weakness voiced when they were consulted.",
+            "bn": "সাহাবীদের নিয়ে এ আয়াত পাঠক কীভাবে গ্রহণ করবেন? সা'দী লেখেন, মুমিনদের অনেকেই এ তর্কে মোটেই শরিক ছিলেন না, শত্রুর মুখোমুখি হতেও তাঁদের অনীহা ছিল না। আর যাঁদের আল্লাহ তিরস্কার করেছেন, তাঁরাও পরে পুরোপুরি জিহাদের আনুগত্য করেছেন। আল্লাহ তাঁদের অবিচল রেখেছেন, আর এমন সব উপায় জুগিয়েছেন, যাতে তাঁদের অন্তর প্রশান্ত হয়। মাআরিফুল কুরআন যোগ করে, সাহাবীরা তাঁদের দেওয়া কোনো আদেশ অমান্য করেননি। পরামর্শ চাওয়ার সময় তাঁদের কথায় দুর্বলতা প্রকাশ পেয়েছিল মাত্র।"
+          },
+          {
+            "en": "Ma'arif explains why even that drew a reproach: from people of the Companions' high station, such an opinion was unwelcome in the sight of Allah, and so it was set out in words of displeasure. The verse describes a moment of hesitation in some of them, at one stage of a single march. It does not make them cowards or rebels, and it licenses no contempt for the Companions, nor any charge against any living person or community. The reproach was spoken, and their obedience followed it.",
+            "bn": "তবু তিরস্কার কেন, মাআরিফ তা-ও ব্যাখ্যা করে। সাহাবীদের মর্যাদা যত উঁচু, তাঁদের মুখ থেকে এমন মত আল্লাহর কাছে ততটাই অপছন্দনীয় ছিল। তাই অসন্তোষের ভাষায় তা বলা হয়েছে। আয়াতটি একটিমাত্র অভিযানের একটি পর্যায়ে তাঁদের কয়েকজনের দ্বিধার মুহূর্ত বর্ণনা করে। এতে তাঁরা ভীরু বা বিদ্রোহী হয়ে যান না। সাহাবীদের প্রতি অবজ্ঞার কোনো অনুমতি এ আয়াত দেয় না, আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে অভিযোগ তোলারও না। তিরস্কার এসেছিল, আর তার পরেই এসেছিল তাঁদের আনুগত্য।"
+          },
+          {
+            "en": "None of the commentators fetched here attaches a sound hadith to this verse itself. Two sound narrations about the same days, neither attached to the verse, show the rest of the camp. Muslim (1779) records from Anas that the Prophet ﷺ consulted his Companions when news of Abu Sufyan's advance reached him, and Sa'd b. 'Ubada stood and said: \"if you order us to plunge our horses into the sea, we would do so.\" Ibn Ishaq's longer account, summarised by Ibn Kathir, gives a similar answer to Sa'd b. Mu'adh; the sources differ on the name.",
+            "bn": "এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস জোড়েনি। ওই দিনগুলো নিয়ে দুটি সহীহ বর্ণনা আছে, যা আয়াতের সঙ্গে যুক্ত নয়, তবে শিবিরের বাকি ছবিটা দেখায়। মুসলিম (১৭৭৯) আনাস (রাঃ) থেকে বর্ণনা করেন, আবূ সুফিয়ানের এগিয়ে আসার খবর পৌঁছালে নবী ﷺ সাহাবীদের সঙ্গে পরামর্শ করলেন। তখন সা'দ ইবন উবাদা (রাঃ) দাঁড়িয়ে বললেন: \"আপনি যদি আমাদের ঘোড়া নিয়ে সাগরে নেমে পড়তে বলেন, আমরা তা-ই করব।\" ইবন কাসীরের সংক্ষেপে ইবন ইসহাকের দীর্ঘ বিবরণে এমন জবাব এসেছে সা'দ ইবন মুআয (রাঃ)-এর মুখে। নামের ব্যাপারে সূত্রগুলো ভিন্ন।"
+          },
+          {
+            "en": "Bukhari (3952) records Ibn Mas'ud recalling a scene he wished had been his own. Al-Miqdad came while the Prophet ﷺ was urging the Muslims to fight the pagans and said, \"We will not say as the People of Moses said: Go you and your Lord and fight you two. But we shall fight on your right and on your left and in front of you and behind you.\" Ibn Mas'ud adds: \"I saw the face of the Prophet (ﷺ) getting bright with happiness, for that saying delighted him.\" The words al-Miqdad refused are those of 5:24.",
+            "bn": "বুখারী (৩৯৫২) ইবন মাসঊদ (রাঃ)-এর এমন এক দৃশ্যের স্মৃতি এনেছেন, যার নায়ক নিজে হতে পারলে তিনি খুশি হতেন। নবী ﷺ যখন মুসলমানদের মুশরিকদের বিরুদ্ধে লড়তে উৎসাহ দিচ্ছিলেন, তখন মিকদাদ (রাঃ) এসে বললেন: \"মূসা (আঃ)-এর কওম যেমন বলেছিল, তুমি আর তোমার রব গিয়ে দুজনে লড়াই করো, আমরা তেমন বলব না। বরং আমরা লড়ব আপনার ডানে, বামে, সামনে ও পেছনে।\" ইবন মাসঊদ (রাঃ) বলেন: \"আমি দেখলাম, নবী ﷺ-এর চেহারা আনন্দে উজ্জ্বল হয়ে উঠল, কথাটা তাঁকে খুশি করেছিল।\" মিকদাদ (রাঃ) যে কথা বলতে অস্বীকার করলেন, তা ৫:২৪ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions Before Arguing Back",
+          "bn": "পাল্টা তর্কের আগে কয়েকটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, on this passage, cites 2:216, where fighting is prescribed though it is hateful to the believers, and they may hate a thing that is good for them. It names the gap this verse shows, between what a heart dislikes and what proves good. Badr is the Qur'an's own instance of it: the armed force they dreaded became the occasion of 8:7, when Allah willed to establish the truth by His words.",
+            "bn": "এ অংশের আলোচনায় ইবন কাসীর ২:২১৬ আয়াত উল্লেখ করেন। সেখানে বলা হয়েছে, লড়াই অপছন্দনীয় হলেও তা মুমিনদের উপর ফরজ করা হয়েছে, আর এমন হতে পারে যে তারা কোনো কিছু অপছন্দ করে, অথচ তা তাদের জন্য কল্যাণকর। এ আয়াতে যে ফাঁকটা দেখা যায়, সে আয়াতও সেটাকেই নাম দেয়: মন যা অপছন্দ করে আর শেষে যা কল্যাণ বলে প্রমাণিত হয়, তার মাঝের ফাঁক। বদর এর কুরআনী দৃষ্টান্ত। যে সশস্ত্র বাহিনীকে তাঁরা ভয় পাচ্ছিলেন, তা-ই হয়ে উঠল ৮:৭ আয়াতের উপলক্ষ, যেখানে আল্লাহ তাঁর বাণী দিয়ে সত্যকে প্রতিষ্ঠিত করতে চেয়েছেন।"
+          },
+          {
+            "en": "For a reader today, the verse separates two things that feel alike from inside. One is the honest question asked while the way is still unclear, which as-Sa'di gives its place. The other is the argument that begins after the answer has arrived and is driven less by doubt than by dread. A fair test is to ask whether the arguing would stop if the hard part were removed. If it would, the question was never really about the truth.",
+            "bn": "আজকের পাঠকের জন্য আয়াতটি এমন দুটি জিনিস আলাদা করে দেয়, যা ভেতর থেকে একই রকম লাগে। একটি হলো পথ অস্পষ্ট থাকতে সৎভাবে করা প্রশ্ন, সা'দী যার জায়গা স্বীকার করেন। অন্যটি সেই তর্ক, যা জবাব এসে যাওয়ার পর শুরু হয়, আর যার পেছনে সন্দেহের চেয়ে ভয়ই বেশি। যাচাইয়ের একটা সহজ উপায় আছে: কঠিন অংশটা সরিয়ে নিলে কি তর্ক থেমে যেত? যদি থেমে যায়, তাহলে প্রশ্নটা আসলে কখনো সত্য নিয়ে ছিল না।"
+          },
+          {
+            "en": "What have I already been shown to be right, yet still debate because it costs me something? When fear makes a duty look like a death I can see coming, do I check that picture against what Allah has promised? And when I read that some of the Companions hesitated and were reproached, do I remember the rest of as-Sa'di's sentence, that they then obeyed in full and were made firm?",
+            "bn": "কোন কাজটা ঠিক বলে আমাকে আগেই দেখিয়ে দেওয়া হয়েছে, অথচ তাতে কিছু খোয়াতে হয় বলে আমি এখনো তর্ক করি? ভয় যখন কোনো দায়িত্বকে চোখের সামনে দেখা মৃত্যুর মতো করে তোলে, তখন কি সে ছবিটা আল্লাহর প্রতিশ্রুতির সঙ্গে মিলিয়ে দেখি? আর যখন পড়ি যে সাহাবীদের কেউ কেউ দ্বিধা করেছিলেন এবং তিরস্কৃত হয়েছিলেন, তখন কি সা'দীর কথার বাকি অংশটুকু মনে রাখি, যে তাঁরা পরে পুরোপুরি মেনে নিয়েছিলেন আর আল্লাহ তাঁদের অবিচল রেখেছিলেন?"
+          }
+        ]
+      }
+    ]
+  },
   "8:9": {
     "sections": [
       {
