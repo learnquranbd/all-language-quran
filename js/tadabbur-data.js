@@ -51809,6 +51809,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The heavens and the earth stand only because Allah holds them; His not hastening punishment is forbearance, so use the respite to turn back while it lasts.",
     "lessonBn": "আসমান ও যমীন টিকে আছে কেবল আল্লাহ ধরে রেখেছেন বলে। শাস্তি দিতে তাড়াহুড়া না করা তাঁর সহনশীলতা, তাই অবকাশ থাকতেই তাঁর দিকে ফিরে আসুন।"
+  },
+  "35:39": {
+    "reflectionEn": "Somebody lived on this ground before you. They planted and built here, quarrelled and prayed here, and then the place passed to the next pair of hands, as it will one day pass from yours. The verse names the One who set this chain going: He made you successors on the earth. Then it says plainly what follows. Whoever disbelieves carries his disbelief himself. And disbelief held onto earns nothing with one's Lord except His hatred, and nothing for oneself except loss. So the years a person is given are never empty; each of them adds to something. My time on this earth is still mine to fill. What is it adding to?",
+    "reflectionBn": "এই মাটিতে আপনার আগেও কেউ থাকত। এখানে সে চাষ করেছে, ঘর তুলেছে, ঝগড়া করেছে, নামাজও পড়েছে। তারপর জায়গাটা চলে গেছে পরের মানুষের হাতে, যেমন একদিন আপনার হাত থেকেও চলে যাবে। এই ধারা কে চালু করেছেন, আয়াতটি তা জানিয়ে দেয়: তিনিই তোমাদের পৃথিবীতে স্থলাভিষিক্ত করেছেন। এরপর কোনো রাখঢাক ছাড়াই বলে, যে কুফরি করে, তার কুফরির বোঝা তার নিজের কাঁধেই। আঁকড়ে ধরা কুফরি রবের কাছে তাঁর ঘৃণা ছাড়া কিছুই বাড়ায় না, আর নিজের জন্য বাড়ায় শুধু ক্ষতি। তাই মানুষকে দেওয়া বছরগুলো কখনো ফাঁকা যায় না, প্রতিটি বছর কোনো না কোনো খাতায় জমা হয়। পৃথিবীতে আমার সময়টা এখনো আমার হাতে। সেটা কোন খাতায় জমা হচ্ছে?",
+    "pointsEn": [
+      "Whose house, land or work have I inherited, and have I ever stopped to remember the people who held it before me?",
+      "My place here will pass to someone after me. What do I want them to find when it does?",
+      "The verse says each person carries his own disbelief. Where am I leaning on my family's faith or my surroundings instead of giving Allah my own answer?",
+      "Do I treat the years I have been given as a store that can grow in good, or only as time running out?",
+      "When I read of a people ruined long ago, do I look for my own lesson in their story, or only for someone else to blame?"
+    ],
+    "pointsBn": [
+      "কার ঘর, কার জমি বা কার কাজ আমি উত্তরাধিকারে পেয়েছি? আমার আগে যারা এগুলো ধরে রেখেছিল, তাদের কথা কি কখনো থেমে ভেবেছি?",
+      "আমার এই জায়গা একদিন আমার পরের কারও হাতে যাবে। সেদিন সে এখানে কী পাক, আমি তা চাই?",
+      "আয়াত বলছে, প্রত্যেকে নিজের কুফরির বোঝা নিজেই বইবে। আল্লাহকে নিজের জবাব না দিয়ে কোথায় আমি পরিবারের ঈমান বা চারপাশের পরিবেশের উপর ভর দিয়ে আছি?",
+      "আমাকে দেওয়া বছরগুলোকে কি আমি এমন সঞ্চয় ভাবি যা নেক আমলে বাড়তে পারে, নাকি শুধু ফুরিয়ে যাওয়া সময়?",
+      "বহু আগে ধ্বংস হওয়া কোনো জাতির কথা পড়লে আমি কি তাদের কাহিনিতে নিজের শিক্ষা খুঁজি, নাকি শুধু অন্য কাউকে দোষ দেওয়ার উপলক্ষ খুঁজি?"
+    ],
+    "lessonEn": "Your place on earth was held by others before you and will pass to others after you; spend your years so that they raise you with Allah, not add to your loss.",
+    "lessonBn": "পৃথিবীতে আপনার জায়গা আপনার আগে অন্যদের হাতে ছিল, আপনার পরে অন্যদের হাতে যাবে। বছরগুলো এমনভাবে কাটান যাতে তা আল্লাহর কাছে আপনার মর্যাদা বাড়ায়, ক্ষতি নয়।"
   }
 };
 

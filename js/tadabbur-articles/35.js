@@ -2235,6 +2235,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Unseen to the Earth",
+          "bn": "অদৃশ্যের জ্ঞান থেকে পৃথিবীর বুকে"
+        },
+        "p": [
+          {
+            "en": "The passage before this verse ends in the Fire. Its people cry out to be taken back to do good, and 35:37 answers with a question: were they not given life long enough for anyone who would remember to remember, and had the warner not come to them? Then 35:38: Allah knows the unseen of the heavens and the earth, and what lies within the breasts. Ibn Kathir's abridged English commentary takes 35:38 and 35:39 together as one passage.",
+            "bn": "এর আগের অংশ শেষ হয় জাহান্নামে। সেখানকার লোকেরা চিৎকার করে বলে, আমাদের বের করে দিন, আমরা ভালো কাজ করব। ৩৫:৩৭ আয়াত তাদের জবাব দেয় প্রশ্ন দিয়ে: যে উপদেশ নিতে চায়, তার উপদেশ নেওয়ার মতো যথেষ্ট আয়ু কি তোমাদের দেওয়া হয়নি? সতর্ককারী কি তোমাদের কাছে আসেননি? তারপর ৩৫:৩৮: আল্লাহ আসমান ও যমীনের অদৃশ্য বিষয় জানেন, অন্তরে যা লুকানো আছে তাও জানেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ৩৫:৩৮ ও ৩৫:৩৯ আয়াতকে একসঙ্গে একটি অংশ হিসেবে আলোচনা করে।"
+          },
+          {
+            "en": "In Arabic, Ibn Kathir opens our verse with thumma qala, then He said: huwa lladhi ja'alakum khala'ifa fi l-ard, He it is who made you khala'if on the earth. Three clauses on disbelief follow: whoever disbelieves, upon him is his disbelief; their disbelief adds to the disbelievers nothing with their Lord but maqt; and their disbelief adds to the disbelievers nothing but khasar, loss. Then 35:40 turns to the partners they call on besides Allah.",
+            "bn": "ইবন কাসীর আরবিতে আমাদের আয়াতের আলোচনা শুরু করেন 'সুম্মা কালা', অর্থাৎ তারপর তিনি বললেন, এই কথা দিয়ে: হুয়াল্লাযী জাআলাকুম খালাইফা ফিল আরদ, তিনিই তোমাদের পৃথিবীতে খালাইফ বানিয়েছেন। এরপর কুফরি নিয়ে তিনটি কথা: যে কুফরি করে, তার কুফরি তার উপরেই; কাফিরদের কুফরি তাদের রবের কাছে মাকত ছাড়া আর কিছু বাড়ায় না; আর কাফিরদের কুফরি খাসার, অর্থাৎ ক্ষতি ছাড়া আর কিছু বাড়ায় না। তারপর ৩৫:৪০ আয়াত চোখ ফেরায় সেই শরিকদের দিকে, আল্লাহকে বাদ দিয়ে যাদের তারা ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nation After Nation, Age After Age",
+          "bn": "উম্মতের পর উম্মত, যুগের পর যুগ"
+        },
+        "p": [
+          {
+            "en": "The first reading takes the word as people following people. At-Tabari relays it from Qatada, through Bishr, Yazid and Sa'id: umma ba'da umma, wa qarnan ba'da qarn, community after community and generation after generation. Al-Qurtubi gives Qatada's gloss with a different first pair: khalfan ba'da khalf, qarnan ba'da qarn, successor after successor, generation after generation. The two wordings agree on the picture, a long line of peoples in which each takes the place of those who went before it.",
+            "bn": "প্রথম ব্যাখ্যায় শব্দটির অর্থ মানুষের পর মানুষ আসা। তাবারী কথাটি কাতাদা থেকে বর্ণনা করেন, বিশর, ইয়াযীদ ও সাঈদের সূত্রে: উম্মাতান বা'দা উম্মাহ, ওয়া কারনান বা'দা কারন, এক উম্মতের পর আরেক উম্মত, এক প্রজন্মের পর আরেক প্রজন্ম। কুরতুবী কাতাদার ব্যাখ্যাটি আনেন একটু ভিন্ন প্রথম জোড়া দিয়ে: খালফান বা'দা খালফ, কারনান বা'দা কারন, উত্তরসূরির পর উত্তরসূরি, প্রজন্মের পর প্রজন্ম। দুই ভাষ্যের ছবি একই। মানুষের এক লম্বা সারি, যেখানে প্রত্যেকে এসে বসে আগে চলে যাওয়াদের জায়গায়।"
+          },
+          {
+            "en": "Ibn Kathir reads it the same way: a people succeeds others who were before them, and a generation succeeds the generation before it. He sets 27:62 beside it, wa yaj'alukum khulafa'a l-ard, and He makes you successors of the earth, and his abridged English puts it simply: all people succeed one another, generation after generation. Al-Baghawi's first gloss is that some of you succeed others. Al-Muyassar turns it into direct address: Allah is the One who made you, O people, succeed one another on the earth. The readings of 27:62 itself are on that verse's own page.",
+            "bn": "ইবন কাসীরও একই অর্থ নেন: এক কওম আসে তাদের আগের কওমের পরে, এক প্রজন্ম আসে আগের প্রজন্মের জায়গায়। পাশে তিনি রাখেন ২৭:৬২ আয়াত, ওয়া ইয়াজআলুকুম খুলাফাআল আরদ, তিনি তোমাদের পৃথিবীর উত্তরসূরি বানান। তাঁর সংক্ষিপ্ত ইংরেজি ভাষ্য সোজা কথায় বলে: সব মানুষ প্রজন্মের পর প্রজন্ম একে অপরের স্থলাভিষিক্ত হয়। বাগাভীর প্রথম ব্যাখ্যা: তোমাদের কেউ কেউ অন্যদের পরে তাদের জায়গায় আসে। মুয়াসসার কথাটিকে সরাসরি সম্বোধনে বলে: হে মানুষ, আল্লাহই তোমাদের এমন করেছেন যে পৃথিবীতে তোমরা একে অপরের পরে আসো। ২৭:৬২ আয়াতের নিজস্ব ব্যাখ্যাগুলো সে আয়াতের পাতায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dwelling in Vacated Homes",
+          "bn": "ফেলে যাওয়া ভিটায় নতুন বাসিন্দা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own paraphrase, given before he cites Qatada, is more particular: Allah made you, O people, khala'if on the earth after 'Ad and Thamud and the nations who passed before you, so that you succeed them in their dwellings and homes, diyarihim wa masakinihim. Here the predecessors have names. Al-Baghawi records a reading of this kind under the words it is said: He made you a community that came after those before it, and saw in them what it ought to take a lesson from.",
+            "bn": "কাতাদার বর্ণনা আনার আগে তাবারী নিজে যে ব্যাখ্যা দেন, তা আরও নির্দিষ্ট। তিনি লেখেন, হে মানুষ, আদ, সামূদ এবং তোমাদের আগে গত হয়ে যাওয়া জাতিগুলোর পরে আল্লাহ তোমাদের পৃথিবীতে খালাইফ বানিয়েছেন। ফলে তোমরা তাদের দিয়ার ও মাসাকিনে, অর্থাৎ তাদের ভিটা ও ঘরবাড়িতে, তাদের জায়গা নিয়েছ। এখানে পূর্বসূরিদের নাম আছে। বাগাভী 'বলা হয়' কথাটি জুড়ে এ ধরনের একটি ব্যাখ্যা উল্লেখ করেন: তিনি তোমাদের এমন উম্মত বানিয়েছেন যারা আগের লোকদের পরে এসেছে, আর তাদের মধ্যে দেখেছে এমন কিছু, যা থেকে শিক্ষা নেওয়া উচিত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an allows the address to be taken this way too, as spoken to the umma of the Prophet ﷺ. After past communities, it paraphrases, We made you take their place 'with authority to make life better around you, so it is your duty that you learn your lesson from what happened to people earlier than you', and not 'while away precious moments of your life in negligence'. Surah Yunus uses the same word, khala'if, for those placed in the land after destroyed generations, in 10:14.",
+            "bn": "মাআরিফুল কুরআন সম্বোধনটিকে এভাবেও নেওয়ার সুযোগ রাখে, অর্থাৎ নবী ﷺ-এর উম্মতের প্রতি বলা কথা হিসেবে। তার ভাষ্যে কথাটি এমন: আগের জাতিগুলোর পরে আমি তোমাদের তাদের জায়গায় বসিয়েছি, চারপাশের জীবনকে আরও সুন্দর করার ক্ষমতা দিয়ে। তাই তোমাদের কর্তব্য, তোমাদের আগের মানুষদের সঙ্গে যা ঘটেছে তা থেকে শিক্ষা নেওয়া। আর জীবনের মূল্যবান মুহূর্তগুলো গাফিলতিতে নষ্ট না করা। সূরা ইউনুসও ১০:১৪ আয়াতে খালাইফ শব্দটি ব্যবহার করে তাদের জন্য, যাদের ধ্বংস হওয়া প্রজন্মগুলোর পরে যমীনে বসানো হয়েছিল।"
+          },
+          {
+            "en": "So the files give the clause two scopes: all people, generation after generation, or a community settled in the homes of named, destroyed nations and asked to look at them. The two are not always set against each other: at-Tabari brings Qatada's broad gloss with kama, just as, in support of his own paraphrase. Al-Baghawi lists them apart. Nothing in the fetched texts rules either out.",
+            "bn": "তাহলে তাফসীরগুলো এই বাক্যাংশের দুই রকম পরিসর দেখায়। হয় সব মানুষ, প্রজন্মের পর প্রজন্ম; নয়তো এমন উম্মত, যাদের বসানো হয়েছে ধ্বংস হওয়া নির্দিষ্ট জাতিগুলোর ভিটায়, আর বলা হয়েছে তাদের দিকে তাকাতে। দুটিকে সবসময় মুখোমুখি দাঁড় করানো হয় না। তাবারী কাতাদার ব্যাপক ব্যাখ্যাটি আনেন 'কামা', অর্থাৎ 'যেমন' বলে, নিজের ব্যাখ্যার সমর্থনে। বাগাভী দুটিকে আলাদা করে লেখেন। আনা লেখাগুলোর কোথাও কোনোটিকে বাতিল করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deputy, or One Who Follows",
+          "bn": "প্রতিনিধি, নাকি পরে আসা জন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an begins from the dictionary: khala'if is the plural of khalifa, 'which means deputy or vice-regent'. It then gives what it calls the general sense: Allah has let human beings have lands and houses 'that keep passing on from one to the other', and in this it sees 'a great lesson': turn to Allah. Every other file fetched for this verse glosses the word as people coming after people, without the sense of deputy. Deputy against successor is taken up more fully on the pages for 57:7, 2:30 and 38:26.",
+            "bn": "মাআরিফুল কুরআন শুরু করে শব্দের অর্থ থেকে: খালাইফ হলো খলীফার বহুবচন, যার অর্থ প্রতিনিধি বা স্থলবর্তী শাসক। তারপর সে যাকে সাধারণ অর্থ বলে, তা জানায়: আল্লাহ মানুষকে জমি ও ঘরবাড়ি দিয়েছেন, যা একজনের হাত থেকে আরেকজনের হাতে যেতেই থাকে। এর মধ্যে সে দেখে 'এক বড় শিক্ষা': আল্লাহর দিকে ফেরো। এই আয়াতের জন্য আনা বাকি সব তাফসীর শব্দটির ব্যাখ্যা দেয় মানুষের পরে মানুষ আসা হিসেবে, প্রতিনিধি অর্থ ছাড়াই। প্রতিনিধি নাকি উত্তরসূরি, এ প্রশ্ন বিস্তারিত এসেছে ৫৭:৭, ২:৩০ ও ৩৮:২৬ আয়াতের পাতায়।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on the word itself: al-khalaf is at-tali li-l-mutaqaddim, the one who follows the one who went before. He illustrates it with a report about Abu Bakr (RA) and the title khalifa by which he was addressed, and he gives no source for it. It is mentioned here only as part of his note on the word, and nothing is built on it. What the note does show is how al-Qurtubi hears khala'if in this verse: as those who come after.",
+            "bn": "কুরতুবী শব্দটি নিয়েই একটি টীকা যোগ করেন: আল-খালাফ হলো আত-তালী লিল-মুতাকাদ্দিম, অর্থাৎ যে আগে চলে যাওয়া জনের পরে আসে। কথাটি বোঝাতে তিনি আবু বকর (রাঃ) ও তাঁকে যে খলীফা উপাধিতে ডাকা হতো, সে সম্পর্কে একটি বর্ণনা আনেন, কিন্তু তার কোনো সূত্র উল্লেখ করেন না। এখানে বর্ণনাটির কথা আসছে কেবল তাঁর শব্দ-টীকার অংশ হিসেবে, এর উপর কিছুই দাঁড় করানো হচ্ছে না। টীকাটি যা দেখায় তা হলো, কুরতুবী এ আয়াতের খালাইফ শব্দকে কীভাবে বোঝেন: যারা পরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Turn Comes With Warners",
+          "bn": "প্রতিটি পালায় সতর্ককারী"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the clause as a statement about Allah's purpose. Allah tells, he writes, of 'the perfection of His wisdom and His mercy to His servants': that He decreed, by His prior decree, that some of them succeed others on the earth, that He send warners to every nation, and that He see how they act. Compare 10:14. In his reading, then, succession comes with two companions: a warner for every nation, and a Lord who sees what each of them does with its turn.",
+            "bn": "সা'দী বাক্যাংশটিকে পড়েন আল্লাহর উদ্দেশ্য সম্পর্কে একটি সংবাদ হিসেবে। তিনি লেখেন, আল্লাহ এখানে জানাচ্ছেন তাঁর বান্দাদের প্রতি তাঁর পূর্ণ হিকমত ও রহমতের কথা। তিনি তাঁর আগের ফয়সালায় ঠিক করে রেখেছেন যে পৃথিবীতে তাদের কেউ কেউ অন্যদের স্থলাভিষিক্ত হবে, প্রতিটি জাতির কাছে তিনি সতর্ককারী পাঠাবেন, তারপর দেখবেন তারা কেমন আমল করে। তুলনা করুন ১০:১৪ আয়াত। তাঁর পাঠে তাই উত্তরাধিকারের সঙ্গে থাকে দুই সঙ্গী: প্রতিটি জাতির জন্য সতর্ককারী, আর এমন রব যিনি দেখেন প্রত্যেকে নিজের পালায় কী করে।"
+          },
+          {
+            "en": "His paragraph then runs straight into the next clause, and the order is worth noticing: first a place on the earth, then a warner, then each person's own answer, whoever disbelieves in Allah and in what His messengers brought. Ma'arif's 'great lesson' points the same way. Read after 35:37, where the people of the Fire were asked whether the warner had not come, the sequence fits: the warner comes to people living, for a while, where others lived before them.",
+            "bn": "এরপর তাঁর অনুচ্ছেদ সোজা চলে যায় পরের বাক্যাংশে, আর ক্রমটা খেয়াল করার মতো। প্রথমে পৃথিবীতে জায়গা, তারপর সতর্ককারী, তারপর প্রত্যেকের নিজের জবাব: যে আল্লাহর সঙ্গে এবং তাঁর রাসূলরা যা নিয়ে এসেছেন তার সঙ্গে কুফরি করে। মাআরিফের 'বড় শিক্ষা'ও একই দিকে ইশারা করে। ৩৫:৩৭ আয়াতে জাহান্নামের লোকদের জিজ্ঞেস করা হয়েছিল, সতর্ককারী কি আসেননি? তার পরে পড়লে এই ক্রম খাপ খেয়ে যায়। সতর্ককারী আসেন এমন মানুষদের কাছে, যারা কিছুদিনের জন্য থাকছে সেখানে, যেখানে তাদের আগে অন্যরা থেকেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Charged to the Disbeliever Alone",
+          "bn": "কুফরির দায় শুধু তারই"
+        },
+        "p": [
+          {
+            "en": "Fa-man kafara fa-'alayhi kufruh: whoever disbelieves, upon him is his disbelief. At-Tabari spells it out: whoever of you disbelieves in Allah, O people, the harm of his disbelief is upon himself; he harms no one but himself by it, because he is the one punished for it and not another. As-Sa'di: his disbelief is upon him, and upon him are its sin and its punishment, and no one carries it for him. Ibn Kathir: its wabal, its evil consequence, returns on himself and on no one else.",
+            "bn": "ফা মান কাফারা ফা আলাইহি কুফরুহ: যে কুফরি করে, তার কুফরি তার উপরেই। তাবারী কথাটি খুলে বলেন: হে মানুষ, তোমাদের মধ্যে যে আল্লাহর সঙ্গে কুফরি করে, তার কুফরির ক্ষতি তার নিজের উপরেই পড়ে। এর দ্বারা সে নিজেকে ছাড়া আর কারও ক্ষতি করে না, কারণ এর শাস্তি একমাত্র তাকেই দেওয়া হবে, অন্য কাউকে নয়। সা'দী বলেন: তার কুফরি তার উপর, এর গুনাহ ও শাস্তিও তার উপর, কেউ তার হয়ে এ বোঝা বইবে না। ইবন কাসীর বলেন: এর ওয়াবাল, অর্থাৎ মন্দ পরিণাম, ফিরে আসে তার নিজের উপর, অন্য কারও উপর নয়।"
+          },
+          {
+            "en": "The others choose their own word for what falls on him. Al-Baghawi: upon him is the wabal of his disbelief. Al-Qurtubi: its jaza', its recompense, 'which is punishment and torment', al-'iqab wa-l-'adhab. Al-Muyassar names the disbelief it means, whoever of you denies the oneness of Allah, and says its harm is upon himself. Ibn Kathir's abridged English has: he and no one else will have to bear the consequences of that. Harm, evil consequence, recompense, sin and punishment: the words differ, and every one of them lands on the person who disbelieved.",
+            "bn": "বাকিরা নিজ নিজ শব্দ বেছে নেন, তার উপর কী পড়ে তা বোঝাতে। বাগাভী: তার উপর তার কুফরির ওয়াবাল। কুরতুবী: এর জাযা, অর্থাৎ প্রতিফল, আর তা হলো আল-ইকাব ওয়াল-আযাব, শাস্তি ও আযাব। মুয়াসসার জানিয়ে দেয় কোন কুফরির কথা বলা হচ্ছে: তোমাদের মধ্যে যে আল্লাহর একত্ব অস্বীকার করে, তার ক্ষতি তার নিজের উপরেই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি ভাষ্যে আছে: এর পরিণাম তাকেই বইতে হবে, আর কাউকে নয়। ক্ষতি, মন্দ পরিণাম, প্রতিফল, গুনাহ ও শাস্তি: শব্দ আলাদা, কিন্তু প্রতিটি গিয়ে পড়ে একই মানুষের উপর, যে কুফরি করেছে।"
+          },
+          {
+            "en": "That no one carries another's load is said in so many words in 35:18 and 17:15, whose pages take it up. Here the point comes straight after the mention of generations. Lands and houses, as Ma'arif notes, pass from hand to hand. On the glosses gathered here, the weight of disbelief does not: it stays with the person who chose it, and no one lifts it from him.",
+            "bn": "কেউ অন্যের বোঝা বইবে না, এ কথা স্পষ্ট ভাষায় এসেছে ৩৫:১৮ ও ১৭:১৫ আয়াতে, সেগুলোর পাতায় এর আলোচনা আছে। এখানে কথাটি আসে প্রজন্মের উল্লেখের ঠিক পরেই। মাআরিফ যেমন বলে, জমি আর ঘরবাড়ি এক হাত থেকে আরেক হাতে যায়। কিন্তু এখানে জড়ো করা ব্যাখ্যাগুলো অনুযায়ী কুফরির বোঝা হাতবদল হয় না। যে তা বেছে নিয়েছে, বোঝা তার কাছেই থাকে, কেউ তা তার কাঁধ থেকে নামিয়ে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Maqt in Their Lord's Sight",
+          "bn": "রবের দরবারে মাকত"
+        },
+        "p": [
+          {
+            "en": "Wa la yazidu l-kafirina kufruhum 'inda rabbihim illa maqta: their disbelief adds to the disbelievers, with their Lord, nothing but maqt. Al-Qurtubi glosses maqt as bughd and ghadab, hatred and anger, and al-Muyassar uses the same pair. Al-Baghawi gives a single word, ghadab, anger. As-Sa'di writes that the disbeliever gains by his disbelief nothing but his Lord's maqt of him and His hatred of him, and then asks: and what punishment is greater than the maqt of the Generous Lord?",
+            "bn": "ওয়া লা ইয়াযীদুল কাফিরীনা কুফরুহুম ইনদা রাব্বিহিম ইল্লা মাকতা: কাফিরদের কুফরি তাদের রবের কাছে মাকত ছাড়া আর কিছু বাড়ায় না। কুরতুবী মাকতের অর্থ করেন বুগদ ও গাদাব, ঘৃণা ও ক্রোধ। মুয়াসসারও এই জোড়াই ব্যবহার করে। বাগাভী দেন শুধু একটি শব্দ, গাদাব, ক্রোধ। সা'দী লেখেন, কাফির তার কুফরির দ্বারা কেবল নিজের প্রতি তার রবের মাকত আর তাঁর ঘৃণাই বাড়ায়। তারপর তিনি প্রশ্ন রাখেন: মহান দয়ালু রবের মাকতের চেয়ে বড় শাস্তি আর কী হতে পারে?"
+          },
+          {
+            "en": "At-Tabari glosses the clause differently. Their disbelief, he writes, adds to them with their Lord nothing but bu'dan min rahmat Allah, distance from the mercy of Allah. The others speak of hatred and anger; at-Tabari speaks of distance from mercy. The files give both, settle nothing between them, and this page reports them as they stand. Ibn Kathir ties the increase to time: the longer they persist in their disbelief, the more Allah hates them. The word maqt from Allah meets the reader again in 40:10 and 61:3, and their pages study it.",
+            "bn": "তাবারী বাক্যাংশটির ব্যাখ্যা দেন ভিন্নভাবে। তিনি লেখেন, তাদের কুফরি তাদের রবের কাছে কেবল বু'দান মিন রাহমাতিল্লাহ বাড়ায়, অর্থাৎ আল্লাহর রহমত থেকে দূরত্ব। অন্যরা বলেন ঘৃণা ও ক্রোধের কথা, তাবারী বলেন রহমত থেকে দূরে সরে যাওয়ার কথা। তাফসীরগুলো দুটিই দেয়, কোনোটির পক্ষে রায় দেয় না, এই পাতাও যেমন আছে তেমনই জানায়। ইবন কাসীর এই বৃদ্ধিকে বাঁধেন সময়ের সঙ্গে: যত দিন তারা কুফরিতে লেগে থাকে, আল্লাহ তাদের তত বেশি ঘৃণা করেন। আল্লাহর পক্ষ থেকে মাকত শব্দটি পাঠক আবার পাবেন ৪০:১০ ও ৬১:৩ আয়াতে, সেগুলোর পাতায় শব্দটি নিয়ে আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Loss That Keeps Growing",
+          "bn": "যে ক্ষতি বেড়েই চলে"
+        },
+        "p": [
+          {
+            "en": "The verse then repeats its opening words and ends them differently: wa la yazidu l-kafirina kufruhum illa khasara, their disbelief adds to the disbelievers nothing but loss. At-Tabari glosses khasar as halak, perdition. Al-Qurtubi gives halak and dalal, perdition and straying, and al-Muyassar the same two in the reverse order, dalal and halak. Al-Baghawi's entry ends with the verse and gives no gloss on this clause. None of the files explains why the clause is said twice, and this page does not guess.",
+            "bn": "এরপর আয়াত শুরুর কথাগুলো আবার বলে, কিন্তু শেষ করে ভিন্নভাবে: ওয়া লা ইয়াযীদুল কাফিরীনা কুফরুহুম ইল্লা খাসারা, কাফিরদের কুফরি তাদের ক্ষতি ছাড়া আর কিছু বাড়ায় না। তাবারী খাসারের অর্থ করেন হালাক, ধ্বংস। কুরতুবী দেন হালাক ও দালাল, ধ্বংস ও পথভ্রষ্টতা। মুয়াসসারও একই দুটি শব্দ দেয়, তবে উল্টো ক্রমে, দালাল ও হালাক। বাগাভীর আলোচনা আয়াতটি উদ্ধৃত করেই শেষ হয়ে যায়, এ বাক্যাংশের কোনো ব্যাখ্যা তাতে নেই। বাক্যাংশটি কেন দুবার এসেছে, কোনো তাফসীর তা ব্যাখ্যা করে না, এই পাতাও অনুমান করতে যায় না।"
+          },
+          {
+            "en": "Ibn Kathir reads this increase over time as well: the longer they persist in it, the more they and their families will lose on the Day of Resurrection. In his Arabic, they lose themselves and their families, khasiru anfusahum wa ahlihim. As-Sa'di lengthens the list: they lose themselves, their families, their deeds and their places in the Garden. Then he adds that the disbeliever never ceases to increase in wretchedness and loss, in disgrace with Allah and with His creation, and in deprivation.",
+            "bn": "ইবন কাসীর এই বৃদ্ধিকেও সময়ের সঙ্গে মিলিয়ে পড়েন: যত দিন তারা কুফরিতে লেগে থাকে, কিয়ামতের দিন তারা ও তাদের পরিবার তত বেশি হারায়। তাঁর আরবি ভাষ্যে, খাসিরূ আনফুসাহুম ওয়া আহলীহিম, তারা নিজেদের ও নিজেদের পরিবারকে হারায়। সা'দী তালিকাটি আরও লম্বা করেন: তারা হারায় নিজেদের, নিজেদের পরিবার, নিজেদের আমল আর জান্নাতে নিজেদের ঠিকানা। এরপর তিনি যোগ করেন, কাফিরের দুর্ভাগ্য আর ক্ষতি বাড়তেই থাকে, আল্লাহর কাছে ও তাঁর সৃষ্টির কাছে লাঞ্ছনা বাড়ে, বঞ্চনাও বাড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Years That Raise or Lower",
+          "bn": "বছর যা ওপরে তোলে বা নামায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes with the other side. In his abridged English: 'This is in contrast to the believers, for the longer they live and do good deeds, the higher their status in Paradise will be, the greater their reward, and the more beloved they will be to their Creator.' His Arabic says it of each believer whose life grows long and whose deeds are good. The same lengthening of years runs in both directions.",
+            "bn": "ইবন কাসীর শেষ করেন অন্য দিকটি দেখিয়ে। তাঁর সংক্ষিপ্ত ইংরেজি ভাষ্যে: মুমিনদের অবস্থা এর বিপরীত। তারা যত দীর্ঘ জীবন পায় আর নেক আমল করে, জান্নাতে তাদের মর্যাদা তত উঁচু হয়, প্রতিদান তত বড় হয়, আর তাদের স্রষ্টার কাছে তারা তত প্রিয় হয়। তাঁর আরবি ভাষ্য কথাটি বলে প্রত্যেক এমন মুমিনের বেলায়, যার আয়ু দীর্ঘ হয় আর আমল সুন্দর হয়। বছর বাড়ে দুজনেরই, কিন্তু দুই দিকে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes disbelief and what it earns: the maqt and the loss are Allah's verdict on a state, in the words He chose. It names no living person or community, and it gives no one licence to pronounce that verdict on a neighbour, a people or a nation today. The same holds for 'Ad and Thamud in at-Tabari's paraphrase: the text tells of what came after them and licenses nothing against anyone living. Its address falls first on the person reading it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে কুফরি আর তার প্রাপ্য: মাকত ও ক্ষতি হলো একটি অবস্থার উপর আল্লাহর রায়, তাঁর নিজের বেছে নেওয়া শব্দে। আয়াতে কোনো জীবিত মানুষ বা জনগোষ্ঠীর নাম নেই। আজকের কোনো প্রতিবেশী, কোনো সম্প্রদায় বা কোনো জাতির উপর এই রায় ঘোষণা করার অনুমতি এ আয়াত কাউকে দেয় না। তাবারীর ব্যাখ্যায় আদ ও সামূদের বেলায়ও একই কথা: পাঠ তাদের পরে কী এসেছে তা জানায়, কিন্তু জীবিত কারও বিরুদ্ধে কিছুরই অনুমতি দেয় না। এর সম্বোধন সবার আগে পড়ে যিনি পড়ছেন তাঁর উপর।"
+          },
+          {
+            "en": "Read with 35:37, the verse turns the reader back to his own years. The house he lives in was someone else's before him and will be someone else's after him. As-Sa'di says the succession comes with a warner and a Lord who sees how people act; Ma'arif asks the reader not to while away precious moments of life in negligence. And in Ibn Kathir's reading, the years themselves are never neutral: added to a life, they add either to maqt and loss, or to rank and the love of the Creator.",
+            "bn": "৩৫:৩৭ আয়াতের সঙ্গে মিলিয়ে পড়লে এ আয়াত পাঠককে ফিরিয়ে আনে তার নিজের বছরগুলোর দিকে। যে ঘরে সে থাকে, তার আগে তা অন্য কারও ছিল, তার পরেও অন্য কারও হবে। সা'দী বলেন, উত্তরাধিকারের সঙ্গে আসে সতর্ককারী আর এমন রব, যিনি দেখেন মানুষ কেমন আমল করে। মাআরিফ পাঠককে বলে, জীবনের মূল্যবান মুহূর্তগুলো গাফিলতিতে নষ্ট কোরো না। আর ইবন কাসীরের পাঠে বছরগুলো কখনো নিরপেক্ষ থাকে না। জীবনে যোগ হওয়া প্রতিটি বছর হয় মাকত আর ক্ষতি বাড়ায়, নয়তো মর্যাদা আর স্রষ্টার ভালোবাসা।"
+          }
+        ]
+      }
+    ]
+  },
   "35:41": {
     "sections": [
       {
