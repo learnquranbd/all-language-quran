@@ -5839,6 +5839,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Turn After the Tidings",
+          "bn": "সুসংবাদের পরের মোড়"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma dhahaba 'an Ibrahima r-raw'u wa ja'athu l-bushra yujadiluna fi qawmi Lut: and when the fright had left Ibrahim (AS) and the good tidings had reached him, he began to argue with Us concerning the people of Lut. Eleven Arabic words close the scene at his house. The guests have arrived and greeted him (11:69), and when their hands did not reach his food they named their errand: they had been sent to the people of Lut (11:70). The tidings of a son have been given in the verses between.",
+            "bn": "ফালাম্মা যাহাবা আন ইবরাহীমার রাওউ ওয়া জাআতহুল বুশরা ইউজাদিলুনা ফী কাওমি লূত: যখন ইবরাহীম (আঃ)-এর ভয় কেটে গেল আর সুসংবাদ তাঁর কাছে পৌঁছাল, তিনি লূতের কওমের ব্যাপারে আমার সঙ্গে বিতর্ক করতে লাগলেন। আরবিতে ১১টি শব্দ, আর এতেই তাঁর ঘরের দৃশ্যটি শেষ হয়। মেহমানেরা এসে সালাম দিয়েছে (১১:৬৯)। খাবারের দিকে তাদের হাত যখন এগোল না, তখন তারা নিজেদের কাজ জানিয়ে দিল: তাদের পাঠানো হয়েছে লূতের কওমের কাছে (১১:৭০)। মাঝের আয়াতগুলোতে ছেলের সুসংবাদও দেওয়া হয়ে গেছে।"
+          },
+          {
+            "en": "The sentence moves from release to engagement. Two things happen to him: the fear goes, the news comes. Then, with no joining word, comes the verb that answers them, yujadiluna, he argues with Us. The verse does not say what he said, how long he spoke or how it ended. The next verse describes the man rather than the argument, and the verse after that, 11:76, carries the reply. Everything in between the commentators supply from reports, and they differ on its details.",
+            "bn": "বাক্যটি মুক্তি থেকে দায়ের দিকে এগোয়। তাঁর সঙ্গে দুটি ঘটনা ঘটে: ভয় চলে যায়, খবর আসে। তারপর কোনো সংযোজক শব্দ ছাড়াই আসে তার জবাবি ক্রিয়া, ইউজাদিলুনা, তিনি আমার সঙ্গে বিতর্ক করেন। তিনি কী বলেছিলেন, কতক্ষণ বলেছিলেন, কীভাবে তা শেষ হল, আয়াত তা জানায় না। পরের আয়াত বিতর্কের নয়, মানুষটির বর্ণনা দেয়। আর জবাব আছে তার পরের আয়াতে, ১১:৭৬-এ। মাঝের ফাঁকটুকু তাফসীরকারেরা পূরণ করেন বিভিন্ন বর্ণনা দিয়ে, আর খুঁটিনাটিতে তাঁরা একমত নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear Given a Cause",
+          "bn": "যে ভয়ের কারণ জানা"
+        },
+        "p": [
+          {
+            "en": "Ar-raw' is fear. At-Tabari glosses the clause as the fear Ibrahim had felt within himself from Our messengers when he saw their hands not reaching his food, and he adds that Ibrahim was now secure from being sought with harm, himself and his family. Ibn Kathir names the same cause, the fear he had sensed from the angels when they did not eat. The Muyassar ties it to the guests not eating, and as-Sa'di calls it the fear that struck him from his guests. On every account the fright had a plain cause, and the cause was gone.",
+            "bn": "আর-রাওউ মানে ভয়। তাবারী অংশটির ব্যাখ্যা দেন এভাবে: আমার দূতদের কাছ থেকে ইবরাহীম মনে মনে যে ভয় অনুভব করেছিলেন, যখন দেখলেন তাদের হাত তাঁর খাবারের দিকে এগোচ্ছে না। তিনি আরও বলেন, ইবরাহীম তখন নিশ্চিন্ত হলেন যে তাঁর নিজের বা পরিবারের কোনো ক্ষতির উদ্দেশ্যে তারা আসেনি। ইবন কাসীরও একই কারণ বলেন: ফেরেশতারা খাবার না খাওয়ায় তিনি যে আশঙ্কা টের পেয়েছিলেন। মুয়াসসার একে জুড়ে দেয় মেহমানদের না খাওয়ার সঙ্গে, আর সা'দী বলেন, মেহমানদের কারণে তাঁকে যে ভয় পেয়ে বসেছিল। সব বর্ণনাতেই ভয়ের কারণ ছিল স্পষ্ট, আর সে কারণ তখন আর নেই।"
+          },
+          {
+            "en": "Mujahid and Qatada, in reports at-Tabari gathers, give one word for it: al-faraq, alarm. At-Tabari derives the noun from ra'ani, it frightened me, and cites a line of 'Antara in which ma ra'ani means nothing alarmed me. Al-Qurtubi gives irta'a, to take fright, with a line of an-Nabigha. At-Tabari also lists among his examples a short saying he attributes to the Prophet ﷺ in which the word occurs, with no chain or source; we leave it unquoted and build nothing on it.",
+            "bn": "মুজাহিদ ও কাতাদা, তাবারীর সংকলিত বর্ণনায়, এক শব্দে এর অর্থ বলেন: আল-ফারাক, আতঙ্ক। তাবারী শব্দটির মূল দেখান রাআনী থেকে, অর্থাৎ আমাকে ভীত করল। সঙ্গে আনতারার একটি পঙ্‌ক্তি আনেন, যেখানে মা রাআনী মানে কিছুই আমাকে আতঙ্কিত করেনি। কুরতুবী আনেন ইরতাআ, ভয় পাওয়া, আর তার সাক্ষী হিসেবে নাবিগার একটি পঙ্‌ক্তি। তাবারী তাঁর উদাহরণের মধ্যে এমন একটি ছোট উক্তিও রাখেন, যা তিনি নবী ﷺ-এর বলে উল্লেখ করেন এবং যাতে শব্দটি আছে। কিন্তু তিনি এর কোনো সনদ বা উৎস দেন না। তাই আমরা তা উদ্ধৃত করছি না, এর উপর কিছু দাঁড় করাচ্ছিও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Good News Reached Him",
+          "bn": "কোন সুখবর তাঁর কাছে এল"
+        },
+        "p": [
+          {
+            "en": "Al-bushra carries the definite article: the tidings, the ones already in the story. The commentators fill it in differently. At-Tabari's own gloss says the tidings of Ishaq, and he gives Qatada, through Sa'id, saying the same. Ibn Ishaq names Ishaq and Ya'qub, a son from Ishaq's own loins. Al-Baghawi, al-Qurtubi and the Muyassar also give Ishaq and Ya'qub. As-Sa'di says simply: the child.",
+            "bn": "আল-বুশরা শব্দে নির্দিষ্টবাচক আল আছে: সেই সুসংবাদ, যা কাহিনিতে আগেই এসেছে। তাফসীরকারেরা একে ভিন্ন ভিন্নভাবে পূরণ করেন। তাবারীর নিজের ব্যাখ্যায় এটি ইসহাকের সুসংবাদ, আর সাঈদের সূত্রে কাতাদার বক্তব্যও তিনি একই রকম আনেন। ইবন ইসহাক বলেন ইসহাক ও ইয়াকুবের কথা, ইয়াকুব যিনি ইসহাকেরই ঔরসের সন্তান। বাগাভী, কুরতুবী ও মুয়াসসারও ইসহাক ও ইয়াকুবের কথা বলেন। সা'দী সংক্ষেপে বলেন: সন্তানের সুসংবাদ।"
+          },
+          {
+            "en": "A second reading takes the tidings to be news of safety. At-Tabari introduces it with qad qila, it has been said, and gives it from Qatada through Ma'mar: the tidings came when they told him they had been sent to the people of Lut, and that it was not him they wanted. Al-Qurtubi has Qatada saying they gave him the news that they had come with punishment for Lut's people, and that he need not fear. So Qatada appears on both sides, depending on who narrates from him.",
+            "bn": "দ্বিতীয় এক ব্যাখ্যায় সুসংবাদ মানে নিরাপত্তার খবর। তাবারী এটি আনেন কাদ কীলা, বলা হয়েছে, কথাটি দিয়ে, আর মা'মারের সূত্রে কাতাদা থেকে: সুসংবাদ এল তখন, যখন তারা জানাল যে তাদের পাঠানো হয়েছে লূতের কওমের কাছে, তাঁকে উদ্দেশ্য করে তারা আসেনি। কুরতুবীর বর্ণনায় কাতাদা বলেন, তারা তাঁকে খবর দিল যে তারা শাস্তি নিয়ে এসেছে লূতের কওমের জন্য, আর তাঁর ভয়ের কিছু নেই। ফলে কাতাদার নাম দুই দিকেই পাওয়া যায়, কে তাঁর কাছ থেকে বর্ণনা করছেন তার উপর নির্ভর করে।"
+          },
+          {
+            "en": "At-Tabari leaves both readings standing, then adds that others hold it was the tidings of Ishaq. Ibn Ishaq, in the report at-Tabari keeps, adds a scene: given the news of Ishaq and Ya'qub, and safe from what he had feared, Ibrahim spoke the words of 14:39, praise be to Allah who has granted me in old age Isma'il and Ishaq. Whichever tidings are meant, the order of the verse holds: the pleading begins once his own fear is gone and his own news is in.",
+            "bn": "তাবারী দুটি মতই রেখে দেন, তারপর যোগ করেন, অন্যরা বলেন এটি ছিল ইসহাকের সুসংবাদ। তাবারীর রাখা বর্ণনায় ইবন ইসহাক একটি দৃশ্য যোগ করেন। ইসহাক ও ইয়াকুবের খবর পেয়ে, যে ভয় করছিলেন তা থেকে নিরাপদ হয়ে, ইবরাহীম (আঃ) বললেন ১৪:৩৯ আয়াতের কথা: সব প্রশংসা আল্লাহর, যিনি বার্ধক্যে আমাকে ইসমাঈল ও ইসহাককে দান করেছেন। যে সুসংবাদই উদ্দেশ্য হোক, আয়াতের ক্রম একই থাকে। নিজের ভয় দূর হওয়ার আর নিজের খবর আসার পরেই আবেদনের শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Present Tense After Lamma",
+          "bn": "লাম্মার পরে চলমান ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The grammar drew comment. Lamma, when, normally takes a past verb in its answer: at-Tabari says the Arabs hardly say 'when he stood, I stand', only 'when he stood, I stood'. Here the answer is yujadiluna, an imperfect. At-Tabari explains that this is allowed with verbs that stretch over time, such as arguing, disputing and fighting, as in 'when I met him, I fight him', meaning I set about fighting him. His own gloss reads zalla yujadiluna: he kept on arguing with Us.",
+            "bn": "ব্যাকরণটাও তাফসীরকারদের নজর কেড়েছে। লাম্মা, অর্থাৎ যখন, সাধারণত তার জবাবে অতীত কালের ক্রিয়া চায়। তাবারী বলেন, আরবরা 'যখন সে দাঁড়াল, আমি দাঁড়াই' প্রায় বলেই না, বলে 'যখন সে দাঁড়াল, আমি দাঁড়ালাম'। অথচ এখানে জবাবে এসেছে ইউজাদিলুনা, চলমান কালের ক্রিয়া। তাবারীর ব্যাখ্যা, যে কাজ সময় নিয়ে চলে, যেমন বিতর্ক, বিবাদ বা লড়াই, সেখানে এটা চলে। যেমন আরবরা বলে, যখন তার দেখা পেলাম, তার সঙ্গে লড়ি, মানে লড়তে শুরু করলাম। তাঁর নিজের ব্যাখ্যায় শব্দটি যাল্লা ইউজাদিলুনা: তিনি আমার সঙ্গে বিতর্ক করেই চললেন।"
+          },
+          {
+            "en": "Al-Qurtubi records the other explanations. Al-Akhfash and al-Kisa'i take yujadiluna to stand in the place of jadalana, he argued with Us. An-Nahhas reasons that since the answer of lamma has to be past, the imperfect was set in its place, just as a past verb is set in place of a future one in a condition. Al-Farra' reads it as describing his state: he turned to arguing with Us. Al-Baghawi says a verb is understood before it, akhadha wa zalla: he set about it, and kept at it.",
+            "bn": "কুরতুবী অন্য ব্যাখ্যাগুলো লিখে রাখেন। আখফাশ ও কিসাঈর মতে ইউজাদিলুনা বসেছে জাদালানা, অর্থাৎ তিনি আমার সঙ্গে বিতর্ক করলেন, এর জায়গায়। নাহহাসের যুক্তি: লাম্মার জবাব অতীত হওয়াই নিয়ম, তাই অতীতের জায়গায় চলমান ক্রিয়া বসানো হয়েছে, ঠিক যেমন শর্তবাক্যে ভবিষ্যতের জায়গায় অতীত বসে। ফাররা একে পড়েন তাঁর অবস্থার বিবরণ হিসেবে: তিনি আমার সঙ্গে বিতর্কে মন দিলেন। বাগাভী বলেন, এর আগে একটি ক্রিয়া উহ্য আছে, আখাযা ওয়া যাল্লা: তিনি শুরু করলেন, আর লেগেই রইলেন।"
+          },
+          {
+            "en": "Several of these readings carry a sense of duration: at-Tabari's set about, al-Farra's turned to, al-Baghawi's kept at it. On them, he did not raise one objection and fall quiet. The Muyassar uses the same zalla: he went on disputing with Our messengers over the punishment and destruction of Lut's people that they had been sent with. As-Sa'di says that at that moment he turned to disputing with the messengers about destroying Lut's people. The verb holds the scene open for as long as the pleading lasted.",
+            "bn": "এর কয়েকটি ব্যাখ্যায় সময়ের বিস্তার স্পষ্ট: তাবারীর শুরু করলেন, ফাররার মন দিলেন, বাগাভীর লেগেই রইলেন। এসব ব্যাখ্যা অনুযায়ী তিনি একটি আপত্তি তুলেই চুপ হয়ে যাননি। মুয়াসসারও একই যাল্লা ব্যবহার করে: লূতের কওমের যে শাস্তি ও ধ্বংস নিয়ে আমার দূতদের পাঠানো হয়েছিল, তা নিয়ে তিনি তাদের সঙ্গে বিতর্ক করেই চললেন। সা'দী বলেন, তখনই তিনি লূতের কওমকে ধ্বংসের ব্যাপারে দূতদের সঙ্গে বিতর্কের দিকে মুখ ফেরালেন। যতক্ষণ আবেদন চলেছে, ক্রিয়াটি দৃশ্যটিকে ততক্ষণ খোলা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arguing With Whom, Exactly",
+          "bn": "বিতর্কটা ঠিক কার সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "The harder question is who heard the argument. The verse says yujadiluna, he argues with Us. At-Tabari glosses the verb, with Mujahid, as yukhasimuna, he disputes with Us, and then explains that his dispute was with the messengers, by way of argument: the sense is 'he argues with Our messengers', and the word messengers was dropped because the meaning was known. Al-Qurtubi gives the same sense and the reason for the wording: Allah attached the arguing to Himself because the messengers had come down by His command.",
+            "bn": "কঠিন প্রশ্ন হল, বিতর্কটা শুনেছিল কে। আয়াত বলছে ইউজাদিলুনা, তিনি আমার সঙ্গে বিতর্ক করেন। তাবারী মুজাহিদের সঙ্গে মিলিয়ে ক্রিয়াটির অর্থ করেন ইউখাসিমুনা, তিনি আমার সঙ্গে বিবাদ করেন। তারপর ব্যাখ্যা দেন, তাঁর বিবাদ ছিল দূতদের সঙ্গে, যুক্তি-প্রমাণ দিয়ে। অর্থ দাঁড়ায়, তিনি আমার দূতদের সঙ্গে বিতর্ক করেন। অর্থ জানা ছিল বলে দূত শব্দটি বাদ পড়েছে। কুরতুবীও একই অর্থ নেন, আর শব্দচয়নের কারণও বলেন: দূতেরা আল্লাহর হুকুমেই নেমে এসেছিল, তাই আল্লাহ বিতর্কটিকে নিজের সঙ্গে যুক্ত করেছেন।"
+          },
+          {
+            "en": "Al-Baghawi reports this as the view of the generality of the people of tafsir. Before it he records, with qila, it is said, a different one: the meaning is 'he speaks to Us', because Ibrahim (AS) does not dispute with his Lord; he only asks of Him and makes requests. At-Tabari ascribes that view to a Basran grammarian and calls it ignorance, since Allah Himself has told us that Ibrahim disputed over Lut's people. The objector, he says, implies that those who read 'disputes with Us' meant Ibrahim contended with his Lord.",
+            "bn": "বাগাভী এটাকে তাফসীরবিদদের অধিকাংশের মত বলে উল্লেখ করেন। তার আগে কীলা, বলা হয়েছে, কথাটি দিয়ে তিনি ভিন্ন একটি মত আনেন: অর্থ হল, তিনি আমার সঙ্গে কথা বলেন। কারণ ইবরাহীম (আঃ) তাঁর রবের সঙ্গে বিবাদ করেন না, তিনি শুধু চান আর আবেদন করেন। তাবারী এই মতটি বসরার এক ব্যাকরণবিদের বলে উল্লেখ করেন, আর একে অজ্ঞতা বলেন। কারণ আল্লাহ নিজেই জানিয়েছেন, লূতের কওম নিয়ে ইবরাহীম বিতর্ক করেছিলেন। তাবারীর মতে আপত্তিকারী ইঙ্গিত দিচ্ছেন যেন যারা 'আমার সঙ্গে বিবাদ করেন' অর্থ করেছেন, তারা বুঝিয়েছেন ইবরাহীম তাঁর রবের সঙ্গেই বিবাদ করছিলেন।"
+          },
+          {
+            "en": "So the two sides are named, and the dispute between them is real: the Basran reading softens the verb to speaking, while at-Tabari, al-Qurtubi and the generality of commentators al-Baghawi cites keep the verb and make the messengers its addressees. Neither side pictures Ibrahim (AS) contending against Allah. On the second reading he pleaded with Allah's envoys, about a decree they had come to carry out, and the Qur'an still reports it in the first person: with Us.",
+            "bn": "দুই পক্ষ তাই চিহ্নিত, আর তাদের মতভেদও বাস্তব। বসরার ব্যাখ্যা ক্রিয়াটিকে নরম করে কথা বলার অর্থে নিয়ে যায়। অন্যদিকে তাবারী, কুরতুবী আর বাগাভী যাঁদের অধিকাংশ বলেছেন, তাঁরা ক্রিয়াটি ঠিক রেখে বিতর্কের পক্ষ করেন দূতদের। কোনো পক্ষই ইবরাহীম (আঃ)-কে আল্লাহর বিরুদ্ধে বিবাদকারী হিসেবে দেখান না। দ্বিতীয় ব্যাখ্যা অনুযায়ী তিনি আবেদন করেছেন আল্লাহর দূতদের কাছে, এমন এক ফয়সালা নিয়ে যা কার্যকর করতে তারা এসেছিল। তবু কুরআন কথাটা বলে আল্লাহর নিজের জবানিতে: আমার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting Down the Believers",
+          "bn": "মুমিনের সংখ্যা কমিয়ে কমিয়ে"
+        },
+        "p": [
+          {
+            "en": "What the argument consisted of, the verse does not say. The commentators bring reports from Companions, Successors and later narrators, some introduced with 'it has reached us', and none of those quoted here is traced to the Prophet ﷺ. Their shape is shared. In at-Tabari, Sa'id ibn Jubayr says that when Jibril and those with him announced they would destroy the people of that town, Ibrahim (AS) asked whether they would destroy a town with 400 believers in it. They said no, and he asked again with a smaller number.",
+            "bn": "বিতর্কটা কী নিয়ে ছিল, আয়াত তা বলে না। তাফসীরকারেরা সাহাবি, তাবিঈ ও পরবর্তী বর্ণনাকারীদের বর্ণনা আনেন, যার কোনো কোনোটি শুরু হয় 'আমাদের কাছে পৌঁছেছে' বলে। এখানে উদ্ধৃত কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না। তবে সবগুলোর গড়ন এক। তাবারীর বর্ণনায় সাঈদ ইবন জুবাইর বলেন, জিবরীল ও তাঁর সঙ্গীরা যখন জানালেন যে তাঁরা ওই জনপদের অধিবাসীদের ধ্বংস করবেন, তখন ইবরাহীম (আঃ) জিজ্ঞেস করলেন, যে জনপদে ৪০০ মুমিন আছে, তাকেও কি ধ্বংস করবেন? তাঁরা বললেন, না। তিনি তখন আরও কম সংখ্যা ধরে আবার জিজ্ঞেস করলেন।"
+          },
+          {
+            "en": "Each time the answer was no, and the number came down. In at-Tabari's text of Sa'id's report it stops at fourteen, a number in which, Sa'id says, Ibrahim was counting Lut's wife; then he fell silent and his soul was at rest. Other tellers start lower, at a hundred or at fifty, and stop at ten or five, and several end with a single believing man. At-Tabari has Ibn Ishaq relay his version as what the people of the Torah claim. The counts differ; the shape does not.",
+            "bn": "প্রতিবারই উত্তর ছিল না, আর সংখ্যা নামতে থাকল। তাবারীর উদ্ধৃত সাঈদের বর্ণনায় তা থামে চৌদ্দতে। সাঈদ বলেন, এই সংখ্যায় ইবরাহীম লূতের স্ত্রীকেও গুনছিলেন। তারপর তিনি চুপ হয়ে গেলেন, তাঁর মন শান্ত হল। অন্য বর্ণনাকারীরা শুরু করেন আরও কম থেকে, একশো বা পঞ্চাশ দিয়ে, আর থামেন দশজন বা পাঁচজনে। কয়েকটি বর্ণনা শেষ হয় মাত্র একজন মুমিন পুরুষে গিয়ে। তাবারী জানান, ইবন ইসহাক তাঁর বর্ণনাটি এনেছেন তাওরাতের অনুসারীদের দাবি হিসেবে। সংখ্যা আলাদা, কিন্তু গড়ন একই।"
+          },
+          {
+            "en": "Al-Qurtubi gives a report through Humayd ibn Hilal from Jundub from Hudhayfa (RA), ending at ten or five, Humayd being unsure which. In Qatada's version, as al-Qurtubi gives it, Ibrahim concludes that a people without ten Muslims among them has no good in it. Several versions end on the exchange recorded in 29:32. At-Tabari also relays one report in which the exchange is addressed to Allah directly; it carries divine speech without any grading, so we mention it only. Compare 51:35 to 51:37.",
+            "bn": "কুরতুবী হুমাইদ ইবন হিলাল থেকে, তিনি জুনদুব থেকে, তিনি হুযাইফা (রাঃ) থেকে একটি বর্ণনা আনেন, যা শেষ হয় দশ বা পাঁচে। কোনটি, তা নিয়ে হুমাইদ নিজেই সন্দিহান। কুরতুবীর উদ্ধৃত কাতাদার বর্ণনায় ইবরাহীম শেষে বলেন, যে জাতির মধ্যে দশজন মুসলিমও নেই, তাদের মধ্যে কোনো কল্যাণ নেই। কয়েকটি বর্ণনা শেষ হয় ২৯:৩২ আয়াতে লেখা কথোপকথনে গিয়ে। তাবারী এমন একটি বর্ণনাও আনেন, যেখানে কথাটা সরাসরি আল্লাহকে সম্বোধন করে। তাতে আল্লাহর বাণী আছে, অথচ কোনো মান নির্ণয় নেই, তাই আমরা শুধু উল্লেখ করেই থামছি। তুলনা করুন ৫১:৩৫ থেকে ৫১:৩৭।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise in the Very Next Verse",
+          "bn": "ঠিক পরের আয়াতেই প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "The Qur'an's own verdict on the man comes in the next five Arabic words. 11:75: indeed, Ibrahim was forbearing, grieving and frequently returning to Allah. Ibn Kathir, in the English abridgement, calls this a commendation of Ibrahim for these beautiful qualities. Placed directly after yujadiluna, the praise tells the reader how to hold what came before. The pleading is not set down as a fault to be explained away; the verse that follows it describes the character it came from.",
+            "bn": "মানুষটি সম্পর্কে কুরআনের নিজের রায় আসে পরের আয়াতের পাঁচটি আরবি শব্দে। ১১:৭৫: নিশ্চয় ইবরাহীম ছিলেন সহিষ্ণু, কোমল হৃদয় আর বারবার আল্লাহর দিকে প্রত্যাবর্তনকারী। ইবন কাসীর, সংক্ষিপ্ত ইংরেজি সংস্করণে, একে বলেন এই সুন্দর গুণগুলোর জন্য ইবরাহীমের প্রশংসা। ইউজাদিলুনা শব্দের ঠিক পরেই এই প্রশংসা পাঠককে বুঝিয়ে দেয়, আগের কথাটা কীভাবে ধরতে হবে। আবেদনটিকে এমন কোনো দোষ হিসেবে রাখা হয়নি, যার কৈফিয়ত দিতে হবে। পরের আয়াত বরং সেই চরিত্রের বর্ণনা দেয়, যেখান থেকে আবেদনটি জন্মেছিল।"
+          },
+          {
+            "en": "The reply follows in 11:76, which closes the exchange from the messengers' side. In Sa'id's report, in both at-Tabari and Ibn Kathir, the ending is quieter still: Ibrahim fell silent and his soul was at rest. As-Sa'di moves straight from the arguing to 29:32, quoting Ibrahim's words that Lut is in the town and the answer that he and his family would be saved, except his wife.",
+            "bn": "জবাব আসে ১১:৭৬ আয়াতে, যেখানে দূতদের দিক থেকে কথোপকথন শেষ হয়। তাবারী ও ইবন কাসীর দুজনের উদ্ধৃত সাঈদের বর্ণনায় সমাপ্তি আরও নিঃশব্দ: ইবরাহীম চুপ হয়ে গেলেন, তাঁর মন শান্ত হল। সা'দী বিতর্কের কথা থেকে সরাসরি চলে যান ২৯:৩২ আয়াতে। সেখানে ইবরাহীমের কথা, জনপদে তো লূত আছেন, আর তার জবাব, তাঁকে ও তাঁর পরিবারকে রক্ষা করা হবে, তাঁর স্ত্রী ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Relief That Turns Outward",
+          "bn": "যে স্বস্তি অন্যের দিকে ফেরে"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it, and none gives an occasion of revelation. The verse also needs its limit stated plainly. It describes one people of the past, whose deeds the Qur'an itself calls evil deeds in 11:78, and a judgement carried out by Allah's command through His angels. It licenses nothing against any living person or community, and it hands no reader the role those messengers were given.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না, শানে নুযূলও দেয় না। আয়াতের সীমাটাও স্পষ্ট করে বলা দরকার। আয়াতটি অতীতের একটি জাতির কথা বলে, যাদের কাজকে কুরআন নিজেই ১১:৭৮ আয়াতে মন্দ কাজ বলেছে। আর বলে এমন এক ফয়সালার কথা, যা আল্লাহর হুকুমে তাঁর ফেরেশতারা কার্যকর করেছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ওই দূতদের যে দায়িত্ব দেওয়া হয়েছিল, তা কোনো পাঠকের হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "What the verse does hold up is the order of a prophet's heart. His own fear had just gone and his own joy had just come, and the first thing the verse shows him doing with that relief is pleading for others: people outside his household, whose sentence the messengers had already announced. Allah's description of him in the next verse is forbearance, grief and a constant turning back.",
+            "bn": "আয়াতটি যা সামনে তুলে ধরে, তা হল একজন নবীর অন্তরের ক্রম। নিজের ভয় সবে কেটেছে, নিজের খুশি সবে এসেছে। আর সেই স্বস্তি নিয়ে প্রথম যে কাজটি আয়াত তাঁকে করতে দেখায়, তা অন্যের জন্য আবেদন। তারা তাঁর পরিবারের বাইরের মানুষ, যাদের শাস্তির কথা দূতেরা আগেই জানিয়ে দিয়েছে। পরের আয়াতে আল্লাহ তাঁর বর্ণনা দেন সহিষ্ণুতা, কোমলতা আর নিরন্তর প্রত্যাবর্তন দিয়ে।"
+          },
+          {
+            "en": "For a reader the questions are close at hand. When a worry of my own lifts, do I look around to see who is still in danger, or do I simply rest? Is there anyone I have quietly written off whom I have never once mentioned to Allah? And when an answer comes that I did not want, can I stop asking without ceasing to care? The next verse names the quality to aim at: munib, someone who keeps turning back to his Lord.",
+            "bn": "পাঠকের জন্য প্রশ্নগুলো হাতের কাছেই। নিজের কোনো দুশ্চিন্তা কেটে গেলে আমি কি চারপাশে তাকিয়ে দেখি কে এখনো বিপদে আছে, নাকি শুধু আরাম করি? এমন কেউ কি আছে, যাকে আমি মনে মনে বাদ দিয়ে দিয়েছি, অথচ আল্লাহর কাছে একবারও তার কথা তুলিনি? আর যে উত্তর আমি চাইনি, তা এলে কি চাওয়া থামিয়েও মানুষটার জন্য দরদ ধরে রাখতে পারি? পরের আয়াত লক্ষ্যটার নাম বলে দেয়: মুনীব, যে বারবার তার রবের দিকে ফেরে।"
+          }
+        ]
+      }
+    ]
+  },
   "11:76": {
     "sections": [
       {

@@ -45577,6 +45577,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold back from wrong for Allah's sake, not only for fear of people, and keep Him before you, not behind your back: He encompasses all you do.",
     "lessonBn": "শুধু মানুষের ভয়ে নয়, আল্লাহর খাতিরে অন্যায় থেকে বিরত থাকুন। তাঁকে পিঠের পেছনে নয়, চোখের সামনে রাখুন, কারণ আপনার সব কাজ তিনি ঘিরে আছেন।"
+  },
+  "11:74": {
+    "reflectionEn": "The fear has only just left him. The guests who would not eat have turned out to be messengers, and a son has been promised in old age. A man might rest there. Ibrahim does not. The relief has barely reached him before he turns towards a people not his own, already sentenced, and begins to plead for them, and the verb says he kept at it. The next verse does not blame him; it calls him forbearing, grieving, always turning back to his Lord. Relief is easy to keep for oneself. When my own fear lifts, whose danger do I notice next? And when I plead for others and the answer is no, can I accept it and still care?",
+    "reflectionBn": "ভয়টা সবে তাঁর মন থেকে সরে গেছে। যে মেহমানেরা খাবারে হাত দেয়নি, তারা আসলে আল্লাহর দূত। বুড়ো বয়সে ছেলের সুসংবাদও এসে গেছে। এখানে এসে যে কেউ হাঁফ ছেড়ে বসত। ইবরাহীম (আঃ) বসেননি। স্বস্তি পৌঁছাতে না পৌঁছাতেই তিনি ফিরলেন এমন এক জাতির দিকে, যারা তাঁর নিজের লোক নয়, যাদের শাস্তি আগেই স্থির হয়ে গেছে। তাদের হয়ে তিনি আবেদন শুরু করলেন, আর ক্রিয়াটি বলে, তিনি থামেননি। পরের আয়াত তাঁকে দোষ দেয় না, বলে তিনি সহিষ্ণু, কোমল হৃদয়, বারবার রবের দিকে ফেরেন। স্বস্তি নিজের কাছে রেখে দেওয়া সহজ। আমার নিজের ভয় কেটে গেলে আমি পরের কার বিপদ চোখে দেখি? আর অন্যের জন্য আবেদন করে উত্তর যখন না আসে, তখন কি তা মেনে নিয়েও তাদের জন্য মন পোড়াতে পারি?",
+    "pointsEn": [
+      "When a worry of my own lifts, how long is it before I look up and notice who else is still in danger?",
+      "Is there someone I have quietly written off whom I have never once asked Allah to guide or spare?",
+      "Do my own good news and my concern for others ever arrive together, or does the first crowd out the second?",
+      "When I plead for someone, do I ask once and stop, or do I keep coming back as he did?",
+      "When the answer to a plea is no, can I stop asking without ceasing to care?"
+    ],
+    "pointsBn": [
+      "নিজের কোনো দুশ্চিন্তা কেটে গেলে কতক্ষণ পরে আমি চোখ তুলে দেখি, আর কে এখনো বিপদে আছে?",
+      "এমন কেউ কি আছে, যাকে আমি মনে মনে বাদ দিয়ে দিয়েছি, অথচ তার হেদায়েত বা রক্ষার জন্য একবারও আল্লাহর কাছে চাইনি?",
+      "আমার নিজের সুখবর আর অন্যের জন্য দুশ্চিন্তা কি কখনো একসঙ্গে আসে, নাকি প্রথমটা এসে দ্বিতীয়টাকে ঠেলে সরিয়ে দেয়?",
+      "কারও জন্য আবেদন করলে আমি কি একবার বলেই থেমে যাই, নাকি তাঁর মতো বারবার ফিরে আসি?",
+      "আবেদনের উত্তর যখন না হয়, তখন কি চাওয়া থামিয়েও মানুষটার জন্য দরদ ধরে রাখতে পারি?"
+    ],
+    "lessonEn": "Do not let your own relief end your concern for others. His fear had barely left him before he was pleading for a sentenced people, and the next verse praises his forbearance.",
+    "lessonBn": "নিজের স্বস্তি যেন অন্যের জন্য দুশ্চিন্তা শেষ করে না দেয়। ভয় কাটতে না কাটতেই তিনি দণ্ডিত এক জাতির হয়ে আবেদন করছিলেন, আর পরের আয়াতই তাঁর সহিষ্ণুতার প্রশংসা করে।"
   }
 };
 
