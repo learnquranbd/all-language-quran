@@ -52949,6 +52949,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard yourself now by fearing Allah, while your hands are still free to do good, so that you are not left on that Day shielding yourself with your face.",
     "lessonBn": "হাত খোলা থাকতেই আল্লাহকে ভয় করে এখনই নিজেকে বাঁচিয়ে চলুন, যাতে সেদিন মুখ দিয়ে শাস্তি ঠেকানোর দশায় পড়তে না হয়।"
+  },
+  "39:15": {
+    "reflectionEn": "Allah alone do I worship, the Prophet ﷺ is told to say, and then: so worship what you will besides Him. It sounds like a door held open, but it is a warning, and the next sentence says why. The verse redefines loss. Not a failed trade or a missed chance, but losing yourself and your family on the Day of Resurrection. Then it calls that the manifest loss: plain to anyone who sees it, with nothing gained after it. The word for loss comes three times in one short verse, as if to keep the reader standing in front of it. So I ask what I am spending myself on, and where I am leading the people of my house.",
+    "reflectionBn": "নবী ﷺ-কে বলতে বলা হয়েছে: আমি একমাত্র আল্লাহরই ইবাদত করি। তারপর: তোমরা তাঁকে ছাড়া যার ইচ্ছা ইবাদত করো। শুনতে খোলা দরজার মতো লাগে, আসলে এটা সতর্কবাণী, আর পরের বাক্যই বলে দেয় কেন। আয়াতটি ক্ষতির মানে নতুন করে শেখায়। ব্যবসায় লোকসান বা হাতছাড়া সুযোগ নয়, আসল ক্ষতি হলো কিয়ামতের দিন নিজেকে আর নিজের পরিবারকে হারানো। তারপর একে বলা হয়েছে স্পষ্ট ক্ষতি: যে দেখবে তার চোখেই তা ধরা পড়বে, আর এর পরে কোনো লাভ নেই। ছোট্ট এক আয়াতে ক্ষতির শব্দটি এসেছে তিনবার, যেন পাঠককে তার সামনেই দাঁড় করিয়ে রাখে। তাই নিজেকে জিজ্ঞেস করি: নিজেকে আমি কিসে খরচ করছি, আর আমার ঘরের মানুষদের কোন দিকে নিয়ে যাচ্ছি?",
+    "pointsEn": [
+      "When I hear 'do what you like' said as a warning, do I hear the warning, or only the permission?",
+      "What do I actually give my time, my fear and my hope to, and is any of it a worship of something besides Allah?",
+      "Which loss do I grieve more quickly: money and standing, or a day that brought me nothing for the Hereafter?",
+      "By what I do at home, am I leading my family towards faith or away from it?",
+      "If my gains and losses were shown to me today, which of my gains would turn out to be loss?"
+    ],
+    "pointsBn": [
+      "'যা খুশি করো' কথাটা যখন সতর্কবাণী হিসেবে কানে আসে, আমি কি সতর্কবাণীটা শুনি, নাকি শুধু অনুমতিটুকু?",
+      "আমার সময়, আমার ভয় আর আমার আশা আসলে কার দিকে যায়? এর কোনোটা কি আল্লাহ ছাড়া অন্য কিছুর ইবাদত হয়ে উঠেছে?",
+      "কোন ক্ষতিতে আমি আগে দুঃখ পাই: টাকা আর মর্যাদা হারালে, নাকি এমন একটা দিন গেলে যা আখিরাতের জন্য কিছুই দিয়ে যায়নি?",
+      "ঘরে আমার চালচলন দিয়ে আমি কি পরিবারকে ঈমানের দিকে নিচ্ছি, নাকি তা থেকে দূরে সরিয়ে দিচ্ছি?",
+      "আমার লাভ-ক্ষতির হিসাব যদি আজই সামনে রাখা হতো, আমার কোন লাভগুলো আসলে ক্ষতি বলে ধরা পড়ত?"
+    ],
+    "lessonEn": "Worship Allah alone and weigh every gain against the Day of Resurrection, when losing yourself and your family is the plain loss with nothing gained after it.",
+    "lessonBn": "একমাত্র আল্লাহর ইবাদত করুন, আর প্রতিটি লাভ কিয়ামতের দিনের পাল্লায় মেপে দেখুন। সেদিন নিজেকে ও পরিবারকে হারানোই সেই স্পষ্ট ক্ষতি, যার পরে আর কোনো লাভ নেই।"
   }
 };
 

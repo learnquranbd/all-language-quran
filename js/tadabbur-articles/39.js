@@ -1247,6 +1247,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "From My Worship to Yours",
+          "bn": "আমার ইবাদত, তোমাদের ইবাদত"
+        },
+        "p": [
+          {
+            "en": "Fa'budu ma shi'tum min dunih: so worship what you will besides Him. The verse opens on the letter fa, so, and leans on the sentence before it. In 39:14 the Prophet ﷺ was told to say, Allah alone do I worship, sincere to Him in my religion. As-Sa'di quotes the two clauses as one passage, and al-Muyassar paraphrases them as one movement: say, O Messenger, I worship Allah alone, with no partner, making my worship and obedience sincere for Him; so you, O polytheists, worship what you will besides Allah.",
+            "bn": "ফা'বুদূ মা শি'তুম মিন দূনিহ: অতএব তাঁকে ছাড়া তোমরা যার ইচ্ছা ইবাদত করো। আয়াতের শুরু ফা অক্ষর দিয়ে, যার অর্থ 'অতএব'। ফলে বাক্যটি ভর দিয়ে আছে আগের আয়াতের উপর। ৩৯:১৪ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছিল: আমি একমাত্র আল্লাহরই ইবাদত করি, আমার দ্বীনকে তাঁর জন্য খাঁটি রেখে। সা'দী দুটি বাক্যকে একটি অংশ হিসেবে উদ্ধৃত করেন। মুয়াসসারও দুটিকে এক টানে ব্যাখ্যা করে: হে রাসূল, বলুন, আমি এক আল্লাহর ইবাদত করি, যাঁর কোনো শরিক নেই, আমার ইবাদত ও আনুগত্য তাঁর জন্যই খাঁটি। অতএব হে মুশরিকরা, তোমরা আল্লাহকে ছাড়া যার ইচ্ছা ইবাদত করো।"
+          },
+          {
+            "en": "In nineteen Arabic words the verse moves in three steps. It turns to the listeners with fa'budu; it tells the Prophet ﷺ, with a fresh qul, say, who the losers are; and it closes with ala, unquestionably, on a verdict about that loss. One root, kh-s-r, to lose, runs through the last two steps: al-khasirin, the losers; khasiru, they lost; al-khusran, the loss. Three forms of a single word in so short a verse hold the reader on one subject. The imperative comes first, and then its price is named.",
+            "bn": "আরবিতে উনিশ শব্দের আয়াতটি তিনটি ধাপে এগোয়। প্রথমে শ্রোতাদের দিকে ফিরে বলে, ফা'বুদূ। তারপর নতুন করে কুল, বলুন, দিয়ে নবী ﷺ-কে জানাতে বলে ক্ষতিগ্রস্ত কারা। শেষে আলা, জেনে রাখো, দিয়ে সেই ক্ষতির উপর রায় দেয়। শেষ দুই ধাপ জুড়ে আছে একটিই ধাতু, খ-স-র, যার অর্থ হারানো: আল-খাসিরীন, ক্ষতিগ্রস্তরা; খাসিরূ, তারা হারাল; আল-খুসরান, ক্ষতি। এত ছোট আয়াতে একই শব্দের তিন রূপ পাঠককে একটি বিষয়েই আটকে রাখে। আদেশটা আসে আগে, তার দাম জানানো হয় পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command That Warns",
+          "bn": "যে আদেশে লুকানো হুঁশিয়ারি"
+        },
+        "p": [
+          {
+            "en": "On its face, fa'budu is an imperative: worship. None of the commentators who discuss the clause reads it as permission. Al-Qurtubi calls it amru tahdidin wa wa'idin wa tawbikh, a command of threat, warning and rebuke, and sets it beside the words i'malu ma shi'tum, do what you will. Al-Baghawi names two of the same three, rebuke and threat, and gives the place of the parallel: Fussilat, 41:40. In both verses the listener is told to go on as he likes, and the telling is itself the warning.",
+            "bn": "বাহ্যত ফা'বুদূ একটি আদেশ: ইবাদত করো। কিন্তু যেসব মুফাসসির বাক্যাংশটি নিয়ে কথা বলেন, তাঁদের কেউই একে অনুমতি হিসেবে পড়েন না। কুরতুবী একে বলেন আমরু তাহদীদিন ওয়া ওয়া'ঈদিন ওয়া তাওবীখ: হুমকি, সতর্কবাণী আর তিরস্কারের আদেশ। পাশে রাখেন ই'মালূ মা শি'তুম, যা ইচ্ছা করো, কথাটি। বাগাভী এই তিনটির দুটি উল্লেখ করেন, তিরস্কার আর হুমকি, আর জানিয়ে দেন মিলটা কোথায়: সূরা ফুসসিলাত, ৪১:৪০। দুই জায়গাতেই শ্রোতাকে বলা হয় নিজের মতো চলতে থাকো, আর এই বলাটাই সতর্কবাণী।"
+          },
+          {
+            "en": "Al-Muyassar names what the listeners might worship, idols, images and other things Allah created, and then continues the words given to the Prophet ﷺ: fa-la yadurruni dhalika shay'a, that harms me not at all. Only then does it give the verdict: this is a threat and a warning to whoever worships other than Allah and associates another with Him. Ibn Kathir's abridged English, already read at 39:13, calls the clause a threat and a disowning. The surah uses the same form again at 39:39.",
+            "bn": "মুয়াসসার জানিয়ে দেয় শ্রোতারা কিসের ইবাদত করতে পারে: মূর্তি, প্রতিমা আর আল্লাহর সৃষ্টি অন্য নানা কিছু। তারপর নবী ﷺ-এর মুখের কথাই এগিয়ে নেয়: ফালা ইয়াদুররুনী যালিকা শাই'আ, এতে আমার কোনো ক্ষতি হয় না। এরপরই রায়: যে আল্লাহ ছাড়া অন্যের ইবাদত করে আর তাঁর সঙ্গে অন্যকে শরিক করে, এটা তার জন্য হুমকি ও সতর্কবাণী। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর, যা ৩৯:১৩ আয়াতে আগেই এসেছে, একে বলে হুমকি এবং তাদের থেকে সম্পর্কচ্ছেদ। ৩৯:৩৯ আয়াতে সূরাটি আবার একই ধরনের কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beside Surat al-Kafirun",
+          "bn": "সূরা কাফিরূনের পাশে রেখে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds no gloss of his own to this clause. Instead he sets a whole surah beside it, quoting Surat al-Kafirun from its first verse to its last, from say, O disbelievers, to for you is your religion, and for me is mine (109:1 to 109:6). In both passages the Prophet ﷺ is told to speak, and in both he names his own worship and theirs as two separate things, neither blended into the other.",
+            "bn": "এই বাক্যাংশে সা'দী নিজের কোনো ব্যাখ্যা যোগ করেন না। তার বদলে পাশে রাখেন একটি পুরো সূরা। সূরা কাফিরূন তিনি উদ্ধৃত করেন প্রথম আয়াত থেকে শেষ আয়াত পর্যন্ত, 'বলুন, হে কাফিররা' থেকে 'তোমাদের দ্বীন তোমাদের, আমার দ্বীন আমার' পর্যন্ত (১০৯:১ থেকে ১০৯:৬)। দুই জায়গাতেই নবী ﷺ-কে বলতে বলা হয়েছে। আর দুই জায়গাতেই তিনি নিজের ইবাদত আর তাদের ইবাদতকে আলাদা দুটি জিনিস হিসেবে নাম ধরে বলেন, একটিকে অন্যটির সঙ্গে মেশান না।"
+          },
+          {
+            "en": "Al-Qurtubi records one more view in a single line, opened with wa qila, it has been said: that the clause is mansukha bi-ayat as-sayf, abrogated by the verse of the sword. He names no one who held it and gives no argument for or against it, and none of the other commentaries fetched here raises abrogation for this verse. It is a different view from the one al-Qurtubi gives at 39:13, which links that verse to 48:2. This article records the view as an unnamed one, does not settle it, and draws no rule from it for anyone today.",
+            "bn": "কুরতুবী আরেকটি মত এক লাইনে উল্লেখ করেন, শুরু করেন ওয়া কীলা, বলা হয়েছে, দিয়ে: বাক্যাংশটি মানসুখা বি-আয়াতিস সাইফ, অর্থাৎ তরবারির আয়াত দ্বারা রহিত। মতটি কার, তিনি বলেন না। পক্ষে বা বিপক্ষে কোনো যুক্তিও দেন না। এখানে আনা অন্য কোনো তাফসীর এ আয়াতে রহিত হওয়ার প্রসঙ্গ তোলেই না। ৩৯:১৩ আয়াতে কুরতুবী যে মত আনেন, যা সে আয়াতকে ৪৮:২-এর সঙ্গে যুক্ত করে, এটি তা থেকে আলাদা। এ লেখা মতটিকে নামহীন একটি মত হিসেবেই রেখে দিচ্ছে, এর মীমাংসা করছে না, আর আজকের কারও জন্য এ থেকে কোনো বিধান টানছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Losers in Every Sense",
+          "bn": "সব অর্থেই ক্ষতিগ্রস্ত"
+        },
+        "p": [
+          {
+            "en": "Qul inna l-khasirin: say, the losers are those... Three commentators each add a word of emphasis. Ibn Kathir glosses it innama al-khasiruna kulla l-khusran: the losers, with loss in full, are only these. Al-Muyassar inserts haqqan, truly, and as-Sa'di haqiqatan, in reality. A reader may draw the contrast that the glosses leave unspoken. The losses counted every day, a failed trade, a lost position, a plan that came to nothing, are not the loss this verse names.",
+            "bn": "কুল ইন্নাল খাসিরীন: বলুন, ক্ষতিগ্রস্ত তো তারাই... তিনজন মুফাসসির জোর দেওয়ার জন্য একটি করে শব্দ জুড়ে দেন। ইবন কাসীরের ব্যাখ্যা: ইন্নামাল খাসিরূনা কুল্লাল খুসরান, পূর্ণ অর্থে ক্ষতিগ্রস্ত কেবল এরাই। মুয়াসসার যোগ করে হাক্কান, সত্যিই; সা'দী যোগ করেন হাকীকাতান, বাস্তবে। এই ব্যাখ্যাগুলো যে তুলনাটা মুখে বলে না, পাঠক নিজেই তা টেনে নিতে পারেন। প্রতিদিন যেসব ক্ষতির হিসাব রাখা হয়, ব্যবসায় লোকসান, পদ হারানো, ভেস্তে যাওয়া পরিকল্পনা, এ আয়াত যে ক্ষতির কথা বলে তা ওগুলো নয়।"
+          },
+          {
+            "en": "At-Tabari uses a stronger word. Say to them, O Muhammad, he paraphrases: al-halikin, those who perish, are the ones who ghabanu anfusahum, who cheated their own selves. In his wording the one who cheats and the one who is cheated are the same person. The same sentence, almost word for word, comes again in 42:45, where the believers say it on the Day itself. Here the Prophet ﷺ is told to say it to the people in front of him: at-Tabari's lahum, to them.",
+            "bn": "তাবারী আরও কঠিন শব্দ বেছে নেন। তাঁর ব্যাখ্যায়: হে মুহাম্মাদ, তাদের বলুন, আল-হালিকীন, ধ্বংসপ্রাপ্তরা হলো তারা, যারা গাবানূ আনফুসাহুম, নিজেরাই নিজেদের ঠকিয়েছে। তাঁর ভাষায় যে ঠকায় আর যে ঠকে, দুজন একই মানুষ। প্রায় হুবহু একই বাক্য আবার এসেছে ৪২:৪৫ আয়াতে, সেখানে কিয়ামতের দিন কথাটি বলবে মু'মিনরা। আর এখানে নবী ﷺ-কে বলা হয়েছে সামনের মানুষদের তা শুনিয়ে দিতে, তাবারীর ভাষায় লাহুম, তাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dead While They Live",
+          "bn": "জীবিত থেকেও মৃত"
+        },
+        "p": [
+          {
+            "en": "What does it mean to lose oneself? As-Sa'di answers with two clauses. They lost themselves, he says, haythu haramuha th-thawab, in that they denied their own selves the reward, wa-stahaqqat bi-sababihim wakhima l-'iqab, and because of them those selves came to deserve a grievous punishment. In his phrasing the person and the self part ways. The person withholds and is the cause; the self goes without the reward and bears the punishment.",
+            "bn": "নিজেকে হারানো মানে কী? সা'দী উত্তর দেন দুটি বাক্যাংশে। তারা নিজেদের হারিয়েছে, তিনি বলেন, হাইসু হারামূহাস সাওয়াব, কারণ তারা নিজেদের সত্তাকে সওয়াব থেকে বঞ্চিত করেছে; ওয়াসতাহাক্কাত বি-সাবাবিহিম ওয়াখীমাল ইকাব, আর তাদেরই কারণে সেই সত্তা কঠিন শাস্তির উপযুক্ত হয়েছে। তাঁর বাক্যে মানুষ আর তার সত্তা আলাদা হয়ে যায়। মানুষটি বঞ্চিত করে, কারণও সে। আর সত্তাটি সওয়াব পায় না, শাস্তি বয়ে বেড়ায়।"
+          },
+          {
+            "en": "At-Tabari relays two earlier readings. Ibn Zayd, in a report that reaches at-Tabari through Yunus and Ibn Wahb, said: these are the people of the Fire; they lost themselves fi d-dunya, in this world, and they lost their families. The verse names the loss on the Day of Resurrection; on Ibn Zayd's wording it was incurred here. Mujahid's report reaches at-Tabari through a chain he opens with huddithtu, I was told, without naming his informant. In it Mujahid says they lose themselves and perish in the Fire, fa-yamutuna wa hum ahya', and they die while they are alive.",
+            "bn": "তাবারী পূর্ববর্তীদের দুটি ব্যাখ্যা আনেন। ইউনুস ও ইবন ওয়াহবের সূত্রে ইবন যায়দ বলেন: এরা জাহান্নামের অধিবাসী। তারা নিজেদের হারিয়েছে ফিদ-দুনইয়া, এই দুনিয়াতেই, আর হারিয়েছে নিজেদের পরিবার। আয়াত ক্ষতির নাম নেয় কিয়ামতের দিনের সঙ্গে, অথচ ইবন যায়দের কথায় ক্ষতিটা ঘটেছে এখানেই। মুজাহিদের বর্ণনা তাবারীর কাছে পৌঁছেছে এমন সূত্রে, যা তিনি শুরু করেন হুদ্দিসতু, আমাকে জানানো হয়েছে, বলে। কে জানিয়েছেন, তার নাম দেন না। সেখানে মুজাহিদ বলেন, তারা নিজেদের হারায়, জাহান্নামে ধ্বংস হয়, ফা-ইয়ামূতূনা ওয়া হুম আহইয়া, জীবিত থেকেও মরে যায়।"
+          },
+          {
+            "en": "A third report, from Ibn 'Abbas (RA) through a chain at-Tabari gives in full, names who is meant: they are the disbelievers whom Allah created for the Fire and created the Fire for them; the world passed away from them, and the Garden was made forbidden to them. The report closes with Allah's words khasira d-dunya wa-l-akhira, he has lost this world and the next, from 22:11. At-Tabari places all three reports under his remark that the people of interpretation said something like his own reading, and he does not weigh one against another.",
+            "bn": "তৃতীয় বর্ণনাটি ইবন আব্বাস (রাঃ)-এর, তাবারী এর পুরো সনদ উল্লেখ করেন। এতে বলা হয়েছে এরা কারা: এরা সেই কাফির, যাদের আল্লাহ জাহান্নামের জন্য সৃষ্টি করেছেন আর জাহান্নাম সৃষ্টি করেছেন তাদের জন্য; দুনিয়া তাদের হাত থেকে চলে গেছে, আর জান্নাত তাদের জন্য হারাম করা হয়েছে। বর্ণনাটি শেষ হয় আল্লাহর বাণী দিয়ে: খাসিরাদ দুনইয়া ওয়াল আখিরাহ, সে দুনিয়া ও আখিরাত দুটোই হারাল (২২:১১)। তিনটি বর্ণনাই তাবারী রাখেন তাঁর এই মন্তব্যের নিচে যে মুফাসসিররা তাঁর ব্যাখ্যার কাছাকাছি কথাই বলেছেন। একটিকে অন্যটির উপর প্রাধান্য দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Family Waiting There",
+          "bn": "সেখানে কোনো আপনজন নেই"
+        },
+        "p": [
+          {
+            "en": "Then the families. At-Tabari's own paraphrase is concrete: their families perished along with their own selves through Allah's punishment, so that when they entered the Fire they had no family there, though in this world they had had families. Ibn Zayd says much the same in his own words: they found no family in the Fire, though they had a family in the world. Mujahid's report puts it as an absence: they lose their families, so that there is no family for them to go back to. On these readings the loss is that those who were theirs are not theirs there.",
+            "bn": "এবার পরিবারের প্রসঙ্গ। তাবারীর নিজের ব্যাখ্যা খুব স্পষ্ট: আল্লাহর শাস্তিতে তাদের নিজেদের সঙ্গে তাদের পরিবারও ধ্বংস হয়েছে। ফলে জাহান্নামে ঢোকার পর সেখানে তাদের কোনো পরিবার থাকে না, অথচ দুনিয়ায় তাদের পরিবার ছিল। ইবন যায়দ নিজের ভাষায় প্রায় একই কথা বলেন: জাহান্নামে তারা কোনো পরিবার পায়নি, যদিও দুনিয়ায় তাদের পরিবার ছিল। মুজাহিদের বর্ণনায় বিষয়টা এসেছে শূন্যতা হিসেবে: তারা পরিবার হারায়, ফিরে যাওয়ার মতো কোনো আপনজন তাদের থাকে না। এসব ব্যাখ্যায় ক্ষতিটা এই যে, যারা এখানে তাদের ছিল, সেখানে তারা আর তাদের নয়।"
+          },
+          {
+            "en": "Al-Baghawi defines the word itself: ahlihim means azwajuhum wa khadamuhum, their spouses and their servants. Al-Muyassar places the cause of the loss in this world. They lost themselves and their families, it says, wa dhalika bi-ighwa'ihim fi d-dunya wa idlalihim 'ani l-iman: and that is through misleading in the world and leading away from faith. The Arabic of the clause can be read two ways, with the losers as those who misled their families, or as those who were themselves misled, and al-Muyassar does not say which it means.",
+            "bn": "বাগাভী শব্দটির সংজ্ঞাই দেন: আহলিহিম মানে আযওয়াজুহুম ওয়া খাদামুহুম, তাদের জীবনসঙ্গী আর তাদের খাদেমরা। মুয়াসসার ক্ষতির কারণ খুঁজে পায় এই দুনিয়াতেই। তারা নিজেদের ও পরিবারকে হারিয়েছে, আর তা হয়েছে বি-ইগওয়াইহিম ফিদ-দুনইয়া ওয়া ইদলালিহিম আনিল ঈমান: দুনিয়ায় বিপথে নেওয়া আর ঈমান থেকে দূরে সরানোর মধ্য দিয়ে। আরবি বাক্যাংশটি দুইভাবে পড়া যায়। হয়তো ক্ষতিগ্রস্তরাই তাদের পরিবারকে বিপথে নিয়েছে, অথবা তারা নিজেরাই বিপথে গেছে। মুয়াসসার কোনটি বোঝাচ্ছে, তা বলে না।"
+          },
+          {
+            "en": "Al-Baghawi also relays, with wa qila, a reading that divides the verse in two: the self is lost by entering the Fire, and the family by being parted from it. That reading of separation, which Ibn Kathir and as-Sa'di both give, has been set out at 42:45 and 39:16 and is not retold here. As-Sa'di's note on this verse adds to it only that grief presses hard on them and the loss grows great.",
+            "bn": "বাগাভী ওয়া কীলা দিয়ে আরেকটি ব্যাখ্যাও আনেন, যা আয়াতকে দুই ভাগে ভাগ করে: জাহান্নামে ঢোকার মধ্য দিয়ে নিজেকে হারানো, আর পরিবার থেকে বিচ্ছিন্ন হওয়ার মধ্য দিয়ে পরিবারকে হারানো। বিচ্ছেদের এ ব্যাখ্যা ইবন কাসীর ও সা'দী দুজনেই দেন। ৪২:৪৫ ও ৩৯:১৬ আয়াতে তা বিস্তারিত এসেছে, তাই এখানে আর বলা হচ্ছে না। এ আয়াতে সা'দী তার সঙ্গে শুধু এটুকু যোগ করেন যে, তাদের দুঃখ তীব্র হয়ে ওঠে আর ক্ষতি বিশাল হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Household Kept in the Garden",
+          "bn": "জান্নাতে রাখা এক সংসার"
+        },
+        "p": [
+          {
+            "en": "Another line of reading looks past the family of this world to one prepared in the next. Al-Qurtubi relays from Ibn 'Abbas, through Maymun ibn Mihran, a report on a wife created in the Garden for everyone, which the one who enters the Fire loses along with himself. He relays a second report from Ibn 'Abbas, which al-Baghawi gives at greater length, on a dwelling and a family in the Garden set aside for every person: kept by the one who obeys Allah, and passed to someone who obeyed when its owner disobeys and enters the Fire.",
+            "bn": "আরেক ধারার ব্যাখ্যা দুনিয়ার পরিবার ছাড়িয়ে তাকায় আখিরাতে প্রস্তুত রাখা পরিবারের দিকে। কুরতুবী মায়মূন ইবন মিহরানের সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন। বিষয়: জান্নাতে প্রত্যেকের জন্য সৃষ্টি করা এক স্ত্রী, যাকে জাহান্নামে প্রবেশকারী নিজের সঙ্গে সঙ্গে হারায়। ইবন আব্বাস থেকে তিনি দ্বিতীয় একটি বর্ণনাও আনেন, যা বাগাভী আরও বিস্তারিত দেন। বিষয়: জান্নাতে প্রত্যেকের জন্য রাখা এক বাসস্থান ও পরিবার। আল্লাহর আনুগত্যকারী তা পায়, আর মালিক নাফরমানি করে জাহান্নামে গেলে তা চলে যায় অন্য এক আনুগত্যকারীর কাছে।"
+          },
+          {
+            "en": "Neither commentator names a collection for these reports or gives a grading, so they are mentioned here as what al-Qurtubi and al-Baghawi relay, and nothing is built on them. Al-Qurtubi ties the second report to the words ula'ika humu l-warithun, those are the inheritors, from 23:10. No commentary fetched for this verse attaches a hadith to it. Neither reconciles them with the earlier readings. In one, a family known in this world is missing in the Fire; in the other, a family prepared in the Garden is never reached. This article leaves them side by side.",
+            "bn": "এই বর্ণনাগুলোর জন্য দুজনের কেউই কোনো হাদীসগ্রন্থের নাম বা মান উল্লেখ করেননি। তাই এগুলো এখানে কুরতুবী ও বাগাভীর বর্ণনা হিসেবেই উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। দ্বিতীয় বর্ণনাটিকে কুরতুবী যুক্ত করেন উলাইকা হুমুল ওয়ারিসূন, তারাই উত্তরাধিকারী, কথাটির সঙ্গে (২৩:১০)। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। আগের ব্যাখ্যাগুলোর সঙ্গে এগুলোর মিল দুজনের কেউই ঘটান না। একটি ব্যাখ্যায় দুনিয়ার চেনা পরিবার জাহান্নামে অনুপস্থিত; অন্যটিতে জান্নাতে প্রস্তুত পরিবারের কাছে আর পৌঁছানো হয় না। এ লেখা দুটিকে পাশাপাশিই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loss With No Profit After",
+          "bn": "যে ক্ষতির পরে লাভ নেই"
+        },
+        "p": [
+          {
+            "en": "Ala dhalika huwa l-khusranu l-mubin: unquestionably, that is the manifest loss. At-Tabari names whose loss it is, these polytheists' loss of themselves and their families on the Day of Resurrection, and calls it their halak, their perishing. Then he explains mubin: it is the perishing that makes plain, to whoever sees it and knows it, that it is loss. Ibn Kathir glosses it with three words, al-bayyin az-zahir al-wadih, plain, apparent and clear, and al-Muyassar uses two of the same three.",
+            "bn": "আলা যালিকা হুওয়াল খুসরানুল মুবীন: জেনে রাখো, এটাই স্পষ্ট ক্ষতি। তাবারী বলে দেন ক্ষতিটা কার: এই মুশরিকরা কিয়ামতের দিন নিজেদের ও পরিবারকে হারাবে, আর তিনি একে বলেন তাদের হালাক, ধ্বংস। তারপর মুবীন শব্দের ব্যাখ্যা দেন: এটা এমন ধ্বংস, যে তা চোখে দেখে ও জানে, তার কাছে পরিষ্কার হয়ে যায় যে এটাই ক্ষতি। ইবন কাসীর শব্দটির ব্যাখ্যায় তিনটি শব্দ আনেন: আল-বাইয়িন, আয-যাহির, আল-ওয়াদিহ, অর্থাৎ পরিষ্কার, প্রকাশ্য, সুস্পষ্ট। মুয়াসসার ব্যবহার করে এই তিনটির দুটি।"
+          },
+          {
+            "en": "As-Sa'di measures it against every other loss. It is the loss alladhi laysa mithlahu khusran, like which there is no loss; it is a loss that continues, la ribha ba'dah, with no profit after it, bal wa la salama, and not even safety. His words come from the language of trade. A trader who loses can still hope to make it back, or at least to lose nothing more; this loss, as he describes it, leaves neither hope. The next verse, 39:16, shows that loss from inside.",
+            "bn": "সা'দী একে অন্য সব ক্ষতির সঙ্গে মেপে দেখেন। এটা সেই ক্ষতি, আল্লাযী লাইসা মিসলাহু খুসরান, যার মতো আর কোনো ক্ষতি নেই। এ ক্ষতি চলতেই থাকে, লা রিবহা বা'দাহ, এর পরে কোনো লাভ নেই, বাল ওয়া লা সালামাহ, এমনকি নিরাপদে বেঁচে যাওয়াও নেই। তাঁর শব্দগুলো ব্যবসার ভাষা থেকে নেওয়া। লোকসান খাওয়া ব্যবসায়ী আশা করতে পারে আবার পুষিয়ে নেবে, অন্তত আর কিছু হারাবে না। তাঁর বর্ণনায় এ ক্ষতিতে দুই আশার কোনোটিই থাকে না। পরের আয়াত, ৩৯:১৬, দেখায় ভেতর থেকে এ ক্ষতি দেখতে কেমন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named on That Day Alone",
+          "bn": "নাম ঠিক হবে সেদিনই"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse was addressed to the polytheists who heard the Prophet ﷺ, and al-Muyassar and at-Tabari both name them so. It describes the losers as the text describes them, by what the Day of Resurrection will show. It licenses nothing against any living person or community. No reader may place a relative, a neighbour or a whole people among those who lost themselves and their families. The verse names the losers by the Day's outcome, not by any reader's verdict on the living, and that outcome belongs to Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলা হয়েছিল সেই মুশরিকদের উদ্দেশে, যারা নবী ﷺ-এর কথা শুনছিল। মুয়াসসার ও তাবারী দুজনেই তাদের এ নামেই চিহ্নিত করেন। আয়াত ক্ষতিগ্রস্তদের যেভাবে বর্ণনা করে, এখানে সেভাবেই বলা হলো: কিয়ামতের দিন যা প্রকাশ পাবে তা দিয়ে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো আত্মীয়, প্রতিবেশী বা পুরো কোনো জাতিকে নিজেদের ও পরিবার হারানো লোকদের দলে ফেলার অধিকার কোনো পাঠকের নেই। আয়াত ক্ষতিগ্রস্তদের চেনায় সেদিনের পরিণতি দিয়ে, জীবিতদের সম্পর্কে কোনো পাঠকের রায় দিয়ে নয়। সে পরিণতির মালিক আল্লাহ।"
+          },
+          {
+            "en": "What the verse leaves its reader is a measure. The imperative at its start is a warning given before the Day, while the listener can still choose again, and two verses later 39:17 gives good tidings to those who avoid false gods and turn back to Allah. The measure can be applied only to oneself. Whatever a person is spending himself on, and wherever he is leading the people of his house, the question the verse leaves is where he and they will stand when the plain loss is shown.",
+            "bn": "আয়াতটি পাঠকের হাতে তুলে দেয় একটি মাপকাঠি। শুরুর আদেশটি আসলে সেদিনের আগেই দেওয়া সতর্কবাণী, যখন শ্রোতা এখনো নতুন করে বেছে নিতে পারে। দুই আয়াত পরে ৩৯:১৭ সুসংবাদ দেয় তাদের, যারা তাগূত থেকে দূরে থাকে আর আল্লাহর দিকে ফিরে আসে। এ মাপকাঠি শুধু নিজের উপরই চালানো যায়। মানুষ নিজেকে যাতেই খরচ করুক, ঘরের মানুষদের যেদিকেই নিয়ে যাক, আয়াতের রেখে যাওয়া প্রশ্ন একটাই: স্পষ্ট ক্ষতি যেদিন সামনে আসবে, সে আর তার পরিবার সেদিন কোথায় দাঁড়াবে?"
+          }
+        ]
+      }
+    ]
+  },
   "39:16": {
     "sections": [
       {
