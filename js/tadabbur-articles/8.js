@@ -3987,6 +3987,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Had You Seen That Hour",
+          "bn": "সেই মুহূর্তটা দেখতে পেলে"
+        },
+        "p": [
+          {
+            "en": "Wa-law tara idh yatawaffa lladhina kafaru l-mala'ikatu: and if you could see, when the angels take the souls of those who disbelieved. Surah al-Anfal has just shown Shaytan deserting the army he had urged on (8:48) and the hypocrites taunting the believers (8:49). Now the view turns from the field to the moment of death. At-Tabari reads the address as made to the Prophet ﷺ: if you were to witness, O Muhammad, the angels taking the souls of the disbelievers and drawing them out of their bodies.",
+            "bn": "ওয়া লাও তারা ইয ইয়াতাওয়াফফাল্লাযীনা কাফারুল মালাইকাতু: তুমি যদি দেখতে, যখন ফেরেশতারা কুফরকারীদের প্রাণ কবজ করে। সূরা আনফাল এর ঠিক আগে দেখিয়েছে, শয়তান যে বাহিনীকে উসকে দিয়েছিল, শেষমেশ তাদেরই ফেলে পালিয়েছে (৮:৪৮)। দেখিয়েছে মুনাফিকদের খোঁচাও, যা তারা মুমিনদের দিকে ছুড়েছিল (৮:৪৯)। এবার দৃষ্টি রণক্ষেত্র থেকে সরে যায় মৃত্যুর মুহূর্তে। তাবারীর মতে সম্বোধনটা নবী ﷺ-এর প্রতি: হে মুহাম্মাদ, তুমি যদি নিজ চোখে দেখতে, ফেরেশতারা কাফিরদের প্রাণ কবজ করছে, দেহ থেকে টেনে বের করছে।"
+          },
+          {
+            "en": "The verse opens a conditional and never closes it. Al-Qurtubi says so in a clause: the answer to law is omitted, and its sense is 'you would have seen a tremendous thing'. Ibn Kathir supplies the same answer at greater length, a matter great, terrible, appalling and grim, and al-Muyassar keeps to 'you would have seen a tremendous thing'. The words stop where the scene becomes too heavy for them, and the listener is left to finish the picture alone.",
+            "bn": "'যদি' দিয়ে শর্ত শুরু হয়, কিন্তু তার জবাব আর আসে না। কুরতুবী কথাটা এক বাক্যে বলে দেন: 'লাও'-এর জবাব উহ্য রাখা হয়েছে, অর্থ দাঁড়ায়, তুমি এক ভয়ংকর ব্যাপার দেখতে। ইবন কাসীর একই জবাব আরও খুলে বলেন: বিশাল, ভীতিকর, বীভৎস আর কদাকার এক দৃশ্য। মুয়াসসার থাকে সংক্ষেপে: তুমি এক ভয়ংকর ব্যাপার দেখতে। দৃশ্যটা যেখানে কথার পক্ষে বেশি ভারী হয়ে ওঠে, শব্দ সেখানেই থেমে যায়। বাকি ছবিটা শ্রোতাকে একাই এঁকে নিতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Battlefield, or Every Deathbed",
+          "bn": "এক রণাঙ্গন, নাকি প্রতিটি মৃত্যুশয্যা"
+        },
+        "p": [
+          {
+            "en": "Which taking of souls is meant? The commentators divide. Mujahid, in a report at-Tabari gives through Ibn Abi Najih, says of this verse only: on the day of Badr. Ibn Kathir carries the same from Mujahid. Ma'arif al-Qur'an says some leading commentators held the verse to be about the Quraysh who came out against the Muslims at Badr, where angels were sent to help. On that reading the chiefs killed that day died at the angels' hands, struck on their faces from the front and on their backs from behind.",
+            "bn": "কোন প্রাণ কবজের কথা বলা হচ্ছে? এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়। ইবন আবী নাজীহের সূত্রে তাবারী মুজাহিদের যে বর্ণনা আনেন, তাতে মুজাহিদ এ আয়াত সম্পর্কে শুধু বলেন: বদরের দিন। ইবন কাসীরও মুজাহিদ থেকে একই কথা আনেন। মাআরিফুল কুরআন জানায়, কয়েকজন বিশিষ্ট মুফাসসিরের মতে আয়াতটি সেই কুরাইশদের নিয়ে, যারা বদরে মুসলিমদের বিরুদ্ধে বেরিয়েছিল, আর যেখানে সাহায্যের জন্য ফেরেশতা পাঠানো হয়েছিল। এই পাঠে সেদিন নিহত নেতারা মরেছিল ফেরেশতাদের হাতে। সামনে থেকে তাদের মুখে আঘাত পড়ছিল, পেছন থেকে পিঠে।"
+          },
+          {
+            "en": "Al-Baghawi states the disagreement outright and puts the other reading first, under 'it is said': this happens at death, when the angels strike the faces and backs of the disbelievers with whips of fire. Then, also under 'it is said', the Badr reading. Al-Qurtubi splits the Badr reading itself in two: some said the verse means those who survived Badr and were not killed there, others that it concerns those killed at Badr. He also records that the striking comes at death, and may come on the Day of Rising, when they are driven to the Fire.",
+            "bn": "বাগাভী মতভেদটা সরাসরি উল্লেখ করেন, আর 'বলা হয়' কথাটি দিয়ে প্রথমে আনেন অন্য পাঠটি: এটা মৃত্যুর সময়ের ঘটনা, যখন ফেরেশতারা আগুনের চাবুক দিয়ে কাফিরদের মুখে ও পিঠে মারে। তারপর আবার 'বলা হয়' দিয়ে আনেন বদরের পাঠ। কুরতুবী বদরের পাঠটাকেই দুই ভাগ করেন। কারও মতে আয়াতটি তাদের নিয়ে, যারা বদর থেকে বেঁচে ফিরেছিল, নিহত হয়নি। আবার কারও মতে, যারা বদরে নিহত হয়েছিল তাদের নিয়ে। তিনি এ-ও উল্লেখ করেন যে আঘাতটা আসে মৃত্যুর সময়, আর কিয়ামতের দিনও আসতে পারে, যখন তাদের জাহান্নামের দিকে নিয়ে যাওয়া হবে।"
+          },
+          {
+            "en": "As-Sa'di reads it as death and names no battle: the angels charged with taking souls come to those who disbelieved in Allah's signs when their distress has grown severe, strike them and tell them to bring out their souls, and the souls hold back. Ibn Kathir joins the two readings. This passage, he says, though its occasion was the battle of Badr, is general for every disbeliever, which is why Allah did not restrict it to the people of Badr. Al-Muyassar ends its paraphrase with almost the same sentence.",
+            "bn": "সা'দী এটাকে মৃত্যুর দৃশ্য হিসেবে পড়েন, কোনো যুদ্ধের নাম নেন না। যারা আল্লাহর নিদর্শন অস্বীকার করেছে, তাদের অস্থিরতা যখন চরমে, তখন প্রাণ কবজের দায়িত্বে থাকা ফেরেশতারা আসে। তারা আঘাত করে আর বলে, নিজেদের প্রাণ বের করে দাও। কিন্তু প্রাণগুলো বেরোতে চায় না। ইবন কাসীর দুই পাঠকে মিলিয়ে দেন। তাঁর কথায়, এই বর্ণনার উপলক্ষ বদর যুদ্ধ হলেও এটি প্রত্যেক কাফিরের ক্ষেত্রে ব্যাপক। এ কারণেই আল্লাহ একে বদরের লোকদের মধ্যে সীমিত করেননি। মুয়াসসারও তার ব্যাখ্যা প্রায় একই বাক্যে শেষ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Struck Advancing, Struck Fleeing",
+          "bn": "এগোলেও আঘাত, পালালেও আঘাত"
+        },
+        "p": [
+          {
+            "en": "Ibn Jurayj relays from Ibn 'Abbas (RA) a picture of the field: when the idolaters came on with their faces toward the Muslims, their faces were struck with swords, and when they turned away, the angels overtook them and struck their adbar. At-Tabari and Ibn Kathir carry it in the same Arabic, which uses a plain 'they' for whoever struck the faces. The abridged English Ibn Kathir fills that 'they' with the Muslims, while al-Baghawi's wording has the angels strike the faces as well as the backs.",
+            "bn": "ইবন জুরাইজ ইবন আব্বাস (রাঃ) থেকে রণক্ষেত্রের একটা ছবি আনেন: মুশরিকরা যখন মুখ করে মুসলিমদের দিকে এগিয়ে আসত, তখন তরবারি দিয়ে তাদের মুখে আঘাত করা হত। আর যখন তারা পিঠ ফিরিয়ে পালাত, ফেরেশতারা তাদের ধরে ফেলে তাদের 'আদবার'-এ আঘাত করত। তাবারী ও ইবন কাসীর বর্ণনাটি একই আরবি শব্দে আনেন। মুখে কারা আঘাত করছিল, সেখানে শুধু 'তারা' বলা আছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই 'তারা'-কে মুসলিম বাহিনী ধরে নেয়। অথচ বাগাভীর ভাষ্যে মুখে আর পিঠে, দুই জায়গাতেই আঘাত করে ফেরেশতারা।"
+          },
+          {
+            "en": "Al-Muyassar folds the report into its own paraphrase of the verse: the angels strike their faces as they come forward and their backs as they flee. Read this way, the two words cover the whole of a rout, the advance and the flight. Al-Baghawi's text then glosses tawaffi on this reading as killing. That is what the Badr reading needs, since the taking of the soul by the angels and the death in battle become one and the same event.",
+            "bn": "মুয়াসসার বর্ণনাটিকে আয়াতের নিজস্ব ব্যাখ্যার ভেতরেই মিশিয়ে দেয়: সামনে এগোনোর সময় ফেরেশতারা তাদের মুখে মারে, আর পালানোর সময় পিঠে। এভাবে পড়লে শব্দ দুটি পরাজয়ের পুরো ছবিটাই ধরে ফেলে, এগিয়ে আসা আর পালিয়ে যাওয়া দুটোই। বাগাভীর পাঠে এর পরেই বলা হয়েছে, এ ব্যাখ্যায় 'তাওয়াফফী' মানে হত্যা। বদরের পাঠের জন্য ঠিক এটাই দরকার। কারণ তখন ফেরেশতাদের প্রাণ কবজ আর যুদ্ধে মৃত্যু একই ঘটনা হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adbar, Named by Allusion",
+          "bn": "আদবার: ইঙ্গিতে বলা শব্দ"
+        },
+        "p": [
+          {
+            "en": "What does adbarahum name? At-Tabari gathers several early voices around one answer. Mujahid, through two chains, says it means their rears, but Allah is generous and speaks by allusion. Sa'id ibn Jubayr says that Allah used an allusion, and had He wished He would have named the part outright. 'Umar, the freedman of Ghufra, says the same: when you hear Allah say their faces and their adbar, He means their rears. Al-Baghawi gives the words of Sa'id and Mujahid as: Allah is modest, and alludes.",
+            "bn": "'আদবারাহুম' দিয়ে কী বোঝানো হয়েছে? তাবারী একটি উত্তরের পক্ষে প্রথম যুগের কয়েকজনের কথা একত্র করেন। মুজাহিদ দুটি সনদে বলেন, এর মানে তাদের পশ্চাদ্দেশ, তবে আল্লাহ মহানুভব, তিনি ইঙ্গিতে বলেন। সাঈদ ইবন জুবাইর বলেন, আল্লাহ ইঙ্গিত ব্যবহার করেছেন। তিনি চাইলে অঙ্গটির নাম সরাসরিই বলতে পারতেন। গুফরার মুক্ত দাস উমরও একই কথা বলেন: আল্লাহকে যখন 'তাদের মুখ ও তাদের আদবার' বলতে শুনবে, জেনে রেখো, তিনি পশ্চাদ্দেশ বোঝাচ্ছেন। বাগাভী সাঈদ ও মুজাহিদের কথাটি এভাবে আনেন: আল্লাহ লজ্জাশীল, তাই ইঙ্গিতে বলেন।"
+          },
+          {
+            "en": "Others read the word more plainly. Al-Hasan, in al-Qurtubi, says it means their backs, and al-Muyassar's paraphrase also speaks of backs. Ibn Jurayj, in al-Baghawi, takes the pair to cover everything: what faced them and what turned away, so that the angels strike their whole bodies. At-Tabari's own paraphrase writes the faces and the rears, siding with Mujahid. Whichever is meant, Mujahid's remark carries a lesson of its own. Even describing the disgrace of enemies, the Qur'an chooses the decent word.",
+            "bn": "অন্যরা শব্দটিকে আরও সরলভাবে পড়েন। কুরতুবীর বর্ণনায় হাসান বসরী বলেন, এর মানে তাদের পিঠ। মুয়াসসারের ব্যাখ্যাতেও পিঠের কথাই আছে। বাগাভীর বর্ণনায় ইবন জুরাইজ জোড়াটিকে পুরো দেহের অর্থে নেন: যে অংশ সামনে ছিল আর যে অংশ পেছন ফিরেছিল, অর্থাৎ ফেরেশতারা তাদের গোটা শরীরে আঘাত করে। তাবারী নিজের ব্যাখ্যায় লেখেন মুখ ও পশ্চাদ্দেশ, অর্থাৎ তিনি মুজাহিদের পক্ষে। যে অর্থই হোক, মুজাহিদের মন্তব্যে আলাদা একটা শিক্ষা আছে। শত্রুর লাঞ্ছনার বর্ণনাতেও কুরআন শালীন শব্দটিই বেছে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Says, Taste the Burning",
+          "bn": "দহনের স্বাদ নাও, বলে কে"
+        },
+        "p": [
+          {
+            "en": "Wa-dhuqu 'adhaba l-hariq: and taste the punishment of the burning. The verse passes from description into direct speech with no verb of saying. At-Tabari names the gap: a word is left out because the context makes it plain, namely 'and they say'. He compares 32:12, where 'if you could see the criminals hanging their heads before their Lord' runs straight into 'our Lord, we have seen and heard', with the same 'they say' unspoken. Al-Qurtubi gives the identical reading from al-Farra': the sense is 'and they say, taste'.",
+            "bn": "ওয়া যূকূ আযাবাল হারীক: আর দহনের শাস্তির স্বাদ নাও। বর্ণনা থেকে আয়াত সরাসরি কথোপকথনে চলে যায়, মাঝখানে 'বলে' ক্রিয়াটি নেই। তাবারী ফাঁকটা চিহ্নিত করেন। প্রসঙ্গ থেকেই অর্থ স্পষ্ট বলে একটি শব্দ বাদ পড়েছে, আর তা হল 'এবং তারা বলে'। তুলনা হিসেবে তিনি ৩২:১২ আয়াতের কথা বলেন। সেখানে 'তুমি যদি দেখতে, অপরাধীরা তাদের রবের সামনে মাথা নিচু করে আছে' বাক্যের পরেই সরাসরি আসে 'হে আমাদের রব, আমরা দেখলাম ও শুনলাম'। মাঝের 'তারা বলে' সেখানেও উচ্চারিত হয়নি। কুরতুবী ফাররা থেকে হুবহু একই পাঠ আনেন: অর্থ হল, 'আর তারা বলে, স্বাদ নাও'।"
+          },
+          {
+            "en": "Who says it, and when? The fetched texts give three answers. For at-Tabari and al-Baghawi it is the angels at the taking of the souls, and at-Tabari explains the burning as the fire that will burn them on the day they arrive in Hell. Al-Baghawi also reports Ibn 'Abbas (RA) as saying it is said to them after death. Al-Hasan, in both al-Qurtubi and al-Baghawi, places it on the Day of Rising, spoken by the keepers of Hell. As-Sa'di glosses the phrase simply as the severe, burning punishment.",
+            "bn": "কথাটা কে বলে, আর কখন? যে তাফসীরগুলো দেখা হয়েছে, তাতে তিনটি উত্তর পাওয়া যায়। তাবারী ও বাগাভীর মতে প্রাণ কবজের সময় ফেরেশতারাই বলে। তাবারী 'দহন'-এর ব্যাখ্যা দেন সেই আগুন দিয়ে, যা জাহান্নামে পৌঁছানোর দিন তাদের পোড়াবে। বাগাভী ইবন আব্বাস (রাঃ)-এর এ কথাও আনেন যে মৃত্যুর পরে তাদের এটা বলা হয়। কুরতুবী ও বাগাভী দুজনের বর্ণনাতেই হাসান বসরী একে কিয়ামতের দিনের কথা বলেন, যা জাহান্নামের প্রহরীরা বলবে। সা'দী শব্দগুচ্ছটির সরল ব্যাখ্যা দেন: কঠিন, দগ্ধকারী শাস্তি।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both also record, under 'it is said' and naming no source, a report about iron maces in the angels' hands, and Ma'arif al-Qur'an alludes to such narrations too. We note it and build nothing on it. Al-Qurtubi adds a remark on the verb itself. Tasting can be of the senses or of meaning, and the word is used for testing something by experience, as in 'ride this horse and taste it'. Its root is tasting with the mouth, so the punishment named here is one known by experience, not by report.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই 'বলা হয়' কথাটি দিয়ে, কোনো সূত্রের নাম না নিয়ে, ফেরেশতাদের হাতে লোহার মুগুর থাকার একটা বর্ণনা আনেন। মাআরিফুল কুরআনও এ ধরনের বর্ণনার দিকে ইঙ্গিত করে। আমরা শুধু এর উল্লেখ রাখছি, এর উপর কিছু দাঁড় করাচ্ছি না। কুরতুবী ক্রিয়াটি নিয়েও একটি মন্তব্য যোগ করেন। স্বাদ নেওয়া ইন্দ্রিয় দিয়েও হয়, অনুভব দিয়েও হয়। কোনো কিছু হাতে-কলমে পরখ করাকেও এ শব্দে বলা হয়, যেমন: এই ঘোড়ায় চড়ে দেখো, এর স্বাদ নাও। মূলে শব্দটি মুখ দিয়ে স্বাদ নেওয়া। তাই এখানে যে শাস্তির কথা, তা শোনা কথা নয়, নিজে ভোগ করে জানার জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Scene Kept From Sight",
+          "bn": "চোখের আড়ালে রাখা দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Why 'if you could see' at all? Ma'arif al-Qur'an answers from the condition of the dead. This punishment, it says, does not belong to the world of the elements but to the barzakh, the state between death and resurrection, and so it is not ordinarily seen. Hence the Prophet ﷺ is addressed with 'if only you were to see'. From this it concludes that disbelievers are punished in the barzakh after death, and adds that the punishment of the grave appears in several other verses.",
+            "bn": "'তুমি যদি দেখতে' কথাটা আদৌ কেন? মাআরিফুল কুরআন উত্তর দেয় মৃতদের অবস্থা থেকে। এ শাস্তি এই বস্তুজগতের নয়, বরং বারযাখের, মৃত্যু আর পুনরুত্থানের মাঝখানের অবস্থার। তাই সাধারণত তা চোখে পড়ে না। এ কারণেই নবী ﷺ-কে বলা হয়েছে, 'তুমি যদি দেখতে'। এখান থেকে মাআরিফুল কুরআন সিদ্ধান্ত টানে যে মৃত্যুর পর বারযাখে কাফিরদের শাস্তি হয়। সঙ্গে জানায়, কবরের আযাবের কথা কুরআনের আরও কয়েকটি আয়াতে এসেছে।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse beside 6:93, where the wrongdoers are in the throes of death and the angels stretch out their hands: bring out your souls. The hands, he says, are stretched out to strike, because the souls refuse to leave the bodies and are taken out by force, and that refusal comes when the angels give them news of punishment and of Allah's anger. He also points to 47:27. As-Sa'di gives the same reason for the resistance: the souls know the painful punishment that lies ahead of them.",
+            "bn": "ইবন কাসীর আয়াতটি পড়েন ৬:৯৩ আয়াতের পাশে রেখে। সেখানে যালিমরা মৃত্যুযন্ত্রণায় ডুবে আছে, আর ফেরেশতারা হাত বাড়িয়ে বলছে, নিজেদের প্রাণ বের করে দাও। তাঁর মতে হাত বাড়ানো হয় আঘাত করার জন্য। কারণ প্রাণগুলো দেহ ছেড়ে বেরোতে চায় না, তাই জোর করে বের করা হয়। আর এই অস্বীকৃতি আসে তখন, যখন ফেরেশতারা তাদের শাস্তি ও আল্লাহর ক্রোধের খবর দেয়। তিনি ৪৭:২৭ আয়াতের দিকেও ইঙ্গিত করেন। সা'দীও প্রতিরোধের একই কারণ বলেন: সামনে কী যন্ত্রণাদায়ক শাস্তি অপেক্ষা করছে, প্রাণগুলো তা জানে।"
+          },
+          {
+            "en": "Ibn Kathir then cites a hadith of al-Bara' (RA) on the death of a disbeliever, describing how the soul is drawn out, and he names no collection for it. Abu Dawud's entry from al-Bara' (4753), which we fetched, is the long account of a funeral and the questioning in the grave, and the wording Ibn Kathir gives for the drawing out of the soul is not in it. So we only mention that report. Its words are unconfirmed, and nothing here rests on them.",
+            "bn": "এরপর ইবন কাসীর কাফিরের মৃত্যু নিয়ে বারা (রাঃ)-এর একটি হাদীস উল্লেখ করেন, যাতে প্রাণ বের করে আনার বর্ণনা আছে। কিন্তু কোন সংকলন থেকে, তা তিনি বলেন না। বারা (রাঃ) থেকে আবু দাউদের যে বর্ণনাটি (৪৭৫৩) আমরা দেখেছি, সেটি এক জানাযা আর কবরের প্রশ্নোত্তরের দীর্ঘ বিবরণ। প্রাণ বের করার ব্যাপারে ইবন কাসীর যে শব্দগুলো আনেন, তা সেখানে নেই। তাই বর্ণনাটির শুধু উল্লেখ রাখছি। এর শব্দগুলো নিশ্চিত হয়নি, আর এখানে কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Kept at Arm's Length",
+          "bn": "যে বর্ণনাগুলো দূরে রাখা হল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari brings two short reports under this verse in which the Prophet ﷺ speaks. One, from al-Hasan al-Basri, concerns something a man told him he had seen on Abu Jahl's body; al-Hasan was not a Companion, and Ibn Kathir, relaying it from at-Tabari, calls it mursal. The other, from Mujahid, concerns a man who told the Prophet ﷺ about an enemy he had gone to strike; again no Companion stands in the chain. Neither is graded sound, so we mention both and quote neither.",
+            "bn": "তাবারী এ আয়াতের অধীনে দুটি ছোট বর্ণনা আনেন, যেগুলোতে নবী ﷺ কথা বলছেন। একটি হাসান বসরী থেকে। এক ব্যক্তি আবু জাহলের দেহে কিছু একটা দেখেছিল বলে নবী ﷺ-কে জানিয়েছিল, বর্ণনাটি সে বিষয়ে। হাসান সাহাবী ছিলেন না। ইবন কাসীর তাবারী থেকে বর্ণনাটি এনে একে মুরসাল বলেন। অন্যটি মুজাহিদ থেকে, এক ব্যক্তি নবী ﷺ-কে এক শত্রুর কথা জানিয়েছিল, যাকে সে আঘাত করতে গিয়েছিল। এখানেও সনদে কোনো সাহাবী নেই। কোনোটিকেই সহীহ বলা হয়নি। তাই দুটিরই শুধু উল্লেখ রাখছি, উদ্ধৃত করছি না।"
+          },
+          {
+            "en": "No tafsir we read attaches a sound hadith to this verse. What can be said from a sound source is general and is not tied to 8:50. Al-Bukhari (1377) records from Abu Hurayra (RA) that Allah's Messenger ﷺ used to invoke Allah with these words: “O Allah! I seek refuge with you from the punishment in the grave and from the punishment in the Hell fire and from the afflictions of life and death, and the afflictions of Al-Masih Ad-Dajjal.” The supplication names both stages this verse is read for, the grave and the Fire.",
+            "bn": "আমাদের পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। সহীহ সূত্র থেকে যা বলা যায়, তা সাধারণ কথা, ৮:৫০ আয়াতের সঙ্গে বাঁধা নয়। বুখারী (১৩৭৭) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ এই বলে দুআ করতেন: “হে আল্লাহ! আমি তোমার কাছে আশ্রয় চাই কবরের আযাব থেকে, জাহান্নামের আযাব থেকে, জীবন ও মৃত্যুর ফিতনা থেকে, আর মাসীহ দাজ্জালের ফিতনা থেকে।” (আমাদের অনুবাদ) আয়াতটিকে যে দুই পর্যায়ের সঙ্গে মিলিয়ে পড়া হয়, কবর আর জাহান্নাম, দুআটিতে দুটোরই নাম আছে।"
+          },
+          {
+            "en": "Abu Dawud (4753) records al-Bara' ibn 'Azib (RA) describing the funeral of a man of the Ansar, where the grave was not yet dug and the Prophet ﷺ sat down beside it. He raised his head and said: “Seek refuge with Allah from the punishment in the grave.” He said it twice or three times. Abu Dawud gives no grading on the page we fetched. Like al-Bukhari's report, it is general and not attached to this verse, but it shows what the Prophet ﷺ did with this knowledge: he sought refuge, and told others to.",
+            "bn": "আবু দাউদ (৪৭৫৩) বারা ইবন আযিব (রাঃ)-এর বর্ণনা আনেন। আনসারদের এক ব্যক্তির জানাযায় তাঁরা গিয়েছিলেন। কবর তখনো খোঁড়া শেষ হয়নি, নবী ﷺ তার পাশে বসে পড়লেন। তারপর মাথা তুলে বললেন: “কবরের আযাব থেকে আল্লাহর কাছে আশ্রয় চাও।” (আমাদের অনুবাদ) কথাটি তিনি দুই বা তিনবার বললেন। আমরা যে পৃষ্ঠাটি দেখেছি, তাতে আবু দাউদ কোনো মান উল্লেখ করেননি। বুখারীর বর্ণনার মতো এটিও সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। তবে এ জ্ঞান নিয়ে নবী ﷺ কী করতেন, তা এখানে দেখা যায়: তিনি নিজে আশ্রয় চাইতেন, অন্যদেরও চাইতে বলতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Last Hour This Concerns",
+          "bn": "এ শেষ মুহূর্ত কার জন্য ভাবনার"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the angels' dealing with those who disbelieved, whether at Badr or at death, as an act of Allah carried out by His angels. It licenses nothing against any living person or community. No one is handed the angels' task, and no one may claim to know how another person's life will end. Ibn Kathir's 'general for every disbeliever' describes what Allah does at death; it permits nothing between people.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা তার শব্দে আছে: কুফরকারীদের সঙ্গে ফেরেশতাদের আচরণ, বদরে হোক বা মৃত্যুর সময়, যা আল্লাহর ফয়সালা, তাঁর ফেরেশতাদের হাতে কার্যকর। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। ফেরেশতাদের কাজ কাউকে দেওয়া হয়নি। আর অন্য কারও জীবনের শেষটা কেমন হবে, তা জানার দাবিও কেউ করতে পারে না। ইবন কাসীর যে বলেন আয়াতটি প্রত্যেক কাফিরের ক্ষেত্রে ব্যাপক, তা মৃত্যুর সময় আল্লাহ কী করেন তার বিবরণ। মানুষে মানুষে কোনো কিছুর অনুমতি তাতে নেই।"
+          },
+          {
+            "en": "The next verse gives the reason: that is for what your hands sent ahead, and Allah is never unjust to His servants (8:51). Then 8:52 likens the pattern to that of Pharaoh's people. The scene is shown to the Prophet ﷺ and, through him, to every reader, and the fitting response is what the sunnah shows: to seek refuge, as he did and told others to do, and to look honestly at what your own hands are sending ahead while there is still time to change it.",
+            "bn": "পরের আয়াত কারণটা জানিয়ে দেয়: এটা তোমাদের হাত যা আগে পাঠিয়েছে তার ফল, আর আল্লাহ তাঁর বান্দাদের প্রতি কখনো যুলুম করেন না (৮:৫১)। এরপর ৮:৫২ আয়াত এই ধারাকে ফিরআউনের লোকদের ধারার সঙ্গে তুলনা করে। দৃশ্যটা দেখানো হয়েছে নবী ﷺ-কে, আর তাঁর মাধ্যমে প্রত্যেক পাঠককে। এর উপযুক্ত জবাব সেটাই, যা সুন্নাহ দেখায়: আশ্রয় চাওয়া, যেমন তিনি নিজে চাইতেন আর অন্যদের চাইতে বলতেন। আর বদলানোর সময় থাকতে থাকতেই আপনার নিজের হাত আগে কী পাঠাচ্ছে, সেদিকে সৎভাবে তাকানো।"
+          }
+        ]
+      }
+    ]
+  },
   "8:52": {
     "sections": [
       {

@@ -44499,6 +44499,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take heed from where broken faith has led others before it leads you there; the verse names those behind as the ones meant to learn.",
     "lessonBn": "ভাঙা অঙ্গীকার অন্যদের যেখানে নিয়ে গেছে, আপনাকে সেখানে নেওয়ার আগেই সতর্ক হোন; আয়াতটি পেছনের লোকদেরই শিক্ষা নেওয়ার কথা বলে।"
+  },
+  "8:50": {
+    "reflectionEn": "The verse draws back a curtain and then stops short: if only you could see. Behind it is the hour when the angels take the souls of those who rejected faith, striking their faces and their backs and telling them to taste the burning. The sentence never finishes its 'if'. The reader is left to complete the picture, and the gap is itself the warning. Death is the one appointment nobody misses, yet this verse says it is not the same doorway for everyone. What meets a person there follows what he carried to it. So the question is not about anyone else's last hour. It is about mine, and about what I am sending ahead of it today.",
+    "reflectionBn": "আয়াতটি একটা পর্দা সরায়, তারপর মাঝপথে থেমে যায়: তুমি যদি দেখতে! পর্দার ওপারে সেই সময়, যখন ফেরেশতারা কুফরকারীদের প্রাণ কবজ করছে। তারা তাদের মুখে আর পিঠে আঘাত করছে, আর বলছে, দহনের স্বাদ নাও। 'যদি' দিয়ে শুরু হওয়া বাক্যটা শেষ হয় না। ছবিটা পাঠককেই পূর্ণ করে নিতে হয়, আর ওই ফাঁকটুকুই আসল সতর্কবাণী। মৃত্যু এমন এক সাক্ষাৎ, যা কেউ এড়াতে পারে না। তবু এ আয়াত জানিয়ে দেয়, সবার জন্য দরজাটা এক রকম নয়। সেখানে মানুষের সঙ্গে যা ঘটে, তা নির্ভর করে সে সঙ্গে করে কী নিয়ে গেছে তার উপর। তাই প্রশ্নটা অন্য কারও শেষ মুহূর্ত নিয়ে নয়। প্রশ্নটা আমার নিজের শেষ মুহূর্ত নিয়ে, আর আজ আমি তার জন্য আগে কী পাঠাচ্ছি তা নিয়ে।",
+    "pointsEn": [
+      "If I could see my own last hour now, what would I most want to have changed before it comes?",
+      "What am I sending ahead each day that will one day be called the work of my own hands?",
+      "When I read a verse about punishment, do I hear it as a warning to me, or as a description of other people?",
+      "Does what I believe about the unseen shape any decision I make this week, or do I keep it filed away as a story?",
+      "How often do I ask Allah for refuge from the punishment of the grave, and do I mean it when I say it?"
+    ],
+    "pointsBn": [
+      "নিজের শেষ মুহূর্তটা যদি এখনই দেখতে পেতাম, তার আগে কোন জিনিসটা সবচেয়ে বেশি বদলে নিতে চাইতাম?",
+      "প্রতিদিন আমি আগে আগে কী পাঠাচ্ছি, যাকে একদিন আমার নিজের হাতের কামাই বলা হবে?",
+      "শাস্তির আয়াত পড়লে কি আমি সেটাকে নিজের জন্য সতর্কবাণী হিসেবে শুনি, নাকি অন্য লোকদের বর্ণনা মনে করি?",
+      "গায়েবের প্রতি আমার বিশ্বাস কি এ সপ্তাহের কোনো সিদ্ধান্তে প্রভাব ফেলে, নাকি সেটা কেবল একটা গল্প হয়ে তোলা থাকে?",
+      "কবরের আযাব থেকে আমি কত ঘন ঘন আল্লাহর আশ্রয় চাই? আর যখন চাই, তখন কি মন থেকে চাই?"
+    ],
+    "lessonEn": "Death is not the same doorway for everyone; what meets a person there follows what he carried to it, so attend now to what you are sending ahead.",
+    "lessonBn": "মৃত্যুর দরজা সবার জন্য এক রকম নয়। সেখানে যা অপেক্ষা করে, তা নির্ভর করে মানুষ সঙ্গে কী নিয়ে যায় তার উপর। তাই এখনই খেয়াল করুন, আগে আপনি কী পাঠাচ্ছেন।"
   }
 };
 
