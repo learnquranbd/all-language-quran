@@ -7923,6 +7923,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:109": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the One-Line Call",
+          "bn": "এক বাক্যের ডাকের পরে"
+        },
+        "p": [
+          {
+            "en": "The verse answers a question that has just been asked. In 21:107 the Prophet ﷺ is named a mercy to the worlds; in 21:108 he is told to put the whole message into a single line: it is only revealed to me that your god is one God, so will you submit? Fa-in tawallaw opens the other branch: but if they turn away. The verb is plural, and the verse itself does not name who turns. What follows is no curse and no threat of the speaker's own making, only two sentences he is told to say.",
+            "bn": "আয়াতটি এমন এক প্রশ্নের জবাব, যা সবে করা হয়েছে। ২১:১০৭ আয়াতে নবী ﷺ-কে বলা হয়েছে বিশ্ববাসীর জন্য রহমত। ২১:১০৮ আয়াতে তাঁকে পুরো বার্তা এক বাক্যে বলতে বলা হয়েছে: আমার প্রতি কেবল এই ওয়াহী আসে যে তোমাদের ইলাহ একজনই, তবে কি তোমরা আত্মসমর্পণ করবে? ফা-ইন তাওয়াল্লাও খুলে দেয় অন্য পথটা: আর যদি তারা মুখ ফিরিয়ে নেয়। ক্রিয়াটি বহুবচন, তবে কারা মুখ ফেরাল আয়াত নিজে তাদের নাম বলে না। এরপর যা আসে তা অভিশাপ নয়, বক্তার নিজের বানানো হুমকিও নয়। কেবল দুটি বাক্য, যা তাঁকে বলতে বলা হয়েছে।"
+          },
+          {
+            "en": "The commentators fill in what was turned from, each in his own words. At-Tabari: if these associators turn their backs on affirming faith, that they have no god but one, and refuse to answer the call. Al-Qurtubi: if they turn away from Islam. Ibn Kathir: if they leave what you called them to. As-Sa'di puts it more inwardly: if they turn away from yielding to the servitude they owe their Lord. At-Tabari then names the people meant, the Prophet's own people of Quraysh, and gives a report from Ibn Jurayj saying the same.",
+            "bn": "কী থেকে মুখ ফেরানো হলো, তাফসীরকারেরা নিজ নিজ ভাষায় তা খুলে বলেন। তাবারী বলেন: এই মুশরিকরা যদি ঈমানের স্বীকৃতি থেকে পিঠ ফিরিয়ে নেয়, অর্থাৎ এই কথা যে তাদের ইলাহ একজন ছাড়া নেই, আর ডাকে সাড়া দিতে অস্বীকার করে। কুরতুবী বলেন: যদি তারা ইসলাম থেকে মুখ ফেরায়। ইবন কাসীর বলেন: আপনি যেদিকে ডেকেছেন, তা যদি তারা ছেড়ে দেয়। সা'দী কথাটা আরও ভেতরের দিক থেকে বলেন: রবের প্রতি যে দাসত্ব তাদের পাওনা, তার কাছে মাথা নোয়ানো থেকে যদি তারা মুখ ফেরায়। এরপর তাবারী জানিয়ে দেন কাদের কথা বলা হচ্ছে: নবী ﷺ-এর নিজের কওম কুরাইশ। ইবন জুরাইজ থেকেও তিনি একই কথার একটি বর্ণনা আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words That Carry the Weight",
+          "bn": "যে দুই শব্দে সব ভার"
+        },
+        "p": [
+          {
+            "en": "Then the first sentence: adhantukum 'ala sawa'. Adhantukum shares its root with adhan, the call that announces. Ibn Kathir, al-Qurtubi, al-Baghawi and as-Sa'di all gloss it with the plainer a'lamtukum, I have informed you; at-Tabari's paraphrase uses the same verb, and al-Muyassar renders it, I have conveyed to you. The weight falls on the two words after it. 'Ala sawa' means evenly, alike, on equal terms, and the Arabic does not say who or what is equal. It can rest on the two sides, on the hearers, or on what the hearers might become.",
+            "bn": "এরপর প্রথম বাক্য: আযানতুকুম আলা সাওয়া। আযানতুকুম শব্দের ধাতু আর আযানের ধাতু একই, যে ডাক ঘোষণা করে। ইবন কাসীর, কুরতুবী, বাগাভী ও সা'দী চারজনই এর ব্যাখ্যা দেন সহজ শব্দ আ'লামতুকুম দিয়ে: আমি তোমাদের জানিয়েছি। তাবারীর ব্যাখ্যাতেও একই ক্রিয়া, আর মুয়াসসার অর্থ করে: আমি তোমাদের কাছে পৌঁছে দিয়েছি। আসল ভার পড়ে পরের দুই শব্দে। আলা সাওয়া মানে সমানভাবে, একইরকমভাবে। কে বা কী সমান, আরবি বাক্য তা বলে না। সমতাটা হতে পারে দুই পক্ষের মধ্যে, শ্রোতাদের মধ্যে, কিংবা শ্রোতারা যা হয়ে উঠতে পারে তার মধ্যে।"
+          },
+          {
+            "en": "So the commentators divide over what was made equal. Three readings come through the commentaries fetched for this verse, and they are set out here without ranking. One hears the sentence as a declaration of open hostility, known to both sides alike. One hears it as full disclosure: everyone was told the same thing, and nothing was kept back from anyone. Al-Baghawi records a third under the words it is said: that the notice came so that you might become equal in faith. Each is taken in turn below, with the names that hold it.",
+            "bn": "তাই কী সমান করা হলো, এ নিয়ে তাফসীরকারদের মত ভিন্ন। এই আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোতে তিনটি পাঠ পাওয়া যায়। এখানে সেগুলো কোনো ক্রম না দিয়ে পাশাপাশি রাখা হলো। এক পাঠে বাক্যটি প্রকাশ্য শত্রুতার ঘোষণা, যা দুই পক্ষই সমানভাবে জানে। আরেক পাঠে এটি পূর্ণ প্রকাশ: সবাইকে একই কথা বলা হয়েছে, কারও কাছে কিছু চেপে রাখা হয়নি। বাগাভী 'বলা হয়' বলে তৃতীয় একটি পাঠও লিখে রাখেন: ঘোষণাটা এসেছিল যেন তোমরা ঈমানে সমান হয়ে যাও। নিচে একে একে প্রতিটি পাঠ আসছে, যাঁরা তা বলেছেন তাঁদের নামসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Break Announced, Not Sprung",
+          "bn": "আচমকা নয়, জানিয়ে দেওয়া বিচ্ছেদ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the first reading. Tell them, he paraphrases, that you and they both know that each side is at war with the other, with no peace and no truce between you. Al-Baghawi has the same: I have informed you of war, and that there is no truce between us. Al-Qurtubi: I have informed you, in plain terms, that you and I are at war, with no peace between us. Ibn Kathir words it as a matching stance and a matching disavowal: I am at war with you as you are at war with me, and free of you as you are free of me.",
+            "bn": "প্রথম পাঠটি তাবারীর। তাঁর ব্যাখ্যায় কথাটা এমন: তাদের জানিয়ে দিন, আপনি এবং তারা দুই পক্ষই জানে যে একে অপরের সঙ্গে যুদ্ধাবস্থায় আছে, মাঝে কোনো সন্ধি নেই, কোনো শান্তিও নেই। বাগাভীও একই কথা বলেন: আমি তোমাদের যুদ্ধের কথা জানিয়েছি, আর জানিয়েছি যে আমাদের মাঝে কোনো সন্ধি নেই। কুরতুবী বলেন: আমি তোমাদের স্পষ্ট করে জানিয়েছি, আমি আর তোমরা যুদ্ধাবস্থায়, আমাদের মাঝে সন্ধি নেই। ইবন কাসীর কথাটা বলেন দুই দিকের সমান অবস্থান আর সমান সম্পর্কচ্ছেদ হিসেবে: তোমরা যেমন আমার সঙ্গে যুদ্ধাবস্থায়, আমিও তেমনি তোমাদের সঙ্গে যুদ্ধাবস্থায়। তোমরা যেমন আমার দায় থেকে মুক্ত, আমিও তেমনি তোমাদের দায় থেকে মুক্ত।"
+          },
+          {
+            "en": "Two verses are brought in to open the phrase. Ibn Kathir sets it beside 10:41, where the Prophet ﷺ is told, if they deny him, to say: for me my deeds and for you yours; you are free of what I do and I of what you do. Then he and al-Qurtubi both cite 8:58, the only other place in the Qur'an where 'ala sawa' occurs: if you fear treachery from a people, throw their covenant back to them on equal terms. Ibn Kathir explains: let your knowledge and theirs that the covenants are cast off be equal, and so it is here.",
+            "bn": "কথাটা বোঝাতে দুটি আয়াত আনা হয়। ইবন কাসীর একে রাখেন ১০:৪১ আয়াতের পাশে। সেখানে নবী ﷺ-কে বলা হয়েছে, তারা অস্বীকার করলে বলুন: আমার আমল আমার, তোমাদের আমল তোমাদের; আমি যা করি তার দায় থেকে তোমরা মুক্ত, তোমরা যা করো তার দায় থেকে আমি মুক্ত। এরপর তিনি ও কুরতুবী দুজনেই আনেন ৮:৫৮ আয়াত। কুরআনে আলা সাওয়া কথাটি আর আছে কেবল সেখানেই: কোনো কওমের কাছ থেকে বিশ্বাসঘাতকতার আশঙ্কা করলে তাদের চুক্তি সমানভাবে তাদের দিকে ছুড়ে দিন। ইবন কাসীরের ব্যাখ্যা: চুক্তি বাতিলের খবর তোমার যেমন জানা থাকবে, তাদেরও তেমনি জানা থাকবে। এখানেও ঠিক তা-ই।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same gloss on 8:58 in his own words: you and they are level, so that neither party holds a binding covenant toward the other. What 'ala sawa' adds, on this reading, is that the break is announced rather than sprung. Al-Baghawi says so directly: a clear warning whose knowledge both sides share alike, so that you may prepare for what is intended for you. In these commentators' reading even a rupture is not left for one side to discover too late.",
+            "bn": "৮:৫৮ আয়াতের একই ব্যাখ্যা কুরতুবী দেন নিজের ভাষায়: আপনি আর তারা সমান অবস্থানে, কোনো পক্ষেরই অন্য পক্ষের প্রতি কোনো বাধ্যতামূলক চুক্তি আর রইল না। এই পাঠে আলা সাওয়া যা যোগ করে তা হলো, বিচ্ছেদটা আচমকা ঘটানো হয়নি, আগে ঘোষণা করা হয়েছে। বাগাভী কথাটা সরাসরি বলেন: এমন এক স্পষ্ট সতর্কবাণী, যার খবর দুই পক্ষই সমানভাবে জানে, যাতে তোমাদের নিয়ে যা স্থির হয়েছে তার জন্য তোমরা প্রস্তুত হতে পারো। এই তাফসীরকারদের পাঠে সম্পর্ক ভেঙে গেলেও এক পক্ষকে অন্ধকারে রাখা হয় না, যাতে পরে গিয়ে টের পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to All, Hidden From None",
+          "bn": "সবাইকে বলা, কারও কাছে গোপন নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a second reading, from az-Zajjaj: I have informed you of what is revealed to me, on an equal footing in knowing it, and I have not shown anyone a thing that I concealed from others. Here 'ala sawa' measures the hearers against one another. No inner circle heard a fuller version, and no one was given a gentler one. On this reading the sentence says nothing about war; it speaks of the messenger's evenness in delivering what was revealed to him.",
+            "bn": "কুরতুবী দ্বিতীয় একটি পাঠ লিখে রাখেন যাজ্জাজ থেকে: আমার প্রতি যা ওয়াহী হয়, তা আমি তোমাদের জানিয়েছি এমনভাবে যে সবার জানা সমান। কাউকে এমন কিছু দেখাইনি, যা অন্যদের কাছে গোপন রেখেছি। এখানে আলা সাওয়া শ্রোতাদের একে অপরের সঙ্গে মেপে দেখে। কোনো ভেতরের দল বেশি শোনেনি, কাউকে নরম করে আলাদা কিছু শোনানো হয়নি। এই পাঠে বাক্যটিতে যুদ্ধের কোনো কথা নেই। কথা হলো, যা ওয়াহী হয়েছে তা পৌঁছে দেওয়ায় রাসূলের সমতা।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar stand close to this. As-Sa'di: I have informed you of the punishment, and my knowledge of it and yours are now equal; so do not say, when it falls on you, there came to us no bringer of good tidings and no warner. That is the very excuse 5:19 anticipates and closes off. Now, he goes on, my knowledge and yours are level, since I have warned you, cautioned you, told you where disbelief ends, and hidden nothing from you.",
+            "bn": "সা'দী ও মুয়াসসার এই পাঠের কাছাকাছি। সা'দী বলেন: আমি তোমাদের শাস্তির কথা জানিয়েছি, এ বিষয়ে আমার জানা আর তোমাদের জানা এখন সমান। কাজেই শাস্তি নেমে এলে বোলো না যে আমাদের কাছে কোনো সুসংবাদদাতা বা সতর্ককারী আসেনি। ঠিক এই অজুহাতটির কথাই ৫:১৯ আয়াত আগে থেকে বলে রেখেছে এবং তার পথ বন্ধ করে দিয়েছে। সা'দী আরও বলেন, এখন আমার জানা আর তোমাদের জানা সমান। কারণ আমি তোমাদের সতর্ক করেছি, সাবধান করেছি, কুফরের পরিণাম জানিয়েছি, আর কিছুই তোমাদের কাছ থেকে লুকাইনি।"
+          },
+          {
+            "en": "Al-Muyassar: I have conveyed to you all what Allah revealed to me, so you and I are equal in knowledge, since I have warned and cautioned you. On this reading the equality removes the plea of ignorance rather than announcing hostility. The third reading stays thin in the sources: al-Baghawi gives it only under it is said, that you might become equal in faith, and it is left here as he leaves it. Between the first two the difference is real, one hearing the end of a relationship, the other a duty fulfilled; the commentators state both, and this article does not choose.",
+            "bn": "মুয়াসসার বলে: আল্লাহ আমার প্রতি যা ওয়াহী করেছেন, তা তোমাদের সবার কাছে পৌঁছে দিয়েছি। আমি তোমাদের সতর্ক ও সাবধান করেছি, তাই জানার দিক থেকে তোমরা আর আমি এখন সমান। এই পাঠে সমতা শত্রুতার ঘোষণা নয়, বরং না-জানার অজুহাত মুছে দেওয়া। তৃতীয় পাঠটির উৎস খুব সামান্য। বাগাভী শুধু 'বলা হয়' বলে এনেছেন যে, যেন তোমরা ঈমানে সমান হয়ে যাও। তিনি যেভাবে রেখেছেন, এখানেও সেভাবেই রইল। প্রথম দুই পাঠের পার্থক্য কিন্তু সত্যিকারের। একটিতে শোনা যায় সম্পর্কের সমাপ্তি, অন্যটিতে দায়িত্ব পালনের পূর্ণতা। তাফসীরকারেরা দুটিই বলেছেন, আর এ লেখা কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Quraysh in Its Hour",
+          "bn": "কুরাইশের প্রতি, সেই সময়ে"
+        },
+        "p": [
+          {
+            "en": "The war reading needs its setting kept with it. At-Tabari states plainly that only the Prophet's own people of Quraysh are meant, and the report he gives from Ibn Jurayj says the same: if they turn away, meaning Quraysh. The sentence is a messenger's reply, given at Allah's command, to the particular people who heard his call to one God and rejected it. It reports where that relationship stood at that time, between those people and him, and it is read correctly only with that setting attached.",
+            "bn": "যুদ্ধের পাঠটি তার প্রেক্ষাপটসহ পড়তে হবে। তাবারী স্পষ্ট বলেন, এখানে উদ্দেশ্য কেবল নবী ﷺ-এর নিজের কওম কুরাইশ। ইবন জুরাইজ থেকে তিনি যে বর্ণনা আনেন, তাতেও একই কথা: তারা যদি মুখ ফেরায়, অর্থাৎ কুরাইশ। বাক্যটি আল্লাহর নির্দেশে একজন রাসূলের জবাব, সেই নির্দিষ্ট লোকদের প্রতি, যারা এক আল্লাহর দিকে তাঁর ডাক শুনেছিল আর তা প্রত্যাখ্যান করেছিল। সেই সময়ে সেই লোকদের সঙ্গে তাঁর সম্পর্ক কোথায় দাঁড়িয়েছিল, বাক্যটি তা-ই জানায়। এই প্রেক্ষাপট সঙ্গে রেখেই একে ঠিকভাবে পড়া যায়।"
+          },
+          {
+            "en": "So it needs saying plainly. The verse describes what the text describes: a notice given by the Prophet ﷺ, at Allah's command, to the Quraysh who turned away from him. It licenses nothing against any living person or community. It is no warrant for anyone today to declare himself at war with neighbours, relatives or fellow citizens who do not share his faith. Even within the verse, the notice is followed at once by an admission of not knowing, and the sura closes with the matter placed in Allah's hands (21:112).",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াতটি কেবল তা-ই বর্ণনা করে, যা এর পাঠে আছে: আল্লাহর নির্দেশে নবী ﷺ-এর দেওয়া এক ঘোষণা, সেই কুরাইশদের প্রতি যারা তাঁর কাছ থেকে মুখ ফিরিয়ে নিয়েছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা দেশের যে মানুষেরা একই ঈমানের নয়, তাদের বিরুদ্ধে নিজেকে যুদ্ধাবস্থায় ঘোষণা করার কোনো সনদ এতে নেই। আয়াতের ভেতরেও ঘোষণার ঠিক পরেই আসে না-জানার স্বীকারোক্তি। আর সূরাটি শেষ হয় বিষয়টি আল্লাহর হাতে সঁপে দিয়ে (২১:১১২)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near or Far, but What",
+          "bn": "কাছে না দূরে, কিন্তু কী"
+        },
+        "p": [
+          {
+            "en": "The second sentence begins wa-in adri. Al-Qurtubi notes that in here is the negative, with the sense of ma: and I do not know. Al-Baghawi glosses it the same way, and at-Tabari's paraphrase reads wa ma adri. The same construction returns two verses on, in 21:111, and Surat al-Jinn carries a near twin of the whole clause: say, I do not know whether what you are promised is near, or whether my Lord will set a long term for it (72:25). The words ma tu'adun, what you are promised, are left open, and the commentators fill them differently.",
+            "bn": "দ্বিতীয় বাক্য শুরু হয় ওয়া-ইন আদরী দিয়ে। কুরতুবী জানান, এখানে ইন না-বাচক, মা-এর অর্থে: আর আমি জানি না। বাগাভীও একইভাবে ব্যাখ্যা করেন, আর তাবারীর ব্যাখ্যায় আছে ওয়া মা আদরী। একই গঠন দুই আয়াত পরে ২১:১১১ আয়াতে আবার আসে। সূরা জিনে পুরো বাক্যাংশের প্রায় জোড়া একটি আয়াত আছে: বলুন, আমি জানি না তোমাদের যার ওয়াদা দেওয়া হয়েছে তা কাছে, নাকি আমার রব এর জন্য দীর্ঘ মেয়াদ ঠিক করবেন (৭২:২৫)। মা তূআদূন, অর্থাৎ যার ওয়াদা দেওয়া হয়েছে, শব্দদুটি খোলা রাখা হয়েছে। তাফসীরকারেরা এর অর্থ ভরেছেন ভিন্ন ভিন্নভাবে।"
+          },
+          {
+            "en": "At-Tabari reads it as the punishment: say, I do not know when the time will come when Allah's punishment, which He promised you, descends on you and He exacts retribution from you, whether its descent is near or far. He adds that the people of interpretation said much the same, and gives one supporting report, from Ibn Jurayj, who answers in a single word: the term. As-Sa'di reads it as the punishment too, and al-Muyassar likewise asks when what you were promised of the punishment will befall you.",
+            "bn": "তাবারী এর অর্থ নেন শাস্তি। তাঁর ব্যাখ্যায়: বলুন, আমি জানি না কখন সেই সময় আসবে, যখন আল্লাহর ওয়াদা করা শাস্তি তোমাদের উপর নামবে আর তিনি তোমাদের থেকে প্রতিশোধ নেবেন। তার নেমে আসা কাছে, না দূরে, আমি জানি না। তিনি যোগ করেন, তাফসীরের আলেমরাও প্রায় একই কথা বলেছেন। সমর্থনে তিনি ইবন জুরাইজের একটি বর্ণনা আনেন, যিনি এক শব্দে জবাব দেন: নির্ধারিত মেয়াদ। সা'দীও এর অর্থ নেন শাস্তি। মুয়াসসারও একইভাবে বলে: তোমাদের যে শাস্তির ওয়াদা দেওয়া হয়েছে, তা কখন তোমাদের উপর নেমে আসবে, আমি জানি না।"
+          },
+          {
+            "en": "Others read it as the Hour. Al-Qurtubi relays from Ibn Abbas that it is the term of the Day of Resurrection, which no one knows, neither a prophet sent nor an angel brought near. Al-Baghawi says simply: the Resurrection. Ibn Kathir's abridged English glosses it as the Day of Resurrection. Al-Qurtubi also records, under it is said, a narrower reading tied to the war sense: I have announced war to you, but I do not know when I will be given leave to fight you. The three are set side by side here, unranked.",
+            "bn": "অন্যরা এর অর্থ নেন কিয়ামত। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন: এ হলো কিয়ামত দিবসের নির্ধারিত সময়, যা কেউ জানে না, প্রেরিত কোনো নবীও না, নৈকট্যপ্রাপ্ত কোনো ফেরেশতাও না। বাগাভী সংক্ষেপে বলেন: কিয়ামত। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একে বলে কিয়ামত দিবস। কুরতুবী 'বলা হয়' বলে যুদ্ধের পাঠের সঙ্গে বাঁধা আরেকটি সরু ব্যাখ্যাও লিখে রাখেন: আমি তোমাদের যুদ্ধের ঘোষণা দিয়েছি, কিন্তু কবে তোমাদের সঙ্গে লড়ার অনুমতি পাব, তা জানি না। তিনটি ব্যাখ্যা এখানে পাশাপাশি রইল, কোনো ক্রম ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain to Come, Its Day Unknown",
+          "bn": "আসা নিশ্চিত, দিনটি অজানা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir keeps two things apart: it will happen without any doubt, but I have no knowledge of its nearness or its farness. Not knowing the time is not doubting the event. As-Sa'di grounds the not-knowing in where the knowledge lives: its knowledge is with Allah, it is in His hand, and nothing of the matter is mine. The messenger who has just said he hid nothing now says, with the same honesty, what was never given to him. Full disclosure and an honest limit sit in one verse, spoken by one voice.",
+            "bn": "ইবন কাসীর দুটি বিষয় আলাদা রাখেন: তা অবশ্যই ঘটবে, তবে কাছে না দূরে, সে জ্ঞান আমার নেই। সময় না জানা মানে ঘটনাটিতে সন্দেহ নয়। সা'দী না-জানার কারণ দেখান জ্ঞানটা কোথায় আছে তা দিয়ে: এর জ্ঞান আল্লাহর কাছে, এটা তাঁরই হাতে, এ ব্যাপারে আমার হাতে কিছুই নেই। যে রাসূল এইমাত্র বললেন যে তিনি কিছুই লুকাননি, তিনিই একই সততায় জানিয়ে দিলেন কোন জ্ঞান তাঁকে কখনো দেওয়া হয়নি। পূর্ণ প্রকাশ আর সৎ সীমারেখা একই আয়াতে, একই কণ্ঠে।"
+          },
+          {
+            "en": "The sura holds both sides of this. It opened with the words their reckoning has drawn near to people, while they turn away in heedlessness (21:1), and here, near its close, the Prophet ﷺ is told to say that he does not know whether what they are promised is near or far. Elsewhere, asked about the Hour, he is told to answer that its knowledge is only with my Lord (7:187). The approach is declared; the date is kept back.",
+            "bn": "সূরাটি নিজেই এ দুই দিক ধরে রেখেছে। শুরু হয়েছিল এই কথায়: মানুষের হিসাবের সময় ঘনিয়ে এসেছে, অথচ তারা গাফলতিতে মুখ ফিরিয়ে আছে (২১:১)। আর এখানে, শেষের কাছাকাছি, নবী ﷺ-কে বলতে বলা হলো যে তাদের যার ওয়াদা দেওয়া হয়েছে তা কাছে না দূরে, তিনি জানেন না। অন্য জায়গায় কিয়ামত সম্পর্কে প্রশ্ন করা হলে তাঁকে জবাব দিতে বলা হয়েছে: এর জ্ঞান কেবল আমার রবের কাছে (৭:১৮৭)। কাছে আসার কথা ঘোষিত, দিনক্ষণ গোপন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying a Message Evenly",
+          "bn": "সমানভাবে পৌঁছে দেওয়ার দায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted attaches a hadith to this verse, and none is offered here. What the verse leaves the reader is a pattern of speech. On az-Zajjaj's and as-Sa'di's reading, the Prophet ﷺ delivered what was revealed whole and alike, with nothing held back from anyone. That evenness is a measure for anyone who passes on something true from the Qur'an: not one version for the people he likes and a softer one for the people he fears, and nothing withheld that the hearer would need in order to answer for himself.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হলো না। আয়াতটি পাঠকের জন্য রেখে যায় কথা বলার একটি ধরন। যাজ্জাজ ও সা'দীর পাঠে নবী ﷺ ওয়াহীর পুরোটা সবার কাছে সমানভাবে পৌঁছে দিয়েছেন, কারও কাছ থেকে কিছু আটকে রাখেননি। কুরআনের কোনো সত্য যিনিই অন্যের কাছে পৌঁছান, এই সমতা তাঁর জন্য মাপকাঠি। পছন্দের লোকদের জন্য এক রকম আর যাদের ভয় পান তাদের জন্য নরম আরেক রকম নয়। শ্রোতার নিজের জবাবদিহির জন্য যা জানা দরকার, তার কিছুই চেপে রাখা চলে না।"
+          },
+          {
+            "en": "The second sentence sets a measure of honesty about limits. He who delivered everything did not pretend to know the date of what he warned of. Whoever today fixes dates for the end, or announces who will be punished and when, claims what he disclaimed. The reader's part is simpler to say than to do: hold the promise as certain and its time as unknown, pass on what you were given without trimming it, and live each day as someone who has been told and cannot say otherwise.",
+            "bn": "দ্বিতীয় বাক্যটি সীমা নিয়ে সততার মাপকাঠি। যিনি সবকিছু পৌঁছে দিলেন, তিনি যে বিষয়ে সতর্ক করেছেন তার দিনক্ষণ জানার ভান করেননি। আজ যে কেউ শেষ সময়ের তারিখ বেঁধে দেয়, কিংবা ঘোষণা করে কে কবে শাস্তি পাবে, সে এমন কিছুর দাবি করে যা তিনি নিজের জন্য অস্বীকার করেছেন। পাঠকের কাজ বলা সহজ, করা কঠিন। ওয়াদাকে নিশ্চিত জানা আর তার সময়কে অজানা মানা। যা পেয়েছেন তা কাটছাঁট না করে পৌঁছে দেওয়া। আর প্রতিটি দিন এমনভাবে কাটানো, যেন আপনাকে জানানো হয়েছে এবং আপনি বলতে পারবেন না যে জানানো হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "21:112": {
     "sections": [
       {

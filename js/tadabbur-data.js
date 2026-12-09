@@ -48773,6 +48773,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for distance from the Fire before you ask for its opposite, and shape your desires now as one who hopes to live inside them forever.",
     "lessonBn": "আগুন থেকে দূরত্ব চান তার বিপরীতটা চাওয়ার আগে, আর নিজের চাওয়াগুলো আজই এমনভাবে গড়ে তুলুন, যেন সেগুলোর ভেতরেই চিরকাল থাকার আশা রাখেন।"
+  },
+  "21:109": {
+    "reflectionEn": "The message has just been put in one line: your god is one God, so will you submit? If they turn away, the Prophet ﷺ is told to say two things. First: I have announced it to you all alike. Nothing was whispered to a few and kept from the rest, so no one can say a warner never came. Second: I do not know whether what you are promised is near or far. The one who delivered everything claims nothing beyond it. Its coming is certain; its time is with Allah. So the verse puts two questions to me. Have I made the truth I carry plain to everyone it concerns? And do I live ready for a promise whose hour I cannot know?",
+    "reflectionBn": "বার্তাটা সবে এক বাক্যে বলা হয়েছে: তোমাদের ইলাহ একজনই, তবে কি তোমরা আত্মসমর্পণ করবে? তারা মুখ ফিরিয়ে নিলে নবী ﷺ-কে দুটি কথা বলতে বলা হলো। প্রথম কথা: আমি তোমাদের সবাইকে সমানভাবে জানিয়ে দিয়েছি। কয়েকজনের কানে চুপিচুপি বলে বাকিদের কাছে কিছু লুকোনো হয়নি। তাই কেউ বলতে পারবে না যে কোনো সতর্ককারী আসেনি। দ্বিতীয় কথা: তোমাদের যার ওয়াদা দেওয়া হয়েছে, তা কাছে না দূরে, আমি জানি না। যিনি সবটুকু পৌঁছে দিলেন, তিনি এর বাইরে কিছুর দাবি করলেন না। ওয়াদা আসবেই, তবে কবে আসবে সে জ্ঞান আল্লাহর কাছে। তাই আয়াতটি আমার সামনে দুটি প্রশ্ন রাখে। যে সত্য আমি বহন করি, যাদের তা জানা দরকার তাদের সবার কাছে কি স্পষ্ট করে বলেছি? আর যে ওয়াদার সময় আমি জানি না, তার জন্য কি প্রস্তুত হয়ে বেঁচে আছি?",
+    "pointsEn": [
+      "Is there a truth I state plainly to some people and keep vague with others, depending on who they are?",
+      "When someone turns away from good counsel I gave, can I leave the matter with Allah without bitterness?",
+      "Do I claim to know more than I do, about the future, about other people's endings, or about when Allah will act?",
+      "Which warning have I treated as far off only because no one could tell me its date?",
+      "If what I have been promised came near tomorrow, what would I wish I had already done?"
+    ],
+    "pointsBn": [
+      "এমন কোনো সত্য কি আছে, যা আমি কারও কাছে সোজাসুজি বলি আর কারও কাছে ঘুরিয়ে বলি, মানুষটা কে তা দেখে?",
+      "আমার দেওয়া ভালো পরামর্শ থেকে কেউ মুখ ফিরিয়ে নিলে আমি কি মনে তিক্ততা না রেখে বিষয়টা আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "ভবিষ্যৎ, অন্যের পরিণতি কিংবা আল্লাহ কবে কী করবেন, এসব বিষয়ে আমি কি যতটুকু জানি তার চেয়ে বেশি জানার দাবি করি?",
+      "কোন সতর্কবাণীকে আমি দূরের ব্যাপার ভেবে রেখেছি, শুধু এ কারণে যে কেউ তার দিন-তারিখ বলে দিতে পারেনি?",
+      "যার ওয়াদা আমাকে দেওয়া হয়েছে, তা যদি কালই কাছে এসে পড়ে, কোন কাজটা আগেভাগে করে রাখলে ভালো হতো বলে মনে হবে?"
+    ],
+    "lessonEn": "Convey the truth you know fully and to everyone alike, claim no knowledge Allah has kept to Himself, and live ready for a promise whose time is unknown.",
+    "lessonBn": "যে সত্য জানেন তা পুরোটা আর সবার কাছে সমানভাবে পৌঁছে দিন, আল্লাহ যে জ্ঞান নিজের কাছে রেখেছেন তার দাবি করবেন না, আর যে ওয়াদার সময় অজানা তার জন্য প্রস্তুত হয়ে থাকুন।"
   }
 };
 
