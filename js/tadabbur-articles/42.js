@@ -607,6 +607,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Had He Willed, One Community",
+          "bn": "তিনি চাইলে একই উম্মত"
+        },
+        "p": [
+          {
+            "en": "Wa law sha'a Allahu la-ja'alahum ummatan wahidatan: and had Allah willed, He would have made them one community. The verse follows straight on from 42:7, which closed on the Day of Gathering with a party in the Garden and a party in the Blaze. Having named the two parties, the passage turns to the will of Allah, to His mercy, and to those left without a protector. Who are they? At-Tabari and al-Muyassar both say His creation, khalqahu; as-Sa'di supplies the word an-nas, people.",
+            "bn": "ওয়া লাও শা-আল্লাহু লাজা'আলাহুম উম্মাতাঁও ওয়াহিদাহ: আল্লাহ চাইলে তাদেরকে একই উম্মত বানিয়ে দিতেন। আয়াতটি এসেছে ঠিক ৪২:৭-এর পরে। সেখানে একত্র হওয়ার দিনের কথা শেষ হয়েছিল দুই দলের কথায়: একদল জান্নাতে, একদল জ্বলন্ত আগুনে। দুই দলের কথা বলার পর এবার আলোচনা ঘুরে যায় আল্লাহর ইচ্ছা, তাঁর রহমত আর অভিভাবকহীন মানুষদের দিকে। 'তাদের' বলতে কারা? তাবারী ও মুয়াসসার দুজনেই বলেন, তাঁর সৃষ্টি, খালকাহু। সা'দী শব্দটা জুড়ে দেন: আন-নাস, মানুষ।"
+          },
+          {
+            "en": "At-Tabari paraphrases the whole conditional. Had Allah wanted to gather His creation upon guidance and set them on one milla, a single way of religion, He would have done so. Then he spells out what the word law leaves unsaid: He did not do that and make them one community, but He admits whom He wills of His servants into His mercy. The particle wa lakin, but, is the hinge of the verse. What comes after it tells the reader what Allah does do, once the unfulfilled condition is set aside.",
+            "bn": "তাবারী পুরো শর্তবাক্যটা নিজের ভাষায় খুলে বলেন। আল্লাহ যদি চাইতেন তাঁর সৃষ্টিকে হেদায়াতের উপর জড়ো করতে, তাদের একটি মিল্লাতের উপর, মানে একই ধর্মপথে রাখতে, তবে তা-ই করতেন। 'লাও' শব্দটা যা অনুচ্চারিত রেখে দেয়, তিনি তারপর সেটাও স্পষ্ট করেন: তিনি তা করেননি, তাদের একই উম্মত বানাননি। বরং নিজের বান্দাদের মধ্য থেকে যাকে চান, তাঁর রহমতে প্রবেশ করান। 'ওয়া লাকিন', অর্থাৎ 'কিন্তু', এই শব্দটাই আয়াতের মোড়। পূরণ না হওয়া শর্তটা সরিয়ে রাখার পর আল্লাহ আসলে কী করেন, সে কথা আসে এর পরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Way, or Either Way",
+          "bn": "এক দিকে, নাকি যেকোনো দিকে"
+        },
+        "p": [
+          {
+            "en": "What would that one community have been? Most of the commentators fetched here answer: one community on guidance. Al-Baghawi brings Ibn 'Abbas: upon one religion. He adds Muqatil: upon the milla of Islam, and Muqatil points to 6:35, had Allah willed, He would have gathered them upon guidance. At-Tabari glosses the phrase as people of one milla, a company gathered on one religion, and his paraphrase makes it a gathering upon guidance. Al-Muyassar says one milla, rightly guided. As-Sa'di says upon guidance, for He is the Able, whom nothing resists.",
+            "bn": "সেই এক উম্মত তাহলে কেমন হতো? এখানে সংগৃহীত তাফসীরগুলোর বেশিরভাগের উত্তর: হেদায়াতের উপর একই উম্মত। বাগাভী আনেন ইবন আব্বাস (রাঃ)-এর কথা: একই দ্বীনের উপর। এরপর মুকাতিলের কথা: ইসলামের মিল্লাতের উপর। মুকাতিল এর সঙ্গে ৬:৩৫ আয়াতের দিকে ইঙ্গিত করেন: আল্লাহ চাইলে তাদের সবাইকে হেদায়াতের উপর একত্র করতেন। তাবারী শব্দটির ব্যাখ্যা দেন এভাবে: একই মিল্লাতের মানুষ, একই দ্বীনে জড়ো হওয়া এক জামাআত। আর তাঁর পুরো ভাষ্যে এই জড়ো হওয়া হেদায়াতের উপরেই। মুয়াসসার বলেন, হেদায়াতপ্রাপ্ত একটি মিল্লাত। সা'দী বলেন, হেদায়াতের উপর, কারণ তিনি এমন ক্ষমতাবান, যাঁকে কোনো কিছুই ঠেকাতে পারে না।"
+          },
+          {
+            "en": "A second reading leaves the direction open. Al-Qurtubi reports ad-Dahhak: people of one religion, either people of misguidance or people of guidance. Ibn Kathir takes the same line in his own words: either all upon guidance or all upon misguidance. But, he goes on, Allah made them differ from one another, guiding whom He wills to the truth and leaving astray whom He wills from it, and His is the wisdom and the conclusive proof, al-hikma wa-l-hujja al-baligha. On this reading the verse does not fix which way the single community would have gone; it holds that either was possible.",
+            "bn": "দ্বিতীয় এক ব্যাখ্যা দিকটা খোলা রাখে। কুরতুবী দাহহাকের কথা উদ্ধৃত করেন: একই দ্বীনের মানুষ, হয় গোমরাহির লোক, নয়তো হেদায়াতের লোক। ইবন কাসীর নিজের ভাষায় একই পথ ধরেন: হয় সবাই হেদায়াতের উপর, নয়তো সবাই গোমরাহির উপর। তবে, তিনি বলে চলেন, আল্লাহ তাদের মধ্যে পার্থক্য রেখেছেন। যাকে চান সত্যের পথ দেখান, আর যাকে চান সত্য থেকে বিপথে রাখেন। হিকমত তাঁরই, চূড়ান্ত প্রমাণও তাঁরই: আল-হিকমাহ ওয়াল-হুজ্জাতুল বালিগাহ। এই ব্যাখ্যায় আয়াত ঠিক করে দেয় না সেই এক উম্মত কোন দিকে যেত। শুধু এটুকু বলে, দুটোই সম্ভব ছিল।"
+          },
+          {
+            "en": "Both readings stand in the sources, and this article leaves them side by side. They differ on what the single community would have been; both take as given what the verse states, that it lay within His will. Each commentator who gives a reason gives it in terms of Allah: at-Tabari of what Allah wanted, as-Sa'di of His power, Ibn Kathir of His wisdom and conclusive proof. The question stays there, in their words. This page takes no side in the theologians' long debates over will and decree.",
+            "bn": "দুটি ব্যাখ্যাই সূত্রে আছে, আর এই লেখা দুটিকে পাশাপাশি রেখে দেয়। মতভেদটা শুধু এ নিয়ে যে সেই এক উম্মত কেমন হতো। আয়াত যা বলেছে, অর্থাৎ বিষয়টা আল্লাহর ইচ্ছার ভেতরেই ছিল, তা দুই পক্ষই মেনে নেয়। যে তাফসীরকার কারণ দেখিয়েছেন, তিনি কারণ খুঁজেছেন আল্লাহর মধ্যেই। তাবারী বলেন আল্লাহ কী চেয়েছেন, সা'দী বলেন তাঁর ক্ষমতার কথা, ইবন কাসীর তাঁর হিকমত আর চূড়ান্ত প্রমাণের কথা। প্রশ্নটা তাই তাঁদের কথাতেই থেমে থাকে। ইচ্ছা আর তাকদীর নিয়ে ধর্মতাত্ত্বিকদের দীর্ঘ বিতর্কে এই লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Into His Mercy",
+          "bn": "তাঁর রহমতের ভেতরে প্রবেশ"
+        },
+        "p": [
+          {
+            "en": "Wa lakin yudkhilu man yasha'u fi rahmatih: but He admits whom He wills into His mercy. The verb means to cause to enter, so the mercy is pictured as a place someone is brought into. What is that mercy? Al-Qurtubi reports Anas ibn Malik: into Islam. Al-Baghawi glosses it the same way: into the religion of Islam. At-Tabari explains how the entry happens. Allah admits a servant into His mercy by granting him tawfiq, success, to enter His religion, the religion with which He sent His Prophet Muhammad ﷺ.",
+            "bn": "ওয়া লাকিন ইউদখিলু মাঁই ইয়াশাউ ফী রাহমাতিহ: কিন্তু তিনি যাকে চান, তাঁর রহমতে প্রবেশ করান। ক্রিয়াটির অর্থ ভেতরে ঢোকানো। তাই রহমত এখানে যেন এমন এক জায়গা, যার ভেতরে তিনি কাউকে টেনে নেন। কী সেই রহমত? কুরতুবী আনাস ইবন মালিক (রাঃ)-এর কথা উদ্ধৃত করেন: ইসলামে। বাগাভীর ব্যাখ্যাও তা-ই: ইসলাম ধর্মে। প্রবেশটা কীভাবে ঘটে, তাবারী তা বলেন। আল্লাহ বান্দাকে তাঁর দ্বীনে প্রবেশের তাওফীক দেন, যে দ্বীন দিয়ে তিনি তাঁর নবী মুহাম্মাদ ﷺ-কে পাঠিয়েছেন। এভাবেই তাকে নিজের রহমতে প্রবেশ করান।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di phrase the clause around His purpose: but He willed, they write, to admit into His mercy whom He wills of khawass khalqihi, the elect of His creation. Khawass are those singled out from the rest. The glosses sit easily together. Anas ibn Malik, al-Baghawi and at-Tabari name what the mercy is, Islam; al-Muyassar and as-Sa'di name those to whom it is given. Neither of the last two draws up a list of who the elect are, and the verse itself names no one.",
+            "bn": "মুয়াসসার ও সা'দী বাক্যটা সাজান আল্লাহর অভিপ্রায় ঘিরে: কিন্তু তিনি চেয়েছেন, তাঁর সৃষ্টির খাওয়াস, অর্থাৎ বিশেষভাবে বাছাই করা বান্দাদের মধ্য থেকে যাকে চান, নিজের রহমতে প্রবেশ করাতে। খাওয়াস মানে যাদের বাকিদের থেকে আলাদা করে বেছে নেওয়া হয়েছে। ব্যাখ্যাগুলো একে অপরের সঙ্গে সহজেই মিলে যায়। আনাস ইবন মালিক (রাঃ), বাগাভী ও তাবারী বলেন রহমতটা কী: ইসলাম। মুয়াসসার ও সা'দী বলেন রহমত কাদের দেওয়া হয়। বাছাই করা সেই মানুষেরা কারা, তার কোনো তালিকা শেষের দুজনের কেউ দেননি। আয়াতও কারও নাম নেয় না।"
+          },
+          {
+            "en": "Five verses on, 42:13 sets a related pair side by side: Allah chooses for Himself whom He wills, and guides to Himself whoever turns back to Him. The article on that verse follows how its commentators join the two halves. Here it is enough to see that the surah's own words keep His choosing and the servant's turning in a single sentence, and a reader of 42:8 does well to keep that sentence in view.",
+            "bn": "পাঁচ আয়াত পরে ৪২:১৩ কাছাকাছি দুটি কথা পাশাপাশি রাখে: আল্লাহ যাকে চান নিজের জন্য বেছে নেন, আর যে তাঁর দিকে ফিরে আসে, তাকে নিজের দিকে পথ দেখান। সেই আয়াতের আলোচনায় দেখা যায়, তাফসীরকারেরা দুই অংশকে কীভাবে মেলান। এখানে শুধু এটুকু লক্ষ করাই যথেষ্ট: সূরার নিজের ভাষাতেই আল্লাহর বেছে নেওয়া আর বান্দার ফিরে আসা একই বাক্যে জায়গা পেয়েছে। ৪২:৮ পড়ার সময় সেই বাক্যটা মনে রাখা ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words to Ease a Grief",
+          "bn": "দুশ্চিন্তা হালকা করার কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the verse a setting in the Prophet's own life. This was said to the Messenger of Allah ﷺ, he writes, as tasliya, consolation, for the grief that reached him when his people turned their backs on him. It was also a command to stop bringing distress on himself because some of them had turned away and not answered the truth he called them to. And it told him that the affairs of Allah's servants are in His hand: He guides to the truth whom He wills and leaves astray whom He wants, He and not the Prophet ﷺ, nor anyone besides.",
+            "bn": "তাবারী আয়াতটিকে নবীজির ﷺ নিজের জীবনের প্রেক্ষাপটে রাখেন। তিনি লেখেন, কথাটা রাসূলুল্লাহ ﷺ-কে বলা হয়েছিল তাসলিয়া হিসেবে, অর্থাৎ সান্ত্বনা দিতে। নিজের কওম মুখ ফিরিয়ে নেওয়ায় যে দুশ্চিন্তা তাঁকে ঘিরে ধরত, এ ছিল তারই সান্ত্বনা। সঙ্গে ছিল একটি নির্দেশ: তাদের কেউ কেউ পিঠ ফিরিয়ে চলে গেছে, তিনি যে সত্যের দিকে ডেকেছেন তাতে সাড়া দেয়নি, সেজন্য নিজেকে কষ্টে ফেলা ছেড়ে দিতে হবে। আর তাঁকে জানিয়ে দেওয়া হলো, বান্দাদের সব বিষয় আল্লাহরই হাতে। যাকে চান তিনিই সত্যের পথ দেখান, যাকে চান তিনিই বিপথে রাখেন। নবী ﷺ নন, অন্য কেউও নন।"
+          },
+          {
+            "en": "The verse before already said something close. 42:6 speaks of those who take protectors other than Him, and tells the Prophet ﷺ: you are not over them a guardian. At-Tabari does not cite it, but his consolation sits well beside it. Notice also what his command is and is not. The Prophet ﷺ is told to stop bringing distress on himself over those who turned away. He is not told to stop calling, and 42:7 has only just restated the task: to warn the Mother of Towns and those around it.",
+            "bn": "এর আগের আয়াতেও কাছাকাছি একটা কথা এসেছে। ৪২:৬ তাদের কথা বলে, যারা আল্লাহকে ছেড়ে অন্যদের অভিভাবক বানায়। আর নবী ﷺ-কে বলে: তুমি তাদের উপর দায়িত্বপ্রাপ্ত নও। তাবারী আয়াতটি উল্লেখ করেননি, তবে তাঁর সান্ত্বনার ব্যাখ্যা এর পাশে বেশ মানিয়ে যায়। তাঁর বলা নির্দেশটা কী, আর কী নয়, তাও খেয়াল করার মতো। মুখ ফিরিয়ে নেওয়া লোকদের জন্য নিজেকে কষ্ট দেওয়া বন্ধ করতে নবী ﷺ-কে বলা হয়েছে। ডাকা বন্ধ করতে বলা হয়নি। সেই কাজের কথা তো ৪২:৭ এইমাত্র আবার মনে করিয়ে দিয়েছে: উম্মুল কুরা আর তার চারপাশের মানুষদের সতর্ক করা।"
+          },
+          {
+            "en": "For anyone who calls others to the good, this reading carries a mercy of its own. A parent, a teacher or a friend who has spoken and not been heard can carry the refusal as though it were a verdict on themselves, or let the hurt turn into harshness. The verse, read at-Tabari's way, lifts that weight without lowering the call. The hearts belong to Allah. The caller's part is to speak well, to keep speaking, and to leave the rest where it already lies.",
+            "bn": "যিনি অন্যদের ভালোর দিকে ডাকেন, তাঁর জন্য এই ব্যাখ্যায় আলাদা এক রহমত আছে। মা-বাবা, শিক্ষক কিংবা বন্ধু কথা বললেন, অথচ কেউ শুনল না। তখন সেই প্রত্যাখ্যানকে নিজের বিরুদ্ধে রায় ভেবে বয়ে বেড়ানো সহজ। কেউ আবার সেই কষ্টকে রূঢ়তায় বদলে যেতে দেয়। তাবারীর মতো করে পড়লে আয়াতটি সেই বোঝা নামিয়ে দেয়, অথচ ডাকটাকে একটুও খাটো করে না। অন্তরগুলো আল্লাহর। যে ডাকে তার কাজ সুন্দর করে বলা, বলে যাওয়া, আর বাকিটা যেখানে আছে সেখানেই ছেড়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Wrongdoers",
+          "bn": "যালিম বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Wa-z-zalimuna ma lahum min waliyyin wa la nasir: and the wrongdoers have neither protector nor helper. Who are the wrongdoers here? At-Tabari says the disbelievers in Allah, and al-Baghawi, more briefly, the disbelievers. Al-Muyassar names the wrong: those who wronged themselves by shirk, associating partners with Allah. As-Sa'di describes them by what they lack. They are those not fit for any good, la yaslahuna li-salih, and so they are deprived of the mercy the first half of the verse spoke of.",
+            "bn": "ওয়াযযালিমূনা মা লাহুম মিঁও ওয়ালিয়্যিঁও ওয়ালা নাসীর: আর যালিমদের নেই কোনো অভিভাবক, নেই কোনো সাহায্যকারী। এখানে যালিম কারা? তাবারী বলেন, যারা আল্লাহকে অস্বীকার করে। বাগাভী আরও সংক্ষেপে বলেন, কাফিররা। মুয়াসসার জুলুমটার নাম বলে দেন: যারা আল্লাহর সঙ্গে শরিক বানিয়ে, অর্থাৎ শিরক করে, নিজেদের উপর জুলুম করেছে। সা'দী তাদের চেনান তাদের অভাব দিয়ে। তারা এমন লোক, যারা কোনো ভালোর উপযুক্ত নয়, লা ইয়াসলুহূনা লিসালিহ। তাই আয়াতের প্রথম অংশে যে রহমতের কথা এসেছে, তা থেকে তারা বঞ্চিত।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on the grammar. Az-zalimuna is in the nominative as the subject of a new sentence, and its predicate is the clause ma lahum min waliyyin wa la nasir. The second noun, nasir, is in the genitive because it follows the wording of the first, which min governs. Wa la nasirun in the nominative, he says, would also be allowed, following the position of the first noun rather than its wording, since min here is an extra particle. He offers this as grammar and draws no change of meaning from it.",
+            "bn": "কুরতুবী এখানে ব্যাকরণের একটি কথা যোগ করেন। আয-যালিমূনা পেশযুক্ত, কারণ শব্দটি নতুন বাক্যের উদ্দেশ্য, আর এর বিধেয় হলো 'মা লাহুম মিন ওয়ালিয়্যিন ওয়ালা নাসীর' অংশটি। পরের শব্দ নাসীর যেরযুক্ত, কারণ তা প্রথম শব্দ ওয়ালীর বাহ্যিক রূপের অনুসরণ করে, আর ওয়ালীর আগে আছে 'মিন'। তিনি বলেন, 'ওয়ালা নাসীরুন', মানে পেশ দিয়ে পড়াও বৈধ। তখন শব্দটি ওয়ালীর বাহ্যিক রূপ নয়, বাক্যে তার আসল অবস্থান অনুসরণ করবে, কারণ এখানে 'মিন' অতিরিক্ত অব্যয়। কথাটা তিনি ব্যাকরণ হিসেবেই বলেন, অর্থে কোনো বদল টানেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Friend Nor Rescuer",
+          "bn": "না বন্ধু, না উদ্ধারকারী"
+        },
+        "p": [
+          {
+            "en": "The verse uses two words, wali and nasir, and the commentators give each its own work. At-Tabari: they have no wali to take charge of them on the Day of Resurrection, and no nasir to help them against Allah's punishment when He punishes them, to rescue them from His torment and take redress for them. Al-Muyassar keeps close to at-Tabari's first half: no wali to manage their affairs on the Day of Resurrection, and no nasir to help them against Allah's punishment.",
+            "bn": "আয়াতে দুটি শব্দ আছে, ওয়ালী আর নাসীর। তাফসীরকারেরা প্রতিটিকে আলাদা কাজ দেন। তাবারী বলেন, কিয়ামতের দিন তাদের দায়িত্ব নেওয়ার মতো কোনো ওয়ালী থাকবে না। আল্লাহ যখন শাস্তি দেবেন, তখন সেই শাস্তির বিরুদ্ধে তাদের সাহায্য করার, তাঁর আযাব থেকে উদ্ধার করার আর তাদের হয়ে বদলা নেওয়ার মতো কোনো নাসীরও থাকবে না। মুয়াসসার তাবারীর প্রথম অংশের কাছাকাছি থাকেন: কিয়ামতের দিন তাদের বিষয়াদি সামলানোর কোনো ওয়ালী নেই, আর আল্লাহর শাস্তির বিরুদ্ধে সাহায্য করার কোনো নাসীরও নেই।"
+          },
+          {
+            "en": "As-Sa'di draws the line between the two words most sharply. Besides Allah, they have no wali to take charge of them and so bring them what they love, and no nasir to ward off from them what they dread. In his reading one word brings good in and the other keeps harm out. Al-Baghawi places both on the side of the punishment: no protector to repel the torment from them, and no helper to keep them from the Fire.",
+            "bn": "দুই শব্দের পার্থক্য সবচেয়ে স্পষ্ট করে টানেন সা'দী। আল্লাহ ছাড়া তাদের এমন কোনো ওয়ালী নেই, যে তাদের দায়িত্ব নিয়ে প্রিয় জিনিস এনে দেবে। এমন কোনো নাসীরও নেই, যে অপ্রিয় জিনিস তাদের থেকে ঠেকিয়ে রাখবে। তাঁর ব্যাখ্যায় একটি শব্দ কল্যাণ টেনে আনে, অন্যটি ক্ষতি দূরে রাখে। বাগাভী দুটিকেই রাখেন শাস্তির দিকে: আযাব হটানোর মতো কোনো অভিভাবক নেই, আগুন থেকে আটকে রাখার মতো কোনো সাহায্যকারীও নেই।"
+          },
+          {
+            "en": "The next verse takes up the same word. 42:9 asks: or have they taken protectors besides Him? Then it answers: Allah, He is the Protector, al-Wali, and He gives life to the dead, and He has power over all things. 42:6 had already spoken of those who take protectors other than Him. Read together, the three verses turn on a single word: the protectors people take, the protector the wrongdoers lack, and the Protector that Allah is.",
+            "bn": "পরের আয়াত একই শব্দ আবার তুলে আনে। ৪২:৯ প্রশ্ন করে: তারা কি আল্লাহকে ছেড়ে অন্যদের অভিভাবক বানিয়ে নিয়েছে? তারপর নিজেই উত্তর দেয়: আল্লাহই অভিভাবক, আল-ওয়ালী। তিনিই মৃতকে জীবিত করেন, আর তিনি সব কিছুর উপর ক্ষমতাবান। ৪২:৬ আগেই বলেছিল তাদের কথা, যারা তাঁকে ছেড়ে অন্যদের অভিভাবক বানায়। পাশাপাশি পড়লে তিনটি আয়াত একটি শব্দকে ঘিরেই ঘোরে: মানুষ যাদের অভিভাবক বানায়, যালিমদের যে অভিভাবক নেই, আর আল্লাহ, যিনি নিজেই অভিভাবক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named, but Not Leaned On",
+          "bn": "নাম আছে, ভর নেই"
+        },
+        "p": [
+          {
+            "en": "Two narrations sit near this verse in the commentaries, and neither can bear weight here. Ibn Kathir relays from at-Tabari, with its chain, a report from Ibn Hujayra, who said only that it had reached him. It concerns Musa (AS), a question he put to his Lord about the admission of creation to Paradise, and the answer he was given. The at-Tabari text fetched for this verse does not carry it. The report rests on nothing more than 'it reached him', no grading is given for it, and so it is only mentioned; nothing here is built on it.",
+            "bn": "তাফসীরগুলোতে এই আয়াতের কাছাকাছি দুটি বর্ণনা আছে, কিন্তু এখানে কোনোটির উপরই ভর দেওয়া যায় না। ইবন কাসীর তাবারী থেকে সনদসহ ইবন হুজায়রার একটি বর্ণনা আনেন। ইবন হুজায়রা শুধু বলেছেন, কথাটা তাঁর কাছে পৌঁছেছে। বর্ণনাটি মূসা (আঃ)-কে নিয়ে: সৃষ্টির জান্নাতে প্রবেশ বিষয়ে তিনি রবের কাছে একটি প্রশ্ন রেখেছিলেন, আর তার উত্তর পেয়েছিলেন। এই আয়াতের জন্য সংগৃহীত তাবারীর পাঠে বর্ণনাটি নেই। 'তাঁর কাছে পৌঁছেছে', এর বেশি কোনো ভিত্তি এর নেই, কোনো মানও দেওয়া হয়নি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছুই দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir's English text, in material grouped with the verse before, brings a report that Imam Ahmad recorded from Abu Nadra. It tells of a Companion named Abu 'Abdullah whose friends found him weeping over a saying on the decree that he had heard. It is relayed from Ahmad alone, with no grading in the text, so it too is only named. No tafsir fetched for 42:8 attaches a sound hadith to this verse. The narration of the two books, which does bear on the decree, was told in full with 42:7 and is not repeated here.",
+            "bn": "আগের আয়াতের সঙ্গে জোড়া ইবন কাসীরের ইংরেজি পাঠে আরেকটি বর্ণনা আছে, যা ইমাম আহমাদ আবু নাদরা থেকে বর্ণনা করেছেন। এতে আবু আবদুল্লাহ (রাঃ) নামে একজন সাহাবীর কথা আছে। বন্ধুরা এসে দেখেন, তিনি কাঁদছেন। কান্নার কারণ তাকদীর বিষয়ে তাঁর শোনা একটি কথা। বর্ণনাটি শুধু আহমাদ থেকে আনা, পাঠে এর কোনো মান বলা হয়নি। তাই এটিরও শুধু নাম নেওয়া হলো। ৪২:৮-এর জন্য সংগৃহীত কোনো তাফসীর এই আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়েনি। দুই কিতাবের বর্ণনাটি তাকদীরের সঙ্গে সম্পর্কিত, তবে তা ৪২:৭-এর আলোচনায় পুরোপুরি এসেছে, এখানে আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Label Is the Verse's",
+          "bn": "নামটা আয়াতের, আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the wrongdoers as the text describes them, people the commentators identify as the disbelievers, those who wronged themselves by shirk, those deprived of mercy. It describes, and it licenses nothing against any living person or community. It hands no reader a list, and gives no one the right to declare another person outside Allah's mercy. The label belongs to the verse, and the judgement to Allah on the Day of Gathering, not to us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যালিমদের বর্ণনা দেয় ঠিক ততটুকু, যতটুকু পাঠে আছে। তাফসীরকারেরা তাদের চিনিয়েছেন কাফির হিসেবে, শিরক করে নিজের উপর জুলুমকারী হিসেবে, রহমত থেকে বঞ্চিত মানুষ হিসেবে। আয়াত শুধু বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো পাঠকের হাতে এটি তালিকা তুলে দেয় না। অন্য কাউকে আল্লাহর রহমতের বাইরে ঘোষণা করার অধিকারও কাউকে দেয় না। নামটা আয়াতের, আর বিচার একত্র হওয়ার দিনে আল্লাহর। আমাদের নয়।"
+          },
+          {
+            "en": "What, then, does the verse leave its reader? A prayer, first: to ask to be brought into His mercy, since the verse makes entry His to grant. A reliance, second: to take Allah as protector, as 42:9 says He is, rather than the protectors others take. And a release: to leave other people's guidance where at-Tabari placed it, in Allah's hand, while still calling to the truth, the task 42:7 had just restated. The verse opened on what Allah did not will; its neighbour answers with who He is, al-Wali.",
+            "bn": "তাহলে আয়াতটি পাঠকের হাতে কী রেখে যায়? প্রথমত একটি দোয়া: তাঁর রহমতে প্রবেশ চাওয়া, কারণ আয়াত বলছে প্রবেশ করানো তাঁরই কাজ। দ্বিতীয়ত একটি ভরসা: অন্যরা যাদের অভিভাবক বানায় তাদের নয়, আল্লাহকেই অভিভাবক মানা, যেমন ৪২:৯ বলছে তিনিই অভিভাবক। আর একটি মুক্তি: অন্যদের হেদায়াত সেখানেই রেখে দেওয়া, যেখানে তাবারী রেখেছেন, আল্লাহর হাতে। তবু সত্যের দিকে ডাকা থামবে না, সেই কাজের কথা তো ৪২:৭ এইমাত্র আবার মনে করিয়ে দিয়েছে। আয়াত শুরু হয়েছিল আল্লাহ যা চাননি তা দিয়ে। পাশের আয়াত জবাব দেয় তিনি কে, তা বলে: আল-ওয়ালী।"
+          }
+        ]
+      }
+    ]
+  },
   "42:11": {
     "sections": [
       {

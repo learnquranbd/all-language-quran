@@ -53329,6 +53329,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep doing what is right with patience, whether or not you live to see where it leads; the promise is Allah's, and so are its timing and its fulfilment.",
     "lessonBn": "ফল নিজের চোখে দেখে যান বা না যান, ধৈর্য ধরে সঠিক কাজ চালিয়ে যান। ওয়াদা আল্লাহর, আর তা পূরণের সময় ও পদ্ধতিও তাঁরই হাতে।"
+  },
+  "42:8": {
+    "reflectionEn": "Anyone who calls others to the good knows the ache of a door that stays shut. This verse speaks into that ache. Had Allah willed, He would have made all people one community. He did not; instead He brings whom He wills into His mercy. The guiding is His, not the caller's, so the weight of every refusal does not rest on the one who calls. Then comes a sobering line: the wrongdoers have no protector and no helper. None of us stands outside the verse, sorting other people into it. The question it leaves is my own. Am I asking to be brought into that mercy, and am I leaving other hearts to the One who holds them?",
+    "reflectionBn": "যে মানুষ অন্যকে ভালোর দিকে ডাকে, বন্ধ দরজার কষ্ট সে ভালো করেই চেনে। এই আয়াত ঠিক সেই কষ্টের জায়গায় কথা বলে। আল্লাহ চাইলে সব মানুষকে একই উম্মত বানিয়ে দিতেন। তিনি তা করেননি। বরং যাকে চান, নিজের রহমতের ভেতরে টেনে নেন। হেদায়াত তাঁর হাতে, যে ডাকে তার হাতে নয়। তাই প্রতিটি প্রত্যাখ্যানের বোঝা দাওয়াতদাতার কাঁধে চাপে না। এরপর আসে গম্ভীর এক বাক্য: যালিমদের কোনো অভিভাবক নেই, কোনো সাহায্যকারীও নেই। আমরা কেউ আয়াতের বাইরে দাঁড়িয়ে অন্যদের এর ভেতরে সাজিয়ে রাখার অধিকার রাখি না। প্রশ্নটা তাই আমার নিজের। আমি কি সেই রহমতে ঢোকার জন্য তাঁর কাছে চাইছি? আর অন্যদের অন্তর কি তাঁর হাতেই ছেড়ে দিচ্ছি, যিনি সেগুলোর মালিক?",
+    "pointsEn": [
+      "When someone I care about turns away from what I call them to, do I carry it as if their guidance were my job alone?",
+      "Do I ask Allah to bring me into His mercy, or do I take it for granted that I am already inside it?",
+      "Where have I been quick to count another person among the wrongdoers, when the verse gave me no such list?",
+      "Whom, besides Allah, am I counting on to protect me or help me, and what would that reliance be worth on the Day?",
+      "How can I keep calling to the good with patience while leaving the outcome with Allah?"
+    ],
+    "pointsBn": [
+      "প্রিয় কেউ যখন আমার ডাক থেকে মুখ ফিরিয়ে নেয়, আমি কি তা এমনভাবে বয়ে বেড়াই, যেন তার হেদায়াত একা আমারই দায়িত্ব?",
+      "আমি কি আল্লাহর কাছে তাঁর রহমতে প্রবেশ চাই, নাকি ধরে নিয়েছি যে আমি তো আগে থেকেই ভেতরে আছি?",
+      "কোথায় আমি তাড়াহুড়া করে অন্য কাউকে যালিমদের দলে গুনে ফেলেছি, অথচ আয়াত আমার হাতে এমন কোনো তালিকা দেয়নি?",
+      "আল্লাহ ছাড়া আর কার উপর আমি ভরসা করে আছি যে সে আমাকে রক্ষা করবে বা সাহায্য করবে? সেই দিনে এমন ভরসার দাম কতটুকু?",
+      "ফলাফল আল্লাহর হাতে ছেড়ে দিয়ে ধৈর্যের সঙ্গে ভালোর দিকে ডাকতে থাকা আমার পক্ষে কীভাবে সম্ভব?"
+    ],
+    "lessonEn": "Call others to the good and leave their hearts to Allah, ask Him to bring you into His mercy, and seek no protector or helper besides Him.",
+    "lessonBn": "মানুষকে ভালোর দিকে ডাকুন, তাদের অন্তর আল্লাহর হাতে ছেড়ে দিন, তাঁর রহমতে প্রবেশের জন্য তাঁর কাছেই চান, আর তিনি ছাড়া অন্য কোনো অভিভাবক বা সাহায্যকারী খুঁজবেন না।"
   }
 };
 
