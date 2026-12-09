@@ -3243,6 +3243,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "Warned Through Revelation Alone",
+          "bn": "সতর্কবাণীর একটিই পথ"
+        },
+        "p": [
+          {
+            "en": "Qul innama undhirukum bi-l-wahy, wa la yasma'u s-summu d-du'a'a idha ma yundharun: say, I only warn you by revelation; but the deaf do not hear the call when they are warned. In Arabic it is 11 words, in two halves. The first is a command to the Prophet ﷺ to define his own warning. The second turns from the speaker to the listeners and names what goes wrong on their side. Between the halves sits the whole difficulty of calling people to the truth: a true message, and an ear that will not take it in.",
+            "bn": "কুল ইন্নামা উনযিরুকুম বিল-ওয়াহয়ি, ওয়া লা ইয়াসমাউস সুম্মুদ দুআআ ইযা মা ইউনযারূন: বলো, আমি তো তোমাদের সতর্ক করি কেবল ওয়াহী দিয়ে; কিন্তু বধিররা ডাক শোনে না, যখন তাদের সতর্ক করা হয়। আরবিতে মাত্র ১১টি শব্দ, দুই ভাগে। প্রথম ভাগে নবী ﷺ-কে আদেশ করা হচ্ছে, নিজের সতর্কবাণীর পরিচয় তিনি নিজেই দেবেন। দ্বিতীয় ভাগে কথা ঘুরে যায় বক্তা থেকে শ্রোতার দিকে, আর জানিয়ে দেয় গোলমালটা কোথায়, শ্রোতার দিকে। এ দুই ভাগের মাঝখানেই দাওয়াতের পুরো সমস্যাটা ধরা আছে। বার্তা সত্য, অথচ কান তা ভেতরে নিতে রাজি নয়।"
+          },
+          {
+            "en": "At-Tabari places the verse inside the argument the surah has been building. Allah tells His Prophet: say, O Muhammad, to these people who said let him bring us a sign as the former ones were sent, the demand recorded in 21:5. The answer offers no sign on demand. It names what he already brings: I warn you, O people, by the revelation of Allah which He reveals to me from Himself, and through it I make you fear His might. The proof they asked for is replaced by the warning they already had.",
+            "bn": "তাবারী আয়াতটিকে বসান সেই বিতর্কের ভেতরে, যা সূরাটি ধাপে ধাপে গড়ে তুলছে। আল্লাহ তাঁর নবীকে বলছেন: হে মুহাম্মাদ, যারা বলেছিল, আগের রাসূলদের যেমন পাঠানো হয়েছিল তেমন কোনো নিদর্শন সে আমাদের এনে দিক, তাদের বলে দাও। এই দাবির কথা আছে ২১:৫ আয়াতে। জবাবে কোনো ফরমায়েশি নিদর্শন দেওয়া হয় না। বলা হয়, তিনি যা নিয়ে এসেছেন সেটাই: হে লোকেরা, আমি তোমাদের সতর্ক করি আল্লাহর সেই ওয়াহী দিয়ে, যা তিনি নিজের কাছ থেকে আমার কাছে পাঠান, আর তা দিয়েই তোমাদের তাঁর পাকড়াওয়ের ভয় দেখাই। তারা যে প্রমাণ চেয়েছিল, তার জায়গায় দাঁড়ায় সেই সতর্কবাণী, যা তাদের হাতে আগে থেকেই ছিল।"
+          },
+          {
+            "en": "What revelation means here, the sources answer in a word. At-Tabari relays from Qatada: by this Qur'an. Al-Qurtubi and al-Baghawi gloss the clause the same way: I make you fear, I caution you, with the Qur'an. Al-Muyassar phrases it as a restriction: I make you fear the punishment only by a revelation from Allah, and that is the Qur'an. The particle innama, only, carries the weight. The warning has a single channel, and it is the book these listeners were already hearing recited.",
+            "bn": "এখানে ওয়াহী বলতে কী বোঝানো হয়েছে, তাফসীরগুলো তার জবাব দেয় এক কথায়। তাবারী কাতাদা থেকে আনেন: অর্থাৎ এই কুরআন দিয়ে। কুরতুবী ও বাগাভীও একই ব্যাখ্যা দেন: আমি তোমাদের ভয় দেখাই, সাবধান করি কুরআন দিয়ে। মুয়াসসার কথাটা বলেন সীমা টেনে: আল্লাহর কাছ থেকে আসা ওয়াহী ছাড়া অন্য কিছু দিয়ে আমি তোমাদের আযাবের ভয় দেখাই না, আর সে ওয়াহী হলো কুরআন। ভারটা বহন করছে ইন্নামা শব্দটি, যার মানে কেবল। সতর্কবাণী আসার পথ একটাই। আর সেটা সেই কিতাব, যার তিলাওয়াত এ শ্রোতারা আগে থেকেই শুনে আসছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Messenger With No Treasuries",
+          "bn": "যাঁর হাতে কোনো ভান্ডার নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the command as addressed through the Prophet ﷺ to all people, and he spells out what innama shuts out. I am only a messenger, he paraphrases: I bring you nothing from myself, I do not hold the treasuries of Allah, I do not know the unseen, and I do not say that I am an angel. I only warn you with what Allah has revealed to me. His wording echoes the Qur'an's own language elsewhere, though he cites no verse for it.",
+            "bn": "সা'দীর মতে আদেশটি নবী ﷺ-এর মাধ্যমে সব মানুষের উদ্দেশে, আর ইন্নামা শব্দটি কোন কোন দাবি বাদ দিয়ে দেয়, তিনি তা খুলে বলেন। তাঁর ভাষায় নবী যেন বলছেন: আমি কেবল একজন রাসূল। নিজের পক্ষ থেকে তোমাদের কাছে কিছু আনি না। আল্লাহর ভান্ডার আমার কাছে নেই, গায়েবও আমি জানি না, আর নিজেকে ফেরেশতাও দাবি করি না। আল্লাহ আমার কাছে যা ওয়াহী করেছেন, শুধু তা দিয়েই তোমাদের সতর্ক করি। তাঁর এ ভাষা কুরআনের অন্য জায়গার ভাষার প্রতিধ্বনি, যদিও তিনি কোনো আয়াতের উল্লেখ করেননি।"
+          },
+          {
+            "en": "Then as-Sa'di draws the consequence. If you respond, you have responded to Allah, and He will reward you for it; if you turn away and resist, nothing of the matter is in my hand, for the matter is Allah's and all decree belongs to Him. Ibn Kathir makes the same point from the messenger's side: I am only a conveyer from Allah of the punishment and the exemplary penalty with which I warn you, and none of it comes from anything but what Allah has revealed to me.",
+            "bn": "এরপর সা'দী এর ফল টানেন। তোমরা সাড়া দিলে আসলে আল্লাহর ডাকেই সাড়া দিলে, আর তিনিই এর প্রতিদান দেবেন। মুখ ফিরিয়ে নিলে আর বিরোধিতা করলে, ব্যাপারটার কিছুই আমার হাতে নেই। সব বিষয় আল্লাহর, তাকদীরও পুরোটাই তাঁর। ইবন কাসীর একই কথা বলেন রাসূলের দিক থেকে। আমি তো শুধু আল্লাহর পক্ষ থেকে পৌঁছে দিই সেই আযাব আর দৃষ্টান্তমূলক শাস্তির খবর, যার ভয় তোমাদের দেখাই। এর কিছুই আল্লাহ আমার কাছে যা ওয়াহী করেছেন, তার বাইরের নয়।"
+          },
+          {
+            "en": "This disclaimer is not modesty for its own sake; it moves the argument. A demand for a sign treats the messenger as a wonder-worker who must perform on cue. The answer relocates the proof in the message. If the warning is refused, it is not a man who has been turned down, and the warning loses nothing of its weight. That is why the second half of the verse speaks about the listeners and says nothing about the speaker's skill.",
+            "bn": "এ অস্বীকার শুধু বিনয় দেখানোর জন্য নয়, এতে যুক্তির মোড় ঘুরে যায়। নিদর্শনের দাবি রাসূলকে বানিয়ে ফেলে এমন কেউ, যাকে ফরমায়েশমতো অলৌকিক কাণ্ড দেখাতে হবে। জবাবটা প্রমাণকে সরিয়ে আনে বার্তার ভেতরে। সতর্কবাণী কেউ ফিরিয়ে দিলে কোনো মানুষকে ফিরিয়ে দেওয়া হলো না, আর বাণীর ভারও তাতে একটুও কমে না। এ কারণেই আয়াতের দ্বিতীয় ভাগ কথা বলে শ্রোতাদের নিয়ে। বক্তার দক্ষতা নিয়ে সেখানে একটি কথাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways to Voice One Verb",
+          "bn": "এক ক্রিয়ার তিন রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "The second half carries a difference of reading that changes who is doing what. Most of the readers of the great cities, as at-Tabari puts it, read wa la yasma'u s-summu, with the verb opening on ya' with fatha: the deaf do not hear. He explains that the verb is then the act of the deaf themselves. Al-Baghawi gives the same reading as that of the other readers, everyone apart from Ibn 'Amir, with as-summu in the nominative. On this reading the failure belongs to the listeners.",
+            "bn": "আয়াতের দ্বিতীয় ভাগে পাঠের এমন এক পার্থক্য আছে, যাতে কাজটা কে করছে সেটাই বদলে যায়। তাবারীর ভাষায় বড় বড় নগরের অধিকাংশ কারি পড়েছেন ওয়া লা ইয়াসমাউস সুম্মু, ক্রিয়ার শুরুতে ইয়া, তাতে যবর: বধিররা শোনে না। তিনি বুঝিয়ে দেন, এ পাঠে শোনা না-শোনার কাজটা বধিরদের নিজেদের। বাগাভীও এ পাঠকে বলেন বাকি কারিদের পাঠ, অর্থাৎ ইবন আমির ছাড়া সবার, যেখানে আস-সুম্মু কর্তৃকারকে। এ পাঠে ব্যর্থতার দায় শ্রোতাদের।"
+          },
+          {
+            "en": "Ibn 'Amir read wa la tusmi'u s-summa, with ta' carrying damma, the mim with kasra, and as-summa in the accusative. Al-Baghawi says this makes the address to the Prophet ﷺ, and al-Qurtubi gives the sense: you, O Muhammad, do not make the deaf hear the call. Al-Qurtubi names others who read with Ibn 'Amir here: as-Sulami as well, Abu Haywa and Yahya ibn al-Harith. On this reading the line becomes a word to the Messenger about the limit of his own reach.",
+            "bn": "ইবন আমির পড়েছেন ওয়া লা তুসমিউস সুম্মা: তা-তে পেশ, মীমে যের, আর আস-সুম্মা কর্মকারকে। বাগাভী বলেন, এ পাঠে সম্বোধনটা নবী ﷺ-এর প্রতি। কুরতুবী অর্থটা দেন এভাবে: হে মুহাম্মাদ, তুমি বধিরদের ডাক শোনাতে পারবে না। এ পাঠে ইবন আমিরের সঙ্গে আর যাঁরা ছিলেন, কুরতুবী তাঁদের নামও দেন: সুলামীও, তা ছাড়া আবু হাইওয়া আর ইয়াহইয়া ইবনুল হারিস। এ পাঠে বাক্যটি হয়ে যায় রাসূলের প্রতি এক কথা, তাঁর নিজের নাগালের সীমা নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi records a third reading. Abu 'Abd ar-Rahman as-Sulami and Muhammad ibn as-Samayfa' read wa la yusma'u, with ya' carrying damma and the mim with fatha, the verb in the passive, and as-summu in the nominative: the deaf are not made to hear. Al-Qurtubi explains it as meaning that Allah does not make them hear. So a single verb, read three ways, points in turn at the listener, at the messenger, and at the One who gives hearing.",
+            "bn": "কুরতুবী তৃতীয় আরেকটি পাঠও লিখে রাখেন। আবু আবদির রহমান সুলামী ও মুহাম্মাদ ইবনুস সামাইফা' পড়েছেন ওয়া লা ইউসমাউ: ইয়াতে পেশ, মীমে যবর, ক্রিয়াটি কর্মবাচ্যে, আর আস-সুম্মু কর্তৃকারকে। অর্থ দাঁড়ায়, বধিরদের শোনানো হয় না। কুরতুবীর ব্যাখ্যায় এর মানে, আল্লাহ তাদের শোনান না। তাহলে একই ক্রিয়া তিনটি পাঠে পালা করে তিনটি দিকে আঙুল তোলে: শ্রোতার দিকে, রাসূলের দিকে, আর যিনি শোনার শক্তি দেন সেই মহান সত্তার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Preference, Not a Verdict",
+          "bn": "পছন্দ জানানো, রায় দেওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records an objection to Ibn 'Amir's reading. Some scholars of the language rejected it, he says, arguing that if the verse addressed the Prophet ﷺ it ought to have ended idha ma tundhiruhum, when you warn them, rather than idha ma yundharun, when they are warned. He then gives an-Nahhas's reply: that is permissible, because the meaning is already known. On that reply, the move from you to they leaves the sense intact.",
+            "bn": "ইবন আমিরের পাঠ নিয়ে একটি আপত্তির কথাও কুরতুবী লিখে রাখেন। তিনি বলেন, ভাষাবিদদের কেউ কেউ এ পাঠ প্রত্যাখ্যান করেছেন। তাঁদের যুক্তি, সম্বোধন যদি নবী ﷺ-এর প্রতিই হয়, তবে আয়াতের শেষে থাকা উচিত ছিল ইযা মা তুনযিরুহুম, যখন তুমি তাদের সতর্ক করো। ইযা মা ইউনযারূন, যখন তাদের সতর্ক করা হয়, নয়। এরপর কুরতুবী নাহহাসের জবাব আনেন: এমন বলা বৈধ, কারণ অর্থ তো জানাই আছে। এ জবাব অনুযায়ী তুমি থেকে তারা-তে সরে গেলেও অর্থে কোনো ফাঁক পড়ে না।"
+          },
+          {
+            "en": "At-Tabari states a position of his own: the right reading in our view, he writes, is the reading followed by the readers of the cities, because the authoritative body of readers agrees on it. That is his preference and his stated reason, and it is reported here as no more than that. Ibn 'Amir's wording, for its part, is the wording the Qur'an uses elsewhere: in 27:80 and 30:52 the Prophet ﷺ is told that he will not make the deaf hear the call when they turn their backs, retreating.",
+            "bn": "তাবারী নিজের অবস্থান পরিষ্কার করে বলেন: আমাদের মতে সঠিক পাঠ সেটাই, যা নগরগুলোর কারিরা পড়েন, কারণ নির্ভরযোগ্য কারিদের সবাই এতে একমত। এটা তাঁর পছন্দ আর তার পক্ষে তাঁর দেওয়া কারণ। এখানে তা এর বেশি কিছু হিসেবে আনা হচ্ছে না। অন্যদিকে ইবন আমিরের পাঠের শব্দগুলো কুরআনেরই অন্য জায়গার শব্দ। ২৭:৮০ ও ৩০:৫২ আয়াতে নবী ﷺ-কে বলা হয়েছে, বধিররা যখন পিঠ ফিরিয়ে চলে যায়, তখন তুমি তাদের ডাক শোনাতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Working Ears, Closed Hearing",
+          "bn": "কান সচল, শোনা বন্ধ"
+        },
+        "p": [
+          {
+            "en": "None of the commentators fetched here takes the deafness as a fault in the ear. At-Tabari gives the meaning: whoever disbelieves in Allah does not turn the hearing of his heart towards the admonitions and reminders in Allah's revelation, to be reminded by them, take the lesson and be held back from the misguidance he persists in, when it is recited to him and meant for him. Instead he turns away from taking the lesson and from thinking about it, acting as a deaf man acts.",
+            "bn": "এখানে যাঁদের তাফসীর দেখা হয়েছে, তাঁদের কেউই এ বধিরতাকে কানের ত্রুটি বলে ধরেননি। তাবারী অর্থ বলেন এভাবে: আল্লাহর প্রতি যে কুফরি করে, আল্লাহর ওয়াহীতে যে উপদেশ আর স্মরণ আছে, সেদিকে সে অন্তরের কান পাতে না। পাতলে সে স্মরণ করত, শিক্ষা নিত, যে গোমরাহিতে আটকে আছে তা থেকে ফিরে আসত, যখন তা তাকে পড়ে শোনানো হয় আর তাকেই উদ্দেশ্য করে বলা হয়। সে বরং শিক্ষা নেওয়া আর ভেবে দেখা থেকে মুখ ফিরিয়ে নেয়। আচরণ করে বধিরের মতো, যে তাকে বলা কথা শোনেই না যে তার উপর আমল করবে।"
+          },
+          {
+            "en": "At-Tabari adds that the people of interpretation said the like, and relays Qatada: the disbeliever has gone deaf to the Book of Allah; he does not hear it, does not benefit from it and does not understand it, as the believer and the people of faith hear it. Al-Muyassar says the same in a phrase: the disbelievers do not hear what is put to them with the hearing of reflection, sama' tadabbur, when they are warned, and so they draw no benefit from it.",
+            "bn": "তাবারী যোগ করেন, তাফসীরকারেরাও এমনই বলেছেন, আর কাতাদার কথা আনেন: কাফির আল্লাহর কিতাবের ব্যাপারে বধির হয়ে গেছে। সে তা শোনে না, তা থেকে উপকার নেয় না, তা বোঝেও না, যেভাবে মুমিন আর ঈমানদাররা তা শোনে। মুয়াসসার একই কথা বলেন অল্প কথায়। সতর্ক করা হলে তাদের সামনে যা পেশ করা হয়, কাফিররা তা শোনে না সামাউ তাদাব্বুর দিয়ে, মানে ভেবে দেখার শোনা দিয়ে। তাই তা থেকে তারা কোনো উপকার পায় না।"
+          },
+          {
+            "en": "The surah has already shown this kind of hearing. In 21:2 no fresh reminder comes to them from their Lord except that they listen to it while they are at play, and 21:3 adds, with their hearts distracted. The sound reached them; they listened. Read beside those verses, the deafness of 21:45 is not silence. It is a reminder heard and set aside, the same words arriving at an ear that has already decided not to keep them.",
+            "bn": "এ ধরনের শোনার ছবি সূরাটি আগেই দেখিয়েছে। ২১:২ আয়াতে আছে, তাদের রবের কাছ থেকে নতুন যে উপদেশই তাদের কাছে আসে, তারা তা শোনে খেলাচ্ছলে। আর ২১:৩ আয়াত যোগ করে, তাদের অন্তর থাকে উদাসীন। আওয়াজ তাদের কানে পৌঁছেছিল, তারা শুনেছিলও। সেই আয়াতগুলোর পাশে রেখে পড়লে বোঝা যায়, ২১:৪৫-এর বধিরতা মানে নিস্তব্ধতা নয়। এ হলো শোনা উপদেশকে পাশে সরিয়ে রাখা। একই কথা এসে পড়ে এমন কানে, যা আগেই ঠিক করে রেখেছে, এ কথা সে রাখবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing Needs a Receiver",
+          "bn": "শোনার জন্য চাই গ্রহণের জায়গা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the clearest picture. The deaf man does not hear a voice because his hearing has been spoiled and put out of use; for hearing to happen there must be, along with the voice, a place able to receive it. In the same way revelation is a cause of life for hearts and souls, and of understanding from Allah. But when the heart is not receptive to hearing guidance, it stands towards guidance and faith as the deaf man stands towards sounds.",
+            "bn": "ছবিটা সবচেয়ে স্পষ্ট করে আঁকেন সা'দী। বধির লোক আওয়াজ শোনে না, কারণ তার শ্রবণশক্তি নষ্ট হয়ে অকেজো পড়ে আছে। শোনার জন্য শুধু আওয়াজ থাকলেই চলে না, তা গ্রহণ করার মতো একটা জায়গাও থাকতে হয়। ওয়াহীর ব্যাপারটাও তেমন। ওয়াহী অন্তর আর রূহকে জীবন দেয়, আল্লাহর কথা বোঝার পথ খুলে দেয়। কিন্তু অন্তর যদি হিদায়াতের কথা শোনার মতো অবস্থায় না থাকে, তবে হিদায়াত আর ঈমানের বেলায় সে অন্তর ঠিক তেমন, আওয়াজের বেলায় বধির যেমন।"
+          },
+          {
+            "en": "These idolaters, he concludes, are deaf to guidance, so their not being guided should cause no surprise, especially in their present state, when the punishment has not yet come to them nor its pain touched them. The next verse, 21:46, takes up what a mere touch of it would draw from them; that belongs to its own page and is only pointed at here. As-Sa'di's remark leaves the matter on a note of timing: they are deaf while nothing yet hurts.",
+            "bn": "তিনি উপসংহার টানেন: এই মুশরিকরা হিদায়াতের ব্যাপারে বধির, তাই তারা হিদায়াত পায় না দেখে অবাক হওয়ার কিছু নেই। বিশেষ করে এখনকার অবস্থায়, যখন আযাব তাদের কাছে আসেনি, তার যন্ত্রণাও তাদের ছোঁয়নি। আযাবের সামান্য ছোঁয়া লাগলে তাদের মুখ থেকে কী বেরোবে, সে কথা পরের আয়াত ২১:৪৬-এর। তার আলোচনা তার নিজের পাতায়, এখানে শুধু ইঙ্গিত। সা'দীর মন্তব্য কথাটাকে সময়ের সঙ্গে বেঁধে দেয়। যতক্ষণ কিছুতে ব্যথা লাগছে না, ততক্ষণ তারা বধির।"
+          },
+          {
+            "en": "Ibn Kathir and al-Qurtubi frame the deafness in the Qur'an's language of sealing. For Ibn Kathir the warning does not avail a person whose inner sight Allah has blinded and whose hearing and heart He has sealed. For al-Qurtubi the deaf are those whose hearts Allah has made deaf, whose hearing He has sealed and over whose sight He has set a covering, against understanding the signs and hearing the truth. This page reports their wording and takes no further side on how the sealing works.",
+            "bn": "ইবন কাসীর ও কুরতুবী এ বধিরতাকে বোঝান কুরআনের মোহর মারার ভাষায়। ইবন কাসীরের মতে, আল্লাহ যার অন্তর্দৃষ্টি অন্ধ করে দিয়েছেন আর যার কান ও অন্তরে মোহর মেরে দিয়েছেন, এ সতর্কবাণী তার কোনো কাজে আসে না। কুরতুবীর মতে বধির তারা, যাদের অন্তরকে আল্লাহ বধির করে দিয়েছেন, কানে মোহর মেরেছেন, চোখে পর্দা টেনে দিয়েছেন, ফলে তারা আয়াত বোঝে না, সত্য কথা শোনে না। এ লেখা তাঁদের ভাষাটুকুই তুলে ধরছে। মোহর কীভাবে কাজ করে, সে প্রশ্নে এর বাইরে কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At the Moment of Warning",
+          "bn": "ঠিক সতর্ক করার মুহূর্তে"
+        },
+        "p": [
+          {
+            "en": "The verse ends on a time clause: idha ma yundharun, when they are warned. Al-Baghawi glosses yundharun as yukhawwafun, they are made to fear. The deafness is fixed to a moment. It is not that these listeners never hear anything; it is that at the very point when a warning is addressed to them, when it ought to matter most, the hearing closes. At-Tabari's wording lands in the same place: when it is recited to him and he is the one it is meant for.",
+            "bn": "আয়াত শেষ হয় সময় বোঝানো এক বাক্যাংশে: ইযা মা ইউনযারূন, যখন তাদের সতর্ক করা হয়। বাগাভী ইউনযারূনের ব্যাখ্যা দেন ইউখাওয়াফূন দিয়ে, মানে তাদের ভয় দেখানো হয়। বধিরতাকে এখানে একটা নির্দিষ্ট মুহূর্তের সঙ্গে বাঁধা হয়েছে। এ শ্রোতারা কিছুই শোনে না, ব্যাপারটা তা নয়। যে মুহূর্তে সতর্কবাণী সরাসরি তাদের দিকে আসে, যখন শোনাটা সবচেয়ে জরুরি, ঠিক তখনই শোনার দরজা বন্ধ হয়ে যায়। তাবারীর কথাও একই জায়গায় গিয়ে থামে: যখন তা তাকে পড়ে শোনানো হয়, আর তাকেই উদ্দেশ্য করে বলা হয়।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse straight after 21:44, on people deceived by comfort and long life into believing they were following something good; the warning of 21:45 is addressed to listeners in that state. That neighbour has its own page to come and is only pointed at here. No tafsir fetched for this verse attaches a hadith to it, and none is brought here. The verse is left to speak in its own words, as it says the warning itself does: by revelation alone.",
+            "bn": "ইবন কাসীর আয়াতটি পড়েন ঠিক ২১:৪৪-এর পরে, যেখানে কথা হচ্ছে এমন লোকদের নিয়ে, যারা আরাম-আয়েশ আর দীর্ঘ জীবন পেয়ে ধোঁকায় পড়ে ভেবেছিল, তারা ভালো কিছুর উপরই আছে। ২১:৪৫-এর সতর্কবাণী সেই অবস্থার শ্রোতাদের উদ্দেশে। পাশের সেই আয়াতের আলোচনা আসবে তার নিজের পাতায়, এখানে শুধু ইঙ্গিত। এ আয়াতের জন্য যত তাফসীর দেখা হয়েছে, কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এখানেও কোনো হাদীস আনা হচ্ছে না। আয়াতটি নিজের ভাষাতেই কথা বলুক, যেমন আয়াত নিজেই জানায়, সতর্কবাণী আসে কেবল ওয়াহী দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Deaf Were",
+          "bn": "বধির বলতে যাদের বোঝানো"
+        },
+        "p": [
+          {
+            "en": "Who the deaf are, the context states. At-Tabari has the verse addressed to those who demanded a sign and then turned away from the lesson already in front of them. Al-Muyassar and as-Sa'di call them the disbelievers and the idolaters to whom the Prophet ﷺ was sent. The verse describes what it describes: those listeners and that refusal. It licenses nothing against any living person or community, and gives no one the right to call a person who disagrees with him deaf, or to give up on him.",
+            "bn": "বধির কারা, প্রসঙ্গই তা বলে দেয়। তাবারীর মতে আয়াতটি তাদের উদ্দেশে, যারা নিদর্শন দাবি করেছিল, তারপর চোখের সামনে থাকা শিক্ষা থেকে মুখ ফিরিয়ে নিয়েছিল। মুয়াসসার ও সা'দী তাদের বলেন কাফির আর মুশরিক, যাদের কাছে নবী ﷺ প্রেরিত হয়েছিলেন। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: সেই শ্রোতাদের আর তাদের সেই প্রত্যাখ্যান। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। নিজের সঙ্গে দ্বিমত করা কাউকে বধির বলার, বা তার আশা ছেড়ে দেওয়ার অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "Two lessons are left for the reader. For anyone who passes on a reminder, as-Sa'di's point stands: the result is not in the warner's hand, and the matter belongs to Allah. That frees whoever calls from both pride and despair. For anyone who listens, Qatada's contrast is the test: the believer hears the Book. Every recitation is a fresh chance for the hearing of the heart to open, and the verse quietly asks, each time, whether it does.",
+            "bn": "পাঠকের জন্য রইল দুটি শিক্ষা। যিনি অন্যকে উপদেশ পৌঁছে দেন, তাঁর জন্য সা'দীর কথাটাই যথেষ্ট: ফল সতর্ককারীর হাতে নেই, সব বিষয় আল্লাহর। এ কথা দাওয়াতদাতাকে অহংকার থেকেও বাঁচায়, হতাশা থেকেও। আর যিনি শোনেন, তাঁর জন্য পরীক্ষা কাতাদার সেই তুলনা: মুমিন কিতাব শোনে। প্রতিটি তিলাওয়াত অন্তরের কান খোলার নতুন সুযোগ। আর প্রতিবার আয়াতটি নিঃশব্দে জিজ্ঞেস করে, কানটা কি খুলল?"
+          }
+        ]
+      }
+    ]
+  },
   "21:47-48": {
     "sections": [
       {

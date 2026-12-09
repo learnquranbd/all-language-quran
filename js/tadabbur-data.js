@@ -48593,6 +48593,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Haste is part of human nature, so hold it in check: Allah's signs and His justice come at the time He sets, not the time we demand.",
     "lessonBn": "তাড়াহুড়া মানুষের স্বভাবের অংশ, তাই একে সামলে রাখুন। আল্লাহর নিদর্শন আর তাঁর ন্যায়বিচার আসে তাঁর ঠিক করা সময়ে, আমাদের দাবি করা সময়ে নয়।"
+  },
+  "21:45": {
+    "reflectionEn": "Asked for a sign like the ones earlier messengers brought, the Prophet ﷺ is told to answer plainly: I warn you only by revelation. He brings nothing of his own and has nothing to bargain with; the warning stands on its Source. Then comes the hard half: the deaf do not hear the call when they are warned. Their ears worked. What failed was the hearing that stops, takes the lesson and turns back. The same words fall on two listeners, and one hears while the other only registers sound. So the verse turns to the reader. When a warning from the Qur'an reaches me, do I hear it, or let it pass by? And am I waiting for something louder before I will listen?",
+    "reflectionBn": "আগের রাসূলদের মতো নিদর্শন চাওয়া হলো। জবাবে নবী ﷺ-কে সোজা কথাটা বলতে বলা হলো: আমি তোমাদের সতর্ক করি কেবল ওয়াহী দিয়ে। নিজের কিছু তিনি আনেন না, দরকষাকষির কিছুও তাঁর হাতে নেই। সতর্কবাণীর ভর তার উৎসের উপর। তারপর আসে কঠিন অংশটা: বধিররা ডাক শোনে না, যখন তাদের সতর্ক করা হয়। তাদের কান ঠিকই কাজ করত। বিকল ছিল সেই শোনা, যা থেমে শিক্ষা নেয় আর ফিরে আসে। একই কথা দুজনের কানে পড়ে। একজন সত্যিই শোনে, অন্যজনের কাছে তা শুধু আওয়াজ। তাই আয়াতটি এবার পাঠকের দিকে ফেরে। কুরআনের কোনো সতর্কবাণী যখন আমার কাছে পৌঁছায়, আমি কি তা শুনি, নাকি পাশ কাটিয়ে চলে যেতে দিই? আর শোনার আগে আমি কি আরও জোরালো কিছুর অপেক্ষায় বসে আছি?",
+    "pointsEn": [
+      "When a verse warns me, do I let it reach my heart, or do I only hear its sound?",
+      "Which warning have I heard many times without letting it change a single thing I do?",
+      "Am I waiting for a louder sign before I act on what the Qur'an has already told me?",
+      "When I remind someone of the truth, do I remember that whether they hear is not in my hands?",
+      "Which call do I tune out most easily, and what would it take for me to listen again?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত যখন আমাকে সতর্ক করে, আমি কি তা অন্তর পর্যন্ত পৌঁছাতে দিই, নাকি কেবল তার আওয়াজটুকু শুনি?",
+      "কোন সতর্কবাণী আমি বহুবার শুনেছি, অথচ তা আমার একটি কাজও বদলাতে পারেনি?",
+      "কুরআন যা আগেই বলে দিয়েছে, তার উপর আমল করার আগে আমি কি আরও জোরালো কোনো নিদর্শনের অপেক্ষায় আছি?",
+      "কাউকে সত্যের কথা মনে করিয়ে দেওয়ার সময় আমার কি খেয়াল থাকে যে সে শুনবে কি না, তা আমার হাতে নেই?",
+      "কোন ডাকটা আমি সবচেয়ে সহজে কানের পাশ দিয়ে উড়িয়ে দিই, আর আবার মন দিয়ে শুনতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "The warning comes by revelation alone; keep the ear of your heart open to it, and do not wait for a louder sign before you heed it.",
+    "lessonBn": "সতর্কবাণী আসে কেবল ওয়াহীর মাধ্যমে; অন্তরের কান তার জন্য খোলা রাখুন, আর মানার আগে আরও জোরালো কোনো নিদর্শনের অপেক্ষা করবেন না।"
   }
 };
 
