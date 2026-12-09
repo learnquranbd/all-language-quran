@@ -52809,6 +52809,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Repent and keep to Allah's way, for the angels nearest His Throne ask forgiveness for such people; and begin your own prayers as they do, with His mercy and knowledge.",
     "lessonBn": "তওবা করুন আর আল্লাহর পথে অটল থাকুন, কারণ তাঁর আরশের সবচেয়ে কাছের ফেরেশতারা এমন মানুষদের জন্যই মাফ চায়। আর নিজের দোয়াও তাদের মতো শুরু করুন তাঁর রহমত ও জ্ঞানের কথা দিয়ে।"
+  },
+  "40:17": {
+    "reflectionEn": "Three short sentences close the scene of a Day when everyone comes forth and nothing about them is hidden. Every soul is repaid for what it earned. No injustice today. Allah is swift in reckoning. The first makes the account personal: what I earned, not what was done to me or around me. The second guards both pans of the scale: no good I did will be docked, and no wrong I did not do will be laid on me. The third takes away the comfort of distance, whether of a long wait or of a long count. If the account is mine and exact, what am I adding to it today? And if its measure allows no injustice, how carefully do I keep my own small accounts with others?",
+    "reflectionBn": "যেদিন সবাই বেরিয়ে আসবে আর কারও কিছুই আল্লাহর কাছে গোপন থাকবে না, সেই দৃশ্যের শেষে তিনটি ছোট বাক্য। প্রত্যেক প্রাণ তার উপার্জনের প্রতিফল পাবে। আজ কোনো যুলম নেই। আল্লাহ দ্রুত হিসাব গ্রহণকারী। প্রথম বাক্য হিসাবটাকে একান্ত আমার করে দেয়। আমার সঙ্গে বা আমার আশপাশে কী ঘটেছে, সেটা নয়, আমি নিজে কী কামাই করেছি, সেটাই আসল। দ্বিতীয় বাক্য পাল্লার দুই দিকই পাহারা দেয়। আমার কোনো নেক আমল কেটে রাখা হবে না, আর যে গুনাহ আমি করিনি, তা আমার ঘাড়ে চাপানো হবে না। তৃতীয় বাক্য দূরত্বের সান্ত্বনাটুকু কেড়ে নেয়, অপেক্ষা লম্বা হবে ভেবে হোক, কিংবা গোনাগুনতি লম্বা হবে ভেবে। হিসাব যদি আমারই হয়, আর হয় একদম নিখুঁত, তাহলে আজ তাতে আমি কী যোগ করছি? আর যে মাপে যুলমের কোনো জায়গা নেই, সেটা মনে রেখে অন্যদের সঙ্গে নিজের ছোট ছোট লেনদেন আমি কতটা সাবধানে সামলাই?",
+    "pointsEn": [
+      "If every soul is repaid for what it earned, which of my deeds from this week would I be glad to find that Day, and which would I rather not?",
+      "Where have I held back someone's due, in pay, credit or praise, only because I could and they could not object?",
+      "Have I ever let another person carry the blame for a fault that was mine?",
+      "Do I think of the reckoning as far away, and does that distance make me careless about what I owe now?",
+      "When I find something other than good in my own record, do I look for someone else to blame?"
+    ],
+    "pointsBn": [
+      "প্রত্যেক প্রাণ যদি নিজের উপার্জনেরই প্রতিফল পায়, তাহলে এ সপ্তাহের কোন আমলগুলো সেদিন সামনে পেয়ে আমি খুশি হব, আর কোনগুলো না পেলেই বাঁচি?",
+      "মজুরি, কৃতিত্ব বা প্রশংসায় কারও প্রাপ্য আমি কোথায় আটকে রেখেছি, শুধু এ কারণে যে আমি পারি আর সে আপত্তি তুলতে পারে না?",
+      "নিজের ভুলের দোষ কি কখনো অন্য কাউকে বইতে দিয়েছি?",
+      "হিসাবের দিনকে কি আমি অনেক দূরের মনে করি? সেই দূরত্বের ভাবনা কি এখনকার দায় নিয়ে আমাকে উদাসীন করে রাখে?",
+      "নিজের আমলনামায় ভালো ছাড়া অন্য কিছু দেখলে আমি কি দোষ চাপানোর জন্য অন্য কাউকে খুঁজি?"
+    ],
+    "lessonEn": "Every soul is repaid exactly for what it earned, with nothing docked and nothing added. Deal justly with others now, and prepare for a reckoning that is swift and near.",
+    "lessonBn": "প্রত্যেক প্রাণ তার উপার্জনের ঠিক ঠিক প্রতিফল পাবে, কিছু কাটা হবে না, কিছু চাপানোও হবে না। তাই এখনই অন্যদের সঙ্গে ইনসাফ করুন, আর দ্রুত ও নিকটবর্তী হিসাবের জন্য প্রস্তুত হোন।"
   }
 };
 

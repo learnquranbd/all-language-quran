@@ -1347,6 +1347,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Clauses, One Day",
+          "bn": "তিন বাক্যে এক দিন"
+        },
+        "p": [
+          {
+            "en": "The verses before this one have been building a single Day. In 40:15 revelation is sent to warn of the Day of Meeting. In 40:16 people come forth with nothing of them hidden from Allah, and a question is asked: whose is the sovereignty this Day? The answer is Allah's, the One, the Prevailing. Then 40:17 says what that sovereignty does first. It does not open with the Fire or the Garden. It opens with an account: this Day every soul is repaid for what it earned.",
+            "bn": "এর আগের আয়াতগুলো ধাপে ধাপে একটাই দিনের ছবি আঁকছে। ৪০:১৫ আয়াতে ওহী পাঠানো হয় মিলনের দিন সম্পর্কে সতর্ক করতে। ৪০:১৬ আয়াতে মানুষ বেরিয়ে আসে, তাদের কিছুই আল্লাহর কাছে গোপন থাকে না। তারপর প্রশ্ন ওঠে, আজ রাজত্ব কার? জবাব: এক, মহাপরাক্রমশালী আল্লাহর। এরপর ৪০:১৭ জানায়, সেই রাজত্ব প্রথমে কী করে। আয়াতটি জাহান্নাম বা জান্নাত দিয়ে শুরু হয় না, শুরু হয় হিসাব দিয়ে: আজ প্রত্যেক প্রাণকে তার উপার্জনের প্রতিফল দেওয়া হবে।"
+          },
+          {
+            "en": "The verse is three short statements, thirteen words in Arabic. Every soul is repaid for what it earned. No injustice today. Allah is swift in reckoning. The word al-yawm, today, appears twice in it and once more in the question of 40:16, so the two verses keep the listener standing inside that Day instead of watching it from far off. Each statement meets a fear a person brings to any trial. Whose deeds will be counted? Will the scale be fair? How long will it take?",
+            "bn": "আয়াতটি তিনটি ছোট বাক্যে গড়া, আরবিতে মোট তেরোটি শব্দ। প্রত্যেক প্রাণ তার উপার্জনের প্রতিফল পাবে। আজ কোনো যুলম নেই। আল্লাহ দ্রুত হিসাব গ্রহণকারী। আল-ইয়াওম, অর্থাৎ আজ, শব্দটি এতে এসেছে দুবার, আর ৪০:১৬ আয়াতের প্রশ্নে আরও একবার। ফলে দুই আয়াত শ্রোতাকে সেই দিনটি দূর থেকে দেখতে দেয় না, তার ভেতরেই দাঁড় করিয়ে রাখে। বিচারের মুখে মানুষ যে ভয়গুলো নিয়ে দাঁড়ায়, প্রতিটি বাক্য তার একটির জবাব। কার আমল গোনা হবে? পাল্লা কি ন্যায্য হবে? সময় কত লাগবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Once the Answer Is Given",
+          "bn": "জবাবের পরের ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "Who says these words, and when? At-Tabari reads the verse as Allah informing of His own saying on the Day of Resurrection, when He raises His creation from their graves to the standing place of the reckoning. Al-Qurtubi ties it more closely to the verse before: it is said to them once they have acknowledged that the sovereignty that Day is Allah's alone. On his reading the confession of 40:16 comes first and the announcement of recompense follows, so the account opens only after they themselves have owned who rules.",
+            "bn": "কথাগুলো কে বলছেন, আর কখন? তাবারী বলেন, এখানে আল্লাহ নিজের সেই কথার খবর দিচ্ছেন, যা তিনি বলবেন কিয়ামতের দিন, যখন সৃষ্টিকে কবর থেকে উঠিয়ে হিসাবের জায়গায় দাঁড় করাবেন। কুরতুবী একে আগের আয়াতের সঙ্গে আরও ঘনিষ্ঠভাবে জোড়েন। তাঁর মতে কথাটা তাদের বলা হবে তখন, যখন তারা মেনে নেবে যে সেদিনের রাজত্ব একমাত্র আল্লাহর। তাঁর পাঠে তাই ৪০:১৬ আয়াতের স্বীকারোক্তি আগে, প্রতিফলের ঘোষণা পরে। রাজত্ব কার, তা নিজের মুখে মেনে নেওয়ার পরই হিসাবের খাতা খোলে।"
+          },
+          {
+            "en": "When the question of 40:16 is asked is discussed in its own right. Ma'arif al-Qur'an, whose comment here treats only that question, sets out two placings: after the second blowing of the Horn, once creation has been raised and gathered, or after the first, when no one remains and Allah asks and answers Himself, a view it gives from al-Hasan al-Basri and Muhammad ibn Ka'b al-Qurazi. It notes ad-Durr al-Manthur's suggestion that the words are said twice, and Thanawi's remark in Bayan al-Qur'an that the verse may be recalling the first moment. The narrations it cites carry no grading, and the question stays open here.",
+            "bn": "৪০:১৬ আয়াতের প্রশ্নটি ঠিক কখন করা হবে, তা নিয়েও আলাদা আলোচনা আছে। মাআরিফুল কুরআন এ জায়গায় শুধু সেই প্রশ্নটিই আলোচনা করে, আর দুটি সময়ের কথা বলে। হয় শিঙ্গায় দ্বিতীয় ফুঁ দেওয়ার পর, যখন সৃষ্টিকে আবার জীবিত করে একত্র করা হয়েছে। নয়তো প্রথম ফুঁর পর, যখন কেউ বেঁচে নেই, আর আল্লাহ নিজেই প্রশ্ন করেন, নিজেই জবাব দেন। শেষের মতটি সে আনে হাসান বসরী ও মুহাম্মাদ ইবন কা'ব কুরাযী থেকে। আদ-দুররুল মানসূর বলেছে, কথাটা হয়তো দুবার বলা হবে। আর থানভী বয়ানুল কুরআনে বলেন, আয়াতটি হয়তো প্রথম মুহূর্তটিকেই স্মরণ করাচ্ছে। যে বর্ণনাগুলো সে উদ্ধৃত করে, সেগুলোর কোনো মান উল্লেখ নেই। তাই প্রশ্নটি এখানে খোলাই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid as a Worker Is Paid",
+          "bn": "মজুরের মতো পুরো মজুরি"
+        },
+        "p": [
+          {
+            "en": "Tujza kullu nafsin bima kasabat: every soul is repaid for what it earned. The verb of recompense runs in both directions, and the commentators keep both in view. At-Tabari's gloss is a picture of wages: today every worker is rewarded for his work and paid the wage of his work in full, the doer of good repaid with good and the doer of evil given his due. Al-Baghawi says the same in fewer words: the one who did well is repaid for his doing well, and the one who did ill for his ill.",
+            "bn": "তুজযা কুল্লু নাফসিম বিমা কাসাবাত: প্রত্যেক প্রাণকে তার উপার্জনের প্রতিফল দেওয়া হবে। প্রতিফল বোঝানোর এই ক্রিয়া ভালো-মন্দ উভয় দিকেই খাটে, আর তাফসীরকারেরা উভয় দিকই সামনে রাখেন। তাবারীর ব্যাখ্যায় মজুরির ছবি: আজ প্রত্যেক কর্মী তার কাজের বিনিময় পাবে, কাজের মজুরি পুরোপুরি বুঝে পাবে। যে ভালো করেছে, সে ভালো পাবে। যে মন্দ করেছে, সে পাবে তার প্রাপ্য প্রতিফল। বাগাভী আরও সংক্ষেপে একই কথা বলেন: সৎকর্মশীল পাবে তার সৎকর্মের প্রতিফল, আর মন্দকারী তার মন্দের।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di add where the earning happened: in this world, of good and of evil. As-Sa'di adds two more words, little and much, so nothing is too small to enter the account and nothing too large to be lost in it. The verb kasabat, it earned, puts the deed in the soul's own hands. What is repaid is what that soul acquired, not what was done near it or by those it loved. And every soul means that none is passed over and none stands in for another.",
+            "bn": "মুয়াসসার ও সা'দী জানিয়ে দেন উপার্জনটা কোথায় হয়েছিল: দুনিয়াতে, ভালো হোক বা মন্দ। সা'দী আরও দুটি শব্দ যোগ করেন: অল্প ও বেশি। কাজেই কোনো আমল এত ছোট নয় যে হিসাবে উঠবে না, আবার এত বড়ও নয় যে হিসাবের ভিড়ে হারিয়ে যাবে। কাসাবাত, অর্থাৎ সে উপার্জন করেছে, এই ক্রিয়া আমলটাকে প্রাণের নিজের হাতে তুলে দেয়। প্রতিফল মিলবে সে নিজে যা কামিয়েছে তার। তার আশপাশে যা ঘটেছে, বা তার প্রিয়জনেরা যা করেছে, তার নয়। আর 'প্রত্যেক প্রাণ' মানে কেউ বাদ পড়বে না, কেউ কারও জায়গায় দাঁড়াবেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Docked, Nothing Loaded",
+          "bn": "কমানোও নেই, চাপানোও নেই"
+        },
+        "p": [
+          {
+            "en": "La zulma l-yawm: no injustice today. The Arabic denies injustice as a whole, not in degree. The commentators then say what injustice would have looked like. At-Tabari names two forms. The first is docking: nothing is taken from anyone of the wage his deeds in the world earned him, so that it falls short when he did good. The second is loading: no wrongdoer is made to carry the sin of a wrong he did not commit and then punished for it.",
+            "bn": "লা যুলমাল ইয়াওম: আজ কোনো যুলম নেই। আরবি বাক্যটি যুলমকে মাত্রায় নয়, পুরোপুরি অস্বীকার করে। এরপর তাফসীরকারেরা দেখান, যুলম হলে তা কেমন দেখাত। তাবারী দুটি রূপের কথা বলেন। প্রথমটি কেটে রাখা: দুনিয়ার আমলের বিনিময়ে কেউ যা পাওয়ার যোগ্য হয়েছে, তার কিছুই কমানো হবে না, যাতে ভালো কাজ করেও সে কম পায়। দ্বিতীয়টি চাপিয়ে দেওয়া: কোনো গুনাহগারের ঘাড়ে এমন গুনাহ চাপানো হবে না, যা সে করেনি, আর তার জন্য তাকে শাস্তিও দেওয়া হবে না।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di frame it from the side of the record: no increase in a person's bad deeds and no decrease in his good ones. Al-Qurtubi keeps to a single line: no one is shorted anything of what he did. The readings do not conflict; each names a way a verdict could go wrong. Al-Qurtubi watches the good that might be lost. Al-Muyassar and as-Sa'di watch both columns of one person's record. At-Tabari adds the case of a sin laid on someone who never committed it.",
+            "bn": "মুয়াসসার ও সা'দী বিষয়টা দেখেন আমলনামার দিক থেকে: কারও গুনাহ বাড়ানো হবে না, নেকিও কমানো হবে না। কুরতুবী এক লাইনেই থামেন: কেউ নিজের করা আমলের কিছুই হারাবে না। ব্যাখ্যাগুলোর মধ্যে কোনো বিরোধ নেই। প্রত্যেকে দেখান, রায় কোন পথে বেঠিক হতে পারত। কুরতুবীর চোখ সেই নেকির দিকে, যা হারিয়ে যেতে পারত। মুয়াসসার ও সা'দী একজনের আমলনামার উভয় কলামই পাহারা দেন। তাবারী যোগ করেন সেই ক্ষেত্রটি, যেখানে গুনাহ চাপানো হয় এমন কারও উপর, যে তা করেনি।"
+          },
+          {
+            "en": "Ibn Kathir reads the phrase as a statement of Allah's justice in judging between His creation: He does not wrong anyone by a speck's weight, of good or of evil. Then he adds, with the word rather, that a good deed is repaid tenfold and a bad deed as one. The measure is exact on the side of evil and generous on the side of good, and the surplus runs one way only. The surah itself states the like-for-like measure of an evil deed at 40:40, whose article takes it up.",
+            "bn": "ইবন কাসীর বাক্যটিকে পড়েন সৃষ্টির মধ্যে বিচারে আল্লাহর ইনসাফের ঘোষণা হিসেবে: তিনি কারও প্রতি অণু পরিমাণও যুলম করেন না, ভালোতেও না, মন্দেও না। তারপর 'বরং' শব্দ দিয়ে যোগ করেন, একটি নেকির প্রতিদান দশগুণ, আর একটি গুনাহর প্রতিফল একটিই। মন্দের দিকে মাপ একদম নিখুঁত, ভালোর দিকে উদার, আর বাড়তি যা, তা যায় কেবল এক দিকে। মন্দের সমান প্রতিফলের কথা এই সূরাই বলেছে ৪০:৪০ আয়াতে। সে আয়াতের প্রবন্ধে বিষয়টি নিয়ে আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds Counted and Paid Back",
+          "bn": "গুনে রাখা আমলের পুরো প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir supports the phrase with a hadith qudsi which, he says, is established in Sahih Muslim. Muslim records it, number 2577, from Abu Dharr (RA), from the Prophet ﷺ, relating from his Lord. It opens with Allah forbidding injustice for Himself and among His servants; Ibn Kathir then passes to a line near its end, which meets this verse most closely. In Muslim's wording it reads: \"O My servants, it is but your deeds that I record for you and then recompense you for. So let him who finds good, praise Allah, and let him who finds other than that blame no one but himself.\"",
+            "bn": "ইবন কাসীর বাক্যটির সমর্থনে একটি হাদীসে কুদসী আনেন এবং বলেন, তা সহীহ মুসলিমে প্রমাণিত। মুসলিম তাঁর সহীহ গ্রন্থে (২৫৭৭) হাদীসটি আবু যার (রাঃ) থেকে বর্ণনা করেছেন, তিনি নবী ﷺ থেকে, আর নবী ﷺ তাঁর রব থেকে। হাদীসের শুরুতে আল্লাহ জানান, তিনি নিজের উপর যুলম হারাম করেছেন, বান্দাদের মধ্যেও হারাম করেছেন। ইবন কাসীর সেই সূচনা থেকে চলে যান শেষের দিকের একটি বাক্যে, এ আয়াতের সঙ্গে যার মিল সবচেয়ে বেশি। মুসলিমের ভাষায় বাক্যটি এই: 'হে আমার বান্দারা, এ তো তোমাদেরই আমল, যা আমি তোমাদের জন্য গুনে রাখি, তারপর তার পুরো প্রতিদান দিই। কাজেই যে কল্যাণ পায়, সে যেন আল্লাহর প্রশংসা করে। আর যে অন্য কিছু পায়, সে যেন নিজেকে ছাড়া আর কাউকে দোষ না দেয়।'"
+          },
+          {
+            "en": "Set beside the verse, the hadith fills in the steps between deed and verdict. The deeds are counted, then paid back in full, and the hadith's verb for that full payment, uwaffikum, comes from the same root as at-Tabari's word for the worker paid his wage in full. What is counted is your deeds, the verse's bima kasabat seen from the other side. And the last clause shuts the door on blaming anyone else, which is the personal face of no injustice today: when nothing is docked and nothing is loaded, the record a person finds is his own.",
+            "bn": "আয়াতের পাশে রাখলে হাদীসটি আমল আর রায়ের মাঝের ধাপগুলো ভরে দেয়। আমল গুনে রাখা হয়, তারপর পুরোপুরি ফিরিয়ে দেওয়া হয়। পুরো প্রতিদান বোঝাতে হাদীসে যে ক্রিয়া, উওয়াফফীকুম, সেটি এসেছে সেই ধাতু থেকেই, যা থেকে তাবারীর ব্যাখ্যায় কর্মীর পুরো মজুরি বুঝে পাওয়ার শব্দটি। যা গোনা হয়, তা 'তোমাদের আমল', আয়াতের বিমা কাসাবাত-কেই যেন অন্য দিক থেকে দেখা। আর শেষ বাক্যটি অন্যকে দোষ দেওয়ার দরজা বন্ধ করে দেয়। 'আজ কোনো যুলম নেই' কথাটির ব্যক্তিগত চেহারা এটাই। কিছু কাটা হয় না, কিছু চাপানো হয় না, তাই মানুষ যে আমলনামা হাতে পায়, তা তার নিজেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As If Reckoning One Soul",
+          "bn": "যেন একজনেরই হিসাব"
+        },
+        "p": [
+          {
+            "en": "Inna llaha sari'u l-hisab: Allah is swift in reckoning. The commentators read the swiftness in two ways, and the first places it inside the reckoning itself. Ibn Kathir explains that He brings all creation to account as He brings a single soul to account, and cites 31:28 and 54:50 in support. At-Tabari's gloss sits on the same side: Allah is possessed of swiftness in reckoning His servants that Day for the deeds they did in the world. The reckoning is vast in number, and still it is not long.",
+            "bn": "ইন্নাল্লাহা সারী'উল হিসাব: আল্লাহ দ্রুত হিসাব গ্রহণকারী। এই দ্রুততা তাফসীরকারেরা দুইভাবে পড়েন। প্রথম পাঠে দ্রুততা হিসাবের কাজটির ভেতরেই। ইবন কাসীর বলেন, সব সৃষ্টির হিসাব তিনি নেন ঠিক যেভাবে একজনের হিসাব নেন। সমর্থনে তিনি ৩১:২৮ ও ৫৪:৫০ আয়াত উল্লেখ করেন। তাবারীর ব্যাখ্যাও এ দিকেই: সেদিন বান্দারা দুনিয়ায় যে আমল করেছে, তার হিসাব নিতে আল্লাহ অতি দ্রুত। সংখ্যায় হিসাবটা বিশাল, তবু তা দীর্ঘ নয়।"
+          },
+          {
+            "en": "Al-Qurtubi gives the reason. Allah needs no reflection and no counting on the fingers, as human reckoners do, because He is the Knower from whose knowledge nothing escapes; so He does not delay anyone's recompense through being occupied with someone else. Then he draws a comparison: as He provides for them all within a single hour, He reckons with them all within a single hour. He adds that this meaning has already been treated in his commentary on al-Baqara. As-Sa'di, in his second sense, grounds the same speed in the encompassing reach of Allah's knowledge and the completeness of His power.",
+            "bn": "কারণটা বলেন কুরতুবী। মানুষ হিসাবরক্ষকের মতো আল্লাহকে ভাবনাচিন্তা করতে হয় না, আঙুলে গুনতেও হয় না। কেননা তিনি এমন জ্ঞানী, যাঁর জ্ঞানের বাইরে কিছুই থাকে না। তাই একজনকে নিয়ে ব্যস্ত থাকার কারণে আরেকজনের প্রতিফলে তিনি দেরি করেন না। এরপর তিনি তুলনা টানেন: যেমন এক ঘণ্টার মধ্যেই তিনি সবাইকে রিযিক দেন, তেমনি এক ঘণ্টার মধ্যেই সবার হিসাব নেন। তিনি এ-ও জানান, সূরা বাকারার তাফসীরে এ অর্থ আগেই আলোচিত হয়েছে। সা'দী তাঁর দ্বিতীয় অর্থে এই দ্রুততার মূল দেখান আল্লাহর সর্বব্যাপী জ্ঞান আর পূর্ণ ক্ষমতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Slow in Coming",
+          "bn": "দেরি ভাবার কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "The second reading moves the swiftness from the length of the reckoning to the distance before it. Al-Muyassar turns the clause into an address to the listener: do not think that Day slow in coming, for it is near. As-Sa'di opens with the same sense and gives a short proof: do not think it slow, for it is coming, and everything that is coming is near. On this reading the clause answers a habit of mind, the habit of treating an unseen Day as a distant matter that can wait.",
+            "bn": "দ্বিতীয় পাঠ দ্রুততাকে হিসাবের দৈর্ঘ্য থেকে সরিয়ে আনে হিসাবের আগের দূরত্বে। মুয়াসসার বাক্যটিকে শ্রোতার প্রতি সরাসরি কথা হিসেবে পড়েন: সেই দিন আসতে দেরি হবে ভাববেন না, তা কাছেই। সা'দীর ব্যাখ্যাও শুরু হয় এই অর্থে, সঙ্গে ছোট্ট একটি যুক্তি: দেরি হবে ভাববেন না, কারণ তা আসছেই, আর যা আসছেই, তা কাছেই। এ পাঠে বাক্যটি মনের এক অভ্যাসের জবাব দেয়। না-দেখা দিনকে মানুষ প্রায়ই এমন দূরের ব্যাপার ভাবে, যা অপেক্ষা করতে পারে।"
+          },
+          {
+            "en": "As-Sa'di does not choose between the two. Having given the nearness, he adds that Allah is also swift in reckoning His servants on the Day of Resurrection. So the sides stand like this: Ibn Kathir, al-Qurtubi and at-Tabari speak of speed in the reckoning itself; al-Muyassar speaks of the Day's nearness; as-Sa'di holds both. The two senses do not compete. A reckoning that is near and also brief leaves little room for the thought that there will be time later. The next verse, 40:18, names the Day for its nearness, and its article takes that up.",
+            "bn": "সা'দী দুই অর্থের কোনোটিকে বাদ দেন না। নৈকট্যের কথা বলার পর তিনি যোগ করেন, কিয়ামতের দিন বান্দাদের হিসাব নিতেও আল্লাহ দ্রুত। পক্ষগুলো তাহলে এই: ইবন কাসীর, কুরতুবী ও তাবারী বলেন হিসাবের কাজটির দ্রুততার কথা। মুয়াসসার বলেন দিনটির নৈকট্যের কথা। সা'দী উভয়টিই ধরে রাখেন। দুই অর্থে কোনো টানাটানি নেই। যে হিসাব কাছে, আবার সংক্ষিপ্তও, তা 'পরে সময় পাওয়া যাবে' ভাবনার জায়গা কমিয়ে দেয়। পরের আয়াত, ৪০:১৮, দিনটির নামই রেখেছে তার নৈকট্য থেকে। সে আয়াতের প্রবন্ধে বিষয়টি আলোচিত হয়েছে।"
+          },
+          {
+            "en": "One more report appears in this place. At-Tabari introduces it with the words it was mentioned, and al-Qurtubi with the words in a report. Its topic is how soon the reckoning of that Day is completed. Neither names who said it, and neither gives a chain or a grading, so it is only noted here and nothing is built on it. The verse's own words are enough for the point: the Day is near, and the account, when it comes, does not drag.",
+            "bn": "এ জায়গায় আরও একটি বর্ণনা আসে। তাবারী সেটি আনেন 'উল্লেখ করা হয়েছে' বলে, আর কুরতুবী 'একটি বর্ণনায়' বলে। বিষয়: সেদিনের হিসাব কত তাড়াতাড়ি শেষ হবে। কথাটি কার, তা তাঁদের কেউই বলেন না, কোনো সনদ বা মানও জানান না। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। মূল কথার জন্য আয়াতের নিজের ভাষাই যথেষ্ট: দিনটি কাছে, আর হিসাব যখন আসবে, তা দীর্ঘ হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Own Small Ledgers",
+          "bn": "নিজের ছোট ছোট হিসাব"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of that Day, but its terms describe how a just account works, and that is a standard a reader can hold up now. At-Tabari's two forms of injustice are everyday ones. Docking happens when a wage is held back, credit is quietly taken, or praise that is owed goes unsaid because the person cannot press for it. Loading happens when the blame for a person's own mistake is allowed to settle on someone else. The verse promises that neither will happen on that Day. A believer has every reason not to practise either here.",
+            "bn": "আয়াতটি সেই দিনের কথা বলে, কিন্তু তার শর্তগুলো জানিয়ে দেয় ন্যায্য হিসাব কেমন হয়। পাঠক সেই মাপকাঠি আজই নিজের সামনে ধরতে পারেন। তাবারী যুলমের যে দুটি রূপের কথা বলেছেন, উভয়টিই আমাদের রোজকার জীবনে আছে। কেটে রাখা ঘটে যখন কারও মজুরি আটকে রাখা হয়, চুপচাপ কৃতিত্ব নিজের ঘরে তোলা হয়, কিংবা প্রাপ্য প্রশংসা মুখে আনা হয় না, কারণ সে দাবি তুলতে পারবে না। চাপিয়ে দেওয়া ঘটে যখন নিজের ভুলের দোষ অন্যের ঘাড়ে গিয়ে বসতে দেওয়া হয়। আয়াত কথা দেয়, সেদিন এর কোনোটিই ঘটবে না। তাহলে এখানেও এর কোনোটি করার কোনো কারণ মুমিনের নেই।"
+          },
+          {
+            "en": "The hadith Ibn Kathir brings joins the two ends. Its opening forbids injustice for Allah Himself and among His servants together, and its closing tells each person that the record he finds is his own. Read that way, the verse asks two things. The first is to keep dealings with others free of docking and loading, since everyone hopes for a fair measure when his own turn comes. The second is to stop waiting for a distant day before taking stock, because the verse itself calls the reckoning swift, whether that is read as nearness or as speed.",
+            "bn": "ইবন কাসীরের আনা হাদীসটি দুই প্রান্তকে জুড়ে দেয়। এর শুরুতে আল্লাহ যুলমকে নিজের উপর হারাম করেন, বান্দাদের মধ্যেও হারাম করেন। আর শেষে প্রত্যেককে জানান, যে আমলনামা সে পাবে, তা তারই। এভাবে পড়লে আয়াতটি দুটি জিনিস চায়। প্রথমত, অন্যদের সঙ্গে লেনদেনে কিছু কেটে না রাখা, কিছু চাপিয়ে না দেওয়া, কারণ নিজের পালা এলে প্রত্যেকেই ন্যায্য মাপ আশা করে। দ্বিতীয়ত, নিজের হিসাব মেলাতে দূরের কোনো দিনের অপেক্ষায় বসে না থাকা। কারণ আয়াত নিজেই হিসাবকে দ্রুত বলেছে, তা নৈকট্যের অর্থে পড়া হোক বা গতির অর্থে।"
+          }
+        ]
+      }
+    ]
+  },
   "40:18": {
     "sections": [
       {
