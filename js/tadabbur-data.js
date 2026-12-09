@@ -50011,6 +50011,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pay God's due from what you hold, or it becomes a hoard even in plain sight; and seek no honour from a seat you will one day be removed from.",
     "lessonBn": "আপনার হাতে যা আছে তা থেকে আল্লাহর হক আদায় করুন, নইলে চোখের সামনে থাকলেও তা জমানো ধন হয়ে যায়। আর এমন আসন থেকে সম্মান খুঁজবেন না, যেখান থেকে একদিন আপনাকে সরিয়ে দেওয়া হবে।"
+  },
+  "26:70": {
+    "reflectionEn": "A son stands before his father and his people and asks two words: what do you worship? He already knows. The objects are in front of him, and before long he will call them enemies to him, all except the Lord of the worlds. So the question is not for his own information. It lets them name their worship themselves, out loud, and every later step rests on their own answer. He starts with his father, and he starts with a question, not a verdict. Long after, his grandson Ya'qub (AS) put the same two words to his sons as death came near. They still work. If I were asked today what I worship, could I answer in one sentence, and would my days agree?",
+    "reflectionBn": "এক ছেলে তার পিতা আর গোটা সম্প্রদায়ের সামনে দাঁড়িয়ে দুটি শব্দে প্রশ্ন করেন: তোমরা কিসের ইবাদত কর? উত্তর তাঁর জানা। জিনিসগুলো চোখের সামনেই আছে, আর কিছু পরেই তিনি বলবেন, জগতসমূহের রব ছাড়া এরা সবাই আমার শত্রু। তাহলে প্রশ্ন কেন? নিজে জানার জন্য নয়। প্রশ্নটা তাদের দিয়ে নিজের মুখে, সবার সামনে, নিজেদের ইবাদতের নাম বলিয়ে নেয়। এরপরের প্রতিটি কথা দাঁড়ায় তাদের সেই উত্তরের উপর। শুরুটা তিনি করেন পিতাকে দিয়ে, আর করেন প্রশ্ন দিয়ে, রায় দিয়ে নয়। অনেক পরে তাঁর নাতি ইয়াকুব (আঃ) মৃত্যু ঘনিয়ে এলে ছেলেদের ঠিক এই দুটি শব্দেই প্রশ্ন করেছিলেন। প্রশ্নটা আজও ধার হারায়নি। আজ কেউ যদি আমাকে জিজ্ঞেস করে আমি কিসের ইবাদত করি, আমি কি এক বাক্যে উত্তর দিতে পারব? আর আমার দিনগুলো কি সেই উত্তরের পক্ষে সাক্ষ্য দেবে?",
+    "pointsEn": [
+      "If someone asked me plainly what I worship, what would I say, and what would an honest record of my week say?",
+      "When I speak about faith with the people closest to me, do I begin with a question or with a verdict?",
+      "What do I keep returning to, handing it my best hours, my fears and my hopes, without ever having named it?",
+      "When I ask a question whose answer I already know, is it to help the other person see, or to win?",
+      "What answer to 'what will you worship after me?' am I preparing in the people I will leave behind?"
+    ],
+    "pointsBn": [
+      "কেউ যদি সোজাসুজি জিজ্ঞেস করে আমি কিসের ইবাদত করি, আমি কী বলব? আর আমার এক সপ্তাহের সৎ হিসাব কী বলবে?",
+      "কাছের মানুষদের সঙ্গে ঈমানের কথা বলতে গেলে আমি কি প্রশ্ন দিয়ে শুরু করি, নাকি রায় দিয়ে?",
+      "কোন জিনিসের কাছে আমি বারবার ফিরে যাই, নিজের সেরা সময়, ভয় আর আশা তার হাতে তুলে দিই, অথচ কখনো তার নামটা মুখে আনিনি?",
+      "যে প্রশ্নের উত্তর আমার জানা, তা যখন করি, তখন কি অন্যকে দেখতে সাহায্য করার জন্য করি, নাকি তর্কে জেতার জন্য?",
+      "'আমার পরে তোমরা কিসের ইবাদত করবে?' যাদের রেখে যাব, তাদের মনে এ প্রশ্নের কোন উত্তর আমি তৈরি করে যাচ্ছি?"
+    ],
+    "lessonEn": "Name honestly what you worship and let your days give the same answer; when you raise it with those closest to you, begin with a question and with courtesy, not a verdict.",
+    "lessonBn": "আপনি কিসের ইবাদত করেন, তা সৎভাবে নাম ধরে বলুন, আর আপনার দিনগুলোও যেন একই উত্তর দেয়। কাছের মানুষদের কাছে কথাটা তুলতে চাইলে শুরু করুন প্রশ্ন আর সৌজন্য দিয়ে, রায় দিয়ে নয়।"
   }
 };
 

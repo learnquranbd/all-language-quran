@@ -5063,6 +5063,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:70": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words, Then a Conversation",
+          "bn": "ছয় শব্দের পর কথোপকথন"
+        },
+        "p": [
+          {
+            "en": "Idh qala li-abihi wa-qawmihi ma ta'budun: when he said to his father and his people, what do you worship? Six words in Arabic, and the account of Ibrahim (AS) that 26:69 told the Prophet ﷺ to recite gets under way. Which of his many stories is meant, and why this one, was taken up under that verse. As-Sa'di's note belongs there as well. All that is filed under this verse is its closing clause, which names idh, when, as the word that ties the news to this one occasion.",
+            "bn": "ইয কালা লি-আবীহি ওয়া কাওমিহী মা তা'বুদূন: যখন তিনি তাঁর পিতা ও তাঁর সম্প্রদায়কে বললেন, তোমরা কিসের ইবাদত কর? আরবিতে ছয়টি শব্দ। ২৬:৬৯ আয়াতে আল্লাহ নবী ﷺ-কে ইবরাহীম (আঃ)-এর যে বৃত্তান্ত শোনাতে বলেছিলেন, তার আসল শুরু এখান থেকে। তাঁর অনেক কাহিনির মধ্যে কোনটির কথা, আর কেন এটিই, সে আলোচনা ওই আয়াতেই হয়ে গেছে। সা'দীর টীকাও সেখানকারই। এ আয়াতের নিচে আছে কেবল তার শেষ বাক্যাংশ। তাতে তিনি বলেন, ইয, অর্থাৎ যখন, শব্দটিই খবরটিকে একটিমাত্র উপলক্ষে বেঁধে দিয়েছে।"
+          },
+          {
+            "en": "The verse has two parts. The first names who is spoken to: his father, then his people. The second gives what is said, and that is only two words, ma ta'budun. From here on, the account is carried almost wholly by speech. They said (26:71), he said (26:72), they said (26:74), he said (26:75), and after that his own words run on for verse after verse. Narration gives way to dialogue, and the reader is left listening to a conversation that a single question set going.",
+            "bn": "আয়াতের দুটি অংশ। প্রথম অংশ জানায় কাকে বলা হচ্ছে: আগে তাঁর পিতা, তারপর তাঁর সম্প্রদায়। দ্বিতীয় অংশে কথাটা নিজেই, আর তা মাত্র দুই শব্দের: মা তা'বুদূন। এখান থেকে কাহিনি এগোয় প্রায় পুরোটাই মুখের কথায়। তারা বলল (২৬:৭১), তিনি বললেন (২৬:৭২), তারা বলল (২৬:৭৪), তিনি বললেন (২৬:৭৫), তারপর আয়াতের পর আয়াত জুড়ে চলে তাঁর নিজের কথা। বর্ণনা পিছিয়ে যায়, সামনে আসে সংলাপ। পাঠক তখন শুধু শোনেন এমন এক কথোপকথন, যার সূচনা একটিমাত্র প্রশ্নে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Thing, Not Who",
+          "bn": "কে নয়, কী"
+        },
+        "p": [
+          {
+            "en": "The commentators agree on the sense and put it in nearly the same words. At-Tabari paraphrases: when he said to his father and his people, ayyu shay'in ta'budun, what thing do you worship? Al-Qurtubi's whole comment on the verse is ay, that is, followed by those same three words. Al-Baghawi quotes the verse and follows it with the same gloss. The Muyassar, whose note covers 26:69 and 26:70 together, ends on it as well. On this verse there is no difference between them to set out, and none is invented here.",
+            "bn": "অর্থের ব্যাপারে তাফসীরকারেরা একমত, ভাষাও প্রায় এক। তাবারী আয়াতটি খুলে বলেন: যখন তিনি তাঁর পিতা ও সম্প্রদায়কে বললেন, আইয়ু শাইয়িন তা'বুদূন, তোমরা কোন জিনিসের ইবাদত কর? এ আয়াতে কুরতুবীর পুরো মন্তব্য হলো আই, অর্থাৎ, আর তার পরে ওই তিনটি শব্দ। বাগাভী আয়াতটি উদ্ধৃত করে একই ব্যাখ্যা দেন। মুয়াসসারের টীকা ২৬:৬৯ ও ২৬:৭০ একসঙ্গে ধরে, তার শেষেও আছে এই কথা। এ আয়াতে তাঁদের মধ্যে তুলে ধরার মতো কোনো মতভেদ নেই, আর এখানে কোনো মতভেদ বানানোও হয়নি।"
+          },
+          {
+            "en": "The gloss is worth a moment. In a question, Arabic usually asks who with man and what with ma, and the verse uses ma. The commentators spell that what out as shay', a thing. They go no further with it, but the reply in the next verse fits the word: the people name objects, asnaman, idols (26:71). Ibrahim (AS) does not ask which god they serve or whose favour they hope for. He asks what it is they worship, and leaves the naming to them.",
+            "bn": "ব্যাখ্যাটায় একটু থামা দরকার। প্রশ্নে আরবি সাধারণত 'কে' জানতে চায় মান দিয়ে, আর 'কী' জানতে চায় মা দিয়ে। আয়াতে আছে মা। তাফসীরকারেরা সেই 'কী'-কে খুলে বলেন শাই, অর্থাৎ জিনিস। এর বেশি তাঁরা কিছু বলেন না। তবে পরের আয়াতের উত্তর শব্দটির সঙ্গে মিলে যায়: লোকেরা কিছু বস্তুর নাম বলে, আসনাম, মূর্তি (২৬:৭১)। ইবরাহীম (আঃ) জিজ্ঞেস করেন না তারা কোন দেবতার সেবা করে বা কার অনুগ্রহ চায়। তিনি জানতে চান তারা কিসের ইবাদত করে, আর নাম বলার ভার তাদের উপরই ছেড়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sound Judgement From Early On",
+          "bn": "শুরু থেকেই সঠিক বুঝ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, in the Arabic text fetched for this verse, sets the question inside a longer arc. Allah, he writes, gave Ibrahim his rushd, his sound judgement, min qablu, beforehand, meaning from his childhood to his old age. From the time he grew up and reached young manhood, Ibn Kathir says, he objected to his people's worship of idols alongside Allah, and so he said to his father and his people: what do you worship? The phrase rushdahu min qablu is the wording of 21:51.",
+            "bn": "এ আয়াতের জন্য আনা আরবি পাঠে ইবন কাসীর প্রশ্নটিকে আরও লম্বা এক পথের ভেতরে বসান। তিনি লেখেন, আল্লাহ ইবরাহীমকে তাঁর রুশদ, অর্থাৎ সঠিক বুঝ, দিয়েছিলেন মিন কাবলু, আগে থেকেই, মানে শৈশব থেকে বার্ধক্য পর্যন্ত। ইবন কাসীরের ভাষায়, বেড়ে উঠে যৌবনে পা রাখার সময় থেকেই তিনি আল্লাহর পাশাপাশি মূর্তির ইবাদত করার বিরুদ্ধে কওমের কাছে আপত্তি তুলেছেন। আর তাই পিতা ও সম্প্রদায়কে বলেছিলেন: তোমরা কিসের ইবাদত কর? রুশদাহু মিন কাবলু কথাটি হুবহু ২১:৫১ আয়াতের ভাষা।"
+          },
+          {
+            "en": "Read this way, the question in 26:70 is not a doubt that arrived late. It grows out of a judgement Allah gave him early and that stayed with him. The Qur'an shows how his people spoke of him: after their idols were broken into fragments, they said, we heard a young man, fatan, mention them, who is called Ibrahim (21:60). Ibn Kathir does not cite that verse here, and he does not date this exchange. He says only that the objection began early and held from then on.",
+            "bn": "এভাবে পড়লে ২৬:৭০ আয়াতের প্রশ্ন দেরিতে জাগা কোনো সংশয় নয়। এর শিকড় সেই বুঝে, যা আল্লাহ তাঁকে শুরুতেই দিয়েছিলেন এবং যা আর তাঁকে ছেড়ে যায়নি। তাঁর কওম তাঁকে কীভাবে চিনত, কুরআন তাও দেখায়। মূর্তিগুলো টুকরো টুকরো অবস্থায় পাওয়ার পর তারা বলেছিল, আমরা এক যুবককে, ফাতা, ওগুলোর কথা বলতে শুনেছি, তাকে ইবরাহীম বলে ডাকা হয় (২১:৬০)। ইবন কাসীর এখানে এ আয়াত আনেন না, আর এই কথোপকথন কবে হয়েছিল তাও বলেন না। তিনি শুধু বলেন, আপত্তিটা শুরু হয়েছিল অল্প বয়সে, আর তারপর থেকে আর থামেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Opening Elsewhere",
+          "bn": "একই সূচনা অন্য সূরায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then explains the question in the words of another verse: ma hadhihi t-tamathilu llati antum laha 'akifun, what are these statues to which you are devoted? That is 21:52 word for word, and the English abridgement of his tafsir gives the same gloss. By glossing 26:70 with 21:52, he reads the two as the same question. The open what of this verse is given a face. The word hadhihi, these, points at things within sight, standing before the people as he spoke.",
+            "bn": "এরপর ইবন কাসীর প্রশ্নটির ব্যাখ্যা দেন আরেক আয়াতের ভাষায়: মা হাযিহিত তামাসীলুল্লাতী আনতুম লাহা আকিফূন, এই মূর্তিগুলো কী, যাদের পূজায় তোমরা লেগে আছ? এটি হুবহু ২১:৫২ আয়াত। তাঁর তাফসীরের ইংরেজি সংক্ষিপ্ত সংস্করণেও একই ব্যাখ্যা আছে। ২৬:৭০ আয়াতের ব্যাখ্যায় ২১:৫২ এনে তিনি দুটি আয়াতকে একই প্রশ্ন হিসেবে পড়েন। এতে এ আয়াতের খোলা 'কী' একটা চেহারা পায়। হাযিহি, অর্থাৎ এইগুলো, শব্দটি ইশারা করে চোখের সামনের জিনিসের দিকে। তিনি যখন কথা বলছিলেন, জিনিসগুলো তখন লোকদের সামনেই দাঁড়িয়ে ছিল।"
+          },
+          {
+            "en": "The opening clause itself recurs. Idh qala li-abihi wa-qawmihi, when he said to his father and his people, stands at 21:52, here at 26:70 and at 37:85, and, with Ibrahim named, at 43:26. Three times a question follows. In al-Anbiya' it is what are these statues; here, what do you worship; in as-Saffat, madha ta'budun, a near twin of this verse, followed by a second question: is it a falsehood, gods other than Allah, that you want (37:86)? At 43:26 a declaration takes the question's place: I am free of what you worship.",
+            "bn": "শুরুর বাক্যাংশটাও কুরআনে বারবার ফিরে আসে। ইয কালা লি-আবীহি ওয়া কাওমিহী, যখন তিনি তাঁর পিতা ও সম্প্রদায়কে বললেন: এ কথা আছে ২১:৫২ আয়াতে, এখানে ২৬:৭০ আয়াতে, ৩৭:৮৫ আয়াতে, আর ইবরাহীমের নামসহ ৪৩:২৬ আয়াতে। তিনবার এর পরে আসে প্রশ্ন। সূরা আম্বিয়ায় প্রশ্নটি হলো, এই মূর্তিগুলো কী; এখানে, তোমরা কিসের ইবাদত কর; সূরা সাফফাতে, মাযা তা'বুদূন, প্রায় এ আয়াতেরই যমজ। সেখানে এর পরে আসে আরেক প্রশ্ন: তোমরা কি আল্লাহকে ছেড়ে মনগড়া উপাস্য চাও (৩৭:৮৬)? আর ৪৩:২৬ আয়াতে প্রশ্নের জায়গা নেয় এক ঘোষণা: তোমরা যার ইবাদত কর, তা থেকে আমি মুক্ত।"
+          },
+          {
+            "en": "A small detail sits in the Arabic text fetched for this verse. Retelling the line, Ibn Kathir writes madha ta'budun, the as-Saffat form, rather than ma ta'budun, and nothing in his comment turns on the difference. Taken together, these passages show the Qur'an coming back again and again to Ibrahim (AS) before his father and his people, each time bringing forward something else he said. Whether they record a single occasion or several, none of the fetched commentaries says, and none lays all four side by side. The comparison is drawn from the text itself.",
+            "bn": "এ আয়াতের জন্য আনা আরবি পাঠে ছোট্ট একটা খুঁটিনাটিও আছে। বাক্যটি আবার বলতে গিয়ে ইবন কাসীর লেখেন মাযা তা'বুদূন, যা সূরা সাফফাতের রূপ, মা তা'বুদূন নয়। তাঁর ব্যাখ্যার কিছুই এ পার্থক্যের উপর নির্ভর করে না। সব মিলিয়ে আয়াতগুলো দেখায়, কুরআন বারবার ফিরে যায় পিতা ও সম্প্রদায়ের সামনে দাঁড়ানো ইবরাহীম (আঃ)-এর কাছে, আর প্রতিবার সামনে আনে তাঁর অন্য কোনো কথা। এগুলো একই উপলক্ষের, নাকি আলাদা আলাদা উপলক্ষের, আনা তাফসীরগুলোর কোনোটিই তা বলে না। চারটি আয়াতকে পাশাপাশিও রাখে না কেউ। তুলনাটি পাঠ থেকেই টানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question He Could Answer",
+          "bn": "যে প্রশ্নের উত্তর তাঁর জানা"
+        },
+        "p": [
+          {
+            "en": "Did Ibrahim (AS) need to be told? The dialogue that follows says he did not. Two verses on he asks whether these objects hear their worshippers when they call, or bring them benefit or harm (26:72 and 26:73), and soon after he calls them enemies to him, all except the Lord of the worlds (26:77). A man who reasons like that knew what his people bowed to before he asked. None of the commentaries fetched for this verse spells this out; it is drawn from the exchange itself.",
+            "bn": "ইবরাহীম (আঃ)-এর কি জানার দরকার ছিল? পরের সংলাপ বলে, ছিল না। দুই আয়াত পরেই তিনি জিজ্ঞেস করেন, ডাকলে এগুলো কি তাদের কথা শোনে, কিংবা উপকার বা ক্ষতি করতে পারে (২৬:৭২ ও ২৬:৭৩)? কিছু পরে বলেন, জগতসমূহের রব ছাড়া এরা সবাই আমার শত্রু (২৬:৭৭)। যিনি এভাবে যুক্তি সাজান, প্রশ্ন করার আগেই তিনি জানতেন তাঁর কওম কিসের সামনে মাথা নোয়ায়। এ আয়াতের জন্য আনা কোনো তাফসীর কথাটা খুলে বলে না। এটি সংলাপ থেকেই বোঝা যায়।"
+          },
+          {
+            "en": "So the question does something other than gather information. It has the people name their worship in their own words, aloud, in front of the man who asked. And they do, readily: na'budu asnaman fa-nazallu laha 'akifin, we worship idols and remain devoted to them (26:71). Two words drew five. From then on their own reply, not a charge of his, is the ground for every question that comes after. He never has to accuse them of worshipping idols. They have already said so themselves.",
+            "bn": "তাহলে প্রশ্নটার কাজ তথ্য জোগাড় করা নয়, অন্য কিছু। প্রশ্নটা লোকদের দিয়ে, প্রশ্নকারীর সামনেই, নিজেদের ভাষায় জোরে নিজেদের ইবাদতের নাম বলিয়ে নেয়। আর তারা বলেও ফেলে, কোনো দ্বিধা ছাড়াই: না'বুদু আসনামান ফানাযাল্লু লাহা আকিফীন, আমরা মূর্তির ইবাদত করি আর তাদের নিয়েই লেগে থাকি (২৬:৭১)। দুই শব্দের প্রশ্নে পাঁচ শব্দের উত্তর। এরপর থেকে পরের প্রতিটি প্রশ্নের ভিত্তি তাঁর কোনো অভিযোগ নয়, তাদের নিজেদের উত্তর। মূর্তিপূজার অভিযোগ তাঁকে কখনো তুলতে হয় না। সে কথা তারা নিজেরাই বলে দিয়েছে।"
+          },
+          {
+            "en": "There is a further echo. The word they use of themselves, 'akifin, devoted, is the word of 21:52 that Ibn Kathir borrows for his gloss: antum laha 'akifun, you are devoted to them. In al-Anbiya' Ibrahim (AS) uses it of them; here they use it of themselves, and a description from outside becomes their own admission. Ibn Kathir's English abridgement glosses their reply in plain terms: we are devoted to worshipping them and praying to them. The same word stands on both sides of the exchange.",
+            "bn": "এখানে আরেকটা প্রতিধ্বনিও আছে। নিজেদের বেলায় তারা যে শব্দ ব্যবহার করে, আকিফীন, অর্থাৎ লেগে থাকা, সেটি ২১:৫২ আয়াতের শব্দ, যা ইবন কাসীর তাঁর ব্যাখ্যায় এনেছেন: আনতুম লাহা আকিফূন, তোমরা তাদের পূজায় লেগে আছ। সূরা আম্বিয়ায় ইবরাহীম (আঃ) শব্দটি বলেন তাদের সম্পর্কে, আর এখানে তারা নিজেরাই নিজেদের সম্পর্কে বলে। বাইরের বর্ণনা হয়ে যায় তাদের নিজের স্বীকারোক্তি। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ তাদের উত্তরকে সোজা ভাষায় ব্যাখ্যা করে: আমরা তাদের ইবাদতে আর তাদের কাছে প্রার্থনায় লেগে থাকি। সংলাপের দুই দিকেই একই শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Father Addressed First",
+          "bn": "সবার আগে পিতা"
+        },
+        "p": [
+          {
+            "en": "Li-abihi wa-qawmihi: to his father and his people. The father comes first, the people after. The verb that follows is plural, ta'budun, you all worship, so the father is asked nothing harsher than anyone else, and nothing softer. The fetched commentaries say nothing about this order. What the text shows is that the person nearest to Ibrahim (AS) heard the question along with everyone else, not after them, and that the son did not leave his own house out of what he asked his people.",
+            "bn": "লি-আবীহি ওয়া কাওমিহী: তাঁর পিতা ও তাঁর সম্প্রদায়কে। আগে পিতা, পরে সম্প্রদায়। পরের ক্রিয়াটি বহুবচন, তা'বুদূন, তোমরা সবাই ইবাদত কর। ফলে পিতাকে বাকিদের চেয়ে কঠিন কিছু জিজ্ঞেস করা হয়নি, নরম কিছুও নয়। আনা তাফসীরগুলো এই ক্রম নিয়ে কিছু বলে না। পাঠ যা দেখায় তা হলো, ইবরাহীম (আঃ)-এর সবচেয়ে কাছের মানুষটি প্রশ্নটা শুনেছেন সবার সঙ্গেই, পরে নয়। কওমকে যা জিজ্ঞেস করেছেন, নিজের ঘরকে তার বাইরে রাখেননি।"
+          },
+          {
+            "en": "Nothing in the question is an insult. It names no one, mocks nothing and passes no sentence; it asks. The Qur'an shows elsewhere how he spoke when he spoke to his father alone. Four appeals in a row open with ya abati, O my father (19:42 to 19:45), and the last of them tells his father that he fears a punishment from the Most Merciful might touch him. In those verses he speaks throughout as a son. The courtesy is part of what the question teaches, not an ornament added to it.",
+            "bn": "প্রশ্নে কোনো অপমান নেই। কারও নাম ধরে খোঁচা নেই, কোনো কিছু নিয়ে বিদ্রূপ নেই, কোনো রায়ও নেই। আছে শুধু জিজ্ঞাসা। পিতার সঙ্গে একান্তে তিনি কীভাবে কথা বলতেন, কুরআন অন্য জায়গায় তা দেখায়। পরপর চারটি আবেদন শুরু হয় ইয়া আবাতি, হে আমার পিতা, দিয়ে (১৯:৪২ থেকে ১৯:৪৫)। শেষটিতে তিনি পিতাকে বলেন, আমার ভয় হয় দয়াময়ের কোনো শাস্তি আপনাকে স্পর্শ করবে। এ আয়াতগুলোর পুরোটা জুড়ে তিনি কথা বলেন সন্তান হিসেবেই। এই সৌজন্য প্রশ্নটির শিক্ষারই অংশ, বাড়তি অলংকার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words Handed Down",
+          "bn": "প্রজন্মান্তরে দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The same two words return in the Qur'an inside the family of Ibrahim (AS) himself. As death approached Ya'qub (AS), he asked his sons, ma ta'buduna min ba'di, what will you worship after me? They answered: your God and the God of your fathers, Ibrahim, Isma'il and Ishaq, one God, and to Him we submit (2:133). The question Ibrahim (AS) put to his father is put again by his grandson to the next generation, and this time the answer names Ibrahim among the fathers.",
+            "bn": "এই দুটি শব্দ কুরআনে আবার ফিরে আসে খোদ ইবরাহীম (আঃ)-এর পরিবারের ভেতরে। ইয়াকুব (আঃ)-এর মৃত্যু যখন ঘনিয়ে এল, তিনি ছেলেদের জিজ্ঞেস করলেন, মা তা'বুদূনা মিন বা'দী, আমার পরে তোমরা কিসের ইবাদত করবে? তারা বলল: আপনার ইলাহ আর আপনার পিতৃপুরুষ ইবরাহীম, ইসমাঈল ও ইসহাকের ইলাহ, সেই একমাত্র ইলাহের ইবাদত করব, আর আমরা তাঁরই অনুগত (২:১৩৩)। যে প্রশ্ন ইবরাহীম (আঃ) পিতাকে করেছিলেন, তাঁর নাতি সেটিই আবার করলেন পরের প্রজন্মকে। এবার উত্তরে পিতৃপুরুষদের মধ্যে আছে ইবরাহীমেরই নাম।"
+          },
+          {
+            "en": "Both answers lean on fathers. Ibrahim's people said, we found our fathers doing thus (26:74). Ya'qub's sons said, the God of your fathers. What separates them is not the appeal itself but what the fathers are followed in. Elsewhere the two words turn from question into declaration. Ibrahim (AS) tells his father and his people, I am free of what you worship (43:26), and the Prophet ﷺ is told to say, la a'budu ma ta'budun, I do not worship what you worship (109:2). None of the fetched commentators draws these links; they are the Qur'an's own wording.",
+            "bn": "দুই উত্তরই পিতৃপুরুষের দোহাই দেয়। ইবরাহীমের কওম বলেছিল, আমরা আমাদের বাপদাদাদের এমনই করতে দেখেছি (২৬:৭৪)। ইয়াকুবের ছেলেরা বলেছিল, আপনার পিতৃপুরুষদের ইলাহ। পার্থক্যটা দোহাই দেওয়ায় নয়, পিতৃপুরুষদের কোন জিনিসে অনুসরণ করা হচ্ছে তাতে। অন্য জায়গায় এই দুটি শব্দ প্রশ্ন থেকে ঘোষণা হয়ে যায়। ইবরাহীম (আঃ) পিতা ও সম্প্রদায়কে বলেন, তোমরা যার ইবাদত কর, তা থেকে আমি মুক্ত (৪৩:২৬)। আর নবী ﷺ-কে বলতে বলা হয়, লা আ'বুদু মা তা'বুদূন, তোমরা যার ইবাদত কর, আমি তার ইবাদত করি না (১০৯:২)। আনা তাফসীরকারদের কেউ এ সংযোগগুলো টানেননি। এগুলো কুরআনের নিজের ভাষা।"
+          },
+          {
+            "en": "In this surah, where the question leads is plain. It ends in the declaration of 26:77, they are enemies to me except the Lord of the worlds, and in the description of that Lord that begins at 26:78. Ibn Kathir's English abridgement sets that defiance beside the words of Nuh (AS) in 10:71, of Hud (AS) in 11:54 to 11:56, and Ibrahim's own in 6:81. No tafsir fetched for this verse attaches a hadith to it, and none is brought in here.",
+            "bn": "এ সূরায় প্রশ্নটা কোথায় গিয়ে পৌঁছায়, তা স্পষ্ট। তা শেষ হয় ২৬:৭৭ আয়াতের ঘোষণায়: জগতসমূহের রব ছাড়া এরা সবাই আমার শত্রু। আর সেই রবের পরিচয়ে, যা শুরু হয় ২৬:৭৮ আয়াত থেকে। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ এই নির্ভীক ঘোষণাকে পাশাপাশি রাখে নূহ (আঃ)-এর কথার সঙ্গে (১০:৭১), হূদ (আঃ)-এর কথার সঙ্গে (১১:৫৪ থেকে ১১:৫৬), আর ইবরাহীম (আঃ)-এর নিজের কথার সঙ্গে (৬:৮১)। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Warrant, Only a Question",
+          "bn": "অনুমতি নয়, কেবল প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "One thing must be said without hedging. The people addressed here are Ibrahim's (AS) own idol-worshipping people, in an account the Qur'an narrates. The verse describes what the text describes, their worship and his question, and licenses nothing against any living person or community. It gives no one a right to interrogate a neighbour, a relative or a stranger about his faith, or to treat anyone with contempt. What it sets out is a way of speaking: a question, asked of those nearest first, with courtesy.",
+            "bn": "একটা কথা কোনো দ্বিধা ছাড়াই বলা দরকার। এখানে যাদের সম্বোধন করা হয়েছে, তারা ইবরাহীম (আঃ)-এর নিজের মূর্তিপূজারী কওম, কুরআনের বর্ণিত এক কাহিনির মানুষ। আয়াতটি পাঠে যা আছে কেবল তা-ই বর্ণনা করে: তাদের ইবাদত আর তাঁর প্রশ্ন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা অচেনা কাউকে তার ঈমান নিয়ে জেরা করার অধিকার এ আয়াত কাউকে দেয় না, কাউকে তুচ্ছ করারও নয়। এটি যা শেখায় তা কথা বলার এক ধরন: প্রশ্ন, আগে কাছের মানুষদের, আর সৌজন্যের সঙ্গে।"
+          },
+          {
+            "en": "Then the question comes to the reader. Put to a believer, ma ta'budun has a ready answer: Allah. But look again at the shape of the people's reply in 26:71. They named what they worshipped and then described their days: we remain devoted to it. What they worshipped was false, yet their answer matched how they lived. The verse leaves a harder test than naming. If my answer is Allah, would an honest account of my hours, my fears and my hopes say the same thing?",
+            "bn": "তারপর প্রশ্নটা এসে দাঁড়ায় পাঠকের সামনে। একজন মুমিনকে জিজ্ঞেস করলে মা তা'বুদূনের উত্তর তৈরিই আছে: আল্লাহ। কিন্তু ২৬:৭১ আয়াতে লোকদের উত্তরের গড়নটা আবার দেখুন। তারা কিসের ইবাদত করে তা বলল, তারপর নিজেদের দিনগুলোর বর্ণনা দিল: আমরা তাদের নিয়েই লেগে থাকি। তাদের উপাস্য ছিল মিথ্যা, তবু উত্তরটা তাদের জীবনের সঙ্গে মিলে যেত। নাম বলার চেয়ে কঠিন এক পরীক্ষা আয়াতটি রেখে যায়। আমার উত্তর যদি হয় আল্লাহ, তাহলে আমার সময়, আমার ভয় আর আমার আশার সৎ হিসাবও কি একই কথা বলবে?"
+          },
+          {
+            "en": "Nor does the question stop with oneself. Ya'qub (AS) put it to his sons as his life drew to a close, asking what they would worship after him (2:133). Ibrahim (AS) put it first to his father. Between the two lies every household where it can still be asked gently, by a son to a father, by a father to his children. Two words are enough, if they are asked with the courtesy the Qur'an records, and answered honestly, by whoever asks as much as by whoever is asked.",
+            "bn": "প্রশ্নটা নিজের কাছে এসেই থেমে যায় না। জীবনের শেষ প্রান্তে ইয়াকুব (আঃ) তা রেখেছিলেন ছেলেদের সামনে, জানতে চেয়েছিলেন তাঁর পরে তারা কিসের ইবাদত করবে (২:১৩৩)। ইবরাহীম (আঃ) প্রথম এ প্রশ্ন করেছিলেন পিতাকে। এই দুইয়ের মাঝে আছে প্রতিটি ঘর, যেখানে আজও প্রশ্নটা নরম করে করা যায়, ছেলে বাবাকে, বাবা সন্তানদের। দুটি শব্দই যথেষ্ট, যদি তা করা হয় কুরআনে বর্ণিত সেই সৌজন্য নিয়ে, আর উত্তর আসে সততার সঙ্গে। যে প্রশ্ন করে, সততা তার কাছেও ততটাই কাম্য, যতটা যাকে প্রশ্ন করা হয় তার কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "26:72": {
     "sections": [
       {
