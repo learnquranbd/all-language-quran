@@ -46537,6 +46537,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Warnings often lie beside the roads you already travel. Slow down and read what you pass every day, instead of letting familiarity turn a sign into scenery.",
     "lessonBn": "সতর্কবাণী প্রায়ই পড়ে থাকে আপনার রোজকার পথের ধারেই। চেনা হয়ে যাওয়ায় নিদর্শনকে নিছক দৃশ্য বানিয়ে ফেলবেন না; একটু থামুন, যা রোজ পেরিয়ে যান তা পড়ুন।"
+  },
+  "15:42": {
+    "reflectionEn": "Iblis has just sworn to mislead them all. The answer does not argue with him; it draws a line. Over My servants you will have no authority, except those who follow you. The door, then, is following. He can whisper, decorate and wait, but the verse gives him no hold on the hearts of Allah's servants unless they walk after him. That is a comfort and a charge at once. A slip does not mean he owns me, because the road back through repentance stays open. Yet each time I go along with what I know is wrong, I hand him a little of the authority this verse denies him. Whose invitation am I following today, and do I notice the moment I begin?",
+    "reflectionBn": "ইবলীস এইমাত্র কসম খেয়েছে, সবাইকে সে পথভ্রষ্ট করবে। জবাবে তার সঙ্গে তর্ক নেই, আছে একটা সীমারেখা। আমার বান্দাদের উপর তোমার কোনো আধিপত্য থাকবে না, তবে যারা তোমার পেছনে চলে তারা ছাড়া। দরজা তাহলে একটাই: অনুসরণ। সে কুমন্ত্রণা দিতে পারে, মন্দকে সাজিয়ে দেখাতে পারে, ওত পেতে থাকতে পারে। কিন্তু আল্লাহর বান্দারা নিজে তার পিছু না নিলে তাদের অন্তরের উপর কোনো দখল এ আয়াত তাকে দেয় না। কথাটা একসঙ্গে সান্ত্বনা আর দায়িত্ব। একবার পা পিছলালেই আমি তার হয়ে যাই না, তওবার পথ খোলা থাকে। তবু জেনেশুনে যতবার অন্যায়ের সঙ্গে তাল মেলাই, এ আয়াত তাকে যে আধিপত্য দেয়নি, তার খানিকটা আমি নিজ হাতে তুলে দিই। আজ আমি কার ডাকে চলছি? আর পিছু নেওয়া যখন শুরু হয়, সেই মুহূর্তটা কি টের পাই?",
+    "pointsEn": [
+      "When I give in to something I know is wrong, do I call it being overpowered, or do I admit that I followed?",
+      "Which small habit of going along, a glance, a word, a delay, has given the whisperer more room in my life than this verse allows him?",
+      "After a slip, do I let it persuade me that I now belong to him, or do I turn back to Allah quickly in repentance?",
+      "What does being Allah's servant look like in my ordinary day: in my prayer, my obedience and the things I refuse?",
+      "Do I seek refuge with Allah the moment I feel the pull, or only after I have already gone along with it?"
+    ],
+    "pointsBn": [
+      "জেনেশুনে কোনো অন্যায়ের কাছে হার মানলে আমি কি বলি যে আমাকে কাবু করে ফেলা হয়েছে, নাকি স্বীকার করি যে আমি নিজেই পিছু নিয়েছিলাম?",
+      "তাল মেলানোর কোন ছোট অভ্যাস, একটা দৃষ্টি, একটা কথা, একটু গড়িমসি, আমার জীবনে কুমন্ত্রণাদাতাকে এ আয়াতের দেওয়া সীমার চেয়ে বেশি জায়গা করে দিয়েছে?",
+      "পা পিছলে গেলে আমি কি ভেবে বসি যে এখন আমি তারই লোক? নাকি দ্রুত তওবা করে আল্লাহর দিকে ফিরে আসি?",
+      "আমার সাধারণ একটা দিনে আল্লাহর বান্দা হওয়ার চেহারা কেমন: আমার নামাজে, আমার আনুগত্যে, আর যা আমি ফিরিয়ে দিই তাতে?",
+      "টান অনুভব করার সঙ্গে সঙ্গেই কি আমি আল্লাহর আশ্রয় চাই, নাকি তখন চাই যখন তাল মেলানো হয়ে গেছে?"
+    ],
+    "lessonEn": "Satan has no authority over Allah's servants except those who follow him: refuse to follow, seek refuge with Allah, and if you slip, return to Him at once in repentance.",
+    "lessonBn": "যারা শয়তানের পিছু নেয় তারা ছাড়া আল্লাহর বান্দাদের উপর তার কোনো আধিপত্য নেই। তাই তার পিছু নেবেন না, আল্লাহর আশ্রয় চান, আর পা পিছলে গেলে সঙ্গে সঙ্গে তওবা করে তাঁর দিকে ফিরে আসুন।"
   }
 };
 

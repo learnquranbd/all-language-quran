@@ -3111,6 +3111,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Your Servants to Mine",
+          "bn": "‘আপনার বান্দা’ থেকে ‘আমার বান্দা’"
+        },
+        "p": [
+          {
+            "en": "The verse is part of Allah's reply to a vow. In 15:39 Iblis said he would make things look fair to people on the earth and mislead them all, and in 15:40 he excepted only the chosen servants among them. In 15:41 Allah answered that this is a straight path to Him. Then come 11 Arabic words: inna 'ibadi laysa laka 'alayhim sultanun illa mani ttaba'aka mina l-ghawin. Indeed My servants: you will have no authority over them, except whoever follows you from among the deviators.",
+            "bn": "আয়াতটি এক কসমের জবাবে আল্লাহর উত্তরের অংশ। ১৫:৩৯ আয়াতে ইবলীস বলেছিল, পৃথিবীতে সে মানুষের চোখে মন্দকে সুন্দর করে দেখাবে আর সবাইকে পথভ্রষ্ট করবে। ১৫:৪০ আয়াতে সে কেবল তাদের মধ্যকার বাছাই করা বান্দাদের বাদ রেখেছিল। ১৫:৪১ আয়াতে আল্লাহ জানালেন, এটাই তাঁর কাছে পৌঁছানোর সরল পথ। তারপর আসে ১১টি আরবি শব্দ: ইন্না ইবাদী লাইসা লাকা আলাইহিম সুলতানুন ইল্লা মানিত্তাবাআকা মিনাল গাউইন। নিশ্চয়ই আমার বান্দারা, তাদের উপর তোমার কোনো আধিপত্য থাকবে না, তবে বিপথগামীদের মধ্যে যারা তোমার অনুসরণ করে তারা ছাড়া।"
+          },
+          {
+            "en": "The words have shifted between the vow and the reply. Iblis spoke of 'ibadaka, Your servants, and only of the chosen among them. The reply says 'ibadi, My servants, in Allah's own voice. Al-Muyassar paraphrases 15:41 and 15:42 together and begins it with the road: this is a straight, even way that leads to Me and to the abode of My honour. Only then does it turn to Iblis. The verse itself ends on the word that carries its weight: ittaba'aka, follows you.",
+            "bn": "কসম আর জবাবের মাঝে শব্দ বদলে গেছে। ইবলীস বলেছিল ইবাদাকা, আপনার বান্দারা, আর তাও কেবল তাদের মধ্যকার বাছাই করা লোকদের কথা। জবাবে আল্লাহ নিজের ভাষায় বলেন ইবাদী, আমার বান্দারা। মুয়াসসার ১৫:৪১ ও ১৫:৪২ একসঙ্গে ব্যাখ্যা করে, আর শুরু করে পথের কথা দিয়ে: এটা সোজা, ভারসাম্যপূর্ণ পথ, যা আমার কাছে আর আমার সম্মানের ঘরে পৌঁছে দেয়। তারপরই কথা ফেরে ইবলীসের দিকে। আয়াত নিজে শেষ হয় সেই শব্দে, যার উপর পুরো কথার ভার: ইত্তাবাআকা, তোমার অনুসরণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Case, a Force, a Heart",
+          "bn": "দলিল, জোর, না অন্তর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases sultan as hujja, an argument or proof: My servants, you have no proof against them, except whoever follows you in the misguidance you called him to, of those who went astray and perished. On his reading the verse concerns standing. Iblis holds no case against Allah's servants that could bind them. The only people over whom he holds anything are those who followed him in what he invited them to, and at-Tabari puts the invitation into the sentence: ma da'awtahu ilayhi, what you called him to.",
+            "bn": "তাবারী সুলতান শব্দের অর্থ করেন হুজ্জাহ, অর্থাৎ দলিল বা প্রমাণ: আমার বান্দাদের বিরুদ্ধে তোমার কোনো দলিল নেই। তবে যে লোক তোমার ডাকা গোমরাহির পথে তোমার পিছু নিয়েছে, যারা বিপথে গিয়ে ধ্বংস হয়েছে তাদের একজন হয়ে, তার কথা আলাদা। তাঁর পাঠে আয়াতটা অবস্থানের কথা বলে। আল্লাহর বান্দাদের বাঁধতে পারে, এমন কোনো দলিল ইবলীসের হাতে নেই। তার যা কিছু দখল, তা কেবল তাদের উপর, যারা তার দাওয়াতে সাড়া দিয়ে তার পিছু নিয়েছে। দাওয়াতের কথাটা তাবারী বাক্যের মধ্যেই এনেছেন: মা দাআওতাহু ইলাইহি, যার দিকে তুমি তাকে ডেকেছ।"
+          },
+          {
+            "en": "Al-Baghawi glosses the same word as quwwa, strength, and then cites the scholars of meanings, ahl al-ma'ani: it means over their hearts. Al-Qurtubi opens his note the same way, saying that the scholars say: meaning, over their hearts. Al-Muyassar builds the heart into its paraphrase: My servants who were sincere to Me, I will not give you authority over their hearts by which you would lead them astray from the straight path; your authority is rather over those who follow you among the misguided who associate partners with Allah.",
+            "bn": "বাগাভী একই শব্দের অর্থ করেন কুওয়াহ, অর্থাৎ শক্তি। তারপর তিনি অর্থবিদ আলিমদের, আহলুল মাআনীর কথা আনেন: এর মানে তাদের অন্তরের উপর। কুরতুবীও তাঁর আলোচনা এভাবেই শুরু করেন, বলেন যে আলিমগণ বলেছেন, এর অর্থ তাদের অন্তরের উপর। মুয়াসসার অন্তরের কথাটা তার ব্যাখ্যার ভেতরেই বসিয়ে দেয়। আমার যে বান্দারা আমার জন্য খাঁটি হয়েছে, তাদের অন্তরের উপর আমি তোমাকে এমন আধিপত্য দেব না, যা দিয়ে তুমি তাদের সরল পথ থেকে সরিয়ে দেবে। তোমার আধিপত্য বরং তাদের উপর, যারা পথহারা মুশরিকদের মধ্য থেকে তোমার অনুসরণ করে।"
+          },
+          {
+            "en": "The glosses differ in what they put first: a case against them for at-Tabari, a force over them for al-Baghawi, a reach into the heart for the scholars he and al-Qurtubi cite and for al-Muyassar. None of them sets one gloss against another. Read with the exception, each leaves Iblis a hold only on those who follow him. Yet two of them, al-Qurtubi and Ma'arif al-Qur'an, say outright that the denial does not mean he never comes near the servants at all; the next sections show how.",
+            "bn": "ব্যাখ্যাগুলোর পার্থক্য এই যে কে কোনটাকে আগে রাখেন। তাবারীর কাছে তাদের বিরুদ্ধে দলিল, বাগাভীর কাছে তাদের উপর জোর, আর বাগাভী ও কুরতুবী যে আলিমদের কথা আনেন তাঁদের কাছে এবং মুয়াসসারের কাছে অন্তর পর্যন্ত পৌঁছানো। তাঁদের কেউ একটি ব্যাখ্যাকে আরেকটির বিপক্ষে দাঁড় করাননি। ব্যতিক্রমের অংশসহ পড়লে প্রত্যেকেই ইবলীসের দখল রাখেন কেবল তার অনুসারীদের উপর। তবু তাঁদের দুজন, কুরতুবী আর মাআরিফুল কুরআন, স্পষ্ট বলেন যে এ অস্বীকারের মানে এই নয় যে সে বান্দাদের কাছেই ঘেঁষতে পারে না। কীভাবে, পরের অংশগুলোতে তা দেখা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Sin Too Wide for Pardon",
+          "bn": "ক্ষমার চেয়ে বড় কোনো গুনাহ নয়"
+        },
+        "p": [
+          {
+            "en": "Two commentators relay a reading from Sufyan ibn 'Uyayna. In al-Baghawi he was asked about this verse and said: its meaning is that you have no authority to cast them into a sin too great for My pardon. Al-Qurtubi gives it in his own wording: no authority to cast them into a sin that would keep My pardon from them and make it narrow for them. Both then describe the servants meant: al-Qurtubi says they are those whom Allah guided, chose, selected and picked out.",
+            "bn": "দুজন তাফসীরকার সুফইয়ান ইবন উয়াইনার একটি ব্যাখ্যা উদ্ধৃত করেন। বাগাভীর বর্ণনায় তাঁকে এ আয়াত সম্পর্কে জিজ্ঞেস করা হলে তিনি বলেন: এর অর্থ, তাদের এমন কোনো গুনাহে ফেলে দেওয়ার ক্ষমতা তোমার নেই, যা আমার ক্ষমার চেয়ে বড়। কুরতুবী একই কথা নিজের শব্দে আনেন: এমন গুনাহে ফেলার ক্ষমতা নেই, যা তাদের থেকে আমার ক্ষমা আটকে দেবে আর তাদের জন্য তা সংকীর্ণ করে দেবে। দুজনেই এরপর বলেন, এখানে কোন বান্দাদের কথা। কুরতুবীর ভাষায়, তারা সেই লোক যাদের আল্লাহ হিদায়াত দিয়েছেন, বেছে নিয়েছেন, পছন্দ করেছেন আর মনোনীত করেছেন।"
+          },
+          {
+            "en": "Sufyan's reading does not promise these servants a life without sin. It promises that no sin of theirs will be of the kind that shuts forgiveness. The limit is placed on the outcome rather than on the approach. That matters for anyone who reads the verse and then remembers his own record. On this reading, a servant who has fallen has not thereby passed into Iblis's authority. What Iblis cannot do is make the fall final, so long as pardon is still sought.",
+            "bn": "সুফইয়ানের ব্যাখ্যা এই বান্দাদের গুনাহমুক্ত জীবনের নিশ্চয়তা দেয় না। নিশ্চয়তা দেয় এটুকু যে তাদের কোনো গুনাহ এমন হবে না, যা ক্ষমার দরজা বন্ধ করে দেয়। সীমাটা টানা হয়েছে পরিণতির উপর, কাছে আসার উপর নয়। যে আয়াতটা পড়ে নিজের আমলনামার কথা মনে করে, তার জন্য কথাটা গুরুত্বপূর্ণ। এই পাঠে কোনো বান্দা গুনাহে পড়ে গেলেই ইবলীসের অধীনে চলে যায় না। ইবলীস যা পারে না, তা হলো সেই পতনকে চূড়ান্ত করে দেওয়া, যতক্ষণ বান্দা ক্ষমা চাইতে থাকে।"
+          },
+          {
+            "en": "Two other commentators name what keeps the servants safe, and they put it differently. As-Sa'di: you have no authority by which you could bend them towards whatever kinds of misguidance you wish, because of their servanthood to their Lord and their compliance with His commands; Allah helped them and protected them from Satan. Ibn Kathir: those for whom I have decreed guidance; you have no way to them and no reaching them. One points to the servants' obedience and Allah's help, the other to His decree.",
+            "bn": "আরও দুজন তাফসীরকার বলেন, বান্দাদের কী রক্ষা করে, আর দুজনের বলার ধরন আলাদা। সা'দী বলেন, তোমার এমন কোনো ক্ষমতা নেই যা দিয়ে তুমি তাদের যেমন খুশি নানা গোমরাহির দিকে ঝুঁকিয়ে দেবে। কারণ তারা তাদের রবের বান্দা হয়ে থাকে আর তাঁর আদেশ মেনে চলে, আল্লাহ তাদের সাহায্য করেছেন আর শয়তান থেকে রক্ষা করেছেন। ইবন কাসীর বলেন, যাদের জন্য আমি হিদায়াত নির্ধারণ করে রেখেছি, তাদের কাছে তোমার কোনো পথ নেই, তাদের নাগাল তুমি পাবে না। একজন দেখান বান্দার আনুগত্য আর আল্লাহর সাহায্যের দিকে, অন্যজন তাঁর নির্ধারণের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Azallahuma and Istazallahum",
+          "bn": "আযাল্লাহুমা আর ইসতাযাল্লাহুম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises an objection himself. Someone might say: Allah told of Adam and Hawwa' (AS), fa-azallahuma ash-shaytan, then Satan caused the two of them to slip, in 2:36, and of a number of the Prophet's Companions, innama stazallahumu sh-shaytanu bi-ba'di ma kasabu, in 3:155. His answer is the reading already given. Satan has no authority over their hearts, nor over the seat of their faith, and he does not cast them into a sin that ends in its not being accepted. Rather, repentance removes it and returning erases it.",
+            "bn": "কুরতুবী নিজেই একটি আপত্তি তোলেন। কেউ বলতে পারে, আল্লাহ তো আদম ও হাওয়া (আঃ) সম্পর্কে বলেছেন, ফা আযাল্লাহুমাশ শাইতান, অতঃপর শয়তান তাদের দুজনের পদস্খলন ঘটাল (২:৩৬)। আর নবীর একদল সাহাবী সম্পর্কে বলেছেন, ইন্নামাসতাযাল্লাহুমুশ শাইতানু বিবা'দি মা কাসাবূ (৩:১৫৫)। তাঁর উত্তর আগের সেই ব্যাখ্যাই। তাদের অন্তরের উপর শয়তানের কোনো আধিপত্য নেই, তাদের ঈমানের জায়গাতেও নেই। এমন গুনাহেও সে তাদের ফেলতে পারে না, যার পরিণাম কবুল না হওয়া। বরং তওবা তা দূর করে দেয়, আর আল্লাহর দিকে ফিরে আসা তা মুছে দেয়।"
+          },
+          {
+            "en": "He adds two pointers. Adam's leaving the Garden, he says, was not a punishment for what he took, as he explained under al-Baqara; and what concerns the Companions has already been said under Al 'Imran. Ma'arif al-Qur'an raises the same two verses and answers alike. The chosen servants' hearts and minds never come under Satan's sway so far that they would not be alerted to their error and so stay without repentance for ever, or fall into a sin whose forgiveness has become impossible.",
+            "bn": "এরপর তিনি দুটি ইঙ্গিত যোগ করেন। তিনি বলেন, জান্নাত থেকে আদমের বের হওয়া তাঁর খাওয়ার শাস্তি ছিল না, সূরা বাকারায় তিনি তা ব্যাখ্যা করেছেন। আর সাহাবীদের ব্যাপারে কথা আগেই সূরা আলে ইমরানে বলা হয়েছে। মাআরিফুল কুরআনও এই দুই আয়াতের প্রশ্ন তোলে, আর একইভাবে উত্তর দেয়। আল্লাহর বাছাই করা বান্দাদের অন্তর ও বুদ্ধি কখনো শয়তানের এতটা কবজায় যায় না যে তারা নিজেদের ভুল টেরই পাবে না, ফলে চিরকাল তওবা থেকে বঞ্চিত থাকবে। এমন গুনাহেও তারা পড়ে না, যার ক্ষমা অসম্ভব হয়ে গেছে।"
+          },
+          {
+            "en": "Ma'arif then gives its reason: Adam and Hawwa' (AS) made their repentance and it was accepted, and the Companions concerned made theirs too, so what happened to them was forgiven. On both readings the verse does not describe people whom Satan never approaches; it describes people he cannot keep. Whether the chosen are guarded from every sin is a further question among theologians, and this page does not take it up. It stays with what the two commentators say and uses the Qur'an's own words for the two verses.",
+            "bn": "এরপর মাআরিফুল কুরআন কারণ জানায়: আদম ও হাওয়া (আঃ) তওবা করেছিলেন, আর তা কবুল হয়েছিল। সংশ্লিষ্ট সাহাবীরাও তওবা করেছিলেন, তাই তাঁদের যা ঘটেছিল তা ক্ষমা করা হয়েছে। দুই ব্যাখ্যাতেই আয়াতটি এমন লোকদের ছবি আঁকে না, যাদের কাছে শয়তান কখনো আসে না। ছবি আঁকে এমন লোকদের, যাদের সে ধরে রাখতে পারে না। বাছাই করা বান্দারা প্রতিটি গুনাহ থেকেই সুরক্ষিত কিনা, সেটা আকীদাবিদদের মধ্যে আলাদা প্রশ্ন, এ লেখা তাতে যায় না। দুই তাফসীরকার যা বলেন, এ লেখা সেখানেই থাকে, আর দুই আয়াতের বেলায় কুরআনের নিজের শব্দই ব্যবহার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most Times, and a Night Asleep",
+          "bn": "বেশির ভাগ সময়, এক রাতের ঘুম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then leaves two possibilities open. The words you have no authority over them may be specific to those whom Allah guards, or they may hold in most times and states. He adds that Satan's getting hold can even end in relief from distress, and gives the night Bilal slept: the Prophet ﷺ and his Companions did not wake until the sun had risen, they asked in alarm what would expiate their negligence in prayer, and he relieved them by saying that there is no negligence in sleep.",
+            "bn": "এরপর কুরতুবী দুটি সম্ভাবনা খোলা রাখেন। ‘তাদের উপর তোমার কোনো আধিপত্য নেই’ কথাটি হতে পারে কেবল তাদের জন্য, যাদের আল্লাহ হেফাজত করেন। আবার হতে পারে বেশির ভাগ সময় ও অবস্থার কথা। তিনি যোগ করেন, শয়তানের এই দখলও কখনো কখনো কষ্ট দূর হওয়ার উপলক্ষ হয়ে যায়। উদাহরণ দেন বিলালের ঘুমের রাতটির। নবী ﷺ ও সাহাবীরা সূর্য ওঠা পর্যন্ত জাগেননি। ঘাবড়ে গিয়ে তাঁরা জানতে চাইলেন, নামাজে তাঁদের এই অবহেলার কাফফারা কী। নবী ﷺ বললেন, ঘুমের মধ্যে কোনো অবহেলা নেই, আর এভাবে তাঁদের দুশ্চিন্তা দূর করলেন।"
+          },
+          {
+            "en": "Al-Qurtubi names no source. One narration in Sahih Muslim (680) reads in full: \"Abu Huraira reported: We stopped for rest along with the Messenger of Allah (ﷺ) and did not awake till the sun rose. The Apostle of Allah (ﷺ) then told us that everybody should take hold of his camel's nosestring (get out of this ground) for it was the place where devil had visited us. We did accordingly. He then called for water and performed ablution and then performed two prostrations. Ya'qub said: Then he prayed (performed) two prostrations. then takbir was pronounced for prayer and then he offered the morning prayer (in congregation).\"",
+            "bn": "কুরতুবী কোনো সূত্রের নাম বলেননি। সহীহ মুসলিমের (৬৮০) একটি বর্ণনা পুরোটা এই: আমরা রাসূলুল্লাহ ﷺ-এর সঙ্গে রাতে যাত্রাবিরতি করলাম, আর সূর্য ওঠা পর্যন্ত জাগলাম না। তখন নবী ﷺ বললেন, প্রত্যেকে যেন নিজের উটের মাথার রশি ধরে (এ জায়গা ছেড়ে যায়), কারণ এটা এমন জায়গা যেখানে শয়তান আমাদের কাছে হাজির হয়েছিল। আমরা তাই করলাম। এরপর তিনি পানি আনিয়ে অজু করলেন, তারপর দুটি সিজদা করলেন। ইয়াকুব বলেন: তারপর তিনি দুই সিজদা আদায় করলেন। তারপর নামাজের ইকামত হলো, আর তিনি ফজরের নামাজ পড়ালেন (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Muslim's long narration from Abu Qatada (681) confirms the reply al-Qurtubi cites: the Companions whispered about expiation for their negligence, and the Prophet ﷺ told them that there is no negligence in sleep; negligence lies with whoever leaves a prayer until the next prayer's time comes. Neither narration is about this verse; al-Qurtubi brings the night only as an illustration, and none of the commentators read here attaches a sound hadith to 15:42. A further detail he gives about how Bilal fell asleep is not in these narrations, and is left aside.",
+            "bn": "আবু কাতাদা (রাঃ) থেকে মুসলিমের দীর্ঘ বর্ণনা (৬৮১) কুরতুবীর উদ্ধৃত উত্তরটির সমর্থন দেয়। সাহাবীরা নিজেদের অবহেলার কাফফারা নিয়ে কানাকানি করছিলেন। নবী ﷺ তাঁদের বললেন, ঘুমের মধ্যে কোনো অবহেলা নেই। অবহেলা তার, যে এক নামাজ ফেলে রাখে পরের নামাজের ওয়াক্ত আসা পর্যন্ত। দুই বর্ণনার কোনোটিই এ আয়াত নিয়ে নয়। কুরতুবী রাতটির কথা আনেন কেবল দৃষ্টান্ত হিসেবে, আর এখানে পড়া কোনো তাফসীর ১৫:৪২ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। বিলাল কীভাবে ঘুমিয়ে পড়লেন, সে বিষয়ে কুরতুবী আরেকটি খুঁটিনাটি দেন। তা এই বর্ণনাগুলোতে নেই, তাই এখানে বাদ রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cut Off, or Carved Out",
+          "bn": "বিচ্ছিন্ন, নাকি ভেতর থেকে বাদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the closing clause two words: istithna' munqati', a disconnected exception. In Arabic grammar an exception is called disconnected when what is excepted is not of the kind named before it. On that label the followers were never part of My servants to begin with, and illa does the work of but. Al-Muyassar's paraphrase reads the same way, with lakin in place of illa: but your authority is over those who follow you. On this reading the verse sorts people rather than trimming one group.",
+            "bn": "শেষ বাক্যাংশটির জন্য ইবন কাসীর দুটি শব্দই যথেষ্ট মনে করেন: ইসতিসনা মুনকাতি, বিচ্ছিন্ন ব্যতিক্রম। আরবি ব্যাকরণে ব্যতিক্রমকে বিচ্ছিন্ন বলা হয়, যখন বাদ দেওয়া অংশটি আগে উল্লেখ করা শ্রেণির অন্তর্ভুক্ত নয়। এই নামে বুঝলে অনুসারীরা শুরু থেকেই ‘আমার বান্দা’দের মধ্যে ছিল না, আর ইল্লা এখানে ‘তবে’ বা ‘কিন্তু’-এর কাজ করে। মুয়াসসারের ব্যাখ্যাও একইভাবে চলে, ইল্লার জায়গায় লাকিন বসিয়ে: কিন্তু তোমার আধিপত্য তাদের উপর, যারা তোমার অনুসরণ করে। এই পাঠে আয়াতটি একটি দল থেকে কিছু ছেঁটে ফেলে না, মানুষকে আলাদা দুই ভাগে ভাগ করে।"
+          },
+          {
+            "en": "Al-Qurtubi draws a point of law. This verse and 15:40, he says, show that one may except a little from much or much from a little: ten except a dirham, or ten except nine. Ahmad ibn Hanbal held that only half or less may be excepted. Al-Qurtubi's proof is the pair itself: here the ghawin are excepted from the servants, in 15:40 the servants from the ghawin. His argument counts the followers as excepted from the servants, which Ibn Kathir's label does not. The page settles neither the grammar nor the law.",
+            "bn": "কুরতুবী এখান থেকে একটি ফিকহি মাসআলা বের করেন। তিনি বলেন, এই আয়াত আর ১৫:৪০ প্রমাণ করে যে বেশি থেকে অল্প বাদ দেওয়া যায়, আবার অল্প থেকে বেশিও। যেমন ‘১০, তবে এক দিরহাম বাদে’, কিংবা ‘১০, তবে ৯ বাদে’। আহমাদ ইবন হাম্বলের মত ছিল, অর্ধেক বা তার কম ছাড়া বাদ দেওয়া চলে না। কুরতুবীর দলিল এই আয়াত-জোড়াই: এখানে বান্দাদের থেকে গাউইনদের বাদ দেওয়া হয়েছে, আর ১৫:৪০ আয়াতে গাউইনদের থেকে বান্দাদের। তাঁর যুক্তিতে অনুসারীরা বান্দাদের ভেতর থেকেই বাদ পড়েছে, ইবন কাসীরের নামকরণে তা নয়। ব্যাকরণ কিংবা ফিকহ, কোনো প্রশ্নেরই মীমাংসা এ লেখা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing the Road, Then Leaving",
+          "bn": "পথ চিনেও পথ ছেড়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di defines the word that names the followers. Al-ghawi is the opposite of ar-rashid, the rightly guided: he is the one who knew the truth and left it, while ad-dall, the one astray, left it without knowing it. Following, for as-Sa'di, means accepting Iblis's patronage and obedience in place of obedience to the Most Merciful, and al-Muyassar says the same of those who follow him. At-Tabari calls them those who went astray and perished; al-Qurtubi and al-Muyassar, the misguided who associate partners with Allah; al-Qurtubi points to 16:100 as his proof.",
+            "bn": "অনুসারীদের যে শব্দে ডাকা হয়েছে, সা'দী তার সংজ্ঞা দেন। গাউই হলো রাশিদের, অর্থাৎ সঠিক পথপ্রাপ্তের বিপরীত। সে সত্য চিনেছে, তারপর ছেড়ে দিয়েছে। আর দাল্ল বা পথহারা সে, যে না জেনেই সত্য ছেড়েছে। সা'দীর কাছে অনুসরণের মানে রহমানের আনুগত্যের বদলে ইবলীসের অভিভাবকত্ব আর আনুগত্যে রাজি হয়ে যাওয়া। মুয়াসসারও অনুসারীদের সম্পর্কে একই কথা বলে। তাবারী তাদের বলেন বিপথে গিয়ে ধ্বংস হয়ে যাওয়া লোক। কুরতুবী আর মুয়াসসার বলেন পথহারা মুশরিক, আর কুরতুবী দলিল হিসেবে ১৬:১০০ আয়াতের দিকে ইঙ্গিত করেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a scene between Allah and Iblis and names a quality: following him, which as-Sa'di reads as knowing the road and leaving it. It is a description, and it licenses nobody to call any living person or community Iblis's followers, or to sort the people around them into servants and ghawin. Who is following and who is not is known to Allah. The verse is useful to a reader in one direction only, as a question put to himself about whose invitation he is answering.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি আল্লাহ ও ইবলীসের মধ্যকার একটি দৃশ্যের বর্ণনা দেয় আর একটি গুণের নাম বলে: তার পিছু নেওয়া, সা'দীর পাঠে যার মানে পথ চিনেও তা ছেড়ে যাওয়া। এটা বর্ণনা মাত্র। কোনো জীবিত মানুষ বা সম্প্রদায়কে ইবলীসের অনুসারী বলার, কিংবা আশপাশের লোকদের বান্দা আর গাউইন এই দুই ভাগে ভাগ করার কোনো অনুমতি এ আয়াত কাউকে দেয় না। কে পিছু নিচ্ছে আর কে নিচ্ছে না, তা আল্লাহ জানেন। পাঠকের কাছে আয়াতটির কাজ একটাই দিকে: নিজেকে প্রশ্ন করা, আমি কার ডাকে সাড়া দিচ্ছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refusing the Invitation Early",
+          "bn": "শুরুতেই দাওয়াত ফিরিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, through 'Abdullah ibn al-Mubarak, relays a report from Yazid ibn Qusayt, one of the Successors, about an unnamed earlier prophet met by Iblis in his place of prayer; in it this verse is recited, and 7:200, the command to seek refuge with Allah from Satan's prompting. Ibn Kathir reproduces it from at-Tabari. It is a Successor's story, not a saying of the Prophet ﷺ, and at-Tabari gives no grading, so the page mentions it and builds nothing on it. The command in 7:200 stands on its own.",
+            "bn": "তাবারী আবদুল্লাহ ইবনুল মুবারকের সূত্রে তাবেয়ী ইয়াযীদ ইবন কুসাইত থেকে একটি বর্ণনা আনেন। তাতে আগের যুগের নাম না-জানা এক নবীর কথা আছে, নামাজের জায়গায় যাঁর সামনে ইবলীস এসেছিল। বর্ণনায় এই আয়াত পড়া হয়, আর পড়া হয় ৭:২০০ আয়াত, যেখানে শয়তানের প্ররোচনা এলে আল্লাহর আশ্রয় চাওয়ার আদেশ। ইবন কাসীর বর্ণনাটি তাবারী থেকে হুবহু এনেছেন। এটা এক তাবেয়ীর বর্ণনা, নবী ﷺ-এর বাণী নয়, আর তাবারী কোনো মান উল্লেখ করেননি। তাই এখানে শুধু এর উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না। ৭:২০০ আয়াতের আদেশ নিজেই যথেষ্ট।"
+          },
+          {
+            "en": "What the verse leaves to the reader is the word it ends on. Iblis's authority, as these commentators read it, reaches those who follow, and following is made of small consents: a glance kept, a word said, a duty put off once more. Each can be refused at the start, and refuge can be sought the moment the pull is felt. When a step has already been taken, al-Qurtubi's answer still holds: repentance removes it and returning erases it. A slip does not make anyone Iblis's; staying on his road does.",
+            "bn": "আয়াত পাঠকের হাতে ছেড়ে দেয় তার শেষ শব্দটি। এই তাফসীরকারদের পাঠে ইবলীসের আধিপত্য পৌঁছায় তাদের পর্যন্ত, যারা পিছু নেয়। আর পিছু নেওয়া গড়ে ওঠে ছোট ছোট সম্মতি দিয়ে: একটা দৃষ্টি ধরে রাখা, একটা কথা বলে ফেলা, একটা দায়িত্ব আরেকবার পিছিয়ে দেওয়া। প্রত্যেকটি শুরুতেই ফিরিয়ে দেওয়া যায়, আর টান টের পাওয়ার সঙ্গে সঙ্গে আল্লাহর আশ্রয় চাওয়া যায়। পা যদি এর মধ্যে বেড়েই যায়, কুরতুবীর উত্তর তখনও খাটে: তওবা তা দূর করে, ফিরে আসা তা মুছে দেয়। একবার পিছলে পড়লে কেউ ইবলীসের হয়ে যায় না, তার পথে থেকে গেলেই হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "15:45": {
     "sections": [
       {
