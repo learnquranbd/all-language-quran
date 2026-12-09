@@ -1351,6 +1351,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Wants, One Provider",
+          "bn": "এক রিযিকদাতা, দুই চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Man kana yuridu harth al-akhira nazid lahu fi harthihi, wa man kana yuridu harth ad-dunya nu'tihi minha, wa ma lahu fi al-akhira min nasib: whoever wants the harvest of the Hereafter, We increase for him in his harvest; and whoever wants the harvest of this world, We give him of it, and he has no share in the Hereafter. Twenty-two Arabic words in two sentences. Ibn Kathir and as-Sa'di both open it with thumma qala, then He said, joining it to 42:19, where Allah provides for whom He wills.",
+            "bn": "মান কানা ইউরীদু হারসাল আখিরাতি নাযিদ লাহু ফী হারসিহি, ওয়া মান কানা ইউরীদু হারসাদ দুনইয়া নু'তিহি মিনহা, ওয়া মা লাহু ফিল আখিরাতি মিন নাসীব: যে আখিরাতের ফসল চায়, আমি তার ফসলে বাড়িয়ে দিই; আর যে দুনিয়ার ফসল চায়, আমি তাকে তা থেকে কিছু দিই, আর আখিরাতে তার কোনো অংশ নেই। আরবিতে বাইশটি শব্দ, দুটি বাক্য। ইবন কাসীর ও সা'দী দুজনেই আয়াতটির আগে লেখেন 'সুম্মা কালা', অর্থাৎ তারপর তিনি বললেন। এভাবে তাঁরা একে জুড়ে দেন ৪২:১৯ আয়াতের সঙ্গে, যেখানে আল্লাহ যাকে চান রিযিক দেন।"
+          },
+          {
+            "en": "After that line, the verse turns from what Allah gives to what people want. Both sentences open alike, man kana yuridu, whoever wants, and they part at the end. The first ends inside its own field: increase in his harvest. The second ends twice, with a giving and a denial. Nothing in the first says the Hereafter-seeker goes without the world, and nothing in the second promises the world-seeker all of it, since minha means of it. How much, and on what terms, is where the commentators begin to differ.",
+            "bn": "রিযিকের সেই কথার পরেই আয়াতটি আল্লাহর দেওয়া থেকে মানুষের চাওয়ার দিকে ফেরে। দুটি বাক্যের শুরু একই রকম, মান কানা ইউরীদু, যে চায়। তফাত শেষে গিয়ে। প্রথম বাক্য থামে নিজের ক্ষেতের ভেতরেই: তার ফসলে বাড়তি। দ্বিতীয় বাক্য থামে দুবার, একবার দিয়ে, একবার না দিয়ে। প্রথম বাক্যে কোথাও বলা নেই যে আখিরাত-প্রত্যাশী দুনিয়া পাবে না। দ্বিতীয় বাক্যেও দুনিয়া-প্রত্যাশীকে পুরো দুনিয়ার কথা দেওয়া হয়নি, কারণ মিনহা মানে তা থেকে কিছু। কতটুকু, আর কোন শর্তে, সেখান থেকেই তাফসীরকারদের মতভেদ শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harth: Earning, Deed, Reward",
+          "bn": "হারস: উপার্জন, আমল, প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi starts with the word: al-harth in the language is kasb, earning. Al-Qurtubi gives two words, the deed and the earning, and shows the root at work. He quotes 'Abdullah ibn 'Umar (RA): \"Till for your world as if you will live forever, and work for your Hereafter as if you will die tomorrow\" (our translation). Its verb for the world, ihrith, is built on this root. He adds that a man is named Harith from it. At-Tabari carries Ibn Zayd's shorter gloss: al-harth is al-'amal, the deed.",
+            "bn": "বাগাভী শুরু করেন শব্দটি দিয়ে: ভাষায় আল-হারস মানে কাসব, উপার্জন। কুরতুবী দুটি শব্দ দেন, আমল আর উপার্জন, তারপর দেখান ধাতুটি কীভাবে ব্যবহার হয়। তিনি আব্দুল্লাহ ইবন উমর (রাঃ)-এর কথা উদ্ধৃত করেন: \"দুনিয়ার জন্য এমনভাবে চাষ করো যেন তুমি চিরকাল বাঁচবে, আর আখিরাতের জন্য এমনভাবে আমল করো যেন কালই মারা যাবে\" (আমাদের অনুবাদ)। দুনিয়ার বেলায় এখানে যে ক্রিয়া, ইহরিস, তা এই ধাতু থেকেই। তিনি আরও বলেন, হারিস নামটিও এখান থেকে। তাবারী আনেন ইবন যায়দের ছোট্ট ব্যাখ্যা: আল-হারস হলো আল-আমল, অর্থাৎ কাজ।"
+          },
+          {
+            "en": "So harth al-akhira can be the work one does or what that work yields, and the commentators take both. Ibn Kathir glosses it as 'amal al-akhira, the work of the Hereafter, and as-Suddi, in at-Tabari, says the same. As-Sa'di reads it as the Hereafter's wage and reward, and describes the one who wants it: he believed in it, affirmed it, and strove for it with the striving it deserves. The Muyassar also says its reward. Al-Qurtubi adds, under it was said, that the harvest of the Hereafter is obedience: whoever obeys has the reward.",
+            "bn": "তাই হারসুল আখিরাহ মানে হতে পারে আখিরাতের জন্য করা কাজ, আবার সেই কাজের ফলও। তাফসীরকারেরা দুটোই নিয়েছেন। ইবন কাসীরের ব্যাখ্যায় এর অর্থ আমালুল আখিরাহ, আখিরাতের কাজ। তাবারীতে সুদ্দীও একই কথা বলেন। সা'দীর কাছে এ হলো আখিরাতের পারিশ্রমিক ও সওয়াব। যে তা চায়, তার ছবিও তিনি আঁকেন: সে আখিরাতে ঈমান এনেছে, তাকে সত্য বলে মেনেছে, আর তার জন্য যেমন চেষ্টা দরকার তেমন চেষ্টা করেছে। মুয়াসসারও বলে, আখিরাতের সওয়াব। কুরতুবী 'বলা হয়' বলে আরেকটি মত আনেন: আখিরাতের ফসল হলো আনুগত্য, যে আনুগত্য করে সে সওয়াব পায়।"
+          },
+          {
+            "en": "The translations keep a farming picture: the English shown with the verse says harvest, the Bengali khet, a cultivated field. Al-Qurtubi's main gloss names the seed: the seeker looks, with what We have provided him, for a harvest for his Hereafter, so he pays Allah's rights and spends to strengthen the religion. The Muyassar has him pay Allah's rights and spend in calling people to the religion. In both, what is sown is the provision of 42:19; what is wanted from it decides the crop.",
+            "bn": "অনুবাদগুলোতে চাষের ছবিটা থেকে যায়। আয়াতের সঙ্গে দেখানো ইংরেজি অনুবাদে আছে হারভেস্ট, ফসল। বাংলা অনুবাদে আছে ক্ষেত। কুরতুবীর মূল ব্যাখ্যায় বীজটাও চেনা যায়। আখিরাত-প্রত্যাশী সেই লোক, যে আমার দেওয়া রিযিক দিয়ে নিজের আখিরাতের ফসল খোঁজে। তাই সে আল্লাহর হক আদায় করে, আর দ্বীনকে শক্তিশালী করতে খরচ করে। মুয়াসসারের বর্ণনায় সে আল্লাহর হক আদায় করেছে আর দ্বীনের দাওয়াতে খরচ করেছে। দুই ব্যাখ্যাতেই বোনা হচ্ছে সেই রিযিক, যার কথা ৪২:১৯ আয়াতে এসেছে। ফসল কেমন হবে, তা ঠিক করে দেয় সেটা দিয়ে মানুষ কী চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Becomes Ten, Then More",
+          "bn": "একে দশ, তারপর আরও"
+        },
+        "p": [
+          {
+            "en": "Nazid lahu fi harthihi: We increase for him in his harvest. Most commentators read the increase as multiplied reward. At-Tabari: We increase his good deed, making one count tenfold, up to whatever increase our Lord wills. Al-Baghawi has the same tenfold, up to whatever increase Allah wills, and so does the Muyassar. Ibn Kathir and al-Qurtubi name a further figure: Ibn Kathir, tenfold up to seven-hundredfold, then what Allah wills; al-Qurtubi, seven-hundredfold and more.",
+            "bn": "নাযিদ লাহু ফী হারসিহি: আমি তার ফসলে বাড়িয়ে দিই। বেশিরভাগ তাফসীরকার এই বাড়তিকে বহুগুণ সওয়াব হিসেবে পড়েন। তাবারী বলেন, তার নেক আমল বাড়িয়ে দিই, একটাকে দশগুণ করে, তারপর আমাদের রব যত চান। বাগাভীতেও সেই দশগুণ, তারপর আল্লাহ যত বাড়াতে চান। মুয়াসসারও একই কথা বলে। ইবন কাসীর ও কুরতুবী আরও বড় একটি সংখ্যা বলেন। ইবন কাসীরের মতে দশগুণ থেকে সাতশো গুণ, তারপর আল্লাহ যত চান। কুরতুবী বলেন, সাতশো গুণ, বা তারও বেশি।"
+          },
+          {
+            "en": "As-Sa'di speaks of multiplying the deed and its recompense many times over, and cites 17:19, where the believer who wants the Hereafter and strives for it as it deserves has his striving appreciated. The figure differs, tenfold in some, seven-hundredfold in others, yet none of them sets a ceiling of his own; each leaves the limit to Allah's will. Nearly the same words return in 42:23, nazid lahu fiha husna, and the passage speaks of increase again in 42:26.",
+            "bn": "সা'দী বলেন, আমল আর তার প্রতিদান অনেক গুণ বাড়িয়ে দেওয়া হয়। সঙ্গে তিনি উল্লেখ করেন ১৭:১৯ আয়াত: যে মুমিন অবস্থায় আখিরাত চায় আর তার জন্য যথাযথ চেষ্টা করে, তার চেষ্টার কদর করা হয়। সংখ্যাটা একেক তাফসীরে একেক রকম, কোথাও দশগুণ, কোথাও সাতশো গুণ। তবে কেউই নিজের পক্ষ থেকে সর্বোচ্চ সীমা টানেননি। প্রত্যেকে শেষ সীমাটা ছেড়ে দিয়েছেন আল্লাহর ইচ্ছার উপর। প্রায় একই ভাষায় এই প্রতিশ্রুতি ফিরে আসে ৪২:২৩ আয়াতে, নাযিদ লাহু ফীহা হুসনা। আর বাড়িয়ে দেওয়ার কথা আবার আসে ৪২:২৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Increase Before the Reckoning",
+          "bn": "হিসাবের আগেই বাড়তি"
+        },
+        "p": [
+          {
+            "en": "Not every reading stops at reward. Ibn Kathir begins his gloss somewhere else: We strengthen him and help him in what he is about, and increase its growth; only then does he turn to the multiplying. Al-Qurtubi lists two more readings, each under it was said. In one, We grant him success in worship and make it easy for him. In the other, We give him the world along with the Hereafter. On these readings the increase starts before the Day of Judgement, in the work itself or in the life around it.",
+            "bn": "সব ব্যাখ্যা সওয়াবে এসে থামে না। ইবন কাসীর তাঁর ব্যাখ্যা শুরু করেন অন্য জায়গা থেকে: আমি তাকে শক্তি দিই, সে যে কাজে লেগে আছে তাতে সাহায্য করি, আর তার বৃদ্ধি বাড়িয়ে দিই। এরপরই তিনি বহুগুণের কথায় যান। কুরতুবী 'বলা হয়' বলে আরও দুটি মত আনেন। একটিতে অর্থ হলো, আমি তাকে ইবাদতের তাওফীক দিই আর তা তার জন্য সহজ করে দিই। অন্যটিতে, আমি তাকে আখিরাতের সঙ্গে দুনিয়াও দিই। এসব ব্যাখ্যায় বাড়তিটা কিয়ামতের আগেই শুরু হয়, হয় কাজের ভেতরে, নয়তো তার চারপাশের জীবনে।"
+          },
+          {
+            "en": "As-Sa'di adds a sentence of his own: and with that, his share of the world must still reach him. Qatada, in al-Qurtubi, sets the two intentions side by side: Allah gives on the intention of the Hereafter whatever He wills of the world, and gives on the intention of the world nothing but the world. At-Tabari, al-Baghawi and the Muyassar speak only of multiplied reward; Ibn Kathir, as-Sa'di, Qatada and al-Qurtubi's unnamed voices widen the increase to help now, or to the world besides. Both stand here; neither is settled.",
+            "bn": "সা'দী নিজের একটি বাক্য যোগ করেন: এর সঙ্গে দুনিয়ায় তার ভাগও তার কাছে অবশ্যই পৌঁছাবে। কুরতুবীতে কাতাদা দুই নিয়ত পাশাপাশি রাখেন। আখিরাতের নিয়তে আল্লাহ দুনিয়ার যতটুকু চান দেন। আর দুনিয়ার নিয়তে দুনিয়া ছাড়া কিছুই দেন না। তাবারী, বাগাভী আর মুয়াসসার শুধু বহুগুণ সওয়াবের কথা বলেন। ইবন কাসীর, সা'দী, কাতাদা আর কুরতুবীর উদ্ধৃত নামহীন মতগুলো বাড়তিকে টেনে আনে এখনকার সাহায্যে, কিংবা সঙ্গে দুনিয়াও দেওয়ায়। দুটো মতই এখানে থাকছে, কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Of It, as Apportioned",
+          "bn": "বণ্টিত ভাগ থেকে কিছু"
+        },
+        "p": [
+          {
+            "en": "Nu'tihi minha: We give him of it. At-Tabari reads the giving as measured from the start: whoever wants the world by his deed and strives for it, not for the Hereafter, We give him of it what We apportioned him. The Muyassar and as-Sa'di say the same. Qatada, in at-Tabari, is blunter: whoever prefers his world to his Hereafter gains nothing more of the world by it than provision already settled and apportioned for him. Al-Baghawi gives Qatada as saying in the measure Allah apportioned for him, and sets 17:18 beside it.",
+            "bn": "নু'তিহি মিনহা: আমি তাকে তা থেকে কিছু দিই। তাবারী এই দেওয়াকে শুরু থেকেই মাপা হিসেবে পড়েন। যে নিজের কাজ দিয়ে দুনিয়া চায়, তার জন্যই চেষ্টা করে, আখিরাতের জন্য নয়, তাকে দুনিয়ার ততটুকু দিই যতটুকু তার জন্য বণ্টন করে রেখেছি। মুয়াসসার আর সা'দীও একই কথা বলেন। তাবারীতে কাতাদার কথা আরও সোজা। যে আখিরাতের চেয়ে দুনিয়াকে প্রাধান্য দেয়, সে এর দ্বারা দুনিয়ার আর কিছুই বেশি পায় না, শুধু সেই রিযিক পায় যা আগেই চূড়ান্ত করে তার ভাগে রাখা হয়েছে। বাগাভী কাতাদার কথা আনেন এভাবে: আল্লাহ তার জন্য যতটুকু বণ্টন করেছেন, সেই পরিমাণে। পাশে তিনি রাখেন ১৭:১৮ আয়াত।"
+          },
+          {
+            "en": "Here two readings part. Al-Qurtubi's main gloss describes a seeker who uses his wealth to pursue worldly leadership and reach what is forbidden, and says of him: We do not deprive him of provision at all, but he has no portion in the Hereafter from his wealth. Ibn Kathir, whose conditional answer was previewed under 42:19, makes the giving itself depend on Allah's will, and says whoever strives with this intention has made the losing bargain in this world and the next. His evidence is that this verse is muqayyada, restricted, by 17:18 to 17:21.",
+            "bn": "এখানে এসে দুই ব্যাখ্যা দুই দিকে যায়। কুরতুবীর মূল ব্যাখ্যায় এমন এক প্রত্যাশীর কথা, যে আল্লাহর দেওয়া সম্পদ দিয়ে দুনিয়ার নেতৃত্ব আর নিষিদ্ধ জিনিসের নাগাল খোঁজে। তার সম্পর্কে তিনি বলেন: আমি তাকে রিযিক থেকে একেবারে বঞ্চিত করি না, তবে তার সম্পদ থেকে আখিরাতে তার কোনো ভাগ নেই। ইবন কাসীরের শর্তযুক্ত উত্তরটি ৪২:১৯ আয়াতের আলোচনায় আগেই এসেছে। তিনি দেওয়াটাকেই আল্লাহর ইচ্ছার উপর নির্ভরশীল করেন। আর বলেন, এই নিয়তে যে চেষ্টা করে, সে দুনিয়া ও আখিরাত দুই জায়গাতেই লোকসানের সওদা করেছে। তাঁর দলীল: এ আয়াত ১৭:১৮ থেকে ১৭:২১ আয়াত দিয়ে মুকাইয়াদ, অর্থাৎ শর্তে বাঁধা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abrogated, or Only Restricted?",
+          "bn": "রহিত, নাকি শুধু শর্তে বাঁধা?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a report through Juwaybir, from ad-Dahhak, from Ibn Abbas (RA), that reads the verse as about two kinds of people. Whoever of the righteous wants the reward of the Hereafter by his righteous deed is increased in his good deeds; whoever of the wicked wants the world by his good deed is given of it. Then, the report says, that was abrogated in Surat al-Isra by 17:18: whoever wants the fleeting life, We hasten for him in it what We will, for whom We wish. The report gives no reason beyond the wording of 17:18 itself.",
+            "bn": "কুরতুবী একটি বর্ণনা আনেন জুওয়াইবিরের সূত্রে, দাহহাক থেকে, ইবন আব্বাস (রাঃ) থেকে। সেখানে আয়াতটি দুই ধরনের মানুষ নিয়ে। নেককারদের যে কেউ তার নেক আমল দিয়ে আখিরাতের সওয়াব চায়, তার নেকি বাড়িয়ে দেওয়া হয়। আর পাপাচারীদের যে কেউ তার ভালো কাজ দিয়ে দুনিয়া চায়, তাকে দুনিয়া থেকে কিছু দেওয়া হয়। বর্ণনা বলছে, এরপর সূরা ইসরার ১৭:১৮ আয়াত দিয়ে তা রহিত হয়: যে ত্বরিত জীবন চায়, আমি যাকে চাই তাকে সেখানে যা চাই তা তাড়াতাড়ি দিয়ে দিই। কেন রহিত, ১৭:১৮ আয়াতের ভাষার বাইরে বর্ণনাটি আর কোনো কারণ দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi rejects this. The right view, he says, is that it is not abrogation, because the verse is a khabar, a report, and all things happen by Allah's will. He cites a saying he calls authentic from the Prophet ﷺ. Al-Bukhari records it in his Sahih, number 6339, from Abu Hurayra (RA): \"None of you should say: 'O Allah, forgive me if You wish; O Allah, be merciful to me if You wish,' but he should always appeal to Allah with determination, for nobody can force Allah to do something against His Will.\" Its subject is supplication, and al-Qurtubi uses it only for the point about Allah's will.",
+            "bn": "কুরতুবী এ মত মানেন না। তাঁর মতে সঠিক কথা হলো, এখানে রহিত হওয়ার প্রশ্ন নেই। কারণ আয়াতটি খবর, অর্থাৎ একটি সংবাদ, আর সব কিছুই ঘটে আল্লাহর ইচ্ছায়। এর পক্ষে তিনি নবী ﷺ-এর এমন একটি বাণীর দিকে ইশারা করেন, যাকে তিনি সহীহ বলেন। ইমাম বুখারী তাঁর সহীহ গ্রন্থে ৬৩৩৯ নম্বরে আবু হুরায়রা (রাঃ) থেকে এটি এনেছেন: \"তোমাদের কেউ যেন অবশ্যই না বলে: হে আল্লাহ, তুমি চাইলে আমাকে মাফ করো, হে আল্লাহ, তুমি চাইলে আমার উপর রহম করো। সে যেন দৃঢ়ভাবে চায়, কারণ তাঁকে বাধ্য করার কেউ নেই।\" (আমাদের অনুবাদ) হাদীসটির বিষয় দোয়া। কুরতুবী একে ব্যবহার করেছেন শুধু আল্লাহর ইচ্ছার কথাটি বোঝাতে।"
+          },
+          {
+            "en": "He adds two supports. Qatada's words already quoted show there is no abrogation, he says, and they do carry the phrase whatever He wills. And in his commentary on Surat Hud, he says, he showed that this belongs to the absolute and the restricted, al-mutlaq wal-muqayyad, and that abrogation does not enter reports. Ibn Kathir does not raise abrogation here, but his word for the link with 17:18 to 17:21 is from the same pair: muqayyada, restricted. The report from Ibn Abbas (RA) and al-Qurtubi's answer stand as recorded, and neither is settled here.",
+            "bn": "তিনি আরও দুটি সমর্থন দেন। তাঁর মতে, আগে উদ্ধৃত কাতাদার কথাও দেখায় যে রহিত হওয়ার প্রশ্ন নেই। আর সে কথায় 'যতটুকু তিনি চান' কথাটিও আছে। তিনি বলেন, সূরা হূদের তাফসীরে তিনি দেখিয়েছেন, এটি মুতলাক ও মুকাইয়াদের বিষয়, অর্থাৎ শর্তহীন আর শর্তযুক্ত বক্তব্যের ব্যাপার, আর সংবাদে রহিত হওয়া প্রবেশ করে না। ইবন কাসীর এখানে রহিত হওয়ার প্রশ্ন তোলেন না। তবে ১৭:১৮ থেকে ১৭:২১ আয়াতের সঙ্গে সম্পর্ক বোঝাতে তাঁর শব্দও সেই জোড়া থেকেই: মুকাইয়াদা, শর্তে বাঁধা। ইবন আব্বাস (রাঃ)-এর বর্ণনা আর কুরতুবীর জবাব দুটোই যেমন এসেছে তেমন থাকছে, কোনোটির পক্ষে এখানে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wanting the World Alone",
+          "bn": "শুধু দুনিয়াই যার চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Who is the man of the second sentence? Al-Qushayri, quoted by al-Qurtubi, says the apparent sense is that the verse concerns the disbeliever who is given wide provision in this world: he should not be deceived by it, because the world does not last. As-Suddi, in at-Tabari, glosses he has no share in the Hereafter with: for the disbeliever, a painful punishment. A view al-Qurtubi gives under it was said places the verse in fighting: whoever wants the Hereafter by his campaign is given its reward, and whoever wants the booty is given of it.",
+            "bn": "দ্বিতীয় বাক্যের মানুষটি কে? কুরতুবী কুশাইরীর কথা আনেন: বাহ্যত আয়াতটি সেই কাফির সম্পর্কে, দুনিয়ায় যার রিযিক প্রশস্ত করে দেওয়া হয়েছে। এতে তার ধোঁকা খাওয়া উচিত নয়, কারণ দুনিয়া টিকে থাকে না। তাবারীতে সুদ্দী 'আখিরাতে তার কোনো অংশ নেই' কথাটির ব্যাখ্যা দেন এভাবে: কাফিরের জন্য যন্ত্রণাদায়ক শাস্তি। কুরতুবী 'বলা হয়' বলে আরেকটি মত আনেন, যেখানে আয়াতটি যুদ্ধের প্রসঙ্গে। যে তার অভিযানে আখিরাত চায়, সে সওয়াব পায়। আর যে গনীমত চায়, সে তা থেকে কিছু পায়।"
+          },
+          {
+            "en": "Others define him by the shape of his wanting, not a label. Ibn Kathir: a man whose striving is only to gain something of the world, with no concern for the Hereafter at all. The Muyassar: he wants the world alone by his deed. As-Sa'di: a man for whom the world was the aim and the end of his seeking, who sent nothing ahead for his Hereafter, neither hoped for its reward nor feared its punishment. On the last clause, Qatada in at-Tabari says no share in the Hereafter but the Fire; al-Baghawi says it is because he did not work for the Hereafter.",
+            "bn": "অন্যরা মানুষটিকে চেনান তার চাওয়ার ধরন দিয়ে, কোনো তকমা দিয়ে নয়। ইবন কাসীর বলেন, যার সব চেষ্টা কেবল দুনিয়ার কিছু পাওয়ার জন্য, আখিরাতের দিকে যার কোনো মনোযোগই নেই। মুয়াসসার বলে, যে নিজের কাজ দিয়ে শুধু দুনিয়াই চায়। সা'দীর বর্ণনায় দুনিয়াই ছিল তার উদ্দেশ্য আর চাওয়ার শেষ সীমা। আখিরাতের জন্য সে কিছুই আগে পাঠায়নি, তার সওয়াবের আশা করেনি, তার শাস্তিকেও ভয় করেনি। শেষ বাক্যাংশ নিয়ে তাবারীতে কাতাদা বলেন, আখিরাতে তার ভাগ বলতে শুধু আগুন। বাগাভী কারণ দেখান: সে আখিরাতের জন্য কাজ করেনি।"
+          },
+          {
+            "en": "Ibn Kathir, through ath-Thawri, and al-Baghawi, with his own chain, relay a saying attributed to the Prophet ﷺ through Ubayy ibn Ka'b (RA) on the subject of this second sentence. Neither names a collection or a grading, and it could not be confirmed in a canonical collection here, so it is not quoted and nothing is built on it. The man of the second sentence, and the wrongdoers of 42:22, are a description. The verse certifies no living person or community as having no share in the Hereafter. Its proper use is inward, on one's own wanting.",
+            "bn": "ইবন কাসীর সাওরীর সূত্রে, আর বাগাভী নিজের সনদে, উবাই ইবন কা'ব (রাঃ)-এর মাধ্যমে নবী ﷺ-এর নামে একটি বাণী আনেন, যার বিষয় এই দ্বিতীয় বাক্য। দুজনের কেউই কোনো হাদীসগ্রন্থের নাম বা মান উল্লেখ করেননি। এখানে কোনো প্রামাণ্য হাদীসগ্রন্থে তা যাচাই করাও যায়নি। তাই এটি উদ্ধৃত করা হচ্ছে না, এর উপর কিছু দাঁড় করানোও হচ্ছে না। দ্বিতীয় বাক্যের মানুষটি, আর ৪২:২২ আয়াতের যালিমরা, একটি বর্ণনামাত্র। কোনো জীবিত মানুষ বা জনগোষ্ঠীকে আখিরাতে অংশহীন বলে ঘোষণা করার অনুমতি আয়াতটি দেয় না। এর সঠিক ব্যবহার ভেতরের দিকে, নিজের চাওয়া যাচাই করায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Deed, Two Aims",
+          "bn": "একই আমল, দুই লক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "One phrase runs through at-Tabari, al-Baghawi and the Muyassar: yuridu bi-'amalihi, he wants by his deed. In the report from Ibn Abbas (RA), the wicked man's deed is itself a good deed; what places it in the other field is what he wanted by it. Ibn Zayd, in at-Tabari, says it in two lines: whoever works for the Hereafter, Allah gives him; whoever works for the world, Allah gives him. Both are given. What differs is what each asked for, and al-Qushayri's warning in al-Qurtubi adds the reason: the world does not last.",
+            "bn": "তাবারী, বাগাভী আর মুয়াসসার তিনজনের ব্যাখ্যাতেই একটি কথা ঘুরে ফিরে আসে: ইউরীদু বি-আমালিহি, সে তার কাজ দিয়ে চায়। ইবন আব্বাস (রাঃ)-এর বর্ণনায় পাপাচারী লোকটির কাজটাও একটা ভালো কাজ। সেটাকে অন্য ক্ষেতে নিয়ে যায় তার চাওয়া। তাবারীতে ইবন যায়দ কথাটা দুই লাইনে বলেন: যে আখিরাতের জন্য কাজ করে, আল্লাহ তাকে দেন; যে দুনিয়ার জন্য কাজ করে, আল্লাহ তাকেও দেন। দুজনেই পায়। তফাত হলো কে কী চেয়েছে। আর কুরতুবীতে কুশাইরীর সতর্কবাণী কারণটাও বলে দেয়: দুনিয়া টিকে থাকে না।"
+          },
+          {
+            "en": "Beyond al-Qurtubi's use of al-Bukhari's narration on supplication, no commentary fetched for this verse attaches a sourced hadith to it. What the verse leaves is a question to ask before a deed rather than after it. No commentator here reads it as forbidding work for the world: as-Sa'di says the world must still reach the Hereafter's seeker, and Qatada that Allah gives him of it what He wills. Ibn 'Umar's (RA) saying in al-Qurtubi asks for both fields to be worked. The verse asks which harvest a person is really waiting for, and it promises increase in one of them.",
+            "bn": "দোয়া বিষয়ে বুখারীর যে বর্ণনা কুরতুবী ব্যবহার করেছেন, তার বাইরে এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে সূত্রসহ কোনো হাদীস জোড়েনি। আয়াতটি রেখে যায় একটি প্রশ্ন, যা কাজের পরে নয়, কাজের আগেই করার কথা। এখানে আনা কোনো তাফসীর আয়াতটিকে দুনিয়ার জন্য খাটার নিষেধ হিসেবে পড়ে না। সা'দী বলেন, আখিরাত যে চায় দুনিয়াও তার কাছে পৌঁছাবেই। কাতাদা বলেন, আল্লাহ তাকে দুনিয়ার যতটুকু চান দেন। কুরতুবীতে ইবন উমর (রাঃ)-এর কথাও দুই ক্ষেতেই চাষ করতে বলে। আয়াতটি জানতে চায়, মানুষ আসলে কোন ফসলের অপেক্ষায় আছে। আর বাড়তির প্রতিশ্রুতি দেয় তার একটিতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "42:23": {
     "sections": [
       {

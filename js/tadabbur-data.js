@@ -53469,6 +53469,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do your part and leave the outcome and its timing to Allah: His promise does not wait on your seeing it, and the reckoning belongs to Him, not to you.",
     "lessonBn": "নিজের দায়িত্বটুকু পালন করুন, আর ফল ও তার সময় আল্লাহর হাতে ছেড়ে দিন। আপনি তা দেখবেন কি না, তার উপর তাঁর ওয়াদা নির্ভর করে না, আর হিসাব নেওয়ার ভার তাঁর, আপনার নয়।"
+  },
+  "42:20": {
+    "reflectionEn": "Two people can pray the same prayer, give the same gift, put in the same day's work, and still be tilling two different fields. The verse sorts them by what they want, not by what their hands are doing. Whoever wants the harvest of the Hereafter is promised more in that very field. Whoever wants the harvest of this world is given some of it, in the measure already set for him, and then comes a line that closes the account: no share in the Hereafter. The world reaches both of them in its measure. What the second loses is the field he never meant to work. So the verse comes home to my own day: when I act, which harvest am I waiting for?",
+    "reflectionBn": "দুজন মানুষ একই নামাজ পড়তে পারে, একই দান করতে পারে, সারাদিন একই কাজে খাটতে পারে, তবু তারা চাষ করছে দুটি আলাদা ক্ষেতে। আয়াতটি মানুষকে ভাগ করে তাদের চাওয়া দিয়ে, হাতের কাজ দিয়ে নয়। যে আখিরাতের ফসল চায়, তার সেই ক্ষেতেই আল্লাহ বাড়িয়ে দেওয়ার কথা দিয়েছেন। যে দুনিয়ার ফসল চায়, সে তার কিছু পায়, যতটুকু তার জন্য আগেই মাপা আছে। তারপর একটি বাক্যে হিসাব বন্ধ হয়ে যায়: আখিরাতে তার কোনো অংশ নেই। দুনিয়া তো দুজনের কাছেই তার মাপমতো পৌঁছায়। দ্বিতীয়জন হারায় সেই ক্ষেত, যেখানে সে কখনো চাষ করতেই চায়নি। তাই প্রশ্নটা ফিরে আসে আমার নিজের দিনে: কোনো কাজ করার সময় আমি আসলে কোন ফসলের অপেক্ষায় থাকি?",
+    "pointsEn": [
+      "If this week's good deeds were sorted by what I wanted from them, how many would land in the Hereafter's field?",
+      "Which deed have I done lately while quietly waiting for people's praise or a worldly return, when it could have been for Allah alone?",
+      "Do I chase my provision as if everything depends on the chase, or work for it knowing my portion is already measured?",
+      "What would change in my work, my study or my trade if I also meant it as a harvest for the Hereafter?",
+      "When I see someone with a great deal of this world, do I start ranking their Hereafter, or turn back to my own field?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহের ভালো কাজগুলোকে যদি আমার চাওয়া অনুযায়ী ভাগ করা হয়, কয়টা গিয়ে পড়বে আখিরাতের ক্ষেতে?",
+      "সম্প্রতি কোন কাজটা করেছি মনে মনে মানুষের প্রশংসা বা দুনিয়ার কোনো লাভের আশায়, অথচ সেটা শুধু আল্লাহর জন্য হতে পারত?",
+      "রিযিকের পেছনে কি এমনভাবে ছুটি যেন সবকিছু ছোটার উপরই নির্ভর করে? নাকি চেষ্টা করি এ কথা জেনে যে আমার ভাগ আগেই মাপা আছে?",
+      "আমার চাকরি, পড়াশোনা বা ব্যবসাকে যদি আখিরাতের ফসল হিসেবেও নিয়ত করতাম, কী বদলে যেত?",
+      "কাউকে দুনিয়ার অনেক কিছু পেতে দেখলে আমি কি তার আখিরাতের হিসাব কষতে বসি, নাকি নিজের ক্ষেতের দিকে ফিরে তাকাই?"
+    ],
+    "lessonEn": "Ask what you want from each deed and aim it at the Hereafter's harvest, for that field is increased, while the world comes only in its measure.",
+    "lessonBn": "প্রতিটি কাজে নিজেকে জিজ্ঞেস করুন আপনি কী চান, আর লক্ষ্য রাখুন আখিরাতের ফসলে। সে ক্ষেতে বাড়তি দেওয়া হয়, আর দুনিয়া আসে শুধু তার মাপমতো।"
   }
 };
 
