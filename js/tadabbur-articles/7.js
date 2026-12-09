@@ -7887,6 +7887,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:101": {
+    "sections": [
+      {
+        "h": {
+          "en": "Closing the Five Accounts",
+          "bn": "পাঁচ কাহিনির উপসংহার"
+        },
+        "p": [
+          {
+            "en": "Tilka l-qura: those towns. At-Tabari names them as the people of Nuh, 'Ad, Thamud, the people of Lut and of Shu'ayb; al-Muyassar names the same towns by their prophets, Nuh, Hud, Salih, Lut and Shu'ayb (AS). These are the five accounts that run through the surah from 7:59 to 7:93. Ibn Kathir opens his comment by gathering them: once Allah had told His Prophet ﷺ how He destroyed the disbelievers and saved the believers, and how He left the peoples no excuse by making the truth plain through proofs on the messengers' tongues, He said this.",
+            "bn": "তিলকাল কুরা: ওই জনপদগুলো। তাবারী তাদের নাম দেন নূহের কওম, আদ, সামূদ, লূতের কওম আর শুআইবের কওম। মুয়াসসার একই জনপদগুলোকে চেনায় তাদের নবীদের নামে: নূহ, হূদ, সালিহ, লূত ও শুআইব (আঃ)। সূরার ৭:৫৯ থেকে ৭:৯৩ পর্যন্ত এই পাঁচটি কাহিনিই চলেছে। ইবন কাসীর তাঁর ব্যাখ্যা শুরু করেন কাহিনিগুলো এক জায়গায় জড়ো করে। আল্লাহ তাঁর নবী ﷺ-কে জানালেন কীভাবে তিনি কাফিরদের ধ্বংস করেছেন আর মুমিনদের বাঁচিয়েছেন। রাসূলদের মুখে প্রমাণ দিয়ে সত্য পরিষ্কার করে তিনি তাদের কোনো অজুহাত বাকি রাখেননি। এসব বলার পরেই এ আয়াত।"
+          },
+          {
+            "en": "The verse sits between two kinds of speech. 7:94 to 7:100 drew the general rule out of the stories and ended by asking the heirs of the land whether it had not become plain to them. 7:102 will say that most of those peoples were not found true to any covenant, and 7:103 opens the long account of Musa (AS) and Pharaoh. So 7:101 is the hinge. It turns to the Prophet ﷺ directly, sums up what the five towns had in common, and names a pattern that the next story will show once more.",
+            "bn": "আয়াতটি দুই ধরনের কথার মাঝখানে দাঁড়িয়ে আছে। ৭:৯৪ থেকে ৭:১০০ কাহিনিগুলো থেকে সাধারণ নিয়মটা বের করে এনেছে, আর শেষ হয়েছে যমীনের উত্তরসূরিদের এই প্রশ্ন করে: তাদের কাছে কি বিষয়টা পরিষ্কার হয়নি? ৭:১০২ বলবে, তাদের বেশির ভাগকে কোনো অঙ্গীকারে অটল পাওয়া যায়নি। আর ৭:১০৩ থেকে শুরু হবে মূসা (আঃ) ও ফিরআউনের দীর্ঘ কাহিনি। তাই ৭:১০১ যেন দরজার কবজা। এখানে কথা সরাসরি নবী ﷺ-এর দিকে ফেরে। পাঁচ জনপদের মিলটুকু এক জায়গায় গুছিয়ে বলা হয়, আর এমন এক ধারা চিনিয়ে দেওয়া হয় যা পরের কাহিনিতে আবার দেখা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only Some of Their News",
+          "bn": "খবরের সামান্য অংশ"
+        },
+        "p": [
+          {
+            "en": "Naqussu 'alayka min anba'iha: We relate to you some of their news. Ibn Kathir glosses anba' simply as akhbar, reports. Ma'arif al-Qur'an presses on both words. Naba', it says, is used for weighty news, not for passing information. And the min marks a part: the events these verses describe are only some of a large number of events that carry the same lesson. The surah has told five stories in detail, and the verse itself says that the record is longer than the telling.",
+            "bn": "নাকুসসু আলাইকা মিন আম্বাইহা: তাদের কিছু খবর আমি তোমাকে শোনাচ্ছি। ইবন কাসীর আম্বা শব্দের অর্থ দেন সোজা আখবার, অর্থাৎ খবরাখবর। মাআরিফুল কুরআন দুটো শব্দেই জোর দেয়। তার মতে নাবা বলা হয় গুরুতর খবরকে, হালকা কোনো সংবাদকে নয়। আর মিন বোঝায় অংশ। এ আয়াতগুলোতে যে ঘটনাগুলোর কথা এসেছে, একই শিক্ষা বহন করা অসংখ্য ঘটনার মধ্যে সেগুলো মাত্র কয়েকটি। সূরাটি পাঁচটি কাহিনি বিস্তারিত বলেছে। অথচ আয়াত নিজেই জানিয়ে দিচ্ছে, আসল ইতিহাস এই বর্ণনার চেয়ে অনেক লম্বা।"
+          },
+          {
+            "en": "Why tell them at all? Al-Qurtubi's answer is brief: the telling is a consolation, tasliya, for the Prophet ﷺ and for the Muslims. At-Tabari makes it a message with two addresses. It is so that you know We give victory to Our messengers and to those who believe, in the life of this world, over Our enemies; and so that those of your people who deny you learn how the deniers of Allah's messengers ended, desist from denying you, and turn back to His oneness and obedience.",
+            "bn": "কাহিনিগুলো শোনানো কেন? কুরতুবীর উত্তর ছোট: এ হলো নবী ﷺ ও মুসলিমদের জন্য সান্ত্বনা, তাসলিয়া। তাবারীর কাছে এ বার্তার দুটি ঠিকানা। প্রথমটি নবী ﷺ-এর কাছে: যাতে তুমি জানো, দুনিয়ার জীবনেই আমি আমার রাসূলদের আর মুমিনদের শত্রুদের বিরুদ্ধে সাহায্য করি। দ্বিতীয়টি তাঁর কওমের অস্বীকারকারীদের কাছে: আল্লাহর রাসূলদের যারা মিথ্যা বলেছে তাদের পরিণাম কী হয়েছিল, তা জেনে তারা যেন তোমাকে অস্বীকার করা থেকে থামে। আর ফিরে আসে আল্লাহর তাওহীদ ও আনুগত্যের দিকে।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di give the third answer in almost the same words: in this news there is 'ibra, a lesson for whoever takes lessons, and izdijar, a check on the wrongdoers. As-Sa'di adds a third group, maw'iza, an admonition for the God-fearing. Al-Baghawi keeps it to one clause: they are related for the lesson in them. So the same five stories reach three listeners differently. The messenger hears comfort, the denier hears a warning, and the believer hears an admonition from which he is not exempt.",
+            "bn": "মুয়াসসার আর সা'দী তৃতীয় উত্তরটা দেন প্রায় একই ভাষায়। এ খবরে আছে ইবরা, যে শিক্ষা নিতে চায় তার জন্য শিক্ষা। আর আছে ইযদিজার, জালিমদের জন্য লাগাম। সা'দী আরেকটি দলের কথা যোগ করেন: মুত্তাকীদের জন্য মাওইযা, নসিহত। বাগাভী এক কথায় সারেন: এগুলো শোনানো হয় এদের ভেতরের শিক্ষার জন্য। তাহলে একই পাঁচ কাহিনি তিনজন শ্রোতার কাছে তিনভাবে পৌঁছায়। রাসূল পান সান্ত্বনা, অস্বীকারকারী পায় সতর্কবাণী। আর মুমিন পান এমন এক নসিহত, যার বাইরে তিনি নিজেও নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Proof Arrived First",
+          "bn": "প্রমাণ এসেছিল আগেই"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad ja'athum rusuluhum bi-l-bayyinat: and their messengers certainly came to them with clear proofs. At-Tabari glosses bayyinat as hujaj, arguments; al-Baghawi as signs, miracles and wonders. As-Sa'di fills the sentence out. The messengers called them to what held their happiness, Allah supported them with manifest miracles and with proofs that made the truth plain in full, and none of it benefited them or availed them anything. Ibn Kathir sets 17:15 beside it: We never punish until We have sent a messenger.",
+            "bn": "ওয়া লাকাদ জাআতহুম রুসুলুহুম বিল-বাইয়িনাত: আর তাদের রাসূলগণ অবশ্যই তাদের কাছে স্পষ্ট প্রমাণ নিয়ে এসেছিলেন। তাবারী বাইয়িনাতের অর্থ করেন হুজাজ, অর্থাৎ দলিল। বাগাভীর কাছে এর মানে নিদর্শন, মুজিযা আর বিস্ময়কর ঘটনা। সা'দী বাক্যটাকে আরও খুলে বলেন। রাসূলগণ তাদের ডেকেছিলেন সেই পথে, যাতে তাদের কল্যাণ ছিল। আল্লাহ তাঁদের সাহায্য করেছিলেন প্রকাশ্য মুজিযা দিয়ে, এমন প্রমাণ দিয়ে যা সত্যকে পুরোপুরি পরিষ্কার করে দেয়। তবু এর কিছুই তাদের কাজে আসেনি। ইবন কাসীর পাশে রাখেন ১৭:১৫: রাসূল না পাঠানো পর্যন্ত আমি শাস্তি দিই না।"
+          },
+          {
+            "en": "He adds 11:100 to 11:101, which uses this verse's own phrase, some of the news of the towns which We relate to you, and goes on: of them some are standing and some mown down, and We did not wrong them, but they wronged themselves. Read together, the verses set an order that does not vary. The messenger and the proof come first, the refusal comes next, and the ruin comes last, and none of it is a wrong done to the people. The verse leaves no gap in the case: the evidence arrived.",
+            "bn": "তিনি আরও আনেন ১১:১০০ ও ১১:১০১। সেখানে এ আয়াতেরই ভাষা আছে, জনপদগুলোর কিছু খবর যা আমি তোমাকে শোনাই। তারপর বলা হয়েছে, তাদের কিছু এখনো দাঁড়িয়ে আছে, কিছু কাটা ফসলের মতো মিশে গেছে। আমি তাদের উপর জুলুম করিনি, তারা নিজেরাই নিজেদের উপর জুলুম করেছে। আয়াতগুলো একসঙ্গে পড়লে একটা নির্দিষ্ট ক্রম চোখে পড়ে। আগে আসেন রাসূল আর প্রমাণ, তারপর আসে প্রত্যাখ্যান, সবশেষে ধ্বংস। এর কোনোটাই তাদের প্রতি অন্যায় নয়। মামলায় কোনো ফাঁক রাখা হয়নি, প্রমাণ তাদের কাছে পৌঁছেছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a further conclusion from the wording. Since the verse says their messengers came with clear signs, it holds that miracles were given to all the prophets, though the Qur'an names the miracles of only some; its silence about the rest does not mean they had none. It then meets an objection: Hud's people told him you have not brought us any clear sign (11:53). Ma'arif reads that as obstinacy, or perhaps as their judgement that his miracles were of little significance.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে আরেকটি সিদ্ধান্তে পৌঁছায়। আয়াত বলছে তাদের রাসূলগণ স্পষ্ট নিদর্শন নিয়ে এসেছিলেন। তাই মাআরিফের মতে সব নবীকেই মুজিযা দেওয়া হয়েছিল। কুরআন কয়েকজনের মুজিযার কথা উল্লেখ করেছে, বাকিদের কথা বলেনি, কিন্তু না বলার মানে এই নয় যে তাঁদের মুজিযা ছিল না। তারপর একটি আপত্তির জবাব দেয়। হূদ (আঃ)-এর কওম তাঁকে বলেছিল, তুমি আমাদের কাছে কোনো স্পষ্ট প্রমাণ আনোনি (১১:৫৩)। মাআরিফের মতে এ ছিল তাদের একগুঁয়েমি। অথবা হয়তো তারা তাঁর মুজিযাগুলোকে তুচ্ছ মনে করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denied Before, But When",
+          "bn": "আগে অস্বীকার, কিন্তু কখন"
+        },
+        "p": [
+          {
+            "en": "Fa-ma kanu li-yu'minu bi-ma kadhdhabu min qabl: but they were not to believe in what they had denied before. Before what? At-Tabari says plainly that the people of interpretation differed, and he gives three readings with their chains. The first is as-Suddi's: that was the day the covenant was taken from them, and they believed unwillingly, karhan. On this reading the before is the day Allah brought the children of Adam (AS) out of his back, the scene of 7:172, and the earlier denial was a belief given unwillingly.",
+            "bn": "ফামা কানূ লিয়ু'মিনূ বিমা কাযযাবূ মিন কাবল: কিন্তু যা তারা আগে অস্বীকার করেছিল, তাতে ঈমান আনার লোক তারা ছিল না। আগে মানে কিসের আগে? তাবারী সোজাসুজি বলেন, ব্যাখ্যাকারদের মধ্যে এখানে মতভেদ আছে। তিনি সনদসহ তিনটি মত আনেন। প্রথমটি সুদ্দীর: এ সেই দিনের কথা যেদিন তাদের কাছ থেকে অঙ্গীকার নেওয়া হয়েছিল, আর তারা ঈমান এনেছিল অনিচ্ছায়, কারহান। এ ব্যাখ্যায় আগে বলতে সেই দিন, যেদিন আল্লাহ আদম (আঃ)-এর পিঠ থেকে তাঁর সন্তানদের বের করেছিলেন। ৭:১৭২ আয়াতে সেই দৃশ্য আছে। আর আগের অস্বীকার মানে অনিচ্ছায় দেওয়া স্বীকৃতি।"
+          },
+          {
+            "en": "Al-Baghawi carries this reading from Ibn Abbas (RA) and as-Suddi together: they affirmed with the tongue and concealed denial. The second reading at-Tabari reports from Ubayy ibn Ka'b (RA), through Abu l-'Aliya and ar-Rabi': it was in His knowledge on the day they affirmed the covenant. They would not believe, that is, in what Allah's prior knowledge held they would deny. Al-Qurtubi gives this second reading from Ibn Abbas and ar-Rabi'. So Ibn Abbas's name stands on one reading in al-Baghawi and on the other in al-Qurtubi.",
+            "bn": "বাগাভী এ মতটি ইবন আব্বাস (রাঃ) ও সুদ্দী দুজনের নামে আনেন: তারা মুখে স্বীকার করেছিল, মনে লুকিয়ে রেখেছিল অস্বীকার। দ্বিতীয় মতটি তাবারী বর্ণনা করেন উবাই ইবন কা'ব (রাঃ) থেকে, আবুল আলিয়া ও রাবীর সূত্রে। অঙ্গীকারের দিন তারা যখন স্বীকৃতি দিয়েছিল, তখনই বিষয়টা আল্লাহর জ্ঞানে ছিল। অর্থাৎ আল্লাহর পূর্বজ্ঞানে যা তারা অস্বীকার করবে বলে জানা ছিল, তাতে তারা ঈমান আনত না। কুরতুবী এই দ্বিতীয় মতটি আনেন ইবন আব্বাস ও রাবীর নামে। ফলে বাগাভীতে ইবন আব্বাস (রাঃ)-এর নাম একটি মতের সঙ্গে, আর কুরতুবীতে অন্য মতের সঙ্গে।"
+          },
+          {
+            "en": "The third is Mujahid's, given in one line: it is like 6:28, and if they were sent back they would return to what they were forbidden. Here the before means before their destruction; even brought back to life after seeing Allah's punishment, they would not believe. At-Tabari then judges. The most fitting reading, he says, is the one from Ubayy ibn Ka'b and ar-Rabi'. Mujahid's he rejects as an interpretation with no indication in the apparent wording of the revelation, and no sound report from the Messenger ﷺ.",
+            "bn": "তৃতীয়টি মুজাহিদের, মাত্র একটি বাক্যে: এ হলো ৬:২৮-এর মতো, যেখানে বলা হয়েছে তাদের ফিরিয়ে দেওয়া হলেও তারা নিষিদ্ধ কাজেই আবার ফিরে যেত। এখানে আগে মানে ধ্বংসের আগে। আল্লাহর আযাব চোখে দেখার পর তাদের আবার জীবিত করলেও তারা ঈমান আনত না। এরপর তাবারী রায় দেন। তাঁর মতে সবচেয়ে উপযুক্ত ব্যাখ্যা উবাই ইবন কা'ব (রাঃ) ও রাবীর ব্যাখ্যা। মুজাহিদের মতটি তিনি বাতিল করেন। তাঁর ভাষায়, কুরআনের বাহ্যিক শব্দে এর পক্ষে কোনো ইঙ্গিত নেই, রাসূল ﷺ থেকে কোনো সহীহ বর্ণনাও নেই।"
+          },
+          {
+            "en": "He also floats a fourth possibility and sets it down in the same breath. The verse could mean the idolaters of the Prophet's own people, who inherited the land from 'Ad and Thamud and would not believe in what those earlier holders had denied: Allah's oneness, His promise and His threat. That would be a possible approach, he says, except that he knows of no one who held it whose knowledge of the Qur'an's interpretation can be relied upon.",
+            "bn": "তিনি চতুর্থ একটি সম্ভাবনার কথাও তোলেন, আর সঙ্গে সঙ্গে তা নামিয়ে রাখেন। আয়াতের উদ্দেশ্য হতে পারত নবী ﷺ-এর নিজের কওমের মুশরিকরা। তারা আদ ও সামূদের কাছ থেকে যমীনের উত্তরাধিকার পেয়েছে। আর আগের অধিবাসীরা যা অস্বীকার করেছিল, অর্থাৎ আল্লাহর তাওহীদ, তাঁর ওয়াদা আর তাঁর হুঁশিয়ারি, তাতে তারাও ঈমান আনত না। তাবারী বলেন, এটাও একটা পথ হতে পারত। কিন্তু কুরআনের ব্যাখ্যায় যাঁর জ্ঞানের উপর ভরসা করা যায়, এমন কেউ এ কথা বলেছেন বলে তাঁর জানা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Because They Refused First",
+          "bn": "প্রথম প্রত্যাখ্যানই কারণ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir takes another route, through grammar. The ba in bi-ma kadhdhabu, he says, is causal: they would not believe in what the messengers brought because they had denied the truth when it first reached them. He reports this from Ibn 'Atiyya and calls it sound and well-directed, mutajih hasan, citing 6:109 to 6:110: their hearts and eyes are turned as they did not believe in it the first time. As-Sa'di reads it the same way: because they rejected the truth the first time, He would not guide them to faith, as a recompense for that rejection.",
+            "bn": "ইবন কাসীর অন্য পথ ধরেন, ব্যাকরণের পথ। তাঁর মতে বিমা কাযযাবূ-র বা অক্ষরটি কারণ বোঝায়। অর্থাৎ সত্য যখন প্রথম তাদের কাছে এসেছিল তখনই তারা তা অস্বীকার করেছিল, সেই কারণে রাসূলরা যা এনেছিলেন তাতে তারা ঈমান আনেনি। এ ব্যাখ্যা তিনি ইবন আতিয়্যা থেকে আনেন এবং একে বলেন মুতাজিহ হাসান, যথার্থ ও সুন্দর। সমর্থনে আনেন ৬:১০৯ ও ৬:১১০: তারা প্রথমবার ঈমান আনেনি বলে তাদের অন্তর ও দৃষ্টি ঘুরিয়ে দেওয়া হয়। সা'দীও একইভাবে পড়েন। প্রথমবার সত্য ফিরিয়ে দেওয়ার কারণে আল্লাহ তাদের ঈমানের পথ দেখাননি, সেই প্রত্যাখ্যানের প্রতিফল হিসেবে।"
+          },
+          {
+            "en": "Al-Muyassar names the cause as their transgression and their denial of the truth. Al-Baghawi's own gloss, which al-Qurtubi gives under it is said, ties the before to miracles: they asked for signs, and after seeing them still would not believe in what they had denied before seeing them, as 5:102 describes a people who asked and then disbelieved. And al-Baghawi reports from Yaman ibn Ri'ab that each people would not believe in what their forebears among past nations had denied, as 51:52 says. These readings stand side by side; none of the commentators makes the refusal anyone's but the people's own.",
+            "bn": "মুয়াসসার কারণ হিসেবে বলে তাদের সীমালঙ্ঘন আর সত্যকে মিথ্যা বলা। বাগাভীর নিজের ব্যাখ্যা, যা কুরতুবী 'বলা হয়' বলে আনেন, আগে কথাটাকে মুজিযার সঙ্গে জোড়ে। তারা নিদর্শন চেয়েছিল, দেখার পরও দেখার আগে যা অস্বীকার করেছিল তাতে ঈমান আনেনি। ৫:১০২ আয়াতে এমন এক কওমের কথা আছে যারা প্রশ্ন করে পরে তা অস্বীকার করেছিল। বাগাভী ইয়ামান ইবন রিআব থেকেও বর্ণনা করেন: প্রত্যেক কওম অতীত জাতিগুলোর মধ্যে তাদের পূর্বপুরুষেরা যা অস্বীকার করেছিল, তাতে ঈমান আনেনি। ৫১:৫২ ঠিক এ কথাই বলে। মতগুলো পাশাপাশি থাকে। তবে কোনো তাফসীরকারই প্রত্যাখ্যানকে মানুষগুলোর নিজের কাজ ছাড়া অন্য কিছু বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge and the Argument",
+          "bn": "জ্ঞান আর দলিলের কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's preferred reading invites a question: if it was in Allah's knowledge that they would not believe, why the messengers? Ar-Rabi' ibn Anas answers it in the report at-Tabari gives. Servants must take of knowledge what their Lord and the prophets have disclosed to them, and leave the knowledge of what Allah has hidden. Then he strings verses: 17:15, We never punish until We have sent a messenger; 4:165, so that people have no argument against Allah after the messengers; and no one, he says, has an argument against Allah. The case is made through the messenger and the proof.",
+            "bn": "তাবারীর পছন্দের ব্যাখ্যা একটি প্রশ্ন জাগায়: তারা ঈমান আনবে না, এ যদি আল্লাহর জ্ঞানে আগেই থাকে, তাহলে রাসূল পাঠানো কেন? তাবারীর আনা বর্ণনায় রাবী ইবন আনাস এর জবাব দেন। বান্দার কর্তব্য হলো, তার রব আর নবীগণ যে জ্ঞান প্রকাশ করেছেন তা গ্রহণ করা, আর আল্লাহ যা গোপন রেখেছেন তার জ্ঞান ছেড়ে দেওয়া। তারপর তিনি আয়াতের পর আয়াত সাজান। ১৭:১৫: রাসূল না পাঠানো পর্যন্ত আমি শাস্তি দিই না। ৪:১৬৫: যাতে রাসূলদের পরে আল্লাহর বিরুদ্ধে মানুষের কোনো যুক্তি না থাকে। আর তিনি বলেন, আল্লাহর বিরুদ্ধে কারও কোনো যুক্তি নেই। মামলা প্রতিষ্ঠিত হয় রাসূল ও প্রমাণের মাধ্যমে।"
+          },
+          {
+            "en": "Kadhalika yatba'u Llahu: thus does Allah seal. At-Tabari and al-Baghawi read it across time: as He sealed these nations' hearts, so He seals those of your people written not to believe; al-Muyassar and al-Qurtubi name them as those who disbelieve in Muhammad ﷺ. As-Sa'di calls the seal a punishment from Him: Allah did not wrong them, they wronged themselves. How the seal forms is treated at 7:100. The verse describes those ruined towns and licenses nothing against any living person or community, and no reader is told whose heart is sealed. No hadith in the fetched commentaries attaches to this verse.",
+            "bn": "কাযালিকা ইয়াতবাউল্লাহ: এভাবেই আল্লাহ মোহর মেরে দেন। তাবারী ও বাগাভী একে পড়েন সময়ের এপার-ওপার জুড়ে। যেমন এই জাতিগুলোর অন্তরে তিনি মোহর মেরেছিলেন, তেমনি তোমার কওমের সেই লোকদের অন্তরেও মারেন, যাদের ব্যাপারে লেখা আছে তারা ঈমান আনবে না। মুয়াসসার ও কুরতুবী তাদের চিহ্নিত করেন মুহাম্মাদ ﷺ-কে অস্বীকারকারী হিসেবে। সা'দীর মতে এ মোহর আল্লাহর পক্ষ থেকে শাস্তি। আল্লাহ তাদের উপর জুলুম করেননি, তারা নিজেরাই নিজেদের উপর জুলুম করেছে। মোহর কীভাবে পড়ে, সে আলোচনা ৭:১০০ আয়াতে আছে। আয়াতটি ধ্বংস হওয়া ওই জনপদগুলোর বর্ণনা দেয় মাত্র। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না, আর কার অন্তরে মোহর পড়েছে তা কোনো পাঠককে জানানো হয়নি। সংগৃহীত তাফসীরগুলোতে এ আয়াতের সঙ্গে যুক্ত কোনো হাদীস নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Defending What You Once Said",
+          "bn": "একবার বলা কথার পক্ষে লড়াই"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws the verse's most uncomfortable lesson, citing Masa'il al-Suluk. The verse, it says, describes people who rigidly followed the path of ignorance only to prove that what they had once said was true, with no regard for the clear signs in front of them. Then it turns the point inward. Most Muslims, even some scholars, are seen to have the same habit of supporting their wrong statements against clear proofs of the truth, and this, it says, is a usual cause of incurring Allah's wrath.",
+            "bn": "মাআরিফুল কুরআন মাসাইলুস সুলূক থেকে এ আয়াতের সবচেয়ে অস্বস্তিকর শিক্ষাটা তুলে আনে। আয়াতটি এমন লোকদের বর্ণনা দেয়, যারা অজ্ঞতার পথ আঁকড়ে ছিল শুধু এটা প্রমাণ করতে যে একবার যা বলেছে তা-ই ঠিক। চোখের সামনের স্পষ্ট নিদর্শনের দিকে তারা ফিরেও তাকায়নি। তারপর মাআরিফ কথাটা ঘরের দিকে ঘোরায়। বেশির ভাগ মুসলিম, এমনকি কিছু আলেমেরও একই অভ্যাস দেখা যায়: সত্যের স্পষ্ট প্রমাণের সামনেও নিজের ভুল কথার পক্ষ নেওয়া। মাআরিফ বলে, আল্লাহর গজব ডেকে আনার এ এক সাধারণ কারণ।"
+          },
+          {
+            "en": "That habit rarely feels like refusing the truth. It feels like consistency, or loyalty, or not wanting to be seen to waver. On the causal reading it is the very mechanism the verse names: a proof that arrives second must defeat the doubt and also the pride of having said no. So separate two questions when evidence comes against you: is it sound, and what will admitting it cost? Answer the first before you allow yourself the second. And if you change your mind, say so where you said the first thing.",
+            "bn": "এ অভ্যাসকে সাধারণত সত্য প্রত্যাখ্যান বলে মনে হয় না। মনে হয় নিজের কথায় অটল থাকা, আনুগত্য, কিংবা দোদুল্যমান না দেখানো। অথচ কারণ-বোঝানো ব্যাখ্যা অনুযায়ী আয়াতটি ঠিক এই ধারাটিরই নাম দিয়েছে। পরে আসা প্রমাণকে শুধু সন্দেহ হারালে চলে না, আগে না বলার অহংকারটাকেও হারাতে হয়। তাই আপনার বিপক্ষে প্রমাণ এলে দুটি প্রশ্ন আলাদা করুন। প্রমাণটা কি ঠিক? আর মেনে নিলে আমার কী খরচ হবে? দ্বিতীয়টা ভাবার আগে প্রথমটার উত্তর দিন। আর মত বদলালে সেটা সেখানেই বলুন, যেখানে প্রথম কথাটা বলেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions About a First No",
+          "bn": "প্রথম না নিয়ে কিছু প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse is a summary, and a summary invites a review. Which of my positions did I take before I had looked at the evidence, and which do I still defend mainly because I took them? When a reminder reaches me, do I hear it as weighty news or as something already answered? The same five stories were comfort to one listener, warning to another, admonition to a third: which do I need from them today? And is there a proof already in my hands that I am waiting to see repeated before I act on it?",
+            "bn": "আয়াতটি একটি সারকথা, আর সারকথা হিসাব মেলাতে ডাকে। আমার কোন অবস্থানগুলো প্রমাণ দেখার আগেই নিয়েছিলাম, আর কোনগুলো এখনো আঁকড়ে আছি শুধু এজন্য যে একসময় নিয়েছিলাম? কোনো নসিহত কানে এলে আমি কি তাকে গুরুতর খবর হিসেবে শুনি, নাকি ভাবি এর জবাব তো আগেই দেওয়া আছে? একই পাঁচ কাহিনি এক শ্রোতার কাছে সান্ত্বনা, আরেকজনের কাছে সতর্কবাণী, তৃতীয়জনের কাছে নসিহত। আজ এগুলো থেকে আমার কোনটা দরকার? আর এমন কোনো প্রমাণ কি আমার হাতে আগেই আছে, যা আবার দেখার অপেক্ষায় আমি এখনো আমল শুরু করিনি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:104": {
     "sections": [
       {

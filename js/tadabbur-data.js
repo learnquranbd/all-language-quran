@@ -43879,6 +43879,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Begin every call with Allah alone, give the reason for it, and let any warning you give come from real care for the people you warn.",
     "lessonBn": "যেকোনো দাওয়াত শুরু করুন একমাত্র আল্লাহকে দিয়ে, সঙ্গে কারণটাও বলুন, আর সতর্ক করলে তা যেন আসে যাদের সতর্ক করছেন তাদের প্রতি সত্যিকার মমতা থেকে।"
+  },
+  "7:101": {
+    "reflectionEn": "Five stories end here with a summary. Messengers came to those towns with proofs that made the truth plain, and still the people would not believe in what they had denied before. Commentators differ over what that earlier denial was, but one reading lands close to home: the first refusal became the reason for every refusal after it. Once I have said no, a later proof has to beat more than my doubt. It has to beat the pride of having said no. That is how a heart can close while I feel only that I am being consistent. When I dig in to defend an old position, whose honour am I guarding, the truth's or my own?",
+    "reflectionBn": "পাঁচটি কাহিনি এখানে এসে এক সারকথায় শেষ হয়। রাসূলগণ সেসব জনপদে এমন প্রমাণ নিয়ে এসেছিলেন যাতে সত্য পরিষ্কার হয়ে যায়। তবু যা তারা আগে অস্বীকার করেছিল, তার উপর তারা ঈমান আনল না। আগের সেই অস্বীকার ঠিক কী ছিল, তা নিয়ে তাফসীরকারদের মত ভিন্ন। কিন্তু একটি ব্যাখ্যা আমাদের খুব কাছের: প্রথম না-টাই পরের সব না-এর কারণ হয়ে দাঁড়াল। একবার না বলে ফেললে পরের প্রমাণকে শুধু আমার সন্দেহ হারালেই চলে না। আগে না বলার অহংকারটাকেও হারাতে হয়। এভাবেই অন্তর বন্ধ হয়ে যেতে পারে, আর আমি ভাবি আমি শুধু নিজের কথায় অটল আছি। পুরোনো কোনো অবস্থান আঁকড়ে ধরার সময় আমি কার মর্যাদা রক্ষা করছি, সত্যের, নাকি নিজের?",
+    "pointsEn": [
+      "What position did I take early, perhaps in a hurry, that I now defend mainly because I once took it?",
+      "When someone shows me clear evidence against what I said, is my first move to weigh it or to find a way around it?",
+      "Which reminder have I heard so often that I now answer it before it is finished?",
+      "Can I name one time I changed my mind because of a proof, and what made that possible?",
+      "What would it cost me this week to say, plainly, that I was wrong about something?"
+    ],
+    "pointsBn": [
+      "শুরুতে, হয়তো তাড়াহুড়ো করে, কোন অবস্থান নিয়েছিলাম যা এখন মূলত এজন্যই আঁকড়ে আছি যে একসময় নিয়েছিলাম?",
+      "আমার কথার বিপক্ষে কেউ স্পষ্ট প্রমাণ দেখালে আমি কি আগে তা ওজন করি, নাকি পাশ কাটানোর রাস্তা খুঁজি?",
+      "কোন নসিহত এত বার শুনেছি যে এখন কথাটা শেষ হওয়ার আগেই উত্তর দিয়ে ফেলি?",
+      "এমন একটি ঘটনা কি মনে করতে পারি যখন প্রমাণ দেখে মত বদলেছিলাম? সেবার কী আমাকে তা পারতে দিয়েছিল?",
+      "এ সপ্তাহে সোজাসুজি 'আমি ভুল ছিলাম' বলতে আমার কী খরচ হবে?"
+    ],
+    "lessonEn": "A first refusal can harden into the reason for every later one; when a clear proof comes, weigh it on its own, not against what you already said.",
+    "lessonBn": "প্রথম প্রত্যাখ্যান পরের সব প্রত্যাখ্যানের কারণ হয়ে জমে যেতে পারে। স্পষ্ট প্রমাণ এলে তা আলাদা করে ওজন করুন, আগে যা বলেছেন তার সঙ্গে মিলিয়ে নয়।"
   }
 };
 
