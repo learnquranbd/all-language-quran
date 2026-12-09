@@ -2443,6 +2443,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the Questions Stop",
+          "bn": "প্রশ্ন যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "Surah Yunus has been asking questions for five verses. 10:31 asks who provides from the sky and the earth, who owns hearing and sight, who brings the living out of the dead and arranges every matter, and records that they will answer: Allah. 10:34 asks whether any of their partners begins creation and then repeats it, and 10:35 asks whether any of them guides to the truth. Each time the Prophet ﷺ is told to give the answer himself. Verse 36 asks nothing. It turns from the argument to the people being argued with, and says what they are actually standing on.",
+            "bn": "পাঁচ আয়াত ধরে সূরা ইউনুস একের পর এক প্রশ্ন করে চলেছে। ১০:৩১ জিজ্ঞেস করে, আসমান ও যমীন থেকে কে রিযিক দেন, শোনা আর দেখার ক্ষমতা কার হাতে, কে মৃত থেকে জীবিতকে বের করেন আর সব বিষয় পরিচালনা করেন। সেখানেই বলা আছে, তারা জবাব দেবে: আল্লাহ। ১০:৩৪ জানতে চায়, তাদের শরীকদের কেউ কি সৃষ্টির সূচনা করে আবার তা ফিরিয়ে আনতে পারে। ১০:৩৫ জানতে চায়, তাদের কেউ কি সত্যের পথ দেখাতে পারে। প্রতিবার জবাবটা নবী ﷺ-কে নিজেই দিতে বলা হয়েছে। ৩৬ নম্বর আয়াত কোনো প্রশ্ন করে না। যুক্তি থেকে সরে এসে সে তাকায় সেই মানুষগুলোর দিকে, যাদের সঙ্গে যুক্তি চলছিল। আর বলে দেয়, আসলে তারা দাঁড়িয়ে আছে কিসের উপর।"
+          },
+          {
+            "en": "The questions showed that the partners have no claim; this verse explains why the claim survives anyway. Al-Muyassar names the belief at issue: making the idols gods, and holding that they bring a worshipper near to Allah. That, it says, is followed out of nothing but takharrus and zann, guesswork and supposition. The articles on 10:32 and 10:35 take up the questions themselves. What follows here stays with the diagnosis: the seventeen Arabic words of 10:36 and what the commentators drew from them.",
+            "bn": "প্রশ্নগুলো দেখিয়ে দিয়েছে, শরীকদের কোনো দাবিই টেকে না। এ আয়াত ব্যাখ্যা করে, তবুও দাবিটা কেন টিকে থাকে। কোন বিশ্বাসের কথা হচ্ছে, মুয়াসসার তা স্পষ্ট করে দেয়: মূর্তিগুলোকে ইলাহ বানানো, আর এই বিশ্বাস রাখা যে এরা আল্লাহর কাছাকাছি পৌঁছে দেয়। মুয়াসসারের ভাষায়, এর পেছনে তাখাররুস আর যান্ন ছাড়া কিছু নেই, মানে আন্দাজ আর অনুমান। প্রশ্নগুলোর আলোচনা আছে ১০:৩২ আর ১০:৩৫-এর প্রবন্ধে। এখানে আমরা থাকব আসল সমস্যাটুকু নিয়ে: ১০:৩৬-এর সতেরোটি আরবি শব্দ, আর মুফাসসিররা তা থেকে যা বের করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zannan, Then Az-Zann",
+          "bn": "যান্নান, তারপর আয-যান্ন"
+        },
+        "p": [
+          {
+            "en": "The verse runs in three clauses. Wa ma yattabi'u aktharuhum illa zannan: and most of them follow nothing but supposition. Inna az-zanna la yughni mina l-haqqi shay'an: supposition avails nothing against the truth. Inna Allaha 'alimun bima yaf'alun: Allah is Knowing of what they do. The first is built as a negation closed by illa, which shuts every other door: not supposition among other things, but supposition only. The second and third each open with inna, the particle of emphasis, so the verse states a fact and then confirms two judgements on it.",
+            "bn": "আয়াতটি তিনটি অংশে চলে। ওয়ামা ইয়াত্তাবিউ আকসারুহুম ইল্লা যান্নান: তাদের বেশির ভাগ কেবল ধারণারই অনুসরণ করে। ইন্নায যান্না লা ইউগনী মিনাল হাক্কি শাইআন: সত্যের মোকাবেলায় ধারণা কোনো কাজে আসে না। ইন্নাল্লাহা আলীমুম বিমা ইয়াফআলূন: তারা যা করে, আল্লাহ তা ভালোভাবে জানেন। প্রথম অংশটা না-বাচক, আর শেষে ইল্লা এসে বাকি সব দরজা বন্ধ করে দেয়। অর্থাৎ নানা জিনিসের সঙ্গে ধারণাও আছে, ব্যাপারটা তা নয়। আছে শুধু ধারণা। দ্বিতীয় আর তৃতীয় অংশ শুরু হয় ইন্না দিয়ে, যা জোর দেওয়ার শব্দ। ফলে আয়াতটি প্রথমে একটা বাস্তবতা জানায়, তারপর তার উপর দুটি রায় পাকা করে দেয়।"
+          },
+          {
+            "en": "The word zann appears twice and changes shape. The first time it is indefinite, zannan, a supposition: the particular one these people hold. The second time it carries the article, az-zann, and the sentence reads as a rule about supposition as such. At-Tabari's paraphrase keeps that widening. He glosses the first as what they have no knowledge of, and then states the second in general terms: doubt avails nothing of certainty, and does not stand in its place in anything.",
+            "bn": "যান্ন শব্দটি দুবার আসে, আর দুবার দুই চেহারায়। প্রথমবার অনির্দিষ্ট, যান্নান: একটা ধারণা, এই লোকগুলো যে বিশেষ ধারণা পোষণ করে। দ্বিতীয়বার তার সঙ্গে আলিফ-লাম যুক্ত, আয-যান্ন। তখন বাক্যটি পড়া যায় ধারণা মাত্রেরই একটা নিয়ম হিসেবে। তাবারীর ব্যাখ্যায় এই বিস্তারটা ধরা থাকে। প্রথমটিকে তিনি বোঝান এমন কিছু দিয়ে, যার জ্ঞান তাদের নেই। তারপর দ্বিতীয়টি বলেন সাধারণ কথায়: সন্দেহ ইয়াকীনের কোনো কাজে আসে না, কোনো ব্যাপারেই তার জায়গা নিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most of Them, or All",
+          "bn": "বেশির ভাগ, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "Who are the most? At-Tabari reads aktharuhum as most of these mushrikun, and al-Muyassar uses the same words. Al-Qurtubi gives the word a sharper edge. The ones meant, he says, are the chiefs, ar-ru'asa'. They follow only hads and takhris, conjecture and guessing, that the idols are gods who intercede, and they have no proof with them. As for their followers, they follow the chiefs by taqlid, imitation. So al-Qurtubi sees two layers in the verse: leaders who guessed, and a following that took the guess on trust from them.",
+            "bn": "বেশির ভাগ বলতে কারা? তাবারী আকসারুহুম-এর অর্থ করেন এই মুশরিকদের বেশির ভাগ, মুয়াসসারও একই কথা বলে। কুরতুবী শব্দটিকে আরও নির্দিষ্ট করেন। তাঁর মতে এখানে উদ্দেশ্য সর্দাররা, আর-রুআসা। তারা শুধু হাদস আর তাখরীসের পেছনে চলে, মানে অনুমান আর আন্দাজের। আন্দাজটা হলো, মূর্তিগুলো ইলাহ, তারা সুপারিশ করবে। এর পক্ষে তাদের কাছে কোনো দলীল নেই। আর তাদের অনুসারীরা? তারা সর্দারদের মানে তাকলীদ করে, অর্থাৎ দেখাদেখি। কুরতুবী তাই আয়াতে দুটি স্তর দেখেন। একদল নেতা, যারা আন্দাজ করেছে। আর একদল অনুসারী, যারা সেই আন্দাজ তাদের মুখের কথায় মেনে নিয়েছে।"
+          },
+          {
+            "en": "Al-Baghawi reads the word another way. They say the idols are gods, and that they will intercede for them in the Hereafter, a supposition of their own; and by al-akthar, he says, Allah meant all who say it. On his reading the word does not set aside a better-informed minority among the idolaters; it covers everyone who holds the claim. The two readings stand side by side in the sources, and nothing in the texts fetched for this verse decides between them. They agree on what was followed and differ only on whom the word most counts.",
+            "bn": "বাগাভী শব্দটি পড়েন অন্যভাবে। তারা বলে, মূর্তিগুলো ইলাহ, আর আখিরাতে এরা তাদের জন্য সুপারিশ করবে। এটা তাদের নিজেদের আন্দাজ। আর বাগাভী বলেন, আল-আকসার বলে আল্লাহ বুঝিয়েছেন যারাই এ কথা বলে তাদের সবাইকে। তাঁর পাঠে শব্দটি মূর্তিপূজকদের মধ্য থেকে বেশি জানা কোনো ছোট দলকে আলাদা করে রাখছে না। যারাই দাবিটা করে, সবাই এর আওতায়। দুটি পাঠ পাশাপাশি দাঁড়িয়ে আছে। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর মীমাংসা করে না। কিসের অনুসরণ করা হয়েছিল, তা নিয়ে দুই পক্ষ একমত। মতভেদ শুধু এ নিয়ে যে 'বেশির ভাগ' শব্দটি কাদের গুনছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Guess With No Warrant",
+          "bn": "সনদহীন এক আন্দাজ"
+        },
+        "p": [
+          {
+            "en": "What exactly was the supposition? The commentators describe it from several sides. At-Tabari defines it by what is missing: they follow what they have no knowledge of, neither its reality nor its soundness; rather they are in doubt and uncertainty about it. For him, then, this zann is wavering, held without the knowledge that would settle it. Ibn Kathir defines it by its grounds: in this religion of theirs they follow no dalil and no burhan, no evidence and no proof, only a supposition, which he glosses as tawahhum and takhayyul, fancy and imagining.",
+            "bn": "ধারণাটা আসলে কী ছিল? মুফাসসিররা একে দেখেন কয়েক দিক থেকে। তাবারী একে চেনান যা নেই তা দিয়ে। তারা এমন কিছুর পেছনে চলে, যার বাস্তবতা বা বিশুদ্ধতা সম্পর্কে তাদের কোনো জ্ঞান নেই। বরং তারা এ ব্যাপারে সন্দেহ আর দোটানায় আছে। তাঁর কাছে তাই এই যান্ন আত্মবিশ্বাসী কোনো ভুল নয়, বরং দোদুল্যমান এক ভুল। যে জ্ঞান থাকলে বিষয়টা মিটে যেত, তা ছাড়াই এটা ধরে রাখা। ইবন কাসীর একে চেনান এর ভিত্তি দিয়ে। নিজেদের এই দীনে তারা কোনো দলীল বা বুরহান মানে না, কোনো প্রমাণ বা যুক্তি নয়, শুধু ধারণা। সেই ধারণার ব্যাখ্যা তিনি দেন তাওয়াহহুম আর তাখাইয়ুল দিয়ে, মানে কল্পনা আর খেয়াল।"
+          },
+          {
+            "en": "Al-Baghawi defines it by its origin: a supposition of their own, which no Book and no messenger brought. Al-Muyassar pairs zann with takharrus, the guesswork of one who estimates without measuring, from the same root as yakhrusun in 6:116 and 10:66. Taken together, the glosses describe a belief with nothing beneath it: not proved (Ibn Kathir), not revealed (al-Baghawi), not even firmly held (at-Tabari). The article on 6:116 gathers similar glosses on that verse.",
+            "bn": "বাগাভী একে চেনান এর উৎস দিয়ে। এটা তাদের নিজেদের আন্দাজ, কোনো কিতাব বা কোনো রাসূল এ কথা নিয়ে আসেননি। মুয়াসসার যান্নের সঙ্গে জুড়ে দেয় তাখাররুস, মানে না মেপে আন্দাজে হিসাব কষা। এর ধাতু সেই একই, যা থেকে ৬:১১৬ আর ১০:৬৬ আয়াতের ইয়াখরুসূন শব্দটি এসেছে। সব ব্যাখ্যা একসঙ্গে রাখলে দাঁড়ায় এমন এক বিশ্বাস, যার নিচে কিছুই নেই। প্রমাণ নেই, এ কথা ইবন কাসীরের। ওহী নেই, এ কথা বাগাভীর। এমনকি দৃঢ়ভাবে ধরেও রাখা নয়, এ কথা তাবারীর। ৬:১১৬-এর প্রবন্ধে সেই আয়াতের উপর এমন কিছু ব্যাখ্যা একত্র করা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certainty, or Allah Himself",
+          "bn": "ইয়াকীন, নাকি স্বয়ং আল্লাহ"
+        },
+        "p": [
+          {
+            "en": "La yughni mina l-haqqi shay'an: it avails nothing against the truth. Everything here turns on al-haqq, and the commentators read it two ways. The first takes al-haqq as certainty. At-Tabari: doubt avails nothing of certainty, does not stand in its place in anything, and brings no benefit where certainty is needed. Al-Muyassar likewise: it avails nothing of yaqin. Al-Qurtubi records this reading with qila, it is said: al-haqq here is certainty, meaning supposition is not like certainty. Al-Baghawi also gives a version of it with qila: it does not stand in the place of knowledge.",
+            "bn": "লা ইউগনী মিনাল হাক্কি শাইআন: সত্যের মোকাবেলায় তা কোনো কাজে আসে না। সব কিছু নির্ভর করছে আল-হাক্ক শব্দটির উপর, আর মুফাসসিররা একে দুইভাবে পড়েন। প্রথম পাঠে আল-হাক্ক মানে ইয়াকীন, নিশ্চিত জ্ঞান। তাবারী বলেন, সন্দেহ ইয়াকীনের কোনো কাজে আসে না, কোনো ব্যাপারেই তার জায়গা নেয় না। আর যেখানে ইয়াকীন দরকার, সেখানে সন্দেহ দিয়ে কোনো উপকার হয় না। মুয়াসসারও বলে, ইয়াকীনের বেলায় এটা কোনো কাজে আসে না। কুরতুবী এই পাঠ উল্লেখ করেন 'কীলা', অর্থাৎ 'বলা হয়' দিয়ে: এখানে আল-হাক্ক মানে ইয়াকীন, অর্থাৎ ধারণা ইয়াকীনের মতো নয়। বাগাভীও 'কীলা' দিয়ে এর একটি রূপ আনেন: ধারণা জ্ঞানের জায়গা নিতে পারে না।"
+          },
+          {
+            "en": "The second reading takes al-haqq as Allah. Al-Qurtubi gives it first: the clause means it avails nothing against the punishment of Allah, for al-haqq is Allah. Al-Baghawi also gives it first, in his own words: it repels from them nothing of Allah's punishment. On this reading the verse is not comparing two states of knowledge. It says that a guess will not shield anyone from Him. Earlier in the passage, 10:32 calls Allah your Lord, al-haqq; that is the Qur'an's own wording, noted here, not a link these commentators draw.",
+            "bn": "দ্বিতীয় পাঠে আল-হাক্ক মানে আল্লাহ। কুরতুবী এটিই প্রথমে আনেন: বাক্যটির অর্থ, আল্লাহর আযাবের মোকাবেলায় তা কোনো কাজে আসে না, কারণ আল-হাক্ক হলেন আল্লাহ। বাগাভীও এটি প্রথমে আনেন, নিজের ভাষায়: আল্লাহর আযাবের কিছুই তা তাদের থেকে ঠেকাতে পারে না। এ পাঠে আয়াতটি জ্ঞানের দুই অবস্থার তুলনা করছে না। বলছে, যাঁকে নিয়ে আন্দাজ, সেই আন্দাজ কাউকে তাঁর হাত থেকে বাঁচাতে পারবে না। এই অংশেরই আগে ১০:৩২ আল্লাহকে বলেছে তোমাদের রব, আল-হাক্ক। এটা কুরআনের নিজের শব্দ, এখানে শুধু খেয়াল করিয়ে দেওয়া হলো। এই মুফাসসিররা এমন কোনো যোগসূত্র টানেননি।"
+          },
+          {
+            "en": "So al-Qurtubi and al-Baghawi each list both readings, putting the punishment reading first and the certainty reading after it is said, while at-Tabari and al-Muyassar give only the certainty reading. Neither side argues against the other in these texts, and the difference is kept here as a difference. At-Tabari's wording on the closing clause does come near the second idea, when he says their supposition will avail them nothing from Allah, but he says it there and not as his gloss on al-haqq.",
+            "bn": "তাহলে দাঁড়াল এই: কুরতুবী আর বাগাভী দুজনেই দুটি পাঠ আনেন। আযাবের পাঠটি আগে, আর ইয়াকীনের পাঠটি পরে, 'বলা হয়' দিয়ে। অন্যদিকে তাবারী আর মুয়াসসার আনেন শুধু ইয়াকীনের পাঠ। এসব তাফসীরে কোনো পক্ষই অন্য পক্ষের বিরুদ্ধে যুক্তি দেয়নি। মতভেদটা এখানে মতভেদ হিসেবেই রাখা হলো। আয়াতের শেষ অংশের ব্যাখ্যায় তাবারীর একটি কথা অবশ্য দ্বিতীয় ভাবনার কাছাকাছি যায়। তিনি বলেন, আল্লাহর কাছে তাদের ধারণা তাদের কোনো কাজে আসবে না। তবে কথাটা তিনি বলেছেন সেখানে, আল-হাক্কের ব্যাখ্যা হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Enough for Belief",
+          "bn": "আকীদায় আন্দাজ চলে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws one conclusion from the verse: in it is a proof that supposition does not suffice in al-'aqa'id, matters of creed. His sentence is about belief, and it should be kept there. The verse's subject is a claim about who deserves worship and who intercedes with Allah. In the text fetched for this verse he does not extend it to the questions of practice that scholars work out by ijtihad, and nothing here should be read as a verdict on those, or on any group of scholars.",
+            "bn": "কুরতুবী আয়াত থেকে একটি সিদ্ধান্ত টানেন: এতে প্রমাণ আছে যে আকাইদ, অর্থাৎ আকীদার বিষয়ে ধারণা যথেষ্ট নয়। তাঁর কথাটা বিশ্বাস নিয়ে, আর একে সেখানেই রাখা উচিত। আয়াতের বিষয় একটা দাবি: ইবাদতের হকদার কে, আর আল্লাহর কাছে কে সুপারিশ করে। এ আয়াতের জন্য তাঁর যে লেখা দেখা হয়েছে, তাতে তিনি একে টেনে নিয়ে যাননি আমলের সেসব মাসআলায়, যেগুলো আলিমরা ইজতিহাদ করে বের করেন। এখানে যা বলা হলো, তাকে সেসব মাসআলা বা আলিমদের কোনো দলের উপর রায় হিসেবে পড়া যাবে না।"
+          },
+          {
+            "en": "The Qur'an repeats the second clause word for word. 53:28 says of those who give the angels female names: they have no knowledge of it; they follow nothing but supposition, and supposition avails nothing against the truth. 4:157 says of those who differed over the Messiah: they have no knowledge of it except the following of supposition. In each place zann stands against 'ilm, knowledge, on a matter of the unseen. The article on 53:23 reports Ma'arif al-Qur'an's note on 53:28, which separates this blamed zann from the probable knowledge the Shari'ah accepts; it is pointed to here, not repeated.",
+            "bn": "আয়াতের দ্বিতীয় বাক্যটি কুরআনে হুবহু আবার এসেছে। ফেরেশতাদের যারা মেয়েলি নাম দেয়, তাদের সম্পর্কে ৫৩:২৮ বলে: এ বিষয়ে তাদের কোনো জ্ঞান নেই, তারা শুধু ধারণার অনুসরণ করে, আর সত্যের মোকাবেলায় ধারণা কোনো কাজে আসে না। মাসীহকে নিয়ে যারা মতভেদ করেছিল, তাদের সম্পর্কে ৪:১৫৭ বলে: ধারণার অনুসরণ ছাড়া এ ব্যাপারে তাদের কোনো জ্ঞান নেই। প্রতিটি জায়গায় যান্ন দাঁড়িয়ে আছে ইলম, অর্থাৎ জ্ঞানের বিপরীতে, আর বিষয়টা গায়েবের। ৫৩:২৩-এর প্রবন্ধে ৫৩:২৮ নিয়ে মাআরিফুল কুরআনের একটি টীকা আছে। সেখানে এই নিন্দিত যান্নকে আলাদা করা হয়েছে সেই সম্ভাব্য জ্ঞান থেকে, যা শরীয়ত গ্রহণ করে। এখানে শুধু সেদিকে ইশারা করা হলো, আবার বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adorned Until Believed",
+          "bn": "সাজাতে সাজাতে বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di asks the question the verse leaves unspoken. Once it is clear that their gods have no qualities of meaning and no qualities of action that would call for their worship beside Allah, but are marked instead by deficiencies that prove their divinity void, then for what reason were they made gods alongside Him? His answer: this is Shaytan's adornment for man, the ugliest slander and the furthest straying, until a man came to believe it, grew used to it and supposed it true, when it is nothing at all.",
+            "bn": "আয়াত যে প্রশ্নটা মুখে আনে না, সা'দী সেটা তোলেন। যখন পরিষ্কার হয়ে গেল, তাদের উপাস্যদের মধ্যে এমন কোনো গুণ নেই, না অর্থের দিক থেকে, না কাজের দিক থেকে, যার জন্য আল্লাহর সঙ্গে তাদের ইবাদত করা যায়। বরং তারা এমন সব ত্রুটিতে ভরা, যা প্রমাণ করে তাদের ইলাহ হওয়ার দাবি বাতিল। তাহলে কিসের জন্য তাদের আল্লাহর সঙ্গে ইলাহ বানানো হলো? তাঁর জবাব: এ হলো মানুষের চোখে শয়তানের সাজিয়ে তোলা কাজ। সবচেয়ে কুৎসিত অপবাদ, সবচেয়ে দূরের গোমরাহি। শেষে মানুষ তা বিশ্বাস করে বসে, তাতে অভ্যস্ত হয়ে যায়, একে সত্য বলে ধরে নেয়, অথচ তা কিছুই নয়।"
+          },
+          {
+            "en": "Note the order in his sentence: adorned, believed, grown used to, taken for truth. On his account the guess does not arrive looking like a guess. It is first made attractive, then familiar, and familiarity passes for certainty. He adds that they do not in reality follow partners of Allah, for Allah has no partner at all, by reason or by revelation. His comment here also quotes the wording of 10:66 and of 53:23, mere names you have named; those are other verses he cites, and only his point is taken from them.",
+            "bn": "তাঁর বাক্যের ধাপগুলো একটু থেমে দেখার মতো: সাজানো, বিশ্বাস, অভ্যাস, তারপর সত্য বলে ধরে নেওয়া। তাঁর বর্ণনায় আন্দাজ আন্দাজের চেহারা নিয়ে আসে না। আগে তাকে আকর্ষণীয় করা হয়, তারপর চেনা, আর চেনা জিনিসটাই একসময় নিশ্চিত বলে মনে হয়। তিনি আরও বলেন, বাস্তবে তারা আল্লাহর কোনো শরীকের অনুসরণ করে না। কারণ আল্লাহর কোনো শরীকই নেই, না বুদ্ধির বিচারে, না ওহীর বর্ণনায়। এখানে তাঁর ব্যাখ্যায় ১০:৬৬ আর ৫৩:২৩-এর শব্দও উদ্ধৃত আছে, যেমন 'এগুলো কেবল কিছু নাম, যা তোমরা রেখেছ'। ওগুলো অন্য আয়াত, তিনি উদ্ধৃত করেছেন মাত্র। সেখান থেকে এখানে শুধু তাঁর মূল কথাটুকু নেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known, and Watched For",
+          "bn": "জানা আছে, নজরেও আছে"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha 'alimun bima yaf'alun: Allah is Knowing of what they do. The commentators hear a threat in it. Ibn Kathir calls it a threat and a severe warning, because Allah has told them that He will recompense them for it with the fullest recompense. Al-Qurtubi names what they do as kufr and takdhib, disbelief and denial, and says the clause takes the form of a threat. As-Sa'di: He will recompense them for it with a far-reaching punishment. At-Tabari names the object of the knowledge: their following of supposition and their denial of the certain truth.",
+            "bn": "ইন্নাল্লাহা আলীমুম বিমা ইয়াফআলূন: তারা যা করে, আল্লাহ তা ভালোভাবে জানেন। মুফাসসিররা এর মধ্যে হুমকি শোনেন। ইবন কাসীর একে বলেন হুমকি আর কঠিন সতর্কবাণী, কারণ আল্লাহ জানিয়ে দিয়েছেন, এর বদলা তিনি পুরোপুরি দেবেন। কুরতুবী তাদের কাজের নাম দেন কুফর আর তাকযীব, মানে অবিশ্বাস আর মিথ্যা বলে উড়িয়ে দেওয়া। তিনি বলেন, বাক্যটি এসেছে হুমকির ধাঁচে। সা'দী বলেন, এর জন্য তিনি তাদের কঠোর শাস্তি দেবেন। তাবারী জানান, আল্লাহর জানাটা কিসের: ধারণার পেছনে তাদের চলা, আর নিশ্চিত সত্যকে তাদের মিথ্যা বলা।"
+          },
+          {
+            "en": "At-Tabari then adds that Allah is lahum bil-mirsad, lying in wait for them, where their supposition will avail them nothing from Him. The verse began with what they follow and ends with what they do. A guess about Allah does not stay in the head. It is acted on, in worship offered and in truth denied, and the acting is what is known and answered. None of the commentaries fetched for this verse attaches a hadith to it, and none is brought in here.",
+            "bn": "তাবারী এরপর যোগ করেন, আল্লাহ তাদের জন্য বিল-মিরসাদ, মানে ওত পেতে আছেন। সেখানে আল্লাহর কাছে তাদের ধারণা তাদের কোনো কাজে আসবে না। আয়াত শুরু হয়েছিল তারা কিসের অনুসরণ করে তা দিয়ে, আর শেষ হলো তারা কী করে তা দিয়ে। আল্লাহকে নিয়ে কোনো আন্দাজ শুধু মাথার ভেতরে বসে থাকে না। তার উপর আমল হয়, কারও ইবাদতে, কোনো সত্যকে অস্বীকারে। আর সেই আমলই আল্লাহ জানেন, তারই জবাব দিতে হবে। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এখানেও কোনো হাদীস আনা হয়নি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes the mushrikun it addresses, those who made idols into gods and intercessors, as the commentators describe them. It licenses nothing against any living person or community, and gives no one a label to fasten on people whose views he dislikes. What it offers a reader is a mirror to look into, not a charge to bring against others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে সেই মুশরিকদের, যাদের উদ্দেশে কথা বলা হচ্ছিল, যারা মূর্তিকে ইলাহ আর সুপারিশকারী বানিয়েছিল, ঠিক যেমন মুফাসসিররা তাদের বর্ণনা দিয়েছেন। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যার মত কারও অপছন্দ, তার গায়ে লাগানোর মতো কোনো তকমাও এ আয়াত কাউকে দেয় না। পাঠকের জন্য এটা একটা আয়না, নিজেকে দেখার জন্য। অন্যের বিরুদ্ধে অভিযোগ তোলার হাতিয়ার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own Unexamined Beliefs",
+          "bn": "যাচাই না করা নিজের বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "The rule in the second clause is general, and so is its reach. Much of what any of us holds about Allah, about the unseen and about what pleases Him came to us from people: parents, a sermon heard once, the confident talk of a crowd. Some of it is from the Book and from sound reports; some of it is only repeated. Learning from others is not the fault the verse names. Holding a claim about Allah that, in al-Baghawi's words, no Book and no messenger brought, is.",
+            "bn": "দ্বিতীয় বাক্যের নিয়মটা সাধারণ, তাই এর নাগালও সাধারণ। আল্লাহ সম্পর্কে, গায়েব সম্পর্কে, কিসে তিনি খুশি হন সে সম্পর্কে আমাদের অনেক বিশ্বাস এসেছে মানুষের কাছ থেকে। বাবা-মা, একবার শোনা কোনো বয়ান, ভিড়ের আত্মবিশ্বাসী কথাবার্তা। এর কিছু এসেছে কিতাব আর সহীহ বর্ণনা থেকে, কিছু শুধু মুখে মুখে ঘুরেছে। অন্যের কাছ থেকে শেখা আয়াতের চোখে দোষ নয়। দোষ হলো আল্লাহ সম্পর্কে এমন দাবি ধরে রাখা, বাগাভীর ভাষায় যা কোনো কিতাব বা কোনো রাসূল নিয়ে আসেননি।"
+          },
+          {
+            "en": "Three tests come out of the commentators' words, and each can be put to the reader's own beliefs. Is it held in doubt, as at-Tabari describes, or with knowledge? Does it rest on any evidence or proof, as Ibn Kathir asks? Did a Book or a messenger bring it, as al-Baghawi asks? A belief that fails all three is a guess, however many share it. And because Allah is Knowing of what is done, the time to check is before acting on it.",
+            "bn": "মুফাসসিরদের কথা থেকে তিনটি পরীক্ষা বেরিয়ে আসে, আর প্রতিটি নিজের যেকোনো বিশ্বাসের উপর চালানো যায়। তাবারীর বর্ণনা ধরে প্রশ্ন: এটা কি সন্দেহের উপর দাঁড়িয়ে, নাকি জ্ঞানের উপর? ইবন কাসীরের প্রশ্ন: এর পক্ষে কোনো দলীল বা প্রমাণ আছে কি? বাগাভীর প্রশ্ন: কোনো কিতাব বা রাসূল কি এটা নিয়ে এসেছেন? তিনটিতেই যে বিশ্বাস ফেল করে, তা আন্দাজ, যত মানুষই তা মানুক। আর আল্লাহ যেহেতু জানেন কে কী করে, তাই যাচাইয়ের সময়টা আমলের আগে, পরে নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "10:39": {
     "sections": [
       {

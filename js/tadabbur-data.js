@@ -44997,6 +44997,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Those before you were destroyed after clear proofs reached them, not before. Do not mistake delay for safety: answer the proofs you already have, and turn back while there is time.",
     "lessonBn": "আগের জাতিগুলো ধ্বংস হয়েছে সুস্পষ্ট প্রমাণ পৌঁছানোর পরে, আগে নয়। অবকাশকে নিরাপত্তা ভাববেন না। যে প্রমাণ হাতে আছে তার জবাব দিন, আর সময় থাকতেই ফিরে আসুন।"
+  },
+  "10:36": {
+    "reflectionEn": "The questions before this verse have each been answered: who provides, who begins creation and repeats it, who guides to the truth. Now the verse stops asking and names what the other side is standing on. Most of them follow nothing but zann, a guess. And a guess, however old or widely shared, cannot take the place of the truth. The last words are short: Allah knows what they do. A guess turns into deeds, and the deeds are seen. I carry beliefs about Allah, about the unseen, about what pleases Him. Some came from the Book. Some came from a crowd, a habit, a confident voice. Which of mine would survive the plain question: what is this standing on?",
+    "reflectionBn": "এর আগের প্রশ্নগুলোর জবাব এসে গেছে: কে রিযিক দেন, কে সৃষ্টির সূচনা করে আবার তা ফিরিয়ে আনেন, কে সত্যের পথ দেখান। এবার আয়াতটি আর প্রশ্ন করে না। সোজা জানিয়ে দেয়, অন্য পক্ষ দাঁড়িয়ে আছে কিসের উপর। তাদের বেশির ভাগ শুধু যান্নের পেছনে চলে, মানে আন্দাজের। আর আন্দাজ যত পুরোনোই হোক, যত মানুষই তা মানুক, সত্যের জায়গা নিতে পারে না। শেষ কথাটা ছোট: তারা যা করে, আল্লাহ তা জানেন। আন্দাজ একসময় আমলে পরিণত হয়, আর সেই আমল তাঁর অজানা থাকে না। আল্লাহ সম্পর্কে, গায়েব সম্পর্কে, কিসে তিনি খুশি হন সে সম্পর্কে আমারও অনেক বিশ্বাস আছে। কিছু এসেছে কিতাব থেকে। কিছু এসেছে ভিড় থেকে, অভ্যাস থেকে, কারও জোরালো গলা থেকে। 'এর ভিত্তি কী?' এই সাদামাটা প্রশ্নের সামনে আমার কোন বিশ্বাসগুলো টিকে থাকবে?",
+    "pointsEn": [
+      "Which of my beliefs about Allah could I trace to a verse or a sound report, and which did I simply absorb from the people around me?",
+      "When many people hold a view, do I count the heads, or do I ask what the view rests on?",
+      "Where have I treated a strong feeling of being right as if it were knowledge?",
+      "Have I spoken about the unseen, about who is saved or what Allah wants, with nothing more than a guess beneath my words?",
+      "Allah knows what I do. Which of my untested assumptions am I already acting on today?"
+    ],
+    "pointsBn": [
+      "আল্লাহ সম্পর্কে আমার কোন বিশ্বাসের উৎস আমি কোনো আয়াত বা সহীহ বর্ণনা পর্যন্ত দেখাতে পারি, আর কোনগুলো শুধু আশপাশের মানুষের কাছ থেকে শুষে নিয়েছি?",
+      "অনেক মানুষ কোনো মত ধরলে আমি কি মাথা গুনি, নাকি জানতে চাই মতটা কিসের উপর দাঁড়িয়ে আছে?",
+      "নিজেকে ঠিক মনে হওয়ার জোরালো অনুভূতিকে কোথায় আমি জ্ঞান বলে ধরে নিয়েছি?",
+      "গায়েব নিয়ে, কে নাজাত পাবে বা আল্লাহ কী চান তা নিয়ে, শুধু আন্দাজের উপর ভর করে কি কখনো কথা বলেছি?",
+      "আমি যা করি, আল্লাহ তা জানেন। যাচাই না করা কোন ধারণার উপর আমি আজই আমল করে চলেছি?"
+    ],
+    "lessonEn": "A guess shared by many is still a guess. Bring what you believe about Allah to the knowledge He sent, because supposition never stands in for the truth.",
+    "lessonBn": "অনেকে মিলে আন্দাজ করলেও তা আন্দাজই থাকে। আল্লাহ সম্পর্কে আপনার বিশ্বাসকে তাঁর পাঠানো জ্ঞানের সামনে আনুন, কারণ ধারণা কখনো সত্যের জায়গা নিতে পারে না।"
   }
 };
 
