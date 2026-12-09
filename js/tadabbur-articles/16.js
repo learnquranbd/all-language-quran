@@ -7455,6 +7455,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:103": {
+    "sections": [
+      {
+        "h": {
+          "en": "We Know What They Say",
+          "bn": "তারা কী বলে, আমি জানি"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad na'lamu: and We certainly know. The verse follows straight on from a reply. In 16:101 the deniers called the Prophet ﷺ a forger when one verse took the place of another, and 16:102 answered with who brought it down and why. Now a second charge is reported, and it runs the other way. They no longer say he makes it up himself; they say a human being teaches him. At-Tabari glosses the charge: only a son of Adam teaches Muhammad what he recites, and it is not from Allah.",
+            "bn": "ওয়া লাকাদ না'লামু: আর আমি অবশ্যই জানি। আয়াতটি আসে একটি জবাবের ঠিক পরে। ১৬:১০১ আয়াতে এক আয়াতের জায়গায় আরেক আয়াত আসায় অস্বীকারকারীরা নবী ﷺ-কে মিথ্যা রচনাকারী বলেছিল, আর ১৬:১০২ জানিয়ে দিয়েছে কে তা নামিয়েছেন এবং কেন। এবার আসে দ্বিতীয় অভিযোগ, যা চলে উল্টো দিকে। এখন আর তারা বলে না যে তিনি নিজে বানান। বলে, একজন মানুষ তাঁকে শেখায়। তাবারী অভিযোগটির ব্যাখ্যা দেন এভাবে: মুহাম্মাদ যা তিলাওয়াত করেন, তা তাঁকে আদম সন্তানদেরই একজন শেখায়, আল্লাহর কাছ থেকে তা আসেনি।"
+          },
+          {
+            "en": "At-Tabari says they said it out of ignorance, and he voices the divine reply as a question: do you not know the falsehood of what you say? The Muyassar puts the verdict in one word, kadhabu, they lied, and then gives the reason the verse itself gives. Notice the order. The verse opens with Allah's own knowledge of what they say, and only then quotes them. The reply that follows is not a threat but an argument, and it is one that any listener can test for himself.",
+            "bn": "তাবারী বলেন, তারা কথাটা বলত অজ্ঞতা থেকে। আল্লাহর জবাবটা তিনি সাজান প্রশ্নের আকারে: তোমরা যা বলছ তা যে মিথ্যা, তোমরা কি জানো না? মুয়াসসার রায়টা একটি শব্দে বলে দেয়, কাযাবু, তারা মিথ্যা বলেছে। তারপর কারণ দেখায় সেটাই, যা আয়াত নিজে দেখিয়েছে। ক্রমটা খেয়াল করুন। আয়াত শুরু হয় তারা কী বলে সে বিষয়ে আল্লাহর নিজের জানার কথা দিয়ে, তারপরই তাদের কথা উদ্ধৃত হয়। এরপর যে জবাব আসে তা হুমকি নয়, যুক্তি। যে কোনো শ্রোতা নিজেই তা যাচাই করে দেখতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Held With Hesitation",
+          "bn": "নাম নিয়েই দ্বিধা"
+        },
+        "p": [
+          {
+            "en": "Who was the man? At-Tabari says the people of interpretation agreed on the sense but differed over his name, and the other tafsirs keep the difference. Ibn Kathir first describes him without a name: a non-Arab slave belonging to a clan of Quraysh, who sold goods by as-Safa. The Prophet ﷺ, he says, may sometimes have sat with him and spoken a little, but the man knew only enough Arabic to give an answer when he had no other choice. The verse's whole reply rests on that limitation.",
+            "bn": "লোকটি কে ছিল? তাবারী বলেন, ব্যাখ্যাকারেরা অর্থের ব্যাপারে একমত, মতভেদ শুধু তার নাম নিয়ে। অন্য তাফসীরগুলোও এই মতভেদ ধরে রেখেছে। ইবন কাসীর প্রথমে নাম ছাড়াই তার বর্ণনা দেন। সে ছিল কুরাইশের কোনো এক গোত্রের অনারব গোলাম, সাফার কাছে জিনিসপত্র বেচত। তাঁর ভাষায়, নবী ﷺ হয়তো কখনো কখনো তার কাছে বসতেন, দু-চারটে কথা বলতেন। কিন্তু লোকটির আরবি জ্ঞান ছিল এটুকুই যে না বললেই নয় এমন কথার জবাব দিতে পারত। আয়াতের পুরো জবাব দাঁড়িয়ে আছে তার এই সীমাবদ্ধতার উপর।"
+          },
+          {
+            "en": "Then the names divide. 'Ikrima, in at-Tabari's chain, speaks of a non-Arab slave of Banu l-Mughira whom the Prophet ﷺ taught to recite, and the narrator Sufyan adds only: I think he was called Ya'ish. Qatadah gives the same name to a slave of Banu l-Hadrami who used to read books. Ibn Ishaq names Jabr, a Christian slave with a stall at al-Marwa, and opens with as it reached me. 'Abdullah ibn Kathir (not the commentator), also in at-Tabari, has a Roman called Jabr, a man of books.",
+            "bn": "এরপর নামগুলো আলাদা হয়ে যায়। তাবারীর সনদে ইকরিমা বলেন বনু মুগীরার এক অনারব গোলামের কথা, যাকে নবী ﷺ কুরআন পড়া শেখাতেন। বর্ণনাকারী সুফিয়ান শুধু যোগ করেন: আমার ধারণা, তার নাম ছিল ইয়াঈশ। কাতাদা একই নাম বলেন বনু হাদরামীর এক গোলামের বেলায়, যে বই পড়ত। ইবন ইসহাক নাম বলেন জাবর, মারওয়ার কাছে দোকান থাকা এক খ্রিস্টান গোলাম। শুরুতেই তিনি বলে নেন: আমার কাছে যেমন পৌঁছেছে। তাবারীতেই আবদুল্লাহ ইবন কাসীরের (তাফসীরকার ইবন কাসীর নন) বর্ণনায় আছে জাবর নামের এক রোমান, যার কাছে বই ছিল।"
+          },
+          {
+            "en": "At-Tabari also carries, with his own chain, a report from Ibn 'Abbas that names a smith in Makka called Bal'am; Ibn Kathir copies it from him and al-Baghawi lists it, and none of them grades it, so it is mentioned here and no more. Ibn Kathir puts his unnamed seller at as-Safa, while the Ibn Ishaq report has Jabr at al-Marwa, the other hill. The reports agree on the shape of the scene, a foreign slave in Makka, often one who read scripture, and part company over the name.",
+            "bn": "তাবারী নিজের সনদে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনাও আনেন, যাতে মক্কার এক কামারের নাম বলা হয়েছে বালআম। ইবন কাসীর তা তাবারী থেকে নকল করেন, বাগাভীও তালিকায় রাখেন, কিন্তু কেউই এর মান নির্ণয় করেননি। তাই এখানে শুধু উল্লেখটুকুই থাকল। ইবন কাসীর তাঁর নামহীন বিক্রেতাকে বসান সাফায়, অথচ ইবন ইসহাকের বর্ণনায় জাবর থাকে মারওয়ায়, অন্য পাহাড়টিতে। দৃশ্যের কাঠামোয় বর্ণনাগুলো মেলে: মক্কায় এক বিদেশি গোলাম, প্রায়ই এমন কেউ যে কিতাব পড়ত। আলাদা হয় শুধু নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Slaves at Their Scripture",
+          "bn": "কিতাব পাঠরত দুই গোলাম"
+        },
+        "p": [
+          {
+            "en": "A third line comes from 'Abdullah ibn Muslim al-Hadrami, whose household owned the men. At-Tabari gives it by three chains: two young slaves, Yasar and Jabr, who read the Torah, or in another wording a book of theirs in their own tongue. The Prophet ﷺ would pass, stop and listen, and Quraysh said he sat with them to learn. Al-Baghawi has the pair from 'Ayn at-Tamr, swordsmiths in Makka reading the Torah and the Gospel, and gives Yasar the kunya Abu Fukayha.",
+            "bn": "তৃতীয় ধারার বর্ণনা আবদুল্লাহ ইবন মুসলিম হাদরামীর, গোলাম দুজন ছিল তাঁদেরই পরিবারের। তাবারী এটি আনেন তিনটি সনদে। দুই কিশোর গোলাম, ইয়াসার আর জাবর, তাওরাত পড়ত। আরেক ভাষ্যে, তারা পড়ত নিজেদের ভাষায় নিজেদের এক কিতাব। নবী ﷺ পাশ দিয়ে যেতেন, দাঁড়িয়ে শুনতেন, আর কুরাইশরা বলত, তিনি শিখতেই ওদের কাছে বসেন। বাগাভী বলেন, তারা ছিল আইনুত তামরের লোক, মক্কায় তলোয়ার বানাত, তাওরাত ও ইঞ্জীল পড়ত। ইয়াসারের কুনিয়া তিনি দেন আবু ফুকাইহা।"
+          },
+          {
+            "en": "Al-Baghawi adds a line from ad-Dahhak: when the disbelievers hurt him, the Prophet ﷺ would sit with the two and find relief in their talk. Mujahid, in at-Tabari, names no one, only the slave of Ibn al-Hadrami, a man with a book. Al-Qurtubi widens the field further: al-Qutabi's Abu Maysara, a Christian who spoke the tongue of Rum; 'Addas, the slave of 'Utba ibn Rabi'a; and a report naming two men, 'Abis and Yasar, who had both accepted Islam. He closes the list with and Allah knows best.",
+            "bn": "বাগাভী দাহহাকের একটি কথা যোগ করেন: কাফিররা যখন কষ্ট দিত, নবী ﷺ ওই দুজনের কাছে গিয়ে বসতেন, তাদের কথায় খানিক স্বস্তি পেতেন। তাবারীর বর্ণনায় মুজাহিদ কারও নাম বলেন না, শুধু বলেন ইবনুল হাদরামীর গোলাম, যার কাছে একটি কিতাব ছিল। কুরতুবী তালিকা আরও বড় করেন। কুতাবীর বর্ণনায় আবু মায়সারা নামে এক খ্রিস্টান, যে রুমের ভাষায় কথা বলত। আরেক বর্ণনায় উতবা ইবন রাবীআর গোলাম আদ্দাস। আরেকটিতে দুজন, আবিস ও ইয়াসার, যারা দুজনেই ইসলাম গ্রহণ করেছিল। তালিকা তিনি শেষ করেন 'আল্লাহই ভালো জানেন' বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salman, Ruled Out by Date",
+          "bn": "সময়ের হিসাবে সালমান বাদ"
+        },
+        "p": [
+          {
+            "en": "One name is set aside by two commentators, on a ground anyone can check. Ad-Dahhak, in at-Tabari, says they used to claim that Salman al-Farisi taught him. Ibn Kathir calls this weak, because the verse is Makkan and Salman accepted Islam in Madina. Al-Qurtubi reaches the same verdict in his own words: there is distance in it, since Salman came to the Prophet ﷺ in Madina and this verse is Makkan. The objection rests on dating alone and says nothing against Salman himself.",
+            "bn": "একটি নাম দুই তাফসীরকার বাদ দিয়েছেন এমন যুক্তিতে, যা যে কেউ যাচাই করতে পারে। তাবারীর বর্ণনায় দাহহাক বলেন, তারা বলত সালমান ফারসী (রাঃ) তাঁকে শেখান। ইবন কাসীর এ মতকে দুর্বল বলেন, কারণ আয়াতটি মাক্কী, আর সালমান (রাঃ) ইসলাম গ্রহণ করেছেন মদীনায়। কুরতুবীও নিজের ভাষায় একই রায় দেন: এ মত দূরবর্তী, কেননা সালমান (রাঃ) নবী ﷺ-এর কাছে এসেছিলেন মদীনায়, আর এ আয়াত মাক্কী। আপত্তিটা কেবল সময়ের হিসাব নিয়ে। সালমান (রাঃ)-এর বিরুদ্ধে এতে কিছুই বলা হয়নি।"
+          },
+          {
+            "en": "For the rest, al-Qurtubi declines to choose. All of it is possible, he writes, for the Prophet ﷺ may have sat with these men at different times, in Makka, to teach them something of what Allah had taught him. He then quotes an-Nahhas: these sayings do not contradict one another, since the idolaters may have pointed to all of them and claimed they taught him. Two readings stand side by side: one man still to be identified, or a charge thrown at several men at once. The sources settle neither.",
+            "bn": "বাকি নামগুলোর কোনোটিকে কুরতুবী বেছে নেন না। তিনি লেখেন, সবই সম্ভব। কেননা নবী ﷺ হয়তো ভিন্ন ভিন্ন সময়ে মক্কায় এদের কাছে বসেছেন, আল্লাহ তাঁকে যা শিখিয়েছেন তা থেকে কিছু তাদের শেখাতে। এরপর তিনি নাহহাসের কথা আনেন: এসব মত পরস্পরবিরোধী নয়, কারণ মুশরিকরা হয়তো এদের সবার দিকেই ইশারা করেছিল আর দাবি করেছিল যে এরাই তাঁকে শেখায়। দুটি পাঠ এখানে পাশাপাশি থাকে। এক, লোকটি একজনই, যাকে এখনো চিহ্নিত করা বাকি। দুই, অভিযোগটা একসঙ্গে কয়েকজনের দিকে ছোড়া হয়েছিল। উৎসগুলো এর কোনোটির মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yulhiduna: Leaning Off Course",
+          "bn": "ইউলহিদূন: পথ ছেড়ে ঝোঁকা"
+        },
+        "p": [
+          {
+            "en": "The verse calls their act yulhiduna ilayhi, and the word carries a judgement. Al-Qurtubi defines ilhad as inclining, turning away from the straight aim, and notes that he treated the root earlier, in al-A'raf. At-Tabari glosses the verb as tamiluna ilayhi, you incline towards him with the claim that he teaches Muhammad. Al-Baghawi joins two senses: they incline towards him and point at him. As-Sa'di uses the plain verb for pointing. The pointing is the visible act; the leaning off course is what the word adds.",
+            "bn": "আয়াত তাদের কাজটির নাম দিয়েছে ইউলহিদূনা ইলাইহি, আর শব্দটির ভেতরেই একটা রায় আছে। কুরতুবী ইলহাদের অর্থ বলেন ঝুঁকে পড়া, সোজা লক্ষ্য থেকে সরে যাওয়া। তিনি জানান, ধাতুটি নিয়ে আগেই সূরা আরাফে আলোচনা করেছেন। তাবারী ক্রিয়াটির ব্যাখ্যা দেন তামীলূনা ইলাইহি: তোমরা তার দিকে ঝোঁক, এই দাবি নিয়ে যে সে মুহাম্মাদকে শেখায়। বাগাভী দুটি অর্থ একসঙ্গে রাখেন: তারা তার দিকে ঝোঁকে এবং তার দিকে ইশারা করে। সা'দী সোজাসুজি ইশারা করার ক্রিয়াটিই ব্যবহার করেন। ইশারাটা চোখে দেখা যায়, আর পথ ছেড়ে ঝুঁকে পড়ার অর্থটা যোগ করে শব্দটি নিজে।"
+          },
+          {
+            "en": "There are two readings of the verb. At-Tabari reports that most readers of Madina and Basra read yulhiduna, from alhada, meaning to turn aside towards someone, and most readers of Kufa read yalhaduna, from lahada, to incline. He judges them two dialects with one meaning, so whoever reads either one is right. Al-Qurtubi names Hamza among those who read yalhaduna and glosses it the same way: the man they lean towards and point at. The difference changes a vowel, not the charge.",
+            "bn": "ক্রিয়াটির দুটি কিরাআত আছে। তাবারী জানান, মদীনা ও বসরার অধিকাংশ কারী পড়েছেন ইউলহিদূন, আলহাদা থেকে, অর্থ কারও দিকে সরে যাওয়া। কূফার অধিকাংশ কারী পড়েছেন ইয়ালহাদূন, লাহাদা থেকে, অর্থ ঝুঁকে পড়া। তাঁর রায়: এ দুটি একই অর্থের দুই আঞ্চলিক রূপ, যে কোনোটি পড়লেই সঠিক। কুরতুবী ইয়ালহাদূন পাঠকারীদের মধ্যে হামযার নাম বলেন এবং অর্থ করেন একইভাবে: যার দিকে তারা ঝোঁকে ও ইশারা করে। পার্থক্যটা স্বরচিহ্নে, অভিযোগে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unclear Speech, Not Birthplace",
+          "bn": "জন্মভূমি নয়, অস্পষ্ট জবান"
+        },
+        "p": [
+          {
+            "en": "His tongue is a'jami. Al-Qurtubi traces the root to concealment, the opposite of clear statement: a man is a'jam when he does not speak clearly, and the 'ajma', the dumb animal, is so called because it cannot make itself understood. The Arabs, he adds, called anyone a'jami who did not know their language or speak as they spoke. To i'jam a piece of writing, by contrast, is to remove its obscurity. The word, in short, is about what actually reaches the hearer.",
+            "bn": "তার জবান আ'জামী। কুরতুবী শব্দটির মূল খুঁজে পান গোপনতায়, যা স্পষ্ট বর্ণনার বিপরীত। যে মানুষ পরিষ্কার করে বলতে পারে না, তাকে বলা হয় আ'জাম। আর বোবা পশুকে আজমা বলা হয়, কারণ সে নিজের কথা বুঝিয়ে বলতে পারে না। তিনি আরও বলেন, আরবরা এমন যে কাউকে আ'জামী বলত, যে তাদের ভাষা জানে না, তাদের মতো কথা বলে না। উল্টো দিকে, কোনো লেখার ই'জাম করা মানে তার অস্পষ্টতা দূর করা। সোজা কথায়, শব্দটির বিষয় হলো শ্রোতার কাছে আসলে কতটুকু পৌঁছায়।"
+          },
+          {
+            "en": "The commentators then separate two words. Al-Qurtubi quotes al-Farra': the a'jam has a halting tongue even if he is an Arab, while the 'ajami is one whose origin lies among the non-Arabs. Abu 'Ali, also in al-Qurtubi, makes the a'jami one who does not speak clearly, whether Arab or not. Al-Baghawi draws the same line: an a'jami fails to speak clearly even if he lives in the desert, and an 'ajami is linked to the non-Arabs even if he is eloquent. The verse's word concerns speech, not descent.",
+            "bn": "তাফসীরকারেরা এরপর দুটি শব্দকে আলাদা করেন। কুরতুবী ফাররার কথা আনেন: আ'জাম সেই, যার জবানে জড়তা আছে, আরব হলেও। আর আজামী সেই, যার মূল অনারবদের মধ্যে। কুরতুবীতেই আবু আলীর মত, আ'জামী হলো যে স্পষ্ট করে বলতে পারে না, আরব হোক বা অনারব। বাগাভীও একই রেখা টানেন। আ'জামী স্পষ্ট বলতে পারে না, মরুভূমিতে বাস করলেও। আর আজামী অনারবদের সঙ্গে সম্পর্কিত, বাগ্মী হলেও। আয়াতের শব্দটি তাই কথা বলার সামর্থ্য নিয়ে, বংশ নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Recital Called a Tongue",
+          "bn": "যে তিলাওয়াতের নাম জবান"
+        },
+        "p": [
+          {
+            "en": "Wa-hadha lisanun 'arabiyyun mubin: and this is a clear Arabic tongue. At-Tabari and al-Qurtubi both say lisan here means the Qur'an itself, the way the Arabs call a poem a man's tongue, and both cite a line of poetry, with small differences of wording, in which lisan means an ode. Al-Baghawi agrees: by the tongue He meant the Qur'an, since the Arabs call a language a tongue. Mubin, al-Qurtubi adds, means the most eloquent Arabic there can be. The contrast is between halting speech and a finished text.",
+            "bn": "ওয়া হাযা লিসানুন আরাবিয়্যুন মুবীন: আর এটি স্পষ্ট আরবি জবান। তাবারী ও কুরতুবী দুজনেই বলেন, এখানে লিসান মানে কুরআন নিজেই। আরবরা কবিতাকে কবির জবান বলে থাকে। দুজনেই কবিতার একটি পঙক্তি উদ্ধৃত করেন, শব্দে সামান্য ফারাকসহ, যেখানে লিসান অর্থ কাসীদা। বাগাভীও একমত: জবান বলে আল্লাহ কুরআনকে বুঝিয়েছেন, কারণ আরবরা ভাষাকে জবান বলে। কুরতুবী যোগ করেন, মুবীন মানে আরবির সবচেয়ে বাগ্মী রূপ। তুলনাটা তাই এক মানুষের জড়ানো কথার সঙ্গে এক পূর্ণাঙ্গ বাণীর।"
+          },
+          {
+            "en": "Ibn Kathir turns this into the argument. How could the one who brought this Qur'an, with its eloquence, its rhetoric and its full, comprehensive meanings, more complete than those of any book sent down to an earlier prophet, have learnt it from a foreign man? No one with the least hold on reason, he says, would say so. Al-Qurtubi makes the same point from the other side: how could Jabr, a foreigner, teach him speech that neither humans nor jinn can rival with a single sura or more?",
+            "bn": "ইবন কাসীর এখান থেকেই যুক্তি দাঁড় করান। এই কুরআনের ভাষার সৌন্দর্য, অলংকার আর পূর্ণাঙ্গ ব্যাপক অর্থ আগের যে কোনো নবীর উপর নাযিল হওয়া কিতাবের চেয়েও পূর্ণতর। যিনি তা নিয়ে এসেছেন, তিনি কী করে এক অনারবের কাছ থেকে তা শিখবেন? তাঁর কথা, যার সামান্যতম বুদ্ধিও আছে, সে এমন কথা বলবে না। কুরতুবী একই কথা বলেন অন্য দিক থেকে: অনারব জাবর কী করে তাঁকে এমন বাণী শেখাবে, যার একটি সূরা বা তার বেশির মোকাবিলা মানুষ ও জিন কেউই করতে পারে না?"
+          },
+          {
+            "en": "As-Sa'di asks the question bare: is this saying even possible, does it have any share of likelihood? Then he explains how such a charge gets made. The liar lies without thinking where his lie will lead, so his words hold enough contradiction to be rejected the moment they are pictured. That is the verse's method too. It does not investigate the slave or demand witnesses. It sets two tongues side by side and lets the listener hear the gap between them with his own ears.",
+            "bn": "সা'দী প্রশ্নটা খোলাখুলি করেন: এ কথা কি আদৌ সম্ভব? এর সত্য হওয়ার কোনো সম্ভাবনা কি আছে? তারপর ব্যাখ্যা করেন, এমন অভিযোগ কীভাবে তৈরি হয়। মিথ্যাবাদী মিথ্যা বলে, কিন্তু ভেবে দেখে না তার মিথ্যা কোথায় গিয়ে ঠেকবে। ফলে তার কথায় এত স্ববিরোধ থাকে যে কল্পনা করামাত্রই তা নাকচ হয়ে যায়। আয়াতের পদ্ধতিও এই। গোলামটির খোঁজখবর নেয় না, সাক্ষীও চায় না। দুটি জবান পাশাপাশি রেখে দেয়, ফারাকটা শ্রোতা নিজের কানেই শোনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Became of the Accused",
+          "bn": "অভিযুক্তের পরের খবর"
+        },
+        "p": [
+          {
+            "en": "Two further reports concern who spoke and what became of the man. Sa'id ibn al-Musayyib, through az-Zuhri, says in both at-Tabari and Ibn Kathir that the man who made this claim had once written down revelation for the Prophet ﷺ and later left Islam. At-Tabari's longer version adds an account of how he was tempted, built on words it attributes to the Prophet ﷺ; that account is not confirmed on any page fetched for this verse, so it is not relayed here, and the man is left unnamed.",
+            "bn": "আরও দুটি বর্ণনা আছে: কথাটা কে বলেছিল, আর লোকটির পরে কী হয়েছিল। তাবারী ও ইবন কাসীর দুজনেই যুহরীর সূত্রে সাঈদ ইবনুল মুসাইয়্যিবের কথা আনেন: যে এ দাবি করেছিল, সে ছিল এমন এক ব্যক্তি যে নবী ﷺ-এর জন্য ওহী লিখত, পরে ইসলাম ছেড়ে চলে যায়। তাবারীর দীর্ঘ বর্ণনায় আরও আছে, সে কীভাবে ফিতনায় পড়ল, আর সে কাহিনি দাঁড়িয়ে আছে নবী ﷺ-এর নামে বলা কিছু কথার উপর। এ আয়াতের জন্য সংগৃহীত কোনো পাতায় তা নিশ্চিত নয়, তাই এখানে আনা হলো না। লোকটির নামও রাখা হলো না।"
+          },
+          {
+            "en": "Of the man they pointed to, al-Baghawi says only that it is reported he accepted Islam and was good in his Islam; al-Qurtubi's first report calls Jabr a Christian who accepted Islam. Al-Qurtubi also relays from an-Naqqash, with no chain, that Jabr's master beat him for teaching Muhammad and that Jabr denied it, saying the teaching ran the other way. These are mentioned, not built upon. No tafsir fetched for this verse attaches a sound hadith to it, and Ma'arif al-Qur'an offers only a note on sequence.",
+            "bn": "যার দিকে তারা ইশারা করেছিল, তার ব্যাপারে বাগাভী শুধু বলেন, বর্ণিত আছে যে সে ইসলাম গ্রহণ করেছিল এবং তার ইসলাম ভালো ছিল। কুরতুবীর প্রথম বর্ণনাতেও জাবরকে বলা হয়েছে খ্রিস্টান, যে পরে ইসলাম গ্রহণ করে। কুরতুবী নাক্কাশ থেকে সনদ ছাড়া আরও আনেন: মুহাম্মাদকে শেখানোর অভিযোগে জাবরের মনিব তাকে মারত, আর জাবর তা অস্বীকার করে বলত, শেখানোটা আসলে উল্টো দিক থেকে। এগুলো কেবল উল্লেখ, এর উপর কিছু দাঁড় করানো হলো না। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। মাআরিফুল কুরআনে আছে শুধু আয়াতের ধারাবাহিকতা নিয়ে একটি টীকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Poor Men They Named",
+          "bn": "যে গরিবদের নাম টানা হলো"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what the idolaters of Makka said and how Allah answered them. The men they named were slaves and strangers, craftsmen and sellers, and several of the reports say they later accepted Islam. The verse licenses no scorn for them, for non-Arabs, for Christians, or for anyone whose Arabic is halting; its own word for the charge puts the leaning off course on the accusers. Nor does it license anything against any living person or community today.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় মক্কার মুশরিকরা কী বলেছিল আর আল্লাহ তাদের কী জবাব দিয়েছেন। যাদের নাম তারা টেনেছিল, তারা ছিল গোলাম আর পরদেশি, কারিগর আর দোকানি। বেশ কয়েকটি বর্ণনা বলে, তারা পরে ইসলাম গ্রহণ করেছিল। তাদের প্রতি, অনারবদের প্রতি, খ্রিস্টানদের প্রতি কিংবা যার আরবি আড়ষ্ট তার প্রতি কোনো তাচ্ছিল্যের অনুমতি এ আয়াত দেয় না। আয়াতের নিজের শব্দটিই পথ ছেড়ে ঝোঁকার দোষ দিয়েছে অভিযোগকারীদের। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধেও এ আয়াত কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "What remains for the reader is a habit of mind. When the words could not be faulted, the deniers went looking for a source to blame, and found the weakest people near them. The two verses after this one, 16:104 and 16:105, turn the forgery charge back: it is those who do not believe in Allah's signs who invent falsehood. The answer to a hard truth is to weigh what it says. The Qur'an asks to be judged by its own clear Arabic, and that test is still open.",
+            "bn": "পাঠকের জন্য যা থাকে, তা চিন্তার একটা অভ্যাস। কথায় খুঁত ধরতে না পেরে অস্বীকারকারীরা দোষ চাপানোর জন্য একটা উৎস খুঁজেছিল, আর হাতের কাছে পেয়েছিল সবচেয়ে দুর্বল মানুষদের। এর পরের দুই আয়াত, ১৬:১০৪ ও ১৬:১০৫, জালিয়াতির অভিযোগটা তাদের দিকেই ফিরিয়ে দেয়: মিথ্যা রচনা করে তারাই, যারা আল্লাহর আয়াতে ঈমান আনে না। কঠিন সত্যের জবাব হলো তার কথাটা ওজন করে দেখা। কুরআন চায় তাকে তার নিজের স্পষ্ট আরবি দিয়েই বিচার করা হোক, আর সে পরীক্ষার পথ আজও খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "16:106": {
     "sections": [
       {

@@ -47035,6 +47035,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn to Allah directly: anything you might set beside Him would itself need a way to Him, so worship Him alone, as His nearest servants do.",
     "lessonBn": "সরাসরি আল্লাহর দিকেই ফিরুন। তাঁর পাশে যাকেই দাঁড় করান, তাকেও তাঁর দিকে পথ খুঁজতে হতো। তাই তাঁর নিকটতম বান্দারা যেভাবে করেন, সেভাবে কেবল তাঁরই ইবাদত করুন।"
+  },
+  "16:103": {
+    "reflectionEn": "They could not fault the words, so they went looking for a man behind them. Someone must be teaching him, they said: that slave at his stall, the one he is seen sitting with. The verse does not argue about the man. It points at the language. He can barely make himself understood in Arabic, and what is recited is Arabic at its clearest. Picture the charge for a moment and it falls apart. Many dismissals work this way: when a truth unsettles us, we hunt for a source to blame instead of a claim to answer. And the men they named, poor and foreign, became weapons in an argument they never made. Whom have I used like that?",
+    "reflectionBn": "কথাগুলোতে খুঁত ধরার উপায় ছিল না, তাই তারা কথার পেছনে একজন মানুষ খুঁজতে লাগল। বলল, কেউ নিশ্চয়ই তাঁকে শিখিয়ে দেয়: ওই যে দোকানে বসে থাকা গোলামটা, যার কাছে তাঁকে মাঝে মাঝে বসতে দেখা যায়। আয়াত লোকটিকে নিয়ে তর্কে যায় না, আঙুল তোলে ভাষার দিকে। সে লোক আরবিতে নিজের কথাটুকুও ঠিকমতো বোঝাতে পারে না, আর যা তিলাওয়াত হচ্ছে তা আরবির সবচেয়ে স্পষ্ট রূপ। অভিযোগটা একবার মনে মনে কল্পনা করলেই ভেঙে পড়ে। আমাদের অনেক অবজ্ঞাও এভাবেই চলে। কোনো সত্য অস্বস্তি দিলে আমরা তার জবাব খুঁজি না, খুঁজি কার ঘাড়ে দোষ চাপিয়ে তাকে খাটো করা যায়। আর যে গরিব, পরদেশি মানুষদের নাম তারা টেনে আনল, তারা নিজেরা এ তর্কে কিছুই বলেনি, অথচ হয়ে গেল অন্যের হাতিয়ার। আমি কাকে এভাবে ব্যবহার করেছি?",
+    "pointsEn": [
+      "When a truth unsettles me, do I answer what was said, or go looking for where it came from so I can wave it away?",
+      "Have I ever repeated a charge that I would have dropped had I stopped to picture it plainly?",
+      "Whom do I look past because of an accent, a trade or a low station, and what might they be carrying that I never asked about?",
+      "Have I pulled someone with no voice in the matter into my own quarrel, the way these slaves were pulled in?",
+      "When I recite the Qur'an, do I let its clarity reach me, or keep it at the distance of a text I have never tried to understand?"
+    ],
+    "pointsBn": [
+      "কোনো সত্য অস্বস্তি দিলে আমি কি বলা কথাটার জবাব দিই, নাকি কথাটা কোথা থেকে এল তা খুঁজি, যাতে উড়িয়ে দেওয়া যায়?",
+      "এমন কোনো অভিযোগ কি কখনো মুখে মুখে ছড়িয়েছি, যা একটু থেমে সোজাসুজি কল্পনা করলেই ছেড়ে দিতাম?",
+      "কারও উচ্চারণ, পেশা বা নিচু অবস্থানের কারণে আমি কাকে চোখ এড়িয়ে যাই? তার কাছে এমন কী থাকতে পারে, যা আমি কখনো জানতে চাইনি?",
+      "এ ব্যাপারে যার কোনো কথাই ছিল না, এমন কাউকে কি নিজের ঝগড়ায় টেনে এনেছি, যেমন এই গোলামদের টেনে আনা হয়েছিল?",
+      "কুরআন তিলাওয়াতের সময় আমি কি এর স্পষ্টতাকে নিজের ভেতরে পৌঁছাতে দিই, নাকি একে দূরে রেখে দিই এমন লেখার মতো, যা বোঝার চেষ্টাই কখনো করিনি?"
+    ],
+    "lessonEn": "Answer a hard truth by weighing what it says, not by hunting for someone to blame for it, and never make the weak a tool in your quarrel.",
+    "lessonBn": "কঠিন সত্যের জবাব দিন তার কথাটা ওজন করে, দোষ চাপানোর মতো কাউকে খুঁজে নয়। আর দুর্বল মানুষকে কখনো নিজের ঝগড়ার হাতিয়ার বানাবেন না।"
   }
 };
 
