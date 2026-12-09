@@ -6411,6 +6411,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:88": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where Musa Turns to Ask",
+          "bn": "যেখানে এসে মূসার দুআ"
+        },
+        "p": [
+          {
+            "en": "The preceding verses draw a narrowing circle. In 10:83 only a few of his people believed Musa (AS), and they did so in fear of Pharaoh and his chiefs. In 10:84 to 10:86 he tells them to rely on Allah, and they ask not to be made a trial for the wrongdoing people. In 10:87 the two brothers are told to settle their people in houses and keep the prayer standing. Then Musa turns from his people to his Lord, and this verse is what he says.",
+            "bn": "এ আয়াতের আগের আয়াতগুলোতে বৃত্তটা ক্রমেই ছোট হয়ে আসে। ১০:৮৩ বলে, মূসা (আঃ)-এর জাতির অল্প কয়েকজনই তাঁর উপর ঈমান এনেছিল, তা-ও ফিরআউন আর তার সভাসদদের ভয়ে ভয়ে। ১০:৮৪ থেকে ১০:৮৬ পর্যন্ত তিনি তাদের আল্লাহর উপর ভরসা করতে বলেন। তারা দুআ করে, তাদের যেন জালিম জাতির পরীক্ষার পাত্র বানানো না হয়। ১০:৮৭ আয়াতে দুই ভাইকে বলা হয়, নিজেদের লোকদের ঘরে ঘরে বসাও আর নামায কায়েম রাখো। এরপর মূসা (আঃ) নিজের জাতির দিক থেকে মুখ ফেরান তাঁর রবের দিকে। এ আয়াত সেই মুহূর্তের কথা।"
+          },
+          {
+            "en": "The prayer is not left hanging. 10:89 opens with the reply, qad ujibat da'watukuma, your supplication has been answered, spoken to two people. Ibn Kathir reports from Abu l-'Aliya, 'Ikrima, Muhammad ibn Ka'b al-Qurazi and others that Musa prayed and Harun (AS) said amin. 10:90 then crosses the sea. None of the eight commentaries consulted reports an occasion of revelation for this verse, so its placement is its context: a frightened few, houses turned to prayer, and a messenger who has seen enough to ask for an ending.",
+            "bn": "দুআটা ঝুলে থাকে না। ১০:৮৯ শুরুই হয় জবাব দিয়ে: কাদ উজীবাত দা'ওয়াতুকুমা, তোমাদের দুজনের দুআ কবুল হয়েছে। সম্বোধনটা দুজনকে। ইবন কাসীর আবুল আলিয়া, ইকরিমা, মুহাম্মাদ ইবন কা'ব কুরাযী প্রমুখ থেকে বর্ণনা করেন, দুআ করেছিলেন মূসা (আঃ), আর আমীন বলেছিলেন হারূন (আঃ)। তারপর ১০:৯০ আয়াতে সাগর পার হওয়ার পালা। যে আটটি তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের শানে নুযূল বর্ণনা করে না। তাই আয়াতের অবস্থানই তার প্রেক্ষাপট: ভীত অল্প কিছু মানুষ, নামাযের ঘরে পরিণত বাড়ি, আর এমন এক রাসূল, যিনি যথেষ্ট দেখেছেন বলেই এবার পরিণতি চাইছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Splendour Given, Then Spent",
+          "bn": "যে জৌলুস দেওয়া হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "The verse is twenty-nine Arabic words, and it calls rabbana, our Lord, three times. It opens with a statement: innaka atayta fir'awna wa-mala'ahu zinatan wa-amwalan, You have given Pharaoh and his chiefs adornment and wealth in the life of this world. At-Tabari explains the mala' as the great men and nobles of his people, the zina as the goods and furnishings of this world, and the amwal as gold and silver. As-Sa'di itemises the adornment: kinds of jewellery and clothing, ornamented houses, fine mounts and servants.",
+            "bn": "আয়াতটিতে আরবি শব্দ উনত্রিশটি, আর তাতে তিনবার ডাক আছে: রব্বানা, হে আমাদের রব। শুরুটা একটি বিবৃতি দিয়ে: ইন্নাকা আতাইতা ফির'আওনা ওয়া মালাআহু যীনাতান ওয়া আমওয়ালা, তুমি ফিরআউন আর তার সভাসদদের দুনিয়ার জীবনে জৌলুস আর ধনসম্পদ দিয়েছ। তাবারীর ব্যাখ্যায় মালা মানে তার জাতির বড় বড় লোক আর অভিজাতেরা। যীনা মানে দুনিয়ার আসবাব আর ভোগের সামগ্রী, আর আমওয়াল মানে সোনা-রুপা। সা'দী জৌলুসের একটা তালিকাই দেন: নানা রকম গয়না আর পোশাক, কারুকাজ করা ঘরবাড়ি, দামি বাহন, আর চাকরবাকর।"
+          },
+          {
+            "en": "Al-Qurtubi adds that from Fustat in Egypt to the land of Abyssinia they held mountains with mines of gold, silver, zabarjad, emerald and ruby. Musa's opening sentence does not dispute the gift; the complaint is about what followed. The Muyassar puts it in one line: they did not thank You, and used it only to help them lead people from Your way. Ma'arif al-Qur'an explains how wealth misleads: ordinary people saw the affluence and began to doubt, thinking that if these people were in error they would not have been so blessed.",
+            "bn": "কুরতুবী যোগ করেন, মিসরের ফুসতাত থেকে হাবশার ভূমি পর্যন্ত তাদের অধিকারে ছিল এমন সব পাহাড়, যেগুলোতে সোনা, রুপা, যবরজদ, পান্না আর ইয়াকূতের খনি। মূসা (আঃ)-এর প্রথম বাক্যে দানের ব্যাপারে কোনো আপত্তি নেই। অভিযোগ তার পরের ঘটনা নিয়ে। মুয়াসসার একটা বাক্যেই বলে দেয়: তারা তোমার শোকর করেনি, বরং ওই সম্পদকে কাজে লাগিয়েছে কেবল মানুষকে তোমার পথ থেকে সরাতে। সম্পদ কীভাবে বিভ্রান্ত করে, মাআরিফুল কুরআন তা খুলে বলে। সাধারণ মানুষ তাদের প্রাচুর্য দেখে সন্দেহে পড়ে যেত। ভাবত, এরা ভুল পথে থাকলে এত নিয়ামত পেত কি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Straying, or Leading Astray",
+          "bn": "পথ হারানো, নাকি হারিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Rabbana li-yudillu 'an sabilik is read two ways. Al-Qurtubi says the Kufans read li-yudillu, with damma on the ya', from idlal, leading astray, and the rest li-yadillu. At-Tabari explains the first as leading people from Your way and turning them from Your religion, the second as straying themselves and swerving from the road of guidance. Ibn Kathir takes the second as gradual drawing on: You gave them this knowing they would not believe. On the first, he says, those Allah lets go astray suppose the gifts came from His love and care for their owners.",
+            "bn": "রব্বানা লিইউদিল্লূ আন সাবীলিকা দুইভাবে পড়া হয়। কুরতুবী জানান, কূফার কারীরা পড়েছেন লিইউদিল্লূ, ইয়া-তে পেশ দিয়ে, ইদলাল থেকে, যার মানে অন্যকে পথভ্রষ্ট করা। বাকিরা পড়েছেন লিইয়াদিল্লূ। তাবারী প্রথমটির অর্থ করেন, মানুষকে তোমার পথ থেকে সরানো, তোমার দ্বীন থেকে ফিরিয়ে রাখা। দ্বিতীয়টির অর্থ, নিজেরাই পথ হারানো, হিদায়াতের রাস্তা থেকে বেঁকে যাওয়া। ইবন কাসীর দ্বিতীয় পাঠকে দেখেন ধীরে ধীরে টেনে নেওয়া হিসেবে। তুমি জানতে তারা ঈমান আনবে না, তবু দিয়েছ। আর প্রথম পাঠে তাঁর ব্যাখ্যা, যাদের আল্লাহ পথহারা হতে দেন, তারা ভাবে এসব দান এসেছে মালিকদের প্রতি তাঁর ভালোবাসা আর যত্ন থেকে।"
+          },
+          {
+            "en": "The harder question is the small letter lam before the verb. At-Tabari puts the objection squarely: if Allah gave them this so that they would stray, and they strayed, where is the blame? He answers that the meaning is otherwise, and sets out the grammarians. A Basran grammarian read it as the lam of outcome, as in 28:8, where Pharaoh's household picked up the infant and he became their enemy and grief, though that was not why they picked him up. A Kufan called it lam kay, of purpose, followed by a prayer against them. Another read it as cause: for their straying.",
+            "bn": "কঠিন প্রশ্নটা ক্রিয়ার আগের ছোট্ট লাম হরফটি নিয়ে। তাবারী আপত্তিটা সরাসরি তোলেন। আল্লাহ যদি তাদের এসব দিয়ে থাকেন পথ হারানোর জন্যই, আর তারা পথ হারিয়েও থাকে, তবে দোষটা কোথায়? তিনি বলেন, অর্থটা এমন নয়। তারপর ব্যাকরণবিদদের মত সাজিয়ে দেন। বসরার এক ব্যাকরণবিদ একে পরিণতির লাম বলেছেন, যেমন ২৮:৮ আয়াতে। ফিরআউনের পরিবার শিশুটিকে তুলে নিয়েছিল, আর তিনি হয়ে দাঁড়ালেন তাদের শত্রু ও দুঃখের কারণ, যদিও সেজন্য তারা তাঁকে তোলেনি। কূফার এক ব্যাকরণবিদ একে বলেছেন লামে কাই, উদ্দেশ্যের লাম, যার পরে আসে তাদের বিরুদ্ধে দুআ। আরেকজন একে কারণ অর্থে নিয়েছেন: তাদের পথ হারানোর কারণে।"
+          },
+          {
+            "en": "At-Tabari's own choice is lam kay: You gave them what You gave in order to try them by it, so that they would lead Your servants from Your way, as a punishment from You, like the abundant water given to try people in 72:16 and 72:17. Al-Baghawi lists the same two views beside the same two verses. Al-Qurtubi calls the lam of outcome the soundest, the view of al-Khalil and Sibawayh, and adds purpose, cause, an elided la, which an-Nahhas rejects, and a lam of supplication. As-Sa'di and the Muyassar read it as what they used the wealth for.",
+            "bn": "তাবারীর নিজের পছন্দ লামে কাই। অর্থাৎ যা দেওয়ার দিয়েছ তা দিয়ে তাদের পরীক্ষা করতে, যাতে তারা তোমার বান্দাদের তোমার পথ থেকে সরিয়ে দেয়, আর এটা তোমার পক্ষ থেকে শাস্তি। এর নজির ৭২:১৬ ও ৭২:১৭, যেখানে পরীক্ষার জন্যই প্রচুর পানি দেওয়ার কথা আছে। বাগাভীও এই দুই মত একই দুই আয়াতসহ উল্লেখ করেন। কুরতুবী বলেন, সবচেয়ে বিশুদ্ধ মত পরিণতির লাম, খলীল ও সীবাওয়াইহের মত। তিনি আরও আনেন উদ্দেশ্য, কারণ, উহ্য 'লা' আর দুআর লামের ব্যাখ্যা। উহ্য 'লা'-র মত নাহহাস নাকচ করেছেন। সা'দী আর মুয়াসসার একে পড়েন তারা সম্পদ দিয়ে কী করেছে, সেই অর্থে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth Wiped or Turned Stone",
+          "bn": "সম্পদ বিলীন, নাকি পাথর"
+        },
+        "p": [
+          {
+            "en": "Rabbana itmis 'ala amwalihim: our Lord, obliterate their wealth. At-Tabari explains tams as changing a thing from its form and turning it to another state, and points to 4:47, before We obliterate faces, which he reads the same way; the Arabs, he adds, also use the word for a trace worn away and effaced. Al-Qurtubi quotes az-Zajjaj: the tams of a thing is taking it away from its form. Al-Baghawi glosses it as mahq, erasure. What the erasure looked like is where the early authorities part company.",
+            "bn": "রব্বানাতমিস আলা আমওয়ালিহিম: হে আমাদের রব, ওদের সম্পদ মুছে দাও। তাবারী তামস শব্দের ব্যাখ্যা দেন, কোনো জিনিসকে তার আকৃতি থেকে বদলে অন্য অবস্থায় নিয়ে যাওয়া। নজির হিসেবে আনেন ৪:৪৭, যেখানে চেহারা মুছে দেওয়ার কথা আছে, আর সেখানেও তিনি একই অর্থ নেন। তিনি আরও বলেন, আরবরা শব্দটা ব্যবহার করে ক্ষয়ে মিলিয়ে যাওয়া চিহ্নের বেলাতেও। কুরতুবী যাজ্জাজ থেকে আনেন: কোনো জিনিসের তামস মানে তাকে তার আকৃতি থেকে সরিয়ে দেওয়া। বাগাভী এর অর্থ করেন মাহক, অর্থাৎ নিশ্চিহ্ন করা। কিন্তু সেই নিশ্চিহ্ন হওয়ার চেহারাটা কেমন ছিল, এখানে এসেই প্রাচীন আলেমদের পথ আলাদা হয়ে যায়।"
+          },
+          {
+            "en": "Some say it means destroy. At-Tabari reports this from Mujahid, destroy it, and in a report from Ibn 'Abbas, wreck them and destroy their wealth; Ibn Kathir gives Ibn 'Abbas and Mujahid together for it. Others say the wealth became stone in its own shape. Ad-Dahhak: Allah made it engraved stones as it had been. Abu l-'Aliya and ar-Rabi' ibn Anas: it became stone. Qatada, carefully: we have been told their crops turned to stone. Muhammad ibn Ka'b al-Qurazi: make their sugar stone. Ibn Zayd: their gold, dirhams, lentils, everything.",
+            "bn": "একদল বলেন, এর মানে ধ্বংস করে দেওয়া। তাবারী মুজাহিদ থেকে এ মত আনেন: ধ্বংস করে দাও। ইবন আব্বাস থেকে এক বর্ণনায় আছে: ওদের বরবাদ করো, ওদের সম্পদ ধ্বংস করো। ইবন কাসীর এ মতের জন্য ইবন আব্বাস ও মুজাহিদের নাম একসঙ্গে উল্লেখ করেন। আরেক দল বলেন, সম্পদগুলো নিজ নিজ আকৃতিতেই পাথর হয়ে গিয়েছিল। দাহহাক বলেন, আল্লাহ সেগুলোকে আগের মতো আকৃতির নকশা-কাটা পাথর বানিয়ে দেন। আবুল আলিয়া আর রাবী ইবন আনাসের কথা, সেগুলো পাথর হয়ে যায়। কাতাদা সাবধানে বলেন, আমাদের কাছে খবর পৌঁছেছে যে তাদের ফসল পাথরে পরিণত হয়েছিল। মুহাম্মাদ ইবন কা'ব কুরাযী বলেন, ওদের চিনিকে পাথর বানিয়ে দাও। ইবন যায়দ বলেন, তাদের সোনা, দিরহাম, ডাল, সবকিছুই।"
+          },
+          {
+            "en": "The same name can sit on both sides: al-Qurtubi places Ibn 'Abbas with Muhammad ibn Ka'b among those who say the coins became engraved stones. As-Sa'di gives both without choosing: ruin it for them, either by destruction or by making it stone of no use. Several commentators also relay a later anecdote about Muhammad ibn Ka'b, 'Umar ibn 'Abd al-'Aziz and a bag of petrified objects; Ibn Kathir carries it with a chain from Ibn Abi Hatim, and it is mentioned here only. As-Suddi, in al-Qurtubi and al-Baghawi, counts the change as one of the nine signs, which Ma'arif al-Qur'an ties to 17:101.",
+            "bn": "একই নাম দুই পক্ষেই পাওয়া যায়। কুরতুবী ইবন আব্বাসকে রেখেছেন মুহাম্মাদ ইবন কা'বের পাশে, যাঁদের মতে মুদ্রাগুলো নকশা-কাটা পাথর হয়ে গিয়েছিল। সা'দী কোনোটি বেছে না নিয়ে দুটোই রাখেন: ওদের সম্পদ নষ্ট করে দাও, হয় ধ্বংস করে, নয়তো অকেজো পাথর বানিয়ে। কয়েকজন তাফসীরকার পরের যুগের একটি ঘটনাও আনেন, মুহাম্মাদ ইবন কা'ব, উমর ইবন আবদুল আযীয আর পাথর হয়ে যাওয়া জিনিসভরা এক থলে নিয়ে। ইবন কাসীর এটি ইবন আবী হাতিমের সনদে আনেন। এখানে শুধু তার উল্লেখটুকুই থাকল। কুরতুবী ও বাগাভীর বর্ণনায় সুদ্দী এই পরিবর্তনকে নয়টি নিদর্শনের একটি গণ্য করেন, আর মাআরিফুল কুরআন একে ১৭:১০১ আয়াতের সঙ্গে যুক্ত করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearts Bound Until the Drowning",
+          "bn": "ডুবে মরা পর্যন্ত বাঁধা অন্তর"
+        },
+        "p": [
+          {
+            "en": "Wa-shdud 'ala qulubihim: and bind hard upon their hearts. Ibn 'Abbas, in at-Tabari and Ibn Kathir, glosses it as seal them; in al-Qurtubi, as withhold faith from them. Mujahid adds: with misguidance. Ad-Dahhak: destroy them as disbelievers. At-Tabari draws the sense together: seal them so that they neither soften nor open to faith. The limit is in the last words, hatta yarawu l-'adhaba l-alim, until they see the painful punishment, and Ibn 'Abbas names it: the drowning. A report from him in at-Tabari says Allah answered, and came between Pharaoh and faith until the drowning reached him.",
+            "bn": "ওয়াশদুদ আলা কুলূবিহিম: আর ওদের অন্তর শক্ত করে বেঁধে দাও। তাবারী ও ইবন কাসীরের বর্ণনায় ইবন আব্বাস এর অর্থ করেন, ওদের অন্তরে মোহর মেরে দাও। কুরতুবীর বর্ণনায় তাঁর ব্যাখ্যা, ওদের ঈমান থেকে বঞ্চিত রাখো। মুজাহিদ যোগ করেন, পথভ্রষ্টতা দিয়ে বেঁধে দাও। দাহহাকের ব্যাখ্যা, ওদের কাফির অবস্থায় ধ্বংস করো। তাবারী সব মিলিয়ে বলেন, এমন মোহর যাতে অন্তর নরমও না হয়, ঈমানের জন্য খুলেও না যায়। সীমাটা শেষ শব্দগুলোতে: হাত্তা ইয়ারাউল আযাবাল আলীম, যতক্ষণ না যন্ত্রণাদায়ক শাস্তি দেখে। ইবন আব্বাস তার নাম বলে দেন: ডুবে মরা। তাবারীতে তাঁর এক বর্ণনা বলে, আল্লাহ দুআ কবুল করলেন, আর ডুবে মরা তাকে পেয়ে বসা পর্যন্ত ফিরআউন ও ঈমানের মাঝে আড়াল করে রাখলেন।"
+          },
+          {
+            "en": "The grammar of fa-la yu'minu decides whether this is a third request. Al-Farra', al-Kisa'i and Abu 'Ubayda, as al-Qurtubi reports, read it as a prayer in the jussive: O Allah, let them not believe. At-Tabari chooses this, since the words before it are prayer too. Al-Akhfash, and al-Farra' again, allow it as the answer to the command: bind their hearts, and so they will not believe. Az-Zajjaj and al-Mubarrad join it to li-yudillu: You gave them the gifts to stray and not believe, with the two imperatives as an aside. On that view, al-Qurtubi notes, it contains no prayer at all.",
+            "bn": "ফালা ইউ'মিনূ অংশের ব্যাকরণই ঠিক করে, এটা তৃতীয় কোনো চাওয়া কি না। কুরতুবীর বর্ণনায় ফাররা, কিসাঈ ও আবু উবায়দা একে দুআ হিসেবে পড়েন, জযমের অবস্থায়: হে আল্লাহ, ওরা যেন ঈমান না আনে। তাবারী এ মতটিই বেছে নেন, কারণ এর আগের কথাগুলোও দুআ। আখফাশ, আর ফাররাও, একে আদেশের জবাব হিসেবে পড়ার সুযোগ রাখেন: ওদের অন্তর বেঁধে দাও, ফলে ওরা ঈমান আনবে না। যাজ্জাজ ও মুবাররাদ একে লিইউদিল্লূ-র সঙ্গে জুড়ে দেন: তুমি ওদের এসব দিয়েছ যাতে ওরা পথ হারায় আর ঈমান না আনে। মাঝের দুই আদেশ তখন বাক্যের ভেতরে ঢুকে পড়া আলাদা কথা। কুরতুবী বলেন, এ মতে এর মধ্যে দুআর কোনো অর্থই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Messenger Who Asks Against",
+          "bn": "রাসূল যখন বিরুদ্ধে দুআ করেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi names the difficulty himself: how could he pray against them, when the work of messengers is to call their people to faith? His answer is a rule. No prophet may pray against his people except by Allah's leave, and after being told that none among them will believe and that no believer will come from their descendants. His proof is what Nuh (AS) was told in 11:36, that none of your people will believe except those who already have, after which Nuh prayed the prayer of 71:26.",
+            "bn": "কুরতুবী নিজেই সমস্যাটা তোলেন। রাসূলদের কাজই তো নিজের জাতিকে ঈমানের দিকে ডাকা, তাহলে তিনি তাদের বিরুদ্ধে দুআ করলেন কীভাবে? তাঁর জবাব একটি নিয়ম। কোনো নবী নিজের জাতির বিরুদ্ধে দুআ করতে পারেন না, যতক্ষণ না আল্লাহ অনুমতি দেন এবং জানিয়ে দেন যে তাদের কেউ ঈমান আনবে না, তাদের বংশ থেকেও কোনো মুমিন বের হবে না। প্রমাণ হিসেবে তিনি আনেন ১১:৩৬, যেখানে নূহ (আঃ)-কে বলা হয়েছিল, তোমার জাতির যারা ঈমান এনেছে তারা ছাড়া আর কেউ ঈমান আনবে না। এরপরই নূহ (আঃ) ৭১:২৬ আয়াতের দুআটি করেন।"
+          },
+          {
+            "en": "Ibn Kathir calls the prayer anger for the sake of Allah and His religion, against people of whom it had become clear to Musa (AS) that there was no good in them, like the prayer of Nuh (AS) in 71:26 and 71:27, and says this is why Allah answered it. As-Sa'di gives two grounds: anger at people who had dared against what Allah forbade, corrupted His servants and barred His way; and Musa's complete knowledge of his Lord, that He would punish them by shutting the door of faith on them. Ma'arif al-Qur'an says he prayed only after his efforts had failed, out of hatred for disbelief.",
+            "bn": "ইবন কাসীরের ভাষায় এ দুআ ছিল আল্লাহ ও তাঁর দ্বীনের জন্য ক্রোধ। যাদের ব্যাপারে মূসা (আঃ)-এর কাছে স্পষ্ট হয়ে গিয়েছিল যে তাদের মধ্যে কোনো কল্যাণ নেই, তাদের বিরুদ্ধেই এ দুআ। এর তুলনা তিনি দেন ৭১:২৬ ও ৭১:২৭ আয়াতে নূহ (আঃ)-এর দুআর সঙ্গে, আর বলেন, এজন্যই আল্লাহ তা কবুল করেছিলেন। সা'দী দুটি কারণ দেখান। এক, যারা আল্লাহর নিষেধের সীমা ভাঙার দুঃসাহস দেখিয়েছে, তাঁর বান্দাদের বিপথে নিয়েছে আর তাঁর পথ আটকে দিয়েছে, তাদের উপর ক্রোধ। দুই, রব সম্পর্কে মূসা (আঃ)-এর পূর্ণ জ্ঞান, যে আল্লাহ ঈমানের দরজা বন্ধ করে দিয়ে তাদের শাস্তি দেবেন। মাআরিফুল কুরআন বলে, সব চেষ্টা ব্যর্থ হওয়ার পরই তিনি এ দুআ করেন, কুফরের প্রতি ঘৃণা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Offer at the Mountains",
+          "bn": "পাহাড়ের ফেরেশতার প্রস্তাব"
+        },
+        "p": [
+          {
+            "en": "None of the eight commentaries consulted attaches a sound hadith to this verse. The reports they carry, on the stones, the seal and the drowning, are explanations from Companions and Successors, not sayings of the Prophet ﷺ. Al-Qurtubi, illustrating the lam of outcome, cites an unsourced report about a daily call from an angel; he gives no chain and no collector, so it is mentioned here and not quoted or built upon.",
+            "bn": "যে আটটি তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। পাথর, মোহর আর ডুবে মরা নিয়ে সেগুলোতে যা আছে, তা সাহাবী ও তাবেঈদের ব্যাখ্যা, নবী ﷺ-এর বাণী নয়। কুরতুবী পরিণতির লাম বোঝাতে গিয়ে এক ফেরেশতার প্রতিদিনের ঘোষণা নিয়ে একটি সূত্রহীন বর্ণনা আনেন। তিনি কোনো সনদ বা সংকলকের নাম দেন না। তাই এখানে শুধু তার উল্লেখ থাকল। এর ভাষা উদ্ধৃত করা হয়নি, এর উপর কিছু দাঁড় করানোও হয়নি।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, is worth holding beside it. Al-Bukhari, in his Sahih (3231), records from 'A'isha that after the day the Prophet ﷺ presented himself to Ibn 'Abd Yalil and was refused, the Angel of the Mountains offered to bring the two mountains down on them. He replied: \"No but I hope that Allah will let them beget children who will worship Allah Alone, and will worship None besides Him.\" It meets al-Qurtubi's condition from the other side: where hope remained in the descendants, he asked for no punishment.",
+            "bn": "এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ হাদীস পাশাপাশি রাখার মতো। বুখারী তাঁর সহীহ গ্রন্থে (৩২৩১) আয়েশা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ যেদিন ইবন আবদে ইয়ালীলের কাছে নিজেকে পেশ করে প্রত্যাখ্যাত হলেন, তার পর পাহাড়ের ফেরেশতা প্রস্তাব দিলেন, চাইলে দুই পাহাড় তাদের উপর চাপিয়ে দেবেন। তিনি বললেন: \"না, বরং আমি আশা করি, আল্লাহ তাদের বংশ থেকে এমন মানুষ বের করবেন, যারা এক আল্লাহর ইবাদত করবে, তাঁর সঙ্গে কিছুই শরীক করবে না।\" (আমাদের অনুবাদ) কুরতুবীর শর্তটা এখানে অন্য দিক থেকে মিলে যায়। বংশধরদের মধ্যে আশা বাকি থাকায় তিনি কোনো শাস্তি চাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Splendour Is Not a Verdict",
+          "bn": "জৌলুস কোনো রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This verse describes Pharaoh and his chiefs, people who had refused sign after sign, and a prayer made by a prophet whom, as al-Qurtubi explains, Allah had given leave and knowledge. It licenses nothing against any living person or community: no curse on a neighbour, a rival or a people, and no claim to know that anyone's heart has been sealed. The conditions the commentators set are conditions no one without revelation can meet. For everyone else, the Prophet's ﷺ answer at the mountains is the nearer model: keep hoping for people, and for those who come after them.",
+            "bn": "এ আয়াত বলছে ফিরআউন আর তার সভাসদদের কথা, যারা একের পর এক নিদর্শন ফিরিয়ে দিয়েছিল। আর বলছে এমন এক নবীর দুআর কথা, কুরতুবীর ব্যাখ্যা অনুযায়ী আল্লাহ যাঁকে অনুমতি ও জ্ঞান দুটোই দিয়েছিলেন। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো জাতিকে বদদুআ দেওয়ার অনুমতি নেই। কারও অন্তরে মোহর পড়ে গেছে, এমন দাবিরও সুযোগ নেই। তাফসীরকারেরা যে শর্ত দিয়েছেন, ওহী ছাড়া কেউ তা পূরণ করতে পারে না। বাকি সবার জন্য কাছের আদর্শ পাহাড়ের সামনে নবী ﷺ-এর জবাব: মানুষের জন্য আশা রাখা, তাদের পরে যারা আসবে তাদের জন্যও।"
+          },
+          {
+            "en": "What stays with an ordinary reader is the first half of the verse. Splendour and wealth were given, and then they did a job: they taught onlookers that comfort meant approval. That lesson is still taught, by advertising and status, and sometimes by religious people who read a rich man's success as Allah's pleasure. The Muyassar's line works as a test of one's own things: were they met with thanks, or put to work turning people from His way?",
+            "bn": "সাধারণ পাঠকের হাতে যা থাকে, তা আয়াতের প্রথম অর্ধেক। জৌলুস আর সম্পদ দেওয়া হয়েছিল, তারপর সেগুলো একটা কাজ করে গেছে। দর্শকদের শিখিয়েছে, আরাম-আয়েশ মানেই আল্লাহর সন্তুষ্টি। এ শিক্ষা আজও চলছে, বিজ্ঞাপনে, সামাজিক মর্যাদায়, কখনো কখনো দ্বীনদার মানুষের মুখেও, যখন তারা কোনো ধনীর সাফল্যকে আল্লাহর খুশি বলে ধরে নেয়। মুয়াসসারের কথাটা নিজের জিনিসপত্র যাচাইয়ের মাপকাঠি হতে পারে। এগুলোর জন্য কি শোকর আদায় হয়েছে, নাকি এগুলো মানুষকে তাঁর পথ থেকে সরানোর কাজে লেগেছে?"
+          },
+          {
+            "en": "A small practice follows. Before admiring someone's success as proof that they are right, ask what it is being used for. Before displaying one's own, ask whom it might mislead. And when anger at wrongdoers rises, as it will, turn it into a prayer for their guidance rather than their ruin, and leave the ending to the One who knows the hearts. Musa (AS) asked for an ending only after long effort; most of us have done far less.",
+            "bn": "এখান থেকে ছোট্ট একটা অভ্যাস তৈরি হয়। কারও সাফল্য দেখে তাকে ঠিক পথের লোক ভাবার আগে জিজ্ঞেস করুন, সেই সাফল্য কোন কাজে লাগছে। নিজের সাফল্য দেখানোর আগে ভাবুন, তা কাকে বিভ্রান্ত করতে পারে। আর অন্যায়কারীর উপর রাগ উঠবেই। তখন সেই রাগকে তাদের সর্বনাশের বদলে হিদায়াতের দুআয় বদলে নিন, আর পরিণতির ভার ছেড়ে দিন অন্তরের খবর যিনি জানেন তাঁর হাতে। মূসা (আঃ) পরিণতি চেয়েছিলেন দীর্ঘ মেহনতের পরেই। আমাদের বেশিরভাগের মেহনত তার চেয়ে অনেক কম।"
+          }
+        ]
+      }
+    ]
+  },
   "10:90": {
     "sections": [
       {

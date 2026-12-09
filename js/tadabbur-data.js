@@ -45277,6 +45277,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Belief comes only by Allah's leave, so ask Him for it; and the weight falls on those who will not reason, so keep using the mind you were given on His signs.",
     "lessonBn": "ঈমান আসে কেবল আল্লাহর অনুমতিতে, তাই তাঁর কাছেই তা চান। আর ভার পড়ে তাদের উপর যারা বুদ্ধি খাটায় না, তাই দেওয়া বুদ্ধিটা তাঁর নিদর্শনের উপর খাটাতে থাকুন।"
+  },
+  "10:88": {
+    "reflectionEn": "Musa had watched what the gifts were doing. Pharaoh and his chiefs had splendour and wealth, and the shine of it was turning people from Allah's way, as if comfort proved its owners right. So he called Our Lord three times and asked: wipe out that wealth, and bind their hearts, so that they do not believe until they see the painful punishment. It is a prophet's prayer, against a people who had refused sign after sign, and the next verse says it was answered. I cannot borrow it, because I have no knowledge that anyone is past hope. What I can take is its first line. Splendour and wealth were given, and then they were used. What is mine being used for?",
+    "reflectionBn": "দানগুলো কী কাজে লাগছে, মূসা (আঃ) তা দেখছিলেন। ফিরআউন আর তার সভাসদদের ছিল জাঁকজমক আর অঢেল ধনসম্পদ। সেই চাকচিক্য দেখে মানুষ আল্লাহর পথ থেকে সরে যাচ্ছিল, যেন আরাম-আয়েশই প্রমাণ যে মালিকেরা ঠিক পথে আছে। তাই তিনি তিনবার 'হে আমাদের রব' বলে ডাকলেন আর চাইলেন: ওদের সম্পদ মুছে দাও, ওদের অন্তর শক্ত করে বেঁধে দাও, যন্ত্রণাদায়ক শাস্তি না দেখা পর্যন্ত ওরা যেন ঈমান না আনে। এ এক নবীর দুআ, এমন এক জাতির বিরুদ্ধে, যারা একের পর এক নিদর্শন ফিরিয়ে দিয়েছে। পরের আয়াতই জানায়, দুআ কবুল হয়েছে। এ দুআ আমি ধার করতে পারি না। কেউ যে আর কখনো ফিরবে না, সে জ্ঞান আমার নেই। আমি নিতে পারি এর প্রথম কথাটুকু। জাঁকজমক আর সম্পদ দেওয়া হয়েছিল, তারপর তা কোনো একটা কাজে লাগানো হয়েছিল। আমার যা আছে, তা কোন কাজে লাগছে?",
+    "pointsEn": [
+      "When I see someone rich doing wrong and prospering, do I quietly take their success as a sign that Allah approves of them?",
+      "What have my comforts, my clothes, my home and my phone, been used for this week: bringing people nearer to Allah's way, or pulling them away from it?",
+      "When I am angry at wrongdoers, is the anger for Allah, or is it my own anger wearing His name?",
+      "Musa prayed this only after sign after sign had been refused. Whom have I given up on before doing even a little of what he did?",
+      "Instead of asking Allah to ruin someone, when did I last ask Him to guide them, and the people who will come after them?"
+    ],
+    "pointsBn": [
+      "অন্যায় করেও কাউকে ফুলেফেঁপে উঠতে দেখলে আমি কি মনে মনে ধরে নিই যে আল্লাহ তার উপর সন্তুষ্ট, তাই এত উন্নতি?",
+      "এ সপ্তাহে আমার আরাম-আয়েশ, পোশাক, ঘর আর ফোন কোন কাজে লেগেছে? মানুষকে আল্লাহর পথের কাছে আনতে, নাকি দূরে সরাতে?",
+      "অন্যায়কারীর উপর রাগ উঠলে সেটা কি আল্লাহর জন্য রাগ, নাকি আমার নিজের রাগ, যার গায়ে তাঁর নাম জুড়ে দিয়েছি?",
+      "একের পর এক নিদর্শন প্রত্যাখ্যাত হওয়ার পরই মূসা (আঃ) এ দুআ করেছিলেন। তাঁর মেহনতের সামান্য অংশও না করে আমি কাকে কাকে বাতিল করে দিয়েছি?",
+      "কারও সর্বনাশ চাওয়ার বদলে শেষ কবে আমি আল্লাহর কাছে তার হিদায়াত চেয়েছি, আর তার পরে যারা আসবে তাদের হিদায়াতও?"
+    ],
+    "lessonEn": "Wealth and splendour are a trust, not proof of being right. Use what you are given to bring people nearer to Allah's way, and leave the judgment of others to Him.",
+    "lessonBn": "ধনসম্পদ আর জাঁকজমক আমানত, ঠিক পথে থাকার প্রমাণ নয়। যা পেয়েছেন তা মানুষকে আল্লাহর পথের কাছে আনতে কাজে লাগান, আর অন্যের বিচার তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 
