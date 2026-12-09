@@ -4151,6 +4151,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Surah's Namesake Steps In",
+          "bn": "যাঁর নামে সূরার নাম"
+        },
+        "p": [
+          {
+            "en": "Surah Hud closes the story of Nuh (AS) at 11:49 with an instruction to the Prophet ﷺ: so be patient; indeed, the outcome is for the righteous. Our verse follows without a break. Wa ila 'Adin akhahum Hudan: and to Ad, their brother Hud. Al-Qurtubi explains that the clause has no verb of its own because it leans on an earlier one. It means wa-arsalna, and We sent, and it is joined to the sending of Nuh (AS) told at 11:25. The account of Hud and Ad that opens here runs to 11:60.",
+            "bn": "১১:৪৯ আয়াতে সূরা হূদ নূহ (আঃ)-এর কাহিনি শেষ করে নবী ﷺ-কে এক নির্দেশ দিয়ে: ধৈর্য ধরো, শুভ পরিণাম মুত্তাকীদেরই। আমাদের আয়াত আসে কোনো বিরতি ছাড়াই। ওয়া ইলা আদিন আখাহুম হূদা: আর আদের কাছে তাদের ভাই হূদকে। কুরতুবী জানান, বাক্যাংশটির নিজস্ব কোনো ক্রিয়া নেই, কারণ সে আগের একটি ক্রিয়ার উপর ভর করে আছে। অর্থ দাঁড়ায় ওয়া আরসালনা, আর আমি পাঠিয়েছি। এটি জুড়ে আছে ১১:২৫ আয়াতে বর্ণিত নূহ (আঃ)-কে পাঠানোর সঙ্গে। হূদ ও আদের যে বিবরণ এখানে শুরু হলো, তা চলে ১১:৬০ পর্যন্ত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an pauses on the surah's title at this point. Seven prophets and their peoples appear in it, the commentary notes, from Nuh (AS) to Musa (AS), yet the surah is known by the name of Hud (AS), and it takes that as a sign that his story carries a particular weight here. None of the commentaries consulted reports an occasion of revelation for this verse, and none of them attaches a hadith to it, so its place in the sequence is the context this article works from.",
+            "bn": "এখানে এসে মাআরিফুল কুরআন সূরার নামের দিকে দৃষ্টি দেয়। নূহ (আঃ) থেকে মূসা (আঃ) পর্যন্ত সাতজন নবী আর তাঁদের জাতির কথা এ সূরায় এসেছে, অথচ সূরাটি পরিচিত হূদ (আঃ)-এর নামে। মাআরিফের মতে এটাই ইঙ্গিত দেয় যে এখানে তাঁর কাহিনির বিশেষ গুরুত্ব আছে। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিতে এ আয়াতের শানে নুযূল নেই, কোনো হাদীসও কেউ এর সঙ্গে জোড়েননি। তাই এ লেখার প্রেক্ষাপট আয়াতটির অবস্থান, অর্থাৎ আগে-পরে কী আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Call, a New Ending",
+          "bn": "একই আহ্বান, ভিন্ন সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "The first half of Hud's speech is a sentence the Qur'an gives more than once. 7:65 has the same opening to Ad word for word: O my people, worship Allah; you have no deity other than Him. In this surah Salih (AS) says it to Thamud at 11:61 and Shu'ayb (AS) to Madyan at 11:84. What changes is the close. In al-A'raf, Hud (AS) ends with a question, then will you not fear Him? Here he ends with a verdict: in antum illa muftarun, you are nothing but inventors of falsehood.",
+            "bn": "হূদ (আঃ)-এর কথার প্রথম অর্ধেক কুরআনে একাধিকবার এসেছে। ৭:৬৫ আয়াতে আদের প্রতি হুবহু একই সূচনা: হে আমার কওম, আল্লাহর ইবাদত করো, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই। এ সূরাতেই ১১:৬১ আয়াতে সালিহ (আঃ) সামূদকে আর ১১:৮৪ আয়াতে শুআইব (আঃ) মাদইয়ানকে একই কথা বলেন। বদলায় শুধু শেষটা। সূরা আরাফে হূদ (আঃ) থামেন এক প্রশ্নে: তবু কি তোমরা তাঁকে ভয় করবে না? আর এখানে থামেন এক রায়ে: ইন আনতুম ইল্লা মুফতারূন, তোমরা মিথ্যা রচনাকারী ছাড়া আর কিছু নও।"
+          },
+          {
+            "en": "Four of the commentaries restate that last clause the same way. At-Tabari, al-Baghawi, al-Qurtubi and the Muyassar all paraphrase in antum illa as ma antum illa, you are not anything except, which reads the in as a negation and not as a condition. The sentence leaves no middle ground: the call and its reason come first, and the last clause names what the alternative amounts to. The story of Nuh (AS) opened at 11:25 with the messenger calling himself a clear warner; this one opens with the message itself.",
+            "bn": "শেষ বাক্যাংশটি চারটি তাফসীর একইভাবে খুলে বলে। তাবারী, বাগাভী, কুরতুবী ও মুয়াসসার সবাই ইন আনতুম ইল্লা-কে লেখেন মা আনতুম ইল্লা দিয়ে: তোমরা আর কিছুই নও, শুধু এই। ফলে এখানে ইন শর্ত নয়, নাবোধক শব্দ। মাঝামাঝি কোনো জায়গা বাক্যটি রাখে না। আগে আসে আহ্বান আর তার কারণ, শেষ অংশটি জানিয়ে দেয় এর বিকল্পের আসল চেহারা। ১১:২৫ আয়াতে নূহ (আঃ)-এর কাহিনি শুরু হয়েছিল রাসূলের নিজের পরিচয় দিয়ে, আমি স্পষ্ট সতর্ককারী। এ কাহিনি শুরু হয় সরাসরি বার্তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brother Through Which Tie",
+          "bn": "কোন সূত্রে ভাই"
+        },
+        "p": [
+          {
+            "en": "Akhahum, their brother, is not explained the same way by everyone. Al-Baghawi is the most compact: in lineage, not in religion. As-Sa'di also says in lineage, and he gives a reason. Hud (AS) was sent as one of their own so that they would be able to take from him and to know that he was truthful. A stranger's claim would have to be weighed from nothing; a kinsman's life was already in front of them. Ma'arif al-Qur'an reads the word the same way: Hud was one of them.",
+            "bn": "আখাহুম, তাদের ভাই। শব্দটির ব্যাখ্যা সবার কাছে এক নয়। সবচেয়ে সংক্ষেপে বলেন বাগাভী: বংশে ভাই, দ্বীনে নয়। সা'দীও বলেন বংশের কথা, সঙ্গে কারণটাও দেন। হূদ (আঃ)-কে তাদেরই একজন করে পাঠানো হয়েছিল, যাতে তারা তাঁর কাছ থেকে শিখতে পারে আর তাঁর সত্যবাদিতা জানতে পারে। অচেনা লোকের দাবি শূন্য থেকে যাচাই করতে হয়। আত্মীয়ের গোটা জীবন তো আগে থেকেই চোখের সামনে। মাআরিফুল কুরআনও শব্দটি এভাবেই পড়ে: হূদ ছিলেন তাদেরই একজন।"
+          },
+          {
+            "en": "Al-Qurtubi gives two explanations. He was called their brother because he was from them and the tribe gathered them all together, as an Arab would say ya akha Tamim, O brother of Tamim, to a man of that tribe. Then, introducing it with qila, it was said, he gives another view: he was called their brother because he was a son of Adam as they were sons of Adam, and al-Qurtubi notes that the point was already treated in al-A'raf. One explanation rests on the tribe, the other on the whole human family.",
+            "bn": "কুরতুবী দুটি ব্যাখ্যা দেন। প্রথমটি হলো, তাঁকে তাদের ভাই বলা হয়েছে কারণ তিনি তাদেরই লোক, একই গোত্র সবাইকে এক করে রেখেছিল। আরবরা যেমন তামীম গোত্রের কাউকে ডাকে ইয়া আখা তামীম, হে তামীমের ভাই। এরপর 'কীলা', অর্থাৎ 'বলা হয়েছে' বলে তিনি আরেকটি মত আনেন। সেই মতে তাঁকে ভাই বলা হয়েছে কারণ তিনি আদম সন্তান, তারাও আদম সন্তান। কুরতুবী জানান, বিষয়টি সূরা আরাফে আগেই আলোচিত হয়েছে। একটি ব্যাখ্যার ভিত্তি গোত্র, অন্যটির ভিত্তি গোটা মানবজাতি।"
+          },
+          {
+            "en": "Al-Qurtubi sets the two side by side without choosing between them, and this article leaves them there. What the word does not mean is plain in the sources that address it: brotherhood here does not mean that Hud (AS) shared their worship. Al-Baghawi states it outright, and al-Qurtubi adds in his next sentence that Ad were worshippers of idols. The same word returns for Salih (AS) at 11:61, where it is taken up again.",
+            "bn": "কুরতুবী দুটি মত পাশাপাশি রেখেছেন, কোনোটিকে বেছে নেননি। এ লেখাও সেগুলো সেভাবেই রেখে দিচ্ছে। তবে শব্দটি কী বোঝায় না, যে উৎসগুলো এ নিয়ে কথা বলে সেগুলোতে তা পরিষ্কার। এখানে ভাই মানে এই নয় যে হূদ (আঃ) তাদের ইবাদতে শরীক ছিলেন। বাগাভী কথাটা সরাসরি বলেছেন, আর কুরতুবী ঠিক পরের বাক্যেই যোগ করেছেন যে আদ ছিল মূর্তিপূজারি। ১১:৬১ আয়াতে সালিহ (আঃ)-এর বেলায় শব্দটি আবার আসে, আলোচনা আবার সেখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ad, the Tribe and the Name",
+          "bn": "আদ: গোত্র আর নাম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di identifies Ad as the well-known tribe in al-Ahqaf, in the land of Yemen. Al-Qurtubi adds a note on the name itself. Ad was the name of a man, he says, and it then stayed on as the name of a people who traced their descent to him. 46:21 uses the same place name when it tells the Prophet ﷺ to mention the brother of Ad, who warned his people in al-Ahqaf.",
+            "bn": "সা'দী আদকে চিহ্নিত করেন ইয়ামান ভূখণ্ডের আহকাফ অঞ্চলের সুপরিচিত গোত্র হিসেবে। কুরতুবী নামটি নিয়েই একটি তথ্য যোগ করেন। তাঁর ভাষায়, আদ ছিল এক ব্যক্তির নাম। পরে যে জাতি নিজেদের বংশ তাঁর সঙ্গে জুড়ত, নামটা তাদের উপরই থেকে যায়। ৪৬:২১ আয়াতেও এই জায়গার নাম আছে। সেখানে নবী ﷺ-কে বলা হয়েছে আদের ভাইয়ের কথা স্মরণ করতে, যিনি আহকাফে নিজের কওমকে সতর্ক করেছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi also records, with qila, a view that there were two Ads, a first and a later one, and that the people of this verse are the first. The later Ad, on that view, means Shaddad and Luqman, whom it ties to the words Iram, possessors of lofty pillars, at 89:7. He gives it as something said, without argument, and it is passed on here the same way, with nothing built on it. Which people 89:7 has in view is a question for that verse.",
+            "bn": "কুরতুবী 'কীলা' বলে আরও একটি মত উল্লেখ করেন। সেই মতে আদ ছিল দুটি, প্রথম আদ আর পরের আদ, আর এ আয়াতের লোকেরা প্রথম আদ। পরের আদ বলতে সেই মতে বোঝানো হয় শাদ্দাদ ও লুকমানকে, যাদের সে জুড়ে দেয় ৮৯:৭ আয়াতের 'উঁচু স্তম্ভের অধিকারী ইরাম' কথাটির সঙ্গে। কুরতুবী একে একটি বর্ণিত মত হিসেবেই আনেন, এর পক্ষে কোনো যুক্তি দেন না। এখানেও তা সেভাবেই রাখা হলো, এর উপর কিছু দাঁড় করানো হলো না। ৮৯:৭ আয়াত কোন জাতির কথা বলছে, সে প্রশ্ন সেই আয়াতের।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes Ad as a people known for their physical build, strength and bravery, and calls it regrettable that a people so strong had lost their reason so far as to worship gods they had carved out of stone with their own hands. Al-Qurtubi says it in a short clause: they were worshippers of idols. That is the background to the verdict at the end of the verse. 41:15 records the boast that went with the strength: who is greater than us in strength?",
+            "bn": "মাআরিফুল কুরআন আদের পরিচয় দেয় দৈহিক গড়ন, শক্তি আর সাহসের জন্য পরিচিত এক জাতি হিসেবে। তারপর আক্ষেপ করে বলে, এত শক্তিধর জাতি বুদ্ধি এমনভাবে হারিয়েছিল যে নিজের হাতে পাথর কেটে বানানো দেবতার পূজা করত। কুরতুবী কথাটা বলেন অল্প কথায়: তারা ছিল মূর্তিপূজারি। আয়াতের শেষের রায়টি এই পটভূমিতেই। শক্তির সঙ্গে যে দম্ভ ছিল, ৪১:১৫ আয়াত তা তুলে ধরে: শক্তিতে আমাদের চেয়ে বড় আর কে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Endings of Ghayruhu",
+          "bn": "গাইরুহু শব্দের শেষ স্বর"
+        },
+        "p": [
+          {
+            "en": "Between the command and the verdict stands the reason for the command: ma lakum min ilahin ghayruhu, you have no deity other than Him. At-Tabari spells out what it rules out. Worship Allah alone with no partner, he paraphrases, in place of the gods and idols you worship besides Him; you have no object of worship with a right to your worship other than Him, so make your worship sincerely His and single Him out in divinity. The Muyassar says almost the same, adding the praise jalla wa 'ala, majestic and exalted is He.",
+            "bn": "আদেশ আর রায়ের মাঝখানে আছে আদেশের কারণ: মা লাকুম মিন ইলাহিন গাইরুহু, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই। এ কথা কী কী বাদ দেয়, তাবারী তা খুলে বলেন। তাঁর ব্যাখ্যায় অর্থ দাঁড়ায়: শরীকহীন এক আল্লাহর ইবাদত করো, তাঁকে ছেড়ে যেসব দেবতা আর মূর্তির পূজা করছ সেগুলোর নয়। তিনি ছাড়া এমন কোনো মাবুদ তোমাদের নেই যার ইবাদত পাওয়ার হক আছে। তাই ইবাদত খাঁটিভাবে তাঁরই করো, উলূহিয়্যাতে তাঁকে একক মানো। মুয়াসসার প্রায় একই কথা বলে, সঙ্গে যোগ করে প্রশংসাবাক্য জাল্লা ওয়া আলা, তিনি মহিমান্বিত ও সমুন্নত।"
+          },
+          {
+            "en": "As-Sa'di reads the two halves as one instruction with its ground. Hud (AS) commanded them to worship Allah alone, forbade what they were doing in worshipping others, and made clear to them both the obligation of worshipping Allah and the corruption of worshipping anything besides Him. Al-Qurtubi turns to the grammar of one word. Ghayruhu can take the genitive ending, he says, agreeing with ilahin in its outward form; the nominative, agreeing with that noun's place in the sentence; or the accusative, as an exception. The text printed with the verse has the nominative.",
+            "bn": "সা'দী দুই অংশকে পড়েন একটি নির্দেশ আর তার ভিত্তি হিসেবে। হূদ (আঃ) তাদের বলেছিলেন একমাত্র আল্লাহর ইবাদত করতে, অন্যের ইবাদতে তারা যা করছিল তা থেকে নিষেধ করেছিলেন। আর তাদের সামনে স্পষ্ট করেছিলেন দুটি কথা: আল্লাহর ইবাদত ফরয, আর তিনি ছাড়া অন্য কিছুর ইবাদত সম্পূর্ণ ভ্রান্ত। কুরতুবী নজর দেন একটি শব্দের ব্যাকরণে। তাঁর মতে গাইরুহু শব্দের শেষে যের হতে পারে, বাহ্যিক রূপে ইলাহিন শব্দের সঙ্গে মিল রেখে। পেশ হতে পারে, বাক্যে ওই শব্দের আসল অবস্থান ধরে। আবার যবর হতে পারে ব্যতিক্রম অর্থে। আয়াতের সঙ্গে ছাপা পাঠে আছে পেশ।"
+          },
+          {
+            "en": "None of the three endings changes the claim, and al-Qurtubi lists them as analysis, not as a quarrel. Whichever one a grammarian prefers, the sentence still says that the only deity these people have is the One they are told to worship, and that everything else given the title stands outside it. A title given to what does not deserve it is what the closing word calls an invention.",
+            "bn": "তিনটি স্বরের কোনোটিই দাবিটা বদলায় না। কুরতুবী এগুলো তুলে ধরেন ব্যাকরণের বিশ্লেষণ হিসেবে, বিতর্ক হিসেবে নয়। ব্যাকরণবিদ যেটিই পছন্দ করুন, বাক্যের কথা একই থাকে। এদের একমাত্র ইলাহ তিনিই, যাঁর ইবাদত করতে বলা হচ্ছে। আর যাদেরকে তারা এই উপাধি দিয়েছিল, তারা সবাই এর বাইরে। অযোগ্যকে ইলাহের উপাধি দেওয়াকেই শেষ শব্দটি বলছে বানোয়াট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inventors of What, Exactly",
+          "bn": "ঠিক কী তারা বানিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Muftarun is the active participle of iftara, to fabricate, from the root f-r-y. The commentators all read it as a charge of fabrication, and they differ on where to place the lie. At-Tabari places it in the association itself. In associating the gods and idols with Him, he paraphrases, you are only people of fabrication and denial, inventing what is false, because there is no god besides Him. Al-Baghawi and the Muyassar say the same in fewer words: you are nothing but liars in your shirk.",
+            "bn": "মুফতারূন এসেছে ইফতারা ক্রিয়া থেকে, যার অর্থ মনগড়া কিছু বানানো। ধাতু ফা-রা-ইয়া। তাফসীরকারেরা সবাই একে মিথ্যা রচনার অভিযোগ হিসেবে পড়েন। মতভেদ শুধু মিথ্যাটা কোথায়, সেই প্রশ্নে। তাবারী মিথ্যাটা দেখেন শিরকের ভেতরেই। তাঁর ব্যাখ্যায়, আল্লাহর সঙ্গে দেবতা আর মূর্তিকে শরীক করে তোমরা শুধু মিথ্যা রচনা আর অস্বীকারের লোক, বাতিল জিনিস বানিয়ে চলেছ। কারণ তিনি ছাড়া কোনো ইলাহ নেই। বাগাভী আর মুয়াসসার একই কথা বলেন আরও সংক্ষেপে: শিরকের ব্যাপারে তোমরা মিথ্যাবাদী ছাড়া কিছু নও।"
+          },
+          {
+            "en": "Al-Qurtubi makes it a lie told against Allah: in taking a god other than Him you are nothing but liars against Him, mighty and majestic is He. As-Sa'di carries it a step further. Hud (AS) told them, he says, that they had fabricated lies against Allah in their worship of others and in their holding that to be permissible. On his reading the charge covers two things, the deed and the permission they gave themselves for it, and the second is itself a claim made about Allah.",
+            "bn": "কুরতুবীর কাছে এটি আল্লাহর বিরুদ্ধে বলা মিথ্যা। তাঁর ভাষায়, তাঁকে ছাড়া অন্য ইলাহ গ্রহণ করে তোমরা মহাপরাক্রমশালী ও মহিমাময় আল্লাহর বিরুদ্ধে মিথ্যা বলছ, এর বেশি কিছু নয়। সা'দী আরও এক ধাপ এগোন। তিনি বলেন, হূদ (আঃ) তাদের জানিয়েছিলেন যে অন্যের ইবাদত করে আর সেটাকে জায়েয মনে করে তারা আল্লাহর নামে মিথ্যা রচনা করেছে। তাঁর পাঠে অভিযোগ দুটি জিনিসকে ধরে: কাজটা, আর কাজটার জন্য নিজেদের দেওয়া অনুমতি। এই অনুমতিও আসলে আল্লাহ সম্পর্কে একটি দাবি।"
+          },
+          {
+            "en": "Ibn Kathir places the invention in the objects. Hud (AS), he writes, commanded them to worship Allah alone with no partner and forbade them the idols that they had fabricated and for which they had invented the names of gods. Ma'arif al-Qur'an sums up the first of Hud's principles in the same direction: taking anyone or anything besides Allah as worthy of worship is nothing but a lie and a fabrication. The Qur'an has Hud press the point about names at 7:71, asking whether they dispute with him over names they and their fathers had named.",
+            "bn": "ইবন কাসীর বানানোটা দেখেন বস্তুগুলোর মধ্যে। তিনি লেখেন, হূদ (আঃ) তাদের আদেশ দিয়েছিলেন শরীকহীন এক আল্লাহর ইবাদত করতে, আর নিষেধ করেছিলেন সেই মূর্তিগুলো থেকে, যেগুলো তারা নিজেরাই গড়েছিল আর যেগুলোর জন্য দেবতার নাম বানিয়ে নিয়েছিল। মাআরিফুল কুরআন হূদ (আঃ)-এর প্রথম মূলনীতির সারকথাও বলে একই সুরে: আল্লাহ ছাড়া কাউকে বা কোনো কিছুকে ইবাদতের যোগ্য ধরা মিথ্যা আর মনগড়া ছাড়া কিছু নয়। নামের এই প্রসঙ্গ কুরআনে হূদ (আঃ) আরও জোর দিয়ে তোলেন ৭:৭১ আয়াতে। সেখানে তিনি জিজ্ঞেস করেন, তোমরা আর তোমাদের বাপ-দাদারা যেসব নাম রেখেছ, সেগুলো নিয়ে কি আমার সঙ্গে তর্ক করছ?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Follows the Verdict",
+          "bn": "রায়ের পরে যা আসে"
+        },
+        "p": [
+          {
+            "en": "The verdict is not the end of the speech. 11:51 follows at once: O my people, I do not ask you for any reward for it; my reward is only from the One who created me; then will you not reason? Ma'arif al-Qur'an reads 11:50 to 11:52 as three principles of Hud's call, the second being his messengership. He asked them for no payment and gained nothing material from them, the commentary observes, so why would he take such trouble unless he truly believed it to be the command of Allah?",
+            "bn": "রায় দিয়েই কথা শেষ হয়নি। সঙ্গে সঙ্গে আসে ১১:৫১: হে আমার কওম, এর বিনিময়ে আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না। আমার পারিশ্রমিক একমাত্র তাঁর কাছে, যিনি আমাকে সৃষ্টি করেছেন। তবু কি তোমরা বুঝবে না? মাআরিফুল কুরআন ১১:৫০ থেকে ১১:৫২ আয়াতকে পড়ে হূদ (আঃ)-এর দাওয়াতের তিনটি মূলনীতি হিসেবে, যার দ্বিতীয়টি তাঁর রিসালাত। মাআরিফের পর্যবেক্ষণ: তিনি তাদের কাছে কোনো বিনিময় চাননি, তাদের কাছ থেকে দুনিয়ার কোনো লাভও পাননি। এটা যদি সত্যিই আল্লাহর হুকুম বলে তাঁর বিশ্বাস না থাকত, তবে কেন এত কষ্ট করবেন?"
+          },
+          {
+            "en": "The rest is pointed to here, not retold. 11:52 adds forgiveness, repentance and the promise of rain; 11:53 brings their reply that he had brought them no clear proof and that they would not leave their gods on his word; and 11:54 has Hud (AS) call Allah and them to witness that he is free of what they associate with Him. The word muftarun in our verse already names what he will declare himself free of there. The charge of invention comes first, and the disavowal only after they have refused it.",
+            "bn": "বাকিটুকু এখানে শুধু দেখিয়ে দেওয়া হলো, আবার বলা হলো না। ১১:৫২ আয়াতে আসে ইস্তিগফার, তওবা আর বৃষ্টির প্রতিশ্রুতি। ১১:৫৩ আয়াতে তাদের জবাব: তুমি আমাদের কাছে কোনো স্পষ্ট প্রমাণ আনোনি, তোমার কথায় আমরা আমাদের দেবতাদের ছাড়ব না। আর ১১:৫৪ আয়াতে হূদ (আঃ) আল্লাহকে সাক্ষী রাখেন, তাদেরও সাক্ষী হতে বলেন যে তারা যাকে শরীক করে, তার সঙ্গে তাঁর কোনো সম্পর্ক নেই। সেখানে তিনি যা থেকে নিজেকে মুক্ত ঘোষণা করবেন, আমাদের আয়াতের মুফতারূন শব্দটি আগেই তার নাম দিয়ে রেখেছে। বানোয়াট বলার অভিযোগ আসে আগে, সম্পর্কচ্ছেদের ঘোষণা আসে তারা তা প্রত্যাখ্যান করার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Given, Then Obeyed",
+          "bn": "নিজের দেওয়া নামের আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "This verse describes one prophet speaking to one people, and that people is long gone. The word inventors is his verdict on Ad and their idols, recorded by the Qur'an; it licenses nothing against any living person or community, and gives no reader the right to pin it on a neighbour or a nation today. Hud (AS) said it to his own kin, after the call and its reason, and followed it with an offer that cost them nothing. Whoever borrows the verdict without the brotherhood has borrowed the wrong half.",
+            "bn": "আয়াতটি একজন নবীর একটি জাতিকে বলা কথার বর্ণনা দেয়, আর সেই জাতি বহু আগেই বিলীন। মিথ্যা রচনাকারী কথাটি আদ আর তাদের মূর্তি নিয়ে হূদ (আঃ)-এর রায়, কুরআন তা লিপিবদ্ধ করেছে মাত্র। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রতিবেশী বা কোনো জাতির গায়ে এ তকমা লাগানোর অধিকারও কোনো পাঠককে দেয় না। হূদ (আঃ) কথাটা বলেছিলেন নিজের আপনজনদের, আহ্বান আর তার কারণ জানানোর পরে। তারপর এমন প্রস্তাব দিয়েছিলেন যাতে তাদের কোনো খরচ নেই। ভ্রাতৃত্ব বাদ দিয়ে যে শুধু রায়টুকু ধার করে, সে ভুল অর্ধেকটা ধার করল।"
+          },
+          {
+            "en": "What the verse can do is turn the question inward. Ibn Kathir's reading points at names: the idols carried titles their makers gave them. Most of what pulls at a person today is not carved from stone, yet it can be named the same way: the approval I cannot do without, the income I call security, the habit I call necessary. Each began as something I described and can end as something I serve. Hud's three steps give the test. Worship Allah; there is no other; and whatever else has been raised to that place was invented by someone.",
+            "bn": "আয়াতটি যা পারে, তা হলো প্রশ্নটা নিজের দিকে ফিরিয়ে দেওয়া। ইবন কাসীরের ব্যাখ্যা নামের দিকে ইশারা করে: মূর্তিগুলোর উপাধি দিয়েছিল তাদের নির্মাতারাই। আজ মানুষকে যা টানে, তার বেশিরভাগ পাথরে খোদাই করা নয়। তবু একইভাবে নাম দেওয়া যায়। যে প্রশংসা ছাড়া চলতে পারি না, যে আয়কে নিরাপত্তা বলি, যে অভ্যাসকে বলি জরুরি। প্রতিটির শুরু আমার দেওয়া একটি বর্ণনা দিয়ে, আর শেষ হতে পারে তার সেবায়। হূদ (আঃ)-এর তিনটি ধাপই পরীক্ষা। আল্লাহর ইবাদত করো। তিনি ছাড়া আর কেউ নেই। আর সেই জায়গায় অন্য যাকেই তোলা হয়েছে, তা কারও না কারও বানানো।"
+          }
+        ]
+      }
+    ]
+  },
   "11:52": {
     "sections": [
       {

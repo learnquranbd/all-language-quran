@@ -45437,6 +45437,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call the people you love toward safety while the door is open, and call them tenderly. The outcome is Allah's alone, who decides whom He saves.",
     "lessonBn": "দরজা খোলা থাকতেই প্রিয় মানুষদের নিরাপদ পথের দিকে ডাকুন, আর দরদ দিয়ে ডাকুন। ফল কেবল আল্লাহর হাতে, কাকে বাঁচাবেন তা তিনিই ঠিক করেন।"
+  },
+  "11:50": {
+    "reflectionEn": "Hud (AS) stands before his own people, the strongest nation of their day, and says three things. Worship Allah. You have no god besides Him. And then the sentence that stings: you are nothing but inventors. The commentators read it plainly. Their gods were carved by their own hands and named by their own mouths, and the lie lay in serving what they had made. He said it to kin, not to strangers, and in the very next breath he asked them for no wage. Ad are long gone, so the question is not about them. It is about me. What have I named, given weight to, and then begun to obey, that was never more than a name?",
+    "reflectionBn": "হূদ (আঃ) দাঁড়িয়ে আছেন নিজের জাতির সামনে। সে যুগে তাদের মতো শক্তিধর জাতি আর ছিল না। তিনি তিনটি কথা বলেন। আল্লাহর ইবাদত করো। তিনি ছাড়া তোমাদের কোনো ইলাহ নেই। তারপর সেই কঠিন বাক্য: তোমরা তো শুধু মিথ্যা বানিয়ে চলেছ। তাফসীরকারেরা কথাটা ঘুরিয়ে পড়েন না। তাদের দেবতা তারা নিজের হাতে খোদাই করেছিল, নাম দিয়েছিল নিজের মুখে। মিথ্যাটা ছিল নিজের বানানো জিনিসের সেবায়। কথাটা তিনি বলেছিলেন আপনজনকে, অচেনা কাউকে নয়। আর পরের আয়াতেই জানিয়ে দেন, এর জন্য কোনো পারিশ্রমিক তিনি চান না। আদ জাতি বহু আগেই বিলীন, তাই প্রশ্নটা তাদের নিয়ে নয়, আমাকে নিয়ে। কোন জিনিসকে আমি নিজেই নাম দিয়েছি, ওজন দিয়েছি, তারপর তার হুকুম মানতে শুরু করেছি, অথচ সেটা একটা নামের বেশি কিছু ছিল না?",
+    "pointsEn": [
+      "What in my life did I first call important and now cannot imagine refusing, though I am the one who gave it that weight?",
+      "Which of my hopes or fears rests on something for which Allah never sent down any authority?",
+      "If someone called one of my habits an invention, would I examine it, or defend it because my elders did the same?",
+      "When I tell my own family a hard truth, do I want something back from them, even if it is only their approval?",
+      "Where do I treat strength, money or numbers as if they could stand in for the One who gave them?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জিনিসকে আমি প্রথমে নিজেই জরুরি বলেছিলাম, আর এখন তাকে না বলার কথা ভাবতেই পারি না, অথচ ওই ওজনটা আমারই দেওয়া?",
+      "আমার কোন আশা বা কোন ভয় এমন কিছুর উপর দাঁড়িয়ে আছে, যার পক্ষে আল্লাহ কোনো প্রমাণ নাযিল করেননি?",
+      "কেউ যদি আমার কোনো অভ্যাসকে বানানো জিনিস বলে, আমি কি সেটা যাচাই করে দেখব, নাকি মুরুব্বিরাও এমন করতেন বলে তার পক্ষ নেব?",
+      "নিজের পরিবারকে কোনো কঠিন সত্য বলার সময় আমি কি বিনিময়ে কিছু চাই, অন্তত তাদের বাহবাটুকু?",
+      "শক্তি, টাকা বা লোকবলকে আমি কোথায় এমনভাবে দেখি, যেন এগুলোই দাতার জায়গা নিতে পারে?"
+    ],
+    "lessonEn": "A god that people make and name is a fiction, however strong its worshippers. Serve the One who has no rival, and question whatever you have named and then begun to obey.",
+    "lessonBn": "মানুষের বানানো আর নাম দেওয়া উপাস্য একটা বানোয়াট জিনিস, তার পূজারিরা যত শক্তিশালীই হোক। যাঁর কোনো শরীক নেই, ইবাদত তাঁরই করুন, আর নিজের দেওয়া যে নামের হুকুম মানতে শুরু করেছেন, তাকে প্রশ্ন করুন।"
   }
 };
 
