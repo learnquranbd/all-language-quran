@@ -46337,6 +46337,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah every day for firmness, and live by la ilaha illa llah now, so that the word holds you at death and in the grave.",
     "lessonBn": "প্রতিদিন আল্লাহর কাছে দৃঢ়তা চান, আর এখনই লা ইলাহা ইল্লাল্লাহর ওপর জীবন গড়ুন, যাতে মৃত্যুর সময় ও কবরে এ বাণী আপনাকে ধরে রাখে।"
+  },
+  "15:3": {
+    "reflectionEn": "Leave them to eat, to enjoy themselves and to be kept busy by hope. On the surface it sounds like permission. It is the opposite. The leave is a warning, and the verse closes on a short sentence that changes everything before it: they are going to know. What fills the space in between is no strange sin. It is eating, enjoying and hoping, the ordinary stuff of a day. Eating is not the fault, and neither is planning for tomorrow. The fault is hope stretched so far ahead that death and the return to Allah drop out of view, while turning back to Him waits for a later that may never come. So the verse asks me plainly: what is my hope keeping me from today?",
+    "reflectionBn": "ওদের ছেড়ে দাও, ওরা খেতে থাকুক, ভোগ করতে থাকুক, আর আশা ওদের ব্যস্ত রাখুক। শুনতে অনুমতির মতো লাগে, আসলে উল্টো। এই ছাড় এক সতর্কবাণী। আয়াতটি শেষ হয় ছোট্ট একটি বাক্যে, যা আগের সব কথার রং বদলে দেয়: শীঘ্রই ওরা জানতে পারবে। মাঝখানে যা আছে, তা কোনো অদ্ভুত গুনাহ নয়। খাওয়া, উপভোগ আর আশা, প্রতিদিনের সাধারণ জীবন। খাওয়ায় দোষ নেই, আগামীকালের পরিকল্পনাতেও নেই। দোষ সেই আশায়, যা এত দূর পর্যন্ত লম্বা হয় যে মৃত্যু আর আল্লাহর কাছে ফেরার কথা চোখের আড়ালে চলে যায়। তাঁর দিকে ফেরা তখন পড়ে থাকে এমন এক 'পরে'র অপেক্ষায়, যা হয়তো কখনো আসবে না। তাই আয়াতটি আমাকে সোজা প্রশ্ন করে: আজ আমার আশা আমাকে কোন কাজ থেকে দূরে রাখছে?",
+    "pointsEn": [
+      "What have I been meaning to turn back to Allah about, and what hope keeps telling me there is still time for it?",
+      "If my eating, earning and planning were all I had to show for this week, would anything in them point beyond this world?",
+      "Which of my plans quietly assumes that I will still be here to finish it?",
+      "When I see someone enjoying the world with no thought of Allah, do I envy them, or remember how this verse ends?",
+      "What is one good deed I keep moving to later, and what would it take to do it today?"
+    ],
+    "pointsBn": [
+      "কোন বিষয়ে আমি অনেক দিন ধরে আল্লাহর দিকে ফিরব ভাবছি, আর কোন আশা আমাকে বারবার বলছে, এখনো সময় আছে?",
+      "এ সপ্তাহে আমার খাওয়া, রোজগার আর পরিকল্পনাই যদি আমার একমাত্র হিসাব হয়, তার কোনোটা কি দুনিয়ার বাইরে কিছুর দিকে ইশারা করে?",
+      "আমার কোন পরিকল্পনা চুপচাপ ধরে নিয়েছে যে সেটা শেষ করা পর্যন্ত আমি বেঁচে থাকব?",
+      "কাউকে আল্লাহকে ভুলে দুনিয়া ভোগ করতে দেখলে আমি কি তাকে ঈর্ষা করি, নাকি মনে করি এ আয়াত কীভাবে শেষ হয়েছে?",
+      "কোন নেক আমলটা আমি বারবার 'পরে' বলে সরিয়ে রাখি, আর আজই সেটা করতে হলে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Eat, earn and plan, but never let long hope push death and the return to Allah out of view; turn back to Him today, not someday.",
+    "lessonBn": "খান, রোজগার করুন, পরিকল্পনাও করুন, কিন্তু লম্বা আশাকে মৃত্যু আর আল্লাহর কাছে ফেরার কথা আড়াল করতে দেবেন না; তাঁর দিকে ফিরুন আজই, কোনো একদিন নয়।"
   }
 };
 

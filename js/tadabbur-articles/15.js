@@ -155,6 +155,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Verbs, One Warning",
+          "bn": "পাঁচ ক্রিয়া, এক সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "Dharhum ya'kulu wa-yatamatta'u wa-yulhihimu al-amalu fa-sawfa ya'lamun: leave them to eat and enjoy themselves and be diverted by hope, for they are going to know. The Arabic has seven words, five of them verbs. The first is a command, dhar, leave. Three describe what the deniers are left to do: eat, take their enjoyment, be kept busy by hope. The last looks ahead to what they will come to know. All they do sits between a command and a warning.",
+            "bn": "যারহুম ইয়া'কুলু ওয়া ইয়াতামাত্তাউ ওয়া ইউলহিহিমুল আমালু ফাসাওফা ইয়া'লামূন: ওদের ছেড়ে দাও, ওরা খেতে থাকুক, ভোগ করতে থাকুক, আর আশা ওদের ভুলিয়ে রাখুক; শীঘ্রই ওরা জানতে পারবে। আরবিতে আয়াতটি সাতটি শব্দের, তার পাঁচটিই ক্রিয়া। প্রথমটি আদেশ: যার, ছেড়ে দাও। পরের তিনটি বলে ওদের কী করতে ছেড়ে দেওয়া হলো: খাওয়া, ভোগ করা, আশায় ব্যস্ত থাকা। শেষটি তাকায় সামনের দিকে, ওরা কী জানতে পারবে তার দিকে। ওদের সব কাজ তাই আটকে আছে একটি আদেশ আর একটি সতর্কবাণীর মাঝখানে।"
+          },
+          {
+            "en": "At-Tabari names the one addressed: Allah tells His Prophet Muhammad ﷺ, leave, O Muhammad, these idolaters to eat in this world what they eat. Al-Baghawi reads dharhum the same way, and the Muyassar opens with leave, O Messenger, the disbelievers. The verse follows 15:2, where those who disbelieve will wish they had been Muslims; the reports Ibn Kathir gives on that wish belong to that verse. 15:3 turns from the later wish to the life being lived now.",
+            "bn": "কাকে বলা হচ্ছে, তাবারী তা স্পষ্ট করে দেন। আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন: হে মুহাম্মাদ, এই মুশরিকদের ছেড়ে দিন, দুনিয়ায় তারা যা খায় খেতে থাকুক। বাগাভীও যারহুম পড়েন একইভাবে, আর মুয়াসসার শুরু করে এভাবে: হে রাসূল, কাফিরদের ছেড়ে দিন। আয়াতটি আসে ১৫:২-এর পরে, যেখানে কাফিররা আফসোস করবে, হায়, যদি মুসলিম হতাম! সেই আফসোস নিয়ে ইবন কাসীর যেসব বর্ণনা আনেন, সেগুলো ওই আয়াতেরই বিষয়। ১৫:৩ পরের সেই আফসোস থেকে চোখ ফেরায় এখনকার জীবনের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Leave Hemmed by Threats",
+          "bn": "দুই হুমকির মাঝে ছাড়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the opening words as a stern threat to them and a certain warning, tahdidun lahum shadidun wa-wa'idun akid. He sets two verses beside it that speak in the same pattern. 14:30: say, enjoy yourselves, for your destination is the Fire. 77:46: eat and enjoy yourselves a little; indeed you are criminals. In both, the command to enjoy is no gift. It is said to people whose end has already been named, and the enjoyment becomes the short space left before it.",
+            "bn": "ইবন কাসীর শুরুর কথাগুলোকে পড়েন ওদের প্রতি কঠিন হুমকি আর নিশ্চিত সতর্কবাণী হিসেবে: তাহদীদুন লাহুম শাদীদ, ওয়া ওয়াঈদুন আকীদ। পাশে তিনি রাখেন একই ধাঁচের দুটি আয়াত। ১৪:৩০: বলুন, ভোগ করে নাও, তোমাদের শেষ ঠিকানা তো আগুন। ৭৭:৪৬: খাও আর অল্প কিছুদিন ভোগ করে নাও, তোমরা তো অপরাধী। দুই জায়গাতেই ভোগের আদেশ কোনো উপহার নয়। যাদের পরিণাম আগেই জানিয়ে দেওয়া হয়েছে, কথাটা বলা হচ্ছে তাদের, আর ভোগ হয়ে দাঁড়ায় সেই পরিণামের আগের সামান্য সময়টুকু।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same reading in two words, tahdidun lahum, a threat to them, and al-Baghawi closes his gloss with: this is a threat and a warning. Al-Baghawi then reports from some of the people of knowledge a sharper reading. Dharhum is a threat, and fa-sawfa ya'lamun is another threat; so when can life be pleasant between two threats? fa-mata yahna'u al-'ayshu bayna tahdidayn. On that reading the verse opens and closes on a warning, and the eating and enjoyment sit pressed between the two.",
+            "bn": "কুরতুবী একই কথা বলেন দুই শব্দে: তাহদীদুন লাহুম, ওদের প্রতি হুমকি। বাগাভীও তাঁর ব্যাখ্যা শেষ করেন এই বলে: এটা হুমকি ও সতর্কবাণী। এরপর বাগাভী কয়েকজন আলিমের আরও তীক্ষ্ণ এক পাঠ উদ্ধৃত করেন। যারহুম এক হুমকি, ফাসাওফা ইয়া'লামূন আরেক হুমকি। দুই হুমকির মাঝখানে জীবন সুখের হয় কবে? ফা-মাতা ইয়াহনাউল আইশু বাইনা তাহদীদাইন। এ পাঠ অনুযায়ী আয়াতের শুরুও সতর্কবাণী, শেষও সতর্কবাণী। খাওয়া আর ভোগ চাপা পড়ে আছে দুটোর মাঝখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Busy Away From What",
+          "bn": "কী থেকে ভুলিয়ে রাখে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi starts with the word. One says alhahu 'an kadha, meaning it kept him busy away from a thing, shaghalahu. Al-Baghawi glosses yulhihim with the same verb, yashghaluhum, it occupies them. The verb carries its own preposition, 'an, away from. Hope in this verse is not described as a pleasure in itself. It is named by what it pulls people away from, and the commentators each say what that is.",
+            "bn": "কুরতুবী শুরু করেন শব্দটি দিয়ে। আরবিতে বলা হয় আলহাহু আন কাযা, অর্থাৎ অমুক জিনিস তাকে ওই কাজ থেকে ব্যস্ত করে রাখল, শাগালাহু। বাগাভীও ইউলহিহিম-এর অর্থ দেন একই ক্রিয়া দিয়ে: ইয়াশগালুহুম, ওদের ব্যস্ত রাখে। ক্রিয়াটির সঙ্গেই আছে 'আন', মানে কোনো কিছু থেকে দূরে। এখানে আশাকে নিছক এক আনন্দ হিসেবে দেখানো হয়নি। তার পরিচয় সে মানুষকে কী থেকে টেনে সরায়। আর সেটা কী, তাফসীরকারেরা প্রত্যেকে নিজের ভাষায় বলেছেন।"
+          },
+          {
+            "en": "Ibn Kathir: from repentance and turning back, 'an al-tawbati wal-inaba. At-Tabari: from taking their share of obedience to Allah in this world, and from provisioning themselves out of it for their return with what brings them near their Lord. Al-Baghawi: from taking their share of faith and obedience. Al-Qurtubi and the Muyassar: from obedience to Allah. As-Sa'di: from the Hereafter. The words differ, but all of them point the same way: towards Allah and the life to come.",
+            "bn": "ইবন কাসীরের মতে, তওবা আর আল্লাহর দিকে ফেরা থেকে: আনিত তাওবাতি ওয়াল ইনাবা। তাবারীর মতে, দুনিয়াতে আল্লাহর আনুগত্যে নিজেদের ভাগ নেওয়া থেকে, আর এখান থেকে আখিরাতের পাথেয় জোগাড় করা থেকে, যা তাদের রবের কাছে নিয়ে যেত। বাগাভীর মতে, ঈমান ও আনুগত্যে নিজেদের ভাগ নেওয়া থেকে। কুরতুবী আর মুয়াসসারের মতে, আল্লাহর আনুগত্য থেকে। সা'দীর মতে, আখিরাত থেকে। ভাষা আলাদা, কিন্তু সবাই একই দিকে ইশারা করেন: আল্লাহ আর পরকালের জীবনের দিকে।"
+          },
+          {
+            "en": "Two of them also say what the hope itself is. The Muyassar renders al-amal as greed for this world, al-tama'u fiha, which keeps them from obeying Allah. As-Sa'di explains it as the hope of staying on: yu'ammiluna al-baqa'a fi al-dunya, they hope to remain in the world, and that keeps them from the Hereafter. Both place the hope on this side of death. It looks only at more time here, which leaves it no room for the return.",
+            "bn": "দুজন আবার আশাটা আসলে কী, তাও বলেন। মুয়াসসার আল-আমাল-এর অর্থ করে দুনিয়ার লোভ, আত-তামাউ ফীহা, যা ওদের আল্লাহর আনুগত্য থেকে সরিয়ে রাখে। সা'দী ব্যাখ্যা করেন টিকে থাকার আশা হিসেবে: ইউআম্মিলূনাল বাকাআ ফিদ দুনইয়া, ওরা দুনিয়ায় থেকে যাওয়ার আশা করে, আর সেই আশা ওদের আখিরাত ভুলিয়ে রাখে। দুজনের কাছেই এ আশা মৃত্যুর এপারের জিনিস। তার চোখ শুধু এখানে আরও সময়ের দিকে, তাই ফেরার কথা ভাবার জায়গা তাতে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Knowing Arrives",
+          "bn": "জানার দিন যখন আসে"
+        },
+        "p": [
+          {
+            "en": "Fa-sawfa ya'lamun, they are going to know, leaves its object unsaid, and the commentators supply it. Ibn Kathir: they will know the outcome of their affair, 'aqibata amrihim. At-Tabari draws the scene in full. Tomorrow, when they come to Him, having perished in their disbelief and their shirk, and when they see Allah's punishment with their own eyes, they will know that in all the pleasures and appetites they enjoyed they had been in loss and ruin, fi khasarin wa-tabab.",
+            "bn": "ফাসাওফা ইয়া'লামূন, শীঘ্রই ওরা জানতে পারবে। কী জানবে, আয়াত তা বলে না, তাফসীরকারেরা বলে দেন। ইবন কাসীর বলেন, ওরা জানবে নিজেদের ব্যাপারের পরিণাম, আকিবাতা আমরিহিম। তাবারী পুরো দৃশ্যটা আঁকেন। আগামীকাল যখন ওরা তাঁর কাছে পৌঁছবে, কুফর আর শিরকের উপর মারা যাওয়ার পর, যখন নিজের চোখে আল্লাহর আযাব দেখবে, তখন জানবে, যত স্বাদ আর কামনা ওরা ভোগ করেছিল, তার পুরোটা জুড়েই ওরা ছিল ক্ষতি আর ধ্বংসের মধ্যে: ফী খাসারিন ওয়া তাবাব।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi put it in nearly the same words: when they come to the Resurrection, al-Qurtubi says when they see it, and taste the evil result of what they did, wa-dhaqu wabala ma sana'u. The Muyassar widens the horizon: they will know the losing outcome of their affair in this world and the Hereafter, fi al-dunya wal-akhira. So at-Tabari, al-Baghawi and al-Qurtubi place the knowing at the Resurrection and the punishment, while the Muyassar has it reach into this life as well.",
+            "bn": "বাগাভী আর কুরতুবী প্রায় একই ভাষায় বলেন: যখন ওরা কিয়ামতে পৌঁছবে, কুরতুবীর ভাষায় যখন কিয়ামত দেখবে, আর নিজেদের কাজের মন্দ ফল চেখে দেখবে, ওয়া যাকূ ওয়াবালা মা সানাউ। মুয়াসসার দিগন্তটা আরও বড় করে: ওরা জানবে নিজেদের ব্যাপারের ক্ষতিকর পরিণাম, দুনিয়াতে ও আখিরাতে, ফিদ দুনইয়া ওয়াল আখিরা। তাহলে তাবারী, বাগাভী ও কুরতুবীর কাছে এই জানা আসে কিয়ামতে, আযাবের মুখোমুখি হয়ে। আর মুয়াসসারের কাছে তা এ জীবনেও পৌঁছে যায়।"
+          },
+          {
+            "en": "As-Sa'di names what they will know rather than when: that what they were upon was false, and that their deeds went for nothing, a loss against them. He adds a caution of his own. Let them not be deceived by Allah's respite, wa-la yaghtarru bi-imhali Allah, for this is His way among the nations, fa-inna hadhihi sunnatuhu fi al-umam. The next verse, 15:4, takes up the towns and their term, and that point belongs to its own page.",
+            "bn": "সা'দী বলেন কখন নয়, বরং ওরা কী জানবে: যে পথে ওরা ছিল তা বাতিল, আর ওদের আমল বৃথা গেছে, উল্টো ওদেরই ক্ষতির কারণ হয়েছে। সঙ্গে তিনি নিজের একটি সাবধানবাণী জুড়ে দেন। আল্লাহর দেওয়া অবকাশ দেখে ওরা যেন ধোঁকা না খায়, ওয়া লা ইয়াগতাররূ বি-ইমহালিল্লাহ। কারণ জাতিগুলোর ব্যাপারে এটাই তাঁর নিয়ম, ফা-ইন্না হাযিহি সুন্নাতুহু ফিল উমাম। পরের আয়াত ১৫:৪ জনপদগুলো আর তাদের নির্ধারিত সময়ের কথা বলে। সে আলোচনা ওই আয়াতের পাতাতেই থাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Chronic Ailment of Hearts",
+          "bn": "হৃদয়ের পুরোনো এক রোগ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives his second issue wholly to long hope, tul al-amal. He opens it with a narration relayed from the Musnad of al-Bazzar, through Anas, on long hope, which he leaves ungraded, and with a saying on the first and last of this Umma that he introduces only with it is narrated. Both are only mentioned here; no tafsir consulted attaches a sound hadith to this verse. His own words carry the weight. Long hope, he writes, is a stubborn ailment and a chronic sickness, da'un 'udalun wa-maradun muzmin: once it takes hold of the heart, no remedy succeeds and the physicians despair of its cure.",
+            "bn": "কুরতুবী তাঁর আলোচনার দ্বিতীয় ভাগটা পুরোপুরি দেন দীর্ঘ আশাকে, তূলুল আমাল। শুরুতে তিনি মুসনাদে বাযযার থেকে আনাস (রাঃ)-এর সূত্রে দীর্ঘ আশা বিষয়ে একটি বর্ণনা আনেন, কোনো মান উল্লেখ না করে। আরেকটি কথা আনেন এই উম্মতের প্রথম ও শেষ প্রজন্ম সম্পর্কে, শুধু 'বর্ণিত আছে' বলে। এখানে দুটোর কেবল উল্লেখই থাকল। এ আয়াতের জন্য দেখা কোনো তাফসীর আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। আসল ভার বহন করে কুরতুবীর নিজের কথা। দীর্ঘ আশা, তিনি লেখেন, এক কঠিন ব্যাধি, পুরোনো রোগ: দাউন উদাল, ওয়া মারাদুন মুযমিন। একবার হৃদয়ে জেঁকে বসলে কোনো ওষুধ কাজে আসে না, চিকিৎসকেরা তার সেরে ওঠার আশা ছেড়ে দেন।"
+          },
+          {
+            "en": "Then he defines it. The reality of hope, haqiqat al-amal, is greed for the world and being bent over it, love of it, and turning away from the Hereafter, al-i'radu 'an al-akhira. The definition matters. It does not make every wish for tomorrow a fault. It names a posture: a person bent over the world, holding it close, with his back to what comes after. That is the hope the verse says will divert the deniers, and the same posture can settle on anyone.",
+            "bn": "এরপর তিনি সংজ্ঞা দেন। আশার আসল রূপ, হাকীকাতুল আমাল, হলো দুনিয়ার লোভ, তার উপর ঝুঁকে পড়া, তাকে ভালোবাসা, আর আখিরাত থেকে মুখ ফিরিয়ে নেওয়া: আল-ই'রাদু আনিল আখিরা। সংজ্ঞাটা গুরুত্বপূর্ণ। আগামীকাল নিয়ে প্রতিটি ইচ্ছাকে এটি দোষী বানায় না। এটি একটি ভঙ্গির নাম দেয়। মানুষটি দুনিয়ার উপর ঝুঁকে আছে, তাকে আঁকড়ে ধরে আছে, আর পরে যা আসবে তার দিকে পিঠ ফিরিয়ে রেখেছে। আয়াত বলছে, এই আশাই কাফিরদের ভুলিয়ে রাখবে। আর এই ভঙ্গি যে কারও উপর চেপে বসতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Legacy for Two Dirhams",
+          "bn": "দুই দিরহামে উত্তরাধিকার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then brings a report, introduced with it is reported, about Abu d-Darda', and Ma'arif al-Qur'an repeats it. He stood on the steps of the mosque of Damascus and said: people of Damascus, will you not listen to a brother of yours who wishes you well? Those before you used to gather much, build high and hope far, yajma'una kathiran wa-yabnuna mashidan wa-ya'muluna ba'ida. Then their gathering became waste, their building became graves, and their hope became a delusion, wa-amaluhum ghurura.",
+            "bn": "এরপর কুরতুবী 'বর্ণিত আছে' বলে আবুদ দারদা (রাঃ) সম্পর্কে একটি বর্ণনা আনেন, মাআরিফুল কুরআনও তা উল্লেখ করেছে। দামেস্কের মসজিদের সিঁড়িতে দাঁড়িয়ে তিনি বলেছিলেন: হে দামেস্কবাসী, তোমাদের এক হিতাকাঙ্ক্ষী ভাইয়ের কথা কি শুনবে না? তোমাদের আগের লোকেরা প্রচুর জমাত, উঁচু দালান বানাত, আর বহু দূরের আশা করত। তারপর তাদের জমানো সম্পদ বরবাদ হলো, দালান হলো কবর, আর আশা হলো ধোঁকা: ওয়া আমালুহুম গুরূরা।"
+          },
+          {
+            "en": "Then he named a people. Here are 'Ad, who filled the land with people and wealth, with horses and men. So who will buy their legacy from me today for two dirhams? All that the hope rested on, the numbers, the riches, the cavalry, is now worth less than a small coin. As reported, his words do not condemn wealth as such. They point at where wealth held with far hope ended, and leave the hearers to draw the lesson.",
+            "bn": "তারপর তিনি একটি জাতির নাম নেন। এই যে আদ জাতি, যারা দেশ ভরে ফেলেছিল লোকজন আর ধনসম্পদে, ঘোড়া আর যোদ্ধায়। আজ দুই দিরহামে তাদের রেখে যাওয়া সম্পত্তি আমার কাছ থেকে কে কিনবে? যে জনবল, যে সম্পদ, যে ঘোড়সওয়ার বাহিনীর উপর সেই আশা দাঁড়িয়ে ছিল, আজ তার দাম সামান্য মুদ্রার চেয়েও কম। বর্ণনা অনুযায়ী তাঁর কথায় সম্পদের ঢালাও নিন্দা নেই। দূরের আশা নিয়ে আঁকড়ে রাখা সম্পদ শেষে কোথায় গিয়ে ঠেকে, তিনি শুধু সেটা দেখিয়ে দেন। শিক্ষাটা শ্রোতারা নিজেরাই নিয়ে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi also records a line from al-Hasan: ma atala 'abdun al-amala illa asa'a al-'amal, no servant ever lengthened his hope without worsening his deeds. In Arabic, amal and 'amal, hope and deed, differ by a single letter. Al-Qurtubi agrees and explains why. Hope makes a person lazy about deeds, breeds slackness and delay, and leads to distraction and holding back; it clings to the earth and leans towards desire. Short hope, by contrast, spurs a person to act, to be prompt and to race ahead.",
+            "bn": "কুরতুবী হাসানের একটি কথাও উল্লেখ করেন: মা আতালা আবদুনিল আমালা ইল্লা আসাআল আমাল। কোনো বান্দা তার আশা লম্বা করেনি, যার আমল তাতে খারাপ হয়নি। আরবিতে আমাল (আশা) আর 'আমাল (কাজ), দুই শব্দের তফাত মাত্র একটি বর্ণের। কুরতুবী কথাটা সমর্থন করে কারণও বলেন। আশা মানুষকে আমলে অলস করে, ঢিলেমি আর গড়িমসি এনে দেয়, অন্য কাজে ব্যস্ততা আর পিছিয়ে থাকার দিকে ঠেলে দেয়। সে মাটি আঁকড়ে ধরে, ঝোঁকে প্রবৃত্তির দিকে। উল্টো দিকে ছোট আশা মানুষকে আমলের দিকে তাড়া দেয়, দ্রুত করতে আর আগে পৌঁছতে উৎসাহ দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plans That Remember Death",
+          "bn": "মৃত্যু মনে রেখে পরিকল্পনা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws the line that keeps this verse from being misread. What it describes, it says, is making eating and drinking the real aim of life, staying glued to long-drawn material plans, and becoming wholly heedless of death. A believer eats and drinks too, sees to his livelihood as far as he needs, and makes plans for his work and business. What he does not do is make them while forgetting death and ignoring the Hereafter; so he checks whether each thing is lawful or forbidden.",
+            "bn": "মাআরিফুল কুরআন এমন একটি সীমারেখা টানে, যা এ আয়াতকে ভুল বোঝা থেকে বাঁচায়। আয়াত যা বর্ণনা করছে, তার ভাষায়, তা হলো খাওয়াদাওয়াকেই জীবনের আসল লক্ষ্য বানানো, দুনিয়াবি লম্বা পরিকল্পনায় ডুবে থাকা, আর মৃত্যুকে পুরোপুরি ভুলে যাওয়া। মুমিনও খায়, পান করে, প্রয়োজন মতো রুজির ব্যবস্থা করে, কাজকর্ম আর ব্যবসার পরিকল্পনাও করে। পার্থক্য হলো, সে এসব করে মৃত্যুকে ভুলে বা আখিরাতকে অবহেলা করে নয়। তাই প্রতিটি কাজে সে দেখে নেয়, কোনটা হালাল আর কোনটা হারাম।"
+          },
+          {
+            "en": "Ma'arif adds that plans made for religious aims, or to guard the future interests of a people or a country, are not meant here, because that is itself a form of concern for the Hereafter. The commentators fault the hope for what it pulls people away from. A plan made with death in view is not the hope the verse describes; a plan that quietly assumes there will always be more time is. Sahih al-Bukhari (6417, Dar-us-Salam numbering) draws that hope, as a general teaching no tafsir here ties to this verse:",
+            "bn": "মাআরিফ আরও বলে, দ্বীনি উদ্দেশ্যে করা পরিকল্পনা, কিংবা কোনো জাতি বা দেশের ভবিষ্যৎ স্বার্থ রক্ষার পরিকল্পনা এখানে উদ্দেশ্য নয়। কারণ সেটাও আখিরাতের চিন্তারই একটি রূপ। তাফসীরকারেরা আশার দোষ ধরেন সে মানুষকে কী থেকে সরিয়ে নেয় তা দিয়ে। মৃত্যুর কথা মাথায় রেখে করা পরিকল্পনা আয়াতের সেই আশা নয়। যে পরিকল্পনা চুপচাপ ধরে নেয় যে সময় সবসময়ই আরও থাকবে, সেটাই সেই আশা। সহীহ বুখারীতে (৬৪১৭, দারুস সালাম ক্রম) এই আশার একটি ছবি আছে। এটি সাধারণ শিক্ষা হিসেবে আনা হলো, এখানকার কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি:"
+          },
+          {
+            "en": "\"Narrated `Abdullah: The Prophet (ﷺ) drew a square and then drew a line in the middle of it and let it extend outside the square and then drew several small lines attached to that central line, and said, \"This is the human being, and this, (the square) in his lease of life, encircles him from all sides (or has encircled him), and this (line), which is outside (the square), is his hope, and these small lines are the calamities and troubles (which may befall him), and if one misses him, an-other will snap (i.e. overtake) him, and if the other misses him, a third will snap (i.e. overtake) him.\"\"",
+            "bn": "আবদুল্লাহ (রাঃ) বলেন, নবী ﷺ একটি চতুর্ভুজ আঁকলেন। তার মাঝখান দিয়ে একটি রেখা টানলেন, যা চতুর্ভুজের বাইরে বেরিয়ে গেল। মাঝের রেখাটির গায়ে ছোট ছোট কয়েকটি রেখাও আঁকলেন। তারপর বললেন: 'এই হলো মানুষ, আর এই তার আয়ু, যা তাকে ঘিরে আছে, কিংবা ঘিরে ফেলেছে। বাইরে বেরিয়ে যাওয়া এই রেখাটি তার আশা। আর এই ছোট রেখাগুলো বিপদাপদ। এটা ফসকালে ওটা তাকে কামড়ে ধরে, ওটা ফসকালে এটা তাকে কামড়ে ধরে।' (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said of Deniers, Not Neighbours",
+          "bn": "সেকালের অস্বীকারকারীদের কথা"
+        },
+        "p": [
+          {
+            "en": "The verse describes what its words describe: the disbelievers the Prophet ﷺ was told to leave, at-Tabari's these idolaters, al-Baghawi's those who disbelieved. Al-Qurtubi adds that it is abrogated by the sword, and al-Baghawi that the verse of fighting abrogated it, each in a single sentence; that is their remark on the verse's ruling and nothing more. The verse licenses nothing against any living person or community and gives no warrant for a present-day or political reading. Nobody may point at a neighbour who eats well and plans far and file him among them.",
+            "bn": "আয়াতের শব্দ যা বর্ণনা করে, আয়াত ঠিক তা-ই বর্ণনা করে: সেই কাফিরদের কথা, যাদের ছেড়ে দিতে নবী ﷺ-কে বলা হয়েছিল। তাবারীর ভাষায় এই মুশরিকরা, বাগাভীর ভাষায় যারা কুফরি করেছে। কুরতুবী যোগ করেন, আয়াতটি তরবারির আয়াত দিয়ে মানসূখ, আর বাগাভী বলেন, কিতালের আয়াত একে মানসূখ করেছে। দুজনেই কথাটা বলেন এক বাক্যে। এ কেবল আয়াতের হুকুম নিয়ে তাঁদের মন্তব্য, এর বেশি কিছু নয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, আজকের রাজনৈতিক কোনো পাঠেরও সুযোগ দেয় না। ভালো খায় আর দূরের পরিকল্পনা করে, এমন প্রতিবেশীর দিকে আঙুল তুলে তাকে ওদের দলে ফেলার অধিকার কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Line Beyond My Square",
+          "bn": "চতুর্ভুজের বাইরের রেখা"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of deniers, but its three middle verbs describe my days too. I eat, I enjoy what is lawful, and I hope; none of the commentators makes these the fault. The question the verse leaves with me is what Ibn Kathir's gloss puts into words: what is my hope keeping me from? If the answer is repentance, the tawbah I keep promising for after this project, this season, this stage of life, then my hope has begun to do to me what the verse says it does to them.",
+            "bn": "আয়াত কথা বলছে অস্বীকারকারীদের নিয়ে, কিন্তু মাঝের তিনটি ক্রিয়া আমার দিনগুলোরও বর্ণনা। আমি খাই, হালাল জিনিস উপভোগ করি, আশাও করি। তাফসীরকারদের কেউই এগুলোকে দোষ বলেননি। আয়াত আমার কাছে যে প্রশ্ন রেখে যায়, ইবন কাসীরের ব্যাখ্যা সেটাকে ভাষা দেয়: আমার আশা আমাকে কী থেকে দূরে রাখছে? উত্তর যদি হয় তওবা, যে তওবা আমি এই কাজটা শেষ হলে, এই মৌসুমটা গেলে, জীবনের এই পর্বটা পার হলে করব বলে কথা দিয়ে রাখি, তবে ওদের সঙ্গে আশা যা করে বলে আয়াত জানাচ্ছে, আমার সঙ্গেও তা শুরু হয়ে গেছে।"
+          },
+          {
+            "en": "In the drawing al-Bukhari preserved, the line of hope runs out past the square of a life. Al-Qurtubi's closing words point the same way: short hope spurs a person to act, to be prompt, to race ahead. That does not mean ceasing to plan. It means letting each plan carry the thought that I may not finish it, and never scheduling the turning back for later. The verse ends on they are going to know. Heard now, that knowing can still come early, while it can be acted on.",
+            "bn": "বুখারীর সংরক্ষিত সেই ছবিতে আশার রেখা জীবনের চতুর্ভুজ পেরিয়ে বাইরে চলে গেছে। কুরতুবীর শেষ কথাও একই দিকে ইশারা করে: ছোট আশা মানুষকে আমলে তাড়া দেয়, দ্রুত করতে আর আগে পৌঁছতে উৎসাহ দেয়। এর মানে পরিকল্পনা ছেড়ে দেওয়া নয়। এর মানে প্রতিটি পরিকল্পনার সঙ্গে এই ভাবনাটুকু রাখা যে হয়তো আমি এটা শেষ করে যেতে পারব না, আর আল্লাহর দিকে ফেরাকে কখনো 'পরে'র তালিকায় না রাখা। আয়াত শেষ হয় এই কথায়: শীঘ্রই ওরা জানতে পারবে। আজ শুনে নিলে সেই জানা এখনো আগেভাগে আসতে পারে, যখন সে অনুযায়ী কাজ করার সময় থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "15:4": {
     "sections": [
       {
