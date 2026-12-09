@@ -4947,6 +4947,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "Closing a Run of Proofs",
+          "bn": "প্রমাণের সারির শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Huwa alladhi yuhyi wa yumit: He it is who gives life and causes death. The verse closes a run of proofs in Surah Ghafir. In 40:62 the surah names Allah as Creator of all things. In 40:64 it points to the earth made a settled place, the sky made a structure, human forms made fair and provision from good things. In 40:65 He is the Ever-Living, to be called upon sincerely, and 40:67 traces the course of a human life to its named term.",
+            "bn": "হুওয়াল্লাযী ইউহয়ী ওয়া ইউমীত: তিনিই জীবন দেন ও মৃত্যু ঘটান। সূরা গাফিরে পরপর কয়েকটি প্রমাণ এসেছে, এ আয়াত সেই সারির শেষ। ৪০:৬২ আয়াতে আল্লাহকে বলা হয়েছে সব কিছুর স্রষ্টা। ৪০:৬৪ আয়াত দেখায় স্থির করে রাখা যমীন, ছাদের মতো আকাশ, সুন্দর করে গড়া মানুষের আকৃতি আর পবিত্র রিযক। ৪০:৬৫ আয়াতে তিনি চিরঞ্জীব, তাঁকেই খাঁটি মনে ডাকতে হবে। আর ৪০:৬৭ আয়াত মানুষের জীবনের পথ ধরে নিয়ে যায় তার নির্ধারিত মেয়াদ পর্যন্ত।"
+          },
+          {
+            "en": "This verse then gathers all of it into two verbs and a word. Right after it, 40:69 turns to those who dispute about Allah's signs, and 40:70 names them as those who deny the Book. The abridged English Ibn Kathir reads 40:66 to 40:68 as one passage, under the heading the prohibition of shirk, the order for tawhid, and the evidence; 40:67 and 40:68 are the evidence. Al-Qurtubi marks the step in three words, zada fi at-tanbih: He added to the call to take notice.",
+            "bn": "এরপর এ আয়াত সব কিছুকে জড়ো করে দুটি ক্রিয়া আর একটি শব্দে। ঠিক পরেই ৪০:৬৯ আয়াত ফিরে তাকায় তাদের দিকে, যারা আল্লাহর নিদর্শন নিয়ে তর্ক করে, আর ৪০:৭০ আয়াত তাদের পরিচয় দেয় কিতাব অস্বীকারকারী হিসেবে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৪০:৬৬ থেকে ৪০:৬৮ আয়াতকে একটিমাত্র অংশ ধরে শিরোনাম দেয়: শিরকের নিষেধ, তাওহীদের আদেশ, আর তার প্রমাণ। ৪০:৬৭ ও ৪০:৬৮ আয়াত সেই প্রমাণ। কুরতুবী তিনটি শব্দে ধাপটা চিহ্নিত করেন, যাদা ফিত-তানবীহ: সতর্ক করার মাত্রা তিনি আরও বাড়ালেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Given to Say Aloud",
+          "bn": "মুখে বলার জন্য দেওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears the verse as speech the Prophet ﷺ is told to deliver. Allah, he writes, says to His Prophet Muhammad ﷺ: say to them, O Muhammad, He it is who gives life and causes death. The command qul, say, stands at the head of 40:66, where the Prophet ﷺ declares that he has been forbidden to worship what they call upon besides Allah. At-Tabari reads this verse too as part of what he is to say to them, so the proof arrives in the voice of the Messenger.",
+            "bn": "তাবারীর কাছে আয়াতটি এমন কথা, যা নবী ﷺ-কে মানুষের সামনে বলে দিতে বলা হয়েছে। তিনি লেখেন, আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন: হে মুহাম্মাদ, তাদের বলে দাও, তিনিই জীবন দেন ও মৃত্যু ঘটান। ৪০:৬৬ আয়াতের শুরুতেই আছে কুল, বলো। সেখানে নবী ﷺ ঘোষণা করেন, আল্লাহকে বাদ দিয়ে তারা যাদের ডাকে, তাদের ইবাদত করতে তাঁকে নিষেধ করা হয়েছে। তাবারী এ আয়াতকেও সেই কথারই অংশ হিসেবে পড়েন, যা তিনি তাদের শোনাবেন। ফলে প্রমাণটা পৌঁছায় রাসূলের কণ্ঠে।"
+          },
+          {
+            "en": "He then glosses the first clause as a description: among His attributes, exalted be His praise, is that He gives life to whom He wills after his death, and causes death to whom He wills among the living after his life. Two things stand out. Both verbs are tied to whom He wills, and his gloss of the second half turns on what He wills as well. And his wording runs both ways, life after death and death after life, without saying more about which life after death he means.",
+            "bn": "এরপর তিনি প্রথম অংশটিকে আল্লাহর এক গুণের বর্ণনা হিসেবে ব্যাখ্যা করেন। তাঁর কথায়, মহিমান্বিত আল্লাহর গুণের মধ্যে আছে, তিনি যাকে চান মৃত্যুর পর জীবন দেন, আর জীবিতদের মধ্যে যাকে চান জীবনের পর মৃত্যু দেন। দুটি বিষয় চোখে পড়ে। দুই ক্রিয়াই বাঁধা যাকে চান কথাটির সঙ্গে, আর আয়াতের দ্বিতীয় অংশের ব্যাখ্যাতেও তিনি দাঁড়ান তাঁর চাওয়ার উপর। তা ছাড়া তাঁর কথা দুদিকেই চলে, মৃত্যুর পর জীবন, জীবনের পর মৃত্যু। মৃত্যুর পর কোন জীবনের কথা বলছেন, তা তিনি আর খুলে বলেন না।"
+          },
+          {
+            "en": "The pronoun carries weight of its own. Of the four verses from 40:65 to 40:68, three open with huwa, He: He is the Ever-Living, He it is who created you, He it is who gives life and causes death. The Ever-Living of 40:65 is the giver of life in 40:68. A listener can set beside each huwa the gods called upon in 40:66 and ask whether any of them could stand in that place.",
+            "bn": "হুওয়া, তিনি, সর্বনামটির নিজেরও ওজন আছে। ৪০:৬৫ থেকে ৪০:৬৮ পর্যন্ত চারটি আয়াতের তিনটিই শুরু হয়েছে হুওয়া দিয়ে: তিনি চিরঞ্জীব, তিনিই তোমাদের সৃষ্টি করেছেন, তিনিই জীবন দেন ও মৃত্যু ঘটান। ৪০:৬৫ আয়াতের চিরঞ্জীবই ৪০:৬৮ আয়াতে জীবন দানকারী। শ্রোতা চাইলে প্রতিটি হুওয়ার পাশে ৪০:৬৬ আয়াতে উল্লেখ করা সেই উপাস্যদের দাঁড় করিয়ে দেখতে পারেন, ওই জায়গায় তাদের কেউ দাঁড়াতে পারে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Shares This Work",
+          "bn": "এ কাজে কেউ শরিক নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, the Muyassar and as-Sa'di all read the first clause as exclusive. Ibn Kathir: He alone does that, and nobody besides Him is able to do it; the abridged English puts it, He is the Only One Who does that. The Muyassar, in nearly the same words: He, glory be to Him, is alone in giving life and causing death. As-Sa'di: He is alone in giving life and causing death. Three commentaries, three phrasings, and the claim does not move: nobody shares this work with Him.",
+            "bn": "ইবন কাসীর, মুয়াসসার আর সা'দী, তিনজনই প্রথম অংশটিকে একচ্ছত্র অর্থে পড়েন। ইবন কাসীর বলেন, এ কাজ তিনি একাই করেন, তিনি ছাড়া আর কারও তা করার ক্ষমতা নেই। সংক্ষিপ্ত ইংরেজি সংস্করণে আছে: তিনিই একমাত্র, যিনি এ কাজ করেন। মুয়াসসার প্রায় একই শব্দে বলে, পবিত্র আল্লাহ জীবন দেওয়া ও মৃত্যু ঘটানোয় একক। সা'দীর কথাও তা-ই: জীবন দেওয়া ও মৃত্যু ঘটানো কেবল তাঁরই কাজ। তিনটি তাফসীর, তিন রকম ভাষা, কিন্তু দাবি একটাই: এ কাজে তাঁর কোনো শরিক নেই।"
+          },
+          {
+            "en": "Al-Qurtubi frames the clause a little differently. For him it says that He is able to give life and to cause death: the stress falls on power rather than on exclusiveness. The two framings do not compete. The others say nobody else does this; al-Qurtubi says that He can. Set together, they answer the two questions that 40:66 leaves hanging over the gods called upon besides Allah. Can they give life? And if they cannot, who does?",
+            "bn": "কুরতুবী অংশটিকে একটু ভিন্নভাবে ধরেন। তাঁর মতে এখানে বলা হচ্ছে, জীবন দেওয়া ও মৃত্যু ঘটানোর ক্ষমতা তাঁর আছে। জোরটা এখানে একচ্ছত্রতার উপর নয়, ক্ষমতার উপর। দুই ব্যাখ্যার মধ্যে কোনো বিরোধ নেই। অন্যরা বলেন, আর কেউ এ কাজ করে না। কুরতুবী বলেন, তিনি তা পারেন। দুটো মিলিয়ে পড়লে ৪০:৬৬ আয়াতের রেখে যাওয়া দুটি প্রশ্নের জবাব মেলে, আল্লাহকে বাদ দিয়ে যাদের ডাকা হয় তাদের নিয়ে। তারা কি জীবন দিতে পারে? আর না পারলে, কে দেয়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By a Cause or Without",
+          "bn": "কারণ থাকুক বা না থাকুক"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws out what that exclusiveness means at the bedside. Because He alone gives life and causes death, he writes, no soul dies, whether by a cause or without a cause, except by His leave. Then he quotes 35:11, on lengths of life added or cut short only within a record. He goes no further than that, and his point is short: every death, however it arrives, arrives with leave.",
+            "bn": "এ একচ্ছত্রতার মানে রোগীর শয্যার পাশে কী দাঁড়ায়, সা'দী তা খুলে বলেন। তাঁর কথায়, জীবন দেওয়া ও মৃত্যু ঘটানো যেহেতু কেবল তাঁরই কাজ, তাই কোনো কারণে হোক বা কারণ ছাড়া হোক, তাঁর অনুমতি ছাড়া কোনো প্রাণ মরে না। এরপর তিনি ৩৫:১১ আয়াত উদ্ধৃত করেন, যেখানে বলা হয়েছে আয়ু বাড়ানো বা কমানো, সবই একটি লিপিতে লেখা। এর বেশি তিনি যান না। তাঁর কথা ছোট: মৃত্যু যেভাবেই আসুক, অনুমতি নিয়েই আসে।"
+          },
+          {
+            "en": "His wording keeps the causes in view. He does not say that illness, injury or age play no part. He says that a death which comes through a cause and a death which comes with none are alike in this: neither comes without leave. Read that way, the cause is real, and it is not the decider. That leaves room for every effort people make to heal and protect, and it takes from those efforts, and from their failure, any claim to the last word.",
+            "bn": "তাঁর কথায় কারণগুলো বাদ পড়ে না। অসুখ, আঘাত বা বয়সের কোনো ভূমিকা নেই, এমন কথা তিনি বলেন না। তিনি বলেন, কারণ ধরে আসা মৃত্যু আর কারণ ছাড়া আসা মৃত্যু, এক জায়গায় দুটোই সমান: কোনোটাই অনুমতি ছাড়া আসে না। এভাবে পড়লে কারণ সত্যি, কিন্তু ফয়সালা তার হাতে নয়। চিকিৎসা আর সুরক্ষার জন্য মানুষ যত চেষ্টা করে, তার সবটার জায়গা এতে থাকে। আবার সেই চেষ্টা কিংবা তার ব্যর্থতা, কোনোটাই শেষ কথা বলার দাবি করতে পারে না।"
+          },
+          {
+            "en": "This is where the verse reaches ordinary life. A family sitting with a sick parent through a long illness and a family receiving news of a sudden death stand under the same sentence. Neither the long decline nor the sudden end happened outside His leave. That does not make grief wrong, and it does not make care pointless. It gives the grief an address: the Lord whom 40:65 tells the listener to call upon, sincere to Him in religion.",
+            "bn": "এখানেই আয়াতটি সাধারণ জীবনে নেমে আসে। দীর্ঘ অসুখে ভোগা বাবা বা মায়ের পাশে বসে থাকা পরিবার, আর হঠাৎ মৃত্যুর খবর পাওয়া পরিবার, দুজনেই দাঁড়িয়ে আছে একই কথার নিচে। ধীরে ধীরে ফুরিয়ে যাওয়া কিংবা হঠাৎ চলে যাওয়া, কোনোটাই তাঁর অনুমতির বাইরে ঘটেনি। এতে শোক অন্যায় হয়ে যায় না, সেবাও অর্থহীন হয় না। শোক বরং একটা ঠিকানা পায়: সেই রব, ৪০:৬৫ আয়াত যাঁকে খাঁটি আনুগত্য নিয়ে ডাকতে বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Matter, Great or Slight",
+          "bn": "বড় হোক বা তুচ্ছ"
+        },
+        "p": [
+          {
+            "en": "Fa-idha qada amran: and when He decrees a matter. Al-Qurtubi glosses qada as arada fi'lahu, He wills to do it. At-Tabari: when He decrees the coming into being of a matter, among the matters He wills to bring into being. Both tie the decree to His will. At-Tabari adds the word takwin, bringing into being, and he uses it three times in a few lines, as if to keep the reader's eye on the moment a thing begins to exist.",
+            "bn": "ফাইযা কাযা আমরান: আর যখন তিনি কোনো বিষয়ের ফয়সালা করেন। কুরতুবী কাযা শব্দের ব্যাখ্যা দেন আরাদা ফি'লাহু দিয়ে, অর্থাৎ তিনি যখন কাজটি করতে চান। তাবারী বলেন, যেসব বিষয় তিনি অস্তিত্বে আনতে চান, তার কোনোটির অস্তিত্বে আসার ফয়সালা যখন করেন। দুজনেই ফয়সালাকে বাঁধেন তাঁর ইচ্ছার সঙ্গে। তাবারী যোগ করেন তাকবীন শব্দটি, মানে অস্তিত্বে আনা। কয়েক লাইনের মধ্যে তিনবার শব্দটি ব্যবহার করেন, যেন পাঠকের চোখ আটকে থাকে ঠিক সেই মুহূর্তে, যখন কোনো কিছু অস্তিত্ব পেতে শুরু করে।"
+          },
+          {
+            "en": "As-Sa'di leaves the verb alone and qualifies the noun: amran jalilan aw haqiran, a matter great or slight. Those two words close off two mistakes. The first is to think some matters too vast for a single word, the making of the heavens or the raising of the dead. The second is to think some matters too small to be His concern, a fever in the night or the next breath. The verse leaves amran without limit, and none of the commentators read here narrows it.",
+            "bn": "সা'দী ক্রিয়াটির ব্যাখ্যায় যান না, বিশেষ্যটির সঙ্গে দুটি শব্দ জুড়ে দেন: আমরান জালীলান আও হাকীরান, বিষয়টি বড় হোক বা তুচ্ছ। এ দুটি শব্দ দুটি ভুলের পথ বন্ধ করে। প্রথম ভুল হলো ভাবা যে কোনো কোনো বিষয় এক কথায় হওয়ার পক্ষে বড্ড বিশাল, যেমন আসমান সৃষ্টি বা মৃতদের জীবিত করা। দ্বিতীয় ভুল হলো ভাবা যে কোনো কোনো বিষয় তাঁর মনোযোগের পক্ষে বড্ড ছোট, যেমন রাতের জ্বর বা পরের নিঃশ্বাসটি। আয়াত আমরান শব্দটিকে কোনো সীমায় বাঁধেনি, আর এখানে দেখা তাফসীরকারদের কেউ তা সংকুচিত করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Toil, No Pushing Back",
+          "bn": "খাটুনি নেই, বাধাও নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-innama yaqulu lahu kun fa-yakun: He but says to it, Be, and it is. The commentators explain what follows the word from two directions. At-Tabari looks at the Doer. What He wills to bring into being comes to exist bi-ghayri mu'anat, wa la kulfati mu'na: without toil, and without the burden of any provision. Nothing has to be gathered first and nothing is spent. For at-Tabari the ease is the point: the bringing into being costs Him nothing.",
+            "bn": "ফাইন্নামা ইয়াকূলু লাহূ কুন ফাইয়াকূন: তিনি শুধু তাকে বলেন, হও, আর তা হয়ে যায়। শব্দটির পরে কী ঘটে, তাফসীরকারেরা তা দুই দিক থেকে ব্যাখ্যা করেন। তাবারী তাকান কর্তার দিকে। যা তিনি অস্তিত্বে আনতে চান, তা অস্তিত্ব পায় বিগাইরি মুআনাত, ওয়া লা কুলফাতি মু'না: কোনো খাটুনি ছাড়া, কোনো সরঞ্জামের বোঝা ছাড়া। আগে থেকে কিছু জোগাড় করতে হয় না, কিছু খরচও হয় না। তাবারীর কাছে সহজতাই আসল কথা: অস্তিত্বে আনতে তাঁর কিছুই লাগে না।"
+          },
+          {
+            "en": "Ibn Kathir, the Muyassar and as-Sa'di look outward, at anything that might stand in the way. Ibn Kathir: it is neither opposed nor resisted; rather, what He wills comes to be. The abridged English renders the last part, whatever He wills definitely comes to pass. The Muyassar: there is no repelling His decree. As-Sa'di stacks three negatives: la radd, no turning it back; la mathnawiyya, no exception made; and la tamannu', no holding out against it.",
+            "bn": "ইবন কাসীর, মুয়াসসার আর সা'দী তাকান বাইরের দিকে, পথে বাধা হয়ে দাঁড়াতে পারে এমন যেকোনো কিছুর দিকে। ইবন কাসীর বলেন, এর বিরোধিতা করা যায় না, একে ঠেকানোও যায় না; বরং তিনি যা চান, তা-ই হয়। সংক্ষিপ্ত ইংরেজি সংস্করণে শেষ কথাটি এভাবে: তিনি যা চান, তা নিশ্চিতভাবেই ঘটে। মুয়াসসার বলে, তাঁর ফয়সালা ফেরানোর কেউ নেই। সা'দী পরপর তিনটি না বসান: লা রাদ্দ, ফিরিয়ে দেওয়া নেই; লা মাসনাবিয়্যাহ, কোনো ব্যতিক্রম নেই; লা তামান্নু', রুখে দাঁড়ানোও নেই।"
+          },
+          {
+            "en": "So the two lines meet. At-Tabari says the decree costs Him nothing; the others say nothing can push back against it. Between them they close the two gaps that every human plan has, the cost of carrying it out and the resistance it meets. Our decisions fail at one or the other, or at both. His do not, and the verse gives the reason in a single word, kun, followed at once by its result.",
+            "bn": "এভাবে দুই ধারা এসে মেলে। তাবারী বলেন, ফয়সালা কার্যকর করতে তাঁর কিছুই লাগে না। অন্যরা বলেন, কোনো কিছুই সেই ফয়সালাকে ঠেলে ফেরাতে পারে না। দুই কথা মিলে মানুষের প্রতিটি পরিকল্পনার দুটি ফাঁক বন্ধ হয়ে যায়: কাজটা করার খরচ, আর তার সামনে আসা বাধা। আমাদের সিদ্ধান্ত এর একটায় আটকে যায়, কখনো দুটোতেই। তাঁর সিদ্ধান্ত আটকায় না। কারণটাও আয়াত দেয় একটিমাত্র শব্দে, কুন, আর সঙ্গে সঙ্গেই তার ফল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Amir Reads Fa-Yakuna",
+          "bn": "ইবন আমিরের পাঠে ফাইয়াকূনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a note on recitation. Ibn 'Amir read the last word as fa-yakuna, ending on the vowel a, in the accusative, 'ala jawab al-amr: as the answer to the command. The text printed above reads fa-yakunu, ending on u. Al-Qurtubi does not argue the point here. He writes only that it has already been discussed in al-Baqara (2:117), and he gives the reading without weighing it against the other. None of the other commentaries read for this verse mentions it.",
+            "bn": "কুরতুবী তিলাওয়াতের একটি বিষয় যোগ করেন। ইবন আমির শেষ শব্দটি পড়েছেন ফাইয়াকূনা, শেষে যবর দিয়ে, নসবের অবস্থায়, আলা জাওয়াবিল আমর: অর্থাৎ আদেশের জবাব হিসেবে। উপরে ছাপা পাঠে আছে ফাইয়াকূনু, শেষে পেশ। কুরতুবী এখানে বিষয়টি নিয়ে তর্কে যান না। শুধু লেখেন, সূরা বাকারায় (২:১১৭) এর আলোচনা আগেই হয়ে গেছে। কিরাআতটিকে তিনি অন্যটির সঙ্গে তুলনা করে বিচারও করেন না। এ আয়াতের জন্য পড়া অন্য কোনো তাফসীরে এর উল্লেখ নেই।"
+          },
+          {
+            "en": "What the commentators read here leave unsaid is worth noticing too. None of them stops to explain how the word kun is spoken, or what kind of speech it is. They explain what follows it: no toil, no resistance, no exception, nothing too great or too slight. This article stays where they stay. The verse itself puts its weight on the result, fa-yakun, and it is, and names nothing standing between the word and the thing.",
+            "bn": "এখানে পড়া তাফসীরকারেরা কী বলেননি, সেটাও খেয়াল করার মতো। কুন শব্দটি কীভাবে উচ্চারিত হয়, কিংবা তা কোন ধরনের কথা, এ ব্যাখ্যায় তাঁদের কেউ থামেন না। তাঁরা ব্যাখ্যা করেন এর পরে কী ঘটে: খাটুনি নেই, বাধা নেই, ব্যতিক্রম নেই, কোনো কিছু খুব বড়ও নয়, খুব তুচ্ছও নয়। এ লেখাও তাঁদের সীমার ভেতরেই থাকে। আয়াত নিজেও জোর দেয় ফলের উপর, ফাইয়াকূন, আর তা হয়ে যায়। শব্দ আর বস্তুর মাঝে কোনো কিছুর নাম আয়াতে নেই।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and this article adds none. The Ma'arif al-Qur'an entry for this group of verses treats only the human form in 40:64, and al-Baghawi's entry for the verse holds the verse text alone. What is said above therefore rests on at-Tabari, Ibn Kathir, al-Qurtubi, as-Sa'di and the Muyassar, each quoted from his comment on this verse.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, এ লেখাও কোনো হাদীস যোগ করেনি। এ আয়াতগুচ্ছের জন্য মাআরিফুল কুরআনের আলোচনা কেবল ৪০:৬৪ আয়াতের মানুষের গড়ন নিয়ে, আর বাগাভীর অংশে এ আয়াতের শুধু মূল পাঠটুকু আছে। তাই উপরের সব কথা দাঁড়িয়ে আছে তাবারী, ইবন কাসীর, কুরতুবী, সা'দী আর মুয়াসসারের উপর, প্রত্যেকের কথা এ আয়াতের উপর তাঁর নিজের ব্যাখ্যা থেকে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Fear, What I Ask",
+          "bn": "কাকে ভয় করি, কার কাছে চাই"
+        },
+        "p": [
+          {
+            "en": "Taken whole, the verse works on two things in a reader. The first is fear. If giving life and causing death belong to Him alone, then no person, office or illness holds that power on its own account. People can still do harm, and the verse does not pretend otherwise, but the final word over a life was never theirs. Much of what frightens us is a cause mistaken for the decider, which is exactly the line as-Sa'di drew.",
+            "bn": "পুরো আয়াতটি পাঠকের ভেতরে দুটি জিনিস নাড়া দেয়। প্রথমটি ভয়। জীবন দেওয়া আর মৃত্যু ঘটানো যদি কেবল তাঁরই হাতে থাকে, তবে কোনো মানুষ, কোনো পদ, কোনো অসুখ নিজের জোরে সে ক্ষমতা রাখে না। মানুষ এখনো ক্ষতি করতে পারে, আয়াত তা অস্বীকার করে না। কিন্তু একটা জীবনের উপর শেষ কথা কখনোই তাদের ছিল না। আমাদের অনেক ভয়ের মূলে থাকে কারণকে ফয়সালাকারী ভেবে বসা। সা'দী ঠিক এই রেখাটাই টেনেছিলেন।"
+          },
+          {
+            "en": "The second is asking. A matter that needs only kun is never too large to ask for, and as-Sa'di's haqir means it is never too small. The surah has already said, in 40:65, call upon Him, sincere to Him in religion. This verse shows why the call is not wasted: the Lord who is called upon needs nothing gathered and meets no resistance. The asking stays a servant's asking, and the answer comes as He decrees, not as we would dictate.",
+            "bn": "দ্বিতীয়টি চাওয়া। যে বিষয়ের জন্য শুধু কুন যথেষ্ট, তা চাওয়ার পক্ষে কখনো খুব বড় নয়। আর সা'দীর হাকীর শব্দটি বলে দেয়, খুব ছোটও নয়। সূরাটি ৪০:৬৫ আয়াতে আগেই বলেছে, খাঁটি আনুগত্য নিয়ে তাঁকে ডাকো। এ আয়াত দেখায়, সেই ডাক কেন বৃথা যায় না: যে রবকে ডাকা হচ্ছে, তাঁর কিছু জোগাড় করতে হয় না, কোনো বাধার মুখেও পড়তে হয় না। তবু চাওয়াটা বান্দার চাওয়াই থাকে। উত্তর আসে তাঁর ফয়সালামতো, আমাদের হুকুমমতো নয়।"
+          },
+          {
+            "en": "Then 40:69 turns to those who dispute about Allah's signs and asks how they are turned away. Placed straight after this verse, the question has an edge. After the earth and the sky, the human form, the course of a life, and now life, death and the word kun, what is left to dispute? A reader can put the same question to himself more gently: having seen all of this, where am I still turning away?",
+            "bn": "এরপর ৪০:৬৯ আয়াত তাকায় তাদের দিকে, যারা আল্লাহর নিদর্শন নিয়ে তর্ক করে, আর জিজ্ঞেস করে, তাদের কীভাবে ফিরিয়ে নেওয়া হচ্ছে। এ আয়াতের ঠিক পরে আসায় প্রশ্নটা আরও ধারালো শোনায়। যমীন আর আসমান, মানুষের গড়ন, একটা জীবনের পথচলা, আর এখন জীবন, মৃত্যু ও কুন শব্দটি দেখার পর তর্ক করার আর কী বাকি থাকে? পাঠক একই প্রশ্ন নিজেকে আরও নরম করে করতে পারেন: এত কিছু দেখার পরও আমি কোথায় এখনো মুখ ফিরিয়ে আছি?"
+          }
+        ]
+      }
+    ]
+  },
   "40:70": {
     "sections": [
       {

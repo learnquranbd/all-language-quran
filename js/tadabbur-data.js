@@ -53049,6 +53049,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whenever the return to Allah seems hard to believe, remember the heavens and the earth: the One who made what is greater will bring you back, so live ready to meet Him.",
     "lessonBn": "আল্লাহর কাছে ফিরে যাওয়ার কথা যখন অবিশ্বাস্য মনে হয়, আসমান ও যমীনের কথা ভাবুন। যিনি এর চেয়ে বড় জিনিস বানিয়েছেন, তিনি আপনাকে আবার ফিরিয়ে আনবেনই। তাই তাঁর সাক্ষাতের জন্য তৈরি হয়ে জীবন কাটান।"
+  },
+  "40:68": {
+    "reflectionEn": "Before this verse, the surah has pointed to the ground beneath us, the sky above us, our own well-made forms and the course of a single life. Now it gathers everything into two verbs: He gives life and He causes death. Then it widens to any matter at all. When He decrees it, He says to it, Be, and it is. Nothing has to be gathered first, nothing pushes back, and nothing is too great or too slight. I spend much of my life arranging what I can and worrying over what I cannot. If life and its end both come from Him alone, whom am I really afraid of? And when I need something, do I turn first to the Lord whose word is enough?",
+    "reflectionBn": "এ আয়াতের আগে সূরাটি আমাদের চোখ ফিরিয়েছে পায়ের নিচের মাটির দিকে, মাথার উপরের আকাশের দিকে, আমাদের সুন্দর গড়নের দিকে, আর একটা জীবনের গোটা পথের দিকে। এবার সব কিছু এসে জমা হয় দুটি ক্রিয়ায়: তিনি জীবন দেন, তিনিই মৃত্যু ঘটান। তারপর কথাটা ছড়িয়ে যায় যেকোনো বিষয়ে। কোনো কিছুর ফয়সালা করলে তিনি শুধু বলেন, হও, আর তা হয়ে যায়। আগে থেকে কিছু জোগাড় করতে হয় না, কেউ বাধা দিতে পারে না, কোনো কাজ তাঁর কাছে খুব বড়ও নয়, খুব তুচ্ছও নয়। জীবনের অনেকটা সময় আমি কাটাই যা পারি তা গোছাতে, আর যা পারি না তা নিয়ে দুশ্চিন্তায়। জীবন আর তার শেষ, দুটোই যদি কেবল তাঁর কাছ থেকে আসে, তাহলে আসলে আমি ভয় পাচ্ছি কাকে? আর কিছুর দরকার হলে আমি কি সবার আগে সেই রবের কাছে যাই, যাঁর একটি কথাই যথেষ্ট?",
+    "pointsEn": [
+      "Which fear am I carrying today that quietly assumes someone other than Allah decides whether I, or someone I love, will live?",
+      "When a person I love falls ill, do I use every means at hand while remembering that no soul dies, by a cause or without one, except by His leave?",
+      "What have I stopped asking Allah for because it seemed too big for any answer, or too small to bring to Him?",
+      "When something I worked for does not come to be, do I blame the people around me, or do I take it to the Lord who decrees every matter?",
+      "If someone asked me why my worship belongs to Allah alone, could I answer as plainly as this verse does?"
+    ],
+    "pointsBn": [
+      "আজ কোন ভয়টা আমি বয়ে বেড়াচ্ছি, যার ভেতরে চুপচাপ ধরে নিয়েছি যে আমি বা আমার প্রিয় কেউ বাঁচবে কি না, তা আল্লাহ ছাড়া অন্য কেউ ঠিক করে?",
+      "প্রিয় কেউ অসুস্থ হলে আমি কি হাতের কাছের সব উপায় কাজে লাগাই, আর সেই সঙ্গে মনে রাখি যে কারণ থাকুক বা না থাকুক, তাঁর অনুমতি ছাড়া কোনো প্রাণ মরে না?",
+      "কোন জিনিসটা আল্লাহর কাছে চাওয়া আমি ছেড়ে দিয়েছি, কারণ মনে হয়েছে এত বড় জিনিস হওয়ার নয়, কিংবা এত ছোট জিনিস তাঁর কাছে চাওয়ার মতো নয়?",
+      "যার জন্য খেটেছি তা না হলে আমি কি আশেপাশের মানুষকে দোষ দিই, নাকি বিষয়টা নিয়ে যাই সেই রবের কাছে, যিনি প্রতিটি বিষয়ের ফয়সালা করেন?",
+      "কেউ যদি জিজ্ঞেস করে আমার ইবাদত কেন কেবল আল্লাহর জন্য, আমি কি এ আয়াতের মতো সোজা কথায় উত্তর দিতে পারব?"
+    ],
+    "lessonEn": "Life, death and every matter, great or slight, come to be by Allah's word alone. Fear no one else over them, and bring every need to Him.",
+    "lessonBn": "জীবন, মৃত্যু আর ছোট-বড় প্রতিটি বিষয় কেবল আল্লাহর এক কথাতেই হয়। এসব নিয়ে আর কাউকে ভয় করবেন না, আর প্রতিটি প্রয়োজন তাঁর কাছেই নিয়ে যান।"
   }
 };
 
