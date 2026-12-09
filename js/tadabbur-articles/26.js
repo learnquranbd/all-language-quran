@@ -2903,6 +2903,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words From the Throne",
+          "bn": "সিংহাসন থেকে ছয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "The magicians have arrived, and before a single rope is thrown they turn to Pharaoh with a question: a-inna lana la-ajran in kunna nahnu al-ghalibin, is there indeed a wage for us if it is we who are the victors (26:41)? This verse is his reply, six words in the Arabic: qala na'am wa-innakum idhan la-mina al-muqarrabin, he said: yes, and you will then indeed be among those brought near. The question was about pay. The answer grants the pay in a single word, and then offers something they had not asked for.",
+            "bn": "যাদুকররা এসে পৌঁছেছে। একটা রশিও ছোড়ার আগে তারা ফেরাউনের দিকে ফিরে প্রশ্ন করে: আইন্না লানা লাআজরান ইন কুন্না নাহনুল গালিবীন, আমরাই যদি জয়ী হই, আমাদের জন্য পারিশ্রমিক থাকবে তো (২৬:৪১)? এ আয়াত তারই জবাব, আরবিতে ছয়টি শব্দ: কালা নাআম ওয়া ইন্নাকুম ইযান লামিনাল মুকাররাবীন, সে বলল: হ্যাঁ, আর তখন তোমরা অবশ্যই নৈকট্যপ্রাপ্তদের দলে থাকবে। তাদের প্রশ্ন ছিল মজুরি নিয়ে। জবাবে মজুরি মিলল এক শব্দেই। তারপর এল এমন জিনিস, যা তারা চায়ইনি।"
+          },
+          {
+            "en": "Ibn Kathir sets the scene. In his account the magicians reached Pharaoh's court, where a pavilion had been raised for him, and he had gathered there his servants, his followers, his administrators, his provincial leaders and the soldiers of his kingdom. The magicians stood before him and asked him to treat them well and to bring them closer to him if they prevailed. So the promise in this verse is not whispered in a back room. It is made in front of the whole court, before the contest has begun, to the most skilled men the land could summon.",
+            "bn": "ইবন কাসীর দৃশ্যটা সাজিয়ে দেন। তাঁর বর্ণনায় যাদুকররা ফেরাউনের দরবারে পৌঁছায়। সেখানে তার জন্য শামিয়ানা টানানো হয়েছিল, আর সে জড়ো করেছিল তার সেবক, অনুসারী, কর্মকর্তা, প্রদেশের নেতা ও রাজ্যের সৈন্যদের। যাদুকররা তার সামনে দাঁড়িয়ে আবদার করে, তারা জয়ী হলে সে যেন তাদের সঙ্গে ভালো আচরণ করে আর নিজের কাছের লোক বানিয়ে নেয়। তাই এ আয়াতের প্রতিশ্রুতি কোনো গোপন কামরায় ফিসফিস করে দেওয়া হয়নি। গোটা দরবারের সামনে, প্রতিযোগিতা শুরুর আগেই, দেশের সেরা দক্ষ লোকদের কাছে তা ঘোষণা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wage Granted, Then More",
+          "bn": "মজুরি মঞ্জুর, তারপর আরও"
+        },
+        "p": [
+          {
+            "en": "At-Tabari fills in the single yes: Pharaoh said to them, na'am, you have the wage for that, and you will then be among those brought near, minna, to us. Al-Muyassar gives the same in its own words: yes, you have with me the wage you asked for, and at that time you will be among those near ladayya, to me. As-Sa'di reads the yes as a wage and a reward together, ajr wa-thawab, and he too places the nearness 'indi, with me. Each of them takes na'am as the full answer to the question about pay.",
+            "bn": "তাবারী এক শব্দের ওই হ্যাঁ-টাকে খুলে বলেন: ফেরাউন তাদের বলল, নাআম, এর জন্য তোমাদের মজুরি আছে, আর তখন তোমরা থাকবে মিন্না, আমাদের নৈকট্যপ্রাপ্তদের মধ্যে। মুয়াসসার একই কথা নিজের ভাষায় বলে: হ্যাঁ, যে মজুরি চেয়েছ তা আমার কাছে তোমাদের জন্য আছে, আর তখন তোমরা থাকবে লাদাইয়া, আমার কাছের লোকদের মধ্যে। সা'দী হ্যাঁ-এর ভেতরে দেখেন দুটি জিনিস একসঙ্গে, আজর ও সাওয়াব, মজুরি ও পুরস্কার। নৈকট্যকে তিনিও রাখেন ইন্দী, আমার কাছে। মজুরির প্রশ্নের পুরো জবাব তাঁরা সবাই পান ওই নাআম শব্দেই।"
+          },
+          {
+            "en": "Ibn Kathir reads the second half as a step beyond the question. His gloss runs: wa-akhassu mimma tatlubun, and something more particular than what you ask for: I will make you among those brought near to me, and among my julasa', the companions who sit with me. The abridged English of his tafsir renders it: you will be given more than what you are asking for. A wage is paid and then it is done. A seat beside the king is a standing place in his inner circle, and that is what the magicians were offered on top of their fee.",
+            "bn": "ইবন কাসীর আয়াতের দ্বিতীয় অংশকে দেখেন প্রশ্নের চেয়ে এক ধাপ বেশি হিসেবে। তাঁর ব্যাখ্যা: ওয়া আখাস্সু মিম্মা তাতলুবূন, তোমরা যা চাইছ তার চেয়েও বিশেষ কিছু। তোমাদের বানাব আমার নৈকট্যপ্রাপ্ত, আমার জুলাসা, অর্থাৎ যারা আমার সঙ্গে বসে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি রূপেও কথাটা এমন: যা চাইছ, তার চেয়ে বেশি দেওয়া হবে। মজুরি একবার দিলেই ফুরিয়ে যায়। রাজার পাশের আসন মানে তার ঘনিষ্ঠ মহলে স্থায়ী জায়গা। পারিশ্রমিকের উপরে বাড়তি হিসেবে যাদুকরদের সামনে রাখা হয়েছিল এটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zeal Bought in Advance",
+          "bn": "আগাম কেনা উদ্যম"
+        },
+        "p": [
+          {
+            "en": "Why promise more than was asked? As-Sa'di gives the reason in a single clause. Pharaoh promised them the wage and nearness to himself, li-yazdada nashatuhum, so that their zeal would grow, and so that they would bring kulla maqdurihim, everything within their power, against what Musa (AS) had brought. On his reading the bonus is not generosity for its own sake. It is an investment in the contest: the more the magicians stand to gain, the harder they will try, and the harder they try, the better the king's chances against the sign.",
+            "bn": "চাওয়ার চেয়ে বেশি দেওয়ার প্রতিশ্রুতি কেন? সা'দী কারণটা বলেন এক বাক্যে। ফেরাউন তাদের মজুরি আর নিজের নৈকট্যের কথা দিয়েছিল লিয়াযদাদা নাশাতুহুম, যাতে তাদের উদ্যম বাড়ে, আর মূসা (আঃ) যা নিয়ে এসেছেন তার মোকাবিলায় তারা ঢেলে দেয় কুল্লা মাকদূরিহিম, নিজেদের সাধ্যের সবটুকু। তাঁর ব্যাখ্যায় এই বাড়তি দান নিছক দরাজ দিলের পরিচয় নয়। এ হলো প্রতিযোগিতায় বিনিয়োগ। যাদুকরদের লাভের আশা যত বড়, তাদের চেষ্টা তত জোরালো। আর চেষ্টা যত জোরালো, নিদর্শনের বিরুদ্ধে রাজার সম্ভাবনাও তত বেশি।"
+          },
+          {
+            "en": "Read that way, the verse shows how a power that feels threatened recruits. It does not only pay for skill. It offers belonging, rank and a place close to itself, and with these it buys effort as well as time. The magicians had asked about a wage. The reply, without saying so, asked something of them in return: that they spend all they had against a messenger's sign. As-Sa'di's phrase kulla maqdurihim names exactly that price. The extra seat was offered for the extra effort, and the effort was to be spent against Musa (AS).",
+            "bn": "এভাবে পড়লে আয়াতটি দেখায়, নিজেকে বিপন্ন ভাবে এমন ক্ষমতা কীভাবে লোক জোগাড় করে। সে শুধু দক্ষতার দাম দেয় না। সে দেয় দলে ঠাঁই, পদমর্যাদা আর নিজের কাছাকাছি জায়গা। এসব দিয়ে সে সময়ের সঙ্গে শ্রমও কিনে নেয়। যাদুকররা জানতে চেয়েছিল মজুরির কথা। জবাবটা মুখে না বললেও বিনিময়ে তাদের কাছে কিছু চেয়ে নিল: একজন রাসূলের নিদর্শনের বিরুদ্ধে নিজেদের সবটুকু উজাড় করে দেওয়া। সা'দীর কুল্লা মাকদূরিহিম কথাটা ঠিক এই দামটারই নাম। বাড়তি আসন এসেছিল বাড়তি খাটুনির বিনিময়ে, আর সেই খাটুনি খরচ হওয়ার কথা মূসা (আঃ)-এর বিরুদ্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near Only If Victorious",
+          "bn": "জিতলে তবেই কাছে"
+        },
+        "p": [
+          {
+            "en": "One small word holds the promise in place: idhan, then. Al-Muyassar renders it hina'idhin, at that time, the time of the condition the magicians themselves had named a verse earlier: in kunna nahnu al-ghalibin, if it is we who are the victors. The nearness is not handed over now; it waits on the outcome. The same exchange is reported in al-A'raf, where the answer runs qala na'am wa-innakum la-mina al-muqarrabin, without idhan (7:114). Ibn Kathir notes that this encounter is told in al-A'raf, in Ta-Ha and in this surah.",
+            "bn": "গোটা প্রতিশ্রুতিকে আটকে রেখেছে ছোট্ট একটি শব্দ: ইযান, তখন। মুয়াসসার এর অর্থ করে হীনাইযিন, সেই সময়ে। কোন সময়? যাদুকররা নিজেরাই আগের আয়াতে যে শর্ত দিয়েছিল, তার সময়: ইন কুন্না নাহনুল গালিবীন, আমরাই যদি জয়ী হই। নৈকট্য এখনই হাতে দেওয়া হচ্ছে না। তা অপেক্ষা করছে ফলাফলের জন্য। একই কথোপকথন সূরা আ'রাফেও এসেছে। সেখানে জবাবটি হলো কালা নাআম ওয়া ইন্নাকুম লামিনাল মুকাররাবীন, তাতে ইযান নেই (৭:১১৪)। ইবন কাসীর উল্লেখ করেন, এ মোকাবিলার কাহিনি এসেছে আ'রাফে, ত্বা-হায় আর এই সূরায়।"
+          },
+          {
+            "en": "In this surah, then, the answer says out loud what the court's favour depended on. The seat beside the throne was promised for a win. Nothing in the verse promises the magicians anything if they lose, or if they come to see the matter differently. And within seven verses the same voice is speaking to the same men of hands and feet cut off on opposite sides and of crucifixion, all of them, because they believed before he gave them leave (26:49). The nearness offered here did not survive their change of heart.",
+            "bn": "এ সূরায় তাই জবাবটা খোলাখুলি জানিয়ে দেয়, দরবারের অনুগ্রহ কীসের উপর নির্ভর করছিল। সিংহাসনের পাশের আসনের কথা দেওয়া হয়েছিল জয়ের বিনিময়ে। হেরে গেলে, কিংবা বিষয়টা অন্যভাবে বুঝতে শুরু করলে যাদুকররা কী পাবে, আয়াতে তার কোনো প্রতিশ্রুতি নেই। আর সাতটি আয়াতের মধ্যেই সেই একই কণ্ঠ ওই একই লোকদের শোনাচ্ছে বিপরীত দিক থেকে হাত-পা কেটে ফেলা আর সবাইকে শূলে চড়ানোর কথা, কারণ তার অনুমতির আগেই তারা ঈমান এনেছে (২৬:৪৯)। মন বদলানোর পর এখানে প্রস্তাবিত নৈকট্য আর টেকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Narration Skips",
+          "bn": "বর্ণনা যেখানে লাফ দেয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari draws attention to what comes next and is not said. After Pharaoh's promise, he writes, the magicians said to Musa: either you throw, or we will be the ones to throw. The mention of their saying so is left out, because Allah's report that Musa told them alqu ma antum mulqun, throw whatever you will throw (26:43), shows that this is what was meant. The words at-Tabari supplies are the wording of al-A'raf, where the magicians' offer is given in full before Musa's reply (7:115).",
+            "bn": "এরপর যা ঘটেছে অথচ বলা হয়নি, তাবারী সেদিকে নজর টানেন। তিনি লেখেন, ফেরাউনের প্রতিশ্রুতির পর যাদুকররা মূসাকে বলল: হয় তুমি ছোড়ো, নয়তো আমরাই ছুড়ব। তাদের এ কথার উল্লেখ এখানে বাদ রাখা হয়েছে। কারণ আল্লাহ জানিয়েছেন, মূসা তাদের বললেন আলকূ মা আনতুম মুলকূন, তোমরা যা ছোড়ার ছোড়ো (২৬:৪৩)। এই সংবাদই বুঝিয়ে দেয়, আগের কথাটা উহ্য আছে। তাবারী যে শব্দগুলো বসিয়ে দেন, সেগুলো সূরা আ'রাফের ভাষা। সেখানে মূসার জবাবের আগে যাদুকরদের প্রস্তাব পুরোটাই এসেছে (৭:১১৫)।"
+          },
+          {
+            "en": "Ibn Kathir fills the same gap from Ta-Ha. In his account the magicians went back to their places and said: O Musa, either you throw first, or we will be the first to throw; and Musa said: rather, you throw (20:65 and 20:66). He then remarks that here, in this surah, the incident is described more briefly. So the verse moves straight from the king's offer to the messenger's command. In this telling Pharaoh's promise is the last thing said before the contest, and the next voice heard is that of Musa (AS).",
+            "bn": "একই ফাঁক ইবন কাসীর ভরাট করেন সূরা ত্বা-হা থেকে। তাঁর বর্ণনায় যাদুকররা নিজেদের জায়গায় ফিরে গিয়ে বলল: হে মূসা, হয় তুমি আগে ছোড়ো, নয়তো আমরাই প্রথমে ছুড়ব। মূসা বললেন: বরং তোমরাই ছোড়ো (২০:৬৫ ও ২০:৬৬)। তারপর তিনি মন্তব্য করেন, এই সূরায় ঘটনাটা এসেছে আরও সংক্ষেপে। ফলে আয়াতটি রাজার প্রস্তাব থেকে সরাসরি চলে যায় রাসূলের আদেশে। এ বর্ণনায় প্রতিযোগিতার আগে শেষ কথা ফেরাউনের প্রতিশ্রুতি। এরপর যে কণ্ঠ শোনা যায়, তা মূসা (আঃ)-এর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eight Verses, One Word",
+          "bn": "এক শব্দ, আট আয়াত"
+        },
+        "p": [
+          {
+            "en": "Al-muqarrabun, those brought near, from the root q-r-b, occurs in eight verses of the Qur'an. Twice it is Pharaoh's word to his magicians, here and in 7:114. In the other six the nearness is to Allah. 'Isa (AS) is among al-muqarrabin (3:45). The angels brought near do not disdain to be His servants (4:172). The forerunners are al-muqarrabun (56:10 and 56:11), and the dying man of 56:88 may be one of them. In 83:21 they witness the inscribed record of the righteous, and in 83:28 they drink from a spring.",
+            "bn": "আল মুকাররাবূন, নৈকট্যপ্রাপ্তরা। ক-র-ব ধাতুর এ শব্দ কুরআনের আটটি আয়াতে এসেছে। দুবার এটি যাদুকরদের প্রতি ফেরাউনের কথা, এখানে আর ৭:১১৪ আয়াতে। বাকি ছয়টি আয়াতে নৈকট্য আল্লাহর। ঈসা (আঃ) আল মুকাররাবীনের অন্তর্ভুক্ত (৩:৪৫)। নৈকট্যপ্রাপ্ত ফেরেশতারা তাঁর বান্দা হতে কখনো অবজ্ঞা করে না (৪:১৭২)। অগ্রবর্তীরাই আল মুকাররাবূন (৫৬:১০ ও ৫৬:১১), আর ৫৬:৮৮ আয়াতের মৃত্যুপথযাত্রী মানুষটিও তাদের একজন হতে পারে। ৮৩:২১ আয়াতে তারা সৎকর্মশীলদের লিখিত আমলনামা প্রত্যক্ষ করে, আর ৮৩:২৮ আয়াতে পান করে এক ঝরনা থেকে।"
+          },
+          {
+            "en": "The word is the same; the One who brings near is not. Pharaoh offers a seat that depends on his favour and on a win, and that he can take back in a sentence, as 26:49 shows. In the other six verses the nearness is to the Lord of the worlds, the One the magicians would confess a few verses later (26:47 and 26:48). What they did when the staff swallowed their ropes is the subject of 26:46, whose reading sets Pharaoh's offered nearness beside the nearness of prostration. That contrast belongs there and is not retold here.",
+            "bn": "শব্দ একই, কিন্তু কাছে টানেন যিনি, তিনি এক নন। ফেরাউন যে আসনের কথা দেয়, তা তার মর্জি আর জয়ের উপর নির্ভরশীল, আর এক বাক্যেই সে তা ফিরিয়ে নিতে পারে। ২৬:৪৯ আয়াত সেটাই দেখায়। বাকি ছয়টি আয়াতে নৈকট্য রাব্বুল আলামীনের, যাঁর উপর যাদুকররা কয়েক আয়াত পরেই ঈমানের ঘোষণা দেবে (২৬:৪৭ ও ২৬:৪৮)। লাঠি যখন তাদের রশিগুলো গিলে ফেলল, তখন তারা কী করল, তা ২৬:৪৬ আয়াতের বিষয়। সেখানকার আলোচনায় ফেরাউনের প্রস্তাবিত নৈকট্যের পাশে রাখা হয়েছে সিজদার নৈকট্য। সেই তুলনা সেখানেই থাকুক, এখানে আর পুনরাবৃত্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Messengers Decline Payment",
+          "bn": "পাঁচ রাসূল, মজুরিতে না"
+        },
+        "p": [
+          {
+            "en": "The magicians' first words in this surah were about ajr, a wage, and Pharaoh's first word back granted it. The same surah later gives five messengers one sentence each about the same word. Nuh, Hud, Salih, Lut and Shu'ayb (AS) each tell their people: wa ma as'alukum 'alayhi min ajr, in ajriya illa 'ala rabbi al-'alamin, I do not ask you for any wage for it; my wage is only with the Lord of the worlds (26:109, 26:127, 26:145, 26:164 and 26:180). The reading of 7:113 already sets the magicians' question beside 26:109.",
+            "bn": "এ সূরায় যাদুকরদের প্রথম কথা ছিল আজর, অর্থাৎ মজুরি নিয়ে, আর ফেরাউনের প্রথম শব্দেই তা মঞ্জুর হয়েছিল। একই সূরা পরে পাঁচজন রাসূলের মুখে এই একই শব্দ নিয়ে একটি করে বাক্য রেখেছে। নূহ, হূদ, সালিহ, লূত ও শুআইব (আঃ) প্রত্যেকে নিজ নিজ কওমকে বলেন: ওয়া মা আসআলুকুম আলাইহি মিন আজর, ইন আজরিয়া ইল্লা আলা রাব্বিল আলামীন, এর জন্য আমি তোমাদের কাছে কোনো মজুরি চাই না, আমার মজুরি কেবল রাব্বুল আলামীনের কাছে (২৬:১০৯, ২৬:১২৭, ২৬:১৪৫, ২৬:১৬৪ ও ২৬:১৮০)। যাদুকরদের প্রশ্নকে ২৬:১০৯ আয়াতের পাশে রাখার কাজটি ৭:১১৩ আয়াতের আলোচনায় আগেই হয়েছে।"
+          },
+          {
+            "en": "The point here is narrower, and it concerns a title. Rabb al-'alamin, the Lord of the worlds, is where each of those five messengers keeps his wage, and it is the very title the magicians would use when they believed (26:47). In this verse both the wage and the nearness come from a throne. By 26:50, threatened with crucifixion, the same men answer: la dayr, inna ila rabbina munqalibun, no harm; to our Lord we will return. By 26:51 they hope their Lord will forgive them their sins, because they were the first of the believers.",
+            "bn": "এখানকার কথাটা আরও সরু, আর তা একটি উপাধি নিয়ে। রাব্বুল আলামীন, জগৎসমূহের প্রতিপালক: ওই পাঁচ রাসূলের প্রত্যেকে নিজের মজুরি রেখেছেন তাঁরই কাছে। আর ঈমান আনার সময় যাদুকররা ঠিক এই উপাধিটিই উচ্চারণ করবে (২৬:৪৭)। এ আয়াতে মজুরি আর নৈকট্য দুটোই আসছে এক সিংহাসন থেকে। অথচ ২৬:৫০ আয়াতে শূলে চড়ানোর হুমকির মুখে সেই লোকেরাই বলে: লা দাইর, ইন্না ইলা রাব্বিনা মুনকালিবূন, কোনো ক্ষতি নেই, আমরা আমাদের রবের কাছেই ফিরে যাব। ২৬:৫১ আয়াতে তারা আশা করে, প্রথম ঈমানদার হওয়ার কারণে তাদের রব তাদের গুনাহ মাফ করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Court's Bargain, Nothing More",
+          "bn": "এক দরবারের দরদাম মাত্র"
+        },
+        "p": [
+          {
+            "en": "None of the tafsir texts read for this verse attaches a hadith of the Prophet ﷺ to it, and none gives an occasion of revelation; it is narrative. One more thing needs saying plainly. The verse describes what a tyrant promised the hired men of his court, at one moment in one contest. It licenses nothing against any living person or community, nothing against anyone who is paid for a skill, and it is no warrant to call anyone today Pharaoh's magician. The magicians themselves did not stay where this verse leaves them (26:46 to 26:51).",
+            "bn": "এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, কোনো শানে নুযূলও দেয়নি। এটি কাহিনির বর্ণনা। আরেকটি কথা সোজাসুজি বলা দরকার। আয়াতটি জানায়, একটিমাত্র প্রতিযোগিতার এক মুহূর্তে এক জালিম শাসক তার দরবারের ভাড়াটে লোকদের কী প্রতিশ্রুতি দিয়েছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। দক্ষতার বিনিময়ে যে পারিশ্রমিক নেয়, তার বিরুদ্ধেও না। আজ কাউকে ফেরাউনের যাদুকর বলে দাগিয়ে দেওয়ার ছাড়পত্রও এটি নয়। যাদুকররা নিজেরাই এ আয়াতের জায়গায় থেমে থাকেনি (২৬:৪৬ থেকে ২৬:৫১)।"
+          },
+          {
+            "en": "What the verse offers instead is a mirror. Its offer is one every age knows: pay, then rank, then a place close to whoever holds power, on condition that one's skill is spent on his side. The verse records no hesitation from the magicians at this point and no question about whether Musa (AS) might be right; the next words are his. As-Sa'di's reading names what the bonus was for. A reader can ask the same of any offer that arrives with more than was asked, and of any seat that is promised only for a win.",
+            "bn": "এর বদলে আয়াতটি দেয় একটি আয়না। এখানকার প্রস্তাব সব যুগের চেনা: আগে টাকা, তারপর পদ, তারপর ক্ষমতাধরের কাছাকাছি জায়গা, শর্ত একটাই, নিজের দক্ষতা খরচ করতে হবে তার পক্ষে। এ মুহূর্তে যাদুকরদের কোনো দ্বিধা আয়াতে লেখা নেই। মূসা (আঃ) সত্যের উপর আছেন কি না, সে প্রশ্নও তারা তোলেনি। পরের কথাগুলো তাঁরই। বাড়তি দানটা কীসের জন্য ছিল, সা'দীর ব্যাখ্যা তা বলে দেয়। পাঠকও যেকোনো প্রস্তাবের বেলায় একই প্রশ্ন করতে পারেন, বিশেষ করে যে প্রস্তাব চাওয়ার চেয়ে বেশি নিয়ে আসে, আর যে আসনের কথা দেওয়া হয় শুধু জয়ের শর্তে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Nearness I Work For",
+          "bn": "কার নৈকট্যের জন্য খাটি"
+        },
+        "p": [
+          {
+            "en": "The verse leaves a question about direction. Most of us work to be near someone: an employer, a patron, a circle whose approval opens doors. Pharaoh's yes shows one shape such nearness can take. It rewards a win, it waits on the result, and it lasts as long as one stays useful. Before taking a seat near anyone powerful, it is worth asking what one will be expected to defeat in order to keep it, and whether that thing might turn out to be the truth.",
+            "bn": "আয়াতটি আমাদের সামনে রেখে যায় দিক নিয়ে একটি প্রশ্ন। আমরা প্রায় সবাই কারও না কারও কাছাকাছি থাকতে খাটি: মালিক, পৃষ্ঠপোষক, কিংবা এমন কোনো মহল যার সন্তুষ্টিতে দরজা খোলে। ফেরাউনের হ্যাঁ দেখায়, এমন নৈকট্য কেমন চেহারা নিতে পারে। তা জয়ের পুরস্কার, ফলাফলের অপেক্ষায় ঝুলে থাকে, আর টেকে ততদিন, যতদিন মানুষটি কাজে লাগে। কোনো ক্ষমতাবানের পাশে আসন নেওয়ার আগে তাই ভেবে দেখা ভালো, সে আসন ধরে রাখতে কীসের বিরুদ্ধে লড়তে হবে। আর সেই জিনিসটাই সত্য হয়ে দাঁড়ায় কি না।"
+          },
+          {
+            "en": "The magicians' story in this surah runs from a question about a wage to a hope of forgiveness. Between the two stands this verse, the moment when the most they could picture was a place beside the king. A few verses later the same men face that king's threat and say la dayr, no harm. The nearness worth working for is the one the Qur'an names in the other six verses that use this word: nearness to Allah, the Lord of the worlds, which is not in any king's gift to grant or to take back.",
+            "bn": "এ সূরায় যাদুকরদের কাহিনি শুরু হয় মজুরির প্রশ্ন দিয়ে, আর গিয়ে থামে মাগফিরাতের আশায়। দুইয়ের মাঝখানে এই আয়াত, যখন তাদের কল্পনার সবচেয়ে বড় প্রাপ্তি ছিল রাজার পাশে একটি আসন। কয়েক আয়াত পরে সেই রাজারই হুমকির মুখে তারা বলে, লা দাইর, কোনো ক্ষতি নেই। যে নৈকট্যের জন্য খাটা সার্থক, তার নাম কুরআন দিয়েছে এই শব্দের বাকি ছয়টি ব্যবহারে: আল্লাহর নৈকট্য, রাব্বুল আলামীনের নৈকট্য। কোনো রাজার সাধ্য নেই তা দেওয়ার, কিংবা কেড়ে নেওয়ার।"
+          }
+        ]
+      }
+    ]
+  },
   "26:44": {
     "sections": [
       {

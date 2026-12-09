@@ -49891,6 +49891,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the certainty you already have about what you see lead you on to its Lord; the heavens, the earth and everything between them, you included, belong to Him.",
     "lessonBn": "চোখে যা দেখেন, তা নিয়ে আপনার যে নিশ্চয়তা, তাকে তার রব পর্যন্ত পৌঁছাতে দিন। আসমান, যমীন আর এ দুয়ের মাঝের সবকিছু, আপনি নিজেও, তাঁরই।"
+  },
+  "26:42": {
+    "reflectionEn": "They had asked a single question: would there be a wage if they won? Pharaoh answered in one word, yes, and then added what they had not asked for. You will then be among those brought near: a seat close to the throne itself. It sounds like everything a skilled man could want, pay and rank and a place at the centre of power. But a small word sits in the middle of the promise: then. Only then, only if you win, only while you are useful against the man with the staff. A few verses on, the same king is threatening them with the cross. Whose nearness am I working to earn, and what am I expected to defeat to keep it?",
+    "reflectionBn": "তাদের প্রশ্ন ছিল একটাই: জিতলে পারিশ্রমিক মিলবে তো? ফেরাউন এক শব্দে জবাব দিল, হ্যাঁ। তারপর যা তারা চায়নি, তা-ও জুড়ে দিল: তখন তোমরা আমার নৈকট্যপ্রাপ্তদের দলে থাকবে, মানে একেবারে সিংহাসনের পাশে আসন। একজন দক্ষ মানুষের কাছে এর চেয়ে লোভনীয় আর কী হতে পারে? টাকা, মর্যাদা, সঙ্গে ক্ষমতার কেন্দ্রে জায়গা। কিন্তু প্রতিশ্রুতির ঠিক মাঝখানে বসে আছে ছোট্ট একটা শব্দ: তখন। কেবল তখনই, যদি জেতো, যতক্ষণ লাঠি হাতের ওই মানুষটির বিরুদ্ধে কাজে লাগো। কয়েক আয়াত পরেই সেই রাজা তাদের শূলে চড়ানোর হুমকি দিচ্ছে। আমি কার নৈকট্য পেতে খেটে যাচ্ছি? আর তা ধরে রাখতে আমাকে কীসের বিরুদ্ধে লড়তে হবে?",
+    "pointsEn": [
+      "When someone offers me more than I asked for, do I stop to ask what the extra is meant to buy?",
+      "Whose approval do I most want to sit close to, and what has keeping it asked of me so far?",
+      "Is there a favour I enjoy that lasts only while I stay useful, and how free does it leave me to change my mind?",
+      "Have I ever lent my skill to a side before asking whether that side was in the right?",
+      "Which nearness would I still want if I lost: nearness to a person, or nearness to Allah?"
+    ],
+    "pointsBn": [
+      "কেউ যখন আমার চাওয়ার চেয়ে বেশি দিতে চায়, আমি কি একটু থেমে ভাবি, বাড়তি জিনিসটা দিয়ে সে আসলে কী কিনতে চাইছে?",
+      "কার সন্তুষ্টির কাছাকাছি থাকতে আমি সবচেয়ে বেশি চাই? সেটা ধরে রাখতে এ পর্যন্ত আমাকে কী কী দিতে হয়েছে?",
+      "এমন কোনো সুবিধা কি ভোগ করছি, যা টিকে থাকে কেবল যতদিন আমি কাজে লাগি? মত বদলানোর স্বাধীনতা তা আমাকে কতটুকু দেয়?",
+      "কোনো পক্ষ ন্যায়ের উপর আছে কি না, তা জিজ্ঞেস করার আগেই কি কখনো নিজের দক্ষতা তাদের হাতে তুলে দিয়েছি?",
+      "হেরে গেলেও কোন নৈকট্য আমি চাইব: কোনো মানুষের, নাকি আল্লাহর?"
+    ],
+    "lessonEn": "A powerful person's favour often waits on a condition; before taking a seat near anyone, ask what it requires you to defeat, and seek the nearness to Allah that no defeat withdraws.",
+    "lessonBn": "ক্ষমতাবানের অনুগ্রহ প্রায়ই কোনো শর্তে ঝুলে থাকে। কারও পাশে আসন নেওয়ার আগে জেনে নিন, তার বিনিময়ে কীসের বিরুদ্ধে লড়তে হবে। আর খুঁজুন আল্লাহর নৈকট্য, কোনো পরাজয় যা কেড়ে নিতে পারে না।"
   }
 };
 
