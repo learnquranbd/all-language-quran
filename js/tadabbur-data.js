@@ -46217,6 +46217,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read the Qur'an as a message delivered to you: let its warnings stir you, its proofs settle your belief in one God, and its reminders change what you do.",
     "lessonBn": "কুরআনকে পড়ুন আপনার কাছে পৌঁছে দেওয়া বার্তা হিসেবে: এর সতর্কবাণী আপনাকে নাড়া দিক, এর প্রমাণ এক আল্লাহর প্রতি বিশ্বাসকে মজবুত করুক, আর এর উপদেশ আপনার কাজ বদলে দিক।"
+  },
+  "15:6": {
+    "reflectionEn": "They gave him his true title and then called him mad. O you upon whom the Reminder has been sent down: they meant it as a jeer, yet the words named exactly what he was. The insult that followed answered nothing he had said. It spared them the work of answering. He was calling them to leave what their fathers had held, and a label costs less than a reply. The Qur'an reports the charge as their words, and elsewhere answers it: by the favour of your Lord, you are not mad. When a call to change reaches me, do I weigh what is said, or do I reach for a name that lets me walk away from it?",
+    "reflectionBn": "আসল পরিচয় ধরেই তারা তাঁকে ডাকল, তারপর বলল পাগল। ওহে, যার উপর উপদেশবাণী নাযিল হয়েছে! কথাটা তারা বলেছিল ঠাট্টা করে, অথচ ঠিক এটাই ছিল তাঁর পরিচয়। এরপর যে গালি এল, তা তাঁর কোনো কথার জবাব ছিল না। গালি দিয়ে তারা জবাব দেওয়ার ঝামেলা থেকে বেঁচে গেল। তিনি ডাকছিলেন বাপদাদার ধরে রাখা পথ ছেড়ে আসতে, আর জবাব খোঁজার চেয়ে একটা তকমা লাগিয়ে দেওয়া অনেক সহজ। কুরআন অভিযোগটা তাদের মুখের কথা হিসেবেই জানায়, আর অন্য জায়গায় এর জবাবও দেয়: তোমার রবের অনুগ্রহে তুমি পাগল নও। বদলে যাওয়ার কোনো ডাক যখন আমার কাছে আসে, আমি কি কথাটা ওজন করে দেখি, নাকি এমন কোনো নাম খুঁজি, যা লাগিয়ে দিয়ে সরে পড়া যায়?",
+    "pointsEn": [
+      "When someone calls me to something better, do I answer what they said, or only what I think of them?",
+      "Which habit do I keep mainly because I found my elders on it, and have I ever asked whether it is right?",
+      "Have I used a word like extreme, naive or old-fashioned to avoid weighing a sincere piece of advice?",
+      "When I am laughed at for holding to the Qur'an, do I remember that the Qur'an itself answered the charge against the Prophet ﷺ?",
+      "Do I ask for proof only from the things I already dislike, and accept what I like without any?"
+    ],
+    "pointsBn": [
+      "কেউ যখন আমাকে ভালো কিছুর দিকে ডাকে, আমি কি তার কথার জবাব দিই, নাকি শুধু তাকে নিয়ে আমার ধারণার?",
+      "কোন অভ্যাসটা আমি ধরে রেখেছি মূলত এ কারণে যে মুরুব্বিদের এভাবেই দেখেছি? সেটা ঠিক কি না, কখনো কি নিজেকে জিজ্ঞেস করেছি?",
+      "আন্তরিক কোনো উপদেশ ওজন করে দেখার ঝামেলা এড়াতে আমি কি কখনো 'কট্টর', 'সরল' বা 'সেকেলে' জাতীয় শব্দ ব্যবহার করেছি?",
+      "কুরআন আঁকড়ে থাকার জন্য লোকে যখন হাসে, আমার কি মনে পড়ে যে নবী ﷺ-এর বিরুদ্ধে ওঠা অভিযোগের জবাব কুরআন নিজেই দিয়েছে?",
+      "প্রমাণ কি আমি কেবল অপছন্দের জিনিসের কাছেই চাই, আর পছন্দের জিনিস কোনো প্রমাণ ছাড়াই মেনে নিই?"
+    ],
+    "lessonEn": "Answer a call to the truth by weighing it, not by labelling the one who brings it: an insult is not a reply, and an inherited habit is not a proof.",
+    "lessonBn": "সত্যের ডাক এলে বাহককে তকমা না লাগিয়ে কথাটা ওজন করে দেখুন। গালি কোনো জবাব নয়, আর উত্তরাধিকারে পাওয়া অভ্যাস কোনো প্রমাণ নয়।"
   }
 };
 

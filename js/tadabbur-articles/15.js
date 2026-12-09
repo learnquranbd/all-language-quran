@@ -299,6 +299,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Right After the Fixed Terms",
+          "bn": "নির্ধারিত মেয়াদের ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "The passage turns here from a warning to a scene. Verses 15:3 to 15:5 tell the Prophet ﷺ to leave the deniers to their eating and their distracting hopes, and say that every town that was destroyed had a known term, which no nation can bring forward or put back. Then 15:6 reports what those deniers were saying in the meantime: wa-qalu ya ayyuha lladhi nuzzila 'alayhi dh-dhikru innaka la-majnun, and they said, O you upon whom the Reminder has been sent down, you are surely mad. The charge is theirs, and the surah goes on to answer it.",
+            "bn": "এখানে এসে সতর্কবাণী থেকে কথা মোড় নেয় একটা দৃশ্যের দিকে। ১৫:৩ থেকে ১৫:৫ আয়াত নবী ﷺ-কে বলে, অস্বীকারকারীদের খাওয়াদাওয়া আর উদাসীন করে রাখা আশার মধ্যে ছেড়ে দিতে। সেখানে এ কথাও আছে যে, ধ্বংস হওয়া প্রতিটি জনপদের জন্য নির্দিষ্ট মেয়াদ লেখা ছিল, কোনো জাতি তা এগিয়ে আনতে বা পিছিয়ে দিতে পারে না। এরপর ১৫:৬ আয়াত জানায়, এর মধ্যে ওই অস্বীকারকারীরা কী বলছিল: ওয়া কালূ ইয়া আইয়ুহাল্লাযী নুযযিলা আলাইহিয যিকরু ইন্নাকা লামাজনূন। তারা বলল, ওহে, যার উপর উপদেশবাণী নাযিল হয়েছে, তুমি তো নিশ্চয়ই পাগল। অভিযোগটা তাদের, আর সূরা সামনে গিয়ে এর জবাব দেয়।"
+          },
+          {
+            "en": "The commentators name the speakers in slightly different ways. At-Tabari writes the verse as words spoken to the Prophet ﷺ himself: these idolaters of your people said to you, O Muhammad. Al-Qurtubi says it was said by the disbelievers of Quraysh, and al-Baghawi glosses wa-qalu, and they said, as the idolaters of Makkah. The Muyassar and as-Sa'di both call them al-mukadhdhibun, those who denied him. Ibn Kathir opens with what the words show about the speakers: Allah is telling us of their disbelief, their insolence and their stubbornness, kufrihim wa-'utuwwihim wa-'inadihim, in saying this.",
+            "bn": "কারা বলেছিল, তাফসীরকারেরা তা একটু ভিন্ন ভিন্ন ভাষায় জানান। তাবারী আয়াতটিকে লেখেন সরাসরি নবী ﷺ-কে শোনানো কথা হিসেবে: হে মুহাম্মাদ, তোমার কওমের এই মুশরিকরা তোমাকে বলল। কুরতুবী বলেন, কথাটা বলেছিল কুরাইশের কাফিররা। বাগাভী ওয়া কালূ, অর্থাৎ 'তারা বলল'-এর ব্যাখ্যায় লেখেন: মক্কার মুশরিকরা। মুয়াসসার ও সা'দী দুজনেই তাদের বলেন আল-মুকাযযিবূন, যারা তাঁকে মিথ্যা বলেছিল। ইবন কাসীর শুরু করেন কথাটা বক্তাদের সম্পর্কে কী জানিয়ে দেয় তা দিয়ে। তাঁর ভাষায়, এ কথা বলার মধ্য দিয়ে আল্লাহ আমাদের জানাচ্ছেন তাদের কুফর, ঔদ্ধত্য আর হঠকারিতার খবর: কুফরিহিম ওয়া উতুওয়্যিহিম ওয়া ইনাদিহিম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Title Said as a Jeer",
+          "bn": "ঠাট্টার সুরে দেওয়া উপাধি"
+        },
+        "p": [
+          {
+            "en": "The address is the strange part of the sentence. Ya ayyuha lladhi nuzzila 'alayhi dh-dhikr names the Prophet ﷺ by exactly what Muslims affirm of him: the one to whom the Reminder came down. Four of the fetched commentators say it was spoken in mockery. Al-Qurtubi says the Quraysh said it 'ala jihat al-istihza', by way of ridicule. The Muyassar sets the same word, istihza'an, in front of the whole sentence. As-Sa'di doubles it: istihza'an wa-sukhriyyatan, in mockery and derision. The words of the title were true; the voice that said them was sneering.",
+            "bn": "বাক্যের অদ্ভুত অংশটা হলো সম্বোধন। ইয়া আইয়ুহাল্লাযী নুযযিলা আলাইহিয যিকর বলে তারা নবী ﷺ-কে ডাকল ঠিক সেই পরিচয়ে, যা মুসলিমরা তাঁর ব্যাপারে বিশ্বাস করে: যাঁর উপর উপদেশবাণী নেমে এসেছে। এখানে যেসব তাফসীর দেখা হয়েছে, তার চারটি বলে, কথাটা ছিল ঠাট্টা। কুরতুবী বলেন, কুরাইশরা এটা বলেছিল আলা জিহাতিল ইসতিহযা, বিদ্রূপের ছলে। মুয়াসসার পুরো বাক্যের আগে বসিয়ে দেয় একই শব্দ: ইসতিহযাআন। সা'দী শব্দটা দ্বিগুণ করেন: ইসতিহযাআন ওয়া সুখরিয়্যাতান, উপহাস আর তামাশা করে। উপাধির শব্দগুলো ছিল সত্য। যে গলায় তা উচ্চারিত হলো, তাতে ছিল তাচ্ছিল্য।"
+          },
+          {
+            "en": "Al-Baghawi is the most exact about where the mockery lay. They meant Muhammad ﷺ by the address, he writes, and they mentioned the sending down of the Reminder by way of mockery: wa-dhakaru tanzil adh-dhikr 'ala sabil al-istihza'. Ibn Kathir and as-Sa'di frame the same phrase as a claim they rejected. Ibn Kathir glosses it as alladhi yadda'i dhalika, the one who claims that, and as-Sa'di adds 'ala za'mika, on your claim. One reading, two emphases: the first group stresses the scorn in the voice, the second the denial behind it.",
+            "bn": "ঠাট্টাটা ঠিক কোথায়, সে ব্যাপারে বাগাভী সবচেয়ে সুনির্দিষ্ট। তিনি লেখেন, এ সম্বোধনে তারা মুহাম্মাদ ﷺ-কেই বুঝিয়েছিল, আর উপদেশবাণী নাযিলের কথাটা তুলেছিল বিদ্রূপের পথ ধরে: ওয়া যাকারূ তানযীলায যিকরি আলা সাবীলিল ইসতিহযা। ইবন কাসীর ও সা'দী একই কথাকে দেখেন এমন এক দাবি হিসেবে, যা তারা মানত না। ইবন কাসীরের ব্যাখ্যা: আল্লাযী ইয়াদ্দাঈ যালিক, যে এমন দাবি করে। সা'দী যোগ করেন আলা যা'মিক, তোমার দাবি অনুযায়ী। পাঠ একটাই, জোর দুই জায়গায়। প্রথম দল জোর দেন গলার তাচ্ছিল্যে, দ্বিতীয় দল তার পেছনের অস্বীকারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reminder in Their Mouths",
+          "bn": "তাদের মুখে উপদেশবাণী"
+        },
+        "p": [
+          {
+            "en": "What is the Dhikr they named? The commentators answer briefly. Al-Baghawi glosses it as al-Qur'an, and the Muyassar writes al-Qur'an straight into its paraphrase in place of adh-dhikr. At-Tabari gives the word a little more room: it is the Qur'an, alladhi dhakara Allahu fihi mawa'iza khalqihi, in which Allah set down admonitions for His creation. On his gloss the name points to what the Book holds. It is called a Reminder because it carries admonitions, words addressed to people so that they take heed, and that is the Book the mockers were naming.",
+            "bn": "তারা যে যিকরের নাম নিল, সেটা কী? তাফসীরকারেরা সংক্ষেপে উত্তর দেন। বাগাভী এর ব্যাখ্যা করেন আল-কুরআন বলে। মুয়াসসার আয-যিকরের জায়গায় সরাসরি আল-কুরআন বসিয়েই ভাবার্থ লেখে। তাবারী শব্দটাকে আরেকটু জায়গা দেন। তাঁর ভাষায়, এ সেই কুরআন, আল্লাযী যাকারাল্লাহু ফীহি মাওয়াইযা খালকিহী, যার মধ্যে আল্লাহ তাঁর সৃষ্টির জন্য উপদেশগুলো লিখে রেখেছেন। তাঁর ব্যাখ্যায় নামটাই বলে দেয় কিতাবের ভেতরে কী আছে। একে উপদেশবাণী বলা হয়, কারণ এতে আছে নসীহত, মানুষকে সজাগ করার জন্য বলা কথা। ঠাট্টাকারীরা নাম নিচ্ছিল এই কিতাবেরই।"
+          },
+          {
+            "en": "The verb in their sentence is passive, nuzzila, has been sent down, and in their mouths it names no one as the sender. The surah does not leave that gap open for long. A few verses later, in 15:9, Allah uses the same verb with Himself as its subject; the article on that verse follows the echo, so it is only pointed to here. For this verse the point is smaller and sharper. Even while ridiculing him, the deniers identified the Prophet ﷺ by the Book he brought, and the Book is what the surah goes on to defend.",
+            "bn": "তাদের বাক্যের ক্রিয়াটি কর্মবাচ্যে: নুযযিলা, নাযিল করা হয়েছে। তাদের মুখে কে নাযিল করল, তার কোনো নাম নেই। সূরা এই ফাঁক বেশিক্ষণ খোলা রাখে না। কয়েক আয়াত পরে ১৫:৯ আয়াতে আল্লাহ একই ক্রিয়া ব্যবহার করেন, আর কর্তা হিসেবে নিজেকেই বলেন। সেই প্রতিধ্বনির আলোচনা ওই আয়াতের প্রবন্ধে আছে, তাই এখানে শুধু ইঙ্গিত রইল। এ আয়াতের কথাটা ছোট, কিন্তু ধারালো। নবী ﷺ-কে বিদ্রূপ করার সময়ও অস্বীকারকারীরা তাঁকে চিনিয়েছে তাঁর আনা কিতাব দিয়ে। আর সূরা সামনে গিয়ে সেই কিতাবেরই পক্ষে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gods, Fathers, and One Man's Word",
+          "bn": "উপাস্য, বাপদাদা আর একজনের কথা"
+        },
+        "p": [
+          {
+            "en": "The Muyassar paraphrases their la-majnun as la-dhahibu l-'aql, one whose reason has gone. That was what they meant, and it is recorded here only as their claim. The commentators turn at once to a different question: on what ground did the deniers say it? All three who answer name the same ground, his call. At-Tabari puts it in their voice: you are mad fi du'a'ika iyyana ila an nattabi'aka wa-nadhara alihatana, in your calling us to follow you and to leave our gods. On his reading the offence was the call to give up their gods.",
+            "bn": "মুয়াসসার তাদের লামাজনূন কথাটির ভাবার্থ করে লাযাহিবুল আকল দিয়ে, অর্থাৎ যার বুদ্ধি লোপ পেয়েছে। তারা এটাই বোঝাতে চেয়েছিল, আর এখানে কথাটা রাখা হলো কেবল তাদের দাবি হিসেবে। তাফসীরকারেরা সঙ্গে সঙ্গে অন্য একটা প্রশ্নে চলে যান: কিসের ভিত্তিতে অস্বীকারকারীরা এ কথা বলল? যে তিনজন উত্তর দেন, তাঁরা সবাই একই ভিত্তির কথা বলেন: তাঁর দাওয়াত। তাবারী কথাটা বসান তাদেরই মুখে। তুমি পাগল, ফী দুআইকা ইয়্যানা ইলা আন নাত্তাবিআকা ওয়া নাযারা আলিহাতানা। অর্থাৎ, তুমি যে আমাদের ডাকছ তোমার অনুসরণ করতে আর আমাদের উপাস্যদের ছেড়ে দিতে। তাবারীর পাঠে আপত্তির জায়গা ছিল উপাস্যদের ছেড়ে দেওয়ার ডাক।"
+          },
+          {
+            "en": "Ibn Kathir keeps the same call and names a different thing to be left: wa-tarki ma wajadna 'alayhi aba'ana, and leaving what we found our fathers upon. The abridged English renders it as by your invitation to us to follow you and leave the way of our forefathers. As-Sa'di keeps the fathers and adds a reason of his own. They called him mad, he writes, idh tazunnu anna sanattabi'uka wa-natruku ma wajadna 'alayhi aba'ana li-mujarradi qawlika: since you suppose that we will follow you and abandon what we found our fathers upon, merely on your word.",
+            "bn": "ইবন কাসীর দাওয়াতের কথাটা ঠিক রাখেন, কিন্তু ছেড়ে দেওয়ার বিষয় হিসেবে বলেন অন্য জিনিস: ওয়া তারকি মা ওয়াজাদনা আলাইহি আবাআনা, আর বাপদাদাকে যে পথে পেয়েছি তা ছেড়ে দেওয়া। সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা এসেছে এভাবে: তোমার অনুসরণ করতে আর পূর্বপুরুষদের পথ ছাড়তে আমাদের প্রতি তোমার আহ্বানের কারণে। সা'দী বাপদাদার কথা রাখেন, সঙ্গে নিজের একটা কারণও জোড়েন। তিনি লেখেন, তারা তাঁকে পাগল বলেছিল, ইয তাযুন্নু আন্না সানাত্তাবিউকা ওয়া নাতরুকু মা ওয়াজাদনা আলাইহি আবাআনা লিমুজাররাদি কাওলিক। অর্থাৎ, কারণ তুমি ভাবছ, শুধু তোমার মুখের কথায় আমরা তোমার পেছনে চলব আর বাপদাদার পথ ছেড়ে দেব।"
+          },
+          {
+            "en": "The three accounts differ in emphasis, not in substance. At-Tabari places the offence in their gods, Ibn Kathir in inherited custom, and as-Sa'di in the expectation of being followed on his word alone. This article keeps all three and settles none. The Qur'an itself reports the same pairing elsewhere, in 37:36, where deniers ask, are we to leave our gods for a mad poet? That is the Qur'an's own record of what deniers said, not a gloss any commentator gives on this verse. As-Sa'di's phrase, on your word alone, also leads straight into the next verse.",
+            "bn": "তিনটি ব্যাখ্যার পার্থক্য জোরের জায়গায়, মূল কথায় নয়। তাবারী আপত্তির কেন্দ্র রাখেন তাদের উপাস্যে। ইবন কাসীর রাখেন উত্তরাধিকারে পাওয়া রীতিতে। আর সা'দী রাখেন এই প্রত্যাশায় যে শুধু তাঁর কথাতেই লোকে তাঁর অনুসরণ করবে। এ প্রবন্ধ তিনটিই রাখছে, কোনোটির পক্ষে রায় দিচ্ছে না। কুরআন নিজেও অন্য জায়গায় এই জোড়া কথা তুলে এনেছে। ৩৭:৩৬ আয়াতে অস্বীকারকারীরা জিজ্ঞেস করে, এক পাগল কবির কথায় কি আমরা আমাদের উপাস্যদের ছেড়ে দেব? এটা অস্বীকারকারীদের কথার কুরআনি বিবরণ, এ আয়াতের কোনো তাফসীরকারের ব্যাখ্যা নয়। সা'দীর কথাটা, শুধু তোমার মুখের কথায়, আমাদের সোজা নিয়ে যায় পরের আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered in the Same Frame",
+          "bn": "একই গড়নে দেওয়া জবাব"
+        },
+        "p": [
+          {
+            "en": "Their sentence is built for emphasis: inna, surely, joined to ka, you, and then the lam of emphasis on majnun. It is the language of people announcing a settled verdict. This article repeats that verdict only as their words, made by men who, on the commentators' account, were mocking. Notice too what the reason they gave was about. Every ground the commentators record concerns what he was calling them to: their gods, their fathers' way, his word. None of it concerns the soundness of the man himself, whose honour the Qur'an defends in plain terms.",
+            "bn": "তাদের বাক্যটা বানানো হয়েছে জোর দেওয়ার জন্য: ইন্না, নিশ্চয়ই, তার সঙ্গে কা, তুমি, তারপর মাজনূন শব্দের আগে জোর দেওয়ার লাম। ভাষাটা এমন লোকের, যারা পাকা রায় ঘোষণা করছে। এ প্রবন্ধ সেই রায় উদ্ধৃত করছে শুধু তাদের কথা হিসেবে। তাফসীরকারদের বিবরণে এ কথা যারা বলেছিল, তারা ঠাট্টা করছিল। আরেকটা জিনিস খেয়াল করার মতো। তাফসীরকারেরা যত কারণ উল্লেখ করেছেন, সবই তাঁর দাওয়াতের বিষয় নিয়ে: তাদের উপাস্য, বাপদাদার পথ, তাঁর মুখের কথা। মানুষটির নিজের সুস্থতা নিয়ে এর কোনোটিই নয়। আর তাঁর মর্যাদার পক্ষে কুরআন দাঁড়িয়েছে স্পষ্ট ভাষায়।"
+          },
+          {
+            "en": "The Qur'an answers the charge in its own words, in several surahs. In 68:2 Allah says, ma anta bi-ni'mati rabbika bi-majnun: you are not, by the favour of your Lord, mad. In 52:29 the Prophet ﷺ is told to go on reminding, for by the favour of his Lord he is neither a soothsayer nor mad. In 81:22, wa-ma sahibukum bi-majnun, its hearers are told that their companion is not mad. In 7:184 and 34:46 the Qur'an says the same of their companion and adds that he is a warner.",
+            "bn": "কুরআন নিজের ভাষায় একাধিক সূরায় এ অভিযোগের জবাব দিয়েছে। ৬৮:২ আয়াতে আল্লাহ বলেন, মা আনতা বিনি'মাতি রাব্বিকা বিমাজনূন: তোমার রবের অনুগ্রহে তুমি পাগল নও। ৫২:২৯ আয়াতে নবী ﷺ-কে বলা হয় উপদেশ দিয়ে যেতে, কারণ রবের অনুগ্রহে তিনি গণকও নন, পাগলও নন। ৮১:২২ আয়াতে, ওয়া মা সাহিবুকুম বিমাজনূন, যারা তাঁকে চিনত তাদের জানানো হয়, তোমাদের সঙ্গী পাগল নন। ৭:১৮৪ ও ৩৪:৪৬ আয়াতেও কুরআন তাদের সঙ্গী সম্পর্কে একই কথা বলে, আর যোগ করে যে তিনি একজন সতর্ককারী।"
+          },
+          {
+            "en": "Set side by side, two sentences share a frame. They said innaka la-majnun, surely you are mad. Two verses after 68:2, in 68:4, Allah says wa-innaka la-'ala khuluqin 'azim, and surely you are of a mighty character. Both join inna to you and add the lam of emphasis. None of the commentaries fetched for 15:6 makes this comparison; it is a reader's observation from the wording of the two verses. What it shows is simple: the emphasis the mockers spent on an insult, the Qur'an spends on praise of the same man.",
+            "bn": "দুটি বাক্য পাশাপাশি রাখলে দেখা যায়, গড়ন একই। তারা বলেছিল, ইন্নাকা লামাজনূন, তুমি তো নিশ্চয়ই পাগল। ৬৮:২ আয়াতের দুই আয়াত পরে, ৬৮:৪ আয়াতে আল্লাহ বলেন, ওয়া ইন্নাকা লাআলা খুলুকিন আযীম, আর নিশ্চয়ই তুমি মহান চরিত্রের অধিকারী। দুটিতেই ইন্না যুক্ত হয়েছে 'তুমি'-র সঙ্গে, আর আছে জোর দেওয়ার লাম। ১৫:৬ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটি এই তুলনা করেনি। এটা দুই আয়াতের শব্দ দেখে একজন পাঠকের পর্যবেক্ষণ। কথাটা সহজ: ঠাট্টাকারীরা যে জোর খরচ করেছিল গালিতে, কুরআন সেই জোর খরচ করে একই মানুষের প্রশংসায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Jeer to Demand",
+          "bn": "বিদ্রূপ থেকে দাবিতে"
+        },
+        "p": [
+          {
+            "en": "The Muyassar does not stop at the end of 15:6. It runs the next verse into the same speech: after the insult comes, why do you not bring us the angels, if you are truthful, to bear witness that Allah sent you? Ibn Kathir, in the abridged English, glosses 15:7 the same way: angels to bear witness that what he brought is true. Read like this, the jeer and the demand belong together. Having refused to take his word, as as-Sa'di frames their complaint, they ask for a witness from heaven to settle the matter.",
+            "bn": "মুয়াসসার ১৫:৬ আয়াতের শেষে থেমে যায় না। পরের আয়াতকেও সে একই কথার ভেতরে টেনে আনে। গালির পরেই আসে: তুমি সত্যবাদী হলে আমাদের কাছে ফেরেশতা আনছ না কেন, যারা সাক্ষ্য দেবে যে আল্লাহ তোমাকে পাঠিয়েছেন? সংক্ষিপ্ত ইংরেজি সংস্করণে ইবন কাসীরও ১৫:৭ আয়াতের একই ব্যাখ্যা দেন: এমন ফেরেশতা, যারা সাক্ষ্য দেবে যে তিনি যা এনেছেন তা সত্য। এভাবে পড়লে বিদ্রূপ আর দাবি একসঙ্গে বাঁধা। সা'দী তাদের আপত্তিকে যেভাবে সাজান, সে অনুযায়ী তারা তাঁর মুখের কথা মানেনি। তাই ব্যাপারটা মীমাংসা করতে তারা চাইল আসমান থেকে কোনো সাক্ষী।"
+          },
+          {
+            "en": "Ibn Kathir sets this demand beside two others that the Qur'an records. Pharaoh asked why bracelets of gold had not been placed on Musa (AS), or angels come with him in company (43:53). And those who do not expect to meet Allah asked why angels were not sent down to them, or why they did not see their Lord; on the day they do see the angels there will be no good news for the criminals (25:21 and 25:22). The reply to the demand comes in 15:8, that the angels are sent down only with the truth, and it belongs to that verse.",
+            "bn": "ইবন কাসীর এ দাবির পাশে রাখেন কুরআনে উল্লেখ করা আরও দুটি দাবি। ফিরআউন জানতে চেয়েছিল, মূসা (আঃ)-কে কেন সোনার কাঁকন পরানো হলো না, কিংবা তাঁর সঙ্গে সারি বেঁধে ফেরেশতারা কেন এল না (৪৩:৫৩)। আর যারা আল্লাহর সাক্ষাতের আশা রাখে না, তারা বলেছিল, আমাদের কাছে ফেরেশতা নামানো হয় না কেন, কিংবা আমরা আমাদের রবকে দেখি না কেন। যেদিন তারা সত্যিই ফেরেশতাদের দেখবে, সেদিন অপরাধীদের জন্য কোনো সুসংবাদ থাকবে না (২৫:২১ ও ২৫:২২)। দাবির জবাব আসে ১৫:৮ আয়াতে: ফেরেশতা নামানো হয় কেবল সত্য নিয়ে। সে আলোচনা ওই আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Words, Reported as Theirs",
+          "bn": "যার কথা, তার নামেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what one group said to the Prophet ﷺ in Makkah: the disbelievers of Quraysh in al-Qurtubi, the idolaters of Makkah in al-Baghawi. It describes what the text describes. It licenses nothing against any living person or community, and it gives no one the right to brand a critic, a neighbour of another faith or anyone else as one of these mockers on the strength of this verse. The charge of madness belongs to those who made it, and it is repeated here only as theirs, never as a description of him ﷺ.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মক্কায় একটি দল নবী ﷺ-কে যা বলেছিল, আয়াতটি তা-ই জানায়। কুরতুবীর মতে তারা কুরাইশের কাফির, বাগাভীর মতে মক্কার মুশরিক। আয়াতের ভাষা যা বর্ণনা করে, আয়াত তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এর জোরে কোনো সমালোচক, ভিন্ন ধর্মের প্রতিবেশী বা অন্য কাউকে সেই ঠাট্টাকারীদের একজন বলে দাগিয়ে দেওয়ার অধিকার কারও নেই। পাগল বলার অভিযোগটা যারা তুলেছিল, তাদেরই। এখানে তা উদ্ধৃত হয়েছে কেবল তাদের কথা হিসেবে, কখনোই তাঁর ﷺ বর্ণনা হিসেবে নয়।"
+          },
+          {
+            "en": "The sources fetched for this verse are short, and this article does not stretch them. None of them attaches a hadith to 15:6, so this article quotes none, and none reports a particular occasion for its revelation; its setting is its place in the passage. Ma'arif al-Qur'an files one comment under 15:3 to 15:7, but that comment discusses only 15:3 and the hopes that distract, so it adds nothing here. The comfort that messengers before him were mocked too comes in 15:10 and 15:11, and is read in its own place.",
+            "bn": "এ আয়াতের জন্য যেসব উৎস দেখা হয়েছে, সেগুলো ছোট, আর এ প্রবন্ধ সেগুলোকে টেনে লম্বা করেনি। কোনোটিই ১৫:৬ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস উদ্ধৃত হয়নি। কোনোটিতে আয়াতটি নাযিলের নির্দিষ্ট কোনো উপলক্ষের বিবরণও নেই। এর প্রেক্ষাপট হলো অংশটির ভেতরে এর অবস্থান। মাআরিফুল কুরআন ১৫:৩ থেকে ১৫:৭ আয়াতের অধীনে একটিমাত্র আলোচনা রাখে, কিন্তু সেখানে কথা শুধু ১৫:৩ আয়াত আর উদাসীন করে রাখা আশা নিয়ে। তাই এখানে তা থেকে নেওয়ার কিছু নেই। তাঁর আগের রসূলদের নিয়েও ঠাট্টা হয়েছিল, এই সান্ত্বনা আসে ১৫:১০ ও ১৫:১১ আয়াতে, আর সেখানেই তার আলোচনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Label Instead of an Answer",
+          "bn": "জবাবের বদলে একটা তকমা"
+        },
+        "p": [
+          {
+            "en": "The verse turns towards the reader once one notices what the charge did for those who made it. In the commentators' accounts, the Prophet ﷺ had asked them to follow him and to leave their gods and their fathers' way. That was a claim to be weighed. They did not weigh it. They gave it a name, and the name made weighing unnecessary. The pattern did not end in Makkah. When a sincere word asks me to change something I inherited, it is easier to call the speaker extreme or naive than to ask whether he is right.",
+            "bn": "অভিযোগটা যারা তুলেছিল, তাদের জন্য সেটা কী কাজ করল, তা খেয়াল করলে আয়াত পাঠকের দিকে ফিরে আসে। তাফসীরকারদের বিবরণে নবী ﷺ তাদের ডেকেছিলেন তাঁর অনুসরণ করতে, উপাস্য আর বাপদাদার পথ ছেড়ে দিতে। এ এমন এক দাবি, যা ওজন করে দেখার কথা। তারা ওজন করেনি। তারা এর একটা নাম দিয়ে দিল, আর নামটাই ওজন করার দরকার ফুরিয়ে দিল। এ ধারা মক্কায় শেষ হয়নি। উত্তরাধিকারে পাওয়া কোনো কিছু বদলাতে যখন কোনো আন্তরিক কথা আমাকে ডাকে, তখন বক্তাকে কট্টর বা সরল বলে দেওয়া সহজ। সে ঠিক বলছে কি না, সেই প্রশ্ন করা কঠিন।"
+          },
+          {
+            "en": "As-Sa'di's gloss sharpens the question. In his reading they found it absurd to be asked to follow on his word alone, yet the custom they were defending is named, in the words he gives them, only as what they found their fathers upon. A reader can ask which of his own habits would survive the demand for proof he makes of others. And whoever is mocked for holding to the Qur'an can remember that the Book named in this taunt is the same Book that answers it: by the favour of your Lord, you are not mad.",
+            "bn": "সা'দীর ব্যাখ্যা প্রশ্নটাকে আরও ধারালো করে। তাঁর পাঠে, শুধু তাঁর মুখের কথায় অনুসরণ করতে বলাটাই তাদের কাছে অযৌক্তিক ঠেকেছিল। অথচ যে রীতি তারা আঁকড়ে ছিল, সা'দী তাদের মুখে যে কথা বসান, তাতে সেই রীতির পরিচয় কেবল এটুকুই: বাপদাদাকে এ পথে পেয়েছি। অন্যের কাছে আমি যে প্রমাণ চাই, আমার নিজের কোন অভ্যাস সেই প্রমাণের দাবিতে টিকবে, পাঠক নিজেকে এ প্রশ্ন করতে পারেন। আর কুরআন আঁকড়ে থাকার জন্য যাকে নিয়ে লোকে হাসে, তিনি মনে রাখতে পারেন: এই বিদ্রূপে যে কিতাবের নাম এসেছে, জবাবও দিয়েছে সেই কিতাবই। তোমার রবের অনুগ্রহে তুমি পাগল নও।"
+          }
+        ]
+      }
+    ]
+  },
   "15:9": {
     "sections": [
       {
