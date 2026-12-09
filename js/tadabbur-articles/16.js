@@ -8183,6 +8183,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:117": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence Closed in Five Words",
+          "bn": "পাঁচ শব্দে কথার শেষ"
+        },
+        "p": [
+          {
+            "en": "Mata'un qalilun wa-lahum 'adhabun alim: a little enjoyment, and theirs is a painful punishment. In Arabic the verse is five words, and none of them is a verb. It completes 16:116, which forbade calling anything lawful or forbidden by the lie the tongue describes, so as to invent falsehood about Allah, and which closed on the verdict that those who invent falsehood about Allah will not succeed. This verse follows with the account in two halves: what such people have now, and what is theirs after it.",
+            "bn": "মাতাউন কালীলুন ওয়া লাহুম আযাবুন আলীম: সামান্য ভোগ, আর তাদের জন্য যন্ত্রণাদায়ক শাস্তি। আরবিতে আয়াতটি পাঁচ শব্দের, আর তার একটিও ক্রিয়া নয়। এটি ১৬:১১৬ আয়াতের কথা পূর্ণ করে। সেখানে নিষেধ করা হয়েছিল, জিহ্বা যে মিথ্যা বানায় তার ভিত্তিতে কোনো কিছুকে হালাল বা হারাম বলা চলবে না, কারণ তাতে আল্লাহর নামে মিথ্যা রচনা হয়। আয়াতটি শেষ হয়েছিল এই রায়ে: যারা আল্লাহর নামে মিথ্যা রচনা করে, তারা সফল হয় না। এবার এই আয়াত হিসাবটা দেয় দুই ভাগে। এখন তাদের হাতে কী, আর এরপর তাদের জন্য কী।"
+          },
+          {
+            "en": "The setting is a passage about food. 16:114 told the believers to eat the lawful and good things Allah provided and to be grateful, 16:115 named the things He did forbid, and 16:116 turned against those who forbid and permit on their own authority. At-Tabari, in the text filed under this verse, brings Mujahid's word, in two reports, on what that invented lawful and forbidden was: the bahira and the sa'iba. Those cattle belong to the neighbouring verse and are discussed there, so they stay there.",
+            "bn": "প্রসঙ্গটা খাবার নিয়ে। ১৬:১১৪ আয়াতে মুমিনদের বলা হয়েছে, আল্লাহর দেওয়া হালাল ও পবিত্র রিযিক খাও আর শোকর করো। ১৬:১১৫ আয়াতে এসেছে তিনি যা হারাম করেছেন তার নাম। আর ১৬:১১৬ আয়াত ঘুরে দাঁড়িয়েছে তাদের বিরুদ্ধে, যারা নিজের এখতিয়ারে হারাম-হালাল ঠিক করে। এই আয়াতের ঘরে রাখা তাবারীর লেখায় মুজাহিদের একটি কথা আছে, দুটি বর্ণনায়। বানানো সেই হালাল-হারাম কী ছিল? তাঁর জবাব: বাহীরা ও সাইবা। এই পশুগুলোর আলোচনা পাশের আয়াতেই হয়ে গেছে, তাই তা সেখানেই থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised With Nothing Before It",
+          "bn": "আগে কিছু নেই, তবু পেশ"
+        },
+        "p": [
+          {
+            "en": "The first two words stand in the nominative, mata'un qalilun, though nothing in the verse appears to govern them. At-Tabari explains the case directly. It is raised, he says, because the meaning is either the thing they are in of this world is a little enjoyment, or theirs is a little enjoyment in this world. In the first reading the missing piece is the subject, and the verse names what their present state amounts to. In the second the missing piece is the predicate, and the verse names a share that belongs to them.",
+            "bn": "প্রথম দুটি শব্দ, মাতাউন কালীলুন, পেশযুক্ত। অথচ আয়াতে এমন কিছু চোখে পড়ে না যা এদের পেশ দেবে। তাবারী কারণটা সরাসরি বলেন। শব্দ দুটি পেশ পেয়েছে, কারণ অর্থ দুটির একটি। হয়তো: দুনিয়ার যে অবস্থায় তারা আছে, তা সামান্য ভোগ। নয়তো: দুনিয়াতে তাদের জন্য আছে সামান্য ভোগ। প্রথম পাঠে না-বলা অংশটি বাক্যের শুরুতে, 'তারা যাতে আছে'। তখন আয়াত বলে দেয় তাদের বর্তমান অবস্থার আসল দাম কত। দ্বিতীয় পাঠে না-বলা অংশটি 'তাদের জন্য আছে'। তখন আয়াত জানায় তাদের ভাগে কী পড়েছে।"
+          },
+          {
+            "en": "Al-Baghawi gives the same two readings in nearly the same words: that which they are in is a little enjoyment, or theirs is a little enjoyment in this world. Al-Qurtubi gives az-Zajjaj's wording, their enjoyment is a little enjoyment, and then a line he introduces with it was said: they have a little enjoyment, then they are returned to a painful punishment. That last wording supplies its own then. None of the three commentators chooses between the readings, and there is no need to choose for them.",
+            "bn": "বাগাভীও প্রায় একই ভাষায় দুটি পাঠ দেন: তারা যাতে আছে তা সামান্য ভোগ, অথবা দুনিয়াতে তাদের জন্য সামান্য ভোগ। কুরতুবী আনেন যাজ্জাজের ভাষ্য: তাদের ভোগ সামান্য ভোগ। এরপর 'বলা হয়েছে' দিয়ে শুরু করে আরেকটি কথা আনেন: তাদের জন্য আছে সামান্য ভোগ, তারপর তাদের ফিরিয়ে নেওয়া হবে যন্ত্রণাদায়ক শাস্তির দিকে। শেষ ভাষ্যটি নিজের থেকেই একটা 'তারপর' জুড়ে দিয়েছে। তিনজন তাফসীরকারের কেউই পাঠগুলোর মধ্যে একটিকে বেছে নেননি। আমাদেরও তাঁদের হয়ে বেছে নেওয়ার দরকার নেই।"
+          },
+          {
+            "en": "What the readings share matters more than where they part. On every one of them the enjoyment is granted: the people who fabricate in Allah's name are not pictured as empty-handed. And on the second reading the two halves of the verse are built alike, each saying what is theirs, with lahum understood in the first half and spoken in the second. The verse sets the two shares side by side, the near one and the later one, and leaves the reader to see the difference in their size.",
+            "bn": "পাঠগুলো কোথায় আলাদা, তার চেয়ে জরুরি তারা কোথায় এক। প্রতিটি পাঠেই ভোগটুকু স্বীকার করা হয়েছে। আল্লাহর নামে মিথ্যা বানানো লোকদের খালি হাতে দেখানো হয়নি। দ্বিতীয় পাঠে আবার আয়াতের দুই অংশ একই গড়নের। দুটোই বলে তাদের ভাগে কী আছে। প্রথম অংশে লাহুম উহ্য, দ্বিতীয় অংশে উচ্চারিত। আয়াত দুটি ভাগ পাশাপাশি রেখে দেয়, একটি কাছের, একটি পরের। কোনটা কত বড়, তা দেখার ভার পাঠকের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small in Hold and in Hours",
+          "bn": "পরিমাণেও অল্প, মেয়াদেও অল্প"
+        },
+        "p": [
+          {
+            "en": "What makes the enjoyment little? Al-Qurtubi answers from time: what they are in of the comfort of this world passes away soon, yazulu 'an qarib. Al-Muyassar sets two words side by side, za'il and da'il: their enjoyment in this world is one that passes and one that is meagre. Between them the commentators fetched here give the smallness two faces. It is small in what it holds, and small in how long it is held, and neither face cancels the other.",
+            "bn": "ভোগটা সামান্য কেন? কুরতুবী জবাব দেন সময়ের দিক থেকে: দুনিয়ার যে সুখে তারা আছে, তা অল্প দিনেই ফুরিয়ে যায়, ইয়াযূলু আন কারীব। মুয়াসসার পাশাপাশি দুটি শব্দ রাখেন, যাইল ও দাইল। দুনিয়াতে তাদের ভোগ ফুরিয়ে যাওয়ার মতো, আর পরিমাণেও নগণ্য। এভাবে এখানে পড়া তাফসীরগুলো এই সামান্যতার দুটি দিক দেখায়। যা ধরে রাখে তাতেও তা অল্প, যত দিন ধরে রাখা যায় তাতেও অল্প। একটি দিক অন্যটিকে বাতিল করে না।"
+          },
+          {
+            "en": "The Qur'an uses the same two words elsewhere. In 3:197, after the warning in 3:196 not to be deceived by the disbelievers' movement through the land, it says: a small enjoyment; then their final refuge is Hell. The Arabic opens exactly as this verse opens, mata'un qalilun, and then moves on with thumma, then. Here the two halves are joined by a plain wa, and. The pairing of a small present with a heavy after is a pattern the Qur'an returns to, not a phrase used once.",
+            "bn": "কুরআন অন্য জায়গাতেও এই দুই শব্দ ব্যবহার করেছে। ৩:১৯৬ আয়াতে সতর্ক করা হয়েছে, দেশে দেশে কাফিরদের দাপটের চলাফেরা যেন ধোঁকায় না ফেলে। এরপর ৩:১৯৭ আয়াত বলে: সামান্য ভোগ, তারপর তাদের ঠিকানা জাহান্নাম। আরবিতে সে আয়াত ঠিক এভাবেই শুরু হয়, মাতাউন কালীলুন, তারপর আসে সুম্মা, অর্থাৎ তারপর। আমাদের আয়াতে দুই অংশ জুড়েছে সাধারণ ওয়া দিয়ে, অর্থাৎ আর। অল্প বর্তমানের পাশে ভারী পরিণাম রাখা কুরআনের বারবার ফিরে আসা ধরন, একবারের কোনো বাক্য নয়।"
+          },
+          {
+            "en": "Other verses widen the measure from the fabricators to the world itself. In 4:77 the Prophet ﷺ is told to say: the enjoyment of this world is little, and the Hereafter is better for whoever fears Allah. In 9:38 the believers are asked what the enjoyment of worldly life is, compared to the Hereafter, except a little. The word that sizes up the liars' gain in this verse is the word the Qur'an uses for all worldly enjoyment when it is weighed against what comes after.",
+            "bn": "অন্য কিছু আয়াত এই মাপকাঠি মিথ্যা রচনাকারীদের ছাড়িয়ে গোটা দুনিয়ার উপর রাখে। ৪:৭৭ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে: দুনিয়ার ভোগ সামান্য, আর যে আল্লাহকে ভয় করে তার জন্য আখিরাতই উত্তম। ৯:৩৮ আয়াতে মুমিনদের প্রশ্ন করা হয়েছে, আখিরাতের তুলনায় দুনিয়ার জীবনের ভোগ সামান্য ছাড়া আর কী? এই আয়াতে মিথ্যাবাদীদের লাভ মাপতে যে শব্দ এসেছে, আখিরাতের পাশে রেখে দুনিয়ার সব ভোগ মাপতেও কুরআন সেই শব্দই ব্যবহার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Share Here, One There",
+          "bn": "এক ভাগ এখানে, এক ভাগ ওখানে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir divides the verse without remainder: as for this world, a little enjoyment; as for the Hereafter, theirs is a painful punishment. Al-Baghawi marks the second half the same way with a single added phrase, in the Hereafter. Al-Muyassar sets the two places against each other in one sentence: their enjoyment in this world is fleeting and meagre, and theirs in the Hereafter is a punishment that hurts, 'adhab mujji'. Each of them reads the verse as one account with two columns, the near and the far.",
+            "bn": "ইবন কাসীর আয়াতটিকে নিখুঁত দুই ভাগে ভাগ করেন: দুনিয়াতে সামান্য ভোগ, আর আখিরাতে তাদের জন্য যন্ত্রণাদায়ক শাস্তি। বাগাভীও দ্বিতীয় অংশকে একইভাবে চিহ্নিত করেন, শুধু একটি কথা যোগ করে: আখিরাতে। মুয়াসসার এক বাক্যেই দুই জগৎকে মুখোমুখি দাঁড় করান। দুনিয়াতে তাদের ভোগ ক্ষণস্থায়ী ও নগণ্য, আর আখিরাতে তাদের জন্য কষ্টদায়ক শাস্তি, আযাবুন মূজি। তাঁরা প্রত্যেকেই আয়াতটিকে পড়েন এক হিসাবের দুই ঘর হিসেবে। একটি কাছের, অন্যটি দূরের।"
+          },
+          {
+            "en": "As-Sa'di frames the first half as a concession: even if they do enjoy themselves in this world, it is a little enjoyment, and their destination is the Fire. His wa-in tamatta'u, even if they enjoy, grants the point a reader might raise, that such people often seem to prosper, and then answers it without denying it. The enjoyment is not called false or imaginary. It is called little, and then it is set beside the place they are heading for.",
+            "bn": "সাদী প্রথম অংশটিকে পড়েন একটা ছাড় দিয়ে। দুনিয়াতে তারা ভোগ করলেও তা সামান্য ভোগ, আর তাদের শেষ ঠিকানা আগুন। তাঁর 'ওয়া ইন তামাত্তাউ', অর্থাৎ ভোগ করলেও, পাঠকের মনের একটা আপত্তি মেনে নেয়। এমন লোকদের তো প্রায়ই সচ্ছল দেখা যায়। সাদী সেটা অস্বীকার করেন না, বরং মেনে নিয়েই জবাব দেন। ভোগটাকে মিথ্যা বা কাল্পনিক বলা হয়নি। বলা হয়েছে সামান্য। তারপর তা রাখা হয়েছে তাদের গন্তব্যের পাশে।"
+          },
+          {
+            "en": "The verse's own word for the punishment is alim, painful. Al-Muyassar's gloss, mujji', keeps the sense of something felt, a pain that reaches the one who bears it. So the contrast is not only between little and much. It is between an enjoyment that is had and then passes, and a punishment that is felt. The verse attaches to the punishment none of the words of smallness it gave the enjoyment.",
+            "bn": "শাস্তির জন্য আয়াতের নিজের শব্দ আলীম, যন্ত্রণাদায়ক। মুয়াসসারের ব্যাখ্যা মূজি শব্দেও অনুভবের অর্থটা রয়ে গেছে। এমন কষ্ট, যা ভুক্তভোগীর গায়ে এসে লাগে। তাই তুলনাটা শুধু অল্প আর বেশির মধ্যে নয়। একদিকে এমন ভোগ, যা পাওয়া যায় আর ফুরিয়ে যায়। অন্যদিকে এমন শাস্তি, যা অনুভব করতে হয়। ভোগের বেলায় আয়াত যে ছোট করার শব্দ ব্যবহার করেছে, শাস্তির বেলায় তার একটিও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Surah Yunus Says It Longer",
+          "bn": "সূরা ইউনুসে আরও খুলে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings two verses to stand beside this verse. The first is 31:24: We grant them enjoyment for a little; then We will force them to a massive punishment. The second is closer still. In 10:69 the Prophet ﷺ is told to say that those who invent falsehood about Allah will not succeed, and 10:70 continues: enjoyment in this world; then to Us is their return; then We will make them taste the severe punishment because they used to disbelieve.",
+            "bn": "ইবন কাসীর এই আয়াতের পাশে আরও দুটি আয়াত এনে দাঁড় করান। প্রথমটি ৩১:২৪: অল্প সময়ের জন্য আমি তাদের ভোগ করতে দিই, তারপর তাদের বাধ্য করব কঠিন শাস্তির দিকে যেতে। দ্বিতীয়টি আরও কাছের। ১০:৬৯ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে, যারা আল্লাহর নামে মিথ্যা রচনা করে তারা সফল হবে না। এরপর ১০:৭০ আয়াত বলে: দুনিয়াতে কিছু ভোগ, তারপর আমার কাছেই তাদের ফেরা, তারপর তাদের কুফরির কারণে আমি তাদের কঠিন শাস্তির স্বাদ দেব।"
+          },
+          {
+            "en": "The match with 16:116 and 16:117 is close. The sentence those who invent falsehood about Allah will not succeed stands in both places in identical Arabic, and in both it is followed by a phrase without a verb that begins with mata'un. Surah Yunus then lays out in three steps what this verse says in two halves: the enjoyment, the return to Allah, and the tasting of the punishment. Read side by side, each passage makes the other easier to hear.",
+            "bn": "১৬:১১৬ ও ১৬:১১৭ আয়াতের সঙ্গে এর মিল খুব কাছের। 'যারা আল্লাহর নামে মিথ্যা রচনা করে তারা সফল হয় না', আরবিতে এই বাক্য দুই জায়গায় হুবহু এক। দুই জায়গাতেই এরপর আসে ক্রিয়াহীন একটি কথা, যার শুরু মাতাউন দিয়ে। এই আয়াত যা দুই ভাগে বলেছে, সূরা ইউনুস তা বলে তিনটি ধাপে। প্রথমে ভোগ, তারপর আল্লাহর কাছে ফেরা, তারপর শাস্তির স্বাদ। দুটি জায়গা পাশাপাশি পড়লে একটি অন্যটিকে বুঝতে সাহায্য করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid For the Lie Itself",
+          "bn": "মিথ্যার দায়েই এই শাস্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains wa-lahum 'adhabun alim in words that echo Surah Yunus: then to Us is their return and their destination, and theirs, for their lying and their fabrication against Allah, is a punishment, painful when they arrive. His paraphrase names the cause that the verse leaves to its context. The punishment is not left floating free of any deed. He ties it to what they did, the falsehood they told about Allah.",
+            "bn": "ওয়া লাহুম আযাবুন আলীম অংশের ব্যাখ্যায় তাবারী এমন ভাষা ব্যবহার করেন, যাতে সূরা ইউনুসের প্রতিধ্বনি আছে। তারপর আমার কাছেই তাদের ফেরা, তাদের প্রত্যাবর্তন। আর আল্লাহর উপর তাদের মিথ্যা ও মিথ্যা রচনার কারণে তাদের জন্য আছে শাস্তি, যা তাদের পৌঁছানোর সময় হবে যন্ত্রণাদায়ক। আয়াত যে কারণ প্রসঙ্গের উপর ছেড়ে রেখেছে, তাঁর ব্যাখ্যা সেটা নাম ধরে বলে দেয়। শাস্তি কোনো কাজ থেকে বিচ্ছিন্ন হয়ে ভেসে নেই। তাবারী একে বেঁধে দেন তাদের কাজের সঙ্গে, আল্লাহর নামে বলা মিথ্যার সঙ্গে।"
+          },
+          {
+            "en": "That tie reaches back to the verse before. 16:116 described the deed, falsehood invented about Allah, and gave its verdict on the people who do it. This verse names what they receive on both sides of death, and at-Tabari's for their lying connects the second share to the deed. He adds that the people of interpretation said the like, and the reports from Mujahid are what he brings in support. The lie is the offence; the painful punishment is what it earns.",
+            "bn": "এই বন্ধন পেছনের আয়াত পর্যন্ত পৌঁছে যায়। ১৬:১১৬ আয়াত কাজটির বর্ণনা দিয়েছে, আল্লাহর নামে মিথ্যা রচনা, আর যারা তা করে তাদের ব্যাপারে রায় দিয়েছে। এই আয়াত জানায় মৃত্যুর এপারে ও ওপারে তারা কী পায়। তাবারীর 'তাদের মিথ্যার কারণে' কথাটি দ্বিতীয় ভাগটিকে কাজের সঙ্গে জুড়ে দেয়। তিনি আরও বলেন, তাফসীরের আলেমরাও এমনই বলেছেন, আর সমর্থনে আনেন মুজাহিদের বর্ণনাগুলো। অপরাধ হলো মিথ্যা। যন্ত্রণাদায়ক শাস্তি তারই উপার্জন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Absences, One Boundary",
+          "bn": "দুটি অনুপস্থিতি, একটি সীমারেখা"
+        },
+        "p": [
+          {
+            "en": "Two absences should be stated plainly. No commentary fetched for this verse attaches a hadith to it, and none reports an occasion of revelation for it. The commentators work from its wording, from the verse before it and from other verses of the Qur'an. So this article quotes no narration on the verse and builds nothing on any narration. The verse does not need a narration to carry its point; its parallels in Surah Yunus and Surah Luqman carry it.",
+            "bn": "দুটি জিনিস যে নেই, তা সোজাসুজি বলে রাখা দরকার। এই আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, আর কোনোটিই এর নাযিলের প্রেক্ষাপট বর্ণনা করেনি। তাফসীরকারেরা কাজ করেছেন আয়াতের শব্দ, তার আগের আয়াত আর কুরআনের অন্য আয়াত নিয়ে। তাই এ লেখায় আয়াতটির উপর কোনো বর্ণনা উদ্ধৃত হয়নি, কোনো বর্ণনার উপর কিছু দাঁড় করানোও হয়নি। কথাটা বোঝাতে আয়াতের তার দরকারও নেই। সূরা ইউনুস ও সূরা লুকমানের সমান্তরাল আয়াতগুলোই সে কাজ করে।"
+          },
+          {
+            "en": "The verse speaks of people marked by a deed, those who invent falsehood about Allah, and it describes what the text describes. It licenses nothing against any living person or group. It gives the reader no name to fasten on a neighbour, a scholar or a community, and no ground for deciding whose little enjoyment is running out. That judgement belongs to Allah alone. What the reader can do with the verse is make sure the deed it names is not found in their own speech.",
+            "bn": "আয়াতটি এমন লোকদের কথা বলে, যাদের পরিচয় একটি কাজ দিয়ে: যারা আল্লাহর নামে মিথ্যা রচনা করে। আয়াত শুধু ততটুকুই বর্ণনা করে, যতটুকু তার শব্দে আছে। কোনো জীবিত মানুষ বা দলের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আলেম বা কোনো সম্প্রদায়ের গায়ে সাঁটার মতো কোনো নাম এটি পাঠকের হাতে তুলে দেয় না। কার সামান্য ভোগ ফুরিয়ে আসছে, সে বিচারের ভিত্তিও দেয় না। সে বিচার কেবল আল্লাহর। পাঠক আয়াতটি নিয়ে যা করতে পারেন তা হলো, আয়াত যে কাজের নাম নিয়েছে, তা যেন নিজের কথায় খুঁজে পাওয়া না যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing a Gain Before Taking It",
+          "bn": "লাভ নেওয়ার আগে ওজন করা"
+        },
+        "p": [
+          {
+            "en": "The verse is short enough to carry about, and it works as a scale. Any gain won by bending what Allah said, a ruling that pleases a patron, an answer that keeps a following, a permission that spares a hard change, is set on one side and called by its name: mata'un qalilun, an enjoyment, real and little. On the other side the verse sets something it describes without a single word of smallness.",
+            "bn": "আয়াতটি এত ছোট যে সহজেই সঙ্গে রাখা যায়, আর এটি কাজ করে দাঁড়িপাল্লার মতো। আল্লাহর কথাকে বাঁকিয়ে যে লাভ আসে, তা এক পাল্লায় ওঠে। হতে পারে তা পৃষ্ঠপোষককে খুশি করা কোনো ফতোয়া, অনুসারী ধরে রাখার মতো কোনো জবাব, কিংবা কঠিন কোনো পরিবর্তন থেকে রেহাই দেওয়া কোনো অনুমতি। আয়াত তাকে তার আসল নামে ডাকে: মাতাউন কালীলুন, ভোগ, সত্যিকারের, তবে সামান্য। অন্য পাল্লায় আয়াত এমন কিছু রাখে, যার বর্ণনায় ছোট করার একটি শব্দও নেই।"
+          },
+          {
+            "en": "The two faces of little give the reader two questions to put to any such gain. How much does it actually hold, once the first excitement is gone? And how long will it stay, when the soon that al-Qurtubi speaks of arrives? The questions do not make the world worthless; 16:114 has just told the believers to eat its lawful good things with gratitude. They only refuse to let a small thing be bought with the truth about Allah.",
+            "bn": "সামান্যতার দুটি দিক থেকে পাঠক এমন যেকোনো লাভকে দুটি প্রশ্ন করতে পারেন। প্রথম উত্তেজনা কেটে গেলে এতে আসলে কতটুকু থাকে? আর কুরতুবী যে 'অল্প দিনে'র কথা বলেছেন, তা এসে গেলে এটা কত দিন টিকবে? এই প্রশ্নগুলো দুনিয়াকে মূল্যহীন বানায় না। ১৬:১১৪ আয়াতই তো মুমিনদের বলেছে, শোকরের সঙ্গে দুনিয়ার হালাল ও পবিত্র জিনিস খাও। প্রশ্নগুলো শুধু এটুকু মানে না যে, আল্লাহ সম্পর্কে সত্যের দামে একটা সামান্য জিনিস কেনা হবে।"
+          },
+          {
+            "en": "A few verses on, the surah gives the other picture. In 16:122 Allah says of Ibrahim (AS): We gave him good in this world, and in the Hereafter he will be among the righteous. The same two places appear there, this world and the next, with a different share in each. That verse has its own place; here it is enough to see that the scale has more than one outcome, and this verse describes only one of them.",
+            "bn": "কয়েক আয়াত পরেই সূরাটি অন্য ছবিটা দেখায়। ১৬:১২২ আয়াতে আল্লাহ ইবরাহীম (আঃ) সম্পর্কে বলেন: আমি তাঁকে দুনিয়াতে কল্যাণ দিয়েছি, আর আখিরাতে তিনি সৎকর্মশীলদের অন্তর্ভুক্ত। সেখানেও একই দুই জগৎ, দুনিয়া ও আখিরাত, তবে প্রতিটিতে ভিন্ন ভাগ। সে আয়াতের আলোচনা তার নিজের জায়গায়। এখানে এটুকু দেখাই যথেষ্ট যে পাল্লার পরিণাম একটি নয়, আর এই আয়াত তার মাত্র একটির বর্ণনা দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "16:119": {
     "sections": [
       {

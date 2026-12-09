@@ -46917,6 +46917,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Use the means of earning, but never treat a person, a job or wealth as the owner of your provision; ask Allah, who alone sends rain from the sky and growth from the earth.",
     "lessonBn": "রোজগারের উপায় কাজে লাগান, কিন্তু কোনো মানুষ, চাকরি বা সম্পদকে রিযকের মালিক ভাববেন না। চান আল্লাহর কাছে, আকাশ থেকে বৃষ্টি আর মাটি থেকে ফসল একমাত্র তিনিই দেন।"
+  },
+  "16:117": {
+    "reflectionEn": "Five words, not one of them a verb: a little enjoyment, and theirs is a painful punishment. The verse finishes a sentence about people who call things lawful or forbidden on their own word and then fasten that word on Allah. What do they get for it? Something real, the verse concedes: an enjoyment. But it is little, in what it holds and in how long it stays, and nothing in the second half is called little. I may never invent a ruling, yet I know the smaller trades: the convenient answer, the shaded word that wins the room, a gain that will be gone by next year. So I weigh it as the verse weighs it. What am I holding, and how long will it stay in my hand?",
+    "reflectionBn": "পাঁচটি শব্দ, তার একটিও ক্রিয়া নয়: সামান্য ভোগ, আর তাদের জন্য যন্ত্রণাদায়ক শাস্তি। আয়াতটি আগের আয়াতের কথা শেষ করছে। সেখানে কথা ছিল তাদের নিয়ে, যারা নিজের মুখের কথায় কোনো কিছুকে হালাল বা হারাম বলে, তারপর সে কথা আল্লাহর নামে চালিয়ে দেয়। এতে তারা পায় কী? আয়াত মেনে নেয়, কিছু একটা তারা পায়: ভোগের সামগ্রী। কিন্তু তা সামান্য। তাতে যা থাকে তাও অল্প, আর তা টেকেও অল্প দিন। অথচ দ্বিতীয় ভাগের কোনো কিছুকে সামান্য বলা হয়নি। হয়তো আমি কখনো নিজে থেকে কোনো বিধান বানাই না। কিন্তু ছোট ছোট লেনদেন আমার চেনা: সুবিধামতো একটা জবাব, একটু ঘুরিয়ে বলা কথা যা মজলিস জিতিয়ে দেয়, এমন লাভ যা আগামী বছর আর থাকবে না। তাই আয়াত যেভাবে মাপে, আমিও সেভাবে মাপি। হাতে কী ধরে আছি, আর কত দিন তা হাতে থাকবে?",
+    "pointsEn": [
+      "What small gain have I taken lately by shading the truth, and how long did its pleasure actually last?",
+      "When I say that Allah allows or forbids something, can I trace my words back to Him, or only to what suits me?",
+      "Which of my present comforts would I still choose if I saw it set beside what comes after it?",
+      "Do I let the apparent ease of someone who bends the religion make me doubt that the reckoning is real?",
+      "What would change in my week if I measured each gain by how long it lasts rather than by how large it looks?"
+    ],
+    "pointsBn": [
+      "সত্যকে একটু ঘুরিয়ে বলে সম্প্রতি কোন ছোট লাভটা আমি নিয়েছি? তার আনন্দ আসলে কত দিন টিকেছিল?",
+      "আল্লাহ কোনো কিছু হালাল বা হারাম করেছেন বলে যখন আমি মুখ খুলি, আমার কথার সূত্র কি তাঁর কাছে পৌঁছায়, নাকি শুধু আমার সুবিধা পর্যন্ত?",
+      "আমার এখনকার কোন আরামটা আমি তখনো বেছে নিতাম, যদি তার পরে যা আসছে তা পাশাপাশি দেখতে পেতাম?",
+      "দ্বীনকে নিজের মতো বাঁকিয়ে নেওয়া কাউকে সুখে আছে বলে মনে হলে, আমি কি তাতে হিসাবের দিনের ব্যাপারে সন্দেহে পড়ে যাই?",
+      "প্রতিটি লাভকে যদি তার আকার দিয়ে নয়, কত দিন টেকে তা দিয়ে মাপতাম, তবে আমার এই সপ্তাহে কী বদলাত?"
+    ],
+    "lessonEn": "Never trade truthfulness about Allah for a passing gain: whatever such a lie brings is a little enjoyment, and what follows it is never called little.",
+    "lessonBn": "ক্ষণিকের লাভের বিনিময়ে আল্লাহ সম্পর্কে সত্যবাদিতা ছাড়বেন না। এমন মিথ্যা যা এনে দেয় তা সামান্য ভোগ, আর এর পরে যা আসে তাকে কখনো সামান্য বলা হয়নি।"
   }
 };
 
