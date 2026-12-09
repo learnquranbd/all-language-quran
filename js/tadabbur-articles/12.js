@@ -2115,6 +2115,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words After a Plea",
+          "bn": "এক আকুতির পর দশটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "In 12:32 the wife of the 'Aziz told the women of the city that she had sought to seduce him and he had held firm, and that if he did not do what she ordered he would be imprisoned and humbled. In 12:33 Yusuf (AS) turned from them to his Lord: prison was dearer to him than what they invited him to, and unless his Lord turned their guile from him, asbu ilayhinna, he would lean toward them. Those are his own humble words before Allah, and this article does not read them as a report of his state.",
+            "bn": "১২:৩২ আয়াতে আযীযের স্ত্রী নগরের মহিলাদের সামনে বলেছিল, সে নিজেই তাঁকে ফুসলাতে চেয়েছিল আর তিনি নিজেকে সামলে রেখেছেন। সে এ-ও বলেছিল, তার হুকুম না মানলে তাঁকে জেলে যেতে হবে, হতে হবে অপমানিত। ১২:৩৩ আয়াতে ইউসুফ (আঃ) ওদের দিক থেকে মুখ ফিরিয়ে রবের দিকে ফিরলেন। ওরা যেদিকে ডাকছে তার চেয়ে জেলখানা তাঁর কাছে বেশি প্রিয়। আর রব যদি ওদের ছলনা সরিয়ে না দেন, আসবু ইলাইহিন্না, তিনি ওদের দিকে ঝুঁকে পড়বেন। এগুলো আল্লাহর সামনে তাঁর নিজের বিনয়ের কথা। এ লেখা সেগুলোকে তাঁর অবস্থার বিবরণ হিসেবে পড়ে না।"
+          },
+          {
+            "en": "Then comes 12:34, ten words in the Arabic: fa-stajaba lahu rabbuhu, fa-sarafa 'anhu kaydahunna, innahu huwa as-sami'u al-'alim. So his Lord responded to him and turned their guile away from him; indeed, He is the All-Hearing, the All-Knowing. Two clauses open with fa, so, which ties the response to his words and the turning-away to the response. The third clause gives the ground of both in two of Allah's names, each made definite and set after the emphatic huwa, He.",
+            "bn": "এরপর আসে ১২:৩৪, আরবিতে মাত্র দশটি শব্দ: ফাসতাজাবা লাহু রাব্বুহু, ফাসারাফা আনহু কাইদাহুন্না, ইন্নাহু হুয়াস সামীউল আলীম। তখন তাঁর রব তাঁর ডাকে সাড়া দিলেন আর ওদের ছলনা তাঁর কাছ থেকে সরিয়ে দিলেন। নিশ্চয়ই তিনি সব শোনেন, সব জানেন। প্রথম দুটি অংশ শুরু হয়েছে 'ফা' দিয়ে, যার অর্থ 'তখন'। এতে সাড়া জুড়ে যায় তাঁর কথার সঙ্গে, আর ছলনা সরানো জুড়ে যায় সেই সাড়ার সঙ্গে। তৃতীয় অংশে দুটোরই ভিত্তি বলা হয়েছে আল্লাহর দুটি নামে। নাম দুটি নির্দিষ্ট রূপে এসেছে, আর এসেছে জোর দেওয়া 'হুয়া', অর্থাৎ 'তিনিই', শব্দের পরে।"
+          },
+          {
+            "en": "The verse raises questions that the commentators take up one by one. How can there be a response when no request in the usual form was made? Whose guile, exactly, was turned away: one woman's, a group's, or women's in general? What did the turning-away consist of, when prison followed all the same? And what do the two closing names add to the story? The sections below follow them through those questions, leaving 12:35, where the prison is decided, to its own verse.",
+            "bn": "আয়াতটি কয়েকটি প্রশ্ন তোলে, আর তাফসীরকারেরা একে একে সেগুলোর জবাব খোঁজেন। সাধারণ অর্থে কিছু চাওয়াই যখন হয়নি, তখন সাড়া দেওয়ার কথা আসে কীভাবে? ঠিক কার ছলনা সরানো হলো: একজন নারীর, একটি দলের, নাকি নারীদের সাধারণভাবে? জেলখানা যখন এলোই, তখন ছলনা সরানোর অর্থ কী ছিল? আর শেষের দুটি নাম কাহিনিতে নতুন কী যোগ করে? নিচের অংশগুলো এ প্রশ্নগুলো ধরে তাঁদের কথা অনুসরণ করবে। জেলে পাঠানোর সিদ্ধান্তের কথা আছে ১২:৩৫ আয়াতে, সেটা সেই আয়াতের জন্যই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard as a Prayer",
+          "bn": "যে কথা দোয়া হয়ে পৌঁছাল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari raises the objection himself. Someone may ask what 'so his Lord responded to him' means, when no request from Yusuf to his Lord came before it, and he had not prayed for their guile to be turned away but had only told his Lord that prison was dearer to him than disobeying Him. The answer, at-Tabari says, is that the telling was itself a complaint to his Lord about what he met from them, and that 'unless You turn their guile from me' carries the sense of a prayer and a request.",
+            "bn": "আপত্তিটা তাবারী নিজেই তোলেন। কেউ জিজ্ঞেস করতে পারে, 'তখন তাঁর রব তাঁর ডাকে সাড়া দিলেন' কথাটার মানে কী? ইউসুফ তো আগে রবের কাছে কিছু চাননি। ছলনা সরিয়ে দেওয়ার দোয়াও করেননি। শুধু রবকে জানিয়েছিলেন, তাঁর নাফরমানির চেয়ে জেলখানাই তাঁর বেশি প্রিয়। তাবারীর জবাব: এই জানানোটাই ছিল ওদের হাতে যা সইছিলেন তা নিয়ে রবের কাছে এক অভিযোগ। আর 'তুমি যদি ওদের ছলনা আমার কাছ থেকে না সরাও' কথাটির ভেতরে আছে দোয়া ও প্রার্থনার অর্থ।"
+          },
+          {
+            "en": "He illustrates with an ordinary exchange. One man says to another, in la tazurni uhinka: if you do not visit me, I will slight you. The other answers, idhan azuruka: then I will visit you. Nobody said 'visit me', yet the second man answers as if he had been asked, because the conditional sentence carries the sense of a command to visit. In the same way, at-Tabari reasons, a sentence built on 'unless You turn' already holds the plea 'turn', and Allah answered it as one.",
+            "bn": "কথাটা তিনি বোঝান রোজকার এক কথোপকথন দিয়ে। একজন আরেকজনকে বলল, ইন লা তাযুরনী উহিনকা: তুমি যদি আমার সঙ্গে দেখা করতে না আসো, আমি তোমাকে অপমান করব। অন্যজন জবাব দিল, ইযান আযূরুকা: তাহলে আমি আসব। 'আমার কাছে এসো' কথাটা কেউ বলেনি। তবু দ্বিতীয়জন এমনভাবে জবাব দিল, যেন তাকে আসতে বলা হয়েছে। কারণ শর্তের বাক্যটার ভেতরেই আসার হুকুমের অর্থ লুকিয়ে আছে। তাবারীর যুক্তি, তেমনি 'যদি না সরাও' দিয়ে গড়া বাক্যের ভেতরে 'সরাও' মিনতিটি আগে থেকেই আছে। আল্লাহ সেটাকে মিনতি হিসেবেই কবুল করলেন।"
+          },
+          {
+            "en": "Al-Qurtubi reaches the same point more briefly. When Yusuf said 'unless You turn their guile from me', he writes, he was putting himself forward for supplication, as if he had said: O Allah, turn their guile from me; so Allah answered his prayer. As-Sa'di simply writes 'when he called on Him', and al-Baghawi glosses istajaba as ajaba, He answered. Read together, they show an honest confession of need, addressed to Allah, already counting as a prayer.",
+            "bn": "কুরতুবী একই জায়গায় পৌঁছান আরও সংক্ষেপে। তাঁর কথায়, ইউসুফ যখন বললেন 'তুমি যদি ওদের ছলনা আমার কাছ থেকে না সরাও', তখন তিনি নিজেকে দোয়ার সামনে পেশ করলেন। যেন তিনি বলছিলেন: হে আল্লাহ, ওদের ছলনা আমার কাছ থেকে সরিয়ে দাও। আর আল্লাহ তাঁর দোয়া কবুল করলেন। সা'দী শুধু লেখেন, 'যখন তিনি তাঁকে ডাকলেন'। বাগাভী ইসতাজাবা শব্দের অর্থ করেন আজাবা, অর্থাৎ সাড়া দিলেন। সব মিলিয়ে দেখা যায়, আল্লাহর কাছে নিজের প্রয়োজনের সৎ স্বীকারোক্তিও দোয়া হিসেবেই গণ্য হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Woman, Several, or All?",
+          "bn": "একজন, কয়েকজন, নাকি সবাই?"
+        },
+        "p": [
+          {
+            "en": "Kaydahunna, their guile, carries a feminine plural pronoun, and al-Qurtubi lists three readings of it, each introduced with 'it is said'. One: the women's guile, since they were a group who had all sought to seduce him. Two: the guile of women in general. Three: the guile of the wife of the 'Aziz, as mentioned in the verse before. He then gives his own preference: the general sense is more fitting.",
+            "bn": "কাইদাহুন্না, অর্থাৎ ওদের ছলনা। এখানে সর্বনামটি স্ত্রীলিঙ্গ বহুবচন। কুরতুবী এর তিনটি ব্যাখ্যা আনেন, প্রতিটির আগে বলেন 'বলা হয়'। এক: মহিলাদের ছলনা, কারণ তারা একটি দল, আর সবাই তাঁকে ফুসলাতে চেয়েছিল। দুই: সাধারণভাবে নারীদের ছলনা। তিন: আযীযের স্ত্রীর ছলনা, যেমনটা আগের আয়াতে বলা হয়েছে। এরপর তিনি নিজের পছন্দও জানান: সাধারণ অর্থটাই বেশি উপযুক্ত।"
+          },
+          {
+            "en": "Others read it more narrowly. At-Tabari, explaining the whole sentence, says Allah turned away from him what the wife of the 'Aziz and her female companions wanted of him by way of disobedience to Allah, and al-Muyassar repeats that wording almost word for word. As-Sa'di moves into the singular: she never stopped soliciting him and seeking help against him by every means she could command, until He made her despair, and Allah turned her guile away from him. The commentators differ here, and the article leaves the difference standing.",
+            "bn": "অন্যেরা অর্থটা আরও সীমিত করে পড়েন। তাবারী পুরো বাক্যটির ব্যাখ্যায় বলেন, আযীযের স্ত্রী আর তার সঙ্গিনীরা তাঁর কাছে আল্লাহর নাফরমানির যে কাজ চেয়েছিল, আল্লাহ তা তাঁর কাছ থেকে সরিয়ে দিলেন। মুয়াসসার প্রায় হুবহু একই কথা বলে। সা'দী চলে যান একবচনে। তাঁর কথায়, মহিলাটি তাঁকে ফুসলাতেই থাকল, যত উপায় তার হাতে ছিল সব কাজে লাগিয়ে তাঁর বিরুদ্ধে সাহায্য খুঁজল। শেষে আল্লাহ তাকে নিরাশ করে দিলেন এবং তার ছলনা তাঁর কাছ থেকে সরিয়ে দিলেন। এখানে তাফসীরকারদের মত আলাদা, আর এ লেখা সেই মতভেদ যেমন আছে তেমনই রাখছে।"
+          },
+          {
+            "en": "Whichever reading one takes, the verse describes what was done to one man, in one house and one city, in this story, and it licenses nothing against any living person or community. It gives no warrant for treating women as a class with suspicion. The guile it speaks of is a deed: pressing someone toward what Allah forbids and backing the pressure with a threat. The same story later has the wife of the 'Aziz say, in 12:51, that it was she who sought to seduce him and that he is of the truthful.",
+            "bn": "যে ব্যাখ্যাই নেওয়া হোক, আয়াতটি এই কাহিনির একজন মানুষের সঙ্গে একটি ঘরে, একটি নগরে যা করা হয়েছিল তারই বিবরণ দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। নারীদের গোটা জাতকে সন্দেহের চোখে দেখারও কোনো ভিত্তি এখানে নেই। আয়াত যে ছলনার কথা বলে, তা একটা কাজ: কাউকে আল্লাহর নিষেধ করা কাজের দিকে ঠেলে দেওয়া, আর সেই চাপের পেছনে হুমকি জুড়ে দেওয়া। এই কাহিনিতেই পরে, ১২:৫১ আয়াতে, আযীযের স্ত্রী নিজে বলে, সে-ই তাঁকে ফুসলাতে চেয়েছিল, আর তিনি সত্যবাদীদের একজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spared the Sin, Not the Cell",
+          "bn": "গুনাহ থেকে রেহাই, জেল থেকে নয়"
+        },
+        "p": [
+          {
+            "en": "What did the turning-away consist of? At-Tabari brings a report from Ibn Ishaq (report 19252 in his tafsir): Allah saved him from committing the sin among them, though some of what he had been wary of from them came down on him. The threat of 12:32 was prison, which she could still carry out; what she wanted from him was the one thing she could not obtain. Al-Qurtubi puts it in his own words: Allah answered his prayer, was gentle with him, and protected him from falling into zina.",
+            "bn": "ছলনা সরানোর মানে আসলে কী ছিল? তাবারী এখানে ইবন ইসহাকের একটি বর্ণনা আনেন (তাঁর তাফসীরে বর্ণনা নম্বর ১৯২৫২)। তাতে আছে, আল্লাহ তাঁকে ওদের মাঝে গুনাহে জড়িয়ে পড়া থেকে বাঁচালেন, যদিও ওদের দিক থেকে যা নিয়ে তিনি শঙ্কিত ছিলেন তার কিছু তাঁর উপর নেমে এলো। ১২:৩২ আয়াতের হুমকি ছিল জেল, আর সেটা মহিলাটি তখনো কার্যকর করতে পারত। কিন্তু সে তাঁর কাছে যা চাইছিল, ঠিক সেটাই পেল না। কুরতুবী কথাটা বলেন নিজের ভাষায়: আল্লাহ তাঁর দোয়া কবুল করলেন, তাঁর প্রতি কোমল আচরণ করলেন, আর তাঁকে যিনায় পড়ে যাওয়া থেকে রক্ষা করলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the means. To protect him from the guile of these women, it says, Allah made His own wise arrangements. The 'Aziz and his inner circle were already convinced of Yusuf's piety, fear of Allah and chastity, but rumours of the incident had begun to circulate in the city. To check them, they found it expedient to confine him in prison for a time, so that no doubt would remain in the family and the talk of the town would die out. On this reading, the prison that 12:35 announces was itself part of the answer.",
+            "bn": "মাআরিফুল কুরআন এর উপায়টা বর্ণনা করে। তার কথায়, এই মহিলাদের ছলনা থেকে তাঁকে বাঁচাতে আল্লাহ নিজের হিকমতের ব্যবস্থা করলেন। আযীয আর তার ঘনিষ্ঠ মহল আগে থেকেই ইউসুফের তাকওয়া, আল্লাহভীতি আর চারিত্রিক পবিত্রতার ব্যাপারে নিশ্চিত ছিল। কিন্তু ঘটনার গুজব ততদিনে নগরে ছড়াতে শুরু করেছে। সেটা থামাতে তারা কিছুদিনের জন্য তাঁকে জেলে আটকে রাখাই সুবিধাজনক মনে করল। তাতে পরিবারের মনে কোনো সন্দেহ থাকবে না, আর শহরের কানাকানিও একসময় থেমে যাবে। এই পাঠ অনুযায়ী, ১২:৩৫ আয়াত যে জেলের ঘোষণা দেয়, সেটাও ছিল দোয়ার জবাবেরই অংশ।"
+          },
+          {
+            "en": "His own words in 12:33 had already weighed prison against the sin and found prison dearer. What was answered was the plea about their guile, not a request to be spared every hardship. In this story, then, an answered prayer did not bring a comfortable outcome. It brought protection from what he feared most, while the prison he had already called dearer to him still came, and he bore it.",
+            "bn": "১২:৩৩ আয়াতে তাঁর নিজের কথাতেই জেল আর গুনাহকে পাল্লায় তোলা হয়েছিল, আর জেলখানাই তাঁর কাছে বেশি প্রিয় মনে হয়েছিল। কবুল হয়েছিল ছলনা সরানোর মিনতি, সব কষ্ট থেকে রেহাই পাওয়ার আবেদন নয়। তাই এই কাহিনিতে দোয়া কবুল হওয়া মানে আরামদায়ক কোনো পরিণতি নয়। এর মানে ছিল, যা তিনি সবচেয়ে বেশি ভয় পেতেন তা থেকে রক্ষা পাওয়া। আর যে জেলখানাকে তিনি আগেই বেশি প্রিয় বলেছিলেন, সেটা এলো, এবং তিনি তা সয়ে নিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Caller, Every Need",
+          "bn": "প্রতিটি ডাক, প্রতিটি প্রয়োজন"
+        },
+        "p": [
+          {
+            "en": "The verse closes: innahu huwa as-sami'u al-'alim. At-Tabari explains that the All-Hearing hears Yusuf's prayer when he called on Him to turn away the women's guile, and the prayer of every caller among His creation. The All-Knowing knows what he sought, what he needed and what would set him right, and the need of all His creation and what sets them right. Al-Muyassar keeps the same phrases. The names reach past one man in one house to everyone who calls.",
+            "bn": "আয়াতের শেষ: ইন্নাহু হুয়াস সামীউল আলীম। তাবারী ব্যাখ্যা করেন, আস-সামী' ইউসুফের দোয়া শোনেন, যখন তিনি মহিলাদের ছলনা সরানোর জন্য তাঁকে ডেকেছিলেন। তিনি তাঁর সৃষ্টির প্রত্যেক ডাকা মানুষের দোয়াও শোনেন। আর আল-আলীম জানেন ইউসুফ কী চেয়েছিলেন, তাঁর কী দরকার ছিল, কিসে তাঁর ভালো হবে। গোটা সৃষ্টির প্রয়োজন আর কিসে তাদের ভালো, তাও তিনি জানেন। মুয়াসসারও একই শব্দগুলো রাখে। নাম দুটি তাই এক ঘরের এক মানুষ ছাড়িয়ে পৌঁছে যায় যে-ই ডাকে তার কাছে।"
+          },
+          {
+            "en": "Al-Baghawi turns the second name toward the other side of the scene: He hears his prayer, and He knows their scheming. As-Sa'di turns it toward Yusuf's heart. The All-Hearing hears the caller's prayer; the All-Knowing knows his sound intention, and also the weakness in him that called for Allah to supply him with His help and gentle care. As-Sa'di then sums up the passage: this is how Allah rescued Yusuf from that pressing trial and severe ordeal.",
+            "bn": "বাগাভী দ্বিতীয় নামটিকে দৃশ্যের অন্য পাশের দিকে ফেরান: তিনি তাঁর দোয়া শোনেন, আর ওদের চক্রান্ত জানেন। সা'দী নামটিকে ফেরান ইউসুফের অন্তরের দিকে। আস-সামী' ডাকা মানুষের দোয়া শোনেন। আল-আলীম জানেন তাঁর নেক নিয়ত, আর জানেন তাঁর মানবিক দুর্বলতাও, যার কারণে আল্লাহর সাহায্য আর কোমল যত্ন তাঁর দরকার ছিল। এরপর সা'দী পুরো অংশটা এক কথায় গুটিয়ে আনেন: এভাবেই আল্লাহ ইউসুফকে সেই চেপে ধরা ফিতনা আর কঠিন পরীক্ষা থেকে উদ্ধার করলেন।"
+          },
+          {
+            "en": "None of them treats the names as a closing formula; each ties them to something in the scene. Taken together they make the first half of the verse intelligible. A prayer phrased as a confession reaches Him who hears it as the plea it is. And He who knew both what the women intended and what Yusuf needed could answer in a form that nobody in that city foresaw.",
+            "bn": "তাঁদের কেউই নাম দুটিকে শুধু আয়াত শেষ করার বাঁধা বুলি হিসেবে দেখেননি। প্রত্যেকে দৃশ্যের কোনো না কোনো দিকের সঙ্গে নাম দুটিকে জুড়েছেন। সব মিলিয়ে পড়লে আয়াতের প্রথম অংশটা পরিষ্কার হয়। স্বীকারোক্তির ভাষায় বলা দোয়াও তাঁর কাছে পৌঁছায়, যিনি তা মিনতি হিসেবেই শোনেন। আর যিনি মহিলাদের মতলব আর ইউসুফের প্রয়োজন দুটোই জানতেন, তিনি এমনভাবে জবাব দিতে পারেন, যা সেই নগরের কেউ আগে ভাবেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength Asked For, Not Assumed",
+          "bn": "দৃঢ়তা, যা চেয়ে নিতে হয়"
+        },
+        "p": [
+          {
+            "en": "The English abridgement of Ibn Kathir, in a passage on 12:33 that runs into this verse, renders Yusuf's plea in a fuller form: if You abandon me and I am reliant on myself, I have no power over myself and can bring myself neither harm nor benefit except with Your power and will. You are sought for everything, and our whole reliance is on You alone, so do not leave me to rely on myself.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে ১২:৩৩ আয়াতের যে আলোচনা এই আয়াত পর্যন্ত গড়িয়েছে, সেখানে ইউসুফের মিনতিটা আরও খুলে বলা হয়েছে। তুমি যদি আমাকে ছেড়ে দাও আর আমি নিজের উপর নির্ভর করি, তবে নিজের উপর আমার কোনো জোর নেই। তোমার শক্তি আর ইচ্ছা ছাড়া নিজের কোনো ক্ষতি বা উপকারও আমি করতে পারি না। সবকিছুর জন্য তোমার কাছেই চাওয়া হয়, আমাদের পুরো ভরসা শুধু তোমারই উপর। তাই আমাকে নিজের ভরসায় ছেড়ে দিয়ো না।"
+          },
+          {
+            "en": "On this verse itself, Ibn Kathir's Arabic says that Allah protected him with a great protection and shielded him, so that he refused her in the strongest way and chose prison instead, and he counts this among the highest stations of perfection. The order of the verses teaches the same: the firmness she admitted in 12:32 is followed by a plea for help and then by an answer. The firmness was real, and it was also a gift, asked for and given.",
+            "bn": "এই আয়াতের আলোচনায় ইবন কাসীরের আরবি তাফসীর বলে, আল্লাহ তাঁকে বিরাট হেফাজতে রেখেছিলেন, আগলে রেখেছিলেন। ফলে তিনি সবচেয়ে কঠোরভাবে মহিলাটিকে ফিরিয়ে দিলেন আর তার বদলে জেলখানা বেছে নিলেন। ইবন কাসীর এটাকে পূর্ণতার সর্বোচ্চ স্তরগুলোর মধ্যে গণ্য করেন। আয়াতগুলোর ক্রমও একই শিক্ষা দেয়। ১২:৩২ আয়াতে মহিলাটি যে দৃঢ়তার কথা স্বীকার করেছিল, তার পরে আসে সাহায্যের মিনতি, তারপর জবাব। দৃঢ়তাটা সত্যিই ছিল। আবার সেটা ছিল চেয়ে নেওয়া এবং পাওয়া এক দানও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shade Already Quoted",
+          "bn": "আগেই উদ্ধৃত ছায়ার হাদিস"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment on this verse with a hadith that he says is established in the Two Sahihs: the seven whom Allah will shade on the Day when there is no shade but His. This module quotes it in full under 12:25, from al-Bukhari (660), and takes it up again under 12:32, so it is only pointed to here. It is a general narration, not a report about this verse, and none of the other commentaries consulted attaches a hadith to 12:34.",
+            "bn": "এই আয়াতের আলোচনা ইবন কাসীর শেষ করেন এমন এক হাদিস দিয়ে, যা তাঁর ভাষায় দুই সহীহ গ্রন্থে প্রমাণিত: সেই সাতজন মানুষ, যাদের আল্লাহ সেদিন নিজের ছায়ায় আশ্রয় দেবেন, যেদিন তাঁর ছায়া ছাড়া আর কোনো ছায়া থাকবে না। এই মডিউলে ১২:২৫ আয়াতের আলোচনায় হাদিসটি বুখারী (৬৬০) থেকে পুরোটা উদ্ধৃত হয়েছে, আর ১২:৩২ আয়াতে আবার আলোচিত হয়েছে। তাই এখানে শুধু সেদিকে ইশারা করা হলো। এটি সাধারণ বর্ণনা, এ আয়াত নিয়ে কোনো বর্ণনা নয়। অন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলোর কোনোটি ১২:৩৪ আয়াতের সঙ্গে কোনো হাদিস যুক্ত করেনি।"
+          },
+          {
+            "en": "A second sound narration, also general and tied to this verse by no commentator, shares the verse's verb. Al-Bukhari relates it from Abu Huraira (6340), and its place in his Sahih is the collector's own judgement of it as sound. In the quranx English, Allah's Messenger ﷺ said: \"The invocation of anyone of you is granted (by Allah) if he does not show impatience (by saying, 'I invoked Allah but my request has not been granted.')\" The Arabic yustajabu, is granted, comes from the same root as fa-stajaba.",
+            "bn": "আরেকটি সহীহ বর্ণনা আছে, যেটিও সাধারণ, কোনো তাফসীরকার এ আয়াতের সঙ্গে জোড়েননি, তবে আয়াতের ক্রিয়াটি তাতে আছে। বুখারী এটি আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন (৬৩৪০)। তাঁর সহীহ গ্রন্থে এর স্থান পাওয়াই সংকলকের নিজের বিচারে এটি সহীহ হওয়ার প্রমাণ। আল্লাহর রাসূল ﷺ বলেছেন: \"তোমাদের প্রত্যেকের দোয়া কবুল হয়, যতক্ষণ না সে তাড়াহুড়া করে বলে, 'আমি দোয়া করলাম, কিন্তু কবুল হলো না।'\" (আমাদের অনুবাদ) আরবি ইউসতাজাবু, অর্থাৎ কবুল হয়, এসেছে ফাসতাজাবা শব্দের একই ধাতু থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Pressure Keeps Returning",
+          "bn": "চাপ যখন বারবার ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Lived, the verse speaks to anyone facing a pull that keeps coming back: a habit that waits on a screen each night, a friendship that keeps steering toward what one has given up, a deal that works only if one stays silent. Yusuf (AS) did not lean on having refused once. He named the pressure to his Lord, said plainly that he could not stand by himself, and preferred a hard place to staying near the wrong. The verse shows that such a plea is heard, and that the answer may come with a cost.",
+            "bn": "জীবনে আয়াতটি কথা বলে তার সঙ্গে, যাকে একই টান বারবার ডাকে। হতে পারে প্রতি রাতে পর্দায় অপেক্ষা করা কোনো অভ্যাস। হতে পারে এমন বন্ধুত্ব, যা বারবার সেদিকে টেনে নেয় যা ছেড়ে এসেছেন। কিংবা এমন লেনদেন, যা চলে শুধু চুপ থাকলে। ইউসুফ (আঃ) একবার ফিরিয়ে দিয়েছেন বলে নিশ্চিন্ত হয়ে বসে থাকেননি। চাপটার কথা তিনি রবকে খুলে বলেছেন। সোজা ভাষায় বলেছেন, নিজের জোরে তিনি টিকতে পারবেন না। আর অন্যায়ের কাছে থাকার চেয়ে কঠিন জায়গাকেই বেছে নিয়েছেন। আয়াত দেখায়, এমন মিনতি শোনা হয়। আর জবাবের সঙ্গে কিছু দামও দিতে হতে পারে।"
+          },
+          {
+            "en": "The commentaries read here attach no Sunnah supplication to this verse, so here is one in the passage's own vocabulary, offered as such and not as a narration. O Allah, You are the All-Hearing, the All-Knowing. I cannot hold firm by myself, so do not leave me to myself. Turn from me whatever pulls me toward disobeying You, and if keeping safe costs me something, make it a cost I can carry, and keep me from growing impatient for Your answer.",
+            "bn": "এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে সুন্নাহর কোনো দোয়া যুক্ত করেনি। তাই এই অংশের নিজের শব্দ দিয়ে একটি দোয়া দেওয়া হলো, দোয়া হিসেবেই, কোনো বর্ণনা হিসেবে নয়। হে আল্লাহ, তুমিই সব শোনো, সব জানো। নিজের জোরে আমি টিকে থাকতে পারি না, তাই আমাকে আমার নিজের হাতে ছেড়ে দিয়ো না। যা কিছু আমাকে তোমার নাফরমানির দিকে টানে, তা আমার কাছ থেকে সরিয়ে দাও। নিরাপদ থাকতে যদি কিছু দাম দিতে হয়, তবে তা এমন করো যা আমি বইতে পারি। আর তোমার জবাবের জন্য অধৈর্য হওয়া থেকে আমাকে রক্ষা করো।"
+          }
+        ]
+      }
+    ]
+  },
   "12:36": {
     "sections": [
       {

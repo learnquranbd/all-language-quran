@@ -45717,6 +45717,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let evidence, not the first or loudest account, decide what you believe, and keep a person's wrong on that person instead of spreading it over everyone like them.",
     "lessonBn": "প্রথম বা সবচেয়ে জোরালো বিবরণ নয়, প্রমাণ দেখে বিশ্বাস স্থির করুন। আর কারও অন্যায় তার ঘাড়েই রাখুন, তার মতো সবার উপর ছড়িয়ে দেবেন না।"
+  },
+  "12:34": {
+    "reflectionEn": "Yusuf did not phrase it as a request. He said prison was dearer to him than what they invited him to, and that unless his Lord turned their guile away, he would lean toward them. The next words are: so his Lord responded to him. An honest admission of weakness was heard as a prayer. He was kept from the sin itself, and still the prison came; turning away the danger did not mean turning away every cost. The verse closes with two names: He hears every caller and knows what each one needs. When the pressure does not let up, do I tell my Lord plainly that I cannot hold firm by my own strength, and then trust Him with whatever follows?",
+    "reflectionBn": "ইউসুফ (আঃ) কথাটা চাওয়ার ভঙ্গিতে বলেননি। তিনি বলেছিলেন, ওরা যেদিকে ডাকছে তার চেয়ে জেলখানাই তাঁর কাছে বেশি প্রিয়। আর রব যদি ওদের ছলনা সরিয়ে না দেন, তিনি ওদের দিকে ঝুঁকে পড়বেন। ঠিক পরের কথাই হলো: তখন তাঁর রব তাঁর ডাকে সাড়া দিলেন। নিজের দুর্বলতার খোলামেলা স্বীকারোক্তিকেই দোয়া হিসেবে শোনা হলো। গুনাহ থেকে তাঁকে বাঁচানো হলো, তবু জেলখানা এলো। বিপদ সরানো মানে সব কষ্ট সরিয়ে দেওয়া নয়। আয়াত শেষ হয় দুটি নামে: তিনি প্রত্যেক ডাকা মানুষের ডাক শোনেন, প্রত্যেকের কী দরকার তা জানেন। চাপ যখন থামতেই চায় না, আমি কি রবকে সোজাসুজি বলি যে নিজের জোরে আমি টিকতে পারব না? তারপর যা আসে, তা কি তাঁর হাতে ছেড়ে দিতে পারি?",
+    "pointsEn": [
+      "What pressure in my life have I been trying to resist alone, without once asking Allah to turn it away from me?",
+      "Do I treat admitting my weakness to Allah as a failure, or as the start of a prayer He hears?",
+      "When a prayer for protection is answered and some hardship still comes, can I see what I was kept from as well as what I lost?",
+      "If I believe He is the All-Hearing and the All-Knowing, why do I sometimes take my trouble to everyone except Him?",
+      "Is there a place or a company I should be willing to leave, even at a cost, rather than stay close to what I fear in myself?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন চাপ আমি একা একা ঠেকানোর চেষ্টা করে যাচ্ছি, অথচ একবারও আল্লাহকে বলিনি সেটা আমার কাছ থেকে সরিয়ে দিতে?",
+      "আল্লাহর কাছে নিজের দুর্বলতা স্বীকার করাকে আমি কি হার মনে করি, নাকি এমন এক দোয়ার শুরু, যা তিনি শোনেন?",
+      "রক্ষার দোয়া কবুল হওয়ার পরও যখন কিছু কষ্ট আসে, আমি কি শুধু হারানোটাই দেখি, নাকি কিসের হাত থেকে বেঁচে গেলাম তাও দেখি?",
+      "যদি বিশ্বাস করি তিনি সব শোনেন, সব জানেন, তাহলে নিজের কষ্টের কথা কেন কখনো কখনো তাঁকে ছাড়া আর সবাইকে বলে বেড়াই?",
+      "এমন কোনো জায়গা বা সঙ্গ কি আছে, যা দাম দিয়ে হলেও ছেড়ে আসা উচিত, নিজের ভেতরের যে দুর্বলতাকে ভয় পাই তার কাছাকাছি থাকার চেয়ে?"
+    ],
+    "lessonEn": "Tell Allah honestly that you cannot hold firm without Him, for He hears and knows. He may keep you from the sin even when some cost still comes.",
+    "lessonBn": "আল্লাহকে খোলাখুলি বলুন, তাঁর সাহায্য ছাড়া আপনি টিকতে পারবেন না। তিনি শোনেন, জানেন। কিছু কষ্ট এলেও গুনাহ থেকে তিনি আপনাকে বাঁচিয়ে রাখতে পারেন।"
   }
 };
 
