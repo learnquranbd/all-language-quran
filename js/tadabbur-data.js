@@ -53709,6 +53709,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Satan's enmity is plain in what Allah has told us, though he comes dressed as advice; hold to what Allah commands, and let no sensible-sounding detour turn you from it.",
     "lessonBn": "আল্লাহ যা জানিয়েছেন, তাতে শয়তানের শত্রুতা স্পষ্ট, যদিও সে আসে উপদেশের চেহারায়। আল্লাহর হুকুম আঁকড়ে ধরুন, আর যুক্তিসংগত শোনানো কোনো ঘুরপথ যেন আপনাকে তা থেকে সরিয়ে না নেয়।"
+  },
+  "43:68": {
+    "reflectionEn": "Most of us carry two weights. One is fear: of what is coming, of a loss that has not arrived yet, of the reckoning. The other is grief: for what is gone, for people, chances and days that will not return. This verse is a call made on the Day of Resurrection to the God-fearing, named as My servants, and it lifts both weights together: no fear on you today, nor will you grieve. The next verse says who they are: those who believed in His signs and submitted to Him. The call is already heard now, in the Book, before that Day. What am I most afraid of today, what do I still grieve, and am I living as those to whom it will be made?",
+    "reflectionBn": "আমরা বেশির ভাগ মানুষ দুটো বোঝা বয়ে বেড়াই। একটা ভয়ের বোঝা: সামনে কী আসছে, যে ক্ষতি এখনো আসেনি, হিসাবের দিনটা কেমন হবে। অন্যটা দুঃখের বোঝা: যা হারিয়ে গেছে, যে মানুষ, যে সুযোগ, যে দিন আর ফিরবে না। এ আয়াত কিয়ামতের দিনের একটা ডাক। মুত্তাকীদের ডাকা হচ্ছে 'হে আমার বান্দারা' বলে, আর দুটো বোঝাই একসঙ্গে নামিয়ে দেওয়া হচ্ছে: আজ তোমাদের কোনো ভয় নেই, তোমরা দুঃখও পাবে না। তারা কারা, পরের আয়াত বলে দেয়: যারা তাঁর আয়াতে ঈমান এনেছিল আর তাঁর অনুগত ছিল। সেই দিনের আগেই ডাকটা কুরআনে শোনা যাচ্ছে। আজ আমি সবচেয়ে বেশি কিসের ভয় পাই? কোন দুঃখ এখনো বুকে নিয়ে ঘুরি? আর আমি কি তাদের মতো করে বাঁচছি, যাদের উদ্দেশে এই ডাক দেওয়া হবে?",
+    "pointsEn": [
+      "Which fear sits heaviest on me right now, and is it about what lies ahead in this world or in the next?",
+      "What loss do I still grieve, and has that grief ever kept me from something Allah asks of me?",
+      "If the call O My servants were made today, what in my belief and my obedience would show that it was meant for me?",
+      "Are the friends I keep now the kind who will turn on me on that Day, or the kind who help me toward this call?",
+      "When I read a promise in the Qur'an, do I look only at the promise, or also at the description of the people it is made to?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে কোন ভয়টা আমার বুকে সবচেয়ে ভারী হয়ে আছে? সেটা কি এই দুনিয়ার সামনের দিনগুলো নিয়ে, নাকি আখিরাত নিয়ে?",
+      "কোন হারানো জিনিসের দুঃখ আমি এখনো বয়ে বেড়াই? সেই দুঃখ কি কখনো আল্লাহর কোনো হুকুম পালন থেকে আমাকে আটকে রেখেছে?",
+      "'হে আমার বান্দারা' ডাকটা যদি আজই দেওয়া হতো, আমার ঈমান আর আমলের কোন জিনিসটা প্রমাণ করত যে ডাকটা আমার জন্যও?",
+      "এখন যাদের সঙ্গে আমার বন্ধুত্ব, তারা কি সেদিন আমার শত্রু হয়ে যাবে, নাকি তারা আমাকে এই ডাকের দিকে এগিয়ে দেয়?",
+      "কুরআনে কোনো প্রতিশ্রুতি পড়লে আমি কি শুধু প্রতিশ্রুতিটাই দেখি, নাকি কাদের জন্য তা দেওয়া হয়েছে, তাদের বর্ণনাটাও খেয়াল করি?"
+    ],
+    "lessonEn": "On that Day the God-fearing are told their fear and grief are over; seek a place among them now, through belief in His signs and real submission to Him.",
+    "lessonBn": "সেদিন মুত্তাকীদের বলা হবে, তাদের ভয় আর দুঃখের দিন শেষ। তাঁর আয়াতে ঈমান আর তাঁর প্রতি সত্যিকারের আনুগত্যের মধ্য দিয়ে এখনই তাদের মধ্যে নিজের জায়গা খুঁজে নিন।"
   }
 };
 

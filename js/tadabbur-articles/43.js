@@ -5179,6 +5179,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Exception Leads",
+          "bn": "ব্যতিক্রমের পরের ডাক"
+        },
+        "p": [
+          {
+            "en": "The passage has just turned to the Hour: are they waiting for anything but the Hour, to come upon them suddenly (43:66)? Then a hard sentence about company: close friends, on that Day, will be enemies to each other, except the God-fearing (43:67). Our verse follows that word except without a pause. Ya 'ibadi la khawfun 'alaykumu l-yawma wa la antum tahzanun: O My servants, no fear on you today, nor will you grieve. It is eight words in Arabic, and it reads as the answer to that exception.",
+            "bn": "আগের আয়াতে কথা চলছিল কিয়ামত নিয়ে: তারা কি শুধু কিয়ামতেরই অপেক্ষায় আছে, যা হঠাৎ তাদের উপর এসে পড়বে (৪৩:৬৬)? তারপর বন্ধুত্ব নিয়ে কঠিন এক বাক্য: সেদিন অন্তরঙ্গ বন্ধুরা একে অপরের শত্রু হয়ে যাবে, মুত্তাকীরা ছাড়া (৪৩:৬৭)। 'ছাড়া' কথাটার ঠিক পরেই, কোনো বিরতি না দিয়ে, আমাদের আয়াত: ইয়া ইবাদি লা খাওফুন আলাইকুমুল ইয়াওমা ওয়া লা আনতুম তাহযানূন। হে আমার বান্দারা, আজ তোমাদের কোনো ভয় নেই, তোমরা দুঃখও পাবে না। আরবিতে আটটি শব্দ। পড়লে মনে হয়, আগের আয়াতের ব্যতিক্রমটার জবাব এটাই।"
+          },
+          {
+            "en": "At-Tabari says the sentence leaves something unsaid, which what is mentioned makes unnecessary to state, and he supplies it: close friends that Day are enemies to each other except the God-fearing, for it will be said to them, O My servants. The Muyassar opens its gloss the same way: it will be said to these God-fearing. So the people addressed are the ones excepted a verse earlier. What the call goes on to say, enter the Garden, is read at 43:70; this page stays with the call itself.",
+            "bn": "তাবারী বলেন, এ কথার মধ্যে একটা অংশ উহ্য আছে। যা বলা হয়েছে তা থেকেই সেটা বোঝা যায়, তাই আলাদা করে বলার দরকার পড়েনি। তিনি অংশটা পূরণ করে দেন: সেদিন অন্তরঙ্গ বন্ধুরা একে অপরের শত্রু, মুত্তাকীরা ছাড়া, কারণ তাদের বলা হবে, হে আমার বান্দারা। মুয়াসসারও ব্যাখ্যা শুরু করে একইভাবে: এই মুত্তাকীদের বলা হবে। অর্থাৎ যাদের ডাকা হচ্ছে, তারা এক আয়াত আগে ব্যতিক্রম হিসেবে উল্লেখ করা সেই মানুষগুলোই। ডাকের পরের কথা, জান্নাতে প্রবেশ কর, তার আলোচনা ৪৩:৭০ আয়াতে। এ লেখা থাকবে ডাকটুকু নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ya That Is Dropped",
+          "bn": "যে ইয়া লেখায় নেই"
+        },
+        "p": [
+          {
+            "en": "In the written text the word ends without its last letter: ya 'ibadi, closing on a short i, with no ya for my written after it. Al-Baghawi supplies the letter in his gloss, so it will be said to them, ya 'ibadi, O My servants, and at-Tabari and the Muyassar write the word in full in their paraphrases. The same short form appears in 39:10 and 39:16, while 29:56 and 39:53 write the ya out. Whatever the spelling, the call names these people by their bond to Allah before it says a word about their state.",
+            "bn": "লিখিত পাঠে শব্দটার শেষ অক্ষর নেই। ইয়া ইবাদি শেষ হয়েছে শুধু যের দিয়ে, 'আমার' অর্থের ইয়া অক্ষরটা লেখা হয়নি। বাগাভী তাঁর ব্যাখ্যায় অক্ষরটা ফিরিয়ে দেন: তাদের বলা হবে, ইয়া ইবাদী, হে আমার বান্দারা। তাবারী আর মুয়াসসারও নিজেদের ব্যাখ্যায় শব্দটা পুরোটাই লেখেন। ৩৯:১০ ও ৩৯:১৬ আয়াতেও এই ছোট রূপটা আছে, অথচ ২৯:৫৬ ও ৩৯:৫৩ আয়াতে ইয়া পুরো লেখা। বানান যেমনই হোক, তাদের অবস্থা নিয়ে কিছু বলার আগেই ডাকটা তাদের পরিচয় দেয় আল্লাহর সঙ্গে সম্পর্ক দিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir's whole comment on this verse is two words: ay bashsharahum, that is, He gave them good news. His next comment, on 43:69, opens with so He said, which makes the call and its qualifier a single piece of glad tidings. At-Tabari keeps the first person running through his paraphrase too: no fear on you today of My punishment, for I have made you safe from it through My pleasure with you. The voice that says My servants is the voice whose punishment is feared and whose pleasure is the safety.",
+            "bn": "এ আয়াতে ইবন কাসীরের পুরো মন্তব্য মাত্র দুই শব্দের: আই বাশশারাহুম, অর্থাৎ তিনি তাদের সুসংবাদ দিলেন। ৪৩:৬৯ আয়াতে তাঁর পরের মন্তব্য শুরু হয় 'অতঃপর তিনি বললেন' দিয়ে। তাতে ডাক আর তার পরের শর্ত মিলে একটাই সুসংবাদ হয়ে দাঁড়ায়। তাবারীর ব্যাখ্যাতেও কথাগুলো আল্লাহর নিজের মুখের, 'আমি' আর 'আমার' দিয়ে: আজ আমার শাস্তির কোনো ভয় তোমাদের নেই, কারণ তোমাদের উপর আমার সন্তুষ্টির কারণে আমি তোমাদের তা থেকে নিরাপদ করে দিয়েছি। যিনি 'আমার বান্দারা' বলছেন, ভয় তাঁরই শাস্তির, আর নিরাপত্তা তাঁরই সন্তুষ্টিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said, Called, or Proclaimed",
+          "bn": "বলা হবে, না ডাকা হবে"
+        },
+        "p": [
+          {
+            "en": "Who utters the call? The commentators do not phrase it alike. At-Tabari, al-Baghawi and the Muyassar use the passive, it will be said to them, and leave the speaker unnamed. As-Sa'di names Him: Allah calls them on the Day of Resurrection with what gladdens their hearts and takes from them every harm and evil. Ibn Kathir's He gave them good news also makes Allah the subject. A report that several of them carry, taken up below, speaks instead of a caller, a munadi, who cries out over the people raised.",
+            "bn": "ডাকটা দেয় কে? তাফসীরকারেরা কথাটা একভাবে বলেন না। তাবারী, বাগাভী আর মুয়াসসার বলেন শুধু 'তাদের বলা হবে', কে বলবে তা উল্লেখ করেন না। সা'দী নাম নিয়েই বলেন: কিয়ামতের দিন আল্লাহ তাদের ডাকবেন এমন কথায়, যাতে তাদের মন খুশি হয় আর সব বিপদ ও অনিষ্ট তাদের থেকে দূর হয়ে যায়। ইবন কাসীরের 'তিনি তাদের সুসংবাদ দিলেন' কথাতেও কাজটা আল্লাহর। আবার কয়েকটি তাফসীরে আসা এক বর্ণনায়, যার আলোচনা নিচে আসছে, আছে এক ঘোষকের কথা, এক মুনাদী, যে পুনরুত্থিত মানুষদের উদ্দেশে উঁচু গলায় ডাক দেয়।"
+          },
+          {
+            "en": "The report's own wording shifts between the books. In at-Tabari's copy the caller says ya 'ibad Allah, O servants of Allah. In al-Qurtubi's copy he says ya 'ibadi, O My servants, in the verse's own first person, and al-Qurtubi places the call in al-'arasat, the open grounds where the people stand. Al-Baghawi and Ibn Kathir keep the verse's wording. These are different ways of telling who speaks, and none of the commentaries consulted sets them against each other. In every version the servants addressed are His.",
+            "bn": "বর্ণনাটির শব্দও এক কিতাব থেকে আরেক কিতাবে বদলায়। তাবারীর কপিতে ঘোষক বলে, ইয়া ইবাদাল্লাহ, হে আল্লাহর বান্দারা। কুরতুবীর কপিতে সে বলে, ইয়া ইবাদী, হে আমার বান্দারা, ঠিক আয়াতের মতো আল্লাহর নিজের ভাষায়। কুরতুবী ডাকের জায়গাও বলে দেন: আল-আরাসাত, সেই খোলা প্রান্তর যেখানে মানুষ দাঁড়িয়ে থাকবে। বাগাভী আর ইবন কাসীর আয়াতের শব্দই রেখেছেন। কে বলছে, তা বলার এগুলো ভিন্ন ভিন্ন ধরন। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই একটাকে আরেকটার বিপরীতে দাঁড় করায় না। সব ভাষ্যেই যাদের ডাকা হচ্ছে, তারা তাঁরই বান্দা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Feared, What Is Mourned",
+          "bn": "ভয় কিসের, দুঃখ কিসের"
+        },
+        "p": [
+          {
+            "en": "The two halves of the promise point in two directions, and the commentators give each its object. At-Tabari: no fear on you today of My punishment, for I have made you safe from it through My pleasure with you; nor will you grieve over parting from the world, for what you have come to is better for you than what you left behind of it. The Muyassar agrees with him on fear, of My punishment, but gives grief a slightly different object: over the shares of this world that passed you by.",
+            "bn": "প্রতিশ্রুতির দুই অংশ দুই দিকে ইঙ্গিত করে, আর তাফসীরকারেরা প্রত্যেকটির বিষয় ঠিক করে দেন। তাবারী বলেন: আজ তোমাদের আমার শাস্তির কোনো ভয় নেই, কারণ তোমাদের উপর আমার সন্তুষ্টির কারণে আমি তোমাদের তা থেকে নিরাপদ করে দিয়েছি। আর দুনিয়া ছেড়ে আসার জন্যও তোমরা দুঃখ পাবে না, কারণ যেখানে এসে পৌঁছেছ, তা ফেলে আসা দুনিয়ার চেয়ে তোমাদের জন্য উত্তম। ভয়ের ব্যাপারে মুয়াসসার তাবারীর সঙ্গে একমত: আমার শাস্তির ভয়। কিন্তু দুঃখের বিষয়টা একটু আলাদা: দুনিয়ার যে সুখ-সুবিধা তোমাদের হাতছাড়া হয়েছে, তার জন্য দুঃখ।"
+          },
+          {
+            "en": "As-Sa'di reads the pair by time rather than by object: no fear will reach you in the matters you are about to face, and no grief will touch you over what has passed of them. He then draws a rule from the negation itself. When what is disliked is removed from every side, what is loved and sought is established. This line names no reward; it only takes two things away. On his reading the reward is already present in the removal, and the verses that follow, 43:69 to 43:73, go on to spell it out.",
+            "bn": "সা'দী জোড়াটা পড়েন বিষয় দিয়ে নয়, সময় দিয়ে। সামনে যা কিছুর মুখোমুখি হবে, তাতে কোনো ভয় তোমাদের ছুঁতে পারবে না। আর যা পেছনে ফেলে এসেছ, তার জন্য কোনো দুঃখ তোমাদের পাবে না। তারপর তিনি এই 'না' থেকেই একটা নীতি বের করেন: অপছন্দের জিনিস যখন সব দিক থেকে সরে যায়, তখন প্রিয় আর কাঙ্ক্ষিত জিনিস আপনাআপনি সাব্যস্ত হয়। আয়াতের এ অংশে কোনো পুরস্কারের নাম নেই, শুধু দুটি জিনিস সরিয়ে নেওয়া হয়েছে। তাঁর পাঠে পুরস্কার ওই সরিয়ে নেওয়ার মধ্যেই আছে, আর পরের আয়াতগুলো, ৪৩:৬৯ থেকে ৪৩:৭৩, সেটাই খুলে বলে।"
+          },
+          {
+            "en": "The readings do not cancel each other, but they are not the same. At-Tabari speaks of leaving the world, the Muyassar of what in it was missed, as-Sa'di of the whole past and the whole future. A close pair, spoken by the angels, comes in 41:30 with its own range of views, and is read there. What all three keep is the order of our verse: fear first, as something that falls on a person, then grief, as something a person feels, and neither will touch these people on that Day.",
+            "bn": "পাঠগুলো একটা আরেকটাকে বাতিল করে না, আবার হুবহু একও নয়। তাবারীর কথা দুনিয়া ছেড়ে আসা নিয়ে, মুয়াসসারের কথা দুনিয়ায় যা পাওয়া হয়নি তা নিয়ে, আর সা'দীর কথা গোটা অতীত আর গোটা ভবিষ্যৎ নিয়ে। প্রায় একই জোড়া ফেরেশতাদের মুখে এসেছে ৪১:৩০ আয়াতে, সেখানে মতামতও আলাদা, আর সেগুলোর আলোচনা সেখানেই। তিনজনই আমাদের আয়াতের ক্রমটা ধরে রাখেন। আগে ভয়, যা মানুষের উপর এসে পড়ে। তারপর দুঃখ, যা মানুষ নিজের ভেতরে অনুভব করে। সেদিন এই মানুষগুলোকে এর কোনোটাই ছোঁবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Them Twelve Times, You Twice",
+          "bn": "বারোবার তারা, দুবার তোমরা"
+        },
+        "p": [
+          {
+            "en": "The promise is a phrase the Qur'an returns to often. In the third person, no fear on them, nor will they grieve, it appears in twelve verses of this app's text, from 2:38, whoever follows My guidance, to 46:13, those who said our Lord is Allah and then stood firm. Spoken to the people themselves, in the second person, it appears in two verses only: 7:49, right after a command to enter the Garden, and our verse. Of all of them, only 43:68 adds al-yawm, today.",
+            "bn": "এই প্রতিশ্রুতি কুরআনে বারবার ফিরে আসে। 'তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না', এভাবে 'তারা' বলে কথাটা এসেছে এই অ্যাপের পাঠে বারোটি আয়াতে। শুরু ২:৩৮ থেকে, যে আমার হিদায়াত মেনে চলবে, আর শেষ ৪৬:১৩-এ, যারা বলেছে আমাদের রব আল্লাহ, তারপর অবিচল থেকেছে। আর মানুষগুলোকে সামনে রেখে সরাসরি 'তোমরা' বলে কথাটা এসেছে মাত্র দুটি আয়াতে: ৭:৪৯, জান্নাতে প্রবেশের হুকুমের ঠিক পরে, আর আমাদের আয়াত। এদের মধ্যে কেবল ৪৩:৬৮-তেই যুক্ত হয়েছে আল-ইয়াওম, আজ।"
+          },
+          {
+            "en": "Set side by side, the verses show a pattern of their own; none of the commentaries consulted here draws it out. In the third person the promise is a rule announced in this world about a kind of person. Here it is no longer announced about them but said to them, on the Day itself, with a word of time that fixes the moment. And 10:62 and 10:63 are built like our passage: the friends of Allah have no fear and will not grieve, those who believed and were God-fearing. Each time, the promise comes first and the description follows.",
+            "bn": "আয়াতগুলো পাশাপাশি রাখলে নিজে থেকেই একটা ধরন চোখে পড়ে। যে তাফসীরগুলো এখানে দেখা হয়েছে, তার কোনোটি কথাটা আলাদা করে বলেনি। 'তারা' বলে যেখানে প্রতিশ্রুতি, সেখানে এই দুনিয়াতেই এক ধরনের মানুষ সম্পর্কে একটা নিয়ম ঘোষণা করা হচ্ছে। আর এখানে কথাটা তাদের সম্পর্কে নয়, সরাসরি তাদেরকেই বলা হচ্ছে, সেই দিনেই, এমন এক শব্দসহ যা সময়টা বেঁধে দেয়। ১০:৬২ ও ১০:৬৩ আয়াতের গড়নও আমাদের অংশের মতো: আল্লাহর বন্ধুদের কোনো ভয় নেই, তারা দুঃখও পাবে না, যারা ঈমান এনেছে আর তাকওয়া অবলম্বন করত। দুই জায়গাতেই আগে প্রতিশ্রুতি, পরে বর্ণনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Every Head Is Raised",
+          "bn": "যখন সবাই মাথা তোলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds a note, introduced with it is mentioned: people will hear this call on the Day of Resurrection, and those who are not its people will hope for it until they hear those who believed in Our signs and were muslims, and then they will despair of it. He supports the note with a report through al-Mu'tamir ibn Sulayman from his father, who in at-Tabari's and al-Baghawi's copies says only this much about its source: I heard that. Al-Qurtubi gives it from Muqatil and from al-Mu'tamir, and Ibn Kathir gives it under 43:69.",
+            "bn": "তাবারী 'উল্লেখ করা হয়' বলে একটা কথা যোগ করেন: কিয়ামতের দিন মানুষ এই ডাক শুনবে। যারা এর যোগ্য নয়, তারাও আশা করবে, যতক্ষণ না শোনে, যারা আমার আয়াতে ঈমান এনেছিল আর মুসলিম ছিল। তখন তারা নিরাশ হয়ে যাবে। কথাটার পক্ষে তিনি একটা বর্ণনা আনেন মু'তামির ইবন সুলাইমানের সূত্রে, তাঁর পিতা থেকে। তাবারী ও বাগাভীর কপিতে উৎস নিয়ে পিতা শুধু এটুকু বলেন: আমি শুনেছি যে। কুরতুবী বর্ণনাটা আনেন মুকাতিল ও মু'তামিরের নামে, আর ইবন কাসীর আনেন ৪৩:৬৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The report runs like this. When people are raised, everyone among them is in terror. A caller cries out the words of our verse, and all of them hope that it is meant for them. Then 43:69 follows, and all despair of it except, in at-Tabari's copy, the Muslims, and in Ibn Kathir's, the believers. In al-Qurtubi's version the people of the gathering raise their heads at the first words, and the followers of the various religions lower them at the second, except the Muslims. Al-Baghawi's copy here breaks off mid-report.",
+            "bn": "বর্ণনাটা এরকম। মানুষকে যখন ওঠানো হবে, তখন তাদের প্রত্যেকেই আতঙ্কে থাকবে। এক ঘোষক আমাদের আয়াতের কথাগুলো উঁচু গলায় বলবে, আর সবাই আশা করবে, ডাকটা তাদেরই জন্য। তারপর আসবে ৪৩:৬৯, আর সবাই নিরাশ হয়ে যাবে। ব্যতিক্রম শুধু তাবারীর কপিতে মুসলিমরা, ইবন কাসীরের কপিতে মুমিনরা। কুরতুবীর ভাষ্যে সমবেত মানুষ প্রথম কথায় মাথা তোলে, আর দ্বিতীয় কথায় বিভিন্ন ধর্মের অনুসারীরা মাথা নিচু করে, মুসলিমরা ছাড়া। বাগাভীর কপিতে বর্ণনাটা এখানে মাঝপথে থেমে গেছে।"
+          },
+          {
+            "en": "What kind of report is it? Sulayman names no source for what he heard, and none of the books raises it to the Prophet ﷺ. It is an early narrator's account of the scene, and at-Tabari uses it to show the order of the verses: a call wide enough for everyone to hope, then a description that settles whom it is for. Al-Qurtubi adds a longer account of the call from al-Muhasibi's ar-Ri'aya, given with it has been narrated and no chain or grading; it is only mentioned here. Like the verse, the report describes that Day; it licenses no judgement on any living person or community.",
+            "bn": "বর্ণনাটা কোন ধরনের? সুলাইমান কার কাছ থেকে শুনেছেন, তা বলেননি, আর কোনো কিতাবই এটাকে নবী ﷺ পর্যন্ত পৌঁছায়নি। এটা প্রথম যুগের এক বর্ণনাকারীর দেওয়া দৃশ্যের বিবরণ। তাবারী এটা আনেন আয়াতগুলোর ক্রম বোঝাতে: প্রথমে এমন ডাক যাতে সবাই আশা করতে পারে, তারপর এমন বর্ণনা যা ঠিক করে দেয় ডাকটা কাদের জন্য। কুরতুবী মুহাসিবীর আর-রিআয়া থেকে ডাকটার আরও দীর্ঘ এক বিবরণ আনেন, 'বর্ণিত আছে' বলে, কোনো সনদ বা মান উল্লেখ ছাড়াই। এখানে শুধু তার উল্লেখ রইল। আয়াতের মতো বর্ণনাটাও সেই দিনের ছবি দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায় সম্পর্কে রায় দেওয়ার কোনো অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleasure Beneath the Safety",
+          "bn": "নিরাপত্তার মূলে সন্তুষ্টি"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith of the Prophet ﷺ to it. A narration in al-Bukhari's Sahih sits close to at-Tabari's phrase, I have made you safe from it through My pleasure with you, and is given here only as a general narration about the people of the Garden, not as an explanation tied to this verse. It also describes a later moment than ours: an address made to them after they have entered, not at the gathering where our call is heard.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। তবে সহীহ বুখারীর একটি বর্ণনা তাবারীর এই কথার খুব কাছাকাছি: তোমাদের উপর আমার সন্তুষ্টির কারণে আমি তোমাদের তা থেকে নিরাপদ করে দিয়েছি। বর্ণনাটি এখানে আনা হলো শুধু জান্নাতবাসীদের সম্পর্কে একটি সাধারণ বর্ণনা হিসেবে, এ আয়াতের ব্যাখ্যা হিসেবে নয়। এর সময়টাও আমাদের আয়াতের পরের: জান্নাতে প্রবেশের পর তাদের প্রতি সম্বোধন, যে সমাবেশে আমাদের ডাক শোনা যায়, সেখানে নয়।"
+          },
+          {
+            "en": "Al-Bukhari, 6549: Narrated Abu Sa`id Al-Khudri: Allah's Messenger (ﷺ) said, \"Allah will say to the people of Paradise, 'O the people of Paradise!' They will say, 'Labbaik, O our Lord, and Sa`daik!' Allah will say, 'Are you pleased?\" They will say, 'Why should we not be pleased since You have given us what You have not given to anyone of Your creation?' Allah will say, 'I will give you something better than that.' They will reply, 'O our Lord! And what is better than that?' Allah will say, 'I will bestow My pleasure and contentment upon you so that I will never be angry with you after for-ever.' \"",
+            "bn": "বুখারী (৬৫৪৯) বর্ণনা করেছেন আবু সাঈদ খুদরী (রাঃ) থেকে, আল্লাহর রাসূল ﷺ বলেছেন: \"আল্লাহ জান্নাতবাসীদের বলবেন, হে জান্নাতবাসীরা! তারা বলবে, আমরা হাজির, হে আমাদের রব, আমরা আপনার সেবায় উপস্থিত। তিনি বলবেন, তোমরা কি সন্তুষ্ট? তারা বলবে, আমরা কেন সন্তুষ্ট হব না, অথচ আপনি আমাদের এমন কিছু দিয়েছেন যা আপনার সৃষ্টির আর কাউকে দেননি! তিনি বলবেন, আমি তোমাদের এর চেয়েও উত্তম কিছু দেব। তারা বলবে, হে রব, এর চেয়ে উত্তম আর কী হতে পারে? তিনি বলবেন, আমি তোমাদের উপর আমার সন্তুষ্টি নাযিল করছি, এরপর আর কখনো তোমাদের উপর অসন্তুষ্ট হব না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "It stands in al-Bukhari's Sahih, and he gives it no further grading. Read beside at-Tabari's gloss, it gives a picture of the safety he names: a pleasure after which, in the narration's words, there is no anger ever. It is not a hadith about our verse and adds no rule to it. What it lets a reader hear, from a sound source, is the same kind of address, Allah speaking directly to His people, and the same kind of security, a safety that nothing afterwards can take back.",
+            "bn": "বর্ণনাটি বুখারীর সহীহ গ্রন্থে আছে, আর তিনি এর আলাদা কোনো মান উল্লেখ করেননি। তাবারীর ব্যাখ্যার পাশে রাখলে তিনি যে নিরাপত্তার কথা বলেন, তার একটা ছবি পাওয়া যায়: এমন সন্তুষ্টি, যার পর বর্ণনার ভাষায় আর কখনো অসন্তোষ নেই। এটা আমাদের আয়াত সম্পর্কে কোনো হাদীস নয়, আর আয়াতের সঙ্গে কোনো বিধানও যোগ করে না। পাঠক এতে নির্ভরযোগ্য সূত্রে শুনতে পান একই ধরনের সম্বোধন, আল্লাহ সরাসরি তাঁর বান্দাদের সঙ্গে কথা বলছেন। আর পান একই ধরনের নিরাপত্তা, যা পরে আর কিছুই কেড়ে নিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weights I Carry Today",
+          "bn": "আজ যে বোঝা বয়ে বেড়াই"
+        },
+        "p": [
+          {
+            "en": "The call is made on that Day, but it is heard now, in the Book, by people who still carry both weights. Fear of what is coming and grief for what is gone fill much of an ordinary life, and the verse does not promise that they will vanish here. It promises their end there, to a described people. At-Tabari's gloss even gives the reason grief ends: what they come to is better than what they left. A heart whose every grief is for the world it is leaving has the most to unlearn.",
+            "bn": "ডাকটা দেওয়া হবে সেই দিন, কিন্তু কুরআনে তা শোনা যাচ্ছে এখনই, এমন মানুষদের কানে যারা এখনো দুটো বোঝাই বয়ে বেড়ায়। সামনে কী আসছে তার ভয়, আর যা চলে গেছে তার দুঃখ, সাধারণ জীবনের অনেকখানি জুড়ে থাকে এ দুটোই। আয়াত বলে না যে এখানেই এরা মিলিয়ে যাবে। প্রতিশ্রুতিটা সেখানকার, আর নির্দিষ্ট গুণের মানুষদের জন্য। দুঃখ কেন শেষ হবে, তাবারীর ব্যাখ্যায় তার কারণও আছে: যেখানে তারা পৌঁছেছে, তা ফেলে আসা জায়গার চেয়ে উত্তম। যে হৃদয়ের সব দুঃখ শুধু ছেড়ে যাওয়া দুনিয়াকে ঘিরে, তাকেই সবচেয়ে বেশি নতুন করে শিখতে হবে।"
+          },
+          {
+            "en": "So the practical question is not whether I will hear the words O My servants. The report suggests that everyone may hope at them. The question is whether 43:69 will describe me: belief in His signs, and a life that submits to Him. The verse names no individual and offers no list on which to place a neighbour, a rival or a community. It offers a description to hold up to my own life while there is still time to grow into it, and a promise worth that effort.",
+            "bn": "তাই আসল প্রশ্ন এটা নয় যে 'হে আমার বান্দারা' ডাকটা আমি শুনব কি না। বর্ণনাটা বলে, সে কথায় সবাই আশা করতে পারে। প্রশ্ন হলো ৪৩:৬৯ আয়াতের বর্ণনা আমার সঙ্গে মিলবে কি না: তাঁর আয়াতে ঈমান, আর তাঁর কাছে আত্মসমর্পিত একটা জীবন। আয়াত কারও নাম নেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো সম্প্রদায়কে বসিয়ে দেওয়ার মতো কোনো তালিকাও দেয় না। দেয় একটা বর্ণনা, যা নিজের জীবনের সামনে ধরে দেখা যায়, যতক্ষণ সেভাবে গড়ে ওঠার সময় আছে। আর দেয় এমন এক প্রতিশ্রুতি, যার জন্য সে চেষ্টা সার্থক।"
+          }
+        ]
+      }
+    ]
+  },
   "43:70": {
     "sections": [
       {
