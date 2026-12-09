@@ -48013,6 +48013,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Notice the pressure that hurries you toward wrong by showing its gain and hiding its cost, and hold fast to Allah, relying on Him, where that voice has no authority.",
     "lessonBn": "যে চাপ লাভ দেখিয়ে আর ক্ষতি লুকিয়ে আপনাকে অন্যায়ের দিকে তাড়া দেয়, তাকে চিনে রাখুন। আল্লাহকে আঁকড়ে ধরুন, তাঁর উপর ভরসা রাখুন। সেখানে ওই কণ্ঠের কোনো ক্ষমতা নেই।"
+  },
+  "19:47": {
+    "reflectionEn": "A father has just threatened to stone his son and told him to get out of his sight. The son's reply comes in three short clauses. Peace be upon you: no harm will reach you from me. I will ask my Lord to forgive you. He has always been gracious to me. There is no counter-threat, no wounded jab, no verdict on the man's end. He leaves still praying for the one who drove him out, and he rests that prayer on what he has known of his Lord. Most of us answer a threat in kind, or with a silence that keeps score. Here is a third way: a word of safety, and a door kept open by prayer.",
+    "reflectionBn": "এক বাবা এইমাত্র ছেলেকে পাথর মারার হুমকি দিয়েছে, বলেছে চোখের সামনে থেকে দূর হয়ে যেতে। ছেলের জবাব তিনটি ছোট কথায়। আপনার প্রতি সালাম: আমার দিক থেকে আপনার কোনো ক্ষতি হবে না। আমি আমার রবের কাছে আপনার জন্য ক্ষমা চাইব। তিনি সবসময় আমার প্রতি বড় মেহেরবান। পাল্টা হুমকি নেই, অভিমানের খোঁচা নেই, মানুষটার পরিণতি নিয়ে কোনো রায়ও নেই। যে তাড়িয়ে দিল, তার জন্য দোয়া নিয়েই তিনি সরে যান। আর সে দোয়ার ভরসা রাখেন রবকে যেভাবে চিনেছেন তার উপর। আমরা বেশিরভাগ সময় হুমকির জবাব দিই হুমকি দিয়ে, নয়তো এমন নীরবতায় যা মনে মনে হিসাব জমিয়ে রাখে। এখানে তৃতীয় এক পথ: নিরাপত্তার আশ্বাস, আর দোয়া দিয়ে খোলা রাখা দরজা।",
+    "pointsEn": [
+      "When someone last spoke to me harshly, did my reply give them safety from me, or a debt to be settled later?",
+      "Is there someone who pushed me away for whom I have stopped praying, and what made me stop?",
+      "Can I disagree with a person completely and still promise that no harm will reach them from me?",
+      "What have I seen of my Lord's kindness to me that should make me hopeful when I pray for others?",
+      "When I walk away from a hostile place, do I take a grudge with me, or a prayer for the people I left?"
+    ],
+    "pointsBn": [
+      "শেষবার কেউ যখন আমার সঙ্গে কড়া কথা বলেছিল, আমার জবাব কি তাকে আমার থেকে নিরাপত্তা দিয়েছিল, নাকি পরে শোধ নেওয়ার জন্য একটা পাওনা রেখে দিয়েছিল?",
+      "যে আমাকে দূরে ঠেলে দিয়েছে, এমন কারও জন্য কি আমি দোয়া করা ছেড়ে দিয়েছি? কীসে আমাকে থামিয়ে দিল?",
+      "কারও সঙ্গে পুরোপুরি দ্বিমত থেকেও কি আমি কথা দিতে পারি যে আমার দিক থেকে তার কোনো ক্ষতি হবে না?",
+      "আমার প্রতি রবের মেহেরবানির কী কী আমি দেখেছি, যা অন্যের জন্য দোয়া করার সময় আমাকে আশাবাদী করে তোলার কথা?",
+      "বৈরী কোনো জায়গা ছেড়ে আসার সময় আমি কি সঙ্গে নিয়ে আসি ক্ষোভ, নাকি যাদের ছেড়ে এলাম তাদের জন্য দোয়া?"
+    ],
+    "lessonEn": "Answer harshness with a word of safety and a prayer for the one who wronged you, resting your hope on the Lord who has always been gracious to you.",
+    "lessonBn": "কঠোরতার জবাব দিন নিরাপত্তার আশ্বাস আর অন্যায়কারীর জন্য দোয়া দিয়ে। আশা রাখুন সেই রবের উপর, যিনি সবসময় আপনার প্রতি মেহেরবান।"
   }
 };
 

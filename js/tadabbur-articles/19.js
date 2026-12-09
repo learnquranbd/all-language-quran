@@ -3707,6 +3707,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "Peace Spoken Back to a Threat",
+          "bn": "হুমকির জবাবে সালাম"
+        },
+        "p": [
+          {
+            "en": "Qala salamun 'alayk: he said, peace be upon you. The words answer 19:46, where the father asks whether Ibrahim (AS) is turning away from his gods, threatens to stone him if he does not stop, and tells him to keep away for a long while. At-Tabari sets the scene in one clause: Ibrahim said this to his father when the father threatened him, for his counsel and his call to Allah, with ugly words and with punishment. The reply has three parts: peace, a promise to ask forgiveness, and a reason for hope.",
+            "bn": "কালা সালামুন আলাইক: সে বলল, আপনার প্রতি সালাম। কথাটা ১৯:৪৬-এর জবাব। সেখানে বাবা জানতে চেয়েছিল, ইবরাহীম (আঃ) কি তার দেবদেবী থেকে মুখ ফিরিয়ে নিচ্ছেন। না থামলে পাথর মারার হুমকি দিয়েছিল, আর বলেছিল দীর্ঘ সময়ের জন্য দূরে সরে যেতে। তাবারী এক বাক্যেই পটভূমিটা এঁকে দেন: নসীহত করা আর আল্লাহর দিকে ডাকার অপরাধে বাবা যখন তাঁকে কটু কথা আর শাস্তির হুমকি দিল, তখন ইবরাহীম তাকে এ কথা বললেন। জবাবের তিনটি অংশ: সালাম, ক্ষমা চাওয়ার প্রতিশ্রুতি, আর আশার একটা কারণ।"
+          },
+          {
+            "en": "As-Sa'di names what kind of answer this was: the answer of the servants of the Most Merciful when the ignorant address them. He did not insult his father, as-Sa'di notes; he was patient, and he did not meet him with anything he would dislike. Al-Qurtubi and al-Baghawi both give a reason for the restraint: he had not been commanded to fight his father over his disbelief. The rest of his reply turns toward prayer.",
+            "bn": "এ জবাব কেমন জবাব, সা'দী তার নাম দেন: মূর্খরা যখন কথা বলে, তখন রহমানের বান্দারা যেভাবে উত্তর দেয়। তিনি বলেন, ইবরাহীম বাবাকে গালি দেননি, সবর করেছেন, বাবার অপছন্দের কিছু দিয়ে তার মুখোমুখি হননি। এ সংযমের কারণ কুরতুবী ও বাগাভী দুজনেই বলেন: কুফরের কারণে বাবার সঙ্গে লড়াই করার আদেশ তাঁকে দেওয়া হয়নি। জবাবের বাকিটা ঘুরে যায় দোয়ার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Safety From Me to You",
+          "bn": "আমার পক্ষ থেকে নিরাপত্তা"
+        },
+        "p": [
+          {
+            "en": "What kind of salam is this? Al-Qurtubi reports that the majority take it as musalama, peace in the sense of leaving the other alone, mutaraka, and not as a greeting. He cites at-Tabari, and at-Tabari's own text on the verse carries the gloss: amanatun minni laka, a safety from me to you, that I will not come back at you over what you disliked. On this reading the words close a quarrel rather than open a conversation, and al-Qurtubi draws the consequence of that view: the disbeliever is not to be greeted first.",
+            "bn": "এ সালাম কোন ধরনের সালাম? কুরতুবী জানান, অধিকাংশের মতে এর অর্থ মুসালামা, অর্থাৎ মুতারাকা: একে অন্যকে নিজের মতো ছেড়ে দেওয়ার শান্তি। এটি অভিবাদন নয়। তিনি তাবারীর ব্যাখ্যা উদ্ধৃত করেন, আর তাবারীর নিজের তাফসীরেও কথাটা আছে: আমানাতুন মিন্নী লাকা, আমার পক্ষ থেকে আপনার জন্য নিরাপত্তা। অর্থাৎ আপনি যা অপছন্দ করেছেন, তা নিয়ে আমি আর আপনার কাছে ফিরে আসব না। এ পাঠে কথাটা আলাপ শুরু করে না, ঝগড়ার ইতি টানে। কুরতুবী এ মতের ফলও টেনে দেন: এ অনুযায়ী কাফেরকে আগে সালাম দেওয়া হবে না।"
+          },
+          {
+            "en": "Those who read it this way each add a shade. Ibn Kathir: as for me, no harm or hurt will reach you from me, and that is for the sanctity of fatherhood. Al-Muyassar: peace upon you from me, so nothing you dislike will reach you from me. Al-Baghawi's first gloss: you are safe from me, I will not strike you with anything hateful. As-Sa'di: you will be safe from my addressing you with insult and abuse and with what you dislike. The common thread is a guarantee, given by the man threatened to the man who threatened him.",
+            "bn": "যাঁরা এভাবে পড়েন, তাঁদের প্রত্যেকে একটু করে রং যোগ করেন। ইবন কাসীর: আমার দিক থেকে আপনার কাছে কোনো অপ্রীতিকর কিছু বা কষ্ট পৌঁছাবে না, আর তা পিতৃত্বের মর্যাদার খাতিরে। মুয়াসসার: আমার পক্ষ থেকে আপনার প্রতি সালাম, আপনার অপছন্দের কিছুই আমার কাছ থেকে আপনার কাছে পৌঁছাবে না। বাগাভীর প্রথম ব্যাখ্যা: আপনি আমার থেকে নিরাপদ, আমি আপনার কোনো অনিষ্ট করব না। সা'দী: গালমন্দ আর অপছন্দের কথা দিয়ে আপনাকে সম্বোধন করা থেকে আপনি নিরাপদ থাকবেন। সবার কথার সুতো একটাই: যাকে হুমকি দেওয়া হলো, সে-ই হুমকিদাতাকে নিরাপত্তার নিশ্চয়তা দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parting Word or Real Greeting",
+          "bn": "বিদায়ের কথা, না সত্যিকার অভিবাদন"
+        },
+        "p": [
+          {
+            "en": "Not everyone reads it as a guarantee alone. Al-Baghawi records, under it is said, that this is a salam of shunning and parting, and al-Qurtubi reports that some called it the greeting of one who is leaving. A third reading hears forbearance in it. Al-Qurtubi gives an-Naqqash: a forbearing man addressing a foolish one, as in 25:63, when the ignorant address them, they say peace. Al-Baghawi has the same, again under it is said: a salam of kindness and gentleness, the answer of the forbearing to the foolish. Ibn Kathir sets the verse beside 25:63 and 28:55.",
+            "bn": "সবাই একে শুধু নিশ্চয়তা হিসেবে পড়েন না। বাগাভী 'বলা হয়' বলে উল্লেখ করেন, এটি সম্পর্ক ছেদ আর বিদায়ের সালাম। কুরতুবী জানান, কেউ কেউ একে বলেছেন বিদায় নিতে থাকা মানুষের অভিবাদন। তৃতীয় এক পাঠ এর মধ্যে সহনশীলতা শোনে। কুরতুবী নাক্কাশের কথা আনেন: এক সহনশীল মানুষ এক নির্বোধকে সম্বোধন করছে, যেমন ২৫:৬৩-তে আছে, মূর্খরা যখন তাদের সম্বোধন করে, তারা বলে সালাম। বাগাভীতেও একই কথা, এটিও 'বলা হয়' বলে: সদাচার আর কোমলতার সালাম, নির্বোধের প্রতি সহনশীলের জবাব। ইবন কাসীর আয়াতটিকে রাখেন ২৫:৬৩ ও ২৮:৫৫-এর পাশে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives two meanings. In the first, salam signals a polite severance, so as not to hurt the father, the trait 25:63 praises in the pious: I do not agree with you, but I will not harm you. In the second it is the ordinary greeting. Al-Qurtubi reports that Sufyan ibn 'Uyayna was asked whether greeting a disbeliever is allowed, and answered yes, citing 60:8, which does not forbid kindness and justice toward those who have not fought you over religion, then 60:4, and then this very verse.",
+            "bn": "মাআরিফুল কুরআন দুটি অর্থ দেয়। প্রথম অর্থে সালাম ভদ্রভাবে সম্পর্ক ছিন্ন করার ইঙ্গিত, যাতে বাবা কষ্ট না পান। নেককারদের যে গুণের প্রশংসা ২৫:৬৩ করে, এটি তা-ই: আপনার মতের সঙ্গে আমি একমত নই, তবে আপনার ক্ষতিও করব না। দ্বিতীয় অর্থে এটি প্রচলিত অভিবাদন। কুরতুবী জানান, সুফিয়ান ইবন উয়াইনাকে জিজ্ঞেস করা হয়েছিল কাফেরকে সালাম দেওয়া জায়েয কি না। তিনি বললেন, হ্যাঁ। দলিল দিলেন ৬০:৮ আয়াত, যেখানে দ্বীনের ব্যাপারে যারা লড়াই করেনি তাদের প্রতি সদাচার ও ইনসাফ নিষেধ করা হয়নি। তারপর ৬০:৪, আর তারপর এই আয়াতটি।"
+          },
+          {
+            "en": "Al-Qurtubi then gives his own view: what appears most from the verse is what Sufyan ibn 'Uyayna said. So the one who reports the majority's leaving-alone reading himself leans the other way; the disagreement stays as he left it. Those of the first view, he adds, argued that salam as a greeting was given particularly to this ummah, citing a report from Anas which he relays from al-Hakim at-Tirmidhi without a grading. It is mentioned here only, and nothing in this article is built on it.",
+            "bn": "এরপর কুরতুবী নিজের মত জানান: আয়াত থেকে বেশি স্পষ্ট হয় সুফিয়ান ইবন উয়াইনার কথাই। অর্থাৎ যিনি জানালেন যে অধিকাংশ একে ছেড়ে দেওয়ার শান্তি হিসেবে পড়েন, তিনি নিজেই ঝুঁকেছেন অন্য দিকে। মতভেদটা তিনি যেভাবে রেখে গেছেন, এখানেও সেভাবেই থাকল। তিনি আরও বলেন, প্রথম মতের লোকেরা যুক্তি দিয়েছেন যে অভিবাদন অর্থের সালাম বিশেষভাবে এই উম্মতকে দেওয়া হয়েছে। এর পক্ষে তাঁরা আনাস (রাঃ)-এর একটি বর্ণনা আনেন, যা কুরতুবী হাকিম তিরমিযী থেকে উদ্ধৃত করেন, কোনো মান উল্লেখ না করে। এখানে শুধু উল্লেখ করা হলো, এ লেখার কিছুই এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Should Greet First",
+          "bn": "আগে সালাম দেবে কে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and Ma'arif then turn to a question of fiqh: a narration from Abu Huraira on greeting non-Muslims first, which they place in al-Bukhari and Muslim (confirmed here as Muslim 2167), set beside Usama ibn Zayd's report in al-Bukhari (6254) that before Badr the Prophet ﷺ greeted a mixed gathering. The jurists reconcile them differently: at-Tabari, via al-Qurtubi, as general and specific; an-Nakha'i, when there is a need, which Ma'arif presents as reconciling the two; Ibn Mas'ud, the right of companionship; al-Awza'i, that the righteous both greeted and refrained; al-Hasan, greeting a mixed gathering. None is settled here.",
+            "bn": "এরপর কুরতুবী ও মাআরিফ একটি ফিকহি প্রশ্নে যান। অমুসলিমকে আগে সালাম দেওয়া নিয়ে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আছে, যা তাঁরা বুখারী ও মুসলিমের বলে উল্লেখ করেন। এখানে তা মুসলিম ২১৬৭ হিসেবে যাচাই করা হয়েছে। তার পাশে আছে উসামা ইবন যায়দ (রাঃ)-এর বর্ণনা, বুখারীতে (৬২৫৪): বদরের আগে নবী ﷺ এক মিশ্র মজলিসকে সালাম দিয়েছিলেন। ফকীহরা দুইয়ের মিল ঘটান ভিন্ন ভিন্নভাবে। তাবারী, কুরতুবীর উদ্ধৃতিতে: একটি সাধারণ, অন্যটি বিশেষ। নাখাঈ: প্রয়োজন থাকলে আগে সালাম, আর মাআরিফ একেই দুইয়ের সমন্বয় বলে। ইবন মাসউদ (রাঃ): সঙ্গের হক। আওযাঈ: নেককাররা সালাম দিয়েছেনও, বিরতও থেকেছেন। হাসান: মিশ্র মজলিসে সালাম দেওয়া। এখানে কোনোটির মীমাংসা করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise to Ask",
+          "bn": "চাওয়ার প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "Sa-astaghfiru laka rabbi: I will ask my Lord to forgive you. The verb looks ahead, I will ask, so this is a promise, and 9:114 calls it exactly that. What does the asking aim at? Ibn Kathir: I will ask Allah to guide you and forgive your sin. Al-Muyassar: I will call on Allah for you with guidance and forgiveness. As-Sa'di makes the order explicit: I will not stop praying for you, that He guide you to Islam, by which forgiveness comes. On this reading the prayer for forgiveness is first a prayer for guidance.",
+            "bn": "সাআসতাগফিরু লাকা রাব্বী: আমি আমার রবের কাছে আপনার জন্য ক্ষমা চাইব। ক্রিয়াটি সামনের দিকে তাকানো, আমি চাইব, তাই এটি প্রতিশ্রুতি। ৯:১১৪ একে ঠিক এই নামেই ডাকে। চাওয়াটা কীসের দিকে? ইবন কাসীর: আমি আল্লাহর কাছে চাইব তিনি যেন আপনাকে হেদায়াত দেন আর আপনার গুনাহ মাফ করেন। মুয়াসসার: আমি আপনার জন্য আল্লাহর কাছে হেদায়াত আর মাগফিরাতের দোয়া করব। সা'দী ক্রমটা খুলে বলেন: আমি আপনার জন্য দোয়া করতেই থাকব, যেন তিনি আপনাকে ইসলামের পথ দেখান, যার মাধ্যমে মাগফিরাত মেলে। এ পাঠে ক্ষমার দোয়া আসলে আগে হেদায়াতের দোয়া।"
+          },
+          {
+            "en": "Al-Baghawi points the same way twice. Under it is said, he reports that when the father had worn him out, Ibrahim (AS) promised to return to Allah about him and ask Him to grant him tawhid and forgive him; then he states the meaning: I will ask Allah for you a repentance by which you will gain forgiveness. At-Tabari puts it in terms of covering: I will ask my Lord to cover your sins for you by pardoning you their punishment. The son who has just been told to leave answers with a request made on his father's behalf.",
+            "bn": "বাগাভী একই দিকে ইঙ্গিত করেন দুবার। 'বলা হয়' বলে তিনি জানান, বাবা যখন তাঁকে ক্লান্ত করে ফেলল, ইবরাহীম (আঃ) কথা দিলেন যে তার ব্যাপারে আল্লাহর কাছে ফিরে যাবেন, চাইবেন তিনি যেন তাকে তাওহীদ দান করেন আর মাফ করে দেন। তারপর তিনি অর্থটা বলেন: আমি আল্লাহর কাছে আপনার জন্য এমন তওবা চাইব, যা দিয়ে আপনি মাগফিরাত পাবেন। তাবারী কথাটা বলেন ঢেকে দেওয়ার ভাষায়: আমি আমার রবের কাছে চাইব, তিনি যেন শাস্তি মাফ করে আপনার গুনাহগুলো ঢেকে দেন। যাকে এইমাত্র চলে যেতে বলা হলো, সেই ছেলে জবাব দিচ্ছেন বাবার পক্ষ হয়ে এক আরজি দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Prohibition Came",
+          "bn": "নিষেধ আসার আগের কথা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif raises the difficulty directly: asking forgiveness for a disbeliever is forbidden in Islamic law. It recalls the Prophet ﷺ with his uncle Abu Talib, a report confirmed in al-Bukhari (1360). As Abu Talib was dying, the Prophet ﷺ urged him to say there is no god but Allah, and he refused. The Prophet ﷺ then said, in al-Bukhari's wording: “I will keep on asking Allah's forgiveness for you unless I am forbidden (by Allah) to do so.” The report continues that Allah revealed 9:113 concerning him. Its grading is its place in al-Bukhari's Sahih.",
+            "bn": "মাআরিফ সমস্যাটা সরাসরি তোলে: ইসলামী শরীয়তে কাফেরের জন্য ক্ষমা চাওয়া নিষিদ্ধ। সে মনে করিয়ে দেয় চাচা আবু তালিবের সঙ্গে নবী ﷺ-এর ঘটনা, যা বুখারীতে (১৩৬০) যাচাই করা হয়েছে। মৃত্যুর সময় নবী ﷺ আবু তালিবকে লা ইলাহা ইল্লাল্লাহ বলতে অনুরোধ করেন, কিন্তু তিনি রাজি হননি। তখন নবী ﷺ বললেন, বুখারীর শব্দে: “আল্লাহর পক্ষ থেকে নিষেধ না আসা পর্যন্ত আমি আপনার জন্য আল্লাহর কাছে ক্ষমা চাইতেই থাকব।” বর্ণনাটি আরও বলে, এরপর আল্লাহ তাঁর ব্যাপারে ৯:১১৩ নাজিল করেন। হাদীসটির মান তার স্থান থেকেই বোঝা যায়: বুখারীর সহীহ।"
+          },
+          {
+            "en": "Ma'arif's answer is about timing. Ibrahim (AS) made his promise before such a prayer was forbidden; the prohibition came after. It points to 60:4, where the excellent example of Ibrahim and those with him carries one exception, his saying to his father, I will surely ask forgiveness for you, and to 9:114: his asking was only because of a promise he had made to him, and when it became clear that his father was an enemy of Allah, he dissociated himself from him. In these texts the promise is explained, by its timing and by 9:114's own words, not faulted.",
+            "bn": "মাআরিফের জবাব সময় নিয়ে। ইবরাহীম (আঃ) প্রতিশ্রুতি দিয়েছিলেন এমন দোয়া নিষিদ্ধ হওয়ার আগে, নিষেধ এসেছে পরে। সে দেখায় ৬০:৪, যেখানে ইবরাহীম আর তাঁর সঙ্গীদের উত্তম আদর্শে একটি ব্যতিক্রম রাখা হয়েছে: বাবাকে বলা তাঁর কথা, আমি অবশ্যই আপনার জন্য ক্ষমা চাইব। আর দেখায় ৯:১১৪: বাবার জন্য ইবরাহীমের ক্ষমা চাওয়া ছিল কেবল তাকে দেওয়া এক প্রতিশ্রুতির কারণে। যখন স্পষ্ট হলো বাবা আল্লাহর শত্রু, তিনি তার থেকে সম্পর্কমুক্ত হলেন। এসব লেখায় প্রতিশ্রুতিটির ব্যাখ্যা আসে সময় দিয়ে আর ৯:১১৪-এর নিজের শব্দ দিয়ে, দোষ হিসেবে নয়।"
+          },
+          {
+            "en": "Ibn Kathir traces how long it lasted: a long time, even after Ibrahim (AS) migrated to Sham, built the Sacred Mosque and saw Isma'il and Ishaq born, as 14:41 shows: our Lord, forgive me and my parents. Early Muslims followed him in praying for polytheist relatives until 60:4 excepted that saying, meaning: do not follow him in this; then 9:113 and 9:114 showed he had given it up. As-Sa'di: once it was clear his father was Allah's enemy and the prayer would not help him, he stopped and dissociated himself.",
+            "bn": "ইবন কাসীর দেখান এটা কতদিন চলেছিল। দীর্ঘ সময়, এমনকি ইবরাহীম (আঃ) শামে হিজরত করার পর, মসজিদুল হারাম নির্মাণের পর, ইসমাঈল ও ইসহাকের জন্মের পরও, যেমন ১৪:৪১ দেখায়: হে আমাদের রব, আমাকে ও আমার পিতামাতাকে ক্ষমা করুন। প্রথম যুগের মুসলিমরা তাঁর অনুসরণে মুশরিক আত্মীয়দের জন্য ক্ষমা চাইতেন, যতক্ষণ না ৬০:৪ সেই কথাটিকে ব্যতিক্রম করল, অর্থাৎ এ ব্যাপারে তাঁর অনুসরণ করো না। তারপর ৯:১১৩ ও ৯:১১৪ জানাল, তিনি তা ছেড়ে দিয়েছিলেন। সা'দী: যখন স্পষ্ট হলো বাবা আল্লাহর শত্রু আর দোয়ায় তার কোনো লাভ নেই, তিনি থেমে গেলেন এবং সম্পর্কমুক্ত হলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hafiyya: Known to Answer",
+          "bn": "হাফিয়্যা: সাড়া দেন যিনি"
+        },
+        "p": [
+          {
+            "en": "Innahu kana bi hafiyya: He has always been hafiyy to me. At-Tabari: I have known my Lord gentle with me, answering my prayer when I call Him; he gives the same word, latif, gentle, from Ibn 'Abbas and from Ibn Zayd. Mujahid and Qatada, in Ibn Kathir, say He accustomed him to being answered, and al-Baghawi gives Mujahid's wording: He accustomed me to answering my prayer. As-Suddi, in Ibn Kathir: al-hafiyy is the One who attends to his affair. Ibn Kathir: kind in guiding me to His worship and sincere devotion to Him.",
+            "bn": "ইন্নাহু কানা বী হাফিয়্যা: তিনি সবসময় আমার প্রতি হাফী। তাবারী: আমি আমার রবকে আমার প্রতি কোমল পেয়েছি, ডাকলে তিনি আমার দোয়ায় সাড়া দেন। ইবন আব্বাস আর ইবন যায়দ থেকে তিনি একই শব্দ আনেন: লাতীফ, কোমল। ইবন কাসীরে মুজাহিদ ও কাতাদা বলেন, তিনি তাঁকে সাড়া পাওয়ায় অভ্যস্ত করেছেন। বাগাভী মুজাহিদের শব্দ দেন: তিনি আমাকে আমার দোয়ার জবাব পেতে অভ্যস্ত করেছেন। ইবন কাসীরে সুদ্দী: হাফী সেই সত্তা, যিনি তাঁর ব্যাপারে যত্ন নেন। ইবন কাসীর: কোমলতা এই যে তিনি আমাকে তাঁর ইবাদত আর একনিষ্ঠ আনুগত্যের পথ দেখিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi defines al-hafiyy as going to the utmost in kindness and gentle care, and gives al-Kisa'i's forms of the root, hafawa and hafwa. He cites al-Farra': knowing, gentle, answering me when I call; al-Baghawi has al-Kalbi: knowing, answering me when I call. As-Sa'di and al-Muyassar say merciful and compassionate toward my condition; as-Sa'di adds attentive to me, and al-Muyassar adds answering me when I call. These glosses agree more than they differ. Placed after the promise, the clause gives its ground: he hopes because he knows how his Lord has treated him.",
+            "bn": "কুরতুবী হাফীর সংজ্ঞা দেন: যে সদাচার আর কোমল যত্নে চূড়ান্ত সীমায় পৌঁছে। কিসাঈ থেকে তিনি ধাতুর রূপ আনেন, হাফাওয়া ও হাফওয়া। ফাররার ব্যাখ্যা তিনি উদ্ধৃত করেন: জ্ঞানী, কোমল, ডাকলে আমার ডাকে সাড়া দেন। বাগাভীতে কালবীর কথা: জ্ঞানী, ডাকলে সাড়া দেন। সা'দী ও মুয়াসসার বলেন, আমার অবস্থার প্রতি দয়ালু ও স্নেহশীল। সা'দী যোগ করেন, আমার প্রতি যত্নবান। মুয়াসসার যোগ করে, ডাকলে আমার জবাব দেন। ব্যাখ্যাগুলোর মধ্যে মিলই বেশি, অমিল কম। প্রতিশ্রুতির পরে বসানো এ অংশটি তার ভিত্তি দেখায়: রব তাঁর সঙ্গে কেমন আচরণ করেছেন, তা জানেন বলেই তিনি আশা রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Peace Returned for a Threat",
+          "bn": "হুমকির বদলে নিরাপত্তা আর দোয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his note on the verse with a lesson. Allah has commanded us to follow the way of Ibrahim, he says, and part of following it is walking his road in calling to Allah: by knowledge, wisdom, gentleness and ease, moving from stage to stage, patient in it and not tiring of it, patient under the harm people do in word and deed, and meeting it with pardon and forgiveness, and beyond that, with goodness in word and deed. The articles on 19:43 and 19:44 and on 19:45 cover the appeal's gentleness.",
+            "bn": "সা'দী এ আয়াতের আলোচনা শেষ করেন একটি শিক্ষা দিয়ে। তিনি বলেন, আল্লাহ আমাদের ইবরাহীমের মিল্লাত অনুসরণের আদেশ দিয়েছেন। তার একটা অংশ হলো আল্লাহর দিকে ডাকার ক্ষেত্রে তাঁর পথে চলা: জ্ঞান, হিকমত, কোমলতা আর সহজতা দিয়ে, ধাপে ধাপে এগিয়ে, তাতে সবর করে, ক্লান্ত না হয়ে। মানুষের কথা ও কাজের কষ্টে সবর করা, তার মোকাবিলা করা মাফ আর ক্ষমা দিয়ে, এমনকি কথা ও কাজের সদাচার দিয়ে। ডাকের সেই কোমলতা নিয়ে কথা হয়েছে ১৯:৪৩ ও ১৯:৪৪-এর লেখায় এবং ১৯:৪৫-এর লেখায়।"
+          },
+          {
+            "en": "This verse adds what comes after the appeal is refused. The threat has been made; the son answers it with a guarantee of safety, a promise of prayer and a word about his Lord, and in 19:48 he withdraws. What followed his withdrawal is told in 19:49. For a reader the shape is plain: hostility can be met with a word that gives safety and a prayer that keeps the door open, without giving up anything of what one believes.",
+            "bn": "ডাক ফিরিয়ে দেওয়ার পর কী, এ আয়াত সেটা যোগ করে। হুমকি দেওয়া হয়ে গেছে। ছেলে তার জবাব দেন নিরাপত্তার নিশ্চয়তা, দোয়ার প্রতিশ্রুতি আর নিজের রব সম্পর্কে একটি কথা দিয়ে। তারপর ১৯:৪৮-এ তিনি সরে যান। সরে যাওয়ার পর কী হলো, তা আছে ১৯:৪৯-এ। পাঠকের জন্য ছবিটা পরিষ্কার: নিজের বিশ্বাসের কিছুই না ছেড়ে শত্রুতার মোকাবিলা করা যায় নিরাপত্তার আশ্বাস দিয়ে, আর এমন দোয়া দিয়ে যা দরজা খোলা রাখে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes one idol-worshipping father in one story, and the son who answers him is a prophet. The fiqh discussion it prompted, including the narration on greeting non-Muslims, is a question of who greets whom first, reported here as the scholars reported it. The verse describes what it describes and licenses nothing against any living person or community: no contempt, no harm, no verdict on anyone's end. Its own example runs the other way: peace, and prayer.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি কাহিনির একজন মূর্তিপূজারি বাবার বর্ণনা দেয়, আর যে ছেলে তাকে জবাব দেন, তিনি একজন নবী। এ থেকে যে ফিকহি আলোচনা উঠেছে, অমুসলিমদের সালাম দেওয়ার বর্ণনাসহ, তা হলো কে কাকে আগে সালাম দেবে সেই প্রশ্ন। আলেমরা যেভাবে বর্ণনা করেছেন, এখানে সেভাবেই তুলে ধরা হলো। আয়াতটি যা বর্ণনা করে তা-ই বর্ণনা করে, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। তাচ্ছিল্য নয়, ক্ষতি নয়, কারও পরিণতি নিয়ে রায়ও নয়। তার নিজের দৃষ্টান্ত উল্টো দিকে: সালাম, আর দোয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "19:49": {
     "sections": [
       {
