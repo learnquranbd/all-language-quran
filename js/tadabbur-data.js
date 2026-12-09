@@ -52709,6 +52709,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Accept the truth when it reaches you, and strive to be among the doers of good: worship Allah as one who knows He sees you, and do good to His servants.",
     "lessonBn": "সত্য সামনে এলে তা মেনে নিন, আর মুহসিনদের একজন হওয়ার চেষ্টা করুন: আল্লাহর ইবাদত করুন এমনভাবে, যেন জানেন তিনি আপনাকে দেখছেন, আর তাঁর বান্দাদের প্রতি সদাচরণ করুন।"
+  },
+  "39:58": {
+    "reflectionEn": "Three sayings are announced ahead of time; this is the last. A soul sees the punishment and asks for one thing: a return. It does not ask for the record to be wiped or the sentence lifted. It asks to come back and be counted among those who do good. That is a strange sentence to read while still alive, because the return it begs for looks like the ordinary day in front of me: hours to use, a body that works, people to treat well, a Lord to obey. The words were told in advance so that no one would need to say them. If the wish of that moment is to come back and do good, what am I doing with the day I already have?",
+    "reflectionBn": "তিনটি কথা আগেভাগেই শুনিয়ে রাখা হয়েছে, এটি তার শেষটি। শাস্তি চোখের সামনে দেখে একজন মানুষ কেবল একটা জিনিস চায়: ফিরে যাওয়ার সুযোগ। আমলনামা মুছে ফেলার আবদার সে করে না, সাজা তুলে নেওয়ার কথাও বলে না। চায় শুধু ফিরে এসে সৎকর্মশীলদের দলে নাম লেখাতে। বেঁচে থাকতে এ কথা পড়লে অদ্ভুত লাগে। কারণ যে ফেরার জন্য সে এত কাতর, তা দেখতে অনেকটা আমার সামনের এই সাধারণ দিনটার মতো: হাতে কিছু সময়, সচল একটা শরীর, ভালো ব্যবহার পাওয়ার মতো কিছু মানুষ, আর আনুগত্য পাওয়ার যোগ্য একজন রব। কথাগুলো আগেই জানিয়ে দেওয়া হয়েছে, যাতে কাউকে তা মুখে আনতে না হয়। সেই মুহূর্তের একমাত্র চাওয়া যদি হয় ফিরে এসে ভালো কাজ করা, তবে যে দিনটা আমি এরই মধ্যে হাতে পেয়েছি, তা দিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "If I were granted the return that soul asks for, what is the first good thing I would do, and what is stopping me from doing it today?",
+      "Which good deed am I postponing to a better season, as though more time had been promised to me?",
+      "When I say I want to be a good person, do I mean obeying my Lord and acting on what His Messenger ﷺ taught, or only being pleasant to people?",
+      "Do I picture the Day of Reckoning as something I will see with my own eyes, or as a story about other people?",
+      "Which of my regrets about the past could still be turned into a deed this week?"
+    ],
+    "pointsBn": [
+      "ওই মানুষটি যে ফেরার সুযোগ চায়, তা যদি আমাকে দেওয়া হতো, প্রথম কোন ভালো কাজটা আমি করতাম? আর আজই তা করতে আমাকে কী আটকে রাখছে?",
+      "কোন নেক আমলটা আমি আরও ভালো কোনো সময়ের জন্য তুলে রাখছি, যেন আমাকে বাড়তি সময়ের নিশ্চয়তা দেওয়া হয়েছে?",
+      "ভালো মানুষ হতে চাই বলতে আমি কী বুঝি: রবের আনুগত্য আর তাঁর রাসূল ﷺ যা শিখিয়েছেন তার উপর আমল, নাকি শুধু মানুষের সঙ্গে মিষ্টি ব্যবহার?",
+      "হিসাবের দিনটাকে কি আমি এমন কিছু ভাবি যা নিজের চোখে দেখব, নাকি অন্য লোকদের কোনো গল্প?",
+      "অতীতের কোন আফসোসটা এ সপ্তাহেই কোনো আমলে বদলে দেওয়া এখনো সম্ভব?"
+    ],
+    "lessonEn": "The return a soul will beg for on seeing the punishment is the life you have now: spend it doing good and obeying your Lord while it is still yours.",
+    "lessonBn": "শাস্তি দেখে মানুষ যে ফেরার জন্য কাকুতি করবে, সেটাই আপনার আজকের জীবন। জীবনটা যতক্ষণ আপনার হাতে, ততক্ষণ তা ভালো কাজে আর রবের আনুগত্যে খরচ করুন।"
   }
 };
 

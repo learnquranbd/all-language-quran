@@ -3763,6 +3763,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "Spoken Once It Is Seen",
+          "bn": "চোখে দেখার পরের কথা"
+        },
+        "p": [
+          {
+            "en": "Aw taqula hina tara l-'adhaba law anna li karratan fa-akuna mina l-muhsinin: or lest it say, when it sees the punishment, if only I had a return, so that I could be among the doers of good. The verse is twelve words in Arabic, and it is the third of the sayings that 39:56 opens with lest a soul say; the article on 39:56 sets out how the three relate. Al-Qurtubi names the subject: he means that this soul, when it sees the punishment, says: if only I had a return.",
+            "bn": "আও তাকূলা হীনা তারাল আযাবা লাও আন্না লী কাররাতান ফাআকূনা মিনাল মুহসিনীন: অথবা শাস্তি দেখে কেউ যেন না বলে, আহা, একবার যদি ফিরে যাওয়ার সুযোগ পেতাম, তাহলে সৎকর্মশীলদের দলে থাকতাম। আরবিতে আয়াতটি বারোটি শব্দের। ৩৯:৫৬ আয়াত 'যাতে কেউ না বলে' দিয়ে যে কথাগুলোর সূচনা করেছে, এটি তার তৃতীয়টি। তিনটি কথার পারস্পরিক সম্পর্ক ৩৯:৫৬ আয়াতের আলোচনায় এসেছে। কথাটি কার, কুরতুবী তা স্পষ্ট করে দেন। তাঁর ব্যাখ্যায় এখানে সেই নফসের কথাই হচ্ছে, যে শাস্তি দেখে বলবে: আহা, একবার যদি ফিরতে পারতাম।"
+          },
+          {
+            "en": "Each commentator adds a word of his own to hina tara l-'adhab, when it sees the punishment. Al-Baghawi adds 'iyanan: seeing it plainly, face to face. As-Sa'di adds that the soul is now certain the punishment is coming upon it. The Muyassar pictures Allah's punishment as having already closed round the soul on the Day of Reckoning. Sight, certainty and encirclement are three sides of a single moment, and in all three of them the wish is spoken after the seeing.",
+            "bn": "হীনা তারাল আযাব, অর্থাৎ যখন সে শাস্তি দেখবে। এ অংশে প্রত্যেক তাফসীরকার নিজের একটা শব্দ যোগ করেন। বাগাভী বলেন ইয়ানান, মানে নিজের চোখে, একেবারে সামনাসামনি। সা'দী যোগ করেন, শাস্তি যে তার উপর আসছেই, এ ব্যাপারে সে তখন পুরোপুরি নিশ্চিত। মুয়াসসারের ছবিতে হিসাবের দিনে আল্লাহর শাস্তি এরই মধ্যে তাকে চারদিক থেকে ঘিরে ফেলেছে। চোখে দেখা, মনে নিশ্চিত হওয়া, চারপাশ থেকে ঘেরাও: একই মুহূর্তের তিনটি দিক। আর তিনটিতেই আকাঙ্ক্ষাটা মুখে আসে দেখার পরে।"
+          },
+          {
+            "en": "The word al-'adhab has already been heard twice in this passage. 39:54 commands turning back to Allah and submitting to Him before the punishment comes upon you, and 39:55 repeats the phrase, before the punishment comes. Here the same punishment has come and is seen. The commands were set before it; the wish is spoken once it arrives. The verse lets a reader hear both ends of that span while still standing at the earlier end, where the commands can still be obeyed.",
+            "bn": "আল-আযাব শব্দটি এই অংশে আগেও দুবার এসেছে। ৩৯:৫৪ আয়াত আদেশ দেয় আল্লাহর দিকে ফিরে আসতে আর তাঁর কাছে আত্মসমর্পণ করতে, শাস্তি আসার আগেই। ৩৯:৫৫ আয়াতে আবার সেই কথা: শাস্তি আসার আগে। এ আয়াতে সেই শাস্তি এসে পড়েছে, একেবারে চোখের সামনে। আদেশগুলো দেওয়া হয়েছিল তার আগে, আর আকাঙ্ক্ষাটা মুখে আসে তা এসে যাওয়ার পর। পাঠক এখনো আগের প্রান্তেই দাঁড়িয়ে, যেখানে আদেশ মানার সুযোগ আছে। অথচ আয়াত তাকে দুই প্রান্তের কথাই শুনিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Karra, Glossed as Raj'a",
+          "bn": "কাররা মানে রাজআ"
+        },
+        "p": [
+          {
+            "en": "The wish is law anna li karratan: if only I had a karra. The commentators who gloss the word all reach for the same synonym, raj'a, a return. Al-Qurtubi gives only that. Al-Baghawi and as-Sa'di say a return to the world, and the Muyassar a return to the life of this world. Ibn Kathir turns the noun into a picture: the soul longs to be brought back to the abode, the dar, and there to do good work. Every gloss faces the same way: back.",
+            "bn": "আকাঙ্ক্ষাটি হলো লাও আন্না লী কাররাতান: আহা, যদি আমার একটা কাররা থাকত। যাঁরা শব্দটির ব্যাখ্যা দিয়েছেন, সবাই একই প্রতিশব্দ এনেছেন: রাজআ, অর্থাৎ ফিরে যাওয়া। কুরতুবী এটুকুই বলেন। বাগাভী আর সা'দী বলেন দুনিয়ায় ফিরে যাওয়া, মুয়াসসার বলে দুনিয়ার জীবনে ফেরা। ইবন কাসীর শব্দটিকে একটা দৃশ্যে রূপ দেন। তাঁর ব্যাখ্যায় নফসটি কামনা করবে, আহা, যদি আবার সেই আবাসে ফিরিয়ে দেওয়া হতো, তাহলে সেখানে ভালো আমল করত। সব ব্যাখ্যার মুখ একই দিকে: পেছনে ফেরা।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement puts it as wishing he could go back to this world so that he could do righteous deeds. Ma'arif al-Qur'an has the speaker wish to be sent back into the world to become an observing believer, obeying the commandments of Allah at its best. In none of these glosses does the soul ask for the punishment to be lifted or for the past to be erased. What it asks for is ground to stand on and time to act again.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে কথাটা এমন: সে চাইবে এই দুনিয়ায় ফিরে যেতে, যাতে নেক আমল করতে পারে। মাআরিফুল কুরআনের ভাষায় সে কামনা করবে, তাকে যেন দুনিয়ায় ফেরত পাঠানো হয়, যাতে সে আমলদার মুমিন হয়ে সবচেয়ে সুন্দরভাবে আল্লাহর হুকুম মানতে পারে। লক্ষ করুন, এসব ব্যাখ্যার কোনোটিতেই সে শাস্তি তুলে নেওয়ার আবদার করে না, অতীত মুছে ফেলার কথাও বলে না। সে চায় দাঁড়ানোর মতো একটু জমিন আর আবার কাজ করার মতো কিছু সময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Good-Doers It Means",
+          "bn": "কোন সৎকর্মশীলদের কথা"
+        },
+        "p": [
+          {
+            "en": "Fa-akuna mina l-muhsinin: and be among the doers of good. Here the glosses part ways over who those people are. Al-Baghawi gives a single word, al-muwahhidin, those who affirm that Allah is one. At-Tabari carries a report from Ibn 'Abbas, through 'Ali ibn Abi Talha, that glosses it as al-muhtadin, the rightly guided. The Muyassar spells it out: those who did good by obeying their Lord and acting on what the messengers commanded them.",
+            "bn": "ফাআকূনা মিনাল মুহসিনীন: আর আমি সৎকর্মশীলদের দলে থাকতাম। এরা কারা, এখানে এসে ব্যাখ্যাগুলো আলাদা পথ ধরে। বাগাভী একটিমাত্র শব্দ দেন: মুওয়াহহিদীন, যারা আল্লাহকে এক বলে মানে। তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন, যেখানে শব্দটির অর্থ মুহতাদীন, অর্থাৎ হিদায়াতপ্রাপ্তরা। মুয়াসসার খুলে বলে: যারা রবের আনুগত্য করে আর রাসূলগণের আদেশ অনুযায়ী আমল করে সৎকর্মশীল হয়েছে, তারাই।"
+          },
+          {
+            "en": "Ibn Kathir's gloss speaks instead of the deed itself: to do the work well, tuhsina l-'amal. So one reading centres the word on belief in Allah's oneness, one on guidance, one on obedience to the messengers' commands, and one on good work. None of the commentators sets his reading against the others, and this article does not rank them. The verse before has the soul name the muttaqin as the company it would have joined; this one names the muhsinin.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা আবার সরাসরি কাজের কথা বলে: তুহসিনাল আমাল, অর্থাৎ আমল সুন্দর করা। ফলে এক ব্যাখ্যার কেন্দ্রে আল্লাহর একত্বে বিশ্বাস, আরেকটিতে হিদায়াত, আরেকটিতে রাসূলদের আদেশ মানা, আর একটিতে ভালো আমল। কোনো তাফসীরকারই নিজের ব্যাখ্যাকে অন্যদের বিপরীতে দাঁড় করাননি, এই আলোচনাও এদের মধ্যে কাউকে এগিয়ে রাখে না। আগের আয়াতে নফসটি বলে, সে মুত্তাকীনদের দলে থাকত। এ আয়াতে সে দলের নাম মুহসিনীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fa-Akuna, Read Two Ways",
+          "bn": "ফাআকূনা: দুই রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari pauses on the grammar of fa-akuna, whose verb ends in the accusative, and gives two ways to account for it. It may be the answer of law, the reply that completes the wish. Or it may be joined back to the place of karra, because karra carries the sense of a verb: if only I could return, law anna li an akurra. For the second he cites a line of poetry: you have nothing of her but memory and regret, and to ask her riders where they headed.",
+            "bn": "ফাআকূনা শব্দের ক্রিয়াটির শেষে যবর, আরবি ব্যাকরণে যাকে নাসব বলে। এর কারণ নিয়ে তাবারী একটু থামেন এবং দুটি ব্যাখ্যা দেন। হতে পারে এটি 'লাও'-এর জবাব, যা আকাঙ্ক্ষাটিকে পূর্ণ করে। আবার হতে পারে এটি কাররা শব্দের জায়গার সঙ্গে জোড়া, কারণ কাররার ভেতরে একটা ক্রিয়ার অর্থ আছে: যদি আমি ফিরতে পারতাম, লাও আন্না লী আন আকুররা। দ্বিতীয়টির পক্ষে তিনি একটি কবিতার চরণ আনেন: তার কাছ থেকে তোমার ভাগে স্মৃতি আর আফসোস ছাড়া কিছু নেই, আর আছে তার আরোহীদের খোঁজ করা, তারা কোন দিকে গেল।"
+          },
+          {
+            "en": "In that line tas'ala, to ask, takes the accusative because it is joined to the place of dhikra, memory. Al-Qurtubi gives the same pair and calls the first the answer of the wish. He cites the line al-Farra' recited, reading khashya, fear, where at-Tabari's copy has hasra, regret, and another that his printed text ascribes to Maysun al-Kalbiyya: a rough cloak with my eye at rest is dearer to me than sheer cloth. On the first face goodness follows the return; on the second both sit inside the wish. Neither commentator chooses.",
+            "bn": "চরণটিতে তাসআলা, অর্থাৎ খোঁজ করা, শব্দেও যবর এসেছে, কারণ এটি যিকরা বা স্মৃতির জায়গার সঙ্গে জোড়া। কুরতুবীও একই দুটি ব্যাখ্যা দেন, প্রথমটিকে বলেন আকাঙ্ক্ষার জবাব। তিনিও চরণটি আনেন এবং জানান যে ফাররা তা আবৃত্তি করেছিলেন। তাবারীর পাঠে যেখানে হাসরা, অর্থাৎ আফসোস, কুরতুবীর পাঠে সেখানে খাশইয়া, অর্থাৎ ভয়। আরেকটি চরণ তাঁর মুদ্রিত পাঠে মায়সূন আল-কালবিয়্যার নামে আছে: মোটা চাদর গায়ে আর চোখে শান্তি, মিহি পাতলা কাপড়ের চেয়ে আমার কাছে তা-ই প্রিয়। প্রথম ব্যাখ্যায় ভালো হওয়াটা ফেরার ফল, দ্বিতীয়টিতে দুটোই একসঙ্গে কামনার ভেতরে। দুজনের কেউই কোনোটিকে বেছে নেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Return Were Granted",
+          "bn": "ফেরার সুযোগ পেলে কী হতো"
+        },
+        "p": [
+          {
+            "en": "Would the return help if it were granted? At-Tabari answers with Ibn 'Abbas, again through 'Ali ibn Abi Talha: Allah has told us that if they were sent back, they would not be able to reach guidance. Ibn 'Abbas recites 6:28, which says that had they been returned they would have gone back to what they were forbidden, and that they are liars. Ibn Kathir carries the same report from Ibn 'Abbas and ends it at the same verse.",
+            "bn": "ফেরার সুযোগ দেওয়া হলে কি কোনো লাভ হতো? তাবারী এর জবাব দেন ইবন আব্বাস (রাঃ)-এর কথায়, এবারও আলী ইবন আবী তালহার সূত্রে: আল্লাহ জানিয়ে দিয়েছেন, তাদের ফেরত পাঠানো হলেও তারা হিদায়াত পর্যন্ত পৌঁছাতে পারত না। ইবন আব্বাস (রাঃ) এরপর ৬:২৮ আয়াত পড়েন। সেখানে বলা হয়েছে, ফেরত পাঠালে তারা আবার সেই কাজেই ফিরে যেত যা থেকে তাদের নিষেধ করা হয়েছিল, আর তারা মিথ্যাবাদী। ইবন কাসীরও ইবন আব্বাস (রাঃ)-এর একই বর্ণনা আনেন, শেষও করেন ওই আয়াতে।"
+          },
+          {
+            "en": "At-Tabari's version runs further. Ibn 'Abbas also recites 6:110, We turn their hearts and their eyes, as they did not believe in it the first time, and says that if they were returned to the world they would be kept from guidance, as they were kept from it the first time, while they were in the world. That is his reading as at-Tabari records it, and it is reported here without any further argument built on it.",
+            "bn": "তাবারীর বর্ণনা আরও এগোয়। ইবন আব্বাস (রাঃ) ৬:১১০ আয়াতও পড়েন: আমি তাদের অন্তর ও দৃষ্টি ঘুরিয়ে দেব, যেমন তারা প্রথমবার এতে ঈমান আনেনি। তারপর তিনি বলেন, দুনিয়ায় ফিরিয়ে দেওয়া হলেও তাদের আর হিদায়াতের মাঝে আড়াল পড়ত, ঠিক যেমন দুনিয়ায় থাকতে প্রথমবার পড়েছিল। এটি ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা, তাবারী যেভাবে লিপিবদ্ধ করেছেন। এখানে তা হুবহু তুলে ধরা হলো, এর উপর বাড়তি কোনো যুক্তি দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "As-Sa'di answers from another side. In his reading, Allah's reply is that the return is neither possible nor of any use: these are empty wishes with no reality behind them, because a servant sent back would be given no new explanation beyond the first. Ibn 'Abbas grounds the point in what Allah has told about them; as-Sa'di grounds it in the explanation already given. Both say the wish would not help, for different reasons. The reply itself comes in 39:59.",
+            "bn": "সা'দী জবাব দেন অন্য দিক থেকে। তাঁর ব্যাখ্যায় আল্লাহর উত্তর হলো, ফেরা সম্ভবও নয়, কোনো কাজেরও নয়। এসব অসার কামনা, যার পেছনে কোনো বাস্তবতা নেই। কারণ বান্দাকে ফেরত পাঠালেও প্রথম ব্যাখ্যার পর নতুন কোনো ব্যাখ্যা তার কাছে আসবে না। ইবন আব্বাস (রাঃ) যুক্তিটা দাঁড় করান আল্লাহ তাদের সম্পর্কে যা জানিয়েছেন তার উপর। সা'দী দাঁড় করান আগেই দেওয়া ব্যাখ্যার উপর। দুজনেই বলেন এ কামনায় লাভ নেই, তবে কারণ ভিন্ন। জবাবটি আসে ৩৯:৫৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had He Done Good",
+          "bn": "যদি সে ভালো কাজ করত"
+        },
+        "p": [
+          {
+            "en": "On this verse Ibn Kathir relays from Imam Ahmad a report from Abu Hurayra, raised to the Prophet ﷺ, about the seats of the people of the Fire and of Paradise, and notes that an-Nasa'i also has it. It was not found on any collection page that could be fetched, and Ibn Kathir gives it no grading, so it is mentioned here and not quoted. None of the tafsirs fetched for this verse attaches any other hadith to it.",
+            "bn": "এ আয়াতের আলোচনায় ইবন কাসীর ইমাম আহমাদ থেকে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আনেন। বর্ণনাটি নবী ﷺ পর্যন্ত পৌঁছানো, বিষয় জাহান্নামী ও জান্নাতীদের আসন। তিনি জানান, নাসাঈও এটি বর্ণনা করেছেন। যেসব হাদীস-সংকলনের পাতা দেখা সম্ভব হয়েছে, তাতে বর্ণনাটি পাওয়া যায়নি, আর ইবন কাসীরও এর কোনো মান উল্লেখ করেননি। তাই এখানে কেবল এর উল্লেখ থাকল, উদ্ধৃতি নয়। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে অন্য কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "A sound narration on a related theme stands in Sahih al-Bukhari (6569), from Abu Hurayra; it is general and not attached to this verse. The Prophet (ﷺ) said, 'None will enter Paradise but will be shown the place he would have occupied in the (Hell) Fire if he had rejected faith, so that he may be more thankful; and none will enter the (Hell) Fire but will be shown the place he would have occupied in Paradise if he had faith, so that may be a cause of sorrow for him.'",
+            "bn": "কাছাকাছি বিষয়ে একটি সহীহ বর্ণনা আছে সহীহ বুখারীতে (৬৫৬৯), আবু হুরায়রা (রাঃ) থেকে। এটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়। নবী ﷺ বলেছেন, 'যে-ই জান্নাতে প্রবেশ করবে, তাকে জাহান্নামে তার সেই জায়গা দেখানো হবে, যা সে ঈমান প্রত্যাখ্যান করলে পেত, যাতে তার কৃতজ্ঞতা আরও বাড়ে। আর যে-ই জাহান্নামে প্রবেশ করবে, তাকে জান্নাতে তার সেই জায়গা দেখানো হবে, যা সে ঈমান আনলে পেত, যাতে তা তার জন্য আক্ষেপের কারণ হয়।'"
+          },
+          {
+            "en": "The narration and the verse share some words. Behind 'if he had faith' the Arabic has law ahsana, literally had he done good, the verb from which al-muhsinin comes. Behind 'a cause of sorrow' it has hasra, the word in the cry of 39:56. Al-Bukhari's report does not mention this verse, and nothing more than that shared vocabulary is claimed for it here. It is set beside the verse as a related picture of what was missed, not as the verse's explanation.",
+            "bn": "বর্ণনাটি আর আয়াতের মধ্যে কিছু শব্দের মিল আছে। 'ঈমান আনলে' কথাটির পেছনে আরবিতে আছে লাও আহসানা, আক্ষরিক অর্থে যদি সে ভালো কাজ করত। মুহসিনীন শব্দটিও এই ক্রিয়া থেকেই এসেছে। আর 'আক্ষেপের কারণ' কথাটির পেছনে আছে হাসরা, ৩৯:৫৬ আয়াতের আর্তনাদে যে শব্দটি আছে। বুখারীর বর্ণনায় এ আয়াতের উল্লেখ নেই, আর শব্দের এই মিলের বাইরে এখানে কোনো দাবি করা হচ্ছে না। বর্ণনাটি আয়াতের পাশে রাখা হলো হারানো জিনিসের কাছাকাছি একটা ছবি হিসেবে, আয়াতের ব্যাখ্যা হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Voice Without a Name",
+          "bn": "নামহীন এক কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "The verse gives the words of a soul it does not name, on a day that has not yet come. It describes what that soul will say, and it licenses nothing against any living person or community. No reader may take this voice and hang it on a neighbour, a relative or a people. The passage's lest a soul should say shows its aim: to prevent the saying, not to assign it. Ma'arif al-Qur'an speaks of these wishes as said by some disbelievers on the Day of Judgment, and who stands where on that Day is for Allah alone to judge.",
+            "bn": "আয়াতটি এমন এক নফসের কথা শোনায়, যার নাম বলা হয়নি, আর এমন এক দিনের কথা, যা এখনো আসেনি। সেই নফস কী বলবে, আয়াত শুধু তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু বলার অনুমতি এতে নেই। কোনো পাঠক এই কণ্ঠটিকে প্রতিবেশী, আত্মীয় বা কোনো জাতির ঘাড়ে চাপিয়ে দিতে পারে না। 'যাতে কেউ না বলে' কথাটিই উদ্দেশ্য দেখিয়ে দেয়: কথাটা ঠেকানো, কারও উপর চাপানো নয়। মাআরিফুল কুরআন বলে, কিয়ামতের দিন কিছু কাফির এসব কামনা প্রকাশ করবে। সেদিন কে কোথায় দাঁড়াবে, তার ফয়সালা কেবল আল্লাহর।"
+          },
+          {
+            "en": "These sayings come soon after 39:53's call to those who have wronged themselves not to despair of Allah's mercy, and the article on 39:56 traces how they serve that call. Heard in that setting, the verse is a warning given while a warning can still be acted on. Its proper use is turned inward. The question it leaves is not who will say this, but whether I will, and what I am doing now so that I never have to.",
+            "bn": "কথাগুলো এসেছে ৩৯:৫৩ আয়াতের অল্প পরেই, যেখানে নিজের উপর বাড়াবাড়ি করা মানুষদের ডেকে বলা হয়েছে, আল্লাহর রহমত থেকে নিরাশ হয়ো না। কথাগুলো কীভাবে সেই ডাকেরই অংশ, ৩৯:৫৬ আয়াতের আলোচনায় তা দেখানো হয়েছে। এই প্রেক্ষাপটে আয়াতটি এমন এক সতর্কবাণী, যা শুনে এখনো কাজ করা যায়। তাই এর সঠিক ব্যবহার নিজের দিকে তাকানো। প্রশ্নটা এই নয় যে কে এ কথা বলবে। প্রশ্ন হলো, আমি বলব কি না, আর যেন কখনো বলতে না হয়, সেজন্য এখন আমি কী করছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked For, Already Given",
+          "bn": "যা চাইবে, তা আগেই পাওয়া"
+        },
+        "p": [
+          {
+            "en": "The Muyassar describes the return the soul wants as a return to the life of this world, there to be among those who did good by obeying their Lord and acting on what the messengers commanded. Read in the present tense, that is a plain account of an ordinary day: prayers to keep, a Book to follow, wrongs to put right, people to treat fairly. The reader already holds what the soul in this verse will ask for.",
+            "bn": "মুয়াসসারের ভাষায় নফসটি চায় দুনিয়ার জীবনে ফিরে যেতে, যাতে রবের আনুগত্য করে আর রাসূলগণের আদেশমতো আমল করে সৎকর্মশীলদের দলে থাকতে পারে। কথাটা বর্তমান কালে পড়লে একটা সাধারণ দিনের সাদামাটা বর্ণনা হয়ে যায়: নামাজ ঠিক রাখা, কিতাব মেনে চলা, অন্যায় শুধরে নেওয়া, মানুষের সঙ্গে ন্যায্য আচরণ। এ আয়াতের নফসটি যা চাইবে, পাঠকের হাতে তা আগেই আছে।"
+          },
+          {
+            "en": "The readings of al-muhsinin in this article can each serve as a place to begin. Al-Baghawi's points to holding to Allah's oneness; the report from Ibn 'Abbas points to seeking guidance; the Muyassar's points to obeying what the messengers brought; Ibn Kathir's points to doing the work well. None of them needs a second life to start. Each can be taken up in the first one, on an ordinary morning, by someone who has not yet seen anything.",
+            "bn": "মুহসিনীন শব্দের যে ব্যাখ্যাগুলো এই আলোচনায় এসেছে, তার প্রত্যেকটিই শুরু করার একটা জায়গা হতে পারে। বাগাভীর ব্যাখ্যা দেখায় আল্লাহর একত্ব আঁকড়ে থাকার দিকে। ইবন আব্বাস (রাঃ)-এর বর্ণনা দেখায় হিদায়াত খোঁজার দিকে। মুয়াসসারের ব্যাখ্যা দেখায় রাসূলগণ যা এনেছেন তা মেনে চলার দিকে। আর ইবন কাসীরের ব্যাখ্যা দেখায় আমল সুন্দর করার দিকে। এর কোনোটির জন্যই দ্বিতীয় জীবন লাগে না। সাধারণ কোনো এক সকালে, কিছুই চোখে দেখার আগে, এই জীবনেই সবগুলো শুরু করা যায়।"
+          },
+          {
+            "en": "The sentence if only I had a return was told ahead of time, and the passage gives the reason: lest a soul should say it. What that soul will ask for is what a living reader already has, a stretch of days in which good can still be done. For anyone still able to read the verse, if only I had a return can remain a sentence they never have to say.",
+            "bn": "'আহা, একবার যদি ফিরতে পারতাম' কথাটি আগেভাগেই শুনিয়ে রাখা হয়েছে, আর কেন, সে কারণও আয়াতে আছে: যাতে কাউকে তা বলতে না হয়। সেই নফস যা চাইবে, একজন জীবিত পাঠকের হাতে তা এখনই আছে: কিছু দিন, যার মধ্যে এখনো ভালো কাজ করা যায়। যে এখনো আয়াতটি পড়তে পারছে, তার জন্য এই কথাটি এমন এক বাক্য হয়েই থাকতে পারে, যা তাকে কখনো মুখে আনতে হবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "39:60": {
     "sections": [
       {
