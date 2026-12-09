@@ -43301,6 +43301,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Credit every seed that sprouts to the One who split it, and let that sight turn you toward Him rather than away from Him.",
     "lessonBn": "যে বীজ অঙ্কুরিত হয়, তার কৃতিত্ব দিন তাঁকে, যিনি বীজটা বিদীর্ণ করেছেন। আর সেই দৃশ্য যেন আপনাকে তাঁর থেকে দূরে নয়, তাঁর দিকেই ফেরায়।"
+  },
+  "6:79": {
+    "reflectionEn": "The star has set, then the moon, then the sun, and a man stands before his whole people and tells them where his face is turned now: toward the One who originated the heavens and the earth, inclining away from everything else. He gives no order and makes no threat. He says what he himself has done, and then adds the one line that separates him from them: I am not of those who associate partners. The word hanif cuts both ways. To turn toward Allah is also to turn away from whatever passes. So I ask where my face is actually set when I wake, and what I would have to turn away from for that turning to be true.",
+    "reflectionBn": "তারা ডুবে গেছে, চাঁদ ডুবেছে, সূর্যও ডুবে গেছে। এবার একজন মানুষ নিজের গোটা জাতির সামনে দাঁড়িয়ে জানিয়ে দেন, তাঁর মুখ এখন কোন দিকে: যিনি আসমান ও জমিনকে কোনো নমুনা ছাড়াই সৃষ্টি করেছেন, তাঁর দিকে, আর সবকিছু থেকে সরে এসে। তিনি কাউকে হুকুম দেন না, হুমকিও দেন না। নিজে কী করেছেন, শুধু সেটুকু বলেন। তারপর জুড়ে দেন সেই একটি বাক্য, যা তাঁকে ওদের থেকে আলাদা করে দেয়: আমি মুশরিকদের দলে নই। হানীফ শব্দটার দুটো দিক আছে। আল্লাহর দিকে ফেরা মানে, যা ডুবে যায় তা থেকে মুখ ফিরিয়ে নেওয়াও। তাই নিজেকে জিজ্ঞেস করি, ঘুম ভাঙার পর আমার মুখ আসলে কোন দিকে থাকে? আর এই ফেরাটা সত্যি হতে হলে কোন জিনিস থেকে আমাকে মুখ ফেরাতে হবে?",
+    "pointsEn": [
+      "When I say in prayer that I have turned my face to Him, what else is my attention still turned toward in that same moment?",
+      "What do I lean on that sets, a salary, a person, a reputation, and how steady would I be if it disappeared tomorrow?",
+      "He stood against his whole people without feeling lonely in the truth. Where do I soften what I believe because I am outnumbered?",
+      "Can I state my own conviction plainly, as he did, without needing to belittle the people who do not share it?",
+      "If turning toward Him is what I was made for, what in my days has drawn me away, and what would bring me back?"
+    ],
+    "pointsBn": [
+      "নামাজে যখন বলি, তাঁর দিকে মুখ ফিরিয়েছি, ঠিক সেই মুহূর্তে আমার মন আর কোন কোন দিকে ঘুরে থাকে?",
+      "যা ডুবে যায় এমন কিসের উপর আমি ভর দিয়ে আছি: বেতন, কোনো মানুষ, নাকি সুনাম? কাল যদি তা হারিয়ে যায়, আমি কতটা স্থির থাকব?",
+      "গোটা জাতির বিরুদ্ধে দাঁড়িয়েও সত্যের পথে তিনি নিজেকে একা ভাবেননি। সংখ্যায় কম বলে আমি কোথায় নিজের বিশ্বাসকে নরম করে বলি?",
+      "তাঁর মতো আমিও কি নিজের বিশ্বাসের কথা সোজাসুজি বলতে পারি, যারা তা মানে না তাদের ছোট না করেই?",
+      "তাঁর দিকে ফেরার জন্যই যদি আমাকে বানানো হয়ে থাকে, আমার দিনগুলোর কোন জিনিস আমাকে সরিয়ে নিয়েছে, আর কী আমাকে ফিরিয়ে আনবে?"
+    ],
+    "lessonEn": "Turn your whole self toward the One who made the heavens and the earth, and let that turning also mean turning away from everything that sets.",
+    "lessonBn": "যিনি আসমান ও জমিন সৃষ্টি করেছেন, পুরো নিজেকে তাঁর দিকে ফেরান, আর সেই ফেরার অর্থ হোক, যা কিছু ডুবে যায় তা থেকে মুখ ফিরিয়ে নেওয়া।"
   }
 };
 

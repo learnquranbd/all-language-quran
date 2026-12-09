@@ -5671,6 +5671,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:79": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Third Sunset",
+          "bn": "তৃতীয় সূর্যাস্তের পরে"
+        },
+        "p": [
+          {
+            "en": "Inni wajjahtu wajhiya lilladhi fatara as-samawati wa-l-arda hanifan, wa ma ana min al-mushrikin: I have turned my face toward the One who originated the heavens and the earth, inclining, and I am not of those who associate partners. Twelve Arabic words, and they close a scene. In 6:74 Ibrahim (AS) tells his father Azar that he sees him and his people in plain error; 6:76 to 6:78 take the star, the moon and the sun in turn; and 6:78 ends with his words to his people: I am free of what you associate. This verse says what he turned to once he had said what he was free of.",
+            "bn": "ইন্নী ওয়াজ্জাহতু ওয়াজহিয়া লিল্লাযী ফাতারাস সামাওয়াতি ওয়াল আরদা হানীফা, ওয়া মা আনা মিনাল মুশরিকীন: আমি একনিষ্ঠ হয়ে মুখ ফিরিয়েছি তাঁর দিকে, যিনি আসমান ও জমিন সৃষ্টি করেছেন, আর আমি মুশরিকদের দলভুক্ত নই। আরবিতে মাত্র বারোটি শব্দ, আর এতেই একটি দৃশ্যের সমাপ্তি। ৬:৭৪ আয়াতে ইবরাহীম (আঃ) পিতা আযরকে বলেন, আমি আপনাকে ও আপনার জাতিকে স্পষ্ট গোমরাহিতে দেখছি। ৬:৭৬ থেকে ৬:৭৮ আয়াতে একে একে আসে তারা, চাঁদ আর সূর্য। ৬:৭৮ শেষ হয় জাতির প্রতি তাঁর ঘোষণায়: তোমরা যাদের শরিক কর, তাদের থেকে আমি মুক্ত। কী থেকে মুক্ত, সেটা বলা হয়ে গেছে। এ আয়াত জানায়, এরপর তিনি কার দিকে ফিরলেন।"
+          },
+          {
+            "en": "What follows is not his speech alone. 6:80 opens with his people arguing back, the four verses from 6:80 to 6:83 carry that exchange, and they close on Allah's word that this was the argument He gave Ibrahim against his people. So 6:79 stands at a hinge. It sums up the passage about the lights of the sky, and it is the sentence his people then dispute. It is a statement of where he stands, made in public, before an audience that rejected it.",
+            "bn": "এরপর কথা শুধু তাঁর একার থাকে না। ৬:৮০ আয়াত শুরু হয় জাতির পাল্টা তর্ক দিয়ে। ৬:৮০ থেকে ৬:৮৩ পর্যন্ত চারটি আয়াত সেই বাদানুবাদ বহন করে, আর শেষ হয় আল্লাহর এ কথায় যে, এটাই ছিল সেই যুক্তি যা তিনি ইবরাহীমকে তাঁর জাতির বিরুদ্ধে দিয়েছিলেন। তাই ৬:৭৯ দাঁড়িয়ে আছে দুই অংশের সংযোগস্থলে। আকাশের আলোগুলো নিয়ে যে আলোচনা, এ আয়াত তার সারকথা। আবার এ বাক্য নিয়েই জাতি পরে তর্ক জুড়ে দেয়। এটা তাঁর অবস্থানের প্রকাশ্য ঘোষণা, এমন শ্রোতাদের সামনে, যারা তা প্রত্যাখ্যান করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Facing With the Whole Self",
+          "bn": "পুরো সত্তা নিয়ে ফেরা"
+        },
+        "p": [
+          {
+            "en": "Wajjahtu wajhi, I have turned my face. The verb and its object share one root, w-j-h, so the Arabic says, almost literally, I have faced my face. The commentators agree that what is faced is worship. Ibn Kathir glosses the phrase: I have made my religion sincere and singled out my worship. Al-Qurtubi: I have directed my worship and my tawhid to Allah alone. The Muyassar: I have turned my face in worship to Allah alone.",
+            "bn": "ওয়াজ্জাহতু ওয়াজহী, আমি আমার মুখ ফিরিয়েছি। ক্রিয়া আর তার কর্ম একই ধাতু থেকে এসেছে, ও-জ-হ। তাই আরবিটা প্রায় আক্ষরিকভাবে বলে, আমি আমার মুখকে মুখোমুখি করেছি। কিসের দিকে এই মুখ ফেরানো, সে বিষয়ে তাফসীরকারেরা একমত: ইবাদতের দিক। ইবন কাসীরের ব্যাখ্যা: আমি আমার দীনকে খাঁটি করেছি, আমার ইবাদতকে কেবল তাঁর জন্য নির্দিষ্ট করেছি। কুরতুবী বলেন: আমি আমার ইবাদত ও তাওহীদ দিয়ে একমাত্র আল্লাহকেই লক্ষ্য করেছি। মুয়াসসারের ভাষায়: ইবাদতে আমি একমাত্র আল্লাহর দিকেই মুখ ফিরিয়েছি।"
+          },
+          {
+            "en": "Why the face? Al-Qurtubi gives the reason in one line: the face is named because it is the most evident thing by which a person is known to another. To give your face is to give the part of you by which you are recognised, so the word stands for the whole person. As-Sa'di adds the other direction folded into the turning: to Allah alone, facing toward Him and turning away from whoever is besides Him. A face is set one way at a time.",
+            "bn": "মুখের কথাই কেন? কুরতুবী এক বাক্যে কারণ বলে দেন: মুখের উল্লেখ এজন্য যে, মানুষ তার সঙ্গীকে সবচেয়ে স্পষ্টভাবে চেনে মুখ দেখেই। মুখ সঁপে দেওয়া মানে নিজের সেই অংশ সঁপে দেওয়া, যা দিয়ে আপনাকে চেনা যায়। তাই শব্দটা গোটা মানুষটাকেই বোঝায়। সা'দী এ ফেরার ভেতরে লুকানো অন্য দিকটাও দেখান: একমাত্র আল্লাহর দিকে, তাঁর দিকে মনোযোগী হয়ে, আর তিনি ছাড়া অন্য সবার থেকে বিমুখ হয়ে। মুখ একসঙ্গে দুই দিকে থাকে না।"
+          },
+          {
+            "en": "The verse closes on wa ma ana min al-mushrikin. At-Tabari spells it out: I am not of you; I am not one who holds your religion and follows your creed. As-Sa'di reads the clause as an act in three parts: he declared himself free of shirk, submitted to tawhid, and set out the proof for it. Al-Qurtubi adds only a note of grammar, that in pause ana takes a final alif to show its vowel, the most eloquent usage, while some Arab dialects say it differently.",
+            "bn": "আয়াত শেষ হয় ওয়া মা আনা মিনাল মুশরিকীন দিয়ে। তাবারী কথাটা খুলে বলেন: আমি তোমাদের কেউ নই। তোমাদের দীন যারা মানে, তোমাদের মিল্লাত যারা অনুসরণ করে, আমি তাদের দলে নই। সা'দীর চোখে এই অংশটুকু তিনটি ধাপে গড়া এক কাজ: তিনি শিরক থেকে নিজেকে মুক্ত ঘোষণা করলেন, তাওহীদের কাছে নিজেকে সঁপে দিলেন, আর তার পক্ষে প্রমাণ দাঁড় করালেন। কুরতুবী শুধু ব্যাকরণের একটি টীকা যোগ করেন: থামার সময় আনা শব্দের শেষে একটি আলিফ যুক্ত হয় স্বরটা বোঝাতে, আর এটাই সবচেয়ে বিশুদ্ধ রীতি। আরবের কোনো কোনো গোত্র অবশ্য ভিন্নভাবে উচ্চারণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Toward What Does Not Pass",
+          "bn": "যিনি ফুরিয়ে যান না"
+        },
+        "p": [
+          {
+            "en": "Lilladhi fatara as-samawati wa-l-ard: toward Him who originated the heavens and the earth. Ibn Kathir explains fatara as created them and brought them into being without any previous model. The verse identifies Him by what He made, and pointedly: the star, the moon and the sun of the previous verses belong to the heavens. Ibn Kathir draws it out: I worship only the Creator of these things, who subjects them, measures them and manages them, in whose hand is the dominion of everything. He sets 7:54 beside it, where the sun, the moon and the stars are subjected by His command.",
+            "bn": "লিল্লাযী ফাতারাস সামাওয়াতি ওয়াল আরদ: তাঁর দিকে, যিনি আসমান ও জমিন সৃষ্টি করেছেন। ইবন কাসীর ফাতারা শব্দের ব্যাখ্যা দেন এভাবে: তিনি এ দুটি সৃষ্টি করেছেন, আর আগের কোনো নমুনা ছাড়াই অস্তিত্বে এনেছেন। আয়াত তাঁকে চেনায় তাঁর সৃষ্টি দিয়ে, আর তা ভেবেচিন্তেই। আগের আয়াতগুলোর তারা, চাঁদ আর সূর্য তো আসমানেরই অংশ। ইবন কাসীর কথাটা খুলে বলেন: আমি কেবল এসবের স্রষ্টার ইবাদত করি, যিনি এদের বশে রেখেছেন, পরিমাপ ঠিক করেছেন, পরিচালনা করছেন, আর যাঁর হাতে সবকিছুর রাজত্ব। পাশে তিনি ৭:৫৪ আয়াত আনেন, যেখানে সূর্য, চাঁদ ও তারকারাজি তাঁরই আদেশের অধীন।"
+          },
+          {
+            "en": "At-Tabari sets the two objects of worship against each other. In his paraphrase, Ibrahim (AS) says: I have turned my face in my worship to the One who created the heavens and the earth, the Everlasting who remains and does not perish, who gives life and causes death, and not to what perishes and does not remain, passes and does not last, and neither harms nor benefits. Ma'arif al-Qur'an makes the same contrast: bodies that depend on something else and rise and set under compulsion cannot be anyone's Lord, and with this verse, it says, a line of demarcation was drawn.",
+            "bn": "তাবারী দুই উপাস্যকে মুখোমুখি দাঁড় করান। তাঁর ভাষ্যে ইবরাহীম (আঃ) বলছেন: আমি আমার ইবাদতে মুখ ফিরিয়েছি তাঁর দিকে, যিনি আসমান ও জমিন সৃষ্টি করেছেন। তিনি চিরস্থায়ী, টিকে থাকেন, কখনো বিলীন হন না, তিনিই জীবন দেন, মৃত্যু দেন। আমার মুখ তার দিকে নয়, যা বিলীন হয়, টিকে থাকে না, সরে যায়, স্থায়ী হয় না, আর না পারে ক্ষতি করতে, না উপকার। মাআরিফুল কুরআনও একই তুলনা টানে। যে বস্তু নিজের অস্তিত্বের জন্য অন্যের মুখাপেক্ষী, বাধ্য হয়ে ওঠে আর ডোবে, সে কারও রব হতে পারে না। তার ভাষায়, এ আয়াতে চিরকালের জন্য একটি সীমারেখা টানা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No, Hanifan",
+          "bn": "না, একনিষ্ঠ হয়ে"
+        },
+        "p": [
+          {
+            "en": "Hanifan describes the state in which he turned. Ibn Kathir: in the state of my being hanif, that is, inclining away from shirk to tawhid, and that, he says, is why the verse goes on to and I am not of the mushrikin. The Muyassar uses the same words, inclining away from shirk to tawhid. Al-Qurtubi has a shorter gloss: inclining toward the truth. One gloss names both ends of the inclining; the other names only where it leads.",
+            "bn": "হানীফা শব্দটি বলে দেয়, কোন অবস্থায় তিনি মুখ ফেরালেন। ইবন কাসীর বলেন: আমি হানীফ অবস্থায়, অর্থাৎ শিরক থেকে সরে তাওহীদের দিকে ঝুঁকে। তাঁর মতে এ কারণেই আয়াতটি এরপর বলে, আর আমি মুশরিকদের দলভুক্ত নই। মুয়াসসারও হুবহু একই কথা বলে: শিরক থেকে সরে তাওহীদের দিকে ঝুঁকে। কুরতুবীর ব্যাখ্যা আরও ছোট: সত্যের দিকে ঝুঁকে। প্রথম ব্যাখ্যায় ঝোঁকের দুই প্রান্তই আছে, কোথা থেকে আর কোথায়। দ্বিতীয়টি শুধু বলে, ঝোঁকটা কোন দিকে নিয়ে যায়।"
+          },
+          {
+            "en": "At-Tabari explains why the word cannot be dropped. Turning the face to Him, he says, means making worship sincerely His and keeping upright in it, on the tawhid He loves, and not in the way a person turns his face who is not hanif but associates partners with Him. Turning the face without that inclining, he adds, does not benefit the person who does it; it harms and ruins him. A turning toward Allah that keeps other objects of worship beside Him is not the turning this verse describes.",
+            "bn": "শব্দটা কেন বাদ দেওয়া যায় না, তাবারী তা বুঝিয়ে দেন। তাঁর মতে আল্লাহর দিকে মুখ ফেরানো মানে ইবাদতকে খাঁটিভাবে তাঁর জন্য করা, আর তিনি যে তাওহীদ ভালোবাসেন, তার উপর অবিচল থাকা। যে হানীফ নয়, বরং তাঁর সঙ্গে শরিক করে, সে যেভাবে মুখ ফেরায়, এ ফেরা সেরকম নয়। তিনি আরও বলেন, একনিষ্ঠতা ছাড়া মুখ ফেরানো ফেরানেওয়ালার কোনো উপকারে আসে না। উল্টো তা তার ক্ষতি করে, তাকে ধ্বংস করে। আল্লাহর দিকে ফিরেও যে তাঁর পাশে অন্য উপাস্যদের রেখে দেয়, তার ফেরা এ আয়াতের ফেরা নয়।"
+          },
+          {
+            "en": "At-Tabari then relays a report from Ibn Zayd that shows the word at work. Ibrahim's people asked him: have you left the worship of these? He answered: I have turned my face to the One who originated the heavens and the earth. They said: you have brought nothing new; we too worship Him and turn toward Him. He said: no, hanifan, which Ibn Zayd explains as sincerely, not associating anything with Him as you do. Their objection was that they already had Allah. His answer was that they had Him alongside others.",
+            "bn": "এরপর তাবারী ইবন যায়দের একটি বর্ণনা আনেন, যেখানে শব্দটার কাজ চোখে পড়ে। ইবরাহীমের জাতি তাঁকে জিজ্ঞেস করল: তুমি কি এদের ইবাদত ছেড়ে দিয়েছ? তিনি বললেন: আমি মুখ ফিরিয়েছি তাঁর দিকে, যিনি আসমান ও জমিন সৃষ্টি করেছেন। তারা বলল: তুমি নতুন কিছুই আনোনি। আমরাও তো তাঁর ইবাদত করি, তাঁর দিকেই মুখ ফেরাই। তিনি বললেন: না, হানীফ হয়ে। ইবন যায়দ এর ব্যাখ্যা দেন: খাঁটিভাবে, তোমরা যেমন শরিক কর, আমি তেমন তাঁর সঙ্গে কাউকে শরিক করি না। তাদের দাবি ছিল, আল্লাহ তো তাদের আছেনই। তাঁর জবাব ছিল, তারা আল্লাহকে রেখেছে অন্যদের পাশাপাশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reflecting, or Arguing a Case",
+          "bn": "নিজের ভাবনা, নাকি জাতির সঙ্গে তর্ক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and as-Sa'di both use this verse to close a question that runs through the whole passage: was Ibrahim (AS) reasoning things through for himself, or arguing with his people? Ibn Kathir reports that at-Tabari relays, through 'Ali ibn Abi Talha from Ibn 'Abbas, what implies reflection, and that at-Tabari chose that view, citing 6:77, if my Lord does not guide me. Ibn Kathir himself says the truth is that Ibrahim was debating his people here, showing them the falsehood of what they worshipped. As-Sa'di says the same, and adds that the view of reflection in childhood has no evidence for it.",
+            "bn": "গোটা অংশজুড়ে একটি প্রশ্ন চলে, আর ইবন কাসীর ও সা'দী দুজনেই এ আয়াত দিয়ে তার মীমাংসা টানেন। প্রশ্নটা হলো, ইবরাহীম (আঃ) কি নিজে ভেবে ভেবে এগোচ্ছিলেন, নাকি জাতির সঙ্গে তর্ক করছিলেন? ইবন কাসীর জানান, তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে এমন বর্ণনা আনেন, যা থেকে চিন্তাভাবনার অর্থ বেরিয়ে আসে। তাবারী এ মতটিই গ্রহণ করেছেন, আর প্রমাণ দিয়েছেন ৬:৭৭ আয়াত থেকে: আমার রব যদি আমাকে পথ না দেখান। ইবন কাসীর নিজে বলেন, সঠিক কথা হলো, এখানে ইবরাহীম জাতির সঙ্গে বিতর্ক করছিলেন, তাদের উপাস্যদের অসারতা দেখিয়ে দিচ্ছিলেন। সা'দীও তা-ই বলেন। তিনি আরও বলেন, শৈশবে চিন্তাভাবনার মতের পক্ষে কোনো দলিল নেই।"
+          },
+          {
+            "en": "Ibn Kathir argues from other verses. How, he asks, could Ibrahim be still reasoning here, when Allah says in 21:51 and 21:52 that He gave him his right guidance before, calls him in 16:120 to 16:123 devoted to Allah, hanif, never of the mushrikin, and names his way in 6:161 the upright religion? The full dispute, the readings of this is my lord, and the childhood stories some tafsirs attach are set out under 6:76 and are not retold here. Both views have named holders, and this article takes neither side.",
+            "bn": "ইবন কাসীর অন্য আয়াত থেকে যুক্তি দেন। তিনি প্রশ্ন তোলেন, ইবরাহীম এখানে চিন্তাভাবনা করে পথ খুঁজছিলেন, এটা কী করে হয়? আল্লাহ তো ২১:৫১ ও ২১:৫২ আয়াতে বলেছেন, তিনি আগেই তাঁকে সঠিক পথের জ্ঞান দিয়েছিলেন। ১৬:১২০ থেকে ১৬:১২৩ আয়াতে তাঁকে বলেছেন আল্লাহর অনুগত, হানীফ, যিনি কখনো মুশরিকদের দলে ছিলেন না। আর ৬:১৬১ আয়াতে তাঁর মিল্লাতকে বলেছেন সরল দীন। পুরো মতভেদ, হাযা রব্বী কথাটির নানা পাঠ, আর কিছু তাফসীরে যুক্ত শৈশবের কাহিনিগুলো ৬:৭৬ আয়াতের আলোচনায় এসেছে। এখানে সেগুলো আর বলা হচ্ছে না। দুই মতেরই পরিচিত ধারক আছেন, আর এ লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Created Already Inclining",
+          "bn": "জন্ম থেকেই যে ঝোঁক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's second argument rests on the nature people are born with. He brings two narrations from the Sahih collections. Both are general: neither is said to have come down about this verse, and no tafsir fetched for it attaches a hadith to its occasion. Al-Bukhari records (1385) from Abu Hurayra (RA) that the Prophet ﷺ said: \"Every child is born with a true faith of Islam (i.e. to worship none but Allah Alone) and his parents convert him to Judaism or Christianity or Magianism, as an animal delivers a perfect baby animal. Do you find it mutilated?\" Ibn Kathir says it is in both Sahihs.",
+            "bn": "ইবন কাসীরের দ্বিতীয় যুক্তি দাঁড়িয়ে আছে মানুষের জন্মগত স্বভাবের উপর। তিনি সহীহ সংকলন থেকে দুটি বর্ণনা আনেন। দুটিই সাধারণ কথা। কোনোটি এ আয়াত উপলক্ষে বলা হয়েছে, এমন দাবি নেই, আর এ আয়াতের জন্য আনা কোনো তাফসীরই এর নাযিলের প্রেক্ষাপটে কোনো হাদীস যুক্ত করে না। বুখারী (১৩৮৫) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: প্রতিটি নবজাতক ফিতরাতের উপর জন্ম নেয়। তারপর তার বাবা-মা তাকে ইহুদি বানায়, কিংবা খ্রিস্টান, কিংবা অগ্নিপূজক। যেমন একটি পশু পূর্ণাঙ্গ পশুশাবক জন্ম দেয়, তোমরা কি তার মধ্যে কোনোটাকে অঙ্গহানি অবস্থায় দেখো? ইবন কাসীর জানান, হাদীসটি দুই সহীহতেই আছে।"
+          },
+          {
+            "en": "The second is from Muslim, through 'Iyad ibn Himar (RA), in a long sermon of the Prophet ﷺ that relays the words of Allah: I created My servants, all of them, hunafa', and the devils came to them and drew them away from their religion (Muslim 2865). Hunafa' is the plural of the word in this verse, hanif. Ibn Kathir then cites 30:30, the fitra of Allah upon which He originated people, and 7:172, the testimony drawn from the children of Adam, which on one of two views, he says, carries the same meaning.",
+            "bn": "দ্বিতীয় বর্ণনাটি মুসলিমের, ইয়াদ ইবন হিমার (রাঃ)-এর সূত্রে। নবী ﷺ এক দীর্ঘ খুতবায় আল্লাহর এ বাণী শোনান: আমি আমার বান্দাদের সবাইকে হুনাফা, অর্থাৎ একনিষ্ঠ করে সৃষ্টি করেছি। তারপর শয়তানরা তাদের কাছে এসে তাদের দীন থেকে তাদের সরিয়ে নিয়েছে (মুসলিম ২৮৬৫)। হুনাফা শব্দটি এ আয়াতের হানীফ শব্দেরই বহুবচন। এরপর ইবন কাসীর আনেন ৩০:৩০ আয়াত, আল্লাহর সেই ফিতরাত, যার উপর তিনি মানুষকে সৃষ্টি করেছেন। আর আনেন ৭:১৭২ আয়াত, যেখানে আদমসন্তানদের কাছ থেকে সাক্ষ্য নেওয়া হয়েছে। তাঁর ভাষায়, দুটি মতের একটি অনুযায়ী এর অর্থও একই।"
+          },
+          {
+            "en": "From these he reasons: if this is true of all creation, how could Ibrahim, whom Allah called devoted and hanif, be one still reasoning his way here? He is, Ibn Kathir says, without doubt the most entitled of people to the sound fitra and the upright nature after the Messenger of Allah ﷺ. And 30:30 uses for people the same verb this verse uses for the heavens and the earth: fatara. The One Ibrahim turned to is the One who shaped the turning in him.",
+            "bn": "এসব থেকে তিনি যুক্তি টানেন: সব সৃষ্টির ব্যাপারেই যদি এ কথা সত্য হয়, তাহলে ইবরাহীম, যাঁকে আল্লাহ অনুগত ও হানীফ বলেছেন, তিনি এখানে চিন্তা করে পথ খুঁজছিলেন, এ কী করে হয়? ইবন কাসীরের ভাষায়, রাসূলুল্লাহ ﷺ-এর পরে নিঃসন্দেহে তিনিই নির্মল ফিতরাত আর সরল স্বভাবের সবচেয়ে বড় হকদার। আর এ আয়াত আসমান-জমিনের বেলায় যে ক্রিয়া ব্যবহার করে, ফাতারা, ৩০:৩০ আয়াত মানুষের বেলায়ও সেই একই ক্রিয়া ব্যবহার করে। ইবরাহীম যাঁর দিকে ফিরলেন, সেই ফেরার ঝোঁকটা তাঁর ভেতরে তিনিই গড়ে দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alone Without Being Lonely",
+          "bn": "একা, তবু নিঃসঙ্গ নন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari frames the verse as testimony. Allah, he says, is telling us about His Khalil: once the truth had become clear to him and he knew it, he bore witness to it and openly opposed his people, the people of falsehood and of shirk. No blame of any blamer took hold of him in Allah's cause, and he felt no loneliness in speaking the truth and holding to it, though his whole people opposed what he said and rejected it. Ma'arif al-Qur'an adds a note on form: he did not order them to turn; he told them that he had turned.",
+            "bn": "তাবারী আয়াতটিকে দেখেন এক সাক্ষ্য হিসেবে। তাঁর মতে আল্লাহ এখানে তাঁর খলীলের কথা জানাচ্ছেন। সত্য যখন তাঁর সামনে স্পষ্ট হলো আর তিনি তা চিনলেন, তখন তিনি সত্যের সাক্ষ্য দিলেন। বাতিলপন্থী, আল্লাহর সঙ্গে শিরককারী নিজের জাতির বিরোধিতা প্রকাশ্যে করলেন। আল্লাহর ব্যাপারে কোনো নিন্দুকের নিন্দা তাঁকে আটকাতে পারেনি। সত্য বলা আর তাতে অটল থাকার বেলায় তিনি নিঃসঙ্গ বোধ করেননি, যদিও গোটা জাতি তাঁর কথার বিরোধিতা করছিল, তা অস্বীকার করছিল। মাআরিফুল কুরআন বাক্যের গড়নের দিকে নজর দেয়: তিনি তাদের ফিরতে হুকুম দেননি, শুধু জানিয়েছেন যে তিনি নিজে ফিরেছেন।"
+          },
+          {
+            "en": "Wa ma ana min al-mushrikin is a disavowal of a kind of worship, spoken by a prophet to his own people in his own time. The verse describes what the text describes: his stand, and their shirk. It licenses no contempt for, and no harm against, any living person or community. The verses that follow show the same man answering argument with questions, and 6:108 in this surah forbids insulting what others call upon besides Allah.",
+            "bn": "ওয়া মা আনা মিনাল মুশরিকীন হলো এক ধরনের ইবাদত থেকে সম্পর্কচ্ছেদের ঘোষণা, যা একজন নবী নিজের যুগে নিজের জাতিকে বলেছিলেন। আয়াতটি শুধু ততটুকুই বর্ণনা করে, যতটুকু এর ভাষা বলে: তাঁর অবস্থান আর তাদের শিরক। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়কে অবজ্ঞা করার বা তাদের ক্ষতি করার কোনো অনুমতি এ আয়াত দেয় না। পরের আয়াতগুলোতে দেখা যায়, সেই একই মানুষ তর্কের জবাব দিচ্ছেন প্রশ্ন দিয়ে। আর এ সূরারই ৬:১০৮ আয়াত নিষেধ করে, আল্লাহ ছাড়া অন্যরা যাদের ডাকে, তাদের গালি দিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence That Opens Prayer",
+          "bn": "যে বাক্যে নামাজ শুরু"
+        },
+        "p": [
+          {
+            "en": "These words did not stay inside the story. Muslim records (771) from 'Ali ibn Abi Talib (RA) that the Messenger of Allah ﷺ, when he stood for prayer, would say: wajjahtu wajhiya lilladhi fatara as-samawati wa-l-arda hanifan wa ma ana min al-mushrikin, the words of this verse, and would then continue into a long supplication. That supplication is treated under 6:162 and 6:163, the verses its next lines come from. Notice only that a sentence first spoken against a whole people became a sentence for beginning the prayer.",
+            "bn": "এ বাক্য কাহিনির ভেতরে আটকে থাকেনি। মুসলিম (৭৭১) আলী ইবন আবী তালিব (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ নামাজে দাঁড়ালে বলতেন: ওয়াজ্জাহতু ওয়াজহিয়া লিল্লাযী ফাতারাস সামাওয়াতি ওয়াল আরদা হানীফাও ওয়া মা আনা মিনাল মুশরিকীন। হুবহু এ আয়াতের শব্দ। এরপর তিনি একটি দীর্ঘ দু'আয় চলে যেতেন। সেই দু'আর আলোচনা এসেছে ৬:১৬২ ও ৬:১৬৩ আয়াতের অধীনে, কারণ তার পরের লাইনগুলো সেখান থেকেই নেওয়া। শুধু এটুকু লক্ষ করুন: যে বাক্য একদিন গোটা জাতির বিরুদ্ধে উচ্চারিত হয়েছিল, তা-ই হয়ে গেল নামাজ শুরুর বাক্য।"
+          },
+          {
+            "en": "That gives the verse a daily test. Hanif cuts two ways, toward Allah and away from whatever sets, and the second half is the harder. What pulls a person today is seldom a star. It is a salary, a reputation, a screen, the fear of what people will say. At-Tabari's line names the measure: what passes, does not last, and neither harms nor benefits. And there is a test in the form too. Ibrahim (AS) said where he stood, in the first person, before people who disagreed, and he did not need to insult anyone to say it.",
+            "bn": "এ থেকে আয়াতটি প্রতিদিনের এক পরীক্ষা হয়ে দাঁড়ায়। হানীফ শব্দের দুটি দিক: আল্লাহর দিকে ফেরা, আর যা কিছু ডুবে যায় তা থেকে সরে আসা। দ্বিতীয়টাই বেশি কঠিন। আজ মানুষকে কোনো তারা খুব কমই টানে। টানে বেতন, সুনাম, পর্দার আলো, লোকে কী বলবে সেই ভয়। তাবারীর বাক্যটিই মাপকাঠি বলে দেয়: যা সরে যায়, স্থায়ী হয় না, আর না পারে ক্ষতি করতে, না উপকার। বাক্যের গড়নেও একটি পরীক্ষা আছে। ইবরাহীম (আঃ) নিজের অবস্থান জানিয়েছিলেন নিজের মুখে, যারা মানত না তাদের সামনে। আর তা বলতে কাউকে অপমান করার প্রয়োজন তাঁর পড়েনি।"
+          }
+        ]
+      }
+    ]
+  },
   "6:80-83": {
     "sections": [
       {
