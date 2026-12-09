@@ -50511,6 +50511,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you put yourself forward for a task, ask not only whether you can carry it, but whether you will deliver it whole, nothing taken and nothing changed.",
     "lessonBn": "কোনো দায়িত্ব নিতে এগোনোর আগে শুধু এটুকু ভাববেন না যে বইতে পারবেন কি না। ভাবুন, তা অক্ষত পৌঁছে দেবেন কি না, কিছু না সরিয়ে, কিছু না বদলে।"
+  },
+  "27:23": {
+    "reflectionEn": "A small bird stands before a king who has threatened it, and tells him of a court he never knew existed. The report is short and exact: a woman rules them, she has been given of everything, and she has a great throne. The bird does not shrink what it saw to please its master, nor swell it to win its own pardon. It calls her throne great because it was. Only after that does it name what was wrong there. I am quick to describe people by their faults, or to be dazzled by what they own. Can I give each thing its true size, and still remember Whose Throne is truly great?",
+    "reflectionBn": "যে রাজা তাকে শাস্তির হুমকি দিয়েছিলেন, তাঁর সামনে দাঁড়িয়ে ছোট্ট এক পাখি এমন এক রাজদরবারের খবর দেয়, যার কথা তিনি জানতেনই না। খবরটা ছোট, কিন্তু নিখুঁত: এক নারী তাদের শাসন করে, তাকে সব কিছু থেকে দেওয়া হয়েছে, আর তার আছে বিরাট সিংহাসন। মনিবকে খুশি করতে পাখিটি যা দেখেছে তা ছোট করে বলেনি, নিজের মাফ পাওয়ার আশায় ফুলিয়েও বলেনি। সিংহাসনটা বিরাট ছিল, তাই বিরাটই বলেছে। সেখানে কী ভুল ছিল, সে কথা এসেছে তার পরে। আমি মানুষকে চিনি তাদের দোষ দিয়ে, নয়তো তাদের ধনসম্পদ দেখে আমার চোখ ধাঁধিয়ে যায়। আমি কি প্রতিটি জিনিসকে তার আসল মাপে দেখতে পারি, আর মনে রাখতে পারি, সত্যিকারের মহান আরশ কার?",
+    "pointsEn": [
+      "When I describe someone I disagree with, do I give them their real due, or only the part that suits my case?",
+      "Whose wealth or rank has led me to assume they must also be in the right?",
+      "What have I passed on this week as certain news that I had not actually checked?",
+      "A king learned something new from the smallest of his company. Whom do I treat as having nothing to teach me?",
+      "When something great on earth impresses me, how quickly do I set it beside the greatness of Allah?"
+    ],
+    "pointsBn": [
+      "যার সঙ্গে আমার মতের মিল নেই, তার কথা বলতে গিয়ে আমি কি তার প্রাপ্যটুকু দিই, নাকি শুধু সেটুকুই বলি যা আমার পক্ষে যায়?",
+      "কার টাকাপয়সা বা পদমর্যাদা দেখে আমি ধরে নিয়েছি, সে নিশ্চয়ই ঠিক পথেও আছে?",
+      "এ সপ্তাহে কোন কথা আমি নিশ্চিত খবর বলে ছড়িয়েছি, অথচ নিজে যাচাই করে দেখিনি?",
+      "এক রাজা তাঁর দলের সবচেয়ে ছোট সদস্যের কাছ থেকে নতুন কিছু জেনেছিলেন। আমি কাকে এমন ভাবি যে তার কাছে আমার শেখার কিছু নেই?",
+      "দুনিয়ার কোনো বড় জিনিস যখন আমাকে মুগ্ধ করে, কত তাড়াতাড়ি আমি তাকে আল্লাহর মহত্ত্বের পাশে রেখে মাপি?"
+    ],
+    "lessonEn": "Describe what you see truly and fairly, giving even those you disagree with their due, and let no throne, however great, become your measure of what is right.",
+    "lessonBn": "যা দেখেন তা সত্যভাবে, ন্যায্যভাবে বলুন। যার সঙ্গে মতের অমিল, তারও প্রাপ্য স্বীকার করুন। আর কোনো সিংহাসন যত বড়ই হোক, তাকে ন্যায়-অন্যায়ের মাপকাঠি বানাবেন না।"
   }
 };
 

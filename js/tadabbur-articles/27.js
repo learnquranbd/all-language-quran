@@ -1619,6 +1619,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Facts From Sheba",
+          "bn": "সাবা থেকে তিনটি খবর"
+        },
+        "p": [
+          {
+            "en": "The hoopoe had come back late to a king who had sworn to punish it unless it brought a clear proof (27:21). It opened with a bold claim: I have encompassed what you have not, and I bring you certain news from Saba' (27:22). Al-Qurtubi and al-Baghawi both picture Sulayman (AS) answering with a question: and what is that? This verse is the reply. As-Sa'di puts it in a phrase: here the bird explains the news it had promised.",
+            "bn": "হুদহুদ ফিরেছিল দেরি করে। রাজা আগেই কসম খেয়ে বলেছিলেন, স্পষ্ট প্রমাণ না আনলে তাকে শাস্তি দেবেন (২৭:২১)। ফিরে এসে সে শুরু করল এক সাহসী দাবি দিয়ে: আপনি যা জানেন না, আমি তা জেনে এসেছি, আর সাবা থেকে আপনার জন্য নিশ্চিত খবর এনেছি (২৭:২২)। কুরতুবী ও বাগাভী দুজনেই দেখান, সুলাইমান (আঃ) তখন জানতে চাইলেন: সেটা কী? এ আয়াত সেই প্রশ্নেরই জবাব। সা'দী এক কথায় বলেন, যে খবরের কথা পাখি দিয়েছিল, এখানে সে তা খুলে বলছে।"
+          },
+          {
+            "en": "The answer comes in three short clauses. Inni wajadtu imra'atan tamlikuhum: I found a woman ruling them. Wa-utiyat min kulli shay': and she has been given of everything. Wa-laha 'arshun 'azim: and she has a great throne. Al-Muyassar keeps the same order in its paraphrase: a woman governing the people of Saba', given everything among the means of this world, with a seat of great worth on which she sits to run her kingdom. Who rules, what she holds, where she sits: the bird reports these and stops. Their worship waits for the next verse.",
+            "bn": "জবাবটা তিনটি ছোট বাক্যে। ইন্নী ওয়াজাদতু ইমরাআতান তামলিকুহুম: আমি দেখলাম, এক নারী তাদের শাসন করছেন। ওয়া উতিয়াত মিন কুল্লি শাই: তাঁকে সব কিছু থেকেই দেওয়া হয়েছে। ওয়া লাহা আরশুন আজীম: আর তাঁর আছে বিরাট সিংহাসন। মুয়াসসারের ব্যাখ্যাও একই ক্রমে চলে। এক নারী সাবাবাসীকে শাসন করেন, দুনিয়ার সব উপকরণ তাঁকে দেওয়া হয়েছে, আর আছে মহা মর্যাদার এক আসন, যাতে বসে তিনি রাজ্য চালান। কে শাসন করে, তাঁর হাতে কী আছে, তিনি বসেন কোথায়, পাখি এটুকু জানিয়েই থামে। তাদের ইবাদতের কথা আসবে পরের আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the News Saved It",
+          "bn": "যে খবরে হুদহুদ রক্ষা পেল"
+        },
+        "p": [
+          {
+            "en": "Why should this news count as an excuse? At-Tabari answers directly. Sulayman (AS), he says, did not think anyone on earth held a kingdom alongside his own, and striving and campaigning in Allah's path had been made dear to him. So when the hoopoe pointed him to a kingdom elsewhere on earth belonging to someone else, and to an unbelieving people worshipping other than Allah, with great reward in the hereafter for striving against them and another kingdom joined to his own, the bird's excuse held and its plea for its absence stood.",
+            "bn": "এই খবর অজুহাত হিসেবে টিকল কেন? তাবারী সরাসরি উত্তর দেন। তাঁর ভাষ্যে, সুলাইমান (আঃ) মনে করতেন না যে পৃথিবীতে তাঁর পাশাপাশি আর কারও রাজত্ব আছে। তা ছাড়া আল্লাহর পথে জিহাদ ও অভিযান তাঁর কাছে প্রিয় করে দেওয়া হয়েছিল। হুদহুদ তাঁকে পৃথিবীর অন্য প্রান্তে অন্যের হাতে থাকা এক রাজ্যের সন্ধান দিল। খবর দিল এমন কাফির জাতির, যারা আল্লাহ ছাড়া অন্যের ইবাদত করে, যাদের বিরুদ্ধে জিহাদে আখিরাতে বিপুল সওয়াব, আর যাদের রাজ্য তাঁর রাজ্যের সঙ্গে যুক্ত হতে পারে। তখনই পাখির ওজর টিকে গেল, অনুপস্থিতির পক্ষে তার যুক্তিও খাটল।"
+          },
+          {
+            "en": "At-Tabari is reading the story of one prophet and the mission given to him in his own time, and the text shows where it led: a letter, an invitation, a gift sent back, and a queen who in the end submitted with Sulayman to Allah, Lord of the worlds (27:44). His explanation is history read by a commentator, not an instruction to anyone today, and it gives no warrant for any political or military act against any people now. What it does show is why the news mattered to this king: it touched the mission he carried.",
+            "bn": "তাবারী এখানে একজন নবীর কাহিনি পড়ছেন, তাঁর নিজের যুগে তাঁকে দেওয়া দায়িত্বের আলোয়। আর কাহিনি কোথায় গিয়ে থেমেছে, কুরআনই তা দেখায়: একটি চিঠি, একটি দাওয়াত, ফেরত পাঠানো উপহার, আর শেষে এক রানি, যিনি সুলাইমানের সঙ্গে জগতসমূহের রব আল্লাহর কাছে আত্মসমর্পণ করলেন (২৭:৪৪)। তাবারীর এই ব্যাখ্যা একজন মুফাসসিরের ইতিহাসপাঠ, আজকের কারও জন্য নির্দেশ নয়। আজ কোনো জাতির বিরুদ্ধে কোনো রাজনৈতিক বা সামরিক পদক্ষেপের বৈধতা এখান থেকে মেলে না। এ থেকে শুধু বোঝা যায়, খবরটা এই রাজার কাছে কেন জরুরি ছিল: তা ছুঁয়ে গিয়েছিল তাঁর বহন করা দায়িত্বকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden Three Days Away",
+          "bn": "তিন দিনের পথ, তবু অজানা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises a question a careful reader might ask. How could her place have been hidden from Sulayman (AS), when the distance between his camp and her country was short, a journey of three days, between San'a and Ma'rib? His answer: Allah hid it from him for a purpose, as He hid the place of Yusuf (AS) from Ya'qub (AS). A king who, a few verses earlier, speaks of being taught the speech of birds, and who has jinn, men and birds gathered in his ranks (27:16 and 27:17), did not know what lay a few days away.",
+            "bn": "কুরতুবী এমন একটি প্রশ্ন তোলেন, যা মনোযোগী পাঠকের মনে আসতেই পারে। সুলাইমান (আঃ)-এর শিবির থেকে রানির দেশ তো খুব দূরে ছিল না, ৩ দিনের পথ, সানআ আর মা'রিবের মাঝে। তাহলে জায়গাটি তাঁর অজানা রইল কীভাবে? তাঁর উত্তর: আল্লাহ কোনো কল্যাণের জন্য তা তাঁর কাছে গোপন রেখেছিলেন, যেমন ইয়াকুব (আঃ)-এর কাছে গোপন রেখেছিলেন ইউসুফ (আঃ)-এর ঠিকানা। কয়েক আয়াত আগেই যিনি বলেছেন, তাঁকে পাখির ভাষা শেখানো হয়েছে, যাঁর বাহিনীতে জিন, মানুষ আর পাখি সমবেত (২৭:১৬ ও ২৭:১৭), তিনিও জানতেন না কয়েক দিনের দূরত্বে কী আছে।"
+          },
+          {
+            "en": "This is no fault in a prophet. Al-Qurtubi presents it as Allah's own concealment, and the hoopoe's opening words in 27:22 say the same thing from below: I have encompassed what you have not. Even the knowledge of a king given what Sulayman (AS) was given had edges, and Allah set them where He willed. Ya'qub (AS) mourned a son who was alive; Sulayman (AS) ruled within reach of a kingdom he had not heard of. In both stories the gap served a purpose, and in both it was closed at the time Allah chose.",
+            "bn": "এতে নবীর কোনো ত্রুটি নেই। কুরতুবী একে দেখান আল্লাহর নিজের গোপন রাখা হিসেবে। ২৭:২২ আয়াতে হুদহুদের প্রথম কথাও নিচ থেকে সেই একই কথা বলে: আপনি যা জানেন না, আমি তা জেনেছি। সুলাইমান (আঃ)-কে যা দেওয়া হয়েছিল, এমন রাজার জ্ঞানেরও সীমা ছিল, আর সে সীমা আল্লাহ যেখানে চেয়েছেন সেখানেই টেনেছেন। ইয়াকুব (আঃ) শোক করেছেন এমন ছেলের জন্য, যে বেঁচে ছিল। সুলাইমান (আঃ) রাজত্ব করেছেন এমন রাজ্যের নাগালের মধ্যে, যার কথা তিনি শোনেননি। দুই কাহিনিতেই এই না-জানার পেছনে উদ্দেশ্য ছিল, আর দুই ক্ষেত্রেই আল্লাহর বেছে নেওয়া সময়ে তার অবসান হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Queen of Contested Names",
+          "bn": "নাম নিয়ে বর্ণনার বিরোধ"
+        },
+        "p": [
+          {
+            "en": "The verse gives her no name; the commentators do, and their reports do not agree. Al-Hasan al-Basri, in Ibn Kathir, calls her Bilqis bint Sharahil, queen of Saba', and al-Qurtubi and al-Baghawi use the same name, while Ibn Jurayj calls her Bilqis bint Dhi Sharkh. Several reports make her mother a jinn and then differ on who that was: Far'a for Zuhayr ibn Muhammad, Bal'ama bint Shaysan in a report al-Qurtubi relays from 'Uthman ibn Hadir, Rayhana bint as-Sakan in al-Baghawi. Al-Baghawi also cites an unnamed 'hadith' on her parentage, giving no collection and no grading.",
+            "bn": "আয়াতে রানির নাম নেই। নাম দিয়েছেন মুফাসসিররা, আর তাঁদের বর্ণনা একমত নয়। ইবন কাসীরের উদ্ধৃতিতে হাসান বসরী তাঁকে বলেন বিলকিস বিনতে শারাহীল, সাবার রানি। কুরতুবী ও বাগাভীও এই নামই নেন। আবার ইবন জুরাইজ বলেন বিলকিস বিনতে যী শারখ। কয়েকটি বর্ণনায় তাঁর মাকে জিন বলা হয়েছে, কিন্তু সেই মা কে, তা নিয়ে আবার ভিন্নতা। যুহাইর ইবন মুহাম্মাদের মতে ফারআ, কুরতুবীর উদ্ধৃত উসমান ইবন হাদিরের বর্ণনায় বালআমা বিনতে শাইসান, বাগাভীর মতে রাইহানা বিনতে সাকান। বাগাভী তাঁর বংশপরিচয় নিয়ে নামহীন একটি 'হাদীস'-এর কথাও বলেন, কিন্তু কোন গ্রন্থের, কোন মানের, তা জানাননি।"
+          },
+          {
+            "en": "Names that contradict each other cannot all be right, and nothing in the verse rests on any of them. Al-Qurtubi relays from Ibn 'Atiyya the sentence that keeps a reader honest: what the verse requires is only that she was a woman who ruled the cities of Yemen, with a great kingdom and a great throne, and that she was an unbeliever from an unbelieving people. Al-Baghawi also tells, without a chain, how she came to power by a ruse against a corrupt king. That tale is left aside here, as are the arguments about jinn that some commentators attach at this point.",
+            "bn": "পরস্পরবিরোধী সব নাম একসঙ্গে সঠিক হতে পারে না, আর আয়াতের কোনো কথাই এগুলোর উপর নির্ভর করে না। কুরতুবী ইবন আতিয়্যার একটি কথা উদ্ধৃত করেন, যা পাঠককে সংযত রাখে। আয়াত থেকে কেবল এটুকুই আবশ্যিকভাবে আসে: তিনি ছিলেন এক নারী, যিনি ইয়ামানের নগরগুলো শাসন করতেন, তাঁর ছিল বিশাল রাজত্ব আর বিরাট সিংহাসন, আর তিনি ছিলেন কাফির জাতির এক কাফির নারী। বাগাভী কোনো সনদ ছাড়াই আরও বলেন, এক দুশ্চরিত্র রাজার বিরুদ্ধে কৌশল খাটিয়ে তিনি কীভাবে ক্ষমতায় এলেন। সে কাহিনি এখানে বাদ রাখা হলো। কোনো কোনো মুফাসসির এখানে জিন নিয়ে যে বিতর্ক জুড়ে দেন, সেটিও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everything a Monarch Needed",
+          "bn": "রাজার যা যা লাগে"
+        },
+        "p": [
+          {
+            "en": "Wa-utiyat min kulli shay': she has been given of everything. None of the commentators read for this verse takes it to mean everything without exception. At-Tabari reads it as all that a king is given in the immediate life of this world, the equipment and gear such rulers keep, and al-Hasan, in at-Tabari, says every matter of this world. Ibn Kathir says the worldly goods an established king needs, al-Baghawi the gear and provisions kings require, and as-Sa'di lists wealth, weapons, troops, fortresses and citadels.",
+            "bn": "ওয়া উতিয়াত মিন কুল্লি শাই: তাঁকে সব কিছু থেকেই দেওয়া হয়েছে। এ আয়াতের যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এর অর্থ করে না ব্যতিক্রমহীন সব কিছু। তাবারীর মতে, দুনিয়ার এই জীবনে একজন রাজাকে যা যা দেওয়া হয়, রাজাদের কাছে যে সাজসরঞ্জাম আর উপকরণ থাকে, সেসব। তাবারীর উদ্ধৃতিতে হাসান বলেন, দুনিয়ার সব বিষয়। ইবন কাসীর বলেন, প্রতিষ্ঠিত রাজার যা দরকার, দুনিয়ার এমন সব সামগ্রী। বাগাভী বলেন, রাজাদের প্রয়োজনীয় সরঞ্জাম ও রসদ। আর সা'দী তালিকা দেন: ধনসম্পদ, অস্ত্র, সৈন্য, দুর্গ ও কেল্লা।"
+          },
+          {
+            "en": "Al-Qurtubi calls the phrase mubalagha, an emphatic way of saying she had what a kingdom needs, and records a second reading: she was given something of everything that existed in her time, the word 'something' left unsaid because the context points to it. Ma'arif al-Qur'an draws the plain consequence. Things not yet invented were not hers, and their absence does not conflict with the verse. 'Everything' here is the full equipment of a ruler of her age, no more.",
+            "bn": "কুরতুবী বাক্যটিকে বলেন মুবালাগা, অর্থাৎ জোর দিয়ে বলা: রাজত্বের যা কিছু দরকার, সবই তাঁর ছিল। তিনি আরেকটি ব্যাখ্যাও আনেন। তাঁর যুগে যা যা ছিল, তার প্রত্যেকটি থেকে কিছু না কিছু তাঁকে দেওয়া হয়েছিল। বাক্যে 'কিছু' শব্দটি বলা হয়নি, কারণ প্রসঙ্গ থেকেই তা বোঝা যায়। মাআরিফুল কুরআন এর সহজ ফলটা টানে। যা তখনো আবিষ্কার হয়নি, তা তাঁর কাছে ছিল না, আর তা না থাকা আয়াতের সঙ্গে সাংঘর্ষিক নয়। এখানে 'সব কিছু' মানে সেই যুগের একজন শাসকের পূর্ণ সাজসরঞ্জাম, এর বেশি নয়।"
+          },
+          {
+            "en": "The early reports also try to count her power. In Ibn Kathir, Ibn Abi Hatim relays from Ibn Abbas that she had a thousand commanders, each over a hundred thousand fighters, and al-A'mash relays from Mujahid twelve thousand commanders, each over a hundred thousand. Qatada, through 'Abd ar-Razzaq, gives a smaller court: she came from a royal house, her counsellors were 312 men, each over ten thousand, and her land was Ma'rib, three miles from San'a. Ibn Kathir judges Qatada's report the nearest, though even that, he adds, is a lot for the kingdom of Yemen.",
+            "bn": "প্রাচীন বর্ণনাগুলো তাঁর শক্তি গুনেও দেখতে চায়। ইবন কাসীরে আছে, ইবন আবী হাতিম ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: তাঁর ছিল এক হাজার সেনাপতি, প্রত্যেকের অধীনে এক লাখ যোদ্ধা। আ'মাশ মুজাহিদ থেকে বর্ণনা করেন ১২ হাজার সেনাপতির কথা, প্রত্যেকের অধীনে এক লাখ। আব্দুর রাযযাকের সূত্রে কাতাদা ছোট এক দরবারের ছবি দেন। তিনি ছিলেন রাজবংশের মেয়ে, তাঁর পরামর্শদাতা ছিল ৩১২ জন, প্রত্যেকের অধীনে ১০ হাজার মানুষ, আর তাঁর দেশ ছিল মা'রিব, সানআ থেকে ৩ মাইল দূরে। ইবন কাসীর কাতাদার বর্ণনাকেই সবচেয়ে কাছাকাছি মনে করেন, যদিও তাঁর মতে ইয়ামানের রাজত্বের জন্য এটাও অনেক বেশি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, describing her journey to Sulayman (AS) under 27:38, is blunter about the largest figure. It says the huge number given for her army comes from Israelite traditions and is highly exaggerated on the face of it, and it relays al-Alusi's view that the report giving such a number seems to be a lie. The plain point survives the arithmetic: she ruled a real kingdom with real counsellors, and in 27:32 she turns to them for advice.",
+            "bn": "সুলাইমান (আঃ)-এর কাছে রানির যাত্রার আলোচনায়, ২৭:৩৮ আয়াতের অধীনে, মাআরিফুল কুরআন সবচেয়ে বড় সংখ্যাটি নিয়ে আরও স্পষ্ট। সেখানে বলা আছে, তাঁর বাহিনীর বিশাল সংখ্যাটি ইসরাঈলী বর্ণনা থেকে নেওয়া, আর দেখামাত্রই বোঝা যায় তা অনেক বাড়িয়ে বলা। আলূসীর মতও সেখানে আছে: এত বড় সংখ্যার বর্ণনাটি মিথ্যা বলেই মনে হয়। হিসাব বাদ দিলেও মূল কথাটা টিকে থাকে। তিনি সত্যিকারের এক রাজ্য শাসন করতেন, তাঁর সত্যিকারের পরামর্শদাতা ছিল, আর ২৭:৩২ আয়াতে তিনি তাদের কাছেই পরামর্শ চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Great in Worth, Not Breadth",
+          "bn": "আকারে নয়, মর্যাদায় বিরাট"
+        },
+        "p": [
+          {
+            "en": "Wa-laha 'arshun 'azim: and she has a great throne. At-Tabari glosses 'arsh as kursi, a seat, and is exact about the adjective: great here means great in its worth and the weight of its standing, not in size and breadth. Al-Qurtubi spreads the greatness over both, great in its form and in the rank of rule it carried, and as-Sa'di draws a lesson: great thrones point to a great kingdom, strong authority and many men of counsel.",
+            "bn": "ওয়া লাহা আরশুন আজীম: আর তাঁর আছে বিরাট সিংহাসন। তাবারী আরশের অর্থ করেন কুরসি, অর্থাৎ আসন। বিশেষণটি নিয়ে তিনি খুব নির্দিষ্ট: এখানে বিরাট মানে মূল্যে আর মর্যাদার ভারে বিরাট, আকারে বা প্রশস্ততায় নয়। কুরতুবী বিরাটত্বকে দুই দিকেই ছড়িয়ে দেন। গড়নেও বিরাট, যে রাজক্ষমতা তা বহন করত তার মর্যাদাতেও। আর সা'দী এ থেকে শিক্ষা টানেন: বিরাট সিংহাসন বোঝায় বিশাল রাজত্ব, শক্ত শাসন আর বহু পরামর্শদাতা।"
+          },
+          {
+            "en": "Some said 'arsh here means her rule, al-Qurtubi notes, but he calls the first meaning sounder, citing Sulayman's later words, which of you will bring me her throne? (27:38). The reports paint the seat in gold and jewels. At-Tabari relays from Ibn Abbas a noble couch of fine workmanship, made of gold, its legs of jewels and pearls. Ibn Kathir describes gold, gems and pearls; al-Baghawi adds red rubies, green chrysolite and seven chambers, each behind a locked door.",
+            "bn": "কুরতুবী জানান, কেউ কেউ বলেছেন এখানে আরশ মানে রাজত্ব। তবে প্রথম অর্থটিকেই তিনি বেশি সঠিক বলেন, আর দলিল হিসেবে আনেন সুলাইমান (আঃ)-এর পরের কথা: তোমাদের মধ্যে কে তার সিংহাসন আমার কাছে নিয়ে আসবে? (২৭:৩৮)। বর্ণনাগুলো আসনটিকে আঁকে সোনা আর রত্নে। তাবারী ইবন আব্বাস (রাঃ) থেকে উদ্ধৃত করেন: সুন্দর কারুকাজের এক অভিজাত পালঙ্ক, সোনার তৈরি, পায়াগুলো রত্ন ও মুক্তার। ইবন কাসীর বলেন সোনা, নানা রত্ন আর মুক্তার কথা। বাগাভী যোগ করেন লাল ইয়াকুত, সবুজ যবরজদ আর সাতটি কক্ষ, প্রতিটির দরজায় তালা।"
+          },
+          {
+            "en": "On its size the reports cannot agree, even when they cite the same man. Al-Qurtubi gives from Ibn Abbas eighty cubits by forty, and thirty high, and Ma'arif al-Qur'an relays the same; al-Baghawi gives from him thirty each way; Muqatil makes it eighty each way. Such figures settle nothing. Az-Zamakhshari, in al-Qurtubi, supplies the proportion: her throne is called great beside the thrones of kings like her, and Allah's Throne beside the heavens and the earth (27:26).",
+            "bn": "আকার নিয়ে বর্ণনাগুলো একমত হতে পারে না, একই ব্যক্তির নামে বলা হলেও। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন: দৈর্ঘ্যে আশি হাত, প্রস্থে চল্লিশ, উচ্চতায় ত্রিশ। মাআরিফুল কুরআনও একই মাপ উদ্ধৃত করে। বাগাভী তাঁর থেকেই আনেন সব দিকে ত্রিশ হাত। মুকাতিলের মতে সব দিকেই আশি। এমন সংখ্যা কোনো কিছুর মীমাংসা করে না। কুরতুবীর উদ্ধৃতিতে যামাখশারী অনুপাতটা ঠিক করে দেন: রানির সিংহাসন বিরাট তাঁর মতো রাজাদের সিংহাসনের তুলনায়, আর আল্লাহর আরশ বিরাট আসমান ও জমিনের তুলনায় (২৭:২৬)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Saying About Khosrau's Daughter",
+          "bn": "কিসরার কন্যা প্রসঙ্গে এক বাণী"
+        },
+        "p": [
+          {
+            "en": "Three commentators bring a hadith to this verse. Al-Qurtubi and Ma'arif al-Qur'an cite it from al-Bukhari as narrated by Ibn Abbas; al-Baghawi gives it with his own chain through al-Bukhari, from al-Hasan from Abu Bakra. The entry in Sahih al-Bukhari (4425) is narrated by Abu Bakra, as al-Baghawi has it. It opens with Abu Bakra's note that these words later benefited him, then reads: 'When Allah's Messenger (ﷺ) was informed that the Persians had crowned the daughter of Khosrau as their ruler, he said, \"Such people as ruled by a lady will never be successful.\"'",
+            "bn": "তিনজন মুফাসসির এ আয়াতের আলোচনায় একটি হাদীস আনেন। কুরতুবী ও মাআরিফুল কুরআন বুখারী থেকে তা উদ্ধৃত করেন ইবন আব্বাস (রাঃ)-এর বর্ণনা বলে। বাগাভী নিজের সনদে বুখারীর মাধ্যমে হাদীসটি আনেন, হাসান থেকে, তিনি আবু বাকরা (রাঃ) থেকে। সহীহ বুখারীতে (৪৪২৫) হাদীসটির বর্ণনাকারী আবু বাকরা (রাঃ), যেমনটি বাগাভী বলেছেন। শুরুতে আবু বাকরা (রাঃ) জানান, এই কথাটি পরে তাঁর উপকারে এসেছিল। তারপর আছে: রাসূলুল্লাহ ﷺ-এর কাছে যখন খবর পৌঁছাল যে পারস্যবাসী কিসরার কন্যাকে তাদের শাসক বানিয়েছে, তিনি বললেন, 'যে জাতি নিজেদের কর্তৃত্ব এক নারীর হাতে দেয়, তারা কখনো সফল হবে না' (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The saying was not spoken about this verse or about the queen of Saba'; it answers one report, about the Persians and Khosrau's daughter. Ma'arif al-Qur'an, after citing it, makes a point about the queen herself: her reign over Saba' does not make a religious ruling, unless it were proven that Sulayman (AS) married her and then kept her as queen, and no authentic narration fit to ground a law proves that. Al-Qurtubi and Ma'arif then record what jurists said about women and high office; that is a question of law with its own books, and this reflection leaves it there.",
+            "bn": "বাণীটি এ আয়াত বা সাবার রানি সম্পর্কে বলা হয়নি। এটি একটি নির্দিষ্ট খবরের জবাব, পারস্যবাসী আর কিসরার কন্যার খবর। হাদীসটি উদ্ধৃত করার পর মাআরিফুল কুরআন রানি সম্পর্কে আলাদা একটি কথা বলে। সাবায় তাঁর রাজত্ব থেকে শরীয়তের কোনো বিধান দাঁড়ায় না, যদি না প্রমাণিত হয় যে সুলাইমান (আঃ) তাঁকে বিয়ে করে রানি হিসেবে বহাল রেখেছিলেন। আর বিধানের ভিত্তি হওয়ার মতো কোনো সহীহ বর্ণনায় তা প্রমাণিত নয়। এরপর কুরতুবী ও মাআরিফুল কুরআন নারী ও উচ্চ পদ নিয়ে ফকীহদের আলোচনা তুলে ধরেন। সেটি ফিকহের প্রশ্ন, তার আলাদা গ্রন্থ আছে। এই আলোচনা সেদিকে যাবে না।"
+          },
+          {
+            "en": "The boundaries need saying plainly. The verse describes, as the hoopoe saw it, a woman who ruled a wealthy unbelieving people; the fault the bird names, in the next verse, is their worship of the sun, and the story ends with her own submission to Allah (27:44). The verse licenses nothing against women or against any community living today, and neither it nor the hadith brought beside it is a comment on any present-day state, government or ruler.",
+            "bn": "সীমারেখাটা সোজাসুজি বলা দরকার। হুদহুদ যেমন দেখেছে, আয়াতটি তেমনই বর্ণনা দেয়: এক নারী, যিনি এক ধনী কাফির জাতিকে শাসন করতেন। পাখি যে দোষের কথা বলে, তা আসে পরের আয়াতে: তাদের সূর্যপূজা। আর কাহিনি শেষ হয় আল্লাহর কাছে রানির নিজের আত্মসমর্পণে (২৭:৪৪)। নারীদের বিরুদ্ধে বা আজকের কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আয়াতটি বা তার পাশে আনা হাদীসটি আজকের কোনো রাষ্ট্র, সরকার বা শাসক সম্পর্কে কোনো মন্তব্যও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Thing at Its True Size",
+          "bn": "যার যা মাপ, তা-ই"
+        },
+        "p": [
+          {
+            "en": "The phrase min kulli shay' has been heard before in this surah: in 27:16 Sulayman (AS) says, wa-utina min kulli shay', and we have been given of everything. None of the commentators read for this verse links the two; the echo is the text's own. The king who said it of himself now hears it said of a queen he never knew. Both gifts were real, and neither was the whole of what Allah gives.",
+            "bn": "মিন কুল্লি শাই কথাটি এই সূরায় আগেও এসেছে। ২৭:১৬ আয়াতে সুলাইমান (আঃ) বলেন, ওয়া উতীনা মিন কুল্লি শাই: আমাদের সব কিছু থেকে দেওয়া হয়েছে। এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটি দুটিকে মেলায়নি। এই প্রতিধ্বনি কুরআনের নিজের। যে রাজা নিজের সম্পর্কে কথাটি বলেছিলেন, এখন তিনিই শোনেন অচেনা এক রানি সম্পর্কে একই কথা। দুজনের পাওয়াই সত্য, কিন্তু কোনোটিই আল্লাহর দানের সবটুকু নয়।"
+          },
+          {
+            "en": "The bird also kept an order worth keeping. It named what was truly there, power, wealth and a great throne, before it named the fault, and the fair account made the judgement that followed easier to trust. Then, three verses on, it set every throne beside the one that matters most: a queen's throne can be great, and still be small before the Lord of the Great Throne.",
+            "bn": "পাখিটি একটি ক্রমও মেনে চলেছে, যা মেনে চলার মতো। দোষের কথা বলার আগে সে বলেছে যা সত্যিই সেখানে ছিল: ক্ষমতা, সম্পদ, বিরাট সিংহাসন। ন্যায্য বর্ণনা আগে আসায় পরের রায়টাও বিশ্বাস করা সহজ হয়েছে। তারপর তিনটি আয়াত পরে সে প্রতিটি সিংহাসনকে রেখেছে সবচেয়ে বড় আরশের পাশে। রানির সিংহাসন বিরাট হতে পারে, তবু মহান আরশের রবের সামনে তা ছোট।"
+          }
+        ]
+      }
+    ]
+  },
   "27:24": {
     "sections": [
       {
