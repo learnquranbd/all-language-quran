@@ -5319,6 +5319,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "Their Verdict, Then His Question",
+          "bn": "তাদের রায়, তারপর তাঁর প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse is a reply, so it needs the line it answers. 10:75 sends Musa and Harun (AS) to Pharaoh and his chiefs with Our signs. 10:76 gives their verdict the moment the truth reached them: inna hadha la-sihrun mubin, this is obvious magic. Ibn Kathir reads that sentence as said as though on oath, by men who knew it was a lie, and cites 27:14, where the same people denied the signs though their own souls were certain of them. 10:77 is what Musa said back.",
+            "bn": "আয়াতটা আসলে জবাব, তাই কীসের জবাব সেটা আগে জানা দরকার। ১০:৭৫ আয়াতে মূসা ও হারূন (আঃ)-কে আমার নিদর্শনসহ পাঠানো হয় ফেরাউন ও তার প্রধানদের কাছে। ১০:৭৬ আয়াতে সত্য পৌঁছামাত্র তাদের রায়: ইন্না হাযা লাসিহরুম মুবীন, এ তো স্পষ্ট যাদু। ইবন কাসীরের মতে কথাটা তারা বলেছিল যেন কসম খেয়ে, অথচ ভালো করেই জানত এটা মিথ্যা। সঙ্গে তিনি উল্লেখ করেন ২৭:১৪ আয়াত, যেখানে এই লোকেরাই নিদর্শনগুলো অস্বীকার করেছিল, যদিও তাদের অন্তর সেগুলোর ব্যাপারে নিশ্চিত ছিল। ১০:৭৭ আয়াত মূসার পাল্টা কথা।"
+          },
+          {
+            "en": "As-Sa'di names the tone at once: Musa spoke rebuking them for rejecting the truth, a truth, he adds, that none rejects but the most unjust of people. The reply is brief. In 10:78 the chiefs answer him with their fathers' ways, and in 10:79 Pharaoh sends for every learned magician. None of the seven commentaries consulted for this verse reports an occasion of revelation, so its placement is the context: a short exchange standing between a charge of magic and a summons of magicians.",
+            "bn": "মূসার কণ্ঠস্বর কেমন ছিল, সা'দী শুরুতেই তা বলে দেন: তিনি সত্য প্রত্যাখ্যানের জন্য তাদের ভর্ৎসনা করছিলেন। সঙ্গে যোগ করেন, এমন সত্য সবচেয়ে বড় জালিম ছাড়া আর কেউ ফিরিয়ে দেয় না। জবাবটা ছোট। ১০:৭৮ আয়াতে প্রধানেরা বাপদাদার রীতির দোহাই দিয়ে উত্তর দেয়, আর ১০:৭৯ আয়াতে ফেরাউন ডেকে পাঠায় প্রত্যেক পারদর্শী যাদুকরকে। এ আয়াতের জন্য যে সাতটি তাফসীর দেখা হয়েছে, তার একটিও কোনো শানে নুযূল জানায় না। তাই আয়াতের অবস্থানই তার প্রেক্ষাপট: যাদুর অভিযোগ আর যাদুকর তলবের মাঝখানে ছোট্ট এক কথোপকথন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eleven Words, Three Tones",
+          "bn": "এগারো শব্দ, তিন রকম সুর"
+        },
+        "p": [
+          {
+            "en": "The verse runs to 11 Arabic words, with 1 pause mark printed in the line and not counted among them. Musa's speech moves in three steps. A question about their saying: a-taquluna li-l-haqqi lamma ja'akum, do you say, of the truth, when it has come to you? A second question: a-sihrun hadha, is this magic? Then a statement of rule: wa la yuflihu as-sahirun, and magicians do not succeed. Both questions open with the hamza of asking, and neither is asking for information.",
+            "bn": "আয়াতটি ১১টি আরবি শব্দের। লাইনে ১টি বিরতিচিহ্ন ছাপা আছে, সেটা গোনায় ধরা হয়নি। মূসার কথা এগোয় তিনটি ধাপে। প্রথমে তাদের কথা নিয়ে প্রশ্ন: আতাকূলূনা লিলহাক্কি লাম্মা জাআকুম, সত্য যখন তোমাদের কাছে এসে গেছে, তখন তাকে তোমরা এ কথা বলছ? তারপর আরেক প্রশ্ন: আসিহরুন হাযা, এটা কি যাদু? শেষে এক নিয়মের ঘোষণা: ওয়া লা ইউফলিহুস সাহিরূন, যাদুকররা সফল হয় না। দুই প্রশ্নই শুরু হয়েছে প্রশ্নবোধক হামযা দিয়ে, অথচ কোনোটাই কিছু জানতে চাইছে না।"
+          },
+          {
+            "en": "The commentators give the opening question different colours. Ibn Kathir says Musa spoke munkiran 'alayhim, disapproving of them. As-Sa'di says muwabbikhan, rebuking. Al-Muyassar says muta'ajjiban min qawlihim, astonished at what they had said. The three words do not compete. Disapproval judges the claim, rebuke addresses the people who made it, and astonishment registers how far the claim stood from what was in front of them. A question can carry all three at once, which a flat counter-charge could not.",
+            "bn": "শুরুর প্রশ্নটার রং তাফসীরকারেরা একেকজন একেকভাবে দেখেন। ইবন কাসীর বলেন, মূসা কথাটা বলেছিলেন মুনকিরান আলাইহিম, তাদের কথায় আপত্তি জানিয়ে। সা'দী বলেন মুওয়াব্বিখান, ভর্ৎসনা করে। মুয়াসসার বলে মুতাআজ্জিবান মিন কাওলিহিম, তাদের কথায় বিস্মিত হয়ে। শব্দ তিনটি পরস্পরবিরোধী নয়। আপত্তি দাবিটাকে বিচার করে, ভর্ৎসনা দাবিদারদের দিকে তাকায়, আর বিস্ময় ধরিয়ে দেয় চোখের সামনের জিনিস থেকে দাবিটা কত দূরে। একটা প্রশ্নের ভেতরে তিনটিই একসঙ্গে ধরে, পাল্টা অভিযোগে যা ধরে না।"
+          },
+          {
+            "en": "Li-l-haqqi: of the truth. At-Tabari adds min 'indi Allah, from Allah, and later names what it was: the signs Musa had brought them from Allah as proof that he was truthful. As-Sa'di and al-Muyassar supply what the verb a-taquluna leaves unsaid, the words of 10:76 themselves: do you say that it is obvious magic? Lamma ja'akum, when it has come to you, fixes the moment. The charge was not made against a rumour heard at second hand. It was made face to face with the thing itself.",
+            "bn": "লিলহাক্কি: সত্য সম্পর্কে। তাবারী যোগ করেন মিন ইনদিল্লাহ, আল্লাহর কাছ থেকে আসা। পরে বলে দেন সেটা কী: মূসা নিজের সত্যতার প্রমাণ হিসেবে আল্লাহর কাছ থেকে যে নিদর্শনগুলো এনেছিলেন। আতাকূলূনা ক্রিয়ার পরে যে কথাটা উহ্য, সা'দী আর মুয়াসসার তা পূরণ করে দেন ১০:৭৬ আয়াতের কথা দিয়েই: তোমরা কি বলছ, এটা স্পষ্ট যাদু? লাম্মা জাআকুম, যখন তা তোমাদের কাছে এসে গেছে, এই শব্দ দুটি সময়টা বেঁধে দেয়। অভিযোগটা শোনা কথার বিরুদ্ধে ওঠেনি। উঠেছিল জিনিসটা চোখের সামনে রেখেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Words Are 'Is This Magic'",
+          "bn": "‘এটা কি যাদু’ কার কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports a real difference among the grammarians over whose words a-sihrun hadha are. Some Basrans held the hamza to be quotation: they had said is this magic?, and Musa repeats it, do you say, is this magic? Al-Qurtubi gives that view from al-Akhfash, and says it is reported from al-Hasan. A grammarian of Kufa held that they said hadha sihr, without the question, as their words mostly come; if the hamza is theirs, he says, it is asked knowing the answer, as a man says of a prize, is this real?, or in wonder: magic? how great!",
+            "bn": "আসিহরুন হাযা কথাটা কার, এ নিয়ে ব্যাকরণবিদদের মধ্যে সত্যিকারের মতভেদ ছিল, তাবারী তা জানান। বসরার কিছু ব্যাকরণবিদের মতে হামযাটা উদ্ধৃতি। তারাই বলেছিল, এটা কি যাদু? মূসা সেটাই ফিরিয়ে বলছেন: তোমরা কি বলছ, এটা কি যাদু? কুরতুবী এই মত আনেন আখফাশের নামে, আর জানান হাসান থেকেও এমন বর্ণিত। কুফার এক ব্যাকরণবিদের মতে তারা বলেছিল হাযা সিহর, প্রশ্ন ছাড়া, কারণ তাদের কথা বেশির ভাগ জায়গায় এভাবেই এসেছে। হামযা যদি তাদেরই হয়, তবে প্রশ্নটা উত্তর জেনেই করা। যেমন পুরস্কার হাতে পেয়ে কেউ বলে, এটা কি সত্যি? কিংবা বিস্ময়ে: যাদু নাকি? কী বিরাট!"
+          },
+          {
+            "en": "At-Tabari prefers a third reading, and al-Baghawi states it as the sense. The object of a-taquluna is dropped, the word sihr, because the next question shows it: do you say of the truth, magic? Is this magic? Musa's second question carries the word his first one left out. At-Tabari supports the ellipsis with a line of Dhu r-Rumma and with 17:7, where We sent them is understood before so that they might disgrace your faces. Al-Qurtubi gives the same reading first, under the words it is said: two rebukes, with their word dropped.",
+            "bn": "তাবারী পছন্দ করেন তৃতীয় এক ব্যাখ্যা, আর বাগাভী অর্থ হিসেবে সেটাই বলেন। আতাকূলূনা ক্রিয়ার কর্ম, অর্থাৎ সিহর শব্দটা, বাদ পড়েছে, কারণ পরের প্রশ্নই তা দেখিয়ে দেয়: সত্যকে তোমরা যাদু বলছ? এটা কি যাদু? প্রথম প্রশ্নে যে শব্দ বাদ গেছে, মূসার দ্বিতীয় প্রশ্ন সেটাই বহন করে। এমন উহ্যতার পক্ষে তাবারী আনেন কবি যুর-রুম্মার একটি চরণ, আর ১৭:৭ আয়াত, যেখানে ‘যাতে তারা তোমাদের মুখ মলিন করে’ কথাটার আগে ‘আমি তাদের পাঠালাম’ উহ্য রয়েছে। কুরতুবীও ‘বলা হয়’ বলে এই ব্যাখ্যাই আগে আনেন: দুটি ভর্ৎসনা, আর মাঝখানে তাদের কথাটা বাদ পড়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inspect What It Holds",
+          "bn": "ভেতরে কী আছে, যাচাই করুন"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar and as-Sa'di both hear in a-sihrun hadha an invitation as well as a reproach. Al-Muyassar paraphrases Musa: look at the description of what has come to you and what it contains, and you will find it the truth. As-Sa'di's wording is nearly the same, and he adds that by that alone, simply by looking, a person becomes certain it is the truth. On this reading the question does not ask the chiefs to take Musa's word for anything. It asks them to inspect the very thing they had just named.",
+            "bn": "আসিহরুন হাযা কথায় মুয়াসসার আর সা'দী দুজনেই শোনেন তিরস্কারের পাশাপাশি এক আমন্ত্রণ। মুয়াসসার মূসার কথাটা খুলে বলে: তোমাদের কাছে যা এসেছে তার বৈশিষ্ট্য আর তার ভেতরের বিষয়বস্তু দেখো, দেখবে এটাই সত্য। সা'দীর ভাষাও প্রায় একই। তিনি যোগ করেন, শুধু এটুকু দেখলেই মানুষ নিশ্চিত হয়ে যায় যে এটাই সত্য। এভাবে পড়লে প্রশ্নটা প্রধানদের বলছে না যে মূসার মুখের কথায় সব মেনে নাও। বলছে, যে জিনিসের এইমাত্র তোমরা নাম দিলে, সেটাকেই খুঁটিয়ে দেখো।"
+          },
+          {
+            "en": "The test cuts against the charge. Calling something magic is a way of ending the examination before it starts; once the label is fixed, nobody need look at the thing again. Musa's reply reopens the look. He does not answer their word with a harsher word of his own. He points at what is in front of them and asks them to describe it honestly. A truth that has come to you, as the verse puts it, can afford to be inspected, and the question assumes that it will survive the inspection.",
+            "bn": "এই পরীক্ষা অভিযোগটাকেই উল্টে দেয়। কোনো কিছুকে যাদু বলে দেওয়া মানে যাচাই শুরুর আগেই তা শেষ করে দেওয়া। তকমা একবার লেগে গেলে জিনিসটার দিকে আর তাকানোর দরকার পড়ে না। মূসার জবাব সেই তাকানোর দরজা আবার খুলে দেয়। তাদের শব্দের জবাবে তিনি আরও কড়া শব্দ বলেননি। চোখের সামনে যা আছে সেদিকে ইশারা করে বলেছেন, সৎভাবে বলো তো এটা কী। আয়াতের ভাষায় যে সত্য তোমাদের কাছে এসে গেছে, তাকে খুঁটিয়ে দেখতে দিতে তার কোনো ভয় নেই। প্রশ্নটা ধরেই নেয়, যাচাইয়ের পরেও সে টিকে থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rule Spoken Before the Contest",
+          "bn": "মোকাবিলার আগেই ঘোষিত নিয়ম"
+        },
+        "p": [
+          {
+            "en": "Wa la yuflihu as-sahirun: and magicians do not succeed. The verb is from the root f-l-h, the root of falah. At-Tabari glosses it with two verbs, la yanjahuna wa la yabqun: they do not prosper and they do not last. Al-Muyassar and as-Sa'di set the denial across both worlds, la fi d-dunya wa la fi l-akhirah, neither in this world nor in the next. Al-Qurtubi widens the subject beyond a profession: whoever brings magic does not succeed. The clause, on every reading, is about outcome, not about skill.",
+            "bn": "ওয়া লা ইউফলিহুস সাহিরূন: যাদুকররা সফল হয় না। ক্রিয়াটি এসেছে ফ-ল-হ ধাতু থেকে, ফালাহ শব্দেরও এটাই ধাতু। তাবারী এর ব্যাখ্যা দেন দুটি ক্রিয়ায়, লা ইয়ানজাহূনা ওয়া লা ইয়াবকূন: তারা কৃতকার্য হয় না, টিকেও থাকে না। মুয়াসসার আর সা'দী এই না-কে ছড়িয়ে দেন দুই জগতে, লা ফিদ দুনইয়া ওয়া লা ফিল আখিরাহ, দুনিয়াতেও না, আখিরাতেও না। কুরতুবী কর্তাকে পেশার গণ্ডি ছাড়িয়ে নেন: যে-ই যাদু নিয়ে আসে, সে সফল হয় না। যেভাবেই পড়া হোক, বাক্যটা দক্ষতার কথা বলছে না, বলছে পরিণতির কথা।"
+          },
+          {
+            "en": "Notice where the rule is spoken. Pharaoh has not yet sent for his magicians; that order comes two verses later, in 10:79, and the throwing only in 10:80 and 10:81. Musa states the outcome while the other side still holds the floor, with the court, the crowd and the magicians all still to come. The plural as-sahirun names a class, not a team. He is not forecasting one afternoon so much as stating what magic is, and leaving the afternoon to prove it.",
+            "bn": "নিয়মটা কোথায় বলা হলো, খেয়াল করুন। ফেরাউন তখনো যাদুকরদের ডেকে পাঠায়নি। সেই হুকুম আসে দুই আয়াত পরে, ১০:৭৯ আয়াতে, আর নিক্ষেপের পালা আসে কেবল ১০:৮০ ও ১০:৮১ আয়াতে। ময়দান তখনো প্রতিপক্ষের দখলে। দরবার, জনতা, যাদুকর সবই আসা বাকি। এর মধ্যেই মূসা পরিণতি জানিয়ে দেন। আস-সাহিরূন বহুবচন, এটা একটা শ্রেণির নাম, কোনো দলের নাম নয়। তিনি এক বিকেলের ভবিষ্যদ্বাণী করছেন না, বরং বলছেন যাদু জিনিসটা আসলে কী। প্রমাণের ভার ছেড়ে দিচ্ছেন সেই বিকেলের উপর।"
+          },
+          {
+            "en": "As-Sa'di draws the consequence. Look, he has Musa tell them, to whom the outcome will belong, whose is the success, and at whose hands the victory comes. Then he steps outside the scene: they came to know afterwards, and it became plain to everyone, that it was Musa (AS) who succeeded and won the triumph of this world and the next. The surah does not leave the rule hanging either. By 10:90 the man who had summoned the magicians is himself overtaken by the sea.",
+            "bn": "সা'দী এর ফল টেনে আনেন। তাঁর ভাষায় মূসা তাদের বলছেন: দেখো, শেষ পরিণতি কার, সফলতা কার, আর বিজয় আসে কার হাত ধরে। তারপর তিনি দৃশ্যের বাইরে এসে বলেন: পরে তারা জেনে গিয়েছিল, আর সবার কাছেই স্পষ্ট হয়ে গিয়েছিল যে সফল হয়েছিলেন মূসা (আঃ), দুনিয়া ও আখিরাতের বিজয় তিনিই পেয়েছিলেন। সূরাটিও নিয়মটাকে ঝুলিয়ে রাখে না। ১০:৯০ আয়াতে পৌঁছে দেখা যায়, যে লোক যাদুকরদের ডেকে এনেছিল, সাগর তাকেই গ্রাস করে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Charge Heard Again",
+          "bn": "একই অভিযোগ, আবারও"
+        },
+        "p": [
+          {
+            "en": "The phrase li-l-haqqi lamma ja'a is not confined to Egypt. 46:7 has it almost word for word: when Our verses are recited to them as clear evidences, those who disbelieve say of the truth when it has come to them, this is obvious magic. 34:43 closes with the same sentence, after two other charges: that the reciter only wants to turn them from what their fathers worshipped, and that the recitation is an invented lie. 43:30 is shorter still: when the truth came to them, they said, this is magic.",
+            "bn": "লিলহাক্কি লাম্মা জাআ কথাটা মিসরেই আটকে থাকেনি। ৪৬:৭ আয়াতে প্রায় হুবহু একই কথা: তাদের সামনে যখন আমার সুস্পষ্ট আয়াত তিলাওয়াত করা হয়, কাফিররা তাদের কাছে আসা সত্য সম্পর্কে বলে, এ তো স্পষ্ট যাদু। ৩৪:৪৩ আয়াতও শেষ হয় এই বাক্যেই, তবে তার আগে আরও দুটি অভিযোগ আসে। এক, যে লোক তিলাওয়াত করছে সে তাদের বাপদাদার উপাস্য থেকে ফিরিয়ে নিতে চায়। দুই, এই তিলাওয়াত বানানো মিথ্যা। ৪৩:৩০ আয়াত আরও ছোট: তাদের কাছে যখন সত্য এল, তারা বলল, এ তো যাদু।"
+          },
+          {
+            "en": "In those verses the truth called magic is the recited Qur'an itself, and those who call it so are its own hearers. Read beside them, Musa's question becomes an answer to them as well: do you say this of the truth, now that it has come to you? The same reply serves every time the charge returns. Look at what has come, and ask honestly whether the word you have chosen for it fits.",
+            "bn": "ওই আয়াতগুলোতে যে সত্যকে যাদু বলা হচ্ছে, তা তিলাওয়াত করা কুরআন নিজেই, আর যারা যাদু বলছে তারা তার শ্রোতারাই। পাশাপাশি রেখে পড়লে মূসার প্রশ্ন তাদেরও জবাব হয়ে দাঁড়ায়: সত্য যখন তোমাদের কাছে এসেই গেছে, তখনও তাকে এ কথা বলছ? অভিযোগটা যতবার ফিরে আসে, জবাব একটাই। যা এসেছে তার দিকে তাকাও, আর সৎভাবে নিজেকে জিজ্ঞেস করো, যে নামটা তুমি তাকে দিয়েছ, তা কি আদৌ খাটে?"
+          },
+          {
+            "en": "The rule has its own echo. In 20:69 Musa is told to throw what is in his right hand, and the verse ends wa la yuflihu as-sahiru haythu ata: the magician will not succeed wherever he comes. A few verses earlier, in 20:64, the magicians, conferring among themselves, had given their own definition: he has succeeded today who overcomes. Two meanings of falah meet there, winning the day and lasting beyond it. Within this surah, 10:69 says that those who invent a lie against Allah will not succeed, and 10:17 has already said it of the guilty.",
+            "bn": "নিয়মটারও প্রতিধ্বনি আছে। ২০:৬৯ আয়াতে মূসাকে বলা হয় ডান হাতের জিনিসটা নিক্ষেপ করতে, আর আয়াত শেষ হয় ওয়া লা ইউফলিহুস সাহিরু হাইসু আতা দিয়ে: যাদুকর যেখান থেকেই আসুক, সফল হবে না। কয়েক আয়াত আগে, ২০:৬৪ আয়াতে, যাদুকররা নিজেদের মধ্যে শলাপরামর্শ করে সফলতার নিজস্ব সংজ্ঞা দিয়েছিল: আজ যে বিজয়ী হবে, সে-ই সফল। ফালাহর দুই অর্থ সেখানে মুখোমুখি, এক দিনের জয় আর দিন পেরিয়েও টিকে থাকা। এই সূরাতেই ১০:৬৯ আয়াত বলে, যারা আল্লাহর নামে মিথ্যা রচনা করে তারা সফল হবে না, আর ১০:১৭ আয়াত অপরাধীদের ব্যাপারে আগেই একই কথা বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Narrated, Nothing Licensed",
+          "bn": "বর্ণনাও নেই, ছাড়পত্রও নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a saying of the Prophet ﷺ to it, and this article brings none. The verse does not depend on a narration. Its cross-references are the Qur'an's own, and its explanation rests on the grammarians whom at-Tabari and al-Qurtubi report and on the short glosses of the others. Where the sources are thin, the honest course is to say so, rather than borrow a narration about magic from elsewhere and seat it beside a verse it was never attached to.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো বাণী যুক্ত করে না, এই লেখাও করছে না। আয়াতটির তার দরকারও নেই। এর পারস্পরিক সূত্রগুলো কুরআনেরই, আর এর ব্যাখ্যা দাঁড়িয়ে আছে তাবারী ও কুরতুবীর উদ্ধৃত ব্যাকরণবিদদের মত আর বাকিদের সংক্ষিপ্ত টীকার উপর। উৎস যেখানে কম, সেখানে সৎ পথ হলো সেটা স্বীকার করা। অন্য জায়গা থেকে যাদু নিয়ে কোনো বর্ণনা ধার করে এনে এমন আয়াতের পাশে বসিয়ে দেওয়া চলে না, যার সঙ্গে তা কখনো যুক্ত ছিল না।"
+          },
+          {
+            "en": "This also needs saying plainly. The verse records what Musa (AS) said to Pharaoh and his chiefs, a ruler and a court of the past, and it describes what the text describes. It licenses nothing against any living person or group. It does not hand a reader the right to call an opponent a magician, a Pharaoh or a rejecter of truth, and it does not settle in advance any dispute in the reader's own world. Its question is better turned inward than thrown at someone else.",
+            "bn": "আরেকটা কথাও সোজাসুজি বলা দরকার। আয়াতটি জানায় মূসা (আঃ) ফেরাউন ও তার প্রধানদের কী বলেছিলেন। তারা অতীতের এক শাসক আর তার দরবার। আয়াতের বর্ণনা কেবল ততটুকুই, যতটুকু আয়াতে আছে। আজকের কোনো জীবিত মানুষ বা গোষ্ঠীর বিরুদ্ধে এটি কোনো অনুমতি দেয় না। প্রতিপক্ষকে যাদুকর, ফেরাউন বা সত্য প্রত্যাখ্যানকারী বলার অধিকার এ আয়াত পাঠকের হাতে তুলে দেয় না। পাঠকের নিজের জগতের কোনো বিরোধের রায়ও এটি আগেভাগে দিয়ে রাখেনি। এর প্রশ্নটা অন্যের দিকে ছোড়ার চেয়ে নিজের দিকে ফেরানোই ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Before Naming It",
+          "bn": "নাম দেওয়ার আগে তাকানো"
+        },
+        "p": [
+          {
+            "en": "The first use of the verse is for the moment a truth reaches me that I would rather not accept: a correction, a verse that cuts against a habit, a fact that spoils a story I like. The reflex is the chiefs' reflex, to find a word that ends the matter. Extremism, naivety, somebody's agenda: the vocabulary changes, the move does not. As-Sa'di's test is the remedy. Before naming the thing, look at what it says and what it contains, and let the description come from the thing, not from my discomfort.",
+            "bn": "আয়াতটির প্রথম কাজ সেই মুহূর্তে, যখন এমন কোনো সত্য আমার কাছে আসে যা মেনে নিতে মন চায় না। হতে পারে কারও শুধরে দেওয়া, কোনো আয়াত যা আমার অভ্যাসের সঙ্গে মেলে না, কিংবা এমন তথ্য যা আমার প্রিয় গল্পটা নষ্ট করে দেয়। তখন প্রথম ঝোঁকটা হয় ওই প্রধানদের মতোই: এমন একটা শব্দ খোঁজা, যা বললেই ব্যাপারটা চুকে যায়। উগ্রতা, সরলতা, কারও গোপন মতলব। শব্দ বদলায়, কৌশল বদলায় না। এর প্রতিষেধক সা'দীর সেই পরীক্ষা। নাম দেওয়ার আগে দেখুন জিনিসটা কী বলছে, তার ভেতরে কী আছে। বর্ণনাটা আসুক জিনিসটা থেকে, আমার অস্বস্তি থেকে নয়।"
+          },
+          {
+            "en": "The second use concerns what I count as success. The magicians of 20:64 defined it as overcoming on the day, and by that measure the afternoon looked theirs for a while. The verse measures it by what lasts, and at-Tabari's gloss holds both halves together: they do not prosper, and they do not remain. Whatever I build by impressing people rather than by being true stands on the magicians' side of that line, however well it is going. The question is not whether it works today. It is whether it will still stand.",
+            "bn": "দ্বিতীয় কাজ সফলতার হিসাব নিয়ে। ২০:৬৪ আয়াতের যাদুকররা সফলতা বুঝেছিল সেদিনের জয় দিয়ে, আর সেই মাপে কিছুক্ষণের জন্য বিকেলটা তাদেরই মনে হচ্ছিল। আয়াতটি সফলতা মাপে যা টিকে থাকে তা দিয়ে। তাবারীর ব্যাখ্যায় দুটো দিকই একসঙ্গে আছে: তারা কৃতকার্য হয় না, টিকেও থাকে না। সত্যের উপর না দাঁড়িয়ে শুধু মানুষকে চমকে দিয়ে আমি যা গড়ি, তা যত ভালোই চলুক, দাঁড়িয়ে আছে যাদুকরদের দিকে। প্রশ্নটা এই নয় যে আজ তা কাজ করছে কি না। প্রশ্ন হলো, কাল তা টিকে থাকবে কি না।"
+          },
+          {
+            "en": "No narrated supplication is attached to this verse, so what follows is composed from its words and offered as that, not as a Sunnah text. O Allah, when Your truth reaches me, let me look at it before I name it, and do not let me answer it with a word that spares me the trouble of seeing. Make my success the kind that lasts, and keep me from work that dazzles for a day and does not prosper. Show me the truth as truth, and give me the honesty to call it by its name.",
+            "bn": "এ আয়াতের সঙ্গে বর্ণিত কোনো দোয়া যুক্ত নেই। তাই নিচের কথাগুলো আয়াতের শব্দ থেকে বানানো দোয়া, সুন্নাহর কোনো পাঠ হিসেবে নয়। হে আল্লাহ, আপনার সত্য যখন আমার কাছে পৌঁছায়, নাম দেওয়ার আগে আমাকে তার দিকে তাকাতে দিন। এমন শব্দ দিয়ে তার জবাব দিতে দেবেন না, যা আমাকে দেখার কষ্ট থেকে রেহাই দেয়। আমার সফলতাকে টেকসই করুন, আর যে কাজ এক দিনের চমক দেখিয়ে ব্যর্থ হয়, তা থেকে আমাকে দূরে রাখুন। সত্যকে আমাকে সত্য হিসেবে দেখান, আর তাকে তার নামে ডাকার সততা দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "10:78": {
     "sections": [
       {

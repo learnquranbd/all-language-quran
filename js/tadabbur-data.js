@@ -45137,6 +45137,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe and turn back while it still counts. Faith that waits for the punishment to arrive comes too late, and everyone is repaid only for what they earned.",
     "lessonBn": "যতক্ষণ তা কাজে আসে, ততক্ষণেই ঈমান আনুন আর ফিরে আসুন। শাস্তি নেমে আসার অপেক্ষায় থাকা ঈমান দেরিতে আসে, আর প্রত্যেকে শুধু নিজের কামাইয়েরই প্রতিদান পায়।"
+  },
+  "10:77": {
+    "reflectionEn": "They had just called the truth obvious magic. Musa does not answer with a louder label of his own. He answers with a question: do you say that of the truth, now that it has reached you? Is this magic? The question sends them back to look at what stood in front of them and what it actually contained. Then comes a plain rule: magicians do not succeed. What dazzles for an afternoon does not last. The verse asks me how I meet a truth I would rather not accept. Do I weigh what it says, or reach for a word that lets me stop looking? And by what do I measure success: the applause of the day, or what remains when the day is over?",
+    "reflectionBn": "তারা এইমাত্র সত্যকে বলে দিয়েছে স্পষ্ট যাদু। মূসা (আঃ) পাল্টা আরও জোরালো কোনো তকমা ছুড়ে দেননি। জবাব দিয়েছেন একটি প্রশ্নে: সত্য যখন তোমাদের কাছে এসেই গেছে, তখনও তোমরা তাকে এ কথা বলছ? এটা কি যাদু? প্রশ্নটা তাদের ফিরিয়ে পাঠায় চোখের সামনে যা আছে তার দিকে, তার ভেতরে আসলে কী আছে তা দেখতে। তারপর এক সোজা নিয়ম: যাদুকররা সফল হয় না। এক বিকেলের চমক টেকে না। আয়াতটি আমাকে জিজ্ঞেস করে, যে সত্য মেনে নিতে মন চায় না, তার সামনে আমি কী করি? তার কথাগুলো মেপে দেখি, নাকি এমন একটা শব্দ খুঁজি যা বললে আর দেখতে হয় না? আর সফলতা মাপি কী দিয়ে: সেদিনের হাততালি দিয়ে, নাকি দিন ফুরোলে যা টিকে থাকে তা দিয়ে?",
+    "pointsEn": [
+      "When a truth I dislike reaches me, which word do I use so that I no longer have to weigh it?",
+      "What have I dismissed as nonsense, or worse, before I had looked at what it actually contained?",
+      "When I correct someone, do I ask the question that lets them look again, or only hand back a harsher label?",
+      "What would count as success for me if I measured it by what lasts rather than by who won the day?",
+      "Which truth has already come to me that I keep talking about instead of acting on?"
+    ],
+    "pointsBn": [
+      "অপছন্দের কোনো সত্য আমার কাছে এলে কোন শব্দটা বলে দিই, যাতে আর তা মেপে দেখতে না হয়?",
+      "ভেতরে আসলে কী আছে তা দেখার আগেই কোন জিনিসকে আমি বাজে কথা বা তার চেয়েও খারাপ কিছু বলে বাতিল করেছি?",
+      "কাউকে শোধরাতে গিয়ে আমি কি এমন প্রশ্ন করি যাতে সে আরেকবার তাকিয়ে দেখে, নাকি শুধু আরও কড়া একটা তকমা ফিরিয়ে দিই?",
+      "দিনের জয়-পরাজয় দিয়ে নয়, যা টিকে থাকে তা দিয়ে মাপলে আমার কাছে সফলতা কী দাঁড়াবে?",
+      "কোন সত্য ইতিমধ্যেই আমার কাছে এসে গেছে, যা নিয়ে আমি শুধু কথাই বলে যাচ্ছি, আমল করছি না?"
+    ],
+    "lessonEn": "When the truth reaches you, look at what it contains before you name it. A label can end an argument, but it cannot make falsehood last.",
+    "lessonBn": "সত্য আপনার কাছে এলে নাম দেওয়ার আগে দেখুন তার ভেতরে কী আছে। তকমা দিয়ে তর্ক থামানো যায়, কিন্তু মিথ্যাকে টিকিয়ে রাখা যায় না।"
   }
 };
 
