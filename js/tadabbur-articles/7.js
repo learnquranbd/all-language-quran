@@ -11023,6 +11023,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:139": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Rest of Musa's Answer",
+          "bn": "মূসার জবাবের বাকি অংশ"
+        },
+        "p": [
+          {
+            "en": "Inna ha'ula'i mutabbarun ma hum fihi wa-batilun ma kanu ya'malun: indeed, these people, what they are absorbed in is to be destroyed, and what they have been doing is void. The verse carries on the answer Musa (AS) began in 7:138. His people, just out of the sea, had seen a people sitting at their idols and asked him for a god like theirs, and he replied that they were a people behaving ignorantly. At-Tabari opens by naming the speaker: this is Allah's report of what Musa said to his people of the Children of Israel.",
+            "bn": "ইন্না হা-উলা-ই মুতাব্বারুম মা হুম ফীহি ওয়া বাতিলুম মা কানূ ইয়া'মালূন: এরা যাতে মজে আছে তা ধ্বংস হবে, আর এরা যা করে আসছে তা বাতিল। আয়াতটি মূসা (আঃ)-এর সেই জবাবেরই বাকি অংশ, যার শুরু ৭:১৩৮ আয়াতে। সমুদ্র পার হয়েই তাঁর কওম দেখল, এক জাতি প্রতিমার পাশে বসে আছে। তারা আবদার করল, ওদের মতো আমাদেরও একটা দেবতা বানিয়ে দিন। তিনি জবাব দিলেন, তোমরা মূর্খের মতো আচরণ করছ। তাবারী শুরুতেই বক্তাকে চিনিয়ে দেন: এ হলো আল্লাহর দেওয়া খবর, বানী ইসরাঈলের নিজের লোকদের মূসা কী বলেছিলেন তার।"
+          },
+          {
+            "en": "Ha'ula'i, these, points at people within sight. At-Tabari glosses it as those devoted to these idols, and al-Muyassar as those who stay on at them. As-Sa'di opens his comment with wa-li-hadha, and for this reason Musa said to them, binding the verse to the charge of ignorance just before it. Ma'arif al-Qur'an, reading 7:138 to 7:141 together, says Musa (AS) was greatly annoyed by their ignorance. Abu Waqid al-Laythi's report of the tree called Dhat Anwat, which the commentators bring to this passage, is set out under 7:138 and is not repeated here.",
+            "bn": "হা-উলা-ই মানে এরা, অর্থাৎ চোখের সামনেই যারা আছে। তাবারীর ব্যাখ্যায় এরা হলো এই মূর্তিগুলোর কাছে ধরনা দিয়ে থাকা লোকজন, মুয়াসসারের ভাষায় যারা মূর্তিগুলো আঁকড়ে পড়ে আছে। সা'দী তাঁর ব্যাখ্যা শুরু করেন 'ওয়া লিহাযা' দিয়ে: এ কারণেই মূসা তাদের এ কথা বললেন। এভাবে তিনি আয়াতটিকে ঠিক আগের মূর্খতার অভিযোগের সঙ্গে গেঁথে দেন। ৭:১৩৮ থেকে ৭:১৪১ একসঙ্গে পড়ে মাআরিফুল কুরআন বলে, তাদের মূর্খতায় মূসা (আঃ) ভীষণ বিরক্ত হয়েছিলেন। যাতু আনওয়াত নামের গাছ নিয়ে আবূ ওয়াকিদ লাইসী (রাঃ)-এর যে বর্ণনা তাফসীরকারেরা এ প্রসঙ্গে আনেন, তা ৭:১৩৮ আয়াতের আলোচনায় আছে। এখানে তা আর দোহরানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Cracked Vessel",
+          "bn": "ফাটা পাত্রের নাম"
+        },
+        "p": [
+          {
+            "en": "Mutabbar comes from tabar, and al-Qurtubi defines it at once: tabar is destruction. He adds two uses from the language. Every broken vessel is called mutabbar, and an affair can be mutabbar too. Al-Baghawi gives the verbal noun, tatbir, as making something perish. As-Suddi, in at-Tabari's chain, says it plainly: what they are in is destroyed. Ibn Kathir uses halik, perishing. The vessel in al-Qurtubi's usage suggests a picture worth keeping: something that may still sit on the shelf and look whole, though it is already broken.",
+            "bn": "মুতাব্বার শব্দটি এসেছে তাবার থেকে। কুরতুবী সঙ্গে সঙ্গেই এর অর্থ বলে দেন: তাবার মানে ধ্বংস। ভাষা থেকে তিনি দুটি ব্যবহারও তুলে আনেন। ভাঙা যেকোনো পাত্রকে মুতাব্বার বলা হয়, আর কোনো ব্যাপারও মুতাব্বার হতে পারে। বাগাভী ক্রিয়াবাচক বিশেষ্য তাতবীরের অর্থ করেন বিনাশ করা। তাবারীর সনদে সুদ্দী কথাটা সোজাসুজি বলেন: তারা যাতে আছে তা বিনাশপ্রাপ্ত। ইবন কাসীর লেখেন হালিক, অর্থাৎ যা ধ্বংস হবে। কুরতুবীর পাত্রের উদাহরণ থেকে মনে রাখার মতো একটা ছবি পাওয়া যায়। জিনিসটা হয়তো এখনো তাকে বসানো, দেখতে আস্ত, অথচ ভেতরে ভেতরে আগেই ভেঙে গেছে।"
+          },
+          {
+            "en": "Ibn 'Abbas, in the report of 'Ali ibn Abi Talha that at-Tabari carries, gives a different word: khusran, loss. Destruction and loss are not quite the same. A ruined thing is gone, while a loss is counted against whoever spent on it. The first gloss looks at the devotion and what becomes of it. The second looks at the people who put their effort into it and what they are left holding. At-Tabari's own paraphrase, as the next section shows, keeps both in a single sentence.",
+            "bn": "ইবন আব্বাস (রাঃ) একটু ভিন্ন শব্দ ব্যবহার করেন। আলী ইবন আবী তালহার যে বর্ণনা তাবারী এনেছেন, তাতে তিনি বলেন: খুসরান, অর্থাৎ লোকসান। ধ্বংস আর লোকসান পুরোপুরি এক জিনিস নয়। যা ধ্বংস হয় তা হারিয়ে যায়। কিন্তু লোকসান লেখা হয় তার নামে, যে ওতে নিজের সম্পদ ঢেলেছিল। প্রথম ব্যাখ্যার নজর ভক্তির উপর, তার কী দশা হবে। দ্বিতীয়টির নজর সেই মানুষগুলোর উপর, যারা এতে নিজেদের শ্রম ঢেলেছে, আর শেষে তাদের হাতে কী থাকে। পরের অংশে দেখা যাবে, তাবারী নিজের ব্যাখ্যায় দুটোকেই এক বাক্যে ধরে রেখেছেন।"
+          },
+          {
+            "en": "The root is rare in the Qur'an. Apart from this verse it appears in three places. In 17:7 enemies enter the sanctuary to destroy whatever they overran with utter destruction. In 25:39 every earlier people was given examples, and each was destroyed with utter destruction. In 71:28 Nuh (AS) closes his prayer by asking his Lord to increase the wrongdoers in nothing but tabar. Each time the word describes ruin that is thorough, the full undoing of something that had once seemed to stand firm.",
+            "bn": "কুরআনে এই ধাতু খুব কমই এসেছে। এ আয়াত ছাড়া আছে আর মাত্র তিনটি জায়গায়। ১৭:৭ আয়াতে শত্রুরা মসজিদে ঢুকে পড়ে, আর যা কিছু তাদের দখলে আসে তা পুরোপুরি ধ্বংস করে দেয়। ২৫:৩৯ আয়াতে আগের প্রতিটি জাতিকে দৃষ্টান্ত দিয়ে বোঝানো হয়েছিল, তারপর প্রত্যেককে সম্পূর্ণ ধ্বংস করে দেওয়া হয়েছিল। ৭১:২৮ আয়াতে নূহ (আঃ) দোয়া শেষ করেন এই বলে: যালিমদের জন্য তাবার ছাড়া আর কিছুই বাড়িয়ো না। প্রতিবারই শব্দটি পুরোপুরি বিনাশের কথা বলে। যা একসময় মজবুত হয়ে দাঁড়িয়ে আছে বলে মনে হত, তা একেবারে ভেঙে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruined by Whose Hand",
+          "bn": "ধ্বংস কার হাতে"
+        },
+        "p": [
+          {
+            "en": "Mutabbar is a passive participle, built on the doubled form tabbara that 25:39 also uses: something is done to the thing, and the verse leaves the doer unnamed. At-Tabari names Him. His paraphrase reads: Allah destroys what they are in of action and spoils it, and makes them losers in it by recompensing them for it with the humiliating punishment. In one sentence he joins the two glosses of the last section. The deed is ruined, and the people who did it lose by it, because what it earns them is punishment.",
+            "bn": "মুতাব্বার কর্মবাচ্য বিশেষণ, গড়া হয়েছে তাব্বারা ক্রিয়ার দ্বিত্ব রূপ থেকে, যে রূপ ২৫:৩৯ আয়াতেও আছে। মানে জিনিসটার উপর কিছু একটা ঘটানো হয়, কিন্তু কে ঘটায় আয়াত তা বলে না। তাবারী তা বলে দেন। তাঁর ভাষ্য: তারা যে আমলে আছে, আল্লাহ তা ধ্বংস করবেন, নষ্ট করে দেবেন। আর এর বিনিময়ে লাঞ্ছনাকর আযাব দিয়ে তাদের এতে লোকসানের মধ্যে ফেলবেন। একটা বাক্যেই তিনি আগের অংশের দুই ব্যাখ্যাকে মিলিয়ে দেন। আমল ধ্বংস হয়, আর যারা তা করেছে তারা এতে ঠকে যায়, কারণ এর বদলে তাদের ভাগে জোটে আযাব।"
+          },
+          {
+            "en": "The commentators differ on what exactly ma hum fihi, what they are in, refers to. For at-Tabari it is their action, the worship itself. Al-Muyassar names it outright: the shirk they are in. Al-Qurtubi widens the circle and says that the worshipper and the worshipped are both destroyed. On his reading the verdict falls on three things at once: the devotion, those who give it, and the idols that receive it. The commentators draw the boundary in different places, and each places the ruin inside the scene Musa (AS) was looking at.",
+            "bn": "মা হুম ফীহি, অর্থাৎ তারা যাতে আছে, ঠিক কোন জিনিসকে বোঝায়, তা নিয়ে তাফসীরকারদের মধ্যে ভিন্নতা আছে। তাবারীর মতে এটা তাদের আমল, মানে খোদ ইবাদতটাই। মুয়াসসার সরাসরি নাম ধরে বলে: তারা যে শিরকে আছে। কুরতুবী পরিধি আরও বাড়িয়ে বলেন, যে ইবাদত করে আর যার ইবাদত করা হয়, দুটোই ধ্বংস হবে। তাঁর ব্যাখ্যায় রায়টা পড়ে একসঙ্গে তিনটি জায়গায়: ভক্তির উপর, যারা ভক্তি দেয় তাদের উপর, আর যে মূর্তিগুলো তা গ্রহণ করে সেগুলোর উপর। সীমারেখা তাঁরা টানেন ভিন্ন ভিন্ন জায়গায়, তবে প্রত্যেকেই ধ্বংসকে রাখেন মূসা (আঃ)-এর চোখের সামনের সেই দৃশ্যের ভেতরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Though It Never Was",
+          "bn": "যেন কখনো ছিলই না"
+        },
+        "p": [
+          {
+            "en": "Batil, the second word, at-Tabari explains as mudmahill: fading away to nothing. He gives the reason in a chain of negatives. Their worship of the idols does not benefit them when Allah's command comes and settles in their courtyard. It does not ward off Allah's might from them when it descends. It does not rescue them from His punishment when He punishes them on the Day of Resurrection. So, he concludes, it is in the meaning of something that never was.",
+            "bn": "দ্বিতীয় শব্দটি বাতিল। তাবারী এর ব্যাখ্যা করেন মুদমাহিল্ল বলে, অর্থাৎ যা মিলিয়ে যেতে যেতে শূন্য হয়ে যায়। কারণটা তিনি দেন পরপর কয়েকটা 'না' দিয়ে। আল্লাহর ফয়সালা যখন এসে তাদের আঙিনায় নামবে, মূর্তিপূজা তখন তাদের কোনো কাজে আসবে না। আল্লাহর পাকড়াও যখন নেমে আসবে, তা ঠেকাতে পারবে না। কিয়ামতের দিন তিনি যখন আযাব দেবেন, তা থেকে বাঁচাতেও পারবে না। তাই তাবারীর উপসংহার: এ যেন এমন কিছু, যা কখনো ছিলই না।"
+          },
+          {
+            "en": "Al-Qurtubi says the same in two words: dhahib mudmahill, gone and fading. Al-Muyassar describes the idols as ones that do not repel Allah's punishment from them when it comes down, and Ma'arif al-Qur'an says that the labour of their worship was to go to waste. At-Tabari's test is a practical one. A deed is batil when, at the moment it is needed, it is not there. However much care went into it beforehand, at the hour of need it amounts to nothing.",
+            "bn": "কুরতুবী একই কথা বলেন দুটি শব্দে: যাহিব মুদমাহিল্ল, চলে যাওয়া, মিলিয়ে যাওয়া। মুয়াসসার মূর্তিগুলোর পরিচয় দেয় এভাবে: আল্লাহর আযাব নেমে এলে এরা তা ঠেকাতে পারে না। আর মাআরিফুল কুরআন বলে, তাদের ইবাদতের সমস্ত শ্রম বৃথা যাওয়ারই ছিল। তাবারীর মাপকাঠিটা একেবারে বাস্তব। যে আমল দরকারের মুহূর্তে হাজির থাকে না, সেটাই বাতিল। আগে তার পেছনে যত যত্নই ঢালা হোক, প্রয়োজনের সময় তা কিছুই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Void in Itself, Void in Aim",
+          "bn": "নিজেও শূন্য, লক্ষ্যও শূন্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the shortest account of why the second clause is true, and it runs in four steps. Their calling on the idols is batil. The idols are batil in themselves. So the deed is batil, and its goal is batil. Nothing in the chain holds: what is called on is empty, so the calling is empty, and whatever was hoped to come of it is empty too. His word for their devotion is du'a', calling on someone, and it is worth noticing.",
+            "bn": "দ্বিতীয় বাক্যটি কেন সত্য, তার সবচেয়ে সংক্ষিপ্ত ব্যাখ্যা দেন সা'দী, আর তা এগোয় চারটি ধাপে। মূর্তিগুলোকে তাদের ডাকা বাতিল। মূর্তিগুলো নিজেরাই বাতিল। কাজেই আমলটা বাতিল, আর তার লক্ষ্যও বাতিল। এই শিকলের কোনো কড়াই টেকে না। যাকে ডাকা হচ্ছে সে-ই ফাঁপা, তাই ডাকাটাও ফাঁপা, আর তা থেকে যা পাওয়ার আশা ছিল তাও ফাঁপা। তাদের ভক্তিকে তিনি বলেছেন দুআ, অর্থাৎ কাউকে ডাকা। শব্দটা খেয়াল করার মতো।"
+          },
+          {
+            "en": "The word ties his comment to a line the Qur'an uses twice. In 22:62 and again in 31:30: that is because Allah is the Truth, and what they call on besides Him is the falsehood, al-batil. The two key words of our verse also differ in form. Mutabbar is passive and describes what will be done to the devotion. Batil is active and describes what the thing already is, an emptiness as-Sa'di locates first in the idols themselves. The ruin is still to come; the emptiness was there already on the day Musa (AS) spoke.",
+            "bn": "এই শব্দটিই তাঁর ব্যাখ্যাকে কুরআনের এমন এক বাক্যের সঙ্গে জুড়ে দেয়, যা এসেছে দুই জায়গায়। ২২:৬২ আয়াতে, আবার ৩১:৩০ আয়াতে: এ কারণে যে আল্লাহই সত্য, আর তাঁকে ছাড়া তারা যাকে ডাকে তা-ই বাতিল। আমাদের আয়াতের দুটি মূল শব্দের গড়নেও তফাত আছে। মুতাব্বার কর্মবাচ্য, বলে ভক্তির উপর কী ঘটানো হবে। বাতিল কর্তৃবাচ্য, বলে জিনিসটা এখনই আসলে কী। এই শূন্যতা সা'দী প্রথমে খুঁজে পান খোদ মূর্তিগুলোর মধ্যে। ধ্বংস আসবে পরে। শূন্যতা কিন্তু মূসা (আঃ) যেদিন কথাটা বললেন, সেদিনও ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Clauses or One",
+          "bn": "দুই বাক্য, না এক কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, as at-Tabari relays him, hears the two clauses as one. All of this is one, he says, like 'Forgiving, Merciful' and 'Pardoning, Forgiving', pairs of words that come together on a single meaning. He supports it from the speech of the Arabs, who say of a wretched man: innahu l-ba'isu la-mutabbar, and innahu l-ba'isu la-mukhassar, the wretch is ruined indeed, the wretch is made a loser indeed. On this reading the second clause restates the first, and the verse makes one statement in two forms.",
+            "bn": "তাবারী যেমন বর্ণনা করেছেন, ইবন যায়দ দুই বাক্যকে একই কথা হিসেবে শোনেন। তিনি বলেন, এ সবই এক, ঠিক যেমন 'গাফূরুর রাহীম' বা 'আফুওউন গাফূর': শব্দজোড়া পাশাপাশি আসে, অর্থ থাকে একই। এর সমর্থনে তিনি আরবদের বুলি টানেন। কোনো হতভাগাকে নিয়ে তারা বলে: ইন্নাহুল বা-ইসু লামুতাব্বার, ইন্নাহুল বা-ইসু লামুখাসসার, হতভাগাটা ধ্বংস হয়েছে বটে, হতভাগাটা ঠকেছে বটে। এই পাঠে দ্বিতীয় বাক্যটি প্রথমটিরই পুনরুক্তি। আয়াত একটা কথাই বলছে, দুই ভঙ্গিতে।"
+          },
+          {
+            "en": "At-Tabari files Ibn Zayd's remark among the reports he cites in support of his own reading, so he does not treat it as a rival view. Yet his paraphrase gives each clause a gloss of its own: mutabbar as ruin and loss through punishment, batil as fading and uselessness at the hour of need. Al-Qurtubi adds a note of grammar on the second clause. Kanu, the word that seems to put the action in the past, is here, he says, sila za'ida, an added connecting word. He does not spell out the effect, but on his note the clause need not be confined to what they did before.",
+            "bn": "ইবন যায়দের মন্তব্যটি তাবারী রেখেছেন সেই বর্ণনাগুলোর সারিতে, যেগুলো তিনি নিজের ব্যাখ্যার সমর্থনে আনেন। অর্থাৎ একে তিনি প্রতিদ্বন্দ্বী মত হিসেবে দেখেন না। তবু তাঁর নিজের ভাষ্যে প্রতিটি বাক্যের আলাদা ব্যাখ্যা আছে। মুতাব্বার মানে ধ্বংস, আর আযাবের মধ্য দিয়ে লোকসান। বাতিল মানে মিলিয়ে যাওয়া, প্রয়োজনের মুহূর্তে কোনো কাজে না আসা। দ্বিতীয় বাক্য নিয়ে কুরতুবী ব্যাকরণের একটা কথা যোগ করেন। কানূ শব্দটি দেখে মনে হয় কাজটা অতীতের, কিন্তু তিনি বলেন, এখানে এটা সিলা যায়িদা, অর্থাৎ বাড়তি সংযোজক শব্দ। এর ফল তিনি খুলে বলেন না। তবে তাঁর কথা ধরলে বাক্যটিকে শুধু তাদের অতীত কাজের মধ্যে আটকে রাখার দরকার পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Clause in Hud",
+          "bn": "সূরা হূদে একই বাক্য"
+        },
+        "p": [
+          {
+            "en": "The second clause recurs word for word elsewhere. In Surah Hud, 11:15 speaks of whoever desires the life of this world and its adornment, and 11:16 says of them: those are the ones for whom there is nothing in the Hereafter but the Fire, what they made there has come to nothing, wa-batilun ma kanu ya'malun, and void is what they used to do. There the words fall on effort spent for this world alone. Here they fall on worship given to idols. The verdict is the same for both.",
+            "bn": "দ্বিতীয় বাক্যটি হুবহু আরেক জায়গায় ফিরে এসেছে। সূরা হূদের ১১:১৫ আয়াত তাদের কথা বলে, যারা দুনিয়ার জীবন আর তার চাকচিক্য চায়। ১১:১৬ আয়াতে তাদের সম্পর্কে বলা হয়েছে: আখিরাতে তাদের জন্য আগুন ছাড়া কিছু নেই, দুনিয়ায় তারা যা গড়েছিল তা নিষ্ফল হয়ে গেছে, ওয়া বাতিলুম মা কানূ ইয়া'মালূন, আর তারা যা করত তা বাতিল। সেখানে কথাটা পড়েছে শুধু দুনিয়ার জন্য খাটা পরিশ্রমের উপর। এখানে পড়েছে মূর্তির জন্য করা ইবাদতের উপর। রায় দুটোর বেলাতেই এক।"
+          },
+          {
+            "en": "Earlier in this surah the verb from the same root marks the end of the magicians' display. In 7:117 the staff swallowed what they had faked, and 7:118 follows: fa-waqa'a l-haqqu wa-batala ma kanu ya'malun, so the truth was established, and what they had been doing came to nothing. Musa (AS) had stood through that moment in Pharaoh's court. On this shore he uses the same language for the idols, and in 7:140 he goes on to ask whether he should seek for them a god other than Allah, who had preferred them over the worlds.",
+            "bn": "এই সূরাতেই আগে একই ধাতুর ক্রিয়াপদ দিয়ে জাদুকরদের প্রদর্শনীর ইতি টানা হয়েছিল। ৭:১১৭ আয়াতে লাঠি তাদের সাজানো ভেলকি গিলে ফেলে, তারপর ৭:১১৮ আয়াত: ফাওয়াকা'আল হাক্কু ওয়া বাতালা মা কানূ ইয়া'মালূন, সত্য প্রতিষ্ঠিত হলো, আর তারা যা করছিল তা নিষ্ফল হয়ে গেল। ফিরআউনের দরবারে মূসা (আঃ) নিজে সেই মুহূর্তের ভেতর দিয়ে গিয়েছিলেন। এই তীরে দাঁড়িয়ে মূর্তিগুলোর বেলায় তিনি সেই একই ভাষা ব্যবহার করেন। আর ৭:১৪০ আয়াতে তিনি জিজ্ঞেস করেন, যে আল্লাহ তোমাদের বিশ্বজগতের উপর মর্যাদা দিয়েছেন, তাঁকে ছাড়া আমি কি তোমাদের জন্য অন্য কোনো ইলাহ খুঁজব?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict to Hand Out",
+          "bn": "অন্যের উপর চাপানোর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse records what Musa (AS) said about one people sitting at their idols in his own day, in answer to his own people's request. It describes what the text describes. It licenses nothing against any living person, community or religion, and it gives no reader the right to point at a neighbour's worship and pronounce it mutabbar and batil. The verdict here belongs to the Prophet who spoke it and to Allah who reports it, and it was spoken first to correct his own followers.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, মূসা (আঃ) নিজের যুগে প্রতিমার পাশে বসে থাকা একটি জাতি সম্পর্কে কী বলেছিলেন, তাও নিজের কওমের এক আবদারের জবাবে। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ, সম্প্রদায় বা ধর্মের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রতিবেশীর উপাসনার দিকে আঙুল তুলে তাকে মুতাব্বার আর বাতিল ঘোষণা করার অধিকারও কোনো পাঠককে দেয় না। এখানকার রায় সেই নবীর, যিনি কথাটা বলেছিলেন, আর সেই আল্লাহর, যিনি তা আমাদের জানিয়েছেন। আর কথাটা প্রথমে বলা হয়েছিল তাঁর নিজের অনুসারীদের শুধরে দিতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an carries the passage forward. The next verses, it says, remind the Children of Israel of their persecution at Pharaoh's hands and of their rescue from it. It then asks whether they would be so ungrateful to their Lord as to take abject stones for gods and make them partners with Allah, and it concludes that they must repent to Allah for their transgression. The first hearers of 7:139 were being turned back, not written off, and a reader is meant to hear the verse in the same way.",
+            "bn": "মাআরিফুল কুরআন প্রসঙ্গটিকে সামনে এগিয়ে নেয়। তার ভাষায়, পরের আয়াতগুলো বানী ইসরাঈলকে মনে করিয়ে দেয় ফিরআউনের হাতে তাদের নির্যাতনের কথা, আর সেখান থেকে মুক্তির কথা। তারপর প্রশ্ন তোলে: তারা কি রবের প্রতি এতটাই অকৃতজ্ঞ হবে যে তুচ্ছ পাথরকে দেবতা বানাবে, আল্লাহর সঙ্গে শরীক করবে? উপসংহারে বলে, নিজেদের এই সীমালঙ্ঘনের জন্য আল্লাহর কাছে তাদের তওবা করতেই হবে। ৭:১৩৯ আয়াতের প্রথম শ্রোতাদের তাই ফিরিয়ে আনা হচ্ছিল, ছেঁটে ফেলা হচ্ছিল না। পাঠকও আয়াতটিকে সেভাবেই শুনবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing What Holds You",
+          "bn": "যা আপনাকে ধরে রাখে"
+        },
+        "p": [
+          {
+            "en": "Start with what you are absorbed in. Ma hum fihi, what they are in, describes something people live inside rather than something they do now and then. Is there a pursuit, a loyalty or a hope that I live inside in this way, and could I honestly say that it rests on Allah? At-Tabari's test asks a plain question of each: will it be there for me when His command comes, and on the Day of Resurrection? If the honest answer is no, the time to learn it is now, while there is still room to turn.",
+            "bn": "শুরু করুন যাতে আপনি মজে আছেন, তা দিয়ে। মা হুম ফীহি, তারা যাতে আছে: কথাটা এমন কিছুর ছবি দেয় যার ভেতরে মানুষ বাস করে, মাঝেমধ্যে করা কোনো কাজের নয়। এমন কোনো সাধনা, আনুগত্য বা আশা কি আছে, যার ভেতরে আমি এভাবে বাস করি? সৎভাবে কি বলতে পারি যে তা আল্লাহর উপর দাঁড়িয়ে আছে? তাবারীর মাপকাঠি প্রত্যেকটিকে একটা সোজা প্রশ্ন করে: তাঁর ফয়সালা যখন আসবে, আর কিয়ামতের দিন, তখন কি এটা আমার পাশে থাকবে? উত্তর যদি না হয়, তবে তা জানার সময় এখনই, যখন ফেরার সুযোগ আছে।"
+          },
+          {
+            "en": "Then turn to the second clause and to 11:16, where the same words fall on work done for this world alone. Outward form does not settle which side a deed falls on. What decides it is what the deed rests on and what it aims at, the two things as-Sa'di found void here. Which of my efforts would pass his four steps? And when I see others devoted to something empty, do I answer as Musa (AS) did, with a clear word and a reminder of Allah's favour, or with contempt for the people themselves?",
+            "bn": "তারপর দ্বিতীয় বাক্যে আসুন, আর ১১:১৬ আয়াতে, যেখানে একই কথা পড়েছে শুধু দুনিয়ার জন্য করা কাজের উপর। আমল কোন দিকে পড়বে, বাইরের চেহারা দেখে তা ঠিক হয় না। ঠিক হয় আমলটা কিসের উপর দাঁড়িয়ে আর তার লক্ষ্য কী, তা দিয়ে। এখানে সা'দী ঠিক এই দুটি জিনিসকেই বাতিল পেয়েছেন। আমার কোন কোন চেষ্টা তাঁর চারটি ধাপ পার হতে পারবে? আর অন্যদের কোনো ফাঁপা জিনিসে ভক্তি ঢালতে দেখলে আমি কি মূসা (আঃ)-এর মতো জবাব দিই, স্পষ্ট কথায় আর আল্লাহর অনুগ্রহ মনে করিয়ে দিয়ে? নাকি মানুষগুলোর প্রতি তাচ্ছিল্য নিয়ে?"
+          }
+        ]
+      }
+    ]
+  },
   "7:141": {
     "sections": [
       {

@@ -44059,6 +44059,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Heedlessness is not innocence: a sign seen and left unheeded still counts. Let every warning and every relief turn you back to Allah before the last one comes.",
     "lessonBn": "গাফিলতি মানে নির্দোষ থাকা নয়: দেখেও যে নিদর্শন উপেক্ষা করা হয়, তার হিসাব থেকেই যায়। শেষটা আসার আগেই প্রতিটি সতর্কবার্তা আর প্রতিটি স্বস্তি যেন আপনাকে আল্লাহর দিকে ফিরিয়ে দেয়।"
+  },
+  "7:139": {
+    "reflectionEn": "A crowd sits bent over its idols, and Musa gives his verdict on the scene in two short clauses. What these people are absorbed in is doomed to ruin, and what they have been doing is empty. He does not mock them or describe the statues. He looks past the moment to where it ends. The words were said to his own people, who had just asked for a god like those, and they reach us too. Whatever a heart leans on in place of Allah is weighed here and found to hold nothing. Before I copy what others give themselves to, do I ask where it will be when everything is weighed? And which of my own labours would survive that verdict?",
+    "reflectionBn": "একদল লোক প্রতিমার সামনে ঝুঁকে বসে আছে। মূসা (আঃ) পুরো দৃশ্যটার রায় দেন দুটি ছোট বাক্যে: এরা যাতে মজে আছে তা ধ্বংস হবেই, আর এরা যা করে আসছে তা অন্তঃসারশূন্য। তিনি তাদের ঠাট্টা করেন না, মূর্তিগুলোর বর্ণনাও দেন না। চোখ রাখেন দৃশ্যের শেষ পরিণামে। কথাগুলো বলা হয়েছিল তাঁর নিজের কওমকে, যারা এইমাত্র ওদের মতো একটা দেবতা চেয়ে বসেছিল। কথাগুলো আমাদের কাছেও পৌঁছায়। আল্লাহর জায়গায় মন যার উপর ভর দেয়, এখানে তাকে ওজন করা হয়েছে, আর তার ভেতরে কিছুই পাওয়া যায়নি। অন্যরা যাতে নিজেদের সঁপে দেয় তা নকল করার আগে আমি কি ভাবি, সবকিছু যখন মাপা হবে তখন সেটা কোথায় থাকবে? আর আমার নিজের পরিশ্রমের কোনটা এই রায়ের পরেও টিকে থাকবে?",
+    "pointsEn": [
+      "Is there something I give time and devotion to only because the people around me do, and where will it be on the day it is weighed?",
+      "Which of my deeds would still stand if the reason I did it were laid bare?",
+      "When I see others absorbed in something false, does it draw me towards it or make me more grateful for guidance?",
+      "Can I name what is empty as plainly as Musa did, without contempt for the people who hold it?",
+      "What would it take for me to drop a habit once I can see it leads nowhere?"
+    ],
+    "pointsBn": [
+      "আশপাশের লোকেরা করে বলেই কি এমন কিছুতে আমি সময় আর মন ঢালছি? যেদিন সব মাপা হবে, সেদিন তা কোথায় থাকবে?",
+      "কোন কাজটা কেন করেছি, তা খুলে দেখানো হলে আমার কোন আমলগুলো টিকে থাকবে?",
+      "অন্যদের কোনো মিথ্যার মধ্যে ডুবে থাকতে দেখলে তা কি আমাকে টানে, নাকি হিদায়াতের জন্য আরও কৃতজ্ঞ করে?",
+      "যা অন্তঃসারশূন্য, মূসা (আঃ)-এর মতো সোজাসুজি তা কি আমি বলতে পারি, যারা তা আঁকড়ে আছে তাদের প্রতি তাচ্ছিল্য ছাড়াই?",
+      "কোনো অভ্যাস কোথাও পৌঁছায় না বুঝতে পারার পর তা ছাড়তে আমার আর কী লাগবে?"
+    ],
+    "lessonEn": "Judge what you give yourself to by where it ends: devotion to anything besides Allah comes to ruin, and the work built on it comes to nothing.",
+    "lessonBn": "যাতে নিজেকে সঁপে দিচ্ছেন, তার শেষ পরিণাম দেখে বিচার করুন: আল্লাহ ছাড়া অন্য কিছুর প্রতি ভক্তি ধ্বংসে গিয়ে ঠেকে, আর তার উপর গড়া আমল শূন্যে মিলিয়ে যায়।"
   }
 };
 
