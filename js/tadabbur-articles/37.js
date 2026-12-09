@@ -2675,6 +2675,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:38-39": {
+    "sections": [
+      {
+        "h": {
+          "en": "When They Becomes You",
+          "bn": "তারা থেকে তোমরা"
+        },
+        "p": [
+          {
+            "en": "Innakum la-dha'iqu al-'adhabi al-alim: indeed, you will taste the painful punishment. Wa ma tujzawna illa ma kuntum ta'malun: and you will not be recompensed except for what you used to do. Four Arabic words, then six. The verses before them speak about the deniers. In 37:35 they were too proud when told there is no god but Allah, and in 37:36 they called the Prophet ﷺ, who brought that sentence, a mad poet. Those verses have their own articles, and the reply of 37:37 is taken up in the article on 37:36. This pair begins where they stop.",
+            "bn": "ইন্নাকুম লাযাইকুল আযাবিল আলীম: নিশ্চয়ই তোমরা যন্ত্রণাদায়ক শাস্তির স্বাদ নেবে। ওয়া মা তুজযাওনা ইল্লা মা কুনতুম তা'মালূন: আর তোমরা যা করতে, কেবল তারই প্রতিফল তোমাদের দেওয়া হবে। আরবিতে প্রথম আয়াতে চারটি শব্দ, দ্বিতীয়টিতে ছয়টি। আগের আয়াতগুলো অস্বীকারকারীদের কথা বলছিল। ৩৭:৩৫-এ লা ইলাহা ইল্লাল্লাহ শুনে তারা অহংকার করেছিল। ৩৭:৩৬-এ এ বাক্য যিনি নিয়ে এলেন, সেই নবী ﷺ-কে তারা বলেছিল পাগল কবি। ওই আয়াতগুলোর আলোচনা তাদের নিজস্ব প্রবন্ধে আছে, আর ৩৭:৩৭-এর জবাব নিয়ে কথা হয়েছে ৩৭:৩৬-এর প্রবন্ধে। ওগুলো যেখানে থামে, এই জোড়া শুরু হয় সেখান থেকে।"
+          },
+          {
+            "en": "What changes here is the pronoun. Until now the passage has said they: they were arrogant, they say. Now it says you, innakum. A report becomes an address, and the people who were being described are spoken to face to face. Those commentators who name the speaker agree on it. At-Tabari and Ibn Kathir both open with the words the Exalted says, and as-Sa'di calls the sentence the report that issues from Allah Himself. Who stands in front of that you is where their wording begins to differ.",
+            "bn": "এখানে বদলে যায় ছোট্ট একটা শব্দ। এতক্ষণ আয়াতগুলো বলছিল 'তারা': তারা অহংকার করত, তারা বলে। এবার বলছে 'তোমরা', ইন্নাকুম। বর্ণনা থেকে কথা চলে আসে সরাসরি তাদের দিকে। যাদের কথা এতক্ষণ বলা হচ্ছিল, এবার তাদের সঙ্গেই মুখোমুখি কথা। যে তাফসীরকারেরা বক্তার উল্লেখ করেন, তাঁরা এ ব্যাপারে একমত। তাবারী আর ইবন কাসীর দুজনেই শুরু করেন 'মহান আল্লাহ বলেন' দিয়ে। সা'দী বাক্যটিকে বলেন আল্লাহর নিজের কাছ থেকে আসা সংবাদ। তবে সেই 'তোমরা'র সামনে কারা দাঁড়িয়ে, সেখানে এসে তাঁদের ভাষা আলাদা হতে শুরু করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Pronoun Reaches",
+          "bn": "'তোমরা' বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari is the most specific. Allah says this, he writes, to these polytheists of the people of Makka who said of Muhammad ﷺ: a mad poet. You, O polytheists, will taste the painful punishment. On his reading the you is a known group in a known city, the very people whose words 37:36 records. The Muyassar addresses the same group, ayyuha al-mushrikun, O polytheists, and gives the cause in three words: bi-qawlikum wa kufrikum wa takdhibikum, for your saying, your disbelief and your denial.",
+            "bn": "সবচেয়ে নির্দিষ্ট করে বলেন তাবারী। তাঁর ভাষায়, আল্লাহ এ কথা বলছেন মক্কার এই মুশরিকদের, যারা মুহাম্মাদ ﷺ সম্পর্কে বলেছিল: পাগল কবি। হে মুশরিকরা, তোমরা যন্ত্রণাদায়ক শাস্তির স্বাদ নেবে। তাঁর পাঠে 'তোমরা' মানে এক চেনা শহরের এক চেনা দল, ৩৭:৩৬ যাদের কথা উদ্ধৃত করেছে ঠিক তারাই। মুয়াসসারও একই দলকে ডাকে: আইয়ুহাল মুশরিকূন, হে মুশরিকরা। কারণটাও সে বলে দেয় তিনটি শব্দে: বিকাওলিকুম ওয়া কুফরিকুম ওয়া তাকযীবিকুম, তোমাদের কথা, তোমাদের কুফর আর তোমাদের অস্বীকারের কারণে।"
+          },
+          {
+            "en": "The Muyassar does not say which saying it means, though the nearest words the passage quotes from them are those of 37:36. Ibn Kathir frames the address more widely. Allah says, mukhatiban li-n-nas, addressing the people: you will taste the painful punishment, and you are recompensed only for what you used to do. Then, he continues, He made an exception of His sincere servants. His English abridgement keeps the same wording. For Ibn Kathir the sentence is spoken to people at large, and the exception that follows sorts them.",
+            "bn": "কোন কথাটা, মুয়াসসার তা খুলে বলে না। তবে আয়াতগুলো তাদের মুখ থেকে সবচেয়ে কাছে যে কথা উদ্ধৃত করেছে, তা ৩৭:৩৬-এর। ইবন কাসীর সম্বোধনটাকে আরও ছড়িয়ে দেখেন। তাঁর ভাষায়, আল্লাহ বলেন মানুষকে লক্ষ্য করে: তোমরা যন্ত্রণাদায়ক শাস্তির স্বাদ নেবে, আর তোমরা যা করতে, কেবল তারই প্রতিফল পাবে। তারপর, তিনি বলেন, আল্লাহ এ থেকে তাঁর একনিষ্ঠ বান্দাদের আলাদা করে নিলেন। তাঁর ইংরেজি সংক্ষেপেও একই কথা। ইবন কাসীরের কাছে বাক্যটা সাধারণভাবে মানুষের প্রতি, আর পরের ব্যতিক্রমই তাদের ভাগ করে দেয়।"
+          },
+          {
+            "en": "As-Sa'di holds the two together in one sentence. Since this address is general in its wording, he writes, while those meant by it are the polytheists, Allah then excepted the believers. The words reach everyone; the intent is the idolaters; the exception is there to make that plain. So the four give two emphases. At-Tabari and the Muyassar name the polytheists from the start, Ibn Kathir speaks of the people and lets the exception do the sorting, and as-Sa'di joins the two. The article leaves the difference where they leave it.",
+            "bn": "সা'দী দুটোকে একটি বাক্যেই ধরে রাখেন। তিনি লেখেন, এই সম্বোধনের শব্দ যেহেতু সাধারণ, অথচ উদ্দেশ্য মুশরিকরা, তাই আল্লাহ এরপর মুমিনদের আলাদা করে নিলেন। শব্দ পৌঁছায় সবার কাছে, উদ্দেশ্য মুশরিকরা, আর ব্যতিক্রমটা আছে এ কথা পরিষ্কার করে দিতে। ফলে চারজনের কথায় দুই রকম ঝোঁক দেখা যায়। তাবারী আর মুয়াসসার শুরু থেকেই মুশরিকদের নাম নেন। ইবন কাসীর বলেন মানুষের কথা, আর ভাগ করার কাজটা ছেড়ে দেন ব্যতিক্রমের হাতে। সা'দী দুটোকে জুড়ে দেন। তাঁরা পার্থক্যটা যেখানে রেখেছেন, এ প্রবন্ধও সেখানেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Creature's Word, Then His",
+          "bn": "মাখলুকের কথা, তারপর তাঁর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di also explains why the sentence is needed at all. A few verses earlier, inside the exchange of blame the passage reports, 37:31 has: fa-haqqa 'alayna qawlu rabbina, inna la-dha'iqun, so the word of our Lord has come into effect upon us; indeed, we will taste. That, as-Sa'di notes, was a saying that came from them, and such a saying may be true or otherwise. So Allah gave al-qawl al-fasl, the decisive word, which admits nothing but truth and certainty, because it is the report that comes from Him: innakum la-dha'iqu al-'adhabi al-alim.",
+            "bn": "বাক্যটা আদৌ কেন এল, সা'দী তাও বুঝিয়ে দেন। কয়েক আয়াত আগে পরস্পরকে দোষারোপের যে দৃশ্য বর্ণিত হয়েছে, তার ভেতরে ৩৭:৩১-এ আছে: ফাহাক্কা 'আলাইনা কাওলু রব্বিনা, ইন্না লাযাইকূন, ফলে আমাদের উপর আমাদের রবের কথা সত্য হয়েছে, আমরা অবশ্যই স্বাদ নেব। সা'দী বলেন, এ কথা এসেছিল তাদের মুখ থেকে, আর এমন কথা সত্যও হতে পারে, না-ও হতে পারে। তাই আল্লাহ দিলেন আল-কাওলুল ফাসল, চূড়ান্ত কথা, যাতে সত্য আর নিশ্চয়তা ছাড়া আর কিছুর অবকাশ নেই। কারণ এ সংবাদ আসছে তাঁর নিজের কাছ থেকে: ইন্নাকুম লাযাইকুল আযাবিল আলীম।"
+          },
+          {
+            "en": "Laid side by side, the two sentences share their build. Both use inna, indeed, fix the emphatic la- to the next word, and reach for the same participle, dha'iqun, tasters. What differs is the speaker and what follows the word. In 37:31 the participle stands alone, and translators supply punishment themselves, the English one in brackets. In 37:38 the object is named: al-'adhab al-alim, the painful punishment. What was said inside the quarrel is now said by Allah, in full. That is the weight as-Sa'di gives the verse.",
+            "bn": "দুটি বাক্য পাশাপাশি রাখলে গড়নের মিল চোখে পড়ে। দুটোতেই আছে ইন্না, নিশ্চয়ই, পরের শব্দে জোর দেওয়ার লা-, আর একই শব্দ যাইকূন, স্বাদগ্রহণকারী। তফাত বক্তায়, আর শব্দটার পরে কী আসে তাতে। ৩৭:৩১-এ শব্দটা একা দাঁড়িয়ে, কীসের স্বাদ তা বলা নেই। অনুবাদকেরা 'শাস্তি' শব্দটা নিজেরাই যোগ করে নেন, ইংরেজি অনুবাদে তা বন্ধনীর ভেতরে। ৩৭:৩৮-এ কীসের স্বাদ, তা নাম ধরে বলা: আল-আযাবুল আলীম, যন্ত্রণাদায়ক শাস্তি। ঝগড়ার ভেতরে যে কথা উঠেছিল, এবার আল্লাহ নিজে তা পুরোটা বলে দিলেন। সা'দী আয়াতটিকে এই ওজনই দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aching, in Every Gloss",
+          "bn": "প্রতিটি ব্যাখ্যায় যন্ত্রণা"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss al-alim, painful, with words of felt pain. At-Tabari has al-muji', the aching, and places it fi al-akhira, in the Hereafter. The Muyassar uses the same word, al-muji'. As-Sa'di doubles it: al-mu'lim al-muji', the one that inflicts pain, the one that aches. None of the files fetched for the verse turns the adjective into a figure of speech or softens it. Their glosses keep the sentence a plain report: the punishment is one that hurts, and at-Tabari says where it falls, in the life to come.",
+            "bn": "আল-আলীম, যন্ত্রণাদায়ক, শব্দটার ব্যাখ্যায় তাফসীরকারেরা বেছে নেন এমন শব্দ, যাতে ব্যথাটা অনুভব করা যায়। তাবারী লেখেন আল-মূজি', যা কষ্ট দেয়, আর তার জায়গা ঠিক করে দেন ফিল আখিরাহ, আখিরাতে। মুয়াসসারও একই শব্দ ব্যবহার করে, আল-মূজি'। সা'দী দুটো শব্দ পাশাপাশি বসান: আল-মু'লিম আল-মূজি', যা ব্যথা দেয়, যা যন্ত্রণায় কাতর করে। এ আয়াতের জন্য আনা কোনো তাফসীর বিশেষণটাকে রূপক বানায়নি, নরমও করেনি। তাঁদের ব্যাখ্যায় বাক্যটা সাদামাটা সংবাদই থাকে। শাস্তিটা কষ্ট দেয়, আর কোথায় তা আসবে, তাবারী তাও বলে দেন: পরকালের জীবনে।"
+          },
+          {
+            "en": "Al-Qurtubi's only remark on 37:38 is grammatical. La-dha'iqu, he says, was originally la-dha'iqun; the nun was dropped for lightness, and the next word took the genitive because the two are joined: tasters of the punishment. He adds that the accusative would also be permissible, citing a line of verse that Sibawayh recited, and notes that Sibawayh allowed wa-l-muqimi s-salata on the same pattern. He draws no meaning from the form, and none is drawn here. The point concerns how the word is built.",
+            "bn": "৩৭:৩৮ নিয়ে কুরতুবীর একমাত্র মন্তব্য ব্যাকরণের। তিনি বলেন, লাযাইকু আসলে ছিল লাযাইকূন। উচ্চারণ হালকা করতে শেষের নূন বাদ পড়েছে, আর দুটি শব্দ জুড়ে যাওয়ায় পরেরটা যের পেয়েছে: শাস্তির স্বাদগ্রহণকারী। তিনি আরও বলেন, যবর দিয়ে পড়াও ব্যাকরণে বৈধ হতো। প্রমাণ হিসেবে আনেন সীবাওয়াইহের আবৃত্তি করা একটি কবিতার চরণ, আর জানান যে একই নিয়মে সীবাওয়াইহ ওয়াল-মুকীমিস সালাতা বৈধ ধরেছেন। গড়ন থেকে কুরতুবী কোনো অর্থ বের করেননি, এখানেও করা হচ্ছে না। কথাটা শুধু শব্দের গঠন নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word the Sentence Leaves Out",
+          "bn": "বাক্যে উহ্য একটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa ma tujzawna illa ma kuntum ta'malun. Read word for word, the Arabic says: you are not recompensed except what you used to do. Something sits unspoken between recompensed and what, and the commentators supply it in two ways. At-Tabari restates the verse: you will not be requited in the Hereafter, when you have tasted the painful punishment there, illa thawaba ma kuntum ta'malun, except the requital of what you used to do in the world. He supplies a noun, thawab, requital.",
+            "bn": "ওয়া মা তুজযাওনা ইল্লা মা কুনতুম তা'মালূন। শব্দে শব্দে পড়লে আরবিতে দাঁড়ায়: তোমাদের প্রতিফল দেওয়া হবে না, তোমরা যা করতে তা ছাড়া। 'প্রতিফল দেওয়া হবে' আর 'যা করতে', এ দুয়ের মাঝে কিছু একটা উহ্য। তাফসীরকারেরা তা পূরণ করেন দুইভাবে। তাবারী আয়াতটি নিজের ভাষায় বলেন এভাবে: আখিরাতে যখন তোমরা সেখানে যন্ত্রণাদায়ক শাস্তির স্বাদ নেবে, তখন তোমাদের বিনিময় দেওয়া হবে না, ইল্লা সাওয়াবা মা কুনতুম তা'মালূন, দুনিয়ায় তোমরা যা করতে তার বিনিময় ছাড়া। তিনি মাঝখানে বসিয়ে দেন একটা শব্দ: সাওয়াব, বিনিময়।"
+          },
+          {
+            "en": "The Muyassar and al-Qurtubi supply a preposition instead: illa bi-ma, except for what. The Qur'an itself uses both shapes. In 10:52, told to taste the punishment of eternity, the wrongdoers are asked: hal tujzawna illa bi-ma kuntum taksibun, are you recompensed except for what you used to earn? There the bi- is written, and tasting and recompense stand in one verse. In 36:54 and 27:90 the clause runs as it does here, without it. Whichever word is supplied, the frame ma ... illa, not ... except, ties the recompense to the deed alone.",
+            "bn": "মুয়াসসার আর কুরতুবী শব্দ না বসিয়ে বসান ছোট্ট একটা 'বি': ইল্লা বিমা, অর্থাৎ যা করতে তারই কারণে। কুরআনে দুই রূপই আছে। ১০:৫২-এ যালিমদের চিরস্থায়ী শাস্তির স্বাদ নিতে বলা হয়, তারপর প্রশ্ন: হাল তুজযাওনা ইল্লা বিমা কুনতুম তাকসিবূন, তোমরা যা উপার্জন করতে, তার প্রতিফল ছাড়া আর কিছু কি পাচ্ছ? সেখানে 'বি' লেখাই আছে, আর স্বাদ নেওয়া ও প্রতিফল এক আয়াতে পাশাপাশি। ৩৬:৫৪ আর ২৭:৯০-এ বাক্যটা এখানকার মতোই, 'বি' ছাড়া। যে শব্দই বসানো হোক, বাক্যের নিজের কাঠামো, মা ... ইল্লা, অর্থাৎ 'না ... ছাড়া', প্রতিফলকে বেঁধে দেয় কেবল আমলের সঙ্গে।"
+          },
+          {
+            "en": "At-Tabari's gloss also puts the two halves in two places: the requital in the Hereafter, the doing in the world. The Muyassar marks the same two places in the same words, fi al-akhira and fi ad-dunya, and al-Baghawi writes fi ad-dunya after what you used to do. The verb looks back across that line. Kuntum ta'malun joins kana to a present-tense verb, which describes something kept up over time. What is recompensed is named as a practice that went on, not as a single moment.",
+            "bn": "তাবারীর ব্যাখ্যা দুই অংশকে দুই জায়গায় রাখে: বিনিময় আখিরাতে, আমল দুনিয়ায়। মুয়াসসারও একই শব্দে একই দুই জায়গা চিহ্নিত করে, ফিল আখিরাহ আর ফিদ দুনিয়া। বাগাভীও 'যা করতে'-র পরে লেখেন ফিদ দুনিয়া, দুনিয়ায়। ক্রিয়াটা সেই সীমারেখার ওপার থেকে পেছনে তাকায়। কুনতুম তা'মালূন, তোমরা করতে: কানা-র সঙ্গে চলমান রূপের ক্রিয়া জুড়লে বোঝায় এমন কাজ, যা দিনের পর দিন চলত। যার প্রতিফল দেওয়া হচ্ছে, তাকে বলা হয়েছে চলতে থাকা অভ্যাস হিসেবে, একটিমাত্র মুহূর্ত হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disobedience at Large, or Shirk",
+          "bn": "সাধারণ নাফরমানি, নাকি শিরক"
+        },
+        "p": [
+          {
+            "en": "What exactly did they used to do? Here the commentators divide. At-Tabari names it ma'asi Allah, acts of disobedience to Allah, done in the world. The Muyassar says the same: min al-ma'asi, of the acts of disobedience. Al-Qurtubi names something narrower: illa bi-ma 'amiltum min ash-shirk, except for what you did of shirk, the associating of partners with Allah. Al-Baghawi agrees with him in almost the same words: what you used to do in the world, of shirk. Two of them say disobedience, and two say shirk.",
+            "bn": "ঠিক কী করত তারা? এখানে তাফসীরকারেরা দুই ভাগ হয়ে যান। তাবারী বলেন মা'আসিল্লাহ, দুনিয়ায় করা আল্লাহর নাফরমানি। মুয়াসসারও একই কথা বলে: মিনাল মা'আসী, নাফরমানির কাজগুলো। কুরতুবী বলেন আরও সংকীর্ণ একটা কিছু: ইল্লা বিমা 'আমিলতুম মিনাশ শিরক, তোমরা যে শিরক করেছ তারই কারণে, অর্থাৎ আল্লাহর সঙ্গে শরীক করা। বাগাভী প্রায় একই শব্দে তাঁর সঙ্গে একমত: দুনিয়ায় তোমরা যে শিরক করতে। দুজন বলেন নাফরমানি, দুজন বলেন শিরক।"
+          },
+          {
+            "en": "None of the four argues for his choice in the files fetched, and none mentions the other view. The verse's own wording, ma kuntum ta'malun, what you used to do, is wide, and at-Tabari and the Muyassar keep it wide. Al-Qurtubi and al-Baghawi narrow it to shirk, the very thing the passage showed them defending in 37:36: are we to leave our gods? The article records both readings, says who holds each, and takes no position between them.",
+            "bn": "আনা তাফসীরগুলোতে চারজনের কেউই নিজের পছন্দের পক্ষে যুক্তি দেননি, অন্য মতের উল্লেখও করেননি। আয়াতের নিজের শব্দ, মা কুনতুম তা'মালূন, তোমরা যা করতে, বেশ প্রশস্ত। তাবারী আর মুয়াসসার সেটাকে প্রশস্তই রাখেন। কুরতুবী আর বাগাভী তা সংকীর্ণ করে আনেন শিরকে, আর ঠিক এ জিনিসটাই ৩৭:৩৬-এ তাদের আঁকড়ে ধরতে দেখা গেছে: আমরা কি আমাদের ইলাহদের ছেড়ে দেব? এ প্রবন্ধ দুই পাঠই তুলে রাখছে, কোনটা কার তা বলছে, আর দুয়ের মধ্যে কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dealt With in Justice",
+          "bn": "যুলুম নয়, ইনসাফ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse from the side of the Giver of recompense. Wa ma tujzawna, he glosses, in being made to taste the painful punishment, illa ma kuntum ta'malun. Then he adds, in Allah's voice: fa-lam nazlimkum, wa innama 'adalna fikum, so We did not wrong you; We only dealt with you in justice. On his reading the restriction in the verse is itself a statement of justice. What they taste is measured by what they did, and for that reason they are not wronged.",
+            "bn": "সা'দী আয়াতটি পড়েন প্রতিফলদাতার দিক থেকে। তাঁর ব্যাখ্যায়, যন্ত্রণাদায়ক শাস্তির স্বাদ নেওয়ানোর বেলায় তোমাদের প্রতিফল দেওয়া হচ্ছে কেবল তোমরা যা করতে তারই। তারপর আল্লাহর জবানিতে তিনি যোগ করেন: ফালাম নাযলিমকুম, ওয়া ইন্নামা 'আদালনা ফীকুম, আমি তোমাদের উপর যুলুম করিনি, তোমাদের সঙ্গে কেবল ইনসাফই করেছি। তাঁর পাঠে আয়াতের এই সীমা টেনে দেওয়াটাই ন্যায়ের ঘোষণা। তারা যার স্বাদ নেবে, তার মাপ তাদের নিজেদের আমল। এ কারণেই তাদের উপর যুলুম হয়নি।"
+          },
+          {
+            "en": "The Qur'an says this outright in the surah just before. At 36:54: fa-l-yawma la tuzlamu nafsun shay'an wa la tujzawna illa ma kuntum ta'malun, so today no soul will be wronged at all, and you will not be recompensed except for what you used to do. Its second half is this verse word for word but for one particle, la where 37:39 has ma, both meaning not. Its first half states plainly what as-Sa'di draws out here: no one is wronged.",
+            "bn": "ঠিক আগের সূরাতেই কুরআন কথাটা খোলাখুলি বলেছে। ৩৬:৫৪-এ আছে: ফাল-ইয়াওমা লা তুযলামু নাফসুন শাই'আন ওয়া লা তুজযাওনা ইল্লা মা কুনতুম তা'মালূন, আজ কারও উপর বিন্দুমাত্র যুলুম করা হবে না, আর তোমরা যা করতে, কেবল তারই প্রতিফল তোমাদের দেওয়া হবে। এর দ্বিতীয় অংশ হুবহু এ আয়াত, তফাত শুধু একটি শব্দে, যা 'না' বোঝায়: ৩৭:৩৯-এ মা, সেখানে লা। প্রথম অংশে সোজা ভাষায় বলা আছে সেই কথা, যা সা'দী এখানে বের করে আনেন: কারও উপর যুলুম হবে না।"
+          },
+          {
+            "en": "The clause returns at other moments of reckoning. In 52:16 those told to burn in the Fire hear that patience and impatience are the same for them: innama tujzawna ma kuntum ta'malun, you are only being recompensed for what you used to do. In 66:7 those who disbelieved are told to make no excuses that Day, and the same words follow. In 27:90 it comes as a question to those who bring an evil deed, and in 45:28 when every nation is called to its record. Each time the measure is the same.",
+            "bn": "হিসাবের আরও কয়েকটি মুহূর্তে বাক্যটা ফিরে আসে। ৫২:১৬-এ যাদের আগুনে পুড়তে বলা হয়, তাদের জানানো হয় যে ধৈর্য ধরা আর না ধরা তাদের জন্য সমান: ইন্নামা তুজযাওনা মা কুনতুম তা'মালূন, তোমরা যা করতে, কেবল তারই প্রতিফল পাচ্ছ। ৬৬:৭-এ কাফিরদের বলা হয়, সেদিন কোনো ওযর পেশ কোরো না, তারপর আসে একই কথা। ২৭:৯০-এ যারা মন্দ আমল নিয়ে আসে, তাদের সামনে কথাটা আসে প্রশ্ন হয়ে। ৪৫:২৮-এ আসে তখন, যখন প্রত্যেক জাতিকে তার আমলনামার দিকে ডাকা হয়। প্রতিবার মাপকাঠি একটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Habits That Come Due",
+          "bn": "অভ্যাসের হিসাব"
+        },
+        "p": [
+          {
+            "en": "The pair does not end the thought. Ibn Kathir reads these two verses with the one after them, 37:40, which opens with illa: except the chosen servants of Allah. He compares that exception to four others in the Qur'an, among them 74:38 and 74:39: every soul, for what it has earned, will be retained, except the companions of the right. The exception and what follows it belong to the next verses, and the article on 37:41 takes up the provision of those excepted.",
+            "bn": "এই জোড়ায় কথা শেষ হয় না। ইবন কাসীর এ দুই আয়াত পড়েন পরের আয়াতের সঙ্গে মিলিয়ে। ৩৭:৪০ শুরু হয় ইল্লা দিয়ে: তবে আল্লাহর একনিষ্ঠ বান্দারা নয়। এই ব্যতিক্রমকে তিনি কুরআনের আরও চারটি ব্যতিক্রমের সঙ্গে তুলনা করেন। তার একটি ৭৪:৩৮ ও ৭৪:৩৯: প্রত্যেক ব্যক্তি নিজের উপার্জনের দায়ে আটক, তবে ডান দিকের লোকেরা নয়। ব্যতিক্রম আর তার পরের কথা পরের আয়াতগুলোর বিষয়। যাদের আলাদা করে নেওয়া হলো, তাদের রিযক নিয়ে কথা হয়েছে ৩৭:৪১-এর প্রবন্ধে।"
+          },
+          {
+            "en": "None of the tafsir files fetched for these two verses attaches a hadith to them, and none gives an occasion of revelation, so they are read here in their place in the passage. On at-Tabari's reading they address the polytheists of Makka who called Muhammad ﷺ a mad poet. The verses describe what the text describes, Allah's verdict on those people, and they license nothing against any living person or community. No reader is appointed to pronounce this sentence on anyone.",
+            "bn": "এ দুই আয়াতের জন্য আনা কোনো তাফসীরে এর সঙ্গে যুক্ত কোনো হাদীস নেই, নাযিলের কোনো উপলক্ষও নেই। তাই আয়াত দুটি এখানে পড়া হচ্ছে আশপাশের আয়াতের ধারায়, তাদের নিজের জায়গায়। তাবারীর পাঠে এগুলো মক্কার সেই মুশরিকদের সম্বোধন করে, যারা মুহাম্মাদ ﷺ-কে পাগল কবি বলেছিল। আয়াত দুটি শুধু তা-ই বর্ণনা করে, যা পাঠে আছে: ওই লোকদের উপর আল্লাহর রায়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো অনুমতি দেয় না। কাউকে এ রায় কারও উপর ঘোষণা করার দায়িত্ব দেওয়া হয়নি।"
+          },
+          {
+            "en": "For a reader, the second verse holds the sharper mirror. The recompense it describes is made from one material: ma kuntum ta'malun, what you used to do. Not the deeds of one's elders or of those one followed, but one's own practice, kept up over a life. The question it leaves can be asked now, while that practice can still change. If my own recompense were measured by what I am used to doing, what would it be made of, and which good habit would I want to have begun today?",
+            "bn": "পাঠকের জন্য দ্বিতীয় আয়াতটাই বেশি স্পষ্ট আয়না। যে প্রতিফলের কথা এতে আছে, তা গড়া একটিমাত্র উপাদানে: মা কুনতুম তা'মালূন, তোমরা যা করতে। বাপদাদার আমল নয়, যাদের পেছনে চলেছি তাদের আমলও নয়, বরং সারাজীবন ধরে চালিয়ে যাওয়া নিজের অভ্যাস। আয়াতটা যে প্রশ্ন রেখে যায়, তা এখনই করা যায়, অভ্যাস বদলানোর সময় থাকতেই। শুধু আমার অভ্যাসের আমল দিয়ে যদি আমার প্রতিফল মাপা হয়, তা কী দিয়ে গড়া হবে? আর কোন ভালো অভ্যাসটা আজ থেকেই শুরু করে রাখতে চাইব?"
+          }
+        ]
+      }
+    ]
+  },
   "37:41": {
     "sections": [
       {

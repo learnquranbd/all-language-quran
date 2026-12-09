@@ -52109,6 +52109,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What is precious is kept guarded. Shelter your heart, your gaze and your honour the way anything valuable is sheltered, and hope for what Allah keeps for His sincere servants.",
     "lessonBn": "যা মূল্যবান, তা আগলে রাখা হয়। দামি জিনিস যেভাবে সযত্নে রাখা হয়, সেভাবে নিজের অন্তর, দৃষ্টি আর সম্মান আগলে রাখুন, আর আল্লাহ তাঁর মুখলিস বান্দাদের জন্য যা রেখে দিয়েছেন তার আশা করুন।"
+  },
+  "37:38-39": {
+    "reflectionEn": "For several verses the deniers have been spoken about from a distance: too proud to say there is no god but Allah, quick to call the one who brought it a mad poet. Then the speech turns and faces them. You will taste the painful punishment, and you are recompensed only for what you used to do. The tasting is their own, and so is the measure. They are not wronged; what reaches them is made from their own long habits, the things they kept on doing. It is tempting to read such a verse as being about other people, but its wording is general. What am I used to doing, and what would a recompense made of that alone be like?",
+    "reflectionBn": "কয়েক আয়াত ধরে অস্বীকারকারীদের কথা বলা হচ্ছিল দূর থেকে। লা ইলাহা ইল্লাল্লাহ বলতে তাদের অহংকারে বাধত, আর যিনি এ কথা নিয়ে এলেন তাঁকে তারা অনায়াসে বলে দিত পাগল কবি। এবার কথা ঘুরে সোজা তাদের দিকে আসে: তোমরা যন্ত্রণাদায়ক শাস্তির স্বাদ নেবে, আর তোমরা যা করতে, কেবল তারই প্রতিফল পাবে। স্বাদটা তাদের নিজেদের, মাপকাঠিটাও তাদের নিজেদের। তাদের উপর যুলুম হবে না। যা তাদের কাছে পৌঁছাবে, তা গড়া তাদেরই দীর্ঘ অভ্যাস দিয়ে, যে কাজ তারা বারবার করে যেত। এমন আয়াত পড়লে মনে হতে পারে, এ তো অন্যদের কথা। কিন্তু এর শব্দ সবার জন্য খোলা। আমি কী করতে অভ্যস্ত? শুধু সেটুকু দিয়েই যদি আমার প্রতিফল গড়া হয়, তা কেমন হবে?",
+    "pointsEn": [
+      "If my recompense were measured only by what I am used to doing, which habit would I most want to change first?",
+      "Do I read verses of warning as though they were always addressed to someone else?",
+      "When a plain truth was put to me, did I weigh it, or reach for a label to dismiss the one who said it?",
+      "Where do I hold others responsible for what I chose to do myself?",
+      "What small good deed could I keep up this month, so that it becomes part of what I used to do?"
+    ],
+    "pointsBn": [
+      "শুধু আমার অভ্যাসের আমল দিয়েই যদি আমার প্রতিফল মাপা হয়, তবে কোন অভ্যাসটা আমি সবার আগে বদলাতে চাইব?",
+      "সতর্কবাণীর আয়াতগুলো কি আমি এমনভাবে পড়ি, যেন সেগুলো সবসময় অন্য কাউকে বলা হয়েছে?",
+      "কোনো স্পষ্ট সত্য যখন আমার সামনে রাখা হয়েছিল, আমি কি তা যাচাই করেছি, নাকি যে বলেছে তার গায়ে একটা তকমা লাগিয়ে কথাটা উড়িয়ে দিয়েছি?",
+      "যে কাজ আমি নিজে বেছে নিয়ে করেছি, তার দায় কোথায় কোথায় অন্যের ঘাড়ে চাপাই?",
+      "এ মাসে কোন ছোট্ট নেক আমল আমি নিয়মিত ধরে রাখতে পারি, যাতে সেটাও আমার অভ্যাসের আমলের অংশ হয়ে ওঠে?"
+    ],
+    "lessonEn": "Your recompense is built from what you habitually do. Look at your habits now, while they can still change, instead of reading the warning as meant only for others.",
+    "lessonBn": "আপনার প্রতিফল গড়া হবে আপনার নিয়মিত আমল দিয়ে। সতর্কবাণীটা শুধু অন্যদের জন্য ভেবে সরিয়ে না রেখে, বদলানোর সময় থাকতেই নিজের অভ্যাসগুলোর দিকে তাকান।"
   }
 };
 
