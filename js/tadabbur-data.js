@@ -49111,6 +49111,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before asking anything of the place where Allah sets you down, ask Him to bless the arrival itself, and trust Him as the best of hosts.",
     "lessonBn": "আল্লাহ যেখানে আপনাকে নামাবেন, সেখানকার কাছে কিছু চাওয়ার আগে তাঁর কাছে চান, পৌঁছানোটাই যেন বরকতময় হয়। আর সর্বোত্তম আশ্রয়দাতা হিসেবে তাঁর উপর ভরসা রাখুন।"
+  },
+  "23:33": {
+    "reflectionEn": "The chiefs who answer their messenger are described before they say a word: they disbelieved, they denied the meeting of the Hereafter, and Allah had given them ease in this life. Then comes their argument: he is only a man like you, eating what you eat and drinking what you drink. They meant it as a dismissal. Yet needing bread is no flaw in a messenger; it is what makes him one of us. And the ease they leaned on was never theirs, for the verse says, We gave it. The verse describes them and condemns no one living. For me it is a mirror. Has comfort made me deaf to a reminder? Do I wave away a true word because the one who brings it is ordinary?",
+    "reflectionBn": "রসূলকে যে নেতারা জবাব দিল, তারা মুখ খোলার আগেই আয়াত তাদের পরিচয় দিয়ে দেয়। তারা কুফুরী করেছিল, আখিরাতের সাক্ষাৎকে মিথ্যা বলেছিল, আর আল্লাহ তাদের দুনিয়ার জীবনে সচ্ছলতা দিয়েছিলেন। তারপর আসে তাদের যুক্তি: এ তো তোমাদের মতোই একজন মানুষ, তোমরা যা খাও সেও তা খায়, তোমরা যা পান কর সেও তা পান করে। কথাটা তারা বলেছিল তাচ্ছিল্য করে। অথচ খাবারের প্রয়োজন রসূলের কোনো খুঁত নয়, এ কারণেই তো তিনি আমাদেরই একজন। আর যে সচ্ছলতার উপর তাদের এত ভরসা, তা কখনো তাদের নিজের ছিল না। আয়াত নিজেই বলছে, আমি দিয়েছিলাম। আয়াতটি তাদের ছবি আঁকে, আজকের কোনো জীবিত মানুষকে দোষী করে না। আমার জন্য এটা এক আয়না। আরাম কি আমাকে উপদেশের প্রতি বধির করে দিয়েছে? যে কথাটা নিয়ে আসে সে সাধারণ মানুষ বলে কি আমি সত্য কথাও উড়িয়ে দিই?",
+    "pointsEn": [
+      "Which blessing in my life have I quietly begun to treat as my own achievement rather than as something given?",
+      "When an ordinary person reminds me of Allah, do I weigh the reminder, or the person who delivers it?",
+      "How would this week look if I truly expected to meet Allah at the end of it?",
+      "Where has ease made me slower to listen, quicker to argue, or shorter with advice?",
+      "Do I ever wish guidance came in some grander form, and use that wish as a reason to ignore the form it actually takes?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন নিয়ামতকে আমি চুপচাপ নিজের কৃতিত্ব বলে ধরে নিতে শুরু করেছি, অথচ সেটা আমাকে দেওয়া হয়েছিল?",
+      "কোনো সাধারণ মানুষ যখন আমাকে আল্লাহর কথা মনে করিয়ে দেয়, আমি কি কথাটা ওজন করি, নাকি যে বলছে তাকে?",
+      "এ সপ্তাহের শেষে আল্লাহর সঙ্গে সাক্ষাৎ হবে, সত্যিই এমন বিশ্বাস থাকলে সপ্তাহটা কেমন কাটত?",
+      "আরাম কোথায় আমাকে শুনতে ধীর, তর্কে তৎপর আর নসিহতের প্রতি অধৈর্য করে তুলেছে?",
+      "হিদায়াত আরও জাঁকালো কোনো রূপে এলে ভালো হতো, এমন ইচ্ছাকে কি আমি কখনো তার আসল রূপটা এড়িয়ে যাওয়ার অজুহাত বানাই?"
+    ],
+    "lessonEn": "Ease is Allah's gift and a test. Do not let comfort, or forgetting that you will meet Him, make you scorn a true reminder because its bearer is ordinary.",
+    "lessonBn": "সচ্ছলতা আল্লাহর দান, আবার পরীক্ষাও। আরাম কিংবা তাঁর সঙ্গে সাক্ষাতের কথা ভুলে থাকা যেন আপনাকে এমন অবস্থায় না নেয় যে বাহক সাধারণ মানুষ বলে সত্য উপদেশকে তুচ্ছ করেন।"
   }
 };
 

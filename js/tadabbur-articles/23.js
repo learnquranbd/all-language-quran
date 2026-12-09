@@ -2387,6 +2387,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Notables Answer First",
+          "bn": "প্রথম জবাব নেতাদের মুখে"
+        },
+        "p": [
+          {
+            "en": "The call of 23:32 was a single sentence: worship Allah, you have no god but Him; will you not be mindful of Him? This verse gives the reply, and the reply comes from one group, al-mala' min qawmihi, the notables of his people. At-Tabari glosses al-mala' as al-ashraf, the nobles. Al-Qurtubi uses three words: the nobles, the leaders and the heads. Al-Muyassar pairs the nobles with al-wujaha', the men of rank. Before the rest of the people have said anything, those who hold standing among them have already answered on their behalf.",
+            "bn": "২৩:৩২ আয়াতের দাওয়াত ছিল এক বাক্যের: আল্লাহর ইবাদত কর, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই, তবু কি তোমরা তাঁকে ভয় করবে না? এ আয়াতে আসে তার জবাব, আর জবাব দেয় একটি নির্দিষ্ট দল: আল-মালাউ মিন কাওমিহি, তাঁর কওমের নেতৃস্থানীয় লোকেরা। তাবারী আল-মালা-এর অর্থ করেন আল-আশরাফ, অভিজাতেরা। কুরতুবী তিনটি শব্দ ব্যবহার করেন: অভিজাত, নেতা আর প্রধান। মুয়াসসার অভিজাতদের পাশে রাখে আল-উজাহা, অর্থাৎ মান্যগণ্য লোকদের। সাধারণ মানুষ কিছু বলার আগেই সমাজে যাদের প্রতিপত্তি, তারা সবার হয়ে জবাব দিয়ে ফেলেছে।"
+          },
+          {
+            "en": "Which people this was is taken up in the reading of 23:32, so one clause will do here: at-Tabari names the messenger as Salih (AS) and his people as Thamud, while Ibn Kathir's abridged English and Ma'arif al-Qur'an leave it between 'Ad and Thamud. The verse names no one, and nothing below depends on the name. What the verse does supply is a description of the speakers before their words are quoted, and that description is where this reading begins. None of the commentaries fetched for this verse attaches a hadith to it.",
+            "bn": "এরা কোন জাতি, সে আলোচনা ২৩:৩২ আয়াতের পাঠে এসেছে। এখানে একটি কথাই যথেষ্ট: তাবারী রসূলের নাম বলেন সালিহ (আঃ), আর তাঁর কওমকে বলেন সামূদ। অন্যদিকে ইবন কাসীরের সংক্ষিপ্ত ইংরেজি পাঠ আর মাআরিফুল কুরআন বিষয়টা আদ ও সামূদের মধ্যে খোলা রাখে। আয়াত নিজে কারও নাম নেয় না, আর সামনের আলোচনার কিছুই নামের উপর নির্ভর করে না। আয়াত যা দেয়, তা হলো বক্তাদের কথা উদ্ধৃত করার আগে তাদের পরিচয়। এই পাঠ শুরু হচ্ছে সেখান থেকেই। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Marks Before One Sentence",
+          "bn": "এক বাক্যের আগে তিন চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "Set this verse beside 23:24, where the notables of Nuh's (AS) people answer him. There the speakers carry one description: alladhina kafaru, those who disbelieved. Here they carry three. They disbelieved; they denied the meeting of the Hereafter; and, in Allah's own voice, We had given them luxury in the life of this world. In the Arabic the words min qawmihi, of his people, also move: in 23:24 they follow the description, while here they come first, so that all three marks run on together before the quotation opens. The portrait is drawn before the speech is heard.",
+            "bn": "এ আয়াতকে ২৩:২৪ আয়াতের পাশে রাখুন, যেখানে নূহ (আঃ)-এর কওমের নেতারা তাঁকে জবাব দেয়। সেখানে বক্তাদের পরিচয় একটিই: আল্লাযীনা কাফারু, যারা কুফুরী করেছিল। এখানে পরিচয় তিনটি। তারা কুফুরী করেছিল, আখিরাতের সাক্ষাৎকে মিথ্যা বলেছিল, আর আল্লাহ নিজের ভাষায় বলছেন, আমি তাদের দুনিয়ার জীবনে বিলাসিতা দিয়েছিলাম। আরবিতে মিন কাওমিহি, তাঁর কওমের, কথাটির জায়গাও বদলেছে। ২৩:২৪ আয়াতে তা পরিচয়ের পরে আসে, এখানে আসে আগে। ফলে উদ্ধৃতি শুরুর আগে তিনটি চিহ্ন একটানা সাজানো থাকে। কথা শোনার আগেই বক্তাদের ছবি আঁকা হয়ে যায়।"
+          },
+          {
+            "en": "The commentators read the first mark broadly. At-Tabari explains kafaru as jahadu tawhid Allah: they rejected the oneness of Allah, which is exactly what the call of 23:32 had asked them to accept. As-Sa'di describes the speakers as heads who combined disbelief with stubborn opposition, and says they spoke in opposition to their prophet, denying him and warning others against him. So the sentence that follows is not a private doubt shared among friends. In as-Sa'di's reading it is a public warning against a messenger, issued by men whose word carried weight in the community.",
+            "bn": "প্রথম চিহ্নটিকে তাফসীরকারেরা বড় পরিসরে পড়েন। তাবারী কাফারু-র ব্যাখ্যা দেন জাহাদু তাওহীদাল্লাহ: তারা আল্লাহর একত্ব অস্বীকার করেছিল। ২৩:৩২ আয়াতের দাওয়াত তাদের কাছে ঠিক এটাই চেয়েছিল। সা'দী বলেন, এরা এমন প্রধান যারা কুফুরীর সঙ্গে একগুঁয়ে বিরোধিতা মিলিয়েছিল। তাঁর ভাষায়, তারা কথাটা বলেছিল নবীর বিরোধিতা করে, তাঁকে মিথ্যা বলে আর লোকজনকে তাঁর ব্যাপারে সতর্ক করে। তাই পরের বাক্যটা বন্ধুদের আসরে বলা কোনো ব্যক্তিগত সংশয় নয়। সা'দীর পাঠে এটা একজন রসূলের বিরুদ্ধে প্রকাশ্য হুঁশিয়ারি, যা দিয়েছিল এমন লোকেরা যাদের কথার ওজন ছিল সমাজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Meeting They Set Aside",
+          "bn": "যে সাক্ষাৎ তারা উড়িয়ে দিল"
+        },
+        "p": [
+          {
+            "en": "The second mark is kadhdhabu bi-liqa'i l-akhira, they denied the meeting of the Hereafter. The commentators each name what was to be met. At-Tabari: they denied meeting Allah in the Hereafter. Al-Qurtubi: the verse means the raising and the reckoning. Al-Baghawi: al-masir ila l-akhira, the final passage into the Hereafter. Ibn Kathir, in the Arabic, joins two things: they denied meeting Allah on the Day of Resurrection, and they rejected the bodily return. Al-Muyassar keeps it plain: they rejected the life of the Hereafter. The readings differ in emphasis rather than in substance.",
+            "bn": "দ্বিতীয় চিহ্ন: কাযযাবু বিলিকাইল আখিরাহ, তারা আখিরাতের সাক্ষাৎকে মিথ্যা বলেছিল। কার সঙ্গে বা কিসের সাক্ষাৎ, প্রত্যেক তাফসীরকার তা নিজের মতো করে বলেন। তাবারী বলেন, তারা আখিরাতে আল্লাহর সঙ্গে সাক্ষাৎকে মিথ্যা বলেছিল। কুরতুবীর মতে এর অর্থ পুনরুত্থান আর হিসাব। বাগাভী বলেন, আল-মাসীরু ইলাল আখিরাহ, অর্থাৎ শেষ পর্যন্ত আখিরাতে গিয়ে পৌঁছানো। ইবন কাসীর আরবি তাফসীরে দুটি কথা একসঙ্গে বলেন: তারা কিয়ামতের দিন আল্লাহর সাক্ষাৎ অস্বীকার করেছিল, আর দেহসহ ফিরে আসাকে মানেনি। মুয়াসসার সাদামাটা কথায় বলে: তারা আখিরাতের জীবন অস্বীকার করেছিল। পার্থক্যটা জোরের জায়গায়, মূল কথায় নয়।"
+          },
+          {
+            "en": "The place of this mark is worth a moment. Denial of the meeting stands between disbelief and luxury, and it shows how the two fit together. Someone who expects to stand before Allah and give an account will hear a warner as news. Someone who expects nothing after the grave will hear him as an interruption. Two verses later these same speakers make the denial explicit, asking whether they will really be brought out once they are dust and bones (23:35). That sneer has its own reading; here it is enough to see it already folded into the description.",
+            "bn": "চিহ্নটা কোথায় বসেছে, সেটাও একটু ভেবে দেখার মতো। সাক্ষাৎ অস্বীকারের কথাটা কুফুরী আর বিলাসিতার মাঝখানে, আর এটাই দেখায় দুটো কীভাবে জোড়া লাগে। যে মনে করে একদিন আল্লাহর সামনে দাঁড়িয়ে হিসাব দিতে হবে, সতর্ককারীর কথা তার কাছে খবর। যে মনে করে কবরের পরে কিছু নেই, তার কাছে সেই কথা নিছক ব্যাঘাত। দুই আয়াত পরে এরাই অস্বীকারটা খোলাখুলি বলে: মাটি আর হাড় হয়ে যাওয়ার পর সত্যিই কি তোমাদের বের করা হবে (২৩:৩৫)? সেই বিদ্রূপের আলাদা পাঠ আছে। এখানে এটুকু দেখাই যথেষ্ট যে বিদ্রূপটা আগেই পরিচয়ের ভেতরে গাঁথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease Given in Allah's Voice",
+          "bn": "আল্লাহর নিজের দেওয়া সচ্ছলতা"
+        },
+        "p": [
+          {
+            "en": "The third mark breaks the pattern. The first two are things the notables did: they disbelieved, they denied. The third is something Allah did: wa-atrafnahum, and We had given them luxury. The verb carries the plural Allah uses of Himself, placed in the middle of a description of men about to reject His messenger. Nothing in the verse lets the luxury float free, as if it were their luck or their own achievement. The comfort in which they spoke was a gift, and the verse names its Giver in the same breath as their refusal.",
+            "bn": "তৃতীয় চিহ্নে এসে ধারাটা ভেঙে যায়। প্রথম দুটি কাজ নেতাদের: তারা কুফুরী করেছিল, তারা মিথ্যা বলেছিল। তৃতীয়টি আল্লাহর কাজ: ওয়া আতরাফনাহুম, আর আমি তাদের বিলাসিতা দিয়েছিলাম। আল্লাহ নিজের জন্য যে বহুবচন ব্যবহার করেন, ক্রিয়াটি সেই রূপে। তা-ও আবার এমন লোকদের বর্ণনার মাঝখানে, যারা তাঁর রসূলকে প্রত্যাখ্যান করতে যাচ্ছে। বিলাসিতাকে তাদের কপাল বা নিজের অর্জন বলে ভাবার সুযোগ আয়াত রাখেনি। যে আরামে বসে তারা কথা বলেছিল, তা ছিল দান। আর তাদের প্রত্যাখ্যানের কথা বলতে গিয়েই আয়াত দাতার নামও নিয়েছে।"
+          },
+          {
+            "en": "The commentators describe how the gift was given and what it did. At-Tabari: We blessed them in their worldly life by widening their livelihood and spreading out provision for them, until they grew insolent, defied their Lord and disbelieved. Al-Baghawi: We blessed them and gave them room. Al-Qurtubi: We widened the blessings of the world for them until they grew insolent. As-Sa'di and al-Muyassar use one verb, atghahum: their luxury made them overstep. Wherever the overstepping is mentioned, it comes after the ease, as the place the ease led, and not before it.",
+            "bn": "দানটা কেমন ছিল আর তা কী করল, তাফসীরকারেরা তা বলেন। তাবারী: আমি তাদের দুনিয়ার জীবনে নিয়ামত দিয়েছিলাম, জীবিকা প্রশস্ত করে আর রিযক ছড়িয়ে দিয়ে। শেষে তারা দম্ভে ফুলে উঠল, রবের বিরুদ্ধে ঔদ্ধত্য দেখাল আর কুফুরী করল। বাগাভী: আমি তাদের নিয়ামত দিয়েছিলাম আর প্রশস্ততা দিয়েছিলাম। কুরতুবী: আমি তাদের জন্য দুনিয়ার নিয়ামত প্রশস্ত করেছিলাম, শেষে তারা দম্ভ করতে লাগল। সা'দী আর মুয়াসসার একই ক্রিয়া ব্যবহার করেন, আতগাহুম: বিলাসিতাই তাদের সীমা ছাড়িয়ে নিয়ে গেল। যেখানেই সীমালঙ্ঘনের কথা এসেছে, তা এসেছে সচ্ছলতার পরে, সচ্ছলতা যেখানে টেনে নিয়েছে সেখানে। আগে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mutraf, Pampered by Plenty",
+          "bn": "মুতরাফ: প্রাচুর্যে লালিত"
+        },
+        "p": [
+          {
+            "en": "The word itself carries a picture. At-Tabari and al-Baghawi both gloss atrafnahum with na''amnahum, We gave them a soft life, and the one so treated is called mutraf. Al-Qurtubi adds a detail: the notables grew insolent and came to be brought the turfa, which he says is like the tuhfa, the choice thing presented as a gift. The image is of men used to having fine things carried to them. At-Tabari supports the word with a line of rajaz by a poet he does not name, in which the speaker sees himself among the dwellings as mutraf, living in ease.",
+            "bn": "শব্দটার ভেতরেই একটা ছবি আছে। তাবারী আর বাগাভী দুজনেই আতরাফনাহুম-এর অর্থ করেন না‘আমনাহুম, আমি তাদের আরামের জীবন দিয়েছিলাম। এভাবে যাকে রাখা হয়, তাকে বলে মুতরাফ। কুরতুবী একটা খুঁটিনাটি যোগ করেন: নেতারা দম্ভ করতে লাগল, আর তাদের কাছে তুরফা আনা হতে থাকল। তাঁর ভাষায় তুরফা হলো তুহফার মতো, বাছাই করা উপহার। ছবিটা এমন লোকদের, ভালো ভালো জিনিস যাদের কাছে বয়ে আনা হয়, আর এটাই তাদের অভ্যাস। তাবারী শব্দটির সমর্থনে রাজায ছন্দের একটি চরণ আনেন, কবির নাম বলেন না। তাতে বক্তা নিজেকে দেখে ঘরবাড়ির মাঝে মুতরাফ হিসেবে, আরামে থাকা এক মানুষ।"
+          },
+          {
+            "en": "The line shows the word in plain use, for a person settled in comfort, and that plainness is what gives the verse its edge. At this point the notables are not called tyrants. They are called comfortable, and comfortable by Allah's own giving. Just before this story the Qur'an said, and indeed We are ever testing (23:30), and comfort that comes from His hand is read most naturally in that light. The verse sets the word beside disbelief and the denied meeting, and lets the reader see how near unthanked ease can sit to refusal.",
+            "bn": "চরণটি দেখায়, সাধারণ ব্যবহারে শব্দটা আরামে ডুবে থাকা মানুষকেই বোঝায়। এই সাধারণ অর্থের কারণেই আয়াতের কথাটা এত তীক্ষ্ণ। এখানে নেতাদের জালিম বলা হচ্ছে না। আয়াত বলছে তারা আরামে ছিল, আর সেই আরাম আল্লাহর নিজের দেওয়া। এ কাহিনির ঠিক আগে কুরআন বলেছে, আর আমি তো পরীক্ষা করেই থাকি (২৩:৩০)। তাঁর হাত থেকে আসা আরামকে সেই আলোয় পড়াই সবচেয়ে স্বাভাবিক। আয়াত শব্দটাকে কুফুরী আর সাক্ষাৎ অস্বীকারের পাশে বসিয়ে দেখিয়ে দেয়, শোকরহীন সচ্ছলতা প্রত্যাখ্যানের কত কাছে থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bread Offered as Evidence",
+          "bn": "খাবারই যখন প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Then the notables speak: ma hadha illa basharun mithlukum, this is nothing but a man like you, ya'kulu mimma ta'kuluna minhu wa-yashrabu mimma tashrabun, he eats of what you eat and drinks of what you drink. At-Tabari spells out the complaint behind it. In his paraphrase they said: Allah has sent Salih to us as a messenger from among us and singled him out with the message apart from us, though he is a human like us, eating the food we eat and drinking what we drink; why did He not send an angel from Himself to convey His message to us?",
+            "bn": "তারপর নেতারা মুখ খোলে: মা হাযা ইল্লা বাশারুম মিসলুকুম, এ তো তোমাদের মতোই একজন মানুষ। ইয়া'কুলু মিম্মা তা'কুলূনা মিনহু ওয়া ইয়াশরাবু মিম্মা তাশরাবূন, তোমরা যা খাও সে তা থেকে খায়, তোমরা যা পান কর সে তা থেকে পান করে। এর পেছনের নালিশটা তাবারী খুলে বলেন। তাঁর ভাষ্যে তারা বলেছিল: আল্লাহ সালিহকে আমাদের মধ্য থেকে রসূল করে আমাদের কাছে পাঠালেন, আমাদের বাদ দিয়ে তাকেই রিসালাতের জন্য বেছে নিলেন, অথচ সে আমাদের মতোই মানুষ, আমরা যে খাবার খাই তা খায়, আমরা যা পান করি তা পান করে। তিনি কেন নিজের কাছ থেকে কোনো ফেরেশতা পাঠালেন না, যে তাঁর বার্তা আমাদের কাছে পৌঁছে দিত?"
+          },
+          {
+            "en": "As-Sa'di reaches the same unspoken demand from the other end. Bashar mithlukum, he says, means of your own kind; then he voices the question the notables are really asking: so what makes him better than you? Why was he not an angel who neither eats food nor drinks drink? Al-Qurtubi draws the inference in one line: then he has no merit over you, since he needs food and drink just as you do. Al-Muyassar reads it as eating food of the same kind as yours. In every reading the meal is offered as evidence, and the evidence is need.",
+            "bn": "সা'দী অন্য দিক থেকে সেই একই না-বলা দাবিতে পৌঁছান। তাঁর মতে বাশারুম মিসলুকুম মানে তোমাদেরই জাতের। তারপর তিনি নেতাদের আসল প্রশ্নটা মুখে আনেন: তাহলে তোমাদের চেয়ে তার শ্রেষ্ঠত্ব কোথায়? সে কেন এমন ফেরেশতা হলো না, যে খাবার খায় না, পানীয় পান করে না? কুরতুবী সিদ্ধান্তটা টানেন একটি বাক্যে: তাহলে তোমাদের উপর তার কোনো মর্যাদা নেই, কারণ তোমাদের মতো তারও খাবার আর পানীয়ের প্রয়োজন হয়। মুয়াসসার পড়ে এভাবে: সে খায় তোমাদের খাবারের জাতেরই খাবার। প্রতিটি পাঠেই খাবারকে প্রমাণ হিসেবে হাজির করা হয়েছে, আর প্রমাণটা হলো প্রয়োজন।"
+          },
+          {
+            "en": "The argument assumes that a messenger from Allah would have to stand outside ordinary need, and that sharing the people's bread rules a man out. The parallel in 23:24 says it openly: Nuh's (AS) notables complain that he wants to set himself above you, and that had Allah willed He would have sent down angels. Al-Qurtubi's word for what the notables deny here, fadl, merit, shares its root with that complaint, yatafaddala, to set oneself above. The two passages meet on one worry: a man from among them being preferred.",
+            "bn": "যুক্তিটার ভেতরে একটা ধারণা লুকিয়ে আছে: আল্লাহর রসূলকে সাধারণ প্রয়োজনের ঊর্ধ্বে থাকতে হবে, আর মানুষের সঙ্গে একই খাবার খেলে সে বাদ। ২৩:২৪ আয়াত এ ধারণা খোলাখুলি বলে। সেখানে নূহ (আঃ)-এর কওমের নেতারা নালিশ করে, সে তোমাদের উপর শ্রেষ্ঠত্ব নিতে চায়, আর আল্লাহ চাইলে ফেরেশতা নাযিল করতেন। এখানে নেতারা যা অস্বীকার করছে, কুরতুবী তার নাম দেন ফাদল, মর্যাদা। সেখানকার নালিশের শব্দ ইয়াতাফাদ্দালা, নিজেকে উপরে তোলা, একই ধাতু থেকে এসেছে। দুই জায়গার কথা মেলে একই দুশ্চিন্তায়: নিজেদের মধ্যকার একজন মানুষ অগ্রাধিকার পেয়ে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Minhu That Is Missing",
+          "bn": "যে মিনহু নেই"
+        },
+        "p": [
+          {
+            "en": "A small detail of the wording drew the grammarians. The first half says ya'kulu mimma ta'kuluna minhu, with minhu, of it, at the end; the second half says yashrabu mimma tashrabun, with nothing after the verb. At-Tabari explains that the meaning is mimma tashrabuna minhu, and the minhu has been dropped, because the sense is simply he drinks of your drink, as Arabs say sharibtu min sharabika, I drank of your drink. Al-Baghawi glosses it the same way, mimma tashrabuna minhu. Al-Qurtubi names this view of a dropped word as that of the grammarian al-Farra'.",
+            "bn": "শব্দবিন্যাসের একটা ছোট্ট খুঁটিনাটি ব্যাকরণবিদদের নজর কেড়েছে। প্রথম অংশে আছে ইয়া'কুলু মিম্মা তা'কুলূনা মিনহু, শেষে মিনহু, অর্থাৎ তা থেকে। দ্বিতীয় অংশে ইয়াশরাবু মিম্মা তাশরাবূন, ক্রিয়ার পরে আর কিছু নেই। তাবারী বলেন, অর্থ হলো মিম্মা তাশরাবূনা মিনহু, মিনহু শব্দটি বাদ পড়েছে। কারণ কথাটার মানে শুধু এটুকু: সে তোমাদের পানীয় থেকে পান করে, যেমন আরবরা বলে শারিবতু মিন শারাবিকা, আমি তোমার পানীয় থেকে পান করেছি। বাগাভীও একইভাবে ব্যাখ্যা দেন: মিম্মা তাশরাবূনা মিনহু। কুরতুবী শব্দ বাদ পড়ার এ মতকে ব্যাকরণবিদ ফাররার মত বলে উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi answers that this is not allowed among the grammarians of Basra, and that no dropped word is needed at all. If ma is taken as the act itself, as in your drinking, nothing has to point back to it; if it is taken to mean that which, the thing drunk is simply left unstated, and no min has to be supplied. The disagreement is about how the sentence is built, not about what it says. On either reading the messenger takes the same food and drink as the people, which is exactly the point the notables were pressing.",
+            "bn": "কুরতুবী জবাবে বলেন, বসরার ব্যাকরণবিদদের কাছে এটা বৈধ নয়, আর এখানে কোনো শব্দ বাদ পড়েছে ধরে নেওয়ার দরকারই নেই। মা-কে যদি কাজটার অর্থে ধরা হয়, অর্থাৎ তোমাদের পান করা, তাহলে তার দিকে ফিরে ইঙ্গিত করার কোনো শব্দ লাগে না। আর যদি মা মানে হয় যা কিছু, তাহলে কী পান করা হয় সেটা শুধু উহ্য রাখা হয়েছে, মিন যোগ করার প্রয়োজন পড়ে না। মতভেদটা বাক্যের গঠন নিয়ে, বাক্য কী বলছে তা নিয়ে নয়। যেভাবেই পড়ুন, রসূল মানুষের মতোই একই খাবার খান, একই পানীয় পান করেন। নেতারা ঠিক এ কথাটাই জোর দিয়ে বলছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Portrait, No One Else's",
+          "bn": "ছবি, অভিযোগপত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: the notables of a single people, at a single time, who disbelieved, denied the meeting with Allah and used their comfort against their messenger. It licenses nothing against any living person or community. It is not a verdict on the wealthy, on leaders, or on any group today, and no reader may lift its description of these men and fasten it on a neighbour, a rival or a class. Its warning faces inward, towards the reader's own comfort and the reader's own hearing.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: নির্দিষ্ট এক সময়ের নির্দিষ্ট এক কওমের নেতারা, যারা কুফুরী করেছিল, আল্লাহর সঙ্গে সাক্ষাৎ অস্বীকার করেছিল আর নিজেদের আরামকে রসূলের বিরুদ্ধে কাজে লাগিয়েছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ধনী, নেতা বা আজকের কোনো দলের উপর এটা কোনো রায় নয়। এই লোকদের বর্ণনা তুলে নিয়ে প্রতিবেশী, প্রতিপক্ষ বা কোনো শ্রেণির গায়ে লাগানোর অধিকার কোনো পাঠকের নেই। এর সতর্কবাণী ভেতরের দিকে, পাঠকের নিজের আরাম আর নিজের শোনার দিকে।"
+          },
+          {
+            "en": "The next verse completes their speech: and if you obey a man like yourselves, you will then be losers (23:34). Men whose ease Allah had given them close their warning by threatening others with loss. The messenger's answer comes in 23:39, a prayer for help because they denied him, and what followed is told from 23:40 on. This verse holds the reader at the moment before all that, with the notables' own words and the description Allah placed in front of them.",
+            "bn": "পরের আয়াতে তাদের কথা শেষ হয়: তোমরা যদি তোমাদের মতো একজন মানুষের আনুগত্য কর, তাহলে তোমরা অবশ্যই ক্ষতিগ্রস্ত হবে (২৩:৩৪)। যাদের আরাম আল্লাহরই দেওয়া, তারাই অন্যদের ক্ষতির ভয় দেখিয়ে সতর্কবাণী শেষ করে। রসূলের জবাব আসে ২৩:৩৯ আয়াতে, তারা তাঁকে মিথ্যা বলেছে বলে সাহায্যের দোয়া। তারপর কী ঘটল, তা বলা হয়েছে ২৩:৪০ থেকে। এ আয়াত পাঠককে থামিয়ে রাখে সবকিছুর আগের মুহূর্তে, নেতাদের নিজের কথা আর আল্লাহ তাদের সামনে যে পরিচয় বসিয়ে দিয়েছেন, তার সঙ্গে।"
+          },
+          {
+            "en": "For a reader today the verse works as a question, not an accusation. Comfort is a gift, and the verse names its Giver. Belief in the meeting with Allah is what turns a reminder into news. And a messenger who ate and drank like his people was never a reason to doubt him; it meant that guidance came in a form people could walk beside. What would change in me if I treated my own ease as given, and truly weighed the ordinary voices that remind me of Allah?",
+            "bn": "আজকের পাঠকের জন্য আয়াতটি অভিযোগ নয়, প্রশ্ন। আরাম একটা দান, আর আয়াত তার দাতার নাম বলে দেয়। আল্লাহর সঙ্গে সাক্ষাতের বিশ্বাসই উপদেশকে খবরে পরিণত করে। আর যে রসূল নিজের কওমের মতো খেতেন, পান করতেন, তাঁকে সন্দেহ করার কারণ সেটা কখনো ছিল না। এর মানে ছিল, হিদায়াত এসেছে এমন রূপে যার পাশে পাশে মানুষ হাঁটতে পারে। নিজের আরামকে যদি দান হিসেবে দেখি, আর যে সাধারণ কণ্ঠগুলো আমাকে আল্লাহর কথা মনে করিয়ে দেয় সেগুলোকে সত্যিই মন দিয়ে ওজন করি, তাহলে আমার ভেতরে কী বদলাবে?"
+          }
+        ]
+      }
+    ]
+  },
   "23:35": {
     "sections": [
       {
