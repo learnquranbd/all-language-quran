@@ -3543,6 +3543,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pointing at the Blaze",
+          "bn": "আগুনের দিকে ইশারা"
+        },
+        "p": [
+          {
+            "en": "Hadhihi jahannamu allati kuntum tu'adun: this is Jahannam, which you were promised. Five Arabic words. The scene began at 36:59, when the criminals were told to stand apart today, and it moved through the charge of 36:60 to 36:62. Here the charge is over and something is shown. The next verse, 36:64, tells them to enter it today for what they used to deny. Ibn Kathir fixes the moment of this one: it is said to the disbelievers among the children of Adam on the Day of Resurrection, when the Blaze has come out into view for them.",
+            "bn": "হাযিহী জাহান্নামুল্লাতী কুনতুম তূআদূন: এই সেই জাহান্নাম, যার ওয়াদা তোমাদের দেওয়া হয়েছিল। আরবিতে মাত্র পাঁচটি শব্দ। দৃশ্যটা শুরু হয়েছিল ৩৬:৫৯ আয়াতে, যখন অপরাধীদের বলা হলো: আজ তোমরা আলাদা হয়ে যাও। তারপর এসেছে ৩৬:৬০ থেকে ৩৬:৬২ আয়াতের অভিযোগ। এখানে অভিযোগের পালা শেষ, এবার কিছু একটা দেখানো হচ্ছে। পরের আয়াত ৩৬:৬৪ তাদের বলবে: যা তোমরা অস্বীকার করতে, তার কারণে আজ এতে প্রবেশ করো। এ আয়াতের মুহূর্তটা ইবন কাসীর নির্দিষ্ট করে দেন। কিয়ামতের দিন আদম সন্তানদের মধ্যে যারা কাফির, তাদের এ কথা বলা হবে, যখন জাহীম তাদের সামনে বেরিয়ে এসেছে।"
+          },
+          {
+            "en": "The first word does the work. Hadhihi means this, the word for what is near and in front of the speaker, and both it and allati, which, are feminine forms agreeing with Jahannam. The verse does not describe the place; it points at it. Ibn Kathir's phrase for the moment, barazat al-jahimu lahum, the Blaze has come out for them, shares its root with the Qur'an's own wording elsewhere: wa burrizati al-jahimu lil-ghawin, and the Blaze is laid open for the deviators (26:91), and, in 79:36, for whoever sees.",
+            "bn": "কাজটা করে প্রথম শব্দটিই। হাযিহী মানে এই। যা কাছে আছে, বক্তার চোখের সামনে আছে, তার দিকে ইশারা করার শব্দ। হাযিহী আর আল্লাতী (যা), দুটিই স্ত্রীলিঙ্গের রূপ, জাহান্নাম শব্দের সঙ্গে মিল রেখে। আয়াতটি জায়গাটার বর্ণনা দেয় না, আঙুল তুলে দেখিয়ে দেয়। মুহূর্তটা বোঝাতে ইবন কাসীর লেখেন বারাযাতিল জাহীমু লাহুম, জাহীম তাদের সামনে বেরিয়ে এসেছে। একই ধাতুর শব্দ কুরআনেও আছে: ওয়া বুররিযাতিল জাহীমু লিল-গাবীন, পথভ্রষ্টদের সামনে জাহীমকে উন্মুক্ত করা হবে (২৬:৯১)। আর ৭৯:৩৬ আয়াতে, যে দেখতে পায় তার সামনে।"
+          },
+          {
+            "en": "The pointing opening is not unique to this verse. Hadhihi jahannamu allati also begins 55:43, but the sentence ends differently there: allati yukadhdhibu biha al-mujrimun, which the criminals deny. In that surah they are spoken about rather than to, and the next verse, 55:44, has them going round between it and scalding water. In 52:14, within Ibn Kathir's parallel, the pointing sentence ends on denial as well. Of the three, this verse alone ends on the promise. What they did with it is left to 36:64, bima kuntum takfurun, and to the commentators.",
+            "bn": "ইশারা দিয়ে শুরু হওয়া এমন বাক্য শুধু এ আয়াতেই নেই। হাযিহী জাহান্নামুল্লাতী দিয়ে ৫৫:৪৩ আয়াতও শুরু হয়, কিন্তু সেখানে বাক্যের শেষটা আলাদা: আল্লাতী ইউকাযযিবু বিহাল মুজরিমূন, যাকে অপরাধীরা মিথ্যা বলে। সেই সূরায় তাদের সম্বোধন করা হয় না, তাদের সম্পর্কে বলা হয়। পরের আয়াত ৫৫:৪৪ জানায়, তারা ঘুরপাক খাবে এর আর ফুটন্ত পানির মাঝে। ইবন কাসীর যে আয়াতগুলো মিলিয়ে দেখান, তার ৫২:১৪ আয়াতেও ইশারার বাক্যটি থামে অস্বীকারে। তিনটি আয়াতের মধ্যে কেবল এটিই শেষ হয় ওয়াদায়। তারা ওয়াদা নিয়ে কী করেছিল, তা বলার ভার রইল ৩৬:৬৪ আয়াতের উপর, বিমা কুনতুম তাকফুরূন, আর তাফসীরকারদের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Says the Words",
+          "bn": "কথাগুলো কার কণ্ঠে"
+        },
+        "p": [
+          {
+            "en": "The verse does not name its speaker, and the commentators fetched for it fill the gap differently. Ibn Kathir keeps to the passive: yuqalu, it is said, to the disbelievers on that Day. He names the purpose rather than the voice, taqri'an wa tawbikhan, by way of reproach and rebuke. Al-Qurtubi names the voice. In his gloss the keepers of Jahannam, khazanat jahannam, are the ones who say to them: this is Jahannam which you were promised, and you denied it.",
+            "bn": "আয়াতে বক্তার নাম নেই, আর এ আয়াতের যে তাফসীরগুলো আমরা দেখেছি, সেগুলো ফাঁকটা ভরেছে ভিন্ন ভিন্নভাবে। ইবন কাসীর কর্মবাচ্যেই থাকেন: ইউকালু, বলা হবে, সেদিন কাফিরদের। কণ্ঠের বদলে তিনি জানান উদ্দেশ্য: তাকরী‘আন ওয়া তাওবীখান, ধিক্কার আর ভর্ৎসনা হিসেবে। কুরতুবী কণ্ঠটার নাম বলেন। তাঁর ব্যাখ্যায় কথাটা তাদের বলবে জাহান্নামের রক্ষীরা, খাযানাতু জাহান্নাম: এই সেই জাহান্নাম, যার ওয়াদা তোমাদের দেওয়া হয়েছিল, আর তোমরা তা মিথ্যা বলেছিলে।"
+          },
+          {
+            "en": "We leave the two readings side by side and choose neither. One text leaves the speaker unnamed and the other names the keepers; neither argues with the other. On the tone they meet: Ibn Kathir names it outright, and al-Qurtubi's gloss ends on the same note, with the words and you denied it. Ibn Kathir also likens this verse, read with the next, to 52:13 to 52:15, where those thrust toward the fire of Jahannam hear: this is the Fire which you used to deny; is this magic, or do you not see?",
+            "bn": "আমরা দুটি ব্যাখ্যা পাশাপাশি রাখছি, কোনোটিকে বেছে নিচ্ছি না। একজন বক্তাকে নামহীন রাখেন, অন্যজন রক্ষীদের কথা বলেন, আর কেউ কারও বিরুদ্ধে যুক্তি দেন না। সুরের প্রশ্নে দুজন এক জায়গায় মেলেন। ইবন কাসীর সরাসরি তা বলে দেন, আর কুরতুবীর ব্যাখ্যাও থামে একই সুরে: আর তোমরা তা মিথ্যা বলেছিলে। ইবন কাসীর এ আয়াতকে পরের আয়াতসহ মিলিয়ে দেখান ৫২:১৩ থেকে ৫২:১৫ আয়াতের সঙ্গে। সেখানে যাদের ধাক্কা দিয়ে জাহান্নামের আগুনের দিকে নেওয়া হচ্ছে, তারা শোনে: এই সেই আগুন, যাকে তোমরা মিথ্যা বলতে। এটা কি জাদু, নাকি তোমরা দেখতে পাচ্ছ না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promised Back in the World",
+          "bn": "দুনিয়াতেই শোনানো ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "Where was the promise made? At-Tabari answers in a full sentence: this is Jahannam which you were promised in the world, for your disbelief in Allah and your denial of His messengers, and you used to deny it. Al-Muyassar gives the same sentence without its last clause. Al-Baghawi says the least, adding to the verse only biha fi ad-dunya, of it, in the world. On the place, then, the three agree. The promise was not first heard on the Day; it had been carried to them while they still lived and could still answer it.",
+            "bn": "ওয়াদাটা দেওয়া হয়েছিল কোথায়? তাবারী উত্তর দেন পুরো এক বাক্যে: এই সেই জাহান্নাম, যার ওয়াদা তোমাদের দেওয়া হয়েছিল দুনিয়াতে, আল্লাহর প্রতি তোমাদের কুফরি আর তাঁর রসূলদের মিথ্যা বলার কারণে, আর তোমরা তা মিথ্যা বলতে। মুয়াসসার প্রায় হুবহু এ বাক্যই দেয়, শুধু শেষ অংশটুকু বাদে। বাগাভী বলেন সবচেয়ে কম। আয়াতের সঙ্গে তিনি জুড়ে দেন কেবল বিহা ফিদ-দুনইয়া: দুনিয়াতে, এ বিষয়ে। তাহলে জায়গার প্রশ্নে তিনটি তাফসীরই একমত। ওয়াদাটা সেদিন প্রথম শোনা নয়। বেঁচে থাকতেই তা তাদের কাছে পৌঁছে দেওয়া হয়েছিল, যখন তার জবাব দেওয়ার সুযোগও ছিল।"
+          },
+          {
+            "en": "Ibn Kathir names who carried it: this is what the messengers warned you of, and you belied them. Al-Qurtubi's gloss turns on the same pair, a promise and a denial: which you were promised, and you denied it. The verb itself, tu'adun, comes from wa'd, promise, and is passive, so the verse leaves the promiser unnamed; the glosses supply the messengers as its bearers. Ibn Kathir's word for what they did is a verb of warning, hadhdhara. The Bengali translation in this app takes the same path and renders the verb as were made to fear it.",
+            "bn": "কারা ওয়াদাটা বয়ে এনেছিলেন, ইবন কাসীর তা বলে দেন: এ সেই জিনিস, যার ব্যাপারে রসূলরা তোমাদের সতর্ক করেছিলেন, আর তোমরা তাঁদের মিথ্যাবাদী বলেছিলে। কুরতুবীর ব্যাখ্যাও ঘোরে একই জোড়ার উপর, ওয়াদা আর অস্বীকার: যার ওয়াদা তোমাদের দেওয়া হয়েছিল, আর তোমরা তা মিথ্যা বলেছিলে। তূআদূন ক্রিয়াটি এসেছে ওয়া‘দ, অর্থাৎ ওয়াদা থেকে, আর তা কর্মবাচ্য। তাই আয়াতে ওয়াদাদাতার নাম নেই, ব্যাখ্যাগুলো রসূলদেরকে এর বাহক হিসেবে দেখায়। তাঁদের কাজ বোঝাতে ইবন কাসীর সতর্ক করার ক্রিয়া ব্যবহার করেন, হাযযারা। এই অ্যাপের বাংলা অনুবাদও একই পথে গেছে, অর্থ করেছে: যে বিষয়ে তোমাদেরকে ভয় দেখানো হয়েছিল।"
+          },
+          {
+            "en": "One more detail sits in the grammar. Kuntum tu'adun is a continuous past: you were being promised it. The form suggests something said again and again over a lifetime, not a single notice. At-Tabari's last clause, fa-kuntum biha tukadhdhibun, and you used to deny it, is built the same way. Set the two side by side and the shape of that life appears: a promise that kept arriving and a denial that kept answering it. The verse speaks only when that exchange has closed and nothing is left but to look.",
+            "bn": "ব্যাকরণেও একটা খুঁটিনাটি আছে। কুনতুম তূআদূন চলমান অতীত: তোমাদের ওয়াদা দেওয়া হচ্ছিল। এই গঠন ইঙ্গিত দেয়, এটা একবারের নোটিশ ছিল না, ছিল জীবনভর বারবার শোনানো কথা। তাবারীর শেষ অংশ, ফাকুনতুম বিহা তুকাযযিবূন, আর তোমরা তা মিথ্যা বলতে, একই গঠনে বাঁধা। দুটি পাশাপাশি রাখলে সেই জীবনের ছবি ফুটে ওঠে: ওয়াদা আসতেই থাকে, আর অস্বীকারও প্রতিবার তার জবাব দিয়ে যায়। আয়াতটি মুখ খোলে তখন, যখন এই আদান-প্রদান শেষ, আর দেখা ছাড়া কিছুই বাকি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From When to This",
+          "bn": "‘কবে’-র জবাবে ‘এই’"
+        },
+        "p": [
+          {
+            "en": "The surah has been building toward this word. In 36:48 the deniers ask: when is this promise, if you are truthful? In 36:52, woken from their sleeping place, they cry out to know who has raised them, and the reply comes: this is what the Most Merciful promised, and the messengers told the truth. Here the same promise has a shape and a name: this is Jahannam which you were promised. A question asked in the world about time is answered on the Day with a pointing word. They asked when; they are told this.",
+            "bn": "সূরাটি ধাপে ধাপে এই শব্দের দিকে এগিয়েছে। ৩৬:৪৮ আয়াতে অস্বীকারকারীরা জিজ্ঞেস করে: তোমরা সত্যবাদী হলে বলো, এই ওয়াদা কবে আসবে? ৩৬:৫২ আয়াতে ঘুমের জায়গা থেকে উঠে তারা চিৎকার করে জানতে চায়, কে আমাদের ওঠাল? জবাব আসে: এ তো তাই, দয়াময় যার ওয়াদা দিয়েছিলেন, আর রসূলরা সত্যই বলেছিলেন। এখানে সেই ওয়াদা পেয়েছে আকার আর নাম: এই সেই জাহান্নাম, যার ওয়াদা তোমাদের দেওয়া হয়েছিল। দুনিয়াতে সময় নিয়ে যে প্রশ্ন তোলা হয়েছিল, সেদিন তার জবাব আসে ইশারার একটি শব্দে। তারা জানতে চেয়েছিল কবে, তাদের বলা হয়: এই যে।"
+          },
+          {
+            "en": "The same exchange appears in another people's story. In 23:35 and 23:36 the leading men of a generation raised after the people of Nuh (AS) say of their messenger: does he promise you that when you have died and become dust and bones you will be brought out? How far, how far is what you are promised. Hayhata, far off, is the word of those who deny; hadhihi, this, near at hand, is the word they hear at the end. The distance was never in the promise. It lay in how they chose to measure it.",
+            "bn": "আরেক জাতির কাহিনিতেও একই কথোপকথন পাওয়া যায়। ২৩:৩৫ ও ২৩:৩৬ আয়াতে নূহ (আঃ)-এর কওমের পরে আসা এক প্রজন্মের নেতারা তাদের রসূল সম্পর্কে বলে: সে কি তোমাদের ওয়াদা দেয় যে, মরে মাটি আর হাড্ডি হয়ে যাওয়ার পরও তোমাদের আবার বের করে আনা হবে? দূরে, বহু দূরে সেই জিনিস, যার ওয়াদা তোমাদের দেওয়া হচ্ছে। হাইহাতা, অনেক দূর, অস্বীকারকারীদের শব্দ। হাযিহী, এই যে, একেবারে হাতের কাছে, শেষে তারা এই শব্দই শোনে। দূরত্বটা কখনো ওয়াদার মধ্যে ছিল না। ছিল তাদের নিজেদের মাপার ধরনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Words the Garden Shares",
+          "bn": "জান্নাতের বেলায়ও একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "The closing words of this verse are not kept for the Fire. In 41:30, of those who said our Lord is Allah and then stood firm, the angels descend saying: do not fear and do not grieve, and receive good news of the Garden allati kuntum tu'adun, which you were promised. The three Arabic words are identical. In 21:103 the angels meet a company untroubled by the greatest terror: this is your Day which you were promised. In 50:31 and 50:32 the Garden is brought near the God-fearing, not far, and they hear: this is what you were promised.",
+            "bn": "এ আয়াতের শেষ কথাগুলো শুধু আগুনের জন্য তোলা নেই। ৪১:৩০ আয়াতে যারা বলেছে, আমাদের রব আল্লাহ, তারপর তাতে অটল থেকেছে, তাদের কাছে ফেরেশতারা নেমে এসে বলে: ভয় পেয়ো না, দুঃখ কোরো না, আর সেই জান্নাতের সুসংবাদ নাও, আল্লাতী কুনতুম তূআদূন, যার ওয়াদা তোমাদের দেওয়া হয়েছিল। আরবি তিনটি শব্দ হুবহু এক। ২১:১০৩ আয়াতে মহা আতঙ্ক যাদের বিচলিত করবে না, ফেরেশতারা তাদের অভ্যর্থনা জানায়: এই তোমাদের সেই দিন, যার ওয়াদা তোমাদের দেওয়া হয়েছিল। ৫০:৩১ ও ৫০:৩২ আয়াতে জান্নাতকে মুত্তাকীদের কাছে আনা হয়, একটুও দূরে নয়, আর তারা শোনে: এ হলো তাই, যার ওয়াদা তোমাদের দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Everyone in these scenes was promised. The words that close the account can be the same; what differs is what each person did with the promise while it was still a report. The deniers in the glosses on this verse were told, and they answered with denial. The people of 41:30 said our Lord is Allah and held to it. Both heard from messengers of an end they could not yet see. One group took the report as enough to act on; the other waited to see, and seeing came only here, when acting was no longer possible.",
+            "bn": "এসব দৃশ্যের প্রত্যেককেই ওয়াদা দেওয়া হয়েছিল। হিসাব শেষের কথাগুলো একই হতে পারে। তফাত হলো, ওয়াদাটা যখন কেবল খবর ছিল, তখন কে তা নিয়ে কী করেছে। এ আয়াতের ব্যাখ্যায় যাদের কথা এসেছে, তাদের জানানো হয়েছিল, আর তারা জবাব দিয়েছে অস্বীকার দিয়ে। ৪১:৩০ আয়াতের লোকেরা বলেছে, আমাদের রব আল্লাহ, আর সে কথায় টিকে থেকেছে। দুই দলই রসূলদের মুখে এমন এক পরিণতির খবর শুনেছিল, যা তখনো চোখে দেখা যায় না। একটা দল খবরটুকুকেই আমলের জন্য যথেষ্ট মনে করেছে। অন্য দল দেখার অপেক্ষায় থেকেছে, আর দেখা মিলেছে শুধু এখানে, যখন আমলের সুযোগ আর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Look at It Now",
+          "bn": "এবার চোখের সামনে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as the last link of a chain. When you have obeyed Satan, shown enmity to the Most Merciful and denied the meeting with Him, when you have arrived at the Resurrection, the abode of recompense, and the word of punishment has become due on you, then: this is Jahannam which you were promised and used to deny. So look at it now, 'iyanan, with your own eyes. There, he says, hearts are thrown into alarm, eyes swerve, and the greatest terror comes about.",
+            "bn": "সা'দী আয়াতটিকে পড়েন এক শিকলের শেষ কড়া হিসেবে। যখন তোমরা শয়তানের আনুগত্য করেছ, দয়াময়ের সঙ্গে শত্রুতা করেছ, তাঁর সাক্ষাৎকে মিথ্যা বলেছ, যখন কিয়ামতে, প্রতিদানের ঘরে এসে পৌঁছেছ, আর শাস্তির কথা তোমাদের উপর অবধারিত হয়ে গেছে, তখন: এই সেই জাহান্নাম, যার ওয়াদা তোমাদের দেওয়া হয়েছিল, আর যাকে তোমরা মিথ্যা বলতে। এবার তা দেখো, ‘ইয়ানান, নিজের চোখে। তিনি বলেন, সেখানে অন্তরগুলো আতঙ্কে কেঁপে ওঠে, দৃষ্টি এদিক-ওদিক ছিটকে যায়, আর নেমে আসে সবচেয়ে বড় ভয়।"
+          },
+          {
+            "en": "His phrase for that terror, al-faza' al-akbar, is the Qur'an's own phrase in 21:103, where those the angels meet are not grieved by it. And the surah, near its opening, named whom a warning helps: whoever follows the reminder and fears the Most Merciful bil-ghayb, unseen (36:11). Read beside as-Sa'di, this verse marks the point where the unseen has become seen. What could have been feared from a distance must now be faced up close. The warning was given early so that it would never need to arrive this way.",
+            "bn": "সেই ভয়ের জন্য তাঁর শব্দ, আল-ফাযা‘উল আকবার, কুরআনেরই শব্দ। ২১:১০৩ আয়াতে ফেরেশতারা যাদের অভ্যর্থনা জানায়, এই মহা আতঙ্ক তাদের বিচলিত করবে না। আর সূরাটি শুরুর দিকেই বলে দিয়েছে, সতর্কবাণী কার কাজে আসে: যে উপদেশ মেনে চলে আর দয়াময়কে না দেখেই, বিল-গাইব, ভয় করে (৩৬:১১)। সা'দীর কথার পাশে রাখলে এ আয়াত সেই মুহূর্ত, যখন অদেখা চোখের সামনে চলে এসেছে। যাকে দূর থেকে ভয় করা যেত, এখন তার মুখোমুখি দাঁড়াতে হচ্ছে। সতর্কবাণী আগেভাগে দেওয়া হয়েছিল, যাতে তাকে কখনো এভাবে আসতে না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Relayed, Not Relied On",
+          "bn": "বর্ণিত, তবে ভিত্তি নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his short note with a line he does not own: wa qila, and it has been said, that Jahannam is the first of the gates of the Fire. He names no one for it and builds nothing on it, and we do the same; it appears here only because he records it. His own explanation is the sentence quoted above, about a promise made in the world for disbelief and denial. Nothing else in the commentaries fetched for this verse describes the place itself; the verse is content to point at it.",
+            "bn": "তাবারী তাঁর ছোট্ট আলোচনা শেষ করেন এমন এক কথা দিয়ে, যার দায় তিনি নিজে নেন না: ওয়া কীলা, বলা হয়েছে, জাহান্নাম হলো আগুনের দরজাগুলোর প্রথম দরজা। কথাটা কার, তিনি বলেন না, এর উপর কিছু দাঁড়ও করান না। আমরাও করছি না, এখানে আনছি শুধু এ কারণে যে তিনি এনেছেন। তাঁর নিজের ব্যাখ্যা উপরে উদ্ধৃত সেই বাক্যটিই: দুনিয়াতে কুফরি আর মিথ্যা বলার কারণে দেওয়া ওয়াদা। এ আয়াতের যে তাফসীরগুলো আমরা দেখেছি, তাতে জায়গাটার আর কোনো বর্ণনা নেই। আয়াতটিও শুধু আঙুল তুলে দেখিয়েই থেমে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi also relays, with the words it is narrated, a report from Abu Hurayra raised to the Prophet ﷺ, on the gathering of all creation on the Day of Resurrection, which cites the words of this verse. He names no collection for it and gives no grading, and we could not confirm it on a hadith page, so we mention it and build nothing on it. No commentary fetched for this verse attaches a sound hadith to it. The verse's weight rests on its own five words.",
+            "bn": "কুরতুবী ‘বর্ণিত আছে’ বলে আবু হুরায়রা (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও আনেন। বিষয়: কিয়ামতের দিন সমস্ত সৃষ্টির সমাবেশ, আর তাতে এ আয়াতের কথাগুলো উদ্ধৃত হয়েছে। তিনি কোনো হাদীসগ্রন্থের নাম বলেন না, মানও জানান না, আর কোনো হাদীসের পাতায় আমরা তা যাচাই করতে পারিনি। তাই শুধু উল্লেখ করছি, এর উপর কিছু দাঁড় করাচ্ছি না। এ আয়াতের যে তাফসীরগুলো দেখেছি, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। আয়াতের ভার বইছে তার নিজের পাঁচটি শব্দই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Not Ours to Say",
+          "bn": "এ কথা বলার ভার আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what is said on the Day of Resurrection to those the commentators describe: people who disbelieved and belied the messengers, now standing before the Fire. It describes what the text describes, addressed to the disbelievers on that Day. It licenses nothing against any living person or community, and it hands no reader the right to point at anyone today and say, this is your Jahannam. Who stands in that crowd is known on that Day, and the words are spoken there by those charged with speaking them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কিয়ামতের দিন কাদের এ কথা বলা হবে, তাফসীরকারেরা তা জানিয়েছেন: যারা কুফরি করেছে, রসূলদের মিথ্যা বলেছে, আর এখন আগুনের সামনে দাঁড়িয়ে। আয়াতটি শুধু সেটুকুই বর্ণনা করে, যা পাঠে আছে: সেদিন কাফিরদের উদ্দেশে বলা কথা। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। কোনো পাঠককে এ অধিকারও দেয় না যে আজ কারও দিকে আঙুল তুলে বলবে: এই তোমার জাহান্নাম। সেই ভিড়ে কে আছে, তা জানা যাবে সেই দিনই, আর কথাগুলো সেখানে বলবেন তাঁরাই, যাদের উপর সে দায়িত্ব।"
+          },
+          {
+            "en": "What the verse leaves the reader is a question about timing. The promise has now reached us as well, in these five words, and it reached us while the thing promised is still unseen. That is the only moment in which a warning can do its work. 36:52 has already settled whether the promise is true; 41:30 shows how the same closing words can be heard as good news. Between them lies a life of ordinary choices. Taking the warning as enough, without waiting to see, is how the verse asks to be answered.",
+            "bn": "আয়াতটি পাঠকের হাতে রেখে যায় সময়ের প্রশ্ন। ওয়াদাটা এখন এই পাঁচটি শব্দের মধ্য দিয়ে আমাদের কাছেও পৌঁছেছে, আর পৌঁছেছে এমন সময়ে, যখন ওয়াদার বিষয়টি এখনো অদেখা। সতর্কবাণী কাজ করতে পারে কেবল এই সময়েই। ওয়াদা সত্য কি না, তার মীমাংসা ৩৬:৫২ আয়াতেই হয়ে গেছে। আর ৪১:৩০ দেখায়, একই শেষ কথাগুলো কীভাবে সুসংবাদ হয়ে কানে আসতে পারে। এ দুইয়ের মাঝখানে পড়ে আছে সাধারণ সব সিদ্ধান্তে ভরা একটা জীবন। দেখার অপেক্ষা না করে খবরটুকুকেই যথেষ্ট মেনে নেওয়া, এভাবেই এ আয়াতের জবাব দিতে হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "36:65": {
     "sections": [
       {

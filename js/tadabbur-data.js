@@ -51909,6 +51909,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every safe day is a mercy from Allah and a respite with an end. Use the time you are given to turn back to Him and make up what you let slip.",
     "lessonBn": "প্রতিটি নিরাপদ দিন আল্লাহর রহমত, আর এমন এক অবকাশ যার শেষ আছে। যে সময় পেয়েছেন, তা কাজে লাগান তাঁর দিকে ফিরে আসতে আর যা হেলায় হারিয়েছেন তা পুষিয়ে নিতে।"
+  },
+  "36:63": {
+    "reflectionEn": "Five words, and the first of them points. It is not a description of Jahannam, and not an argument about it: this. Those who now stand before it had heard of it for years. They were told in the world, the warning reached them through messengers, and each time it was pushed away as distant, or doubtful, or a matter for later. Now it is in front of them, and the sentence ends on what they were promised. The same closing words greet others with the Garden. The promise was never the difference; what was done with it is. I have heard this warning too. What am I doing with it while it is still unseen?",
+    "reflectionBn": "মাত্র পাঁচটি শব্দ, আর প্রথম শব্দটিই আঙুল তুলে দেখায়। জাহান্নামের বর্ণনা নয়, তা নিয়ে তর্কও নয়, শুধু বলা: এই যে। যারা এখন এর সামনে দাঁড়িয়ে, তারা বহু বছর ধরে এর কথা শুনে এসেছে। দুনিয়াতেই তাদের জানানো হয়েছিল, রসূলদের মুখে সতর্কবাণী তাদের কাছে পৌঁছেছিল। প্রতিবারই তারা তা ঠেলে সরিয়ে রেখেছে: সে তো বহু দূরের ব্যাপার, সন্দেহের ব্যাপার, পরে ভাবা যাবে। এখন তা চোখের সামনে, আর বাক্যটি থামে সেই ওয়াদার কথায়, যা তাদের দেওয়া হয়েছিল। ঠিক এই শেষ কথাগুলো দিয়েই আরেক দলকে জান্নাতের সুসংবাদ শোনানো হবে। ওয়াদায় কোনো তফাত ছিল না, তফাত ছিল ওয়াদা পেয়ে কে কী করেছে তাতে। এই সতর্কবাণী এখন আমার কানেও পৌঁছেছে। যা এখনো চোখে দেখা যায় না, তা নিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "Which warning in the Qur'an have I filed under later, as though its distance were a fact I had checked?",
+      "If what I was promised were shown to me today, which of my habits would I most wish I had already changed?",
+      "When I read a warning like this, does it reach what I do tomorrow, or does it only move me while I am reading?",
+      "The same closing words greet the people of the Garden. What would I need to be doing now to hear them that way?",
+      "Am I careful never to aim these words at anyone else, as though the sentence of that Day were mine to pass?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন সতর্কবাণীকে আমি ‘পরে দেখা যাবে’ বলে তুলে রেখেছি, যেন তা অনেক দূরে, আর এই দূরত্ব আমি নিজে যাচাই করে দেখেছি?",
+      "আমাকে যার ওয়াদা দেওয়া হয়েছে, তা যদি আজই চোখের সামনে আনা হতো, আমার কোন অভ্যাসটা আগেই বদলে ফেলতে না পারার আফসোস সবচেয়ে বেশি হতো?",
+      "এমন সতর্কবাণী পড়ার পর তা কি আমার আগামীকালের আমল পর্যন্ত পৌঁছায়, নাকি শুধু পড়ার সময়টুকুই মন ছুঁয়ে যায়?",
+      "জান্নাতিদেরও ঠিক এই শেষ কথাগুলো দিয়েই অভ্যর্থনা জানানো হবে। সেভাবে কথাগুলো শুনতে চাইলে এখন আমাকে কী করতে হবে?",
+      "আমি কি সাবধান থাকি, যেন এই কথাগুলো কখনো অন্য কারও দিকে তাক না করি, যেন সেই দিনের রায় দেওয়ার ভার আমার হাতে?"
+    ],
+    "lessonEn": "The warning of Jahannam was delivered in this world so that it could be heeded before it is seen. Act on it now, while it is still unseen.",
+    "lessonBn": "জাহান্নামের সতর্কবাণী দুনিয়াতেই শোনানো হয়েছে, যাতে চোখে দেখার আগেই মানুষ তা মেনে চলে। যতক্ষণ তা অদেখা, ততক্ষণেই সেই অনুযায়ী আমল করুন।"
   }
 };
 
