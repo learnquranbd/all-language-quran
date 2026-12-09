@@ -3239,6 +3239,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Straight After the Broken Word",
+          "bn": "কথা ভাঙার ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "Wa-nada fir'awnu fi qawmihi: and Pharaoh called out among his people. The verse runs to seventeen Arabic words, and it follows a broken promise. In 43:48 every sign shown to Pharaoh's people was greater than its sister, and they were seized with affliction so that they might return. In 43:49 they asked Musa (AS) to call on his Lord for them and promised to be guided. In 43:50 the affliction was removed, and at once they broke their word. Then Pharaoh speaks.",
+            "bn": "ওয়া নাদা ফির'আউনু ফী কাওমিহী: আর ফেরাউন তার সম্প্রদায়ের মধ্যে ঘোষণা দিল। আরবিতে আয়াতটি সতেরো শব্দের, আর এটি আসে এক ভাঙা প্রতিশ্রুতির পরপরই। ৪৩:৪৮ আয়াত জানায়, ফেরাউনের লোকদের যে নিদর্শনই দেখানো হতো, তা হতো আগেরটির চেয়ে বড়। ফিরে আসার জন্য তাদের শাস্তি দিয়ে পাকড়াও করা হয়েছিল। ৪৩:৪৯ আয়াতে তারা মূসা (আঃ)-কে বলল, তাদের জন্য তাঁর রবের কাছে দোয়া করতে, আর কথা দিল যে তারা সৎপথে আসবে। ৪৩:৫০ আয়াতে শাস্তি সরে গেল, আর সঙ্গে সঙ্গে তারা কথা ভাঙল। এর পরেই ফেরাউনের মুখ খোলে।"
+          },
+          {
+            "en": "Al-Qurtubi records, under the words it is said, why he spoke at this point: when Pharaoh saw those signs, he feared that his people would lean towards Musa (AS), so he gathered them and spoke. The verse itself names no motive; it reports the call and its words. Read in its place, though, the speech answers a run of signs without mentioning one of them. It disputes none. It points instead to land, water and rank, and asks the people to look.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে এ সময়ে মুখ খোলার একটা কারণ উল্লেখ করেন: নিদর্শনগুলো দেখে ফেরাউনের ভয় হলো, তার লোকেরা না মূসা (আঃ)-এর দিকে ঝুঁকে পড়ে। তাই সে তাদের জড়ো করে কথা বলল। আয়াত নিজে কোনো উদ্দেশ্যের কথা বলে না। শুধু ঘোষণাটা আর তার কথাগুলো জানায়। তবে আগের আয়াতগুলোর পাশে রেখে পড়লে একটা জিনিস চোখে পড়ে। একের পর এক নিদর্শনের জবাবে ফেরাউন একটিরও নাম নেয় না, কোনোটির বিরুদ্ধে যুক্তিও দেয় না। সে বরং আঙুল তোলে জমি, পানি আর ক্ষমতার দিকে, আর লোকদের বলে, তাকিয়ে দেখো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aloud Himself, or by a Crier",
+          "bn": "নিজের গলায়, না ঘোষকের মুখে"
+        },
+        "p": [
+          {
+            "en": "Fi qawmihi, among his people. At-Tabari specifies them as the Copts, min al-Qibt. The Muyassar narrows the audience to the great ones of his people. Ibn Kathir says Pharaoh gathered his people and called out among them, vaunting and boasting of his rule over Egypt and his free disposal in it. As-Sa'di describes the stance behind the words: he spoke lording it over them with his falsehood, his kingdom having deceived him, and his wealth and soldiers having made him overstep all bounds.",
+            "bn": "ফী কাওমিহী, তার সম্প্রদায়ের মধ্যে। তাবারী জানান, এরা কিবতী জাতি। মুয়াসসার শ্রোতাদের আরও ছোট করে আনে: তার সম্প্রদায়ের গণ্যমান্য লোকেরা। ইবন কাসীর বলেন, ফেরাউন তার লোকদের জড়ো করে তাদের মধ্যে ঘোষণা দিল। মিসরের রাজত্ব আর সেখানে যা খুশি করার ক্ষমতা নিয়ে সে বড়াই আর দম্ভ করছিল। কথাগুলোর পেছনের মেজাজটা সা'দী ধরিয়ে দেন। সে কথা বলছিল নিজের বাতিল নিয়েই সবার উপরে চড়ে বসে। তার রাজত্ব তাকে ধোঁকায় ফেলেছিল, আর তার ধনসম্পদ ও সৈন্যসামন্ত তাকে সীমা ছাড়িয়ে যেতে উসকে দিয়েছিল।"
+          },
+          {
+            "en": "How the call reached them is read two ways. Abu Malik, in al-Qurtubi, says nada here simply means qala, he said. Al-Qurtubi then allows that the great men of the Copts were with him, that he raised his voice among them, and that his words were spread from him through the gatherings of the Copts, so that it was as though it had been called out among them. Ibn Jurayj, also in al-Qurtubi, says Pharaoh ordered someone to call it out among his people. The verse fits either picture, and the commentary keeps both.",
+            "bn": "ঘোষণাটা লোকদের কাছে কীভাবে পৌঁছাল, তা নিয়ে দুই রকম ব্যাখ্যা আছে। কুরতুবীর উদ্ধৃতিতে আবু মালিক বলেন, এখানে নাদা মানে স্রেফ কালা, অর্থাৎ সে বলল। কুরতুবী এরপর একটা সম্ভাবনার কথা বলেন। হয়তো কিবতীদের নেতৃস্থানীয় লোকেরা তার কাছেই ছিল। সে তাদের মধ্যে গলা চড়িয়ে কথাটা বলল, তারপর তার মুখ থেকে কথাটা কিবতীদের জমায়েতে জমায়েতে ছড়িয়ে পড়ল। যেন তাদের মধ্যে ঘোষণা দেওয়া হয়েছে। কুরতুবীরই উদ্ধৃতিতে ইবন জুরাইজ বলেন, ফেরাউন একজন ঘোষককে হুকুম দিল তার সম্প্রদায়ের মধ্যে কথাটা ঘোষণা করতে। আয়াতের সঙ্গে দুটি ছবিই মেলে, আর তাফসীরে দুটিই রাখা হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir sets beside this verse its parallel in Surat an-Nazi'at, 79:23 to 79:25: then he gathered his people and called out, and said, I am your lord, most high; so Allah seized him with the punishment of the last and the first. The same verb, nada, carries both speeches. Read side by side, the call there claims lordship outright, while the call here points to possessions.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে রাখেন সূরা আন-নাযি'আতের ৭৯:২৩ থেকে ৭৯:২৫ আয়াত। সেখানে আছে: অতঃপর সে লোকদের জড়ো করল আর ঘোষণা দিল, বলল, আমিই তোমাদের সবচেয়ে বড় রব। ফলে আল্লাহ তাকে পরকাল ও দুনিয়ার শাস্তিতে পাকড়াও করলেন। দুই জায়গার কথাতেই একই ক্রিয়া, নাদা। পাশাপাশি পড়লে দেখা যায়, ওখানকার ঘোষণায় খোলাখুলি রব হওয়ার দাবি, আর এখানকার ঘোষণায় শুধু সম্পত্তির দিকে ইশারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Kingdom He Pointed To",
+          "bn": "যে রাজত্বের দিকে আঙুল"
+        },
+        "p": [
+          {
+            "en": "Ya qawmi, a-laysa li mulku misr: O my people, is not the kingdom of Egypt mine? The question is built to draw a yes. As-Sa'di glosses it: am I not its owner, and the disposer of its affairs? Al-Qurtubi: no one contests it with me. Two narrower readings appear in al-Qurtubi and are only mentioned here. An-Naqqash relates that his rule covered forty farsakh by forty, and another, unnamed view takes the kingdom to mean Alexandria. The verse itself names Egypt and goes no further.",
+            "bn": "ইয়া কাওমি, আলাইসা লী মুলকু মিসর: হে আমার সম্প্রদায়, মিসরের রাজত্ব কি আমার নয়? প্রশ্নটা এমনভাবে গড়া যেন উত্তরে হ্যাঁ ছাড়া কিছু বলার না থাকে। সা'দী এর ব্যাখ্যা দেন এভাবে: আমিই কি এর মালিক নই, এর সব কিছু কি আমার হাতে চলে না? কুরতুবী বলেন: এতে কেউ আমার সঙ্গে টক্কর দিতে পারে না। কুরতুবীতে আরও দুটি সংকীর্ণ ব্যাখ্যা আছে, এখানে শুধু তাদের উল্লেখ থাকল। নাক্কাশ বর্ণনা করেন, তার রাজত্ব ছিল চল্লিশ ফারসাখ লম্বা, চল্লিশ ফারসাখ চওড়া। আরেকটি নামহীন মতে, রাজত্ব মানে এখানে আলেকজান্দ্রিয়া। আয়াত নিজে শুধু মিসরের নাম বলে থেমে যায়।"
+          },
+          {
+            "en": "Then wa-hadhihi al-anharu tajri min tahti: and these rivers flowing beneath me. Al-Qurtubi notes two ways to parse the wa. It may join the rivers to the kingdom of Egypt, both being things he claims, with tajri describing their state. Or it may open a circumstantial clause, in which these rivers flow beneath me stands as a statement in its own right. He also records a difference in reading: the people of Madinah, al-Bazzi and Abu 'Amr voice the final ya, tahtiya, and the others read tahti.",
+            "bn": "এরপর ওয়া হাযিহিল আনহারু তাজরী মিন তাহতী: আর এই নদীগুলো আমার নিচ দিয়ে বয়ে চলছে। এখানকার ওয়া-কে কুরতুবী দুইভাবে পড়া যায় বলে জানান। এক, এটি নদীগুলোকে মিসরের রাজত্বের সঙ্গে জুড়ে দেয়, অর্থাৎ দুটোই তার দাবির জিনিস, আর তাজরী জানায় নদীগুলোর অবস্থা। দুই, এটি অবস্থা বোঝানোর ওয়া, যার পরে নতুন একটি বাক্য শুরু হয়: এই নদীগুলো আমার নিচ দিয়ে বয়ে চলছে। কিরাআতের একটি ভিন্নতাও তিনি উল্লেখ করেন। মদীনার কারীগণ, বাযযী ও আবু আমর শেষের ইয়া-তে যবর দিয়ে পড়েন তাহতিয়া, আর বাকিরা পড়েন তাহতী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beneath Me: Palace or Garden",
+          "bn": "আমার নিচে: প্রাসাদ, না বাগান"
+        },
+        "p": [
+          {
+            "en": "What does min tahti, beneath me, mean? The commentators give several answers and do not reduce them to one. The plainest is about place. Al-Baghawi glosses it as beneath my palaces, and the Muyassar as beneath my palace. As-Sa'di takes the rivers as the channels drawn off from the Nile, running through the midst of the palaces and orchards. Al-Baghawi and al-Qurtubi both identify the rivers as those of the Nile. Al-Qurtubi adds that the chief of them were four, and names four channels; that detail is only noted here.",
+            "bn": "মিন তাহতী, আমার নিচ দিয়ে, কথাটার মানে কী? তাফসীরকারেরা কয়েকটি উত্তর দেন, কোনো একটিতে নামিয়ে আনেন না। সবচেয়ে সরল উত্তরটা জায়গা নিয়ে। বাগাভী বলেন, আমার প্রাসাদগুলোর নিচ দিয়ে। মুয়াসসার বলে, আমার প্রাসাদের নিচ দিয়ে। সা'দীর মতে নদী মানে নীল নদ থেকে কেটে আনা খালগুলো, যেগুলো প্রাসাদ আর বাগানের মাঝ দিয়ে বয়ে যেত। বাগাভী ও কুরতুবী দুজনেই বলেন, এগুলো নীল নদেরই শাখা। কুরতুবী যোগ করেন, এর প্রধান শাখা ছিল চারটি, আর চারটিরই নাম বলেন। এ খুঁটিনাটি এখানে শুধু উল্লেখ করে রাখা হলো।"
+          },
+          {
+            "en": "At-Tabari reads min tahti as min bayni yadayya fi al-jinan: before me, in the gardens. He supports it with Qatada, who said they had gardens and rivers of water. Al-Baghawi relays Qatada in fuller words: they flow before me in my gardens and orchards. The Muyassar holds both glosses together, beneath my palace and before me in my orchards. Al-Hasan, in al-Baghawi, gives a different kind of answer: bi-amri, by my command. On that reading, beneath him means subject to his order, not lying under his feet.",
+            "bn": "তাবারী মিন তাহতী-র অর্থ করেন মিন বাইনি ইয়াদাইয়া ফিল জিনান: আমার সামনে, বাগানগুলোর মধ্যে। এর পক্ষে তিনি কাতাদার কথা আনেন: তাদের ছিল বাগান আর পানির নদী। বাগাভী কাতাদার কথাটা আরেকটু খুলে বলেন: নদীগুলো বয়ে যায় আমার সামনে দিয়ে, আমার বাগান আর ফলের বাগিচাগুলোর ভেতর দিয়ে। মুয়াসসার দুটো ব্যাখ্যাকেই একসঙ্গে ধরে: আমার প্রাসাদের নিচ দিয়ে, আর আমার সামনে, আমার বাগিচার ভেতর দিয়ে। বাগাভীর উদ্ধৃতিতে হাসান একেবারে অন্য ধরনের উত্তর দেন: বিআমরী, আমার হুকুমে। এ ব্যাখ্যায় নিচে মানে পায়ের তলায় নয়, তার হুকুমের অধীনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Banners, Treasure and a Tale",
+          "bn": "পতাকা, ধনভান্ডার আর এক গল্প"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers further readings, most of them under it is said. One places the rivers beneath his throne. Another takes min tahti to mean that his control runs through them. Ad-Dahhak, named by al-Qurtubi, reads the rivers as people: the commanders, chiefs and tyrants who march beneath my banner. A last, unnamed view takes the rivers as wealth, called rivers for their abundance and visibility, so that flowing beneath me means I hand them out to whoever follows me. Al-Qurtubi's reason: inducement and power lie in wealth, not in rivers.",
+            "bn": "কুরতুবী আরও কয়েকটি ব্যাখ্যা জড়ো করেন, বেশির ভাগই 'বলা হয়' দিয়ে। একটি মতে নদীগুলো বইত তার সিংহাসনের নিচ দিয়ে। আরেকটি মতে মিন তাহতী মানে নদীগুলোর উপর তার কর্তৃত্ব চলে। দাহহাক, যাঁর নাম কুরতুবী উল্লেখ করেছেন, নদী বলতে মানুষ বোঝেন: সেনাপতি, সর্দার আর দাপুটে লোকজন, যারা আমার পতাকার নিচে চলে। শেষ একটি নামহীন মতে নদী মানে ধনসম্পদ। প্রাচুর্য আর চোখে পড়ার মতো বলে সম্পদকে নদী বলা হয়েছে। তাহলে আমার নিচ দিয়ে বয়ে যায় মানে, আমার অনুসারীদের মধ্যে আমি তা বিলিয়ে দিই। কুরতুবী এর কারণ বলেন: লোভ দেখানো আর ক্ষমতা খাটানো চলে সম্পদ দিয়ে, নদী দিয়ে নয়।"
+          },
+          {
+            "en": "The same commentary also records, under it is said and with no chain, a tale that the Nile would stop flowing whenever Pharaoh held back his rein. It is mentioned here only so that a reader who meets it elsewhere knows its standing; nothing in this article rests on it. The verse itself claims only that the rivers flowed beneath him. Between the palace, the garden, the command, the banner and the treasury, the commentators name the sides and settle none, and this article leaves them as they are.",
+            "bn": "একই তাফসীরে 'বলা হয়' দিয়ে, কোনো সনদ ছাড়া, একটি গল্পও আছে: ফেরাউন লাগাম টেনে ধরলে নাকি নীল নদের পানি থেমে যেত। এখানে গল্পটির উল্লেখ শুধু এজন্য, যাতে অন্য কোথাও এটি চোখে পড়লে পাঠক এর মর্যাদা বুঝতে পারেন। এ লেখার কোনো কথাই এর উপর দাঁড়িয়ে নেই। আয়াত নিজে শুধু এটুকুই দাবি করে যে নদীগুলো তার নিচ দিয়ে বইত। প্রাসাদ, বাগান, হুকুম, পতাকা আর ধনভান্ডার, এর কোনটি ঠিক, তাফসীরকারেরা সে মীমাংসা করেননি। সবগুলো মত তাঁরা পাশাপাশি রেখেছেন, এ লেখাও সেগুলো সেভাবেই রেখে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Wanted Them to See",
+          "bn": "সে তাদের কী দেখাতে চাইল"
+        },
+        "p": [
+          {
+            "en": "The verse ends on a question: afala tubsirun, then do you not see? The verb has no object in the text, so the commentators supply one, and most supply a comparison. At-Tabari: do you not see the comfort and plenty I am in, and the poverty and halting tongue Musa is in? Ibn Kathir: do you not see the greatness and kingdom I am in, implying that Musa and his followers were poor and weak. The Muyassar: my greatness and strength, and Musa's weakness and poverty. Al-Qurtubi gives the same pairing.",
+            "bn": "আয়াত শেষ হয় একটি প্রশ্নে: আফালা তুবসিরূন, তোমরা কি তবু দেখো না? ক্রিয়াটির কোনো কর্ম আয়াতে নেই, তাই তাফসীরকারেরা তা জুড়ে দেন, আর বেশির ভাগই জুড়ে দেন একটা তুলনা। তাবারী: আমি যে আরাম-আয়েশ আর প্রাচুর্যে আছি, আর মূসা যে অভাব আর জড়তাভরা জিভ নিয়ে আছে, তোমরা কি তা দেখো না? ইবন কাসীর: আমার এই মহিমা আর রাজত্ব কি দেখো না? এর ইঙ্গিত, মূসা আর তাঁর অনুসারীরা গরিব ও দুর্বল। মুয়াসসার: আমার মহিমা আর শক্তি, আর মূসার দুর্বলতা আর দারিদ্র্য। কুরতুবীও একই জোড় দেন।"
+          },
+          {
+            "en": "Each of these glosses paraphrases what Pharaoh meant his listeners to see. They report his words; they do not endorse his picture of Musa (AS). Al-Baghawi keeps to Pharaoh alone: my greatness and the might of my kingdom. As-Sa'di likewise: this long and wide kingdom. A further view in al-Qurtubi, under it is said, makes the claim practical: my power to provide for you, and Musa's inability to do so. Here the comparison stays unspoken; 43:52 and 43:53 bring it into the open.",
+            "bn": "এর প্রতিটি ব্যাখ্যাই আসলে ফেরাউনের মনের কথার ভাষ্য: শ্রোতাদের সে কী দেখাতে চেয়েছিল। তাফসীরকারেরা তার কথা বর্ণনা করছেন, মূসা (আঃ) সম্পর্কে তার আঁকা ছবিকে সমর্থন করছেন না। বাগাভী শুধু ফেরাউনের দিকটাই রাখেন: আমার মহিমা আর আমার রাজত্বের দাপট। সা'দীও তেমনি: এই দীর্ঘ আর বিস্তৃত রাজত্ব। কুরতুবীতে 'বলা হয়' দিয়ে আরেকটি মত আছে, যা দাবিটিকে একেবারে হাতে-কলমে নিয়ে আসে: তোমাদের খরচ জোগানোর সামর্থ্য আমার আছে, মূসার নেই। এ আয়াতে তুলনাটা মুখে আসে না। ৪৩:৫২ আর ৪৩:৫৩ আয়াতে তা খোলাখুলি বলা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift He Took for Merit",
+          "bn": "দানকে নিজের কৃতিত্ব ভাবা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the most searching reading of the boast. The enemy of Allah, he writes, boasted of his rule over Egypt and of the share of this world that had been placed in his hands, and that share was istidraj from Allah, a gradual leading-on. Pharaoh reckoned that what he had, he had gained by his own hand and strength. On this reading he mistook what he had been allowed to hold for what he had earned.",
+            "bn": "বড়াইটার সবচেয়ে গভীর ব্যাখ্যা দেন তাবারী। তিনি লেখেন, আল্লাহর এই দুশমন মিসরের রাজত্ব নিয়ে আর তার হাতে তুলে দেওয়া দুনিয়ার ভাগ নিয়ে বড়াই করছিল। অথচ সেই ভাগ ছিল আল্লাহর পক্ষ থেকে ইসতিদরাজ, ধাপে ধাপে ঢিল দিয়ে টেনে নেওয়া। ফেরাউন ভেবেছিল, তার যা কিছু আছে, সব সে পেয়েছে নিজের হাতের জোরে আর নিজের শক্তিতে। এ ব্যাখ্যা অনুযায়ী, যা তাকে কিছুকাল ধরে রাখতে দেওয়া হয়েছিল, তাকেই সে ভেবে বসেছিল নিজের অর্জন।"
+          },
+          {
+            "en": "From that error at-Tabari traces the argument Pharaoh made. Since Musa (AS) had not reached the like of his wealth, Pharaoh ascribed lowliness to him, arguing to the ignorant among his people that if Musa were truthful in the signs he brought, and they were not sorcery, he would have won for himself kingship and plenty like his own. The reasoning runs: truth brings wealth, he lacks wealth, so he lacks truth. At-Tabari names its root as ignorance of Allah and self-deception at the respite Allah had granted him.",
+            "bn": "এই ভুল থেকেই তাবারী ফেরাউনের যুক্তিটা বের করে দেখান। মূসা (আঃ) তার মতো ধনসম্পদের নাগাল পাননি, তাই ফেরাউন তাঁকে হীন বলে প্রচার করল। তার সম্প্রদায়ের অজ্ঞ লোকদের সামনে সে যুক্তি দিল: মূসা যদি তার আনা নিদর্শনে সত্যবাদী হতো, আর সেগুলো যদি যাদু না হতো, তবে সে নিজের জন্যও আমার মতো রাজত্ব আর প্রাচুর্য জোগাড় করে নিত। যুক্তির ধাপগুলো এমন: সত্য থাকলে সম্পদ আসে, তার সম্পদ নেই, অতএব তার কাছে সত্যও নেই। তাবারীর মতে এর মূলে ছিল আল্লাহ সম্পর্কে অজ্ঞতা, আর আল্লাহর দেওয়া অবকাশ দেখে নিজেকে ধোঁকা দেওয়া।"
+          },
+          {
+            "en": "The Muyassar names what drove the words: disbelief, stubborn refusal, and barring others from the path of Allah. As-Sa'di, as already seen, says his kingdom had deceived him and his wealth and soldiers had pushed him into excess. Neither treats the speech as an honest mistake about evidence. Each reads it as refusal dressed as argument. Its answer comes in 43:55.",
+            "bn": "কোন জিনিস তাকে দিয়ে এ কথা বলিয়েছিল, মুয়াসসার তা স্পষ্ট বলে দেয়: কুফর, জেদ, আর মানুষকে আল্লাহর পথ থেকে আটকানো। সা'দীর কথা আগেই এসেছে: রাজত্ব তাকে ধোঁকায় ফেলেছিল, আর ধনসম্পদ ও সৈন্যসামন্ত তাকে সীমা ছাড়িয়ে নিয়ে গিয়েছিল। দুজনের কেউই এ ভাষণকে প্রমাণ বুঝতে না পারার সরল ভুল মনে করেন না। দুজনের চোখেই এটি যুক্তির পোশাক পরা প্রত্যাখ্যান। এর জবাব আসে ৪৩:৫৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Boasting of What Lies Outside",
+          "bn": "নিজের বাইরের জিনিসে বড়াই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his comment with a sentence that turns the verse into a measure. This, he says, came from Pharaoh's extreme ignorance, for he boasted of a matter outside his own self, and did not boast of praiseworthy qualities or sound deeds. The kingdom, the rivers and the palaces were all external to him. None of them was a virtue he possessed, and none was an act of his that could be weighed as good. Take them away and the speech has nothing left to say.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন এমন একটি বাক্যে, যা আয়াতটিকে একটা মাপকাঠি বানিয়ে দেয়। তিনি বলেন, এ ছিল ফেরাউনের চরম মূর্খতা। সে বড়াই করেছে এমন জিনিস নিয়ে, যা তার নিজের সত্তার বাইরে। প্রশংসার যোগ্য কোনো গুণ বা ঠিকঠাক কোনো কাজ নিয়ে সে বড়াই করেনি। রাজত্ব, নদী, প্রাসাদ, সবই ছিল তার বাইরের জিনিস। এর কোনোটিই তার ভেতরের কোনো গুণ নয়। কোনোটিই তার নিজের এমন কোনো কাজ নয়, যাকে ভালো আমল বলে ওজন করা যায়। এগুলো সরিয়ে নিলে ভাষণটার আর বলার কিছুই থাকে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 43:46 to 43:51 as a group, explains why the story is told here. The Makkan disbelievers objected that the Prophet ﷺ was not a wealthy man, and Pharaoh had raised the same doubt against Musa (AS): as ruler of Egypt, owner of palaces with rivers flowing beneath them, how could Musa claim to be a prophet against him? The surah has already heard the same measure of rank in the Makkans' words at 43:31, and has weighed such wealth at 43:35.",
+            "bn": "মাআরিফুল কুরআন ৪৩:৪৬ থেকে ৪৩:৫১ পর্যন্ত আয়াতগুলোর একসঙ্গে ব্যাখ্যা দিয়েছে, আর জানিয়েছে কাহিনিটা এখানে কেন এসেছে। মক্কার কাফিররা আপত্তি তুলেছিল, নবী ﷺ তো ধনী মানুষ নন। ফেরাউনও মূসা (আঃ)-এর বিরুদ্ধে ঠিক এই সন্দেহই তুলেছিল। তার কথা ছিল, আমি মিসরের শাসক, প্রাসাদের মালিক, যার নিচ দিয়ে নদী বয়ে যায়। আমার মোকাবিলায় মূসা নবী হওয়ার দাবি করে কীভাবে? মর্যাদা মাপার এই একই মানদণ্ড সূরাটি আগেই শুনিয়েছে ৪৩:৩১ আয়াতে মক্কাবাসীদের মুখে, আর ৪৩:৩৫ আয়াতে এমন সম্পদের ওজনও মেপে দিয়েছে।"
+          },
+          {
+            "en": "No commentary fetched for this verse attaches a sound hadith to it, and none gives an occasion of revelation for it. Al-Qurtubi ends his comment with two anecdotes, given without chains, about later governors of Egypt, one involving Harun ar-Rashid and the other 'Abdallah ibn Tahir, each making light of the land Pharaoh boasted of. They are mentioned here so that their standing is clear, and nothing in this article is built on them.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয় না। কোনোটিতে আয়াত নাযিলের কোনো উপলক্ষও বলা হয়নি। কুরতুবী তাঁর ব্যাখ্যা শেষ করেন পরবর্তী কালের মিসরের শাসনভার নিয়ে দুটি ঘটনা দিয়ে, কোনোটির সনদ নেই। একটি হারুন আর-রশীদকে ঘিরে, অন্যটি আবদুল্লাহ ইবন তাহিরকে ঘিরে। দুটিতেই, যে দেশ নিয়ে ফেরাউন বড়াই করেছিল, তাকে তুচ্ছ করে দেখা হয়েছে। এখানে ঘটনা দুটির উল্লেখ শুধু এজন্য, যাতে এদের মর্যাদা পরিষ্কার থাকে। এ লেখার কোনো কথা এদের উপর দাঁড়ানো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pharaoh's Words as My Mirror",
+          "bn": "ফেরাউনের কথায় নিজের মুখ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: Pharaoh and the people he addressed, in one story. It licenses nothing against any living person or community, in Egypt or anywhere else. It is no text for naming a present-day ruler as Pharaoh, and none for treating any country, its rivers or its people as the subject of this verse. Its use is as a warning to the one who reads it, not as a verdict to pass on others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: ফেরাউন আর সে যাদের উদ্দেশে কথা বলেছিল তারা, একটিমাত্র কাহিনিতে। মিসরে হোক বা অন্য কোথাও, কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজকের কোনো শাসককে ফেরাউন বলে দাগিয়ে দেওয়ার দলিলও এটি নয়। কোনো দেশ, তার নদী বা তার মানুষকে এ আয়াতের বিষয় বানানোরও সুযোগ নেই। এর কাজ পাঠককে নিজের ব্যাপারে সতর্ক করা, অন্যের উপর রায় দেওয়া নয়।"
+          },
+          {
+            "en": "Read inward, the verse asks what I reach for when I want to be heard. A title, a salary, a house, a following: each can be given and taken, and none is a quality of mine. As-Sa'di's measure applies to the reader first. The question afala tubsirun can be turned back on whoever asks it: do I see what I hold as a trust, or as proof that I am right? And when someone brings the truth without wealth or polish, do I weigh what they say, or what they have?",
+            "bn": "নিজের দিকে ফিরিয়ে পড়লে আয়াতটি জানতে চায়, মানুষ আমার কথা শুনুক, এ জন্য আমি কিসের আশ্রয় নিই। পদবি, বেতন, বাড়ি, অনুসারীর দল, এর প্রতিটিই দেওয়া যায়, কেড়েও নেওয়া যায়। এর কোনোটিই আমার নিজের গুণ নয়। সা'দীর মাপকাঠি তাই সবার আগে পাঠকের নিজের জন্য। আফালা তুবসিরূন প্রশ্নটা প্রশ্নকর্তার দিকেই ঘুরিয়ে দেওয়া যায়। আমার হাতে যা আছে, তাকে কি আমানত হিসেবে দেখি, নাকি নিজের ঠিক হওয়ার প্রমাণ হিসেবে? আর কেউ যখন টাকাপয়সা বা চটক ছাড়াই সত্য নিয়ে আসে, আমি কি তার কথার ওজন করি, নাকি তার সম্পদের?"
+          }
+        ]
+      }
+    ]
+  },
   "43:53": {
     "sections": [
       {

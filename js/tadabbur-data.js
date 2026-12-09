@@ -53429,6 +53429,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember Allah in ease as you do in hardship: thank Him when favour comes, and do not let your prayer wait for pain before it begins.",
     "lessonBn": "কষ্টের সময় যেমন আল্লাহকে স্মরণ করেন, সুখের সময়ও তেমনি করুন: নিয়ামত এলে শোকর আদায় করুন, আর দু'আ শুরু করার জন্য বিপদের অপেক্ষায় থাকবেন না।"
+  },
+  "43:51": {
+    "reflectionEn": "The affliction had come and been lifted, and the promise to believe had been broken at once. Now Pharaoh calls out among his people: is the kingdom of Egypt not mine, and these rivers flowing beneath me? Do you not see? He answers the signs with an inventory. Everything he points to lies outside him: land, water, palaces, rank. None of it is a quality of his own, and all of it was given and could be taken. The verses that follow show where the boast ended. I may never say such words aloud, but I can think them. When I want to be believed, what do I point to? And when something I hold is admired, do I remember who placed it in my hands?",
+    "reflectionBn": "বিপদ এসেছিল, আবার সরেও গিয়েছিল। আর ঈমান আনার ওয়াদা ভাঙতে তাদের একটুও দেরি হয়নি। এবার ফেরাউন তার লোকদের মধ্যে ঘোষণা দেয়: মিসরের রাজত্ব কি আমার নয়? এই নদীগুলো কি আমার নিচ দিয়ে বয়ে যাচ্ছে না? তোমরা কি দেখো না? নিদর্শনের জবাবে সে শোনায় নিজের সম্পত্তির ফর্দ। যেদিকেই সে আঙুল তোলে, সবই তার বাইরের জিনিস: জমি, পানি, প্রাসাদ, ক্ষমতা। এর কোনোটিই তার নিজের কোনো গুণ নয়। সবই তাকে দেওয়া হয়েছিল, আর সবই কেড়ে নেওয়া যেত। বড়াইয়ের শেষটা কোথায় গিয়ে ঠেকল, পরের আয়াতগুলো তা দেখায়। এমন কথা হয়তো আমি কখনো মুখে বলি না, কিন্তু মনে মনে ভাবতে পারি। মানুষ আমার কথা বিশ্বাস করুক, এ জন্য আমি কিসের দিকে আঙুল তুলি? আর আমার হাতের কোনো জিনিসের তারিফ হলে মনে পড়ে কি, কে সেটা আমার হাতে তুলে দিয়েছেন?",
+    "pointsEn": [
+      "When I want to win an argument, do I reach for evidence, or for what I own, my title, or the people behind me?",
+      "Which blessing in my life have I quietly begun to treat as something I gained by my own hand and strength?",
+      "Have I ever judged whether someone was telling the truth by their wealth, their fluency or their standing?",
+      "If everything outside me were taken away tomorrow, what qualities or deeds would be left to speak for me?",
+      "When I am given time after a wrong, do I read it as approval, or as a chance to turn back?"
+    ],
+    "pointsBn": [
+      "তর্কে জিততে চাইলে আমি কি প্রমাণ খুঁজি, নাকি হাত বাড়াই নিজের সম্পদ, পদবি বা পেছনের লোকজনের দিকে?",
+      "জীবনের কোন নিয়ামতটাকে আমি চুপচাপ নিজের হাতের জোরে কামানো জিনিস ভাবতে শুরু করেছি?",
+      "কেউ সত্য বলছে কি না, তা কি আমি কখনো তার টাকাপয়সা, কথার জোর বা সামাজিক অবস্থান দেখে বিচার করেছি?",
+      "কাল যদি আমার বাইরের সবকিছু কেড়ে নেওয়া হয়, তবে আমার পক্ষে কথা বলার মতো কোন গুণ বা কোন আমল বাকি থাকবে?",
+      "কোনো অন্যায়ের পরও যখন সময় পাই, আমি কি সেটাকে সম্মতি ভাবি, নাকি ফিরে আসার সুযোগ?"
+    ],
+    "lessonEn": "What you hold was given and can be taken: boast of nothing outside yourself, and never weigh the truth by the wealth or rank of the one who brings it.",
+    "lessonBn": "আপনার হাতে যা আছে তা দেওয়া হয়েছে, কেড়েও নেওয়া যায়। নিজের বাইরের কোনো কিছু নিয়ে বড়াই করবেন না, আর সত্য যিনি আনেন তাঁর টাকাপয়সা বা পদমর্যাদা দিয়ে কখনো সত্যকে মাপবেন না।"
   }
 };
 
