@@ -46077,6 +46077,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Put the Hereafter ahead of this world's comforts, come to Allah's way to learn from it rather than to bend it, and help others onto it instead of turning them away.",
     "lessonBn": "দুনিয়ার আরামের আগে পরকালকে রাখুন, আল্লাহর পথকে বাঁকাতে নয়, তা থেকে শিখতে আসুন, আর অন্যদের সে পথ থেকে ফিরিয়ে না দিয়ে তাতে উঠতে সাহায্য করুন।"
+  },
+  "12:110": {
+    "reflectionEn": "The verse picks the story up at its far end. Messengers had called their peoples for years, been mocked, and watched the warned punishment fail to arrive, until hope that those peoples would believe ran out and the promise seemed, on every side, to have been called a lie. That is the moment the help came. Nothing here says the wait was short, or that those who waited were spared its weight. It says the delay had a limit, and Someone other than them set it. When I measure Allah's promise by my own clock, what do I conclude once the clock runs past? And when I am the one being given time, do I mistake it for safety?",
+    "reflectionBn": "আয়াতটি কাহিনিকে ধরেছে একেবারে শেষ প্রান্তে। রাসূলগণ বছরের পর বছর নিজ নিজ কওমকে ডেকেছেন, ঠাট্টা সয়েছেন, আর যে শাস্তির সতর্কবাণী দিয়েছিলেন তা আসতে দেরি হতে দেখেছেন। শেষে কওমের ঈমান আনার আশা ফুরিয়ে গেছে, চারদিক থেকে মনে হয়েছে প্রতিশ্রুতিটাকে মিথ্যা বলে উড়িয়ে দেওয়া হয়েছে। ঠিক তখনই সাহায্য এসেছে। আয়াত বলে না যে অপেক্ষা ছোট ছিল, বা যাঁরা অপেক্ষা করেছেন তাঁদের উপর এর ভার পড়েনি। আয়াত বলে, দেরিরও একটা সীমা ছিল, আর সে সীমা টেনেছেন অন্য কেউ, তাঁরা নন। আল্লাহর ওয়াদাকে যখন আমি নিজের ঘড়ি দিয়ে মাপি, ঘড়ির কাঁটা পেরিয়ে গেলে কী সিদ্ধান্তে পৌঁছাই? আর যখন আমাকেই সময় দেওয়া হচ্ছে, আমি কি সেটাকে নিরাপত্তা ভেবে বসি?",
+    "pointsEn": [
+      "Where in my life have I quietly decided that a delay from Allah means a refusal?",
+      "When I have been given time after a wrong, have I used it to turn back, or taken it as proof that nothing will follow?",
+      "Do I keep doing what is right for people who show no sign of responding, or does my effort depend on seeing results?",
+      "Who around me is carrying a long trial, and how can I stand beside them so that their faith is not left to wear down alone?",
+      "What would it look like for me to wait this week with patience rather than with complaint?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গায় আমি চুপচাপ ধরে নিয়েছি যে আল্লাহর দেরি মানেই না?",
+      "কোনো অন্যায়ের পর যখন আমাকে সময় দেওয়া হয়েছে, আমি কি তা ফিরে আসার কাজে লাগিয়েছি, নাকি একে প্রমাণ ধরেছি যে কিছুই হবে না?",
+      "যারা সাড়া দেওয়ার কোনো লক্ষণই দেখায় না, তাদের জন্যও কি আমি ঠিক কাজটা করে যাই, নাকি ফল দেখলে তবেই আমার চেষ্টা চলে?",
+      "আমার আশপাশে কে দীর্ঘ পরীক্ষার ভার বইছে? কীভাবে তার পাশে দাঁড়াতে পারি, যাতে তার ঈমান একা একা ক্ষয়ে না যায়?",
+      "এ সপ্তাহে অভিযোগ নয়, সবর নিয়ে অপেক্ষা করা আমার বেলায় দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Keep faith and keep working when Allah's help seems late, for it comes at its appointed time, and treat any respite you are given as time to turn back.",
+    "lessonBn": "আল্লাহর সাহায্য দেরিতে আসছে মনে হলেও ঈমান ধরে রাখুন, কাজ চালিয়ে যান, কারণ তা আসে তার নির্ধারিত সময়েই। আর নিজে অবকাশ পেলে সেটাকে ফিরে আসার সময় হিসেবে কাজে লাগান।"
   }
 };
 

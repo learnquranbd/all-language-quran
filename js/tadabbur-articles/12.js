@@ -8426,5 +8426,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "12:110": {
+    "sections": [
+      {
+        "h": {
+          "en": "Respite Until Hope Ran Out",
+          "bn": "আশা ফুরানো পর্যন্ত অবকাশ"
+        },
+        "p": [
+          {
+            "en": "The verse finishes a sentence that 12:109 began. At-Tabari reads the two together: We sent before you only men from the towns; they called those to whom they were sent, who denied them and rejected what they brought from Allah, until the messengers despaired. Hatta, until, assumes a long stretch before it. As-Sa'di names that stretch: Allah gives the deniers respite so that they may return to the truth, and keeps giving it until the hostility against the messengers reaches its utmost. Only then does the verse turn: ja'ahum nasruna, Our help came to them.",
+            "bn": "১২:১০৯ যে বাক্য শুরু করেছিল, এ আয়াত তা শেষ করে। তাবারী দুটি আয়াত একসঙ্গে পড়েন: তোমার আগে আমি জনপদের পুরুষদেরই পাঠিয়েছি। তাঁরা যাদের কাছে প্রেরিত হয়েছিলেন তাদের ডেকেছেন, আর তারা তাঁদের মিথ্যাবাদী বলেছে, আল্লাহর কাছ থেকে আনা বার্তা ফিরিয়ে দিয়েছে, শেষে রাসূলগণ নিরাশ হয়েছেন। হাত্তা, অর্থাৎ শেষ পর্যন্ত, শব্দটাই বলে দেয় এর আগে দীর্ঘ সময় পেরিয়েছে। সা'দী সে সময়ের নাম দেন অবকাশ। অস্বীকারকারীরা যাতে সত্যে ফিরে আসে, আল্লাহ তাদের সময় দেন, দিতেই থাকেন, যতক্ষণ না রাসূলদের উপর তাদের চাপ চরমে পৌঁছায়। তখনই আয়াতের মোড় ঘোরে: জা-আহুম নাসরুনা, তাঁদের কাছে আমার সাহায্য এল।"
+          },
+          {
+            "en": "Al-Muyassar reads the verse as addressed to the Prophet ﷺ: do not hurry victory over those who deny you, for the messengers before you did not receive it at once, for a wisdom Allah knows; in this, it says, is consolation for him. Ma'arif al-Qur'an names the doubt the verse answers: the Makkans had heard warnings of punishment for a long time, seen none arrive, and grown bolder. Ibn Kathir opens with the general rule that Allah's help comes down on His messengers when their circumstances are tightest, citing 2:214. The verse's hardest words sit in its middle.",
+            "bn": "মুয়াসসার আয়াতটিকে নবী ﷺ-এর প্রতি সম্বোধন হিসেবে পড়ে: যারা আপনাকে অস্বীকার করছে, তাদের বিরুদ্ধে বিজয়ের জন্য তাড়াহুড়া করবেন না। আপনার আগের রাসূলদের কাছেও তা সঙ্গে সঙ্গে আসেনি, এর পেছনে আল্লাহর জানা হিকমত ছিল। মুয়াসসারের ভাষায়, এতে নবী ﷺ-এর জন্য সান্ত্বনা আছে। মাআরিফুল কুরআন বলে, আয়াতটি মক্কাবাসীর একটা সন্দেহের জবাব। তারা অনেক দিন ধরে শাস্তির সতর্কবাণী শুনছিল, কিন্তু কোনো শাস্তি আসতে দেখেনি, তাই আরও দুঃসাহসী হয়ে উঠেছিল। ইবন কাসীর শুরু করেন সাধারণ নিয়ম দিয়ে: অবস্থা যখন সবচেয়ে সংকীর্ণ, তখনই আল্লাহর সাহায্য তাঁর রাসূলদের উপর নামে। প্রমাণ হিসেবে তিনি ২:২১৪ উল্লেখ করেন। তবে আয়াতের সবচেয়ে কঠিন কথাগুলো রয়েছে এর মাঝখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kudhibu or Kudhdhibu",
+          "bn": "কুযিবূ, নাকি কুয্যিবূ"
+        },
+        "p": [
+          {
+            "en": "Wa-zannu annahum qad kudhibu: and they thought that they had been... The last verb is read in several ways, and the meaning moves with the vowels. Read light, kudhibu, as the printed text has it, it means they had been lied to. At-Tabari gives this as the reading of some readers of Madina and most readers of Kufa; al-Baghawi names the Kufans and Abu Ja'far, and al-Qurtubi lists 'Asim, Hamza and al-Kisa'i, with Ibn 'Abbas and Ibn Mas'ud among those who read it so. Read doubled, kudhdhibu, it means they had been called liars, which at-Tabari gives as the reading of most readers of Madina, Basra and Sham.",
+            "bn": "ওয়া যান্নূ আন্নাহুম কাদ কুযিবূ: আর তারা ভাবল যে তাদের... শেষ ক্রিয়াটির একাধিক পাঠ আছে, আর স্বরচিহ্ন বদলালে অর্থও বদলায়। হালকা করে পড়লে কুযিবূ, ছাপা মুসহাফে যেমন আছে। অর্থ, তাদের মিথ্যা বলা হয়েছে। তাবারীর বর্ণনায় এটি মদীনার কিছু কারী আর কূফার অধিকাংশ কারীর পাঠ। বাগাভী নাম নেন কূফাবাসী ও আবূ জা'ফরের, আর কুরতুবীর তালিকায় আছেন আসিম, হামযা ও কিসাঈ। ইবন আব্বাস (রাঃ) ও ইবন মাসঊদ (রাঃ)-ও কুরতুবীর মতে এভাবেই পড়তেন। যাল দ্বিত্ব করে পড়লে কুয্যিবূ, অর্থ তাদের মিথ্যাবাদী বলা হয়েছে। তাবারী বলেন, মদীনা, বসরা ও শামের অধিকাংশ কারী এভাবে পড়তেন।"
+          },
+          {
+            "en": "'A'isha read it doubled, Ibn Kathir reports, and al-Baghawi says she objected to the light reading. A third reading is reported from Mujahid: kadhabu, with both vowels open, meaning they lied. Al-Qurtubi names Humayd beside him. At-Tabari will not allow it to be recited, because the authoritative readers of the cities agree against it, though he grants that, were it allowed, it could carry a sound meaning. Kudhibu and kudhdhibu are both recited, and neither is set aside here. What divides the commentators is who did the thinking, and whose word was doubted.",
+            "bn": "ইবন কাসীর জানান, আয়েশা (রাঃ) দ্বিত্ব দিয়ে পড়তেন। আর বাগাভী বলেন, হালকা পাঠে তাঁর আপত্তি ছিল। তৃতীয় একটি পাঠ বর্ণিত হয়েছে মুজাহিদ থেকে: কাযাবূ, দুটো অক্ষরেই যবর, অর্থ তারা মিথ্যা বলেছে। কুরতুবী তাঁর পাশে হুমাইদের নামও রাখেন। তাবারী এ পাঠে তিলাওয়াতের অনুমতি দেন না, কারণ বিভিন্ন শহরের নির্ভরযোগ্য কারীরা একমত হয়ে এর বিপরীত পড়েছেন। তবে তিনি মানেন, অনুমতি থাকলে এরও একটা সঠিক অর্থ দাঁড়াতে পারত। কুযিবূ আর কুয্যিবূ দুটোই তিলাওয়াত করা হয়, এখানে কোনোটাকেই বাদ দেওয়া হচ্ছে না। তাফসীরকারদের মধ্যে আসল প্রশ্ন হলো, ভাবনাটা কার, আর সন্দেহ পড়েছিল কার কথার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Thought the Promise False?",
+          "bn": "প্রতিশ্রুতিকে মিথ্যা ভাবল কারা?"
+        },
+        "p": [
+          {
+            "en": "On the light reading, the commonest explanation shifts the subject of they thought. Ibn 'Abbas, through route after route in at-Tabari, says: the messengers despaired of their peoples answering them, and their peoples thought the messengers had lied to them. Ibn Kathir lists the same from him through Sa'id b. Jubayr, 'Imran b. al-Harith as-Sulami, 'Ali b. Abi Talha and al-'Awfi. At-Tabari carries it too from Mujahid, ad-Dahhak and Ibn Zayd, and from Ibn Mas'ud through Tamim b. Hadhlam: the messengers despaired of their peoples' faith, and their peoples, when the matter was slow, thought the messengers had been given a false promise.",
+            "bn": "হালকা পাঠে সবচেয়ে প্রচলিত ব্যাখ্যায় 'তারা ভাবল' ক্রিয়ার কর্তা বদলে যায়। তাবারীতে একের পর এক সনদে ইবন আব্বাস (রাঃ) বলেন: রাসূলগণ নিরাশ হলেন যে তাঁদের কওম সাড়া দেবে, আর কওম ভাবল রাসূলরা তাদের মিথ্যা বলেছেন। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে একই কথা তুলে ধরেন সাঈদ ইবন জুবাইর, ইমরান ইবনুল হারিস আস-সুলামী, আলী ইবন আবী তালহা ও আওফীর সূত্রে। তাবারী এটি মুজাহিদ, দাহহাক ও ইবন যাইদ থেকেও এনেছেন। তামীম ইবন হাযলামের সূত্রে ইবন মাসঊদ (রাঃ) থেকেও তাবারী বর্ণনা করেন: রাসূলগণ কওমের ঈমানের ব্যাপারে নিরাশ হলেন, আর কওম দেখল ব্যাপারটা আসতে দেরি হচ্ছে, তখন তারা ভাবল রাসূলদের মিথ্যা ওয়াদা দেওয়া হয়েছে।"
+          },
+          {
+            "en": "At-Tabari adopts this reading and this explanation, and argues for it from the context. The verse comes straight after the question whether they have not travelled the land and seen the end of those before them, so the despair was over the faith of peoples later destroyed, and the they who thought must be those same destroyed nations. The words that follow, fa-nujjiya man nasha', make it plainer: the ones destroyed were those who thought the messengers had lied to them, and denied them on the strength of that thought. On this reading no doubt is placed in any messenger's heart at all.",
+            "bn": "তাবারী এ পাঠ ও এ ব্যাখ্যাই গ্রহণ করেন, আর এর পক্ষে যুক্তি দেন আগের-পরের আয়াত থেকে। আয়াতটি এসেছে ঠিক এ প্রশ্নের পর: তারা কি পৃথিবীতে ঘুরে দেখেনি তাদের পূর্ববর্তীদের পরিণাম কী হয়েছিল? কাজেই রাসূলদের হতাশা ছিল সেই কওমগুলোর ঈমান নিয়ে, যারা পরে ধ্বংস হয়েছে। তাই 'তারা ভাবল' বাক্যের কর্তাও সেই ধ্বংসপ্রাপ্ত জাতিগুলো। পরের কথা, ফানুজ্জিয়া মান নাশা, ব্যাপারটা আরও স্পষ্ট করে। যারা ধ্বংস হয়েছে, তারাই ভেবেছিল রাসূলরা তাদের মিথ্যা বলেছেন, আর সেই ভাবনার জোরেই তাঁদের অস্বীকার করেছিল। এ পাঠে কোনো রাসূলের মনে সন্দেহের কথা আসেই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Surah He Dreaded Reaching",
+          "bn": "যে সূরা পড়তে তার ভয় হতো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari keeps two scenes that show how heavily this verse could sit on a believer. A young man of Quraysh asked Sa'id b. Jubayr how he read this word, for whenever he reached it, he said, he wished he had never read the surah. Sa'id answered: yes, until the messengers despaired of their peoples believing them, and those to whom they were sent thought the messengers had lied. Ad-Dahhak b. Muzahim, hearing it, exclaimed that he had never seen the like of a man called to knowledge who hangs back, and that a journey to Yemen for this answer would have been little.",
+            "bn": "তাবারী দুটি দৃশ্য ধরে রেখেছেন, যাতে বোঝা যায় এ আয়াত একজন মুমিনের মনে কতটা ভার হয়ে বসতে পারত। কুরাইশের এক যুবক সাঈদ ইবন জুবাইরকে জিজ্ঞেস করল, আপনি এ শব্দটা কীভাবে পড়েন? সে বলল, যখনই এখানে পৌঁছাই, মনে হয় এ সূরা না পড়লেই ভালো হতো। সাঈদ উত্তর দিলেন: হ্যাঁ, শেষে রাসূলগণ নিরাশ হলেন যে তাঁদের কওম তাঁদের বিশ্বাস করবে, আর যাদের কাছে তাঁদের পাঠানো হয়েছিল তারা ভাবল রাসূলরা মিথ্যা বলেছেন। দাহহাক ইবন মুযাহিম তা শুনে বলে উঠলেন, জ্ঞানের দিকে ডাক পেয়েও কেউ এভাবে দ্বিধা করে, এমন আর দেখিনি! এ উত্তরের জন্য ইয়েমেন পর্যন্ত সফর করলেও তা কম হতো।"
+          },
+          {
+            "en": "In the second, Muslim b. Yasar told Sa'id that one verse had reached the very depths of him: if the messengers thought they had been lied to, or if we think they lied, that is death. Sa'id gave him the same answer, that the messengers despaired of their peoples responding and their peoples thought the messengers had lied to them, and then recited to the end of the verse. Muslim stood, embraced him and said: may Allah relieve you as you have relieved me. Ibn Kathir relays both through at-Tabari. These are the words of Successors, not of the Prophet ﷺ, and what they record is a relief.",
+            "bn": "দ্বিতীয় দৃশ্যে মুসলিম ইবন ইয়াসার সাঈদকে বললেন, একটা আয়াত আমার ভেতরটা একেবারে নাড়িয়ে দিয়েছে। রাসূলরা যদি ভেবে থাকেন তাঁদের মিথ্যা বলা হয়েছে, কিংবা আমরা যদি ভাবি তাঁরা মিথ্যা বলেছেন, তবে তো সেটা মৃত্যু। সাঈদ একই উত্তর দিলেন: রাসূলগণ নিরাশ হলেন যে কওম সাড়া দেবে, আর কওম ভাবল রাসূলরা তাদের মিথ্যা বলেছেন। তারপর তিনি আয়াতের শেষ পর্যন্ত পড়লেন। মুসলিম উঠে দাঁড়িয়ে তাঁকে জড়িয়ে ধরলেন আর বললেন, আপনি যেমন আমার দুশ্চিন্তা দূর করলেন, আল্লাহ তেমনি আপনার দুশ্চিন্তা দূর করুন। ইবন কাসীর দুটি ঘটনাই তাবারীর সূত্রে আনেন। এগুলো তাবেঈদের কথা, নবী ﷺ-এর নয়। আর এগুলো যা ধরে রেখেছে, তা হলো স্বস্তির এক মুহূর্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denied, and Certain of It",
+          "bn": "প্রত্যাখ্যাত, এবং সে ব্যাপারে নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "On the doubled reading, kudhdhibu, the messengers stay the subject, and they are the ones denied. Al-Hasan and Qatada, in at-Tabari, take zann here as certainty: the messengers became sure that there was no good and no faith left in their peoples. Al-Baghawi gives this as Qatada's meaning, and al-Muyassar paraphrases the verse the same way: they were certain their peoples had denied them, with no hope remaining of their faith. At-Tabari records the view along with a line of old Arabic poetry that uses zann for knowing, and then objects to it.",
+            "bn": "দ্বিত্বসহ পাঠে, কুয্যিবূ, কর্তা রাসূলগণই থাকেন, আর প্রত্যাখ্যাত হয়েছেন তাঁরাই। তাবারীর বর্ণনায় হাসান বসরী ও কাতাদা এখানে যন্ন শব্দকে নিশ্চিত জ্ঞান অর্থে নেন: রাসূলগণ নিশ্চিত হয়ে গেলেন যে তাঁদের কওমের মধ্যে আর কোনো কল্যাণ নেই, ঈমানও নেই। বাগাভী এটিকে কাতাদার ব্যাখ্যা বলে উল্লেখ করেন। মুয়াসসারও একইভাবে অর্থ করে: তাঁরা নিশ্চিত হলেন কওম তাঁদের মিথ্যাবাদী বলেছে, তাদের ঈমান আনার আর কোনো আশা নেই। তাবারী মতটি উদ্ধৃত করেন, সঙ্গে প্রাচীন আরবি কবিতার একটি পঙক্তিও আনেন, যেখানে যন্ন জানা অর্থে এসেছে। তারপর তিনি এর বিরুদ্ধে আপত্তি তোলেন।"
+          },
+          {
+            "en": "His objection has two parts. None of the Companions whose words he has gathered took zann here as certainty. And Arabs use zann for knowledge only when it reaches someone by report, never for what he sees with his own eyes; no one says I suppose I am alive. The messengers watched and heard their peoples deny them, so supposing is the wrong word for that. Al-Qurtubi, with the word it is said, keeps zann in its usual sense: the messengers feared that doubt might enter their followers' hearts. That points to the explanation 'A'isha gave.",
+            "bn": "তাঁর আপত্তির দুটি দিক। প্রথমত, যে সাহাবীদের কথা তিনি সংগ্রহ করেছেন, তাঁদের কেউই এখানে যন্নকে নিশ্চিত জ্ঞান অর্থে নেননি। দ্বিতীয়ত, আরবরা যন্ন শব্দ জ্ঞান অর্থে ব্যবহার করে কেবল সে জ্ঞানের বেলায়, যা খবরের মাধ্যমে আসে। নিজ চোখে দেখা জিনিসের বেলায় করে না। কেউ বলে না, আমার ধারণা আমি জীবিত। রাসূলগণ নিজ চোখে দেখেছেন, নিজ কানে শুনেছেন কওম তাঁদের অস্বীকার করছে, তাই সেখানে 'ধারণা করলেন' কথাটা খাটে না। কুরতুবী 'বলা হয়' বলে যন্নকে তার সাধারণ অর্থেই রাখেন: রাসূলগণ আশঙ্কা করলেন, তাঁদের অনুসারীদের মনে সন্দেহ ঢুকে পড়তে পারে। এ কথা আমাদের নিয়ে যায় আয়েশা (রাঃ)-এর দেওয়া ব্যাখ্যার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ma'adha Allah, Said 'A'isha",
+          "bn": "মাআযাল্লাহ, বললেন আয়েশা (রাঃ)"
+        },
+        "p": [
+          {
+            "en": "A third explanation keeps the light reading with the messengers as its subject, and it is the verse's hardest point. At-Tabari reports through Ibn Abi Mulayka that Ibn 'Abbas recited it light and said: they were human; they weakened and despaired. By another route he recited 2:214, and Ibn Abi Mulayka explains that he took it to mean they weakened and thought they had been let down. Ibn Mas'ud, through Masruq, read it light and said: it is what you dislike. Ibn Kathir notes that these two reports conflict with what others narrate from the same two Companions.",
+            "bn": "তৃতীয় এক ব্যাখ্যা হালকা পাঠ রাখে, তবে কর্তা ধরে রাসূলদেরই। আয়াতের সবচেয়ে কঠিন জায়গা এটাই। তাবারী ইবন আবী মুলাইকার সূত্রে বর্ণনা করেন, ইবন আব্বাস (রাঃ) হালকা পাঠে আয়াতটি পড়লেন আর বললেন: তাঁরা মানুষ ছিলেন, দুর্বল হয়ে পড়েছিলেন, নিরাশ হয়েছিলেন। আরেক সূত্রে তিনি ২:২১৪ পড়লেন, আর ইবন আবী মুলাইকা ব্যাখ্যা করেন, তিনি এর অর্থ নিয়েছিলেন এই যে, তাঁরা দুর্বল হয়ে ভেবেছিলেন তাঁদের সঙ্গে কথা রাখা হয়নি। মাসরূকের সূত্রে ইবন মাসঊদ (রাঃ)-ও হালকা পড়েছেন, আর বলেছেন: এটা সেটাই, যা তোমরা অপছন্দ করো। ইবন কাসীর মন্তব্য করেন, এ দুই সাহাবী থেকে অন্যরা যা বর্ণনা করেছেন, এ দুটি বর্ণনা তার বিপরীত।"
+          },
+          {
+            "en": "Al-Bukhari (4695) records 'Urwa's questions to her: \"Narrated `Urwa bin Az-Zubair: That when he asked `Aisha about the statement of Allah \"Until when the Apostles gave up hope (of their people).\" (12.110) she told him (its meaning), `Urwa added, \"I said, 'Did they (Apostles) suspect that they were betrayed (by Allah) or that they were treated as liars by (their people)?' `Aisha said, '(They suspected) that they were treated as liars by (their people),' I said, 'But they were sure that their people treated them as liars and it was not a matter of suspicion.' She said, 'Yes, upon my life they were sure about it.'",
+            "bn": "বুখারী (৪৬৯৫) আয়েশা (রাঃ)-এর কাছে উরওয়ার প্রশ্নগুলো লিপিবদ্ধ করেছেন। উরওয়া ইবনুয যুবাইর জানান, তিনি আয়েশা (রাঃ)-কে আল্লাহর বাণী 'শেষে রাসূলগণ যখন নিরাশ হলেন' (১২.১১০) সম্পর্কে জিজ্ঞেস করলেন। উরওয়া বলেন, আমি বললাম: কুযিবূ, নাকি কুয্যিবূ? আয়েশা (রাঃ) বললেন: কুয্যিবূ, তাঁদের মিথ্যাবাদী বলা হয়েছিল। আমি বললাম: তাঁরা তো নিশ্চিতই জানতেন যে কওম তাঁদের মিথ্যাবাদী বলেছে, তাহলে এখানে ধারণার কথা কেন? তিনি বললেন: হ্যাঁ, আমার জীবনের কসম, তাঁরা এ ব্যাপারে নিশ্চিত ছিলেন। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The report goes on: \"I said to her. 'So they (Apostles) suspected that they were betrayed (by Allah).' She said, \"Allah forbid! The Apostles never suspected their Lord of such a thing.' I said, 'What about this Verse then?' She said, 'It is about the Apostles' followers who believed in their Lord and trusted their Apostles, but the period of trials was prolonged and victory was delayed till the Apostles gave up all hope of converting those of the people who disbelieved them and the Apostles thought that their followers treated them as liars; thereupon Allah's help came to them.\" These are her own words, recorded in al-Bukhari's Sahih.",
+            "bn": "বর্ণনা এগিয়ে চলে। আমি তাঁকে বললাম: তাহলে কি তাঁরা ভেবেছিলেন তাঁদের মিথ্যা প্রতিশ্রুতি দেওয়া হয়েছে? তিনি বললেন: মাআযাল্লাহ! রাসূলগণ তাঁদের রব সম্পর্কে এমন ধারণা কখনো করতেন না। আমি বললাম: তাহলে এ আয়াতের অর্থ কী? তিনি বললেন: এ কথা রাসূলদের অনুসারীদের নিয়ে, যারা তাদের রবের প্রতি ঈমান এনেছিল আর রাসূলদের সত্য বলে মেনেছিল। কিন্তু তাদের উপর পরীক্ষা দীর্ঘ হলো, সাহায্য আসতে দেরি হলো। শেষে কওমের যারা রাসূলদের মিথ্যাবাদী বলেছিল, তাদের ব্যাপারে রাসূলগণ নিরাশ হলেন, আর ভাবলেন তাঁদের অনুসারীরাও তাঁদের মিথ্যাবাদী বলবে। ঠিক তখন আল্লাহর সাহায্য এল। (আমাদের অনুবাদ) এ কথাগুলো আয়েশা (রাঃ)-এর নিজের, বুখারী তাঁর সহীহ গ্রন্থে এগুলো লিপিবদ্ধ করেছেন।"
+          },
+          {
+            "en": "Al-Bukhari (4524) also records Ibn 'Abbas's light reading with his recital of 2:214, and 'A'isha's reply through 'Urwa: Allah never promised His Messenger anything without his knowing it would come to pass before he died, but trials stayed with the messengers until they feared that those with them would call them liars. Ibn Kathir adds a report through al-Qasim b. Muhammad, who heard her say their followers denied them, and calls its chain sound.",
+            "bn": "বুখারী (৪৫২৪) ইবন আব্বাস (রাঃ)-এর হালকা পাঠ আর তাঁর ২:২১৪ তিলাওয়াতও লিপিবদ্ধ করেছেন, সঙ্গে উরওয়ার সূত্রে আয়েশা (রাঃ)-এর জবাব। আল্লাহ তাঁর রাসূলকে যা কিছুর ওয়াদা দিয়েছেন, রাসূল জানতেন মৃত্যুর আগেই তা ঘটবে। কিন্তু রাসূলদের উপর পরীক্ষা লেগেই থাকত, শেষে তাঁরা আশঙ্কা করতেন, সঙ্গের লোকেরাই না তাঁদের মিথ্যাবাদী বলে বসে। ইবন কাসীর কাসিম ইবন মুহাম্মাদের সূত্রে আরেকটি বর্ণনা যোগ করেন। তিনি আয়েশা (রাঃ)-কে বলতে শুনেছেন, অনুসারীরাই তাঁদের মিথ্যাবাদী বলেছিল। ইবন কাসীর এর সনদকে সহীহ বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Befits a Messenger",
+          "bn": "রাসূলের মর্যাদার সঙ্গে যা মানায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets this explanation aside. Another is nearer the truth in his view, and better suited to the qualities of prophets: if messengers could doubt Allah's promise after seeing proofs their peoples never saw, the peoples would have the better excuse. Ibn Kathir says at-Tabari took 'A'isha's side and rejected the other view entirely. Al-Qurtubi says the verse clears the prophets of what does not befit them, and calls the matter grave. He relays, with it is said, that the narration is not sound: whoever held such a thought would not deserve help, so how could Our help come to them?",
+            "bn": "তাবারী এ ব্যাখ্যা গ্রহণ করেন না। তাঁর মতে অন্য ব্যাখ্যাটিই সত্যের বেশি কাছে, নবীদের গুণের সঙ্গেও বেশি মানানসই। তাঁর যুক্তি: আল্লাহর যেসব প্রমাণ রাসূলগণ নিজ চোখে দেখেছেন, কওম তা দেখেনি। এরপরও যদি রাসূলদের পক্ষে আল্লাহর ওয়াদায় সন্দেহ করা সম্ভব হয়, তবে কওমের ওজর তো আরও বেশি গ্রহণযোগ্য হতো। ইবন কাসীর বলেন, তাবারী আয়েশা (রাঃ)-এর পক্ষ নিয়েছেন আর অন্য মতটি পুরোপুরি প্রত্যাখ্যান করেছেন। কুরতুবী বলেন, এ আয়াতে নবীদের এমন সব কিছু থেকে পবিত্র ঘোষণা আছে, যা তাঁদের সঙ্গে মানায় না। বিষয়টিকে তিনি গুরুতর বলেন। 'বলা হয়' দিয়ে তিনি আনেন, বর্ণনাটি সহীহ নয়, কারণ এমন ধারণা যে পোষণ করে সে সাহায্যের যোগ্য হয় না। তাহলে আল্লাহ কীভাবে বলবেন, তাঁদের কাছে আমার সাহায্য এল?"
+          },
+          {
+            "en": "Others give the report, if it is sound, a meaning that stops short of doubt. Al-Qurtubi relays Abu Nasr al-Qushayri: the thought may have crossed their hearts without their holding it. Or, al-Qurtubi adds, they came near it, as people say I reached the house when close to it. He also cites al-Hakim at-Tirmidhi: they feared not from suspecting Allah's promise but from suspecting themselves, lest they had done something that broke the condition of His covenant. As-Sa'di writes that, for all their certainty, a kind of despair and a kind of weakness in knowledge and assent might cross their hearts. Each is that scholar's own reading.",
+            "bn": "অন্যরা বর্ণনাটি সহীহ ধরে নিলেও এমন অর্থ করেন, যা সন্দেহ পর্যন্ত গড়ায় না। কুরতুবী আবূ নাসর কুশাইরীর কথা আনেন: হয়তো ভাবনাটা তাঁদের মনে উঁকি দিয়েছিল, কিন্তু তাঁরা তা মনে ধারণ করেননি। কুরতুবী আরও বলেন, কিংবা তাঁরা সে ধারণার কাছাকাছি পৌঁছেছিলেন, যেমন বাড়ির কাছে এসে কেউ বলে, বাড়ি পৌঁছে গেছি। তিনি হাকীম তিরমিযীর কথাও আনেন: তাঁদের ভয় আল্লাহর ওয়াদা নিয়ে সন্দেহ থেকে নয়, নিজেদের নিয়ে সন্দেহ থেকে। তাঁরা আশঙ্কা করতেন, নিজেরা এমন কিছু করে ফেলেননি তো, যাতে আল্লাহর অঙ্গীকারের শর্ত ভেঙে গেছে? সা'দী লেখেন, পূর্ণ ইয়াকীন থাকা সত্ত্বেও তাঁদের মনে কখনো এক রকম নিরাশা আর জ্ঞান ও বিশ্বাসের এক রকম দুর্বলতা উঁকি দিতে পারে। প্রতিটি ব্যাখ্যা যাঁর যাঁর নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saved, Whomever We Willed",
+          "bn": "রক্ষা পেল, যাকে আমি চাইলাম"
+        },
+        "p": [
+          {
+            "en": "Ja'ahum nasruna, Our help came to them: al-Qurtubi gives two views, that Allah's help reached the messengers (Mujahid), or that His punishment reached their peoples (Ibn 'Abbas). Fa-nujjiya man nasha', so whoever We willed was saved, is itself read in several ways. The printed passive, written with a single nun, is the reading of Ibn 'Amir, Hamza, 'Asim and Ya'qub in al-Baghawi, and Abu 'Ubayd preferred it, al-Qurtubi says, because 'Uthman's codex and those of the cities have it so. At-Tabari chose fa-nunji, We save, and Ibn Muhaysin read fa-naja.",
+            "bn": "জা-আহুম নাসরুনা, তাঁদের কাছে আমার সাহায্য এল। কুরতুবী এখানে দুটি মত আনেন: আল্লাহর সাহায্য পৌঁছাল রাসূলদের কাছে (মুজাহিদ), অথবা তাঁর শাস্তি পৌঁছাল তাঁদের কওমের উপর (ইবন আব্বাস)। ফানুজ্জিয়া মান নাশা, ফলে যাকে আমি চাইলাম সে রক্ষা পেল, এর পাঠেও ভিন্নতা আছে। ছাপা মুসহাফের কর্মবাচ্য রূপটি একটি নূন দিয়ে লেখা। বাগাভীর বর্ণনায় এটি ইবন আমির, হামযা, আসিম ও ইয়াকূবের পাঠ। কুরতুবী জানান, আবূ উবাইদ এ পাঠকেই অগ্রাধিকার দিয়েছেন, কারণ উসমান (রাঃ)-এর মুসহাফে আর বিভিন্ন শহরের মুসহাফে এভাবেই লেখা। তাবারী বেছে নিয়েছেন ফানুনজী, অর্থাৎ আমি রক্ষা করি, আর ইবন মুহাইসিন পড়েছেন ফানাজা।"
+          },
+          {
+            "en": "Who was saved? The messengers and those who believed, says Ibn 'Abbas in at-Tabari, for the messengers had told their peoples that whoever obeyed would be saved and whoever disobeyed would be punished. Al-Muyassar and as-Sa'di say the same. Wa-la yuraddu ba'suna: Our punishment is not turned back from the criminal people, those who disbelieved and opposed His messengers, at-Tabari explains; Mujahid links the scene to 40:83. The verse describes what befell peoples of the past and licenses nothing against any living person or community. The next verse, 12:111, calls these stories a lesson for people of understanding.",
+            "bn": "রক্ষা পেল কারা? তাবারীতে ইবন আব্বাস (রাঃ) বলেন, রাসূলগণ আর যারা ঈমান এনেছিল। কারণ রাসূলরা কওমকে আগেই জানিয়েছিলেন, যে আনুগত্য করবে সে বাঁচবে, যে অবাধ্য হবে সে শাস্তি পাবে। মুয়াসসার ও সা'দীও একই কথা বলেন। ওয়া লা য়ুরাদ্দু বা'সুনা: অপরাধী সম্প্রদায় থেকে আমার শাস্তি ফেরানো হয় না। তাবারী ব্যাখ্যা করেন, এরা তারাই যারা আল্লাহকে অস্বীকার করেছে আর তাঁর রাসূলদের বিরোধিতা করেছে। মুজাহিদ দৃশ্যটিকে ৪০:৮৩-এর সঙ্গে মেলান। আয়াতটি অতীতের কওমগুলোর পরিণতির বর্ণনা দেয়, আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। পরের আয়াত, ১২:১১১, এসব কাহিনিকে বোধসম্পন্ন মানুষের জন্য শিক্ষা বলে।"
+          }
+        ]
+      }
+    ]
   }
 });
