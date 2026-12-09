@@ -52249,6 +52249,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you speak about Allah, stop and remember what you already know of Him. An honest look at your own words is often enough to show their error.",
     "lessonBn": "আল্লাহকে নিয়ে কিছু বলার আগে থামুন, তাঁর সম্পর্কে যা জানেন তা মনে করুন। নিজের কথার দিকে সৎভাবে একবার তাকালেই অনেক সময় ভুলটা ধরা পড়ে।"
+  },
+  "37:145": {
+    "reflectionEn": "Four words, and the darkness is over. We cast him onto the open ground, and he was ill. There is no tree on that ground yet, no shade and no one beside him, only a weak man on bare earth. Yet the verb belongs to Allah: the Lord who kept him alive inside the fish is the One who now sets him down on land. The rescue does not wait for his strength to return. It reaches him while he is as helpless as a newborn, and the care of the next verse begins exactly there. When I am at my weakest, do I read it as being abandoned, or as the place where help has already begun?",
+    "reflectionBn": "চারটি শব্দ, আর অন্ধকারের পালা শেষ। আমি তাকে খোলা প্রান্তরে ফেলে দিলাম, আর সে ছিল রুগ্ন। সেই মাটিতে তখনো কোনো গাছ নেই, ছায়া নেই, পাশে কেউ নেই। আছে শুধু খালি মাটির উপর এক দুর্বল মানুষ। তবু ক্রিয়াটা আল্লাহর। মাছের পেটে যিনি তাঁকে বাঁচিয়ে রেখেছিলেন, তিনিই এখন তাঁকে ডাঙায় নামিয়ে দিলেন। শক্তি ফিরে আসা পর্যন্ত উদ্ধার অপেক্ষা করেনি। সদ্যোজাত শিশুর মতো অসহায় অবস্থাতেই তা তাঁর কাছে পৌঁছেছে, আর পরের আয়াতের যত্ন শুরু হয় ঠিক সেখান থেকে। আমি যখন সবচেয়ে দুর্বল, তখন কি একে পরিত্যক্ত হওয়া বলে ধরে নিই? নাকি বুঝি, সাহায্য এখান থেকেই শুরু হয়ে গেছে?",
+    "pointsEn": [
+      "The last time I was at my weakest, did I take it as being left alone, or did I look for the care that was already there?",
+      "Who near me is lying on bare ground right now, ill, worn out or just out of a long ordeal, and what shade can I offer them this week?",
+      "Do I wait until I feel strong again before I turn to Allah, or do I call on Him from where I lie?",
+      "What did Allah carry me through that I have stopped thanking Him for, because the ground afterwards felt so ordinary?",
+      "When someone comes back from a hard trial, weak and spent, do I ask them first for explanations, or give them first what they need to recover?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন আমি সবচেয়ে দুর্বল ছিলাম, তখন কি ভেবেছি আমাকে একা ফেলে রাখা হয়েছে? নাকি খুঁজে দেখেছি, কোন যত্ন আগে থেকেই সেখানে ছিল?",
+      "আমার আশপাশে কে এখন খালি মাটিতে পড়ে আছে, অসুস্থ, ক্লান্ত, কিংবা দীর্ঘ কোনো কষ্ট থেকে সবে বেরিয়েছে? এ সপ্তাহে আমি তাকে কোন ছায়াটুকু দিতে পারি?",
+      "আল্লাহর দিকে ফেরার আগে কি আমি আবার শক্ত হয়ে ওঠার অপেক্ষা করি, নাকি যেখানে পড়ে আছি সেখান থেকেই তাঁকে ডাকি?",
+      "আল্লাহ আমাকে কোন বিপদ পার করে এনেছেন, অথচ পরের দিনগুলো সাধারণ মনে হওয়ায় তাঁর শোকর করা ছেড়ে দিয়েছি?",
+      "কঠিন পরীক্ষা পেরিয়ে কেউ দুর্বল আর নিঃশেষ হয়ে ফিরলে আমি কি আগে তার কাছে কৈফিয়ত চাই, নাকি আগে তাকে সেরে ওঠার জন্য যা দরকার তা দিই?"
+    ],
+    "lessonEn": "Weakness is not abandonment. Allah's care can reach a servant at his barest, weakest point, before his strength returns, so turn to Him from there and look for the help already on its way.",
+    "lessonBn": "দুর্বলতা মানে পরিত্যক্ত হওয়া নয়। শক্তি ফিরে আসার আগেই, সবচেয়ে অসহায় আর নিঃস্ব অবস্থাতেই আল্লাহর যত্ন বান্দার কাছে পৌঁছাতে পারে। তাই সেখান থেকেই তাঁর দিকে ফিরুন, আর যে সাহায্য আগেই রওনা হয়েছে তা খুঁজে দেখুন।"
   }
 };
 

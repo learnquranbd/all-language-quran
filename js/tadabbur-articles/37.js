@@ -8951,6 +8951,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:145": {
+    "sections": [
+      {
+        "h": {
+          "en": "Out of the Fish, Onto Land",
+          "bn": "মাছের পেট থেকে ডাঙায়"
+        },
+        "p": [
+          {
+            "en": "Fa-nabadhnahu bi-l-'ara'i wa-huwa saqim: so We cast him onto the open ground, and he was ill. Four Arabic words, and the long darkness of the verses before is over. In 37:143 and 37:144 the Qur'an set out a condition: had he not been among those who glorify Allah, he would have stayed in the fish's belly until the Day people are raised. This verse opens with fa, so, and tells what happened instead. Nothing is said of the way from the deep to the land; one verb carries him across. The belly did not become his grave; the ground received him.",
+            "bn": "ফানাবাযনাহু বিল আরা-ই ওয়া হুয়া সাকীম: অতঃপর আমি তাকে খোলা প্রান্তরে নিক্ষেপ করলাম, আর সে ছিল রুগ্ন। আরবিতে মাত্র চারটি শব্দ, আর তাতেই আগের আয়াতগুলোর দীর্ঘ অন্ধকারের পালা শেষ। ৩৭:১৪৩ ও ৩৭:১৪৪ আয়াতে কুরআন একটি শর্ত রেখেছিল: তিনি যদি আল্লাহর তাসবীহকারীদের একজন না হতেন, তবে পুনরুত্থানের দিন পর্যন্ত মাছের পেটেই থেকে যেতেন। এ আয়াত শুরু হয় 'ফা' দিয়ে, মানে 'অতঃপর', আর জানায় আসলে কী ঘটল। গভীর সাগর থেকে ডাঙা পর্যন্ত পথের কথা কিছুই বলা হয়নি, একটিমাত্র ক্রিয়াই তাঁকে পার করে আনে। মাছের পেট তাঁর কবর হয়নি, মাটি তাঁকে গ্রহণ করেছে।"
+          },
+          {
+            "en": "Ibn Kathir opens his comment with wa-li-hadha, and for this reason, the Exalted said: We cast him. He ties the casting to what he has just set out on the verses before it. The verb speaks in the plural of majesty, so it is Allah Himself who casts. Al-Muyassar and as-Sa'di name the means. Al-Muyassar reads it as We threw him out of the belly of the fish, and as-Sa'di says the fish flung him from its belly onto the open ground. The fish is the means; the doer, the verse says, is Allah.",
+            "bn": "ইবন কাসীর তাঁর ব্যাখ্যা শুরু করেন 'ওয়া লিহাযা' দিয়ে: আর এ কারণেই মহান আল্লাহ বললেন, আমি তাকে নিক্ষেপ করলাম। আগের আয়াতগুলো নিয়ে এইমাত্র তিনি যা বলেছেন, এ নিক্ষেপকে তার সঙ্গেই জুড়ে দেন। ক্রিয়াটিতে আল্লাহ নিজের কথা বলছেন সম্মানসূচক বহুবচনে, অর্থাৎ নিক্ষেপ যিনি করলেন, তিনি আল্লাহ নিজে। মাধ্যমের কথা বলে মুয়াসসার আর সা'দী। মুয়াসসারের ভাষায়: আমি তাকে মাছের পেট থেকে বের করে ফেলে দিলাম। সা'দী বলেন, মাছ তাঁকে পেট থেকে উগরে খোলা প্রান্তরে ছুড়ে ফেলল। মাছ ছিল উপলক্ষ মাত্র, আর আয়াত বলছে, কর্তা আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Ways to Gloss Nabadha",
+          "bn": "নাবাযা: চার রকম ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss nabadhnahu with near neighbours, and each choice turns the scene a little. Ibn Kathir writes alqaynahu, We threw him down. At-Tabari writes qadhafnahu, We flung him, and as-Sa'di uses that same root of the fish, which flung him from its belly. Al-Baghawi and al-Qurtubi both write tarahnahu, We cast him out. Al-Qurtubi then adds a further gloss under qila, it is said: taraknahu, We left him there. Each of them is explaining one Qur'anic verb, not adding an event to it.",
+            "bn": "নাবাযনাহু শব্দের ব্যাখ্যায় তাফসীরকারেরা কাছাকাছি অর্থের শব্দ বেছে নেন, আর প্রতিটি শব্দ দৃশ্যটাকে একটু ভিন্ন দিক থেকে দেখায়। ইবন কাসীর লেখেন 'আলকাইনাহু', আমি তাকে ফেলে দিলাম। তাবারী লেখেন 'কাযাফনাহু', আমি তাকে ছুড়ে দিলাম। সা'দীও মাছের বেলায় এই ধাতুটাই ব্যবহার করেন: মাছ তাঁকে পেট থেকে ছুড়ে ফেলল। বাগাভী আর কুরতুবী দুজনেই লেখেন 'তারাহনাহু', আমি তাকে বাইরে ফেলে দিলাম। কুরতুবী এরপর 'কীলা', অর্থাৎ বলা হয়, বলে আরেকটি ব্যাখ্যা জোড়েন: 'তারাকনাহু', আমি তাকে সেখানে রেখে দিলাম। তাঁরা সবাই কুরআনের একটি ক্রিয়ার অর্থ খুলছেন, তাতে নতুন কোনো ঘটনা যোগ করছেন না।"
+          },
+          {
+            "en": "The four glosses agree in substance: the one who had been held inside the sea was put out onto dry land at Allah's command. They differ only in what they bring forward. One leans on the force of the throw, one on the removal from where he had been, and one on what came after, a man set down and remaining where he was put. The single verb of the Qur'an holds all of these, and the next verse shows that being left on that ground never meant being left without care.",
+            "bn": "সারকথায় চারটি ব্যাখ্যাই এক জায়গায় মেলে: সাগরের ভেতরে যিনি আটকে ছিলেন, আল্লাহর হুকুমে তাঁকে শুকনো মাটিতে বের করে দেওয়া হলো। পার্থক্য শুধু কোন দিকটা সামনে আসে, তাতে। একটিতে জোর ছুড়ে ফেলার বেগে, আরেকটিতে আগের জায়গা থেকে সরিয়ে আনায়। আর অন্যটিতে জোর পরের অবস্থায়: একজন মানুষকে নামিয়ে রাখা হলো, তিনি সেখানেই রইলেন। কুরআনের একটিমাত্র ক্রিয়া এসবই ধারণ করে। আর পরের আয়াত দেখায়, সেই মাটিতে রেখে যাওয়ার মানে কখনোই যত্নহীন ফেলে রাখা ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground With Nothing to Cover",
+          "bn": "আড়াল নেই এমন মাটি"
+        },
+        "p": [
+          {
+            "en": "Bi-l-'ara'i: onto al-'ara'. At-Tabari explains it as open space on the earth, where nothing covers him, neither tree nor anything else. His key verb is yuwarihi, to hide from view: al-'ara' is ground that hides nothing. He supports the sense with a line of poetry whose poet he does not name: wa-nabadhtu bi-l-baladi l-'ara'i thiyabi, and in the open land I cast off my clothes. Al-balad in the line, he adds, means open space, and the people of interpretation read the verse as he does. The line even uses the verse's own verb, nabadha, beside the same word al-'ara'.",
+            "bn": "বিল আরা-ই: আরা-তে। তাবারী এর ব্যাখ্যা দেন পৃথিবীর খোলা প্রান্তর বলে, যেখানে গাছ হোক বা অন্য কিছু, কোনো কিছুই তাঁকে আড়াল করে না। তাঁর ব্যাখ্যার মূল শব্দ 'ইউওয়ারীহি', চোখের আড়াল করা। অর্থাৎ আরা এমন মাটি, যা কিছুই আড়াল করে না। অর্থটার সমর্থনে তিনি কবিতার একটি চরণ আনেন, কবির নাম না বলে: ওয়া নাবাযতু বিল বালাদিল আরা-ই সিয়াবী, আর খোলা ভূমিতে আমি আমার কাপড় খুলে ফেলে দিলাম। তিনি জানান, চরণে 'বালাদ' মানে খোলা প্রান্তর, আর তাফসীরবিদেরাও আয়াতটির অর্থ তাঁর মতোই করেছেন। লক্ষ করার মতো ব্যাপার, চরণটিতে আয়াতের ক্রিয়া 'নাবাযা'-ই এসেছে, আর পাশেই সেই 'আরা' শব্দটি।"
+          },
+          {
+            "en": "Al-Qurtubi gathers what the scholars of the language said. Ibn al-A'rabi: the desert. Al-Akhfash: open space. Abu Ubayda: the wide expanse of land, and, in a further line al-Qurtubi gives from him, the face of the earth. Al-Farra': the empty place. Al-Qurtubi quotes the poetry line too, saying Abu Ubayda recited it as the verse of a man of Khuza'a. The definitions stress different things, breadth, emptiness or openness, but they describe one kind of ground: a place where a man lies in the open with nothing to cover him.",
+            "bn": "ভাষাবিদেরা কী বলেছেন, কুরতুবী তা এক জায়গায় জড়ো করেন। ইবনুল আরাবী বলেন: মরুভূমি। আখফাশ: খোলা প্রান্তর। আবু উবাইদা: জমিনের প্রশস্ত অংশ। কুরতুবী তাঁর কাছ থেকে আরেকটি কথাও আনেন: ভূপৃষ্ঠ। ফাররা: শূন্য স্থান। কবিতার চরণটিও কুরতুবী উদ্ধৃত করেন, আর বলেন, আবু উবাইদা এটি খুযাআ গোত্রের এক ব্যক্তির কবিতা হিসেবে আবৃত্তি করেছেন। সংজ্ঞাগুলো ভিন্ন ভিন্ন দিকে জোর দেয়, কোনোটি বিস্তারে, কোনোটি শূন্যতায়, কোনোটি খোলামেলায়। তবু সবগুলো একই রকম জমির ছবি আঁকে: যেখানে একজন মানুষ খোলা জায়গায় পড়ে থাকে, তাঁকে ঢাকার মতো কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shore, Bare Land, Unnamed Place",
+          "bn": "সৈকত, খালি জমি, নামহীন জায়গা"
+        },
+        "p": [
+          {
+            "en": "The early readers give the word its place in the scene. At-Tabari reports from Ibn Abbas, by the chain of Ali ibn Abi Talha, that it means the shore: We threw him onto the shore. From Qatada he reports a land with nothing in it, not even a plant; from as-Suddi, simply the land. Al-Baghawi gives as-Suddi's word as the shore instead. Ibn Kathir reports from Ibn Abbas and others a land with no plant and no building, and al-Muyassar reads it the same way: an empty land, bare of trees and buildings.",
+            "bn": "প্রাচীন তাফসীরকারেরা দৃশ্যের ভেতরে শব্দটির জায়গা ঠিক করে দেন। তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এর মানে সাগরতীর: আমি তাকে তীরে ফেলে দিলাম। কাতাদা থেকে তিনি আনেন এমন জমির কথা, যেখানে কিছুই নেই, একটা চারাগাছও না। সুদ্দী থেকে আনেন শুধু 'জমিন'। বাগাভী অবশ্য সুদ্দীর শব্দটা এনেছেন 'সাগরতীর' হিসেবে। ইবন কাসীর ইবন আব্বাস (রাঃ) ও অন্যদের কাছ থেকে আনেন: এমন জমি, যেখানে না আছে কোনো উদ্ভিদ, না কোনো ঘরবাড়ি। মুয়াসসারও একই অর্থ নেয়: গাছপালা আর দালানকোঠাহীন শূন্য জমিন।"
+          },
+          {
+            "en": "As-Sa'di adds the human side: a land empty of anyone at all, and perhaps bare even of trees and shade. Ma'arif al-Qur'an keeps to open land without trees. In substance the readings agree: an open stretch where nothing shelters a man. On where it lay, Ibn Kathir gives two reports under qila, it is said: on the bank of the Tigris, or in the land of Yemen, and he closes, Allah knows best. Al-Qurtubi relays, under ruwiya, it is narrated, the shore by a village of al-Mawsil. The verse names no place, and this article settles none.",
+            "bn": "সা'দী মানুষের দিকটাও যোগ করেন: এমন জমি, যেখানে কোনো মানুষ নেই, হয়তো গাছ আর ছায়াও নেই। মাআরিফুল কুরআন বলে, গাছহীন খোলা জমি। মূল কথায় ব্যাখ্যাগুলো একমত: খোলা এক প্রান্তর, যেখানে মানুষকে আশ্রয় দেওয়ার কিছু নেই। জায়গাটা কোথায়, সে বিষয়ে ইবন কাসীর 'কীলা', বলা হয়, বলে দুটি মত আনেন: দজলা নদীর তীরে, অথবা য়েমেনের ভূমিতে। তারপর বলেন, আল্লাহই ভালো জানেন। কুরতুবী 'রুবিয়া', বর্ণিত আছে, বলে আনেন মসুলের এক গ্রামের তীরের কথা। আয়াত কোনো জায়গার নাম বলেনি, আর এ লেখাও কোনোটিকে চূড়ান্ত বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weak as a Featherless Chick",
+          "bn": "পালকহীন ছানার মতো দুর্বল"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa saqim: and he was ill. Ibn Kathir and al-Muyassar both gloss it as weak of body, da'if al-badan. Al-Baghawi writes 'alil, ailing. As-Sa'di names a cause: he had sickened and fallen ill because of his confinement in the belly of the fish. Ma'arif al-Qur'an gives the same cause from what it calls some narrations, and adds from them that no hair was left on his body. The clause describes his state as he lay on that ground, and the commentators keep it there: a body worn down by what it had been through.",
+            "bn": "ওয়া হুয়া সাকীম: আর সে ছিল রুগ্ন। ইবন কাসীর আর মুয়াসসার দুজনেই এর অর্থ করেন দায়ীফুল বাদান, শরীরে দুর্বল। বাগাভী লেখেন 'আলীল', অসুস্থ। সা'দী কারণটাও বলে দেন: মাছের পেটে আটকে থাকার ফলে তিনি রোগে কাবু হয়ে পড়েছিলেন। মাআরিফুল কুরআন কিছু বর্ণনার বরাতে একই কারণ বলে, আর সেসব বর্ণনা থেকে যোগ করে যে তাঁর শরীরে একটি চুলও অবশিষ্ট ছিল না। বাক্যাংশটি ওই মাটিতে পড়ে থাকার সময়ের হালের বর্ণনা, আর তাফসীরকারেরা একে সেখানেই রাখেন: যা পেরিয়ে এসেছেন, তার ভারে ক্ষয়ে যাওয়া এক দেহ।"
+          },
+          {
+            "en": "To show how weak, the commentators reach for one image. Ibn Kathir reports from Ibn Mas'ud: like a chick with no feathers on it. Al-Baghawi writes like the plucked chick, al-farkh al-mumma'at. As-Sa'di sharpens it further: he had become like a chick drawn bare from the egg. A hatchling just out of its shell cannot stand, feed or shelter itself; whatever it needs must be brought to it. That is the condition the verse sets on the open ground, and the condition in which the care of 37:146 arrives.",
+            "bn": "দুর্বলতা কতখানি, বোঝাতে তাফসীরকারেরা একটি ছবির আশ্রয় নেন। ইবন কাসীর ইবন মাসউদ (রাঃ) থেকে বর্ণনা করেন: পালকহীন পাখির ছানার মতো। বাগাভী লেখেন: পালক খসানো ছানার মতো, আল-ফারখুল মুমাআত। সা'দী আরও স্পষ্ট করেন: তিনি হয়ে গিয়েছিলেন ডিম থেকে সদ্য বের হওয়া পালকহীন ছানার মতো। খোলস ছেড়ে সদ্য বেরোনো ছানা নিজে দাঁড়াতে পারে না, খেতে পারে না, আশ্রয়ও খুঁজে নিতে পারে না। যা লাগে, সবই তার কাছে এনে দিতে হয়। আয়াত খোলা মাটিতে ঠিক এই অবস্থাটাই দেখায়, আর ৩৭:১৪৬ আয়াতের যত্ন এসে পৌঁছায় এই অবস্থাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like a Newborn, Frame Intact",
+          "bn": "সদ্যোজাতের মতো, গঠন অক্ষত"
+        },
+        "p": [
+          {
+            "en": "A second image runs through the reports: the newborn. At-Tabari himself glosses saqim as like the newborn infant, al-sabi al-manfus, raw flesh, and reports as-Suddi: in the form of an infant. Ibn Kathir gives as-Suddi's fuller wording, like an infant at the moment of birth, and adds that Ibn Abbas and Ibn Zayd said the same. At-Tabari carries Ibn Zayd's report in full: the fish did not cast him out until he had become like the newborn, and it left him in a place where Allah grew a gourd vine over him.",
+            "bn": "বর্ণনাগুলোতে আরেকটি ছবি বারবার ফিরে আসে: সদ্যোজাত শিশু। তাবারী নিজেই 'সাকীম'-এর ব্যাখ্যা দেন: সদ্য জন্ম নেওয়া শিশুর মতো, আস-সাবিয়্যুল মানফূস, যেন কাঁচা মাংস। সুদ্দী থেকেও তিনি আনেন: শিশুর আকৃতির মতো। ইবন কাসীর সুদ্দীর কথাটি আরও পূর্ণ রূপে আনেন, জন্মের মুহূর্তে শিশু যেমন থাকে তেমন, আর যোগ করেন, ইবন আব্বাস (রাঃ) ও ইবন যায়দও একই কথা বলেছেন। ইবন যায়দের বর্ণনা তাবারী পুরোটা আনেন: মাছ তাঁকে ততক্ষণ উগরে দেয়নি, যতক্ষণ না তিনি সদ্যোজাত শিশুর মতো হয়ে গেছেন। তারপর তাঁকে এক জায়গায় ফেলে গেল, আর আল্লাহ সেখানে তাঁর উপর একটি লাউজাতীয় লতা জন্মালেন।"
+          },
+          {
+            "en": "Ibn Abbas, in the report at-Tabari gives through Sa'id ibn Jubayr and al-Qurtubi repeats, keeps a detail that changes the image: the fish carried him until it spat him out on the seashore, and cast him down like a newborn child, nothing of his frame diminished. Al-Baghawi records another view under qila: his flesh had worn away, his bones had thinned, and no strength was left in him. The two do not settle into one. One pictures a body whole but soft as a newborn's, the other a body wasted; both place him at the far edge of weakness, and neither passes any judgment on him.",
+            "bn": "সাঈদ ইবন জুবাইরের সূত্রে তাবারী ইবন আব্বাস (রাঃ)-এর যে বর্ণনা আনেন, কুরতুবীও যা উদ্ধৃত করেন, তাতে এমন এক খুঁটিনাটি আছে যা ছবিটাই বদলে দেয়। মাছ তাঁকে নিয়ে চলল, শেষে সাগরতীরে উগরে দিল, আর ফেলে রাখল সদ্যোজাত শিশুর মতো করে, তাঁর দেহের গঠনে কিছুই কমেনি। বাগাভী 'কীলা' বলে ভিন্ন একটি মত আনেন: তাঁর মাংস ক্ষয়ে গিয়েছিল, হাড় সরু হয়ে গিয়েছিল, শরীরে কোনো শক্তি বাকি ছিল না। দুটি বর্ণনা মিলে একটিতে দাঁড়ায় না। একটিতে দেহ অক্ষত, শুধু নবজাতকের মতো নরম। অন্যটিতে দেহ শুকিয়ে ক্ষয়ে যাওয়া। দুটিই তাঁকে দুর্বলতার শেষ সীমায় রাখে, আর কোনোটিই তাঁর সম্পর্কে কোনো রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An-Nahhas Reads Two Castings",
+          "bn": "নাহহাসের চোখে দুই নিক্ষেপ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets this verse beside another. In 68:49 the Qur'an says that had a favour from his Lord not reached him, he would have been cast onto the open ground, la-nubidha bi-l-'ara'i, while blameworthy. The verb and the noun are the very ones used here. Read quickly, the two verses can seem to pull apart: one says he was cast onto the open ground, and the other speaks as though that casting were averted. Al-Qurtubi raises the question and answers it in the words of an-Nahhas.",
+            "bn": "কুরতুবী এ আয়াতের পাশে আরেকটি আয়াত রাখেন। ৬৮:৪৯ আয়াতে কুরআন বলে, তাঁর রবের অনুগ্রহ যদি তাঁর কাছে না পৌঁছাত, তবে তাঁকে নিন্দিত অবস্থায় খোলা প্রান্তরে ফেলে দেওয়া হতো: লানুবিযা বিল আরা-ই। ক্রিয়া আর শব্দ দুটোই হুবহু এখানকার। তাড়াহুড়ো করে পড়লে মনে হতে পারে, দুটি আয়াত দুই দিকে টানছে। একটি বলছে, তাঁকে খোলা প্রান্তরে ফেলা হয়েছিল। অন্যটি এমনভাবে বলছে, যেন সেই নিক্ষেপ ঘটেইনি। প্রশ্নটা তুলে কুরতুবী তার জবাব দেন নাহহাসের ভাষায়।"
+          },
+          {
+            "en": "An-Nahhas's answer turns on the final clause. Allah, he says, tells here that He cast him onto the open ground while he was not blameworthy; and but for Allah's mercy, he would have been cast there blameworthy, madhmum. On this reading the casting did take place. What mercy decided was the state in which he reached the ground. This verse closes its scene on wa-huwa saqim, he was ill, and read with an-Nahhas the pair gives one picture: the ground received a man who was weak, and not a man under blame.",
+            "bn": "নাহহাসের জবাব ঘোরে শেষ অংশটিকে ঘিরে। তিনি বলেন, আল্লাহ এখানে জানাচ্ছেন, তিনি তাঁকে খোলা প্রান্তরে ফেলেছেন এমন অবস্থায় যখন তিনি নিন্দিত নন। আর আল্লাহর রহমত না থাকলে তাঁকে সেখানে ফেলা হতো নিন্দিত অবস্থায়, মাযমূম হয়ে। এ ব্যাখ্যায় নিক্ষেপ সত্যিই ঘটেছে। রহমত যা ঠিক করে দিয়েছে, তা হলো তিনি কোন অবস্থায় মাটিতে পৌঁছাবেন। এ আয়াত দৃশ্যটি শেষ করে 'ওয়া হুয়া সাকীম' দিয়ে, তিনি ছিলেন রুগ্ন। নাহহাসের ব্যাখ্যার আলোয় দুটি আয়াত মিলে একটিই ছবি দাঁড়ায়: মাটি যাঁকে গ্রহণ করল, তিনি ছিলেন দুর্বল, নিন্দার পাত্র নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Kept at the Margin",
+          "bn": "যে বর্ণনা শুধু উল্লেখে থাকে"
+        },
+        "p": [
+          {
+            "en": "No sound hadith is attached to this verse in the commentaries fetched for it. Ibn Kathir relays from Ibn Abi Hatim a report from Anas about how the call of Yunus (AS) inside the fish was answered. In the text fetched here it carries no grading, so nothing in this article is built on it, and its discussion belongs to 37:144, where it is weighed. For the scene on the shore, the Qur'an's own four words and the commentators' plain glosses are enough, and they need no story added to carry them.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর ইবন আবী হাতিম থেকে আনাস (রাঃ)-এর একটি বর্ণনা আনেন, মাছের পেটের ভেতর ইউনুস (আঃ)-এর ডাকে কীভাবে সাড়া দেওয়া হয়েছিল, সে বিষয়ে। এখানে আনা পাঠে তার কোনো মান নির্ণয় করা নেই। তাই এ লেখায় তার উপর কিছু দাঁড় করানো হয়নি, আর তার আলোচনার জায়গা ৩৭:১৪৪ আয়াত, যেখানে সেটি যাচাই করে দেখা হয়েছে। তীরের দৃশ্যের জন্য কুরআনের নিজের চারটি শব্দ আর তাফসীরকারদের সরল ব্যাখ্যাই যথেষ্ট, সেগুলোকে টেনে নিতে বাড়তি কোনো কাহিনির দরকার পড়ে না।"
+          },
+          {
+            "en": "Al-Qurtubi gives a report from Ibn Qusayt, from Abu Hurayra, with no collection named, about how Yunus (AS) was nourished while he lay under the vine. It belongs with the gourd of 37:146 and is only mentioned here. On how long he had been inside the fish, which the article on 37:142 sets out, al-Baghawi adds further names: Muqatil ibn Hayyan, three days; Ata', seven; ad-Dahhak, twenty; and as-Suddi, al-Kalbi and Muqatil ibn Sulayman, forty. Al-Baghawi leaves the matter as a difference among them.",
+            "bn": "কুরতুবী ইবন কুসাইত থেকে, তিনি আবু হুরায়রা (রাঃ) থেকে, একটি বর্ণনা আনেন, কোনো হাদীসগ্রন্থের নাম না বলেই। বিষয়: লতার নিচে পড়ে থাকার সময় ইউনুস (আঃ) কীভাবে খাবার পেতেন। এটি ৩৭:১৪৬ আয়াতের লাউলতার প্রসঙ্গে পড়ে, এখানে শুধু উল্লেখ করা হলো। মাছের পেটে তিনি কত দিন ছিলেন, তা ৩৭:১৪২ আয়াতের লেখায় আছে। বাগাভী সেই তালিকায় আরও কিছু নাম যোগ করেন: মুকাতিল ইবন হাইয়ান বলেন ৩ দিন, আতা ৭ দিন, দাহহাক ২০ দিন, আর সুদ্দী, কালবী ও মুকাতিল ইবন সুলাইমান ৪০ দিন। বাগাভী বিষয়টি তাঁদের মধ্যে মতভেদ হিসেবেই রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Care Before Strength Returns",
+          "bn": "শক্তি ফেরার আগেই যত্ন"
+        },
+        "p": [
+          {
+            "en": "Put together, the verse is a picture of rescue at its lowest point. The darkness is behind him, but nothing ahead is yet in sight: no tree, no shade, no person, and a body that cannot help itself. The verse does not wait for him to recover before it speaks of Allah's care. The very verb that sets him on that ground is Allah's own, and the next verses go on from there: a vine grown over him in 37:146, a sending to a hundred thousand or more in 37:147, and in 37:148 a people who believed.",
+            "bn": "সব মিলিয়ে আয়াতটি সবচেয়ে নিচু বিন্দুতে উদ্ধারের ছবি। অন্ধকার পেছনে পড়ে আছে, কিন্তু সামনে এখনো কিছুই চোখে পড়ে না। না গাছ, না ছায়া, না কোনো মানুষ, আর দেহটা নিজেকে সাহায্য করতে অক্ষম। তিনি সেরে ওঠা পর্যন্ত আয়াত আল্লাহর যত্নের কথা বলতে অপেক্ষা করে না। যে ক্রিয়া তাঁকে ওই মাটিতে নামিয়ে রাখে, সেটা আল্লাহর নিজের ক্রিয়া। পরের আয়াতগুলো এগোয় সেখান থেকেই: ৩৭:১৪৬ আয়াতে তাঁর উপর লতা জন্মানো, ৩৭:১৪৭ আয়াতে এক লাখ বা তার বেশি মানুষের কাছে প্রেরণ, আর ৩৭:১৪৮ আয়াতে এক জনগোষ্ঠীর ঈমান আনা।"
+          },
+          {
+            "en": "That order speaks to anyone who has come out of a long ordeal and found themselves not restored but spent. Lying weak on bare ground is not the same as being abandoned there. The ground where Yunus (AS) lay ill was the ground where care began, before his strength came back. When I reach such a ground myself, the verse asks me to look for what Allah has already set growing there, and to turn to Him from exactly where I lie, without waiting to feel strong first.",
+            "bn": "দীর্ঘ কোনো কষ্ট পেরিয়ে যিনি দেখেন, তিনি সুস্থ হয়ে ফেরেননি, বরং নিঃশেষ হয়ে গেছেন, তাঁর জন্য এ ক্রমে একটা কথা আছে। খালি মাটিতে দুর্বল হয়ে পড়ে থাকা আর সেখানে পরিত্যক্ত হওয়া এক জিনিস নয়। যে মাটিতে ইউনুস (আঃ) রুগ্ন হয়ে পড়ে ছিলেন, যত্ন শুরু হয়েছিল সেই মাটিতেই, তাঁর শক্তি ফেরার আগেই। আমিও যখন তেমন কোনো মাটিতে গিয়ে পড়ি, আয়াতটি আমাকে বলে, আল্লাহ সেখানে আগে থেকেই যা জন্মাতে শুরু করেছেন তা খুঁজে দেখি। আর শক্ত হয়ে ওঠার অপেক্ষা না করে, যেখানে পড়ে আছি ঠিক সেখান থেকেই তাঁর দিকে ফিরি।"
+          }
+        ]
+      }
+    ]
+  },
   "37:147": {
     "sections": [
       {
