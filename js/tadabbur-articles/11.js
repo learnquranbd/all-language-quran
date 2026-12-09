@@ -7091,6 +7091,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:92": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Instead of a Threat",
+          "bn": "হুমকির জবাবে একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The people of Shu'ayb (AS) have just given their verdict on him in 11:91: were it not for your clan we would have stoned you, and you are not mighty over us. Verse 11:92 is his reply, and it opens the way his appeals to them have opened throughout, ya qawmi, O my people. As-Sa'di introduces it with a word about its manner: he said it to them mutaraqqiqan, softening towards them. A man just told that only his kin stand between him and the stones answers with a question, not a counter-threat.",
+            "bn": "১১:৯১ আয়াতে শুআইব (আঃ)-এর সম্প্রদায় তাঁর ব্যাপারে রায় দিয়ে দিয়েছে: তোমার গোত্র না থাকলে আমরা তোমাকে পাথর মেরে শেষ করতাম, আর আমাদের উপর তোমার কোনো জোর নেই। ১১:৯২ আয়াত তাঁর জবাব। শুরু হয় সেই ডাক দিয়েই, যে ডাকে তিনি বারবার তাদের কাছে গেছেন: ইয়া কাওমি, হে আমার সম্প্রদায়। সা'দী জবাবের ধরনটা একটা শব্দে ধরিয়ে দেন। তিনি বলেছিলেন মুতারাক্কিকান লাহুম, অর্থাৎ তাদের প্রতি নরম হয়ে। যাঁকে এইমাত্র শোনানো হলো, শুধু আত্মীয়রাই তাঁকে পাথর থেকে আড়াল করে রেখেছে, তিনি পাল্টা হুমকি দেন না, প্রশ্ন করেন।"
+          },
+          {
+            "en": "The verse runs to fifteen Arabic words and moves in three steps. First the question: a-rahti a'azzu 'alaykum mina llah, is my clan mightier, or dearer, to you than Allah? Then a charge: wa-ttakhadhtumuhu wara'akum zihriyya, and you have taken Him, or it, behind you as a thing cast to your backs. Then the close: inna rabbi bima ta'maluna muhit, my Lord encompasses what you do. Each step has its own discussion in the tafsir, and the middle one divides the commentators over a single pronoun.",
+            "bn": "আয়াতটি আরবিতে ১৫টি শব্দের, আর চলে তিনটি ধাপে। প্রথমে প্রশ্ন: আ-রাহতী আ'আযযু 'আলাইকুম মিনাল্লাহ, আমার গোত্র কি তোমাদের কাছে আল্লাহর চেয়েও প্রবল, বা প্রিয়? তারপর অভিযোগ: ওয়াত্তাখাযতুমূহু ওয়ারা'আকুম যিহরিয়্যা, আর তোমরা তাঁকে, কিংবা সেটাকে, পিঠের পেছনে ফেলে রেখেছ। শেষে সমাপ্তি: ইন্না রাব্বী বিমা তা'মালূনা মুহীত, তোমরা যা করো আমার রব তা ঘিরে আছেন। তাফসীরে প্রতিটি ধাপের আলাদা আলোচনা আছে। মাঝের ধাপে একটিমাত্র সর্বনাম নিয়েই মুফাসসিরদের মত দুই ভাগ হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mightier, Dearer, More Feared",
+          "bn": "প্রবল, প্রিয়, নাকি বেশি ভয়ের"
+        },
+        "p": [
+          {
+            "en": "A'azzu is the comparative of 'aziz, the very word they had just used when they said he was not 'aziz over them. The commentators give it several shades. Al-Muyassar doubles it: is my kin a'azzu wa-akram, mightier and more honoured with you than Allah? Al-Baghawi reads it as awe: the standing of my clan is ahyab, more feared, with you than Allah. Al-Qurtubi gathers several: in your hearts my clan is mightier, greater and more majestic than Allah, wa-huwa yamlikukum, while it is He who owns you.",
+            "bn": "আ'আযযু শব্দটি 'আযীযের তুলনাবাচক রূপ। এই 'আযীয শব্দটাই তারা একটু আগে ব্যবহার করেছিল, যখন বলেছিল আমাদের উপর তোমার জোর নেই। মুফাসসিররা শব্দটির একাধিক রং দেখান। মুয়াসসার দুটি শব্দ পাশাপাশি বসান: আমার আত্মীয়-গোষ্ঠী কি তোমাদের কাছে আল্লাহর চেয়ে বেশি প্রবল আর বেশি সম্মানিত? বাগাভী একে ভয়ের দিক থেকে পড়েন: তোমাদের কাছে আমার গোত্রের অবস্থান আল্লাহর চেয়েও বেশি সমীহ জাগায়। কুরতুবী কয়েকটি অর্থ একসঙ্গে আনেন: তোমাদের অন্তরে আমার গোত্র আল্লাহর চেয়ে বেশি প্রবল, বেশি বড়, বেশি মর্যাদাবান, অথচ তিনিই তোমাদের মালিক।"
+          },
+          {
+            "en": "The sharpest paraphrases turn on what the clan had bought him. Ibn Kathir: you would leave me alone for the sake of my people, and not leave me alone out of reverence for Allah's majesty, so as not to touch His prophet with harm. As-Sa'di: how is it that you spare me for my clan's sake and do not spare me for Allah's, so that my clan has become mightier with you than Allah? Al-Baghawi draws the conclusion they had missed: if you leave off killing me because of where my clan stands, it is worthier that you guard me for Allah's sake.",
+            "bn": "সবচেয়ে ধারালো ব্যাখ্যাগুলো ঘোরে একটি প্রশ্নকে ঘিরে: গোত্র তাঁকে কী এনে দিয়েছিল? ইবন কাসীরের ভাষায়, তোমরা আমার সম্প্রদায়ের খাতিরে আমাকে ছেড়ে দিচ্ছ, অথচ আল্লাহর মহিমার সম্মানে ছাড়ছ না, যাতে তাঁর নবীর গায়ে কোনো আঘাত না লাগে। সা'দী প্রশ্নটা এভাবে সাজান: এ কেমন কথা, গোত্রের খাতিরে তোমরা আমার দিকে খেয়াল রাখো, আল্লাহর খাতিরে রাখো না? তাহলে তো আমার গোত্রই তোমাদের কাছে আল্লাহর চেয়ে প্রবল হয়ে গেল। বাগাভী সেই সিদ্ধান্তটা টানেন, যা তারা টানেনি: গোত্রের অবস্থানের কারণে যদি আমাকে হত্যা না করো, তবে আল্লাহর জন্য আমাকে রক্ষা করাই তো বেশি সংগত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honouring Kin, Slighting the Lord",
+          "bn": "আত্মীয়কে সম্মান, রবকে অবহেলা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari renders the whole verse as Shu'ayb (AS) speaking to his people: you have made your people mighty, so that they are mightier with you than Allah, and you have made light of your Lord and put Him behind your backs, neither taking His command, nor fearing His punishment, nor magnifying Him as His greatness deserves. A report he carries from Ibn 'Abbas (RA) states the same in plain terms: Shu'ayb's clan were mightier in their eyes than Allah, and the standing of Allah had grown small with them.",
+            "bn": "তাবারী পুরো আয়াতকে এভাবে বলেন, যেন শুআইব (আঃ) সম্প্রদায়কে বলছেন: তোমরা নিজেদের লোকদের এতটা বড় করে তুলেছ যে আল্লাহর চেয়েও তারা তোমাদের কাছে প্রবল হয়ে গেছে। আর নিজেদের রবকে হালকা করে দেখেছ, তাঁকে ফেলে রেখেছ পিঠের পেছনে। তাঁর হুকুম মানো না, তাঁর শাস্তিকে ভয় করো না, তাঁর মহিমার যে হক, সেভাবে তাঁকে বড় বলে মানো না। ইবন আব্বাস (রাঃ) থেকে তিনি যে বর্ণনা আনেন, তাতে একই কথা সোজা ভাষায়: শুআইবের গোত্র তাদের চোখে আল্লাহর চেয়েও প্রবল ছিল, আর আল্লাহর মর্যাদা তাদের কাছে ছোট হয়ে গিয়েছিল।"
+          },
+          {
+            "en": "Qatada's wording comes through several chains in at-Tabari. In one: 'azzaztum qawmakum wa-azhartum bi-rabbikum, you made your people mighty and put your Lord at your back. In another: lam turaqibuhu fi shay', you did not keep watch for Him in anything; you only keep watch for my people, and you do not fear Him. In 'Abd ar-Razzaq's chain he says: you were deluded about your Lord. Qatada's point is that they did watch. They kept a close eye, only on the wrong party. The same root returns at 11:93, where Shu'ayb (AS) tells them to keep watch.",
+            "bn": "কাতাদার কথাগুলো তাবারীতে একাধিক সূত্রে এসেছে। একটিতে আছে: তোমরা নিজেদের লোকদের প্রবল করে তুলেছ, আর রবকে রেখেছ পিঠের দিকে। আরেকটিতে: কোনো ব্যাপারেই তোমরা তাঁর দিকে নজর রাখোনি, নজর রেখেছ কেবল আমার গোত্রের দিকে, আর তাঁকে ভয় করো না। আব্দুর রাযযাকের সূত্রে তিনি বলেন: রবের ব্যাপারে তোমরা ধোঁকায় পড়ে আছ। কাতাদার কথার মর্ম হলো, নজর তারা ঠিকই রেখেছিল। তবে রেখেছিল ভুল পক্ষের দিকে। এই নজর রাখার ধাতুটাই আবার ফিরে আসে ১১:৯৩ আয়াতে, যেখানে শুআইব (আঃ) তাদের বলেন নজর রেখে অপেক্ষা করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Him, or What He Brought",
+          "bn": "তাঁকে, নাকি তাঁর আনা বাণী"
+        },
+        "p": [
+          {
+            "en": "The hu in wa-ttakhadhtumuhu, you have taken it or Him, has two referents in the tafsir, and at-Tabari names both groups. On the first, it is Allah. A second report from Ibn 'Abbas (RA) glosses zihriyya with a single word, qafan, the back of the neck. Qatada's wording above belongs here, and so does Sufyan's. Ibn Kathir reads it the same way: you have taken the regard due to Allah and cast it behind you, neither obeying Him nor holding Him in awe.",
+            "bn": "ওয়াত্তাখাযতুমূহু, অর্থাৎ তোমরা তাঁকে বা সেটাকে গ্রহণ করেছ। এখানে 'হু' সর্বনামটি কার দিকে ফিরছে, তাফসীরে এর দুটি জবাব আছে, আর তাবারী দুই দলের নামই উল্লেখ করেন। প্রথম মতে সর্বনামটি আল্লাহর দিকে। ইবন আব্বাস (রাঃ) থেকে আরেকটি বর্ণনায় যিহরিয়্যার অর্থ মাত্র একটি শব্দে: কাফান, ঘাড়ের পেছন দিক। কাতাদার যে কথাগুলো ওপরে এসেছে, সেগুলোও এই দলের, সুফিয়ানের কথাও। ইবন কাসীরও একইভাবে পড়েন: আল্লাহর যে মর্যাদা প্রাপ্য, তোমরা সেটাকে পেছনে ছুঁড়ে ফেলেছ। তাঁর আনুগত্যও করো না, তাঁকে সম্মানও করো না।"
+          },
+          {
+            "en": "On the second, the pronoun refers to what Shu'ayb (AS) brought. Mujahid, in the chains at-Tabari lists, says: you abandoned what Shu'ayb brought; they cast his command aside. In one wording Mujahid joins the two halves of the scene: they made an exception of Shu'ayb's clan, and left what he brought behind their backs. Al-Qurtubi takes this line: you have taken what I brought you of Allah's command behind your backs, and held back from killing me only for fear of my people.",
+            "bn": "দ্বিতীয় মতে সর্বনামটি ফিরছে শুআইব (আঃ) যা নিয়ে এসেছিলেন তার দিকে। তাবারী মুজাহিদের যে সূত্রগুলো দেন, তাতে তিনি বলেন: শুআইব যা এনেছিলেন, তোমরা তা ছেড়ে দিয়েছ। তারা তাঁর আদেশ ছুঁড়ে ফেলে দিয়েছিল। একটি বর্ণনায় মুজাহিদ দৃশ্যের দুই অংশ একসঙ্গে জুড়ে দেন: শুআইবের গোত্রকে তারা আলাদা করে ছাড় দিল, আর তিনি যা এনেছিলেন তা ফেলে রাখল পিঠের পেছনে। কুরতুবী এই মত নেন: আল্লাহর যে আদেশ আমি তোমাদের কাছে নিয়ে এসেছি, তা তোমরা পেছনে ফেলে রেখেছ, আর আমাকে হত্যা থেকে বিরত থেকেছ শুধু আমার গোত্রের ভয়ে।"
+          },
+          {
+            "en": "At-Tabari chooses the first and gives his reason: wa-ttakhadhtumuhu sits right beside a-rahti a'azzu 'alaykum mina llah, so the pronoun is likelier and more fitting to refer to Allah, being His near neighbour in the sentence. Al-Baghawi, as-Sa'di and al-Muyassar gloss the thing cast back as Allah's command; al-Muyassar adds that they neither took His order nor stopped at His prohibition. The two readings are not far apart, since at-Tabari's own paraphrase of the first already includes not taking His command. Both stay in the tafsir, and this article takes neither side.",
+            "bn": "তাবারী প্রথম মতটি গ্রহণ করেন, কারণও বলেন। ওয়াত্তাখাযতুমূহু বসেছে ঠিক আ-রাহতী আ'আযযু 'আলাইকুম মিনাল্লাহর পাশেই। বাক্যে আল্লাহর নামই সবচেয়ে কাছের প্রতিবেশী, তাই সর্বনামটি তাঁর দিকে ফেরানোই বেশি সম্ভাব্য, বেশি সংগত। বাগাভী, সা'দী আর মুয়াসসার পেছনে ফেলা জিনিসটিকে বলেন আল্লাহর আদেশ। মুয়াসসার যোগ করেন, তারা তাঁর হুকুম মানত না, তাঁর নিষেধেও থামত না। দুই মতের দূরত্ব খুব বেশি নয়। তাবারী প্রথম মতের যে ব্যাখ্যা দেন, তাতেই তো আছে তাঁর হুকুম না মানার কথা। দুটি মতই তাফসীরে রয়ে গেছে, আর এ লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Spare Camel, Carrying Nothing",
+          "bn": "খালি পিঠের বাড়তি উট"
+        },
+        "p": [
+          {
+            "en": "Zihriyy comes from zahr, the back, and at-Tabari explains it through the way Arabs spoke about requests. Of a man who does not see to someone's need, they say he threw that need behind his back: he left it and did not turn to it. When he does see to it, they say he put it before him, in front of his eyes. They also say zaharta bi-hajati and ja'altaha zihriyya, you turned your back on my need, you made it a thing behind you. He cites a line of verse about people who treat others' needs that way.",
+            "bn": "যিহরী এসেছে যাহর থেকে, যার অর্থ পিঠ। তাবারী শব্দটি বোঝান আরবদের চেনা এক কথার ধরন দিয়ে, কারও আবদার নিয়ে তারা যেভাবে বলত। কেউ অন্যের প্রয়োজন না মেটালে বলা হতো, সে তার প্রয়োজনটা পিঠের পেছনে ছুঁড়ে ফেলেছে। অর্থাৎ ফেলে রেখেছে, ফিরেও তাকায়নি। আর মিটিয়ে দিলে বলা হতো, সে তা সামনে রেখেছে, চোখের সামনে। আরও বলা হতো, যাহারতা বিহাজাতী, জা'আলতাহা যিহরিয়্যা: আমার প্রয়োজনের দিকে তুমি পিঠ ফিরিয়েছ, সেটাকে পেছনের জিনিস বানিয়েছ। যারা অন্যের প্রয়োজনকে এভাবে পেছনে ফেলে, তাদের নিয়ে তিনি একটি কবিতার চরণও উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Sufyan, whom at-Tabari quotes, makes the same picture: it is as when a man says to another, you left my need behind your back. You made light of His command, he says, whereas a man who means to meet his companion's need puts it in front of him, before his hands, and does not make light of it. Al-Qurtubi gives the parallel phrase ja'altu amrahu bi-zahr, said when one falls short in a matter, and notes that the expression has already been discussed in Surat al-Baqara.",
+            "bn": "তাবারী সুফিয়ানের যে কথা আনেন, তাতেও একই ছবি। কেউ যেন আরেকজনকে বলছে: আমার প্রয়োজনটা তুমি পিঠের পেছনে ফেলে রেখেছ। সুফিয়ান বলেন, তোমরা তাঁর আদেশকে হালকা করে দেখেছ। অথচ যে মানুষ সঙ্গীর প্রয়োজন সত্যিই মেটাতে চায়, সে সেটা নিজের সামনে রাখে, দুই হাতের সামনে, তাকে হালকা করে দেখে না। কুরতুবী এর সমান্তরাল একটি কথা দেন: জা'আলতু আমরাহু বিযাহর, কোনো কাজে কমতি করলে এভাবে বলা হয়। তিনি এও জানান, এই প্রকাশভঙ্গির আলোচনা সূরা বাকারায় আগেই হয়ে গেছে।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, gives the word its sharpest image. Az-zihri, he says, is the surplus: like a camel-man who sets out with spare camels, extra ones, loading nothing on them unless he comes to need them. Then he says: that is how your Lord stands with you. He is there if you need Him, and if you do not, in your reckoning He counts for nothing. The picture is not of Allah forgotten but of Allah held in reserve: taken along on the journey and acknowledged, yet turned to only when everything else gives out.",
+            "bn": "তাবারীতে ইবন যায়দ শব্দটিকে সবচেয়ে ধারালো ছবি দেন। তিনি বলেন, যিহরী মানে বাড়তি জিনিস। উটওয়ালা সফরে বের হলে বাড়তি কিছু উট সঙ্গে নেয়, দরকার না পড়লে সেগুলোর পিঠে কিছুই চাপায় না। তারপর তিনি বলেন: তোমাদের কাছে তোমাদের রবের অবস্থান ঠিক এমন। দরকার পড়লে তিনি আছেন, দরকার না পড়লে তোমাদের হিসাবে তিনি কিছুই নন। ছবিটা আল্লাহকে ভুলে যাওয়ার নয়, তাঁকে তুলে রাখার। সফরে তাঁকে সঙ্গে নেওয়া হয়েছে, মুখে স্বীকারও করা হয়েছে, কিন্তু তাঁর দিকে ফেরা হয় কেবল তখন, যখন আর সব ভরসা ফুরিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind Them, Yet Around Them",
+          "bn": "পিঠের পেছনে, তবু চারদিক ঘিরে"
+        },
+        "p": [
+          {
+            "en": "Inna rabbi bima ta'maluna muhit: my Lord encompasses what you do. At-Tabari: my Lord's knowledge encompasses your deeds, nothing of them is hidden from Him, and He will repay you for all of them, 'ajilan wa-ajilan, soon and later. Ibn Kathir: He knows all your deeds and will repay you for them. Al-Muyassar and as-Sa'di both say that not an atom's weight of their deeds is hidden from Him; as-Sa'di adds, in the earth or in the heaven, and that He will repay them in the fullest measure.",
+            "bn": "ইন্না রাব্বী বিমা তা'মালূনা মুহীত: তোমরা যা করো, আমার রব তা ঘিরে আছেন। তাবারী বলেন, আমার রবের জ্ঞান তোমাদের আমল ঘিরে আছে, তার কিছুই তাঁর কাছে গোপন নয়, আর সবকিছুর প্রতিদান তিনি দেবেন, দুনিয়াতেও, পরেও। ইবন কাসীর বলেন, তিনি তোমাদের সব আমল জানেন, আর সেগুলোর প্রতিদান দেবেন। মুয়াসসার আর সা'দী দুজনেই বলেন, তাদের আমলের এক অণু পরিমাণও তাঁর কাছে গোপন থাকে না। সা'দী যোগ করেন, জমিনেও না, আসমানেও না, আর তিনি তাদের কাজের পূর্ণতম প্রতিদান দেবেন।"
+          },
+          {
+            "en": "Al-Qurtubi glosses muhit as 'alim, knowing, and adds a second view under the words it was said: hafiz, keeping watch over. What you do, he specifies, means your disbelief and disobedience. The verse's own wording adds a turn. The question named Allah; the close says rabbi, my Lord, the One Shu'ayb (AS) himself relies on. And the image closes on itself: they put Him at their backs, out of their sight, but they have not put themselves out of His. None of the tafsir texts consulted attaches a hadith or an occasion of revelation to this verse.",
+            "bn": "কুরতুবী মুহীতের অর্থ করেন 'আলীম, সর্বজ্ঞ। তারপর 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: হাফীয, অর্থাৎ যিনি হেফাজত করেন, নজরে রাখেন। তিনি এও স্পষ্ট করেন, 'তোমরা যা করো' মানে তোমাদের কুফর আর নাফরমানি। আয়াতের নিজের শব্দেও একটা মোড় আছে। প্রশ্নে এসেছিল আল্লাহর নাম, আর শেষে এসেছে রাব্বী, আমার রব, যাঁর উপর শুআইব (আঃ) নিজে ভরসা করেন। ছবিটাও নিজের দিকে ঘুরে আসে। তারা তাঁকে পিঠের পেছনে ফেলে চোখের আড়াল করেছে, কিন্তু নিজেরা তাঁর নজরের আড়ালে যেতে পারেনি। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Madyan's Words, Not a Charter",
+          "bn": "মাদইয়ানের কথা, কোনো সনদ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what Shu'ayb (AS) said to the people of Madyan, and 11:94 reports what became of them when the command came. It describes what it describes. It licenses nothing against any living person, family, tribe or community, and makes no one today the people of Madyan. Nor is it a ruling on clans, tribal loyalty or political protection in our time. Nothing in the verse faults the clan for standing by him; the question is put to those who weighed it above Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, শুআইব (আঃ) মাদইয়ানবাসীকে কী বলেছিলেন। আর হুকুম আসার পর তাদের কী হলো, তা জানায় ১১:৯৪ আয়াত। আয়াতে যা আছে, আয়াত শুধু সেটাই বর্ণনা করে। আজকের কোনো জীবিত মানুষ, পরিবার, গোত্র বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না, কাউকে মাদইয়ানবাসী বানিয়েও দেয় না। আমাদের সময়ের বংশ, গোত্রপ্রীতি বা রাজনৈতিক আশ্রয় নিয়েও এটি কোনো বিধান নয়। গোত্র যে তাঁর পাশে দাঁড়িয়েছিল, আয়াত তার জন্য গোত্রকে দোষ দেয় না। প্রশ্নটা তাদের প্রতি, যারা গোত্রকে আল্লাহর চেয়ে ভারী করে মেপেছিল।"
+          },
+          {
+            "en": "What the verse does hold up is a manner. Shu'ayb (AS) has been told he is weak, unvalued and spared only by his kin. He does not insult them, praise his clan's strength or claim protection for himself. In as-Sa'di's word he answers softening towards them, and he turns the whole exchange towards Allah. The quarrel they had made about rank and numbers he hands back as a question about whom they fear. He also hands them over, in the next verse, to their own work and its outcome.",
+            "bn": "আয়াতটি বরং একটা আচরণের ছবি তুলে ধরে। শুআইব (আঃ)-কে বলা হয়েছে, তিনি দুর্বল, তাঁর কোনো দাম নেই, শুধু আত্মীয়দের কারণে বেঁচে আছেন। তিনি তাদের গালি দেন না, গোত্রের শক্তির বড়াই করেন না, নিজের জন্য আশ্রয়ও দাবি করেন না। সা'দীর ভাষায় তিনি নরম হয়ে জবাব দেন, আর পুরো আলাপটা আল্লাহর দিকে ঘুরিয়ে দেন। তারা যে ঝগড়া বাধিয়েছিল পদমর্যাদা আর লোকবল নিয়ে, তিনি সেটাকে ফিরিয়ে দেন এক প্রশ্নে: তোমরা আসলে কাকে ভয় করো? পরের আয়াতে তিনি তাদের ছেড়ে দেন নিজেদের কাজ আর তার পরিণতির হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Setting It Before the Eyes",
+          "bn": "চোখের সামনে ফিরিয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "The idiom at-Tabari explains gives a reader a plain test. What we mean to do, we put in front of us; what we have decided to neglect, we put at our backs. Sufyan's version is a single gesture: someone who means to meet a need sets it before his hands. Where is Allah's command in my day, in front or behind? And when I hold back from a wrong, is it the people around me I am keeping watch for, as Qatada read the men of Madyan, or the One whose knowledge surrounds what I do?",
+            "bn": "তাবারী যে কথার ধরন ব্যাখ্যা করেন, তা পাঠকের হাতে একটা সহজ মাপকাঠি তুলে দেয়। যা সত্যিই করতে চাই, তা সামনে রাখি। যা অবহেলা করব বলে ঠিক করেছি, তা রাখি পিঠের পেছনে। সুফিয়ানের কথায় পুরোটা একটি ভঙ্গি: যে কারও প্রয়োজন মেটাতে চায়, সে সেটা দুই হাতের সামনে রাখে। আমার দিনে আল্লাহর হুকুম কোথায় থাকে, সামনে, নাকি পেছনে? আর কোনো অন্যায় থেকে যখন বিরত থাকি, তখন কি আশপাশের মানুষের দিকে নজর রাখি, যেমনটা কাতাদা মাদইয়ানবাসীর বেলায় পড়েছেন? নাকি তাঁর দিকে, যাঁর জ্ঞান আমার সব কাজ ঘিরে আছে?"
+          },
+          {
+            "en": "Ibn Zayd's spare camel is the harder mirror, because it describes belief that has not been dropped, only demoted. A person can keep Allah in the caravan for years, name Him, even be proud of Him, and still load every real decision onto something else. The verse does not end in despair over that; it ends with my Lord, who encompasses what we do. O Allah, make Your place in our hearts weightier than that of any people, let fear of You and not of others keep our hands, and keep Your command before our eyes.",
+            "bn": "ইবন যায়দের বাড়তি উটের ছবিটা আরও কঠিন আয়না। কারণ এখানে ঈমান ফেলে দেওয়া হয়নি, শুধু তার জায়গাটা নামিয়ে দেওয়া হয়েছে। মানুষ বছরের পর বছর আল্লাহকে সঙ্গে রাখতে পারে, তাঁর নাম নিতে পারে, তাঁকে নিয়ে গর্বও করতে পারে, অথচ জীবনের প্রতিটি আসল সিদ্ধান্তের ভার চাপায় অন্য কিছুর উপর। আয়াতটি এ নিয়ে হতাশায় শেষ হয় না। শেষ হয় 'আমার রব' দিয়ে, যিনি আমাদের সব কাজ ঘিরে আছেন। হে আল্লাহ, আমাদের অন্তরে তোমার স্থান যে কোনো মানুষের চেয়ে ভারী করে দাও। মানুষের ভয় নয়, তোমার ভয়ই যেন আমাদের হাত থামায়। আর তোমার হুকুমকে রাখো আমাদের চোখের সামনে।"
+          }
+        ]
+      }
+    ]
+  },
   "11:94": {
     "sections": [
       {

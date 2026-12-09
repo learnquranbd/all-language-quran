@@ -45557,6 +45557,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Plead for people while the matter is open. When Allah's decree has come, accept it, and keep the tender heart that pleaded.",
     "lessonBn": "ব্যাপারটা যতক্ষণ খোলা, মানুষের জন্য আর্জি জানান। আল্লাহর ফয়সালা এসে গেলে তা মেনে নিন, আর যে কোমল হৃদয় আর্জি জানিয়েছিল সেটাকে ধরে রাখুন।"
+  },
+  "11:92": {
+    "reflectionEn": "They have just told him that only his kin kept the stones from his head. He does not thank them for holding back, and he does not threaten them in return. He asks a question: is my clan mightier to you than Allah? For the sake of a few relatives they keep their hands still, yet the One who made them they have put behind their backs, out of sight. The picture is of something carried along and never looked at, kept for the day it might be needed. Then the verse closes: my Lord encompasses what you do. Whose sake do I hold back for? Whose watching steadies my hand more, the people around me or the Lord around everything I do?",
+    "reflectionBn": "তারা এইমাত্র বলেছে, শুধু তাঁর আত্মীয়-গোষ্ঠীর খাতিরেই তাঁকে পাথর মারা হয়নি। হাত গুটিয়ে রাখার জন্য তিনি তাদের ধন্যবাদ দেন না, পাল্টা হুমকিও দেন না। তিনি একটা প্রশ্ন করেন: আমার গোত্র কি তোমাদের কাছে আল্লাহর চেয়েও প্রবল? কয়েকজন আত্মীয়ের খাতিরে তারা হাত থামিয়ে রাখে, অথচ যিনি তাদের সৃষ্টি করেছেন, তাঁকে ফেলে রেখেছে পিঠের পেছনে, চোখের আড়ালে। ছবিটা এমন জিনিসের, যা সঙ্গে নিয়ে চলা হয় কিন্তু কেউ ফিরেও তাকায় না, রেখে দেওয়া হয় দরকারের দিনের জন্য। তারপর আয়াত শেষ হয় এই কথায়: তোমরা যা করো, আমার রব তা ঘিরে আছেন। আমি কার খাতিরে নিজেকে সামলে রাখি? কার নজর আমার হাত বেশি থামায়, আশপাশের মানুষের, নাকি সেই রবের, যিনি আমার প্রতিটি কাজ ঘিরে আছেন?",
+    "pointsEn": [
+      "When I hold back from a wrong, is it more often because of who might find out than because of Allah?",
+      "Whose opinion weighs more with me than His command, and where did that show itself this week?",
+      "Is there a part of my life where I keep Allah like a spare, reached for only when I need help?",
+      "What would change in my day if I remembered that He encompasses what I do, the hidden as much as the seen?",
+      "When I am threatened or belittled, can I answer with a question that points back to Allah instead of a threat of my own?"
+    ],
+    "pointsBn": [
+      "কোনো অন্যায় থেকে যখন বিরত থাকি, তখন কি আল্লাহর ভয়ের চেয়ে কে জেনে ফেলবে সেই ভয়টাই বেশি কাজ করে?",
+      "কার মতামত আমার কাছে তাঁর হুকুমের চেয়েও ভারী? এ সপ্তাহে সেটা কোথায় ধরা পড়েছে?",
+      "জীবনের কোনো অংশে কি আমি আল্লাহকে বাড়তি জিনিসের মতো রেখে দিয়েছি, যাঁর দিকে হাত বাড়াই কেবল বিপদে পড়লে?",
+      "তিনি আমার সব কাজ ঘিরে আছেন, গোপনটাও যেমন, প্রকাশ্যটাও তেমন, এ কথা মনে রাখলে আমার দিনটা কোথায় বদলে যেত?",
+      "কেউ হুমকি দিলে বা তুচ্ছ করলে আমি কি পাল্টা হুমকি না দিয়ে এমন প্রশ্নে জবাব দিতে পারি, যা আবার আল্লাহর দিকে ফিরিয়ে নেয়?"
+    ],
+    "lessonEn": "Hold back from wrong for Allah's sake, not only for fear of people, and keep Him before you, not behind your back: He encompasses all you do.",
+    "lessonBn": "শুধু মানুষের ভয়ে নয়, আল্লাহর খাতিরে অন্যায় থেকে বিরত থাকুন। তাঁকে পিঠের পেছনে নয়, চোখের সামনে রাখুন, কারণ আপনার সব কাজ তিনি ঘিরে আছেন।"
   }
 };
 
