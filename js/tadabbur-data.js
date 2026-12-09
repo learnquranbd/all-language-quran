@@ -51271,6 +51271,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The signs are in plain view, but patience and gratitude are what let you read them: thank Allah for what carries you, and hold steady when the water turns.",
     "lessonBn": "নিদর্শন চোখের সামনেই আছে, কিন্তু তা পড়তে পারে ধৈর্য আর কৃতজ্ঞতা। যা আপনাকে বয়ে নিয়ে চলে তার জন্য আল্লাহর শুকরিয়া আদায় করুন, আর পানি উত্তাল হলে স্থির থাকুন।"
+  },
+  "31:15": {
+    "reflectionEn": "A parent's love can become the hardest pressure a person ever feels. The verse pictures that pressure pushing in one direction, toward setting up partners with Allah, and answers it twice in one breath. Do not obey them in that. And keep them company in this world with what is right and fitting. The refusal is narrow; the kindness is wide. Then it hands the child who has said no a road of their own: follow the way of whoever turns to Me. Nobody who leaves a family's path is left to walk alone. At the end, parent and child alike come back to the same Lord, to be told what they did. Can I hold the line and still hold their hand?",
+    "reflectionBn": "বাবা-মায়ের ভালোবাসা কখনো কখনো মানুষের জীবনের সবচেয়ে কঠিন চাপ হয়ে দাঁড়ায়। আয়াতটি সেই চাপকে দেখায় একটিমাত্র দিকে ঠেলতে: আল্লাহর সঙ্গে শরিক করানোর দিকে। জবাবও আসে এক নিঃশ্বাসে দুটি। এ ব্যাপারে তাদের কথা মানবে না। আবার দুনিয়াতে তাদের সঙ্গে থাকবে ভালোভাবে, যা ন্যায্য আর শোভন তা নিয়ে। না বলার জায়গাটা সরু, সদাচরণের জায়গাটা খোলা। তারপর যে সন্তান না বলল, আয়াত তার হাতে তুলে দেয় নিজের একটা পথ: যে আমার দিকে ফেরে, তার পথ ধরো। পরিবারের পথ ছেড়ে আসা মানুষকে একা হাঁটতে হয় না। শেষে বাবা-মা আর সন্তান, সবাই ফেরে একই রবের কাছে, আর তিনি জানিয়ে দেন কে কী করেছিল। আমি কি সীমাটা ধরে রেখেও তাদের হাতটা ধরে রাখতে পারি?",
+    "pointsEn": [
+      "Where has a refusal on one matter spread into coldness toward someone on every other matter?",
+      "If someone I love rejects my faith, what would kindness look like this week: a visit, a call, help with money, a softer word?",
+      "Whose way am I actually following, and are they people who keep turning back to Allah?",
+      "Has my turning to Allah stayed inside my heart, or has it reached what my hands and feet do?",
+      "When someone I owe a great deal presses me toward wrong, do I remember that both of us return to the same Lord?"
+    ],
+    "pointsBn": [
+      "একটি বিষয়ে না বলতে গিয়ে কোথায় আমি মানুষটির প্রতি বাকি সব বিষয়েও শীতল হয়ে গেছি?",
+      "প্রিয় কেউ যদি আমার দ্বীনকে মেনে না নেয়, এ সপ্তাহে তার প্রতি সদাচরণ কেমন হতে পারে: দেখা করতে যাওয়া, একটা ফোন, টাকা দিয়ে সাহায্য, নাকি একটু নরম কথা?",
+      "আসলে আমি কাদের পথে হাঁটছি? তারা কি এমন মানুষ, যারা বারবার আল্লাহর দিকে ফিরে আসে?",
+      "আল্লাহর দিকে আমার ফেরা কি মনের ভেতরেই আটকে আছে, নাকি হাত-পায়ের কাজেও পৌঁছেছে?",
+      "যার কাছে আমার ঋণ অনেক, সে যখন অন্যায়ের দিকে চাপ দেয়, তখন কি মনে থাকে যে আমরা দুজনেই একই রবের কাছে ফিরব?"
+    ],
+    "lessonEn": "Do not obey parents who press you toward shirk, yet keep doing them good in this world, and walk the way of those who turn back to Allah.",
+    "lessonBn": "বাবা-মা শিরকের দিকে চাপ দিলে তাদের কথা মানবেন না, তবু দুনিয়াতে তাদের প্রতি সদাচরণ চালিয়ে যান, আর যারা আল্লাহর দিকে ফিরে আসে তাদের পথে চলুন।"
   }
 };
 

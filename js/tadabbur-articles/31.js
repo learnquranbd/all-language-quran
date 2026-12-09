@@ -735,6 +735,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "31:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Set Inside Luqman's Counsel",
+          "bn": "লুকমানের নসিহতের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Luqman's counsel opens in 31:13 with the gravest prohibition: do not associate anything with Allah, for shirk is a great injustice. In 31:14 Allah enjoins man concerning his parents. Then 31:15 sets the two commands face to face. Wa in jahadaka 'ala an tushrika bi: and if they strive with you to make you associate with Me that of which you have no knowledge, do not obey them. In 31:16 Luqman resumes with ya bunayya, my dear son. Why a sentence in Allah's own voice stands between his words is taken up at 31:14.",
+            "bn": "লুকমানের নসিহত শুরু হয় ৩১:১৩ আয়াতে, সবচেয়ে গুরুতর নিষেধ দিয়ে: আল্লাহর সঙ্গে কোনো কিছুকে শরিক কোরো না, শিরক অবশ্যই বিরাট যুলম। ৩১:১৪ আয়াতে আল্লাহ মানুষকে বাবা-মায়ের ব্যাপারে নির্দেশ দেন। এরপর ৩১:১৫ আয়াত দুই নির্দেশকে মুখোমুখি দাঁড় করায়। ওয়া ইন জাহাদাকা আলা আন তুশরিকা বী: তারা যদি তোমাকে চাপ দেয় আমার সঙ্গে এমন কিছুকে শরিক করতে, যার কোনো জ্ঞান তোমার নেই, তবে তাদের কথা মানবে না। ৩১:১৬ আয়াতে লুকমান আবার বলতে শুরু করেন ইয়া বুনাইয়্যা, হে আমার বৎস। তাঁর কথার মাঝখানে আল্লাহর নিজের ভাষায় একটি বাক্য কেন এল, সে আলোচনা আছে ৩১:১৪ আয়াতে।"
+          },
+          {
+            "en": "Much of this verse is read elsewhere. Its twin, 29:8, carries the force of jahadaka, the phrase about having no knowledge, and the commentators' principle on obedience where sin is commanded. The article at 31:14 tells the story of Sa'd ibn Abi Waqqas (RA) and his mother in Muslim's wording, and the hundred-souls version Ibn Kathir brings here from at-Tabarani. Apart from narrations already told at 31:14 and 60:8, none of the tafsirs fetched for this verse attaches a sound hadith to it. What follows stays with the clauses 29:8 does not have.",
+            "bn": "এ আয়াতের অনেকটা অন্য জায়গায় পড়া হয়েছে। এর যমজ আয়াত ২৯:৮-এ আলোচনা আছে জাহাদাকা শব্দের জোর নিয়ে, জ্ঞান না থাকার কথাটি নিয়ে, আর গুনাহর হুকুম এলে আনুগত্যের ব্যাপারে তাফসীরকারদের মূলনীতি নিয়ে। ৩১:১৪ আয়াতের প্রবন্ধে আছে সা'দ ইবন আবী ওয়াক্কাস (রাঃ) ও তাঁর মায়ের ঘটনা, মুসলিমের ভাষ্যে। সেখানে আরও আছে ইবন কাসীর এখানে তাবারানী থেকে যে বর্ণনা আনেন, যাতে সা'দ বলেন, মায়ের একশোটা প্রাণ থাকলেও তিনি দ্বীন ছাড়তেন না। ৩১:১৪ ও ৬০:৮-এ বলা বর্ণনাগুলোর বাইরে এ আয়াতের জন্য সংগৃহীত তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। এ প্রবন্ধ থাকবে সেই অংশগুলো নিয়ে, যা ২৯:৮-এ নেই।"
+          },
+          {
+            "en": "Two further details sit in the commentaries, and they are given here only as reports. Al-Qurtubi says this verse and the verse before it came down about Sa'd when he accepted Islam, and names his mother as Hamna bint Abi Sufyan ibn Umayya. He also relays from Ibn 'Abbas (RA), with no chain given, that when Sa'd accepted Islam his brothers 'Amir and 'Uwaymir accepted it with him, and only 'Utba remained an idolater. Al-Baghawi gives the Sa'd occasion with the words it is said.",
+            "bn": "তাফসীরে আরও দুটি তথ্য আছে, এখানে সেগুলো কেবল বর্ণনা হিসেবেই উল্লেখ করা হলো। কুরতুবী বলেন, এ আয়াত ও এর আগেরটি নাযিল হয়েছিল সা'দের ইসলাম গ্রহণের প্রেক্ষাপটে। তিনি তাঁর মায়ের নাম বলেন হামনা বিনতে আবী সুফইয়ান ইবন উমাইয়া। কোনো সনদ ছাড়াই তিনি ইবন আব্বাস (রাঃ) থেকে আরও আনেন: সা'দ মুসলমান হলে তাঁর সঙ্গে তাঁর দুই ভাই আমির ও উয়াইমিরও মুসলমান হন, মুশরিক থেকে যায় কেবল উতবা। বাগাভী সা'দের প্রেক্ষাপটটি আনেন 'বলা হয়' শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refused, Yet Not Wronged",
+          "bn": "অমান্য, তবু অবিচার নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di begins by heading off a confusion. Do not suppose, he says, that obeying them in this falls under doing good to them, because Allah's right comes before the right of anyone. Then he looks at the verb the verse chose. It did not say: if they strive with you to make you associate, then be undutiful to them, fa-'uqqahuma. It said fala tuti'huma, do not obey them, meaning in shirk. As for dutifulness to them, he says, keep it up, and that is why the next words are: keep them company in this world with ma'ruf.",
+            "bn": "সা'দী শুরুতেই একটা ভুল বোঝাবুঝির পথ বন্ধ করেন। তিনি বলেন, এ ব্যাপারে তাদের কথা মানাকে তাদের প্রতি সদাচরণের অংশ ভাববেন না, কারণ আল্লাহর হক সবার হকের আগে। তারপর তিনি আয়াতের বেছে নেওয়া ক্রিয়াটির দিকে তাকান। আয়াত বলেনি: তারা শরিক করাতে চাপ দিলে তাদের প্রতি অসদাচরণ করো, ফা'উক্কাহুমা। বলেছে ফালা তুতি'হুমা, তাদের কথা মানবে না, অর্থাৎ শিরকের ব্যাপারে। আর তাদের সঙ্গে সদ্ব্যবহার? সা'দী বলেন, সেটা চালিয়ে যান। এ কারণেই পরের কথা: দুনিয়াতে তাদের সঙ্গে থাকো মা'রূফ নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir frames the same balance from the other side. If they are eager with every eagerness for you to follow them in their religion, do not accept it from them, and do not let that keep you from accompanying them in this world with ma'ruf, which he glosses as doing good to them. Ma'arif al-Qur'an admits the cost. The pain you cause them by refusing their insistence on shirk, it says, is something you will have to bear, since there is no choice there; but let this necessity stay within its functional limits, and cause them no pain in other matters.",
+            "bn": "ইবন কাসীর একই ভারসাম্য দেখান অন্য দিক থেকে। তারা যদি তাদের ধর্মে আপনাকে টেনে নিতে সর্বশক্তি দিয়ে উঠে-পড়ে লাগে, তাদের সে কথা গ্রহণ করবেন না। তবে তা যেন আপনাকে দুনিয়াতে তাদের সঙ্গে মা'রূফ নিয়ে থাকা থেকে আটকে না দেয়। মা'রূফের ব্যাখ্যা তিনি দেন: তাদের প্রতি সদাচরণ। মাআরিফুল কুরআন এর দামটাও স্বীকার করে। শিরকের জেদ না মানায় তারা যে কষ্ট পাবে, তা আপনাকে মেনে নিতেই হবে, কারণ সেখানে আর কোনো উপায় নেই। কিন্তু এই বাধ্যবাধকতা যেন নিজের সীমার ভেতরেই থাকে, আর অন্য কোনো ব্যাপারে আপনি তাদের কষ্ট দেবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Companionship Called Ma'ruf",
+          "bn": "মা'রূফ নামের সাহচর্য"
+        },
+        "p": [
+          {
+            "en": "Wa sahibhuma fi d-dunya ma'rufa: and keep them company in this world with what is right. Al-Qurtubi reads the grammar first. Ma'rufan describes a verbal noun left unsaid, so the sense is: keep them company with a companionship that is ma'ruf. He then defines ma'ruf as what is good and fitting. The verse does not ask the child to agree with the parents, nor merely to tolerate them from a distance; it asks him to stay their companion, and names the quality that companionship must have.",
+            "bn": "ওয়া সাহিবহুমা ফিদ দুনইয়া মা'রূফা: আর দুনিয়াতে তাদের সঙ্গে থাকো ভালোভাবে। কুরতুবী প্রথমে ব্যাকরণটা পড়েন। মা'রূফান শব্দটি একটি উহ্য ক্রিয়াবাচক বিশেষ্যের বিশেষণ। তাই অর্থ দাঁড়ায়: তাদের সঙ্গে এমন সাহচর্য রাখো, যা মা'রূফ। তারপর তিনি মা'রূফের সংজ্ঞা দেন: যা ভালো ও শোভন। আয়াত সন্তানকে বাবা-মায়ের সঙ্গে একমত হতে বলেনি, আবার দূরে দাঁড়িয়ে কোনোমতে সয়ে যেতেও বলেনি। বলেছে তাদের সঙ্গী হয়ে থাকতে, আর সেই সঙ্গ কেমন হবে, তার গুণটাও বলে দিয়েছে।"
+          },
+          {
+            "en": "The other commentators fill in what that quality holds. Al-Baghawi gives three words: birr, dutiful goodness; sila, keeping the tie; and 'ishra jamila, a beautiful way of living together. Ibn Kathir has doing good to them, and as-Sa'di a companionship of doing good to them with what is ma'ruf. None of them makes the parents' disbelief a reason to give less. The one demand is refused, and the companionship that remains is described in the language of goodness, not of grudging tolerance.",
+            "bn": "সেই গুণের ভেতরে কী কী আছে, বাকি তাফসীরকারেরা তা খুলে বলেন। বাগাভী তিনটি শব্দ দেন: বির্র, অর্থাৎ সদ্ব্যবহার; সিলা, অর্থাৎ সম্পর্ক বজায় রাখা; আর ইশরা জামীলা, অর্থাৎ সুন্দরভাবে একসঙ্গে জীবন কাটানো। ইবন কাসীর বলেন তাদের প্রতি সদাচরণের কথা, আর সা'দী বলেন মা'রূফ নিয়ে তাদের প্রতি সদাচরণের সাহচর্যের কথা। তাঁদের কেউই বাবা-মায়ের কুফরকে কম দেওয়ার অজুহাত বানাননি। একটিমাত্র দাবি প্রত্যাখ্যাত হয়, আর যে সাহচর্য টিকে থাকে, তার বর্ণনা আসে কল্যাণের ভাষায়, অনিচ্ছায় সয়ে যাওয়ার ভাষায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obeyed Wherever No Sin Lies",
+          "bn": "গুনাহ না থাকলে আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives ma'ruf a sharper edge. Keep them company in this world, he says, with obedience to them in whatever carries no consequence for you between you and your Lord, and no sin. On his reading the refusal does not cancel obedience to parents. It cuts out one area and leaves the rest standing. The Muyassar says much the same in brief: keep them company with ma'ruf in what has no sin in it, having first widened the refused command to any act of disobedience to Allah.",
+            "bn": "তাবারী মা'রূফ শব্দটিকে আরও ধারালো করেন। তাঁর ব্যাখ্যায়: দুনিয়াতে তাদের সঙ্গে থাকো আনুগত্য নিয়ে, সেসব ব্যাপারে যেখানে তোমার ও তোমার রবের মাঝে তোমার কোনো দায় নেই, কোনো গুনাহ নেই। এ পাঠে অস্বীকার বাবা-মায়ের আনুগত্যকে বাতিল করে না। একটা জায়গা কেটে আলাদা করে, বাকিটা যেমন ছিল তেমনই থাকে। মুয়াসসারও সংক্ষেপে প্রায় একই কথা বলে: যাতে গুনাহ নেই, তাতে মা'রূফ নিয়ে তাদের সঙ্গে থাকো। তার আগে মুয়াসসার অমান্য করার হুকুমটিকে বাড়িয়ে নেয় আল্লাহর নাফরমানির যেকোনো কাজ পর্যন্ত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the line between two domains. In the matter of faith and religion, do not obey parents. In worldly matters, it says, such as serving them physically or financially or in any other way needed, do not fall short; deal with them according to recognised custom, show them no disrespect, and do not answer what they say in a way that hurts them unnecessarily. Its gloss reads fi d-dunya, in this world, as the field of worldly affairs, where the parents' due is owed in full.",
+            "bn": "মাআরিফুল কুরআন দুটি ক্ষেত্রের মাঝে সীমারেখা টানে। ঈমান ও দ্বীনের প্রশ্নে বাবা-মায়ের কথা মানা যাবে না। আর দুনিয়াবি ব্যাপারে, যেমন শরীর দিয়ে বা অর্থ দিয়ে বা প্রয়োজনীয় অন্য কোনোভাবে তাদের খেদমত করায়, কোনো ত্রুটি করা যাবে না। প্রচলিত ভদ্র রীতি মেনে তাদের সঙ্গে চলতে হবে, কোনো অসম্মান দেখানো যাবে না, তাদের কথার জবাব এমনভাবে দেওয়া যাবে না যাতে তারা অকারণে কষ্ট পায়। এর ব্যাখ্যায় ফিদ দুনইয়া, অর্থাৎ দুনিয়াতে, মানে দুনিয়াবি কাজকর্মের ক্ষেত্র, যেখানে বাবা-মায়ের পাওনা পুরোপুরিই বহাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Purse, Soft Words, an Invitation",
+          "bn": "অর্থ, নরম কথা আর দাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi turns the phrase into concrete duties. The verse, he says, is proof for keeping ties with disbelieving parents through whatever wealth is possible if they are poor, for softening speech to them, and for calling them to Islam with gentleness. His list holds three things together. The child who refused their religion still owes them money in their need, still owes them a soft tongue, and still owes them an invitation to the faith he holds, made with rifq, gentleness.",
+            "bn": "কুরতুবী বাক্যটিকে কয়েকটি নির্দিষ্ট দায়িত্বে রূপ দেন। তিনি বলেন, কাফির বাবা-মা গরিব হলে সাধ্যমতো অর্থ দিয়ে তাদের সঙ্গে সম্পর্ক রাখা, তাদের সঙ্গে নরম করে কথা বলা আর কোমলভাবে তাদের ইসলামের দাওয়াত দেওয়া, এ সবের দলিল এই আয়াত। তাঁর তালিকা তিনটি জিনিসকে একসঙ্গে ধরে রাখে। যে সন্তান তাদের ধর্ম প্রত্যাখ্যান করেছে, অভাবের সময় তাদের অর্থ দেওয়ার দায় তার থেকেই যায়। নরম কথার দায়ও থাকে। আর নিজে যে ঈমান পেয়েছে, রিফক বা কোমলতা নিয়ে সেদিকে তাদের ডাকার দায়ও তার থাকে।"
+          },
+          {
+            "en": "He then brings the report of Asma' bint Abi Bakr (RA) asking whether she might keep the tie with her mother, which is told at 60:8 and 9:23. One question of wording is worth noting here. Asma' described her mother as raghiba. It is said this means turning away from Islam. Ibn 'Atiyya, whom al-Qurtubi quotes, held it plainer that she was eager for the tie, since she would not have come to Asma' but for her need.",
+            "bn": "এরপর তিনি আসমা বিনতে আবী বকর (রাঃ)-এর বর্ণনা আনেন, যেখানে তিনি জানতে চান মায়ের সঙ্গে সম্পর্ক রাখবেন কি না। ঘটনাটি বলা হয়েছে ৬০:৮ ও ৯:২৩ আয়াতে। এখানে শুধু একটা শব্দের প্রশ্ন উল্লেখ করার মতো। আসমা মায়ের অবস্থা বোঝাতে বলেছিলেন রাগিবা। কেউ কেউ বলেন, এর অর্থ ইসলাম থেকে বিমুখ। কুরতুবী ইবন আতিয়্যার কথা উদ্ধৃত করেন, যাঁর কাছে স্পষ্ট অর্থটি হলো: তিনি সম্পর্ক পেতে আগ্রহী ছিলেন, কারণ প্রয়োজন না থাকলে তিনি আসমার কাছে আসতেনই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Way Given in Place",
+          "bn": "ছেড়ে আসা পথের বদলে পথ"
+        },
+        "p": [
+          {
+            "en": "Wattabi' sabila man anaba ilayya: and follow the way of whoever turns to Me. As-Sa'di ties this clause to the refusal before it. As for following them while they remain in disbelief and sins, he says, do not follow them; follow instead the way of those who turn. The child is not only told what to leave. The verse names a road to walk in its place. For as-Sa'di those who turn are the ones who believe in Allah, His angels, His books and His messengers, surrendered to their Lord and turning to Him.",
+            "bn": "ওয়াত্তাবি' সাবীলা মান আনাবা ইলাইয়্যা: আর যে আমার দিকে ফেরে, তার পথ অনুসরণ করো। সা'দী এ অংশকে আগের অস্বীকারের সঙ্গে জুড়ে দেন। তিনি বলেন, তারা কুফর আর গুনাহর মধ্যে থাকা অবস্থায় তাদের অনুসরণ করবেন না, বরং অনুসরণ করুন যারা আল্লাহর দিকে ফেরে তাদের পথ। সন্তানকে শুধু কী ছাড়তে হবে তা বলা হয়নি। কোন পথে হাঁটতে হবে, আয়াত তাও বলে দিয়েছে। সা'দীর কাছে এই ফেরা মানুষেরা হলো যারা আল্লাহ, তাঁর ফেরেশতা, তাঁর কিতাব ও তাঁর রাসূলদের প্রতি ঈমান এনেছে, রবের কাছে আত্মসমর্পণ করেছে আর তাঁর দিকে ফিরে এসেছে।"
+          },
+          {
+            "en": "The others name the same company in their own terms. Ibn Kathir says simply: the believers. At-Tabari reads the clause as take the road of whoever repented of his shirk and returned to Islam, and follow Muhammad ﷺ, and he cites Qatada: whoever came toward Me. The Muyassar has the road of whoever repented of his sin, returned to Me and believed in My Messenger Muhammad ﷺ. In each reading the way is marked by a turning, not by a family line.",
+            "bn": "বাকিরা একই দলকে নিজ নিজ ভাষায় চিনিয়ে দেন। ইবন কাসীর সংক্ষেপে বলেন: মুমিনরা। তাবারীর ব্যাখ্যা: যে শিরক থেকে তওবা করে ইসলামে ফিরে এসেছে, তার পথে চলো, আর মুহাম্মাদ ﷺ-এর অনুসরণ করো। তিনি কাতাদার কথাও আনেন: যে আমার দিকে এগিয়ে এসেছে। মুয়াসসারে আছে: যে নিজের গুনাহ থেকে তওবা করেছে, আমার দিকে ফিরেছে আর আমার রাসূল মুহাম্মাদ ﷺ-এর প্রতি ঈমান এনেছে, তার পথ। প্রতিটি পাঠে পথটা চেনা যায় ফেরা দিয়ে, বংশ দিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Bakr, the Prophet, Everyone?",
+          "bn": "আবু বকর, নবী, নাকি সবাই?"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi offers two answers to who is meant. His own gloss is the religion of whoever came toward My obedience, and that is the Prophet ﷺ and his Companions. Then he relays, from 'Ata' from Ibn 'Abbas (RA), with no chain given, that Abu Bakr (RA) is meant. When he accepted Islam, 'Uthman, Talha, az-Zubayr, Sa'd ibn Abi Waqqas and 'Abd ar-Rahman ibn 'Awf came and asked if he had believed this man, and he said yes. They believed, he brought them to the Prophet ﷺ, and they entered Islam through his guidance.",
+            "bn": "কাকে বোঝানো হয়েছে, এ প্রশ্নে বাগাভী দুটি জবাব দেন। তাঁর নিজের ব্যাখ্যা: যে আমার আনুগত্যের দিকে এগিয়ে এসেছে, তার দ্বীন, আর তিনি হলেন নবী ﷺ ও তাঁর সাহাবিরা। এরপর তিনি আতা থেকে, আতা ইবন আব্বাস (রাঃ) থেকে, কোনো সনদ উল্লেখ না করে আনেন যে এখানে আবু বকর (রাঃ)-কে বোঝানো হয়েছে। তিনি ইসলাম গ্রহণ করলে উসমান, তালহা, যুবাইর, সা'দ ইবন আবী ওয়াক্কাস ও আবদুর রহমান ইবন আওফ তাঁর কাছে এসে জানতে চান, তিনি কি এই মানুষটির উপর ঈমান এনেছেন। তিনি বলেন, হ্যাঁ। তাঁরা ঈমান আনেন, তিনি তাঁদের নবী ﷺ-এর কাছে নিয়ে যান, আর তাঁর পথ দেখানোতেই তাঁরা মুসলমান হন।"
+          },
+          {
+            "en": "Al-Qurtubi records a fuller version from an-Naqqash, in which the one addressed is Sa'd and the one who turned is Abu Bakr. His list has six, adding a Sa'id to those five. In it, 39:9, on the one who is devout through the hours of the night, came down about Abu Bakr; when the six heard it they believed, and 39:17 and 39:18, on those who shun false gods and turn to Allah, came down about them. No chain is given here either, and these stay reports.",
+            "bn": "কুরতুবী নাক্কাশ থেকে আরও বিস্তারিত একটি ভাষ্য আনেন। তাতে আয়াত সম্বোধন করছে সা'দকে, আর যিনি আল্লাহর দিকে ফিরেছেন তিনি আবু বকর। এ তালিকায় নাম ছয়টি, ওই পাঁচজনের সঙ্গে আছেন সাঈদ নামের একজন। এ ভাষ্যমতে ৩৯:৯ আয়াত, যেখানে রাতের প্রহরে ইবাদতে মগ্ন মানুষের কথা আছে, নাযিল হয় আবু বকরকে নিয়ে। তা শুনে ছয়জন ঈমান আনেন। আর ৩৯:১৭ ও ৩৯:১৮ আয়াত, যেখানে তাগুত বর্জন করে আল্লাহর দিকে ফেরা মানুষের কথা আছে, নাযিল হয় তাঁদের নিয়ে। এখানেও কোনো সনদ নেই, তাই এগুলো বর্ণনাই থাকে।"
+          },
+          {
+            "en": "Two questions run together here: who is told to follow, and whom he follows. On the first, an-Naqqash names Sa'd, al-Qurtubi calls the clause a counsel to the whole world, as though whoever is commanded is man as such, and al-Baghawi notes, as it is said, that the verse is general for all people. On the second, al-Qurtubi calls it the way of the prophets and the righteous, and records, as it is said, that the Prophet ﷺ is meant. The commentators leave both questions open, and so does this article.",
+            "bn": "এখানে দুটি প্রশ্ন একসঙ্গে চলছে: অনুসরণের নির্দেশ কাকে দেওয়া হলো, আর সে অনুসরণ করবে কাকে। প্রথম প্রশ্নে নাক্কাশ সা'দের নাম বলেন। কুরতুবী বাক্যটিকে বলেন গোটা জগতের প্রতি এক উপদেশ, যেন নির্দেশ পাচ্ছে মানুষ, যে-ই হোক। বাগাভী 'বলা হয়' শব্দে আনেন যে আয়াতটি সব মানুষের জন্য সাধারণ। দ্বিতীয় প্রশ্নে কুরতুবী বলেন, এ পথ নবীদের ও নেককারদের পথ। 'বলা হয়' শব্দে তিনি আরও আনেন যে আল্লাহর দিকে যিনি ফিরেছেন, তিনি নবী ﷺ। তাফসীরকারেরা দুটি প্রশ্নই খোলা রেখেছেন, এ প্রবন্ধও তাই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heart Drawn, Then Feet",
+          "bn": "আগে মন টানে, পরে পা চলে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains what following their way involves. It is to walk their road in inaba, turning to Allah, which he defines as the drawing of the heart's drives and wants toward Allah, after which the body's striving follows in what pleases Allah and brings one near to Him. The order in his definition matters. Inaba begins inside, as a pull of the heart, and only then shows in the limbs. Al-Qurtubi's gloss of the verb anaba points the same way: to incline toward a thing and return to it.",
+            "bn": "তাদের পথ অনুসরণ করা মানে কী, সা'দী তা বুঝিয়ে দেন। মানে হলো ইনাবা বা আল্লাহর দিকে ফেরায় তাদের পথে চলা। ইনাবার সংজ্ঞা তিনি দেন এভাবে: মনের সব তাড়না আর চাওয়া আল্লাহর দিকে টেনে নেওয়া, তারপর শরীরের চেষ্টা সেই টানের পেছনে চলে, এমন কাজে যা আল্লাহকে খুশি করে আর তাঁর কাছে নিয়ে যায়। তাঁর সংজ্ঞায় ক্রমটা গুরুত্বপূর্ণ। ইনাবা শুরু হয় ভেতরে, মনের টান হিসেবে, তারপরই তা হাত-পায়ে দেখা দেয়। আনাবা ক্রিয়ার যে ব্যাখ্যা কুরতুবী দেন, তাও একই দিকে ইশারা করে: কোনো কিছুর দিকে ঝুঁকে পড়া আর তার কাছে ফিরে যাওয়া।"
+          },
+          {
+            "en": "For whoever this verse addresses, that is a mercy. They have just been told to refuse the people closest to them on the matter that weighs most, and the next words do not leave an empty space where the parents' lead used to be. They give a company to walk with, known by where their hearts are drawn rather than by where they were born. On this reading, refusing a parent's religion is not left as a lonely stand. It becomes a change of company on the same road toward Allah.",
+            "bn": "আয়াত যাকে সম্বোধন করছে, তার জন্য এ এক রহমত। সবচেয়ে কাছের মানুষদের তাকে এইমাত্র না বলতে হয়েছে, তাও সবচেয়ে ভারী প্রশ্নে। কিন্তু পরের কথাগুলো বাবা-মায়ের দেখানো পথের জায়গাটা ফাঁকা রেখে দেয় না। তার হাতে তুলে দেয় একদল সঙ্গী, যাদের চেনা যায় তাদের মন কোন দিকে টানে তা দিয়ে, কোথায় জন্ম তা দিয়ে নয়। এভাবে পড়লে বাবা-মায়ের ধর্ম প্রত্যাখ্যান করা একাকী কোনো লড়াই হয়ে থাকে না। তা হয়ে যায় আল্লাহর দিকের পথে নতুন সঙ্গীদের সঙ্গে হাঁটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then the You Turns Plural",
+          "bn": "শেষে সম্বোধন বহুবচনে"
+        },
+        "p": [
+          {
+            "en": "Thumma ilayya marji'ukum fa-unabbi'ukum bima kuntum ta'malun: then to Me is your return, and I will inform you of what you used to do. Until now the verse has spoken to one person, in the singular of jahadaka and tuti'huma. Here the you becomes plural. As-Sa'di names who stands in it: the obedient and the disobedient, the one who turns and whoever else, and nothing of their deeds is hidden from Allah. Al-Qurtubi reads it as a threat of the raising of those in the graves, and of a halt over deeds small and large.",
+            "bn": "সুম্মা ইলাইয়্যা মারজি'উকুম ফাউনাব্বি'উকুম বিমা কুনতুম তা'মালূন: তারপর আমার কাছেই তোমাদের ফেরা, আর তোমরা যা করতে, তা আমি তোমাদের জানিয়ে দেব। এতক্ষণ আয়াত কথা বলছিল একজনের সঙ্গে, জাহাদাকা আর তুতি'হুমা শব্দে একবচনে। এখানে এসে সম্বোধন হয়ে যায় বহুবচন। সা'দী জানিয়ে দেন এর ভেতরে কারা আছে: অনুগত আর নাফরমান, আল্লাহর দিকে ফেরা মানুষ আর বাকি সবাই। তাদের কোনো আমলই আল্লাহর কাছে গোপন থাকে না। কুরতুবী এতে দেখেন সতর্কবাণী: কবরবাসীদের পুনরুত্থান, আর ছোট-বড় সব আমলের সামনে দাঁড় করানো।"
+          },
+          {
+            "en": "This needs stating without hedging. The verse describes parents pressing a child toward shirk, and it withdraws obedience in that demand and no further. It gives no warrant for harshness toward non-Muslim parents, for neglecting them, for withholding the support al-Qurtubi names, or for cutting the tie. The commentators read it the other way. The refusal is fenced around one act, and the person who asks it stays a parent, owed company, care and a gentle word for as long as this world lasts.",
+            "bn": "কথাটা কোনো দ্বিধা ছাড়াই বলা দরকার। আয়াত বর্ণনা করছে এমন বাবা-মায়ের কথা, যারা সন্তানকে শিরকের দিকে চাপ দেয়। আর আয়াত আনুগত্য তুলে নেয় শুধু সেই দাবিতে, এর বাইরে নয়। অমুসলিম বাবা-মায়ের সঙ্গে কঠোর আচরণ, তাদের অবহেলা, কুরতুবী যে আর্থিক সাহায্যের কথা বলেন তা আটকে রাখা, কিংবা সম্পর্ক ছিন্ন করা, এর কোনোটার অনুমতি এ আয়াত দেয় না। তাফসীরকারেরা বরং উল্টোটাই পড়েছেন। না বলার বেড়া কেবল একটি কাজের চারপাশে। যিনি সে কাজ চাইছেন, তিনি বাবা বা মা-ই থাকেন, আর দুনিয়া যতদিন আছে, সঙ্গ, যত্ন আর নরম কথা তাঁর পাওনা।"
+          }
+        ]
+      }
+    ]
+  },
   "31:17-19": {
     "sections": [
       {
