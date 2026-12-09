@@ -45737,6 +45737,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tell Allah honestly that you cannot hold firm without Him, for He hears and knows. He may keep you from the sin even when some cost still comes.",
     "lessonBn": "আল্লাহকে খোলাখুলি বলুন, তাঁর সাহায্য ছাড়া আপনি টিকতে পারবেন না। তিনি শোনেন, জানেন। কিছু কষ্ট এলেও গুনাহ থেকে তিনি আপনাকে বাঁচিয়ে রাখতে পারেন।"
+  },
+  "12:40": {
+    "reflectionEn": "Two prisoners ask about their dreams, and before answering, Yusuf (AS) turns their eyes to what they worship. These are not gods, he says, only names: names you and your fathers gave, with no proof sent down for any of them. The judgement belongs to Allah alone, and He has commanded that none be worshipped but Him. That is the straight religion, though most people do not know it. The question reaches further than idols of stone. How much of what I hold sacred do I keep only because it was handed to me? Some of it may be true, and some of it may be only a name. If I were asked for a warrant for each of my loyalties, which could I show?",
+    "reflectionBn": "দুই কয়েদি স্বপ্নের ব্যাখ্যা জানতে চাইল। জবাব দেওয়ার আগে ইউসুফ (আঃ) তাদের নজর ফেরালেন তারা যাদের ইবাদত করে তাদের দিকে। তিনি বললেন, ওরা উপাস্য নয়, কয়েকটা নাম মাত্র। নামগুলো তোমরা আর তোমাদের বাপ-দাদারা রেখেছ, আল্লাহ এর পক্ষে কোনো প্রমাণ নাযিল করেননি। হুকুম কেবল আল্লাহর, আর তিনি আদেশ দিয়েছেন তাঁকে ছাড়া কারও ইবাদত না করতে। এটাই সঠিক দ্বীন, কিন্তু অধিকাংশ মানুষ তা জানে না। প্রশ্নটা পাথরের মূর্তি ছাড়িয়ে আরও দূরে যায়। যা কিছু আমি পবিত্র মনে করি, তার কতটা শুধু এজন্য আঁকড়ে আছি যে ওটা আমার হাতে তুলে দেওয়া হয়েছিল? এর কিছু হয়তো সত্য, কিছু হয়তো নিছক নাম। কেউ যদি আমার প্রতিটি আনুগত্যের পক্ষে দলিল চায়, কোনগুলোর দলিল আমি দেখাতে পারব?",
+    "pointsEn": [
+      "Which belief or habit do I keep mainly because my family always kept it, and have I ever asked what proof stands behind it?",
+      "Is there anything I fear, hope in or lean on as though it held a power that belongs to Allah alone?",
+      "When people trust me or come to me with a need, do I use that moment to point them gently toward Allah?",
+      "Could I explain why the religion I follow is straight, or do I only know that it is mine?",
+      "When I speak about Allah to someone in difficulty, do I also keep my word about the help they actually asked for?"
+    ],
+    "pointsBn": [
+      "কোন বিশ্বাস বা অভ্যাস আমি মূলত এজন্য ধরে রেখেছি যে আমার পরিবার সবসময় তা ধরে রেখেছে? এর পেছনে কী প্রমাণ আছে, সে প্রশ্ন কি কখনো করেছি?",
+      "এমন কিছু কি আছে, যাকে আমি ভয় করি, যার কাছে আশা রাখি বা যার উপর ভরসা করি, যেন তার হাতে এমন ক্ষমতা আছে যা কেবল আল্লাহর?",
+      "মানুষ যখন আমার উপর আস্থা রাখে বা কোনো প্রয়োজন নিয়ে আসে, আমি কি সেই মুহূর্তটা কাজে লাগিয়ে নরমভাবে তাদের আল্লাহর দিকে দেখাই?",
+      "আমি যে দ্বীন মেনে চলি তা কেন সোজা পথ, সেটা কি আমি বুঝিয়ে বলতে পারব? নাকি শুধু জানি যে এটা আমার?",
+      "বিপদে পড়া কাউকে আল্লাহর কথা বলার সময় সে আসলে যে সাহায্য চেয়েছিল, সেই কথাটাও কি আমি রাখি?"
+    ],
+    "lessonEn": "Weigh what you inherited against the proof Allah sent down, give worship to Him alone, and when people trust you, use that trust to point them to Him.",
+    "lessonBn": "উত্তরাধিকারে যা পেয়েছেন তা আল্লাহর নাযিল করা প্রমাণের সঙ্গে মিলিয়ে দেখুন, ইবাদত কেবল তাঁরই করুন, আর মানুষ আপনার উপর আস্থা রাখলে সেই আস্থা দিয়ে তাদের তাঁর দিকে দেখিয়ে দিন।"
   }
 };
 

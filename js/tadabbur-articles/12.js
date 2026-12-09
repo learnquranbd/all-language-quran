@@ -2555,6 +2555,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thirty-Two Words in a Cell",
+          "bn": "কারাকক্ষে বত্রিশ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Two young men entered the prison with Yusuf (AS) and brought him their dreams in 12:36, asking for the interpretation because they saw him as one of those who do good. He promised an answer, then spoke first of the faith he had left and the faith of his fathers. In 12:39 he put a single question to them: are separate lords better, or Allah, the One, the Prevailing? This verse follows that question, and the interpretation they asked for waits until 12:41.",
+            "bn": "দুই যুবক ইউসুফ (আঃ)-এর সঙ্গে কারাগারে ঢুকেছিল। ১২:৩৬ আয়াতে তারা নিজেদের স্বপ্ন তাঁর কাছে নিয়ে আসে, কারণ তারা তাঁকে সৎকর্মশীলদের একজন বলে দেখছিল। তিনি ব্যাখ্যা দেওয়ার কথা দিলেন। তারপর আগে বললেন, কোন ধর্ম তিনি ছেড়ে এসেছেন আর কোন আদর্শ তাঁর পূর্বপুরুষদের। ১২:৩৯ আয়াতে তিনি তাদের সামনে একটিমাত্র প্রশ্ন রাখলেন: ভিন্ন ভিন্ন প্রতিপালক ভালো, না এক ও মহাপরাক্রমশালী আল্লাহ? এ আয়াত আসে সেই প্রশ্নের পরে। তারা যে ব্যাখ্যা চেয়েছিল, তা অপেক্ষায় থাকে ১২:৪১ আয়াত পর্যন্ত।"
+          },
+          {
+            "en": "The verse is thirty-two Arabic words, and it moves in five steps. What you worship besides Him are only names, named by you and your fathers. Allah sent down no sultan for them. The hukm belongs to none but Allah. He has commanded that you worship none but Him. That is the upright religion, but most people do not know. Step by step the idols are denied reality, warrant, a share in the judgement and any claim on worship.",
+            "bn": "আয়াতটি আরবিতে বত্রিশ শব্দের, আর এগোয় পাঁচ ধাপে। তাঁকে ছেড়ে তোমরা যাদের ইবাদত করো, তারা কয়েকটা নাম মাত্র, যা তোমরা আর তোমাদের বাপ-দাদারা রেখেছ। আল্লাহ এগুলোর পক্ষে কোনো সুলতান নাযিল করেননি। হুকুম আল্লাহ ছাড়া আর কারও নয়। তিনি আদেশ দিয়েছেন, তাঁকে ছাড়া কারও ইবাদত কোরো না। এটাই সঠিক দ্বীন, কিন্তু অধিকাংশ মানুষ জানে না। ধাপে ধাপে আয়াতটি মূর্তিগুলোর বাস্তবতা, দলিল, ফয়সালায় অংশ আর ইবাদতের দাবি, সবই নাকচ করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Listeners, a Plural Verb",
+          "bn": "শ্রোতা দুজন, ক্রিয়া বহুবচন"
+        },
+        "p": [
+          {
+            "en": "He opened with ya sahibayi s-sijn, O my two companions of the prison, a dual address. Yet the verb that follows, ta'buduna, you worship, is plural, and the commentators stop at the shift. At-Tabari explains that Yusuf (AS) meant the man he was addressing together with everyone among the people of Egypt who remained in associating partners with Allah. In effect he said: what you worship, you and whoever is on the same worship of idols as you, are only names.",
+            "bn": "তিনি শুরু করেছিলেন ইয়া সাহিবায়িস সিজন বলে, হে আমার কারাগারের দুই সঙ্গী। সম্বোধনটা দ্বিবচনে। অথচ পরের ক্রিয়া তা'বুদূনা, তোমরা ইবাদত করো, বহুবচনে। তাফসীরকারেরা এই বদলে এসে থামেন। তাবারী ব্যাখ্যা করেন, ইউসুফ (আঃ) উদ্দেশ্য করেছিলেন যাকে বলছিলেন তাকে, আর তার সঙ্গে মিসরের সেই সব মানুষকে, যারা আল্লাহর সঙ্গে শিরকে অটল ছিল। কথাটা যেন এই: তুমি আর তোমার মতো যারা মূর্তিপূজায় আছে, তোমরা যাদের ইবাদত করো তারা কয়েকটা নাম ছাড়া কিছু নয়।"
+          },
+          {
+            "en": "Al-Qurtubi gives the reason in a shorter clause: he meant all who were in the same state of shirk as the two of them. Al-Baghawi widens the circle in two directions at once. He meant all the people of the prison, and also everyone among those who associate partners with Allah who shared the two men's state. So the words were spoken to two men in a cell, but on each of these readings they reached past them, to a belief the two shared with many others.",
+            "bn": "কুরতুবী কারণটা বলেন আরও ছোট করে: তিনি উদ্দেশ্য করেছিলেন শিরকে এ দুজনের মতো অবস্থায় থাকা সবাইকে। বাগাভী বৃত্তটা দুই দিকে বড় করেন। তাঁর মতে উদ্দেশ্য ছিল কারাগারের সব বাসিন্দা, আর শিরককারীদের মধ্যে যারাই এ দুজনের মতো অবস্থায় আছে, তারা সবাই। কথাগুলো বলা হয়েছিল এক কুঠুরিতে দুজন মানুষকে। কিন্তু প্রতিটি ব্যাখ্যাতেই তা তাদের ছাড়িয়ে পৌঁছে যায় সেই বিশ্বাস পর্যন্ত, যা তারা আরও অনেকের সঙ্গে ভাগ করে নিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Worn by Nothing",
+          "bn": "নামের আড়ালে শূন্যতা"
+        },
+        "p": [
+          {
+            "en": "Illa asma'an sammaytumuha: only names that you have named. Al-Muyassar reads them as names with no meanings behind them, which you and your fathers made into lords out of ignorance and error. Al-Baghawi says these names of gods and lords are empty of meaning, with no reality to them. Al-Qurtubi says Yusuf (AS) was showing the helplessness and weakness of the idols: besides Allah you worship only things bearing names that have no meanings, names you gave on your own initiative.",
+            "bn": "ইল্লা আসমাআন সাম্মাইতুমূহা: কেবল কিছু নাম, যা তোমরা রেখেছ। মুয়াসসার বলে, এগুলো এমন নাম যার পেছনে কোনো অর্থ নেই। অজ্ঞতা আর গোমরাহির বশে তোমরা আর তোমাদের বাপ-দাদারা এগুলোকে রব বানিয়ে নিয়েছ। বাগাভীর ভাষায়, উপাস্য আর রবের এই নামগুলো অর্থশূন্য, এদের কোনো বাস্তবতা নেই। কুরতুবী বলেন, ইউসুফ (আঃ) এখানে মূর্তিগুলোর অক্ষমতা আর দুর্বলতা দেখিয়ে দিচ্ছিলেন। আল্লাহকে ছেড়ে তোমরা যাদের ইবাদত করো, তারা শুধু কিছু নামধারী জিনিস। সে নামের কোনো অর্থ নেই, আর নামগুলো তোমরা নিজেরাই দিয়েছ।"
+          },
+          {
+            "en": "Al-Qurtubi then records a second reading under qila, it is said: the names here mean the things named. On that reading you worship only idols that have nothing of divinity except the name, because they are lifeless objects. He also notes that the verb's second object is left out because it is understood: you named them gods, of your own accord. The two readings arrive at the same place. Whether the word points to the label or to the statue, nothing divine stands behind it.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে দ্বিতীয় একটি ব্যাখ্যা আনেন: এখানে নাম মানে নামধারী বস্তুগুলো। সে অর্থে তোমরা শুধু এমন মূর্তির ইবাদত করো, যাদের মধ্যে নাম ছাড়া উলুহিয়্যাতের কিছুই নেই, কারণ ওগুলো প্রাণহীন জড়বস্তু। তিনি আরও দেখান, ক্রিয়ার দ্বিতীয় কর্মটি উহ্য রাখা হয়েছে, কারণ তা বোঝাই যায়: তোমরা নিজেদের পক্ষ থেকে ওদের নাম দিয়েছ উপাস্য। দুই ব্যাখ্যা শেষে এক জায়গায় মেলে। শব্দটা নামের দিকে ইঙ্গিত করুক বা মূর্তির দিকে, পেছনে ইলাহ বলতে কিছু নেই।"
+          },
+          {
+            "en": "As-Sa'di uses an image: you clothed them with names. You called them gods, and they are nothing, with nothing of the attributes of divinity in them. At-Tabari explains the naming itself. They called their idols gods and lords as an act of shirk, and through the names they gave them likened them to Allah, who is exalted above having any like or equal. Ibn Kathir adds how the names travelled. They came from ignorance and from naming of their own, received by those who came after from those who went before.",
+            "bn": "সা'দী একটি ছবি ব্যবহার করেন: তোমরা ওদের গায়ে নাম পরিয়ে দিয়েছ। ওদের তোমরা উপাস্য বলেছ, অথচ ওরা কিছুই নয়, ওদের মধ্যে উলুহিয়্যাতের কোনো গুণ নেই। নাম দেওয়ার ব্যাপারটা তাবারী খুলে বলেন। তারা শিরকের বশে নিজেদের মূর্তিগুলোকে উপাস্য ও রব বলে ডাকত, আর সেই নামের মাধ্যমে ওদের আল্লাহর সদৃশ বানাত। অথচ আল্লাহ কোনো সমকক্ষ বা সদৃশ থাকার বহু ঊর্ধ্বে। নামগুলো কীভাবে হাতবদল হয়েছে, ইবন কাসীর তা যোগ করেন। এগুলোর জন্ম অজ্ঞতা আর মনগড়া নামকরণ থেকে, আর পরের প্রজন্ম তা পেয়েছে আগের প্রজন্মের কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof That Never Came Down",
+          "bn": "যে প্রমাণ কখনো নামেনি"
+        },
+        "p": [
+          {
+            "en": "Ma anzala llahu biha min sultan: Allah sent down for them no sultan. Al-Qurtubi relays from Sa'id ibn Jubayr that sultan here means proof, and he glosses the phrase as: Allah sent that down in no book. Ibn Kathir reads it as hujja and burhan, argument and proof, and al-Baghawi gives the same pair. At-Tabari spells out what was missing. Allah gave them no permission to use those names, and set down no indication or proof that they were the idols' names. They were invention and fabrication.",
+            "bn": "মা আনযালাল্লাহু বিহা মিন সুলতান: আল্লাহ এগুলোর পক্ষে কোনো সুলতান নাযিল করেননি। কুরতুবী সাঈদ ইবন জুবাইর থেকে বর্ণনা করেন, এখানে সুলতান মানে প্রমাণ। আর বাক্যটির ব্যাখ্যা তিনি দেন এভাবে: আল্লাহ তা কোনো কিতাবে নাযিল করেননি। ইবন কাসীর এর অর্থ করেন হুজ্জত ও বুরহান, অর্থাৎ যুক্তি ও প্রমাণ। বাগাভীও একই জোড়া শব্দ দেন। কী কী অনুপস্থিত ছিল, তাবারী তা খুলে বলেন। ওই নামগুলো ব্যবহারের অনুমতি আল্লাহ তাদের দেননি। নামগুলো যে মূর্তিগুলোরই নাম, তার পক্ষে কোনো ইঙ্গিত বা দলিলও রাখেননি। সবটাই ছিল তাদের বানানো কথা আর মিথ্যা রচনা।"
+          },
+          {
+            "en": "As-Sa'di turns the phrase around. Allah did send down a sultan, he says, but it forbids their worship and makes plain that it is void. And where Allah sends down no sultan for a thing, there is no road, no means and no evidence for it. Ma'arif al-Qur'an sets the reasoning out in two steps. The idols have no attributes that could earn them the least share of power, and the only other way they could be worshipped is a command from Allah, which He never gave.",
+            "bn": "সা'দী কথাটাকে উল্টো দিক থেকে দেখান। তিনি বলেন, আল্লাহ সুলতান ঠিকই নাযিল করেছেন, তবে তা ওদের ইবাদত নিষেধ করে আর ওদের অসারতা স্পষ্ট করে দেয়। আর যে জিনিসের পক্ষে আল্লাহ কোনো সুলতান নাযিল করেননি, তার কোনো পথ নেই, কোনো উপায় নেই, কোনো দলিলও নেই। মাআরিফুল কুরআন যুক্তিটা দুই ধাপে সাজায়। মূর্তিগুলোর এমন কোনো গুণ নেই যার জোরে ওরা সামান্যতম ক্ষমতার ভাগ পেতে পারে। ওদের ইবাদতের আর একটিমাত্র পথ থাকতে পারত, আল্লাহর আদেশ। সে আদেশ তিনি কখনো দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Judgement Is His Alone",
+          "bn": "ফয়সালা কেবল তাঁরই"
+        },
+        "p": [
+          {
+            "en": "In il-hukmu illa lillah: the hukm belongs to none but Allah. Al-Baghawi glosses it as decree, command and prohibition. Ibn Kathir has Yusuf (AS) tell them that judgement, disposal, will and dominion all belong to Allah. Al-Qurtubi ties it to creation: the hukm is for Allah, who is the Creator of all. Al-Muyassar speaks of the true judgement, belonging to Allah alone with no partner, and as-Sa'di says it is He who commands and forbids, legislates laws and lays down rulings.",
+            "bn": "ইনিল হুকমু ইল্লা লিল্লাহ: হুকুম আল্লাহ ছাড়া আর কারও নয়। বাগাভী এর ব্যাখ্যা করেন ফয়সালা, আদেশ আর নিষেধ দিয়ে। ইবন কাসীরের বর্ণনায় ইউসুফ (আঃ) তাদের জানিয়ে দেন, হুকুম, পরিচালনা, ইচ্ছা আর রাজত্ব সবই আল্লাহর। কুরতুবী একে সৃষ্টির সঙ্গে জুড়ে দেন: হুকুম সেই আল্লাহর, যিনি সবকিছুর স্রষ্টা। মুয়াসসার বলে, সত্যিকারের হুকুম কেবল আল্লাহর, তাঁর কোনো শরীক নেই। আর সা'দী বলেন, তিনিই আদেশ দেন, নিষেধ করেন, শরীয়ত দেন আর বিধান নির্ধারণ করেন।"
+          },
+          {
+            "en": "The next sentence shows what this hukm concerns here: amara alla ta'budu illa iyyah, He has commanded that you worship none but Him. At-Tabari reads it as a command to them and to all His creation to worship none but Allah, to whom divinity and worship belong purely. He records from Abu l-'Aliya, in report 19293, that in these words he founded the religion on sincerity to Allah alone, with no partner. Al-Muyassar adds that they were commanded not to yield or submit to anyone else.",
+            "bn": "পরের বাক্যই দেখিয়ে দেয়, এখানে এই হুকুম কী নিয়ে: আমারা আল্লা তা'বুদূ ইল্লা ইয়্যাহ, তিনি আদেশ দিয়েছেন তাঁকে ছাড়া কারও ইবাদত না করতে। তাবারীর পাঠে আদেশটা তাদের প্রতি এবং তাঁর গোটা সৃষ্টির প্রতি, যেন তারা আল্লাহ ছাড়া কারও ইবাদত না করে, কারণ উলুহিয়্যাত আর ইবাদত নিরঙ্কুশভাবে তাঁরই। তিনি ১৯২৯৩ নম্বর বর্ণনায় আবুল আলিয়া থেকে আনেন: এ কথাগুলোতে তিনি দ্বীনের ভিত রেখেছেন এক আল্লাহর প্রতি ইখলাসের উপর, যাঁর কোনো শরীক নেই। মুয়াসসার যোগ করে, তাদের আদেশ দেওয়া হয়েছে আর কারও কাছে নতি স্বীকার না করতে, মাথা না নোয়াতে।"
+          },
+          {
+            "en": "In context, then, the commentators keep the phrase within worship and command. He who creates, decrees and commands is He who is to be worshipped, and no idol shares any part of that. Ma'arif al-Qur'an puts it as law and sovereignty belonging to Allah, with no one else having a right in it. It answers two prisoners about their people's gods, and should not be lifted out to settle arguments the passage never raises.",
+            "bn": "প্রসঙ্গের ভেতরে তাই তাফসীরকারেরা কথাটিকে ইবাদত আর আদেশের মধ্যেই রাখেন। যিনি সৃষ্টি করেন, ফয়সালা করেন আর আদেশ দেন, ইবাদত পাওয়ার হকদারও তিনিই। এর কোনো অংশে কোনো মূর্তির ভাগ নেই। মাআরিফুল কুরআনের ভাষায়, বিধান আর সার্বভৌমত্ব আল্লাহর, তাতে আর কারও কোনো অধিকার নেই। আয়াতটি দুই কয়েদিকে তাদের সম্প্রদায়ের উপাস্যদের নিয়ে দেওয়া জবাব। যে বিতর্ক এ অংশে ওঠেইনি, তার মীমাংসা করতে একে প্রসঙ্গ থেকে তুলে আনা ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Straight, Yet Seldom Known",
+          "bn": "সোজা পথ, তবু অচেনা"
+        },
+        "p": [
+          {
+            "en": "Dhalika d-dinu l-qayyim: that is the upright religion. At-Tabari explains that what Yusuf (AS) called them to, freeing themselves from the worship of idols and making worship sincere for Allah, al-Wahid al-Qahhar, is the straight religion with no crookedness in it, and the truth with no doubt in it. Al-Muyassar likewise has a religion with no crookedness, and al-Qurtubi glosses qayyim as qawim, straight. Ibn Kathir names its content: the tawhid of Allah and sincerity of deeds for Him, the religion Allah commanded and sent down proof for.",
+            "bn": "যালিকাদ দীনুল কায়্যিম: এটাই সঠিক দ্বীন। তাবারী ব্যাখ্যা করেন, ইউসুফ (আঃ) তাদের যে দিকে ডাকছিলেন, অর্থাৎ মূর্তিপূজা থেকে নিজেদের মুক্ত করা আর ইবাদতকে খাঁটি করা আল্লাহর জন্য, যিনি আল-ওয়াহিদ আল-কাহহার, সেটাই সোজা দ্বীন, যাতে কোনো বক্রতা নেই। আর সেটাই সেই সত্য, যাতে কোনো সন্দেহ নেই। মুয়াসসারও বলে এমন দ্বীন, যাতে বক্রতা নেই। কুরতুবী কায়্যিমের অর্থ করেন কাওয়ীম, অর্থাৎ সোজা। ইবন কাসীর এর বিষয়বস্তুর নাম দেন: আল্লাহর তাওহীদ আর তাঁর জন্য আমলকে খাঁটি করা। এ সেই দ্বীন, যার আদেশ আল্লাহ দিয়েছেন আর যার পক্ষে প্রমাণ নাযিল করেছেন।"
+          },
+          {
+            "en": "As-Sa'di gives the straightness a destination. The upright religion leads to every good, while the religions besides it are not straight but crooked, leading to every evil. Then the closing clause: but most people do not know. At-Tabari names who is meant. The people of shirk are ignorant of it and do not know its reality. Ibn Kathir draws the consequence, that this is why most of them were mushrikun, and brings alongside it 12:103: most people will not believe, however keen you may be.",
+            "bn": "সা'দী এই সোজা পথের একটা গন্তব্যও দেখান। সঠিক দ্বীন পৌঁছে দেয় সব কল্যাণের দিকে। এ ছাড়া অন্য ধর্মগুলো সোজা নয়, বরং বাঁকা, আর তা নিয়ে যায় সব অকল্যাণের দিকে। তারপর শেষ বাক্য: কিন্তু অধিকাংশ মানুষ জানে না। কারা উদ্দেশ্য, তাবারী তা বলে দেন। শিরককারীরা এ বিষয়ে অজ্ঞ, এর আসল রূপ তারা জানে না। ইবন কাসীর এর ফল টানেন: এজন্যই তাদের অধিকাংশ ছিল মুশরিক। পাশাপাশি তিনি আনেন ১২:১০৩ আয়াত: আপনি যত আগ্রহই রাখুন, অধিকাংশ মানুষ ঈমান আনবে না।"
+          },
+          {
+            "en": "Most people do not know the realities of things, says as-Sa'di, for otherwise the difference between worshipping Allah alone and associating partners with Him is the plainest and clearest of things. It was from that want of knowledge that their shirk came about. On his reading the difficulty does not lie in the evidence, which is plain, but in the knowledge most people lack.",
+            "bn": "সা'দী বলেন, অধিকাংশ মানুষ জিনিসের প্রকৃত রূপ জানে না। নইলে এক আল্লাহর ইবাদত আর তাঁর সঙ্গে শিরকের পার্থক্য তো সবচেয়ে স্পষ্ট, সবচেয়ে প্রকাশ্য বিষয়। এই জ্ঞানের অভাব থেকেই তাদের শিরকের জন্ম। তাঁর পাঠে সমস্যাটা প্রমাণে নয়, প্রমাণ তো স্পষ্ট। সমস্যা সেই জ্ঞানে, যা অধিকাংশ মানুষের নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Dream Could Wait",
+          "bn": "স্বপ্নের জবাব কেন পরে"
+        },
+        "p": [
+          {
+            "en": "Why did Yusuf (AS) speak of tawhid before answering what he was asked? Ibn Kathir records the view of Ibn Jurayj. Yusuf turned them from the dream to this because he knew it boded harm for one of them, and wanted to occupy them with something else so that they would not come back to him about it. They came back, so he repeated the admonition. Ibn Kathir then says there is room for objection in this, fihi nazar, and gives his reason.",
+            "bn": "যা জিজ্ঞেস করা হয়েছিল তার জবাব দেওয়ার আগে ইউসুফ (আঃ) কেন তাওহীদের কথা বললেন? ইবন কাসীর এখানে ইবন জুরাইজের মত উল্লেখ করেন। তাঁর মতে ইউসুফ স্বপ্নের প্রসঙ্গ থেকে তাদের এদিকে সরিয়ে এনেছিলেন, কারণ তিনি জানতেন স্বপ্নটা তাদের একজনের জন্য ক্ষতির খবর বয়ে আনছে। তাই চেয়েছিলেন অন্য কিছুতে তাদের ব্যস্ত রাখতে, যাতে তারা এ নিয়ে আর ফিরে না আসে। তারা আবার ফিরে এল, আর তিনি আবার উপদেশ দিলেন। এরপর ইবন কাসীর বলেন, এ কথায় আপত্তির জায়গা আছে, ফীহি নাযার। তার কারণও তিনি দেন।"
+          },
+          {
+            "en": "Yusuf (AS) had promised them the interpretation at the start. On Ibn Kathir's reading he took their question, asked out of esteem and respect, and made it a link and a means for calling them to tawhid and Islam, because he saw in their nature a readiness to accept good, to turn towards it and to listen. That is why, once he had finished calling them, he went on to the interpretation without being asked again. Both views stand as Ibn Kathir records them: Ibn Jurayj's, and his own objection to it.",
+            "bn": "শুরুতেই ইউসুফ (আঃ) তাদের ব্যাখ্যা দেওয়ার কথা দিয়েছিলেন। ইবন কাসীরের পাঠে তারা সম্মান আর শ্রদ্ধা নিয়ে যে প্রশ্ন করেছিল, তিনি সেটাকেই তাওহীদ আর ইসলামের দাওয়াতের সেতু ও উপলক্ষ বানিয়েছিলেন। কারণ তিনি তাদের স্বভাবে দেখেছিলেন কল্যাণ গ্রহণের, সেদিকে এগিয়ে আসার আর মন দিয়ে শোনার প্রস্তুতি। এজন্যই দাওয়াত শেষ করে তিনি ব্যাখ্যায় চলে গেলেন, দ্বিতীয়বার জিজ্ঞেস করার অপেক্ষা না করে। দুটি মতই ইবন কাসীর যেভাবে এনেছেন সেভাবে থাকে: ইবন জুরাইজের মত, আর তার উপর তাঁর নিজের আপত্তি।"
+          },
+          {
+            "en": "As-Sa'di notes what the verse leaves open. Yusuf (AS) called the two companions to worship Allah alone and make the religion sincere for Him. Perhaps they responded and submitted, and the blessing was completed for them; perhaps they stayed on their shirk, and the proof was established against them by it. Then he began to interpret their dream, as he had promised. The Qur'an does not say which way they went, and neither does he. No tafsir fetched for this verse attaches a hadith to it.",
+            "bn": "আয়াত যে প্রশ্ন খোলা রাখে, সা'দী তা উল্লেখ করেন। ইউসুফ (আঃ) দুই সঙ্গীকে ডেকেছিলেন এক আল্লাহর ইবাদতের দিকে আর দ্বীনকে তাঁর জন্য খাঁটি করার দিকে। হতে পারে তারা সাড়া দিয়েছিল, মেনে নিয়েছিল, আর তাদের উপর নিয়ামত পূর্ণ হয়েছিল। আবার হতে পারে তারা শিরকেই রয়ে গিয়েছিল, আর এর মাধ্যমে তাদের বিরুদ্ধে প্রমাণ প্রতিষ্ঠিত হয়েছিল। তারপর তিনি কথামতো তাদের স্বপ্নের ব্যাখ্যা শুরু করলেন। তারা কোন পথে গিয়েছিল, কুরআন তা বলে না, সা'দীও বলেন না। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking the Names for a Warrant",
+          "bn": "নামের কাছে দলিল চাওয়া"
+        },
+        "p": [
+          {
+            "en": "This verse describes what Yusuf (AS) said to two fellow prisoners about the idols that they and their fathers worshipped, and, as the commentators add, to those who shared that shirk with them. It is the Qur'an's account of one conversation in a prison, and it licenses nothing against any living person or community. A reader who takes it as permission to scorn, accuse or deal harshly with any group today has turned a verse about calling people to Allah into something it does not say.",
+            "bn": "এ আয়াত বর্ণনা করে, ইউসুফ (আঃ) কারাগারের দুই সঙ্গীকে কী বলেছিলেন সেই মূর্তিগুলো নিয়ে, যাদের ইবাদত তারা আর তাদের বাপ-দাদারা করত। তাফসীরকারেরা যোগ করেন, কথাটা পৌঁছায় সেই শিরকে তাদের সঙ্গী সবার কাছেও। এটি কারাগারের একটি কথোপকথনের কুরআনী বিবরণ। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কেউ যদি একে আজকের কোনো দলকে তুচ্ছ করা, অভিযুক্ত করা বা কঠোর আচরণের অনুমতি হিসেবে নেয়, তবে আল্লাহর দিকে ডাকার একটি আয়াতকে সে এমন কিছু বানিয়ে ফেলল, যা আয়াতটি বলে না।"
+          },
+          {
+            "en": "What the verse does hand the reader is a test. The idols were names passed from one generation to the next, and the answer to them was a question of warrant: did Allah send down proof for this? A believer can put the same question to inherited habits and loyalties, keeping what revelation supports and setting aside what is only a name. The weight falls on the sending down, not on age or on who held a thing first, since the verse joins you and your fathers in the same naming.",
+            "bn": "আয়াতটি পাঠকের হাতে যা তুলে দেয়, তা একটি কষ্টিপাথর। মূর্তিগুলো ছিল এক প্রজন্ম থেকে আরেক প্রজন্মে হাতবদল হওয়া কিছু নাম। এর জবাব ছিল দলিলের প্রশ্ন: আল্লাহ কি এর পক্ষে কোনো প্রমাণ নাযিল করেছেন? একজন মুমিন উত্তরাধিকারে পাওয়া অভ্যাস আর আনুগত্যের কাছেও একই প্রশ্ন রাখতে পারেন। ওহী যা সমর্থন করে তা রাখবেন, যা শুধু নাম তা সরিয়ে রাখবেন। ভার পড়ে নাযিল হওয়ার উপর, পুরোনো হওয়া বা কে আগে ধরেছিল তার উপর নয়। কারণ আয়াত তোমরা আর তোমাদের বাপ-দাদাদের একই নামকরণে এক করে দেখেছে।"
+          },
+          {
+            "en": "The setting gives a second lesson. Two men came for help with their dreams, and Yusuf (AS), a prisoner himself, spoke to them of Allah with reasons they could weigh, then kept his promise and answered what they had asked. Calling to tawhid, as this verse shows it, is reasoned and patient, and it does not cancel the need it was asked to meet.",
+            "bn": "প্রেক্ষাপট থেকে আরেকটি শিক্ষা আসে। দুজন মানুষ স্বপ্নের ব্যাপারে সাহায্য চাইতে এসেছিল। ইউসুফ (আঃ) নিজেও তখন কয়েদি। তিনি তাদের সঙ্গে আল্লাহর কথা বললেন এমন যুক্তি দিয়ে, যা তারা নিজেরাই মেপে দেখতে পারে। তারপর কথা রাখলেন, তারা যা জানতে চেয়েছিল তার জবাবও দিলেন। এ আয়াতে তাওহীদের দাওয়াত যুক্তিনির্ভর আর ধৈর্যশীল। যে প্রয়োজন মেটাতে তাঁকে ডাকা হয়েছিল, দাওয়াত তা বাতিল করে দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "12:42": {
     "sections": [
       {
