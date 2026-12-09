@@ -50031,6 +50031,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Name honestly what you worship and let your days give the same answer; when you raise it with those closest to you, begin with a question and with courtesy, not a verdict.",
     "lessonBn": "আপনি কিসের ইবাদত করেন, তা সৎভাবে নাম ধরে বলুন, আর আপনার দিনগুলোও যেন একই উত্তর দেয়। কাছের মানুষদের কাছে কথাটা তুলতে চাইলে শুরু করুন প্রশ্ন আর সৌজন্য দিয়ে, রায় দিয়ে নয়।"
+  },
+  "26:86": {
+    "reflectionEn": "Ibrahim has asked for himself: judgement, the company of the righteous, a truthful name among those who come later, a place in the Garden. Then his prayer turns to his father. Forgive him, he says, and in the same breath he names him plainly as one of those astray. He does not soften the truth to make the prayer easier, and he does not let the truth stop the prayer. He had promised to ask forgiveness for him, and he kept his word. When it became clear that his father was an enemy of God, he stepped away, and the Qur'an still calls him tender-hearted and forbearing. Is there someone I love whom I argue with far more often than I pray for?",
+    "reflectionBn": "নিজের জন্য ইবরাহীম (আঃ) চেয়ে নিয়েছেন প্রজ্ঞা, নেককারদের সঙ্গ, পরের প্রজন্মের মুখে সত্যের সুনাম আর জান্নাতে ঠাঁই। এরপর তাঁর দোয়া ঘুরে যায় বাবার দিকে। তাকে মাফ করে দাও, বলেন তিনি। আর একই নিঃশ্বাসে সাফ জানিয়ে দেন, তিনি পথহারাদের একজন। দোয়াটা সহজ করতে তিনি সত্যকে নরম করেননি, আবার সত্যের কারণে দোয়াও থামিয়ে দেননি। বাবার জন্য ক্ষমা চাইবেন বলে কথা দিয়েছিলেন, সে কথা তিনি রেখেছেন। পরে যখন স্পষ্ট হলো বাবা আল্লাহর শত্রু, তখন তিনি সরে দাঁড়ালেন। তবু কুরআন তাঁকে বলছে কোমলহৃদয়, সহনশীল। আমার কি এমন প্রিয় কেউ আছে, যার জন্য দোয়া করার চেয়ে যার সঙ্গে তর্কই আমি বেশি করি?",
+    "pointsEn": [
+      "Who is someone I love who is far from the path, and when did I last pray for their guidance instead of only arguing with them?",
+      "Can I name a wrong truthfully without letting that truth harden my heart toward the person?",
+      "What promise have I made to someone close to me that I still have not kept?",
+      "If a bond I treasure ever pulled against what Allah commands, which would I hold to first?",
+      "Do I treat anyone still living as already beyond Allah's guidance?"
+    ],
+    "pointsBn": [
+      "আমার প্রিয় মানুষদের মধ্যে কে সঠিক পথ থেকে দূরে আছে? শুধু তর্ক না করে তার হিদায়াতের জন্য শেষ কবে দোয়া করেছি?",
+      "কারও ভুলকে সত্যি সত্যি ভুল বলেও কি আমি তার প্রতি মনটা নরম রাখতে পারি?",
+      "কাছের কাউকে দেওয়া কোন কথা আমি এখনো রাখিনি?",
+      "প্রিয় কোনো সম্পর্ক যদি কখনো আল্লাহর হুকুমের উল্টো দিকে টানে, আমি আগে কোনটা আঁকড়ে ধরব?",
+      "বেঁচে আছে এমন কাউকে কি আমি আগেই আল্লাহর হিদায়াতের নাগালের বাইরে ধরে নিই?"
+    ],
+    "lessonEn": "Pray for the guidance of those you love who have strayed, keep the promises you make them, and let loyalty to Allah come first when the two cannot meet.",
+    "lessonBn": "প্রিয় মানুষদের মধ্যে যারা পথ হারিয়েছে, তাদের হিদায়াতের জন্য দোয়া করুন, তাদের দেওয়া কথা রাখুন। আর দুটো যখন এক সঙ্গে চলে না, তখন আল্লাহর প্রতি আনুগত্যকে আগে রাখুন।"
   }
 };
 
