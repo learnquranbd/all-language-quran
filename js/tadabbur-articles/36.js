@@ -4135,6 +4135,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Reminder to Pasture",
+          "bn": "উপদেশ থেকে চারণভূমি"
+        },
+        "p": [
+          {
+            "en": "Ya-Sin has just defended the revelation. In 36:69 Allah says He did not teach the Prophet ﷺ poetry, and that what he brings is nothing but a reminder and a clear Qur'an. Verse 36:70 gives its purpose: to warn whoever is alive and justify the word against the disbelievers. Then the surah turns from what is heard to what is seen. Awa lam yaraw anna khalaqna lahum mimma 'amilat aydina an'aman fa-hum laha malikun: do they not see that We created for them, from what Our hands have made, grazing livestock, so that they are their owners?",
+            "bn": "ইয়াসীন সবেমাত্র ওহীর পক্ষে কথা বলেছে। ৩৬:৬৯ আয়াতে আল্লাহ জানিয়েছেন, তিনি নবী ﷺ-কে কবিতা শেখাননি। তিনি যা নিয়ে এসেছেন, তা কেবল উপদেশ আর সুস্পষ্ট কুরআন। ৩৬:৭০ আয়াত এর উদ্দেশ্য বলে দেয়: যে জীবিত তাকে সতর্ক করা, আর কাফিরদের বিরুদ্ধে কথাটা সাব্যস্ত করা। এরপর সূরা কানে শোনার জিনিস ছেড়ে চোখে দেখার জিনিসের দিকে ফেরে। আওয়া লাম ইয়ারাও আন্না খালাকনা লাহুম মিম্মা আমিলাত আইদীনা আনআমান ফাহুম লাহা মালিকূন: তারা কি দেখে না, আমার হাত যা তৈরি করেছে তা থেকে আমি তাদের জন্য গবাদি পশু সৃষ্টি করেছি, ফলে তারা এগুলোর মালিক?"
+          },
+          {
+            "en": "The verse opens a short run that 36:72 to 36:74 complete, and the article on 36:72 has already followed that run to its end. This article stays with the first step, which the rest of the run takes for granted: who is asked to look, how the commentators gloss the phrase about Allah's hands, which animals are meant, and what kind of ownership is described. The same opening question, awa lam yara, returns six verses later at 36:77, there asked about man himself.",
+            "bn": "এই আয়াত দিয়ে একটা ছোট ধারা শুরু হয়, যা ৩৬:৭২ থেকে ৩৬:৭৪ পর্যন্ত গিয়ে পূর্ণ হয়। ৩৬:৭২-এর প্রবন্ধ সে ধারা ধরে শেষ পর্যন্ত গেছে। এ প্রবন্ধ থাকবে প্রথম ধাপে, যাকে বাকি ধারাটা ধরে নিয়েই এগোয়। কাকে তাকাতে বলা হচ্ছে, আল্লাহর হাতের কথাটা তাফসীরকারেরা কীভাবে ব্যাখ্যা করেন, কোন পশুর কথা হচ্ছে, আর মালিকানাটা কেমন। শুরুর একই প্রশ্ন, আওয়া লাম ইয়ারা, ছয়টি আয়াত পরে ৩৬:৭৭-এ আবার আসে। সেখানে প্রশ্নের বিষয় মানুষ নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sight Meant for Reflection",
+          "bn": "যে দেখার শেষে ভাবনা"
+        },
+        "p": [
+          {
+            "en": "The question opens a-wa lam yaraw, have they not seen? Al-Qurtubi says the seeing meant is ru'yat al-qalb, seeing with the heart, and spells it out with three verbs: have they not looked, taken the lesson, and reflected? The animals are in front of everyone, so the question is not whether they have been noticed. It is whether anyone has drawn from them what they point to. A herd can be watched every day by someone who has never once seen it in this sense.",
+            "bn": "প্রশ্ন শুরু হয় আওয়া লাম ইয়ারাও দিয়ে: তারা কি দেখেনি? কুরতুবী বলেন, এখানে দেখা মানে রুইয়াতুল কালব, অন্তরের দেখা। তিনটি ক্রিয়া দিয়ে তিনি কথাটা খুলে বলেন: তারা কি তাকায়নি, শিক্ষা নেয়নি, চিন্তা করেনি? পশুগুলো তো সবার চোখের সামনেই আছে। তাই প্রশ্নটা এ নয় যে কেউ এগুলো লক্ষ করেছে কি না। প্রশ্ন হলো, এগুলো যেদিকে ইশারা করে, কেউ তা ধরতে পেরেছে কি না। প্রতিদিন পশুর পাল চোখের সামনে রেখেও কেউ এ অর্থে একবারও তা না দেখে কাটিয়ে দিতে পারে।"
+          },
+          {
+            "en": "Who is being asked? At-Tabari names them: ha'ula'i al-mushrikun, these people who associate gods and idols with Allah. On his reading the question is put to the idolaters themselves, and it sets before them a gift they use every day. The Muyassar words the subject more widely. Its paraphrase reads: did creation not see, a-wa lam yara al-khalq, that We created for their sake livestock that We made tractable for them?",
+            "bn": "প্রশ্নটা কাকে করা হচ্ছে? তাবারী নাম ধরেই বলেন: হাউলাইল মুশরিকূন, এই লোকেরা, যারা আল্লাহর সঙ্গে অন্য ইলাহ আর মূর্তিকে শরিক করে। তাঁর পাঠে প্রশ্নটা সরাসরি মুশরিকদের প্রতি। তাদের সামনে রাখা হচ্ছে এমন এক দান, যা তারা প্রতিদিন ব্যবহার করে। মুয়াসসার প্রশ্নের পাত্রকে আরও বড় করে ধরে। তার ব্যাখ্যা এরকম: সৃষ্টিকুল কি দেখে না, আওয়া লাম ইয়ারাল খালক, আমি তাদের জন্যই গবাদি পশু সৃষ্টি করেছি আর এগুলোকে তাদের বশ করে দিয়েছি?"
+          },
+          {
+            "en": "As-Sa'di frames the verse as a command to everyone. Allah, he says, orders al-'ibad, His servants, to look at the livestock He has subjected and tamed for them, and at the ownership He has given them over these animals. So two framings stand side by side. At-Tabari names the first audience, the idolaters who heard the surah; the Muyassar and as-Sa'di state the question for all people. Both are kept here.",
+            "bn": "সা'দী আয়াতটিকে পড়েন সবার প্রতি এক আদেশ হিসেবে। তাঁর ভাষায়, আল্লাহ ইবাদকে, অর্থাৎ তাঁর বান্দাদের, আদেশ দিচ্ছেন সেই পশুগুলোর দিকে তাকাতে, যেগুলো তিনি তাদের অধীন ও বশ করে দিয়েছেন। সেই সঙ্গে তাকাতে বলছেন এ পশুগুলোর উপর তাদের দেওয়া মালিকানার দিকেও। ফলে এখানে দুটি দৃষ্টিভঙ্গি পাশাপাশি থাকে। তাবারী নাম দেন প্রথম শ্রোতাদের, যে মুশরিকরা সূরাটি শুনেছিল। মুয়াসসার আর সা'দী প্রশ্নটা রাখেন সব মানুষের সামনে। এখানে দুটোই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Our Hands Have Made",
+          "bn": "আমার হাত যা বানিয়েছে"
+        },
+        "p": [
+          {
+            "en": "Then comes mimma 'amilat aydina, from what Our hands have made. Four of the commentaries fetched gloss the phrase, and each gloss is reported here as it stands. At-Tabari keeps it brief: from what We created of the creation. Al-Qurtubi explains it as what We originated and made min ghayri wasita wa la wakala wa la shirka, without an intermediary, without an agent acting for Us, and without a partner. Al-Baghawi says: We took charge of creating it by Our own origination, without the help of anyone.",
+            "bn": "এরপর আসে মিম্মা আমিলাত আইদীনা, আমার হাত যা তৈরি করেছে তা থেকে। সংগ্রহ করা তাফসীরগুলোর মধ্যে চারটি কথাটার ব্যাখ্যা দেয়। এখানে প্রতিটি ব্যাখ্যা যেমন আছে তেমনই তুলে ধরা হলো। তাবারী সংক্ষেপে বলেন: সৃষ্টির মধ্যে আমি যা সৃষ্টি করেছি তা থেকে। কুরতুবীর ব্যাখ্যা: যা আমি নতুন করে উদ্ভাবন করেছি ও বানিয়েছি, মিন গাইরি ওয়াসিতা ওয়ালা ওয়াকালা ওয়ালা শিরকা। অর্থাৎ কোনো মাধ্যম ছাড়া, আমার হয়ে কাজ করা কোনো প্রতিনিধি ছাড়া, কোনো অংশীদার ছাড়া। বাগাভী বলেন: এর সৃষ্টির দায়িত্ব আমি নিজেই নিয়েছি, নিজের উদ্ভাবনে, কারও সাহায্য ছাড়াই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an renders the clause among things made directly by Our hands, and explains that man played no role at all in the creation of these cattle: Allah made them exclusively, it says, by His own hands, so to say. The commentaries differ in wording, and this article goes no further than they do into the question of the divine attribute. Three of the glosses share a stress that is plain from their own words: al-Qurtubi, al-Baghawi and Ma'arif each insist that no one else had any share in the making.",
+            "bn": "মাআরিফুল কুরআন বাক্যাংশটির অনুবাদ করে: সরাসরি আমার হাতে তৈরি জিনিসের মধ্য থেকে। ব্যাখ্যায় বলে, এই পশুগুলোর সৃষ্টিতে মানুষের কোনো ভূমিকাই ছিল না। তার ভাষায়, আল্লাহ এগুলো বানিয়েছেন একান্তভাবে, বলা যায়, নিজের হাতে। তাফসীরগুলোর শব্দ আলাদা। আর আল্লাহর গুণের প্রশ্নে এ প্রবন্ধ তাদের চেয়ে এক পা-ও বেশি এগোবে না। তবে তিনটি ব্যাখ্যার মিলটুকু তাদের নিজেদের কথাতেই স্পষ্ট। কুরতুবী, বাগাভী আর মাআরিফ, প্রত্যেকেই জোর দিয়েছেন এ কথায় যে বানানোর কাজে আর কারও কোনো অংশ ছিল না।"
+          },
+          {
+            "en": "That shared stress is what gives the verse its force for the people it first addressed. No owner brought his camel into being, and no idol had a hand in it. On these glosses it came from Allah alone, and a worshipper who sets up partners beside Him is being shown a thing in which no partner had any part. The owner's role begins only after the making. First comes khalaqna lahum, We created for them, and only then fa-hum laha malikun, so they are their owners.",
+            "bn": "এই মিলটাই প্রথম শ্রোতাদের সামনে আয়াতটিকে ধারালো করে তোলে। কোনো মালিক নিজের উটকে অস্তিত্বে আনেনি, কোনো মূর্তিরও তাতে হাত ছিল না। এসব ব্যাখ্যা অনুযায়ী উটটি এসেছে কেবল আল্লাহর কাছ থেকে। যে লোক তাঁর সঙ্গে শরিক দাঁড় করায়, তাকে দেখানো হচ্ছে এমন এক জিনিস, যার সৃষ্টিতে কোনো শরিকের ভাগ ছিল না। মালিকের ভূমিকা শুরু হয় বানানো শেষ হওয়ার পরে। প্রথমে খালাকনা লাহুম, আমি তাদের জন্য সৃষ্টি করেছি, তারপর ফাহুম লাহা মালিকূন, ফলে তারা এগুলোর মালিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways to Read Ma",
+          "bn": "মা শব্দের দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a note of grammar on the small word ma. It may mean alladhi, that which; the clause then needs a pronoun pointing back to it, 'amilathu, which Our hands made, and that pronoun, he says, has been dropped because the relative phrase is long. Or ma may be taken as a particle that turns the following verb into a verbal noun, so that the phrase means from the making of Our hands, and then no pronoun needs to be supplied at all. He gives the first reading as his gloss and the second as an alternative.",
+            "bn": "কুরতুবী ছোট্ট শব্দ মা নিয়ে ব্যাকরণের একটা কথা যোগ করেন। মা হতে পারে আল্লাযী অর্থে, মানে যা। তখন বাক্যে এমন একটা সর্বনাম লাগে, যা মা-এর দিকে ফিরে ইশারা করে: আমিলাতহু, যা আমার হাত বানিয়েছে। তিনি বলেন, সর্বনামটি বাদ পড়েছে, কারণ মা-এর পরের অংশটা লম্বা। আবার মা-কে মাসদারিয়াও ধরা যায়, যা পরের ক্রিয়াটিকে কাজের নামে বদলে দেয়। তখন অর্থ দাঁড়ায়: আমার হাতের বানানো থেকে। সে ক্ষেত্রে কোনো সর্বনাম ধরে নেওয়ার দরকারই পড়ে না। প্রথম পাঠটি তাঁর মূল ব্যাখ্যা, দ্বিতীয়টি তিনি দেন বিকল্প হিসেবে।"
+          },
+          {
+            "en": "He also notes the word an'am itself: it is the plural of na'am, and na'am, he says, is masculine. In the verse the word comes late. The Arabic sentence tells the listener for whom the creating was done and from what it came, lahum and mimma 'amilat aydina, before it names the thing created. Only then does an'aman arrive, followed at once by the consequence, fa-hum laha malikun.",
+            "bn": "আনআম শব্দটি নিয়েও তিনি একটা কথা বলেন: এটি নাআম-এর বহুবচন, আর তাঁর ভাষায় নাআম শব্দটি পুংলিঙ্গ। আয়াতে শব্দটা আসে দেরিতে। আরবি বাক্যটি আগে জানিয়ে দেয় সৃষ্টিটা কার জন্য আর কোথা থেকে: লাহুম আর মিম্মা আমিলাত আইদীনা। সৃষ্ট জিনিসের নাম আসে তার পরে। তখনই আসে আনআমান, আর সঙ্গে সঙ্গে তার ফল, ফাহুম লাহা মালিকূন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Camels Alone, or the Herd",
+          "bn": "শুধু উট, নাকি গোটা পাল"
+        },
+        "p": [
+          {
+            "en": "Which animals are meant? At-Tabari's own gloss is broad. An'am, he says, are the mawashi, the livestock that Allah created for the children of Adam and subjected to them, from camels, cattle and sheep. His paraphrase names the three kinds together and singles none of them out. The ownership that follows in the verse then covers every animal of the three that a person keeps.",
+            "bn": "কোন পশুর কথা বলা হচ্ছে? তাবারীর নিজের ব্যাখ্যা প্রশস্ত। তিনি বলেন, আনআম হলো মাওয়াশী, সেই গবাদি পশু, যা আল্লাহ আদম সন্তানদের জন্য সৃষ্টি করেছেন আর তাদের অধীন করে দিয়েছেন: উট, গরু আর ভেড়া। তাঁর ব্যাখ্যায় তিনটি জাতের নাম একসঙ্গে আসে, আলাদা করে কোনোটিকে বেছে নেওয়া হয়নি। তাহলে আয়াতে পরে যে মালিকানার কথা আসে, তা মানুষের পোষা এই তিন জাতের প্রতিটি পশুকেই ছুঁয়ে যায়।"
+          },
+          {
+            "en": "He then reports, through Yunus and Ibn Wahb, an exchange with Ibn Zayd on this verse. Ibn Zayd was asked: is it the camels? He said yes. Cattle are among the an'am, he said, but they are not included in this verse. He went on to say that camels, cattle and sheep are all among the an'am, and he recited thamaniyata azwaj, eight mates, the phrase of 6:143. Then he drew a finer line: cattle and camels are the na'am, and sheep do not enter into the na'am.",
+            "bn": "এরপর তাবারী ইউনুস ও ইবন ওয়াহবের সূত্রে এ আয়াত নিয়ে ইবন যাইদের সঙ্গে একটা কথোপকথন বর্ণনা করেন। ইবন যাইদকে জিজ্ঞেস করা হয়েছিল: এ কি উট? তিনি বললেন, হ্যাঁ। আরও বললেন, গরু আনআমের মধ্যে পড়ে, কিন্তু এ আয়াতের মধ্যে পড়ে না। তারপর বললেন, উট, গরু আর ভেড়া সবই আনআমের অন্তর্ভুক্ত, আর তিলাওয়াত করলেন সামানিয়াতা আযওয়াজ, আটটি জোড়া, ৬:১৪৩ আয়াতের শব্দ। শেষে তিনি আরও সূক্ষ্ম একটা রেখা টানলেন: গরু আর উট হলো নাআম, ভেড়া নাআম-এর মধ্যে পড়ে না।"
+          },
+          {
+            "en": "So two positions stand side by side in one commentary. At-Tabari's paraphrase reads the verse of all three kinds; the report from Ibn Zayd reads it of camels in particular, while still counting cattle and sheep among the an'am in general. Verses 6:143 and 6:144, which he recited from, count the eight as two each of sheep, goats, camels and cattle. The verse under study names no species. At-Tabari sets the two views side by side without ruling between them, and this article does the same.",
+            "bn": "ফলে একই তাফসীরে দুটি মত পাশাপাশি থাকে। তাবারীর ব্যাখ্যায় আয়াতটি তিনটি জাতকেই বোঝায়। ইবন যাইদের বর্ণনায় বোঝায় বিশেষ করে উটকে, যদিও সাধারণভাবে গরু আর ভেড়াকেও তিনি আনআমের মধ্যে গোনেন। তিনি যেখান থেকে তিলাওয়াত করেছিলেন, সেই ৬:১৪৩ ও ৬:১৪৪ আয়াত আটটিকে গোনে এভাবে: ভেড়া, ছাগল, উট আর গরু, প্রতিটির দুটি করে। আলোচ্য আয়াতে কোনো নির্দিষ্ট পশুর নাম নেই। তাবারী দুটি মত পাশাপাশি রেখেছেন, কোনোটির পক্ষে রায় দেননি। এ প্রবন্ধও তা-ই করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owning Means Holding Fast",
+          "bn": "মালিক মানে যে ধরে রাখে"
+        },
+        "p": [
+          {
+            "en": "Fa-hum laha malikun: so they are their owners. Several of the Arabic commentaries gloss malik here by control rather than by title alone. At-Tabari paraphrases: they dispose of them however they wish, by their mastery over them and their hold on them. He supports it with Qatada, through his chain from Bishr, Yazid and Sa'id: dabitun, they keep them in hand. Al-Qurtubi and al-Baghawi both gloss the word with the same pair, dabitun qahirun, keeping them in hand and prevailing over them.",
+            "bn": "ফাহুম লাহা মালিকূন: ফলে তারা এগুলোর মালিক। আরবি তাফসীরগুলোর কয়েকটি এখানে মালিক শব্দের ব্যাখ্যা দেয় নিয়ন্ত্রণ দিয়ে, শুধু দখলি স্বত্ব দিয়ে নয়। তাবারীর ব্যাখ্যা: তারা এগুলোকে যেমন খুশি কাজে লাগায়, কারণ এগুলোর উপর তাদের প্রবল কর্তৃত্ব আর শক্ত নিয়ন্ত্রণ আছে। এর সমর্থনে তিনি বিশর, ইয়াযীদ ও সাঈদের সূত্রে কাতাদার কথা আনেন: দাবিতূন, তারা এগুলোকে আয়ত্তে রাখে। কুরতুবী আর বাগাভী দুজনেই শব্দটির ব্যাখ্যা দেন একই জোড়া শব্দে: দাবিতূন কাহিরূন, আয়ত্তে রাখে এবং বশে রাখে।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic text carries Qatada's word in a different form, mutiqun, able to manage them, and explains it: Allah made them prevail over the animals, which are humbled before them and do not refuse them. The English abridgement renders the same report as they are their masters, and the article on 36:72 has already followed its picture of a young child leading a hundred camels. So one comment of Qatada reaches us in two words: dabitun in at-Tabari's chain, mutiqun in Ibn Kathir's text.",
+            "bn": "ইবন কাসীরের আরবি পাঠে কাতাদার শব্দটা এসেছে অন্য রূপে: মুতীকূন, এগুলো সামলানোর সামর্থ্য যাদের আছে। ইবন কাসীর এর ব্যাখ্যা দেন: আল্লাহ তাদের পশুগুলোর উপর প্রবল করে দিয়েছেন, পশুগুলো তাদের সামনে নত থাকে, তাদের অমান্য করে না। সংক্ষিপ্ত ইংরেজি সংস্করণ একই বর্ণনার অনুবাদ করেছে: তারা এগুলোর প্রভু। আর ছোট্ট এক শিশুর একশ উট টেনে নেওয়ার ছবিটা ৩৬:৭২-এর প্রবন্ধে আগেই এসেছে। ফলে কাতাদার একটি কথা আমাদের কাছে পৌঁছায় দুটি শব্দে: তাবারীর সূত্রে দাবিতূন, ইবন কাসীরের পাঠে মুতীকূন।"
+          },
+          {
+            "en": "Al-Baghawi spells out what the opposite would have been. Allah did not create the livestock wild, shying away from the children of Adam, beyond their power to hold; rather they are subjected to them. The Muyassar adds a phrase of its own: they are owners of their affair, malikuna amraha. On each of these glosses, owning here means the animal can in fact be held, led and used. A deed of title to a creature that bolted at the sight of a person would be worth very little.",
+            "bn": "উল্টোটা হলে কী হতো, বাগাভী তা খুলে বলেন। আল্লাহ গবাদি পশুকে বুনো করে সৃষ্টি করেননি, যা আদম সন্তানদের দেখে পালিয়ে যায় আর তারা যাকে ধরে রাখতে পারে না। বরং এগুলোকে তাদের অধীন করে দেওয়া হয়েছে। মুয়াসসার নিজের একটা শব্দবন্ধ যোগ করে: মালিকূনা আমরাহা, তারা এগুলোর সব ব্যাপারের মালিক। এসব ব্যাখ্যার প্রতিটিতে এখানে মালিক হওয়া মানে পশুটিকে সত্যিই ধরে রাখা যায়, টেনে নেওয়া যায়, কাজে লাগানো যায়। মানুষ দেখলেই যে প্রাণী ছুটে পালায়, তার মালিকানার দলিল হাতে থাকলেও তার দাম সামান্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ownership Received as a Gift",
+          "bn": "দান হয়ে আসা মালিকানা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws the widest lesson from the word. Beside the creating, it says, the verse names another great favour. Allah did not only let people benefit from these animals with His permission; He made them their owners, so that they could dispose of them in any way they chose, using them to their advantage or selling them and using the price. Then it turns the point around. The creation of anything does not rest with human beings, and reason demands that whoever creates a thing should also be its owner.",
+            "bn": "মাআরিফুল কুরআন শব্দটি থেকে সবচেয়ে প্রশস্ত শিক্ষাটি বের করে। তার ভাষায়, সৃষ্টির কথার পাশাপাশি আয়াতটি আরেকটি বড় অনুগ্রহের কথা বলে। আল্লাহ শুধু নিজের অনুমতিতে মানুষকে এ পশুগুলো থেকে উপকার নিতে দেননি, তাদের এগুলোর মালিকও বানিয়েছেন। ফলে তারা যেভাবে খুশি এগুলো কাজে লাগাতে পারে: নিজেদের প্রয়োজনে ব্যবহার করতে পারে, অথবা বেচে দিয়ে দামটা খরচ করতে পারে। তারপর মাআরিফ কথাটাকে উল্টো দিক থেকে দেখে। কোনো কিছু সৃষ্টি করা মানুষের হাতে নেই। আর যুক্তি বলে, যে কোনো কিছু সৃষ্টি করে, মালিকও হওয়া উচিত তারই।"
+          },
+          {
+            "en": "So, Ma'arif concludes, the essential and real ownership of the things of this world belongs to Allah. A human being's ownership of anything takes effect only when Allah passes it on in His mercy, and He has revealed through His prophets the law by which ownership is proved and transferred; against that law no one becomes the owner of anything. On this reading fa-hum laha malikun describes an ownership that is real but received. The herd is truly theirs, and it is theirs because it was given.",
+            "bn": "মাআরিফের সিদ্ধান্ত তাই এই: দুনিয়ার জিনিসপত্রের আসল ও প্রকৃত মালিকানা আল্লাহর। কোনো জিনিসে মানুষের মালিকানা কার্যকর হয় তখনই, যখন আল্লাহ নিজের রহমতে তা তার হাতে তুলে দেন। মালিকানা কীভাবে সাব্যস্ত হয় আর কীভাবে হাতবদল হয়, সে বিধান তিনি নবীদের মাধ্যমে নাজিল করেছেন। সে বিধানের বিরুদ্ধে গিয়ে কেউ কোনো কিছুর মালিক হতে পারে না। এ পাঠে ফাহুম লাহা মালিকূন এমন এক মালিকানার কথা বলে, যা সত্যিকারের, তবে পাওয়া। পশুর পাল সত্যিই তাদের, আর তাদের এ কারণেই যে তা তাদের দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking at What We Hold",
+          "bn": "হাতে যা আছে, তার দিকে তাকানো"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation for it. The verses that follow complete the thought. Verse 36:73 adds further benefits and drinks and asks whether they will not give thanks, and as-Sa'di's warning against an enjoyment empty of lesson and reflection is quoted in the article on 36:72. Then 36:74 reports what was done instead: they took gods besides Allah, hoping to be helped.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনোটিই এর নাজিলের কোনো উপলক্ষও উল্লেখ করেনি। পরের আয়াতগুলো কথাটা পূর্ণ করে। ৩৬:৭৩ আয়াত আরও নানা উপকার আর পানীয়ের কথা জুড়ে দিয়ে জানতে চায়, তবু কি তারা শুকরিয়া আদায় করবে না? শিক্ষা আর ভাবনাহীন ভোগের বিরুদ্ধে সা'দীর সতর্কবাণী ৩৬:৭২-এর প্রবন্ধে উদ্ধৃত হয়েছে। তারপর ৩৬:৭৪ জানায়, শুকরিয়ার বদলে কী করা হয়েছে: সাহায্য পাওয়ার আশায় তারা আল্লাহকে ছেড়ে অন্য ইলাহ ধরেছে।"
+          },
+          {
+            "en": "The verse describes what it describes about its first listeners, the idolaters at-Tabari names, and it licenses nothing against any living person or community. Its question asks for a look, and it leaves the answer to whoever is asked. The same request stands for anyone who reads it today. Whoever owns anything, whether animals, a house or a monthly wage, can put the verse's question to himself: have I looked at what I hold, and at who made it?",
+            "bn": "আয়াতটি তার প্রথম শ্রোতাদের সম্পর্কে, তাবারী যে মুশরিকদের নাম নেন তাদের সম্পর্কে, যা বলে কেবল তা-ই বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এর প্রশ্ন চায় একবার তাকিয়ে দেখা, আর উত্তরটা ছেড়ে দেয় যাকে প্রশ্ন করা হয়েছে তার উপর। আজ যে-ই আয়াতটি পড়ে, তার কাছেও সেই চাওয়া রয়ে গেছে। পশু হোক, ঘর হোক, মাস শেষের বেতন হোক, যার হাতে কিছু আছে, সে নিজেকে আয়াতের প্রশ্নটা করতে পারে: যা ধরে আছি, তার দিকে কি কখনো তাকিয়েছি, আর দেখেছি কি কে তা বানিয়েছেন?"
+          },
+          {
+            "en": "The glosses gathered here give that look its content. Seeing with the heart, in al-Qurtubi's sense, means taking the lesson as well as noticing the thing. The thing seen came, on the glosses of al-Qurtubi and al-Baghawi, from Allah alone, without intermediary, partner or helper. The animals, in al-Baghawi's word, were subjected to people; the control was given, not won. And ownership itself, on Ma'arif's reading, is a gift whose real Owner remains Allah.",
+            "bn": "এখানে জড়ো করা ব্যাখ্যাগুলো সেই তাকানোর ভেতরটা ভরে দেয়। কুরতুবীর অর্থে অন্তর দিয়ে দেখা মানে জিনিসটা লক্ষ করার পাশাপাশি তা থেকে শিক্ষাও নেওয়া। কুরতুবী আর বাগাভীর ব্যাখ্যায়, যা দেখা হচ্ছে তা এসেছে কেবল আল্লাহর কাছ থেকে, কোনো মাধ্যম, শরিক বা সাহায্যকারী ছাড়া। বাগাভীর ভাষায় পশুগুলোকে মানুষের অধীন করে দেওয়া হয়েছে। নিয়ন্ত্রণটা মানুষ জয় করে নেয়নি, পেয়েছে দান হিসেবে। আর মাআরিফের পাঠে মালিকানা নিজেই এক দান, যার প্রকৃত মালিক আল্লাহই থেকে যান।"
+          }
+        ]
+      }
+    ]
+  },
   "36:72": {
     "sections": [
       {

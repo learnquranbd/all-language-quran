@@ -51929,6 +51929,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The warning of Jahannam was delivered in this world so that it could be heeded before it is seen. Act on it now, while it is still unseen.",
     "lessonBn": "জাহান্নামের সতর্কবাণী দুনিয়াতেই শোনানো হয়েছে, যাতে চোখে দেখার আগেই মানুষ তা মেনে চলে। যতক্ষণ তা অদেখা, ততক্ষণেই সেই অনুযায়ী আমল করুন।"
+  },
+  "36:71": {
+    "reflectionEn": "Do they not see? The verse is not asking whether anyone has noticed the herd. Everyone has. It asks whether anyone has looked with the heart and taken the lesson. The animals came from what Allah's hands made, with no partner and no helper, and then, almost in passing, they became ours: fa-hum laha malikun, so they are their owners. The ownership is real. We hold them, lead them, sell them. But it arrived as a gift, after a making we had no part in. So I look at what I call mine today, a home, an income, a skill, even the food on my plate, and ask whether I have ever looked at any of it that way.",
+    "reflectionBn": "তারা কি দেখে না? পশুর পাল কারও চোখে পড়েছে কি না, আয়াতটা সেটা জানতে চায় না। চোখে তো সবারই পড়ে। প্রশ্নটা হলো, কেউ অন্তর দিয়ে দেখেছে কি না, দেখে শিক্ষা নিয়েছে কি না। এই পশুগুলো এসেছে আল্লাহর হাতের তৈরি জিনিস থেকে, কোনো শরিক বা সাহায্যকারী ছাড়াই। তারপর যেন এক নিঃশ্বাসে সেগুলো হয়ে গেল আমাদের: ফাহুম লাহা মালিকূন, ফলে তারা এগুলোর মালিক। মালিকানাটা সত্যিকারের। আমরা এগুলো ধরে রাখি, দড়ি ধরে টেনে নিই, বেচেও দিই। তবু এ মালিকানা এসেছে দান হয়ে, এমন এক সৃষ্টির পরে যাতে আমাদের কোনো হাত ছিল না। তাই আজ যা কিছুকে আমি নিজের বলি, মাথার উপর ছাদ, মাস শেষের আয়, হাতের কোনো দক্ষতা, এমনকি পাতের খাবারটুকু, সেদিকে তাকিয়ে নিজেকে জিজ্ঞেস করি: কখনো কি এভাবে দেখেছি?",
+    "pointsEn": [
+      "What do I own today that I had no part in making, and when did I last notice that?",
+      "Do I see the things I use every day only with my eyes, or have I ever drawn a lesson from them?",
+      "If what I own was given to me, how should that change the way I keep it, use it and give from it?",
+      "Is there anything I hold so firmly that I have forgotten it was placed in my hands by Someone else?",
+      "Which ordinary blessing could I stop and look at properly this week, until the looking turns into thanks?"
+    ],
+    "pointsBn": [
+      "আজ আমার মালিকানায় এমন কী আছে, যা তৈরিতে আমার কোনো ভূমিকা ছিল না? শেষ কবে কথাটা খেয়াল করেছি?",
+      "প্রতিদিন যা ব্যবহার করি, তা কি শুধু চোখ দিয়েই দেখি, নাকি কখনো সেখান থেকে কোনো শিক্ষা নিয়েছি?",
+      "যা আমার, তা যদি আমাকে দান করা হয়ে থাকে, তবে তা রাখা, খরচ করা আর অন্যকে দেওয়ার ধরন কি বদলে যাওয়া উচিত নয়?",
+      "এমন কিছু কি আছে, যা এত শক্ত করে আঁকড়ে ধরেছি যে ভুলেই গেছি, জিনিসটা আরেকজন আমার হাতে তুলে দিয়েছেন?",
+      "এ সপ্তাহে কোন সাধারণ নিয়ামতের দিকে আমি থেমে ভালো করে তাকাতে পারি, যতক্ষণ না সেই তাকানো শুকরিয়ায় বদলে যায়?"
+    ],
+    "lessonEn": "What you own, you hold because Allah made it and handed it to you. Look at it with the heart, and let ownership become gratitude.",
+    "lessonBn": "যা আপনার মালিকানায় আছে, তা আপনার হাতে আছে কারণ আল্লাহ তা সৃষ্টি করে আপনাকে দিয়েছেন। অন্তর দিয়ে সেদিকে তাকান, আর মালিকানাকে শুকরিয়ায় বদলে দিন।"
   }
 };
 
