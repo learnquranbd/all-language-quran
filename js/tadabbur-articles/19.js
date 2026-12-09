@@ -3691,6 +3691,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs, One Meeting",
+          "bn": "দুই ক্রিয়া, এক সাক্ষাৎ"
+        },
+        "p": [
+          {
+            "en": "Seven Arabic words make up this verse, and two verbs carry them: nadaynahu, We called him, and qarrabnahu, We brought him near. Both are spoken in the divine We, and both have Musa (AS) as their object. Between the two verbs stands a place, the right side of the Tur. At the end stands one word describing him as he was drawn close: najiyya. The verse follows 19:51, which introduces him as chosen, a messenger and a prophet. That verse is not treated here, but it tells the listener who it is that is called.",
+            "bn": "আয়াতটি আরবিতে সাতটি শব্দের, আর শব্দগুলোর ভার বইছে দুটি ক্রিয়া: নাদাইনাহু, আমি তাকে ডাকলাম, আর কাররাবনাহু, আমি তাকে কাছে টেনে নিলাম। দুটিই আল্লাহর নিজের 'আমি' রূপে বলা, আর দুটিরই কর্ম মূসা (আঃ)। দুই ক্রিয়ার মাঝে আছে একটি জায়গা, তূরের ডান পাশ। শেষে একটিমাত্র শব্দ, নাজিয়্যা, যা কাছে টেনে নেওয়ার মুহূর্তে তাঁর অবস্থা জানায়। এর আগের আয়াত ১৯:৫১ তাঁকে পরিচয় করায় মনোনীত, রাসূল ও নবী হিসেবে। সে আয়াত এখানে আলোচ্য নয়, তবে কাকে ডাকা হচ্ছে, শ্রোতা সেখান থেকেই জানে।"
+          },
+          {
+            "en": "Surah Maryam's roll of prophets often names a man and then praises a quality in him: Isma'il (AS) true to his promise in 19:54, Idris (AS) a man of truth in 19:56. Here the praise takes another shape. Nothing that Musa (AS) did is recorded. What is recorded is what was done to him: he was called, and he was brought near. Al-Baghawi and al-Qurtubi set the scene on his journey from Madyan; Ibn Kathir at the moment he went towards a fire. The next verse, 19:53, turns to the gift of his brother. This one stays with the meeting itself.",
+            "bn": "সূরা মারইয়ামের নবীদের তালিকায় প্রায়ই একজনের নাম নিয়ে তাঁর কোনো গুণের প্রশংসা করা হয়। যেমন ১৯:৫৪-এ ইসমাঈল (আঃ) ওয়াদা রক্ষায় সত্যবাদী, ১৯:৫৬-এ ইদরীস (আঃ) সত্যনিষ্ঠ। এখানে প্রশংসার ধরন আলাদা। মূসা (আঃ) নিজে কী করেছিলেন, তার কোনো উল্লেখ নেই। উল্লেখ আছে তাঁর সঙ্গে কী করা হয়েছিল: তাঁকে ডাকা হয়েছিল, তাঁকে কাছে টেনে নেওয়া হয়েছিল। বাগাভী ও কুরতুবী ঘটনাটিকে রাখেন মাদইয়ান থেকে তাঁর আসার পথে। ইবন কাসীর রাখেন সেই মুহূর্তে, যখন তিনি একটা আগুনের দিকে এগিয়ে যাচ্ছিলেন। পরের আয়াত ১৯:৫৩ চলে যায় ভাইকে দান করার প্রসঙ্গে। এ আয়াত থেমে থাকে সাক্ষাতের মুহূর্তটিতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Right Side Is Meant",
+          "bn": "ডান পাশ, কার দিক থেকে"
+        },
+        "p": [
+          {
+            "en": "Min janibi t-turi l-aymani: from the side of the Tur, the right. At-Tabari glosses the first words as the direction of the mountain, then says that al-ayman means the right of Musa (AS), because a mountain has no right and no left. It is the way one says that someone stood to the right of the qibla or to its left. He adds that the people of interpretation said much the same, and cites Qatada with his chain: the right side of the mountain. Qatada restates the wording, putting jabal in place of Tur, and at-Tabari counts him in support.",
+            "bn": "মিন জানিবিত তূরিল আইমান: তূরের পাশ থেকে, ডান দিকের। তাবারী প্রথম অংশের ব্যাখ্যা দেন পাহাড়ের দিক বলে। তারপর বলেন, আল-আইমান মানে মূসা (আঃ)-এর ডান দিক। কারণ পাহাড়ের নিজের কোনো ডান-বাম নেই। লোকে যেমন বলে, অমুক কিবলার ডানে দাঁড়াল বা বামে, কথাটা তেমনই। তিনি জানান, তাফসীরকারেরাও প্রায় একই কথা বলেছেন, আর সনদসহ কাতাদার উক্তি আনেন: পাহাড়ের ডান পাশ। কাতাদা আয়াতের শব্দই আবার বলেছেন, শুধু তূরের জায়গায় 'জাবাল' অর্থাৎ পাহাড় শব্দটি বসিয়ে। তাবারী তাঁকে নিজের মতের সমর্থনেই গণ্য করেন।"
+          },
+          {
+            "en": "Al-Qurtubi follows, naming at-Tabari and others. In his account the tree stood on the side of the mountain to the right of Musa (AS) as he came from Madyan towards Egypt, and he repeats the reason: mountains have no right or left. Al-Baghawi too says Musa's right. The Muyassar renders it as the right-hand side of Mount Tur Sina' from Musa's position. Ma'arif al-Qur'an says the same in its own words: he had set out from Madyan, and as he approached the Tur it lay on his right.",
+            "bn": "কুরতুবী একই পথে চলেন, তাবারী ও অন্যদের নাম নিয়ে। তাঁর বর্ণনায় গাছটি ছিল পাহাড়ের সেই পাশে, যা মাদইয়ান থেকে মিসরের দিকে আসার সময় মূসা (আঃ)-এর ডান দিকে পড়েছিল। কারণটাও তিনি আবার বলেন: পাহাড়ের ডান-বাম হয় না। বাগাভীও বলেন, মূসার ডান দিক। মুয়াসসার অর্থ করে এভাবে: মূসার অবস্থান থেকে তূর সাইনা পাহাড়ের ডান দিক। মাআরিফুল কুরআনও নিজের ভাষায় একই কথা বলে। তিনি মাদইয়ান থেকে যাত্রা করেছিলেন, আর তূরের কাছে পৌঁছালে পাহাড় পড়েছিল তাঁর ডানে।"
+          },
+          {
+            "en": "Ibn Kathir fills in the scene. The side was the right of Musa (AS) when he went to fetch a firebrand from that fire. He saw it glowing, made for it, and found it on the right side of the Tur from where he stood, at the edge of the valley. Then, he says, Allah spoke to him: called him, brought him near and confided in him. The Qur'an tells the same scene elsewhere: the fire seen and the hope of a brand in 28:29, and in 28:30 a call from the right side of the valley, from the tree.",
+            "bn": "ইবন কাসীর দৃশ্যটা পূর্ণ করেন। মূসা (আঃ) যখন ওই আগুন থেকে একটা জ্বলন্ত কাঠ আনতে গেলেন, এ পাশ ছিল তাঁর ডানে। তিনি আগুনটা জ্বলতে দেখলেন, সেদিকে রওনা দিলেন, আর নিজের অবস্থান থেকে তূরের ডান পাশে, উপত্যকার কিনারায় সেটা পেলেন। ইবন কাসীর বলেন, তখন আল্লাহ তাঁর সঙ্গে কথা বললেন: তাঁকে ডাকলেন, কাছে টানলেন, একান্তে কথা বললেন। কুরআন অন্য জায়গাতেও এই দৃশ্যের কথা বলে। ২৮:২৯ আয়াতে আছে আগুন দেখা আর জ্বলন্ত কাঠ আনার আশা, আর ২৮:৩০ আয়াতে উপত্যকার ডান পাশ থেকে, গাছ থেকে আসা ডাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Right as in Blessed",
+          "bn": "ডান মানে বরকতময়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives two readings joined by 'or' and does not choose between them. The first is the familiar one: the right of Musa (AS) at that point in his journey. The second takes al-ayman from yumn, blessing, so that it means the more blessed side. He supports it with 27:8, the words Musa heard when he reached the fire: blessed is whoever is at the fire and whoever is around it. On this second reading the word names a quality of the place rather than a direction from the traveller.",
+            "bn": "সা'দী দুটি অর্থ দেন, মাঝখানে 'অথবা' রেখে, আর কোনোটিকে বেছে নেন না। প্রথমটি পরিচিত অর্থ: যাত্রার ওই মুহূর্তে মূসা (আঃ)-এর ডান দিক। দ্বিতীয়টিতে আল-আইমান এসেছে ইউমন থেকে, যার অর্থ বরকত। তখন মানে দাঁড়ায় বেশি বরকতময় পাশ। এর সমর্থনে তিনি আনেন ২৭:৮, আগুনের কাছে পৌঁছে মূসা যে কথা শুনেছিলেন: বরকতময় সে, যে আছে আগুনের মধ্যে, আর যারা আছে তার চারপাশে। এই দ্বিতীয় পাঠে শব্দটি পথিকের দিক বোঝায় না। বোঝায় জায়গাটার একটি গুণ।"
+          },
+          {
+            "en": "On the Tur itself the fetched commentaries say little, and this article goes no further than they do. Al-Baghawi calls it a mountain between Egypt and Madyan and adds, as something that is said, that its name was az-Zubayr. Ma'arif al-Qur'an calls it a famous mountain, Tur or Sinai, lying between Madyan and Egypt and still known by that name, one Allah has given a distinct position in many ways. The Muyassar names it Tur Sina'. At-Tabari says he has already explained the word at-Tur, and the disagreement over it, in an earlier place, and does not repeat it here.",
+            "bn": "তূর পাহাড় নিয়ে সংগৃহীত তাফসীরগুলো বেশি কিছু বলে না, আর এ লেখাও তার বাইরে যায় না। বাগাভী একে বলেন মিসর ও মাদইয়ানের মাঝের একটি পাহাড়। সঙ্গে 'বলা হয়' কথাটি জুড়ে জানান, এর নাম ছিল যুবাইর। মাআরিফুল কুরআন বলে, এটি এক বিখ্যাত পাহাড়, তূর বা সিনাই নামে পরিচিত, মাদইয়ান ও মিসরের মাঝে অবস্থিত, আর আজও সেই নামেই চেনা। আল্লাহ একে নানা দিক থেকে বিশেষ মর্যাদা দিয়েছেন। মুয়াসসার নাম বলে তূর সাইনা। তাবারী জানান, তূর শব্দের অর্থ আর তা নিয়ে মতভেদের কথা তিনি আগেই অন্য জায়গায় বলে এসেছেন, তাই এখানে আর পুনরাবৃত্তি করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised Voice and Quiet Speech",
+          "bn": "উঁচু ডাক, নিচু স্বরের কথা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di notices that the verse uses two different words for Allah's speaking to Musa (AS). Nida', calling, is the raised voice; naja', confiding, is speech below that. The verse names both: Musa was called, and then brought near and spoken with in confidence. As-Sa'di reads in this an affirmation that Allah speaks, and that His speech has kinds, a call and a confiding. He sets it down as a point of creed, against those who denied it.",
+            "bn": "সা'দী লক্ষ করেন, মূসা (আঃ)-এর সঙ্গে আল্লাহর কথা বলার জন্য আয়াতে দুটি আলাদা শব্দ এসেছে। নিদা মানে ডাক, উঁচু আওয়াজ। নাজা মানে একান্ত আলাপ, তার চেয়ে নিচু স্বরের কথা। আয়াতে দুটিই আছে। মূসাকে ডাকা হয়েছিল, তারপর কাছে টেনে নিয়ে তাঁর সঙ্গে চুপিচুপি কথা বলা হয়েছিল। সা'দী এখান থেকে প্রমাণ করেন যে আল্লাহ কথা বলেন, আর তাঁর কথার নানা ধরন আছে: ডাক, আর একান্ত আলাপ। কথাটি তিনি লেখেন আকীদার বিষয় হিসেবে, যারা একে অস্বীকার করেছে তাদের বিপরীতে।"
+          },
+          {
+            "en": "The Muyassar says the same in fewer words: We brought him near and honoured him with Our confiding speech to him, and in this is the affirmation of the attribute of speech for Allah, as befits His majesty and perfection. That closing phrase marks the boundary these commentators keep. They affirm what the verse states, that He called and that He confided, and none of the fetched texts describes how. The Qur'an makes the same affirmation in 7:144, where Musa (AS) is told that he was chosen over the people with My messages and My words.",
+            "bn": "মুয়াসসার একই কথা বলে আরও সংক্ষেপে: আমি তাকে কাছে টেনে নিলাম এবং তার সঙ্গে আমার একান্ত আলাপের মাধ্যমে তাকে সম্মানিত করলাম। এতে প্রমাণ আছে যে কালাম, অর্থাৎ কথা বলা, আল্লাহর একটি সিফাত, যেভাবে তা তাঁর মহিমা ও পূর্ণতার উপযুক্ত। শেষ কথাটিই এই তাফসীরকারদের সীমারেখা। আয়াত যা বলে, তাঁরা তা মেনে নেন: তিনি ডেকেছেন, তিনি একান্তে কথা বলেছেন। কীভাবে, সে বর্ণনা সংগৃহীত কোনো লেখায় নেই। কুরআন একই কথা বলে ৭:১৪৪ আয়াতে। সেখানে মূসা (আঃ)-কে জানানো হয়, তাঁকে মানুষের মধ্য থেকে বেছে নেওয়া হয়েছে আমার রিসালাত ও আমার কালাম দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a point of grammar and a short gloss. Najiyya, he says, stands in the accusative as a hal, a word describing the state of Musa (AS) at that moment, and he glosses it: We spoke to him without wahy. He does not expand on the phrase. The Qur'an, in 42:51, names three ways in which Allah speaks to a human being: by wahy, from behind a partition, or by sending a messenger. Read beside that verse, the gloss seems to set the speaking at the Tur apart from the first of the three, and says nothing further about its manner.",
+            "bn": "কুরতুবী যোগ করেন ব্যাকরণের একটি কথা আর একটি ছোট ব্যাখ্যা। তাঁর মতে নাজিয়্যা শব্দটি 'হাল' হিসেবে নসবযুক্ত, অর্থাৎ শব্দটি ওই মুহূর্তে মূসা (আঃ)-এর অবস্থা জানায়। ব্যাখ্যায় তিনি বলেন: আমি তার সঙ্গে কথা বলেছি ওয়াহী ছাড়া। কথাটি তিনি আর খুলে বলেন না। কুরআন ৪২:৫১ আয়াতে মানুষের সঙ্গে আল্লাহর কথা বলার তিনটি পথ উল্লেখ করেছে: ওয়াহীর মাধ্যমে, পর্দার আড়াল থেকে, অথবা কোনো দূত পাঠিয়ে। ওই আয়াতের পাশে রেখে পড়লে মনে হয়, কুরতুবীর ব্যাখ্যা তূরের এই কথোপকথনকে প্রথম পথটি থেকে আলাদা করে। এর ধরন সম্পর্কে এর বেশি কিছু তিনি বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Confidant, or Saved by Truth",
+          "bn": "অন্তরঙ্গ সঙ্গী, নাকি সত্যে রক্ষা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss on najiyya is: We brought him close, confiding with him, just as people say that a man is another's nadim and munadim, his drinking companion, or his jalis and mujalis, his sitting companion. The form najiyy names a partner in the act. Al-Baghawi says the same and uses the same two comparisons, jalis and nadim. Ma'arif al-Qur'an explains it for its readers in three steps: najwa is a whisper, munajat is confidential talk, and najiyy is a confidant.",
+            "bn": "নাজিয়্যা শব্দের ব্যাখ্যায় তাবারীর নিজের কথা: আমি তাকে কাছে টেনে নিলাম একান্ত আলাপের সঙ্গী হিসেবে। যেমন বলা হয়, অমুক তমুকের নাদীম ও মুনাদিম, অর্থাৎ পানাহারের সঙ্গী, কিংবা তার জালীস ও মুজালিস, অর্থাৎ পাশে বসার সঙ্গী। নাজিয়্যু শব্দের এই গঠন বোঝায়, কাজটিতে সে অংশীদার। বাগাভীও একই কথা বলেন, তুলনা দেন সেই দুটি শব্দেই, জালীস আর নাদীম। মাআরিফুল কুরআন পাঠকের জন্য তিনটি ধাপে বুঝিয়ে দেয়: নাজওয়া মানে ফিসফিস কথা, মুনাজাত মানে গোপন আলাপ, আর নাজিয়্যু মানে অন্তরঙ্গ বন্ধু।"
+          },
+          {
+            "en": "Then at-Tabari records a different reading from Qatada, through 'Abd ar-Razzaq from Ma'mar: naja bi-sidqihi, he was saved by his truthfulness. Ibn Kathir cites the same words by the same route. Here najiyy is read in the sense of naja, to escape, and describes what Musa (AS) came away with, not the manner of the meeting. At-Tabari sets his own gloss first and leaves Qatada's without comment; Ibn Kathir lists it among the others without weighing it. The sources keep both readings, and this article settles neither.",
+            "bn": "এরপর তাবারী কাতাদার একটি ভিন্ন ব্যাখ্যা উল্লেখ করেন, আবদুর রাযযাক থেকে মা'মারের সূত্রে: নাজা বিসিদকিহি, সে তার সত্যবাদিতার কারণে রক্ষা পেয়েছিল। ইবন কাসীরও একই সূত্রে একই কথা আনেন। এ পাঠে নাজিয়্যু শব্দটি নেওয়া হয়েছে 'নাজা' অর্থে, অর্থাৎ রক্ষা পাওয়া। তখন শব্দটি সাক্ষাতের ধরন বোঝায় না, বোঝায় মূসা (আঃ) সেখান থেকে কী নিয়ে ফিরলেন। তাবারী নিজের ব্যাখ্যা আগে রাখেন, কাতাদার কথার উপর কোনো মন্তব্য করেন না। ইবন কাসীরও অন্যদের সঙ্গে এটি উল্লেখ করেন, কোনোটিকে প্রাধান্য দেন না। উৎসগুলো দুই পাঠই রেখেছে, এ লেখাও কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Nearness Gave",
+          "bn": "নৈকট্য যা দিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "What was the nearness? Al-Baghawi cites Ibn 'Abbas: its meaning is that He brought him near and spoke to him, and the same passage explains the bringing near as His making him hear His speech. Al-Qurtubi records a second account under 'it is said': We brought him near to raise his standing, until We spoke to him. The Muyassar joins the two: brought near, and so honoured with confiding speech. Each of these explains the nearness by what it gave Musa (AS), a hearing and a rank, and none of them measures it.",
+            "bn": "নৈকট্যটা কী ছিল? বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: এর অর্থ, তিনি তাকে কাছে টেনে নিলেন এবং তার সঙ্গে কথা বললেন। একই অনুচ্ছেদে কাছে টানার ব্যাখ্যা দেওয়া হয়েছে এভাবে: তাকে নিজের কালাম শোনানো। কুরতুবী 'বলা হয়' কথাটি জুড়ে দ্বিতীয় একটি ব্যাখ্যা আনেন: মর্যাদা বাড়ানোর জন্য তাকে কাছে টেনেছি, শেষে তার সঙ্গে কথা বলেছি। মুয়াসসার দুটিকে মিলিয়ে দেয়: কাছে টেনে নিয়ে একান্ত আলাপে সম্মানিত করা। প্রতিটি ব্যাখ্যাই নৈকট্যকে বোঝায় মূসা (আঃ) তা থেকে কী পেলেন সেই দিয়ে: শোনার সৌভাগ্য, আর মর্যাদা। কেউই একে মাপজোখ করেন না।"
+          },
+          {
+            "en": "That is as far as these glosses go, and a sound place for the reader to stop. The verse says he was brought near; it gives no measure of place or distance, and no account of how. The call came from the side of the mountain, and the nearness came to him as speech heard. To affirm both as befits His majesty, in the Muyassar's phrase, is to take the verse at its word without filling in what it leaves unsaid.",
+            "bn": "এ ব্যাখ্যাগুলো এর বেশি যায় না, আর পাঠকেরও এখানেই থেমে যাওয়া নিরাপদ। আয়াত বলে, তাঁকে কাছে টেনে নেওয়া হয়েছিল। কোনো জায়গা বা দূরত্বের মাপ সে দেয় না, কীভাবে ঘটেছিল তারও বিবরণ দেয় না। ডাক এসেছিল পাহাড়ের পাশ থেকে, আর নৈকট্য তাঁর কাছে এসেছিল শোনা কালাম হয়ে। মুয়াসসারের ভাষায়, আল্লাহর মহিমার উপযুক্তভাবে দুটিকেই মেনে নেওয়ার অর্থ আয়াতের কথাকে কথামতো গ্রহণ করা। আয়াত যা বলেনি, নিজের কল্পনা দিয়ে তা ভরাট না করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Relayed Without Grading",
+          "bn": "মান যাচাই ছাড়া আসা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Several early reports picture the nearness, and the commentators relay them, often with chains, but grade none. The best known is from Ibn 'Abbas, which at-Tabari carries through 'Ata' ibn as-Sa'ib from Sa'id ibn Jubayr: he was brought near until he heard the scratching of the pen. At-Tabari gives the same from Abu l-'Aliya and from Maysara, who adds 'on the Tablet'. Ibn Kathir quotes Ibn 'Abbas's report from at-Tabari, says that Mujahid, Abu l-'Aliya and others said the same, and explains that they meant the pen writing the Tawrah.",
+            "bn": "আগের যুগের কয়েকটি বর্ণনা এই নৈকট্যের একটা ছবি আঁকে। তাফসীরকারেরা সেগুলো আনেন, বেশির ভাগই সনদসহ, কিন্তু কোনোটির মান নির্ধারণ করেন না। সবচেয়ে পরিচিতটি ইবন আব্বাস (রাঃ)-এর, যা তাবারী আনেন আতা ইবনুস সায়িব থেকে, তিনি সাঈদ ইবন জুবাইর থেকে: তাঁকে এত কাছে নেওয়া হয়েছিল যে তিনি কলমের খসখস আওয়াজ শুনতে পেলেন। তাবারী একই কথা আনেন আবুল আলিয়া ও মায়সারা থেকেও। মায়সারা যোগ করেন, লাওহে লেখার আওয়াজ। ইবন কাসীর তাবারী থেকে ইবন আব্বাস (রাঃ)-এর বর্ণনাটি উদ্ধৃত করে বলেন, মুজাহিদ, আবুল আলিয়া ও অন্যরাও এমন বলেছেন। তাঁর ব্যাখ্যায়, তাঁরা বুঝিয়েছেন তাওরাত লেখার কলম।"
+          },
+          {
+            "en": "Others go further. At-Tabari has a report through Ibn Abi Najih, who says only 'I think it was from Mujahid', about veils of light and darkness between the heaven and the Throne; it ends with the request of Musa (AS) in 7:143. Ibn Kathir relays from as-Suddi that he was taken into the heaven and spoken to, and something similar from Mujahid. At-Tabari notes Shu'ba saying that Jibril took him up behind him. Al-Baghawi puts a raising above the veils under 'it is said'. Al-Qurtubi opens by placing the speaking on the eve of Friday, and names no source for it.",
+            "bn": "কিছু বর্ণনা আরও দূর যায়। তাবারী ইবন আবী নাজীহ-এর সূত্রে একটি বর্ণনা আনেন, যেখানে বর্ণনাকারী নিজেই শুধু বলেন, 'আমার ধারণা এটা মুজাহিদ থেকে'। এর বিষয় আসমান ও আরশের মাঝে আলো আর অন্ধকারের পর্দা। বর্ণনাটি শেষ হয় ৭:১৪৩ আয়াতে মূসা (আঃ)-এর সেই আবেদনে। ইবন কাসীর সুদ্দী থেকে আনেন, তাঁকে আসমানে নিয়ে গিয়ে কথা বলা হয়েছিল, আর মুজাহিদ থেকেও কাছাকাছি কথা। তাবারী উল্লেখ করেন, শু'বা বলেছেন জিবরীল (আঃ) তাঁকে নিজের পেছনে বসিয়ে নিয়ে গিয়েছিলেন। বাগাভী পর্দাগুলোর উপরে তোলার কথা আনেন 'বলা হয়' দিয়ে। কুরতুবী শুরুতেই বলেন, কথা হয়েছিল জুমার রাতে, কিন্তু এর কোনো সূত্র জানান না।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from Ibn Abi Hatim, a report from 'Amr ibn Ma'dikarib about words addressed to Musa (AS) at that moment. It is not a saying of the Prophet ﷺ, and no grading is given for it. None of these reports is raised to the Prophet ﷺ, and none of the fetched commentaries attaches a sound hadith to this verse. Some of the reports place the nearness in the heaven, while Ibn Kathir, al-Qurtubi and al-Baghawi place the call at the mountain. They are set down here as what was relayed, and nothing in this article rests on them.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিম থেকে আমর ইবন মা'দীকারিবের একটি বর্ণনাও আনেন। এর বিষয়, ওই মুহূর্তে মূসা (আঃ)-কে বলা কিছু কথা। এটি নবী ﷺ-এর বাণী নয়, আর এর কোনো মান নির্ধারণও করা হয়নি। এসব বর্ণনার একটিও নবী ﷺ পর্যন্ত পৌঁছায় না। সংগৃহীত কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীসও যুক্ত করেনি। কিছু বর্ণনা নৈকট্যকে রাখে আসমানে, অথচ ইবন কাসীর, কুরতুবী ও বাগাভী ডাকের জায়গা বলেন পাহাড়। এগুলো এখানে রাখা হল শুধু বর্ণিত কথা হিসেবে। এ লেখার কোনো সিদ্ধান্ত এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When His Words Are Recited",
+          "bn": "যখন তাঁর কালাম পড়া হয়"
+        },
+        "p": [
+          {
+            "en": "Musa (AS) went towards the fire for his family's sake, hoping for a brand or some news, as 28:29 tells. What met him there was a call from his Lord, and then nearness. In 7:144 the gift is named, his being chosen with messages and words, and the instruction that follows it is plain: so take what I have given you and be among the grateful. What is asked of the one spoken to is to hold fast to the gift, and to be grateful.",
+            "bn": "মূসা (আঃ) আগুনের দিকে গিয়েছিলেন পরিবারের জন্য, একটা জ্বলন্ত কাঠ বা কোনো খবর পাওয়ার আশায়, যেমনটি ২৮:২৯ আয়াতে আছে। সেখানে তাঁর সামনে এল তাঁর রবের ডাক, তারপর নৈকট্য। ৭:১৪৪ আয়াতে এই দানের নাম বলা হয়েছে: রিসালাত ও কালাম দিয়ে তাঁকে বেছে নেওয়া। তার পরের নির্দেশটিও স্পষ্ট: যা তোমাকে দিয়েছি তা গ্রহণ কর, আর শোকরগুজারদের অন্তর্ভুক্ত হও। যার সঙ্গে কথা বলা হল, তার কাছে চাওয়া হচ্ছে দুটি জিনিস। যা পেয়েছে তা শক্ত করে ধরে রাখা, আর তার জন্য শোকর আদায় করা।"
+          },
+          {
+            "en": "The reader is not Musa (AS), and no one now is called as he was. Yet what Allah spoke has reached the reader in another form. The Qur'an, in 9:6, calls what is recited to a polytheist who seeks protection the words of Allah. When it is recited, it can be heard as address and not merely as sound. And the reader has a quiet speech of his own to offer: the low-voiced supplication between a servant and his Lord, which no one else needs to hear.",
+            "bn": "পাঠক মূসা (আঃ) নন, আর এখন কাউকে তাঁর মতো করে ডাকা হয় না। তবু আল্লাহ যা বলেছেন, তা পাঠকের কাছে পৌঁছেছে অন্য রূপে। ৯:৬ আয়াতে কুরআন নিজেই বলে, আশ্রয়প্রার্থী মুশরিককে যা শোনানো হবে তা আল্লাহর কালাম। কাজেই কুরআন তিলাওয়াত হলে তা কেবল আওয়াজ হিসেবে নয়, নিজের প্রতি সম্বোধন হিসেবেও শোনা যায়। আর পাঠকের নিজেরও একান্ত কিছু বলার আছে: বান্দা ও তার রবের মাঝে নিচু স্বরের দোয়া, যা আর কারও শোনার দরকার নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "19:53": {
     "sections": [
       {

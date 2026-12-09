@@ -47913,6 +47913,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh what is said by its truth, not by the wealth or polish of those who say it, and never take your own comfort as proof that you are right.",
     "lessonBn": "কথার বিচার করুন তার সত্যতা দিয়ে, যারা বলছে তাদের সম্পদ বা চাকচিক্য দিয়ে নয়। আর নিজের আরাম-আয়েশকে কখনো আপনার ঠিক থাকার প্রমাণ ভাববেন না।"
+  },
+  "19:52": {
+    "reflectionEn": "He was travelling with his family, hoping for a burning brand or some news from a fire he had glimpsed. At the side of the mountain he was called, and then brought near and spoken to in confidence. Seven words hold the whole meeting. They say nothing about how it happened; they say only that it was his Lord who called and his Lord who drew him close. I am not Musa (AS), and no meeting like his is promised to me. Yet the speech of that same Lord has reached me as a Book I can recite and hear. When it is read aloud near me, do I hear it as address, or only as sound? And what am I out searching for, while a nearer good waits?",
+    "reflectionBn": "পরিবার নিয়ে পথ চলছিলেন তিনি। দূরে একটা আগুন চোখে পড়েছিল। আশা ছিল, সেখান থেকে একটা জ্বলন্ত কাঠ বা কোনো খবর নিয়ে আসবেন। পাহাড়ের পাশে পৌঁছাতেই তাঁকে ডাকা হল, তারপর কাছে টেনে নিয়ে একান্তে কথা বলা হল। গোটা সাক্ষাৎটা ধরা আছে সাতটি শব্দে। কীভাবে ঘটেছিল, সে কথা শব্দগুলো বলে না। শুধু বলে, ডেকেছিলেন তাঁর রব, কাছে টেনেছিলেনও তাঁর রব। আমি মূসা (আঃ) নই, তাঁর মতো সাক্ষাতের কোনো প্রতিশ্রুতিও আমাকে দেওয়া হয়নি। তবু সেই একই রবের কালাম আমার কাছে পৌঁছেছে এক কিতাব হয়ে, যা আমি পড়তে পারি, শুনতে পারি। আমার কাছে যখন তা তিলাওয়াত হয়, আমি কি তাকে আমার প্রতি সম্বোধন হিসেবে শুনি, নাকি কেবল একটা আওয়াজ হিসেবে? আর আমি নিজে কীসের খোঁজে বেরিয়েছি, অথচ এর চেয়ে কাছের কল্যাণ অপেক্ষা করছে?",
+    "pointsEn": [
+      "When the Qur'an is recited near me, what in my manner shows that I take it as my Lord's speech?",
+      "Musa (AS) went out to fetch warmth for his family and was met by something far greater. Which ordinary errand of mine could I begin with Allah in mind?",
+      "Do I guard my quiet, private supplication as carefully as I guard my public duties?",
+      "Where does my curiosity about how unseen things happen crowd out what the verse actually asks of me?",
+      "Nearness here was given, not seized. Do I ask Allah for it humbly, or behave as if I am owed it?"
+    ],
+    "pointsBn": [
+      "আমার কাছে কুরআন তিলাওয়াত হলে আমার আচরণের কোন জিনিসটা প্রমাণ করে যে আমি একে আমার রবের কালাম বলে মানি?",
+      "মূসা (আঃ) বেরিয়েছিলেন পরিবারের জন্য একটু উষ্ণতা আনতে, পেলেন তার চেয়ে ঢের বড় কিছু। আমার রোজকার কোন কাজটা আমি আল্লাহকে মনে রেখে শুরু করতে পারি?",
+      "প্রকাশ্য দায়িত্বগুলো আমি যত যত্নে পালন করি, নিভৃতে রবের কাছে চুপিচুপি দোয়ার অভ্যাসটাকেও কি তত যত্নে আগলে রাখি?",
+      "অদৃশ্য বিষয় কীভাবে ঘটে, সেই কৌতূহল কোথায় আমার মনোযোগ কেড়ে নেয় আয়াতটি আসলে যা চায় তার থেকে?",
+      "এখানে নৈকট্য দেওয়া হয়েছিল, কেড়ে নেওয়া হয়নি। আমি কি বিনয়ের সঙ্গে আল্লাহর কাছে তা চাই, নাকি এমন ভাব করি যেন এটা আমার পাওনা?"
+    ],
+    "lessonEn": "Musa (AS) sought a brand from a fire and was called and drawn near by his Lord. Hear His recited words as speech addressed to you, and ask Him for nearness.",
+    "lessonBn": "মূসা (আঃ) আগুন থেকে একটা জ্বলন্ত কাঠ আনতে গিয়েছিলেন, আর তাঁর রব তাঁকে ডেকে কাছে টেনে নিলেন। তাঁর তিলাওয়াত করা কালাম নিজের প্রতি সম্বোধন হিসেবে শুনুন, আর তাঁর কাছে নৈকট্য চেয়ে নিন।"
   }
 };
 
