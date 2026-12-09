@@ -47673,6 +47673,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep company with those who call on Allah for His sake alone, however little the world thinks of them, and do not trade them for people whose only shine is worldly.",
     "lessonBn": "যারা শুধু আল্লাহর সন্তুষ্টির জন্য তাঁকে ডাকে, দুনিয়া তাদের যত তুচ্ছই ভাবুক, তাদের সঙ্গে থাকুন। যাদের ঝলক শুধু দুনিয়ার, তাদের জন্য এদের ছেড়ে দেবেন না।"
+  },
+  "18:89": {
+    "reflectionEn": "Three words: then he followed a way. Behind him lies the setting of the sun, a people met and a policy spoken aloud. Ahead lies the rising of the sun, not yet reached. Between the two runs a road across the earth, and the Qur'an gives it no scenery at all. He does not settle where his last task ended. He takes up the means he was given and sets out again, and the travelling itself goes untold. Much of a life is like that road: the long stretch between the moments anyone remembers. When one task is finished, do I rest in it, or turn to the next? And on the untold stretches, am I still following the way, or only waiting to arrive?",
+    "reflectionBn": "তিনটি শব্দ: তারপর সে আরেক পথ ধরল। পেছনে পড়ে আছে সূর্যাস্তের দেশ, সেখানকার এক জাতি, আর মুখে ঘোষণা করা এক নীতি। সামনে সূর্যোদয়ের দেশ, এখনো সেখানে পৌঁছানো হয়নি। মাঝখানে পৃথিবীজোড়া পথ, অথচ কুরআন সে পথের কোনো দৃশ্যই আঁকেনি। আগের কাজ যেখানে শেষ, সেখানেই তিনি থেমে বসে থাকেননি। যে উপায় তাঁকে দেওয়া হয়েছিল, তা হাতে নিয়ে আবার রওনা হয়েছেন। আর পথচলার গল্পটা রয়ে গেছে না-বলা। জীবনের অনেকটাই এমন পথ, মানুষের মনে রাখার মতো দুই মুহূর্তের মাঝখানের লম্বা পথ। একটা কাজ শেষ হলে আমি কি তাতেই আরাম করে বসে পড়ি, নাকি পরের কাজের দিকে ফিরি? আর যে পথের কথা কেউ বলবে না, সেখানে কি আমি সত্যিই পথ ধরে চলছি, নাকি শুধু পৌঁছানোর অপেক্ষায় দিন গুনছি?",
+    "pointsEn": [
+      "What did I finish recently and then settle into, when it was really the start of the next stage?",
+      "Which of my abilities and resources do I treat as my own achievement, rather than as a means I was given to use?",
+      "On the long, unremarkable stretches of my work and worship, do I keep the same care I show at the moments others notice?",
+      "Where do I want the arrival without the travelling that leads to it?",
+      "When I move from one place or role to the next, do I carry the same standards with me, or leave them behind with the last task?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন কাজ শেষ করে আমি তাতেই থিতু হয়ে গেছি, অথচ আসলে সেটা ছিল পরের ধাপের শুরু?",
+      "আমার কোন যোগ্যতা আর কোন সামর্থ্যকে আমি নিজের অর্জন ভাবি, কাজে লাগানোর জন্য দেওয়া উপায় হিসেবে দেখি না?",
+      "কাজ আর ইবাদতের লম্বা, সাদামাটা পথটুকুতেও কি আমি ততটাই যত্ন রাখি, যতটা রাখি মানুষ যখন খেয়াল করে?",
+      "কোথায় আমি পৌঁছাতে চাই, অথচ সেখানে যাওয়ার পথটুকু হাঁটতে চাই না?",
+      "এক জায়গা বা এক দায়িত্ব থেকে আরেকটায় গেলে আমি কি নিজের মানদণ্ড সঙ্গে নিয়ে যাই, নাকি আগের কাজের সঙ্গেই ফেলে আসি?"
+    ],
+    "lessonEn": "When one task is done, take up the next with the means Allah gave you; the untold road between milestones is part of the work, not a gap in it.",
+    "lessonBn": "একটা কাজ শেষ হলে আল্লাহর দেওয়া উপায় হাতে নিয়ে পরের কাজ ধরুন। দুই মাইলফলকের মাঝের না-বলা পথটাও কাজেরই অংশ, ফাঁকা সময় নয়।"
   }
 };
 

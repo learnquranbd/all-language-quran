@@ -6787,6 +6787,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Between Two Horizons",
+          "bn": "দুই দিগন্তের মাঝে তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Thumma atba'a sababa: then he followed a way. Three Arabic words, and inside them a journey across the whole earth. The verse stands between two episodes. Behind it, at the setting of the sun, Dhul-Qarnayn found a people, was told he might punish them or do good among them, and declared how he would treat the wrongdoer and the believer (18:86 to 18:88). Ahead of it, at the rising of the sun, he finds a people for whom Allah had made no shelter from it (18:90).",
+            "bn": "সুম্মা আতবাআ সাবাবা: তারপর সে আরেক পথ ধরল। আরবিতে তিনটি শব্দ, অথচ এর ভেতরে পৃথিবীর এক প্রান্ত থেকে আরেক প্রান্তের সফর। আয়াতটি দাঁড়িয়ে আছে দুই পর্বের মাঝখানে। পেছনে সূর্যাস্তের স্থান। সেখানে যুলকারনাইন এক জাতির দেখা পেয়েছিলেন, তাঁকে বলা হয়েছিল চাইলে তাদের শাস্তি দিতে পারেন, চাইলে তাদের সঙ্গে সদয় আচরণ করতে পারেন। তিনি ঘোষণা করেছিলেন যালিম আর মুমিনের সঙ্গে কী আচরণ করবেন (১৮:৮৬ থেকে ১৮:৮৮)। সামনে সূর্যোদয়ের স্থান। সেখানে তিনি এমন এক জাতিকে পান, আল্লাহ যাদের জন্য রোদ থেকে কোনো আড়াল রাখেননি (১৮:৯০)।"
+          },
+          {
+            "en": "The verse itself names no road, no distance, no direction and no length of time. Everything it reports lies in the verb and its object: he followed, and what he followed was a sabab, a way or a means. Where he went, the next verse says. How long it took, what he crossed and whom he met on the road, the Qur'an does not say. The verse leaves it open, and a reader does well to notice how much it leaves.",
+            "bn": "আয়াত নিজে কোনো রাস্তার নাম বলে না। দূরত্ব বলে না, দিক বলে না, কত দিন লেগেছিল তাও বলে না। যা কিছু জানায়, সবই আছে ক্রিয়া আর তার কর্মে: সে অনুসরণ করল, আর যা অনুসরণ করল তা এক সাবাব, অর্থাৎ পথ বা উপায়। কোথায় গেলেন, তা বলে পরের আয়াত। কত সময় লাগল, কী কী পার হলেন, পথে কাদের সঙ্গে দেখা হলো, কুরআন তা বলেনি। আয়াত কিন্তু ব্যাপারটা খোলা রেখেছে। কতখানি সে বলেনি, পাঠকের সেটা খেয়াল করাই ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Phrase Said Three Times",
+          "bn": "এক বাক্য, তিনবার"
+        },
+        "p": [
+          {
+            "en": "The phrase is not new here. Two words opened the first journey: fa-atba'a sababa, so he followed a way (18:85). This verse repeats it with then in place of so: thumma atba'a sababa. And the same three words, letter for letter, open the third journey, toward the place between the two barriers (18:92). Each time the phrase is followed by until, when he reached, and then by what he found there (18:86, 18:90, 18:93). The account of Dhul-Qarnayn's travels is built on this frame.",
+            "bn": "বাক্যটা এখানে নতুন নয়। প্রথম সফর শুরু হয়েছিল দুই শব্দে: ফাআতবাআ সাবাবা, অতঃপর সে এক পথ ধরল (১৮:৮৫)। এ আয়াত একই কথা আবার বলে, শুধু ফা-এর জায়গায় সুম্মা, অর্থাৎ তারপর: সুম্মা আতবাআ সাবাবা। তৃতীয় সফরও, দুই প্রাচীরের মাঝখানের দিকে যেটি, শুরু হয় হুবহু এই তিনটি শব্দে (১৮:৯২)। প্রতিবারই এর পরে আসে, শেষে যখন সে পৌঁছল, তারপর সেখানে সে কী পেল (১৮:৮৬, ১৮:৯০, ১৮:৯৩)। যুলকারনাইনের সফরের পুরো বর্ণনাই এই কাঠামোর উপর দাঁড়িয়ে।"
+          },
+          {
+            "en": "No commentary fetched for this verse remarks on the change from so to then; the wording simply sets a second journey after a first. The object of the verb reaches further back. Sabab is the word of 18:84: wa ataynahu min kulli shay'in sababa, and We gave him of everything a means. What was given there in general is followed here road by road. How sabab is read in that gift, and the verb's first use in 18:85, belong to those verses. Al-Qurtubi, reaching this verse, simply points back.",
+            "bn": "ফা থেকে সুম্মায় এই বদল নিয়ে এ আয়াতের জন্য আনা কোনো তাফসীর কিছু বলেনি। শব্দের গঠন শুধু প্রথম সফরের পরে দ্বিতীয় সফরটাকে বসিয়ে দেয়। ক্রিয়ার কর্মটি আরও পেছনে ফিরে যায়। সাবাব শব্দটি ১৮:৮৪ আয়াতের: ওয়া আতাইনাহু মিন কুল্লি শাইয়িন সাবাবা, আর আমি তাকে সব বিষয়ের উপায় দিয়েছিলাম। সেখানে যা দেওয়া হয়েছিল সাধারণভাবে, এখানে তা অনুসরণ করা হচ্ছে এক এক পথ ধরে। সেই দানে সাবাব বলতে কী বোঝায়, আর ১৮:৮৫ আয়াতে ক্রিয়াটির প্রথম ব্যবহার, সে আলোচনা ওই আয়াতগুলোর। কুরতুবী এ আয়াতে এসে শুধু পেছনের দিকে ইশারা করেন।"
+          },
+          {
+            "en": "Its meaning, al-Qurtubi writes, has already been given: atba'a and ittaba'a mean the same, that is, he took a road and stations, salaka tariqan wa manazil. For him the whole verse is settled by the earlier one, and he adds nothing new here. The phrase means here exactly what it meant the first time; only the road is different.",
+            "bn": "কুরতুবী লেখেন, এর অর্থ আগেই বলা হয়েছে: আতবাআ আর ইত্তাবাআ একই অর্থের, মানে সে একটি পথ আর কয়েকটি মনযিল ধরে চলল, সালাকা তারীকান ওয়া মানাযিল। তাঁর মতে পুরো আয়াতের ব্যাখ্যা আগের আয়াতেই মিটে গেছে, এখানে তিনি নতুন কিছু যোগ করেন না। প্রথমবার বাক্যটার যে মানে ছিল, এখানেও ঠিক সেটাই। বদলেছে শুধু রাস্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Roads, Stations and Landmarks",
+          "bn": "পথ, মনযিল আর নিশানা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the plainest gloss. Allah is saying, he writes, that Dhul-Qarnayn then travelled and took roads and stations: sara wa salaka turuqan wa manazil. The single word sababan becomes, in his paraphrase, two plurals, the roads one walks and the stopping places along them. Al-Baghawi gives the same paraphrase almost word for word: salaka turuqan wa manazil.",
+            "bn": "সবচেয়ে সরল ব্যাখ্যা দেন তাবারী। তিনি লেখেন, আল্লাহ বলছেন: তারপর যুলকারনাইন চললেন, নানা পথ আর নানা মনযিল ধরে এগোলেন, সারা ওয়া সালাকা তুরুকান ওয়া মানাযিল। এক বচনের সাবাবান শব্দটি তাঁর ব্যাখ্যায় হয়ে যায় দুটি বহুবচন: যে পথে হাঁটা হয়, আর পথের ধারে যেখানে যেখানে থামা হয়। বাগাভী প্রায় হুবহু একই ব্যাখ্যা দেন: সালাকা তুরুকান ওয়া মানাযিল।"
+          },
+          {
+            "en": "At-Tabari then supports his reading with two reports, each through its own chain. From Ibn 'Abbas: then he followed a sabab means a station, manzilan, in the singular. From Qatada: the stations of the earth and its landmarks, manazil al-ard wa ma'alimuha. Ibn 'Abbas names the stopping place; Qatada adds the landmarks a traveller steers by. Neither gloss quarrels with the other, and at-Tabari sets them side by side as two witnesses to the meaning he has just given.",
+            "bn": "এরপর তাবারী নিজের ব্যাখ্যার পক্ষে দুটি বর্ণনা আনেন, প্রতিটি আলাদা সনদে। ইবন আব্বাস (রাঃ) থেকে: তারপর সে এক সাবাব ধরল, মানে এক মনযিল, মানযিলান, এক বচনে। কাতাদা থেকে: পৃথিবীর মনযিলগুলো আর তার নিশানাগুলো, মানাযিলুল আরদি ওয়া মাআলিমুহা। ইবন আব্বাস (রাঃ) থামার জায়গার নাম বলেন। কাতাদা তার সঙ্গে যোগ করেন সেই চিহ্নগুলো, যা দেখে পথিক পথ চেনে। দুই ব্যাখ্যায় কোনো বিরোধ নেই। তাবারী দুটিকে পাশাপাশি রাখেন, তাঁর নিজের দেওয়া অর্থের দুই সাক্ষী হিসেবে।"
+          },
+          {
+            "en": "So three of the commentaries fetched for this verse, at-Tabari, al-Baghawi and al-Qurtubi, read its sabab as the way itself: the ground under the traveller's feet, divided into the stages of a march. A man who had already reached the setting of the sun did not stay there. He took the road again, and the road had its stations, station after station, until the next verse brings him to the rising of the sun.",
+            "bn": "তাহলে এ আয়াতের জন্য আনা তিনটি তাফসীর, তাবারী, বাগাভী আর কুরতুবী, এখানে সাবাব বলতে পথটাকেই বোঝেন। মানে পথিকের পায়ের নিচের মাটি, যা অভিযানের নানা পর্যায়ে ভাগ করা। যে মানুষ সূর্যাস্তের স্থানে পৌঁছে গিয়েছিলেন, তিনি সেখানে থেকে যাননি। আবার পথ ধরেছেন। সে পথে একের পর এক মনযিল ছিল, যতক্ষণ না পরের আয়াত তাঁকে সূর্যোদয়ের স্থানে পৌঁছে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Means Already in Hand",
+          "bn": "হাতে আগে থেকেই উপায়"
+        },
+        "p": [
+          {
+            "en": "Two other commentaries read the same word from the other end. As-Sa'di explains that Dhul-Qarnayn set out mutabbi'an lil-asbab allati a'tahu Allah, following the means that Allah had given him. Al-Muyassar says almost the same: he went back toward the east, following the means that Allah had given him. Here sabab is not first the road but the equipment for it, the gift of 18:84 put to use. The verb follow takes on a second sense: not only walking a path, but acting on what one has been handed.",
+            "bn": "অন্য দুটি তাফসীর একই শব্দকে পড়ে উল্টো দিক থেকে। সা'দী ব্যাখ্যা করেন, যুলকারনাইন রওনা হলেন মুতাব্বিআন লিল আসবাবিল্লাতী আতাহুল্লাহ, আল্লাহ তাঁকে যে উপায়গুলো দিয়েছিলেন সেগুলো অনুসরণ করে। মুয়াসসারও প্রায় একই কথা বলে: আল্লাহর দেওয়া উপায় অনুসরণ করে তিনি পূর্ব দিকে ফিরে গেলেন। এখানে সাবাব আগে পথ নয়, পথ চলার সরঞ্জাম, ১৮:৮৪ আয়াতের সেই দান যা এখন কাজে লাগছে। অনুসরণ করা কথাটার তখন আরেকটা মানে দাঁড়ায়। শুধু পথে হাঁটা নয়, হাতে যা তুলে দেওয়া হয়েছে তা কাজে লাগানো।"
+          },
+          {
+            "en": "These are not rival readings, and nothing in the fetched texts sets them against each other. A road is of no use without the means to travel it, and means lie idle until someone takes a road with them. At-Tabari and al-Baghawi look at the ground; as-Sa'di and al-Muyassar look at the hand. Both pictures keep the order the Qur'an set in 18:84 and 18:85: Allah gives first, and the one who receives then follows, one stage at a time.",
+            "bn": "এ দুটি পরস্পরবিরোধী পাঠ নয়। আনা তাফসীরগুলোর কোথাও এদের একটিকে অন্যটির বিপক্ষে দাঁড় করানো হয়নি। চলার উপায় না থাকলে রাস্তা কোনো কাজে আসে না। আবার কেউ সেগুলো নিয়ে রাস্তায় না নামলে উপায়ও পড়ে থাকে অকেজো। তাবারী আর বাগাভীর চোখ মাটির দিকে, সা'দী আর মুয়াসসারের চোখ হাতের দিকে। দুই ছবিতেই সেই ক্রম ঠিক থাকে, যা কুরআন ১৮:৮৪ ও ১৮:৮৫ আয়াতে বেঁধে দিয়েছে: আল্লাহ আগে দেন, তারপর যে পায় সে অনুসরণ করে, এক এক ধাপ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wheeling Back Toward the Dawn",
+          "bn": "ভোরের দিকে মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "The verse names no direction, and the commentaries supply it from the verse that follows. Ibn Kathir paraphrases: he took a road and travelled from the setting of the sun to its rising, min maghrib ash-shams ila matli'iha. Al-Muyassar writes raja'a, he returned, toward the east. As-Sa'di gives the fullest picture: when he had reached the setting of the sun, karra raji'an, he turned back, heading for its rising.",
+            "bn": "আয়াত কোনো দিকের নাম বলে না, তাফসীরকারেরা দিকটা নেন পরের আয়াত থেকে। ইবন কাসীরের ভাষ্য: সে একটি পথ ধরল আর সূর্যাস্তের স্থান থেকে সূর্যোদয়ের স্থানের দিকে চলল, মিন মাগরিবিশ শামসি ইলা মাতলিইহা। মুয়াসসার লেখে রাজাআ, অর্থাৎ তিনি পূর্ব দিকে ফিরে গেলেন। সবচেয়ে পূর্ণ ছবিটা দেন সা'দী: সূর্যাস্তের স্থানে পৌঁছানোর পর কাররা রাজিআন, তিনি ঘুরে ফিরলেন, রওনা দিলেন সূর্যোদয়ের দিকে।"
+          },
+          {
+            "en": "As-Sa'di's two words both carry return: he turned back, returning. The place the earlier verses call the setting of the sun was not the end of the story; this verse begins with then. In the commentators' paraphrase the furthest point he reached becomes a point to turn from. Where on a map these two places lay, the verse does not say, and nothing here depends on knowing.",
+            "bn": "সা'দীর দুটি শব্দেই ফিরে আসার ভাব: তিনি ঘুরে দাঁড়ালেন, ফিরে চললেন। আগের আয়াতগুলো যে জায়গাকে সূর্যাস্তের স্থান বলেছে, কাহিনি সেখানে শেষ হয়নি, এ আয়াত শুরু হয় তারপর দিয়ে। তাফসীরকারদের ভাষ্যে সবচেয়ে দূরের যে বিন্দুতে তিনি পৌঁছেছিলেন, সেটাই হয়ে যায় ঘুরে দাঁড়ানোর জায়গা। মানচিত্রে এই দুই স্থান কোথায় ছিল, আয়াত তা বলে না। আর এখানকার কোনো কথাই সেটা জানার উপর নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Kathir's Picture of the Road",
+          "bn": "পথের ছবি, ইবন কাসীরের চোখে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not stop at the road. In his Arabic commentary on this verse he describes what happened along it. Every time Dhul-Qarnayn passed a nation, he overcame and subdued them and called them to Allah, Mighty and Majestic. If they obeyed him, well; if not, he humbled them, arghama anafahum, rubbing their noses in the dust, and took their wealth and goods as lawful. And from every nation he took into service what his armies could use to fight the region that bordered them, al-iqlim al-mutakhim lahum.",
+            "bn": "ইবন কাসীর পথের কথায় থেমে থাকেন না। এ আয়াতের আরবি তাফসীরে তিনি পথে কী ঘটেছিল তার বিবরণ দেন। যুলকারনাইন যখনই কোনো জাতির পাশ দিয়ে যেতেন, তাদের পরাস্ত করে বশে আনতেন আর মহিমাময় আল্লাহর দিকে ডাকতেন। তারা আনুগত্য করলে ভালো। না করলে তিনি তাদের অপদস্থ করতেন, আরগামা আনাফাহুম, তাদের নাক ধুলোয় ঘষে দিতেন, আর তাদের ধনসম্পদ ও মালপত্র নিজের জন্য বৈধ করে নিতেন। প্রত্যেক জাতি থেকে তিনি এমন সাহায্য কাজে লাগাতেন, যা দিয়ে তাঁর বাহিনী তাদের সীমানা-লাগোয়া অঞ্চলের সঙ্গে লড়তে পারে, আল-ইকলীমুল মুতাখিমু লাহুম।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir gives the same picture in fewer words: every time he passed a nation he subjugated the people and called them to Allah; if they obeyed, all well and good, otherwise he would humiliate them and take their wealth and possessions, and from every nation he took what his armies needed to fight the next. The Arabic says the bordering region, the English the next nation. Either way, in Ibn Kathir's account each people he passed was made to supply the march that followed.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে একই ছবি, কম কথায়। প্রত্যেক জাতির পাশ দিয়ে যাওয়ার সময় তিনি লোকদের বশ করতেন আর আল্লাহর দিকে ডাকতেন। মানলে ভালো, না মানলে তাদের অপমানিত করে ধনসম্পদ নিয়ে নিতেন। আর প্রত্যেক জাতি থেকে নিতেন পরের জাতির সঙ্গে লড়তে বাহিনীর যা দরকার। আরবিতে আছে সীমানা-লাগোয়া অঞ্চল, ইংরেজিতে পরের জাতি। যেভাবেই বলা হোক, ইবন কাসীরের বিবরণে যে জাতির পাশ দিয়েই তিনি গেছেন, পরের অভিযানের রসদ জোগাতে হয়েছে তাদেরই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reaches a related conclusion by another route. Citing Ibn 'Atiyya through al-Bahr al-Muhit, it says the people in the east were also disbelievers, and that Dhul-Qarnayn dealt with them as he had dealt with the people in the west. The Qur'an did not tell it again, Ma'arif explains, because it could be worked out by analogy with the earlier event. That is their inference, and it is given here as theirs.",
+            "bn": "মাআরিফুল কুরআন অন্য পথে কাছাকাছি এক সিদ্ধান্তে পৌঁছায়। আল-বাহরুল মুহীতের সূত্রে ইবন আতিয়্যার কথা এনে বলে, পূর্বের লোকেরাও কাফির ছিল, আর পশ্চিমের জাতির সঙ্গে যুলকারনাইন যেমন আচরণ করেছিলেন, এদের সঙ্গেও তেমনই করেছিলেন। মাআরিফের ব্যাখ্যা, কুরআন কথাটা আবার বলেনি, কারণ আগের ঘটনার সঙ্গে মিলিয়ে তা বুঝে নেওয়া যায়। এটা তাঁদের অনুমান, আর এখানে তাঁদের কথা হিসেবেই আনা হলো।"
+          },
+          {
+            "en": "The Qur'an itself says none of this. The verse says he followed a way, and the next says what he found at the rising of the sun. Conquest along the road, goods taken, the summons to Allah, the treatment of the eastern people: these are the commentators' accounts, Ibn Kathir's description and Ibn 'Atiyya's inference, and they are reported here only as theirs. The verse is silent about all of them.",
+            "bn": "কুরআন নিজে এর কোনোটাই বলেনি। এ আয়াত বলে, সে এক পথ ধরল। পরের আয়াত বলে, সূর্যোদয়ের স্থানে সে কী পেল। পথে বিজয়, সম্পদ নিয়ে নেওয়া, আল্লাহর দিকে দাওয়াত, পূর্বের জাতির সঙ্গে আচরণ, এসব তাফসীরকারদের বিবরণ। কোনোটা ইবন কাসীরের বর্ণনা, কোনোটা ইবন আতিয়্যার অনুমান, আর এখানে সেগুলো আনা হয়েছে কেবল তাঁদের কথা হিসেবে। আয়াত এ সবের ব্যাপারে নীরব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Ruler, One Distant Age",
+          "bn": "এক শাসক, বহু দূরের এক কাল"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Ibn Kathir's description is his account of one ruler in one distant age, and it should be read as nothing more. It is not a model for any present-day government, army or movement, and it licenses nothing against any living person or community. No nation or region of today may be read into the peoples he passed, as the commentators describe them, and no judgement of anyone alive may be drawn from them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। ইবন কাসীরের বিবরণ বহু দূরের এক কালের একজন শাসককে নিয়ে তাঁর ভাষ্য, এর বেশি কিছু নয়। আজকের কোনো সরকার, বাহিনী বা আন্দোলনের জন্য এটা কোনো আদর্শ নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ থেকে মেলে না। তাফসীরকারদের বর্ণনায় তিনি যে জাতিগুলোর পাশ দিয়ে গেছেন, তাদের মধ্যে আজকের কোনো জাতি বা অঞ্চলকে খোঁজা যাবে না, আর তাদের থেকে কোনো জীবিত মানুষের ব্যাপারে রায় টানা যাবে না।"
+          },
+          {
+            "en": "The text that binds, the verse, says only that he followed a way, and the verses around it measure his power against a standard above it. In the west, the policy he announced was punishment for whoever wronged and ease for whoever believed and did good (18:87, 18:88). At the pass between the barriers, offered payment, he answered that what his Lord had established him in was better (18:95). Whatever the reports add about the road, the Qur'an's own portrait is of power held under his Lord.",
+            "bn": "যে কথা মানতে আমরা বাধ্য, তা আয়াতের কথা। আয়াত শুধু বলে, সে এক পথ ধরল। আর আশপাশের আয়াতগুলো তাঁর ক্ষমতাকে মাপে তার চেয়ে উঁচু এক মানদণ্ডে। পশ্চিমে তিনি নীতি ঘোষণা করেছিলেন: যে যুলম করবে তার শাস্তি, আর যে ঈমান এনে সৎকাজ করবে তার সঙ্গে সহজ ব্যবহার (১৮:৮৭, ১৮:৮৮)। দুই প্রাচীরের মাঝখানে যখন তাঁকে কর দিতে চাওয়া হলো, তিনি বললেন, আমার রব আমাকে যা দিয়েছেন তা-ই উত্তম (১৮:৯৫)। পথ নিয়ে বর্ণনাগুলো যা-ই যোগ করুক, কুরআনের নিজের আঁকা ছবিতে তাঁর ক্ষমতা রবের অধীনে ধরা।"
+          },
+          {
+            "en": "Nor do the commentaries fetched for this verse attach any hadith to it. None of them brings a narration from the Prophet ﷺ on these three words, and none is supplied here from elsewhere. What the verse means is carried by its own wording, by its parallel phrases at 18:85 and 18:92, and by the glosses of the commentators named above, which agree far more than they differ.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলো এর সঙ্গে কোনো হাদীসও জুড়ে দেয়নি। এই তিনটি শব্দ নিয়ে নবী ﷺ থেকে কোনো বর্ণনা তাঁদের কেউ আনেননি, আর অন্য কোথাও থেকে এনে এখানে বসানোও হয়নি। আয়াতের অর্থ বহন করে তার নিজের শব্দ, ১৮:৮৫ ও ১৮:৯২ আয়াতে তার জোড়া বাক্য, আর উপরে যাঁদের নাম এসেছে সেই তাফসীরকারদের ব্যাখ্যা। সে ব্যাখ্যাগুলোর মধ্যে অমিলের চেয়ে মিলই অনেক বেশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking Up the Next Road",
+          "bn": "পরের পথ হাতে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Read slowly, the verse is about what comes after something has been done well. Dhul-Qarnayn had reached what the account calls the setting of the sun, had been given a choice and had answered it with a policy of justice. A story could have ended there. This one says then, and he sets out again. As-Sa'di's paraphrase, he turned back heading for its rising, carries no pause between the two. Finishing one task was the start of the next, and the means he had been given were still in his hand.",
+            "bn": "ধীরে পড়লে বোঝা যায়, আয়াতটি বলছে একটা কাজ ভালোভাবে শেষ হওয়ার পরের কথা। কাহিনির ভাষায় যুলকারনাইন সূর্যাস্তের স্থানে পৌঁছেছিলেন, তাঁকে বাছাইয়ের সুযোগ দেওয়া হয়েছিল, আর তিনি জবাব দিয়েছিলেন ইনসাফের নীতি দিয়ে। গল্প সেখানেই শেষ হতে পারত। কিন্তু এ গল্প বলে, তারপর। আর তিনি আবার রওনা হন। সা'দীর ভাষ্য, তিনি ঘুরে সূর্যোদয়ের দিকে রওনা দিলেন, এই দুইয়ের মাঝে কোনো বিরতি রাখে না। একটা কাজ শেষ হওয়াই ছিল পরের কাজের শুরু। আর যে উপায় তাঁকে দেওয়া হয়েছিল, তা তখনো তাঁর হাতে।"
+          },
+          {
+            "en": "Ordinary life is mostly lived in verses like this. The moments others remember, a decision, an achievement, a crisis met, are few. Between them run long stretches of travelling, roads and stations, as at-Tabari has it. The Qur'an gives this stretch three words and no scenery, yet it is not a gap in the story. The arrivals of 18:86 and 18:90 happen only because the road between them was walked, stage after stage, by someone who did not wait to be noticed.",
+            "bn": "সাধারণ জীবনের বেশিরভাগটাই কাটে এমন আয়াতের মতো দিনে। মানুষ যে মুহূর্তগুলো মনে রাখে, কোনো সিদ্ধান্ত, কোনো অর্জন, কোনো সংকট সামলানো, সেগুলো হাতে গোনা। তাদের মাঝে লম্বা পথ, তাবারীর ভাষায় নানা পথ আর নানা মনযিল। কুরআন এ পথকে দিয়েছে তিনটি শব্দ, কোনো দৃশ্য দেয়নি। তবু কাহিনিতে এটা ফাঁকা জায়গা নয়। ১৮:৮৬ আর ১৮:৯০ আয়াতে পৌঁছানো সম্ভব হয়েছে কেবল এ কারণে যে মাঝখানের পথটা কেউ হেঁটেছিল, এক ধাপের পর আরেক ধাপ, কারও নজরে পড়ার অপেক্ষা না করে।"
+          },
+          {
+            "en": "And the means are not one's own. As-Sa'di and al-Muyassar both say that what he followed were the means Allah had given him. Whatever I carry onto my next road, skill, time, health, a voice others listen to, was handed to me in the same way, to be followed and used, not admired and kept still. The question the verse leaves is a plain one: when one task ends, do I settle into it, or take up what I was given and set out again?",
+            "bn": "আর উপায়গুলো নিজের নয়। সা'দী আর মুয়াসসার দুজনেই বলেন, তিনি যা অনুসরণ করেছিলেন তা আল্লাহর দেওয়া উপায়। আমার পরের পথে আমি যা নিয়ে চলি, দক্ষতা, সময়, সুস্থতা, এমন কণ্ঠ যা মানুষ শোনে, সবই আমার হাতে এসেছে একইভাবে। এগুলো কাজে লাগানোর জন্য, অনুসরণ করার জন্য, শুধু তাকিয়ে দেখে ফেলে রাখার জন্য নয়। আয়াত শেষে একটা সোজা প্রশ্ন রেখে যায়: একটা কাজ ফুরোলে আমি কি তাতেই থিতু হয়ে বসি, নাকি যা পেয়েছি তা হাতে নিয়ে আবার রওনা হই?"
+          }
+        ]
+      }
+    ]
+  },
   "18:91": {
     "sections": [
       {
