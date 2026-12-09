@@ -45797,6 +45797,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Use the good years to prepare for the hard ones: live with restraint in plenty, set aside for the coming need, and keep a little guarded that hardship cannot consume.",
     "lessonBn": "ভালো বছরগুলোকে কঠিন বছরের প্রস্তুতিতে কাজে লাগান: প্রাচুর্যের দিনেও সংযমী থাকুন, সামনের প্রয়োজনের জন্য সরিয়ে রাখুন, আর অল্প কিছু এমনভাবে আগলে রাখুন যা অভাবও খেয়ে শেষ করতে না পারে।"
+  },
+  "12:54": {
+    "reflectionEn": "The first time the king sent for him, he said only: bring him to me. Now the women have spoken, the truth is out, and the order grows longer: bring him to me, so that I may keep him for myself. Nothing in Yusuf changed between the two orders. What changed was what the king knew. Then they talk, and the verdict comes in two words: established, and trusted. Standing and trust arrive together, and both rest on years nobody was watching: a temptation refused, a prison borne with patience, a name he would not leave under a shadow. If someone finally sat down and spoke with me, what would they find? Is my trustworthiness something I keep where no one is looking?",
+    "reflectionBn": "প্রথমবার রাজা শুধু বলেছিলেন, তাকে আমার কাছে নিয়ে এসো। এখন মহিলারা মুখ খুলেছে, সত্য বেরিয়ে এসেছে, আর হুকুমটা লম্বা হয়ে গেছে: তাকে আমার কাছে নিয়ে এসো, আমি তাকে একান্ত নিজের করে রাখব। দুই হুকুমের মাঝখানে ইউসুফ (আঃ)-এর ভেতরে কিছুই বদলায়নি। বদলেছে রাজার জানা। তারপর দুজনের কথা হয়, আর রায় আসে দুটি শব্দে: প্রতিষ্ঠিত, বিশ্বস্ত। মর্যাদা আর আমানত একসঙ্গে আসে। দুটোরই ভিত সেই বছরগুলো, যখন কেউ তাকিয়ে ছিল না। প্রলোভনকে না বলা, ধৈর্য ধরে কারাগার সওয়া, নিজের নামের উপর সন্দেহের ছায়া রেখে বেরিয়ে না আসা। কেউ যদি একদিন আমার সঙ্গে বসে কথা বলে, কী খুঁজে পাবে? যেখানে কেউ দেখছে না, সেখানেও কি আমি বিশ্বস্ত থাকি?",
+    "pointsEn": [
+      "If the whole truth about me came out tomorrow, would it raise me in people's eyes or lower me?",
+      "In which part of my life am I trustworthy only while someone is watching?",
+      "When I am given some standing, do I hold it as a trust to keep or as a prize I have earned?",
+      "Whom have I already judged without ever sitting down and listening to them?",
+      "Am I patient enough to let my character be known slowly, instead of announcing it?"
+    ],
+    "pointsBn": [
+      "কাল যদি আমার ব্যাপারে পুরো সত্যটা বেরিয়ে আসে, মানুষের চোখে আমি উঠব, নাকি নামব?",
+      "জীবনের কোন জায়গায় আমি কেবল ততক্ষণই বিশ্বস্ত, যতক্ষণ কেউ দেখছে?",
+      "কোনো মর্যাদা পেলে আমি কি তাকে রক্ষা করার আমানত মনে করি, নাকি নিজের অর্জিত পুরস্কার?",
+      "কাকে আমি একবারও বসে তার কথা না শুনেই বিচার করে ফেলেছি?",
+      "নিজের চরিত্রের ঢোল নিজে না পিটিয়ে ধীরে ধীরে তা প্রকাশ পেতে দেওয়ার ধৈর্য কি আমার আছে?"
+    ],
+    "lessonEn": "Be trustworthy where no one sees, and let the truth about you come out in its time; standing that rests on proven trust is worth waiting for.",
+    "lessonBn": "যেখানে কেউ দেখে না সেখানেও বিশ্বস্ত থাকুন, আর নিজের সত্যকে তার সময়ে প্রকাশ পেতে দিন। পরীক্ষিত আমানতের উপর দাঁড়ানো মর্যাদার জন্য অপেক্ষা করা যায়।"
   }
 };
 

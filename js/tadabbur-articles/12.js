@@ -3951,6 +3951,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "The King Sends Again",
+          "bn": "রাজার দ্বিতীয় তলব"
+        },
+        "p": [
+          {
+            "en": "Wa-qala al-maliku i'tuni bihi astakhlis-hu li-nafsi: and the king said, bring him to me, that I may take him for myself. The verse opens on a second summons. At-Tabari identifies the speaker as the greatest king of Egypt, and names him only through Ibn Ishaq, as al-Walid ibn ar-Rayyan; no other commentator fetched for this verse gives a name. At-Tabari sets the order at the moment Yusuf's (AS) excuse had become clear and the king had come to know his trustworthiness and his knowledge.",
+            "bn": "ওয়া কালাল মালিকু ই'তূনী বিহী আসতাখলিসহু লিনাফসী: আর রাজা বললেন, তাকে আমার কাছে নিয়ে এসো, আমি তাকে একান্ত নিজের করে নেব। আয়াতটি শুরু হয় দ্বিতীয় তলব দিয়ে। তাবারী বলেন, এই বক্তা মিসরের সর্বোচ্চ রাজা। তাঁর নাম তিনি দেন কেবল ইবন ইসহাকের সূত্রে: আল-ওয়ালীদ ইবন আর-রাইয়ান। এ আয়াতের জন্য সংগৃহীত আর কোনো তাফসীরে কোনো নাম নেই। তাবারীর মতে হুকুমটা এল সেই মুহূর্তে, যখন ইউসুফ (আঃ)-এর নির্দোষিতা পরিষ্কার হয়ে গেছে, আর রাজা তাঁর বিশ্বস্ততা ও জ্ঞানের পরিচয় পেয়ে গেছেন।"
+          },
+          {
+            "en": "The others place the order at the same point. Ibn Kathir: when the king had confirmed Yusuf's innocence and the purity of his honour from what had been laid on him. As-Suddi, in at-Tabari: when the king found an excuse for him. Al-Muyassar: when news of his innocence reached the king. As-Sa'di widens the circle: when the king and the people had confirmed his complete innocence. Ma'arif al-Qur'an ties it to the inquiry Yusuf (AS) had asked for, in which the women concerned confessed the truth.",
+            "bn": "অন্যরাও হুকুমটাকে একই জায়গায় বসান। ইবন কাসীর বলেন, যখন রাজার কাছে প্রমাণ হয়ে গেল যে ইউসুফ নির্দোষ, তাঁর উপর যা চাপানো হয়েছিল তা থেকে তাঁর সম্মান পবিত্র। তাবারীর বর্ণনায় সুদ্দী বলেন, যখন রাজা তাঁর পক্ষে ওজর খুঁজে পেলেন। মুয়াসসার বলে, যখন তাঁর নির্দোষ হওয়ার খবর রাজার কানে পৌঁছাল। সা'দী পরিধিটা বাড়িয়ে দেন: রাজা ও জনগণ দুই পক্ষের কাছেই যখন তাঁর পূর্ণ নির্দোষিতা প্রমাণিত হলো। মাআরিফুল কুরআন এটাকে জুড়ে দেয় সেই তদন্তের সঙ্গে, যা ইউসুফ (আঃ) চেয়েছিলেন, আর যেখানে সংশ্লিষ্ট মহিলারা সত্য স্বীকার করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Bring Him to Keep Him",
+          "bn": "ডেকে আনা থেকে কাছে রাখা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks the reader to set the two orders side by side. When the king first had proof of Yusuf's knowledge, in 12:50, he said only: bring him to me. Then Yusuf (AS) did what he did, sending the messenger back with a question about the women, and the second order is fuller: bring him to me, that I may take him for myself. Between the two, al-Qurtubi says, the king had established his innocence, seen his trustworthiness in the affair, and understood his patience and endurance, so that his standing grew great in the king's eyes.",
+            "bn": "কুরতুবী পাঠককে দুটি হুকুম পাশাপাশি রেখে দেখতে বলেন। ১২:৫০ আয়াতে রাজা যখন প্রথম ইউসুফের জ্ঞানের প্রমাণ পেলেন, তখন বলেছিলেন শুধু এটুকু: তাকে আমার কাছে নিয়ে এসো। তারপর ইউসুফ (আঃ) যা করার তা করলেন। দূতকে ফেরত পাঠালেন মহিলাদের ব্যাপারে প্রশ্ন দিয়ে। এবার দ্বিতীয় হুকুম আরও ভরাট: তাকে আমার কাছে নিয়ে এসো, আমি তাকে একান্ত নিজের করে নেব। কুরতুবী বলেন, এর মাঝে রাজার কাছে তাঁর নির্দোষিতা প্রতিষ্ঠিত হয়েছে, ঘটনার ভেতরে তাঁর বিশ্বস্ততা ধরা পড়েছে, আর রাজা বুঝেছেন তাঁর ধৈর্য ও সহনশক্তি। ফলে রাজার চোখে তাঁর মর্যাদা অনেক বেড়ে গেল।"
+          },
+          {
+            "en": "The contrast is drawn from inside the text. The patience the king came to understand was the patience of 12:50, when the prison door stood open and Yusuf (AS) would not walk through it until his question had been answered. Al-Qurtubi links the fuller order directly to that act: once Yusuf had done what he did, the king spoke the second time. The verse does not say that the king admired him. It shows it, in the words the king adds to his own command.",
+            "bn": "এই তুলনা বাইরে থেকে আনা নয়, পাঠের ভেতর থেকেই। রাজা যে ধৈর্য বুঝলেন, তা ১২:৫০ আয়াতের ধৈর্য। কারাগারের দরজা তখন খোলা, অথচ প্রশ্নের জবাব না মেলা পর্যন্ত ইউসুফ (আঃ) সে দরজা দিয়ে বের হননি। কুরতুবী ভরাট হুকুমটাকে সরাসরি সেই কাজের সঙ্গে বাঁধেন: ইউসুফ যা করার করলেন, তারপরই রাজা দ্বিতীয়বার বললেন। রাজা তাঁকে কতটা পছন্দ করলেন, আয়াত তা মুখে বলে না। দেখিয়ে দেয়, রাজা নিজের হুকুমের সঙ্গে যে বাড়তি কথা জুড়ে দিলেন তার মধ্য দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Astakhlis-hu: Kept for Himself",
+          "bn": "আসতাখলিসহু: একান্ত নিজের"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi gloss astakhlis-hu from its own root: I will make him khalis, purely mine. The others agree on the core and differ on its reach. At-Tabari: I will make him one of my intimates, to the exclusion of anyone else. Qatada, in at-Tabari, keeps it short: I will take him for myself. Ibn Kathir and al-Muyassar both add counsel: one of my inner circle and of the people I consult. Ma'arif al-Qur'an gives the purpose as appointing him the king's personal adviser.",
+            "bn": "কুরতুবী ও বাগাভী আসতাখলিসহু শব্দের ব্যাখ্যা দেন তার নিজের মূল থেকে: আমি তাকে খালিস করে নেব, পুরোপুরি আমার। বাকিরা মূল কথায় একমত, তবে পরিধি নিয়ে তাঁদের কথা আলাদা। তাবারী বলেন, অন্য কারও নয়, তাকে আমি আমার একান্ত ঘনিষ্ঠদের একজন বানাব। তাবারীর বর্ণনায় কাতাদা ছোট করে বলেন, তাকে আমি নিজের জন্য নিয়ে নেব। ইবন কাসীর ও মুয়াসসার দুজনেই পরামর্শের কথা যোগ করেন: আমার খাস লোকদের একজন, যাদের সঙ্গে আমি পরামর্শ করি। মাআরিফুল কুরআনের ভাষায় উদ্দেশ্য ছিল তাঁকে রাজার ব্যক্তিগত উপদেষ্টা বানানো।"
+          },
+          {
+            "en": "As-Sa'di: I will make him my own special one, brought near to me; and he adds that they brought him honoured and respected. Al-Qurtubi goes furthest. Make him purely mine, he says, and hand over to him the affairs of my kingdom. The readings therefore run from closeness, to counsel, to a share in rule, and the verse's own words can carry each of them: a man brought out of a cell and claimed by the king for himself.",
+            "bn": "সা'দী বলেন, তাকে আমি আমার বিশেষ লোক বানাব, নিজের কাছের মানুষ করে রাখব। তিনি আরও বলেন, লোকেরা তাঁকে সম্মান ও মর্যাদার সঙ্গে নিয়ে এল। সবচেয়ে দূর পর্যন্ত যান কুরতুবী। তাঁর ব্যাখ্যায় রাজা বলছেন, তাকে পুরোপুরি আমার করে নেব আর আমার রাজ্যের কাজকর্ম তার হাতে তুলে দেব। ব্যাখ্যাগুলো তাই ঘনিষ্ঠতা থেকে পরামর্শ, পরামর্শ থেকে শাসনের ভাগ পর্যন্ত ছড়িয়ে আছে। আয়াতের শব্দ এর প্রতিটিই বহন করতে পারে। কারাগার থেকে বের করে আনা একজন মানুষ, যাকে রাজা নিজের জন্য দাবি করে নিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Jussive That Places a Speech",
+          "bn": "এক ক্রিয়ারূপে কথার ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notes the grammar of astakhlis-hu. The verb is jussive, majzum, because it answers the command i'tuni: bring him, and I will take him. From that form he draws a conclusion about the order of the story. If the king is still giving orders to fetch Yusuf (AS), then the words of 12:52, that I did not betray him in his absence, were spoken while Yusuf was still in prison, and not in the king's presence.",
+            "bn": "কুরতুবী আসতাখলিসহু শব্দের ব্যাকরণের দিকে দৃষ্টি দেন। ক্রিয়াটি মাজযূম, কারণ এটি ই'তূনী হুকুমের জবাব: তাকে নিয়ে এসো, তাহলে আমি তাকে নিজের করে নেব। এই রূপ থেকে তিনি কাহিনির ধারাক্রম নিয়ে একটি সিদ্ধান্ত টানেন। রাজা যদি তখনো ইউসুফ (আঃ)-কে নিয়ে আসার হুকুম দিতে থাকেন, তবে ১২:৫২ আয়াতের কথা, আমি তার অনুপস্থিতিতে তার সঙ্গে বিশ্বাসঘাতকতা করিনি, বলা হয়েছিল ইউসুফ কারাগারে থাকা অবস্থায়, রাজার সামনে নয়।"
+          },
+          {
+            "en": "He does not close the other door. It is possible, al-Qurtubi adds, that those words were spoken before the king, and that the king then said in another sitting, bring him to me, by way of emphasis. He offers the second as a possibility and does not settle between them. Who speaks 12:52 and 12:53 is taken up on those verses; here al-Qurtubi only registers what the form of one verb suggests about where Yusuf (AS) was standing when the words were said.",
+            "bn": "অন্য সম্ভাবনার দরজাও তিনি বন্ধ করেন না। কুরতুবী যোগ করেন, এমনও হতে পারে যে কথাগুলো রাজার সামনেই বলা হয়েছিল, তারপর অন্য এক বৈঠকে রাজা জোর দেওয়ার জন্য আবার বললেন, তাকে আমার কাছে নিয়ে এসো। দ্বিতীয়টিকে তিনি সম্ভাবনা হিসেবেই রাখেন, দুটির কোনোটির পক্ষে রায় দেন না। ১২:৫২ ও ১২:৫৩ আয়াতের কথাগুলো কার, সে আলোচনা ওই আয়াতগুলোর জায়গায়। এখানে কুরতুবী শুধু এটুকু দেখান যে একটি ক্রিয়ার রূপ থেকে ইঙ্গিত মেলে, কথাগুলো বলার সময় ইউসুফ (আঃ) কোথায় ছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Did the Speaking?",
+          "bn": "কথা বলল কে?"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma kallamahu: then, when he spoke to him. The Qur'an gives the whole meeting one verb and moves straight on to the verdict. Al-Baghawi reads an ellipsis here, with words understood: the messenger came to Yusuf (AS) and told him, answer the king now. Al-Qurtubi takes the same verb as the sign that they went and brought him. Neither the second summons nor the walk to the palace is told; the verse passes from the order to the conversation without a step between.",
+            "bn": "ফালাম্মা কাল্লামাহু: তারপর যখন সে তার সঙ্গে কথা বলল। গোটা সাক্ষাৎকে কুরআন একটিমাত্র ক্রিয়ায় সেরে সরাসরি রায়ে চলে যায়। বাগাভী এখানে একটা উহ্য অংশ পড়েন: দূত ইউসুফ (আঃ)-এর কাছে এসে বলল, এখনই রাজার ডাকে সাড়া দিন। কুরতুবী একই ক্রিয়াকে প্রমাণ হিসেবে নেন যে লোকেরা গিয়ে তাঁকে নিয়ে এসেছিল। দ্বিতীয় তলব বা প্রাসাদের দিকে হেঁটে যাওয়া, কোনোটাই বলা হয়নি। হুকুম থেকে আয়াত মাঝখানের কোনো ধাপ ছাড়াই পৌঁছে যায় কথোপকথনে।"
+          },
+          {
+            "en": "But who is the subject of kallamahu? Most of the commentators fetched here make it the king. At-Tabari: when the king spoke to Yusuf and came to know his innocence and the greatness of his trustworthiness. Ibn Kathir: the king addressed him and came to know him, and saw his merit and skill, and the character, form and completeness he had. Al-Qurtubi: the king spoke to Yusuf and asked him about the dream, and Yusuf answered. Al-Muyassar: Yusuf came, and the king spoke with him.",
+            "bn": "কিন্তু কাল্লামাহু ক্রিয়ার কর্তা কে? এখানে সংগৃহীত তাফসীরগুলোর বেশিরভাগই কর্তা ধরেছেন রাজাকে। তাবারী বলেন, রাজা যখন ইউসুফের সঙ্গে কথা বললেন, তাঁর নির্দোষিতা আর বিশাল বিশ্বস্ততার পরিচয় পেলেন। ইবন কাসীরের ভাষায়, রাজা তাঁকে সম্বোধন করলেন, তাঁকে চিনলেন, তাঁর গুণ ও দক্ষতা দেখলেন, দেখলেন তাঁর চরিত্র, চেহারা আর পূর্ণতা। কুরতুবী বলেন, রাজা ইউসুফের সঙ্গে কথা বললেন, তাঁকে স্বপ্নের কথা জিজ্ঞেস করলেন, আর ইউসুফ জবাব দিলেন। মুয়াসসারের কথায়, ইউসুফ এলেন, আর রাজা তাঁর সঙ্গে কথা বললেন।"
+          },
+          {
+            "en": "As-Sa'di puts the weight on the other side. When he spoke to him, a'jabahu kalamuhu: his speech pleased the king, and his place with the king rose. In this reading it is Yusuf's (AS) words that do the work. The two readings stand side by side, and the commentators do not argue it out: on one, the king spoke and discovered; on the other, Yusuf spoke and won him over. On either, the king's judgement comes after hearing him, and not before.",
+            "bn": "সা'দী ভার রাখেন অন্য দিকে। যখন সে তার সঙ্গে কথা বলল, আ'জাবাহু কালামুহু: তাঁর কথা রাজাকে মুগ্ধ করল, আর রাজার কাছে তাঁর অবস্থান আরও উঁচু হলো। এই পাঠে কাজটা করেছে ইউসুফ (আঃ)-এর কথা। দুটি পাঠ পাশাপাশি থাকে, তাফসীরকারেরা এ নিয়ে বিতর্কে যান না। একটি পাঠে রাজা কথা বলে আবিষ্কার করলেন, অন্য পাঠে ইউসুফ কথা বলে রাজার মন জয় করলেন। যে পাঠই ধরা হোক, রাজার রায় এসেছে তাঁর কথা শোনার পরে, আগে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makin and Amin",
+          "bn": "মাকীন ও আমীন"
+        },
+        "p": [
+          {
+            "en": "Innaka al-yawma ladayna makinun amin: you are, as of today, with us, established and trusted. Each word gathers its own glosses. For makin, at-Tabari gives: able to do whatever you wish, and to obtain any need you have with us, because of the height of your place and rank with us. Ibn Kathir: you now remain, with us, a man of standing. Al-Baghawi: standing, in the sense of rank. Al-Qurtubi: established, your word carried out. As-Sa'di: firmly placed. Al-Muyassar: great in standing.",
+            "bn": "ইন্নাকাল ইয়াওমা লাদাইনা মাকীনুন আমীন: আজ থেকে তুমি আমাদের কাছে প্রতিষ্ঠিত ও বিশ্বস্ত। প্রতিটি শব্দের নিজস্ব ব্যাখ্যা আছে। মাকীন সম্পর্কে তাবারী বলেন, তোমার মর্যাদা ও অবস্থান আমাদের কাছে এত উঁচু যে তুমি যা চাও তা করতে পারো, আমাদের কাছে তোমার যে প্রয়োজনই থাকুক তা পূরণ করে নিতে পারো। ইবন কাসীর বলেন, আমাদের কাছে তুমি এখন মর্যাদার অধিকারী হয়েই থাকলে। বাগাভী বলেন, মাকানা মানে পদমর্যাদা। কুরতুবী বলেন, প্রতিষ্ঠিত, তোমার কথা কার্যকর। সা'দীর মতে, দৃঢ় অবস্থানে আসীন। মুয়াসসারের মতে, বিরাট মর্যাদার মানুষ।"
+          },
+          {
+            "en": "Amin draws a wider spread. At-Tabari: trusted with whatever is entrusted to you. Al-Muyassar widens it: trusted with everything. As-Sa'di narrows it: trusted with secrets. Al-Baghawi gives a single word, sadiq, truthful. Al-Qurtubi glosses it through its opposite: amin, la takhafu ghadran, with no treachery to fear. So the one word holds a man who can be handed anything, a man who can be told anything, and a man whose word is true.",
+            "bn": "আমীন শব্দের ব্যাখ্যা আরও ছড়ানো। তাবারী বলেন, তোমার হাতে যা-ই সোপর্দ করা হয় তার ব্যাপারে বিশ্বস্ত। মুয়াসসার পরিধি বাড়িয়ে বলে, সব কিছুর ব্যাপারে আস্থাভাজন। সা'দী তা সংকুচিত করে বলেন, গোপন কথার আমানতদার। বাগাভী একটি শব্দেই সারেন: সাদিক, সত্যবাদী। কুরতুবী ব্যাখ্যা দেন বিপরীত শব্দ দিয়ে: আমীন, লা তাখাফু গাদরান, বিশ্বাসঘাতকতার কোনো ভয় নেই। ফলে একটি শব্দের ভেতরে তিন রকম মানুষ ধরা পড়ে। যার হাতে যে কোনো কিছু তুলে দেওয়া যায়, যাকে যে কোনো কথা বলা যায়, আর যার কথা সত্য।"
+          },
+          {
+            "en": "Then al-yawm, today. Ibn Kathir's gloss, qad baqita, you now remain one of standing and trust, catches the turn the word marks. Until this sitting, the man before the king was a prisoner whose name had carried an old charge. The same day that hears him also places him. And the order of events is worth noticing: the verdict of trust follows the inquiry of 12:51, in which the women and the 'Aziz's wife spoke, rather than coming as a favour that skips it.",
+            "bn": "তারপর আল-ইয়াওম, আজ। ইবন কাসীরের ব্যাখ্যা, কাদ বাকীতা, তুমি এখন মর্যাদা ও আমানতের অধিকারী হয়েই থাকলে, শব্দটির ভেতরের মোড়টা ধরে ফেলে। এই বৈঠকের আগ পর্যন্ত রাজার সামনের মানুষটি ছিলেন একজন বন্দি, যাঁর নামের সঙ্গে জড়িয়ে ছিল পুরোনো এক অভিযোগ। যে দিন তাঁর কথা শোনা হলো, সেই দিনই তাঁকে আসনও দেওয়া হলো। ঘটনার ক্রমটাও খেয়াল করার মতো। আমানতের রায় এসেছে ১২:৫১ আয়াতের তদন্তের পরে, যেখানে মহিলারা আর আযীযের স্ত্রী মুখ খুলেছিল। তদন্ত এড়িয়ে যাওয়া কোনো অনুগ্রহ হিসেবে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scenes the Verse Leaves Out",
+          "bn": "যে দৃশ্য আয়াতে নেই"
+        },
+        "p": [
+          {
+            "en": "The commentators carry long reports about this meeting, and they are best named for what they are. Al-Qurtubi and al-Baghawi relay from Wahb ibn Munabbih that Yusuf (AS) prayed at the king's door. Both also report, al-Baghawi again through Wahb, that he greeted the king in Arabic and prayed for him in Hebrew, languages the king did not know though he spoke seventy, and that Yusuf was then thirty years old. They also report that the king asked to hear his dream from Yusuf himself, and that Yusuf proposed a plan for storing the harvest.",
+            "bn": "এই সাক্ষাৎ নিয়ে তাফসীরকারেরা লম্বা লম্বা বর্ণনা আনেন। সেগুলোকে তাদের আসল পরিচয়েই চেনা ভালো। কুরতুবী ও বাগাভী ওয়াহব ইবন মুনাব্বিহ থেকে বর্ণনা করেন যে ইউসুফ (আঃ) রাজার দরজায় দাঁড়িয়ে দোয়া করেছিলেন। দুজনেই আরও বর্ণনা করেন, বাগাভী আবারও ওয়াহবের সূত্রে, যে তিনি রাজাকে সালাম দিয়েছিলেন আরবিতে আর তাঁর জন্য দোয়া করেছিলেন হিব্রুতে। রাজা সত্তরটি ভাষা জানলেও এই দুটি জানতেন না। আর ইউসুফের বয়স তখন ত্রিশ। তাঁরা এও বর্ণনা করেন যে রাজা নিজের স্বপ্নটা ইউসুফের মুখ থেকে শুনতে চেয়েছিলেন, আর ইউসুফ ফসল জমিয়ে রাখার একটি পরিকল্পনা দিয়েছিলেন।"
+          },
+          {
+            "en": "Al-Baghawi adds, as reported, that before leaving the prison Yusuf (AS) prayed for its inmates and wrote words on its gate, and Ma'arif al-Qur'an retells much of this through al-Baghawi. None of it is in the verse, none of it comes as a word of the Prophet ﷺ, and the commentators introduce it with it is reported or it is said. It is kept here as their report, and nothing in this article is built on it. No tafsir fetched for this verse attaches a sound hadith to it.",
+            "bn": "বাগাভী 'বর্ণিত আছে' বলে আরও যোগ করেন যে কারাগার ছাড়ার আগে ইউসুফ (আঃ) বন্দিদের জন্য দোয়া করেছিলেন এবং কারাগারের দরজায় কিছু কথা লিখে রেখে এসেছিলেন। মাআরিফুল কুরআন এর অনেকটাই বাগাভীর সূত্রে আবার বলে। এর কিছুই আয়াতে নেই, কিছুই নবী ﷺ-এর বাণী হিসেবে আসেনি। তাফসীরকারেরা এগুলো আনেন 'বর্ণিত আছে' বা 'বলা হয়' বলে। এখানে এগুলো তাঁদের বর্ণনা হিসেবেই রাখা হলো, এই লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Trust Goes Astray",
+          "bn": "আমানত যখন হারায়"
+        },
+        "p": [
+          {
+            "en": "The king's two words, established and trusted, came after an inquiry and a conversation. A general narration speaks to that order, though no commentator fetched here attaches it to this verse. Al-Bukhari records: Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"When honesty is lost, then wait for the Hour.\" It was asked, \"How will honesty be lost, O Allah's Messenger (ﷺ)?\" He said, \"When authority is given to those who do not deserve it, then wait for the Hour.\" It stands in Sahih al-Bukhari, number 6496.",
+            "bn": "রাজার দুটি শব্দ, প্রতিষ্ঠিত ও বিশ্বস্ত, এসেছে তদন্ত আর কথোপকথনের পরে। এই ক্রমের সঙ্গে মেলে একটি সাধারণ হাদীস, যদিও এখানে সংগৃহীত কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। বুখারী বর্ণনা করেন, আবু হুরায়রা (রাঃ) বলেন, আল্লাহর রাসূল ﷺ বলেছেন: \"যখন আমানত নষ্ট করা হবে, তখন কিয়ামতের অপেক্ষা করো।\" জিজ্ঞেস করা হলো, \"হে আল্লাহর রাসূল, আমানত কীভাবে নষ্ট হবে?\" তিনি বললেন: \"যখন দায়িত্ব অযোগ্য লোকের হাতে তুলে দেওয়া হবে, তখন কিয়ামতের অপেক্ষা করো।\" (আমাদের অনুবাদ) হাদীসটি সহীহ বুখারীতে আছে, নম্বর ৬৪৯৬।"
+          },
+          {
+            "en": "The narration names amana, the trust that is lost when a charge goes to someone unfit for it. The verse shows the opposite movement: a charge offered only after trust had been tested in hidden places. Yusuf's (AS) own request, to be set over the storehouses as one who guards and knows, comes in 12:55 and belongs to that verse. This verse is one scene in one story, and nothing in it is offered here as a ruling on any office or any government today.",
+            "bn": "হাদীসটি আমানতের কথা বলে, যে আমানত হারিয়ে যায় দায়িত্ব অযোগ্যের হাতে গেলে। আয়াত দেখায় ঠিক উল্টো চলন। দায়িত্বের প্রস্তাব এসেছে কেবল তখন, যখন আড়ালে আড়ালে আমানতের পরীক্ষা হয়ে গেছে। ধনভাণ্ডারের দায়িত্ব চেয়ে ইউসুফ (আঃ)-এর নিজের অনুরোধ, রক্ষক ও জ্ঞানী হিসেবে, আসে ১২:৫৫ আয়াতে, সেটা সেই আয়াতের আলোচনা। এ আয়াত একটি কাহিনির একটি দৃশ্য। আজকের কোনো পদ বা কোনো সরকার নিয়ে এখানে কোনো বিধান দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found Out, Not Announced",
+          "bn": "ঘোষণা নয়, প্রকাশ"
+        },
+        "p": [
+          {
+            "en": "Read in its place, the verse closes a long stretch of the story. A boy sold for a few coins, a servant who refused his master's wife, a prisoner who interpreted dreams and then would not leave until his name was cleared: each stage was lived where few could see. Only now does a king sit with him and speak. Al-Qurtubi's list of what the king had come to understand, innocence, trustworthiness, patience and endurance, is a list of things that had been true all along.",
+            "bn": "নিজের জায়গায় রেখে পড়লে আয়াতটি কাহিনির লম্বা একটা অধ্যায় শেষ করে। কয়েকটা মুদ্রায় বিক্রি হওয়া এক বালক, মনিবের স্ত্রীকে না বলে দেওয়া এক গোলাম, স্বপ্নের ব্যাখ্যা দেওয়া এক বন্দি, যিনি নিজের নাম পরিষ্কার না হওয়া পর্যন্ত কারাগার ছাড়েননি। প্রতিটি পর্ব কেটেছে লোকচক্ষুর আড়ালে। এখন এসে একজন রাজা তাঁর সঙ্গে বসে কথা বলছেন। রাজা যা বুঝলেন বলে কুরতুবী তালিকা দেন, নির্দোষিতা, বিশ্বস্ততা, ধৈর্য আর সহনশক্তি, তার সবই তো আগাগোড়া সত্য ছিল।"
+          },
+          {
+            "en": "What changed was that they became known. That is the reader's share in the verse. Trust cannot be announced into being; it is found out, usually late, and usually by someone else. The king's welcome came after the truth, not instead of it. Whoever hopes to be trusted when the time comes has to be trustworthy in the years when nobody is asking. And when standing does come, the verse sets it beside amin: rank with a trust attached, to be kept and not merely enjoyed.",
+            "bn": "বদলেছে শুধু এটুকু যে সেগুলো এবার জানা হয়ে গেল। পাঠকের ভাগ এখানেই। ঘোষণা দিয়ে আস্থা তৈরি হয় না। তা ধরা পড়ে, সাধারণত দেরিতে, আর সাধারণত অন্যের চোখে। রাজার সাদর আমন্ত্রণ এসেছে সত্য প্রকাশের পরে, সত্যের বদলে নয়। সময় এলে যিনি আস্থা পেতে চান, তাঁকে বিশ্বস্ত থাকতে হবে সেই বছরগুলোতেও, যখন কেউ খোঁজ নিচ্ছে না। আর মর্যাদা যখন আসে, আয়াত তাকে রাখে আমীন শব্দের পাশে। মর্যাদার সঙ্গে আমানত জুড়ে থাকে, তা শুধু উপভোগের জন্য নয়, রক্ষা করার জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "12:56": {
     "sections": [
       {
