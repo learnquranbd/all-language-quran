@@ -3003,6 +3003,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "From His Eagerness to Their Oath",
+          "bn": "নবীর আকুলতা থেকে তাদের কসমে"
+        },
+        "p": [
+          {
+            "en": "The preceding verses speak to the Prophet ﷺ about people who would not be guided. In 16:35 they excused their worship by Allah's will, in 16:36 every nation is sent a messenger, and in 16:37 he is told that however eager he is for their guidance, Allah does not guide whom He leaves astray. Then 16:38 reports what they swore about the end: wa aqsamu billahi jahda aymanihim, and they swore by Allah their strongest oaths that Allah will not raise anyone who dies.",
+            "bn": "এর আগের আয়াতগুলোতে নবী ﷺ-কে এমন লোকদের কথা বলা হচ্ছে, যারা হিদায়াত গ্রহণ করবে না। ১৬:৩৫ আয়াতে তারা নিজেদের শিরকের দায় চাপিয়েছে আল্লাহর ইচ্ছার উপর। ১৬:৩৬ আয়াতে জানানো হয়েছে, প্রত্যেক জাতির কাছে রসূল এসেছেন। ১৬:৩৭ আয়াতে নবী ﷺ-কে বলা হয়েছে, তাদের হিদায়াতের জন্য তিনি যত আকুলই হোন, আল্লাহ যাকে বিপথে ছেড়ে দেন তাকে তিনি পথ দেখান না। এরপর ১৬:৩৮ জানায় শেষ পরিণতি নিয়ে তারা কী কসম খেয়েছিল: ওয়া আকসামূ বিল্লাহি জাহদা আইমানিহিম, তারা আল্লাহর নামে সবচেয়ে শক্ত কসম খেল যে, যে মারা যায় আল্লাহ তাকে আর ওঠাবেন না।"
+          },
+          {
+            "en": "At-Tabari names the swearers as these idolaters of Quraysh, ha'ula'i l-mushrikuna min Quraysh, and al-Baghawi says only that they are the deniers of the resurrection, munkiru l-ba'th. Jahda aymanihim measures the oath. Ibn Kathir explains it as striving in the oath and making it heavy, ijtahadu fi l-half wa ghallazu l-ayman: they thought the resurrection far-fetched, so they belied the messengers and swore to the opposite. The Muyassar calls them heavy oaths, aymanan mughallaza, and names what they denied: a raising after the body has decayed and come apart.",
+            "bn": "কসমকারীদের পরিচয়ে তাবারী বলেন, এরা কুরাইশের এই মুশরিকরা, হাউলাইল মুশরিকূনা মিন কুরাইশ। বাগাভী শুধু বলেন, এরা পুনরুত্থান অস্বীকারকারী, মুনকিরুল বা'স। জাহদা আইমানিহিম কথাটা কসমের ওজন বোঝায়। ইবন কাসীরের ব্যাখ্যায় এর মানে, তারা কসমে সর্বশক্তি লাগাল আর কসমকে ভারী করল, ইজতাহাদূ ফিল হালফি ওয়া গাল্লাযুল আইমান। পুনরুত্থান তাদের কাছে অসম্ভব মনে হয়েছিল, তাই তারা রসূলদের মিথ্যাবাদী বলল আর উল্টোটার উপর কসম খেল। মুয়াসসার একে বলে কঠিন কসম, আইমানান মুগাল্লাযা। তারা কী অস্বীকার করেছিল, তাও বলে দেয়: দেহ পচে-গলে ছড়িয়ে যাওয়ার পর আবার ওঠানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swearing by the One They Limit",
+          "bn": "যাঁর নামে কসম, তাঁকেই অক্ষম ভাবা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the opening as a cause for wonder, ta'jib, at what they did. They swore by Allah and went to great lengths in making the oath heavy, all to say that Allah does not raise whoever dies. The point of the wonder, he explains, is that they show reverence for Allah, yuzhiruna ta'zim Allah, by swearing by Him, and then declare Him unable, yu'jizunahu, to raise the dead. The name they hold great enough to swear by is the name they call powerless.",
+            "bn": "কুরতুবী আয়াতের শুরুটাকে পড়েন বিস্ময় প্রকাশ হিসেবে, তা'জীব, তাদের কাণ্ড দেখে। তারা আল্লাহর নামে কসম খেল, কসমকে যত ভারী করা যায় করল, আর সবই এ কথা বলার জন্য যে আল্লাহ মৃতকে ওঠাবেন না। কুরতুবী বলেন, বিস্ময়ের জায়গাটা এখানে: তাঁর নামে কসম খেয়ে তারা আল্লাহর প্রতি সম্মান দেখায়, ইউযহিরূনা তা'যীমাল্লাহ, তারপর মৃতদের ওঠাতে তাঁকে অক্ষম বলে, ইউ'জিযূনাহু। যে নামকে তারা কসমের যোগ্য মনে করে, সেই নামকেই আবার অসহায় বলে।"
+          },
+          {
+            "en": "As-Sa'di sees the same contradiction from another side. They swore confirmed and heavy oaths, he says, in belying Allah, 'ala takdhib Allah: that Allah does not raise the dead and is not able to bring them back to life after they had become dust. On his reading the oath is more than a denial of an event. It is a charge of falsehood against the One who promised it. Their claim was about Allah's ability: whether He could. The reply that follows is about His word: whether He will.",
+            "bn": "সা'দী একই স্ববিরোধ দেখেন অন্য দিক থেকে। তাঁর ভাষায়, তারা পাকা ও ভারী কসম খেয়েছিল আল্লাহকে মিথ্যা প্রতিপন্ন করতে, আলা তাকযীবিল্লাহ। তাদের দাবি ছিল, আল্লাহ মৃতদের ওঠাবেন না, আর মাটি হয়ে যাওয়ার পর তাদের আবার জীবিত করার ক্ষমতাও তাঁর নেই। সা'দীর পড়ায় তাই কসমটা কেবল একটি ঘটনা অস্বীকার করা নয়। যিনি ওয়াদা দিয়েছেন, তাঁকেই মিথ্যাবাদী বলা। তাদের দাবি ছিল আল্লাহর সামর্থ্য নিয়ে: তিনি পারবেন কি না। পরের জবাবটা তাঁর কথা নিয়ে: তিনি করবেন কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Debt and a Sworn Denial",
+          "bn": "পাওনা আদায় আর কসমের অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Two reports set the verse in a scene. At-Tabari, through his chain to ar-Rabi' from Abu l-'Aliya, relates that a Muslim man was owed a debt by a man of the idolaters and went to collect it. Among his words was an oath: by the One I hope for after death, it is so. The idolater said: you claim you will be raised after death? Then he swore by Allah his strongest oath that Allah will not raise anyone who dies, and Allah sent down the verse. Al-Qurtubi gives the same account from Abu l-'Aliya.",
+            "bn": "দুটি বর্ণনা আয়াতটিকে একটি ঘটনার ভেতরে রাখে। তাবারী তাঁর সনদে রাবী থেকে, তিনি আবুল আলিয়া থেকে বর্ণনা করেন: এক মুসলিম এক মুশরিকের কাছে টাকা পেতেন, সেটা আদায় করতে গেলেন। কথার মাঝে তিনি কসম খেয়ে বললেন: মৃত্যুর পর যাঁর কাছে আমি আশা রাখি, তাঁর কসম, ব্যাপারটা এমনই। মুশরিক বলল: তুমি তাহলে দাবি করো, মৃত্যুর পর তোমাকে ওঠানো হবে? তারপর সে আল্লাহর নামে সবচেয়ে শক্ত কসম খেল যে, যে মারা যায় আল্লাহ তাকে ওঠাবেন না। তখন আল্লাহ আয়াতটি নাযিল করলেন। কুরতুবীও আবুল আলিয়া থেকে একই ঘটনা আনেন।"
+          },
+          {
+            "en": "At-Tabari has a second report from ar-Rabi' himself, without the debt. A Companion of the Prophet ﷺ swore before a man of the deniers: by Him who sends the soul after death. The man replied, you claim you will be raised after death? and swore by Allah his strongest oath that Allah will not raise anyone who dies. This version does not say the verse came down then. Neither at-Tabari nor al-Qurtubi grades these reports; they are given here as reported, as accounts of the occasion, not as words of the Prophet ﷺ.",
+            "bn": "তাবারীর কাছে রাবীর নিজের আরেকটি বর্ণনা আছে, তাতে ঋণের কথা নেই। নবী ﷺ-এর এক সাহাবী এক অস্বীকারকারীর সামনে কসম খেলেন: যিনি মৃত্যুর পর রূহ পাঠান, তাঁর কসম। লোকটি বলল, তুমি দাবি করো মৃত্যুর পর তোমাকে ওঠানো হবে? তারপর সে আল্লাহর নামে সবচেয়ে শক্ত কসম খেল যে, যে মারা যায় আল্লাহ তাকে ওঠাবেন না। এ বর্ণনায় বলা নেই যে আয়াতটি তখনই নাযিল হয়েছিল। তাবারী বা কুরতুবী কেউই এ বর্ণনাগুলোর মান যাচাই করে কিছু বলেননি। তাই এখানে এগুলো যেমন বর্ণিত হয়েছে তেমনই রাখা হলো, নাযিলের প্রেক্ষাপটের বিবরণ হিসেবে, নবী ﷺ-এর বাণী হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bala, One Word Back",
+          "bn": "বালা: এক শব্দের জবাব"
+        },
+        "p": [
+          {
+            "en": "Their oath was a negation, la yab'athu, He will not raise. The reply is one word, bala, and every commentary consulted reads it as reversing their claim. Ibn Kathir: yes, it will be. Al-Qurtubi: this is a rebuttal of them, meaning yes, He will surely raise them. At-Tabari puts it more sharply. They lied, he says, and spoke falsehood in the oaths they swore; rather, Allah will raise whoever dies after his death. As-Sa'di carries the answer forward: He will raise them and gather them for a Day about which there is no doubt.",
+            "bn": "তাদের কসম ছিল নাকচের কথা, লা ইয়াব'আসু, তিনি ওঠাবেন না। জবাব একটিমাত্র শব্দে, বালা। যে কটি তাফসীর দেখা হয়েছে, সবগুলোই একে তাদের দাবি উল্টে দেওয়া হিসেবে পড়ে। ইবন কাসীর বলেন: হ্যাঁ, তা হবেই। কুরতুবী বলেন: এ তাদের কথার খণ্ডন, মানে হ্যাঁ, তিনি অবশ্যই তাদের ওঠাবেন। তাবারী আরও কড়া ভাষায় বলেন: যে কসম তারা খেয়েছে, তাতে তারা মিথ্যা বলেছে, বাতিল কথা বলেছে। বরং যে মারা যায়, মৃত্যুর পর আল্লাহ তাকে ওঠাবেন। সা'দী জবাবটাকে আরও এগিয়ে নেন: তিনি তাদের ওঠাবেন এবং এমন এক দিনের জন্য একত্র করবেন, যাতে কোনো সন্দেহ নেই।"
+          },
+          {
+            "en": "Ibn Kathir introduces the reply as Allah speaking to belie them and to answer them, mukadhdhiban lahum wa raddan 'alayhim; as-Sa'di uses the first phrase, al-Baghawi the second. An oath was set against the messengers' word, and the answer does not argue with it at length. Reasons and purpose come in the verses that follow: 16:39 says what the raising is for, and 16:40 that when Allah wills a thing He says to it Be, and it is. Here the reply stays with the single word, and with the promise that stands behind it.",
+            "bn": "ইবন কাসীর জবাবটির সূচনা করেন এভাবে: আল্লাহ বললেন তাদের মিথ্যা প্রতিপন্ন করে এবং তাদের কথা খণ্ডন করে, মুকাযযিবান লাহুম ওয়া রাদ্দান আলাইহিম। সা'দী প্রথম কথাটা ব্যবহার করেন, বাগাভী দ্বিতীয়টা। রসূলদের কথার বিরুদ্ধে একটা কসম দাঁড় করানো হয়েছিল, অথচ জবাব তার সঙ্গে লম্বা তর্কে যায় না। কারণ আর উদ্দেশ্য আসে পরের আয়াতগুলোতে। ১৬:৩৯ বলে পুনরুত্থান কীসের জন্য, আর ১৬:৪০ বলে, আল্লাহ কোনো কিছু চাইলে তাকে বলেন, হও, আর তা হয়ে যায়। এ আয়াতের জবাব থেমে থাকে ওই এক শব্দে, আর তার পেছনে দাঁড়ানো প্রতিশ্রুতিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Placed Upon Him",
+          "bn": "নিজের উপর নেওয়া ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "Wa'dan 'alayhi haqqan: a promise upon Him, in truth. Al-Qurtubi explains the grammar. Wa'dan is a confirming verbal noun, masdar mu'akkid, because the sense of the reply, He will raise them, already implies a promise; the verse then states that promise outright. In his paraphrase: He promised the resurrection, a true promise. The deniers swore with all their effort, jahda aymanihim. The answer is not sworn. It is given as a promise, and the One who makes it is the One they swore by.",
+            "bn": "ওয়া'দান আলাইহি হাক্কা: তাঁর উপর এক সত্য প্রতিশ্রুতি। কুরতুবী এর ব্যাকরণ বুঝিয়ে দেন। ওয়া'দান এখানে জোর দেওয়ার মাসদার, মাসদার মুআক্কিদ। কারণ জবাবের অর্থ, তিনি তাদের ওঠাবেন, তার ভেতরেই একটা ওয়াদা আছে। আয়াত এরপর সেই ওয়াদাকে খোলাখুলি বলে দেয়। কুরতুবীর ভাষায়: তিনি পুনরুত্থানের ওয়াদা করেছেন, সত্য ওয়াদা। অস্বীকারকারীরা কসম খেয়েছিল গায়ের সব জোর দিয়ে, জাহদা আইমানিহিম। জবাবে কোনো কসম নেই। আছে একটা ওয়াদা, আর যিনি ওয়াদা দিচ্ছেন, তারা কসম খেয়েছিল তাঁরই নামে।"
+          },
+          {
+            "en": "At-Tabari reads 'alayhi, upon Him, as a promise Allah has made to His servants to raise them, and adds: and Allah does not break the appointment, wa llahu la yukhlifu l-mi'ad. As-Sa'di says it with two verbs: He does not break it and does not change it, la yukhlifuhu wa la yughayyiruh. Ibn Kathir says only that it is inevitable, la budda minh. Their words differ and their sense agrees. The resurrection rests on His word, and His word does not fail, however heavily anyone swears against it.",
+            "bn": "তাবারী আলাইহি, তাঁর উপর, কথাটিকে পড়েন বান্দাদের ওঠানোর ব্যাপারে তাদের প্রতি আল্লাহর দেওয়া ওয়াদা হিসেবে। সঙ্গে যোগ করেন: আল্লাহ নির্ধারিত সময়ের ওয়াদা ভঙ্গ করেন না, ওয়াল্লাহু লা ইউখলিফুল মী'আদ। সা'দী একই কথা বলেন দুটি ক্রিয়ায়: তিনি তা ভাঙেন না, বদলানও না, লা ইউখলিফুহু ওয়া লা ইউগাইয়িরুহ। ইবন কাসীর শুধু বলেন, এ অবধারিত, লা বুদ্দা মিনহ। তাঁদের শব্দ আলাদা, অর্থ এক। পুনরুত্থান দাঁড়িয়ে আছে তাঁর কথার উপর, আর তাঁর কথা বিফল হয় না, কেউ তার বিরুদ্ধে যত ভারী কসমই খাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most of Quraysh, or Most People",
+          "bn": "কুরাইশের অধিকাংশ, নাকি মানুষের"
+        },
+        "p": [
+          {
+            "en": "The verse closes: but most people do not know. The commentators differ on who is meant and on what goes unknown. At-Tabari narrows the phrase: most of Quraysh do not know Allah's promise to His servants that He will raise them alive on the Day of Resurrection after their death. Al-Qurtubi keeps to the bare fact: they do not know that they will be raised. The Muyassar makes it a matter of power: most people do not know Allah's ability to raise the dead, and so they deny it.",
+            "bn": "আয়াত শেষ হয় এভাবে: কিন্তু অধিকাংশ মানুষ জানে না। কারা উদ্দেশ্য আর কী তারা জানে না, এ নিয়ে তাফসীরকারদের মত আলাদা। তাবারী কথাটিকে সংকীর্ণ করে পড়েন: কুরাইশের অধিকাংশ জানে না বান্দাদের প্রতি আল্লাহর ওয়াদা, যে মৃত্যুর পর কিয়ামতের দিন তিনি তাদের জীবিত করে ওঠাবেন। কুরতুবী থাকেন খালি ঘটনাটুকুতে: তারা জানে না যে তাদের ওঠানো হবে। মুয়াসসার একে সামর্থ্যের প্রশ্ন বানায়: অধিকাংশ মানুষ পুনরুত্থানের উপর আল্লাহর ক্ষমতা জানে না, তাই তা অস্বীকার করে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di trace the not-knowing to what it produces. Ibn Kathir: because of their ignorance they oppose the messengers and fall into disbelief. As-Sa'di: part of their great ignorance is their denial of the resurrection and the recompense. Qatada, in at-Tabari, describes the line this verse draws: on the resurrection people became two parties, one denying and one affirming, mukadhdhib wa musaddiq. At-Tabari's reading is the narrower and the others leave the phrase wide. The commentators set them side by side, and this article does the same.",
+            "bn": "ইবন কাসীর আর সা'দী দেখান, এই না-জানা থেকে কী জন্মায়। ইবন কাসীর বলেন: নিজেদের অজ্ঞতার কারণেই তারা রসূলদের বিরোধিতা করে আর কুফরে পড়ে যায়। সা'দী বলেন: তাদের বিরাট অজ্ঞতারই একটা অংশ পুনরুত্থান আর প্রতিদান অস্বীকার করা। তাবারীর গ্রন্থে কাতাদা দেখান, এ আয়াত মানুষকে কোথায় ভাগ করে: পুনরুত্থানের প্রশ্নে মানুষ হয়ে গেল দুই দল, এক দল অস্বীকারকারী, আরেক দল সত্য বলে মেনে নেওয়া মানুষ, মুকাযযিব ওয়া মুসাদ্দিক। তাবারীর পড়া সংকীর্ণ, অন্যরা কথাটাকে প্রশস্ত রাখেন। তাফসীরকারেরা দুটোকে পাশাপাশি রাখেন, এ লেখাও তাই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For All People, Not One",
+          "bn": "একজনের নয়, সব মানুষের"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, through two chains to Qatada, and al-Qurtubi from Qatada, relate an exchange with Ibn Abbas (RA). A man told him that some people in Iraq claimed 'Ali (RA) would be raised before the Day of Resurrection, and read this verse that way. Ibn Abbas said: those people spoke falsely; this verse is for people in general. He gave a reason from ordinary life: had 'Ali been raised before the Day, we would not have married his wives or divided his estate.",
+            "bn": "তাবারী দুটি সনদে কাতাদা থেকে, আর কুরতুবী কাতাদা থেকে, ইবন আব্বাস (রাঃ)-এর একটি কথোপকথন আনেন। এক লোক তাঁকে জানাল, ইরাকে কিছু মানুষ দাবি করে যে কিয়ামতের আগেই আলী (রাঃ)-কে ওঠানো হবে, আর তারা এ আয়াতকে সেভাবে ব্যাখ্যা করে। ইবন আব্বাস (রাঃ) বললেন: ওরা মিথ্যা বলেছে, এ আয়াত সাধারণভাবে সব মানুষের জন্য। সঙ্গে দিলেন দৈনন্দিন জীবন থেকে একটা যুক্তি: কিয়ামতের আগে আলীকে ওঠানোর কথা থাকলে আমরা তাঁর স্ত্রীদের বিয়ে করতাম না, তাঁর মীরাসও ভাগ করতাম না।"
+          },
+          {
+            "en": "The point taken here is Ibn Abbas's own: the verse speaks of the general resurrection of all people, and it is not to be bent toward one man's return. This article names no group and passes no judgement on anyone's creed; the report is kept for its method. A verse's plain generality is part of its meaning. Ibn Abbas answered a reading by returning it to what the words say, and he tested it against how the community had actually lived after a death: wives remarried and an estate divided.",
+            "bn": "এখানে যে কথাটা নেওয়া হলো, তা ইবন আব্বাস (রাঃ)-এর নিজের: আয়াতটি সব মানুষের সাধারণ পুনরুত্থানের কথা বলে, একজন মানুষের ফিরে আসার দিকে একে বাঁকানো যায় না। এ লেখা কোনো দলের নাম নেয় না, কারও আকীদা নিয়ে রায়ও দেয় না। বর্ণনাটি রাখা হলো তার পদ্ধতির জন্য। আয়াতের সাধারণ অর্থও তার অর্থেরই অংশ। ইবন আব্বাস (রাঃ) একটা ব্যাখ্যার জবাব দিলেন শব্দগুলোর দিকে ফিরিয়ে নিয়ে। তারপর মিলিয়ে দেখলেন, কারও মৃত্যুর পর উম্মাহ বাস্তবে কী করেছে: স্ত্রীরা আবার বিয়ে করেছেন, মীরাস ভাগ হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Son of Adam's Lie",
+          "bn": "আদম সন্তানের মিথ্যারোপ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings under this verse a divine saying that he cites from al-Bukhari through Abu Hurayrah (RA), and al-Bukhari has it so, at 4974. Al-Bukhari also has it through Ibn Abbas (RA), at 4482. Its place in his Sahih is its grading. Neither wording names this verse, so it is a general narration that al-Qurtubi brings for its subject, not a report of the verse's occasion. The shorter wording, from Ibn Abbas, is quoted whole in the next paragraph, in the collection's English.",
+            "bn": "কুরতুবী এ আয়াতের আলোচনায় একটি হাদীসে কুদসী আনেন, আবু হুরায়রা (রাঃ) থেকে বুখারীর বরাতে। বুখারীতে তা আছে ৪৯৭৪ নম্বরে। বুখারী একই হাদীস ইবন আব্বাস (রাঃ) থেকেও এনেছেন, ৪৪৮২ নম্বরে। তাঁর সহীহ গ্রন্থে স্থান পাওয়াই এর মানের পরিচয়। তবে কোনো বর্ণনাতেই এ আয়াতের নাম নেই। তাই এটি সাধারণ একটি হাদীস, বিষয়ের মিল দেখে কুরতুবী এখানে এনেছেন, আয়াত নাযিলের প্রেক্ষাপট হিসেবে নয়। ইবন আব্বাস (রাঃ)-এর ছোট বর্ণনাটি পরের অনুচ্ছেদে পুরোটা উদ্ধৃত হলো।"
+          },
+          {
+            "en": "In Sahih al-Bukhari (4482), Ibn Abbas (RA) narrates that the Prophet ﷺ said, \"Allah said, 'The son of Adam tells a lie against me though he has no right to do so, and he abuses Me though he has no right to do so. As for his telling a lie against Me, it is that he claims that I cannot recreate him as I created him before; and as for his abusing Me, it is his statement that I have offspring. No! Glorified be Me! I am far from taking a wife or offspring.' \"",
+            "bn": "সহীহ বুখারীতে (৪৪৮২) ইবন আব্বাস (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"আল্লাহ বলেন, আদম সন্তান আমাকে মিথ্যাবাদী বলেছে, অথচ সে অধিকার তার ছিল না। সে আমাকে গালি দিয়েছে, অথচ সে অধিকারও তার ছিল না। আমাকে মিথ্যাবাদী বলা হলো তার এই দাবি যে, সে যেমন ছিল তেমন করে তাকে আবার ফিরিয়ে আনার ক্ষমতা আমার নেই। আর আমাকে গালি দেওয়া হলো তার এই কথা যে, আমার সন্তান আছে। আমি পবিত্র, স্ত্রী বা সন্তান গ্রহণ করা থেকে আমি বহু ঊর্ধ্বে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The link to this verse lies in the first half. The oath of 16:38 is a denial of exactly this kind: the claim that Allah cannot bring a person back as he was. In Abu Hurayrah's wording, Allah adds that the first creation was not easier for Him than the new creation. At-Tabari also relays a version through 'Ata' ibn Abi Rabah from Abu Hurayrah in which this verse itself is quoted. It comes through his chain alone and is not graded there, so it is mentioned here and not quoted.",
+            "bn": "এ আয়াতের সঙ্গে যোগসূত্রটা হাদীসের প্রথম ভাগে। ১৬:৩৮-এর কসম ঠিক এ ধরনেরই অস্বীকার: আল্লাহ মানুষকে আগের মতো ফিরিয়ে আনতে পারবেন না, এই দাবি। আবু হুরায়রা (রাঃ)-এর বর্ণনায় আল্লাহ আরও বলেন, প্রথমবারের সৃষ্টি তাঁর কাছে নতুন সৃষ্টির চেয়ে সহজ ছিল না। তাবারী আতা ইবন আবী রাবাহের সূত্রে আবু হুরায়রা (রাঃ) থেকে আরেকটি বর্ণনা আনেন, যার ভেতরে এ আয়াতটিই উদ্ধৃত আছে। সেটি কেবল তাঁর নিজের সনদে এসেছে, সেখানে তার মানও যাচাই করা হয়নি। তাই এখানে শুধু তার উল্লেখ রইল, উদ্ধৃতি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Their Oath and His Promise",
+          "bn": "তাদের কসম আর তাঁর ওয়াদার মাঝে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people, the idolaters of Quraysh in at-Tabari's words, who swore by Allah that He would not raise the dead, and the answer Allah gave them. It licenses nothing against any living person or community. It does not let a reader treat a doubting neighbour, a relative who struggles with the Hereafter, or anyone who disagrees today as the swearers of this verse. The reply to them was Allah's, and it was a promise, not a sentence passed by us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তাই বর্ণনা করে: কিছু মানুষ, তাবারীর ভাষায় কুরাইশের মুশরিকরা, আল্লাহর নামে কসম খেয়েছিল যে তিনি মৃতদের ওঠাবেন না, আর আল্লাহ তাদের জবাব দিয়েছেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। সন্দেহে ভোগা প্রতিবেশী, আখিরাত নিয়ে দ্বিধায় থাকা আত্মীয়, কিংবা আজ যে দ্বিমত করছে, তাকে এ আয়াতের কসমকারী বানানোর সুযোগ এখানে নেই। তাদের জবাব দিয়েছেন আল্লাহ, আর সে জবাব ছিল একটা ওয়াদা, আমাদের দেওয়া কোনো রায় নয়।"
+          },
+          {
+            "en": "Most of us would never swear what they swore. The harder question is quieter: do I live as if the promise were real? A person can affirm the resurrection with his tongue and still plan, spend, speak and wrong others as though nothing will be asked. The verse sets two certainties side by side: a heavy oath resting on a guess about what Allah can do, and a promise resting on Allah Himself. My life leans on one of them, whatever my words say.",
+            "bn": "ওদের মতো কসম আমাদের প্রায় কেউই খাবে না। আসল প্রশ্নটা আরও নিঃশব্দ: আমি কি এমনভাবে বাঁচি, যেন ওয়াদাটা সত্যি? মুখে পুনরুত্থান মেনে নিয়েও মানুষ এমনভাবে পরিকল্পনা করতে পারে, খরচ করতে পারে, কথা বলতে পারে, অন্যের উপর যুলম করতে পারে, যেন কিছুই জিজ্ঞেস করা হবে না। আয়াতটি দুটি নিশ্চয়তা পাশাপাশি রাখে। একটা ভারী কসম, যার ভিত্তি আল্লাহ কী পারেন সে বিষয়ে মানুষের অনুমান। আরেকটা ওয়াদা, যার ভিত্তি আল্লাহ নিজে। মুখে যা-ই বলি, আমার জীবন এ দুটির একটির উপর ভর দিয়ে চলে।"
+          },
+          {
+            "en": "Al-Qurtubi's wonder can turn on me as well. Do I honour Allah's name in an oath or a promise and then act as though His word may not come true? A small practice follows. Keep the promises you make in His name. When the Hereafter is mocked in front of you, answer briefly and clearly, without contempt. And let the verse's own words close the day: bala, wa'dan 'alayhi haqqan. Yes. A promise binding on Him, in truth.",
+            "bn": "কুরতুবীর সেই বিস্ময় আমার দিকেও ফিরতে পারে। আমি কি কসমে বা ওয়াদায় আল্লাহর নামকে সম্মান দিই, তারপর এমনভাবে চলি যেন তাঁর কথা সত্য না-ও হতে পারে? এখান থেকে ছোট একটা অভ্যাস নেওয়া যায়। আল্লাহর নামে যে ওয়াদা করেন, তা রক্ষা করুন। আপনার সামনে কেউ আখিরাত নিয়ে ঠাট্টা করলে সংক্ষেপে, পরিষ্কার ভাষায় জবাব দিন, তাচ্ছিল্য ছাড়া। আর দিনটা শেষ করুন আয়াতের নিজের কথায়: বালা, ওয়া'দান আলাইহি হাক্কা। হ্যাঁ, অবশ্যই। এ তাঁর উপর এক সত্য ওয়াদা।"
+          }
+        ]
+      }
+    ]
+  },
   "16:39": {
     "sections": [
       {

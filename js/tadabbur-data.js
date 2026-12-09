@@ -46797,6 +46797,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wait for death or Allah's command to make you change. Turn to Him now, and own the wrong you do to yourself instead of blaming anyone else.",
     "lessonBn": "মৃত্যু বা আল্লাহর হুকুম এসে আপনাকে বদলাবে, সেই অপেক্ষায় থাকবেন না। এখনই তাঁর দিকে ফিরুন, আর নিজের প্রতি করা যুলমের দায় অন্যের উপর না চাপিয়ে নিজে স্বীকার করুন।"
+  },
+  "16:38": {
+    "reflectionEn": "They swore by Allah, and swore hard, that Allah will not raise anyone who dies. The oath honours Him in one breath and limits Him in the next: His name is great enough to swear by, yet He is too weak, they say, to bring back what He first made. The answer is one word, bala: yes, He will. Then comes the ground no oath can shake: a promise binding on Him, in truth. Most people do not know it. I would never swear what they swore. But do I live as if the promise were real? Do my plans, my dealings and my quiet wrongs take account of a Day on which I will stand again?",
+    "reflectionBn": "তারা আল্লাহর নামে কসম খেল, খুব শক্ত কসম, যে মৃতকে আল্লাহ আর জীবিত করবেন না। এক নিঃশ্বাসে তারা তাঁকে সম্মান দেখাল, পরের নিঃশ্বাসেই তাঁকে ছোট করল। তাঁর নাম এত বড় যে তার কসম খাওয়া যায়, অথচ তাদের দাবি, যাকে তিনি প্রথমবার বানিয়েছেন তাকে ফিরিয়ে আনার সাধ্য তাঁর নেই। জবাব এল এক শব্দে: বালা, অবশ্যই করবেন। তারপর এমন এক ভিত্তি, কোনো কসম যাকে নাড়াতে পারে না: এ তাঁর উপর রাখা সত্য প্রতিশ্রুতি। অধিকাংশ মানুষ তা জানে না। ওদের মতো কসম আমি কখনো খাব না। কিন্তু আমি কি এমনভাবে বাঁচি, যেন প্রতিশ্রুতিটা সত্যি? আমার পরিকল্পনা, লেনদেন আর গোপন অন্যায়গুলো কি সেই দিনের হিসাব রাখে, যেদিন আমাকে আবার দাঁড়াতে হবে?",
+    "pointsEn": [
+      "When I use Allah's name in an oath or a promise, does what I do afterwards match the weight of that name?",
+      "Which of my habits would change this week if I lived as someone who will be raised and questioned?",
+      "Where do I treat something as impossible for Allah only because I cannot picture how it would happen?",
+      "When someone mocks the Hereafter in front of me, do I answer clearly and calmly, stay silent, or answer with contempt?",
+      "Allah does not break His promise. Which promise of mine, to Him or to another person, is still waiting to be kept?"
+    ],
+    "pointsBn": [
+      "কসম বা ওয়াদায় যখন আল্লাহর নাম নিই, পরে আমার কাজ কি সেই নামের ওজন রাখে?",
+      "আমাকে আবার জীবিত করে জিজ্ঞেস করা হবে, এ কথা মাথায় রেখে বাঁচলে এ সপ্তাহে আমার কোন অভ্যাসগুলো বদলে যেত?",
+      "কোনো কিছু কীভাবে ঘটবে তা কল্পনা করতে পারি না বলেই কি আমি সেটাকে আল্লাহর জন্য অসম্ভব ভেবে বসি?",
+      "আমার সামনে কেউ আখিরাত নিয়ে ঠাট্টা করলে আমি কি শান্তভাবে পরিষ্কার জবাব দিই, চুপ করে থাকি, নাকি তাচ্ছিল্য দিয়ে জবাব দিই?",
+      "আল্লাহ তাঁর ওয়াদা ভাঙেন না। আল্লাহকে বা কোনো মানুষকে দেওয়া আমার কোন ওয়াদাটা এখনো পূরণের অপেক্ষায় পড়ে আছে?"
+    ],
+    "lessonEn": "Allah has promised to raise the dead, and He does not break His word. Live today as one who will stand before Him, and keep your own promises too.",
+    "lessonBn": "আল্লাহ মৃতদের আবার জীবিত করার ওয়াদা দিয়েছেন, আর তিনি নিজের কথা ভাঙেন না। আজ এমনভাবে বাঁচুন যেন আপনাকে তাঁর সামনে দাঁড়াতে হবে, আর নিজের ওয়াদাগুলোও রক্ষা করুন।"
   }
 };
 
