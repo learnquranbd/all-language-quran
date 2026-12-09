@@ -47075,6 +47075,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never let fear of want make you see a child or any dependant as a burden; Allah provides for them and for you.",
     "lessonBn": "অভাবের ভয়ে কোনো সন্তান বা নির্ভরশীল মানুষকে কখনো বোঝা ভাববেন না; আল্লাহই তাদের রিযক দেন, আপনাকেও।"
+  },
+  "17:2": {
+    "reflectionEn": "Straight after carrying His servant by night, the surah turns to an older gift: Allah gave Musa the Book and made it guidance for the Children of Israel. And what the verse says that guidance asks of them is short: that you not take, besides Me, a wakil. A wakil is the one you hand your affairs to, the one you lean on when you cannot carry them yourself. Everyone has one. The only question is who. A job, a patron, a savings account, someone whose approval I cannot live without? None of them owns anything of its own. A book of guidance begins by clearing that ground, so that the heart rests its full weight on the One who actually holds it.",
+    "reflectionBn": "বান্দাকে রাতের বেলা নিয়ে যাওয়ার কথা বলেই সূরাটি ফিরে তাকায় আরও পুরোনো এক দানের দিকে। আল্লাহ মূসা (আঃ)-কে কিতাব দিয়েছিলেন, আর সেটাকে বানিয়েছিলেন বনী ইসরাঈলের জন্য হিদায়াত। আয়াতে সেই হিদায়াতের দাবিটা ছোট্ট: আমাকে ছাড়া আর কাউকে ওয়াকীল বানিয়ো না। ওয়াকীল সে, যার হাতে মানুষ নিজের কাজকর্ম সঁপে দেয়, নিজে যখন বোঝা বইতে পারে না তখন যার উপর ভর দেয়। এমন কেউ সবারই আছে। প্রশ্ন শুধু, সে কে। চাকরি, কোনো বড় মানুষ, ব্যাংকের জমা টাকা, নাকি এমন কেউ যার খুশি ছাড়া আমার চলেই না? এদের কারও হাতে নিজের বলে কিছু নেই। হিদায়াতের কিতাব তাই শুরুতেই এই জমিটা পরিষ্কার করে দেয়, যাতে অন্তর তার পুরো ভার রাখে তাঁরই উপর, যাঁর হাতে আসলেই সব।",
+    "pointsEn": [
+      "When a worry lands on me, whose name comes to mind first, and how long before I turn to Allah?",
+      "What have I quietly made the keeper of my affairs: a salary, a contact, a person's goodwill?",
+      "If this one demand is what the verse names from the guidance given to Musa, what in my own religious life have I placed ahead of it?",
+      "Where do I do the work that is mine and still refuse to rest in Allah, or rest in Him and leave the work undone?",
+      "Which of my fears would shrink if I truly believed no one but Allah holds my affairs?"
+    ],
+    "pointsBn": [
+      "কোনো দুশ্চিন্তা চেপে বসলে প্রথমে কার নাম মনে আসে? আল্লাহর দিকে ফিরতে আমার কতক্ষণ লাগে?",
+      "নিজের অজান্তে কাকে আমি আমার কাজকর্মের রক্ষক বানিয়ে ফেলেছি: বেতন, চেনাজানা লোক, নাকি কারও সুনজর?",
+      "মূসা (আঃ)-কে দেওয়া হিদায়াত থেকে আয়াতটি যদি এই একটি দাবিই তুলে আনে, তবে আমার দ্বীনদারির কোন জিনিসটা আমি এর আগে বসিয়ে রেখেছি?",
+      "কোথায় আমি নিজের ভাগের কাজটা করেও আল্লাহর উপর ভরসা করতে পারি না? আর কোথায় ভরসার কথা বলে কাজটাই ফেলে রাখি?",
+      "আল্লাহ ছাড়া কেউ আমার কাজের মালিক নয়, এ কথা সত্যিই বিশ্বাস করলে আমার কোন ভয়গুলো ছোট হয়ে যেত?"
+    ],
+    "lessonEn": "Hand your affairs to Allah alone, and lean on no one besides Him as though they held what only He holds.",
+    "lessonBn": "নিজের সব কাজ শুধু আল্লাহর হাতে সঁপে দিন। তাঁকে ছাড়া আর কারও উপর এমনভাবে ভর দেবেন না, যেন যা কেবল তাঁর হাতে তা তাদের হাতে।"
   }
 };
 

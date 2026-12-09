@@ -147,6 +147,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Night Journey to Musa",
+          "bn": "রাতের সফর থেকে মূসার কথায়"
+        },
+        "p": [
+          {
+            "en": "The surah opens with the night journey of 17:1, and its very next sentence turns to another prophet: wa-atayna Musa l-kitab, and We gave Musa (AS) the Book. Ibn Kathir explains the turn. Having told of the night journey of His servant Muhammad ﷺ, Allah follows it at once with Musa (AS), His servant, to whom He spoke. Allah often joins the mention of Musa and Muhammad, he says, and the mention of the Torah and the Qur'an.",
+            "bn": "সূরাটি শুরু হয় ১৭:১ আয়াতের রাতের সফর দিয়ে, আর ঠিক পরের বাক্যেই কথা ঘুরে যায় আরেক নবীর দিকে: ওয়া আতাইনা মূসাল কিতাব, আর আমি মূসা (আঃ)-কে কিতাব দিয়েছিলাম। এই মোড় ঘোরার ব্যাখ্যা দেন ইবন কাসীর। নিজের বান্দা মুহাম্মাদ ﷺ-এর রাতের সফরের কথা বলার পরপরই আল্লাহ উল্লেখ করেন মূসা (আঃ)-কে, যিনি তাঁর বান্দা এবং যাঁর সঙ্গে তিনি কথা বলেছেন। ইবন কাসীর বলেন, আল্লাহ প্রায়ই মূসা ও মুহাম্মাদের কথা একসঙ্গে আনেন, তাওরাত ও কুরআনের কথাও আনেন পাশাপাশি।"
+          },
+          {
+            "en": "As-Sa'di notes the same pairing and gives its reason. Their two books, he writes, are the best of books, their two laws the most complete of laws, their two prophethoods the highest of prophethoods, and their followers the most numerous of the believers. Al-Muyassar and al-Qurtubi read the pairing as two honours set side by side: as Allah honoured Muhammad ﷺ with the night journey, or in al-Qurtubi's word with the mi'raj, so He honoured Musa (AS) by giving him the Torah.",
+            "bn": "সা'দীও একই কথা লক্ষ করেন, আর এর কারণও বলেন। তাঁর ভাষায়, এই দুজনের কিতাব সব কিতাবের সেরা, দুজনের শরীয়ত সবচেয়ে পূর্ণাঙ্গ, দুজনের নবুওয়াত সবচেয়ে উঁচু, আর তাঁদের অনুসারীরাই মুমিনদের মধ্যে সংখ্যায় সবচেয়ে বেশি। মুয়াসসার ও কুরতুবী এই জোড়াকে দেখেন পাশাপাশি রাখা দুটি সম্মান হিসেবে। আল্লাহ মুহাম্মাদ ﷺ-কে সম্মানিত করেছেন রাতের সফর দিয়ে, কুরতুবীর শব্দে মি'রাজ দিয়ে। তেমনি মূসা (আঃ)-কে সম্মানিত করেছেন তাওরাত দিয়ে।"
+          },
+          {
+            "en": "The Qur'an makes the same pairing elsewhere in so many words. In 46:12: and before it was the scripture of Musa, a guide and a mercy, and this is a confirming Book in the Arabic tongue. Within this surah the thread runs on. The Book of Musa is named here, and seven verses later, in 17:9, comes this Qur'an that guides to what is most upright.",
+            "bn": "কুরআন অন্য জায়গাতেও এই জোড়া সরাসরি বলে দিয়েছে। ৪৬:১২ আয়াতে আছে: এর আগে ছিল মূসার কিতাব, পথপ্রদর্শক ও রহমত হয়ে, আর এটি আরবি ভাষায় তার সত্যায়নকারী কিতাব। এই সূরার ভেতরেও সুতোটা চলতে থাকে। এখানে মূসার কিতাবের কথা, আর সাতটি আয়াত পরে ১৭:৯ আয়াতে এই কুরআনের কথা, যা সবচেয়ে সোজা পথ দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glory Be, Then We Gave",
+          "bn": "সুবহানা, তারপর আতাইনা"
+        },
+        "p": [
+          {
+            "en": "The grammar of the join has drawn comment. Verse 17:1 speaks of Allah in the third person, subhana lladhi asra, glory be to Him who took His servant by night. Verse 17:2 speaks in the first person plural: wa-atayna, and We gave. At-Tabari reads the two as one statement in sense: glory be to Him who took His servant by night and gave Musa the Book. The speech then turned to atayna after opening with asra, he says, following a habit of the Arabs he had explained earlier: opening with a report about someone absent, then returning to address.",
+            "bn": "দুই আয়াতের এই জোড়ার ব্যাকরণ নিয়েও কথা হয়েছে। ১৭:১ আয়াত আল্লাহর কথা বলে 'তিনি' দিয়ে: সুবহানাল্লাযী আসরা, পবিত্র তিনি, যিনি তাঁর বান্দাকে রাতে নিয়ে গেছেন। ১৭:২ আয়াতে বক্তা নিজেই, 'আমি' দিয়ে: ওয়া আতাইনা, আর আমি দিয়েছি। তাবারী দুটিকে অর্থের দিক থেকে একটি বক্তব্য ধরে পড়েন। অর্থাৎ পবিত্র তিনি, যিনি বান্দাকে রাতে নিয়ে গেছেন এবং মূসাকে কিতাব দিয়েছেন। আসরা দিয়ে শুরু করে কথাটা পরে আতাইনা-তে ফিরে এসেছে। তাবারী বলেন, এটা আরবদের এক পরিচিত রীতি, যা তিনি আগেই ব্যাখ্যা করেছেন। অনুপস্থিত কারও সম্পর্কে খবর দিয়ে শুরু করা হয়, তারপর ফিরে আসা হয় সরাসরি সম্বোধনে।"
+          },
+          {
+            "en": "Al-Qurtubi records two explanations, each under qila, it is said. On the first, the sense is at-Tabari's: glory be to Him who took His servant by night and gave Musa the Book, the speech moving out of the third person into Allah's report about Himself. On the second, asra in 17:1 already means asrayna, We took by night, as the words that follow show: li-nuriyahu min ayatina, that We might show him of Our signs. Wa-atayna is then joined to it by meaning rather than by outward form.",
+            "bn": "কুরতুবী দুটি ব্যাখ্যা উল্লেখ করেন, দুটিই 'বলা হয়' বলে। প্রথমটিতে অর্থ তাবারীর মতোই: পবিত্র তিনি, যিনি বান্দাকে রাতে নিয়ে গেছেন আর মূসাকে কিতাব দিয়েছেন। কথা এখানে 'তিনি' ছেড়ে চলে আসে আল্লাহর নিজের সম্পর্কে নিজের খবরে। দ্বিতীয় ব্যাখ্যায় ১৭:১ আয়াতের আসরা শব্দটিই আসলে আসরাইনা, আমি রাতে নিয়ে গেছি। তার প্রমাণ পরের কথাটি: লিনুরিয়াহু মিন আয়াতিনা, যাতে আমি তাঁকে আমার কিছু নিদর্শন দেখাই। এই হিসেবে ওয়া আতাইনা আগের কথার সঙ্গে যুক্ত হয়েছে বাহ্যিক রূপে নয়, অর্থের দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made It, or Made Him",
+          "bn": "কিতাবকে, নাকি মূসাকে"
+        },
+        "p": [
+          {
+            "en": "The Book given to Musa (AS) is the Torah. At-Tabari, Ibn Kathir, as-Sa'di, al-Qurtubi and al-Muyassar all say so in plain words, and al-Baghawi's short note does not stop on the point. Then comes wa-ja'alnahu hudan, and We made it a guidance, and a small question follows: to what does the pronoun -hu refer? Ibn Kathir answers at once: the Book. At-Tabari's paraphrase says the same, and We made the Book, which is the Torah, a clear statement of the truth.",
+            "bn": "মূসা (আঃ)-কে দেওয়া কিতাব হলো তাওরাত। তাবারী, ইবন কাসীর, সা'দী, কুরতুবী ও মুয়াসসার সবাই স্পষ্ট ভাষায় এ কথা বলেন। বাগাভীর সংক্ষিপ্ত টীকা এ প্রসঙ্গে থামেনি। এরপর আসে ওয়া জাআলনাহু হুদান, আর আমি একে হিদায়াত বানিয়েছি। এখানে ছোট্ট একটা প্রশ্ন ওঠে: 'হু', অর্থাৎ 'একে', কার দিকে ইঙ্গিত করছে? ইবন কাসীর সঙ্গে সঙ্গে উত্তর দেন: কিতাবের দিকে। তাবারীর ব্যাখ্যাও একই: আমি কিতাবকে, অর্থাৎ তাওরাতকে, সত্যের সুস্পষ্ট বিবরণ বানিয়েছি।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same first: that Book. Then, under qila, he records a second view, that the pronoun refers to Musa (AS) himself, so that it is the prophet who is made a guidance for his people. He sets the two down without arguing between them, and the article leaves them so. Either way the verb belongs to Allah: wa-ja'alnahu, and We made it, or him. Neither the Book nor the prophet is a guidance of its own accord. Each is made so by the One who gave it.",
+            "bn": "কুরতুবীও প্রথমে একই কথা বলেন: সেই কিতাব। তারপর 'বলা হয়' বলে দ্বিতীয় একটি মত আনেন। সে মতে সর্বনামটি মূসা (আঃ)-কে বোঝায়, অর্থাৎ নবীকেই তাঁর জাতির জন্য হিদায়াত বানানো হয়েছে। দুটি মতের মধ্যে তিনি কোনো তর্ক তোলেন না, আমরাও এখানে মীমাংসা করছি না। তবে যেভাবেই পড়া হোক, কাজটা আল্লাহর: আমি বানিয়েছি, কিতাবকে কিংবা মূসাকে। কিতাব হোক বা নবী, কোনোটিই নিজে থেকে হিদায়াত নয়। যিনি দিয়েছেন, তিনিই তাদের হিদায়াত বানিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of the Dark, Into Light",
+          "bn": "অন্ধকার ছেড়ে আলোর পথে"
+        },
+        "p": [
+          {
+            "en": "What did that guidance consist of? At-Tabari answers precisely: Allah made the Torah a clear statement of the truth, bayan, and a pointer for them to the clear road of what is right, in what He made obligatory on them, what He commanded them and what He forbade them. Guidance, on his reading, is a map of duties, commands and prohibitions. Al-Muyassar uses kindred words, bayan for the truth and irshad, direction, for the Children of Israel. Ibn Kathir glosses hudan as hadiyan, a guide.",
+            "bn": "সেই হিদায়াতের ভেতরে কী ছিল? তাবারী খুব নির্দিষ্ট করে উত্তর দেন। আল্লাহ তাওরাতকে বানিয়েছেন সত্যের সুস্পষ্ট বিবরণ, আর তাদের জন্য সঠিক পথের নিশানা। যা তিনি তাদের উপর ফরজ করেছেন, যার আদেশ দিয়েছেন আর যা থেকে নিষেধ করেছেন, সব কিছুতে। তাঁর পাঠে হিদায়াত হলো দায়িত্ব, আদেশ আর নিষেধের এক নকশা। মুয়াসসারও কাছাকাছি শব্দ ব্যবহার করেন: সত্যের বয়ান, আর বনী ইসরাঈলের জন্য ইরশাদ, অর্থাৎ পথনির্দেশ। ইবন কাসীর হুদা শব্দের ব্যাখ্যা দেন হাদিয়ান দিয়ে, মানে পথপ্রদর্শক।"
+          },
+          {
+            "en": "As-Sa'di frames the same thing as movement: they are guided by it, through the darknesses of ignorance, to knowledge of the truth. At-Tabari, after saying that the people of interpretation held views like his own, relays Qatada in a close picture: Allah made it a guidance for them that brings them out of the darknesses into the light, and He made it a mercy for them. Qatada's added word, mercy, matches the Qur'an's own pairing for the Book of Musa in 46:12: a guide and a mercy.",
+            "bn": "সা'দী একই কথাকে দেখেন চলার ছবি হিসেবে। মূর্খতার অন্ধকারের ভেতর দিয়ে তারা এর সাহায্যে সত্যের জ্ঞানের দিকে পথ খুঁজে পায়। তাবারী জানান, তাফসীরকারেরা তাঁর মতোই ব্যাখ্যা করেছেন, তারপর কাতাদার কথা আনেন, যার ছবিটা খুব কাছাকাছি। আল্লাহ একে তাদের জন্য হিদায়াত বানিয়েছেন, যা তাদের অন্ধকার থেকে বের করে আলোয় নিয়ে আসে, আর একে বানিয়েছেন তাদের জন্য রহমত। কাতাদার যোগ করা শব্দ রহমত মিলে যায় ৪৬:১২ আয়াতে মূসার কিতাবের জন্য কুরআনের নিজের জোড়ার সঙ্গে: পথপ্রদর্শক ও রহমত।"
+          },
+          {
+            "en": "The verse also names who received it: li-bani Isra'il, for the Children of Israel. What follows describes what the Book given to them enjoined. It describes and nothing more. It sets no present-day people, state or community on trial, and it gives no warrant for any political claim for or against anyone living. The reader's share in it lies elsewhere, in the command itself, which the Qur'an carries to every reader in its own voice.",
+            "bn": "আয়াতটি কারা এটা পেয়েছিল তাও বলে দেয়: লিবানী ইসরাঈল, বনী ইসরাঈলের জন্য। এরপর যা আসে, তা সেই কিতাব তাদের কী নির্দেশ দিয়েছিল তারই বর্ণনা। এটুকু বর্ণনাই, এর বেশি কিছু নয়। বর্তমানের কোনো জাতি, রাষ্ট্র বা সম্প্রদায়কে এ আয়াত কাঠগড়ায় তোলে না। জীবিত কারও পক্ষে বা বিপক্ষে কোনো রাজনৈতিক দাবির ভিত্তিও এখানে নেই। পাঠকের ভাগ অন্য জায়গায়: আদেশটির মধ্যে, যা কুরআন নিজের ভাষায় প্রত্যেক পাঠকের কাছে পৌঁছে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken To, or Spoken Of",
+          "bn": "সরাসরি ডাক, নাকি তাদের খবর"
+        },
+        "p": [
+          {
+            "en": "Next comes alla tattakhidhu, that you not take, and here the reciters differ. At-Tabari reports that the general body of the reciters of Madinah and Kufa read tattakhidhu with ta, addressing the hearers: We gave Musa the Book on the terms that you, O Children of Israel, not take a wakil besides Me. Some reciters of Basra read yattakhidhu with ya, as a report about the Children of Israel: We made it guidance for them, that they not take a wakil besides Me.",
+            "bn": "এরপর আসে আল্লা তাত্তাখিযূ, যেন তোমরা গ্রহণ না করো। এখানে কারীদের পাঠে পার্থক্য আছে। তাবারী জানান, মদীনা ও কূফার অধিকাংশ কারী পড়েছেন 'তা' দিয়ে, তাত্তাখিযূ, শ্রোতাদের সরাসরি সম্বোধন করে। অর্থ দাঁড়ায়: আমি মূসাকে কিতাব দিয়েছি এই শর্তে যে, হে বনী ইসরাঈল, তোমরা আমাকে ছাড়া কাউকে ওয়াকীল বানাবে না। বসরার কিছু কারী পড়েছেন 'ইয়া' দিয়ে, ইয়াত্তাখিযূ। তখন এটা বনী ইসরাঈল সম্পর্কে খবর: আমি একে তাদের জন্য হিদায়াত বানিয়েছি, যাতে তারা আমাকে ছাড়া কাউকে ওয়াকীল না বানায়।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both name the reciter of the ya reading as Abu 'Amr, with the rest reading ta. Al-Baghawi gives the grounds of each: ya, because it is a report about them; ta, in the sense of 'We said to them: do not take.' Al-Qurtubi, right after the ta reading, says this is then of the kind called talwin al-khitab, a varying of the address. On that reading the verse does pass from speaking about Musa and his people to speaking to them.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই 'ইয়া'-র পাঠের কারীর নাম বলেন: আবু আমর। বাকিরা পড়েছেন 'তা' দিয়ে। বাগাভী দুই পাঠেরই কারণ দেখান। 'ইয়া', কারণ এটা তাদের সম্পর্কে খবর। আর 'তা'-র অর্থ: আমি তাদের বলেছিলাম, তোমরা গ্রহণ কোরো না। 'তা'-র পাঠ উল্লেখ করার ঠিক পরেই কুরতুবী বলেন, এটা তালভীনুল খিতাবের অন্তর্ভুক্ত, অর্থাৎ সম্বোধনের ধরন বদলানো। আয়াতটি মূসা ও তাঁর জাতির কথা বলতে বলতে হঠাৎ তাদেরকেই সম্বোধন করে বসে।"
+          },
+          {
+            "en": "At-Tabari then rules on the pair. They are two readings sound in meaning, he says, in agreement and not in conflict, and whichever of them a reciter follows, he has hit what is right. He prefers the reading with ta only because it is better known in recitation and more widely spread among the reciters than the reading with ya. By his own account, then, the sense does not change: whether the Book speaks to them or about them, the demand it carries is the same.",
+            "bn": "এরপর তাবারী দুই পাঠ নিয়ে রায় দেন। তাঁর ভাষায়, দুটিই অর্থের দিক থেকে সঠিক পাঠ, একটি আরেকটির সঙ্গে মেলে, বিরোধ নেই। যে কারী যেটিই পড়ুন, তিনি সঠিকটাই পড়েছেন। তবু তিনি 'তা'-র পাঠকে অগ্রাধিকার দেন, শুধু এ কারণে যে, পাঠ হিসেবে সেটি বেশি পরিচিত আর কারীদের মধ্যে বেশি প্রচলিত। তাবারীর নিজের কথাতেই তাই অর্থে কিছু বদলায় না। কিতাব তাদের সরাসরি বলুক বা তাদের সম্পর্কে বলুক, দাবি একটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Clause Hangs",
+          "bn": "বাক্যাংশটি জুড়েছে কীভাবে"
+        },
+        "p": [
+          {
+            "en": "A smaller question sits in the word alla itself, a fusion of an and la. How does the clause attach to what comes before it? The fetched commentators give three accounts. At-Tabari and al-Baghawi read it as bi-an la, on the terms that not: We gave Musa the Book with this, that you not take another wakil. Ibn Kathir reads it as li-alla, lest, which gives purpose: the Book was made a guide so that they would not take one. Al-Qurtubi also reports this construction, under qila.",
+            "bn": "আরও ছোট একটি প্রশ্ন লুকিয়ে আছে 'আল্লা' শব্দটির ভেতরেই, যা 'আন' ও 'লা' মিলে তৈরি। এই অংশটি আগের কথার সঙ্গে কীভাবে যুক্ত? যে তাফসীরগুলো আমরা দেখেছি, তাতে তিনটি ব্যাখ্যা পাওয়া যায়। তাবারী ও বাগাভী একে পড়েন 'বিআন লা' হিসেবে, অর্থাৎ এই শর্তে যে না। মানে, আমি মূসাকে কিতাব দিয়েছি এ কথা দিয়ে যে, তোমরা অন্য কাউকে ওয়াকীল বানাবে না। ইবন কাসীর পড়েন 'লিআল্লা', যাতে না, অর্থাৎ উদ্দেশ্য বোঝাতে: কিতাবকে পথপ্রদর্শক বানানো হয়েছে, যেন তারা কাউকে ওয়াকীল না বানায়। কুরতুবীও 'বলা হয়' বলে এ গঠনটি উল্লেখ করেন।"
+          },
+          {
+            "en": "The third account is al-Farra's, which al-Qurtubi relays: the implied sense is 'We charged him in the Book that you not take a wakil besides Me.' On this reading alla tattakhidhu is the content of a charge laid on Musa (AS) for his people. As-Sa'di holds the ideas together: We said that to them, he writes, and We sent the Book down to them for that, so that they would worship Allah alone. None of the fetched texts refutes another, and the article leaves them side by side.",
+            "bn": "তৃতীয় ব্যাখ্যাটি ফাররার, কুরতুবী তা উদ্ধৃত করেন। তাঁর মতে উহ্য অর্থ হলো: আমি কিতাবে তাঁকে নির্দেশ দিয়ে রেখেছিলাম যে, তোমরা আমাকে ছাড়া কাউকে ওয়াকীল বানাবে না। এ পাঠে আল্লা তাত্তাখিযূ হলো সেই নির্দেশের বিষয়বস্তু, যা তাঁর জাতির জন্য মূসা (আঃ)-কে দেওয়া হয়েছিল। সা'দী দুই ধারণাকে একসঙ্গে ধরেন। তাঁর ভাষায়: আমি তাদের এ কথা বলেছি, আর এ উদ্দেশ্যেই তাদের কাছে কিতাব নাযিল করেছি, যাতে তারা কেবল আল্লাহরই ইবাদত করে। তাফসীরগুলো এই ব্যাখ্যাগুলো পাশাপাশি রেখেছে, কেউ কাউকে খণ্ডন করেনি। আমরাও সেখানেই রেখে দিচ্ছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guardian, Partner, or Surety",
+          "bn": "অভিভাবক, শরিক, নাকি জিম্মাদার"
+        },
+        "p": [
+          {
+            "en": "The weight of the verse falls on its last word, wakil. Al-Qurtubi gives the base sense: the wakil is whoever a matter is entrusted to. At-Tabari, noting that he has explained the word before, renders the verse here as: that you not take, besides Me, a hafiz for yourselves, a keeper who watches over you. Ibn Kathir widens it to three meanings: a wali, a protector; a nasir, a helper; and a ma'bud, an object of worship. Al-Muyassar joins the first and last: a wali or an object of worship to whom they hand their affairs.",
+            "bn": "আয়াতের ভার পড়েছে শেষ শব্দটিতে: ওয়াকীল। কুরতুবী মূল অর্থটা দেন। ওয়াকীল সে, যার হাতে কোনো কাজ সঁপে দেওয়া হয়। তাবারী বলেন, শব্দটির অর্থ তিনি আগেই ব্যাখ্যা করেছেন। এখানে আয়াতের অর্থ দাঁড় করান এভাবে: আমাকে ছাড়া নিজেদের জন্য কোনো হাফীয বানিয়ো না, মানে এমন কাউকে, যে তোমাদের রক্ষা করে ও দেখে রাখে। ইবন কাসীর অর্থটা তিনটি দিকে ছড়িয়ে দেন: ওয়ালী, অর্থাৎ অভিভাবক; নাসীর, অর্থাৎ সাহায্যকারী; আর মা'বূদ, অর্থাৎ যার ইবাদত করা হয়। মুয়াসসার প্রথম ও শেষটিকে মিলিয়ে বলেন: এমন অভিভাবক বা উপাস্য, যার হাতে তারা নিজেদের কাজকর্ম সঁপে দেয়।"
+          },
+          {
+            "en": "Others name the relation more narrowly. Al-Qurtubi reports from al-Kalbi a lord on whom they rely in their affairs, and from al-Farra' two glosses: a kafil, a surety for their affairs, and kafi, one who suffices. Al-Baghawi pairs two words, rabb and kafil, lord and guarantor. As-Sa'di describes the One they should take as wakil: the one who manages for them the affairs of their religion and their world, so that they do not attach themselves to any creature besides Him, creatures who own nothing and benefit them in nothing.",
+            "bn": "অন্যরা সম্পর্কটাকে আরও নির্দিষ্ট করে বলেন। কুরতুবী কালবী থেকে আনেন: এমন রব, যার উপর তারা নিজেদের কাজে ভরসা করে। আর ফাররা থেকে আনেন দুটি অর্থ। একটি কাফীল, অর্থাৎ তাদের কাজের জিম্মাদার। অন্যটি কাফী, অর্থাৎ যিনি যথেষ্ট। বাগাভী দুটি শব্দ পাশাপাশি রাখেন: রব ও কাফীল, প্রতিপালক ও জামিন। সা'দী বর্ণনা করেন, কাকে ওয়াকীল বানানো উচিত। তিনি সেই সত্তা, যিনি তাদের দ্বীন ও দুনিয়ার কাজ সামলান। ফলে তারা আল্লাহ ছাড়া কোনো সৃষ্টির সঙ্গে নিজেদের বেঁধে রাখবে না, কারণ সৃষ্টির হাতে কিছুই নেই, আর তারা কোনো উপকারও করতে পারে না।"
+          },
+          {
+            "en": "Mujahid gives the sharpest gloss: wakil here means sharik, a partner. At-Tabari reports it by its chain through Ibn Abi Najih and then explains what Mujahid saw in the word. It is as though, he writes, Mujahid held that whoever sets up anything besides Allah in His place has made it His partner, and a wakil for himself in Allah's place. On this view, a trustee set in Allah's place is already a partner.",
+            "bn": "সবচেয়ে কড়া ব্যাখ্যাটি মুজাহিদের: এখানে ওয়াকীল মানে শারীক, অর্থাৎ শরিক। তাবারী ইবন আবী নাজীহের সূত্রে সনদসহ কথাটি আনেন, তারপর ব্যাখ্যা করেন মুজাহিদ শব্দটিতে কী দেখেছিলেন। তাঁর ভাষায়, মুজাহিদ যেন মনে করতেন, যে আল্লাহ ছাড়া অন্য কিছুকে আল্লাহর জায়গায় বসায়, সে সেটিকে আল্লাহর শরিক বানায়, আর নিজের জন্য বানায় আল্লাহর জায়গায় বসানো ওয়াকীল। এ মতে আল্লাহর জায়গায় বসানো ভরসার পাত্র আসলে শরিকই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent to Every Prophet",
+          "bn": "প্রত্যেক নবীর কাছে একই বাণী"
+        },
+        "p": [
+          {
+            "en": "Why is this the command the verse names as the content of that guidance? Ibn Kathir gives the ground: Allah revealed to every prophet He sent that he worship Him alone, with no partner. The Qur'an says as much in 21:25: We sent no messenger before you except that We revealed to him that there is no god but Me, so worship Me. And the word itself returns in 73:9, addressed to the Prophet ﷺ: there is no god but He, so take Him as wakil.",
+            "bn": "সেই হিদায়াতের বিষয় হিসেবে আয়াতটি এই আদেশটিকেই কেন সামনে আনল? ইবন কাসীর কারণটা বলেন: আল্লাহ যত নবী পাঠিয়েছেন, প্রত্যেকের কাছে ওহী পাঠিয়েছেন যে, শরিক ছাড়া কেবল তাঁরই ইবাদত করতে হবে। কুরআনও ২১:২৫ আয়াতে একই কথা বলে: তোমার আগে আমি যে রাসূলই পাঠিয়েছি, তার কাছে ওহী পাঠিয়েছি যে, আমি ছাড়া কোনো ইলাহ নেই, অতএব আমারই ইবাদত করো। আর শব্দটি নিজেই ফিরে আসে ৭৩:৯ আয়াতে, নবী ﷺ-কে সম্বোধন করে: তিনি ছাড়া কোনো ইলাহ নেই, অতএব তাঁকেই ওয়াকীল বানাও।"
+          },
+          {
+            "en": "No hadith is attached to this verse in the commentaries fetched for it, and none is brought here. As-Sa'di's phrase names the hidden cost of any other wakil: creatures who own nothing and can do nothing for us. A salary, a patron, a reputation, the goodwill of one person can each be a means. What the verse rules out is making any of them the one on whom our affairs finally rest, as if it held what only Allah holds.",
+            "bn": "যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিতে এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত নেই, তাই এখানেও কোনো হাদীস আনা হয়নি। অন্য কাউকে ওয়াকীল বানানোর গোপন খরচটা সা'দীর কথায় ধরা পড়ে: সৃষ্টির হাতে কিছু নেই, আমাদের জন্য তারা কিছুই করতে পারে না। বেতন, প্রভাবশালী কেউ, সুনাম, কোনো একজনের সুনজর, এর প্রত্যেকটা উপায় হতে পারে। আয়াত যা নিষেধ করে তা হলো এদের কাউকে এমন জায়গায় বসানো, যেন শেষ পর্যন্ত আমাদের সব কাজ তার উপরই দাঁড়িয়ে, যেন যা কেবল আল্লাহর হাতে তা তার হাতে।"
+          },
+          {
+            "en": "Read with 17:1, the order is telling. One prophet is carried by night to be shown signs; another is given a Book; and the one instruction this verse records from that Book is neither a rite nor a rule of trade but a matter of trust. Who holds my affairs? The Children of Israel were told: no one besides Me. The Qur'an, which 17:9 calls the guide to what is most upright, puts the same question to its own reader.",
+            "bn": "১৭:১ আয়াতের সঙ্গে মিলিয়ে পড়লে ক্রমটা নিজেই কথা বলে। একজন নবীকে রাতে নিয়ে যাওয়া হলো নিদর্শন দেখাতে। আরেকজনকে দেওয়া হলো কিতাব। আর সেই কিতাব থেকে এ আয়াত যে একটি নির্দেশ তুলে আনল, তা কোনো ইবাদতের রীতি নয়, লেনদেনের বিধানও নয়। তা ভরসার প্রশ্ন: আমার কাজকর্ম কার হাতে? বনী ইসরাঈলকে বলা হয়েছিল: আমাকে ছাড়া আর কারও হাতে নয়। ১৭:৯ আয়াত যে কুরআনকে সবচেয়ে সোজা পথের দিশারি বলেছে, সেই কুরআন তার নিজের পাঠকের সামনেও একই প্রশ্ন রাখে।"
+          }
+        ]
+      }
+    ]
+  },
   "17:4": {
     "sections": [
       {
