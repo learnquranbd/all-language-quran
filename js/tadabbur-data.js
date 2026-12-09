@@ -43479,6 +43479,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The truth about yourself will be spoken one day either way; say it to your Lord now, in a calm hour, while saying it still opens the door.",
     "lessonBn": "নিজের সম্পর্কে সত্য কথাটা একদিন বলতেই হবে; তাই এখনই, শান্ত সময়ে, রবের কাছে তা বলে ফেলুন, যখন বললে দরজা এখনো খোলে।"
+  },
+  "6:122": {
+    "reflectionEn": "Two people in the same street. One was dead and was brought to life, and he was given a light; he walks with it among people, in the market and in the home, seeing where to put his feet. The other stands inside layers of darkness and cannot find the way out. The verse does not ask which of them is better off. It asks whether anyone could count them as equal. Then it says why some prefer the dark: what they do has been made to look good to them. So the question turns to me. What lights my steps among people, and does it leave the prayer place with me? And which of my habits look fine only because I stopped looking at them?",
+    "reflectionBn": "একই রাস্তায় দুজন মানুষ। একজন মৃত ছিল, তাকে জীবন দেওয়া হয়েছে, সঙ্গে দেওয়া হয়েছে আলো। সেই আলো নিয়ে সে মানুষের মাঝে চলে, বাজারে আর ঘরে, কোথায় পা ফেলবে দেখে দেখে। অন্যজন দাঁড়িয়ে আছে স্তরে স্তরে অন্ধকারের ভেতর, বেরোনোর পথ পায় না। কে ভালো আছে, আয়াত সে প্রশ্ন করে না। প্রশ্ন করে, এ দুজনকে কেউ কি সমান ধরতে পারে? তারপর জানিয়ে দেয়, কেউ কেউ কেন অন্ধকারই আঁকড়ে থাকে: তাদের কাজ তাদের চোখে সুন্দর করে সাজিয়ে দেওয়া হয়েছে। প্রশ্নটা তাই আমার দিকেই ফেরে। মানুষের মাঝে আমার পা কিসের আলোয় চলে? সে আলো কি নামাজের জায়গা ছেড়ে আমার সঙ্গে বাইরেও আসে? আর আমার কোন অভ্যাসগুলো আমার কাছে ঠিক লাগে শুধু এজন্য যে ওদিকে তাকানো আমি ছেড়ে দিয়েছি?",
+    "pointsEn": [
+      "What was I before the guidance I have now, and when did I last thank Allah for the life He gave in place of that death?",
+      "When I walk among people, at work, at home or online, does anything of my faith show in where I put my feet?",
+      "Which of my habits looks good to me only because I have grown used to it, and how would it look in the light of the Qur'an?",
+      "Do I walk by the Qur'an each day, or keep it for certain occasions and walk the rest of the week in the dark?",
+      "When I see someone still in darkness, do I feel above him, or remember that my own light was given and not earned?"
+    ],
+    "pointsBn": [
+      "আজ যে হিদায়াত আমার কাছে আছে, তার আগে আমি কী ছিলাম? সেই মৃত্যুর বদলে আল্লাহ যে জীবন দিলেন, তার শুকরিয়া শেষ কবে আদায় করেছি?",
+      "কাজে, ঘরে বা অনলাইনে মানুষের মাঝে যখন চলি, আমার পা ফেলার ধরনে কি ঈমানের কোনো ছাপ দেখা যায়?",
+      "আমার কোন অভ্যাস শুধু গা-সওয়া হয়ে গেছে বলেই ভালো লাগে? কুরআনের আলোয় ধরলে সেটা কেমন দেখাত?",
+      "কুরআনের আলোয় কি আমি রোজ পথ চলি, নাকি কিছু বিশেষ উপলক্ষের জন্য তুলে রেখে বাকি সপ্তাহ অন্ধকারেই হাঁটি?",
+      "কাউকে এখনো অন্ধকারে দেখলে কি নিজেকে তার চেয়ে বড় মনে হয়? নাকি মনে পড়ে, আমার আলোও আমার উপার্জন নয়, দান?"
+    ],
+    "lessonEn": "Treat your faith as a life and a light Allah gave you, walk by it among people, and ask whether your deeds look good only because they were made to seem so.",
+    "lessonBn": "ঈমানকে আল্লাহর দেওয়া জীবন আর আলো হিসেবে দেখুন, মানুষের মাঝে সেই আলোয় চলুন, আর যাচাই করুন আপনার আমল আপনার চোখে ভালো লাগছে শুধু সাজিয়ে দেখানো হয়েছে বলেই কি না।"
   }
 };
 

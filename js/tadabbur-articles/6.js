@@ -9023,6 +9023,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:122": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question After a Quarrel",
+          "bn": "ঝগড়ার পরে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse opens with a question set in front of a waw: a-wa-man kana maytan, and is the one who was dead. It comes straight after 6:121, which warned that the devils inspire their allies to dispute with the believers about food. At-Tabari reads the two together. In his reading this sentence forbids the believers of that day from obeying the idolaters who argued with them over eating carrion, and tells them to follow instead a believer among them who had once disbelieved and whom Allah guided.",
+            "bn": "আয়াতটি শুরু হয় একটি প্রশ্ন দিয়ে, প্রশ্নের হামযা বসেছে ওয়াও-এর আগে: আওয়া মান কানা মাইতান, যে মৃত ছিল সে কি...। এর ঠিক আগে ৬:১২১, যেখানে সতর্ক করা হয়েছে যে শয়তানেরা খাবার নিয়ে মুমিনদের সঙ্গে তর্ক করতে নিজেদের বন্ধুদের মনে কথা ঢেলে দেয়। তাবারী দুটি আয়াতকে একসঙ্গে পড়েন। তাঁর ব্যাখ্যায় এ বাক্য সেদিনের মুমিনদের নিষেধ করছে, মৃত প্রাণী খাওয়া নিয়ে যে মুশরিকরা তাদের সঙ্গে তর্ক করছিল তাদের কথা মানতে। বদলে আদেশ দিচ্ছে তাদেরই মধ্যকার এক মুমিনের কথা মানতে, যে একসময় কাফির ছিল, তারপর আল্লাহ তাকে হিদায়াত দিয়েছেন।"
+          },
+          {
+            "en": "So the question at-Tabari hears is a comparison of whom to obey. Is following the man who was dead, meaning a disbeliever whom Allah then guided, like following someone who stays in the darkness, who calls you to forbid what Allah allowed and to allow what He forbade? The Muyassar keeps the same thread at the end of the verse, where it speaks of this disbeliever who disputes with you, O believers.",
+            "bn": "তাবারী তাই প্রশ্নটাকে শোনেন কার কথা মানা হবে তার তুলনা হিসেবে। যে লোক মৃত ছিল, মানে কাফির ছিল আর পরে আল্লাহ তাকে পথ দেখিয়েছেন, তার কথা মানা আর অন্ধকারে আটকে থাকা লোকের কথা মানা কি এক? সে তো আপনাকে ডাকে আল্লাহ যা হালাল করেছেন তা হারাম করতে, আর যা হারাম করেছেন তা হালাল করতে। মুয়াসসারও আয়াতের শেষে এই সুতো ধরে রাখে। সেখানে বলা হয়েছে, হে মুমিনগণ, তোমাদের সঙ্গে তর্ক করা এই কাফিরের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Silent Waw, a Doubled Ya",
+          "bn": "সাকিন ওয়াও, তাশদীদের ইয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notes that the main body of reciters read a-wa-man with the waw voweled, the hamza of the question placed in front of it. Al-Musayyabi reported from Nafi' aw man, with the waw silent, and al-Qurtubi gives an-Nahhas's view that this can be carried on the sense: look and reflect, shall I seek a judge other than Allah, the words of 6:114. Al-Baghawi records a second point from Nafi': he read mayyitan with a doubled ya here, as in 49:12 and 36:33, while the others read it light.",
+            "bn": "কুরতুবী জানান, অধিকাংশ কারী আওয়া মান পড়েছেন ওয়াও-এ যবর দিয়ে, আর প্রশ্নের হামযা বসেছে তার আগে। মুসাইয়াবী নাফি' থেকে বর্ণনা করেছেন আও মান, ওয়াও সাকিন রেখে। এ পাঠ নিয়ে কুরতুবী নাহহাসের মত উল্লেখ করেন: একে অর্থের দিক থেকে আগের কথার সঙ্গে জোড়া যায়, যেন বলা হচ্ছে, দেখো, ভেবে দেখো, আমি কি আল্লাহকে ছেড়ে অন্য বিচারক খুঁজব? এটি ৬:১১৪ আয়াতের কথা। বাগাভী নাফি' থেকে আরেকটি পাঠ লিখে রাখেন। তিনি এখানে মাইয়িতান পড়েছেন ইয়া-তে তাশদীদ দিয়ে, যেমন ৪৯:১২ ও ৩৬:৩৩ আয়াতেও। বাকিরা পড়েছেন তাশদীদ ছাড়া।"
+          },
+          {
+            "en": "Then kaman mathaluhu fi az-zulumat, literally like him whose likeness is in the darkness. Al-Qurtubi and al-Baghawi both treat mathal here as an added word that brings no meaning of its own, so the sense is simply like him who is in the darkness. Al-Qurtubi also gives the other view, that it means like him whose likeness is the likeness of a man in darkness. Note too that light is singular in the verse and darkness plural. Ibn Kathir ties the pairing of light and darkness here to the surah's opening, 6:1, where Allah made the darknesses and the light.",
+            "bn": "তারপর কামান মাসালুহু ফিয যুলুমাত, শব্দে শব্দে: তার মতো, যার উপমা অন্ধকারে। কুরতুবী ও বাগাভী দুজনেই এখানে মাসাল শব্দটিকে বাড়তি ধরেছেন, যার নিজের কোনো অর্থ নেই। ফলে মানে দাঁড়ায় সোজা: তার মতো, যে অন্ধকারে আছে। কুরতুবী অন্য মতটিও দেন: তার মতো, যার উপমা অন্ধকারে থাকা লোকের উপমা। আরেকটা জিনিস খেয়াল করার মতো। আয়াতে আলো একবচন, অন্ধকার বহুবচন। আলো আর অন্ধকারের এই জুটিকে ইবন কাসীর জুড়ে দেন সূরার শুরুর সঙ্গে, ৬:১ আয়াতে, যেখানে আল্লাহ অন্ধকাররাশি ও আলো বানানোর কথা বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dead Before the Life Came",
+          "bn": "জীবন আসার আগের মৃত্যু"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators read the death as a state of the heart. Ibn Kathir: dead in misguidance, perishing and bewildered, then Allah gave his heart life through faith, guided him to it and enabled him to follow His messengers; the Muyassar says the same almost word for word. Al-Baghawi: he was astray and We guided him, dead through disbelief and We gave him life through faith. Mujahid, in at-Tabari's chains, says only: astray, so We guided him. Ibn Abbas, through Ali ibn Abi Talha: whoever was a disbeliever, and We guided him.",
+            "bn": "বেশির ভাগ মুফাসসির এই মৃত্যুকে অন্তরের অবস্থা হিসেবে পড়েন। ইবন কাসীর বলেন, সে ছিল গোমরাহিতে মৃত, ধ্বংসের মুখে, দিশেহারা। তারপর আল্লাহ ঈমান দিয়ে তার অন্তরকে জীবিত করলেন, তাকে ঈমানের পথ দেখালেন, আর তাঁর রাসূলদের অনুসরণের তাওফীক দিলেন। মুয়াসসার প্রায় হুবহু একই কথা বলে। বাগাভীর ভাষায়: সে পথভ্রষ্ট ছিল, আমি তাকে পথ দেখালাম; কুফরিতে মৃত ছিল, ঈমান দিয়ে তাকে জীবিত করলাম। তাবারীর সনদে মুজাহিদ শুধু এটুকু বলেন: পথহারা ছিল, আমি পথ দেখালাম। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন: যে কাফির ছিল, আর আমি তাকে হিদায়াত দিলাম।"
+          },
+          {
+            "en": "At-Tabari explains why disbelief earns the word dead. Such a man has turned from obeying Allah, does not know His oneness or His law, and has left aside his share of work for Allah that would save him, so he is like a corpse that can bring itself no benefit and ward off no harm. Giving him life means guiding him to Islam and reviving him, so that he knows what harms and helps him and works to free himself from Allah's anger. As-Sa'di names what gave the life: the light of knowledge, faith and obedience.",
+            "bn": "কুফরিকে কেন মৃত্যু বলা হলো, তাবারী তা খুলে বলেন। এমন লোক আল্লাহর আনুগত্য থেকে মুখ ফিরিয়েছে। তাঁর একত্ব জানে না, তাঁর দীনের বিধানও জানে না। যে আমল তাকে বাঁচাত, আল্লাহর জন্য সেই আমলের ভাগও সে ছেড়ে দিয়েছে। ফলে সে এক লাশের মতো, যে নিজের কোনো উপকার করতে পারে না, কোনো বিপদও ঠেকাতে পারে না। তাকে জীবিত করা মানে ইসলামের পথ দেখিয়ে তাকে চাঙ্গা করা। তখন সে চেনে কিসে তার ক্ষতি, কিসে লাভ, আর আল্লাহর ক্রোধ থেকে নিজেকে ছাড়াতে আমল করে। জীবনটা এল কী দিয়ে, সা'দী তার নাম বলেন: ইলম, ঈমান ও আনুগত্যের আলো।"
+          },
+          {
+            "en": "Al-Qurtubi records two further readings, each brought in only with the words it is said. The first, which he says Ibn Bahr related, takes the death of the body: he was dead as a drop of fluid, and We gave him life by breathing the spirit into him. The second makes the death ignorance and the life knowledge, and al-Qurtubi reports that some scholars cited lines by a poet of Basra in its support: in ignorance there is a death before death for its people, and their bodies are graves before the graves. Both stand in his text as reported views.",
+            "bn": "কুরতুবী আরও দুটি ব্যাখ্যা লিখে রাখেন, দুটিই শুধু 'বলা হয়' কথাটি দিয়ে আনা। প্রথমটি, তাঁর ভাষায়, ইবন বাহর বর্ণনা করেছেন। এতে মৃত্যু মানে দেহের মৃত্যু: সে যখন শুক্রবিন্দু ছিল তখন মৃত ছিল, আর রূহ ফুঁকে দিয়ে আমি তাকে জীবিত করলাম। দ্বিতীয়টিতে মৃত্যু হলো অজ্ঞতা, জীবন হলো ইলম। কুরতুবী জানান, এর পক্ষে কিছু আলিম বসরার এক কবির পঙক্তি আবৃত্তি করেছেন। তার মর্ম এই: অজ্ঞদের জন্য মৃত্যুর আগেই অজ্ঞতায় এক মৃত্যু আছে, কবরে যাওয়ার আগেই তাদের দেহ একেকটা কবর। তাঁর লেখায় দুটিই বর্ণিত মত হিসেবেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Light He Was Given",
+          "bn": "কোন আলো তাকে দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alna lahu nuran yamshi bihi fi an-nas: and We made for him a light by which he walks among people. What is the light? At-Tabari's chain through Ali ibn Abi Talha has Ibn Abbas say: the Qur'an, for whoever believed it and acted on it. Ibn Kathir cites Ibn Abbas for the Qur'an through both al-Awfi and Ibn Abi Talha. Al-Qurtubi names al-Hasan for the Qur'an too, and Qatada, in at-Tabari and al-Baghawi, calls it the Book of Allah: a clear proof from Allah with the believer, by which he acts, from which he takes, and at which he stops.",
+            "bn": "ওয়া জাআলনা লাহু নূরান ইয়ামশী বিহী ফিন নাস: আর আমি তার জন্য আলো বানিয়ে দিলাম, যা নিয়ে সে মানুষের মাঝে চলে। আলোটা কী? তাবারীর সনদে আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন: কুরআন, তার জন্য যে কুরআনকে সত্য মেনেছে আর সে অনুযায়ী আমল করেছে। ইবন কাসীর কুরআনের মতটি ইবন আব্বাস (রাঃ) থেকে আনেন আওফী ও ইবন আবী তালহা দুজনের সূত্রেই। কুরতুবী কুরআনের মতে হাসানের নামও বলেন। আর কাতাদা, তাবারী ও বাগাভীর বর্ণনায়, একে বলেন আল্লাহর কিতাব। তাঁর কথায় এ হলো মুমিনের সঙ্গে থাকা আল্লাহর দেওয়া স্পষ্ট প্রমাণ। সে তা দিয়ে আমল করে, তা থেকেই গ্রহণ করে, আর সেখানে গিয়েই থামে।"
+          },
+          {
+            "en": "Others name Islam. As-Suddi, in at-Tabari, says: whoever was a disbeliever We made a Muslim, and the light is Islam; Ibn Kathir cites him for Islam too. Ibn Zayd agrees, recites 2:257 beside it, Allah brings them out of darkness into the light, and gives a homely picture: as a lamp lets a man see what is in his house, so the one Allah gives this light sees by it in his religion and acts by it. Mujahid says simply guidance. Al-Qurtubi lists guidance and faith, then wisdom, then the light of 57:12 and 57:13 that runs before the believers.",
+            "bn": "অন্যরা বলেন ইসলাম। তাবারীর বর্ণনায় সুদ্দী বলেন: যে কাফির ছিল তাকে আমি মুসলিম বানালাম, আর আলো হলো ইসলাম। ইবন কাসীরও ইসলামের মতটি সুদ্দীর নামে আনেন। ইবন যায়দও তা-ই বলেন। তিনি পাশে তিলাওয়াত করেন ২:২৫৭: আল্লাহ তাদের অন্ধকার থেকে আলোর দিকে বের করে আনেন। তারপর ঘরোয়া একটা ছবি দেন। বাতির আলোয় মানুষ নিজের ঘরে কী আছে তা দেখতে পায়। তেমনি আল্লাহ যাকে এই আলো দেন, সে দীনের ব্যাপারে তা দিয়ে দেখে, তা দিয়েই আমল করে। মুজাহিদ সংক্ষেপে বলেন হিদায়াত। কুরতুবীর তালিকায় আছে হিদায়াত ও ঈমান, তারপর হিকমত, তারপর ৫৭:১২ ও ৫৭:১৩ আয়াতের সেই আলো, যা মুমিনদের সামনে সামনে ছুটে চলবে।"
+          },
+          {
+            "en": "Ibn Kathir does not choose between them. Having given the Qur'an from Ibn Abbas and Islam from as-Suddi, he says: all of it is correct. Ma'arif al-Qur'an dwells on the words among people. The light of faith, it says, is not confined to a mosque, a khanqah or a room set apart for remembrance; its bearer carries it into the streets and the homes, and those around him gain from it whether they mean to or not.",
+            "bn": "ইবন কাসীর এর কোনো একটিকে বেছে নেন না। ইবন আব্বাস (রাঃ) থেকে কুরআন আর সুদ্দী থেকে ইসলামের মত আনার পর তিনি বলেন: সবগুলোই ঠিক। মাআরিফুল কুরআন থামে 'মানুষের মাঝে' কথাটির কাছে। তার বক্তব্য, ঈমানের আলো মসজিদে, খানকায় বা জিকিরের জন্য আলাদা করা কোনো কামরায় আটকে থাকে না। যে এ আলো পেয়েছে, সে তা রাস্তায় আর ঘরে ঘরে বয়ে নিয়ে যায়। আশপাশের লোকেরা চাক বা না চাক, তাতে তাদেরও উপকার হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Night With No Way Out",
+          "bn": "বেরোনোর পথহীন রাত"
+        },
+        "p": [
+          {
+            "en": "The other figure is kaman mathaluhu fi az-zulumat laysa bi-kharijin minha, never to come out of it. At-Tabari builds the picture from a dark night: a man who does not know where to turn or which road to take, because the night is so black and he has lost the way. So too, he says, the disbeliever astray in the darknesses of disbelief, who sees no right course and knows no truth.",
+            "bn": "অন্য ছবিটি হলো: কামান মাসালুহু ফিয যুলুমাত, আর সেখান থেকে সে কখনো বের হবার নয়। তাবারী ছবিটা আঁকেন এক অন্ধকার রাত দিয়ে। এক লোক বুঝতে পারছে না কোন দিকে ফিরবে, কোন পথ ধরবে, কারণ রাত ঘুটঘুটে কালো আর সে পথ হারিয়ে ফেলেছে। তিনি বলেন, কুফরির অন্ধকাররাশিতে পথহারা কাফিরও তেমনি। সে সঠিক পথ দেখে না, সত্য চেনে না।"
+          },
+          {
+            "en": "Ibn Kathir names the darknesses as ignorances, desires and scattered errors, in which a man finds no outlet and no escape. As-Sa'di adds how it feels from inside: the roads become tangled for him, the paths go dark, and worry, grief, sorrow and misery settle on him. He notes that the verse appeals to what minds already know, that the two are no more equal than night and day, light and darkness, the living and the dead. Ibn Kathir gathers other pairings of this kind in the Qur'an: 2:257, 67:22, 11:24, and 35:19 to 35:23.",
+            "bn": "ইবন কাসীর অন্ধকাররাশির নাম বলেন: নানা রকম অজ্ঞতা, প্রবৃত্তির টান আর ছড়ানো-ছিটানো গোমরাহি। সেখানে মানুষ না পায় বেরোনোর ফাঁক, না পায় রেহাই। ভেতর থেকে অবস্থাটা কেমন লাগে, সা'দী তা যোগ করেন। পথগুলো তার কাছে জট পাকিয়ে যায়, রাস্তাগুলো অন্ধকার হয়ে আসে, আর দুশ্চিন্তা, দুঃখ, বিষাদ ও দুর্ভাগ্য তাকে ঘিরে ধরে। তিনি বলেন, আয়াতটি মানুষের বিবেকের জানা কথার কাছেই আবেদন রাখে। রাত আর দিন, আলো আর অন্ধকার, জীবিত আর মৃত যেমন সমান নয়, এ দুজনও তেমনি সমান নয়। এ ধরনের আরও জুটি ইবন কাসীর কুরআন থেকে একত্র করেন: ২:২৫৭, ৬৭:২২, ১১:২৪, আর ৩৫:১৯ ও ৩৫:২৩।"
+          },
+          {
+            "en": "Here Ibn Kathir cites the Musnad of Ahmad on creation made in darkness, then given light. At-Tirmidhi records a narration on that theme (2642) from Abdullah ibn Amr, that the Messenger of Allah ﷺ said: Indeed Allah, the Blessed and Exalted, created His creation in darkness, then He cast His Light upon them, so whoever is touched by that light he is guided, and whoever is not, he goes astray. It is for this reason that I say that the pens have dried with Allah's knowledge. At-Tirmidhi grades it hasan. He does not attach it to this verse, and no commentary here attaches a graded hadith to the verse itself.",
+            "bn": "এ আয়াতের আলোচনায় ইবন কাসীর মুসনাদে আহমাদ থেকে একটি হাদীস আনেন, যার বিষয় অন্ধকারে সৃষ্টি আর পরে আলো দেওয়া। ওই বিষয়ে তিরমিযী (২৬৪২) আবদুল্লাহ ইবন আমর (রাঃ) থেকে একটি বর্ণনা লিপিবদ্ধ করেছেন। রাসূলুল্লাহ ﷺ বলেছেন: নিশ্চয়ই বরকতময় মহান আল্লাহ তাঁর সৃষ্টিকে অন্ধকারে সৃষ্টি করেছেন। তারপর তাদের উপর তাঁর নূর ঢেলে দিয়েছেন। সেই নূর যার গায়ে লেগেছে সে হিদায়াত পেয়েছে, আর যার গায়ে লাগেনি সে পথভ্রষ্ট হয়েছে। এজন্যই আমি বলি, আল্লাহর ইলমের উপর কলম শুকিয়ে গেছে। তিরমিযী একে হাসান বলেছেন। তিনি একে এ আয়াতের সঙ্গে যুক্ত করেননি। আর এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে মান-নির্ধারিত কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hamza, Umar or Ammar",
+          "bn": "হামযা, উমর না আম্মার"
+        },
+        "p": [
+          {
+            "en": "Some early authorities named the two men. Al-Qurtubi and al-Baghawi both report from Ibn Abbas that the verse came down about Hamza ibn Abd al-Muttalib and Abu Jahl. Al-Baghawi attaches a story of how Hamza came to Islam in anger at an insult Abu Jahl had offered the Prophet ﷺ. No chain or grading is given for it there, so it is only mentioned here, and nothing is built on it.",
+            "bn": "প্রথম যুগের কেউ কেউ দুজন নির্দিষ্ট মানুষের নাম বলেছেন। কুরতুবী ও বাগাভী দুজনেই ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আয়াতটি নাযিল হয়েছে হামযা ইবন আবদুল মুত্তালিব (রাঃ) ও আবু জাহলকে নিয়ে। বাগাভী এর সঙ্গে একটি কাহিনি জুড়ে দেন: নবী ﷺ-কে আবু জাহলের অপমানের খবরে ক্রুদ্ধ হয়ে হামযা (রাঃ) কীভাবে ইসলাম গ্রহণ করলেন। সেখানে এর কোনো সনদ বা মান উল্লেখ নেই। তাই এখানে শুধু এর উল্লেখটুকু থাকল, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "Others named Umar ibn al-Khattab as the man brought to life: ad-Dahhak in at-Tabari and al-Baghawi, and Zayd ibn Aslam with as-Suddi in al-Qurtubi. Ikrima, in at-Tabari, named Ammar ibn Yasir, and al-Baghawi adds al-Kalbi. In each report the man in the darkness is Abu Jahl. At-Tabari lists both namings, then cites Mujahid, Ibn Abbas, Qatada, as-Suddi and Ibn Zayd for the general reading he had already given.",
+            "bn": "অন্যরা বলেছেন, জীবন পাওয়া মানুষটি উমর ইবনুল খাত্তাব (রাঃ)। তাবারী ও বাগাভীতে এ মত দাহহাকের, আর কুরতুবীতে যায়দ ইবন আসলাম ও সুদ্দীর। তাবারীর বর্ণনায় ইকরিমা নাম বলেছেন আম্মার ইবন ইয়াসির (রাঃ)-এর, আর বাগাভী তাঁর সঙ্গে কালবীর নাম যোগ করেন। প্রতিটি বর্ণনায় অন্ধকারের লোকটি আবু জাহল। তাবারী দুটি মতই উল্লেখ করেন। তারপর আগেই দেওয়া নিজের সাধারণ ব্যাখ্যার পক্ষে মুজাহিদ, ইবন আব্বাস (রাঃ), কাতাদা, সুদ্দী ও ইবন যায়দের বক্তব্য আনেন।"
+          },
+          {
+            "en": "Ibn Kathir and al-Qurtubi settle it the same way: the sound view is that the verse is general and takes in every believer and every disbeliever. Ibn Kathir brings in the naming of particular men with the words some claimed. Something else needs saying plainly. The verse describes what the text describes, a likeness of belief and disbelief, and neither it nor the Qurayshi opponents named in these reports license anything against any living person or community.",
+            "bn": "ইবন কাসীর ও কুরতুবী বিষয়টির মীমাংসা করেন একইভাবে: সঠিক মত হলো, আয়াতটি সাধারণ, প্রত্যেক মুমিন আর প্রত্যেক কাফির এর আওতায় পড়ে। নির্দিষ্ট মানুষের নাম বলার মতটি ইবন কাসীর আনেন 'কেউ কেউ দাবি করেছে' বলে। আরেকটি কথা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে তা-ই বর্ণনা করে: ঈমান আর কুফরির এক উপমা। এ আয়াত, কিংবা এসব বর্ণনায় নাম আসা কুরাইশের বিরোধীরা, আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Fair, but by Whom",
+          "bn": "সুন্দর দেখাল, কিন্তু কে দেখাল"
+        },
+        "p": [
+          {
+            "en": "The verse closes: kadhalika zuyyina lil-kafirina ma kanu ya'malun, thus what they were doing was made to seem fair to the disbelievers. The verb is passive and names no agent. Al-Baghawi reports Ibn Abbas: Shaytan made the worship of idols seem fair to them. Al-Qurtubi says the same and adds that Shaytan made them imagine they were better than the Muslims. As-Sa'di reads the clause as an answer: how could anyone with a grain of sense choose to stay lost in the dark? Because Shaytan kept dressing up their deeds until they thought them right, and it hardened into a creed.",
+            "bn": "আয়াত শেষ হয় এভাবে: কাযালিকা যুইয়্যিনা লিল কাফিরীনা মা কানূ ইয়া'মালূন, এভাবে কাফিরদের কাছে তাদের কাজকে সুন্দর করে দেখানো হয়েছে। ক্রিয়াটি কর্মবাচ্যে, কে সাজাল তার নাম নেই। বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: শয়তান তাদের কাছে মূর্তিপূজাকে সুন্দর করে দেখিয়েছে। কুরতুবীও তা-ই বলেন, সঙ্গে যোগ করেন, শয়তান তাদের মনে এ ধারণা ঢুকিয়েছিল যে তারা মুসলিমদের চেয়ে ভালো। সা'দী এ অংশটিকে একটি প্রশ্নের জবাব হিসেবে পড়েন। সামান্য বুদ্ধি যার আছে, সে কেন অন্ধকারে দিশেহারা থাকতে চাইবে? কারণ শয়তান তাদের কাজ সাজিয়ে দেখাতেই থাকল, শেষে তারা সেটাকে সত্য ভাবল, আর তা তাদের আকীদায় পরিণত হলো।"
+          },
+          {
+            "en": "Ibn Kathir reads it as decree: their ignorance and misguidance were made to look good to them as a decree from Allah and a far-reaching wisdom. At-Tabari speaks in Allah's voice: as I forsook this disbeliever who argues with you and made his bad deed seem fair, so that he saw it as good and earned the punishment prepared for him, so I made fair to others like him what they did. The Muyassar follows him. Ma'arif al-Qur'an names Shaytan and a person's own desires. The two sides differ in whom they name, and both are recorded here.",
+            "bn": "ইবন কাসীর একে তাকদীর হিসেবে পড়েন: তাদের অজ্ঞতা আর গোমরাহিকে তাদের চোখে ভালো দেখানো হয়েছে আল্লাহর নির্ধারণে, তাঁর পরিপূর্ণ হিকমতে। তাবারী কথাটি বলেন আল্লাহর জবানিতে: তোমাদের সঙ্গে তর্ক করা এই কাফিরকে যেমন আমি সাহায্যহীন ছেড়ে দিয়েছি, তার মন্দ কাজ তার চোখে সুন্দর করে দেখিয়েছি, ফলে সে তাকে ভালো ভেবেছে আর তার জন্য রাখা শাস্তির যোগ্য হয়েছে, তেমনি তার মতো অন্যদের কাজও তাদের চোখে সুন্দর করেছি। মুয়াসসার তাঁকেই অনুসরণ করে। মাআরিফুল কুরআন নাম নেয় শয়তান আর মানুষের নিজের প্রবৃত্তির। দুই পক্ষের পার্থক্য কার নাম নেওয়া হলো তাতে, আর এখানে দুটিই রেখে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lamp Taken Outside",
+          "bn": "বাতি নিয়ে বাইরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "What does the verse ask of a reader who already believes? First, to remember that the life was given. The verbs are Allah's: We gave him life, We made for him a light. The man walking in the light did not light the lamp himself. That leaves no room to look down on anyone still in the dark, and every reason to thank Allah and to stay near the Qur'an each day.",
+            "bn": "যে পাঠক আগে থেকেই ঈমান এনেছেন, আয়াতটি তাঁর কাছে কী চায়? প্রথমত, মনে রাখা যে জীবনটা দান। ক্রিয়াগুলো আল্লাহর: আমি তাকে জীবিত করলাম, আমি তার জন্য আলো বানালাম। আলোয় হাঁটা মানুষটি নিজে বাতি জ্বালায়নি। কাজেই অন্ধকারে থাকা কাউকে ছোট করে দেখার কোনো সুযোগ এখানে নেই। আছে আল্লাহর শুকরিয়া আদায়ের আর রোজ কুরআনের কাছাকাছি থাকার পূর্ণ কারণ।"
+          },
+          {
+            "en": "Second, to walk with the light among people. Ibn Zayd's lamp in the house and Ma'arif's light carried into the street point the same way: the light is for seeing where to step, at work and at home, in what I buy and what I say. Third, to suspect what only looks good to me, since the verse's last clause shows how a deed can come to seem right. The promise to the guided follows at 6:127.",
+            "bn": "দ্বিতীয়ত, সেই আলো নিয়ে মানুষের মাঝে চলা। ইবন যায়দের ঘরের বাতি আর মাআরিফের রাস্তায় বয়ে নেওয়া আলো একই দিকে ইশারা করে। আলো তো কোথায় পা ফেলব তা দেখার জন্য, কাজে আর ঘরে, কী কিনি আর কী বলি তাতে। তৃতীয়ত, যা শুধু আমার চোখে ভালো লাগে, তাকে সন্দেহের চোখে দেখা। আয়াতের শেষ অংশ দেখায়, কোনো আমল কীভাবে ঠিক বলে মনে হতে শুরু করে। হিদায়াতপ্রাপ্তদের প্রতিশ্রুতি আসে সামনে, ৬:১২৭ আয়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:124": {
     "sections": [
       {
