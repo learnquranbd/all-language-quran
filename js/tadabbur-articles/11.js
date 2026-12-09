@@ -1855,6 +1855,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sentence That Seals Them",
+          "bn": "যে বাক্যে হিসাব শেষ"
+        },
+        "p": [
+          {
+            "en": "This short verse closes a passage that opened at 11:18 with a question: who does greater wrong than one who invents a lie against Allah? The verses after it fill in the portrait. Such people bar others from His way, want that way crooked, and deny the Hereafter (11:19). Then 11:21 sums them up: 'Those are the ones who will have lost themselves, and lost from them is what they used to invent.' Now 11:22 seals the account in seven Arabic words, la jarama annahum fi al-akhirati humu al-akhsarun: assuredly, it is they in the Hereafter who will be the greatest losers.",
+            "bn": "ছোট্ট এই আয়াতটি একটি অনুচ্ছেদের সমাপ্তি। অনুচ্ছেদ শুরু হয়েছিল ১১:১৮ আয়াতে এক প্রশ্ন দিয়ে: আল্লাহর নামে যে মিথ্যা রচনা করে, তার চেয়ে বড় যালিম আর কে? পরের আয়াতগুলো ছবিটা পূর্ণ করে। এরা মানুষকে আল্লাহর পথ থেকে ফেরায়, সে পথকে বাঁকা দেখতে চায়, আর আখিরাতকে অস্বীকার করে (১১:১৯)। তারপর ১১:২১ আয়াত এক কথায় তাদের পরিচয় দেয়: 'এরা সেই লোক যারা নিজেদেরকে নিজেরাই ক্ষতিগ্রস্ত করেছে, আর তারা যা রচনা করেছিল তা তাদের কাছ থেকে উধাও হয়ে গেছে।' এবার ১১:২২ আয়াত মাত্র সাতটি আরবি শব্দে হিসাবটা বন্ধ করে: লা জারামা আন্নাহুম ফিল আখিরাতি হুমুল আখসারূন। নিঃসন্দেহে আখিরাতে এরাই সবচেয়ে বড় ক্ষতিগ্রস্ত।"
+          },
+          {
+            "en": "Who 'they' are is fixed by what came before. At-Tabari glosses the verse as: truly, these people, whose description this is in the present world, are in the Hereafter the greatest losers. Ibn Kathir ties it to 11:21 with the words 'and for this reason He said'. On 11:21 he has shown that the partners they invented desert them, setting 46:6 and 2:166 beside it, and he presents this verse as where that desertion ends. The verse after, 11:23, turns to those who believed, did righteous deeds and humbled themselves before their Lord, and 11:17 has already set the person upon clear evidence against those who reject it.",
+            "bn": "'এরা' বলতে কারা, তা আগের আয়াতগুলোই ঠিক করে দেয়। তাবারীর ব্যাখ্যায় আয়াতের অর্থ: সত্যিই, দুনিয়াতে যাদের পরিচয় এইমাত্র দেওয়া হলো, আখিরাতে তারাই সবচেয়ে বড় ক্ষতিগ্রস্ত। ইবন কাসীর আয়াতটিকে ১১:২১ আয়াতের সঙ্গে জোড়েন 'আর এ কারণেই তিনি বললেন' কথাটি দিয়ে। ১১:২১ আয়াতের আলোচনায় তিনি দেখিয়েছেন, যাদের তারা শরিক বানিয়েছিল তারা তাদের ছেড়ে যায়, আর পাশে রেখেছেন ৪৬:৬ ও ২:১৬৬ আয়াত। তাঁর উপস্থাপনায় এ আয়াত সেই পরিত্যাগের শেষ পরিণতি। পরের আয়াত, ১১:২৩, ফেরে তাদের দিকে যারা ঈমান এনেছে, নেক আমল করেছে আর রবের সামনে বিনয়ে নত হয়েছে। আর ১১:১৭ আয়াত আগেই রবের স্পষ্ট প্রমাণের উপর থাকা মানুষকে দাঁড় করিয়েছে তা অস্বীকারকারীদের বিপরীতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What La Jarama Asserts",
+          "bn": "লা জারামা যা নিশ্চিত করে"
+        },
+        "p": [
+          {
+            "en": "La jarama is an old Arabic expression, and al-Qurtubi lists the views on it. Al-Khalil and Sibawayh treat la and jarama as one word meaning 'it is true'; an-Nahhas adds al-Farra' and Muhammad ibn Yazid to that view. A second sense, 'there is no escaping it', is also reported from al-Khalil and named as al-Farra''s view too, with al-Mahdawi and ath-Tha'labi cited for it. Al-Kisa'i: nothing bars or prevents it. Another view, given as 'it is said': nothing cuts it off, since jarm is cutting. Az-Zajjaj splits the two words, as the next section shows. Dialect forms are recorded from al-Kisa'i and al-Farra'.",
+            "bn": "লা জারামা আরবির পুরোনো এক অভিব্যক্তি। কুরতুবী এ নিয়ে মতগুলো সাজিয়ে দেন। খলীল ও সীবাওয়াইহের কাছে 'লা' আর 'জারামা' মিলে এক শব্দ, অর্থ 'এটাই সত্য'। নাহহাস জানান, ফাররা ও মুহাম্মাদ ইবন ইয়াযীদেরও এই মত। খলীল থেকে দ্বিতীয় একটি অর্থও বর্ণিত: 'এ থেকে রেহাই নেই'। ফাররারও এটা মত বলে উল্লেখ আছে, আর এর সূত্র হিসেবে মাহদাভী ও সা'লাবীর নাম আসে। কিসাঈর মতে অর্থ: একে কেউ ঠেকাতে বা আটকাতে পারে না। 'বলা হয়' দিয়ে আনা আরেক মত: একে কেউ কেটে দিতে পারে না, কারণ জারম মানে কাটা। যাজ্জাজ শব্দ দুটিকে আলাদা করে পড়েন, পরের অংশে তা আসছে। কিসাঈ ও ফাররা থেকে আঞ্চলিক কয়েকটি রূপও লিপিবদ্ধ আছে।"
+          },
+          {
+            "en": "At-Tabari explains how the phrase grew. Jaramtu meant 'I earned the sin'. The Arabs then used la jarama often in oaths and where they meant 'it must be', as in la jarama annaka dhahib, 'you are certainly going', until it served for plain affirmation: la jarama la-taqumanna, truly you will stand. He opens his gloss of the verse with 'truly' and closes it with 'nothing prevents it, nothing bars it', which is al-Kisa'i's wording. As-Sa'di reads it 'truly and honestly', al-Baghawi and the Muyassar 'truly', with al-Baghawi adding a view that it means 'yes indeed'. Each route ends in certainty.",
+            "bn": "শব্দবন্ধটি কীভাবে এই অর্থে পৌঁছাল, তাবারী তা বুঝিয়ে দেন। জারামতু মানে ছিল 'আমি গুনাহ কামাই করেছি'। পরে আরবরা লা জারামা বেশি ব্যবহার করতে থাকে কসমের জায়গায়, আর যেখানে বোঝাতে চায় 'এটা হতেই হবে'। যেমন: লা জারামা আন্নাকা যাহিব, অর্থাৎ তুমি যাচ্ছই। শেষে কথাটা সোজা দৃঢ়তা বোঝাতে লাগল: লা জারামা লাতাকূমান্না, সত্যিই তুমি উঠে দাঁড়াবে। আয়াতের ব্যাখ্যা তিনি শুরু করেন 'সত্যিই' দিয়ে, আর শেষ করেন এই বলে: কিছুই একে আটকাতে পারে না, কিছুই একে ঠেকাতে পারে না। এ কথা কিসাঈরই। সা'দী পড়েন 'সত্যিই এবং যথার্থই'। বাগাভী ও মুয়াসসার বলেন 'সত্যিই', আর বাগাভী একটি মত যোগ করেন যে এর অর্থ 'হ্যাঁ, অবশ্যই'। যে পথেই যাওয়া হোক, গন্তব্য একই: নিশ্চয়তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A No to the Idols' Promise",
+          "bn": "প্রতিমার ভরসায় সোজা 'না'"
+        },
+        "p": [
+          {
+            "en": "Az-Zajjaj, as al-Qurtubi reports him, reads la as a real negation: a reply to their claim that the idols benefit them, as if to say, no, that will not help them. Jarama he takes as kasaba, to earn: that conduct earned them the loss. The one doing the earning is left unstated, and the clause 'that they are the losers' is what was earned. For jarama in this sense al-Qurtubi cites a line of verse: 'We set his head up on a palm trunk for what his hands had earned, and we did not overstep' (our translation). On this account the phrase begins by refusing a hope.",
+            "bn": "কুরতুবীর বর্ণনায় যাজ্জাজ 'লা'-কে সত্যিকারের নাবাচক ধরেন। এটা তাদের দাবির জবাব যে প্রতিমারা তাদের উপকার করে। যেন বলা হচ্ছে: না, ওতে তাদের কোনো লাভ হবে না। 'জারামা'-কে তিনি ধরেন 'কাসাবা' অর্থে, মানে কামাই করা: তাদের সেই আচরণ তাদের জন্য কামাই করে এনেছে ক্ষতি। কে কামাই করল, তা উহ্য। আর 'তারাই ক্ষতিগ্রস্ত' অংশটুকু হলো যা কামাই হলো। এ অর্থের পক্ষে কুরতুবী একটি কবিতার চরণ আনেন: 'তার হাত যা কামাই করেছিল তার জন্য আমরা তার মাথা খেজুরগাছের কাণ্ডে তুলে দিলাম, আর আমরা সীমা ছাড়াইনি' (আমাদের অনুবাদ)। এই ব্যাখ্যায় শব্দবন্ধটির শুরুই এক আশাকে নাকচ করে।"
+          },
+          {
+            "en": "The reading fits where the verse stands. 11:21 had just said that what they used to invent 'has gone astray from them'. Ibn Kathir, on that verse, says the rivals and idols they invented besides Allah did not avail them in the least and in fact brought them great harm, and he cites 46:6, where those they called on become their enemies and deny their worship, and 2:166, where the followed disown their followers. Az-Zajjaj's no answers that hope a final time. Read with al-Kisa'i's gloss instead, the link is different but close: nothing bars the outcome, and whatever might have barred it is gone.",
+            "bn": "আয়াতটি যেখানে বসানো, সেখানে এই ব্যাখ্যা বেশ মানিয়ে যায়। ঠিক আগে ১১:২১ আয়াত বলেছে, তারা যা রচনা করত তা 'তাদের কাছ থেকে উধাও হয়ে গেছে'। ইবন কাসীর সে আয়াতের ব্যাখ্যায় বলেন, আল্লাহকে বাদ দিয়ে যে শরিক আর প্রতিমা তারা বানিয়েছিল, সেগুলো তাদের কোনো কাজেই আসেনি, উল্টো বড় ক্ষতি করেছে। এর সমর্থনে তিনি আনেন ৪৬:৬ আয়াত, যেখানে যাদের তারা ডাকত তারাই তাদের শত্রু হয়ে যায় আর তাদের ইবাদত অস্বীকার করে। আরও আনেন ২:১৬৬ আয়াত, যেখানে অনুসৃতরা অনুসারীদের থেকে সম্পর্ক ছিন্ন করে। যাজ্জাজের 'না' সেই আশাকে শেষবারের মতো জবাব দেয়। কিসাঈর ব্যাখ্যা ধরে পড়লে যোগসূত্রটা একটু অন্য রকম, তবে কাছাকাছি: পরিণতিকে কিছুই ঠেকাতে পারে না, কারণ ঠেকানোর মতো যা কিছু ছিল সবই হারিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They, and Then They Again",
+          "bn": "তারা, আবারও তারা"
+        },
+        "p": [
+          {
+            "en": "The Arabic names them twice: annahum, 'that they', and then humu al-akhsarun, 'they are the greatest losers', with 'in the Hereafter' set between. As-Sa'di reads the sentence as a restriction. It confines the loss to them, he says, and more than that, it gives them the severest share of it, because of how intense their regret is, how complete their deprivation, and the hardship and punishment they undergo. He does not leave the description there. He closes his note with a prayer: we seek Allah's protection from their state. That prayer is a better response to the verse than any comment on it.",
+            "bn": "আরবি বাক্যে তাদের কথা আসে দুবার: আন্নাহুম, 'যে তারা', তারপর হুমুল আখসারূন, 'তারাই সবচেয়ে বড় ক্ষতিগ্রস্ত'। মাঝখানে বসানো 'আখিরাতে'। সা'দী বাক্যটিকে সীমাবদ্ধকরণ হিসেবে পড়েন। তাঁর মতে এতে ক্ষতিকে তাদের মধ্যেই আটকে দেওয়া হয়েছে। শুধু তা-ই নয়, ক্ষতির সবচেয়ে কঠিন অংশটাও তাদের ভাগে দেওয়া হয়েছে। কারণ তাদের আফসোস তীব্র, বঞ্চনা পুরোপুরি, আর যে কষ্ট ও শাস্তি তারা ভোগ করে তা ভীষণ। বর্ণনা দিয়েই তিনি থামেন না। শেষ করেন একটি দোয়ায়: আমরা তাদের এই অবস্থা থেকে আল্লাহর আশ্রয় চাই। আয়াতের জবাবে যেকোনো মন্তব্যের চেয়ে এই দোয়াই উত্তম।"
+          },
+          {
+            "en": "Al-akhsarun is the comparative form of khasir, a loser, and al-Baghawi spells out what the form carries: greater losers than others, even though all of them are in loss. Set side by side, the two notes differ in emphasis. As-Sa'di speaks of the loss confined to these people; al-Baghawi of a loss that others share, with theirs the greater. Both agree that no loss is deeper than this, and the form of the word says as much. What it does not do is name a count of how many will be among them; it describes a kind of person, already drawn in 11:18 to 11:21.",
+            "bn": "আখসারূন শব্দটি খাসির, মানে ক্ষতিগ্রস্ত, থেকে তুলনাবাচক রূপ। এই রূপ কী বোঝায়, বাগাভী তা খুলে বলেন: অন্যদের চেয়ে বেশি ক্ষতিগ্রস্ত, যদিও সবাই ক্ষতির মধ্যে আছে। দুটো ব্যাখ্যা পাশাপাশি রাখলে জোরের জায়গাটা আলাদা দেখায়। সা'দী বলেন ক্ষতি এদের মধ্যেই সীমাবদ্ধ। বাগাভী বলেন ক্ষতিতে অন্যরাও আছে, তবে এদেরটা বড়। দুজনেই একমত যে এর চেয়ে গভীর ক্ষতি আর নেই, আর শব্দের গড়নও সে কথাই বলে। তবে কতজন এদের দলে পড়বে, শব্দটি তা জানায় না। এটা এক ধরনের মানুষের বর্ণনা, যার ছবি আগেই আঁকা হয়েছে ১১:১৮ থেকে ১১:২১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Degrees Traded for Depths",
+          "bn": "উঁচু স্তর দিয়ে কেনা গহ্বর"
+        },
+        "p": [
+          {
+            "en": "The commentators describe the loss as a deal gone wrong. At-Tabari calls them the greatest losers who sold their dwellings in the Gardens for the dwellings of the people of Paradise in the Fire, and adds: that is the manifest loss. He does not unpack the phrase further here, and it is left as he wrote it. The Muyassar says they are the greatest losers of all people in their bargain, because they took the depths in place of the degrees and so ended in Jahannam; it closes with the same words, that is the manifest loss.",
+            "bn": "তাফসীরকারেরা এই ক্ষতিকে দেখান এক বরবাদ লেনদেন হিসেবে। তাবারী বলেন, এরা সেই সবচেয়ে বড় ক্ষতিগ্রস্ত, যারা জান্নাতে নিজেদের বাসস্থান বেচে দিয়েছে জাহান্নামে জান্নাতবাসীদের বাসস্থানের বিনিময়ে। তারপর যোগ করেন: এটাই স্পষ্ট ক্ষতি। এখানে তিনি কথাটার আর বিস্তার করেননি, তাই যেভাবে লিখেছেন সেভাবেই রাখা হলো। মুয়াসসার বলে, লেনদেনের দিক থেকে এরাই সব মানুষের মধ্যে সবচেয়ে বেশি ক্ষতিগ্রস্ত। কারণ উঁচু মর্যাদার স্তর ছেড়ে তারা নিয়েছে নিচের গহ্বর, ফলে গিয়ে পড়েছে জাহান্নামে। মুয়াসসারও শেষ করে একই কথায়: এটাই স্পষ্ট ক্ষতি।"
+          },
+          {
+            "en": "Ibn Kathir lays the bargain out item by item. They are the worst-dealing of people in the Hereafter, he says, because they took the depths in place of the degrees; scalding water in place of the bliss of the Gardens; in place of the sealed nectar, scorching wind, boiling water and a shade of black smoke; in place of the wide-eyed companions, food of ghislin; in place of lofty palaces, al-hawiya, the abyss; and in place of nearness to the Most Merciful and seeing Him, the anger of the Judge and His punishment. Then he repeats the verse as the conclusion.",
+            "bn": "ইবন কাসীর লেনদেনটা একটা একটা করে খুলে দেখান। তাঁর মতে আখিরাতে লেনদেনের দিক থেকে এরাই সবচেয়ে ঠকা মানুষ। কারণ তারা উঁচু স্তরের বদলে নিয়েছে নিচের গহ্বর। জান্নাতের নিয়ামতের বদলে ফুটন্ত পানি। সীলমোহর-আঁটা পানীয়ের বদলে আগুনে হাওয়া, ফুটন্ত পানি আর কালো ধোঁয়ার ছায়া। ডাগর চোখের হূরের বদলে গিসলীনের খাবার। সুউচ্চ প্রাসাদের বদলে হাবিয়া, অতল গর্ত। আর পরম দয়াময়ের নৈকট্য ও তাঁর দর্শনের বদলে বিচারকের ক্রোধ ও তাঁর শাস্তি। এরপর তিনি উপসংহার হিসেবে আয়াতটি আবার পড়েন।"
+          },
+          {
+            "en": "His list is built from the Qur'an's own vocabulary: the sealed nectar of 83:25, the scorching wind, boiling water and black-smoke shade of 56:42 and 56:43, the ghislin of 69:36, the hawiya of 101:9. At its end he places seeing Allah, as the highest good the losers forfeit. Across all three accounts one thing stays fixed. The verbs are sold, took in place of, exchanged. The losers are also the ones who chose, and 11:21 has already named the price: they lost themselves. What makes the loss the greatest is the size of what was on offer.",
+            "bn": "তাঁর তালিকাটি গড়া কুরআনেরই শব্দ দিয়ে: সীলমোহর-আঁটা পানীয় ৮৩:২৫ আয়াতের, আগুনে হাওয়া, ফুটন্ত পানি আর কালো ধোঁয়ার ছায়া ৫৬:৪২ ও ৫৬:৪৩ আয়াতের, গিসলীন ৬৯:৩৬ আয়াতের, হাবিয়া ১০১:৯ আয়াতের। তালিকার একেবারে শেষে তিনি রাখেন আল্লাহর দর্শন, ক্ষতিগ্রস্তরা যা হারায় তার মধ্যে সবচেয়ে বড় নিয়ামত হিসেবে। তিনটি ব্যাখ্যাতেই একটা জিনিস স্থির থাকে। ক্রিয়াগুলো হলো বেচে দেওয়া, বদলে নেওয়া, বিনিময় করা। যারা ঠকেছে, বেছে নিয়েছিলও তারাই। আর দামটা ১১:২১ আয়াত আগেই বলে দিয়েছে: তারা নিজেদেরকেই হারিয়েছে। ক্ষতিটা সবচেয়ে বড়, কারণ যা দেওয়া হচ্ছিল তা ছিল বিশাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Close in An-Nahl",
+          "bn": "নাহলেও একই সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "The whole sentence comes back in 16:109: la jarama annahum fi al-akhirati humu al-khasirun. Only the last word differs. There it is al-khasirun, the losers; here al-akhsarun, the greatest losers. The passage before 16:109 describes those who willingly open their breasts to disbelief after faith, and 16:107 gives the reason: they preferred the worldly life over the Hereafter. That is the exchange of 11:22 stated outright. None of the commentaries fetched for this verse explains why one passage has the plain form and the other the comparative, and the difference is left without an explanation here.",
+            "bn": "পুরো বাক্যটি আবার আসে ১৬:১০৯ আয়াতে: লা জারামা আন্নাহুম ফিল আখিরাতি হুমুল খাসিরূন। তফাত শুধু শেষ শব্দে। সেখানে খাসিরূন, ক্ষতিগ্রস্ত। এখানে আখসারূন, সবচেয়ে বড় ক্ষতিগ্রস্ত। ১৬:১০৯ আয়াতের আগের অংশে আছে তাদের কথা, যারা ঈমানের পর স্বেচ্ছায় কুফরের জন্য বুক খুলে দেয়। আর ১৬:১০৭ আয়াত কারণটা বলে দেয়: তারা আখিরাতের চেয়ে দুনিয়ার জীবনকে বেশি ভালোবেসেছে। ১১:২২ আয়াতের লেনদেনটাই সেখানে খোলাখুলি বলা। একটি অনুচ্ছেদে সাধারণ রূপ আর অন্যটিতে তুলনাবাচক রূপ কেন, এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর তা ব্যাখ্যা করে না। তাই পার্থক্যটা এখানে ব্যাখ্যা ছাড়াই রইল।"
+          },
+          {
+            "en": "The closing phrase itself returns in 27:5: 'and in the Hereafter they are the greatest losers'. There too it follows a description of those who do not believe in the Hereafter (27:4), much as 11:19 says of these people. 18:103 asks, 'Shall we inform you of the greatest losers as to deeds?' And 39:15 defines the losers as those who lose themselves and their families on the Day of Resurrection, ending, 'that is the manifest loss'. 42:45 has the believers give the same definition. That last phrase is the one at-Tabari and the Muyassar use to close their glosses here.",
+            "bn": "শেষ অংশটুকু আবার আসে ২৭:৫ আয়াতে: 'আর আখিরাতে এরাই সবচেয়ে বড় ক্ষতিগ্রস্ত।' সেখানেও এর আগে আছে আখিরাতে অবিশ্বাসীদের বর্ণনা (২৭:৪), ঠিক যেমন ১১:১৯ আয়াত এদের সম্পর্কে বলে। ১৮:১০৩ আয়াত প্রশ্ন রাখে: আমলের দিক থেকে সবচেয়ে বড় ক্ষতিগ্রস্ত কারা, তা কি তোমাদের জানাব? ৩৯:১৫ আয়াত ক্ষতিগ্রস্তের সংজ্ঞা দেয়: যারা কিয়ামতের দিন নিজেদের আর নিজেদের পরিবার-পরিজনকে হারায়। আয়াতটি শেষ হয় এই বলে: এটাই স্পষ্ট ক্ষতি। ৪২:৪৫ আয়াতে মুমিনরাও এই একই সংজ্ঞা দেয়। আর 'স্পষ্ট ক্ষতি' কথাটি দিয়েই তাবারী ও মুয়াসসার এখানে তাদের ব্যাখ্যা শেষ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict With No Names",
+          "bn": "নামহীন এক রায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. The narrations in Ibn Kathir's grouped passage belong to 11:18 and 11:20, and they are left with those verses. No occasion of revelation is given for it either. The verse is read here as the close of its passage, which is how at-Tabari and Ibn Kathir read it: a conclusion drawn from what came before, not a separate report. Its weight comes from where it stands. Four verses of description end, and seven words state the outcome without adding a new charge.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীরের একত্রিত আলোচনায় যে বর্ণনাগুলো আছে, সেগুলো ১১:১৮ ও ১১:২০ আয়াতের, তাই সেখানেই থাকল। আয়াতটি নাযিলের কোনো উপলক্ষও বর্ণিত হয়নি। এখানে আয়াতটিকে পড়া হয়েছে তার অনুচ্ছেদের সমাপ্তি হিসেবে, তাবারী ও ইবন কাসীরও যেভাবে পড়েন: আগের কথা থেকে টানা সিদ্ধান্ত, আলাদা কোনো সংবাদ নয়। এর ওজন আসে তার অবস্থান থেকে। চারটি আয়াতের বর্ণনা শেষ হয়, আর সাতটি শব্দ নতুন কোনো অভিযোগ না এনে কেবল পরিণতিটা জানিয়ে দেয়।"
+          },
+          {
+            "en": "The verse describes what its text describes: people who invent lies against Allah, bar others from His way and deny the Hereafter, and their end in the next life. It names no one, and it licenses nothing against any living person or community. Who ends among the greatest losers is Allah's to decide on a Day nobody has yet seen. A reader who takes this verse to sentence a neighbour, a rival or another community has begun to speak for Allah where He has not spoken, which is uncomfortably close to the fault the passage opened with.",
+            "bn": "আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু এর শব্দে আছে: যারা আল্লাহর নামে মিথ্যা রচনা করে, মানুষকে তাঁর পথ থেকে ফেরায় আর আখিরাত অস্বীকার করে, এবং পরকালে তাদের পরিণতি। আয়াতটি কারও নাম নেয় না। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। কে সবচেয়ে বড় ক্ষতিগ্রস্তদের দলে পড়বে, সে ফয়সালা আল্লাহর, এমন এক দিনে যা কেউ এখনো দেখেনি। কেউ যদি এ আয়াত দিয়ে প্রতিবেশী, প্রতিদ্বন্দ্বী বা অন্য কোনো সম্প্রদায়ের উপর রায় দেয়, তবে সে আল্লাহর হয়ে এমন কথা বলতে শুরু করেছে যা তিনি বলেননি। আর অনুচ্ছেদটি যে দোষ দিয়ে শুরু হয়েছিল, এটা তার অস্বস্তিকর রকম কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Checking Today's Exchanges",
+          "bn": "আজকের লেনদেনের খাতা"
+        },
+        "p": [
+          {
+            "en": "The bargain the commentators describe was not struck in one moment. It was made in a life, one choice after another, while its price stayed out of sight. That makes the verse a question for the reader about his or her own trades. What do I give up most days, and for what? An hour of prayer for an hour of scrolling, honesty for a quick advantage, a relationship for being right. None of these is the loss of 11:22, but each is a small version of the same arithmetic: something lasting handed over for something that will not last.",
+            "bn": "তাফসীরকারেরা যে লেনদেনের কথা বলেন, তা এক মুহূর্তে হয়নি। হয়েছে গোটা জীবন ধরে, একটার পর একটা সিদ্ধান্তে, আর দামটা থেকে গেছে চোখের আড়ালে। তাই আয়াতটি পাঠকের সামনে তার নিজের লেনদেন নিয়েই প্রশ্ন রাখে। রোজ আমি কী ছেড়ে দিই, আর কীসের বদলে? নামাজের সময়টা স্ক্রল করে কাটিয়ে দিই, সততা ছাড়ি ঝটপট সুবিধার জন্য, সম্পর্ক ভাঙি শুধু নিজেকে সঠিক প্রমাণ করতে। এর কোনোটাই ১১:২২ আয়াতের সেই ক্ষতি নয়। তবে প্রতিটি একই হিসাবের ছোট সংস্করণ: যা টিকে থাকে তা দিয়ে দেওয়া, যা টিকবে না তার বিনিময়ে।"
+          },
+          {
+            "en": "The verse that follows shows the other side of the ledger. 11:23 names those who believed, did righteous deeds and humbled themselves before their Lord, and calls them the companions of Paradise. The way out of the losing trade is laid out in those three verbs. As-Sa'di's response to the losers' state is worth keeping as a habit: hearing of it, he does not point but asks for protection. To say, after reading this verse, 'we seek Allah's protection from their state', and then to correct one exchange this week, is to take the verse as it was given.",
+            "bn": "পরের আয়াত খাতার অন্য পাতাটা দেখায়। ১১:২৩ আয়াত তাদের কথা বলে, যারা ঈমান এনেছে, নেক আমল করেছে আর রবের সামনে বিনয়ে নত হয়েছে, এবং তাদের বলে জান্নাতের অধিবাসী। লোকসানের লেনদেন থেকে বেরোনোর পথ ওই তিনটি কাজেই। ক্ষতিগ্রস্তদের অবস্থা শুনে সা'দী যেভাবে সাড়া দেন, তা অভ্যাস হিসেবে রাখার মতো। তিনি কারও দিকে আঙুল তোলেন না, আশ্রয় চান। এ আয়াত পড়ে বলুন, 'আমরা তাদের অবস্থা থেকে আল্লাহর আশ্রয় চাই', তারপর এ সপ্তাহে অন্তত একটি লেনদেন শুধরে নিন। আয়াতটি যেভাবে দেওয়া হয়েছে, সেভাবে গ্রহণ করা এটাই।"
+          }
+        ]
+      }
+    ]
+  },
   "11:24": {
     "sections": [
       {

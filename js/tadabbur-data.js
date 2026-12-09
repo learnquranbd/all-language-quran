@@ -45357,6 +45357,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Know what your faith stands on, and let the proofs, not the number of believers around you, settle your heart.",
     "lessonBn": "আপনার ঈমান কিসের উপর দাঁড়িয়ে আছে তা জেনে নিন। আশপাশে কজন ঈমান আনল সেই সংখ্যা নয়, প্রমাণই যেন আপনার মনকে স্থির রাখে।"
+  },
+  "11:22": {
+    "reflectionEn": "Seven words close a long description. Those who invented lies about Allah and turned others from His way have already lost themselves, and whatever they invented has deserted them. Now the verdict comes, opened by an expression that shuts every way out: la jarama, it is certain. In the Hereafter they are the greatest losers. The loss is not money or standing. It is a whole home traded for its opposite, and the trade was made one choice at a time, in this life, with the price hidden until the end. This verdict is not mine to pass on anyone. It does ask me to look at my own exchanges. What am I giving up, day after day, for something that will not be there when I need it?",
+    "reflectionBn": "দীর্ঘ এক বর্ণনার শেষে মাত্র সাতটি শব্দ। যারা আল্লাহর নামে মিথ্যা রচনা করেছে আর অন্যদের তাঁর পথ থেকে ফিরিয়েছে, তারা আগেই নিজেদের হারিয়েছে। যা কিছু তারা বানিয়েছিল, তাও তাদের ছেড়ে গেছে। এবার রায় আসে, আর শুরু হয় এমন এক কথায় যা পালানোর সব পথ বন্ধ করে দেয়: লা জারামা, এতে কোনো সন্দেহ নেই। আখিরাতে এরাই সবচেয়ে বড় ক্ষতিগ্রস্ত। এ ক্ষতি টাকা-পয়সার নয়, মান-মর্যাদারও নয়। গোটা একটা ঠিকানা বদলে নেওয়া হয়েছে তার উল্টোটার সঙ্গে। আর সে লেনদেন হয়েছে এই দুনিয়াতেই, একটু একটু করে, প্রতিটি সিদ্ধান্তে। দামটা লুকানো ছিল শেষ পর্যন্ত। এ রায় অন্য কারও উপর চাপানোর অধিকার আমার নেই। বরং আমাকে নিজের লেনদেনগুলো দেখতে বলে। রোজ রোজ আমি কী ছেড়ে দিচ্ছি এমন কিছুর বিনিময়ে, যা দরকারের দিনে আমার পাশে থাকবে না?",
+    "pointsEn": [
+      "What have I been leaning on that would leave me at the very moment I needed it most?",
+      "Which small trade do I make most days, giving up something lasting for something quick?",
+      "When I hear a verse about the greatest losers, does my mind go first to other people or to myself?",
+      "If this week's gains and losses were counted only by what lasts, what would the account show?",
+      "Which one habit could I turn this month from a losing exchange into a winning one?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসের উপর আমি ভর দিয়ে আছি, যা ঠিক সবচেয়ে দরকারের মুহূর্তে আমাকে ছেড়ে যাবে?",
+      "প্রায় রোজ কোন ছোট লেনদেনটা আমি করি, যেখানে টিকে থাকার মতো কিছু ছেড়ে দিই তাৎক্ষণিক কিছুর জন্য?",
+      "সবচেয়ে বড় ক্ষতিগ্রস্তদের নিয়ে আয়াত শুনলে আমার মন আগে যায় অন্য মানুষের দিকে, নাকি নিজের দিকে?",
+      "এ সপ্তাহের লাভ-ক্ষতি যদি শুধু টিকে থাকা জিনিস দিয়ে মাপা হয়, হিসাবটা কী দাঁড়াবে?",
+      "এ মাসে কোন একটা অভ্যাসকে আমি লোকসানের লেনদেন থেকে লাভের লেনদেনে ঘুরিয়ে দিতে পারি?"
+    ],
+    "lessonEn": "The worst loss is not of money but of oneself and one's final home. Check what you trade away each day, and apply the verdict to yourself, never to others.",
+    "lessonBn": "সবচেয়ে বড় ক্ষতি টাকার নয়, নিজেকে আর শেষ ঠিকানাকে হারানো। রোজ কী ছেড়ে দিচ্ছেন তা যাচাই করুন, আর এ রায় নিজের উপর খাটান, কখনো অন্যের উপর নয়।"
   }
 };
 
