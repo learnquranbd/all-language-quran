@@ -2763,6 +2763,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Book to Its Hearers",
+          "bn": "কিতাব থেকে শ্রোতার দিকে"
+        },
+        "p": [
+          {
+            "en": "The verses before ours argue about the Book. 10:37 says this Qur'an could not have been produced by other than Allah. 10:38 meets the charge of forgery with a challenge: bring a single surah like it, and call on whoever you can besides Allah. 10:39 says they denied what they had not encompassed in knowledge. Our verse stops arguing about the Book and turns to the people who heard it. It opens with wa minhum, and of them, and the audience that was just challenged is divided in two.",
+            "bn": "আমাদের আয়াতের আগের আয়াতগুলোর বিষয় কিতাব। ১০:৩৭ বলে, এ কুরআন আল্লাহ ছাড়া আর কারও রচনা হতে পারে না। ১০:৩৮ জালিয়াতির অভিযোগের জবাব দেয় চ্যালেঞ্জ দিয়ে: এর মতো একটি সূরা নিয়ে এসো, আর আল্লাহ ছাড়া যাকে পারো ডেকে নাও। ১০:৩৯ বলে, যে বিষয় তারা জ্ঞানে আয়ত্ত করেনি, তাকেই তারা মিথ্যা বলেছে। আমাদের আয়াতে এসে কিতাব নিয়ে তর্ক থামে, নজর ঘোরে যারা কিতাব শুনেছে তাদের দিকে। শুরু হয় ওয়া মিনহুম দিয়ে, অর্থাৎ তাদের মধ্যে। যাদের এইমাত্র চ্যালেঞ্জ করা হলো, সেই শ্রোতারাই এবার দুই ভাগে ভাগ হয়ে যায়।"
+          },
+          {
+            "en": "The verse after ours tells the Prophet ﷺ what to say if they deny him: for me are my deeds and for you are your deeds. So our verse stands between the challenge and that parting of ways. It is a statement of fact, set down before an instruction. It does not argue, and it does not command; it describes who is in front of him and closes on who knows them. The sections below take it clause by clause, through the commentaries fetched for it, and then ask what it leaves in a reader's hands.",
+            "bn": "পরের আয়াত নবী ﷺ-কে বলে দেয়, তারা তাঁকে মিথ্যা বললে তিনি কী বলবেন: আমার কাজ আমার, তোমাদের কাজ তোমাদের। তাহলে আমাদের আয়াতের জায়গা চ্যালেঞ্জ আর সেই পথ আলাদা হওয়ার মাঝখানে। এটি এক নির্দেশের আগে বলে রাখা একটি বাস্তব চিত্র। এখানে তর্ক নেই, হুকুমও নেই। সামনে কারা আছে, আয়াত শুধু তা বলে, আর শেষ করে এ কথায় যে তাদের আসল পরিচয় কে জানেন। নিচের অংশগুলো এ আয়াতের জন্য সংগ্রহ করা তাফসীর ধরে একে একে প্রতিটি বাক্য খুলে দেখবে। তারপর প্রশ্ন রাখবে, পাঠকের হাতে আয়াতটি কী রেখে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Twelve Words and One La",
+          "bn": "বারো শব্দ, মাঝে একটি লা"
+        },
+        "p": [
+          {
+            "en": "The verse has twelve Arabic words in three clauses. The first two mirror each other: wa minhum man yu'minu bihi, wa minhum man la yu'minu bihi. Every word of the first returns in the second, and the second adds only la, not. Both groups come from the same people, have heard the same Book, and are named with the same verb. A single particle stands between them. The third clause breaks the pattern. It leaves them and speaks of rabbuka, your Lord, turning to address the Prophet ﷺ directly.",
+            "bn": "আয়াতটিতে আরবি শব্দ বারোটি, বাক্যাংশ তিনটি। প্রথম দুটি একে অপরের প্রতিচ্ছবি: ওয়া মিনহুম মান ইউ'মিনু বিহী, ওয়া মিনহুম মান লা ইউ'মিনু বিহী। প্রথমটির প্রতিটি শব্দ দ্বিতীয়টিতে ফিরে আসে, দ্বিতীয়টি শুধু যোগ করে লা, অর্থাৎ না। দুই দলই একই জাতি থেকে এসেছে, একই কিতাব শুনেছে, আর দুই দলকেই চেনানো হয়েছে একই ক্রিয়া দিয়ে। তাদের মাঝে দাঁড়িয়ে আছে মাত্র একটি অব্যয়। তৃতীয় বাক্যাংশ এ ছাঁচ ভেঙে দেয়। সেখানে আর 'তারা' নেই, আছে রাব্বুকা, তোমার রব। কথা এবার সরাসরি নবী ﷺ-কে।"
+          },
+          {
+            "en": "Al-Qurtubi notes the grammar of the two clauses: man is in the nominative as the subject, the mubtada', and its predicate is the prepositional phrase minhum; the same holds for the second clause. Put simply, the verse does not say that some believe. It says that of them is one who believes, and of them is one who does not. Both the believer and the refuser are drawn out of the same them. Neither group arrives from outside the audience the Qur'an was addressing.",
+            "bn": "কুরতুবী দুই বাক্যাংশের ব্যাকরণ দেখিয়ে দেন। মান শব্দটি উদ্দেশ্য বা মুবতাদা হিসেবে পেশযুক্ত, আর তার বিধেয় হলো অব্যয়যুক্ত মিনহুম। দ্বিতীয় বাক্যাংশেও একই গঠন। সোজা কথায়, আয়াত বলছে না যে কিছু লোক ঈমান আনে। বলছে, তাদের মধ্যে আছে এমন একজন যে ঈমান আনে, আর তাদের মধ্যেই আছে এমন একজন যে আনে না। মুমিন আর অস্বীকারকারী, দুজনকেই তোলা হয়েছে একই 'তাদের' ভেতর থেকে। কুরআন যাদের সম্বোধন করছিল, তাদের বাইরে থেকে কোনো দলই আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quraysh, Scripture, or Everyone",
+          "bn": "কুরাইশ, আহলে কিতাব, না সবাই"
+        },
+        "p": [
+          {
+            "en": "Who are the them? At-Tabari reads it as the Prophet's ﷺ own people: and of your people, O Muhammad, of Quraysh. Al-Muyassar says of your people, addressing the Messenger, and al-Baghawi says the same: of your people. Ibn Kathir words it a little more widely: of those to whom you were sent, O Muhammad. All four tie the pronoun to the deniers of the verses just before, the people told to bring a surah like it and call on whoever they could.",
+            "bn": "এই 'তাদের' কারা? তাবারীর ব্যাখ্যায় নবী ﷺ-এর নিজের জাতি: হে মুহাম্মাদ, তোমার জাতির মধ্যে, কুরাইশের মধ্যে। মুয়াসসার রাসূলকে সম্বোধন করে বলে, তোমার জাতির মধ্যে। বাগাভীও একই কথা বলেন: তোমার জাতির মধ্যে। ইবন কাসীর কথাটা একটু প্রশস্ত করে বলেন: হে মুহাম্মাদ, যাদের কাছে তোমাকে পাঠানো হয়েছে তাদের মধ্যে। চারজনই সর্বনামটিকে জুড়ে দেন ঠিক আগের আয়াতগুলোর অস্বীকারকারীদের সঙ্গে। এরাই সেই লোক, যাদের বলা হয়েছিল এর মতো একটি সূরা আনতে আর যাকে পারে ডেকে আনতে।"
+          },
+          {
+            "en": "Al-Qurtubi lays out the options in turn. It is said, he writes, that the people of Makka are meant. It is said that the People of the Book are meant. And it is said that the verse is general, covering all the disbelievers, and of this last he says: wa huwa s-sahih, and that is the sound view. The preference is al-Qurtubi's own. At-Tabari, al-Muyassar, al-Baghawi and Ibn Kathir stay with the Prophet's ﷺ people, and both positions are kept here as their holders state them.",
+            "bn": "কুরতুবী সম্ভাব্য মতগুলো একের পর এক সাজিয়ে দেন। বলা হয়, এখানে মক্কাবাসী উদ্দেশ্য। বলা হয়, আহলে কিতাব উদ্দেশ্য। আবার বলা হয়, আয়াতটি ব্যাপক, সব কাফিরকেই শামিল করে। শেষ মতটি সম্পর্কে তিনি বলেন: ওয়া হুওয়াস সহীহ, এটাই সঠিক। এই পছন্দ কুরতুবীর নিজের। তাবারী, মুয়াসসার, বাগাভী ও ইবন কাসীর থেকে যান নবী ﷺ-এর জাতির মধ্যেই। দুই অবস্থানই এখানে রাখা হলো, যিনি যেভাবে বলেছেন সেভাবে।"
+          },
+          {
+            "en": "The difference changes little in what the verse claims, and more in how a reader holds it. On the narrower reading, the verse describes a division inside one people in one generation, the people who first heard the challenge. On al-Qurtubi's preferred reading, the same division runs through every audience that disbelieved, wherever the Qur'an reached it. Either way the verse is first a report about a real audience, and only after that a mirror for anyone who now hears the same Book.",
+            "bn": "এই মতভেদে আয়াতের মূল দাবি তেমন বদলায় না, বদলায় পাঠক আয়াতটিকে কীভাবে ধরবেন সেটা। সংকীর্ণ ব্যাখ্যায় আয়াত বর্ণনা করছে এক প্রজন্মের এক জাতির ভেতরের বিভাজন, যারা প্রথম এই চ্যালেঞ্জ শুনেছিল। কুরতুবীর পছন্দের ব্যাখ্যায় সেই একই বিভাজন চলে গেছে এমন প্রতিটি অস্বীকারকারী শ্রোতাগোষ্ঠীর ভেতর দিয়ে, কুরআন যেখানেই তাদের কাছে পৌঁছেছে। যেভাবেই পড়া হোক, আয়াতটি প্রথমে একটি বাস্তব শ্রোতাগোষ্ঠীর খবর। তারপরে গিয়ে এটি আয়না হয় তার জন্য, যে আজ সেই একই কিতাব শুনছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Faith Still on Its Way",
+          "bn": "যে ঈমান এখনো পথে"
+        },
+        "p": [
+          {
+            "en": "Yu'minu is an imperfect verb, and at-Tabari reads it forward: man sawfa yu'minu bihi, whoever will in time believe in it. He explains what that believing is: whoever will affirm the Qur'an and acknowledge that it is from Allah. In his reading, then, the first group includes people who, when the verse came down, were still among those being challenged. The line between the groups was real, but it ran through hearers who had not yet crossed it themselves.",
+            "bn": "ইউ'মিনু ক্রিয়াটি মুযারি রূপের, আর তাবারী একে পড়েন সামনের দিকে তাকিয়ে: মান সাওফা ইউ'মিনু বিহী, যে সময়ে এর উপর ঈমান আনবে। সেই ঈমান কী, তা-ও তিনি বলে দেন: যে কুরআনকে সত্য বলে মানবে আর স্বীকার করবে যে এটি আল্লাহর কাছ থেকে এসেছে। তাহলে তাঁর ব্যাখ্যায় প্রথম দলে এমন লোকও আছে, আয়াত নাযিলের সময় যারা তখনো চ্যালেঞ্জের মুখে দাঁড়ানো লোকদের দলে। দুই দলের সীমারেখা সত্যিই ছিল। কিন্তু তা চলে গিয়েছিল এমন শ্রোতাদের ভেতর দিয়ে, যারা নিজেরাই তখনো রেখাটা পার হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same reading with a clause that sharpens it. Of them is one who will believe in it in the future, wa in tala takdhibuhu, even if his denial goes on for a long time, because of Allah's prior knowledge of them that they are among the fortunate, as-su'ada'. The believer of the first clause may, at that moment, be mocking the challenge of 10:38. His end is known to Allah before it is known to him, and long before anyone watching him could guess it.",
+            "bn": "কুরতুবীও একই ব্যাখ্যা দেন, সঙ্গে জুড়ে দেন একটি বাক্যাংশ, যা কথাটাকে আরও ধারালো করে। তাদের মধ্যে এমন লোক আছে, যে ভবিষ্যতে এর উপর ঈমান আনবে, ওয়া ইন তালা তাকযীবুহু, তার অস্বীকার দীর্ঘ হলেও। কারণ আল্লাহ আগে থেকেই জানেন যে তারা সৌভাগ্যবানদের দলে, আস-সুআদা। প্রথম বাক্যাংশের মুমিন হয়তো সে মুহূর্তে ১০:৩৮-এর চ্যালেঞ্জ নিয়ে ঠাট্টা করছে। তার পরিণতি সে নিজে জানার আগেই আল্লাহ জানেন। আর যারা তাকে দেখছে, তাদের আন্দাজ করার অনেক আগেই।"
+          },
+          {
+            "en": "Ibn Kathir describes what believing in it involves: whoever believes in this Qur'an, follows you, and benefits from what you were sent with. As-Sa'di widens the object beyond the text alone: bihi means the Qur'an and what it brought. On both readings, belief here is more than a verdict that the Book is genuine. It includes following the Messenger ﷺ who brought it and drawing benefit from what he brought, which is something a person does, not only something a person concludes.",
+            "bn": "ঈমান আনার মধ্যে কী কী আছে, ইবন কাসীর তা বলেন: যে এই কুরআনের উপর ঈমান আনে, তোমার অনুসরণ করে, আর তোমাকে যা দিয়ে পাঠানো হয়েছে তা থেকে উপকৃত হয়। সা'দী বিষয়টা শুধু কিতাবের পাঠে আটকে রাখেন না: বিহী মানে কুরআন এবং কুরআন যা নিয়ে এসেছে তা। দুই ব্যাখ্যাতেই এখানে ঈমান কেবল 'কিতাবটি খাঁটি' এই রায় নয়। এর মধ্যে আছে যিনি এনেছেন তাঁকে অনুসরণ করা, আর তিনি যা এনেছেন তা থেকে উপকার নেওয়া। এটা মানুষ শুধু মনে মনে সিদ্ধান্তে পৌঁছায় না, জীবনে করে দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding Out Until Death",
+          "bn": "মৃত্যু পর্যন্ত অনড়"
+        },
+        "p": [
+          {
+            "en": "The second clause is given a time frame too. At-Tabari adds abadan, ever: of them is one who will not affirm it or acknowledge it, ever. Ibn Kathir says that such a person dies upon that and is raised upon it, and al-Muyassar says the same, in almost the same words. Al-Qurtubi's wording is that he persists in his disbelief until he dies. On these readings the second group is not everyone who refuses today. It is the one whose refusal is never broken before death.",
+            "bn": "দ্বিতীয় বাক্যাংশকেও সময়ের সীমায় বাঁধা হয়েছে। তাবারী যোগ করেন আবাদান, কখনো না: তাদের মধ্যে এমন লোক আছে, যে একে কখনো সত্য বলে মানবে না, স্বীকারও করবে না। ইবন কাসীর বলেন, এমন লোক এ অবস্থাতেই মারা যায় এবং এ অবস্থাতেই তাকে ওঠানো হবে। মুয়াসসার প্রায় একই শব্দে একই কথা বলে। কুরতুবীর ভাষায়, সে মৃত্যু পর্যন্ত নিজের কুফরে অটল থাকে। এসব ব্যাখ্যায় দ্বিতীয় দল মানে আজ যে-ই অস্বীকার করছে সে নয়। দ্বিতীয় দল সেই লোক, মৃত্যুর আগে যার অস্বীকার আর কখনো ভাঙে না।"
+          },
+          {
+            "en": "Al-Baghawi sets the phrase li-'ilmi llahi s-sabiqi fihim, because of Allah's prior knowledge of them, directly after the second clause. Al-Qurtubi tied the same prior knowledge to the first group, the ones who would come in the end. Read together, the knowledge reaches both sides: Allah knew already who would come and who would not. Neither commentator says more about it on this verse, and this article does not go beyond their words.",
+            "bn": "বাগাভী লি-ইলমিল্লাহিস সাবিকি ফীহিম, অর্থাৎ তাদের ব্যাপারে আল্লাহর পূর্বজ্ঞানের কারণে, কথাটি বসান ঠিক দ্বিতীয় বাক্যাংশের পরে। কুরতুবী এই একই পূর্বজ্ঞানকে জুড়েছিলেন প্রথম দলের সঙ্গে, যারা শেষ পর্যন্ত ঈমান আনবে। দুটো একসঙ্গে পড়লে দেখা যায়, এ জ্ঞান দুই দিকেই পৌঁছায়। কে আসবে আর কে আসবে না, আল্লাহ তা আগেই জানতেন। এ আয়াতে এ দুজনের কেউ এর বেশি কিছু বলেননি। এ লেখাও তাঁদের কথার বাইরে যাবে না।"
+          },
+          {
+            "en": "Al-Qurtubi records one more reading, of the pronoun in bihi. It is said, he writes, that it refers to Muhammad ﷺ rather than to the Qur'an. The verse then carries news for him: Allah let him know that He had delayed the punishment only because some of them would yet believe. Set beside 10:39, which ends by pointing to the end of earlier wrongdoers, this reading explains why the hearers of the challenge were not swept away at once. At-Tabari, al-Baghawi, al-Muyassar, Ibn Kathir and as-Sa'di make the object the Qur'an; al-Qurtubi gives the other as a qila. Both are kept.",
+            "bn": "বিহী শব্দের সর্বনাম নিয়ে কুরতুবী আরেকটি মত উল্লেখ করেন। বলা হয়, এর লক্ষ্য কুরআন নয়, মুহাম্মাদ ﷺ। তাহলে আয়াতে তাঁর জন্য একটি খবর আছে: আল্লাহ তাঁকে জানিয়ে দিলেন, শাস্তি পিছিয়ে রাখা হয়েছে শুধু এজন্য যে তাদের মধ্যে কেউ কেউ এখনো ঈমান আনবে। ১০:৩৯ শেষ হয়েছে আগের যালিমদের পরিণতির দিকে ইশারা করে। তার পাশে রাখলে এ মত ব্যাখ্যা করে, চ্যালেঞ্জ শোনা লোকেরা কেন সঙ্গে সঙ্গে ধ্বংস হয়নি। তাবারী, বাগাভী, মুয়াসসার, ইবন কাসীর ও সা'দী সর্বনামের লক্ষ্য ধরেন কুরআন। কুরতুবী অন্য মতটি আনেন 'বলা হয়' বলে। দুটোই এখানে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refusal Given the Name Fasad",
+          "bn": "অস্বীকারের নাম যখন ফাসাদ"
+        },
+        "p": [
+          {
+            "en": "The verse could have closed with your Lord knows best those who do not believe. It closes instead with al-mufsidin, those who work corruption. As-Sa'di says who they are: those who do not believe in it 'ala wajhi l-'inadi wa z-zulmi wa l-fasad, by way of stubbornness, wrongdoing and corruption. Al-Muyassar uses nearly the same words, and both add that He will repay them for their corruption with the severest punishment. On their reading the word names a refusal held out of stubbornness, not a lack of hearing.",
+            "bn": "আয়াতটি শেষ হতে পারত এভাবে: যারা ঈমান আনে না, তোমার রব তাদের সবচেয়ে ভালো জানেন। কিন্তু শেষ হয়েছে আল-মুফসিদীন শব্দে, অর্থাৎ যারা ফাসাদ ঘটায়। এরা কারা, সা'দী বলে দেন: যারা এর উপর ঈমান আনে না 'আলা ওয়াজহিল ইনাদি ওয়াজ জুলমি ওয়াল ফাসাদ, অর্থাৎ জেদ, জুলুম আর ফাসাদের পথ ধরে। মুয়াসসার প্রায় একই শব্দ ব্যবহার করে। দুজনেই যোগ করেন, তাদের ফাসাদের প্রতিদান তিনি দেবেন সবচেয়ে কঠিন শাস্তি দিয়ে। তাঁদের ব্যাখ্যায় শব্দটি এমন অস্বীকারের নাম, যার পেছনে আছে জেদ, না শোনা নয়।"
+          },
+          {
+            "en": "Al-Baghawi says simply: those who do not believe. At-Tabari glosses them as the deniers among them who never affirm it, of every individual, and says none of them is hidden from Him, and He stands behind their punishment. Al-Qurtubi defines them as whoever persists in his disbelief, and calls the clause a tahdid, a threat to them. Then at-Tabari's paraphrase turns, in Allah's voice: as for those of them for whom I have written that they will believe, I shall turn to them, sa-atubu 'alayhi. The clause that threatens the persistent holds the turning open for the rest.",
+            "bn": "বাগাভী সংক্ষেপে বলেন: যারা ঈমান আনে না। তাবারীর ব্যাখ্যায় এরা তাদের মধ্যকার সেই মিথ্যা প্রতিপন্নকারীরা, যারা কখনো একে সত্য বলে মানে না, তারা যে-ই হোক। তিনি বলেন, এদের কেউ তাঁর কাছে গোপন নয়, আর এদের শাস্তি তাঁর হাতেই অপেক্ষা করছে। কুরতুবী এদের সংজ্ঞা দেন: যে নিজের কুফরে অটল থাকে। বাক্যটিকে তিনি বলেন তাহদীদ, তাদের প্রতি হুমকি। এরপর তাবারীর ব্যাখ্যা আল্লাহর জবানিতে মোড় নেয়: তাদের মধ্যে যার জন্য আমি লিখে রেখেছি যে সে ঈমান আনবে, আমি তার তওবা কবুল করব, সা-আতূবু আলাইহি। যে বাক্য অনড়দের হুমকি দেয়, সেটাই বাকিদের জন্য ফেরার দরজা খোলা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sorcerers, Pharaoh and the Word",
+          "bn": "যাদুকর, ফিরআউন ও একটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-mufsidin occurs three times in Surah Yunus: here, at 10:81 and at 10:91. At 10:81 Musa (AS) tells Pharaoh's sorcerers that what they have brought is magic, that Allah will expose its worthlessness, and that Allah does not set right the work of the corrupters. At 10:91 the word is said to Pharaoh himself, after 10:90 has him declare his belief as drowning overtook him: now? when you disobeyed before and were of the corrupters? No fetched commentary on 10:40 draws this link; it is offered only as a reading of the surah's own wording.",
+            "bn": "সূরা ইউনুসে আল-মুফসিদীন শব্দটি এসেছে তিনবার: এখানে, ১০:৮১-তে আর ১০:৯১-তে। ১০:৮১-তে মূসা (আঃ) ফিরআউনের যাদুকরদের বলেন, তোমরা যা এনেছ তা যাদু, আল্লাহ তা অসার করে দেবেন, আল্লাহ ফাসাদকারীদের কাজ সফল হতে দেন না। ১০:৯০ জানায়, ডুবে যাওয়ার মুহূর্তে ফিরআউন ঈমানের ঘোষণা দিল। তারপর ১০:৯১-তে শব্দটি বলা হয় তাকেই: এখন? অথচ আগে তো তুমি নাফরমানি করেছ, আর ছিলে ফাসাদকারীদের দলে! ১০:৪০-এর কোনো সংগৃহীত তাফসীর এ যোগসূত্র টানেনি। এটি কেবল সূরার নিজের শব্দচয়ন থেকে একটি পাঠ।"
+          },
+          {
+            "en": "Ibn Kathir, on the challenge of 10:37 and 10:38, recalls that the sorcerers of Pharaoh's time knew their craft, and when Musa (AS) brought his signs they knew it came through someone supported by Allah. The Qur'an tells it at 7:120 and 7:121: they fell down in prostration and said, we have believed in the Lord of the worlds. The work called corruption did not seal its workers. Both scenes describe Pharaoh and his court as the text describes them, and license nothing against any living person or community.",
+            "bn": "১০:৩৭ ও ১০:৩৮-এর চ্যালেঞ্জ প্রসঙ্গে ইবন কাসীর মনে করিয়ে দেন, ফিরআউনের যুগের যাদুকরেরা নিজেদের বিদ্যা ভালো জানত। মূসা (আঃ) যখন তাঁর নিদর্শন আনলেন, তারা বুঝে গেল এটা এসেছে আল্লাহর সাহায্যপ্রাপ্ত কারও মাধ্যমে। কুরআন ঘটনাটি বলে ৭:১২০ ও ৭:১২১-এ: তারা সিজদায় লুটিয়ে পড়ল আর বলল, আমরা বিশ্বজগতের রবের উপর ঈমান আনলাম। যে কাজকে ফাসাদ বলা হয়েছিল, তা তার কারিগরদের উপর মোহর মেরে দেয়নি। দুটি দৃশ্যই ফিরআউন ও তার দরবারকে বর্ণনা করে ঠিক যেভাবে পাঠ বর্ণনা করেছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এগুলো কিছুই বৈধ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Sorting With Him",
+          "bn": "বাছাইয়ের ভার তাঁরই হাতে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads a'lamu as knowledge that acts. He knows best who deserves guidance, so He guides him, and who deserves misguidance, so He leaves him astray. Then he adds at once that He is the Just who does not wrong, but gives each what he deserves. Four verses on, 10:44 puts it in the Qur'an's own words: Allah does not wrong people at all, but people wrong themselves. The commentators keep the knowledge and the justice side by side, and so does this article.",
+            "bn": "ইবন কাসীর আ'লামু শব্দটিকে পড়েন এমন জ্ঞান হিসেবে, যা কাজে প্রকাশ পায়। হেদায়েতের যোগ্য কে, তিনি সবচেয়ে ভালো জানেন, তাই তাকে হেদায়েত দেন। আর পথভ্রষ্টতার যোগ্য কে, তা-ও জানেন, তাই তাকে পথভ্রষ্ট থাকতে দেন। সঙ্গে সঙ্গেই তিনি যোগ করেন, আল্লাহ ন্যায়পরায়ণ, জুলুম করেন না, বরং প্রত্যেককে তার প্রাপ্য দেন। চারটি আয়াত পরে ১০:৪৪ কুরআনের নিজের ভাষায় একই কথা বলে: আল্লাহ মানুষের প্রতি একটুও জুলুম করেন না, বরং মানুষ নিজেরাই নিজেদের প্রতি জুলুম করে। তাফসীরকারেরা জ্ঞান আর ইনসাফকে পাশাপাশি রাখেন, এ লেখাও তা-ই রাখে।"
+          },
+          {
+            "en": "No fetched commentary attaches a hadith to this verse. The nearest is cited by Ibn Kathir on the challenge of 10:38, and it is general, not about our verse. Al-Bukhari records from Abu Huraira that the Prophet ﷺ said: \"Every Prophet was given miracles because of which people believed, but what I have been given, is Divine Inspiration which Allah has revealed to me. So I hope that my followers will outnumber the followers of the other Prophets on the Day of Resurrection.\" (Sahih al-Bukhari 4981).",
+            "bn": "সংগৃহীত কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। সবচেয়ে কাছের হাদীসটি ইবন কাসীর এনেছেন ১০:৩৮-এর চ্যালেঞ্জ প্রসঙ্গে। হাদীসটি সাধারণ, আমাদের আয়াত নিয়ে নয়। বুখারী আবূ হুরাইরা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"প্রত্যেক নবীকেই এমন নিদর্শন দেওয়া হয়েছিল, যার মতো দেখে মানুষ ঈমান এনেছে। আর আমাকে যা দেওয়া হয়েছে তা হলো ওহি, যা আল্লাহ আমার কাছে পাঠিয়েছেন। তাই আমি আশা করি, কিয়ামতের দিন অনুসারীর সংখ্যায় আমি তাঁদের সবার চেয়ে বেশি হব।\" (আমাদের অনুবাদ) (সহীহ বুখারী ৪৯৮১)।"
+          },
+          {
+            "en": "The verse describes the deniers among the Prophet's ﷺ first hearers as it describes them, and licenses nothing against any living person or community. It gives no reader the right to place anyone today in its second group; on every reading above, that knowledge belongs to your Lord. What it hands the reader is the other task: to be among those who believe in the Book, follow the Messenger ﷺ and draw benefit from what he brought, while the time for that remains.",
+            "bn": "আয়াতটি নবী ﷺ-এর প্রথম শ্রোতাদের মধ্যকার অস্বীকারকারীদের বর্ণনা দেয় ঠিক যেভাবে পাঠে আছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুই বৈধ করে না। আজ কাউকে এর দ্বিতীয় দলে বসিয়ে দেওয়ার অধিকার কোনো পাঠকের নেই। উপরের সব ব্যাখ্যাতেই সে জ্ঞান আপনার রবের। আয়াত পাঠকের হাতে তুলে দেয় অন্য কাজটা: কিতাবের উপর ঈমান আনা, রাসূল ﷺ-এর অনুসরণ করা আর তিনি যা এনেছেন তা থেকে উপকার নেওয়া। যতক্ষণ সময় আছে, ততক্ষণ।"
+          }
+        ]
+      }
+    ]
+  },
   "10:42": {
     "sections": [
       {

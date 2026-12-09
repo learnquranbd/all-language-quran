@@ -45017,6 +45017,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A guess shared by many is still a guess. Bring what you believe about Allah to the knowledge He sent, because supposition never stands in for the truth.",
     "lessonBn": "অনেকে মিলে আন্দাজ করলেও তা আন্দাজই থাকে। আল্লাহ সম্পর্কে আপনার বিশ্বাসকে তাঁর পাঠানো জ্ঞানের সামনে আনুন, কারণ ধারণা কখনো সত্যের জায়গা নিতে পারে না।"
+  },
+  "10:40": {
+    "reflectionEn": "The same recitation reached the same people, and the verse sorts its hearers into two. Of them is one who believes in it, and of them is one who does not. The two lines are identical except for a single word of refusal. Some on the first side had denied for a long time before they came, and nobody standing in that town could have drawn the line between the two groups. Only the last clause names someone who knows: your Lord knows best the corrupters. So the verse takes the sorting out of my hands twice. I cannot write off the one who refuses today, and I cannot assume I am safely on the first side. What am I doing with what I have heard?",
+    "reflectionBn": "একই তিলাওয়াত পৌঁছেছিল একই মানুষদের কাছে, আর আয়াতটি শ্রোতাদের ভাগ করে দুই দলে। তাদের কেউ এর উপর ঈমান আনে, কেউ আনে না। দুটো বাক্য হুবহু এক, ফারাক শুধু অস্বীকারের একটি শব্দে। প্রথম দলের কেউ কেউ লম্বা সময় অস্বীকার করার পর তবেই এসেছিল। সেই শহরে দাঁড়িয়ে কারও পক্ষে দুই দলের সীমারেখা টানা সম্ভব ছিল না। জানেন কে, তা বলে শুধু শেষ বাক্যটি: তোমার রব ফাসাদকারীদের সবচেয়ে ভালো জানেন। তাই বাছাইয়ের কাজটা আয়াত আমার হাত থেকে দুবার কেড়ে নেয়। আজ যে মুখ ফিরিয়ে আছে, তাকে আমি বাতিলের খাতায় তুলতে পারি না। আবার নিজেকে নিশ্চিন্তে প্রথম দলে ধরে নিতেও পারি না। যা শুনেছি, তা নিয়ে আমি আসলে কী করছি?",
+    "pointsEn": [
+      "Whom have I quietly written off as someone who will never come to the truth, when only Allah knows how a life ends?",
+      "Do I believe in the Qur'an by following it and drawing benefit from it, or only by agreeing that it is true?",
+      "When I call someone to good and they refuse, does the refusal end my kindness, or do I leave the outcome with Allah and keep my own conduct?",
+      "Is there a command in the Qur'an I still resist, not because I do not understand it but because accepting it would cost me something?",
+      "If my life ended today, on which side of this verse would I want to be raised?"
+    ],
+    "pointsBn": [
+      "কাকে আমি মনে মনে বাতিল করে দিয়েছি, ভেবেছি সে কোনোদিন সত্যের কাছে আসবে না? অথচ কার জীবন কোথায় শেষ হবে, তা তো জানেন শুধু আল্লাহ।",
+      "কুরআনের উপর আমার ঈমান কি তাকে মেনে চলা আর তা থেকে উপকৃত হওয়ার ঈমান, নাকি শুধু 'এটা সত্য' বলে মেনে নেওয়া?",
+      "কাউকে ভালোর দিকে ডাকলে সে যদি না শোনে, তার অস্বীকারেই কি আমার সদাচরণ থেমে যায়? নাকি ফলাফল আল্লাহর হাতে ছেড়ে দিয়ে নিজের আচরণ ঠিক রাখি?",
+      "কুরআনের এমন কোনো হুকুম কি আছে, যা আমি এখনো ঠেকিয়ে রাখছি? না বুঝে নয়, বরং মেনে নিলে কিছু ছাড়তে হবে বলে?",
+      "আজই যদি আমার জীবন শেষ হয়, এ আয়াতের কোন দলে থেকে আমি উঠতে চাইব?"
+    ],
+    "lessonEn": "Belief and refusal both stay open until death, and only Allah knows who ends where. Write no one off, assume nothing about yourself, and keep following the Qur'an.",
+    "lessonBn": "মৃত্যু পর্যন্ত ঈমান আর অস্বীকার দুটোর পথই খোলা থাকে, আর কে কোথায় গিয়ে শেষ করবে তা জানেন শুধু আল্লাহ। কাউকে বাতিল করবেন না, নিজের ব্যাপারে নিশ্চিন্ত হবেন না, কুরআন মেনে চলতে থাকুন।"
   }
 };
 
