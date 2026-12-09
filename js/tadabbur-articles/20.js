@@ -3387,6 +3387,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words After the Rain",
+          "bn": "বৃষ্টির পরে নয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The verse has nine Arabic words and two movements. First come two commands, kulu wa-r'aw an'amakum: eat, and pasture your livestock. Then comes a verdict on everything just described: inna fi dhalika la-ayatin li-uli n-nuha, in that are signs for people of understanding. It completes 20:53, where the earth was laid out as a bed, roads were threaded through it, water came down and pairs of diverse plants came up. That verse's article treats those favours; this one begins where the plants are ready.",
+            "bn": "আয়াতটিতে আরবি শব্দ নয়টি, আর তার চলন দুই ধাপে। প্রথমে দুটি আদেশ, কুলূ ওয়ার‘আও আন‘আমাকুম: খাও, আর তোমাদের গবাদি পশু চরাও। তারপর এতক্ষণ যা বলা হলো তার ওপর একটি রায়: ইন্না ফী যালিকা লা-আয়াতিল লি-উলিন নুহা, এতে বিবেকবানদের জন্য নিদর্শন আছে। এটি ২০:৫৩-কে পূর্ণ করে, যেখানে যমীনকে বিছানা বানানো হয়েছে, তাতে পথ বিছানো হয়েছে, আকাশ থেকে পানি নেমেছে আর নানা জাতের উদ্ভিদ জোড়ায় জোড়ায় উঠে এসেছে। সেই নিয়ামতগুলোর আলোচনা ওই আয়াতের প্রবন্ধে আছে। এখানে কথা শুরু হচ্ছে সেখান থেকে, যেখানে ফসল তৈরি হয়ে গেছে।"
+          },
+          {
+            "en": "What the plants are for is said briefly. The previous verse brought them out of the ground; this verse hands them over, some to the human mouth and some to the herd. The Muyassar spells out the commands: eat, O people, from the good things We have made grow for you, and pasture your animals and your beasts. It then reads dhalika, that, as pointing to all that has been mentioned, so the signs are the whole chain, from the ground spread flat to the animals out at pasture.",
+            "bn": "উদ্ভিদ কীসের জন্য, সে কথা বলা হয়েছে খুব সংক্ষেপে। আগের আয়াত সেগুলোকে মাটি থেকে বের করে এনেছে। এ আয়াত সেগুলো তুলে দিচ্ছে, কিছু মানুষের মুখে, কিছু পশুর পালের সামনে। মুয়াসসার আদেশ দুটিকে খুলে বলে: হে মানুষ, তোমাদের জন্য আমি যে পবিত্র জিনিস উৎপন্ন করেছি তা থেকে খাও, আর তোমাদের প্রাণী ও চতুষ্পদ জন্তুগুলোকে চরাও। তারপর যালিকা, অর্থাৎ ‘এতে’ শব্দটিকে মুয়াসসার ধরে উল্লিখিত সবকিছুর দিকে ইঙ্গিত হিসেবে। তাহলে নিদর্শন পুরো শিকলটাই: বিছিয়ে দেওয়া মাটি থেকে শুরু করে চারণভূমিতে চরতে থাকা পশু পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Words Close the Answer",
+          "bn": "উত্তরের শেষ কথাগুলো কার"
+        },
+        "p": [
+          {
+            "en": "Who is giving these commands? The question arose at 20:53, where the speech turns from 'He made' to 'We brought forth', and that verse's article covers how the commentators read it. On this verse al-Qurtubi speaks of the whole passage: all of this, he says, is Moses' argument against Pharaoh to establish the Maker, given in answer to Pharaoh's question, 'So who is the Lord of you two, O Moses?' (20:49). Ibn Kathir, opening the passage at 20:53, likewise calls it the completion of Moses' reply.",
+            "bn": "এই আদেশগুলো কে দিচ্ছেন? প্রশ্নটা উঠেছিল ২০:৫৩-এ, যেখানে কথা ‘তিনি বানিয়েছেন’ থেকে ঘুরে যায় ‘আমি বের করেছি’-তে। তাফসীরকারেরা সেই মোড়কে কীভাবে পড়েছেন, তা ওই আয়াতের প্রবন্ধে আছে। এ আয়াতে কুরতুবী পুরো অংশটা নিয়ে বলেন: এর সবটাই স্রষ্টার অস্তিত্ব প্রমাণে ফেরাউনের বিরুদ্ধে মূসা (আঃ)-এর যুক্তি। আর তা ফেরাউনের এই প্রশ্নের জবাব: ‘হে মূসা, তোমাদের দুজনের রব কে?’ (২০:৪৯)। ইবন কাসীরও ২০:৫৩ থেকে অংশটা শুরু করতে গিয়ে একে মূসা (আঃ)-এর উত্তরের সমাপ্তি বলেছেন।"
+          },
+          {
+            "en": "Other commentators do not raise the question on this verse at all. The Muyassar paraphrases the commands as speech to people at large, 'O people', and does not place them in Moses' mouth. Al-Baghawi glosses 'in that' as 'in that which I have mentioned', and leaves the speaker unnamed. These readings are left side by side here, as they were at 20:53. On any of them, food and fodder are offered as evidence.",
+            "bn": "অন্য তাফসীরকারেরা এ আয়াতে প্রশ্নটা তোলেনইনি। মুয়াসসার আদেশ দুটিকে সাধারণ মানুষের উদ্দেশে বলা কথা হিসেবে ব্যাখ্যা করে, ‘হে মানুষ’ বলে। মূসা (আঃ)-এর মুখে সেগুলো বসায় না। বাগাভী ‘এতে’ শব্দের ব্যাখ্যা দেন ‘আমি যা উল্লেখ করেছি তাতে’, কিন্তু বক্তা কে, তা বলেন না। ২০:৫৩-এর মতো এখানেও এই পাঠগুলো পাশাপাশি রাখা হলো। যেটাই ধরা হোক, মানুষের খাবার আর পশুর খাদ্যকে প্রমাণ হিসেবে সামনে রাখা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi closes his note with one more sentence: Moses made clear that the Maker is reasoned to today only through His acts. Pharaoh had asked who this Lord was, and the answer did not show Him; it pointed to what He does. No one is shown the Maker; they are shown a field and a herd and asked to reason back from what is made to the One who made it. None of the commentaries fetched for this verse attaches a hadith to it.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন আর একটি বাক্যে: মূসা (আঃ) স্পষ্ট করে দিলেন যে আজ স্রষ্টাকে চেনা যায় কেবল তাঁর কাজের মধ্য দিয়ে। ফেরাউন জানতে চেয়েছিল এই রব কে। উত্তরে তাঁকে দেখানো হয়নি, দেখানো হয়েছে তিনি কী করেন। কাউকে স্রষ্টাকে দেখানো হচ্ছে না। দেখানো হচ্ছে একটা মাঠ আর এক পাল পশু, তারপর বলা হচ্ছে, যা বানানো হয়েছে তা থেকে পিছিয়ে গিয়ে যিনি বানিয়েছেন তাঁর কাছে পৌঁছাও। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ordered, Yet Only Permitted",
+          "bn": "আদেশের রূপে অনুমতি"
+        },
+        "p": [
+          {
+            "en": "Both verbs are imperatives, and al-Qurtubi classes them in two words: amr ibaha, a command of permission. In form it is an order; in what it conveys it opens a door rather than laying a duty on anyone. The listener is not being told that eating is an act of obedience to be counted. He is being told that the food is his to take, freely, from the One who grew it.",
+            "bn": "দুটি ক্রিয়াই আদেশসূচক, আর কুরতুবী দুই শব্দে এর শ্রেণি ঠিক করে দেন: আমরু ইবাহা, অর্থাৎ অনুমতির আদেশ। রূপটা হুকুমের, কিন্তু ভেতরের কথাটা কারও ঘাড়ে দায় চাপানো নয়, বরং একটা দরজা খুলে দেওয়া। শ্রোতাকে বলা হচ্ছে না যে খাওয়া এমন এক আনুগত্য যা গুনে রাখা হবে। বলা হচ্ছে, খাবারটা তোমার, নিঃসংকোচে নাও, যিনি জন্মিয়েছেন তাঁর দেওয়া জিনিস হিসেবে।"
+          },
+          {
+            "en": "As-Sa'di reads the same words through their tone. The verse comes, he says, in the manner of imtinan, the recounting of a favour, and that framing shows that the base rule for all plants is permissibility: nothing among them is forbidden except what is harmful, such as poisons and the like. That is the whole of his ruling here, and this article goes no further than his words. What remains is a starting point: the earth's growth arrives first as gift, and it is the exception that has to be shown.",
+            "bn": "সা'দী একই শব্দগুলোকে পড়েন তাদের সুর থেকে। তিনি বলেন, আয়াতের ধরনটা ইমতিনানের, অর্থাৎ অনুগ্রহের কথা মনে করিয়ে দেওয়ার। আর এই ধরন থেকেই বোঝা যায়, সব উদ্ভিদের ক্ষেত্রে মূল নিয়ম হলো বৈধতা। ক্ষতিকর ছাড়া এর কোনোটিই হারাম নয়, যেমন বিষ বা এ জাতীয় জিনিস। এখানে তাঁর বিধান এটুকুই, আর এই প্রবন্ধ তাঁর কথার বাইরে এক পা-ও যাচ্ছে না। পাঠকের হাতে যা থাকে তা একটা শুরুর জায়গা: মাটির ফসল প্রথমে আসে দান হয়ে, প্রমাণ লাগে কেবল ব্যতিক্রমের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Plate, Their Pasture",
+          "bn": "আপনার থালা, পশুর চারণ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir divides the produce between the two commands. Some of it, he says, is for your food and your fruit, and some is for your livestock, for their sustenance, green and dry. The same rain and the same ground that set fruit before a family also leave fodder for the animals in its care, fresh while things are growing and dried after. The verse does not feed people and forget the beasts; it names both in a single breath, the human first and the animal straight after.",
+            "bn": "ইবন কাসীর ফসলকে দুই আদেশের মধ্যে ভাগ করে দেন। তাঁর ভাষায়, এর কিছু তোমাদের খাবার ও ফলের জন্য, আর কিছু তোমাদের গবাদি পশুর জন্য, তাদের জীবিকা হিসেবে, সবুজ ও শুকনো দুই অবস্থাতেই। যে বৃষ্টি আর যে মাটি একটা পরিবারের সামনে ফল এনে দেয়, সেই একই বৃষ্টি আর মাটি তাদের দায়িত্বে থাকা পশুদের জন্যও খাদ্য রেখে যায়। বাড়ন্ত মৌসুমে তা তাজা, পরে শুকনো। আয়াত মানুষকে খাইয়ে পশুকে ভুলে যায় না। এক নিঃশ্বাসে দুজনের কথাই বলে, আগে মানুষ, ঠিক তার পরেই পশু।"
+          },
+          {
+            "en": "The second verb carries its own small grammar. Al-Qurtubi derives ir'aw from ra'at al-mashiya, the herd grazed, and ra'aha sahibuha, its owner grazed it, meaning he put it out to pasture, so the verb works with and without an object; al-Baghawi gives the Arab saying 'I grazed the sheep and they grazed' and glosses the command as 'put your livestock out to graze'. The command is spoken to the owner. The animals do the eating, but someone has to lead them to the field.",
+            "bn": "দ্বিতীয় ক্রিয়াটির নিজস্ব একটু ব্যাকরণ আছে। কুরতুবী ইর‘আও শব্দটিকে নিয়ে যান দুটি প্রয়োগে: রা‘আতিল মাশিয়া, পশুর পাল চরল, আর রা‘আহা সাহিবুহা, মালিক পালটিকে চরাল, অর্থাৎ চারণভূমিতে ছেড়ে দিল। ফলে ক্রিয়াটি কর্ম ছাড়াও চলে, কর্ম নিয়েও চলে। বাগাভী আরবদের একটি কথা উদ্ধৃত করেন, ‘আমি ছাগল-ভেড়া চরালাম, আর সেগুলো চরল’, আর আদেশটির ব্যাখ্যা দেন: তোমাদের গবাদি পশু চরতে ছেড়ে দাও। মানে আদেশটা মালিকের উদ্দেশে। খায় পশুরা, কিন্তু তাদের মাঠে নিয়ে যেতে হয় কাউকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minds Named for Restraint",
+          "bn": "সংযমের নামে বুদ্ধির নাম"
+        },
+        "p": [
+          {
+            "en": "The closing clause names its audience: uli n-nuha. Al-Qurtubi and al-Baghawi both gloss nuha as minds, 'uqul, and give the singular as nuhya. Ma'arif al-Qur'an says the same, that the word is the plural of nuhyah and is used in the sense of 'aql, intelligence. The phrase occurs in the Qur'an only here and at 20:128, and both times it closes the same sentence, inna fi dhalika la-ayatin li-uli n-nuha.",
+            "bn": "শেষ বাক্যটি তার শ্রোতাদের নাম বলে দেয়: উলিন নুহা। কুরতুবী ও বাগাভী দুজনেই নুহার অর্থ করেন বুদ্ধি, ‘উকূল, আর এর একবচন বলেন নুহইয়া। মাআরিফুল কুরআনও একই কথা বলে: শব্দটি নুহইয়াহর বহুবচন, আর ব্যবহার হয় ‘আকল বা বুদ্ধির অর্থে। কুরআনে এই শব্দবন্ধ আছে কেবল দুই জায়গায়, এখানে আর ২০:১২৮-এ। দুবারই তা একই বাক্যের শেষে বসেছে: ইন্না ফী যালিকা লা-আয়াতিল লি-উলিন নুহা।"
+          },
+          {
+            "en": "Why should a mind carry that name? Al-Qurtubi gives two answers. In the first, they are called so because they are the people whose opinion others end at, the ones finally deferred to. The second, which he introduces with 'it is said', is that they forbid the self from vile acts. Al-Baghawi gives only the second: the mind is called nuhya because it forbids its owner from vile acts and sins. Ma'arif al-Qur'an likewise ties the word to the way it enables wise people to avoid harmful acts.",
+            "bn": "বুদ্ধির এমন নাম কেন? কুরতুবী দুটি উত্তর দেন। প্রথমটি হলো, তাদের এ নামে ডাকা হয় কারণ তারাই সেই মানুষ যাদের মতামতে গিয়ে সবার কথা থামে, শেষ পর্যন্ত যাদের ওপর ভরসা করা হয়। দ্বিতীয়টি তিনি আনেন ‘বলা হয়’ দিয়ে: তারা নিজের মনকে মন্দ কাজ থেকে ফিরিয়ে রাখে। বাগাভী কেবল দ্বিতীয়টি দেন। তাঁর মতে বুদ্ধিকে নুহইয়া বলা হয় কারণ তা তার মালিককে মন্দ কাজ আর গুনাহ থেকে বিরত রাখে। মাআরিফুল কুরআনও শব্দটিকে জুড়ে দেয় এই কথার সঙ্গে যে বুদ্ধিই জ্ঞানী মানুষকে ক্ষতিকর কাজ এড়িয়ে চলতে সাহায্য করে।"
+          },
+          {
+            "en": "Two early glosses, both reported by al-Baghawi, lean further toward conduct. Ad-Dahhak said the people of nuha are those who desist from what has been forbidden them. Qatada said they are people of wara', of careful scruple. So the commentators hold the phrase between two poles: the mind that weighs well enough to be relied on, and the self that knows how to hold back. This article keeps both in view without choosing.",
+            "bn": "প্রাচীন দুটি ব্যাখ্যা আচরণের দিকে আরও ঝুঁকে আছে, দুটিই বাগাভীর বর্ণনায়। দাহহাক বলেছেন, নুহা-ওয়ালারা হলো তারা, যাদের জন্য যা হারাম করা হয়েছে তা থেকে তারা বিরত থাকে। কাতাদা বলেছেন, তারা ওয়ারা‘-ওয়ালা মানুষ, অর্থাৎ সতর্ক সংযমের মানুষ। ফলে তাফসীরকারেরা শব্দবন্ধটিকে রাখেন দুই প্রান্তের মাঝখানে। এক দিকে সেই বুদ্ধি যা এত ভালো বিচার করে যে তার ওপর ভরসা করা যায়, অন্য দিকে সেই মন যা নিজেকে থামাতে জানে। এই প্রবন্ধ কোনোটি বেছে না নিয়ে দুটিকেই সামনে রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Leading to Whom",
+          "bn": "নিদর্শন কার দিকে নেয়"
+        },
+        "p": [
+          {
+            "en": "Signs of what, exactly? Ibn Kathir glosses ayat as indications, arguments and proofs, and says they are for those with sound, upright minds, pointing to this: that there is no god but Allah and no Lord besides Him. The Muyassar puts it as marks of Allah's power and a call to His oneness and to singling Him out in worship, again for people of sound minds. In both, meal and meadow end at the same declaration: only the One who grew them is to be worshipped.",
+            "bn": "নিদর্শন, কিন্তু কীসের? ইবন কাসীর আয়াত শব্দের অর্থ করেন ইঙ্গিত, যুক্তি আর প্রমাণ। তিনি বলেন, এগুলো সুস্থ ও সরল বুদ্ধির মানুষের জন্য, আর এগুলো দেখিয়ে দেয় যে আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি ছাড়া কোনো রব নেই। মুয়াসসারের ভাষায় এগুলো আল্লাহর কুদরতের চিহ্ন, তাঁর একত্বের দিকে আর ইবাদতে কেবল তাঁকেই একক করে নেওয়ার দিকে আহ্বান। এখানেও শ্রোতা সুস্থ বুদ্ধির মানুষ। দুই ব্যাখ্যাতেই খাবারের থালা আর চারণের মাঠ গিয়ে থামে একই জায়গায়: যিনি এসব জন্মিয়েছেন, ইবাদত কেবল তাঁরই প্রাপ্য।"
+          },
+          {
+            "en": "As-Sa'di widens the list. The signs, he says, are for people of steady minds and upright thoughts, and they point to Allah's bounty and kindness, His mercy, the breadth of His generosity and the completeness of His care. They point as well to His being the Lord who is worshipped and the Owner who is praised, so that none deserves worship, nor praise, commendation or extolling, except the One who bestowed these favours. Here the plate is not only proof of a Maker; it is a message about what He is like.",
+            "bn": "সা'দী তালিকাটা আরও বড় করেন। তাঁর মতে নিদর্শনগুলো স্থির বুদ্ধি আর সরল চিন্তার মানুষের জন্য। এগুলো দেখায় আল্লাহর অনুগ্রহ ও দয়া, তাঁর রহমত, তাঁর দানের প্রশস্ততা আর তাঁর যত্নের পূর্ণতা। এগুলো আরও দেখায় যে তিনিই সেই রব যাঁর ইবাদত করা হয়, সেই মালিক যাঁর প্রশংসা করা হয়। যিনি এই নিয়ামতগুলো দিয়ে অনুগ্রহ করেছেন, তিনি ছাড়া আর কেউ ইবাদতের যোগ্য নয়, প্রশংসা, গুণগান বা স্তুতিরও নয়। এখানে খাবারের থালা কেবল একজন স্রষ্টার প্রমাণ নয়। থালাটা জানিয়ে দেয় তিনি কেমন।"
+          },
+          {
+            "en": "He ends with an argument that looks forward. The signs show that Allah has power over all things: as He revived the earth after its death, He is the One who revives the dead. His wording echoes 30:50, and it leads straight into the next verse, 20:55, about being created from the earth, returned to it and brought out of it again. On this reading the field that feeds a family each season is also a small, repeated picture of the resurrection.",
+            "bn": "তিনি শেষ করেন সামনের দিকে তাকানো একটি যুক্তি দিয়ে। নিদর্শনগুলো দেখায় যে আল্লাহ সবকিছুর ওপর ক্ষমতাবান। মৃত যমীনকে যেভাবে তিনি জীবিত করেছেন, সেভাবে তিনিই মৃতদের জীবিত করবেন। তাঁর ভাষা ৩০:৫০-এর প্রতিধ্বনি। আর এ কথা সরাসরি নিয়ে যায় পরের আয়াতে, ২০:৫৫-তে, যেখানে আছে মাটি থেকে সৃষ্টি, মাটিতে ফিরে যাওয়া আর আবার সেখান থেকে বের হয়ে আসার কথা। এই পাঠে যে মাঠ প্রতি মৌসুমে একটা পরিবারকে খাওয়ায়, সেটা পুনরুত্থানেরও ছোট্ট এক ছবি, যা বারবার ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grazing Beside the Grazing",
+          "bn": "চারণভূমিতে দুই রকম খাওয়া"
+        },
+        "p": [
+          {
+            "en": "Why name the people of nuha at all, when everyone eats? As-Sa'di answers that they are singled out because they are the ones who benefit from the signs, looking at them with i'tibar, the look that takes a lesson. The rest, he says, are like grazing beasts and pasturing cattle: they do not look with that look, their insight does not reach what the signs are for, and their share is the share of beasts. They eat and drink, their hearts distracted and their bodies turned away.",
+            "bn": "সবাই তো খায়, তাহলে আলাদা করে নুহা-ওয়ালাদের নাম কেন? সা'দীর উত্তর, তাদের বিশেষভাবে উল্লেখ করা হয়েছে কারণ নিদর্শন থেকে উপকার তারাই পায়। তারা নিদর্শনের দিকে তাকায় ই‘তিবারের দৃষ্টিতে, অর্থাৎ শিক্ষা নেওয়ার দৃষ্টিতে। বাকিরা, তাঁর ভাষায়, চরে বেড়ানো জন্তু আর চারণে ছাড়া পশুর মতো। তারা সে দৃষ্টিতে তাকায় না, নিদর্শনের আসল উদ্দেশ্য পর্যন্ত তাদের অন্তর্দৃষ্টি পৌঁছায় না। তাদের ভাগ পশুর ভাগ: তারা খায় আর পান করে, অন্তর থাকে উদাসীন, শরীর থাকে মুখ ফিরিয়ে।"
+          },
+          {
+            "en": "He seals the point with 12:105: 'And how many a sign in the heavens and the earth do they pass by, while they turn away from it.' The irony that follows is his to draw: the verse has just told people to put their cattle out to graze, and he finds the cattle's way of eating in people who never look up from the plate. The image is sharp and should go no further than he takes it. It describes a way of looking at the world, not a kind of person.",
+            "bn": "কথাটা তিনি শেষ করেন ১২:১০৫ দিয়ে: ‘আকাশমণ্ডলী ও পৃথিবীতে কত নিদর্শন আছে, যার পাশ দিয়ে তারা চলে যায়, অথচ সেগুলো থেকে তারা মুখ ফিরিয়ে রাখে।’ এর ভেতরের পরিহাসটুকু সা'দীর নিজের দেখা। আয়াত সবে মানুষকে বলেছে তাদের পশু চরাতে, আর তিনি সেই পশুর খাওয়ার ধরন খুঁজে পান এমন মানুষের মধ্যে, যারা থালা থেকে কখনো চোখ তোলে না। ছবিটা ধারালো, তাই একে তিনি যতদূর নিয়েছেন তার বেশি টানা ঠিক নয়। এ ছবি একটা দেখার ধরনের বর্ণনা, কোনো এক শ্রেণির মানুষের নয়।"
+          },
+          {
+            "en": "Read that way, the image is a mirror before it is anything else. Every reader eats in both ways on different days, sometimes with attention and far more often without it. As-Sa'di names no one, and the verse names no one. In the story the first listener was Pharaoh, who, as 20:56 reports, was shown all the signs and denied them; the verse describes what the text describes, and it licenses nothing against any living person or community, nor gives anyone leave to call another human being a beast.",
+            "bn": "এভাবে পড়লে ছবিটা সবার আগে একটা আয়না। প্রত্যেক পাঠকই ভিন্ন ভিন্ন দিনে দুইভাবেই খায়, কখনো মনোযোগ দিয়ে, আর অনেক বেশিবার মনোযোগ ছাড়া। সা'দী কারও নাম নেননি, আয়াতও কারও নাম নেয়নি। কাহিনিতে প্রথম শ্রোতা ছিল ফেরাউন। ২০:৫৬ জানায়, তাকে সব নিদর্শন দেখানো হয়েছিল, তবু সে অস্বীকার করেছিল। আয়াত কেবল সেটুকুই বর্ণনা করে যা কাহিনিতে আছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কাউকে অন্য মানুষকে পশু বলারও অধিকার দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading What Is on the Table",
+          "bn": "দস্তরখানে নিদর্শন পড়া"
+        },
+        "p": [
+          {
+            "en": "The verse meets people where most of their days are spent, at the table and in the field. Read with as-Sa'di's base rule, it opens with a wide permission and keeps only a short list of the harmful. Read with Ibn Kathir's division, it reminds the one who eats that the same growth feeds the animals in his care. Read with its closing clause, it asks one thing more than eating: that the eater notice where the food came from, and whom it points to.",
+            "bn": "মানুষের দিনের বেশির ভাগ যেখানে কাটে, আয়াত সেখানেই তার সঙ্গে দেখা করে: খাবারের জায়গায় আর মাঠে। সা'দীর মূল নিয়ম ধরে পড়লে আয়াত শুরু হয় বিশাল এক অনুমতি দিয়ে, নিষেধের তালিকায় থাকে কেবল ক্ষতিকর কিছু জিনিস। ইবন কাসীরের ভাগ ধরে পড়লে আয়াত যে খায় তাকে মনে করিয়ে দেয়, একই ফসল তার দায়িত্বে থাকা পশুদেরও খাওয়ায়। আর শেষ বাক্য ধরে পড়লে আয়াত খাওয়ার বাইরে আর একটা জিনিস চায়: যে খাচ্ছে সে যেন খেয়াল করে খাবারটা কোথা থেকে এল, আর তা কার দিকে ইশারা করে।"
+          },
+          {
+            "en": "This is where nuha returns. On either of al-Qurtubi's explanations, the mind the verse addresses does something besides consume. It weighs, so that others can rely on its judgement, or it holds back, so that the self does not simply take. A meal eaten with that mind becomes a small act of reading: the ground, the rain, the plant, and the One who sent all three. The cattle in the same field are fed just as well, but no question is put to them.",
+            "bn": "এখানে এসে নুহার কথা আবার ফিরে আসে। কুরতুবীর দুই ব্যাখ্যার যেটাই ধরা হোক, আয়াত যে বুদ্ধিকে ডাকছে তা কেবল ভোগ করে না। হয় তা বিচার করে, যাতে অন্যরা তার মতামতের ওপর ভরসা করতে পারে। নয়তো তা নিজেকে থামায়, যাতে মন শুধু নিতেই না থাকে। এমন বুদ্ধি নিয়ে খাওয়া হলে খাবারটা হয়ে ওঠে পড়ার এক ছোট্ট কাজ: মাটি, বৃষ্টি, গাছ, আর যিনি তিনটিকেই পাঠিয়েছেন তিনি। একই মাঠে পশুরাও সমান পেট ভরে খায়, কিন্তু তাদের কাছে কোনো প্রশ্ন রাখা হয় না।"
+          },
+          {
+            "en": "A practice follows, kept deliberately small. Before eating, name one link in the chain that runs from 20:53 into this verse: the ground, the water, the plant, the hands that brought it to you. When feeding an animal, a child or a guest, remember that the verse set the feeding of others right beside the eating. And when a meal passes unread, the same signs return tomorrow.",
+            "bn": "এ থেকে একটা অভ্যাস তৈরি হয়, ইচ্ছে করেই ছোট রাখা। খাওয়ার আগে ২০:৫৩ থেকে এ আয়াত পর্যন্ত যে শিকল, তার একটা কড়ার নাম মনে মনে বলুন: মাটি, পানি, গাছ, কিংবা যে হাতগুলো খাবারটা আপনার কাছে পৌঁছে দিয়েছে। কোনো পশু, শিশু বা মেহমানকে খাওয়ানোর সময় মনে রাখুন, আয়াত অন্যকে খাওয়ানোর কথা রেখেছে নিজের খাওয়ার ঠিক পাশেই। আর কোনো বেলার খাবার যদি না পড়েই পার হয়ে যায়, কাল আবার একই নিদর্শন থালায় ফিরে আসবে।"
+          }
+        ]
+      }
+    ]
+  },
   "20:56": {
     "sections": [
       {

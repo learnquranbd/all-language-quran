@@ -48193,6 +48193,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everyone in the heavens and the earth will come to the Most Merciful as a servant; choose that servanthood now, willingly, and give no creature a place beside Him.",
     "lessonBn": "আসমান ও জমিনের সবাই দয়াময়ের কাছে বান্দা হয়েই আসবে। তাঁর বান্দা হওয়াকে এখনই খুশিমনে বেছে নিন, আর কোনো সৃষ্টিকে তাঁর পাশে জায়গা দেবেন না।"
+  },
+  "20:54": {
+    "reflectionEn": "After the rain and the plants comes a short instruction: eat, and put your livestock out to graze. Nothing is asked before the meal, no rite and no condition. Then a single line follows: in that are signs for people of nuha. The word names the mind, and it is tied to holding back, to the part of a person that can stop. Picture two creatures in one field at noon. The animal eats and moves on. The person eats too, and can also look up and ask who sent the water and made the plant good to eat. Both are fed by the same rain. Only one of them is asked to read. When I sit down to my plate today, which way of eating will be mine?",
+    "reflectionBn": "বৃষ্টি আর উদ্ভিদের কথার পরে আসে ছোট্ট একটি নির্দেশ: খাও, আর তোমাদের গবাদি পশু চরাও। খাওয়ার আগে কিছু চাওয়া হয়নি, কোনো আনুষ্ঠানিকতা নেই, কোনো শর্তও নেই। তারপর একটিমাত্র বাক্য: এতে নুহা-ওয়ালাদের জন্য নিদর্শন আছে। নুহা মানে বুদ্ধি, আর শব্দটার সঙ্গে জড়িয়ে আছে থামতে পারার ক্ষমতা, মানুষের ভেতরের সেই অংশ যা নিজেকে সামলাতে জানে। দুপুরবেলা এক মাঠে দুটি প্রাণীর কথা ভাবুন। পশুটি খায়, তারপর সরে যায়। মানুষটিও খায়, কিন্তু সে মাথা তুলে জিজ্ঞেস করতে পারে, পানি কে পাঠাল, গাছটাকে খাওয়ার উপযোগী কে বানাল। একই বৃষ্টিতে দুজনেরই পেট ভরে। পড়তে বলা হয়েছে শুধু একজনকে। আজ খেতে বসে আমার খাওয়াটা কোন রকমের হবে?",
+    "pointsEn": [
+      "What did I eat today that I never once thought of as given to me?",
+      "Which plain favour in my week have I passed so often that it no longer looks like a sign at all?",
+      "When I hold myself back from something harmful, do I see that restraint as part of what my mind is for?",
+      "Do I take the good things allowed to me as a gift to enjoy with thanks, or do I keep hunting through them for faults?",
+      "Who depends on me to be fed, people or animals, and do I feed them as someone who was fed first?"
+    ],
+    "pointsBn": [
+      "আজ কী খেয়েছি, যা একবারও দান হিসেবে মনে হয়নি?",
+      "এ সপ্তাহের কোন সাধারণ নিয়ামতের পাশ দিয়ে এতবার হেঁটে গেছি যে সেটাকে আর নিদর্শন বলেই মনে হয় না?",
+      "ক্ষতিকর কিছু থেকে নিজেকে যখন থামাই, সেই থামাটাকে কি বুদ্ধির কাজের অংশ বলে দেখি?",
+      "যে ভালো জিনিসগুলো আমার জন্য হালাল, সেগুলোকে কি শুকরিয়ার সঙ্গে উপভোগ করার মতো উপহার হিসেবে নিই, নাকি সেগুলোর ভেতরেই খুঁত খুঁজে বেড়াই?",
+      "মানুষ হোক বা পশু, কে কে খাবারের জন্য আমার ওপর নির্ভর করে? আমি কি তাদের খাওয়াই এমন একজনের মতো, যাকে আগে খাওয়ানো হয়েছে?"
+    ],
+    "lessonEn": "Eat what Allah grows for you and feed those in your care, then read the meal as a sign that points you back to the One who sent the rain.",
+    "lessonBn": "আল্লাহ আপনার জন্য যা উৎপন্ন করেন তা খান, আপনার দায়িত্বে যারা আছে তাদের খাওয়ান, তারপর খাবারটাকে এমন নিদর্শন হিসেবে পড়ুন যা আপনাকে বৃষ্টিদাতার দিকে ফিরিয়ে নেয়।"
   }
 };
 
