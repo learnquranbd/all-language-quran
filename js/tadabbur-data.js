@@ -47215,6 +47215,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Iblis asked for time only to mislead; use the time you are given to stay among the few he cannot master, and never treat his boast as a verdict on others.",
     "lessonBn": "ইবলীস সময় চেয়েছিল শুধু পথভ্রষ্ট করার জন্য। আপনাকে যে সময় দেওয়া হয়েছে, তা কাজে লাগান সেই অল্প কজনের মধ্যে থাকতে, যাদের সে কবজা করতে পারে না। আর তার দম্ভকে কখনো অন্যদের উপর রায় বানাবেন না।"
+  },
+  "17:57": {
+    "reflectionEn": "The verse before this one dares the listener: call on those you have claimed besides Him, and see whether they can lift a single harm from you. Then it turns to the ones being called. They are not seated somewhere waiting to receive prayers. They are themselves seeking a way to their Lord, competing to be nearer to Him, hoping for His mercy and afraid of His punishment. Even the noblest of those ever called on besides Allah is a servant who turns to Him. So the question comes home. When I am frightened, whose name rises first? And is my own worship held between hope and fear, or has one of them quietly pushed the other out?",
+    "reflectionBn": "আগের আয়াত শ্রোতাকে চ্যালেঞ্জ দেয়: আল্লাহ ছাড়া যাদের তোমরা ইলাহ মনে কর, ডেকে দেখ, তারা তোমাদের একটা কষ্টও সরাতে পারে কি না। তারপর আয়াত চোখ ফেরায় তাদের দিকে, যাদের ডাকা হচ্ছে। তারা কোথাও বসে মানুষের দোয়া গ্রহণের অপেক্ষায় নেই। তারা নিজেরাই রবের কাছে পৌঁছানোর পথ খুঁজছে, কে তাঁর বেশি কাছে যেতে পারে সেই প্রতিযোগিতায় আছে, তাঁর রহমতের আশা রাখছে, তাঁর শাস্তিকে ভয় পাচ্ছে। আল্লাহ ছাড়া যাদেরকেই কখনো ডাকা হয়েছে, তাদের সবচেয়ে সম্মানিত জনও তাঁরই দিকে ফেরা এক বান্দা। তাই প্রশ্নটা এসে পড়ে নিজের ঘাড়ে। ভয় পেলে আমার মুখে প্রথম কার নাম আসে? আর আমার ইবাদত কি আশা আর ভয়ের মাঝখানে টিকে আছে, নাকি একটা চুপিসারে অন্যটাকে ঠেলে বের করে দিয়েছে?",
+    "pointsEn": [
+      "When trouble comes, whose name rises to my lips first, and how long does it take me to turn to Allah Himself?",
+      "Is there anyone or anything I lean on as if it could lift a harm that only Allah can lift?",
+      "Those nearest to Him still strive to come nearer: where have I started to feel I have done enough?",
+      "Has my hope for His mercy slid into carelessness, or my fear of His punishment into despair, and what would bring the two back into balance?",
+      "What one deed this week could I do for no reason except to draw nearer to Him?"
+    ],
+    "pointsBn": [
+      "বিপদ এলে আমার মুখে প্রথম কার নাম আসে? আর সরাসরি আল্লাহর দিকে ফিরতে আমার কতটা সময় লাগে?",
+      "এমন কেউ বা কিছু কি আছে, যার উপর আমি এমনভাবে ভরসা করি যেন সে এমন কষ্ট সরাতে পারে, যা কেবল আল্লাহই সরাতে পারেন?",
+      "যারা তাঁর সবচেয়ে কাছের, তারাও আরও কাছে যেতে চেষ্টা করে। আমি কোথায় এসে ভাবতে শুরু করেছি যে যথেষ্ট করে ফেলেছি?",
+      "তাঁর রহমতের আশা কি আমার মধ্যে গাফিলতিতে বদলে গেছে, নাকি শাস্তির ভয় হতাশায়? দুটোকে আবার ভারসাম্যে ফেরাতে কী লাগবে?",
+      "এ সপ্তাহে এমন কোন একটা আমল করতে পারি, যার একমাত্র উদ্দেশ্য তাঁর আরও কাছে যাওয়া?"
+    ],
+    "lessonEn": "Turn to Allah alone: even the best of those others call upon are themselves seeking nearness to Him, so seek it too, hoping for His mercy and fearing His punishment.",
+    "lessonBn": "শুধু আল্লাহর দিকেই ফিরুন। মানুষ যাদের ডাকে, তাদের সেরা জনেরাও নিজেরাই তাঁর নৈকট্য খোঁজে। তাই আপনিও তা খুঁজুন, তাঁর রহমতের আশা আর শাস্তির ভয় নিয়ে।"
   }
 };
 

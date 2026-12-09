@@ -3963,6 +3963,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "Called Upon, Yet Calling",
+          "bn": "যাদের ডাকা হয়, তারাও ডাকে"
+        },
+        "p": [
+          {
+            "en": "The verse before this one, 17:56, sets a challenge: call on those you claim as gods besides Him, and they will prove unable to remove harm from you or shift it elsewhere. 17:57 shows why. Ula'ika alladhina yad'una: those whom they call upon. What the verse reports about them is not power but need: yabtaghuna ila rabbihim al-wasilah, they themselves seek a means of access to their Lord.",
+            "bn": "আগের আয়াত, ১৭:৫৬, একটা চ্যালেঞ্জ ছুঁড়ে দেয়: আল্লাহ ছাড়া যাদের তোমরা ইলাহ মনে কর, তাদের ডেকে দেখ। তারা তোমাদের কষ্ট দূর করতে পারবে না, অন্য কোথাও সরিয়েও দিতে পারবে না। ১৭:৫৭ বলে দেয় কেন পারবে না। উলা-ইকাল্লাযীনা ইয়াদঊন: যাদেরকে তারা ডাকে। তাদের সম্পর্কে আয়াত কোনো ক্ষমতার খবর দেয় না, দেয় প্রয়োজনের খবর: ইয়াবতাগূনা ইলা রব্বিহিমুল ওয়াসীলা, তারা নিজেরাই তাদের রবের কাছে পৌঁছানোর উপায় খোঁজে।"
+          },
+          {
+            "en": "Al-Qurtubi parses the opening with care. Ula'ika is the subject, and the pronoun completing the relative clause is left unsaid: those whom they call upon. The calling belongs to the worshippers and the seeking to the worshipped, and the pronoun in rabbihim, their Lord, may point to either party or to both. He also records that Ibn Mas'ud read tad'una, with ta', addressing the listeners: those whom you call upon. The others read ya', and none differ over yabtaghuna. Al-Baghawi notes the same reading from Ibn Mas'ud.",
+            "bn": "কুরতুবী আয়াতের শুরুটা যত্ন নিয়ে বিশ্লেষণ করেন। উলা-ইকা উদ্দেশ্য, আর সম্বন্ধবাচক বাক্যটি পূর্ণ করার সর্বনাম উহ্য: যাদেরকে তারা ডাকে। ডাকা উপাসকদের কাজ, খোঁজা উপাস্যদের। রব্বিহিম, অর্থাৎ তাদের রব, এর সর্বনাম যেকোনো পক্ষের দিকে যেতে পারে, দুই পক্ষের দিকেও। তিনি আরও উল্লেখ করেন, ইবন মাসউদ (রাঃ) পড়তেন তাদঊন, তা অক্ষর দিয়ে, শ্রোতাদের সম্বোধন করে: যাদেরকে তোমরা ডাক। বাকিরা পড়েছেন ইয়া দিয়ে, আর ইয়াবতাগূন নিয়ে কোনো মতভেদ নেই। বাগাভীও ইবন মাসউদ (রাঃ)-এর এই কিরাআত উল্লেখ করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jinn Who Had Already Submitted",
+          "bn": "যে জিনেরা আগেই ইসলাম গ্রহণ করেছিল"
+        },
+        "p": [
+          {
+            "en": "Who are the ones called upon? Muslim records Ibn Mas'ud's answer in the Book of Tafsir of his Sahih, through Abu Ma'mar: \"Abdullah b. Mas'ud reported in connection with the verse: 'Those whom they call upon, themselves seek the means of access to their Lord,' that it related to a group of people who worshipped a party amongst the Jinn. The group from amongst the Jinn embraced Islam, but the people kept worshipping them as they did before, and it was (on this occasion) that the verse was revealed: 'Those whom they call upon, themselves seek the means of access to their Lord.'\" (Muslim 3030)",
+            "bn": "যাদের ডাকা হয়, তারা কারা? মুসলিম তাঁর সহীহ গ্রন্থের তাফসীর অধ্যায়ে আবু মা'মারের সূত্রে ইবন মাসউদ (রাঃ)-এর জবাব এনেছেন: \"আবদুল্লাহ ইবন মাসউদ (রাঃ) 'যাদেরকে তারা ডাকে, তারা নিজেরাই তাদের রবের কাছে পৌঁছানোর উপায় খোঁজে' আয়াত সম্পর্কে বলেন, এটি এমন একদল মানুষ সম্পর্কে, যারা জিনদের একটি দলের উপাসনা করত। জিনদের সেই দলটি ইসলাম গ্রহণ করল, কিন্তু মানুষগুলো আগের মতোই তাদের উপাসনা করে চলল। এ উপলক্ষেই আয়াত নাযিল হয়: 'যাদেরকে তারা ডাকে, তারা নিজেরাই তাদের রবের কাছে পৌঁছানোর উপায় খোঁজে।'\" (আমাদের অনুবাদ) (মুসলিম ৩০৩০)"
+          },
+          {
+            "en": "Al-Bukhari records the same report from Abu Ma'mar in his Sahih, in two short wordings: some of the jinn used to be worshipped and then became Muslim, and in the other, some humans worshipped some jinn, the jinn became Muslim, and these people held on to their religion. Ibn Kathir cites it from al-Bukhari, and al-Qurtubi from Sahih Muslim. Muslim also gives a chain through Qatadah and 'Abdullah ibn 'Utbah, which adds a telling detail: the people who worshipped those jinn did not even know that they had become Muslim.",
+            "bn": "বুখারীও তাঁর সহীহ গ্রন্থে আবু মা'মারের সূত্রে একই বর্ণনা এনেছেন, দুটি সংক্ষিপ্ত ভাষ্যে। একটিতে আছে, কিছু জিনের উপাসনা করা হতো, পরে তারা মুসলিম হয়ে যায়। অন্যটিতে আছে, কিছু মানুষ কিছু জিনের উপাসনা করত, জিনেরা ইসলাম গ্রহণ করল আর এরা নিজেদের ধর্ম আঁকড়ে রইল। ইবন কাসীর বর্ণনাটি বুখারী থেকে উদ্ধৃত করেন, কুরতুবী সহীহ মুসলিম থেকে। মুসলিম কাতাদা ও আবদুল্লাহ ইবন উতবার মাধ্যমে আরেকটি সনদও দিয়েছেন। তাতে একটা অর্থবহ তথ্য যোগ হয়েছে: যে মানুষেরা ওই জিনদের উপাসনা করত, তারা জানতই না যে জিনেরা মুসলিম হয়ে গেছে।"
+          },
+          {
+            "en": "At-Tabari gathers several chains of this report from Ibn Mas'ud, and adds one from Qatadah: some people of the Jahiliyyah worshipped a group of jinn, and when the Prophet ﷺ was sent, those jinn all became Muslim, and they were seeking which of them was nearer. The picture is a strange one. Prayers kept rising to beings who had already bowed to Allah and were now competing in His worship. The worshippers held on to a bond that the other side had quietly left.",
+            "bn": "তাবারী ইবন মাসউদ (রাঃ) থেকে এ বর্ণনার কয়েকটি সনদ একত্র করেছেন, আর কাতাদা থেকে একটি বর্ণনা যোগ করেছেন। জাহিলিয়াতের কিছু লোক একদল জিনের উপাসনা করত। নবী ﷺ প্রেরিত হলে সেই জিনেরা সবাই মুসলিম হয়ে যায়, আর তারা খুঁজত কে বেশি নিকটবর্তী। ছবিটা অদ্ভুত। মানুষের দোয়া তখনো উঠে যাচ্ছে এমন সত্তাদের দিকে, যারা আগেই আল্লাহর কাছে মাথা নত করেছে, আর এখন তাঁরই ইবাদতে প্রতিযোগিতা করছে। উপাসকেরা আঁকড়ে ধরে আছে এমন এক বাঁধন, যা অপর পক্ষ নিঃশব্দে ছেড়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels, Prophets and Heavenly Lights",
+          "bn": "ফেরেশতা, নবী আর আকাশের আলো"
+        },
+        "p": [
+          {
+            "en": "That is not the only identification. At-Tabari carries another report from Ibn Mas'ud: tribes of the Arabs worshipped a kind of angel called al-jinn, saying they were the daughters of Allah, and the verse came about them. Al-Qurtubi has a similar report from him, via al-Mawardi, that they were angels whom Arab tribes worshipped. Ibn Zayd, in at-Tabari, says plainly that those called upon are the angels, seeking a means to their Lord, and that their worshippers were idolaters who worshipped angels.",
+            "bn": "পরিচয় নিয়ে এটাই একমাত্র মত নয়। তাবারী ইবন মাসউদ (রাঃ) থেকে আরেকটি বর্ণনা এনেছেন। আরবের কিছু গোত্র এক শ্রেণির ফেরেশতার উপাসনা করত, যাদের বলা হতো আল-জিন্ন। তারা বলত, এরা আল্লাহর কন্যা। আয়াতটি তাদের সম্পর্কেই এসেছে। কুরতুবীও মাওয়ার্দীর সূত্রে তাঁর কাছ থেকে প্রায় একই কথা এনেছেন: এরা ছিল ফেরেশতা, আরবের কিছু গোত্র যাদের উপাসনা করত। তাবারীর বর্ণনায় ইবন যায়দ সোজাসুজি বলেন, যাদের ডাকা হয় তারা ফেরেশতা, যারা রবের কাছে উপায় খোঁজে, আর তাদের উপাসকেরা ছিল ফেরেশতাপূজারি মুশরিক।"
+          },
+          {
+            "en": "A third line names people whom the earlier scriptures honour. At-Tabari reports from Ibn 'Abbas, through as-Suddi and Abu Salih: 'Isa (AS), his mother and 'Uzayr; and through Mughirah and Ibrahim: 'Uzayr, the Messiah, the sun and the moon. Mujahid says 'Isa ibn Maryam, 'Uzayr and the angels. Al-Baghawi gives Ibn 'Abbas and Mujahid a single list: 'Isa, his mother, 'Uzayr, the angels, the sun, the moon and the stars. Al-Muyassar and as-Sa'di say prophets, righteous people and angels.",
+            "bn": "তৃতীয় এক ধারা এমন ব্যক্তিদের নাম নেয়, পূর্ববর্তী কিতাবগুলো যাদের সম্মান দেয়। তাবারী সুদ্দী ও আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, তারা হলেন ঈসা (আঃ), তাঁর মা ও উযাইর। মুগীরা ও ইবরাহীমের সূত্রে ইবন আব্বাস (রাঃ) উযাইর, মাসীহ, সূর্য ও চাঁদের নাম নেন। মুজাহিদ বলেন, ঈসা ইবন মারইয়াম, উযাইর ও ফেরেশতারা। বাগাভী ইবন আব্বাস (রাঃ) ও মুজাহিদকে এক তালিকায় এনেছেন: ঈসা, তাঁর মা, উযাইর, ফেরেশতা, সূর্য, চাঁদ ও তারকারাজি। মুয়াসসার ও সা'দী বলেন আরও ব্যাপকভাবে: নবীগণ, সৎকর্মশীলগণ ও ফেরেশতারা।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement adds, on the verse before, a report through al-'Awfi from Ibn 'Abbas: the people of shirk said they worshipped the angels, the Messiah and 'Uzayr, while these themselves call upon Allah. Where a list names prophets, righteous people or angels, nothing in the verse belittles them. It praises them for what their worshippers missed: they seek nearness to their Lord, hope for His mercy and fear His punishment.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ আগের আয়াতের আলোচনায় আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা যোগ করে। শিরককারীরা বলত, তারা ফেরেশতা, মাসীহ ও উযাইরের উপাসনা করে, অথচ এরা নিজেরাই আল্লাহকে ডাকেন। যে তালিকায় নবী, সৎকর্মশীল বা ফেরেশতাদের নাম আছে, আয়াতের কোথাও তাঁদের প্রতি অবজ্ঞা নেই। বরং উপাসকেরা যা দেখতে পায়নি, সে গুণেই আয়াত তাঁদের প্রশংসা করে: তাঁরা রবের নৈকট্য খোঁজেন, তাঁর রহমতের আশা করেন, তাঁর শাস্তিকে ভয় করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeking Belongs to the Living",
+          "bn": "খোঁজা জীবিতেরই কাজ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari weighs these views and prefers Ibn Mas'ud's report through Abu Ma'mar. His reason rests on the verb. Allah reports that those the idolaters call upon as gods were seeking a means to their Lord in the time of the Prophet ﷺ. 'Uzayr did not exist then, he argues, and 'Isa (AS) had already been raised. Only someone present and alive, obeying Allah and drawing near with righteous deeds, can be seeking a means; whoever has no way to act cannot.",
+            "bn": "তাবারী এসব মত ওজন করে আবু মা'মারের সূত্রে ইবন মাসউদ (রাঃ)-এর বর্ণনাকেই প্রাধান্য দেন। কারণটা তিনি দাঁড় করান ক্রিয়াপদের উপর। আল্লাহ খবর দিচ্ছেন, মুশরিকরা যাদের ইলাহ বলে ডাকে, তারা নবী ﷺ-এর যুগে রবের কাছে উপায় খুঁজছিল। তাঁর যুক্তি, সে যুগে উযাইর বিদ্যমান ছিলেন না, আর ঈসা (আঃ)-কে তো আগেই তুলে নেওয়া হয়েছিল। উপায় খুঁজতে পারে কেবল সে-ই, যে উপস্থিত ও জীবিত, আল্লাহর আনুগত্য করে আর নেক আমল দিয়ে তাঁর কাছে যায়। আমলের পথ যার নেই, সে খুঁজবে কীভাবে?"
+          },
+          {
+            "en": "So at-Tabari leaves two readings that the plain wording can carry: his own choice, the jinn, or the view that they are angels. The third he sets aside. Ibn Kathir reports this choice and puts the reason briefly: yabtaghuna is not a form used for the past, so 'Isa and 'Uzayr do not fall under it. Al-Muyassar and as-Sa'di, as seen, still read the verse broadly. This article does not settle the matter. Every reading shares one point: whoever is called upon besides Allah is a servant who needs Him.",
+            "bn": "তাই তাবারী এমন দুটি পাঠ রাখেন, আয়াতের বাহ্যিক শব্দ যা বহন করতে পারে: তাঁর নিজের পছন্দ, অর্থাৎ জিন, অথবা এরা ফেরেশতা, এই মত। তৃতীয় মতটি তিনি সরিয়ে রাখেন। ইবন কাসীর তাঁর এই পছন্দ উল্লেখ করে কারণটা সংক্ষেপে বলেন: ইয়াবতাগূন অতীত বোঝাতে ব্যবহৃত হয় না, তাই ঈসা ও উযাইর এর আওতায় আসেন না। আগেই দেখা গেছে, মুয়াসসার ও সা'দী তবু আয়াতটি ব্যাপক অর্থে পড়েন। এই লেখা বিষয়টির মীমাংসা করে না। সব পাঠের অভিন্ন কথা একটাই: আল্লাহ ছাড়া যাকেই ডাকা হোক, সে এমন বান্দা, যার তাঁকে প্রয়োজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearness as the Thing Sought",
+          "bn": "যা খোঁজা হয়, তা নৈকট্য"
+        },
+        "p": [
+          {
+            "en": "What is al-wasilah? At-Tabari glosses it as al-qurbah and az-zulfah, nearness and closeness, and cites Ibn 'Abbas, through Ibn Jurayj, for al-qurbah, and Qatadah for al-qurbah and az-zulfa. Those called upon seek it, he says, because they are people of faith in Allah. Ibn Kathir repeats at-Tabari's gloss, as Qatadah said, and links it to the words that follow, ayyuhum aqrab. Al-Qurtubi says they seek from Allah closeness and nearness and plead humbly with Him in asking for Paradise, and that this is the wasilah.",
+            "bn": "আল-ওয়াসীলা কী? তাবারী এর ব্যাখ্যা দেন আল-কুরবা ও আয-যুলফা দিয়ে, অর্থাৎ নৈকট্য ও সান্নিধ্য। ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন আল-কুরবা, আর কাতাদা থেকে আল-কুরবা ও আয-যুলফা। তিনি বলেন, যাদের ডাকা হয় তারা এটা খোঁজে, কারণ তারা আল্লাহর প্রতি ঈমানদার। ইবন কাসীর কাতাদার কথা উল্লেখ করে তাবারীর এ ব্যাখ্যাই পুনরায় আনেন, আর একে পরের শব্দ আইয়ুহুম আকরাবের সঙ্গে যুক্ত করেন। কুরতুবী বলেন, তারা আল্লাহর কাছে নৈকট্য ও সান্নিধ্য চায়, জান্নাত চেয়ে বিনীতভাবে তাঁর কাছে মিনতি করে, আর এটাই ওয়াসীলা।"
+          },
+          {
+            "en": "Al-Baghawi also glosses it as nearness, then adds two views under \"it is said\": that the wasilah is the highest rank, sought from Allah with humble pleading, and that it is anything by which a servant draws near to Allah. Ma'arif al-Qur'an starts from the word itself, that which is used as a means of reaching someone. For reaching Allah, it says, the means is to keep His pleasure always in sight in all that is learned or done, holding strictly to the Shari'ah.",
+            "bn": "বাগাভীও এর অর্থ করেন নৈকট্য। তারপর 'বলা হয়' কথাটি দিয়ে আরও দুটি মত আনেন। এক, ওয়াসীলা হলো সর্বোচ্চ মর্যাদা, বিনীত মিনতিতে যা আল্লাহর কাছে চাওয়া হয়। দুই, বান্দা যা দিয়েই আল্লাহর নৈকট্য লাভ করে, তা-ই ওয়াসীলা। মাআরিফুল কুরআন শুরু করে শব্দটির মূল অর্থ থেকে: কারও কাছে পৌঁছানোর জন্য যা মাধ্যম হিসেবে ব্যবহৃত হয়। আল্লাহর কাছে পৌঁছানোর বেলায় মাধ্যম হলো, যা কিছু শেখা বা করা হয় তাতে সবসময় তাঁর সন্তুষ্টি চোখের সামনে রাখা, আর শরীয়তের বিধান কঠোরভাবে মেনে চলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even the Nearest Keep Striving",
+          "bn": "সবচেয়ে কাছের জনও থামে না"
+        },
+        "p": [
+          {
+            "en": "Ayyuhum aqrab: which of them is nearest. At-Tabari reads it as which of them, by righteous deeds and effort in worship, is nearer to Him in closeness. Az-Zajjaj, quoted by al-Baghawi, takes it as a statement about the one who is nearest: he too seeks the means to Allah and draws near to Him through righteous deeds. Al-Qurtubi allows the same in grammar, taking ayyuhum aqrab as standing in for the pronoun of yabtaghuna, so that the sense is: the nearest of them seeks the means to Allah.",
+            "bn": "আইয়ুহুম আকরাব: তাদের মধ্যে কে সবচেয়ে নিকটবর্তী। তাবারী এর অর্থ করেন, নেক আমল আর ইবাদতের সাধনায় তাদের কে তাঁর বেশি কাছে। বাগাভীর উদ্ধৃতিতে যাজ্জাজ একে সবচেয়ে কাছের জন সম্পর্কে একটি সংবাদ হিসেবে নেন: সে-ও আল্লাহর কাছে উপায় খোঁজে, নেক আমল দিয়ে তাঁর নৈকট্য চায়। কুরতুবীও ব্যাকরণের দিক থেকে এটা সম্ভব মনে করেন। তাঁর মতে আইয়ুহুম আকরাব ইয়াবতাগূনের সর্বনামের স্থলাভিষিক্ত হতে পারে। তখন অর্থ দাঁড়ায়: তাদের মধ্যে যে সবচেয়ে কাছের, সে-ই আল্লাহর কাছে ওয়াসীলা খোঁজে।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di use one verb for it: yatanafasun, they compete with one another in nearness to their Lord, giving whatever righteous deeds they are able to. As-Sa'di opens his comment on the verse with a sharp observation. Those worshipped besides Allah, he says, are fully occupied, far from attending to their worshippers, because their whole concern is their own need of Allah and their search for a means to Him. The ones being prayed to are themselves busy praying.",
+            "bn": "মুয়াসসার ও সা'দী একই ক্রিয়া ব্যবহার করেন: ইয়াতানাফাসূন, অর্থাৎ রবের নৈকট্য লাভে তারা একে অপরের সঙ্গে পাল্লা দেয়, সাধ্যমতো নেক আমল ঢেলে দেয়। সা'দী আয়াতের আলোচনা শুরু করেন একটা তীক্ষ্ণ পর্যবেক্ষণ দিয়ে। তিনি বলেন, আল্লাহ ছাড়া যাদের উপাসনা করা হয়, তারা নিজেদের উপাসকদের নিয়ে ভাবার অবস্থায় নেই। তাদের পুরো মনোযোগ আল্লাহর কাছে নিজেদের মুখাপেক্ষিতা আর তাঁর কাছে পৌঁছানোর উপায় খোঁজায়। যাদের কাছে প্রার্থনা করা হয়, তারা নিজেরাই প্রার্থনায় ব্যস্ত।"
+          },
+          {
+            "en": "Al-Baghawi records one more gloss before az-Zajjaj's: that they look to see which of them is nearest to Allah, and seek a means through him. He gives it without comment, and so does this article. The verse is not used here to settle wider questions about seeking means through others. What every commentator here shares is the movement the verse describes: those called upon are themselves moving toward Allah, and on az-Zajjaj's reading even the nearest of them have not stopped.",
+            "bn": "যাজ্জাজের কথার আগে বাগাভী আরও একটি ব্যাখ্যা উল্লেখ করেন: তারা দেখে, তাদের মধ্যে কে আল্লাহর সবচেয়ে কাছে, তারপর তার মাধ্যমে উপায় খোঁজে। তিনি এ নিয়ে কোনো মন্তব্য করেননি, এই লেখাও করছে না। অন্যের মাধ্যমে উপায় খোঁজা নিয়ে বৃহত্তর প্রশ্নগুলোর মীমাংসায় এখানে আয়াতটি ব্যবহার করা হচ্ছে না। আয়াত যে গতির বর্ণনা দেয়, এখানে উদ্ধৃত সব তাফসীরকারের কথায় তা আছে: যাদের ডাকা হয় তারা নিজেরাই আল্লাহর দিকে চলেছে। আর যাজ্জাজের পাঠে, তাদের মধ্যে যে সবচেয়ে কাছের, সে-ও থেমে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope, Fear, Then Love",
+          "bn": "আশা, ভয়, তারপর ভালোবাসা"
+        },
+        "p": [
+          {
+            "en": "Wa-yarjuna rahmatahu wa-yakhafuna 'adhabahu: they hope for His mercy and fear His punishment. At-Tabari ties both to conduct. They hope for His mercy through those deeds of theirs, and they fear His punishment for going against His command. Al-Baghawi glosses His mercy here as His Paradise. Ibn Kathir draws a rule from the pairing: worship is not complete without both fear and hope. Fear holds a person back from what is forbidden, and hope drives him on to acts of obedience.",
+            "bn": "ওয়া ইয়ারজূনা রহমাতাহু ওয়া ইয়াখাফূনা আযাবাহু: তারা তাঁর রহমতের আশা করে, তাঁর শাস্তিকে ভয় করে। তাবারী দুটোকেই আমলের সঙ্গে বাঁধেন। নিজেদের ওই আমলের মাধ্যমে তারা তাঁর রহমতের আশা রাখে, আর তাঁর আদেশ অমান্য করলে শাস্তির ভয় করে। বাগাভী এখানে রহমতের অর্থ করেন তাঁর জান্নাত। এই জোড়া থেকে ইবন কাসীর একটি নীতি বের করেন: ভয় আর আশা দুটো ছাড়া ইবাদত পূর্ণ হয় না। ভয় মানুষকে হারাম থেকে ফিরিয়ে রাখে, আর আশা তাকে আনুগত্যের দিকে এগিয়ে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi quotes Sahl ibn 'Abdullah on the balance between them. Hope and fear, Sahl says, are two states that pass over a person; when they are level, his condition stays upright, and if one outweighs the other, the other is undone. Ma'arif al-Qur'an relays the same saying from al-Qurtubi in a gentler form: when one overcomes the other, a person's spiritual balance is disordered to the measure of that imbalance. Both keep the core point that the two must stay together.",
+            "bn": "দুটোর ভারসাম্য নিয়ে কুরতুবী সাহল ইবন আবদুল্লাহর কথা উদ্ধৃত করেন। সাহল বলেন, আশা আর ভয় মানুষের উপর দিয়ে বয়ে যাওয়া দুটি অবস্থা। দুটো সমান থাকলে তার অবস্থা সোজা থাকে। একটা অন্যটার চেয়ে ভারী হলে অন্যটা নষ্ট হয়ে যায়। মাআরিফুল কুরআন কুরতুবী থেকে একই উক্তি আনে একটু নরম ভাষায়: একটা অন্যটাকে ছাপিয়ে গেলে ভারসাম্যহীনতার মাত্রা অনুযায়ী মানুষের আত্মিক অবস্থায় বিশৃঙ্খলা আসে। মূল কথা দুই বর্ণনাতেই এক: দুটোকে একসঙ্গে থাকতে হবে।"
+          },
+          {
+            "en": "As-Sa'di adds a third root. Fear, hope and love, the three qualities with which Allah describes these near ones, are in his words the source and substance of every good: when the heart is empty of them, good departs and evils close in. The sign of love, he says, is what the verse names: striving in every deed that brings a servant near to Allah and competing for His nearness, with each deed done sincerely for Him and as well as possible. Whoever claims to love Allah without that, he says, is lying.",
+            "bn": "সা'দী তৃতীয় একটি মূল যোগ করেন। ভয়, আশা ও ভালোবাসা, এই তিনটি গুণে আল্লাহ তাঁর কাছের এ বান্দাদের বর্ণনা দিয়েছেন। সা'দীর ভাষায় এগুলোই সব কল্যাণের উৎস ও উপাদান। হৃদয় এগুলো থেকে খালি হলে কল্যাণ বিদায় নেয়, অকল্যাণ তাকে ঘিরে ধরে। তিনি বলেন, ভালোবাসার আলামত সেটাই, আয়াত যার উল্লেখ করেছে: আল্লাহর কাছে নিয়ে যায় এমন প্রতিটি আমলে চেষ্টা করা, তাঁর নৈকট্যের জন্য পাল্লা দেওয়া, প্রতিটি আমল একনিষ্ঠভাবে তাঁর জন্য করা এবং সাধ্যমতো সুন্দর করে করা। তাঁর মতে, এসব ছাড়া যে আল্লাহকে ভালোবাসার দাবি করে, সে মিথ্যাবাদী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Punishment to Guard Against",
+          "bn": "যে শাস্তি থেকে সাবধান থাকতে হয়"
+        },
+        "p": [
+          {
+            "en": "The verse closes: inna 'adhaba rabbika kana mahdhura, the punishment of your Lord is ever something to be feared. At-Tabari notes that \"your Lord\" addresses the Prophet ﷺ, and glosses mahdhur as something guarded against. Al-Qurtubi says no one is secure from it, so it ought to be guarded against. Ibn Kathir says to beware of it and fear its coming, and seeks refuge with Allah from it. As-Sa'di adds that its causes, too, are to be kept clear of.",
+            "bn": "আয়াতের শেষ কথা: ইন্না আযাবা রব্বিকা কানা মাহযূরা, তোমার রবের শাস্তি তো ভয় করার মতোই। তাবারী জানান, এখানে 'তোমার রব' বলে নবী ﷺ-কে সম্বোধন করা হয়েছে, আর মাহযূরের অর্থ করেন, যা থেকে বেঁচে থাকতে হয়। কুরতুবী বলেন, এ থেকে কেউ নিরাপদ নয়, তাই এ থেকে সাবধান থাকা উচিত। ইবন কাসীর বলেন, এ থেকে সতর্ক থাকা আর এর আগমনকে ভয় করা উচিত, আর তিনি এ থেকে আল্লাহর আশ্রয় চান। সা'দী যোগ করেন, এর কারণগুলো থেকেও দূরে থাকতে হবে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: people in its own setting who called on others besides Allah, and the answer given about those they called. It licenses nothing against any living person or community, and gives no one a warrant to brand others or treat them harshly. Nor does it lower any honoured name a commentator placed on the list. Another verse of the surah, 17:42, speaks of seeking a way to the Owner of the Throne; it has its own place.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: নিজের প্রেক্ষাপটে কিছু মানুষ আল্লাহ ছাড়া অন্যদের ডাকত, আর যাদের তারা ডাকত তাদের সম্পর্কে এখানে জবাব এসেছে। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে আয়াত কোনো কিছুর অনুমতি দেয় না। কাউকে তকমা লাগানোর বা কারও সঙ্গে কঠোর আচরণের অধিকার এ আয়াত কাউকে দেয় না। কোনো তাফসীরকার যে সম্মানিত নাম তালিকায় রেখেছেন, আয়াত তাঁদের কাউকে ছোটও করে না। সূরার আরেকটি আয়াত, ১৭:৪২, আরশের মালিকের কাছে পথ খোঁজার কথা বলে। সেটির আলোচনা তার নিজের জায়গায়।"
+          },
+          {
+            "en": "What remains is a mirror. If even those whom others called upon were busy seeking nearness to their Lord, the path for the reader is the same: turn to Allah, draw near through deeds done for Him, and hold hope and fear together. The verse does not ask anyone to stop at admiring the near ones. It asks them to join the competition the near ones are already in, and to keep going when they feel close.",
+            "bn": "যা বাকি থাকে, তা এক আয়না। অন্যরা যাদের ডাকত, তারাই যদি রবের নৈকট্য খোঁজায় ব্যস্ত থাকে, তাহলে পাঠকের পথও সেটাই। আল্লাহর দিকে ফিরুন, তাঁর জন্য করা আমল দিয়ে তাঁর কাছে যান, আশা আর ভয় একসঙ্গে ধরে রাখুন। আয়াত কাউকে কাছের বান্দাদের প্রশংসা করে থেমে যেতে বলে না। বলে, তাঁরা যে প্রতিযোগিতায় আছেন, তাতে যোগ দিন, আর কাছে পৌঁছে গেছেন মনে হলেও চলা থামাবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "17:59": {
     "sections": [
       {
