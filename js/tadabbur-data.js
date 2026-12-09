@@ -53449,6 +53449,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you hold was given and can be taken: boast of nothing outside yourself, and never weigh the truth by the wealth or rank of the one who brings it.",
     "lessonBn": "আপনার হাতে যা আছে তা দেওয়া হয়েছে, কেড়েও নেওয়া যায়। নিজের বাইরের কোনো কিছু নিয়ে বড়াই করবেন না, আর সত্য যিনি আনেন তাঁর টাকাপয়সা বা পদমর্যাদা দিয়ে কখনো সত্যকে মাপবেন না।"
+  },
+  "43:41-42": {
+    "reflectionEn": "The Messenger ﷺ has just been told that making the deaf hear and guiding the blind is not his to do. Then come two sentences about how the story ends. Perhaps Allah will take him first, and the retribution will come all the same. Perhaps he will live to see it with his own eyes, for Allah has full power over them either way. Only the date is left out. The promise rests on Allah's power and wisdom, not on whether His servant is there to watch. That frees whoever calls others to the truth from needing to see results. Do I keep doing what is right only while I can see it working? Can I leave both the outcome and its timing with Allah?",
+    "reflectionBn": "রাসূল ﷺ-কে সবে বলা হয়েছে, বধিরকে শোনানো আর অন্ধকে পথ দেখানো তাঁর কাজ নয়। এরপর আসে কাহিনির শেষ নিয়ে দুটি বাক্য। হয়তো আল্লাহ তাঁকে আগেই তুলে নেবেন, তবু প্রতিশোধ আসবেই। হয়তো তিনি বেঁচে থেকে নিজের চোখেই তা দেখবেন। দুই অবস্থাতেই তাদের উপর আল্লাহর পূর্ণ ক্ষমতা। বাদ রাখা হয়েছে শুধু দিনক্ষণটা। আল্লাহর ওয়াদা টিকে আছে তাঁর ক্ষমতা আর হিকমতের উপর, তাঁর বান্দা দেখার জন্য বেঁচে থাকবেন কি না তার উপর নয়। এ কথা সত্যের দিকে ডাকা প্রত্যেক মানুষকে ফল দেখার দায় থেকে মুক্তি দেয়। আমি কি ভালো কাজ ততক্ষণই করি, যতক্ষণ তার ফল চোখে পড়ে? ফল আর তার সময়, দুটোই কি আমি আল্লাহর হাতে ছেড়ে দিতে পারি?",
+    "pointsEn": [
+      "Where am I doing good but quietly measuring it by results I can see?",
+      "When a wrong seems to go unanswered, do I decide it has been overlooked, or remember that the timing is not mine to set?",
+      "If I knew I would never see the fruit of a task Allah has given me, would I still do it the same way?",
+      "Do I ever take on myself, in word or in deed, a reckoning that belongs to Allah alone?",
+      "What would it look like this week to hold to my own duty and leave the ending of the story with Allah?"
+    ],
+    "pointsBn": [
+      "কোথায় আমি ভালো কাজ করছি, অথচ মনে মনে তার দাম মাপছি চোখে দেখা ফল দিয়ে?",
+      "কোনো অন্যায়ের জবাব আসছে না দেখে আমি কি ধরে নিই যে সেটা উপেক্ষিত হয়েছে? নাকি মনে রাখি, সময় ঠিক করার ভার আমার নয়?",
+      "আল্লাহর দেওয়া কোনো দায়িত্বের ফল আমি কখনো দেখব না, এ কথা জানলেও কি কাজটা একইভাবে করে যেতাম?",
+      "যে হিসাব নেওয়ার অধিকার শুধু আল্লাহর, কথায় বা কাজে কখনো কি তা নিজের হাতে তুলে নিই?",
+      "নিজের দায়িত্ব আঁকড়ে থেকে কাহিনির শেষটা আল্লাহর হাতে ছেড়ে দেওয়া, এ সপ্তাহে আমার জীবনে সেটা দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Do your part and leave the outcome and its timing to Allah: His promise does not wait on your seeing it, and the reckoning belongs to Him, not to you.",
+    "lessonBn": "নিজের দায়িত্বটুকু পালন করুন, আর ফল ও তার সময় আল্লাহর হাতে ছেড়ে দিন। আপনি তা দেখবেন কি না, তার উপর তাঁর ওয়াদা নির্ভর করে না, আর হিসাব নেওয়ার ভার তাঁর, আপনার নয়।"
   }
 };
 

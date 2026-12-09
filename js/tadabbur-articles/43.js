@@ -2799,6 +2799,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:41-42": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thirteen Words, Two Outcomes",
+          "bn": "তেরো শব্দ, দুই পরিণতি"
+        },
+        "p": [
+          {
+            "en": "This pair answers a question. In 43:40 the Prophet ﷺ is asked whether he can make the deaf hear, or guide the blind and whoever is in plain error. Ibn Kathir's abridged commentary on 43:36 to 43:45 reads it this way: that is not up to you; your task is to convey the message, and Allah guides whom He wills. The verses before, 43:36 to 43:39, followed one who turned from the remembrance of the Most Merciful to the Day of Judgement.",
+            "bn": "এই দুই আয়াত একটি প্রশ্নের জবাব। ৪৩:৪০ আয়াতে নবী ﷺ-কে জিজ্ঞেস করা হয়েছে: আপনি কি বধিরকে শোনাতে পারবেন, কিংবা অন্ধকে আর স্পষ্ট গোমরাহিতে থাকা মানুষকে পথ দেখাতে পারবেন? ৪৩:৩৬ থেকে ৪৩:৪৫ পর্যন্ত অংশে ইবন কাসীরের সংক্ষিপ্ত তাফসীর প্রশ্নটির অর্থ করে এভাবে: এটা আপনার হাতে নয়। আপনার কাজ বার্তা পৌঁছে দেওয়া, আর আল্লাহ যাকে চান হিদায়াত দেন। আগের আয়াতগুলো, ৪৩:৩৬ থেকে ৪৩:৩৯, অনুসরণ করেছে এমন একজনকে, যে দয়াময়ের জিকির থেকে মুখ ফিরিয়েছিল, আর তার পথ গিয়ে ঠেকেছে বিচারের দিনে।"
+          },
+          {
+            "en": "Then come two short verses, six Arabic words and then seven. Fa-imma nadhhabanna bika, fa-inna minhum muntaqimun: whether We take you away, We will take retribution on them. Aw nuriyannaka alladhi wa'adnahum, fa-inna 'alayhim muqtadirun: or We show you what We promised them, for We have full power over them. Both verbs of possibility carry a doubled n, and both answers open with the same fa-inna. Whichever way the first half turns, the second half stays where it is.",
+            "bn": "তারপর আসে ছোট দুটি আয়াত। আরবিতে প্রথমটি ছয়টি শব্দের, দ্বিতীয়টি সাতটি শব্দের। ফা-ইম্মা নাযহাবান্না বিকা, ফা-ইন্না মিনহুম মুনতাকিমূন: আমি যদি আপনাকে তুলে নিই, তবু তাদের থেকে আমি প্রতিশোধ নেবই। আও নুরিয়ান্নাকাল্লাযী ওয়া'আদনাহুম, ফা-ইন্না 'আলাইহিম মুকতাদিরূন: অথবা তাদের যার ওয়াদা দিয়েছি তা আপনাকে দেখিয়ে দিই, তাদের উপর তো আমার পূর্ণ ক্ষমতা আছে। সম্ভাবনার দুটি ক্রিয়াতেই আছে তাশদীদযুক্ত নূন, আর দুটি জবাবই শুরু হয়েছে একই ফা-ইন্না দিয়ে। প্রথম অংশ যেদিকেই যাক, দ্বিতীয় অংশ নিজের জায়গা থেকে নড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken in Death, or Taken Out",
+          "bn": "মৃত্যু, নাকি মক্কা ছেড়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "What does nadhhabanna bika, We take you away, mean here? Al-Baghawi reads it as death: by causing you to die before We punish them. Al-Muyassar says the same: if We take you in death, O Messenger, before your victory over the deniers among your people. Al-Qurtubi, when he reports the reading of al-Hasan and Qatada, glosses the verb in the same way, natawaffayannaka, We take you in death. On this sense the verse speaks of the end of his life, and of what continues after it.",
+            "bn": "নাযহাবান্না বিকা, আমি আপনাকে তুলে নিই, এখানে এর অর্থ কী? বাগাভী এটাকে মৃত্যু অর্থে নেন: তাদের শাস্তি দেওয়ার আগেই আপনাকে মৃত্যু দিয়ে। মুয়াসসারও একই কথা বলে: হে রাসূল, আপনার জাতির অস্বীকারকারীদের উপর আপনার বিজয়ের আগেই যদি আপনাকে মৃত্যু দিই। কুরতুবী যখন হাসান ও কাতাদার মত উল্লেখ করেন, তখন তিনিও ক্রিয়াটির ব্যাখ্যা দেন একইভাবে, নাতাওয়াফফাইয়ান্নাকা, অর্থাৎ আপনাকে মৃত্যু দিই। এই অর্থে আয়াতটি তাঁর জীবনের শেষের কথা বলছে, আর তার পরেও যা চলতে থাকবে তার কথা।"
+          },
+          {
+            "en": "Al-Qurtubi's own note on 43:41 reads it differently: it means We bring you out of Makka, away from the harm of Quraysh. At-Tabari's paraphrase, given after he states his preference, takes the same line: if We take you, Muhammad, from among these idolaters, bringing you out from among them, We will take retribution on them. Here the taking away is a departure from a hostile town, not a death. Between them, the commentators give both senses without arguing one against the other.",
+            "bn": "অথচ ৪৩:৪১ আয়াতে কুরতুবীর নিজের টীকা অন্যরকম। তাঁর মতে এর অর্থ: কুরাইশের কষ্ট থেকে সরিয়ে আমি আপনাকে মক্কা থেকে বের করে নিই। তাবারী নিজের পছন্দের মত জানানোর পর আয়াতের যে ব্যাখ্যামূলক রূপ দেন, তাতেও একই পথ: হে মুহাম্মাদ, এই মুশরিকদের মাঝখান থেকে যদি আপনাকে বের করে নিয়ে যাই, তবু তাদের থেকে আমি প্রতিশোধ নেব। এখানে তুলে নেওয়া মানে বৈরী শহর ছেড়ে যাওয়া, মৃত্যু নয়। তাফসীরকারেরা মিলে দুটি অর্থই দিয়েছেন, একটির বিরুদ্ধে অন্যটির পক্ষে যুক্তি দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muntaqimun, Then Muqtadirun",
+          "bn": "মুনতাকিমূন, তারপর মুকতাদিরূন"
+        },
+        "p": [
+          {
+            "en": "The first answer is a participle, muntaqimun: those who take retribution. Al-Muyassar places it in the Hereafter: if Allah takes His Messenger before his victory, the deniers still meet retribution there. Al-Baghawi gives it a worldly form, by killing after you. As-Suddi, in at-Tabari's chain, ties it to precedent: as We took retribution on the past nations. Ibn Kathir states it as a certainty: We must take retribution on them and punish them, even if you go.",
+            "bn": "প্রথম জবাবের মূল শব্দ মুনতাকিমূন: যারা প্রতিশোধ নেয়। মুয়াসসার এটাকে আখিরাতে রাখে: বিজয়ের আগেই আল্লাহ যদি রাসূলকে তুলে নেন, তবু অস্বীকারকারীরা সেখানে প্রতিশোধের মুখোমুখি হবে। বাগাভী এর দুনিয়াবি রূপ দেখান: আপনার পরে হত্যার মাধ্যমে। তাবারীর সনদে সুদ্দী এটাকে আগের দৃষ্টান্তের সঙ্গে জোড়েন: যেমন আমি অতীতের জাতিগুলো থেকে প্রতিশোধ নিয়েছি। ইবন কাসীর একে নিশ্চিত কথা হিসেবে বলেন: আপনি চলে গেলেও তাদের থেকে প্রতিশোধ নেওয়া আর তাদের শাস্তি দেওয়া আমার জন্য অবধারিত।"
+          },
+          {
+            "en": "The second answer is a twin participle, muqtadirun: having full power. Al-Baghawi glosses it as qadirun, able, and adds: whenever We will, We punish them. Ibn Kathir says: We are able to do this and that, meaning that both outcomes lie within Allah's power. Muntaqimun says the reckoning is certain; muqtadirun says that nothing can stand in its way. Neither names a day. The timing belongs to the One who holds both outcomes, which is why the verse can leave it open.",
+            "bn": "দ্বিতীয় জবাবটিও একই গড়নের শব্দ, মুকতাদিরূন: পূর্ণ ক্ষমতার অধিকারী। বাগাভী এর অর্থ করেন কাদিরূন, অর্থাৎ সক্ষম, আর যোগ করেন: যখন চাই, তাদের শাস্তি দিই। ইবন কাসীর বলেন: এটাও পারি, ওটাও পারি। মানে, দুটি পরিণতিই আল্লাহর ক্ষমতার ভেতরে। মুনতাকিমূন বলে, হিসাব নিশ্চিত। মুকতাদিরূন বলে, কিছুই তার পথ আটকাতে পারবে না। কোনোটিই কোনো দিনের নাম বলে না। সময়টা তাঁরই হাতে, যিনি দুই পরিণতিরই মালিক। এজন্যই আয়াত সময়ের প্রশ্নটা খোলা রাখতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Badr, or After His Passing",
+          "bn": "বদর, নাকি তাঁর বিদায়ের পরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens the passage with a disagreement: the people of interpretation differed over whom this threat means. One group said it means the people of Islam, the community of our Prophet ﷺ. Al-Hasan says: there was severe retribution after the Prophet of Allah, and Allah honoured His Prophet by not showing him the retribution that came in his community after him. Qatada says: Allah took His Prophet, and he saw in his community only what cooled his eye, and Allah kept the retribution until after him.",
+            "bn": "তাবারী আলোচনা শুরু করেন একটি মতভেদ দিয়ে: এই হুমকি কাদের উদ্দেশ্যে, তা নিয়ে তাফসীরকারেরা ভিন্নমত পোষণ করেছেন। একদল বলেছেন, এর উদ্দেশ্য ইসলামের অনুসারীরা, আমাদের নবী ﷺ-এর উম্মত। হাসান বলেন: আল্লাহর নবীর পরে কঠিন শাস্তি এসেছিল। আল্লাহ তাঁর নবীকে সম্মানিত করেছেন এভাবে যে, তাঁর পরে তাঁর উম্মতের মধ্যে যে শাস্তি এসেছে, তা তাঁকে দেখাননি। কাতাদা বলেন: আল্লাহ তাঁর নবীকে তুলে নিয়েছেন। নবী তাঁর উম্মতের মধ্যে কেবল এমন কিছুই দেখেছেন যাতে তাঁর চোখ জুড়িয়েছে, আর আল্লাহ শাস্তিকে রেখে দিয়েছেন তাঁর পরের জন্য।"
+          },
+          {
+            "en": "Through Ma'mar, at-Tabari records Qatada saying: the Prophet ﷺ went and the retribution remained; Allah showed His Prophet nothing in his community that he disliked until he passed, and there was never a prophet who did not see punishment in his community, except your Prophet. Qatada then adds a report, introduced with it was mentioned to us, about what the Prophet ﷺ was shown of his community after him. Al-Qurtubi and al-Baghawi relay it with it is reported. It carries no chain to the Prophet ﷺ in these texts, and nothing here rests on it.",
+            "bn": "মা'মারের সূত্রে তাবারী কাতাদার এ কথাও লিপিবদ্ধ করেন: নবী ﷺ চলে গেছেন, শাস্তি রয়ে গেছে। তাঁর বিদায় পর্যন্ত আল্লাহ তাঁকে উম্মতের মধ্যে অপছন্দের কিছু দেখাননি। এমন কোনো নবী ছিলেন না যিনি নিজের উম্মতের মধ্যে শাস্তি দেখেননি, তোমাদের নবী ছাড়া। এরপর কাতাদা 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে একটি বর্ণনা জুড়ে দেন। তার বিষয়: নবী ﷺ-কে তাঁর পরের উম্মত সম্পর্কে যা দেখানো হয়েছিল। কুরতুবী ও বাগাভী সেটা আনেন 'বর্ণিত আছে' বলে। এই গ্রন্থগুলোতে নবী ﷺ পর্যন্ত এর কোনো সনদ নেই, আর এখানে কোনো কথা এর উপর দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "The other group said it means the idolaters of Quraysh, and that Allah did show His Prophet ﷺ the threat carried out among them; as-Suddi is their named voice in at-Tabari. Al-Qurtubi names Ibn 'Abbas: Allah showed him that on the day of Badr, and he adds that this is the view of most commentators. Al-Baghawi says the verse meant the idolaters of Makka, on whom Allah took retribution on the day of Badr, again the view of most commentators. Al-Muyassar gives Badr as its example.",
+            "bn": "অন্য দল বলেছেন, এর উদ্দেশ্য কুরাইশের মুশরিকরা। তাঁদের মতে আল্লাহ তাঁর নবী ﷺ-কে তাদের মধ্যেই সেই হুমকির বাস্তবায়ন দেখিয়েছেন। তাবারীর বর্ণনায় এ মতের নামোল্লিখিত প্রবক্তা সুদ্দী। কুরতুবী ইবন আব্বাস (রাঃ)-এর নাম নেন: বদরের দিন আল্লাহ তাঁকে তা দেখিয়েছেন। কুরতুবী আরও বলেন, অধিকাংশ তাফসীরকারের মত এটাই। বাগাভী বলেন, আয়াতের উদ্দেশ্য মক্কার মুশরিকরা, যাদের থেকে আল্লাহ বদরের দিন প্রতিশোধ নিয়েছেন। তিনিও একে অধিকাংশ তাফসীরকারের মত বলেন। মুয়াসসার উদাহরণ হিসেবে বদরের কথাই আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Context Decides for At-Tabari",
+          "bn": "তাবারীর রায় প্রসঙ্গের পক্ষে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the two readings side by side. He judges the second, the reading about the idolaters, the more correct, and gives his reason: the verse comes in the course of Allah's report about the idolaters, so for it to be a threat to them is more fitting than for it to be a warning to people who have not been mentioned. The verses around this pair speak of those who turned from the reminder and of the Prophet's ﷺ inability to make them hear, not of the believers after him.",
+            "bn": "তাবারী দুটি মত পাশাপাশি রেখেই থেমে যান না। দ্বিতীয়টিকে, অর্থাৎ মুশরিকদের নিয়ে মতটিকে, তিনি অধিকতর সঠিক বলেন, আর কারণও দেখান। আয়াতটি এসেছে মুশরিকদের সম্পর্কে আল্লাহর বর্ণনার ধারাবাহিকতায়। তাই এটাকে তাদের প্রতি হুমকি ধরা বেশি সংগত, এমন লোকদের প্রতি সতর্কবাণী ধরার চেয়ে, যাদের কথা এখানে আসেইনি। এই দুই আয়াতের আশপাশের আয়াতগুলো কথা বলছে জিকির থেকে মুখ ফেরানো লোকদের নিয়ে, আর তাদের শোনাতে নবী ﷺ-এর অপারগতা নিয়ে। তাঁর পরের মুমিনদের কথা সেখানে নেই।"
+          },
+          {
+            "en": "He then paraphrases the pair on that reading: if We take you, Muhammad, from among these idolaters, We will take retribution on them, as We did with other nations that denied their messengers; or We show you what We promised them, victory over them and raising you above them, for We are able to make you prevail over them and to disgrace them by your hand and the hands of the believers in you. Al-Muyassar closes its note with almost the same clause, after naming Badr.",
+            "bn": "এরপর তিনি সেই মত অনুযায়ী দুই আয়াতের ব্যাখ্যামূলক রূপ দেন। হে মুহাম্মাদ, এই মুশরিকদের মাঝখান থেকে যদি আপনাকে নিয়ে যাই, তবু তাদের থেকে প্রতিশোধ নেব, যেমন নিয়েছি সেসব জাতি থেকে যারা তাদের রাসূলদের অস্বীকার করেছিল। অথবা তাদের যা ওয়াদা দিয়েছি তা আপনাকে দেখিয়ে দেব: তাদের উপর আপনার বিজয়, তাদের উপরে আপনার উত্থান। কারণ আমি সক্ষম আপনাকে তাদের উপর বিজয়ী করতে, আর আপনার হাতে ও আপনার প্রতি ঈমান আনা মুমিনদের হাতে তাদের লাঞ্ছিত করতে। মুয়াসসার বদরের নাম নেওয়ার পর প্রায় হুবহু এই বাক্য দিয়েই তার টীকা শেষ করে।"
+          },
+          {
+            "en": "Ibn Kathir's own gloss takes the same line, and he names its source. On 43:42 he writes that Allah did not take His Messenger until He had cooled his eye over his enemies, given him rule over their forelocks and possession of what their fortresses held. This, he says, is the meaning of as-Suddi's view, and Ibn Jarir, that is at-Tabari, chose it. He goes on to quote Qatada's words through Ibn Jarir, and notes a similar report from al-Hasan. A preference is stated, and the alternative stays on the page.",
+            "bn": "ইবন কাসীরের নিজের ব্যাখ্যাও একই পথে, আর তিনি তার উৎসের নামও বলেন। ৪৩:৪২ আয়াতে তিনি লেখেন: আল্লাহ তাঁর রাসূলকে ততদিন তুলে নেননি, যতদিন না শত্রুদের ব্যাপারে তাঁর চোখ জুড়িয়ে দিয়েছেন, তাদের কপালের চুলের উপর তাঁকে কর্তৃত্ব দিয়েছেন, আর তাদের দুর্গে যা ছিল তার মালিক বানিয়েছেন। তাঁর ভাষায়, এটাই সুদ্দীর বক্তব্যের অর্থ, আর ইবন জারীর, অর্থাৎ তাবারী, এটাকেই বেছে নিয়েছেন। এরপর তিনি ইবন জারীরের সূত্রে কাতাদার কথা উদ্ধৃত করেন, আর হাসান থেকে অনুরূপ বর্ণনার কথাও জানান। পছন্দের মত বলা হলো, আর বিকল্প মতটিও পাতায় রয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Stars as a Safeguard",
+          "bn": "আকাশের নিরাপত্তা নক্ষত্ররাজি"
+        },
+        "p": [
+          {
+            "en": "Right after Qatada's words, Ibn Kathir adds a hadith without naming a collection. Sahih Muslim records it (2531) from Abu Musa al-Ash'ari, who says that the Prophet ﷺ raised his head towards the sky and said: The stars are a safeguard for the sky; when the stars go, there comes to the sky what it is promised. I am a safeguard for my Companions; when I go, there comes to my Companions what they are promised. And my Companions are a safeguard for my community; when my Companions go, there comes to my community what it is promised (our translation).",
+            "bn": "কাতাদার কথার ঠিক পরেই ইবন কাসীর কোনো হাদীসগ্রন্থের নাম না নিয়ে একটি হাদীস আনেন। সহীহ মুসলিমে (২৫৩১) আবু মূসা আশআরী (রাঃ) থেকে তা বর্ণিত আছে। তিনি বলেন, নবী ﷺ আকাশের দিকে মাথা তুললেন এবং বললেন: নক্ষত্রগুলো আকাশের জন্য নিরাপত্তা। নক্ষত্র চলে গেলে আকাশের উপর আসবে, যার ওয়াদা তাকে দেওয়া হয়েছে। আমি আমার সাহাবীদের জন্য নিরাপত্তা। আমি চলে গেলে আমার সাহাবীদের উপর আসবে, যার ওয়াদা তাদের দেওয়া হয়েছে। আর আমার সাহাবীরা আমার উম্মতের জন্য নিরাপত্তা। সাহাবীরা চলে গেলে আমার উম্মতের উপর আসবে, যার ওয়াদা তাদের দেওয়া হয়েছে (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Ibn Kathir quotes only the first two lines. Muslim gives no grading beyond placing it in his Sahih, and the hadith's wording does not mention this verse; the link is Ibn Kathir's, set beside the reading of al-Hasan and Qatada. Read alongside that reading, the pair says something tender about the Prophet ﷺ: his presence was a protection, and what was held back while he lived was not shown to him. What was promised is not spelled out, and is not filled in here.",
+            "bn": "ইবন কাসীর শুধু প্রথম দুই অংশ উদ্ধৃত করেন। মুসলিম এটাকে নিজের সহীহ গ্রন্থে রাখা ছাড়া আলাদা কোনো মান উল্লেখ করেননি। হাদীসের ভাষায় এই আয়াতের কোনো উল্লেখ নেই। সংযোগটা ইবন কাসীরের, যা তিনি হাসান ও কাতাদার মতের পাশে রেখেছেন। সেই মতের সঙ্গে মিলিয়ে পড়লে দুই আয়াত নবী ﷺ সম্পর্কে একটি কোমল কথা বলে। তাঁর উপস্থিতি ছিল রক্ষাকবচ, আর তাঁর জীবদ্দশায় যা ঠেকিয়ে রাখা হয়েছিল, তা তাঁকে দেখানো হয়নি। কী ওয়াদা করা হয়েছিল, তা খুলে বলা হয়নি, আর এখানেও সে ফাঁক পূরণ করা হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sooner or Later, by Wisdom",
+          "bn": "আগে বা পরে, হিকমত অনুযায়ী"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi, for his part, closes his note with a saying he relays from Ibn Mas'ud, without naming a collection, on Allah's way with a community and its prophet. Its wording is not confirmed here, so it is only mentioned. A hadith on the same theme, in different words and from a different Companion, is in Sahih Muslim (2288), from Abu Musa al-Ash'ari. Muslim introduces its chain with the words I was told, from Abu Usama, and names Ibrahim ibn Sa'id al-Jawhari among those who narrated it from him. He does not attach it to this verse and gives it no separate grading.",
+            "bn": "কুরতুবী তাঁর টীকা শেষ করেন ইবন মাসউদ (রাঃ) থেকে বর্ণিত একটি কথা দিয়ে, কোনো হাদীসগ্রন্থের নাম না নিয়ে। তার বিষয়: কোনো উম্মত ও তার নবীর ব্যাপারে আল্লাহর নিয়ম। সেই ভাষ্য এখানে নিশ্চিত হয়নি, তাই শুধু তার উল্লেখ রইল। একই বিষয়ে ভিন্ন ভাষায়, ভিন্ন সাহাবী থেকে একটি হাদীস আছে সহীহ মুসলিমে (২২৮৮), আবু মূসা আশআরী (রাঃ) থেকে। মুসলিম এর সনদ শুরু করেছেন এই কথায়: আবু উসামা থেকে আমাকে বর্ণনা করা হয়েছে। সঙ্গে জানিয়েছেন, আবু উসামা থেকে যাঁরা এটি বর্ণনা করেছেন, ইবরাহীম ইবন সাঈদ জাওহারী তাঁদের একজন। তিনি একে এই আয়াতের সঙ্গে যুক্ত করেননি, আর আলাদা কোনো মানও উল্লেখ করেননি।"
+          },
+          {
+            "en": "Abu Musa reports the Prophet ﷺ as saying: When Allah, Mighty and Majestic, wills mercy for a community of His servants, He takes its prophet before it and makes him a forerunner who has gone ahead of it; and when He wills the destruction of a community, He punishes it while its prophet is alive, destroys it while he looks on, and cools his eye with its destruction, since they denied him and disobeyed his command (our translation). Its two halves sit close to the pair's two possibilities, though the hadith speaks generally and not about this verse.",
+            "bn": "আবু মূসা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন: মহিমান্বিত ও প্রতাপশালী আল্লাহ যখন তাঁর বান্দাদের কোনো উম্মতের প্রতি রহমতের ইচ্ছা করেন, তখন তার আগেই তার নবীকে তুলে নেন এবং তাঁকে বানিয়ে দেন তাদের অগ্রগামী, যিনি তাদের আগে পৌঁছে গেছেন। আর যখন কোনো উম্মতের ধ্বংসের ইচ্ছা করেন, তখন তার নবী জীবিত থাকতেই তাদের শাস্তি দেন, নবীর চোখের সামনেই তাদের ধ্বংস করেন, আর তাদের ধ্বংস দিয়ে তাঁর চোখ জুড়িয়ে দেন, কারণ তারা তাঁকে অস্বীকার করেছিল আর তাঁর আদেশ অমান্য করেছিল (আমাদের অনুবাদ)। হাদীসের দুই অংশ এই দুই আয়াতের দুই সম্ভাবনার কাছাকাছি, যদিও হাদীসটি সাধারণ কথা বলছে, এই আয়াত নিয়ে নয়।"
+          },
+          {
+            "en": "As-Sa'di, on 43:42, puts the matter in one line: We have full power over them, but that depends on what wisdom requires, whether to hasten it or to delay it; this is your state and the state of these deniers. Whether the Messenger ﷺ is taken first or lives to see the end of those who denied him is neither chance nor neglect. It follows a wisdom that the one who waits is not asked to see, only to trust.",
+            "bn": "৪৩:৪২ আয়াতে সা'দী পুরো বিষয়টা একটি বাক্যে বলেন: তাদের উপর আমার পূর্ণ ক্ষমতা আছে, তবে তা নির্ভর করে হিকমত কী চায় তার উপর, শাস্তি এগিয়ে আনা নাকি পিছিয়ে রাখা। এটাই আপনার অবস্থা, আর এই অস্বীকারকারীদের অবস্থা। রাসূল ﷺ-কে আগে তুলে নেওয়া হবে, নাকি তিনি বেঁচে থেকে অস্বীকারকারীদের পরিণতি দেখবেন, এর কোনোটাই কাকতালীয় নয়, অবহেলাও নয়। এর পেছনে আছে এমন হিকমত, যা দেখার দায় অপেক্ষমাণ মানুষের নয়। তার কাজ শুধু ভরসা রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ending Left With Him",
+          "bn": "শেষটা তাঁর হাতেই রইল"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. On at-Tabari's preferred reading the pair speaks of the deniers of Quraysh who opposed the Prophet ﷺ in his lifetime, and of what Allah did with them; on the other reading it speaks of what came to his community after him. Either way it describes what the text describes. The retribution in it is Allah's, and it licenses nothing against any living person or community. It gives no one the role of carrying out muntaqimun, and it is no key to any present-day political contest.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারীর পছন্দের মত অনুযায়ী দুই আয়াত সেই কুরাইশ অস্বীকারকারীদের কথা বলে, যারা নবী ﷺ-এর জীবদ্দশায় তাঁর বিরোধিতা করেছিল, আর আল্লাহ তাদের সঙ্গে যা করেছেন তার কথা। অন্য মত অনুযায়ী এখানে আছে তাঁর পরে তাঁর উম্মতের উপর যা এসেছিল তার কথা। দুই অবস্থাতেই আয়াত শুধু ততটুকুই বর্ণনা করে, যতটুকু তার ভাষায় আছে। এখানে প্রতিশোধ আল্লাহর। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। মুনতাকিমূন বাস্তবায়নের ভার এটা কাউকে দেয় না, আর আজকের কোনো রাজনৈতিক দ্বন্দ্বের ব্যাখ্যাও এতে নেই।"
+          },
+          {
+            "en": "What the pair offers the reader is the shape of the Prophet's ﷺ comfort. In 43:40 he was told that making the deaf hear was not his to do; here he is told that the ending is not his to see. Both lift from him a weight that was never his to carry. As-Sa'di closes his note with the words this is your state and the state of these deniers, and the next verse, 43:43, turns to the Prophet's own task: hold fast to what has been revealed to you.",
+            "bn": "এই দুই আয়াত পাঠকের সামনে নবী ﷺ-এর সান্ত্বনার একটি ছবি তুলে ধরে। ৪৩:৪০ আয়াতে তাঁকে বলা হয়েছিল, বধিরকে শোনানো তাঁর কাজ নয়। এখানে বলা হচ্ছে, শেষটা দেখাও তাঁর দায়িত্ব নয়। দুটো কথাই তাঁর কাঁধ থেকে এমন বোঝা নামিয়ে দেয়, যা বহন করার দায় কখনো তাঁর ছিল না। সা'দী তাঁর টীকা শেষ করেন এই কথায়: এটাই আপনার অবস্থা, আর এই অস্বীকারকারীদের অবস্থা। পরের আয়াত, ৪৩:৪৩, ফিরে যায় নবীর নিজের কাজে: আপনার প্রতি যা ওহী করা হয়েছে, তা দৃঢ়ভাবে আঁকড়ে ধরুন।"
+          },
+          {
+            "en": "The same shape fits smaller lives. A parent, a teacher, anyone who calls others to good often works without a promise of seeing the result, and some wrongs seem to go unanswered for a lifetime. The pair teaches neither impatience nor indifference. The reckoning is certain, the power behind it is complete, and the hour is chosen by wisdom. What stays in the servant's hands is his own steadiness on the path, and the restraint not to appoint himself the one who settles accounts that Allah has kept for Himself.",
+            "bn": "ছোট ছোট জীবনেও একই ছবি খাটে। মা-বাবা, শিক্ষক, কিংবা যে-ই মানুষকে ভালোর দিকে ডাকেন, তিনি প্রায়ই কাজ করেন ফল দেখার কোনো নিশ্চয়তা ছাড়া। কিছু অন্যায় তো সারা জীবনেও জবাব পায় না বলে মনে হয়। এই দুই আয়াত অধৈর্য শেখায় না, উদাসীনতাও না। হিসাব নিশ্চিত, তার পেছনের ক্ষমতা পূর্ণ, আর সময় ঠিক হয় হিকমত দিয়ে। বান্দার হাতে থাকে শুধু নিজের পথে অটল থাকা। আর এই সংযম যে, যে হিসাব আল্লাহ নিজের জন্য রেখেছেন, তা মেটানোর দায়িত্ব সে নিজের কাঁধে তুলে নেবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "43:44": {
     "sections": [
       {
