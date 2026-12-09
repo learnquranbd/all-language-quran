@@ -1043,6 +1043,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Supposing the Impossible",
+          "bn": "অসম্ভবকে একবার ধরে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse before this one closed a door: We did not create the heaven and the earth and what lies between them in play (21:16). Verse 17 does not repeat that point; it tests it from the other side. Law aradna an nattakhidha lahwan: had We willed to take a lahw, We would have taken it min ladunna, from what is with Us, in kunna fa'ilin, if We were to do so. Eleven Arabic words, and nearly every one has drawn comment, because the verse argues by supposing what will never be.",
+            "bn": "আগের আয়াত একটা দরজা বন্ধ করে দিয়েছে: আসমান, যমীন আর এ দুয়ের মাঝে যা আছে, তা আমি খেলাচ্ছলে সৃষ্টি করিনি (২১:১৬)। ১৭ নম্বর আয়াত সে কথা আবার বলে না। বরং উল্টো দিক থেকে কথাটা যাচাই করে। লাও আরাদনা আন নাত্তাখিযা লাহওয়ান: আমি যদি কোনো লাহও গ্রহণ করতে চাইতাম, তবে তা নিতাম মিল লাদুন্না, আমার নিজের কাছ থেকে, ইন কুন্না ফাইলীন, যদি তা করারই হতো। আরবিতে মাত্র ১১টি শব্দ। অথচ প্রায় প্রতিটি শব্দ নিয়ে তাফসীরকারেরা কথা বলেছেন। কারণ আয়াতটি যুক্তি সাজায় এমন কিছু ধরে নিয়ে, যা কখনো ঘটবে না।"
+          },
+          {
+            "en": "The grammar of the verse is a grammar of denial. Ma'arif al-Qur'an notes that the Arabic law is used for things imagined and non-existent, and that this is its sense here. As-Sa'di says the same in his opening words: the verse speaks by way of supposing and positing the impossible. Nothing in the sentence admits that such a thing could happen. It lets a claim stand for a moment, follows it to its end, and shows that it cannot stand. The verse after it, 21:18, turns from supposition to action: truth is hurled at falsehood and breaks it.",
+            "bn": "আয়াতের ব্যাকরণটাই অস্বীকারের ব্যাকরণ। মাআরিফুল কুরআন জানায়, আরবিতে 'লাও' শব্দ ব্যবহার হয় কাল্পনিক ও অস্তিত্বহীন বিষয়ের জন্য, আর এখানেও সে অর্থেই এসেছে। সা'দী তাঁর ব্যাখ্যার শুরুতেই একই কথা বলেন: এ হলো অসম্ভবকে ধরে নিয়ে কথা বলা। বাক্যের কোথাও স্বীকার করা হয়নি যে এমনটা ঘটতে পারে। একটা দাবিকে কিছুক্ষণ দাঁড়াতে দেওয়া হয়, তারপর তার শেষ মাথা পর্যন্ত গিয়ে দেখানো হয়, দাবিটা টেকে না। পরের আয়াত, ২১:১৮, ধরে নেওয়া থেকে সরে আসে সরাসরি কাজে: সত্যকে ছুড়ে মারা হয় মিথ্যার উপর, আর তা মিথ্যাকে চূর্ণ করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wife, Child or Pastime",
+          "bn": "স্ত্রী, সন্তান, না খেলা?"
+        },
+        "p": [
+          {
+            "en": "What is the lahw the verse denies? The commentators split three ways. The first answer is a wife. At-Tabari carries an eyewitness report: a man saw al-Hasan in Makkah when Tawus, 'Ata' and Mujahid came to ask him about this verse, and al-Hasan answered that the lahw is the woman. At-Tabari also carries Mujahid himself, through Layth, saying simply: a wife. And he gives Qatada by two chains, explaining that in the speech of the people of Yemen, lahw means the woman.",
+            "bn": "আয়াত যে লাহও অস্বীকার করছে, তা আসলে কী? এ প্রশ্নে তাফসীরকারেরা তিনটি দিকে গেছেন। প্রথম উত্তর: স্ত্রী। তাবারী এক প্রত্যক্ষদর্শীর বর্ণনা আনেন। এক ব্যক্তি মক্কায় হাসানকে দেখেছিলেন। তাউস, আতা ও মুজাহিদ তখন এসে এ আয়াত সম্পর্কে তাঁকে জিজ্ঞেস করলেন, আর হাসান জবাব দিলেন, লাহও মানে নারী। তাবারী লাইসের সূত্রে খোদ মুজাহিদের কথাও আনেন, ছোট্ট এক শব্দে: স্ত্রী। কাতাদার ব্যাখ্যাও তিনি দুটি সূত্রে দেন: ইয়েমেনবাসীর ভাষায় লাহও বলতে নারীকে বোঝায়।"
+          },
+          {
+            "en": "The second answer is a child. Ibn Kathir reports from 'Ikrima and as-Suddi that lahw here means a child. The reports from Ibn 'Abbas differ: al-Baghawi has him say a wife in the narration of 'Ata' and a child in the narration of al-Kalbi, while al-Qurtubi gives him only the child, adding that al-Hasan said this too. Al-Baghawi then weighs the two and judges the wife the more evident meaning, because, he says, the language uses lahw for marital intimacy, and the wife is its proper place.",
+            "bn": "দ্বিতীয় উত্তর: সন্তান। ইবন কাসীর ইকরিমা ও সুদ্দী থেকে বর্ণনা করেন, এখানে লাহও মানে সন্তান। ইবন আব্বাস (রাঃ) থেকে আসা বর্ণনাগুলো এক রকম নয়। বাগাভীর বর্ণনায় আতার সূত্রে তিনি বলেছেন স্ত্রী, আর কালবীর সূত্রে বলেছেন সন্তান। কুরতুবী অবশ্য তাঁর নামে শুধু সন্তানের কথাটাই আনেন, আর যোগ করেন যে হাসানও এ কথা বলেছেন। বাগাভী দুটি মত মেপে দেখে স্ত্রীর অর্থকেই বেশি স্পষ্ট মনে করেন। তাঁর যুক্তি: আরবি ভাষায় দাম্পত্য মিলনকেও লাহও বলা হয়, আর তার যথাস্থান তো স্ত্রী।"
+          },
+          {
+            "en": "Ibn Kathir does not set the first two against each other: the wife and the child, he says, go together, each bound up with the other. At-Tabari's own paraphrase holds both at once, had We willed to take a wife and a child, and al-Muyassar reads a lahw of child or consort. The third answer is wider. Ma'arif al-Qur'an takes the commonly accepted meaning, a purposeless pastime, and gives the wife or children as the view of some commentators. As-Sa'di likewise reads the verse as denying frivolity and play.",
+            "bn": "প্রথম দুটি মতকে ইবন কাসীর পরস্পরের বিপরীতে দাঁড় করান না। তাঁর মতে স্ত্রী আর সন্তান একে অন্যের সঙ্গে জড়ানো, একটির কথা এলে অন্যটিও আসে। তাবারীর নিজের ব্যাখ্যাতেও দুটোই একসঙ্গে আছে: আমি যদি স্ত্রী ও সন্তান গ্রহণ করতে চাইতাম। মুয়াসসারও পড়েন সন্তান বা সঙ্গিনী রূপে লাহও। তৃতীয় উত্তরটি আরও বিস্তৃত। মাআরিফুল কুরআন প্রচলিত অর্থটাই নেয়, অর্থাৎ উদ্দেশ্যহীন খেলা বা বিনোদন। স্ত্রী বা সন্তানের অর্থকে সে কিছু তাফসীরকারের মত হিসেবে উল্লেখ করে। সা'দীও আয়াতটিকে পড়েন অনর্থক কাজ আর খেলার অস্বীকার হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Claim It Was Answering",
+          "bn": "কোন দাবির জবাবে"
+        },
+        "p": [
+          {
+            "en": "Whose claim does the verse answer? Al-Qurtubi opens his comment with the occasion in general terms: because a people believed that He had a child, He said this. He then reports, under the words it is said, that it answers those who called the idols the daughters of Allah, as if to ask how a thing you carved could be Our child. He cites Ibn Qutayba that the verse answers the Christians. At-Tabari's report from Ibn Jurayj names the claim: they said Maryam (AS) was His consort and 'Isa (AS) His son. Al-Baghawi reads it the same way, and Ma'arif al-Qur'an mentions 'Uzayr and the Messiah.",
+            "bn": "আয়াতটি কার দাবির জবাব? কুরতুবী তাঁর আলোচনা শুরু করেন সাধারণ কথায়: একদল লোক বিশ্বাস করেছিল যে তাঁর সন্তান আছে, তাই তিনি এ কথা বললেন। তারপর 'বলা হয়' কথাটি জুড়ে তিনি জানান, এটা তাদের জবাব যারা মূর্তিগুলোকে আল্লাহর কন্যা বলত। ভাবটা এমন: তোমাদের হাতে খোদাই করা জিনিস কীভাবে আমার সন্তান হয়? তিনি ইবন কুতাইবার মতও আনেন যে আয়াতটি খ্রিস্টানদের জবাব। তাবারীর আনা ইবন জুরাইজের বর্ণনা দাবিটা খুলে বলে: তারা বলেছিল, মারইয়াম (আঃ) তাঁর সঙ্গিনী আর ঈসা (আঃ) তাঁর পুত্র। বাগাভীও একইভাবে পড়েন। মাআরিফুল কুরআন উল্লেখ করে উযাইর ও মসীহর কথা।"
+          },
+          {
+            "en": "These are the tafsirs' accounts of the setting, and they differ on whom it names. What the verse itself establishes is about Allah, not about any group: that He is far above taking a wife or a child. It describes a claim that was made and answers it. It licenses nothing against any living person or community, and it is no warrant for treating a neighbour of another faith with contempt. Its force is tanzih, declaring Allah free of what does not befit Him, and that is a duty a believer owes first in his own heart.",
+            "bn": "প্রেক্ষাপট নিয়ে এগুলো তাফসীরগুলোর বিবরণ, আর কাদের কথা বলা হচ্ছে, তা নিয়ে তাদের মধ্যে ভিন্নতা আছে। আয়াত নিজে যা প্রতিষ্ঠা করে, তা আল্লাহ সম্পর্কে, কোনো দল সম্পর্কে নয়: স্ত্রী বা সন্তান গ্রহণ থেকে তিনি বহু ঊর্ধ্বে। আয়াতটি একটা দাবির বর্ণনা দেয়, যা একসময় তোলা হয়েছিল, আর তার জবাব দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। ভিন্ন ধর্মের প্রতিবেশীকে তুচ্ছ করারও কোনো ছাড়পত্র এ আয়াত দেয় না। এর আসল শক্তি তানযীহে, অর্থাৎ যা তাঁর শানে মানায় না, তা থেকে আল্লাহকে পবিত্র ঘোষণা করা। আর এ দায় একজন মুমিনের প্রথমে নিজের অন্তরের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From What Is With Us",
+          "bn": "আমার নিজের কাছে যা আছে"
+        },
+        "p": [
+          {
+            "en": "The heart of the verse is min ladunna, from Our own presence. Al-Qurtubi and al-Muyassar gloss it in the same words: from what is with Us, not from what is with you. Ibn Jurayj, in al-Qurtubi's report, says: from the people of heaven, not from the people of the earth. Ibrahim an-Nakha'i, as Ibn Kathir carries him, names it more closely: from the hur al-'in. Al-Baghawi joins the two, from the hur al-'in who are with Us, not from you, the people of the earth.",
+            "bn": "আয়াতের কেন্দ্রে আছে মিল লাদুন্না, আমার নিজের কাছ থেকে। কুরতুবী আর মুয়াসসার একই কথায় এর ব্যাখ্যা দেন: আমার কাছে যা আছে তা থেকে, তোমাদের কাছে যা আছে তা থেকে নয়। কুরতুবীর বর্ণনায় ইবন জুরাইজ বলেন: আসমানের বাসিন্দাদের মধ্য থেকে, পৃথিবীর বাসিন্দাদের মধ্য থেকে নয়। ইবন কাসীর ইবরাহীম নাখঈর যে কথা আনেন, তা আরও নির্দিষ্ট: হূরে ঈন থেকে। বাগাভী দুটি কথা মিলিয়ে বলেন: আমার কাছে থাকা হূরে ঈন থেকে, তোমাদের মতো পৃথিবীর বাসিন্দাদের থেকে নয়।"
+          },
+          {
+            "en": "Why does this phrase answer the claim? Al-Baghawi spells out the logic: you yourselves know that a man's child and wife are with him, not with someone else. Ma'arif al-Qur'an puts the same point as a question: if Allah wished to have children, why should they be from human beings and not from the creatures around Him? The claim fails on its own terms. Whatever the claimants pointed to, a carved idol or a human being, belonged to the earth, and nothing of the earth is what is with Him in the heavens.",
+            "bn": "এ শব্দবন্ধ কীভাবে দাবিটার জবাব হয়? বাগাভী যুক্তিটা খুলে বলেন: তোমরা নিজেরাই জানো, একজন মানুষের সন্তান আর স্ত্রী তার নিজের কাছেই থাকে, অন্য কারও কাছে নয়। মাআরিফুল কুরআন একই কথা প্রশ্নের আকারে রাখে: আল্লাহ যদি সন্তান চাইতেন, তবে তা মানুষের মধ্য থেকে কেন হবে, তাঁর চারপাশের অন্য সৃষ্টির মধ্য থেকে কেন নয়? দাবিটা নিজের যুক্তিতেই ভেঙে পড়ে। দাবিদারেরা যার দিকেই আঙুল তুলুক, খোদাই করা মূর্তি হোক বা মানুষ, সবই এই পৃথিবীর। আর আসমানে তাঁর কাছে যা আছে, তা পৃথিবীর কিছু নয়।"
+          },
+          {
+            "en": "Two commentators add a further turn. Al-Baghawi reports, under it is said, that had such a thing been permissible in His description, He would not have placed it where people could see it, but would have kept it hidden from them. As-Sa'di goes further: We would not have shown you anything containing frivolity and play, because that is a deficiency and an evil likeness We would not wish you to see. So the heavens and the earth, always before your eyes, cannot have been made for play.",
+            "bn": "দুজন তাফসীরকার আরেকটু এগিয়ে যান। বাগাভী 'বলা হয়' বলে একটি মত আনেন: তাঁর গুণাবলিতে এমন কিছু যদি জায়েযও হতো, তবু তিনি তা মানুষের চোখের সামনে রাখতেন না, তাদের কাছ থেকে গোপন রাখতেন। সা'দী আরও এক ধাপ এগোন। তাঁর ব্যাখ্যায় আল্লাহ যেন বলছেন: অনর্থক কাজ আর খেলার কিছু আমি তোমাদের দেখাতাম না। কারণ তা ত্রুটি, মন্দ দৃষ্টান্ত, যা তোমাদের দেখাতে আমি চাই না। তাহলে আসমান আর যমীন, যা সারাক্ষণ তোমাদের চোখের সামনে, তা খেলার জন্য বানানো হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Garden, No Fire, No Account",
+          "bn": "না জান্নাত, না জাহান্নাম, না হিসাব"
+        },
+        "p": [
+          {
+            "en": "One early line on this verse is terse and striking. Mujahid, through Ibn Abi Najih, glosses min ladunna as from what is with Us, and adds: and We did not create Paradise, nor Fire, nor death, nor resurrection, nor reckoning. Ibn Kathir carries it with the reckoning at the end; at-Tabari's copy of the same chain stops at resurrection. At-Tabari's report from Ibn Jurayj has the full list, set right after the claim about Maryam (AS) and 'Isa (AS): from what is with Us, and We did not create Paradise, Fire, death, resurrection or reckoning.",
+            "bn": "এ আয়াত নিয়ে প্রথম যুগের একটি কথা খুব সংক্ষিপ্ত, অথচ চোখে পড়ার মতো। ইবন আবী নাজীহের সূত্রে মুজাহিদ মিল লাদুন্নার অর্থ বলেন, আমার কাছে যা আছে তা থেকে। তারপর যোগ করেন: আর আমি জান্নাত সৃষ্টি করিনি, জাহান্নামও না, মৃত্যুও না, পুনরুত্থানও না, হিসাবও না। ইবন কাসীর কথাটা আনেন শেষে হিসাবসহ। তাবারীর কাছে একই সূত্রের কপিটি থেমে যায় পুনরুত্থানে। তবে ইবন জুরাইজ থেকে তাবারীর বর্ণনায় পুরো তালিকাটাই আছে, মারইয়াম (আঃ) ও ঈসা (আঃ) সংক্রান্ত দাবির ঠিক পরে: আমার কাছ থেকে, আর আমি জান্নাত, জাহান্নাম, মৃত্যু, পুনরুত্থান বা হিসাব সৃষ্টি করিনি।"
+          },
+          {
+            "en": "Al-Qurtubi places the same list inside the conditional reading of the verse's end, which he reports under it is said: if We were doing that, but We are not, because a child for Us is impossible, since had that been so, We would not have created Paradise, Fire, death, resurrection or reckoning. The early line is compressed, and the tafsirs fetched do not unpack it further. Read beside 21:16, it seems to tie Allah's freedom from wife and child to the seriousness of what He has made: a Garden, a Fire and a day of account. That link is our reading, not a claim of the commentators.",
+            "bn": "কুরতুবী 'বলা হয়' বলে আয়াতের শেষাংশের যে শর্তবাচক ব্যাখ্যা আনেন, একই তালিকা তিনি বসান তার ভেতরে: যদি আমি তা করতাম, কিন্তু আমি তা করি না, কারণ আমার সন্তান থাকা অসম্ভব। তেমন হলে আমি জান্নাত, জাহান্নাম, মৃত্যু, পুনরুত্থান বা হিসাব সৃষ্টি করতাম না। প্রথম যুগের কথাটি খুব ঘন, আর যে তাফসীরগুলো আমরা দেখেছি, সেগুলো এর বেশি খুলে বলে না। ২১:১৬-এর পাশে রেখে পড়লে মনে হয়, স্ত্রী-সন্তান থেকে আল্লাহর পবিত্রতাকে এ কথা জুড়ে দিচ্ছে তাঁর সৃষ্টির গুরুত্বের সঙ্গে: এক জান্নাত, এক জাহান্নাম, আর হিসাবের এক দিন। এ সংযোগটা আমাদের নিজেদের পাঠ, তাফসীরকারদের দাবি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small Word Read Twice",
+          "bn": "ছোট্ট 'ইন', দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "The last phrase, in kunna fa'ilin, turns on the particle in, and here the commentators keep two readings. The first takes in as negation: We were not going to do it. Ibn Kathir names Qatada, as-Suddi, Ibrahim an-Nakha'i and Mughira ibn Miqsam for it, and at-Tabari carries Qatada's words, We were not doers. Al-Qurtubi gives it from Qatada, Muqatil, Ibn Jurayj and al-Hasan, compares in anta illa nadhir, you are only a warner (35:23), and says the sentence is complete at min ladunna.",
+            "bn": "শেষ শব্দগুচ্ছ ইন কুন্না ফাইলীন ঘুরছে ছোট্ট 'ইন' শব্দটিকে ঘিরে। এখানে তাফসীরকারেরা দুটি পাঠ ধরে রাখেন। প্রথম পাঠে 'ইন' না-বোধক: আমি তা করার নই। ইবন কাসীর এ মতে কাতাদা, সুদ্দী, ইবরাহীম নাখঈ ও মুগীরা ইবন মিকসামের নাম বলেন, আর তাবারী আনেন কাতাদার কথা: আমি করার ছিলাম না। কুরতুবী মতটি আনেন কাতাদা, মুকাতিল, ইবন জুরাইজ ও হাসান থেকে। তিনি এর তুলনা দেন ইন আনতা ইল্লা নাযীর আয়াতের সঙ্গে, অর্থাৎ তুমি তো কেবল একজন সতর্ককারী (৩৫:২৩)। তাঁর মতে বাক্যটি মিল লাদুন্নাতে এসেই পূর্ণ হয়ে গেছে।"
+          },
+          {
+            "en": "Ibn Kathir adds a broader statement from Mujahid: every in in the Qur'an is a denial. Al-Baghawi too names Qatada, Muqatil and Ibn Jurayj for the negative reading. The second reading, which al-Qurtubi and al-Baghawi each report under it is said, takes in as a condition. On al-Qurtubi's wording: if We were doing that; but We are not, since a child for Us is impossible. On al-Baghawi's: if We were of those who do such a thing, We would have taken it from what is with Us; but We have not done it, for it does not befit Lordship.",
+            "bn": "ইবন কাসীর মুজাহিদের আরও ব্যাপক একটি কথা যোগ করেন: কুরআনে যেখানেই এমন 'ইন', তা অস্বীকার। বাগাভীও না-বোধক পাঠের পক্ষে কাতাদা, মুকাতিল ও ইবন জুরাইজের নাম বলেন। দ্বিতীয় পাঠ কুরতুবী আর বাগাভী দুজনেই আনেন 'বলা হয়' বলে। এ পাঠে 'ইন' শর্তবাচক। কুরতুবীর ভাষায়: যদি আমি তা করতাম, কিন্তু আমি তা করি না, কারণ আমার সন্তান থাকা অসম্ভব। বাগাভীর ভাষায়: আমি যদি এমন কাজ করার মতো হতাম, তবে আমার নিজের কাছ থেকেই তা নিতাম। কিন্তু আমি তা করিনি, কারণ রবের শানে তা মানায় না।"
+          },
+          {
+            "en": "The two readings travel by different roads to one place. On the first, the verse ends with a flat denial; on the second, the denial is left for the listener to complete. At-Tabari's paraphrase sits close to the first and says it outright: had We willed to take a wife and a child We would have taken that from what is with Us, but We do not do it, and it is neither fitting nor proper for Us. The difference is one of grammar. On either reading, no lahw was ever taken.",
+            "bn": "দুটি পাঠ দুই পথে হেঁটে একই জায়গায় পৌঁছায়। প্রথম পাঠে আয়াত শেষ হয় সরাসরি অস্বীকারে। দ্বিতীয় পাঠে অস্বীকারটুকু শ্রোতার উপর ছেড়ে দেওয়া হয়, সে নিজেই বাক্যটা পূর্ণ করে নেবে। তাবারীর ব্যাখ্যা প্রথম পাঠের কাছাকাছি, আর তিনি কথাটা খোলাখুলিই বলেন: আমি যদি স্ত্রী ও সন্তান গ্রহণ করতে চাইতাম, তবে আমার কাছ থেকেই তা নিতাম। কিন্তু আমি তা করি না, আর তা আমার জন্য উপযুক্তও নয়, শোভনও নয়। পার্থক্যটা ব্যাকরণের। যে পাঠই ধরুন, কোনো লাহও কখনো গ্রহণ করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Above Consort and Son",
+          "bn": "সঙ্গিনী ও সন্তানের ঊর্ধ্বে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse beside another: had Allah willed to take a son, He could have chosen from what He creates whatever He willed; glory be to Him (39:4). By this, he says, Allah declared Himself free of taking a child in any sense at all, and above all of the falsehood people had said, of taking 'Isa (AS), 'Uzayr or the angels. He then cites the close of a third verse: glory be to Him, and exalted is He far above what they say (17:43). The three verses speak with one voice.",
+            "bn": "ইবন কাসীর আয়াতটিকে পড়েন আরেকটি আয়াতের পাশে রেখে: আল্লাহ যদি সন্তান গ্রহণ করতে চাইতেন, তবে নিজের সৃষ্টির মধ্য থেকে যাকে ইচ্ছা বেছে নিতেন; তিনি পবিত্র (৩৯:৪)। তাঁর মতে এর মাধ্যমে আল্লাহ যে কোনো অর্থে সন্তান গ্রহণ থেকে নিজেকে পবিত্র ঘোষণা করেছেন। বিশেষ করে মানুষ যে মিথ্যা বলেছিল, ঈসা (আঃ), উযাইর বা ফেরেশতাদের সন্তান বানানোর কথা, তা থেকে। এরপর তিনি তৃতীয় এক আয়াতের শেষাংশ আনেন: তিনি পবিত্র, আর তারা যা বলে, তা থেকে তিনি বহু ঊর্ধ্বে (১৭:৪৩)। তিনটি আয়াত একই সুরে কথা বলে।"
+          },
+          {
+            "en": "Each commentator gives the reason in his own words. At-Tabari: it is not fitting that Allah should have a child or a consort. Al-Muyassar: because it is impossible that We should have a child or a consort. Al-Baghawi: it does not befit Lordship. As-Sa'di: it would be a deficiency and an evil likeness. None of the tafsirs fetched on this verse attaches a hadith of the Prophet ﷺ to it; its explanation rests on the Qur'an's own parallels and on the readings of Ibn 'Abbas and the early commentators named above.",
+            "bn": "কারণটা প্রত্যেক তাফসীরকার নিজের ভাষায় বলেন। তাবারী: আল্লাহর সন্তান বা সঙ্গিনী থাকা শোভন নয়। মুয়াসসার: কারণ আমার সন্তান বা সঙ্গিনী থাকা অসম্ভব। বাগাভী: রবের শানে তা মানায় না। সা'দী: তা হতো ত্রুটি আর মন্দ দৃষ্টান্ত। এ আয়াতের যে তাফসীরগুলো আমরা দেখেছি, তার কোনোটিই নবী ﷺ-এর কোনো হাদীস এর সঙ্গে জুড়ে দেয়নি। এর ব্যাখ্যা দাঁড়িয়ে আছে কুরআনের নিজের সমার্থক আয়াতগুলোর উপর, আর ইবন আব্বাস (রাঃ) ও উপরে নাম আসা প্রথম যুগের তাফসীরকারদের পাঠের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Argument, Not a Curse",
+          "bn": "অভিশাপ নয়, যুক্তি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his comment on a note of wonder. All of this, he says, is Allah coming down to the level of small minds and convincing them by every convincing way; so glory be to the Forbearing, the Merciful, the Wise, who sets things in their proper places. The claim this verse answers is among the gravest a person can make about his Lord, and yet the reply is not a curse. It is an argument, patient enough to suppose the impossible for a moment so that the listener can see for himself where it leads.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন বিস্ময়ের সুরে। তিনি বলেন, এ সবই ছোট বুদ্ধির মানুষের স্তরে নেমে এসে তাদের বোঝানো, যত উপায়ে বোঝানো যায় সব উপায়ে। তাই পবিত্র সেই সহনশীল, দয়াময়, প্রজ্ঞাময় সত্তা, যিনি প্রতিটি জিনিসকে তার যথাস্থানে রাখেন। এ আয়াত যে দাবির জবাব দিচ্ছে, রব সম্পর্কে মানুষ যত কথা বলতে পারে, তার মধ্যে সেটা সবচেয়ে গুরুতরগুলোর একটি। তবু জবাবটা অভিশাপ নয়। জবাবটা যুক্তি, এতটা ধৈর্যশীল যে কিছুক্ষণের জন্য অসম্ভবকেও ধরে নেয়, যাতে শ্রোতা নিজের চোখে দেখতে পায় কথাটা কোথায় গিয়ে ঠেকে।"
+          },
+          {
+            "en": "That gives the reader two tasks. The first is inward: to keep the picture of Allah in the believer's own heart free of creaturely measures, of need, of company, of heirs, and to say of Him only what He has said of Himself. The surah soon puts the same plea in words, glory be to Allah, Lord of the Throne, above what they describe (21:22). The second is outward: when we answer a mistaken belief, to answer as this verse does, with reasons and without contempt, and to trust that truth, hurled at falsehood, does its own breaking (21:18).",
+            "bn": "পাঠকের জন্য তাই দুটি কাজ থাকে। প্রথমটি ভেতরের। নিজের অন্তরে আল্লাহর যে ছবি, তাকে সৃষ্টির সব মাপ থেকে মুক্ত রাখা: অভাব, সঙ্গ, উত্তরাধিকারী, কোনোটাই তাঁর নয়। আর তাঁর সম্পর্কে কেবল সে কথাই বলা, যা তিনি নিজে নিজের সম্পর্কে বলেছেন। সূরাটি একটু পরেই কথাটা শব্দে বেঁধে দেয়: আরশের রব আল্লাহ পবিত্র, তারা যা বর্ণনা করে তা থেকে (২১:২২)। দ্বিতীয়টি বাইরের। কোনো ভুল বিশ্বাসের জবাব দিতে গেলে এ আয়াতের মতোই জবাব দেওয়া, যুক্তি দিয়ে, তুচ্ছতাচ্ছিল্য ছাড়া। আর ভরসা রাখা যে সত্যকে মিথ্যার উপর ছুড়ে দিলে, ভাঙার কাজটা সত্য নিজেই করে (২১:১৮)।"
+          }
+        ]
+      }
+    ]
+  },
   "21:19": {
     "sections": [
       {

@@ -48453,6 +48453,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold nothing beside Allah that you could not defend with proof, and do not mistake turning away from the truth for never having been shown it.",
     "lessonBn": "আল্লাহর পাশে এমন কিছু দাঁড় করাবেন না, যার পক্ষে প্রমাণ দেখাতে পারবেন না। আর সত্য থেকে মুখ ফিরিয়ে রাখাকে সত্য না দেখার অজুহাত বানাবেন না।"
+  },
+  "21:17": {
+    "reflectionEn": "The verse before it said the heavens and the earth were not made in play. This one goes a step further and supposes the impossible: had We wanted to take a lahw, a pastime, or as many early readers took it, a wife or a child, We would have taken it from what is with Us, not from you. The supposition is raised only to be dismissed; We were never going to do it. Allah does not simply forbid a false belief here. He reasons it through, meeting the listener on his own ground. So I ask how I think and speak of Him. Do the pictures in my head shrink Him to the measure of creatures, or do I leave Him above all I can imagine?",
+    "reflectionBn": "আগের আয়াত বলেছে, আসমান-যমীন খেলাচ্ছলে বানানো হয়নি। এ আয়াত আরেক ধাপ এগিয়ে অসম্ভবকে একবার ধরে নেয়: আমি যদি লাহও নিতে চাইতাম, মানে খেলার বস্তু, কিংবা প্রথম যুগের অনেক ব্যাখ্যাকারের মতে স্ত্রী বা সন্তান, তবে তা নিতাম আমার নিজের কাছ থেকে, তোমাদের কাছ থেকে নয়। কথাটা ধরে নেওয়া হয়েছে কেবল নাকচ করার জন্যই। এমন কাজ আমি কখনো করার নই। আল্লাহ এখানে ভুল বিশ্বাসকে শুধু নিষেধ করেই থামেন না, যুক্তি দিয়ে খুলে দেখান। শ্রোতা যেখানে দাঁড়িয়ে, সেখানে গিয়েই তাকে বোঝান। তাই নিজেকে জিজ্ঞেস করি, তাঁকে নিয়ে আমি কীভাবে ভাবি, কীভাবে কথা বলি? আমার মনের ছবিগুলো কি তাঁকে সৃষ্টির মাপে ছোট করে আনে, নাকি আমার সব কল্পনার ঊর্ধ্বে তাঁকে রেখে দিই?",
+    "pointsEn": [
+      "When I picture Allah, do I quietly lend Him the needs and wants of a creature, or let Him be as He describes Himself?",
+      "Have I repeated something about Allah that I never checked against what He says of Himself in the Qur'an?",
+      "When someone holds a belief I think false, do I reason with them patiently, or do I only condemn?",
+      "He needs no companion and no child. Does knowing that He needs nothing, not even my worship, deepen my worship or weaken it?",
+      "Which of my words about Allah, spoken in anger, in jest or in grief, would I want to take back if I weighed them first?"
+    ],
+    "pointsBn": [
+      "আল্লাহকে কল্পনা করতে গিয়ে আমি কি চুপিসারে তাঁর উপর সৃষ্টির অভাব আর চাওয়া চাপিয়ে দিই, নাকি তিনি নিজেকে যেভাবে বর্ণনা করেছেন, সেভাবেই থাকতে দিই?",
+      "আল্লাহ সম্পর্কে এমন কোনো কথা কি আমি ছড়িয়েছি, যা কুরআনে তাঁর নিজের কথার সঙ্গে কখনো মিলিয়ে দেখিনি?",
+      "কেউ এমন বিশ্বাস রাখলে যা আমার মতে ভুল, আমি কি ধৈর্য ধরে যুক্তি দিয়ে বোঝাই, নাকি শুধু নিন্দাই করি?",
+      "তাঁর সঙ্গী লাগে না, সন্তান লাগে না। তিনি যে কোনো কিছুরই মুখাপেক্ষী নন, আমার ইবাদতেরও নন, এ কথা জানা আমার ইবাদতকে গভীর করে, নাকি ঢিলে করে দেয়?",
+      "রাগে, ঠাট্টায় বা শোকে আল্লাহকে নিয়ে বলা আমার কোন কথাগুলো আগে ওজন করে দেখলে ফিরিয়ে নিতে চাইতাম?"
+    ],
+    "lessonEn": "Allah is far above taking a wife, a child or anything for amusement; keep your thoughts and words about Him free of every creaturely measure.",
+    "lessonBn": "স্ত্রী, সন্তান বা খেলার কোনো বস্তু গ্রহণ করা থেকে আল্লাহ বহু ঊর্ধ্বে। তাঁকে নিয়ে আপনার ভাবনা ও কথাকে সৃষ্টির সব মাপ থেকে মুক্ত রাখুন।"
   }
 };
 
