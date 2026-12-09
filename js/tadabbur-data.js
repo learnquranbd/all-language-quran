@@ -45337,6 +45337,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A delay is not a disproof. Use the time you are given to turn back, before what you took lightly arrives and cannot be turned away.",
     "lessonBn": "বিলম্ব মানে মিথ্যা প্রমাণ হওয়া নয়। যে সময় দেওয়া হয়েছে তা কাজে লাগিয়ে ফিরে আসুন, যাকে হালকা ভেবেছিলেন তা এসে পড়ার আগেই, কারণ তখন তা আর ফেরানো যাবে না।"
+  },
+  "11:17": {
+    "reflectionEn": "The verse opens with a question and never finishes it. Is the one who stands on clear proof from his Lord... and there it stops, because the other half has just been described: the one who wants only this world and its glitter. The listener is left to complete the comparison. Then the proofs gather: a witness that follows, and before it the Book of Musa, a guide and a mercy. The verse closes by saying that most people do not believe, and says it so that the few who do are not shaken by the count. Faith here is not a leap in the dark. It is standing on something. What am I standing on? Have I looked at the proofs myself, or only borrowed other people's certainty?",
+    "reflectionBn": "আয়াতটি শুরু হয় একটি প্রশ্ন দিয়ে, কিন্তু প্রশ্নটা শেষ করে না। যে ব্যক্তি তার রবের পক্ষ থেকে স্পষ্ট প্রমাণের উপর দাঁড়িয়ে আছে, সে কি... এখানেই থেমে যায়। বাকি অর্ধেক তো একটু আগেই বলা হয়ে গেছে: যে কেবল দুনিয়ার জীবন আর তার চাকচিক্য চায়। তুলনাটা শেষ করার ভার শ্রোতার উপর। তারপর একে একে প্রমাণ জমা হয়। পেছনে আসে এক সাক্ষী, আর তার আগে মূসা (আঃ)-এর কিতাব, পথপ্রদর্শক ও রহমত হয়ে। শেষে আয়াত জানিয়ে দেয়, অধিকাংশ মানুষ ঈমান আনে না। কথাটা আগেই বলা হলো, যাতে যে অল্প কজন ঈমান আনে, তারা সংখ্যা দেখে টলে না যায়। এখানে ঈমান অন্ধকারে লাফ দেওয়া নয়। ঈমান মানে কোনো কিছুর উপর দাঁড়ানো। আমি কিসের উপর দাঁড়িয়ে আছি? প্রমাণগুলো কি আমি নিজে দেখেছি, নাকি অন্যদের বিশ্বাস ধার করে চলছি?",
+    "pointsEn": [
+      "If someone asked me what my faith actually stands on, could I name it, or would I only point at the people around me?",
+      "The verse leaves its comparison for the listener to finish. Which side of it do my choices from the past week fill in?",
+      "When I notice that most people around me do not believe, or do not care, does it shake me, or do I remember that the verse said so in advance?",
+      "The earlier Book came as a guide and a mercy. Do I receive guidance as a mercy, or carry it as a weight?",
+      "When a doubt comes, do I take it to the proofs and to people of knowledge, or leave it sitting unexamined in a corner?"
+    ],
+    "pointsBn": [
+      "কেউ যদি জিজ্ঞেস করে, আমার ঈমান আসলে কিসের উপর দাঁড়িয়ে, আমি কি সেটা বলতে পারব? নাকি শুধু আশপাশের মানুষদের দিকে আঙুল তুলব?",
+      "আয়াতটি তুলনার বাকি অংশ শ্রোতার হাতে ছেড়ে দেয়। গত এক সপ্তাহে আমার বেছে নেওয়া কাজগুলো সেই তুলনার কোন পাশটা পূরণ করে?",
+      "চারপাশের বেশির ভাগ মানুষ ঈমান আনে না, কিংবা মাথাই ঘামায় না। এটা দেখে আমি কি টলে যাই, নাকি মনে রাখি যে আয়াত আগেই এ কথা বলে রেখেছে?",
+      "আগের কিতাব এসেছিল পথপ্রদর্শক ও রহমত হয়ে। হিদায়াতকে আমি কি রহমত হিসেবে গ্রহণ করি, নাকি বোঝা মনে করে বয়ে বেড়াই?",
+      "মনে সন্দেহ জাগলে আমি কি তা নিয়ে প্রমাণের কাছে যাই, আলেমদের কাছে যাই? নাকি যাচাই না করে মনের কোণে পড়ে থাকতে দিই?"
+    ],
+    "lessonEn": "Know what your faith stands on, and let the proofs, not the number of believers around you, settle your heart.",
+    "lessonBn": "আপনার ঈমান কিসের উপর দাঁড়িয়ে আছে তা জেনে নিন। আশপাশে কজন ঈমান আনল সেই সংখ্যা নয়, প্রমাণই যেন আপনার মনকে স্থির রাখে।"
   }
 };
 

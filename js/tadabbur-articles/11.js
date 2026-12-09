@@ -1391,6 +1391,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Comparison Left Unfinished",
+          "bn": "অসমাপ্ত রেখে দেওয়া তুলনা"
+        },
+        "p": [
+          {
+            "en": "A-fa-man kana 'ala bayyinatin min rabbihi: is the man who is upon clear evidence from his Lord...? The sentence never says what he is being compared with. At-Tabari explains that the second half is left out because what was said already points to it, and he supplies it: like someone who wavers in misguidance, finds no right course, cannot tell truth from falsehood and seeks with his deeds only the life of this world and its adornment. His evidence is placement, since the question follows straight on from 11:15 and 11:16.",
+            "bn": "আফা মান কানা আলা বাইয়্যিনাতিন মির রব্বিহি: যে ব্যক্তি তার রবের পক্ষ থেকে স্পষ্ট প্রমাণের উপর আছে, সে কি...? কার সঙ্গে তুলনা, বাক্যটি তা বলে না। তাবারী বলেন, যা বলা হয়েছে তা-ই বাকি অংশের দিকে ইশারা করে, তাই সেটুকু উহ্য রাখা হয়েছে। তিনি নিজে অংশটা পূরণ করে দেন: সে কি তার মতো, যে গোমরাহিতে দোদুল্যমান, সঠিক পথ পায় না, হক আর বাতিল চেনে না, আর আমল দিয়ে শুধু দুনিয়ার জীবন ও তার সাজসজ্জা চায়? তাঁর দলিল আয়াতের অবস্থান। প্রশ্নটা আসে ঠিক ১১:১৫ ও ১১:১৬ আয়াতের পরেই।"
+          },
+          {
+            "en": "Al-Baghawi offers two ways to fill the gap: like someone who wants the life of this world and its adornment, or like someone in misguidance and ignorance. Al-Muyassar takes the first: like a person whose whole concern is the passing life and its finery. As-Sa'di sets the man on whom the proofs of faith have converged against a person in darkness who never comes out, and answers the question himself: they are not equal before Allah, nor before His servants. At-Tabari names 39:9 as a parallel, where the question about a man devoutly standing by night is likewise left without its other half.",
+            "bn": "বাগাভী ফাঁকটা পূরণের দুটি পথ দেখান। এক, সে কি তার মতো, যে দুনিয়ার জীবন ও তার সাজসজ্জা চায়? দুই, সে কি তার মতো, যে গোমরাহি আর অজ্ঞতায় ডুবে আছে? মুয়াসসার প্রথমটা নেয়: যার সব চিন্তা এই ক্ষণস্থায়ী জীবন আর তার জৌলুস নিয়ে। সা'দী এক পাশে রাখেন সেই মানুষকে, যার কাছে ঈমানের প্রমাণগুলো একের পর এক এসে জমেছে। অন্য পাশে সেই লোক, যে অন্ধকারে পড়ে আছে, বেরোয় না। প্রশ্নের জবাব তিনি নিজেই দেন: আল্লাহর কাছেও এরা সমান নয়, তাঁর বান্দাদের কাছেও নয়। তাবারী এর সমতুল্য হিসেবে ৩৯:৯ আয়াতের কথা বলেন। সেখানেও রাতভর ইবাদতে দাঁড়িয়ে থাকা মানুষটিকে নিয়ে প্রশ্ন ওঠে, আর তুলনার অন্য অর্ধেক উহ্য থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stands on the Proof",
+          "bn": "প্রমাণের উপর কে দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the phrase as one whose religion has been made clear to him, so that he sees it clearly. Then he records who that is. For many it is Muhammad ﷺ: Qatada, Mujahid, 'Ikrima, Ibrahim, Sufyan and ad-Dahhak, and Ibn 'Abbas in one of his chains. Al-Baghawi says the same without hesitation. Al-Qurtubi keeps one more turn of this reading: the words may look back to the chest of 11:12, asking whether one who holds such proof and such a witness should find the conveying heavy.",
+            "bn": "তাবারী বাক্যাংশটির ব্যাখ্যা দেন এভাবে: যার সামনে তার দ্বীন স্পষ্ট করে দেওয়া হয়েছে, ফলে সে তা পরিষ্কার দেখতে পায়। তারপর তিনি জানান, এই মানুষটি কে। অনেকের মতে তিনি মুহাম্মাদ ﷺ। এ কথা বলেছেন কাতাদা, মুজাহিদ, ইকরিমা, ইবরাহীম, সুফইয়ান ও দাহহাক, আর ইবন আব্বাস (রাঃ)-এর একটি সূত্রেও তা-ই আছে। বাগাভীও কোনো দ্বিধা ছাড়াই একই কথা বলেন। কুরতুবী এ ব্যাখ্যার আরেকটি দিক রেখে দেন। হতে পারে কথাটা ১১:১২ আয়াতের সংকুচিত বুকের দিকে ফিরে তাকাচ্ছে। যার হাতে এমন প্রমাণ আর এমন সাক্ষী, পৌঁছে দেওয়ার কাজ কি তার কাছে ভারী লাগার কথা?"
+          },
+          {
+            "en": "Al-Qurtubi opens with a different subject: the one on clear evidence is whoever follows the Prophet ﷺ, a view he reports from 'Ali ibn al-Husayn and al-Hasan al-Basri, and he gives Ibn Zayd the same position. At-Tabari's own chain from Ibn Zayd says otherwise: the Messenger ﷺ was on clear evidence from his Lord, and the Qur'an follows him as a witness from Allah that he is His Messenger. The two books relate Ibn Zayd differently.",
+            "bn": "কুরতুবী শুরু করেন অন্য এক ব্যাখ্যা দিয়ে। তাঁর বর্ণনায়, স্পষ্ট প্রমাণের উপর আছে সেই ব্যক্তি, যে নবী ﷺ-এর অনুসরণ করে। মতটি তিনি আনেন আলী ইবনুল হুসাইন ও হাসান বসরী থেকে, আর ইবন যায়দের নামেও একই কথা বলেন। কিন্তু তাবারীর নিজের সনদে ইবন যায়দের কথা ভিন্ন। সেখানে তিনি বলছেন, রাসূল ﷺ নিজেই তাঁর রবের পক্ষ থেকে স্পষ্ট প্রমাণের উপর ছিলেন, আর কুরআন আল্লাহর পক্ষ থেকে সাক্ষী হয়ে তাঁর পেছনে আসে, এই সাক্ষ্য দিতে যে তিনি আল্লাহর রাসূল। দুই কিতাবে ইবন যায়দের মত দুইভাবে এসেছে।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse as describing believers who stay on the fitra on which Allah created His servants, acknowledging that there is no god but He, and he cites 30:30. He supports it with a hadith from the two Sahihs, which al-Bukhari records from Abu Hurayra: \"Every child is born with a true faith of Islam (i.e. to worship none but Allah Alone) and his parents convert him to Judaism or Christianity or Magianism, as an animal delivers a perfect baby animal. Do you find it mutilated?\" (Bukhari 1385). As-Sa'di reads the verse as the Messenger ﷺ and his heirs who carry his religion and its proofs.",
+            "bn": "ইবন কাসীর পরিসরটা আরও বড় করেন। তাঁর মতে আয়াতটি সেই মুমিনদের কথা বলে, যারা আল্লাহর দেওয়া ফিতরাতের উপর টিকে আছে। এই ফিতরাতেই তিনি বান্দাদের সৃষ্টি করেছেন: তিনি ছাড়া কোনো ইলাহ নেই, এই স্বীকৃতি। এর পক্ষে তিনি ৩০:৩০ আয়াত আনেন, সঙ্গে দুই সহীহ গ্রন্থ বুখারী ও মুসলিমের একটি হাদীস। বুখারী তা আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন: \"প্রত্যেক শিশু ফিতরাতের উপর জন্ম নেয়। তারপর তার বাবা-মা তাকে ইহুদি, খ্রিস্টান বা অগ্নিপূজক বানায়, ঠিক যেমন একটি পশু আরেকটি পশুর জন্ম দেয়। তার মধ্যে কি তুমি কোনো কান-কাটা দেখতে পাও?\" (আমাদের অনুবাদ) (বুখারী ১৩৮৫)। সা'দী আয়াতটি পড়েন রাসূল ﷺ ও তাঁর উত্তরসূরিদের কথা হিসেবে, যারা তাঁর দ্বীন আর তার দলিলপ্রমাণ বহন করে চলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Names for One Witness",
+          "bn": "এক সাক্ষীর সাত পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Wa-yatluhu shahidun minhu: and a witness from Him follows it, or recites it, since yatlu carries both senses. Most say Jibril: Ibn 'Abbas through 'Ikrima, Mujahid, Ibrahim an-Nakha'i, Abu l-'Aliya, ad-Dahhak and Abu Salih in at-Tabari, with 'Alqama added and most commentators credited by al-Baghawi. Ad-Dahhak explains: Jibril, a witness from Allah, reciting to Muhammad what he was sent with. Mujahid in one chain adds that Jibril recited the Torah, the Injil and the Qur'an.",
+            "bn": "ওয়া ইয়াতলূহু শাহিদুম মিনহু: আর তাঁর পক্ষ থেকে এক সাক্ষী তার পেছনে আসে, কিংবা তা পাঠ করে শোনায়। ইয়াতলূ শব্দে দুটো অর্থই আছে। বেশির ভাগের মতে জিবরীল (আঃ)। তাবারীতে এ মত এসেছে ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে, এবং মুজাহিদ, ইবরাহীম নাখঈ, আবুল আলিয়া, দাহহাক ও আবু সালিহ থেকে। বাগাভী এ তালিকায় আলকামাকে যোগ করেন এবং বলেন, অধিকাংশ মুফাসসিরের মত এটাই। দাহহাকের ব্যাখ্যা: জিবরীল আল্লাহর পক্ষের সাক্ষী, যিনি মুহাম্মাদ ﷺ-কে পড়ে শোনাতেন, যা নিয়ে তিনি প্রেরিত। মুজাহিদের একটি বর্ণনায় আছে, জিবরীল তাওরাত, ইনজীল ও কুরআন পাঠ করেছেন।"
+          },
+          {
+            "en": "Others said the Prophet's tongue: al-Hasan al-Basri and Qatada. At-Tabari carries an exchange from Muhammad ibn al-Hanafiyya: he asked his father whether he was the reciter meant in these words, and was told, no by Allah, my son; I wish I were, but it is his tongue. A third view makes the witness Muhammad ﷺ himself, reported through Sulayman al-'Allaf from al-Hasan ibn 'Ali. A fourth, from Mujahid through several chains, is a guarding angel: with him is a keeper from Allah, an angel. Ibn 'Abbas's chain records it too as something said.",
+            "bn": "অন্যদের মতে সাক্ষী হলো নবী ﷺ-এর জিহ্বা। এ কথা হাসান বসরী ও কাতাদার। তাবারী মুহাম্মাদ ইবনুল হানাফিয়্যা থেকে একটি কথোপকথন এনেছেন। তিনি তাঁর পিতাকে জিজ্ঞেস করেছিলেন, এ আয়াতে যে পাঠকারীর কথা, সে কি আপনি? জবাব এল: না, আল্লাহর কসম, বেটা। আমি চাই, যদি তা-ই হতাম! কিন্তু সে তো তাঁর জিহ্বা। তৃতীয় এক মতে সাক্ষী স্বয়ং মুহাম্মাদ ﷺ। এটা এসেছে সুলাইমান আল-আল্লাফের সূত্রে হাসান ইবন আলী (রাঃ) থেকে। চতুর্থ মতটি মুজাহিদের, কয়েকটি সূত্রে: সাক্ষী এক পাহারাদার ফেরেশতা, আল্লাহর পক্ষ থেকে তাঁর সঙ্গে থাকা এক রক্ষক। ইবন আব্বাস (রাঃ)-এর সূত্রেও কথাটা 'বলা হয়' হিসেবে এসেছে।"
+          },
+          {
+            "en": "The remaining views reach beyond persons. Al-Husayn ibn al-Fadl, in al-Qurtubi and al-Baghawi, makes the witness the Qur'an itself: its composition, its eloquence, its inimitability. Ma'arif al-Qur'an follows the author of Bayan al-Qur'an in a similar reading, a miracle present within the Qur'an as its own witness. Al-Farra', as al-Qurtubi reports, relays from some that it is the Injil, which follows the Qur'an in confirming it though it came earlier. As-Sa'di takes it as the witness of sound fitra and sound reason, which sees the goodness of what Allah revealed and so adds faith to faith.",
+            "bn": "বাকি মতগুলো কোনো ব্যক্তিতে থামে না। কুরতুবী ও বাগাভীর বর্ণনায় হুসাইন ইবনুল ফাদল বলেন, সাক্ষী কুরআন নিজেই: তার গাঁথুনি, তার বাগ্মিতা, তার অনন্যতা, যার মতো কিছু আনা যায় না। মাআরিফুল কুরআন বায়ানুল কুরআনের লেখককে অনুসরণ করে প্রায় একই কথা বলে: কুরআনের ভেতরে থাকা মু'জিযাই তার নিজের সাক্ষী। কুরতুবী জানান, ফাররা কিছু লোকের মত উদ্ধৃত করেছেন যে সাক্ষী হলো ইনজীল। আগে এলেও সত্যায়নের বেলায় তা কুরআনের অনুগামী। সা'দীর মতে সাক্ষী হলো সুস্থ ফিতরাত আর সুস্থ বিবেক। আল্লাহ যা নাযিল করেছেন, তার সৌন্দর্য সে দেখতে পায়, ফলে ঈমানের উপর ঈমান বাড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why at-Tabari Chose Jibril",
+          "bn": "তাবারী কেন জিবরীলকে বেছে নেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states his own preference: the most correct of these views is that the witness is Jibril, and his proof is the next clause, and before it the Book of Musa. The Prophet ﷺ did not recite the Book of Musa before the Qur'an, and of all those the commentators named, none is known to have recited it or brought it before the Qur'an except Jibril. Ibrahim's gloss runs the same way: before it, he brought the Book to Musa. Ibn Kathir instead holds the Jibril and Muhammad readings close in meaning, since Jibril conveyed to Muhammad and Muhammad to the Umma.",
+            "bn": "তাবারী নিজের পছন্দ জানিয়ে দেন: এসব মতের মধ্যে সবচেয়ে সঠিক হলো, সাক্ষী জিবরীল (আঃ)। তাঁর দলিল পরের বাক্যাংশ: আর এর আগে মূসা (আঃ)-এর কিতাব। নবী ﷺ কুরআনের আগে মূসার কিতাব পাঠ করেননি। মুফাসসিররা যাদের নাম বলেছেন, তাদের মধ্যে জিবরীল ছাড়া আর কেউ কুরআনের আগে তা পাঠ করেছেন বা নিয়ে এসেছেন বলে জানা যায় না। ইবরাহীমের ব্যাখ্যাও একই দিকে যায়: এর আগে তিনিই মূসার কাছে কিতাব নিয়ে এসেছিলেন। ইবন কাসীর অবশ্য জিবরীল আর মুহাম্মাদ ﷺ, এই দুই মতকে অর্থে কাছাকাছি ধরেন। কারণ জিবরীল বার্তা পৌঁছেছেন মুহাম্মাদ ﷺ-এর কাছে, আর মুহাম্মাদ ﷺ পৌঁছেছেন উম্মাহর কাছে।"
+          },
+          {
+            "en": "At-Tabari then meets an objection: on his reading, should kitab not be accusative, the object of the same verb? The readers of the cities, he replies, agreed on the nominative, and no one may depart from them, though an accusative reading, had it come down, would be sound in wording and meaning. Al-Qurtubi reports that Abu Hatim relates the accusative from some readers, and al-Mahdawi relates it from al-Kalbi. Some also named 'Ali ibn Abi Talib as the witness. Ibn Kathir calls that weak, saying no established authority holds it.",
+            "bn": "এরপর তাবারী একটি আপত্তির জবাব দেন। তাঁর ব্যাখ্যা মানলে কিতাব শব্দটি কি একই ক্রিয়ার কর্ম হয়ে নসব অবস্থায় পড়ার কথা নয়? তিনি বলেন, বিভিন্ন শহরের কারীরা একমত হয়ে রফ' অবস্থায় পড়েছেন, তাই তা থেকে সরে যাওয়ার সুযোগ কারও নেই। তবে নসবের কিরাআত যদি বর্ণিত হতো, শব্দে ও অর্থে তা-ও শুদ্ধ হতো। কুরতুবী জানান, আবু হাতিম কিছু কারী থেকে নসবের পাঠ বর্ণনা করেছেন, আর মাহদাভী তা বর্ণনা করেছেন কালবী থেকে। কেউ কেউ সাক্ষী হিসেবে আলী ইবন আবী তালিব (রাঃ)-এর নামও বলেছেন। ইবন কাসীর এ মতকে দুর্বল বলেন। তাঁর ভাষায়, এর পক্ষে কোনো প্রতিষ্ঠিত বক্তা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Guide Sent Earlier",
+          "bn": "আগে পাঠানো পথপ্রদর্শক"
+        },
+        "p": [
+          {
+            "en": "Wa-min qablihi kitabu Musa imaman wa-rahmatan: and before it the Book of Musa, a guide and a mercy. Al-Baghawi gives two senses of before it: before Muhammad ﷺ came, or before the Qur'an came down. Ibn Kathir says the Torah was sent to that community as an imam to follow and a mercy upon them, so that whoever believed in it truly was led by it to the Qur'an. As-Sa'di counts it as a third witness, confirming the Qur'an and agreeing with the truth it brought. Al-Qurtubi relays az-Zajjaj: the Prophet ﷺ is described in the Book of Musa.",
+            "bn": "ওয়া মিন কাবলিহী কিতাবু মূসা ইমামান ওয়া রাহমাহ: আর এর আগে মূসা (আঃ)-এর কিতাব, পথপ্রদর্শক ও রহমত হয়ে। 'এর আগে' কথাটির দুটি অর্থ বাগাভী দেন: মুহাম্মাদ ﷺ-এর আগমনের আগে, অথবা কুরআন নাযিলের আগে। ইবন কাসীর বলেন, তাওরাত সেই জাতির কাছে এসেছিল অনুসরণীয় ইমাম হয়ে, আর তাদের উপর আল্লাহর রহমত হয়ে। তাই যে তাতে সত্যিকারের ঈমান এনেছে, সেই ঈমানই তাকে কুরআনের দিকে নিয়ে গেছে। সা'দী একে ধরেন তৃতীয় সাক্ষী হিসেবে, যা কুরআনের সত্যতার সাক্ষ্য দেয় আর তার আনা হকের সঙ্গে মিলে যায়। কুরতুবী যাজ্জাজের কথা আনেন: মূসার কিতাবে নবী ﷺ-এর বর্ণনা আছে।"
+          },
+          {
+            "en": "Then ula'ika yu'minuna bihi: those believe in it. At-Tabari keeps it broad: these affirm it, even if the idolaters who claim he invented it reject it. Al-Baghawi names the Companions of Muhammad ﷺ, and gives as a second view those of the People of the Book who accepted Islam. Al-Qurtubi relays al-Qushayri, for whom the words point to the Children of Israel, who believed in the Torah's glad tidings of the Prophet, while it was the later ones who rejected him. Al-Qurtubi adds that bihi, in it, may refer to the Qur'an or to the Prophet ﷺ.",
+            "bn": "তারপর উলাইকা ইউ'মিনূনা বিহী: তারাই এতে ঈমান রাখে। তাবারী কথাটা বিস্তৃত রাখেন: যে মুশরিকরা বলে তিনি এটা বানিয়েছেন, তারা অস্বীকার করলেও এরা একে সত্য বলে মানে। বাগাভীর মতে এরা মুহাম্মাদ ﷺ-এর সাহাবীরা। দ্বিতীয় মত হিসেবে তিনি বলেন, আহলে কিতাবের যারা ইসলাম গ্রহণ করেছে। কুরতুবী কুশাইরীর মত আনেন। তাঁর মতে ইশারা বনী ইসরাঈলের দিকে, যারা তাওরাতে নবী ﷺ সম্পর্কে দেওয়া সুসংবাদে বিশ্বাস করত। অস্বীকার করেছে তাদের পরের প্রজন্ম। কুরতুবী আরও বলেন, বিহী শব্দের সর্বনাম কুরআনকেও বোঝাতে পারে, নবী ﷺ-কেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Party the Message Reaches",
+          "bn": "বার্তা যেখানে পৌঁছায়, সব দল"
+        },
+        "p": [
+          {
+            "en": "Wa-man yakfur bihi mina l-ahzab fa-n-naru maw'iduh: whoever of the factions disbelieves in it, the Fire is his appointed place. Who are al-ahzab? Sa'id ibn Jubayr and Qatada say the followers of all the religions, and al-Qurtubi gives the reason for the name: they form parties. Al-Qurtubi also records a narrower view, with no name attached: Quraysh and their allies. Al-Muyassar speaks of those who banded together against the Messenger ﷺ. Ibn Kathir reads it as everyone on earth whom the Qur'an reaches, citing 6:19 and 7:158.",
+            "bn": "ওয়া মাই ইয়াকফুর বিহী মিনাল আহযাবি ফান নারু মাও'ইদুহ: দলগুলোর মধ্যে যে এটা অস্বীকার করবে, জাহান্নামই তার প্রতিশ্রুত ঠিকানা। আহযাব কারা? সাঈদ ইবন জুবাইর ও কাতাদা বলেন, সব ধর্মের অনুসারীরা। কুরতুবী নামের কারণ বলেন: এরা দল বাঁধে। কুরতুবী আরও একটি সংকীর্ণ মত আনেন, কারও নাম ছাড়া: কুরাইশ আর তাদের মিত্ররা। মুয়াসসার বলে, যারা রাসূল ﷺ-এর বিরুদ্ধে জোট বেঁধেছিল। ইবন কাসীরের পাঠে এর মধ্যে পড়ে দুনিয়ার এমন প্রত্যেক মানুষ, যার কাছে কুরআন পৌঁছেছে। এর পক্ষে তিনি ৬:১৯ ও ৭:১৫৮ আয়াত আনেন।"
+          },
+          {
+            "en": "At-Tabari carries Sa'id ibn Jubayr's account. Whenever a hadith reached him from the Messenger ﷺ as it truly was, Sa'id said, he found its confirmation in the Book of Allah. Then he heard the saying about the Jew and the Christian who hear of the Prophet ﷺ and do not believe, and kept asking where its confirmation was, until he reached this verse and said: al-ahzab are the religions, all of them. Sa'id gives the saying without a chain to the Prophet ﷺ; its confirmed wording follows.",
+            "bn": "তাবারী সাঈদ ইবন জুবাইরের একটি বিবরণ এনেছেন। সাঈদ বলতেন, রাসূল ﷺ থেকে কোনো হাদীস যথাযথভাবে তাঁর কাছে পৌঁছলে আল্লাহর কিতাবে তিনি তার সমর্থন খুঁজে পেতেন। তারপর তিনি সেই বাণীটি শুনলেন, যেখানে ইহুদি ও খ্রিস্টানের কথা আছে, যারা নবী ﷺ-এর কথা শুনেও ঈমান আনে না। তিনি খুঁজতে থাকলেন, কিতাবে এর সমর্থন কোথায়। শেষে এ আয়াতে এসে বললেন: আহযাব মানে সব ধর্ম, প্রত্যেকটি। সাঈদ বাণীটি এনেছেন নবী ﷺ পর্যন্ত কোনো সনদ ছাড়া। এর নিশ্চিত শব্দরূপ নিচে দেওয়া হলো।"
+          },
+          {
+            "en": "Muslim records it from Abu Hurayra: \"By Him in Whose hand is the life of Muhammad, he who amongst the community of Jews or Christians hears about me, but does not affirm his belief in that with which I have been sent and dies in this state (of disbelief), he shall be but one of the denizens of Hell-Fire.\" (Muslim 153). Al-Baghawi gives it with his own chain through Hammam ibn Munabbih, and al-Qurtubi and Ma'arif al-Qur'an cite it from Muslim. Ibn Kathir also gives a version through Abu Musa al-Ash'ari, mentioned here only.",
+            "bn": "মুসলিম হাদীসটি বর্ণনা করেছেন আবু হুরায়রা (রাঃ) থেকে: \"সেই সত্তার কসম, যাঁর হাতে মুহাম্মাদের প্রাণ! এই উম্মাহর কেউ, ইহুদি হোক বা খ্রিস্টান, আমার কথা শোনে, তারপর আমি যা নিয়ে প্রেরিত তাতে ঈমান না এনেই মারা যায়, সে অবশ্যই জাহান্নামের অধিবাসীদের একজন হবে।\" (আমাদের অনুবাদ) (মুসলিম ১৫৩)। বাগাভী হাদীসটি এনেছেন নিজের সনদে, হাম্মাম ইবন মুনাব্বিহের সূত্রে। কুরতুবী ও মাআরিফুল কুরআন তা উদ্ধৃত করেছেন মুসলিম থেকে। ইবন কাসীর আবু মূসা আশআরী (রাঃ)-এর সূত্রে আরেকটি রূপও এনেছেন। এখানে সেটির কেবল উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken to Him, Meant for Everyone",
+          "bn": "কথা তাঁকে, লক্ষ্য সবার দিকে"
+        },
+        "p": [
+          {
+            "en": "Fa-la taku fi miryatin minhu: so be not in doubt about it. At-Tabari reads the doubt as touching two things: that the Fire is the appointed place of whoever rejects the Qur'an, and that the Qur'an is from Allah. He asks himself whether the Prophet ﷺ was ever in doubt, and answers that this is like 10:94, which he had explained there. Al-Qurtubi says the address is to the Prophet ﷺ while the intent is everyone under obligation, and al-Muyassar calls it a general direction to the Umma. Al-Kalbi, in al-Qurtubi: have no doubt that the disbeliever is in the Fire.",
+            "bn": "ফালা তাকু ফী মিরইয়াতিম মিনহু: কাজেই এ ব্যাপারে সন্দেহে থেকো না। তাবারীর মতে সন্দেহের প্রসঙ্গ দুটি। এক, কুরআন যে অস্বীকার করে তার প্রতিশ্রুত ঠিকানা জাহান্নাম। দুই, কুরআন আল্লাহর পক্ষ থেকে এসেছে। স্বাভাবিক প্রশ্নটা তিনি নিজেই তোলেন: নবী ﷺ কি কখনো সন্দেহে ছিলেন? জবাবে বলেন, এটা ১০:৯৪ আয়াতের মতো, যার ব্যাখ্যা তিনি সেখানে দিয়েছেন। কুরতুবী বলেন, সম্বোধন নবী ﷺ-কে, কিন্তু উদ্দেশ্য শরীয়তের দায়িত্বপ্রাপ্ত সবাই। মুয়াসসারও একে বলে উম্মাহর জন্য সাধারণ নির্দেশনা। কুরতুবীতে কালবীর ব্যাখ্যা: কাফির যে জাহান্নামে যাবে, এ নিয়ে সন্দেহ কোরো না।"
+          },
+          {
+            "en": "Innahu l-haqqu min rabbika: it is the truth from your Lord, which Muqatil, in al-Qurtubi, takes as the Qur'an being from Allah. Then the closing line: but most people do not believe. As-Sa'di gives two causes, either ignorance and misguidance, or wrongdoing, stubbornness and transgression. Whoever has a good intention and a sound understanding, he says, must come to believe, because he sees from every side what calls him to faith. Ibn Kathir lines the clause up with 12:103, 6:116 and 34:20, on the same theme.",
+            "bn": "ইন্নাহুল হাক্কু মির রব্বিকা: এটা তোমার রবের পক্ষ থেকে আসা সত্য। কুরতুবীতে মুকাতিলের ব্যাখ্যা, এর মানে কুরআন আল্লাহর পক্ষ থেকে এসেছে। তারপর শেষ বাক্য: কিন্তু অধিকাংশ মানুষ ঈমান আনে না। সা'দী এর দুটি কারণ বলেন। হয় অজ্ঞতা আর গোমরাহি, নয়তো জুলুম, জেদ আর সীমালঙ্ঘন। তাঁর মতে যার নিয়ত ভালো আর বুঝ সোজা, সে ঈমান আনবেই, কারণ সে চারদিক থেকে ঈমানের ডাক দেখতে পায়। ইবন কাসীর এ বাক্যের পাশে রাখেন ১২:১০৩, ৬:১১৬ ও ৩৪:২০ আয়াত, যেগুলো একই বিষয়ের কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict Held by Allah",
+          "bn": "রায় আল্লাহরই হাতে"
+        },
+        "p": [
+          {
+            "en": "The verse states a ruling: whoever the message reaches and who rejects it has the Fire as his appointment in the Hereafter. Ma'arif al-Qur'an uses it, with the hadith above, against the view that other religions suffice for salvation without faith in the Prophet ﷺ. That is the ruling, as the text gives it. It licenses nothing against any Jew, Christian or anyone else alive today: no harm, no contempt, no injustice. Nor may anyone pronounce a named living person to be of the Fire. The outcome belongs to Allah alone.",
+            "bn": "আয়াতটি একটি বিধান জানায়: যার কাছে বার্তা পৌঁছেছে আর সে তা প্রত্যাখ্যান করেছে, আখিরাতে তার প্রতিশ্রুত ঠিকানা জাহান্নাম। মাআরিফুল কুরআন উপরের হাদীসসহ আয়াতটি দিয়ে সেই ধারণার জবাব দেয়, যাতে বলা হয় নবী ﷺ-এর উপর ঈমান ছাড়াই অন্য ধর্ম নাজাতের জন্য যথেষ্ট। বিধানটা এটুকুই, কুরআন যেভাবে বলেছে। আজ বেঁচে থাকা কোনো ইহুদি, খ্রিস্টান বা অন্য কারও বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ক্ষতি করার নয়, অবজ্ঞার নয়, অবিচারের নয়। জীবিত কোনো নির্দিষ্ট মানুষকে জাহান্নামি ঘোষণা করার অধিকারও কারও নেই। পরিণতি একমাত্র আল্লাহর হাতে।"
+          },
+          {
+            "en": "What, then, does the verse ask of its reader? It pictures a believer who is upon something: a proof from his Lord, a witness that follows it, and an earlier Book that walked ahead of it. Faith in this picture is ground to stand on, not a mood. And the verse tells that believer, before he looks around, that most people will not believe, so the count around him was never the measure. He is asked to know what he stands on, to keep it clear of doubt, and to let the many be the many.",
+            "bn": "তাহলে পাঠকের কাছে আয়াতটি কী চায়? এখানে এমন এক মুমিনের ছবি, যে কোনো কিছুর উপর দাঁড়িয়ে আছে। তার রবের পক্ষ থেকে প্রমাণ আছে, সেই প্রমাণের পেছনে আছে সাক্ষী, আর তারও আগে পথ দেখিয়ে গেছে আরেকটি কিতাব। এই ছবিতে ঈমান দাঁড়ানোর মাটি, ক্ষণিকের মেজাজ নয়। চারপাশে তাকানোর আগেই আয়াত তাকে জানিয়ে দেয়, অধিকাংশ মানুষ ঈমান আনবে না। তাই আশপাশের মানুষের সংখ্যা কখনো মাপকাঠি ছিল না। তার কাজ হলো জানা, সে কিসের উপর দাঁড়িয়ে আছে, সেটাকে সন্দেহমুক্ত রাখা, আর বেশির ভাগ যা করে করুক, তা নিয়ে না টলা।"
+          }
+        ]
+      }
+    ]
+  },
   "11:18": {
     "sections": [
       {
