@@ -48293,6 +48293,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A test often arrives in the gap a guide leaves behind. Know your Lord well enough that no confident voice can lead you astray while you wait.",
     "lessonBn": "পথপ্রদর্শক সরে গেলে যে ফাঁক তৈরি হয়, পরীক্ষা প্রায়ই সেখানেই আসে। রবকে এতটা চিনে রাখুন, যাতে অপেক্ষার দিনগুলোতে কোনো আত্মবিশ্বাসী গলা আপনাকে বিপথে নিতে না পারে।"
+  },
+  "20:74": {
+    "reflectionEn": "Pharaoh had just promised the magicians a punishment more severe and more lasting than any other. This verse moves the question somewhere else: what counts is the state in which a person comes to his Lord. Whoever arrives as a criminal has Hell, where he neither dies nor lives. Death would at least be an end, and life would at least hold something to enjoy. Neither is given. The verse names no one I know, and it hands me no verdict on anyone. It asks about my own arrival, which has not happened yet. In what state am I travelling towards that meeting? And what am I still free to change before it comes?",
+    "reflectionBn": "ফেরাউন এইমাত্র যাদুকরদের শাসিয়েছে, তার শাস্তি হবে সবচেয়ে কঠিন আর সবচেয়ে দীর্ঘস্থায়ী। এ আয়াত প্রশ্নটাকে অন্য জায়গায় নিয়ে যায়। আসল কথা হলো, মানুষ কোন অবস্থায় তার রবের কাছে হাজির হয়। যে অপরাধী হয়ে পৌঁছাবে, তার জন্য জাহান্নাম, সেখানে সে মরবেও না, বাঁচবেও না। মৃত্যু হলে অন্তত সব শেষ হতো। বেঁচে থাকলে অন্তত উপভোগের কিছু থাকত। দুটোর কোনোটাই সে পাবে না। আয়াতটি আমার চেনা কারও নাম নেয় না, কারও ব্যাপারে রায় দেওয়ার ভারও আমার হাতে তুলে দেয় না। প্রশ্নটা আমার নিজের হাজিরা নিয়ে, যা এখনো ঘটেনি। সেই সাক্ষাতের দিকে আমি কোন অবস্থায় এগোচ্ছি? আর তা আসার আগে কী কী বদলানোর সুযোগ এখনো আমার হাতে আছে?",
+    "pointsEn": [
+      "If I came to my Lord today, in what state would I arrive, and what would I most want to have settled first?",
+      "Whose threats or promises do I weigh more heavily than the meeting with Allah, and what would change if I reversed the scale?",
+      "When I read about the Fire, do I think of my own arrival, or of people I have already judged in my heart?",
+      "What wrong am I still continuing in, telling myself there is time, when the verse measures a person by how he arrives?",
+      "What one step back towards Allah can I take this week, while the meeting is still ahead of me?"
+    ],
+    "pointsBn": [
+      "আজই যদি রবের কাছে হাজির হতাম, কোন অবস্থায় পৌঁছাতাম? তার আগে কোন বিষয়টা মিটিয়ে নিতে সবচেয়ে বেশি চাইতাম?",
+      "আল্লাহর সঙ্গে সাক্ষাতের চেয়ে কার হুমকি বা কার প্রতিশ্রুতিকে আমি বেশি ভারী মনে করি? পাল্লাটা উল্টে দিলে কী বদলাত?",
+      "জাহান্নামের কথা পড়লে আমার মনে কি নিজের হাজিরার কথা আসে, নাকি সেইসব মানুষের কথা, যাদের বিচার মনে মনে আগেই সেরে ফেলেছি?",
+      "কোন অন্যায় এখনো চালিয়ে যাচ্ছি আর নিজেকে বোঝাচ্ছি যে সময় আছে, অথচ আয়াতটি মানুষকে মাপে সে কীভাবে পৌঁছায় তা দিয়ে?",
+      "সাক্ষাৎ যখন এখনো সামনে, এ সপ্তাহে আল্লাহর দিকে ফেরার কোন একটি পদক্ষেপ আমি নিতে পারি?"
+    ],
+    "lessonEn": "Measure your life by the state in which you will meet your Lord, not by the threats around you, and change what needs changing while that meeting is still ahead.",
+    "lessonBn": "চারপাশের হুমকি দিয়ে নয়, যে অবস্থায় রবের সঙ্গে সাক্ষাৎ হবে তা দিয়ে নিজের জীবন মাপুন, আর সেই সাক্ষাৎ সামনে থাকতেই যা বদলানোর তা বদলে নিন।"
   }
 };
 

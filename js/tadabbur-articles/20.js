@@ -5027,6 +5027,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Boast of Pharaoh",
+          "bn": "ফেরাউনের দম্ভের জবাবে"
+        },
+        "p": [
+          {
+            "en": "In 20:71 Pharaoh threatened the believing magicians with severed hands and feet and with crucifixion on palm trunks, and told them they would surely know which of the two was more severe in punishment and more lasting. In 20:73 they answered that Allah is better and more lasting. Then comes this verse: innahu man ya'ti rabbahu mujriman fa-inna lahu jahannama la yamutu fiha wa la yahya. Indeed, whoever comes to his Lord as a criminal, for him is Hell, in which he neither dies nor lives.",
+            "bn": "২০:৭১ আয়াতে ফেরাউন ঈমান আনা যাদুকরদের হুমকি দিয়েছিল: হাত-পা কেটে ফেলবে, খেজুর গাছের কাণ্ডে শূলে চড়াবে। সে আরও বলেছিল, তারা অচিরেই জানবে, দুজনের মধ্যে কার শাস্তি বেশি কঠিন আর বেশি স্থায়ী। ২০:৭৩ আয়াতে তারা জবাব দিল, আল্লাহই উত্তম, তিনিই বেশি স্থায়ী। এরপর আসে এ আয়াত: ইন্নাহূ মান ইয়া'তি রাব্বাহূ মুজরিমান ফাইন্না লাহূ জাহান্নামা লা ইয়ামূতু ফীহা ওয়া লা ইয়াহইয়া। নিশ্চয়ই যে তার রবের কাছে অপরাধী হয়ে আসবে, তার জন্য জাহান্নাম, সেখানে সে মরবেও না, বাঁচবেও না।"
+          },
+          {
+            "en": "Two questions about this verse, whose voice speaks in it and what mujrim means, are laid out with their sources in the article on 20:76, and are not retold here. Whichever reading is taken, the verse now stands beside Pharaoh's word abqa, more lasting, and sets against it a punishment that has no end. Ibn Kathir places three other verses next to it: 35:36, 87:11 to 87:13, and 43:77. The second of these repeats the very phrase, la yamutu fiha wa la yahya. The verse that follows, 20:75, gives the other arrival.",
+            "bn": "এ আয়াত নিয়ে দুটি প্রশ্ন, এখানে কার কণ্ঠ শোনা যায় আর মুজরিম বলতে কী বোঝায়, তথ্যসূত্রসহ ২০:৭৬ আয়াতের প্রবন্ধে আলোচিত হয়েছে। এখানে সেগুলো আবার বলা হচ্ছে না। যে মতই নেওয়া হোক, আয়াতটি এখন দাঁড়িয়ে আছে ফেরাউনের মুখের আবকা শব্দের পাশে, যার অর্থ বেশি স্থায়ী। আর তার বিপরীতে রাখছে এমন শাস্তি, যার শেষ নেই। ইবন কাসীর এর পাশে আরও তিনটি আয়াত রাখেন: ৩৫:৩৬, ৮৭:১১ থেকে ৮৭:১৩, আর ৪৩:৭৭। এর দ্বিতীয়টিতে হুবহু একই কথা আছে: লা ইয়ামূতু ফীহা ওয়া লা ইয়াহইয়া। পরের আয়াত ২০:৭৫ জানায় অন্য রকম হাজিরার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Matter Stated Plainly",
+          "bn": "বিষয়টা এই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi takes the opening innahu as the pronoun of the matter, so that the sense is: the matter is this. He adds that Arabic may even drop the pronoun, as al-Akhtal did in the line inna man yadkhuli l-kanisata yawman yalqa fiha jadhiran wa ziba'a, whoever enters the church some day will find fawns and gazelles there (our translation), where the poet meant innahu man yadkhul. The matter, al-Qurtubi says, is that the criminal enters the Fire and the believer enters the Garden.",
+            "bn": "কুরতুবীর মতে শুরুর ইন্নাহূ শব্দের সর্বনামটি গোটা বিষয়ের দিকে ইশারা করে। অর্থাৎ কথাটা দাঁড়ায়: ব্যাপারটা হলো এই। তিনি আরও বলেন, আরবিতে এ সর্বনাম বাদও দেওয়া যায়। আখতালের একটি পঙ্‌ক্তিতে তা-ই হয়েছে: ইন্না মান ইয়াদখুলিল কানীসাতা ইয়াওমান ইয়ালকা ফীহা জাআযিরান ওয়া যিবাআ, যে কোনো দিন গির্জায় ঢুকবে, সেখানে হরিণশাবক আর হরিণ দেখতে পাবে (আমাদের অনুবাদ)। কবি আসলে বলতে চেয়েছেন ইন্নাহূ মান ইয়াদখুল। কুরতুবী বলেন, বিষয়টা হলো এই: অপরাধী জাহান্নামে যাবে, আর মুমিন যাবে জান্নাতে।"
+          },
+          {
+            "en": "Man ya'ti rabbahu, whoever comes to his Lord, is glossed with slightly different emphases. Al-Qurtubi explains it as whoever comes to the appointed meeting of his Lord. Ibn Kathir says it means whoever meets Allah on the Day of Resurrection while he is a criminal. At-Tabari adds two words, min khalqihi, whoever of His creation, and glosses jahannam as a shelter and a dwelling, given as recompense for his disbelief. In each reading the verb looks to a single moment, the arrival, and to the state a person carries into it.",
+            "bn": "মান ইয়া'তি রাব্বাহূ, অর্থাৎ যে তার রবের কাছে আসবে। এর ব্যাখ্যায় তাফসীরকারদের জোর একটু আলাদা জায়গায়। কুরতুবী বলেন, যে তার রবের নির্ধারিত সাক্ষাতে এসে পৌঁছাবে। ইবন কাসীরের ভাষায়, যে কিয়ামতের দিন অপরাধী অবস্থায় আল্লাহর সঙ্গে সাক্ষাৎ করবে। তাবারী দুটি শব্দ জুড়ে দেন, মিন খালকিহী, অর্থাৎ তাঁর সৃষ্টির যে কেউ। আর জাহান্নামের ব্যাখ্যায় বলেন, তা তার আশ্রয় ও বাসস্থান, তার কুফরের প্রতিফল। প্রতিটি ব্যাখ্যায় ক্রিয়াটির নজর একটিমাত্র মুহূর্তে, হাজিরার মুহূর্তে, আর মানুষ সেই মুহূর্তে কোন অবস্থা নিয়ে পৌঁছায় তার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Criminal at the Moment of Arrival",
+          "bn": "হাজিরার মুহূর্তে অপরাধী"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar renders the phrase in the simplest terms: whoever comes to his Lord disbelieving in Him. As-Sa'di adds a definition of his own. The mujrim, he writes, is the one whose description is crime from every side, which entails disbelief, and who continued upon that until he died. His closing words, until he died, make explicit what the verb ya'ti already implies. The verse weighs the state in which a road ends at its Lord. It does not take a stretch of someone's life on its own and call it the end.",
+            "bn": "মুয়াসসার কথাটা সবচেয়ে সহজ ভাষায় বলে: যে তার রবের কাছে আসবে তাঁকে অস্বীকার করা অবস্থায়। সা'দী নিজের একটি সংজ্ঞা যোগ করেন। তাঁর ভাষায় মুজরিম সে, যার পরিচয়ই সব দিক থেকে অপরাধ, যা কুফরকে অনিবার্য করে, আর মৃত্যু পর্যন্ত সে তার উপরেই অটল থেকেছে। শেষের ওই কথাটা, মৃত্যু পর্যন্ত, ইয়া'তি ক্রিয়ার ভেতরে যা লুকিয়ে ছিল তা খুলে বলে দেয়। আয়াতটি দেখে, জীবনের পথ রবের কাছে গিয়ে কোন অবস্থায় শেষ হলো। জীবনের মাঝখানের কোনো এক টুকরো তুলে এনে সেটাকেই পরিণাম বলে না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse names a category, the one who arrives as a criminal, and describes what awaits him. It names no living person. Whether anyone reaches his Lord in that state is settled only at death and known only to Allah. The verse licenses no verdict against any living person or community, and gives no reader the right to say of a neighbour that this is his end. Its own setting shows why: the men speaking in 20:73 had come to the contest on Pharaoh's side, and there they asked forgiveness for their sins.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি শ্রেণির কথা বলে, যে অপরাধী হয়ে পৌঁছায়, আর জানায় তার জন্য কী অপেক্ষা করছে। কোনো জীবিত মানুষের নাম এতে নেই। কেউ সেই অবস্থায় রবের কাছে পৌঁছাবে কি না, তার ফয়সালা হয় কেবল মৃত্যুতে, আর তা জানেন কেবল আল্লাহ। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে রায় দেওয়ার অনুমতি এ আয়াত দেয় না। প্রতিবেশীর দিকে আঙুল তুলে এটাই তার পরিণাম বলার অধিকারও কোনো পাঠককে দেয় না। কেন, তা আয়াতের প্রেক্ষাপটই দেখায়। ২০:৭৩ আয়াতে যারা কথা বলছে, তারা প্রতিযোগিতায় এসেছিল ফেরাউনের পক্ষ হয়ে, আর সেখানেই তারা নিজেদের গুনাহের জন্য ক্ষমা চাইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Rest Nor a Life",
+          "bn": "না বিশ্রাম, না জীবন"
+        },
+        "p": [
+          {
+            "en": "The verse's own ground is its last clause: la yamutu fiha wa la yahya, he neither dies in it nor lives. Each half withholds a different relief. Al-Muyassar puts it in a line: he does not die in it so as to rest, and he does not live a life he takes pleasure in. As-Sa'di uses nearly the same words. Al-Baghawi changes the second half slightly: he does not die so as to rest, nor live a life he benefits by. On all three readings, both exits a sufferer could hope for are closed.",
+            "bn": "আয়াতের মূল কথা তার শেষ অংশে: লা ইয়ামূতু ফীহা ওয়া লা ইয়াহইয়া, সেখানে সে মরবেও না, বাঁচবেও না। দুই অংশ দুই রকম স্বস্তি কেড়ে নেয়। মুয়াসসার এক লাইনে বলে দেয়: সে সেখানে মরবে না যে বিশ্রাম পাবে, আর এমন জীবনও পাবে না যা সে উপভোগ করবে। সা'দীর কথাও প্রায় হুবহু এক। বাগাভী দ্বিতীয় অংশে সামান্য বদল আনেন: সে মরবে না যে বিশ্রাম পাবে, আর এমন জীবনও পাবে না যা তার কোনো উপকারে আসে। তিনটি ব্যাখ্যাতেই কষ্টে থাকা মানুষ যে দুটি পথে মুক্তির আশা করতে পারত, দুটোই বন্ধ।"
+          },
+          {
+            "en": "Al-Qurtubi calls this the description of the disbeliever who denies and rejects, and refers the reader to what he explained earlier in Surat an-Nisa' and elsewhere. He states it compactly: such a person draws no benefit from his life and finds no rest in his death. The phrase does not describe some third condition between the two. It says that each of them is present without its usual gift. Death usually brings an ending, and life usually brings at least something good; here death does not come to end anything, and life comes with nothing good in it.",
+            "bn": "কুরতুবী বলেন, এ হলো সেই কাফিরের বর্ণনা, যে মিথ্যা বলে উড়িয়ে দেয় আর জেনেশুনে অস্বীকার করে। পাঠককে তিনি সূরা নিসা ও অন্যান্য জায়গায় দেওয়া তাঁর আগের ব্যাখ্যার দিকে ফিরিয়ে দেন। তারপর সংক্ষেপে বলেন: এমন মানুষ নিজের জীবন থেকে কোনো উপকার পায় না, মৃত্যুতেও বিশ্রাম পায় না। কথাটা মরণ আর বাঁচার মাঝামাঝি কোনো তৃতীয় অবস্থার বর্ণনা নয়। বরং দুই অবস্থাই আছে, কিন্তু কোনোটাই তার স্বাভাবিক দান নিয়ে আসে না। মৃত্যু সাধারণত সব শেষ করে দেয়, আর জীবনে অন্তত কিছু ভালো থাকে। এখানে মৃত্যু কিছুই শেষ করতে আসে না, আর জীবন আসে ভালো কিছু ছাড়াই।"
+          },
+          {
+            "en": "Al-Qurtubi then quotes a poet, without naming him, whose line turns the two denials into a lament: ala man li-nafsin la tamutu fa-yanqadi shaqaha wa la tahya hayatan laha ta'mu, who will stand by a soul that does not die so that its misery might end, and does not live a life that has any savour? (our translation). The line adds no new meaning to the verse. It shows what the pairing of the two denials conveys in Arabic: a misery with no exit at either end, neither the ending that death brings nor the sweetness that life brings.",
+            "bn": "এরপর কুরতুবী নাম না বলে এক কবির পঙ্‌ক্তি উদ্ধৃত করেন। সেখানে আয়াতের দুটি না বোধক কথা হয়ে উঠেছে বিলাপ: আলা মান লিনাফসিন লা তামূতু ফাইয়ানকাদী শাকাহা ওয়া লা তাহইয়া হায়াতান লাহা তা'মু, এমন প্রাণের পাশে কে দাঁড়াবে, যে মরে না যে তার দুর্ভোগ ফুরোবে, আর এমন জীবনও পায় না যাতে কোনো স্বাদ আছে? (আমাদের অনুবাদ)। পঙ্‌ক্তিটি আয়াতের অর্থে নতুন কিছু যোগ করে না। শুধু দেখায়, আরবিতে এই দুই না পাশাপাশি বসলে কী বোঝায়: এমন দুর্ভোগ, যার কোনো দিকেই বেরোনোর পথ নেই। মৃত্যুর সমাপ্তিও নেই, জীবনের মাধুর্যও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Soul Caught at the Throat",
+          "bn": "কণ্ঠনালিতে আটকে থাকা প্রাণ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives each half of the clause a concrete sense. La yamutu fiha, he does not die in it: so that his soul would go out. Wa la yahya, nor does he live: so that his soul would settle in its resting place and be at ease. Rather, he writes, it clings to their throats. On his reading the two denials meet in a single image. The soul neither leaves the body, which would be death, nor returns to its place, which would be life. It stays where it is, between the two, without relief.",
+            "bn": "তাবারী আয়াতের দুই অংশকেই একটা বাস্তব অর্থ দেন। লা ইয়ামূতু ফীহা, সেখানে সে মরবে না: অর্থাৎ তার প্রাণ বেরিয়ে যাবে না। ওয়া লা ইয়াহইয়া, বাঁচবেও না: অর্থাৎ তার প্রাণ নিজের জায়গায় ফিরে স্থির হয়ে শান্তি পাবে না। বরং, তিনি লেখেন, প্রাণ তাদের কণ্ঠনালিতে আটকে থাকে। তাঁর ব্যাখ্যায় দুটি না মিলে যায় একটিমাত্র ছবিতে। প্রাণ দেহ ছেড়েও যায় না, গেলে তো মৃত্যু হতো। নিজের জায়গায় ফিরেও আসে না, এলে তো জীবন হতো। দুইয়ের মাঝখানে যেখানে আছে, সেখানেই থেকে যায়, কোনো স্বস্তি ছাড়া।"
+          },
+          {
+            "en": "Al-Qurtubi knows a similar reading, but he gives it only as qila, it is said, without naming who said it, and this article leaves it as a mention. The difference between the two commentators is worth keeping. At-Tabari offers the image of the throat as his own explanation of the words. Al-Qurtubi's own explanation is the plainer one quoted in the previous section, and the throat appears in his text only as a report. Whichever is preferred, both describe the same thing from different sides: a state with no relief at either end.",
+            "bn": "কুরতুবীও কাছাকাছি একটি ব্যাখ্যা জানেন। তবে তিনি তা আনেন কেবল কীলা দিয়ে, অর্থাৎ বলা হয়, আর কে বলেছেন তার নাম নেন না। এ প্রবন্ধও তাই সেটির শুধু উল্লেখ করেই থামছে। দুই তাফসীরকারের এ পার্থক্যটা মনে রাখার মতো। তাবারী কণ্ঠনালির ছবিটা দেন শব্দগুলোর নিজস্ব ব্যাখ্যা হিসেবে। কুরতুবীর নিজের ব্যাখ্যা আগের অংশে উদ্ধৃত সেই সরল কথাটি, আর কণ্ঠনালির প্রসঙ্গ তাঁর লেখায় আসে কেবল একটি বর্ণনা হিসেবে। যেটিকেই প্রাধান্য দেওয়া হোক, দুটোই ভিন্ন দিক থেকে একই কথা বলে: এমন অবস্থা, যার কোনো প্রান্তেই স্বস্তি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Help That Brings No Help",
+          "bn": "যে সাহায্য সাহায্য নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di spends more words on the condition than the others do. He describes the Fire as severe in its punishment, great in its fetters, far in its depth, painful in its heat and in its cold. Part of that severity, he says, is that the one punished in it neither dies nor lives. His life there is filled with torment of the heart, the spirit and the body, beyond reckoning, and it does not slacken for an hour. He calls for help and is not helped; he calls out and is not answered.",
+            "bn": "অবস্থার বর্ণনায় সা'দী অন্যদের চেয়ে বেশি কথা বলেন। তাঁর বর্ণনায় জাহান্নামের শাস্তি কঠোর, শিকল ভারী, গভীরতা অতল, তাপ আর শীত দুটোই যন্ত্রণাদায়ক। তিনি বলেন, সেই কঠোরতারই একটি দিক হলো, শাস্তিপ্রাপ্ত মানুষটি সেখানে মরেও না, বাঁচেও না। সেখানে তার জীবন ভরা থাকে মন, রূহ আর দেহের আযাবে, যার পরিমাপ করা যায় না, আর এক ঘণ্টার জন্যও তা হালকা হয় না। সে সাহায্য চায়, সাহায্য মেলে না। সে ডাকে, সাড়া মেলে না।"
+          },
+          {
+            "en": "Then as-Sa'di qualifies his own sentence with two verses. If he does call for help, he is \"helped\" with water like molten metal that scalds the faces, the wording of 18:29. If he calls out, he is answered, with the words of 23:108: remain despised in it, and do not speak to Me. The help is no help, and the answer closes the conversation. Even the replies, on this reading, belong to the punishment. The picture is not given to be dwelt on for its own sake; on Ibn Kathir's reading of the setting, it was spoken as a warning.",
+            "bn": "এরপর সা'দী দুটি আয়াত দিয়ে নিজের কথাটা একটু শুধরে নেন। সে যদি সাহায্য চায়, তবে তাকে \"সাহায্য\" করা হয় গলিত ধাতুর মতো পানি দিয়ে, যা মুখমণ্ডল ঝলসে দেয়, যেমন ১৮:২৯ আয়াতে আছে। আর যদি ডাকে, তবে সাড়া আসে ২৩:১০৮ আয়াতের ভাষায়: এর মধ্যেই লাঞ্ছিত হয়ে পড়ে থাকো, আর আমার সঙ্গে কথা বলো না। সেই সাহায্য আসলে সাহায্য নয়, আর সেই সাড়া কথোপকথনের দরজাই বন্ধ করে দেয়। এভাবে দেখলে উত্তরগুলোও শাস্তিরই অংশ। এ ছবি তুলে ধরা হয়নি কেবল এর উপর চোখ আটকে রাখার জন্য। ইবন কাসীর প্রেক্ষাপট যেভাবে পড়েন, সে অনুযায়ী কথাগুলো বলা হয়েছিল সতর্কবাণী হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fire's Own People",
+          "bn": "জাহান্নামের আসল বাসিন্দা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings a hadith of Abu Sa'id al-Khudri (RA) to this verse. In Sahih Muslim 185 it reads: “It is reported by Abu Sa'id that the Messenger of Allah (ﷺ) said: The (permanent) inhabitants of the Fire are those who are doomed to it, and verily they would neither die nor live in it [...]. But the people whom the Fire would afflict (temporarily) on account of their sins, or so said (the narrator)\" on account of their misdeeds,\" He would cause them to die till they would be turned into charcoal.”",
+            "bn": "ইবন কাসীর এ আয়াতের আলোচনায় আবূ সাঈদ খুদরী (রাঃ)-এর একটি হাদীস আনেন। সহীহ মুসলিমের ১৮৫ নম্বর হাদীসে আছে, রাসূলুল্লাহ ﷺ বলেছেন: \"জাহান্নামের যারা আসল বাসিন্দা, তারা সেখানে মরবেও না, বাঁচবেও না। কিন্তু কিছু মানুষকে তাদের গুনাহের কারণে, অথবা তিনি বলেছেন তাদের ভুলত্রুটির কারণে, আগুন স্পর্শ করবে। তখন তাদের এক রকম মৃত্যু দেওয়া হবে, শেষে তারা কয়লা হয়ে যাবে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "It continues: “Then they would be granted intercession and would be brought in groups and would be spread on the rivers of Paradise and then it would be said: O inhabitants of Paradise, pour water over them; then they would sprout forth like the sprouting of seed in the silt carried by flood. A man among the people said: (It appears) as if the Messenger of Allah lived in the steppe.”",
+            "bn": "হাদীসটি এভাবে এগোয়: \"তারপর শাফাআতের অনুমতি দেওয়া হবে। তাদের দলে দলে নিয়ে আসা হবে, ছড়িয়ে দেওয়া হবে জান্নাতের নহরগুলোর উপর। এরপর বলা হবে: হে জান্নাতবাসী, তাদের উপর পানি ঢালো। তখন তারা গজিয়ে উঠবে, যেভাবে বানের স্রোতে বয়ে আসা পলিতে বীজ গজায়।\" উপস্থিত লোকদের একজন বলল: মনে হয় রাসূলুল্লাহ ﷺ যেন মরু অঞ্চলে থেকেছেন (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Ibn Kathir gives the hadith first with Imam Ahmad's chain, then says Muslim recorded it in this way in his Sahih, through Shu'ba and Bishr ibn al-Mufaddal, both from Abu Maslama Sa'id ibn Yazid. Its place in Muslim's Sahih is the collector's own judgement of it. Ibn Kathir also relays, from Ibn Abi Hatim, with a chain introduced only by \"it was mentioned from\", a version in which the Prophet ﷺ recited this verse in a sermon. That version carries no grading in his text, and it is only noted here.",
+            "bn": "ইবন কাসীর হাদীসটি প্রথমে আনেন ইমাম আহমাদের সনদে। তারপর বলেন, মুসলিম তাঁর সহীহ গ্রন্থে এটি এভাবেই বর্ণনা করেছেন শু'বা ও বিশর ইবনুল মুফাদ্দালের সূত্রে, আর তাঁরা দুজনেই বর্ণনা করেছেন আবূ মাসলামা সাঈদ ইবন ইয়াযীদ থেকে। মুসলিমের সহীহ গ্রন্থে স্থান পাওয়াটাই হাদীসটি সম্পর্কে সংকলকের নিজের মূল্যায়ন। ইবন কাসীর ইবন আবী হাতিম থেকে আরেকটি বর্ণনাও আনেন, যার সনদ শুরু হয় কেবল \"উল্লেখ করা হয়েছে\" কথাটি দিয়ে। সেখানে আছে, নবী ﷺ এক খুতবায় এ আয়াত তিলাওয়াত করেছিলেন। তাঁর লেখায় সেই বর্ণনার কোনো মান নির্ণয় নেই, তাই এখানে কেবল উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The wording draws a line of its own. \"Neither die nor live\" is said of the Fire's own people, those who are its people. The others, whom the Fire strikes for their sins, are described differently: they are made to die, then brought out through intercession and revived on the rivers of Paradise. This article reports that distinction as the hadith words it and goes no further into the question of who falls on which side. That belongs to Allah, who alone sees the state in which each person arrives.",
+            "bn": "হাদীসের ভাষা নিজেই একটা সীমারেখা টানে। \"মরবেও না, বাঁচবেও না\" কথাটি বলা হয়েছে জাহান্নামের আসল বাসিন্দাদের সম্পর্কে, যারা সত্যিই সেখানকার লোক। আর যাদের গুনাহের কারণে আগুন স্পর্শ করবে, তাদের বর্ণনা আলাদা। তাদের মৃত্যু দেওয়া হবে, তারপর শাফাআতের মাধ্যমে বের করে এনে জান্নাতের নহরের পাশে নতুন জীবন দেওয়া হবে। এ প্রবন্ধ পার্থক্যটা হাদীসের ভাষায় যেভাবে আছে, সেভাবেই জানাল। কে কোন দিকে পড়বে, সেই প্রশ্নে এর বেশি এগোচ্ছে না। সে বিষয় আল্লাহর হাতে, কারণ প্রত্যেকে কোন অবস্থায় পৌঁছায়, তা কেবল তিনিই দেখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Arrival Still Waits",
+          "bn": "হাজিরা এখনো বাকি"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of an arrival that, for anyone able to read it, has not yet happened. That is why as-Sa'di's words \"until he died\" matter so much to the reader. The state that counts is the state at the end of the road, and for anyone still on the road it is not yet fixed. The magicians themselves show it. They had come to the contest on Pharaoh's side, and in 20:70 they fell down in prostration; in 20:73 they asked their Lord to forgive their sins and the sorcery they had been made to practise.",
+            "bn": "আয়াতটি এমন এক হাজিরার কথা বলে, যা পাঠকের জীবনে এখনো ঘটেনি। তাই সা'দীর \"মৃত্যু পর্যন্ত\" কথাটা পাঠকের জন্য এত গুরুত্বপূর্ণ। গণ্য হবে পথের শেষে মানুষের অবস্থা। আর যে এখনো পথে আছে, তার সেই অবস্থা এখনো চূড়ান্ত হয়নি। যাদুকরেরাই এর উদাহরণ। তারা প্রতিযোগিতায় এসেছিল ফেরাউনের পক্ষ নিয়ে। ২০:৭০ আয়াতে তারা সাজদায় লুটিয়ে পড়ল, আর ২০:৭৩ আয়াতে রবের কাছে চাইল নিজেদের গুনাহ এবং যে যাদু করতে তাদের বাধ্য করা হয়েছিল তার ক্ষমা।"
+          },
+          {
+            "en": "So the verse turns into a question about oneself, not about others. In what state am I travelling towards that meeting, and what would I want changed before it comes? The verses that follow give the answer they point to: whoever comes to Him as a believer having done righteous deeds, in 20:75, and in 20:82 Allah's promise to be forgiving to whoever repents, believes and does righteousness. Hearing 20:74 rightly means turning its warning inward, and leaving every other person's arrival to Allah, who alone will see it.",
+            "bn": "ফলে আয়াতটি হয়ে ওঠে নিজেকে নিয়ে প্রশ্ন, অন্যকে নিয়ে নয়। সেই সাক্ষাতের দিকে আমি কোন অবস্থায় এগোচ্ছি? তা আসার আগে কী বদলে নিতে চাই? পরের আয়াতগুলো জবাবের দিকটা দেখিয়ে দেয়। ২০:৭৫ আয়াতে আছে, যে মুমিন হয়ে নেক আমল নিয়ে তাঁর কাছে আসবে। আর ২০:৮২ আয়াতে আল্লাহর প্রতিশ্রুতি, যে তওবা করে, ঈমান আনে আর নেক আমল করে, তার প্রতি তিনি পরম ক্ষমাশীল। ২০:৭৪ আয়াতকে ঠিকভাবে শোনার মানে তার সতর্কবাণী নিজের দিকে ফেরানো। আর অন্য প্রত্যেকের হাজিরার ভার ছেড়ে দেওয়া তাঁর উপর, যিনি একাই তা দেখবেন।"
+          }
+        ]
+      }
+    ]
+  },
   "20:76": {
     "sections": [
       {
