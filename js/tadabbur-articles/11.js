@@ -5083,6 +5083,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thamud Give Their Answer",
+          "bn": "সামূদের জবাব"
+        },
+        "p": [
+          {
+            "en": "Salih (AS) has just made his appeal in 11:61: worship Allah, you have no god besides Him, ask His forgiveness and turn back to Him. This verse is the reply of Thamud, twenty-one Arabic words in three movements. First a look back at what they used to think of him. Then a question that is really a refusal. Then a statement of where they stand: in doubt about what he calls them to, and a doubt of a particular, unsettling kind.",
+            "bn": "আগের আয়াতে, ১১:৬১-এ, সালিহ (আঃ) তাঁর আহ্বান জানিয়েছেন: আল্লাহর ইবাদত করো, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই, তাঁর কাছে ক্ষমা চাও, তাঁর দিকে ফিরে এসো। এ আয়াত সামূদের জবাব। আরবিতে ২১টি শব্দ, তিনটি ধাপে সাজানো। প্রথমে পেছন ফিরে দেখা, তাঁকে নিয়ে তারা আগে কী ভাবত। তারপর একটি প্রশ্ন, যা আসলে প্রত্যাখ্যান। শেষে নিজেদের অবস্থানের ঘোষণা: তিনি যেদিকে ডাকছেন, সে ব্যাপারে তারা সন্দেহে আছে, আর সে সন্দেহ এমন যা মনকে অস্থির করে তোলে।"
+          },
+          {
+            "en": "The commentators judge the reply before they parse it. Ibn Kathir opens by saying that Allah mentions the exchange between Salih and his people, and the ignorance and obstinacy, al-jahl wa-l-'inad, that showed in their words. As-Sa'di says that when their prophet commanded them and urged them to sincerity towards Allah alone, they turned his call back on him and met him with the ugliest of responses. Yet the reply opens with something close to praise.",
+            "bn": "শব্দ ধরে ব্যাখ্যায় যাওয়ার আগেই তাফসীরকারেরা জবাবটির মূল্যায়ন করে নেন। ইবন কাসীর শুরুতেই বলেন, আল্লাহ এখানে সালিহ (আঃ) ও তাঁর কওমের কথোপকথন তুলে ধরেছেন, আর তাদের কথায় যে মূর্খতা ও হঠকারিতা ছিল, আল-জাহল ওয়াল-ইনাদ, তা-ও। সা'দী বলেন, নবী যখন তাদের আদেশ দিলেন আর একমাত্র আল্লাহর জন্য ইখলাসের প্রতি আগ্রহী করতে চাইলেন, তারা তাঁর দাওয়াত ফিরিয়ে দিল, আর তাঁর সঙ্গে আচরণ করল সবচেয়ে কুৎসিতভাবে। অথচ জবাবটা শুরু হয় প্রশংসার মতো একটা কথা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Marjuwwan, the Man They Hoped In",
+          "bn": "মারজুওয়ান, যাকে ঘিরে আশা ছিল"
+        },
+        "p": [
+          {
+            "en": "Qad kunta fina marjuwwan: you were among us one hoped for. Marjuwwan is the passive participle of raja, to hope, so it names a person on whom hope rests. At-Tabari explains: we used to hope that you would be a chief, a sayyid, among us. Al-Qurtubi and al-Baghawi give the same gloss in nearly the same words. Al-Muyassar sharpens it by one word: we hoped you would be a chief obeyed among us, sayyidan muta'an. On this reading the hope was for rank and leadership.",
+            "bn": "কাদ কুনতা ফীনা মারজুওয়ান: তুমি আমাদের মাঝে ছিলে আশার মানুষ। মারজুওয়ান এসেছে রাজা ক্রিয়া থেকে, যার অর্থ আশা করা। শব্দটি কর্মবাচক, তাই এর মানে সেই ব্যক্তি, যার উপর আশা রাখা হয়। তাবারী ব্যাখ্যা করেন: আমরা আশা করতাম তুমি আমাদের সর্দার হবে, সাইয়্যিদ। কুরতুবী ও বাগাভী প্রায় একই ভাষায় একই কথা বলেন। মুয়াসসার একটি শব্দ যোগ করে কথাটা আরও ধারালো করে: আমরা আশা করতাম তুমি হবে আমাদের মান্য সর্দার, সাইয়্যিদান মুতাআন। এ পাঠে আশাটা ছিল পদমর্যাদা আর নেতৃত্বের।"
+          },
+          {
+            "en": "Others locate the hope in the man's mind rather than his future rank. Ibn Kathir paraphrases Thamud: we used to have hope in your intellect before you said what you said; the English abridgement puts it as hope in his strong intellect. As-Sa'di widens it: we hoped in you and looked to you for good sense and benefit, al-'aql wa-n-naf'. Whether the hope was for a chief, a mind or a source of good, each reading pictures a man the community had weighed and found heavy.",
+            "bn": "কেউ কেউ আশাটাকে ভবিষ্যতের পদে নয়, মানুষটির বুদ্ধিতে খুঁজে পান। ইবন কাসীর সামূদের কথা এভাবে তুলে ধরেন: যা বলেছ তা বলার আগে তোমার বুদ্ধি নিয়ে আমাদের আশা ছিল। তাঁর ইংরেজি সংক্ষেপে আছে, তাঁর প্রখর বুদ্ধির উপর আশা। সা'দী পরিধি আরেকটু বাড়ান: আমরা তোমার কাছে আশা করতাম বিবেচনা আর উপকার, আল-আকল ওয়ান-নাফ'। আশা সর্দারির হোক, বুদ্ধির হোক, কিংবা কল্যাণের, প্রতিটি পাঠেই ছবিটা এক: সম্প্রদায় মানুষটিকে মেপে দেখেছিল, আর ভারী পেয়েছিল।"
+          },
+          {
+            "en": "Then qabla hadha, before this. At-Tabari names the this exactly: before this saying you said to us, that we have no god other than Allah. Al-Baghawi also reads it as before this saying. Al-Qurtubi puts it as before you claimed prophethood. Either way the verse fixes the moment the hope ended, and it was a sentence about worship. None of the commentators fetched here ties its end to his conduct; they name the message.",
+            "bn": "তারপর কাবলা হাযা, এর আগে। 'এর' বলতে কী, তাবারী তা স্পষ্ট করে বলেন: তুমি আমাদের যে কথা বলেছ তার আগে, অর্থাৎ আল্লাহ ছাড়া আমাদের কোনো ইলাহ নেই, এ কথার আগে। বাগাভীও একে 'এ কথার আগে' বলে পড়েন। কুরতুবী বলেন, তুমি নবুওয়াতের দাবি করার আগে। যে পাঠই নিন, আশা কোন মুহূর্তে শেষ হলো তা আয়াত চিহ্নিত করে দেয়, আর সেটা ছিল ইবাদত নিয়ে একটি বাক্য। এখানে দেখা তাফসীরগুলোর কোনোটিই আশা ফুরানোর কারণ হিসেবে তাঁর আচরণকে দেখায় না। তাঁরা দেখান দাওয়াতকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hoping He Would Come Back",
+          "bn": "ফিরে আসার প্রতীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi each record a second reading, introduced with qila, it is said. In al-Qurtubi's wording, Salih used to find fault with their gods and show his dislike of them, and they hoped he would return to their religion; when he called them to Allah, they said: our hope in you is cut off. Al-Baghawi says they hoped he would return to the religion of his clan, and when he openly called them to Allah and left the idols, they claimed their hope in him had ended.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই 'কীলা', অর্থাৎ 'বলা হয়', বলে আরেকটি পাঠ উল্লেখ করেন। কুরতুবীর ভাষায়, সালিহ (আঃ) তাদের উপাস্যদের দোষ ধরতেন, সেগুলোর প্রতি নিজের বিতৃষ্ণা প্রকাশ করতেন। তারা আশায় ছিল তিনি তাদের ধর্মে ফিরে আসবেন। যখন তিনি তাদের আল্লাহর দিকে ডাকলেন, তারা বলল: তোমার ব্যাপারে আমাদের আশা ফুরিয়ে গেছে। বাগাভী বলেন, তারা আশা করত তিনি তাঁর গোত্রের ধর্মে ফিরে আসবেন। তিনি যখন প্রকাশ্যে তাদের আল্লাহর দিকে আহ্বান করলেন আর মূর্তি ত্যাগ করলেন, তখন তারা দাবি করল, তাঁকে নিয়ে তাদের আশা শেষ।"
+          },
+          {
+            "en": "So two readings stand side by side. In the first, held by at-Tabari, al-Qurtubi, al-Baghawi and al-Muyassar, the hope was for his future standing among them, and his message ended it. In the second, reported by al-Qurtubi and al-Baghawi with it is said, he had already been critical of their gods, and the hope was that he would give that up. Both commentators place the first reading first and neither rejects the second outright. This article leaves the two as they leave them.",
+            "bn": "তাহলে দুটি পাঠ পাশাপাশি রইল। প্রথমটি তাবারী, কুরতুবী, বাগাভী ও মুয়াসসারের। সেখানে আশা ছিল তাদের মাঝে তাঁর ভবিষ্যৎ মর্যাদা নিয়ে, আর তাঁর দাওয়াত সে আশার ইতি টানল। দ্বিতীয়টি কুরতুবী ও বাগাভী 'বলা হয়' বলে এনেছেন। সেখানে তিনি আগে থেকেই তাদের উপাস্যদের সমালোচনা করতেন, আর আশা ছিল তিনি সেটা ছেড়ে দেবেন। দুজনেই প্রথম পাঠটি আগে রেখেছেন, দ্বিতীয়টিকে সরাসরি নাকচও করেননি। এ লেখাও দুটিকে সেভাবেই রেখে দিচ্ছে, যেভাবে তাঁরা রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise Spoken by Opponents",
+          "bn": "বিরোধীর মুখে প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a conclusion from the compliment itself. This, he says, is testimony from them for their prophet Salih that he had always been known for noble character and fine qualities, makarim al-akhlaq wa-mahasin ash-shiyam, and that he was among the best of his people. Then he spells out what their sentence means: you were complete, and now you have broken the good opinion we had of you and become someone from whom no good is hoped. The verdict on the man turned over; the man had not.",
+            "bn": "সা'দী প্রশংসাটুকু থেকেই একটি সিদ্ধান্ত টানেন। তিনি বলেন, এ কথা তাদের নবী সালিহ (আঃ)-এর পক্ষে তাদেরই সাক্ষ্য। তিনি সব সময় উত্তম চরিত্র ও সুন্দর স্বভাবের জন্য পরিচিত ছিলেন, মাকারিমুল আখলাক ওয়া মাহাসিনুশ শিয়াম, আর তিনি ছিলেন কওমের শ্রেষ্ঠ মানুষদের একজন। তারপর তিনি তাদের বাক্যের ভেতরের কথাটা খুলে বলেন: তুমি ছিলে পরিপূর্ণ মানুষ, এখন আমাদের ধারণা ভেঙে দিয়েছ, এমন অবস্থায় পৌঁছেছ যেখান থেকে আর কোনো কল্যাণের আশা নেই। মানুষটি সম্পর্কে রায় উল্টে গেল, মানুষটি কিন্তু একই রইলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in its passage on 11:62 to 11:64, reads the hope as hope that he would rise to be a reformer and leader, and explains why it existed: Allah nurtures and grooms His prophets from childhood so that they become models of good conduct. It compares the Last Prophet ﷺ, whom, it says, all Arabia called al-amin, the trustworthy one, before he declared his prophethood, and who met hostility only once he forbade idol-worship. Ma'arif gives no source for this, so it stands here as Ma'arif's remark only.",
+            "bn": "মাআরিফুল কুরআন ১১:৬২ থেকে ১১:৬৪ একসঙ্গে আলোচনা করেছে। সেখানে আশাটা ছিল এই যে তিনি একদিন কওমের সংস্কারক ও নেতা হবেন। এ আশা কেন ছিল, তারও একটা ব্যাখ্যা সেখানে আছে। তার মতে, আল্লাহ শৈশব থেকেই নবীদের এমনভাবে লালন ও গঠন করেন যে তাঁরা উত্তম চরিত্রের আদর্শ হয়ে ওঠেন। সেখানে শেষ নবী ﷺ-এর তুলনা টানা হয়েছে। মাআরিফের ভাষ্যমতে, নবুওয়াত ঘোষণার আগে গোটা আরব তাঁকে আল-আমীন, বিশ্বস্ত, বলে ডাকত, আর শত্রুতা শুরু হয় কেবল মূর্তিপূজা নিষেধ করার পর। মাআরিফ এর কোনো সূত্র দেয়নি, তাই এখানে কথাটা শুধু মাআরিফের মন্তব্য হিসেবেই রইল।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. A general narration, not attached to this verse and brought by none of them, records a comparable admission. In Sahih al-Bukhari (4770), Ibn Abbas (RA) narrates that when 'And warn your tribe of near-kindred' was revealed, the Prophet ﷺ ascended as-Safa and called the clans of Quraysh. He asked, \"Suppose I told you that there is an (enemy) cavalry in the valley intending to attack you, would you believe me?\" They said, \"Yes, for we have not found you telling anything other than the truth.\"",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনায় এর কাছাকাছি একটি স্বীকারোক্তি আছে। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়, আর এ তাফসীরগুলোর কেউ তা আনেননি। সহীহ বুখারীতে (৪৭৭০) ইবন আব্বাস (রাঃ) বর্ণনা করেন, 'আর তোমার নিকটাত্মীয়দের সতর্ক করো' আয়াতটি নাযিল হলে নবী ﷺ সাফা পাহাড়ে উঠে কুরাইশের গোত্রগুলোকে ডাকলেন। তিনি বললেন, \"যদি আমি তোমাদের বলি, উপত্যকায় একদল অশ্বারোহী তোমাদের উপর হামলা করতে চায়, তোমরা কি আমাকে বিশ্বাস করবে?\" (আমাদের অনুবাদ) তারা বলল, \"হ্যাঁ, আমরা তো তোমার কাছ থেকে সত্য ছাড়া আর কিছু পাইনি।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "He then said, \"I am a warner to you in face of a terrific punishment.\" Abu Lahab answers that warning with a curse. In the narration the assembled clans affirm that they have only ever found him truthful, and the warning that follows is still refused by his own uncle. It is offered here only as a parallel to the shape of this reply, not as an explanation of the verse.",
+            "bn": "তারপর তিনি বললেন, \"আমি তোমাদের জন্য এক কঠিন আযাবের আগে সতর্ককারী।\" (আমাদের অনুবাদ) আবু লাহাব এ সতর্কবাণীর জবাব দেয় অভিশাপ দিয়ে। বর্ণনায় সমবেত গোত্রগুলো স্বীকার করে যে তারা তাঁকে সব সময় সত্যবাদীই পেয়েছে, তবু পরের সতর্কবাণী ফিরিয়ে দেয় তাঁর নিজেরই চাচা। এখানে বর্ণনাটি আনা হয়েছে কেবল এ আয়াতের জবাবের ধরনের সঙ্গে মিল দেখাতে, আয়াতের ব্যাখ্যা হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question That Refuses",
+          "bn": "প্রশ্নের ছলে প্রত্যাখ্যান"
+        },
+        "p": [
+          {
+            "en": "A-tanhana an na'buda ma ya'budu aba'una: do you forbid us to worship what our fathers worship? Al-Qurtubi classes it as a question whose meaning is denial, istifham ma'nahu al-inkar. They are not asking for information; they are refusing in the form of a question. He adds a note of grammar: an na'buda stands for 'an an na'buda, from worshipping, and with the preposition dropped the clause takes the accusative. At-Tabari glosses what our fathers worship as the gods their fathers used to worship.",
+            "bn": "আতানহানা আন না'বুদা মা ইয়া'বুদু আবাউনা: আমাদের বাপ-দাদারা যার ইবাদত করে, তুমি কি আমাদের তার ইবাদত করতে নিষেধ করছ? কুরতুবী একে এমন প্রশ্ন বলেছেন যার অর্থ অস্বীকৃতি, ইস্তিফহাম মা'নাহুল ইনকার। তারা কিছু জানতে চাইছে না, প্রশ্নের আকারে না বলে দিচ্ছে। তিনি একটি ব্যাকরণগত দিকও দেখান: আন না'বুদা আসলে আন আন না'বুদা, অর্থাৎ ইবাদত করা থেকে। অব্যয়টি বাদ পড়ায় বাক্যাংশটি নসবের অবস্থানে এসেছে। তাবারী 'বাপ-দাদারা যার ইবাদত করে' কথাটির ব্যাখ্যা দেন: সেই উপাস্যরা, যাদের ইবাদত তাদের পূর্বপুরুষেরা করত।"
+          },
+          {
+            "en": "Ibn Kathir reads it as what our forebears were upon, and al-Baghawi adds of the gods, from before. As-Sa'di turns the question into their charge sheet. His sin, he says, was what they said of him, and by their reckoning this was the gravest fault they could find in Salih: that he impugned their minds and the minds of their misguided fathers, and that he forbade them to worship what neither benefits nor harms nor avails anything, stones and trees and the like.",
+            "bn": "ইবন কাসীর এর অর্থ করেন, আমাদের পূর্বসূরিরা যে পথে ছিল। বাগাভী যোগ করেন, আগে থেকে চলে আসা উপাস্যরা। সা'দী প্রশ্নটিকে তাদের অভিযোগনামা হিসেবে পড়েন। তিনি বলেন, সালিহ (আঃ)-এর অপরাধ সেটাই, যা তারা তাঁর সম্পর্কে বলেছে। তাদের হিসাবে এটাই ছিল তাঁর বিরুদ্ধে সবচেয়ে বড় দোষ: তিনি তাদের বুদ্ধিকে আর তাদের পথভ্রষ্ট বাপ-দাদার বুদ্ধিকে হেয় করেছেন। আর তিনি তাদের নিষেধ করেছেন এমন জিনিসের ইবাদত করতে, যা না উপকার করে, না ক্ষতি করে, না কোনো কাজে আসে। পাথর, গাছ, এ ধরনের জিনিস।"
+          },
+          {
+            "en": "And what did he command in its place? As-Sa'di answers: sincerity of religion to Allah their Lord, whose favours never stopped reaching them in succession, from whom every blessing they had came, and who alone turns harm away from them. Set beside that, the reply has no content beyond lineage: our fathers did it. The same three Arabic words, ma ya'budu aba'una, return later in this surah from the people of Madyan, in 11:87.",
+            "bn": "তাহলে এর বদলে তিনি কী আদেশ দিয়েছিলেন? সা'দী জবাব দেন: আল্লাহর জন্য দ্বীনকে খাঁটি করা, যিনি তাদের রব। তাঁর নিয়ামত একের পর এক তাদের কাছে আসতেই থেকেছে, তাদের প্রতিটি নিয়ামত তাঁরই কাছ থেকে, আর বিপদ তিনি ছাড়া কেউ সরায় না। এর পাশে রাখলে তাদের জবাবে বংশধারা ছাড়া আর কোনো যুক্তি নেই: আমাদের বাপ-দাদারা এমন করত। আরবির ঠিক এই তিনটি শব্দ, মা ইয়া'বুদু আবাউনা, এ সূরায় পরে আবার আসে, মাদইয়ানবাসীর মুখে, ১১:৮৭-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doubt That Breeds Suspicion",
+          "bn": "যে সংশয় অবিশ্বাস জন্মায়"
+        },
+        "p": [
+          {
+            "en": "Wa-innana la-fi shakkin mimma tad'una ilayhi murib: and we are in doubt, murib, about what you call us to. Shakk is doubt; murib qualifies it. At-Tabari, al-Qurtubi and al-Baghawi all take murib from the verb arabtuhu, said when you do something to a person that gives him cause for suspicion. At-Tabari defines it as a doubt that brings on accusation, yujib at-tuhma, and al-Baghawi as a doubt that lands a person in suspicion and accusation. It does not stay still in the mind; it works on it.",
+            "bn": "ওয়া ইন্নানা লাফী শাক্কিম মিম্মা তাদ'উনা ইলাইহি মুরীব: তুমি আমাদের যেদিকে ডাকছ, সে ব্যাপারে আমরা মুরীব সংশয়ে আছি। শাক্ক মানে সংশয়, আর মুরীব তার বিশেষণ। তাবারী, কুরতুবী ও বাগাভী তিনজনই মুরীবকে নিয়েছেন আরাবতুহু থেকে। কাউকে এমন কিছু করলে, যাতে তার মনে সন্দেহ জাগে, তখন এ শব্দ বলা হয়। তাবারীর সংজ্ঞায় এটি এমন সংশয় যা অভিযোগ ডেকে আনে, ইউজিবুত তুহমা। বাগাভীর ভাষায়, যা মানুষকে সন্দেহ ও অভিযোগের জায়গায় এনে দাঁড় করায়। এ সংশয় মনের এক কোণে চুপ করে থাকে না, মনকে ভেতর থেকে নাড়াতে থাকে।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi both support the sense with a verse by a poet of Hudhayl: whenever I came to him unawares, he would sniff at my side and pull at my garment, as though I had given him cause for suspicion (our translation). The last phrase, arabtuhu bi-raybin, is the verb that murib comes from. The picture is suspicion made physical, a man searching another for something hidden. Ibn Kathir, more briefly, says the phrase means much doubt, shakk kathir.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই এ অর্থের সমর্থনে হুযাইল গোত্রের এক কবির পঙ্‌ক্তি আনেন: আমি যখনই না জানিয়ে তার কাছে যেতাম, সে আমার গায়ের পাশটা শুঁকত, আমার কাপড় ধরে টানত, যেন আমি তার মনে কোনো সন্দেহ জাগিয়েছি (আমাদের অনুবাদ)। শেষ অংশ, আরাবতুহু বিরাইবিন, সেই ক্রিয়া যা থেকে মুরীব এসেছে। ছবিটা হলো সন্দেহের শরীরী রূপ: একজন আরেকজনের গায়ে লুকানো কিছু খুঁজে বেড়াচ্ছে। ইবন কাসীর সংক্ষেপে বলেন, কথাটির অর্থ প্রচুর সংশয়, শাক্কুন কাসীর।"
+          },
+          {
+            "en": "Doubt about what, exactly? At-Tabari says they mean that they do not know the soundness of what he calls them to, the oneness of Allah, and that divinity belongs to Him alone and purely. As-Sa'di renders their words: we have not stopped doubting what you called us to, with a doubt that has worked suspicion into our hearts. Then he adds a judgement of his own. By their claim, had they known that what he called them to was true, they would have followed it; and in that, he says, they were lying.",
+            "bn": "সংশয়টা ঠিক কী নিয়ে? তাবারী বলেন, তারা বোঝাতে চেয়েছে, সালিহ (আঃ) যেদিকে ডাকছেন তার সত্যতা তারা জানে না। সেটা হলো আল্লাহর তাওহীদ, আর এ কথা যে ইলাহ হওয়ার অধিকার খাঁটিভাবে কেবল তাঁরই। সা'দী তাদের কথাটা এভাবে বলেন: তুমি যেদিকে ডেকেছ সে ব্যাপারে আমরা সন্দেহ করেই চলেছি, এমন সন্দেহ যা আমাদের অন্তরে অবিশ্বাস ঢুকিয়ে দিয়েছে। তারপর তিনি নিজের একটি মূল্যায়ন যোগ করেন। তাদের দাবি ছিল, দাওয়াতটা সত্য বলে জানলে তারা মেনে নিত। সা'দী বলেন, এ দাবিতে তারা মিথ্যাবাদী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Prophet, Many Messengers",
+          "bn": "এক নবী, বহু রাসূল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notices two small differences of form. Here Thamud say wa-innana, with three nuns; in Surah Ibrahim the same sentence comes as wa-inna. The original, he says, is innana, and there the three nuns were felt to be heavy and the third was dropped. And here the verb is tad'una, you call us, singular, because the address is to Salih alone; in Surah Ibrahim it is tad'unana, plural, because the speech there is to the messengers. The verse he means is 14:9.",
+            "bn": "কুরতুবী রূপগত দুটি ছোট পার্থক্য লক্ষ করেন। এখানে সামূদ বলছে ওয়া ইন্নানা, তিনটি নূন সহ। সূরা ইবরাহীমে একই বাক্য এসেছে ওয়া ইন্না রূপে। তিনি বলেন, মূল রূপ ইন্নানা। সেখানে পরপর তিনটি নূন ভারী ঠেকায় তৃতীয়টি বাদ পড়েছে। আবার এখানে ক্রিয়াটি তাদ'উনা, তুমি আমাদের ডাকছ, একবচন, কারণ সম্বোধন কেবল সালিহ (আঃ)-কে। সূরা ইবরাহীমে তা তাদ'উনানা, বহুবচন, কারণ সেখানে কথা বলা হচ্ছে রাসূলদের উদ্দেশে। তিনি যে আয়াতের কথা বলছেন, তা ১৪:৯।"
+          },
+          {
+            "en": "Salih's answer comes in the next verse, 11:63, and it does not defend his reputation at all: O my people, have you considered, if I should be upon clear evidence from my Lord and He has given me mercy from Himself, who would protect me from Allah if I disobeyed Him? They had told him what he used to be worth in their eyes. He answers with his standing before Allah.",
+            "bn": "সালিহ (আঃ)-এর জবাব আসে পরের আয়াতে, ১১:৬৩-এ, আর সেখানে তিনি নিজের সুনাম রক্ষার কোনো চেষ্টাই করেন না। তিনি বলেন: হে আমার কওম, ভেবে দেখেছ কি, যদি আমি আমার রবের পক্ষ থেকে স্পষ্ট প্রমাণের উপর থাকি, আর তিনি নিজের কাছ থেকে আমাকে রহমত দিয়ে থাকেন, তবে আমি তাঁর অবাধ্য হলে আল্লাহর হাত থেকে কে আমাকে বাঁচাবে? তারা তাঁকে শুনিয়েছিল, তাদের চোখে তিনি আগে কতটা মূল্যবান ছিলেন। তিনি জবাব দিলেন আল্লাহর কাছে নিজের অবস্থানের কথা তুলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Record Stops",
+          "bn": "বিবরণ যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "This verse records what Thamud said to their prophet, a people whose end the surah describes a few verses later. It describes their words and licenses nothing against any person or community living today. Their appeal to what our fathers worship is kept here as what the verse presents it as, their argument for refusing Salih (AS), and this article draws no judgement from it about anyone's customs. The commentators' verdicts, ignorance and obstinacy in Ibn Kathir, a lie in as-Sa'di, are about Thamud and stay with Thamud.",
+            "bn": "এ আয়াত সামূদের সেই কথাগুলোর বিবরণ, যা তারা তাদের নবীকে বলেছিল। এ সূরাই কয়েক আয়াত পরে তাদের পরিণতির কথা জানায়। আয়াতটি তাদের কথা বর্ণনা করে, আজকের কোনো মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে কিছুরই অনুমতি দেয় না। 'বাপ-দাদারা যার ইবাদত করে' কথাটি এখানে সেভাবেই রাখা হয়েছে, যেভাবে আয়াত তা তুলে ধরে: সালিহ (আঃ)-কে প্রত্যাখ্যানের পক্ষে তাদের যুক্তি হিসেবে। কারও রীতিনীতি নিয়ে এ লেখা এ থেকে কোনো রায় টানছে না। তাফসীরকারদের রায়, ইবন কাসীরের মূর্খতা ও হঠকারিতা, সা'দীর মিথ্যা দাবি, সামূদকে নিয়ে, আর সামূদের সঙ্গেই থাকে।"
+          },
+          {
+            "en": "What a reader can take from it is a question to put to oneself. Thamud's respect for Salih was real, and as-Sa'di reads it as testimony to his character, yet it was held on a condition nobody had stated: that he never say anything they did not want to hear. When he did, the respect was withdrawn and the fathers were brought in as proof. It is worth asking what my own good opinion of people rests on, and whether I have ever turned doubt on a truth because of who brought it.",
+            "bn": "পাঠকের নেওয়ার মতো বিষয়টি নিজেকে নিয়েই একটি প্রশ্ন। সালিহ (আঃ)-এর প্রতি সামূদের সম্মান মিথ্যা ছিল না, সা'দী একে তাঁর চরিত্রের সাক্ষ্য হিসেবেই পড়েন। তবু সে সম্মান ঝুলে ছিল এমন এক শর্তে, যা কেউ মুখে বলেনি: তিনি কখনো এমন কিছু বলবেন না যা তারা শুনতে চায় না। যেদিন বললেন, সম্মান ফিরিয়ে নেওয়া হলো, আর বাপ-দাদাকে দলিল হিসেবে হাজির করা হলো। নিজেকে জিজ্ঞেস করা দরকার, মানুষ সম্পর্কে আমার ভালো ধারণা আসলে কিসের উপর দাঁড়িয়ে। আর কখনো কি কে এনেছে তা দেখে কোনো সত্যকে আমি সন্দেহের খাতায় তুলে দিয়েছি?"
+          }
+        ]
+      }
+    ]
+  },
   "11:64": {
     "sections": [
       {

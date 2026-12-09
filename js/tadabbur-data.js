@@ -45477,6 +45477,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give counsel sincerely and in full, then leave its outcome with Allah. Guidance is His to give, and whoever refuses it will answer to Him.",
     "lessonBn": "আন্তরিকভাবে পুরো নসিহত দিন, তারপর ফলাফল আল্লাহর হাতে ছেড়ে দিন। হেদায়াত দেওয়ার মালিক তিনিই, আর যে তা ফিরিয়ে দেয় সে জবাব দেবে তাঁরই কাছে।"
+  },
+  "11:62": {
+    "reflectionEn": "Thamud did not call Salih a liar or a fool. They said something harder to answer: we had hopes for you before this. Their quarrel was not with the man they had known all along but with the one sentence he now said, that they have no god but Allah. In a single breath the hope is withdrawn, the fathers are brought in as proof, and the message is set aside as doubtful. Nothing in his character had changed. Only his words had reached the gods they would not give up. When someone I trusted tells me something I do not want to hear, which do I revise: my opinion of them, or my opinion of the thing?",
+    "reflectionBn": "সামূদের লোকেরা সালিহ (আঃ)-কে মিথ্যাবাদী বা বোকা বলেনি। তারা বলেছিল এমন এক কথা, যার জবাব দেওয়া আরও কঠিন: এর আগে তোমাকে নিয়ে আমাদের কত আশা ছিল! যে মানুষটিকে তারা চিরকাল চিনত, তার সঙ্গে তাদের কোনো বিরোধ ছিল না। বিরোধ শুধু তাঁর মুখের একটি কথায়: আল্লাহ ছাড়া তোমাদের কোনো ইলাহ নেই। এক নিঃশ্বাসে আশা ফিরিয়ে নেওয়া হলো, বাপ-দাদাকে দলিল বানানো হলো, আর দাওয়াতকে সন্দেহের খাতায় তুলে রাখা হলো। তাঁর চরিত্রে কিছুই বদলায়নি। বদলেছিল শুধু এটুকু যে তাঁর কথা এবার তাদের উপাস্যদের গায়ে লেগেছে। যাকে আমি ভরসা করি, সে যখন আমার অপছন্দের কোনো কথা বলে, তখন আমি কোনটা বদলাই: তার সম্পর্কে আমার ধারণা, নাকি কথাটা সম্পর্কে?",
+    "pointsEn": [
+      "Is there someone whose standing dropped in my eyes only because they told me something true that I did not want to hear?",
+      "When I defend a habit, how often is my real argument simply that it is what we have always done?",
+      "Do I call a matter doubtful because I examined it, or because accepting it would cost me something?",
+      "If I said I would follow the truth once I was sure of it, what have I actually done to become sure?",
+      "When people withdraw their good opinion of me for saying what is right, do I soften the truth to win it back?"
+    ],
+    "pointsBn": [
+      "এমন কেউ কি আছে, যার মর্যাদা আমার চোখে কমে গেছে শুধু এই কারণে যে সে আমাকে এমন এক সত্য বলেছে যা আমি শুনতে চাইনি?",
+      "কোনো অভ্যাসের পক্ষে দাঁড়ানোর সময় আমার আসল যুক্তি কতবার শুধু এটুকু থাকে যে আমরা তো বরাবর এভাবেই করে আসছি?",
+      "কোনো বিষয়কে আমি সন্দেহজনক বলি কি যাচাই করে দেখার পর, নাকি মেনে নিলে আমার কিছু হারাতে হবে বলে?",
+      "যদি বলে থাকি যে নিশ্চিত হলেই সত্য মেনে নেব, তাহলে নিশ্চিত হওয়ার জন্য আমি আসলে কী করেছি?",
+      "সঠিক কথা বলার কারণে মানুষ যখন আমার সম্পর্কে ভালো ধারণা ফিরিয়ে নেয়, তখন কি সেই ধারণা ফিরে পেতে আমি সত্যটাকে নরম করে ফেলি?"
+    ],
+    "lessonEn": "A good name earned among people can be withdrawn the day you speak the truth to them. The truth is not lessened by that, and neither are you.",
+    "lessonBn": "মানুষের মাঝে অর্জিত সুনাম ফিরিয়ে নেওয়া হতে পারে সেদিনই, যেদিন আপনি তাদের সত্য কথা বলবেন। তাতে সত্যের কিছু কমে না, আপনারও না।"
   }
 };
 
