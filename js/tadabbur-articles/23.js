@@ -4851,6 +4851,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "Until the Seizing Comes",
+          "bn": "পাকড়াও আসা পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "The verse opens with hatta, until, and the word looks backwards. The verse before it, 23:63, says the deniers' hearts are covered over from this, which Ibn Kathir explains as negligence and misguidance about the Qur'an, and that they have deeds besides that which they go on doing. At-Tabari reads 23:64 as the end point of that sentence: these disbelievers of Quraysh have deeds besides that which they keep doing, until the people of ease and insolence among them are seized with punishment. In his reading, until marks how long the habit runs.",
+            "bn": "আয়াতটি শুরু হয় হাত্তা দিয়ে, অর্থাৎ যতক্ষণ না। শব্দটা পেছনের দিকে তাকায়। আগের আয়াত ২৩:৬৩ বলেছে, অস্বীকারকারীদের অন্তর এ বিষয়ে ঢাকা পড়ে আছে। ইবন কাসীর ব্যাখ্যা করেন, কুরআন সম্পর্কে উদাসীনতা আর পথভ্রষ্টতাই সেই আবরণ। ওই আয়াত আরও বলেছে, এর বাইরেও তাদের আরও কাজ আছে, যা তারা করেই চলেছে। তাবারী ২৩:৬৪-কে সেই বাক্যেরই শেষ সীমা হিসেবে পড়েন। তাঁর ভাষায়: কুরাইশের এই কাফিরদের আরও কাজ আছে যা তারা করে যাচ্ছে, যতক্ষণ না তাদের মধ্যকার ভোগবিলাসী ও দম্ভী লোকেরা শাস্তিতে পাকড়াও হয়। তাঁর পাঠে হাত্তা বলে দেয়, অভ্যাসটা কতদিন চলবে।"
+          },
+          {
+            "en": "The verse then holds two moments, joined by a second idha. The first is the seizing: when We seize their affluent ones with punishment. The second follows on its heels: at once they are crying for help. The translation's at once carries the abruptness, and Ibn Kathir's abridged English renders it behold. Nothing stands between the blow and the cry in the wording of the verse. What the surrounding verses do with that cry, and how the commentators hear the sound itself, is what the sections below follow, one source at a time.",
+            "bn": "এরপর আয়াতে দুটি মুহূর্ত, মাঝখানে আরেকটি ইযা দিয়ে জোড়া। প্রথমটি পাকড়াও: যখন আমি তাদের বিত্তশালীদের শাস্তি দিয়ে ধরি। দ্বিতীয়টি আসে ঠিক তার পিছু পিছু: অমনি তারা সাহায্যের জন্য চিৎকার জুড়ে দেয়। অনুবাদের অমনি শব্দেই আকস্মিকতাটা ধরা আছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও এখানে বিস্ময়সূচক শব্দ ব্যবহার করেছে। আয়াতের শব্দে আঘাত আর চিৎকারের মাঝখানে আর কিছু নেই। আশপাশের আয়াত সেই চিৎকারের কী জবাব দেয়, আর তাফসীরকারেরা আওয়াজটাকে কীভাবে শোনেন, পরের অংশগুলো একটি একটি উৎস ধরে তা দেখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised on Ease and Plenty",
+          "bn": "আরাম আর প্রাচুর্যে বেড়ে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Mutrafihim, their affluent ones. Ma'arif al-Qur'an traces the word to tarf, comfort and prosperity. At-Tabari's paraphrase calls them the people of ni'ma and batar, ease and insolence, and he relays from Ibn Zayd that al-mutrafun are al-'uzama', the great ones. Al-Baghawi says: their rich and their chiefs. The Muyassar pairs the same two words at-Tabari used, the affluent and the people of batar among them. Ibn Kathir explains them as those who are happy and favoured in this world, in plenty and at ease.",
+            "bn": "মুতরাফীহিম, তাদের বিত্তশালীরা। মাআরিফুল কুরআন শব্দটির মূল খুঁজে পায় তারফ-এ, যার অর্থ আরাম ও সচ্ছলতা। তাবারী তাদের বলেন নি'মা ও বাতারের লোক, অর্থাৎ ভোগবিলাস আর দম্ভের মানুষ। ইবন যায়দ থেকে তিনি বর্ণনা করেন, মুতরাফূন মানে উযামা, বড় বড় লোক। বাগাভী বলেন: তাদের ধনী আর নেতারা। মুয়াসসারও তাবারীর সেই দুটি শব্দ পাশাপাশি রাখে: তাদের মধ্যকার বিলাসী আর দাম্ভিকেরা। ইবন কাসীরের ব্যাখ্যায় তারা দুনিয়ার সৌভাগ্যবান, নিয়ামতে ডুবে থাকা মানুষ।"
+          },
+          {
+            "en": "As-Sa'di gives the fullest portrait. Mutrafihim, he says, means their pampered ones, who were used to nothing but luxury, comfort and bliss, and whom hardships had never reached. When We seize them with punishment and they feel its touch, they scream and groan with pain, because something has struck them that runs against everything they were in. His explanation places the cause of the cry in the contrast itself. The blow does not land on people braced for it; it lands on people who had never had to brace for anything.",
+            "bn": "সবচেয়ে পূর্ণ ছবিটা আঁকেন সা'দী। তাঁর মতে মুতরাফীহিম মানে তাদের আদরে লালিত লোকেরা, যারা বিলাস, আরাম আর সুখ ছাড়া কিছুতে অভ্যস্ত ছিল না, কষ্ট যাদের কখনো ছুঁয়ে যায়নি। আমি যখন তাদের শাস্তি দিয়ে ধরি আর তারা তার স্পর্শ টের পায়, তখন তারা চিৎকার করে, যন্ত্রণায় কাতরায়। কারণ এমন কিছু তাদের উপর এসে পড়েছে, যা তাদের চেনা জীবনের সম্পূর্ণ উল্টো। সা'দী চিৎকারের কারণ খোঁজেন এই বৈপরীত্যের মধ্যেই। আঘাতটা পড়ছে না প্রস্তুত মানুষের উপর। পড়ছে এমন মানুষের উপর, যাদের কখনো কিছুর জন্য প্রস্তুত হতে হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Affluent Are Named",
+          "bn": "বিত্তশালীদের নাম কেন আলাদা"
+        },
+        "p": [
+          {
+            "en": "If the punishment falls on all the deniers, why name the affluent? Ma'arif al-Qur'an answers directly. The divine punishment, it says, descends on the unbelievers whether rich or poor. The rich are mentioned specially because they are the ones who make adequate arrangements to protect themselves against disasters and misfortunes. But when retribution comes from Allah, they find themselves totally helpless. The verse, on this reading, points at the group most confident in its defences and shows those defences failing in the moment they were built for.",
+            "bn": "শাস্তি যদি সব অস্বীকারকারীর উপরেই আসে, তবে আলাদা করে বিত্তশালীদের নাম কেন? মাআরিফুল কুরআন সরাসরি জবাব দেয়। আল্লাহর শাস্তি কাফিরদের উপর নামে, ধনী হোক বা গরিব। ধনীদের বিশেষভাবে উল্লেখ করার কারণ, বিপদ-আপদ থেকে নিজেদের বাঁচানোর পাকা বন্দোবস্ত তারাই করে রাখে। অথচ আল্লাহর পক্ষ থেকে শাস্তি এলে তারা নিজেদের পুরোপুরি অসহায় দেখতে পায়। এ পাঠ অনুযায়ী আয়াতটি আঙুল তোলে সেই দলের দিকে, নিজেদের প্রতিরক্ষায় যাদের ভরসা সবচেয়ে বেশি। আর দেখায়, যে মুহূর্তের জন্য সেই প্রতিরক্ষা গড়া, ঠিক তখনই তা ভেঙে পড়ে।"
+          },
+          {
+            "en": "Ibn Kathir sets two passages beside the verse. One is 73:11 to 73:13, where Allah speaks of the deniers who possess the good things of life and the little respite given them. The other is 38:3, on generations destroyed before, who cried out when there was no longer time for escape. They are cited here as he cites them. The same root appears earlier in this surah at 23:33, where it describes the leaders of an earlier people whom Allah had given ease in the life of this world; that verse is left to its own article.",
+            "bn": "ইবন কাসীর আয়াতটির পাশে দুটি অংশ রাখেন। একটি ৭৩:১১ থেকে ৭৩:১৩, যেখানে আল্লাহ বলেন সুখসামগ্রীর মালিক অস্বীকারকারীদের কথা, আর তাদের দেওয়া সামান্য অবকাশের কথা। অন্যটি ৩৮:৩, আগের ধ্বংস হয়ে যাওয়া প্রজন্মগুলোর কথা, যারা চিৎকার করেছিল যখন পালানোর সময় আর ছিল না। তিনি যেভাবে উল্লেখ করেছেন, এখানে সেভাবেই রাখা হলো। একই ধাতু এ সূরায় আগেও এসেছে, ২৩:৩৩ আয়াতে। সেখানে কথা আগের এক জাতির নেতাদের নিয়ে, যাদের আল্লাহ দুনিয়ার জীবনে স্বাচ্ছন্দ্য দিয়েছিলেন। সে আয়াতের আলোচনা তার নিজের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swords at Badr, or Hunger",
+          "bn": "বদরের তলোয়ার, নাকি ক্ষুধা"
+        },
+        "p": [
+          {
+            "en": "Which punishment does the verse mean? Al-Qurtubi and al-Baghawi report from Ibn 'Abbas that it is the sword on the day of Badr, and Ma'arif al-Qur'an gives the same from him, as an allusion to the defeat the Makkan unbelievers suffered at Badr. At-Tabari reaches Badr through other names. Mujahid, in his chain, says: by swords on the day of Badr. Ad-Dahhak, in his chain, says it means the people of Badr, whom Allah seized with punishment on that day.",
+            "bn": "কোন শাস্তির কথা বলছে আয়াত? কুরতুবী আর বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: বদরের দিনের তলোয়ার। মাআরিফুল কুরআনও তাঁর থেকে একই কথা আনে, মক্কার কাফিররা বদরে যে পরাজয়ের মুখোমুখি হয়েছিল তার ইঙ্গিত হিসেবে। তাবারী বদরে পৌঁছান অন্যদের সূত্রে। তাঁর সনদে মুজাহিদ বলেন: বদরের দিনের তলোয়ার দিয়ে। আর তাঁর সনদে দাহহাক বলেন, এর মানে বদরের লোকেরা, যাদের আল্লাহ সেদিন শাস্তি দিয়ে পাকড়াও করেছিলেন।"
+          },
+          {
+            "en": "The second view is hunger. Al-Qurtubi and al-Baghawi report from ad-Dahhak that it means the famine that came when the Prophet ﷺ prayed against the tribe of Mudar, and Allah tried them with drought. Ma'arif gives this view to some others, without a name. So ad-Dahhak stands on both sides in the books: at-Tabari's chain has him naming Badr, and al-Qurtubi and al-Baghawi have him naming the famine. Both reports are set down here as the books give them, and neither is preferred.",
+            "bn": "দ্বিতীয় মত ক্ষুধা। কুরতুবী আর বাগাভী দাহহাক থেকে বর্ণনা করেন, এর মানে সেই দুর্ভিক্ষ, যা এসেছিল যখন নবী ﷺ মুদার গোত্রের বিরুদ্ধে দোয়া করেছিলেন, আর আল্লাহ তাদের খরায় পরীক্ষা করেছিলেন। মাআরিফুল কুরআন এ মতটি কারও নাম না নিয়ে কিছু লোকের বলে উল্লেখ করে। ফলে বইগুলোতে দাহহাককে পাওয়া যায় দুই পক্ষেই। তাবারীর সনদে তিনি বদরের কথা বলেন, কুরতুবী আর বাগাভীর বর্ণনায় দুর্ভিক্ষের কথা। বইগুলো যেভাবে দিয়েছে, দুটি বর্ণনাই এখানে সেভাবে রাখা হলো, কোনোটিকে প্রাধান্য না দিয়ে।"
+          },
+          {
+            "en": "Ibn Jurayj, in at-Tabari and in al-Qurtubi, divides the verse between two groups. Those seized with punishment are those killed at Badr, in al-Qurtubi's wording (at-Tabari has: the punishment of the day of Badr); those who cry out are the ones in Makka. Al-Qurtubi says that this joins the two earlier views, and calls it hasan, good. Ibn Kathir and as-Sa'di name no event at all: the punishment of Allah overtakes those who lived in luxury, and they cry out. The Muyassar also keeps it general. These are readings set side by side, and this article does not settle between them.",
+            "bn": "তাবারী ও কুরতুবী দুজনের কাছেই ইবন জুরাইজ আয়াতটিকে দুই দলের মধ্যে ভাগ করেন। শাস্তিতে যাদের পাকড়াও করা হলো, কুরতুবীর ভাষায় তারা বদরে নিহতরা, আর তাবারীর ভাষায় এ হলো বদরের দিনের শাস্তি। আর যারা চিৎকার করে, তারা মক্কায় থেকে যাওয়া লোকেরা। কুরতুবী বলেন, এতে আগের দুটি মত এক জায়গায় মিলেছে, আর তিনি একে হাসান, অর্থাৎ ভালো বলেন। ইবন কাসীর আর সা'দী কোনো ঘটনার নামই নেন না। তাঁদের কথায়, বিলাসে ডুবে থাকা লোকদের আল্লাহর শাস্তি এসে ধরে, আর তারা চিৎকার করে ওঠে। মুয়াসসারও কথাটা সাধারণ রাখে। এগুলো পাশাপাশি রাখা কয়েকটি পাঠ, এ প্রবন্ধ এদের মধ্যে কোনো রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Press Hard Upon Mudar",
+          "bn": "মুদারের উপর কঠোর হও"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi quote the prayer: Allahumma-shdud wat'ataka 'ala Mudar, wa-j'alha 'alayhim sinina ka-sini Yusuf; Ma'arif cites al-Bukhari and Muslim. Al-Bukhari records it from Abu Huraira more than once in his Sahih, a collection of sound reports. Sahih al-Bukhari 2932 reads in full: \"Narrated Abu Huraira: The Prophet (ﷺ) used to recite the following invocations during Qunut: \"O Allah! Save Salama bin Hisham. O Allah! Save Al-Walid bin Al-Walid. O Allah! Save `Aiyash bin Rabi`a O Allah ! Save the weak Muslims. O Allah! Be very hard on Mudar tribe. O Allah! Afflict them with years (of famine) similar to the (famine) years of the time of Prophet Joseph.\"\"",
+            "bn": "কুরতুবী আর বাগাভী দোয়াটি আরবিতে উদ্ধৃত করেন: আল্লাহুম্মাশদুদ ওয়াত'আতাকা আলা মুদার, ওয়াজ'আলহা আলাইহিম সিনীনা কাসিনী ইউসুফ। মাআরিফুল কুরআন এর সূত্র দেয় বুখারী ও মুসলিম। বুখারী তাঁর সহীহ গ্রন্থে, অর্থাৎ বিশুদ্ধ বর্ণনার সংকলনে, আবু হুরায়রা (রাঃ) থেকে এটি একাধিক জায়গায় এনেছেন। সহীহ বুখারী ২৯৩২ নম্বর বর্ণনাটি পুরোটা এরকম: আবু হুরায়রা (রাঃ) বলেন, নবী ﷺ কুনূতে এ দোয়াগুলো পড়তেন: \"হে আল্লাহ, সালামা ইবন হিশামকে মুক্তি দাও। হে আল্লাহ, ওয়ালীদ ইবনুল ওয়ালীদকে মুক্তি দাও। হে আল্লাহ, আইয়াশ ইবন আবী রাবী'আকে মুক্তি দাও। হে আল্লাহ, দুর্বল মুমিনদের মুক্তি দাও। হে আল্লাহ, মুদারের উপর তোমার পাকড়াও কঠোর করো। হে আল্লাহ, ইউসুফের যুগের দুর্ভিক্ষের বছরগুলোর মতো বছর তাদের উপর চাপিয়ে দাও।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The order of that prayer is worth noticing. It begins by asking rescue for three men by name and for the weak Muslims, and only then turns to Mudar. Ma'arif adds a frame of its own: the Prophet ﷺ and his Companions, when they faced ill-treatment from the unbelievers, used to remain patient and never complained, and only when their suffering became unbearable did he invoke punishment on them. That is Ma'arif's account of the circumstances, and it is reported here as Ma'arif's.",
+            "bn": "দোয়াটির ক্রম লক্ষ করার মতো। শুরু হয় নাম ধরে তিনজন মানুষ আর দুর্বল মুসলিমদের মুক্তি চেয়ে। তারপরেই কেবল তা মুদারের দিকে ফেরে। মাআরিফুল কুরআন নিজের পক্ষ থেকে একটা প্রেক্ষাপট যোগ করে। কাফিরদের নির্যাতনের মুখে নবী ﷺ ও তাঁর সাহাবীরা ধৈর্য ধরতেন, কখনো অভিযোগ করতেন না। কষ্ট যখন সহ্যের সীমা ছাড়িয়ে গেল, কেবল তখনই তিনি তাদের উপর শাস্তির দোয়া করলেন। এটা পরিস্থিতির বিবরণ হিসেবে মাআরিফুল কুরআনের নিজের বক্তব্য, আর এখানে সেভাবেই উল্লেখ করা হলো।"
+          },
+          {
+            "en": "What followed is told by the commentators who give the famine view. Al-Qurtubi says Allah tried them with drought and hunger until they ate bones, carrion, dogs and carcasses, and wealth and children perished. Al-Baghawi says they were tried with drought until they ate dogs and carcasses. Ma'arif says they were forced to eat dead animals, cats and dogs. These details belong to those books; al-Bukhari's entry quoted above gives the prayer, not its aftermath, and it does not mention this verse.",
+            "bn": "এরপর কী ঘটেছিল, তা বলেন দুর্ভিক্ষের মত পোষণকারী তাফসীরকারেরা। কুরতুবীর বর্ণনায়, আল্লাহ তাদের খরা আর ক্ষুধায় পরীক্ষা করলেন। শেষে তারা হাড়, মরা প্রাণী, কুকুর আর পচা মড়া খেতে লাগল, আর ধনসম্পদ ও সন্তানেরা ধ্বংস হলো। বাগাভীর বর্ণনায়, খরার পরীক্ষায় পড়ে তারা কুকুর আর পচা মড়া খেয়েছিল। মাআরিফুল কুরআন বলে, তারা মরা প্রাণী, বিড়াল আর কুকুর খেতে বাধ্য হয়েছিল। এসব খুঁটিনাটি ওই বইগুলোর। উপরে উদ্ধৃত বুখারীর বর্ণনায় আছে দোয়াটুকু, পরের ঘটনা নয়, আর তাতে এ আয়াতের উল্লেখও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Prayer, Not a Pattern",
+          "bn": "তাঁর দোয়া, আমাদের ছাঁচ নয়"
+        },
+        "p": [
+          {
+            "en": "The prayer against Mudar was the Prophet's ﷺ own act, in his own situation, under the pressure Ma'arif describes. It is not offered here as a model for cursing anyone living, and none of the sources fetched for this verse draws such a rule from it. Al-Bukhari also records, in an entry not attached to this verse (Sahih al-Bukhari 4560), Abu Huraira saying that the Prophet ﷺ used to curse certain Arab tribes by name in some of his Fajr prayers, until Allah revealed: not for you is the decision (3:128).",
+            "bn": "মুদারের বিরুদ্ধে দোয়া ছিল নবী ﷺ-এর নিজের কাজ, তাঁর নিজের পরিস্থিতিতে, মাআরিফুল কুরআন যে চাপের কথা বলে তার মধ্যে। কোনো জীবিত মানুষকে অভিশাপ দেওয়ার নমুনা হিসেবে এখানে একে আনা হয়নি। এ আয়াতের জন্য সংগৃহীত কোনো উৎসও এ থেকে এমন কোনো বিধান বের করেনি। বুখারী আরেকটি বর্ণনাও এনেছেন, যা এ আয়াতের সঙ্গে যুক্ত নয় (সহীহ বুখারী ৪৫৬০)। তাতে আবু হুরায়রা (রাঃ) বলেন, নবী ﷺ কোনো কোনো ফজরের নামাজে কয়েকটি আরব গোত্রের নাম ধরে লানত করতেন, যতক্ষণ না আল্লাহ নাযিল করলেন: সিদ্ধান্তের কোনো এখতিয়ার তোমার নেই (৩:১২৮)।"
+          },
+          {
+            "en": "The tafsirs here do not link that report to 23:64, and neither does this article; it is noted only because it shows the matter was Allah's to decide. The verse describes what the commentators say it describes: the leaders of Quraysh who rejected the Prophet ﷺ, seized at Badr, or by famine, or by a punishment left unnamed. It licenses nothing against any living person, any community, the wealthy as a class or any state, and gives no one the right to call a present-day disaster its fulfilment.",
+            "bn": "এখানকার তাফসীরগুলো ওই বর্ণনাকে ২৩:৬৪-এর সঙ্গে জোড়েনি, এ প্রবন্ধও জোড়ে না। উল্লেখ করা হলো শুধু এটুকু দেখাতে যে বিষয়টির ফয়সালা ছিল আল্লাহর হাতে। তাফসীরকারেরা যা বলেন, আয়াতটি তারই বর্ণনা দেয়: কুরাইশের যে নেতারা নবী ﷺ-কে প্রত্যাখ্যান করেছিল, তারা পাকড়াও হলো বদরে, কিংবা দুর্ভিক্ষে, কিংবা এমন শাস্তিতে যার নাম বলা হয়নি। কোনো জীবিত মানুষ, কোনো সম্প্রদায়, ধনীদের গোটা শ্রেণি বা কোনো রাষ্ট্রের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো বিপর্যয়কে এ আয়াতের পূর্ণতা বলে ঘোষণা করার অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lowing Like a Bull",
+          "bn": "ষাঁড়ের মতো গর্জন"
+        },
+        "p": [
+          {
+            "en": "Yaj'arun. At-Tabari explains: they clamour and cry for help against the punishment that has come down on them, and he adds that ju'ar is perhaps the raising of the voice, as a bull bellows. He cites a line of al-A'sha: yurawihu min salawati l-maliki, tawran sujudan wa-tawran ju'ara, he alternates in his prayers to the King, now prostrate, now crying aloud (our translation). Al-Qurtubi gives the root as raising the voice in supplication, as the bull does, and quotes al-Jawhari: ju'ar is like khuwar, lowing; ja'ara the bull, it cried out.",
+            "bn": "ইয়াজ'আরূন। তাবারী ব্যাখ্যা করেন: তাদের উপর নেমে আসা শাস্তি থেকে বাঁচতে তারা হইচই করে, সাহায্যের জন্য চেঁচায়। তিনি যোগ করেন, জুআর সম্ভবত গলা চড়ানো, যেমন ষাঁড় ডাকে। এর সাক্ষ্যে তিনি আ'শার একটি চরণ আনেন, যার অর্থ: রাজাধিরাজের উদ্দেশে নামাজে সে পালা করে চলে, কখনো সিজদায়, কখনো উচ্চস্বরে ফরিয়াদে (আমাদের অনুবাদ)। কুরতুবীর মতে শব্দটির মূল অর্থ দোয়ায় কাকুতি করে গলা চড়ানো, যেমন ষাঁড় করে। তিনি জাওহারীর কথা আনেন: জুআর খুওয়ারের মতো, অর্থাৎ গরুর ডাক। জাআরাস সাওর মানে ষাঁড়টি ডেকে উঠল।"
+          },
+          {
+            "en": "Al-Qurtubi adds the human use: ja'ara the man to Allah, meaning he beseeched Him in supplication. In the poet's line the same word is devotion, a man who calls aloud between his prostrations. So the sound is not wrong in itself; calling out to Allah is what the word means at its root. In this verse the cry is raised only after the seizing has come, and the commentators gloss it with words of panic and rescue-seeking, which the rest of this article follows.",
+            "bn": "কুরতুবী মানুষের বেলায় শব্দটির ব্যবহারও দেখান: জাআরার রাজুলু ইলাল্লাহ, অর্থাৎ লোকটি দোয়ায় আল্লাহর কাছে কাকুতি-মিনতি করল। কবির চরণে একই শব্দ ইবাদতের ভাষা: এক মানুষ, যে দুই সিজদার ফাঁকে উচ্চস্বরে ডাকে। তাই আওয়াজটা নিজে দোষের নয়। আল্লাহকে ডেকে ওঠাই শব্দটির মূল অর্থ। এ আয়াতে কিন্তু চিৎকার ওঠে পাকড়াও এসে পড়ার পরে। আর তাফসীরকারেরা তার ব্যাখ্যা দেন আতঙ্ক আর উদ্ধার চাওয়ার শব্দে, প্রবন্ধের বাকি অংশ সেদিকেই এগোয়।"
+          },
+          {
+            "en": "The glosses gather around that sense. Ibn 'Abbas, in at-Tabari: yastaghithun, they cry for rescue. Ar-Rabi' ibn Anas and Ibn Zayd, both in at-Tabari: yajza'un, they panic. Al-Baghawi joins the strands: they clamour, panic and cry for rescue. Ibn Kathir: they scream and call for help. The Muyassar: they raise their voices, humbling themselves, seeking help. As-Sa'di: they scream and groan with pain. None of these glosses describes a turning of the heart; each describes a voice raised under a blow that has already landed.",
+            "bn": "ব্যাখ্যাগুলো এ অর্থের চারপাশেই জড়ো হয়। তাবারীতে ইবন আব্বাস (রাঃ): ইয়াসতাগীসূন, তারা উদ্ধারের জন্য ফরিয়াদ করে। তাবারীতেই রাবী ইবন আনাস আর ইবন যায়দ: ইয়াজযাঊন, তারা আতঙ্কে অস্থির হয়। বাগাভী সব সুতো এক করেন: তারা হইচই করে, অস্থির হয়, উদ্ধার চায়। ইবন কাসীর: তারা চেঁচায় আর সাহায্য চায়। মুয়াসসার: তারা কাকুতি করে গলা চড়ায়, সাহায্য চায়। সা'দী: তারা চিৎকার করে, যন্ত্রণায় কাতরায়। এর কোনোটিই অন্তরের ফিরে আসার বর্ণনা নয়। প্রতিটিই এমন আঘাতের নিচে চড়ে ওঠা গলার বর্ণনা, যা আগেই এসে পড়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cry Raised Too Late",
+          "bn": "বড্ড দেরিতে ওঠা ফরিয়াদ"
+        },
+        "p": [
+          {
+            "en": "Qatada, in al-Qurtubi, says they shriek out repentance and it is not accepted from them. The very next verse gives the reply in Allah's own words: \"Do not cry out today. Indeed, by Us you will not be helped\" (23:65). Ibn Kathir explains it: no one is going to save you from what has happened to you, whether you scream aloud or remain silent; there is no escape and no way out. Then 23:66 names what came before the cry, the verses recited to them, and that verse has its own article.",
+            "bn": "কুরতুবীতে কাতাদা বলেন, তারা চিৎকার করে তওবা করে, কিন্তু তাদের কাছ থেকে তা কবুল করা হয় না। ঠিক পরের আয়াত আল্লাহর নিজের ভাষায় জবাব দেয়: \"আজ চিৎকার করো না, আমার কাছ থেকে তোমরা সাহায্য পাবে না\" (২৩:৬৫)। ইবন কাসীর এর ব্যাখ্যা দেন: তোমাদের উপর যা ঘটেছে তা থেকে কেউ তোমাদের বাঁচাবে না, চিৎকার করো বা চুপ থাকো। কোনো পালানোর পথ নেই, বেরোনোর রাস্তা নেই। তারপর ২৩:৬৬ জানায় চিৎকারের আগে কী ছিল: তাদের সামনে পড়ে শোনানো আয়াত। সে আয়াতের আলোচনা তার নিজের প্রবন্ধে।"
+          },
+          {
+            "en": "A few verses earlier, at 23:60, the surah describes believers who give what they give while their hearts are fearful, because they will return to their Lord. That verse has its own article, but the two pictures stand in one passage: fear felt while giving, and a cry raised only once seized. Ma'arif notes the punishment falls on rich and poor alike, so ease itself is not what the verse condemns. The question it leaves is whether comfort has become a reason to put off turning to Allah.",
+            "bn": "কয়েক আয়াত আগে, ২৩:৬০-এ, সূরাটি এমন মুমিনদের কথা বলে, যারা যা দেওয়ার দেয়, অথচ তাদের অন্তর ভয়ে কাঁপে, কারণ তাদের রবের কাছে ফিরতে হবে। সে আয়াতের আলোচনা তার নিজের প্রবন্ধে। তবু একই অংশে দুটি ছবি পাশাপাশি দাঁড়িয়ে: দান করার সময়েই ভয়, আর পাকড়াও হওয়ার পরে তবেই চিৎকার। মাআরিফুল কুরআন মনে করিয়ে দেয়, শাস্তি ধনী-গরিব সবার উপর আসে। কাজেই স্বাচ্ছন্দ্য নিজে এ আয়াতের নিন্দার বিষয় নয়। প্রশ্নটা থেকে যায় অন্যখানে: আরাম কি আমার কাছে আল্লাহর দিকে ফেরা পিছিয়ে দেওয়ার অজুহাত হয়ে উঠেছে?"
+          }
+        ]
+      }
+    ]
+  },
   "23:66": {
     "sections": [
       {

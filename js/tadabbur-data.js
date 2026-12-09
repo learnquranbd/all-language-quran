@@ -49351,6 +49351,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "One day your whole life will feel like a day or less; keep an honest account of it now, while each day can still be filled with what lasts.",
     "lessonBn": "একদিন গোটা জীবনটাকে মনে হবে একটা দিন বা তারও কম। তাই এখনই এর সৎ হিসাব রাখুন, যতক্ষণ প্রতিটি দিনকে স্থায়ী কিছু দিয়ে ভরে তোলা যায়।"
+  },
+  "23:64": {
+    "reflectionEn": "The verse is short. When the punishment seizes those who have lived the softest lives, they suddenly cry out, and the word chosen is the sound of a bull bellowing: loud, raw and helpless. These same people had heard the verses recited and walked away from them. Their cry comes only when the blow lands, and the very next verse answers it: do not cry out today. Ease itself is not the danger. The danger is a comfort that lets me put off turning to God until I have no other choice. The people this surah praised a few verses earlier were afraid while they were still giving. So when I call on Him, is it only in the crisis, or already in the calm?",
+    "reflectionBn": "আয়াতটি ছোট। যারা সবচেয়ে আরামে জীবন কাটিয়েছে, শাস্তি যখন তাদের পাকড়াও করে, তখন হঠাৎ তারা চিৎকার করে ওঠে। আর এখানে বাছাই করা শব্দটি ষাঁড়ের ডাকের আওয়াজ: উঁচু, কর্কশ, অসহায়। এরাই তো আয়াত পড়ে শোনানোর সময় মুখ ফিরিয়ে চলে গিয়েছিল। আঘাত এসে পড়ার পরেই কেবল তাদের গলা ফোটে, আর ঠিক পরের আয়াতই তার জবাব দেয়: আজ আর চিৎকার করো না। আরাম নিজে বিপদ নয়। বিপদ হলো সেই স্বস্তি, যা আমাকে আল্লাহর দিকে ফেরা পিছিয়ে রাখতে দেয়, যতক্ষণ না আর কোনো উপায় থাকে। কয়েক আয়াত আগে এ সূরা যাদের প্রশংসা করেছে, তারা দান করার সময়েই ভয়ে কাঁপত। তাহলে আমি তাঁকে ডাকি কখন? কেবল সংকটে, নাকি শান্ত দিনেও?",
+    "pointsEn": [
+      "When did I last turn to God with real urgency, and was something going wrong for me at the time?",
+      "Which comfort in my life most easily lets me postpone a change I already know I need to make?",
+      "If my ease were taken from me tomorrow, what would I wish I had already said to Him?",
+      "Do my prayers in a calm week carry any of the earnestness of my prayers in a hard one?",
+      "What would it look like this week to be afraid while I still have plenty, rather than only after it is gone?"
+    ],
+    "pointsBn": [
+      "শেষবার কবে আমি সত্যিকারের ব্যাকুলতা নিয়ে আল্লাহর দিকে ফিরেছি? তখন কি আমার জীবনে কিছু একটা খারাপ যাচ্ছিল?",
+      "আমার জীবনের কোন আরামটা সবচেয়ে সহজে আমাকে এমন একটা পরিবর্তন পিছিয়ে রাখতে দেয়, যা দরকার বলে আমি আগেই জানি?",
+      "কাল যদি আমার স্বস্তি কেড়ে নেওয়া হয়, তাঁকে কোন কথাটা আগেই বলে রাখিনি বলে আফসোস হবে?",
+      "শান্ত সপ্তাহের দোয়ায় কি কঠিন সপ্তাহের দোয়ার আকুতির কিছুটাও থাকে?",
+      "হাতে প্রাচুর্য থাকতেই ভয় রাখা, সব চলে যাওয়ার পরে নয়: এ সপ্তাহে সেটা আমার জীবনে দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Do not wait for a crisis to cry out to God; turn to Him earnestly while life is easy, because a plea held back until the blow falls may come too late.",
+    "lessonBn": "আল্লাহকে ডাকতে সংকটের অপেক্ষা করবেন না। জীবন যখন সহজ, তখনই আন্তরিকভাবে তাঁর দিকে ফিরুন, কারণ আঘাত আসা পর্যন্ত জমিয়ে রাখা ফরিয়াদ হয়তো বড্ড দেরিতে পৌঁছাবে।"
   }
 };
 
