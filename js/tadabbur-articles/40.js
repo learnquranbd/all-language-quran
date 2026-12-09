@@ -2855,6 +2855,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason Behind 'Follow Me'",
+          "bn": "'অনুসরণ করো'-র পেছনের কারণ"
+        },
+        "p": [
+          {
+            "en": "Ya qawmi, innama hadhihi al-hayatu ad-dunya mata', wa inna al-akhirata hiya dar al-qarar: O my people, this worldly life is only an enjoyment, and the Hereafter, that is the home of settlement. The speaker is the man who believed, from Fir'awn's own family, whose plea runs through this part of the surah. One verse earlier, in 40:38, he had asked his people to follow him so that he might guide them to the way of right conduct. This verse begins to say why that way is worth taking.",
+            "bn": "ইয়া কাওমি, ইন্নামা হাযিহিল হায়াতুদ দুনইয়া মাতা, ওয়া ইন্নাল আখিরাতা হিয়া দারুল কারার: হে আমার জাতি, দুনিয়ার এই জীবন কেবলই ভোগের সামগ্রী, আর আখিরাত, সেটাই স্থায়ী বসবাসের ঘর। কথাগুলো বলছেন ফেরাউনের নিজের পরিবারের সেই ঈমানদার মানুষটি, সূরার এ অংশজুড়ে যাঁর আবেদন চলছে। ঠিক একটি আয়াত আগে, ৪০:৩৮-এ, তিনি জাতিকে বলেছিলেন তাঁকে অনুসরণ করতে, তিনি তাদের সঠিক পথ দেখাবেন। সে পথ কেন ধরার মতো, এ আয়াত থেকে তিনি তা বলতে শুরু করেন।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir files 40:38 to 40:40 together and adds one note on the call to follow. The man's sabil ar-rashad, the way of right conduct, stands in contrast, it says, to Fir'awn's claim in 40:29 that he guides his people only to the path of right policy. The note is recorded here as it is given. What this verse adds is the ground of the call. Before saying where the right way leads, the man says what the other way is made of: an enjoyment that does not last.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৪০:৩৮ থেকে ৪০:৪০ পর্যন্ত একসঙ্গে আলোচনা করে, আর অনুসরণের ডাক নিয়ে একটি মন্তব্য যোগ করে। সেখানে বলা হয়েছে, মানুষটির সাবীলুর রাশাদ, অর্থাৎ সঠিক আচরণের পথ, ৪০:২৯-এ ফেরাউনের দাবির বিপরীতে দাঁড়ায়। ফেরাউন দাবি করেছিল, সে তাদের কেবল সঠিক নীতির পথই দেখায়। মন্তব্যটি যেভাবে আছে, এখানে সেভাবেই রাখা হলো। এ আয়াত নতুন যা দেয় তা হলো ডাকের ভিত্তি। সঠিক পথ কোথায় নিয়ে যায়, তা বলার আগে তিনি বলে নেন অন্য পথটা কী দিয়ে গড়া: এমন এক ভোগ, যা টেকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The World That Barred Them",
+          "bn": "যে দুনিয়া পথ আটকে রেখেছিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens his Arabic gloss with a frame before he explains a single word. Then, he says, the man set about making them renounce the world which they had preferred over the Hereafter, and which had barred them from believing the messenger of Allah, Musa (AS). Two clauses carry the frame. They had preferred it, atharuha, and it had blocked them, saddathum. On this reading the world in the verse is not a general topic. It is the particular thing that stood between these people and belief.",
+            "bn": "কোনো শব্দের ব্যাখ্যায় যাওয়ার আগেই ইবন কাসীর তাঁর আরবি তাফসীরে একটি কাঠামো দাঁড় করান। তিনি বলেন, এরপর মানুষটি তাদের মন সেই দুনিয়া থেকে ফেরাতে চাইলেন, যাকে তারা আখিরাতের উপরে স্থান দিয়েছিল, আর যা তাদের আল্লাহর রাসূল মূসা (আঃ)-কে বিশ্বাস করা থেকে আটকে রেখেছিল। দুটি বাক্যাংশে কাঠামোটা ধরা আছে। তারা একে প্রাধান্য দিয়েছিল, আসারূহা। আর এটি তাদের পথ রুদ্ধ করেছিল, সাদ্দাতহুম। এভাবে পড়লে আয়াতের দুনিয়া কোনো সাধারণ আলোচ্য বিষয় নয়। এ সেই নির্দিষ্ট জিনিস, যা এই মানুষগুলো আর ঈমানের মাঝখানে দাঁড়িয়ে ছিল।"
+          },
+          {
+            "en": "Read that way, the verse is aimed at a cause rather than a symptom. The man had already warned his people, in 40:30 and 40:31, of what came upon earlier nations. Here he turns from what lay outside them to what was holding them from within. The English abridgement renders Ibn Kathir's verb as 'sought to make them shun this world'. The aim, on this framing, is to loosen a grip, so that what Musa (AS) had brought could be heard without the world standing in front of it.",
+            "bn": "এভাবে দেখলে আয়াতটি উপসর্গ নয়, কারণকেই লক্ষ্য করে। মানুষটি আগেই ৪০:৩০ ও ৪০:৩১-এ তাঁর জাতিকে সতর্ক করেছিলেন, আগের জাতিগুলোর উপর কী নেমে এসেছিল। এখানে তিনি বাইরের ঘটনা ছেড়ে নজর দেন ভেতরের সেই টানের দিকে, যা তাদের আটকে রেখেছিল। ইংরেজি সংক্ষিপ্ত সংস্করণ ইবন কাসীরের ক্রিয়াটির অর্থ করেছে এভাবে: তিনি চাইলেন তারা যেন এই দুনিয়া থেকে মুখ ফেরায়। এ ব্যাখ্যায় লক্ষ্য হলো একটা মুঠো আলগা করা। তাহলে মূসা (আঃ) যা এনেছিলেন, তা শোনা যাবে, সামনে দুনিয়া এসে আড়াল করে দাঁড়াবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hastened Life, Fixed Term",
+          "bn": "আগাম পাওয়া জীবন, বাঁধা মেয়াদ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari restates the opening restriction in his own words: this worldly life is nothing but an enjoyment. He describes that life as al-'ajila, the hastened, 'which has been hastened to you in this abode'. The verse's demonstrative, hadhihi, this, points at the life his hearers were living as he spoke, and at-Tabari's adjective puts the stress on timing. It is the life given first, ahead of the other, and what arrives first is easily mistaken for what has come to stay.",
+            "bn": "আয়াতের শুরুর 'কেবলই' কথাটি তাবারী নিজের ভাষায় ঘুরিয়ে বলেন: দুনিয়ার এ জীবন ভোগের সামগ্রী ছাড়া আর কিছু নয়। জীবনটিকে তিনি বলেন আল-আজিলা, অর্থাৎ তাড়াতাড়ি দেওয়া জীবন, 'যা এই ঘরে তোমাদের আগেভাগে দিয়ে দেওয়া হয়েছে'। আয়াতের হাযিহি, এই, শব্দটি ইশারা করে সেই জীবনের দিকে, যা শ্রোতারা তখন যাপন করছিল। আর তাবারীর বিশেষণটি জোর দেয় সময়ের উপর। এ জীবন আগে দেওয়া, অন্যটির আগেভাগে। আর যা আগে হাতে আসে, তাকে সহজেই চিরকাল থাকার জিনিস বলে ভুল হয়।"
+          },
+          {
+            "en": "Then at-Tabari says what kind of enjoyment it is: mata' that you enjoy ila ajalin antum balighuhu, until a term you are going to reach, and then you die and it passes away from you. Al-Baghawi's gloss is shorter and close to it: mut'a, an enjoyment you benefit from for a period, and then it is cut off. Both treat mata' as something used for a time rather than something kept. Neither says it is worthless while it lasts. Both say it has an end written into it.",
+            "bn": "এরপর তাবারী বলেন ভোগটা কেমন: এমন মাতা, যা তোমরা ভোগ করবে ইলা আজালিন আনতুম বালিগূহু, এমন এক মেয়াদ পর্যন্ত যেখানে তোমরা পৌঁছাবেই। তারপর তোমরা মারা যাবে, আর তা তোমাদের কাছ থেকে চলে যাবে। বাগাভীর ব্যাখ্যা আরও ছোট, তবে কাছাকাছি: মুত'আ, এমন ভোগ যা থেকে তোমরা কিছুকাল উপকার নাও, তারপর তা ছিন্ন হয়ে যায়। দুজনের কাছেই মাতা হলো কিছু সময়ের জন্য ব্যবহারের জিনিস, ধরে রাখার জিনিস নয়। কেউই বলেন না, যতদিন আছে ততদিন তা মূল্যহীন। দুজনেই বলেন, এর ভেতরেই একটা শেষ লেখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Little, and Soon Gone",
+          "bn": "অল্প, আর শিগগিরই শেষ"
+        },
+        "p": [
+          {
+            "en": "The commentators agree on what mata' means here; they differ in what they stress. Ibn Kathir stresses smallness and speed, and he stacks the words: qalila, za'ila, faniya, little, passing, perishing, and then 'an qarib, soon, it goes, vanishes and dwindles away. Al-Qurtubi and as-Sa'di both say qalilan, a little, and then give a verb of ending: it is cut off. As-Sa'di adds tadmahill, it fades. The Muyassar says that people enjoy it a little, and then it ends and passes.",
+            "bn": "মাতা শব্দের অর্থে তাফসীরকারেরা একমত। পার্থক্য শুধু কে কোথায় জোর দেন, তাতে। ইবন কাসীর জোর দেন স্বল্পতা আর দ্রুততার উপর, আর শব্দের পর শব্দ সাজান: কালীলা, যাইলা, ফানিয়া, অর্থাৎ অল্প, চলে যাওয়া, নিঃশেষ হওয়া। তারপর আন কারীব, শিগগিরই, তা চলে যায়, মিলিয়ে যায়, ক্ষয়ে ক্ষয়ে শেষ হয়। কুরতুবী আর সা'দী দুজনেই বলেন কালীলান, অল্প কিছুকাল, তারপর আনেন শেষ হওয়ার একটি ক্রিয়া: তা ছিন্ন হয়ে যায়। সা'দী যোগ করেন তাদমাহিল্ল, তা ফিকে হয়ে মিলিয়ে যায়। মুয়াসসার বলে, মানুষ অল্প কিছুদিন এর স্বাদ নেয়, তারপর তা ফুরিয়ে যায়, বিলীন হয়।"
+          },
+          {
+            "en": "At-Tabari's stress falls elsewhere. He places the ending in the hearer: then you die, and it passes away from you. On his wording the world may well go on after a person; what ends is that person's share of it. Ibn Kathir places the ending in the world itself, which dwindles and goes. The two readings meet. Whether the enjoyment leaves the man or the man leaves the enjoyment, the meeting is brief, and the believer in Fir'awn's court wanted his people to see that before the term arrived.",
+            "bn": "তাবারীর জোর অন্য জায়গায়। তিনি শেষটা রাখেন শ্রোতার মধ্যে: তারপর তোমরা মারা যাবে, আর তা তোমাদের কাছ থেকে চলে যাবে। তাঁর ভাষা অনুযায়ী দুনিয়া হয়তো মানুষের পরেও থেকে যায়, শেষ হয় কেবল তাতে সেই মানুষের ভাগটুকু। ইবন কাসীর শেষটা রাখেন দুনিয়ার ভেতরেই, যা ক্ষয়ে ক্ষয়ে চলে যায়। দুটি পাঠ শেষে এক জায়গায় মেলে। ভোগ মানুষকে ছেড়ে যাক, বা মানুষ ভোগকে, দেখা হওয়ার সময়টা ছোট। ফেরাউনের দরবারের ঈমানদার মানুষটি চাইছিলেন, মেয়াদ ফুরোনোর আগেই তাঁর জাতি কথাটা দেখুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Thing to Lean On",
+          "bn": "যার উপর ভর দেওয়া চলে না"
+        },
+        "p": [
+          {
+            "en": "Three of the commentaries draw a practical conclusion inside the gloss itself. The Muyassar says: fa-yanbaghi alla tarkanu ilayha, so you ought not to lean on it. As-Sa'di says: so let it not delude you and beguile you away from what you were created for. At-Tabari, once he has described the lasting home, says: fa-laha fa'malu, wa iyyaha fatlubu, so work for it, and seek it. The first two warn against a posture towards this life. The third points to a task within it.",
+            "bn": "তিনটি তাফসীর ব্যাখ্যার ভেতরেই একটা ব্যবহারিক সিদ্ধান্ত টানে। মুয়াসসার বলে: ফা-ইয়াম্বাগী আল্লা তারকানূ ইলাইহা, তাই এর উপর ভর দেওয়া তোমাদের উচিত নয়। সা'দী বলেন: তাই তা যেন তোমাদের ধোঁকা না দেয়, যে কাজের জন্য তোমাদের সৃষ্টি করা হয়েছে তা থেকে ভুলিয়ে না রাখে। আর স্থায়ী ঘরের বর্ণনা শেষ করে তাবারী বলেন: ফা-লাহা ফা'মালূ, ওয়া ইয়্যাহা ফাতলুবূ, তাই তার জন্যই আমল করো, তাকেই খোঁজো। প্রথম দুটি কথা সতর্ক করে এ জীবনের প্রতি একটা ভঙ্গি নিয়ে। তৃতীয়টি দেখিয়ে দেয় এ জীবনের ভেতরের একটা দায়িত্ব।"
+          },
+          {
+            "en": "None of them calls the enjoyment unlawful, and none tells the hearer to refuse it. The language is of leaning, of being deluded, of being drawn away from a purpose. That shapes how the verse is read. On Ibn Kathir's framing, the man's people were not faulted for having a world; they were faulted for preferring it until it stood between them and belief. The commentaries that turn to the reader keep the same line. The warning is about where the weight rests, not about whether the enjoyment is touched.",
+            "bn": "এদের কেউই ভোগকে হারাম বলেন না, কেউই শ্রোতাকে তা প্রত্যাখ্যান করতে বলেন না। ভাষাটা হলো ভর দেওয়ার, ধোঁকা খাওয়ার, উদ্দেশ্য থেকে সরে যাওয়ার। আয়াতটি কীভাবে পড়তে হবে, এ থেকেই তা ঠিক হয়। ইবন কাসীরের কাঠামো অনুযায়ী মানুষটির জাতির দোষ এ নয় যে তাদের দুনিয়া ছিল। দোষ হলো, তারা একে এতটাই প্রাধান্য দিয়েছিল যে তা তাদের আর ঈমানের মাঝখানে দাঁড়িয়ে গিয়েছিল। যে তাফসীরগুলো সরাসরি পাঠকের দিকে ফেরে, সেগুলোও একই রেখা ধরে রাখে। সতর্কতা ভোগ ছোঁয়া নিয়ে নয়, ভরটা কোথায় রাখা হলো তা নিয়ে।"
+          },
+          {
+            "en": "One verb runs through both sides of the argument. Ibn Kathir says the people had preferred the world, atharuha, over the Hereafter. As-Sa'di and the Muyassar, in nearly the same words, say that the hearers ought to prefer the Hereafter, an tu'thiruha, and do for it the work that will bring them happiness there. On these glosses the man is not asking his people to stop preferring. He is asking them to change what they prefer, and to let their work follow the change.",
+            "bn": "যুক্তির দুই দিকেই একটি ক্রিয়া ঘুরে ফিরে আসে। ইবন কাসীর বলেন, জাতিটি দুনিয়াকে আখিরাতের উপর প্রাধান্য দিয়েছিল, আসারূহা। সা'দী আর মুয়াসসার প্রায় একই ভাষায় বলেন, শ্রোতাদের উচিত আখিরাতকে প্রাধান্য দেওয়া, আন তু'সিরূহা, আর তার জন্য এমন আমল করা যা সেখানে তাদের সৌভাগ্যবান করবে। এই ব্যাখ্যাগুলো অনুযায়ী মানুষটি জাতিকে প্রাধান্য দেওয়া ছেড়ে দিতে বলছেন না। তিনি বলছেন প্রাধান্যের জিনিসটাই বদলে নিতে, আর সেই বদলের সঙ্গে আমলকেও এগিয়ে নিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Moving On From There",
+          "bn": "যেখান থেকে আর সরে যাওয়া নেই"
+        },
+        "p": [
+          {
+            "en": "Then the second half: dar al-qarar. Al-Qurtubi glosses qarar as al-istiqrar wa-l-khulud, settling and permanence. Al-Baghawi says only: the home that does not pass away. Ibn Kathir widens the picture: the home that has no passing, from which there is no moving, and no setting out from it to anywhere else. As-Sa'di calls it mahall al-iqama, the place of residence, and manzil as-sukun wa-l-istiqrar, the lodging of stillness and settling. The Muyassar also speaks of the place of residence in which you settle.",
+            "bn": "এবার আয়াতের দ্বিতীয় অংশ: দারুল কারার। কুরতুবী কারার-এর অর্থ করেন আল-ইসতিকরার ওয়াল খুলূদ, অর্থাৎ থিতু হওয়া আর চিরস্থায়িত্ব। বাগাভী শুধু বলেন: যে ঘর বিলীন হয় না। ইবন কাসীর ছবিটা আরও বড় করেন: যে ঘরের কোনো বিলয় নেই, যেখান থেকে কোথাও স্থানান্তর নেই, অন্য কোনো দিকে যাত্রা করে বেরিয়ে যাওয়াও নেই। সা'দী একে বলেন মাহাল্লুল ইকামা, বসবাসের জায়গা, আর মানযিলুস সুকূনি ওয়াল ইসতিকরার, প্রশান্তি আর থিতু হওয়ার মঞ্জিল। মুয়াসসারও বলে বসবাসের সেই জায়গার কথা, যেখানে তোমরা স্থির হয়ে থাকবে।"
+          },
+          {
+            "en": "At-Tabari's two glosses mirror each other almost word for word. Of this life he says: thumma tamutuna wa tazulu 'ankum, then you die, and it passes away from you. Of the Hereafter he says: fa-la tamutuna wa la tazulu 'ankum, so you do not die, and it does not pass away from you. The same two verbs return with a negative placed in front of each. On his reading, whatever made the first life short is exactly what is taken away in the second.",
+            "bn": "তাবারীর দুটি ব্যাখ্যা প্রায় হুবহু একটি আরেকটির প্রতিচ্ছবি। এ জীবন সম্পর্কে তিনি বলেন: সুম্মা তামূতূনা ওয়া তাযূলু আনকুম, তারপর তোমরা মারা যাবে, আর তা তোমাদের কাছ থেকে চলে যাবে। আখিরাত সম্পর্কে বলেন: ফালা তামূতূনা ওয়ালা তাযূলু আনকুম, সেখানে তোমরা মরবে না, আর তা তোমাদের কাছ থেকে চলেও যাবে না। একই দুটি ক্রিয়া ফিরে আসে, শুধু প্রতিটির সামনে বসে যায় একটি না-বাচক শব্দ। তাঁর পাঠে প্রথম জীবনকে যা ছোট করেছিল, ঠিক সেটাই দ্বিতীয় জীবন থেকে তুলে নেওয়া হয়।"
+          },
+          {
+            "en": "The verse's own wording carries a contrast in shape. The first half opens with innama, which at-Tabari renders as 'nothing but'. The second opens with inna and then adds the pronoun hiya, it, between the Hereafter and its description: the Hereafter, it is the home of settlement. One clause narrows the worldly life down to a single word, mata'. The other names the Hereafter and points at it a second time before it says what the Hereafter is.",
+            "bn": "আয়াতের নিজের শব্দবিন্যাসেও গঠনের একটা বৈপরীত্য আছে। প্রথম অংশ শুরু হয় ইন্নামা দিয়ে, তাবারী যাকে প্রকাশ করেন 'ছাড়া আর কিছু নয়' বলে। দ্বিতীয় অংশ শুরু হয় ইন্না দিয়ে, তারপর আখিরাত আর তার বর্ণনার মাঝখানে বসে সর্বনাম হিয়া, অর্থাৎ সেটা: আখিরাত, সেটাই স্থায়ী বসবাসের ঘর। প্রথম বাক্যাংশ দুনিয়ার জীবনকে গুটিয়ে আনে একটিমাত্র শব্দে, মাতা। দ্বিতীয়টি আখিরাতের নাম নেয়, তারপর আরেকবার তার দিকে ইশারা করে, এরপর বলে আখিরাত আসলে কী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Home Settled With Its People",
+          "bn": "যার যার বাসিন্দা নিয়ে স্থির"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the people of interpretation spoke as he did on this clause, and gives one of them, with his chain to Qatada: istaqarrat al-jannatu bi-ahliha, wa-staqarrat an-naru bi-ahliha, the Garden settled with its people, and the Fire settled with its people. Al-Qurtubi says the same in his own words: what is meant by the home of the Hereafter is the Garden and the Fire, because neither of them perishes. Ibn Kathir ends his gloss the same way: it is either bliss or Jahim.",
+            "bn": "তাবারী বলেন, এ বাক্যাংশের অর্থে আহলুত তাবীল, অর্থাৎ ব্যাখ্যাকারেরা, তাঁর মতোই বলেছেন। তাঁদের একজনের কথা তিনি নিজের সনদে কাতাদা থেকে আনেন: ইসতাকাররাতিল জান্নাতু বিআহলিহা, ওয়াসতাকাররাতিন নারু বিআহলিহা, জান্নাত তার বাসিন্দাদের নিয়ে থিতু হলো, আর জাহান্নাম থিতু হলো তার বাসিন্দাদের নিয়ে। কুরতুবী একই কথা বলেন নিজের ভাষায়: আখিরাতের ঘর বলতে এখানে জান্নাত আর জাহান্নাম বোঝানো হয়েছে, কারণ দুটির কোনোটিই বিলীন হয় না। ইবন কাসীরও ব্যাখ্যা শেষ করেন একইভাবে: হয় নিয়ামত, নয় জাহীম।"
+          },
+          {
+            "en": "The emphasis is worth noticing. As-Sa'di and the Muyassar speak of the home as something to prefer and to work for, and the Muyassar describes it through an-na'im al-muqim, the bliss that stays in it. Qatada, al-Qurtubi and Ibn Kathir name both destinations. The two do not conflict. One speaks to the invitation, the other to the whole of what is lasting. Read with both, dar al-qarar is a promise and a warning at once: whatever a person reaches there, there he stays.",
+            "bn": "জোরের এই পার্থক্যটা খেয়াল করার মতো। সা'দী আর মুয়াসসার ঘরটির কথা বলেন এমন কিছু হিসেবে, যাকে প্রাধান্য দিতে হবে, যার জন্য আমল করতে হবে। মুয়াসসার একে বর্ণনা করে আন-নাঈমুল মুকীম দিয়ে, অর্থাৎ সেখানকার স্থায়ী নিয়ামত। অন্যদিকে কাতাদা, কুরতুবী আর ইবন কাসীর দুটি ঠিকানারই নাম নেন। দুই পাঠে কোনো বিরোধ নেই। একটি কথা বলে দাওয়াতের দিক থেকে, অন্যটি যা কিছু স্থায়ী তার পুরোটা নিয়ে। দুটো একসঙ্গে পড়লে দারুল কারার একই সঙ্গে প্রতিশ্রুতি আর সতর্কবাণী। সেখানে মানুষ যেখানে পৌঁছায়, সেখানেই থেকে যায়।"
+          },
+          {
+            "en": "Both al-Qurtubi and Ibn Kathir tie this clause to what follows. Al-Qurtubi says the matter is made clear by the words that come next, and Ibn Kathir's Arabic moves on with li-hadha, for this reason. On their reading, 40:40 is this clause's explanation, so the two homes are taken up in the article on that verse. Later in the same speech, in 40:43, the man will tell his people that our return is to Allah. That verse is only pointed to here.",
+            "bn": "কুরতুবী আর ইবন কাসীর দুজনেই এ বাক্যাংশকে পরের কথার সঙ্গে জুড়ে দেন। কুরতুবী বলেন, পরের কথাগুলোতেই বিষয়টা স্পষ্ট হয়েছে। আর ইবন কাসীরের আরবি ব্যাখ্যা এগিয়ে যায় লি-হাযা, এ কারণেই, শব্দ দিয়ে। তাঁদের পাঠে ৪০:৪০ এ বাক্যাংশেরই ব্যাখ্যা, তাই দুটি ঘরের আলোচনা আছে সে আয়াতের প্রবন্ধে। একই ভাষণের আরও পরে, ৪০:৪৩-এ, মানুষটি তাঁর জাতিকে বলবেন, আমাদের প্রত্যাবর্তন আল্লাহরই দিকে। সে আয়াতের দিকে এখানে শুধু ইশারা করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken to Them, Read by Us",
+          "bn": "বলা হয়েছিল তাদের, পড়ছি আমরা"
+        },
+        "p": [
+          {
+            "en": "A word on what the sources give. None of the commentaries consulted here attaches a hadith or an occasion of revelation to this verse, and the only early authority named on it is Qatada, through at-Tabari's chain. The grouped Ma'arif al-Qur'an text fetched for 40:36 to 40:43 deals with Fir'awn's tower and says nothing on this verse. What this article has drawn on, then, is the glosses themselves: short, close to one another, and differing mainly in what they stress.",
+            "bn": "উৎস নিয়ে একটি কথা। এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জুড়ে দেয় না। আয়াতটি নিয়ে নাম ধরে যে একমাত্র পূর্বসূরির কথা আসে, তিনি কাতাদা, তাবারীর সনদে। মাআরিফুল কুরআন ৪০:৩৬ থেকে ৪০:৪৩ একসঙ্গে আলোচনা করে, কিন্তু সেখানে কথা শুধু ফেরাউনের মিনার নিয়ে, এ আয়াত নিয়ে কিছু নেই। তাই এ প্রবন্ধের ভিত্তি তাফসীরগুলোর ব্যাখ্যাই: ছোট, পরস্পরের কাছাকাছি, আর পার্থক্য মূলত জোর দেওয়ার জায়গায়।"
+          },
+          {
+            "en": "The words were spoken to Fir'awn's people, whom Ibn Kathir describes as having preferred the life of this world. The verse describes what the text describes: one man's plea to one court. It licenses nothing against any living person or community, and gives no one a warrant to decide whose life is only enjoyment and whose is not. The man in the verse spoke as one of his people, wanting to guide them. Whoever repeats his words as a verdict on others has kept the words and lost the speaker.",
+            "bn": "কথাগুলো বলা হয়েছিল ফেরাউনের জাতিকে, যাদের সম্পর্কে ইবন কাসীর বলেন, তারা দুনিয়ার জীবনকে প্রাধান্য দিয়েছিল। আয়াতটি কেবল সেটুকুই বর্ণনা করে, যা পাঠে আছে: একটি দরবারের সামনে একজন মানুষের আবেদন। জীবিত কোনো ব্যক্তি বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কার জীবন নিছক ভোগ আর কার নয়, তা ঠিক করার অধিকারও কাউকে দেয় না। আয়াতের মানুষটি কথা বলেছিলেন জাতিরই একজন হয়ে, তাদের পথ দেখানোর ইচ্ছায়। তাঁর কথা যে অন্যের উপর রায় হিসেবে আওড়ায়, সে কথাগুলো রেখে দিয়েছে, কিন্তু বক্তাকে হারিয়ে ফেলেছে।"
+          },
+          {
+            "en": "For a reader the question turns inward. Ibn Kathir's framing gives it a shape: what have I preferred, and what has that preference kept me from? At-Tabari's mirror gives it a measure: what I have here passes from me, or I pass from it, while what is reached there does not pass. And at-Tabari's last word on the clause gives it a task, the one he hears in the man's words to a court that did not heed him: fa-laha fa'malu, so work for it.",
+            "bn": "পাঠকের জন্য প্রশ্নটা ঘুরে আসে নিজের দিকে। ইবন কাসীরের কাঠামো প্রশ্নটাকে একটা আকার দেয়: আমি কাকে প্রাধান্য দিয়েছি, আর সেই প্রাধান্য আমাকে কী থেকে আটকে রেখেছে? তাবারীর প্রতিচ্ছবি দেয় একটা মাপকাঠি: এখানে যা আছে তা আমাকে ছেড়ে যায়, নয়তো আমি তাকে ছেড়ে যাই, আর সেখানে যা পাওয়া যায় তা আর চলে যায় না। আর এ বাক্যাংশে তাবারীর শেষ কথা দেয় একটা কাজ। তাবারী এ কাজের ডাক শুনতে পান মানুষটির সেই কথায়, যা তিনি বলেছিলেন এমন এক দরবারে, যারা তাঁর কথায় কান দেয়নি: ফা-লাহা ফা'মালূ, তাই তার জন্যই আমল করো।"
+          }
+        ]
+      }
+    ]
+  },
   "40:40": {
     "sections": [
       {

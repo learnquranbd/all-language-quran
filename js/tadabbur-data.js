@@ -52969,6 +52969,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Worship Allah alone and weigh every gain against the Day of Resurrection, when losing yourself and your family is the plain loss with nothing gained after it.",
     "lessonBn": "একমাত্র আল্লাহর ইবাদত করুন, আর প্রতিটি লাভ কিয়ামতের দিনের পাল্লায় মেপে দেখুন। সেদিন নিজেকে ও পরিবারকে হারানোই সেই স্পষ্ট ক্ষতি, যার পরে আর কোনো লাভ নেই।"
+  },
+  "40:39": {
+    "reflectionEn": "A man from Fir'awn's own household stands before a court that holds everything this world can give, and tells them it is only an enjoyment. He does not call it evil. He calls it short: used for a while, until a term is reached, and then it passes from us, or we pass from it. Then he points to the other home, where people settle and do not move on, whether to bliss or to the Fire. His words were meant to loosen a grip, the grip of a world his people had preferred until it kept them from believing. The same question waits for me. What have I been treating as a home, when it was only ever an enjoyment?",
+    "reflectionBn": "ফেরাউনের নিজের পরিবারের একজন মানুষ এমন এক দরবারে দাঁড়িয়ে, দুনিয়ার যা কিছু দেওয়ার আছে তার সবই যাদের হাতে। তিনি তাদের বলছেন, এ জীবন কেবলই ভোগের সামগ্রী। তিনি একে মন্দ বলছেন না, বলছেন ক্ষণস্থায়ী। কিছুদিন ভোগ করা যায়, একটা নির্ধারিত মেয়াদ পর্যন্ত। তারপর হয় সেটা আমাদের ছেড়ে যায়, নয়তো আমরা সেটাকে ছেড়ে যাই। এরপর তিনি দেখান অন্য ঘরটির দিকে। সেখানে মানুষ থিতু হয়, আর কোথাও সরে যায় না, সে ঠিকানা জান্নাত হোক বা জাহান্নাম। তাঁর কথার উদ্দেশ্য ছিল একটা মুঠো আলগা করা। যে দুনিয়াকে তাঁর জাতি আখিরাতের উপরে রেখেছিল, সেটাই তাদের ঈমানের পথ আটকে দিয়েছিল। একই প্রশ্ন আমার সামনেও দাঁড়িয়ে আছে। যা ছিল নিছক ভোগের জিনিস, তাকেই কি আমি স্থায়ী ঘর বানিয়ে বসে আছি?",
+    "pointsEn": [
+      "What in my days works the way their world worked for Fir'awn's people: not wrong in itself, but enough to keep me from what I know is true?",
+      "Do I enjoy what I have as something lent for a term, or have I started to rest my whole weight on it?",
+      "If I sorted this week's efforts by what will still be mine in the home of settlement, what would shrink and what would grow?",
+      "When I warn someone about loving this world, do I speak as one of their own who wants to guide them, or as a judge of what they have?",
+      "That home is lasting for everyone who reaches it. Where are my daily habits settling me?"
+    ],
+    "pointsBn": [
+      "ফেরাউনের জাতির কাছে তাদের দুনিয়া যে কাজ করেছিল, আমার জীবনে কোন জিনিস ঠিক সেই কাজটাই করছে? হয়তো নিজে তা অন্যায় নয়, তবু যে সত্য আমি জানি তা থেকে আমাকে দূরে রাখার জন্য যথেষ্ট?",
+      "আমার যা আছে, তা কি নির্দিষ্ট মেয়াদের জন্য ধার পাওয়া জিনিস হিসেবে ভোগ করি, নাকি নিজের পুরো ভারটাই তার উপর ছেড়ে দিয়েছি?",
+      "এ সপ্তাহের চেষ্টাগুলো যদি এভাবে বাছাই করি যে কোনটা চিরস্থায়ী ঘরে আমার সঙ্গে থাকবে, তাহলে কোনটা কমবে আর কোনটা বাড়বে?",
+      "দুনিয়ার মোহ নিয়ে কাউকে সতর্ক করার সময় আমি কি তাদেরই একজন হয়ে, পথ দেখানোর ইচ্ছা নিয়ে কথা বলি, নাকি তাদের হাতে যা আছে তার বিচারক সেজে?",
+      "যে সেখানে পৌঁছায়, তার জন্য সে ঘর স্থায়ী। আমার প্রতিদিনের অভ্যাসগুলো আমাকে কোথায় থিতু করছে?"
+    ],
+    "lessonEn": "Treat this world as an enjoyment lent for a term, not as a home, and work now for the Hereafter, where what you reach does not pass from you.",
+    "lessonBn": "দুনিয়াকে নির্দিষ্ট মেয়াদের জন্য পাওয়া ভোগের সামগ্রী ভাবুন, স্থায়ী ঘর নয়। আর এখনই আখিরাতের জন্য আমল করুন, সেখানে যা পাবেন তা আর হাতছাড়া হবে না।"
   }
 };
 
