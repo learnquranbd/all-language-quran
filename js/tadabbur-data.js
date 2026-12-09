@@ -47175,6 +47175,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your word even when a stronger or richer side beckons; breaking it undoes your own work, and the advantage that tempts you is the test.",
     "lessonBn": "শক্তিশালী বা ধনী কোনো পক্ষ ডাকলেও নিজের কথা রাখুন। কথা ভাঙা মানে নিজের হাতে গড়া জিনিস নিজেই নষ্ট করা, আর যে সুবিধা আপনাকে টানছে সেটাই আসল পরীক্ষা।"
+  },
+  "17:66": {
+    "reflectionEn": "A ship moves across open water, and the people on deck feel that they are the ones sailing it. The verse names another driver: your Lord is the One who drives the ship along for you through the sea, so that you may seek of His bounty. The hull, the wind, the water that bears the weight, the skill to build and the gain at the far shore all sit under that name. Then comes the reason: He has ever been merciful to you. It comes just after a passage about an enemy whose promises are only delusion. Here the gifts are already in hand. What carries me every day that I treat as my own doing, and whose bounty is it that I go out to seek?",
+    "reflectionBn": "খোলা পানির উপর দিয়ে জাহাজ চলছে। ডেকের মানুষগুলোর মনে হয়, তারাই জাহাজ চালাচ্ছে। আয়াত কিন্তু আরেকজন চালকের নাম বলে: তোমাদের রব তিনিই, যিনি সমুদ্রে তোমাদের জন্য নৌযান চালিয়ে নেন, যাতে তোমরা তাঁর অনুগ্রহ খুঁজতে পার। জাহাজের কাঠামো, বাতাস, ভার বয়ে নেওয়া পানি, বানানোর কৌশল আর ওপারে পৌঁছে পাওয়া লাভ, সবই ওই নামের অধীনে। তারপর কারণটা: তিনি তোমাদের প্রতি সব সময়ই দয়ালু। আয়াতটি আসে ঠিক এমন এক আলোচনার পর, যেখানে এক শত্রুর প্রতিশ্রুতি ছলনা ছাড়া কিছু নয়। এখানে দানগুলো আগে থেকেই হাতে। প্রতিদিন কোন জিনিস আমাকে বয়ে নিয়ে যায়, যাকে আমি নিজের কৃতিত্ব ভাবি? আর যে অনুগ্রহের খোঁজে আমি বের হই, তা আসলে কার?",
+    "pointsEn": [
+      "What carries me through an ordinary day, a vehicle, a wage, a body that works, that I have stopped seeing as given?",
+      "When I go out to earn, do I count what I bring home as my effort alone, or as bounty I was allowed to seek?",
+      "Which ease in my life came so smoothly that I never once thanked Allah for it?",
+      "If the verse names my Lord by what He does for me, what would I name Him by from this past week?",
+      "Where am I still listening to promises that only delude, while the real gifts sit unnoticed in my hands?"
+    ],
+    "pointsBn": [
+      "সাধারণ একটা দিনে কোন কোন জিনিস আমাকে বয়ে নিয়ে যায়, যেমন বাহন, রোজগার, সুস্থ শরীর, যেগুলোকে আমি আর দান বলে দেখি না?",
+      "রোজগারে বের হলে ঘরে যা নিয়ে ফিরি, তাকে কি শুধু নিজের খাটুনির ফল ভাবি, নাকি এমন অনুগ্রহ ভাবি যা খোঁজার সুযোগ আমাকে দেওয়া হয়েছিল?",
+      "জীবনের কোন সহজতা এত অনায়াসে এসেছে যে তার জন্য আল্লাহকে একবারও শুকরিয়া জানাইনি?",
+      "আয়াত যদি আমার রবকে চেনায় আমার জন্য তাঁর কাজ দিয়ে, তবে গত সপ্তাহের কোন কাজ দিয়ে আমি তাঁকে চিনব?",
+      "কোথায় আমি এখনো ছলনাভরা প্রতিশ্রুতিতে কান দিচ্ছি, অথচ আসল দানগুলো আমার হাতেই পড়ে আছে, চোখে পড়ছে না?"
+    ],
+    "lessonEn": "Whatever carries you towards your livelihood is driven for you by your Lord's mercy: seek His bounty, and remember whose bounty it is.",
+    "lessonBn": "রোজগারের পথে যা কিছু আপনাকে বয়ে নিয়ে যায়, আপনার রব নিজের রহমতে তা আপনার জন্য চালিয়ে নেন। তাঁর অনুগ্রহ খুঁজুন, আর মনে রাখুন সে অনুগ্রহ কার।"
   }
 };
 

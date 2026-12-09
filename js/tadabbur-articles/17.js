@@ -4563,6 +4563,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "Out of Iblis's Shadow",
+          "bn": "ইবলিসের প্রসঙ্গ পেরিয়ে"
+        },
+        "p": [
+          {
+            "en": "The preceding verses belong to Iblis. In 17:61 he refuses to prostrate to Adam, in 17:62 he vows to bring Adam's descendants under his control except for a few, and in 17:63 to 17:65 he is told to do his worst, with a limit set: over My servants you have no authority, and sufficient is your Lord as a guardian. Then, with no connecting word, the passage turns to the sea. Rabbukumu lladhi yuzji lakumu l-fulka fi l-bahr: your Lord is He who drives the ship along for you through the sea.",
+            "bn": "এর ঠিক আগের আয়াতগুলো ইবলিসকে নিয়ে। ১৭:৬১ আয়াতে সে আদম (আঃ)-কে সাজদা করতে অস্বীকার করে। ১৭:৬২ আয়াতে কসম খায়, অল্প কয়েকজন বাদে আদমের বংশধরদের সে নিজের কবজায় নিয়ে আসবে। ১৭:৬৩ থেকে ১৭:৬৫ আয়াতে তাকে বলা হয়, যা পার করে দেখাও, তবে সীমাও টেনে দেওয়া হয়: আমার বান্দাদের উপর তোমার কোনো আধিপত্য নেই, আর অভিভাবক হিসেবে তোমার রবই যথেষ্ট। তারপর কোনো সংযোগ-শব্দ ছাড়াই আলোচনা মোড় নেয় সমুদ্রের দিকে। রাব্বুকুমুল্লাযী ইউযজী লাকুমুল ফুলকা ফিল বাহর: তোমাদের রব তিনিই, যিনি সমুদ্রে তোমাদের জন্য নৌযান চালিয়ে নেন।"
+          },
+          {
+            "en": "The Arabic carries a small signal of the turn. In 17:65 the 'your' of bi-rabbika is singular; in this verse rabbukum is plural, and every 'you' after it is plural as well. The address widens from a single listener to a whole people. The commentators read it the same way. At-Tabari opens: Allah says to those who associate partners with Him, your Lord, O people, is the One who makes the ships travel for you at sea. Al-Muyassar likewise turns the verse to ayyuha n-nas, O people.",
+            "bn": "মোড় ঘোরার একটা ছোট্ট চিহ্ন আরবিতেই আছে। ১৭:৬৫ আয়াতে বিরাব্বিকা শব্দের 'তোমার' একবচন। এ আয়াতে রাব্বুকুম বহুবচন, এর পরের প্রতিটি 'তোমরা'-ও বহুবচন। ডাকটা এক শ্রোতা থেকে ছড়িয়ে পড়ে গোটা জনগোষ্ঠীর দিকে। তাফসীরকারেরাও এভাবেই পড়েন। তাবারী শুরু করেন এভাবে: যারা আল্লাহর সঙ্গে শরিক করে, তাদের উদ্দেশে আল্লাহ বলছেন, হে লোকেরা, তোমাদের রব তিনিই, যিনি সমুদ্রে তোমাদের জন্য নৌকা চালান। মুয়াসসারও আয়াতটিকে সম্বোধন করেন আইয়ুহান নাস, হে মানুষ, বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lord Known by His Work",
+          "bn": "কাজ দিয়ে চেনানো রব"
+        },
+        "p": [
+          {
+            "en": "The sentence is built as an identification. It does not simply report that Allah drives ships; it says who your Lord is, and answers with an act: the One who drives the ship for you. Al-Qurtubi names what kind of statement this is. He calls the verse a tawqif, a pointing-out, on the favours of Allah and His bounty towards His servants, and he spells out its force: your Lord is the One who blessed you with this and that, so do not associate anything with Him.",
+            "bn": "বাক্যটির গড়নই পরিচয় করিয়ে দেওয়ার। আল্লাহ নৌকা চালান, শুধু এ খবর দিয়ে থামে না। বলে, তোমাদের রব কে, আর উত্তর দেয় একটি কাজ দিয়ে: তিনিই, যিনি তোমাদের জন্য নৌযান চালিয়ে নেন। কুরতুবী বলে দেন এটা কোন ধরনের কথা। তাঁর ভাষায় আয়াতটি তাওকীফ, অর্থাৎ বান্দাদের প্রতি আল্লাহর নিয়ামত ও অনুগ্রহের দিকে আঙুল তুলে দেখানো। কথাটার জোরও তিনি খুলে বলেন: তোমাদের রব তিনিই, যিনি তোমাদের এই এই নিয়ামত দিয়েছেন, কাজেই তাঁর সঙ্গে কিছুকে শরিক কোরো না।"
+          },
+          {
+            "en": "That reading fits at-Tabari's choice of addressee. People who divide their worship among others are reminded of something none of those others provided. Ibn Kathir opens on a different note, nearer to tenderness than to argument: Allah tells of His lutf, His gentle kindness, towards His creation in subjecting the ships at sea to His servants and making them easy for their interests. The two approaches do not clash. The favour is a kindness to be felt and, at the same time, a proof that bears on worship.",
+            "bn": "তাবারী যাদের সম্বোধিত ধরেছেন, তার সঙ্গে এ পাঠ মিলে যায়। যারা ইবাদতে অন্যদের ভাগ বসায়, তাদের মনে করিয়ে দেওয়া হচ্ছে এমন এক জিনিস, যা ওই অন্যদের কেউ দেয়নি। ইবন কাসীর শুরু করেন ভিন্ন সুরে, তর্কের চেয়ে মমতার কাছাকাছি। তাঁর কথায়, আল্লাহ জানাচ্ছেন সৃষ্টির প্রতি তাঁর লুতফ, অর্থাৎ কোমল দয়ার কথা: সমুদ্রে নৌকাগুলো বান্দাদের বশে এনে দিয়েছেন, তাদের প্রয়োজন মেটাতে সহজ করে দিয়েছেন। দুটি পাঠে কোনো বিরোধ নেই। নিয়ামতটা একদিকে অনুভব করার মতো দয়া, অন্যদিকে ইবাদতের প্রশ্নে এক প্রমাণ।"
+          },
+          {
+            "en": "At-Tabari's phrase, those who associate partners with Him, describes the first hearers of the verse. It is a description of whom the verse addressed, and the verse licenses nothing against any living person or community. Its own tone, as Ibn Kathir and as-Sa'di read it, is that of a reminder of favour: as-Sa'di opens by saying that Allah mentions His blessing upon His servants. The reader today stands among the 'you' for whom the ship is driven.",
+            "bn": "তাবারীর কথা, যারা তাঁর সঙ্গে শরিক করে, আয়াতের প্রথম শ্রোতাদের বর্ণনা মাত্র। আয়াত কাদের সম্বোধন করেছিল, সেটুকুই এতে বলা হয়। বর্তমানের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি আয়াতটি দেয় না। ইবন কাসীর আর সা'দী আয়াতের সুরটা পড়েন নিয়ামত মনে করিয়ে দেওয়ার সুর হিসেবে। সা'দী শুরুতেই বলেন, আল্লাহ বান্দাদের উপর তাঁর নিয়ামতের কথা উল্লেখ করছেন। আজকের পাঠকও সেই 'তোমাদের' মধ্যেই আছেন, যাদের জন্য নৌযান চালিয়ে নেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Driven Along, Made to Run",
+          "bn": "চালিয়ে নেওয়া, বইয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Yuzji is the verb at the centre of the verse. At-Tabari glosses it with yusayyir, makes travel, and then notes that the people of interpretation said much the same, giving their words with chains. Ibn 'Abbas, in a chain that reaches him through 'Ali, said yujri al-fulk: He makes the ship run. Through Ibn Jurayj, Ibn 'Abbas is again reported as saying yujri, makes run. Qatadah, through Ma'mar, said yusayyiruha fi l-bahr: He sets it moving in the sea. Ibn Zayd said yujriha: He makes it run.",
+            "bn": "আয়াতের কেন্দ্রে ক্রিয়াটি হলো ইউযজী। তাবারী এর ব্যাখ্যা করেন ইউসাইয়্যির দিয়ে, অর্থাৎ চলাচল করান। তারপর জানান, ব্যাখ্যাকারেরাও প্রায় একই কথা বলেছেন, আর সনদসহ তাঁদের বক্তব্য তুলে দেন। আলীর মাধ্যমে তাঁর কাছে পৌঁছানো এক সনদে ইবন আব্বাস (রাঃ) বলেছেন, ইউজরিল ফুলক: তিনি নৌযানকে চালিয়ে দেন। ইবন জুরাইজের সূত্রেও ইবন আব্বাস (রাঃ) থেকে আসে ইউজরী, চালিয়ে দেন। মা'মারের সূত্রে কাতাদা বলেছেন, ইউসাইয়্যিরুহা ফিল বাহর: সমুদ্রে তাকে চলমান রাখেন। ইবন যায়দ বলেছেন, ইউজরীহা: তাকে চালিয়ে দেন।"
+          },
+          {
+            "en": "Al-Baghawi joins the senses in his short gloss: yasuqu wa-yujri, He drives and makes run. There is no dispute among these readers; the glosses differ only in wording. Ibn 'Abbas, by both reports, and Ibn Zayd use the verb of running, from the root j-r-y. Qatadah and at-Tabari use the verb of setting someone on a journey. Al-Baghawi's first word, driving, is the word al-Qurtubi makes the root of his own explanation, and it opens the verb in a direction worth following.",
+            "bn": "বাগাভী তাঁর সংক্ষিপ্ত ব্যাখ্যায় অর্থগুলো একসঙ্গে বেঁধে দেন: ইয়াসূকু ওয়া ইউজরী, তিনি হাঁকিয়ে নেন আর চালিয়ে দেন। এই ব্যাখ্যাকারদের মধ্যে কোনো মতভেদ নেই, তফাত শুধু শব্দে। ইবন আব্বাস (রাঃ) দুই বর্ণনাতেই আর ইবন যায়দ ব্যবহার করেছেন জ-র-ই ধাতু থেকে আসা চলার ক্রিয়া। কাতাদা আর তাবারী ব্যবহার করেছেন সফরে রওনা করিয়ে দেওয়ার ক্রিয়া। বাগাভীর প্রথম শব্দটি, হাঁকিয়ে নেওয়া, কুরতুবী সেটাকেই নিজের ব্যাখ্যার মূল বানান। ক্রিয়াটির অর্থ সেদিক থেকে আরও খুলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rider Urging His Mount",
+          "bn": "বাহন হাঁকানো সওয়ার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi goes to the language. Al-izja', he says, is as-sawq, driving forward, and he gives two witnesses for the usage. The first is from the Qur'an: a lam tara anna Llaha yuzji sahaban, have you not seen that Allah drives the clouds (24:43). The second is a line of poetry, ya ayyuha r-rakibu l-muzji matiyyatahu, O rider who drives on his mount (our translation). In the line it is what a rider does to the animal beneath him: he keeps it moving towards where he means to go.",
+            "bn": "কুরতুবী যান ভাষার দিকে। তাঁর কথায় ইযজা মানে সাওক, সামনের দিকে হাঁকিয়ে নেওয়া। এ ব্যবহারের পক্ষে তিনি দুটি সাক্ষ্য আনেন। প্রথমটি কুরআন থেকে: আলাম তারা আন্নাল্লাহা ইউযজী সাহাবা, তুমি কি দেখোনি, আল্লাহ মেঘমালাকে হাঁকিয়ে নেন (২৪:৪৩)। দ্বিতীয়টি এক কবিতার চরণ: ইয়া আইয়ুহার রাকিবুল মুযজী মাতিয়্যাতাহু, হে সওয়ার, যে তার বাহনকে হাঁকিয়ে নিয়ে চলেছ (আমাদের অনুবাদ)। চরণটিতে এ কাজ সওয়ারের, নিচের জন্তুটিকে সে যেখানে যেতে চায় সেদিকে চলমান রাখে।"
+          },
+          {
+            "en": "Then al-Qurtubi applies the word to the verse: izja' al-fulk is driving the ship with a gentle wind, bi-r-rihi l-layyina. His picture is of a vessel carried along by a wind that is soft rather than violent. Set beside 24:43, the same verb covers clouds pushed across the sky and ships pushed across the water. In both, a great weight moves because it is driven, and the One who drives it is named.",
+            "bn": "তারপর কুরতুবী শব্দটিকে আয়াতে বসান: ইযজাউল ফুলক মানে নরম বাতাস দিয়ে নৌযানকে হাঁকিয়ে নেওয়া, বির রীহিল লাইয়িনা। তাঁর ছবিতে নৌকা চলে মৃদু বাতাসে, প্রচণ্ড ঝাপটায় নয়। ২৪:৪৩ আয়াতের পাশে রাখলে দেখা যায়, একই ক্রিয়া আকাশে মেঘ ঠেলে নেওয়ার কথাও বলে, পানিতে নৌকা ঠেলে নেওয়ার কথাও বলে। দুই জায়গাতেই বিরাট ভার নড়ে, কারণ কেউ তাকে চালিয়ে নেয়, আর যিনি চালান তাঁর নাম বলে দেওয়া হয়।"
+          },
+          {
+            "en": "Read with the poet's line in mind, the verse quietly reverses how passengers see things. On a ship people speak of sailing it. The verb gives the driving to Allah, and gives it lakum, for you. The people on board are not the rider in this picture. They are the ones being carried, and He who urges the vessel forward does so on their behalf, towards a purpose the next clause names.",
+            "bn": "কবির চরণটি মাথায় রেখে পড়লে আয়াতটি যাত্রীদের দেখার ধরনটা চুপচাপ উল্টে দেয়। জাহাজে মানুষ বলে, আমরা জাহাজ চালাচ্ছি। ক্রিয়াটি কিন্তু চালানোর কাজ দেয় আল্লাহকে, আর বলে লাকুম, তোমাদের জন্য। এ ছবিতে জাহাজের লোকেরা সওয়ার নন। তাঁরা বাহিত, আর যিনি নৌযানকে সামনে হাঁকিয়ে নেন, তিনি তা করেন তাঁদেরই জন্য, এমন এক উদ্দেশ্যে যার নাম পরের অংশে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ships in the Plural, Salt Water",
+          "bn": "বহুবচনের নৌযান, লোনা পানি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds two short notes on the nouns. Al-fulk, he says, is plural here, and he points back to where he discussed the word earlier. Al-bahr, he says, is a great body of water, whether fresh or salt, though the name has come to be used mostly for the salt sea. Taken together, the notes keep the verse from narrowing to a single voyage. It speaks of ships, many of them, on waters wide enough to deserve the name.",
+            "bn": "বিশেষ্যগুলো নিয়ে কুরতুবী দুটি ছোট মন্তব্য যোগ করেন। তাঁর মতে এখানে আল-ফুলক বহুবচন, আর শব্দটি নিয়ে আগে যেখানে আলোচনা করেছেন সেদিকে ইঙ্গিত দেন। আল-বাহর সম্পর্কে বলেন, এর মানে প্রচুর পানি, মিঠা হোক বা লোনা, যদিও নামটা বেশি চলে লোনা সমুদ্রের বেলায়। দুটি মন্তব্য মিলিয়ে দেখলে আয়াতটি কোনো এক সফরে আটকে থাকে না। কথা হচ্ছে অনেক নৌযানের, এমন পানির উপর যা সত্যিই বাহর নামের যোগ্য।"
+          },
+          {
+            "en": "The other commentators widen the noun in their own ways. At-Tabari and al-Muyassar gloss al-fulk with as-sufun, the ships. As-Sa'di gathers three words together, al-fulk wa-s-sufun wa-l-marakib, vessels, ships and craft, all subjected to people. Ibn Kathir keeps the Qur'an's own word and speaks of Allah subjecting al-fulk at sea to His servants. None of them limits the verse to a kind of ship or a kind of sea, and the plural leaves the gift as broad as the waters people cross.",
+            "bn": "অন্য তাফসীরকারেরাও নিজের নিজের মতো করে শব্দটির পরিধি বাড়ান। তাবারী আর মুয়াসসার আল-ফুলক বোঝান আস-সুফুন দিয়ে, অর্থাৎ জাহাজ। সা'দী তিনটি শব্দ একসঙ্গে আনেন: আল-ফুলক, আস-সুফুন, আল-মারাকিব, অর্থাৎ নৌযান, জাহাজ আর বাহন, সবই মানুষের বশে দেওয়া। ইবন কাসীর কুরআনের নিজের শব্দটাই রাখেন, বলেন আল্লাহ সমুদ্রে ফুলককে তাঁর বান্দাদের বশে এনে দিয়েছেন। কেউই আয়াতটিকে বিশেষ কোনো জাহাজ বা বিশেষ কোনো সমুদ্রে সীমিত করেননি। বহুবচনের কারণে দানটি ততটাই বিস্তৃত, যতটা পানি মানুষ পাড়ি দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeking What Is His",
+          "bn": "যা তাঁর, তারই খোঁজে"
+        },
+        "p": [
+          {
+            "en": "Li-tabtaghu min fadlih: that you may seek of His bounty. The commentators agree on what the seeking is. At-Tabari: so that by riding in them you reach the places of your trade, your pursuits and your livelihoods, and look for His provision. Al-Muyassar: to seek Allah's provision in your journeys and your trade. Ibn Kathir: seeking His bounty through trade from region to region, min iqlim ila iqlim. Al-Qurtubi: in trading. Al-Baghawi: to seek of His rizq, His provision.",
+            "bn": "লিতাবতাগূ মিন ফাদলিহ: যাতে তোমরা তাঁর অনুগ্রহ খুঁজতে পার। এই খোঁজা কী, তা নিয়ে তাফসীরকারেরা একমত। তাবারী বলেন, যাতে নৌযানে চড়ে তোমরা তোমাদের ব্যবসা, প্রয়োজন আর জীবিকার জায়গাগুলোতে পৌঁছাতে পার, আর তাঁর রিজিক তালাশ কর। মুয়াসসার বলেন, তোমাদের সফর আর ব্যবসায় আল্লাহর রিজিক খোঁজার জন্য। ইবন কাসীরের ভাষায়, এক অঞ্চল থেকে আরেক অঞ্চলে ব্যবসার মাধ্যমে তাঁর অনুগ্রহ খোঁজা, মিন ইকলীমিন ইলা ইকলীম। কুরতুবী বলেন, ব্যবসা-বাণিজ্যে। বাগাভী বলেন, তাঁর রিজিক তালাশ করার জন্য।"
+          },
+          {
+            "en": "As-Sa'di names three uses for the ships: riding, carrying goods, and trade. The commentators gloss fadl with rizq and with trade, but the verse's own word is fadl, bounty, and the bounty is His: min fadlihi. The traveller seeks; he does not create what he finds. What lies in the hold on the way out, and what comes home as gain, is named before the voyage begins as something drawn from the bounty of Him who drives the ship.",
+            "bn": "সা'দী নৌযানের তিনটি কাজের কথা বলেন: চড়া, মালপত্র বহন আর ব্যবসা। তাফসীরকারেরা ফাদলের ব্যাখ্যা দেন রিজিক আর ব্যবসা দিয়ে। তবে আয়াতের নিজের শব্দ ফাদল, অনুগ্রহ, আর সে অনুগ্রহ তাঁর: মিন ফাদলিহি। মুসাফির খোঁজে, কিন্তু যা পায় তা সে বানায় না। যাওয়ার পথে জাহাজের খোলে যা থাকে আর ফেরার পথে যা লাভ হয়ে আসে, সফর শুরুর আগেই তার নাম দেওয়া হয়ে গেছে: যিনি নৌযান চালিয়ে নেন, তাঁর অনুগ্রহ থেকে পাওয়া জিনিস।"
+          },
+          {
+            "en": "That framing keeps the seeker clear of two mistakes at once. It does not tell him to stay ashore and wait, because the seeking is the stated purpose of the gift: the ship is driven so that you may seek. Nor does it let him think the gain is of his own making, because what he seeks is called His. Effort and gift sit in the same clause, and neither cancels the other.",
+            "bn": "এভাবে বলায় যে খোঁজে, সে দুই ভুল থেকে একসঙ্গে বাঁচে। তীরে বসে অপেক্ষা করতে আয়াত বলে না, কারণ খোঁজাটাই দানের ঘোষিত উদ্দেশ্য: নৌযান চালানো হয় যাতে তোমরা খুঁজতে পার। আবার লাভটা নিজের তৈরি, এমন ভাবারও সুযোগ রাখে না, কারণ যা খোঁজা হচ্ছে তাকে তাঁর বলা হয়েছে। চেষ্টা আর দান একই বাক্যাংশে পাশাপাশি বসে, কোনোটি অন্যটিকে বাতিল করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lands That Would Stay Far",
+          "bn": "যে দেশ নাগালের বাইরে থাকত"
+        },
+        "p": [
+          {
+            "en": "The verse closes: innahu kana bikum rahima, indeed He is ever, towards you, merciful. At-Tabari ties the mercy directly to the ship. Allah was merciful to you, he says, when He made the ships run for you at sea, easing for you the movement in seeking His bounty in far-off lands, al-bilad an-na'iya, which you would have found hard to reach had He not eased the way. In his reading, the mercy is the ease itself.",
+            "bn": "আয়াত শেষ হয়: ইন্নাহু কানা বিকুম রাহীমা, নিশ্চয়ই তিনি তোমাদের প্রতি সব সময় দয়ালু। তাবারী এই রহমতকে সরাসরি নৌযানের সঙ্গে বাঁধেন। তাঁর কথায়, আল্লাহ তোমাদের প্রতি দয়া করেছেন যখন সমুদ্রে তোমাদের জন্য নৌকা চালিয়ে দিয়েছেন। এভাবে তিনি দূর দেশে, আল-বিলাদ আন-নাইয়া, তাঁর অনুগ্রহ খুঁজতে যাওয়া তোমাদের জন্য সহজ করে দিয়েছেন। তিনি সহজ না করলে সেসব জায়গায় পৌঁছানো তোমাদের জন্য কঠিন হতো। তাবারীর পাঠে সহজ করে দেওয়াটাই রহমত।"
+          },
+          {
+            "en": "Ibn Kathir reads the closing clause as the reason behind the whole favour. Wa-li-hadha qala, and for this He said: indeed He is ever merciful to you, meaning that He did this for you only out of His bounty upon you and His mercy towards you. The word innama in his gloss carries the weight: the subjecting of the ships rests on grace and mercy alone. Read this way, the clause is not an ornament added after the favour. It explains why there was a favour at all.",
+            "bn": "ইবন কাসীর শেষ অংশটিকে পড়েন পুরো নিয়ামতের কারণ হিসেবে। ওয়া লিহাযা কালা, এজন্যই তিনি বলেছেন: নিশ্চয়ই তিনি তোমাদের প্রতি সব সময় দয়ালু। অর্থাৎ, তিনি তোমাদের জন্য এ কাজ করেছেন কেবল তোমাদের উপর তাঁর অনুগ্রহ আর তোমাদের প্রতি তাঁর রহমত থেকে। তাঁর ব্যাখ্যায় ইন্নামা শব্দটিই ভার বহন করে: নৌযান বশে এনে দেওয়ার পেছনে আছে শুধু অনুগ্রহ আর রহমত। এভাবে পড়লে শেষ বাক্যাংশটি নিয়ামতের পরে জুড়ে দেওয়া অলংকার নয়। নিয়ামত যে আদৌ এসেছে, তার ব্যাখ্যা এটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught to Build, Borne by Waves",
+          "bn": "বানাতে শেখানো, ঢেউয়ের পিঠে বহন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di finds the mercy earlier in the chain, before any ship is launched. Allah, he says, inspired people with how to build the vessels, alhamahum kayfiyyata san'atiha, and subjected to them al-bahr al-multatim, the sea whose waves strike against each other, to carry the ships on its back. The skill of the builder and the bearing of the water are both, in his reading, part of the gift. The craft is learnt, but the knowing how was given.",
+            "bn": "সা'দী রহমতকে খুঁজে পান আরও আগে, কোনো জাহাজ পানিতে নামার আগেই। তাঁর কথায়, আল্লাহ মানুষের অন্তরে ঢেলে দিয়েছেন কীভাবে নৌযান বানাতে হয়, আলহামাহুম কাইফিয়্যাতা সানআতিহা। আর আল-বাহর আল-মুলতাতিম, যে সমুদ্রের ঢেউ একটার উপর আরেকটা আছড়ে পড়ে, তাকে মানুষের বশে দিয়েছেন, যাতে সে নৌযানগুলোকে নিজের পিঠে বয়ে নেয়। নির্মাতার দক্ষতা আর পানির ভার বহন, সা'দীর পাঠে দুটোই দানের অংশ। কারিগরি শিখতে হয় ঠিকই, কিন্তু কীভাবে বানাতে হয় সে জ্ঞান দেওয়া হয়েছে।"
+          },
+          {
+            "en": "He then reads kana in the closing clause as lasting. This is from His mercy to His servants, he says, for He has never ceased, lam yazal, to be merciful and kind to them, giving them of everything their wishes and their benefits are bound up with. In his hands 'ever merciful' is not a remark about the past but a statement of something constant. The ship becomes a single instance of a mercy that does not stop.",
+            "bn": "এরপর তিনি শেষ বাক্যাংশের কানা শব্দটি পড়েন স্থায়িত্বের অর্থে। তাঁর ভাষায়, এ তাঁর বান্দাদের প্রতি রহমতেরই অংশ, কারণ তিনি তাদের প্রতি কখনো দয়া আর মমতা দেখানো থামাননি, লাম ইয়াযাল। তাদের ইচ্ছা আর উপকার যা কিছুর সঙ্গে জড়িয়ে আছে, সবকিছু থেকেই তিনি তাদের দেন। সা'দীর হাতে 'সব সময় দয়ালু' অতীতের কোনো মন্তব্য নয়, বরং চিরস্থায়ী এক সত্যের ঘোষণা। জাহাজ তখন হয়ে যায় না-থামা রহমতের একটি নমুনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remembered Before the Storm",
+          "bn": "ঝড়ের আগেই মনে করানো"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation. The verse is read from its words and its place, and the place matters. The very next verse, 17:67, describes the passengers when harm touches them at sea: everyone they call on besides Him is lost to them, and once He brings them safe to land they turn away. The favour of this verse is stated first, in calm water, before any test.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, নাজিলের কোনো উপলক্ষও বলেনি। আয়াতটি পড়তে হয় তার শব্দ আর তার অবস্থান থেকে, আর অবস্থানটা গুরুত্বপূর্ণ। ঠিক পরের আয়াত, ১৭:৬৭, যাত্রীদের সেই সময়ের ছবি আঁকে, যখন সমুদ্রে বিপদ তাদের ছুঁয়ে যায়। তখন তাঁকে ছাড়া যাদের তারা ডাকে, সবাই হারিয়ে যায়। আর তিনি যখন তাদের নিরাপদে ডাঙায় পৌঁছে দেন, তারা মুখ ফিরিয়ে নেয়। এ আয়াতের নিয়ামতের কথা আগে বলা হয় শান্ত পানিতে, কোনো পরীক্ষার আগেই।"
+          },
+          {
+            "en": "Al-Qurtubi's conclusion, so do not associate anything with Him, is the thread between the two verses. The Lord who drives the ship in fair weather is the same Lord the passengers cry to in a storm. The reminder comes while things go well, so that recognition need not wait for fear. Coming straight after Iblis, it also answers him on its own ground: Satan's promises are nothing but delusion (17:64), while the Lord gives, and the gift is already afloat.",
+            "bn": "কুরতুবীর উপসংহার, কাজেই তাঁর সঙ্গে কিছুকে শরিক কোরো না, দুই আয়াতকে জুড়ে রাখা সুতো। শান্ত আবহাওয়ায় যে রব নৌযান চালিয়ে নেন, ঝড়ের মধ্যে যাত্রীরা সেই রবকেই ডাকে। সব কিছু ভালো চলার সময়েই মনে করিয়ে দেওয়া হয়, যাতে চেনার জন্য ভয়ের অপেক্ষা করতে না হয়। ইবলিসের প্রসঙ্গের ঠিক পরে আসায় আয়াতটি তাকে তার নিজের মাঠেই জবাব দেয়। শয়তানের প্রতিশ্রুতি ছলনা ছাড়া কিছু নয় (১৭:৬৪), অথচ রব দেন, আর তাঁর দান এর মধ্যেই পানিতে ভাসছে।"
+          },
+          {
+            "en": "For a reader, the verse asks for a habit of attention. Whatever carries you towards your livelihood, whatever opens a road to a place you could not otherwise reach, sits under the same sentence: your Lord is the One who drives it along for you. To notice this in calm weather, and to say it with thanks, is the opposite of the turning away that the next verse describes.",
+            "bn": "পাঠকের কাছে আয়াতটি চায় মনোযোগের অভ্যাস। যা কিছু আপনাকে রোজগারের দিকে বয়ে নিয়ে যায়, যা কিছু এমন জায়গার পথ খুলে দেয় যেখানে অন্যভাবে পৌঁছানো যেত না, সবই একই বাক্যের অধীনে: আপনার রব তিনিই, যিনি আপনার জন্য তা চালিয়ে নেন। শান্ত সময়ে এটা খেয়াল করা আর শুকরিয়ার সঙ্গে মুখে স্বীকার করা, পরের আয়াতে বর্ণিত সেই মুখ ফিরিয়ে নেওয়ার ঠিক উল্টো।"
+          }
+        ]
+      }
+    ]
+  },
   "17:68": {
     "sections": [
       {
