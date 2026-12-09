@@ -44757,6 +44757,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Means are not a reason to be excused but the reason you are asked; give thanks for what you hold by using it when the call comes.",
     "lessonBn": "সামর্থ্য রেহাই পাওয়ার কারণ নয়, বরং ডাক আসার কারণ। ডাক এলে যা হাতে আছে তা কাজে লাগিয়েই তার শোকর আদায় করুন।"
+  },
+  "9:93": {
+    "reflectionEn": "Two verses earlier, men came to the Prophet ﷺ asking to be carried to the march, and went home in tears because no mount could be found. Now other men come to him with a request too, but theirs is to be let off, and they have the means. The verse turns the word of blame onto them alone: the way of blame lies only against those who ask leave while they are rich. They were content to sit with those who stay behind, and Allah sealed their hearts, so they do not know. The same door, two requests. Where my means are real, do I bring them forward, or do I bring an excuse? And what have I grown content with that should still trouble me?",
+    "reflectionBn": "দুই আয়াত আগে কিছু মানুষ নবী ﷺ-এর কাছে এসেছিল অভিযানে যাওয়ার জন্য একটা বাহন চাইতে। বাহন মেলেনি, তারা কাঁদতে কাঁদতে ঘরে ফিরে গেছে। এবার আরেক দল তাঁর কাছে আসে। তাদেরও আবেদন আছে, তবে সেটা রেহাই পাওয়ার আবেদন, আর সামর্থ্যের কোনো অভাব তাদের নেই। আয়াত দোষের পথটা কেবল তাদের দিকেই ঘুরিয়ে দেয়: অভিযোগ শুধু তাদের বিরুদ্ধে, যারা ধনী হয়েও অব্যাহতি চায়। পেছনে থেকে যাওয়া লোকদের সঙ্গে বসে থাকাতেই তারা খুশি ছিল, আর আল্লাহ তাদের অন্তরে মোহর মেরে দিয়েছেন, তাই তারা জানে না। দরজা একই, আবেদন দুই রকম। যেখানে আমার সামর্থ্য সত্যিই আছে, সেখানে আমি কি সামর্থ্যটা সামনে আনি, নাকি একটা অজুহাত? আর কোন অবস্থায় আমি খুশি হয়ে বসে আছি, যা আমাকে এখনো পীড়া দেওয়ার কথা?",
+    "pointsEn": [
+      "Where do I have real means, of wealth, time or strength, that I have been keeping back by asking to be excused?",
+      "When I ask to be let off a duty, is my reason one I could state plainly before Allah, or only one that sounds acceptable to people?",
+      "What lesser place have I grown content to sit in, and when did that contentment stop bothering me?",
+      "Have I ever blamed someone who stayed back for a true reason, when the verse sends blame only to those who were able?",
+      "Which good that I keep avoiding have I stopped being able to see as good at all?"
+    ],
+    "pointsBn": [
+      "সম্পদ, সময় বা শক্তি, কোথায় আমার সত্যিকারের সামর্থ্য আছে, যা আমি অব্যাহতি চেয়ে চেয়ে আটকে রেখেছি?",
+      "কোনো দায়িত্ব থেকে ছাড় চাইলে আমার কারণটা কি এমন, যা আল্লাহর সামনে সোজাসুজি বলা যায়? নাকি শুধু মানুষের কানে গ্রহণযোগ্য শোনায়?",
+      "কোন নিচু জায়গায় বসে থাকতে আমি খুশি হয়ে গেছি? আর কবে থেকে সেই খুশি আমাকে আর খোঁচা দেয় না?",
+      "সত্যিকারের কারণে যে পেছনে থেকেছে, তাকে কি আমি কখনো দোষ দিয়েছি? অথচ আয়াত দোষ পাঠায় কেবল সামর্থ্যবানদের দিকে।",
+      "যে নেক কাজ আমি বারবার এড়িয়ে যাই, তার ভালোটা কি আমি আর দেখতেই পাই না?"
+    ],
+    "lessonEn": "Blame falls on those who could and chose not to. When you have the means, bring them forward, not an excuse, and never grow content to stay behind while you are able.",
+    "lessonBn": "দোষ তাদের, যারা পারত অথচ যায়নি। সামর্থ্য থাকলে অজুহাত নয়, সামর্থ্যটাই সামনে আনুন, আর সক্ষম অবস্থায় পেছনে বসে থাকায় কখনো খুশি হবেন না।"
   }
 };
 

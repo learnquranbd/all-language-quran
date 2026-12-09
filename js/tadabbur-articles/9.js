@@ -6387,6 +6387,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:93": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Word Turned on the Rich",
+          "bn": "ধনীদের দিকে ঘোরানো শব্দ"
+        },
+        "p": [
+          {
+            "en": "Innama s-sabilu 'ala alladhina yasta'dhinunaka wa hum aghniya': the way against anyone runs only to those who ask your leave while they are rich. Read alone, the sentence sounds like a general rule. Read in its place, it is an answer. 9:91 closed its list of the weak, the sick and those with nothing to spend on a principle: ma 'ala l-muhsinina min sabil, there is no way against the doers of good. 9:92 added those who came asking to be carried and went back in tears. Now the same word, sabil, returns, aimed at a different group.",
+            "bn": "ইন্নামাস সাবীলু আলাল্লাযীনা ইয়াসতা'যিনূনাকা ওয়া হুম আগনিয়া: অভিযোগের পথ কেবল তাদের দিকেই যায়, যারা ধনী হয়েও তোমার কাছে অব্যাহতি চায়। আলাদা করে পড়লে বাক্যটাকে একটা সাধারণ নিয়ম মনে হয়। নিজের জায়গায় পড়লে বোঝা যায়, এটা একটা জবাব। ৯:৯১ আয়াত দুর্বল, অসুস্থ আর খরচ করার মতো কিছু নেই এমন মানুষদের নাম নিয়ে শেষ হয়েছিল একটি মূলনীতিতে: মা আলাল মুহসিনীনা মিন সাবীল, সৎকর্মশীলদের বিরুদ্ধে কোনো পথ নেই। ৯:৯২ আয়াত তাদের যোগ করেছে, যারা বাহন চাইতে এসে চোখের পানি নিয়ে ফিরে গিয়েছিল। এবার সেই সাবীল শব্দটাই ফিরে এল, তবে অন্য এক দলের দিকে তাক করে।"
+          },
+          {
+            "en": "Innama is a word of restriction: only here, and nowhere else. After two verses that closed the road against those who could not go, this verse says where the road does lead. Ibn Kathir puts the movement in a phrase: then Allah turned the blame back onto those who ask leave to sit at home while they are rich, and rebuked them for being content to be with the women who stay behind in the dwellings. The excused are not mentioned again, and nothing in the wording reaches back to them.",
+            "bn": "ইন্নামা শব্দটা সীমা টেনে দেয়: কেবল এখানে, আর কোথাও নয়। দুই আয়াত জুড়ে যারা যেতে পারেনি তাদের বিরুদ্ধে পথ বন্ধ করা হল। এবার এই আয়াত জানিয়ে দেয়, পথটা আসলে কোথায় গিয়ে পৌঁছায়। ইবন কাসীর এক বাক্যে গতিটা ধরেছেন: এরপর আল্লাহ দোষটা ফিরিয়ে দিলেন তাদের উপর, যারা ধনী হয়েও ঘরে বসে থাকার অনুমতি চায়। আর ঘরবাড়িতে পেছনে থেকে যাওয়া নারীদের সঙ্গে থাকাতে তারা খুশি হয়েছিল বলে তিনি তাদের ভর্ৎসনা করলেন। ওজরওয়ালাদের কথা আর আসেনি, আয়াতের কোনো শব্দ তাদের দিকে ফিরেও তাকায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Punishment, Sin, or Reproach",
+          "bn": "শাস্তি, গুনাহ, না তিরস্কার"
+        },
+        "p": [
+          {
+            "en": "What exactly is the sabil here? At-Tabari paraphrases the verse as a contrast: the way with punishment is not against the people of excuse, O Muhammad; it is against those who ask your leave to stay behind you and to leave the jihad with you. Al-Baghawi glosses the word in the same direction with a single phrase, bil-'uquba, with punishment. For both of them sabil is a road by which a penalty can reach someone, and the verse says where that road ends.",
+            "bn": "এখানে সাবীল বলতে ঠিক কী বোঝানো হচ্ছে? তাবারী আয়াতটা খুলে বলেন একটা তুলনা দিয়ে: হে মুহাম্মাদ, শাস্তির পথ ওজরওয়ালাদের বিরুদ্ধে নয়। সে পথ তাদের বিরুদ্ধে, যারা তোমার পেছনে থেকে যাওয়ার আর তোমার সঙ্গে জিহাদ ছেড়ে দেওয়ার অনুমতি চায়। বাগাভীও একই দিকে যান, এক কথায় ব্যাখ্যা দেন: বিল উকূবা, শাস্তিসহ। দুজনের কাছেই সাবীল এমন এক রাস্তা, যা দিয়ে শাস্তি কারও কাছে পৌঁছাতে পারে। আর আয়াত বলে দেয়, সে রাস্তা কোথায় গিয়ে থামে।"
+          },
+          {
+            "en": "Al-Qurtubi widens the gloss to a pair: al-'uquba wal-ma'tham, punishment and sin. Al-Muyassar shifts the weight towards conscience: innama l-ithmu wal-lawm, the sin and the blame are only upon the rich who came asking leave to stay behind. As-Sa'di describes it as blame moving towards a target: the way is directed at them, and the blame takes in those who ask leave while rich. Ibn Kathir's own word, as quoted above, is al-malama, reproach.",
+            "bn": "কুরতুবী ব্যাখ্যাটা দুই শব্দে ছড়িয়ে দেন: আল উকূবা ওয়াল মা'সাম, শাস্তি আর গুনাহ। মুয়াসসার ভারটা সরিয়ে নেয় বিবেকের দিকে: ইন্নামাল ইসমু ওয়াল লাওম, গুনাহ আর দোষ কেবল সেই ধনীদের উপর, যারা পেছনে থাকার অনুমতি চাইতে এসেছিল। সা'দী বিষয়টা দেখান লক্ষ্যের দিকে ধেয়ে যাওয়া দোষ হিসেবে: পথটা তাদের দিকেই তাক করা, আর দোষ গিয়ে পড়ে তাদের উপর, যারা ধনী হয়েও অনুমতি চায়। ইবন কাসীরের নিজের শব্দ, আগেই যেমন এসেছে, আল মালামা, অর্থাৎ ভর্ৎসনা।"
+          },
+          {
+            "en": "The glosses differ in what they put first. At-Tabari and al-Baghawi speak of punishment; al-Muyassar, as-Sa'di and Ibn Kathir of blame; al-Qurtubi of punishment and sin together. The verse's own word is wide enough to hold all of them, and none of the commentators sets his gloss against another's. What they share is the direction: whatever the sabil carries, it does not run towards those who stayed back for a true excuse, and it does run towards the rich who asked to be released.",
+            "bn": "কোনটা আগে রাখা হবে, সেখানেই ব্যাখ্যাগুলোর পার্থক্য। তাবারী আর বাগাভী শাস্তির কথা বলেন। মুয়াসসার, সা'দী আর ইবন কাসীর বলেন দোষের কথা। কুরতুবী শাস্তি আর গুনাহ দুটোই একসঙ্গে বলেন। আয়াতের নিজের শব্দটা এতটাই প্রশস্ত যে সবগুলো অর্থই তাতে ধরে যায়, আর কোনো মুফাসসির নিজের ব্যাখ্যাকে অন্যজনের বিপরীতে দাঁড় করাননি। মিল তাদের দিকনির্দেশে: সাবীল যা-ই বহন করুক, সত্যিকারের ওজরে যারা পেছনে থেকেছে তাদের দিকে তা যায় না। যায় সেই ধনীদের দিকে, যারা রেহাই চেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Leave With Full Hands",
+          "bn": "ভরা হাতে ছুটির আবেদন"
+        },
+        "p": [
+          {
+            "en": "Wa hum aghniya': while they are rich. At-Tabari spells out what the word holds. They are ahl ghina wa quwwa wa taqa, people of wealth, strength and capacity for jihad and campaigning, and they ask leave nifaqan wa shakkan fi wa'di llahi wa wa'idih, out of hypocrisy and doubt in Allah's promise and His threat. As-Sa'di says the same in fewer words: rich, able to go out, with no excuse. Ma'arif al-Qur'an puts the blame on those who, despite their ability, elected to stay away.",
+            "bn": "ওয়া হুম আগনিয়া: অথচ তারা ধনী। শব্দটার ভেতরে কী আছে, তাবারী তা খুলে দেখান। তারা আহলু গিনা ওয়া কুওয়্যা ওয়া তাকা, অর্থাৎ সম্পদ, শক্তি আর জিহাদ ও অভিযানে বের হওয়ার সামর্থ্য সবই তাদের আছে। তবু তারা অনুমতি চায় নিফাকান ওয়া শাক্কান ফী ওয়া'দিল্লাহি ওয়া ওয়াঈদিহ, মুনাফিকি থেকে, আর আল্লাহর প্রতিশ্রুতি ও হুঁশিয়ারিতে সন্দেহ থেকে। সা'দী কম কথায় একই কথা বলেন: ধনী, বের হতে সক্ষম, কোনো ওজর নেই। মাআরিফুল কুরআন দোষ চাপায় তাদের উপর, যারা সামর্থ্য থাকা সত্ত্বেও দূরে থাকাটাই বেছে নিয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi says the ones meant are the munafiqun, and that their mention is repeated for emphasis, as a warning against the evil of their deeds. Al-Muyassar identifies them the same way: they are the rich munafiqun. 9:86 had already shown men of means, ulu t-tawl, asking leave and saying, let us be with those who sit. The commentaries fetched for this verse give no names of individuals and attach no hadith to it, and this article adds neither.",
+            "bn": "কুরতুবী বলেন, এখানে উদ্দেশ্য মুনাফিকরা। তাদের কথা আবার আনা হয়েছে জোর দেওয়ার জন্য, তাদের মন্দ কাজ থেকে সতর্ক করতে। মুয়াসসারও তাদের একইভাবে চিনিয়ে দেয়: এরা ধনী মুনাফিক। ৯:৮৬ আয়াতে আগেই দেখা গেছে, সামর্থ্যবান লোকেরা, উলুত তাওল, অনুমতি চেয়ে বলছে, আমাদের বসে থাকা লোকদের সঙ্গে থাকতে দিন। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোতে কোনো ব্যক্তির নাম নেই, আয়াতের সঙ্গে জোড়া কোনো হাদীসও নেই। এই লেখাও তার কোনোটা যোগ করছে না।"
+          },
+          {
+            "en": "Set this beside 9:92. There too men came to the Prophet ﷺ with a request. Their request was to be carried; this one is to be released. Those men lacked anything to spend and grieved over the lack; these had means and asked to be excused. The coming is the same, and in form the asking is the same. What separates them is what each brought along with the request: tears over a want, or a plea against a duty that their means could carry.",
+            "bn": "এর পাশে ৯:৯২ আয়াতটা রাখুন। সেখানেও লোকেরা নবী ﷺ-এর কাছে একটা আবেদন নিয়ে এসেছিল। তাদের আবেদন ছিল বাহন পাওয়ার, এদের আবেদন রেহাই পাওয়ার। ওদের খরচ করার মতো কিছু ছিল না, আর সেই অভাবে তারা কষ্ট পেয়েছিল। এদের সামর্থ্য ছিল, তবু এরা ছাড় চাইল। আসাটা একই, চাওয়ার ধরনও একই। তফাত গড়ে দিয়েছে আবেদনের সঙ্গে প্রত্যেকে কী নিয়ে এসেছিল: অভাবের জন্য চোখের পানি, নাকি এমন এক দায়িত্ব থেকে রেহাইয়ের আর্জি, যা তাদের সামর্থ্য অনায়াসে বইতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stays Behind the Men",
+          "bn": "পুরুষদের পেছনে যারা থাকে"
+        },
+        "p": [
+          {
+            "en": "Radu bi-an yakunu ma'a l-khawalif: they were content to be with those who stay behind. At-Tabari: content to sit after you with the women, and they are al-khawalif, behind the men in the houses, and to abandon the campaign with you. Ibn Kathir likewise has the women who stay behind in the dwellings. Al-Baghawi widens it to women and children. As-Sa'di has women, children and those like them. Al-Muyassar names women and the people of excuses.",
+            "bn": "রাদূ বিআন ইয়াকূনূ মাআল খাওয়ালিফ: পেছনে থেকে যাওয়া লোকদের সঙ্গে থাকাতেই তারা খুশি ছিল। তাবারীর ব্যাখ্যা: তোমার যাওয়ার পর তারা নারীদের সঙ্গে বসে থাকাতেই রাজি হল, আর খাওয়ালিফ বলতে এই নারীরাই, যারা পুরুষদের পেছনে ঘরে থাকে। সেই সঙ্গে তোমার সাথে অভিযানে যাওয়াও তারা ছেড়ে দিল। ইবন কাসীরও বলেন ঘরবাড়িতে পেছনে থেকে যাওয়া নারীদের কথা। বাগাভী পরিসরটা বাড়িয়ে নারী ও শিশুদের কথা বলেন। সা'দীর কথায় নারী, শিশু আর তাদের মতো অন্যরা। মুয়াসসার বলে নারী ও ওজরওয়ালাদের কথা।"
+          },
+          {
+            "en": "None of these readings blames the khawalif. Women and children are not the subject of the rebuke, and the people of excuses have just been cleared in 9:91 and 9:92. The fault the verse names sits in the verb radu, they were content: men who could go placed themselves, by choice, among those for whom staying was no fault. As-Sa'di adds where that contentment lived: they were content with it for themselves and in their religion. The same staying is innocent in one person and blameworthy in another, and what divides the two is ability joined to choice.",
+            "bn": "এই ব্যাখ্যাগুলোর কোনোটাই খাওয়ালিফকে দোষ দেয় না। ভর্ৎসনা নারী বা শিশুদের নিয়ে নয়, আর ওজরওয়ালাদের তো ৯:৯১ ও ৯:৯২ আয়াত এইমাত্র দোষমুক্ত ঘোষণা করেছে। আয়াত দোষটা রেখেছে রাদূ ক্রিয়ায়, অর্থাৎ তারা খুশি ছিল। যে পুরুষেরা যেতে পারত, তারা নিজের ইচ্ছায় গিয়ে বসেছে তাদের মাঝে, যাদের জন্য ঘরে থাকা কোনো দোষ নয়। সা'দী যোগ করেন, এই খুশির জায়গাটা কোথায়: নিজেদের জন্য এবং নিজেদের দীনের ব্যাপারে তারা এতে সন্তুষ্ট ছিল। ঘরে থাকা একই কাজ। একজনের বেলায় তা নির্দোষ, আরেকজনের বেলায় নিন্দনীয়। দুইয়ের মাঝে ফারাক গড়ে সামর্থ্য আর তার সঙ্গে নিজের বেছে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seal, and What Earned It",
+          "bn": "মোহর, আর যা তা ডেকে আনল"
+        },
+        "p": [
+          {
+            "en": "Wa taba'a llahu 'ala qulubihim: and Allah has set a seal on their hearts. At-Tabari explains taba'a as khatama, He sealed, and gives the cause in the same breath: bima kasabu min adh-dhunub, for the sins they had earned. Al-Muyassar names what the seal was made of and what it keeps out: Allah sealed their hearts with nifaq, so that no faith enters them. At-Tabari's wording leaves the order plain: the seal follows what they had already earned by their own conduct.",
+            "bn": "ওয়া তাবাআল্লাহু আলা কুলূবিহিম: আর আল্লাহ তাদের অন্তরে মোহর মেরে দিয়েছেন। তাবারী তাবাআ-র অর্থ করেন খাতামা, তিনি মোহর মারলেন। কারণটাও একই নিঃশ্বাসে বলে দেন: বিমা কাসাবূ মিনায যুনূব, তারা যে গুনাহ কামিয়েছিল তার দরুন। মুয়াসসার বলে, মোহরটা কিসের আর তা কী ঠেকিয়ে রাখে: আল্লাহ তাদের অন্তরে নিফাকের মোহর মেরেছেন, ফলে সেখানে ঈমান ঢোকে না। তাবারীর ভাষায় ক্রমটা পরিষ্কার: মোহর এসেছে পরে, নিজেদের আচরণে তারা আগেই যা কামিয়েছিল তার পেছনে।"
+          },
+          {
+            "en": "As-Sa'di reads the clause as the explanation of the contentment before it. They were content with this state, he says, only because Allah had sealed their hearts, so that no good enters them and they no longer sense what is good for them in their religion and their worldly life; and he closes: a punishment for them, for what they committed. So at-Tabari's order runs from sins to seal, while as-Sa'di's runs from seal to contentment, with the seal itself a penalty for their deeds.",
+            "bn": "সা'দী এই অংশকে আগের খুশির ব্যাখ্যা হিসেবে পড়েন। তাঁর কথায়, তারা এই অবস্থায় খুশি ছিল কেবল এ কারণে যে আল্লাহ তাদের অন্তরে মোহর মেরে দিয়েছিলেন। ফলে সেখানে কোনো কল্যাণ ঢোকে না, দীন ও দুনিয়ার কোনটায় তাদের ভালো, তা তারা আর টের পায় না। শেষে তিনি বলেন: এটা তাদের কৃতকর্মের শাস্তি। তাহলে তাবারীর ক্রম গুনাহ থেকে মোহরে। সা'দীর ক্রম মোহর থেকে সন্তুষ্টিতে, আর মোহরটা নিজেই তাদের কাজের সাজা।"
+          },
+          {
+            "en": "Both readings tie the seal to something the people themselves did, and this article says no more about it than that: at-Tabari names the sins they earned, and as-Sa'di names what they committed. Neither treats the seal as falling on hearts that had done nothing. For a reader the more useful question is the one that comes before any seal. What does a heart grow used to, choice by choice, before it stops feeling the pull of good, and how long can that drift go unnoticed?",
+            "bn": "দুই ব্যাখ্যাই মোহরকে বেঁধে দেয় মানুষগুলোর নিজেদের করা কিছুর সঙ্গে, আর এই লেখা এর বেশি কিছু বলবে না। তাবারী বলেন তাদের কামানো গুনাহর কথা, সা'দী বলেন তাদের কৃতকর্মের কথা। কিছুই না করা অন্তরে মোহর পড়েছে, এমন কথা তাঁদের কেউ বলেন না। পাঠকের জন্য বেশি কাজের প্রশ্নটা মোহরের আগের। একটার পর একটা সিদ্ধান্তে অন্তর কিসে অভ্যস্ত হয়ে যায়, যার পর কল্যাণের টান সে আর টের পায় না? আর এই ধীর সরে যাওয়া কতদিন চোখের আড়ালে থাকতে পারে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Knowing What It Costs",
+          "bn": "দামটা যারা জানে না"
+        },
+        "p": [
+          {
+            "en": "Fa-hum la ya'lamun: so they do not know. At-Tabari supplies the object: they do not know the evil end of their staying behind from you and leaving the jihad with you, and what awaits them of ugly repute in this world and great trial in the next. Al-Muyassar keeps only the first part: they do not know the bad outcome of staying behind. As-Sa'di reads it more widely: they no longer sense their own good, in religion or in worldly life. The English abridgement of Ibn Kathir adds in brackets: what they are losing.",
+            "bn": "ফাহুম লা ইয়া'লামূন: তাই তারা জানে না। কী জানে না, তাবারী তা বলে দেন: তোমার থেকে পেছনে থাকা আর তোমার সঙ্গে জিহাদ ছেড়ে দেওয়ার মন্দ পরিণতি তারা জানে না। দুনিয়ায় তাদের জন্য অপেক্ষা করছে কুৎসিত বদনাম, আর আখিরাতে বিরাট বিপদ। মুয়াসসার শুধু প্রথম অংশটা রাখে: পেছনে থাকার খারাপ পরিণাম তারা জানে না। সা'দী অর্থটা আরও প্রশস্ত করে পড়েন: দীন বা দুনিয়া, কোথাও নিজেদের ভালোটা তারা আর টের পায় না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বন্ধনীতে যোগ করে: তারা কী হারাচ্ছে।"
+          },
+          {
+            "en": "So the not-knowing is read in two ways. For at-Tabari and al-Muyassar it is ignorance of a consequence, the end that staying behind would bring. For as-Sa'di it is the loss of the very sense of one's own good. Both describe people who believed they had chosen well. The rich men had made a calculation, kept their wealth and their comfort, and avoided the hardship of the march. The verse says the calculation was missing the term that mattered most.",
+            "bn": "তাহলে না জানাটা দুইভাবে পড়া হয়েছে। তাবারী আর মুয়াসসারের কাছে এটা একটা পরিণতি সম্পর্কে অজ্ঞতা, পেছনে থাকা যে শেষ ডেকে আনবে তা না জানা। সা'দীর কাছে এটা নিজের ভালো বোঝার অনুভূতিটাই হারিয়ে ফেলা। দুই ব্যাখ্যাতেই এমন মানুষের ছবি, যারা ভেবেছিল ঠিক সিদ্ধান্তই নিয়েছে। ধনী লোকগুলো হিসাব কষেছিল: সম্পদ রইল, আরাম রইল, অভিযানের কষ্টও এড়ানো গেল। আয়াত বলছে, সেই হিসাব থেকে সবচেয়ে বড় অঙ্কটাই বাদ পড়ে গিয়েছিল।"
+          },
+          {
+            "en": "9:87 holds an almost identical sentence: radu bi-an yakunu ma'a l-khawalif wa tubi'a 'ala qulubihim fa-hum la yafqahun, they were content to be with those who stay behind, and their hearts were sealed, so they do not understand. Here the sealing is named as Allah's act, and the ending is la ya'lamun, they do not know. The commentaries fetched for this verse do not explain the change of verb, so this article only sets the two endings side by side. 9:94 follows at once: they will bring excuses when you return.",
+            "bn": "৯:৮৭ আয়াতে প্রায় হুবহু এক বাক্য আছে: রাদূ বিআন ইয়াকূনূ মাআল খাওয়ালিফ ওয়া তুবিআ আলা কুলূবিহিম ফাহুম লা ইয়াফকাহূন, পেছনে থেকে যাওয়াদের সঙ্গে থাকাতেই তারা খুশি ছিল, তাদের অন্তরে মোহর মেরে দেওয়া হয়েছে, তাই তারা বোঝে না। এখানে মোহর মারাকে সরাসরি আল্লাহর কাজ বলা হয়েছে, আর শেষ শব্দ লা ইয়া'লামূন, তারা জানে না। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলো ক্রিয়ার এই বদলের ব্যাখ্যা দেয় না, তাই এই লেখা শুধু দুই সমাপ্তি পাশাপাশি রাখছে। ঠিক পরেই ৯:৯৪: তোমরা ফিরে এলে তারা ওজর পেশ করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom This Blame Does Not Touch",
+          "bn": "এ দোষ যাদের ছোঁয় না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes particular men of the Prophet's ﷺ own time: rich, able, asking leave, and, in al-Qurtubi's and al-Muyassar's words, munafiqun. It describes what the text describes and licenses nothing against any living person or community. It gives no reader the right to call a neighbour a hypocrite because he stayed out of some effort, and no ground to look down on the wealthy as such. Wealth is not the charge; asking release from a duty they could carry, out of what at-Tabari calls doubt in Allah's promise, is.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর নিজের যুগের নির্দিষ্ট কিছু মানুষের বর্ণনা দেয়: ধনী, সক্ষম, অব্যাহতিপ্রার্থী, আর কুরতুবী ও মুয়াসসারের ভাষায় মুনাফিক। পাঠ যা বর্ণনা করে, আয়াত কেবল তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কোনো ভালো উদ্যোগে যোগ দেয়নি বলে প্রতিবেশীকে মুনাফিক ডাকার অধিকার এটা কাউকে দেয় না। ধনী হওয়ার কারণে কাউকে ছোট চোখে দেখারও ভিত্তি দেয় না। অভিযোগ সম্পদ নিয়ে নয়। অভিযোগ এমন দায়িত্ব থেকে রেহাই চাওয়া নিয়ে, যা বহন করার সামর্থ্য ছিল, আর তাবারীর ভাষায় আল্লাহর প্রতিশ্রুতিতে সন্দেহ থেকে তা চাওয়া।"
+          },
+          {
+            "en": "Nor does the verse lower anyone who stays at home for a reason. The women, children and people of excuses whom the commentators name among al-khawalif are not blamed here, and 9:91 has just said there is no way against the doers of good. A reader who uses this verse to shame the sick, the poor or anyone else held back has turned it around, sending to the excused the very blame that the verse kept away from them.",
+            "bn": "যে কোনো কারণে ঘরে থাকে, আয়াত তাকেও ছোট করে না। তাফসীরকারেরা খাওয়ালিফের মধ্যে যে নারী, শিশু আর ওজরওয়ালাদের কথা বলেছেন, তাদের এখানে কোনো দোষ দেওয়া হয়নি। আর ৯:৯১ আয়াত এইমাত্র বলেছে, সৎকর্মশীলদের বিরুদ্ধে কোনো পথ নেই। যে পাঠক এই আয়াত দিয়ে অসুস্থ, গরিব বা অন্য কোনো আটকে পড়া মানুষকে লজ্জা দেয়, সে আয়াতের দিকটাই উল্টে দিয়েছে। যে দোষ আয়াত ওজরওয়ালাদের থেকে দূরে রেখেছিল, সে ঠিক সেটাই তাদের দিকে পাঠিয়ে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where My Own Means Sit",
+          "bn": "আমার সামর্থ্য কোথায় পড়ে আছে"
+        },
+        "p": [
+          {
+            "en": "Most readers will never ask leave from a military campaign. The verse still reaches them through its three marks. Wa hum aghniya': the question begins where there are means, whether of money, time, health or skill. Yasta'dhinunaka: the failure here was not a silent absence but a request, worded so that it would be granted. Radu: the end of it was contentment, a seat among those who stay behind that no longer felt like a loss at all.",
+            "bn": "বেশিরভাগ পাঠককে কখনো যুদ্ধাভিযান থেকে ছুটি চাইতে হবে না। তবু আয়াতটি তিনটি চিহ্ন দিয়ে তাদের কাছে পৌঁছে যায়। ওয়া হুম আগনিয়া: প্রশ্ন শুরু হয় যেখানে সামর্থ্য আছে, তা টাকা হোক, সময়, স্বাস্থ্য বা দক্ষতা। ইয়াসতা'যিনূনাকা: এখানে ব্যর্থতাটা চুপচাপ অনুপস্থিত থাকা নয়, বরং একটা আবেদন, এমনভাবে সাজানো যাতে মঞ্জুর হয়ে যায়। রাদূ: শেষ পর্যন্ত এল সন্তুষ্টি। পেছনে থেকে যাওয়াদের মাঝে এমন এক আসন, যেটাকে আর ক্ষতি বলেই মনে হয় না।"
+          },
+          {
+            "en": "So the honest check is not of other people but of my own requests. When I ask to be excused from something good, is my reason the kind 9:91 accepts, a real lack, or is it a means I would rather keep? And if I have grown comfortable in a place I once would have been ashamed to sit, the verse names that comfort as the danger, before the seal and before the not-knowing. The weeping men of 9:92 are the measure to set beside it.",
+            "bn": "তাই সৎ হিসাবটা অন্যদের নয়, নিজের আবেদনগুলোর। কোনো ভালো কাজ থেকে ছাড় চাইলে আমার কারণটা কি ৯:৯১ আয়াত যে ধরনের কারণ মেনে নেয় সে রকম, সত্যিকারের অভাব? নাকি এমন সামর্থ্য, যা আমি নিজের কাছেই রেখে দিতে চাই? যে জায়গায় বসতে একসময় লজ্জা পেতাম, সেখানে যদি আমি আরাম পেয়ে গিয়ে থাকি, তবে আয়াত সেই আরামকেই বিপদ বলে চিহ্নিত করছে, মোহরের আগে, না জানার আগে। পাশে রাখার মাপকাঠি হলো ৯:৯২ আয়াতের সেই কাঁদতে থাকা মানুষগুলো।"
+          }
+        ]
+      }
+    ]
+  },
   "9:95": {
     "sections": [
       {
