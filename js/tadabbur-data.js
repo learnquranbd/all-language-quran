@@ -48613,6 +48613,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The warning comes by revelation alone; keep the ear of your heart open to it, and do not wait for a louder sign before you heed it.",
     "lessonBn": "সতর্কবাণী আসে কেবল ওয়াহীর মাধ্যমে; অন্তরের কান তার জন্য খোলা রাখুন, আর মানার আগে আরও জোরালো কোনো নিদর্শনের অপেক্ষা করবেন না।"
+  },
+  "21:51": {
+    "reflectionEn": "Before the question about the statues, before the broken idols and the fire, this verse sets down something quieter: Allah had already given Ibrahim his rushd, his sound judgement, and He knew him well. The stand comes later; the guidance comes first. Ibrahim did not argue his way to courage on his own, nor stumble into it. He was given clarity, and the One who gave it knew whom He was giving it to. Every believer is given some share of that guidance, by the measure of their faith. So I ask what I have already been given. Do I notice the clarity I was granted before I need it, and do I carry it as someone who will answer for it?",
+    "reflectionBn": "মূর্তি নিয়ে প্রশ্ন তোলার আগে, মূর্তি ভাঙা আর আগুনের ঘটনারও আগে, এ আয়াত চুপচাপ একটা কথা জানিয়ে রাখে: আল্লাহ ইবরাহীম (আঃ)-কে আগেই তাঁর রুশদ, মানে সঠিক বোধ, দিয়ে রেখেছিলেন, আর তাঁকে তিনি ভালো করেই জানতেন। রুখে দাঁড়ানো আসে পরে, হেদায়াত আসে আগে। ইবরাহীম (আঃ) নিজের জোরে তর্ক করে সাহস জোগাড় করেননি, হঠাৎ করে সাহসী হয়েও ওঠেননি। তাঁকে স্পষ্ট বোধ দেওয়া হয়েছিল, আর যিনি দিয়েছেন তিনি জানতেন কাকে দিচ্ছেন। প্রত্যেক মুমিনও ঈমানের মাপে এই হেদায়াতের কিছু ভাগ পায়। তাই নিজেকে জিজ্ঞেস করি, আমাকে আগেই কী দেওয়া হয়েছে? দরকার পড়ার আগে কি সে বোধের কদর করি? আর এমনভাবে কি তা বয়ে বেড়াই, যেন এর জন্য আমাকে জবাব দিতে হবে?",
+    "pointsEn": [
+      "What sound judgement has Allah already given me that I take for granted until a test arrives?",
+      "If I had to take a hard stand tomorrow, what guidance would I be standing on, and am I tending it today?",
+      "Do I treat my own clarity as my achievement, or as a gift I will be asked about?",
+      "Allah knew Ibrahim was fit for what He gave him. What would I want to be found in my heart?",
+      "Who around me, perhaps someone young, shows a soundness I should encourage rather than brush aside?"
+    ],
+    "pointsBn": [
+      "আল্লাহ আমাকে আগেই কোন সঠিক বোধ দিয়ে রেখেছেন, যার কদর আমি পরীক্ষা না আসা পর্যন্ত বুঝি না?",
+      "কাল যদি কোনো কঠিন অবস্থান নিতে হয়, কোন হেদায়াতের উপর ভর দিয়ে দাঁড়াব? আজ কি সেটার যত্ন নিচ্ছি?",
+      "নিজের স্পষ্ট বোধকে কি আমি নিজের কৃতিত্ব ভাবি, নাকি এমন দান, যার হিসাব আমাকে দিতে হবে?",
+      "আল্লাহ জানতেন, ইবরাহীম (আঃ) যা পেয়েছেন তার যোগ্য। আমার অন্তরে আমি কী পাওয়া যাক বলে চাই?",
+      "আমার আশপাশে কে, হয়তো বয়সে ছোট কেউ, এমন সুস্থ বোধ দেখায়, যাকে তুচ্ছ না করে উৎসাহ দেওয়া উচিত?"
+    ],
+    "lessonEn": "Guidance comes before the stand. Value the sound judgement Allah has already given you, act on it, and strive to be worthy of it.",
+    "lessonBn": "রুখে দাঁড়ানোর আগে আসে হেদায়াত। আল্লাহ আপনাকে যে সঠিক বোধ আগেই দিয়েছেন, তার কদর করুন, সে অনুযায়ী চলুন, আর তার যোগ্য হওয়ার চেষ্টা করুন।"
   }
 };
 

@@ -3683,6 +3683,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Two Books, a Friend",
+          "bn": "দুই কিতাবের পর খলীলের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad atayna Ibrahima rushdahu min qablu wa-kunna bihi 'alimin: And We had certainly given Ibrahim his sound judgement before, and We knew him well. Nine Arabic words open a new story. The opening, wa-laqad atayna, is the same phrase that began 21:48, where Allah spoke of what He gave Musa and Harun (AS): the criterion, a light and a reminder. Then 21:50 turned to the Qur'an, a blessed reminder sent down. This verse steps further back in time, to Ibrahim (AS).",
+            "bn": "ওয়ালাকাদ আতাইনা ইবরাহীমা রুশদাহু মিন কাবলু ওয়া কুন্না বিহী আলিমীন: আমি ইতোপূর্বে ইবরাহীমকে তাঁর সঠিক বোধ দিয়েছিলাম, আর তাঁকে আমি ভালো করেই জানতাম। নয়টি আরবি শব্দে নতুন এক কাহিনির শুরু। শুরুর ওয়ালাকাদ আতাইনা কথাটা হুবহু ২১:৪৮ আয়াতের শুরুতেও আছে। সেখানে আল্লাহ বলেছেন মূসা ও হারূন (আঃ)-কে কী দিয়েছিলেন: ফুরকান, আলো আর উপদেশ। তারপর ২১:৫০ আয়াত কুরআনের কথা বলেছে, নাযিল করা বরকতময় উপদেশ। এ আয়াত সময়ের আরও পেছনে যায়, ইবরাহীম (আঃ)-এর কাছে।"
+          },
+          {
+            "en": "As-Sa'di reads the link in exactly these terms. When Allah had mentioned Musa and Muhammad ﷺ and their two books, he writes, He then said: And We had certainly given Ibrahim his rushd. The verse that follows, 21:52, opens with idh, when he said to his father and his people, so this verse stands over the whole passage as its heading. Ibn Kathir's English abridgement titles the section The Story of Ibrahim and his People. What the verse announces first is not an event but a gift.",
+            "bn": "সা'দী সংযোগটা ঠিক এভাবেই পড়েন। তাঁর ভাষায়, আল্লাহ যখন মূসা ও মুহাম্মাদ ﷺ এবং তাঁদের দুই কিতাবের কথা বললেন, তারপরই বললেন: আমি ইবরাহীমকে তাঁর রুশদ দিয়েছিলাম। পরের আয়াত, ২১:৫২, শুরু হয় ইয শব্দ দিয়ে: যখন তিনি তাঁর পিতা ও সম্প্রদায়কে বললেন। ফলে এ আয়াত পুরো অংশটার মাথায় শিরোনামের মতো বসে আছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও অংশটার নাম দিয়েছে ইবরাহীম ও তাঁর সম্প্রদায়ের কাহিনি। আয়াতটি প্রথমে কোনো ঘটনার খবর দেয় না, দেয় একটি দানের খবর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance, Soundness, or Prophethood",
+          "bn": "হেদায়াত, সততা, না নবুওয়াত"
+        },
+        "p": [
+          {
+            "en": "Rushd is the right course, the opposite of straying, and the commentators gloss it in a few ways. Al-Qurtubi opens with the grammarian al-Farra': a'taynahu hudahu, We gave him his guidance. At-Tabari relays the same from Qatada: atayna hudahu. Al-Muyassar keeps the word but fills it out: his guidance, the guidance he called people to. On this most common gloss, rushd is the clear sight of the right way, given to him rather than reached by him.",
+            "bn": "রুশদ মানে সঠিক পথ, বিপথে যাওয়ার উল্টো। তাফসীরকারেরা শব্দটাকে কয়েকভাবে ব্যাখ্যা করেন। কুরতুবী শুরু করেন ব্যাকরণবিদ ফাররার কথা দিয়ে: আ'তাইনাহু হুদাহু, আমি তাঁকে তাঁর হেদায়াত দিয়েছিলাম। তাবারী কাতাদা থেকে একই কথা আনেন: আতাইনা হুদাহু। মুয়াসসার শব্দটা রেখেই একটু খুলে বলে: তাঁর হেদায়াত, যে হেদায়াতের দিকে তিনি মানুষকে ডেকেছিলেন। এই সবচেয়ে প্রচলিত ব্যাখ্যায় রুশদ হলো সঠিক পথের স্পষ্ট দৃষ্টি, যা তিনি নিজে অর্জন করেননি, তাঁকে দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Two other glosses sit beside it. Al-Qurtubi records from al-Qurazi that rushdahu means salahahu, his soundness or righteousness, a gloss al-Baghawi also puts first. And al-Qurtubi notes that on one reading of the next phrase, the rushd here is prophethood itself. The commentators set these side by side, and a reader may hear in them three depths of one word: the right way seen, the right way lived, and the right way made into a mission for others.",
+            "bn": "এর পাশে আরও দুটি ব্যাখ্যা আছে। কুরতুবী কুরাযী থেকে উল্লেখ করেন, রুশদাহু মানে সালাহাহু, অর্থাৎ তাঁর সততা ও নেককার অবস্থা। বাগাভীও এই ব্যাখ্যাটি সবার আগে রেখেছেন। আর কুরতুবী জানান, পরের শব্দবন্ধের একটি পাঠ অনুযায়ী এখানে রুশদ মানে খোদ নবুওয়াত। তাফসীরকারেরা এগুলোকে পাশাপাশি রেখেছেন। পাঠক চাইলে এতে একই শব্দের তিনটি স্তর শুনতে পারেন। সঠিক পথ দেখতে পাওয়া, সে পথে চলা, আর সেই পথকে অন্যদের জন্য দাওয়াতে পরিণত করা।"
+          },
+          {
+            "en": "The pronoun matters too. Allah does not say We gave Ibrahim rushd, but his rushd. As-Sa'di explains why: the guidance is attached to him because it was rushd in keeping with his state and the height of his rank. Otherwise, he adds, every believer has rushd in proportion to the faith he carries. The word is not reserved for prophets. What is reserved is the measure, and Ibrahim (AS) was given a measure that, in as-Sa'di's words, no one in the worlds was given except Muhammad ﷺ.",
+            "bn": "সর্বনামটাও গুরুত্বপূর্ণ। আল্লাহ বলেননি, আমি ইবরাহীমকে রুশদ দিয়েছিলাম। বলেছেন, তাঁর রুশদ। সা'দী এর কারণ বলেন: হেদায়াতটা তাঁর নামে জোড়া হয়েছে, কারণ তা ছিল তাঁর অবস্থা আর উঁচু মর্যাদার মাপে মাপা রুশদ। নইলে, তিনি যোগ করেন, প্রত্যেক মুমিনেরই তার ঈমানের পরিমাণ অনুযায়ী রুশদ আছে। শব্দটা তাই শুধু নবীদের জন্য সংরক্ষিত নয়, সংরক্ষিত হলো মাপটা। সা'দীর ভাষায়, ইবরাহীম (আঃ)-কে এমন মাপের রুশদ দেওয়া হয়েছিল, যা মুহাম্মাদ ﷺ ছাড়া জগতের আর কাউকে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Moses, or Before Manhood",
+          "bn": "মূসার আগে, না যৌবনের আগে"
+        },
+        "p": [
+          {
+            "en": "Min qablu, before, leaves its object unstated, and the commentators supply it in two ways. The first is before Musa and Harun (AS). At-Tabari reads it so, and fills it out: We set him on the truth and rescued him, from among his people and his own household, from the worship of idols, as We did with Muhammad ﷺ. Al-Muyassar says the same. As-Sa'di widens it: before Musa and Muhammad were sent and their two books came down. Al-Qurtubi and al-Baghawi both record this as one view.",
+            "bn": "মিন কাবলু, মানে আগে। কিসের আগে, আয়াত তা বলেনি, আর তাফসীরকারেরা দুইভাবে শূন্যস্থানটা পূরণ করেন। প্রথম মত: মূসা ও হারূন (আঃ)-এর আগে। তাবারী এভাবেই পড়েন এবং খুলে বলেন, আমি তাঁকে সত্যের তাওফীক দিয়েছিলাম, আর তাঁর সম্প্রদায় ও নিজ পরিবারের মাঝখান থেকে তাঁকে মূর্তিপূজা থেকে বাঁচিয়েছিলাম, যেমনটা করেছিলাম মুহাম্মাদ ﷺ-এর বেলায়। মুয়াসসারও একই কথা বলে। সা'দী পরিধিটা বাড়ান: মূসা ও মুহাম্মাদের প্রেরণ আর তাঁদের দুই কিতাব নাযিলের আগে। কুরতুবী ও বাগাভী দুজনেই এটিকে একটি মত হিসেবে উল্লেখ করেন।"
+          },
+          {
+            "en": "The second is before prophethood, or before he came of age: he was guided as a child. At-Tabari relays it from Mujahid in three reports, in almost the same words, hadaynahu saghiran, We guided him while he was young. Ibn Kathir says min sigharihi, from his early years Allah inspired in him the truth and the argument against his people. Al-Qurtubi says most of the people of tafsir hold this view. Al-Baghawi gives it as what the commentators say, before he reached maturity.",
+            "bn": "দ্বিতীয় মত: নবুওয়াতের আগে, কিংবা প্রাপ্তবয়স্ক হওয়ার আগে, অর্থাৎ শৈশবেই তাঁকে হেদায়াত দেওয়া হয়েছিল। তাবারী মুজাহিদ থেকে তিনটি বর্ণনায় প্রায় একই শব্দে কথাটা আনেন: হাদাইনাহু সাগীরান, ছোট থাকতেই আমি তাঁকে হেদায়াত দিয়েছিলাম। ইবন কাসীর বলেন মিন সিগারিহী: শৈশব থেকেই আল্লাহ তাঁর অন্তরে সত্য আর সম্প্রদায়ের বিরুদ্ধে যুক্তি ঢেলে দিয়েছিলেন। কুরতুবী বলেন, বেশির ভাগ তাফসীরবিদ এই মতের পক্ষে। বাগাভী একে তাফসীরকারদের কথা বলে উল্লেখ করেন: বালেগ হওয়ার আগে।"
+          },
+          {
+            "en": "Both al-Qurtubi and al-Baghawi set beside this second view the words about Yahya (AS) in 19:12, And We gave him judgement while yet a boy. At-Tabari, for his part, places the reports from Mujahid and Qatada straight after his own gloss, as saying something close to it. The two readings are not settled here. One looks back through the line of prophets, the other back through Ibrahim's own life. On either, the gift came first and the stand came after.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই এই দ্বিতীয় মতের পাশে ইয়াহইয়া (আঃ) সম্পর্কে ১৯:১২ আয়াতের কথাটা রাখেন: আর আমি তাঁকে শৈশবেই প্রজ্ঞা দিয়েছিলাম। অন্যদিকে তাবারী নিজের ব্যাখ্যার ঠিক পরেই মুজাহিদ ও কাতাদার বর্ণনাগুলো আনেন, তাঁর কথার কাছাকাছি কথা হিসেবে। এখানে দুই পাঠের কোনোটিকে চূড়ান্ত করা হচ্ছে না। একটি পেছনে তাকায় নবীদের ধারা ধরে, অন্যটি ইবরাহীম (আঃ)-এর নিজের জীবন ধরে। যেটাই ধরি, দান এসেছে আগে, রুখে দাঁড়ানো এসেছে পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Argument Placed Early",
+          "bn": "শৈশবেই হাতে দেওয়া যুক্তি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir supports the childhood reading with a verse from another surah, 6:83: And that was Our argument which We gave Ibrahim against his people. In the English abridgement of his tafsir he then reads the next verse, the question about the statues to which his people were devoted, as this very guidance at work, the guidance he had been given in his youth showing itself as a refusal of idol worship. On this reading the rushd is not a private possession. It is the clarity that made the question of 21:52 possible.",
+            "bn": "শৈশবের পাঠের পক্ষে ইবন কাসীর অন্য সূরার একটি আয়াত আনেন, ৬:৮৩: আর এ ছিল আমার যুক্তি, যা আমি ইবরাহীমকে তাঁর সম্প্রদায়ের বিরুদ্ধে দিয়েছিলাম। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে তিনি পরের আয়াতটাকে, অর্থাৎ যে মূর্তিগুলোর কাছে সম্প্রদায় পড়ে থাকত তাদের নিয়ে প্রশ্নটাকে, এই হেদায়াতেরই কাজ হিসেবে পড়েন। যৌবনে পাওয়া হেদায়াত প্রকাশ পেয়েছিল মূর্তিপূজা প্রত্যাখ্যানের ভেতর দিয়ে। এ পাঠে রুশদ কোনো গোপন সম্পদ নয়। এ সেই স্পষ্টতা, যা ২১:৫২ আয়াতের প্রশ্নটাকে সম্ভব করেছিল।"
+          },
+          {
+            "en": "Al-Qurtubi, on the same view, names what was given: Allah granted him success in an-nazar wa-l-istidlal, reflection and the drawing of inferences, when night came over him and he saw the star, the sun and the moon. His word is reasoning, a capacity given by Allah, and this article goes no further into that night than he does. As-Sa'di, though he reads min qablu the other way, also speaks of creation: Allah showed him the dominion of the heavens and the earth. Both tie the rushd to seeing creation rightly.",
+            "bn": "একই মতের উপর দাঁড়িয়ে কুরতুবী বলেন, কী দেওয়া হয়েছিল: আল্লাহ তাঁকে আন-নাযার ওয়াল-ইসতিদলালের তাওফীক দিয়েছিলেন, মানে চিন্তা করা আর প্রমাণ থেকে সিদ্ধান্তে পৌঁছানোর সামর্থ্য, যখন রাত তাঁকে ঢেকে ফেলল আর তিনি তারা, সূর্য ও চাঁদ দেখলেন। তাঁর শব্দটা হলো যুক্তি, আল্লাহর দেওয়া এক সামর্থ্য। সেই রাতের ব্যাপারে এ লেখা তাঁর কথার বাইরে যাবে না। সা'দী মিন কাবলুকে অন্যভাবে পড়লেও সৃষ্টির কথা তোলেন: আল্লাহ তাঁকে আসমান ও জমিনের রাজত্ব দেখিয়েছিলেন। দুজনেই রুশদকে জুড়েছেন সৃষ্টিকে সঠিকভাবে দেখার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cave Story Left Untold",
+          "bn": "গুহার কাহিনি না বলার কারণ"
+        },
+        "p": [
+          {
+            "en": "Here Ibn Kathir pauses on something the verse does not say. There are reports, he notes, that Ibrahim's father took him into a sarab, an underground hollow, while he was still a nursing infant, and brought him out after some days, and that the child looked at the star and the created things and reflected on them. Many commentators told it. His verdict: fa-'ammatuha ahadithu bani Isra'il, for the most part these are narratives of the Children of Israel. Al-Baghawi mentions the sarab only in passing.",
+            "bn": "এখানে ইবন কাসীর এমন একটা বিষয়ে থামেন, যা আয়াতে নেই। তিনি জানান, কিছু বর্ণনায় আছে, ইবরাহীম (আঃ) যখন দুধের শিশু, তখন তাঁর পিতা তাঁকে একটা সারাবে, অর্থাৎ মাটির নিচের গর্তে, রেখে আসে। কয়েক দিন পর তাঁকে বের করে আনা হয়, আর শিশুটি তারা ও অন্যান্য সৃষ্টির দিকে তাকিয়ে ভাবতে থাকে। অনেক তাফসীরকার এ কাহিনি বলেছেন। ইবন কাসীরের রায়: ফা-আম্মাতুহা আহাদীসু বনী ইসরাঈল, এগুলোর বেশির ভাগই বনী ইসরাঈলের বর্ণনা। বাগাভী সারাবের কথা শুধু প্রসঙ্গক্রমে ছুঁয়ে গেছেন।"
+          },
+          {
+            "en": "Then he states his rule. What agrees with the truth we hold from al-ma'sum, him who is protected from error, we accept, because it agrees with what is sound. What contradicts any of it, we reject. What neither agrees nor contradicts, we neither believe nor deny, but leave it suspended. Many of the early generations, he grants, allowed such reports to be narrated, yet much of this material brings no benefit in religion. Had it carried any benefit for those charged with the law, he says, this complete Shari'a would have made it plain.",
+            "bn": "তারপর তিনি তাঁর নীতিটা বলেন। মা'সূম, অর্থাৎ ভুল থেকে সুরক্ষিত সত্তা থেকে আমরা যে সত্য পেয়েছি, তার সঙ্গে যা মেলে, তা আমরা গ্রহণ করি, কারণ তা সহীহর সঙ্গে মিলে যায়। যা তার কোনো অংশের বিরোধী, তা প্রত্যাখ্যান করি। আর যা মেলেও না, বিরোধীও নয়, তাকে আমরা সত্যও বলি না, মিথ্যাও বলি না, স্থগিত রাখি। তিনি স্বীকার করেন, সালাফের অনেকে এ ধরনের বর্ণনা বলার অনুমতি দিয়েছেন। তবু এর বড় অংশে দ্বীনের কোনো উপকার নেই। তাঁর কথায়, শরীয়তের দায়িত্বপ্রাপ্তদের জন্য এতে কোনো কল্যাণ থাকলে এই পূর্ণাঙ্গ শরীয়তই তা স্পষ্ট করে দিত।"
+          },
+          {
+            "en": "His own method, he says, is to turn away from many such reports: they waste time, and many contain falsehood that had passed into circulation among those who carried them, since they did not sift sound from weak as the careful hadith masters of this ummah did. That is a judgement on a body of narrations, and it licenses nothing against any community living today. Following him, this article does not tell the cave story as fact. The verse itself says only that the gift came min qablu, and stops there.",
+            "bn": "তাঁর নিজের পদ্ধতি, তিনি বলেন, এ ধরনের অনেক বর্ণনা এড়িয়ে যাওয়া। কারণ এতে সময় নষ্ট হয়, আর এর অনেকগুলোতে এমন মিথ্যা ঢুকে গেছে, যা বর্ণনাকারীদের মধ্যে চালু হয়ে গিয়েছিল। এ উম্মাহর সতর্ক হাদীস বিশারদরা যেভাবে সহীহ আর দুর্বল আলাদা করেছেন, তাঁরা সেভাবে বাছাই করেননি। এ রায় একগুচ্ছ বর্ণনা সম্পর্কে, আজকের কোনো জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। তাঁর পথ ধরে এ লেখাও গুহার কাহিনিকে নিশ্চিত ঘটনা হিসেবে বলছে না। আয়াত নিজে শুধু বলে, দানটা এসেছিল মিন কাবলু, আগে, আর সেখানেই থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known to Be Fit for It",
+          "bn": "যোগ্যতা তাঁর জানা ছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-kunna bihi 'alimin, and We knew him well. Most of the commentators read this as knowledge of his fitness for what he was given. Ibn Kathir says wa-kana ahlan li-dhalik, he was worthy of that. Al-Muyassar: We knew that he was worthy of it. Al-Qurtubi: he was worthy to be given rushd and suited to prophethood. Al-Baghawi: worthy of guidance and prophethood. The gift and the knowledge stand together in the verse. Allah did not hand rushd to someone unknown to Him.",
+            "bn": "ওয়া কুন্না বিহী আলিমীন, আর তাঁকে আমি ভালো করেই জানতাম। বেশির ভাগ তাফসীরকার একে পড়েন তাঁর যোগ্যতা সম্পর্কে জানা হিসেবে। ইবন কাসীর বলেন, ওয়া কানা আহলান লিযালিক, তিনি এর উপযুক্ত ছিলেন। মুয়াসসার: আমি জানতাম তিনি এর যোগ্য। কুরতুবী: তিনি রুশদ পাওয়ার যোগ্য আর নবুওয়াতের উপযুক্ত ছিলেন। বাগাভী: হেদায়াত ও নবুওয়াতের যোগ্য। আয়াতে দান আর জানা পাশাপাশি দাঁড়িয়ে। আল্লাহ এমন কাউকে রুশদ দেননি, যাকে তিনি চিনতেন না।"
+          },
+          {
+            "en": "At-Tabari puts the weight on what Allah knew to be in him: that he was dhu yaqinin wa-imanin bi-llahi wa-tawhidin lahu, a man of certainty, of faith in Allah and of affirming His oneness, la yushriku bihi shay'an, who associated nothing with Him. In a passage about statues and those devoted to them, that gloss carries weight. Before Ibrahim (AS) said a word to his father, the One who knows had already known his heart to be free of shirk.",
+            "bn": "তাবারী জোর দেন আল্লাহ তাঁর মধ্যে কী জানতেন, তার উপর: তিনি ছিলেন যূ ইয়াকীনিন ওয়া ঈমানিন বিল্লাহি ওয়া তাওহীদিন লাহু, দৃঢ় বিশ্বাসের মানুষ, আল্লাহর উপর ঈমান আর তাঁর একত্বের সাক্ষ্যে অটল। লা ইউশরিকু বিহী শাইআন, তাঁর সঙ্গে তিনি কিছুই শরীক করতেন না। মূর্তি আর তার পূজারিদের নিয়ে যে অংশ, সেখানে এ ব্যাখ্যার ওজন আলাদা। পিতাকে একটি কথা বলারও আগে, যিনি সব জানেন, তিনি জানতেন তাঁর অন্তর শিরক থেকে মুক্ত।"
+          },
+          {
+            "en": "As-Sa'di draws the most from the phrase. We gave him his rushd, he paraphrases, singled him out for the message and for khulla, intimate friendship, and chose him in this world and the next, because We knew he was worthy of it and equal to it, li-zaka'ihi wa-dhaka'ihi, for his purity and his keen mind. That, he says, is why the passage goes on to tell of his arguing with his people, his forbidding them shirk, his breaking the idols, and his holding them to the proof.",
+            "bn": "এ বাক্য থেকে সবচেয়ে বেশি তুলে আনেন সা'দী। তাঁর ব্যাখ্যায় অর্থ দাঁড়ায়: আমি তাঁকে তাঁর রুশদ দিয়েছি, রিসালাত আর খুল্লাহ, মানে অন্তরঙ্গ বন্ধুত্বের জন্য তাঁকে বেছে নিয়েছি, দুনিয়া ও আখিরাতে তাঁকে মনোনীত করেছি। কারণ আমি জানতাম তিনি এর যোগ্য ও উপযুক্ত, লিযাকাইহী ওয়া যাকাইহী, তাঁর পবিত্রতা আর তীক্ষ্ণ বুদ্ধির কারণে। তিনি বলেন, এ জন্যই পরের আয়াতগুলোতে এসেছে সম্প্রদায়ের সঙ্গে তাঁর বিতর্ক, শিরক থেকে তাদের নিষেধ করা, মূর্তি ভাঙা আর যুক্তি দিয়ে তাদের আটকে দেওয়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share for Every Believer",
+          "bn": "প্রত্যেক মুমিনের অংশ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's remark on the pronoun deserves a second look, because it is where the verse reaches the reader. Rushd was Ibrahim's in the measure that fitted his rank, but every believer, he says, has rushd in proportion to the faith he carries. The verse is praise of a prophet, and it also names a gift that comes, by the measure of faith, to anyone who believes. What it leaves open is how much of that share a person notices, and what he does with it.",
+            "bn": "সর্বনাম নিয়ে সা'দীর মন্তব্যটা আরেকবার দেখা দরকার, কারণ সেখানেই আয়াতটি পাঠকের কাছে এসে পৌঁছায়। ইবরাহীম (আঃ)-এর রুশদ ছিল তাঁর মর্যাদার উপযোগী মাপে। কিন্তু সা'দী বলেন, প্রত্যেক মুমিনেরই রুশদ আছে, তার ঈমান যতটুকু, সে অনুপাতে। আয়াতটি একজন নবীর প্রশংসা, আবার এমন এক দানের নামও, যা ঈমানের মাপে প্রত্যেক মুমিনের কাছে আসে। প্রশ্ন থেকে যায়, সেই ভাগের কতটুকু একজন মানুষ খেয়াল করে, আর তা দিয়ে সে কী করে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none reports a cause of revelation; the verse is read from its place in the passage. The verses after it describe Ibrahim's father and people as devoted to statues. That is what the text describes about them, in their time, and it licenses nothing against any living person or community. Its lesson is turned inward, toward the guidance each reader has been given.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, শানে নুযূলও বলেনি। আয়াতটি তাই পড়া হয় অংশের ভেতরে তার জায়গা থেকে। পরের আয়াতগুলো ইবরাহীম (আঃ)-এর পিতা ও সম্প্রদায়কে মূর্তির ভক্ত হিসেবে বর্ণনা করে। কুরআন তাদের সম্পর্কে, তাদের সময়ের কথা হিসেবে, এটুকুই বর্ণনা করে। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এর শিক্ষা বরং ভেতরের দিকে ফেরে, প্রত্যেক পাঠককে দেওয়া হেদায়াতের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clarity Before Courage",
+          "bn": "সাহসের আগে স্পষ্টতা"
+        },
+        "p": [
+          {
+            "en": "The order of the passage is part of its teaching. This verse comes first. Then 21:52 asks about the statues, the people answer, and Ibrahim (AS) replies, in verses such as 21:54 and 21:56; then 21:57 announces his plan against the idols. The courage in those verses did not begin there. It began with a gift given min qablu, before, and with a Lord who already knew the heart He was giving it to.",
+            "bn": "অংশটার ক্রমটাই তার শিক্ষার অংশ। প্রথমে এ আয়াত। তারপর ২১:৫২ আয়াতে মূর্তি নিয়ে প্রশ্ন, সম্প্রদায়ের জবাব, আর ইবরাহীম (আঃ)-এর উত্তর, যেমন ২১:৫৪ ও ২১:৫৬ আয়াতে। তারপর ২১:৫৭ আয়াতে মূর্তিগুলোর বিরুদ্ধে তাঁর পরিকল্পনার ঘোষণা। ওসব আয়াতে যে সাহস, তার শুরু সেখানে নয়। শুরু হয়েছিল মিন কাবলু, আগেই পাওয়া এক দান থেকে, আর এমন এক রবের কাছ থেকে, যিনি যাকে দিচ্ছেন তার অন্তর আগে থেকেই জানতেন।"
+          },
+          {
+            "en": "For a reader, the verse invites a quiet reckoning. What clarity have I already been given, through faith, through a sound teacher, through a verse that once struck home? A stand taken without such clarity can harden into stubbornness, and clarity never acted on is simply wasted. Ibrahim (AS) was given his rushd and used it when it mattered, before his father and his people. The verse sets that pattern: the guidance received first, then lived out in the open.",
+            "bn": "পাঠকের জন্য আয়াতটি নিজের সঙ্গে চুপচাপ একটা হিসাবের ডাক দেয়। ঈমানের মাধ্যমে, ভালো কোনো শিক্ষকের মাধ্যমে, কিংবা কোনো আয়াত একদিন হৃদয়ে গেঁথে গিয়ে, আমাকে আগেই কতটা স্পষ্ট বোধ দেওয়া হয়েছে? এমন বোধ ছাড়া রুখে দাঁড়ালে তা জেদে পরিণত হতে পারে। আবার যে বোধ কখনো কাজে লাগানো হয় না, তা স্রেফ নষ্ট হয়। ইবরাহীম (আঃ) তাঁর রুশদ পেয়েছিলেন এবং দরকারের মুহূর্তে পিতা ও সম্প্রদায়ের সামনে তা কাজে লাগিয়েছিলেন। আয়াতটি এই ধারা দেখিয়ে দেয়: আগে হেদায়াত পাওয়া, তারপর প্রকাশ্যে তা নিয়ে বাঁচা।"
+          }
+        ]
+      }
+    ]
+  },
   "21:54": {
     "sections": [
       {
