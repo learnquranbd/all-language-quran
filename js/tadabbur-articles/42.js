@@ -1947,6 +1947,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answered, or Answering?",
+          "bn": "সাড়া পায়, নাকি সাড়া দেয়?"
+        },
+        "p": [
+          {
+            "en": "The verse opens with wa, and. 42:25 has just said that it is He who accepts repentance from His servants, pardons misdeeds and knows what you do. This clause runs straight on: wa-yastajibu alladhina amanu wa-'amilu as-salihati wa-yaziduhum min fadlihi, and then a closing word on the disbelievers and a severe punishment. Read quickly, it is one more act of the same Lord in a run of acts: He accepts, He pardons, He answers. Yet its first verb, small as it is, can be read in two directions, and the commentators read it both ways.",
+            "bn": "আয়াতের শুরু 'ওয়া' দিয়ে, অর্থাৎ 'এবং'। ঠিক আগে ৪২:২৫ বলেছে, তিনিই বান্দাদের তওবা কবুল করেন, মন্দ কাজ মাফ করেন, আর তোমরা যা করো তা জানেন। কথাটা সেখান থেকে না থেমে এগিয়ে চলে: ওয়া ইয়াসতাজীবুল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি ওয়া ইয়াযীদুহুম মিন ফাদলিহ। তারপর কাফিরদের কঠিন শাস্তির কথা দিয়ে শেষ। তাড়াতাড়ি পড়লে মনে হয়, একই রবের পরপর কয়েকটি কাজের আরও একটি: তিনি কবুল করেন, মাফ করেন, সাড়া দেন। কিন্তু প্রথম ক্রিয়াটি ছোট হলেও দুই দিকে পড়া যায়, আর তাফসীরকারেরা দুইভাবেই পড়েছেন।"
+          },
+          {
+            "en": "The question is visible on the page. Later in this surah, 42:38 praises those who istajabu li-rabbihim, who responded to their Lord, and the li before rabbihim, their Lord, is written out. Here there is no li. The verb is followed at once by alladhina amanu, those who believe. Either they are its object, so that Allah answers them, or they are its subject, so that they are the ones who answer. The article on 42:25 set the two readings side by side; this article asks why the commentators split, and what each reading draws out of the rest of the verse.",
+            "bn": "প্রশ্নটা পাতার উপরেই চোখে পড়ে। এই সূরারই পরে ৪২:৩৮ প্রশংসা করেছে তাদের, যারা 'ইসতাজাবূ লি-রাব্বিহিম', নিজেদের রবের ডাকে সাড়া দিয়েছে। সেখানে 'রাব্বিহিম' শব্দের আগে 'লি' লেখা আছে। এখানে কোনো 'লি' নেই। ক্রিয়ার পরেই সরাসরি এসেছে 'আল্লাযীনা আমানূ', যারা ঈমান এনেছে। তাহলে দুটো পথ খোলা। হয় সাড়া পায় তারা, অর্থাৎ আল্লাহ তাদের ডাকে সাড়া দেন। নয়তো সাড়া দেয় তারা নিজেরাই। ৪২:২৫ আয়াতের আলোচনায় দুই পাঠ পাশাপাশি রাখা হয়েছে। এখানে দেখার বিষয়, তাফসীরকারেরা কেন দুই ভাগ হলেন, আর প্রতিটি পাঠ আয়াতের বাকি অংশ থেকে কী বের করে আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lam Left Unwritten",
+          "bn": "লাম লেখা নেই, অর্থে আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records the dispute among the Arabists at some length. A grammarian of Kufa, whom he does not name, put alladhina in the position of nasb, as the object: and Allah answers those who believe. He pointed to 3:195, fa-stajaba lahum rabbuhum, and their Lord answered them, which means fa-ajaba lahum. The two verbs share a meaning, he said, except that with istajaba a lam comes before the one answered, while with ajaba it is dropped. A form such as istajabahum can therefore stand for istajaba lahum, with the lam left out.",
+            "bn": "আরবি ভাষাবিদদের এই মতভেদ তাবারী বেশ বিস্তারিত তুলে ধরেছেন। কুফার এক ব্যাকরণবিদ, যাঁর নাম তিনি বলেননি, 'আল্লাযীনা'-কে নাসবের স্থানে রেখেছেন, অর্থাৎ সাড়া পায় তারা: আল্লাহ সাড়া দেন মুমিনদের। দলিল হিসেবে তিনি আনেন ৩:১৯৫, 'ফাসতাজাবা লাহুম রাব্বুহুম', অতঃপর তাদের রব তাদের ডাকে সাড়া দিলেন। এর মানে 'ফা-আজাবা লাহুম'। তাঁর কথায় দুই ক্রিয়ার অর্থ একই। তফাত শুধু এটুকু: 'ইসতাজাবা' বললে যার ডাকে সাড়া, তার আগে লাম বসে, আর 'আজাবা' বললে লাম বাদ যায়। তাই 'ইসতাজাবাহুম' বলেও 'ইসতাজাবা লাহুম' বোঝানো যায়, লামটুকু শুধু লেখা হয় না।"
+          },
+          {
+            "en": "For the missing lam he gave a parallel from 83:3: wa-idha kaluhum aw wazanuhum, and when they measure or weigh for them, which he takes to mean kalu lahum aw wazanu lahum. The pronoun carries the sense of the preposition that has dropped away. Al-Qurtubi states the same position as his own: alladhina is in the place of nasb, and the sense is that Allah answers those who believe. Ajaba and istajaba, he adds, have the same meaning, a point he says he has already discussed under al-Baqara.",
+            "bn": "লাম বাদ পড়ার নজির হিসেবে তিনি দেখান ৮৩:৩, 'ওয়া ইযা কালূহুম আও ওয়াযানূহুম', আর যখন তারা অন্যদের মেপে বা ওজন করে দেয়। তাঁর ব্যাখ্যায় এর মানে 'কালূ লাহুম আও ওয়াযানূ লাহুম'। লাম চোখে পড়ে না, কিন্তু অর্থে রয়ে গেছে। কুরতুবী এই মতটিকেই নিজের মত হিসেবে বলেন: 'আল্লাযীনা' এখানে নাসবের স্থানে, মানে আল্লাহ সাড়া দেন যারা ঈমান এনেছে তাদের। তিনি আরও বলেন, 'আজাবা' আর 'ইসতাজাবা' একই অর্থের শব্দ, আর এ নিয়ে সূরা বাকারার আলোচনায় তিনি আগেই কথা বলেছেন।"
+          },
+          {
+            "en": "Al-Baghawi glosses in the same direction and adds the moment: He answers those who believe and do righteous deeds when they call on Him. Read this way, the verse keeps the pattern of the verse before it. Every verb in the run is Allah's: He accepts repentance, pardons misdeeds, knows what you do, answers the believers and increases them. The English translation shown with this verse follows the same sense, supplying 'the supplication of' in brackets.",
+            "bn": "বাগাভীর ব্যাখ্যাও একই দিকে, সঙ্গে সময়টুকু জুড়ে দেন: যারা ঈমান এনেছে আর নেক আমল করেছে, তারা যখন তাঁকে ডাকে, তিনি সাড়া দেন। এভাবে পড়লে আয়াতটি আগের আয়াতের ধারা ধরে রাখে। পরপর প্রতিটি কাজ আল্লাহর: তিনি তওবা কবুল করেন, মন্দ কাজ মাফ করেন, তোমাদের কাজ জানেন, মুমিনদের ডাকে সাড়া দেন, আর তাদের বাড়িয়ে দেন। এ আয়াতের সঙ্গে দেখানো ইংরেজি অনুবাদও বন্ধনীর ভেতরে 'দোয়া' কথাটা যোগ করে এই অর্থই নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believers Who Do the Answering",
+          "bn": "সাড়া দেয় মুমিনরাই"
+        },
+        "p": [
+          {
+            "en": "Other Arabists in at-Tabari made the believers the doers of the verb. On their view alladhina is in raf', the subject, and the clause means that those who believe and do righteous deeds respond to their Lord, to faith in Him and to working in obedience to Him, when He calls them to it. The Kufan grammarian himself allowed this as a second possibility: alladhina can be raf' if the verb is theirs, so that the believers respond to Allah, and He increases them from His bounty beyond their response and their assent.",
+            "bn": "তাবারীর উদ্ধৃত অন্য কয়েকজন ভাষাবিদ ক্রিয়াটি দিয়েছেন মুমিনদের হাতে। তাঁদের মতে 'আল্লাযীনা' এখানে রাফ'-এর অবস্থানে, অর্থাৎ কাজটা তাদের। তখন অর্থ দাঁড়ায়: যারা ঈমান এনেছে আর নেক আমল করেছে, তাদের রব যখন তাদের ডাকেন, তারা সাড়া দেয়। সাড়া দেয় তাঁর উপর ঈমানের ডাকে, তাঁর আনুগত্যে আমল করার ডাকে। লক্ষ করার মতো, কুফার সেই ব্যাকরণবিদও এই পাঠকে দ্বিতীয় সম্ভাবনা হিসেবে মেনে নিয়েছেন। ক্রিয়া মুমিনদের ধরলে 'আল্লাযীনা' রাফ' হতে পারে: মুমিনরা আল্লাহর ডাকে সাড়া দেয়, আর তিনি তাদের সাড়া দেওয়া ও সত্য মেনে নেওয়ার উপর নিজ অনুগ্রহে আরও বাড়িয়ে দেন।"
+          },
+          {
+            "en": "Ibn Kathir relays from Ibn Jarir that some Arabists set the clause beside 39:18, those who listen to speech and follow the best of it, taking it to mean that these are the ones who respond to the truth and follow it, and beside 6:36, only those who hear will respond. In 6:36 the verb is the same yastajibu, and those who respond stand as its subject. As-Sa'di reads 42:26 this way without discussing the alternative: they respond to their Lord in what He calls them to, submit to Him and answer His call, because the faith and righteous deeds they carry move them to it.",
+            "bn": "ইবন কাসীর ইবন জারীর থেকে জানান, কোনো কোনো ভাষাবিদ বাক্যটিকে মিলিয়েছেন ৩৯:১৮-এর সঙ্গে, যেখানে আছে তাদের কথা যারা কথা মন দিয়ে শোনে আর তার উত্তমটি মেনে চলে। অর্থাৎ এরাই সেই লোক, যারা হকের ডাকে সাড়া দেয় আর তা অনুসরণ করে। তাঁরা মিলিয়েছেন ৬:৩৬-এর সঙ্গেও: সাড়া তো দেয় কেবল তারাই, যারা শোনে। ৬:৩৬ আয়াতে ক্রিয়াটি হুবহু একই, 'ইয়াসতাজীবু', আর সাড়া দেয় যারা, তারাই সেখানে কাজের মালিক। সা'দী ৪২:২৬ পড়েছেন এভাবেই, অন্য পাঠের আলোচনায় না গিয়ে। তাঁর কথায়, রব যে দিকে ডাকেন, তারা সেদিকে সাড়া দেয়, তাঁর অনুগত হয়, তাঁর ডাকে লাব্বাইক বলে। কারণ তাদের ভেতরের ঈমান আর নেক আমলই তাদের সেদিকে টেনে নেয়।"
+          },
+          {
+            "en": "The Muyassar gives the same sense: those who believe in Allah and His Messenger respond to their Lord in what He calls them to and submit to Him. Al-Mubarrad, quoted by al-Qurtubi, comes at the same subject from another angle. The clause, he says, means: and let those who believe seek the answer. That, he says, is the true meaning of the pattern istaf'ala, and on it alladhina is raf'. Here the believers are neither simply answered nor simply answering. They are the ones who ask to be answered.",
+            "bn": "মুয়াসসারও একই অর্থ নিয়েছে: যারা আল্লাহ ও তাঁর রাসূলের উপর ঈমান এনেছে, তাদের রব যে দিকে ডাকেন, তারা সেদিকে সাড়া দেয় আর তাঁর অনুগত হয়। কুরতুবী মুবাররাদের যে কথা উদ্ধৃত করেন, তা একই কর্তাকে ধরে, তবে অন্য কোণ থেকে। মুবাররাদের মতে বাক্যটির অর্থ: যারা ঈমান এনেছে, তারা যেন সাড়া চেয়ে নেয়। তাঁর কথায়, 'ইসতিফ'আল' ছাঁচের আসল অর্থ এটাই। এ হিসেবেও 'আল্লাযীনা' রাফ'। তাহলে মুমিনরা এখানে শুধু সাড়া পাওয়া লোকও নয়, শুধু সাড়া দেওয়া লোকও নয়। তারা সেই লোক, যারা সাড়া পাওয়ার জন্য চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Way the Increase Leans",
+          "bn": "বাড়তি দানের ইঙ্গিত কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "The commentaries do not leave the two readings level. Ibn Kathir, after setting out both, calls the first, that Allah answers them, the more apparent, because of what follows: wa-yaziduhum min fadlihi. He answers their prayer, he explains, and gives them more on top of it. At-Tabari opens his comment with his own reading and closes the grammar debate by saying he has shown the correct view, as Mu'adh and those he cited took it. As-Sa'di, holding the other reading, reaches the increase his own way: when they respond, Allah thanks them, for He is al-Ghafur ash-Shakur.",
+            "bn": "দুই পাঠকে তাফসীরকারেরা সমান ওজনে রেখে দেননি। ইবন কাসীর দুটোই উল্লেখ করে প্রথমটিকে, অর্থাৎ আল্লাহ তাদের ডাকে সাড়া দেন, বেশি স্পষ্ট বলেছেন। কারণ পরের কথাটি: 'ওয়া ইয়াযীদুহুম মিন ফাদলিহ'। তাঁর ব্যাখ্যায়, তিনি তাদের দোয়া কবুল করেন, তার উপর আরও দেন। তাবারী আলোচনার শুরুতেই নিজের ব্যাখ্যা দিয়েছেন, আর ব্যাকরণের তর্ক শেষ করেছেন এই বলে যে সঠিক মত তিনি আগেই দেখিয়েছেন, মুআয ও অন্যরা যেভাবে বুঝেছেন সেভাবে। সা'দী অন্য পাঠটি ধরেও বাড়তি দানে পৌঁছেছেন নিজের পথে: তারা সাড়া দিলে আল্লাহ তাদের কদর করেন, কারণ তিনি গাফূর, শাকূর।"
+          },
+          {
+            "en": "Within the first reading, the answer can be to different things. At-Tabari's own wording is that Allah answers, for those who believe and do what He commands, the prayer of some of them for others. Al-Qurtubi's gloss is that He accepts the worship of whoever is sincere to Him in heart and obedient in body; under qila, it is said, he adds that He gives them what they ask when they call, and that He answers the believers' prayers for each other. Al-Baghawi adds 'Ata' from Ibn 'Abbas: He rewards those who believe. These are different weights on one word, and this article names them without choosing.",
+            "bn": "প্রথম পাঠের ভেতরেও সাড়াটা কীসের, তা নিয়ে ভিন্ন ভিন্ন কথা আছে। তাবারীর নিজের ভাষায়: যারা ঈমান এনেছে আর আল্লাহর হুকুম মেনে চলে, তাদের একজনের জন্য আরেকজনের দোয়া আল্লাহ কবুল করেন। কুরতুবীর ব্যাখ্যা: যে অন্তর দিয়ে খাঁটিভাবে তাঁর হয়েছে আর শরীর দিয়ে তাঁর আনুগত্য করেছে, তার ইবাদত তিনি কবুল করেন। এরপর 'বলা হয়' বলে তিনি আরও দুটি মত আনেন: তারা ডাকলে তিনি তাদের চাওয়া পূরণ করেন, আর মুমিনরা একে অপরের জন্য যে দোয়া করে, তা কবুল করেন। বাগাভী আনেন ইবন আব্বাস (রাঃ) থেকে আতার বর্ণনা: যারা ঈমান এনেছে, তিনি তাদের সওয়াব দেন। একই শব্দের উপর এগুলো ভিন্ন ভিন্ন জোর। এখানে সবগুলোর নাম বলা হলো, কোনোটিকে বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mu'adh Recites, and Hopes",
+          "bn": "মুআযের তিলাওয়াত, মুআযের আশা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari supports his reading with a report and its chain: Abu Kurayb, from 'Aththam, from al-A'mash, from Shaqiq ibn Salama, from Salama ibn Sabra, who said: Mu'adh addressed us and said, You are the believers, and you are the people of the Garden. By Allah, I hope that those you take from Persia and Rome will enter the Garden. That is because when one of them does a piece of work for one of you, he says: Well done, may Allah have mercy on you; well done, may Allah forgive you. Then he recited this verse up to and increases them from His bounty.",
+            "bn": "নিজের ব্যাখ্যার পক্ষে তাবারী সনদসহ একটি বর্ণনা আনেন: আবু কুরাইব, আসসাম থেকে, তিনি আ'মাশ থেকে, তিনি শাকীক ইবন সালামা থেকে, তিনি সালামা ইবন সাবরা থেকে। সালামা বলেন, মুআয আমাদের সামনে খুতবা দিলেন। বললেন: তোমরাই মুমিন, তোমরাই জান্নাতের অধিবাসী। আল্লাহর কসম, আমি আশা করি, পারস্য আর রোম থেকে যাদের তোমরা হাতে পাও, তারা জান্নাতে যাবে। কারণ তাদের একজন যখন তোমাদের একজনের কোনো কাজ করে দেয়, তখন সে বলে: বেশ করেছ, আল্লাহ তোমার উপর রহম করুন; বেশ করেছ, আল্লাহ তোমাকে মাফ করুন। তারপর তিনি এই আয়াত তিলাওয়াত করলেন, 'ওয়া ইয়াযীদুহুম মিন ফাদলিহ' পর্যন্ত।"
+          },
+          {
+            "en": "Ibn Kathir carries the same report from at-Tabari and Ibn Abi Hatim, but in his wording the sermon is in Syria, the verb for those taken differs, and the second prayer is may Allah bless you. The point is shared and the details differ, so only at-Tabari's wording is quoted here. At-Tabari cites it under his reading that Allah answers the prayers believers make for each other. Mu'adh himself frames it as a hope, I hope, not as a promise. The report concerns prayer and the mercy it may bring, and it is quoted here for that alone.",
+            "bn": "ইবন কাসীরও বর্ণনাটি আনেন তাবারী ও ইবন আবী হাতিমের সূত্রে। তবে তাঁর ভাষ্যে খুতবাটি শামে, যাদের হাতে পাওয়া হয় তাদের বোঝাতে ক্রিয়াটি ভিন্ন, আর দ্বিতীয় দোয়াটি 'আল্লাহ তোমাকে বরকত দিন'। মূল কথা এক, খুঁটিনাটি আলাদা। তাই এখানে শুধু তাবারীর ভাষ্যই উদ্ধৃত হলো। তাবারী বর্ণনাটি এনেছেন তাঁর এই ব্যাখ্যার পক্ষে যে মুমিনরা পরস্পরের জন্য যে দোয়া করে, আল্লাহ তা কবুল করেন। মুআয নিজে একে বলেছেন আশা, 'আমি আশা করি', প্রতিশ্রুতি নয়। বর্ণনাটির বিষয় দোয়া, আর দোয়ার পথে যে রহমত আসতে পারে। এখানে তা উদ্ধৃত হয়েছে শুধু সেই কারণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than Was Asked",
+          "bn": "চাওয়ার চেয়েও বেশি"
+        },
+        "p": [
+          {
+            "en": "Then the increase itself. At-Tabari measures it against the request: along with answering their prayer and granting what they asked, He gives them from His bounty more than they asked, giving them what they did not ask for. Al-Baghawi measures it against the deeds: beyond the reward of their deeds, as a favour from Him. The Muyassar names its contents as tawfiq, success in doing good, and multiplied reward. As-Sa'di holds both: He increases them with tawfiq and energy for good deeds, and with reward multiplied beyond the reward and the great triumph their deeds would earn.",
+            "bn": "এবার বাড়তি দান নিজেই। তাবারী একে মাপেন চাওয়ার সঙ্গে: দোয়া কবুল করা আর চাওয়া জিনিস দেওয়ার পাশাপাশি তিনি নিজ অনুগ্রহে তাদের চাওয়ার চেয়েও বেশি দেন, এমন জিনিস দেন যা তারা চায়ইনি। বাগাভী মাপেন আমলের সঙ্গে: আমলের সওয়াবের বাইরে, তাঁর নিজের দয়া হিসেবে। মুয়াসসার এর ভেতরের জিনিসগুলোর নাম বলে: তাওফীক, মানে ভালো কাজের সামর্থ্য, আর বহুগুণ সওয়াব। সা'দী দুটোকেই ধরেন। তাঁর কথায়, আল্লাহ তাদের বাড়িয়ে দেন তাওফীক আর আমলের উদ্যম দিয়ে, আর বহুগুণ সওয়াব দিয়ে, যা তাদের আমলের প্রাপ্য সওয়াব ও মহাসাফল্যের চেয়েও বেশি।"
+          },
+          {
+            "en": "On as-Sa'di's account, then, part of the increase arrives in this life, as the readiness and energy to keep doing good. The surah has used this verb of giving more already. 42:20 promises increase in the harvest of whoever seeks the Hereafter, and 42:23 promises that whoever earns a good deed will be given more good in it, closing with Ghafur Shakur, the pair of names as-Sa'di brings in here. Each time, the increase is His to give and His to measure.",
+            "bn": "সা'দীর হিসাবে তাহলে বাড়তি দানের একটা অংশ এই জীবনেই আসে: ভালো কাজ চালিয়ে যাওয়ার আগ্রহ আর উদ্যম হয়ে। বাড়িয়ে দেওয়ার এই ক্রিয়া সূরাটি আগেও ব্যবহার করেছে। ৪২:২০ বলেছে, যে আখিরাতের ফসল চায়, তার ফসলে বাড়িয়ে দেওয়া হবে। ৪২:২৩ বলেছে, যে কেউ কোনো নেক কাজ করে, তাতে তার জন্য আরও কল্যাণ বাড়ানো হবে। সে আয়াত শেষ হয়েছে গাফূর শাকূর নাম দুটি দিয়ে, যে জোড়া নাম সা'দী এখানেও এনেছেন। প্রতিবারই বাড়তি দান তাঁর দেওয়ার জিনিস, তার মাপও তাঁরই হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brothers, Then Their Brothers",
+          "bn": "ভাইদের জন্য, ভাইদের ভাইদের জন্য"
+        },
+        "p": [
+          {
+            "en": "A different line of reading runs the whole verse through intercession. At-Tabari, with his chain, and Ibn Kathir after him report from Qatada that Ibrahim an-Nakha'i said of and He answers those who believe: they are granted intercession for their brothers; and of and increases them from His bounty: they intercede for their brothers' brothers. Al-Qurtubi gives the same pair of glosses from Ibn 'Abbas, and al-Baghawi has it through Abu Salih from Ibn 'Abbas. On this reading both the answer and the increase reach other people, and the circle widens outward.",
+            "bn": "আরেক ধারার ব্যাখ্যা পুরো আয়াতকে শাফাআতের দিকে নিয়ে যায়। তাবারী সনদসহ, আর তাঁর পরে ইবন কাসীর, কাতাদার সূত্রে ইবরাহীম নাখঈর কথা আনেন। 'তিনি সাড়া দেন যারা ঈমান এনেছে' সম্পর্কে নাখঈ বলেন: ভাইদের জন্য তাদের শাফাআত কবুল করা হবে। আর 'তাদের নিজ অনুগ্রহে বাড়িয়ে দেন' সম্পর্কে বলেন: তারা শাফাআত করবে ভাইদের ভাইদের জন্যও। কুরতুবী একই জোড়া ব্যাখ্যা আনেন ইবন আব্বাস (রাঃ) থেকে, আর বাগাভী আনেন আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে। এ পাঠে সাড়া আর বাড়তি দান দুটোই পৌঁছায় অন্য মানুষের কাছে, আর বৃত্তটা ক্রমে বড় হয়।"
+          },
+          {
+            "en": "Ibn Kathir also relays, through Ibn Abi Hatim's chain via Baqiyya and Isma'il ibn 'Abdullah al-Kindi, a report from 'Abdullah raised to the Prophet ﷺ on the words and increases them from His bounty, on the subject of intercession. Ibn Kathir names no collection for it and gives it no grading, so it is only mentioned here and nothing is built on it. None of the commentaries fetched for this verse attaches a sound hadith to it.",
+            "bn": "ইবন কাসীর আরও একটি বর্ণনা আনেন ইবন আবী হাতিমের সনদে, বাকিয়্যা ও ইসমাঈল ইবন আবদুল্লাহ আল-কিন্দীর মাধ্যমে। আবদুল্লাহ থেকে নবী ﷺ পর্যন্ত পৌঁছানো এ বর্ণনা 'তাদের নিজ অনুগ্রহে বাড়িয়ে দেন' কথাটি নিয়ে, বিষয় শাফাআত। ইবন কাসীর এর কোনো হাদীসগ্রন্থের নাম বলেননি, মানও জানাননি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। এ আয়াতের জন্য আনা কোনো তাফসীরই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "A sound narration on the wider subject, which none of these commentators attaches to the verse, is in Sahih Muslim (2733). Safwan ibn 'Abdullah came to the house of Abu ad-Darda' in Syria and found Umm ad-Darda', who asked him to pray for them, for the Prophet ﷺ used to say: 'The supplication of a Muslim for his brother in his absence is answered. At his head is an appointed angel; whenever he prays for good for his brother, the appointed angel says: Amin, and for you the like' (our translation). Muslim includes it in his Sahih with no further grading. Its word for answered, mustajaba, shares the verse's root.",
+            "bn": "বিষয়টির বৃহত্তর দিক নিয়ে একটি সহীহ বর্ণনা আছে মুসলিমের সহীহ গ্রন্থে (২৭৩৩), যদিও এই তাফসীরকারদের কেউ একে এ আয়াতের সঙ্গে যুক্ত করেননি। সাফওয়ান ইবন আবদুল্লাহ শামে আবুদ দারদা (রাঃ)-এর বাড়িতে গিয়ে তাঁকে পাননি, পেলেন উম্মুদ দারদাকে। তিনি সাফওয়ানকে তাঁদের জন্য দোয়া করতে বললেন, কারণ নবী ﷺ বলতেন: 'মুসলিম তার ভাইয়ের অনুপস্থিতিতে তার জন্য যে দোয়া করে, তা কবুল হয়। তার মাথার কাছে একজন নিযুক্ত ফেরেশতা থাকেন। যখনই সে ভাইয়ের জন্য কল্যাণের দোয়া করে, নিযুক্ত ফেরেশতা বলেন: আমীন, আর তোমার জন্যও তেমনই' (আমাদের অনুবাদ)। মুসলিম এটি তাঁর সহীহ গ্রন্থে এনেছেন, আলাদা কোনো মান উল্লেখ করেননি। এতে 'কবুল হয়' বোঝাতে যে শব্দ, 'মুসতাজাবা', তা আয়াতের 'ইয়াসতাজীবু'-র একই মূল থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Would Not Respond",
+          "bn": "যারা সাড়া দিল না"
+        },
+        "p": [
+          {
+            "en": "The verse ends with wa-l-kafiruna lahum 'adhabun shadid. At-Tabari explains: those who disbelieve in Allah will have a severe punishment on the Day of Resurrection for their disbelief in Him. The Muyassar says the same of those who disbelieve in Allah and His Messenger, adding painful and agonising. Ibn Kathir reads the clause as the other half of a pair: having mentioned the believers and their great reward, Allah mentions the disbelievers and the punishment they will meet with Him on the Day of their return and reckoning.",
+            "bn": "আয়াতের শেষ কথা: 'ওয়াল কাফিরূনা লাহুম আযাবুন শাদীদ'। তাবারীর ব্যাখ্যা: যারা আল্লাহকে অস্বীকার করে, কিয়ামতের দিন তাদের এই কুফরের জন্য তাদের কঠিন শাস্তি হবে। মুয়াসসারও একই কথা বলে তাদের সম্পর্কে, যারা আল্লাহ ও তাঁর রাসূলকে অস্বীকার করে, সঙ্গে যোগ করে, সে শাস্তি যন্ত্রণাদায়ক, কষ্টদায়ক। ইবন কাসীর বাক্যটিকে দেখেন এক জোড়ার দ্বিতীয় অংশ হিসেবে: মুমিনদের আর তাদের বিপুল প্রতিদানের কথা বলার পর আল্লাহ কাফিরদের কথা বলেছেন, আর হিসাব-নিকাশের দিনে তাঁর কাছে তাদের জন্য যে শাস্তি অপেক্ষা করছে, তার কথা।"
+          },
+          {
+            "en": "As-Sa'di widens the time and defines the group by the verse's first verb. The punishment is in this world and the next, and it belongs to those who did not respond to Allah, the obstinate who disbelieved in Him and His messengers. He then passes to 42:27: of His kindness Allah does not widen the world for His servants so far that it harms their religion. The clause describes what the text describes. It licenses nothing against any living person or community, and gives no one the right to say whom among the living it means.",
+            "bn": "সা'দী সময়ের পরিসর বাড়ান, আর দলটিকে চেনান আয়াতের প্রথম ক্রিয়া দিয়ে। এ শাস্তি দুনিয়াতেও, আখিরাতেও। আর তা তাদের জন্য, যারা আল্লাহর ডাকে সাড়া দেয়নি: সেই হঠকারীরা, যারা তাঁকে আর তাঁর রাসূলদের অস্বীকার করেছে। এরপর তিনি চলে যান ৪২:২৭-এ: বান্দাদের প্রতি দয়া থেকেই আল্লাহ তাদের জন্য দুনিয়াকে এতটা প্রশস্ত করেন না, যাতে তাদের দ্বীনের ক্ষতি হয়। বাক্যটি শুধু তা-ই বর্ণনা করে, যা পাঠে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। জীবিতদের মধ্যে কারা এর আওতায়, তা বলে দেওয়ার অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "42:28": {
     "sections": [
       {

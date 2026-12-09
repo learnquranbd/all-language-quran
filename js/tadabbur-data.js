@@ -53549,6 +53549,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Gold and comfort are only the passing enjoyment of this life; measure yourself and others by mindfulness of Allah, for the Hereafter with Him is kept for the God-fearing.",
     "lessonBn": "সোনা আর আরাম দুনিয়ার জীবনের ক্ষণিকের ভোগ মাত্র। নিজেকে আর অন্যকে মাপুন আল্লাহভীতি দিয়ে, কারণ তাঁর কাছে আখিরাত রাখা আছে মুত্তাকীদের জন্য।"
+  },
+  "42:26": {
+    "reflectionEn": "One verb, and the commentators read it in two directions. He answers those who believe and do good: their calls are not left unheard. Or those who believe answer Him: when He calls, they come. Both are true of a believer's life. Then comes more than was asked, for He increases them from His bounty. Some read the answer as prayers made for one another, so a kind word with a prayer in it, said to someone who has worked for me, is never small. The verse closes with a severe punishment for those who reject Him, a warning to take to heart and not a sentence to pass on anyone. When He called, did I answer? And whom have I prayed for?",
+    "reflectionBn": "একটিমাত্র ক্রিয়া, আর তাফসীরকারেরা তা পড়েছেন দুই দিক থেকে। এক পাঠে তিনি সাড়া দেন তাদের ডাকে, যারা ঈমান এনেছে আর নেক আমল করেছে। তাদের ডাক অশোনা পড়ে থাকে না। আরেক পাঠে মুমিনরাই সাড়া দেয় তাঁর ডাকে: তিনি ডাকলে তারা চলে আসে। মুমিনের জীবনে দুটোই সত্য। তারপর আসে চাওয়ার চেয়েও বেশি: তিনি নিজ অনুগ্রহে তাদের আরও বাড়িয়ে দেন। কেউ কেউ এই সাড়াকে বুঝেছেন একে অপরের জন্য করা দোয়া হিসেবে। তাহলে আমার জন্য কেউ কাজ করে দিলে তাকে যে ভালো কথাটা বলি, তাতে যদি দোয়া থাকে, তা মোটেই ছোট জিনিস নয়। আয়াতের শেষে অস্বীকারকারীদের জন্য কঠিন শাস্তির কথা। এ সতর্কবাণী নিজের মনে নেওয়ার জন্য, কারও উপর রায় দেওয়ার জন্য নয়। তিনি যখন ডেকেছেন, আমি কি সাড়া দিয়েছি? আর আমি কার কার জন্য দোয়া করেছি?",
+    "pointsEn": [
+      "When did I last pray, by name, for someone who will never know that I did?",
+      "Is there a call from my Lord, a duty or a change I know I owe, that I have heard and still not answered?",
+      "When someone does a task for me, do I answer with a complaint, or with thanks and a prayer for them?",
+      "Do I treat my prayers as a list to be filled exactly, or do I leave room for Him to give more than I asked?",
+      "When I read a warning like the one at the end of this verse, do I take it to my own heart or hand it out to others?"
+    ],
+    "pointsBn": [
+      "শেষ কবে এমন কারও জন্য নাম ধরে দোয়া করেছি, যে কোনোদিন জানতেও পারবে না?",
+      "আমার রবের এমন কোনো ডাক কি আছে, কোনো দায়িত্ব বা কোনো পরিবর্তন যা আমার উপর পাওনা জানি, যা শুনেছি অথচ এখনো সাড়া দিইনি?",
+      "কেউ আমার কোনো কাজ করে দিলে আমি কি অভিযোগ দিয়ে জবাব দিই, নাকি শুকরিয়া আর তার জন্য দোয়া দিয়ে?",
+      "আমার দোয়াগুলোকে কি একটা তালিকা ভাবি, যা হুবহু পূরণ হতে হবে? নাকি চাওয়ার চেয়ে বেশি দেওয়ার জায়গা তাঁর জন্য রেখে দিই?",
+      "এই আয়াতের শেষের মতো সতর্কবাণী পড়লে আমি কি তা নিজের মনে নিই, নাকি অন্যদের দিকে ঠেলে দিই?"
+    ],
+    "lessonEn": "Answer Allah's call when it reaches you, pray for others as readily as for yourself, and trust Him to give beyond what you ask.",
+    "lessonBn": "আল্লাহর ডাক কানে এলে সাড়া দিন, নিজের জন্য যেমন, অন্যের জন্যও তেমনি সহজে দোয়া করুন, আর ভরসা রাখুন, আপনি যা চান তিনি তার চেয়েও বেশি দেন।"
   }
 };
 
