@@ -50671,6 +50671,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask every rival hope what this verse asks: did it begin you, can it bring you back, does it feed you? What can show no share deserves no share of your worship.",
     "lessonBn": "এ আয়াত যা জিজ্ঞেস করে, আপনার প্রতিটি বিকল্প ভরসাকেও তা-ই জিজ্ঞেস করুন: সে কি আপনাকে শুরু করেছে, ফিরিয়ে আনতে পারবে, খাওয়ায়? যে কোনো ভাগ দেখাতে পারে না, আপনার ইবাদতের কোনো ভাগও তার প্রাপ্য নয়।"
+  },
+  "28:6": {
+    "reflectionEn": "Pharaoh knew what he feared: a boy from the people he had pressed down, a boy who would end his rule. So he spent his power guarding against it, killing their sons and breaking their strength. This verse completes the sentence Allah began in the one before it. He would settle the weakened in the land, and He would show Pharaoh, Haman and their soldiers the very thing they dreaded, coming from the very people they had crushed. No wall raised against His decree holds. The verse then turns to me. What am I guarding so fiercely that I wrong others to keep it safe? And when I am the weak one, do I trust that above every plan there is His?",
+    "reflectionBn": "ফেরাউন জানত তার ভয়টা কোথায়। যে জাতিকে সে পায়ের নিচে চেপে রেখেছিল, তাদেরই ঘরে জন্মাবে এক ছেলে, আর তার হাতেই শেষ হবে তার রাজত্ব। সেটা ঠেকাতে সে নিজের সব ক্ষমতা ঢেলে দিয়েছিল। তাদের ছেলেদের মেরেছে, তাদের মেরুদণ্ড ভেঙে দিয়েছে। আগের আয়াতে আল্লাহ যে কথা শুরু করেছিলেন, এ আয়াতে তা পূর্ণ হয়। দুর্বলদের তিনি দেশে প্রতিষ্ঠিত করবেন। আর ফেরাউন, হামান ও তাদের সৈন্যদের দেখাবেন ঠিক সেই জিনিস, যার ভয়ে তারা দিন কাটাত, আর তা আসবে সেই মানুষদের দিক থেকেই, যাদের তারা পিষে ফেলেছিল। আল্লাহর ফয়সালার সামনে তোলা কোনো দেয়াল টেকে না। এবার আয়াতটি আমার দিকে ফেরে। কোন জিনিস আমি এত কড়া পাহারায় রাখি যে তা বাঁচাতে অন্যের উপর জুলুম করে ফেলি? আর যখন আমি নিজেই দুর্বলের জায়গায়, তখন কি ভরসা রাখি যে সব পরিকল্পনার উপরে আল্লাহর পরিকল্পনা আছে?",
+    "pointsEn": [
+      "What am I so afraid of losing that I have been willing to hurt someone to protect it?",
+      "Whom have I written off as weak and safe to ignore, forgetting that Allah raises whom He wills?",
+      "When I feel pressed down, do I read my situation only by what I can see, or do I leave room for what Allah has already willed?",
+      "Where has my caution turned into harshness, and what would it take to let it go and trust Allah instead?",
+      "Whose strength am I leaning on, as Pharaoh leaned on his soldiers, that could never stand against Allah's decree?"
+    ],
+    "pointsBn": [
+      "কোন জিনিস হারানোর ভয় আমার এত বেশি যে তা রক্ষা করতে আমি কাউকে কষ্ট দিতেও রাজি হয়ে গেছি?",
+      "কাকে আমি দুর্বল ভেবে হিসাবের বাইরে রেখেছি, এ কথা ভুলে গিয়ে যে আল্লাহ যাকে ইচ্ছা উঁচু করেন?",
+      "নিজেকে যখন চাপা পড়া মনে হয়, তখন কি শুধু চোখের সামনে যা দেখি তা দিয়েই অবস্থাটা বিচার করি, নাকি আল্লাহ যা আগেই চেয়ে রেখেছেন তার জন্য জায়গা রাখি?",
+      "আমার সাবধানতা কোথায় কঠোরতায় বদলে গেছে? সেটা ছেড়ে আল্লাহর উপর ভরসা করতে আমার কী লাগবে?",
+      "ফেরাউন যেমন তার সৈন্যদের উপর ভর দিয়েছিল, আমি তেমন কার শক্তির উপর ভর দিয়ে আছি, যা আল্লাহর ফয়সালার সামনে কখনো টিকবে না?"
+    ],
+    "lessonEn": "Fear that drives you to crush others cannot shield you from Allah's decree. Trust His plan when you are weak, and never oppress anyone to guard what you dread losing.",
+    "lessonBn": "যে ভয় আপনাকে অন্যকে পিষে ফেলতে ঠেলে দেয়, তা আল্লাহর ফয়সালা থেকে আপনাকে বাঁচাতে পারে না। দুর্বল অবস্থায় তাঁর পরিকল্পনায় ভরসা রাখুন, আর যা হারানোর ভয় পান তা আগলাতে কখনো কারও উপর জুলুম করবেন না।"
   }
 };
 

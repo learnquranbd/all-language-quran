@@ -299,6 +299,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Verse Joined to the Last",
+          "bn": "আগের আয়াতের সঙ্গে গাঁথা"
+        },
+        "p": [
+          {
+            "en": "Wa-numakkina lahum fi l-ard: and to establish them in the land. Read alone, the verse seems to start mid-thought, and that is because it is not alone. In 28:4 the surah drew Pharaoh at the height of his power, splitting the land's people into factions and crushing one of them. In 28:5 the direction turned: We wanted to confer favour on those made weak in the land, and make them leaders and inheritors. This verse carries that wanting forward with two more things, one given to the weak and one shown to the strong.",
+            "bn": "ওয়া নুমাক্কিনা লাহুম ফিল আরদ: আর তাদেরকে দেশে প্রতিষ্ঠিত করতে। আলাদা করে পড়লে মনে হয় আয়াতটি কথার মাঝখান থেকে শুরু হয়েছে। হওয়ারই কথা, কারণ এটি একা দাঁড়িয়ে নেই। ২৮:৪ আয়াতে সূরাটি ফেরাউনকে দেখিয়েছে তার ক্ষমতার চূড়ায়। দেশের মানুষকে সে দলে দলে ভাগ করেছে, আর তাদের একটি দলকে পিষে মারছে। ২৮:৫ আয়াতে এসে মোড় ঘুরল: দেশে যাদের দুর্বল করে রাখা হয়েছিল, আমি চাইলাম তাদের প্রতি অনুগ্রহ করতে, তাদের নেতা ও উত্তরাধিকারী বানাতে। এ আয়াত সেই চাওয়াকে সামনে এগিয়ে নেয়, যোগ করে আরও দুটি বিষয়। একটি দুর্বলদের দেওয়া হবে, অন্যটি দেখানো হবে ক্ষমতাধরদের।"
+          },
+          {
+            "en": "The grammar ties the verses together. At-Tabari explains the reading with the letter nun, wa-nuriya, as joined to wa-numakkina lahum, the verb just before it. Al-Qurtubi makes the link explicit: wa-nuriya Fir'awna means 'and We want to show Pharaoh', read back under the 'We want' of 28:5. As-Sa'di, reaching the words establish them in the land, pauses to say that all these matters were bound to Allah's will and that His will ran with them. Then he goes on: likewise We want to show Pharaoh.",
+            "bn": "ব্যাকরণই আয়াতগুলোকে এক সুতোয় বেঁধে রাখে। নূন অক্ষর দিয়ে যে পাঠ, ওয়া নুরিয়া, তাবারী তাকে জুড়ে দেন ঠিক আগের ক্রিয়া ওয়া নুমাক্কিনা লাহুম-এর সঙ্গে। কুরতুবী যোগসূত্রটা খোলাখুলি বলে দেন: ওয়া নুরিয়া ফিরআউনা মানে 'আর আমি ফেরাউনকে দেখাতে চাই'। অর্থাৎ ২৮:৫ আয়াতের 'আমি চাই' কথাটাই এখানেও কাজ করছে। সা'দী 'তাদেরকে দেশে প্রতিষ্ঠিত করতে' অংশে এসে একটু থামেন। তাঁর কথা, এ সব বিষয়ের সঙ্গেই আল্লাহর ইরাদা জুড়ে ছিল, আর তাঁর ইচ্ছা সে পথেই বয়ে গেছে। তারপর তিনি এগিয়ে যান: একইভাবে আমি ফেরাউনকে দেখাতে চাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Footing, Home and Power",
+          "bn": "মাটি, ঘর আর ক্ষমতা"
+        },
+        "p": [
+          {
+            "en": "What does it mean to establish a people in the land? The commentators fetched for this verse give three glosses that shade into one another. At-Tabari reads numakkin as nuwatti', We smooth and prepare the ground for them, and names the land as Sham and Egypt. Al-Baghawi says We settle them in the land of Egypt and Sham and make it a place for them in which they stay. Al-Qurtubi says We make them able over the land and its people until they hold it, and he too names Sham and Egypt.",
+            "bn": "কোনো জাতিকে দেশে প্রতিষ্ঠিত করার মানে কী? এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তাতে তিনটি ব্যাখ্যা মেলে, আর সেগুলো একটা আরেকটার গায়ে মিশে যায়। তাবারী নুমাক্কিন-এর অর্থ করেন নুওয়াত্তি: আমি তাদের জন্য জমিন সমান ও তৈরি করে দেব। দেশটির নামও তিনি বলেন, শাম ও মিসর। বাগাভী বলেন, আমি তাদের মিসর ও শামের ভূমিতে বসত গড়ে দেব, তাকে বানাব তাদের থিতু হওয়ার জায়গা। কুরতুবীর ব্যাখ্যা, আমি তাদের দেশ ও দেশের মানুষের উপর ক্ষমতাবান করব, যতক্ষণ না দেশটা তাদের হাতে আসে। তিনিও শাম ও মিসরের নাম নেন।"
+          },
+          {
+            "en": "Read together, the glosses move from footing to home to power: ground made level for people who had none, a place to stay rather than pass through, then capacity over the land and those in it. Did it come to pass? Ibn Kathir answers with two other verses rather than a story. Allah did that for them, he says, citing 7:137, where the people once counted weak are made to inherit the east and west of the land, and 26:59: thus, and We made the Children of Israel inherit them. Both verses are read in their own places.",
+            "bn": "তিনটি ব্যাখ্যা পাশাপাশি রাখলে একটা ধাপ চোখে পড়ে। প্রথমে যাদের পায়ের নিচে মাটি ছিল না, তাদের জন্য মাটি সমান করা হয়। তারপর সে মাটি হয় থাকার জায়গা, শুধু পার হয়ে যাওয়ার পথ নয়। শেষে আসে দেশ আর দেশের মানুষের উপর ক্ষমতা। সত্যিই কি তা ঘটেছিল? ইবন কাসীর কোনো কাহিনি না শুনিয়ে উত্তর দেন অন্য দুটি আয়াত দিয়ে। আল্লাহ তাদের জন্য তা করেছেন, তিনি বলেন, আর উদ্ধৃত করেন ৭:১৩৭, যেখানে দুর্বল গণ্য হওয়া জাতিকে দেশের পূর্ব ও পশ্চিমের উত্তরাধিকারী বানানো হয়। আর ২৬:৫৯: এভাবেই, আর আমি বনী ইসরাইলকে সেগুলোর উত্তরাধিকারী করলাম। দুটি আয়াতের আলোচনা তাদের নিজ নিজ জায়গায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Harm They Guarded Against",
+          "bn": "যে ক্ষতি ঠেকাতে চেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "The verse ends on a word of watchfulness: ma kanu yahdharun, what they used to be wary of. Al-Baghawi defines the root precisely. Hadhar, he says, is guarding oneself against harm. It is fear acted on, caution turned into measures. And the commentators tie the measures to the fear. At-Tabari says Pharaoh, Haman and their soldiers had been told that their destruction would come at the hands of a man from the Children of Israel, so they lived in dread of them; that, he says, is why Pharaoh slaughtered their sons and kept their women alive.",
+            "bn": "আয়াতটি শেষ হয় সতর্কতার এক শব্দে: মা কানূ ইয়াহযারূন, যা থেকে তারা সাবধান থাকত। বাগাভী শব্দমূলটির সংজ্ঞা দেন নিখুঁতভাবে। তাঁর ভাষায় হাযার মানে ক্ষতি থেকে নিজেকে বাঁচিয়ে চলা। শুধু মনের ভয় নয়, এ এমন ভয় যা কাজে নামে, সাবধানতা যা ব্যবস্থায় রূপ নেয়। তাফসীরকারেরা সে ব্যবস্থাকে সরাসরি ভয়ের সঙ্গে জুড়ে দেন। তাবারী বলেন, ফেরাউন, হামান ও তাদের সৈন্যদের জানানো হয়েছিল যে বনী ইসরাইলের এক পুরুষের হাতে তাদের ধ্বংস আসবে। তাই ওই জাতিকে নিয়ে তারা আতঙ্কে থাকত। তাবারীর মতে এ কারণেই ফেরাউন তাদের ছেলেদের জবাই করত আর মেয়েদের বাঁচিয়ে রাখত।"
+          },
+          {
+            "en": "What exactly did they dread? The commentators name it in overlapping ways. At-Tabari: their own destruction and the ruin of their dwellings and homes. Al-Muyassar: their destruction, the loss of their kingdom and their expulsion from their homes, at the hands of a child born among the Children of Israel. As-Sa'di narrows it to being driven from their homes, and says this is why they worked to suppress the Israelites, break their strength and kill their sons, the sons being the very place from which that threat would come.",
+            "bn": "ঠিক কিসের ভয় ছিল তাদের? তাফসীরকারেরা উত্তর দেন কাছাকাছি কিন্তু একটু আলাদা ভাষায়। তাবারীর মতে নিজেদের ধ্বংস, আর তাদের বাসস্থান ও ঘরবাড়ি উজাড় হয়ে যাওয়া। মুয়াসসারের মতে তাদের ধ্বংস, রাজত্ব হাতছাড়া হওয়া, আর ঘরবাড়ি থেকে বিতাড়িত হওয়া, বনী ইসরাইলের ঘরে জন্মানো এক শিশুর হাতে। সা'দী ভয়টাকে এক জায়গায় এনে দাঁড় করান: নিজেদের ঘরবাড়ি থেকে উৎখাত হওয়া। তিনি বলেন, এ জন্যই তারা বনী ইসরাইলকে দমিয়ে রাখতে, তাদের শক্তি ভেঙে দিতে আর তাদের ছেলেদের হত্যা করতে উঠেপড়ে লেগেছিল। কারণ বিপদটা আসার জায়গাই ছিল ওই ছেলেরা।"
+          },
+          {
+            "en": "Then there is the small word minhum, from them. Al-Muyassar and as-Sa'di both gloss it as from this weakened group. The danger was not going to come from a rival empire or a foreign army. It would rise from the very people Pharaoh had pressed down, the people he had broken so that nothing could rise from them. His fear had pointed at the right people, and he had acted on it with everything he held. What his fear could not reach was the decree that stood behind them.",
+            "bn": "এরপর ছোট্ট শব্দ মিনহুম, তাদের থেকে। মুয়াসসার ও সা'দী দুজনেই এর অর্থ করেন: এই দুর্বল করে রাখা দলটির থেকে। বিপদটা কোনো প্রতিদ্বন্দ্বী সাম্রাজ্য বা বিদেশি বাহিনী থেকে আসার কথা ছিল না। আসবে ঠিক সেই মানুষদের ভেতর থেকে, যাদের ফেরাউন পায়ের নিচে চেপে রেখেছিল। যাদের সে এমনভাবে ভেঙে দিয়েছিল, যেন তাদের ভেতর থেকে আর কিছু মাথা তুলতে না পারে। তার ভয় ঠিক মানুষদের দিকেই আঙুল তুলেছিল, আর সে ভয় মেটাতে নিজের সবটুকু শক্তি সে খাটিয়েছিল। কিন্তু তাদের পেছনে দাঁড়িয়ে থাকা আল্লাহর ফয়সালা পর্যন্ত সে ভয়ের হাত পৌঁছায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Qatada Was Told",
+          "bn": "কাতাদা যা শুনেছিলেন"
+        },
+        "p": [
+          {
+            "en": "How had they come to be told? At-Tabari relays a report from Qatada, the Successor, by two chains, and al-Qurtubi relays it too. Its topic is a forecast made to Pharaoh about a boy to be born that year, and it links the killing of the sons in that year to the forecast. The words used for the forecaster are worth a note. In at-Tabari's first chain he is a hazi; the second chain glosses the man as a kahin, a soothsayer; al-Qurtubi says the hazi is the astrologer.",
+            "bn": "এ খবর তাদের কাছে পৌঁছাল কীভাবে? তাবারী দুটি সনদে তাবেঈ কাতাদার একটি বর্ণনা আনেন, কুরতুবীও সেটি উল্লেখ করেন। বর্ণনার বিষয় হলো, সে বছর জন্মাবে এমন এক ছেলেকে নিয়ে ফেরাউনকে দেওয়া একটি ভবিষ্যদ্বাণী। সে বছর ছেলেদের হত্যা করার পেছনে ওই ভবিষ্যদ্বাণীকেই কারণ বলা হয়েছে। যে লোক কথাটা বলেছিল, তাকে বোঝাতে কোন শব্দ ব্যবহার হয়েছে, তা লক্ষ করার মতো। তাবারীর প্রথম সনদে সে হাযী। দ্বিতীয় সনদে তাকে ব্যাখ্যা করা হয়েছে কাহিন বলে, অর্থাৎ গণক। আর কুরতুবী বলেন, হাযী মানে জ্যোতিষী।"
+          },
+          {
+            "en": "Qatada opens the first chain with 'it was mentioned to us', and the report goes no further back than him; it has no chain to the Prophet ﷺ. It is mentioned here only as what these two commentators relay, and nothing in this reading rests on it. The verse's own words already say that Pharaoh's side were wary, and at-Tabari, al-Qurtubi and al-Baghawi each say in their own voice that they had been told their ruin would come through a man of the Children of Israel. None of the commentators fetched here attaches a hadith of the Prophet ﷺ to this verse.",
+            "bn": "প্রথম সনদে কাতাদা কথাটা শুরু করেন 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে। বর্ণনাটা তাঁর চেয়ে পেছনে যায় না, নবী ﷺ পর্যন্ত এর কোনো সনদ নেই। তাই এখানে তা শুধু এই দুই তাফসীরকারের উদ্ধৃতি হিসেবে উল্লেখ করা হলো, এ আলোচনার কোনো কথা এর উপর দাঁড়িয়ে নেই। আয়াতের নিজের শব্দেই আছে যে ফেরাউনের পক্ষ সাবধান হয়ে ছিল। আর তাবারী, কুরতুবী ও বাগাভী তিনজনই নিজেদের ভাষায় বলেন, তাদের জানানো হয়েছিল যে বনী ইসরাইলের এক পুরুষের হাতে তাদের ধ্বংস আসবে। এ আয়াতের জন্য দেখা কোনো তাফসীরই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Show, or Pharaoh Sees",
+          "bn": "আমি দেখাই, নাকি ফেরাউন দেখে"
+        },
+        "p": [
+          {
+            "en": "The second verb is recited in two ways, and the commentators fetched here record both. Wa-nuriya Fir'awna wa-Hamana wa-junudahuma, 'and We show Pharaoh, Haman and their soldiers', puts the showing with Allah. At-Tabari gives it as the reading of most reciters of the Hijaz and Basra and some of Kufa. Wa-yara Fir'awnu wa-Hamanu wa-junuduhuma, 'and Pharaoh, Haman and their soldiers see', makes them the ones who see. At-Tabari calls it the reading of the generality of Kufa's reciters; al-Qurtubi names al-A'mash, Yahya, Hamza, al-Kisa'i and Khalaf.",
+            "bn": "আয়াতের দ্বিতীয় ক্রিয়াটি দুইভাবে পড়া হয়, আর এখানে দেখা তাফসীরগুলো দুটো পাঠই লিখে রেখেছে। প্রথম পাঠ ওয়া নুরিয়া ফিরআউনা ওয়া হামানা ওয়া জুনূদাহুমা: 'আর আমি ফেরাউন, হামান ও তাদের সৈন্যদের দেখাই'। এ পাঠে যিনি দেখান, তিনি আল্লাহ। তাবারী বলেন, হিজায ও বসরার অধিকাংশ কারী আর কুফার কয়েকজন এভাবে পড়েছেন। দ্বিতীয় পাঠ ওয়া ইয়ারা ফিরআউনু ওয়া হামানু ওয়া জুনূদুহুমা: 'আর ফেরাউন, হামান ও তাদের সৈন্যরা দেখে'। এ পাঠে দেখছে তারা নিজেরাই। তাবারীর ভাষায় এটি কুফার সাধারণ কারীদের পাঠ। কুরতুবী নাম ধরে বলেন: আ'মাশ, ইয়াহইয়া, হামযা, কিসাঈ ও খালাফ।"
+          },
+          {
+            "en": "In the first reading, al-Qurtubi explains, the verb comes from ara, to make someone see, and the three names are its objects; it keeps the flow of the passage, in line with wa-nuridu and wa-numakkina. In the second the verb comes from ra'a, to see, and the three names become its subject. Al-Baghawi names three of its reciters: al-A'mash, Hamza and al-Kisa'i. Al-Qurtubi adds that al-Farra' allowed a further form, wa-yuriya, Allah makes Pharaoh see, which he reports as a grammarian's allowance, apart from the readings he lists.",
+            "bn": "কুরতুবী বুঝিয়ে বলেন, প্রথম পাঠে ক্রিয়াটি এসেছে আরা থেকে, যার মানে কাউকে দেখানো। তখন দেখান আল্লাহ, আর নাম তিনটি হলো যাদের দেখানো হয়। এ পাঠ আয়াতের ধারার সঙ্গে মেলে, ঠিক ওয়া নুরীদু আর ওয়া নুমাক্কিনা-র মতো। দ্বিতীয় পাঠে ক্রিয়াটি এসেছে রাআ থেকে, মানে নিজে দেখা। তখন দেখার কাজটা করে ওই তিনজন নিজেরাই। বাগাভী এ পাঠের তিনজন কারীর নাম বলেন: আ'মাশ, হামযা ও কিসাঈ। কুরতুবী আরও জানান, ফাররা আরেকটি রূপ জায়েয বলেছেন: ওয়া ইউরিয়া, অর্থাৎ আল্লাহ ফেরাউনকে দেখান। তবে কুরতুবী এটিকে কারীদের পাঠের তালিকায় রাখেননি, একজন ব্যাকরণবিদের দেওয়া অনুমতি হিসেবেই উল্লেখ করেছেন।"
+          },
+          {
+            "en": "Which is right? At-Tabari declines to choose. Both, he says, are known readings among the reciters of the cities, close in meaning, and learned reciters have read each, so whoever reads either is correct. His reason deserves a slow reading: it is known that Pharaoh would not see from Musa (AS) what he saw unless Allah showed it to him, and Allah would not show it to him without his seeing it. Al-Muyassar's plain paraphrase holds both at once: We make Pharaoh, Haman and their soldiers see. One reading names the Giver of the sight; the other, those made to look.",
+            "bn": "তাহলে কোনটি ঠিক? তাবারী একটিকে বেছে নিতে রাজি নন। তাঁর মতে দুটোই বিভিন্ন শহরের কারীদের মধ্যে পরিচিত পাঠ, অর্থে একটি আরেকটির খুব কাছাকাছি, আর দুটো পাঠেই বিজ্ঞ কারীরা পড়েছেন। তাই যেটিই পড়া হোক, পাঠক ঠিক পড়েছেন। তাঁর যুক্তিটা ধীরে পড়ার মতো: এ কথা জানা যে আল্লাহ না দেখালে মূসা (আঃ)-এর দিক থেকে যা দেখার ছিল, ফেরাউন তা দেখত না। আর আল্লাহ তাকে তা দেখালে সে না দেখে পারত না। মুয়াসসারের সহজ ব্যাখ্যায় দুটো পাঠ যেন একসঙ্গে ধরা আছে: আমি এমন করব যে ফেরাউন, হামান ও তাদের সৈন্যরা দেখবে। এক পাঠে নাম আসে তাঁর, যিনি দেখান। অন্য পাঠে তাদের, যাদের চোখের সামনে তা ঘটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Soldiers, in the Dual",
+          "bn": "হামান আর দুজনের বাহিনী"
+        },
+        "p": [
+          {
+            "en": "The verse names three who will be shown. Pharaoh comes first; then Haman, whom as-Sa'di identifies simply as his minister; then junudahuma, their soldiers. The pronoun on that last word is dual: the soldiers of the two of them, as though the army stood behind the pair together, the king and the man at his side. As-Sa'di describes these soldiers as the ones by which the two assaulted and roamed, rose high and transgressed. In his reading the army is the reach of their pride.",
+            "bn": "যাদের দেখানো হবে, আয়াত তাদের তিনজনের নাম নেয়। প্রথমে ফেরাউন। তারপর হামান, সা'দী যাকে সোজাসুজি বলেন তার মন্ত্রী। তারপর জুনূদাহুমা, তাদের সৈন্যরা। এ শব্দের শেষে যে সর্বনাম, তা দ্বিবচন, মানে ওই দুজনের সৈন্য। যেন বাহিনীটা দাঁড়িয়ে আছে দুজনেরই পেছনে, রাজা আর তার পাশের লোকটির। সা'দী এ সৈন্যদের বর্ণনা দেন এভাবে: এদের দিয়েই ওই দুজন হামলা চালাত, দাপিয়ে বেড়াত, মাথা উঁচু করত আর সীমা ছাড়াত। তাঁর ব্যাখ্যায় এ বাহিনীই তাদের অহংকারকে দূর পর্যন্ত পৌঁছে দিত।"
+          },
+          {
+            "en": "The same three names return in 28:8, where the verse calls them khati'in, sinners, once Pharaoh's household has picked up the child; that verdict is read in its own place. Here nothing has happened yet. The three stand at the height of their power, the child of 28:7 has not yet appeared in the telling, and the verse already lists them as the ones who will be made to see. The reader is handed the ending before the first scene, so that every step of fear in the story is read in its light.",
+            "bn": "এই তিনটি নাম আবার আসে ২৮:৮ আয়াতে। ফেরাউনের পরিবার শিশুটিকে তুলে নেওয়ার পর সেখানে তাদের বলা হয় খাতিঈন, অপরাধী। সে রায়ের আলোচনা সেই আয়াতের জায়গাতেই আছে। এখানে তখনো কিছুই ঘটেনি। তিনজনই দাঁড়িয়ে আছে ক্ষমতার চূড়ায়। ২৮:৭ আয়াতের শিশুটি তখনো কাহিনিতে আসেনি। অথচ আয়াত আগেভাগেই তাদের নাম লিখে রেখেছে তাদের তালিকায়, যাদের দেখতে হবে। প্রথম দৃশ্যের আগেই পাঠকের হাতে শেষটা তুলে দেওয়া হয়, যাতে কাহিনির প্রতিটি ভয়ের ধাপ সেই আলোয় পড়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Causes No One Perceived",
+          "bn": "যে কারণ কেউ টের পায়নি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a rule from the passage. All of this, he says, Allah willed, and when He wills a thing He eases its causes and paves its roads. So it was here: He decreed and set running causes that neither His friends nor His enemies perceived, each one leading on to the end He meant. The first of them, as-Sa'di says, was that Allah brought into being His messenger Musa (AS), at whose hands and through whom He set the rescue of this people of Israel. The next verse, 28:7, begins that chain with a mother told to nurse her child.",
+            "bn": "এ অংশ থেকে সা'দী একটা নিয়ম বের করে আনেন। তাঁর কথা, এর সবই আল্লাহ চেয়েছিলেন। আর তিনি যখন কিছু চান, তার উপায়গুলো সহজ করে দেন, পথগুলো খুলে দেন। এখানেও তাই হয়েছে। তিনি এমন সব উপায় ঠিক করে চালু করে দিলেন, যা তাঁর ওলিরাও টের পায়নি, শত্রুরাও না। আর প্রতিটি উপায় এগিয়ে নিয়েছে তাঁর উদ্দেশ্যের দিকে। সা'দী বলেন, এর প্রথমটি হলো আল্লাহ তাঁর রসূল মূসা (আঃ)-কে অস্তিত্বে আনলেন, যাঁর হাতে ও যাঁর মাধ্যমে তিনি এই ইসরাইলি জাতির উদ্ধার ঠিক করে রেখেছিলেন। পরের আয়াত ২৮:৭ সেই ধারার শুরু, যেখানে এক মাকে বলা হয় সন্তানকে দুধ পান করাতে।"
+          },
+          {
+            "en": "Ibn Kathir states the same point about Pharaoh. Pharaoh wanted, by his own might and strength, to escape Musa (AS), and it availed him nothing against the decree of the Great King, whose decreed command is not opposed: His ruling went through, and His pen had run in pre-eternity that Pharaoh's ruin would come at Musa's hands. He closes: what Allah wills is, and what He does not will is not. The irony he draws in between, the child raised in the house that hunted him, belongs to 28:8 and the verses after it.",
+            "bn": "ইবন কাসীর ফেরাউনের ব্যাপারে একই কথা বলেন। ফেরাউন নিজের জোর আর ক্ষমতা খাটিয়ে মূসা (আঃ)-এর হাত থেকে বাঁচতে চেয়েছিল। কিন্তু মহান বাদশাহর তাকদীরের সামনে তা কোনো কাজে আসেনি, যাঁর নির্ধারিত হুকুম কেউ উল্টাতে পারে না। তাঁর ফয়সালাই কার্যকর হলো। অনাদিকালেই তাঁর কলম লিখে দিয়েছিল যে ফেরাউনের ধ্বংস আসবে মূসার হাতে। শেষে ইবন কাসীর বলেন, আল্লাহ যা চান তা হয়, আর যা চান না তা হয় না। মাঝখানে তিনি যে বিস্ময়কর মোড়ের কথা বলেন, যাকে খোঁজা হচ্ছিল সেই শিশুই বড় হলো খোঁজকারীর ঘরে, তার আলোচনা ২৮:৮ ও তার পরের আয়াতগুলোতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah's Act in That History",
+          "bn": "সেই ইতিহাসে আল্লাহর কাজ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names its actors: Pharaoh, Haman, their soldiers, and the Children of Israel, kept weak in Pharaoh's land. The land the commentators name belongs to that history. Nothing here describes a present-day state, people or political cause, and nothing in it supports any modern claim to land. That the weakened were made inheritors and established in the land is read here only as what Allah did in that history, told as His act, not as a programme for anyone to carry out.",
+            "bn": "কথাটা স্পষ্ট করে বলা দরকার। আয়াত তার চরিত্রদের নাম ধরেই বলে: ফেরাউন, হামান, তাদের সৈন্যরা, আর ফেরাউনের দেশে দুর্বল করে রাখা বনী ইসরাইল। তাফসীরকারেরা যে ভূমির নাম নেন, তা সেই ইতিহাসেরই অংশ। আজকের কোনো রাষ্ট্র, জাতি বা রাজনৈতিক আন্দোলনের কথা এখানে নেই। আজকের কোনো ভূমি-দাবির পক্ষেও এ আয়াত কোনো দলিল নয়। দুর্বলদের উত্তরাধিকারী বানানো আর দেশে প্রতিষ্ঠিত করার কথা এখানে পড়া হয় শুধু সেই ইতিহাসে আল্লাহর করা কাজ হিসেবে। এ তাঁর কাজের বর্ণনা, কারও হাতে তুলে দেওয়া কর্মসূচি নয়।"
+          },
+          {
+            "en": "Nor does the verse let anyone cast a living group as Pharaoh's household. It describes what it describes, the fall of a named ruler, his named minister and their soldiers, and it licenses nothing against any living person or community, of any faith or nation. What it does carry to every reader is narrower and harder: a ruler can build a whole order around a fear and still meet the very thing he feared, and the people he pressed down were never outside Allah's sight or His will.",
+            "bn": "কোনো জীবিত গোষ্ঠীকে ফেরাউনের দলের জায়গায় বসানোর সুযোগও আয়াতটি কাউকে দেয় না। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে: নাম ধরে উল্লেখ করা এক শাসক, তার নাম ধরে উল্লেখ করা মন্ত্রী আর তাদের সৈন্যদের পতন। কোনো ধর্মের বা কোনো জাতির কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রত্যেক পাঠক এখান থেকে যা নিয়ে যান, তা আরও নির্দিষ্ট, আর মানা আরও কঠিন। একজন শাসক গোটা রাষ্ট্রকে একটা ভয়ের চারপাশে সাজিয়েও ঠিক সেই জিনিসেরই মুখোমুখি হতে পারে, যাকে সে ভয় করত। আর যাদের সে পায়ের নিচে চেপে রেখেছিল, তারা কখনো আল্লাহর দৃষ্টি ও ইচ্ছার বাইরে ছিল না।"
+          },
+          {
+            "en": "So the verse speaks to its reader from two sides. To anyone who holds power, over a household, a workplace or a community, it puts a question: what fear am I guarding with harm to others, and does that caution keep me safe at all? To anyone pressed down, it gives something to hold: Allah's wanting came before any rescue was visible. In the telling, these words stand before a rescuer has even appeared; the next verse opens with a newborn and a mother told what to do.",
+            "bn": "তাই আয়াতটি পাঠকের সঙ্গে দুই দিক থেকে কথা বলে। যার হাতে ক্ষমতা আছে, সংসারে, কর্মস্থলে বা সমাজে, তাকে সে প্রশ্ন করে: কোন ভয় আগলাতে আমি অন্যের ক্ষতি করছি? আর সে সাবধানতা কি আসলেই আমাকে নিরাপদ রাখে? যে মানুষ চাপা পড়ে আছে, তার হাতে আয়াত তুলে দেয় আঁকড়ে ধরার মতো একটা কথা: উদ্ধারের কোনো চিহ্ন দেখা দেওয়ার আগেই আল্লাহর চাওয়া এসে গিয়েছিল। কাহিনিতে এ কথাগুলো আসে কোনো উদ্ধারকারী দেখা দেওয়ারও আগে। পরের আয়াতই শুরু হয় এক নবজাতক আর তার মাকে দেওয়া নির্দেশ দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "28:8": {
     "sections": [
       {
