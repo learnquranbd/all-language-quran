@@ -51589,6 +51589,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stop spreading news that frightens or shames before it is checked, and while the call to cease still stands, answer it; look for these traits in yourself, never pin them on others.",
     "lessonBn": "যাচাইয়ের আগে ভয় ধরানো বা কাউকে লজ্জায় ফেলা খবর ছড়ানো বন্ধ করুন। থামার ডাক যতক্ষণ খোলা, ততক্ষণে সাড়া দিন। এসব স্বভাব নিজের ভেতরে খুঁজুন, কখনো অন্যের গায়ে সেঁটে দেবেন না।"
+  },
+  "34:30": {
+    "reflectionEn": "They asked for a date, as if the truth of the warning hung on a calendar. The answer gave them something harder to argue with: an appointment already fixed, which they could neither push back by an hour nor pull forward by an hour. The mocker wants it sooner; the person it overtakes would want a little longer. Neither wish moves it. Whether it is read as the Day of Rising or as the day each of us dies, the time is counted and waiting, and its delay is not its absence. So the real question was never when. It is what I am doing with the hours still allowed to me, before an appointment I did not set and cannot change.",
+    "reflectionBn": "তারা তারিখ জানতে চেয়েছিল, যেন সতর্কবাণী সত্য কি না, তা নির্ভর করে কোনো পঞ্জিকার পাতার ওপর। জবাবে এল এমন কিছু, যার সঙ্গে তর্ক চলে না: আগে থেকে ঠিক করা এক সময়, যা তারা এক মুহূর্ত পিছিয়ে দিতে পারবে না, এক মুহূর্ত এগিয়েও আনতে পারবে না। যে ঠাট্টা করে, সে চায় দিনটা তাড়াতাড়ি আসুক। আর দিনটা যাকে ধরে ফেলে, সে চায় আরেকটু সময়। কোনো চাওয়াই তাকে নড়াতে পারে না। একে কিয়ামতের দিন ধরা হোক বা আমাদের প্রত্যেকের মৃত্যুর দিন, সময়টা গোনা আছে, অপেক্ষা করছে। দেরি হচ্ছে বলে সেটা নেই, এমন নয়। তাই আসল প্রশ্ন কখনোই 'কবে' ছিল না। আসল প্রশ্ন হলো, যে সময়টুকু এখনো আমাকে দেওয়া আছে, তা দিয়ে আমি কী করছি? সেই সময় আমি ঠিক করিনি, বদলাতেও পারব না।",
+    "pointsEn": [
+      "When I put off a repentance I know I owe, am I reading the delay of my appointment as if there were no appointment?",
+      "If I knew my term would not move by a single hour, what would I stop postponing today?",
+      "When I think about the Last Day, do I ask 'when' out of readiness, or out of the impatience of someone who does not really expect it?",
+      "What provision am I actually preparing for a Day whose time is fixed, even though I do not know it?",
+      "Where am I waiting for a date or a sign before acting on something I already know is true?"
+    ],
+    "pointsBn": [
+      "যে তওবা আমার করা উচিত বলে জানি, তা পিছিয়ে দেওয়ার সময় আমি কি নির্ধারিত সময়ের দেরিকে এমনভাবে পড়ছি, যেন কোনো নির্ধারিত সময়ই নেই?",
+      "যদি জানতাম আমার মেয়াদ এক মুহূর্তও নড়বে না, তবে আজ কোন কাজটা আর ফেলে রাখতাম না?",
+      "শেষ দিনের কথা ভাবলে আমার 'কবে' প্রশ্নটা কি প্রস্তুতি থেকে আসে, নাকি এমন মানুষের অধৈর্য থেকে, যে আসলে দিনটার আশাই করে না?",
+      "যে দিনের সময় স্থির হয়ে আছে, যদিও আমি তা জানি না, তার জন্য আমি সত্যিই কী পাথেয় জোগাড় করছি?",
+      "যে কথা আমি সত্য বলে আগেই জানি, তার ওপর আমল করার আগে কোথায় আমি কোনো তারিখ বা নিদর্শনের অপেক্ষায় বসে আছি?"
+    ],
+    "lessonEn": "Your appointment with Allah is fixed and will not move by an hour. Do not let its delay deceive you; use the time still given to repent and prepare.",
+    "lessonBn": "আল্লাহর ঠিক করে দেওয়া আপনার সময় স্থির হয়ে আছে, এক মুহূর্তও নড়বে না। তার দেরি দেখে ধোঁকায় পড়বেন না। যে সময়টুকু এখনো হাতে আছে, তাতে তওবা করুন, প্রস্তুতি নিন।"
   }
 };
 

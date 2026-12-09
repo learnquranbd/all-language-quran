@@ -1639,6 +1639,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Date Asked, a Day Given",
+          "bn": "তারিখের প্রশ্ন, দিনের জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa yaquluna mata hadha al-wa'du in kuntum sadiqin: and they say, when is this promise, if you are truthful? That is 34:29, and the verse here is its answer. The question comes straight after 34:28 has told the Prophet ﷺ that he was sent to all mankind as a bringer of good tidings and a warner, though most people do not know. The warner had spoken of a Day to come. His hearers did not ask what it would bring. They asked him to name its date.",
+            "bn": "ওয়া ইয়াকূলূনা মাতা হাযাল ওয়া'দু ইন কুনতুম সাদিকীন: তারা বলে, তোমরা সত্যবাদী হলে বলো, এই প্রতিশ্রুতি কবে? এটি ৩৪:২৯ আয়াত, আর আলোচ্য আয়াতটি তারই জবাব। প্রশ্নটা এসেছে ৩৪:২৮ আয়াতের ঠিক পরে। সেখানে নবী ﷺ-কে জানানো হয়েছে, তাঁকে পাঠানো হয়েছে গোটা মানবজাতির জন্য সুসংবাদদাতা ও সতর্ককারী করে, যদিও অধিকাংশ মানুষ তা জানে না। সতর্ককারী এক আগামী দিনের কথা বলেছিলেন। শ্রোতারা জানতে চায়নি, সে দিন কী নিয়ে আসবে। তারা চেয়েছিল, তিনি দিনটার তারিখ বলে দিন।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English commentary that takes 34:28 to 34:30 together, reads the question as a sign of how unlikely the disbelievers thought it that the Hour would ever come. He sets 42:18 beside it: those who believe not therein seek to hasten it, while those who believe are fearful of it, and know that it is the very truth. A single Day draws opposite postures from those who hear of it. The taunt itself is examined in the reflection on 27:71; the interest here is the reply.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ৩৪:২৮ থেকে ৩৪:৩০ আয়াত একসঙ্গে আলোচনা করে। সেখানে তিনি প্রশ্নটিকে দেখেন এর চিহ্ন হিসেবে যে কিয়ামত কোনোদিন আসবে, কাফিররা তা প্রায় অসম্ভব ভাবত। পাশে রাখেন ৪২:১৮ আয়াত: যারা তাতে বিশ্বাস করে না, তারাই তা তাড়াতাড়ি চায়, আর যারা বিশ্বাস করে, তারা তাকে ভয় করে এবং জানে যে তা সত্য। একই দিনের খবর শুনে মানুষ দাঁড়ায় দুই বিপরীত অবস্থানে। ঠাট্টাটা নিয়ে আলোচনা আছে ২৭:৭১ আয়াতের প্রতিফলনে। এখানে দেখার বিষয় জবাবটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promise Answered by Appointment",
+          "bn": "ওয়াদার জবাবে মীআদ"
+        },
+        "p": [
+          {
+            "en": "Qul lakum mi'adu yawmin: say, for you is the appointment of a Day. The reply takes up the questioners' own word. They asked about al-wa'd, the promise; they are answered with a mi'ad, and both words grow from the same root, w-'-d. Al-Qurtubi glosses it briefly: al-mi'ad al-miqat, the appointment is the appointed time. A promise can sound open, something that may come or may not. An appointment is a promise whose time is already set, even when the person who hears it is not told what that time is.",
+            "bn": "কুল লাকুম মীআদু ইয়াওম: বলো, তোমাদের জন্য আছে এক দিনের নির্ধারিত সময়। জবাবটা প্রশ্নকারীদের নিজেদের শব্দটাই তুলে নেয়। তারা জিজ্ঞেস করেছিল আল-ওয়া'দ, অর্থাৎ প্রতিশ্রুতি নিয়ে। জবাবে পেল মীআদ। দুটি শব্দই এসেছে একই ধাতু থেকে: ওয়াও, আইন, দাল। কুরতুবী অল্প কথায় অর্থ বলে দেন: আল-মীআদ মানে আল-মীকাত, নির্ধারিত সময়। প্রতিশ্রুতি শুনলে মনে হতে পারে খোলা কোনো কথা, আসতেও পারে, না-ও আসতে পারে। কিন্তু মীআদ এমন প্রতিশ্রুতি, যার সময় আগেই ঠিক হয়ে আছে, শ্রোতাকে সে সময় জানানো না হলেও।"
+          },
+          {
+            "en": "As-Sa'di frames the command the same way. Say to them, he writes, informing them of the time of its occurrence, of which there is no doubt. Yet the verse names no year, no month, no day of the week. What it tells about that time is that it exists and is settled. The demand for a date is met with the certainty of a date, without the date itself. Al-Qurtubi also records how the grammarians construe mi'adu yawmin, including a reading that puts the Day in apposition to the appointment and makes lakum the predicate.",
+            "bn": "সা'দীও আদেশটিকে একইভাবে দেখেন। তিনি লেখেন, তাদের বলো, তার ঘটার সময়ের খবর দিয়ে, যে সময়ে কোনো সন্দেহ নেই। অথচ আয়াতে কোনো বছর নেই, মাস নেই, সপ্তাহের কোনো বারের নামও নেই। সময়টা সম্পর্কে আয়াত যা জানায় তা হলো, সময়টা আছে এবং স্থির হয়ে আছে। তারিখের দাবির জবাবে এল তারিখের নিশ্চয়তা, তারিখটা ছাড়াই। কুরতুবী আরও উল্লেখ করেন, ব্যাকরণবিদেরা মীআদু ইয়াওম কথাটি কয়েকভাবে বিশ্লেষণ করেছেন। তার একটিতে ইয়াওম শব্দটি মীআদের বদল, আর লাকুম হলো বিধেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Out and Set Down",
+          "bn": "গুনে রাখা, লিখে রাখা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic commentary gathers several words for a fixed thing. For you is an appointment mu'ajjal, deferred; ma'dud, counted; muharrar, set down exactly. It is neither increased nor reduced, and when it comes it is not put back an hour nor brought forward. Then he cites two passages. In 71:4, the term of Allah, when it comes, is not deferred. In 11:104 and 11:105, We do not delay it except for a counted term; on the Day it comes no soul will speak except by His leave, and among them are the wretched and the blessed.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর স্থির কোনো কিছু বোঝাতে কয়েকটি শব্দ পাশাপাশি সাজায়। তোমাদের জন্য আছে এমন এক নির্ধারিত সময়, যা মুআজ্জাল, অর্থাৎ পিছিয়ে রাখা, মা'দূদ, অর্থাৎ গুনে রাখা, আর মুহাররার, অর্থাৎ নিখুঁতভাবে লিখে রাখা। তা বাড়েও না, কমেও না। আর যখন আসে, তখন এক মুহূর্তও পেছানো হয় না, এগিয়েও আনা হয় না। এরপর তিনি দুটি জায়গা উদ্ধৃত করেন। ৭১:৪ আয়াতে: আল্লাহর নির্ধারিত সময় যখন আসে, তখন তা পেছানো হয় না। আর ১১:১০৪ ও ১১:১০৫ আয়াতে: আমি তা পিছিয়ে রাখি শুধু এক গোনা মেয়াদ পর্যন্ত। যেদিন তা আসবে, তাঁর অনুমতি ছাড়া কেউ কথা বলতে পারবে না। তাদের মধ্যে কেউ হবে হতভাগা, কেউ সৌভাগ্যবান।"
+          },
+          {
+            "en": "The word ma'dud in his gloss is the word of 11:104, so the explanation is partly the Qur'an read through itself. A counted thing has a number, and a number runs out. The abridged English Ibn Kathir says it plainly: an appointed time which is fixed and cannot be changed or altered. Notice that his Arabic puts deferred and counted side by side. The deferral is not a loosening of the appointment. It is itself measured, part of what was set.",
+            "bn": "তাঁর ব্যাখ্যার মা'দূদ শব্দটি ১১:১০৪ আয়াতেরই শব্দ। ফলে ব্যাখ্যার একটা অংশ আসলে কুরআন দিয়েই কুরআন পড়া। যা গোনা, তার একটা সংখ্যা আছে, আর সংখ্যা একসময় ফুরায়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর কথাটা সোজাসুজি বলে: এমন এক নির্ধারিত সময়, যা স্থির, যার কোনো বদল বা রদবদল হয় না। খেয়াল করুন, তাঁর আরবি বাক্যে 'পিছিয়ে রাখা' আর 'গুনে রাখা' পাশাপাশি বসেছে। পিছিয়ে রাখা মানে সময়টা ঢিলে হয়ে যাওয়া নয়। পেছানোটাও মাপা, ঠিক করে রাখা ব্যবস্থারই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raising, Death, or Badr",
+          "bn": "পুনরুত্থান, মৃত্যু, নাকি বদর"
+        },
+        "p": [
+          {
+            "en": "Which appointment is meant? The commentators answer differently, and the difference is worth keeping as it stands. Al-Qurtubi's first gloss is the time of the raising, waqt al-ba'th. Al-Baghawi says it means the Day of Resurrection. Al-Muyassar says the same: an appointment that will come to you without fail, the appointment of the Day of Resurrection. At-Tabari keeps close to the words of the verse: a Day that is coming to you. On this reading the verse meets 34:29 head on, since the promise being mocked was the Hour itself.",
+            "bn": "কোন নির্ধারিত সময়ের কথা বলা হচ্ছে? তাফসীরকারেরা ভিন্ন ভিন্ন উত্তর দেন, আর মতভেদটা যেমন আছে তেমনই রাখা দরকার। কুরতুবীর প্রথম ব্যাখ্যা: পুনরুত্থানের সময়, ওয়াকতুল বা'স। বাগাভী বলেন, এর মানে কিয়ামতের দিন। মুয়াসসারও একই কথা বলে: এমন এক নির্ধারিত সময়, যা তোমাদের কাছে আসবেই, আর তা কিয়ামতের দিনের নির্ধারিত সময়। তাবারী আয়াতের শব্দের কাছাকাছি থাকেন: এমন এক দিন, যা তোমাদের কাছে আসছে। এ পাঠে আয়াতটি সরাসরি ৩৪:২৯ আয়াতের প্রশ্নের মুখোমুখি জবাব, কারণ যে প্রতিশ্রুতি নিয়ে ঠাট্টা হচ্ছিল, তা ছিল কিয়ামত নিজেই।"
+          },
+          {
+            "en": "Al-Qurtubi then reports a second reading, introduced with qila, it is said: the time when death arrives. Before the Day of Resurrection, it explains, you have a fixed time in which you die, and then you will know the truth of what I said. Al-Baghawi gives the same reading a name. Ad-Dahhak said: the day of death, from which you will not be put back or put forward by having your term lengthened or shortened. On this reading the appointment is not a single date for all but a date for each.",
+            "bn": "এরপর কুরতুবী 'কীলা', অর্থাৎ 'বলা হয়' বলে দ্বিতীয় একটি ব্যাখ্যা আনেন: মৃত্যু উপস্থিত হওয়ার সময়। ব্যাখ্যাটি বলে, কিয়ামতের আগেই তোমাদের জন্য একটা নির্দিষ্ট সময় আছে, যখন তোমরা মারা যাবে, আর তখন আমার কথার সত্যতা জানতে পারবে। বাগাভী এ ব্যাখ্যার সঙ্গে একটি নাম যুক্ত করেন। দাহহাক বলেছেন: মৃত্যুর দিন। তোমাদের মেয়াদ বাড়িয়ে বা কমিয়ে সে দিন থেকে তোমাদের পিছিয়েও দেওয়া হবে না, এগিয়েও আনা হবে না। এ পাঠে নির্ধারিত সময় সবার জন্য একটিমাত্র তারিখ নয়, প্রত্যেকের জন্য আলাদা তারিখ।"
+          },
+          {
+            "en": "A third reading, which al-Qurtubi also introduces with it is said, takes the Day as the day of Badr, because that day was the appointment of their punishment in this world in Allah's judgement. That is a report about an event long past, and it carries no instruction for anyone today. Al-Qurtubi places the raising first and the other two after it as reports. The texts consulted for this verse go no further, and this reflection leaves the readings side by side without choosing among them.",
+            "bn": "তৃতীয় একটি ব্যাখ্যা, যা কুরতুবী একইভাবে 'বলা হয়' বলে আনেন, দিনটিকে বদরের দিন ধরে। কারণ আল্লাহর ফয়সালায় সেই দিনই ছিল দুনিয়াতে তাদের শাস্তির নির্ধারিত সময়। এটা বহু আগে ঘটে যাওয়া এক ঘটনার বিবরণ, আজকের কারও জন্য এতে কোনো নির্দেশনা নেই। কুরতুবী পুনরুত্থানকে রাখেন প্রথমে, বাকি দুটিকে তার পরে, বর্ণনা হিসেবে। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলো এর বেশি কিছু বলে না। তাই এখানে ব্যাখ্যাগুলো পাশাপাশিই থাকল, কোনোটিকে বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Each Hour Was For",
+          "bn": "কোন মুহূর্ত কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "La tasta'khiruna 'anhu sa'atan wa la tastaqdimun: you will not remain behind it an hour, nor go ahead of it. At-Tabari spells out what each refused hour would have been for. You will not be put back from it when it comes to you by an hour, he writes, so as to be given time for repentance and turning back, at-tawba wa l-inaba; nor brought forward before it with the punishment, because Allah made that a term for you. Al-Muyassar gives the same in matching halves: not an hour later for repentance, not an hour sooner for punishment.",
+            "bn": "লা তাসতা'খিরূনা আনহু সাআতাও ওয়ালা তাসতাকদিমূন: তোমরা তা থেকে এক মুহূর্তও পিছিয়ে থাকতে পারবে না, এগিয়েও যেতে পারবে না। প্রত্যাখ্যাত প্রতিটি মুহূর্ত কীসের জন্য হতো, তাবারী তা খুলে বলেন। তিনি লেখেন, দিনটি যখন তোমাদের কাছে আসবে, তখন তোমাদের এক মুহূর্তও পেছানো হবে না যে তোমরা তওবা আর আল্লাহর দিকে ফেরার (আত-তাওবা ওয়াল ইনাবা) সুযোগ পাবে। আর শাস্তি দিয়ে তার আগে এগিয়েও আনা হবে না, কারণ আল্লাহ তোমাদের জন্য সেটাকেই মেয়াদ বানিয়েছেন। মুয়াসসার একই কথা বলে সমান দুই ভাগে: তওবার জন্য এক মুহূর্ত পরে নয়, শাস্তির জন্য এক মুহূর্ত আগে নয়।"
+          },
+          {
+            "en": "Set against the question of 34:29, the two halves meet two wishes. The scoffer, in the words of 42:18 that Ibn Kathir recalls, wants the Day hastened. That is the hour forward, and it is refused. Whoever is overtaken by the appointment would want an hour more in which to repent. That is the hour back, and it is refused as well. Neither the impatience that mocks nor the fear that pleads can move the appointment by the smallest measure.",
+            "bn": "৩৪:২৯ আয়াতের প্রশ্নের পাশে রাখলে দেখা যায়, আয়াতের দুই অংশ দুটি চাওয়ার মুখোমুখি দাঁড়ায়। ইবন কাসীর যে ৪২:১৮ আয়াতের কথা মনে করিয়ে দেন, তার ভাষায় ঠাট্টাকারী চায় দিনটা তাড়াতাড়ি আসুক। এ হলো সামনের মুহূর্ত, আর তা দেওয়া হবে না। আবার নির্ধারিত সময় যাকে ধরে ফেলে, সে চাইবে তওবার জন্য আরেকটু সময়। এ হলো পেছনের মুহূর্ত, সেটাও দেওয়া হবে না। ঠাট্টার অধৈর্য বা কাকুতির ভয়, কোনোটাই নির্ধারিত সময়কে সামান্যতম নড়াতে পারে না।"
+          },
+          {
+            "en": "At-Tabari's reason is short: because Allah made that a term for you. Nothing in the people explains the fixing, neither their mockery nor their fear. And the refusal is tied to the moment of arrival, when it comes to you, in his words. Read the other way round, the hour for repentance is closed only then. Until the appointment arrives, the time for turning back has not been withdrawn, and that is where a reply to the deniers becomes a word to any listener who still has time.",
+            "bn": "তাবারীর দেওয়া কারণটি ছোট: কারণ আল্লাহ তোমাদের জন্য সেটাকেই মেয়াদ বানিয়েছেন। মানুষের ঠাট্টা বা ভয়, তাদের ভেতরের কোনো কিছু দিয়েই এই স্থির করে দেওয়ার ব্যাখ্যা হয় না। আর প্রত্যাখ্যানটা বাঁধা আছে আগমনের মুহূর্তের সঙ্গে, তাঁর ভাষায়: যখন তা তোমাদের কাছে আসবে। উল্টো দিক থেকে পড়লে, তওবার সময় বন্ধ হয় কেবল তখনই। নির্ধারিত সময় আসার আগ পর্যন্ত ফিরে আসার সুযোগ তুলে নেওয়া হয়নি। এখানেই অস্বীকারকারীদের দেওয়া জবাব হয়ে যায় সেই প্রত্যেক শ্রোতার জন্য বার্তা, যার হাতে এখনো সময় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Delay Is Not Absence",
+          "bn": "দেরি মানে না-থাকা নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's paraphrase carries a clause that names the danger: fa-la yaghurrannakum ta'khiruhu, so let its delay not deceive you. The question of 34:29 was itself built on delay. The warning had been given and the Day had not come, and its not coming was taken for an answer. Al-Qurtubi's clause reads the same silence the other way. The time has not been forgotten or cancelled; it is being kept until it arrives.",
+            "bn": "কুরতুবীর ব্যাখ্যায় একটি বাক্যাংশ আছে, যা বিপদটার নাম ধরে বলে দেয়: ফালা ইয়াগুররান্নাকুম তা'খীরুহু, তার দেরি যেন তোমাদের ধোঁকায় না ফেলে। ৩৪:২৯ আয়াতের প্রশ্নটাই দাঁড়িয়ে ছিল দেরির ওপর। সতর্ক করা হয়েছিল, অথচ দিনটা আসেনি, আর না আসাটাকেই তারা জবাব বলে ধরে নিয়েছিল। কুরতুবীর বাক্যটি একই নীরবতাকে পড়ে উল্টো দিক থেকে। সময়টা ভুলে যাওয়া হয়নি, বাতিলও হয়নি। আসার দিন পর্যন্ত তা তোলা আছে।"
+          },
+          {
+            "en": "11:104, which Ibn Kathir brings in, says the same from the side of the One who sets the term: We do not delay it except for a counted term. The delay is His act and has a measure; it is not a gap in the plan. A reader may carry al-Qurtubi's warning over to the reading that takes the appointment as death. Whoever treats the time remaining to him as if it had no end has been deceived by exactly the delay the clause names.",
+            "bn": "ইবন কাসীর যে ১১:১০৪ আয়াত টেনে আনেন, তা একই কথা বলে মেয়াদ যিনি ঠিক করেন তাঁর দিক থেকে: আমি তা পিছিয়ে রাখি শুধু এক গোনা মেয়াদ পর্যন্ত। দেরিটা তাঁরই কাজ, তার একটা মাপ আছে। পরিকল্পনার ভেতরে এ কোনো ফাঁক নয়। পাঠক চাইলে কুরতুবীর সতর্কবাণীটি সেই ব্যাখ্যার বেলাতেও খাটাতে পারেন, যা নির্ধারিত সময়কে মৃত্যু হিসেবে পড়ে। যে মানুষ নিজের বাকি সময়টাকে অফুরান মনে করে, সে ঠিক সেই দেরির ধোঁকাতেই পড়েছে, যার কথা বাক্যটি বলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to the Questioners Themselves",
+          "bn": "প্রশ্নকারীদের মুখের ওপর"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse is close to a sentence the Qur'an uses elsewhere, and those places have their own reflections. In 7:34 and 10:49 it follows the words for every nation is a term; in 16:61 it follows the people Allah defers to a named term. There it is said about others: when their term comes, they will not remain behind an hour, nor go ahead. Here it is said to the questioners themselves: lakum, for you, and la tasta'khiruna, you will not remain behind.",
+            "bn": "আয়াতের দ্বিতীয় অংশটি কুরআনের অন্য জায়গার এক বাক্যের কাছাকাছি, আর সেসব জায়গার আলাদা প্রতিফলন আছে। ৭:৩৪ ও ১০:৪৯ আয়াতে বাক্যটি আসে 'প্রত্যেক জাতির জন্য এক মেয়াদ আছে' কথাটির পরে। ১৬:৬১ আয়াতে আসে সেই মানুষদের কথার পরে, যাদের আল্লাহ এক নির্দিষ্ট মেয়াদ পর্যন্ত অবকাশ দেন। সেখানে কথাটা অন্যদের সম্পর্কে: যখন তাদের মেয়াদ আসে, তারা এক মুহূর্তও পিছিয়ে থাকে না, এগিয়েও যায় না। এখানে কথাটা সরাসরি প্রশ্নকারীদের উদ্দেশে: লাকুম, তোমাদের জন্য, আর লা তাসতা'খিরূন, তোমরা পিছিয়ে থাকতে পারবে না।"
+          },
+          {
+            "en": "The command qul, say, opens this verse as it opened each of 34:24 to 34:27, and 34:26 has already said that our Lord will bring us together and then judge between us in truth. The Prophet ﷺ is given the words to speak. He does not argue over the date, nor defend the truthfulness that 34:29 had called into question. He states the appointment and stops there. On al-Qurtubi's death reading, each hearer will in time know the truth of what was said.",
+            "bn": "কুল, বলো, এই আদেশ দিয়েই আয়াতটি শুরু, যেমন শুরু হয়েছিল ৩৪:২৪ থেকে ৩৪:২৭ পর্যন্ত প্রতিটি আয়াত। ৩৪:২৬ আয়াত আগেই বলে দিয়েছে, আমাদের রব আমাদের একত্র করবেন, তারপর আমাদের মধ্যে সত্যের সঙ্গে ফয়সালা করবেন। নবী ﷺ-কে বলার কথাটা দিয়ে দেওয়া হয়েছে। তিনি তারিখ নিয়ে তর্ক করেন না। ৩৪:২৯ আয়াত যে সত্যবাদিতা নিয়ে প্রশ্ন তুলেছিল, তার পক্ষে সাফাইও দেন না। তিনি শুধু নির্ধারিত সময়ের কথা জানিয়ে থেমে যান। কুরতুবীর উল্লেখ করা মৃত্যুর ব্যাখ্যায়, প্রত্যেক শ্রোতা যথাসময়ে বলা কথার সত্যতা জেনে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision for a Fixed Day",
+          "bn": "নির্ধারিত দিনের পাথেয়"
+        },
+        "p": [
+          {
+            "en": "Two commentators end on the same instruction, word for word. Al-Muyassar and as-Sa'di both close with fa-hdharu dhalika l-yawma wa a'iddu lahu 'uddatahu: so beware that Day, and make ready for it what it requires. A fixed appointment is more than a threat to those who mocked it. For anyone who believes it, it is a schedule, and a schedule asks for preparation. The question stops being when, and becomes what will be ready by then.",
+            "bn": "দুজন তাফসীরকার শেষ করেন হুবহু একই নির্দেশ দিয়ে। মুয়াসসার আর সা'দী দুজনেরই শেষ কথা: ফাহযারূ যালিকাল ইয়াওমা ওয়া আইদ্দূ লাহু উদ্দাতাহু, সেই দিনকে ভয় করো, আর তার জন্য যা দরকার তা প্রস্তুত করে রাখো। নির্ধারিত সময় শুধু ঠাট্টাকারীদের জন্য হুমকি নয়। যে তাতে বিশ্বাস করে, তার কাছে এ এক সময়সূচি, আর সময়সূচি প্রস্তুতি দাবি করে। প্রশ্নটা তখন আর 'কবে' থাকে না, হয়ে যায়: ততদিনে কী তৈরি থাকবে?"
+          },
+          {
+            "en": "The believers' half of 42:18, which Ibn Kathir set beside the question, describes that preparation from within: those who believe are fearful of it, and know that it is the very truth. That fear is not panic. It is the seriousness of someone who knows the time is set without knowing when it falls, and so does not waste the hours not yet refused. Among the commentaries consulted for this verse, none attaches a hadith to it.",
+            "bn": "ইবন কাসীর প্রশ্নটির পাশে যে ৪২:১৮ আয়াত রেখেছিলেন, তার মুমিনদের অংশটি এ প্রস্তুতির ভেতরের ছবি দেয়: যারা বিশ্বাস করে, তারা তাকে ভয় করে এবং জানে যে তা সত্য। এ ভয় আতঙ্ক নয়। এ হলো এমন মানুষের গাম্ভীর্য, যে জানে সময়টা ঠিক হয়ে আছে, কিন্তু কবে আসবে জানে না। তাই যে মুহূর্তগুলো এখনো কেড়ে নেওয়া হয়নি, সেগুলো সে নষ্ট করে না। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse answers the deniers who put the question of 34:29 in the time of the Prophet ﷺ. It describes what it describes and licenses nothing against any living person or community: no one may point at others today as people whose appointment has been fixed against them. The reading that names Badr is a report about a past event and nothing more. What the verse leaves to a reader now is a question about his own appointment, and about the hours before it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর সময়ের সেই অস্বীকারকারীদের জবাব, যারা ৩৪:২৯ আয়াতের প্রশ্নটি তুলেছিল। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বলে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অন্যদের দিকে আঙুল তুলে কেউ বলতে পারে না যে এদের বিরুদ্ধেই নির্ধারিত সময় ঠিক হয়ে আছে। বদরের কথা বলা ব্যাখ্যাটি অতীতের এক ঘটনার বিবরণ, তার বেশি কিছু নয়। আজকের পাঠকের জন্য আয়াতটি রেখে যায় একটি প্রশ্ন: তার নিজের নির্ধারিত সময়, আর তার আগের মুহূর্তগুলো।"
+          }
+        ]
+      }
+    ]
+  },
   "34:31": {
     "sections": [
       {
