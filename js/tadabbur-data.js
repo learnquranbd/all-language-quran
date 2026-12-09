@@ -50611,6 +50611,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not reject what you have never honestly examined. Look into Allah's signs now, and spend your days so that you have an answer when asked what you were doing.",
     "lessonBn": "যা কখনো সৎভাবে যাচাই করেননি, তা প্রত্যাখ্যান করবেন না। এখনই আল্লাহর নিদর্শনগুলো নিয়ে ভাবুন, আর দিনগুলো এমনভাবে কাটান যেন জিজ্ঞেস করা হলে বলতে পারেন আপনি কী করছিলেন।"
+  },
+  "27:90": {
+    "reflectionEn": "Two people arrive on the same Day. The verse before this one met the first with better than his deed and safety from the terror. This verse meets the second with no welcome at all: whoever comes with the evil deed, their faces are flung into the Fire. Then a question follows, and it is not asked for information: are you repaid anything except what you used to do? Nothing is added to the deed and nothing is invented. What a person carried through life is handed back. So the verse turns my eyes from that Day to this one, and to what I am gathering now. What am I bringing to that meeting? And is there still time to set down what I would not want to carry there?",
+    "reflectionBn": "একই দিনে দুজন মানুষ হাজির হবে। আগের আয়াত প্রথমজনকে বরণ করেছে তার নেক আমলের চেয়েও উত্তম প্রতিদান আর সেদিনের আতঙ্ক থেকে নিরাপত্তা দিয়ে। এ আয়াতে দ্বিতীয়জনের জন্য কোনো অভ্যর্থনা নেই: যে মন্দ আমল নিয়ে আসবে, মুখ থুবড়ে তাদের আগুনে ফেলা হবে। তারপর আসে এক প্রশ্ন, যা কিছু জানতে চাওয়ার জন্য নয়: তোমরা যা করতে, তার বাইরে কি অন্য কিছুর প্রতিদান তোমাদের দেওয়া হচ্ছে? আমলের সঙ্গে কিছু জোড়া হয়নি, বানিয়েও কিছু আনা হয়নি। সারা জীবন মানুষ যা বয়ে বেড়িয়েছে, সেটাই তার হাতে ফিরিয়ে দেওয়া হচ্ছে। তাই আয়াতটি আমার চোখ সেই দিন থেকে সরিয়ে আনে আজকের দিনে, আমি এখন যা জমাচ্ছি তার দিকে। সেই সাক্ষাতে আমি কী নিয়ে যাচ্ছি? আর যা সেখানে বয়ে নিতে চাই না, তা নামিয়ে রাখার সময় কি এখনো আছে?",
+    "pointsEn": [
+      "If I met Allah today, what would I be carrying with me, and what would I hope He did not find there?",
+      "When I hear of the Fire, do I think of others who seem to deserve it, or of my own deeds that could lead me there?",
+      "Which wrong have I grown so used to that I no longer count it among the things I will be asked about?",
+      "The good deed is repaid with better than itself, the evil deed only with what was done. How should that generosity change the way I turn to Allah?",
+      "What am I putting off repenting from, as though the time to set it down will always be there?"
+    ],
+    "pointsBn": [
+      "আজই যদি আল্লাহর সঙ্গে সাক্ষাৎ হয়, আমার সঙ্গে কী কী থাকবে? আর কোন জিনিসটা তিনি না দেখলেই আমি বাঁচি?",
+      "আগুনের কথা শুনলে আমার মনে কাদের মুখ ভাসে? যাদের আমি এর যোগ্য মনে করি তাদের, নাকি নিজের সেই আমলগুলো, যা আমাকেই সেদিকে টেনে নিতে পারে?",
+      "কোন অন্যায়ে আমি এতটাই অভ্যস্ত হয়ে গেছি যে, সেদিন এর হিসাব চাওয়া হবে, এ কথা আর মনেই আসে না?",
+      "নেক আমলের প্রতিদান তার চেয়েও উত্তম, আর মন্দ আমলের প্রতিদান শুধু ততটুকুই, যতটুকু করা হয়েছে। এই উদারতা জানার পর আল্লাহর দিকে ফেরার ধরন আমার কীভাবে বদলানো উচিত?",
+      "কোন গুনাহ থেকে তওবা আমি পিছিয়ে রাখছি, যেন নামিয়ে রাখার সময় চিরকাল হাতে থাকবে?"
+    ],
+    "lessonEn": "On the Day each person is repaid only with what he brought. Look at what you are carrying now, and set down the evil deed through repentance while the choice is still yours.",
+    "lessonBn": "সেদিন প্রত্যেকে কেবল সেটারই প্রতিদান পাবে, যা সে সঙ্গে করে এনেছে। আজ আপনি কী বয়ে বেড়াচ্ছেন, দেখে নিন। সিদ্ধান্ত এখনো আপনার হাতে, তাই তওবা করে মন্দ আমলের বোঝা এখনই নামিয়ে রাখুন।"
   }
 };
 

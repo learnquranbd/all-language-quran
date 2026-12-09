@@ -6231,6 +6231,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Pair's Second Half",
+          "bn": "নেকির পরে মন্দের পালা"
+        },
+        "p": [
+          {
+            "en": "Wa man ja'a bis-sayyi'ati fa-kubbat wujuhuhum fin-nar: and whoever comes with the evil deed, their faces are flung into the Fire; are you repaid anything except what you used to do? The verse is the second half of a pair. 27:87 sounded the Horn and brought every creature to Allah humbled, and 27:88 set the mountains passing like clouds. Then 27:89 opened the account: whoever comes with the good deed has better than it, and is safe from the terror of that Day. This verse gives the other side.",
+            "bn": "ওয়া মান জাআ বিস-সাইয়্যিআতি ফাকুব্বাত উজূহুহুম ফিন-নার: আর যে মন্দ আমল নিয়ে আসবে, মুখ থুবড়ে তাদের আগুনে ফেলা হবে; তোমরা যা করতে, তার বাইরে কি অন্য কিছুর প্রতিদান তোমাদের দেওয়া হচ্ছে? আয়াতটি একটি জোড়ার দ্বিতীয় অর্ধেক। ২৭:৮৭ আয়াতে শিঙ্গা বেজেছে, সব সৃষ্টি বিনীত হয়ে আল্লাহর কাছে এসেছে। ২৭:৮৮ আয়াতে পাহাড় মেঘের মতো সরে গেছে। তারপর ২৭:৮৯ আয়াত হিসাবের খাতা খুলেছে: যে নেক আমল নিয়ে আসবে, সে তার চেয়েও উত্তম পাবে, আর সেদিনের আতঙ্ক থেকে নিরাপদ থাকবে। এ আয়াত বলছে অন্য পাশের কথা।"
+          },
+          {
+            "en": "Both verses open with the same two words, man ja'a, whoever comes. Ibn Kathir reads the coming as a meeting: whoever meets Allah as an evil-doer. The wording fixes attention on the moment of arrival and on what a person has with him then. Right after the pair, 27:91 turns to the Prophet ﷺ, who is told to say that he has been commanded to worship the Lord of this city, and 27:92 adds the command to recite the Qur'an. The warning is given first, and then the messenger's own task is named.",
+            "bn": "দুটি আয়াতেরই শুরু একই দুই শব্দে: মান জাআ, যে আসবে। ইবন কাসীর এই আসাকে পড়েন সাক্ষাৎ হিসেবে: যে মন্দকর্মী অবস্থায় আল্লাহর সঙ্গে মিলিত হবে। শব্দচয়ন মনোযোগ টেনে নেয় পৌঁছানোর মুহূর্তটির দিকে, আর তখন মানুষের সঙ্গে কী থাকবে, সেদিকে। জোড়াটির ঠিক পরে ২৭:৯১ আয়াত ফেরে নবী ﷺ-এর দিকে। তাঁকে বলতে বলা হয়, তিনি আদিষ্ট হয়েছেন এই নগরীর রবের ইবাদত করতে। ২৭:৯২ আয়াত তার সঙ্গে যোগ করে কুরআন তিলাওয়াতের নির্দেশ। আগে সতর্কবাণী, তারপর রাসূলের নিজের দায়িত্বের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shirk, Said Again and Again",
+          "bn": "বারবার একই জবাব: শিরক"
+        },
+        "p": [
+          {
+            "en": "What is the evil deed here? The answer most often recorded is shirk, associating partners with Allah. At-Tabari gives it through his own chains from Ibn 'Abbas (RA), Mujahid, 'Ata', Muhammad ibn Ka'b, Qatada, ad-Dahhak and al-Hasan. Mujahid and Qatada set it against the good deed of the previous verse, which Mujahid calls the word of sincerity and Qatada simply sincerity. Ibn Zayd puts two words side by side: the evil deed is shirk, kufr. Al-Baghawi glosses the phrase with the single word shirk.",
+            "bn": "এখানে মন্দ আমল বলতে কী বোঝানো হয়েছে? সবচেয়ে বেশি যে জবাব বর্ণিত হয়েছে, তা হলো শিরক, অর্থাৎ আল্লাহর সঙ্গে শরীক করা। তাবারী নিজের সনদে এ ব্যাখ্যা আনেন ইবন আব্বাস (রাঃ), মুজাহিদ, আতা, মুহাম্মাদ ইবন কা'ব, কাতাদা, দাহহাক ও হাসান থেকে। মুজাহিদ ও কাতাদা একে দাঁড় করান আগের আয়াতের নেক আমলের বিপরীতে। মুজাহিদের ভাষায় সেই নেক আমল হলো ইখলাসের কালিমা, কাতাদার ভাষায় শুধু ইখলাস। ইবন যায়দ দুটি শব্দ পাশাপাশি রাখেন: মন্দ আমল মানে শিরক, কুফর। বাগাভী কথাটির ব্যাখ্যা দেন একটিমাত্র শব্দে: শিরক।"
+          },
+          {
+            "en": "Two reports in at-Tabari press the point hardest. Abu Ma'shar says that Ibrahim used to swear, making no exception, that the good deed is la ilaha illa Allah and the evil deed is shirk. And al-Hakam ibn Aban reports 'Ikrima saying that everything in the Qur'an called the evil deed is shirk. That sweeping rule is 'Ikrima's, reported in his name, and this article does not make it its own. Ibrahim's oath also comes up in this collection's commentary on 6:160, whose wording runs parallel, so it is only named here.",
+            "bn": "তাবারীর দুটি বর্ণনা কথাটিকে সবচেয়ে জোর দিয়ে বলে। আবু মা'শার জানান, ইবরাহীম কোনো ব্যতিক্রম না রেখে কসম খেয়ে বলতেন: নেক আমল হলো লা ইলাহা ইল্লাল্লাহ, আর মন্দ আমল হলো শিরক। আর হাকাম ইবন আবান বর্ণনা করেন, ইকরিমা বলেছেন: কুরআনে যেখানেই মন্দ আমলের কথা এসেছে, তা-ই শিরক। এই ঢালাও নিয়মটি ইকরিমার, তাঁর নামেই বর্ণিত। এ লেখা নিয়মটিকে নিজের কথা বানায় না। ইবরাহীমের কসমের কথা এ সংকলনে ৬:১৬০ আয়াতের আলোচনাতেও এসেছে, যার শব্দ এ আয়াতের মতোই। তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The lists grow longer elsewhere. Ibn Kathir gives nineteen names of those who read the evil deed here as shirk, among them Ibn Mas'ud, Abu Hurayra, Ibn 'Abbas and Anas ibn Malik (RA), with Sa'id ibn Jubayr, 'Ikrima, Ibrahim an-Nakha'i, az-Zuhri and as-Suddi. Al-Qurtubi gives six names, Ibn 'Abbas (RA), an-Nakha'i, Abu Hurayra (RA) and Mujahid among them, and then goes further. It is, he says, the consensus of the people of interpretation that in this verse the good deed is la ilaha illa Allah and the evil deed is shirk. The word consensus is his.",
+            "bn": "অন্য তাফসীরে তালিকা আরও লম্বা। ইবন কাসীর এখানকার মন্দ আমলকে শিরক বলে পড়েছেন এমন ১৯ জনের নাম দেন। তাঁদের মধ্যে আছেন ইবন মাসঊদ, আবু হুরায়রা, ইবন আব্বাস ও আনাস ইবন মালিক (রাঃ), আর সাঈদ ইবন জুবায়র, ইকরিমা, ইবরাহীম নাখঈ, যুহরী ও সুদ্দী। কুরতুবী দেন ছয়টি নাম, যার মধ্যে আছেন ইবন আব্বাস (রাঃ), নাখঈ, আবু হুরায়রা (রাঃ) ও মুজাহিদ। তারপর তিনি আরও এক ধাপ এগোন। তাঁর ভাষায়, তাফসীরবিদদের ইজমা আছে যে এ আয়াতে নেক আমল মানে লা ইলাহা ইল্লাল্লাহ, আর মন্দ আমল মানে শিরক। ইজমা শব্দটি তাঁর নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Noun Wide as Every Wrong",
+          "bn": "সব মন্দকে ধরে যে শব্দ"
+        },
+        "p": [
+          {
+            "en": "Not every commentator keeps the word to shirk. As-Sa'di calls as-sayyi'ah a generic noun that covers every evil deed, and moves straight on to the faces and the Fire. The Muyassar joins the two readings in a single clause: whoever comes with shirk and with evil, reprehensible deeds. On this wider reading the verse addresses anyone who arrives carrying his wrongs, not only those who set up partners with Allah, though shirk stays inside it.",
+            "bn": "সব তাফসীরকার শব্দটিকে শিরকের মধ্যে আটকে রাখেন না। সা'দী বলেন, আস-সাইয়্যিআহ এমন এক জাতিবাচক শব্দ, যা প্রতিটি মন্দ আমলকে ধরে। এরপর তিনি সোজা চলে যান মুখ আর আগুনের কথায়। মুয়াসসার একই বাক্যে দুই পাঠকে জুড়ে দেয়: যে শিরক আর মন্দ, ঘৃণ্য আমল নিয়ে আসবে। এই প্রশস্ত পাঠে আয়াতের কথা শুধু তাদের জন্য নয় যারা আল্লাহর সঙ্গে শরীক করে, বরং যে-ই নিজের অন্যায়ের বোঝা নিয়ে হাজির হবে, তার জন্যও। শিরক অবশ্য এর ভেতরেই থেকে যায়।"
+          },
+          {
+            "en": "Ibn Kathir's own gloss sits between the two. Before he lists any names, he explains the phrase himself: whoever meets Allah as an evil-doer with no good deed to his credit, or a person whose evil deeds have outweighed his good deeds, each according to his measure. That is a reading framed by the balance of deeds, not by shirk alone. Then he adds the long list of those who said shirk, and leaves the two side by side without choosing between them in this place.",
+            "bn": "ইবন কাসীরের নিজের ব্যাখ্যা দুইয়ের মাঝামাঝি। কারও নাম তোলার আগে তিনি নিজেই কথাটির অর্থ বলেন: যে মন্দকর্মী অবস্থায় আল্লাহর সঙ্গে মিলিত হবে, তার কোনো নেকি নেই। অথবা যার গুনাহের পাল্লা নেকির পাল্লার চেয়ে ভারী হয়ে গেছে। প্রত্যেকে তার নিজের হিসাব অনুযায়ী। এ পাঠের কেন্দ্রে আমলের পাল্লা, শুধু শিরক নয়। তারপর তিনি যোগ করেন শিরক বলেছেন এমন মানুষদের লম্বা তালিকা। দুটি কথা পাশাপাশি থাকে, এ জায়গায় তিনি কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "So there are two sides, and both are on record. At-Tabari's authorities, al-Baghawi and the names gathered by Ibn Kathir and al-Qurtubi hold that the evil deed in this verse is shirk. As-Sa'di, the Muyassar and Ibn Kathir's own gloss read it more widely, as every evil deed, or as a scale tipped towards evil. Al-Qurtubi's claim of consensus and 'Ikrima's rule for the whole Qur'an are their statements. The verse's own word is as-sayyi'ah, and this article does not settle which reading is meant.",
+            "bn": "তাহলে দুটি পক্ষ, আর দুটিই লিপিবদ্ধ। তাবারীর বর্ণনাকারীরা, বাগাভী, আর ইবন কাসীর ও কুরতুবীর তালিকার নামগুলো বলে, এ আয়াতে মন্দ আমল মানে শিরক। সা'দী, মুয়াসসার আর ইবন কাসীরের নিজের ব্যাখ্যা শব্দটিকে পড়ে আরও প্রশস্তভাবে: প্রতিটি মন্দ আমল, কিংবা এমন পাল্লা যা মন্দের দিকে ঝুঁকে গেছে। কুরতুবীর ইজমার দাবি আর গোটা কুরআনের জন্য ইকরিমার নিয়ম, দুটিই তাঁদের নিজেদের কথা। আয়াতের নিজের শব্দ আস-সাইয়্যিআহ। কোন পাঠটি উদ্দিষ্ট, এ লেখা তার মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faces Down Before the Rest",
+          "bn": "সবার আগে মুখ"
+        },
+        "p": [
+          {
+            "en": "Fa-kubbat wujuhuhum fin-nar. Al-Qurtubi records two short glosses: Ibn 'Abbas (RA) said the faces are thrown, ulqiyat, and ad-Dahhak said they are cast, turihat. Al-Baghawi and as-Sa'di both explain the phrase as being thrown in on their faces. The Muyassar names the doer: Allah throws them face down into the Fire on the Day of Resurrection. In the verse itself the verb is passive and its doer is left unnamed; the paraphrase supplies Him.",
+            "bn": "ফাকুব্বাত উজূহুহুম ফিন-নার। কুরতুবী দুটি ছোট ব্যাখ্যা উল্লেখ করেন। ইবন আব্বাস (রাঃ) বলেছেন, মুখগুলো ছুড়ে ফেলা হবে, উলকিয়াত। দাহহাক বলেছেন, নিক্ষেপ করা হবে, তুরিহাত। বাগাভী ও সা'দী দুজনেই বলেন, তাদের মুখের ভরে ফেলা হবে। মুয়াসসার কাজটি কার, তা-ও বলে দেয়: কিয়ামতের দিন আল্লাহ তাদের উপুড় করে আগুনে ফেলবেন। আয়াতে ক্রিয়াটি কর্মবাচ্যে, কর্তার নাম নেই। ব্যাখ্যাকার সেই নামটি জুড়ে দেন।"
+          },
+          {
+            "en": "At-Tabari, explaining the closing question, names the doer as well: when Allah flung you on your faces into the Fire. The picture is set against the picture just before it. In 27:89 those who bring the good deed are aminun, secure; here the faces of the others go down first. Ibn Kathir, commenting on 27:89, cites 41:40, which puts the two arrivals side by side: is he who is cast into the Fire better, or he who comes secure on the Day of Resurrection?",
+            "bn": "শেষের প্রশ্নটির ব্যাখ্যায় তাবারীও কর্তার নাম বলেন: যখন আল্লাহ তোমাদের মুখের ভরে আগুনে ফেললেন। ছবিটি দাঁড় করানো হয়েছে ঠিক আগের ছবির বিপরীতে। ২৭:৮৯ আয়াতে যারা নেক আমল নিয়ে আসে, তারা আমিনূন, নিরাপদ। আর এখানে অন্যদের মুখ আগে নামে। ২৭:৮৯ আয়াতের আলোচনায় ইবন কাসীর ৪১:৪০ আয়াত উদ্ধৃত করেন, যেখানে দুটি আগমন পাশাপাশি রাখা হয়েছে: যাকে আগুনে নিক্ষেপ করা হবে সে উত্তম, নাকি যে কিয়ামতের দিন নিরাপদে আসবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb That Runs Backwards",
+          "bn": "উল্টো পথে চলা ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both stop on the verb itself. Kababtu al-ina', says al-Qurtubi, means I turned the vessel over onto its face. Al-Baghawi gives kababtu ar-rajul: I threw the man down on his face. In both examples the plain form of the verb takes an object. The form that takes none, to fall or lie face down, is akabba, and al-Baghawi sets inkabba beside it: fa-nkabba wa-akabba, so he fell on his face.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই ক্রিয়াটির ওপর থামেন। কুরতুবী বলেন, কাবাবতুল ইনা মানে আমি পাত্রটি উপুড় করে উল্টে দিলাম। বাগাভী উদাহরণ দেন কাবাবতুর রাজুল: আমি লোকটিকে মুখের ভরে ফেলে দিলাম। দুটি উদাহরণেই ক্রিয়ার মূল রূপ কর্ম গ্রহণ করে। যে রূপ কোনো কর্ম নেয় না, অর্থাৎ নিজে উপুড় হয়ে পড়া, সেটি হলো আকাব্বা। বাগাভী তার পাশে রাখেন ইনকাব্বা: ফানকাব্বা ওয়া আকাব্বা, অর্থাৎ সে মুখ থুবড়ে পড়ল।"
+          },
+          {
+            "en": "Al-Qurtubi marks this as unusual. Having said that the intransitive of the verb is akabba, he adds that this rarely comes in the speech of the Arabs. What makes it rare is the direction: the bare verb carries the action onto an object, and the form with the added letter takes none. The verse uses the bare verb, in the passive, kubbat. Grammatically, the faces do not simply fall; something is done to them.",
+            "bn": "কুরতুবী বিষয়টিকে অস্বাভাবিক বলে চিহ্নিত করেন। ক্রিয়াটির অকর্মক রূপ আকাব্বা, এ কথা বলার পর তিনি যোগ করেন, আরবদের ভাষায় এমনটা কমই দেখা যায়। বিরল হওয়ার কারণ এর দিক। মূল ক্রিয়াটি কাজটিকে কর্মের ওপর নিয়ে যায়, আর বাড়তি হরফযুক্ত রূপটিই কোনো কর্ম নেয় না। আয়াত ব্যবহার করেছে মূল ক্রিয়াটি, কর্মবাচ্যে: কুব্বাত। ব্যাকরণের দিক থেকে মুখগুলো নিজে থেকে পড়ে যায় না, তাদের ওপর কিছু করা হয়।"
+          },
+          {
+            "en": "One more feature is visible in the wording itself, though none of the commentaries fetched for this verse remarks on it. The verse begins in the singular, man ja'a, whoever comes, and the next clause turns plural: their faces, wujuhuhum. The word man is single in form and open in reach, and the plural shows that this whoever is a crowd. The same turn happens in 27:89, from falahu, he will have, to wa-hum, and they.",
+            "bn": "শব্দের গঠনেই আরেকটি বৈশিষ্ট্য চোখে পড়ে, যদিও এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এ নিয়ে কিছু বলেনি। আয়াতের শুরু একবচনে, মান জাআ, যে আসবে। পরের অংশেই বহুবচন: তাদের মুখ, উজূহুহুম। মান শব্দটি রূপে একবচন, কিন্তু অর্থে খোলা। বহুবচন দেখিয়ে দেয়, এই যে-জন আসলে বিরাট এক দল। ২৭:৮৯ আয়াতেও একই মোড়: ফালাহু, সে পাবে, থেকে ওয়া হুম, আর তারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Without a Speaker",
+          "bn": "প্রশ্ন আছে, বক্তার নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Then comes the question: hal tujzawna illa ma kuntum ta'malun, are you repaid anything except what you used to do? The verse does not say who asks it. At-Tabari explains that the words it is said to them are understood: it is said to them, O mushrikun, and the phrase is left out because the speech itself points to it. Al-Qurtubi supplies the same it is said to them, then leaves the speaker open: it may be the word of Allah, or it may be the word of the angels.",
+            "bn": "তারপর আসে প্রশ্ন: হাল তুজযাওনা ইল্লা মা কুনতুম তা'মালূন, তোমরা যা করতে, তার বাইরে কি অন্য কিছুর প্রতিদান তোমাদের দেওয়া হচ্ছে? প্রশ্নটি কে করছে, আয়াত তা বলে না। তাবারী ব্যাখ্যা করেন, এখানে 'তাদের বলা হবে' কথাটি উহ্য। অর্থাৎ তাদের বলা হবে: হে মুশরিকরা। বাক্যটি নিজেই সেদিকে ইঙ্গিত করে, তাই কথাটি বাদ রাখা হয়েছে। কুরতুবীও একই 'তাদের বলা হবে' জুড়ে দেন, তবে বক্তা কে তা খোলা রাখেন। এটি আল্লাহর কথা হতে পারে, আবার ফেরেশতাদের কথাও হতে পারে।"
+          },
+          {
+            "en": "Al-Baghawi names the speakers outright: the keepers of Jahannam say it to them. As-Sa'di keeps it impersonal, and it is said to them. The Muyassar describes the manner rather than the speaker: it is said to them as a rebuke. With the question the verse also changes person. It began with their faces, words spoken about them; it ends with you, words spoken to them. The people described a moment earlier now hear themselves addressed, and the question is put to their faces.",
+            "bn": "বাগাভী বক্তার নাম সরাসরি বলেন: জাহান্নামের প্রহরীরা তাদের এ কথা বলবে। সা'দী কথাটিকে নৈর্ব্যক্তিক রাখেন: আর তাদের বলা হবে। মুয়াসসার বক্তার চেয়ে বলার ধরনের কথা বলে: তিরস্কার হিসেবে তাদের এ কথা বলা হবে। প্রশ্নের সঙ্গে আয়াতের পুরুষও বদলে যায়। শুরু হয়েছিল 'তাদের মুখ' দিয়ে, যা তাদের সম্পর্কে বলা। শেষ হলো 'তোমরা' দিয়ে, যা সরাসরি তাদেরকেই বলা। একটু আগে যাদের বর্ণনা দেওয়া হচ্ছিল, এখন তারা নিজেরাই সম্বোধন শুনছে, প্রশ্নটি তাদের মুখের ওপরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Deed Handed Back",
+          "bn": "ফেরত আসা আমল"
+        },
+        "p": [
+          {
+            "en": "Illa ma kuntum ta'malun: except what you used to do. Each commentator fills out the short phrase in his own way. Al-Qurtubi reads it as except the recompense of your deeds. At-Tabari widens it: the recompense of what you used to do in the world, deeds that angered your Lord. The Muyassar also adds in the world. Al-Baghawi, holding to his reading of the evil deed, names what was done: what you used to do in the world of shirk.",
+            "bn": "ইল্লা মা কুনতুম তা'মালূন: তোমরা যা করতে, তা ছাড়া। ছোট এই কথাটির ব্যাখ্যা প্রত্যেক তাফসীরকার নিজের মতো করে দেন। কুরতুবীর মতে এর অর্থ, তোমাদের আমলের প্রতিদান ছাড়া আর কিছু নয়। তাবারী কথাটিকে আরেকটু খুলে বলেন: দুনিয়াতে তোমরা যা করতে, যা তোমাদের রবকে অসন্তুষ্ট করত, তারই প্রতিদান। মুয়াসসারও 'দুনিয়াতে' কথাটি যোগ করে। বাগাভী মন্দ আমলকে শিরক বলেই পড়েছেন, তাই এখানেও কাজটির নাম বলে দেন: দুনিয়াতে তোমরা যে শিরক করতে।"
+          },
+          {
+            "en": "Ibn Kathir ties the question to his own gloss with the words wa-li-hadha qala, and for this He said. He has just written that each is met according to his measure, whether he came with no good deed at all or with evil deeds that outweighed his good. On his reading, the question gives the reason for that measure: each is repaid with what he did. The phrase kuntum ta'malun describes a way of acting kept up over time. No commentary fetched for this verse attaches a hadith to it.",
+            "bn": "ইবন কাসীর প্রশ্নটিকে নিজের ব্যাখ্যার সঙ্গে জুড়ে দেন এই কথায়: ওয়া লিহাযা কালা, আর এ কারণেই তিনি বলেছেন। একটু আগেই তিনি লিখেছেন, প্রত্যেকের হিসাব হবে তার নিজের মাপে। কেউ এসেছে কোনো নেকি ছাড়াই, কারও গুনাহ নেকির চেয়ে ভারী হয়ে গেছে। তাঁর পাঠে প্রশ্নটিই সেই মাপের কারণ বলে দেয়: প্রত্যেকে প্রতিদান পায় নিজের করা কাজের। কুনতুম তা'মালূন কথাটি এমন আচরণের কথা বলে, যা দিনের পর দিন চলেছে। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised for Good, Matched for Evil",
+          "bn": "নেকিতে বাড়তি, গুনাহে সমান"
+        },
+        "p": [
+          {
+            "en": "Read as a pair, the two verses do not weigh alike. 27:89 promises the bringer of the good deed khayrun minha, better than it. At-Tabari, in the same stretch of his commentary, gives Ibn Zayd's reading of those words: Allah gave him ten for the one, and that is better than it. 'Ikrima, reported there too, says that nothing is better than la ilaha illa Allah, but its bearer has good from it. Here, on the other side, the question reaches only as far as the deed.",
+            "bn": "আয়াত দুটি একসঙ্গে পড়লে দেখা যায়, দুই পাল্লা সমান নয়। ২৭:৮৯ আয়াত নেক আমল নিয়ে আসা ব্যক্তিকে কথা দেয় খাইরুম মিনহা, তার চেয়ে উত্তম। তাবারী তাঁর তাফসীরের একই অংশে এ কথার ব্যাখ্যায় ইবন যায়দের বক্তব্য আনেন: আল্লাহ তাকে একটির বদলে দশটি দিয়েছেন, এটাই তার চেয়ে উত্তম। সেখানে ইকরিমার কথাও আছে: লা ইলাহা ইল্লাল্লাহর চেয়ে উত্তম কিছু নেই, তবে যে এটি নিয়ে আসে, সে এর থেকে কল্যাণ পায়। আর এ আয়াতে, অন্য পাশে, প্রশ্নটি আমলের সীমা পেরোয় না।"
+          },
+          {
+            "en": "6:160 puts the same balance in plain words: whoever comes with a good deed will have ten times the like thereof, and whoever comes with an evil deed will not be recompensed except the like thereof; and they will not be wronged. Ma'arif al-Qur'an, on 27:89, adds what the safety of that Day asks of a person now. Every pious person, it says, fears his fate in the Hereafter, as 70:28 teaches, and only after the account do those who bring the good deed live free of fear.",
+            "bn": "৬:১৬০ আয়াত একই ভারসাম্য সোজা ভাষায় বলে দেয়: যে নেক আমল নিয়ে আসবে, সে পাবে তার ১০ গুণ; আর যে মন্দ আমল নিয়ে আসবে, তাকে শুধু তার সমান প্রতিদানই দেওয়া হবে, আর তাদের ওপর কোনো জুলুম করা হবে না। মাআরিফুল কুরআন ২৭:৮৯ আয়াতের আলোচনায় দেখায়, সেদিনের নিরাপত্তা আজ মানুষের কাছে কী চায়। তার ভাষায়, দুনিয়াতে প্রত্যেক মুত্তাকী আখিরাতে নিজের পরিণতি নিয়ে ভয়ে থাকে, ৭০:২৮ আয়াত সে শিক্ষাই দেয়। আর হিসাব শেষ হওয়ার পরেই নেক আমল বহনকারীরা সব ভয় থেকে মুক্ত হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Sentence on the Living",
+          "bn": "জীবিত কারও ওপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes Allah's judgement on the Day, passed on what each person brings to Him. It gives no one the right to call a living person a mushrik, or to say of anyone alive that his face will be flung into the Fire. Even on the reading that the evil deed is shirk, the verse names a deed, not a person. For everyone still alive the arrival lies ahead, and what he will bring is not yet settled.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিয়ামতের দিনের কথা বলে, যেদিন প্রত্যেকে যা নিয়ে আসবে, তার ওপর আল্লাহ ফয়সালা দেবেন। জীবিত কাউকে মুশরিক বলে দেওয়ার, কিংবা কারও সম্পর্কে 'তার মুখ আগুনে পড়বে' বলার অধিকার এ আয়াত কাউকে দেয় না। মন্দ আমলকে শিরক ধরলেও আয়াত একটি আমলের নাম বলছে, কোনো মানুষের নাম নয়। যারা এখনো বেঁচে আছে, তাদের সবার জন্য সেই আগমন সামনে। কে কী নিয়ে যাবে, তা এখনো চূড়ান্ত হয়নি।"
+          },
+          {
+            "en": "So the verse sends the reader back to the present. The faces in the Fire and the question that follows both look back on a life already finished, and its answer was written while that life was being lived. The question of that Day can be asked of oneself today: what am I doing that I would not want handed back? While life lasts, there is time to turn from the evil deed, and to gather the good deed that 27:89 says brings safety from that Day's terror.",
+            "bn": "তাই আয়াতটি পাঠককে ফিরিয়ে আনে বর্তমানে। আগুনে পড়া মুখ আর তার পরের প্রশ্ন, দুটোই তাকায় এমন এক জীবনের দিকে, যা শেষ হয়ে গেছে। আর তার জবাব লেখা হয়েছিল সেই জীবন চলার সময়েই। সেদিনের প্রশ্নটি আজই নিজেকে করা যায়: আমি এমন কী করছি, যা ফেরত পেতে চাই না? জীবন যতক্ষণ আছে, মন্দ আমল থেকে ফেরার সময়ও আছে। আর সেই নেক আমল জমানোর সময়ও আছে, যা ২৭:৮৯ আয়াতের ভাষায় সেদিনের আতঙ্ক থেকে নিরাপদ রাখে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:92": {
     "sections": [
       {
