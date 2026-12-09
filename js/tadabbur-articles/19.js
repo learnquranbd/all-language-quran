@@ -319,6 +319,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Fear, a Fact, a Request",
+          "bn": "একটি ভয়, একটি বাস্তবতা, একটি আরজি"
+        },
+        "p": [
+          {
+            "en": "The previous verse was all preface: weak bones, a whitened head, a lifetime of answered prayer. Here Zakariyya (AS) finally names what he wants, and he does it in three clauses. Wa-inni khiftu al-mawaliya min wara'i: and I fear the mawali after me. Wa-kanat imra'ati 'aqiran: and my wife has been barren. Fa-hab li min ladunka waliyya: so grant me from Yourself a waliyy. A fear, a fact, and a request joined to both by the small word fa, so.",
+            "bn": "আগের আয়াতটি ছিল পুরোটাই ভূমিকা। হাড় দুর্বল হয়ে গেছে, মাথা সাদা হয়ে জ্বলছে, আর সারা জীবনে তাঁর কোনো দোয়া খালি হাতে ফেরেনি। এবার যাকারিয়া (আঃ) অবশেষে বলেন তিনি কী চান। কথাটা আসে তিনটি অংশে। ওয়া ইন্নী খিফতুল মাওয়ালিয়া মিন ওয়ারাঈ: আমার পরে মাওয়ালীদের নিয়ে আমার ভয়। ওয়া কানাতিমরাআতী আকিরা: আমার স্ত্রী বন্ধ্যা। ফাহাব লী মিন লাদুনকা ওয়ালিয়্যা: কাজেই তোমার কাছ থেকে আমাকে একজন ওয়ালী দাও। প্রথমে ভয়, তারপর বাস্তবতা। আর ছোট্ট অব্যয় ফা, অর্থাৎ কাজেই, এ দুটোর সঙ্গে আরজিটাকে জুড়ে দিয়েছে।"
+          },
+          {
+            "en": "The verse does not finish the thought. What the waliyy is to do, inherit from him and from the family of Ya'qub, and the plea that his Lord make him pleasing, follow in 19:6; the answer, a boy named Yahya, comes in 19:7. This article stays with the three clauses of 19:5, and with the question the commentators spent most of their effort on here: what exactly did he fear from his kin, and what did he want an heir to receive?",
+            "bn": "আয়াতটি কথা শেষ করে না। ওয়ালী কী করবে, অর্থাৎ তাঁর এবং ইয়াকুব-বংশের উত্তরাধিকারী হবে, আর রব যেন তাকে সন্তুষ্টির পাত্র বানান, এসব আসে ১৯:৬ আয়াতে। জবাব আসে ১৯:৭ আয়াতে: ইয়াহইয়া নামের এক পুত্র। এই প্রবন্ধ থাকবে ১৯:৫ আয়াতের তিনটি অংশ নিয়েই। আর থাকবে সেই প্রশ্ন নিয়ে, যার পেছনে এখানে তাফসীরকারদের সবচেয়ে বেশি মনোযোগ গেছে। আত্মীয়দের কাছ থেকে তিনি ঠিক কিসের আশঙ্কা করছিলেন, আর উত্তরাধিকারী তাঁর কাছ থেকে কী পাবে বলে তিনি চেয়েছিলেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cousins Next in Line",
+          "bn": "বংশে যারা ঠিক পরের সারিতে"
+        },
+        "p": [
+          {
+            "en": "Al-mawali is the plural of mawla, and the commentators read it as his kin on the father's side. At-Tabari glosses the clause as: I fear my cousins and my 'asaba after me, and his text adds that mawla and waliyy are one word in the speech of the Arabs. He gives 'asaba, the paternal kin, with chains to Mujahid, Qatada and as-Suddi. Ma'arif al-Qur'an says the word has many meanings in Arabic and is used here for a cousin or another relation on the father's side.",
+            "bn": "আল-মাওয়ালী শব্দটি মাওলার বহুবচন। তাফসীরকারেরা এর অর্থ নিয়েছেন পিতার দিকের আত্মীয়। তাবারী বাক্যটির ব্যাখ্যা দেন এভাবে: আমার পরে আমার চাচাতো ভাই আর আসাবাদের নিয়ে আমার ভয়। তাঁর লেখায় এ-ও আছে, আরবদের ভাষায় মাওলা আর ওয়ালী একই শব্দ। আসাবা, অর্থাৎ পিতৃকুলের আত্মীয়, এ অর্থটি তিনি সনদসহ এনেছেন মুজাহিদ, কাতাদা ও সুদ্দী থেকে। মাআরিফুল কুরআন বলে, আরবিতে শব্দটির অনেক অর্থ। এখানে তা চাচাতো ভাই বা পিতার দিকের অন্য আত্মীয় বোঝাতে এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi gathers the meanings: the relatives, the cousins, and the 'asaba who stand next to him in lineage. The Arabs, he notes, call cousins mawali, and he cites a line of poetry: easy, sons of our uncle, easy, our mawali; do not dig up between us what lay buried. Al-Baghawi also begins from cousins, then lists three glosses: 'asaba from Mujahid, kalala from Abu Salih, and heirs from al-Kalbi. At-Tabari carries Abu Salih's kalala by several chains, and a report from Ibn 'Abbas that the mawali were the kalala, the near kin, who would inherit him.",
+            "bn": "কুরতুবী অর্থগুলো একসঙ্গে করেন: আত্মীয়স্বজন, চাচাতো ভাইয়েরা, আর বংশধারায় তাঁর ঠিক পরে যারা দাঁড়ায় সেই আসাবা। তিনি বলেন, আরবরা চাচাতো ভাইদের মাওয়ালী বলে ডাকে। প্রমাণে একটি কবিতার চরণ আনেন: থামো, হে চাচার ছেলেরা, থামো, হে আমাদের মাওয়ালী! আমাদের মাঝে যা চাপা পড়ে আছে, তা খুঁড়ে তুলো না। বাগাভীও শুরু করেন চাচাতো ভাই দিয়ে। তারপর তিনটি ব্যাখ্যা দেন: মুজাহিদের মতে আসাবা, আবূ সালিহের মতে কালালা, আর কালবীর মতে ওয়ারিস। আবূ সালিহের কালালা-ব্যাখ্যা তাবারী এনেছেন কয়েকটি সনদে। সঙ্গে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা: মাওয়ালী মানে কালালা, সেই নিকট আত্মীয়রা, যারা তাঁর ওয়ারিস হতো।"
+          },
+          {
+            "en": "As-Sa'di looks at the word from another side. For him the mawali are whoever would take charge over the Children of Isra'il after Zakariyya's death, and the fear is that they would not uphold the religion as it deserved or call Allah's servants to Him. The plain sense of this, he says, is that he saw no one among them fit to lead in religion. The word stays the same; what changes is whether the commentator hears in it a line of inheritance or a line of leadership.",
+            "bn": "সা'দী শব্দটিকে দেখেন অন্য দিক থেকে। তাঁর কাছে মাওয়ালী মানে যাকারিয়া (আঃ)-এর মৃত্যুর পর বনী ইসরাঈলের দায়িত্ব যারা হাতে নেবে। ভয়টা হলো, তারা দ্বীনকে তার প্রাপ্য মর্যাদায় ধরে রাখবে না, আল্লাহর বান্দাদের তাঁর দিকে ডাকবে না। তিনি বলেন, এর বাহ্যিক অর্থ দাঁড়ায়, দ্বীনের নেতৃত্বের যোগ্য কাউকে তিনি তাদের মধ্যে দেখেননি। শব্দ একই থাকে। বদলায় শুধু এটুকু: তাফসীরকার এতে শোনেন উত্তরাধিকারের ধারা, নাকি নেতৃত্বের ধারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Me, and the Variants",
+          "bn": "আমার পরে, আর পাঠের ভিন্নতা"
+        },
+        "p": [
+          {
+            "en": "Min wara'i means, word for word, from behind me. Al-Baghawi, as-Sa'di and the Muyassar all take it as after my death. At-Tabari gives after me, lest they inherit me, and then records a view he introduces with it was said: that it means before me, in front of me, a use of wara' he says he has already shown to be possible. Ibn 'Atiyya, quoted by al-Qurtubi, reads it as after me in time.",
+            "bn": "মিন ওয়ারাঈ শব্দে শব্দে মানে আমার পেছন থেকে। বাগাভী, সা'দী আর মুয়াসসার তিনজনই এর অর্থ নিয়েছেন আমার মৃত্যুর পরে। তাবারী লেখেন: আমার পরে, তারা আমার ওয়ারিস হবে বলে। তারপর 'বলা হয়েছে' বলে একটি মত আনেন: এর অর্থ আমার সামনে, আমার আগে। ওয়ারা শব্দের এমন ব্যবহার যে চলে, তা তিনি আগেই দেখিয়েছেন বলে জানান। কুরতুবী ইবন আতিয়্যার উক্তি আনেন: সময়ের হিসেবে আমার পরে।"
+          },
+          {
+            "en": "Three variants of recitation are reported. On al-mawali, Ibn Kathir notes that most read a fatha on its final ya', and that al-Kisa'i is reported to have kept it silent. On wara'i, al-Baghawi and al-Qurtubi report that Ibn Kathir the Qur'an reader, not the commentator, recited wara'iya with a fatha, the rest keeping it silent. And 'Uthman ibn 'Affan, with others al-Qurtubi names, is reported to have read khaffati al-mawali: my kin have dwindled. Al-Qurtubi calls this shadhdh and very remote. A rescue he relays from an-Nahhas, behind me at that time, is judged remote too, since 3:44 shows them many as they vied over Maryam.",
+            "bn": "তিলাওয়াতে তিনটি ভিন্নতার কথা এসেছে। আল-মাওয়ালী শব্দের শেষ ইয়া প্রসঙ্গে ইবন কাসীর জানান, অধিকাংশ কারী এতে যবর পড়েছেন, আর কিসাঈ থেকে সাকিন পড়ার কথা বর্ণিত। ওয়ারাঈ প্রসঙ্গে বাগাভী ও কুরতুবী জানান, কারী ইবন কাসীর, তাফসীরকার ইবন কাসীর নন, পড়েছেন ওয়ারাইয়া, ইয়াতে যবর দিয়ে। বাকিরা পড়েছেন সাকিন দিয়ে। আর উসমান ইবন আফফান (রাঃ) এবং কুরতুবীর উল্লেখ করা আরও কয়েকজন থেকে পাঠ এসেছে খাফফাতিল মাওয়ালী, অর্থাৎ আমার আত্মীয়রা কমে গেছে। কুরতুবী একে বলেন শায, অনেক দূরের পাঠ। নাহহাস থেকে তিনি একটি সমাধান আনেন: আমার পেছনে মানে সেই সময়েই। সেটাও দূরের বলে গণ্য হয়, কারণ ৩:৪৪ আয়াত দেখায়, মারইয়ামকে নিয়ে প্রতিযোগিতার সময় তারা ছিল অনেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Property or the Religion",
+          "bn": "সম্পদ, নাকি দ্বীন"
+        },
+        "p": [
+          {
+            "en": "Here the commentators truly divide. First, al-Qurtubi reports from Ibn 'Abbas, Mujahid and Qatada that Zakariyya (AS) feared his kin would inherit his property and the kalala would inherit him, and that he dreaded being inherited by anyone other than a child. Ibn 'Atiyya, quoted by al-Qurtubi, says most commentators held that he meant inheritance of property. Al-Qurtubi also records that al-Hasan split the request of 19:6 in two: the son would inherit property from Zakariyya, and prophethood and wisdom from the family of Ya'qub.",
+            "bn": "এখানে তাফসীরকারেরা সত্যিই দুই ভাগ হয়ে যান। প্রথম পক্ষে কুরতুবী ইবন আব্বাস (রাঃ), মুজাহিদ ও কাতাদা থেকে বর্ণনা করেন: যাকারিয়া (আঃ)-এর ভয় ছিল, আত্মীয়রা তাঁর সম্পদের ওয়ারিস হবে, কালালা তাঁর উত্তরাধিকার পাবে। সন্তান ছাড়া অন্য কেউ তাঁর ওয়ারিস হোক, এটাই তাঁকে শঙ্কিত করেছিল। কুরতুবী ইবন আতিয়্যার কথা আনেন: অধিকাংশ তাফসীরকারের মতে তিনি সম্পদের উত্তরাধিকারই বুঝিয়েছেন। কুরতুবী হাসান থেকে আরেকটি ভাগ করা মত আনেন। ১৯:৬ আয়াতের আরজির দুই অংশ দুই রকম: পুত্র যাকারিয়া (আঃ)-এর কাছ থেকে পাবে সম্পদ, আর ইয়াকুব-বংশ থেকে পাবে নবুওয়াত ও হিকমত।"
+          },
+          {
+            "en": "On the other side, al-Qurtubi gives a view az-Zajjaj relates from a group: Zakariyya's kin were neglectful of the religion, so he feared that with his death the religion would be lost, and asked for an heir who would uphold it after him. On this view, al-Qurtubi notes, he was not asking for someone to inherit his property, and al-Qurtubi calls it the sound one of the two views. As-Sa'di and the Muyassar take the same line: the fear was that they would not uphold Allah's religion as it deserved, nor call His servants to Him.",
+            "bn": "অন্য দিকে কুরতুবী একটি মত আনেন, যা যাজ্জাজ একদল আলেম থেকে বর্ণনা করেছেন। যাকারিয়া (আঃ)-এর আত্মীয়রা দ্বীনের ব্যাপারে উদাসীন ছিল। তাই তাঁর ভয় হলো, তিনি মারা গেলে দ্বীন হারিয়ে যাবে। এ জন্য তিনি এমন উত্তরাধিকারী চাইলেন, যে তাঁর পরে দ্বীনকে ধরে রাখবে। কুরতুবী বলেন, এই মত অনুযায়ী তিনি সম্পদের ওয়ারিস চাননি। দুই মতের মধ্যে কুরতুবী এটাকেই সহীহ বলেন। সা'দী আর মুয়াসসারও একই পথে চলেন। তাঁদের মতে ভয়টা ছিল, ওরা আল্লাহর দ্বীনকে প্রাপ্য মর্যাদায় ধরে রাখবে না, তাঁর বান্দাদের তাঁর দিকে ডাকবে না।"
+          },
+          {
+            "en": "Even inside al-Qurtubi's passage the two pull against each other. Ibn 'Atiyya, after saying most commentators took it as property, suggests that the hadith on prophets not being inherited from may state what was usual for them rather than every case, and asks the reader to weigh it. Yet the lines that follow in the passage call it most apparent and most fitting for Zakariyya (AS) that he meant knowledge and religion, the word inheritance being used figuratively. Abu Salih and others, al-Qurtubi adds, read from the family of Ya'qub as knowledge and prophethood. This article reports both sides and settles neither.",
+            "bn": "কুরতুবীর নিজের আলোচনার ভেতরেই দুই মত পরস্পরকে টানে। ইবন আতিয়্যা প্রথমে বলেন, অধিকাংশ তাফসীরকার সম্পদ বুঝেছেন। তারপর ইঙ্গিত দেন, নবীদের উত্তরাধিকার না হওয়ার হাদীসটি হয়তো তাঁদের সাধারণ অবস্থার বিবরণ, প্রতিটি ক্ষেত্রের নিয়ম নয়। বিষয়টি পাঠককে ভেবে দেখতে বলেন। অথচ ঠিক পরের লাইনগুলো বলে, যাকারিয়া (আঃ)-এর জন্য সবচেয়ে স্পষ্ট ও মানানসই ব্যাখ্যা হলো তিনি ইলম ও দ্বীন বুঝিয়েছেন। সে ক্ষেত্রে উত্তরাধিকার শব্দটি রূপক অর্থে এসেছে। কুরতুবী আরও জানান, আবূ সালিহ ও অন্যরা ইয়াকুব-বংশের উত্তরাধিকার বলতে ইলম ও নবুওয়াত বুঝেছেন। এই প্রবন্ধ দুই পক্ষের কথাই তুলে ধরে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Kathir's Three Reasons",
+          "bn": "ইবন কাসীরের তিন যুক্তি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir argues the second side at length. On the common reading, he says, Zakariyya (AS) feared his kin would deal badly with the people after him, so he asked for a son who would be a prophet after him, leading them by his prophethood and what was revealed to him; he did not fear their inheriting his property. He gives three reasons. A prophet is too great in rank to grieve over wealth so far as to resent his kin as heirs. And Zakariyya was never said to be wealthy; he was a carpenter living by his own hands (see 19:2).",
+            "bn": "দ্বিতীয় পক্ষের যুক্তি ইবন কাসীর বিস্তারিত দেন। তিনি বলেন, প্রচলিত পাঠ অনুযায়ী যাকারিয়া (আঃ)-এর ভয় ছিল, তাঁর পরে আত্মীয়রা মানুষের সঙ্গে মন্দ আচরণ করবে। তাই তিনি এমন পুত্র চেয়েছিলেন, যে তাঁর পরে নবী হবে, নবুওয়াত আর ওহীর আলোয় তাদের পরিচালনা করবে। তাঁর মতে সম্পদ ওদের হাতে যাবে, এ ভয় তিনি করেননি। এর পক্ষে তিনি তিনটি যুক্তি দেন। প্রথমত, নবীর মর্যাদা এত উঁচু যে সম্পদের জন্য এমন উদ্বিগ্ন হয়ে আত্মীয়দের উত্তরাধিকার অপছন্দ করা তাঁকে মানায় না। দ্বিতীয়ত, যাকারিয়া (আঃ) ধনী ছিলেন বলে কোথাও বলা হয়নি। তিনি ছিলেন কাঠমিস্ত্রি, নিজ হাতে উপার্জন করে খেতেন (দেখুন ১৯:২)।"
+          },
+          {
+            "en": "The third reason is the hadith, and from it Ibn Kathir concludes that the request must mean the inheritance of prophethood. He draws in 27:16, Sulayman inherited Dawud: had property been meant, Sulayman would not have been singled out from his brothers, and there would be little point in reporting what every revealed law already knows, that a son inherits his father. Al-Qurtubi makes the same link, saying Sulayman inherited from Dawud wisdom and knowledge, not property left behind, and that Yahya likewise inherited from the family of Ya'qub.",
+            "bn": "তৃতীয় যুক্তি হাদীস। তা থেকে ইবন কাসীর সিদ্ধান্তে পৌঁছান, এই আরজিতে নবুওয়াতের উত্তরাধিকারই বোঝানো হয়েছে। তিনি ২৭:১৬ আয়াত টেনে আনেন: সুলাইমান (আঃ) দাউদ (আঃ)-এর উত্তরাধিকারী হলেন। সম্পদ বোঝালে ভাইদের মধ্য থেকে শুধু সুলাইমানের নাম আলাদা করে আসত না। তা ছাড়া ছেলে বাবার ওয়ারিস হয়, এ তো সব শরীয়তেই জানা কথা। সেটা জানিয়ে দেওয়ায় বড় কোনো ফায়দা থাকত না। কুরতুবীও একই যোগসূত্র টানেন। তাঁর ভাষায়, সুলাইমান (আঃ) দাউদ (আঃ)-এর রেখে যাওয়া সম্পদ পাননি, পেয়েছেন হিকমত আর ইলম। ইয়াহইয়া (আঃ)-ও ইয়াকুব-বংশ থেকে এভাবেই উত্তরাধিকার পেয়েছেন।"
+          },
+          {
+            "en": "The hadith Ibn Kathir places in both Sahihs by more than one route can be quoted from Sahih al-Bukhari, number 6727, from 'A'isha: The Prophet (ﷺ) said, \"Our (Apostles') property should not be inherited, and whatever we leave, is to be spent in charity.\" Al-Qurtubi adds a hadith from the Sunan of Abu Dawud, number 3641, from Abu ad-Darda': it says the scholars are the heirs of the prophets, and that the prophets left no dinar or dirham, only knowledge. The page fetched shows no grading from Abu Dawud. A further wording Ibn Kathir places in at-Tirmidhi could not be confirmed, so it is left aside.",
+            "bn": "ইবন কাসীর বলেন, হাদীসটি দুই সহীহ গ্রন্থে একাধিক সূত্রে এসেছে। সহীহ বুখারীর ৬৭২৭ নম্বর হাদীসে আয়েশা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"আমাদের (নবীদের) সম্পদের উত্তরাধিকার হয় না। আমরা যা রেখে যাই, তা সদকা।\" (আমাদের অনুবাদ) কুরতুবী সুনানে আবূ দাউদের একটি হাদীসও আনেন, নম্বর ৩৬৪১, আবুদ দারদা (রাঃ) থেকে। তাতে আছে, আলেমরা নবীদের ওয়ারিস। নবীরা দিনার-দিরহাম রেখে যাননি, রেখে গেছেন শুধু ইলম। যে পৃষ্ঠা দেখা হয়েছে, তাতে আবূ দাউদের কোনো মান-নির্ণয় নেই। ইবন কাসীর তিরমিযীর বরাতে আরেকটি শব্দরূপের কথা বলেন। সেটি যাচাই করা যায়নি, তাই এখানে আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waliyy Rather Than Son",
+          "bn": "পুত্র নয়, ওয়ালী"
+        },
+        "p": [
+          {
+            "en": "Between the fear and the request stands the plain fact: wa-kanat imra'ati 'aqiran. At-Tabari explains it as my wife does not bear children, and notes that 'aqir is said in one form of a man and of a woman. As-Sa'di says she did not bear at all. Al-Qurtubi gives two senses, one who does not bear because of age and one who does not bear apart from age, citing 42:50. He also relays reports on who she was; they are left aside here, and 19:8 treats her barrenness.",
+            "bn": "ভয় আর আরজির মাঝখানে দাঁড়িয়ে আছে একটি সোজা বাস্তবতা: ওয়া কানাতিমরাআতী আকিরা। তাবারী ব্যাখ্যা করেন, আমার স্ত্রী সন্তান জন্ম দেন না। তিনি এ-ও জানান, আকির শব্দটি পুরুষ ও নারী দুজনের বেলায় একই রূপে বলা হয়। সা'দী বলেন, তিনি একেবারেই সন্তান ধারণ করতেন না। কুরতুবী শব্দটির দুই অর্থ দেন: বয়সের কারণে যে সন্তান জন্ম দেয় না, আর বয়স ছাড়াই যে জন্ম দেয় না। প্রমাণে আনেন ৪২:৫০ আয়াত। তিনি তাঁর পরিচয় নিয়েও কিছু বর্ণনা আনেন, সেগুলো এখানে আনা হলো না। তাঁর বন্ধ্যাত্ব নিয়ে আলোচনা আছে ১৯:৮ আয়াতে।"
+          },
+          {
+            "en": "Then the request. Al-Baghawi glosses hab li min ladunka as give me from what is with You, and waliyy simply as a son. At-Tabari has: provide me from Yourself a child, an heir and a helper; the Muyassar repeats that line. As-Sa'di hears more: this walaya, he says, is the walaya of religion, and the inheritance of prophethood, knowledge and deeds. Al-Qurtubi calls the clause both a request and a supplication.",
+            "bn": "এরপর আরজি। বাগাভী হাব লী মিন লাদুনকার অর্থ করেন, তোমার কাছে যা আছে তা থেকে আমাকে দাও। আর ওয়ালীর অর্থ করেন সোজা: পুত্র। তাবারীর ব্যাখ্যা: তোমার কাছ থেকে আমাকে একটি সন্তান দাও, যে হবে ওয়ারিস ও সাহায্যকারী। মুয়াসসার একই কথা বলে। সা'দী শব্দটিতে আরও বেশি কিছু শোনেন। তাঁর মতে এই বেলায়াত হলো দ্বীনের বেলায়াত, নবুওয়াত, ইলম ও আমলের উত্তরাধিকার। কুরতুবী বাক্যটিকে বলেন একই সঙ্গে চাওয়া ও দোয়া।"
+          },
+          {
+            "en": "Why waliyy and not walad, a child? Al-Qurtubi says he did not name a child outright because of what he knew of his own state, and how remote a child seemed because of his wife. He records Qatada's report that Zakariyya (AS) was then past seventy, and Muqatil's ninety-five. A group, he adds, held that he also asked that the child live to inherit him, lest the answer come as a child taken young. The lines after Ibn 'Atiyya turn this around: he asked for a waliyy, named no child, and Allah brought him his hope in the fullest way.",
+            "bn": "ওয়ালাদ, অর্থাৎ সন্তান না বলে ওয়ালী কেন? কুরতুবী বলেন, নিজের অবস্থা তিনি জানতেন। স্ত্রীর কারণে সন্তান তাঁর কাছে অনেক দূরের ব্যাপার মনে হতো। তাই সরাসরি সন্তানের নাম নেননি। কুরতুবী কাতাদার বর্ণনা আনেন, তখন যাকারিয়া (আঃ)-এর বয়স সত্তর পেরিয়েছে। মুকাতিলের হিসেবে পঁচানব্বই। তিনি আরও জানান, একদলের মতে তিনি এটাও চেয়েছিলেন যে সন্তান বেঁচে থেকে তাঁর ওয়ারিস হবে। ভয় ছিল, দোয়া কবুল হয়ে সন্তান এল, কিন্তু অল্প বয়সেই চলে গেল। ইবন আতিয়্যার উক্তির পরের লাইনগুলো কথাটা উল্টো দিক থেকে দেখে। তিনি ওয়ালী চেয়েছিলেন, সন্তানের কথা নির্দিষ্ট করেননি, আর আল্লাহ তাঁর আশা পূরণ করলেন সবচেয়ে পূর্ণ রূপে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Objections Answered",
+          "bn": "দুটি আপত্তি, দুটি জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises two objections. First: how could Zakariyya (AS) ask, unbidden, for something that breaks the usual course of things? Such asking, he answers, was allowed in the time of the prophets, and Zakariyya had already seen that course broken in the provision he found with Maryam (3:37 and 3:38). He also reports the scholars' view that this prayer was to make his religion manifest, revive his prophethood and multiply his reward, not for this world.",
+            "bn": "কুরতুবী দুটি আপত্তি তুলে জবাব দেন। প্রথম আপত্তি: অনুমতি ছাড়া যাকারিয়া (আঃ) কীভাবে এমন জিনিস চাইলেন, যা স্বাভাবিক নিয়ম ভেঙে দেয়? তাঁর জবাব, নবীদের যুগে এমন চাওয়া বৈধ ছিল। তা ছাড়া মারইয়ামের কাছে পাওয়া রিযিকে যাকারিয়া (আঃ) সেই নিয়ম ভাঙতে আগেই দেখেছিলেন (৩:৩৭ ও ৩:৩৮)। কুরতুবী আলেমদের মতও জানান: এই দোয়া দুনিয়ার জন্য ছিল না। তা ছিল তাঁর দ্বীনকে প্রকাশ করা, তাঁর নবুওয়াতকে জীবিত রাখা আর সওয়াব বহুগুণ করার জন্য।"
+          },
+          {
+            "en": "Second: Allah calls wealth and children a trial and warns of enemies among spouses and children (64:14 and 64:15), so why pray for a child? Praying for a child, al-Qurtubi answers, is known from the Book and the Sunna, and Zakariyya guarded his prayer by asking for good offspring (3:38) and, in 19:6, for a child pleasing to his Lord. Such a child benefits his parents in both worlds and passes from enmity and trial into joy and blessing. Al-Qurtubi also recalls, naming no collection, a prayer of the Prophet ﷺ for Anas; it was not checked here and nothing rests on it.",
+            "bn": "দ্বিতীয় আপত্তি: আল্লাহ সম্পদ ও সন্তানকে ফিতনা বলেছেন, স্ত্রী-সন্তানের মধ্যে শত্রু থাকার ব্যাপারে সতর্ক করেছেন (৬৪:১৪ ও ৬৪:১৫)। তাহলে সন্তানের জন্য দোয়া কেন? কুরতুবীর জবাব, সন্তানের জন্য দোয়া কুরআন ও সুন্নাহ থেকেই জানা। আর যাকারিয়া (আঃ) দোয়াটিকে সুরক্ষিত রেখেছেন। চেয়েছেন উত্তম বংশধর (৩:৩৮), আর ১৯:৬ আয়াতে চেয়েছেন রবের সন্তুষ্টির পাত্র এক সন্তান। এমন সন্তান দুনিয়া ও আখিরাতে মা-বাবার উপকারে আসে, শত্রুতা ও ফিতনার সীমা পেরিয়ে আনন্দ ও নিয়ামতের সীমায় পৌঁছায়। কুরতুবী কোনো হাদীসগ্রন্থের নাম ছাড়া আনাস (রাঃ)-এর জন্য নবী ﷺ-এর একটি দোয়ার কথাও বলেন। সেটি এখানে যাচাই করা হয়নি, তার উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Will Carry It After You",
+          "bn": "আপনার পরে কে বয়ে নেবে"
+        },
+        "p": [
+          {
+            "en": "Whichever side one takes on the inheritance, the verse has one shape. Zakariyya (AS) named his fear, named the obstacle, and then asked, joining both to the request with a single so. He did not pretend his wife could bear, and he did not let that fact silence him. Al-Qurtubi draws the practical line: let the servant plead with his Master for his child's guidance and safety in this world and the next, following the prophets and the virtuous.",
+            "bn": "উত্তরাধিকার প্রশ্নে যে মতই নেওয়া হোক, আয়াতের গড়ন একটাই। যাকারিয়া (আঃ) ভয়ের কথা বলেছেন, বাধার কথা বলেছেন, তারপর চেয়েছেন। একটি মাত্র 'কাজেই' দিয়ে দুটোকে আরজির সঙ্গে জুড়ে দিয়েছেন। স্ত্রী সন্তান ধারণ করতে পারেন, এমন ভান তিনি করেননি। আবার এই বাস্তবতা তাঁর মুখও বন্ধ করে দেয়নি। কুরতুবী এখান থেকে কাজের কথাটা বের করেন: নবী ও নেককারদের অনুসরণে বান্দা যেন তার মাওলার কাছে সন্তানের হেদায়েত আর দুনিয়া-আখিরাতের মুক্তির জন্য কাকুতি-মিনতি করে।"
+          },
+          {
+            "en": "One caution. The kin he feared were his own people in his own time, and the commentators differ over what he feared from them. The verse describes that, and licenses nothing against anyone's relatives today. What it leaves is a question for anyone holding a trust, whether knowledge, a household or a small work of good: who will carry it after me, and have I asked Allah for that person and begun to prepare them?",
+            "bn": "একটি সতর্কতা। তিনি যে আত্মীয়দের নিয়ে ভয় পেয়েছিলেন, তারা ছিল তাঁর নিজের লোক, তাঁর নিজের যুগের। তাদের কাছ থেকে ঠিক কিসের ভয়, তা নিয়েও তাফসীরকারদের মতভেদ আছে। আয়াতটি শুধু সেটুকুই বর্ণনা করে। আজকের কারও আত্মীয়স্বজনের বিরুদ্ধে কোনো কিছুর অনুমতি তা দেয় না। আয়াতটি যা রেখে যায়, তা এক প্রশ্ন। ইলম হোক, সংসার হোক, বা ছোট্ট কোনো নেক কাজ, যার হাতেই কোনো আমানত আছে, তাকে নিজেকে জিজ্ঞেস করতে হবে: আমার পরে এটা কে বয়ে নেবে? সেই মানুষটির জন্য কি আল্লাহর কাছে চেয়েছি, তাকে তৈরি করা কি শুরু করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "19:8": {
     "sections": [
       {

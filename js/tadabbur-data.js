@@ -47813,6 +47813,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep a time and place set apart for your Lord alone. What He sends comes with His care, and when fear strikes, let it drive you to Him.",
     "lessonBn": "কেবল রবের জন্য একটা সময় আর একটা জায়গা আলাদা করে রাখুন। তিনি যা পাঠান, যত্নের সঙ্গেই পাঠান। আর ভয় যখন আসে, সেই ভয় যেন আপনাকে তাঁরই দিকে ঠেলে দেয়।"
+  },
+  "19:5": {
+    "reflectionEn": "An old man has just thanked his Lord for every prayer ever answered. Now he names what keeps him awake. He fears the kin who will come after him, his wife has never borne a child, and so he asks: give me, from Yourself, someone to stand after me. The commentators differ over what exactly he feared would be lost, his property or the religion he had carried. Every reading still has him taking the fear straight to Allah, before it could harden into despair or blame. He hides none of the hard facts. He lays them out, and then he asks anyway. What am I afraid will be lost when I am gone, and have I ever said it to my Lord in plain words?",
+    "reflectionBn": "বৃদ্ধ মানুষটি এইমাত্র রবের শুকরিয়া জানিয়েছেন, জীবনে যত দোয়া করেছেন সবই তিনি কবুল করেছেন। এবার মুখে আনলেন সেই কথা, যা তাঁর ঘুম কেড়ে নেয়। তাঁর পরে যে আত্মীয়রা আসবে, তাদের নিয়ে তাঁর ভয়। স্ত্রী কোনোদিন সন্তান ধারণ করেননি। তাই তিনি চাইলেন: তোমার কাছ থেকে আমাকে এমন একজন দাও, যে আমার পরে দাঁড়াবে। ঠিক কী হারানোর ভয় ছিল, সম্পদ নাকি তাঁর বয়ে আনা দ্বীন, তাফসীরকারেরা এ নিয়ে একমত নন। তবে প্রতিটি ব্যাখ্যাতেই তিনি ভয়টা সোজা আল্লাহর কাছে নিয়ে গেছেন। ভয় জমে হতাশা বা অভিযোগ হয়ে ওঠার সুযোগ পায়নি। কঠিন বাস্তবতার কিছুই তিনি লুকাননি। সব খুলে বলেছেন, তারপরও চেয়েছেন। আমি চলে গেলে কী হারিয়ে যাবে বলে আমার ভয়? সে কথা কি কখনো সোজা ভাষায় রবকে বলেছি?",
+    "pointsEn": [
+      "What good do I hope will continue after me, and have I asked Allah for it as directly as Zakariyya did?",
+      "When something in my life looks final, like a house without children, do I stop asking, or do I name it and ask anyway?",
+      "Is my worry about what comes after me really about people and the good, or mostly about what I own?",
+      "Who in my family or community am I preparing to carry the good I was given, and what am I actually teaching them?",
+      "When I pray for children or students, do I ask only that they exist, or that they be pleasing to Allah?"
+    ],
+    "pointsBn": [
+      "আমার পরেও কোন কল্যাণ টিকে থাকুক বলে আমি চাই? যাকারিয়া (আঃ)-এর মতো সরাসরি কি তা আল্লাহর কাছে চেয়েছি?",
+      "জীবনের কোনো কিছু যখন চূড়ান্ত মনে হয়, যেমন সন্তানহীন এক ঘর, আমি কি চাওয়া থামিয়ে দিই? নাকি বিষয়টা খুলে বলে তবুও চাই?",
+      "আমার পরে কী হবে, এই দুশ্চিন্তা কি সত্যিই মানুষ আর কল্যাণ নিয়ে? নাকি বেশিটাই আমার সম্পত্তি নিয়ে?",
+      "পরিবারে বা সমাজে কাকে আমি তৈরি করছি, যে আমার পাওয়া কল্যাণ বয়ে নিয়ে যাবে? আসলে তাকে কী শেখাচ্ছি?",
+      "সন্তান বা ছাত্রদের জন্য দোয়া করার সময় আমি কি শুধু তাদের থাকাটাই চাই, নাকি চাই তারা আল্লাহর পছন্দের মানুষ হোক?"
+    ],
+    "lessonEn": "Take your fears about what comes after you to Allah, name your limits plainly, and ask Him for people who will carry the good forward.",
+    "lessonBn": "আপনার পরে কী হবে, সেই ভয় আল্লাহর কাছে নিয়ে যান। নিজের সীমাবদ্ধতা খোলাখুলি বলুন, আর তাঁর কাছে এমন মানুষ চান যারা কল্যাণকে সামনে বয়ে নেবে।"
   }
 };
 
