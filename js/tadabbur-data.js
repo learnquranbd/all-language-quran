@@ -48433,6 +48433,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guidance came down with us and the enemy came down beside us: believe what Allah reports and obey what He commands, and you will neither stray nor be wretched.",
     "lessonBn": "হিদায়াত আমাদের সঙ্গে নেমেছে, শত্রুও নেমেছে পাশে। আল্লাহ যা জানান তা বিশ্বাস করুন, যা আদেশ করেন তা পালন করুন, তাহলে পথও হারাবেন না, দুর্ভাগাও হবেন না।"
+  },
+  "21:24": {
+    "reflectionEn": "Within a few verses the same question comes back: or have they taken gods? The first time it asked whether those gods could raise the dead. Now it asks for something plainer: bring your proof. Beside the demand it lays the record open, the message of those with me and the message of those before me. Nothing is hidden; the evidence is on the table. Yet the verse says most of them do not know the truth, and gives the reason in a single clause: they are turning away. Not knowing, here, is not a lack of light. It is a face turned the other way. So I ask what I hold on to without proof, and which page I keep not reading because I half know what it says.",
+    "reflectionBn": "কয়েক আয়াতের ব্যবধানে একই প্রশ্ন আবার ফিরে আসে: তারা কি অনেক ইলাহ বানিয়ে নিয়েছে? প্রথমবার জানতে চাওয়া হয়েছিল, সে সব দেবতা কি মৃতকে জীবিত করতে পারে। এবার দাবিটা আরও সোজা: তোমাদের প্রমাণ আনো। দাবির পাশেই খোলা আছে দলিল, আমার সঙ্গে যারা আছে তাদের বাণী আর আমার আগে যারা ছিল তাদের বাণী। কিছুই লুকানো নেই, সব সামনে রাখা। তবু আয়াত বলে, তাদের বেশিরভাগ সত্য জানে না। কারণটাও এক কথায় বলে দেয়: তারা মুখ ফিরিয়ে আছে। এখানে না জানা মানে আলোর অভাব নয়। মুখটাই অন্য দিকে ঘোরানো। তাই নিজেকে জিজ্ঞেস করি, কোন জিনিস আমি প্রমাণ ছাড়াই আঁকড়ে আছি? আর কোন পাতাটা পড়া এড়িয়ে যাচ্ছি, কারণ মনে মনে জানি সেখানে কী লেখা?",
+    "pointsEn": [
+      "What do I rely on, fear or obey as if it had a say beside Allah, and could I produce any proof for it if I were asked?",
+      "When one of my beliefs is questioned, do I reach for evidence, or for what my family and my people have always done?",
+      "Is there a part of the Qur'an I avoid reading because I half know it would ask something of me?",
+      "Is what I do not know about my religion really out of my reach, or is it a habit of looking away?",
+      "If someone asked me, calmly and in good faith, for the proof behind my faith, what would I say?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসের উপর আমি এমনভাবে ভরসা করি, ভয় পাই বা কথা মানি, যেন আল্লাহর পাশে তারও কিছু বলার আছে? কেউ জানতে চাইলে তার পক্ষে কোনো প্রমাণ কি দেখাতে পারব?",
+      "আমার কোনো বিশ্বাস নিয়ে প্রশ্ন উঠলে আমি কি দলিল খুঁজি, নাকি বাপ-দাদা আর আশপাশের লোকেরা যা করে এসেছে তা আঁকড়ে ধরি?",
+      "কুরআনের এমন কোনো অংশ কি আছে, যা পড়া এড়িয়ে চলি, কারণ আঁচ করি সেটা আমার কাছে কিছু দাবি করবে?",
+      "দ্বীনের যে কথাগুলো আমি জানি না, সেগুলো কি সত্যিই আমার নাগালের বাইরে, নাকি চোখ সরিয়ে রাখাটা আমার অভ্যাস হয়ে গেছে?",
+      "কেউ যদি শান্তভাবে, সরল মনে আমার ঈমানের পেছনের প্রমাণ জানতে চায়, আমি কী বলব?"
+    ],
+    "lessonEn": "Hold nothing beside Allah that you could not defend with proof, and do not mistake turning away from the truth for never having been shown it.",
+    "lessonBn": "আল্লাহর পাশে এমন কিছু দাঁড় করাবেন না, যার পক্ষে প্রমাণ দেখাতে পারবেন না। আর সত্য থেকে মুখ ফিরিয়ে রাখাকে সত্য না দেখার অজুহাত বানাবেন না।"
   }
 };
 

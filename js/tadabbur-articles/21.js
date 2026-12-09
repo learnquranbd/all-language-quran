@@ -1331,6 +1331,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question Comes Back",
+          "bn": "প্রশ্নটা আবার ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Am ittakhadhu min dunihi alihatan: or have they taken gods besides Him? The verse opens with words heard only three verses earlier. In 21:21 the question was whether the gods they had taken from the earth could raise the dead. Then came the argument that gods besides Allah would have ruined the heavens and the earth (21:22), and the reminder that He is not questioned about what He does while they will be (21:23). After that pause on His sovereignty the same opening returns, and this time it ends in a command to the Prophet ﷺ: say, bring your proof.",
+            "bn": "আমিত্তাখাযূ মিন দূনিহী আলিহাতান: নাকি তারা তাঁকে বাদ দিয়ে অনেক ইলাহ গ্রহণ করেছে? আয়াতের শুরুর কথাগুলো মাত্র তিনটি আয়াত আগেও শোনা গেছে। ২১:২১ আয়াতে প্রশ্ন ছিল, পৃথিবী থেকে নেওয়া যে দেবতাদের তারা গ্রহণ করেছে, তারা কি মৃতকে জীবিত করতে পারে। তারপর এসেছে যুক্তি: আল্লাহ ছাড়া আরও ইলাহ থাকলে আসমান ও যমীন দুটোই ধ্বংস হয়ে যেত (২১:২২)। এরপর মনে করিয়ে দেওয়া হয়েছে, তিনি যা করেন তা নিয়ে তাঁকে জিজ্ঞেস করা হবে না, অথচ তাদের জিজ্ঞেস করা হবে (২১:২৩)। তাঁর সার্বভৌমত্বের কথায় এই বিরতির পর আবার সেই একই সূচনা। এবার তা শেষ হয় নবী ﷺ-এর প্রতি একটি আদেশে: বলুন, তোমাদের প্রমাণ আনো।"
+          },
+          {
+            "en": "As-Sa'di reads the return as a turn back to exposing how ugly the idolaters' state is, and has the Prophet ﷺ answer them in rebuke and reproach. Al-Baghawi calls it a question of denial and rebuke. Al-Qurtubi says the wonder at their taking gods is repeated to press the rebuke harder. The commentators gloss the small particle am differently. Ibn Kathir opens his paraphrase with bal: rather, they have taken gods. Al-Qurtubi takes am in the sense of hal, a plain interrogative, and al-Muyassar's paraphrase also begins with hal. Read either way, the question asks for no information; it exposes.",
+            "bn": "সা'দী বলেন, আয়াতটি আবার মুশরিকদের অবস্থা কতটা কদর্য, সেই কথায় ফিরে এসেছে। নবী ﷺ-কে বলা হচ্ছে তিরস্কার ও ভর্ৎসনার সুরে তাদের জবাব দিতে। বাগাভী একে বলেন অস্বীকার আর তিরস্কারের প্রশ্ন। কুরতুবী বলেন, ইলাহ গ্রহণ নিয়ে বিস্ময় এখানে দ্বিতীয়বার আনা হয়েছে তিরস্কারকে আরও কড়া করতে। ছোট্ট অব্যয় 'আম'-এর ব্যাখ্যায় তাঁরা ভিন্ন পথে যান। ইবন কাসীর ব্যাখ্যা শুরু করেন 'বাল' দিয়ে, অর্থাৎ বরং তারা ইলাহ বানিয়ে নিয়েছে। কুরতুবী 'আম'-কে নেন 'হাল' অর্থে, সাধারণ প্রশ্নবোধক হিসেবে। মুয়াসসারের ব্যাখ্যাও শুরু হয় 'হাল' দিয়ে। যেভাবেই পড়া হোক, প্রশ্নটা কিছু জানতে চায় না, মুখোশ খুলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Reason to Scripture",
+          "bn": "যুক্তি থেকে কিতাবের দিকে"
+        },
+        "p": [
+          {
+            "en": "Why ask the same question twice? Al-Qurtubi's first answer is that the gods are being held to the description already given, of raising up and giving life, and that the idolaters should now bring proof of it. Then he records a second explanation, introduced with 'it is said'. The first challenge, it runs, argued from what reason can test: they raise the dead? Far from it. The second argues from what has been handed down. Bring your proof from that side, then: in which book was this revealed? In the Qur'an, or in the books sent down to the other prophets?",
+            "bn": "একই প্রশ্ন দুবার কেন? কুরতুবীর প্রথম জবাব: আগে দেবতাদের যে গুণের কথা এসেছে, অর্থাৎ ওঠানো আর জীবন দেওয়া, সেই গুণেই তাদের ধরা হচ্ছে, আর মুশরিকদের বলা হচ্ছে এর প্রমাণ আনতে। তারপর তিনি 'বলা হয়' বলে দ্বিতীয় একটি ব্যাখ্যা আনেন। প্রথম চ্যালেঞ্জ ছিল বুদ্ধি দিয়ে যাচাই করার মতো বিষয়ে: ওরা মৃতকে জীবিত করে? অসম্ভব! দ্বিতীয়টি বর্ণিত দলিলের দিক থেকে। তাহলে সেই দিক থেকে প্রমাণ আনো: এ কথা কোন কিতাবে নাযিল হয়েছে? কুরআনে, নাকি অন্য নবীদের উপর নাযিল হওয়া কিতাবগুলোতে?"
+          },
+          {
+            "en": "On this reading the two verses make a pair. Reason was asked to look at the idols and find a power to give life; scripture is now asked to show one line that orders the worship of anyone else. Al-Qurtubi spells out the invitation: look and see whether any of these books says that Allah commanded gods to be taken besides Him. The revealed laws, he adds, did not differ on what concerns His oneness; they differed only in commands and prohibitions. That one message runs through every book is the subject of the next verse, 21:25, and is taken up there.",
+            "bn": "এই ব্যাখ্যায় দুটি আয়াত মিলে একটি জোড়া। বুদ্ধিকে বলা হয়েছিল মূর্তিগুলোর দিকে তাকিয়ে জীবন দেওয়ার কোনো ক্ষমতা খুঁজে বের করতে। এবার কিতাবকে বলা হচ্ছে এমন একটি লাইন দেখাতে, যেখানে আল্লাহ ছাড়া অন্য কারও ইবাদতের আদেশ আছে। কুরতুবী আমন্ত্রণটা খুলে বলেন: দেখো তো, এই কিতাবগুলোর কোনোটিতে কি আছে যে আল্লাহ তাঁকে ছাড়া অন্য ইলাহ গ্রহণের আদেশ দিয়েছেন? তিনি যোগ করেন, তাওহীদের প্রশ্নে শরীয়তগুলো কখনো আলাদা হয়নি। আলাদা হয়েছে শুধু আদেশ-নিষেধে। প্রতিটি কিতাবে একই বাণী, এ বিষয়টি পরের আয়াত ২১:২৫-এর আলোচ্য, সেখানেই তা এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof With No Rival",
+          "bn": "যে প্রমাণের কোনো প্রতিপক্ষ নেই"
+        },
+        "p": [
+          {
+            "en": "Hatu burhanakum: bring your proof. At-Tabari glosses burhan as hujjah, an argument, and expands the command: bring, if you claim to be in the right in what you say, an argument and evidence for your truthfulness. He cites Qatadah through his own chain: bring your clear evidence for what you say. Ibn Kathir's gloss is the same in fewer words, your evidence for what you claim. None of them reads the demand as a call for eloquence or numbers. What is asked for is something that would show the claim to be true.",
+            "bn": "হাতূ বুরহানাকুম: তোমাদের প্রমাণ আনো। তাবারী বুরহানের অর্থ করেন হুজ্জাত, অর্থাৎ দলিল। আদেশটা তিনি খুলে বলেন এভাবে: তোমরা যদি দাবি করো যে নিজেদের কথায় তোমরা সঠিক, তাহলে তোমাদের সত্যতার পক্ষে দলিল-প্রমাণ হাজির করো। নিজের সনদে তিনি কাতাদার কথা আনেন: তোমরা যা বলছ, তার পক্ষে স্পষ্ট সাক্ষ্য আনো। ইবন কাসীর একই কথা বলেন আরও অল্পে: তোমরা যা দাবি করছ, তার দলিল। তাঁদের কেউই দাবিটিকে বাগ্মিতা বা দলের ভারী সংখ্যা দেখানোর আহ্বান হিসেবে পড়েন না। চাওয়া হচ্ছে এমন কিছু, যা দাবিটাকে সত্য বলে দেখাবে।"
+          },
+          {
+            "en": "What would the proof have to show? At-Tabari's paraphrase of the question names it: have they taken, besides Allah, gods that benefit and harm, that create, give life and cause death? Al-Muyassar asks the same, and then completes the Prophet's answer: bring whatever proof you have for what you have taken as gods, for there is nothing in the Qur'an I brought, nor in the earlier books, that supports your view. A claim of godhood, on this reading, is a claim about power, and a claim about power can be tested.",
+            "bn": "প্রমাণে কী দেখাতে হতো? তাবারী প্রশ্নটা নিজের ভাষায় বলতে গিয়েই তা জানিয়ে দেন: তারা কি আল্লাহকে বাদ দিয়ে এমন ইলাহ নিয়েছে, যারা উপকার ও ক্ষতি করে, সৃষ্টি করে, জীবন দেয় আর মৃত্যু ঘটায়? মুয়াসসারও একই প্রশ্ন করে, তারপর নবী ﷺ-এর জবাবটা পুরো করে দেয়: যাদের ইলাহ বানিয়েছ, তাদের পক্ষে তোমাদের কাছে যে প্রমাণ আছে তা আনো। কারণ আমি যে কুরআন এনেছি তাতে, কিংবা আগের কিতাবগুলোতে, তোমাদের মতের পক্ষে কোনো দলিল নেই। এই ব্যাখ্যায় ইলাহ হওয়ার দাবি মানে ক্ষমতার দাবি। আর ক্ষমতার দাবি যাচাই করা যায়।"
+          },
+          {
+            "en": "As-Sa'di says plainly that they will never find a way to such proof, because decisive proofs have already established that their claim is void. Then he makes a point about proof itself. A decisive proof, by its nature, has nothing that can stand against it; otherwise it would not be decisive. Whatever objections are raised against it are only doubts, which avail nothing against the truth. So, he concludes, once it was known that the proof had been established against them, it was known that they had none. The challenge can be made in the open because no answer to it exists.",
+            "bn": "সা'দী সোজাসুজি বলেন, এমন প্রমাণের পথ তারা কখনো পাবে না, কারণ অকাট্য দলিল আগেই তাদের দাবিকে বাতিল প্রমাণ করেছে। তারপর তিনি প্রমাণ নিয়েই একটা কথা বলেন। অকাট্য দলিলের স্বভাবই এমন যে তার মোকাবিলায় দাঁড়ানোর মতো কিছু থাকে না, থাকলে তা আর অকাট্য হতো না। তার বিরুদ্ধে যত আপত্তিই তোলা হোক, সেগুলো কেবল সংশয়, সত্যের সামনে যার কোনো দাম নেই। তাই তাঁর উপসংহার: যখন জানা গেল তাদের বিরুদ্ধে প্রমাণ দাঁড়িয়ে গেছে, তখনই জানা গেল তাদের পক্ষে কোনো প্রমাণ নেই। চ্যালেঞ্জটা খোলাখুলি দেওয়া যায়, কারণ এর কোনো জবাব নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Book on the Table",
+          "bn": "সব কিতাব সামনে খোলা"
+        },
+        "p": [
+          {
+            "en": "Hadha dhikru man ma'iya wa-dhikru man qabli: this is the message of those with me and the message of those before me. One family of readings takes dhikr as revealed scripture. Ibn Kathir: those with me means the Qur'an, and those before me means the earlier books, contrary to what you claim; every book sent down to every prophet declares that there is no god but Allah. Al-Baghawi relays the same from Ibn 'Abbas (RA) in the narration of 'Ata': the message of those with me is the Qur'an, and of those before me, the Torah and the Injil.",
+            "bn": "হাযা যিকরু মাম মা'ইয়া ওয়া যিকরু মান কাবলী: এটাই আমার সঙ্গে যারা আছে তাদের বাণী, আর আমার আগে যারা ছিল তাদের বাণী। এক দল ব্যাখ্যা যিকর বলতে নাযিল হওয়া কিতাব বোঝে। ইবন কাসীর বলেন, আমার সঙ্গে যারা আছে মানে কুরআন, আর আমার আগে যারা ছিল মানে আগের কিতাবগুলো, তোমাদের দাবির উল্টো। প্রত্যেক নবীর উপর নাযিল হওয়া প্রতিটি কিতাব ঘোষণা করে, আল্লাহ ছাড়া কোনো ইলাহ নেই। বাগাভী আতার বর্ণনায় ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন: আমার সঙ্গে যারা আছে তাদের যিকর হলো কুরআন, আর আগে যারা ছিল তাদের যিকর তাওরাত ও ইঞ্জীল।"
+          },
+          {
+            "en": "Al-Baghawi gives that report's sense as an instruction: go back to the Qur'an, the Torah, the Injil and the other books, and see whether you find in them that Allah took a son, a phrase that looks ahead to the claim answered in 21:26. Al-Qurtubi names the Torah, the Injil and whatever else Allah sent down. As-Sa'di: the books and the laws agree on the truth of what I told you, that shirk is void; this Book holds proofs of reason and report, and the earlier books are all proofs of what I said. Ma'arif al-Qur'an, whose translation follows this reading, adds the Zabur.",
+            "bn": "বাগাভী ওই বর্ণনার অর্থ দেন একটি নির্দেশের আকারে: কুরআন, তাওরাত, ইঞ্জীল আর বাকি কিতাবগুলো খুলে দেখো, কোথাও কি পাও যে আল্লাহ সন্তান গ্রহণ করেছেন? এই কথাটি সামনের ২১:২৬ আয়াতের দাবির দিকে ইঙ্গিত করে, যার জবাব সেখানে আসছে। কুরতুবী নাম নেন তাওরাত, ইঞ্জীল আর আল্লাহর নাযিল করা অন্য সব কিতাবের। সা'দী বলেন, শিরক বাতিল, তোমাদের যে কথা আমি বলেছি তার সত্যতায় সব কিতাব আর শরীয়ত একমত। এই কিতাবে আছে বুদ্ধির দলিল আর বর্ণনার দলিল, আর আগের কিতাবগুলোও আমার কথারই প্রমাণ। মাআরিফুল কুরআনের অনুবাদ এই ব্যাখ্যা ধরেই করা, সেখানে যাবূরের নামও যোগ হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News of Now and Before",
+          "bn": "এখনকার আর আগেকার খবর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads dhikr another way, and says the people of interpretation said much the same. This, the Qur'an I have brought you from Allah, is the news of those with me: the reward from Allah they have for their faith and obedience, and the punishment that awaits disobedience and disbelief. And it is the news of those before me, the nations that went before, and what Allah did with them in this world and will do with them in the Hereafter. On this reading the verse points not to a shelf of books but to what the Qur'an itself reports.",
+            "bn": "তাবারী যিকরকে পড়েন অন্যভাবে, আর বলেন, তাফসীরকারেরাও প্রায় এ কথাই বলেছেন। আল্লাহর কাছ থেকে আমি যে কুরআন নিয়ে এসেছি, তাতে আছে আমার সঙ্গে যারা আছে তাদের খবর। ঈমান আর আনুগত্যের জন্য আল্লাহর কাছে তাদের কী পুরস্কার, আর নাফরমানি ও কুফরের জন্য কী শাস্তি অপেক্ষা করছে। আর তাতে আছে আমার আগে যারা ছিল তাদের খবর, বিগত জাতিগুলোর কথা। দুনিয়ায় আল্লাহ তাদের সঙ্গে কী করেছেন, আর আখিরাতে কী করবেন। এই ব্যাখ্যায় আয়াতটি কিতাবের তাকের দিকে ইশারা করে না। ইশারা করে কুরআন নিজে যা জানায় তার দিকে।"
+          },
+          {
+            "en": "He supports it with two early voices. Qatadah: this Qur'an holds the mention of the lawful and the unlawful, and the mention of those before me is the deeds of past nations and what Allah did with them, to where they ended. Ibn Jurayj: the story of those with me, and the story of those before me. Al-Qurtubi's wording of Qatadah's view names the past nations as those saved by faith and those destroyed by shirk. Al-Baghawi gives this reading as his first gloss, widening those with me to everyone who follows the Prophet ﷺ in his religion until the Day of Resurrection.",
+            "bn": "এর সমর্থনে তিনি আগের যুগের দুজনের কথা আনেন। কাতাদা বলেন, এই কুরআনে আছে হালাল-হারামের কথা, আর আগে যারা ছিল তাদের যিকর মানে বিগত জাতিগুলোর আমল, আর আল্লাহ তাদের সঙ্গে কী করেছেন, শেষে তারা কোথায় গিয়ে পৌঁছেছে। ইবন জুরাইজ বলেন: আমার সঙ্গে যারা আছে তাদের কাহিনি, আর আমার আগে যারা ছিল তাদের কাহিনি। কুরতুবী কাতাদার মতটি যে ভাষায় আনেন, তাতে বিগত জাতি মানে যারা ঈমানের কারণে বেঁচে গেছে আর যারা শিরকের কারণে ধ্বংস হয়েছে। বাগাভীর প্রথম ব্যাখ্যাও এটাই। তিনি 'আমার সঙ্গে যারা আছে' কথাটিকে প্রসারিত করেন কিয়ামত পর্যন্ত নবী ﷺ-এর দ্বীনের প্রত্যেক অনুসারী পর্যন্ত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an cites al-Bahr al-Muhit for a related sense, dhikr as description: the Qur'an describes the Shari'ah's rules for the Prophet's own generation, and keeps alive the stories of peoples long gone. Al-Qurtubi adds a further reading, again under 'it is said': the words are a threat, as if to say, do what you will, for soon the covering will be lifted. Scripture, news or warning: the commentators keep all three, and none is ruled out here. Whichever is meant, the verse sets something before its hearers in the same breath as it asks them for proof.",
+            "bn": "মাআরিফুল কুরআন আল-বাহরুল মুহীতের বরাতে কাছাকাছি আরেকটি অর্থ আনে: যিকর মানে বিবরণ। কুরআন নবী ﷺ-এর সমকালীন মানুষের জন্য শরীয়তের বিধান বর্ণনা করে, আর বহু আগে চলে যাওয়া জাতিগুলোর কাহিনি জীবিত রাখে। কুরতুবী আবারও 'বলা হয়' বলে আরেকটি ব্যাখ্যা আনেন: কথাগুলো আসলে হুমকি ও সতর্কবাণী। যেন বলা হচ্ছে, যা খুশি করো, শিগগিরই পর্দা সরে যাবে। কিতাব, খবর, নাকি সতর্কবাণী? তাফসীরকারেরা তিনটিই রেখেছেন, এখানে কোনোটিকে বাদ দেওয়া হচ্ছে না। যেটাই উদ্দেশ্য হোক, প্রমাণ চাওয়ার একই নিঃশ্বাসে আয়াত শ্রোতাদের সামনে কিছু একটা রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tanwin and a Moved Pause",
+          "bn": "তানউইন আর সরে যাওয়া থামা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records two recitations outside the common reading. Abu Hatim reported that Yahya ibn Ya'mar and Talhah ibn Musarrif recited dhikrun min ma'iya, with tanwin on dhikr and a kasrah on the mim, so that min becomes the preposition from rather than the pronoun who; Abu Hatim claimed it had no sound basis. Az-Zajjaj explained it: this is a reminder from what was sent down to me and is with me, and a reminder from before me. Another explanation al-Qurtubi records: I have brought what the prophets before me brought.",
+            "bn": "কুরতুবী প্রচলিত পাঠের বাইরে আরও দুটি কিরাআত উল্লেখ করেন। আবু হাতিম বর্ণনা করেন, ইয়াহইয়া ইবন ইয়া'মার আর তালহা ইবন মুসাররিফ পড়েছেন 'যিকরুম মিম মা'ইয়া', যিকরে তানউইন দিয়ে আর মীমে যের দিয়ে। এতে 'মান' (যারা) হয়ে যায় 'মিন' (থেকে)। আবু হাতিমের দাবি, এ পাঠের কোনো সঠিক ভিত্তি নেই। যাজ্জাজ এর ব্যাখ্যা দেন: এটি আমার উপর যা নাযিল হয়েছে ও আমার কাছে যা আছে তা থেকে উপদেশ, আর আমার আগে থেকে আসা উপদেশ। কুরতুবী আরেকটি ব্যাখ্যাও আনেন: আমার আগের নবীরা যা নিয়ে এসেছিলেন, আমিও তা-ই নিয়ে এসেছি।"
+          },
+          {
+            "en": "The second variant touches al-haqq. Ibn Muhaysin and al-Hasan recited al-haqqu, in the nominative, with the sense it is the truth, or this is the truth. Al-Qurtubi notes what follows for the recitation: on that reading the reciter pauses after la ya'lamun, they do not know, and a new sentence begins; on the common reading, with al-haqqa as the object of the verb, no pause is made there. The translation above follows the common reading: most of them do not know the truth, and so they turn away.",
+            "bn": "দ্বিতীয় ভিন্ন পাঠটি 'আল-হাক্ক' শব্দে। ইবন মুহাইসিন আর হাসান পড়েছেন 'আল-হাক্কু', পেশ দিয়ে। অর্থ দাঁড়ায়: এটাই সত্য। কুরতুবী তিলাওয়াতের উপর এর প্রভাবও জানান। এই পাঠে 'লা ইয়া'লামূন', অর্থাৎ তারা জানে না, এখানে থামতে হয়, তারপর নতুন বাক্য শুরু হয়। প্রচলিত পাঠে 'আল-হাক্কা' ক্রিয়ার কর্ম, তাই সেখানে থামা হয় না। উপরের অনুবাদ প্রচলিত পাঠ ধরেই করা: তাদের বেশিরভাগ সত্য জানে না, তাই তারা মুখ ফিরিয়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Knowing, Then Turning",
+          "bn": "না জানা, তারপর মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Bal aktharuhum la ya'lamuna l-haqqa fa-hum mu'ridun: but most of them do not know the truth, so they are turning away. At-Tabari: most of these idolaters do not know what is right in what they say, nor in what they do and leave undone, so they turn from the truth out of ignorance of it and little understanding. Al-Muyassar: they associated partners only out of ignorance and blind following. Qatadah, in at-Tabari, names what they turn from: the Book of Allah. Al-Qurtubi: from the truth, which is the Qur'an, so they do not ponder the argument for His oneness.",
+            "bn": "বাল আকসারুহুম লা ইয়া'লামূনাল হাক্কা ফাহুম মু'রিদূন: বরং তাদের বেশিরভাগ সত্য জানে না, তাই তারা মুখ ফিরিয়ে আছে। তাবারী বলেন, এই মুশরিকদের বেশিরভাগ জানে না কোনটা ঠিক, না তাদের কথায়, না তাদের করা আর ছেড়ে দেওয়া কাজে। তাই অজ্ঞতা আর বোঝার ঘাটতি থেকে তারা সত্য থেকে মুখ ফেরায়। মুয়াসসার বলে, তারা শিরক করেছে কেবল অজ্ঞতা আর অন্ধ অনুকরণ থেকে। তাবারীর বর্ণনায় কাতাদা বলে দেন কী থেকে তারা মুখ ফেরায়: আল্লাহর কিতাব থেকে। কুরতুবীও বলেন, সত্য থেকে, আর সেই সত্য হলো কুরআন। তাই তাওহীদের দলিল নিয়ে তারা ভাবে না।"
+          },
+          {
+            "en": "As-Sa'di runs the cause the other way. They kept to what they held, he says, in imitation of their forefathers, disputing without knowledge or guidance. But their not knowing the truth is not because it is hidden or obscure. It is because they turn away from it; had they turned toward it even slightly, truth would have stood out from falsehood, clear and unmistakable. That, he says, is why the verse ends: so they are turning away. At-Tabari has ignorance produce the turning; as-Sa'di has the turning keep the ignorance in place. Both are in the commentary, and both are named here.",
+            "bn": "সা'দী কার্যকারণটা উল্টো দিক থেকে দেখেন। তিনি বলেন, বাপ-দাদার অনুকরণে তারা যেখানে ছিল সেখানেই রয়ে গেছে, জ্ঞান আর হেদায়েত ছাড়াই তর্ক করে গেছে। কিন্তু সত্য না জানার কারণ এই নয় যে সত্য লুকানো বা দুর্বোধ্য। কারণ হলো, তারা সত্য থেকে মুখ ফিরিয়ে আছে। একটুখানিও যদি সেদিকে তাকাত, তবে সত্য আর মিথ্যা স্পষ্টভাবে আলাদা হয়ে চোখে পড়ত। তিনি বলেন, এ জন্যই আয়াত শেষ হয়েছে 'তাই তারা মুখ ফিরিয়ে আছে' দিয়ে। তাবারীর কাছে অজ্ঞতা থেকে জন্ম নেয় মুখ ফেরানো। সা'দীর কাছে মুখ ফেরানোই অজ্ঞতাকে টিকিয়ে রাখে। দুটো মতই তাফসীরে আছে, এখানে দুটোই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Demand Turned Inward",
+          "bn": "দাবিটা নিজের দিকে ফেরানো"
+        },
+        "p": [
+          {
+            "en": "The commentators name those addressed: at-Tabari's these idolaters, Ibn Kathir's you idolaters, the people who had taken gods besides Allah in the Prophet's own day. The verse describes what the text describes, a debate in words with them, and licenses nothing against any living person or community. Its weapon is a request for evidence, met, if at all, with evidence. None of the fetched commentaries attaches a hadith or an occasion of revelation to this verse, so what it teaches rests on its own words.",
+            "bn": "কাদের সম্বোধন করা হচ্ছে, তাফসীরকারেরা তা বলে দেন: তাবারীর ভাষায় এই মুশরিকরা, ইবন কাসীরের ভাষায় হে মুশরিকরা। অর্থাৎ নবী ﷺ-এর নিজের সময়ে যারা আল্লাহকে বাদ দিয়ে ইলাহ বানিয়ে নিয়েছিল। আয়াত যা বর্ণনা করে, তা তাদের সঙ্গে কথার মাধ্যমে এক বিতর্ক। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। এর হাতিয়ার হলো প্রমাণ চাওয়া, আর জবাব এলে তা প্রমাণ দিয়েই। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জুড়ে দেয়নি। তাই এর শিক্ষা দাঁড়িয়ে আছে আয়াতের নিজের কথার উপর।"
+          },
+          {
+            "en": "Those words turn easily toward the reader. Bring your proof is a fair question to put to anything I let rule my fear, my hope or my obedience beside Allah. And as-Sa'di's point cuts close: much of what I do not know about my faith is not hidden from me. The Qur'an is open, the record is set out, and the distance between me and the truth may be no more than the angle of my face. The verse asks for the slightest turning back, and leaves the rest to what I then see.",
+            "bn": "এই কথাগুলো সহজেই পাঠকের দিকে ঘুরে যায়। আল্লাহর পাশে যা কিছুকে আমি আমার ভয়, আশা বা আনুগত্যের উপর কর্তৃত্ব করতে দিই, তাদের প্রত্যেককে 'তোমাদের প্রমাণ আনো' প্রশ্নটা করা যায়। সা'দীর কথাটাও খুব কাছে এসে লাগে। দ্বীনের যে কথাগুলো আমি জানি না, তার অনেকটাই আমার কাছ থেকে লুকানো নয়। কুরআন খোলা, দলিল সামনে রাখা। আমার আর সত্যের মাঝখানের দূরত্ব হয়তো শুধু মুখটা কোন দিকে ফেরানো, ততটুকুই। আয়াত চায় একটুখানি ফিরে তাকানো। বাকিটা ছেড়ে দেয় তারপর যা চোখে পড়বে তার উপর।"
+          }
+        ]
+      }
+    ]
+  },
   "21:25": {
     "sections": [
       {
