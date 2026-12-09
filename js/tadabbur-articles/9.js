@@ -5959,6 +5959,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "Whenever a Surah Called Them",
+          "bn": "যখনই কোনো সূরা ডাক দিল"
+        },
+        "p": [
+          {
+            "en": "Wa-idha unzilat suratun: and when a surah is sent down. The verse does not say which one, and none of the commentators consulted here names it. At-Tabari reads it as a surah of the Qur'an sent down to the Prophet ﷺ in which these hypocrites are given this instruction; the Muyassar says a surah sent down to Muhammad that commands faith in Allah, sincerity to Him, and striving alongside His Messenger. The point is not a single occasion but a pattern: whenever such a command arrived, the same men came with the same request.",
+            "bn": "ওয়া ইযা উনযিলাত সূরাতুন: আর যখন কোনো সূরা নাজিল হয়। আয়াতটি বলে না সেটা কোন সূরা, আর এখানে যেসব তাফসীর দেখা হয়েছে তার কোনোটিই নাম বলে না। তাবারীর ব্যাখ্যায় এটা নবী ﷺ-এর উপর নাজিল হওয়া কুরআনের একটি সূরা, যাতে এই মুনাফিকদের এই নির্দেশ দেওয়া হয়। মুয়াসসার বলে, মুহাম্মাদ ﷺ-এর উপর এমন সূরা নামে, যা আল্লাহর প্রতি ঈমান, তাঁর জন্য ইখলাস আর রসূলের সঙ্গে জিহাদের আদেশ দেয়। কথাটা তাই একটি ঘটনার নয়, একটা ধারার। যখনই এমন আদেশ এসেছে, একই লোকেরা একই আবদার নিয়ে হাজির হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di frames the verse exactly this way. Allah, he says, is describing the hypocrites' continued heaviness towards acts of obedience, and the fact that surahs and verses have no effect on them. The verse comes after 9:85, which told the Prophet ﷺ not to be impressed by their wealth and children, and before 9:87, which says they were content to be with those left behind. Here the same wealth appears again, now as the thing that should have carried them out with the army and did not.",
+            "bn": "সা'দী আয়াতটিকে ঠিক এভাবেই পড়েন। তাঁর ভাষায়, আল্লাহ এখানে বলছেন যে মুনাফিকরা আনুগত্যের কাজে বরাবরই ভার বোধ করে, আর সূরা ও আয়াত তাদের উপর কোনো প্রভাব ফেলে না। আয়াতটির আগে আছে ৯:৮৫, যেখানে নবী ﷺ-কে তাদের ধনসম্পদ ও সন্তান দেখে মুগ্ধ হতে নিষেধ করা হয়েছে। পরে আছে ৯:৮৭, যা বলে তারা পিছনে থাকা লোকদের সঙ্গে থাকাতেই খুশি ছিল। এখানে সেই সম্পদই আবার সামনে আসে। যে সম্পদ তাদের বাহিনীর সঙ্গে বের করে নেওয়ার কথা ছিল, অথচ নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Begun, Faith Kept",
+          "bn": "ঈমান শুরু, ঈমান অটুট"
+        },
+        "p": [
+          {
+            "en": "An aminu billahi wa jahidu ma'a rasulihi: that you believe in Allah and strive alongside His Messenger. Al-Qurtubi notes the small word an, which stands as an object here, meaning bi-an, with the instruction that. Before any grammar, though, he sketches the scene in one line: the believers stepped forward to answer the call, and the hypocrites made excuses. The same surah reached both groups, and it sorted them by their response rather than by anything they had said about themselves.",
+            "bn": "আন আমিনূ বিল্লাহি ওয়া জাহিদূ মা'আ রসূলিহি: যে, আল্লাহর প্রতি ঈমান আনো আর তাঁর রসূলের সঙ্গে জিহাদ করো। কুরতুবী এখানে ছোট্ট শব্দ 'আন'-এর দিকে ইঙ্গিত করেন। এটি কর্মের স্থানে বসেছে, অর্থ 'বি-আন', অর্থাৎ এই নির্দেশসহ। তবে ব্যাকরণে যাওয়ার আগে তিনি এক বাক্যে পুরো দৃশ্যটা এঁকে দেন। মুমিনরা ডাকে সাড়া দিতে এগিয়ে এল, আর মুনাফিকরা অজুহাত খুঁজতে লাগল। একই সূরা দুই দলের কাছে পৌঁছেছিল। নিজেদের সম্পর্কে তারা কী বলত, তা দিয়ে নয়, সাড়া দেওয়া দিয়েই সূরাটি তাদের আলাদা করে দিল।"
+          },
+          {
+            "en": "Why tell people who already professed Islam to believe? Al-Qurtubi answers that the command carries two meanings at once: for the believers it is a command to keep their faith going, and for the hypocrites a command to begin it. At-Tabari reads the address more narrowly. In his paraphrase the surah comes down so that it is said to these hypocrites: affirm the truth of Allah, and go out raiding the idolaters with the Messenger of Allah ﷺ. One commentator sees two audiences in the line; the other hears it spoken to one.",
+            "bn": "যারা আগে থেকেই ইসলামের দাবি করে, তাদের ঈমান আনতে বলা কেন? কুরতুবীর জবাব, আদেশটি একসঙ্গে দুই অর্থ বহন করে। মুমিনদের জন্য এটা ঈমান ধরে রাখার আদেশ, আর মুনাফিকদের জন্য ঈমান শুরু করার আদেশ। তাবারী সম্বোধনটা আরও সংকীর্ণভাবে পড়েন। তাঁর ব্যাখ্যায় সূরা নাজিল হয় যাতে এই মুনাফিকদের বলা হয়: আল্লাহকে সত্য বলে মেনে নাও, আর আল্লাহর রসূল ﷺ-এর সঙ্গে মুশরিকদের বিরুদ্ধে অভিযানে বের হও। একজন এই বাক্যে দুই শ্রোতা দেখেন, অন্যজন শোনেন একটিমাত্র দলকে বলা কথা।"
+          },
+          {
+            "en": "Either way, the two commands arrive joined. Faith is named first, and then going out in the Messenger's company, ma'a rasulihi, in his company. The Muyassar adds sincerity to Allah to the first command, and as-Sa'di glosses the second as striving in the way of Allah. The verse does not let belief stay a private statement: in the same breath it asks for something that costs travel, wealth and risk, and that is where the request for leave appears.",
+            "bn": "যেভাবেই পড়া হোক, আদেশ দুটি একসঙ্গে আসে। প্রথমে ঈমান, তারপর রসূলের সঙ্গে বের হওয়া। 'মা'আ রসূলিহি' মানে তাঁর সঙ্গী হয়ে। মুয়াসসার প্রথম আদেশের সঙ্গে আল্লাহর জন্য ইখলাসের কথা জুড়ে দেয়। সা'দী দ্বিতীয়টির ব্যাখ্যা দেন আল্লাহর পথে জিহাদ বলে। আয়াতটি ঈমানকে মুখের ঘোষণা হয়ে থাকতে দেয় না। একই নিঃশ্বাসে সে এমন কিছু চায়, যার দাম সফর, সম্পদ আর ঝুঁকি দিয়ে দিতে হয়। ঠিক এখানেই এসে হাজির হয় ছুটির আবেদন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ulu at-Tawl, the Well-Provided",
+          "bn": "উলুত তাওল: সচ্ছল যারা"
+        },
+        "p": [
+          {
+            "en": "Ista'dhanaka ulu at-tawli minhum: the people of means among them asked your leave. At-Tabari spells out both halves. Ulu at-tawl are those with wealth and property, and the leave they asked was to stay behind you and remain sitting among their families. He supports the reading of the word with two reports from Ibn 'Abbas (RA), through two separate chains. In one, Ibn 'Abbas says it means the people of wealth; in the other, he says it means the rich.",
+            "bn": "ইস্তা'যানাকা উলুত তাওলি মিনহুম: তাদের মধ্যে যারা সামর্থ্যবান, তারা আপনার কাছে অনুমতি চাইল। তাবারী দুটো অংশই খুলে বলেন। উলুত তাওল হলো ধনসম্পদের মালিকেরা। আর তারা অনুমতি চেয়েছিল আপনাকে ছেড়ে পিছনে থেকে যাওয়ার, নিজেদের পরিবারের মাঝে বসে থাকার। শব্দটির এই অর্থের পক্ষে তিনি ইবন আব্বাস (রাঃ) থেকে দুটি বর্ণনা আনেন, দুটি আলাদা সনদে। একটিতে ইবন আব্বাস বলেন, এর অর্থ সম্পদশালী লোকেরা। অন্যটিতে বলেন, এর অর্থ ধনীরা।"
+          },
+          {
+            "en": "On this word the sources agree. Al-Baghawi has the people of wealth and plenty; the Muyassar, the people of ease among the hypocrites; al-Qurtubi says simply that at-tawl is wealth, as he explained earlier. As-Sa'di has the people of wealth and property. Ibn Kathir widens the frame slightly as he opens: these are men who held back from striving while able to do it, with room to spare and the means. Every gloss comes back to wealth.",
+            "bn": "এই শব্দের অর্থে সব সূত্র একমত। বাগাভীর কথায় সম্পদ ও সচ্ছলতার অধিকারীরা। মুয়াসসারের কথায় মুনাফিকদের মধ্যে যারা সচ্ছল। কুরতুবী সংক্ষেপে বলেন, তাওল মানে সম্পদ, আগেই তিনি তা ব্যাখ্যা করেছেন। সা'দী বলেন ধন ও সম্পদের মালিকেরা। ইবন কাসীর শুরুতেই কথাটা একটু ছড়িয়ে দেন। এরা এমন লোক, যারা জিহাদ থেকে পিছিয়ে ছিল অথচ তাদের সামর্থ্য ছিল, সচ্ছলতা ছিল, উপায়ও ছিল। প্রতিটি ব্যাখ্যা ঘুরেফিরে সম্পদে এসে থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Only the Wealthy Are Named",
+          "bn": "নাম কেন শুধু ধনীদের"
+        },
+        "p": [
+          {
+            "en": "The sharper question is why the verse names the wealthy at all. Al-Qurtubi gives a short, practical answer: Allah singled them out because a man with no means has no need to ask permission; he is excused already. The poor man's situation speaks for him. He does not have to stand before the Prophet ﷺ and argue his case, because there is nothing to argue. Only someone whose circumstances say he can go has to produce a reason for not going.",
+            "bn": "আসল প্রশ্ন হলো, আয়াতটি আদৌ ধনীদের নাম নেয় কেন। কুরতুবী ছোট্ট একটা বাস্তব জবাব দেন। আল্লাহ তাদের আলাদা করে উল্লেখ করেছেন, কারণ যার সামর্থ্য নেই তার অনুমতি চাওয়ার দরকারই পড়ে না, সে তো আগেই মাজুর। গরিবের অবস্থাই তার হয়ে কথা বলে। নবী ﷺ-এর সামনে দাঁড়িয়ে তাকে যুক্তি সাজাতে হয় না, কারণ যুক্তি দেওয়ার কিছু নেই। কারণ দেখাতে হয় কেবল তাকে, যার অবস্থা বলছে সে যেতে পারে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes a related point from the side of language. The phrase ulu at-tawl, it says, is not there to particularise. It serves a purpose: it tells the listener that there were others too, people who were not so capable, and that those who lacked the means had, at the least, an obvious excuse for staying behind. The verse thus keeps the poor in view even while it speaks about the rich. Who is excused, and on what terms, comes later in 9:91.",
+            "bn": "মাআরিফুল কুরআন ভাষার দিক থেকে কাছাকাছি একটা কথা বলে। তার মতে 'উলুত তাওল' শব্দবন্ধটি কাউকে আলাদা করে চিহ্নিত করার জন্য নয়। এর একটা উদ্দেশ্য আছে। শব্দটি শ্রোতাকে জানিয়ে দেয়, আরও লোক ছিল যাদের এমন সামর্থ্য ছিল না। আর যাদের উপায় ছিল না, পিছনে থাকার অন্তত একটা স্পষ্ট ওজর তাদের ছিল। ধনীদের কথা বলতে বলতেও আয়াতটি তাই গরিবদের চোখের আড়াল করে না। কারা মাজুর আর কোন শর্তে, সে কথা আসবে পরে ৯:৯১ আয়াতে।"
+          },
+          {
+            "en": "As-Sa'di turns the same fact into a charge. The people of means, he writes, are those who have no excuse. Allah had supplied them with wealth and sons. Should they not then thank Allah and praise Him, take up what He made obligatory for them, and which He had made easy for them? Instead they would have nothing but sluggishness and requests to stay seated. In his reading, the wealth that might have looked like a reason for exemption is exactly what removed every excuse.",
+            "bn": "সা'দী একই বাস্তবতাকে অভিযোগে রূপ দেন। তিনি লেখেন, সামর্থ্যবানরা তো তারাই, যাদের কোনো ওজর নেই। আল্লাহ তাদের সম্পদ আর সন্তান দিয়ে সাহায্য করেছিলেন। তবে কি তাদের উচিত ছিল না আল্লাহর শোকর ও প্রশংসা করা, আর তিনি যা ফরজ করেছেন তা পালন করা? সে কাজ তো তিনি তাদের জন্য সহজও করে দিয়েছিলেন। কিন্তু তারা অলসতা আর বসে থাকার অনুমতি চাওয়া ছাড়া আর কিছুতেই রাজি হলো না। তাঁর পাঠে, যে সম্পদকে রেহাইয়ের কারণ মনে হতে পারত, সেটাই তাদের সব ওজর কেড়ে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seat Among the Unable",
+          "bn": "অক্ষমদের কাতারে একটা আসন"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu dharna nakun ma'a al-qa'idin: and they said, leave us, let us be with those who sit. At-Tabari glosses dharna as let us be, and fills in the rest: let us be among those who stay in their homes with the weak among the people and the sick, and whoever cannot manage to travel out with you. Al-Qurtubi defines al-qa'idin in the same direction, those unable to go out, and the Muyassar's wording is almost identical: leave us with those who sit, unable to go out.",
+            "bn": "ওয়া কালূ যারনা নাকুন মা'আল কা'ইদীন: আর তারা বলল, আমাদের ছেড়ে দিন, যারা বসে থাকে আমরা তাদের সঙ্গেই থাকি। তাবারী 'যারনা'-র অর্থ করেন, আমাদের থাকতে দিন। বাকিটাও তিনি খুলে বলেন। আমাদের থাকতে দিন তাদের দলে, যারা নিজেদের ঘরে বসে থাকে মানুষের মধ্যে দুর্বল আর অসুস্থদের সঙ্গে, আর তাদের সঙ্গে যারা আপনার সফরে বের হওয়ার সামর্থ্য রাখে না। কুরতুবীও কা'ইদীনের সংজ্ঞা দেন একই দিকে: যারা বের হতে অক্ষম। মুয়াসসারের ভাষাও প্রায় হুবহু: অক্ষম হয়ে যারা বসে থাকে, আমাদের তাদের সঙ্গে রেখে দিন।"
+          },
+          {
+            "en": "Al-Baghawi reads the word by place rather than by company: those who sit in their dwellings. The two readings sit together easily, but the first makes the request stranger. On at-Tabari's reading, men whom every source calls wealthy are asking to be filed among the weak, the sick and those with no means of travel. They do not claim any of those conditions. They ask only for the seat that those conditions earn, and they ask for it by name.",
+            "bn": "বাগাভী শব্দটি পড়েন সঙ্গ দিয়ে নয়, জায়গা দিয়ে: যারা নিজেদের ডেরায় বসে থাকে। দুই পাঠ সহজেই পাশাপাশি চলে, তবে প্রথম পাঠে আবদারটা আরও অদ্ভুত শোনায়। তাবারীর পাঠ ধরলে, যাদের সব সূত্রই ধনী বলছে, তারা চাইছে দুর্বল, অসুস্থ আর সফরের সম্বলহীনদের তালিকায় নাম লেখাতে। এই অবস্থাগুলোর কোনোটাই তারা নিজেদের বলে দাবি করে না। তারা শুধু সেই আসনটা চায়, যা ওই অবস্থাগুলো থাকলে পাওয়া যায়। আর চায় মুখ ফুটে, নাম ধরে।"
+          },
+          {
+            "en": "Ibn Kathir adds a further detail. They accepted for themselves the disgrace of sitting in the town with the women, the khawalif, after the army had gone out; 9:87 uses that word. His reproach is aimed at able men choosing that seat. It is no slight on the women, nor on the weak and the sick, who stayed behind by right, and whom 9:91 frees from blame. The verse describes these particular men of means and licenses nothing against any living person or community.",
+            "bn": "ইবন কাসীর আরেকটি দিক যোগ করেন। বাহিনী বেরিয়ে যাওয়ার পর শহরে নারীদের সঙ্গে, অর্থাৎ খাওয়ালিফদের সঙ্গে বসে থাকার লজ্জা তারা নিজেরা মেনে নিয়েছিল। ৯:৮৭ আয়াতে এই শব্দটিই এসেছে। তাঁর ভর্ৎসনা সক্ষম পুরুষদের প্রতি, যারা এই আসন বেছে নিয়েছিল। এতে নারীদের কোনো হেয় করা হয়নি, দুর্বল ও অসুস্থদেরও নয়। তারা ন্যায্যভাবেই পিছনে ছিলেন, আর ৯:৯১ তাদের দোষমুক্ত ঘোষণা করে। আয়াতটি নির্দিষ্ট ওই সামর্থ্যবান লোকদের বর্ণনা দেয়। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loud Once the Danger Passes",
+          "bn": "বিপদ কাটলেই যাদের গলা চড়ে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then draws a wider portrait of the men who made this request. When war comes, he says, they are the most cowardly of people, and when there is safety they are the ones who talk the most. He points to 33:19 for the same pairing of fear in danger and sharp tongues once it has passed, and quotes a line of verse to the same effect. He also sets 47:20 and 47:21 beside this verse, a passage that likewise turns on a surah being sent down that mentions fighting.",
+            "bn": "এরপর ইবন কাসীর এই আবদারকারীদের আরও বড় একটা ছবি আঁকেন। তিনি বলেন, যুদ্ধ এলে এরা সবচেয়ে ভীরু, আর নিরাপদ সময়ে এরাই সবচেয়ে বেশি কথা বলে। বিপদে ভয় আর বিপদ কেটে গেলে ধারালো জিভ, এই জোড়ার জন্য তিনি ৩৩:১৯ আয়াতের দিকে ইঙ্গিত করেন। একই অর্থে একটি কবিতার চরণও উদ্ধৃত করেন। এর পাশে তিনি রাখেন ৪৭:২০ ও ৪৭:২১ আয়াত। সেখানেও কথাটা ঘোরে এমন এক সূরা নাজিল হওয়াকে ঘিরে, যাতে যুদ্ধের উল্লেখ আছে।"
+          },
+          {
+            "en": "Notice the form the refusal takes. They do not simply stay at home; they come and ask permission, which has the outward shape of obedience. Al-Qurtubi's remark explains why that matters: only a man with means needs to ask. The request is itself the evidence. A request made before the Messenger ﷺ does the work that, in as-Sa'di's phrase, the surahs and verses could not do on them: it settles them comfortably in their seats.",
+            "bn": "প্রত্যাখ্যানটা কোন চেহারায় আসে, খেয়াল করুন। তারা চুপচাপ ঘরে থেকে যায় না। তারা এসে অনুমতি চায়, যা বাইরে থেকে দেখতে আনুগত্যের মতো। কুরতুবীর মন্তব্য বুঝিয়ে দেয় এর গুরুত্ব কোথায়। অনুমতি চাইতে হয় কেবল সামর্থ্যবানকেই। কাজেই আবদারটাই প্রমাণ। সা'দীর কথায় সূরা আর আয়াত তাদের উপর কোনো প্রভাব ফেলে না। অথচ রসূল ﷺ-এর সামনে করা একটা আবদার ঠিকই প্রভাব ফেলে: সেটা তাদের আরাম করে নিজেদের আসনে বসিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Names in One Report",
+          "bn": "এক বর্ণনায় দুটি নাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his discussion with a report from Ibn Ishaq, the biographer. Among those meant here, it says, were 'Abdullah ibn Ubayy and al-Jadd ibn Qays, and Allah reproached them for it. At-Tabari's editor adds a note on the text: the same report appears in Ibn Hisham's biography, where it says only that Ibn Ubayy was among them and does not mention al-Jadd ibn Qays. So the names rest on one biographer's report, and the two versions of it differ by a name.",
+            "bn": "তাবারী তাঁর আলোচনা শেষ করেন সীরাতকার ইবন ইসহাকের একটি বর্ণনা দিয়ে। তাতে বলা হয়েছে, এখানে যাদের কথা বলা হয়েছে, তাদের মধ্যে ছিল আবদুল্লাহ ইবন উবাই আর জাদ্দ ইবন কাইস, আর আল্লাহ এ জন্য তাদের ভর্ৎসনা করেছেন। তাবারীর সম্পাদক পাঠ নিয়ে একটি টীকা যোগ করেন। একই বর্ণনা ইবন হিশামের সীরাতেও আছে, তবে সেখানে শুধু বলা হয়েছে ইবন উবাই তাদের একজন ছিল, জাদ্দ ইবন কাইসের নাম নেই। নামগুলো তাই একজন সীরাতকারের বর্ণনার উপর দাঁড়িয়ে, আর তার দুই পাঠে একটি নাম কমবেশি।"
+          },
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it, and none gives an occasion of revelation beyond Ibn Ishaq's names. What the verse itself preserves is not a list but a profile: people of wealth who heard the call, asked to be excused, and named the company they preferred. That profile can be recognised without pointing at anyone, and the verse's own wording never does point at a named person.",
+            "bn": "এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না। ইবন ইসহাকের নামগুলো ছাড়া নাজিলের কোনো উপলক্ষও কেউ উল্লেখ করেন না। আয়াতটি নিজে যা ধরে রাখে, তা নামের তালিকা নয়, একটা চরিত্রের ছবি। সম্পদশালী লোক, যারা ডাক শুনেছে, রেহাই চেয়েছে, আর কাদের সঙ্গ পছন্দ তা মুখে বলে দিয়েছে। কাউকে আঙুল দিয়ে না দেখিয়েও এই ছবি চেনা যায়। আয়াতের নিজের ভাষাও কোনো নির্দিষ্ট মানুষের নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Your Means Are Asked",
+          "bn": "আপনার সামর্থ্যের কাছে দাবি"
+        },
+        "p": [
+          {
+            "en": "Read as a question to oneself, the verse is uncomfortable in a specific way. It does not accuse people who could not act. It addresses people who could. As-Sa'di's point stands behind it: the wealth and sons Allah had supplied called for thanks, shown by doing what He required. The same holds for whatever means you hold. When a good work is asked of you and you hold the means for it, the means are not a ground for exemption. They are the reason the request came to you.",
+            "bn": "নিজের দিকে প্রশ্ন হিসেবে পড়লে আয়াতটি একটা নির্দিষ্ট জায়গায় অস্বস্তি দেয়। যারা পারেনি, তাদের দিকে এটি অভিযোগ তোলে না। কথা বলে তাদের সঙ্গে, যারা পারত। এর পেছনে দাঁড়িয়ে আছে সা'দীর কথা। আল্লাহর দেওয়া সম্পদ আর সন্তান দাবি করছিল শোকর, আর সে শোকর আদায় হয় তাঁর দেওয়া দায়িত্ব পালন করে। আপনার হাতে যে উপায়ই থাকুক, কথাটা তার বেলাতেও খাটে। কোনো ভালো কাজের ডাক এলে আর তার উপায় আপনার হাতে থাকলে, সেই উপায় রেহাই পাওয়ার যুক্তি নয়। ডাকটা আপনার কাছে এসেছে ঠিক ওই উপায়ের কারণেই।"
+          },
+          {
+            "en": "The verse also warns against a quieter habit: borrowing someone else's excuse. The weak, the sick and those with nothing to spend have a real reason, and 9:91 honours it. The men of means asked for the seat that belonged to them. Before asking to be excused from a duty, it is worth saying the excuse aloud in plain words and hearing whether it describes your situation or someone else's.",
+            "bn": "আয়াতটি আরও একটা চুপিচুপি অভ্যাস নিয়ে সাবধান করে: অন্যের ওজর ধার করা। দুর্বল, অসুস্থ আর যাদের খরচ করার কিছু নেই, তাদের ওজর সত্যিকারের, আর ৯:৯১ তার মর্যাদা দেয়। সামর্থ্যবানরা চেয়েছিল সেই আসন, যা ছিল ওদের প্রাপ্য। কোনো দায়িত্ব থেকে রেহাই চাওয়ার আগে ওজরটা সহজ কথায় মুখে বলে দেখুন। শুনুন, তা কি আপনার অবস্থার বর্ণনা, নাকি অন্য কারও।"
+          },
+          {
+            "en": "The passage does not end with these men. The next verse says what they chose and what it did to their hearts, and 9:88 turns with lakin, but, to the Messenger and those who believed with him, who strove with their wealth and their lives. The same kind of means that bought some a seat at home carried others out with the Messenger ﷺ. Which of these your own means will do is decided again every time a call is heard.",
+            "bn": "আলোচনা এই লোকদের দিয়ে শেষ হয় না। পরের আয়াত বলে তারা কী বেছে নিয়েছিল আর তাতে তাদের অন্তরের কী হলো। আর ৯:৮৮ 'লাকিন', অর্থাৎ 'কিন্তু' দিয়ে ঘুরে যায় রসূল আর তাঁর সঙ্গে ঈমান আনা লোকদের দিকে, যারা সম্পদ আর জান দিয়ে জিহাদ করেছেন। যে ধরনের সম্পদ কারও জন্য ঘরে বসার আসন কিনে দিল, সে ধরনের সম্পদই অন্যদের রসূল ﷺ-এর সঙ্গে বের করে নিল। আপনার নিজের সম্পদ কোন কাজটা করবে, তার ফয়সালা নতুন করে হয় প্রতিবার ডাক শোনার সময়।"
+          }
+        ]
+      }
+    ]
+  },
   "9:88": {
     "sections": [
       {

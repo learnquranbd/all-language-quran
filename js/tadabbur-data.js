@@ -44737,6 +44737,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your word is doubted, repair what you did rather than your reputation; Allah and His Messenger are more worthy of being pleased than any audience.",
     "lessonBn": "আপনার কথায় সন্দেহ উঠলে সুনাম নয়, নিজের কাজটাই শুধরে নিন; যেকোনো শ্রোতার চেয়ে আল্লাহ ও তাঁর রসূলকে খুশি করাই বেশি হক।"
+  },
+  "9:86": {
+    "reflectionEn": "A surah comes down with two commands: believe in Allah, and go out with His Messenger. The men who step forward to ask for leave are not the poor or the sick. They are ulu at-tawl, the people of means, the very ones whose wealth answered every question about whether they could go. They do not claim they cannot. They ask to be counted among those who cannot: leave us, so we may be with those who sit. The poor needed no permission; their excuse was plain. It is ability that asks for an exemption. Where in my life do I have the means and still ask to be excused? And which of my excuses would collapse if I said them aloud?",
+    "reflectionBn": "একটি সূরা নামে দুটি আদেশ নিয়ে: আল্লাহর প্রতি ঈমান আনো, আর তাঁর রসূলের সঙ্গে বের হও। ছুটি চাইতে যারা এগিয়ে আসে, তারা গরিব বা অসুস্থ নয়। তারা উলুত তাওল, সামর্থ্যবান লোক। যেতে পারবে কি না, সে প্রশ্নের জবাব তাদের সম্পদই দিয়ে রেখেছে। তারা বলে না যে পারব না। তারা চায় অক্ষমদের দলে নাম লেখাতে: আমাদের ছেড়ে দিন, যারা বসে থাকে আমরা তাদের সঙ্গেই থাকি। গরিবের অনুমতি লাগেনি, তার ওজর তো চোখের সামনে। ছুটি চাইতে আসে সামর্থ্য। আমার জীবনে কোথায় সামর্থ্য আছে, তবু আমি রেহাই চাই? আর আমার কোন ওজরগুলো মুখে জোরে বললেই ভেঙে পড়বে?",
+    "pointsEn": [
+      "What has Allah given me in wealth, health or time that already answers whether I can do the good I keep postponing?",
+      "When I ask to be excused from a duty, am I describing a real inability, or borrowing the excuse of people who truly have one?",
+      "Which reminder from the Qur'an have I heard many times without it moving me to act?",
+      "Do I count my means as something to be thankful for by using them, or as a cushion that lets me stay behind?",
+      "Whose company do I choose when effort is asked of me: those who go out, or those who sit?"
+    ],
+    "pointsBn": [
+      "সম্পদ, স্বাস্থ্য বা সময়ে আল্লাহ আমাকে যা দিয়েছেন, তা কি ইতিমধ্যেই বলে দেয় না যে বারবার পিছিয়ে রাখা ভালো কাজটা আমি পারি?",
+      "কোনো দায়িত্ব থেকে রেহাই চাইলে আমি কি সত্যিকারের অক্ষমতার কথা বলি, নাকি যাদের আসল ওজর আছে তাদের ওজর ধার করি?",
+      "কুরআনের কোন উপদেশ আমি বহুবার শুনেছি, অথচ তা আমাকে একবারও কাজে নামায়নি?",
+      "আমার সামর্থ্যকে কি আমি শোকরের পথ ভাবি, যা কাজে লাগিয়ে শোকর আদায় হয়? নাকি এমন গদি ভাবি, যাতে হেলান দিয়ে পিছনে থেকে যাওয়া যায়?",
+      "চেষ্টার ডাক এলে আমি কাদের সঙ্গ বেছে নিই: যারা বেরিয়ে পড়ে, নাকি যারা বসে থাকে?"
+    ],
+    "lessonEn": "Means are not a reason to be excused but the reason you are asked; give thanks for what you hold by using it when the call comes.",
+    "lessonBn": "সামর্থ্য রেহাই পাওয়ার কারণ নয়, বরং ডাক আসার কারণ। ডাক এলে যা হাতে আছে তা কাজে লাগিয়েই তার শোকর আদায় করুন।"
   }
 };
 
