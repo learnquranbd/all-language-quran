@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "40:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Letters at Ghafir's Door",
+          "bn": "গাফিরের দরজায় দুটি হরফ"
+        },
+        "p": [
+          {
+            "en": "Ha Mim is the whole of 40:1: a single written word, recited as the names of two letters. It opens Surat Ghafir, and the sentence it leads into comes in 40:2, the sending down of the Book from Allah, al-'Aziz al-'Alim, which is read in the article on 40:3. In the order of the mushaf this is the first of the seven surahs, 40 to 46, that open with these letters; the run itself is described at 42:1.",
+            "bn": "হা-মীম, এটুকুই ৪০:১ আয়াতের পুরোটা। লেখায় একটি শব্দ, পড়ার সময় দুটি হরফের নাম। এ আয়াত দিয়েই খোলে সূরা গাফির। যে বাক্যের দিকে এটি নিয়ে যায়, তা আসে ৪০:২ আয়াতে: কিতাব নাজিল হয়েছে আল্লাহর কাছ থেকে, যিনি আল-আযীয, আল-আলীম। সে আয়াতের আলোচনা আছে ৪০:৩ আয়াতের লেখায়। মুসহাফের ক্রমে ৪০ থেকে ৪৬, এই সাতটি সূরা শুরু হয়েছে এ দুটি হরফ দিয়ে, আর গাফির তাদের প্রথম। পুরো ধারাটির বিবরণ আছে ৪২:১ আয়াতে।"
+          },
+          {
+            "en": "Because this is the first Ha Mim, the commentators gather here much of what they say about the whole family, and most of it has already been told. The articles on 42:1, 43:1 and 44:1 set out the views on what the letters mean, the restraint of those who would not explain them, the praise of the seven surahs, the watchword report and the ways the letters are voiced. None of that is repeated here. This article takes up what they did not: the surah's names, where it came down, two readings of the letters through Allah's names, and a few reports about the family that call for care.",
+            "bn": "এটাই প্রথম হা-মীম, তাই পুরো পরিবারটি নিয়ে তাফসীরকারদের অনেক কথা এখানেই জড়ো হয়েছে। তার বেশিরভাগ আগেই বলা হয়ে গেছে। হরফ দুটির অর্থ নিয়ে নানা মত, যাঁরা ব্যাখ্যা দিতে চাননি তাঁদের সংযম, সাতটি সূরার প্রশংসা, সংকেতধ্বনির বর্ণনা, আর হরফগুলোর উচ্চারণের ধরন, এসবের বিবরণ আছে ৪২:১, ৪৩:১ ও ৪৪:১ আয়াতের লেখায়। এখানে সেগুলো আর দোহরানো হবে না। এ লেখা ধরবে যা সেখানে আসেনি: সূরার নামগুলো, কোথায় নাজিল হয়েছে, আল্লাহর নামের সূত্রে হরফ দুটির দুটি ব্যাখ্যা, আর এই পরিবার নিয়ে কয়েকটি বর্ণনা, যেগুলো সাবধানে সামলাতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known by Three Names",
+          "bn": "তিন নামে চেনা সূরা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi heads his commentary Surat Ghafir and then gives two more names: it is Surat al-Mu'min, and it is also called Surat at-Tawl. Ibn Kathir's heading is likewise Surat Ghafir. Al-Qurtubi gives no reason for any of the three, and none of the other commentaries fetched for this verse explains them, so no account of how the names arose is offered here. What a reader can do is find the three words inside the surah itself.",
+            "bn": "কুরতুবী তাঁর তাফসীরের শিরোনাম দেন সূরা গাফির। তারপর আরও দুটি নাম জানান: এটি সূরা আল-মুমিন, আর একে সূরা আত-তাওলও বলা হয়। ইবন কাসীরের শিরোনামও সূরা গাফির। তিনটি নামের কোনোটির কারণ কুরতুবী বলেননি। এ আয়াতের জন্য আনা অন্য তাফসীরগুলোও তা ব্যাখ্যা করেনি। তাই নামগুলো কীভাবে এল, তার কোনো বিবরণ এখানে দেওয়া হচ্ছে না। পাঠক যা করতে পারেন, তা হলো সূরার ভেতরেই শব্দ তিনটি খুঁজে নেওয়া।"
+          },
+          {
+            "en": "Ghafir, forgiver, stands in 40:3, ghafiri dh-dhanbi wa qabili t-tawb, forgiver of sin and acceptor of repentance, and the same verse names Allah dhi t-tawl, whose glosses are gathered in the article on 40:3. A believing man, rajulun mu'minun, speaks at 40:28: a man of Pharaoh's household who had hidden his faith asks his people whether they would kill a man for saying, my Lord is Allah. The words are there to be found. Whether the names were taken from them, the sources fetched here do not say.",
+            "bn": "গাফির শব্দটি আছে ৪০:৩ আয়াতে: গাফিরিয যাম্বি ওয়া কাবিলিত তাওব, গুনাহ মাফকারী, তওবা কবুলকারী। একই আয়াতে আল্লাহকে বলা হয়েছে যিত তাওল। এ শব্দের নানা ব্যাখ্যা জড়ো করা আছে ৪০:৩ আয়াতের লেখায়। আর রাজুলুন মুমিন, এক ঈমানদার ব্যক্তি, কথা বলে ওঠেন ৪০:২৮ আয়াতে। ফিরআউনের পরিবারের এই লোকটি নিজের ঈমান গোপন রেখেছিলেন। তিনি নিজের লোকদের জিজ্ঞেস করেন, কেউ 'আমার রব আল্লাহ' বলেছে বলেই কি তোমরা তাকে মেরে ফেলবে? শব্দগুলো সূরার ভেতরেই পাওয়া যায়। তবে নামগুলো এখান থেকেই নেওয়া কি না, এখানে আনা উৎসগুলো তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Surah Came Down",
+          "bn": "সূরাটি নাজিল হলো কোথায়"
+        },
+        "p": [
+          {
+            "en": "On where the surah was revealed, the commentators fetched here agree on the bulk and part over a few verses. Ibn Kathir and al-Baghawi each record only that it is Makkan. Al-Qurtubi gives names. It is Makkan, he says, in the view of al-Hasan, 'Ata', 'Ikrima and Jabir. From al-Hasan he then reports an exception: the words wa sabbih bi-hamdi rabbik, and exalt your Lord with praise, which stand in 40:55. Al-Hasan's stated reason is that the prayers were revealed in Madina.",
+            "bn": "সূরাটি কোথায় নাজিল হয়েছে, এ প্রশ্নে এখানে আনা তাফসীরগুলো মূল অংশ নিয়ে একমত, মতভেদ কয়েকটি আয়াত নিয়ে। ইবন কাসীর আর বাগাভী শুধু লেখেন, সূরাটি মাক্কী। কুরতুবী নাম ধরে ধরে বলেন। তাঁর ভাষায়, আল-হাসান, আতা, ইকরিমা ও জাবিরের মতে সূরাটি মাক্কী। তবে আল-হাসান থেকে তিনি একটি ব্যতিক্রমও জানান: ওয়া সাব্বিহ বিহামদি রাব্বিক, আর আপনার রবের প্রশংসাসহ তাসবীহ করুন। কথাটি আছে ৪০:৫৫ আয়াতে। আল-হাসান কারণও বলেছেন, তাঁর ভাষায়: নামাজ নাজিল হয়েছিল মদীনায়।"
+          },
+          {
+            "en": "Ibn 'Abbas and Qatada, al-Qurtubi continues, excepted two verses that came down in Madina: inna lladhina yujadiluna fi ayati llah, indeed those who dispute concerning the signs of Allah, and the verse after it. These are 40:56 and 40:57. He gives the surah's length as 85 verses, then adds that 82 was also said. He does not say where the shorter count divides the text differently, and he does not weigh one view of the exceptions against another. Neither question is settled here.",
+            "bn": "কুরতুবী আরও জানান, ইবন আব্বাস (রাঃ) ও কাতাদা দুটি আয়াতকে আলাদা করেছেন, যা নাজিল হয়েছে মদীনায়। একটি হলো ইন্নাল্লাযীনা ইউজাদিলূনা ফী আয়াতিল্লাহ, যারা আল্লাহর আয়াত নিয়ে বিতর্ক করে, আর অন্যটি তার পরের আয়াত। এ দুটি হলো ৪০:৫৬ ও ৪০:৫৭। সূরার আয়াতসংখ্যা তিনি বলেন ৮৫, সঙ্গে যোগ করেন যে ৮২-র কথাও বলা হয়েছে। ছোট গণনায় কোথায় আয়াত অন্যভাবে ভাগ হয়, তা তিনি বলেননি। ব্যতিক্রম নিয়ে একটি মতকে আরেকটির উপর প্রাধান্যও দেননি। এখানেও কোনো প্রশ্নের মীমাংসা করা হচ্ছে না।"
+          },
+          {
+            "en": "Two things can still be noticed without taking a side. The exceptions named by al-Hasan, and by Ibn 'Abbas and Qatada, all fall within three neighbouring verses, 40:55 to 40:57. And the subject of 40:56, disputing about Allah's signs, is not confined to that place. The surah raises it at 40:4, ma yujadilu fi ayati llahi illa lladhina kafaru, none disputes concerning the signs of Allah except those who disbelieve, and returns to it at 40:35 and 40:69. Wherever 40:56 came down, its theme runs through the surah from its fourth verse.",
+            "bn": "কোনো পক্ষ না নিয়েও দুটি বিষয় খেয়াল করা যায়। আল-হাসান যে ব্যতিক্রমের কথা বলেছেন, আর ইবন আব্বাস ও কাতাদা যেগুলোর কথা বলেছেন, সবই পড়েছে পাশাপাশি তিনটি আয়াতের ভেতরে, ৪০:৫৫ থেকে ৪০:৫৭। আর ৪০:৫৬ আয়াতের বিষয়, আল্লাহর আয়াত নিয়ে বিতর্ক, শুধু ওই জায়গায় আটকে নেই। সূরাটি এ প্রসঙ্গ তোলে ৪০:৪ আয়াতেই: মা ইউজাদিলু ফী আয়াতিল্লাহি ইল্লাল্লাযীনা কাফারূ, কাফিররা ছাড়া কেউ আল্লাহর আয়াত নিয়ে বিতর্ক করে না। তারপর আবার ফেরে ৪০:৩৫ ও ৪০:৬৯ আয়াতে। ৪০:৫৬ যেখানেই নাজিল হোক, এর বিষয়টি সূরার চতুর্থ আয়াত থেকেই গোটা সূরায় ছড়িয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called the Greatest Name",
+          "bn": "ইসমে আজম বলে বর্ণিত"
+        },
+        "p": [
+          {
+            "en": "Among the views on Ha Mim that the earlier articles did not treat is a line al-Qurtubi gives without comment: Ibn 'Abbas said, Ha Mim is Allah's greatest name, ismu llahi l-a'zam. Al-Baghawi records the same saying and names its route, as-Suddi from Ibn 'Abbas. Neither gives a fuller chain or a grading in the text fetched, and neither says in what sense two letters could be the greatest name. The saying is attributed, not explained, and nothing is added to it here.",
+            "bn": "হা-মীম নিয়ে যেসব মত আগের লেখাগুলোতে আসেনি, তার একটি কুরতুবী কোনো মন্তব্য ছাড়াই এক লাইনে দেন: ইবন আব্বাস (রাঃ) বলেছেন, হা-মীম আল্লাহর ইসমে আজম, সবচেয়ে মহান নাম। বাগাভীও কথাটি এনেছেন, আর এর সূত্রও জানিয়েছেন: সুদ্দী, ইবন আব্বাস থেকে। এখানে আনা পাঠে কেউই এর পূর্ণ সনদ বা মান উল্লেখ করেননি। দুটি হরফ কোন অর্থে ইসমে আজম হতে পারে, সেটাও কেউ বলেননি। কথাটি কার, তা জানা যায়, ব্যাখ্যা জানা যায় না। এখানেও এর সঙ্গে কিছু যোগ করা হচ্ছে না।"
+          },
+          {
+            "en": "The same Companion is credited with several accounts. Al-Qurtubi sets three sayings of Ibn 'Abbas side by side: the greatest name; Alif Lam Ra, Ha Mim and Nun as the letters of ar-Rahman, divided; and a name of Allah by which He swore. At-Tabari, giving chains, has the second through 'Ikrima and the third by another route, but his list at this verse does not include the greatest name. Al-Baghawi has the first through as-Suddi and the second through 'Ikrima.",
+            "bn": "একই সাহাবীর নামে এসেছে একাধিক বক্তব্য। কুরতুবী ইবন আব্বাসের তিনটি কথা পাশাপাশি রাখেন। প্রথমটি ইসমে আজমের কথা। দ্বিতীয়টি হলো, আলিফ-লাম-রা, হা-মীম আর নূন আর-রহমান নামের হরফ, ভাগ ভাগ করে আনা। তৃতীয়টি হলো, এটি আল্লাহর একটি নাম, যার শপথ তিনি করেছেন। তাবারী সনদসহ দ্বিতীয়টি আনেন ইকরিমার সূত্রে, তৃতীয়টি আরেক সূত্রে। কিন্তু এ আয়াতে তাঁর তালিকায় ইসমে আজমের কথা নেই। বাগাভী প্রথমটি আনেন সুদ্দীর সূত্রে, দ্বিতীয়টি ইকরিমার সূত্রে।"
+          },
+          {
+            "en": "Several sayings from one Companion, carried by different routes, are not a contradiction the commentators try to resolve; they record each with its route and leave it standing. The reports through 'Ikrima and Anas that al-Qurtubi raises to the Prophet ﷺ come without a full chain or a grading, as the 43:1 article notes, and nothing is built on them here either. As-Sa'di's caution, to assign no meaning without a basis in the Shari'a, stands beside all of these views, and this article takes no side among them.",
+            "bn": "একজন সাহাবী থেকে ভিন্ন ভিন্ন সূত্রে ভিন্ন ভিন্ন কথা এসেছে। তাফসীরকারেরা একে বিরোধ ধরে মেটানোর চেষ্টা করেননি। প্রতিটি কথা সূত্রসহ লিখে রেখেছেন, যেমন ছিল তেমন রেখে দিয়েছেন। কুরতুবী ইকরিমা ও আনাসের সূত্রে কিছু বর্ণনা নবী ﷺ পর্যন্ত পৌঁছিয়েছেন, তবে পূর্ণ সনদ বা মান ছাড়া। ৪৩:১ আয়াতের লেখায় তা বলা আছে, আর এখানেও সেগুলোর উপর কিছু দাঁড় করানো হচ্ছে না। শরীয়তের ভিত্তি ছাড়া কোনো অর্থ না বলার যে সতর্কতা সা'দী দেখিয়েছেন, তা এসব মতের পাশেই দাঁড়িয়ে আছে। এ লেখা এদের কোনোটির পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ha for Hakim, Mim for Malik",
+          "bn": "হা-তে হাকীম, মীমে মালিক"
+        },
+        "p": [
+          {
+            "en": "A second reading that the earlier articles did not cover takes each letter as the first sound of a group of divine names. Al-Qurtubi credits it to 'Ata' al-Khurasani: the ha opens His names Hamid, Hannan, Halim and Hakim, and the mim opens His names Malik, Majid, Mannan, Mutakabbir and Musawwir. On this view the two letters do not spell a word. Each stands at the head of names of Allah that begin with it.",
+            "bn": "আগের লেখাগুলোতে আসেনি এমন আরেকটি ব্যাখ্যায় প্রতিটি হরফকে ধরা হয় আল্লাহর একগুচ্ছ নামের প্রথম ধ্বনি হিসেবে। কুরতুবী এটি আতা আল-খুরাসানীর নামে আনেন। তাঁর মতে হা দিয়ে শুরু আল্লাহর নাম হামীদ, হান্নান, হালীম ও হাকীম। আর মীম দিয়ে শুরু তাঁর নাম মালিক, মাজীদ, মান্নান, মুতাকাব্বির ও মুসাওয়ির। এ মতে হরফ দুটি মিলে কোনো শব্দ গড়ে না। প্রতিটি হরফ দাঁড়িয়ে আছে আল্লাহর সেইসব নামের মাথায়, যেগুলো ওই হরফ দিয়ে শুরু।"
+          },
+          {
+            "en": "Al-Baghawi gives the same idea and names two who held it, Sa'id ibn Jubayr and 'Ata' al-Khurasani. His lists are not the same. For ha he has Hakim, Hamid, Hayy, Halim and Hannan, so al-Hayy, the Living, appears in his list and not in al-Qurtubi's. For mim he has three names, Malik, Majid and Mannan, where al-Qurtubi has five, adding Mutakabbir and Musawwir. Neither commentator remarks on the difference, and neither ranks this reading above the others he records.",
+            "bn": "বাগাভীও একই ধারণা আনেন, আর এ মতের দুজন ধারকের নাম বলেন: সাঈদ ইবন জুবাইর ও আতা আল-খুরাসানী। তবে তাঁর তালিকা হুবহু এক নয়। হা-এর জন্য তিনি বলেন হাকীম, হামীদ, হাইয়, হালীম ও হান্নান। ফলে আল-হাইয়, চিরঞ্জীব, নামটি তাঁর তালিকায় আছে, কুরতুবীর তালিকায় নেই। মীম-এর জন্য তাঁর তালিকায় তিনটি নাম, মালিক, মাজীদ ও মান্নান। কুরতুবীর তালিকায় সেখানে পাঁচটি, বাড়তি দুটি মুতাকাব্বির ও মুসাওয়ির। এই পার্থক্য নিয়ে কেউ কিছু বলেননি। নিজের আনা অন্য মতগুলোর উপর এ মতকে কেউ প্রাধান্যও দেননি।"
+          },
+          {
+            "en": "Al-Qurtubi supports 'Ata''s reading with a report from Anas, raised to the Prophet ﷺ, about a Bedouin who asked what Ha Mim meant. It comes without a chain or a grading in the text consulted, so it is only mentioned. This article does not adopt it, but its instinct can be noticed: it looked for Allah's names in the smallest unit of the Book, and the next two verses supply such names in full, al-'Aziz and al-'Alim in 40:2, and in 40:3 the forgiver of sin and acceptor of repentance.",
+            "bn": "আতার এ ব্যাখ্যার সমর্থনে কুরতুবী আনাসের (রাঃ) সূত্রে একটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো। বিষয় হলো, এক বেদুইন জানতে চেয়েছিল হা-মীমের অর্থ কী। এখানে আনা পাঠে এর কোনো সনদ বা মান নেই, তাই কেবল উল্লেখ রইল। এ লেখা মতটি গ্রহণ করছে না। তবে এর ঝোঁকটা লক্ষ করার মতো। এ মত কিতাবের সবচেয়ে ছোট এককেও আল্লাহর নাম খুঁজেছে। আর পরের দুটি আয়াতেই সে নামগুলো পুরোপুরি এসে গেছে: ৪০:২ আয়াতে আল-আযীয ও আল-আলীম, আর ৪০:৩ আয়াতে গুনাহ মাফকারী, তওবা কবুলকারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What to Call the Seven",
+          "bn": "সাতটিকে কী নামে ডাকা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's note that some of the early generations preferred Al Ha Mim to al-hawamim is given at 43:1. Al-Qurtubi, opening this surah, records the grammarians on the same question. Al-Jawhari and Abu 'Ubayda say that Al Ha Mim are surahs in the Qur'an. Al-Farra' explains the phrase: it is like saying Al so-and-so, the family of so-and-so, as though the whole surah were traced by lineage to Ha Mim. The seven are named as kin.",
+            "bn": "আগের যুগের কেউ কেউ 'হাওয়ামীম' না বলে 'আলে হা-মীম' বলা পছন্দ করতেন, ইবন কাসীরের এ কথা ৪৩:১ আয়াতের লেখায় আছে। এই সূরার শুরুতে কুরতুবী একই প্রশ্নে ব্যাকরণবিদদের কথা তুলে ধরেন। জাওহারী ও আবু উবাইদা বলেন, আলে হা-মীম কুরআনের কয়েকটি সূরা। ফাররা শব্দবন্ধটি বুঝিয়ে দেন: এ যেন 'অমুকের পরিবার' বলার মতো, যেন গোটা সূরাটিকে বংশসূত্রে হা-মীমের সঙ্গে জুড়ে দেওয়া হয়েছে। সাতটি সূরাকে এভাবে ডাকা হয় একই পরিবারের সদস্য হিসেবে।"
+          },
+          {
+            "en": "The other plural, al-hawamim, gets a sharper verdict in al-Qurtubi's text: as the common people say it, it is not of the speech of the Arabs. Abu 'Ubayda allows that al-hawamim names surahs of the Qur'an, but calls it a plural formed against the rule, and says it is better to gather them as dhawat Ha Mim, those that have Ha Mim. Al-Qurtubi also cites ad-Darimi's Musnad for the name the brides: there Mis'ar relays it from Sa'd ibn Ibrahim, a step behind the saying of Mis'ar given at 43:1. It reports what the surahs were called, not a word of the Prophet ﷺ.",
+            "bn": "অন্য বহুবচন 'হাওয়ামীম' নিয়ে কুরতুবীর পাঠে রায়টা আরও কড়া: সাধারণ মানুষ যেভাবে বলে, তা আরবদের ভাষা নয়। আবু উবাইদা মানেন যে 'হাওয়ামীম' দিয়ে কুরআনের সূরাগুলোকেই বোঝানো হয়, তবে বলেন এ বহুবচন নিয়মমাফিক নয়। তাঁর মতে ভালো হলো এদের 'যাওয়াতু হা-মীম' বলা, অর্থাৎ যেসব সূরায় হা-মীম আছে। 'নববধূ' নামটির জন্য কুরতুবী দারিমীর মুসনাদের বরাতও দেন। সেখানে মিসআর কথাটি বর্ণনা করেন সা'দ ইবন ইবরাহীম থেকে। ৪৩:১ আয়াতের লেখায় যে মিসআরের নিজের কথা হিসেবে এসেছে, এটি তার চেয়ে এক ধাপ পেছনে যায়। এ বর্ণনা জানায় সূরাগুলোকে কী বলা হতো, এটি নবী ﷺ-এর বাণী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mosque Built for Them",
+          "bn": "তাদের জন্য গড়া মসজিদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds a report from Abu 'Ubayd, through al-Ashja'i and Mis'ar ibn Kidam, from someone Mis'ar does not name. A man saw Abu d-Darda' building a mosque and asked what it was. He answered: I am building it for the sake of Al Ha Mim. The chain has an unnamed link, and Ibn Kathir gives no grading. Ibn Kathir then offers two guesses, each introduced with may be: that this is the mosque attributed to Abu d-Darda' inside the citadel of Damascus, and that its preservation is owed to its blessing and the blessing of what it was built for.",
+            "bn": "ইবন কাসীর আবু উবাইদ থেকে আরেকটি বর্ণনা আনেন। সূত্র আশজাঈ ও মিসআর ইবন কিদাম, আর মিসআর যাঁর কাছে শুনেছেন, তাঁর নাম বলেননি। এক লোক আবু দারদাকে (রাঃ) একটি মসজিদ বানাতে দেখে জিজ্ঞেস করল, এটা কী? তিনি বললেন, আমি এটা বানাচ্ছি আলে হা-মীমের জন্য। সনদে একজন বর্ণনাকারীর নাম নেই, আর ইবন কাসীর এর কোনো মান বলেননি। এরপর ইবন কাসীর 'হতে পারে' বলে দুটি অনুমান করেন। একটি হলো, এটি দামেস্কের দুর্গের ভেতরে আবু দারদার নামে পরিচিত মসজিদটি হতে পারে। অন্যটি হলো, এর টিকে থাকা হতে পারে এর বরকতে, আর যে উদ্দেশ্যে এটি বানানো হয়েছিল তার বরকতে।"
+          },
+          {
+            "en": "For the second guess he gives a reason: the phrase, he says, points to victory over enemies, and he links it to the watchword report discussed at 43:1. Both are his conjecture, marked as such, and nothing is drawn from them. He also relays, from al-Bazzar's Musnad, a report through 'Abd ar-Rahman ibn Abi Bakr al-Mulayki, raised to the Prophet ﷺ, on a merit of reciting Ayat al-Kursi with this surah's opening. He sets remarks on its chain beside it; no grading was confirmed on a collection page fetched for this verse, so it is mentioned, not quoted.",
+            "bn": "দ্বিতীয় অনুমানের পক্ষে তিনি একটা কারণ দেন: তাঁর মতে কথাটি শত্রুর বিরুদ্ধে বিজয়ের ইঙ্গিত দেয়। সঙ্গে তিনি সেই সংকেতধ্বনির বর্ণনার সঙ্গে এর যোগ টানেন, যার আলোচনা আছে ৪৩:১ আয়াতে। দুটিই তাঁর অনুমান, তিনি নিজেই সেভাবে বলেছেন, আর এর থেকে কিছু টানা হচ্ছে না। ইবন কাসীর বাযযারের মুসনাদ থেকে আরেকটি বর্ণনাও আনেন। সূত্র আবদুর রহমান ইবন আবী বকর আল-মুলাইকী, আর বর্ণনাটি নবী ﷺ পর্যন্ত পৌঁছানো। বিষয় হলো, আয়াতুল কুরসীর সঙ্গে এ সূরার শুরুর অংশ পড়ার একটি ফজিলত। এর সনদ নিয়ে কিছু মন্তব্যও তিনি পাশে রাখেন। এ আয়াতের জন্য দেখা কোনো হাদীসগ্রন্থের পাতায় এর মান নিশ্চিত হয়নি। তাই এটি শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi, opening the surah, relays more on the same family: two sayings raised to the Prophet ﷺ that he credits to ath-Tha'labi, a report from Anas raised in the same way, and a dream about the seven surahs told through Muhammad ibn Qays. None carries a full chain or a grading in the text consulted, and each is only named. Apart from the watchword report given at 43:1, which is not about this verse, no commentary fetched here attaches a sound hadith to it.",
+            "bn": "সূরার শুরুতে কুরতুবী এই পরিবার নিয়ে আরও কিছু আনেন। সা'লাবীর বরাতে নবী ﷺ পর্যন্ত পৌঁছানো দুটি উক্তি, আনাসের (রাঃ) সূত্রে একইভাবে পৌঁছানো একটি বর্ণনা, আর মুহাম্মাদ ইবন কায়সের সূত্রে সাতটি সূরা নিয়ে একটি স্বপ্নের কাহিনি। এখানে আনা পাঠে এদের কোনোটিরই পূর্ণ সনদ বা মান নেই, তাই প্রতিটির শুধু নাম নেওয়া হলো। ৪৩:১ আয়াতের লেখায় যে সংকেতধ্বনির বর্ণনা আছে, তা এ আয়াত নিয়ে নয়। সেটি বাদ দিলে এখানে আনা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verses From Forgiveness",
+          "bn": "ক্ষমা থেকে দুই আয়াত দূরে"
+        },
+        "p": [
+          {
+            "en": "What does a reader carry from all this into the surah itself? First, a habit. On where three verses came down, on what Ha Mim means and on the reports about the family, the commentators name who said what and leave the open questions open. A reader can do the same: hold a question unresolved without forcing an answer, and without letting it keep them from what is plain. Much is plain at once. In 40:2 the Book is from Allah, the Mighty, the Knowing; in 40:3 He is the forgiver of sin and acceptor of repentance.",
+            "bn": "এত কিছুর পর সূরার ভেতরে পাঠক কী নিয়ে ঢুকবেন? প্রথমত, একটা অভ্যাস। তিনটি আয়াত কোথায় নাজিল হলো, হা-মীমের অর্থ কী, এই পরিবার নিয়ে বর্ণনাগুলোর মান কী, এসব প্রশ্নে তাফসীরকারেরা জানিয়ে দেন কে কী বলেছেন, আর খোলা প্রশ্ন খোলাই রাখেন। পাঠকও তা-ই করতে পারেন। জোর করে উত্তর না বানিয়ে প্রশ্নটা ঝুলিয়ে রাখা যায়, আর সে প্রশ্নকে স্পষ্ট বিষয় থেকে দূরে সরিয়ে রাখার অজুহাতও বানাতে হয় না। স্পষ্ট বিষয় আসে সঙ্গে সঙ্গেই। ৪০:২ আয়াতে কিতাব আসে আল্লাহর কাছ থেকে, যিনি পরাক্রমশালী, সর্বজ্ঞ। ৪০:৩ আয়াতে তিনি গুনাহ মাফকারী, তওবা কবুলকারী।"
+          },
+          {
+            "en": "Second, a warning kept in its place. The surah soon speaks of those who dispute Allah's signs, of Pharaoh, and of earlier nations seized for their denial. Those verses describe what the text describes. They license nothing against any living person or community; their first address is to the one reciting them. Whoever opens Ghafir at Ha Mim stands two verses from a name of forgiveness, and that is the order in which the surah asks to be read: first the door, then the Book, then the One who forgives.",
+            "bn": "দ্বিতীয়ত, সতর্কবাণীকে তার নিজের জায়গায় রাখা। একটু পরেই সূরাটি বলবে আল্লাহর আয়াত নিয়ে বিতর্ককারীদের কথা, ফিরআউনের কথা, আর আগের সেই জাতিগুলোর কথা, যাদের অস্বীকারের কারণে পাকড়াও করা হয়েছিল। এসব আয়াত শুধু ততটুকুই বলে, যতটুকু আয়াতে আছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এরা কোনো অনুমতি দেয় না। এদের প্রথম সম্বোধন যে তিলাওয়াত করছে, তার প্রতি। হা-মীম দিয়ে যে গাফির খোলে, সে ক্ষমার একটি নাম থেকে মাত্র দুই আয়াত দূরে। সূরাটি এই ক্রমেই পড়তে বলে: আগে দরজা, তারপর কিতাব, তারপর সেই সত্তা, যিনি ক্ষমা করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "40:3": {
     "sections": [
       {

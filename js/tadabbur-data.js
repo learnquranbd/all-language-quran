@@ -52769,6 +52769,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hear the Qur'an's warnings as addressed to yourself: fear the lasting punishment more than any disgrace before people, and ask Allah's protection from both.",
     "lessonBn": "কুরআনের সতর্কবাণী নিজের দিকে ফিরিয়ে শুনুন: মানুষের সামনে যেকোনো অপমানের চেয়ে স্থায়ী শাস্তিকে বেশি ভয় করুন, আর দুটো থেকেই আল্লাহর আশ্রয় চান।"
+  },
+  "40:1": {
+    "reflectionEn": "Ha Mim. Two letters open a surah that is known by more than one name. It is called Ghafir, the Forgiver, and two verses later Allah is named the Forgiver of sin and Acceptor of repentance. It is also called al-Mu'min, the Believer, and further in, a man who had hidden his faith speaks up when a messenger's life is threatened. So the door is two letters whose meaning no one is told, and behind it wait forgiveness and courage. I do not have to understand everything before I begin; I have to begin. Which do I need more as I open it today: a Forgiver for what I carry, or a believer's courage for what I have kept silent?",
+    "reflectionBn": "হা-মীম। দুটি হরফ দিয়ে খুলছে এমন এক সূরা, যাকে একাধিক নামে চেনা হয়। এর এক নাম গাফির, মানে ক্ষমাকারী। আর দুই আয়াত পরেই আল্লাহকে বলা হয়েছে গুনাহ মাফকারী, তওবা কবুলকারী। এর আরেক নাম আল-মুমিন, মানে ঈমানদার। সূরার ভেতরে একটু এগোলেই দেখা যায়, যে লোক এতদিন নিজের ঈমান লুকিয়ে রেখেছিল, একজন রাসূলের প্রাণ যখন হুমকির মুখে, তখন সে মুখ খোলে। দরজাটা তাহলে দুটি হরফ, যার অর্থ কাউকে বলে দেওয়া হয়নি। আর তার ওপারে অপেক্ষা করছে মাগফিরাত আর সাহস। সব বুঝে নিয়ে তবেই শুরু করতে হবে, ব্যাপারটা এমন নয়। শুরুটা করতে হবে। আজ সূরাটি খুলতে গিয়ে আমার কোনটা বেশি দরকার? যে বোঝা বয়ে বেড়াচ্ছি, তার জন্য ক্ষমাকারীর দুয়ার? নাকি যে কথা এতদিন চেপে রেখেছি, তা বলার মতো একজন মুমিনের সাহস?",
+    "pointsEn": [
+      "Is there a sin I still carry as though no Forgiver were waiting a few verses away?",
+      "Do I put off reading the Qur'an until I feel ready to understand it, or do I begin and let understanding come?",
+      "When did I last stay silent where a word for the truth was owed, and what was I afraid of losing?",
+      "If I named a surah for what it has given me, which surah would it be, and what would I call it?",
+      "Some questions about this surah were left open by those who knew most. Can I leave a question open without letting it keep me from what is plain?"
+    ],
+    "pointsBn": [
+      "এমন কোনো গুনাহ কি এখনো বয়ে বেড়াচ্ছি, যেন কয়েক আয়াত দূরে কোনো ক্ষমাকারী অপেক্ষা করছেন না?",
+      "বোঝার মতো তৈরি হয়েছি মনে না হওয়া পর্যন্ত কি কুরআন পড়া ফেলে রাখি? নাকি পড়া শুরু করি, আর বোঝাটা আসতে দিই?",
+      "শেষ কবে সত্যের পক্ষে একটা কথা বলা দরকার ছিল, অথচ চুপ করে ছিলাম? কী হারানোর ভয় ছিল তখন?",
+      "কোনো সূরা আমাকে যা দিয়েছে, সে অনুযায়ী যদি তার নাম রাখতাম, তবে সেটা কোন সূরা হতো, আর কী নাম দিতাম?",
+      "যাঁরা সবচেয়ে বেশি জানতেন, তাঁরাও এ সূরা নিয়ে কিছু প্রশ্ন খোলা রেখে গেছেন। আমি কি একটা প্রশ্ন খোলা রেখেও যা স্পষ্ট তার উপর আমল চালিয়ে যেতে পারি?"
+    ],
+    "lessonEn": "Begin reading even what you cannot explain: the surah that opens with two letters names Allah, two verses later, the Forgiver of sin and Acceptor of repentance.",
+    "lessonBn": "যা ব্যাখ্যা করতে পারেন না, তা দিয়েও পড়া শুরু করুন। দুটি হরফে খোলা এ সূরা দুই আয়াত পরেই আল্লাহকে ডাকে গুনাহ মাফকারী, তওবা কবুলকারী নামে।"
   }
 };
 
