@@ -6495,6 +6495,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:87": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Naming a Gift",
+          "bn": "সাত শব্দে একটি দানের ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad ataynaka sab'an min al-mathani wa-l-Qur'an al-'azim: and We have certainly given you seven of the oft-repeated and the great Qur'an. In Arabic it is seven words. The account of the people of al-Hijr has just closed at 15:84, with a people whose carved houses and earnings availed them nothing; it describes them, and licenses nothing against anyone living. 15:85 then turns to the Prophet ﷺ with the truth of creation, the coming Hour and a gracious pardon, and 15:86 names his Lord the Knowing Creator. Here the address stays with him, but it moves from command to gift.",
+            "bn": "ওয়া লাকাদ আতাইনাকা সাব'আম মিনাল মাসানী ওয়াল কুরআনাল আযীম: আমি তো আপনাকে দিয়েছি বারবার পঠিত সাতটি আর মহান কুরআন। আরবিতে সাতটি শব্দ। হিজরবাসীর কাহিনি এইমাত্র ১৫:৮৪ আয়াতে শেষ হয়েছে। পাহাড় কেটে বানানো ঘর আর জমানো উপার্জন তাদের কোনো কাজে আসেনি। আয়াতগুলো তাদের বর্ণনাই দেয়, আজকের কোনো মানুষের বিরুদ্ধে কিছু করার অনুমতি দেয় না। এরপর ১৫:৮৫ আয়াত নবী ﷺ-এর দিকে ফেরে: সৃষ্টি সত্যের উপর দাঁড়িয়ে, কিয়ামত আসছেই, কাজেই সুন্দরভাবে ক্ষমা করুন। ১৫:৮৬ আয়াত তাঁর রবকে বলে মহাস্রষ্টা, সর্বজ্ঞ। এখানেও কথা তাঁকেই বলা হচ্ছে, তবে আদেশ ছেড়ে এবার দানের কথা।"
+          },
+          {
+            "en": "The verb is ataynaka, We have given you, in the past tense: the gift is already in his hands, and wa-laqad makes the statement firm. As-Sa'di opens by saying Allah speaks here reminding His Messenger of a favour. Ibn Kathir reads the verse with the next: since We have given you the great Qur'an, do not look at the world and its adornment. That turn belongs to 15:88, which has its own article. This article stays with the gift itself: what the seven are, why they are called mathani, and what the great Qur'an adds.",
+            "bn": "ক্রিয়াটি আতাইনাকা, আমি আপনাকে দিয়েছি, অতীত কালে। মানে দানটা আগেই তাঁর হাতে পৌঁছে গেছে, আর ওয়া লাকাদ কথাটাকে পাকা করে। সা'দী শুরুতেই বলেন, আল্লাহ এখানে তাঁর রাসূলকে নিজের অনুগ্রহের কথা মনে করিয়ে দিচ্ছেন। ইবন কাসীর আয়াতটিকে পরেরটির সঙ্গে মিলিয়ে পড়েন: যেহেতু আপনাকে মহান কুরআন দিয়েছি, তাই দুনিয়া আর তার চাকচিক্যের দিকে তাকাবেন না। সেই প্রসঙ্গ ১৫:৮৮ আয়াতের, তার আলাদা প্রবন্ধ আছে। এ লেখা থাকবে দানটির কাছেই: সাতটি কী, তাদের মাসানী বলা হয় কেন, আর মহান কুরআন কথাটা কী যোগ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Long Suras, Counted",
+          "bn": "দীর্ঘ সাত সূরার হিসাব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir begins the question with a plain admission: wa-qad ukhtulifa fi s-sab' al-mathani, there is disagreement over what they are. The first view takes them as the seven long suras, as-sab' at-tuwal. Ibn Kathir names Ibn Mas'ud, Ibn 'Umar, Ibn 'Abbas, Mujahid, Sa'id ibn Jubayr, ad-Dahhak and others; at-Tabari lists their chains in turn, and al-Qurtubi counts Ibn Mas'ud, Ibn 'Umar, Sa'id ibn Jubayr and Mujahid among them. Six recur in every list given: al-Baqara, Al 'Imran, an-Nisa', al-Ma'ida, al-An'am and al-A'raf.",
+            "bn": "ইবন কাসীর প্রশ্নটা শুরু করেন সোজা স্বীকারোক্তি দিয়ে: সাব'উল মাসানী কী, তা নিয়ে মতভেদ আছে। প্রথম মত বলে, এগুলো দীর্ঘ সাতটি সূরা, আস-সাব'উত তুওয়াল। ইবন কাসীর এ মতের পক্ষে ইবন মাসউদ, ইবন উমার, ইবন আব্বাস (রাঃ), মুজাহিদ, সাঈদ ইবন জুবাইর, দাহহাকসহ আরও অনেকের নাম নেন। তাবারী তাঁদের সনদ একের পর এক সাজিয়ে দেন। কুরতুবীও ইবন মাসউদ, ইবন উমার, সাঈদ ইবন জুবাইর আর মুজাহিদকে এ দলে গোনেন। যত তালিকা এসেছে, সবগুলোতে ছয়টি আছে: বাকারা, আলে ইমরান, নিসা, মায়িদা, আন'আম আর আ'রাফ।"
+          },
+          {
+            "en": "The seventh is where the reports part. Ibn Kathir says Ibn 'Abbas and Sa'id ibn Jubayr named Yunus, and at-Tabari has Sa'id list Yunus more than once. Ibn Kathir also relays from Sufyan al-Anfal and Bara'a counted as one sura, and al-Qurtubi gives Ibn 'Abbas the same count, since no basmala stands between the two. At-Tabari even keeps the narrator Isra'il's admission, after six names: he mentioned the seventh, and I forgot it. Why mathani? Sa'id, asked in at-Tabari, says judgement and stories are repeated in them.",
+            "bn": "সপ্তমটিতে এসে বর্ণনাগুলো আলাদা হয়ে যায়। ইবন কাসীর বলেন, ইবন আব্বাস আর সাঈদ ইবন জুবাইর সূরা ইউনুসের নাম নিয়েছেন। তাবারীতেও সাঈদ একাধিকবার ইউনুসকে তালিকায় রাখেন। আবার ইবন কাসীর সুফইয়ান থেকে আনেন আনফাল আর বারাআকে একটি সূরা ধরে গোনার কথা। কুরতুবী ইবন আব্বাসের নামেও এই গণনা দেন, কারণ দুই সূরার মাঝে বিসমিল্লাহ নেই। তাবারী এমনকি বর্ণনাকারী ইসরাঈলের স্বীকারোক্তিও রেখে দিয়েছেন। ছয়টি নাম বলার পর তিনি বলেন: সপ্তমটিও বলেছিলেন, আমি ভুলে গেছি। মাসানী নাম কেন? তাবারীতে সাঈদকে জিজ্ঞেস করা হলে তিনি বলেন, এগুলোতে বিধান আর কাহিনি বারবার আসে।"
+          },
+          {
+            "en": "Others give the reason in their own words. Ibn Kathir has Sa'id say that obligations, legal limits, stories and rulings are set out in these suras. In al-Qurtubi, through a chain from an-Nasa'i, Ibn 'Abbas says lessons, rulings and limits were repeated in them. As-Sa'di puts this view first, calling it 'ala s-sahih, the correct view, and gives al-Fatiha only as the alternative. At-Tabari and al-Qurtubi settle on the reverse; both orders are kept here.",
+            "bn": "অন্যরা কারণটা নিজেদের ভাষায় বলেন। ইবন কাসীরের বর্ণনায় সাঈদ বলেন, এসব সূরায় ফরজ, হদ, কাহিনি আর বিধান খুলে বলা হয়েছে। কুরতুবীতে নাসায়ীর এক সনদে ইবন আব্বাস বলেন, এগুলোতে শিক্ষা, বিধান আর হদ বারবার এসেছে। সা'দী এই মতকেই আগে রাখেন এবং বলেন, সঠিক মত এটাই। সূরা ফাতিহাকে তিনি রাখেন বিকল্প হিসেবে। তাবারী আর কুরতুবী থামেন ঠিক উল্টো ক্রমে। এখানে দুই ক্রমই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Opening, Counted in Verses",
+          "bn": "আয়াতে গোনা সূরা ফাতিহা"
+        },
+        "p": [
+          {
+            "en": "The second view takes the seven as al-Fatiha, because it is seven verses. Ibn Kathir reports it from 'Umar, 'Ali, Ibn Mas'ud and Ibn 'Abbas, then from Ibrahim an-Nakha'i, Ibn Abi Mulayka, Shahr ibn Hawshab, al-Hasan al-Basri and Mujahid. Al-Baghawi gives 'Umar and 'Ali with Qatada, 'Ata', al-Hasan and Sa'id ibn Jubayr. Al-Qurtubi adds Abu Hurayra, ar-Rabi' ibn Anas and Abu l-'Aliya. Ibn Mas'ud, Ibn 'Abbas, Mujahid and Sa'id appear on both lists: different chains carry different statements from the same person, and the commentators record both.",
+            "bn": "দ্বিতীয় মত বলে, সাতটি হলো সূরা ফাতিহা, কারণ এর আয়াত সাতটি। ইবন কাসীর এ মত আনেন উমার, আলী, ইবন মাসউদ ও ইবন আব্বাস (রাঃ) থেকে, তারপর ইবরাহীম নাখঈ, ইবন আবী মুলাইকা, শাহর ইবন হাওশাব, হাসান বসরী ও মুজাহিদ থেকে। বাগাভী উমার আর আলীর সঙ্গে কাতাদা, আতা, হাসান ও সাঈদ ইবন জুবাইরের নাম দেন। কুরতুবী যোগ করেন আবু হুরাইরা, রাবী ইবন আনাস আর আবুল আলিয়াকে। খেয়াল করুন, ইবন মাসউদ, ইবন আব্বাস, মুজাহিদ আর সাঈদ দুই তালিকাতেই আছেন। একই ব্যক্তি থেকে ভিন্ন ভিন্ন সনদে ভিন্ন কথা এসেছে, আর তাফসীরকারেরা দুটোই লিখে রেখেছেন।"
+          },
+          {
+            "en": "At-Tabari preserves a scene. Sa'id ibn Jubayr asked Ibn 'Abbas about the verse. Ibn 'Abbas recited the Opening, counting bismillah ar-Rahman ar-Rahim as the seventh verse, and said: Allah brought it out for you and brought it out for no one before you. In another chain he says Allah set it aside for Muhammad ﷺ, stored it for them until He brought it out, and gave it to no one before him. Ibn Kathir has the same from Ibn 'Abbas: the basmala is the seventh verse, and Allah singled you out with it.",
+            "bn": "তাবারী একটা দৃশ্য ধরে রেখেছেন। সাঈদ ইবন জুবাইর ইবন আব্বাসকে আয়াতটি সম্পর্কে জিজ্ঞেস করলেন। ইবন আব্বাস ফাতিহা পড়ে শোনালেন, বিসমিল্লাহির রাহমানির রাহীমকে গুনলেন সপ্তম আয়াত হিসেবে। তারপর বললেন: আল্লাহ এটা তোমাদের জন্য বের করে দিয়েছেন, তোমাদের আগে আর কারও জন্য বের করেননি। আরেক সনদে তিনি বলেন, আল্লাহ এটাকে মুহাম্মাদ ﷺ-এর জন্য আলাদা করে রেখেছিলেন, তাঁদের জন্য জমিয়ে রেখে পরে বের করেছেন, তাঁর আগে কাউকে দেননি। ইবন কাসীরেও ইবন আব্বাস থেকে একই কথা: বিসমিল্লাহ সপ্তম আয়াত, আর আল্লাহ এটা দিয়ে তোমাদের বিশেষভাবে সম্মানিত করেছেন।"
+          },
+          {
+            "en": "This side also argued from dating. At-Tabari reports that when Abu l-'Aliya was told ad-Dahhak held the long suras, he answered that this sura came down as seven of the mathani when nothing of the long suras had yet been revealed; ar-Rabi' ibn Anas, who relays from him, says the same in another chain. Al-Qurtubi records the objection from a group, that the verse is Meccan and none of the long suras existed yet, and the answer given: Allah sent the Qur'an to the lowest heaven and then in portions, so what was there was as if already given to him, though not yet revealed.",
+            "bn": "এ পক্ষ সময়ের হিসাব থেকেও যুক্তি দিয়েছে। তাবারী জানান, আবুল আলিয়াকে যখন বলা হলো দাহহাক দীর্ঘ সূরাগুলোর কথা বলেন, তিনি জবাব দিলেন: এ সূরা মাসানীর সাতটি হয়ে নাযিল হয়েছে তখন, যখন দীর্ঘ সূরাগুলোর কিছুই নাযিল হয়নি। তাঁর কাছ থেকে বর্ণনাকারী রাবী ইবন আনাসও আরেক সনদে একই কথা বলেন। কুরতুবী একদলের আপত্তিটা লিখেছেন: আয়াত মক্কায় নাযিল, তখনো দীর্ঘ সূরার কিছুই আসেনি। জবাবও দিয়েছেন। আল্লাহ পুরো কুরআন আগে দুনিয়ার আসমানে নামিয়েছেন, তারপর অল্প অল্প করে। কাজেই যা সেখানে পৌঁছে গেছে, তা যেন মুহাম্মাদ ﷺ-কে দেওয়াই হয়ে গেছে, যদিও তাঁর উপর তখনো নাযিল হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sura Promised Before the Door",
+          "bn": "দরজা পেরোনোর আগে প্রতিশ্রুত সূরা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir notes that al-Bukhari placed two hadiths at this verse, naming them without numbers; both are on the quranx pages. In Bukhari 4703, Abu Sa'id ibn al-Mu'alla was praying when the Prophet ﷺ passed and called him, and he finished his prayer before coming. The Prophet ﷺ asked what had kept him and cited 8:24, the command to answer Allah and His Messenger. Then he offered to teach him the greatest sura in the Qur'an before leaving the mosque. As he went to leave, Abu Sa'id reminded him, and he named al-hamdu lillahi rabbi l-'alamin.",
+            "bn": "ইবন কাসীর জানান, বুখারী এ আয়াতের অধীনে দুটি হাদীস রেখেছেন। তিনি নম্বর দেননি, তবে দুটিই কুরানএক্সের পাতায় আছে। বুখারী ৪৭০৩-এ আবু সাঈদ ইবনুল মুআল্লা (রাঃ) নামাজ পড়ছিলেন। নবী ﷺ পাশ দিয়ে যেতে যেতে তাঁকে ডাকলেন, তিনি নামাজ শেষ করে তবে এলেন। নবী ﷺ জানতে চাইলেন, কী আটকে রেখেছিল, আর ৮:২৪ আয়াতের কথা মনে করিয়ে দিলেন, যেখানে আল্লাহ ও রাসূলের ডাকে সাড়া দিতে বলা হয়েছে। এরপর বললেন, মসজিদ থেকে বের হওয়ার আগে কুরআনের সবচেয়ে মহান সূরাটি শিখিয়ে দেবেন। বের হতে যাচ্ছেন, আবু সাঈদ মনে করিয়ে দিলেন। তিনি বললেন, আলহামদু লিল্লাহি রাব্বিল আলামীন।"
+          },
+          {
+            "en": "This, he said, is the seven mathani and the great Qur'an that he had been given. The second hadith, Bukhari 4704, is short enough to give whole: \"Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"The Um (substance) of the Qur'an is the seven oft-repeated verses (Al- Mathaini) and is the Great Qur'an (i.e. Surat-al-Fatiha).\" Al-Bukhari placed both in his Sahih. Ibn Kathir's verdict follows at once: this is a nass, an explicit text, that al-Fatiha is the seven mathani and the great Qur'an.",
+            "bn": "তিনি বললেন, এটাই সাব'উল মাসানী, বারবার পঠিত সাতটি, আর সেই মহান কুরআন, যা তাঁকে দেওয়া হয়েছে। দ্বিতীয় হাদীসটি, বুখারী ৪৭০৪, এত ছোট যে পুরোটাই তুলে দেওয়া যায়। আবু হুরাইরা (রাঃ) বলেন, রাসূলুল্লাহ ﷺ বলেছেন: \"উম্মুল কুরআন, সেটাই সাব'উল মাসানী আর মহান কুরআন।\" বুখারী দুটিকেই তাঁর সহীহ গ্রন্থে রেখেছেন। ইবন কাসীরের রায় সঙ্গে সঙ্গে আসে: এ হলো নাস, অর্থাৎ স্পষ্ট বক্তব্য যে ফাতিহাই সাব'উল মাসানী আর মহান কুরআন।"
+          },
+          {
+            "en": "At-Tirmidhi has the same naming. In Tirmidhi 3124, from Abu Hurayra: \"Al-Hamdulillah is Umm Al-Qur'an and Umm Al-Kitab and the seven oft-repeated.\" At-Tirmidhi grades it hasan sahih, and al-Qurtubi reports that grading and calls the hadith a text. Tirmidhi 2875, also graded hasan sahih, tells how the Prophet ﷺ called Ubayy ibn Ka'b during prayer, then asked him what he recited in prayer. Ubayy recited Umm al-Qur'an, and the Prophet ﷺ swore that nothing like it was revealed in the Tawrah, the Injil, the Zabur or the Furqan.",
+            "bn": "তিরমিযীতেও একই নামকরণ। তিরমিযী ৩১২৪-এ আবু হুরাইরা (রাঃ) থেকে: \"আলহামদু লিল্লাহ হলো উম্মুল কুরআন, উম্মুল কিতাব আর বারবার পঠিত সাতটি।\" তিরমিযী একে হাসান সহীহ বলেছেন, কুরতুবীও সেই মান উল্লেখ করে হাদীসটিকে নাস বলেন। তিরমিযী ২৮৭৫-ও হাসান সহীহ। সেখানে আছে, নবী ﷺ নামাজরত উবাই ইবন কা'ব (রাঃ)-কে ডেকেছিলেন, পরে জানতে চাইলেন তিনি নামাজে কী পড়েন। উবাই উম্মুল কুরআন পড়লেন। নবী ﷺ কসম করে বললেন, তাওরাত, ইনজীল, যাবূর বা ফুরকানে এর মতো কিছু নাযিল হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Preferences, One Reconciliation",
+          "bn": "দুই পছন্দ, এক মীমাংসা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states his choice plainly: awla l-aqwal bi-s-sawab, the soundest view is that the seven mathani are the seven verses of Umm al-Kitab, li-sihhat al-khabar, because the report from the Messenger of Allah ﷺ is sound. He then lines up his chains for it, from Abu Hurayra, Ubayy ibn Ka'b and Abu Sa'id ibn al-Mu'alla. Al-Qurtubi takes the same side: the correct view is the first, because it is a text. When a text from the Prophet ﷺ is established and admits no other reading, he says, the matter stops there.",
+            "bn": "তাবারী নিজের পছন্দ সোজাসুজি বলেন: সবচেয়ে সঠিক মত হলো, সাব'উল মাসানী মানে উম্মুল কিতাবের সাতটি আয়াত। কারণ রাসূলুল্লাহ ﷺ থেকে এ বিষয়ে বর্ণনা সহীহ। তারপর তিনি এর পক্ষে আবু হুরাইরা, উবাই ইবন কা'ব আর আবু সাঈদ ইবনুল মুআল্লা থেকে নিজের সনদগুলো সাজিয়ে দেন। কুরতুবীও এ পক্ষে: প্রথম মতটাই সঠিক, কারণ তা নাস। তিনি বলেন, নবী ﷺ থেকে কোনো বিষয়ে এমন নাস প্রমাণিত হলে, যার অন্য ব্যাখ্যার সুযোগ নেই, সেখানেই থামতে হয়।"
+          },
+          {
+            "en": "Al-Qurtubi still leaves room: he recalls that calling al-Fatiha mathani does not stop the name being given to others. Al-Muyassar glosses the verse as the Opening of the Qur'an, seven verses repeated in every prayer, and Ma'arif al-Qur'an says most commentators hold that view. Ibn Kathir finds no contradiction at all. The hadith is a text that al-Fatiha is the seven mathani, but the long suras share the description, and so does the whole Qur'an, which 39:23 calls mathani. He compares it to the mosque founded on piety: the Prophet ﷺ pointed to his own mosque, though the verse came down about Quba'.",
+            "bn": "তবু কুরতুবী একটু জায়গা রাখেন। তিনি মনে করিয়ে দেন, ফাতিহাকে মাসানী বললে অন্য কিছুকে সে নামে ডাকা নিষেধ হয়ে যায় না। মুয়াসসার আয়াতের ব্যাখ্যা দেয় এভাবে: কুরআনের সূচনা সূরা, সাতটি আয়াত, যা প্রতি নামাজে বারবার পড়া হয়। মাআরিফুল কুরআন বলে, অধিকাংশ তাফসীরকারের মত এটাই। ইবন কাসীর এখানে কোনো বিরোধই দেখেন না। হাদীস স্পষ্ট বলে, ফাতিহাই সাব'উল মাসানী। কিন্তু দীর্ঘ সূরাগুলোরও এ গুণ আছে, পুরো কুরআনেরও আছে, ৩৯:২৩ আয়াত যাকে মাসানী বলেছে। তিনি তুলনা দেন তাকওয়ার উপর প্রতিষ্ঠিত মসজিদের সঙ্গে। নবী ﷺ নিজের মসজিদের দিকে ইশারা করেছিলেন, অথচ আয়াত নাযিল হয়েছিল কুবা মসজিদ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Meanings, or the Whole Book",
+          "bn": "সাত অর্থ, নাকি পুরো কিতাব"
+        },
+        "p": [
+          {
+            "en": "Two smaller views complete the list. Ziyad ibn Abi Maryam, in at-Tabari, Ibn Kathir and al-Qurtubi, took the seven as seven parts of what the Qur'an does: command, prohibition, glad tidings, warning, the striking of parables, the counting of blessings, and its news. The last view makes mathani the whole Qur'an. At-Tabari reports Abu Malik saying the whole Qur'an is mathani, Tawus saying all of it is repeated, and a report from Ibn 'Abbas citing 39:23. Ad-Dahhak, in at-Tabari, says Allah tells the one story many times. On this reading, al-Baghawi says, the seven are the Qur'an's seven sevenths.",
+            "bn": "আরও দুটি ছোট মত তালিকাটা পূর্ণ করে। তাবারী, ইবন কাসীর ও কুরতুবীতে যিয়াদ ইবন আবী মারইয়াম সাতটিকে ধরেছেন কুরআনের সাত রকম কাজ হিসেবে: আদেশ, নিষেধ, সুসংবাদ, সতর্কবাণী, উপমা দেওয়া, নিয়ামত গুনিয়ে দেওয়া আর খবর শোনানো। শেষ মত বলে, মাসানী মানে পুরো কুরআন। তাবারী আনেন আবু মালিকের কথা, পুরো কুরআনই মাসানী। তাউস বলেন, পুরোটাই বারবার আসে। ইবন আব্বাস থেকেও একটি বর্ণনা আছে, যেখানে তিনি ৩৯:২৩ আয়াত টেনে আনেন। তাবারীতে দাহহাক বলেন, আল্লাহ একই কাহিনি বহুবার বলেন। বাগাভী বলেন, এ ব্যাখ্যায় সাতটি মানে কুরআনের সাত ভাগ।"
+          },
+          {
+            "en": "Two further reports are only noted here. Al-Baghawi relays, through ath-Tha'labi's chain, a report from Thawban raised to the Prophet ﷺ about the long suras and the earlier scriptures; he names no collection and gives no grading, so nothing is built on it. At-Tabari and Ibn Kathir relay from Ibn 'Abbas a statement about what Musa (AS) was given of the long suras. It is his own saying, not raised to the Prophet ﷺ, and it is likewise left aside.",
+            "bn": "আরও দুটি বর্ণনার কথা এখানে শুধু উল্লেখ করা হলো। বাগাভী সা'লাবীর সনদে সাওবান (রাঃ) থেকে নবী ﷺ-এর নামে একটি বর্ণনা আনেন, বিষয় দীর্ঘ সূরাগুলো আর আগের কিতাবসমূহ। তিনি কোনো হাদীসগ্রন্থের নাম দেননি, মানও জানাননি, তাই এর উপর কিছু দাঁড় করানো হয়নি। তাবারী আর ইবন কাসীর ইবন আব্বাস থেকে একটি কথা আনেন, বিষয় দীর্ঘ সূরার কতগুলো মূসা (আঃ)-কে দেওয়া হয়েছিল। এটা ইবন আব্বাসের নিজের কথা, নবী ﷺ পর্যন্ত পৌঁছানো নয়। এটাও পাশে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Mathani: Folded Back Again",
+          "bn": "মাসানী কেন: বারবার ফিরে আসা"
+        },
+        "p": [
+          {
+            "en": "For al-Fatiha, the plainest reason is repetition in prayer. Al-Baghawi gives it from Ibn 'Abbas, al-Hasan and Qatada: it is repeated in the prayer and recited in every rak'a. In at-Tabari, Qatada says every rak'a, obligatory or voluntary, and al-Hasan, asked about the verse, recited the Opening to its end and said it is repeated in every reading. Al-Baghawi adds, under it is said, that it is divided between Allah and the servant in two halves, half praise and half supplication. The report he cites for this, from Abu Hurayra without naming a collection, is in Sahih Muslim 395, where Allah answers each verse as the servant recites it.",
+            "bn": "ফাতিহার বেলায় সবচেয়ে সহজ কারণ হলো নামাজে বারবার পড়া। বাগাভী এ কথা আনেন ইবন আব্বাস, হাসান আর কাতাদা থেকে: নামাজে এটা বারবার আসে, প্রতি রাকাতে পড়া হয়। তাবারীতে কাতাদা বলেন, প্রতি রাকাতে, ফরজ হোক বা নফল। হাসানকে আয়াতটি সম্পর্কে জিজ্ঞেস করা হলে তিনি পুরো ফাতিহা পড়ে শোনান, তারপর বলেন, প্রতিটি পাঠে এটা ফিরে ফিরে আসে। বাগাভী 'বলা হয়' কথাটি জুড়ে আরেকটি কারণ দেন: সূরাটি আল্লাহ আর বান্দার মাঝে দুই ভাগে ভাগ করা, অর্ধেক প্রশংসা, অর্ধেক দোয়া। এর পক্ষে তিনি আবু হুরাইরা থেকে যে বর্ণনা আনেন, তার হাদীসগ্রন্থের নাম বলেননি। সেটি আছে সহীহ মুসলিম ৩৯৫-এ, যেখানে বান্দা প্রতিটি আয়াত পড়ার সঙ্গে সঙ্গে আল্লাহ তার জবাব দেন।"
+          },
+          {
+            "en": "Al-Baghawi lists more. Al-Husayn ibn al-Fadl: it was revealed twice, once at Mecca and once at Medina. Mujahid: Allah kept it back and stored it for this community, giving it to no one else. Abu Zayd al-Balkhi derives it from thanaytu 'inani, I turned my reins back: it turns people of evil back from wrongdoing. Others say its opening is praise, thana'. At-Tabari mentions some grammarians who pointed to ar-Rahman ar-Rahim said twice. His own reading differs: mathani is the whole Qur'an, its verses following one another with breaks that show where one ends, and the seven are seven of those verses.",
+            "bn": "বাগাভী আরও কারণ গুনিয়ে দেন। হুসাইন ইবনুল ফাদল বলেন, সূরাটি দুবার নাযিল হয়েছে, একবার মক্কায়, একবার মদীনায়। মুজাহিদ বলেন, আল্লাহ এটাকে এ উম্মতের জন্য আলাদা করে জমিয়ে রেখেছেন, আর কাউকে দেননি। আবু যায়দ বালখী শব্দটা নেন সানাইতু ইনানী থেকে, মানে আমি লাগাম ঘুরিয়ে দিলাম। এ সূরা মন্দ লোকদের পাপ থেকে ফিরিয়ে আনে। কেউ বলেন, এর শুরুটাই প্রশংসা, সানা। তাবারী কয়েকজন ভাষাবিদের কথা আনেন, যাঁরা দেখিয়েছেন এতে আর-রাহমানির রাহীম দুবার আছে। তাবারীর নিজের ব্যাখ্যা আলাদা। মাসানী হলো পুরো কুরআন, যার আয়াত একটার পর একটা আসে, মাঝের বিরতি দেখিয়ে দেয় কোথায় একটা শেষ। সাতটি সেই আয়াতগুলোরই সাতটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Great Qur'an Adds",
+          "bn": "মহান কুরআন যা যোগ করে"
+        },
+        "p": [
+          {
+            "en": "Then wa-l-Qur'an al-'azim, and the great Qur'an. What does the and join? At-Tabari says it joins the rest of the Qur'an to the seven: We gave you seven verses of the Qur'an, and the remainder besides. He cites Mujahid, its remainder along with the seven, and ad-Dahhak, the whole Book. Al-Baghawi has the same from Ibn Mas'ud: the seven are the Opening, the great Qur'an is the rest. As-Sa'di calls it the general joined to the specific. Al-Qurtubi instead implies a phrase, and it is the great Qur'an, so al-Fatiha itself bears the name, holding the foundations of Islam.",
+            "bn": "এরপর ওয়াল কুরআনাল আযীম, আর মহান কুরআন। এই 'আর' কী জোড়ে? তাবারী বলেন, এটা সাতটির সঙ্গে বাকি কুরআনকে জোড়ে: আমি তোমাকে কুরআনের সাতটি আয়াত দিয়েছি, সঙ্গে বাকিটাও। তিনি মুজাহিদের কথা আনেন, সাতটির সঙ্গে বাকি কুরআন। দাহহাক বলেন, পুরো কিতাব। বাগাভী ইবন মাসউদ থেকে একই কথা আনেন: সাতটি হলো ফাতিহা, মহান কুরআন হলো বাকি অংশ। সা'দী বলেন, এ হলো বিশেষের পর সাধারণকে জোড়া। কুরতুবী আবার এখানে একটি উহ্য বাক্য ধরেন: আর সেটাই মহান কুরআন। তাতে ফাতিহা নিজেই এ নাম পায়, কারণ ইসলামের মূল কথাগুলো এতে আছে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi also allow that the and is muqhama, inserted without adding a second thing. Ma'arif al-Qur'an reads it as explanatory, so that al-Fatiha is in a way the whole Qur'an, the basic principles of Islam merged in it. As-Sa'di draws the consequence: whoever was given the great Qur'an with the seven was given the best thing people compete for and the greatest thing believers rejoice in, and he cites 10:58. What follows from that, the gaze that should not wander, belongs to 15:88. Here the gift is simply named, and one of its candidates is recited in every rak'a.",
+            "bn": "কুরতুবী আর বাগাভী এটাও মানেন যে এই 'আর' হয়তো মুকহামা, বাড়তি বসানো, নতুন কিছু যোগ করে না। মাআরিফুল কুরআন একে ব্যাখ্যামূলক ধরে। তাতে ফাতিহা এক অর্থে পুরো কুরআন, কারণ ইসলামের মূলনীতিগুলো এতে মিশে আছে। সা'দী এখান থেকে সিদ্ধান্ত টানেন: যাঁকে সাতটির সঙ্গে মহান কুরআন দেওয়া হয়েছে, তাঁকে দেওয়া হয়েছে সেই শ্রেষ্ঠ জিনিস, যা পেতে মানুষ পাল্লা দেয়, আর মুমিনের আনন্দের সবচেয়ে বড় উপলক্ষ। প্রমাণে তিনি ১০:৫৮ আয়াত আনেন। এর পরের কথা, চোখ যেন অন্যদিকে না যায়, সেটা ১৫:৮৮ আয়াতের বিষয়। এখানে শুধু দানটির নাম বলা হলো, আর তার একটি দাবিদার প্রতি রাকাতে পড়া হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "15:88": {
     "sections": [
       {

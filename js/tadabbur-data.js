@@ -46597,6 +46597,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not mistake a long night of heedlessness for safety. An ending can come in a few words, so heed the warning while there is still time to turn.",
     "lessonBn": "গাফলতির দীর্ঘ রাতকে নিরাপত্তা ভেবে ভুল করবেন না। পরিণতি আসতে পারে অল্প কয়েকটি শব্দে, তাই ফিরে আসার সময় থাকতেই সতর্কবাণীতে কান দিন।"
+  },
+  "15:87": {
+    "reflectionEn": "The story of a people who carved their homes from rock, and whose earnings availed them nothing, has just closed. Now Allah turns to His Messenger and names a gift: seven of the oft-repeated, and the great Qur'an. What the seven are is disputed. Many say the Opening, the surah recited in every unit of prayer; others say the seven long surahs. Either way, the gift is speech from Allah, given to be recited again and again. I can say the Opening many times a day and hear it no more than a doorbell. This verse counts it as wealth. When I recite what I was given, do I receive it as a gift, or wave it through as a habit?",
+    "reflectionBn": "পাহাড় কেটে ঘর বানাত যে জাতি, যাদের উপার্জন শেষে কোনো কাজে আসেনি, তাদের কাহিনি এইমাত্র শেষ হলো। এবার আল্লাহ তাঁর রাসূলের দিকে ফিরে একটি দানের কথা বলেন: বারবার পঠিত সাতটি, আর মহান কুরআন। সাতটি আসলে কী, তা নিয়ে মতভেদ আছে। অনেকে বলেন সূরা ফাতিহা, যা নামাজের প্রতিটি রাকাতে পড়া হয়। কেউ বলেন দীর্ঘ সাতটি সূরা। যেটাই হোক, দানটা আল্লাহর কালাম, বারবার তিলাওয়াতের জন্যই দেওয়া। দিনে কতবার ফাতিহা পড়ি, অথচ দরজার ঘণ্টির মতো কানে আসে আর চলে যায়। এ আয়াত একে সম্পদ বলে গোনে। যা আমাকে দেওয়া হয়েছে, পড়ার সময় আমি কি তা দান হিসেবে গ্রহণ করি, নাকি অভ্যাসের মতো পার করে দিই?",
+    "pointsEn": [
+      "The last time I recited the Opening in prayer, which of its seven verses did I actually hear?",
+      "If this verse counts the Qur'an as a gift, what do I usually count as my wealth instead?",
+      "Which verse do I repeat so often that I have stopped asking what it asks of me?",
+      "How would my next prayer change if I recited the Opening as someone receiving it for the first time?",
+      "Where in my day could I give the Qur'an the attention I already give to what I value most?"
+    ],
+    "pointsBn": [
+      "শেষবার নামাজে ফাতিহা পড়ার সময় এর সাতটি আয়াতের কোনটি আমি সত্যিই শুনেছি?",
+      "এ আয়াত কুরআনকে দান বলে গোনে। আমি সাধারণত কোন জিনিসকে নিজের সম্পদ বলে গুনি?",
+      "কোন আয়াত আমি এত বেশি পড়ি যে সেটা আমার কাছে কী চায়, তা জিজ্ঞেস করাই ছেড়ে দিয়েছি?",
+      "পরের নামাজে ফাতিহা যদি এমনভাবে পড়ি যেন প্রথমবার হাতে পেলাম, নামাজটা কেমন বদলে যাবে?",
+      "দিনের কোন সময়টায় কুরআনকে সেই মনোযোগ দিতে পারি, যা এখন আমার সবচেয়ে প্রিয় জিনিসগুলো পায়?"
+    ],
+    "lessonEn": "Count the Qur'an, and the Opening you repeat in every prayer, among the greatest gifts you hold, and recite it as one receiving a gift, not keeping a habit.",
+    "lessonBn": "কুরআনকে, আর প্রতিটি নামাজে যে ফাতিহা বারবার পড়েন তাকে, নিজের সবচেয়ে বড় দানগুলোর মধ্যে গুনুন। পড়ুন দান গ্রহণের মন নিয়ে, অভ্যাস রক্ষার মন নিয়ে নয়।"
   }
 };
 
