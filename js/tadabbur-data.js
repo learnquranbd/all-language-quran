@@ -51251,6 +51251,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Excuses have a season, and 'I did not know' shelters no one once the knowing arrives; learn now what you will be asked about, and set things right while you still can.",
     "lessonBn": "ওজরের একটা সময় আছে। জানা যখন চোখের সামনে এসে যায়, তখন 'আমি জানতাম না' কাউকে আড়াল দেয় না। যা নিয়ে জিজ্ঞাসা করা হবে তা এখনই শিখে নিন, আর সময় থাকতেই শুধরে নিন।"
+  },
+  "31:31": {
+    "reflectionEn": "A ship heavy with cargo rests on water that a pebble would sink straight through. The verse asks whether we have seen this, and says the ships run through the sea by the favour of Allah, so that He may show us some of His signs. Then it names who will actually see them: everyone deeply patient and deeply grateful. Many people stand at the harbour; fewer read what is in front of them. Patience keeps a person steady when the water turns, gratitude keeps him remembering when it is calm, and together they keep the eye open. What carries me every day without my noticing it? And when I do notice, is my first word thanks, or only relief?",
+    "reflectionBn": "মালবোঝাই জাহাজ ভেসে থাকে এমন পানির উপর, যেখানে ছোট্ট একটা নুড়িও সোজা তলিয়ে যায়। আয়াতটি জিজ্ঞেস করে, আমরা কি এটা দেখি না? জাহাজগুলো সাগরে চলে আল্লাহর অনুগ্রহে, যেন তিনি আমাদের তাঁর কিছু নিদর্শন দেখান। তারপর আয়াতটি বলে দেয়, নিদর্শনগুলো আসলে চোখে পড়ে কাদের: যারা অনেক ধৈর্যশীল, অনেক কৃতজ্ঞ। বন্দরে দাঁড়িয়ে জাহাজ দেখে অনেকেই, কিন্তু সামনে যা আছে তা পড়তে পারে অল্প লোক। পানি উত্তাল হলে ধৈর্য মানুষকে স্থির রাখে। শান্ত থাকলে শুকরিয়া তাকে ভুলতে দেয় না। দুটো মিলে চোখ খোলা রাখে। প্রতিদিন কোন জিনিস আমাকে বয়ে নিয়ে যায়, অথচ আমি টেরও পাই না? আর যখন টের পাই, মুখে প্রথম আসে কি শুকরিয়া, নাকি শুধু স্বস্তির নিঃশ্বাস?",
+    "pointsEn": [
+      "What carries me every day, a vehicle, an income, a body that still works, that I have stopped counting as a favour from Allah?",
+      "Do I remember Allah when the things I depend on run smoothly, or only when they stop?",
+      "Which difficulty am I living through now that asks for patience instead of complaint, and what might it be showing me?",
+      "Do I look at the world as a reader of its signs, or only as a user of its services?",
+      "Who do I know who is both patient and grateful, and what can I learn from how they speak about their own life?"
+    ],
+    "pointsBn": [
+      "প্রতিদিন কোন কোন জিনিস আমাকে বয়ে নিয়ে যায়, যেমন বাহন, রোজগার, এখনো সচল এই শরীর, যেগুলোকে আল্লাহর অনুগ্রহ বলে গোনা আমি ছেড়ে দিয়েছি?",
+      "যেসব জিনিসের উপর আমি নির্ভর করি, সেগুলো ঠিকঠাক চললে কি আল্লাহকে মনে পড়ে, নাকি মনে পড়ে শুধু থেমে গেলে?",
+      "এখন কোন কষ্টের ভেতর দিয়ে যাচ্ছি, যেখানে অভিযোগ নয়, ধৈর্য দরকার? আর এই কষ্ট আমাকে কী দেখাতে চাইছে?",
+      "দুনিয়াকে আমি কি তার নিদর্শন পড়ার চোখে দেখি, নাকি শুধু তার সুবিধা ভোগ করার চোখে?",
+      "আমার চেনা কে আছেন, যিনি একই সঙ্গে ধৈর্যশীল ও কৃতজ্ঞ? নিজের জীবনের কথা তিনি যেভাবে বলেন, তা থেকে আমি কী শিখতে পারি?"
+    ],
+    "lessonEn": "The signs are in plain view, but patience and gratitude are what let you read them: thank Allah for what carries you, and hold steady when the water turns.",
+    "lessonBn": "নিদর্শন চোখের সামনেই আছে, কিন্তু তা পড়তে পারে ধৈর্য আর কৃতজ্ঞতা। যা আপনাকে বয়ে নিয়ে চলে তার জন্য আল্লাহর শুকরিয়া আদায় করুন, আর পানি উত্তাল হলে স্থির থাকুন।"
   }
 };
 

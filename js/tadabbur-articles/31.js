@@ -1487,6 +1487,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "31:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Verdict to the Sea",
+          "bn": "রায় ঘোষণার পর সাগরের দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse before this one gives a verdict and its ground: that is because Allah is the Truth, and what they call on besides Him is falsehood, and Allah is the Most High, the Grand (31:30). Then the surah turns from the sky to the sea. Alam tara anna l-fulka tajri fi l-bahri bi-ni'mati llah: do you not see that the ships run through the sea by the favour of Allah, to show you some of His signs? Indeed in that are signs for everyone deeply patient and deeply grateful.",
+            "bn": "আগের আয়াতে একটা রায় আছে, সঙ্গে তার কারণও: এর কারণ, আল্লাহই সত্য, তাঁকে ছাড়া তারা যাকে ডাকে তা মিথ্যা, আর আল্লাহই সর্বোচ্চ, সুমহান (৩১:৩০)। এরপর সূরা আকাশ থেকে নজর ফেরায় সাগরের দিকে। আলাম তারা আন্নাল ফুলকা তাজরী ফিল বাহরি বিনি'মাতিল্লাহ: তুমি কি দেখ না, জাহাজগুলো আল্লাহর অনুগ্রহে সাগরে চলে, যেন তিনি তোমাদের তাঁর কিছু নিদর্শন দেখান? নিশ্চয়ই এতে নিদর্শন আছে প্রত্যেক পরম ধৈর্যশীল, পরম কৃতজ্ঞের জন্য।"
+          },
+          {
+            "en": "Who is asked the question? At-Tabari hears it as addressed to the Prophet ﷺ: do you not see, O Muhammad, that the ships run in the sea as a favour from Allah to His creation? The Muyassar addresses any onlooker instead, ayyuha l-mushahid, you who are watching. The verse itself moves from one to many: alam tara is singular, while li-yuriyakum, to show you, is plural. The sign is set out for everyone at the shore.",
+            "bn": "প্রশ্নটা কাকে করা হচ্ছে? তাবারীর মতে নবী ﷺ-কে: হে মুহাম্মাদ, তুমি কি দেখ না, সৃষ্টির প্রতি আল্লাহর অনুগ্রহ হিসেবে জাহাজগুলো সাগরে চলে? মুয়াসসার প্রশ্নটা রাখে যে কোনো দর্শকের সামনে: আইয়ুহাল মুশাহিদ, হে দর্শক। আয়াতের ভাষাও একজন থেকে অনেকের দিকে যায়। আলাম তারা একবচন, অথচ লিয়ুরিয়াকুম, তোমাদের দেখাতে, বহুবচন। নিদর্শনটা তীরে দাঁড়ানো সবার জন্যই সাজানো।"
+          },
+          {
+            "en": "At-Tabari also ties the verse back to the verdict. In the running of the ships through the sea, he writes, is an indication that Allah, who makes them run, is the Truth, and that what they call on besides Him is falsehood. The ship is evidence for the sentence of 31:30, not a new subject. Nothing the idolaters call on can keep a plank afloat.",
+            "bn": "তাবারী আয়াতটিকে আগের রায়ের সঙ্গেও জুড়ে দেন। তিনি লেখেন, সাগরে জাহাজ চলার মধ্যে প্রমাণ আছে যে, যে আল্লাহ এগুলো চালান তিনিই সত্য, আর তাঁকে ছাড়া তারা যাকে ডাকে তা মিথ্যা। তাহলে জাহাজের কথা নতুন কোনো প্রসঙ্গ নয়, বরং ৩১:৩০ আয়াতের রায়ের সাক্ষী। মুশরিকরা যাদের ডাকে, তাদের কেউ একটা তক্তাও ভাসিয়ে রাখতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried on a Favour",
+          "bn": "অনুগ্রহের উপর ভেসে চলা"
+        },
+        "p": [
+          {
+            "en": "Bi-ni'mati llah: by the favour of Allah. The commentators turn the phrase in slightly different directions. At-Tabari makes the running of the ships itself the favour, a ni'mah from Allah to His creation at large. Al-Baghawi says much the same but turns it towards the listeners: that is from Allah's favour upon you. Al-Qurtubi gives it a more personal shape. By the favour of Allah, he says, means by His kindness to you and His mercy towards you in bringing you safely out of the sea.",
+            "bn": "বিনি'মাতিল্লাহ: আল্লাহর অনুগ্রহে। তাফসীরকারেরা কথাটাকে একটু ভিন্ন ভিন্ন দিকে ঘোরান। তাবারীর কাছে জাহাজ চলাটাই অনুগ্রহ, গোটা সৃষ্টির প্রতি আল্লাহর এক নিয়ামত। বাগাভীর কথাও প্রায় একই, তবে তিনি সেটা শ্রোতাদের দিকে ফেরান: এটা তোমাদের উপর আল্লাহর অনুগ্রহ। কুরতুবী অর্থটাকে আরও কাছের করে তোলেন। তাঁর মতে আল্লাহর অনুগ্রহে মানে তোমাদের প্রতি তাঁর কোমলতা, আর সাগর থেকে তোমাদের নিরাপদে বের করে আনায় তাঁর রহমত।"
+          },
+          {
+            "en": "Al-Qurtubi also records a variant reading. Ibn Hurmuz recited the word in the plural, by the favours of Allah, and al-Qurtubi explains the form as the sound plural of ni'mah, in which the middle letter, which would originally carry a vowel, is left silent. The singular gathers every gift of a voyage under one word; the plural counts them out. Either way, a ship that reaches harbour has arrived on something given, not earned.",
+            "bn": "কুরতুবী একটি ভিন্ন কিরাআতও উল্লেখ করেন। ইবন হুরমুয শব্দটি পড়েছেন বহুবচনে, অর্থাৎ আল্লাহর অনুগ্রহরাজির কারণে। কুরতুবী ব্যাখ্যা দেন, এটা নি'মাহ শব্দের নিয়মিত বহুবচন। মাঝের বর্ণে মূলত স্বরচিহ্ন ছিল, পরে তা সাকিন করা হয়েছে। একবচন একটি শব্দে যাত্রার সব দান এক জায়গায় জড়ো করে, বহুবচন সেগুলো আলাদা করে গোনে। যেভাবেই পড়া হোক, বন্দরে পৌঁছানো জাহাজ পৌঁছায় পাওয়া জিনিসের জোরে, নিজের অর্জনের জোরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water Given Strength to Carry",
+          "bn": "বইবার শক্তি পাওয়া পানি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the favour through the sea itself. Allah, he writes, is He who subjected the sea so that ships run in it by His command, which he glosses as by His kindness and His subjecting it. Then comes the reason: had He not placed in the water a strength by which it carries ships, they would not run. That, he says, is why the verse continues, to show you of His signs, meaning of His power. The abridged English version keeps the same sentence about the water's strength.",
+            "bn": "ইবন কাসীর অনুগ্রহটা বোঝান সাগরের দিক থেকে। তিনি লেখেন, আল্লাহই সাগরকে বশে এনেছেন, যেন তাঁর আদেশে তাতে জাহাজ চলে। আদেশ বলতে তিনি বোঝান তাঁর কোমলতা আর বশে আনা। তারপর কারণটা বলেন: পানির মধ্যে যদি তিনি এমন শক্তি না রাখতেন যা দিয়ে সে জাহাজ বয়ে নেয়, তবে জাহাজ চলত না। তাঁর মতে এ জন্যই আয়াত এগিয়ে বলে, যেন তিনি তোমাদের তাঁর নিদর্শনের কিছু দেখান, মানে তাঁর কুদরতের কিছু। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও পানির এই শক্তির কথাটা হুবহু আছে।"
+          },
+          {
+            "en": "The Muyassar keeps to the command: the ships run in the sea by Allah's command, as a favour from Him to His creation. As-Sa'di names which command it is: they run by His command of decree, and by His kindness and goodness, and he opens by calling this one of the traces of His power, His mercy and His care for His servants. A shipwright can calculate how much water a hull will push aside. The verse asks a question his figures leave untouched: who gave water that property at all?",
+            "bn": "মুয়াসসার কথাটা আদেশেই সীমিত রাখে: আল্লাহর আদেশে জাহাজগুলো সাগরে চলে, সৃষ্টির প্রতি তাঁর অনুগ্রহ হিসেবে। সা'দী বলে দেন সেটা কোন আদেশ: তাঁর তাকদীরি আদেশে, সঙ্গে তাঁর কোমলতা ও ইহসানে। শুরুতেই তিনি একে বলেন আল্লাহর কুদরত, রহমত আর বান্দাদের প্রতি তাঁর যত্নের নিদর্শনগুলোর একটি। জাহাজ বানানোর কারিগর হিসাব কষে বলতে পারেন, একটা খোল কতখানি পানি সরিয়ে দেবে। কিন্তু আয়াতের প্রশ্নটা তাঁর হিসাবের নাগালের বাইরে: পানিকে এই গুণ দিল কে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Window Onto Many",
+          "bn": "অনেকের মধ্যে একটি জানালা"
+        },
+        "p": [
+          {
+            "en": "Li-yuriyakum min ayatihi: to show you some of His signs. Al-Qurtubi reports from Yahya ibn Sallam that min here is partitive, taking a part from a whole, and that the part meant is the running of the ships. The crossing of the sea is one sign drawn from a much larger store. The verse does not claim to show everything. It opens a single window and leaves the reader to sense how large the house must be that has such windows.",
+            "bn": "লিয়ুরিয়াকুম মিন আয়াতিহি: যেন তিনি তোমাদের তাঁর কিছু নিদর্শন দেখান। কুরতুবী ইয়াহইয়া ইবন সাল্লাম থেকে উদ্ধৃত করেন, এখানে মিন অংশবাচক, পুরো থেকে একটা অংশ বোঝায়। আর অংশটা হলো জাহাজের চলা। সাগর পাড়ি দেওয়া তাই বিশাল এক ভাণ্ডার থেকে তুলে আনা একটিমাত্র নিদর্শন। আয়াত দাবি করে না যে সব দেখিয়ে দিচ্ছে। সে একটা জানালা খুলে দেয়। এমন জানালা যে ঘরের, সে ঘর কত বড়, তা পাঠক নিজেই আন্দাজ করুক।"
+          },
+          {
+            "en": "What, then, is shown? Al-Qurtubi lists further answers. Ibn Shajara said: what you witness of Allah's power in it. An-Naqqash said: what Allah provides people from the sea. Al-Baghawi glosses His signs as His marvels. At-Tabari and the Muyassar make them His lessons and His proofs set against the listeners, and Ibn Kathir reads them as His power. As-Sa'di holds two things together: in the ships there is benefit to be had and a lesson to be taken. The same voyage feeds the body and teaches the mind.",
+            "bn": "তাহলে দেখানো হচ্ছে কী? কুরতুবী আরও কয়েকটি জবাব তুলে ধরেন। ইবন শাজারার মতে, সাগরে আল্লাহর যে কুদরত তোমরা চোখে দেখ। নাক্কাশের মতে, সাগর থেকে আল্লাহ মানুষকে যে রিজিক দেন। বাগাভী নিদর্শনের অর্থ করেন তাঁর বিস্ময়কর কীর্তি। তাবারী ও মুয়াসসারের কাছে এগুলো তাঁর শিক্ষা আর শ্রোতাদের বিরুদ্ধে তাঁর প্রমাণ। ইবন কাসীর পড়েন তাঁর কুদরত হিসেবে। সা'দী দুটি জিনিস একসঙ্গে ধরেন: জাহাজে আছে উপকার পাওয়ার সুযোগ, আছে শিক্ষা নেওয়ার উপকরণও। একই যাত্রা শরীরকে খাওয়ায়, মনকে শেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi also preserves a single line from al-Hasan: the key of the seas is ships, the key of the land is roads, and the key of the sky is du'a. He sets it down without comment. Read beside the verse, it suggests that each realm has its own way in, and that the realm above is opened by asking. A traveller may cross the water by ship and still need the third key to arrive.",
+            "bn": "কুরতুবী হাসানের একটি লাইনও সংরক্ষণ করেছেন: সাগরের চাবি জাহাজ, স্থলের চাবি রাস্তা, আর আকাশের চাবি দোয়া। তিনি কোনো মন্তব্য ছাড়াই এটা লিখে রাখেন। আয়াতের পাশে রেখে পড়লে মনে হয়, প্রত্যেক জগতে ঢোকার নিজস্ব পথ আছে, আর উপরের জগতের দরজা খোলে চাওয়ার মধ্য দিয়ে। মুসাফির জাহাজে চড়ে সাগর পার হতে পারে, তবু পৌঁছাতে তার তৃতীয় চাবিটা লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Asks the Question",
+          "bn": "প্রশ্নটা তোলেন তাবারী নিজেই"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayatin li-kulli sabbarin shakur: indeed in that are signs for everyone deeply patient and deeply grateful. At-Tabari glosses the pair here as everyone who has held himself back from what Allah has made unlawful, and thanked Him for His favours without denying them. The fuller set of glosses on sabbar and shakur is laid out under 42:33, where the same closing words stand. This verse raises a different question about them.",
+            "bn": "ইন্না ফী যালিকা লাআয়াতিল লিকুল্লি সাব্বারিন শাকূর: নিশ্চয়ই এতে নিদর্শন আছে প্রত্যেক পরম ধৈর্যশীল, পরম কৃতজ্ঞের জন্য। এখানে তাবারী জোড়াটির ব্যাখ্যা দেন এভাবে: যে নিজেকে আল্লাহর হারাম করা জিনিস থেকে ফিরিয়ে রেখেছে, আর তাঁর নিয়ামতের শুকরিয়া আদায় করেছে, অস্বীকার করেনি। সাব্বার ও শাকূরের পূর্ণ ব্যাখ্যা আছে ৪২:৩৩ আয়াতের আলোচনায়, কারণ সেখানেও একই বাক্যে আয়াত শেষ হয়েছে। এই আয়াত তাদের নিয়ে অন্য একটা প্রশ্ন তোলে।"
+          },
+          {
+            "en": "At-Tabari puts that question in so many words. If someone asks how this indication was singled out as an indication for the patient and grateful, rather than for the rest of creation, the answer is that patience and gratitude are among the acts of people of sense and intellect, dhawi l-hija wa-l-'uqul. So the verse tells us that in this are signs for everyone who has intellect, because Allah made the signs lessons for those who possess intellect and discernment. On his reading the pair names the ones who think, described by what thinking people do.",
+            "bn": "প্রশ্নটা তাবারী সরাসরি মুখে আনেন। কেউ যদি জিজ্ঞেস করে, এই প্রমাণটা গোটা সৃষ্টিকে বাদ দিয়ে কেবল ধৈর্যশীল ও কৃতজ্ঞদের জন্য নির্দিষ্ট হলো কেন, তার জবাব: ধৈর্য আর কৃতজ্ঞতা বিবেক ও বুদ্ধিসম্পন্ন মানুষের কাজ, যাবিল হিজা ওয়াল উকূল। তাই আয়াত জানাচ্ছে, এতে নিদর্শন আছে প্রত্যেক বুদ্ধিমানের জন্য। কারণ আল্লাহ নিদর্শনগুলোকে শিক্ষা বানিয়েছেন বুদ্ধি ও বিচারক্ষমতার অধিকারীদের জন্য। তাঁর পাঠে জোড়াটি চিন্তাশীল মানুষদের কথাই বলে, তবে তাদের চেনায় তাদের কাজ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mark Not Every Breast Shows",
+          "bn": "সব বুকে যে চিহ্ন ফোটে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi glosses the pair briefly as patient with His decree and grateful for His blessings. Al-Baghawi's wording sits close to it: patient upon Allah's command, grateful for His favours. Then al-Qurtubi reports a different answer to the question at-Tabari raised, from the scholars of meaning, ahl al-ma'ani. The verse, they say, intends every believer who has this description, because patience and gratitude are among the finest traits of faith. Where at-Tabari widened the circle to everyone of intellect, they draw it around the believer.",
+            "bn": "কুরতুবী জোড়াটির সংক্ষিপ্ত অর্থ করেন: তাঁর ফয়সালায় ধৈর্যশীল, তাঁর নিয়ামতে কৃতজ্ঞ। বাগাভীর ভাষাও কাছাকাছি: আল্লাহর আদেশে ধৈর্যশীল, তাঁর অনুগ্রহে কৃতজ্ঞ। এরপর কুরতুবী তাবারীর তোলা সেই প্রশ্নের অন্য একটা জবাব আনেন আহলুল মাআনী, অর্থাৎ অর্থবিশারদ আলেমদের কাছ থেকে। তাঁদের মতে আয়াতের উদ্দেশ্য এই গুণসম্পন্ন প্রত্যেক মুমিন, কারণ ধৈর্য আর কৃতজ্ঞতা ঈমানের সেরা গুণগুলোর অন্যতম। তাবারী পরিধিটা বাড়িয়ে প্রত্যেক বুদ্ধিমান পর্যন্ত নিয়ে গিয়েছিলেন। তাঁরা সেটা টানেন মুমিনকে ঘিরে।"
+          },
+          {
+            "en": "They then reason from the word itself. An ayah is an 'alamah, a mark or signal. And a mark, they say, does not become clear in the breast of every believer; it becomes clear only to one who has been patient under trial and grateful in ease. The ship is the same for everyone at the harbour. What differs is the breast it lands in, and whether that breast has been worked on by the two states the verse names, the hard day borne and the easy day acknowledged.",
+            "bn": "এরপর তাঁরা যুক্তি টানেন শব্দটা থেকেই। আয়াত মানে আলামাহ, চিহ্ন বা সংকেত। তাঁরা বলেন, চিহ্ন প্রত্যেক মুমিনের বুকে স্পষ্ট হয় না। স্পষ্ট হয় কেবল তার কাছে, যে বিপদে ধৈর্য ধরেছে আর সুখের দিনে শুকরিয়া আদায় করেছে। বন্দরে দাঁড়ানো সবার সামনে জাহাজ একই। তফাত শুধু যে বুকে গিয়ে সেটা পড়ে, সেই বুকে। আয়াত যে দুই অবস্থার নাম নিয়েছে, কঠিন দিন সয়ে যাওয়া আর সহজ দিনের স্বীকৃতি, সেই বুক তাদের হাতে গড়া কি না, প্রশ্ন সেটাই।"
+          },
+          {
+            "en": "These are two answers to one question, and the commentaries fetched for this verse do not rank them. At-Tabari reads the pair as the conduct of a sound mind; the scholars of meaning read it as the shape of a tested faith. Both turn the reader's eyes from the ship back onto himself: am I someone to whom a sign can show anything at all?",
+            "bn": "একই প্রশ্নের দুটি জবাব, আর এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলো কোনোটাকে অন্যটার উপরে রাখে না। তাবারীর কাছে জোড়াটি সুস্থ বুদ্ধির আচরণ। অর্থবিশারদদের কাছে এটা পরীক্ষায় পোড় খাওয়া ঈমানের চেহারা। দুটো জবাবই পাঠকের চোখ জাহাজ থেকে সরিয়ে তার নিজের দিকে ফেরায়: আমি কি এমন মানুষ, যাকে কোনো নিদর্শন আদৌ কিছু দেখাতে পারে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Counted in Halves",
+          "bn": "অর্ধেক অর্ধেক করে ঈমান"
+        },
+        "p": [
+          {
+            "en": "This verse drew from an early reader a saying that turns its last words into a kind of arithmetic. At-Tabari reports, through Jarir from Mughira: patience is half of faith, gratitude is half of faith, and certainty is the whole of faith. Mughira then points to the Qur'an's own phrasing. Do you not see, he asks, the words signs for everyone deeply patient and deeply grateful, and signs for those of certainty, and signs for the believers? Each phrase names a different reader of the same signs, and the saying fits them together.",
+            "bn": "এ আয়াত থেকে আগের যুগের এক পাঠক এমন একটি কথা বের করেছেন, যা আয়াতের শেষ শব্দ দুটোকে একরকম হিসাবের অঙ্কে পরিণত করে। তাবারী জারীরের সূত্রে মুগীরা থেকে বর্ণনা করেন: ধৈর্য ঈমানের অর্ধেক, কৃতজ্ঞতা ঈমানের অর্ধেক, আর ইয়াকীন পুরো ঈমান। এরপর মুগীরা কুরআনের ভাষার দিকে ইঙ্গিত করেন। তিনি বলেন, দেখ না, কোথাও আছে প্রত্যেক পরম ধৈর্যশীল, পরম কৃতজ্ঞের জন্য নিদর্শন, কোথাও দৃঢ় বিশ্বাসীদের জন্য নিদর্শন, আর কোথাও মুমিনদের জন্য নিদর্শন? প্রতিটি বাক্য একই নিদর্শনের ভিন্ন ভিন্ন পাঠকের নাম নেয়, আর কথাটি তাদের এক সুতোয় গাঁথে।"
+          },
+          {
+            "en": "At-Tabari gives the saying a second time, through Sufyan from Mughira from ash-Sha'bi, in a shorter form: patience is half of faith, and certainty is the whole of faith, with this verse as its text. Al-Qurtubi reports it from ash-Sha'bi in the full three-part form and quotes the companion verse exactly: and in the earth are signs for those of certainty (51:20). The phrase about believers appears, for example, at 45:3: in the heavens and the earth are signs for the believers.",
+            "bn": "তাবারী কথাটি দ্বিতীয়বার আনেন সুফিয়ানের সূত্রে, মুগীরা থেকে, তিনি শা'বী থেকে। সেখানে রূপটা ছোট: ধৈর্য ঈমানের অর্ধেক, আর ইয়াকীন পুরো ঈমান। ভিত্তি হিসেবে আছে এই আয়াতটিই। কুরতুবী শা'বী থেকে পূর্ণ তিন অংশসহ কথাটি বর্ণনা করেন, আর সঙ্গী আয়াতটি হুবহু উদ্ধৃত করেন: আর পৃথিবীতে নিদর্শন আছে দৃঢ় বিশ্বাসীদের জন্য (৫১:২০)। মুমিনদের কথা আছে, যেমন, ৪৫:৩ আয়াতে: নিশ্চয়ই আকাশমণ্ডলী ও পৃথিবীতে মুমিনদের জন্য নিদর্শন আছে।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a short report on the same theme of patience, gratitude and faith, which he introduces as a saying of the Prophet ﷺ. He names no collection and gives no chain, and it was not confirmed on any page fetched for this article, so it is only mentioned here and nothing is built on it. No commentary consulted for this verse attaches a sound hadith to it. The halves and the whole are the words of Mughira and ash-Sha'bi, and should be read as theirs.",
+            "bn": "এরপর কুরতুবী একই বিষয়ে, অর্থাৎ ধৈর্য, কৃতজ্ঞতা ও ঈমান নিয়ে, একটি ছোট বর্ণনা যোগ করেন এবং সেটাকে নবী ﷺ-এর বাণী বলে উপস্থাপন করেন। তিনি কোনো হাদীসগ্রন্থের নাম বা সনদ দেননি। এ লেখার জন্য সংগ্রহ করা কোনো পৃষ্ঠায়ও তা যাচাই হয়নি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। অর্ধেক আর পুরোর হিসাবটা মুগীরা ও শা'বীর নিজের কথা, তাই সেটা তাঁদের কথা হিসেবেই পড়তে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among Those Dearest to Him",
+          "bn": "তাঁর প্রিয়তম বান্দাদের সারিতে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari also records a sentence from Mutarrif, through Qatada: among the most beloved of Allah's servants to Him is the sabbar shakur. It is a statement about love, not about reward, and it is Mutarrif's own saying, which at-Tabari places under this verse, not a report from the Prophet ﷺ. Set here, it turns the pair that closes the verse into a portrait. The person who is both deeply patient and deeply grateful is, in his words, among those dearest to Allah, not merely among those who happen to notice ships.",
+            "bn": "তাবারী কাতাদার সূত্রে মুতাররিফের একটি কথাও লিখে রাখেন: আল্লাহর কাছে তাঁর সবচেয়ে প্রিয় বান্দাদের মধ্যে আছে সাব্বার শাকূর, পরম ধৈর্যশীল ও পরম কৃতজ্ঞ বান্দা। কথাটা ভালোবাসার, প্রতিদানের নয়। আর এটা মুতাররিফের নিজের কথা, যা তাবারী এই আয়াতের আলোচনায় রেখেছেন। নবী ﷺ থেকে বর্ণিত কিছু নয়। এখানে রাখায় আয়াতের শেষের জোড়াটি হয়ে ওঠে একজন মানুষের ছবি। তাঁর ভাষায়, যে একই সঙ্গে পরম ধৈর্যশীল ও পরম কৃতজ্ঞ, সে আল্লাহর প্রিয়তমদের একজন। কেবল জাহাজ খেয়াল করা লোকদের একজন নয়।"
+          },
+          {
+            "en": "The next verse paints the opposite figure on the same water. When waves cover them like canopies, they call on Allah, sincere to Him in religion; and when He brings them safely to land, some of them keep a middle course, and none denies Our signs except every khattar kafur (31:32). Sabbar shakur and khattar kafur stand on matching intensive patterns, and the sea is where each shows itself. What khattar means belongs to that verse and is left to it. 17:67 and 29:65 describe the same turning once the shore is reached.",
+            "bn": "পরের আয়াত একই পানির উপর উল্টো চেহারাটা আঁকে। ঢেউ যখন ছায়ার মতো তাদের ঢেকে ফেলে, তারা আল্লাহকে ডাকে খাঁটি আনুগত্যে। তারপর তিনি যখন তাদের উদ্ধার করে স্থলে পৌঁছে দেন, তখন তাদের কেউ কেউ মাঝামাঝি পথে থাকে। আর আমার নিদর্শন অস্বীকার করে কেবল প্রত্যেক খাত্তার কাফূর (৩১:৩২)। সাব্বার শাকূর আর খাত্তার কাফূর, দুই জোড়াই একই রকম আধিক্যবাচক গড়নের। আর সাগরই সেই জায়গা, যেখানে দুটোর আসল চেহারা বেরিয়ে আসে। খাত্তারের অর্থ সে আয়াতের আলোচনার বিষয়, সেখানেই থাক। ১৭:৬৭ ও ২৯:৬৫ আয়াতও তীরে পৌঁছানোর পর একই রকম ঘুরে যাওয়ার কথা বলে।"
+          },
+          {
+            "en": "Read this way, a single sentence of the Qur'an sorts its listeners without naming any of them. The same ship carries the grateful and the forgetful, and the same storm frightens both. What the verse asks is which we are once the water is calm again: still remembering the favour that carried us, or already treating the landing as our own doing. The ships of our day are buses, flights and the van at the door, and each is still a sign for anyone patient and grateful enough to see it.",
+            "bn": "এভাবে পড়লে কুরআনের একটি বাক্য কারও নাম না নিয়েই শ্রোতাদের আলাদা করে ফেলে। একই জাহাজে চড়ে কৃতজ্ঞ মানুষ, চড়ে ভুলে যাওয়া মানুষও। একই ঝড়ে দুজনেই ভয় পায়। আয়াত জানতে চায়, পানি শান্ত হওয়ার পর আমরা কোন দলে: যে অনুগ্রহ আমাদের বয়ে এনেছে তা এখনো মনে রেখেছি, নাকি তীরে নামাটাকে এর মধ্যেই নিজের কৃতিত্ব ভাবতে শুরু করেছি? আমাদের যুগের জাহাজ হলো বাস, উড়োজাহাজ, দরজায় এসে থামা মালবাহী গাড়ি। এর প্রত্যেকটি আজও নিদর্শন, তার জন্য যে দেখার মতো ধৈর্যশীল ও কৃতজ্ঞ।"
+          }
+        ]
+      }
+    ]
+  },
   "31:34": {
     "sections": [
       {
