@@ -52549,6 +52549,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah generously, for He is the Bestower; but when you ask for power or position, ask for what will serve His rights, and search your heart for the hunger for rank.",
     "lessonBn": "আল্লাহর কাছে বড় করে চান, কারণ তিনিই মহাদাতা। তবে ক্ষমতা বা পদ চাইলে এমন কিছু চান যা তাঁর হক আদায়ে কাজে লাগবে, আর নিজের মনে খুঁজে দেখুন পদের লোভ লুকিয়ে আছে কি না।"
+  },
+  "38:9": {
+    "reflectionEn": "The deniers had just asked why the reminder should come down on him, of all of them. The answer does not argue about his family or his age. It asks a question back: do they hold the treasuries of your Lord's mercy? Only the owner of a store decides who receives from it, and these stores belong to the Mighty, the Bestower. The question reaches past Makkah. Whenever I resent what someone else has been given, or decide in advance who deserves guidance, a hearing or a second chance, I speak as if the keys were in my pocket. They are not. What I have been given is a gift as well, held on trust, not owned.",
+    "reflectionBn": "অস্বীকারকারীরা সবে প্রশ্ন তুলেছে, এত লোক থাকতে উপদেশবাণী তার উপরেই কেন নামল। জবাবে তাঁর বংশ বা বয়স নিয়ে কোনো তর্ক নেই। উল্টো তাদেরকেই প্রশ্ন করা হলো: তোমার রবের রহমতের ভান্ডার কি তাদের কাছে আছে? ভান্ডার থেকে কে পাবে, সেটা ঠিক করে ভান্ডারের মালিক। আর এ ভান্ডারের মালিক তিনি, যিনি মহাপরাক্রমশালী, যিনি অঢেল দান করেন। প্রশ্নটা মক্কা পেরিয়ে আমার কাছেও আসে। অন্যকে কিছু দেওয়া হলে যখন আমার গায়ে লাগে, কিংবা আগেভাগেই ঠিক করে ফেলি কে হিদায়াত পাওয়ার যোগ্য, কার কথা শোনা হবে, কে আরেকবার সুযোগ পাবে, তখন আমি এমনভাবে কথা বলি যেন চাবিগুলো আমার পকেটে। চাবি আমার পকেটে নেই। আমাকে যা দেওয়া হয়েছে, তাও দান। আমানত হিসেবে হাতে রাখা, মালিকানা নয়।",
+    "pointsEn": [
+      "Whose gift, in faith, knowledge or standing, have I privately thought should have gone to someone else, or to me?",
+      "Have I ever closed a door of good to someone as though the decision about who deserves it were mine to make?",
+      "When someone younger, poorer or newer is given something good, is my first feeling gladness, or a quiet check on whether they earned it?",
+      "What have I been given that I keep for myself, when it was put in my hands to be passed on?",
+      "When I ask Allah for something, do I ask the Bestower, or someone I fear might run short, as I would?"
+    ],
+    "pointsBn": [
+      "ঈমান, ইলম বা সম্মানের কোন দানটা নিয়ে আমি মনে মনে ভেবেছি যে ওটা অন্য কারও পাওয়া উচিত ছিল, কিংবা আমার?",
+      "কোনো মানুষের সামনে কল্যাণের দরজা কি আমি কখনো এমনভাবে বন্ধ করেছি, যেন কে যোগ্য তা ঠিক করার ভার আমার?",
+      "আমার চেয়ে ছোট, গরিব বা নতুন কেউ ভালো কিছু পেলে আমার প্রথম অনুভূতি কী হয়? খুশি, নাকি মনে মনে হিসাব কষা যে সে এর যোগ্য কি না?",
+      "আমাকে দেওয়া কোন জিনিস আমি নিজের কাছে আটকে রেখেছি, অথচ তা আমার হাতে এসেছিল অন্যের কাছে পৌঁছে দেওয়ার জন্য?",
+      "আল্লাহর কাছে কিছু চাইলে আমি কি সেই মহাদাতার কাছে চাই, নাকি এমন কারও কাছে, যার ভান্ডার আমার মতোই ফুরিয়ে যেতে পারে বলে ভয় হয়?"
+    ],
+    "lessonEn": "The treasuries of Allah's mercy are His alone. Do not resent what He gives another, and do not act as though you decide who deserves guidance or good.",
+    "lessonBn": "আল্লাহর রহমতের ভান্ডার কেবল তাঁরই। অন্যকে তিনি যা দেন তাতে মনে কষ্ট পাবেন না, আর কে হিদায়াত বা কল্যাণের যোগ্য, তা যেন আপনিই ঠিক করেন, এমন আচরণ করবেন না।"
   }
 };
 

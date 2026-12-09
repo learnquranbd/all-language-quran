@@ -595,6 +595,178 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words, Asked Back",
+          "bn": "সাত শব্দে পাল্টা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Am 'indahum khaza'inu rahmati rabbika al-'Azizi al-Wahhab: or do they have the treasuries of the mercy of your Lord, the Mighty, the Bestower? The verse is seven Arabic words long. It follows straight on from the question the deniers asked in 38:8, has the reminder been sent down to him from among us?, and it answers with a question of its own. It does not defend the man they doubted. It asks who holds what they presumed to hand out.",
+            "bn": "আম ইনদাহুম খাযাইনু রাহমাতি রাব্বিকাল আযীযিল ওয়াহহাব: নাকি তাদের কাছে আছে তোমার রবের রহমতের ভান্ডার, যিনি মহাপরাক্রমশালী, মহাদাতা? আরবিতে আয়াতটি সাতটি শব্দের। ঠিক আগের আয়াত ৩৮:৮-এ অস্বীকারকারীরা প্রশ্ন তুলেছিল, আমাদের মধ্য থেকে তার উপরেই কি উপদেশবাণী নাযিল হলো? এ আয়াত সে প্রশ্নের জবাব দেয় পাল্টা প্রশ্ন করে। যাঁকে নিয়ে তাদের সন্দেহ, তাঁর পক্ষে এখানে কোনো সাফাই নেই। প্রশ্নটা বরং এই: যা তারা নিজেদের মর্জিমতো বণ্টন করতে চায়, তার ভান্ডার কার হাতে?"
+          },
+          {
+            "en": "At-Tabari spells out who is meant and who is addressed. His paraphrase runs: do these polytheists, who deny Allah's revelation to Muhammad, have the treasuries of your Lord's mercy, O Muhammad? The deniers are spoken of from a distance, 'indahum, with them; the Prophet ﷺ is spoken to directly, rabbika, your Lord. The question is about them but said to him, and at-Tabari ends it on what the Prophet ﷺ had been given.",
+            "bn": "কার কথা হচ্ছে আর কাকে বলা হচ্ছে, তাবারী তা খুলে বলেন। তাঁর ব্যাখ্যায় প্রশ্নটা এমন: মুহাম্মাদের প্রতি আল্লাহর ওহী যারা অস্বীকার করে, সেই মুশরিকদের কাছে কি তোমার রবের রহমতের ভান্ডার আছে, হে মুহাম্মাদ? অস্বীকারকারীদের কথা এসেছে দূর থেকে বলার ঢঙে: ইনদাহুম, তাদের কাছে। আর নবী ﷺ-কে ডাকা হয়েছে সরাসরি: রাব্বিকা, তোমার রব। প্রশ্ন তাদের নিয়ে, কিন্তু বলা হচ্ছে তাঁকে। আর তাবারী ব্যাখ্যাটি শেষ করেন নবী ﷺ-কে যা দেওয়া হয়েছিল, সে কথায়।"
+          },
+          {
+            "en": "Ibn Kathir names the tone in a word: Allah says this munkiran 'alayhim, denouncing them. The next verse, 38:10, presses from a wider side, asking whether the dominion of the heavens and the earth is theirs and daring them to climb up through the means; it is only pointed to here. The verses after it, 38:11 and 38:12, have their own article.",
+            "bn": "ইবন কাসীর এক শব্দে সুরটা ধরিয়ে দেন: আল্লাহ এ কথা বলছেন মুনকিরান আলাইহিম, তাদের নিন্দা জানিয়ে। পরের আয়াত ৩৮:১০ আরও বড় পরিসর থেকে চাপ দেয়। সেখানে প্রশ্ন, আসমান ও জমিনের রাজত্ব কি তাদের? তাহলে তারা উপায়-উপকরণ বেয়ে উপরে উঠে দেখাক। সে আয়াতের দিকে এখানে শুধু ইঙ্গিত করা হলো। তার পরের ৩৮:১১ ও ৩৮:১২ আয়াতের আলাদা প্রবন্ধ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked in Order to Rebuke",
+          "bn": "তিরস্কারের জন্য প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse opens with am. Al-Baghawi glosses it with the plain form of a question, a-'indahum, do they have? Al-Qurtubi says more. Am, he writes, can carry the sense of taqri', rebuke, when the speech is joined to speech before it. His example is the opening of Surah as-Sajda: Alif Lam Mim; the sending down of the Book, no doubt in it, from the Lord of the worlds; or do they say, he forged it? (32:1 to 32:3)",
+            "bn": "আয়াতের শুরু 'আম' দিয়ে। বাগাভী এর ব্যাখ্যা দেন সাধারণ প্রশ্নের রূপে: আ-ইনদাহুম, তাদের কাছে কি আছে? কুরতুবী আরেকটু বলেন। তাঁর মতে, কথাটা আগের কথার সঙ্গে জুড়ে থাকলে 'আম' তাকরী', অর্থাৎ ভর্ৎসনার অর্থ বহন করতে পারে। উদাহরণ হিসেবে তিনি আনেন সূরা সাজদার শুরু: আলিফ লাম মীম। এ কিতাবের অবতরণ জগতসমূহের রবের পক্ষ থেকে, এতে কোনো সন্দেহ নেই। নাকি তারা বলে, সে এটা বানিয়ে নিয়েছে? (৩২:১ থেকে ৩২:৩)"
+          },
+          {
+            "en": "On that reading the question asks for no information; joined to what the deniers had just said, it rebukes it. Al-Qurtubi also relays, with qila, it has been said, a paraphrase of the sense: or do they have this, so that they could keep from Muhammad ﷺ the prophethood with which Allah favoured him? They spoke as if they could judge who was fit for the reminder; the question asks what they held that gave them that right.",
+            "bn": "এ পাঠে প্রশ্নটা কোনো তথ্য জানতে চায় না। অস্বীকারকারীরা সবে যা বলেছে, তার সঙ্গে জুড়ে গিয়ে প্রশ্নটা সে কথাকে ভর্ৎসনা করে। কুরতুবী 'কীলা', অর্থাৎ বলা হয়েছে, বলে আরেকটি ব্যাখ্যাও আনেন: নাকি তাদের হাতে এটা আছে, যাতে আল্লাহ মুহাম্মাদ ﷺ-কে যে নবুওয়াত দিয়ে অনুগ্রহ করেছেন, তা থেকে তাঁকে তারা বঞ্চিত করতে পারে? তারা কথা বলছিল যেন উপদেশবাণী পাওয়ার যোগ্য কে, তা বিচারের ভার তাদের। প্রশ্নটা জানতে চায়, কী হাতে থাকায় তারা এ অধিকার পেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Treasuries Opened by Keys",
+          "bn": "চাবিতে খোলে ভান্ডার"
+        },
+        "p": [
+          {
+            "en": "Khaza'in is a plural: not one treasury but treasuries. Two commentators reach for another picture to explain it. At-Tabari writes ya'ni mafatih rahmati rabbika, that is, the keys of your Lord's mercy. Al-Baghawi uses the same word for a narrower gift: mafatih an-nubuwwa, the keys of prophethood, which they would hand to whomever they wished. On this gloss the question is less about what is stored than about who is allowed to open it.",
+            "bn": "খাযাইন বহুবচন: একটি ভান্ডার নয়, অনেক ভান্ডার। দুজন মুফাসসির এর ব্যাখ্যায় অন্য একটা ছবি আনেন। তাবারী লেখেন, ইয়া'নী মাফাতীহা রাহমাতি রাব্বিকা, অর্থাৎ তোমার রবের রহমতের চাবি। বাগাভী একই শব্দ ব্যবহার করেন আরও নির্দিষ্ট এক দানের বেলায়: মাফাতীহুন নুবুওয়াহ, নবুওয়াতের চাবি, যা তারা যাকে খুশি তাকে দিত। এ ব্যাখ্যায় ভান্ডারে কী জমা আছে, প্রশ্নটা ততটা সে নিয়ে নয়। আসল প্রশ্ন, তা খোলার অনুমতি কার।"
+          },
+          {
+            "en": "Others keep the picture of stores and sharpen the verb. The Muyassar asks: am hum yamlikuna khaza'ina fadli rabbik, or do they own the treasuries of your Lord's bounty? As-Sa'di gives the answer: wa laysa dhalika bi-aydihim, and that is not in their hands. Three phrasings stand together: the verse's 'indahum, with them; the Muyassar's yamlikuna, they own; as-Sa'di's bi-aydihim, in their hands. Each is about possession, and each expects the answer no.",
+            "bn": "অন্যরা ভান্ডারের ছবিটাই রাখেন, তবে ক্রিয়াটা আরও ধারালো করেন। মুয়াসসার প্রশ্ন করে: আম হুম ইয়ামলিকূনা খাযাইনা ফাদলি রাব্বিক, নাকি তোমার রবের অনুগ্রহের ভান্ডারের মালিক তারা? সা'দী উত্তরটা দিয়ে দেন: ওয়া লাইসা যালিকা বিআইদীহিম, ওটা তাদের হাতে নয়। তিনটি শব্দ তাই পাশাপাশি দাঁড়ায়। আয়াতের ইনদাহুম, তাদের কাছে; মুয়াসসারের ইয়ামলিকূনা, তারা মালিক; সা'দীর বিআইদীহিম, তাদের হাতে। প্রতিটিই মালিকানার প্রশ্ন, আর প্রতিটির প্রত্যাশিত উত্তর একটাই: না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prophethood, Bounty, or Both",
+          "bn": "নবুওয়াত, অনুগ্রহ, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "Which mercy is meant? At-Tabari reads it through the name that closes the verse. Al-Wahhab, he says, gives to whom He wills of His creation what He wills of mulk, sultan and nubuwwa: kingship, authority and prophethood. Then he says what the deniers would do with the keys: fa-yamna'uka ya Muhammad, so that they could withhold from you, O Muhammad, the honour, al-karama, that Allah favoured you with, and the message, ar-risala, by which He preferred you.",
+            "bn": "কোন রহমতের কথা বলা হচ্ছে? তাবারী একে পড়েন আয়াতের শেষ নামটির আলোয়। তাঁর ভাষায় আল-ওয়াহহাব নিজ সৃষ্টির মধ্যে যাকে চান, তাকে দেন যা চান: মুলক, সুলতান ও নুবুওয়াত, অর্থাৎ রাজত্ব, ক্ষমতা ও নবুওয়াত। তারপর তিনি বলেন, চাবি হাতে পেলে অস্বীকারকারীরা কী করত: ফা-ইয়ামনাঊকা ইয়া মুহাম্মাদ। হে মুহাম্মাদ, আল্লাহ তোমাকে যে মর্যাদা, আল-কারামা, দিয়ে অনুগ্রহ করেছেন, আর যে রিসালাত দিয়ে তোমাকে শ্রেষ্ঠত্ব দিয়েছেন, তা থেকে তারা তোমাকে বঞ্চিত করত।"
+          },
+          {
+            "en": "Al-Baghawi narrows the word. He glosses rahma here as ni'ma, a blessing, and then names the blessing: the keys of prophethood. Al-Qurtubi's relayed paraphrase also names prophethood. The Muyassar goes the other way and widens it. Its treasuries are of your Lord's fadl, His bounty, and the Bestower gives what He wills min rizqihi wa fadlih, of His provision and His bounty. As-Sa'di calls it fadluhu wa rahmatuh, His favour and His mercy.",
+            "bn": "বাগাভী শব্দটাকে সংকীর্ণ করেন। তিনি এখানে রাহমার ব্যাখ্যা দেন নি'মা, নিয়ামত, তারপর সে নিয়ামতের নামও বলেন: নবুওয়াতের চাবি। কুরতুবীর উদ্ধৃত ব্যাখ্যাতেও নবুওয়াতের কথাই আছে। মুয়াসসার উল্টো দিকে গিয়ে শব্দটাকে প্রশস্ত করে। তার ভাষায় ভান্ডার হলো তোমার রবের ফাদলের, অর্থাৎ অনুগ্রহের, আর মহাদাতা যা চান দেন মিন রিযকিহী ওয়া ফাদলিহী, তাঁর রিযিক ও অনুগ্রহ থেকে। সা'দী একে বলেন ফাদলুহূ ওয়া রাহমাতুহূ, তাঁর অনুগ্রহ ও তাঁর রহমত।"
+          },
+          {
+            "en": "The readings form a range more than a dispute. The question in 38:8 was about the reminder coming down on him, so the narrower reading, prophethood, meets it directly. At-Tabari sets prophethood among kingship and authority; the Muyassar opens the word to provision and bounty. Either way, the stores are not with the deniers, and who receives the gift is not theirs to decide.",
+            "bn": "এসব ব্যাখ্যা পরস্পরবিরোধী নয়, বরং একই অর্থের ছোট-বড় পরিসর। ৩৮:৮-এর প্রশ্ন ছিল তাঁর উপর উপদেশবাণী নাযিল হওয়া নিয়ে, তাই সংকীর্ণ ব্যাখ্যাটি, অর্থাৎ নবুওয়াত, সরাসরি সে প্রশ্নের জবাব হয়। তাবারী নবুওয়াতকে রাখেন রাজত্ব ও ক্ষমতার পাশে। মুয়াসসার শব্দটাকে খুলে দেয় রিযিক ও অনুগ্রহের দিকে। যে অর্থই নেওয়া হোক, ভান্ডার অস্বীকারকারীদের কাছে নেই, আর দান কে পাবে তা ঠিক করার ভারও তাদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not in Their Hands",
+          "bn": "তাদের হাতে নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as answering a claim hidden in their words. If they had the treasuries, he says, fa-yu'tuna minha man sha'u wa yamna'una minha man sha'u: they would give from them to whomever they wished and withhold from whomever they wished. He finds that claim in what they had just said: has the reminder been sent down on him from among us?",
+            "bn": "সা'দীর পাঠে আয়াতটি তাদের কথার ভেতরে লুকোনো এক দাবির জবাব। তিনি বলেন, ভান্ডার তাদের হাতে থাকলে ফা-ইউ'তূনা মিনহা মান শাঊ ওয়া ইয়ামনাঊনা মিনহা মান শাঊ: যাকে খুশি তা থেকে দিত, যাকে খুশি বঞ্চিত করত। এ দাবি তিনি খুঁজে পান তাদের সদ্য বলা কথায়: আমাদের মধ্য থেকে তার উপরেই কি উপদেশবাণী নাযিল হলো?"
+          },
+          {
+            "en": "Then comes his verdict: hadha fadluhu ta'ala wa rahmatuh, wa laysa dhalika bi-aydihim hatta yatahajjaru 'ala Allah. This is His favour and His mercy, and it is not in their hands, so that they could fence Allah in. The phrase is pointed. Those who would choose who receives revelation were, in his words, trying to put a fence around the giving of the very Lord whom the verse names al-Wahhab.",
+            "bn": "এরপর তাঁর রায়: হাযা ফাদলুহূ তাআলা ওয়া রাহমাতুহূ, ওয়া লাইসা যালিকা বিআইদীহিম হাত্তা ইয়াতাহাজ্জারূ আলাল্লাহ। এ তাঁর অনুগ্রহ, তাঁর রহমত। এটা তাদের হাতে নয় যে তারা আল্লাহকে বেড়া দিয়ে ঘিরে রাখবে। কথাটা তীক্ষ্ণ। ওহী কে পাবে, তা যারা নিজেরা বাছাই করতে চেয়েছিল, সা'দীর ভাষায় তারা বেড়া দিতে চাইছিল সেই রবের দানের চারপাশে, আয়াত যাঁকে আল-ওয়াহহাব নামে ডাকে।"
+          },
+          {
+            "en": "Al-Qurtubi relays a second link, further back. It has been said, he reports, that this verse is joined to 38:4, they wondered that a warner had come to them from among themselves. The meaning then is that Allah sends whom He wills, li-anna khaza'in as-samawati wal-ard lahu, because the treasuries of the heavens and the earth are His. As-Sa'di's link runs to the objection just before, this one to the wonder five verses back; both reach the same claim.",
+            "bn": "কুরতুবী আরও পেছনের আরেকটি যোগসূত্র উদ্ধৃত করেন। তিনি জানান, বলা হয়েছে যে এ আয়াত যুক্ত ৩৮:৪-এর সঙ্গে: তারা বিস্মিত হলো যে তাদের মধ্য থেকেই একজন সতর্ককারী তাদের কাছে এসেছে। তখন অর্থ দাঁড়ায়, আল্লাহ যাকে চান রাসূল করে পাঠান, লি-আন্না খাযাইনাস সামাওয়াতি ওয়াল আরদি লাহূ, কারণ আসমান ও জমিনের ভান্ডার তাঁরই। সা'দীর যোগসূত্র ঠিক আগের আপত্তির সঙ্গে, আর এটি পাঁচ আয়াত আগের বিস্ময়ের সঙ্গে। দুটোই পৌঁছায় একই সিদ্ধান্তে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mighty, and Giving at Will",
+          "bn": "পরাক্রমশালী, ইচ্ছামতো দাতা"
+        },
+        "p": [
+          {
+            "en": "The two names at the end describe rabbika, your Lord. For al-'Aziz, at-Tabari has al-'aziz fi sultanih, mighty in His authority, and the Muyassar uses the same words. Al-Baghawi has al-'aziz fi mulkih, mighty in His dominion. Ibn Kathir gives his own phrase, alladhi la yuram janabuh, He whose side is not assailed, rendered in the English abridgement as whose might cannot be overcome.",
+            "bn": "শেষের দুটি নাম রাব্বিকা, তোমার রবের পরিচয়। আল-আযীযের ব্যাখ্যায় তাবারী বলেন আল-আযীযু ফী সুলতানিহী, নিজের কর্তৃত্বে পরাক্রমশালী। মুয়াসসারও হুবহু একই কথা বলে। বাগাভী বলেন আল-আযীযু ফী মুলকিহী, নিজের রাজত্বে পরাক্রমশালী। ইবন কাসীর দেন নিজের একটি বাক্য: আল্লাযী লা ইউরামু জানাবুহূ, যাঁর দিকে কেউ হাত বাড়াতে পারে না। ইংরেজি সংক্ষিপ্ত সংস্করণে এর অনুবাদ: সেই মহাপরাক্রমশালী, যাঁর শক্তিকে কেউ হারাতে পারে না।"
+          },
+          {
+            "en": "For al-Wahhab the glosses share a single shape. Ibn Kathir: alladhi yu'ti ma yuridu li-man yurid, who gives what He wants to whom He wants. At-Tabari: who bestows on whom He wills of His creation what He wills. The Muyassar adds the matter of the gift: of His provision and His bounty. Al-Baghawi names the gift itself: al-Wahhab, wahaba an-nubuwwa li-Muhammad ﷺ, He gifted prophethood to Muhammad ﷺ.",
+            "bn": "আল-ওয়াহহাবের ব্যাখ্যাগুলো প্রায় একই ছাঁচে ঢালা। ইবন কাসীর: আল্লাযী ইউ'তী মা ইউরীদু লিমান ইউরীদ, যিনি যাকে চান, যা চান দেন। তাবারী: নিজ সৃষ্টির মধ্যে যাকে চান, যা চান দান করেন। মুয়াসসার দানের ধরনটাও বলে দেয়: তাঁর রিযিক ও অনুগ্রহ থেকে। আর বাগাভী দানটির নামই বলে দেন: আল-ওয়াহহাব, ওয়াহাবান নুবুওয়াতা লি-মুহাম্মাদ ﷺ, তিনি মুহাম্মাদ ﷺ-কে নবুওয়াত দান করেছেন।"
+          },
+          {
+            "en": "Read with these glosses, the names answer the deniers twice: al-'Aziz, that no one can force the stores or bar them; al-Wahhab, that the giving is His to decide. The second name returns later in this surah. In 38:35 Sulayman (AS) asks his Lord for forgiveness, then for a kingdom, and ends, innaka anta al-Wahhab, You are the Bestower. The deniers spoke as if the keys were theirs; a prophet asks Him who holds them.",
+            "bn": "এ ব্যাখ্যাগুলোর আলোয় নাম দুটি অস্বীকারকারীদের দুবার জবাব দেয়। আল-আযীয বলে, কেউ জোর করে ভান্ডার খুলতে বা আটকে দিতে পারে না। আল-ওয়াহহাব বলে, দান করার সিদ্ধান্ত তাঁরই। দ্বিতীয় নামটি এই সূরাতেই পরে আবার আসে। ৩৮:৩৫ আয়াতে সুলাইমান (আঃ) রবের কাছে আগে মাগফিরাত চান, তারপর রাজত্ব, আর শেষ করেন এই বলে: ইন্নাকা আনতাল ওয়াহহাব, নিশ্চয়ই আপনিই মহাদাতা। অস্বীকারকারীরা কথা বলেছিল যেন চাবি তাদের হাতে। আর একজন নবী চেয়ে নেন তাঁর কাছে, চাবি যাঁর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Even a Date-Stone's Skin",
+          "bn": "খেজুর বিচির পর্দাটুকুও নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir introduces the verse with a long sentence. Allah makes clear, he says, that He is al-mutasarrif fi mulkih, who disposes of His dominion and does what He wills: who gives whom He wills what He wills, honours and humbles whom He wills, guides and sends astray whom He wills, sends down the Ruh by His command on whom He wills of His servants, and seals the heart of whom He wills, so that none can guide him after Allah.",
+            "bn": "ইবন কাসীর আয়াতটির ভূমিকা টানেন দীর্ঘ এক বাক্যে। তিনি বলেন, আল্লাহ স্পষ্ট করে দিচ্ছেন যে তিনিই আল-মুতাসাররিফু ফী মুলকিহী, নিজের রাজত্ব যিনি নিজেই চালান, যা চান তা-ই করেন। যাকে চান, যা চান দেন। যাকে চান সম্মান দেন, যাকে চান অপদস্থ করেন। যাকে চান হিদায়াত দেন, যাকে চান পথভ্রষ্ট করেন। নিজ আদেশে বান্দাদের মধ্যে যার উপর চান রূহ নাযিল করেন। যার অন্তরে চান মোহর মেরে দেন, তখন আল্লাহর পরে আর কেউ তাকে হিদায়াত দিতে পারে না।"
+          },
+          {
+            "en": "Against that he sets the servants. They own nothing of the matter, la yamlikuna shay'an min al-amr, and have no share in disposing of His dominion, not even mithqal dharra, a speck's weight, nor a qitmir, which the English abridgement renders as the thin membrane over a date stone. The abridgement also explains the Ruh as Jibril. That, Ibn Kathir says, is why the question is put. People who own not a date-stone's skin had spoken as if revelation were theirs to assign.",
+            "bn": "এর বিপরীতে তিনি রাখেন বান্দাদের। কোনো বিষয়ের মালিকানা তাদের নেই, লা ইয়ামলিকূনা শাইআন মিনাল আমর। তাঁর রাজত্ব পরিচালনায় তাদের কোনো অংশ নেই, মিসকালা যাররাহ, এক কণা পরিমাণও না। কিতমীরেরও মালিক তারা নয়, যার অনুবাদ ইংরেজি সংক্ষিপ্ত সংস্করণে খেজুর বিচির উপরের পাতলা আবরণ। সংস্করণটি রূহের ব্যাখ্যায় জিবরীলের নাম বলে। ইবন কাসীর বলেন, এ কারণেই প্রশ্নটা তোলা হয়েছে। খেজুর বিচির পর্দাটুকুরও মালিক যারা নয়, তারা কথা বলছিল যেন ওহী কাকে দেওয়া হবে, তা ঠিক করার ভার তাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Held the Keys",
+          "bn": "চাবি যদি তাদের হাতে থাকত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir calls the verse similar to 4:53 to 4:55: or have they a share of the dominion? Then they would not give people even a naqir, a speck on the back of a date stone. Or do they envy people for what Allah has given them of His bounty? One caution belongs here. Envy is the word of 4:54, which Ibn Kathir sets beside this verse; 38:9 itself does not use it, and none of the commentators read for 38:9 names envy as the deniers' motive.",
+            "bn": "ইবন কাসীর আয়াতটিকে ৪:৫৩ থেকে ৪:৫৫ আয়াতের সদৃশ বলেন: রাজত্বে কি তাদের কোনো অংশ আছে? তাহলে তো তারা মানুষকে এক নাকীরও দিত না, খেজুর বিচির পিঠের ছোট্ট দাগটুকুও না। নাকি আল্লাহ নিজ অনুগ্রহে মানুষকে যা দিয়েছেন, তার জন্য তারা মানুষকে হিংসা করে? এখানে একটা সতর্কতা দরকার। হিংসা শব্দটা ৪:৫৪ আয়াতের, যে আয়াতকে ইবন কাসীর এর পাশে রেখেছেন। ৩৮:৯ নিজে এ শব্দ ব্যবহার করেনি, আর ৩৮:৯-এর জন্য পড়া মুফাসসিরদের কেউ হিংসাকে অস্বীকারকারীদের উদ্দেশ্য বলেননি।"
+          },
+          {
+            "en": "His other parallel is closer still in wording. In 17:100 the Prophet ﷺ is told to say: if you owned the treasuries of my Lord's mercy, you would hold back for fear of spending, and man is ever stingy. Khaza'ina rahmati rabbi there, khaza'inu rahmati rabbika here: the phrase is nearly the same. The English abridgement glosses mercy in that verse as wealth.",
+            "bn": "তাঁর অন্য সদৃশ আয়াতটি শব্দের দিক থেকে আরও কাছের। ১৭:১০০ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে: আমার রবের রহমতের ভান্ডারের মালিক যদি তোমরা হতে, তবে খরচ হয়ে যাওয়ার ভয়ে হাত গুটিয়ে রাখতে, আর মানুষ বড়ই কৃপণ। সেখানে খাযাইনা রাহমাতি রাব্বী, এখানে খাযাইনু রাহমাতি রাব্বিকা: কথাটা প্রায় হুবহু এক। ইংরেজি সংক্ষিপ্ত সংস্করণ সে আয়াতে রহমতের ব্যাখ্যা দিয়েছে সম্পদ।"
+          },
+          {
+            "en": "Al-Baghawi offers one parallel of his own, 43:32, is it they who apportion your Lord's mercy?, where he too reads mercy as prophethood. That verse was taken up with 38:8, as were the people of Salih (AS) in 54:25 and 54:26, whom Ibn Kathir recalls last; neither is retold here. No hadith attached to this verse appears in the sources read for it.",
+            "bn": "বাগাভী নিজের একটি সদৃশ আয়াত আনেন, ৪৩:৩২: তোমার রবের রহমত কি তারাই বণ্টন করে? সেখানেও তিনি রহমত বলতে নবুওয়াত বোঝেন। সে আয়াতের আলোচনা হয়েছে ৩৮:৮-এর সঙ্গে। ইবন কাসীর এখানে শেষে যাদের কথা স্মরণ করেন, ৫৪:২৫ ও ৫৪:২৬ আয়াতে সালিহ (আঃ)-এর কওম, তাদের কথাও সেখানে এসেছে। তাই এখানে আর পুনরাবৃত্তি নয়। যে সূত্রগুলো পড়া হয়েছে, তাতে এ আয়াতের সঙ্গে যুক্ত কোনো হাদীস পাওয়া যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keys None of Us Hold",
+          "bn": "যে চাবি কারও হাতে নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse answers the deniers of Makkah in the Prophet's ﷺ own time, who objected that the reminder had come to him and not to them. It describes what it describes and licenses nothing against any living person or community: not their descendants, not anyone who has yet to accept the message, not anyone who questions it today. No reader holds the treasuries either, so no reader may cast someone else in the deniers' role.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জবাব দিচ্ছে নবী ﷺ-এর সমকালীন মক্কার অস্বীকারকারীদের, যারা আপত্তি তুলেছিল, উপদেশবাণী তাদের কাছে না এসে তাঁর কাছে কেন এল। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। তাদের বংশধরদের বিরুদ্ধে নয়, যারা এখনো এ বাণী গ্রহণ করেনি তাদের বিরুদ্ধে নয়, আজ যারা এ নিয়ে প্রশ্ন তোলে তাদের বিরুদ্ধেও নয়। ভান্ডার কোনো পাঠকের হাতেও নেই, তাই অন্য কাউকে সেই অস্বীকারকারীদের জায়গায় বসানোর অধিকারও কারও নেই।"
+          },
+          {
+            "en": "As-Sa'di's phrase reaches past Makkah. Fencing in what is Allah's to give is not a chieftain's fault alone. Anyone can decide in advance that guidance is not for that kind of person, that a sinner or a newcomer does not deserve a hearing, that a gift went to the wrong hands. Each such verdict speaks from a store the speaker does not own, and the verse asks each the same question: is it with you?",
+            "bn": "সা'দীর কথাটা মক্কা ছাড়িয়ে যায়। আল্লাহর দানকে বেড়া দিয়ে আটকানোর দোষ শুধু গোত্রপতিদের নয়। যে কেউ আগেভাগে ঠিক করে ফেলতে পারে, হিদায়াত ওই ধরনের মানুষের জন্য নয়। গুনাহগার বা নতুন আসা লোকের কথা শোনার দরকার নেই। অমুককে যা দেওয়া হয়েছে, তা ভুল হাতে গেছে। এমন প্রতিটি রায় আসে এমন এক ভান্ডার থেকে, যার মালিক রায়দাতা নিজে নন। আয়াত প্রত্যেককে একই প্রশ্ন করে: ভান্ডার কি আপনার কাছে?"
+          },
+          {
+            "en": "The names also turn the reader the other way. If the stores are His and He is al-Wahhab, then whatever a person has been given, of faith, knowledge, means or standing, came out of His stores, not out of the person's own. A reader may leave this verse with two habits: to be glad when Allah gives to another, and to ask of Him, as Sulayman (AS) did, by the name al-Wahhab.",
+            "bn": "নাম দুটি পাঠককে উল্টো দিকেও ফেরায়। ভান্ডার যদি তাঁর হয়, আর তিনিই আল-ওয়াহহাব হন, তবে ঈমান, ইলম, সম্পদ বা সম্মান, কারও হাতে যা-ই এসেছে, এসেছে তাঁর ভান্ডার থেকে, নিজের ভান্ডার থেকে নয়। এ আয়াত থেকে পাঠক দুটি অভ্যাস নিয়ে যেতে পারেন। আল্লাহ অন্যকে দিলে খুশি হওয়া। আর সুলাইমান (আঃ)-এর মতো তাঁকে আল-ওয়াহহাব নামে ডেকে তাঁর কাছেই চাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "38:11-12": {
     "sections": [
       {
