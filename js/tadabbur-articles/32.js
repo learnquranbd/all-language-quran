@@ -743,6 +743,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "32:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Plea and Its Answer",
+          "bn": "আকুতি ও তার জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-law shi'na la-atayna kulla nafsin hudaha: and had We willed, We would have given every soul its guidance. The verse does not open a new subject; it answers a scene. In 32:12 the criminals stand before their Lord with heads bowed and say, Our Lord, we have seen and heard, so return us and we will do righteous work; we are certain now. In 32:14 they are told to taste the punishment for having forgotten the meeting of this Day. Between the plea and that sentence stand these sixteen Arabic words, built on an if and a but.",
+            "bn": "ওয়া লাও শি'না লাআতাইনা কুল্লা নাফসিন হুদাহা: আর আমি চাইলে প্রত্যেক প্রাণকে তার হিদায়াত দিয়ে দিতাম। আয়াতটি নতুন কোনো প্রসঙ্গ খোলে না, একটা দৃশ্যের জবাব দেয়। ৩২:১২ আয়াতে অপরাধীরা রবের সামনে মাথা নিচু করে দাঁড়িয়ে বলছে: হে আমাদের রব, আমরা দেখলাম ও শুনলাম, আমাদের ফিরিয়ে দিন, আমরা নেক আমল করব, এখন আমরা নিশ্চিত বিশ্বাসী। ৩২:১৪ আয়াতে তাদের বলা হচ্ছে, এ দিনের সাক্ষাৎ ভুলে থাকার শাস্তি এবার আস্বাদন কর। আকুতি আর রায়ের মাঝখানে এই ষোলোটি আরবি শব্দ, যার ভিত একটা 'যদি' আর একটা 'কিন্তু'।"
+          },
+          {
+            "en": "Ibn Kathir reads the three verses as one passage. He glosses the plea as their saying that now they hear what He says and will obey, and their certainty as being sure, at last, that His promise is true and the meeting with Him is true. But the Lord, he adds, knows that if He sent them back to this world they would behave as they did before, denying His signs and opposing His messengers, and he cites 6:27. That last remark matters, because one reading of our verse takes it as the very answer to their request to be returned.",
+            "bn": "ইবন কাসীর তিনটি আয়াতকে একটানা একটি অংশ হিসেবে পড়েন। তাঁর ব্যাখ্যায় আকুতির মানে: এখন আমরা আপনার কথা শুনছি, আনুগত্য করব। আর 'নিশ্চিত' মানে, শেষ পর্যন্ত তারা বুঝেছে যে তাঁর ওয়াদা সত্য, তাঁর সাক্ষাৎও সত্য। তবে তিনি যোগ করেন, রব জানেন, তাদের দুনিয়ায় ফেরত পাঠালে তারা আগের মতোই চলবে: তাঁর নিদর্শন অস্বীকার করবে, রাসূলদের বিরোধিতা করবে। এখানে তিনি ৬:২৭ আয়াতের উল্লেখ করেন। শেষ কথাটা গুরুত্বপূর্ণ, কারণ একটি ব্যাখ্যায় এই আয়াতকেই ফিরে যাওয়ার আবদারের সরাসরি জবাব ধরা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Here, or After the Return",
+          "bn": "দুনিয়ায়, নাকি আখিরাতে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records from an-Nahhas two sayings on what the condition refers to. The first: it concerns this world. The second: the run of the speech shows that it concerns the Hereafter, so the sense is, had We willed, We would have returned them to the world and to the trial, as they asked. And Allah knew, the account continues, that had He returned them they would have gone back to the same, as He says in 6:28: and were they returned, they would return to what they were forbidden. That verse has its own article and is only cited here.",
+            "bn": "কুরতুবী নাহহাস থেকে উল্লেখ করেন, শর্তটি কোন জগতের কথা বলছে, তা নিয়ে দুটি মত আছে। প্রথম মত: এটা দুনিয়ার কথা। দ্বিতীয় মত: বক্তব্যের ধারা দেখায়, এটা আখিরাতের কথা। তখন অর্থ দাঁড়ায়, আমি চাইলে তাদের আবদার অনুযায়ী দুনিয়ায় আর পরীক্ষার জীবনে ফিরিয়ে দিতাম। বর্ণনাটি আরও বলে, আল্লাহ জানতেন, ফিরিয়ে দিলে তারা আবার আগের পথেই যেত। যেমন ৬:২৮ আয়াতে তিনি বলেছেন: তাদের ফিরিয়ে দেওয়া হলেও যা থেকে নিষেধ করা হয়েছিল, তারা আবার তা-ই করত। সে আয়াতের আলাদা প্রবন্ধ আছে, এখানে শুধু উল্লেখ।"
+          },
+          {
+            "en": "Al-Qurtubi also brings Muhammad ibn Ka'b al-Qurazi for this setting: in his report the verse is the reply given when they said, Our Lord, we have seen and heard, so return us. Al-Qurtubi takes it from Ibn al-Mubarak's Raqa'iq, where it sits inside a long hadith, and gives no grading, so it is noted here only as a report. At-Tabari, al-Baghawi and al-Muyassar read the condition as guidance to faith in this life. An-Nahhas sets the two sayings side by side without choosing, and so does this page. No fetched commentary attaches a hadith graded sound to this verse.",
+            "bn": "এই প্রেক্ষাপটের পক্ষে কুরতুবী মুহাম্মাদ ইবন কা'ব আল-কুরাযীর কথাও আনেন। তাঁর বর্ণনায়, অপরাধীরা যখন বলল, হে আমাদের রব, আমরা দেখলাম ও শুনলাম, আমাদের ফিরিয়ে দিন, তখন এই আয়াত দিয়েই তাদের জবাব দেওয়া হয়। কুরতুবী এটি নিয়েছেন ইবনুল মুবারকের 'রাকাইক' থেকে, যেখানে এটি একটি দীর্ঘ হাদীসের ভেতরে আছে। তিনি এর কোনো মান উল্লেখ করেননি, তাই এখানে শুধু বর্ণনা হিসেবেই রাখা হলো। অন্যদিকে তাবারী, বাগাভী ও মুয়াসসার শর্তটিকে পড়েন এ জীবনে ঈমানের হিদায়াত হিসেবে। নাহহাস দুটি মত পাশাপাশি রেখেছেন, কোনোটিকে বেছে নেননি, এ লেখাও তা-ই করছে। সংগৃহীত কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ মানের কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rushd and Tawfiq",
+          "bn": "রুশদ আর তাওফীক"
+        },
+        "p": [
+          {
+            "en": "What would the gift have been? At-Tabari answers in a sentence turned to the Prophet ﷺ: had We willed, O Muhammad, We would have given these who associate partners with Allah, from your people and from others among the people of disbelief, their guidance, meaning their rushd, sound direction, and their tawfiq, being enabled, to faith in Allah. Al-Baghawi glosses hudaha with the same two words, and al-Muyassar names the same people and the same pair. On this gloss, what is meant is more than a message delivered: it is being turned towards faith and enabled to reach it.",
+            "bn": "দান হলে সেটা কী হতো? তাবারীর জবাব নবী ﷺ-কে সম্বোধন করে: হে মুহাম্মাদ, আমি চাইলে আপনার কওমের মুশরিকদের আর অন্যান্য কাফিরদেরও তাদের হিদায়াত দিয়ে দিতাম। হিদায়াত মানে এখানে তাদের রুশদ, অর্থাৎ সঠিক দিশা, আর আল্লাহর প্রতি ঈমানের তাওফীক, অর্থাৎ সে পথে পৌঁছানোর সামর্থ্য। বাগাভী হুদাহা শব্দের ব্যাখ্যায় ঠিক এই দুটি শব্দই ব্যবহার করেন, আর মুয়াসসার একই লোকদের কথা বলে একই জোড়া শব্দে। এ ব্যাখ্যায় উদ্দেশ্য কেবল বার্তা পৌঁছে দেওয়া নয়। উদ্দেশ্য হলো মানুষকে ঈমানের দিকে ফিরিয়ে দেওয়া, আর সেখানে পৌঁছানোর সামর্থ্য দেওয়া।"
+          },
+          {
+            "en": "At-Tabari closes with Qatada, through Bishr, Yazid and Sa'id: had Allah willed, He would have guided all people; had Allah willed, He would have sent down on them a sign from the sky, and their necks would have stayed bowed to it. The second clause is the wording of 26:4, which has its own article. Ibn Kathir, for his part, sets our verse beside 10:99: and had your Lord willed, those on earth would have believed, all of them together. That verse too is treated elsewhere in this module, so it is only named here, not retold.",
+            "bn": "তাবারী শেষ করেন কাতাদার কথা দিয়ে, বিশর, ইয়াযীদ ও সাঈদের সূত্রে: আল্লাহ চাইলে সব মানুষকে হিদায়াত দিতেন। আল্লাহ চাইলে আকাশ থেকে তাদের উপর এমন নিদর্শন নামাতেন, যার সামনে তাদের ঘাড় নত হয়েই থাকত। দ্বিতীয় বাক্যটি হুবহু ২৬:৪ আয়াতের ভাষা, যার আলাদা প্রবন্ধ আছে। ইবন কাসীর এ আয়াতকে রাখেন ১০:৯৯ আয়াতের পাশে: তোমার রব চাইলে পৃথিবীতে যারা আছে, তারা সবাই মিলে ঈমান আনত। সে আয়াতেরও আলোচনা এ মডিউলের অন্য জায়গায় আছে, তাই এখানে শুধু নাম নেওয়া হলো, পুনরাবৃত্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Wisdom Declines",
+          "bn": "যেখানে প্রজ্ঞা সায় দেয় না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens with a sentence about all that has just been described: all of this is by Allah's decree and measure, in that He did not come between them and disbelief and sins. That is why, he says, the verse follows: had We willed, We would have guided all people and gathered them upon guidance, for Our will is fit for that. But wisdom refuses that they should all be upon guidance. In his reading the limit lies not in the power of the will, which could do it, but in what wisdom chooses.",
+            "bn": "সা'দী শুরু করেন সদ্য বর্ণিত সবকিছু নিয়ে একটি বাক্য দিয়ে: এ সবই আল্লাহর ফয়সালা ও তাকদীর অনুযায়ী, কারণ তিনি তাদের আর কুফর ও গুনাহের মাঝখানে বাধা হয়ে দাঁড়াননি। এ কারণেই, তিনি বলেন, আয়াতটি আসে: আমি চাইলে সব মানুষকে হিদায়াত দিতাম, সবাইকে হিদায়াতের উপর একত্র করতাম, কেননা আমার ইচ্ছা সে কাজে সক্ষম। কিন্তু প্রজ্ঞা চায় না যে সবাই হিদায়াতের উপর থাকুক। তাঁর পাঠে সীমাটা ইচ্ছার ক্ষমতায় নয়, ইচ্ছা তো পারত। সীমা টানে প্রজ্ঞা, সে যা বেছে নেয় তাতে।"
+          },
+          {
+            "en": "He then joins the two halves of the verse. Haqqa l-qawl, he says, means it became binding and was fixed with a fixity in which there is no change. This promise has to come about and there is no turning away from it, so its causes, disbelief and sins, have to be established. The promise, in his account, arrives through causes, and he names them. Al-Muyassar says it in fewer words: Hell will be filled from them because they chose misguidance over guidance. Both name the cause as what the people themselves did.",
+            "bn": "এরপর তিনি আয়াতের দুই অংশকে জুড়ে দেন। তাঁর ভাষায়, হাক্কাল কাওল মানে কথাটি অবধারিত হয়ে গেছে, এমনভাবে স্থির হয়েছে যে তাতে আর কোনো বদল নেই। এ ওয়াদা পূর্ণ হবেই, এ থেকে সরে যাওয়ার পথ নেই। তাই এর কারণগুলোও প্রতিষ্ঠিত হতে হবে, আর সে কারণ হলো কুফর ও গুনাহ। অর্থাৎ তাঁর ব্যাখ্যায় ওয়াদা আসে কারণের পথ ধরে, আর কারণগুলোর নামও তিনি বলে দেন। মুয়াসসার কথাটা আরও সংক্ষেপে বলে: জাহান্নাম তাদের দিয়ে পূর্ণ হবে, কারণ তারা হিদায়াতের বদলে গোমরাহি বেছে নিয়েছিল। দুজনেই কারণ হিসেবে মানুষের নিজের কাজের নাম নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Become Binding",
+          "bn": "যে কথা অবধারিত হয়ে গেছে"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin haqqa l-qawlu minni: but the word from Me has fallen due. At-Tabari glosses it as, the punishment became binding from Me upon them. Al-Baghawi and al-Muyassar gloss haqqa with that same verb, wajaba, it became due. In an-Nahhas's second reading, as al-Qurtubi gives it, the word is: I will punish with the Fire of Jahannam whoever disobeyed Me. Qatada, in at-Tabari's chain, repeats the phrase and adds a single word, 'alayhim: the word fell due against them.",
+            "bn": "ওয়া লাকিন হাক্কাল কাওলু মিন্নী: কিন্তু আমার কথা অবধারিত হয়ে গেছে। তাবারী ব্যাখ্যা করেন: আমার পক্ষ থেকে তাদের উপর শাস্তি অবধারিত হয়ে গেছে। বাগাভী ও মুয়াসসার হাক্কা শব্দের অর্থ করেন সেই একই ক্রিয়া দিয়ে: ওয়াজাবা, অর্থাৎ অবধারিত হলো। কুরতুবী নাহহাসের যে দ্বিতীয় মত উল্লেখ করেন, তাতে কথাটি হলো: যে আমার নাফরমানি করেছে, তাকে আমি জাহান্নামের আগুনে শাস্তি দেব। আর তাবারীর সূত্রে কাতাদা বাক্যটি আবার বলে তাতে একটিমাত্র শব্দ যোগ করেন, আলাইহিম: কথাটি তাদের বিরুদ্ধে অবধারিত হয়েছে।"
+          },
+          {
+            "en": "Which word? Al-Baghawi names it: His saying to Iblis in 38:85, I will surely fill Hell with you and with those of them who follow you, all together. The article on 38:85 already sets this verse beside that verse, and beside 17:63, and draws out what the shared wording shows about following, so the link is only pointed to here. What al-Baghawi's gloss adds for a reader of this verse is that the word was spoken long before the plea of 32:12, in the exchange with Iblis.",
+            "bn": "কোন কথা? বাগাভী তা চিহ্নিত করেন: ইবলীসকে বলা আল্লাহর সেই কথা, যা ৩৮:৮৫ আয়াতে আছে, তোমাকে দিয়ে আর তাদের মধ্যে যারা তোমার অনুসরণ করবে তাদের সবাইকে দিয়ে আমি অবশ্যই জাহান্নাম পূর্ণ করব। ৩৮:৮৫ আয়াতের প্রবন্ধে এ আয়াতকে সে আয়াতের পাশে, আর ১৭:৬৩ আয়াতের পাশেও রাখা হয়েছে, আর অভিন্ন শব্দগুলো অনুসরণ সম্পর্কে কী দেখায়, তাও সেখানে খুলে বলা হয়েছে। তাই এখানে শুধু ইঙ্গিত দেওয়া হলো। বাগাভীর ব্যাখ্যা এ আয়াতের পাঠকের জন্য যা যোগ করে তা হলো, ৩২:১২ আয়াতের আকুতির বহু আগেই, ইবলীসের সঙ্গে কথোপকথনে, এ কথা বলা হয়ে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Two Kinds",
+          "bn": "দুই শ্রেণি থেকে"
+        },
+        "p": [
+          {
+            "en": "Mina l-jinnati wa-n-nasi ajma'in: from jinn and people, all together. Read carelessly, the last word sounds as though every jinn and every human being were meant. The commentators read it otherwise. Ibn Kathir: from the two classes, so their abode is the Fire, with no turning aside from it and no escape out of it. At-Tabari: from the people of sins and of disbelief in Allah among them. Al-Muyassar joins the two glosses: from the people of disbelief and sins, of the two kinds, jinn and humans, all of them.",
+            "bn": "মিনাল জিন্নাতি ওয়ান্নাসি আজমাঈন: জিন ও মানুষ দিয়ে, সবাইকে নিয়ে। অসতর্কভাবে পড়লে শেষ শব্দটি শুনে মনে হতে পারে, প্রত্যেক জিন আর প্রত্যেক মানুষই উদ্দেশ্য। তাফসীরকারেরা তা পড়েন না। ইবন কাসীর বলেন: দুই শ্রেণি থেকে। তাই তাদের ঠিকানা আগুন, সেখান থেকে সরে যাওয়ার উপায় নেই, বেরোনোর পথও নেই। তাবারী বলেন: তাদের মধ্যে যারা গুনাহগার আর আল্লাহর প্রতি কুফরকারী, তাদের থেকে। মুয়াসসার দুটি ব্যাখ্যা মিলিয়ে বলে: কুফর ও গুনাহের লোকদের থেকে, জিন ও মানুষ দুই শ্রেণি থেকে, তাদের সবাইকে।"
+          },
+          {
+            "en": "So ajma'in gathers the whole of a group, not the whole of creation: all of those who earned it, from both kinds, as the commentators' glosses make plain. Ibn Kathir ends his note with a plea of his own: we seek refuge in Allah and in His perfect Words from that. It is the fitting answer for a reader. A verse that names the people of the Fire becomes, on the reader's lips, a prayer to be kept from it, and a reason to look at one's own road rather than anyone else's.",
+            "bn": "তাহলে আজমাঈন গোটা সৃষ্টিকে নয়, একটা দলকে পুরোপুরি ধরে: যারা এর যোগ্য হয়েছে, দুই শ্রেণি থেকেই তাদের সবাইকে। তাফসীরকারদের ব্যাখ্যা এ কথা পরিষ্কার করে দেয়। ইবন কাসীর তাঁর ব্যাখ্যা শেষ করেন নিজের একটি দোয়া দিয়ে: আমরা আল্লাহর কাছে এবং তাঁর পরিপূর্ণ কালিমাগুলোর কাছে এ থেকে আশ্রয় চাই। পাঠকের জন্য এটাই যথার্থ জবাব। জাহান্নামবাসীদের কথা বলা আয়াত পাঠকের মুখে হয়ে ওঠে তা থেকে বাঁচার দোয়া, আর অন্যের নয়, নিজের পথের দিকে তাকানোর কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Trembling Hand",
+          "bn": "কাঁপা হাতের উপমা"
+        },
+        "p": [
+          {
+            "en": "A verse that sets guidance under Allah's will raises the question of human choice, and al-Qurtubi takes it up at length. First he says what this guidance means: the creation of knowledge in the heart. Then, after answering readings that other theologians gave the verse, he reaches the point he builds on. Guidance by constraint and coercion is ruled out, so the believers who were guided were guided to faith and obedience by way of choice, so that the charge laid on them holds. Whoever wills, believes and obeys by choice, he says, and not by compulsion.",
+            "bn": "যে আয়াত হিদায়াতকে আল্লাহর ইচ্ছার অধীনে রাখে, তা মানুষের ইচ্ছার প্রশ্ন তুলে আনে। কুরতুবী প্রশ্নটি নিয়ে বিস্তারিত আলোচনা করেন। প্রথমে তিনি বলেন, এখানে হিদায়াত মানে অন্তরে জ্ঞান সৃষ্টি করা। তারপর কিছু কালামশাস্ত্রবিদের দেওয়া ব্যাখ্যার জবাব দিয়ে তিনি আসেন তাঁর মূল কথায়। চাপ দিয়ে, জোর করে হিদায়াত দেওয়ার কথা বাতিল। তাহলে বাকি থাকে এটাই: মুমিনদের মধ্যে যারা হিদায়াত পেয়েছে, আল্লাহ তাদের ঈমান ও আনুগত্যে এনেছেন পছন্দের পথ ধরে, যাতে তাদের উপর অর্পিত দায়িত্ব অর্থবহ থাকে। যে চায়, সে নিজের পছন্দে ঈমান আনে ও আনুগত্য করে, জোরের বশে নয়।"
+          },
+          {
+            "en": "He then quotes the verses that set the two wills side by side: for whoever of you wills to go straight, in 81:28; so whoever wills takes a way to his Lord, in 76:29; and after both, and you do not will unless Allah wills, in 76:30 and 81:29. Some, he says, looked only at that last clause and called creatures compelled in all their obedience; others looked only at the first and made creatures the makers of their own deeds. He calls his own way a middle between the two, adding that the best of affairs is the middle of them.",
+            "bn": "এরপর তিনি সেসব আয়াত উদ্ধৃত করেন, যেগুলো দুই ইচ্ছাকে পাশাপাশি রাখে: তোমাদের মধ্যে যে সোজা পথে চলতে চায় তার জন্য (৮১:২৮); কাজেই যে চায়, সে তার রবের দিকে পথ ধরে (৭৬:২৯); আর দুটির পরেই: আল্লাহ না চাইলে তোমরা চাইতে পার না (৭৬:৩০ ও ৮১:২৯)। তাঁর কথায়, একদল শুধু শেষ বাক্যটি দেখে বলেছে, সৃষ্টি তার সব আনুগত্যে বাধ্য। আরেক দল শুধু প্রথমটি দেখে সৃষ্টিকে নিজের কাজের স্রষ্টা বানিয়েছে। নিজের পথকে তিনি বলেন এ দুইয়ের মাঝামাঝি, আর যোগ করেন: সব বিষয়ের উত্তম হলো তার মধ্যপন্থা।"
+          },
+          {
+            "en": "His proof is an image anyone can test. A person feels the difference between the shaking of a hand that trembles without his wanting it and the same movement made by choice. Whoever cannot tell the two apart, al-Qurtubi says, has left the company of the sensible. On that difference, he reports, the scholars of reasoning named the station between the two kasb, acquisition, taking the word from 2:286: for it is what it earned, and against it what it acquired. That verse has its own article and is cited here only.",
+            "bn": "তাঁর প্রমাণ এমন এক উপমা, যা যে কেউ নিজের উপর যাচাই করে দেখতে পারে। অনিচ্ছায় কাঁপতে থাকা হাতের নড়াচড়া, আর মানুষ নিজে ইচ্ছা করে হাত ঠিক সেভাবে নাড়লে যে নড়াচড়া, এ দুইয়ের পার্থক্য সে নিজেই টের পায়। কুরতুবী বলেন, যে এ দুটিকে আলাদা করতে পারে না, সে বুদ্ধিমানদের দল থেকে বেরিয়ে গেছে। তিনি জানান, এ পার্থক্যের ভিত্তিতেই চিন্তাশীল আলিমরা দুই অবস্থানের মাঝখানের জায়গাটির নাম দিয়েছেন কাসব, অর্থাৎ অর্জন। শব্দটি তাঁরা নিয়েছেন ২:২৮৬ আয়াত থেকে: সে যা উপার্জন করেছে তা তার পক্ষে, আর যা অর্জন করেছে তা তার বিপক্ষে। সে আয়াতের আলাদা প্রবন্ধ আছে, এখানে শুধু উল্লেখ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Time to See",
+          "bn": "দেখার সময় এখনো আছে"
+        },
+        "p": [
+          {
+            "en": "The next verse gives the sentence its voice: so taste, because you forgot the meeting of this Day of yours; We have forgotten you. Al-Baghawi bridges into it with a note from Muqatil: when they enter the Fire, its keepers say this to them. Ibn Kathir reads We have forgotten you as, We will deal with you as if We had forgotten you, though nothing escapes Allah's attention, and the punishment is made to fit the deed; he cites 45:34. The verse after that, 32:15, turns to those who fall down in prostration when reminded.",
+            "bn": "পরের আয়াত রায়টিকে কণ্ঠ দেয়: কাজেই আস্বাদন কর, কারণ তোমরা এ দিনের সাক্ষাৎ ভুলে গিয়েছিলে, আমিও তোমাদের ভুলে গেছি। বাগাভী সেখানে পৌঁছান মুকাতিলের একটি কথা দিয়ে: তারা যখন আগুনে প্রবেশ করবে, তখন এর রক্ষীরা তাদের এ কথা বলবে। ইবন কাসীর 'আমিও তোমাদের ভুলে গেছি' কথাটির অর্থ করেন: তোমাদের সঙ্গে এমন আচরণ করা হবে যেন তোমাদের ভুলে যাওয়া হয়েছে, যদিও আল্লাহর নজর থেকে কিছুই এড়ায় না, আর শাস্তি হয় কাজের মাপে। এখানে তিনি ৪৫:৩৪ আয়াতের উল্লেখ করেন। তার পরের আয়াত, ৩২:১৫, ফিরে যায় তাদের দিকে, যারা উপদেশ পেলে সিজদায় লুটিয়ে পড়ে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a condition that at-Tabari reads as addressed to the Prophet ﷺ about those who associated partners with Allah, and a word about the people of the Fire on the Day of Judgement. It licenses nothing against any living person or community, and gives no reader the right to say who among the living belongs to that company. Al-Muyassar places the cause in a choice, and that choice is still open to everyone who reads the verse while alive.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: একটি শর্ত, যাকে তাবারী পড়েন মুশরিকদের সম্পর্কে নবী ﷺ-কে করা সম্বোধন হিসেবে, আর কিয়ামতের দিনের জাহান্নামবাসীদের সম্পর্কে একটি কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। জীবিতদের মধ্যে কে সেই দলে, তা বলার অধিকারও কোনো পাঠককে দেয় না। মুয়াসসার কারণটি রাখেন একটি বাছাইয়ের মধ্যে, আর যে জীবিত অবস্থায় আয়াতটি পড়ছে, তার সামনে সে বাছাইয়ের সুযোগ এখনো খোলা।"
+          },
+          {
+            "en": "What the verse asks of a living reader is the reverse of the plea in 32:12. The criminals say we have seen and heard only when seeing and hearing can no longer become deeds, and their request to go back meets a word that fell due long before. The time to say we have seen and heard is now, while there is still a world to act in. And since every soul's guidance lies in Allah's will, the verse is also a reason to keep asking Him for it, as Ibn Kathir asked Him for refuge.",
+            "bn": "জীবিত পাঠকের কাছে আয়াতটির দাবি ৩২:১২ আয়াতের আকুতির ঠিক উল্টো। অপরাধীরা 'আমরা দেখলাম ও শুনলাম' বলে তখন, যখন দেখা-শোনাকে আর আমলে রূপ দেওয়া যায় না। ফিরে যাওয়ার আবদার গিয়ে ঠেকে এমন এক কথায়, যা বহু আগেই অবধারিত। 'দেখলাম ও শুনলাম' বলার সময় এখনই, যখন কাজ করার মতো দুনিয়া হাতে আছে। আর প্রত্যেক প্রাণের হিদায়াত যেহেতু আল্লাহর ইচ্ছায়, তাই এ আয়াত তাঁর কাছে বারবার হিদায়াত চাওয়ারও কারণ, যেমন ইবন কাসীর তাঁর কাছে আশ্রয় চেয়েছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "32:15": {
     "sections": [
       {

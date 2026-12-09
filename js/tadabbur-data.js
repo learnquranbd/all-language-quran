@@ -51369,6 +51369,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your Lord reminds you through His verses, take the reminder as care meant for your own good, and do not let pride turn your back on it.",
     "lessonBn": "আপনার রব যখন তাঁর আয়াত দিয়ে আপনাকে উপদেশ দেন, সেটাকে আপনার নিজের কল্যাণের জন্য পাঠানো যত্ন হিসেবে নিন, আর অহংকারকে সুযোগ দেবেন না আপনাকে তা থেকে ঘুরিয়ে দিতে।"
+  },
+  "32:13": {
+    "reflectionEn": "The verse before this one is a scene of bowed heads. Those who denied the meeting with their Lord now say they have seen and heard, and they ask to be sent back to do good. The answer opens with a condition: had We willed, We would have given every soul its guidance. His will was never short of that. But a word has already fallen due, and Hell will be filled from jinn and from people who took its road. The verse does not tell me which of the living those are. It tells me that seeing and hearing are owed now, while my eyes and ears still serve me and no return has to be begged for. What am I leaving to be seen later?",
+    "reflectionBn": "এর আগের আয়াতে মাথা নিচু করা কিছু মানুষের ছবি। যারা রবের সাক্ষাৎ অস্বীকার করত, তারা এখন বলছে, আমরা দেখলাম, শুনলাম, আমাদের ফিরিয়ে দিন, ভালো কাজ করব। জবাব শুরু হয় একটা শর্ত দিয়ে: আমি চাইলে প্রত্যেক প্রাণকে তার হিদায়াত দিয়ে দিতাম। তাঁর ইচ্ছা সে কাজে কখনো অক্ষম ছিল না। কিন্তু একটা কথা আগেই সাব্যস্ত হয়ে গেছে। জিন আর মানুষের মধ্যে যারা জাহান্নামের পথ ধরেছে, তাদের দিয়েই তা পূর্ণ হবে। জীবিতদের মধ্যে কারা সেই দলে, আয়াত আমাকে তা জানায় না। জানায় অন্য কথা: দেখা আর শোনার পালা এখনই, যখন চোখ-কান কাজ করছে, আর ফিরে আসার জন্য কাকুতিমিনতি করতে হচ্ছে না। কোন সত্যটা আমি পরে দেখব বলে ফেলে রাখছি?",
+    "pointsEn": [
+      "What truth have I already seen and heard, yet keep putting off as if a second chance were promised to me?",
+      "When I read that Allah could have guided every soul, does it move me to ask Him for guidance, or make me careless about my own choices?",
+      "Do I read a verse about the people of the Fire as a list of other people, instead of a warning addressed to me?",
+      "Which good deed would I promise to do if I were sent back, and what keeps me from doing it today?",
+      "How often do I ask Allah for guidance as a gift, rather than assume I already hold it?"
+    ],
+    "pointsBn": [
+      "কোন সত্য আমি এর মধ্যেই দেখেছি, শুনেছি, তবু এমনভাবে পিছিয়ে রাখছি যেন আরেকটা সুযোগ আমার জন্য বাঁধা আছে?",
+      "আল্লাহ চাইলে প্রত্যেককে হিদায়াত দিতে পারতেন, এ কথা পড়ে আমি কি তাঁর কাছে হিদায়াত চাইতে উদ্বুদ্ধ হই, নাকি নিজের সিদ্ধান্তগুলো নিয়ে গাফেল হয়ে পড়ি?",
+      "জাহান্নামবাসীদের নিয়ে কোনো আয়াত পড়লে আমি কি সেটাকে অন্যদের নামের তালিকা ভাবি, নাকি আমার প্রতি সতর্কবার্তা হিসেবে নিই?",
+      "ফিরিয়ে দেওয়া হলে কোন নেক আমল করার ওয়াদা আমি করতাম? আজই সেটা করতে আমাকে কী আটকে রাখছে?",
+      "হিদায়াত যে তাঁর দান, এ কথা মনে রেখে আমি কতবার তা চাই? নাকি ধরে নিই, ওটা তো আমার কাছে আছেই?"
+    ],
+    "lessonEn": "Allah could have guided every soul; ask Him for guidance and act on what you have already seen and heard, before a plea to be sent back comes too late.",
+    "lessonBn": "আল্লাহ চাইলে প্রত্যেক প্রাণকে হিদায়াত দিতে পারতেন। তাই তাঁর কাছে হিদায়াত চান, আর যা দেখেছেন ও শুনেছেন তার উপর এখনই আমল করুন, ফিরে যাওয়ার আকুতি অর্থহীন হয়ে পড়ার আগেই।"
   }
 };
 
