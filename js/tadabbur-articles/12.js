@@ -6775,6 +6775,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:88": {
+    "sections": [
+      {
+        "h": {
+          "en": "Before the 'Aziz Once Again",
+          "bn": "আবার আযীযের দরবারে"
+        },
+        "p": [
+          {
+            "en": "The verse opens after a gap the reader is left to fill. At-Tabari says something is left unsaid because what is stated makes it plain: they set out back to Egypt until they reached it, and went in to Yusuf (AS). Al-Baghawi and Ibn Kathir supply the same missing step, and al-Qurtubi adds a count: this was the third time they had returned to Egypt. Ma'arif al-Qur'an also calls it a third journey, made because they knew Binyamin was held there and had to try to win his release first.",
+            "bn": "আয়াতটি শুরু হয় মাঝখানে একটা ফাঁক রেখে, পাঠককেই তা ভরে নিতে হয়। তাবারী বলেন, কিছু কথা উহ্য রাখা হয়েছে, কারণ যা বলা হয়েছে তা থেকেই বাকিটা বোঝা যায়: তারা মিসরের দিকে ফিরে রওনা হলো, সেখানে পৌঁছে ইউসুফ (আঃ)-এর কাছে গেল। বাগাভী আর ইবন কাসীরও এই বাদ পড়া ধাপটি জুড়ে দেন। কুরতুবী সঙ্গে একটা হিসাবও দেন: এ নিয়ে তৃতীয়বার তারা মিসরে ফিরল। মাআরিফুল কুরআনও একে তৃতীয় সফর বলে। বিনইয়ামীন সেখানে আটক, এ কথা তাদের জানা ছিল, তাই আগে তার মুক্তির চেষ্টা করতেই এ সফর।"
+          },
+          {
+            "en": "Ibn Ishaq, in at-Tabari's report, describes the men who arrived. They had seen what had come down on their father, affliction following affliction in his sons and in his sight. They addressed Yusuf as 'Aziz, he says, hoping that he would have mercy on them in the matter of their brother. Al-Qurtubi glosses al-'Aziz as the unassailable, the man no one can overpower. As-Sa'di says they spoke beseeching him. They did not know whose face they were pleading with. The reader does.",
+            "bn": "তাবারীর বর্ণনায় ইবন ইসহাক জানান, কেমন অবস্থায় তারা পৌঁছেছিল। বাবার উপর যা নেমে এসেছিল, তা তারা নিজের চোখে দেখেছে: সন্তানদের নিয়ে আর দৃষ্টিশক্তি নিয়ে একের পর এক বিপদ। তাঁর মতে তারা ইউসুফকে 'হে আযীয' বলে ডেকেছিল এই আশায় যে ভাইয়ের ব্যাপারে তিনি তাদের প্রতি দয়া করবেন। কুরতুবী আল-আযীযের অর্থ করেন: যাঁর কাছে কেউ ঘেঁষতে পারে না, যাঁকে কেউ কাবু করতে পারে না। সা'দী বলেন, তারা কাকুতি-মিনতি করে কথা বলছিল। কার মুখের দিকে তাকিয়ে মিনতি করছে, তারা জানত না। পাঠক জানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hardship Named Aloud",
+          "bn": "মুখ ফুটে বলা কষ্ট"
+        },
+        "p": [
+          {
+            "en": "Massana wa-ahlana ad-durr: harm has touched us and our families. The glosses differ only in detail. At-Tabari reads ad-durr as hardship from drought and famine; Ibn Kathir as drought, famine and little food; al-Baghawi as hardship and hunger; al-Qurtubi as hunger and need. As-Sa'di hears a confession of necessity: we and our families have been driven to it. The Muyassar says famine and drought struck them and their people. Either way, the brothers lead with their condition before mentioning money.",
+            "bn": "মাসসানা ওয়া আহলানাদ দুররু: আমাদের আর আমাদের পরিবারকে দুর্দশা ছুঁয়েছে। ব্যাখ্যাগুলোর ফারাক কেবল খুঁটিনাটিতে। তাবারীর মতে দুর্র মানে অনাবৃষ্টি আর দুর্ভিক্ষের কষ্ট। ইবন কাসীর বলেন অনাবৃষ্টি, দুর্ভিক্ষ আর খাবারের টান। বাগাভীর কাছে কষ্ট আর ক্ষুধা, কুরতুবীর কাছে ক্ষুধা আর অভাব। সা'দী কথাটায় শোনেন নিরুপায় হওয়ার স্বীকারোক্তি: আমরা আর আমাদের পরিবার একেবারে ঠেকে গেছি। মুয়াসসার বলে, তাদের আর তাদের লোকজনকে দুর্ভিক্ষ ও খরা পেয়ে বসেছিল। শব্দ যা-ই হোক, টাকার প্রসঙ্গ তোলার আগে ভাইয়েরা নিজেদের হালের কথাই আগে বলে।"
+          },
+          {
+            "en": "Al-Qurtubi draws a ruling from the sentence. It shows, he says, that complaining of hardship is allowed; indeed someone who fears harm from poverty or anything else must disclose his state to whoever he hopes can help, just as a sick man must describe his pain to the physician. That is no breach of trust in Allah, so long as the complaint is not resentment. Patience and composure are better, he adds, and refraining from asking is more virtuous. The finest complaint is asking the Master to lift the trial, and for that he cites the words of Ya'qub (AS) in 12:86.",
+            "bn": "এ বাক্য থেকে কুরতুবী একটি বিধান বের করেন। তাঁর মতে এতে প্রমাণ মেলে যে কষ্টের কথা জানানো জায়েয। শুধু জায়েয নয়, দারিদ্র্য বা অন্য কিছু থেকে কেউ ক্ষতির আশঙ্কা করলে, যার কাছে উপকারের আশা আছে তাকে নিজের অবস্থা জানানো তার উপর ওয়াজিব, ঠিক যেমন রোগীকে চিকিৎসকের কাছে নিজের ব্যথার কথা বলতে হয়। এতে তাওয়াক্কুলে কোনো দাগ লাগে না, যদি না অভিযোগটা অসন্তোষ থেকে আসে। তবে বিপদে ধৈর্য আর দৃঢ়তা উত্তম, চাওয়া থেকে বিরত থাকা আরও ভালো। সবচেয়ে সুন্দর অভিযোগ হলো মালিকের কাছে বিপদ দূর করার আবেদন। এর দৃষ্টান্ত হিসেবে তিনি ১২:৮৬ আয়াতে ইয়াকুব (আঃ)-এর কথা উদ্ধৃত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Goods That Need Pushing",
+          "bn": "ঠেলে চালাতে হয় যে পুঁজি"
+        },
+        "p": [
+          {
+            "en": "Wa-ji'na bi-bida'atin muzjatin: and we have come with goods that are muzjat. Al-Qurtubi defines bida'a as a portion of wealth set aside to buy something with, and quotes the proverb of the man who carries dates to Hajar. Muzjat comes from izja', and at-Tabari gives its root sense as driving by pushing. He cites a verse of an-Nabigha in which the wind drives broken cloud, and a line of Hatim's about a widow who drives a destitute man ahead of her in the night, he being too weak to walk on his own.",
+            "bn": "ওয়া জি'না বিবিদাআতিম মুযজাহ: আমরা এমন পুঁজি নিয়ে এসেছি যা মুযজাহ। কুরতুবীর সংজ্ঞায় বিদাআ হলো সম্পদের সেই অংশ, যা দিয়ে কিছু কেনার উদ্দেশ্য থাকে। সঙ্গে তিনি একটি প্রবাদও আনেন: হাজারে খেজুর নিয়ে যাওয়া লোকের মতো। মুযজাহ এসেছে ইযজা থেকে, আর তাবারী এর মূল অর্থ বলেন ধাক্কা দিয়ে হাঁকিয়ে নেওয়া। সাক্ষী হিসেবে তিনি নাবিগার কবিতা আনেন, যেখানে বাতাস ছেঁড়া মেঘ তাড়িয়ে নিয়ে যায়। হাতিমের একটি পঙক্তিও আনেন: এক বিধবা রাতের আঁধারে এক নিঃস্ব লোককে সামনে ঠেলে নিয়ে চলেছে, লোকটা এত দুর্বল যে নিজে হাঁটতে পারে না।"
+          },
+          {
+            "en": "From that picture at-Tabari explains the phrase: the goods are not current, and are only let through by indulgence, at a discount from whoever takes them. Al-Qurtubi sets the word beside 24:43, where Allah drives the clouds, and calls these goods that get pushed along and that not everyone will accept; he also cites Tha'lab, for whom muzjat means short, not complete. Ibn Kathir explains the root as pushing because the thing is weak. Ma'arif al-Qur'an says the word describes something that does not move by itself and has to be moved by someone else.",
+            "bn": "এই ছবি থেকেই তাবারী শব্দবন্ধটির ব্যাখ্যা দেন: এ পুঁজি বাজারে চলে না। যে নেয় সে ছাড় দিয়ে, দাম কমিয়ে নেয় বলেই কোনোমতে পার পায়। কুরতুবী শব্দটিকে ২৪:৪৩ আয়াতের পাশে রাখেন, যেখানে আল্লাহ মেঘমালাকে হাঁকিয়ে নেন। তাঁর মতে এ এমন পুঁজি যাকে ঠেলে চালাতে হয়, সবাই তা নিতে রাজি হয় না। তিনি সা'লাবের মতও আনেন: মুযজাহ মানে কম, অসম্পূর্ণ। ইবন কাসীরের মতে ইযজার মূলে আছে জিনিসটা দুর্বল বলে তাকে ঠেলে দেওয়া। মাআরিফুল কুরআন বলে, শব্দটি এমন জিনিস বোঝায় যা নিজে নড়ে না, অন্য কাউকে জোর খাটিয়ে নড়াতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coins, Sacks or Ghee",
+          "bn": "দিরহাম, বস্তা না ঘি"
+        },
+        "p": [
+          {
+            "en": "What the goods actually were, the commentators do not agree, though at-Tabari says their explanations, for all their variety, come close in meaning. The broadest gloss is simply little. At-Tabari reports it from Mujahid, al-Hasan, Qatada and Ibn Zayd, and from Ibn Ishaq, who adds that it did not reach what they used to pay unless the seller overlooked the shortfall. Ibn Kathir makes it his main explanation, a small price for the food they came to buy, and names Mujahid, al-Hasan and others for it.",
+            "bn": "পুঁজিটা আসলে কী ছিল, তা নিয়ে তাফসীরকারেরা একমত নন। তবে তাবারী বলেন, ব্যাখ্যাগুলো নানা রকম হলেও অর্থে কাছাকাছি। সবচেয়ে সাধারণ ব্যাখ্যা হলো, পরিমাণে সামান্য। তাবারী এটি বর্ণনা করেন মুজাহিদ, হাসান, কাতাদা ও ইবন যায়দ থেকে। ইবন ইসহাক থেকেও আনেন, যিনি যোগ করেন: আগে তারা যে দাম দিত, এ পুঁজি সে পর্যন্ত পৌঁছায় না, বিক্রেতা ঘাটতিটা ছেড়ে না দিলে চলবে না। ইবন কাসীর এটিকেই মূল ব্যাখ্যা ধরেন: যে খাবার কিনতে এসেছে তার জন্য সামান্য মূল্য। এর পক্ষে তিনি মুজাহিদ, হাসান ও আরও কয়েকজনের নাম নেন।"
+          },
+          {
+            "en": "A second group hears muzjat as bad money. Through 'Ikrima, Ibn 'Abbas (RA) is reported as saying: poor, debased dirhams that do not pass until something is knocked off them. Sa'id ibn Jubayr and 'Ikrima, in at-Tabari's chains, call them short, poor, or fusul, worthless coins, and a separate chain has Mujahid speak of base dirhams too. As-Suddi says dirhams that need indulgence; ad-Dahhak, unsaleable goods. Ibn Kathir places Qatada with this reading, while at-Tabari's chain from Qatada gives scant. Al-Qurtubi adds, as something said, that the coins lacked the image of Yusuf that Egypt's dirhams bore.",
+            "bn": "আরেক দল মুযজাহ বলতে বোঝেন খারাপ মুদ্রা। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা বর্ণিত: নিম্নমানের ভেজাল দিরহাম, কিছু কেটে না রাখলে যা চলে না। তাবারীর সনদগুলোতে সাঈদ ইবন জুবায়র ও ইকরিমা একে বলেন ঘাটতিওয়ালা, নিম্নমানের, কিংবা ফুসূল, মানে অচল মুদ্রা। আলাদা আরেক সনদে মুজাহিদও নিকৃষ্ট দিরহামের কথা বলেন। সুদ্দী বলেন, এমন দিরহাম যা চালাতে ছাড় লাগে। দাহহাকের মতে, এমন পণ্য যার খরিদ্দার নেই। ইবন কাসীর কাতাদাকে এ দলে রাখেন, অথচ তাবারীর সনদে কাতাদার ব্যাখ্যা হলো সামান্য। কুরতুবী 'বলা হয়' বলে আরেকটি কথা আনেন: মিসরের দিরহামে ইউসুফের ছবি থাকত, এগুলোতে তা ছিল না।"
+          },
+          {
+            "en": "Others name actual goods. Ibn 'Abbas (RA), through Ibn Abi Mulayka, says worn-out sacks, rope and odds and ends. 'Abdullah ibn al-Harith says the wares of desert Arabs, wool and ghee. Abu Salih names pine kernels and the green seed, which al-Qurtubi explains as the seed of a tree in Syria, eaten and pressed for oil used in soap; al-Baghawi gives the green seed from al-Kalbi and Muqatil. Al-Qurtubi also cites, through al-Waqidi from 'Ali (RA), dried meat and hays, and from ad-Dahhak sandals and leather. Ma'arif al-Qur'an concludes: neither the Qur'an nor Hadith specifies it.",
+            "bn": "কেউ কেউ নির্দিষ্ট পণ্যের নাম বলেন। ইবন আবী মুলায়কার সূত্রে ইবন আব্বাস (রাঃ) বলেন: জীর্ণ বস্তা, দড়ি আর টুকিটাকি জিনিস। আবদুল্লাহ ইবনুল হারিসের মতে বেদুইনদের মালামাল, পশম আর ঘি। আবূ সালিহ বলেন পাইনের দানা আর সবুজ বীজ। কুরতুবী জানান, এটি সিরিয়ার এক গাছের বীজ, খাওয়া হয়, আবার তেল বের করে সাবান বানানো হয়। বাগাভী কালবী ও মুকাতিল থেকেও সবুজ বীজের কথা আনেন। কুরতুবী আরও আনেন ওয়াকিদীর সূত্রে আলী (রাঃ) থেকে শুকনো মাংস আর হায়স, আর দাহহাক থেকে জুতা ও চামড়া। মাআরিফুল কুরআনের উপসংহার: কুরআন বা হাদীস এটি নির্দিষ্ট করে বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fill the Measure Anyway",
+          "bn": "তবু মাপ পুরো চাই"
+        },
+        "p": [
+          {
+            "en": "Fa-awfi lana l-kayl: so give us full measure. At-Tabari reads it as: give us for these goods what you used to give us before for a good price and sound coin that is never turned back. As-Suddi says: as you gave us for good dirhams; Ibn Ishaq: give us what you gave before, for our goods are muzjat. Al-Qurtubi calls this the view of most commentators, and records a narrower reading from Ibn Jurayj: they meant the measure he had once measured out for their brother. They admit the price falls short and still ask for the full load.",
+            "bn": "ফাআওফি লানাল কাইল: সুতরাং আমাদের পুরো মাপে দিন। তাবারীর ব্যাখ্যায় এর অর্থ: আগে ভালো দাম আর খাঁটি মুদ্রার বিনিময়ে, যা কখনো ফেরত যায় না, আপনি আমাদের যা দিতেন, এ পুঁজির বিনিময়েও তা-ই দিন। সুদ্দী বলেন: ভালো দিরহামের বিনিময়ে যেমন দিতেন। ইবন ইসহাকের ভাষায়: আগে যা দিতেন তা-ই দিন, কারণ আমাদের পুঁজি মুযজাহ। কুরতুবী একে অধিকাংশ তাফসীরকারের মত বলেন, আর ইবন জুরায়জের একটি সংকীর্ণ ব্যাখ্যাও আনেন: তারা চাইছিল সেই মাপ, যা তিনি একসময় তাদের ভাইয়ের জন্য মেপে দিয়েছিলেন। দাম যে কম পড়ছে তা মেনে নিয়েও তারা পুরো বোঝাই চায়।"
+          },
+          {
+            "en": "Ibn Kathir reports that Ibn Mas'ud (RA) read the phrase as fa-awqir rikabana wa-tasaddaq 'alayna, which his English abridgement renders as give the full load on our animals and be charitable with us. At-Tabari has reports from Ibrahim, who argued from it: I take muzjat to mean only the little, he says, because the codex of 'Abdullah has wa-awqir rikabana. This is a reading ascribed to a Companion's codex, used in the tafsir to explain a word. It is not the text that is recited, and the recited words remain fa-awfi lana l-kayl.",
+            "bn": "ইবন কাসীর জানান, ইবন মাসউদ (রাঃ) অংশটি পড়তেন ফাআওকির রিকাবানা ওয়া তাসাদ্দাক আলাইনা, অর্থাৎ আমাদের বাহনগুলো পুরো বোঝাই করে দিন আর আমাদের প্রতি দান করুন। তাবারী ইবরাহীম থেকে কয়েকটি বর্ণনা আনেন, যিনি এ পাঠ দিয়ে যুক্তি দিতেন। তাঁর কথা: মুযজাহ বলতে আমি সামান্য ছাড়া আর কিছু বুঝি না, কারণ আবদুল্লাহর মুসহাফে আছে ওয়া আওকির রিকাবানা। এটি একজন সাহাবীর মুসহাফের নামে বর্ণিত পাঠ, তাফসীরে আসে একটি শব্দের অর্থ বোঝাতে। যে পাঠ তিলাওয়াত করা হয় এটি তা নয়। তিলাওয়াতের শব্দ এখনো ফাআওফি লানাল কাইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Kindness They Asked",
+          "bn": "কোন দয়া তারা চেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-tasaddaq 'alayna: and be charitable to us. At-Tabari's chosen sense is: favour us with the difference between the price of good coin and poor, and do not cut our grain because our goods are bad. He reports it from as-Suddi and Sa'id ibn Jubayr; al-Baghawi calls it the view of most commentators, and al-Qurtubi gives it from Sa'id, as-Suddi and al-Hasan. The Muyassar follows it: accept these poor, scant dirhams and let them pass. As-Sa'di reads it differently: be charitable by giving more than is due, which al-Qurtubi also reports from Sufyan ibn 'Uyayna.",
+            "bn": "ওয়া তাসাদ্দাক আলাইনা: আর আমাদের প্রতি দান করুন। তাবারীর বেছে নেওয়া অর্থ: ভালো আর খারাপ মুদ্রার দামের যে ফারাক, সেটুকু আমাদের দয়া করে ছেড়ে দিন, আমাদের পুঁজি খারাপ বলে শস্যে কম দেবেন না। এ মত তিনি সুদ্দী ও সাঈদ ইবন জুবায়র থেকে বর্ণনা করেন। বাগাভী একে অধিকাংশ তাফসীরকারের মত বলেন, কুরতুবী আনেন সাঈদ, সুদ্দী ও হাসান থেকে। মুয়াসসারও এ পথেই চলে: এই নিম্নমানের, সামান্য দিরহামগুলো নিয়ে নিন, ছাড় দিন। সা'দী পড়েন অন্যভাবে: প্রাপ্যের চেয়ে বেশি দিয়ে দান করুন। কুরতুবী এ অর্থটি সুফইয়ান ইবন উয়ায়নাহ থেকেও বর্ণনা করেন।"
+          },
+          {
+            "en": "Ibn Jurayj takes it elsewhere: be charitable to us by returning our brother, and al-Baghawi names ad-Dahhak with him. At-Tabari grants that this has a face, but says it is not the chosen sense. Sadaqa, in the usage of the Arabs, is a man giving someone in need part of what he owns, seeking Allah's reward, even if every kindness counts as sadaqa; and Allah's words are better turned to the commonest sense in the language they came down in. Al-Qurtubi records a further gloss from Ibn Shajara, overlook it for us, and backs it with a line of poetry.",
+            "bn": "ইবন জুরায়জ কথাটিকে অন্য দিকে নেন: আমাদের ভাইকে ফিরিয়ে দিয়ে আমাদের প্রতি দয়া করুন। বাগাভী তাঁর সঙ্গে দাহহাকের নামও যোগ করেন। তাবারী মানেন যে এ ব্যাখ্যারও একটা দিক আছে, তবে এটি বেছে নেওয়ার মতো অর্থ নয়। তাঁর যুক্তি: আরবদের প্রচলিত ভাষায় সদকা মানে আল্লাহর কাছে সওয়াবের আশায় কোনো অভাবী মানুষকে নিজের সম্পদের কিছু অংশ দেওয়া, যদিও প্রতিটি ভালো কাজই সদকা গণ্য হয়। আর যাদের ভাষায় কুরআন নাযিল হয়েছে, তাদের কাছে শব্দের সবচেয়ে প্রচলিত অর্থের দিকেই আল্লাহর কালামকে নেওয়া উচিত। কুরতুবী ইবন শাজারা থেকে আরেকটি ব্যাখ্যা আনেন, আমাদের ব্যাপারে ছাড় দিন, আর এর পক্ষে একটি কবিতার পঙক্তি উদ্ধৃত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Charity and the Earlier Prophets",
+          "bn": "আগের নবীগণ ও সদকা"
+        },
+        "p": [
+          {
+            "en": "Commentators divided over a question here: was sadaqa lawful for the prophets before Muhammad ﷺ? At-Tabari reports Sa'id ibn Jubayr: no prophet ever asked for sadaqa; what they said meant only, do not cut our price. Al-Qurtubi ties the price-difference reading of Sa'id, as-Suddi and al-Hasan to the same reason, that sadaqa is forbidden to prophets. On the other side, at-Tabari relates, as a report, that Sufyan ibn 'Uyayna was asked whether sadaqa had been forbidden to any prophet before the Prophet ﷺ, and answered: have you not heard His words, and be charitable to us?",
+            "bn": "এ অংশ থেকে একটি প্রশ্ন উঠেছে, যাতে তাফসীরকারেরা দুই ভাগ হয়েছেন: মুহাম্মাদ ﷺ-এর আগের নবীদের জন্য কি সদকা হালাল ছিল? তাবারী সাঈদ ইবন জুবায়রের কথা আনেন: কোনো নবী কখনো সদকা চাননি, তাদের কথার অর্থ শুধু এটুকু যে আমাদের দাম কমাবেন না। কুরতুবীও সাঈদ, সুদ্দী ও হাসানের দামের ফারাকের ব্যাখ্যাকে এই কারণের সঙ্গে জুড়ে দেন যে নবীদের জন্য সদকা হারাম। অন্য দিকে তাবারী 'বর্ণিত আছে' বলে আনেন, সুফইয়ান ইবন উয়ায়নাহকে জিজ্ঞেস করা হয়েছিল, নবী ﷺ-এর আগে কোনো নবীর জন্য কি সদকা হারাম ছিল? তিনি উত্তর দেন: তুমি কি তাঁর এ বাণী শোনোনি, আর আমাদের প্রতি দান করুন?"
+          },
+          {
+            "en": "Al-Qasim, who transmits it, explains Ibn 'Uyayna's point in at-Tabari's report: they would only have said this if sadaqa was lawful for them, since it was forbidden only to Muhammad ﷺ. Al-Qurtubi reports from Mujahid that sadaqa was forbidden only to our Prophet, and al-Baghawi and Ibn Kathir carry Ibn 'Uyayna's answer as well. The two positions stand side by side, and neither the verse nor this article settles between them. Whether the brothers were themselves prophets is a separate question, treated elsewhere, and not decided here.",
+            "bn": "তাবারীর বর্ণনায় বর্ণনাকারী কাসিম ইবন উয়ায়নাহর যুক্তিটা খুলে বলেন: সদকা তাদের জন্য হালাল না হলে তারা এমন কথা বলত না, কারণ সদকা হারাম করা হয়েছে কেবল মুহাম্মাদ ﷺ-এর জন্য। কুরতুবী মুজাহিদ থেকে বর্ণনা করেন, সদকা হারাম ছিল কেবল আমাদের নবীর জন্য। বাগাভী ও ইবন কাসীরও ইবন উয়ায়নাহর জবাবটি এনেছেন। দুটি মত পাশাপাশি দাঁড়িয়ে আছে। আয়াত নিজে এর মীমাংসা করে না, এ লেখাও করবে না। ভাইয়েরা নিজেরা নবী ছিলেন কি না, সেটা আলাদা প্রশ্ন। তার আলোচনা অন্য জায়গায়, এখানে তার ফয়সালা করা হচ্ছে না।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a confirmed hadith to it. A general narration, not connected to the verse, shows the rule for the Prophet's own household. In Sahih al-Bukhari (1491): \"Narrated Abu Huraira: Al-Hasan bin `Ali took a date from the dates given in charity and put it in his mouth. The Prophet (ﷺ) said, 'Expel it from your mouth. Don't you know that we do not eat a thing which is given in charity?'\" Whether earlier prophets were under the same rule is exactly where the commentators remain divided.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো নিশ্চিত হাদীস জুড়ে দেয়নি। আয়াতের সঙ্গে সম্পর্কহীন একটি সাধারণ বর্ণনা নবী ﷺ-এর নিজ পরিবারের বিধানটি দেখায়। সহীহ বুখারীতে (১৪৯১) আবূ হুরায়রা (রাঃ) বর্ণনা করেন, হাসান ইবন আলী (রাঃ) সদকার খেজুর থেকে একটি খেজুর নিয়ে মুখে দিলেন। নবী ﷺ বললেন: \"কিখ কিখ\", যেন তিনি সেটা ফেলে দেন। তারপর বললেন: \"তুমি কি জানো না, আমরা সদকা খাই না?\" (আমাদের অনুবাদ)। আগের নবীরাও একই বিধানের অধীন ছিলেন কি না, ঠিক সেখানেই তাফসীরকারেরা দ্বিধাবিভক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yajzi, Not Yajzik",
+          "bn": "ইয়াজযী, ইয়াজযীকা নয়"
+        },
+        "p": [
+          {
+            "en": "Inna llaha yajzi l-mutasaddiqin: Allah rewards those who give. At-Tabari and the Muyassar gloss it as rewarding those who favour the needy with their wealth; as-Sa'di says in this world and the next, al-Qurtubi in the hereafter. They did not say Allah will reward you. Ad-Dahhak, in al-Baghawi, explains: they did not know he was a believer. Al-Qurtubi, citing an-Naqqash, calls it indirect speech, chosen so he might think they meant him. He follows it with a narration on such speech, given no collection; we could not confirm it and leave it aside.",
+            "bn": "ইন্নাল্লাহা ইয়াজযিল মুতাসাদ্দিকীন: যারা দান করে আল্লাহ তাদের প্রতিদান দেন। তাবারী ও মুয়াসসারের ব্যাখ্যায়, যারা নিজের সম্পদ দিয়ে অভাবীদের প্রতি অনুগ্রহ করে, আল্লাহ তাদের সওয়াব দেন। সা'দী বলেন দুনিয়া ও আখিরাত দুই জায়গাতেই, কুরতুবী বলেন আখিরাতে। লক্ষ করুন, তারা বলেনি 'আল্লাহ আপনাকে প্রতিদান দেবেন'। বাগাভীর বর্ণনায় দাহহাক এর কারণ বলেন: তিনি যে মুমিন, তারা তা জানত না। কুরতুবী নাক্কাশের বরাতে একে বলেন ইশারায় বলা কথা, এমনভাবে বলা যাতে তিনি ভাবেন কথাটা তাঁকেই বলা। এরপর তিনি এমন কথা নিয়ে একটি বর্ণনা আনেন, কোনো হাদীসগ্রন্থের নাম ছাড়া। আমরা তা নিশ্চিত করতে পারিনি, তাই এখানে রেখে দিচ্ছি।"
+          },
+          {
+            "en": "The same word shaped a manner of prayer. At-Tabari reports that Mujahid was asked whether it is disliked to say in supplication, O Allah, give me sadaqa, and said yes: sadaqa belongs to someone seeking reward. Al-Qurtubi gives the reason, that Allah grants reward and every blessing out of His bounty, and with al-Baghawi reports that al-Hasan heard a man pray so and told him that Allah does not give sadaqa, and to say instead: O Allah, give to me, or be bounteous to me.",
+            "bn": "এই শব্দ থেকে দোয়ার একটা আদবও এসেছে। তাবারী বর্ণনা করেন, মুজাহিদকে জিজ্ঞেস করা হয়েছিল, দোয়ায় 'হে আল্লাহ, আমাকে সদকা দিন' বলা কি মাকরূহ? তিনি বললেন, হ্যাঁ, সদকা তো সে দেয় যে সওয়াব চায়। কুরতুবী কারণটা ব্যাখ্যা করেন: আল্লাহ সওয়াব আর সব নিয়ামত দেন নিজের অনুগ্রহে। কুরতুবী ও বাগাভী দুজনেই বর্ণনা করেন, হাসান এক লোককে এভাবে দোয়া করতে শুনে বলেছিলেন, আল্লাহ সদকা দেন না। বরং বলো: হে আল্লাহ, আমাকে দিন, কিংবা আমার প্রতি অনুগ্রহ করুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Little in Hand, Asking Much",
+          "bn": "হাতে সামান্য, চাওয়া অনেক"
+        },
+        "p": [
+          {
+            "en": "The verse describes what these brothers said at a moment of need, inside a story the Qur'an carries to its end; in 12:89 the 'Aziz asks what they once did to Yusuf and his brother. It licenses nothing against any living person or community. What it leaves is a way of asking: name the hardship without dressing it up, admit that what you carry is thin, ask for the full measure anyway, and name Allah as the One who repays. Every believer comes to Him with goods no better than theirs.",
+            "bn": "আয়াতটি বর্ণনা করে প্রয়োজনের এক মুহূর্তে এই ভাইয়েরা কী বলেছিল, এমন এক কাহিনির ভেতরে যা কুরআন শেষ পর্যন্ত বলে যায়। ১২:৮৯ আয়াতে আযীয তাদের জিজ্ঞেস করেন, ইউসুফ আর তার ভাইয়ের সঙ্গে তারা একসময় কী করেছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এ আয়াত রেখে যায় চাওয়ার একটি ধরন: কষ্টের কথা সাজিয়ে না বলে সোজাসুজি বলুন, হাতের পুঁজি যে সামান্য তা স্বীকার করুন, তবু পুরো মাপ চান, আর প্রতিদানদাতা হিসেবে আল্লাহর নাম নিন। প্রত্যেক মুমিনই তাঁর কাছে আসে এর চেয়ে ভালো কোনো পুঁজি ছাড়াই।"
+          }
+        ]
+      }
+    ]
+  },
   "12:90": {
     "sections": [
       {

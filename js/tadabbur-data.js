@@ -45957,6 +45957,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your grief be real and your tongue restrained: tears and a heavy heart do not cancel patience, so long as you say nothing that displeases your Lord.",
     "lessonBn": "শোক সত্যিকারের হোক, কিন্তু জিভ থাকুক সংযত। চোখের পানি আর ভারী হৃদয় সবরকে নষ্ট করে না, যদি রবকে অসন্তুষ্ট করে এমন কিছু মুখে না আনেন।"
+  },
+  "12:88": {
+    "reflectionEn": "They stand before the ruler of Egypt once more, and they do not dress it up. Hardship has reached us and our families, they say, and what we bring is thin, the kind of payment that has to be pushed across the counter. Then they ask for the full measure anyway, and for kindness beyond what they can pay. They name their need, name the weakness of their offer, and leave the rest to the generosity of the man in front of them, reminding him that Allah rewards those who give. I come to Allah like this every day, with little in my hands. Do I come as honestly? And when someone comes to me with little, how do I measure for them?",
+    "reflectionBn": "আবার তারা মিসরের শাসকের সামনে দাঁড়িয়েছে, আর এবার কিছুই সাজিয়ে বলছে না। তারা বলে, আমাদের আর আমাদের পরিবারকে কষ্ট পেয়ে বসেছে। যা এনেছি তা সামান্য, এমন মূল্য যা ঠেলেঠুলে চালাতে হয়। তারপরও তারা পুরো মাপ চায়, আর যতটুকু দাম দিতে পারছে তার চেয়ে বেশি দয়া চায়। নিজের অভাবের কথা বলে, নিজের পুঁজির দুর্বলতাও স্বীকার করে, বাকিটা ছেড়ে দেয় সামনের মানুষটির উদারতার উপর। আর মনে করিয়ে দেয়, যারা দান করে আল্লাহ তাদের প্রতিদান দেন। আমিও তো প্রতিদিন আল্লাহর সামনে এভাবেই দাঁড়াই, হাতে সামান্য কিছু নিয়ে। আমি কি ততটা সৎভাবে দাঁড়াই? আর কেউ যখন অল্প নিয়ে আমার কাছে আসে, আমি তাকে কোন মাপে মেপে দিই?",
+    "pointsEn": [
+      "When I ask for help, do I describe my need plainly, or do I inflate it, or hide it out of pride?",
+      "What am I bringing to Allah that is thin and worn, and do I still dare to ask Him for the full measure?",
+      "When someone offers me less than the fair price because it is all they have, do I weigh their need as well as the deal?",
+      "Do I take my hardship to those who can actually help, or only to those who will listen and change nothing?",
+      "When I remind someone that Allah rewards the generous, am I flattering them, or reminding us both who truly repays?"
+    ],
+    "pointsBn": [
+      "সাহায্য চাওয়ার সময় আমি কি নিজের প্রয়োজনের কথা সোজাসুজি বলি, নাকি বাড়িয়ে বলি, কিংবা অহংকারে চেপে যাই?",
+      "আল্লাহর কাছে আমি কোন জীর্ণ, সামান্য জিনিস নিয়ে যাচ্ছি? তবু কি তাঁর কাছে পুরো মাপ চাইতে সাহস করি?",
+      "কেউ যখন ন্যায্য দামের চেয়ে কম দেয়, কারণ তার কাছে এটুকুই আছে, আমি কি শুধু লেনদেনটা মাপি, নাকি তার প্রয়োজনটাও?",
+      "নিজের কষ্টের কথা আমি কি তাদের কাছে নিয়ে যাই যারা সত্যিই কিছু করতে পারে, নাকি শুধু তাদের কাছে যারা শুনবে কিন্তু কিছুই বদলাবে না?",
+      "কাউকে যখন মনে করিয়ে দিই যে আল্লাহ দানশীলদের প্রতিদান দেন, তখন কি আমি তাকে তোষামোদ করছি, নাকি দুজনকেই মনে করাচ্ছি আসল প্রতিদানদাতা কে?"
+    ],
+    "lessonEn": "Bring your need honestly, admit how little you have to offer, and ask freely of the One who rewards the generous; then measure generously for others who come with little.",
+    "lessonBn": "নিজের প্রয়োজনের কথা সততার সঙ্গে বলুন, আপনার পুঁজি যে সামান্য তা স্বীকার করুন, আর যিনি দানশীলদের প্রতিদান দেন তাঁর কাছে নিঃসংকোচে চান। তারপর অল্প নিয়ে যে আপনার কাছে আসে, তাকে উদার হাতে মেপে দিন।"
   }
 };
 
