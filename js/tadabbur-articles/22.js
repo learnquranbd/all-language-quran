@@ -1511,6 +1511,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words After the Water",
+          "bn": "পানির পরে চারটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa lahum maqami'u min hadid: and for them are maqami' of iron. The verse is four words long and does not stand alone. It is the third link in a chain that begins at 22:19, where those who disbelieved are given garments cut from fire, with scalding water poured over their heads. Verse 22:20 carries that water inward, melting their insides and their skins. This verse adds the blow, and 22:22 says what the blow is for.",
+            "bn": "ওয়া লাহুম মাকামি'উ মিন হাদীদ: আর তাদের জন্য আছে লোহার মাকামি'। আয়াতটি মাত্র চারটি শব্দের, তবে একা দাঁড়িয়ে নেই। এর শুরু ২২:১৯ আয়াতে, যেখানে কাফিরদের জন্য কাটা হয়েছে আগুনের পোশাক, আর মাথার উপর ঢালা হচ্ছে ফুটন্ত পানি। ২২:২০ আয়াত সেই পানিকে ভেতরে নিয়ে যায়, পেটের ভেতরের সবকিছু আর চামড়া গলিয়ে দেয়। এই শিকলের তৃতীয় কড়া আমাদের আয়াত। এখানে যোগ হলো আঘাত, আর সেই আঘাত কীসের জন্য, তা বলে ২২:২২।"
+          },
+          {
+            "en": "Al-Muyassar reads 22:19 to 22:22 as one scene and sets it out in order. Garments of fire made for the disbelievers roast their bodies. Water at the furthest limit of heat is poured on their heads, goes down into their insides and melts what is there, until it reaches their skins. The angels strike them on their heads with hammers of iron. And whenever they try to leave the Fire, from the weight of their anguish, they are returned to it.",
+            "bn": "মুয়াসসার ২২:১৯ থেকে ২২:২২ পর্যন্ত আয়াতগুলোকে একটি দৃশ্য হিসেবে পড়ে, আর ধাপে ধাপে সাজিয়ে দেয়। কাফিরদের জন্য বানানো আগুনের পোশাক তাদের শরীর ঝলসে দেয়। চরম উত্তপ্ত পানি তাদের মাথায় ঢালা হয়, নেমে যায় পেটের ভেতরে, সেখানে যা আছে গলিয়ে দেয়, শেষে পৌঁছায় চামড়া পর্যন্ত। ফেরেশতারা লোহার হাতুড়ি দিয়ে তাদের মাথায় আঘাত করে। আর কষ্টের ভারে যখনই তারা আগুন থেকে বেরোতে চায়, তাদের সেখানেই ফিরিয়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Root Without a Twin",
+          "bn": "জোড়াহীন এক ধাতু"
+        },
+        "p": [
+          {
+            "en": "Maqami' is a plural. Al-Qurtubi gives its singular as miqma'a, and also miqma', and explains the verb: qama'tuhu, I struck him with it. In the Qur'anic morphology data this app uses, the root q-m-' occurs in the whole Qur'an only here, in this single word. There is no second verse to set beside it, which is one reason the commentators turn to the Arabic language itself, and one reason their descriptions of the object do not agree.",
+            "bn": "মাকামি' বহুবচন। কুরতুবী এর একবচন বলেন মিকমা'আ, আবার মিকমা'ও বলা হয়। ক্রিয়াটিও তিনি বুঝিয়ে দেন: কামা'তুহু, অর্থাৎ আমি তাকে ওটা দিয়ে আঘাত করলাম। এই অ্যাপ যে শব্দতাত্ত্বিক তথ্য ব্যবহার করে, সে অনুযায়ী ক-ম-আ ধাতু গোটা কুরআনে শুধু এখানে, এই একটি শব্দে এসেছে। পাশে রেখে মিলিয়ে দেখার মতো দ্বিতীয় কোনো আয়াত নেই। তাফসীরকারেরা তাই আরবি ভাষার দিকেই ফিরে যান, আর জিনিসটির বর্ণনায় তাঁদের মধ্যে মিল হয় না।"
+          },
+          {
+            "en": "Al-Qurtubi then gives the wider sense of the root. Qama'tuhu and aqma'tuhu mean the same: I overpowered him and humbled him, so he was subdued, fa-nqama'a. He adds a line from the philologist Ibn as-Sikkit: aqma'tu r-rajula 'anni, said when a man comes at you and you turn him back from yourself. The root therefore holds three things in one: a blow, a defeat, and a driving back. All three will meet again in the next verse.",
+            "bn": "এরপর কুরতুবী ধাতুটির বড় অর্থটা দেন। কামা'তুহু আর আকমা'তুহু একই কথা: আমি তাকে পরাস্ত করলাম, অপদস্থ করলাম, ফলে সে দমে গেল, ফানকামা'আ। ভাষাবিদ ইবনুস সিক্কীতের একটি কথাও তিনি যোগ করেন: আকমা'তুর রাজুলা আন্নী, অর্থাৎ কেউ আপনার দিকে এগিয়ে এলে আপনি তাকে নিজের কাছ থেকে ফিরিয়ে দিলেন। এক ধাতুতে তাই তিনটি জিনিস একসঙ্গে বাঁধা: আঘাত, পরাজয় আর ফিরিয়ে দেওয়া। পরের আয়াতে এই তিনটিই আবার একত্র হবে।"
+          },
+          {
+            "en": "Al-Qurtubi closes his entry with the reason for the name. After reporting a view that the maqami' are whips of fire, he says they were called so because they qama' the one who is struck, that is, they humble him. The name of the instrument already announces what it does. Al-Baghawi reaches the root by another road, quoting al-Layth: qama'tu ra'sahu, I struck his head, said when the blow is a violent one.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন নামের কারণ বলে। মাকামি' আগুনের চাবুক, এমন একটি মত উল্লেখ করার পর তিনি বলেন, এগুলোকে এ নাম দেওয়া হয়েছে কারণ এগুলো আঘাতপ্রাপ্তকে দমিয়ে দেয়, মানে অপদস্থ করে। হাতিয়ারের নামই বলে দিচ্ছে সে কী করে। বাগাভী অন্য পথে একই ধাতুতে পৌঁছান। তিনি লাইসের কথা আনেন: কামা'তু রা'সাহু, আমি তার মাথায় আঘাত করলাম। কথাটা বলা হয় যখন আঘাতটা হয় প্রচণ্ড।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Goad, Hammer or Whip",
+          "bn": "অঙ্কুশ, হাতুড়ি না চাবুক"
+        },
+        "p": [
+          {
+            "en": "What, then, is a miqma'a? The commentators offer several pictures and do not settle on one. Al-Qurtubi's first is that a miqma' is like the mihjan, the hooked staff with which an elephant is struck on the head. Then, under the word qila, it has been said, he gives a second: the maqami' are hammers, matariq, which are also called marazib. Then, again under qila, a third: they are whips of fire. He does not weigh these views against one another.",
+            "bn": "তাহলে মিকমা'আ আসলে কী? তাফসীরকারেরা কয়েকটি ছবি দেন, কোনো একটিতে স্থির হন না। কুরতুবীর প্রথম কথা: মিকমা' হলো মিহজানের মতো, মাথা-বাঁকা সেই লাঠি যা দিয়ে হাতির মাথায় আঘাত করা হয়। তারপর 'কীলা', অর্থাৎ 'বলা হয়েছে' বলে তিনি দ্বিতীয় মত আনেন: মাকামি' হলো হাতুড়ি, মাতারিক, যাকে মারাযিবও বলে। আবার 'কীলা' বলে তৃতীয় মত: এগুলো আগুনের চাবুক। এই মতগুলোর কোনটি বেশি ভারী, তা তিনি মেপে দেখান না।"
+          },
+          {
+            "en": "Al-Baghawi opens with whips, but of iron: siyat min hadid. He then cites al-Layth, for whom the miqma'a resembles the jurz of iron, a heavy club. Al-Muyassar names hammers, matariq of iron, as we saw. In the English of al-Jalalayn on quranx, they are rods for their heads to be beaten with. The commentary attributed to Ibn 'Abbas (RA), Tanwir al-Miqbas, calls them hot rods of iron with which they are struck on their heads.",
+            "bn": "বাগাভী শুরু করেন চাবুক দিয়ে, তবে লোহার: সিয়াত মিন হাদীদ। এরপর তিনি লাইসের কথা আনেন, যাঁর মতে মিকমা'আ দেখতে লোহার জুরযের মতো, অর্থাৎ ভারী মুগুর। মুয়াসসার বলে হাতুড়ি, লোহার মাতারিক, যা আগেই দেখেছি। কুরআনএক্স সাইটে জালালাইনের ইংরেজি অনুবাদে এগুলো এমন দণ্ড, যা দিয়ে তাদের মাথায় পেটানো হবে। ইবন আব্বাস (রাঃ)-এর নামে প্রচলিত তাফসীর তানবীরুল মিকবাস বলে, এগুলো লোহার উত্তপ্ত দণ্ড, যা দিয়ে তাদের মাথায় আঘাত করা হবে।"
+          },
+          {
+            "en": "So there are three families of meaning: a hooked goad, a hammer or heavy club, and a whip, of iron for al-Baghawi and of fire in one of al-Qurtubi's reports. The English used in this app says maces; the Bengali says mugur, a club. The verse itself fixes two things only: the maqami' are for them, and they are of iron. Beyond that the commentators differ, and the difference stays where they left it.",
+            "bn": "অর্থের তাই তিনটি পরিবার: মাথা-বাঁকা অঙ্কুশ, হাতুড়ি বা ভারী মুগুর, আর চাবুক। বাগাভীর মতে সে চাবুক লোহার, কুরতুবীর উল্লেখ করা একটি মতে আগুনের। এই অ্যাপের ইংরেজি অনুবাদে আছে maces, বাংলায় মুগুর। আয়াত নিজে শুধু দুটি কথা স্থির করে দেয়: মাকামি' তাদের জন্য, আর তা লোহার তৈরি। এর বাইরে তাফসীরকারদের মধ্যে মতভেদ আছে, আর সেই মতভেদ যেখানে তাঁরা রেখে গেছেন, সেখানেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held by the Keepers",
+          "bn": "রক্ষী ফেরেশতাদের হাতে"
+        },
+        "p": [
+          {
+            "en": "The verse does not say who holds the maqami'. The commentators who name the holder agree on it: the angels set over the Fire. At-Tabari's whole comment on the verse is a single sentence. The keepers, al-khazana, strike their heads with them when they want to leave the Fire, until they send them back into it. Al-Muyassar likewise has the angels strike them on their heads, and al-Jalalayn's rendering, as we saw, also names the heads.",
+            "bn": "মাকামি' কার হাতে থাকবে, আয়াত তা বলে না। যে তাফসীরকারেরা তা জানান, তাঁরা এ বিষয়ে একমত: জাহান্নামের দায়িত্বে থাকা ফেরেশতারা। এ আয়াতে তাবারীর গোটা আলোচনা একটিমাত্র বাক্য। রক্ষীরা, আল-খাযানা, জাহান্নাম থেকে বেরোতে চাইলে এগুলো দিয়ে তাদের মাথায় আঘাত করে, যতক্ষণ না তাদের ভেতরে ফিরিয়ে দেয়। মুয়াসসারেও ফেরেশতারা তাদের মাথায় আঘাত করে। জালালাইনের অনুবাদেও, যেমন দেখেছি, মাথার কথাই আছে।"
+          },
+          {
+            "en": "As-Sa'di describes the hands. The maqami' are in the hand of the angels, al-ghilaz ash-shidad, the harsh and the stern, who strike them with them and subdue them. His two adjectives are the words of 66:6, where the believers are told to guard themselves and their families against a Fire over which stand angels, harsh and severe, who do not disobey Allah in what He commands them and do what they are commanded.",
+            "bn": "সা'দী হাতগুলোর বর্ণনা দেন। মাকামি' থাকবে কঠোর ও রূঢ় ফেরেশতাদের হাতে, আল-গিলায আশ-শিদাদ। তারা এগুলো দিয়ে আঘাত করবে, তাদের দমিয়ে রাখবে। এ দুটি বিশেষণ হুবহু ৬৬:৬ আয়াতের শব্দ। সেখানে মু'মিনদের বলা হয়েছে নিজেদের ও পরিবারকে এমন আগুন থেকে বাঁচাতে, যার উপর মোতায়েন আছে কঠোর, রূঢ় ফেরেশতারা। আল্লাহ যা আদেশ করেন তারা তা অমান্য করে না, আর যা করতে বলা হয় তা-ই করে।"
+          },
+          {
+            "en": "That last clause shapes how the scene is read. The blows are not cruelty let loose; they are carried out by servants who do only what they are commanded. On 22:22 al-Baghawi calls the strikers az-zabaniya, and al-Qurtubi says the keepers return the people of the Fire with the maqami'. In every account fetched here the hand is an angel's, and the command behind it is Allah's.",
+            "bn": "শেষ কথাটি দৃশ্যটি পড়ার ধরন ঠিক করে দেয়। এই আঘাত লাগামছাড়া নিষ্ঠুরতা নয়। যারা আঘাত করছে, তারা কেবল সেটুকুই করে যা তাদের আদেশ করা হয়। ২২:২২ আয়াতে বাগাভী আঘাতকারীদের বলেন যাবানিয়া, আর কুরতুবী বলেন রক্ষীরা মাকামি' দিয়ে জাহান্নামবাসীদের ফিরিয়ে দেয়। এখানে আনা প্রতিটি বর্ণনায় হাতটি ফেরেশতার, আর তার পেছনের আদেশ আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Driven Back From the Rim",
+          "bn": "কিনারা থেকে আবার ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Verse 22:22 says what the blows are for: every time they want to get out of it, from anguish, they are returned to it. At-Tabari, on that verse, adds a picture he introduces with wa-qad dhukira, it has been mentioned. They try to leave when Hell surges and throws those in it up to its highest gates. They want to get out, and the keepers return them with the maqami', saying to them as they strike: taste the punishment of burning.",
+            "bn": "আঘাতগুলো কীসের জন্য, তা বলে ২২:২২: যন্ত্রণায় যখনই তারা সেখান থেকে বেরোতে চায়, তাদের সেখানেই ফিরিয়ে দেওয়া হয়। ওই আয়াতে তাবারী একটি ছবি যোগ করেন, শুরু করেন 'ওয়া কাদ যুকিরা' বলে, অর্থাৎ 'উল্লেখ করা হয়েছে'। জাহান্নাম যখন উথলে ওঠে আর ভেতরের লোকদের ছুড়ে দেয় তার সবচেয়ে উঁচু দরজাগুলোর কাছে, তখন তারা বেরোতে চায়। রক্ষীরা মাকামি' দিয়ে তাদের ফিরিয়ে দেয়, আর আঘাত করতে করতে বলে: দহনের শাস্তি আস্বাদন কর।"
+          },
+          {
+            "en": "Al-Qurtubi, on 22:22, gives the same picture in the name of Abu Zabyan and adds a second view: when their anguish grows severe they flee, and whoever of them reaches its edge, the angels return to it with the maqami'. Al-Baghawi gives the scene too, under the words fi t-tafsir, in the commentary, adding that the struck fall back down for seventy autumns. None of the three raises this picture to the Prophet ﷺ.",
+            "bn": "২২:২২ আয়াতে কুরতুবী একই ছবি আনেন আবু যাবইয়ানের নামে, সঙ্গে দেন আরেকটি মত: কষ্ট তীব্র হলে তারা পালাতে চায়, আর তাদের কেউ কিনারা পর্যন্ত পৌঁছে গেলে ফেরেশতারা মাকামি' দিয়ে তাকে আবার ভেতরে ফিরিয়ে দেয়। বাগাভীও দৃশ্যটি আনেন 'ফিত তাফসীর', অর্থাৎ 'তাফসীরে আছে' বলে। তিনি যোগ করেন, আঘাত খেয়ে তারা সত্তর খারীফ, অর্থাৎ সত্তর বছর ধরে নিচে পড়তে থাকে। এই তিনজনের কেউই ছবিটিকে নবী ﷺ-এর বাণী হিসেবে উল্লেখ করেননি।"
+          },
+          {
+            "en": "Ibn Kathir, on 22:22, quotes al-Fudayl ibn 'Iyad, who swears that they have no hope of getting out: the feet are shackled and the hands are bound, but the flames lift them and the maqami' send them back. Read this way, the rising is the Fire's own surge rather than an escape, and the maqami' answer it. Either way the two verses make one movement, up, struck, and down again, and no step in it ends in a way out.",
+            "bn": "২২:২২ আয়াতে ইবন কাসীর ফুদাইল ইবন ইয়াদের কথা আনেন। ফুদাইল কসম করে বলেন, বেরোনোর কোনো আশা তারা করে না। পা শিকলে বাঁধা, হাত বাঁধা, কিন্তু আগুনের শিখা তাদের উপরে তুলে আনে, আর মাকামি' আবার নিচে পাঠিয়ে দেয়। এভাবে পড়লে উপরে ওঠাটা পালানোর চেষ্টা নয়, আগুনেরই উথলে ওঠা, আর মাকামি' তার জবাব। যেভাবেই পড়ি, দুই আয়াত মিলে একটিই চলন: উপরে ওঠা, আঘাত, আবার নিচে। এর কোনো ধাপই বেরোনোর পথে গিয়ে শেষ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Around the Maces",
+          "bn": "মুগুর ঘিরে যত বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir cites Ibn 'Abbas (RA) on this verse: they will be struck with them, every limb will fall away on its own, and they will cry out for destruction, yad'una bi-th-thubur. Ibn Kathir gives no chain for it here. It is a Companion's description of the scene, not a saying of the Prophet ﷺ, and it is reported as his words alone. It fits the root's sense of a blow that breaks and humbles.",
+            "bn": "এ আয়াতে ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথা আনেন: এগুলো দিয়ে তাদের আঘাত করা হবে, প্রতিটি অঙ্গ আলাদা হয়ে খসে পড়বে, আর তারা ধ্বংস ডেকে চিৎকার করবে, ইয়াদ'ঊনা বিস সুবূর। এখানে ইবন কাসীর এর কোনো সনদ দেননি। এটি একজন সাহাবীর দেওয়া দৃশ্যের বর্ণনা, নবী ﷺ-এর বাণী নয়, তাই তা আনা হলো শুধু তাঁরই কথা হিসেবে। ভাঙে আর অপদস্থ করে এমন আঘাতের যে অর্থ ধাতুতে আছে, কথাটি তার সঙ্গে মিলে যায়।"
+          },
+          {
+            "en": "Ibn Kathir also relays two reports from the Musnad of Imam Ahmad, both through Ibn Lahi'a from Darraj from Abu l-Haytham from Abu Sa'id al-Khudri (RA), raised to the Prophet ﷺ. One concerns the weight of a single iron miqma'; the other, what its blow would do to a mountain. Ibn Kathir gives neither a grading, so this article names them and builds nothing on what they say.",
+            "bn": "ইবন কাসীর ইমাম আহমাদের মুসনাদ থেকে আরও দুটি বর্ণনা আনেন। দুটিই এসেছে ইবন লাহীআ, তিনি দাররাজ থেকে, তিনি আবুল হাইসাম থেকে, তিনি আবু সাঈদ খুদরী (রাঃ) থেকে, নবী ﷺ পর্যন্ত পৌঁছানো সূত্রে। একটির বিষয় লোহার একটিমাত্র মিকমা'-এর ওজন, অন্যটির বিষয় এর আঘাতে একটি পাহাড়ের কী হতো। ইবন কাসীর কোনোটির মান উল্লেখ করেননি। তাই এ প্রবন্ধ শুধু এদের উল্লেখ করছে, এদের বক্তব্যের উপর কিছুই দাঁড় করাচ্ছে না।"
+          },
+          {
+            "en": "Al-Baghawi carries the first of these under the words fi l-khabar, in the report, with no chain and no collector named. Al-Qurtubi has a different report, introduced only as fi l-hadith, about what each keeper of Hell holds, with no source given. Neither is graded where it is cited, so both stay as mentions. No commentary fetched for this verse attaches a sound hadith to it. A report from Abu Hurayrah (RA) on the scalding water belongs to 22:20, not here.",
+            "bn": "প্রথম বর্ণনাটি বাগাভী আনেন 'ফিল খাবার', অর্থাৎ 'বর্ণনায় আছে' বলে, কোনো সনদ বা সংকলকের নাম ছাড়া। কুরতুবী আনেন ভিন্ন একটি বর্ণনা, শুধু 'ফিল হাদীস' বলে। তার বিষয় জাহান্নামের প্রত্যেক রক্ষীর হাতে কী থাকে, কিন্তু কোনো উৎস তিনি জানান না। যেখানে এগুলো এসেছে, সেখানে কোনোটির মান বলা নেই, তাই দুটিই শুধু উল্লেখ হিসেবে থাকল। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। ফুটন্ত পানি নিয়ে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আছে, তবে সেটি ২২:২০ আয়াতের, এখানকার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Humbled in Word and Deed",
+          "bn": "কথায় ও কাজে অপমান"
+        },
+        "p": [
+          {
+            "en": "The root's sense of humbling runs through the passage. Ibn Kathir, closing his comment on 22:22, sets its last words, taste the punishment of burning, beside 32:20, where the defiantly disobedient are returned to the Fire and told: taste the punishment of the Fire which you used to deny. The meaning, he says, is that they are humiliated by the punishment in word and in deed. As-Sa'di likewise calls the words of 22:22 a rebuke, tawbikh.",
+            "bn": "অপদস্থ করার যে অর্থ ধাতুটিতে আছে, তা পুরো অংশ জুড়ে চলে। ২২:২২ আয়াতের আলোচনা শেষে ইবন কাসীর এর শেষ কথা, দহনের শাস্তি আস্বাদন কর, পাশে রাখেন ৩২:২০ আয়াতের। সেখানে পাপাচারীদের আগুনে ফিরিয়ে দেওয়া হয়, আর বলা হয়: যে আগুনকে তোমরা মিথ্যা বলতে, তার শাস্তি আস্বাদন কর। ইবন কাসীর বলেন, এর অর্থ শাস্তির মাধ্যমে কথায় ও কাজে তাদের অপমান করা হয়। সা'দীও ২২:২২ আয়াতের কথাটিকে বলেন তিরস্কার, তাওবীখ।"
+          },
+          {
+            "en": "The blow is the deed and the taunt is the word. Three verses earlier the sura has already said where such an end comes from: wa man yuhini llahu fa-ma lahu min mukrim, and he whom Allah humiliates, for him there is no bestower of honour (22:18). Whoever Allah abases, no one can raise. The maqami', whose very name means to subdue and to humble, give that verse a shape, and 22:22 gives it a voice.",
+            "bn": "আঘাত হলো কাজ, আর তিরস্কার হলো কথা। এমন পরিণতির উৎস কোথায়, তিনটি আয়াত আগেই সূরাটি তা বলে দিয়েছে: ওয়া মাই ইউহিনিল্লাহু ফামা লাহূ মিম মুকরিম, আল্লাহ যাকে লাঞ্ছিত করেন, তাকে সম্মান দেওয়ার কেউ নেই (২২:১৮)। আল্লাহ যাকে নিচে নামান, তাকে কেউ তুলতে পারে না। মাকামি' শব্দের নামেই আছে দমন আর অপদস্থ করার অর্থ। ওই আয়াতের কথাকে মাকামি' দেয় একটি আকার, আর ২২:২২ দেয় তার কণ্ঠ।"
+          },
+          {
+            "en": "The same sura drew its portrait of the arrogant disputer in 22:8 and 22:9: one who argues about Allah without knowledge, guidance or an enlightening book, twisting his neck in pride. Of him Allah says: for him in the world is disgrace, and We will make him taste on the Day of Resurrection 'adhab al-hariq, the punishment of burning, the very words that close 22:22. The neck turned in pride and the head struck with iron belong to one sura.",
+            "bn": "অহংকারী তর্কবাজের ছবি এই সূরাই এঁকেছে ২২:৮ ও ২২:৯ আয়াতে। জ্ঞান, পথনির্দেশ বা আলো দেয় এমন কিতাব ছাড়াই সে আল্লাহকে নিয়ে তর্ক করে, অহংকারে ঘাড় বাঁকিয়ে রাখে। তার সম্পর্কে আল্লাহ বলেন: দুনিয়ায় তার জন্য লাঞ্ছনা, আর কিয়ামাতের দিন আমি তাকে আস্বাদন করাব আযাবুল হারীক, দহনের শাস্তি। ২২:২২ আয়াত শেষ হয় ঠিক এই শব্দগুলো দিয়েই। অহংকারে ফেরানো ঘাড় আর লোহায় আঘাত পাওয়া মাথা, দুটিই একই সূরার ছবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Iron Given, Iron Turned",
+          "bn": "দানের লোহা, শাস্তির লোহা"
+        },
+        "p": [
+          {
+            "en": "Iron appears elsewhere in the Qur'an as a gift. Allah sent it down, wherein is great might and benefits for the people (57:25). He made it pliable for Dawud (AS) (34:10). Dhul-Qarnayn built his barrier from its bars (18:96). Here the same metal is named once more, now in the hands of the keepers of the Fire. The metal does not change; what changes is whom it serves.",
+            "bn": "কুরআনের অন্য জায়গায় লোহা এসেছে দান হিসেবে। আল্লাহ তা নাজিল করেছেন, যাতে আছে প্রচণ্ড শক্তি আর মানুষের জন্য নানা উপকার (৫৭:২৫)। দাঊদ (আঃ)-এর জন্য তিনি লোহা নরম করে দিয়েছিলেন (৩৪:১০)। যুলকারনাইন লোহার পাত দিয়ে প্রাচীর গড়েছিলেন (১৮:৯৬)। এখানে সেই একই ধাতুর নাম আবার এল, এবার জাহান্নামের রক্ষীদের হাতে। ধাতু বদলায় না, বদলায় সে কার কাজে লাগছে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the punishment in the Fire of those who disbelieved, the one side of the dispute named in 22:19. It licenses nothing against any living person or community. It hands no one a maqma' in this world, and no reader knows anyone's end. While a person lives, the door of return to Allah stays open, to them and to us, and the verse is no warrant to treat anyone as already in the Fire.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে তা-ই বর্ণনা করে: ২২:১৯ আয়াতে উল্লেখিত বিবাদের একটি পক্ষ, যারা কুফরি করেছে, জাহান্নামে তাদের শাস্তি। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এ দুনিয়ায় কারও হাতে এটি মাকামি' তুলে দেয় না, আর কারও শেষ পরিণতি কোনো পাঠক জানেন না। মানুষ যতদিন বেঁচে থাকে, আল্লাহর দিকে ফেরার দরজা খোলা থাকে, তাদের জন্যও, আমাদের জন্যও। কাউকে আগেভাগেই জাহান্নামি ধরে নেওয়ার কোনো সনদ এ আয়াত নয়।"
+          },
+          {
+            "en": "The verse is told now so that it need not be met then. Its reader is meant to be moved toward Allah, toward repentance, and toward the other side of the dispute, which al-Baghawi, relaying the grammarian az-Zajjaj, finds in the very next verse, 22:23. A warning that sends a person back to his Lord has done its work. The commentators' many pictures of the maqami' all serve that end: that the hearer turns while turning is still possible.",
+            "bn": "আয়াতটি এখন শোনানো হচ্ছে, যাতে সেদিন এর মুখোমুখি হতে না হয়। পাঠককে নাড়া দেওয়াই এর উদ্দেশ্য: আল্লাহর দিকে, তওবার দিকে, আর বিবাদের সেই অন্য পক্ষের দিকে, ব্যাকরণবিদ যাজ্জাজের কথা এনে বাগাভী যাকে খুঁজে পান ঠিক পরের আয়াতে, ২২:২৩। যে সতর্কবাণী মানুষকে তার রবের কাছে ফিরিয়ে আনে, সে তার কাজ করে ফেলেছে। মাকামি' নিয়ে তাফসীরকারদের নানা ছবি সেই একটি লক্ষ্যেই: যে শোনে, সে যেন ফেরার সুযোগ থাকতে থাকতেই ফিরে আসে।"
+          }
+        ]
+      }
+    ]
+  },
   "22:23": {
     "sections": [
       {

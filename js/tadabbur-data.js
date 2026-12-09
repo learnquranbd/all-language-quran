@@ -48933,6 +48933,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's delay is respite, not approval. Use the time you are given to turn back before the seizure comes, and never mistake His patience for indifference.",
     "lessonBn": "আল্লাহর দেরি মানে ঢিল, সম্মতি নয়। পাকড়াও আসার আগেই দেওয়া সময়টুকু কাজে লাগিয়ে ফিরে আসুন, আর তাঁর ধৈর্যকে কখনো উদাসীনতা ভাববেন না।"
+  },
+  "22:21": {
+    "reflectionEn": "Four words follow the garments of fire and the scalding water: and for them are maqami' of iron. The word comes from a root that means to subdue and to humble, and the very next verse shows what the blows are for. Every time they try to get out, from anguish, they are driven back in. In this world we walk away from warnings with ease. We change the subject, close the page, push the thought to some later day. There, no one walks away. The verse was not sent so that I could picture someone else under the blow. It was sent while I can still turn. What am I walking away from today that I would not be allowed to walk away from then?",
+    "reflectionBn": "আগুনের পোশাক আর ফুটন্ত পানির পরেই চারটি শব্দ: আর তাদের জন্য থাকবে লোহার মাকামি'। শব্দটির মূলে আছে দমন করা আর মাথা নিচু করানোর অর্থ। আঘাতগুলো কীসের জন্য, ঠিক পরের আয়াতই তা দেখিয়ে দেয়: যন্ত্রণায় যখনই তারা বেরোতে চায়, তাদের আবার ভেতরে ফিরিয়ে দেওয়া হয়। এই দুনিয়ায় সতর্কবাণী থেকে সরে যাওয়া খুব সহজ। কথা ঘুরিয়ে দিই, পাতা উল্টে ফেলি, ভাবনাটা তুলে রাখি পরে কোনো দিনের জন্য। সেখানে কেউ সরে যেতে পারবে না। অন্য কাউকে আঘাতের নিচে কল্পনা করার জন্য এ আয়াত নাজিল হয়নি। এসেছে এমন সময়ে, যখন আমি এখনো ফিরতে পারি। আজ আমি কোন জিনিস থেকে মুখ ফিরিয়ে চলে যাচ্ছি, যেখান থেকে সেদিন সরে যাওয়ার কোনো সুযোগ থাকবে না?",
+    "pointsEn": [
+      "When a warning in the Qur'an makes me uneasy, do I stay with it, or hurry on to the next page?",
+      "Is there a sin I keep promising to leave later, as though later had been promised to me?",
+      "There, pride ends in being humbled by force. Where in my life can I humble myself before Allah by choice, today?",
+      "Do I read the verses about the Fire as if they were about other people, or as a warning spoken first to me?",
+      "Does my fear of this verse drive me toward Allah and His mercy, or only into worry that changes nothing?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোনো সতর্কবাণী মনে অস্বস্তি জাগালে আমি কি তার কাছে থামি, নাকি তাড়াতাড়ি পরের পাতায় চলে যাই?",
+      "এমন কোনো গুনাহ কি আছে, যা 'পরে ছেড়ে দেব' বলে বারবার কথা দিই, যেন সেই পরের সময়টা আমাকে আগেই দিয়ে রাখা হয়েছে?",
+      "সেখানে অহংকারের শেষ হয় জোর করে মাথা নোয়ানোয়। আজ নিজের ইচ্ছায় আল্লাহর সামনে মাথা নোয়ানোর জায়গা আমার জীবনে কোথায়?",
+      "জাহান্নামের আয়াতগুলো কি আমি অন্য লোকদের কথা ভেবে পড়ি, নাকি সবার আগে আমাকেই বলা সতর্কবাণী হিসেবে?",
+      "এ আয়াতের ভয় কি আমাকে আল্লাহ ও তাঁর রহমতের দিকে টেনে নেয়, নাকি শুধু এমন দুশ্চিন্তায় ফেলে যা কিছুই বদলায় না?"
+    ],
+    "lessonEn": "In the Fire no one walks away from the punishment. Here you still can walk away from what leads there, so turn back to Allah now, while the door is open.",
+    "lessonBn": "জাহান্নামে শাস্তি থেকে কেউ সরে যেতে পারবে না। এখানে এখনো যা সেদিকে নিয়ে যায় তা থেকে সরে আসা যায়, তাই দরজা খোলা থাকতেই আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 
