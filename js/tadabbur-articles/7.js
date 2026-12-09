@@ -12367,6 +12367,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:157": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Clear and Firm Condition",
+          "bn": "স্পষ্ট ও মজবুত শর্ত"
+        },
+        "p": [
+          {
+            "en": "The verse opens with alladhina, those who, and so carries on the sentence of 7:156 without a break: the mercy Allah will write is for those who follow the Messenger. At-Tabari calls the verse a clarification from Allah that the people for whom Musa (AS) was promised that mercy are the community of Muhammad ﷺ, because no messenger of Allah is known to have been described as al-ummi other than our Prophet. On the words so I will write it, he gives the same identification from Ibn 'Abbas, Sa'id ibn Jubayr and as-Suddi.",
+            "bn": "আয়াতটি শুরু হয়েছে আল্লাযীনা দিয়ে, অর্থাৎ যারা। ফলে ৭:১৫৬ আয়াতের বাক্যটা কোনো বিরতি ছাড়াই এখানে এসে চলতে থাকে: আল্লাহ যে রহমত লিখে দেবেন, তা তাদের জন্য, যারা রাসূলের অনুসরণ করে। তাবারী বলেন, এ আয়াতে আল্লাহ স্পষ্ট করে দিয়েছেন যে মূসা (আঃ)-কে যাদের জন্য সেই রহমতের প্রতিশ্রুতি দেওয়া হয়েছিল, তারা মুহাম্মাদ ﷺ-এর উম্মত। কারণ আমাদের নবী ছাড়া আল্লাহর আর কোনো রাসূলকে উম্মী বিশেষণে চেনা যায় না। 'আমি তা লিখে দেব' কথাটির ব্যাখ্যায় তিনি একই কথা আনেন ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর ও সুদ্দী থেকে।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, explains why the description was needed: when so I will write it was said, the Jews and the Christians wished for it, so Allah sent down a clear, firm condition, those who follow the unlettered prophet, who is your Prophet ﷺ. Al-Qurtubi says these terms took the Jews and Christians out of the share that seemed open in 7:156, naming Ibn 'Abbas and Ibn Jubayr. For as-Sa'di, the context is the Children of Israel, and belief in this Prophet ﷺ is the condition of their entering faith.",
+            "bn": "বর্ণনাটা কেন দরকার হলো, তাবারীর উদ্ধৃত এক বর্ণনায় কাতাদা তা খুলে বলেন। যখন বলা হলো, 'আমি তা লিখে দেব', তখন ইহুদি ও খ্রিস্টানরা তা পাওয়ার আশা করল। তাই আল্লাহ নাযিল করলেন এক স্পষ্ট ও মজবুত শর্ত: যারা উম্মী নবীর অনুসরণ করে। আর তিনি তোমাদের নবী ﷺ। কুরতুবী বলেন, এ শব্দগুলো ইহুদি ও খ্রিস্টানদের সেই অংশীদারি থেকে বের করে দিল, যা ৭:১৫৬ আয়াতে খোলা মনে হচ্ছিল। এ মতের জন্য তিনি ইবন আব্বাস (রাঃ) ও ইবন জুবাইরের নাম নেন। সা'দীর চোখে প্রসঙ্গটা বনী ইসরাঈলের, আর এই নবী ﷺ-এর উপর ঈমান আনাই তাদের ঈমানে প্রবেশের শর্ত।"
+          },
+          {
+            "en": "A longer narrative sits beside these comments. At-Tabari, al-Baghawi and al-Qurtubi carry a report from Nawf al-Bikali about the seventy men of 7:155: gifts offered to Musa's people and declined, the mercy then written for another community, and an exchange closed by the sending down of 7:159. It is Nawf's own account, not a word of the Prophet ﷺ, and none of these tafsirs grades it, so it is noted here and nothing is built on it.",
+            "bn": "এসব ব্যাখ্যার পাশে একটা দীর্ঘ বিবরণও আছে। তাবারী, বাগাভী ও কুরতুবী নাওফ আল-বিকালীর একটি বর্ণনা এনেছেন, ৭:১৫৫ আয়াতের সেই সত্তর জনকে নিয়ে। তাতে আছে মূসা (আঃ)-এর কওমকে কিছু দানের প্রস্তাব, তাদের তা ফিরিয়ে দেওয়া, তারপর রহমত অন্য এক উম্মতের জন্য লিখে দেওয়া, আর এক কথোপকথন, যার শেষে ৭:১৫৯ আয়াত নাযিল হয়। এটা নাওফের নিজের বিবরণ, নবী ﷺ-এর কথা নয়। এ তাফসীরগুলোর কোনোটিই এর মান নির্ণয় করেনি। তাই এখানে শুধু উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Writing Nor Reckoning",
+          "bn": "লেখেন না, হিসাবও কষেন না"
+        },
+        "p": [
+          {
+            "en": "Al-ummi is glossed almost identically across the sources. Qatada, in at-Tabari: he was unlettered and did not write. Ibn 'Abbas, in al-Baghawi and al-Qurtubi: your Prophet was unlettered; he did not write, read or reckon. The Muyassar: the one who does not read or write. As-Sa'di ties the word to his people: he came from the Arabs, the unlettered nation that did not read or write and had no book before the Qur'an. Al-Qurtubi sets beside it 29:48, where the Prophet ﷺ is told he recited no scripture before it and wrote none with his right hand.",
+            "bn": "উম্মী শব্দের ব্যাখ্যা প্রায় সব সূত্রে একই রকম। তাবারীর বর্ণনায় কাতাদা বলেন: তিনি উম্মী ছিলেন, লিখতেন না। বাগাভী ও কুরতুবীতে ইবন আব্বাস (রাঃ) বলেন: তোমাদের নবী উম্মী ছিলেন, তিনি লিখতেন না, পড়তেন না, হিসাবও কষতেন না। মুয়াসসারে আছে: যিনি পড়েন না, লেখেনও না। সা'দী শব্দটিকে তাঁর জাতির সঙ্গে জুড়ে দেন। তিনি আরবদের মধ্য থেকে এসেছিলেন, যারা ছিল উম্মী জাতি। তারা পড়ত না, লিখত না, আর কুরআনের আগে তাদের কাছে কোনো কিতাব ছিল না। কুরতুবী এর পাশে রাখেন ২৯:৪৮ আয়াত, যেখানে নবী ﷺ-কে বলা হয়েছে, এর আগে তিনি কোনো কিতাব পাঠ করেননি, ডান হাতে কিছু লেখেনওনি।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both bring a saying of the Prophet ﷺ that uses the same word, and al-Qurtubi says it is in the Sahih. Al-Bukhari (1913) records it from Ibn 'Umar: \"We are an illiterate nation; we neither write, nor know accounts. The month is like this and this, i.e. sometimes of 29 days and sometimes of thirty days.\" The narration is about counting the month and is not attached to this verse. It shows the word applied to a whole people, which is the sense as-Sa'di draws on.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই নবী ﷺ-এর একটি বাণী আনেন, যেখানে এই শব্দটিই আছে। কুরতুবী জানান, এটি সহীহ গ্রন্থে আছে। বুখারী (১৯১৩) ইবন উমর (রাঃ) থেকে তা বর্ণনা করেছেন: \"আমরা উম্মী জাতি, আমরা লিখি না, হিসাবও করি না। মাস এরকম আর এরকম, অর্থাৎ কখনো ২৯ দিনে, কখনো ত্রিশ দিনে।\" (আমাদের অনুবাদ) বর্ণনাটি মাস গণনা নিয়ে, এ আয়াতের সঙ্গে যুক্ত নয়। তবে এতে দেখা যায়, শব্দটি পুরো একটি জাতির বেলায় ব্যবহার হয়েছে। সা'দী এই অর্থের উপরই দাঁড়িয়েছেন।"
+          },
+          {
+            "en": "Where the word comes from gets more than one answer. Al-Baghawi gives umm, the mother, as one who stays as his mother bore him, then, each with it is said, umma, his community, and Umm al-Qura, Makka. Al-Qurtubi, quoting Ibn 'Aziz, ties it to the unlettered nation still as it was born, and takes the Makka derivation from an-Nahhas. Ma'arif al-Qur'an draws a lesson: not reading or writing is a defect in others, but in him it became a mark of excellence, since such wisdom came from one who had never studied.",
+            "bn": "শব্দটির উৎস নিয়ে একাধিক উত্তর আছে। বাগাভী প্রথমে বলেন, উম্ম অর্থাৎ মা থেকে: মা যেমন জন্ম দিয়েছেন, তেমনই রয়ে গেছেন। তারপর 'বলা হয়' বলে আরও দুটি মত আনেন: উম্মাহ অর্থাৎ তাঁর জাতি থেকে, আর উম্মুল কুরা অর্থাৎ মক্কা থেকে। কুরতুবী ইবন আযীযের ভাষায় শব্দটিকে জোড়েন সেই উম্মী জাতির সঙ্গে, যারা জন্মের অবস্থাতেই রয়ে গেছে। আর মক্কার সঙ্গে সম্বন্ধের মতটি আনেন আন-নাহহাস থেকে। মাআরিফুল কুরআন এখান থেকে একটা শিক্ষা টানে। পড়তে-লিখতে না জানা অন্যদের বেলায় ত্রুটি, কিন্তু তাঁর বেলায় তা হয়ে উঠেছে মর্যাদার চিহ্ন। কারণ এমন প্রজ্ঞা এসেছে এমন একজনের কাছ থেকে, যিনি কখনো কারও কাছে পড়েননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found Written in Their Hands",
+          "bn": "তাদের কাছে লিখিত অবস্থায়"
+        },
+        "p": [
+          {
+            "en": "Yajidunahu maktuban 'indahum: whom they find written with them. At-Tabari notes that the pronoun returns to the Messenger, Muhammad ﷺ, and Qatada glosses it: they find his description, his matter and his prophethood written with them. Ma'arif al-Qur'an remarks that the verse says they find him written, not only his attributes, as though the description were clear enough to be like seeing him. Ibn Kathir adds a note on usage: many of the early generations used the word Torah for the scriptures of the People of the Book in general.",
+            "bn": "ইয়াজিদূনাহু মাকতূবান ইন্দাহুম: যাঁকে তারা তাদের কাছে লিখিত পায়। তাবারী জানান, সর্বনামটি ফিরে গেছে রাসূল মুহাম্মাদ ﷺ-এর দিকে। কাতাদা ব্যাখ্যা করেন: তাঁর বিবরণ, তাঁর বিষয় আর তাঁর নবুওয়াত তারা নিজেদের কাছে লেখা পায়। মাআরিফুল কুরআন লক্ষ করে, আয়াত বলছে তারা তাঁকেই লিখিত পায়, শুধু তাঁর গুণাবলি নয়। যেন বিবরণ এতটাই স্পষ্ট যে তা পড়া তাঁকে দেখার মতো। ইবন কাসীর শব্দ ব্যবহারের একটা দিক যোগ করেন: পূর্বসূরিদের অনেকে আহলে কিতাবের গ্রন্থগুলোকে সাধারণভাবে তাওরাত বলতেন।"
+          },
+          {
+            "en": "Ibn Kathir, al-Qurtubi and al-Baghawi trace one report to al-Bukhari, and at-Tabari gives it through his own chains. In al-Bukhari (2125), 'Ata' ibn Yasar asked 'Abdullah ibn 'Amr about the Prophet's description in the Torah, and he answered that it carries some of the qualities the Qur'an gives him: \"O Prophet ! We have sent you as a witness (for Allah's True religion) And a giver of glad tidings (to the faithful believers), And a warner (to the unbelievers) And guardian of the illiterates. You are My slave and My messenger (i.e. Apostle). I have named you \"Al-Mutawakkil\" (who depends upon Allah).",
+            "bn": "ইবন কাসীর, কুরতুবী ও বাগাভী একটি বর্ণনাকে বুখারীর সূত্রে উল্লেখ করেন, আর তাবারী তা আনেন নিজের সনদে। বুখারীতে (২১২৫) আছে, আতা ইবন ইয়াসার আবদুল্লাহ ইবন আমর (রাঃ)-কে তাওরাতে নবী ﷺ-এর বিবরণ সম্পর্কে জিজ্ঞেস করেছিলেন। তিনি জবাব দেন, কুরআনে তাঁর যে গুণাবলি আছে, তার কিছু সেখানে আছে: \"হে নবী! আমি তোমাকে পাঠিয়েছি সাক্ষী, সুসংবাদদাতা আর সতর্ককারী করে, আর উম্মীদের রক্ষাকবচ করে। তুমি আমার বান্দা ও আমার রাসূল। আমি তোমার নাম রেখেছি আল-মুতাওয়াক্কিল।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The description continues: \"You are neither discourteous, harsh Nor a noisemaker in the markets And you do not do evil to those Who do evil to you, but you deal With them with forgiveness and kindness. Allah will not let him (the Prophet) Die till he makes straight the crooked people by making them say: \"None has the right to be worshipped but Allah,\" With which will be opened blind eyes And deaf ears and enveloped hearts.\" At-Tabari and al-Qurtubi add that 'Ata' then asked Ka'b the same question, and his answer did not differ by a single letter.",
+            "bn": "বিবরণ এগিয়ে চলে: \"সে রূঢ় নয়, কঠোর নয়, বাজারে হইচই করে না। মন্দের জবাবে মন্দ দেয় না, বরং মাফ করে, ক্ষমা করে। আল্লাহ তাঁকে তুলে নেবেন না, যতক্ষণ না তাঁর মাধ্যমে বাঁকা মিল্লাতকে সোজা করেন, এভাবে যে তারা বলবে: লা ইলাহা ইল্লাল্লাহ। এর দ্বারা খুলে যাবে অন্ধ চোখ, বধির কান আর পর্দায় ঢাকা হৃদয়।\" (আমাদের অনুবাদ) তাবারী ও কুরতুবী যোগ করেন, আতা এরপর কা'বকে একই প্রশ্ন করেছিলেন। তাঁর উত্তর একটি অক্ষরেও আলাদা হয়নি।"
+          },
+          {
+            "en": "Other reports sit here that this article only notes. Al-Baghawi and al-Qurtubi give a longer description attributed to Ka'b, including where the Prophet ﷺ would be born and migrate. Ibn Kathir cites from Ahmad a bedouin's account, through Abu Sakhr al-'Uqayli, of a Jewish father reading the Torah beside his dying son, and calls it good and strong, with a supporting report in the Sahih from Anas; its wording is Ahmad's alone, so it is not quoted. No judgement is passed here on scriptures as people hold them today.",
+            "bn": "আরও কিছু বর্ণনা এখানে আছে, যেগুলো এ লেখায় শুধু উল্লেখ করা হলো। বাগাভী ও কুরতুবী কা'বের নামে একটি দীর্ঘ বিবরণ আনেন, যাতে নবী ﷺ কোথায় জন্ম নেবেন আর কোথায় হিজরত করবেন, সে কথাও আছে। ইবন কাসীর আহমাদ থেকে এক বেদুইনের বিবরণ আনেন, আবু সাখর আল-উকাইলীর সূত্রে। তাতে আছে এক ইহুদি পিতার কথা, যিনি মৃত্যুপথযাত্রী ছেলের পাশে বসে তাওরাত পড়ছিলেন। ইবন কাসীর একে উত্তম ও শক্তিশালী বলেন, আর জানান যে আনাস (রাঃ) থেকে সহীহ গ্রন্থে এর সমর্থক বর্ণনা আছে। তবে এর ভাষ্য শুধু আহমাদের, তাই এখানে উদ্ধৃত হলো না। আজ মানুষের হাতে যে গ্রন্থগুলো আছে, সেগুলো নিয়েও এ লেখা কোনো রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Commanded, Foul Forbidden",
+          "bn": "ভালোর আদেশ, নোংরার নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Ya'muruhum bil-ma'ruf: at-Tabari makes the good he commands faith in Allah and holding to His obedience, and the wrong he forbids associating partners with Him. 'Ata', in al-Qurtubi and al-Baghawi, lists casting off rivals to Allah, noble character and keeping ties of kinship, against idol worship and cutting those ties. As-Sa'di widens it to all that sound minds and natures know to be fine or ugly, and calls what he commanded and forbade the greatest proof that he was sent.",
+            "bn": "ইয়া'মুরুহুম বিল-মা'রূফ: তাবারীর মতে যে ভালোর আদেশ তিনি দেন, তা আল্লাহর উপর ঈমান আর তাঁর আনুগত্যে লেগে থাকা। আর যে মন্দ থেকে নিষেধ করেন, তা আল্লাহর সঙ্গে শরিক করা। কুরতুবী ও বাগাভীতে আতা একটা তালিকা দেন: আল্লাহর প্রতিদ্বন্দ্বীদের ছুড়ে ফেলা, উত্তম চরিত্র, আত্মীয়তার সম্পর্ক রক্ষা। বিপরীতে মূর্তিপূজা আর সম্পর্ক ছিন্ন করা। সা'দী একে আরও প্রশস্ত করেন। সুস্থ বুদ্ধি ও স্বভাব যা ভালো বলে চেনে, সবই মা'রূফ। যা কুৎসিত বলে চেনে, সবই মুনকার। তাঁর মতে তিনি যা আদেশ ও নিষেধ করেছেন, সেটাই তাঁর রিসালাতের সবচেয়ে বড় প্রমাণ।"
+          },
+          {
+            "en": "Yuhillu lahumu at-tayyibat: at-Tabari, Ibn Kathir and al-Baghawi name the animals the pre-Islamic Arabs had forbidden themselves, the bahira, sa'iba, wasila and ham. The foul things, in Ibn 'Abbas's report, are pork, usury and forbidden foods they treated as lawful. Al-Qurtubi records a difference. Malik took good and foul as the lawful and the unlawful, and so allowed repugnant creatures such as snakes, scorpions and beetles; ash-Shafi'i counted the repugnant among the foul. People, al-Qurtubi says, hold one or other of these two views.",
+            "bn": "ইউহিল্লু লাহুমুত তাইয়িবাত: তাবারী, ইবন কাসীর ও বাগাভী সেই পশুগুলোর নাম নেন, যেগুলো জাহিলি যুগের আরবরা নিজেদের উপর হারাম করে নিয়েছিল: বাহীরা, সাইবা, ওয়াসীলা ও হাম। আর ইবন আব্বাস (রাঃ)-এর বর্ণনায় নোংরা জিনিস হলো শূকরের মাংস, সুদ, আর সেই হারাম খাবার যা তারা হালাল মনে করত। কুরতুবী একটি মতভেদ উল্লেখ করেন। মালিক ভালো ও নোংরাকে হালাল ও হারাম অর্থেই নিয়েছেন। তাই সাপ, বিছা, গুবরে পোকার মতো ঘৃণ্য প্রাণী তিনি হালাল বলেছেন। শাফিঈ ঘৃণ্য জিনিসকেও নোংরার মধ্যে গণ্য করেছেন। কুরতুবী বলেন, মানুষ এ দুই মতের কোনো একটিতে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Isr: Pact or Weight",
+          "bn": "ইসর: অঙ্গীকার, না ভার"
+        },
+        "p": [
+          {
+            "en": "Wa yada'u 'anhum israhum: at-Tabari reports two groups. For Ibn 'Abbas, ad-Dahhak, al-Hasan and as-Suddi, the isr is the covenant taken from the Children of Israel to act on the Torah. For Qatada and Sa'id ibn Jubayr it is the severity laid on them in their religion, Sa'id's example being urine; Mujahid appears on both sides. At-Tabari prefers covenant: a pact to carry out the Torah's heavy works, such as cutting skin touched by urine and the ban on spoils, which the Qur'an's ruling abrogated.",
+            "bn": "ওয়া ইয়াদাউ আনহুম ইসরাহুম: তাবারী দুটি দলের কথা বলেন। ইবন আব্বাস (রাঃ), দাহহাক, হাসান ও সুদ্দীর মতে ইসর হলো সেই অঙ্গীকার, যা বনী ইসরাঈলের কাছ থেকে নেওয়া হয়েছিল তাওরাত অনুযায়ী আমল করার জন্য। কাতাদা ও সাঈদ ইবন জুবাইরের মতে তা হলো দ্বীনে তাদের উপর চাপানো কড়াকড়ি। সাঈদের উদাহরণ পেশাব। মুজাহিদের নাম দুই দলেই পাওয়া যায়। তাবারী অঙ্গীকারের মতটিকে অগ্রাধিকার দেন। তাওরাতের ভারী আমলগুলো পালনের অঙ্গীকার, যেমন পেশাব লাগা চামড়া কেটে ফেলা, গনীমত হারাম হওয়া। কুরআনের বিধান সেগুলো রহিত করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi gives heaviness from Mujahid, Qatada and Ibn Jubayr and covenant from Ibn 'Abbas, ad-Dahhak and al-Hasan, then says the verse joins both meanings: a covenant to do heavy works, lifted together with its weight. He and al-Baghawi note Ibn 'Amir's plural reading, asarahum. At-Tabari also records Abu Hurayra asking Ibn 'Abbas whether there was then no harm in religion in adultery and theft. There is, he answered, but the isr that was on the Children of Israel has been lifted from you.",
+            "bn": "কুরতুবী ভারের অর্থটি আনেন মুজাহিদ, কাতাদা ও ইবন জুবাইর থেকে, আর অঙ্গীকারের অর্থটি ইবন আব্বাস (রাঃ), দাহহাক ও হাসান থেকে। তারপর বলেন, আয়াতটি দুই অর্থকেই ধারণ করে। ভারী আমলের অঙ্গীকার ছিল, আর সেই অঙ্গীকার তার ভারসহ নামিয়ে নেওয়া হয়েছে। তিনি ও বাগাভী ইবন আমিরের বহুবচন পাঠ আসারাহুম উল্লেখ করেন। তাবারী আরেকটি কথোপকথনও আনেন। আবু হুরায়রা (রাঃ) ইবন আব্বাস (রাঃ)-কে জিজ্ঞেস করেছিলেন, তাহলে কি যিনা আর চুরিতে দ্বীনের দিক থেকে আমাদের কোনো দোষ নেই? তিনি বললেন, আছে। তবে বনী ইসরাঈলের উপর যে ইসর ছিল, তা তোমাদের থেকে তুলে নেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shackles Taken Off the Neck",
+          "bn": "গলা থেকে খোলা শিকল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi calls the shackles a borrowed image for those weights. Al-Baghawi lists them: killing themselves in repentance, cutting off the limb that sinned, cutting impurity out of a garment, retaliation without blood money, no work on the Sabbath, prayer only in their places of worship. The Muyassar adds spoils consumed by fire, and Ma'arif al-Qur'an holds that these were penalties rather than the religion's requirement in itself. As-Sa'di sums it up: his religion is easy and generous, without isr, shackles or crushing duties.",
+            "bn": "কুরতুবী বলেন, শিকল এখানে সেই ভারগুলোর রূপক। বাগাভী তালিকা দেন: তওবার জন্য নিজেদের হত্যা করা, গুনাহ করা অঙ্গ কেটে ফেলা, কাপড় থেকে নাপাক অংশ কেটে ফেলা, রক্তপণ ছাড়া কিসাস, শনিবারে কাজ বন্ধ, আর শুধু তাদের উপাসনালয়ে নামায। মুয়াসসার যোগ করে আগুনে পুড়িয়ে দেওয়া গনীমত। মাআরিফুল কুরআনের মতে এগুলো ছিল শাস্তি, দ্বীনের মূল দাবি নয়। সা'দী সংক্ষেপে বলেন, তাঁর দ্বীন সহজ ও উদার। তাতে ইসর নেই, শিকল নেই, পিঠ ভেঙে দেওয়া দায়ও নেই।"
+          },
+          {
+            "en": "Ibn Kathir reads the clause as the coming of ease. He relays, without naming a collection, a saying about the hanifiyya and two about what this community is excused, which are only noted here. He also gives the charge to Mu'adh and Abu Musa when they were sent to Yemen, in al-Bukhari (3038): \"Treat the people with ease and don't be hard on them; give them glad tidings and don't fill them with aversion; and love each other, and don't differ.\" And he cites 2:286; Muslim (126) records the reply to its plea against an isr: I indeed did it.",
+            "bn": "ইবন কাসীর এ অংশকে সহজতা আসার কথা হিসেবে পড়েন। তিনি কোনো গ্রন্থের নাম না নিয়ে হানীফিয়্যাহ নিয়ে একটি বাণী, আর এ উম্মতকে কী কী ছাড় দেওয়া হয়েছে তা নিয়ে আরও দুটি বাণী আনেন। এখানে সেগুলো শুধু উল্লেখ করা হলো। তিনি মু'আয ও আবু মূসা (রাঃ)-কে ইয়ামানে পাঠানোর সময়ের নির্দেশটিও আনেন, যা বুখারীতে (৩০৩৮) আছে: \"তোমরা সহজ করো, কঠিন করো না। সুসংবাদ দাও, বিমুখ করো না। পরস্পর মিলে চলো, মতভেদ করো না।\" (আমাদের অনুবাদ) তিনি ২:২৮৬ আয়াতও উল্লেখ করেন। মুসলিম (১২৬) বর্ণনা করেন, ইসর না চাপানোর মিনতির জবাবে আল্লাহ বলেছেন: আমি তা করলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Revered, Helped, Then Followed",
+          "bn": "সম্মান, সাহায্য, তারপর অনুসরণ"
+        },
+        "p": [
+          {
+            "en": "Wa 'azzaruhu: at-Tabari gives they revered and honoured him and protected him from people, with Ibn 'Abbas's protected and revered him, and Mujahid's they set his cause aright and aided him. As-Sa'di has magnified and exalted, and al-Qurtubi notes from al-Akhfash that al-Jahdari and 'Isa read the verb without the doubling. Ma'arif al-Qur'an cites al-Mubarrad, the highest degree of reverence, and observes that the word sits between following him and following the light: the obedience asked for is born of love.",
+            "bn": "ওয়া আযযারূহু: তাবারীর ব্যাখ্যায়, তারা তাঁকে শ্রদ্ধা ও সম্মান করেছে আর মানুষের হাত থেকে তাঁকে রক্ষা করেছে। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন: তাঁকে রক্ষা করেছে ও শ্রদ্ধা করেছে। মুজাহিদ থেকে: তাঁর কাজ গুছিয়ে দিয়েছে, তাঁকে সাহায্য করেছে। সা'দী বলেন, মহিমান্বিত ও সম্মানিত করেছে। কুরতুবী আখফাশ থেকে জানান, জাহদারী ও ঈসা ক্রিয়াটি তাশদীদ ছাড়া পড়েছেন। মাআরিফুল কুরআন মুবাররাদের কথা আনে: এ হলো শ্রদ্ধার সর্বোচ্চ স্তর। আরও লক্ষ করে, শব্দটি বসেছে তাঁর অনুসরণ আর নূরের অনুসরণের মাঝখানে। অর্থাৎ যে আনুগত্য চাওয়া হয়েছে, তার জন্ম ভালোবাসা থেকে।"
+          },
+          {
+            "en": "The light, at-Tabari says, is the Qur'an and Islam; for al-Qurtubi and as-Sa'di it is the Qur'an, by which, as-Sa'di adds, readers find the way in the darkness of doubt. Ibn Kathir has the Qur'an and the revelation the Prophet ﷺ conveyed. Ma'arif al-Qur'an reads the verse's opening and close together, following the Messenger and following the light, as the Sunnah and the Qur'an. The successful, at-Tabari says, are those who attain what they sought and hoped for by these deeds.",
+            "bn": "তাবারী বলেন, নূর হলো কুরআন ও ইসলাম। কুরতুবী ও সা'দীর কাছে তা কুরআন। সা'দী যোগ করেন, সন্দেহের অন্ধকারে এর আলোতেই পথ পাওয়া যায়। ইবন কাসীর বলেন, কুরআন আর নবী ﷺ যে ওয়াহী পৌঁছে দিয়েছেন। মাআরিফুল কুরআন আয়াতের শুরু আর শেষকে একসঙ্গে পড়ে। শুরুতে রাসূলের অনুসরণ, শেষে নূরের অনুসরণ, অর্থাৎ সুন্নাহ ও কুরআন। আর সফলকাম কারা, তাবারী বলেন: যারা এসব আমলের মাধ্যমে নিজেদের চাওয়া ও আশার জিনিস পেয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Preceded, Yet Still Invited",
+          "bn": "পিছিয়ে পড়েও আমন্ত্রিত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari keeps one remark of Qatada that turns the verse toward later readers. On the words honoured him and helped him, Qatada said: as for helping and honouring him, you have been preceded in it, but the best of you is whoever believes in Allah and follows the light sent down with him. Two of the verbs belonged above all to those who stood beside him. Believing and following the light remain open to everyone who comes after.",
+            "bn": "তাবারী কাতাদার একটি কথা ধরে রেখেছেন, যা আয়াতটিকে পরের পাঠকদের দিকে ঘুরিয়ে দেয়। 'তাঁকে সম্মান করেছে, সাহায্য করেছে' কথাটি প্রসঙ্গে কাতাদা বলেন: তাঁকে সাহায্য ও সম্মান করার ব্যাপারে তোমাদের আগেই অন্যরা এগিয়ে গেছে। তবে তোমাদের মধ্যে সেরা সে, যে আল্লাহর উপর ঈমান আনে আর তাঁর সঙ্গে নাযিল হওয়া নূরের অনুসরণ করে। দুটি ক্রিয়া মূলত তাঁদের, যাঁরা তাঁর পাশে দাঁড়িয়েছিলেন। ঈমান আনা আর নূরের অনুসরণ পরে আসা সবার জন্য খোলা।"
+          },
+          {
+            "en": "Two cautions belong here. The verse and its tafsirs speak of the Jews and Christians of Musa's time and of the Prophet's time as the reports describe them; it describes what the text describes and licenses nothing against any living Jew, Christian or anyone else. And 7:158 widens the address at once, telling the same unlettered Prophet ﷺ to say he is Allah's Messenger to all people. The written mercy is described by conditions, not handed to a lineage, and its reader is asked first about himself.",
+            "bn": "এখানে দুটি সতর্কতা দরকার। আয়াত আর তার তাফসীর মূসা (আঃ)-এর যুগের ও নবী ﷺ-এর যুগের ইহুদি ও খ্রিস্টানদের কথা বলে, বর্ণনায় যেমন আছে তেমন। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো ইহুদি, খ্রিস্টান বা অন্য কারও বিরুদ্ধে এটি কোনো অনুমতি দেয় না। আর ৭:১৫৮ আয়াত সঙ্গে সঙ্গে সম্বোধন প্রশস্ত করে দেয়। একই উম্মী নবী ﷺ-কে বলতে বলা হয়, তিনি সব মানুষের কাছে আল্লাহর রাসূল। লিখে রাখা রহমতের পরিচয় দেওয়া হয়েছে শর্ত দিয়ে, কোনো বংশকে তা দিয়ে দেওয়া হয়নি। তাই যে পড়ে, প্রশ্নটা প্রথমে তার নিজের কাছেই।"
+          }
+        ]
+      }
+    ]
+  },
   "7:160": {
     "sections": [
       {

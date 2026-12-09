@@ -44179,6 +44179,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh what you inherited against what Allah revealed: an upbringing explains a belief but never excuses it, and the signs within you and around you are always open.",
     "lessonBn": "উত্তরাধিকারে যা পেয়েছেন, আল্লাহর নাযিল করা বাণীর সঙ্গে তা মিলিয়ে দেখুন। লালনপালন দিয়ে একটা বিশ্বাসের ব্যাখ্যা মেলে, কিন্তু অজুহাত মেলে না। আর আপনার ভেতরে ও চারপাশে নিদর্শন সবসময় খোলা।"
+  },
+  "7:157": {
+    "reflectionEn": "The mercy that was wide enough for everything in the verse before is now given an address: those who follow the Messenger, the unlettered prophet. The verse describes him by what he does. He commands the good and forbids the wrong, makes the wholesome lawful and the foul unlawful, and lifts burdens and shackles that people had carried for generations. Then it names the ones who succeed: they believe in him, honour him, help him, and follow the light sent down with him. Belief comes first, but it does not stand alone. The question for me is not whether I praise him in words. It is whether I follow him, and whether I let him lift what I keep insisting on carrying.",
+    "reflectionBn": "আগের আয়াতে যে রহমত সব কিছুকে ঘিরে রেখেছিল, এ আয়াতে তার ঠিকানা বলে দেওয়া হলো: যারা উম্মী নবী, আল্লাহর রাসূলের অনুসরণ করে। আয়াতটি তাঁর পরিচয় দেয় তাঁর কাজ দিয়ে। তিনি ভালো কাজের আদেশ দেন, মন্দ থেকে নিষেধ করেন, পবিত্র জিনিস হালাল করেন আর নোংরা জিনিস হারাম করেন। প্রজন্মের পর প্রজন্ম মানুষ যে বোঝা আর শিকল বয়ে বেড়িয়েছে, তিনি তা নামিয়ে দেন। তারপর আয়াত জানায় কারা সফল: যারা তাঁর উপর ঈমান আনে, তাঁকে সম্মান করে, তাঁকে সাহায্য করে, আর তাঁর সঙ্গে নাযিল হওয়া নূরের অনুসরণ করে। ঈমান আগে আসে, তবে একা দাঁড়িয়ে থাকে না। আমার প্রশ্ন তাই এ নয় যে মুখে আমি তাঁর প্রশংসা করি কি না। প্রশ্ন হলো, আমি তাঁর অনুসরণ করি কি না, আর যে বোঝা আমি জেদ করে কাঁধে রেখে দিয়েছি, তা তাঁকে নামাতে দিই কি না।",
+    "pointsEn": [
+      "Which part of my daily practice do I keep because he taught it, and which part only because the people around me keep it?",
+      "Do I treat the religion he brought as an ease, or have I tied on myself burdens he never placed there?",
+      "When I learn that he commanded or forbade something, is my first move to obey or to look for a way around it?",
+      "What would honouring him look like for me this week, beyond saying his name with respect?",
+      "Do I follow the light sent down with him by reading it with attention and acting on it, or only by keeping it close?"
+    ],
+    "pointsBn": [
+      "আমার রোজকার আমলের কোন অংশ আমি ধরে রেখেছি কারণ তিনি তা শিখিয়েছেন, আর কোন অংশ শুধু এ জন্য যে আশপাশের লোকেরা তা করে?",
+      "তাঁর আনা দ্বীনকে আমি কি সহজ হিসেবে দেখি, নাকি এমন বোঝা নিজের ঘাড়ে বেঁধে নিয়েছি যা তিনি কখনো চাপাননি?",
+      "যখন জানতে পারি তিনি কোনো কিছুর আদেশ বা নিষেধ করেছেন, আমার প্রথম ঝোঁক কি মেনে নেওয়ার দিকে, নাকি পাশ কাটানোর পথ খোঁজার দিকে?",
+      "শ্রদ্ধার সঙ্গে তাঁর নাম নেওয়ার বাইরে, এ সপ্তাহে তাঁকে সম্মান করা আমার জীবনে দেখতে কেমন হবে?",
+      "তাঁর সঙ্গে নাযিল হওয়া নূরের অনুসরণ কি আমি মন দিয়ে পড়ে আর সে অনুযায়ী আমল করে করি, নাকি শুধু কাছে রেখে দিয়ে?"
+    ],
+    "lessonEn": "Follow the unlettered Prophet ﷺ in what he commands and forbids, honour and support him, and live by the light sent down with him; the written mercy lies there.",
+    "lessonBn": "উম্মী নবী ﷺ যা আদেশ করেন আর যা নিষেধ করেন তাতে তাঁর অনুসরণ করুন, তাঁকে সম্মান ও সাহায্য করুন, আর তাঁর সঙ্গে নাযিল হওয়া নূর অনুযায়ী জীবন চালান। লিখে রাখা রহমত সেখানেই।"
   }
 };
 
