@@ -5463,6 +5463,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words After an Oath",
+          "bn": "শপথের পরে তিনটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-akhadhat-humu as-sayhatu mushriqin: so the cry seized them at sunrise. In the Arabic it is three words, and it is the moment the account of Lut (AS) in Surah al-Hijr has been moving towards since 15:61, when the messengers came to his family. Just before it, 15:72 swears by the life of the Prophet ﷺ that these people were wandering blindly in their intoxication. That oath, and the commentators' long discussion of swearing by anything other than Allah, belong to the page on 15:72 and are left there. This page keeps to the three words.",
+            "bn": "ফাআখাযাতহুমুস সাইহাতু মুশরিকীন: অতঃপর সূর্য ওঠার সময় গর্জন তাদের পাকড়াও করল। আরবিতে মাত্র তিনটি শব্দ। সূরা হিজরে লূত (আঃ)-এর কাহিনি ১৫:৬১ থেকে, যখন প্রেরিত দূতেরা তাঁর পরিবারের কাছে এলেন, এই মুহূর্তটির দিকেই এগোচ্ছিল। ঠিক আগে ১৫:৭২ আয়াতে নবী ﷺ-এর জীবনের শপথ করে বলা হয়েছে, এই লোকেরা নিজেদের নেশায় অন্ধের মতো ঘুরপাক খাচ্ছিল। সেই শপথ, আর আল্লাহ ছাড়া অন্য কিছুর নামে কসম খাওয়া নিয়ে মুফাসসিরদের দীর্ঘ আলোচনা, ১৫:৭২ আয়াতের পাতার বিষয়। সেগুলো সেখানেই থাকুক। এই পাতা তিনটি শব্দের মধ্যেই থাকবে।"
+          },
+          {
+            "en": "Al-Muyassar reads the two verses as a single sentence. He writes that the people of Lut were in deep heedlessness, wavering and persisting, hatta hallat bihim sa'iqat al-'adhab waqt shuruq ash-shams: until the thunderbolt of punishment came down upon them at the time of sunrise. His hatta, until, is the bridge. On his reading the blind wandering of 15:72 is not a separate scene. It is the state the people were in when the end arrived, and it lasted exactly until then. The Qur'an's own link is shorter still: one letter, fa, so.",
+            "bn": "মুয়াসসার দুটি আয়াতকে একটি বাক্য হিসেবে পড়েন। তিনি লেখেন, লূতের জাতি গভীর গাফলতিতে ডুবে ছিল, দোলাচলে ঘুরছিল আর সীমা ছাড়িয়ে যাচ্ছিল, হাত্তা হাল্লাত বিহিম সাইকাতুল আযাবি ওয়াকতা শুরূকিশ শামস: শেষে সূর্যোদয়ের সময় শাস্তির বজ্রাঘাত তাদের উপর নেমে এল। তাঁর 'হাত্তা', অর্থাৎ 'যতক্ষণ না', দুই আয়াতের মাঝে সেতু। এই পাঠে ১৫:৭২ আয়াতের অন্ধ ঘোরাঘুরি আলাদা কোনো দৃশ্য নয়। পরিণতি যখন এল, লোকেরা তখন ঠিক সেই অবস্থাতেই ছিল, আর অবস্থাটা চলেছিল ঠিক সেই মুহূর্ত পর্যন্ত। কুরআন নিজে দুই আয়াত জুড়েছে আরও ছোট করে: একটিমাত্র অক্ষর, ফা, অর্থাৎ 'অতঃপর'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Subject to Suffix",
+          "bn": "কর্তা থেকে জোড়া সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "Look at how the three words are built. Akhadhat is the verb, took or seized. Hum, them, is fastened to its end as the object. As-sayhatu, the cry, is the subject, and mushriqin closes the verse by describing the people at the moment they were seized. Six verses earlier, at 15:67, the same people opened their scene as the subject of a sentence of their own: wa ja'a ahlu al-madinati yastabshirun, and the people of the city came rejoicing. There they had a name, a verb and a mood.",
+            "bn": "তিনটি শব্দ কীভাবে গাঁথা, একবার দেখুন। আখাযাত ক্রিয়া, অর্থ ধরল বা পাকড়াও করল। তার শেষে কর্ম হিসেবে জুড়ে আছে হুম, তাদেরকে। আস-সাইহাতু, গর্জন, হলো কর্তা। আর শেষ শব্দ মুশরিকীন জানায়, পাকড়াও হওয়ার মুহূর্তে লোকগুলো কোন অবস্থায় ছিল। ছয়টি আয়াত আগে, ১৫:৬৭ আয়াতে, এই লোকেরাই নিজেদের দৃশ্য শুরু করেছিল নিজেদের বাক্যের কর্তা হয়ে: ওয়া জাআ আহলুল মাদীনাতি ইয়াসতাবশিরূন, আর শহরের লোকেরা আনন্দ করতে করতে এল। সেখানে তাদের নাম ছিল, নিজেদের ক্রিয়া ছিল, মনের একটা অবস্থাও ছিল।"
+          },
+          {
+            "en": "Here they have none of those. They are a pronoun at the end of someone else's verb. No commentator fetched for this verse remarks on the change, so what follows is a reader's note, not a report. From 15:67 to 15:71 the crowd acts: it comes, it presses at the door, it answers Lut (AS) with a rebuke. In 15:73 it is only acted upon. The grammar holds the turn of the whole story. Those who came to the door to have their way are, in three words, the ones who are seized.",
+            "bn": "এখানে এর কিছুই নেই। তারা এখন অন্যের ক্রিয়ার শেষে লেগে থাকা একটি সর্বনাম মাত্র। এই আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এই বদলের কথা তোলে না। তাই সামনের কথাগুলো পাঠকের নিজের পর্যবেক্ষণ, কারও উদ্ধৃতি নয়। ১৫:৬৭ থেকে ১৫:৭১ পর্যন্ত ভিড়টাই সব করে। তারা আসে, দরজায় চাপ দেয়, লূত (আঃ)-কে ধমক দিয়ে জবাব দেয়। ১৫:৭৩ আয়াতে তারা শুধু কাজের লক্ষ্য। গোটা কাহিনির মোড় ধরা আছে এই ব্যাকরণে। যারা নিজেদের খেয়াল মেটাতে দরজায় এসেছিল, মাত্র তিনটি শব্দে তারাই হয়ে গেল পাকড়াও হওয়া মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saved Before the Sound",
+          "bn": "শব্দের আগেই উদ্ধার"
+        },
+        "p": [
+          {
+            "en": "Lut (AS) is not in this verse, and as-Sa'di explains why in the sentence that leads into it. Once the messengers had made the people's state clear to him, he writes, zala 'an Lut ma kana yajiduhu min ad-diq wal-karb: the distress and anguish Lut had been feeling left him. He obeyed his Lord's command and travelled with his family by night, and they were saved. Only then does as-Sa'di turn to the others: wa amma ahl al-qarya, and as for the people of the town, the cry seized them at sunrise.",
+            "bn": "এই আয়াতে লূত (আঃ) নেই। কেন নেই, সা'দী তা বলে দেন আয়াতের ঠিক আগের বাক্যে। তিনি লেখেন, দূতেরা যখন তাঁকে লোকগুলোর আসল অবস্থা খুলে বললেন, যালা আন লূতিন মা কানা ইয়াজিদুহু মিনাদ দীকি ওয়াল কারব: লূত যে সংকট আর মনোকষ্টে ছিলেন, তা কেটে গেল। তিনি রবের আদেশ মেনে রাতের বেলা পরিবার নিয়ে বেরিয়ে পড়লেন, আর তাঁরা রক্ষা পেলেন। এর পরেই সা'দী অন্যদের কথায় আসেন: ওয়া আম্মা আহলুল কারইয়া, আর জনপদের লোকদের বেলায়, সূর্য ওঠার সময় গর্জন তাদের পাকড়াও করল।"
+          },
+          {
+            "en": "The command he obeyed stands earlier in the passage. In 15:65 Lut (AS) is told to set out with his family in a portion of the night, to follow behind them, and to let no one look back. Another surah says it outright. 54:34 reads: We sent upon them a storm of stones, except the family of Lut; najjaynahum bi-sahar, We saved them before dawn. So the verse does not describe a rescue at the last moment. The rescue had happened in the dark, before any sound was heard. The sunrise found only those who had stayed.",
+            "bn": "যে আদেশ তিনি মেনেছিলেন, তা এই অংশেরই আগের দিকে আছে। ১৫:৬৫ আয়াতে লূত (আঃ)-কে বলা হয়, রাতের একটা অংশ থাকতেই পরিবার নিয়ে বেরিয়ে পড়ুন, নিজে তাদের পেছনে চলুন, আর কেউ যেন পেছন ফিরে না তাকায়। আরেকটি সূরা কথাটা সরাসরি বলে দেয়। ৫৪:৩৪ আয়াতে আছে: আমি তাদের উপর পাথর-ছোড়া ঝড় পাঠালাম, লূতের পরিবার ছাড়া; নাজ্জাইনাহুম বিসাহার, তাদের আমি রাতের শেষ প্রহরে উদ্ধার করেছিলাম। কাজেই এ আয়াত শেষ মুহূর্তের কোনো উদ্ধারের ছবি নয়। উদ্ধার হয়ে গিয়েছিল অন্ধকারেই, কোনো শব্দ ওঠার আগে। সূর্য উঠে পেল কেবল তাদের, যারা থেকে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thunderbolt Named a Cry",
+          "bn": "বজ্রাঘাত, যার নাম গর্জন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the subject with a second noun: fa-akhadhat-hum sa'iqat al-'adhab, wa hiya as-sayha, the thunderbolt of the punishment seized them, and that is the cry. For him the two words name one event, the strike and the sound together. He then adds a note on usage: yuqal minhu, siha bihim, idha uhliku. From this word, he says, people say siha bihim, they were cried at, when a people have been destroyed.",
+            "bn": "কর্তা শব্দটির ব্যাখ্যায় তাবারী আরেকটি বিশেষ্য আনেন: ফাআখাযাতহুম সাইকাতুল আযাব, ওয়া হিয়াস সাইহা, শাস্তির বজ্রাঘাত তাদের পাকড়াও করল, আর সেটাই গর্জন। তাঁর কাছে দুটি শব্দ একই ঘটনার নাম, আঘাত আর আওয়াজ একসঙ্গে। এরপর তিনি শব্দটির ব্যবহার নিয়ে একটি কথা যোগ করেন: ইউকালু মিনহু, সীহা বিহিম, ইযা উহলিকূ। তিনি বলেন, এই শব্দ থেকেই লোকে বলে সীহা বিহিম, তাদের উপর হাঁক পড়ল, যখন কোনো জাতি ধ্বংস হয়ে যায়।"
+          },
+          {
+            "en": "Al-Muyassar uses at-Tabari's noun, sa'iqat al-'adhab, and fixes it at sunrise. Al-Qurtubi closes his comment with three words: wa as-sayha al-'adhab, and the cry is the punishment. In his gloss the cry is not a herald of the punishment; it is the punishment itself. Al-Baghawi's comment on this verse is a single line about the hour and gives no gloss of the noun. The commentators on 15:83, ten verses on, add their own words for the cry; that page sets them out, with the matching phrase in 41:17.",
+            "bn": "মুয়াসসার তাবারীর বিশেষ্যটিই নেন, সাইকাতুল আযাব, আর সময় বেঁধে দেন সূর্যোদয়ে। কুরতুবী তাঁর আলোচনা শেষ করেন তিনটি শব্দে: ওয়াস সাইহাতুল আযাব, গর্জনই শাস্তি। তাঁর ব্যাখ্যায় গর্জন শাস্তির আগাম ঘোষণা নয়, গর্জনটাই স্বয়ং শাস্তি। এই আয়াতে বাগাভীর মন্তব্য একটিমাত্র লাইন, তাও সময় নিয়ে, বিশেষ্যটির কোনো ব্যাখ্যা তাতে নেই। দশটি আয়াত পরে ১৫:৮৩ আয়াতে মুফাসসিরগণ গর্জনের জন্য নিজেদের শব্দ যোগ করেছেন। সেগুলো, আর ৪১:১৭ আয়াতে মিলে যাওয়া শব্দবন্ধটি, সেই আয়াতের পাতায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sound That Crashed",
+          "bn": "কড়কড়ে এক আওয়াজ"
+        },
+        "p": [
+          {
+            "en": "Of the commentators fetched for this verse, Ibn Kathir is the one who describes what was heard. In his Arabic text the cry is ma ja'ahum min as-sawt al-qasif 'inda shuruq ash-shams: what came to them of the crashing sound at sunrise. His abridged English commentary renders qasif as piercing. Neither describes the sound further. The page on 15:83, the matching verse about Thamud, found glosses there that say only what the cry was for; here one commentator says what it was like.",
+            "bn": "এই আয়াতের জন্য আনা মুফাসসিরদের মধ্যে কী শোনা গিয়েছিল, তার বর্ণনা দেন শুধু ইবন কাসীর। তাঁর আরবি তাফসীরে গর্জন হলো মা জাআহুম মিনাস সাওতিল কাসিফি ইনদা শুরূকিশ শামস: সূর্যোদয়ের সময় তাদের কাছে আসা কড়কড়ে আওয়াজ। তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরে কাসিফের অনুবাদ করা হয়েছে piercing, অর্থাৎ কান-ফাটানো। দুটির কোনোটিই আওয়াজের আর কোনো বিবরণ দেয় না। সামূদ সম্পর্কে মিলে যাওয়া আয়াত ১৫:৮৩-এর পাতায় দেখা গেছে, সেখানকার ব্যাখ্যাগুলো শুধু বলে গর্জন কীসের জন্য। এখানে একজন মুফাসসির বলছেন, তা কেমন ছিল।"
+          },
+          {
+            "en": "He also declines to separate the cry from what came with it. Wa dhalika ma'a raf' biladihim ila 'anan as-sama' thumma qalbiha: and that was together with their land being raised to the height of the sky and then overturned. The English adds the stones of sijjil and says that the discussion of sijjil in Surah Hud is a sufficient explanation. The overturning and the stones are the words of 15:74, and their readings are set out on that page and on 11:82. What belongs here is his ma'a, together with: on his reading the sound and the overturning are one moment, not two.",
+            "bn": "গর্জনকে তার সঙ্গের ঘটনা থেকে তিনি আলাদাও করেন না। ওয়া যালিকা মাআ রাফই বিলাদিহিম ইলা আনানিস সামা, সুম্মা কালবিহা: আর তা ঘটেছিল তাদের ভূখণ্ড আকাশের উচ্চতায় তুলে নিয়ে উল্টে দেওয়ার সঙ্গে সঙ্গে। ইংরেজি তাফসীর এর সঙ্গে সিজ্জীলের পাথরের কথা যোগ করে, আর বলে সূরা হূদে সিজ্জীল নিয়ে যে আলোচনা হয়েছে, তা-ই যথেষ্ট। উল্টে দেওয়া আর পাথর ১৫:৭৪ আয়াতের কথা, সেগুলোর ব্যাখ্যা সেই আয়াতের ও ১১:৮২ আয়াতের পাতায় আছে। এখানে যা দরকার, তা তাঁর 'মাআ' শব্দটি, অর্থাৎ 'সঙ্গে'। তাঁর পাঠে আওয়াজ আর উল্টে দেওয়া একই মুহূর্ত, দুটি আলাদা মুহূর্ত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only Here Is It a Cry",
+          "bn": "শুধু এখানেই গর্জনের নাম"
+        },
+        "p": [
+          {
+            "en": "The Qur'an tells the end of Lut's people in several surahs, and most of those tellings turn on stones: a rain of them in 7:84, 26:173 and 27:58, stones of sijjil in 11:82 and in this passage's next verse, a storm of them in 54:34. Searched across the whole text, the noun sayha appears in no other telling about this people. Surah Hud uses it twice, for Thamud at 11:67 and for Madyan at 11:94, but not for Lut's people. In the Qur'an's wording, al-Hijr is where Lut's people meet the cry.",
+            "bn": "লূতের জাতির পরিণতির কথা কুরআন কয়েকটি সূরায় বলেছে, আর তার বেশির ভাগ বর্ণনার কেন্দ্রে পাথর। ৭:৮৪, ২৬:১৭৩ ও ২৭:৫৮ আয়াতে পাথরের বৃষ্টি, ১১:৮২ আয়াতে আর এই অংশের পরের আয়াতে সিজ্জীলের পাথর, ৫৪:৩৪ আয়াতে পাথর-ছোড়া ঝড়। গোটা কুরআনে খুঁজলে দেখা যায়, এই জাতির আর কোনো বর্ণনায় সাইহা শব্দটি নেই। সূরা হূদ শব্দটি দুবার এনেছে, সামূদের জন্য ১১:৬৭ আয়াতে আর মাদইয়ানের জন্য ১১:৯৪ আয়াতে, কিন্তু লূতের জাতির জন্য নয়। কুরআনের ভাষায় লূতের জাতির সঙ্গে গর্জনের দেখা হয় সূরা হিজরেই।"
+          },
+          {
+            "en": "29:40 sets the cry beside the other ways the earlier peoples were taken: some were sent a storm of stones, some were seized by the cry, some were swallowed by the earth, and some were drowned. That verse does not pair each punishment with a people, and this page does not pair them either. 15:73 and 15:74 together give Lut's people both the sound and the stones, and Ibn Kathir, as the last section showed, sets the two in one moment. No commentator fetched here remarks on the choice of word; the observation is the reader's.",
+            "bn": "২৯:৪০ আয়াত আগের জাতিগুলোকে পাকড়াও করার নানা ধরনের পাশে গর্জনকেও রাখে: কারও উপর পাঠানো হয়েছিল পাথর-ছোড়া ঝড়, কাউকে পাকড়াও করেছিল গর্জন, কাউকে মাটি গিলে নিয়েছিল, কাউকে ডুবিয়ে দেওয়া হয়েছিল। কোন শাস্তি কোন জাতির, সে আয়াত তা আলাদা করে মেলায় না, এই পাতাও মেলাবে না। ১৫:৭৩ আর ১৫:৭৪ মিলে লূতের জাতির ভাগে পড়েছে আওয়াজ আর পাথর দুটোই। আর আগের অংশে যেমন দেখা গেল, ইবন কাসীর দুটিকে একই মুহূর্তে রাখেন। শব্দ বাছাইয়ের এ দিকটা নিয়ে এখানে আনা কোনো মুফাসসির কিছু বলেননি। পর্যবেক্ষণটা পাঠকের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Light Is Meant",
+          "bn": "কোন আলোর কথা বলা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "Mushriqin describes the people, not the sky. At-Tabari explains it as idh ashraqu, when they entered the sunrise, meaning when the sun rose, and parses it, like musbihin, as a hal, a word for the people's state at the moment they were seized: idha asbahu, wa idh ashraqu. Ibn Jurayj, whom he cites, says hina ashraqat ash-shams, when the sun rose. Al-Qurtubi gives the same grammar and compares the verb to asbahu and amsaw, they entered the morning and they entered the evening. This, he says, is what the verse means.",
+            "bn": "মুশরিকীন শব্দটি আকাশের নয়, মানুষের বর্ণনা। তাবারী এর ব্যাখ্যা দেন ইয আশরাকূ, যখন তারা সূর্যোদয়ে প্রবেশ করল, অর্থাৎ যখন সূর্য উঠল। মুসবিহীনের মতো এটিকেও তিনি হাল ধরেন, এমন শব্দ যা পাকড়াও হওয়ার মুহূর্তে মানুষগুলোর অবস্থা জানায়: ইযা আসবাহূ, ওয়া ইয আশরাকূ। তিনি ইবন জুরাইজের উক্তি আনেন: হীনা আশরাকাতিশ শামস, যখন সূর্য উঠল। কুরতুবীও একই ব্যাকরণ দেন, আর ক্রিয়াটিকে তুলনা করেন আসবাহূ ও আমসাও-এর সঙ্গে, তারা সকালে প্রবেশ করল, তারা সন্ধ্যায় প্রবেশ করল। তিনি বলেন, আয়াতে এটাই উদ্দেশ্য।"
+          },
+          {
+            "en": "Which light the word names, the commentators put in different ways, and this page does not choose between them. Ibn Kathir glosses shuruq as tulu', the sun coming up. Al-Baghawi says hina ada'at ash-shams, when the sun gave light. Al-Qurtubi records both senses as a pair, ashraqat for the sun shining and sharaqat for its rising, while noting a view that the two forms are dialects of one meaning. He also reports, as the view of others, that the light of dawn is meant rather than the sun. The page on 15:74 gives his note in full.",
+            "bn": "শব্দটি ঠিক কোন আলো বোঝায়, মুফাসসিরগণ তা ভিন্ন ভিন্নভাবে বলেন, আর এই পাতা তাঁদের মধ্যে কোনোটিকে বেছে নেবে না। ইবন কাসীর শুরূকের অর্থ বলেন তুলূ, সূর্যের উঠে আসা। বাগাভী বলেন হীনা আদাআতিশ শামস, যখন সূর্য আলো দিল। কুরতুবী দুটি অর্থই জোড়া হিসেবে লেখেন: আশরাকাত মানে সূর্যের আলো ছড়ানো, শারাকাত মানে উদয়। সঙ্গে এ মতটিও জানান যে দুটি একই অর্থের দুই আঞ্চলিক রূপ। আরেকটি মতও তিনি অন্যদের নামে উল্লেখ করেন: এখানে সূর্য নয়, ভোরের আলো বোঝানো হয়েছে। তাঁর পুরো আলোচনা ১৫:৭৪ আয়াতের পাতায় আছে।"
+          },
+          {
+            "en": "That page also carries the question this word raises inside the surah. 15:66 decreed that the last of these people would be cut off musbihin, at morning, and here the cry comes mushriqin. Al-Baghawi answers in one line, and al-Qurtubi reports the same as one view: the punishment began when they entered the morning and was completed when they entered the sunrise. That reconciliation is read on those pages and not repeated here. As-Sa'di adds something about the hour that none of the others says, and it needs its own space.",
+            "bn": "এই শব্দ সূরার ভেতরে যে প্রশ্ন তোলে, সেটিও ওই পাতায় আছে। ১৫:৬৬ আয়াতে ফয়সালা হয়েছিল, এই লোকদের শেষজন পর্যন্ত কেটে ফেলা হবে মুসবিহীন, সকালে। অথচ এখানে গর্জন আসে মুশরিকীন অবস্থায়। বাগাভী এর জবাব দেন এক লাইনে, আর কুরতুবীও একটি মত হিসেবে একই কথা আনেন: শাস্তি শুরু হয়েছিল তারা যখন সকালে প্রবেশ করল, আর পূর্ণ হয়েছিল যখন সূর্যোদয়ে প্রবেশ করল। এই সমন্বয় ওই পাতাগুলোতে পড়া হয়েছে, এখানে আর পুনরাবৃত্তি নয়। তবে সময় নিয়ে সা'দী এমন একটি কথা যোগ করেন যা আর কেউ বলেননি। সেটির জন্য আলাদা জায়গা দরকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Harder Hour",
+          "bn": "যে প্রহর আরও কঠিন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di glosses mushriqin as waqt shuruq ash-shams, the time of sunrise, and then adds a clause of his own: hina kanat al-'uquba 'alayhim ashadd, when the punishment upon them was harsher. He does not say why that hour made it harsher, and no other commentator fetched for this verse says anything like it, so the clause is reported as his. It does show where his attention lies. For him the hour is not only a time on the clock; it is part of the weight of what happened.",
+            "bn": "সা'দী মুশরিকীনের অর্থ বলেন ওয়াকতা শুরূকিশ শামস, সূর্যোদয়ের সময়। তারপর নিজের একটি বাক্যাংশ যোগ করেন: হীনা কানাতিল উকূবাতু আলাইহিম আশাদ্দ, যখন তাদের উপর শাস্তি ছিল আরও কঠিন। সেই প্রহরে কেন শাস্তি কঠিনতর ছিল, তা তিনি বলেন না। এই আয়াতের জন্য আনা আর কোনো মুফাসসিরও এমন কিছু বলেননি। তাই কথাটি তাঁর নামেই রইল। তবে এতে বোঝা যায় তাঁর মনোযোগ কোথায়। তাঁর কাছে প্রহরটি কেবল ঘড়ির একটি সময় নয়, যা ঘটেছিল তার ভারেরও অংশ।"
+          },
+          {
+            "en": "The Qur'an uses this noun for other moments, and two of them sit close to the blind wandering of 15:72. In 36:49 those who deny await only a single cry that will seize them while they are disputing, with the same verb, akhadha. In 63:4 the hypocrites think that every cry is aimed at them. No commentator fetched here joins these verses; this is a reader's note. One group hears a threat in every sound. Another hears no warning at all, until the one sound that ends all hearing. Neither state is safety.",
+            "bn": "কুরআন এই বিশেষ্যটি আরও কিছু মুহূর্তের জন্য ব্যবহার করেছে, আর তার দুটি ১৫:৭২ আয়াতের অন্ধ ঘোরাঘুরির খুব কাছাকাছি। ৩৬:৪৯ আয়াতে অস্বীকারকারীরা অপেক্ষা করছে কেবল একটি গর্জনের, যা তাদের পাকড়াও করবে যখন তারা ঝগড়ায় ব্যস্ত। ক্রিয়াটি এখানেও সেই আখাযা। ৬৩:৪ আয়াতে মুনাফিকরা যেকোনো হাঁককে নিজেদের বিরুদ্ধে ভাবে। এখানে আনা কোনো মুফাসসির এই আয়াতগুলো মেলাননি, এটি পাঠকের নিজের ভাবনা। এক দল প্রতিটি শব্দে বিপদ শোনে। আরেক দল কোনো সতর্কবাণীই শোনে না, যতক্ষণ না সেই শব্দটি আসে যার পরে আর কিছু শোনার থাকে না। দুটির কোনোটিই নিরাপত্তা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Morning, Not a Mandate",
+          "bn": "এক সকালের কথা, হুকুম নয়"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it, and none is offered here. A limit needs saying in plain words as well. The verse describes what the text describes: one people of the past, warned by their prophet and seized by a cry on one morning, by Allah's decree. It licenses nothing against any living person or community. It gives no reader the right to scorn, threaten or harm anyone on its strength, and no one the standing to declare that a disaster striking people today is this verse returning.",
+            "bn": "এই আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, তাই এখানেও কোনো হাদীস দেওয়া হলো না। আরেকটি সীমার কথাও সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বলে, যতটুকু কুরআনের বাক্যে আছে: অতীতের একটি জাতি, যাদের তাদের নবী সতর্ক করেছিলেন, আর আল্লাহর ফয়সালায় এক সকালে একটি গর্জন যাদের পাকড়াও করেছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এর জোরে কাউকে ঘৃণা করা, হুমকি দেওয়া বা কারও ক্ষতি করার অধিকার কোনো পাঠকের নেই। আজ মানুষের উপর আসা কোনো দুর্যোগকে এই আয়াতের পুনরাবৃত্তি বলে ঘোষণা করার অধিকারও কারও নেই।"
+          },
+          {
+            "en": "What the verse leaves is a question about hearing. The people of the city had a long night: a crowd arriving glad, a door pressed upon, a host pleading for his guests, a rebuke thrown back at him. The verse that ends that night has no speech in it at all, only a sound. What am I so absorbed in that a warning would not reach me? Which reminder have I heard so often that it no longer registers? And when I read of a people seized at sunrise, do I look for them in the story, or for myself, while my own night still has room to turn?",
+            "bn": "আয়াতটি শেষে রেখে যায় শোনা নিয়ে একটি প্রশ্ন। শহরের লোকদের রাতটা ছিল দীর্ঘ। খুশিমনে ভিড় এসেছে, দরজায় চাপ পড়েছে, এক মেজবান তাঁর মেহমানদের জন্য মিনতি করেছেন, আর জবাবে ধমক ফিরে এসেছে। যে আয়াত সেই রাতের ইতি টানে, তাতে কারও কোনো কথা নেই, আছে শুধু একটা শব্দ। কোন জিনিসে আমি এতটা ডুবে আছি যে সতর্কবাণী আমার কাছে পৌঁছাবে না? কোন উপদেশ এত বার শুনেছি যে এখন আর তা মনে দাগ কাটে না? আর সূর্যোদয়ে পাকড়াও হওয়া এক জাতির কথা পড়ে আমি কি কাহিনিতে তাদের খুঁজি, নাকি নিজেকে, যখন আমার নিজের রাতে ফিরে আসার সময় এখনো বাকি?"
+          }
+        ]
+      }
+    ]
+  },
   "15:74": {
     "sections": [
       {

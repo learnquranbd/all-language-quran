@@ -46577,6 +46577,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Name the facts of your situation honestly, but do not let them close the door: bring your wonder to Allah as a question, and let His answer come.",
     "lessonBn": "নিজের অবস্থার বাস্তবতা সৎভাবে স্বীকার করুন, কিন্তু তা দিয়ে দরজা বন্ধ করে দেবেন না। বিস্ময়টুকু প্রশ্ন হয়ে আল্লাহর কাছে যাক, আর তাঁর উত্তর আসতে দিন।"
+  },
+  "15:73": {
+    "reflectionEn": "For six verses the people of the city fill the scene. They come to Lut's door glad at the news, they press on it, and they will not hear him. The verse before says they were wandering blindly in their intoxication. Then their whole ending takes three Arabic words: so the cry seized them at sunrise. Those who arrived as the subject of every sentence are now only a pronoun at the end of a verb. The night they spent so busily had a morning, and it was not theirs. This is a story of a people of the past, not a verdict on anyone alive. It leaves me one question: what am I so absorbed in that a warning would not reach me?",
+    "reflectionBn": "ছয়টি আয়াত জুড়ে দৃশ্যটা দখল করে রাখে শহরের লোকেরা। খবর পেয়ে তারা খুশিমনে লূতের দরজায় আসে, চাপ দেয়, তাঁর কোনো কথাই কানে তোলে না। আগের আয়াত বলে, তারা নিজেদের নেশায় অন্ধের মতো ঘুরপাক খাচ্ছিল। তারপর তাদের গোটা পরিণতি শেষ হয় আরবি তিনটি শব্দে: অতঃপর সূর্য ওঠার সময় গর্জন তাদের পাকড়াও করল। যারা প্রতিটি বাক্যের কর্তা হয়ে এসেছিল, এখানে তারা কেবল একটি ক্রিয়ার শেষে জোড়া লাগানো সর্বনাম। যে রাত তারা এত ব্যস্ততায় কাটাল, তারও একটা সকাল ছিল, আর সে সকাল তাদের ছিল না। এ অতীতের এক জাতির কাহিনি, আজকের কারও উপর রায় নয়। আমার জন্য এটি রেখে যায় একটিই প্রশ্ন: কোন জিনিসে আমি এমন ডুবে আছি যে কোনো সতর্কবাণী আমার কাছে পৌঁছাবে না?",
+    "pointsEn": [
+      "What am I so absorbed in right now that a warning, even a clear one, would not reach me?",
+      "Which reminder have I heard so many times that it no longer sounds like anything?",
+      "Do I take the noise and approval of the people around me as proof that nothing is wrong?",
+      "If my own night of heedlessness ended at tomorrow's sunrise, what would I wish I had turned from before it?",
+      "When I read of a people seized at sunrise, do I look for others in the story, or for myself?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে কোন জিনিসে আমি এতটা ডুবে আছি যে স্পষ্ট সতর্কবাণীও আমার কাছে পৌঁছাবে না?",
+      "কোন উপদেশ এত বার শুনেছি যে এখন আর তা কানে কিছুই মনে হয় না?",
+      "চারপাশের মানুষের হইচই আর সায় দেখে কি আমি ধরে নিই যে কোথাও কোনো গলদ নেই?",
+      "গাফলতির এই রাত যদি কালকের সূর্যোদয়েই শেষ হয়ে যায়, তার আগে কোন জিনিস থেকে ফিরে আসতে না পারার আফসোস আমার থাকবে?",
+      "সূর্যোদয়ে পাকড়াও হওয়া এক জাতির কথা পড়ে আমি কি কাহিনিতে অন্যদের খুঁজি, নাকি নিজেকে?"
+    ],
+    "lessonEn": "Do not mistake a long night of heedlessness for safety. An ending can come in a few words, so heed the warning while there is still time to turn.",
+    "lessonBn": "গাফলতির দীর্ঘ রাতকে নিরাপত্তা ভেবে ভুল করবেন না। পরিণতি আসতে পারে অল্প কয়েকটি শব্দে, তাই ফিরে আসার সময় থাকতেই সতর্কবাণীতে কান দিন।"
   }
 };
 
