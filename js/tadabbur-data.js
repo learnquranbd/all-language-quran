@@ -44579,6 +44579,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep kinship and your word whether or not you hold the upper hand, let your tongue say what your heart means, and never condemn all where the verse says most.",
     "lessonBn": "পাল্লা আপনার দিকে থাকুক বা না থাকুক, আত্মীয়তার হক আর দেওয়া কথা রাখুন। মুখে তা-ই বলুন যা মনে আছে, আর আয়াত যেখানে অধিকাংশ বলে, সেখানে সবাইকে দোষী করবেন না।"
+  },
+  "8:60": {
+    "reflectionEn": "The verse before this one promises that those who reject will not escape Allah, and still this one hands the believers work: make ready what you are able. Not what the other side has, only what is within your reach. Strength is left without a list, and horses tied and waiting are named beside it, kept so that harm thinks twice before it comes. Then the verse turns to money, as if to say that readiness has a cost and the cost is not lost: whatever is spent in Allah's path comes back in full. Where do I leave things to the last hour and call it trust? What am I preparing now for a need I can already see coming?",
+    "reflectionBn": "আগের আয়াতে প্রতিশ্রুতি এসেছে, যারা অস্বীকার করে তারা আল্লাহকে এড়িয়ে যেতে পারবে না। তবু এ আয়াত মুমিনদের হাতে কাজ তুলে দেয়: যতটুকু পারো, প্রস্তুত রাখো। প্রতিপক্ষের যা আছে তা নয়, নিজের নাগালে যা আছে ততটুকুই। শক্তির কোনো তালিকা দেওয়া হয়নি। তার পাশে নাম এসেছে বেঁধে রাখা, তৈরি থাকা ঘোড়ার, যাতে ক্ষতি আসার আগে দুবার ভাবে। তারপর আয়াতটি টাকার কথায় আসে। যেন বলছে, প্রস্তুতির খরচ আছে, কিন্তু সে খরচ হারিয়ে যায় না: আল্লাহর পথে যা ব্যয় হয়, তা পুরোপুরি ফিরে আসে। কোন কাজ আমি শেষ মুহূর্তের জন্য ফেলে রাখি আর তার নাম দিই তাওয়াক্কুল? যে প্রয়োজন আসছে বলে এখনই দেখতে পাচ্ছি, তার জন্য আজ কী প্রস্তুত করছি?",
+    "pointsEn": [
+      "Which duty have I left undone while telling myself that Allah will see to it anyway?",
+      "Do I measure my effort against what others have, or against what is actually within my reach?",
+      "What need can I already see coming this year, and what have I set aside for it?",
+      "When I keep something useful, a skill, a tool, some savings, do I know why I keep it, and would that reason stand before Allah?",
+      "Is there money I spent for Allah's sake that I still quietly count as lost?"
+    ],
+    "pointsBn": [
+      "কোন দায়িত্ব আমি ফেলে রেখেছি, আর মনকে বুঝিয়েছি যে আল্লাহ তো দেখবেনই?",
+      "আমার চেষ্টাকে আমি মাপি অন্যের কী আছে তা দিয়ে, নাকি আমার নাগালে সত্যিই কী আছে তা দিয়ে?",
+      "এ বছর কোন প্রয়োজন আসছে বলে আগেই দেখতে পাচ্ছি, আর তার জন্য কী আলাদা করে রেখেছি?",
+      "কোনো কাজের জিনিস যখন রেখে দিই, কোনো দক্ষতা, কোনো হাতিয়ার, কিছু সঞ্চয়, আমি কি জানি কেন রাখছি? সে কারণ কি আল্লাহর সামনে টিকবে?",
+      "আল্লাহর জন্য যে টাকা খরচ করেছি, তার কোনোটা কি এখনো মনে মনে লোকসানের খাতায় লিখে রেখেছি?"
+    ],
+    "lessonEn": "Trust does not excuse you from preparing: make ready what you can before the need arrives, keep your reason for it clean, and count nothing spent for Allah as lost.",
+    "lessonBn": "তাওয়াক্কুল প্রস্তুতি থেকে ছুটি দেয় না। প্রয়োজন আসার আগেই সাধ্যমতো তৈরি থাকুন, উদ্দেশ্য খাঁটি রাখুন, আর আল্লাহর জন্য খরচ করা কিছুকেই লোকসান ভাববেন না।"
   }
 };
 

@@ -4863,6 +4863,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:60": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ready Before the Need",
+          "bn": "প্রয়োজনের আগেই তৈরি"
+        },
+        "p": [
+          {
+            "en": "Wa-a'iddu lahum ma-stata'tum: and make ready for them whatever you are able. The verse follows 8:59, which tells those who disbelieve not to imagine they have got away. At-Tabari takes lahum to mean the people just described, disbelievers who had a pact with the believers and whose treachery was feared; the ruling on that fear belongs to 8:58. Al-Baghawi defines i'dad as taking a thing in hand for the time it will be needed.",
+            "bn": "ওয়া আইদ্দূ লাহুম মাসতাতা'তুম: আর তাদের জন্য যতটুকু পারো প্রস্তুত রাখো। আয়াতটি এসেছে ৮:৫৯-এর পরে, যেখানে কাফিরদের বলা হয়েছে, তারা যেন না ভাবে যে পার পেয়ে গেছে। তাবারীর মতে লাহুম বলতে একটু আগে বর্ণিত লোকদের বোঝানো হয়েছে: যে কাফিরদের সঙ্গে মুমিনদের চুক্তি ছিল আর যাদের বিশ্বাসঘাতকতার আশঙ্কা ছিল। সেই আশঙ্কার বিধান ৮:৫৮-এর বিষয়। বাগাভীর সংজ্ঞায় ই'দাদ মানে দরকারের সময়ের জন্য কোনো জিনিস আগে থেকে হাতে নিয়ে রাখা।"
+          },
+          {
+            "en": "Al-Qurtubi starts from the question the command raises. Had Allah willed, He could have routed the enemy with a word, with spittle in their faces or a handful of dust, as the Messenger ﷺ had done; but He willed to test some people by means of others. So the order to prepare comes, as he puts it, after taqwa has been set first. Whatever you set aside, good for a friend or harm for an enemy, he counts as your provision.",
+            "bn": "কুরতুবী শুরু করেন এ হুকুম যে প্রশ্ন জাগায় তা দিয়ে। আল্লাহ চাইলে একটি কথায়, মুখে থুথু ছিটিয়ে কিংবা এক মুঠো ধুলো দিয়েই শত্রুকে হটিয়ে দিতে পারতেন, যেমন রাসূলুল্লাহ ﷺ করেছিলেন। কিন্তু তিনি চেয়েছেন মানুষকে একে অপরের মাধ্যমে পরীক্ষা করতে। তাই কুরতুবীর ভাষায়, তাকওয়াকে আগে বসানোর পরেই প্রস্তুতির হুকুম এসেছে। বন্ধুর ভালোর জন্য বা শত্রুর মোকাবিলার জন্য যা কিছু জমিয়ে রাখা হয়, তাঁর মতে সবই প্রস্তুতির মধ্যে পড়ে।"
+          },
+          {
+            "en": "Ma-stata'tum sets the measure; Ibn Kathir glosses it as however much is possible for you. Ma'arif al-Qur'an reads a hint in the restriction: success does not depend on matching the quantity and quality of the adversary's equipment; it is enough to gather what can be gathered, and Allah's help then goes with it. The yardstick is the believers' own capacity, not the other side's.",
+            "bn": "মাসতাতা'তুম শব্দটি মাপ ঠিক করে দেয়। ইবন কাসীরের ব্যাখ্যায়: যতটুকু তোমাদের পক্ষে সম্ভব। মাআরিফুল কুরআন এই শর্তে একটি ইঙ্গিত দেখে। সাফল্যের জন্য প্রতিপক্ষের সমান পরিমাণ আর সমান মানের সরঞ্জাম জরুরি নয়। যা জোগাড় করা যায় তা জড়ো করাই যথেষ্ট, তারপর আল্লাহর সাহায্য সঙ্গে থাকে। মাপকাঠি তাই মুমিনদের নিজেদের সামর্থ্য, অন্য পক্ষের ভাণ্ডার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength Left Without a List",
+          "bn": "তালিকাহীন শক্তি"
+        },
+        "p": [
+          {
+            "en": "Min quwwatin: of strength, left indefinite. At-Tabari explains it as whatever you can prepare of the equipment that gives you strength over them, weapons and horses; he relays as-Suddi: of weapons. Al-Qurtubi relays Ibn 'Abbas: weapons and bows. At-Tabari also keeps a small scene: a man met Mujahid in Makkah as he was getting ready for a campaign, a large sack beside him, and Mujahid said: this is part of strength. 'Ikrima is relayed with a narrower gloss.",
+            "bn": "মিন কুওয়াতিন: শক্তি থেকে, আর বিশেষ্যটি অনির্দিষ্ট। তাবারীর ব্যাখ্যায়, তাদের বিরুদ্ধে শক্তি জোগায় এমন যত সরঞ্জাম প্রস্তুত করতে পারো, অস্ত্র ও ঘোড়া। তিনি সুদ্দীর কথা আনেন: অস্ত্র। কুরতুবী আনেন ইবন আব্বাস (রাঃ)-এর কথা: অস্ত্র আর ধনুক। তাবারী একটি ছোট দৃশ্যও রেখেছেন। মক্কায় এক লোক মুজাহিদের সঙ্গে দেখা করল। তিনি তখন অভিযানের প্রস্তুতি নিচ্ছিলেন, পাশে একটি বড় বস্তা। মুজাহিদ বললেন: এটাও শক্তির অংশ। ইকরিমার নামে আরও সংকীর্ণ একটি ব্যাখ্যাও বর্ণিত আছে।"
+          },
+          {
+            "en": "As-Sa'di widens the word as far as it goes: everything you can muster of strength of mind and body and kinds of weapons, and with them sound judgement and policy that turn harm away, learning to shoot, courage and planning. On his reading the indefinite noun reaches well beyond hardware. A council that thinks clearly and a person who keeps calm stand in the same verse as a bow.",
+            "bn": "সা'দী শব্দটিকে যতদূর যায় ছড়িয়ে দেন: বুদ্ধির ও শরীরের যত শক্তি জোগাড় করা যায়, নানা রকম অস্ত্র, আর তার সঙ্গে সঠিক মতামত ও নীতি, যা ক্ষতি ঠেকায়, তীর ছোড়া শেখা, সাহস আর পরিকল্পনা। তাঁর পাঠে অনির্দিষ্ট এই বিশেষ্য সরঞ্জামে আটকে থাকে না। স্থির মাথায় ভাবতে পারে এমন পরামর্শসভা আর শান্ত থাকতে পারে এমন মানুষও একই আয়াতে ধনুকের পাশে দাঁড়ায়।"
+          },
+          {
+            "en": "At-Tabari's own verdict: Allah commanded the believers to prepare the gear of the struggle and whatever would strengthen them, weapons, shooting and the rest, and the tethering of horses. There is no ground, he says, for holding one meaning of strength intended to the exclusion of another, since Allah made the command general. The obvious objection follows, and he raises it himself.",
+            "bn": "তাবারীর নিজের সিদ্ধান্ত: আল্লাহ মুমিনদের হুকুম দিয়েছেন সংগ্রামের সরঞ্জাম আর শক্তি জোগায় এমন সবকিছু প্রস্তুত রাখতে, অস্ত্র, তীর ছোড়া ইত্যাদি, আর ঘোড়া বেঁধে রাখা। তাঁর মতে শক্তির একটি অর্থকে বাদ দিয়ে অন্যটিকে উদ্দেশ্য বলার কোনো ভিত্তি নেই, কারণ আল্লাহ হুকুমটি ব্যাপক রেখেছেন। স্বাভাবিক আপত্তিটা এরপর আসে, আর তিনি নিজেই তা তোলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Times From the Pulpit",
+          "bn": "মিম্বর থেকে তিনবার"
+        },
+        "p": [
+          {
+            "en": "The objection is a hadith. Sahih Muslim (1917) records it from 'Uqba b. 'Amir: \"It has been narrated on the authority of Ibn Amir who said: I heard the Messenger of Allah (ﷺ) say-and he was delivering a sermon from the pulpit: Prepare to meet them with as much strength as you can afford. Beware, strength consists in archery. Beware, strength consists in archery. Beware, strength consists in archery.\" Ibn Kathir notes that Muslim, Abu Dawud and Ibn Majah all carry it from Ibn Wahb, and al-Baghawi brings it through his own chain to Muslim.",
+            "bn": "আপত্তিটা আসে একটি হাদীস থেকে। সহীহ মুসলিম (১৯১৭) উকবা ইবন আমির (রাঃ) থেকে তা বর্ণনা করেছে: \"আমি রাসূলুল্লাহ ﷺ-কে মিম্বরে দাঁড়িয়ে বলতে শুনেছি: 'আর তাদের মোকাবিলায় যথাসাধ্য শক্তি প্রস্তুত রাখো।' জেনে রাখো, শক্তি হলো তীর ছোড়া। জেনে রাখো, শক্তি হলো তীর ছোড়া। জেনে রাখো, শক্তি হলো তীর ছোড়া।\" (আমাদের অনুবাদ) ইবন কাসীর জানান, মুসলিম, আবু দাউদ ও ইবন মাজাহ তিনজনই এটি ইবন ওয়াহবের সূত্রে এনেছেন। বাগাভী নিজের সনদে মুসলিম পর্যন্ত পৌঁছে হাদীসটি উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Does the Prophet ﷺ then narrow the word to shooting? At-Tabari answers that the report shows no such restriction: it says strength is shooting, and does not say \"and nothing else\". Shooting is one meaning of strength; so are the sword and the spear, and whatever helps as much or more. He adds that the chain by which the report reached him is weak. That remark concerns his own routes, some through a man left unnamed, one through Ibn Lahi'a; Muslim's chain, from 'Amr b. al-Harith to Thumama b. Shufayy, is not among them.",
+            "bn": "তাহলে কি নবী ﷺ শব্দটিকে তীর ছোড়ায় সীমিত করলেন? তাবারীর জবাব: বর্ণনায় এমন কোনো সীমা নেই। তাতে বলা হয়েছে শক্তি হলো তীর ছোড়া, বলা হয়নি \"আর কিছু নয়\"। তীর ছোড়া শক্তির একটি অর্থ। তলোয়ার আর বর্শাও শক্তি, আর যা কিছু সমান বা বেশি কাজে আসে। তিনি যোগ করেন, যে সনদে বর্ণনাটি তাঁর কাছে পৌঁছেছে তা দুর্বল। এ মন্তব্য তাঁর নিজের সূত্রগুলো নিয়ে: কয়েকটিতে আছে এক নামহীন লোক, একটিতে ইবন লাহীআ। আমর ইবনুল হারিস থেকে সুমামা ইবন শুফাই হয়ে মুসলিমের যে সনদ, তা এর মধ্যে নেই।"
+          },
+          {
+            "en": "Al-Qurtubi asks why horses and shooting are named at all, when strength would have covered them. Horses were the root of warfare, the strongest of strength and the fortresses of their riders, so the verse named them to honour them, and Allah, he says, swore by their dust, citing al-'Adiyat (100:1). Arrows were among the most effective weapons, so the Prophet ﷺ singled them out. He compares 2:98, where Jibril and Mika'il are named after the angels.",
+            "bn": "কুরতুবী প্রশ্ন তোলেন: শক্তি শব্দটিই তো সব ধরে রাখত, তবে ঘোড়া আর তীর ছোড়ার নাম আলাদা করে এল কেন? তাঁর জবাব, ঘোড়া ছিল যুদ্ধের মূল ভিত্তি, শক্তির মধ্যে সবচেয়ে বড় শক্তি, আরোহীর দুর্গ। তাই সম্মান দিতে আয়াত তার নাম নিয়েছে। তাঁর ভাষায় আল্লাহ তাদের ধুলোর শপথ করেছেন, আর এখানে তিনি সূরা আল-আদিয়াত (১০০:১) উদ্ধৃত করেন। তীর ছিল সবচেয়ে কার্যকর অস্ত্রগুলোর একটি, তাই নবী ﷺ তা আলাদা করে বলেছেন। তিনি তুলনা টানেন ২:৯৮-এর সঙ্গে, যেখানে ফেরেশতাদের পরে জিবরীল ও মীকাঈলের নাম আলাদা করে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Horses Kept, and Why",
+          "bn": "ঘোড়া রাখা, আর কেন রাখা"
+        },
+        "p": [
+          {
+            "en": "Wa-min ribati l-khayl: and of tethered horses. Al-Baghawi explains it as tying horses and keeping them for campaigns. Ma'arif al-Qur'an notes that ribat can mean the tying or the horses tied; either way, horses bred, trained and held ready. Al-Qurtubi records a plural reading, rubut, from al-Hasan, 'Amr b. Dinar and Abu Haywa, and relays from Ibn Zayd that a ribat is five horses and upwards. Murabata, he adds, is keeping them tied facing the enemy.",
+            "bn": "ওয়া মিন রিবাতিল খাইল: আর বেঁধে রাখা ঘোড়া থেকে। বাগাভীর ব্যাখ্যায়, অভিযানের জন্য ঘোড়া বেঁধে রাখা আর পুষে রাখা। মাআরিফুল কুরআন জানায়, রিবাত মানে বাঁধাও হতে পারে, বাঁধা ঘোড়াও। দুই অর্থেই কথা একটাই: ঘোড়া লালন করা, প্রশিক্ষণ দেওয়া, তৈরি রাখা। কুরতুবী বহুবচনে রুবুত পাঠটি উল্লেখ করেন হাসান, আমর ইবন দীনার ও আবু হাইওয়ার সূত্রে। ইবন যায়দ থেকে আনেন, এক রিবাত মানে পাঁচ বা তার বেশি ঘোড়া। আর তিনি বলেন, মুরাবাতা হলো শত্রুর মুখোমুখি ঘোড়া বেঁধে রাখা।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi both bring a hadith from al-Bukhari on horses. Sahih al-Bukhari (2852) records: \"Narrated `Urwa Al-Bariqi: The Prophet (ﷺ) said, 'Good will remain (as a permanent quality) in the foreheads of horses (for Jihad) till the Day of Resurrection, for they bring about either a reward (in the Hereafter) or (war) booty (in this world).'\" The good is tied to the forelock, the part of the horse that goes first, and it lasts as long as the world lasts.",
+            "bn": "ইবন কাসীর ও বাগাভী দুজনেই ঘোড়া নিয়ে বুখারীর একটি হাদীস আনেন। সহীহ বুখারী (২৮৫২) উরওয়া আল-বারিকী (রাঃ) থেকে বর্ণনা করে, নবী ﷺ বলেছেন: \"ঘোড়ার কপালের কেশগুচ্ছে কল্যাণ বাঁধা থাকবে কিয়ামতের দিন পর্যন্ত: সওয়াব আর গনীমত।\" (আমাদের অনুবাদ) কল্যাণ বাঁধা আছে কপালের চুলে, ঘোড়ার যে অংশ সবার আগে এগিয়ে যায়। আর তা টিকে থাকবে যতদিন দুনিয়া টিকে আছে।"
+          },
+          {
+            "en": "Al-Bukhari also records from Abu Hurayra (2853) that whoever keeps a horse in Allah's cause, out of faith in Allah and belief in His promise, will find its fodder, water, dung and urine in his scale on the Day of Resurrection. Another narration (2860), which Ibn Kathir and al-Baghawi relay through Malik, says horses are kept for reward, for shelter, or as a burden of sin, the last for the man who keeps one for pride, pretence and hostility to the Muslims. The same horse on the same rope can be any of the three.",
+            "bn": "বুখারী আবু হুরাইরা (রাঃ) থেকে আরও বর্ণনা করেন (২৮৫৩): যে আল্লাহর প্রতি ঈমান আর তাঁর প্রতিশ্রুতিতে বিশ্বাস নিয়ে আল্লাহর পথে ঘোড়া রাখে, কিয়ামতের দিন সে ঘোড়ার খাবার, পানি, গোবর ও প্রস্রাব তার আমলের পাল্লায় পাবে। আরেক বর্ণনায় (২৮৬০), যা ইবন কাসীর ও বাগাভী মালিকের সূত্রে আনেন, ঘোড়া রাখা হয় সওয়াবের জন্য, আড়ালের জন্য, অথবা তা হয় গুনাহের বোঝা। শেষটি সেই লোকের, যে অহংকার, লোকদেখানো আর মুসলমানদের প্রতি শত্রুতার জন্য ঘোড়া রাখে। একই দড়িতে বাঁধা একই ঘোড়া তিনটির যেকোনোটি হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear Meant to Deter",
+          "bn": "ভয়, যা হাত থামায়"
+        },
+        "p": [
+          {
+            "en": "Turhibuna bihi 'aduwwa llahi wa-'aduwwakum: by which you strike fear into the enemy of Allah and your enemy. Al-Baghawi and Ibn Kathir gloss turhibun as you make afraid; at-Tabari says the fear comes from the act of preparing itself, and gives the verb's forms with a line from Tufayl al-Ghanawi. He also carries reports that Ibn 'Abbas glossed and read the word differently; they are noted here, not built on. Al-Muyassar calls these enemies the ones lying in wait.",
+            "bn": "তুরহিবূনা বিহী আদুওয়াল্লাহি ওয়া আদুওয়াকুম: যার দ্বারা তোমরা ভীত করবে আল্লাহর শত্রু আর তোমাদের শত্রুকে। বাগাভী ও ইবন কাসীর তুরহিবূন-এর অর্থ করেন: তোমরা ভয় দেখাবে। তাবারীর পাঠে ভয়টা আসে প্রস্তুতি নেওয়ার কাজ থেকেই। তিনি ক্রিয়াটির রূপগুলো দেখান, আর কবি তুফাইল আল-গানাবীর একটি পঙ্‌ক্তি উদ্ধৃত করেন। ইবন আব্বাস (রাঃ) শব্দটির ভিন্ন ব্যাখ্যা ও ভিন্ন পাঠ করতেন, এমন বর্ণনাও তাবারী আনেন। এখানে শুধু তার উল্লেখ, এর উপর কিছু দাঁড় করানো হচ্ছে না। মুয়াসসারের ভাষায় এ শত্রুরা ওত পেতে আছে।"
+          },
+          {
+            "en": "The verse names its own purpose, and it is not the fight. Bihi, by it: the readiness itself holds the enemy back. As-Sa'di describes this enemy as striving to destroy the believers and undo their religion. Ma'arif al-Qur'an says the real purpose of gathering strength is not an exercise in killing and being killed but to fill the opposing side with awe, so that it is held in check. On this reading strength is measured by what it prevents. The very next verse, 8:61, turns to an offer of peace.",
+            "bn": "আয়াতটি নিজেই তার উদ্দেশ্য জানিয়ে দেয়, আর সে উদ্দেশ্য লড়াই নয়। বিহী, এর দ্বারা: প্রস্তুতিটাই শত্রুকে থামিয়ে রাখে। সা'দী এ শত্রুর বর্ণনা দেন এভাবে: যারা মুমিনদের ধ্বংস করতে আর তাদের দ্বীন মিটিয়ে দিতে সচেষ্ট। মাআরিফুল কুরআনের ভাষায়, শক্তি জড়ো করার আসল উদ্দেশ্য মারা আর মরার মহড়া নয়। উদ্দেশ্য প্রতিপক্ষের মনে সমীহ জাগানো, যাতে সে সংযত থাকে। এই পাঠে শক্তির মাপ হয় সে কী ঠেকায় তা দিয়ে। ঠিক পরের আয়াত, ৮:৬১, চলে যায় সন্ধির প্রস্তাবের প্রসঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enemies You Cannot Name",
+          "bn": "যাদের নাম তোমরা জানো না"
+        },
+        "p": [
+          {
+            "en": "Wa-akharina min dunihim la ta'lamunahum, Allahu ya'lamuhum: and others besides them whom you do not know; Allah knows them. At-Tabari records a difference over who they are. Mujahid said Banu Qurayza, and al-Baghawi adds Muqatil and Qatada; as-Suddi said Persia, relayed by al-Qurtubi as Persia and Rome. Ibn Zayd said the hypocrites, unknown because they are with you, saying la ilaha illa llah and campaigning beside you; al-Baghawi adds al-Hasan, and Ibn Kathir Muqatil b. Hayyan. Others said a kind of jinn.",
+            "bn": "ওয়া আখারীনা মিন দূনিহিম লা তা'লামূনাহুম, আল্লাহু ইয়া'লামুহুম: আর তাদের ছাড়া অন্যদেরও, যাদের তোমরা জানো না, আল্লাহ তাদের জানেন। এরা কারা, তা নিয়ে তাবারী মতভেদ উল্লেখ করেন। মুজাহিদ বলেছেন বনু কুরাইযা, আর বাগাভী এ মতে মুকাতিল ও কাতাদার নাম যোগ করেন। সুদ্দী বলেছেন পারস্য, কুরতুবী তাঁর কথা আনেন পারস্য ও রোম হিসেবে। ইবন যায়দ বলেছেন মুনাফিকরা: তোমরা তাদের চেনো না, কারণ তারা তোমাদের সঙ্গেই থাকে, লা ইলাহা ইল্লাল্লাহ বলে, অভিযানেও সঙ্গে যায়। বাগাভী এ মতে হাসানের নাম যোগ করেন, ইবন কাসীর মুকাতিল ইবন হাইয়ানের। অন্যরা বলেছেন, এরা জিনদের একটি দল।"
+          },
+          {
+            "en": "At-Tabari prefers the jinn. The believers already knew Qurayza and Persia as enemies, he argues, so you do not know them cannot mean them. The tethered horses frighten the human enemies you know, and another kind whose places and states you do not know, because people do not see them; it is said, he adds, that the neighing of horses frightens the jinn. As for the hypocrites, horses and weapons never frightened them; what they feared was that their hidden disbelief would come to light.",
+            "bn": "তাবারী জিনদের মতটিকে অগ্রাধিকার দেন। তাঁর যুক্তি, কুরাইযা আর পারস্য যে শত্রু, মুমিনরা তা আগে থেকেই জানত, তাই 'তোমরা তাদের জানো না' কথাটি তাদের বোঝাতে পারে না। বেঁধে রাখা ঘোড়া ভয় দেখায় সেই মানুষ-শত্রুদের, যাদের তোমরা চেনো। আর ভয় দেখায় আরেক জাতিকে, যাদের ঠিকানা আর অবস্থা তোমরা জানো না, কারণ মানুষ তাদের দেখতে পায় না। তিনি যোগ করেন, বলা হয় ঘোড়ার হ্রেষাধ্বনি জিনদের ভীত করে। আর মুনাফিকরা ঘোড়া বা অস্ত্রে কখনো ভয় পেত না। তাদের ভয় ছিল, লুকিয়ে রাখা কুফর ফাঁস হয়ে যাবে।"
+          },
+          {
+            "en": "Ibn Kathir takes the other side, calling the hypocrite reading the most likely and supporting it with 9:101, where Allah says of hypocrites around Madinah: you do not know them; We know them. He relays a report raised to the Prophet ﷺ, through Ibn Abi Hatim and at-Tabarani, that names the jinn, and calls it munkar, sound neither in chain nor in text. At-Tabari and Ibn Kathir differ, and the difference stays open. Al-Qurtubi relays as-Suhayli: since Allah says you do not know them, no one should claim to, short of a sound hadith.",
+            "bn": "ইবন কাসীর অন্য পক্ষ নেন। মুনাফিকদের মতটিকে তিনি সবচেয়ে কাছাকাছি বলেন, আর সমর্থনে আনেন ৯:১০১, যেখানে মদীনার আশপাশের মুনাফিকদের সম্পর্কে আল্লাহ বলেন: তুমি তাদের জানো না, আমি তাদের জানি। ইবন আবী হাতিম ও তাবারানীর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও তিনি আনেন, যাতে জিনদের নাম আছে, আর সেটিকে মুনকার বলেন: এর সনদও সহীহ নয়, মতনও নয়। তাবারী আর ইবন কাসীরের মতভেদ তাই খোলাই থাকে। কুরতুবী সুহাইলীর কথা আনেন: আল্লাহ যখন বলেছেন তোমরা তাদের জানো না, তখন সহীহ হাদীস ছাড়া কারও তা জানার দাবি করা উচিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Spent Comes Back",
+          "bn": "যা খরচ হয়, তা ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Wa-ma tunfiqu min shay'in fi sabili llahi yuwaffa ilaykum: whatever you spend in Allah's path will be repaid to you in full. At-Tabari applies it to what the believers spent on weapons, spears, mounts and the other costs of the struggle: Allah replaces it in this world and stores the reward with Him until He pays it in full on the Day of Resurrection. He relays Ibn Ishaq to the same effect, and al-Muyassar adds: little or much.",
+            "bn": "ওয়া মা তুনফিকূ মিন শাইয়িন ফী সাবীলিল্লাহি ইউওয়াফ্‌ফা ইলাইকুম: আল্লাহর পথে তোমরা যা কিছু খরচ করো, তার পুরো প্রতিদান তোমাদের দেওয়া হবে। তাবারী একে প্রয়োগ করেন অস্ত্র, বর্শা, বাহন আর সংগ্রামের অন্যান্য খরচে মুমিনদের ব্যয়ের উপর। আল্লাহ দুনিয়াতেই এর বদলা দেন, আর প্রতিদান নিজের কাছে জমা রাখেন, কিয়ামতের দিন পুরোপুরি বুঝিয়ে দেবেন বলে। ইবন ইসহাকের কথাও তিনি এই অর্থে আনেন। মুয়াসসার যোগ করে: অল্প হোক বা বেশি।"
+          },
+          {
+            "en": "As-Sa'di says the reward is multiplied on the Day, spending in Allah's path rising to seven hundred times and many more; Ibn Kathir points to the grain of seven ears in 2:261. Al-Qurtubi gives two readings of tunfiqu: what you give in charity, or what you spend on yourselves and your horses. Wa-antum la tuzlamun, and you will not be wronged: al-Baghawi and as-Sa'di take it to mean that nothing of the reward is cut short.",
+            "bn": "সা'দী বলেন, কিয়ামতের দিন প্রতিদান বহু গুণ বাড়িয়ে দেওয়া হবে, আল্লাহর পথে খরচ সাতশো গুণ পর্যন্ত, তারও বহু গুণ বেশি বাড়ে। ইবন কাসীর ইঙ্গিত করেন ২:২৬১-এর সাতটি শিষের শস্যদানার দিকে। কুরতুবী তুনফিকূ-র দুটি অর্থ দেন: যা তোমরা সদকা করো, অথবা যা নিজেদের ও নিজেদের ঘোড়ার পেছনে খরচ করো। ওয়া আনতুম লা তুযলামূন, তোমাদের প্রতি অবিচার করা হবে না। বাগাভী ও সা'দীর ব্যাখ্যায় এর অর্থ, প্রতিদান থেকে কিছুই কমানো হবে না।"
+          },
+          {
+            "en": "The verse ends on money for a reason as-Sa'di names: among the greatest helps in meeting such an enemy is the spending of money. Horses eat, bows are bought, and readiness has a running cost. The promise sits where the doubt would come: whoever pays for a need that may never arrive is tempted to call the money wasted. The verse's promise covers that spending too, and it is not tied to the day the money was saved for.",
+            "bn": "আয়াতটি টাকার কথায় শেষ হয় একটি কারণে, যা সা'দী বলে দেন: এমন শত্রুর মোকাবিলায় সবচেয়ে বড় সহায়গুলোর একটি হলো অর্থ ব্যয়। ঘোড়াকে খাওয়াতে হয়, ধনুক কিনতে হয়, প্রস্তুত থাকার খরচ চলতেই থাকে। প্রতিশ্রুতিটা বসানো হয়েছে ঠিক সেখানে, যেখানে সন্দেহ জাগে। যে প্রয়োজন হয়তো কখনো আসবে না, তার জন্য যে টাকা ঢালে, তার মনে হতে পারে টাকাটা জলে গেল। আয়াতের প্রতিশ্রুতি সে খরচকেও ঢেকে রাখে, আর তা সেই দিনের আসা-না-আসার সঙ্গে বাঁধা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Readiness Within Its Frame",
+          "bn": "প্রস্তুতি, তার নিজের গণ্ডিতে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse addressed the believers of the Prophet's ﷺ time about enemies who had broken pacts and lay in wait for them, as at-Tabari and al-Muyassar describe. It describes what it describes, and it licenses nothing against any living person or community. It gives no individual a warrant to act on his own, and its words about enemies unknown give no one leave to call a neighbour a hypocrite: the verse itself says you do not know them, and leaves that knowledge with Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত সম্বোধন করেছে নবী ﷺ-এর যুগের মুমিনদের, এমন শত্রুদের প্রসঙ্গে যারা চুক্তি ভেঙেছিল আর তাদের বিরুদ্ধে ওত পেতে ছিল, যেমন তাবারী ও মুয়াসসার বর্ণনা করেন। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি এ আয়াত দেয় না। কোনো ব্যক্তিকে নিজে থেকে কিছু করার অধিকারও দেয় না। অজানা শত্রুর কথা আছে বলে কাউকে প্রতিবেশীকে মুনাফিক বলার সুযোগও দেয় না। আয়াত নিজেই বলছে, তোমরা তাদের জানো না, আর সে জ্ঞান রেখে দিয়েছে আল্লাহর কাছে।"
+          },
+          {
+            "en": "What the verse leaves for every reader is the shape of its command. Prepare before the need, which is al-Baghawi's definition of the verb. Prepare within your reach, not to the measure of someone else's. Keep your reason for it clean, since the same horse on the same rope is reward for one man and a burden for another. Spend without counting it lost. And hold all of it beneath trust: in al-Qurtubi's reading, Allah could have won without any of it, and asks for it as a test.",
+            "bn": "প্রত্যেক পাঠকের জন্য আয়াতটি রেখে যায় তার হুকুমের গড়নটুকু। প্রয়োজন আসার আগেই প্রস্তুত হোন, বাগাভীর সংজ্ঞায় ক্রিয়াটির অর্থই তা। প্রস্তুত হোন নিজের নাগালের মধ্যে, অন্যের মাপে নয়। উদ্দেশ্য খাঁটি রাখুন, কারণ একই দড়িতে বাঁধা একই ঘোড়া একজনের জন্য সওয়াব, আরেকজনের জন্য বোঝা। খরচ করুন, আর তাকে লোকসান ভাববেন না। আর সবকিছু রাখুন তাওয়াক্কুলের নিচে। কুরতুবীর পাঠে আল্লাহ এর কিছু ছাড়াই বিজয় দিতে পারতেন, তবু এটা চেয়েছেন পরীক্ষা হিসেবে।"
+          }
+        ]
+      }
+    ]
+  },
   "8:62": {
     "sections": [
       {
