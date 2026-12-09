@@ -7347,6 +7347,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:102": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Silence Named First",
+          "bn": "প্রথমেই এক নীরবতা"
+        },
+        "p": [
+          {
+            "en": "Three verses describe the Fire before this verse. In 21:98 the idolaters and what they worship are its fuel, and they will come to it; in 21:99 their false gods enter it as well; in 21:100 those inside groan and hear nothing. Then 21:101 turns: those for whom the best has gone before from Allah are kept far from it. This verse completes that turn in nine Arabic words, la yasma'una hasisaha wa hum fi ma-shtahat anfusuhum khalidun: they will not hear its faint sound, and in what their souls desire they abide.",
+            "bn": "এর আগের তিনটি আয়াত জাহান্নামের বর্ণনা। ২১:৯৮ আয়াতে মুশরিকরা আর তারা যাদের ইবাদত করে, সবাই তার জ্বালানি, আর সেখানে তারা পৌঁছাবেই। ২১:৯৯ আয়াতে তাদের মিথ্যা উপাস্যরাও তাতে ঢোকে। ২১:১০০ আয়াতে ভেতরের লোকেরা গোঙায়, কিছুই শোনে না। তারপর ২১:১০১ আয়াতে কথা মোড় নেয়: আল্লাহর পক্ষ থেকে যাদের জন্য কল্যাণ আগেই নির্ধারিত, তাদের সেখান থেকে দূরে রাখা হবে। এ আয়াত নয়টি আরবি শব্দে সেই মোড়টি পূর্ণ করে: লা ইয়াসমা‘ঊনা হাসীসাহা ওয়া হুম ফী মাশতাহাত আনফুসুহুম খালিদূন। তারা তার ক্ষীণ শব্দটুকুও শুনবে না, আর তাদের মন যা চায়, তার মধ্যেই তারা চিরকাল থাকবে।"
+          },
+          {
+            "en": "At-Tabari names the subject at once: those for whom the best has gone before from Us do not hear the hasis of the Fire. The 'they' of this verse is therefore the people of 21:101, whose identity the commentators debate under that verse; this article only points to it. Two clauses carry the promise. The first is a negation, a sound that never arrives. The second is an affirmation, a dwelling that never ends. Safety from the Fire is stated before any pleasure is named, and the commentators, as later sections show, keep that order.",
+            "bn": "তাবারী শুরুতেই কর্তা চিনিয়ে দেন: আমার পক্ষ থেকে যাদের জন্য কল্যাণ আগেই নির্ধারিত হয়েছে, তারা আগুনের হাসীস শুনবে না। তাই এ আয়াতের 'তারা' হলো ২১:১০১ আয়াতের সেই মানুষেরা। তারা কারা, তা নিয়ে তাফসীরকারদের আলোচনা ওই আয়াতের প্রসঙ্গ, এখানে শুধু সেদিকে ইশারা করা হলো। প্রতিশ্রুতিটি দুই অংশে। প্রথম অংশ না-বাচক: এমন এক শব্দ, যা কখনো পৌঁছাবে না। দ্বিতীয় অংশ হ্যাঁ-বাচক: এমন এক বসবাস, যা কখনো শেষ হবে না। কোনো সুখের নাম আসার আগেই আগুন থেকে নিরাপত্তার কথা এসেছে। পরের অংশগুলোতে দেখা যাবে, তাফসীরকারেরাও এই ক্রম ধরে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hasis, the Faintest Stir",
+          "bn": "হাসীস: সবচেয়ে মৃদু সাড়া"
+        },
+        "p": [
+          {
+            "en": "The key word is hasis. At-Tabari glosses it with two nouns, the sound and al-hiss, a shorter word built on the same three letters, and leaves it there. Al-Qurtubi defines it as the hiss of the Fire and the movement of its flame, and adds that hasis and hiss both mean movement. Al-Baghawi joins the two senses: its sound and the movement of its flaring, and then gives his definition plainly, that hiss and hasis are the hidden, faint sound.",
+            "bn": "মূল শব্দটি হাসীস। তাবারী দুটি শব্দ দিয়ে এর ব্যাখ্যা দেন: আওয়াজ, আর হিস্‌স। হিস্‌স একই তিনটি অক্ষরে গড়া ছোট একটি শব্দ, তাবারী এর বেশি কিছু বলেন না। কুরতুবী বলেন, এর অর্থ আগুনের হিস্‌স আর তার শিখার নড়াচড়া। তিনি যোগ করেন, হাসীস আর হিস্‌স দুটোরই অর্থ নড়াচড়া। বাগাভী দুই অর্থ এক করেন: আগুনের আওয়াজ আর তার দাউদাউ জ্বলে ওঠার নড়াচড়া। তারপর তিনি সোজা কথায় সংজ্ঞা দেন: হিস্‌স আর হাসীস হলো চাপা, মৃদু শব্দ।"
+          },
+          {
+            "en": "That last gloss explains why the English abridgement of Ibn Kathir renders the phrase as the slightest sound of it. A roar can be heard from far off, but a faint stir is heard only close by. To say they will not hear even the hasis is to place them beyond the range of the smallest trace of the Fire. As-Sa'di draws exactly this out of the pairing with 21:101: they are kept as far from it as anything can be, so that they neither hear its hasis nor see its form, and do not come near it at all.",
+            "bn": "শেষ ব্যাখ্যাটি থেকেই বোঝা যায়, ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ কেন অংশটির অনুবাদ করেছে 'তার সামান্যতম শব্দ'। গর্জন বহু দূর থেকে শোনা যায়, কিন্তু মৃদু সাড়া শোনা যায় কেবল কাছে থাকলে। কাজেই তারা হাসীসটুকুও শুনবে না, এর মানে আগুনের সামান্যতম চিহ্নেরও নাগালের বাইরে তারা। সা’দী ২১:১০১ আয়াতের সঙ্গে মিলিয়ে ঠিক এ কথাই বের করে আনেন। তাদের সেখান থেকে চূড়ান্ত দূরত্বে রাখা হবে। তারা তার হাসীস শুনবে না, তার আকৃতিও দেখবে না, তার কাছাকাছিও যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Flame, Body, or Bridge",
+          "bn": "শিখা, দেহ, নাকি সেতু"
+        },
+        "p": [
+          {
+            "en": "Not every commentator hears the same sound. Ibn Kathir's Arabic glosses hasisaha in three words: hariquha fi al-ajsad, its burning in the bodies. The sound, on this reading, is the Fire at work on those inside it, not the voice of the flame alone. The English abridgement of his tafsir takes the phrase another way, rendering it as they will not feel its heat in their bodies, which moves from hearing to feeling. The Muyassar holds both senses together: they do not hear the sound of its flames, nor the burning of bodies in it.",
+            "bn": "সব তাফসীরকার একই শব্দ শোনেন না। ইবন কাসীর আরবিতে হাসীসাহার ব্যাখ্যা দেন তিনটি শব্দে: হারীকুহা ফিল আজসাদ, দেহের মধ্যে তার দহন। এ পাঠে শব্দটা শুধু শিখার আওয়াজ নয়, ভেতরের মানুষদের উপর আগুনের কাজের আওয়াজ। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ কথাটিকে অন্যভাবে নিয়েছে: তারা নিজেদের দেহে তার উত্তাপ টের পাবে না। এতে শোনার কথা গিয়ে দাঁড়ায় অনুভবের কথায়। মুয়াসসার দুটো অর্থই একসঙ্গে রাখে: তারা তার শিখার আওয়াজ শুনবে না, তার ভেতরে দেহ পোড়ার শব্দও না।"
+          },
+          {
+            "en": "A third picture comes from Abu 'Uthman an-Nahdi. Ibn Kathir relays it through a chain from Ibn Abi Hatim: on the words they will not hear its hasis, Abu 'Uthman said there are snakes on the Sirat that sting them, and when they are stung they cry out hass, hass. Al-Qurtubi gives the same saying without a chain and names who is stung: the people of the Fire. On this reading the hasis is the cry the sting draws out, a sound built on the same root, and its setting is the bridge rather than the Fire's depths.",
+            "bn": "তৃতীয় ছবিটি আবূ উসমান নাহদীর। ইবন কাসীর ইবন আবী হাতিমের সনদে তা উদ্ধৃত করেন। 'তারা তার হাসীস শুনবে না' কথাটির ব্যাখ্যায় আবূ উসমান বলেছেন, সিরাতের উপর সাপ আছে, সেগুলো তাদের দংশন করে, আর দংশনের সময় তারা চিৎকার করে ওঠে: হাস্‌স, হাস্‌স। কুরতুবী একই উক্তি সনদ ছাড়া আনেন, আর কাদের দংশন করা হয় তাও বলে দেন: জাহান্নামের অধিবাসীদের। এ পাঠে হাসীস হলো দংশনের মুখে বেরিয়ে আসা চিৎকার, একই ধাতু থেকে আসা শব্দ। আর তার জায়গা আগুনের গভীর তলদেশ নয়, সেতুর উপর।"
+          },
+          {
+            "en": "So three sides stand in the commentaries. At-Tabari, al-Qurtubi and al-Baghawi hear the Fire's own stir and flame. Ibn Kathir hears its burning in bodies, and the Muyassar joins that to the sound of the flames. Abu 'Uthman, as Ibn Kathir and al-Qurtubi relay him, hears the cry of those stung on the Sirat. None of the fetched commentators rejects another's reading, and none is preferred here. Each leaves the same promise in place: whatever the sound is, it does not reach those whom 21:101 describes.",
+            "bn": "তাফসীরে তাহলে তিনটি পক্ষ দাঁড়াল। তাবারী, কুরতুবী আর বাগাভী শোনেন আগুনের নিজের সাড়া আর শিখার শব্দ। ইবন কাসীর শোনেন দেহের মধ্যে তার দহন, আর মুয়াসসার এর সঙ্গে শিখার আওয়াজও জুড়ে দেয়। আবূ উসমান, ইবন কাসীর ও কুরতুবীর বর্ণনায়, শোনেন সিরাতের উপর দংশিত মানুষের চিৎকার। আনা তাফসীরগুলোর কেউ অন্যের পাঠ বাতিল করেননি, এখানেও কোনোটিকে প্রাধান্য দেওয়া হলো না। প্রতিশ্রুতি অবশ্য সব পাঠেই অটুট। শব্দটা যা-ই হোক, ২১:১০১ আয়াতে যাদের কথা বলা হয়েছে, তাদের কাছে তা পৌঁছায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two States, Not One",
+          "bn": "এক অবস্থা নয়, দুই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari raises an objection against his own reading before anyone else can. If someone asks, he writes, how can they not hear its sound, when there is the report that Hell will be brought forward on the Day of Resurrection and give out an exhalation at which every angel brought near and every prophet sent falls to his knees in fear? He introduces that report only as what has been narrated, with no chain and no source, so it is mentioned here as he poses it and nothing is built on it.",
+            "bn": "তাবারী নিজের ব্যাখ্যার বিরুদ্ধে আপত্তিটা নিজেই তোলেন, অন্য কেউ তোলার আগে। তিনি লেখেন, কেউ যদি প্রশ্ন করে, তারা কীভাবে তার শব্দ শুনবে না? এক বর্ণনায় তো আছে, কিয়ামতের দিন জাহান্নামকে হাজির করা হবে, সে এমন নিঃশ্বাস ছাড়বে যে নৈকট্যপ্রাপ্ত প্রত্যেক ফেরেশতা আর প্রেরিত প্রত্যেক নবী ভয়ে হাঁটু গেড়ে বসে পড়বেন। বর্ণনাটি তিনি শুধু 'যা বর্ণিত হয়েছে' বলে আনেন, কোনো সনদ বা উৎস ছাড়া। তাই এখানে তা কেবল তাঁর প্রশ্নের অংশ হিসেবে উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "His answer is short: the state in which they do not hear its sound is a different state from that one. He supports it with a report from Ibn Abbas, carried by a chain that passes from father to son within one family; it is ungraded, and it is mentioned here only. Two other commentators place the silence in their own words. Al-Baghawi says they do not hear it once they have settled into their homes in Paradise, and the Muyassar gives the same reason: they have already taken up their dwellings there.",
+            "bn": "তাঁর জবাব সংক্ষিপ্ত: যে অবস্থায় তারা আগুনের শব্দ শুনবে না, তা ওই অবস্থা থেকে আলাদা। এর সমর্থনে তিনি ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, যার সনদ একই পরিবারের ভেতরে বাবা থেকে ছেলের হাত ঘুরে এসেছে। বর্ণনাটির কোনো মান নির্ণয় করা হয়নি, তাই এখানে শুধু উল্লেখ করা হলো। অন্য দুজন তাফসীরকার নিজের ভাষায় নীরবতার সময়টা বলে দেন। বাগাভী বলেন, জান্নাতে নিজেদের ঘরে স্থির হওয়ার পর তারা আর তা শুনবে না। মুয়াসসারও একই কারণ দেয়: তারা ততক্ষণে সেখানে নিজেদের আবাসে বসবাস শুরু করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Abbas Meets a Questioner",
+          "bn": "প্রশ্নকারীর সামনে ইবন আব্বাস"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays a sharper exchange, through Ibn Jurayj from 'Ata. A man put these words to Ibn Abbas: they will not hear its hasis. Ibn Abbas answered, Are you mad? Then where is His saying, and there is none of you but will come to it, and His saying, so he led them into the Fire, and His saying, to Hell, wirdan? Al-Qurtubi does not number the verses; by their wording they are 19:71, 11:98 and 19:86. Ibn Abbas does not deny the verse here. He refuses to let it cancel the others.",
+            "bn": "কুরতুবী ইবন জুরাইজের মাধ্যমে আতা থেকে আরও ধারালো একটি কথোপকথন আনেন। এক লোক ইবন আব্বাস (রাঃ)-কে এ আয়াতের কথাটি বলল: তারা তার হাসীস শুনবে না। ইবন আব্বাস (রাঃ) বললেন, তুমি কি পাগল? তাহলে আল্লাহর এই বাণীগুলো কোথায় গেল: তোমাদের প্রত্যেকেই সেখানে পৌঁছাবে; সে তাদের আগুনে নিয়ে নামাল; জাহান্নামের দিকে, উইরদান? কুরতুবী আয়াতগুলোর নম্বর দেননি। শব্দ মিলিয়ে দেখলে সেগুলো ১৯:৭১, ১১:৯৮ ও ১৯:৮৬। ইবন আব্বাস (রাঃ) এখানে আয়াতটিকে অস্বীকার করছেন না। তিনি শুধু এটা মানছেন না যে এ আয়াত বাকিগুলোকে বাতিল করে দেয়।"
+          },
+          {
+            "en": "All three verses he cites turn on the root w-r-d, the same root as wariduna in 21:98, where the idolaters are told they will come to Hell. The passage in al-Qurtubi then adds that among the prayers of those who came before was this: O Allah, bring me out of the Fire safe, and admit me to Paradise triumphant. The prayer assumes a passing near the Fire and asks for a safe crossing, not for never seeing it. Al-Qurtubi does not say whose words close the report, and they are left unassigned here.",
+            "bn": "তিনি যে তিনটি আয়াত উদ্ধৃত করেন, সবগুলোর মূলে আছে ও-র-দ ধাতু। ২১:৯৮ আয়াতের ওয়ারিদূন শব্দটিও এই ধাতুর, যেখানে মুশরিকদের বলা হয়েছে তারা জাহান্নামে পৌঁছাবে। কুরতুবীর উদ্ধৃতিতে এরপর আছে, আগের যুগের মানুষের দোয়ার মধ্যে এটিও ছিল: হে আল্লাহ, আমাকে আগুন থেকে নিরাপদে বের করে আনুন, আর জান্নাতে সফল অবস্থায় প্রবেশ করান। দোয়াটি ধরে নেয় যে আগুনের কাছ দিয়ে যেতে হবে, আর চায় নিরাপদে পার হতে, আগুন একেবারে না দেখতে নয়। শেষের কথাগুলো কার, কুরতুবী তা বলেন না, তাই এখানেও কারও নামে দেওয়া হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi then sets down a further view under the word qila, it is said: once the people of Paradise have entered it, they do not hear the hiss of the people of the Fire, and before that they do hear it. He closes with and Allah knows best. Three answers now sit side by side: at-Tabari's two states, Ibn Abbas's insistence that the coming to it is real, and the anonymous before and after. The commentaries do not reconcile them further, and neither does this article.",
+            "bn": "এরপর কুরতুবী 'কীলা', অর্থাৎ 'বলা হয়' শব্দের অধীনে আরেকটি মত লেখেন: জান্নাতবাসীরা জান্নাতে ঢুকে গেলে আর জাহান্নামবাসীদের হিস্‌স শুনবে না, তার আগে শুনবে। তিনি শেষ করেন এই বলে: আল্লাহই ভালো জানেন। তিনটি জবাব এখন পাশাপাশি। তাবারীর দুই অবস্থা, ইবন আব্বাস (রাঃ)-এর জোর দিয়ে বলা যে সেখানে পৌঁছানোটা সত্য, আর নামহীন সেই আগে-পরের মত। তাফসীরগুলো এদের আর মেলানোর চেষ্টা করেনি, এই লেখাও করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Inside Their Desires",
+          "bn": "মনের চাওয়ার ভেতরে বসবাস"
+        },
+        "p": [
+          {
+            "en": "The second clause turns from what is kept away to what is given. The verse says fi ma-shtahat anfusuhum, in what their souls have desired, with a past-tense verb. At-Tabari and the Muyassar both gloss it with the ongoing form, ma tashtahihi, what their souls desire. At-Tabari fills in what it covers: the bliss and pleasures of Paradise, in which they remain. He adds the clause that gives khalidun its weight: they fear no removal from it and no moving away from it.",
+            "bn": "দ্বিতীয় অংশে কথা সরে আসে দূরে রাখা থেকে দান করার দিকে। আয়াতে আছে ফী মাশতাহাত আনফুসুহুম, অর্থাৎ তাদের মন যা চেয়েছে, ক্রিয়াটি অতীতকালের। তাবারী আর মুয়াসসার দুজনেই এর ব্যাখ্যা দেন চলমান রূপ দিয়ে: মা তাশতাহীহি, মন যা চায়। তাবারী বলে দেন এর মধ্যে কী আছে: জান্নাতের নিয়ামত আর আনন্দ, যার মধ্যে তারা থেকে যাবে। তারপর তিনি এমন একটি কথা যোগ করেন, যা খালিদূন শব্দের ওজন বুঝিয়ে দেয়: সেখান থেকে সরিয়ে দেওয়ার বা অন্যত্র চলে যাওয়ার কোনো ভয় তাদের থাকবে না।"
+          },
+          {
+            "en": "Ibn Kathir reads the clause as two gifts joined together: Allah kept them safe from what is feared and dreaded, and secured for them what is sought and loved. His pairs mirror the verse's own order, safety first and then fulfilment. As-Sa'di lists what the desire reaches: food, drink, marriage and sights to behold. He then adds that all of it continues for them and that its beauty increases across the ages. The Muyassar describes the stay as a permanent residence, and al-Baghawi glosses khalidun simply as muqimun, those who stay on.",
+            "bn": "ইবন কাসীরের পাঠে এই অংশে একসঙ্গে দুটি দান। আল্লাহ তাদের রক্ষা করেছেন ভয় আর আশঙ্কার জিনিস থেকে, আর তাদের জন্য নিশ্চিত করেছেন কাঙ্ক্ষিত ও প্রিয় জিনিস। তাঁর এই জোড়াগুলো আয়াতের নিজের ক্রমই মেনে চলে: আগে নিরাপত্তা, তারপর পূর্ণতা। সা’দী মনের চাওয়া কোথায় কোথায় পৌঁছায় তার তালিকা দেন: খাবার, পানীয়, বিয়ে আর চোখ জুড়ানো দৃশ্য। তিনি আরও বলেন, এ সবই তাদের জন্য চলতে থাকবে, আর যুগের পর যুগ এর সৌন্দর্য বাড়তেই থাকবে। মুয়াসসার এ থাকাকে বলে স্থায়ী বসবাস, আর বাগাভী খালিদূনের সোজা অর্থ দেন মুকীমূন, যারা থেকে যায়।"
+          },
+          {
+            "en": "Two commentators send the reader to other verses with the same promise. Al-Baghawi cites 43:71 by number: therein is whatever souls desire and eyes delight in, a verse that also ends with khalidun. Al-Qurtubi glosses khalidun as da'imun, lasting, quotes the same words without a number, and adds the words you will have therein whatever your souls desire, and you will have therein whatever you call for, which stand in 41:31. The Qur'an makes this promise more than once, and the commentators let it explain itself.",
+            "bn": "দুজন তাফসীরকার পাঠককে একই প্রতিশ্রুতির অন্য আয়াতের দিকে পাঠান। বাগাভী নম্বরসহ ৪৩:৭১ আয়াত উদ্ধৃত করেন: সেখানে আছে মন যা চায় আর চোখ যাতে তৃপ্ত হয়। ওই আয়াতও শেষ হয়েছে খালিদূন শব্দে। কুরতুবী খালিদূনের ব্যাখ্যা দেন দাইমূন, অর্থাৎ স্থায়ী। তিনি নম্বর ছাড়া একই কথাগুলো উদ্ধৃত করেন, আর যোগ করেন: সেখানে তোমাদের জন্য আছে তোমাদের মন যা চায়, আর সেখানে আছে তোমরা যা চেয়ে নাও। এ কথাগুলো আছে ৪১:৩১ আয়াতে। কুরআন এ প্রতিশ্রুতি একাধিকবার দিয়েছে, আর তাফসীরকারেরা কুরআনকেই নিজের ব্যাখ্যা করতে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions Kept for Neighbours",
+          "bn": "পাশের আয়াতের প্রশ্নগুলো"
+        },
+        "p": [
+          {
+            "en": "Much of what Ibn Kathir gathers around this verse concerns 21:101: who are those for whom the best has gone before? Reports name the angels, 'Isa (AS) and 'Uzayr; others name particular Companions; Ma'arif al-Qur'an and Ibn Kathir tell of Ibn az-Ziba'ra's objection and connect it with 43:57. Ibn Kathir himself calls one report raised to the Prophet ﷺ very gharib and one chain weak. All of this belongs to 21:101 and is only pointed to here. No tafsir consulted attaches a sound hadith to 21:102.",
+            "bn": "এ আয়াতের আশপাশে ইবন কাসীর যা জড়ো করেছেন, তার বেশির ভাগই ২১:১০১ আয়াতের প্রশ্ন: যাদের জন্য কল্যাণ আগেই নির্ধারিত, তারা কারা? কিছু বর্ণনায় ফেরেশতা, ঈসা (আঃ) ও উযাইরের নাম আছে, কিছুতে নির্দিষ্ট কয়েকজন সাহাবির নাম। মাআরিফুল কুরআন ও ইবন কাসীর ইবনুয যিবা‘রার আপত্তির কাহিনি বলেন এবং ৪৩:৫৭ আয়াতের সঙ্গে তা যুক্ত করেন। নবী ﷺ-এর নামে বর্ণিত একটি রেওয়ায়াতকে ইবন কাসীর নিজেই বলেছেন খুবই গরীব, আর একটি সনদকে দুর্বল। এসব ২১:১০১ আয়াতের আলোচনা, এখানে শুধু ইশারা করা হলো। আনা তাফসীরগুলোর কোনোটি ২১:১০২ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "The idolaters of 21:98 to 21:100 are described as the text describes them, people who worshipped what, as 21:99 says, could not keep itself out of the Fire. The passage licenses nothing against any living person or community, and no reader is placed by it inside or outside the Fire. The same negated verb, la yasma'un, closes 21:100 and opens this verse; the article on 21:100 has already noted it. And 21:103, which follows, carries the promise further: the greatest terror will not grieve them, and the angels will meet them.",
+            "bn": "২১:৯৮ থেকে ২১:১০০ আয়াতের মুশরিকদের বর্ণনা আয়াত যেভাবে দিয়েছে, সেভাবেই। তারা এমন জিনিসের ইবাদত করত, যা ২১:৯৯ আয়াতের ভাষায় নিজেকেই আগুন থেকে দূরে রাখতে পারেনি। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ অংশ কোনো কিছুর অনুমতি দেয় না। কোনো পাঠককেও এ আয়াত আগুনের ভেতরে বা বাইরে বসিয়ে দেয় না। একই না-বাচক ক্রিয়া লা ইয়াসমা‘ঊন ২১:১০০ আয়াত শেষ করে, আর এ আয়াত শুরু করে। ২১:১০০ আয়াতের লেখায় তা আগেই বলা হয়েছে। পরের আয়াত ২১:১০৩ প্রতিশ্রুতিটি আরও এগিয়ে নেয়: মহাত্রাস তাদের দুশ্চিন্তায় ফেলবে না, আর ফেরেশতারা তাদের অভ্যর্থনা জানাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing the Warning Now",
+          "bn": "সতর্কবাণী এখনই শোনা"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of a silence that comes later, but it is heard now, while the Fire is still only described. Those who will not hear its hasis are, for the present, hearing about it in verses like 21:98 to 21:100. The prayer al-Qurtubi records, bring me out of the Fire safe and admit me to Paradise triumphant, is a way of living with that knowledge: it does not pretend the Fire is far away, and it does not despair of being kept from it.",
+            "bn": "আয়াতটি পরের এক নীরবতার কথা বলে, কিন্তু আমরা তা শুনছি এখন, যখন আগুন শুধু বর্ণনার মধ্যে। যারা তার হাসীস শুনবে না, আপাতত তারা ২১:৯৮ থেকে ২১:১০০ আয়াতের মতো আয়াতে তার কথা শুনছে। কুরতুবীর উদ্ধৃত দোয়াটি, আমাকে আগুন থেকে নিরাপদে বের করে আনুন আর জান্নাতে সফল অবস্থায় প্রবেশ করান, এই জ্ঞান নিয়ে বেঁচে থাকার একটা পথ। আগুন অনেক দূরে, এমন ভান সে করে না। আবার তা থেকে রক্ষা পাওয়ার ব্যাপারে নিরাশও হয় না।"
+          },
+          {
+            "en": "The second clause asks something of the reader too. If the promise is a dwelling inside what the soul desires, it is fair to ask what our souls desire today, and whether those desires are being shaped toward what Allah has promised or away from it. The verse does not command this; it is our reflection on it. But a heart that learns now to want what is good is preparing, in a small way, for the place the verse describes, where nothing feared is heard and nothing loved is taken away.",
+            "bn": "দ্বিতীয় অংশও পাঠকের কাছে কিছু চায়। প্রতিশ্রুতি যদি হয় মনের চাওয়ার ভেতরে বসবাস, তবে নিজেকে জিজ্ঞেস করা যায়, আজ আমার মন কী চায়? আর সেই চাওয়াগুলো কি আল্লাহর প্রতিশ্রুতির দিকে গড়ে উঠছে, নাকি উল্টো দিকে? আয়াতটি এমন কোনো আদেশ দেয় না, এটা আয়াত নিয়ে আমাদের ভাবনা। তবু যে মন এখনই ভালোকে চাইতে শেখে, সে অল্প হলেও প্রস্তুত হচ্ছে সেই জায়গার জন্য, যেখানে ভয়ের কোনো শব্দ পৌঁছায় না, আর প্রিয় কিছু কেড়েও নেওয়া হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "21:104": {
     "sections": [
       {

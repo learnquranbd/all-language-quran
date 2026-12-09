@@ -48753,6 +48753,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do the good you can, with faith, even when no one notices; Allah leaves no believer's effort unacknowledged, and every deed is written down.",
     "lessonBn": "ঈমান রেখে যতটুকু ভালো কাজ পারেন করুন, কেউ খেয়াল না করলেও। মু'মিনের কোনো চেষ্টাকে আল্লাহ অস্বীকার করেন না, আর প্রতিটি আমল লিখে রাখা হয়।"
+  },
+  "21:102": {
+    "reflectionEn": "The verses before this one are loud: fuel for Hell, groaning, people who can no longer hear. Then the passage turns to others, and the first thing said of them is a silence. They will not hear even the faintest sound of it. No crackle of flame, no cry carried across the distance. Instead they abide, without end, inside whatever their own souls desire. Notice the order. Before any pleasure is named, the verse promises distance from what is feared. So much of my unrest is noise I cannot switch off, the hum of dread under ordinary days. What would it mean to be so far from harm that its sound no longer reaches me? And what am I desiring now that I would gladly live inside forever?",
+    "reflectionBn": "এর আগের আয়াতগুলো কোলাহলে ভরা। জাহান্নামের জ্বালানি, গোঙানি, আর এমন মানুষ যারা আর কিছুই শুনতে পায় না। তারপর কথা ঘুরে যায় অন্য একদল মানুষের দিকে, আর তাদের সম্পর্কে প্রথম যে কথাটি বলা হয়, তা এক নীরবতা। আগুনের ক্ষীণতম শব্দটুকুও তারা শুনবে না। শিখার চড়চড় আওয়াজ নেই, দূর থেকে ভেসে আসা কোনো আর্তনাদও নেই। তার বদলে তারা চিরকাল থাকবে নিজেদের মনের চাওয়ার ভেতরে। ক্রমটা খেয়াল করুন। কোনো সুখের নাম নেওয়ার আগেই আয়াত ভয়ের জিনিস থেকে দূরত্বের কথা দেয়। আমার অস্থিরতার অনেকটাই এমন আওয়াজ, যা আমি বন্ধ করতে পারি না, সাধারণ দিনের নিচে চাপা আশঙ্কার গুঞ্জন। ক্ষতি থেকে এত দূরে থাকা, যেখানে তার শব্দও আর পৌঁছায় না, সেটা কেমন হবে? আর আজ আমি যা চাই, তার ভেতরে কি চিরকাল খুশিমনে থাকতে চাইব?",
+    "pointsEn": [
+      "Which worry hums under my days right now, and do I bring it to Allah or simply learn to live with the noise?",
+      "The verse names safety from the Fire before the gift of what souls desire. Which of the two do I ask for more often?",
+      "If I were to live forever inside what my soul desires today, would I be glad of those desires?",
+      "Do I listen to the Qur'an's warnings about the Fire while listening can still change me, or let them pass as background?",
+      "What one deed this week would move me a little further from the Fire's reach?"
+    ],
+    "pointsBn": [
+      "কোন দুশ্চিন্তা এখন আমার দিনগুলোর নিচে গুনগুন করে চলেছে? আমি কি তা আল্লাহর কাছে নিয়ে যাই, নাকি শুধু ওই আওয়াজ নিয়েই বাঁচতে শিখে গেছি?",
+      "মনের চাওয়া পূরণের কথা বলার আগে আয়াতটি আগুন থেকে নিরাপত্তার কথা বলে। এই দুটোর মধ্যে আমি কোনটা বেশি চাই?",
+      "আজ আমার মন যা চায়, তার ভেতরে যদি চিরকাল থাকতে হয়, তবে কি আমি এই চাওয়াগুলো নিয়ে খুশি থাকব?",
+      "জাহান্নাম নিয়ে কুরআনের সতর্কবাণী কি আমি এমন সময়ে শুনি যখন শোনা এখনো আমাকে বদলাতে পারে, নাকি পেছনের আওয়াজের মতো পার হয়ে যেতে দিই?",
+      "এ সপ্তাহে কোন একটি আমল আমাকে আগুনের নাগাল থেকে আরেকটু দূরে সরাতে পারে?"
+    ],
+    "lessonEn": "Ask Allah for distance from the Fire before you ask for its opposite, and shape your desires now as one who hopes to live inside them forever.",
+    "lessonBn": "আগুন থেকে দূরত্ব চান তার বিপরীতটা চাওয়ার আগে, আর নিজের চাওয়াগুলো আজই এমনভাবে গড়ে তুলুন, যেন সেগুলোর ভেতরেই চিরকাল থাকার আশা রাখেন।"
   }
 };
 
