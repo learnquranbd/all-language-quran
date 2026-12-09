@@ -43261,6 +43261,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live as one who will meet Allah: set down today the burdens you would not want on your back when the Hour comes, while regret can still change something.",
     "lessonBn": "যে আল্লাহর সাথে সাক্ষাৎ করবে, তার মতো করে বাঁচুন। কিয়ামতের দিন যে বোঝা পিঠে চাইবেন না, তা আজই নামিয়ে রাখুন, যতক্ষণ আফসোস এখনো কিছু বদলাতে পারে।"
+  },
+  "6:60": {
+    "reflectionEn": "Every night you lie down and let go of the day: your plans, your guard, your grip on everything you were holding. You do not choose the moment sleep takes you, and you do not wake yourself. The verse calls this a taking. He takes you by night, already knowing what your hands earned by day, then sends you back into a morning so that a named term can run on. The same pattern waits on a larger scale: a return to Him, and a telling of everything done. So each night is a small rehearsal, and each morning is time handed back. What did I do with the day returned to me today? And if tonight's taking were the last, what would I want the day to have held?",
+    "reflectionBn": "প্রতি রাতে আপনি শুয়ে পড়েন আর সারা দিনটা হাত থেকে ছেড়ে দেন। পরিকল্পনা, সতর্কতা, যা কিছু আঁকড়ে ধরে ছিলেন, সব। কখন ঘুম আসবে তা আপনি ঠিক করেন না, নিজেকে নিজে জাগিয়েও তোলেন না। আয়াতটি একে বলে নিয়ে নেওয়া। দিনের বেলা আপনার হাত কী কামাই করেছে, তা জেনেই তিনি রাতে আপনাকে নিয়ে নেন। তারপর আবার এক সকালে ফিরিয়ে দেন, যাতে নির্ধারিত মেয়াদটা চলতে থাকে। একই ছক অপেক্ষা করছে আরও বড় পরিসরে: তাঁর কাছে ফিরে যাওয়া, আর জীবনের সব আমলের খবর শোনা। তাই প্রতিটি রাত ছোট্ট এক মহড়া, প্রতিটি সকাল ফেরত পাওয়া সময়। আজ সকালে যে দিনটা ফেরত পেলাম, তা দিয়ে কী করলাম? আর আজ রাতের নিয়ে নেওয়াটাই যদি শেষ হয়, দিনটায় কী থাকলে আমি খুশি হতাম?",
+    "pointsEn": [
+      "Before I sleep tonight, what did my day earn that I would be glad for Him to see, and what would I rather undo?",
+      "When I wake, do I treat the morning as something owed to me, or as something handed back for a term?",
+      "Which hours of my day do I spend as though nobody were keeping account of them?",
+      "If I find it easy to expect that I will wake tomorrow, why do I find it hard to live as though I will be raised?",
+      "What small habit could I tie to lying down and getting up that would bring this verse back to mind?"
+    ],
+    "pointsBn": [
+      "আজ রাতে ঘুমানোর আগে ভাবি: আজকের দিন কী কামাই করল, যা তিনি দেখলে আমি খুশি হব? আর কোনটা ফিরিয়ে নিতে পারলে ভালো হতো?",
+      "ঘুম ভাঙলে সকালটাকে কি আমার পাওনা মনে করি, নাকি নির্দিষ্ট মেয়াদের জন্য ফেরত পাওয়া আমানত?",
+      "দিনের কোন সময়গুলো আমি এমনভাবে কাটাই, যেন কেউ তার হিসাব রাখছে না?",
+      "কাল সকালে জেগে উঠব, এ আশা করা যদি এত সহজ হয়, তবে একদিন আবার ওঠানো হবে, এ কথা মাথায় রেখে বাঁচা এত কঠিন লাগে কেন?",
+      "শোয়া আর ওঠার সঙ্গে কোন ছোট্ট অভ্যাসটা জুড়ে দিলে এ আয়াত বারবার মনে পড়বে?"
+    ],
+    "lessonEn": "Treat each night's sleep as a small taking and each morning as a term handed back, and spend the returned day as one who will be told all he did.",
+    "lessonBn": "প্রতি রাতের ঘুমকে ছোট্ট এক নিয়ে নেওয়া আর প্রতি সকালকে ফেরত পাওয়া মেয়াদ হিসেবে দেখুন, আর ফেরত পাওয়া দিনটা এমনভাবে কাটান, যেন একদিন সব আমলের খবর আপনাকে শোনানো হবে।"
   }
 };
 

@@ -4603,6 +4603,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:60": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Knowing to Taking",
+          "bn": "জানা থেকে নিয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse before closes on the keys of the unseen and a leaf that does not fall unknown (6:59). This one keeps the same subject: wa huwa alladhi, and He is the One who. As-Sa'di reads the whole passage as a statement establishing that He alone deserves worship, and as an argument against those who associated partners with Him: He alone manages His servants, waking and asleep. Ma'arif al-Qur'an marks the turn: after a verse on knowledge, this second one describes His power, an attribute that is His alone.",
+            "bn": "আগের আয়াত শেষ হয়েছে গায়েবের চাবি আর এমন এক পাতার কথায়, যা তাঁর অজান্তে ঝরে না (৬:৫৯)। এ আয়াত একই কর্তাকে ধরে রাখে: ওয়া হুয়াল্লাযী, আর তিনিই সেই সত্তা যিনি। সা'দী পুরো অংশটিকে পড়েন এ কথার প্রতিষ্ঠা হিসেবে যে ইবাদত পাওয়ার হকদার কেবল তিনি, আর শিরককারীদের বিরুদ্ধে দলিল হিসেবে। তাঁর ভাষায়, জাগরণে আর ঘুমে বান্দাদের সব ব্যবস্থাপনা একা তিনিই করেন। মাআরিফুল কুরআন মোড়টা চিহ্নিত করে: জ্ঞানের আয়াতের পর এই দ্বিতীয় আয়াত তাঁর কুদরতের বর্ণনা দেয়, যে গুণ কেবল তাঁরই।"
+          },
+          {
+            "en": "At-Tabari hears the verse as part of what the Prophet ﷺ was told to say. His paraphrase runs on from the end of 6:58: say to them, O Muhammad, Allah knows best the wrongdoers, and Allah is the One who takes your souls by night. The verse therefore stays inside the dispute of 6:57 and 6:58, where the deniers wanted the punishment hurried. Instead of a punishment they are shown something they had watched every night of their lives, and asked to read it.",
+            "bn": "তাবারীর কাছে আয়াতটি নবী ﷺ-কে যা বলতে বলা হয়েছিল, তারই অংশ। ৬:৫৮-এর শেষ থেকে তিনি কথাটা টেনে আনেন: হে মুহাম্মাদ, তাদের বলুন, জালিমদের সম্পর্কে আল্লাহই ভালো জানেন, আর আল্লাহই রাতে তোমাদের রূহ নিয়ে নেন। ফলে আয়াতটি ৬:৫৭ ও ৬:৫৮-এর বিতর্কের ভেতরেই থাকে। সেখানে অস্বীকারকারীরা শাস্তি তাড়াতাড়ি চাইছিল। শাস্তির বদলে তাদের সামনে রাখা হলো এমন একটা জিনিস, যা তারা জীবনের প্রতিটি রাতে দেখে এসেছে। এবার সেটার মানে বুঝে নেওয়ার পালা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Taking Counted in Full",
+          "bn": "পুরোপুরি গুনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Yatawaffakum: He takes you in full. At-Tabari says tawaffi in Arabic speech means taking a number in full, and both he and al-Qurtubi cite a line of rajaz in which Quraysh do not take a certain clan in full in their count, that is, do not count them in. Al-Qurtubi adds the trader's sense: you take money in full when you take all of it. The dead man has taken in full the number of his days, he says, and the sleeper is as if he has taken in full his movements of waking.",
+            "bn": "ইয়াতাওয়াফফাকুম: তিনি তোমাদের পুরোপুরি নিয়ে নেন। তাবারী বলেন, আরবদের কথায় তাওয়াফফী মানে সংখ্যা পুরোপুরি গুনে নেওয়া। তিনি ও কুরতুবী দুজনেই এক রাজায কবিতার চরণ উদ্ধৃত করেন, যেখানে কুরাইশরা গোনার সময় একটি গোত্রকে পুরোপুরি ধরে না, মানে হিসাবেই আনে না। কুরতুবী লেনদেনের অর্থটাও যোগ করেন: পাওনা টাকা পুরোটা হাতে নিলে বলা হয় তুমি তা পুরোপুরি বুঝে নিয়েছ। তাঁর কথায়, মৃত মানুষ তার আয়ুর দিনগুলোর সংখ্যা পূর্ণ করে নিয়েছে। আর ঘুমন্ত মানুষ যেন জাগরণের নড়াচড়াটুকু পূর্ণ করে নিয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi is careful about what kind of taking this is. He glosses: He puts you to sleep and seizes the souls by which you discern things; this is not death in reality, but a holding of the spirits back from acting, through sleep, as He holds them through death. Al-Baghawi says simply that He seizes your spirits when you sleep at night. The Muyassar says He seizes them in a way that resembles their seizing at death, so the likeness is built into its very first clause.",
+            "bn": "এ কোন ধরনের নিয়ে নেওয়া, সে ব্যাপারে কুরতুবী সতর্ক। তাঁর ব্যাখ্যা: তিনি তোমাদের ঘুম পাড়িয়ে দেন আর সেই প্রাণ কবজ করেন, যা দিয়ে তোমরা ভালো-মন্দ চেনো। তবে এটা সত্যিকারের মৃত্যু নয়। ঘুমের মাধ্যমে রূহকে কাজকর্ম থেকে আটকে রাখা হয়, যেমন মৃত্যুর মাধ্যমে আটকে রাখা হয়। বাগাভী সোজা বলেন, রাতে তোমরা ঘুমালে তিনি তোমাদের রূহ কবজ করেন। মুয়াসসার বলে, তিনি তা কবজ করেন মৃত্যুর সময়ের কবজের মতো করে। ফলে তুলনাটা তার প্রথম বাক্যেই ঢুকে আছে।"
+          },
+          {
+            "en": "Ibn Kathir gives it a name: this is the lesser taking. He sets it beside 39:42, where Allah takes the souls at their death, and those that have not died in their sleep, then holds back the one decreed to die and sends the other back for a named term. That verse, he says, mentions both takings, the greater and the lesser; here the order runs lesser first, then greater. He also cites 3:55, which uses the same verb. That verse has its own discussion, and it is not opened here.",
+            "bn": "ইবন কাসীর এর একটা নাম দেন: এটি ছোট নিয়ে নেওয়া। তিনি একে রাখেন ৩৯:৪২-এর পাশে। সেখানে আল্লাহ মৃত্যুর সময় প্রাণ নিয়ে নেন, আর যারা মরেনি তাদের প্রাণ নেন ঘুমের মধ্যে। তারপর যার মৃত্যুর ফায়সালা হয়েছে তাকে রেখে দেন, অন্যটিকে এক নির্ধারিত মেয়াদ পর্যন্ত ফেরত পাঠান। ইবন কাসীরের মতে ওই আয়াতে দুই ওফাতই আছে, বড়টা আর ছোটটা। এখানে ক্রমটা আগে ছোট, পরে বড়। তিনি ৩:৫৫-ও উল্লেখ করেন, যেখানে একই ক্রিয়া এসেছে। সে আয়াতের আলোচনা আলাদা, এখানে তা খোলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Leaves the Sleeper",
+          "bn": "ঘুমন্ত মানুষ থেকে কী বেরোয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records three answers to a question the verse raises but does not settle. It is said that the spirit leaves the body in sleep while life remains in it, which is why the sleeper still moves and breathes; when his life ends, the spirit leaves and life is cut off, and he becomes a dead man who neither moves nor breathes. Some say the spirit does not leave at all; only the mind leaves. And it is said that this is a matter whose reality only Allah knows.",
+            "bn": "আয়াতটি একটা প্রশ্ন জাগায়, কিন্তু মীমাংসা করে না। কুরতুবী সেই প্রশ্নের তিনটি জবাব লিখে রাখেন। এক, বলা হয়, ঘুমের মধ্যে রূহ দেহ থেকে বেরিয়ে যায়, কিন্তু প্রাণ থেকে যায়। এজন্যই ঘুমন্ত মানুষ নড়াচড়া করে, শ্বাস নেয়। আয়ু শেষ হলে রূহ বেরিয়ে যায়, প্রাণও ছিন্ন হয়, তখন সে এমন মৃত, যে নড়ে না, শ্বাসও নেয় না। দুই, কেউ কেউ বলেন, রূহ মোটেই বের হয় না, বের হয় কেবল বোধশক্তি। তিন, বলা হয়, এর আসল রূপ আল্লাহ ছাড়া কেউ জানে না।"
+          },
+          {
+            "en": "He calls the third the soundest of the sayings, and closes with: and Allah knows best. The first two stay on record as views held by others. For a reader that is a useful posture. The verse asserts the taking and the return, which anyone can witness, and leaves the mechanism unexplained. Nothing in it requires a theory of where the sleeper goes, and the commentator who weighed these views preferred not to supply one.",
+            "bn": "তৃতীয় মতটিকে কুরতুবী সবগুলোর মধ্যে সবচেয়ে সঠিক বলেন, আর শেষ করেন 'আল্লাহই ভালো জানেন' বলে। প্রথম দুটি মত অন্যদের মত হিসেবে লেখা থেকে যায়। পাঠকের জন্য এ অবস্থানটা কাজের। আয়াত দাবি করে নিয়ে নেওয়া আর ফিরিয়ে দেওয়ার কথা, যা যে কেউ নিজের চোখে দেখে। ভেতরের কলকবজা কীভাবে চলে, তা আয়াত খুলে বলে না। ঘুমন্ত মানুষ কোথায় যায়, সে বিষয়ে কোনো তত্ত্ব মেনে নেওয়ার দায় এখানে নেই। আর যে তাফসীরকার মতগুলো ওজন করেছেন, তিনিও একটা তত্ত্বও বানিয়ে দিতে চাননি।"
+          },
+          {
+            "en": "Ibn Kathir relays a report from Ibn Mardawayh, through ad-Dahhak from Ibn 'Abbas (RA), raised to the Prophet ﷺ, on the topic of an angel and the soul in sleep. He attaches no grading to it, so it is only mentioned here and nothing is built on it. Ma'arif al-Qur'an likewise says that according to hadith sleep is similar to death, without naming a source. The verse itself, with 39:42 beside it, carries the point without either.",
+            "bn": "ইবন কাসীর ইবন মারদাওয়াই থেকে একটি বর্ণনা আনেন, দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে, নবী ﷺ পর্যন্ত পৌঁছানো। বিষয়: ফেরেশতা আর ঘুমের মধ্যে প্রাণ। এর কোনো মান তিনি উল্লেখ করেননি। তাই এখানে শুধু উল্লেখটুকুই থাকল, এর উপর কিছু দাঁড় করানো হচ্ছে না। মাআরিফুল কুরআনও বলে, হাদিস অনুযায়ী ঘুম মৃত্যুর মতো, কিন্তু কোনো সূত্রের নাম দেয় না। ৩৯:৪২-কে পাশে রাখলে আয়াত নিজেই কথাটা বহন করে, এ দুটোর কোনোটি ছাড়াই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Limbs Earned",
+          "bn": "অঙ্গপ্রত্যঙ্গের কামাই"
+        },
+        "p": [
+          {
+            "en": "Wa ya'lamu ma jarahtum bin-nahar: and He knows what you earned by day. At-Tabari explains ijtirah from the usage of the Arabs. It is a man's work with his hand, his foot or his mouth, the jawarih, the working limbs of the body. Then anyone who earned something by work came to be called jarih, and the usage spread until every earner, with whatever limb he earned, was called mujtarih. The word keeps the body inside the deed.",
+            "bn": "ওয়া ইয়া'লামু মা জারাহতুম বিন্নাহার: আর দিনের বেলা তোমরা যা কামাই করো, তিনি তা জানেন। ইজতিরাহ শব্দটি তাবারী ব্যাখ্যা করেন আরবদের ব্যবহার থেকে। মানুষ হাত, পা বা মুখ দিয়ে যে কাজ করে, সেটাই ইজতিরাহ। এই অঙ্গগুলোকেই বলা হয় জাওয়ারিহ, দেহের কর্মী অঙ্গ। পরে কাজ করে কিছু উপার্জনকারী যে কাউকে জারিহ বলা শুরু হয়। ব্যবহারটা ছড়াতে ছড়াতে এমন হয় যে, যে অঙ্গ দিয়েই উপার্জন করুক, সবাইকে মুজতারিহ বলা হতে থাকে। শব্দটা তাই আমলের ভেতরে দেহকে ধরে রাখে।"
+          },
+          {
+            "en": "Earned what, though? At-Tabari reports Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, and as-Suddi, both saying: what you earned of sin. Qatada, in one chain, says simply what you did by day, and in another, whatever sin you did, He knows it, and none of it is hidden from Him. Mujahid says: what you earned by day. Al-Baghawi and al-Qurtubi gloss jarahtum as kasabtum, you earned. The narrower reading hears a warning; the wider one hears a record of everything.",
+            "bn": "কিন্তু কামাইটা কী? তাবারী ইবন আব্বাস (রাঃ) থেকে আলী ইবন আবী তালহার সূত্রে, আর সুদ্দী থেকে বর্ণনা আনেন। দুজনেই বলেন: তোমরা যে গুনাহ কামাই করেছ। কাতাদা একটি সূত্রে বলেন সাদামাটাভাবে, দিনে তোমরা যা করেছ। আরেক সূত্রে বলেন, যে গুনাহই করেছ তিনি তা জানেন, এর কিছুই তাঁর কাছে গোপন নয়। মুজাহিদ বলেন: দিনের বেলা তোমরা যা উপার্জন করেছ। বাগাভী ও কুরতুবী জারাহতুম-এর অর্থ দেন কাসাবতুম, তোমরা উপার্জন করেছ। সংকীর্ণ পাঠে শোনা যায় সতর্কবাণী, প্রশস্ত পাঠে শোনা যায় সবকিছুর খাতা।"
+          },
+          {
+            "en": "Ibn Kathir calls the clause a parenthesis showing that His knowledge encompasses His creation by night and by day, at rest and in motion, and he cites 13:10, 28:73 and 78:10 and 78:11 beside it. Al-Qurtubi reads an inversion in the order. The sense, he says, is: He takes you by night and raises you by day, and knows what you earn in it. The knowing was placed first because it is the weightier matter, the very thing for whose sake the raising by day takes place.",
+            "bn": "ইবন কাসীর বাক্যাংশটিকে বলেন মাঝখানে ঢুকে পড়া এক বাক্য। এটা দেখায় যে তাঁর জ্ঞান সৃষ্টিকে ঘিরে আছে রাতে ও দিনে, স্থির অবস্থায় ও চলাফেরায়। পাশে তিনি উল্লেখ করেন ১৩:১০, ২৮:৭৩ এবং ৭৮:১০ ও ৭৮:১১। কুরতুবী এখানে ক্রমের উলটপালট দেখেন। তাঁর মতে মূল অর্থ: তিনি রাতে তোমাদের নিয়ে নেন, দিনে জাগিয়ে তোলেন, আর সেই দিনে তোমরা যা কামাই করো তা জানেন। জানার কথাটা আগে এসেছে, কারণ সেটাই বেশি গুরুত্বপূর্ণ। দিনে জাগিয়ে তোলার উদ্দেশ্যই তো সেটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised Into Which Daylight",
+          "bn": "কোন দিনে জেগে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Thumma yab'athukum fihi: then He raises you in it. At-Tabari says the pronoun in fihi refers back to the day, and that ba'th here means rousing you and waking you from sleep. He reports the same from Mujahid, from Qatada, who adds that the ba'th is waking, and from as-Suddi; Ibn Kathir names the same three. The one dissent, also in at-Tabari, comes through Ibn Jurayj from 'Abdullah ibn Kathir: He raises you in sleep. Ibn Kathir weighs the two and calls the first more apparent.",
+            "bn": "সুম্মা ইয়াব'আসুকুম ফীহি: তারপর তিনি তোমাদের তাতে জাগিয়ে তোলেন। তাবারী বলেন, ফীহি-র সর্বনাম ফিরে যায় দিনের দিকে, আর এখানে বা'স মানে ঘুম থেকে তুলে জাগিয়ে দেওয়া। একই কথা তিনি আনেন মুজাহিদ, কাতাদা ও সুদ্দী থেকে। কাতাদা যোগ করেন, বা'স মানে জাগরণ। ইবন কাসীরও এই তিনজনের নাম নেন। ভিন্নমত একটাই, সেটাও তাবারীতে আছে: ইবন জুরাইজের সূত্রে আবদুল্লাহ ইবন কাসীর বলেন, তিনি তোমাদের ঘুমের মধ্যেই জাগান। ইবন কাসীর দুটি মত পাশাপাশি রেখে প্রথমটিকে বেশি স্পষ্ট বলেন।"
+          },
+          {
+            "en": "This 'Abdullah ibn Kathir, reached through Ibn Jurayj, is a different man from the commentator Ibn Kathir. Al-Qurtubi records both readings. Then comes li-yuqda ajalun musamma: so that a named term may be fulfilled. Mujahid says it is death; as-Suddi says the term of life until death; 'Abdullah ibn Kathir says their span. At-Tabari puts it as Allah fulfilling the term He named for your lives, and that is death, so that it reaches its length and its end.",
+            "bn": "ইবন জুরাইজের সূত্রে আসা এই আবদুল্লাহ ইবন কাসীর তাফসীরকার ইবন কাসীর নন। কুরতুবী দুটো পাঠই লিখে রাখেন। তারপর আসে লিইয়ুকদা আজালুম মুসাম্মা: যাতে নাম ধরে ঠিক করা মেয়াদ পূর্ণ হয়। মুজাহিদ বলেন, সেটা মৃত্যু। সুদ্দী বলেন, মৃত্যু পর্যন্ত জীবনের মেয়াদ। আবদুল্লাহ ইবন কাসীর বলেন, তাদের আয়ুষ্কাল। তাবারীর ভাষায়, তোমাদের জীবনের জন্য আল্লাহ যে মেয়াদ নির্ধারণ করেছেন, তিনি তা পূর্ণ করেন, আর সেটা মৃত্যু। এভাবে মেয়াদ তার দৈর্ঘ্য ও শেষ সীমায় পৌঁছায়।"
+          },
+          {
+            "en": "Al-Baghawi says it means completing the life span in full, and Ibn Kathir, the term of every single person. As-Sa'di widens it: the term of life, and another term after that, the raising after death. Al-Qurtubi gives the clause its place in the dispute: His respite to the deniers is not heedlessness of their denial, since He has counted everything; it lets a named term of provision and life run, after which they return to Him and He requites them.",
+            "bn": "বাগাভী বলেন, এর মানে আয়ু পুরোপুরি পূর্ণ করা। ইবন কাসীর বলেন, প্রত্যেক মানুষের নিজস্ব মেয়াদ। সা'দী অর্থটা আরও বিস্তৃত করেন: জীবনের মেয়াদ, আর তার পরের আরেক মেয়াদ, মৃত্যুর পর পুনরুত্থান। কুরতুবী বাক্যটিকে বিতর্কের ভেতরে বসান। অস্বীকারকারীদের তিনি যে অবকাশ দেন, তা তাদের কুফরি সম্পর্কে উদাসীনতা থেকে নয়, কারণ তিনি সবকিছু গুনে রেখেছেন। অবকাশ এজন্য, যাতে রিজিক ও জীবনের নির্ধারিত মেয়াদ চলতে থাকে। তারপর তারা তাঁর কাছে ফিরবে, আর তিনি প্রতিদান দেবেন।"
+          },
+          {
+            "en": "Al-Qurtubi also notes a variant reading from Abu Raja' and Talha ibn Musarrif, and this article mentions it without building on it. The two terms of 6:2 belong to that verse's own discussion. Here the term has a plainer job: it is the reason for the morning. Each waking is granted so that a little more of a named span can be lived, and each day spends some of what is left.",
+            "bn": "কুরতুবী আবু রাজা ও তালহা ইবন মুসাররিফের একটি ভিন্ন কিরাআতের কথাও উল্লেখ করেন। এ লেখায় শুধু উল্লেখটুকু থাকল, এর উপর কিছু দাঁড় করানো হচ্ছে না। ৬:২-এর দুই মেয়াদের আলোচনা সে আয়াতেরই বিষয়। এখানে মেয়াদের কাজটা আরও সহজ: সে-ই সকালের কারণ। প্রতিটি জাগরণ দেওয়া হয়, যাতে নির্ধারিত আয়ুর আরেকটু অংশ বাঁচা যায়। আর প্রতিটি দিন বাকি থাকা মেয়াদ থেকে কিছুটা খরচ করে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rising Rehearsed Each Night",
+          "bn": "প্রতি রাতে ওঠার মহড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the whole verse as an argument. Though it is information from Allah about His power and knowledge, he says, it carries a proof against those who denied that He could give them life after death and raise them after they had perished. The One who seizes your spirits by night and raises you by day, while you watch it and know it is real, is not beyond seizing them for good and then returning them to your bodies. What you have not seen resembles what you see every day.",
+            "bn": "তাবারী পুরো আয়াতটিকে পড়েন একটি দলিল হিসেবে। তিনি বলেন, এটা আল্লাহর কুদরত ও জ্ঞানের খবর হলেও এর ভেতরে আছে তাদের বিরুদ্ধে প্রমাণ, যারা মানত না যে মৃত্যুর পর তিনি আবার জীবন দিতে পারেন, ধ্বংস হয়ে যাওয়ার পর আবার ওঠাতে পারেন। যিনি রাতে তোমাদের রূহ কবজ করেন আর দিনে জাগিয়ে তোলেন, আর তোমরা নিজের চোখে তা দেখো ও সত্য বলে জানো, তাঁর পক্ষে রূহ চিরতরে কবজ করে আবার দেহে ফিরিয়ে দেওয়া অসম্ভব নয়। যা তোমরা দেখোনি, তা প্রতিদিন যা দেখছ তারই মতো।"
+          },
+          {
+            "en": "Al-Qurtubi draws the same inference: the verse points to the gathering and the raising through the word ba'th, because the second creation stands to the first as waking stands to sleep, and whoever has power over one has power over the other. The Muyassar writes the likeness into each clause, the returning of spirits in waking resembling the bringing of the dead to life. Ma'arif al-Qur'an calls it a window that everyone sees every day.",
+            "bn": "কুরতুবীও একই সিদ্ধান্তে পৌঁছান। বা'স শব্দের মাধ্যমে আয়াতটি হাশর ও পুনরুত্থানের দিকে ইঙ্গিত করে। কারণ প্রথম সৃষ্টির তুলনায় দ্বিতীয় সৃষ্টির অবস্থান ঠিক ঘুমের পর জাগরণের মতো। যিনি একটার উপর ক্ষমতা রাখেন, তিনি অন্যটার উপরও ক্ষমতা রাখেন। মুয়াসসার প্রতিটি বাক্যেই তুলনাটা বসিয়ে দেয়: জেগে ওঠার সময় রূহ ফিরিয়ে দেওয়া যেন মৃতকে জীবিত করার মতো। মাআরিফুল কুরআন একে বলে এমন এক জানালা, যা প্রত্যেকে প্রতিদিন দেখে।"
+          },
+          {
+            "en": "At-Tabari names the deniers of resurrection as the people the argument first answered. The verse describes their denial; it licenses nothing against any living person or community. Its address is plural and general: He takes you, He knows what you earned, to Him is your return. Every reader who woke this morning stands inside the evidence, the believer as much as anyone.",
+            "bn": "তাবারী বলেন, এ দলিল প্রথমে জবাব দিয়েছিল পুনরুত্থান অস্বীকারকারীদের। আয়াতটি তাদের অস্বীকারের বর্ণনা দেয়, কিন্তু আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। আয়াতের সম্বোধন বহুবচনে, সবার প্রতি: তিনি তোমাদের নিয়ে নেন, তোমাদের কামাই জানেন, তাঁর কাছেই তোমাদের ফেরা। আজ সকালে যে পাঠকই জেগে উঠেছেন, তিনি নিজেই এ প্রমাণের ভেতরে আছেন। মুমিনও তার বাইরে নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then Told What You Did",
+          "bn": "তারপর আমলের খবর"
+        },
+        "p": [
+          {
+            "en": "Two more thummas close the verse: then to Him is your return, then He will inform you of what you used to do. Ibn Kathir places the return on the Day of Resurrection and reads the informing as recompense, good for good and evil for evil; at-Tabari gives the same. Al-Baghawi places the return in the hereafter, and as-Sa'di stresses the order of the words: to Him, and not to another. The guardians and the final taking in 6:61 and 6:62 continue the thought; they are left for their own place.",
+            "bn": "আরও দুটি সুম্মা দিয়ে আয়াত শেষ হয়: তারপর তাঁর কাছেই তোমাদের ফেরা, তারপর তোমরা যা করতে তিনি তা জানিয়ে দেবেন। ইবন কাসীর ফেরাটাকে রাখেন কিয়ামতের দিনে, আর জানিয়ে দেওয়াকে পড়েন প্রতিদান হিসেবে: ভালোর বদলে ভালো, মন্দের বদলে মন্দ। তাবারীও তাই বলেন। বাগাভী ফেরাকে রাখেন আখিরাতে। সা'দী শব্দের ক্রমে জোর দেন: তাঁর কাছেই, অন্য কারও কাছে নয়। ৬:৬১ ও ৬:৬২-এ রক্ষক ফেরেশতা আর শেষ নিয়ে নেওয়ার কথায় চিন্তাটা এগিয়ে যায়। সেগুলো তাদের নিজ জায়গার জন্য রইল।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a graded hadith to it. A sound narration on the same pairing, not attached to this verse, is in al-Bukhari's Sahih (6312): Narrated Hudhaifa: When the Prophet ﷺ went to bed, he would say: \"Bismika amutu wa ahya\" (In Your name I die and I live). And when he got up he would say: \"Al-hamdu li l-lahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur\" (Praise be to Allah who gave us life after He had caused us to die, and to Him is the rising).",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই মানসহ কোনো হাদিস এর সঙ্গে জোড়েনি। তবে ঘুম আর জাগরণের একই জোড়া নিয়ে একটি সহীহ বর্ণনা আছে সহীহ বুখারীতে (৬৩১২), যা এ আয়াতের সঙ্গে সংশ্লিষ্ট নয়। হুযাইফা (রাঃ) বলেন, নবী ﷺ যখন বিছানায় যেতেন, বলতেন: \"বিসমিকা আমূতু ওয়া আহইয়া\" (আপনার নামেই আমি মরি ও বাঁচি)। আর যখন উঠতেন, বলতেন: \"আলহামদু লিল্লাহিল্লাযী আহইয়ানা বা'দা মা আমাতানা ওয়া ইলাইহিন নুশূর\" (সব প্রশংসা আল্লাহর, যিনি আমাদের মৃত্যু দেওয়ার পর জীবিত করেছেন, আর তাঁরই কাছে পুনরুত্থান)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lying Down With the Day",
+          "bn": "দিনটাকে নিয়ে শুতে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "A verse about sleep is easy to read past, because sleep is so ordinary, and that is exactly what the commentators drew from it: the ordinary is the evidence. Two habits follow without strain. Before sleeping, go over what the limbs earned, the hand, the foot and the mouth of at-Tabari's word, and settle what can be settled with Allah and with people. On waking, say the words al-Bukhari preserved and mean them, because the morning is a return and not a right, and the day it returns will be told back.",
+            "bn": "ঘুম এত সাধারণ ব্যাপার যে ঘুম নিয়ে লেখা আয়াত চোখ এড়িয়ে যায় সহজেই। অথচ তাফসীরকাররা ঠিক এখান থেকেই শিক্ষা নিয়েছেন: সাধারণ জিনিসটাই প্রমাণ। এ থেকে দুটি অভ্যাস সহজেই আসে। ঘুমানোর আগে ভেবে দেখুন, আজ অঙ্গগুলো কী কামাই করল। তাবারীর শব্দে যেমন আছে: হাত, পা, মুখ। আল্লাহর সঙ্গে আর মানুষের সঙ্গে যা মিটিয়ে নেওয়া যায়, মিটিয়ে নিন। ঘুম ভাঙলে বুখারীর সংরক্ষিত দোয়াটি পড়ুন, মন থেকে পড়ুন। কারণ সকাল আপনার পাওনা নয়, ফেরত পাওয়া জিনিস। আর যে দিনটা ফেরত এল, একদিন তার সব খবর আপনাকে শোনানো হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:63": {
     "sections": [
       {
