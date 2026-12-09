@@ -49551,6 +49551,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Work and trade freely, but let the call to prayer outrank the next sale, and keep the Day when hearts and eyes turn over in view so that leaving feels light.",
     "lessonBn": "নিশ্চিন্তে কাজ আর ব্যবসা করুন, তবে আযানের ডাককে পরের বেচাকেনার চেয়ে আগে রাখুন। আর যেদিন অন্তর ও চোখ উল্টেপাল্টে যাবে, সেদিনকে চোখের সামনে রাখুন, তাহলে ছেড়ে ওঠা হালকা লাগবে।"
+  },
+  "24:53": {
+    "reflectionEn": "They swore by Allah, the heaviest oath they had: give the order and we will march. The reply was not \"prove it\" but \"do not swear.\" Obedience that is real needs no oath to hold it up, and obedience that is hollow is not filled by one. Two words follow, read two ways: your obedience is already known for what it is, or let yours be the plain, recognised kind that believers give without swearing. Either way the oath adds nothing, and the verse closes on the One who is aware of what you do. It is easy to promise loudly about a test that has not yet come. What will I actually do when it comes?",
+    "reflectionBn": "তারা আল্লাহর নামে সবচেয়ে কঠিন কসম খেল: হুকুম দিন, আমরা বেরিয়ে পড়ব। জবাবে বলা হলো না যে প্রমাণ দেখাও। বলা হলো, কসম খেয়ো না। আনুগত্য খাঁটি হলে তাকে দাঁড় করিয়ে রাখতে কসমের দরকার হয় না। আর ফাঁপা হলে কসম দিয়ে তা ভরে না। এরপর দুটি শব্দ, যা দুইভাবে পড়া হয়েছে। এক, তোমাদের আনুগত্য কেমন, তা জানা হয়ে গেছে। দুই, তোমাদের আনুগত্য হোক সেই সাদামাটা, চেনা আনুগত্য, যা মুমিনরা কসম ছাড়াই করে। যেভাবেই পড়ুন, কসম কিছু যোগ করে না। আর আয়াত শেষ হয় তাঁর কথায়, যিনি জানেন আপনি কী করেন। যে পরীক্ষা এখনো আসেনি, তা নিয়ে জোর গলায় কথা দেওয়া সহজ। পরীক্ষা যখন আসবে, আমি আসলে কী করব?",
+    "pointsEn": [
+      "Which promise have I made to Allah with great force, about a day that has not yet come?",
+      "When I add \"I swear\" to what I say, is it because my words alone would not be believed?",
+      "Is my obedience the plain, everyday kind, or does it show itself mainly when it is announced?",
+      "Where has my tongue already gone further than my deeds have followed?",
+      "If no one heard what I say this week and only Allah saw what I do, what would He find?"
+    ],
+    "pointsBn": [
+      "যে দিন এখনো আসেনি, তা নিয়ে আল্লাহকে কোন কথাটা আমি খুব জোর দিয়ে দিয়েছি?",
+      "কথার সঙ্গে যখন কসম জুড়ে দিই, তা কি এজন্য যে শুধু আমার কথায় কেউ বিশ্বাস করবে না?",
+      "আমার আনুগত্য কি রোজকার সাদামাটা আনুগত্য, নাকি ঘোষণা দিলে তবেই তা চোখে পড়ে?",
+      "কোথায় আমার মুখ এগিয়ে গেছে অনেকটা, অথচ আমল পেছনে পড়ে আছে?",
+      "এ সপ্তাহে আমার কথা যদি কেউ না শোনে, শুধু আল্লাহ দেখেন আমি কী করি, তিনি কী দেখতে পাবেন?"
+    ],
+    "lessonEn": "Let your obedience speak through what you do rather than through oaths, for Allah is aware of the deed behind every promise.",
+    "lessonBn": "আপনার আনুগত্য কসমে নয়, কাজে প্রকাশ পাক। কারণ প্রতিটি প্রতিশ্রুতির পেছনে কী কাজ আছে, আল্লাহ তা পুরোপুরি জানেন।"
   }
 };
 

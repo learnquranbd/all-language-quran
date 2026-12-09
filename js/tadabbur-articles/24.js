@@ -4035,6 +4035,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Text Turns Back to Them",
+          "bn": "আবার সেই দলের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-aqsamu billahi jahda aymanihim: and they swore by Allah with the most solemn of their oaths. The passage has just described the believers, whose only word when called to Allah and His Messenger is \"we hear and we obey\" (24:51), and those who obey and fear Allah (24:52). Al-Qurtubi notes that the verse now returns to the hypocrites: once the text had shown their dislike of the Prophet's ﷺ ruling, it turns to what they said next. At-Tabari agrees: the swearers are those who turned from the ruling of Allah and His Messenger when called to it.",
+            "bn": "ওয়া আকসামু বিল্লাহি জাহদা আইমানিহিম: আর তারা আল্লাহর নামে কসম খেল, তাদের সবচেয়ে জোরালো কসম। ঠিক আগেই এসেছে মুমিনদের কথা। আল্লাহ ও তাঁর রসূলের দিকে ডাকা হলে তাদের একটাই জবাব: আমরা শুনলাম ও মেনে নিলাম (২৪:৫১)। তারপর এসেছে যারা আল্লাহ ও রসূলের আনুগত্য করে আর আল্লাহকে ভয় করে, তাদের কথা (২৪:৫২)। কুরতুবী বলেন, এ আয়াতে কথা আবার মুনাফিকদের দিকে ফিরল। নবী ﷺ-এর ফয়সালা যে তাদের অপছন্দ, তা দেখানোর পর এবার আসছে তারা এরপর কী বলল। তাবারীও কসমকারীদের একইভাবে চিনিয়েছেন: আল্লাহ ও রসূলের ফয়সালার দিকে ডাকা হলে যারা মুখ ফিরিয়ে নিয়েছিল, এরা তারাই।"
+          },
+          {
+            "en": "Most of the commentators fetched for this verse simply call them the hypocrites. Ibn Kathir opens with \"the people of hypocrisy\", and al-Baghawi and al-Muyassar use the same word. As-Sa'di draws the circle a little wider. He speaks of those who stayed behind from the Messenger ﷺ when he went out to fight, from among the hypocrites and from among those in whose hearts there is sickness and weakness of faith. On his account the verse reaches people whose faith is weak, and not only those whose hypocrisy was settled.",
+            "bn": "এ আয়াতের যেসব তাফসীর সামনে আছে, তার বেশিরভাগ এদের সোজা মুনাফিক বলেছে। ইবন কাসীর শুরুই করেন 'নিফাকের লোকেরা' বলে। বাগাভী ও মুয়াসসারও একই শব্দ ব্যবহার করেন। সা'দী গণ্ডিটা একটু বড় করে টানেন। তাঁর কথায় এরা হলো সেই লোকেরা, যারা রসূল ﷺ জিহাদে বের হলে পেছনে থেকে যেত। এদের মধ্যে ছিল মুনাফিকরা, আবার এমন লোকও, যাদের অন্তরে রোগ আর ঈমানে দুর্বলতা। তাঁর ব্যাখ্যায় তাই আয়াতের কথা শুধু পাকা মুনাফিক পর্যন্ত থেমে থাকে না, দুর্বল ঈমানের মানুষের কাছেও পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Far as an Oath Reaches",
+          "bn": "কসম যতদূর যেতে পারে"
+        },
+        "p": [
+          {
+            "en": "Jahda aymanihim describes how hard they swore. At-Tabari glosses it as the harshest and strongest of their oaths. Al-Qurtubi explains it as the full extent of what they were able to swear, and reads jahd grammatically as a verbal noun standing in for the phrase \"an emphatic swearing\". Al-Muyassar renders the whole clause as the hypocrites swearing by Allah with the utmost of their effort in heavy, strengthened oaths. All three put the weight on the oath itself.",
+            "bn": "জাহদা আইমানিহিম বলছে তারা কতটা জোর দিয়ে কসম খেয়েছিল। তাবারীর ব্যাখ্যায় এর মানে তাদের সবচেয়ে কড়া আর সবচেয়ে শক্ত কসম। কুরতুবী বলেন, যতটা কসম খাওয়া তাদের সাধ্যে ছিল, ততটাই। ব্যাকরণের দিক থেকে তিনি জাহদ শব্দটিকে ক্রিয়াবাচক বিশেষ্য হিসেবে পড়েন, যার অর্থ দাঁড়ায় 'জোরালোভাবে কসম খেয়ে'। মুয়াসসার পুরো অংশটা এভাবে বলে: মুনাফিকরা ভারী, পাকা কসমে নিজেদের সব চেষ্টা ঢেলে আল্লাহর নামে কসম খেল। তিনজনেরই জোর কসমটার উপর।"
+          },
+          {
+            "en": "Two others place the extremity in the Name sworn by. Al-Qurtubi relays Muqatil: whoever swears by Allah has already reached the utmost in an oath. Al-Baghawi says the same in his own words: the utmost oath is to swear by Allah, and there is no swearing above swearing by Allah. Al-Qurtubi also points back to his discussion in Surat al-An'am, where the same words open 6:109. There, and at 35:42, the oath has this verse's shape: a solemn promise of what the swearers will do if something comes, followed by a reply.",
+            "bn": "আরও দুজন চরম সীমাটা দেখেন যাঁর নামে কসম, সেই নামের মধ্যে। কুরতুবী মুকাতিলের কথা আনেন: যে আল্লাহর নামে কসম খেল, সে কসমের শেষ সীমায় পৌঁছে গেল। বাগাভী নিজের ভাষায় একই কথা বলেন: সবচেয়ে বড় কসম হলো আল্লাহর নামে কসম, এর উপরে আর কোনো কসম নেই। কুরতুবী এ-ও বলেন যে সূরা আনআমে তিনি এর ব্যাখ্যা আগেই দিয়েছেন। সেখানে ৬:১০৯ আয়াত শুরু হয়েছে হুবহু এই শব্দগুলো দিয়ে। ওখানে, আর ৩৫:৪২ আয়াতেও, কসমের গড়ন এ আয়াতের মতোই। অমুক জিনিস এলে আমরা অবশ্যই এটা করব, এমন জোরালো প্রতিশ্রুতি, আর তার পরেই জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Give the Order, We Will March",
+          "bn": "হুকুম দিন, আমরা বেরোব"
+        },
+        "p": [
+          {
+            "en": "La'in amartahum la-yakhrujunna: if you ordered them, they would surely go forth. At-Tabari spells out the order they had in mind: if you, Muhammad, commanded them to go out to fight your enemy and the believers' enemy. Al-Muyassar likewise has them promise to go out for jihad with the Messenger. Al-Qurtubi says they swore they would go out with him in time to come, and obey.",
+            "bn": "লাইন আমারতাহুম লা-ইয়াখরুজুন্না: আপনি তাদের হুকুম দিলে তারা অবশ্যই বেরিয়ে পড়বে। কোন হুকুমের কথা তারা বলছিল, তাবারী তা খুলে বলেন: হে মুহাম্মাদ, আপনার শত্রু আর মুমিনদের শত্রুর বিরুদ্ধে জিহাদে বের হওয়ার হুকুম। মুয়াসসারেও আছে, তারা রসূলের সঙ্গে জিহাদে বের হওয়ার কথা দিয়েছিল। কুরতুবীর ভাষায়, তারা কসম খেয়েছিল যে সামনের দিনগুলোতে তারা আপনার সঙ্গে বের হবে আর আনুগত্য করবে।"
+          },
+          {
+            "en": "Al-Baghawi fills in what such people used to say to the Messenger of Allah ﷺ: wherever you are, we will be with you; if you go out, we go out; if you stay, we stay; and if you order us to strive, we will strive. As-Sa'di weighs two senses of the conditional. It may mean if you order them in what lies ahead, or if you had named them specifically when you set out. He judges the first sense the more fitting.",
+            "bn": "এ ধরনের লোকেরা আল্লাহর রসূল ﷺ-কে কী বলত, বাগাভী তা তুলে ধরেন: আপনি যেখানে, আমরাও সেখানে আপনার সঙ্গে। আপনি বের হলে আমরা বের হব, আপনি থেকে গেলে আমরাও থাকব। আর জিহাদের হুকুম দিলে জিহাদ করব। শর্তবাক্যটির দুটি অর্থ সা'দী পাশাপাশি রাখেন। এক, সামনে কখনো আপনি তাদের হুকুম দিলে। দুই, বের হওয়ার সময় আপনি যদি নাম ধরে তাদের ডাকতেন। তাঁর বিচারে প্রথম অর্থটাই বেশি মানানসই।"
+          },
+          {
+            "en": "Al-Qurtubi also gives an occasion of revelation for the verse: after they had shown their dislike of the ruling, the hypocrites came to the Prophet ﷺ with a sweeping pledge, and the verse came down. He gives no chain or source for this report, and no other commentator fetched here repeats it, so it is only noted and nothing is built on it. What every account shares is the oath's shape: a loud promise of obedience to a command that has not yet come.",
+            "bn": "কুরতুবী আয়াতটির একটি শানে নুযূলও উল্লেখ করেন। তাতে আছে, ফয়সালার প্রতি অপছন্দ দেখানোর পর মুনাফিকরা নবী ﷺ-এর কাছে এসে বিরাট এক অঙ্গীকার করল, আর তখন আয়াতটি নাজিল হলো। এ বর্ণনার কোনো সনদ বা উৎস তিনি দেননি। এখানে পড়া অন্য কোনো তাফসীরেও এটি নেই। তাই কথাটা শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। সব বর্ণনায় যা মিলে যায়, তা হলো কসমের চেহারা: যে হুকুম এখনো আসেনি, তার আনুগত্যের জোরালো প্রতিশ্রুতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pause, Then Two Words",
+          "bn": "থেমে যাওয়া, তারপর দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qul la tuqsimu: say, do not swear. Ibn Kathir and at-Tabari both gloss it plainly as \"do not take oaths\"; al-Muyassar adds a word, do not swear falsely. Al-Qurtubi and al-Baghawi each mark a pause here: the sentence is complete at la tuqsimu. What follows, ta'atun ma'rufatun, is two words standing on their own, a noun and its adjective with no verb, \"obedience known\" or \"a recognised obedience\". The commentators supply the missing part differently, and the sense turns on which part is supplied.",
+            "bn": "কুল লা তুকসিমু: বলুন, কসম খেয়ো না। ইবন কাসীর ও তাবারী দুজনেই এর সোজা ব্যাখ্যা দেন: শপথ কোরো না। মুয়াসসার একটি শব্দ যোগ করে বলে, মিথ্যা কসম খেয়ো না। কুরতুবী ও বাগাভী দুজনেই বলেন, এখানে এসে বাক্য পূর্ণ হলো। এরপর আসে তাআতুম মারুফাহ। দুটি শব্দ, একটি বিশেষ্য আর তার বিশেষণ, সঙ্গে কোনো ক্রিয়া নেই। অর্থ দাঁড়ায় 'জানা আনুগত্য', কিংবা 'চেনা পথের আনুগত্য'। বাক্যের বাকি অংশটুকু প্রত্যেক তাফসীরকার নিজের মতো করে পূরণ করেন। আর কোন অংশ পূরণ করা হলো, তার উপরই নির্ভর করে আয়াতের অর্থ।"
+          },
+          {
+            "en": "The command has a near twin in 9:94: qul la ta'tadhiru, say, do not make excuses, followed there by \"Allah has already informed us of your news\". As-Sa'di explains this verse in almost those words. Do not swear, he says, means we have no need of your oaths or your excuses, for Allah has informed us of your news. Your obedience is known and not hidden from us; we used to see in you heaviness and sluggishness without any excuse. So there is no ground, he concludes, for either your excuse or your oath.",
+            "bn": "এ হুকুমের প্রায় যমজ আছে ৯:৯৪ আয়াতে: কুল লা তা'তাযিরু, বলুন, অজুহাত দেখিয়ো না। সেখানে এর পরেই আছে, আল্লাহ আমাদের তোমাদের খবর আগেই জানিয়ে দিয়েছেন। সা'দী এ আয়াতের ব্যাখ্যা দেন প্রায় সেই ভাষাতেই। কসম খেয়ো না মানে, তোমাদের কসম বা অজুহাত কোনোটারই আমাদের দরকার নেই, কারণ আল্লাহ তোমাদের খবর আমাদের জানিয়ে দিয়েছেন। তোমাদের আনুগত্য আমাদের জানা, লুকানো কিছু নয়। কোনো ওজর ছাড়াই তোমাদের গড়িমসি আর আলস্য আমরা দেখে আসছি। তাই তাঁর উপসংহার, তোমাদের অজুহাত বা কসম, কোনোটারই কোনো ভিত্তি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Already Known for What It Is",
+          "bn": "যে আনুগত্যের আসল চেহারা জানা"
+        },
+        "p": [
+          {
+            "en": "The first reading takes \"known\" as an exposure. At-Tabari relates it from Mujahid, through Ibn Jurayj, on qul la tuqsimu ta'atun ma'rufatun: \"Your obedience to me is known: that you lie\" (our translation). His own gloss runs the same way: do not swear, for this is an obedience known from you, and it is marked by falsehood. Al-Qurtubi gives Mujahid's sense in fuller words: your obedience is known, and it is lying and denial; what is known from you is falsehood rather than sincerity.",
+            "bn": "প্রথম পাঠে 'জানা' শব্দটি মুখোশ খুলে দেওয়ার কথা। তাবারী ইবন জুরাইজের সূত্রে মুজাহিদ থেকে কুল লা তুকসিমু তাআতুম মারুফাহ-র ব্যাখ্যা আনেন: 'আমার প্রতি তোমাদের আনুগত্য কেমন, তা জানা আছে: তোমরা মিথ্যা বলো' (আমাদের অনুবাদ)। তাবারীর নিজের ব্যাখ্যাও একই দিকে যায়। কসম খেয়ো না, কারণ তোমাদের এ আনুগত্য জানা, আর তাতে মিশে আছে মিথ্যা। কুরতুবী মুজাহিদের অর্থটা আরও খুলে বলেন। তোমাদের আনুগত্য জানা হয়ে গেছে, তা মিথ্যা আর অস্বীকার। তোমাদের কাছ থেকে যা জানা, তা মিথ্যা, ইখলাস নয়।"
+          },
+          {
+            "en": "Al-Baghawi says this is the meaning of Mujahid's statement and phrases it his own way: this is obedience by word and tongue, without belief, and it is known, meaning it is known from you that you lie and say what you do not do. Al-Muyassar keeps the reading short: your obedience is known to be of the tongue only. As-Sa'di, as seen above, takes the same line: your obedience is known and not hidden. On this reading the two words describe the swearers, and the description is not a kind one.",
+            "bn": "বাগাভী বলেন, মুজাহিদের কথার অর্থ এটাই, আর তিনি নিজের ভাষায় সেটা বলেন। এ আনুগত্য শুধু কথায় আর জিহ্বায়, অন্তরের বিশ্বাস ছাড়া। আর তা জানা, মানে তোমাদের সম্পর্কে জানা আছে যে তোমরা মিথ্যা বলো, আর যা করো না তা বলো। মুয়াসসার এ পাঠ সংক্ষেপে বলে: তোমাদের আনুগত্য জানা, সেটা কেবল মুখের। সা'দীও, আগেই যেমন দেখা গেল, একই পথে যান: তোমাদের আনুগত্য জানা, লুকানো নয়। এ পাঠে দুটি শব্দ কসমকারীদের বর্ণনা দেয়, আর বর্ণনাটা মোটেই প্রশংসার নয়।"
+          },
+          {
+            "en": "Ibn Kathir gives this as his first reading, introduced with \"it was said\": your obedience is known, mere words with no deed behind them, and every time you swear you lie. He sets two verses beside it. One is 9:96: \"They swear to you so that you might be satisfied with them.\" The other is 63:2: \"They have taken their oaths as a cover\" (the English abridgement cites 58:16, which opens with the same words).",
+            "bn": "ইবন কাসীর এটাকে প্রথম পাঠ হিসেবে আনেন, 'বলা হয়েছে' বলে। তোমাদের আনুগত্য জানা, তা কেবল কথা, পেছনে কোনো কাজ নেই। আর যতবার তোমরা কসম খাও, মিথ্যা বলো। পাশে তিনি দুটি আয়াত রাখেন। একটি ৯:৯৬: তারা তোমাদের কাছে কসম খায়, যাতে তোমরা তাদের উপর সন্তুষ্ট হও। অন্যটি ৬৩:২: তারা তাদের কসমগুলোকে ঢাল বানিয়ে নিয়েছে। (সংক্ষিপ্ত ইংরেজি সংস্করণে আছে ৫৮:১৬, যার শুরুও একই শব্দে।)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or a Plain, Recognised Obedience",
+          "bn": "নাকি সাদামাটা, চেনা আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "The second reading takes \"known\" as \"recognised, proper\", and hears an instruction. Ibn Kathir, again with \"it was said\", supplies a verb: let your affair be a recognised obedience, done in the proper way, without swearing or oaths, as the believers obey Allah and His Messenger without swearing; so be like them. Al-Qurtubi offers two ways to complete the phrase: a recognised obedience is more fitting for you than your oaths, or let there be from you recognised obedience and recognised speech, with sincerity of heart, and no need for an oath.",
+            "bn": "দ্বিতীয় পাঠে 'মারুফ' মানে চেনা, যথাযথ। এখানে কানে আসে একটি নির্দেশ। ইবন কাসীর এবারও 'বলা হয়েছে' বলে একটি ক্রিয়া জুড়ে দেন। তোমাদের ব্যাপারটা হোক চেনা পথের আনুগত্য, ঠিকঠাকভাবে, কসম আর শপথ ছাড়া। মুমিনরা যেমন কোনো কসম ছাড়াই আল্লাহ ও তাঁর রসূলের আনুগত্য করে। কাজেই তোমরাও তাদের মতো হও। কুরতুবী বাক্যটি পূরণ করার দুটি উপায় দেন। এক, তোমাদের কসমের চেয়ে চেনা আনুগত্যই তোমাদের জন্য উত্তম। দুই, তোমাদের কাছ থেকে আসুক চেনা আনুগত্য আর চেনা কথা, অন্তরের ইখলাসসহ। তখন কসমের কোনো দরকারই থাকে না।"
+          },
+          {
+            "en": "Al-Baghawi records the same line twice. Under \"it was said\" he gives: a recognised obedience with a sincere intention is better and finer than an oath of the tongue that the deed does not match. Then he names Muqatil ibn Sulayman: let there be from you a recognised obedience. On this reading the two words prescribe rather than describe. A reader may set it beside 24:51, where the believers' whole answer, \"we hear and we obey\", carries no oath at all.",
+            "bn": "বাগাভী একই কথা দুবার আনেন। 'বলা হয়েছে' বলে তিনি লেখেন, খাঁটি নিয়তের চেনা আনুগত্য মুখের সেই কসমের চেয়ে উত্তম আর শ্রেয়, যার সঙ্গে কাজ মেলে না। তারপর মুকাতিল ইবন সুলাইমানের নাম নিয়ে বলেন: তোমাদের কাছ থেকে আসুক চেনা আনুগত্য। এ পাঠে দুটি শব্দ বর্ণনা দেয় না, নির্দেশ দেয়। পাঠক চাইলে এর পাশে রাখতে পারেন ২৪:৫১ আয়াত। সেখানে মুমিনদের পুরো জবাব হলো, আমরা শুনলাম ও মেনে নিলাম। তাতে কোনো কসম নেই।"
+          },
+          {
+            "en": "The commentators leave the question open. At-Tabari, al-Muyassar and as-Sa'di give only the first. Ibn Kathir gives both, each under \"it was said\", without choosing. Al-Qurtubi lists the second before Mujahid's, and al-Baghawi lists Mujahid's before the others, and neither ranks them. They differ on whether the two words expose the swearers or instruct them. They agree on what the verse needs: an oath does not stand in for obedience, whether that obedience is known to be missing or required to be plain.",
+            "bn": "কোন পাঠটি ঠিক, তাফসীরকারেরা সে প্রশ্ন খোলা রেখেছেন। তাবারী, মুয়াসসার ও সা'দী শুধু প্রথম পাঠটি দেন। ইবন কাসীর দুটিই দেন, দুটিই 'বলা হয়েছে' বলে, কোনোটিকে বেছে নেন না। কুরতুবী দ্বিতীয়টি আনেন মুজাহিদের কথার আগে, আর বাগাভী আনেন মুজাহিদের কথা আগে। কেউই একটিকে অন্যটির উপর প্রাধান্য দেননি। তাঁদের মতভেদ এখানে: দুটি শব্দ কি কসমকারীদের মুখোশ খুলছে, নাকি তাদের নির্দেশ দিচ্ছে। তবে আয়াতের মূল কথায় তাঁরা একমত। আনুগত্য না থাকুক, কিংবা সাদামাটা আনুগত্যই দাবি হোক, কসম কখনো আনুগত্যের জায়গা নিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Creator Sees",
+          "bn": "স্রষ্টা যা দেখেন"
+        },
+        "p": [
+          {
+            "en": "Inna llaha khabirun bima ta'malun: Allah is fully aware of what you do. At-Tabari spreads the phrase across every case: He is aware of your obedience to Allah and His Messenger, or your opposition to their command, or any other affair of yours; none of it is hidden from Him, and He will repay you for all of it. Al-Qurtubi narrows it to the gap the verse has exposed: your obedience in word and your opposition in deed.",
+            "bn": "ইন্নাল্লাহা খাবীরুম বিমা তা'মালুন: তোমরা যা করো, আল্লাহ সে বিষয়ে পুরোপুরি অবগত। তাবারী কথাটাকে সব অবস্থায় ছড়িয়ে দেন। আল্লাহ ও তাঁর রসূলের আনুগত্য, কিংবা তাঁদের হুকুমের বিরোধিতা, কিংবা তোমাদের অন্য যেকোনো কাজ, সবকিছুর খবর তিনি রাখেন। কিছুই তাঁর কাছে গোপন নয়, আর সবকিছুর প্রতিদান তিনি দেবেন। কুরতুবী কথাটাকে আয়াতের ধরিয়ে দেওয়া সেই ফাঁকের উপর আনেন: মুখে তোমাদের আনুগত্য, আর কাজে বিরোধিতা।"
+          },
+          {
+            "en": "Ibn Kathir draws out the contrast between two audiences. He knows you, and knows who obeys from who disobeys. Swearing and a show of obedience while the inside is otherwise may pass with created beings, but the Creator knows the secret and what is more hidden still, the words of 20:7, and no deception passes with Him. As-Sa'di hears a warning: what awaits such people, and is feared for them, is the coming of Allah's punishment, which is why the verse closes this way, and He will repay them in full.",
+            "bn": "ইবন কাসীর দুই দর্শকের তফাতটা সামনে আনেন। তিনি তোমাদের জানেন, কে আনুগত্য করে আর কে নাফরমানি করে, তাও জানেন। ভেতরে এক, বাইরে কসম আর আনুগত্যের প্রদর্শনী, এটা হয়তো মানুষের কাছে চলে যায়। কিন্তু স্রষ্টা জানেন গোপন কথা, আর তার চেয়েও গোপন যা, সেটাও। কথাটা ২০:৭ আয়াতের ভাষা। কোনো ছলচাতুরী তাঁর কাছে চলে না। সা'দী এখানে শোনেন একটি সতর্কবাণী। এমন লোকদের সামনে অপেক্ষা করছে, আর তাদের জন্য আশঙ্কা হয়, আল্লাহর আজাব নেমে আসার। সে কারণেই আয়াত এভাবে শেষ হয়েছে, আর তিনি তাদের পুরো প্রতিদান দেবেন।"
+          },
+          {
+            "en": "The next verse turns the refusal into a command. Swearing is set aside, and in its place comes 24:54: \"Say: obey Allah and obey the Messenger; but if you turn away, then upon him is only what he has been charged with, and upon you what you have been charged with.\" The English abridgement of Ibn Kathir explains it as following the Book of Allah and the Sunnah of His Messenger. None of the tafsirs fetched for this verse attaches a hadith to it.",
+            "bn": "পরের আয়াত এই 'না'-কে একটি হুকুমে বদলে দেয়। কসম সরিয়ে রাখা হলো, তার জায়গায় এল ২৪:৫৪: বলুন, আল্লাহর আনুগত্য করো, রসূলের আনুগত্য করো। তোমরা মুখ ফিরিয়ে নিলে তাঁর দায় শুধু সেটুকু, যার ভার তাঁকে দেওয়া হয়েছে, আর তোমাদের দায় সেটুকু, যার ভার তোমাদের দেওয়া হয়েছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে এর ব্যাখ্যা আছে: আল্লাহর কিতাব আর তাঁর রসূলের সুন্নাহ মেনে চলা। এ আয়াতের যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pattern, Not a Name",
+          "bn": "নাম নয়, একটি ধরন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir finds lying so much a part of their nature that it reaches even what they themselves choose, and he cites 59:11 and 59:12. There the hypocrites tell their disbelieving brothers among the People of the Book, \"If you are expelled, we will surely go out with you\", and Allah bears witness that they are liars: if those are expelled, they will not go out with them. The promise there, la'in ukhrijtum la-nakhrujanna, has the same build as the oath here, and the same verb of going out.",
+            "bn": "ইবন কাসীরের মতে মিথ্যা এদের স্বভাবের এতটা গভীরে যে নিজেদের বেছে নেওয়া ব্যাপারেও তা ঢুকে পড়ে। প্রমাণ হিসেবে তিনি আনেন ৫৯:১১ ও ৫৯:১২। সেখানে মুনাফিকরা আহলে কিতাবের কাফির ভাইদের বলে, তোমাদের বের করে দেওয়া হলে আমরাও অবশ্যই তোমাদের সঙ্গে বেরিয়ে যাব। আর আল্লাহ সাক্ষ্য দেন, তারা মিথ্যাবাদী। ওদের বের করে দেওয়া হলে এরা সঙ্গে বের হবে না। ওখানকার প্রতিশ্রুতি, লাইন উখরিজতুম লানাখরুজান্না, আর এখানকার কসম, দুটির গড়ন একই, বেরিয়ে পড়ার ক্রিয়াটিও একই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a group in the Prophet's ﷺ lifetime who swore loudly to obey an order not yet given, and whose obedience was known for what it was. It names no one living, and it licenses nothing against any person or community today. It is not a tool for calling anyone a hypocrite. Its use is inward. As-Sa'di observes that oaths and excuses help only someone whose case is uncertain, for whom an excuse might bring acquittal.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: নবী ﷺ-এর জীবদ্দশার একদল লোক, যারা এখনো না-দেওয়া হুকুম মানার জোরালো কসম খেয়েছিল, আর যাদের আনুগত্যের আসল চেহারা জানা ছিল। আয়াতটি আজকের কোনো জীবিত মানুষের নাম নেয় না। কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। কাউকে মুনাফিক বলে দাগানোর হাতিয়ার এটি নয়। এর কাজ ভেতরের দিকে। সা'দী লক্ষ করেন, কসম আর অজুহাত কাজে আসে শুধু তার, যার ব্যাপারটা অস্পষ্ট। তার বেলায় হয়তো অজুহাত দিয়ে নির্দোষ প্রমাণ হতে পারে।"
+          },
+          {
+            "en": "The question left with the reader is whether his own obedience needs such props. Later in the surah, 24:63 returns to those who slip away from the Messenger's command. Here the lesson is closer to home. A promise sworn about tomorrow's test costs little; Allah is aware of today's plain deed. Real obedience will be recognised without an oath, and missing obedience will not be supplied by swearing.",
+            "bn": "পাঠকের হাতে প্রশ্নটা থেকে যায়: তার নিজের আনুগত্যের কি এমন ঠেকনার দরকার পড়ে? সূরার আরও পরে ২৪:৬৩ আয়াত আবার ফিরে আসে তাদের কথায়, যারা রসূলের হুকুম থেকে চুপিচুপি সরে পড়ে। এখানে শিক্ষাটা আরও কাছের। কালকের পরীক্ষা নিয়ে কসম খেয়ে কথা দিতে কিছুই লাগে না। আল্লাহ খবর রাখেন আজকের সাদামাটা আমলের। আনুগত্য খাঁটি হলে কসম ছাড়াই তা চেনা যাবে। আর আনুগত্য না থাকলে কসম দিয়ে তার অভাব পূরণ হবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "24:55": {
     "sections": [
       {
