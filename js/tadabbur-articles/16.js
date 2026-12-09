@@ -619,6 +619,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "The One Who Sent It Down",
+          "bn": "যিনি তা নামিয়েছেন"
+        },
+        "p": [
+          {
+            "en": "Huwa alladhi anzala min al-sama'i ma'an: it is He who sent down water from the sky. The sentence opens on the pronoun, He, before any verb. At-Tabari's paraphrase ties that He to everything just counted: He who favoured you with these blessings, and created for you the cattle, the horses and the other beasts for your benefit and welfare, is the Lord who sent down water from the sky. The giver of the herds is named as the giver of their rain.",
+            "bn": "হুওয়াল্লাযী আনযালা মিনাস সামায়ি মাআন: তিনিই আকাশ থেকে পানি নামিয়েছেন। বাক্যের শুরু কোনো ক্রিয়া দিয়ে নয়, সর্বনাম দিয়ে: তিনি। তাবারী তাঁর ব্যাখ্যায় এই 'তিনি'-কে জুড়ে দেন আগের আয়াতগুলোতে গোনা সব নিয়ামতের সঙ্গে। যিনি তোমাদের এসব নিয়ামত দিয়েছেন, তোমাদের উপকার আর কল্যাণের জন্য চতুষ্পদ জন্তু, ঘোড়া ও অন্য সব পশু সৃষ্টি করেছেন, তিনিই সেই রব, যিনি আকাশ থেকে পানি নামিয়েছেন। পশুপাল যিনি দিলেন, তাদের বৃষ্টিও তিনিই দেন।"
+          },
+          {
+            "en": "The verse leaves ma'an, water, unspecified, and the commentators name it. At-Tabari: ya'ni matar, He means rain. The Muyassar has Him send it down for you min al-sahab, from the clouds. Ibn Kathir glosses al-sama' itself: wa huwa al-'ulw, and that is what is high above. Sky, cloud and height point the same way: the water comes from where no one can climb to fetch it. Ibn Kathir's remark on how the passage turns here from the herds to the rain is set out in the article on 16:11.",
+            "bn": "আয়াতে শুধু 'মাআন', পানি, কোন পানি তা বলা নেই। তাফসীরকারেরা নামটা বলে দেন। তাবারী বলেন, ইয়া'নী মাতার: অর্থাৎ বৃষ্টি। মুয়াসসারের ভাষায় তিনি তোমাদের জন্য তা নামান মিনাস সাহাব, মেঘ থেকে। ইবন কাসীর ব্যাখ্যা করেন 'সামা' শব্দটাকেই: ওয়া হুওয়াল উলু, অর্থাৎ যা উপরে। আকাশ, মেঘ, উচ্চতা, তিনটি শব্দই একই দিক দেখায়। পানি মানুষের কাছে আসে এমন জায়গা থেকে, যেখানে উঠে কেউ তা আনতে পারে না। পশুপালের কথা থেকে বৃষ্টির কথায় এই মোড় নিয়ে ইবন কাসীরের মন্তব্য ১৬:১১ আয়াতের প্রবন্ধে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sweet Enough to Swallow",
+          "bn": "যে পানি সহজে গলায় নামে"
+        },
+        "p": [
+          {
+            "en": "Lakum minhu sharab: for you, from it, is drink. Al-Qurtubi defines the word plainly: al-sharab ma yushrab, drink is what is drunk. At-Tabari has sharab tashrabunahu, drink you drink. Ibn Kathir stops on its quality: ja'alahu 'adhban zulalan yasughu lakum sharabuhu, He made it sweet and clear, easy for you to swallow, wa lam yaj'alhu milhan ujajan, and did not make it salty and bitter. The English abridgement of his commentary says the same: fresh and pure so that they can drink it, not salty and undrinkable.",
+            "bn": "লাকুম মিনহু শারাব: তোমাদের জন্য তা থেকে পানীয়। কুরতুবী শব্দটার সংজ্ঞা দেন সাদামাটাভাবে: আশ-শারাবু মা ইউশরাব, যা পান করা হয় তা-ই শারাব। তাবারী বলেন, শারাবুন তাশরাবূনাহু, যে পানীয় তোমরা পান করো। ইবন কাসীর থামেন পানির গুণে। তাঁর কথায়, আল্লাহ একে বানিয়েছেন মিঠা ও স্বচ্ছ, যা তোমাদের গলা দিয়ে সহজে নেমে যায়। একে লোনা ও তেতো বানাননি, মিলহান উজাজা। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একই কথা বলে: পান করার মতো মিঠা ও বিশুদ্ধ, লোনা নয়, অপেয় নয়।"
+          },
+          {
+            "en": "His two pairs of words are the Qur'an's own. In 35:12 the two bodies of water are not alike: hadha 'adhbun furatun sa'ighun sharabuhu, this is fresh and sweet, pleasant to drink, wa hadha milhun ujaj, and that is salty and bitter. Ibn Kathir does not cite that verse here; the match comes from setting the two side by side. And in 56:68 to 56:70 the Qur'an asks about the water you drink: did you bring it down from the clouds, or do We? Law nasha'u ja'alnahu ujajan: if We willed, We could make it bitter, so why are you not grateful?",
+            "bn": "তাঁর দুই জোড়া শব্দ কুরআনেরই শব্দ। ৩৫:১২ আয়াতে বলা হয়েছে, দুই জলাধার সমান নয়: হাযা আযবুন ফুরাতুন সায়িগুন শারাবুহু, এটা মিঠা, সুপেয়, পান করতে আরাম; ওয়া হাযা মিলহুন উজাজ, আর ওটা লোনা, তেতো। ইবন কাসীর এখানে সে আয়াতের উল্লেখ করেননি। মিলটা চোখে পড়ে দুটো আয়াত পাশাপাশি রাখলে। আর ৫৬:৬৮ থেকে ৫৬:৭০ আয়াতে কুরআন জিজ্ঞেস করে তোমাদের পান করা পানির কথা: মেঘ থেকে তা কি তোমরা নামিয়েছ, নাকি আমি নামাই? লাও নাশাউ জাআলনাহু উজাজা: আমি চাইলে একে তেতো করে দিতে পারতাম, তবু কেন তোমরা শোকর করো না?"
+          },
+          {
+            "en": "Read beside that question, a word as plain as drink carries more than it seems to. Sweetness is not owed. The sea is water too, and no one quenches a thirst with it. Someone who has only known water that tastes of nothing easily forgets that tasting of nothing is itself the gift: no salt, no bitterness, nothing to strain away before it can be swallowed. The verse also puts drink first, before any tree or herd.",
+            "bn": "ওই প্রশ্নের পাশে রেখে পড়লে 'পানীয়'-এর মতো সাদামাটা শব্দও অনেক ভারী হয়ে ওঠে। মিঠা পানি কারও পাওনা নয়। সাগরের পানিও তো পানি, কিন্তু তা খেয়ে কেউ তেষ্টা মেটায় না। যে মানুষ সারাজীবন স্বাদহীন পানিই খেয়ে এসেছে, সে সহজেই ভুলে যায় যে এই স্বাদহীনতাটাই আসল দান। এতে লবণ নেই, তিক্ততা নেই, গেলার আগে ছেঁকে ফেলার মতো কিছু নেই। আয়াতে পানীয়ের কথা এসেছে সবার আগে, গাছ বা পশুর আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shajar Means More Than Trees",
+          "bn": "শাজার মানে শুধু বৃক্ষ নয়"
+        },
+        "p": [
+          {
+            "en": "Wa minhu shajar: and from it, shajar. Ma'arif al-Qur'an says the word is mostly used of a tree that stands on a trunk, but is sometimes used, in an absolute sense, of everything that grows on land, grass on stems and tendrils included. That wider sense is what is meant here, it argues, because the pasturing of cattle is mentioned immediately after, and pasturing mostly concerns grass. The meaning of the noun is settled by the verb that follows it.",
+            "bn": "ওয়া মিনহু শাজার: আর তা থেকে শাজার। মাআরিফুল কুরআন বলে, শব্দটা সাধারণত সেই গাছকে বোঝায়, যা কাণ্ডের উপর দাঁড়িয়ে থাকে। তবে কখনো কখনো এটা ব্যাপক অর্থে মাটিতে জন্মানো সবকিছুকে বোঝায়, ডাঁটা বা লতানো ঘাসও তার মধ্যে পড়ে। মাআরিফের যুক্তি, এখানে সেই ব্যাপক অর্থই উদ্দেশ্য। কারণ ঠিক পরেই এসেছে পশু চরানোর কথা, আর চরানোর সম্পর্ক বেশির ভাগ ঘাসের সঙ্গে। অর্থাৎ বিশেষ্যটার মানে ঠিক করে দেয় তার পরের ক্রিয়াটা।"
+          },
+          {
+            "en": "Al-Qurtubi calls shajar well known, then widens it in his gloss: from the rains He makes grow ashjaran wa 'urushan wa nabatan, trees, trellised plants and vegetation. The Muyassar keeps the tree and ties it at once to the animals: He brought out for you by it shajar in which you pasture your beasts. Read together, these glosses let the word cover whatever a grazing animal feeds on, from the grass at its feet to leaves it can reach on a low tree.",
+            "bn": "কুরতুবী বলেন, শাজার তো সবার চেনা। তারপর ব্যাখ্যায় তিনি একে বড় করে দেন: বৃষ্টি থেকে আল্লাহ জন্মান আশজারান ওয়া উরূশান ওয়া নাবাতান, গাছ, মাচায় ওঠা লতা আর উদ্ভিদ। মুয়াসসার 'গাছ' কথাটা রাখে, তবে সঙ্গে সঙ্গে তা জুড়ে দেয় পশুর সঙ্গে: তিনি তা দিয়ে তোমাদের জন্য এমন শাজার বের করেছেন, যাতে তোমরা তোমাদের পশু চরাও। এই ব্যাখ্যাগুলো একসঙ্গে পড়লে শব্দটার ভেতরে আসে চরে বেড়ানো পশু যা কিছু খায় সবই, পায়ের কাছের ঘাস থেকে শুরু করে নিচু গাছের নাগালের পাতা পর্যন্ত।"
+          },
+          {
+            "en": "Two small details in the wording reward a second look. The second clause has no lakum, for you; the first had it. Ibn Kathir and the Muyassar both supply it, akhraja lakum bihi shajaran, He brought out for you by it growth, so for them the pasture is addressed to people as much as the drink. And minhu, from it, comes twice. Ibn Kathir and the Muyassar unfold the second as water bringing growth out of the ground; at-Tabari and al-Baghawi read it as the trees' own drink, a reading the article on 16:11 sets out.",
+            "bn": "শব্দবিন্যাসের দুটো ছোট খুঁটিনাটি আরেকবার দেখার মতো। প্রথম অংশে 'লাকুম', তোমাদের জন্য, ছিল। দ্বিতীয় অংশে তা নেই। ইবন কাসীর ও মুয়াসসার দুজনেই কথাটা নিজেদের ব্যাখ্যায় বসিয়ে দেন: আখরাজা লাকুম বিহী শাজারা, তা দিয়ে তিনি তোমাদের জন্য উদ্ভিদ বের করেছেন। তাঁদের পাঠে পানীয়ের মতো চারণভূমিও মানুষকে উদ্দেশ করেই দেওয়া। আর 'মিনহু', তা থেকে, এসেছে দুবার। ইবন কাসীর ও মুয়াসসার দ্বিতীয়টিকে খোলেন এভাবে: পানি মাটি থেকে উদ্ভিদ বের করে আনে। তাবারী ও বাগাভী একে পড়েন গাছের নিজের পানীয় হিসেবে। সে পাঠ ১৬:১১ আয়াতের প্রবন্ধে বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Voice Says Tar'awn",
+          "bn": "সব কণ্ঠে একই তার'আওন"
+        },
+        "p": [
+          {
+            "en": "Fihi tusimun: in which you pasture. Here there is no dispute at all. At-Tabari glosses it tar'awn, you graze your animals, and then writes, wa bi-nahwi alladhi qulna fi dhalika qala ahl al-ta'wil: the people of interpretation said much as we have said. He shows it with a long run of chains. From 'Ikrimah, by two routes: tar'awn. From Ibn 'Abbas, by four routes: three give the same word or say as much, and one gives a fuller line, trees in which they pasture their cattle and their sheep.",
+            "bn": "ফীহি তুসীমূন: যাতে তোমরা চরাও। এখানে কোনো মতভেদই নেই। তাবারী এর অর্থ করেন তার'আওন, তোমরা পশু চরাও। তারপর লেখেন, ব্যাখ্যাকারেরা এ বিষয়ে আমাদের কথার কাছাকাছি কথাই বলেছেন। প্রমাণ হিসেবে তিনি আনেন সনদের লম্বা সারি। ইকরিমা থেকে দুই সূত্রে: তার'আওন। ইবন আব্বাস (রাঃ) থেকে চারটি সূত্রে। এর তিনটি সূত্রে সেই একই শব্দ বা একই কথা। একটি সূত্রে কথাটা একটু পূর্ণ: এমন গাছ, যেখানে তারা তাদের গবাদি পশু আর ছাগল-ভেড়া চরায়।"
+          },
+          {
+            "en": "The list goes on: ad-Dahhak by two routes, 'Abdullah ibn 'Abd al-Rahman ibn Abza, Qatadah by three, and Ibn Zayd, who adds that al-isamah means pasturing. Ibn Kathir names five of the same authorities, Ibn 'Abbas, 'Ikrimah, ad-Dahhak, Qatadah and Ibn Zayd, all glossing it tar'awn. When a word gathers this many voices for one meaning, the agreement is itself a finding. Reflection can move on from what the word means to what its picture holds.",
+            "bn": "তালিকা চলতেই থাকে: দাহহাক দুই সূত্রে, আবদুল্লাহ ইবন আবদুর রহমান ইবন আবযা, কাতাদা তিনটি সূত্রে, আর ইবন যায়দ। ইবন যায়দ যোগ করেন, ইসামা মানে চরানো। ইবন কাসীর এঁদের মধ্যে পাঁচজনের নাম নেন: ইবন আব্বাস (রাঃ), ইকরিমা, দাহহাক, কাতাদা ও ইবন যায়দ। সবার ব্যাখ্যা একই, তার'আওন। একটি শব্দের একটি অর্থে এত কণ্ঠ একমত হলে সেই ঐকমত্যই একটা প্রাপ্তি। তখন চিন্তার কাজটা সরে যায়। শব্দের মানে কী, সে প্রশ্ন আর থাকে না। প্রশ্ন দাঁড়ায়, শব্দটা যে ছবি আঁকে তার ভেতরে কী আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Herds Let Loose in Open Land",
+          "bn": "খোলা প্রান্তরে ছেড়ে দেওয়া পাল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari also lays out the verb's family. Asama fulanun ibilahu yusimuha isamatan: a man sets his camels grazing; sawwamaha means the same; samat hiya: they grazed, so they are sa'imah. From this, he says, livestock let loose in the open desert and elsewhere to graze are called sa'imah. Al-Qurtubi gives the same forms and adds that al-sawam and al-sa'im mean one thing, al-mal al-ra'i, wealth that grazes. Asamtuha, I took them out to pasture, so I am musim and they are musamah.",
+            "bn": "তাবারী ক্রিয়াটার গোটা পরিবারও সাজিয়ে দেখান। আসামা ফুলানুন ইবিলাহু ইউসীমুহা ইসামাতান: লোকটা তার উট চরাতে ছেড়ে দিল। সাওয়ামাহা-ও একই অর্থ। সামাত হিয়া: উটগুলো চরল, তাই তারা সায়িমা। তাবারী বলেন, এ থেকেই মরু প্রান্তরে বা অন্য কোথাও চরার জন্য খোলা ছেড়ে দেওয়া পশুকে বলা হয় সায়িমা। কুরতুবীও একই রূপগুলো দেন। সঙ্গে যোগ করেন, সাওয়াম আর সায়িম একই জিনিস: আল-মালুর রাঈ, যে সম্পদ চরে খায়। আসামতুহা, আমি তাদের চারণে নিয়ে গেলাম, তাই আমি মুসীম আর তারা মুসামা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an renders isamah as leaving cattle to graze freely in a pasture. Ibn Kathir adds the everyday phrase al-ibil al-sa'imah, grazing camels, and the plain definition al-sawm: al-ra'y, sawm is grazing. At-Tabari, in Ibn Zayd's report, and al-Qurtubi both cite the same half-line of poetry to show the form in use: a man is addressed as ibn musimat al-ajmal, and Ibn Zayd explains it as son of a woman who grazes camels. The word lived in the speech of people who kept herds.",
+            "bn": "মাআরিফুল কুরআন ইসামার অর্থ করে পশুকে চারণভূমিতে স্বাধীনভাবে চরতে ছেড়ে দেওয়া। ইবন কাসীর যোগ করেন রোজকার একটা কথা, আল-ইবিলুস সায়িমা, চরে খাওয়া উট। আর দেন সোজা সংজ্ঞা: আস-সাওমু আর-রা'য়ু, সাওম মানে চরানো। তাবারীতে ইবন যায়দের বর্ণনায় এবং কুরতুবীতে, দুই জায়গাতেই কবিতার একই চরণ এসেছে শব্দটার ব্যবহার দেখাতে। সেখানে একজনকে ডাকা হয়েছে ইবনা মুসীমাতিল আজমাল বলে। ইবন যায়দ এর অর্থ করেন, উট চরানো নারীর ছেলে। শব্দটা বেঁচে ছিল পশুপালকদের মুখের ভাষায়।"
+          },
+          {
+            "en": "The picture is of animals walking out and feeding on what they did not plant, on ground that no one watered. The verse speaks to the owners, you pasture, and the owners' work is real: leading the herd out, watching it, bringing it home, the going and returning that 16:6 names. Yet the green that work depends on is listed here under minhu, from that water, and the water under huwa, He. The herder chooses the pasture; he does not make it grow.",
+            "bn": "ছবিটা এমন: পশুরা বেরিয়ে যায়, আর খায় এমন জিনিস যা তারা বোনেনি, এমন মাটিতে যাতে কেউ পানি দেয়নি। আয়াত কথা বলছে মালিকদের সঙ্গে, তোমরা চরাও। মালিকের খাটুনিও সত্যি: পাল বের করে নেওয়া, পাহারা দেওয়া, ঘরে ফিরিয়ে আনা। এই যাওয়া-আসার কথা ১৬:৬ আয়াতে আছে। তবু যে সবুজের উপর এত খাটুনি নির্ভর করে, এখানে তা রাখা হয়েছে 'মিনহু'-র নিচে, সেই পানি থেকে। আর পানিকে রাখা হয়েছে 'হুওয়া'-র নিচে, তিনি। রাখাল চারণভূমি বেছে নিতে পারে, কিন্তু তাতে ঘাস গজাতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Distance or a Mark",
+          "bn": "দূরে যাওয়া, নাকি চিহ্ন রাখা"
+        },
+        "p": [
+          {
+            "en": "On where the word itself comes from, the sources give two answers, and this article settles neither. Al-Qurtubi writes: wa asl al-sawm al-ib'ad fi al-mar'a, the root sense of sawm is going far in the pasture. On that account the word holds the distance a herd covers as it feeds. He then reports az-Zajjaj, who takes it from al-sumah, a mark: either because grazing animals leave marks on the ground as they feed, or because they are marked when sent out to pasture.",
+            "bn": "শব্দটার উৎস কোথায়, সে প্রশ্নে সূত্রগুলো দুই রকম উত্তর দেয়। এ প্রবন্ধ কোনোটাকেই চূড়ান্ত করে না। কুরতুবী লেখেন, ওয়া আসলুস সাওমি আল-ইব'আদু ফিল মার'আ: সাওমের মূল অর্থ চারণভূমিতে দূর পর্যন্ত চলে যাওয়া। সে হিসেবে শব্দটার ভেতরে আছে পালের খেতে খেতে পেরোনো পথের দূরত্ব। তারপর তিনি যাজ্জাজের মত আনেন। যাজ্জাজ একে নেন আস-সূমা থেকে, যার অর্থ চিহ্ন। হয় এ জন্য যে চরার সময় পশুরা মাটিতে চিহ্ন রেখে যায়, নয়তো এ জন্য যে চারণে পাঠানোর সময় তাদের গায়ে চিহ্ন দেওয়া হয়।"
+          },
+          {
+            "en": "Al-Qurtubi carries the question on to two words of the same family. Al-khayl al-musawwamah, a phrase the Qur'an uses at 3:14 among the things people love, may mean the grazed horses or the marked ones, he says. And on musawwimin, the Qur'an's word for the angels at 3:125, he reports al-Akhfash: they may be marked, or they may be sent out, from sawwama fiha al-khayl, he sent the horses into it. Both times al-Qurtubi gives the two senses without choosing between them.",
+            "bn": "কুরতুবী প্রশ্নটা টেনে নেন একই পরিবারের আরও দুটি শব্দে। আল-খাইলুল মুসাওয়ামা কথাটা কুরআন এনেছে ৩:১৪ আয়াতে, মানুষের প্রিয় জিনিসের তালিকায়। কুরতুবী বলেন, এর মানে হতে পারে চরে খাওয়া ঘোড়া, আবার হতে পারে চিহ্নিত ঘোড়া। আর মুসাওয়িমীন, ৩:১২৫ আয়াতে ফেরেশতাদের বেলায় কুরআনের শব্দ, এ নিয়ে তিনি আখফাশের মত আনেন: তাঁরা চিহ্নিত হতে পারেন, আবার পাঠানোও হতে পারেন। দ্বিতীয় অর্থটা এসেছে সাওয়ামা ফীহাল খাইল থেকে, অর্থাৎ সেখানে সে ঘোড়া ছেড়ে দিল। দুবারই কুরতুবী দুটো অর্থ পাশাপাশি রাখেন, কোনোটা বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Pasture to Price",
+          "bn": "চারণভূমি থেকে দরদাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records one more branch and credits it only to ba'duhum, some. They traced al-sawm fi al-bay', sawm in selling, that is bargaining, to the same root: each of the two parties goes after what suits him, a higher price or a lower one, as grazing herds go wherever they please in their pasture. He follows it with a line of al-A'sha in which al-musim, the one who drives a herd to pasture, is at a loss where to drive it. At-Tabari reports the derivation without adopting or rejecting it.",
+            "bn": "তাবারী আরেকটি শাখার কথা লেখেন, আর কৃতিত্ব দেন শুধু 'বা'দুহুম', কেউ কেউ-কে। তাঁরা বেচাকেনার 'সাওম', মানে দরদাম, একই মূলের সঙ্গে জুড়েছেন। তাঁদের ব্যাখ্যা: ক্রেতা-বিক্রেতা দুজনেই নিজের সুবিধার পেছনে ছোটে, একজন দাম বাড়াতে, অন্যজন কমাতে। ঠিক যেমন চরে বেড়ানো পাল মাঠের যেদিকে খুশি চলে যায়। এরপর তাবারী আ'শার একটি পঙ্‌ক্তি আনেন। সেখানে আল-মুসীম, অর্থাৎ যে পাল চারণে নিয়ে যায়, দিশা পায় না কোন দিকে হাঁকাবে। তাবারী এ ব্যুৎপত্তি জানিয়ে দেন, গ্রহণও করেন না, খণ্ডনও করেন না।"
+          },
+          {
+            "en": "Ibn Kathir closes his short comment on this verse with a report: Ibn Majah narrated that the Messenger of Allah ﷺ forbade al-sawm before sunrise. The entry in Ibn Majah's Sunan, number 2206, reads in full: It was narrated that 'Ali said: \"The Messenger of Allah (ﷺ) forbade haggling before sunrise, and (he forbade) slaughtering animals that yield milk.\" Ibn Majah gives no grading of his own. The English renders al-sawm as haggling, the bargaining sense that at-Tabari reported above.",
+            "bn": "ইবন কাসীর এ আয়াতের ছোট আলোচনাটা শেষ করেন একটি বর্ণনা দিয়ে: ইবন মাজাহ বর্ণনা করেছেন, রাসূলুল্লাহ ﷺ সূর্যোদয়ের আগে 'সাওম' করতে নিষেধ করেছেন। ইবন মাজাহর সুনানে ২২০৬ নম্বরে পুরো বর্ণনাটা এই: আলী (রাঃ) বলেন, \"রাসূলুল্লাহ ﷺ সূর্যোদয়ের আগে দরদাম করতে নিষেধ করেছেন, আর দুধেল পশু জবাই করতেও নিষেধ করেছেন।\" (আমাদের অনুবাদ) ইবন মাজাহ নিজে এর কোনো মান নির্ণয় করেননি। ইংরেজি অনুবাদে 'সাওম'-এর অর্থ নেওয়া হয়েছে দরদাম, অর্থাৎ বেচাকেনার সেই অর্থ, যা তাবারী উপরে উল্লেখ করেছেন।"
+          },
+          {
+            "en": "Ibn Kathir places the report straight after his definition of sawm as grazing and says nothing about which sense he has in view. It is not a narration about this verse, it concerns trade rather than pasture, and no ruling about grazing is drawn from it here. Beyond it, none of the commentaries fetched for this verse attaches a sound hadith to it, and none gives an occasion of revelation. The verse stands in the surah's long count of favours.",
+            "bn": "ইবন কাসীর বর্ণনাটা বসিয়েছেন 'সাওম মানে চরানো' সংজ্ঞার ঠিক পরেই। কোন অর্থ তাঁর উদ্দেশ্য, তা তিনি বলেননি। বর্ণনাটা এ আয়াত সম্পর্কে নয়। এর বিষয় ব্যবসা, চারণ নয়। তাই এখান থেকে পশু চরানোর কোনো বিধান বের করা হচ্ছে না। এর বাইরে এ আয়াতের জন্য সংগৃহীত কোনো তাফসীরে আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত নেই, শানে নুযূলও নেই। আয়াতটি সূরার নিয়ামত গোনার দীর্ঘ সারির একটি অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Milk That Comes Back",
+          "bn": "দুধ হয়ে যা ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "The Muyassar ends its gloss one step further than the others: wa ya'udu 'alaykum darruha wa naf'uha, and their milk and their benefit come back to you. The pasture feeds the animals, and the animals give back to the people who led them out. One short verse holds the whole chain: sky to water, water to growth, growth to herd, and through the herd back to the household. Of all its links, only the first drink reaches people directly.",
+            "bn": "মুয়াসসার তার ব্যাখ্যা অন্যদের চেয়ে এক ধাপ এগিয়ে শেষ করে: ওয়া ইয়াঊদু আলাইকুম দাররুহা ওয়া নাফ'উহা, আর তাদের দুধ ও উপকার তোমাদের কাছেই ফিরে আসে। চারণভূমি পশুকে খাওয়ায়, আর পশু ফিরিয়ে দেয় সেই মানুষদের, যারা তাকে চরাতে নিয়ে গিয়েছিল। ছোট্ট একটি আয়াতে পুরো শিকলটা ধরা আছে: আকাশ থেকে পানি, পানি থেকে সবুজ, সবুজ থেকে পশুপাল, আর পাল হয়ে আবার ঘরে। এর সব কড়ার মধ্যে কেবল প্রথম চুমুকটাই সরাসরি মানুষের কাছে পৌঁছায়।"
+          },
+          {
+            "en": "The Qur'an sets the same pairing elsewhere. In 79:31 to 79:33 He brought out of the earth its water and its pasture, mar'aha, mata'an lakum wa li-an'amikum, as provision for you and your livestock. In 20:54 the command is kulu wa-r'aw an'amakum, eat and pasture your livestock, and the verse ends: in that are signs for people of understanding. None of the commentaries on 16:10 cites these verses; they are set beside it here because they share its two halves, a people and their herds fed from one ground.",
+            "bn": "কুরআন অন্য জায়গাতেও এই জোড়াটা রেখেছে। ৭৯:৩১ থেকে ৭৯:৩৩ আয়াতে আল্লাহ মাটি থেকে বের করেছেন তার পানি আর তার চারণভূমি, মার'আহা, মাতা'আল লাকুম ওয়া লি-আন'আমিকুম, তোমাদের আর তোমাদের পশুর জীবনোপকরণ হিসেবে। ২০:৫৪ আয়াতের আদেশ: কুলূ ওয়ার'আও আন'আমাকুম, খাও এবং তোমাদের পশু চরাও। আয়াতের শেষে আছে, এতে বোধসম্পন্নদের জন্য নিদর্শন রয়েছে। ১৬:১০ আয়াতের কোনো তাফসীর এ আয়াতগুলো উল্লেখ করেনি। এখানে এগুলো পাশে রাখা হলো, কারণ এদের দুই অংশই এক: মানুষ আর তাদের পশু, একই মাটি থেকে খায়।"
+          },
+          {
+            "en": "What the verse asks for first is attention. A glass of water is the end of a long journey that began in a cloud. A cup of milk is the end of a longer one: rain, then green growth, then an animal walking out to feed, then someone's hands. Before the next drink, try naming the links back to the first, and stop at huwa, He. Four verses on, 16:14 opens with the same words, wa huwa alladhi, and ends la'allakum tashkurun, perhaps you will be grateful.",
+            "bn": "আয়াতটি সবার আগে চায় মনোযোগ। এক গ্লাস পানি এক লম্বা সফরের শেষ মাথা, যে সফর শুরু হয়েছিল মেঘে। এক কাপ দুধের সফর আরও লম্বা: বৃষ্টি, তারপর সবুজ, তারপর চরতে বের হওয়া একটি পশু, তারপর কারও হাত। পরেরবার পানি খাওয়ার আগে কড়াগুলো একে একে পেছন দিকে গুনে দেখুন, আর থামুন 'হুওয়া'-তে, তিনি। চারটি আয়াত পরে ১৬:১৪ শুরু হয়েছে একই শব্দে, ওয়া হুওয়াল্লাযী, আর শেষ হয়েছে লা'আল্লাকুম তাশকুরূন দিয়ে: যাতে তোমরা শোকর করো।"
+          }
+        ]
+      }
+    ]
+  },
   "16:11": {
     "sections": [
       {

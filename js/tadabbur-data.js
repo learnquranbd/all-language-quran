@@ -46757,6 +46757,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the question of what your Lord sent down by reading it yourself. Do not dismiss revelation with a borrowed label, and do not hand that label on to others.",
     "lessonBn": "আপনার রব কী নাযিল করেছেন, সে প্রশ্নের জবাব দিন নিজে পড়ে। ধার করা তকমা দিয়ে ওহিকে উড়িয়ে দেবেন না, সে তকমা অন্যের হাতেও তুলে দেবেন না।"
+  },
+  "16:10": {
+    "reflectionEn": "A glass of water and a green hillside with sheep on it look like two separate things. This verse makes them one gift. The same water sent down from the sky becomes what you drink, and becomes the growth where your animals graze. The word for that grazing pictures herds let loose to wander and feed, and what they find comes back to people as milk and many other benefits. Between the cloud and the cup there are many hands, and between the pasture and the plate many more. Yet the verse begins with He: it is He who sent it down. Every sip and every meal has a first Giver, before all the others.",
+    "reflectionBn": "এক গ্লাস পানি আর ভেড়া চরে বেড়ানো সবুজ টিলা দেখতে দুটো আলাদা জিনিস। এ আয়াত দুটোকে এক দান বানিয়ে দেয়। আকাশ থেকে নামানো একই পানি হয় আপনার পানীয়, আবার সেই পানিতেই জন্মায় সবুজ, যেখানে আপনার পশু চরে। চরানোর জন্য যে শব্দ, তাতে ভাসে খোলা মাঠে ছেড়ে দেওয়া পালের ছবি, যারা ঘুরে ঘুরে খায়। আর তারা যা খায়, তা মানুষের কাছে ফিরে আসে দুধ হয়ে, আরও নানা উপকার হয়ে। মেঘ থেকে পেয়ালা পর্যন্ত অনেক হাত, চারণভূমি থেকে থালা পর্যন্ত আরও বেশি। তবু আয়াতের শুরু 'তিনি' দিয়ে: তিনিই তা নামিয়েছেন। প্রতিটি চুমুক আর প্রতিটি লোকমার পেছনে সবার আগে আছেন একজন দাতা।",
+    "pointsEn": [
+      "When did I last drink a glass of water and think about where it first came from?",
+      "Do I treat sweet water as cheap because it is easy to get, or as a gift that could have been made bitter?",
+      "What reaches my table through animals, fields and other people's work, and have I thanked the One behind all of them?",
+      "Which ordinary gift have I stopped noticing simply because it has never failed to arrive?",
+      "How could I turn one daily drink or meal into a moment of remembering and thanks?"
+    ],
+    "pointsBn": [
+      "শেষ কবে এক গ্লাস পানি খেতে খেতে ভেবেছি, এ পানি প্রথমে কোথা থেকে এল?",
+      "মিঠা পানি সহজে পাই বলে কি তাকে সস্তা ভাবি? নাকি মনে রাখি, এ পানি তেতো-লোনাও হতে পারত?",
+      "পশু, খেত আর অন্য মানুষের খাটুনি পেরিয়ে আমার দস্তরখানে কী কী আসে? এ সবকিছুর পেছনে যিনি, তাঁর শোকর কি আদায় করেছি?",
+      "কোন সাধারণ নিয়ামত আমি আর খেয়ালই করি না, শুধু এ জন্য যে তা কখনো আসতে ভোলেনি?",
+      "প্রতিদিনের একবার পানি খাওয়া বা একবেলার খাবারকে কীভাবে আল্লাহকে স্মরণ আর শোকরের মুহূর্ত বানাতে পারি?"
+    ],
+    "lessonEn": "Trace your water and your food back past every hand to the One who sends the rain, and let each drink and each meal become a moment of thanks.",
+    "lessonBn": "আপনার পানি আর খাবারের পথ ধরে প্রতিটি হাত পেরিয়ে পিছিয়ে যান সেই সত্তা পর্যন্ত, যিনি বৃষ্টি পাঠান। প্রতিটি চুমুক আর প্রতিটি লোকমা হয়ে উঠুক শোকরের মুহূর্ত।"
   }
 };
 
