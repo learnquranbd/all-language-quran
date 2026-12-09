@@ -53629,6 +53629,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count each safe arrival as His pardon over much you were not taken for, answer it with repentance and thanks, and never read another's disaster as their punishment.",
     "lessonBn": "প্রতিটি নিরাপদ পৌঁছানোকে গণ্য করুন তাঁর মাফ হিসেবে, যিনি অনেক কিছুর জন্য আপনাকে পাকড়াও করেননি। এর জবাব দিন তওবা আর শুকরিয়া দিয়ে, আর অন্যের বিপর্যয়কে কখনো তাদের শাস্তি বলে পড়বেন না।"
+  },
+  "42:50": {
+    "reflectionEn": "Four portions are named across two verses: daughters to one home, sons to another, both to a third, and to a fourth no child at all. The verse does not close by praising any household. It closes with two of His names, Knowing and Able. Those who explained it even gave prophets as examples, two of whom had no child born to them, so no portion can serve as a measure of anyone's worth. Every family I know stands somewhere on this list, my own included. What came to me came as a gift, and what did not come was held back by the same One who knows. So I ask whether I receive my portion with thanks, and whether my words ever make another family's portion heavier.",
+    "reflectionBn": "দুই আয়াতে চারটি ভাগের কথা: কোনো ঘরে কন্যা, কোনো ঘরে পুত্র, কোনো ঘরে দুই-ই, আর কোনো ঘরে একটি সন্তানও নেই। আয়াত কোনো পরিবারের প্রশংসা দিয়ে শেষ হয় না। শেষ হয় তাঁর দুটি নাম দিয়ে: সর্বজ্ঞ, সর্বশক্তিমান। যাঁরা আয়াতটি ব্যাখ্যা করেছেন, তাঁরা দৃষ্টান্ত দিয়েছেন নবীদের দিয়েও, আর তাঁদের দুজনের কোনো সন্তান জন্মায়নি। তাহলে কোনো ভাগই কারও মর্যাদা মাপার মানদণ্ড হতে পারে না। আমার চেনা প্রতিটি পরিবার এই তালিকার কোথাও না কোথাও আছে, আমারটাও। যা পেয়েছি তা দান হয়েই এসেছে, আর যা আসেনি তা আটকে রেখেছেন সেই একই সর্বজ্ঞ। তাই নিজেকে জিজ্ঞেস করি, আমার ভাগ কি আমি শুকরিয়ার সঙ্গে গ্রহণ করি? আর আমার কথা কি কখনো অন্য কোনো পরিবারের ভাগকে আরও ভারী করে তোলে?",
+    "pointsEn": [
+      "Which of the four portions describes my own home, and when did I last thank Allah for it by name?",
+      "When I meet a couple with no children, do my questions or my looks add to a weight they already carry?",
+      "Do I greet the birth of a daughter with the same joy as the birth of a son, in my words and in my face?",
+      "If I am still waiting for a child, can I keep asking Him while trusting that He is Knowing and Able?",
+      "Do I speak of my children as my achievement, or as a gift I was trusted with?"
+    ],
+    "pointsBn": [
+      "চারটি ভাগের কোনটি আমার ঘরের ছবি? শেষ কবে নির্দিষ্ট করে এর জন্য আল্লাহর শুকরিয়া আদায় করেছি?",
+      "নিঃসন্তান কোনো দম্পতির সঙ্গে দেখা হলে আমার প্রশ্ন বা চাহনি কি তাদের আগে থেকে বয়ে বেড়ানো বোঝাকে আরও ভারী করে?",
+      "মেয়ের জন্মের খবরে কি ছেলের জন্মের মতোই খুশি হই, মুখের কথায় আর চেহারায়?",
+      "আমি যদি এখনো সন্তানের অপেক্ষায় থাকি, তিনি সর্বজ্ঞ ও সর্বশক্তিমান, এই ভরসা রেখে কি তাঁর কাছে চেয়ে যেতে পারি?",
+      "নিজের সন্তানদের কথা বলতে গিয়ে কি তাদের আমার কৃতিত্ব হিসেবে দেখাই, নাকি আমানত হিসেবে পাওয়া দান হিসেবে?"
+    ],
+    "lessonEn": "Receive whatever portion of children Allah has given you with thanks, and never treat childlessness, or a home of daughters, as a mark of anyone's lesser worth.",
+    "lessonBn": "আল্লাহ সন্তানের যে ভাগ দিয়েছেন, শুকরিয়ার সঙ্গে তা গ্রহণ করুন। আর নিঃসন্তান হওয়া বা শুধু কন্যাসন্তান থাকাকে কখনো কারও মর্যাদা কম হওয়ার চিহ্ন ভাববেন না।"
   }
 };
 

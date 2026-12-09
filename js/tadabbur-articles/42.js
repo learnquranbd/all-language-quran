@@ -3579,6 +3579,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Sentence, Four Households",
+          "bn": "এক বাক্যে চার ঘর"
+        },
+        "p": [
+          {
+            "en": "Aw yuzawwijuhum dhukranan wa-inathan: or He pairs them, males and females. The verse opens with 'or', so it finishes a sentence that 42:49 began. There Allah declares that the dominion of the heavens and the earth is His, that He creates what He wills, and that He gives daughters to whom He wills and sons to whom He wills. Here the list is completed with a third gift, both kinds together, and a fourth portion: wa-yaj'alu man yasha'u 'aqima, and He makes whom He wills barren.",
+            "bn": "আও ইউযাওয়িজুহুম যুকরানান ওয়া ইনাসা: অথবা তিনি তাদের পুত্র ও কন্যা মিলিয়ে দেন। আয়াতের শুরুতেই 'অথবা', তাই এটি ৪২:৪৯ আয়াতে শুরু হওয়া বাক্যেরই শেষ অংশ। সেখানে আল্লাহ জানিয়েছেন, আসমান ও যমীনের রাজত্ব তাঁরই। তিনি যা চান সৃষ্টি করেন, যাকে চান কন্যা দেন, যাকে চান পুত্র দেন। এখানে তালিকা পূর্ণ হয় তৃতীয় দান দিয়ে, দুই ধরনের সন্তান একসঙ্গে। তারপর আসে চতুর্থ ভাগ: ওয়া ইয়াজআলু মান ইয়াশাউ আকীমা, আর যাকে চান তিনি বন্ধ্যা করেন।"
+          },
+          {
+            "en": "Ibn Kathir draws the four out plainly: Allah has made people four kinds, some given daughters, some given sons, some given both, and some withheld from both and made barren, with no offspring. The Muyassar reads the two verses the same way, adding to each of the first two gifts that it comes without the other. Ma'arif al-Qur'an notes that 42:49 names daughters before sons, and, citing al-Qurtubi, relays a saying of Wathila ibn al-Asqa' (RA) about a mother whose first child is a daughter.",
+            "bn": "ইবন কাসীর চারটি ভাগ সোজাসুজি গুনে দেখান। আল্লাহ মানুষকে চারটি ভাগে ভাগ করেছেন: কাউকে দেন কন্যা, কাউকে পুত্র, কাউকে দুই-ই, আর কাউকে দুই থেকেই বঞ্চিত রেখে বন্ধ্যা করেন, তার কোনো বংশধর থাকে না। মুয়াসসারও দুই আয়াতকে এভাবেই পড়ে, আর প্রথম দুটি দানের প্রতিটির সঙ্গে যোগ করে যে তা আসে অন্যটি ছাড়া। মাআরিফুল কুরআন লক্ষ করে, ৪২:৪৯ আয়াতে কন্যার নাম এসেছে পুত্রের আগে। কুরতুবীর বরাতে সেখানে ওয়াসিলা ইবনুল আসকা (রাঃ)-এর একটি উক্তিও আছে, এমন মাকে নিয়ে যাঁর প্রথম সন্তান মেয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also draws a plain consequence from the pair. No one's intention or authority has any share in the creation of a human being, it says, not even that of the parents, who are only its apparent agents; the mother does not even know, before the birth, what is being formed in her womb. Every portion in the list, then, arrives as Allah's gift or Allah's withholding, and the verbs bear that out: He gives, He pairs, He makes.",
+            "bn": "মাআরিফুল কুরআন দুই আয়াত থেকে একটি সরল সিদ্ধান্তও টানে। মানুষ সৃষ্টিতে কারও ইচ্ছা বা ক্ষমতার কোনো অংশ নেই, এমনকি মা-বাবারও নয়। তাঁরা কেবল বাহ্যিক মাধ্যম। জন্মের আগে মা জানেনই না তাঁর গর্ভে কী গড়ে উঠছে। তাহলে তালিকার প্রতিটি ভাগ আসে হয় আল্লাহর দান হয়ে, নয়তো তাঁর আটকে রাখা হয়ে। ক্রিয়াগুলোও সে কথাই বলে: তিনি দেন, তিনি মেলান, তিনি করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pairing, Read Three Ways",
+          "bn": "জোড়া মেলানোর তিন ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The verb yuzawwijuhum, from the root z-w-j, to pair, is where the commentators part ways. At-Tabari gives Mujahid, with his chain through Ibn Abi Najih: He mixes them, and tazwij is that a woman bears a boy, then a girl, then a boy, then a girl. Ad-Dahhak, also in at-Tabari, says the same in fewer words: the woman bears a male once and a female once. Al-Qurtubi opens his own comment on the phrase with Mujahid's alternating births.",
+            "bn": "যা-ওয়াও-জীম ধাতু থেকে আসা ইউযাওয়িজুহুম ক্রিয়াতেই তাফসীরকারদের পথ আলাদা হয়ে যায়। ধাতুটির অর্থ জোড়া বাঁধা। তাবারী ইবন আবী নাজীহের সূত্রে মুজাহিদের কথা আনেন: তিনি তাদের মিশিয়ে দেন। তাযবীজ মানে, নারী একটি ছেলে জন্ম দেয়, তারপর একটি মেয়ে, আবার ছেলে, আবার মেয়ে। তাবারীতেই দাহহাক একই কথা বলেন আরও সংক্ষেপে: নারী একবার পুত্র জন্ম দেয়, একবার কন্যা। কুরতুবীও এ অংশের আলোচনা শুরু করেন মুজাহিদের এই পালাক্রমের জন্ম দিয়ে।"
+          },
+          {
+            "en": "A second reading makes the pairing a single birth. At-Tabari records Ibn Zayd: or He places in one birth a male and a female, as twins. Al-Qurtubi gives the same from Muhammad ibn al-Hanafiyya: she bears twins, a boy and a girl. A third reading finds no order in the verb at all. Qatada, in at-Tabari, swears that our Lord is able to give a man males and females and gather them all for him, and as-Suddi says simply that He gives them females and males.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় জোড়া মানে একই প্রসবে দুজন। তাবারী ইবন যায়দের কথা লিখে রাখেন: অথবা তিনি একই গর্ভে একটি পুত্র ও একটি কন্যা দেন, যমজ হিসেবে। কুরতুবী একই কথা আনেন মুহাম্মাদ ইবনুল হানাফিয়্যা থেকে: নারী যমজ জন্ম দেয়, একটি ছেলে ও একটি মেয়ে। তৃতীয় ব্যাখ্যা ক্রিয়ার ভেতরে কোনো ক্রমই দেখে না। তাবারীতে কাতাদা কসম করে বলেন, আমাদের রব একজন পুরুষকে পুত্র ও কন্যা দিয়ে সবাইকে তার জন্য একত্র করতে সক্ষম। সুদ্দী সংক্ষেপে বলেন, তিনি তাদের কন্যা ও পুত্র দুই-ই দেন।"
+          },
+          {
+            "en": "Al-Baghawi, as-Sa'di, the Muyassar and Ibn Kathir all take this third, wider sense: He gathers the two kinds for a person, so that sons and daughters are born to him. Al-Qurtubi adds a note on the language from al-Qutabi: tazwij here is joining sons and daughters together, as the Arabs say zawwajtu ibili when someone herds his large and small camels together. The commentators leave these readings side by side, and so does this article. The same root gives azwaj, mates, in 42:11.",
+            "bn": "বাগাভী, সা'দী, মুয়াসসার ও ইবন কাসীর সবাই এই তৃতীয়, প্রশস্ত অর্থটি নেন: তিনি একজনের জন্য দুই ধরনের সন্তান একত্র করেন, ফলে তার ঘরে পুত্রও জন্মায়, কন্যাও। ভাষার দিক থেকে কুরতুবী কুতাবীর একটি কথা যোগ করেন। এখানে তাযবীজ মানে পুত্র ও কন্যাকে একসঙ্গে মেলানো। আরবরা বলে যাওয়াজতু ইবিলী, যখন কেউ তার বড় ও ছোট উটগুলোকে এক পালে মিলিয়ে নেয়। তাফসীরকারেরা ব্যাখ্যাগুলো পাশাপাশি রেখে দিয়েছেন, এ লেখাও তা-ই করছে। একই ধাতু থেকে এসেছে আযওয়াজ, অর্থাৎ জোড়া বা সঙ্গী, ৪২:১১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Aqim and the Severed Line",
+          "bn": "আকীম ও ছিন্ন ধারা"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss 'aqim briefly. Qatada, as-Suddi and ad-Dahhak, all in at-Tabari, say: no child is born to him. At-Tabari also gives Ibn 'Abbas (RA), with his chain, saying: he does not fertilise. Ibn Zayd's gloss is: he begets not one, and not two. Al-Baghawi says such a person neither bears nor has a child born to him, and Ibn Kathir adds that he has no line of descendants. As-Sa'di and the Muyassar keep to the plain phrase: no child is born to him.",
+            "bn": "আকীম শব্দের ব্যাখ্যা তাফসীরকারেরা দেন অল্প কথায়। তাবারীতে কাতাদা, সুদ্দী ও দাহহাক তিনজনই বলেন: তার কোনো সন্তান জন্মায় না। তাবারী নিজ সনদে ইবন আব্বাস (রাঃ)-এর কথাও আনেন: সে গর্ভ সঞ্চার করে না। ইবন যায়দের ব্যাখ্যা: সে একটিও জন্ম দেয় না, দুটিও না। বাগাভী বলেন, এমন মানুষ নিজে জন্ম দেয় না, তার কোনো সন্তানও জন্মায় না। ইবন কাসীর যোগ করেন, তার কোনো বংশধারা থাকে না। সা'দী ও মুয়াসসার সাদামাটা কথাতেই থামেন: তার কোনো সন্তান জন্মায় না।"
+          },
+          {
+            "en": "Al-Qurtubi maps the word's range. One says rajulun 'aqim and imra'atun 'aqim, a barren man and a barren woman, with the same form for both. Its root sense, he says, is cutting off. Hence al-mulk al-'aqim, rule for whose sake ties of kinship are cut by killing and undutifulness, out of fear for the throne; a wind called 'aqim, which pollinates neither cloud nor tree; and the Day of Resurrection called a barren day, since no day comes after it. He quotes a poet: women have grown barren and bear none like him; truly, women are barren of his like.",
+            "bn": "শব্দটির পরিধি দেখান কুরতুবী। আরবিতে বলা হয় রাজুলুন আকীম, ইমরাআতুন আকীম, অর্থাৎ বন্ধ্যা পুরুষ, বন্ধ্যা নারী। দুজনের জন্য রূপ একই। তাঁর মতে এর মূল অর্থ কেটে ফেলা। তাই আল-মুলকুল আকীম বলা হয় সেই রাজত্বকে, যা হারানোর ভয়ে হত্যা আর নাফরমানিতে আত্মীয়তার বন্ধন ছিঁড়ে ফেলা হয়। আকীম বাতাস সেটি, যা মেঘ বা গাছ কোনোটিকেই পরাগ দেয় না। আর কিয়ামতের দিনকে বলা হয় আকীম দিন, কারণ এর পরে আর কোনো দিন আসবে না। তিনি এক কবির চরণ আনেন: নারীরা বন্ধ্যা হয়ে গেছে, তার মতো কাউকে আর জন্ম দেয় না; সত্যিই তার মতো সন্তানের বেলায় নারীরা বন্ধ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prophets Given as Examples",
+          "bn": "দৃষ্টান্তে নবীগণ"
+        },
+        "p": [
+          {
+            "en": "Several commentators illustrate the four portions with prophets. Al-Baghawi introduces it with qila, it is said, that this concerns the prophets: daughters to Lut (AS), who had two daughters and no son; sons to Ibrahim (AS), who had no daughter; both to Muhammad ﷺ, who had sons and daughters; and the fourth portion to Yahya and 'Isa (AS), to whom no child was born. He then adds two qualifications: this is by way of illustration, and the verse is general for all people. Ibn Kathir quotes al-Baghawi for each example.",
+            "bn": "কয়েকজন তাফসীরকার চারটি ভাগের দৃষ্টান্ত দেন নবীদের দিয়ে। বাগাভী কথাটা শুরু করেন 'কীলা', অর্থাৎ 'বলা হয়' দিয়ে: এ আয়াত নবীদের প্রসঙ্গে। কন্যা পেয়েছিলেন লূত (আঃ), তাঁর দুই মেয়ে ছিল, কোনো ছেলে জন্মায়নি। পুত্র পেয়েছিলেন ইবরাহীম (আঃ), তাঁর কোনো মেয়ে জন্মায়নি। দুই-ই পেয়েছিলেন মুহাম্মাদ ﷺ, তাঁর ছেলেও ছিল, মেয়েও। আর চতুর্থ ভাগে ইয়াহইয়া ও ঈসা (আঃ), তাঁদের কোনো সন্তান জন্মায়নি। এরপর তিনি দুটি শর্ত জুড়ে দেন: এটি দৃষ্টান্ত মাত্র, আর আয়াতটি সব মানুষের জন্য সাধারণ। ইবন কাসীর প্রতিটি দৃষ্টান্ত বাগাভীর নামেই উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Al-Qurtubi relays a stronger form from an-Naqqash: the verse came down about the prophets in particular, though its ruling is general. There Lut (AS) has the daughters, Ibrahim (AS) the sons, Isma'il and Ishaq (AS) both, and 'Isa and Yahya (AS) no child; similar words, he notes, come from Ibn 'Abbas (RA) and Ishaq ibn Bishr. Ishaq's own version: it came down about the prophets and then became general. Lut had two daughters, Ibrahim eight sons, the Prophet ﷺ four sons and four daughters, and Yahya no child. Al-Qurtubi remarks that Ishaq did not mention 'Isa.",
+            "bn": "কুরতুবী নাক্কাশ থেকে আরও জোরালো একটি রূপ আনেন: আয়াতটি নাযিল হয়েছিল বিশেষভাবে নবীদের নিয়ে, যদিও এর বিধান সবার জন্য। সে বর্ণনায় লূত (আঃ) পান কন্যা, ইবরাহীম (আঃ) পুত্র, ইসমাঈল ও ইসহাক (আঃ) দুই-ই, আর ঈসা ও ইয়াহইয়া (আঃ)-এর কোনো সন্তান নেই। কুরতুবী জানান, ইবন আব্বাস (রাঃ) ও ইসহাক ইবন বিশর থেকেও এমন কথা এসেছে। ইসহাকের নিজের ভাষ্য: আয়াতটি নবীদের নিয়ে নেমেছিল, পরে সবার জন্য সাধারণ হয়েছে। লূতের ছিল দুই কন্যা, ইবরাহীমের আটটি পুত্রসন্তান, নবী ﷺ-এর চারজন পুত্র ও চারজন কন্যা, আর ইয়াহইয়ার কোনো সন্তান ছিল না। কুরতুবী লক্ষ করেন, ইসহাক ঈসার কথা বলেননি।"
+          },
+          {
+            "en": "Ibn al-'Arabi, quoted by al-Qurtubi, gives a third version from 'our scholars'. In it the pairing means Adam (AS), to whom Hawwa' bore twins, a male and a female, in every pregnancy. Likewise, he says, Muhammad ﷺ had sons and daughters, and he names them: al-Qasim, at-Tayyib, at-Tahir, 'Abdullah, Zaynab, Umm Kulthum, Ruqayya and Fatima, all from Khadija (RA), and Ibrahim from Mariya the Copt. The counts differ from report to report, and each is left with the one who gave it.",
+            "bn": "কুরতুবী ইবনুল আরাবী থেকে 'আমাদের আলেমদের' তৃতীয় আরেকটি ভাষ্য উদ্ধৃত করেন। সেখানে জোড়া মেলানোর দৃষ্টান্ত আদম (আঃ): হাওয়া প্রতিবার গর্ভে তাঁর জন্য যমজ জন্ম দিতেন, একটি ছেলে ও একটি মেয়ে। তেমনি মুহাম্মাদ ﷺ-এর ছিল ছেলে ও মেয়ে, আর ইবনুল আরাবী তাঁদের নাম বলেন: কাসিম, তাইয়িব, তাহির, আবদুল্লাহ, যাইনাব, উম্মু কুলসূম, রুকাইয়া ও ফাতিমা, সবাই খাদীজা (রাঃ)-এর গর্ভে; আর ইবরাহীম, মারিয়া কিবতিয়ার গর্ভে। এসব বর্ণনায় সংখ্যা মেলে না। প্রতিটি সংখ্যা যিনি বলেছেন, তাঁর নামেই রেখে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing First, Then Able",
+          "bn": "আগে জ্ঞান, তারপর ক্ষমতা"
+        },
+        "p": [
+          {
+            "en": "The verse closes, innahu 'alimun qadir: He is Knowing, Able. At-Tabari explains the two names together: Allah has knowledge of what He creates and power to create what He wills; knowledge of nothing in His creation escapes Him, and nothing He wills to create defeats Him. The Muyassar uses almost the same words. As-Sa'di widens them: He knows everything and is able over everything, so He disposes of things by His knowledge and His mastery, and of His creatures by His power.",
+            "bn": "আয়াত শেষ হয় ইন্নাহু আলীমুন কাদীর দিয়ে: তিনি সর্বজ্ঞ, সর্বশক্তিমান। তাবারী দুটি নাম একসঙ্গে ব্যাখ্যা করেন। আল্লাহ যা সৃষ্টি করেন তার জ্ঞান তাঁর আছে, আর যা চান তা সৃষ্টির ক্ষমতাও আছে। তাঁর সৃষ্টির কোনো কিছুর জ্ঞানই তাঁর অগোচরে থাকে না, আর যা তিনি সৃষ্টি করতে চান, কিছুই তাঁকে অক্ষম করতে পারে না। মুয়াসসার প্রায় একই শব্দ ব্যবহার করে। সা'দী অর্থটা আরও ছড়িয়ে দেন: তিনি সবকিছু জানেন, সবকিছুর উপর ক্ষমতা রাখেন। তাই নিজ জ্ঞান ও নিপুণতায় তিনি সবকিছুর ব্যবস্থা করেন, আর নিজ ক্ষমতায় পরিচালনা করেন তাঁর সৃষ্টিকে।"
+          },
+          {
+            "en": "Ibn Kathir ties each name to the list. 'Alim: He knows who is due each of these portions. Qadir: He is able to do what He wills in making people differ in this way. The order is worth noticing. Knowledge comes first, so the portion a household receives is neither chance nor neglect; power comes second, so no portion is beyond Him to give. Ma'arif al-Qur'an reads the two verses together as a statement of His absolute power and perfect wisdom.",
+            "bn": "ইবন কাসীর প্রতিটি নামকে তালিকার সঙ্গে জুড়ে দেন। আলীম: কোন ভাগ কার প্রাপ্য, তিনি জানেন। কাদীর: এভাবে মানুষে মানুষে পার্থক্য গড়তে তিনি যা চান তা-ই করতে সক্ষম। ক্রমটাও লক্ষ করার মতো। জ্ঞান আগে, তাই কোনো ঘরের ভাগ দৈবক্রমে আসে না, অবহেলায়ও নয়। ক্ষমতা পরে, তাই কোনো ভাগ দেওয়াই তাঁর সাধ্যের বাইরে নয়। মাআরিফুল কুরআন দুই আয়াতকে একসঙ্গে পড়ে তাঁর নিরঙ্কুশ ক্ষমতা ও পূর্ণ প্রজ্ঞার বিবরণ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four in Children, Four in Parents",
+          "bn": "সন্তানে চার, পিতামাতায় চার"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then sets this verse beside what Allah says of 'Isa (AS) in 19:21: wa-li-naj'alahu ayatan li-n-nas, and that We may make him a sign to people. He calls that a proof of His power, for He created people in four ways: Adam (AS) from dust, from neither male nor female; Hawwa' from a male without a female; everyone else from a male and a female; and 'Isa (AS) from a female without a male. With 'Isa, he says, the proof was made complete.",
+            "bn": "এরপর ইবন কাসীর এ আয়াতকে পাশে রাখেন ১৯:২১ আয়াতের, যেখানে আল্লাহ ঈসা (আঃ) সম্পর্কে বলেন: ওয়ালি নাজআলাহু আয়াতাল লিন্নাস, যেন আমি তাঁকে মানুষের জন্য নিদর্শন বানাই। তাঁর মতে সেটি আল্লাহর ক্ষমতার প্রমাণ, কারণ তিনি মানুষকে চারটি উপায়ে সৃষ্টি করেছেন। আদম (আঃ)-কে মাটি থেকে, পুরুষ বা নারী কারও মাধ্যম ছাড়া। হাওয়াকে পুরুষ থেকে, নারী ছাড়া। বাকি সবাইকে পুরুষ ও নারী থেকে। আর ঈসা (আঃ)-কে নারী থেকে, পুরুষ ছাড়া। ইবন কাসীর বলেন, ঈসাকে দিয়েই প্রমাণটি পূর্ণ হলো।"
+          },
+          {
+            "en": "He closes with a symmetry: that division concerns parents, the earlier one concerns children, each has four parts, and glory be to the Knowing, the Able. Al-Qurtubi relays a related thought from Ibn al-'Arabi: by His all-embracing power Allah creates from nothing, and by His kindness and wisdom He creates one thing from another, not out of any need. Ibn al-'Arabi also reads the four portions as a report of what usually happens, the rare case being left within the general words of 42:49, He creates what He wills.",
+            "bn": "শেষে তিনি একটি মিল দেখান: ওই ভাগ পিতামাতার বেলায়, আগেরটি সন্তানের বেলায়, আর দুটিতেই চারটি করে ভাগ। পবিত্র সেই সর্বজ্ঞ, সর্বশক্তিমান। কুরতুবী ইবনুল আরাবী থেকে কাছাকাছি একটি ভাবনা আনেন। আল্লাহ তাঁর সর্বব্যাপী ক্ষমতায় শূন্য থেকে সৃষ্টি করেন, আর নিজের দয়া ও প্রজ্ঞায় একটি জিনিস থেকে আরেকটি সৃষ্টি করেন, কোনো প্রয়োজনে নয়। ইবনুল আরাবী চারটি ভাগকে সাধারণত যা ঘটে তার বিবরণ হিসেবেও পড়েন। বিরল ঘটনাটি রয়ে গেছে ৪২:৪৯ আয়াতের ব্যাপক কথার ভেতরে: তিনি যা চান সৃষ্টি করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Likeness Drawn From Both",
+          "bn": "দুই দিক থেকে আসা সাদৃশ্য"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse ties a sound hadith to it as its occasion. Al-Qurtubi does bring narrations while discussing how a child comes from two parents, and they are general reports, not attached to this verse. One of them, which he says Muslim records, comes through 'Urwa ibn az-Zubayr from 'A'isha (RA). It begins as a question of law, whether a woman owes the ritual bath, and ends with a word on where a child's likeness comes from.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই কোনো সহীহ হাদীসকে আয়াতের প্রেক্ষাপট হিসেবে জুড়ে দেয়নি। তবে সন্তান কীভাবে মা-বাবা দুজনের থেকে আসে, সে আলোচনায় কুরতুবী কয়েকটি বর্ণনা আনেন। সেগুলো সাধারণ বর্ণনা, এ আয়াতের সঙ্গে বাঁধা নয়। এর একটি, তাঁর কথায় যা মুসলিম বর্ণনা করেছেন, এসেছে উরওয়া ইবনুয যুবাইরের সূত্রে আয়েশা (রাঃ) থেকে। এর শুরু একটি মাসআলার প্রশ্নে, নারীর উপর গোসল ফরজ হয় কি না। আর শেষ হয় সন্তানের চেহারার মিল কোথা থেকে আসে, সে কথায়।"
+          },
+          {
+            "en": "'A woman said to the Messenger of Allah ﷺ: Does a woman bathe when she has a wet dream and sees the fluid? He said: Yes. 'A'isha said to her: May your hands be in the dust, and be hurt! The Messenger of Allah ﷺ said: Leave her. Does resemblance come from anywhere but that? When her water rises above the man's water, the child resembles his maternal uncles, and when the man's water rises above hers, he resembles his paternal uncles' (our translation). Muslim records it in his Sahih, as number 314b.",
+            "bn": "'এক নারী আল্লাহর রাসূল ﷺ-কে বলল: স্বপ্নদোষ হলে নারী যদি পানি দেখতে পায়, তাকে কি গোসল করতে হবে? তিনি বললেন: হ্যাঁ। আয়েশা তাকে বললেন: তোমার হাত ধুলোয় মলিন হোক, আহত হোক! আল্লাহর রাসূল ﷺ বললেন: ওকে ছেড়ে দাও। সাদৃশ্য কি এ ছাড়া আর কোথা থেকে আসে? যখন নারীর পানি পুরুষের পানির উপরে ওঠে, সন্তান মামাদের মতো হয়; আর যখন পুরুষের পানি নারীর পানির উপরে ওঠে, সে চাচাদের মতো হয়' (আমাদের অনুবাদ)। মুসলিম তাঁর সহীহ গ্রন্থে এটি এনেছেন, নম্বর ৩১৪খ।"
+          },
+          {
+            "en": "Al-Qurtubi sets beside it a second report in Muslim, from Thawban (RA), in which the Prophet ﷺ answers a Jewish rabbi's question about male and female, and he works to reconcile the two wordings. Ibn al-'Arabi builds on them a scheme of four states of the two waters. These are scholars reasoning from texts in their own age; they are not offered here as findings of science, and nothing is built on them. What the hadith itself makes plain is enough: a child draws on both parents, and the verse names the Giver.",
+            "bn": "কুরতুবী এর পাশে রাখেন মুসলিমে বর্ণিত সাওবান (রাঃ)-এর আরেকটি হাদীস। সেখানে নবী ﷺ এক ইহুদি আলেমের প্রশ্নের জবাব দেন, পুত্র ও কন্যা হওয়া নিয়ে। দুই বর্ণনার ভাষা মেলাতে কুরতুবী বেশ খাটেন। ইবনুল আরাবী এ দুটির উপর দাঁড় করান দুই পানির চারটি অবস্থার এক ছক। এগুলো নিজ যুগে বসে গ্রন্থ থেকে আলেমদের যুক্তি। এখানে বিজ্ঞানের আবিষ্কার হিসেবে এগুলো হাজির করা হচ্ছে না, এদের উপর কিছু দাঁড় করানোও হচ্ছে না। হাদীস নিজে যা স্পষ্ট করে, সেটুকুই যথেষ্ট: সন্তান মা-বাবা দুজনের কাছ থেকেই পায়, আর আয়াত দাতার নামটি বলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Apportioned, Never Ranked",
+          "bn": "বণ্টন, মর্যাদার মাপকাঠি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying firmly. The verse speaks of Allah's apportioning, not of anyone's worth. It gives no ground to blame or look down on any woman or man without children, or on the parents of daughters, and no licence to read a family's portion as a reward or a punishment. The word 'aqim, as al-Qurtubi notes, is used of a man and of a woman alike, and the verse says only: whom He wills. The commentators' own examples place two prophets, Yahya and 'Isa (AS), among those who had no child.",
+            "bn": "কথাটা জোর দিয়ে বলা দরকার। আয়াতটি আল্লাহর বণ্টনের কথা বলে, কারও মর্যাদার কথা নয়। নিঃসন্তান কোনো নারী বা পুরুষকে দোষ দেওয়ার বা ছোট করে দেখার কোনো ভিত্তি এতে নেই। শুধু কন্যার মা-বাবাকেও নয়। কোনো পরিবারের ভাগকে পুরস্কার বা শাস্তি হিসেবে পড়ার অনুমতিও এ আয়াত দেয় না। কুরতুবী যেমন দেখিয়েছেন, আকীম শব্দটি পুরুষ ও নারী দুজনের বেলায়ই বলা হয়, আর আয়াত শুধু বলে: যাকে তিনি চান। তাফসীরকারদের নিজেদের দৃষ্টান্তেই দুজন নবী, ইয়াহইয়া ও ঈসা (আঃ), আছেন তাঁদের মধ্যে যাঁদের কোনো সন্তান ছিল না।"
+          },
+          {
+            "en": "Read in its place, the verse also answers 42:48, where man rejoices when he tastes mercy and turns ungrateful when hardship strikes. A family's portion of children is one of the plainest places where that response shows. Al-Baghawi's reminder that the verse is general for all people means every household stands somewhere on this list, and each stands under the same two names: the Knowing, who knew what He was giving, and the Able, whom nothing He willed could defeat.",
+            "bn": "নিজের জায়গায় রেখে পড়লে আয়াতটি ৪২:৪৮ আয়াতেরও জবাব দেয়। সেখানে মানুষ রহমতের স্বাদ পেলে উৎফুল্ল হয়, আর বিপদ এলে অকৃতজ্ঞ হয়ে যায়। মানুষের সেই প্রতিক্রিয়া সবচেয়ে স্পষ্ট দেখা যায় যেসব জায়গায়, পরিবারের সন্তানের ভাগ তার একটি। বাগাভী মনে করিয়ে দেন, আয়াতটি সব মানুষের জন্য সাধারণ। তাহলে প্রতিটি ঘরই এই তালিকার কোথাও আছে, আর প্রতিটি ঘরই একই দুটি নামের ছায়ায়: সর্বজ্ঞ, যিনি জানতেন কী দিচ্ছেন; আর সর্বশক্তিমান, যা তিনি চেয়েছেন তার কিছুই যাঁকে অক্ষম করতে পারেনি।"
+          }
+        ]
+      }
+    ]
+  },
   "42:52": {
     "sections": [
       {
