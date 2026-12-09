@@ -45217,6 +45217,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say your reliance on Allah plainly, then ask Him that your trial never become anyone's reason to doubt the truth, nor your own reason to leave it.",
     "lessonBn": "আল্লাহর উপর ভরসার কথা স্পষ্ট করে বলুন, তারপর তাঁর কাছে চান: আপনার পরীক্ষা যেন কারও কাছে সত্যকে সন্দেহ করার কারণ না হয়, আর আপনার নিজের কাছে তা ছেড়ে দেওয়ার কারণও না হয়।"
+  },
+  "10:106": {
+    "reflectionEn": "The order sits in a line of commands the Prophet ﷺ was told to say aloud: set your face to the religion, never be of those who associate partners, and do not call, besides Allah, on what can neither help you nor hurt you. The words are plain and the test is not. Whatever I call on in hope or in fear has, for that moment, my worship. The verse names what it means to give that to anything else: worship put where it does not belong, and the first one wronged by it is the self. Then it says this to the best of people, so that none of us imagines he is too far along to need it. Where do my hope and fear actually go?",
+    "reflectionBn": "আদেশটি এসেছে কয়েকটি হুকুমের ধারায়, যা নবী ﷺ-কে প্রকাশ্যে ঘোষণা করতে বলা হয়েছিল: দ্বীনের দিকে মুখ স্থির করো, শরিককারীদের দলে কখনো যেয়ো না, আর আল্লাহকে বাদ দিয়ে এমন কিছুকে ডেকো না, যা তোমার উপকারও করতে পারে না, ক্ষতিও না। কথাগুলো সহজ, পরীক্ষাটা সহজ নয়। আশা নিয়ে বা ভয় নিয়ে আমি যাকে ডাকি, সেই মুহূর্তে আমার ইবাদত তার দিকেই যায়। আয়াতটি বলে দেয়, এই ইবাদত অন্য কাউকে দেওয়ার নাম কী: ইবাদতকে তার জায়গা থেকে সরিয়ে ভুল জায়গায় রাখা। আর এতে সবার আগে ক্ষতি হয় নিজেরই। কথাটা বলা হয়েছে সৃষ্টির শ্রেষ্ঠ মানুষটিকে, যাতে আমাদের কেউ না ভাবে যে সে এ সতর্কবাণীর ঊর্ধ্বে উঠে গেছে। আমার আশা আর ভয় আসলে কোথায় গিয়ে থামে?",
+    "pointsEn": [
+      "When something frightens me, whose name comes to my mind first, and what does that say about where my hope rests?",
+      "Is there anything I treat as if it could rescue me or ruin me on its own, when it can do neither without Allah?",
+      "If this warning was spoken to the best of people, why would I assume I am past needing it?",
+      "What have I been chasing only from people that I have not yet asked Allah for directly?",
+      "Which fear, if I handed it to Allah today, would loosen its hold on me?"
+    ],
+    "pointsBn": [
+      "কোনো কিছুতে ভয় পেলে সবার আগে কার নাম আমার মনে আসে? আমার ভরসা কোথায় টিকে আছে, তা থেকে কী বোঝা যায়?",
+      "এমন কিছু কি আছে, যাকে আমি এমনভাবে দেখি যেন সে নিজেই আমাকে বাঁচাতে বা ডুবাতে পারে, অথচ আল্লাহ ছাড়া সে কোনোটাই পারে না?",
+      "এ সতর্কবাণী যদি শ্রেষ্ঠ মানুষটিকে শোনানো হয়ে থাকে, তবে আমি কেন ধরে নিই যে আমার আর এর দরকার নেই?",
+      "কোন জিনিস আমি এতদিন শুধু মানুষের কাছে খুঁজেছি, অথচ আল্লাহর কাছে সরাসরি এখনো চাইনি?",
+      "কোন ভয়টা আজ আল্লাহর হাতে সঁপে দিলে আমার উপর তার চাপ আলগা হয়ে যাবে?"
+    ],
+    "lessonEn": "Call on Allah alone. Nothing besides Him can bring you benefit or keep harm away, and turning your hope or fear elsewhere wrongs no one so much as yourself.",
+    "lessonBn": "শুধু আল্লাহকেই ডাকুন। তিনি ছাড়া কেউ আপনার উপকার এনে দিতে বা ক্ষতি ঠেকাতে পারে না। আশা বা ভয় অন্য দিকে ফেরালে সবচেয়ে বড় অন্যায়টা হয় নিজের উপরই।"
   }
 };
 

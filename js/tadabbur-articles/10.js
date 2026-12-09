@@ -7623,6 +7623,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:106": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Further Order in the Line",
+          "bn": "হুকুমের ধারায় আরেকটি আদেশ"
+        },
+        "p": [
+          {
+            "en": "Wa la tad'u min duni llahi ma la yanfa'uka wa la yadurruka: and do not call, besides Allah, on what neither benefits you nor harms you. The verse belongs to a sentence that began two verses earlier. In 10:104 the Prophet ﷺ is told to say to people in doubt about his religion that he does not worship what they worship besides Allah, and that he has been commanded to be of the believers. 10:105 continues the commanded list: set your face to the religion, hanif, and never be of those who associate partners.",
+            "bn": "ওয়া লা তাদউ মিন দূনিল্লাহি মা লা ইয়ানফাউকা ওয়া লা ইয়াদুররুকা: আর আল্লাহকে বাদ দিয়ে এমন কিছুকে ডেকো না, যা তোমার উপকারও করে না, ক্ষতিও করে না। আয়াতটি একটি বাক্যের অংশ, যার শুরু দুই আয়াত আগে। ১০:১০৪ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে: তাঁর দ্বীন নিয়ে যারা সন্দেহে আছে, তারা আল্লাহকে বাদ দিয়ে যাদের ইবাদত করে, তিনি তাদের ইবাদত করেন না। আর তাঁকে আদেশ দেওয়া হয়েছে মুমিনদের দলে থাকতে। ১০:১০৫ সেই আদেশের তালিকা এগিয়ে নেয়: একনিষ্ঠ হয়ে দ্বীনের দিকে মুখ স্থির করো, আর শরিককারীদের দলে কখনো যেয়ো না।"
+          },
+          {
+            "en": "This verse adds a further order and attaches a consequence to it: fa-in fa'alta fa-innaka idhan mina z-zalimin, and if you did, you would then be among the wrongdoers. Sixteen Arabic words carry a prohibition, a description of what is prohibited, and a verdict on whoever does it. 10:107 then gives the reason behind the description: if Allah touches you with harm, no one removes it but Him, and if He intends good for you, no one can turn back His favour. The closing argument of the surah turns on these few lines.",
+            "bn": "এ আয়াত তালিকায় আরেকটি আদেশ যোগ করে, সঙ্গে জুড়ে দেয় তার পরিণাম: ফাইন ফাআলতা ফাইন্নাকা ইযাম মিনায যালিমীন, আর যদি তা করো, তবে তুমি তখন যালিমদের দলভুক্ত হবে। আরবিতে মাত্র ষোলোটি শব্দ। এর ভেতরেই আছে একটি নিষেধ, যা নিষেধ করা হলো তার বর্ণনা, আর যে তা করবে তার উপর রায়। পরের আয়াত ১০:১০৭ সেই বর্ণনার কারণ খুলে দেয়: আল্লাহ যদি তোমাকে কষ্টে ফেলেন, তিনি ছাড়া কেউ তা সরাতে পারে না। আর তিনি যদি তোমার কল্যাণ চান, তাঁর অনুগ্রহ ফেরানোর কেউ নেই। সূরার শেষ যুক্তি এই কয়েকটি লাইনের উপরই দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Call Is to Worship",
+          "bn": "ডাকাটাই ইবাদত"
+        },
+        "p": [
+          {
+            "en": "What does tad'u mean here? Al-Qurtubi and al-Baghawi both gloss it in a word: la ta'bud, do not worship. At-Tabari explains the act behind the verb: do not worship them hoping for their benefit or fearing their harm, for they neither benefit nor harm. He addresses the order to Muhammad ﷺ by name, and his phrase for Him besides whom nothing is to be called is telling: your object of worship and your Creator. He who made you is He to be called.",
+            "bn": "এখানে তাদউ শব্দের মানে কী? কুরতুবী আর বাগাভী দুজনেই এক শব্দে এর ব্যাখ্যা দেন: লা তা'বুদ, ইবাদত করো না। তাবারী ক্রিয়াটির পেছনের কাজটা খুলে বলেন: তাদের উপকারের আশায় বা ক্ষতির ভয়ে তাদের ইবাদত করো না, কারণ তারা উপকারও করে না, ক্ষতিও করে না। তিনি আদেশটি সরাসরি মুহাম্মাদ ﷺ-এর নাম ধরে সম্বোধন হিসেবে পড়েন। আর যাঁকে বাদ দিয়ে কাউকে ডাকা যাবে না, তাঁর পরিচয় দিতে তাবারীর শব্দ দুটি লক্ষ করার মতো: তোমার মা'বুদ আর তোমার স্রষ্টা। যিনি তোমাকে বানিয়েছেন, ডাকতে হবে তাঁকেই।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it. A general narration, not connected to this verse, makes the same link between calling and worship. Abu Dawud records from an-Nu'man ibn Bashir: \"The Prophet (ﷺ) said: Supplication (du'a') is itself the worship. (He then recited:) 'And your Lord said: Call on Me, I will answer you.'\" The verse he recited is 40:60. Abu Dawud gives no grading of his own here; at-Tirmidhi relates the same report from the same Companion and grades it hasan sahih.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে সম্পর্কিত নয়, ডাকা আর ইবাদতের একই সম্পর্ক তুলে ধরে। আবু দাউদ নু'মান ইবন বাশীর (রাঃ) থেকে বর্ণনা করেন: \"নবী ﷺ বলেছেন: দুআই হলো ইবাদত। (তারপর তিনি তিলাওয়াত করলেন:) 'আর তোমাদের রব বলেছেন: আমাকে ডাকো, আমি তোমাদের ডাকে সাড়া দেব।'\" তিনি যে আয়াত তিলাওয়াত করেছিলেন, তা ৪০:৬০। আবু দাউদ এখানে নিজে কোনো মান উল্লেখ করেননি। তিরমিযী একই সাহাবী থেকে একই বর্ণনা এনেছেন এবং একে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "Read with that narration in mind, the prohibition reaches the most personal act a person performs: asking. The verse is about more than bowing before a statue; it covers the call itself, made in hope or in fear. That is why at-Tabari's two words, hoping and fearing, matter. They name the two motives that send a person calling on anything at all, and the verse answers both at once by stating what the thing called on can do for the caller in either direction: nothing.",
+            "bn": "ওই বর্ণনা মাথায় রেখে পড়লে নিষেধটা মানুষের সবচেয়ে ব্যক্তিগত কাজ পর্যন্ত পৌঁছে যায়, আর তা হলো চাওয়া। আয়াতটি শুধু মূর্তির সামনে মাথা নোয়ানোর কথা বলছে না। আশা বা ভয় নিয়ে যে ডাক দেওয়া হয়, সেই ডাকটাই এর আওতায়। এ কারণেই তাবারীর দুটি শব্দ, আশা আর ভয়, গুরুত্বপূর্ণ। মানুষ যখনই কাউকে ডাকে, এই দুই তাগিদেই ডাকে। আয়াতটি একসঙ্গে দুটিরই জবাব দেয়। যাকে ডাকা হচ্ছে, সে ডাকনেওয়ালার জন্য কোনো দিকেই কিছু করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Benefit, Harm, and Both Worlds",
+          "bn": "উপকার, ক্ষতি, দুই জগৎ"
+        },
+        "p": [
+          {
+            "en": "Ma la yanfa'uka wa la yadurruka: what neither benefits you nor harms you. At-Tabari spreads each half across a range. It does not benefit you in this world or in the Hereafter, and it does not harm you in religion or in worldly life. Al-Qurtubi and al-Baghawi pair each half with a condition instead. It does not benefit you if you worship it, al-Qurtubi says, or, in al-Baghawi's wording, if you obey it; and both add that it does not harm you if you disobey it.",
+            "bn": "মা লা ইয়ানফাউকা ওয়া লা ইয়াদুররুকা: যা তোমার উপকারও করে না, ক্ষতিও করে না। তাবারী প্রতিটি অংশকে একটি পরিসরে ছড়িয়ে দেন। দুনিয়াতেও তা তোমার উপকার করে না, আখিরাতেও না। দ্বীনের ব্যাপারেও তা তোমার ক্ষতি করে না, দুনিয়ার ব্যাপারেও না। কুরতুবী আর বাগাভী অন্য পথে যান, প্রতিটি অংশের সঙ্গে একটি শর্ত জুড়ে দেন। কুরতুবীর ভাষায়, তার ইবাদত করলেও সে তোমার উপকার করে না। বাগাভীর ভাষায়, তার আনুগত্য করলেও না। আর দুজনেই যোগ করেন, তার অবাধ্য হলেও সে তোমার ক্ষতি করে না।"
+          },
+          {
+            "en": "The readings meet. At-Tabari's measures the range of what the thing cannot do; the other tests the bargain the worshipper imagines he has struck. Serve it, and it gives nothing back; abandon it, and it takes nothing away. Either way the thing called on stays idle, and the relationship runs in a single direction. The pair also closes both doors at once. A person who would never call on something out of hope may still call on it out of fear, and the verse shuts that door as firmly as the other.",
+            "bn": "দুই ব্যাখ্যা এক জায়গায় মেলে। তাবারীর ব্যাখ্যা মাপে, জিনিসটা কতটা পরিসরে অক্ষম। অন্যটি যাচাই করে, ইবাদতকারী মনে মনে যে লেনদেন কল্পনা করে, সেটা কতটা ফাঁপা। তার সেবা করুন, সে কিছুই ফেরত দেয় না। তাকে ছেড়ে দিন, সে কিছুই কেড়ে নেয় না। যেভাবেই দেখুন, যাকে ডাকা হচ্ছে সে অচল, আর সম্পর্কটা চলে কেবল একদিকে। জোড়াটি একসঙ্গে দুটি দরজাই বন্ধ করে। আশা নিয়ে কাউকে কখনো ডাকবে না, এমন মানুষও ভয়ে তাকে ডাকতে পারে। আয়াতটি সেই দরজাও সমান শক্ত করে বন্ধ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Idols, or Every Created Thing",
+          "bn": "মূর্তি, নাকি গোটা সৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "What is the thing called on? At-Tabari names it: the gods and the idols. The Muyassar says the same with its own pair, al-awthan wa l-asnam, idols and graven images, and gives the reason in a clause: because they neither benefit nor harm. In the setting of the surah this is the plain reference. 10:18 has already described people who worship besides Allah what neither harms them nor benefits them, and who call those things their intercessors with Allah.",
+            "bn": "যাকে ডাকা হচ্ছে, সে আসলে কী? তাবারী নাম ধরে বলেন: দেবদেবী আর মূর্তি। মুয়াসসার নিজের জোড়া শব্দে একই কথা বলে, আল-আওসান ওয়াল-আসনাম, প্রতিমা আর মূর্তি। কারণটাও সে এক বাক্যে দেয়: কেননা এগুলো উপকারও করে না, ক্ষতিও করে না। সূরার প্রেক্ষাপটে এটাই সোজা অর্থ। ১০:১৮ আয়াত আগেই এমন লোকদের কথা বলেছে, যারা আল্লাহকে বাদ দিয়ে এমন কিছুর ইবাদত করে, যা তাদের ক্ষতিও করে না, উপকারও করে না। আর তারা বলে, এরা আল্লাহর কাছে আমাদের সুপারিশকারী।"
+          },
+          {
+            "en": "As-Sa'di reads the same words more widely. This, he writes, is a description of every created thing: it neither benefits nor harms, and the only one who truly benefits and harms is Allah, exalted. On his reading the clause is more than a remark about stone and wood. It states a rule about the whole of creation, and the idols are only its most visible case. Nothing outside Allah holds benefit or harm in its own hand.",
+            "bn": "সা'দী একই শব্দগুলো আরও বড় পরিসরে পড়েন। তিনি লেখেন, এটি প্রতিটি সৃষ্টির বর্ণনা: কোনো সৃষ্টি উপকারও করে না, ক্ষতিও করে না। উপকার ও ক্ষতির মালিক একমাত্র মহান আল্লাহ। তাঁর পাঠে বাক্যটি শুধু পাথর আর কাঠ নিয়ে মন্তব্য নয়। এটি গোটা সৃষ্টিজগৎ সম্পর্কে একটি নিয়ম ঘোষণা করে, আর মূর্তি সেই নিয়মের সবচেয়ে চোখে পড়া উদাহরণ মাত্র। আল্লাহর বাইরে কোনো কিছুই নিজের হাতে উপকার বা ক্ষতি ধরে রাখে না।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English edition, comments on these verses together, 10:104 to 10:107, and reaches the same point through the verse that follows. 10:107, he says, explains that good, evil, benefit and harm come from Allah alone and no one shares His power over them; therefore He alone deserves to be worshipped, without partners. His Arabic text on this slot holds only the verse itself, so what he says here is his comment on the group, not on this verse taken by itself.",
+            "bn": "ইবন কাসীর, সংক্ষিপ্ত ইংরেজি সংস্করণে, ১০:১০৪ থেকে ১০:১০৭ পর্যন্ত আয়াতগুলো একসঙ্গে আলোচনা করেন। তিনি একই কথায় পৌঁছান পরের আয়াতের পথ ধরে। তাঁর মতে ১০:১০৭ বুঝিয়ে দেয়, ভালো-মন্দ, উপকার-ক্ষতি সবই আসে একমাত্র আল্লাহর কাছ থেকে। এসবের উপর তাঁর ক্ষমতায় কেউ শরিক নয়। তাই তিনিই একা ইবাদতের যোগ্য, কোনো শরিক ছাড়া। এ আয়াতের জায়গায় তাঁর আরবি তাফসীরে শুধু আয়াতটির পাঠই আছে। তাই এখানে যা বলা হলো, তা পুরো দলের উপর তাঁর মন্তব্য, শুধু এ আয়াতের উপর আলাদা মন্তব্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrong as Misplaced Worship",
+          "bn": "অস্থানে ইবাদত রাখার যুলম"
+        },
+        "p": [
+          {
+            "en": "Fa-in fa'alta: and if you did. At-Tabari supplies the object: if you did that, and called on them besides Allah. Al-Qurtubi and al-Baghawi supply it as worship: if you worshipped other than Allah. Then comes the verdict, fa-innaka idhan mina z-zalimin, you would then be among the wrongdoers. Each commentator says who these wrongdoers are, and their answers fit together like layers of the same word rather than rival readings.",
+            "bn": "ফাইন ফাআলতা: আর যদি তুমি তা করো। কী করো, তাবারী তা বলে দেন: যদি তুমি তা করো, আল্লাহকে বাদ দিয়ে ওদের ডাকো। কুরতুবী আর বাগাভী একে ইবাদত হিসেবে পড়েন: যদি আল্লাহ ছাড়া অন্য কারও ইবাদত করো। তারপর রায়: ফাইন্নাকা ইযাম মিনায যালিমীন, তবে তুমি তখন যালিমদের দলভুক্ত হবে। এই যালিম কারা, প্রত্যেক মুফাসসির তা বলেছেন। তাঁদের জবাবগুলো পরস্পরবিরোধী পাঠ নয়, বরং একই শব্দের নানা স্তরের মতো একটার উপর আরেকটা বসে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi defines them as those who place worship somewhere other than its place, al-wadi'in al-'ibadata fi ghayri mawdi'iha. His gloss reads zulm as misplacement: worship set where it does not belong. Al-Baghawi keeps that definition and puts another layer before it: those who harm themselves. At-Tabari says: of those who associate partners with Allah, who wrong themselves. The Muyassar joins the strands together: those who associate partners with Allah, wronging themselves through shirk and disobedience.",
+            "bn": "কুরতুবী তাদের সংজ্ঞা দেন এভাবে: যারা ইবাদতকে তার নিজের জায়গা ছাড়া অন্য জায়গায় রাখে, আল-ওয়াদিঈনাল ইবাদাতা ফী গাইরি মাওদিইহা। তাঁর ব্যাখ্যায় যুলম মানে কোনো কিছুকে স্থানচ্যুত করা, ইবাদতকে এমন জায়গায় রাখা যেখানে তার থাকার কথা নয়। বাগাভী এই সংজ্ঞা রাখেন, আর তার আগে আরেকটি স্তর যোগ করেন: যারা নিজেদের ক্ষতি করে। তাবারী বলেন: যারা আল্লাহর সঙ্গে শরিক করে, নিজেদের উপর যুলম করে। মুয়াসসার দুটি সুতা এক করে: যারা আল্লাহর সঙ্গে শরিক করে, শিরক আর গুনাহের মাধ্যমে নিজেদের উপর যুলম করে।"
+          },
+          {
+            "en": "As-Sa'di explains the wrongdoers as those who harm themselves by bringing them to ruin, and then names the wrong: this zulm is shirk, as Allah says, inna sh-shirka la-zulmun 'azim, associating partners is a great wrong (31:13). The verdict therefore turns back on whoever does it. Whatever is called on besides Allah cannot harm the caller, as the verse has just said; yet the caller harms himself by calling on it, and that injury is real.",
+            "bn": "সা'দী যালিমদের ব্যাখ্যা দেন এভাবে: যারা নিজেদের ধ্বংস করে নিজেদেরই ক্ষতি করে। তারপর তিনি যুলমটির নাম বলেন: এই যুলম হলো শিরক। যেমন আল্লাহ বলেছেন, ইন্নাশ শিরকা লাযুলমুন আযীম, নিশ্চয় শিরক মহা যুলম (৩১:১৩)। ফলে রায়টা ফিরে আসে যে করে তার উপরই। আয়াত এইমাত্র বলেছে, আল্লাহকে বাদ দিয়ে যাকে ডাকা হয়, সে ডাকনেওয়ালার কোনো ক্ষতি করতে পারে না। অথচ তাকে ডেকে ডাকনেওয়ালা নিজেই নিজের ক্ষতি করে বসে, আর সে ক্ষতি সত্যিকারের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to the Best of Creation",
+          "bn": "সৃষ্টির শ্রেষ্ঠজনকে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "Who is addressed? At-Tabari writes ya Muhammad, and the Muyassar ayyuha r-rasul, O Messenger. The Muyassar then adds a sentence that governs the whole reading: even though this is an address to the Messenger ﷺ, it is directed to the Umma in general. The Prophet ﷺ is the one spoken to, and every believer stands behind him among the hearers.",
+            "bn": "কাকে সম্বোধন করা হচ্ছে? তাবারী লেখেন ইয়া মুহাম্মাদ, আর মুয়াসসার লেখে আইয়ুহার রাসূল, হে রাসূল। এরপর মুয়াসসার এমন একটি বাক্য যোগ করে, যা পুরো পাঠের দিক ঠিক করে দেয়: এটি যদিও রাসূল ﷺ-কে সম্বোধন, তবু এর লক্ষ্য গোটা উম্মাহ। কথা বলা হচ্ছে নবী ﷺ-এর সঙ্গে, আর প্রত্যেক মুমিন শ্রোতা হিসেবে তাঁর পেছনে দাঁড়িয়ে।"
+          },
+          {
+            "en": "As-Sa'di draws the conclusion out. If the best of creation, were he to call on another along with Allah, would be among the wrongdoers who associate partners, then how about anyone else? The conditional is a measure of weight. It does not say that he did this or ever would. Two verses earlier he is made to declare, I do not worship those whom you worship besides Allah. The sentence sets the highest possible case so that no one below it imagines himself exempt.",
+            "bn": "সা'দী এ থেকে সিদ্ধান্তটা টেনে বের করেন। সৃষ্টির শ্রেষ্ঠ মানুষটিও যদি আল্লাহর সঙ্গে অন্য কাউকে ডাকতেন, তবে তিনিও শরিককারী যালিমদের দলে পড়তেন। তাহলে অন্যদের অবস্থা কী হবে? শর্তবাক্যটি এখানে ওজন মাপার জন্য। এতে বলা হয়নি যে তিনি এমন করেছেন, বা কখনো করতেন। দুই আয়াত আগেই তাঁর মুখে ঘোষণা এসেছে: আল্লাহকে বাদ দিয়ে তোমরা যাদের ইবাদত করো, আমি তাদের ইবাদত করি না। বাক্যটি সবচেয়ে উঁচু দৃষ্টান্তটা সামনে রাখে, যাতে তার নিচের কেউ নিজেকে এর বাইরে না ভাবে।"
+          },
+          {
+            "en": "The Qur'an uses the same form elsewhere. 39:65 tells the Prophet ﷺ that it has been revealed to him and to those before him: if you were to associate partners, your deeds would come to nothing and you would be among the losers. The conditional names a consequence grave enough to be stated even to the person least likely to incur it. Its real audience is every listener who might think that closeness, rank or past good deeds have placed him beyond such a warning.",
+            "bn": "কুরআন অন্যত্রও একই ধরন ব্যবহার করেছে। ৩৯:৬৫ আয়াতে নবী ﷺ-কে জানানো হয়েছে যে তাঁর কাছে এবং তাঁর আগের সবার কাছে ওহী পাঠানো হয়েছে: তুমি যদি শিরক করো, তোমার আমল নিষ্ফল হয়ে যাবে, আর তুমি ক্ষতিগ্রস্তদের দলে পড়বে। শর্তবাক্যটি এমন গুরুতর এক পরিণামের কথা বলে, যা জানানো হয়েছে এমনকি তাঁকেও, যাঁর বেলায় তা ঘটার সম্ভাবনা সবচেয়ে কম। এর আসল শ্রোতা প্রত্যেক সেই মানুষ, যে ভাবতে পারে, নৈকট্য, মর্যাদা বা অতীতের নেক আমল তাকে এমন সতর্কবাণীর নাগালের বাইরে নিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pair the Qur'an Repeats",
+          "bn": "কুরআনে বারবার ফেরা জোড়া"
+        },
+        "p": [
+          {
+            "en": "The pair yanfa' and yadurr recurs wherever the Qur'an argues against calling on others. Ibrahim (AS) asks his people in 21:66 whether they worship besides Allah what cannot benefit them at all or harm them. In 26:72 and 26:73 he asks whether their idols hear them when they call, or benefit or harm them. 22:12 describes the one who calls besides Allah on what neither harms nor benefits him, and names that the far straying. 25:55 says the same of those who worship such things.",
+            "bn": "আল্লাহ ছাড়া অন্যকে ডাকার বিরুদ্ধে কুরআন যেখানেই যুক্তি দেয়, সেখানেই ইয়ানফা আর ইয়াদুর্র, উপকার আর ক্ষতির এই জোড়া ফিরে আসে। ২১:৬৬ আয়াতে ইবরাহীম (আঃ) তাঁর কওমকে জিজ্ঞেস করেন, তোমরা কি আল্লাহকে বাদ দিয়ে এমন কিছুর ইবাদত করো, যা তোমাদের কোনো উপকারও করতে পারে না, ক্ষতিও না? ২৬:৭২ ও ২৬:৭৩ আয়াতে তিনি জানতে চান, তোমরা ডাকলে তারা কি শোনে, নাকি তোমাদের উপকার বা ক্ষতি করে? ২২:১২ আয়াত বলে এমন ব্যক্তির কথা, যে আল্লাহকে বাদ দিয়ে এমন কিছুকে ডাকে যা তার ক্ষতিও করে না, উপকারও করে না, আর একে বলে সুদূর পথভ্রষ্টতা। ২৫:৫৫ আয়াতও এমন জিনিসের ইবাদতকারীদের সম্পর্কে একই কথা বলে।"
+          },
+          {
+            "en": "The pair also ties this verse to the one after it. 10:107 takes the same two ideas and shows where they truly sit: harm that Allah sends has no remover but Him, and good He intends has no one to turn it back. What this verse denies to everything else, that verse affirms of Allah. The surah used the pair earlier too, at 10:49, where the Prophet ﷺ is told to say that he holds no power over harm or benefit for himself, except what Allah wills.",
+            "bn": "এই জোড়া শব্দ আয়াতটিকে পরের আয়াতের সঙ্গেও বেঁধে দেয়। ১০:১০৭ একই দুটি ধারণা নিয়ে দেখায় এরা আসলে কোথায় থাকে: আল্লাহ যে কষ্ট দেন, তিনি ছাড়া তা সরানোর কেউ নেই। আর তিনি যে কল্যাণ চান, তা ফেরানোর কেউ নেই। এ আয়াত অন্য সবার কাছ থেকে যা অস্বীকার করে, পরের আয়াত তা আল্লাহর জন্য সাব্যস্ত করে। সূরাটি আগেও এ জোড়া ব্যবহার করেছে, ১০:৪৯ আয়াতে। সেখানে নবী ﷺ-কে বলতে বলা হয়েছে, আল্লাহ যা চান তা ছাড়া নিজের ক্ষতি বা উপকারের কোনো ক্ষমতা তাঁর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Hope and Fear Settle",
+          "bn": "আশা আর ভয়ের ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "The verse describes an act, calling on something besides Allah, and those who do it, and it gives that act its name. It licenses nothing against any living person or community. It is a statement about worship, addressed first to the Prophet ﷺ and through him to believers, and it is no warrant for anyone to pass sentence on a neighbour. Its first use is inward. The reader is told what he must not do himself, and the warning points at him before it points at anyone else.",
+            "bn": "আয়াতটি একটি কাজের বর্ণনা দেয়, আল্লাহকে বাদ দিয়ে অন্য কিছুকে ডাকা, আর যারা তা করে তাদের কথা বলে, এবং কাজটির নাম ঠিক করে দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। এটি ইবাদত সম্পর্কে একটি ঘোষণা, প্রথমে নবী ﷺ-কে বলা, তারপর তাঁর মাধ্যমে মুমিনদের। প্রতিবেশীর উপর রায় দেওয়ার ছাড়পত্র এটি কাউকে দেয় না। এর প্রথম ব্যবহার নিজের ভেতরে। পাঠককে বলা হচ্ছে, নিজে তার কী করা চলবে না। সতর্কবাণীর আঙুল অন্য কারও দিকে ওঠার আগে ওঠে তার নিজের দিকেই।"
+          },
+          {
+            "en": "At-Tabari's two words give the test. Hope and fear are what send a person calling. When something frightens me, where does my mind run first? When I want something badly, whom do I picture holding the key? A person, an office or a cause may be a means through which Allah gives, but none of them owns benefit or harm, as 10:49 says even of the Messenger ﷺ. Calling on Allah alone narrows nothing. It turns the caller toward the door behind which every help is kept.",
+            "bn": "তাবারীর দুটি শব্দই পরীক্ষার মাপকাঠি। আশা আর ভয়ই মানুষকে ডাকতে পাঠায়। কোনো কিছুতে ভয় পেলে আমার মন সবার আগে কোথায় ছোটে? কিছু খুব করে চাইলে আমি কল্পনা করি চাবিটা কার হাতে? কোনো মানুষ, কোনো পদ বা কোনো উপায় হতে পারে এমন মাধ্যম, যার ভেতর দিয়ে আল্লাহ দেন। কিন্তু উপকার বা ক্ষতির মালিক এদের কেউ নয়। ১০:৪৯ তো রাসূল ﷺ সম্পর্কেও এ কথা বলেছে। শুধু আল্লাহকে ডাকলে কোনো পথ সংকুচিত হয় না। ডাকনেওয়ালা বরং সেই দরজার দিকে ফেরে, যার পেছনে সব সাহায্য রাখা।"
+          },
+          {
+            "en": "The fitting reply to this verse is already on every believer's tongue in each prayer: iyyaka na'budu wa iyyaka nasta'in, You alone we worship and You alone we ask for help (1:5). It says to Allah, in a single breath, what this verse forbids saying to anything else. So ask in the way the verse teaches: O Allah, let my hope and my fear rest on You alone, and keep me from being among those who wrong themselves by turning them elsewhere.",
+            "bn": "এ আয়াতের যথার্থ জবাব প্রত্যেক মুমিনের মুখে প্রতি নামাজেই আছে: ইয়্যাকা না'বুদু ওয়া ইয়্যাকা নাসতাঈন, আমরা কেবল তোমারই ইবাদত করি, কেবল তোমার কাছেই সাহায্য চাই (১:৫)। এক নিঃশ্বাসে এটি আল্লাহকে সেই কথাই বলে, যা অন্য কাউকে বলতে এ আয়াত নিষেধ করে। তাই আয়াতের শেখানো পথেই চান: হে আল্লাহ, আমার আশা আর ভয় শুধু তোমার উপরই স্থির রাখো। আর এগুলো অন্য দিকে ফিরিয়ে নিজের উপর যুলমকারীদের দলে পড়া থেকে আমাকে রক্ষা করো।"
+          }
+        ]
+      }
+    ]
+  },
   "10:109": {
     "sections": [
       {
