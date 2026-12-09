@@ -50551,6 +50551,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No scheme is hidden from Allah: the one who plots in secret is the one truly unaware. Never plot against another, and never despair when others plot against you.",
     "lessonBn": "আল্লাহর কাছে কোনো চক্রান্তই গোপন নয়। গোপনে যে চক্রান্ত করে, আসলে বেখবর সে নিজেই। কারও বিরুদ্ধে কখনো চক্রান্ত করবেন না, আর অন্যরা আপনার বিরুদ্ধে চক্রান্ত করলে হতাশ হবেন না।"
+  },
+  "27:46": {
+    "reflectionEn": "A man stands before his own people in the middle of their quarrel and asks them two questions. Why do you hurry the evil before the good? Why do you not ask Allah's forgiveness, so that mercy may reach you? Some read the first as an answer to their dare: bring down the punishment you warn us of. Others read it as the wrongs they were racing into when nothing forced them. Either way, the good was already there, offered first, and they reached past it. Yet the second question leaves a door open even in the quarrel: forgiveness is still on offer, and mercy is near. What am I rushing toward that I already know will hurt me? And what keeps me from turning back today?",
+    "reflectionBn": "ঝগড়ার মাঝখানে একজন মানুষ নিজের জাতির সামনে দাঁড়িয়ে দুটি প্রশ্ন করছেন। কল্যাণের আগে তোমরা অকল্যাণকে তাড়াতাড়ি ডাকছ কেন? আল্লাহর কাছে ক্ষমা চাও না কেন, যাতে তোমাদের উপর রহমত আসে? কেউ প্রথম প্রশ্নটাকে পড়েন তাদের চ্যালেঞ্জের জবাব হিসেবে: যে আযাবের ভয় দেখাচ্ছ, নামিয়ে আনো দেখি। কেউ পড়েন সেই সব গুনাহর কথা হিসেবে, যেদিকে তারা ছুটছিল, অথচ কেউ তাদের বাধ্য করেনি। যেভাবেই পড়ি, কল্যাণ আগে থেকেই সামনে রাখা ছিল, আর তারা সেটা পাশ কাটিয়ে অন্যদিকে হাত বাড়িয়েছিল। তবু দ্বিতীয় প্রশ্নটা ঝগড়ার ভেতরেও একটা দরজা খোলা রাখে: ক্ষমা এখনো চাওয়া যায়, রহমত কাছেই। জেনেশুনে কোন ক্ষতির দিকে আমি ছুটছি? আর আজই ফিরে আসতে আমাকে কী আটকে রাখছে?",
+    "pointsEn": [
+      "What wrong am I hurrying into that nothing is actually forcing me toward?",
+      "Where have I set Allah a test on my own terms, waiting to see proof, instead of doing what I already know is right?",
+      "Which good deed have I kept pushing to later, as if the time for it were guaranteed?",
+      "When I have done wrong, is my first reflex to defend it, or to seek Allah's forgiveness and mean it?",
+      "When someone near me is set on a harmful path, do my words to them still leave the way back open?"
+    ],
+    "pointsBn": [
+      "কোন অন্যায়ের দিকে আমি তাড়াহুড়া করে এগোচ্ছি, অথচ আসলে কিছুই আমাকে সেদিকে ঠেলছে না?",
+      "কোথায় আমি নিজের শর্তে আল্লাহকে যাচাই করতে বসেছি, প্রমাণ দেখার অপেক্ষায় আছি, অথচ যা ঠিক বলে জানি তা করছি না?",
+      "কোন নেক আমল আমি বারবার পরের জন্য সরিয়ে রাখছি, যেন সময়টা আমার হাতে নিশ্চিত করে দেওয়া আছে?",
+      "ভুল করে ফেললে আমার প্রথম প্রতিক্রিয়া কী: সেটার পক্ষে সাফাই গাওয়া, নাকি মন থেকে আল্লাহর কাছে ক্ষমা চাওয়া?",
+      "কাছের কেউ ক্ষতির পথে অনড় থাকলে আমার কথায় কি তার ফিরে আসার পথ তখনো খোলা থাকে?"
+    ],
+    "lessonEn": "Stop hurrying toward what harms you while the good waits untouched; seek Allah's forgiveness now, while the door is open, that you may receive mercy.",
+    "lessonBn": "কল্যাণ হাতের কাছে পড়ে থাকতে ক্ষতির দিকে ছোটা বন্ধ করুন; দরজা খোলা থাকতেই এখনই আল্লাহর কাছে ক্ষমা চান, যাতে রহমত পান।"
   }
 };
 

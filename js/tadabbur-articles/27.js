@@ -3391,6 +3391,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Questions Into a Quarrel",
+          "bn": "ঝগড়ার মাঝে দুটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Qala ya qawmi lima tasta'jiluna bi-s-sayyi'ati qabla l-hasana: he said, O my people, why do you hasten the evil before the good? Lawla tastaghfiruna Allaha la'allakum turhamun: why do you not seek Allah's forgiveness, that you may receive mercy? Twelve Arabic words carry two questions and no argument. The verse before reported that Thamud split into two quarrelling parties as soon as Salih (AS) called them to worship Allah. This is what he said into that quarrel, and the commentators read both of its questions closely.",
+            "bn": "কালা ইয়া কাওমি লিমা তাসতা'জিলূনা বিস-সাইয়্যিআতি কাবলাল হাসানাহ: তিনি বললেন, হে আমার জাতি, কল্যাণের আগে তোমরা অকল্যাণকে তাড়াতাড়ি ডেকে আনছ কেন? লাওলা তাসতাগফিরূনাল্লাহা লাআল্লাকুম তুরহামূন: আল্লাহর কাছে ক্ষমা চাও না কেন, যাতে তোমাদের উপর রহমত হয়? বারোটি আরবি শব্দে দুটি প্রশ্ন, যুক্তিতর্কের কোনো বিস্তার নেই। আগের আয়াত জানিয়েছে, সালিহ (আঃ) আল্লাহর ইবাদতের দিকে ডাকতেই সামূদ দুই দলে ভাগ হয়ে ঝগড়ায় নামল। সেই ঝগড়ার মধ্যেই তিনি এ কথাগুলো বললেন। তাফসীরকারেরা দুটি প্রশ্নই খুঁটিয়ে পড়েছেন।"
+          },
+          {
+            "en": "At-Tabari introduces the verse simply: Salih said to his people. Al-Baghawi has Salih saying it to them. Al-Muyassar is more exact about the audience: Salih said to the disbelieving party, li-l-fariqi l-kafir. The words themselves still begin ya qawmi, O my people, so the side that had set itself against him is addressed as his own. What the commentators do not agree on is the charge the first question carries. Did these people ask for the punishment itself, or did they only run toward what earns it? The next two sections set out each answer.",
+            "bn": "তাবারী আয়াতটি শুরু করেন সাদামাটাভাবে: সালিহ তাঁর জাতিকে বললেন। বাগাভীতেও সালিহ কথাটা বলছেন তাদেরকে। শ্রোতা কারা, মুয়াসসার তা আরও নির্দিষ্ট করে: সালিহ বললেন কাফির দলটিকে, লিল-ফারীকিল কাফির। তবু আয়াতের শুরু ইয়া কাওমি, হে আমার জাতি। যে দল তাঁর বিরুদ্ধে দাঁড়িয়েছিল, তাদেরও তিনি ডাকছেন নিজের লোক বলে। প্রথম প্রশ্নে অভিযোগটা ঠিক কী, এ নিয়ে তাফসীরকারেরা একমত নন। এরা কি আযাবটাই চেয়েছিল, নাকি শুধু আযাব ডেকে আনে এমন কাজের দিকে ছুটছিল? পরের দুই অংশে দুটি জবাব আলাদা করে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling the Punishment Down",
+          "bn": "আযাব নামিয়ে আনার দাবি"
+        },
+        "p": [
+          {
+            "en": "The first answer goes back to Mujahid. At-Tabari reports him through Ibn Abi Najih: as-sayyi'a, the evil, is the punishment, and qabla l-hasana, before the good, means before the mercy. At-Tabari's own paraphrase follows that line: Salih said to his people, for what reason do you hasten Allah's punishment before the mercy? A second chain, through Ibn Jurayj, keeps the punishment and names the good differently: al-'afiya, well-being. Al-Qurtubi quotes Mujahid in the first form, the punishment before the mercy.",
+            "bn": "প্রথম জবাবের উৎস মুজাহিদ। তাবারী ইবন আবী নাজীহের সূত্রে তাঁর কথা বর্ণনা করেন: আস-সাইয়্যিআহ, অকল্যাণ, মানে আযাব; আর কাবলাল হাসানাহ, কল্যাণের আগে, মানে রহমতের আগে। তাবারীর নিজের ব্যাখ্যাও এ পথেই চলে: সালিহ তাঁর জাতিকে বললেন, কোন কারণে তোমরা রহমতের আগে আল্লাহর আযাব তাড়াতাড়ি চাইছ? ইবন জুরাইজের সূত্রে আরেকটি বর্ণনায় আযাব একই থাকে, তবে কল্যাণের নাম বদলে যায়: আল-আফিয়া, নিরাপদ সুস্থ অবস্থা। কুরতুবী মুজাহিদকে উদ্ধৃত করেন প্রথম রূপে: রহমতের আগে আযাব।"
+          },
+          {
+            "en": "Al-Baghawi joins the two words for the good into a pair. The evil is al-bala' wa-l-'uquba, affliction and penalty; the good is al-'afiya wa-r-rahma, well-being and mercy. Ibn Kathir, in the Arabic, puts the question this way: why do you call for the punishment to come, and do not ask Allah for His mercy? His English abridgement carries the same line. On this reading the evil and the good are two things that can come upon a people from Allah, and Thamud asked for the wrong one to arrive first.",
+            "bn": "বাগাভী কল্যাণের দুটি নাম একসঙ্গে জুড়ে দেন। তাঁর ব্যাখ্যায় অকল্যাণ হলো আল-বালা ওয়াল-উকূবা, বিপদ আর শাস্তি। কল্যাণ হলো আল-আফিয়া ওয়ার-রহমা, নিরাপত্তা আর রহমত। ইবন কাসীর আরবি তাফসীরে প্রশ্নটা সাজান এভাবে: তোমরা আযাব হাজির হওয়ার জন্য ডাকছ কেন, আর আল্লাহর কাছে তাঁর রহমত চাইছ না কেন? তাঁর ইংরেজি সংক্ষেপেও একই কথা আছে। এ পাঠে অকল্যাণ আর কল্যাণ দুটোই আল্লাহর পক্ষ থেকে কোনো জাতির উপর নেমে আসার মতো বিষয়। সামূদ ভুলটাকেই আগে আসতে বলেছিল।"
+          },
+          {
+            "en": "Al-Qurtubi gives the occasion in one clause: the unbelievers used to say, out of the extremity of their denial, i'tina bi-l-'adhab, bring us the punishment. The Qur'an records a demand of that kind from Thamud in 7:77, made after the she-camel was hamstrung. Ma'arif al-Qur'an also reads 27:46 as Salih's answer to such a demand, and takes the good there as their repentance. On this side, the haste was a dare spoken aloud.",
+            "bn": "কুরতুবী একটিমাত্র বাক্যে প্রেক্ষাপটটা জানান: কাফিররা অস্বীকারে সীমা ছাড়িয়ে বলত, ই'তিনা বিল-আযাব, আমাদের উপর আযাব নিয়ে এসো। সামূদের মুখে এ ধরনের দাবির কথা কুরআন জানিয়েছে ৭:৭৭ আয়াতে, উটনীর পায়ের রগ কেটে ফেলার পরে। মাআরিফুল কুরআনও ২৭:৪৬ আয়াতকে এমন দাবির জবাব হিসেবে পড়ে, আর সেখানে কল্যাণ মানে তাদের তওবা। এ পক্ষের মতে তাড়াহুড়াটা ছিল মুখ ফুটে দেওয়া এক চ্যালেঞ্জ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Racing Toward What Earns It",
+          "bn": "আযাব যা আনে, তার দিকে দৌড়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records the other side himself, with wa-qila, and it was said: why do you do that by which you deserve the punishment? He completes the sentence with a denial: la annahum iltamasu ta'jil al-'adhab, not that they sought to have the punishment hastened. On this reading nobody in the verse calls the punishment down. The evil is the conduct that leads to it, and the haste is the eagerness with which they did it. The same commentator who reported the dare also reports a reading that rules it out.",
+            "bn": "অন্য পক্ষটিও কুরতুবী নিজেই লিখে রাখেন, ওয়া কীলা, আর বলা হয়েছে, এই শব্দে: তোমরা এমন কাজ কেন করছ, যার কারণে আযাবের যোগ্য হয়ে যাও? বাক্যটা তিনি শেষ করেন একটি অস্বীকৃতি দিয়ে: লা আন্নাহুমুলতামাসূ তা'জীলাল আযাব, এমন নয় যে তারা আযাব তাড়াতাড়ি চেয়েছিল। এ পাঠে আয়াতের কেউ আযাব ডেকে আনছে না। অকল্যাণ হলো সেই আচরণ, যা আযাবের দিকে নিয়ে যায়। আর তাড়াহুড়া হলো সে আচরণে তাদের আগ্রহ। যে তাফসীরকার চ্যালেঞ্জের কথা জানালেন, তিনিই এমন এক পাঠও জানালেন যা সেই চ্যালেঞ্জকে নাকচ করে।"
+          },
+          {
+            "en": "Al-Muyassar takes this side without mentioning the other. Its gloss: why do you hurry to disbelief and the doing of evil deeds, which brings the punishment upon you, and put off faith and the doing of good deeds, which brings you the reward? The two words become deeds, and qabla becomes a matter of order: what a person brings forward and what he keeps postponing. Al-Qurtubi's own statement of the meaning, given just after Mujahid, runs close to it: why do you delay the faith that brings you reward, and put first the disbelief that requires penalty?",
+            "bn": "মুয়াসসার অন্য পাঠের উল্লেখ না করেই এই পক্ষ নেয়। তার ব্যাখ্যা: কুফর আর গুনাহের কাজের দিকে তোমরা কেন ছুটে যাও, যা তোমাদের উপর আযাব টেনে আনে? আর ঈমান ও নেক আমল কেন পিছিয়ে রাখো, যা তোমাদের সওয়াব এনে দেয়? এখানে দুটি শব্দই হয়ে যায় আমল। আর কাবলা, আগে, শব্দটা হয়ে যায় ক্রমের প্রশ্ন: মানুষ কোনটা আগে টেনে আনে, কোনটা বারবার পেছায়। মুজাহিদের কথার ঠিক পরে কুরতুবী নিজে অর্থটা যেভাবে বলেন, তা এর খুব কাছাকাছি: যে ঈমান সওয়াব আনে তা কেন পিছিয়ে রাখো, আর যে কুফর শাস্তি অবধারিত করে তা কেন আগে বাড়াও?"
+          },
+          {
+            "en": "As-Sa'di reads it the same way and sharpens it. His gloss runs: why do you rush to do evil deeds and covet them, before the good deeds by which your condition improves and your affairs of religion and of this world are set right? Then comes a clause the others do not have: wa-l-halu annahu la mujiba lakum, when nothing obliges you to go and do evil. On his account the haste is neither forced nor accidental. It is chosen, and chosen over the very deeds that would have set their own affairs right.",
+            "bn": "সা'দী একই পথে পড়েন, তবে কথাটা আরও ধারালো করেন। তাঁর ব্যাখ্যায় প্রশ্নটা এই: নেক কাজের আগে কেন তোমরা গুনাহের কাজের দিকে ছুটে যাও, তার জন্য লালায়িত হও? অথচ নেক কাজ দিয়েই তোমাদের অবস্থা ভালো হয়, দ্বীন-দুনিয়ার কাজ ঠিক হয়ে যায়। তারপর এমন একটি বাক্যাংশ আসে, যা অন্যদের কাছে নেই: ওয়াল-হালু আন্নাহূ লা মূজিবা লাকুম, অথচ গুনাহের দিকে যেতে কোনো কিছুই তোমাদের বাধ্য করছে না। তাঁর বিবরণে তাড়াহুড়াটা চাপিয়ে দেওয়া নয়, হঠাৎ ঘটে যাওয়াও নয়। এটা বেছে নেওয়া। আর বেছে নেওয়া হয়েছে ঠিক সেই কাজগুলোর বদলে, যা তাদের নিজেদের অবস্থা ঠিক করে দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings Left Open",
+          "bn": "দুই পাঠ, দুটিই খোলা"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the two readings differ on what kind of thing the evil and the good are. On the first, they come to a people from Allah: punishment or affliction, or else mercy or well-being. On the second, they are what a people do: disbelief and sins, or faith and good deeds. Mujahid, at-Tabari, al-Baghawi and Ibn Kathir stand with the first; al-Muyassar and as-Sa'di with the second. Al-Qurtubi gives material for both and closes with a qila that denies the dare, without saying which he prefers. The question stays where he left it.",
+            "bn": "দুটি পাঠ পাশাপাশি রাখলে দেখা যায়, মতভেদটা অকল্যাণ আর কল্যাণের ধরন নিয়ে। প্রথম পাঠে এ দুটি আল্লাহর পক্ষ থেকে কোনো জাতির উপর আসে: একদিকে আযাব বা বিপদ, অন্যদিকে রহমত বা নিরাপত্তা। দ্বিতীয় পাঠে এ দুটি মানুষের নিজের কাজ: কুফর আর গুনাহ, অথবা ঈমান আর নেক আমল। মুজাহিদ, তাবারী, বাগাভী ও ইবন কাসীর প্রথম পাঠের পক্ষে। মুয়াসসার আর সা'দী দ্বিতীয়টির পক্ষে। কুরতুবী দুই পক্ষেরই উপাদান দেন, শেষে আনেন এক কীলা, যা চ্যালেঞ্জের কথা নাকচ করে। কোনটা তাঁর পছন্দ, তা তিনি বলেন না। প্রশ্নটা এখানেও সেখানেই থাকল, যেখানে তিনি রেখে গেছেন।"
+          },
+          {
+            "en": "The readings share more than they divide. Both keep the order that qabla builds into the verse: something good was already within reach, and the people reached past it. On the first they passed over mercy to call for the blow; on the second they passed over faith to rush into what brings it. The same phrase, bi-s-sayyi'ati qabla l-hasana, with the same verb, appears in 13:6, said of those who pressed the Prophet ﷺ, and that verse goes on to say both things: your Lord is the possessor of forgiveness for people despite their wrongdoing, and your Lord is severe in penalty.",
+            "bn": "দুই পাঠের মিল অবশ্য অমিলের চেয়ে বেশি। কাবলা শব্দ আয়াতে যে ক্রম তৈরি করে, দুটি পাঠই তা ধরে রাখে: কল্যাণ আগে থেকেই হাতের নাগালে ছিল, আর মানুষগুলো তা ডিঙিয়ে অন্যদিকে হাত বাড়াল। প্রথম পাঠে তারা রহমত পাশ কাটিয়ে আঘাত ডেকে এনেছিল। দ্বিতীয় পাঠে তারা ঈমান পাশ কাটিয়ে সেই কাজে ছুটেছিল, যা আঘাত টেনে আনে। বিস-সাইয়্যিআতি কাবলাল হাসানাহ, এই একই কথা একই ক্রিয়ার সঙ্গে আছে ১৩:৬ আয়াতে। সেখানে কথাটা তাদের সম্পর্কে, যারা নবী ﷺ-কে তাড়া দিত। আর সে আয়াত এগিয়ে গিয়ে দুটো কথাই বলে: মানুষের যুলম সত্ত্বেও আপনার রব তাদের প্রতি ক্ষমাশীল, আবার আপনার রব শাস্তিদানেও কঠোর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Lima to Lawla",
+          "bn": "লিমা থেকে লাওলা"
+        },
+        "p": [
+          {
+            "en": "The second question changes its opening word. Lima asked why they did what they were doing; lawla asks why they do not do something else. At-Tabari, al-Qurtubi and al-Baghawi each gloss lawla with hal-la, why not, and al-Muyassar uses the same word. In every gloss the question asks for something still within their power. Ibn Kathir ties the two questions together: why do you call for the punishment and not ask Allah for His mercy? Wa-li-hadha qala, and that is why he said: why do you not seek Allah's forgiveness?",
+            "bn": "দ্বিতীয় প্রশ্নের শুরুর শব্দটা বদলে যায়। লিমা জানতে চেয়েছিল, তারা যা করছে তা কেন করছে। লাওলা জানতে চায়, অন্য কাজটা কেন করছে না। তাবারী, কুরতুবী আর বাগাভী তিনজনই লাওলার অর্থ করেন হাল্লা দিয়ে, মানে কেন নয়। মুয়াসসারও একই শব্দ ব্যবহার করে। প্রতিটি ব্যাখ্যায় প্রশ্নটা এমন কিছু চায়, যা তখনো তাদের সাধ্যের মধ্যে। ইবন কাসীর দুই প্রশ্নকে এক সুতোয় বাঁধেন: তোমরা আযাব ডাকছ কেন, আল্লাহর কাছে তাঁর রহমত চাইছ না কেন? ওয়া লিহাযা কালা, আর এজন্যই তিনি বললেন: আল্লাহর কাছে ক্ষমা চাও না কেন?"
+          },
+          {
+            "en": "What would the istighfar be? The commentators tie it to repentance, not to a phrase on the tongue alone. At-Tabari: why do you not turn in repentance to Allah from your disbelief? Al-Qurtubi: repent to Allah from shirk. Al-Baghawi: by repentance from your disbelief. As-Sa'di names two parts: that you repent of your shirk and your disobedience, and call on Him to forgive you. Al-Muyassar sets asking forgiveness and repenting side by side and adds one word, ibtida'an, at the very outset. Read beside the first question, that word can be heard reversing its order: forgiveness first, where they had put the evil first.",
+            "bn": "এখানে ইস্তিগফার মানে কী? তাফসীরকারেরা একে তওবার সঙ্গে বাঁধেন, শুধু মুখের একটা বাক্যের সঙ্গে নয়। তাবারী: তোমাদের কুফর থেকে আল্লাহর দিকে তওবা করে ফেরো না কেন? কুরতুবী: শিরক থেকে আল্লাহর কাছে তওবা করো। বাগাভী: তোমাদের কুফর থেকে তওবার মাধ্যমে। সা'দী দুটি অংশের কথা বলেন: শিরক আর নাফরমানি থেকে তওবা করা, আর তাঁকে ডেকে ক্ষমা চাওয়া। মুয়াসসার ক্ষমা চাওয়া আর তওবা পাশাপাশি রাখে, তারপর একটি শব্দ যোগ করে: ইবতিদাআন, একেবারে শুরুতেই। প্রথম প্রশ্নের পাশে রেখে পড়লে শব্দটা যেন ক্রমটা উল্টে দেয়। তারা আগে রেখেছিল অকল্যাণকে, এখানে আগে রাখা হলো ক্ষমাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Great Crime, Still Pardoned",
+          "bn": "বড় অপরাধ, তবু ক্ষমা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari spells out what the forgiveness would reach. Repentance, in his paraphrase, would be met thus: fa-yaghfira lakum rabbukum 'azima jurmikum, so that your Lord forgives you your great crime, pardoning you His punishment of you for the great sin you have committed. He calls the sin great twice and does not soften it, and in the same sentence says forgiveness reaches it. On the first reading, the punishment they were hurrying is the very thing he says would be waived. On the second, it is what their deeds were earning, and the same pardon would cover it.",
+            "bn": "ক্ষমা কতদূর পৌঁছাবে, তাবারী তা খুলে বলেন। তাঁর ব্যাখ্যায় তওবার জবাব আসত এভাবে: ফা-ইয়াগফিরা লাকুম রব্বুকুম আযীমা জুরমিকুম, যাতে তোমাদের রব তোমাদের বিরাট অপরাধ ক্ষমা করেন। আর যে মহা অন্যায় তোমরা করেছ, তার শাস্তি থেকে তোমাদের রেহাই দেন। গুনাহটাকে তিনি দুবার বড় বলেন, একটুও হালকা করেন না। আবার একই বাক্যে বলেন, ক্ষমা সেখানেও পৌঁছায়। প্রথম পাঠে, যে আযাবের জন্য তারা তাড়াহুড়া করছিল, তাবারী বলছেন সেটাই মাফ হয়ে যেত। দ্বিতীয় পাঠে সেটাই তাদের কাজের অর্জিত পাওনা, আর সেই ক্ষমা তাকেও ঢেকে দিত।"
+          },
+          {
+            "en": "Then la'allakum turhamun. At-Tabari: that your Lord may have mercy on you through your seeking His forgiveness from your disbelief. Al-Qurtubi: li-kay turhamu, so that you may be shown mercy, adding only that the phrase has been discussed earlier. Al-Muyassar renders it raja'a an turhamu, in hope of being shown mercy. The first two state the mercy as the aim of the istighfar; al-Muyassar keeps it as a hope. Salih's call in Hud has the same pairing in a fuller form: so ask forgiveness of Him, then repent to Him; indeed, my Lord is near and responsive (11:61).",
+            "bn": "তারপর লাআল্লাকুম তুরহামূন। তাবারী: যাতে তোমাদের কুফর থেকে তাঁর কাছে ক্ষমা চাওয়ার কারণে তোমাদের রব তোমাদের উপর রহম করেন। কুরতুবী: লিকাই তুরহামূ, যাতে তোমাদের উপর রহম করা হয়। সঙ্গে শুধু এটুকু যোগ করেন যে কথাটা আগেই আলোচিত হয়েছে। মুয়াসসার অর্থ করে রাজাআন আন তুরহামূ, রহমতের আশায়। প্রথম দুজন রহমতকে ইস্তিগফারের লক্ষ্য হিসেবে বলেন, মুয়াসসার রাখে আশা হিসেবে। সূরা হূদে সালিহ (আঃ)-এর ডাকেও এই জোড়া আছে, আরও পূর্ণ রূপে: তাঁর কাছে ক্ষমা চাও, তারপর তাঁর দিকে তওবা করে ফেরো; নিশ্চয়ই আমার রব কাছে আছেন, ডাকে সাড়া দেন (১১:৬১)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near to Those Who Do Good",
+          "bn": "রহমত সৎকর্মশীলদের কাছে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment with a reason. Fa-inna rahmata Allahi ta'ala qaribun mina l-muhsinin, wa-t-ta'ibu mina dh-dhunubi huwa mina l-muhsinin: for Allah's mercy is near to the doers of good, and the one who repents of sins is among the doers of good. The first half uses the words of 7:56, which ends: indeed, the mercy of Allah is near to the doers of good. As-Sa'di does not cite that verse here; the wording is simply the same. His second half supplies the link this verse needs: repenting is itself counted as doing good.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন একটি কারণ দেখিয়ে: ফা-ইন্না রহমাতাল্লাহি তাআলা কারীবুম মিনাল মুহসিনীন, ওয়াত-তাইবু মিনায-যুনূবি হুয়া মিনাল মুহসিনীন। অর্থাৎ আল্লাহর রহমত সৎকর্মশীলদের কাছে, আর যে গুনাহ থেকে তওবা করে, সেও সৎকর্মশীলদের একজন। প্রথম অংশটা বলা হয়েছে ৭:৫৬ আয়াতের শব্দেই, যার শেষে আছে: নিশ্চয়ই আল্লাহর রহমত সৎকর্মশীলদের নিকটবর্তী। সা'দী এখানে আয়াতটির উল্লেখ করেন না, শব্দগুলো কেবল একই। দ্বিতীয় অংশে তিনি সেই যোগসূত্রটা দেন, যা এ আয়াতের দরকার: তওবা করাটাই সৎকর্ম হিসেবে গণ্য।"
+          },
+          {
+            "en": "That gives the verse a turn the quarrel seemed to rule out. On al-Muyassar's account the words were said to the disbelieving party; on al-Qurtubi's report, to people saying bring us the punishment. Yet the same breath that names their haste tells them how near mercy stands, and what single step would place them among those it is near to. In a story that moves on to a night plot and ends in empty houses, the door Salih (AS) held open in this verse was one every listener could still have walked through.",
+            "bn": "এতে আয়াতটা এমন এক দিকে মোড় নেয়, ঝগড়ার মধ্যে যা অসম্ভব মনে হচ্ছিল। মুয়াসসারের বিবরণে কথাগুলো বলা হয়েছিল কাফির দলকে। কুরতুবীর বর্ণনায় তাদেরকে, যারা বলছিল আযাব নিয়ে এসো। তবু যে নিঃশ্বাসে তাদের তাড়াহুড়ার কথা উঠল, সেই নিঃশ্বাসেই তাদের জানানো হলো রহমত কত কাছে। জানানো হলো, কোন একটি পদক্ষেপ তাদের সেই মানুষদের দলে তুলে দেবে, যাদের কাছে রহমত থাকে। এ কাহিনি এগিয়ে যায় রাতের ষড়যন্ত্রের দিকে, শেষ হয় জনশূন্য ঘরবাড়িতে। তবু এ আয়াতে সালিহ (আঃ) যে দরজা খোলা রেখেছিলেন, শ্রোতাদের প্রত্যেকেই তখনো তা দিয়ে ঢুকতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thamud Then, the Reader Now",
+          "bn": "তখন সামূদ, এখন পাঠক"
+        },
+        "p": [
+          {
+            "en": "Their reply is the next verse, 27:47: they said, we see an ill omen in you and in those with you. He said, your omen is with Allah; rather, you are a people being tested. The offer of forgiveness was answered with talk of an omen, and the passage then moves on to the nine men of 27:48 and to the plan and counter-plan of 27:50. None of the commentaries fetched for 27:46 attaches a hadith to it, and none is offered here.",
+            "bn": "তাদের জবাব পরের আয়াতে, ২৭:৪৭: তারা বলল, আমরা তোমাকে আর তোমার সঙ্গীদের অশুভ লক্ষণ মনে করি। তিনি বললেন, তোমাদের অশুভ লক্ষণ আল্লাহর কাছে; বরং তোমরা এমন এক জাতি, যাদের পরীক্ষা করা হচ্ছে। ক্ষমার প্রস্তাবের জবাব এল অশুভ লক্ষণের কথা দিয়ে। তারপর বিবরণ এগিয়ে যায় ২৭:৪৮ আয়াতের নয়জনের দিকে, আর ২৭:৫০ আয়াতের চক্রান্ত ও পাল্টা কৌশলের দিকে। ২৭:৪৬ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এখানেও কোনো হাদীস আনা হলো না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: Salih (AS) speaking to the deniers among Thamud, a people long past. It licenses nothing against any living person or community, and it gives no reader the right to decide who today is hastening the evil, or to call anyone else Thamud. Its two questions are put to whoever hears them. The only place a reader is entitled to bring them down is on himself, and both readings of the first question make that easy to do.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা পাঠে আছে: বহু আগের জাতি সামূদের অস্বীকারকারীদের সঙ্গে সালিহ (আঃ)-এর কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ কে অকল্যাণ ডেকে আনছে, তা ঠিক করার অধিকার কোনো পাঠককে এটি দেয় না। অন্য কাউকে সামূদ বলে ডাকার অধিকারও দেয় না। আয়াতের দুটি প্রশ্ন যে শোনে, তার জন্যই। পাঠক প্রশ্ন দুটি কেবল নিজের উপর রাখতে পারেন, আর প্রথম প্রশ্নের দুই পাঠই সে কাজ সহজ করে দেয়।"
+          },
+          {
+            "en": "On the first reading the haste is a dare, and a dare can be quiet: I will believe it when I see it; if it is coming, let it come. On the second it is commoner still: hurrying to a wrong that, in as-Sa'di's words, nothing obliges, while the good that would set life right waits for later. The second question answers both. It asks for forgiveness now, with repentance behind it, and it names a mercy that is near, not far, to whoever turns back.",
+            "bn": "প্রথম পাঠে তাড়াহুড়াটা এক চ্যালেঞ্জ, আর চ্যালেঞ্জ চুপচাপও হতে পারে: দেখলে তবে বিশ্বাস করব; আসার হলে আসুক। দ্বিতীয় পাঠের চেহারা আরও চেনা: এমন গুনাহর দিকে দৌড়, সা'দীর ভাষায় যার জন্য কিছুই বাধ্য করে না। আর যে নেক কাজ জীবন ঠিক করে দিত, তা পড়ে থাকে পরের জন্য। দ্বিতীয় প্রশ্ন দুটিরই জবাব। সে এখনই ক্ষমা চাইতে বলে, পেছনে তওবা নিয়ে। আর যে রহমতের কথা বলে, তা দূরে নয়, যে ফিরে আসে তার কাছেই।"
+          }
+        ]
+      }
+    ]
+  },
   "27:48-49": {
     "sections": [
       {
