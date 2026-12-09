@@ -44399,6 +44399,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A blessing is followed by an order, not a rest: obey what you have already heard, and let the hearing go on until it reaches what you do.",
     "lessonBn": "নিয়ামতের পরে আসে আদেশ, বিশ্রাম নয়। যা ইতিমধ্যে শুনেছেন তা মেনে চলুন, আর শোনাটাকে থামতে দেবেন না যতক্ষণ না তা আপনার কাজে গিয়ে পৌঁছায়।"
+  },
+  "8:43": {
+    "reflectionEn": "Before Badr, the Prophet ﷺ saw the enemy in his sleep, and they were few. He told his Companions, and their hearts settled. The verse then names what would have happened otherwise: shown as many, the believers would have lost their nerve and fallen to arguing over whether to advance or hold back. Allah kept them from both, and the last line gives the reason. He knows what lies in the breasts, the courage and the fear together. What steadied them was not their own estimate of the odds but a kindness sent to the very place He knew was weak. When a hard hour comes, where do I look for my footing: in my own count, or in what He has given me?",
+    "reflectionBn": "বদরের আগে নবী ﷺ ঘুমের মধ্যে শত্রুদের দেখলেন, আর তারা ছিল অল্প। তিনি সাহাবীদের তা জানালেন, তাঁদের মন স্থির হলো। এরপর আয়াত বলে দেয় অন্যরকম হলে কী ঘটত। বেশি করে দেখানো হলে মুমিনরা সাহস হারাত, আর এগোবে না পিছোবে তা নিয়ে নিজেদের মধ্যে ঝগড়া বাধাত। আল্লাহ দুটো থেকেই তাঁদের বাঁচালেন। কারণটা শেষ বাক্যে: অন্তরে যা আছে তিনি তা জানেন, সাহসও জানেন, ভয়ও জানেন। তাঁদের যা স্থির রেখেছিল তা নিজেদের হিসাবের জোর নয়। দুর্বলতা ঠিক যেখানে, তিনি তা জানতেন, আর সেখানেই পাঠিয়েছিলেন তাঁর অনুগ্রহ। কঠিন সময় এলে আমি পায়ের নিচে মাটি খুঁজি কোথায়? নিজের গোনা হিসাবে, নাকি তিনি যা দিয়েছেন তার মধ্যে?",
+    "pointsEn": [
+      "When a task frightens me, do I spend my strength on the task itself, or on arguing with others about whether to begin?",
+      "Which weakness in me does Allah already know that I still keep hidden, even from myself?",
+      "When news reaches me that could steady the people around me, do I pass it on, or keep it to myself?",
+      "Do I let my own count of the difficulty decide for me before I have asked Allah for help?",
+      "Can I name a time Allah spared me a fear I would not have carried well?"
+    ],
+    "pointsBn": [
+      "কোনো কাজ আমাকে ভয় পাইয়ে দিলে আমার শক্তি কোথায় খরচ হয়? কাজটার পেছনে, নাকি শুরু করব কি না তা নিয়ে অন্যদের সঙ্গে তর্কে?",
+      "আমার কোন দুর্বলতা আল্লাহ আগেই জানেন, অথচ আমি তা লুকিয়ে রাখি, এমনকি নিজের কাছ থেকেও?",
+      "আশপাশের মানুষকে স্থির রাখতে পারে এমন কোনো খবর হাতে এলে আমি কি তা তাদের কাছে পৌঁছে দিই, নাকি নিজের কাছেই রেখে দিই?",
+      "আল্লাহর কাছে সাহায্য চাওয়ার আগেই কি আমি কাজের কাঠিন্য নিজে মেপে সিদ্ধান্ত নিয়ে ফেলি?",
+      "এমন কোনো মুহূর্তের কথা কি মনে পড়ে, যখন আল্লাহ আমাকে এমন এক ভয় থেকে বাঁচিয়েছেন যা আমি বইতে পারতাম না?"
+    ],
+    "lessonEn": "Allah knows what your heart can carry and sends what steadies it; spend that strength on the task, not on quarrelling over whether to begin.",
+    "lessonBn": "আপনার অন্তর কতটা বইতে পারে আল্লাহ তা জানেন, আর যা আপনাকে স্থির রাখে তা-ই পাঠান। সেই শক্তি কাজে খরচ করুন, শুরু করবেন কি না সেই ঝগড়ায় নয়।"
   }
 };
 

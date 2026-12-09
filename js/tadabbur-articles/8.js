@@ -2763,6 +2763,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "Hearing, Knowing, Then a Dream",
+          "bn": "সর্বশ্রোতা, সর্বজ্ঞ, তারপর স্বপ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse opens on idh, when, as 8:42 did, and stays on the day of Badr. The verse before it placed the two camps on either side of the valley, the caravan below, and closed on two names: Allah is Hearing, Knowing. This verse moves from the ground the armies could see to what the Prophet ﷺ was shown while he slept. It speaks to him in the singular: when Allah showed them to you in your sleep, few.",
+            "bn": "আয়াতের শুরু ইয, অর্থাৎ যখন। ৮:৪২ আয়াতও শুরু হয়েছিল এই শব্দে, আর আলোচনা এখনো বদরের দিনেই। আগের আয়াত দুই বাহিনীকে উপত্যকার কাছের আর দূরের প্রান্তে দাঁড় করিয়েছে, কাফেলা ছিল নিচের দিকে। তার শেষ দুটি নাম: আল্লাহ সর্বশ্রোতা, সর্বজ্ঞ। সৈন্যরা চোখে যে মাঠ দেখছিল, এ আয়াত তা ছেড়ে চলে আসে নবী ﷺ ঘুমের মধ্যে যা দেখেছিলেন সেখানে। সম্বোধন একবচনে, সরাসরি তাঁকে: যখন আল্লাহ তোমাকে তোমার ঘুমে তাদের অল্প করে দেখালেন।"
+          },
+          {
+            "en": "At-Tabari joins the two verses in his first sentence. He reads the idh as hanging on the names that closed 8:42: Allah, O Muhammad, hears what your Companions say and knows what they keep to themselves, when He shows you your enemy and theirs in your sleep as few. On this reading the dream is an instance of that hearing and knowing. Allah knew what the Companions were saying and what they were holding back, before the dream came.",
+            "bn": "তাবারী প্রথম বাক্যেই দুই আয়াতকে জুড়ে দেন। তাঁর পাঠে এই ইয ঝুলে আছে ৮:৪২-এর শেষের নাম দুটির সঙ্গে। অর্থ দাঁড়ায়: হে মুহাম্মাদ, তোমার সাহাবীরা যা বলে আল্লাহ তা শোনেন, আর যা মনে চেপে রাখে তা জানেন, যখন তিনি তোমাকে ঘুমের মধ্যে তোমার ও তাদের শত্রুকে অল্প করে দেখান। এভাবে পড়লে স্বপ্নটা সেই শোনা আর জানারই একটা নমুনা। সাহাবীরা মুখে কী বলছিলেন আর মনে কী লুকিয়ে রাখছিলেন, আল্লাহ দুটোই জানতেন। স্বপ্ন এসেছিল তার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asleep, or Through the Eye",
+          "bn": "ঘুমে, নাকি চোখে"
+        },
+        "p": [
+          {
+            "en": "Fi manamika: in your manam. Most of the commentators read the word as sleep. Mujahid, in a report at-Tabari gives with its chain, says Allah showed them to him in his sleep as few, and he told his Companions. Ibn Kathir adds that Ibn Ishaq and others said the same. Al-Baghawi glosses manam as nawm, sleep. Al-Muyassar keeps the verse's own word, and as-Sa'di uses ru'ya, the vision of sleep.",
+            "bn": "ফী মানামিকা: তোমার মানামে। অধিকাংশ তাফসীরকার শব্দটিকে ঘুম অর্থে নেন। মুজাহিদের বর্ণনা তাবারী সনদসহ এনেছেন: আল্লাহ তাঁকে ঘুমের মধ্যে তাদের অল্প দেখালেন, আর তিনি সাহাবীদের তা জানালেন। ইবন কাসীর যোগ করেন, ইবন ইসহাক এবং আরও কয়েকজনও একই কথা বলেছেন। বাগাভী মানামের অর্থ লেখেন নাওম, মানে ঘুম। মুয়াসসার আয়াতের শব্দটিই রেখে দেয়, আর সা'দী ব্যবহার করেন রুইয়া, অর্থাৎ ঘুমের মধ্যে দেখা দৃশ্য।"
+          },
+          {
+            "en": "A second reading takes manam as the place of sleep, which is the eye. Ibn Kathir relays it from al-Hasan through Ibn Abi Hatim, with the chain: in your sleep means with your eye. Al-Qurtubi and al-Baghawi carry the same view from al-Hasan, al-Baghawi with the reason that the eye is where sleep lodges. At-Tabari records it without a name, as what some have claimed: that manam here is the eye a person sleeps with, as if the verse said: Allah showed them in your eye as few.",
+            "bn": "দ্বিতীয় এক পাঠে মানাম মানে ঘুমের জায়গা, অর্থাৎ চোখ। ইবন কাসীর এ মত আনেন হাসান থেকে, ইবন আবী হাতিমের সূত্রে, সনদসহ: তোমার ঘুমে মানে তোমার চোখে। কুরতুবী আর বাগাভীও হাসানের এই মত উল্লেখ করেন। বাগাভী কারণও বলেন: ঘুম তো চোখেই আসে। তাবারী মতটি আনেন কারও নাম না নিয়ে, কেউ কেউ এমন দাবি করেছে বলে। তাদের কথায় মানাম এখানে সেই চোখ, যা দিয়ে মানুষ ঘুমায়। যেন আয়াত বলছে, আল্লাহ তোমার চোখে তাদের অল্প দেখালেন।"
+          },
+          {
+            "en": "Two commentators weigh the views. Ibn Kathir calls al-Hasan's reading gharib, odd, and gives his reason: the verse names sleep plainly, so there is no need for an interpretation without evidence. Al-Qurtubi quotes az-Zajjaj, who is gentler. He calls the eye reading a fair position, but says the first sits more easily in Arabic, because the next verse speaks of the meeting itself, in your eyes when you met. That shows, he argues, that one verse is the sight of the meeting and this one the sight of sleep.",
+            "bn": "দুজন তাফসীরকার মত দুটি ওজন করেছেন। ইবন কাসীর হাসানের পাঠকে বলেন গরীব, অর্থাৎ অদ্ভুত। কারণও দেন: আয়াত তো স্পষ্ট করে ঘুমের কথা বলেছে, তাহলে দলিলহীন ব্যাখ্যার দরকার কী? কুরতুবী আনেন যাজ্জাজের কথা, যিনি নরম সুরে বলেন। তাঁর মতে চোখের পাঠটাও ভালো মত, তবে আরবি ভাষায় প্রথম পাঠটাই বেশি মানানসই। কারণ পরের আয়াতে আছে মুখোমুখি হওয়ার কথা: যখন তোমরা মিলিত হলে, তোমাদের চোখে। যাজ্জাজের যুক্তি, এ থেকেই বোঝা যায় একটি হলো মুখোমুখি দেখার দৃশ্য, আর এটি ঘুমের দৃশ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen by One, Told to Many",
+          "bn": "একজনের দেখা, সবার শোনা"
+        },
+        "p": [
+          {
+            "en": "The dream was his, but its work was done among the others. Every commentator here makes the telling part of the event. In Mujahid's report the Prophet ﷺ informed his Companions, and that firmed them. Al-Qurtubi's wording of the same report has him relate it to them, and Allah made them steady by it. At-Tabari's paraphrase runs: you told them, until their hearts grew strong and they found the boldness to fight their enemy. Al-Muyassar repeats that sentence almost word for word.",
+            "bn": "স্বপ্ন দেখেছিলেন তিনি একা, কিন্তু তার কাজ হয়েছিল অন্যদের মধ্যে। এখানকার সব তাফসীরকারই জানানোর ব্যাপারটাকে ঘটনার অংশ ধরেন। মুজাহিদের বর্ণনায় নবী ﷺ সাহাবীদের খবরটা দিলেন, আর তাতেই তাঁরা দৃঢ় হলেন। কুরতুবী একই বর্ণনা আনেন একটু ভিন্ন শব্দে: তিনি সাহাবীদের কাছে স্বপ্নের কথা বললেন, আর আল্লাহ এর মাধ্যমে তাঁদের অবিচল রাখলেন। তাবারীর ব্যাখ্যা: তুমি তাদের জানালে, ফলে তাদের মন শক্ত হলো আর শত্রুর সঙ্গে লড়তে তারা সাহস পেল। মুয়াসসার প্রায় হুবহু এই বাক্যটিই বলে।"
+          },
+          {
+            "en": "As-Sa'di chooses a warmer verb. The Prophet ﷺ gave his Companions glad tidings of it, bashshara, and their hearts came to rest and their inner selves were made firm. He then reads the warning half of the verse through the same telling: had Allah shown them to you as many, and had you told your Companions so, the faltering would have followed. In his reading the danger lay in what the Companions would hear from the Messenger's own report.",
+            "bn": "সা'দী আরও উষ্ণ একটি ক্রিয়া বেছে নেন: বাশশারা। নবী ﷺ সাহাবীদের এ নিয়ে সুসংবাদ দিলেন, তাঁদের মন শান্ত হলো, অন্তর দৃঢ় হলো। আয়াতের সতর্কবাণীর অংশটাও তিনি পড়েন এই জানানোর সূত্র ধরে। আল্লাহ যদি তাদের বেশি করে দেখাতেন, আর নবী ﷺ সাহাবীদের তা জানাতেন, তাহলে সাহস হারানোর পালা আসত। তাঁর পাঠে বিপদটা ছিল রাসূল ﷺ-এর মুখে সাহাবীরা কী শুনবেন, সেখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had They Looked Many",
+          "bn": "বেশি দেখালে যা হতো"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns to what did not happen: wa law arakahum kathiran, and had He shown them to you as many. The address widens here. He showed them to you, singular, but you would have lost courage, plural. At-Tabari makes the shift explicit by glossing the plural as your Companions: they would have turned cowardly and shrunk back, unable to take on the enemy, and they would have disputed over it. In his paraphrase the faltering belongs to the ranks, not to the dreamer.",
+            "bn": "তারপর আয়াত চলে যায় যা ঘটেনি তার দিকে: ওয়া লাও আরাকাহুম কাসীরা, আর তিনি যদি তোমাকে তাদের বেশি করে দেখাতেন। এখানে সম্বোধন বড় হয়ে যায়। দেখানো হয়েছে তোমাকে, একবচনে। কিন্তু সাহস হারাতে তোমরা, বহুবচনে। তাবারী বহুবচনটির ব্যাখ্যায় লেখেন: তোমার সাহাবীরা। তাঁরা ভীরু হয়ে পিছিয়ে যেতেন, শত্রুর মোকাবিলা করতে পারতেন না, আর এ নিয়ে নিজেদের মধ্যে বিবাদ করতেন। তাঁর ব্যাখ্যায় সাহস হারানোর কথা সৈন্যসারির, স্বপ্নদ্রষ্টার নয়।"
+          },
+          {
+            "en": "La-fashiltum wa la-tanaza'tum fi l-amr: you would have lost heart, and you would have disputed in the matter. The glosses are short. Ibn Kathir has you would have shrunk from them in fear and differed among yourselves; al-Qurtubi, you would have shied away from the fighting, and you would have differed. Al-Baghawi names the matter itself. The dispute would have been over holding back and pressing forward. Al-Muyassar puts the same thing as hesitation over meeting the enemy, then cowardice, then disagreement in the matter of fighting.",
+            "bn": "লাফাশিলতুম ওয়ালা তানাযা'তুম ফিল আমর: তোমরা সাহস হারাতে, আর বিষয়টি নিয়ে বিবাদে জড়াতে। ব্যাখ্যাগুলো সংক্ষিপ্ত। ইবন কাসীর লেখেন, তোমরা ভয়ে তাদের থেকে পিছিয়ে যেতে আর নিজেদের মধ্যে মতভেদ করতে। কুরতুবীর কথায়, যুদ্ধ থেকে তোমরা ভয়ে সরে যেতে আর মতভেদে পড়তে। বিষয়টা আসলে কী, তা বলেন বাগাভী: বিবাদ হতো পিছিয়ে থাকা আর সামনে এগোনো নিয়ে। মুয়াসসার একই কথা বলে তিন ধাপে। প্রথমে শত্রুর মুখোমুখি হওয়া নিয়ে দোটানা, তারপর ভীরুতা, তারপর লড়াইয়ের ব্যাপারে মতভেদ।"
+          },
+          {
+            "en": "As-Sa'di reverses the order the words come in. Some of you, he says, would have favoured advancing to fight them and some would not, and so would have come the differing and the dispute that bring on faltering. In his reading the quarrel is not the last link of the chain but the one that pulls the others after it. Further on, 8:46 turns this into a standing order and ties disputing to losing heart in the same pair of verbs.",
+            "bn": "শব্দগুলো যে ক্রমে এসেছে, সা'দী তা উল্টে দেন। তাঁর ব্যাখ্যা: তোমাদের কেউ মনে করত তাদের সঙ্গে লড়তে এগিয়ে যাওয়া উচিত, কেউ মনে করত না। ফলে দেখা দিত এমন মতভেদ ও বিবাদ, যা ডেকে আনে সাহস হারানো। তাঁর পাঠে ঝগড়া শিকলের শেষ কড়া নয়, বরং সেই কড়া যা বাকিগুলোকে টেনে আনে। সামনে ৮:৪৬-এ কুরআন এ কথাকেই স্থায়ী নির্দেশে পরিণত করে। সেখানেও বিবাদ আর সাহস হারানো একই জোড়া ক্রিয়ায় বাঁধা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sallam, Kept Safe or Made Whole",
+          "bn": "সাল্লামা: রক্ষা, নাকি পূর্ণতা"
+        },
+        "p": [
+          {
+            "en": "Wa lakinna llaha sallam: but Allah kept it sound. The verb comes from the root of salama, safety and soundness, and it is left without a stated object, so the commentators supply it. At-Tabari records two readings. Ibn 'Abbas (RA), in a report through the 'Awfi chain, says: Allah kept their affair sound for them, until He made them prevail over their enemy. Qatada, in a report through Ma'mar, says: He kept His command among them sound. The first speaks of the believers' affair, the second of Allah's own.",
+            "bn": "ওয়ালাকিন্নাল্লাহা সাল্লাম: কিন্তু আল্লাহ রক্ষা করলেন। ক্রিয়াটির মূলে আছে সালামা, অর্থাৎ নিরাপত্তা ও অক্ষত থাকা। এর কর্ম আয়াতে উল্লেখ নেই, তাই তাফসীরকারেরা নিজেরা তা পূরণ করেন। তাবারী দুটি মত আনেন। আওফী সনদের এক বর্ণনায় ইবন আব্বাস (রাঃ) বলেন: আল্লাহ তাদের ব্যাপারটি তাদের জন্য নিরাপদ রাখলেন, শেষে শত্রুর উপর তাদের বিজয়ী করলেন। মা'মারের সূত্রে কাতাদা বলেন: তিনি তাদের মধ্যে নিজের বিধানকে অক্ষত রাখলেন। প্রথম মতে কথাটা মুমিনদের ব্যাপার নিয়ে, দ্বিতীয় মতে আল্লাহর নিজের বিধান নিয়ে।"
+          },
+          {
+            "en": "At-Tabari states his preference plainly: the sounder of the two, in his view, is what Ibn 'Abbas said. He explains it as Allah saving the people, by what He showed His Prophet ﷺ in his sleep, from faltering and disputing, so that their hearts grew strong. His reason is the order of the words. Sallam comes straight after if He had shown them as many you would have lost heart and disputed, so the likeliest thing it reports is that He kept them from exactly that.",
+            "bn": "তাবারী নিজের পছন্দ স্পষ্ট বলেন: তাঁর মতে দুটির মধ্যে ইবন আব্বাস (রাঃ)-এর কথাই বেশি সঠিক। তাঁর ব্যাখ্যায় এর মানে, নবী ﷺ-কে ঘুমের মধ্যে যা দেখানো হয়েছিল তার মাধ্যমে আল্লাহ লোকদের সাহস হারানো আর বিবাদ থেকে বাঁচালেন, ফলে তাদের মন শক্ত হলো। যুক্তিটা শব্দের ক্রম থেকে। সাল্লাম এসেছে ঠিক এই কথার পরে: যদি তিনি তাদের বেশি দেখাতেন, তোমরা সাহস হারাতে আর বিবাদে জড়াতে। তাই এখানে সবচেয়ে সম্ভাব্য অর্থ হলো, তিনি তাদের ঠিক সেটা থেকেই রক্ষা করলেন।"
+          },
+          {
+            "en": "Al-Qurtubi lays out the options without settling them. Sallam may mean He kept you safe from going against each other; Ibn 'Abbas, he reports, said from faltering; and it may cover both. Then, under it is said, a further meaning: sallam as He completed the Muslims' affair with victory. Al-Baghawi joins the two dangers in a single gloss, kept you safe from opposition and faltering, and al-Muyassar adds the aftermath: He kept them from faltering and rescued them from its outcome.",
+            "bn": "কুরতুবী বিকল্পগুলো সাজিয়ে দেন, কোনোটিকে চূড়ান্ত করেন না। সাল্লামের অর্থ হতে পারে, তিনি তোমাদের পরস্পরের বিরোধিতা থেকে বাঁচালেন। তিনি জানান, ইবন আব্বাস (রাঃ)-এর মতে সাহস হারানো থেকে। আবার দুটোই বোঝাতে পারে। তারপর 'বলা হয়' কথাটি দিয়ে আরেক অর্থ আনেন: সাল্লাম মানে বিজয় দিয়ে মুসলিমদের ব্যাপার পূর্ণ করলেন। বাগাভী দুই বিপদকে এক ব্যাখ্যায় জুড়ে দেন: বিরোধিতা আর সাহস হারানো দুটো থেকেই রক্ষা। মুয়াসসার যোগ করে পরের কথাটাও: সাহস হারানো থেকে রক্ষা করলেন, আর তার পরিণাম থেকেও বাঁচালেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knower of What Breasts Hold",
+          "bn": "বুকের ভেতরের খবর যিনি জানেন"
+        },
+        "p": [
+          {
+            "en": "Innahu 'alimun bi-dhati s-sudur: He knows well what the breasts contain. At-Tabari's gloss is that nothing of what hearts conceal is hidden from Him. Ibn Kathir speaks of what consciences hide and what the inner self folds away, and cites 40:19: He knows the treachery of the eyes and what the breasts conceal. Al-Muyassar widens the range to the hidden things of hearts and the natures of souls, as if the knowledge reached not only a passing fear but the temperament behind it.",
+            "bn": "ইন্নাহু আলীমুম বিযাতিস সুদূর: বুকের ভেতরে যা আছে তিনি তা ভালো করেই জানেন। তাবারীর ব্যাখ্যা, অন্তর যা লুকিয়ে রাখে তার কিছুই তাঁর কাছে গোপন নয়। ইবন কাসীর বলেন বিবেক যা গোপন করে আর ভেতরের মন যা ভাঁজ করে রাখে তার কথা। সঙ্গে আনেন ৪০:১৯ আয়াত: তিনি জানেন চোখের খেয়ানত আর বুক যা গোপন রাখে। মুয়াসসার পরিসর আরও বাড়ায়: অন্তরের গোপন কথা আর মানুষের স্বভাব, দুটোই তিনি জানেন। মানে শুধু ক্ষণিকের ভয় নয়, সেই ভয়ের পেছনের মেজাজটাও তাঁর জানা।"
+          },
+          {
+            "en": "As-Sa'di names what the breasts held on both sides of the ledger: firmness and alarm, truthfulness and falsehood. Then he ends on a sentence that ties the knowledge to the gift. Allah knew from your hearts, he says, what became the cause of His kindness and goodness to you, and of the truthfulness of His Messenger's dream. Al-Baghawi relays from Ibn 'Abbas (RA) a narrower reading of the same clause: He knew the love for Allah that was in your breasts.",
+            "bn": "বুকের ভেতর কী ছিল, সা'দী দুই দিকই গুনে দেখান: দৃঢ়তা আর অস্থিরতা, সত্যবাদিতা আর মিথ্যা। তারপর এক বাক্যে জ্ঞানকে জুড়ে দেন দানের সঙ্গে। তাঁর কথায়, আল্লাহ তোমাদের অন্তর থেকে এমন কিছু জেনেছিলেন, যা তোমাদের প্রতি তাঁর কোমল আচরণ ও অনুগ্রহের কারণ হয়েছে, আর তাঁর রাসূলের স্বপ্ন সত্য হওয়ারও। বাগাভী একই অংশের আরও সরু এক ব্যাখ্যা আনেন ইবন আব্বাস (রাঃ) থেকে: তোমাদের বুকে আল্লাহর প্রতি যে ভালোবাসা ছিল, তিনি তা জানতেন।"
+          },
+          {
+            "en": "Ibn Ishaq, in at-Tabari, reads the whole verse in the light of this closing clause. The first thing Allah showed His Prophet of all this, he says, was one of His favours to them: by it He gave them courage against their enemy, and held off what was feared for them from their weakness, because He knew what was in them. The knowledge here is not a charge sheet. It is the reason the help came in the shape it did, aimed at the weak point He could see.",
+            "bn": "ইবন ইসহাক, তাবারীর সূত্রে, পুরো আয়াতটিকে পড়েন এই শেষ অংশের আলোয়। তাঁর কথায়, এ বিষয়ে আল্লাহ তাঁর নবীকে প্রথম যা দেখালেন, তা ছিল তাদের প্রতি তাঁর নিয়ামতগুলোর একটি। এর মাধ্যমে তিনি শত্রুর বিরুদ্ধে তাদের সাহস জোগালেন। তাদের দুর্বলতার কারণে যে আশঙ্কা ছিল, তা ঠেকিয়ে দিলেন, কারণ তাদের ভেতরে কী আছে তা তিনি জানতেন। এখানে জানাটা অভিযোগের তালিকা নয়। সাহায্য যে রূপে এসেছিল, তার কারণ এটাই। তিনি দুর্বল জায়গাটা দেখছিলেন, আর সাহায্য গিয়েছিল ঠিক সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once Asleep, Once Awake",
+          "bn": "একবার ঘুমে, একবার জেগে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads 8:43 and 8:44 as one marvel that happened twice. Once the enemy was shown to the Prophet ﷺ in a dream, which he related to all of them and which renewed their courage; then, when the two sides stood face to face, their number was shown to the Muslims as small. Ma'arif says the opposing army was three times larger, and gives a purpose: that neither side should end the war by leaving the field, since through it the truth of Islam was to be made plain.",
+            "bn": "মাআরিফুল কুরআন ৮:৪৩ ও ৮:৪৪ আয়াতকে পড়ে একই অলৌকিক ঘটনা হিসেবে, যা ঘটেছিল দুবার। প্রথমবার নবী ﷺ-কে স্বপ্নে শত্রুদের দেখানো হয়। তিনি সবাইকে তা বলেন, আর তাতে তাঁদের সাহস নতুন করে জেগে ওঠে। দ্বিতীয়বার, দুই দল যখন মুখোমুখি দাঁড়াল, মুসলিমদের চোখে তাদের সংখ্যা কম দেখানো হলো। মাআরিফ বলে, শত্রুবাহিনী ছিল ৩ গুণ বড়। উদ্দেশ্যও জানায়: কোনো পক্ষ যেন ময়দান ছেড়ে গিয়ে যুদ্ধটাই শেষ করে না দেয়। কারণ এই যুদ্ধের মধ্য দিয়েই ইসলামের সত্যতা প্রকাশ পাওয়ার কথা ছিল।"
+          },
+          {
+            "en": "The waking sight belongs to the next verse; a pointer is enough here. Ibn Kathir relays a report from Ibn Mas'ud (RA), which he says Ibn Abi Hatim and Ibn Jarir recorded, in which the Companions guessed the enemy at seventy or a hundred, and a captive later told them they had been a thousand; Ma'arif gives the first guess as ninety. Ibn Kathir also sets 3:13 beside these verses, where the other army saw the believers as twice their number, and explains how they fit together.",
+            "bn": "জেগে দেখার ঘটনাটা পরের আয়াতের বিষয়, এখানে শুধু একটু ইঙ্গিত দেওয়াই যথেষ্ট। ইবন কাসীর ইবন মাসঊদ (রাঃ) থেকে এক বর্ণনা আনেন, যা তাঁর কথায় ইবন আবী হাতিম ও ইবন জারীর লিপিবদ্ধ করেছেন। তাতে সাহাবীরা শত্রুর সংখ্যা আন্দাজ করেছিলেন সত্তর বা একশো, পরে এক বন্দি জানায় তারা ছিল এক হাজার। মাআরিফে প্রথম আন্দাজটি নব্বই। ইবন কাসীর এর পাশে ৩:১৩ আয়াতও রাখেন, যেখানে অপর বাহিনী মুমিনদের দেখেছিল নিজেদের দ্বিগুণ। এগুলো কীভাবে মেলে, তা-ও তিনি ব্যাখ্যা করেন।"
+          },
+          {
+            "en": "No commentator fetched for this verse attaches a hadith from the graded collections to it; what they bring are the words of Companions and of those who learned from them, and the article leaves it at that. One more thing needs saying plainly. The army in the dream was the Meccan force at Badr, before one battle. The verse describes what Allah showed His Prophet ﷺ about them then, and it licenses nothing against any living person or community today.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই গ্রেডকৃত হাদীসগ্রন্থের কোনো হাদীস এর সঙ্গে যুক্ত করেনি। তাঁরা যা আনেন তা সাহাবী এবং তাঁদের কাছে শেখা লোকদের কথা। এ লেখাও সেখানেই থামছে। আরেকটা কথা সোজাসুজি বলা দরকার। স্বপ্নের বাহিনী ছিল বদরে আসা মক্কার সৈন্যদল, একটি যুদ্ধের আগের ঘটনা। আল্লাহ তখন তাঁর নবী ﷺ-কে তাদের ব্যাপারে কী দেখিয়েছিলেন, আয়াত শুধু সেটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Help Aimed at the Weak Point",
+          "bn": "দুর্বল জায়গায় পাঠানো অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "The commentators name the showing with words of grace. Ibn Ishaq calls it a favour, as-Sa'di a kindness, and the English abridgement of Ibn Kathir calls the waking sight of 8:44 a sign of Allah's compassion towards the believers. None of them treats the dream as having misled the Prophet ﷺ; as-Sa'di counts its truthfulness among the things Allah's knowledge brought about. The article goes no further than they do, and takes only this: the help was shaped by knowledge of the heart, not by the Companions' own reckoning.",
+            "bn": "তাফসীরকারেরা এই দেখানোকে অনুগ্রহের ভাষায় বর্ণনা করেন। ইবন ইসহাক বলেন নিয়ামত, সা'দী বলেন কোমল আচরণ। ইবন কাসীরের ইংরেজি সংক্ষেপ ৮:৪৪-এর জাগ্রত দেখাকে বলে মুমিনদের প্রতি আল্লাহর দয়ার প্রকাশ। তাঁদের কেউই বলেন না যে স্বপ্ন নবী ﷺ-কে ভুল পথে নিয়েছিল। সা'দী বরং তাঁর স্বপ্নের সত্যতাকে গোনেন সেই বিষয়গুলোর মধ্যে, যা আল্লাহর জ্ঞানের ফলে ঘটেছে। এ লেখা তাঁদের চেয়ে বেশি দূর যাবে না, শুধু এটুকু নেবে: সাহায্যের রূপ ঠিক হয়েছিল অন্তরের খবর জেনে, সাহাবীদের নিজেদের হিসাব দেখে নয়।"
+          },
+          {
+            "en": "This was a prophet's dream in an hour that will not come again, and the verse does not invite anyone to steer by their own dreams. What carries over is the pattern around it. Allah knows what lies in a person's breast, the fear as well as the love, and His help reaches the place that is weak. When something looks larger than you, the verse points to where its own danger lay: not in the size of what stood opposite, but in the faltering and the quarrel that could start inside the ranks.",
+            "bn": "এটি ছিল একজন নবীর স্বপ্ন, এমন এক সময়ে যা আর ফিরে আসবে না। নিজের স্বপ্ন দেখে পথ ঠিক করার আহ্বান এ আয়াতে নেই। যা আমাদের কাছে আসে তা এর চারপাশের ধরনটা। মানুষের বুকে কী আছে আল্লাহ তা জানেন, ভয়ও জানেন, ভালোবাসাও জানেন। আর তাঁর সাহায্য পৌঁছায় দুর্বল জায়গাটিতেই। কোনো কিছু যখন আপনার চেয়ে বড় মনে হয়, আয়াত দেখিয়ে দেয় তার আসল বিপদ কোথায় ছিল। সামনের পক্ষ কত বড় তাতে নয়, বরং সারির ভেতরে শুরু হতে পারত যে সাহসহীনতা আর ঝগড়া, তাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "8:45": {
     "sections": [
       {
