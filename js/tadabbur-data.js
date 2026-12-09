@@ -50411,6 +50411,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speech that follows mood instead of truth wanders everywhere and arrives nowhere. Weigh each word before it leaves you, since it is written down, and give your tongue a road.",
     "lessonBn": "যে কথা সত্যের বদলে মেজাজের পিছু নেয়, তা সবখানে ঘোরে, কোথাও পৌঁছায় না। প্রতিটি কথা মুখ থেকে বের হওয়ার আগে মেপে নিন, কারণ তা লিখে রাখা হয়, আর আপনার জিহ্বাকে একটা পথ দিন।"
+  },
+  "27:4": {
+    "reflectionEn": "The verse before this praised people who are certain of the Hereafter. This verse turns to those who are not, and says something unsettling: their own deeds have been made to look good to them, so they wander without sight. Nobody here feels lost. They feel right. The wrong deed arrives already polished, the step away from Allah feels light, and the circling looks like a road. That is why the verse is a mirror and not a verdict on others. It does not ask me to name whose deeds have been dressed up. It asks how I would know if mine had been. Is a deed good because it feels good to me, or because it still holds when I picture the Day I meet my Lord?",
+    "reflectionBn": "আগের আয়াতে প্রশংসা ছিল তাদের, যারা আখিরাতের ব্যাপারে দৃঢ় বিশ্বাস রাখে। এ আয়াত তাকায় তাদের দিকে, যারা সে বিশ্বাস রাখে না। আর কথাটা অস্বস্তিকর: তাদের নিজেদের আমলই তাদের চোখে সুন্দর করে দেওয়া হয়েছে, তাই তারা দিশা না দেখে ঘুরে বেড়ায়। এখানে কেউ নিজেকে পথহারা ভাবে না, ভাবে সে ঠিক পথেই আছে। ভুল কাজটা আসে চকচকে হয়ে, আল্লাহ থেকে সরে যাওয়ার পা হালকা লাগে, আর ঘুরপাককেই মনে হয় রাস্তা। তাই আয়াতটি অন্যের ওপর রায় নয়, আয়না। কার আমল সাজিয়ে দেওয়া হয়েছে, সে নাম বলতে আয়াতটি আমাকে ডাকে না। সে জিজ্ঞেস করে, আমার আমল সাজানো হয়ে থাকলে আমি টের পাব কীভাবে? কোনো আমল কি ভালো এ জন্য যে আমার ভালো লাগে? নাকি এ জন্য যে রবের সামনে দাঁড়ানোর দিনটার কথা ভাবলেও তা টিকে থাকে?",
+    "pointsEn": [
+      "Which of my habits feels so normal that I have never once asked whether Allah is pleased with it?",
+      "When I picture standing before Allah on the Last Day, which of today's choices would change, and which would stay?",
+      "Do I treat the ease of a deed, or the pleasure it gives me, as proof that it is right?",
+      "When a truth from the Qur'an is put to me and it feels wrong, do I ask whether the fault is in it or in how I see?",
+      "Have I ever used a verse like this to decide that someone else is lost, instead of checking my own direction?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাসটা এতই স্বাভাবিক লাগে যে, তাতে আল্লাহ খুশি কি না, একবারও জিজ্ঞেস করিনি?",
+      "শেষ দিনে আল্লাহর সামনে দাঁড়ানোর ছবিটা মনে আনলে আজকের কোন সিদ্ধান্ত বদলে যেত, আর কোনটা থেকে যেত?",
+      "কোনো আমল সহজ লাগে বলে, বা তাতে মজা পাই বলে, আমি কি সেটাকেই ঠিক হওয়ার প্রমাণ ধরে নিই?",
+      "কুরআনের কোনো সত্য সামনে এলে যদি তা ভুল মনে হয়, আমি কি ভেবে দেখি দোষটা সত্যের, নাকি আমার দেখার?",
+      "এমন আয়াত দিয়ে আমি কি কখনো অন্য কাউকে পথহারা সাব্যস্ত করেছি, অথচ নিজের দিকটা যাচাই করিনি?"
+    ],
+    "lessonEn": "A deed's pleasing look proves nothing. Keep the Hereafter in your reckoning, and weigh what you do by what pleases Allah, not by how good it feels.",
+    "lessonBn": "কোনো আমল দেখতে সুন্দর লাগলেই তা ঠিক প্রমাণ হয় না। আখিরাতকে হিসাবের মধ্যে রাখুন, আর নিজের কাজ মাপুন আল্লাহর সন্তুষ্টি দিয়ে, ভালো লাগা দিয়ে নয়।"
   }
 };
 

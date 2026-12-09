@@ -295,6 +295,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Those Who Are Certain",
+          "bn": "দৃঢ় বিশ্বাসীদের ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "The surah opens by calling its verses a clear Book (27:1) and guidance and good news for the believers (27:2), then describes those believers in 27:3, closing on their certainty about the Hereafter. With no pause it turns to the opposite company: inna-lladhina la yu'minuna bil-akhira, those who do not believe in the Hereafter. Ten Arabic words carry the whole verse. They name a people by what they deny, state what Allah did with their deeds, and give the result, joined by a single fa: fa-hum ya'mahun, so they wander blindly.",
+            "bn": "সূরাটি শুরু হয়েছে নিজের আয়াতগুলোকে সুস্পষ্ট কিতাব (২৭:১) এবং মু'মিনদের জন্য পথনির্দেশ ও সুসংবাদ (২৭:২) বলে। তারপর ২৭:৩ আয়াতে সেই মু'মিনদের পরিচয়, যার শেষ কথা আখিরাতের প্রতি তাদের দৃঢ় বিশ্বাস। এরপর কোনো বিরতি ছাড়াই আয়াত ফিরে তাকায় উল্টো দলের দিকে: ইন্নাল্লাযীনা লা ইউ'মিনূনা বিল-আখিরাহ, যারা আখিরাতে বিশ্বাস করে না। মাত্র দশটি আরবি শব্দে পুরো আয়াত। শব্দগুলো একটি দলকে চেনায় তারা কী অস্বীকার করে তা দিয়ে, জানায় আল্লাহ তাদের আমলের সঙ্গে কী করেছেন, তারপর একটি মাত্র 'ফা' দিয়ে জুড়ে দেয় ফল: ফাহুম ইয়া'মাহূন, ফলে তারা অন্ধের মতো ঘুরে বেড়ায়।"
+          },
+          {
+            "en": "The next verse completes the thought: 'Those are the ones for whom there will be the worst of punishment, and in the Hereafter they are the greatest losers' (27:5). So 27:4 stands between good news and a warning, and its own subject is neither. It describes what happens inside a person before any punishment arrives: how his deeds look to him, and how he moves among them. Between them, the commentators fetched for this verse take up three things in turn: the denial, the adorning and the wandering.",
+            "bn": "পরের আয়াত কথাটা শেষ করে: 'এরাই হল যাদের জন্য রয়েছে কঠিন শাস্তি আর এরাই আখিরাতে সবচেয়ে ক্ষতিগ্রস্ত' (২৭:৫)। তাহলে ২৭:৪ দাঁড়িয়ে আছে সুসংবাদ আর সতর্কবাণীর মাঝখানে, অথচ তার নিজের বিষয় এ দুটির কোনোটিই নয়। শাস্তি আসার আগে মানুষের ভেতরে কী ঘটে, আয়াতটি সেটাই দেখায়। তার আমল তার চোখে কেমন দেখায়, আর সেই আমলের মধ্যে সে কীভাবে চলাফেরা করে। এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, সেগুলো মিলে তিনটি বিষয় একে একে খুলে বলে: অস্বীকার, সাজিয়ে দেওয়া আর দিশাহীন ঘোরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Denial Contains",
+          "bn": "অস্বীকারের ভেতরে কী আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the Hereafter as a single word. Those who do not believe in it, he writes, are those who do not affirm the abode of the Hereafter, the rising of the Hour, the return to Allah after death, and the reward and the punishment. Al-Qurtubi compresses it to one item: they do not affirm the resurrection. Ibn Kathir, in the Arabic text, names the inner posture: they call it a lie and think it unlikely ever to happen.",
+            "bn": "তাবারী আখিরাতকে একটি শব্দের মধ্যে আটকে রাখেন না। তাঁর ব্যাখ্যায় যারা আখিরাতে বিশ্বাস করে না, তারা হলো সেই লোক যারা পরকালের ঘর, কিয়ামতের সংঘটন, মৃত্যুর পর আল্লাহর কাছে ফিরে যাওয়া এবং পুরস্কার ও শাস্তি, এসবের কোনোটাকেই সত্য বলে মানে না। কুরতুবী একটি কথাতেই সেরে নেন: তারা পুনরুত্থানকে সত্য বলে মানে না। আরবি পাঠে ইবন কাসীর তাদের ভেতরের অবস্থাটা ধরেন: তারা একে মিথ্যা বলে, আর এটা কোনোদিন ঘটবে বলে মনে করে না।"
+          },
+          {
+            "en": "Two of the commentators widen the circle. As-Sa'di adds that they deny the Hereafter and deny whoever came to establish it. Al-Muyassar adds a practical clause: they do not affirm the abode of the Hereafter, and they do not work for it. That second half gives every reader a question to put to himself, without moving the verse off its own subject. Does the way my week is planned show that I expect the meeting, or only my words?",
+            "bn": "দুজন তাফসীরকার পরিধিটা আরও বড় করেন। সা'দী যোগ করেন, তারা আখিরাতকে অস্বীকার করে, আর যিনি তা প্রমাণ করতে এসেছেন তাঁকেও অস্বীকার করে। মুয়াসসার জুড়ে দেন একটি কাজের কথা: তারা পরকালের ঘরকে সত্য মানে না, আর তার জন্য আমলও করে না। এই দ্বিতীয় অংশটা আয়াতকে তার নিজের বিষয় থেকে সরায় না, তবু প্রত্যেক পাঠকের হাতে একটা প্রশ্ন তুলে দেয়। আমার সপ্তাহটা যেভাবে সাজানো, তাতে কি বোঝা যায় যে আমি সাক্ষাতের অপেক্ষায় আছি? নাকি সেটা শুধু আমার মুখের কথা?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Deeds Were Adorned",
+          "bn": "কোন আমল সাজানো হলো"
+        },
+        "p": [
+          {
+            "en": "Zayyanna lahum a'malahum: We have made their deeds fair-seeming to them. Which deeds? Al-Qurtubi sets out three answers and does not choose between them. The first, introduced with qila, it is said: their evil deeds were made attractive to them until they saw them as good. The second, also introduced with qila: their good deeds were made attractive to them, and they did not do them. The third he names: az-Zajjaj said, We made their recompense for their disbelief that We adorned for them what they are in.",
+            "bn": "যাইয়্যান্না লাহুম আ'মালাহুম: আমি তাদের আমলকে তাদের চোখে সুশোভিত করেছি। কোন আমল? কুরতুবী তিনটি জবাব সাজিয়ে দেন, আর কোনোটিকে বেছে নেন না। প্রথমটি আসে 'কীলা', অর্থাৎ 'বলা হয়' দিয়ে: তাদের মন্দ আমল তাদের কাছে আকর্ষণীয় করা হয়েছে, শেষে তারা সেগুলোকে ভালো দেখেছে। দ্বিতীয়টিও 'বলা হয়' দিয়ে: তাদের ভালো আমল তাদের সামনে আকর্ষণীয় করে রাখা হয়েছিল, কিন্তু তারা তা করেনি। তৃতীয়টির বক্তার নাম তিনি বলেন। যাজ্জাজ বলেছেন: তাদের কুফরের প্রতিফল আমি এই করেছি যে, তারা যে অবস্থায় আছে, তা-ই তাদের চোখে সুন্দর করে দিয়েছি।"
+          },
+          {
+            "en": "The three readings look in different directions. On the first, the adornment rests on wrong, and the wrong now wears a pleasing face. On the second, the good was set before them in its beauty, and the failure lies in their walking past it. On az-Zajjaj's reading the weight falls on the cause: the adorning is itself a recompense, the consequence of a disbelief already there. Al-Qurtubi lists the three side by side, and this article keeps them side by side, settling none. Ma'arif al-Qur'an's weighing of the first two is set out in the article on 27:6.",
+            "bn": "তিনটি ব্যাখ্যা তিন দিকে তাকায়। প্রথমটিতে সাজসজ্জা পড়েছে অন্যায়ের ওপর, ফলে অন্যায় এখন মনোহর চেহারা নিয়ে হাজির। দ্বিতীয়টিতে ভালো কাজ তার পুরো সৌন্দর্য নিয়ে তাদের সামনে ছিল, ব্যর্থতা হলো তারা পাশ কাটিয়ে চলে গেছে। যাজ্জাজের ব্যাখ্যায় ভার পড়ে কারণের ওপর: সাজিয়ে দেওয়াটাই প্রতিফল, আগে থেকে থাকা কুফরের পরিণাম। কুরতুবী তিনটিকে পাশাপাশি রাখেন। এ লেখাও তিনটিকে পাশাপাশিই রাখছে, কোনোটির পক্ষে রায় দিচ্ছে না। প্রথম দুটির মধ্যে মাআরিফুল কুরআন কীভাবে তুলনা করেছে, তা ২৭:৬ আয়াতের লেখায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Endeared and Made Easy",
+          "bn": "প্রিয় করা, সহজ করা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the first path and spells it out with two verbs of his own. Zayyanna, he says, means: We made their ugly deeds beloved to them, and We made that easy for them. The first verb touches the heart, the second touches the hand. A deed can be loved and still be hard to do, or easy and still be disliked. At-Tabari's gloss joins the two, so the wrong is both wanted and within reach. Love removes the inner reluctance, and ease removes the outer friction.",
+            "bn": "তাবারী প্রথম পথটি ধরেন, আর নিজের দুটি ক্রিয়া দিয়ে তা খুলে বলেন। তাঁর মতে যাইয়্যান্না মানে: আমি তাদের কাছে তাদের কুৎসিত আমলকে প্রিয় করে দিয়েছি, আর সেটা তাদের জন্য সহজ করে দিয়েছি। প্রথম ক্রিয়ার সম্পর্ক অন্তরের সঙ্গে, দ্বিতীয়টির সম্পর্ক হাতের সঙ্গে। কোনো কাজ প্রিয় হয়েও করতে কঠিন হতে পারে, আবার সহজ হয়েও অপছন্দের হতে পারে। তাবারীর ব্যাখ্যা দুটোকে এক করে, ফলে অন্যায়টা কাম্যও, হাতের নাগালেও। ভালোবাসা ভেতরের দ্বিধা সরিয়ে দেয়, সহজতা সরিয়ে দেয় বাইরের বাধা।"
+          },
+          {
+            "en": "Al-Baghawi and al-Muyassar read the clause the same way, in fewer words. Al-Baghawi supplies the adjective the verse leaves unsaid: their ugly deeds, until they saw them as good. Al-Muyassar writes that their evil deeds were made fair to them, so they saw them as good. Neither says the deeds became good. What changes in both is the seeing: ra'awha hasana, they saw them as good. The deed keeps its nature; what shifts is the eye that judges it, and the rest of the verse follows from that shift.",
+            "bn": "বাগাভী আর মুয়াসসারও বাক্যটিকে একই অর্থে পড়েন, আরও কম কথায়। আয়াত যে বিশেষণটা উহ্য রেখেছে, বাগাভী তা বসিয়ে দেন: তাদের কুৎসিত আমল, শেষে তারা সেগুলোকে ভালো দেখেছে। মুয়াসসার লেখেন, তাদের মন্দ আমল তাদের চোখে সুন্দর করা হয়েছে, ফলে তারা সেগুলোকে ভালো দেখেছে। দুজনের কেউই বলেন না যে আমলগুলো ভালো হয়ে গেছে। দুজনের কথায় বদলায় শুধু দেখাটা: রাআওহা হাসানাহ, তারা সেগুলোকে ভালো দেখেছে। কাজ তার আসল চরিত্রেই থাকে। বদলে যায় সেই চোখ, যা কাজটার বিচার করে। আয়াতের বাকি অংশ এই বদল থেকেই আসে।"
+          },
+          {
+            "en": "Ibn Kathir, in the Arabic text, words it more widely. He writes: We made what they are in look good to them, and We extended them in their error, so they wander lost in their misguidance. His object is not only their deeds but ma hum fihi, the whole condition they are in, and he adds a second act, madadna, the extending, which lets them go on in it. The abridged English Ibn Kathir carries the same lines, and the article on 27:6 has already used them.",
+            "bn": "আরবি পাঠে ইবন কাসীর কথাটা আরও বিস্তৃত করে বলেন। তিনি লেখেন: তারা যে অবস্থায় আছে, তা আমি তাদের চোখে সুন্দর করে দিয়েছি, আর তাদের বিভ্রান্তিতে তাদের ঢিল দিয়েছি, ফলে তারা নিজেদের গোমরাহির মধ্যে দিশাহারা হয়ে ঘুরছে। তাঁর কথায় সাজানোর বিষয় শুধু আমল নয়, 'মা হুম ফীহি', তারা যে পুরো অবস্থার মধ্যে আছে তা। সঙ্গে তিনি আরেকটি কাজ যোগ করেন, 'মাদাদনা', ঢিল দেওয়া, যাতে তারা সেই অবস্থায় চলতেই থাকে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা আছে, আর ২৭:৬ আয়াতের লেখা তা আগেই ব্যবহার করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adorning That Comes as Recompense",
+          "bn": "সাজানো যখন প্রতিফল"
+        },
+        "p": [
+          {
+            "en": "The verb has Allah as its subject: zayyanna, We adorned. A careful reader asks how this sits with a people being blamed for what they do. The commentators fetched here do not answer with a theory; they answer with an order of events. Ibn Kathir, in the Arabic text, writes that this was a recompense for their denying the abode of the Hereafter, and he cites 6:110. Az-Zajjaj, as al-Qurtubi relays him, frames it the same way: We made their recompense for their disbelief that We adorned for them what they are in.",
+            "bn": "ক্রিয়ার কর্তা আল্লাহ: যাইয়্যান্না, আমি সাজিয়েছি। মনোযোগী পাঠক প্রশ্ন করেন, তাহলে নিজেদের কাজের জন্য একটি দলকে দোষ দেওয়া হচ্ছে কীভাবে? এখানে যে তাফসীরগুলো সংগ্রহ করা হয়েছে, সেগুলো কোনো তত্ত্ব দিয়ে জবাব দেয় না। জবাব দেয় ঘটনার ক্রম দিয়ে। আরবি পাঠে ইবন কাসীর লেখেন, এটা ছিল পরকালের ঘরকে অস্বীকার করার প্রতিফল, আর তিনি ৬:১১০ আয়াত উদ্ধৃত করেন। কুরতুবী যাজ্জাজের যে কথা উদ্ধৃত করেন, তাতেও একই কাঠামো: তাদের কুফরের প্রতিফল আমি এই করেছি যে, তারা যে অবস্থায় আছে, তা-ই তাদের চোখে সুন্দর করে দিয়েছি।"
+          },
+          {
+            "en": "On both readings the denial comes first and the adorning comes after it, as its outcome. The verse's own wording keeps that order: it names the people by their denial before it says anything about their deeds. Neither commentator describes a compulsion that pushed anyone into denial against his will. How Allah's decree and a person's choice meet is a question some theologians have argued at length, and this article does not try to settle it. It notes only what these two say: the adorning came as a recompense for a denial that was already there.",
+            "bn": "দুটি ব্যাখ্যাতেই অস্বীকার আগে, আর সাজিয়ে দেওয়া আসে তার পরে, তার পরিণাম হিসেবে। আয়াতের নিজের শব্দবিন্যাসও এই ক্রম মেনে চলে। আমলের কথা বলার আগেই সে দলটিকে চেনায় তাদের অস্বীকার দিয়ে। দুজনের কেউই এমন কোনো জোরজবরদস্তির কথা বলেন না, যা কাউকে তার ইচ্ছার বিরুদ্ধে অস্বীকারের দিকে ঠেলে দিয়েছে। আল্লাহর তাকদীর আর মানুষের ইচ্ছা কীভাবে মেলে, তা নিয়ে কিছু ধর্মতাত্ত্বিক দীর্ঘ বিতর্ক করেছেন। এ লেখা সে বিতর্ক মীমাংসার চেষ্টা করে না। শুধু এ দুজন যা বলেন তা জানায়: সাজিয়ে দেওয়া এসেছে প্রতিফল হিসেবে, আগে থেকেই থাকা অস্বীকারের বিনিময়ে।"
+          },
+          {
+            "en": "The same verb returns later in the surah with a different subject. In 27:24 the hoopoe reports of the queen and her people: wa-zayyana lahumu ash-shaytanu a'malahum, and Satan made their deeds pleasing to them. That verse has its own article. None of the commentaries fetched for 27:4 sets the two verses side by side or explains how the two subjects relate, so this article only notes the echo and leaves it there.",
+            "bn": "একই ক্রিয়া সূরার পরের দিকে আবার আসে, তবে ভিন্ন কর্তা নিয়ে। ২৭:২৪ আয়াতে হুদহুদ রানী ও তার সম্প্রদায়ের খবর দেয়: ওয়া যাইয়্যানা লাহুমুশ শাইতানু আ'মালাহুম, আর শয়তান তাদের আমলকে তাদের চোখে শোভন করে দিয়েছে। সে আয়াতের আলাদা লেখা আছে। ২৭:৪ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর দুটি আয়াতকে পাশাপাশি রাখে না, দুই কর্তার সম্পর্কও ব্যাখ্যা করে না। তাই এ লেখা শুধু প্রতিধ্বনিটার দিকে ইঙ্গিত করে থেমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Busy, and Lost",
+          "bn": "ব্যস্ত, তবু পথহারা"
+        },
+        "p": [
+          {
+            "en": "Fa-hum ya'mahun: so they wander blindly. Al-Qurtubi gathers the early glosses of the verb. From Ibn Abbas: they waver back and forth in their foul deeds and in their misguidance. Abu l-'Aliya: they persist. Qatada: they play. Al-Hasan: they are bewildered. Each catches a different face of the same state. Wavering is motion without arrival; persisting is going on without stopping to look; playing is treating the matter as if it were not serious; bewilderment is the confusion beneath all of them. Together they describe a person who is busy, and lost.",
+            "bn": "ফাহুম ইয়া'মাহূন: ফলে তারা অন্ধের মতো ঘুরে বেড়ায়। কুরতুবী ক্রিয়াটির প্রাচীন ব্যাখ্যাগুলো এক জায়গায় আনেন। ইবন আব্বাস (রাঃ) থেকে: তারা নিজেদের নোংরা আমল আর গোমরাহির মধ্যে এদিক-ওদিক দোল খায়। আবুল আলিয়া: তারা লেগেই থাকে। কাতাদা: তারা খেলা করে। আল-হাসান: তারা দিশাহারা। প্রত্যেকে একই অবস্থার আলাদা একটি দিক ধরেন। দোল খাওয়া মানে চলা আছে, পৌঁছানো নেই। লেগে থাকা মানে থেমে না দেখে চলতেই থাকা। খেলা মানে বিষয়টাকে গুরুতর না ভাবা। আর দিশাহারা হওয়া হলো এ সবের নিচে চাপা বিভ্রান্তি। মিলিয়ে দেখলে ছবিটা দাঁড়ায় এমন এক মানুষের, যে ব্যস্ত, অথচ পথহারা।"
+          },
+          {
+            "en": "Al-Qurtubi then cites a line of rajaz by Ru'ba to show the word in use. It pictures a far desert whose edges open onto another such desert, and it closes on bil-ha'irina l-'umahi, among the bewildered who wander blind (our rendering). The image fits the verse: a waste with no landmark, where every direction looks like every other. The same verb closes 2:15, 6:110 and 7:186, each time of people left in their transgression.",
+            "bn": "এরপর কুরতুবী শব্দটির ব্যবহার দেখাতে কবি রু'বার রাজায ছন্দের একটি পঙক্তি উদ্ধৃত করেন। তাতে আছে দূরের এক মরুভূমির ছবি, যার কিনারা গিয়ে মিশেছে আরেক মরুভূমিতে। পঙক্তিটা শেষ হয় 'বিল-হাইরীনাল উমাহ' শব্দে, অর্থাৎ অন্ধের মতো ঘুরে বেড়ানো দিশাহারাদের মাঝে (আমাদের অনুবাদ)। ছবিটা আয়াতের সঙ্গে মেলে। এমন বিরান প্রান্তর, যেখানে কোনো চিহ্ন নেই, সব দিক একই রকম দেখায়। একই ক্রিয়া দিয়ে শেষ হয়েছে ২:১৫, ৬:১১০ ও ৭:১৮৬ আয়াত, প্রতিবারই তাদের কথায়, যাদের নিজেদের অবাধ্যতার মধ্যে ছেড়ে রাখা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari ties the verb back to the adorning. They go back and forth, bewildered, he writes, in the misguidance of their ugly deeds which We made fair to them, yahsabuna annahum yuhsinun, thinking that they are doing well. Al-Baghawi and al-Muyassar give the same picture briefly: they waver in their deeds, bewildered. At-Tabari's last clause is the sharpest. The wandering of this verse is not that of someone who knows he is lost and is looking for the road. It is the confident walk of someone who believes he is already on it.",
+            "bn": "তাবারী ক্রিয়াটিকে আবার সাজিয়ে দেওয়ার সঙ্গে জুড়ে দেন। তিনি লেখেন, যে কুৎসিত আমল আমি তাদের চোখে সুন্দর করেছি, তার গোমরাহির মধ্যেই তারা দিশাহারা হয়ে আসা-যাওয়া করে, ইয়াহসাবূনা আন্নাহুম ইউহসিনূন, ভাবে যে তারা ভালো কাজই করছে। বাগাভী আর মুয়াসসার সংক্ষেপে একই ছবি দেন: তারা আমলের মধ্যে দিশাহারা হয়ে দোল খায়। তাবারীর শেষ বাক্যাংশটাই সবচেয়ে ধারালো। এ আয়াতের ঘুরে বেড়ানো সেই মানুষের নয়, যে জানে সে পথ হারিয়েছে আর রাস্তা খুঁজছে। এ হলো তার আত্মবিশ্বাসী হাঁটা, যে ভাবে সে ঠিক রাস্তাতেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Realities Turn Over",
+          "bn": "যখন সত্য-মিথ্যা উল্টে যায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the verse its deepest diagnosis in a single sentence. They are bewildered and wavering, he writes, preferring Allah's displeasure to His pleasure: qad inqalabat 'alayhim al-haqa'iq, the realities have been turned over on them, so they saw falsehood as truth and truth as falsehood. The phrase works in both directions at once. It is not only that the wrong looks right to them. The right, when it is set before them, now looks wrong, so the call that could bring them back is received as though it were the error.",
+            "bn": "সা'দী একটিমাত্র বাক্যে আয়াতের গভীরতম রোগটা ধরিয়ে দেন। তিনি লেখেন, তারা দিশাহারা, দোদুল্যমান, আল্লাহর সন্তুষ্টির চেয়ে তাঁর অসন্তুষ্টিকেই বেছে নেয়: কাদ ইনকালাবাত আলাইহিমুল হাকাইক, তাদের সামনে বাস্তবতাগুলো উল্টে গেছে, ফলে তারা বাতিলকে হক আর হককে বাতিল দেখেছে। কথাটা একসঙ্গে দুই দিকে কাজ করে। শুধু যে ভুল তাদের কাছে ঠিক মনে হয়, তা নয়। ঠিকটাও যখন তাদের সামনে রাখা হয়, তখন তা ভুল মনে হয়। ফলে যে ডাক তাদের ফিরিয়ে আনতে পারত, সেটাকেই তারা গ্রহণ করে ভুল বলে।"
+          },
+          {
+            "en": "Read beside the verse's fa, so, as-Sa'di's sentence shows the chain. Once the measure is reversed, every step taken by it leads further from where it promises to lead. His other phrase, preferring Allah's displeasure to His pleasure, describes the wandering from its moral side. It is not pictured as innocent confusion. It is a preference, and the bewilderment travels with it. On his reading, the people of the verse are not merely mistaken about which is which; their preference is part of the picture.",
+            "bn": "আয়াতের 'ফা', অর্থাৎ 'ফলে' শব্দটির পাশে রেখে পড়লে সা'দীর বাক্যে পুরো শিকলটা দেখা যায়। মাপকাঠি একবার উল্টে গেলে সেই মাপে নেওয়া প্রতিটি পদক্ষেপ মানুষকে গন্তব্য থেকে আরও দূরে নিয়ে যায়। তাঁর অন্য কথাটা, আল্লাহর সন্তুষ্টির চেয়ে অসন্তুষ্টিকে বেছে নেওয়া, এই ঘোরাঘুরির নৈতিক দিকটা দেখায়। একে নিরীহ বিভ্রান্তি হিসেবে আঁকা হয়নি। এটা একটা পছন্দ, আর দিশাহারা অবস্থা চলে তার সঙ্গে সঙ্গে। তাঁর ব্যাখ্যায় আয়াতের লোকেরা কোনটা কী, শুধু তা নিয়েই ভুল করছে না। তাদের পছন্দটাও এই ছবির অংশ।"
+          },
+          {
+            "en": "For a reader the lesson is unsettling and useful. The feeling that a deed is right is not, on its own, evidence that it is right; the people of this verse had that feeling in full. The safeguard the surah sets beside them is a measure that stands outside a person's own taste: the clear Book of 27:1, and the certainty about the Hereafter named in 27:3. When taste and that measure disagree, a reader who meets Allah's word with the thought that it does not feel right to him has a reason to stop and look again.",
+            "bn": "পাঠকের জন্য শিক্ষাটা অস্বস্তিকর, তবে কাজের। কোনো কাজ ঠিক মনে হচ্ছে, শুধু এ অনুভূতিটুকু তা ঠিক হওয়ার প্রমাণ নয়। এ আয়াতের লোকদের মধ্যে সে অনুভূতি পুরোমাত্রায় ছিল। সূরাটি তাদের পাশে যে রক্ষাকবচ রাখে, তা নিজের রুচির বাইরে দাঁড়ানো এক মাপকাঠি: ২৭:১ আয়াতের সুস্পষ্ট কিতাব, আর ২৭:৩ আয়াতে বলা আখিরাতের দৃঢ় বিশ্বাস। রুচি আর সেই মাপকাঠির মধ্যে অমিল দেখা দিলে, যে পাঠক আল্লাহর বাণীর সামনে মনে মনে বলে 'কিন্তু আমার তো ঠিক লাগছে না', তার থেমে আরেকবার দেখার কারণ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pointing the Verse Inward",
+          "bn": "আয়াতকে নিজের দিকে ফেরানো"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those who do not believe in the Hereafter, as the text describes them, and it licenses nothing against any living person or community. No reader may point at a neighbour, a rival or a group and declare whose deeds have been made fair-seeming to them; that knowledge is Allah's, and the verse does not hand it to anyone. The commentaries fetched for this verse attach no hadith to it, so none is brought in here.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদের বর্ণনা দেয়, যারা আখিরাতে বিশ্বাস করে না, ঠিক যেভাবে পাঠ তাদের বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো দলের দিকে আঙুল তুলে কেউ ঘোষণা করতে পারে না যে কার আমল তার চোখে সাজিয়ে দেওয়া হয়েছে। সে জ্ঞান আল্লাহর, আর আয়াতটি তা কারও হাতে তুলে দেয় না। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলো এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এখানেও কোনো হাদীস আনা হয়নি।"
+          },
+          {
+            "en": "The right use of 27:4 runs inward. A reader can ask, honestly, where in his own life something wrong has become comfortable and easy, where he keeps going without stopping to look, and where a reminder from the Book has felt mistaken only because it disturbed something he liked. The verse begins with what lies underneath all of this: not believing in the Hereafter. Keeping the Hereafter in view, as the believers of 27:3 do, is the plainest way to keep the measure the right way up.",
+            "bn": "২৭:৪ আয়াতের সঠিক ব্যবহার নিজের দিকে ফেরে। পাঠক সৎভাবে নিজেকে জিজ্ঞেস করতে পারেন: আমার জীবনে কোন ভুলটা আরামদায়ক আর সহজ হয়ে গেছে? কোথায় আমি থেমে না দেখে চলতেই থাকি? আর কিতাবের কোন উপদেশ আমার কাছে ভুল মনে হয়েছে শুধু এ জন্য যে, তা আমার পছন্দের কিছুতে টান দিয়েছে? এ সবের নিচে যা আছে, আয়াতটি তা দিয়েই শুরু হয়: আখিরাতে বিশ্বাস না করা। ২৭:৩ আয়াতের মু'মিনদের মতো আখিরাতকে চোখের সামনে রাখাই মাপকাঠিকে সোজা রাখার সবচেয়ে সরল উপায়।"
+          }
+        ]
+      }
+    ]
+  },
   "27:6": {
     "sections": [
       {
