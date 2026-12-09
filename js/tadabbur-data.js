@@ -47793,6 +47793,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tenderness and purity are gifts from Allah before they are achievements. Ask Him for a soft heart, and let your fear of Him show in how gently you treat people.",
     "lessonBn": "কোমলতা আর পবিত্রতা আগে আল্লাহর দান, তারপর মানুষের অর্জন। তাঁর কাছে নরম একটা মন চান, আর মানুষের সঙ্গে কোমল আচরণেই আপনার আল্লাহভীতি ফুটে উঠুক।"
+  },
+  "19:17": {
+    "reflectionEn": "She drew a screen between herself and her own family, the people dearest to her, and stayed alone with her Lord. Into that hidden place came the one Allah sent, and he did not come in a shape that would overwhelm her. He came as a man, whole and well formed, a sight a human being can bear. Even so, a man standing where no man should be was enough to frighten her, and the next verse shows where her fear sent her: straight to her Lord. The verse sets no rule over anyone; it honours a woman who guarded her time with Allah. Do I have a place like that? And when something unexpected breaks into it, where do I run first?",
+    "reflectionBn": "নিজের পরিবার, সবচেয়ে আপন মানুষগুলো, তাদের আর নিজের মাঝখানে তিনি একটা পর্দা টেনে দিলেন। তারপর একা রইলেন রবের সঙ্গে। সেই আড়ালেই এলেন আল্লাহর পাঠানো দূত। এমন রূপে আসেননি যা দেখে মন ভেঙে পড়ে। এলেন মানুষের রূপে, পূর্ণাঙ্গ, সুগঠিত, যে দৃশ্য মানুষ সইতে পারে। তবু যেখানে কোনো পুরুষের থাকার কথা নয়, সেখানে এক পুরুষকে দেখে তিনি ভয় পেলেন। পরের আয়াত দেখায়, সেই ভয় তাঁকে কোথায় নিয়ে গেল: সোজা তাঁর রবের কাছে। আয়াতটি কারও উপর কোনো বিধান চাপায় না। আল্লাহর সঙ্গে নিজের সময়টুকু যিনি আগলে রেখেছিলেন, এ আয়াত তাঁর সম্মান তুলে ধরে। আমার কি এমন কোনো জায়গা আছে? আর অপ্রত্যাশিত কিছু সেখানে ঢুকে পড়লে আমি প্রথমে কার দিকে ছুটি?",
+    "pointsEn": [
+      "Where in my day is there a time or a place that belongs only to my Lord, and what do I let break into it?",
+      "She screened herself even from the people dearest to her. What do I need to step away from, even briefly, so that my worship has my whole attention?",
+      "The one sent to her came in a form she could bear. Where have I seen Allah's care in the way a hard thing reached me, and not only in the fact that it came?",
+      "When something unexpected comes at me, is my first reach toward my Lord, or toward my own panic?",
+      "Do I guard other people's privacy and honour as carefully as I would want mine guarded?"
+    ],
+    "pointsBn": [
+      "আমার দিনের কোন সময় বা কোন জায়গাটা কেবল আমার রবের জন্য রাখা? আর কোন জিনিসকে আমি সেখানে ঢুকে পড়তে দিই?",
+      "সবচেয়ে আপন মানুষদের থেকেও তিনি আড়াল নিয়েছিলেন। ইবাদতে পুরো মন দিতে অল্প সময়ের জন্য হলেও আমাকে কী থেকে সরে আসতে হবে?",
+      "যিনি তাঁর কাছে এসেছিলেন, এসেছিলেন এমন রূপে যা তিনি সইতে পারেন। কোনো কঠিন বিষয় শুধু এসেছে তা-ই নয়, যেভাবে এসেছে তাতেও আল্লাহর যত্ন আমি কোথায় দেখেছি?",
+      "অপ্রত্যাশিত কিছু সামনে এলে আমি প্রথমে হাত বাড়াই রবের দিকে, নাকি নিজের আতঙ্কের দিকে?",
+      "নিজের আড়াল আর সম্মান যেভাবে আগলে রাখতে চাই, অন্যের আড়াল আর সম্মানও কি সেভাবে আগলে রাখি?"
+    ],
+    "lessonEn": "Keep a time and place set apart for your Lord alone. What He sends comes with His care, and when fear strikes, let it drive you to Him.",
+    "lessonBn": "কেবল রবের জন্য একটা সময় আর একটা জায়গা আলাদা করে রাখুন। তিনি যা পাঠান, যত্নের সঙ্গেই পাঠান। আর ভয় যখন আসে, সেই ভয় যেন আপনাকে তাঁরই দিকে ঠেলে দেয়।"
   }
 };
 

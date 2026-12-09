@@ -1231,6 +1231,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Clauses, One Particle",
+          "bn": "তিন বাক্যাংশ, এক অব্যয়"
+        },
+        "p": [
+          {
+            "en": "Fa-ttakhadhat min dunihim hijaban, fa-arsalna ilayha ruhana, fa-tamaththala laha basharan sawiyya: then she took, apart from them, a screen; then We sent to her Our spirit; then he took for her the likeness of a man, well formed. The verse is eleven Arabic words, and each of its three clauses opens with the same particle, fa, so that one movement follows straight on from the last. She withdraws behind the screen, the sending comes, and the one sent appears to her in a shape she can look upon.",
+            "bn": "ফাত্তাখাযাত মিন দূনিহিম হিজাবা, ফাআরসালনা ইলাইহা রূহানা, ফাতামাসসালা লাহা বাশারান সাওইয়্যা: তারপর সে তাদের থেকে আড়াল করে একটা পর্দা নিল; তারপর আমি তার কাছে পাঠালাম আমার রূহকে; তারপর সে তার সামনে এক সুগঠিত মানুষের রূপ ধরল। আরবিতে আয়াতটি ১১ শব্দের। তিনটি বাক্যাংশের প্রতিটি শুরু হয়েছে একই অব্যয় 'ফা' দিয়ে, তাই একটার পরপরই আসে আরেকটা। তিনি পর্দার আড়ালে সরে যান, প্রেরণ আসে, আর প্রেরিত জন তাঁর সামনে দেখা দেন এমন রূপে, যার দিকে চোখ তুলে তাকানো যায়।"
+          },
+          {
+            "en": "The verse picks up where 19:16 left her, gone from her family to a place toward the east. The reasons given for that withdrawal, and the reports about the east, are set out there and are not repeated here. What this verse adds is the screen, the angel sent, and the form he took. The next verse, 19:18, gives her words of refuge, and 19:19 gives his answer. This article stays with the eleven words in between, and with what the commentators read for this verse say about each of its clauses.",
+            "bn": "১৯:১৬ আয়াত তাঁকে যেখানে রেখে গেছে, এ আয়াত সেখান থেকেই শুরু: পরিবার ছেড়ে তিনি পূর্ব দিকের এক জায়গায় চলে গেছেন। কেন সরে গেলেন আর পূর্ব দিক নিয়ে কী কী বর্ণনা আছে, সে আলোচনা ওই আয়াতেই হয়েছে, এখানে আর ফিরিয়ে আনা হচ্ছে না। এ আয়াতে নতুন যা আসে তা হলো পর্দা, প্রেরিত জন, আর তাঁর ধারণ করা রূপ। পরের আয়াত ১৯:১৮-এ আছে তাঁর আশ্রয় চাওয়ার কথা, আর ১৯:১৯-এ ফেরেশতার জবাব। এ লেখা থাকবে মাঝখানের এই ১১টি শব্দে, আর এ আয়াতের জন্য পড়া তাফসীরগুলো প্রতিটি বাক্যাংশ নিয়ে কী বলে, তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Screened Even From Her Family",
+          "bn": "আপনজনদের থেকেও আড়াল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the first clause plainly: apart from her family she took a covering that screened her from them and from people. The Muyassar repeats that wording almost exactly, and Ibn Kathir puts it as two verbs: she hid herself from them and concealed herself. As-Sa'di calls the hijab a covering and a barrier. Al-Baghawi glosses the verb itself as fa-darabat, she set it up, and gives Ibn 'Abbas's reading that the hijab was a curtain, a sitr.",
+            "bn": "প্রথম বাক্যাংশের ব্যাখ্যা তাবারী দেন সোজা কথায়: পরিবারের লোকদের থেকে আলাদা হয়ে তিনি একটা আবরণ নিলেন, যা তাঁকে তাদের থেকে আর অন্য মানুষের থেকে ঢেকে রাখে। মুয়াসসার প্রায় হুবহু একই কথা বলে। ইবন কাসীর বলেন দুই ক্রিয়ায়: তিনি তাদের থেকে নিজেকে লুকালেন, আড়াল করলেন। সা'দীর ভাষায় হিজাব মানে আবরণ ও প্রতিবন্ধক। বাগাভী খোদ ক্রিয়াটির অর্থ করেন 'ফাদারাবাত' দিয়ে, অর্থাৎ তিনি তা খাটিয়ে নিলেন। সঙ্গে আনেন ইবন আব্বাস (রাঃ)-এর মত: হিজাব ছিল একটা পর্দা, একটা 'সিতর'।"
+          },
+          {
+            "en": "What the screen actually was, the verse does not say, and the reports differ. As-Suddi, in at-Tabari, says it was made of walls; al-Baghawi notes a view, introduced with it is said, that she sat behind a wall, and Muqatil's view that it was behind a mountain. At-Tabari also relays from Ibn 'Abbas that she came to a place lying toward the east, and that Allah shaded her with the sun and made it a screen for her. He gives a chained report of this under the words of 19:16: a place where the sun screened her so that none of them could see her.",
+            "bn": "পর্দাটা আসলে কী ছিল, আয়াত তা বলে না, আর বর্ণনাগুলোও এক নয়। তাবারীতে সুদ্দী বলেন, তা ছিল দেয়াল। বাগাভী 'বলা হয়' দিয়ে একটি মত আনেন যে তিনি একটা দেয়ালের পেছনে বসেছিলেন, আর মুকাতিলের মত আনেন যে তা ছিল এক পাহাড়ের আড়ালে। তাবারী ইবন আব্বাস (রাঃ) থেকেও বর্ণনা করেন: তিনি পূর্বমুখী এক জায়গায় পৌঁছান, আর আল্লাহ সূর্য দিয়ে তাঁকে ছায়া দেন, সূর্যকেই তাঁর জন্য পর্দা বানিয়ে দেন। এ কথার একটি সনদসহ বর্ণনা তিনি দেন ১৯:১৬ আয়াতের শব্দের অধীনে: এমন জায়গা, যেখানে সূর্য তাঁকে এমনভাবে আড়াল করে রেখেছিল যে তাদের কেউ তাঁকে দেখতে পায়নি।"
+          },
+          {
+            "en": "The commentators read here do not rank these accounts against one another; they set them side by side under the one general sense, a covering that hid her. The pronoun in min dunihim, from them, reaches back to her family in the verse before, and at-Tabari and the Muyassar both spell it out as her family. As-Sa'di draws the weight of it out in his next lines: she had screened herself from the people dearest to her. The verse, then, is not about hiding from strangers alone.",
+            "bn": "এখানে পড়া তাফসীরকারেরা এসব বর্ণনার কোনোটাকে অন্যটার উপরে রাখেন না। একটাই সাধারণ অর্থের নিচে সবগুলো পাশাপাশি রাখেন: এমন এক আবরণ, যা তাঁকে ঢেকে রেখেছিল। 'মিন দূনিহিম', তাদের থেকে, এই সর্বনাম ফিরে যায় আগের আয়াতের পরিবারের দিকে। তাবারী আর মুয়াসসার দুজনেই খুলে বলেন যে এরা তাঁর পরিবারের লোক। কথাটার ভার সা'দী তুলে ধরেন তাঁর পরের বাক্যে: যারা তাঁর সবচেয়ে আপন, তাদের থেকেই তিনি নিজেকে আড়াল করেছিলেন। তাই আয়াতটা শুধু অচেনা মানুষ থেকে লুকানোর কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Set Apart for Devotion",
+          "bn": "ইবাদতের জন্য আলাদা হওয়া"
+        },
+        "p": [
+          {
+            "en": "Why take a screen at all? As-Sa'di answers from the purpose of the whole withdrawal. The distance she put between herself and them, and the screen she took, were so that she might keep apart and be alone in the worship of her Lord, standing devoutly before Him in sincerity, humility and lowliness. He calls this her obedience to what the angels told her in 3:42 and 3:43, where she is told that Allah has chosen and purified her, and is bidden to be devout to her Lord.",
+            "bn": "পর্দা নেওয়ারই বা কী দরকার ছিল? সা'দী জবাব দেন পুরো সরে যাওয়ার উদ্দেশ্য থেকে। পরিবারের সঙ্গে যে দূরত্ব তিনি তৈরি করলেন আর যে পর্দা টানলেন, তা এ জন্য যে তিনি আলাদা থাকবেন, একান্তে রবের ইবাদত করবেন। ইখলাস, বিনয় আর আল্লাহর সামনে নিজেকে ছোট করে রাখার অবস্থায় তাঁর সামনে একাগ্র হয়ে দাঁড়াবেন। সা'দী বলেন, এ ছিল ৩:৪২ ও ৩:৪৩ আয়াতে ফেরেশতাদের কথার আনুগত্য। সেখানে তাঁকে জানানো হয় যে আল্লাহ তাঁকে বেছে নিয়েছেন, পবিত্র করেছেন, আর আদেশ দেওয়া হয় রবের প্রতি একাগ্র থাকতে।"
+          },
+          {
+            "en": "Other early reports tie the screen to her purification. As-Suddi, in at-Tabari, says that when she had become pure after her menses, there was suddenly a man with her; 'Ikrima, in al-Baghawi, says she would leave the place of worship during her menses and return once pure, and that the angel came to her as she was bathing. These are early reports, set out more fully at 19:16, and they are left here as reports. On either account the screen guards her privacy, and her honour stands untouched.",
+            "bn": "আরও কিছু প্রাচীন বর্ণনা পর্দাকে তাঁর পবিত্রতা অর্জনের সঙ্গে যুক্ত করে। তাবারীতে সুদ্দী বলেন, হায়েয থেকে পবিত্র হওয়ার পর হঠাৎ দেখা গেল তাঁর সঙ্গে একজন পুরুষ। বাগাভীতে ইকরিমা বলেন, হায়েযের সময় তিনি ইবাদতের জায়গা ছেড়ে যেতেন, পবিত্র হয়ে ফিরে আসতেন, আর তিনি যখন গোসল করছিলেন তখন ফেরেশতা এলেন। এগুলো প্রথম যুগের বর্ণনা। ১৯:১৬ আয়াতে এগুলো আরও বিস্তারিত আছে, এখানে বর্ণনা হিসেবেই রেখে দেওয়া হলো। যে বর্ণনাই ধরা হোক, পর্দা তাঁর আড়াল রক্ষা করে, আর তাঁর সম্মান থাকে পুরোপুরি অক্ষুণ্ণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Spirit Who Was Sent",
+          "bn": "যে রূহকে পাঠানো হলো"
+        },
+        "p": [
+          {
+            "en": "Fa-arsalna ilayha ruhana: then We sent to her Our spirit. Ibn Kathir names those who said the spirit here is Jibril (AS): Mujahid, ad-Dahhak, Qatada, Ibn Jurayj, Wahb ibn Munabbih and as-Suddi. He adds that this is the apparent sense of the Qur'an, and cites 26:193 and 26:194, where the trustworthy spirit brings the revelation down upon the Prophet's heart. At-Tabari gives the same identification, We sent Jibril to her once she had withdrawn and taken her screen, and says the people of interpretation said likewise.",
+            "bn": "ফাআরসালনা ইলাইহা রূহানা: তারপর আমি তার কাছে পাঠালাম আমার রূহকে। কারা বলেছেন যে এখানে রূহ মানে জিবরীল (আঃ), ইবন কাসীর তাঁদের নাম দেন: মুজাহিদ, দাহহাক, কাতাদা, ইবন জুরাইজ, ওয়াহব ইবন মুনাব্বিহ আর সুদ্দী। তিনি যোগ করেন, কুরআনের বাহ্যিক অর্থও এটাই। প্রমাণ হিসেবে আনেন ২৬:১৯৩ ও ২৬:১৯৪ আয়াত, যেখানে বিশ্বস্ত রূহ ওহী নিয়ে নামেন নবীর হৃদয়ে। তাবারীও একই কথা বলেন: তিনি যখন সরে গেলেন আর পর্দা নিলেন, তখন আমি তাঁর কাছে জিবরীলকে পাঠালাম। তাঁর ভাষায়, তাফসীরের লোকেরাও এমনই বলেছেন।"
+          },
+          {
+            "en": "At-Tabari then lets the early authorities speak. Qatada says: He sent Jibril to her, as has been mentioned to us. Wahb ibn Munabbih, by a chain, says she found Jibril with her, whom Allah had made to resemble a well-formed man; in another, that Allah sent Jibril to Maryam and he took for her the likeness of a well-formed man. The Muyassar names him the angel Jibril, and as-Sa'di says simply that he is Jibril. Al-Qurtubi notes that the spirit is joined to Allah as a mark of distinction and honour.",
+            "bn": "এরপর তাবারী প্রাচীন আলেমদের কথা তুলে আনেন। কাতাদা বলেন: আমাদের কাছে যেমন বলা হয়েছে, তিনি তাঁর কাছে জিবরীলকে পাঠালেন। এক সনদে ওয়াহব ইবন মুনাব্বিহ বলেন, তিনি দেখলেন জিবরীল তাঁর কাছে, আল্লাহ যাঁকে এক সুগঠিত মানুষের মতো করে দিয়েছিলেন। আরেক সনদে তাঁর কথা: আল্লাহ জিবরীলকে মারইয়ামের কাছে পাঠালেন, আর তিনি তাঁর সামনে এক সুগঠিত মানুষের রূপ ধরলেন। মুয়াসসার তাঁকে বলে ফেরেশতা জিবরীল, আর সা'দী সরাসরি বলেন, তিনি জিবরীল। কুরতুবী উল্লেখ করেন, রূহকে আল্লাহর সঙ্গে যুক্ত করা হয়েছে বিশেষত্ব আর সম্মান বোঝাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Reading, Ranked Lower",
+          "bn": "আরেক মত, নিচের স্তরে"
+        },
+        "p": [
+          {
+            "en": "A second reading takes ruhana to mean the spirit of 'Isa (AS) himself. Al-Qurtubi reports it, introduced with it is said: Allah created spirits before bodies, and set this spirit in the body of 'Isa that He created in her womb. Al-Baghawi reports it in the same way, that it was 'Isa who came in the form of a man, and she conceived him. Ma'arif al-Qur'an says some hold this view, and puts it as Allah placing before Maryam the likeness of the son who was to be born to her.",
+            "bn": "দ্বিতীয় একটি মত অনুযায়ী 'রূহানা' মানে স্বয়ং ঈসা (আঃ)-এর রূহ। কুরতুবী 'বলা হয়' দিয়ে মতটি আনেন: আল্লাহ দেহের আগে রূহ সৃষ্টি করেছেন, আর এ রূহকে বসিয়ে দিয়েছেন ঈসার সেই দেহে, যা তিনি তাঁর গর্ভে সৃষ্টি করেন। বাগাভীও একইভাবে আনেন: ঈসাই এসেছিলেন মানুষের রূপে, আর তিনি তাঁকেই গর্ভে ধারণ করেন। মাআরিফুল কুরআন বলে, কেউ কেউ এ মত রাখেন। সেখানে এর ব্যাখ্যা: যে পুত্র জন্ম নেবেন, আল্লাহ মারইয়ামের সামনে তাঁরই প্রতিরূপ উপস্থিত করেছিলেন।"
+          },
+          {
+            "en": "Each of the three who report it ranks it below the first. Al-Qurtubi says the apparent meaning is that the spirit is Jibril, and gives his reason from the verse itself: fa-tamaththala, he took a form, which is said of the angel. Al-Baghawi says plainly that the first view is sounder. Ma'arif al-Qur'an says the majority of scholars hold it to be Jibril, and that this is the more fitting view, confirmed by the statement that follows. Two of them, then, settle the question from the very next clause of the same verse.",
+            "bn": "যে তিনজন এ মত উল্লেখ করেন, তিনজনই একে প্রথম মতের নিচে রাখেন। কুরতুবী বলেন, বাহ্যিক অর্থ হলো রূহ মানে জিবরীল। কারণটা তিনি দেখান আয়াত থেকেই: 'ফাতামাসসালা', সে রূপ ধরল, আর এ কথা ফেরেশতার বেলায় বলা। বাগাভী সোজাসুজি বলেন, প্রথম মতটিই অধিক সঠিক। মাআরিফুল কুরআন বলে, অধিকাংশ আলেমের মতে এ হলো জিবরীল, আর এ মতটিই বেশি যুক্তিযুক্ত। পরের কথাটাই একে সমর্থন করে। অর্থাৎ তাঁদের দুজন প্রশ্নটার মীমাংসা করেন একই আয়াতের ঠিক পরের বাক্যাংশ দিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir records a report from Ubayy ibn Ka'b, through Abu Ja'far ar-Razi from ar-Rabi' ibn Anas from Abu l-'Aliya, that makes the figure who appeared to her the spirit of 'Isa. He judges it utterly strange and objectionable, as though it came from the Israelite reports, so it is mentioned here only with his verdict and nothing is built on it. None of the commentaries read for this verse attaches a hadith of the Prophet ﷺ to it; what they carry are the words of early authorities and their own reasoning.",
+            "bn": "ইবন কাসীর উবাই ইবন কা'ব (রাঃ) থেকে একটি বর্ণনা উল্লেখ করেন, যা এসেছে আবু জা'ফর রাযী থেকে, তিনি রাবী' ইবন আনাস থেকে, তিনি আবুল আলিয়া থেকে। এতে যিনি তাঁর সামনে দেখা দিয়েছিলেন, তাঁকে ঈসার রূহ বলা হয়েছে। ইবন কাসীর একে চরম অদ্ভুত ও আপত্তিকর বলেন, যেন তা ইসরাঈলী বর্ণনা থেকে এসেছে। তাই এখানে কেবল তাঁর রায়সহ এর উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হচ্ছে না। এ আয়াতের জন্য পড়া কোনো তাফসীর নবী ﷺ-এর কোনো হাদীস এ আয়াতের সঙ্গে যুক্ত করে না। সেখানে যা আছে তা প্রথম যুগের আলেমদের কথা আর তাফসীরকারদের নিজস্ব যুক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Man Balanced in Build",
+          "bn": "সুষম গড়নের এক মানুষ"
+        },
+        "p": [
+          {
+            "en": "Fa-tamaththala laha basharan sawiyya. At-Tabari glosses the verb as tashabbaha: he took on a resemblance for her, in the form of a human being of even build, that is, a man of the sons of Adam, balanced in his make. Ibn Kathir says he came in the form of a complete and perfect human being; the Muyassar, a human of complete build. As-Sa'di fills it out most: complete among men, in a beautiful form and a fair appearance, with no flaw in him and nothing lacking.",
+            "bn": "ফাতামাসসালা লাহা বাশারান সাওইয়্যা। তাবারী ক্রিয়াটির অর্থ করেন 'তাশাব্বাহা' দিয়ে: তিনি তাঁর সামনে সাদৃশ্য ধারণ করলেন, সুষম গড়নের এক মানুষের রূপে, অর্থাৎ আদমসন্তানদের মধ্যে এমন এক পুরুষ, যাঁর গঠন ভারসাম্যপূর্ণ। ইবন কাসীর বলেন, তিনি এলেন পূর্ণাঙ্গ ও নিখুঁত এক মানুষের আকৃতিতে। মুয়াসসারের ভাষায়, পূর্ণ গঠনের এক মানুষ। সবচেয়ে বিস্তারিত বলেন সা'দী: পুরুষদের মধ্যে পূর্ণাঙ্গ, সুন্দর অবয়ব আর সুন্দর চেহারার, যাঁর মধ্যে কোনো খুঁত নেই, কোনো ঘাটতি নেই।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note of grammar. Basharan, a man, stands either as a specification of the form taken or as a circumstantial accusative, and sawiyy means even in his make. The wording keeps the angel's nature and the form apart: he took a likeness, as at-Tabari puts it, and al-Qurtubi speaks of the angel taking a form. Al-Baghawi relays from 'Ikrima a description of the young man's looks; it is 'Ikrima's own report, and the other commentators read here go no further than the Qur'an's own word, well formed.",
+            "bn": "কুরতুবী ব্যাকরণের একটি কথা যোগ করেন। 'বাশারান', মানুষ, শব্দটি হয় ধারণ করা রূপের ব্যাখ্যা, নয়তো অবস্থাবাচক পদ। আর 'সাওইয়্যুন' মানে গঠনে সুষম। শব্দচয়নে ফেরেশতার আসল সত্তা আর তাঁর ধারণ করা রূপ আলাদা থাকে। তাবারীর ভাষায় তিনি সাদৃশ্য ধারণ করেছিলেন, আর কুরতুবী বলেন ফেরেশতার রূপ ধরার কথা। বাগাভী ইকরিমা থেকে সেই যুবকের চেহারার একটি বিবরণ আনেন। তা কেবল ইকরিমার নিজের বর্ণনা। এখানে পড়া অন্য তাফসীরকারেরা কুরআনের নিজের শব্দ 'সুগঠিত'-এর বাইরে যান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Form She Could Bear",
+          "bn": "যে রূপ তিনি সইতে পারতেন"
+        },
+        "p": [
+          {
+            "en": "Why a human form at all? Al-Qurtubi answers in one clause: because she could not have borne Jibril, or looked at him, in his own form. As-Sa'di gives the same reason, that she could not bear to see him as he truly is. Ma'arif al-Qur'an widens it into a general statement: it is not given to a human being to see an angel in its real form without being overwhelmed by fright. Jibril came to Maryam as a man, it says, so as not to frighten her.",
+            "bn": "মানুষের রূপই বা কেন? কুরতুবী এক বাক্যে জবাব দেন: কারণ জিবরীলকে তাঁর নিজের রূপে সহ্য করা, বা তাঁর দিকে তাকানো, তাঁর পক্ষে সম্ভব ছিল না। সা'দীও একই কারণ বলেন: জিবরীল আসলে যেমন, সেভাবে তাঁকে দেখা তিনি সইতে পারতেন না। মাআরিফুল কুরআন কথাটাকে আরও সাধারণ করে বলে, ফেরেশতাকে তার আসল রূপে দেখার সাধ্য মানুষের নেই। দেখলে ভয়ে সে অভিভূত হয়ে পড়বে। তাই জিবরীল মারইয়ামের কাছে এসেছিলেন মানুষের রূপে, যাতে তিনি ভয় না পান।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an points, for that general statement, to what happened to the Prophet ﷺ in the cave of Hira' at his first meeting with Jibril, and again later on. It names no collection or number there, and none is added here. The commentators' point stands on its own: the shape in which the angel came was chosen with her in view. The verse's own word for it, laha, to her, keeps her at the centre of the scene even as the angel arrives.",
+            "bn": "এ সাধারণ কথার পক্ষে মাআরিফুল কুরআন ইঙ্গিত করে হেরা গুহায় জিবরীলের সঙ্গে প্রথম সাক্ষাতে, এবং পরেও, নবী ﷺ-এর যে অবস্থা হয়েছিল তার দিকে। সেখানে কোনো হাদীসগ্রন্থের নাম বা নম্বর দেওয়া নেই, এখানেও যোগ করা হচ্ছে না। তাফসীরকারদের মূল কথাটা নিজেই দাঁড়িয়ে থাকে: ফেরেশতা যে রূপে এলেন, তা বেছে নেওয়া হয়েছিল তাঁর কথা মাথায় রেখে। আয়াতের নিজের শব্দ 'লাহা', তার সামনে, ফেরেশতার আগমনের মুহূর্তেও দৃশ্যের কেন্দ্রে রাখে তাঁকেই।"
+          },
+          {
+            "en": "Yet the form that spared her a fear brought another. Al-Qurtubi says that when she saw a man of handsome form who had broken through the screen to reach her, she thought he meant her harm. As-Sa'di draws the scene out: she was apart from her family, alone, away from people, screened even from those dearest to her, and seeing him so, she feared a man had come at her with ill intent. So she held fast to her Lord and sought refuge, which is where 19:18 takes up her words.",
+            "bn": "তবু যে রূপ তাঁকে এক ভয় থেকে বাঁচাল, সেটাই আনল আরেক ভয়। কুরতুবী বলেন, সুদর্শন এক পুরুষকে যখন তিনি দেখলেন, যে পর্দা ভেদ করে তাঁর কাছে পৌঁছে গেছে, তখন ভাবলেন লোকটা তাঁর ক্ষতি করতে চায়। সা'দী দৃশ্যটা আরও খুলে বলেন। তিনি পরিবার থেকে আলাদা, একা, মানুষ থেকে দূরে, এমনকি সবচেয়ে আপনজনদের থেকেও আড়ালে। এ অবস্থায় তাঁকে দেখে তিনি ভয় পেলেন যে কোনো পুরুষ খারাপ মতলবে তাঁর দিকে এগিয়ে এসেছে। তাই তিনি রবকে আঁকড়ে ধরলেন, আশ্রয় চাইলেন। তাঁর সেই কথাই শুরু হয় ১৯:১৮ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise, Not a Ruling",
+          "bn": "প্রশংসা, বিধান নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Maryam is a woman of the highest honour in the Qur'an, praised again in 66:12 and given the good news in 3:45. The verse describes what she did: she drew apart to be alone with her Lord, and it praises that. It narrates; it sets no rule for women, gives no one licence to confine a woman or to judge a woman who lives otherwise, and invites no guessing about the angel's appearance beyond what the commentators relay. Nor is it a ground for quarrelling with anyone over her son.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কুরআনে মারইয়াম সর্বোচ্চ সম্মানের এক নারী। ৬৬:১২ আয়াতে আবারও তাঁর প্রশংসা আছে, আর ৩:৪৫ আয়াতে তাঁকে সুসংবাদ দেওয়া হয়েছে। এ আয়াত বলে তিনি কী করেছিলেন: রবের সঙ্গে একান্তে থাকতে তিনি সরে গিয়েছিলেন, আর আয়াত সে কাজের প্রশংসা করে। এটা ঘটনার বর্ণনা, নারীদের জন্য কোনো বিধান নয়। কোনো নারীকে আটকে রাখার, বা যে অন্যভাবে জীবন কাটায় তাকে বিচার করার অনুমতি এখানে কারও নেই। তাফসীরকারেরা যা বর্ণনা করেছেন, তার বাইরে ফেরেশতার চেহারা নিয়ে অনুমানেরও জায়গা নেই। তাঁর পুত্রকে নিয়ে কারও সঙ্গে ঝগড়ারও ভিত্তি এ আয়াত নয়।"
+          },
+          {
+            "en": "What a reader can carry away is simpler. She set a screen between herself and even the people she loved most, for the sake of her worship. The verse places the sending straight after the screen with a single fa; the commentators read here do not say that one caused the other, and neither does this article. They do say the form was chosen so that she could bear it, and that her fear, when it came, sent her to her Lord. A believer may keep a hidden hour for Allah, and run to Him when it is broken.",
+            "bn": "পাঠকের জন্য শিক্ষাটা আরও সহজ। ইবাদতের জন্য তিনি নিজের আর সবচেয়ে প্রিয় মানুষগুলোর মাঝেও পর্দা টেনে দিয়েছিলেন। আয়াত একটিমাত্র 'ফা' দিয়ে পর্দার ঠিক পরেই প্রেরণের কথা আনে। তবে এখানে পড়া তাফসীরকারেরা বলেন না যে একটা অন্যটার কারণ, এ লেখাও তা বলছে না। তাঁরা এটুকু বলেন যে রূপটা বেছে নেওয়া হয়েছিল যাতে তিনি সইতে পারেন, আর ভয় যখন এল, সেই ভয় তাঁকে নিয়ে গেল রবের কাছে। একজন মুমিনও আল্লাহর জন্য একটা গোপন সময় রাখতে পারেন, আর সে সময় ভেঙে গেলে ছুটে যেতে পারেন তাঁরই কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:19": {
     "sections": [
       {
