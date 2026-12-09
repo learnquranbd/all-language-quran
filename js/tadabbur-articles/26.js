@@ -883,6 +883,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Plea's Final Item",
+          "bn": "আবেদনের শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Wa lahum 'alayya dhanbun fa-akhafu an yaqtuluni: and they hold against me a dhanb, so I fear that they will kill me. Six words close the reply Musa (AS) gives when his Lord sends him to the people of Pharaoh (26:10, 26:11). The reply began with the fear of being denied, a tightening chest, a tongue that does not run free, and a request that Harun (AS) be sent for (26:12, 26:13). Those are treated at 26:12. This verse adds the last and heaviest item: a danger to his life.",
+            "bn": "ওয়া লাহুম আলাইয়্যা যানবুন, ফা আখাফু আন ইয়াকতুলূন: আর আমার বিরুদ্ধে তাদের একটা যানব আছে, তাই আমার ভয় হয় তারা আমাকে মেরে ফেলবে। মাত্র ছয়টি শব্দ। আল্লাহ যখন মূসা (আঃ)-কে ফেরাউনের সম্প্রদায়ের কাছে পাঠাচ্ছেন (২৬:১০ ও ২৬:১১), তখন তিনি যে জবাব দেন, এ আয়াতে তা শেষ হয়। জবাবের শুরু ছিল প্রত্যাখ্যাত হওয়ার ভয় দিয়ে। তারপর সংকুচিত বুক, জড়িয়ে যাওয়া জিহ্বা, আর হারূন (আঃ)-কে ডেকে পাঠানোর আবেদন (২৬:১২ ও ২৬:১৩)। সেসব কথা ২৬:১২-এর আলোচনায় এসেছে। এ আয়াত যোগ করে শেষ এবং সবচেয়ে ভারী বিষয়টি: নিজের প্রাণের ঝুঁকি।"
+          },
+          {
+            "en": "The verse has two halves, joined by fa, so. The first states a fact as Musa (AS) sees it: there is something they hold against him. The second draws the fear out of that fact. Al-Muyassar glosses 26:13 and 26:14 in one continuous passage, running from the request for Harun straight on to the charge, with no pause between asking for help and naming the danger. The answer follows in 26:15: kalla, no; go, both of you, with Our signs; We are with you, listening.",
+            "bn": "আয়াতের দুটি অংশ, মাঝখানে 'ফা', অর্থাৎ তাই। প্রথম অংশে মূসা (আঃ) নিজের চোখে দেখা একটা বাস্তবতা জানান: তাদের হাতে তাঁর বিরুদ্ধে কিছু একটা আছে। দ্বিতীয় অংশে সেখান থেকেই ভয়টা বেরিয়ে আসে। মুয়াসসার ২৬:১৩ ও ২৬:১৪ এক টানা ব্যাখ্যায় পড়েন। হারূনের জন্য আবেদন থেকে সোজা চলে যান অভিযোগের কথায়। সাহায্য চাওয়া আর বিপদের নাম বলার মাঝে কোনো বিরতি নেই। জবাব আসে ২৬:১৫ আয়াতে: কাল্লা, কক্ষনো না। তোমরা দুজন আমার নিদর্শন নিয়ে যাও, আমি তোমাদের সঙ্গে আছি, সব শুনছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Claim, in His Words",
+          "bn": "দাবি তাদের, ভাষা তাঁর"
+        },
+        "p": [
+          {
+            "en": "Who are they, and what do they hold? At-Tabari answers the first at once: lahum means the people of Pharaoh. His paraphrase of Musa's words runs: the people of Pharaoh have against me da'wa dhanb, a claim of an offence against them. Al-Baghawi says it in two words: ay da'wa dhanb, that is, a claim of a dhanb. Both commentators insert the same word, da'wa, claim. What stands against Musa (AS) here is something asserted by others, a charge they keep open against him.",
+            "bn": "তারা কারা, আর তাদের হাতে কী আছে? প্রথম প্রশ্নের জবাব তাবারী সঙ্গে সঙ্গে দেন: লাহুম মানে ফেরাউনের সম্প্রদায়। মূসা (আঃ)-এর কথাটা তিনি নিজের ভাষায় এভাবে বলেন: ফেরাউনের লোকদের হাতে আমার বিরুদ্ধে দা'ওয়া যানব আছে, তাদের প্রতি এক অপরাধের দাবি। বাগাভী বলেন মাত্র দুই শব্দে: আই দা'ওয়া যানব, অর্থাৎ এক যানবের দাবি। দুজনেই একই শব্দ যোগ করেছেন: দা'ওয়া, দাবি। মূসা (আঃ)-এর বিরুদ্ধে যা দাঁড়িয়ে আছে, তা অন্যদের তোলা এক দাবি। তারা অভিযোগটা খোলা রেখে দিয়েছে।"
+          },
+          {
+            "en": "The two small words at the centre of the verse carry the same picture. Lahum, to them, and 'alayya, against me: the claim belongs to them and lies upon him. Musa (AS) speaks of it in their terms, as what they hold, and he says so to his Lord, not to them. It is his own description of where he stands in their eyes. This article keeps to that frame: it is their claim, voiced by him, and the article passes no verdict of its own on it.",
+            "bn": "আয়াতের মাঝখানের ছোট দুটি শব্দও একই ছবি আঁকে। লাহুম, তাদের জন্য। আলাইয়্যা, আমার বিরুদ্ধে। দাবিটা তাদের, বোঝাটা তাঁর ঘাড়ে। মূসা (আঃ) বিষয়টা বলেন তাদের দিক থেকে, তাদের হাতে যা আছে সেভাবে। আর বলেন রবকে, তাদেরকে নয়। তাদের চোখে তিনি কোথায় দাঁড়িয়ে আছেন, এ তাঁর নিজের মুখের বর্ণনা। এ লেখাও সেই কাঠামোর ভেতরেই থাকছে। দাবিটা তাদের, মুখে এনেছেন তিনি। এ বিষয়ে এ লেখা নিজের কোনো রায় দিচ্ছে না।"
+          },
+          {
+            "en": "Translators reached the same place. The English translation shown under this verse writes a [claim due to] sin, the brackets doing what da'wa does for at-Tabari and al-Baghawi. The English of Ma'arif al-Qur'an has a charge of offence against me, and the abridged English of Ibn Kathir has a charge of crime against me. The Bengali translation shown with the verse speaks of an accusation of an offence. Each of them, in its own language, reaches for the idea of a charge.",
+            "bn": "অনুবাদকেরাও একই জায়গায় পৌঁছেছেন। এ আয়াতের নিচে যে ইংরেজি অনুবাদ দেখানো হয়, তাতে মূল শব্দের আগে বন্ধনীর ভেতরে যোগ করা হয়েছে claim due to, অর্থাৎ দাবির কারণে। তাবারী ও বাগাভীর কাছে দা'ওয়া শব্দটি যে কাজ করে, বন্ধনীটা সেই কাজই করছে। মাআরিফুল কুরআনের ইংরেজিতে আছে দোষের অভিযোগ, আর ইবন কাসীরের সংক্ষিপ্ত ইংরেজিতে আছে অপরাধের অভিযোগ। আয়াতের সঙ্গে দেখানো বাংলা অনুবাদেও আছে: অপরাধের অভিযোগ। যার যার ভাষায় প্রত্যেকেই অভিযোগের ধারণাটাই বেছে নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Charge Concerned",
+          "bn": "অভিযোগটা কী নিয়ে"
+        },
+        "p": [
+          {
+            "en": "On what the charge was about, the commentators speak with one voice. Ibn Kathir: it was on account of the killing of the Copt, which was the reason he left the land of Egypt. Al-Muyassar: the killing of a man from among them, the Copt. As-Sa'di: in the killing of the Copt. Al-Baghawi: his killing of the Copt. Al-Qurtubi: the dhanb here is the killing of the Copt. At-Tabari, after his own paraphrase, adds that the people of interpretation said the same, and brings his reports.",
+            "bn": "অভিযোগটা কী নিয়ে, এ প্রশ্নে তাফসীরকারেরা একই কথা বলেন। ইবন কাসীর: কিবতীকে হত্যার কারণে, আর সেটাই ছিল তাঁর মিসর ছেড়ে চলে যাওয়ার কারণ। মুয়াসসার: তাদেরই একজন লোককে, সেই কিবতীকে হত্যা। সা'দী: কিবতীকে হত্যার ব্যাপারে। বাগাভী: তাঁর হাতে কিবতীর মৃত্যু। কুরতুবী: এখানে যানব মানে কিবতীকে হত্যা। তাবারী নিজের ব্যাখ্যার পর জানান, আহলুত তাবীল, অর্থাৎ ব্যাখ্যাকারেরাও এমনই বলেছেন। তারপর তিনি তাঁদের বর্ণনাগুলো উল্লেখ করেন।"
+          },
+          {
+            "en": "Those reports are short. From Mujahid, by two routes: the killing of the soul he killed from among them, and in the other wording, Musa's killing of the soul. From Qatada: the killing of the soul. None of them adds a detail, a motive or a judgement; they identify the matter and stop. Al-Qurtubi alone gives the man a name, Fathur, and defers the account to his commentary on al-Qasas, adding that it was mentioned before in Ta-Ha. The name is his, and this article goes no further with it.",
+            "bn": "বর্ণনাগুলো খুবই সংক্ষিপ্ত। মুজাহিদ থেকে দুটি সূত্রে: তাদের মধ্য থেকে যে প্রাণটি তিনি হত্যা করেছিলেন, সেই হত্যা। অন্য সূত্রের ভাষায়: মূসার হাতে প্রাণহানি। কাতাদা থেকে: প্রাণহানি। কেউই কোনো খুঁটিনাটি, উদ্দেশ্য বা রায় যোগ করেননি। বিষয়টা চিনিয়ে দিয়েই থেমে গেছেন। শুধু কুরতুবী লোকটির একটা নাম দেন, ফাতূর। বিস্তারিত বিবরণ তিনি তুলে রাখেন সূরা কাসাসের ব্যাখ্যার জন্য, আর বলেন সূরা তাহায় এর উল্লেখ আগেই এসেছে। নামটা তাঁর দেওয়া, এ লেখা এ নিয়ে আর এগোবে না।"
+          },
+          {
+            "en": "What happened that day is told in 28:15, and it is taken up through Pharaoh's own words at 26:19; it is not retold here. In Ta-Ha, to which al-Qurtubi points, God Himself recalls it to Musa (AS), along with the years in Madyan that followed (20:40). This verse is about something else: not the event, but its shadow long afterwards, a matter still standing open between Musa (AS) and a people, which he carries to the threshold of the errand he has just been given.",
+            "bn": "সেদিন কী ঘটেছিল, তা বলা আছে ২৮:১৫ আয়াতে। ফেরাউনের নিজের মুখের কথায় বিষয়টা আবার উঠেছে ২৬:১৯ আয়াতে। এখানে সে কাহিনি আর বলা হচ্ছে না। কুরতুবী যে সূরা তাহার দিকে ইঙ্গিত করেন, সেখানে আল্লাহ নিজেই মূসা (আঃ)-কে ঘটনাটা মনে করিয়ে দেন, সঙ্গে মাদইয়ানে কাটানো পরের বছরগুলোর কথাও (২০:৪০)। এ আয়াতের বিষয় অন্য। ঘটনা নয়, বহুদিন পরেও রয়ে যাওয়া তার ছায়া। মূসা (আঃ) আর একটি জাতির মাঝে বিষয়টা তখনও খোলা পড়ে আছে, আর নতুন পাওয়া দায়িত্বের দোরগোড়ায় দাঁড়িয়ে তিনি সেটা বয়ে আনছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Life Taken for a Life",
+          "bn": "প্রাণের বদলে প্রাণ"
+        },
+        "p": [
+          {
+            "en": "The second half names the fear exactly. At-Tabari: so I fear they will kill me qawadan, in retaliation, for the soul I killed from among them. Al-Baghawi and al-Muyassar say the same with one word, bihi: they will kill me for it. This is not a vague dread of a hostile court. It is the expectation of a specific, recognisable act, a life taken in return for a life, by the people who regard the account between them as still unsettled.",
+            "bn": "দ্বিতীয় অংশে ভয়টার নাম একেবারে নির্দিষ্ট করে বলা হয়েছে। তাবারী: তাই আমার ভয় হয়, তাদের মধ্য থেকে যাকে আমি হত্যা করেছি, তার বদলে কাওয়াদ হিসেবে, অর্থাৎ কিসাসের দাবিতে তারা আমাকে হত্যা করবে। বাগাভী ও মুয়াসসার একই কথা বলেন একটি শব্দে, বিহী: তারা এর বদলে আমাকে মারবে। শত্রুভাবাপন্ন দরবার নিয়ে অস্পষ্ট কোনো আতঙ্ক এটা নয়। এ এক নির্দিষ্ট, চেনা কাজের আশঙ্কা। প্রাণের বদলে প্রাণ নেবে সেই লোকেরা, যাদের হিসাবে বিষয়টা এখনো মেটেনি।"
+          },
+          {
+            "en": "The fear had history behind it. Ibn Kathir notes that this matter was the reason Musa (AS) left Egypt in the first place. Al-Qasas records the warning that sent him out: a man came running from the far end of the city to tell him that the chiefs were conferring over him, to kill him, so he should leave (28:20). He left, fearful and watchful (28:21). Later in this same surah he will say to Pharaoh, I fled from you when I feared you (26:21).",
+            "bn": "এ ভয়ের পেছনে ইতিহাস ছিল। ইবন কাসীর বলেন, এ বিষয়টার কারণেই মূসা (আঃ) প্রথমবার মিসর ছেড়েছিলেন। সূরা কাসাস সেই সতর্কবার্তার কথা বলে, যা তাঁকে শহর থেকে বের করে দিয়েছিল। শহরের দূর প্রান্ত থেকে এক লোক ছুটে এসে জানাল, নেতারা তাঁকে হত্যার পরামর্শ করছে, তিনি যেন চলে যান (২৮:২০)। তিনি ভীত ও সতর্ক অবস্থায় বেরিয়ে পড়েন (২৮:২১)। এই সূরাতেই সামনে তিনি ফেরাউনকে বলবেন, তোমাদের ভয়ে আমি তোমাদের কাছ থেকে পালিয়ে গিয়েছিলাম (২৬:২১)।"
+          },
+          {
+            "en": "So the danger he names is not imagined. A council had once weighed his death, and he had escaped it only by going. Now his Lord is sending him back to the same people and to the head of their power. When he says I fear they will kill me, he is reading his situation accurately. The fear rests on facts, and he lays the facts out plainly, before he takes a single step toward Egypt.",
+            "bn": "তাই যে বিপদের কথা তিনি বলছেন, তা মনগড়া নয়। একবার এক পরিষদ তাঁর মৃত্যু নিয়ে শলাপরামর্শ করেছিল। শুধু চলে গিয়েই তিনি তখন বেঁচেছিলেন। এখন তাঁর রব তাঁকে ফেরত পাঠাচ্ছেন সেই জাতির কাছেই, তাদের ক্ষমতার একেবারে মাথার কাছে। আমার ভয় হয় তারা আমাকে মেরে ফেলবে, এ কথা বলে তিনি নিজের অবস্থা ঠিকঠাকই পড়ছেন। ভয়ের ভিত্তি বাস্তব ঘটনা। আর মিসরের দিকে একটি কদম ফেলার আগেই তিনি সেই ঘটনাগুলো খোলাখুলি সামনে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Again in al-Qasas",
+          "bn": "সূরা কাসাসে আবার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's pointer to al-Qasas leads to a near twin of this verse. There Musa (AS) says: rabbi inni qataltu minhum nafsan fa-akhafu an yaqtuluni, my Lord, I killed one of them, and I fear they will kill me (28:33). The closing four words are identical in the two surahs, letter for letter. What differs is the first half. In al-Qasas he names the act in the first person, qataltu, I killed. Here he names it from their side, lahum 'alayya, they hold against me.",
+            "bn": "কুরতুবী সূরা কাসাসের যে ইঙ্গিত দেন, তা আমাদের নিয়ে যায় এ আয়াতের প্রায় যমজ এক আয়াতে। সেখানে মূসা (আঃ) বলেন: রব্বি ইন্নী কাতালতু মিনহুম নাফসান ফা আখাফু আন ইয়াকতুলূন। হে আমার রব, আমি তাদের একজনকে হত্যা করেছি, তাই ভয় হয় তারা আমাকে মেরে ফেলবে (২৮:৩৩)। শেষের চারটি শব্দ দুই সূরায় হুবহু এক, অক্ষরে অক্ষরে। পার্থক্য শুধু প্রথম অংশে। কাসাসে তিনি কাজটার কথা বলেন নিজেকে কর্তা করে: কাতালতু, আমি হত্যা করেছি। এখানে বলেন তাদের দিক থেকে: লাহুম আলাইয়্যা, আমার বিরুদ্ধে তাদের দাবি আছে।"
+          },
+          {
+            "en": "Both are his own words, addressed to his Lord, and both describe one situation: an act in his past, and a people who count it against him. The word minhum, of them, which al-Qasas uses, returns in Mujahid's report on our verse, the soul he killed minhum. The order changes as well. In al-Qasas the fear for his life comes first and the fear of denial second (28:33, 28:34); here denial comes first (26:12). No fetched commentary explains the change of order, and this article offers no guess.",
+            "bn": "দুটোই তাঁর নিজের কথা, দুটোই রবের কাছে বলা, আর দুটোই একই অবস্থার বর্ণনা: অতীতের একটি কাজ, আর একটি জাতি, যারা সেটা তাঁর বিরুদ্ধে হিসাবে ধরে রেখেছে। কাসাসের মিনহুম শব্দটি, অর্থাৎ তাদের মধ্য থেকে, আমাদের আয়াতে মুজাহিদের বর্ণনাতেও ফিরে আসে: যে প্রাণটি তিনি মিনহুম, তাদের মধ্য থেকে হত্যা করেছিলেন। ক্রমও বদলে যায়। কাসাসে আগে প্রাণের ভয়, পরে প্রত্যাখ্যাত হওয়ার ভয় (২৮:৩৩ ও ২৮:৩৪)। এখানে প্রত্যাখ্যানের ভয় আগে (২৬:১২)। ক্রম কেন বদলাল, পাওয়া কোনো তাফসীর তা ব্যাখ্যা করেনি, এ লেখাও কোনো অনুমান করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing Only He Acts",
+          "bn": "কর্তা তিনিই, তবু ভয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws one lesson from the verse, and it is about fear. Musa (AS) feared they would kill him for it, he says, and this shows that fear may accompany the prophets, the virtuous and the awliya', the friends of God, even with their knowledge of Allah and their knowledge that there is no doer but He. On this reading the fear does not sit beside a weak creed. It sits beside the firmest creed there is, held by a messenger at the moment he is being sent.",
+            "bn": "কুরতুবী এ আয়াত থেকে একটি শিক্ষা বের করেন, আর সেটা ভয় নিয়ে। তিনি বলেন, মূসা (আঃ) ভয় পেয়েছিলেন যে তারা এর বদলে তাঁকে হত্যা করবে। এ থেকে বোঝা যায়, নবী, নেককার মানুষ আর আওলিয়া, অর্থাৎ আল্লাহর বন্ধুদের মনেও ভয় আসতে পারে। আল্লাহকে তাঁরা চেনেন, জানেন যে তিনি ছাড়া আর কোনো কর্তা নেই, তবুও আসতে পারে। এভাবে পড়লে এ ভয় দুর্বল আকীদার পাশে বসে নেই। বসে আছে সবচেয়ে মজবুত আকীদার পাশে, এক রসূলের অন্তরে, ঠিক যখন তাঁকে পাঠানো হচ্ছে।"
+          },
+          {
+            "en": "His reason is the striking part: idh qad yusallitu man sha'a 'ala man sha'a, since He may give whom He wills power over whom He wills. Knowing that only God acts is not the same as knowing what God will do. The Lord who protects may also, in His wisdom, let an enemy reach a servant. Put that way, a believer's fear is not fear of the creature as if it acted alone. It is the awareness that the creature's reach is something God can permit.",
+            "bn": "তাঁর দেওয়া কারণটাই সবচেয়ে ভাবায়: ইয কাদ ইউসাল্লিতু মান শাআ আলা মান শাআ, কারণ তিনি যাকে চান, যার উপর চান ক্ষমতা দিয়ে দেন। একমাত্র আল্লাহই সব করেন, এ জানা আর আল্লাহ কী করবেন তা জানা এক কথা নয়। যে রব রক্ষা করেন, তিনিই নিজের হিকমতে কোনো শত্রুকে বান্দার নাগাল পেতে দিতে পারেন। এভাবে দেখলে মুমিনের ভয় সৃষ্টির ভয় নয়, যেন সৃষ্টি নিজে নিজেই সব করে। এ ভয় আসলে এই সচেতনতা যে, সৃষ্টির হাত কতদূর পৌঁছাবে, সেটাও আল্লাহর অনুমতির বিষয়।"
+          },
+          {
+            "en": "The reply comes at once, kalla, no (26:15), and the article on 26:12 takes up that answer. One parallel Ibn Kathir sets beside it meets this verse's fear directly: We will strengthen your arm through your brother and give you both authority, fa-la yasiluna ilaykuma, so they will not reach you (28:35); for the companionship he cites 20:46. Musa (AS) feared they would kill him; the promise is that they will not reach him at all. None of the commentaries fetched for this verse attaches a hadith to it, and this article cites none.",
+            "bn": "জবাব আসে সঙ্গে সঙ্গে: কাল্লা, কক্ষনো না (২৬:১৫)। সে জবাবের আলোচনা আছে ২৬:১২-এর লেখায়। ইবন কাসীর এর পাশে যে আয়াতগুলো রাখেন, তার একটি সরাসরি এ আয়াতের ভয়ের জবাব: আমি তোমার ভাইকে দিয়ে তোমার বাহু শক্ত করব, তোমাদের দুজনকে ক্ষমতা দেব, ফালা ইয়াসিলূনা ইলাইকুমা, ফলে তারা তোমাদের নাগালই পাবে না (২৮:৩৫)। সঙ্গে থাকার প্রতিশ্রুতির জন্য তিনি উল্লেখ করেন ২০:৪৬। মূসা (আঃ) ভয় পেয়েছিলেন তারা তাঁকে মেরে ফেলবে। প্রতিশ্রুতি হলো, তারা তাঁর নাগালই পাবে না। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এ লেখাও কোনো হাদীস উদ্ধৃত করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Grievance Handed Down",
+          "bn": "এ বিবাদ কারও উত্তরাধিকার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The commentaries call the man who died the Copt, a man of Pharaoh's people, and the verse speaks of what Pharaoh's people held against Musa (AS) and what he feared from them. It describes one people, one court and one danger, in one story. It licenses nothing against any living person or community: not against the Copts of Egypt today, not against Egyptians, and not against any people whose forebears appear on the far side of a prophet's story.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরগুলো নিহত লোকটিকে বলে কিবতী, ফেরাউনের সম্প্রদায়ের একজন। আর আয়াতটি বলে, ফেরাউনের লোকেরা মূসা (আঃ)-এর বিরুদ্ধে কী ধরে রেখেছিল, আর তিনি তাদের কাছ থেকে কী আশঙ্কা করেছিলেন। এ একটিমাত্র কাহিনির ভেতরে একটি জাতি, একটি দরবার আর একটি বিপদের বর্ণনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের মিসরের কিবতীদের বিরুদ্ধে নয়, মিসরীয়দের বিরুদ্ধে নয়। কোনো নবীর কাহিনিতে যাদের পূর্বপুরুষ বিপরীত পক্ষে দাঁড়িয়েছিল, এমন কোনো জাতির বিরুদ্ধেও নয়।"
+          },
+          {
+            "en": "Nor does the verse make the old matter a grievance for anyone to inherit, on either side. Nothing in it turns the claim of Pharaoh's people into a cause for those who came after them, or into a debt others must settle. It records a prophet naming a danger honestly to his Lord. Whatever a reader takes from it should be turned inward, toward his own fears and his own unfinished matters, and never outward, against a people.",
+            "bn": "পুরনো বিষয়টাকেও আয়াতটি এমন কোনো বিবাদ বানায় না, যা কোনো পক্ষের কেউ উত্তরাধিকার হিসেবে পাবে। ফেরাউনের লোকদের দাবিকে পরবর্তী কারও লড়াইয়ের কারণ বানানোর কিছু এতে নেই। এমন কোনো দেনাও নেই, যা অন্য কাউকে শোধ করতে হবে। আয়াতটি শুধু জানায়, একজন নবী নিজের রবের কাছে সততার সঙ্গে একটা বিপদের নাম বলেছিলেন। পাঠক এখান থেকে যা নেবেন, তা নিজের দিকে ফেরাবেন: নিজের ভয়, নিজের অমীমাংসিত বিষয়গুলোর দিকে। কোনো জাতির দিকে কখনো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Back With It Named",
+          "bn": "নাম বলে, তারপর যাত্রা"
+        },
+        "p": [
+          {
+            "en": "Many people carry something like this: an old matter that others still hold against them, still open in someone's eyes however it stands before God. The usual responses are to shrink it, to argue it away, or to let it keep us from the places we ought to go. Musa (AS) did none of these. He described it from their side, said exactly what he feared it would cost him, and said it to the Lord who was sending him, before he set out.",
+            "bn": "অনেকেই এমন কিছু বয়ে বেড়ান। পুরনো কোনো বিষয়, যা অন্যরা এখনো তাদের বিরুদ্ধে ধরে রেখেছে। আল্লাহর কাছে তার অবস্থা যা-ই হোক, কারও চোখে তা এখনো খোলা। সাধারণত আমরা হয় সেটাকে ছোট করে দেখি, নয়তো তর্ক করে উড়িয়ে দিই, নয়তো সেটাই আমাদের আটকে রাখে, যেখানে যাওয়া উচিত সেখানে যেতে দেয় না। মূসা (আঃ) এর কোনোটাই করেননি। বিষয়টা বললেন তাদের দিক থেকে, বললেন এর জন্য ঠিক কী মূল্য দিতে হতে পারে বলে তাঁর ভয়। আর বললেন সেই রবকে, যিনি তাঁকে পাঠাচ্ছেন, রওনা হওয়ার আগেই।"
+          },
+          {
+            "en": "The answer in 26:15 does not end his fear by telling him the claim was empty or the danger unreal. It ends it with a promise and a command: no; go. That is a pattern a believer can borrow. Name the fear precisely, and name it to God. Hold together the knowledge that only He acts and the honest admission that He may let harm come. Then go, with the danger named, toward the duty that was waiting before the fear was ever spoken.",
+            "bn": "২৬:১৫ আয়াতের জবাব তাঁর ভয় দূর করে না এ কথা বলে যে দাবিটা ফাঁকা বা বিপদটা অবাস্তব। ভয় দূর করে একটা প্রতিশ্রুতি আর একটা আদেশ দিয়ে: কক্ষনো না, যাও। মুমিন এ ধারা নিজের জীবনে নিতে পারেন। ভয়টাকে ঠিক ঠিক নাম দিন, আর সে নাম বলুন আল্লাহকে। একসঙ্গে ধরে রাখুন দুটো কথা: সব কিছু একমাত্র তিনিই করেন, আর তিনি চাইলে ক্ষতিও আসতে দিতে পারেন। তারপর বিপদের নাম মুখে নিয়েই এগিয়ে যান সেই দায়িত্বের দিকে, যা ভয়ের কথা বলার আগে থেকেই অপেক্ষা করছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "26:17": {
     "sections": [
       {

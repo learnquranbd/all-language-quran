@@ -49831,6 +49831,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah could have sent a warner to every town but gave one Messenger the whole task; carry your own share of the message patiently, and thank Him for its reaching you.",
     "lessonBn": "আল্লাহ প্রতিটি জনপদে সতর্ককারী পাঠাতে পারতেন, কিন্তু পুরো দায়িত্ব দিলেন একজন রাসূলকে। বার্তার যে অংশ আপনার ভাগে পড়েছে তা সবরের সঙ্গে বয়ে নিন, আর তা আপনার কাছে পৌঁছানোর জন্য তাঁর শুকরিয়া আদায় করুন।"
+  },
+  "26:14": {
+    "reflectionEn": "Sent back to the people he once fled, Musa (AS) ends his plea with the hardest item. They hold a charge against me, he says, and I fear they will kill me. He does not shrink the danger or pretend the years have made it vanish. He names who holds the claim, what it is about, and what he expects them to do, and he says all of it to the One who is sending him. He knew that nothing moves unless God wills it, and he was still afraid, because God may let one person reach another. The next word he hears is No, and then: go, both of you. Is there something people still hold against me that I have never laid before God?",
+    "reflectionBn": "যে জাতির কাছ থেকে একদিন পালিয়ে গিয়েছিলেন, মূসা (আঃ)-কে এখন পাঠানো হচ্ছে তাদেরই কাছে। আবেদনের একেবারে শেষে তিনি সবচেয়ে ভারী কথাটা বলেন: আমার বিরুদ্ধে তাদের একটা অভিযোগ আছে, আমার ভয় হয় তারা আমাকে মেরে ফেলবে। বিপদটাকে তিনি ছোট করে দেখান না। এতগুলো বছর পেরিয়ে গেছে, তাই সব মিটে গেছে, এমন ভানও করেন না। দাবিটা কার, কী নিয়ে, আর তারা কী করতে পারে, সবই খুলে বলেন। আর বলেন তাঁকেই, যিনি তাঁকে পাঠাচ্ছেন। তিনি জানতেন, আল্লাহর ইচ্ছা ছাড়া কিছুই নড়ে না। তবু ভয় পেয়েছিলেন, কারণ আল্লাহ চাইলে একজনকে আরেকজনের নাগাল পেতে দেন। এর পরেই তিনি শোনেন: কক্ষনো না, তোমরা দুজন যাও। মানুষ আমার বিরুদ্ধে এখনো এমন কিছু কি ধরে রেখেছে, যা আমি কোনোদিন আল্লাহর সামনে খুলে বলিনি?",
+    "pointsEn": [
+      "Is there an old matter that others still hold against me, and have I ever named it to God in plain words instead of carrying it alone?",
+      "When I am afraid, can I say exactly what I fear and from whom, or is my fear a fog I have never put into words?",
+      "Do I take my fear as proof that my trust in God is weak, or can I hold both at once, as a prophet did?",
+      "When someone holds a grievance against me, can I describe it fairly as their claim, without shrinking it or inflating it?",
+      "After I have told God what frightens me, do I wait until I feel brave, or do I take the next step I have been given?"
+    ],
+    "pointsBn": [
+      "অন্যরা আমার বিরুদ্ধে এখনো ধরে রেখেছে, এমন কোনো পুরনো বিষয় কি আছে? একা বয়ে না বেড়িয়ে সেটা কি কখনো সোজা ভাষায় আল্লাহকে বলেছি?",
+      "ভয় পেলে আমি কি ঠিক ঠিক বলতে পারি কীসের ভয়, কার কাছ থেকে ভয়? নাকি আমার ভয়টা এমন এক কুয়াশা, যাকে কোনোদিন কথায় আনিনি?",
+      "ভয় পেলেই কি ধরে নিই আল্লাহর উপর আমার ভরসা দুর্বল? নাকি একজন নবীর মতো দুটোকে একসঙ্গে ধরে রাখতে পারি?",
+      "কেউ আমার বিরুদ্ধে অভিযোগ পুষে রাখলে, আমি কি সেটাকে তার দাবি হিসেবেই ন্যায্যভাবে বলতে পারি, ছোটও না করে, বাড়িয়েও না বলে?",
+      "যা আমাকে ভয় দেখায় তা আল্লাহকে বলার পর, আমি কি সাহস জাগার অপেক্ষায় বসে থাকি, নাকি যে পরের কদম আমাকে দেওয়া হয়েছে সেটা ফেলি?"
+    ],
+    "lessonEn": "Tell God plainly what you fear, even the old matter others hold against you; knowing He alone acts does not remove fear, but His answer lets you go forward with it.",
+    "lessonBn": "যা নিয়ে ভয় পাচ্ছেন, আল্লাহকে তা খুলে বলুন, অন্যরা আপনার বিরুদ্ধে যে পুরনো বিষয় ধরে রেখেছে সেটাও। একমাত্র তিনিই সব করেন, এ জানা ভয় মুছে দেয় না, কিন্তু তাঁর জবাব ভয় সঙ্গে নিয়েই আপনাকে সামনে এগোতে দেয়।"
   }
 };
 
