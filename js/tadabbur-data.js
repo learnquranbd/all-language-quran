@@ -44419,6 +44419,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah knows what your heart can carry and sends what steadies it; spend that strength on the task, not on quarrelling over whether to begin.",
     "lessonBn": "আপনার অন্তর কতটা বইতে পারে আল্লাহ তা জানেন, আর যা আপনাকে স্থির রাখে তা-ই পাঠান। সেই শক্তি কাজে খরচ করুন, শুরু করবেন কি না সেই ঝগড়ায় নয়।"
+  },
+  "8:1": {
+    "reflectionEn": "The first battle is won, the goods lie in a heap, and the winners start to argue over who earned them. Each side has a reason to think the goods are theirs. One man brings a sword and asks for it. The answer takes the whole question out of their hands: the spoils belong to Allah and His Messenger. Then come three commands, and none of them is about money: fear Allah, set right what is between you, obey. The quarrel is treated as the real loss, not the goods. When I feel my share of credit or reward is slipping to someone else, what is happening between us while I keep count?",
+    "reflectionBn": "প্রথম যুদ্ধে জয় এসেছে। গনিমতের মাল এক জায়গায় জমা। আর বিজয়ীরা তর্ক শুরু করেছে, কে কতটা পাওনা। প্রত্যেক পক্ষেরই নিজের যুক্তি আছে। একজন একটা তলোয়ার এনে চেয়ে বসেন। জবাব গোটা প্রশ্নটাই তাদের হাত থেকে তুলে নেয়: গনিমত আল্লাহ ও তাঁর রসূলের। তারপর তিনটি হুকুম, যার একটিও টাকাপয়সা নিয়ে নয়: আল্লাহকে ভয় করো, নিজেদের মধ্যকার সম্পর্ক ঠিক করো, আনুগত্য করো। আসল ক্ষতি মাল নয়, ঝগড়াটাই। আমার কৃতিত্ব বা পাওনা অন্যের ভাগে চলে যাচ্ছে মনে হলে, আমি যখন হিসাব কষতে থাকি, তখন আমাদের দুজনের মাঝখানে কী ঘটে যাচ্ছে?",
+    "pointsEn": [
+      "Where in my family, work or community is a dispute over a share quietly souring a relationship I would not want to lose?",
+      "When my effort goes unnoticed, do I first ask what I am owed or what my anger is doing to the people around me?",
+      "Is there someone I have stopped speaking to over money or credit, and what would it take to set it right this week?",
+      "When a decision I dislike comes from a rightful source, can I accept it without carrying a grudge against those it favoured?",
+      "What do I count as gain: what I took home, or what I kept between me and the people I worked beside?"
+    ],
+    "pointsBn": [
+      "আমার পরিবার, কর্মস্থল বা সমাজে কোথায় ভাগবাটোয়ারা নিয়ে বিবাদ চুপচাপ এমন একটা সম্পর্ক নষ্ট করছে, যা আমি হারাতে চাই না?",
+      "আমার পরিশ্রম কেউ খেয়াল না করলে আমি আগে কী ভাবি: আমার কী পাওনা, নাকি আমার রাগ আশপাশের মানুষগুলোর সঙ্গে কী করছে?",
+      "টাকা বা কৃতিত্বের জন্য এমন কেউ কি আছে যার সঙ্গে আমি কথা বলা বন্ধ করেছি? এ সপ্তাহেই সেটা ঠিক করতে কী লাগবে?",
+      "যার সিদ্ধান্ত দেওয়ার হক আছে, তাঁর কোনো সিদ্ধান্ত আমার মনমতো না হলে, যাদের পক্ষে গেল তাদের প্রতি মনে ক্ষোভ না রেখে কি তা মেনে নিতে পারি?",
+      "আমি লাভ বলে কী গুনি: যা ঘরে নিয়ে এলাম, নাকি পাশে যারা কাজ করেছে তাদের সঙ্গে যে সম্পর্কটা অটুট রাখলাম?"
+    ],
+    "lessonEn": "When a share, a reward or credit starts a quarrel, let the matter go to its rightful judge and spend your effort mending what lies between you and others.",
+    "lessonBn": "ভাগ, পুরস্কার বা কৃতিত্ব নিয়ে ঝগড়া বাধলে বিষয়টা তার ন্যায্য ফয়সালাকারীর হাতে ছেড়ে দিন, আর নিজের শ্রম দিন অন্যদের সঙ্গে সম্পর্ক ঠিক করায়।"
   }
 };
 

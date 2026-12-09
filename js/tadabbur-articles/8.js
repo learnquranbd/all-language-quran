@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "8:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah Opening After Victory",
+          "bn": "বিজয়ের পরে শুরু যে সূরা"
+        },
+        "p": [
+          {
+            "en": "Surah al-Anfal does not open with the battle. It opens with what came after it: yas'alunaka 'ani l-anfal, they ask you about the anfal. Ibn Kathir reports from al-Bukhari that Sa'id ibn Jubayr asked Ibn 'Abbas about this surah, and he said it was revealed about Badr. Al-Qurtubi calls it Madinan and Badri on the word of al-Hasan, 'Ikrima, Jabir and 'Ata', and gives Ibn 'Abbas's view that seven verses from 8:30 are Makkan.",
+            "bn": "সূরা আনফাল যুদ্ধের বর্ণনা দিয়ে শুরু হয়নি। শুরু হয়েছে যুদ্ধের পরের ঘটনা দিয়ে: ইয়াসআলূনাকা আনিল আনফাল, তারা তোমাকে আনফাল সম্পর্কে জিজ্ঞেস করছে। ইবন কাসীর বুখারী থেকে বর্ণনা করেন, সাঈদ ইবন জুবাইর ইবন আব্বাস (রাঃ)-কে এ সূরা সম্পর্কে জিজ্ঞেস করলে তিনি বলেন, এটি বদর নিয়ে নাযিল হয়েছে। কুরতুবী হাসান, ইকরিমা, জাবির ও আতার কথা অনুযায়ী একে মাদানী ও বদরী সূরা বলেন। সেই সঙ্গে ইবন আব্বাসের মতও আনেন: ৮:৩০ থেকে সাতটি আয়াত মক্কী।"
+          },
+          {
+            "en": "As-Sa'di explains why the surah begins here. Badr brought the first large spoils the Muslims ever took from the idolaters, and some of them fell into a dispute over it. They asked the Messenger ﷺ how it would be divided and to whom, and the verse came down. Al-Muyassar puts the same question in their mouths and answers: the matter belongs to Allah and His Messenger, and the Messenger divides it by his Lord's command. Notice that the verse itself names no shares. That waits for 8:41.",
+            "bn": "সূরা কেন এখান থেকে শুরু, সা'দী তা খুলে বলেন। বদরেই মুসলিমরা প্রথমবার মুশরিকদের কাছ থেকে বড় আকারের গনিমত পেয়েছিল, আর তা নিয়ে কিছু মুসলিমের মধ্যে বিবাদ বাধে। তারা রসূলুল্লাহ ﷺ-কে জিজ্ঞেস করে, এ মাল কীভাবে আর কাদের মধ্যে ভাগ হবে। তখন আয়াতটি নাযিল হয়। মুয়াসসারও প্রশ্নটা এভাবেই সাজায়, আর জবাবটা বোঝায় এভাবে: বিষয়টা আল্লাহ ও তাঁর রসূলের হাতে, রসূল তাঁর রবের হুকুমে তা ভাগ করবেন। খেয়াল করার মতো ব্যাপার, আয়াত নিজে কোনো ভাগের হিসাব দেয়নি। সেটা আসবে ৮:৪১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nafl: Given Beyond the Due",
+          "bn": "নফল: পাওনার চেয়ে বাড়তি"
+        },
+        "p": [
+          {
+            "en": "Anfal is the plural of nafl, and at-Tabari defines the word plainly: in the speech of the Arabs a nafl is an increase over something. He cites a line of the poet Labid: in taqwa rabbina khayru nafal, the fear of our Lord is the best nafl. Al-Qurtubi quotes the same line and glosses nafl in it as the best of spoils. The line sits well beside a verse that begins with spoils and moves within a few words to fattaqu Allah, so fear Allah.",
+            "bn": "আনফাল শব্দটি নফলের বহুবচন। তাবারী এর অর্থ সোজা ভাষায় বলেন: আরবদের কথায় নফল মানে কোনো কিছুর উপর বাড়তি। তিনি কবি লাবীদের একটি পঙক্তি আনেন: ইন্না তাকওয়া রব্বিনা খাইরু নাফাল, আমাদের রবের ভয়ই সেরা নফল। কুরতুবীও একই পঙক্তি উদ্ধৃত করেন, আর সেখানে নফলের ব্যাখ্যা দেন সেরা গনিমত। পঙক্তিটি এ আয়াতের পাশে বেশ মানায়। আয়াত শুরু হয় গনিমত দিয়ে, আর কয়েক শব্দের মধ্যেই পৌঁছে যায় ফাত্তাকুল্লাহ-তে: কাজেই আল্লাহকে ভয় করো।"
+          },
+          {
+            "en": "Al-Qurtubi widens the root. Nafl is what goes beyond the obligatory, the voluntary act; a grandchild is called nafila because he is an addition to the child. Spoils are nafila, he says, because they are an addition in what Allah made lawful for this community after it had been forbidden to others. Al-Baghawi gives the same reason. Ibn Kathir points to Jabir's hadith, which al-Bukhari records (335): among five things the Prophet ﷺ said he was given that no one before him had been, booty was made lawful for him.",
+            "bn": "কুরতুবী ধাতুটার পরিসর আরও বাড়ান। নফল হলো ফরজের অতিরিক্ত, স্বেচ্ছায় করা আমল। নাতিকে বলা হয় নাফিলা, কারণ সন্তানের উপর সে বাড়তি পাওয়া। তাঁর মতে গনিমতও নাফিলা, কেননা অন্য উম্মতের জন্য যা হারাম ছিল, আল্লাহ এ উম্মতের জন্য তা হালাল করে বাড়তি দিয়েছেন। বাগাভীও একই কারণ বলেন। ইবন কাসীর জাবির (রাঃ)-এর হাদীসের দিকে ইঙ্গিত করেন, যা বুখারী বর্ণনা করেছেন (৩৩৫): নবী ﷺ বলেছেন, তাঁকে এমন পাঁচটি জিনিস দেওয়া হয়েছে যা তাঁর আগে কাউকে দেওয়া হয়নি, তার একটি হলো গনিমত তাঁর জন্য হালাল করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoils, Strays, or the Fifth",
+          "bn": "গনিমত, ছিটকে আসা মাল, না খুমুস"
+        },
+        "p": [
+          {
+            "en": "What are the anfal here? At-Tabari opens with a disagreement. Most say the spoils; he names 'Ikrima, Mujahid, ad-Dahhak, Ibn 'Abbas, Qatada, Ibn Zayd and 'Ata'; al-Baghawi adds that most commentators take the verse to be about the spoils of Badr. Others said the extras of the raiding parties, which 'Ali ibn Salih ibn Hayy gives only as something that reached him. 'Ata' said the anfal are whatever strays from the idolaters to the Muslims without fighting, a slave, a mount or goods, and that this was the Prophet's ﷺ to dispose of as he wished. Ibn Kathir notes that this makes them fay'.",
+            "bn": "এখানে আনফাল বলতে কী বোঝায়? তাবারী শুরুই করেন মতভেদ দিয়ে। বেশির ভাগের মতে সোজাসুজি গনিমত। তিনি নাম দেন ইকরিমা, মুজাহিদ, দাহহাক, ইবন আব্বাস, কাতাদা, ইবন যায়দ ও আতার। বাগাভী যোগ করেন, অধিকাংশ মুফাসসিরের মতে আয়াতটি বদরের গনিমত নিয়ে। কেউ কেউ বলেছেন, এটা ছোট অভিযাত্রী দলের বাড়তি পাওনা। আলী ইবন সালিহ ইবন হাই এ মত শুধু 'আমার কাছে পৌঁছেছে' বলে বর্ণনা করেন। আতা বলেন, আনফাল হলো যুদ্ধ ছাড়াই মুশরিকদের দিক থেকে মুসলিমদের হাতে ছিটকে আসা দাস, বাহন বা মালপত্র। এগুলো নবী ﷺ-এর, তিনি যেভাবে চান খরচ করবেন। ইবন কাসীর বলেন, এ ব্যাখ্যায় আনফাল দাঁড়ায় ফাই-এর অর্থে।"
+          },
+          {
+            "en": "Ibn 'Abbas, asked again and again by one man, kept saying: the horse is of the nafl, and the gear stripped from a slain enemy is of the nafl. Ibn Kathir calls the chain sound and reads him as meaning what the imam gives certain people, such as a slain man's gear, once the main spoils are divided. Mujahid said the anfal are the fifth: the Emigrants asked why the fifth was taken out of their hands. Al-Qurtubi lists four places scholars give for the nafl: what strays or comes without war, the fifth, a fifth of the fifth, or the whole spoils as the imam sees fit.",
+            "bn": "এক লোক ইবন আব্বাস (রাঃ)-কে বারবার একই প্রশ্ন করছিল, আর তিনি বারবার বলছিলেন: ঘোড়া নফলের অন্তর্ভুক্ত, নিহত শত্রুর গা থেকে খুলে নেওয়া সরঞ্জামও নফলের অন্তর্ভুক্ত। ইবন কাসীর এ সনদকে সহীহ বলেন। তাঁর বুঝ অনুযায়ী ইবন আব্বাসের উদ্দেশ্য সেই জিনিস, যেমন নিহতের সরঞ্জাম, যা মূল গনিমত বণ্টনের পর ইমাম বিশেষ কাউকে দেন। মুজাহিদের মতে আনফাল হলো খুমুস, অর্থাৎ এক-পঞ্চমাংশ। মুহাজিররা জানতে চেয়েছিলেন, এই পঞ্চমাংশ তাদের হাত থেকে কেন সরিয়ে নেওয়া হলো। কুরতুবী আলিমদের মতে নফলের চারটি উৎস গুনিয়েছেন: যা ছিটকে আসে বা বিনা যুদ্ধে পাওয়া যায়, খুমুস, খুমুসের খুমুস, অথবা ইমামের বিবেচনায় পুরো গনিমত থেকে।"
+          },
+          {
+            "en": "At-Tabari then settles it: the anfal are additions the imam grants to part of the army or all of it, over their rights in the division, to encourage them and spur the force toward what serves them and the Muslims. His reason is the word itself: nafl is increase. Ghanima is what Allah gives the Muslims from the idolaters' wealth by force; nafl is what a man is given for his trial and service, apart from the division. Ma'arif al-Qur'an takes a gentler route: the word carries both the general and the narrow sense, so no real difference stands here.",
+            "bn": "এরপর তাবারী নিজের রায় দেন: আনফাল সেই বাড়তি, যা ইমাম বাহিনীর কিছু অংশকে বা সবাইকে বণ্টনের প্রাপ্য অংশের উপরে দেন, তাদের উৎসাহ দিতে আর গোটা বাহিনীকে এমন কাজে আগ্রহী করতে, যাতে তাদের ও মুসলিমদের কল্যাণ আছে। কারণটা শব্দের মধ্যেই: নফল মানে বাড়তি। গনিমত হলো যা আল্লাহ মুশরিকদের সম্পদ থেকে শক্তির জোরে মুসলিমদের দেন। আর নফল হলো যা একজন মানুষ তার কষ্ট ও বাহিনীর জন্য অবদানের বিনিময়ে বণ্টনের বাইরে পায়। মাআরিফুল কুরআন নরম পথ ধরে: শব্দটি সাধারণ ও বিশেষ দুই অর্থই বহন করে, তাই এখানে আসলে কোনো মতভেদ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sa'd and the Sword",
+          "bn": "সা'দ ও একটি তলোয়ার"
+        },
+        "p": [
+          {
+            "en": "Of the reports on the occasion, the one confirmed in the collections concerns a sword. Muslim records it (1748) from Mus'ab ibn Sa'd, most briefly: \"My father took a sword from Khums and brought it to the Prophet (ﷺ) and said: Grant it to me. He refused. At this Allah revealed (the Qur'anic verse): 'They ask thee concerning the spoils of war. Say: The spoils of war are for Allah and the Apostle' (viii. 1).\" In a longer wording there, Sa'd asks repeatedly and is told each time to put it back where he took it.",
+            "bn": "আয়াতটি কেন নাযিল হলো, সে বিষয়ের বর্ণনাগুলোর মধ্যে হাদীসগ্রন্থে যেটি নিশ্চিতভাবে পাওয়া যায়, তা একটিমাত্র তলোয়ার নিয়ে। মুসলিম (১৭৪৮) মুসআব ইবন সা'দ থেকে সবচেয়ে সংক্ষিপ্ত ভাষ্যে এটি বর্ণনা করেছেন: \"আমার পিতা খুমুস থেকে একটি তলোয়ার নিয়ে নবী ﷺ-এর কাছে এলেন এবং বললেন, এটা আমাকে দিয়ে দিন। তিনি রাজি হলেন না। তখন আল্লাহ নাযিল করলেন: তারা তোমাকে আনফাল সম্পর্কে জিজ্ঞেস করে, বলো, আনফাল আল্লাহ ও রসূলের\" (আমাদের অনুবাদ)। একই জায়গায় দীর্ঘ এক ভাষ্যে সা'দ (রাঃ) বারবার চান, প্রতিবারই তাঁকে বলা হয় যেখান থেকে এনেছ সেখানে রেখে দাও।"
+          },
+          {
+            "en": "At-Tirmidhi records the fuller story (3079) and grades it hasan sahih. At Badr, Sa'd said Allah had healed his breast against the idolaters, and asked for the sword. The Prophet ﷺ answered that it was not his, nor Sa'd's. Sa'd walked off thinking it might go to someone who had not been tried as he had. Then he was called back, and the Prophet ﷺ told him he had asked when it was not his to give; now it had become his, and it was Sa'd's. The verse came down. In Abu Dawud's wording (2740), Sa'd feared, when summoned, that something had been revealed about him for his words.",
+            "bn": "তিরমিযী (৩০৭৯) পুরো ঘটনাটা বর্ণনা করেছেন এবং একে হাসান সহীহ বলেছেন। বদরের দিন সা'দ (রাঃ) বললেন, আল্লাহ মুশরিকদের বিরুদ্ধে তাঁর বুকের জ্বালা মিটিয়ে দিয়েছেন। তারপর তলোয়ারটা চাইলেন। নবী ﷺ জবাব দিলেন, এটা আমারও নয়, তোমারও নয়। সা'দ ফিরে যেতে যেতে ভাবছিলেন, হয়তো এটা এমন কেউ পাবে, যে তাঁর মতো কঠিন পরীক্ষা দেয়নি। এমন সময় তাঁকে ডেকে আনা হলো। নবী ﷺ বললেন, তুমি যখন চেয়েছিলে তখন এটা আমার ছিল না, এখন আমার হয়েছে, আর এটা তোমার। এরপর আয়াতটি নাযিল হয়। আবু দাউদের (২৭৪০) ভাষ্যে আছে, ডাক পেয়ে সা'দ ভয় পেয়েছিলেন, নিজের কথার কারণে তাঁর ব্যাপারে হয়তো কিছু নাযিল হয়েছে।"
+          },
+          {
+            "en": "Read slowly, the story holds no fault in the refusal. By the Prophet's ﷺ own word the sword was not his to give, and the moment it became his, he gave it to the man who had asked. A version at-Tabari carries, which Ibn Kathir relays from Ahmad, has Sa'd say that his brother 'Umayr was killed that day, and that he walked back with a grief only Allah knew. Ma'arif al-Qur'an thinks it not unlikely that this and the army's dispute both happened, and the verse answered both.",
+            "bn": "ধীরে পড়লে বোঝা যায়, প্রথমবার না দেওয়ার মধ্যে কোনো দোষ নেই। নবী ﷺ নিজেই বলেছেন, তলোয়ারটা দেওয়ার অধিকার তখন তাঁর ছিল না। আর যে মুহূর্তে তা তাঁর হলো, তিনি যে চেয়েছিল তাকেই দিয়ে দিলেন। তাবারী একটি বর্ণনা এনেছেন, ইবন কাসীরও তা আহমাদ থেকে উদ্ধৃত করেন। তাতে সা'দ বলেন, সেদিন তাঁর ভাই উমাইর শহীদ হয়েছিলেন, আর তিনি এমন কষ্ট নিয়ে ফিরেছিলেন যা আল্লাহ ছাড়া কেউ জানে না। মাআরিফুল কুরআনের মতে এ ঘটনা আর বাহিনীর বিবাদ, দুটোই ঘটে থাকা অসম্ভব নয়, আর আয়াত দুটোরই জবাব দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking About, or Asking For",
+          "bn": "জানতে চাওয়া, না পেতে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Other occasions are given. A report from 'Ubada ibn as-Samit about the people of Badr falling out over the spoils is relayed by Ibn Kathir from Ahmad's Musnad and carried by at-Tabari, al-Qurtubi and al-Baghawi; the at-Tirmidhi page we checked grades only a short line from the same chain, on the quarter and the third, as hasan. A report from Ibn 'Abbas about young men who rushed ahead and elders who stayed by the banners appears in at-Tabari, al-Baghawi and al-Qurtubi; we did not confirm it in a graded collection.",
+            "bn": "আরও কিছু উপলক্ষের কথা এসেছে। বদরের লোকেরা গনিমত নিয়ে নিজেদের মধ্যে বিবাদে জড়িয়েছিলেন, এ নিয়ে উবাদা ইবন সামিত (রাঃ)-এর একটি বর্ণনা ইবন কাসীর আহমাদের মুসনাদ থেকে উদ্ধৃত করেন। তাবারী, কুরতুবী ও বাগাভীও তা এনেছেন। তিরমিযীর যে পাতা আমরা দেখেছি, সেখানে একই সনদের শুধু একটি ছোট অংশকে হাসান বলা হয়েছে, যা এক-চতুর্থাংশ ও এক-তৃতীয়াংশ নিয়ে। যুবকেরা সামনে ছুটে গিয়েছিল আর প্রবীণেরা পতাকার কাছে থেকে গিয়েছিলেন, ইবন আব্বাস (রাঃ)-এর এমন একটি বর্ণনা তাবারী, বাগাভী ও কুরতুবীতে আছে। কোনো মান-নির্ধারিত হাদীসগ্রন্থে আমরা তা যাচাই করতে পারিনি।"
+          },
+          {
+            "en": "At-Tabari does not choose among the occasions. Allah, he says, tells of people who asked the Messenger ﷺ to give them the anfal, and informs them that it is His and that He has given it to His Messenger. So the verse may have come for the Companions' disagreement, for Sa'd's request, or for someone asking that the spoils be shared out among the army; each is possible. Al-Baghawi reads it as a question seeking information about the ruling; ad-Dahhak and 'Ikrima, he notes, took it as a request. At-Tabari reports that Ibn Mas'ud's companions read it without 'an: yas'alunaka l-anfal, they ask you for the anfal.",
+            "bn": "উপলক্ষগুলোর মধ্যে তাবারী কোনো একটিকে বেছে নেন না। তাঁর ভাষায়, আল্লাহ এমন কিছু লোকের খবর দিচ্ছেন, যারা রসূল ﷺ-এর কাছে আনফাল চেয়েছিল, আর আল্লাহ তাদের জানিয়ে দেন, এটা তাঁর, এবং তিনি তা তাঁর রসূলকে দিয়েছেন। তাই আয়াতটি সাহাবীদের মতভেদের কারণে নাযিল হতে পারে, সা'দের অনুরোধের কারণে হতে পারে, আবার বাহিনীর মধ্যে গনিমত ভাগ করে দেওয়ার কারও আবেদনের কারণেও হতে পারে। প্রতিটিই সম্ভব। বাগাভীর মতে এটা হুকুম জানতে চাওয়ার প্রশ্ন, কিছু চেয়ে নেওয়ার নয়। তবে তিনি জানান, দাহহাক ও ইকরিমা একে চাওয়া হিসেবেই বুঝেছেন। তাবারী জানান, ইবন মাসউদ (রাঃ)-এর শিষ্যরা 'আন' ছাড়া পড়তেন: ইয়াসআলূনাকাল আনফাল, তারা তোমার কাছে আনফাল চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Replaced by the Fifth?",
+          "bn": "পঞ্চমাংশে কি রহিত?"
+        },
+        "p": [
+          {
+            "en": "Does the ruling still stand? Mujahid, 'Ikrima and as-Suddi, in at-Tabari, say the verse was abrogated by 8:41, which sets aside a fifth. As-Suddi puts it simply: the spoils that day were the Prophet's ﷺ alone, and Allah abrogated that with the fifth. Al-Baghawi and Ibn Kathir report the same names. Ibn Zayd took the other side: the verse is firm. The anfal belong to Allah, as this world and the next do, and the Messenger places them where Allah commands; 8:41 later showed where.",
+            "bn": "হুকুমটা কি এখনো বহাল? তাবারীতে মুজাহিদ, ইকরিমা ও সুদ্দী বলেন, ৮:৪১ আয়াত, যা এক-পঞ্চমাংশ আলাদা করে, এ আয়াতকে রহিত করেছে। সুদ্দী কথাটা সহজ করে বলেন: সেদিন গনিমত ছিল শুধু নবী ﷺ-এর, পরে আল্লাহ পঞ্চমাংশের বিধান দিয়ে তা রহিত করেন। বাগাভী ও ইবন কাসীরও এই নামগুলোই উল্লেখ করেন। ইবন যায়দ উল্টো পক্ষে: আয়াতটি বহাল। আনফাল আল্লাহর, যেমন দুনিয়া ও আখিরাত তাঁর। রসূল তা রাখবেন সেখানে, যেখানে আল্লাহ হুকুম করেন। কোথায়, তা পরে ৮:৪১ জানিয়ে দিয়েছে।"
+          },
+          {
+            "en": "At-Tabari also holds it standing, and says why. Allah placed the anfal with His Prophet ﷺ to grant as he saw fit: he gave a slayer the slain man's gear, gave the army a quarter going out and a third returning, after the fifth, and in some raids a camel each over their shares. The imams after him follow that practice. Nothing in the verse proves abrogation, he says, and no Qur'anic ruling may be called abrogated without compelling proof. He notes Sa'id ibn al-Musayyab's view that there is no nafl after the Messenger ﷺ, and answers that imams may follow his example where it serves the Muslims.",
+            "bn": "তাবারীও আয়াতটিকে বহাল মনে করেন, কারণও দেখান। আল্লাহ আনফালের ভার তাঁর নবী ﷺ-কে দিয়েছিলেন, যাতে তিনি নিজের বিবেচনায় দেন। তিনি হত্যাকারীকে নিহতের সরঞ্জাম দিয়েছেন, বাহিনীকে যাত্রার সময় এক-চতুর্থাংশ আর ফেরার সময় এক-তৃতীয়াংশ দিয়েছেন পঞ্চমাংশ বের করার পর, আর কোনো কোনো অভিযানে লোকদের প্রাপ্য অংশের উপর একটি করে উট দিয়েছেন। তাঁর পরের ইমামরাও এ সুন্নাহ অনুসরণ করবেন। তাবারীর মতে আয়াতে রহিত হওয়ার কোনো প্রমাণ নেই, আর কুরআন যে বিধান এনেছে, অকাট্য দলিল ছাড়া তাকে রহিত বলা যায় না। তিনি জানান, সাঈদ ইবনুল মুসাইয়িবের মতে রসূলুল্লাহ ﷺ-এর পরে আর কোনো নফল নেই। জবাবে তিনি বলেন, মুসলিমদের কল্যাণ থাকলে ইমামরা তাঁর দৃষ্টান্ত অনুসরণ করতে পারেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reports both sides: leading commentators who tied the ruling to the period before 8:41, and respected elders who see no abrogation here, only a brief statement and its detail. The question stays open between them. Al-Qurtubi records the jurists' rows that grew from the verse: how large a nafl may be, where Makhul and al-Awza'i set a third as the limit and ash-Shafi'i set none; and whether an imam may promise rewards before battle, which Malik disliked and ath-Thawri allowed.",
+            "bn": "মাআরিফুল কুরআন দুই মতই উল্লেখ করে। শীর্ষস্থানীয় একদল মুফাসসিরের মতে এ হুকুম ছিল ৮:৪১ নাযিলের আগের প্রাথমিক যুগের জন্য। আবার কিছু সম্মানিত মুরব্বির মতে এখানে কিছুই রহিত হয়নি। পার্থক্যটা শুধু সংক্ষেপ আর বিস্তারের। প্রশ্নটা তাঁদের মাঝে খোলাই থেকে যায়। কুরতুবী এ আয়াত থেকে জন্ম নেওয়া ফিকহি আলোচনাও লিপিবদ্ধ করেছেন। যেমন নফল কতটা পর্যন্ত দেওয়া যায়: মাকহুল ও আওযাঈ এক-তৃতীয়াংশকে সীমা ধরেছেন, শাফিঈ কোনো সীমা দেননি। আবার যুদ্ধের আগে ইমাম পুরস্কারের ঘোষণা দিতে পারেন কি না: মালিক তা অপছন্দ করেছেন, সাওরী জায়েয বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The State Between You",
+          "bn": "তোমাদের মাঝের অবস্থা"
+        },
+        "p": [
+          {
+            "en": "Fattaqu Allah: at-Tabari reads it as fear Allah, guarding against Him by obedience and by avoiding sin. Wa-aslihu dhata baynikum: set right what is between you. Dhat al-bayn, in the reading at-Tabari prefers, is the state that holds between people, as dhat al-'isha' is the hour of the evening meal. Al-Qurtubi cites the prayer allahumma aslih dhat al-bayn, meaning the state by which people come together, and says the command shows plainly that a dispute had broken out among them, or that souls had leaned toward grasping.",
+            "bn": "ফাত্তাকুল্লাহ: তাবারী এর অর্থ করেন, আল্লাহকে ভয় করো, তাঁর আনুগত্য করে আর গুনাহ এড়িয়ে নিজেকে বাঁচাও। ওয়া আসলিহূ যাতা বাইনিকুম: তোমাদের মাঝে যা আছে তা ঠিক করে নাও। তাবারী যে ব্যাখ্যা পছন্দ করেন, সে অনুযায়ী যাতুল বাইন মানে মানুষের মধ্যকার অবস্থা, যেমন যাতুল ইশা মানে রাতের খাবারের সময়টা। কুরতুবী একটি দুআ উদ্ধৃত করেন: আল্লাহুম্মা আসলিহ যাতাল বাইন, অর্থাৎ যে অবস্থায় মানুষ একসঙ্গে জোড়া লাগে। তাঁর মতে এ হুকুম থেকেই স্পষ্ট, তাদের মধ্যে মতভেদ দেখা দিয়েছিল, কিংবা মন ঝুঁকে পড়েছিল বেশি পাওয়ার দিকে।"
+          },
+          {
+            "en": "At-Tabari gives two sides on what is to be set right. The first makes it a command to the Badr fighters to hand back to each other what they had taken. Qatada says so, and Ibn Jurayj reports that the weaker men complained the strong had carried off the spoils, so the verse came for the strong to return them to the weak. The second makes it a charge from Allah against quarrelling over the spoils or anything else. Mujahid says so, Ibn 'Abbas says so in Mujahid's report, and as-Suddi says: do not revile each other.",
+            "bn": "কী ঠিক করতে হবে, সে বিষয়ে তাবারী দুটি মত আনেন। প্রথম মতে এটা বদরের যোদ্ধাদের প্রতি হুকুম, যার হাতে যা এসেছে তা যেন একে অপরকে ফিরিয়ে দেয়। কাতাদা এমনটাই বলেন। ইবন জুরাইজ জানান, দুর্বল লোকেরা অভিযোগ করেছিল যে শক্তিশালীরা সব গনিমত নিয়ে গেছে। তখন আয়াত নাযিল হলো, যাতে শক্তিশালীরা দুর্বলদের ফিরিয়ে দেয়। দ্বিতীয় মতে এটা আল্লাহর পক্ষ থেকে কঠোর তাগিদ, গনিমত হোক বা অন্য কিছু, তা নিয়ে ঝগড়া করা চলবে না। মুজাহিদ এ কথা বলেন, মুজাহিদের বর্ণনায় ইবন আব্বাস (রাঃ)-ও বলেন। আর সুদ্দী বলেন: একে অপরকে গালি দিয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mending Before Measuring Shares",
+          "bn": "ভাগের হিসাবের আগে মেরামত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di carries the command past Badr. Set right, he says, the rancour, the cutting off and the turned backs among you, with affection, love and keeping ties; it includes good character toward each other and pardoning those who wrong you, which clears much of the hatred in hearts. Ibn Kathir: do not wrong one another or quarrel, for the guidance and knowledge Allah gave you is better than what you quarrel over. He also relays from Abu Ya'la's Musnad a narration on reconciliation on the Day of Resurrection, without grading it.",
+            "bn": "সা'দী হুকুমটাকে বদরের বাইরেও নিয়ে যান। তাঁর কথায়, তোমাদের মধ্যে যে বিদ্বেষ, সম্পর্কচ্ছেদ আর মুখ ফিরিয়ে নেওয়া আছে, তা ভালোবাসা, মমতা আর সম্পর্ক জোড়ার মাধ্যমে ঠিক করো। এর মধ্যে পড়ে পরস্পরের সঙ্গে সুন্দর আচরণ আর যারা অন্যায় করেছে তাদের মাফ করে দেওয়া। এতে মনের অনেক ঘৃণা দূর হয়ে যায়। ইবন কাসীর বলেন, একে অপরের উপর জুলুম কোরো না, ঝগড়া কোরো না। আল্লাহ তোমাদের যে হিদায়াত ও ইলম দিয়েছেন, তা সেই জিনিসের চেয়ে উত্তম যা নিয়ে তোমরা ঝগড়া করছ। তিনি আবু ইয়ালার মুসনাদ থেকে কিয়ামতের দিনের মীমাংসা বিষয়ে একটি বর্ণনাও উদ্ধৃত করেন, তবে তার মান নিয়ে কিছু বলেননি।"
+          },
+          {
+            "en": "Then: obey Allah and His Messenger, if you are believers. At-Tabari reads it as an order to those seeking the anfal to stop at what Allah and His Messenger command, if they believe the Messenger in what he brought. As-Sa'di calls obedience the command that gathers all the rest, since faith calls to it. The order of the verse carries its own lesson: the goods are settled in one clause, and every clause after it is about the people. The next verse, 8:2, then says who the believers are.",
+            "bn": "তারপর: আল্লাহ ও তাঁর রসূলের আনুগত্য করো, যদি তোমরা মু'মিন হও। তাবারী একে আনফাল-প্রার্থীদের প্রতি হুকুম হিসেবে পড়েন: আল্লাহ ও তাঁর রসূলের নির্দেশে থেমে যাও, যদি রসূল যা এনেছেন তাতে তোমরা বিশ্বাস করো। সা'দী আনুগত্যকে বলেন এমন হুকুম, যা বাকি সবকিছুকে ধারণ করে, কারণ ঈমানই মানুষকে আনুগত্যের দিকে ডাকে। আয়াতের সাজানোটাই একটা শিক্ষা: মালের ফয়সালা হয়ে যায় এক বাক্যে, আর তার পরের প্রতিটি বাক্য মানুষকে নিয়ে। পরের আয়াত, ৮:২, বলে দেয় মু'মিন কারা।"
+          }
+        ]
+      }
+    ]
+  },
   "8:2-4": {
     "sections": [
       {
