@@ -3115,6 +3115,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words After Waking",
+          "bn": "জেগে ওঠার পরের দশটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "In kanat illa sayhatan wahidatan fa-idha hum jami'un ladayna muhdarun: it will be nothing but one blast, and at once they are all brought present before Us. The verse is ten Arabic words long, and it comes straight after the question of 36:52. There the dead, roused from their graves, cry out: woe to us, who has raised us from our sleeping place? They are told: this is what the Most Merciful promised, and the messengers told the truth. The next verse does not argue the point again. It tells how little the raising took.",
+            "bn": "ইন কানাত ইল্লা সাইহাতাও ওয়াহিদাতান ফাইযা হুম জামীউল লাদাইনা মুহদারূন: সে তো হবে কেবল একটিমাত্র প্রচণ্ড আওয়াজ, আর তখনই তাদের সবাইকে আমার সামনে হাজির করা হবে। আরবিতে আয়াতটি দশটি শব্দের। এর ঠিক আগে, ৩৬:৫২ আয়াতে, কবর থেকে জেগে ওঠা মানুষেরা চিৎকার করে ওঠে: হায় আমাদের দুর্ভোগ! ঘুমের জায়গা থেকে কে আমাদের ওঠাল? জবাব আসে: এ তো তা-ই, যার ওয়াদা দয়াময় দিয়েছিলেন, আর রাসূলগণ সত্যই বলেছিলেন। পরের এই আয়াত সেই তর্কে আর ফিরে যায় না। শুধু জানিয়ে দেয়, ওঠাতে কতটুকু লেগেছিল।"
+          },
+          {
+            "en": "The sentence is built as a restriction. Al-Baghawi glosses its first word, in, as ma, the plain negative: it was not anything but a single cry. What the deniers of 36:48 challenged with their question, when is this promise, and what the risen in 36:52 met with dismay, is here reduced to one sound. Then comes fa-idha, rendered and at once. No interval is described between the cry and the assembly, no journey and no pause. One clause ends with the blast, and the next opens on a gathered humanity.",
+            "bn": "বাক্যের গড়নটাই সীমা টেনে দেয়। বাগাভী প্রথম শব্দ 'ইন'-এর ব্যাখ্যা দেন 'মা' দিয়ে, অর্থাৎ সরল না-বাচক: তা একটিমাত্র আওয়াজ ছাড়া আর কিছুই ছিল না। ৩৬:৪৮ আয়াতে অস্বীকারকারীরা চ্যালেঞ্জের সুরে জিজ্ঞেস করেছিল, এ ওয়াদা কবে? ৩৬:৫২ আয়াতে জেগে ওঠা মানুষেরা সেই ওয়াদার মুখোমুখি হয়ে হাহাকার করেছে। এখানে পুরো ঘটনাটা এসে ঠেকেছে একটা আওয়াজে। তারপর আসে 'ফাইযা', অর্থাৎ আর তখনই। আওয়াজ আর সমাবেশের মাঝে কোনো বিরতির কথা নেই, কোনো যাত্রা বা অপেক্ষার কথাও নেই। এক বাক্যাংশ শেষ হয় আওয়াজে, পরেরটা খোলে জড়ো হওয়া মানবজাতির দৃশ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Subject Left Unsaid",
+          "bn": "যে কর্তার নাম বলা নেই"
+        },
+        "p": [
+          {
+            "en": "The verb kanat is feminine, and the verse never says what it is that was nothing but a cry. Each commentator supplies the missing subject, and they land in the same place. At-Tabari: their being restored to life after their death was nothing but a single cry. Al-Qurtubi: their raising and their being brought to life came about by one cry. As-Sa'di names it al-ba'tha min al-qubur, the raising from the graves. Al-Muyassar puts the same thing plainly: the resurrection from the graves was nothing but the result of a single blowing in the horn.",
+            "bn": "ক্রিয়াপদ 'কানাত' স্ত্রীলিঙ্গ, অথচ আয়াত বলে না, কোন জিনিসটা একটা আওয়াজ ছাড়া আর কিছু ছিল না। না-বলা কর্তাটি প্রত্যেক মুফাসসির নিজে বসিয়ে দেন, আর সবাই পৌঁছান একই জায়গায়। তাবারীর ভাষায়: মৃত্যুর পর তাদের আবার জীবিত করে ফিরিয়ে আনা ছিল কেবল একটিমাত্র আওয়াজ। কুরতুবীর ভাষায়: তাদের পুনরুত্থান আর জীবনদান ঘটেছিল একটি আওয়াজে। সা'দী একে বলেন 'আল-বা'সাতু মিনাল কুবূর', কবর থেকে ওঠানো। মুয়াসসার একই কথা সাদামাটাভাবে বলে: কবর থেকে পুনরুত্থান ছিল শিঙ্গায় একটিমাত্র ফুঁকের ফল, আর কিছু নয়।"
+          },
+          {
+            "en": "The agreement matters more than any single gloss. What the deniers doubted was this very return, the dead brought back to life; it is the subject of the sentence, and all it is said to amount to is a single cry. The difficulty lies in the mind of whoever measures it by human means. On Allah's side the event is a single sound. How the word sayhatan was read, in the accusative or the nominative, at-Tabari says he explained earlier and will not repeat; the article on 36:29 sets out that difference.",
+            "bn": "কোনো একক ব্যাখ্যার চেয়ে এই মিলটাই বেশি গুরুত্বপূর্ণ। অস্বীকারকারীরা যা নিয়ে সন্দেহ করত, তা ঠিক এই ফিরে আসা, মৃতকে আবার জীবিত করা। বাক্যের কর্তা সেটাই, আর তার পরিচয় দেওয়া হয়েছে কেবল একটিমাত্র আওয়াজ বলে। কঠিন মনে হয় তার কাছে, যে মানুষের সাধ্য দিয়ে একে মাপে। আল্লাহর দিক থেকে ঘটনাটা একটা আওয়াজ মাত্র। 'সাইহাতান' শব্দটি যবর দিয়ে পড়া হবে না পেশ দিয়ে, সে মতভেদ তাবারী আগেই ব্যাখ্যা করেছেন বলে জানান, এখানে আর তার পুনরাবৃত্তি করেন না। ৩৬:২৯ আয়াতের প্রবন্ধে সেই মতভেদ বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Third Blowing or Last",
+          "bn": "তৃতীয় ফুঁক, নাকি শেষ ফুঁক"
+        },
+        "p": [
+          {
+            "en": "Which blast is this? The commentators consulted for this verse name it, though not in the same terms. At-Tabari calls it the third blowing in the Horn. Al-Baghawi calls it the last blowing. As-Sa'di says it is the blast Israfil (AS) blows in the Horn, at which the bodies come to life, and al-Muyassar speaks only of a single blowing in the horn. Whether the blowings are two or three is a question the 36:51 article already lays out, with al-Qurtubi and Ibn Kathir on opposite sides. It is not settled here, and this verse does not number the blast.",
+            "bn": "এ কোন আওয়াজ? এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, সেগুলো এর নাম বলে, তবে একই ভাষায় নয়। তাবারী একে বলেন শিঙ্গার তৃতীয় ফুঁক। বাগাভী বলেন শেষ ফুঁক। সা'দী বলেন, এ সেই ফুঁক যা ইসরাফীল (আঃ) শিঙ্গায় দেবেন, আর তাতে দেহগুলো জীবিত হয়ে উঠবে। মুয়াসসার শুধু শিঙ্গায় একটিমাত্র ফুঁকের কথা বলে। ফুঁক মোট দুটি না তিনটি, সে প্রশ্ন ৩৬:৫১ আয়াতের প্রবন্ধে আগেই তোলা হয়েছে, যেখানে কুরতুবী আর ইবন কাসীর দুই বিপরীত দিকে। এখানে তার মীমাংসা করা হচ্ছে না, আর এ আয়াতও আওয়াজটির কোনো ক্রমিক সংখ্যা দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi gives the cry a voice. He identifies it with a call that Israfil (AS) addresses to the dead, and he gives no chain or source for its wording, so it is mentioned here and not quoted. None of the commentaries consulted for this verse attaches a hadith to it, and none is added here.",
+            "bn": "কুরতুবী আওয়াজটিকে কণ্ঠ দেন। তাঁর মতে এটি ইসরাফীল (আঃ)-এর একটি ডাক, যা তিনি মৃতদের উদ্দেশে দেবেন। তবে সেই ডাকের ভাষার পক্ষে তিনি কোনো সনদ বা সূত্র উল্লেখ করেন না, তাই এখানে কেবল তার উল্লেখ রইল, উদ্ধৃতি নয়। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এখানেও কোনো হাদীস যোগ করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cry That Is Heard",
+          "bn": "যে ডাক কানে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ties the verse to another. This, he says, is the meaning of the words yawma yasma'una as-sayhata bil-haqqi, dhalika yawmu al-khuruj: the Day they hear the blast in truth, that is the Day of coming forth (50:42). He then adds the phrase muhti'ina ila ad-da'i, hastening towards the caller, words found in 54:8, and says it will be treated where it comes. Read beside these, the cry of 36:53 is more than a noise that wakes. It is heard, and it is answered by movement towards the Caller.",
+            "bn": "কুরতুবী আয়াতটিকে আরেকটি আয়াতের সঙ্গে জুড়ে দেন। তিনি বলেন, এটাই এ বাণীর অর্থ: ইয়াওমা ইয়াসমাঊনাস সাইহাতা বিলহাক্ক, যালিকা ইয়াওমুল খুরূজ, যেদিন তারা সত্যিই সেই আওয়াজ শুনবে, সেদিনই বেরিয়ে আসার দিন (৫০:৪২)। এরপর তিনি যোগ করেন 'মুহতিঈনা ইলাদ দাঈ', আহ্বানকারীর দিকে ছুটে চলা, যে শব্দগুলো আছে ৫৪:৮ আয়াতে, আর বলেন, যথাস্থানে এর আলোচনা আসবে। এগুলোর পাশে রেখে পড়লে ৩৬:৫৩-এর আওয়াজ কেবল ঘুম ভাঙানোর শব্দ থাকে না। সে আওয়াজ কানে পৌঁছায়, আর তার জবাব আসে আহ্বানকারীর দিকে ছুটে চলার মধ্য দিয়ে।"
+          },
+          {
+            "en": "Among the parallels Ibn Kathir lines up here is 17:52: yawma yad'ukum fa-tastajibuna bi-hamdihi wa-tazunnuna in labithtum illa qalilan, on the Day He calls you, you will respond with His praise, and you will think you stayed but a little. What the pairing brings out is that the cry carries its answer within it. No one it calls stays where he lies. And whatever time lay behind them shrinks, in the minds of those who answer, to a little while.",
+            "bn": "ইবন কাসীর এখানে যে সমান্তরাল আয়াতগুলো পাশাপাশি সাজান, তার একটি ১৭:৫২: ইয়াওমা ইয়াদঊকুম ফাতাসতাজীবূনা বিহামদিহী ওয়াতাযুন্নূনা ইল লাবিসতুম ইল্লা কালীলা, যেদিন তিনি তোমাদের ডাকবেন, আর তোমরা তাঁর প্রশংসা করতে করতে সাড়া দেবে, আর ভাববে, খুব অল্প সময়ই তোমরা ছিলে। এই জোড়া থেকে বোঝা যায়, আওয়াজের ভেতরেই তার জবাব লুকিয়ে আছে। যাকে ডাকা হয়, সে যেখানে শুয়ে ছিল সেখানে আর পড়ে থাকে না। আর পেছনে ফেলে আসা সময়টুকু সাড়াদানকারীর মনে ছোট হতে হতে অল্প কিছুক্ষণে এসে ঠেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Command Is Enough",
+          "bn": "একটি হুকুমই যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's first parallel is 79:13 and 79:14: fa-innama hiya zajratun wahidatun, fa-idha hum bis-sahirah, it will be but a single shout, and at once they are on the face of the earth. The two passages are built alike: a single sound named with wahidah, then fa-idha hum, and at once they. What differs is the word for the sound and where they find themselves. In Surat an-Nazi'at it is a zajrah, and they are on the open surface; here it is a sayhah, and the place is ladayna, before Us.",
+            "bn": "ইবন কাসীরের প্রথম সমান্তরাল ৭৯:১৩ ও ৭৯:১৪: ফাইন্নামা হিয়া যাজরাতুও ওয়াহিদাহ, ফাইযা হুম বিসসাহিরাহ, সে তো কেবল একটা বিকট হাঁক, আর তখনই তারা ভূপৃষ্ঠের উপর। দুটি জায়গার গড়ন একই রকম। প্রথমে 'ওয়াহিদাহ' বিশেষণসহ একটি আওয়াজ, তারপর 'ফাইযা হুম', আর তখনই তারা। তফাত শুধু আওয়াজের নামে, আর তারা নিজেদের কোথায় দেখতে পায় তাতে। সূরা নাযিআতে আওয়াজটি 'যাজরা', আর তারা খোলা ভূপৃষ্ঠে। এখানে তা 'সাইহা', আর জায়গাটি 'লাদাইনা', আমার সামনে।"
+          },
+          {
+            "en": "His second is 16:77, which al-Qurtubi also cites on this verse: wa ma amru as-sa'ati illa ka-lamhi al-basari aw huwa aqrab, and the matter of the Hour is but as a glance of the eye, or nearer still. Then Ibn Kathir sums up in his own words: We command them a single command, and at once all of them are present. The weight falls on the command rather than on the instrument. Whatever the blast is, it is an order, and every one it reaches obeys it without delay.",
+            "bn": "তাঁর দ্বিতীয় সমান্তরাল ১৬:৭৭, যা কুরতুবীও এ আয়াতের আলোচনায় আনেন: ওয়ামা আমরুস সাআতি ইল্লা কালামহিল বাসারি আও হুয়া আকরাব, কিয়ামতের ব্যাপার তো চোখের পলকের মতো, বরং তার চেয়েও কাছে। এরপর ইবন কাসীর নিজের ভাষায় সারকথা বলেন: আমি তাদের একটিমাত্র হুকুম দিই, আর তখনই সবাই হাজির। জোর পড়ে হুকুমের ওপর, উপকরণের ওপর নয়। আওয়াজটি যা-ই হোক, তা একটা আদেশ, আর যার কাছে তা পৌঁছায়, সে-ই দেরি না করে তা মেনে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One Left Behind",
+          "bn": "একজনও পেছনে পড়ে না"
+        },
+        "p": [
+          {
+            "en": "Fa-idha hum jami'un: and at once they are all. At-Tabari glosses jami'un as mujtami'un, gathered together, and ends his gloss of the phrase with a plain sentence: not one of them stays away from it. As-Sa'di widens the circle as far as it goes: the first and the last, mankind and jinn. Al-Muyassar says jami' al-khalq, the whole of creation. Al-Qurtubi parses the clause: hum after fa-idha is the subject, jami' is its predicate, an indefinite noun, and muhdarun is a description attached to it.",
+            "bn": "ফাইযা হুম জামীউন: আর তখনই তারা সবাই। তাবারী 'জামীউন'-এর অর্থ করেন 'মুজতামিঊন', একত্র জড়ো হওয়া, আর বাক্যাংশটির ব্যাখ্যা শেষ করেন সাদামাটা একটি বাক্যে: তাদের একজনও সেখান থেকে পিছিয়ে থাকবে না। সা'দী বৃত্তটাকে যতদূর যায় ততদূর ছড়িয়ে দেন: আগের ও পরের সবাই, মানুষ ও জিন। মুয়াসসার বলে 'জামীউল খালক', গোটা সৃষ্টি। কুরতুবী বাক্যাংশটির ব্যাকরণ খুলে দেখান: 'ফাইযা'-র পরে 'হুম' উদ্দেশ্য, 'জামী' তার বিধেয়, একটি অনির্দিষ্ট বিশেষ্য, আর 'মুহদারূন' তারই বিশেষণ।"
+          },
+          {
+            "en": "Put simply, what the clause tells about them is that they are all of them, without remainder, and that this whole company is brought present. No exception is carved out for the powerful, the forgotten or the far away. The sura has said this before in nearly the same words, wa in kullun lamma jami'un ladayna muhdarun, and all of them will be brought present before Us (36:32). There it was a statement, coming after the reminder of generations destroyed before them; here the statement becomes a scene.",
+            "bn": "সোজা কথায়, বাক্যাংশটি তাদের সম্পর্কে জানায়: তারা সবাই, কেউ বাকি নেই, আর এই গোটা দলকে হাজির করা হয়। ক্ষমতাবান, বিস্মৃত বা দূরের, কারও জন্য কোনো ব্যতিক্রম রাখা নেই। সূরাটি প্রায় একই শব্দে কথাটা আগেও বলেছে: ওয়া ইন কুল্লুল লাম্মা জামীউল লাদাইনা মুহদারূন, আর তাদের সবাইকে আমার সামনে হাজির করা হবে (৩৬:৩২)। সেখানে কথাটা এসেছিল একটি ঘোষণা হিসেবে, আগের ধ্বংস হওয়া প্রজন্মগুলোর কথা মনে করিয়ে দেওয়ার পর। এখানে সেই ঘোষণাই রূপ নিয়েছে দৃশ্যে।"
+          },
+          {
+            "en": "This is the part of the verse a reader is most tempted to apply to someone else. The ones speaking in 36:52 are the deniers of the passage, but as-Sa'di reads jami' as the first and the last, and al-Muyassar as the whole of creation. Whoever follows the scene is therefore already inside the crowd it pictures. Whoever reads about the gathering will be among the gathered, and the verse leaves no way to miss it.",
+            "bn": "আয়াতের এই অংশটাকেই পাঠক সবচেয়ে সহজে অন্যের গায়ে চাপাতে চায়। ৩৬:৫২ আয়াতে যারা কথা বলছে, তারা এই প্রসঙ্গের অস্বীকারকারী। কিন্তু সা'দী 'জামী' শব্দে পড়েন আগের ও পরের সবাইকে, আর মুয়াসসার পড়ে গোটা সৃষ্টিকে। তাহলে যে পাঠক দৃশ্যটি পড়ছেন, তিনি আগে থেকেই সেই ভিড়ের ভেতরে। সমাবেশের কথা যিনি পড়েন, তাঁকেও সেখানে জড়ো করা হবে। আয়াত কথাটা এমনভাবে বলে যে চোখ এড়ানোর উপায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought to the Station",
+          "bn": "হিসাবের জায়গায় হাজির"
+        },
+        "p": [
+          {
+            "en": "Muhdarun is passive: they do not simply arrive, they are made present. At-Tabari says what the presence is for: they are gathered before Us, already brought, and made to witness mawqif al-'ard wa-l-hisab, the station of review and reckoning. Al-Qurtubi gives the meaning of muhdarun as majmu'un uhdiru mawqif al-hisab, assembled and brought to the place of reckoning. As-Sa'di names the purpose: so that they may be reckoned for their deeds. Al-Muyassar uses another word, mathilun, standing in attendance, for reckoning and recompense.",
+            "bn": "'মুহদারূন' কর্মবাচ্য: তারা নিজেরা এসে পৌঁছায় না, তাদের হাজির করানো হয়। এই হাজিরা কিসের জন্য, তাবারী তা খুলে বলেন: তারা আমার সামনে জড়ো, তাদের আনা হয়ে গেছে, আর তাদের উপস্থিত করানো হয়েছে 'মাওকিফুল আরদি ওয়াল হিসাব'-এ, পেশ ও হিসাবের জায়গায়। কুরতুবী 'মুহদারূন'-এর অর্থ দেন 'মাজমূঊনা উহদিরূ মাওকিফাল হিসাব', জড়ো করে হিসাবের জায়গায় আনা। সা'দী উদ্দেশ্যটা বলে দেন: যাতে তাদের আমলের হিসাব নেওয়া হয়। মুয়াসসার অন্য একটি শব্দ ব্যবহার করে, 'মাসিলূন', অর্থাৎ হাজির হয়ে দাঁড়িয়ে থাকা, হিসাব ও প্রতিদানের জন্য।"
+          },
+          {
+            "en": "Ladayna, before Us, fixes where the gathering ends. In 36:51 the risen were seen hurrying from their graves to their Lord; this verse names where the hurrying stops. The two descriptions do not compete. They hasten, and they are brought: the movement is theirs, while the summons and the arrival belong to Him. The word ladayna also changes what the gathering is. It is not a crowd assembling for its own purposes in an open field, but servants standing in the presence of the Lord who will review them.",
+            "bn": "'লাদাইনা', আমার সামনে, শব্দটি ঠিক করে দেয় সমাবেশ কোথায় গিয়ে থামে। ৩৬:৫১ আয়াতে দেখা গেছে, জেগে ওঠা মানুষেরা কবর থেকে তাদের রবের দিকে ছুটে চলেছে। এ আয়াত জানায়, সেই ছোটা কোথায় গিয়ে শেষ হয়। দুটি বর্ণনায় কোনো বিরোধ নেই। তারা ছোটে, আবার তাদের আনাও হয়। চলাটা তাদের, কিন্তু ডাক আর পৌঁছে দেওয়া, দুটোই তাঁর হাতে। 'লাদাইনা' শব্দটি সমাবেশের চেহারাও বদলে দেয়। এ কোনো খোলা মাঠে নিজেদের কাজে জড়ো হওয়া ভিড় নয়। এ হলো বান্দাদের সমাবেশ, যারা দাঁড়িয়ে আছে সেই রবের সামনে, যিনি তাদের হিসাব নেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Cry Comes",
+          "bn": "ডাক আসার আগেই"
+        },
+        "p": [
+          {
+            "en": "The scene is told about the deniers of this passage, those who in 36:48 demanded to know when the promise would come and in 36:52 woke to find it true. The verse describes what it describes: a gathering of all, and the dismay of those who had denied it. It licenses nothing against any living person or community, and it gives no one the right to point at a neighbour and place him among the dismayed. Every one is brought, the verse says, and that includes whoever is reading it.",
+            "bn": "দৃশ্যটি এই প্রসঙ্গের অস্বীকারকারীদের নিয়ে, যারা ৩৬:৪৮ আয়াতে চ্যালেঞ্জের সুরে জানতে চেয়েছিল ওয়াদা কবে আসবে, আর ৩৬:৫২ আয়াতে জেগে উঠে দেখল, তা সত্যি। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: সবার সমাবেশ, আর যারা তা অস্বীকার করেছিল তাদের হতভম্ব দশা। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীর দিকে আঙুল তুলে তাকে ওই হতভম্বদের দলে ফেলার অধিকারও কাউকে দেয় না। আয়াত বলছে, প্রত্যেককে আনা হবে, একজনও বাদ নয়, আর যিনি এখন পড়ছেন তিনিও তার মধ্যে আছেন।"
+          },
+          {
+            "en": "What the verse leaves to the reader is the time before the cry. The question of 36:52, who has raised us, belongs to people for whom the raising came as a shock. The verse that answers them shows that there was never any difficulty in it, only a single cry. The verse after it, 36:54, opens with fa-l-yawma, so today, and declares that no soul will be wronged in anything. Whatever a person hopes to have set right must be set right before that today begins, while the gathering is still a promise and not yet a scene.",
+            "bn": "আয়াত পাঠকের হাতে ছেড়ে দেয় আওয়াজ আসার আগের সময়টুকু। ৩৬:৫২ আয়াতের প্রশ্ন, কে আমাদের ওঠাল, তাদের মুখের কথা, যাদের কাছে ওঠানোটা এসেছিল আচমকা আঘাতের মতো। তাদের জবাবে পরের আয়াত দেখায়, এতে কোনো কষ্টই ছিল না, ছিল কেবল একটিমাত্র আওয়াজ। তার পরের আয়াত, ৩৬:৫৪, শুরু হয় 'ফালইয়াওমা' দিয়ে, অর্থাৎ আজ, আর ঘোষণা করে, কারও প্রতি এতটুকু জুলুম করা হবে না। কেউ যা কিছু শুধরে নিতে চায়, তা শুধরাতে হবে সেই 'আজ' শুরু হওয়ার আগেই, যখন সমাবেশ এখনো একটা ওয়াদা, দৃশ্য হয়ে ওঠেনি।"
+          },
+          {
+            "en": "One cry is enough for Allah to gather the first and the last. That is a sobering thought, and also a merciful one, because the verse that shows how easily He gathers comes right after the reply that He told people beforehand: this is what the Most Merciful promised, and the messengers told the truth. A reader who believes the messengers now need not be caught off guard later. To live as one who will be brought present is to live already knowing the place, the company and the question.",
+            "bn": "আগের ও পরের সবাইকে জড়ো করতে আল্লাহর জন্য একটিমাত্র আওয়াজই যথেষ্ট। কথাটা মনকে ভারী করে, আবার এতে রহমতও আছে। কারণ যে আয়াত দেখায় তিনি কত সহজে জড়ো করেন, তার ঠিক আগেই আছে সেই জবাব, যা জানায় তিনি আগেভাগে খবর দিয়ে রেখেছিলেন: এ তো তা-ই, যার ওয়াদা দয়াময় দিয়েছিলেন, আর রাসূলগণ সত্যই বলেছিলেন। যে পাঠক এখনই রাসূলদের কথা বিশ্বাস করেন, পরে তাঁকে আচমকা ধরা পড়তে হবে না। যাকে হাজির করা হবে, তার মতো করে বাঁচা মানে আগে থেকেই জেনে রাখা, জায়গাটা কোথায়, সঙ্গে কারা থাকবে, আর প্রশ্নটা কী।"
+          }
+        ]
+      }
+    ]
+  },
   "36:55": {
     "sections": [
       {

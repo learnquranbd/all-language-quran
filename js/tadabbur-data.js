@@ -52049,6 +52049,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The sun runs only where, and for as long as, Allah has measured for it. Live within His measure, remembering that your own course is also running toward its resting place.",
     "lessonBn": "আল্লাহ যেখানে যতদিন মেপে দিয়েছেন, সূর্য কেবল ততটুকুই চলে। আপনিও তাঁর বেঁধে দেওয়া মাপের ভেতরে চলুন, আর মনে রাখুন, আপনার পথও ছুটে চলেছে তার বিশ্রামস্থলের দিকে।"
+  },
+  "36:53": {
+    "reflectionEn": "The raised dead have just asked who woke them from their sleeping place, and they have been reminded of a promise they ignored. Then the verse says how much it took: one cry, nothing more, and at once every one of them stands before Allah. No crowd is too large and no one is overlooked. The rising the deniers doubted takes a single cry. The verse does not say they arrive; it says they are brought. On that Day attendance is not a choice. What is still my choice is how I come: what I carry with me, what I have already set right, and whom I have wronged without yet making amends.",
+    "reflectionBn": "কবর থেকে উঠে আসা মানুষগুলো এইমাত্র জিজ্ঞেস করেছে, ঘুমের জায়গা থেকে কে আমাদের ওঠাল? জবাবে তাদের মনে করিয়ে দেওয়া হয়েছে সেই ওয়াদার কথা, যার দিকে তারা কখনো কান দেয়নি। এরপর আয়াত জানায়, এর জন্য কতটুকু লেগেছে: একটিমাত্র আওয়াজ, এর বেশি কিছু নয়। আর সঙ্গে সঙ্গে সবাই আল্লাহর সামনে দাঁড়িয়ে। ভিড় যত বড়ই হোক, কেউ বাদ পড়ে না। যে পুনরুত্থান নিয়ে অস্বীকারকারীরা সন্দেহ করত, তার জন্য লাগে কেবল একটা ডাক। আয়াত বলে না যে তারা নিজেরা এসে পৌঁছায়। বলে, তাদের হাজির করা হয়। সেদিন হাজির হওয়া কারও ইচ্ছার ওপর নির্ভর করে না। আমার হাতে এখনো যা আছে, তা হলো কীভাবে যাব: সঙ্গে কী নিয়ে যাব, কী আগেই শুধরে নিয়েছি, আর কার ওপর অন্যায় করে এখনো তার কাছে মাফ চাইনি।",
+    "pointsEn": [
+      "The verse says all of them, with no one left behind. Is there a part of my life I treat as though it will never be brought forward?",
+      "Those who were raised asked who woke them, as if taken by surprise. What do I know is coming that I still live as though it might not?",
+      "Whom would I least like to stand beside on that Day, because of a wrong I have not yet put right?",
+      "When the rising of the dead seems hard to imagine, am I measuring it by my own power or by His?",
+      "If my attendance is certain, what would I want to have already done before the cry comes?"
+    ],
+    "pointsBn": [
+      "আয়াত বলছে, তারা সবাই, একজনও পেছনে পড়ে থাকে না। আমার জীবনের এমন কোনো অংশ কি আছে, যাকে আমি ভাবি কখনো সামনে আনা হবে না?",
+      "যাদের ওঠানো হলো, তারা অবাক হয়ে জিজ্ঞেস করল, কে আমাদের জাগাল? যা আসছে বলে আমি জানি, তা যেন আসবেই না, এমনভাবে কি এখনো চলছি?",
+      "সেদিন কার পাশে দাঁড়াতে আমার সবচেয়ে বেশি অস্বস্তি হবে, এমন কোনো অন্যায়ের কারণে যা এখনো শুধরে নিইনি?",
+      "মৃতদের আবার জীবিত হওয়ার কথা যখন কল্পনা করা কঠিন লাগে, তখন কি আমি তা মাপছি নিজের সাধ্য দিয়ে, নাকি তাঁর কুদরত দিয়ে?",
+      "আমার হাজিরা যদি নিশ্চিতই হয়, তবে সেই ডাক আসার আগে কোন কাজটা সেরে রাখতে চাই?"
+    ],
+    "lessonEn": "One cry will bring every human being before Allah, and none will be missing. Prepare now for the one meeting that no one can skip.",
+    "lessonBn": "একটিমাত্র ডাকে প্রত্যেক মানুষকে আল্লাহর সামনে হাজির করা হবে, একজনও বাদ পড়বে না। যে সাক্ষাৎ কেউ এড়াতে পারবে না, তার জন্য এখনই প্রস্তুত হোন।"
   }
 };
 
