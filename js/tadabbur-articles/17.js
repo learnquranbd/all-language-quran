@@ -295,6 +295,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Then, After the Searched Homes",
+          "bn": "তল্লাশির পরে, তারপর"
+        },
+        "p": [
+          {
+            "en": "Thumma radadna lakumu l-karrata 'alayhim: then We gave back to you the turn against them. In Arabic the whole verse is eleven words, and it comes straight after 17:5, where servants of Allah of terrible might were sent against the Children of Israel and went searching through their homes. Before that, 17:4 had told them in their Book that they would cause corruption on the earth twice. This verse tells what followed the first punishment. It is not a second disaster but a reversal, and it comes in three parts.",
+            "bn": "ছুম্মা রাদাদনা লাকুমুল কাররাতা আলাইহিম: তারপর আমি তাদের বিরুদ্ধে পাল্টা জয় তোমাদের ফিরিয়ে দিলাম। আরবিতে পুরো আয়াতটি ১১টি শব্দের। এর ঠিক আগে ১৭:৫, যেখানে প্রবল যুদ্ধশক্তির অধিকারী আল্লাহর কিছু বান্দাকে বনী ইসরাঈলের বিরুদ্ধে পাঠানো হয়, আর তারা ঘরে ঘরে ঢুকে তল্লাশি চালায়। তারও আগে ১৭:৪ তাদের কিতাবেই জানিয়ে রেখেছিল যে তারা পৃথিবীতে দুবার বিপর্যয় ঘটাবে। প্রথম শাস্তির পর কী ঘটল, এ আয়াত সেটাই বলে। নতুন কোনো বিপদ নয়, বরং পাশা উল্টে যাওয়া। আর সেই পরিবর্তন আসে তিনটি ধাপে।"
+          },
+          {
+            "en": "The three parts are the turn itself, a reinforcement with wealth and sons, and a greater number of those who rally to them. The opening word, thumma, then, sets the reversal after the defeat; the verse does not say how long after. Who the invaders of 17:5 were belongs to that verse: Ibn Kathir records Sennacherib, king of Mosul, from Sa'id ibn Jubayr, and Nebuchadnezzar of Babylon from him and from others. This article leaves that question where it stands and stays with what came back.",
+            "bn": "তিনটি ধাপ হলো: পাল্টা জয়, ধন-সম্পদ আর সন্তান দিয়ে মদদ, আর ডাকে সাড়া দেওয়া লোকের সংখ্যা বাড়িয়ে দেওয়া। শুরুর শব্দ ছুম্মা, মানে তারপর। পরাজয়ের পরে এই পালাবদল, তবে কতদিন পরে তা আয়াত বলে না। ১৭:৫-এর আক্রমণকারী কারা ছিল, সে প্রশ্ন ওই আয়াতের। ইবন কাসীর সাঈদ ইবন জুবাইর থেকে মসুলের রাজা সানহারীবের নাম আনেন, আর তাঁর ও অন্যদের থেকে বাবিলের বুখতনাসরের নাম। এ প্রবন্ধ সে প্রশ্ন সেখানেই রেখে দিয়ে থাকবে যা ফিরে এল তার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Karra, the Turn Returned",
+          "bn": "কাররা: ফিরে আসা পালা"
+        },
+        "p": [
+          {
+            "en": "Al-karra is a turning back, a charge renewed after retreat. Al-Qurtubi glosses it as ad-dawla wa-r-raj'a, the turn of fortune and the return, and al-Baghawi gives the same two words in the other order. At-Tabari paraphrases the clause with another verb: adalnakum, We gave you the turn, O Children of Israel, over the people Allah had described as sent against you. The Muyassar puts it plainly: We gave back to you the upper hand and the dominance over your enemies who had been set over you.",
+            "bn": "কাররা মানে ফিরে আসা, পিছু হটার পর আবার আক্রমণ। কুরতুবী এর অর্থ করেন আদ-দাওলা ওয়ার-রাজআ, অর্থাৎ পালাবদল আর ফিরে আসা। বাগাভীও একই দুটি শব্দ আনেন, শুধু উল্টো ক্রমে। তাবারী পুরো বাক্যটা অন্য ক্রিয়া দিয়ে বোঝান: আদালনাকুম। হে বনী ইসরাঈল, যে জাতিকে তোমাদের বিরুদ্ধে পাঠানোর কথা আল্লাহ বলেছেন, তাদের উপর পালা আমি তোমাদের হাতে দিলাম। মুয়াসসার সোজা ভাষায় বলে: যে শত্রুদের তোমাদের উপর চাপিয়ে দেওয়া হয়েছিল, তাদের উপর বিজয় আর প্রাধান্য আমি তোমাদের ফিরিয়ে দিলাম।"
+          },
+          {
+            "en": "As-Sa'di says what the turn meant on the ground: over those who had been set upon you, so that you drove them out of your homes. At-Tabari also records two of the early commentators on the phrase. Ibn Zayd said it was for the Children of Israel, after the defeat had happened and the others had withdrawn from them. Qatadah, by Ma'mar's chain, restates it: then the turn was given back to the Children of Israel. Al-Qurtubi's word raj'a, return, sits well with the verb radadna: what comes back is something once held and lost.",
+            "bn": "মাঠের বাস্তবতায় এ পালাবদলের মানে কী, সা'দী তা বলে দেন: যাদের তোমাদের উপর চাপিয়ে দেওয়া হয়েছিল, তাদের উপর জয়, ফলে তোমরা তাদের নিজেদের ঘরবাড়ি থেকে তাড়িয়ে দিলে। তাবারী এ বাক্যের উপর দুজন প্রাচীন মুফাসসিরের কথাও আনেন। ইবন যায়দ বলেছেন, এটা বনী ইসরাঈলের জন্য, পরাজয় ঘটে যাওয়ার পর, যখন অন্যরা তাদের ছেড়ে চলে গিয়েছিল। মা'মারের সূত্রে কাতাদাহ কথাটা আবার বলেন: তারপর পালা ফিরিয়ে দেওয়া হলো বনী ইসরাঈলকে। কুরতুবীর শব্দ রাজআ, ফিরে আসা, রাদাদনা ক্রিয়ার সঙ্গে মিলে যায়। যা ফিরে আসে, তা একসময় হাতে ছিল, তারপর হারিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Accounts of the Reversal",
+          "bn": "পালাবদলের তিন বিবরণ"
+        },
+        "p": [
+          {
+            "en": "How did the turn come? The verse does not say, and at-Tabari lists the accounts he says he gave earlier in his commentary with their chains. In as-Suddi's account, the Children of Israel raided the invaders, took from them, and rescued what was in their hands. In the account of others, the king who had raided them released the captives he held and gave back the wealth he had taken from them, with no fighting at all. These are two different pictures: one a victory won in battle, the other a release granted without one.",
+            "bn": "পালা ঘুরল কীভাবে? আয়াত তা বলে না। তাবারী এখানে সেই বিবরণগুলোর তালিকা দেন, যেগুলো তাঁর কথায় তিনি তাফসীরের আগের অংশে সনদসহ এনেছেন। সুদ্দীর বিবরণে বনী ইসরাঈল নিজেরাই আক্রমণকারীদের উপর হামলা চালায়, তাদের কাছ থেকে মাল নেয়, আর তাদের হাতে যা ছিল তা উদ্ধার করে। অন্য একদল বলেন, যে রাজা তাদের উপর হামলা করেছিল, সে নিজেই বন্দীদের ছেড়ে দেয় আর লুট করা সম্পদ ফিরিয়ে দেয়, কোনো লড়াই ছাড়াই। দুটি ছবি একেবারে আলাদা। একটিতে যুদ্ধে জেতা বিজয়, অন্যটিতে যুদ্ধ ছাড়াই পাওয়া মুক্তি।"
+          },
+          {
+            "en": "At-Tabari lists a third view, from Ibn Abbas by a chain through 'Atiyya, that ties the turn to the fall of Jalut; it is mentioned here as a report he records, and nothing below rests on it. Qatadah, on the verse's last clause, places the growth in numbers in the time of Dawud (AS). Al-Qurtubi gives the options in one line: it is said that this came about by Dawud's killing of Jalut, or by the killing of another, according to the disagreement over who killed them.",
+            "bn": "তাবারী তৃতীয় একটি মতও তালিকায় রাখেন। আতিয়্যার সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণিত এ মত পালাবদলকে জালূতের পতনের সঙ্গে যুক্ত করে। এখানে শুধু এটুকু উল্লেখ করা হলো যে তাবারী এ বর্ণনা এনেছেন, এর উপর আর কিছু দাঁড় করানো হবে না। আয়াতের শেষ অংশের ব্যাখ্যায় কাতাদাহ সংখ্যা বাড়ার ঘটনাকে দাঊদ (আঃ)-এর যুগে রাখেন। কুরতুবী সম্ভাবনাগুলো এক লাইনে বলেন: বলা হয়েছে, এটা ঘটেছিল দাঊদের হাতে জালূত নিহত হওয়ার মাধ্যমে, কিংবা অন্য কারও হাতে নিহত হওয়ার মাধ্যমে। কে তাদের হত্যা করেছিল, সে বিষয়ে মতভেদ রয়েছে।"
+          },
+          {
+            "en": "The commentators do not settle it, and neither does this article. A raid, a release, or a later victory in Dawud's time: each fits the words, and each leaves the same thing in view. The verse gives three verbs, and Allah is the speaker in all of them: radadna, We gave back; amdadnakum, We reinforced you; ja'alnakum, We made you. Whatever the human means were, the grammar keeps the giver at the centre of the restoration.",
+            "bn": "মুফাসসিররা বিষয়টার মীমাংসা করেননি, এ প্রবন্ধও করবে না। হামলা, মুক্তি, কিংবা পরে দাঊদ (আঃ)-এর যুগের বিজয়, প্রতিটিই আয়াতের শব্দে খাপ খায়। আর প্রতিটিতেই একই জিনিস চোখের সামনে থাকে। আয়াতে তিনটি ক্রিয়া, আর তিনটিতেই বক্তা আল্লাহ: রাদাদনা, আমি ফিরিয়ে দিলাম; আমদাদনাকুম, আমি তোমাদের মদদ দিলাম; জাআলনাকুম, আমি তোমাদের বানালাম। মানুষের উপায় যা-ই হোক, বাক্যের গঠন দাতাকেই ফিরিয়ে দেওয়ার কেন্দ্রে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Turn Came",
+          "bn": "পালা ঘুরল কেন"
+        },
+        "p": [
+          {
+            "en": "The verse names the gift and not its cause, but the commentators name the cause. Al-Qurtubi writes, right after his gloss of al-karra: that was when you repented and obeyed. He comes back to it at the end of his comment: after this first event they became more closely drawn together and better in their condition, as a recompense from Allah for their return to obedience. The Muyassar and as-Sa'di close with the same words: and that was because of your doing good and your humbling yourselves before Allah.",
+            "bn": "আয়াত দানের কথা বলে, কারণের কথা বলে না। কারণটা বলেন মুফাসসিররা। কাররার অর্থ বলার ঠিক পরেই কুরতুবী লেখেন: এটা হয়েছিল যখন তোমরা তওবা করেছিলে আর আনুগত্য করেছিলে। ব্যাখ্যার শেষে তিনি আবার সে কথায় ফেরেন। প্রথম এ ঘটনার পর তারা আরও ঐক্যবদ্ধ হয়, অবস্থাও ভালো হয়। এটা ছিল আনুগত্যে ফিরে আসার জন্য আল্লাহর পক্ষ থেকে প্রতিদান। মুয়াসসার আর সা'দী দুজনেই একই কথায় শেষ করেন: আর এটা হয়েছিল তোমাদের সৎকর্ম আর আল্লাহর সামনে তোমাদের বিনয়ের কারণে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 17:4 to 17:7 together, frames it as a rule set for them: they would prosper in both worlds as long as they obeyed Allah, and whenever they turned from the faith they would be humbled at the hands of enemies. It adds that on both occasions, when they repented and resolved not to go near their misdeeds again, Allah restored their country, their wealth and their children. So the hinge of 17:6 is a return. They came back to obedience, and the turn came back to them.",
+            "bn": "মাআরিফুল কুরআন ১৭:৪ থেকে ১৭:৭ পর্যন্ত একসঙ্গে আলোচনা করে বিষয়টাকে তাদের জন্য বেঁধে দেওয়া এক নিয়ম হিসেবে দেখায়। যতদিন তারা আল্লাহর আনুগত্য করবে, দুনিয়া ও আখিরাত দুটোতেই সফল হবে। আর যখনই দ্বীন থেকে সরে যাবে, শত্রুর হাতে লাঞ্ছিত হবে। মাআরিফ আরও বলে, দুবারই যখন তারা তওবা করেছে আর ওই সব গুনাহর কাছে না যাওয়ার সংকল্প করেছে, আল্লাহ তাদের দেশ, সম্পদ আর সন্তান ফিরিয়ে দিয়েছেন। তাই ১৭:৬-এর কবজা হলো ফিরে আসা। তারা আনুগত্যে ফিরেছিল, পালাও তাদের দিকে ফিরে এসেছিল।"
+          },
+          {
+            "en": "The next verse makes the link plain for every reader. 17:7 opens: if you do good, you do good for yourselves, and if you do evil, it is against yourselves. Read in order, the three verses run from punishment to restoration to a principle about the self. That principle is spoken to the people who have just been restored, not to the invaders. The enemy fades from view, and what remains in front of the restored people is their own conduct.",
+            "bn": "পরের আয়াত এ সংযোগ সব পাঠকের সামনে খুলে দেয়। ১৭:৭ শুরু হয় এভাবে: তোমরা ভালো করলে নিজেদের জন্যই ভালো করবে, আর মন্দ করলে তা নিজেদেরই বিরুদ্ধে। পরপর পড়লে তিনটি আয়াতের ধারা দাঁড়ায় শাস্তি, তারপর ফিরিয়ে দেওয়া, তারপর নিজের সম্পর্কে এক মূলনীতি। মূলনীতিটা বলা হচ্ছে সদ্য ফিরে পাওয়া লোকদের, আক্রমণকারীদের নয়। শত্রু তখন চোখের আড়ালে চলে যায়। যারা সব ফিরে পেল, তাদের সামনে থাকে শুধু নিজেদের আমল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reinforced With Wealth and Sons",
+          "bn": "সম্পদ আর সন্তানে মদদ"
+        },
+        "p": [
+          {
+            "en": "Wa-amdadnakum bi-amwalin wa-banin: and We reinforced you with wealth and sons. At-Tabari glosses it: We increased what We had given you of wealth and sons. As-Sa'di reads it as: We increased your provision, made you many, and made you strong against them. The Muyassar pairs more provision with more children and adds that Allah strengthened them. Al-Qurtubi gives the result: until your affairs returned to what they had been. Al-Baghawi goes a step further: the land came back better than it was before.",
+            "bn": "ওয়া আমদাদনাকুম বিআমওয়ালিন ওয়া বানীন: আর আমি তোমাদের মদদ দিলাম সম্পদ আর সন্তান দিয়ে। তাবারীর ব্যাখ্যা: সম্পদ আর সন্তানের যা তোমাদের দিয়েছিলাম, তাতে আরও বাড়িয়ে দিলাম। সা'দী পড়েন এভাবে: তোমাদের রিজিক বাড়িয়ে দিলাম, সংখ্যায় অনেক করলাম, আর তাদের বিরুদ্ধে শক্তিশালী করলাম। মুয়াসসার রিজিক বাড়ার সঙ্গে সন্তান বাড়ার কথা জোড়ে, তারপর বলে আল্লাহ তাদের শক্তি দিলেন। কুরতুবী ফলটা বলে দেন: শেষে তোমাদের অবস্থা আগের মতো হয়ে গেল। বাগাভী আরও এক ধাপ এগোন: দেশ আগের চেয়েও ভালো অবস্থায় ফিরে এল।"
+          },
+          {
+            "en": "The same verb and the same pair appear again in the Qur'an, in Nuh's (AS) call to his people at 71:10 to 71:12: ask forgiveness of your Lord, for He is ever forgiving; He will send rain upon you in abundance and yumdidkum, reinforce you, with wealth and sons, and give you gardens and rivers. There the gift is promised on istighfar. Here al-Qurtubi reads it as the recompense for a return to obedience. Setting the two side by side is our own reading; none of the fetched commentaries on 17:6 draws the link.",
+            "bn": "একই ক্রিয়া আর একই জোড়া কুরআনে আরেক জায়গায়ও আছে, নূহ (আঃ)-এর দাওয়াতে, ৭১:১০ থেকে ৭১:১২ আয়াতে। তিনি কওমকে বলেছিলেন, তোমাদের রবের কাছে ইস্তিগফার করো, তিনি বড়ই ক্ষমাশীল। তিনি তোমাদের উপর প্রচুর বৃষ্টি পাঠাবেন, ইউমদিদকুম, সম্পদ আর সন্তান দিয়ে তোমাদের মদদ দেবেন, বাগান আর নদী দেবেন। সেখানে এ দানের ওয়াদা ইস্তিগফারের সঙ্গে বাঁধা। এখানে কুরতুবী একে দেখেন আনুগত্যে ফেরার প্রতিদান হিসেবে। দুটি আয়াত পাশাপাশি রাখা আমাদের নিজস্ব পাঠ। ১৭:৬-এর উপর যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই এ সংযোগ টানেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nafir: Those Who Answer the Call",
+          "bn": "নাফীর: ডাকে যারা বেরিয়ে আসে"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alnakum akthara nafira: and We made you greater in nafir. At-Tabari explains it as: We made you greater in the number of those who go out than they were, and he says the people of interpretation read it the same way. He gives their words by chain. Qatadah said: in number, and that was in the time of Dawud. As-Suddi said: in number. Ibn Zayd said: We made you, after this, greater in number. Al-Baghawi agrees: in number, meaning those who go out with them.",
+            "bn": "ওয়া জাআলনাকুম আকছারা নাফীরা: আর আমি তোমাদের নাফীরে বেশি করে দিলাম। তাবারীর ব্যাখ্যা: যারা বেরিয়ে পড়ে, তাদের সংখ্যায় আমি তোমাদের ওদের চেয়ে বেশি করে দিলাম। তিনি বলেন, ব্যাখ্যাকারেরা এভাবেই বুঝেছেন, আর সনদসহ তাঁদের কথা আনেন। কাতাদাহ বলেছেন: সংখ্যায়, আর সেটা দাঊদ (আঃ)-এর যুগে। সুদ্দী বলেছেন: সংখ্যায়। ইবন যায়দ বলেছেন: এরপর আমি তোমাদের সংখ্যায় বেশি করে দিলাম। বাগাভীও একমত: সংখ্যায়, অর্থাৎ যারা তাদের সঙ্গে বেরিয়ে আসে।"
+          },
+          {
+            "en": "Al-Qurtubi adds the grammar. Nafir, he says, is from the men of a man's clan who go out with him, and it is another form of the participle for a man who goes out, as Arabic has two forms for the able. Or it may be a plural of nafar, a band of men, built like the plurals for dogs, goats and slaves. He cites a line of verse praising Qahtan and Himyar as a people great in nafir. His own gloss of the clause is: greater in number and in men than your enemy.",
+            "bn": "কুরতুবী এর ব্যাকরণ জুড়ে দেন। তাঁর মতে নাফীর হলো কারও গোত্রের সেই লোকেরা, যারা তার সঙ্গে বেরিয়ে আসে। শব্দটা 'যে বেরিয়ে পড়ে' অর্থের কর্তৃবাচক বিশেষ্যের আরেক রূপ, যেমন 'সক্ষম' বোঝাতে আরবিতে দুটি রূপ আছে। আবার এটা নাফার শব্দের বহুবচনও হতে পারে, যার অর্থ একদল লোক। কুকুর, ছাগল আর গোলামের বহুবচন যে ছাঁচে গড়া, এটাও সেই ছাঁচে। তিনি কাহতান আর হিময়ারের প্রশংসায় এক কবিতার পঙক্তি আনেন, যেখানে তাদের নাফীরে বড় এক জাতি বলা হয়েছে। বাক্যটির নিজের ব্যাখ্যায় তিনি বলেন: শত্রুর চেয়ে সংখ্যায় আর পুরুষে বেশি।"
+          },
+          {
+            "en": "Then al-Qurtubi gives the sense of the whole: after this first event they became akthar indimaman, more closely joined together, and better in their condition. The word he chooses is about cohesion, not only headcount. Nafir counts the people who come out when called. A community can be large and still not answer; what the verse describes is a people whose men would come.",
+            "bn": "তারপর কুরতুবী পুরো আয়াতের মর্ম বলেন: প্রথম এ ঘটনার পর তারা হয়ে উঠল আকছারা ইনদিমামান, অর্থাৎ আরও বেশি একজোট, আর অবস্থায়ও আগের চেয়ে ভালো। তাঁর বেছে নেওয়া শব্দটা শুধু মাথা গোনার কথা নয়, একতার কথা। নাফীর গোনে তাদের, যারা ডাক পেলে বেরিয়ে আসে। কোনো জনগোষ্ঠী সংখ্যায় বড় হয়েও ডাকে সাড়া না দিতে পারে। আয়াত যাদের কথা বলছে, তাদের লোকেরা ডাকলে আসত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Restraint With the Old Stories",
+          "bn": "পুরনো কাহিনিতে সংযম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, writing on these verses, says that many reports from the Israelite tradition were narrated about the invaders and what followed. Some of them, he says, were fabricated by heretics among them, and others may be true, but we have no need of them, praise be to Allah: what Allah has told us in His Book is enough, and neither Allah nor His Messenger ﷺ made us need them. He adds that had he found anything sound, or close to it, it would have been permissible to write it down and relate it. This article follows his restraint.",
+            "bn": "ইবন কাসীর এ আয়াতগুলোর আলোচনায় বলেন, আক্রমণকারী আর পরের ঘটনা নিয়ে ইসরাঈলী ধারার বহু বর্ণনা চলে এসেছে। তাঁর ভাষায়, এর কিছু তাদেরই কিছু ধর্মদ্রোহীর বানানো, আর কিছু হয়তো সত্যও হতে পারে। কিন্তু আলহামদুলিল্লাহ, এগুলোর কোনো প্রয়োজন আমাদের নেই। আল্লাহ তাঁর কিতাবে যা জানিয়েছেন, তা-ই যথেষ্ট। আল্লাহ বা তাঁর রাসূল ﷺ কেউই আমাদের এগুলোর মুখাপেক্ষী করেননি। তিনি আরও বলেন, সহীহ বা তার কাছাকাছি কিছু পাওয়া গেলে তা লেখা ও বর্ণনা করা জায়েজ হতো। এ প্রবন্ধ তাঁর এই সংযমই অনুসরণ করে।"
+          },
+          {
+            "en": "No commentary fetched for 17:6 attaches a sound hadith to this verse or gives an occasion of revelation for it. The details of the reversal, whether a raid, a release or a victory in Dawud's (AS) time, come from the early commentators as at-Tabari lists them, and they disagree. Where the sources stop, the verse itself is enough: a people humbled, a people who turned back, and a turn given back to them by Allah.",
+            "bn": "১৭:৬-এর জন্য আনা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, শানে নুযূলও উল্লেখ করেনি। পালাবদলের খুঁটিনাটি, হামলা হোক, মুক্তি হোক বা দাঊদ (আঃ)-এর যুগের বিজয়, সবই এসেছে প্রাচীন মুফাসসিরদের কাছ থেকে, তাবারী যেভাবে তালিকা দিয়েছেন সেভাবে, আর তাঁরা একমত নন। সূত্র যেখানে থেমে যায়, সেখানে আয়াতটিই যথেষ্ট। এক জাতি লাঞ্ছিত হলো, তারা ফিরে এল, আর আল্লাহ তাদের পালা তাদের ফিরিয়ে দিলেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: an episode in the history of the Children of Israel, spoken to them as a reminder of how Allah dealt with them. It licenses nothing against any living person or community, and it gives no ground for any claim about a present-day people, state or land. It is not a map of modern politics. What it offers every reader is a pattern: heedlessness, loss, a return to obedience, and a restoration that is itself a test.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত ঠিক ততটুকুই বলে, যতটুকু এর শব্দে আছে: বনী ইসরাঈলের ইতিহাসের একটি অধ্যায়, যা তাদের শোনানো হয়েছে আল্লাহ তাদের সঙ্গে কেমন আচরণ করেছিলেন তা মনে করিয়ে দিতে। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। বর্তমান কালের কোনো জাতি, রাষ্ট্র বা ভূখণ্ড নিয়ে কোনো দাবিরও ভিত্তি এতে নেই। এটা আধুনিক রাজনীতির মানচিত্র নয়। প্রত্যেক পাঠকের জন্য এতে আছে একটি ধারা: গাফিলতি, ক্ষতি, আনুগত্যে ফেরা, আর এমন এক ফিরিয়ে দেওয়া যা নিজেই একটা পরীক্ষা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Comes Back Is a Trust",
+          "bn": "যা ফিরে আসে, তা আমানত"
+        },
+        "p": [
+          {
+            "en": "The restoration in this verse is not the end of the passage. 17:7 moves on to the second promise, and 17:8 holds out mercy with a warning: if you return, We return. The verse in between shows what a return to Allah brought this people: not only relief, but reinforcement and numbers. It also shows, by what follows, that what is given back can be lost again. That is why the principle about doing good for oneself stands between the two promises, and not after the danger has passed.",
+            "bn": "এ আয়াতে ফিরিয়ে দেওয়াই অনুচ্ছেদের শেষ কথা নয়। ১৭:৭ চলে যায় দ্বিতীয় প্রতিশ্রুতির দিকে, আর ১৭:৮ রহমতের আশা দেয় এক সতর্কবাণীর সঙ্গে: তোমরা ফিরে গেলে আমিও ফিরে আসব। মাঝখানের এ আয়াত দেখায়, আল্লাহর দিকে ফেরা এ জাতির জন্য কী এনেছিল। শুধু স্বস্তি নয়, মদদ আর জনবলও। আবার পরের আয়াতগুলো দেখায়, যা ফিরে পাওয়া যায় তা আবার হারানোও যায়। এজন্যই নিজের জন্য ভালো করার মূলনীতিটা বসেছে দুই প্রতিশ্রুতির মাঝখানে, বিপদ কেটে যাওয়ার পরে নয়।"
+          },
+          {
+            "en": "So the questions turn personal. What has been given back to me after I turned back to Allah: health after illness, means after hardship, a family drawn close again after a quarrel? Did I take it as proof of my own cleverness, or as His radd, His giving back? Al-Qurtubi's word for the result was indimam, being drawn together. Has what I was given drawn me closer to Allah and to the people around me, or has it only made me feel safe enough to forget the road that brought it?",
+            "bn": "তাই প্রশ্নগুলো এবার নিজের দিকে ফেরে। আল্লাহর দিকে ফেরার পর আমাকে কী ফিরিয়ে দেওয়া হয়েছে? অসুখের পর সুস্থতা, টানাটানির পর সচ্ছলতা, ঝগড়ার পর আবার কাছাকাছি আসা পরিবার? আমি কি একে নিজের বুদ্ধির প্রমাণ ভেবেছি, নাকি তাঁর রাদ্দ, তাঁর ফিরিয়ে দেওয়া হিসেবে দেখেছি? এর ফলকে কুরতুবী বলেছিলেন ইনদিমাম, একজোট হওয়া। যা পেয়েছি, তা কি আমাকে আল্লাহর আর চারপাশের মানুষের কাছে টেনেছে? নাকি শুধু এতটা নিশ্চিন্ত করেছে যে, যে পথ ধরে এসব এল, সেটাই ভুলে গেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "17:9": {
     "sections": [
       {

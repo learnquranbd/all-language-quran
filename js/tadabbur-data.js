@@ -46877,6 +46877,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you drink milk or eat any ordinary food, pause to see the care that brought it to you, ask Allah to bless it, and thank Him.",
     "lessonBn": "দুধ পান করার সময় বা সাধারণ যে কোনো খাবার খাওয়ার সময় একটু থামুন। কত যত্নে তা আপনার কাছে পৌঁছেছে তা খেয়াল করুন, আল্লাহর কাছে তাতে বরকত চান, আর তাঁর শোকর আদায় করুন।"
+  },
+  "17:6": {
+    "reflectionEn": "The verse before ends with an invasion: servants of great might went searching through the homes. This one turns the page with a single word: then. Allah gives the Children of Israel back the upper hand over those who had overrun them, reinforces them with wealth and sons, and makes them more numerous in those who rally to them. The commentators find the cause around the verse: they had turned back to obedience and humbled themselves before Allah, and the next verse says that good done is done for oneself. The restoration was a mercy, and it was also a fresh test. So I ask what Allah has given back to me after I returned to Him, and what I am doing with it now.",
+    "reflectionBn": "আগের আয়াত থেমেছে এক আক্রমণে। প্রবল শক্তিধর কিছু বান্দা ঘরে ঘরে ঢুকে তল্লাশি চালিয়েছিল। এ আয়াত পাতা ওল্টায় ছোট্ট একটি শব্দে: তারপর। যারা বনী ইসরাঈলকে পর্যুদস্ত করেছিল, আল্লাহ তাদের উপর আবার বনী ইসরাঈলের হাত উঁচু করে দেন। ধন-সম্পদ আর সন্তান দিয়ে তাদের মদদ করেন, ডাক দিলে ছুটে আসা লোকের সংখ্যাও বাড়িয়ে দেন। কেন এমন হলো? মুফাসসিররা কারণটা খুঁজে পান আয়াতের আশপাশে। তারা আবার আনুগত্যে ফিরেছিল, আল্লাহর সামনে নত হয়েছিল। পরের আয়াতও বলে, ভালো কাজ যে করে, নিজের জন্যই করে। ফিরিয়ে দেওয়াটা ছিল রহমত, আবার নতুন পরীক্ষাও। তাই নিজেকে জিজ্ঞেস করি: আল্লাহর দিকে ফেরার পর তিনি আমাকে কী ফিরিয়ে দিয়েছেন, আর এখন আমি তা দিয়ে কী করছি?",
+    "pointsEn": [
+      "What did I lose during a season of heedlessness, and did I turn back to Allah or only wait for things to improve?",
+      "When something was restored to me, health, income or a broken tie, whom did I credit: my own effort or the One who gave it back?",
+      "Am I using the wealth and the people Allah has given me to obey Him more, or only to feel secure?",
+      "If my circumstances improved tomorrow, which good habit would I be most tempted to let slip?",
+      "Whose number do I add to: who can count on me to come when good needs doing?"
+    ],
+    "pointsBn": [
+      "গাফিলতির কোন মৌসুমে আমি কী হারিয়েছি? তখন কি আল্লাহর দিকে ফিরেছি, নাকি শুধু দিন বদলানোর অপেক্ষায় বসে ছিলাম?",
+      "স্বাস্থ্য, রুজি বা ছিঁড়ে যাওয়া কোনো সম্পর্ক যখন ফিরে পেয়েছি, কৃতিত্ব কাকে দিয়েছি: নিজের চেষ্টাকে, নাকি যিনি ফিরিয়ে দিলেন তাঁকে?",
+      "আল্লাহ যে সম্পদ আর মানুষ আমাকে দিয়েছেন, তা দিয়ে কি তাঁর আনুগত্য বাড়াচ্ছি, নাকি শুধু নিজেকে নিরাপদ ভাবছি?",
+      "কাল যদি আমার অবস্থা ভালো হয়ে যায়, কোন ভালো অভ্যাসটা ঢিলে করে দেওয়ার লোভ সবচেয়ে বেশি পাবে?",
+      "আমি কাদের দল ভারী করি? ভালো কাজের ডাক এলে কে নিশ্চিত জানে যে আমি আসব?"
+    ],
+    "lessonEn": "When loss follows heedlessness, turn back to Allah; and if He restores what was taken, treat it as a trust for obedience, not a road back to old ways.",
+    "lessonBn": "গাফিলতির পরে ক্ষতি এলে আল্লাহর দিকে ফিরে আসুন। আর তিনি হারানো জিনিস ফিরিয়ে দিলে তাকে আমানত মনে করে আনুগত্যে লাগান, পুরনো পথে ফেরার সিঁড়ি বানাবেন না।"
   }
 };
 
