@@ -4839,6 +4839,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words After the Rescue",
+          "bn": "উদ্ধারের পরে চারটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alna dhurriyyatahu hum al-baqin: and We made his descendants the ones who remained. In Arabic it is four words, set between two other gifts to Nuh (AS). 37:76 has just told of his rescue, with his family, from the great affliction, and 37:78 will tell of the good name left for him among later generations. Between the rescue and the remembrance stands this verse about his line. The flood itself is not described here; the verse looks past it to what was still standing once the water had gone.",
+            "bn": "ওয়া জাআলনা যুররিয়্যাতাহু হুমুল বাকীন: আর আমি তাঁর বংশধরদেরকেই টিকে থাকা লোক বানালাম। আরবিতে চারটি শব্দ, নূহ (আঃ)-কে দেওয়া আরও দুটি দানের মাঝখানে বসানো। ৩৭:৭৬ আয়াত এইমাত্র জানিয়েছে, পরিবারসহ তাঁকে মহা বিপদ থেকে উদ্ধার করা হয়েছে। ৩৭:৭৮ আয়াত জানাবে, পরবর্তীদের মাঝে তাঁর সুনাম রেখে দেওয়া হয়েছে। উদ্ধার আর স্মরণের মাঝে দাঁড়িয়ে আছে তাঁর বংশের কথা। প্লাবনের কোনো বিবরণ এখানে নেই। পানি নেমে যাওয়ার পর কী টিকে রইল, আয়াতের চোখ সেদিকেই।"
+          },
+          {
+            "en": "The plainest glosses keep close to the words. The Muyassar says: We made the offspring of Nuh the ones remaining after the drowning of his people. At-Tabari paraphrases: We made the offspring of Nuh those who remained on the earth after the destruction of his people. Dhurriyya is offspring or progeny; al-baqin are those who remain. The verb ja'alna, We made, puts even this survival under Allah's doing. Nuh (AS) did not secure a future for his family by his own effort; it was made for him.",
+            "bn": "সবচেয়ে সরল ব্যাখ্যাগুলো শব্দের কাছাকাছিই থাকে। মুয়াসসার বলে: তাঁর কওম ডুবে যাওয়ার পর আমি নূহের বংশধরদেরকেই অবশিষ্ট রাখলাম। তাবারী নিজের ভাষায় বলেন: তাঁর কওম ধ্বংস হওয়ার পর পৃথিবীতে যারা রয়ে গেল, তারা নূহেরই বংশধর। যুররিয়্যা মানে সন্তান-সন্ততি, বংশধর। আল-বাকীন মানে যারা থেকে যায়। ক্রিয়াটা জাআলনা, আমি বানালাম। এই টিকে থাকাও তাই আল্লাহরই কাজ। নিজের চেষ্টায় নূহ (আঃ) পরিবারের ভবিষ্যৎ নিশ্চিত করেননি, তাঁর জন্য সেটা গড়ে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "None Left but His Offspring",
+          "bn": "তাঁর বংশ ছাড়া কেউ রইল না"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators fetched read the verse as a statement about all humanity after the flood. Ibn Kathir opens with Ibn 'Abbas (RA), through 'Ali ibn Abi Talha: no one remained except the offspring of Nuh (AS). He follows it with Qatada, through Sa'id ibn Abi 'Aruba: all people are of the offspring of Nuh. At-Tabari carries both reports with his own chains, the one from Ibn 'Abbas through 'Ali and the one from Qatada through Bishr, Yazid and Sa'id, and ahead of both he places a report from Samura that is taken up further on.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার বেশিরভাগই আয়াতটিকে প্লাবন-পরবর্তী গোটা মানবজাতির কথা হিসেবে পড়ে। ইবন কাসীর শুরু করেন ইবন আব্বাস (রাঃ)-এর কথা দিয়ে, আলী ইবন আবী তালহার সূত্রে: নূহ (আঃ)-এর বংশধর ছাড়া আর কেউ টিকে থাকেনি। তারপর আনেন কাতাদার কথা, সাঈদ ইবন আবী আরূবার সূত্রে: সব মানুষই নূহের বংশধর। তাবারী এই দুটি বর্ণনাই নিজের সনদে এনেছেন। ইবন আব্বাসেরটি আলীর সূত্রে, কাতাদারটি বিশর, ইয়াযীদ ও সাঈদের সূত্রে। দুটিরই আগে তিনি সামুরা (রাঃ) থেকে একটি বর্ণনা রেখেছেন, যার আলোচনা সামনে আসছে।"
+          },
+          {
+            "en": "At-Tabari also says it in his own voice. All people from Nuh's passing until today, he writes, are only the offspring of Nuh, and he goes on to sort nations under his sons, a list taken up later. He closes with his grounds: so the reports have come, and so the scholars have said. As-Sa'di reaches the same point through the whole passage: Allah answered Nuh, saved him and his family, drowned all the disbelievers and kept his line going in succession, so that all people are of his offspring.",
+            "bn": "তাবারী কথাটা নিজের মুখেও বলেন। তাঁর ভাষায়, নূহের মৃত্যুর পর থেকে আজ পর্যন্ত সব মানুষ কেবল নূহেরই বংশধর। এরপর তিনি তাঁর ছেলেদের নামে জাতিগুলো ভাগ করে দেখান, সে তালিকার কথা পরে আসছে। শেষে নিজের ভিত্তিও জানিয়ে দেন: এভাবেই বর্ণনা এসেছে, আলেমরাও এ কথাই বলেছেন। সা'দী একই জায়গায় পৌঁছান পুরো অংশটা একসঙ্গে পড়ে। আল্লাহ নূহের ডাকে সাড়া দিলেন, তাঁকে ও তাঁর পরিবারকে বাঁচালেন, সব কাফিরকে ডুবিয়ে দিলেন, আর তাঁর বংশধারা এক প্রজন্ম থেকে আরেক প্রজন্মে চালু রাখলেন। ফলে সব মানুষই তাঁর বংশধর।"
+          },
+          {
+            "en": "Al-Baghawi puts it in a single clause: he meant that all people are of the lineage of Nuh. Ma'arif al-Qur'an gives this as the view of most commentators. The greater part of the world's population, it says, perished in the flood, and every race on earth afterwards came from Nuh's three sons. It draws the consequence for this verse: of all those who had boarded the ark and survived, only the three sons left descendants who lasted. On this reading his offspring, and they alone, are the ones who remained.",
+            "bn": "বাগাভী পুরো কথাটা বলেন এক বাক্যে: উদ্দেশ্য হলো, সব মানুষ নূহের বংশধারা থেকেই। মাআরিফুল কুরআন একে অধিকাংশ তাফসীরকারের মত বলে উল্লেখ করে। তার বর্ণনায়, পৃথিবীর জনসংখ্যার বড় অংশ প্লাবনে শেষ হয়ে যায়, আর পরে দুনিয়ার সব জাতি এসেছে নূহের তিনজন ছেলে থেকে। এই আয়াতের জন্য মাআরিফ এর ফলটাও টেনে দেখায়। নৌকায় উঠে যারা বেঁচে গিয়েছিল, তাদের মধ্যে কেবল ওই তিনজন ছেলের বংশই পরে টিকে থাকে। এ পাঠে টিকে থাকা লোক কেবল তাঁরই বংশধর, আর কেউ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Shared the Ship",
+          "bn": "নৌকার অন্য যাত্রীরা"
+        },
+        "p": [
+          {
+            "en": "Who else was aboard, and what became of them? The Qur'an says in 11:40 that Nuh was told to carry his family and whoever had believed, and that only a few had believed with him. Al-Baghawi reports from Ibn 'Abbas (RA), through ad-Dahhak, that when Nuh came out of the ship, everyone who had been with him, men and women, died except his sons and their wives. Al-Qurtubi gives the report from Ibn 'Abbas in nearly the same words, without naming the route, and adds: that is His saying, and We made his descendants the ones who remained.",
+            "bn": "নৌকায় আর কারা ছিল, তাদের কী হলো? কুরআন ১১:৪০ আয়াতে জানায়, নূহকে বলা হয়েছিল পরিবার আর ঈমানদারদের তুলে নিতে, আর তাঁর সঙ্গে ঈমান এনেছিল অল্প কয়েকজনই। বাগাভী দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: নূহ নৌকা থেকে নামার পর তাঁর সঙ্গে থাকা নারী-পুরুষ সবাই মারা যায়, কেবল তাঁর ছেলেরা আর তাদের স্ত্রীরা ছাড়া। কুরতুবীও ইবন আব্বাস (রাঃ) থেকে প্রায় একই কথা আনেন, তবে সূত্রের নাম বলেন না। সঙ্গে যোগ করেন: এটাই তাঁর বাণী, আর আমি তাঁর বংশধরদেরকেই টিকে থাকা লোক বানালাম।"
+          },
+          {
+            "en": "On this report the restriction in the verse is meant literally. Others were rescued with him, but their lines ended with them, and only the families of Nuh's sons went on. Read this way, 11:40 and the present verse do not pull against each other: believers boarded beside the family, yet only the family's line continued. The rescue was wider than the line, and the line narrower than the rescue. Ma'arif al-Qur'an's summary, that only the progeny of the three sons survived from among those on the ark, says the same thing without the report.",
+            "bn": "এ বর্ণনা অনুযায়ী আয়াতের সীমাবদ্ধতা আক্ষরিক অর্থেই। তাঁর সঙ্গে আরও লোক বেঁচেছিল, কিন্তু তাদের বংশ তাদের সঙ্গেই শেষ হয়ে যায়। এগিয়ে যায় কেবল নূহের ছেলেদের পরিবার। এভাবে পড়লে ১১:৪০ আর এই আয়াতের মধ্যে কোনো টানাপোড়েন থাকে না। ঈমানদারেরা পরিবারের পাশেই নৌকায় উঠেছিল, কিন্তু বংশ চলল কেবল পরিবারেরই। উদ্ধার পেয়েছিল বেশি মানুষ, বংশ রইল কম মানুষের। মাআরিফুল কুরআনের সারকথাও তা-ই: নৌকার যাত্রীদের মধ্যে কেবল তিনজন ছেলের বংশই টিকে ছিল। শুধু সে এই বর্ণনার উল্লেখ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Others Aboard Had Children Too",
+          "bn": "অন্য যাত্রীদেরও বংশ ছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records a second view from an unnamed group, a qawm: people who were not of Nuh's offspring also had descendants. Their evidence is two verses. 17:3 addresses people as dhurriyyata man hamalna ma'a Nuh, the descendants of those We carried with Nuh, a phrase that speaks of everyone carried and not of his sons alone. And 11:48, said to Nuh as he left the ship, speaks of peace and blessings upon him and upon nations from among those with him, and warns of other nations who would be given enjoyment and then punished.",
+            "bn": "এরপর কুরতুবী নাম-না-জানা একদল লোকের, একটি কওমের, দ্বিতীয় মত তুলে ধরেন: যারা নূহের বংশধর ছিল না, তাদেরও বংশধর হয়েছিল। তাদের দলিল দুটি আয়াত। ১৭:৩ আয়াত মানুষকে সম্বোধন করে যুররিয়্যাতা মান হামালনা মাআ নূহ বলে, অর্থাৎ নূহের সঙ্গে যাদের আমি বহন করেছিলাম তাদের বংশধর। এখানে কথা নৌকায় তোলা সবার, শুধু তাঁর ছেলেদের নয়। আর ১১:৪৮ আয়াতে নৌকা থেকে নামার সময় নূহকে শান্তি ও বরকতের কথা বলা হয়, তাঁর উপর এবং তাঁর সঙ্গীদের থেকে আসা বহু জাতির উপর। সঙ্গে সতর্ক করা হয় আরও কিছু জাতির ব্যাপারে, যাদের কিছুকাল ভোগ করতে দিয়ে পরে শাস্তি দেওয়া হবে।"
+          },
+          {
+            "en": "On this view the verse still restricts, but the restriction is measured against someone. Al-Qurtubi gives its meaning: We made his offspring the ones who remained, as opposed to the offspring of those who disbelieved, for We drowned those. Ma'arif al-Qur'an reports the same position, citing al-Qurtubi, and calls it a relative restriction: the flood covered the earth, but humanity spread from everyone on board, and the real point of the verse is that the line of the drowned people did not continue. Ma'arif's verdict on this view comes in the next section.",
+            "bn": "এ মতে আয়াতে সীমাবদ্ধতা আছে ঠিকই, তবে তা কারও তুলনায়। কুরতুবী অর্থটা এভাবে বলেন: আমি তাঁর বংশধরদেরকে টিকে থাকা লোক বানালাম, কাফিরদের বংশধরদের বাদ দিয়ে, কারণ ওদের আমি ডুবিয়ে দিয়েছি। মাআরিফুল কুরআনও কুরতুবীর বরাতে এই মতের উল্লেখ করে এবং একে আপেক্ষিক সীমাবদ্ধতা বলে। প্লাবন গোটা পৃথিবী জুড়েই হয়েছিল, কিন্তু মানুষের বংশ ছড়িয়েছে নৌকার সব যাত্রী থেকে। আয়াতের আসল বক্তব্য হলো, ডুবে যাওয়া কওমের বংশ আর এগোয়নি। এই মত নিয়ে মাআরিফের রায় আসছে পরের অংশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Very Small Minority's View",
+          "bn": "হাতে গোনা কয়েকজনের মত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an records one more position, citing Bayan al-Qur'an. Some scholars, whose number it calls very small, held that the flood in Nuh's time was not worldwide but was confined to the land of ancient Arabia. On their reading, Nuh's offspring flourished and survived in that land, the Arabs came through them, and the spread of other peoples in other regions of the world does not contradict the verse. This article adds nothing to the question from history or science; it reports only what the fetched commentary reports.",
+            "bn": "মাআরিফুল কুরআন বায়ানুল কুরআনের বরাতে আরও একটি মত উল্লেখ করে। কিছু আলেম, যাদের সংখ্যা মাআরিফের ভাষায় খুবই কম, মনে করতেন নূহের যুগের প্লাবন সারা দুনিয়া জুড়ে হয়নি, প্রাচীন আরব ভূখণ্ডেই সীমিত ছিল। তাঁদের পাঠে সেই ভূখণ্ডেই নূহের বংশ বেড়ে ওঠে ও টিকে থাকে, আর তাঁদের থেকেই আরব জাতির উৎপত্তি। দুনিয়ার অন্য অঞ্চলে অন্য জাতিগুলো ছড়িয়ে থাকা তাই আয়াতের বিরোধী নয়। ইতিহাস বা বিজ্ঞান থেকে এই প্রশ্নে এখানে কিছু যোগ করা হচ্ছে না। যে তাফসীর দেখা হয়েছে, কেবল তার কথাই এখানে তুলে ধরা হলো।"
+          },
+          {
+            "en": "Having set out the three views, Ma'arif ranks them. Given the context of the Qur'an, it says, the view of relative restriction is very weak, while the first view, that all later people came from Nuh's three sons, is the best, because it is supported by ahadith that at-Tirmidhi and others report from the Prophet ﷺ under this verse. On the confined flood it gives no verdict beyond noting how few held it. Those rankings are Ma'arif's own. This article records all three positions with their names and settles none of them.",
+            "bn": "তিনটি মত সাজিয়ে মাআরিফ সেগুলোর মান নির্ণয় করে। তার ভাষায়, কুরআনের প্রসঙ্গ বিবেচনায় আপেক্ষিক সীমাবদ্ধতার মতটি খুবই দুর্বল। আর প্রথম মত, অর্থাৎ পরের সব মানুষ নূহের তিনজন ছেলে থেকে এসেছে, সবচেয়ে ভালো। কারণ এর পক্ষে কিছু হাদীস আছে, যা তিরমিযী ও অন্যরা এই আয়াতের তাফসীরে নবী ﷺ থেকে বর্ণনা করেছেন। সীমিত প্লাবনের মত নিয়ে মাআরিফ আলাদা কোনো রায় দেয় না, শুধু জানায় এর পক্ষের লোক খুবই কম। এই মূল্যায়ন মাআরিফের নিজের। এখানে তিনটি মতই নাম ধরে রাখা হলো, কোনোটির পক্ষে চূড়ান্ত রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Samura's Report, Two Routes",
+          "bn": "সামুরার বর্ণনা, দুই সূত্রে"
+        },
+        "p": [
+          {
+            "en": "The report Ma'arif leans on comes from Samura ibn Jundub (RA), and at-Tirmidhi records it twice in a row. The first route, through Sa'id ibn Bashir from Qatada, at 3230, names this verse and concerns Nuh's sons. At-Tirmidhi himself grades it hasan gharib and adds that he knows it only through Sa'id ibn Bashir, so it is not quoted here. Ibn Kathir notes that at-Tabari and Ibn Abi Hatim carry this same route. The second route, through Sa'id ibn Abi 'Aruba from Qatada, follows at 3231 with no grading attached.",
+            "bn": "মাআরিফ যে বর্ণনার উপর ভর দেয়, তা সামুরা ইবন জুনদুব (রাঃ) থেকে। তিরমিযী এটি পরপর দুবার এনেছেন। প্রথম সূত্রটি সাঈদ ইবন বাশীর হয়ে কাতাদা থেকে, নম্বর ৩২৩০। এতে এই আয়াতের নাম আছে, বিষয় নূহের ছেলেরা। তিরমিযী নিজেই একে হাসান গরীব বলেছেন, আর জানিয়েছেন সাঈদ ইবন বাশীরের সূত্র ছাড়া এটি তাঁর জানা নেই। তাই এর ভাষ্য এখানে উদ্ধৃত হলো না। ইবন কাসীর জানান, তাবারী ও ইবন আবী হাতিমও এই সূত্রেই এনেছেন। দ্বিতীয় সূত্রটি সাঈদ ইবন আবী আরূবা হয়ে কাতাদা থেকে, ঠিক পরেই ৩২৩১ নম্বরে, সেখানে কোনো মান উল্লেখ নেই।"
+          },
+          {
+            "en": "At-Tirmidhi gives that second chain again at 3931, and there he grades it. It concerns the peoples descended from the sons of Nuh (AS), and at-Tirmidhi's own grading below it is hasan. It is mentioned here, not quoted, so that no present-day people is named. Ibn Kathir gives the report through Imam Ahmad's chain as well, and relays from Ibn 'Abd al-Barr that a like report was narrated from 'Imran ibn Husayn. Neither of those two is quoted here.",
+            "bn": "দ্বিতীয় সনদটি তিরমিযী আবার এনেছেন ৩৯৩১ নম্বরে, আর সেখানে মান বলেছেন। বর্ণনাটি নূহ (আঃ)-এর তিন পুত্রের বংশধর জাতিগুলো নিয়ে; এর নিচে তিরমিযীর নিজের মান, হাসান। আজকের কোনো জাতির নাম যেন না আসে, তাই এটি এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। ইবন কাসীর ইমাম আহমাদের সনদেও বর্ণনাটি এনেছেন। সঙ্গে ইবন আব্দিল বার থেকে জানান, ইমরান ইবন হুসাইন (রাঃ) থেকেও এমন একটি বর্ণনা আছে। ওই দুটির ভাষ্য এখানে উদ্ধৃত হলো না।"
+          },
+          {
+            "en": "Ibn Kathir explains one word in it. Romans here, he says, means the first Rum, the Greeks, who traced their descent to Rumi son of Liti son of Yunan son of Yafith son of Nuh. The report names three sons and three peoples; it is not a list of every nation. Ma'arif reads it as support for the first view. Whether it also rules out descendants of the others who were aboard, none of the commentaries fetched argues either way, and this article does not argue it for them.",
+            "bn": "ইবন কাসীর এর একটি শব্দ ব্যাখ্যা করেন। তাঁর মতে এখানে রূম মানে প্রথম যুগের রূম, অর্থাৎ ইউনানী বা গ্রিকরা, যারা নিজেদের বংশ টানত রূমী ইবন লীতী ইবন ইউনান ইবন ইয়াফিস ইবন নূহ পর্যন্ত। বর্ণনাটিতে তিনজন ছেলে আর তিনটি জাতির নাম আছে, দুনিয়ার সব জাতির তালিকা নয়। মাআরিফ একে প্রথম মতের সমর্থন হিসেবে পড়ে। নৌকার অন্য যাত্রীদের বংশ থাকার সম্ভাবনা এটি নাকচ করে কি না, যে তাফসীরগুলো দেখা হয়েছে তার কোনোটিই সে প্রশ্নে যুক্তি দেয়নি। এখানেও তাদের হয়ে সে যুক্তি দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Sons, Many Peoples",
+          "bn": "তিন ছেলে, বহু জাতি"
+        },
+        "p": [
+          {
+            "en": "The commentators go further than the report and sort the peoples they knew under the three sons. At-Tabari, in his own voice: the 'Ajam and the Arabs are children of Sam; the Turks, the Saqaliba and the Khazar children of Yafith; and the Sudan children of Ham. Al-Baghawi and al-Qurtubi relay a list from Sa'id ibn al-Musayyib. Al-Qurtubi's version is the longest: it adds the Jews and the Christians under Sam, and lists under Ham the Sudan from east to west, among them the Sind, the Hind, the Habasha, the Copts and the Berbers. Every version places Gog and Magog under Yafith.",
+            "bn": "তাফসীরকারেরা বর্ণনাটির চেয়ে আরও এগিয়ে যান। নিজেদের জানা জাতিগুলোকে তাঁরা তিনজন ছেলের নামে ভাগ করেন। তাবারী নিজের ভাষায় বলেন: আজম ও আরবরা সামের সন্তান, তুর্ক, সাকালিবা ও খাযাররা ইয়াফিসের, আর সূদান হামের সন্তান। বাগাভী ও কুরতুবী সাঈদ ইবনুল মুসাইয়িব থেকে একটি তালিকা আনেন। কুরতুবীর ভাষ্যটি সবচেয়ে লম্বা। তাতে সামের অধীনে ইহুদি ও খ্রিস্টানদেরও রাখা হয়েছে। হামের অধীনে পূর্ব থেকে পশ্চিম পর্যন্ত সূদান, যার মধ্যে সিন্ধ, হিন্দ, হাবশা, কিবতী ও বারবারদের নাম আছে। ইয়াজূজ-মাজূজকে প্রতিটি ভাষ্যই ইয়াফিসের অধীনে রাখে।"
+          },
+          {
+            "en": "Ibn Kathir gives Sa'id's list in a much shorter form, and adds that Wahb ibn Munabbih reported something similar. These are names for the peoples of their age, kept here as the commentators wrote them; they are not modern states. And the lists do not agree with each other: the same list from Sa'id reaches Ibn Kathir in a few lines and al-Qurtubi in a long paragraph, and only al-Qurtubi's version adds communities of faith to it. The verse itself names none of these peoples, and its four words sort no one.",
+            "bn": "ইবন কাসীর সাঈদের তালিকাটি অনেক ছোট আকারে আনেন, আর জানান ওয়াহব ইবন মুনাব্বিহ থেকেও এমন কথা বর্ণিত। এগুলো তাঁদের যুগের জাতিগুলোর নাম, তাফসীরকারেরা যেভাবে লিখেছেন সেভাবেই রাখা হলো। আজকের কোনো রাষ্ট্রের নাম এগুলো নয়। তালিকাগুলো নিজেদের মধ্যেও মেলে না। সাঈদের একই তালিকা ইবন কাসীরের কাছে পৌঁছেছে কয়েক লাইনে, আর কুরতুবীর কাছে লম্বা অনুচ্ছেদে। ধর্মীয় সম্প্রদায়ের নাম যোগ হয়েছে কেবল কুরতুবীর ভাষ্যে। আয়াত নিজে এসব জাতির কোনোটির নাম নেয় না। তার চারটি শব্দ কাউকে কোনো ভাগে ফেলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Merit Nor Blame by Birth",
+          "bn": "জন্মে গৌরবও নেই, দোষও নেই"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes what the text describes: a line kept after a flood, as a gift to a prophet who had called on his Lord. It licenses nothing against any living person or community, and descent from one of Nuh's sons rather than another confers neither merit nor blame. No commentator fetched for this verse ranks the sons or their peoples. The Qur'an states the principle itself in 49:13: people were made into peoples and tribes so that they might know each other, and the most noble of them with Allah is the most righteous.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু তার ভাষায় আছে: প্লাবনের পর একটি বংশ টিকিয়ে রাখা হলো, এমন একজন নবীর প্রতি দান হিসেবে, যিনি রবকে ডেকেছিলেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। নূহের একজন ছেলের বদলে আরেকজনের বংশে জন্ম নেওয়ায় না আছে গৌরব, না আছে দোষ। এই আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই ছেলেদের বা তাদের জাতিগুলোর মধ্যে উঁচু-নিচু করে না। মূলনীতিটা কুরআন নিজেই বলে দিয়েছে ৪৯:১৩ আয়াতে: মানুষকে নানা জাতি ও গোত্রে ভাগ করা হয়েছে, যাতে তারা পরস্পরকে চিনতে পারে। আর আল্লাহর কাছে তাদের মধ্যে সবচেয়ে সম্মানিত সে, যে সবচেয়ে বেশি তাকওয়াবান।"
+          },
+          {
+            "en": "Nuh's own story in Surat Hud shows that blood was never the measure. In 11:42 and 11:43 one of his sons, called to board, said he would take refuge on a mountain, and he was among the drowned. When Nuh said in 11:45 that his son was of his family, the answer in 11:46 was that he was not of his family, for his conduct was not righteous. The descendants who remained were those carried on the ship with him. Whoever reads this verse as a ground for ranking people by ancestry reads it against the story it is part of.",
+            "bn": "সূরা হূদে নূহ (আঃ)-এর নিজের কাহিনিই দেখায়, রক্ত কখনো মাপকাঠি ছিল না। ১১:৪২ ও ১১:৪৩ আয়াতে তাঁর ছেলেদের একজনকে নৌকায় উঠতে ডাকা হলে সে বলল, পাহাড়ে আশ্রয় নেবে। তারপর সে ডুবে যাওয়াদের দলে শামিল হলো। ১১:৪৫ আয়াতে নূহ বললেন, আমার ছেলে তো আমার পরিবারের। ১১:৪৬ আয়াতে জবাব এল, সে তোমার পরিবারের নয়, কারণ তার কাজ সৎ নয়। যে বংশধরেরা টিকে রইল, তারা তাঁর সঙ্গে নৌকায় উঠেছিল। কেউ যদি এ আয়াতকে বংশ দিয়ে মানুষকে উঁচু-নিচু করার দলিল বানায়, তবে সে আয়াতটিকে পড়ছে সেই কাহিনির উল্টো দিকে, যার অংশ এই আয়াত।"
+          },
+          {
+            "en": "What the verse does hand the reader is a reason for gratitude rather than pride. On the reading most commentators hold, every family alive descends from a few people carried through the flood after one man kept calling on his Lord. On any of the readings, the line that lasted was made by Allah, ja'alna, and the name that lasted, in 37:78, was another gift. Neither was earned by those who inherit it. What each person adds to that inheritance, faith or its absence, good or harm, is the only part that is truly theirs.",
+            "bn": "আয়াতটি পাঠকের হাতে যা তুলে দেয়, তা গর্ব নয়, শোকর করার কারণ। অধিকাংশ তাফসীরকারের পাঠে আজকের প্রতিটি পরিবার এসেছে প্লাবন পার হওয়া অল্প কয়েকজন মানুষ থেকে, কারণ একজন মানুষ রবকে ডেকে যাচ্ছিলেন। যে পাঠই ধরা হোক, টিকে থাকা বংশ আল্লাহরই বানানো, জাআলনা। আর ৩৭:৭৮ আয়াতে টিকে থাকা সুনাম আরেকটি দান। উত্তরাধিকারীরা এর কোনোটিই কামাই করেনি। এই উত্তরাধিকারে প্রত্যেকে নিজে যা যোগ করে, ঈমান নাকি তার অভাব, কল্যাণ নাকি ক্ষতি, কেবল সেটুকুই সত্যিকার অর্থে তার নিজের।"
+          }
+        ]
+      }
+    ]
+  },
   "37:79": {
     "sections": [
       {

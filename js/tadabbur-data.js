@@ -52129,6 +52129,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your recompense is built from what you habitually do. Look at your habits now, while they can still change, instead of reading the warning as meant only for others.",
     "lessonBn": "আপনার প্রতিফল গড়া হবে আপনার নিয়মিত আমল দিয়ে। সতর্কবাণীটা শুধু অন্যদের জন্য ভেবে সরিয়ে না রেখে, বদলানোর সময় থাকতেই নিজের অভ্যাসগুলোর দিকে তাকান।"
+  },
+  "37:77": {
+    "reflectionEn": "After the rescue comes one short line: and We made his descendants the ones who remained. The flood took a whole people, and the earth was filled again by the family of the man who had called on his Lord. Many read it as the root of every family alive today. Yet the same story shows that blood was never what saved anyone: one of Nuh's own sons refused the ship and was among the drowned. The line that lasted was a gift to a believer, not a prize for being born into the right house. So whatever I believe about my own ancestry, I did not earn it. What will I pass on that is truly mine to give?",
+    "reflectionBn": "উদ্ধারের পরেই ছোট্ট একটি বাক্য: আর আমি তাঁর বংশধরদেরকেই টিকিয়ে রাখলাম। প্লাবন গোটা একটি জাতিকে ভাসিয়ে নিল। পৃথিবী আবার ভরে উঠল সেই মানুষটির পরিবার দিয়ে, যিনি রবকে ডেকেছিলেন। অনেকের মতে আজকের প্রতিটি পরিবারের শিকড় এখানেই। অথচ এই কাহিনিই দেখায়, রক্তের টান কাউকে বাঁচায়নি। নূহ (আঃ)-এর নিজের এক ছেলে নৌকায় উঠতে রাজি হয়নি, ডুবে যাওয়াদের দলে মিশে গেছে। যে বংশ টিকে রইল, তা ছিল একজন মুমিনের প্রতি দান, ভালো ঘরে জন্মানোর পুরস্কার নয়। তাহলে নিজের বংশ নিয়ে আমি যা-ই ভাবি, সেটা আমার কামাই নয়। আমার পরে যারা আসবে, তাদের হাতে আমি এমন কী তুলে দেব, যা সত্যিই আমার নিজের?",
+    "pointsEn": [
+      "When I think about where I come from, what do I feel most: pride, gratitude or nothing at all? Which of these does this verse invite?",
+      "Have I ever judged someone, even silently, by the family, tribe or nation they were born into?",
+      "Nuh's own son was not saved by being his son. What am I leaning on that I did not choose and that cannot answer for me?",
+      "If my children and their children remain after me, what do I hope they will have received from me besides a name?",
+      "Which of my prayers might still be answered in people I will never meet?"
+    ],
+    "pointsBn": [
+      "নিজের শিকড়ের কথা ভাবলে আমার মনে সবচেয়ে বেশি কী জাগে: গর্ব, কৃতজ্ঞতা, নাকি কিছুই না? এ আয়াত এর কোনটির দিকে ডাকে?",
+      "মনে মনে হলেও কখনো কি কাউকে তার পরিবার, গোত্র বা জাতি দেখে বিচার করেছি?",
+      "নূহ (আঃ)-এর ছেলে ছেলে হওয়ার জোরে বাঁচেনি। আমি এমন কিসের উপর ভর দিয়ে আছি, যা আমি বেছে নিইনি আর যা আমার হয়ে জবাব দিতে পারবে না?",
+      "আমার পরে আমার সন্তান আর তাদের সন্তানেরা থেকে গেলে, একটা নাম ছাড়া আমার কাছ থেকে তারা আর কী পেয়েছে বলে আশা করি?",
+      "আমার কোন দোয়ার জবাব হয়তো এখনো আসছে এমন মানুষের জীবনে, যাদের আমি কোনোদিন দেখব না?"
+    ],
+    "lessonEn": "Your ancestry is a gift you did not earn and cannot spend. Rank no one by descent; what you pass on that counts is faith and good, not blood.",
+    "lessonBn": "বংশ এমন এক দান, যা আপনি কামাই করেননি, খরচও করতে পারবেন না। জন্ম দেখে কাউকে ছোট-বড় করবেন না। পরের প্রজন্মের জন্য যা সত্যিই গোনায় আসে, তা ঈমান আর নেক আমল, রক্ত নয়।"
   }
 };
 
