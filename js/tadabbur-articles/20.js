@@ -3091,6 +3091,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pharaoh Finally Speaks",
+          "bn": "অবশেষে ফেরাউনের মুখে কথা"
+        },
+        "p": [
+          {
+            "en": "Qāla fa-man rabbukumā yā Mūsā: he said, then who is the Lord of you two, O Mūsā? In Arabic it is four words, and they are the first words this surah gives to Pharaoh. Until now he has only been spoken about. In 20:24 and 20:43 he is described as having transgressed, and in 20:45 the two brothers fear that he will hasten against them or overstep. Now he speaks for himself, and the first thing he says is a question about the Lord who sent them.",
+            "bn": "কালা ফামার রাব্বুকুমা ইয়া মূসা: সে বলল, তাহলে হে মূসা, তোমাদের দুজনের রব কে? আরবিতে মাত্র চারটি শব্দ, আর এ সূরায় ফেরাউনের মুখে এগুলোই প্রথম কথা। এতক্ষণ তার কথা এসেছে কেবল অন্যের মুখে। ২০:২৪ ও ২০:৪৩ আয়াতে সে সীমালঙ্ঘনকারী। ২০:৪৫ আয়াতে দুই ভাইয়ের ভয়, সে হয়তো তাঁদের উপর চড়াও হবে কিংবা বাড়াবাড়ি করবে। এবার সে নিজে মুখ খোলে। আর প্রথমেই প্রশ্ন তোলে সেই রব সম্পর্কে, যিনি তাঁদের পাঠিয়েছেন।"
+          },
+          {
+            "en": "The verse passes over the walk to the palace and the delivery of the message, and lands straight on the reply. The message they were sent to carry ends in 20:47 and 20:48: we are messengers of your Lord, let the Children of Israel go, we have brought a sign, peace is on whoever follows the guidance, and the punishment is on whoever denies and turns away. Pharaoh says nothing here of the Children of Israel or of the sign. He goes to the root of the claim, the Lord in whose name it was made.",
+            "bn": "প্রাসাদে যাওয়া, বার্তা পৌঁছে দেওয়া, এসবের বিবরণ আয়াত ছেড়ে যায়। সরাসরি চলে আসে জবাবে। যে বার্তা নিয়ে তাঁদের পাঠানো হয়েছিল, তা শেষ হয় ২০:৪৭ ও ২০:৪৮ আয়াতে: আমরা তোমার রবের রাসূল, বানী ইসরাঈলকে আমাদের সঙ্গে যেতে দাও, আমরা নিদর্শন নিয়ে এসেছি, যে হেদায়েত মানে তার জন্য শান্তি, আর যে মিথ্যা বলে উড়িয়ে দেয় ও মুখ ফিরিয়ে নেয় তার উপর আজাব। এ আয়াতে ফেরাউন বানী ইসরাঈলের কথা তোলে না, নিদর্শনের কথাও না। সে হাত দেয় দাবির গোড়ায়, যে রবের নামে দাবিটা করা হয়েছে, তাঁর উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked by Way of Denial",
+          "bn": "অস্বীকারের সুরে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "How should the question be heard? Al-Muyassar answers in a phrase: Pharaoh said it to the two of them 'alā wajh al-inkār, by way of denial. As-Sa'di uses the same words, with one difference of address: in his gloss Pharaoh says it to Mūsā. Its form is a question; its force, in both commentaries, is a refusal. The small difference over whom he addressed is carried by the verse itself, which has a dual pronoun and a single name.",
+            "bn": "প্রশ্নটা কীভাবে শুনতে হবে? মুয়াসসার এক কথায় উত্তর দেয়: ফেরাউন দুজনকে কথাটা বলেছিল 'আলা ওয়াজহিল ইনকার', অর্থাৎ অস্বীকারের সুরে। সা'দীও একই শব্দ ব্যবহার করেন, তফাত শুধু একটা জায়গায়: তাঁর ব্যাখ্যায় ফেরাউন কথাটা বলে মূসাকে। গড়নে এটা প্রশ্ন, কিন্তু দুই তাফসীরেই এর আসল জোর প্রত্যাখ্যানে। কাকে বলা হলো, এই ছোট্ট মতভেদটুকু আয়াতের ভেতরেই ধরা আছে। সর্বনাম দ্বিবচন, অথচ নাম মাত্র একজনের।"
+          },
+          {
+            "en": "Ibn Kathir names what was being refused. Allah, he writes, is telling about Pharaoh that he said this to Mūsā in denial of the existence of the Maker, the Creator, the God of everything, its Lord and its Sovereign. Among the commentaries fetched for this verse, his is the fullest statement of the denial: not a doubt about which god had sent the two, but a refusal that any Maker stands behind the world at all.",
+            "bn": "কী অস্বীকার করা হচ্ছিল, ইবন কাসীর তার নাম বলে দেন। তাঁর কথায়, আল্লাহ ফেরাউন সম্পর্কে জানাচ্ছেন যে সে মূসাকে এ কথা বলেছিল স্রষ্টার অস্তিত্বকেই অস্বীকার করে। সেই স্রষ্টা, যিনি সবকিছুর ইলাহ, সবকিছুর রব ও মালিক। এ আয়াতের জন্য যেসব তাফসীর সংগ্রহ করা হয়েছে, তার মধ্যে অস্বীকারের সবচেয়ে পূর্ণ বিবরণ তাঁরই। প্রশ্ন এখানে নয় যে কোন ইলাহ দুজনকে পাঠালেন। প্রশ্ন হলো, জগতের পেছনে আদৌ কোনো স্রষ্টা আছেন কি না, আর ফেরাউন তা মানতে নারাজ।"
+          },
+          {
+            "en": "This shapes the reading of the whole exchange. None of the commentaries fetched for this verse treats Pharaoh's words as a sincere enquiry. So none is supplied here. What the sources give is denial in the shape of a question, and what follows is read in that light: Mūsā (AS) answers in 20:50, and Pharaoh asks again in 20:51, a second question treated in its own place. The concern here is only the first question, and the refusal folded inside it. No commentary fetched for the verse attaches a hadith to it.",
+            "bn": "পুরো কথোপকথনটা কীভাবে পড়া হবে, তা এখান থেকেই ঠিক হয়। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরই ফেরাউনের কথাকে আন্তরিক জিজ্ঞাসা বলে পড়ে না। তাই এখানেও তেমন কোনো ব্যাখ্যা জুড়ে দেওয়া হচ্ছে না। উৎসগুলো যা দেয় তা হলো প্রশ্নের চেহারায় অস্বীকার। পরের অংশও সেভাবেই পড়া হয়। মূসা (আঃ) জবাব দেন ২০:৫০ আয়াতে, আর ফেরাউন আবার প্রশ্ন করে ২০:৫১ আয়াতে। দ্বিতীয় প্রশ্নের আলোচনা তার নিজের জায়গায়। এখানে কথা শুধু প্রথম প্রশ্নটা নিয়ে, আর তার ভেতরে ভাঁজ করে রাখা প্রত্যাখ্যান নিয়ে। সংগৃহীত কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sender Is the Target",
+          "bn": "নিশানা প্রেরক নিজেই"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi glosses the question with a single clause: who is your god, the one who sent you both? Ibn Kathir's gloss runs close to it: meaning, the one who sent you and dispatched you, who is he? Both tie the question to the claim the brothers had just made, that they are messengers. The particle fa in fa-man, meaning then, ties the reply to what came before. Pharaoh does not test the messengers; he aims at the one who sent them.",
+            "bn": "বাগাভী প্রশ্নটার ব্যাখ্যা দেন একটিমাত্র বাক্যে: তোমাদের সেই ইলাহ কে, যিনি তোমাদের দুজনকে পাঠিয়েছেন? ইবন কাসীরের ব্যাখ্যাও কাছাকাছি: অর্থাৎ যিনি তোমাকে পাঠিয়েছেন, প্রেরণ করেছেন, তিনি কে? দুজনেই প্রশ্নটাকে বেঁধে দেন দুই ভাইয়ের সদ্য করা দাবির সঙ্গে, যে তাঁরা রাসূল। ফামান শব্দের শুরুর 'ফা', অর্থাৎ 'তাহলে', জবাবটাকে আগের কথার সঙ্গে জুড়ে দেয়। ফেরাউন রাসূলদের যাচাই করতে যায় না। তার নিশানা যিনি পাঠিয়েছেন, তিনি।"
+          },
+          {
+            "en": "Ibn Kathir continues the paraphrase in Pharaoh's voice: for I do not know him, and I know of no god for you other than me. He gives these words as the sense of the verse, and their second half matches what the Qur'an reports from Pharaoh at 28:38. In Ibn Kathir's reading, then, 20:49 is less a question than a ruler's claim that he knows of no god for his hearers except himself.",
+            "bn": "ইবন কাসীর ব্যাখ্যাটা চালিয়ে যান ফেরাউনের জবানিতে: কারণ আমি তাকে চিনি না, আর আমি ছাড়া তোমাদের কোনো ইলাহ আছে বলে আমি জানি না। এ কথাগুলো তিনি দেন আয়াতের অর্থ হিসেবে। এর শেষ অংশ মিলে যায় ২৮:৩৮ আয়াতে ফেরাউনের মুখে কুরআন যা উদ্ধৃত করেছে, তার সঙ্গে। ইবন কাসীরের পাঠে তাই ২০:৪৯ যতটা প্রশ্ন, তার চেয়ে বেশি এক শাসকের দাবি: নিজেকে ছাড়া শ্রোতাদের আর কোনো ইলাহ আছে বলে সে জানে না।"
+          },
+          {
+            "en": "The wording carries one more turn. In 20:47 the brothers were told to say, we are messengers of your Lord, rabbika, the Lord of Pharaoh himself. Pharaoh's reply hands the title back: rabbukumā, the Lord of you two. They had placed him under that Lord; he places the Lord with them. The commentaries fetched here do not dwell on this shift, so it is offered only as what the two verses show side by side.",
+            "bn": "শব্দে আরও একটা মোচড় আছে। ২০:৪৭ আয়াতে দুই ভাইকে বলতে বলা হয়েছিল: আমরা তোমার রবের রাসূল। 'রাব্বিকা', অর্থাৎ ফেরাউনেরই রব। ফেরাউনের জবাব উপাধিটা ফিরিয়ে দেয়: 'রাব্বুকুমা', তোমাদের দুজনের রব। তাঁরা তাকে সেই রবের অধীন বলে ঘোষণা করেছিলেন। সে রবকে ঠেলে দেয় তাঁদের দিকে। সংগৃহীত তাফসীরগুলো এই বদলটা নিয়ে আলাদা কিছু বলে না। তাই এখানে শুধু দুই আয়াত পাশাপাশি রাখলে যা চোখে পড়ে, ততটুকুই বলা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Addressed, Mūsā Named",
+          "bn": "সম্বোধন দুজনকে, নাম একজনের"
+        },
+        "p": [
+          {
+            "en": "The grammar holds a small puzzle. Rabbukumā, your Lord, is dual: Pharaoh speaks of both brothers. Then yā Mūsā, O Mūsā, names only one. Why is Hārūn (AS) included in the pronoun but left out of the call? Al-Qurtubi gives three answers and settles none of them. The first he states without qualification: Pharaoh's words are reported with Mūsā alone for the sake of ru'ūs al-āy, the verse endings. The rhyme of this passage runs on a long final a, and the name Mūsā falls on it.",
+            "bn": "ব্যাকরণে একটা ছোট্ট ধাঁধা আছে। 'রাব্বুকুমা', তোমাদের রব, দ্বিবচন: ফেরাউন দুই ভাইয়ের কথাই বলছে। তারপর 'ইয়া মূসা', হে মূসা, এখানে নাম কেবল একজনের। সর্বনামে হারূন (আঃ) আছেন, অথচ ডাকে নেই কেন? কুরতুবী তিনটি উত্তর দেন, কোনোটাকেই চূড়ান্ত করেন না। প্রথমটা তিনি বলেন কোনো শর্ত ছাড়াই: 'রুউসুল আই', অর্থাৎ আয়াতের শেষ প্রান্তের মিলের খাতিরে ফেরাউনের কথা এসেছে শুধু মূসার নাম নিয়ে। এ অংশের অন্ত্যমিল দাঁড়িয়ে আছে দীর্ঘ 'আ' ধ্বনির উপর, আর মূসা নামটি ঠিক সেই ধ্বনিতেই শেষ হয়।"
+          },
+          {
+            "en": "Read the neighbours and the pattern is plain: ṭaghā and yakhshā in 20:43 and 20:44, yaṭghā and arā in 20:45 and 20:46, al-hudā and tawallā in 20:47 and 20:48, then Mūsā here, hadā in 20:50 and al-ūlā in 20:51. On this first view the name answers the sound of the passage. The second view al-Qurtubi gives, like the third, under qīla, it was said: Pharaoh singled Mūsā out because he was the bearer of the message, of the speech and of the sign.",
+            "bn": "আশপাশের আয়াতগুলো পড়লেই ছকটা স্পষ্ট। ২০:৪৩ ও ২০:৪৪ আয়াতে তাগা আর ইয়াখশা, ২০:৪৫ ও ২০:৪৬ আয়াতে ইয়াতগা আর আরা, ২০:৪৭ ও ২০:৪৮ আয়াতে আল-হুদা আর তাওয়াল্লা, তারপর এখানে মূসা, ২০:৫০ আয়াতে হাদা, ২০:৫১ আয়াতে আল-ঊলা। প্রথম মত অনুযায়ী নামটা এসেছে এই ধ্বনির টানে। দ্বিতীয় মতটি কুরতুবী আনেন 'কীলা', অর্থাৎ 'বলা হয়েছে' বলে, তৃতীয়টিও তেমনি। দ্বিতীয় মত হলো: ফেরাউন মূসাকে আলাদা করে ডেকেছে, কারণ রিসালাত, কথা আর নিদর্শন, তিনটিরই বাহক ছিলেন তিনি।"
+          },
+          {
+            "en": "The third view: both of them conveyed the message, even though Hārūn was silent, because at the time of speaking only one person speaks, and when he stops, the other backs him and supports him. On this reading the dual is exact. Both brothers delivered the message, and one voice carried it. Al-Qurtubi sets the three side by side without choosing among them, and nothing here needs to choose either. Each view explains the same fact in the verse: a dual pronoun, followed by a single name.",
+            "bn": "তৃতীয় মত: দুজনেই রিসালাত পৌঁছে দিয়েছিলেন, যদিও হারূন ছিলেন চুপ। কারণ কথা বলার সময় একজনই কথা বলে। সে থামলে অন্যজন তার পাশে দাঁড়ায়, তাকে জোর জোগায়। এ পাঠে দ্বিবচনটা একেবারে যথার্থ। বার্তা পৌঁছেছে দুজনের তরফ থেকে, কণ্ঠ ছিল একজনের। কুরতুবী তিনটি মত পাশাপাশি রাখেন, কোনোটা বেছে নেন না। এখানেও বেছে নেওয়ার দরকার নেই। প্রতিটি মতই আয়াতের একই বাস্তবতা ব্যাখ্যা করে: সর্বনাম দ্বিবচন, তারপর নাম কেবল একজনের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Quiet Brother Earned",
+          "bn": "চুপ থাকা ভাইয়ের প্রাপ্তি"
+        },
+        "p": [
+          {
+            "en": "From this third view al-Qurtubi draws what he calls a fā'idat 'ilm, a point of knowledge, out of the way the verse is built. When two people are charged with a task and one of them carries it out, while the other is present there in person, not needed at one moment though needed at another, then both have discharged what they were charged with, both have carried it out, and both have earned the reward. In al-Qurtubi's reading he has done the task.",
+            "bn": "এই তৃতীয় মত থেকে কুরতুবী আয়াতের গঠন দেখে একটা কথা বের করেন, যাকে তিনি বলেন 'ফায়িদাতু ইলম', জ্ঞানের এক উপকারী কথা। দুজন মানুষকে যদি একটা কাজের ভার দেওয়া হয়, আর তাদের একজন কাজটা করে, অন্যজন সেখানে সশরীরে হাজির থাকে, কোনো মুহূর্তে তাকে লাগে না, আবার কোনো মুহূর্তে লাগে, তবে দুজনেই নিজেদের দায়িত্ব আদায় করেছে। কাজটা দুজনেরই করা, সওয়াবের হকদারও দুজনেই। কুরতুবীর পাঠে কাজটা সেও করেছে।"
+          },
+          {
+            "en": "His evidence is the run of commands given to both. Allah said, go, both of you, to Pharaoh (20:43); and go, you and your brother (20:42); and so speak to him, both of you (20:44). Then, al-Qurtubi says, at the moment of the exchange Allah let us know, through the words fa-man rabbukumā, that Hārūn was present with Mūsā. The dual in Pharaoh's mouth becomes the witness that the second brother stood in the room.",
+            "bn": "তাঁর দলিল দুজনকে একসঙ্গে দেওয়া হুকুমগুলো। আল্লাহ বলেছেন, তোমরা দুজন ফেরাউনের কাছে যাও (২০:৪৩)। বলেছেন, তুমি আর তোমার ভাই যাও (২০:৪২)। বলেছেন, তোমরা দুজন তার সঙ্গে কথা বলো (২০:৪৪)। কুরতুবী বলেন, তারপর কথোপকথনের মুহূর্তে আল্লাহ 'ফামার রাব্বুকুমা' শব্দ দিয়ে আমাদের জানিয়ে দিলেন যে হারূন মূসার সঙ্গে উপস্থিত ছিলেন। ফেরাউনের মুখের দ্বিবচনই সাক্ষী হয়ে দাঁড়ায় যে দ্বিতীয় ভাইও সেখানে ছিলেন।"
+          },
+          {
+            "en": "This is al-Qurtubi's inference, and a generous one. Much shared work is carried by one voice while another stands beside it: the colleague next to the one who speaks to an official, the second teacher in a classroom, the companion who stays in the room so that the speaker is not alone. His point is that presence in a charge given to both is not idleness. Mūsā's asking for Hārūn and their partnership belong to 20:30 and 20:32. Here the point is narrower: what the quiet one earned.",
+            "bn": "এটা কুরতুবীর অনুমান, আর বড় উদার অনুমান। অনেক যৌথ কাজই চলে একজনের কণ্ঠে, অন্যজন থাকে পাশে দাঁড়িয়ে। কোনো কর্মকর্তার সঙ্গে যিনি কথা বলছেন, তাঁর পাশের সহকর্মী। ক্লাসঘরে দ্বিতীয় শিক্ষক। কিংবা সেই সঙ্গী, যিনি ঘরে থেকে যান যাতে বক্তা একা না পড়েন। কুরতুবীর কথা হলো, দুজনকে দেওয়া দায়িত্বে হাজির থাকা অলসতা নয়। হারূনকে চেয়ে নেওয়া আর দুই ভাইয়ের অংশীদারির আলোচনা ২০:৩০ ও ২০:৩২ আয়াতে। এখানে কথাটা আরও সরু: চুপ থাকা ভাই কী অর্জন করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Surah's Wording",
+          "bn": "আরেক সূরার শব্দে"
+        },
+        "p": [
+          {
+            "en": "Surat ash-Shu'arā' reports an exchange with Pharaoh in other words. There the brothers are told in 26:16 to say, we are messengers of the Lord of the worlds, and Pharaoh's question in 26:23 is wa-mā rabbu l-'ālamīn: and what is the Lord of the worlds? In Ṭā Hā the brothers say your Lord, and he asks who is the Lord of you two. In ash-Shu'arā' they say the Lord of the worlds, and he asks what that is. In both, his question takes up the title they used.",
+            "bn": "সূরা আশ-শুআরা ফেরাউনের সঙ্গে কথোপকথনের বিবরণ দেয় অন্য শব্দে। সেখানে ২৬:১৬ আয়াতে দুই ভাইকে বলতে বলা হয়: আমরা বিশ্বজগতের রবের রাসূল। আর ২৬:২৩ আয়াতে ফেরাউনের প্রশ্ন: 'ওয়ামা রাব্বুল আলামীন', বিশ্বজগতের রব আবার কী? সূরা ত্বা-হায় দুই ভাই বলেন 'তোমার রব', আর সে জিজ্ঞেস করে তোমাদের দুজনের রব কে। আশ-শুআরায় তাঁরা বলেন 'বিশ্বজগতের রব', আর সে জিজ্ঞেস করে, সেটা আবার কী। দুই জায়গাতেই তার প্রশ্ন তুলে নেয় ঠিক সেই উপাধি, যা তাঁরা ব্যবহার করেছিলেন।"
+          },
+          {
+            "en": "The commentaries fetched for 20:49 do not compare the two passages, so the comparison stops at what the texts show. No meaning is built here on who against what. What they share is enough for a reader: in each, the question Pharaoh puts about the Lord picks up the very words of the messengers and turns them back on them. In each, too, the answer that follows is about that Lord, in 26:24 there and in 20:50 here.",
+            "bn": "২০:৪৯ আয়াতের জন্য সংগৃহীত তাফসীরগুলো এই দুই অংশের তুলনা করে না। তাই তুলনা থেমে থাকে কেবল শব্দে যা দেখা যায়, সেখানে। 'কে' আর 'কী'-র তফাত থেকে এখানে কোনো অর্থ গড়া হচ্ছে না। পাঠকের জন্য দুটোর মিলটুকুই যথেষ্ট। দুই জায়গাতেই রব সম্পর্কে ফেরাউনের প্রশ্ন রাসূলদের নিজেদের শব্দ তুলে নিয়ে তাঁদের দিকেই ফিরিয়ে দেয়। আর দুই জায়গাতেই পরের জবাব সেই রবকে নিয়েই, সেখানে ২৬:২৪ আয়াতে, এখানে ২০:৫০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Words, Not a Verdict",
+          "bn": "কথা ফেরাউনের, রায় নয়"
+        },
+        "p": [
+          {
+            "en": "The words of this verse are Pharaoh's. The Qur'an reports them, and reports them in order to answer them; they are not the article's voice and not a teaching to repeat. The same holds for Ibn Kathir's paraphrase in Pharaoh's voice: it sets out what the denial meant, so that it can be seen for what it was. Quoting a denier accurately is part of answering him, and the next verse gives the answer.",
+            "bn": "এ আয়াতের কথাগুলো ফেরাউনের। কুরআন সেগুলো উদ্ধৃত করে জবাব দেওয়ার জন্য। এগুলো এই লেখার নিজের কথা নয়, আবার মুখে মুখে ফেরানোর মতো কোনো শিক্ষাও নয়। ফেরাউনের জবানিতে ইবন কাসীর যে ব্যাখ্যা দেন, তার বেলাতেও একই কথা। তিনি অস্বীকারের মানেটা খুলে দেখান, যাতে তার আসল চেহারা ধরা পড়ে। অস্বীকারকারীর কথা ঠিকঠাক উদ্ধৃত করা তাকে জবাব দেওয়ারই অংশ। জবাব আসে পরের আয়াতে।"
+          },
+          {
+            "en": "This also needs saying plainly. The verse describes what the text describes: one ruler, in one story, denying the Lord of the messengers sent to him. It licenses nothing against any living person or community. It is not a code for any present-day ruler, government or party, and it gives no one a warrant to call a living opponent Pharaoh and treat him accordingly. The story is told so that its listeners weigh their own response to the truth, and it is misused when it becomes a name to throw at someone else.",
+            "bn": "এ কথাও সোজাসুজি বলা দরকার। আয়াত ঠিক ততটুকুই বর্ণনা করে, যতটুকু তার শব্দে আছে: একটি কাহিনিতে একজন শাসক, যে তার কাছে পাঠানো রাসূলদের রবকে অস্বীকার করছে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজকের কোনো শাসক, সরকার বা দলের দিকে এটা কোনো ইশারা নয়। জীবিত কোনো প্রতিপক্ষকে ফেরাউন বলে ডেকে সেভাবে আচরণ করার অধিকারও এ আয়াত কাউকে দেয় না। কাহিনিটা বলা হয়েছে, যাতে শ্রোতা সত্যের সামনে নিজের জবাব যাচাই করে। অন্যের দিকে ছুড়ে মারার নাম বানালে তার অপব্যবহার হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Question Closes Doors",
+          "bn": "যে প্রশ্নে দরজা বন্ধ হয়"
+        },
+        "p": [
+          {
+            "en": "What does the verse ask of its reader? First, honesty about questions. The commentators hear Pharaoh's who as a refusal, and the same shape lives in ordinary speech. Who says so? Where is the proof? Such words can open an enquiry or close one, and often only the one asking knows which. Asking is not the fault the verse shows. It shows a question used to refuse, and it invites the reader to notice when his own questions have already decided their answer before anyone has replied.",
+            "bn": "আয়াত পাঠকের কাছে কী চায়? প্রথমত, প্রশ্ন নিয়ে সততা। তাফসীরকারেরা ফেরাউনের 'কে'-র মধ্যে শোনেন প্রত্যাখ্যান। একই ধাঁচ আমাদের রোজকার কথাতেও থাকে। কে বলেছে? প্রমাণ কোথায়? এমন কথায় অনুসন্ধানের দরজা খুলতেও পারে, বন্ধও হতে পারে। কোনটা হচ্ছে, অনেক সময় শুধু প্রশ্নকারী নিজেই জানেন। আয়াত যে দোষ দেখায়, তা প্রশ্ন করা নয়। দেখায় প্রত্যাখ্যানের কাজে লাগানো প্রশ্ন। আর পাঠককে ডাকে খেয়াল করতে, কেউ জবাব দেওয়ার আগেই কখন তাঁর নিজের প্রশ্ন উত্তরটা ঠিক করে ফেলেছে।"
+          },
+          {
+            "en": "Second, the title handed back. Pharaoh's reply makes the Lord theirs: the Lord of you two. Faith can be spoken of in the same way, as the concern of religious people, of scholars, of parents, of anyone but oneself. In the next verse Mūsā (AS) begins his answer with rabbunā, our Lord, and the reader can hold the two words side by side: yours, from him who refuses, and ours, from him who believes. The question is which of the two the reader's own speech sounds like.",
+            "bn": "দ্বিতীয়ত, ফিরিয়ে দেওয়া উপাধি। ফেরাউনের জবাবে রব হয়ে যান 'তাঁদের': তোমাদের দুজনের রব। ঈমান নিয়েও মানুষ এভাবে কথা বলতে পারে, যেন এটা ধার্মিক লোকদের ব্যাপার, আলেমদের ব্যাপার, বাবা-মায়ের ব্যাপার, শুধু নিজের ছাড়া সবার। পরের আয়াতে মূসা (আঃ) জবাব শুরু করেন 'রাব্বুনা' দিয়ে, আমাদের রব। পাঠক শব্দ দুটি পাশাপাশি রাখতে পারেন। 'তোমাদের', প্রত্যাখ্যানকারীর মুখে। 'আমাদের', বিশ্বাসীর মুখে। প্রশ্ন হলো, আমার নিজের কথা এ দুইয়ের কোনটার মতো শোনায়।"
+          },
+          {
+            "en": "Third, the quiet brother. Hārūn (AS) says nothing in this verse, and yet the question is put to him too. If al-Qurtubi's inference holds, standing faithfully beside the one who speaks, in a duty given to both, is itself a share of the work and of its reward. Many good works need such a person: present, ready, not always heard. The reader may ask beside whom he stands in some good work today, and whether he is there in heart as well as in body.",
+            "bn": "তৃতীয়ত, চুপ থাকা ভাই। এ আয়াতে হারূন (আঃ) একটি কথাও বলেন না, তবু প্রশ্নটা তাঁর দিকেও ছোড়া হয়। কুরতুবীর অনুমান যদি ঠিক হয়, তবে দুজনকে দেওয়া দায়িত্বে যিনি কথা বলছেন তাঁর পাশে বিশ্বস্তভাবে দাঁড়িয়ে থাকাও কাজের অংশ, সওয়াবেরও অংশ। অনেক ভালো কাজেই এমন মানুষ লাগে, যিনি হাজির, প্রস্তুত, অথচ সবসময় তাঁর গলা শোনা যায় না। পাঠক নিজেকে জিজ্ঞেস করতে পারেন, আজ কোন ভালো কাজে তিনি কার পাশে দাঁড়িয়ে আছেন। আর সেখানে কি তিনি শুধু শরীরে আছেন, নাকি মন দিয়েও?"
+          }
+        ]
+      }
+    ]
+  },
   "20:51": {
     "sections": [
       {

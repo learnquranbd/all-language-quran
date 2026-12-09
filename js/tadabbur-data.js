@@ -48213,6 +48213,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Eat what Allah grows for you and feed those in your care, then read the meal as a sign that points you back to the One who sent the rain.",
     "lessonBn": "আল্লাহ আপনার জন্য যা উৎপন্ন করেন তা খান, আপনার দায়িত্বে যারা আছে তাদের খাওয়ান, তারপর খাবারটাকে এমন নিদর্শন হিসেবে পড়ুন যা আপনাকে বৃষ্টিদাতার দিকে ফিরিয়ে নেয়।"
+  },
+  "20:49": {
+    "reflectionEn": "Two brothers have delivered their message: we are messengers of your Lord. Pharaoh answers in four words: then who is the Lord of you two, O Mūsā? It sounds like a question, but the commentators hear a denial in it. He is not asking in order to learn; he means that he knows of no such Lord. And the wording quietly hands the title back: they said your Lord, and he says yours, the two of you. Yet the question is put to both, though only one is named, and the silent brother beside the speaker shares the errand. So I look at my own questions. When I ask about faith, am I seeking an answer or building a wall? And whose side do I stand at quietly?",
+    "reflectionBn": "দুই ভাই বার্তা পৌঁছে দিয়েছেন: আমরা তোমার রবের রাসূল। ফেরাউন জবাব দেয় চারটি শব্দে: তাহলে হে মূসা, তোমাদের দুজনের রব কে? শুনতে প্রশ্নের মতো, কিন্তু তাফসীরকারেরা এর ভেতরে শোনেন অস্বীকার। সে জানতে চাইছে না। সে বোঝাতে চাইছে, এমন কোনো রবকে সে চেনে না। শব্দের ভেতরেও একটা চুপচাপ মোচড় আছে। তাঁরা বলেছিলেন তোমার রব, আর সে রবকে ফিরিয়ে দেয় তাঁদের হাতে: তোমাদের দুজনের রব। তবু প্রশ্নটা যায় দুজনের কাছেই, যদিও নাম নেওয়া হয় একজনের। যিনি পাশে চুপ করে দাঁড়িয়ে, দায়িত্বে তাঁরও অংশ আছে। তাই নিজের প্রশ্নগুলোর দিকে তাকাই। ঈমান নিয়ে যখন কিছু জিজ্ঞেস করি, আমি কি উত্তর খুঁজি, নাকি দেয়াল তুলি? আর আমি নীরবে কার পাশে দাঁড়িয়ে থাকি?",
+    "pointsEn": [
+      "The last time I asked a hard question about faith, was I ready to hear the answer, or had I already decided against it?",
+      "Is there a truth I keep at a distance by treating it as other people's concern rather than mine?",
+      "If someone asked me today who my Lord is, what would my answer rest on: habit, or knowledge I could explain?",
+      "Where am I the quiet partner in a good work, and am I there in heart as well as in body?",
+      "Do I notice a refusal dressed as a question in my own speech, or only in other people's?"
+    ],
+    "pointsBn": [
+      "শেষবার ঈমান নিয়ে কঠিন কোনো প্রশ্ন যখন করেছি, আমি কি উত্তর শোনার জন্য তৈরি ছিলাম, নাকি আগেই মন ঠিক করে ফেলেছিলাম যে মানব না?",
+      "এমন কোনো সত্য কি আছে, যাকে আমি দূরে সরিয়ে রাখি অন্যদের ব্যাপার ভেবে, নিজের নয়?",
+      "আজ কেউ যদি জিজ্ঞেস করে আমার রব কে, আমার উত্তর কিসের উপর দাঁড়িয়ে থাকবে: অভ্যাস, নাকি এমন জ্ঞান যা আমি বুঝিয়ে বলতে পারি?",
+      "কোন ভালো কাজে আমি নীরব সঙ্গী হয়ে আছি? সেখানে কি শুধু শরীরে আছি, নাকি মন দিয়েও?",
+      "প্রশ্নের পোশাকে মোড়া অস্বীকার কি আমি নিজের কথাতেও ধরতে পারি, নাকি শুধু অন্যের কথায়?"
+    ],
+    "lessonEn": "A question can carry a refusal. Ask about faith in order to learn, own your Lord as yours, and know that standing faithfully beside the one who speaks is a share in the work.",
+    "lessonBn": "প্রশ্নের ভেতরেও অস্বীকার লুকিয়ে থাকতে পারে। ঈমান নিয়ে প্রশ্ন করুন শেখার জন্য, রবকে নিজের রব বলে মানুন, আর জেনে রাখুন, যিনি কথা বলছেন তাঁর পাশে বিশ্বস্তভাবে দাঁড়িয়ে থাকাও কাজের অংশ।"
   }
 };
 
