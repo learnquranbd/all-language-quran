@@ -44559,6 +44559,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Service to a house of Allah stands on faith and sincerity, not on the work alone; ask what your good deeds rest on and whom they are for.",
     "lessonBn": "আল্লাহর ঘরের খেদমত দাঁড়িয়ে থাকে ঈমান আর ইখলাসের উপর, শুধু কাজের উপর নয়। নিজের নেক আমল কিসের উপর দাঁড়িয়ে আছে আর কার জন্য, তা যাচাই করে দেখুন।"
+  },
+  "9:8": {
+    "reflectionEn": "The verse before this one asked how a pact could hold, and this one answers. If these people gained the upper hand, they would honour neither kinship nor covenant. They please the believers with their mouths while their hearts refuse. It describes particular people in one particular year, and even so it says most of them, not all of them. The Qur'an will not paint a whole group with one brush, even in a verse about enemies. The mirror it holds up is for me. Does my courtesy last only while the other side is stronger? Do my words and my heart say the same thing? And when a crowd has wronged me, do I still leave room for the ones who did not?",
+    "reflectionBn": "আগের আয়াত প্রশ্ন রেখেছিল, চুক্তি টিকবে কী করে। এ আয়াত তার জবাব দেয়। এরা যদি কখনো জয়ী হয়, না আত্মীয়তার হক রাখবে, না অঙ্গীকারের। মুখের কথায় মুমিনদের খুশি রাখে, অথচ অন্তর তা মানে না। আয়াতটি নির্দিষ্ট এক বছরের নির্দিষ্ট কিছু মানুষের কথা বলছে। তবু বলছে, তাদের অধিকাংশ। সবাই নয়। শত্রুর কথা যে আয়াতে, সেখানেও কুরআন গোটা দলকে এক তুলিতে রাঙায় না। আয়নাটা আসলে আমার দিকে ফেরানো। আমার ভদ্রতা কি কেবল ততক্ষণ টেকে, যতক্ষণ অন্য পক্ষ বেশি শক্তিশালী? আমার মুখ আর মন কি একই কথা বলে? আর কোনো দল আমার উপর অন্যায় করলে, তাদের মধ্যে যারা করেনি, তাদের জন্য কি আমি জায়গা রাখি?",
+    "pointsEn": [
+      "If the balance between me and someone else tipped in my favour tomorrow, which of my promises to them would I still keep?",
+      "Where do I say pleasant words to a person while my heart says the opposite, and what would it take to make the two match?",
+      "When a group has wronged me, do I still make room for the ones among them who kept faith?",
+      "Which ties of family do I honour only while the relative is useful or strong?",
+      "Do I claim to read other people's hearts, when this verse can speak of a hidden refusal only because its Speaker knows what hearts hold?"
+    ],
+    "pointsBn": [
+      "কাল যদি আমার আর অন্য কারও মধ্যে পাল্লা আমার দিকে ঝুঁকে পড়ে, তাকে দেওয়া কোন কোন কথা তখনো আমি রাখব?",
+      "কোথায় আমি কাউকে মিষ্টি কথা বলি, অথচ মন বলে উল্টোটা? দুটোকে মেলাতে আমার কী করতে হবে?",
+      "কোনো দল আমার উপর অন্যায় করলে, তাদের মধ্যে যারা কথা রেখেছে, তাদের জন্য কি আমি জায়গা রাখি?",
+      "আত্মীয়তার কোন সম্পর্কগুলোর হক আমি দিই কেবল যতদিন সেই আত্মীয় কাজে লাগে বা ক্ষমতাবান থাকে?",
+      "অন্যের মনের কথা কি আমি পড়ে ফেলেছি বলে দাবি করি? এ আয়াত গোপন অস্বীকারের কথা বলতে পারে কেবল এজন্য যে এর বক্তা অন্তরের খবর জানেন।"
+    ],
+    "lessonEn": "Keep kinship and your word whether or not you hold the upper hand, let your tongue say what your heart means, and never condemn all where the verse says most.",
+    "lessonBn": "পাল্লা আপনার দিকে থাকুক বা না থাকুক, আত্মীয়তার হক আর দেওয়া কথা রাখুন। মুখে তা-ই বলুন যা মনে আছে, আর আয়াত যেখানে অধিকাংশ বলে, সেখানে সবাইকে দোষী করবেন না।"
   }
 };
 

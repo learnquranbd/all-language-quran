@@ -451,6 +451,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second How, Its Verb Unsaid",
+          "bn": "দ্বিতীয় কাইফা, ক্রিয়াটি উহ্য"
+        },
+        "p": [
+          {
+            "en": "Kayfa wa-in yazharu 'alaykum: how, when if they gain the upper hand over you? The verse opens with the question word of 9:7, and no verb follows it. At-Tabari explains the gap. Kayfa alone was enough to show the meaning, he says, because what it pointed to had already been said before it. When the Arabs repeat the particle after its sense has passed, they allow the verb to drop. The full sense is: how can these idolaters have a pact and a pledge with you, when if they overcome you they keep neither ill nor dhimma?",
+            "bn": "কাইফা ওয়া ইন ইয়াযহারূ আলাইকুম: কীভাবে, যখন তারা তোমাদের উপর জয়ী হলে...? আয়াতটি শুরু হয় ৯:৭-এর সেই প্রশ্নবোধক শব্দ দিয়ে, তারপর যেন মাঝপথে থেমে যায়। কাইফার পরে কোনো ক্রিয়া নেই। ফাঁকটা তাবারী ব্যাখ্যা করেন। তাঁর মতে অর্থ বোঝাতে শুধু কাইফাই যথেষ্ট ছিল, কারণ শব্দটি যেদিকে ইশারা করছে তা আগেই বলা হয়ে গেছে। অর্থ পেরিয়ে যাওয়ার পর আরবরা অব্যয়টি আবার আনলে ক্রিয়া বাদ দেওয়া চলে বলে মনে করে। পুরো কথাটা তাহলে এই: এই মুশরিকদের সঙ্গে তোমাদের চুক্তি আর অঙ্গীকার থাকবে কী করে, যেখানে তোমাদের উপর জয়ী হলে তারা না ইল্ল রাখে, না যিম্মা?"
+          },
+          {
+            "en": "He supports the point with a line of verse: you two told me that death is only in the villages, so how, when here are a hill and a dune? At-Tabari supplies the missing verb: how could death be in the villages alone, when on a hill and a dune no one escapes it either? Al-Baghawi puts the link to 9:7 in a single phrase. This is returned to the first verse, he says, and its implied wording is: how can they have a pact with Allah, how, when if they overcome you?",
+            "bn": "কথাটার পক্ষে তিনি একটি কবিতার পঙ্‌ক্তি আনেন: তোমরা দুজন আমাকে বলেছিলে মৃত্যু কেবল জনপদে, তাহলে কীভাবে, যখন এখানে টিলা আর বালিয়াড়ি? বাদ পড়া ক্রিয়াটা তাবারী পূরণ করে দেন: মৃত্যু শুধু জনপদে থাকবে কী করে, যখন টিলা আর বালিয়াড়িতেও কেউ তার হাত থেকে বাঁচে না? ৯:৭-এর সঙ্গে যোগটা বাগাভী এক কথায় ধরিয়ে দেন। তিনি বলেন, এ কথা প্রথম আয়াতের দিকে ফেরানো। উহ্য বাক্যটি এমন: আল্লাহর কাছে তাদের চুক্তি থাকবে কী করে, কীভাবে, যখন তারা তোমাদের উপর জয়ী হলে...?"
+          },
+          {
+            "en": "Al-Qurtubi hears the repetition as a renewed wonder: the verse returns to the astonishment that such people should have a pact at all, given the vileness of their deeds. Al-Baghawi also reports al-Akhfash supplying a different missing verb: how is it that you do not kill them, when if they get the better of you they keep no faith with you? The readings differ only in what the hearer fills in; in each, the question left open in 9:7 now receives its reason.",
+            "bn": "কুরতুবী এই পুনরাবৃত্তির মধ্যে নতুন করে বিস্ময় শোনেন। তাদের কাজ এত জঘন্য, তবু তাদের চুক্তি থাকবে, আয়াত আবার সেই বিস্ময়ে ফিরে আসে। বাগাভী আখফাশের আরেকটি ব্যাখ্যাও আনেন, যেখানে উহ্য ক্রিয়াটি ভিন্ন: তোমরা তাদের হত্যা করবে না কেন, যখন তারা তোমাদের উপর জয়ী হলে তোমাদের প্রতি কোনো অঙ্গীকার রক্ষা করে না? ব্যাখ্যাগুলোর পার্থক্য শুধু এখানে যে শ্রোতা ফাঁকটা কী দিয়ে ভরবে। সবগুলোতেই ৯:৭-এর খোলা প্রশ্ন এবার তার কারণ পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Balance Ever Tipped",
+          "bn": "পাল্লা যদি কখনো ঘুরত"
+        },
+        "p": [
+          {
+            "en": "Two verbs carry the condition. Al-Qurtubi glosses zahara 'ala as to overcome someone; the same verb used of a house means to climb on top of it, as in 18:97, where they could not scale the barrier. Yarqubu he takes from the guardian, ar-raqib: to keep watch over something and preserve it. Al-Baghawi adds two further glosses. Ad-Dahhak read it as they would not wait, and Qutrub as they would show no regard. Either way, the picture is of people who, once on top, would guard nothing owed to the believers.",
+            "bn": "শর্তটা দাঁড়িয়ে আছে দুটি ক্রিয়ার উপর। কুরতুবী বলেন, যাহারা আলা মানে কাউকে পরাস্ত করা। ঘরের বেলায় একই ক্রিয়ার অর্থ তার ছাদে চড়া, যেমন ১৮:৯৭-এ তারা প্রাচীর ডিঙাতে পারেনি। ইয়ারকুবূ শব্দটি তিনি নেন আর-রাকীব থেকে, যার অর্থ পাহারাদার। কোনো কিছুর উপর নজর রাখা আর তা রক্ষা করা। বাগাভী আরও দুটি ব্যাখ্যা যোগ করেন। দাহহাকের মতে, তারা অপেক্ষা করবে না। কুতরুবের মতে, তারা কোনো খাতির করবে না। যেভাবেই পড়া হোক, ছবিটা এমন লোকের, যারা উপরে উঠে গেলে মুমিনদের পাওনা কিছুই আর রক্ষা করবে না।"
+          },
+          {
+            "en": "As-Sa'di fills in the condition: if they prevailed by power and authority, they would show no mercy and would not fear Allah regarding you, but would inflict on you the worst of torment. Ibn Kathir says they would leave nothing standing and spare nothing. Al-Muyassar names the pattern in one line. The way of the idolaters, it says, is to keep their pacts as long as the upper hand belongs to others; once they feel strong against the believers, they regard neither kinship nor pact.",
+            "bn": "সা'দী শর্তটা খুলে বলেন। ক্ষমতা আর কর্তৃত্ব নিয়ে তারা জয়ী হলে তোমাদের প্রতি দয়া করত না, তোমাদের ব্যাপারে আল্লাহকে ভয় করত না। বরং তোমাদের নিকৃষ্টতম শাস্তি দিত। ইবন কাসীর বলেন, তারা কিছুই অবশিষ্ট রাখত না, কাউকে রেহাই দিত না। মুয়াসসার একটি বাক্যে ধরনটা চিনিয়ে দেয়। মুশরিকদের রীতি হলো, পাল্লা যতক্ষণ অন্যের দিকে, ততক্ষণ চুক্তি মেনে চলা। আর মুমিনদের বিরুদ্ধে নিজেদের শক্তিশালী মনে হলেই না আত্মীয়তার খেয়াল রাখে, না চুক্তির।"
+          },
+          {
+            "en": "Who exactly is described? At-Tabari reads it as the idolaters who had broken their pact, or those among them who had none, and links them to the ones the believers were ordered to kill once the sacred months had passed, in 9:5. Ibn Ishaq, in a report at-Tabari carries, said the verse meant the idolaters who held no pact for a fixed term, from the people of the general pact. Both readings keep the verse inside one campaign and one set of parties.",
+            "bn": "ঠিক কাদের বর্ণনা এখানে? তাবারীর মতে, যে মুশরিকরা চুক্তি ভেঙেছিল, অথবা তাদের মধ্যে যাদের কোনো চুক্তিই ছিল না। নিষিদ্ধ মাসগুলো পেরিয়ে গেলে যাদের হত্যার হুকুম হয়েছিল ৯:৫ আয়াতে, তিনি তাদের সঙ্গেই এদের মেলান। তাবারীর আনা এক বর্ণনায় ইবন ইসহাক বলেন, আয়াতের উদ্দেশ্য সেই মুশরিকরা, যাদের নির্দিষ্ট মেয়াদের কোনো চুক্তি ছিল না, যারা সাধারণ চুক্তির লোক। দুই ব্যাখ্যাই আয়াতটিকে একটি অভিযান আর নির্দিষ্ট কয়েকটি পক্ষের মধ্যে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ill: Kinship, Allah, or Pact",
+          "bn": "ইল্ল: আত্মীয়তা, আল্লাহ, না চুক্তি"
+        },
+        "p": [
+          {
+            "en": "What is the ill they would not keep? The commentators carry at least six answers. The first is kinship. Ibn Kathir reports through 'Ali ibn Abi Talha, 'Ikrima and al-'Awfi that Ibn 'Abbas (RA) said: al-ill is kinship and adh-dhimma is the pact; ad-Dahhak and as-Suddi, he adds, said the same. At-Tabari gives these reports with their chains. Al-Baghawi has Yaman say rahim, the tie of the womb. As-Suddi is relayed both ways: at-Tabari's report from him names pact, kinship and covenant together.",
+            "bn": "যে ইল্ল তারা রক্ষা করবে না, সেটা কী? তাফসীরকারদের কাছে অন্তত ছয়টি জবাব পাওয়া যায়। প্রথমটি আত্মীয়তা। ইবন কাসীর আলী ইবন আবী তালহা, ইকরিমা ও আওফীর সূত্রে জানান, ইবন আব্বাস (রাঃ) বলেছেন: ইল্ল মানে আত্মীয়তা, আর যিম্মা মানে চুক্তি। তিনি যোগ করেন, দাহহাক ও সুদ্দীও একই কথা বলেছেন। তাবারী এই বর্ণনাগুলো সনদসহ আনেন। বাগাভীর বর্ণনায় ইয়ামান বলেন, রাহিম, অর্থাৎ রক্তের সম্পর্ক। সুদ্দীর কথা দুইভাবেই এসেছে। তাবারীর আনা বর্ণনায় তিনি চুক্তি, আত্মীয়তা আর অঙ্গীকার তিনটিই একসঙ্গে বলেন।"
+          },
+          {
+            "en": "The second answer is Allah Himself. Mujahid, through Ibn Abi Najih, said ill means Allah, and in another report: they observe neither Allah nor anyone else. Abu Mijlaz compared it to Jibra'il, Mika'il and Israfil, as though jabr, mika and israf were each joined to il, servant of Allah. Al-Baghawi adds that 'Ubayd ibn 'Umayr read jabr-ill with a doubled lam, meaning 'Abd Allah, and that 'Ikrima read iylan with a ya. The reports from Mujahid, Abu Mijlaz and 'Ikrima are given on the same phrase where it recurs in 9:10.",
+            "bn": "দ্বিতীয় জবাব: স্বয়ং আল্লাহ। ইবন আবী নাজীহের সূত্রে মুজাহিদ বলেন, ইল্ল মানে আল্লাহ। আরেক বর্ণনায়: তারা না আল্লাহর খেয়াল রাখে, না অন্য কারও। আবু মিজলায একে তুলনা করেন জিবরাঈল, মীকাঈল আর ইসরাফীলের সঙ্গে। যেন জাবর, মীকা আর ইসরাফ প্রত্যেকটি ঈলের সঙ্গে জুড়ে বলছে, আল্লাহর বান্দা। বাগাভী যোগ করেন, উবাইদ ইবন উমাইর পড়তেন জাবর-ইল্ল, লামে তাশদীদ দিয়ে, যার অর্থ আবদুল্লাহ। আর ইকরিমা পড়তেন ঈলান, ইয়া দিয়ে। মুজাহিদ, আবু মিজলায ও ইকরিমার বর্ণনাগুলো এসেছে ৯:১০ আয়াতে একই বাক্যাংশের প্রসঙ্গে, যেখানে কথাটি আবার ফিরে আসে।"
+          },
+          {
+            "en": "Al-Baghawi also relays, with no chain, a report about Abu Bakr (RA) and a text read to him by people from Musaylima's tribe, and offers it in support of this reading; it carries no grading. The remaining answers are narrower. Mujahid in another report and Ibn Zayd said pact. Qatada said hilf, a sworn alliance. Al-Qurtubi adds al-Hasan, who said jiwar, the protection owed to a neighbour, and Abu 'Ubayda, who said yamin, an oath. Six readings, then: kinship, Allah, pact, alliance, neighbourhood, oath.",
+            "bn": "বাগাভী সনদ ছাড়া আবু বকর (রাঃ) সম্পর্কে একটি বর্ণনাও আনেন। মুসাইলিমার গোত্রের কিছু লোক তাঁকে একটি লেখা পড়ে শুনিয়েছিল। বাগাভী এটাকে এই ব্যাখ্যার সমর্থনে পেশ করেন, তবে এর কোনো মান নির্ণয় নেই। বাকি জবাবগুলো আরও সীমিত। আরেক বর্ণনায় মুজাহিদ এবং ইবন যায়দ বলেন, চুক্তি। কাতাদা বলেন, হিলফ, অর্থাৎ শপথ করে গড়া মিত্রতা। কুরতুবী যোগ করেন হাসানের মত, জিওয়ার, প্রতিবেশীর প্রাপ্য নিরাপত্তা। আর আবু উবাইদার মত, ইয়ামীন, অর্থাৎ কসম। তাহলে ছয়টি ব্যাখ্যা: আত্মীয়তা, আল্লাহ, চুক্তি, মিত্রতা, প্রতিবেশিত্ব আর কসম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Take It Whole, or Take Kinship",
+          "bn": "সবটা ধরা, না আত্মীয়তা ধরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not choose one. Ill, he says, is a name that takes in pact, contract, alliance and kinship, and it also carries the meaning Allah. Since the word holds all these and Allah did not single out one of them, the right course is to take it as generally as He left it: they observe in a believer neither Allah, nor kinship, nor pact, nor covenant. He brings Arabic verse as witness, including Ibn Muqbil on men who cut the ill and the roots of the womb, which he reads as kinship.",
+            "bn": "তাবারী কোনো একটিকে বেছে নেন না। তাঁর মতে ইল্ল এমন এক নাম, যার মধ্যে চুক্তি, অঙ্গীকার, মিত্রতা আর আত্মীয়তা সবই আছে, আবার আল্লাহর অর্থও এতে আছে। শব্দটি যখন এ সবকিছু ধারণ করে, আর আল্লাহ এর কোনো একটিকে আলাদা করেননি, তখন সঠিক পথ হলো তিনি যতটা ব্যাপক রেখেছেন ততটাই ব্যাপক ধরা। অর্থাৎ তারা কোনো মুমিনের বেলায় না আল্লাহর খেয়াল রাখে, না আত্মীয়তার, না চুক্তির, না অঙ্গীকারের। সাক্ষী হিসেবে তিনি আরবি কবিতা আনেন। ইবন মুকবিলের পঙ্‌ক্তিতে কিছু লোক ইল্ল আর রক্তের শিকড় কেটে ফেলে, তাবারী এখানে ইল্ল মানে আত্মীয়তা বোঝেন।"
+          },
+          {
+            "en": "Ibn Kathir weighs it differently. After reporting kinship and then the readings of Mujahid and Abu Mijlaz, he says the first view is the better known and the plainer, and it is the view of the majority. Al-Qurtubi adds roots in passing: al-Azhari called ill a name of Allah in Hebrew, from a word for gleaming, while others trace it to sharpness, and a pact is called ill for its clarity. So the difference stands as a difference: at-Tabari keeps every meaning; Ibn Kathir prefers kinship.",
+            "bn": "ইবন কাসীর পাল্লা মাপেন অন্যভাবে। আত্মীয়তার মত, তারপর মুজাহিদ ও আবু মিজলাযের ব্যাখ্যা উল্লেখ করে তিনি বলেন, প্রথম মতটিই বেশি প্রসিদ্ধ ও বেশি স্পষ্ট, আর অধিকাংশের মত এটাই। কুরতুবী প্রসঙ্গক্রমে শব্দের মূলের কথা আনেন। আযহারী বলেছেন, ইল্ল হিব্রু ভাষায় আল্লাহর নাম, আর এর মূল ঝলমল করা। অন্যরা মূল খোঁজেন ধার থেকে। আর চুক্তিকে ইল্ল বলা হয় তার স্বচ্ছতার জন্য। মতভেদটা তাই মতভেদ হিসেবেই থাকে। তাবারী সব অর্থ রাখেন, ইবন কাসীর আত্মীয়তাকে প্রাধান্য দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dhimma, and the Shame of Blame",
+          "bn": "যিম্মা ও নিন্দার লজ্জা"
+        },
+        "p": [
+          {
+            "en": "The second word is easier. Al-Qurtubi reports from Ibn 'Abbas (RA), ad-Dahhak and Ibn Zayd that adh-dhimma is the pact, and in at-Tabari ad-Dahhak calls it al-mithaq, the covenant. Al-Qurtubi defines it widely: every sanctity whose neglect would be a sin against you, and he notes that ahl adh-dhimma are the people of a contract. Whoever reads ill as pact, he says, takes the pairing as repetition for the sake of two different words. Ibn Zayd compared the pair to ghafur and rahim: one meaning, two words.",
+            "bn": "দ্বিতীয় শব্দটি তুলনায় সহজ। কুরতুবী ইবন আব্বাস (রাঃ), দাহহাক ও ইবন যায়দ থেকে জানান, যিম্মা মানে চুক্তি। তাবারীর বর্ণনায় দাহহাক একে বলেন মীসাক, অর্থাৎ অঙ্গীকার। কুরতুবী সংজ্ঞাটা বড় করে দেন। এমন প্রতিটি মর্যাদা, যা নষ্ট করলে আপনার গুনাহ হয়। তিনি এটাও বলেন, আহলুয যিম্মা মানে চুক্তিবদ্ধ লোকেরা। যাঁরা ইল্লকেও চুক্তি বলেন, তাঁদের মতে শব্দ দুটি আলাদা বলেই কথাটি দুবার এসেছে। ইবন যায়দ এ জোড়াকে তুলনা করেন গাফূর আর রাহীমের সঙ্গে। অর্থ একই, শব্দ দুটি।"
+          },
+          {
+            "en": "Two other readings move the word away from treaties. Al-Qurtubi names Abu 'Ubayda for tadhammum, from the root of blame: the scruple that keeps a person from what would earn reproach. At-Tabari relays the same view from some Basrans credited with knowledge of Arabic, who made it the scruple of one who holds no pact. Abu 'Ubayd said aman, a grant of safety, and cited a saying of the Prophet ﷺ for it, which al-Qurtubi relays without a source or a grading. On any reading, two restraints are named, and neither would hold them.",
+            "bn": "আরও দুটি ব্যাখ্যা শব্দটিকে চুক্তির গণ্ডি থেকে সরিয়ে নেয়। কুরতুবী আবু উবাইদার নাম নিয়ে বলেন, যিম্মা মানে তাযাম্মুম। শব্দটা নিন্দার ধাতু থেকে, অর্থাৎ যে সংকোচ মানুষকে নিন্দনীয় কাজ থেকে ফেরায়। তাবারী একই মত আনেন বসরার কিছু লোকের কাছ থেকে, যাঁরা আরবি ভাষার জ্ঞানী বলে পরিচিত। তাঁদের মতে এ সেই লোকের সংকোচ, যার কোনো চুক্তি নেই। আবু উবাইদ বলেন আমান, অর্থাৎ নিরাপত্তার প্রতিশ্রুতি। এর পক্ষে তিনি নবী ﷺ-এর একটি কথা উল্লেখ করেন, যা কুরতুবী কোনো সূত্র বা মান ছাড়াই আনেন। যেভাবেই পড়া হোক, এখানে দুটি বাঁধনের নাম আছে, আর কোনোটাই তাদের আটকাত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleasing Mouths, Unwilling Hearts",
+          "bn": "মুখে সন্তুষ্টি, অন্তরে অনীহা"
+        },
+        "p": [
+          {
+            "en": "Yurdunakum bi-afwahihim wa ta'ba qulubuhum: they please you with their mouths, and their hearts refuse. At-Tabari explains: they give you words with their tongues that run against the enmity and hatred they hide for you in themselves. Al-Qurtubi says they speak with their tongues what is pleasing on its surface. Al-Muyassar ties it back to the condition: do not be deceived by how they treat you while they fear you, for they speak to you with their tongues so that you will be content with them.",
+            "bn": "ইউরদূনাকুম বি-আফওয়াহিহিম ওয়া তা'বা কুলূবুহুম: মুখের কথায় তারা তোমাদের খুশি করে, আর তাদের অন্তর অস্বীকার করে। তাবারী বলেন, জিভ দিয়ে তারা তোমাদের এমন কথা দেয়, যা তাদের মনের ভেতরে লুকানো শত্রুতা আর বিদ্বেষের উল্টো। কুরতুবীর ভাষায়, তারা মুখে এমন কথা বলে যার বাইরের চেহারা খুশি করার মতো। মুয়াসসার কথাটিকে আবার শর্তের সঙ্গে জুড়ে দেয়। তোমাদের ভয়ে থাকার সময় তারা তোমাদের সঙ্গে যে আচরণ করে, তাতে ধোঁকা খেয়ো না। তারা মুখে কথা বলে, যাতে তোমরা তাদের উপর সন্তুষ্ট থাকো।"
+          },
+          {
+            "en": "What do the hearts refuse? The commentators name three different objects. At-Tabari says the hearts refuse to submit to you by confirming what the tongues have shown. Al-Baghawi says they refuse faith. As-Sa'di says they refuse inclination and love toward you, and calls them enemies in truth. The three are not rivals so much as layers, from outward compliance down to inward feeling, and the verse leaves the object of ta'ba unnamed, so that every layer fits. At-Tabari reads the whole clause as a warning to the believers of that campaign.",
+            "bn": "অন্তর অস্বীকার করে কোন জিনিস? তাফসীরকারেরা তিনটি ভিন্ন জিনিসের নাম বলেন। তাবারীর মতে, মুখে যা প্রকাশ করেছে তা সত্য বলে মেনে নিয়ে তোমাদের কাছে নত হতে অন্তর রাজি নয়। বাগাভীর মতে, অন্তর ঈমান অস্বীকার করে। সা'দীর মতে, তোমাদের প্রতি ঝোঁক আর ভালোবাসা অস্বীকার করে, আর তিনি এদের প্রকৃত শত্রু বলেন। তিনটি মত পরস্পরের প্রতিদ্বন্দ্বী নয়, বরং স্তর। বাইরের আনুগত্য থেকে ভেতরের অনুভূতি পর্যন্ত। আয়াত তা'বা ক্রিয়ার কর্ম উল্লেখ করেনি, তাই প্রতিটি স্তরই খাপ খায়। তাবারী পুরো বাক্যটিকে সেই অভিযানের মুমিনদের প্রতি সতর্কবাণী হিসেবে পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Most and Not All",
+          "bn": "অধিকাংশ কেন, সবাই কেন নয়"
+        },
+        "p": [
+          {
+            "en": "Wa aktharuhum fasiqun: and most of them are defiantly disobedient. Al-Baghawi raises the obvious objection himself. This is about the idolaters, and all of them are fasiq, so why say most? His answer: fisq here means breaking the pact. Among the idolaters were some who kept their pact, and most broke theirs, so the verse says most. Al-Qurtubi makes the same move from another side: every disbeliever is fasiq, but here the word means those who were open in their vices and in breaking the pact.",
+            "bn": "ওয়া আকসারুহুম ফাসিকূন: আর তাদের অধিকাংশই নাফরমান। স্বাভাবিক আপত্তিটা বাগাভী নিজেই তোলেন। কথা তো মুশরিকদের নিয়ে, আর তারা সবাই ফাসিক। তাহলে অধিকাংশ কেন? তাঁর জবাব: এখানে ফিসক মানে চুক্তি ভাঙা। মুশরিকদের মধ্যে কেউ কেউ নিজেদের চুক্তি রক্ষা করেছিল, আর অধিকাংশ ভেঙেছিল। তাই আয়াত বলছে অধিকাংশ। কুরতুবী অন্য দিক থেকে একই জায়গায় পৌঁছান। প্রত্যেক কাফিরই ফাসিক, তবে এখানে শব্দটি দিয়ে বোঝানো হয়েছে তাদের, যারা প্রকাশ্যে মন্দ কাজ করত আর চুক্তি ভাঙত।"
+          },
+          {
+            "en": "The others gloss the word without that question. At-Tabari: most of them oppose your pact and break it, deny their Lord and leave His obedience. Al-Muyassar: most of them rebel against Islam and break the pact. As-Sa'di: they have neither religion nor muruwwa, the basic decency a person owes others. Ma'arif al-Qur'an reads most as a hint that not all of them were like that, and points to 5:8, where hatred of a people must not lead the believers away from justice.",
+            "bn": "বাকিরা এ প্রশ্ন না তুলেই শব্দটির ব্যাখ্যা দেন। তাবারী: তাদের অধিকাংশ তোমাদের চুক্তির বিরোধী, তা ভঙ্গকারী, নিজেদের রবকে অস্বীকারকারী, তাঁর আনুগত্য থেকে বেরিয়ে যাওয়া লোক। মুয়াসসার: অধিকাংশ ইসলামের বিরুদ্ধে বিদ্রোহী, চুক্তি ভঙ্গকারী। সা'দী: তাদের না আছে দ্বীন, না মুরুওয়াত, অর্থাৎ মানুষের প্রতি ন্যূনতম ভদ্রতা। মাআরিফুল কুরআন অধিকাংশ শব্দে ইঙ্গিত পায় যে সবাই এমন ছিল না। সেখানে ৫:৮ আয়াতের দিকে নির্দেশ করা হয়েছে, যেখানে কোনো সম্প্রদায়ের প্রতি বিদ্বেষ যেন মুমিনদের ইনসাফ থেকে সরিয়ে না দেয়।"
+          },
+          {
+            "en": "The point is small and easy to miss. Even in a verse explaining why a pact with these parties could not hold, at the very moment the breach is named, the Qur'an counts. It does not say all. The text itself leaves room for those who kept faith, and no one who quotes it in an argument has the right to close that room.",
+            "bn": "কথাটা ছোট, সহজেই চোখ এড়িয়ে যায়। যে আয়াত বলছে এই পক্ষগুলোর সঙ্গে চুক্তি কেন টিকতে পারে না, যে মুহূর্তে চুক্তিভঙ্গের নাম নেওয়া হচ্ছে, সেখানেও কুরআন গুনে বলে। সবাই বলে না। যারা কথা রেখেছিল, তাদের জন্য আয়াত নিজেই জায়গা রেখেছে। কোনো তর্কে এ আয়াত উদ্ধৃত করে সেই জায়গা বন্ধ করার অধিকার কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only Its Speaker Knows Hearts",
+          "bn": "অন্তরের খবর কেবল তাঁর"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly, in both languages. The verse describes what it describes: idolaters of one year, in the campaign that opens with the declaration at 9:1, who would keep neither kinship nor pact if they ever prevailed. It licenses nothing against any living person or community. None of the tafsirs read for this verse attaches a sound hadith to it. The same phrase returns in 9:10, about a believer, and belongs to the same setting.",
+            "bn": "কথাটা দুই ভাষাতেই সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এক বছরের কিছু মুশরিক, ৯:১ আয়াতের ঘোষণা দিয়ে যে অভিযানের শুরু, যারা কখনো জয়ী হলে না আত্মীয়তা রাখত, না চুক্তি। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। একই বাক্যাংশ ৯:১০ আয়াতে আবার আসে, এক মুমিনের প্রসঙ্গে, আর তা একই প্রেক্ষাপটের।"
+          },
+          {
+            "en": "Their hearts refuse is a report from the One who knows what hearts hold. No reader inherits that knowledge. The verse gives no one a licence to say of any people today that their courtesy hides hatred, or to treat a smile as proof of a hidden refusal. People see mouths and deeds, and hearts are left with their Owner. What the verse can do is turn the question inward, toward the only heart a reader can actually examine.",
+            "bn": "তাদের অন্তর অস্বীকার করে, এ খবর তাঁর কাছ থেকে, যিনি অন্তরের খবর জানেন। কোনো পাঠক সেই জ্ঞানের উত্তরাধিকারী নন। আজকের কোনো মানুষ বা দল সম্পর্কে এ কথা বলার অনুমতি আয়াত কাউকে দেয় না যে তাদের ভদ্রতার আড়ালে বিদ্বেষ লুকানো। কারও হাসিকে গোপন অস্বীকারের প্রমাণ ধরার অনুমতিও দেয় না। মানুষ দেখে মুখ আর কাজ, অন্তর থাকে তার মালিকের কাছে। আয়াত যা করতে পারে তা হলো প্রশ্নটাকে ভেতরের দিকে ফেরানো, সেই একমাত্র অন্তরের দিকে, যা পাঠক সত্যিই যাচাই করতে পারেন।"
+          },
+          {
+            "en": "So ask it of yourself. Do I keep faith with a relative or a colleague only while they are stronger than me, and would my promises survive if the balance tipped my way? Do my mouth and my heart say the same thing to the people I deal with? And when a group has wronged me, do I still count, as the verse counts, the ones among them who kept their word?",
+            "bn": "তাই প্রশ্নটা নিজেকে করুন। কোনো আত্মীয় বা সহকর্মীর সঙ্গে কথা রাখি কি কেবল ততদিন, যতদিন তারা আমার চেয়ে শক্তিশালী? পাল্লা আমার দিকে ঝুঁকলে আমার প্রতিশ্রুতিগুলো কি টিকে থাকবে? যাদের সঙ্গে চলাফেরা করি, তাদের কাছে আমার মুখ আর মন কি একই কথা বলে? আর কোনো দল আমার উপর অন্যায় করলে, আয়াত যেমন গুনে বলে, আমিও কি তেমনি গুনে রাখি তাদের মধ্যে কারা কথা রেখেছিল?"
+          }
+        ]
+      }
+    ]
+  },
   "9:11-12": {
     "sections": [
       {
