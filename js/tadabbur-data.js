@@ -47573,6 +47573,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever you know is a gift from Allah, and so is the mercy that makes it good. Keep seeking those who know more, even when the road leads back.",
     "lessonBn": "আপনি যা জানেন তা আল্লাহর দান, আর যে রহমত সেই জ্ঞানকে কল্যাণকর করে, সেটাও তাঁরই দান। যাঁরা বেশি জানেন তাঁদের খোঁজ চালিয়ে যান, পথ যদি পেছনেও ফেরায়।"
+  },
+  "18:21": {
+    "reflectionEn": "A few young men hid in a cave because they were afraid of being found. The one sent to town for food was told to let no one learn of them. Then, after the long sleep, Allah let them be found, not to expose them but to make them a sign that His promise is true and the Hour holds no doubt. The townspeople at the cave did what people do. They argued: about the rising of the dead, about what to build, about details no one could settle. In the middle of their argument sits one sentence: their Lord knows them best. I have my own arguments. How much of my strength goes into what only Allah knows, and how little into what He has made plain?",
+    "reflectionBn": "কয়েকজন যুবক গুহায় লুকিয়েছিল, ধরা পড়ার ভয়ে। যে সঙ্গী খাবার আনতে শহরে গেল, তাকে বলে দেওয়া হয়েছিল, কেউ যেন তাদের খবর না পায়। অথচ দীর্ঘ ঘুমের পর আল্লাহ নিজেই তাদের খবর মানুষের কাছে পৌঁছে দিলেন। উদ্দেশ্য তাদের বিপদে ফেলা নয়, তাদের নিদর্শন বানানো: আল্লাহর ওয়াদা সত্য, কিয়ামতে কোনো সন্দেহ নেই। গুহার সামনে দাঁড়িয়ে শহরের লোকেরা তা-ই করল, যা মানুষ সাধারণত করে। তর্ক জুড়ে দিল। মৃতের পুনরুত্থান নিয়ে, কী বানানো হবে তা নিয়ে, এমন সব খুঁটিনাটি নিয়ে যার মীমাংসা কারও হাতে ছিল না। সেই তর্কের মাঝখানে একটি বাক্য বসে আছে: তাদের রবই তাদের সম্পর্কে সবচেয়ে ভালো জানেন। আমারও নিজের তর্ক আছে। যা শুধু আল্লাহ জানেন, তার পেছনে আমার কতটা শক্তি যায়? আর যা তিনি স্পষ্ট করে দিয়েছেন, তার পেছনে কতটুকু?",
+    "pointsEn": [
+      "When I think of my own rising from the grave, do I hold it as surely as I expect tomorrow morning?",
+      "Which argument have I kept alive for years over something only Allah can know?",
+      "When people quarrel around me over what cannot be settled, do I add heat, or do I hand the matter back to the One who knows?",
+      "When I honour someone righteous, do I do it in the way he himself would have wanted, or in a way that serves my own feelings?",
+      "The young men feared being found, and Allah turned their discovery into a proof. Which fear of mine might He be turning to good?"
+    ],
+    "pointsBn": [
+      "কবর থেকে নিজের উঠে দাঁড়ানোর কথা ভাবলে, আগামীকাল সকাল আসবে বলে যতটা নিশ্চিত থাকি, ততটা নিশ্চিত কি থাকি?",
+      "কোন তর্কটা আমি বছরের পর বছর জিইয়ে রেখেছি, অথচ তার উত্তর শুধু আল্লাহই জানেন?",
+      "যার মীমাংসা হয় না, এমন বিষয়ে চারপাশে ঝগড়া বাধলে আমি কি আগুনে ঘি ঢালি, নাকি বিষয়টা যিনি জানেন তাঁর হাতেই ফিরিয়ে দিই?",
+      "কোনো নেককার মানুষকে সম্মান দেখাতে গিয়ে আমি কি সেভাবে দেখাই যেভাবে তিনি নিজে চাইতেন, নাকি যেভাবে আমার নিজের মন ভরে?",
+      "যুবকেরা ধরা পড়ার ভয় করত, আর আল্লাহ সেই ধরা পড়াকেই প্রমাণ বানিয়ে দিলেন। আমার কোন ভয়কে তিনি হয়তো কল্যাণের দিকে ঘুরিয়ে দিচ্ছেন?"
+    ],
+    "lessonEn": "Hold firmly to what Allah has made certain, the rising of the dead and the Hour, and leave to Him the details only He knows, instead of quarrelling over them.",
+    "lessonBn": "আল্লাহ যা নিশ্চিত করে দিয়েছেন, মৃতের পুনরুত্থান আর কিয়ামত, তা শক্ত করে ধরুন। আর যে খুঁটিনাটি শুধু তিনিই জানেন, তা নিয়ে ঝগড়া না করে তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 

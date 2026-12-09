@@ -1491,6 +1491,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Stumbled Upon by Design",
+          "bn": "পরিকল্পিত হোঁচট"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhalika a'tharna 'alayhim: and in this way We caused them to be found. Al-Qurtubi explains a'thara as the causative of 'athara, a verb whose root lies in the stumbling of a foot. Al-Baghawi gives the usage: 'athartu 'ala sh-shay', I came upon the thing, and a'thartu ghayri, I made someone else come upon it. In 18:19 and 18:20 the young men sent one of their number to town, telling him to let no one learn of them, for fear of stoning or a forced return to their people's religion. This verse answers that fear with a discovery Allah Himself arranged.",
+            "bn": "ওয়া কাযালিকা আ'সারনা আলাইহিম: আর এভাবেই আমি তাদের খুঁজে পাইয়ে দিলাম। কুরতুবী বলেন, আ'সারা হলো আসারা ক্রিয়ার সকর্মক রূপ, আর এই ধাতুর মূলে আছে পায়ে হোঁচট খাওয়ার অর্থ। বাগাভী শব্দটির ব্যবহার দেখান: আসারতু আলাশ শাই মানে আমি জিনিসটির সন্ধান পেলাম, আর আ'সারতু গাইরী মানে অন্যকে তার সন্ধান পাইয়ে দিলাম। ১৮:১৯ ও ১৮:২০ আয়াতে যুবকেরা নিজেদের একজনকে শহরে পাঠিয়েছিল। তাকে বলে দিয়েছিল, কেউ যেন তাদের খবর না পায়। ভয় ছিল, ধরা পড়লে পাথর মেরে মারা হবে, নয়তো জোর করে পুরনো ধর্মে ফিরিয়ে নেওয়া হবে। এই আয়াত সেই ভয়ের জবাব দেয় এমন এক আবিষ্কার দিয়ে, যার আয়োজন আল্লাহ নিজেই করেছিলেন।"
+          },
+          {
+            "en": "Kadhalika, in this way, ties the finding to what came before. Ibn Kathir: just as We put them to sleep and woke them in their bodily state, We let the people of that time come upon them. At-Tabari: just as We raised them to question each other and grow in insight into Allah's might, so We let the others find them. How the finding happened is told only in later reports, of a coin no trader recognised and a king named Tidusis; Ibn Kathir opens them with 'they mentioned' and closes with 'Allah knows best'.",
+            "bn": "কাযালিকা, অর্থাৎ এভাবেই, শব্দটি এই আবিষ্কারকে আগের ঘটনার সঙ্গে জুড়ে দেয়। ইবন কাসীরের ব্যাখ্যায়: যেমন আমি তাদের ঘুম পাড়িয়েছিলাম আর দেহ অক্ষত রেখে জাগিয়েছিলাম, তেমনি সে যুগের মানুষকে তাদের সন্ধান দিলাম। তাবারীর ব্যাখ্যায়: যেমন তাদের জাগিয়েছিলাম, যাতে তারা পরস্পরকে জিজ্ঞেস করে আর আল্লাহর মহাক্ষমতা সম্পর্কে তাদের অন্তর্দৃষ্টি বাড়ে, তেমনি অন্যদেরও তাদের সন্ধান পাইয়ে দিলাম। সন্ধানটা কীভাবে মিলল, তা আছে শুধু পরবর্তী বর্ণনায়: এমন এক মুদ্রা যা কোনো দোকানি চিনতে পারেনি, আর তীদূসীস নামের এক রাজা। ইবন কাসীর এগুলো শুরু করেন 'তারা উল্লেখ করেছেন' বলে, আর শেষ করেন 'আল্লাহই ভালো জানেন' বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bodies Raised, or Souls Only",
+          "bn": "দেহসহ, নাকি শুধু রূহ"
+        },
+        "p": [
+          {
+            "en": "The purpose clause names two things to be known: that Allah's promise is true, and that the Hour holds no doubt. Ibn Kathir says several of the early generations mentioned that the people of that age had come to doubt the resurrection. He quotes 'Ikrimah: a group among them had said that souls are raised but bodies are not, so Allah raised the People of the Cave as a proof, an indication and a sign of it. Al-Qurtubi gives the doubters' reasoning in their own terms: only spirits are gathered, for the earth eats the body.",
+            "bn": "উদ্দেশ্যসূচক অংশটি দুটি জিনিস জানানোর কথা বলে: আল্লাহর ওয়াদা সত্য, আর কিয়ামতে কোনো সন্দেহ নেই। ইবন কাসীর বলেন, সালাফের একাধিকজন উল্লেখ করেছেন যে সে যুগের মানুষের মনে পুনরুত্থান নিয়ে সন্দেহ ঢুকে পড়েছিল। তিনি ইকরিমার কথা আনেন: তাদের একটি দল বলত, রূহ উঠবে কিন্তু দেহ উঠবে না। তাই আল্লাহ আসহাবে কাহফকে জাগিয়ে তুললেন এর প্রমাণ, দলীল আর নিদর্শন হিসেবে। সন্দেহকারীদের যুক্তি কুরতুবী তুলে ধরেন তাদেরই ভাষায়: হাশর হবে শুধু রূহের, কারণ দেহকে তো মাটি খেয়ে ফেলে।"
+          },
+          {
+            "en": "At-Tabari names the audience precisely: the other party, who doubted Allah's power to bring the dead to life and to recompose the bodies of His creatures, after decay, in the form they had on the day He took them. Qatadah, in at-Tabari's chain, says: We let them be found so that whoever denied this report would know that Allah's promise is true. Ma'arif al-Qur'an draws out the argument: people who saw men kept alive for 300 years without food, then raised whole and well, had no ground left to call the raising of dead bodies far-fetched.",
+            "bn": "তাবারী শ্রোতাদের চিনিয়ে দেন নির্দিষ্ট করে। তারা ছিল অন্য দলটি, যারা সন্দেহ করত আল্লাহ মৃতকে জীবিত করতে পারবেন কি না। পচে গলে যাওয়ার পর তাঁর সৃষ্টির দেহ আবার সেই আকারে গড়ে তুলতে পারবেন কি না, যে আকারে তিনি তাদের মৃত্যু দিয়েছিলেন। তাবারীর সনদে কাতাদা বলেন: আমি তাদের সন্ধান দিলাম, যাতে যে এই খবর অস্বীকার করেছে সে জানতে পারে আল্লাহর ওয়াদা সত্য। মাআরিফুল কুরআন যুক্তিটা খুলে বলে। যারা দেখল কয়েকজন মানুষ খাবার ছাড়া ৩০০ বছর বেঁচে থেকে আবার সুস্থ সবল অবস্থায় উঠে দাঁড়িয়েছে, মৃত দেহ জীবিত হওয়াকে অসম্ভব বলার আর কোনো ভিত্তি তাদের হাতে রইল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Answers to One Dispute",
+          "bn": "এক বিবাদের চার ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Idh yatanaza'una baynahum amrahum: when they disputed among themselves about their affair. What that affair was is itself disputed. Most of the commentators fetched here make it the resurrection. Ibn Kathir glosses it as the matter of the Rising, some affirming it and some denying it, and al-Muyassar and as-Sa'di say the same; as-Sa'di adds that the youths' story became more insight and certainty for the believers and a proof against those who rejected. At-Tabari has the townspeople dispute over what Allah will do with servants whose bodies have decayed in their graves: will He bring them back, or not?",
+            "bn": "ইয ইয়াতানাযাঊনা বাইনাহুম আমরাহুম: যখন তারা নিজেদের মধ্যে তাদের বিষয় নিয়ে বিবাদ করছিল। বিষয়টা আসলে কী ছিল, তা নিয়েই মতভেদ আছে। এখানে পড়া তাফসীরগুলোর বেশিরভাগ একে পুনরুত্থানের প্রশ্ন বলে ধরেছে। ইবন কাসীর বলেন, বিবাদ ছিল কিয়ামত নিয়ে, কেউ মানত আর কেউ মানত না। মুয়াসসার ও সা'দীও একই কথা বলেন। সা'দী যোগ করেন, যুবকদের কাহিনি মুমিনদের অন্তর্দৃষ্টি আর ইয়াকীন বাড়িয়েছে, আর অস্বীকারকারীদের বিরুদ্ধে প্রমাণ হয়ে দাঁড়িয়েছে। তাবারীর বর্ণনায় শহরের লোকেরা তর্ক করছিল এ নিয়ে যে, কবরে যাদের দেহ পচে গেছে, সেই বান্দাদের নিয়ে আল্লাহ কী করবেন। তাদের কি তিনি আবার গড়ে তুলবেন, নাকি না?"
+          },
+          {
+            "en": "Al-Baghawi lays out the alternatives. 'Ikrimah: they disputed over the resurrection, the Muslims saying it is of bodies and souls together, others of souls alone. Ibn 'Abbas: they disputed over the building, the Muslims wanting a masjid where people would pray, because the youths were of their religion, and the idolaters a building, because the youths were of their lineage. Then, each with 'it is said', the length of their stay and their number. At-Tabari's report from 'Abdullah ibn 'Ubayd ibn 'Umayr gives the same split over the building. The commentators leave these side by side.",
+            "bn": "বাগাভী বিকল্পগুলো সাজিয়ে দেন। ইকরিমার মতে বিবাদ ছিল পুনরুত্থান নিয়ে। মুসলিমরা বলত, দেহ আর রূহ দুটোই একসঙ্গে উঠবে, অন্যরা বলত শুধু রূহ। ইবন আব্বাস (রাঃ)-এর মতে বিবাদ ছিল নির্মাণ নিয়ে। মুসলিমরা চাইল মসজিদ, যেখানে মানুষ নামায পড়বে, কারণ যুবকেরা ছিল তাদের দীনের লোক। মুশরিকরা চাইল সাধারণ একটা ইমারত, কারণ যুবকেরা ছিল তাদের বংশের লোক। এরপর 'বলা হয়' বলে আরও দুটি মত: তারা কতকাল ছিল, আর তারা কতজন। তাবারী আবদুল্লাহ ইবন উবাইদ ইবন উমাইরের যে বর্ণনা আনেন, তাতেও নির্মাণ নিয়ে একই ভাগাভাগি। তাফসীরকারেরা এসব মত পাশাপাশি রেখে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wall Across the Door",
+          "bn": "গুহামুখে দেয়াল"
+        },
+        "p": [
+          {
+            "en": "Fa-qalu ibnu 'alayhim bunyana: so they said, build a structure over them. Ibn Kathir explains it as: block the door of their cave over them and leave them as they are. Al-Muyassar, placing the words after the youths had died, has one group say: put a building at the cave's entrance to screen them, and leave them be. Al-Qurtubi gives the command to the king, and adds as narrated that some wanted to close the cave over them, and that 'Abdullah ibn 'Umar said Allah had hidden their trace, which called for a building as a marker.",
+            "bn": "ফাকালুবনূ আলাইহিম বুনইয়ানা: তারা বলল, তাদের উপর একটা ইমারত গড়ে দাও। ইবন কাসীরের ব্যাখ্যা: তাদের গুহার দরজা বন্ধ করে দাও, আর তাদের যেমন আছে তেমন থাকতে দাও। মুয়াসসারের মতে কথাটা বলা হয়েছিল যুবকদের মৃত্যুর পরে। একদল বলল, গুহার মুখে একটা দেয়াল তোলো যাতে তারা আড়ালে থাকে, আর তাদের নিজের অবস্থায় ছেড়ে দাও। কুরতুবী নির্দেশটা রাজার মুখে দেন, আর বর্ণিত কথা হিসেবে দুটি বিষয় যোগ করেন। একটি হলো, কেউ কেউ চেয়েছিল গুহা বন্ধ করে তাদের ভেতরেই রেখে দিতে। অন্যটি আবদুল্লাহ ইবন উমর (রাঃ)-এর বরাতে: আল্লাহ তখন তাদের চিহ্ন আড়াল করে দিয়েছিলেন। সেজন্যই চিহ্ন হিসেবে একটা ইমারত তোলার দরকার পড়ে।"
+          },
+          {
+            "en": "Ibn Kathir also relays, through Ibn Jarir, a report from Qatadah. Ibn 'Abbas went on campaign with Habib ibn Maslamah, and they passed a cave in Byzantine lands with bones in it. Someone said these were the bones of the People of the Cave, and Ibn 'Abbas answered that their bones had decayed more than 300 years before. Ibn Kathir adds no comment. The report is a companion's word, not the Prophet's ﷺ, and a reader may take from it a caution against naming any cave as theirs.",
+            "bn": "ইবন কাসীর ইবন জারীরের সূত্রে কাতাদার একটি বর্ণনাও আনেন। ইবন আব্বাস (রাঃ) হাবীব ইবন মাসলামার সঙ্গে এক অভিযানে বের হয়েছিলেন। রোমানদের এলাকায় তাঁরা একটি গুহার পাশ দিয়ে যাচ্ছিলেন, যার ভেতরে কিছু হাড় পড়ে ছিল। একজন বলল, এগুলো আসহাবে কাহফের হাড়। ইবন আব্বাস (রাঃ) জবাব দিলেন, তাদের হাড় তো ৩০০ বছরেরও বেশি আগে মাটিতে মিশে গেছে। ইবন কাসীর এর সঙ্গে নিজের কোনো মন্তব্য জোড়েননি। বর্ণনাটি একজন সাহাবীর কথা, নবী ﷺ-এর নয়। পাঠক এখান থেকে এটুকু সতর্কতা নিতে পারেন যে, কোনো গুহাকে তাদের গুহা বলে দাগিয়ে দেওয়া ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Details to Him",
+          "bn": "খুঁটিনাটি তাঁর হাতে"
+        },
+        "p": [
+          {
+            "en": "Rabbuhum a'lamu bihim: their Lord knows them best. Whose sentence is it? At-Tabari keeps it inside the townspeople's speech and glosses it: the Lord of the youths knows best the youths and their affair. As-Sa'di likewise reads it with their words: Allah knows best their state and where they ended. Ma'arif al-Qur'an reports two possibilities from al-Bahr al-Muhit. In the first, the townsfolk, planning a memorial tablet and unable to agree on the youths' names and details, ended their argument with these words and turned to the work of building.",
+            "bn": "রাব্বুহুম আ'লামু বিহিম: তাদের রবই তাদের সম্পর্কে সবচেয়ে ভালো জানেন। বাক্যটি কার মুখের? তাবারী একে শহরবাসীর কথার ভেতরেই রাখেন, আর ব্যাখ্যা দেন: যুবকদের রবই যুবকদের আর তাদের বিষয় সবচেয়ে ভালো জানেন। সা'দীও একে তাদের কথার অংশ হিসেবে পড়েন: তাদের অবস্থা আর তাদের পরিণতি আল্লাহই ভালো জানেন। মাআরিফুল কুরআন আল-বাহরুল মুহীত থেকে দুটি সম্ভাবনার কথা জানায়। প্রথমটি হলো, শহরের লোকেরা স্মৃতিফলক বানাতে চেয়েছিল, কিন্তু যুবকদের নাম আর খুঁটিনাটি নিয়ে একমত হতে পারছিল না। শেষে এই কথা বলে তারা তর্ক থামায়, আর নির্মাণের কাজে মন দেয়।"
+          },
+          {
+            "en": "In the second, it is Allah's own comment, set in the middle of their quarrel, warning those who spent their time disputing over matters they had no means of knowing; Ma'arif adds that the warning may also reach those who made the story a field of idle debate in the Prophet's ﷺ own time. The same turn recurs around this verse. In 18:19 the youths say their Lord knows best how long they stayed, 18:22 says it of their number, and 18:26 of their years. Each time, curiosity meets a closed door while the lesson stays open.",
+            "bn": "দ্বিতীয় সম্ভাবনা হলো, এটি আল্লাহর নিজের মন্তব্য, তাদের ঝগড়ার মাঝখানে বসানো। যে বিষয় জানার কোনো উপায় তাদের ছিল না, তা নিয়ে যারা সময় নষ্ট করছিল, এ বাক্য তাদের সতর্ক করে। মাআরিফ যোগ করে, নবী ﷺ-এর যুগে যারা এই কাহিনিকে অর্থহীন বিতর্কের বিষয় বানিয়েছিল, সতর্কবাণী হয়তো তাদের কাছেও পৌঁছায়। এই আয়াতের আশপাশে একই কথা বারবার ফিরে আসে। ১৮:১৯ আয়াতে যুবকেরা নিজেরাই বলে, কতকাল ছিলে তা তোমাদের রবই ভালো জানেন। ১৮:২২ আয়াত একই কথা বলে তাদের সংখ্যা নিয়ে, আর ১৮:২৬ আয়াত তাদের বছরের হিসাব নিয়ে। প্রতিবার কৌতূহলের সামনে দরজা বন্ধ হয়, কিন্তু শিক্ষার দরজা খোলা থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Party That Prevailed",
+          "bn": "যাদের কথা টিকে গেল"
+        },
+        "p": [
+          {
+            "en": "Qala lladhina ghalabu 'ala amrihim: those who prevailed over their affair said, we will surely take a masjid over them. Who were they? One side makes them the believers. In al-Qurtubi the king says build, and those on the youths' religion say take a masjid; he adds, as narrated, that a disbelieving faction wanted a church or a guesthouse and the Muslims refused. Al-Baghawi names them as Bidrus the king and his companions. Ma'arif al-Qur'an makes them the believing king and his officials, and in Ibn 'Ubayd ibn 'Umayr's report in at-Tabari it is the Muslims who say: we have more right to them.",
+            "bn": "কালাল্লাযীনা গালাবূ আলা আমরিহিম: যারা তাদের বিষয়ে প্রাধান্য পেল, তারা বলল, আমরা অবশ্যই তাদের উপর একটি মসজিদ বানাব। এরা কারা? এক পক্ষের মতে এরা মুমিন। কুরতুবীর বর্ণনায় রাজা বললেন ইমারত বানাও, তারপর যুবকদের দীনের অনুসারীরা বলল মসজিদ বানাও। বর্ণিত কথা হিসেবে তিনি যোগ করেন, এক কাফির দল গির্জা বা মেহমানখানা বানাতে চেয়েছিল, মুসলিমরা তা হতে দেয়নি। বাগাভী এদের নাম দেন: রাজা বীদরূস ও তাঁর সঙ্গীরা। মাআরিফুল কুরআনের মতে এরা ছিলেন মুমিন রাজা আর তাঁর কর্মকর্তারা। তাবারী ইবন উবাইদ ইবন উমাইরের যে বর্ণনা আনেন, তাতেও মুসলিমরাই বলে: তাদের উপর আমাদের হকই বেশি।"
+          },
+          {
+            "en": "The other side is at-Tabari's report from Ibn 'Abbas, through the chain of Muhammad ibn Sa'd and his forebears: those who prevailed means their enemy. At-Tabari records that the speakers are disputed, the Muslim party or the disbelievers, and Ibn Kathir, citing him for both sayings, adds 'and Allah knows best'. His own reading is narrower: plainly they were the people of word and influence, but whether they were praiseworthy is open to question. Al-Muyassar and as-Sa'di likewise describe them only by their authority. The files give both identities, and neither is settled here.",
+            "bn": "অন্য পক্ষে আছে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা, যা তাবারী আনেন মুহাম্মাদ ইবন সা'দ ও তাঁর পূর্বপুরুষদের সনদে: যারা প্রাধান্য পেল, তারা মানে যুবকদের শত্রু। তাবারী জানান, বক্তারা কারা তা নিয়ে মতভেদ আছে, মুসলিম দল নাকি কাফিররা। ইবন কাসীর দুটি মতই তাবারীর বরাতে উল্লেখ করে বলেন, আল্লাহই ভালো জানেন। তাঁর নিজের পাঠ আরও সংকীর্ণ। বাহ্যত এরা ছিল প্রভাব প্রতিপত্তির মালিক, কিন্তু তারা প্রশংসার যোগ্য কি না, তাতে প্রশ্ন আছে। মুয়াসসার ও সা'দীও এদের পরিচয় দেন কেবল ক্ষমতা দিয়ে। তাফসীরগুলো দুই পরিচয়ই দেয়, আর এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words From the Final Illness",
+          "bn": "শেষ অসুস্থতার কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir grounds his doubt in the Prophet's ﷺ curse on those who took their prophets' graves as places of prayer. Al-Qurtubi gives the report from both Sahihs, through 'A'isha and Ibn 'Abbas; al-Bukhari's wording (Sahih al-Bukhari 435): \"When the last moment of the life of Allah's Messenger (ﷺ) came he started putting his 'Khamisa' on his face and when he felt hot and short of breath he took it off his face and said, 'May Allah curse the Jews and Christians for they built the places of worship at the graves of their Prophets.' The Prophet (ﷺ) was warning (Muslims) of what those had done.\"",
+            "bn": "ইবন কাসীর তাঁর সংশয়ের ভিত্তি হিসেবে আনেন নবী ﷺ-এর সেই লানত, যা তিনি করেছিলেন নবীদের কবরকে নামাযের জায়গা বানানো লোকদের উপর। কুরতুবী বর্ণনাটি আনেন দুই সহীহ থেকে, আয়েশা (রাঃ) ও ইবন আব্বাস (রাঃ)-এর সূত্রে। বুখারীর ভাষ্য (সহীহ বুখারী ৪৩৫): \"যখন আল্লাহর রাসূল ﷺ-এর জীবনের শেষ সময় ঘনিয়ে এল, তিনি নিজের খামীসা (নকশি চাদর) মুখের উপর টেনে দিতে লাগলেন। দম বন্ধ হয়ে এলে মুখ থেকে তা সরিয়ে দিতেন। এ অবস্থায় তিনি বললেন: 'ইহুদি ও খ্রিস্টানদের উপর আল্লাহর লানত, তারা তাদের নবীদের কবরকে মসজিদ বানিয়েছে।' তারা যা করেছিল, তিনি সে ব্যাপারে সতর্ক করছিলেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Qurtubi adds the report of Umm Habiba and Umm Salama, who told the Prophet ﷺ of a church with images they had seen in Abyssinia. In Muslim's wording (Sahih Muslim 528), when a righteous man among those people died they built a place of worship over his grave and painted those images in it, and they will be the worst of creation before Allah on the Day of Resurrection. Al-Qurtubi's ruling is blunt: taking masajid over graves, praying in them and building on them is forbidden. His scholars, he says, conclude that Muslims may not take the graves of prophets and scholars as masajid.",
+            "bn": "কুরতুবী এর সঙ্গে আনেন উম্মে হাবীবা (রাঃ) ও উম্মে সালামা (রাঃ)-এর বর্ণনা। তাঁরা হাবশায় একটি গির্জা দেখেছিলেন, যার ভেতরে ছবি আঁকা ছিল, আর নবী ﷺ-কে সে কথা জানিয়েছিলেন। মুসলিমের ভাষ্যে (সহীহ মুসলিম ৫২৮) নবী ﷺ বলেছিলেন, ওদের মধ্যে কোনো নেককার মানুষ মারা গেলে তারা তার কবরের উপর ইবাদতখানা বানাত আর তাতে ওই ছবিগুলো আঁকত। কিয়ামতের দিন আল্লাহর কাছে তারা হবে সৃষ্টির নিকৃষ্টতম। কুরতুবীর রায় স্পষ্ট: কবরের উপর মসজিদ বানানো, সেখানে নামায পড়া আর কবরের উপর ইমারত তোলা নিষিদ্ধ। তিনি জানান, তাঁর আলিমগণ এ থেকে এই সিদ্ধান্ত নেন যে, নবী ও আলিমদের কবরকে মসজিদ বানানো মুসলিমদের জন্য হারাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near a Grave, or Upon It",
+          "bn": "কবরের পাশে, নাকি কবরের উপরে"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar and as-Sa'di read the verse in the light of that warning. Al-Muyassar: the Messenger ﷺ forbade taking the graves of prophets and the righteous as masajid, cursed whoever does it in his last counsels to his community, and forbade building on graves at all, plastering them and writing on them, because such excess can lead to worship of the person buried there. As-Sa'di calls the plan forbidden and says its mention here does not mean it escapes blame. The passage, he explains, honours the youths: men who had fled in fear came to be so revered that people wanted a masjid over them.",
+            "bn": "মুয়াসসার ও সা'দী আয়াতটি পড়েন এই সতর্কবাণীর আলোয়। মুয়াসসারের কথা: রাসূল ﷺ নবী ও নেককারদের কবরকে মসজিদ বানাতে নিষেধ করেছেন, উম্মতের প্রতি শেষ ওসিয়তগুলোর মধ্যে এমন কাজ যে করে তাকে লানত করেছেন। কবরের উপর যেকোনো নির্মাণ, কবর পাকা করা আর তার উপর লেখাও তিনি নিষেধ করেছেন। কারণ এসব বাড়াবাড়ি, যা কবরবাসীর ইবাদত পর্যন্ত গড়াতে পারে। সা'দী পরিকল্পনাটিকে নিষিদ্ধ বলেন, আর জানান যে এখানে উল্লেখ থাকার মানে এই নয় যে কাজটা নিন্দার বাইরে। তাঁর ব্যাখ্যায় প্রসঙ্গটা যুবকদের মর্যাদা নিয়ে। যারা ভয়ে পালিয়ে বেড়াত, তাদের এত সম্মান জুটল যে মানুষ তাদের উপর মসজিদ বানাতে চাইল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, quoting Tafsir Mazhari, takes the other side: the event shows that making a masjid for prayer near the graves of men of Allah is no sin, and the curse in the hadith concerns making the grave itself a place of prostration, which by consensus is shirk and forbidden. So the files differ: al-Qurtubi, al-Muyassar and as-Sa'di forbid it and read the verse as narration, not approval, while Mazhari separates nearness from the grave itself. Ibn Kathir adds, as something 'we have narrated', that 'Umar ibn al-Khattab had the grave of Danyal found in Iraq hidden from people.",
+            "bn": "মাআরিফুল কুরআন তাফসীরে মাযহারীর বরাতে উল্টো পক্ষ নেয়। তার মতে এ ঘটনা দেখায়, আল্লাহওয়ালাদের কবরের কাছে নামাযের জন্য মসজিদ বানানো গুনাহ নয়। হাদীসের লানত কবরকেই সিজদার জায়গা বানানোর ব্যাপারে, আর সেটা সর্বসম্মতভাবে শিরক ও হারাম। তাহলে তাফসীরগুলোর মধ্যে মতভেদ আছে। কুরতুবী, মুয়াসসার ও সা'দী কাজটিকে নিষিদ্ধ বলেন, আর আয়াতকে পড়েন ঘটনার বর্ণনা হিসেবে, অনুমোদন হিসেবে নয়। অন্যদিকে মাযহারী কবরের কাছে হওয়া আর খোদ কবরের মধ্যে পার্থক্য করেন। ইবন কাসীর 'আমরা বর্ণনা করেছি' বলে আরও জানান, উমর ইবনুল খাত্তাব (রাঃ) ইরাকে পাওয়া দানিয়ালের কবর মানুষের কাছ থেকে গোপন রাখার নির্দেশ দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shelter for Those Who Fled",
+          "bn": "পালিয়ে আসাদের আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes with what the story proves. Whoever flees with his religion from trials, Allah keeps him safe from them; whoever is eager for wellbeing, Allah grants it; whoever takes refuge with Allah, Allah shelters him and makes him a guidance for others; and whoever bears humiliation in His path, seeking His pleasure, ends in great honour from where he did not expect. He also notes that the discovery was itself a gift to the youths. The people saw a sign of Allah with their own eyes, the youths gained the reward of it, and Allah made their affair known and raised their standing.",
+            "bn": "সা'দী শেষ করেন এই কাহিনি থেকে পাওয়া শিক্ষা দিয়ে। যে নিজের দীন নিয়ে ফিতনা থেকে পালায়, আল্লাহ তাকে তা থেকে নিরাপদ রাখেন। যে নিরাপত্তার জন্য ব্যাকুল হয়, আল্লাহ তাকে নিরাপত্তা দেন। যে আল্লাহর কাছে আশ্রয় নেয়, আল্লাহ তাকে আশ্রয় দেন, আর তাকে অন্যদের জন্য হিদায়াতের উপায় বানিয়ে দেন। আর যে তাঁর পথে, তাঁর সন্তুষ্টির খোঁজে অপমান সয়ে যায়, তার শেষ পরিণতি হয় বিরাট সম্মান, এমন দিক থেকে যা সে কল্পনাও করেনি। তিনি আরও বলেন, আবিষ্কারটাই ছিল যুবকদের জন্য উপহার। মানুষ নিজের চোখে আল্লাহর এক নিদর্শন দেখল, যুবকেরা পেল তার সওয়াব, আর আল্লাহ তাদের বিষয় প্রকাশ করে তাদের মর্যাদা উঁচু করলেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what its text describes: a town divided over the resurrection, and a powerful party's plan for a masjid at the cave. The hadith names Jews and Christians in the words it uses, as a warning about a practice. Neither licenses anything against any living person or community, and nothing here points at any present-day tomb or place. What the verse leaves the reader is its own order: certainty about the promise and the Hour first, and the details left to the Lord who knows them best.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত শুধু সেটুকুই বর্ণনা করে, যা তার ভাষায় আছে: পুনরুত্থান নিয়ে বিভক্ত এক শহর, আর গুহার উপর মসজিদ বানানোর জন্য এক প্রভাবশালী দলের পরিকল্পনা। হাদীস ইহুদি ও খ্রিস্টানদের নাম নিয়েছে নিজের শব্দে, একটি রীতির ব্যাপারে সতর্ক করতে। আয়াত বা হাদীস কোনোটাই আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না। এখানে বর্তমান কালের কোনো কবর বা স্থানের দিকেও ইঙ্গিত করা হয়নি। আয়াত পাঠকের হাতে রেখে যায় তার নিজের ক্রম: আগে ওয়াদা আর কিয়ামতের ব্যাপারে ইয়াকীন, আর খুঁটিনাটি ছেড়ে দেওয়া সেই রবের হাতে, যিনি তাদের সবচেয়ে ভালো জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "18:23-24": {
     "sections": [
       {
