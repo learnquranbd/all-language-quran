@@ -49951,6 +49951,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fixed days arrive whether we are ready or not; prepare for them honestly, and never gather experts or crowds to defeat a truth you have not first weighed.",
     "lessonBn": "নির্ধারিত দিন আসবেই, আমরা তৈরি থাকি বা না থাকি। সৎভাবে তার প্রস্তুতি নিন, আর যে সত্যকে আগে মেপে দেখেননি, তাকে হারাতে বিশেষজ্ঞ বা জনতা জড়ো করবেন না।"
+  },
+  "25:57": {
+    "reflectionEn": "One verse says what he was sent for: to bring good news and to warn. The next tells him what to say about the cost. I ask you for no wage for it. Whoever suspects a purse behind the call is left with nothing to point at. Then the sentence turns in a way no one expects: except that whoever wills may take a path to his Lord. The only thing standing where a payment would stand is the hearer's own step toward Allah, and that step profits the one who takes it. Nobody is forced to take it. So I ask what I quietly attach to the good I pass on. And when a road to my Lord is opened to me at no charge, do I walk it?",
+    "reflectionBn": "এক আয়াতে বলা হলো তাঁকে কেন পাঠানো হয়েছে: সুসংবাদ দিতে আর সতর্ক করতে। পরের আয়াতে তাঁকে শিখিয়ে দেওয়া হলো খরচের প্রশ্নে কী বলবেন: এর জন্য আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না। দাওয়াতের পেছনে যারা টাকার থলি খোঁজে, তাদের হাতে আঙুল তোলার মতো কিছুই রইল না। তারপর বাক্যটা এমন দিকে মোড় নেয়, যা কেউ ভাবেনি: তবে যে চায়, সে তার রবের দিকে পথ ধরুক। পারিশ্রমিকের জায়গায় দাঁড়িয়ে আছে কেবল আল্লাহর দিকে শ্রোতার নিজের পা ফেলা। আর সে কদমের লাভ যে হাঁটে তারই। কাউকে জোর করে হাঁটানো হয় না। তাই নিজেকে জিজ্ঞেস করি, যে ভালো কথা অন্যকে পৌঁছাই, তার সঙ্গে চুপিচুপি কোন দাম জুড়ে দিই? আর বিনা মূল্যে আমার রবের দিকে পথ খুলে দেওয়া হলে আমি কি সে পথে হাঁটি?",
+    "pointsEn": [
+      "When I pass on something good, what do I quietly hope to get back: thanks, standing, or a favour I can call in later?",
+      "Have I ever let a suspicion about someone's motives become my reason for not weighing what they actually said?",
+      "What could I give from my own wealth this month as a step on a path to my Lord, owed to no one and chosen by me?",
+      "When I invite someone to good, do I leave the choice with them, or keep pressing until their yes becomes my win?",
+      "Whose guidance would I count as my own gain, the way a parent counts a child's full plate as a reward?"
+    ],
+    "pointsBn": [
+      "কাউকে ভালো কিছু পৌঁছে দিলে বিনিময়ে মনে মনে কী আশা করি: ধন্যবাদ, মর্যাদা, নাকি পরে আদায় করার মতো কোনো উপকার?",
+      "কারও মতলব নিয়ে সন্দেহকে কি কখনো এমন অজুহাত বানিয়েছি, যাতে তার আসল কথাটা আর যাচাই করে দেখতে না হয়?",
+      "এ মাসে নিজের সম্পদ থেকে কী খরচ করতে পারি, যা কারও পাওনা নয়, বরং রবের দিকে যাওয়ার পথে আমার নিজের বেছে নেওয়া এক কদম?",
+      "কাউকে ভালোর দিকে ডাকলে সিদ্ধান্তটা কি তার হাতে ছেড়ে দিই, নাকি চাপ দিতেই থাকি, যতক্ষণ না তার সম্মতি আমার জয় হয়ে দাঁড়ায়?",
+      "কার হিদায়াতকে আমি নিজের লাভ বলে গণ্য করতে পারি, যেমন বাবা-মা সন্তানের ভরা পেটকেই নিজের পুরস্কার মনে করেন?"
+    ],
+    "lessonEn": "Pass on good without asking anything back, and when a path to your Lord is opened to you, take it freely, knowing every step profits you.",
+    "lessonBn": "ভালো কথা পৌঁছে দিন বিনিময়ে কিছু না চেয়ে। আর রবের দিকে পথ খুলে গেলে স্বেচ্ছায় সে পথ ধরুন, কারণ প্রতিটি কদমের লাভ আপনারই।"
   }
 };
 

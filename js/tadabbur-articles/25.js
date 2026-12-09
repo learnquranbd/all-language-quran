@@ -4023,6 +4023,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Bearer and the Warner",
+          "bn": "সুসংবাদদাতা ও সতর্ককারীর পরে"
+        },
+        "p": [
+          {
+            "en": "Qul ma as'alukum 'alayhi min ajr: say, I do not ask of you any wage for it. The verse follows on from 25:56, which states the Prophet's ﷺ task in five Arabic words: And We have not sent you except as a bringer of good tidings and a warner. That verse says what he was sent to do; the next gives him the words for the question that always trails a message, which is what it will cost. Just before them, 25:55 had described people who worship, besides Allah, what neither benefits nor harms them.",
+            "bn": "কুল মা আসআলুকুম আলাইহি মিন আজর: বলো, এর জন্য আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না। আয়াতটি এসেছে ২৫:৫৬-এর ঠিক পরে। সেখানে আরবি পাঁচটি শব্দে নবী ﷺ-এর দায়িত্ব বলে দেওয়া হয়েছে: আমি তোমাকে পাঠিয়েছি কেবল সুসংবাদদাতা ও ভয় প্রদর্শনকারী হিসেবে। এক আয়াত জানায় তাঁকে কী কাজে পাঠানো হলো। পরের আয়াত তাঁর মুখে তুলে দেয় সেই প্রশ্নের জবাব, যা যেকোনো বার্তার পিছু পিছু আসে: এর দাম কত? তার আগে ২৫:৫৫ আয়াতে বলা হয়েছিল এমন লোকদের কথা, যারা আল্লাহকে ছেড়ে এমন কিছুর ইবাদত করে, যা তাদের উপকারও করতে পারে না, ক্ষতিও না।"
+          },
+          {
+            "en": "What is the it, the 'alayhi, for which no wage is asked? The commentators answer in close terms. At-Tabari: for what I have brought you from my Lord. Ibn Kathir: for this conveying and this warning, 'ala hadha al-balagh wa hadha al-indhar. Al-Qurtubi: for the Qur'an and the revelation I have brought you. Al-Baghawi: for conveying the revelation. As-Sa'di: for conveying the Qur'an and guidance to them. The Muyassar: for conveying the message. Together they cover the message and the labour of carrying it; the wage refused would have been pay for that labour.",
+            "bn": "আলাইহি মানে এর জন্য। কিন্তু এই এর বলতে কী বোঝানো হলো, যার জন্য কোনো পারিশ্রমিক চাওয়া হচ্ছে না? তাফসীরকারেরা কাছাকাছি জবাবই দেন। তাবারী: রবের কাছ থেকে তোমাদের জন্য যা নিয়ে এসেছি, তার জন্য। ইবন কাসীর: এই পৌঁছে দেওয়া আর এই সতর্ক করার জন্য, আলা হাযাল বালাগি ওয়া হাযাল ইনযার। কুরতুবী: তোমাদের কাছে যে কুরআন ও ওহী এনেছি, তার জন্য। বাগাভী: ওহী পৌঁছানোর জন্য। সা'দী: তাদের কাছে কুরআন ও হিদায়াত পৌঁছানোর জন্য। মুয়াসসার: রিসালাত পৌঁছানোর জন্য। সব মিলিয়ে এর মধ্যে বার্তাও আছে, বার্তা বয়ে আনার খাটুনিও আছে। যে পারিশ্রমিক তিনি নিলেন না, তা হতো সেই খাটুনির মজুরি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Any Wage at All",
+          "bn": "কোনো পারিশ্রমিকই নয়"
+        },
+        "p": [
+          {
+            "en": "The denial is worded with force. Al-Qurtubi notes that the min in min ajr is there for emphasis, li-t-ta'kid, so the sense in English is close to: not any wage at all. Ibn Kathir names what is refused with a plainer noun, ujra, a fee: no fee that I seek from your wealth. In the same breath he gives what stands where the fee would have stood: I do this only seeking the Face of Allah, ibtigha'a wajhi-llah. The refusal of payment is not left empty; a purpose fills it.",
+            "bn": "অস্বীকারটা বলা হয়েছে জোর দিয়ে। কুরতুবী জানান, মিন আজর কথাটির মিন এসেছে তাকীদের জন্য, লিত-তাকীদ, অর্থাৎ জোর দিতে। ফলে মর্ম দাঁড়ায় প্রায় এমন: কোনো রকম পারিশ্রমিকই নয়। যা ফিরিয়ে দেওয়া হলো, ইবন কাসীর তার জন্য আরও সাদামাটা শব্দ বেছে নেন: উজরা, মানে মজুরি বা ফি। তাঁর ভাষায়, তোমাদের সম্পদ থেকে আমি কোনো মজুরি চাই না। একই নিঃশ্বাসে তিনি বলে দেন, মজুরির জায়গায় কী দাঁড়িয়ে আছে: আমি এ কাজ করি কেবল আল্লাহর সন্তুষ্টি চেয়ে, ইবতিগাআ ওয়াজহিল্লাহ। পারিশ্রমিক না নেওয়ার জায়গাটা তাই ফাঁকা থাকে না, একটা উদ্দেশ্য সেটা ভরে রাখে।"
+          },
+          {
+            "en": "The Qur'an gives messengers this refusal more than once. At 38:86 the Prophet ﷺ is told to say that he asks no wage for it and is not one of the pretenders. In Surat ash-Shu'ara' Nuh (AS) says it at 26:109, and the same words return four more times from other messengers, each followed by: my wage is only from the Lord of the worlds. In 25:57 the denial is followed by something else, an exception that speaks of the hearer, not the speaker. That exception is where the commentators part ways.",
+            "bn": "পারিশ্রমিক না চাওয়ার এই কথা কুরআনে রাসূলদের মুখে একাধিকবার এসেছে। ৩৮:৮৬ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে, এর জন্য তিনি কোনো পারিশ্রমিক চান না, আর তিনি ভান করা লোকদের দলেও নন। সূরা আশ-শুআরায় নূহ (আঃ) কথাটি বলেন ২৬:১০৯ আয়াতে। তারপর অন্য রাসূলদের মুখে আরও চারটি আয়াতে হুবহু একই কথা ফিরে আসে, আর প্রতিবার তার পরে থাকে: আমার পারিশ্রমিক তো কেবল জগতসমূহের রবের কাছে। ২৫:৫৭ আয়াতে অস্বীকারের পরে আসে অন্য কিছু, এক ব্যতিক্রম, যার কথা বক্তাকে নিয়ে নয়, শ্রোতাকে নিয়ে। তাফসীরকারদের পথ আলাদা হয়েছে ঠিক এই ব্যতিক্রমের জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So They Could Not Say It",
+          "bn": "যাতে কেউ এ কথা না বলে"
+        },
+        "p": [
+          {
+            "en": "Why say it at all? At-Tabari answers by voicing those addressed. Say to the people I sent you to: I ask you, my people, no wage for what I have brought you from my Lord, that you might then say, Muhammad only wants our wealth through what he calls us to, so we will not follow him in it and will give him nothing of our wealth. Al-Baghawi has the same sentence in a shorter form.",
+            "bn": "কথাটা বলার দরকার কী ছিল? তাবারী জবাব দেন শ্রোতাদের মুখে কথা বসিয়ে। যাদের কাছে তোমাকে পাঠিয়েছি, তাদের বলো: হে আমার কওম, রবের কাছ থেকে যা এনেছি, তার জন্য আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না। চাইলে তোমরা বলতে, মুহাম্মাদ যে দিকে ডাকছে, তার আড়ালে আসলে আমাদের সম্পদই চায়। কাজেই এতে আমরা তার অনুসরণ করব না, নিজেদের সম্পদ থেকে তাকে কিছুই দেব না। বাগাভীতেও একই কথা আছে, আরও সংক্ষেপে।"
+          },
+          {
+            "en": "As-Sa'di frames it as a cost the hearers would have carried. The Prophet ﷺ asks them no wage for conveying the Qur'an and guidance, he says, such that it would hold them back from following him and they would have to shoulder a charge, al-gharama. The three readings agree: the refusal removes a reason for turning away before anyone can use it. A message that comes with a bill invites the question of whom it serves. A message that asks for nothing leaves the hearer only the message itself to weigh.",
+            "bn": "সা'দী বিষয়টা দেখেন শ্রোতাদের ঘাড়ে চাপা খরচের দিক থেকে। তাঁর ভাষায়, কুরআন আর হিদায়াত পৌঁছানোর জন্য নবী ﷺ তাদের কাছে কোনো পারিশ্রমিক চান না। চাইলে তা তাদের অনুসরণের পথে বাধা হতো, আর তাদের মাথায় চাপত এক দায়, আল-গারামা। তিনজনের ব্যাখ্যাই এক জায়গায় মেলে: মুখ ফিরিয়ে নেওয়ার একটা অজুহাত কেউ তোলার আগেই সরিয়ে দেওয়া হলো। যে বার্তার সঙ্গে খরচের ফর্দ আসে, তা দেখে প্রশ্ন জাগে, এতে লাভ কার। যে বার্তা কিছুই চায় না, তার বেলায় শ্রোতার সামনে যাচাই করার মতো থাকে কেবল বার্তাটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Exception Cut Off",
+          "bn": "বিচ্ছিন্ন ব্যতিক্রম"
+        },
+        "p": [
+          {
+            "en": "Illa man sha'a an yattakhidha ila rabbihi sabila: except whoever wills to take a path to his Lord. An exception after a refusal of wages makes the reader stop. Is the path a payment after all? Al-Qurtubi and al-Baghawi both answer that the exception is munqati', cut off from what precedes it: what follows illa is not a kind of wage, and illa does the work of lakin, but. Al-Qurtubi's paraphrase runs: but whoever wills to take a path to his Lord by spending of his wealth in the way of Allah, let him spend, fa-l-yunfiq.",
+            "bn": "ইল্লা মান শাআ আন ইয়াত্তাখিযা ইলা রব্বিহী সাবীলা: তবে সে ছাড়া, যে তার রবের দিকে পথ ধরতে চায়। পারিশ্রমিক অস্বীকারের পরপরই ব্যতিক্রম দেখে পাঠক থমকে যান। তাহলে কি পথটাই শেষমেশ পারিশ্রমিক? কুরতুবী ও বাগাভী দুজনেই বলেন, এ ব্যতিক্রম মুনকাতি', অর্থাৎ আগের কথার সঙ্গে জোড়া নয়। ইল্লার পরে যা আসছে, তা কোনো রকম পারিশ্রমিক নয়। ইল্লা এখানে কাজ করছে লাকিন, মানে কিন্তু, শব্দের মতো। কুরতুবীর ব্যাখ্যা: কিন্তু যে আল্লাহর পথে নিজের সম্পদ খরচ করে রবের দিকে পথ ধরতে চায়, সে খরচ করুক, ফালইউনফিক।"
+          },
+          {
+            "en": "Al-Baghawi ends his paraphrase with fa'ala dhalika, let him do so, and then gives the sense in a sentence: I do not ask you for a wage for myself, but I do not stop anyone spending wealth in seeking Allah's pleasure and in taking the path to His Paradise. At-Tabari uses no grammatical term, yet his paraphrase opens with the same word, lakin: but whoever of you wills takes to his Lord a path. On this reading nothing in the exception goes to the Prophet ﷺ. Whatever is spent goes in Allah's way.",
+            "bn": "বাগাভী তাঁর ব্যাখ্যা শেষ করেন ফাআলা যালিক বলে, অর্থাৎ সে তা করুক। তারপর এক বাক্যে মর্মটা খুলে বলেন: নিজের জন্য আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না, তবে আল্লাহর সন্তুষ্টির খোঁজে সম্পদ খরচ করতে আর তাঁর জান্নাতের দিকে পথ ধরতে কাউকে বাধাও দিই না। তাবারী ব্যাকরণের কোনো পরিভাষা ব্যবহার করেন না। তবু তাঁর ব্যাখ্যা শুরু হয় সেই একই শব্দে, লাকিন: কিন্তু তোমাদের মধ্যে যে চায়, সে তার রবের দিকে পথ ধরে। এ পাঠে ব্যতিক্রমের কিছুই নবী ﷺ-এর কাছে যায় না। যা খরচ হয়, তা যায় আল্লাহর পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wage of Another Kind",
+          "bn": "অন্য রকম এক পারিশ্রমিক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not stop at one reading. The exception may also be muttasil, he says, joined to what precedes, if a word is understood before man: illa ajra man sha'a, except the wage of one who wills to take a path to his Lord by following my religion, so that he attains the honour of this world and the next. On this reading a wage is named after all, but it belongs to the one who follows, and the honour it brings is his. Al-Qurtubi gives the cut-off reading first and the joined one as permissible, yajuzu; al-Baghawi names only the cut-off reading.",
+            "bn": "কুরতুবী এক পাঠে থেমে থাকেন না। তিনি বলেন, ব্যতিক্রমটি মুত্তাসিলও হতে পারে, অর্থাৎ আগের কথার সঙ্গে জোড়া। তার জন্য মান শব্দের আগে একটি শব্দ উহ্য ধরে নিতে হয়: ইল্লা আজরা মান শাআ। মানে, আমি কোনো পারিশ্রমিক চাই না, তবে তার পারিশ্রমিক ছাড়া, যে আমার দ্বীন অনুসরণ করে রবের দিকে পথ ধরতে চায়, যাতে সে দুনিয়া ও আখিরাতের সম্মান লাভ করে। এ পাঠে শেষমেশ একটা পারিশ্রমিকের কথা আসে ঠিকই, কিন্তু তা অনুসারীর নিজের, আর সম্মানটাও তারই। কুরতুবী বিচ্ছিন্ন পাঠটি আগে আনেন, জোড়া পাঠটিকে বলেন জায়েয, ইয়াজুযু। বাগাভী কেবল বিচ্ছিন্ন পাঠের কথাই বলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an comes to a similar place without the grammar. The Prophet ﷺ, it says, seeks no reward from them for his efforts; his reward is only that they turn towards Allah, and plainly the one who moves to the righteous path is the one who gains. Set beside al-Qurtubi's joined reading, the two meet: the only wage in view is bound up with the hearer's own turning. That pairing is this article's; neither author refers to the other. The two grammatical readings stay side by side, as al-Qurtubi leaves them.",
+            "bn": "মাআরিফুল কুরআন ব্যাকরণে না গিয়েই কাছাকাছি জায়গায় পৌঁছায়। সেখানে বলা হয়েছে, নবী ﷺ তাঁর মেহনতের জন্য তাদের কাছে কোনো প্রতিদান চান না। তাঁর প্রতিদান কেবল এটুকু যে তারা আল্লাহর দিকে ফিরবে। আর এ তো স্পষ্ট, যে সঠিক পথে আসে, লাভ তারই। কুরতুবীর জোড়া পাঠের পাশে রাখলে দুটো একই বিন্দুতে মেলে: যে পারিশ্রমিকের কথা আসে, তা জড়িয়ে আছে শ্রোতার নিজের ফিরে আসার সঙ্গে। এই মিলিয়ে দেখা এ লেখার নিজের, দুই লেখকের কেউ অন্যজনের উল্লেখ করেননি। ব্যাকরণের দুটি পাঠ পাশাপাশিই থাকে, কুরতুবী যেমন রেখে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spending, or a Method Followed",
+          "bn": "খরচের পথ, না অনুসরণের পথ"
+        },
+        "p": [
+          {
+            "en": "What is the path made of? Most of the commentators fetched here fill it with spending. At-Tabari: a road, by his spending of his wealth in His way and in what brings him near to Him, from charity and spending in the striving against His enemy, and other paths of good, subul al-khayr. As-Sa'di: whoever wills to spend something in the pleasure of his Lord and in His way. The Muyassar holds two things in one line: whoever wants to be guided and walk the path of truth to his Lord, and to spend in His pleasure.",
+            "bn": "পথটা কী দিয়ে গড়া? এখানে আনা তাফসীরগুলোর বেশির ভাগ একে খরচ দিয়ে ভরে দেয়। তাবারী: একটা রাস্তা, যা সে ধরে আল্লাহর পথে নিজের সম্পদ খরচ করে, আর যা তাকে আল্লাহর নৈকট্যে নিয়ে যায় তাতে খরচ করে, যেমন সাদাকা, তাঁর শত্রুর বিরুদ্ধে জিহাদে খরচ, আর কল্যাণের আরও নানা পথ, সুবুলুল খাইর। সা'দী: যে তার রবের সন্তুষ্টিতে ও তাঁর পথে কিছু খরচ করতে চায়। মুয়াসসার এক বাক্যে দুটি জিনিস ধরে রাখে: যে হিদায়াত পেতে চায়, রবের দিকে সত্যের পথে চলতে চায়, আর তাঁর সন্তুষ্টিতে খরচ করতে চায়।"
+          },
+          {
+            "en": "Ibn Kathir reads the path without any mention of money. It is tariq, maslak and manhaj, a road, a course and a method, in which a person follows what I have brought, yaqtadi fiha bima ji'tu bih. Al-Qurtubi's joined reading points the same way: the path is following my religion. So the sources fetched for this verse give two answers, the path as spending in Allah's way and the path as following the message, with the Muyassar joining them. None argues against the other; each states his reading and moves on.",
+            "bn": "ইবন কাসীর পথের ব্যাখ্যায় সম্পদের কথা তোলেনই না। তাঁর কাছে এ হলো তরীক, মাসলাক আর মানহাজ: রাস্তা, চলার ধারা আর পদ্ধতি, যেখানে মানুষ আমার আনা বিষয়ের অনুসরণ করে, ইয়াকতাদী ফীহা বিমা জি'তু বিহী। কুরতুবীর জোড়া পাঠও একই দিকে ইঙ্গিত করে: পথ মানে আমার দ্বীনের অনুসরণ। ফলে এ আয়াতের তাফসীরগুলো দুটি জবাব দেয়। এক, পথ মানে আল্লাহর পথে খরচ। দুই, পথ মানে বার্তার অনুসরণ। মুয়াসসার দুটোকে এক করে। কেউ অন্যের বিরুদ্ধে যুক্তি দেন না, প্রত্যেকে নিজের পাঠ বলে এগিয়ে যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left to the One Who Wills",
+          "bn": "যে চায়, সিদ্ধান্ত তার"
+        },
+        "p": [
+          {
+            "en": "The exception turns on man sha'a, whoever wills, and as-Sa'di draws out what that leaves to the hearer. Even though I encourage you to it, the Prophet ﷺ is made to say in his gloss, I do not compel you to it, and it is not a wage to me from you either; it returns only to your own good and to your walking the road that leads to your Lord. The Muyassar says nearly the same: I do not compel you to it; it is only good for yourselves. Both name who gains, and it is not the caller.",
+            "bn": "ব্যতিক্রমটি ঘুরছে মান শাআ, যে চায়, কথাটিকে ঘিরে। সা'দী দেখান, এতে শ্রোতার হাতে কী ছেড়ে দেওয়া হলো। তাঁর ব্যাখ্যায় নবী ﷺ-এর মুখে কথাটা এমন: এতে আমি তোমাদের উৎসাহ দিলেও জোর করি না। এটা তোমাদের কাছে আমার পারিশ্রমিকও নয়। এর লাভ ফিরে আসে তোমাদেরই কাছে, আর তোমাদের রবের কাছে পৌঁছে দেওয়া পথে তোমাদের চলায়। মুয়াসসারও প্রায় একই কথা বলে: আমি তোমাদের এতে বাধ্য করি না, এ কেবল তোমাদের নিজেদেরই কল্যাণ। দুজনেই জানিয়ে দেন লাভটা কার, আর তা দাওয়াতদাতার নয়।"
+          },
+          {
+            "en": "Read as as-Sa'di and the Muyassar read it, the sentence makes two refusals. He asks nothing from them, and he forces nothing on them. What looks at first like a condition attached to the offer turns out to be the hearer's own freedom and the hearer's own profit. The verb is yattakhidh, to take up or adopt, so the path has to be taken by whoever walks it. Ibn Kathir's cross-reference, 81:28, likewise hangs the straight course on a will. The path is laid out; the walking belongs to the hearer.",
+            "bn": "সা'দী ও মুয়াসসারের পাঠে বাক্যটিতে দুটি না আছে। তিনি তাদের কাছে কিছু চান না, আর তাদের উপর কিছু চাপিয়েও দেন না। প্রথমে যা প্রস্তাবের সঙ্গে জুড়ে দেওয়া শর্তের মতো দেখায়, তা আসলে শ্রোতার নিজের স্বাধীনতা আর নিজেরই লাভ। ক্রিয়াটি ইয়াত্তাখিয, মানে গ্রহণ করা বা বেছে নেওয়া। পথটা তাই যে হাঁটবে, তাকেই ধরতে হয়। ইবন কাসীর যে ৮১:২৮ আয়াতের উল্লেখ করেন, সেখানেও সরল পথে চলা বাঁধা আছে ইচ্ছার সঙ্গে। পথ বিছিয়ে দেওয়া হয়েছে, হাঁটার কাজটা শ্রোতার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Meal, His Reward",
+          "bn": "ওদের আহার, তাঁর প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "Ma'arif, in a passage it closes with a reference to Tafsir Mazhari, gives a picture of what such a reward looks like. The Prophet ﷺ strove out of love for the people and counted their gain as his own. It is like an old father who tells his children to eat and drink and be merry, and declares that their eating and drinking is his reward. Ma'arif offers a second way too: the people's right conduct may count as his reward because he is also rewarded when they take up the right path.",
+            "bn": "মাআরিফুল কুরআন এমন প্রতিদানের একটা ছবি আঁকে, আর অনুচ্ছেদটি শেষ করে তাফসীরে মাযহারীর বরাত দিয়ে। নবী ﷺ মেহনত করতেন মানুষের প্রতি ভালোবাসা থেকে, তাদের লাভকেই নিজের লাভ বলে ধরতেন। যেমন বুড়ো বাবা সন্তানদের বলেন, খাও, পান করো, আনন্দ করো, আর জানিয়ে দেন, তোমাদের এই খাওয়াদাওয়াই আমার পুরস্কার। মাআরিফ আরেকটি ব্যাখ্যাও দেয়: মানুষের সঠিক আচরণকে তাঁর প্রতিদান ধরা যায়, কারণ তারা সঠিক পথে এলে তিনিও প্রতিদান পান।"
+          },
+          {
+            "en": "Ma'arif adds that some authentic traditions reward the one who brings others to the right path along with those who follow, but it names none. Muslim records a narration of that sense in his Sahih (2674) from Abu Hurayra (RA), from the Prophet ﷺ: 'He who called (people) to righteousness, there would be reward (assured) for him like the rewards of those who adhered to it, without their rewards being diminished in any respect. And he who called (people) to error, he shall have to carry (the burden) of its sin, like those who committed it, without their sins being diminished in any respect.'",
+            "bn": "মাআরিফ আরও বলে, কিছু সহীহ বর্ণনায় আছে, যে অন্যদের সঠিক পথে আনে, অনুসারীদের সঙ্গে সেও প্রতিদান পায়। তবে কোন বর্ণনা, তা বলা হয়নি। এ অর্থের একটি হাদীস মুসলিম তাঁর সহীহ গ্রন্থে (২৬৭৪) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন, নবী ﷺ বলেছেন: যে হিদায়াতের দিকে ডাকে, তার জন্য রয়েছে তার অনুসারীদের প্রতিদানের সমান প্রতিদান, তাতে তাদের প্রতিদান থেকে কিছুই কমে না। আর যে গোমরাহির দিকে ডাকে, তার উপর চাপে তার অনুসারীদের গুনাহের সমান গুনাহ, তাতে তাদের গুনাহ থেকে কিছুই কমে না (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "No commentator fetched for this verse attaches a hadith to it, and none gives an occasion of revelation, so the narration is general and stands here for Ma'arif's point only. The caller who asks the people for nothing is not left without reward; his reward runs alongside theirs and takes nothing from it. The hadith also has a warning half that the verse does not state: whoever calls to error carries a burden of sin like that of those who follow.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করেনি, শানে নুযূলও বলেনি। তাই হাদীসটি সাধারণ, এখানে এসেছে কেবল মাআরিফের কথাটির জন্য। যে দাওয়াতদাতা মানুষের কাছে কিছুই চান না, তিনি প্রতিদানহীন থাকেন না। তাঁর প্রতিদান চলে তাদের প্রতিদানের পাশাপাশি, আর তাদের ভাগ থেকে কিছুই কাটে না। হাদীসটিতে সতর্কবাণীর একটা অংশও আছে, যা আয়াতে নেই: যে গোমরাহির দিকে ডাকে, তার ঘাড়েও চাপে অনুসারীদের সমান গুনাহের বোঝা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Nothing, Opening a Road",
+          "bn": "কিছু না চেয়ে পথ খুলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What follows is this article's reading. The verse's two halves ask two things of anyone who passes on something good. First, settle the money question before it is raised, so that the hearer has only the message to weigh. Second, leave the choice where the verse leaves it, with whoever wills. A caller who keeps pressing until another person's yes becomes a trophy has quietly put a wage back into a sentence that refused any.",
+            "bn": "এখান থেকে যা বলা হচ্ছে, তা এ লেখার নিজের পাঠ। ভালো কথা পৌঁছে দেয় এমন যেকোনো মানুষের কাছে আয়াতের দুই অংশ দুটি জিনিস চায়। প্রথমত, টাকার প্রশ্ন ওঠার আগেই তার মীমাংসা করে ফেলা, যাতে শ্রোতার সামনে যাচাই করার মতো কেবল বার্তাটাই থাকে। দ্বিতীয়ত, সিদ্ধান্তটা সেখানেই ছেড়ে দেওয়া, আয়াত যেখানে ছেড়েছে: যে চায়, তার হাতে। অন্যের সম্মতি নিজের জয়ের স্মারক না হওয়া পর্যন্ত যে দাওয়াতদাতা চাপ দিতেই থাকেন, তিনি পারিশ্রমিক ফিরিয়ে দেওয়া বাক্যটিতে চুপিচুপি আবার পারিশ্রমিক ঢুকিয়ে দিলেন।"
+          },
+          {
+            "en": "One more thing is owed plainly. The verse answers a suspicion that at-Tabari and al-Baghawi place in the mouths of those it first addressed. It describes what it describes and licenses nothing against any living person or community. Its demand runs the other way: on the one who calls, to ask nothing for it; on the one who hears, to weigh the call without hiding behind a purse. The next verse, 25:58, turns the Prophet ﷺ to rely on the Living who does not die. The path of 25:57 stays open, and no one is charged for it.",
+            "bn": "আরও একটা কথা সোজাসুজি বলা দরকার। তাবারী ও বাগাভী আয়াতের প্রথম শ্রোতাদের মুখে যে সন্দেহ তুলে দেন, আয়াতটি তারই জবাব। আয়াত যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর দাবি বরং উল্টো দিকে: যে ডাকে, সে এর জন্য কিছু চাইবে না। যে শোনে, সে টাকার থলির আড়ালে না লুকিয়ে ডাকটা যাচাই করবে। পরের আয়াত, ২৫:৫৮, নবী ﷺ-কে ভরসা রাখতে বলে সেই চিরঞ্জীবের উপর, যিনি মরবেন না। ২৫:৫৭-এর পথ খোলাই থাকে, আর তার জন্য কারও কাছে কোনো মাশুল চাওয়া হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "25:58": {
     "sections": [
       {
