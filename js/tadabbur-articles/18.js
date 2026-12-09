@@ -4619,6 +4619,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "Arriving Without Knowing It",
+          "bn": "পৌঁছেও টের না পাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma balagha majma'a baynihima: then when the two of them reached the meeting point between them. The verse is eleven Arabic words, and it closes the vow of 18:60, where Musa (AS) said he would not stop until he reached the junction of the two seas. Here they reach it. As-Sa'di names the subject of the dual verb: he and his young man. And in the same breath the sentence turns from arrival to loss: they forgot their fish, and it took its way into the sea, saraban.",
+            "bn": "ফালাম্মা বালাগা মাজমা'আ বাইনিহিমা: যখন তারা দুজন তাদের মাঝের মিলনস্থলে পৌঁছল। আরবিতে আয়াতটি মাত্র ১১টি শব্দের। ১৮:৬০ আয়াতে মূসা (আঃ) প্রতিজ্ঞা করেছিলেন, দুই সাগরের মিলনস্থলে না পৌঁছা পর্যন্ত তিনি থামবেন না। এ আয়াতে সেই প্রতিজ্ঞা পূর্ণ হলো। ক্রিয়াটি দ্বিবচন। সা'দী বলে দেন কারা এই দুজন: তিনি আর তাঁর তরুণ সঙ্গী। তারপর এক নিঃশ্বাসেই বাক্যটা পৌঁছানো থেকে হারানোর দিকে মোড় নেয়: তাঁরা মাছের কথা ভুলে গেলেন, আর মাছটি সাগরে নিজের পথ করে নিল, সারাবান।"
+          },
+          {
+            "en": "Al-Muyassar tells the scene in its plainest form. The two pressed hard on their journey, and when they came to where the two seas meet they sat down by a rock and forgot their fish, which Musa had been commanded to take with him as food for them both, and which Yusha' carried in a basket. Then the fish came alive, slid down into the sea, and made itself an open road through it. The verse names neither rock nor basket. It sets two things side by side: they arrived, and something slipped.",
+            "bn": "মুয়াসসার দৃশ্যটা বলে সবচেয়ে সহজ ভাষায়। দুজনে জোর কদমে পথ চললেন। দুই সাগরের মিলনস্থলে এসে তাঁরা একটা পাথরের পাশে বসলেন, আর মাছের কথা ভুলে গেলেন। মাছটা দুজনের খাবার হিসেবে সঙ্গে নিতে মূসাকে আদেশ করা হয়েছিল, আর ইউশা' সেটা বইছিলেন একটা ঝুড়িতে। তারপর মাছটা জীবিত হয়ে সাগরে নেমে গেল, পানির ভেতরে নিজের জন্য খোলা পথ বানিয়ে নিল। আয়াতে পাথর বা ঝুড়ির নাম নেই। আয়াত শুধু দুটো কথা পাশাপাশি রাখে: তাঁরা পৌঁছলেন, আর কিছু একটা হাত ফসকে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between the Two of Them",
+          "bn": "দুয়ের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Majma'a baynihima is literally the gathering place of what lies between the two. At-Tabari explains it through Mujahid, by two separate chains, in three words: bayna al-bahrayn, between the two seas. Al-Qurtubi says the same, again citing Mujahid: the pronoun in baynihima refers to the two seas. On this reading the verse repeats the place named in 18:60, majma' al-bahrayn, with a pronoun in place of the noun, pointing back to what was already said. Where those seas were is for 18:60.",
+            "bn": "মাজমা'আ বাইনিহিমা শব্দে শব্দে মানে, দুয়ের মাঝখানের মিলনস্থল। তাবারী এর ব্যাখ্যা দেন মুজাহিদের সূত্রে, দুটি আলাদা সনদে, মাত্র তিনটি শব্দে: বাইনাল বাহরাইন, দুই সাগরের মাঝে। কুরতুবীও একই কথা বলেন, তিনিও মুজাহিদের উদ্ধৃতি দিয়ে: বাইনিহিমা শব্দের সর্বনামটি দুই সাগরের দিকে ফিরেছে। এই পাঠে আয়াতটি ১৮:৬০-এর মাজমা'উল বাহরাইনকেই আবার আনছে, তবে নামের জায়গায় সর্বনাম বসিয়ে, আগের কথার দিকে ইশারা করে। সেই সাগর দুটি কোথায়, তা ১৮:৬০ আয়াতের আলোচনা।"
+          },
+          {
+            "en": "Al-Baghawi glosses the phrase in other words. He writes that the two reached majma' baynihima, that is, bayna al-fariqayn, between the two parties. He adds nothing to explain the gloss, and it is reported here exactly as he wrote it, without being bent toward the commoner reading. The commentators agree on the place; their wording for what the pronoun gathers differs.",
+            "bn": "বাগাভী শব্দগুচ্ছটির ব্যাখ্যা দেন অন্য ভাষায়। তিনি লেখেন, তাঁরা পৌঁছলেন মাজমা' বাইনিহিমায়, অর্থাৎ বাইনাল ফারীকাইন, দুই দলের মাঝে। এই ব্যাখ্যার পক্ষে তিনি আর কিছু যোগ করেননি। আমরাও প্রচলিত পাঠের দিকে টেনে না নিয়ে তাঁর কথা যেমন লিখেছেন তেমনই রাখছি। জায়গার ব্যাপারে তাফসীরকারেরা একমত। তবে সর্বনামটি কাদের একত্র করছে, তা বলার ভাষা সবার এক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Behind, or Gone Astray",
+          "bn": "ফেলে আসা, নাকি হারিয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Nasiya hutahuma: they forgot their fish. At-Tabari first glosses the verb: nasiya here means taraka, they left it. Al-Baghawi gives the same gloss in the same word. On this reading the forgetting is less a blank in the memory than an act, setting something down in a place and walking on without it. Mujahid, in both chains at-Tabari gives for him, says something different: adallahu, they lost it, they let it go astray. One gloss looks at what the travellers did; the other at what became of the fish.",
+            "bn": "নাসিয়া হূতাহুমা: তাঁরা মাছের কথা ভুলে গেলেন। তাবারী প্রথমেই ক্রিয়াটির অর্থ বলে দেন: এখানে নাসিয়া মানে তারাকা, তাঁরা সেটা রেখে গেলেন। বাগাভীও একই শব্দে একই অর্থ দেন। এই পাঠে ভুলে যাওয়া মানে স্মৃতির ফাঁক ততটা নয়, যতটা একটা কাজ: কোথাও কিছু নামিয়ে রেখে সেটা ছাড়াই হেঁটে চলে যাওয়া। মুজাহিদের কথা আলাদা। তাবারী তাঁর যে দুটি সনদ দেন, দুটিতেই তিনি বলেন: আদাল্লাহু, তাঁরা সেটা হারিয়ে ফেললেন। প্রথম অর্থ দেখে মুসাফিরেরা কী করলেন, দ্বিতীয় অর্থ দেখে মাছটার কী হলো।"
+          },
+          {
+            "en": "Al-Qurtubi records a third sense, under the words it is said: what the young man forgot was to tell Musa what he had seen of the fish's state. The object is then the telling, not the fish. The three glosses do not cancel one another; the scene holds all of them. A fish was set down at a rock and left there, it went missing into the sea, and the one who saw it go said nothing until the next day's hunger, in 18:62 and 18:63, brought it back to mind.",
+            "bn": "কুরতুবী 'বলা হয়' বলে তৃতীয় একটা অর্থ উল্লেখ করেন: তরুণ সঙ্গী ভুলে গিয়েছিলেন মাছের অবস্থা নিজের চোখে যা দেখেছেন, তা মূসাকে জানাতে। এখানে ভুলের বিষয় মাছ নয়, খবরটা দেওয়া। তিনটি অর্থ একে অপরকে বাতিল করে না, দৃশ্যটার ভেতরে তিনটিরই জায়গা আছে। পাথরের কাছে মাছটা নামিয়ে রেখে আসা হলো, সেটা সাগরে হারিয়ে গেল, আর যিনি তা চলে যেতে দেখলেন তিনি কিছুই বললেন না। পরদিন খিদে লাগার পর ১৮:৬২ ও ১৮:৬৩ আয়াতে কথাটা আবার মনে পড়ল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Fish, a Dual Verb",
+          "bn": "মাছ একটা, ক্রিয়া দ্বিবচন"
+        },
+        "p": [
+          {
+            "en": "Why does the verse say nasiya, the two of them forgot? One answer: only the young man forgot, and the verb names both because they travelled together. At-Tabari reports it from some scholars of Arabic: the fish was with Yusha', he was the one who forgot it, and the forgetting was ascribed to both, as in 55:22, where pearl and coral come out of both seas though only from the salt one. Al-Qurtubi gives the same reading, adding 6:130, where jinn and men are asked whether messengers came to them from among them, though the messengers were of mankind.",
+            "bn": "আয়াত কেন বলছে নাসিয়া, দুজনেই ভুলে গেলেন? এক উত্তর হলো, ভুলেছিলেন শুধু তরুণ সঙ্গী, আর দুজন একসঙ্গে সফর করছিলেন বলে ক্রিয়ায় দুজনের নাম এসেছে। তাবারী এটা উল্লেখ করেন কয়েকজন আরবি ভাষাবিদের মত হিসেবে: মাছ ছিল ইউশা'র কাছে, তিনিই ভুলেছিলেন, আর ভুলটা দুজনের দিকে সম্বন্ধিত হয়েছে। যেমন ৫৫:২২ আয়াতে মুক্তা আর প্রবাল দুই সাগর থেকে বের হয় বলা হয়েছে, যদিও তা আসে কেবল লোনা সাগর থেকে। কুরতুবীও একই পাঠ দেন, সঙ্গে আনেন ৬:১৩০ আয়াত। সেখানে জিন আর মানুষ দুই দলকেই জিজ্ঞেস করা হয়েছে, তোমাদের মধ্য থেকে কি রসূল আসেনি? অথচ রসূলেরা ছিলেন মানুষ।"
+          },
+          {
+            "en": "At-Tabari then gives his own, different reason. Both men had taken the fish as provision for their journey, so one man's carrying counted as carrying by both, just as people say the party set out and carried such and such provision when one of them carried it, because it was done by their shared decision. So when its carrier forgets it somewhere, one says the party forgot their provision. God addressed the Arabs in their own speech, he writes. He adds that his view of 55:22 differs from that scholar's, and leaves it for its place.",
+            "bn": "এরপর তাবারী নিজের কারণ বলেন, আর সেটা ভিন্ন। মাছটা দুজনেই সফরের পাথেয় হিসেবে নিয়েছিলেন। তাই একজন বয়ে নিলেও ধরা হতো দুজনেই নিয়েছেন। মানুষ তো এমনই বলে: দলটা অমুক জায়গা থেকে রওনা হলো, সঙ্গে এত পাথেয় নিল। অথচ বয়েছে একজন, কিন্তু সিদ্ধান্তটা ছিল সবার। একইভাবে বহনকারী কোথাও তা ফেলে এলে বলা হয়, দলটা তাদের পাথেয় ভুলে এসেছে। তাবারী লেখেন, আল্লাহ আরবদের সঙ্গে তাদের নিজেদের ভাষাতেই কথা বলেছেন। সঙ্গে জানান, ৫৫:২২ নিয়ে তাঁর মত ওই ভাষাবিদের থেকে আলাদা, যা সেই আয়াতে আলোচনা করবেন।"
+          },
+          {
+            "en": "Al-Baghawi gives the same reason: both had taken the fish as provision, so Yusha''s forgetting is ascribed to both. Al-Qurtubi records a third view, again as it is said: the forgetting really was from both, since the verse says nasiya, and the carrying of the fish began with Musa (AS), who was the one commanded to take it, before his young man carried it on to the rock. Ma'arif al-Qur'an adds the possibility that both forgot to take the fish onward. These readings stand side by side; none is settled here.",
+            "bn": "বাগাভীও একই কারণ দেন: মাছটা দুজনেই পাথেয় হিসেবে নিয়েছিলেন, তাই ইউশা'র ভুল দুজনের দিকে সম্বন্ধিত হয়েছে। কুরতুবী তৃতীয় একটা মতও আনেন, এবারও 'বলা হয়' বলে: ভুলটা আসলেই দুজনের ছিল, কারণ আয়াত বলছে নাসিয়া। আর মাছ বহনের শুরু মূসা (আঃ)-এর হাতেই, কেননা আদেশ তাঁকেই দেওয়া হয়েছিল। পরে তাঁর তরুণ সঙ্গী সেটা পাথর পর্যন্ত বয়ে নেন। মাআরিফুল কুরআন আরেকটা সম্ভাবনা যোগ করে: দুজনেই হয়তো মাছটা সামনে নিয়ে যেতে ভুলে গিয়েছিলেন। মতগুলো পাশাপাশি রইল, এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Musa Slept",
+          "bn": "মূসা (আঃ) যখন ঘুমিয়ে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets beside this question a report from al-Bukhari. In Sahih al-Bukhari (4726), through Ibn Jurayj, the fish slipped out \"while Moses was sleeping\". His young man said to himself, \"I will not wake him\", and when Musa (AS) woke, \"he forgot to tell him\". Al-Bukhari placed it in his Sahih. Ma'arif al-Qur'an draws the same point from al-Bukhari: the event was witnessed by Yusha' alone, who meant to report it, and the report slipped from him.",
+            "bn": "এই প্রশ্নের পাশে কুরতুবী আল-বুখারীর একটি বর্ণনা রাখেন। সহীহ বুখারীর ৪৭২৬ নম্বর বর্ণনায়, ইবন জুরাইজের সূত্রে, মাছটি বেরিয়ে যায় \"মূসা যখন ঘুমিয়ে ছিলেন\" (আমাদের অনুবাদ)। তাঁর তরুণ সঙ্গী মনে মনে বললেন, \"আমি তাঁকে জাগাব না\" (আমাদের অনুবাদ)। আর মূসা (আঃ) জেগে উঠলে \"তিনি তাঁকে জানাতে ভুলে গেলেন\" (আমাদের অনুবাদ)। বুখারী বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন। মাআরিফুল কুরআনও বুখারী থেকে একই কথা টানে: ঘটনাটা দেখেছিলেন শুধু ইউশা'। তিনি জানাতে চেয়েছিলেন, কিন্তু কথাটা তাঁর মন থেকে সরে গিয়েছিল।"
+          },
+          {
+            "en": "The report does not end the grammatical discussion, and al-Qurtubi himself, having quoted it, still records the view that the forgetting was from both. What it does show is the young man's reason for silence at the rock: he would not wake Musa (AS) from his sleep. The fuller narration from al-Bukhari is set out with 18:63. No tafsir fetched for this verse attaches an occasion of revelation to it.",
+            "bn": "বর্ণনাটি ব্যাকরণের আলোচনা শেষ করে দেয় না। কুরতুবী নিজেই এটা উদ্ধৃত করার পরও সেই মতটি উল্লেখ করেছেন, যাতে ভুলটা দুজনের। বর্ণনাটি যা দেখায় তা হলো, পাথরের কাছে তরুণ সঙ্গী চুপ ছিলেন কেন: ঘুমন্ত মূসা (আঃ)-কে তিনি জাগাতে চাননি। বুখারীর দীর্ঘতর বর্ণনাটি ১৮:৬৩ আয়াতের আলোচনায় এসেছে। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর শানে নুযূল উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salted, Carried, Then Alive",
+          "bn": "লবণমাখা, ঝুড়িতে, তারপর জীবন্ত"
+        },
+        "p": [
+          {
+            "en": "What kind of fish was it? Ibn Kathir says Musa (AS) had been commanded to carry a salted fish, and told that where he lost it, there the one he sought would be. As-Sa'di describes it as provision the two drew on and ate from, with the promise that its loss would mark the place of that servant. Al-Muyassar likewise calls it food for both. Ma'arif al-Qur'an is more careful: the command to take a fish came from Allah, but whether it was meant for eating or carried apart from their food is not known; both are possible.",
+            "bn": "মাছটা কেমন ছিল? ইবন কাসীর বলেন, মূসা (আঃ)-কে একটা লবণ দেওয়া মাছ সঙ্গে নিতে আদেশ করা হয়েছিল। আর বলা হয়েছিল, যেখানে মাছটা হারাবে, সেখানেই পাবে যাকে খুঁজছ। সা'দী বলেন, মাছটা ছিল দুজনের পাথেয়, তা থেকে তাঁরা খেতেন, আর ওয়াদা ছিল যে মাছ হারালেই বোঝা যাবে সেই বান্দার জায়গা এসে গেছে। মুয়াসসারও একে দুজনের খাবার বলেছে। মাআরিফুল কুরআন আরও সাবধান। মাছ নেওয়ার আদেশ আল্লাহর পক্ষ থেকে এসেছিল ঠিকই, কিন্তু সেটা খাওয়ার জন্য, নাকি খাবার থেকে আলাদা রাখার জন্য, তা জানা যায় না। দুটোই সম্ভব।"
+          },
+          {
+            "en": "As-Sa'di reports what the commentators say: when the two reached that place, the moisture of the sea touched the fish, and it slipped into the sea by Allah's leave and lived among its creatures. He adds a short verdict: this is among the signs. Al-Muyassar says only that the fish became alive. Ma'arif al-Qur'an states that the fish was certainly dead, and that its stirring and going into the sea were a miracle and nothing else. Ibn Kathir's account of a spring at that place belongs with 18:63.",
+            "bn": "সা'দী মুফাসসিরদের কথা উল্লেখ করেন: দুজনে ওই জায়গায় পৌঁছলে সাগরের আর্দ্রতা মাছটাকে ছুঁয়ে যায়, আর আল্লাহর হুকুমে সেটা সাগরে নেমে সেখানকার প্রাণীদের সঙ্গে জীবিত হয়ে যায়। সঙ্গে তিনি ছোট্ট একটা রায় দেন: এটা আল্লাহর নিদর্শনগুলোর একটি। মুয়াসসার শুধু বলে, মাছটা জীবিত হয়ে উঠল। মাআরিফুল কুরআন জোর দিয়ে বলে, মাছটা নিশ্চিতভাবেই মৃত ছিল, তার নড়ে ওঠা আর সাগরে চলে যাওয়া মু'জিযা ছাড়া আর কিছু নয়। জায়গাটার এক ঝরনা নিয়ে ইবন কাসীরের বর্ণনা ১৮:৬৩ আয়াতের আলোচনায় এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Saraban Names",
+          "bn": "সারাবান শব্দের ছবি"
+        },
+        "p": [
+          {
+            "en": "Fa-ttakhadha sabilahu fi l-bahri saraban: and it took its way into the sea, as a sarab. At-Tabari, through Ibn Jurayj from Mujahid, first fixes the subject: it was the fish that took it. He then defines sarab as the passage and the way, and the verb yasrabu fihi as to go into something and travel along it. Al-Qurtubi gives Mujahid's gloss in a single word, al-maslak, the passage, and al-Baghawi says the same, maslakan. Ibn Kathir reads it as a likeness: like a sarab in the ground, a hollow run beneath the earth.",
+            "bn": "ফাত্তাখাযা সাবীলাহু ফিল বাহরি সারাবান: আর সেটা সাগরে তার পথ করে নিল সারাবের মতো। তাবারী ইবন জুরাইজের মাধ্যমে মুজাহিদ থেকে প্রথমে কর্তা নির্দিষ্ট করেন: পথ করে নিয়েছিল মাছটাই। তারপর তিনি সারাবের অর্থ বলেন চলার রাস্তা ও যাওয়ার পথ। আর ইয়াসরাবু ফীহি মানে কোনো কিছুর ভেতরে ঢুকে তার মধ্য দিয়ে চলে যাওয়া। কুরতুবী মুজাহিদের ব্যাখ্যা দেন এক শব্দে, আল-মাসলাক, চলার পথ। বাগাভীও একই কথা বলেন, মাসলাকান। ইবন কাসীর একে দেখেন উপমা হিসেবে: মাটির ভেতরের সারাবের মতো, অর্থাৎ ভূগর্ভের ফাঁপা পথ।"
+          },
+          {
+            "en": "A burrow in the ground keeps its shape after whatever made it has passed, while water closes behind a swimmer at once. That is why the commentators do not stop at the meaning of the word but go on to ask how a fish's track in open water could remain open at all. At-Tabari, who collects their answers, opens with the plain statement that the people of knowledge disagreed over how the fish took its way into the sea as a sarab.",
+            "bn": "মাটির সুড়ঙ্গ, যে বানিয়েছে সে চলে যাওয়ার পরও, নিজের আকার ধরে রাখে। আর পানি সাঁতারুর পেছনে সঙ্গে সঙ্গে বুজে যায়। এ কারণেই তাফসীরকারেরা শব্দের অর্থে থেমে থাকেননি। তাঁরা প্রশ্ন তুলেছেন, খোলা পানিতে একটা মাছের চলার দাগ খোলা থাকে কীভাবে। তাঁদের উত্তর আলাদা আলাদা। তাবারী উত্তরগুলো একত্র করেছেন, আর শুরুতেই সোজাসুজি বলে দিয়েছেন: মাছটা কোন উপায়ে সাগরে সারাবের মতো পথ করে নিল, তা নিয়ে আলেমদের মধ্যে মতভেদ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Pictures of One Path",
+          "bn": "এক পথের চার ছবি"
+        },
+        "p": [
+          {
+            "en": "Some said its path became like a burrow. At-Tabari gives this from Ibn 'Abbas through Ibn Jurayj: its trace was as if it were a juhr, a burrow. Ibn Kathir has the same Ibn Jurayj report with hajar, a stone, the same three letters in another order; each is reported as written. At-Tabari adds, through Sa'id ibn Jubayr, that Ibn 'Abbas said he came and saw the mark of its fins in the mud where it fell into the water, making a ring with his hand. Others said the water itself turned solid around its way.",
+            "bn": "কেউ বলেছেন, মাছের পথটা হয়ে গিয়েছিল গর্তের মতো। তাবারী এটা আনেন ইবন আব্বাস (রাঃ) থেকে, ইবন জুরাইজের সূত্রে: তার চলার দাগ যেন একটা জুহর, অর্থাৎ গর্ত। ইবন কাসীর ইবন জুরাইজের একই বর্ণনা আনেন হাজার শব্দে, অর্থাৎ পাথর। একই তিনটি অক্ষর, ভিন্ন ক্রমে। দুটোই যেভাবে লেখা আছে সেভাবেই রাখা হলো। তাবারী সাঈদ ইবন জুবাইরের সূত্রে আরও আনেন, ইবন আব্বাস (রাঃ) বলেছেন: তিনি এসে দেখলেন, পানিতে পড়ার জায়গায় কাদায় মাছের ডানার দাগ। বলার সময় তিনি হাত দিয়ে একটা গোল আকার দেখিয়েছিলেন। অন্যরা বলেছেন, পথের চারপাশের পানিই জমে শক্ত হয়ে গিয়েছিল।"
+          },
+          {
+            "en": "That second view is Qatadah's. In Ibn Kathir's text he says the fish burrowed from the land until it reached the sea, then went into it, and took no path there but that it became frozen water. At-Tabari carries the same report, and al-Qurtubi gives it in brief. A third view has the sea turn to rock: Ibn 'Abbas, through al-'Awfi's chain, says the fish touched nothing of the sea without its drying until it became stone, and al-Baghawi records that from him too, with al-Kalbi's version, in which the fish struck the water with its tail and whatever it struck went dry.",
+            "bn": "দ্বিতীয় মতটি কাতাদার। ইবন কাসীরের পাঠে তিনি বলেন, মাছটা স্থলের ভেতর দিয়ে সুড়ঙ্গ কেটে সাগরে পৌঁছল, তারপর সাগরে ঢুকল। সেখানে যে পথই সে ধরত, সেটাই জমাট পানি হয়ে যেত। তাবারীও একই বর্ণনা আনেন, আর কুরতুবী আনেন সংক্ষেপে। তৃতীয় মতে সাগরের পানিই পাথর হয়ে গিয়েছিল। আওফীর সনদে ইবন আব্বাস (রাঃ) বলেন, মাছটা সাগরের যা কিছু ছুঁত, তা শুকিয়ে পাথর হয়ে যেত। বাগাভীও তাঁর থেকে এ কথা উল্লেখ করেন, সঙ্গে কালবীর বর্ণনা: মাছটা লেজ দিয়ে পানিতে আঘাত করত, আর যেখানে আঘাত করত, সেখানকার পানি শুকিয়ে যেত।"
+          },
+          {
+            "en": "A fourth view, which at-Tabari gives from Ibn Zayd, places the burrow on land, running to the water rather than through the sea. His own conclusion is cautious. The right course, he says, is to say what Allah said; the passage may have come from the ground parting, from water turning solid, or from stone. The soundest view, he adds, is what was reported from the Prophet ﷺ through Ubayy ibn Ka'b. That report reaches him through Ibn Ishaq; Ibn Kathir carries it too, and al-Baghawi with it is narrated. None of them grades it, so its wording is left unquoted.",
+            "bn": "চতুর্থ মত তাবারীতে আছে: সুড়ঙ্গটা ছিল স্থলে, পানির দিকে নেমে গেছে, সাগরের ভেতর দিয়ে নয়। এ মত তিনি আনেন ইবন যায়দ থেকে। তাবারীর নিজের সিদ্ধান্ত সাবধানী। তিনি বলেন, ঠিক কথা হলো আল্লাহ যা বলেছেন তা-ই বলা। পথটা হতে পারে মাটি সরে গিয়ে তৈরি, হতে পারে পানি জমে, হতে পারে পাথর হয়ে। সঙ্গে বলেন, সবচেয়ে বিশুদ্ধ মত সেটাই, যা উবাই ইবন কা'ব (রাঃ)-এর সূত্রে নবী ﷺ থেকে বর্ণিত। বর্ণনাটি তাঁর কাছে এসেছে ইবন ইসহাকের সনদে। ইবন কাসীরও তা এনেছেন, বাগাভী এনেছেন 'বর্ণিত আছে' বলে। কেউই এর মান উল্লেখ করেননি, তাই এর শব্দ এখানে উদ্ধৃত হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sign in Their Own Basket",
+          "bn": "নিজেদের ঝুড়িতেই আলামত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads the episode as a chain of trials. The address Musa (AS) was given was not precise: where the fish stirs and disappears. Then, having reached the exact spot, the two forgot the fish, and walked on a day and a night before hunger and fatigue reminded them. Where they finally met the servant they sought belongs to 18:65, though al-Qurtubi touches it here: most commentators, he says, had Musa follow the open path to an island, while the apparent sense of the narrations and the Book places the meeting at the sea's edge.",
+            "bn": "মাআরিফুল কুরআন ঘটনাটিকে পড়ে একের পর এক পরীক্ষা হিসেবে। মূসা (আঃ)-কে যে ঠিকানা দেওয়া হয়েছিল, তা নিখুঁত ছিল না: যেখানে মাছ নড়ে উঠে হারিয়ে যাবে। তারপর ঠিক জায়গায় পৌঁছেও দুজনে মাছের কথা ভুলে গেলেন, আর এক দিন এক রাত হেঁটে যাওয়ার পর খিদে আর ক্লান্তি তাঁদের মনে করিয়ে দিল। শেষ পর্যন্ত কোথায় তাঁরা কাঙ্ক্ষিত বান্দার দেখা পেলেন, সেটা ১৮:৬৫ আয়াতের আলোচনা, তবে কুরতুবী এখানেই প্রসঙ্গটা ছুঁয়ে যান। তাঁর কথায়, অধিকাংশ মুফাসসিরের মতে মূসা খোলা পথ ধরে একটা দ্বীপে পৌঁছেছিলেন। অথচ বর্ণনাগুলো আর কুরআনের বাহ্যিক অর্থ বলে, সাক্ষাৎ হয়েছিল সাগরের কিনারে।"
+          },
+          {
+            "en": "Two things stay with the reader. The sign of arrival was never far away; it rode in the travellers' own basket, and it moved at the very place they had set out to find. What a person seeks can already be marked in what he carries. And the verse speaks of the lapse in the dual. However the commentators explain it, the Arabic, as at-Tabari puts it, ascribes to a party what one member did for all. On a shared road the honest word is we.",
+            "bn": "পাঠকের মনে দুটি কথা থেকে যায়। পৌঁছানোর আলামত কখনো দূরে ছিল না। সেটা ছিল মুসাফিরদের নিজেদের ঝুড়িতে, আর নড়ে উঠেছিল ঠিক সেই জায়গায়, যার খোঁজে তাঁরা বেরিয়েছিলেন। মানুষ যা খোঁজে, তার চিহ্ন হয়তো তার সঙ্গেই থাকে। আর আয়াত ভুলটার কথা বলে দ্বিবচনে। মুফাসসিররা যেভাবেই ব্যাখ্যা করুন, তাবারীর ভাষায় আরবি রীতি হলো, দলের একজন সবার হয়ে যা করে, তা গোটা দলের নামেই বলা হয়। যৌথ পথে সৎ কথা হলো, আমরা।"
+          }
+        ]
+      }
+    ]
+  },
   "18:63": {
     "sections": [
       {

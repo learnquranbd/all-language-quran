@@ -47633,6 +47633,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an has made its case in every form. When it reaches you, meet it with surrender rather than argument; a ready reply is no substitute for the deed.",
     "lessonBn": "কুরআন সব রকমভাবে তার কথা বুঝিয়ে দিয়েছে। তা যখন আপনার কাছে পৌঁছায়, তর্ক নয়, আত্মসমর্পণ দিয়ে তাকে গ্রহণ করুন। তৈরি জবাব কখনো আমলের জায়গা নিতে পারে না।"
+  },
+  "18:61": {
+    "reflectionEn": "Two travellers reach the very place they set out to find, and do not know it. The sign they had been promised was riding in their own basket: a fish that would leave them where the meeting lay. It slipped into the sea, cut itself a passage through the water, and they walked on. The verse says they forgot it, the two of them, though readers differ on whose lapse it really was; some hear in the dual the way Arabic speaks of a load shared on a road. The journey was theirs together, and so was what it left behind. I carry signs too, in what I have been given. Do I notice them where I stand? And when a shared task slips, do I say we?",
+    "reflectionBn": "দুই মুসাফির ঠিক সেই জায়গায় পৌঁছে গেলেন, যার খোঁজে বেরিয়েছিলেন, অথচ টের পেলেন না। যে আলামতের কথা তাঁদের দেওয়া হয়েছিল, সেটা ছিল তাঁদের নিজেদের ঝুড়িতেই: একটা মাছ, যেখানে সেটা হাতছাড়া হবে, সেখানেই সাক্ষাৎ। মাছটা সাগরে নেমে পানির ভেতর দিয়ে নিজের পথ কেটে চলে গেল, আর তাঁরা হাঁটতে থাকলেন। আয়াত বলছে, তাঁরা দুজনেই মাছের কথা ভুলে গেলেন। ভুলটা আসলে কার, তা নিয়ে ব্যাখ্যাকারদের মত আলাদা। কেউ কেউ দ্বিবচনে শোনেন আরবি ভাষার সেই রীতি, যেখানে পথের বোঝা সবার বলে ধরা হয়। সফর ছিল দুজনের, পেছনে যা রয়ে গেল তাও দুজনের। আমার কাছেও আলামত আছে, যা আমাকে দেওয়া হয়েছে তার ভেতরেই। যেখানে দাঁড়িয়ে আছি, সেখানে কি তা চোখে পড়ে? আর যৌথ কোনো কাজ ফসকে গেলে আমি কি বলি, ভুলটা আমাদের?",
+    "pointsEn": [
+      "What have I already been given that might itself be the sign telling me where to stop and look?",
+      "Have I ever reached what I was seeking and kept walking, because I expected it to look different?",
+      "When something slips in a task I share with others, is my first word we, or the name of the one who dropped it?",
+      "Who travels with me in seeking knowledge, and do we carry its provisions together or leave one person to hold the basket?",
+      "What wonder have I passed this week without stopping to ask what it was pointing to?"
+    ],
+    "pointsBn": [
+      "আমাকে যা আগেই দেওয়া হয়েছে, তার মধ্যেই কি এমন কোনো আলামত আছে, যা বলে দিচ্ছে কোথায় থেমে খুঁজতে হবে?",
+      "কখনো কি যা খুঁজছিলাম তার কাছে পৌঁছেও হাঁটতে থেকেছি, কারণ ভেবেছিলাম জিনিসটা দেখতে অন্যরকম হবে?",
+      "অন্যদের সঙ্গে ভাগ করা কোনো কাজে কিছু ফসকে গেলে আমার মুখে প্রথমে কী আসে, আমরা, নাকি যে ফেলে দিয়েছে তার নাম?",
+      "ইলম খোঁজার পথে আমার সঙ্গী কে? আমরা কি এর পাথেয় একসঙ্গে বহন করি, নাকি ঝুড়িটা একজনের হাতেই ছেড়ে দিই?",
+      "এ সপ্তাহে কোন বিস্ময়ের পাশ দিয়ে হেঁটে গেছি, অথচ থেমে জিজ্ঞেস করিনি সেটা কিসের দিকে ইশারা করছিল?"
+    ],
+    "lessonEn": "What you seek may already be marked in what you carry. Watch for it where you stand, and when a shared task slips, own it together instead of hunting for one to blame.",
+    "lessonBn": "আপনি যা খুঁজছেন, তার চিহ্ন হয়তো আপনার সঙ্গেই আছে। যেখানে দাঁড়িয়ে আছেন সেখানেই তা খেয়াল করুন, আর যৌথ কাজে কিছু ফসকে গেলে দোষী খোঁজার বদলে সবাই মিলে দায় নিন।"
   }
 };
 
