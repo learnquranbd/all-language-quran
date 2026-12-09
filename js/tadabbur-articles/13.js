@@ -2227,6 +2227,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "Signs Asked, Signs Ignored",
+          "bn": "নিদর্শন চাওয়া, নিদর্শন উপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "A-wa-lam yaraw: have they not seen? Al-Qurtubi and al-Baghawi both name the people addressed as the people of Makka, and al-Baghawi narrows it further: those who kept asking Muhammad ﷺ for signs. As-Sa'di reads the whole verse as a warning to those who denied. The question form matters. It announces nothing new; it points at something they could already see and faults them for not drawing the conclusion. The sign they demanded, the verse implies, was already in front of them.",
+            "bn": "আওয়া লাম ইয়ারাও: তারা কি দেখেনি? কুরতুবী ও বাগাভী দুজনেই বলেন, এখানে কথা মক্কাবাসীদের নিয়ে। বাগাভী আরও নির্দিষ্ট করে বলেন, এরা তারাই, যারা বারবার মুহাম্মাদ ﷺ-এর কাছে নিদর্শন চাইত। সা'দী পুরো আয়াতটাকে পড়েন অস্বীকারকারীদের প্রতি হুঁশিয়ারি হিসেবে। প্রশ্নের ভঙ্গিটাই এখানে আসল। নতুন কোনো খবর দেওয়া হচ্ছে না। যা তারা আগে থেকেই দেখতে পাচ্ছিল, সেদিকে আঙুল তোলা হচ্ছে, আর দোষ ধরা হচ্ছে যে দেখেও তারা সিদ্ধান্তে পৌঁছায়নি। যে নিদর্শন তারা চাইছিল, আয়াতের ইঙ্গিত অনুযায়ী তা তাদের চোখের সামনেই ছিল।"
+          },
+          {
+            "en": "At-Tabari explains why the verse stands here. Allah had just warned those of the Prophet's people who demanded signs, in 13:40: whether We show you some of what We promise them or take you first, yours is only to convey and Ours is the reckoning. Then, he says, Allah rebuked them for how poorly they took lesson from what they watched Him do to disbelievers like them, while they went on asking for signs. Ibn Kathir's abridged English, on 13:40, sets 88:21 to 88:26 beside that promise: you are only a reminder, and their reckoning is Ours.",
+            "bn": "আয়াতটি এখানে কেন, তাবারী তা খুলে বলেন। ঠিক আগে ১৩:৪০ আয়াতে আল্লাহ নিদর্শন-প্রার্থী লোকদের সতর্ক করেছেন: তাদের যে প্রতিশ্রুতি দিই তার কিছু তোমাকে দেখাই বা তার আগেই তোমাকে তুলে নিই, তোমার দায়িত্ব কেবল পৌঁছে দেওয়া, হিসাব আমার। তাবারীর ভাষায়, এরপর আল্লাহ তাদের ভর্ৎসনা করলেন। তাদের মতো কাফিরদের সঙ্গে আল্লাহ যা করছিলেন, তা তারা নিজের চোখে দেখত, তবু শিক্ষা নিত না, উল্টো নিদর্শন চেয়েই যেত। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১৩:৪০-এর পাশে রাখে ৮৮:২১ থেকে ৮৮:২৬: তুমি কেবল উপদেশদাতা, আর তাদের হিসাব আমার দায়িত্বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Edges Are",
+          "bn": "কিনারা বলতে কী"
+        },
+        "p": [
+          {
+            "en": "Na'ti al-arda: We come to the land. Al-Qurtubi glosses the verb as 'We aim at it', setting Our purpose upon it. Nanqusuha min atrafiha: reducing it from its atraf, its edges or sides. At-Tabari and al-Qurtubi open their discussion with the same admission: the people of interpretation differed over this phrase. At-Tabari sorts the early reports into five groups and gives the chains for each. The other commentators carry most of the same names, sometimes arranged differently.",
+            "bn": "না'তিল আরদা: আমি জমিনের দিকে আসি। কুরতুবী ক্রিয়াটির অর্থ করেন 'আমি তার দিকে মনোযোগ দিই', মানে তাকে লক্ষ্য বানাই। নানকুসুহা মিন আতরাফিহা: তার আতরাফ, অর্থাৎ কিনারা বা পাশগুলো থেকে তাকে কমিয়ে আনি। তাবারী ও কুরতুবী দুজনেই আলোচনা শুরু করেন একই স্বীকারোক্তি দিয়ে: এ বাক্যের ব্যাখ্যায় মুফাসসিরদের মধ্যে মতভেদ আছে। তাবারী প্রথম যুগের বর্ণনাগুলোকে পাঁচ দলে ভাগ করেন, প্রতিটির সনদও দেন। অন্য মুফাসসিরদের কাছেও প্রায় একই নামগুলো আছে, কোথাও ভিন্নভাবে সাজানো।"
+          },
+          {
+            "en": "The word atraf carries the whole difference. In its plain sense it means the outer parts of a thing, and most of the reports read it so: outlying lands, or the margins of a settlement. Al-Qurtubi also records a second sense. Ibn al-A'rabi said a tarf is a noble, generous man, and al-Qurtubi adds that the tarf is known in the language as the best of anything. On that sense the edges become a land's finest people. As-Sa'di lists two views, says there are others, then gives what seems apparent to him, adding 'and Allah knows best'.",
+            "bn": "পুরো মতভেদটা ঘুরছে আতরাফ শব্দটাকে ঘিরে। সাধারণ অর্থে এর মানে কোনো কিছুর বাইরের অংশ। বেশিরভাগ বর্ণনা এ অর্থই নিয়েছে: দূরের ভূখণ্ড, কিংবা বসতির প্রান্ত। তবে কুরতুবী আরেকটি অর্থও উল্লেখ করেন। ইবনুল আ'রাবী বলেছেন, তারফ মানে অভিজাত, উদার মানুষ। কুরতুবী যোগ করেন, ভাষায় এটা জানা কথা যে তারফ হল যে কোনো জিনিসের সেরা অংশ। এ অর্থ ধরলে কিনারা হয়ে যায় কোনো দেশের শ্রেষ্ঠ মানুষেরা। সা'দী দুটি মত উল্লেখ করে বলেন, আরও মত আছে। তারপর 'আল্লাহই ভালো জানেন' বলে জানান, তাঁর কাছে কোনটা স্পষ্ট মনে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Land Opened After Land",
+          "bn": "একের পর এক ভূখণ্ড"
+        },
+        "p": [
+          {
+            "en": "The first reading is the view at-Tabari judges most correct. Ibn Abbas, in a report through 'Ikrima, put it as a question: do they not see that We open for Muhammad land after land? A second chain from him says the reducing is what Allah opened for Muhammad. Al-Hasan called it the Muslims prevailing over the idolaters, and ad-Dahhak called it whatever you overcome of the enemy's land. Al-Qurtubi adds Mujahid and Qatada to al-Hasan here, and al-Baghawi names Ibn Abbas, Qatada and a group.",
+            "bn": "প্রথম ব্যাখ্যাটিকেই তাবারী সবচেয়ে সঠিক বলে রায় দেন। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) প্রশ্নের আকারেই বলেছেন: তারা কি দেখে না, আমি মুহাম্মাদের জন্য একের পর এক ভূখণ্ড খুলে দিচ্ছি? তাঁর থেকে আরেক সনদে এসেছে, আল্লাহ মুহাম্মাদের জন্য যা জয় করিয়ে দিয়েছেন, সেটাই এই কমে আসা। হাসান বলেছেন, এর মানে মুশরিকদের উপর মুসলমানদের বিজয়। দাহহাক বলেছেন, শত্রুর ভূমির যতটুকু তুমি দখলে আনো। কুরতুবী এ মতে হাসানের সঙ্গে মুজাহিদ ও কাতাদাকেও যুক্ত করেন। বাগাভী নাম নেন ইবন আব্বাস (রাঃ), কাতাদা ও আরও একদলের।"
+          },
+          {
+            "en": "Ad-Dahhak adds a picture: the lands around the Prophet ﷺ were being reduced in his favour, and his opponents watched it happen and took no lesson. He links it to 21:44, where the same words are followed by 'is it they who will prevail?', and answers: no, the Prophet and his companions are the ones who prevail. At-Tabari's own choice reads the verse as Muhammad's companions prevailing over the land and subduing its people. Will they not take the lesson, he asks, and fear the same for their own land?",
+            "bn": "দাহহাক একটা ছবিও যোগ করেন। নবী ﷺ-এর চারপাশের ভূখণ্ডগুলো একে একে তাঁর হাতে আসছিল, বিরোধীরা তা চেয়ে চেয়ে দেখত, অথচ শিক্ষা নিত না। তিনি এটাকে মেলান ২১:৪৪ আয়াতের সঙ্গে। সেখানে একই কথাগুলোর পরে প্রশ্ন আসে, তবে কি তারাই বিজয়ী? দাহহাকের জবাব: না, বিজয়ী নবী ﷺ ও তাঁর সাহাবিরাই। তাবারী নিজে যে মত বেছে নেন, তাতে আয়াতের অর্থ দাঁড়ায়: মুহাম্মাদের সাহাবিরা ভূমির উপর প্রবল হচ্ছেন, তার অধিবাসীদের পরাভূত করছেন। তাবারীর প্রশ্ন, তবু কি তারা শিক্ষা নেবে না, নিজেদের ভূমির জন্যও একই আশঙ্কা করবে না?"
+          },
+          {
+            "en": "Ibn Kathir agrees that the first view is more fitting, Islam appearing over shirk town after town, sets 46:27 beside it, 'We destroyed the towns around you', and notes that this is at-Tabari's choice. Al-Baghawi says most commentators hold it, and al-Muyassar and Ma'arif al-Qur'an paraphrase with it. As-Sa'di's apparent sense joins it to warning: Allah opening the deniers' lands and striking their edges before the loss sweeps them. This reading describes Makka's deniers in the Prophet's own time. It licenses nothing against any living person, people or state today.",
+            "bn": "ইবন কাসীরও মানেন যে প্রথম মতটিই বেশি যুক্তিযুক্ত: জনপদের পর জনপদে শিরকের উপর ইসলামের প্রাধান্য। তিনি পাশে রাখেন ৪৬:২৭ আয়াত, তোমাদের চারপাশের জনপদগুলো আমি ধ্বংস করেছি, আর জানান, এটাই তাবারীর পছন্দ। বাগাভী বলেন, বেশিরভাগ মুফাসসির এ মতের। মুয়াসসার ও মাআরিফুল কুরআনও এ অর্থেই ব্যাখ্যা করে। সা'দীর কাছে যা স্পষ্ট মনে হয়, তাতে এর সঙ্গে হুঁশিয়ারি জড়িয়ে আছে: পুরো ক্ষয় এসে ভাসিয়ে নেওয়ার আগে আল্লাহ অস্বীকারকারীদের ভূমি খুলে দিচ্ছেন, প্রান্তে আঘাত হানছেন। এ ব্যাখ্যা নবী ﷺ-এর যুগের মক্কার অস্বীকারকারীদের কথা বলে। আজকের কোনো জীবিত মানুষ, জাতি বা রাষ্ট্রের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruin, Thinning and Death",
+          "bn": "উজাড়, ঘাটতি আর মৃত্যু"
+        },
+        "p": [
+          {
+            "en": "A second group read the reducing as ruin. Ibn Abbas, again through 'Ikrima, asked: have they not seen the town falling into ruin until its habitation is left in one corner? Mujahid said simply: its ruin. Ibn Jurayj said its ruin and the perishing of people, and 'Ikrima said: We ruin it from its sides. At-Tabari draws the warning out: will they not fear that We do the same to them and their land? Al-Qurtubi, under 'it was said', points it at the nations destroyed before Quraysh and their lands left empty after them.",
+            "bn": "দ্বিতীয় একদল এই কমে আসাকে বুঝেছেন উজাড় হয়ে যাওয়া অর্থে। ইকরিমার সূত্রেই ইবন আব্বাস (রাঃ) জিজ্ঞেস করেছেন: তারা কি দেখেনি, জনপদ উজাড় হতে হতে বসতি গিয়ে ঠেকে এক কোণে? মুজাহিদ সংক্ষেপে বলেছেন: তার উজাড় হওয়া। ইবন জুরাইজ বলেছেন: উজাড় হওয়া আর মানুষের ধ্বংস। ইকরিমা বলেছেন: আমি তার পাশ থেকে উজাড় করি। তাবারী এখান থেকে সতর্কবার্তাটা বের করে আনেন: তারা কি ভয় করে না যে তাদের ও তাদের ভূমির সঙ্গেও আমি একই কাজ করব? কুরতুবী 'বলা হয়' বলে এটাকে কুরাইশের আগের ধ্বংসপ্রাপ্ত জাতিগুলোর দিকে ফেরান, যাদের পরে তাদের ভূমি খালি পড়ে ছিল।"
+          },
+          {
+            "en": "A third group widened it to every kind of shrinking. Ibn Abbas, in another report, said: loss of its people and its blessing. Mujahid said: in souls, in fruits, and in the ruin of land. A fourth group made it death alone. Mujahid, in two more reports, said: the death of its people, and simply, death. 'Ikrima, asked about the verse more than once, kept answering: the taking of people, or death. At-Tabari phrases this view as Allah reducing the land of its people, taking them from its margins through death.",
+            "bn": "তৃতীয় একদল একে সব ধরনের ঘাটতিতে বিস্তৃত করেছেন। ইবন আব্বাস (রাঃ) আরেক বর্ণনায় বলেছেন: তার অধিবাসী আর বরকতের ঘাটতি। মুজাহিদ বলেছেন: প্রাণে, ফলে, আর ভূমির উজাড় হওয়ায়। চতুর্থ দল একে শুধু মৃত্যু বলেই বুঝেছেন। আরও দুটি বর্ণনায় মুজাহিদ বলেছেন: অধিবাসীদের মৃত্যু, আরেকটিতে শুধু, মৃত্যু। ইকরিমাকে আয়াতটি নিয়ে একাধিকবার জিজ্ঞেস করা হয়েছিল। প্রতিবারই তাঁর জবাব: মানুষকে তুলে নেওয়া, কিংবা মৃত্যু। তাবারী এ মতটি গুছিয়ে বলেন এভাবে: আল্লাহ জমিন থেকে তার অধিবাসীদের কমিয়ে আনেন, মৃত্যু দিয়ে তাদের প্রান্ত থেকে তুলে নেন।"
+          },
+          {
+            "en": "'Ikrima and ash-Sha'bi both met the literal reading with a dry retort. 'Ikrima said: if the land itself were shrinking, we would find no place left to sit. Ash-Sha'bi made the same point with a coarser image and concluded: it is souls and fruits that shrink. Al-Qurtubi also records, under 'it was said', that the land is reduced by the injustice of its rulers, and calls this sound in meaning: injustice ruins lands by killing and scattering their people, and lifts blessing from the earth.",
+            "bn": "আক্ষরিক অর্থ যাঁরা ধরতে চেয়েছেন, ইকরিমা ও শা'বী দুজনেই তাঁদের শুকনো জবাব দিয়েছেন। ইকরিমা বলেছেন: জমিন নিজেই যদি ছোট হয়ে আসত, তবে বসার মতো জায়গাও আমরা খুঁজে পেতাম না। শা'বী একই কথা বলেছেন আরও রূঢ় এক উপমায়। তাঁর উপসংহার: কমে আসে প্রাণ আর ফল। কুরতুবী 'বলা হয়' বলে আরেকটি মতও আনেন: শাসকদের জুলুমে জমিন কমে আসে। তিনি একে অর্থের দিক থেকে সঠিক বলেন। কারণ জুলুম মানুষকে হত্যা করে, ঘরছাড়া করে দেশ উজাড় করে দেয়, আর জমিন থেকে বরকত উঠিয়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Learned Depart",
+          "bn": "আলেমরা যখন চলে যান"
+        },
+        "p": [
+          {
+            "en": "The fifth reading takes the edges as a land's best people. At-Tabari gives it from Ibn Abbas through 'Ata': the going of its scholars, its jurists and the best of its people. Mujahid said: the death of the scholars. Al-Qurtubi has the same from 'Ata' through Waki', the going of its jurists and the best of its people, and quotes Ibn 'Abd al-Barr: 'Ata's interpretation of the verse is very good, and the people of knowledge received it with acceptance. Ibn Kathir carries Ibn Abbas's version as the land's ruin through the death of its scholars.",
+            "bn": "পঞ্চম ব্যাখ্যায় কিনারা মানে কোনো দেশের শ্রেষ্ঠ মানুষেরা। তাবারী এটা এনেছেন আতার সূত্রে ইবন আব্বাস (রাঃ) থেকে: তার আলেম, ফকীহ আর উত্তম মানুষদের চলে যাওয়া। মুজাহিদ বলেছেন: আলেমদের মৃত্যু। কুরতুবীর কাছেও ওয়াকীর সূত্রে আতা থেকে একই কথা আছে: ফকীহদের আর উত্তম মানুষদের বিদায়। সেখানে তিনি ইবন আবদিল বার-এর মন্তব্যও উদ্ধৃত করেন: আয়াতের ব্যাখ্যায় আতার কথাটি খুবই সুন্দর, আলেমরা একে সাদরে গ্রহণ করেছেন। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর বর্ণনাটি আনেন এভাবে: আলেমদের মৃত্যুতে জমিনের উজাড় হওয়া।"
+          },
+          {
+            "en": "Not everyone accepted it. Al-Qurtubi quotes al-Qushayri: on this view the edges would be the nobles, but the view is far from the verse, whose aim is that We showed them loss in their own affairs, so they would know the delay of punishment was not from inability. He allowed it only if Ibn Abbas meant the death of the Jewish and Christian scholars. Al-Qurtubi answers that al-Mahdawi reported the view from Mujahid and Ibn 'Umar, and that in the language the tarf is the best of anything. Both positions stand in his text.",
+            "bn": "সবাই অবশ্য এ ব্যাখ্যা মানেননি। কুরতুবী কুশাইরীর কথা উদ্ধৃত করেন। এ মত ধরলে কিনারা মানে হয় অভিজাত লোকেরা, কিন্তু কুশাইরীর মতে তা আয়াতের লক্ষ্য থেকে দূরে। আয়াতের লক্ষ্য হল, আমি তাদের নিজেদের ব্যাপারেই ক্ষয় দেখিয়েছি, যাতে তারা বোঝে, শাস্তি দেরিতে আসছে অক্ষমতার কারণে নয়। তবে ইবন আব্বাস (রাঃ)-এর কথাকে ইহুদি ও খ্রিস্টান পণ্ডিতদের মৃত্যু অর্থে নিলে তিনি তা মেনে নেন। কুরতুবীর জবাব: মাহদাবী এ মত মুজাহিদ ও ইবন উমার (রাঃ) থেকেও বর্ণনা করেছেন, আর ভাষায় তারফ মানে যে কোনো জিনিসের সেরা অংশ। দুটি অবস্থানই তাঁর লেখায় পাশাপাশি রয়ে গেছে।"
+          },
+          {
+            "en": "Ibn Kathir, under this meaning, relays through Ibn 'Asakir some lines by Ahmad ibn Ghazal: 'The earth lives as long as its scholar lives; when a scholar of it dies, an edge of it dies, like the earth that lives when rain settles on it, and if the rain holds back, ruin returns to its sides' (our translation). The lines turn the verse's image into a lament. They are a poet's reflection, not an explanation from the Prophet ﷺ, and they rest on one reading among five.",
+            "bn": "এ অর্থের আলোচনায় ইবন কাসীর ইবন আসাকিরের সূত্রে আহমাদ ইবন গাযালের কয়েকটি পঙক্তি আনেন: 'জমিন বেঁচে থাকে যতদিন তার আলেম বেঁচে থাকেন; তার কোনো আলেম মারা গেলে মারা যায় তার একটি প্রান্ত। যেমন বৃষ্টি নামলে জমিন বেঁচে ওঠে, আর বৃষ্টি না এলে তার আনাচে-কানাচে ফিরে আসে ধ্বংস' (আমাদের অনুবাদ)। পঙক্তিগুলো আয়াতের ছবিটাকে শোকগাথায় বদলে দেয়। এগুলো এক কবির ভাবনা, নবী ﷺ-এর দেওয়া ব্যাখ্যা নয়। আর এগুলো দাঁড়িয়ে আছে পাঁচ ব্যাখ্যার মাত্র একটির উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge Lifted With Its Bearers",
+          "bn": "বাহকদের সঙ্গে ইলমের বিদায়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi, after naming 'Ata' and a group for this reading, brings a hadith through his own chain, which runs into al-Bukhari's. In Sahih al-Bukhari (100), 'Abdullah ibn 'Amr ibn al-'As heard the Prophet ﷺ say: \"Allah does not take away the knowledge, by taking it away from (the hearts of) the people, but takes it away by the death of the religious learned men till when none of the (religious learned men) remains, people will take as their leaders ignorant persons who when consulted will give their verdict without knowledge. So they will go astray and will lead the people astray.\"",
+            "bn": "এ ব্যাখ্যার পক্ষে আতা ও আরও একদলের নাম নেওয়ার পর বাগাভী নিজের সনদে একটি হাদীস আনেন, যে সনদ গিয়ে মিশেছে বুখারীর সনদে। সহীহ বুখারীতে (১০০) আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ) বর্ণনা করেন, তিনি নবী ﷺ-কে বলতে শুনেছেন: \"আল্লাহ বান্দাদের ভেতর থেকে ইলম টেনে ছিনিয়ে নেন না। বরং আলেমদের তুলে নেওয়ার মাধ্যমে তিনি ইলম তুলে নেন। শেষে যখন কোনো আলেম আর অবশিষ্ট রাখেন না, মানুষ মূর্খদের নেতা বানিয়ে নেয়। তাদের কাছে প্রশ্ন করা হয়, আর তারা ইলম ছাড়াই ফতোয়া দেয়। ফলে তারা নিজেরাও পথ হারায়, অন্যদেরও পথহারা করে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The hadith speaks of knowledge in general and is not reported as an explanation of this verse; al-Baghawi places it here because it matches the scholars reading. No tafsir fetched for this verse attaches a sound hadith to the verse itself. Al-Baghawi also relays, without chains, sayings from Ibn Mas'ud, 'Ali, one he names Sulayman, and Sa'id ibn Jubayr on the passing of scholars and the loss of knowledge with them. They are mentioned here only as he relays them, and nothing in this article is built on them.",
+            "bn": "হাদীসটি সাধারণভাবে ইলম নিয়ে কথা বলে। এটি এ আয়াতের ব্যাখ্যা হিসেবে বর্ণিত হয়নি। আলেমদের বিদায়ের ব্যাখ্যার সঙ্গে মিলে যায় বলেই বাগাভী এটি এখানে এনেছেন। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস জুড়ে দেয়নি। বাগাভী সনদ ছাড়া আরও কিছু উক্তি আনেন, ইবন মাসউদ (রাঃ), আলী (রাঃ), সুলাইমান নামে একজন এবং সাঈদ ইবন জুবাইরের। বিষয় একই: আলেমদের বিদায় আর তাঁদের সঙ্গে ইলমের হারিয়ে যাওয়া। এখানে কেবল উল্লেখ করা হল যে তিনি এগুলো এনেছেন। এ লেখার কোনো কথা এগুলোর উপর দাঁড়ানো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "None Comes Back Upon It",
+          "bn": "যে ফয়সালা কেউ ফেরায় না"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu yahkumu la mu'aqqiba li-hukmih: and Allah judges; there is no mu'aqqib to His judgment. At-Tabari explains the word from Arabic usage: the mu'aqqib is whoever comes back at a thing, returning upon it. No one returns upon His ruling to undo it. He judges and His judgment takes effect; He decrees and His decree goes through; and when it comes to the idolaters of Makka, they cannot turn it back. Al-Baghawi: there is no rejecter of His decree and no undoer of His judgment.",
+            "bn": "ওয়াল্লাহু ইয়াহকুমু লা মু'আক্কিবা লিহুকমিহ: আল্লাহ ফয়সালা করেন, তাঁর ফয়সালার কোনো মু'আক্কিব নেই। তাবারী শব্দটি ব্যাখ্যা করেন আরবদের ভাষারীতি থেকে। মু'আক্কিব সে, যে কোনো কিছুর উপর ফিরে এসে আবার চড়াও হয়। মানে তাঁর ফয়সালা উল্টে দিতে কেউ তার উপর ফিরে আসতে পারে না। তিনি ফয়সালা দেন, তা কার্যকর হয়। তিনি নির্ধারণ করেন, তা ঘটে যায়। মক্কার মুশরিকদের উপর যখন তা আসবে, তারা তা ঠেকাতে পারবে না। বাগাভীর ভাষায়: তাঁর নির্ধারণ ফেরানোর কেউ নেই, তাঁর ফয়সালা ভাঙারও কেউ নেই।"
+          },
+          {
+            "en": "Al-Qurtubi: no one follows up His judgment with reduction or change. Al-Muyassar joins judgment and decree: no one adjusts either. As-Sa'di widens the phrase: it covers His legal rulings, His rulings of decree, and His rulings of requital. All three, he says, come in utmost wisdom and precision, built on fairness, justice and praise, with no flaw or lack in them, so no one can come after them or find a way to fault them. The judgment of anyone else, he adds, may meet what is right, and may not.",
+            "bn": "কুরতুবী বলেন: কেউ তাঁর ফয়সালার পেছনে এসে তাতে কমতি বা বদল ঘটাতে পারে না। মুয়াসসার ফয়সালা ও নির্ধারণ দুটোকে একসঙ্গে রাখে: কোনোটাই কেউ পাল্টাতে পারে না। সা'দী বাক্যটাকে আরও প্রশস্ত করেন। তাঁর মতে এর ভেতরে আছে আল্লাহর শরয়ী বিধান, তাকদীরের ফয়সালা আর প্রতিদানের ফয়সালা। তিনটিই আসে পূর্ণ হিকমত ও নিখুঁততার সঙ্গে, ইনসাফ, ন্যায় আর প্রশংসার ভিতের উপর। তাতে কোনো খুঁত নেই, কমতিও নেই। তাই কেউ সেগুলোর পেছনে এসে আপত্তি তোলার পথ পায় না। অন্য কারও ফয়সালা, সা'দী বলেন, কখনো ঠিক হয়, কখনো হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swift to Count and Repay",
+          "bn": "গণনায় ও প্রতিদানে দ্রুত"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa sari'u l-hisab: and He is swift in reckoning. The commentators fill the phrase differently. At-Tabari reads it as counting: Allah tallies the deeds of these idolaters, nothing of them is hidden from Him, and their requital awaits them from Him. Al-Qurtubi reads it as speed of outcome: swift in vengeance on the disbelievers, swift in reward for the believer. He adds, under 'it was said', that His reckoning needs no deliberation of the heart and no counting on the fingers.",
+            "bn": "ওয়া হুয়া সারী'উল হিসাব: আর তিনি হিসাবে দ্রুত। মুফাসসিররা বাক্যটি ভরেছেন ভিন্ন ভিন্ন অর্থে। তাবারী একে পড়েন গণনা হিসেবে: আল্লাহ এই মুশরিকদের আমল গুনে রাখেন, তার কিছুই তাঁর কাছে গোপন নয়, আর এর প্রতিদান তাঁর কাছ থেকে তাদের অপেক্ষায় আছে। কুরতুবী একে পড়েন ফলাফলের দ্রুততা হিসেবে: কাফিরদের শাস্তিতে দ্রুত, মুমিনের পুরস্কারে দ্রুত। 'বলা হয়' বলে তিনি যোগ করেন, তাঁর হিসাবে অন্তরের ভাবনাচিন্তা লাগে না, আঙুলে গোনারও দরকার পড়ে না।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar read the phrase as an answer to impatience. Both say: so let them not hasten the punishment, for all that is coming is near. That ties the verse's end to its opening. People who asked for signs are told that the land is already being reduced before their eyes, that no one can undo what Allah has ruled, and that what feels slow to them is, with Him, close at hand.",
+            "bn": "সা'দী ও মুয়াসসার বাক্যটিকে পড়েন অধৈর্যের জবাব হিসেবে। দুজনেরই কথা: তারা যেন শাস্তির জন্য তাড়াহুড়ো না করে, কারণ যা আসার তা কাছেই। এতে আয়াতের শেষটা গিয়ে মেলে শুরুর সঙ্গে। যারা নিদর্শন চাইছিল, তাদের জানানো হচ্ছে তিনটি কথা। জমিন তাদের চোখের সামনেই কমে আসছে। আল্লাহর ফয়সালা কেউ উল্টাতে পারে না। আর তাদের কাছে যা ধীর মনে হচ্ছে, তাঁর কাছে তা একেবারে কাছে।"
+          },
+          {
+            "en": "Whichever reading is held, the verse trains the eye on gradual change. Towns opened or emptied, harvests thinned, people buried, scholars gone: none of these arrives as a single thunderclap, and each can be watched. The verse faulted people who saw and drew no conclusion. Its plain request of a reader now is to notice what is shrinking at the edges of their own life, to learn from the learned while they remain, and to stop waiting for a louder sign than the ones already given.",
+            "bn": "যে ব্যাখ্যাই ধরা হোক, আয়াতটি চোখকে অভ্যস্ত করে ধীর পরিবর্তন দেখতে। জনপদ খুলে যাওয়া বা উজাড় হওয়া, ফসল কমে আসা, মানুষ কবরে যাওয়া, আলেমদের বিদায়। এর কোনোটাই এক বজ্রপাতে আসে না, আর প্রতিটিই চোখে দেখা যায়। আয়াত দোষ ধরেছে তাদের, যারা দেখেও কোনো সিদ্ধান্তে পৌঁছায়নি। আজকের পাঠকের কাছে তার চাওয়া সোজা। নিজের জীবনের কিনারায় কী কমে আসছে, খেয়াল করুন। আলেমরা থাকতে থাকতে তাঁদের কাছ থেকে শিখে নিন। আর যে নিদর্শনগুলো আগেই এসেছে, তার চেয়ে বড় কোনো আওয়াজের অপেক্ষায় বসে থাকবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "13:43": {
     "sections": [
       {

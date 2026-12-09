@@ -45997,6 +45997,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour your parents most when you are strongest, and even when a matter already seems settled in your hands, tie it to Allah's will.",
     "lessonBn": "যখন আপনি সবচেয়ে ক্ষমতাবান, তখনই বাবা-মাকে সবচেয়ে বেশি সম্মান দিন, আর কোনো ব্যাপার হাতের মুঠোয় পাকা মনে হলেও তা আল্লাহর ইচ্ছার সঙ্গে বেঁধে রাখুন।"
+  },
+  "13:41": {
+    "reflectionEn": "Have they not seen? The question is put to people who kept asking for a sign while one was unfolding around them. We come to the land, the verse says, reducing it from its edges. Some read the edges as towns opening one after another to the Prophet's message; others as places emptied by ruin, lives taken by death, harvests thinned, or the learned departing one by one. Every reading shares one thing: the loss comes gradually, from the sides, and can be watched. Then come two plain facts: no one turns back what Allah decides, and His reckoning is swift. I too can wait for a dramatic sign while overlooking the quiet ones already at my own edges.",
+    "reflectionBn": "তারা কি দেখে না? প্রশ্নটা তাদের দিকে, যারা বারবার নিদর্শন চাইছিল, অথচ চোখের সামনেই একটা নিদর্শন খুলে যাচ্ছিল। আয়াত বলছে, আমি জমিনের দিকে আসি, কিনারা থেকে তাকে কমিয়ে আনি। কেউ কিনারা বলতে বোঝেন সেই জনপদগুলো, যা একের পর এক নবী ﷺ-এর দাওয়াতের সামনে খুলে যাচ্ছিল। কেউ বোঝেন উজাড় হয়ে যাওয়া বসতি, মৃত্যুতে চলে যাওয়া প্রাণ, কমে আসা ফসল, কিংবা একে একে আলেমদের বিদায়। সব ব্যাখ্যায় একটা কথা মেলে: ক্ষয় আসে ধীরে, পাশ থেকে, আর চাইলে তা দেখা যায়। তারপর দুটি সোজা কথা। আল্লাহর ফয়সালা কেউ ফেরাতে পারে না, আর তাঁর হিসাব দ্রুত। আমিও হয়তো বড় কোনো নিদর্শনের অপেক্ষায় বসে আছি, অথচ আমার নিজের কিনারায় নীরব নিদর্শনগুলো আগেই এসে গেছে।",
+    "pointsEn": [
+      "What slow loss around me, in health, years or people, have I watched without taking it as a reminder?",
+      "Which teacher or person of knowledge in my life have I not yet learned from while they are still here?",
+      "Am I waiting for some dramatic sign before I change, when quieter signs have already reached me?",
+      "When a decision of Allah reaches me, do I spend my strength resisting it or answering it well?",
+      "If His reckoning is swift, which account of mine would I want settled before today ends?"
+    ],
+    "pointsBn": [
+      "স্বাস্থ্যে, বয়সে বা প্রিয় মানুষে কোন ধীর ক্ষয় আমি চোখের সামনে দেখেছি, অথচ তা থেকে কোনো শিক্ষা নিইনি?",
+      "আমার জীবনে কোন শিক্ষক বা আলেম এখনো বেঁচে আছেন, যাঁর কাছ থেকে আমি এখনো কিছু শিখে নিইনি?",
+      "নিজেকে বদলানোর আগে আমি কি কোনো বড় নিদর্শনের অপেক্ষায় আছি, যখন ছোট ছোট নিদর্শন আগেই পৌঁছে গেছে?",
+      "আল্লাহর কোনো ফয়সালা যখন আমার জীবনে আসে, আমি কি শক্তি খরচ করি তা ঠেকাতে, নাকি তার ভালো জবাব দিতে?",
+      "তাঁর হিসাব যদি দ্রুত হয়, তবে আমার কোন হিসাবটা আজকের দিন শেষ হওয়ার আগেই মিটিয়ে নিতে চাই?"
+    ],
+    "lessonEn": "Read the slow losses at the edges of your life as reminders, learn from people of knowledge while they remain, and accept that Allah's decree is never turned back.",
+    "lessonBn": "জীবনের কিনারায় ধীরে ধীরে যা কমে যাচ্ছে, তাকে সতর্কবার্তা হিসেবে পড়ুন, আলেমরা থাকতে থাকতে তাঁদের কাছ থেকে শিখে নিন, আর মেনে নিন যে আল্লাহর ফয়সালা কেউ ফেরাতে পারে না।"
   }
 };
 
