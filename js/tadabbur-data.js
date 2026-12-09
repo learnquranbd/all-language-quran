@@ -49053,6 +49053,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The most ordinary provisions, a cup of milk, a woollen coat, a meal of meat, are signs. Look at them again and let the familiar turn you to gratitude.",
     "lessonBn": "সবচেয়ে সাধারণ রিজিক, এক কাপ দুধ, পশমের একটা জামা, এক বেলার গোশত, এগুলোও নিদর্শন। আবার তাকান, আর চেনা জিনিসগুলোই আপনাকে শোকরের দিকে ফিরিয়ে আনুক।"
+  },
+  "23:26": {
+    "reflectionEn": "Five words, after a very long call: My Lord, help me, because they have denied me. Nuh had just been called a man possessed, and his people had been told to wait him out. He does not trade insult for insult, and he does not take the matter into his own hands. He turns to his Lord and names the cause, and the cause is not his wounded pride but their denial of what he had been sent with. This plea is a prophet's, spoken when his call had run its course; it is no curse to borrow. What it can teach me is where to carry a wrong. When I am refused for something true, do I take it to Allah, or take it out on people?",
+    "reflectionBn": "দীর্ঘ এক দাওয়াতের শেষে পাঁচটি শব্দ: হে আমার রব, আমাকে সাহায্য করুন, কারণ ওরা আমাকে মিথ্যাবাদী বলেছে। এইমাত্র নূহ (আঃ)-কে পাগল বলা হয়েছে, আর লোকদের বলা হয়েছে কিছুদিন সবুর করে দেখতে, কবে তিনি বিদায় হন। তিনি গালির জবাবে গালি দেন না, নিজের হাতে বিচারও তুলে নেন না। তিনি রবের দিকে ফেরেন আর কারণটা মুখে আনেন। সে কারণ তাঁর আহত অহং নয়। কারণ হলো, যে বার্তা নিয়ে তিনি এসেছিলেন, ওরা তা মিথ্যা বলেছে। এ ফরিয়াদ একজন নবীর, দাওয়াত যখন শেষ সীমায় পৌঁছেছে তখনকার কথা। কারও উপর ছোড়ার জন্য ধার করা বদদোয়া এটা নয়। আমার শেখার বিষয় হলো, অন্যায়ের বোঝা কোথায় নামাতে হয়। সত্য কথার জন্য যখন আমাকে ফিরিয়ে দেওয়া হয়, আমি কি বিষয়টা আল্লাহর কাছে নিয়ে যাই, নাকি মানুষের উপর ঝাল মেটাই?",
+    "pointsEn": [
+      "When I am mocked for something true, are my first words spoken to the mockers or to my Lord?",
+      "When I feel wronged, can I tell a hurt to my pride apart from a refusal of the truth?",
+      "How long have I really kept calling someone, kindly and patiently, before deciding that they will never listen?",
+      "Have I ever lent my anger a prophet's words, as though his plea were mine to aim at someone living?",
+      "Where in my life should I stop arguing, ask Allah for help, and get ready for whatever work His answer brings?"
+    ],
+    "pointsBn": [
+      "সত্য কথার জন্য কেউ ঠাট্টা করলে আমার প্রথম কথাগুলো কার উদ্দেশে বের হয়, ঠাট্টাকারীর, নাকি আমার রবের?",
+      "নিজেকে অন্যায়ের শিকার মনে হলে আমি কি আলাদা করে চিনতে পারি, কোনটা আমার অহংয়ে লাগা আঘাত আর কোনটা সত্যকে ফিরিয়ে দেওয়া?",
+      "কাউকে কোমলভাবে, ধৈর্য ধরে আমি আসলে কতদিন ডেকেছি, তারপর ধরে নিয়েছি যে সে আর কখনো শুনবে না?",
+      "আমি কি কখনো নিজের রাগের মুখে একজন নবীর কথা তুলে দিয়েছি, যেন তাঁর ফরিয়াদ জীবিত কারও দিকে তাক করার অধিকার আমার আছে?",
+      "জীবনের কোন জায়গায় আমার তর্ক থামিয়ে আল্লাহর কাছে সাহায্য চাওয়া দরকার, আর তাঁর জবাব যে কাজ নিয়ে আসে তার জন্য তৈরি থাকা দরকার?"
+    ],
+    "lessonEn": "When you are refused for the truth, carry the wrong to your Lord and ask His help instead of trading insults; a prophet's plea is not yours to aim at anyone.",
+    "lessonBn": "সত্যের জন্য প্রত্যাখ্যাত হলে গালির বদলে গালি না দিয়ে অন্যায়ের কথা রবের কাছে নিয়ে যান আর তাঁর সাহায্য চান। নবীর ফরিয়াদ কারও দিকে তাক করার জিনিস নয়।"
   }
 };
 

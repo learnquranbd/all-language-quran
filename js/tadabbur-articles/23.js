@@ -1511,6 +1511,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words After the Taunt",
+          "bn": "বিদ্রূপের পর পাঁচটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qala rabbi unsurni bi-ma kadhdhabun: he said, My Lord, help me, because they have denied me. In the Arabic it is five words, and it is everything Nuh (AS) says in this surah between the chiefs' verdict on him and the command to build. The prayer has no preamble and no list of grievances. It names the One addressed, makes a single request, and gives a single reason. Everything the commentators say about the verse hangs on those three parts: the address, the request, the reason.",
+            "bn": "কালা রাব্বিনসুরনী বিমা কাযযাবূন: সে বলল, হে আমার রব, আমাকে সাহায্য করুন, কারণ ওরা আমাকে মিথ্যাবাদী বলেছে। আরবিতে মোট পাঁচটি শব্দ। নেতাদের রায় আর নৌকা বানানোর নির্দেশের মাঝখানে এই সূরায় নূহ (আঃ)-এর মুখে এটুকুই কথা। দোয়ার কোনো ভূমিকা নেই, অভিযোগের কোনো ফিরিস্তি নেই। যাঁকে ডাকা হচ্ছে তাঁর নাম, একটিমাত্র আবেদন, আর একটিমাত্র কারণ। তাফসীরকারেরা আয়াতটি নিয়ে যা বলেছেন, সবই এই তিনটি অংশকে ঘিরে: সম্বোধন, আবেদন আর কারণ।"
+          },
+          {
+            "en": "The verse opens with qala, he said, and does not name the speaker; the translation supplies [Noah] in brackets. The name was given three verses earlier, in 23:23, where he is sent to his people, and the passage has not let go of him since. What is new here is the direction of his speech. Until now he has spoken to his people and they have spoken about him. In this verse he stops addressing either, and turns the whole matter over to his Lord.",
+            "bn": "আয়াতের শুরু কালা দিয়ে, অর্থাৎ সে বলল। বক্তার নাম এখানে নেই, অনুবাদে বন্ধনীর ভেতরে [নূহ] বসিয়ে দেওয়া হয়েছে। নামটা এসেছে তিনটি আয়াত আগে, ২৩:২৩-এ, যেখানে তাঁকে তাঁর জাতির কাছে পাঠানো হয়। তখন থেকে আলোচনা তাঁকে ঘিরেই চলছে। নতুন যা, তা হলো কথার দিক। এতক্ষণ তিনি কথা বলছিলেন জাতির সঙ্গে, আর জাতি কথা বলছিল তাঁকে নিয়ে। এ আয়াতে তিনি কারও দিকেই আর মুখ ফেরান না। পুরো বিষয়টি তিনি সঁপে দেন তাঁর রবের হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Talked About, Not To",
+          "bn": "তাঁকে নয়, তাঁকে নিয়ে কথা"
+        },
+        "p": [
+          {
+            "en": "The plea answers what comes just before it. In 23:24 the eminent among those who disbelieved said: This is not but a man like yourselves who wishes to take precedence over you; and if Allah had willed, He would have sent down angels. We have not heard of this among our forefathers. In 23:25 they added: He is not but a man possessed with madness, so wait concerning him for a time. Four charges, then advice: he is ordinary, ambitious, unprecedented and mad, so outlast him.",
+            "bn": "এই ফরিয়াদ ঠিক আগের কথাগুলোর জবাব। ২৩:২৪-এ কুফরকারী নেতারা বলেছিল: এ তো তোমাদেরই মতো একজন মানুষ, তোমাদের উপর বড় হতে চায়। আল্লাহ চাইলে ফেরেশতা পাঠাতেন। বাপ-দাদাদের আমলে আমরা এমন কথা শুনিনি। ২৩:২৫-এ তারা যোগ করেছিল: এ এমন এক লোক যাকে পাগলামিতে পেয়েছে, কাজেই কিছুকাল তার ব্যাপারে অপেক্ষা করো। চারটি অভিযোগ, তারপর একটি পরামর্শ। সে সাধারণ মানুষ, ক্ষমতালোভী, তার কথা নজিরবিহীন, আর সে পাগল। কাজেই সময় দাও, সে নিজেই ফুরিয়ে যাবে।"
+          },
+          {
+            "en": "Notice to whom the chiefs speak. A man like yourselves, take precedence over you, wait concerning him: every pronoun turns to the crowd, and Nuh (AS) is discussed in the third person as though he were not present. The verse that follows mirrors that. He does not answer them at all, neither to defend his sanity nor to return the insult. They talked past him to the people; he speaks past them to his Lord. The exchange that began with his call to them ends with his call above them.",
+            "bn": "নেতারা কাকে উদ্দেশ করে কথা বলছে, সেটা খেয়াল করার মতো। তোমাদের মতো মানুষ, তোমাদের উপর বড় হতে চায়, তার ব্যাপারে অপেক্ষা করো: প্রতিটি সর্বনাম জনতার দিকে ফেরানো। নূহ (আঃ)-কে নিয়ে কথা হচ্ছে এমনভাবে, যেন তিনি সেখানে নেই। পরের আয়াতে তারই প্রতিচ্ছবি। তিনি তাদের কোনো জবাবই দেন না। নিজের সুস্থতার পক্ষে সাফাই গান না, গালির বদলাও নেন না। তারা তাঁকে ডিঙিয়ে কথা বলেছিল জনতার সঙ্গে। তিনি তাদের ডিঙিয়ে কথা বলেন নিজের রবের সঙ্গে। যে আলাপ শুরু হয়েছিল তাদের প্রতি তাঁর ডাক দিয়ে, তা শেষ হয় তাদের ঊর্ধ্বে আরেক ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kind of Help",
+          "bn": "সাহায্যটা কেমন"
+        },
+        "p": [
+          {
+            "en": "Unsurni is a request for nasr, help or support, and the commentators do not all spell out its content the same way. At-Tabari reads it as help against: Nuh said, calling on his Lord and seeking His support against his people, rabbi unsurni, that is, against my people. The Muyassar gives the same gloss, help me against my people. Ibn Kathir opens in the same terms, that Nuh called on his Lord seeking His help against his people. On this reading the verse names whom the help is against and leaves its form to Allah.",
+            "bn": "উনসুরনী মানে নসর চাওয়া, অর্থাৎ সাহায্য বা সহায়তা। এর ভেতরে ঠিক কী চাওয়া হয়েছে, তাফসীরকারেরা তা একভাবে খুলে বলেননি। তাবারীর পাঠে এটা কারও বিরুদ্ধে সাহায্য। তিনি লেখেন, নূহ তাঁর রবকে ডেকে নিজের জাতির বিরুদ্ধে তাঁর সাহায্য চাইলেন, রাব্বিনসুরনী, মানে আমার জাতির বিরুদ্ধে। মুয়াসসারও একই ব্যাখ্যা দেয়: আমার জাতির বিরুদ্ধে আমাকে সাহায্য করুন। ইবন কাসীরও শুরু করেন একই কথায়, নূহ তাঁর রবকে ডাকলেন, জাতির বিরুদ্ধে সাহায্য চেয়ে। এ পাঠে আয়াত বলে দেয় সাহায্যটা কার বিরুদ্ধে, আর তার ধরন ছেড়ে দেয় আল্লাহর উপর।"
+          },
+          {
+            "en": "Two others name the form. Al-Qurtubi's whole comment on the verse is one line: that is, take retribution on whoever did not obey me and did not listen to my message. Al-Baghawi glosses it as help me by destroying them, for their denial of me. In these two readings nasr is not left open. It is a request for a judgment on those who refused, and al-Qurtubi frames the people concerned by their refusal itself: those who did not obey and did not listen.",
+            "bn": "অন্য দুজন সাহায্যের ধরনটাও বলে দেন। এ আয়াতে কুরতুবীর পুরো মন্তব্য একটি লাইন: অর্থাৎ যে আমার আনুগত্য করেনি আর আমার বার্তা শোনেনি, তার থেকে প্রতিশোধ নিন। বাগাভীর ব্যাখ্যা: ওদের ধ্বংস করে আমাকে সাহায্য করুন, কারণ ওরা আমাকে মিথ্যাবাদী বলেছে। এই দুই পাঠে নসর খোলা রাখা হয়নি। এটা প্রত্যাখ্যানকারীদের উপর ফয়সালা চাওয়া। আর কুরতুবী সংশ্লিষ্ট লোকদের পরিচয় দেন তাদের প্রত্যাখ্যান দিয়েই: যারা আনুগত্য করেনি, যারা শোনেনি।"
+          },
+          {
+            "en": "These are two ways of reading one request, and the fetched texts do not set them against each other; none of the five commentators argues with another here. The first group keeps to the word, help against my people. Al-Qurtubi and al-Baghawi say what that help would be. What the help turned out to be is the subject of the next verse, 23:27, where the answer arrives as a command, and this reading leaves it there rather than retell it.",
+            "bn": "একই আবেদনের এ দুটি পাঠ। সংগৃহীত লেখাগুলো একটিকে অন্যটির বিপরীতে দাঁড় করায় না। পাঁচজন তাফসীরকারের কেউ এখানে অন্যজনের সঙ্গে তর্ক করেন না। প্রথম দল শব্দের ভেতরেই থাকেন: আমার জাতির বিরুদ্ধে সাহায্য। কুরতুবী আর বাগাভী বলে দেন সে সাহায্য কেমন হবে। সাহায্য শেষ পর্যন্ত কী রূপে এল, সেটা পরের আয়াত ২৩:২৭-এর বিষয়। সেখানে জবাব আসে একটি নির্দেশ হয়ে। এই লেখা সে কাহিনি আবার বলবে না, সেখানেই রেখে দেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Because They Called It False",
+          "bn": "কারণ তারা মিথ্যা বলেছিল"
+        },
+        "p": [
+          {
+            "en": "Then the reason: bi-ma kadhdhabun. At-Tabari turns the phrase into a noun, bi-takdhibihim iyyaya, by their denial of me, and the Muyassar makes the causal sense explicit with bi-sabab: because of their denial of me. Al-Baghawi has the same, li-takdhibihim iyyaya, for their denial of me. So the ba' at the head of the phrase is read as the ba' of cause. Nuh (AS) does not ask for help on the strength of his own standing or his long service. He asks because of what they did.",
+            "bn": "তারপর কারণ: বিমা কাযযাবূন। তাবারী বাক্যাংশটিকে বিশেষ্য করে নেন, বিতাকযীবিহিম ইয়্যায়া, অর্থাৎ আমাকে তাদের মিথ্যা বলার কারণে। মুয়াসসার বিসাবাব শব্দ জুড়ে কারণের অর্থটা স্পষ্ট করে দেয়: আমাকে তাদের মিথ্যা বলার দরুন। বাগাভীতেও একই কথা, লিতাকযীবিহিম ইয়্যায়া, আমাকে মিথ্যা বলার জন্য। তাই বাক্যাংশের শুরুর বা অক্ষরটিকে পড়া হয় কারণ বোঝানোর বা হিসেবে। নূহ (আঃ) নিজের মর্যাদা বা দীর্ঘ খেদমতের জোরে সাহায্য চান না। চান ওরা যা করেছে তার কারণে।"
+          },
+          {
+            "en": "The pronoun is barely visible in the script. Kadhdhabun ends in a nun carrying a kasra, with no ya' written after it; the me of they denied me is carried by that vowel alone. At-Tabari and the Muyassar both restore it in their glosses with iyyaya, me. The object of the denial is the messenger himself, and the verse keeps him in it, quietly, at the very end of the line, so that the last sound of the prayer is the messenger who was refused.",
+            "bn": "লেখায় সর্বনামটা প্রায় চোখে পড়ে না। কাযযাবূন শেষ হয়েছে যেরযুক্ত নূন দিয়ে, তার পরে কোনো ইয়া লেখা নেই। ওরা আমাকে মিথ্যা বলেছে, এর আমাকে অংশটা বহন করছে কেবল ওই যের। তাবারী আর মুয়াসসার দুজনেই নিজেদের ব্যাখ্যায় ইয়্যায়া, অর্থাৎ আমাকে, শব্দ দিয়ে সেটা ফিরিয়ে আনেন। মিথ্যা বলা হয়েছে রাসূলকেই, আর আয়াত তাঁকে বাক্যে রেখে দেয় নীরবে, একেবারে শেষ প্রান্তে। দোয়ার শেষ ধ্বনিটি তাই সেই মানুষটির, যাঁকে ফিরিয়ে দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Yet at-Tabari makes clear the denial was not a private slight. He finishes the gloss: by their denial of me in what I conveyed to them of Your message, and in the oneness of Yours to which I called them. The Muyassar ends on the same point, in what I conveyed to them of Your message. In both, the me who was denied is the bearer of something that is not his. What they rejected was the message and the tawhid; the messenger was denied because he carried them.",
+            "bn": "তবু তাবারী স্পষ্ট করে দেন, এ অস্বীকার কোনো ব্যক্তিগত অপমান নয়। ব্যাখ্যাটা তিনি শেষ করেন এভাবে: আপনার যে রিসালাত আমি তাদের কাছে পৌঁছে দিয়েছি, আর আপনার যে তাওহীদের দিকে তাদের ডেকেছি, তাতে আমাকে মিথ্যা বলার কারণে। মুয়াসসারও শেষ করে একই কথায়: আপনার রিসালাতের যা আমি পৌঁছে দিয়েছি, তাতে। দুই ব্যাখ্যাতেই যাঁকে মিথ্যা বলা হলো, তিনি এমন কিছুর বাহক যা তাঁর নিজের নয়। তারা আসলে ফিরিয়ে দিয়েছিল বার্তা আর তাওহীদকে। রাসূলকে মিথ্যা বলা হয়েছিল, কারণ তিনি সেগুলো বহন করছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only After It Ran Long",
+          "bn": "দীর্ঘ পথ পেরোনোর পরে"
+        },
+        "p": [
+          {
+            "en": "Two commentators place the prayer in time, and both put it late. At-Tabari says Nuh spoke it lamma tala amruhu wa amruhum, when his affair and theirs had gone on long, and when they had persisted in their error. As-Sa'di opens his comment with the moment Nuh saw that his calling brought them nothing but flight. Neither describes a first reaction to an insult. Both describe the end of a long road, reached only after the calling had been given every chance.",
+            "bn": "দুজন তাফসীরকার দোয়াটিকে সময়ের মধ্যে বসান, আর দুজনেই বসান অনেক পরে। তাবারী বলেন, নূহ এ কথা বলেছিলেন লাম্মা তালা আমরুহু ওয়া আমরুহুম, যখন তাঁর আর তাদের ব্যাপারটা দীর্ঘ হয়ে গেল, আর তারা নিজেদের গোমরাহিতে অটল রইল। সা'দী শুরু করেন সেই মুহূর্ত থেকে, যখন নূহ দেখলেন, তাঁর ডাক তাদের পালিয়ে যাওয়া ছাড়া আর কিছু বাড়ায় না। কেউই অপমানের তাৎক্ষণিক প্রতিক্রিয়ার কথা বলেন না। দুজনেই বলেন দীর্ঘ পথের শেষ প্রান্তের কথা, যেখানে পৌঁছানো গেছে দাওয়াতকে সব সুযোগ দেওয়ার পর।"
+          },
+          {
+            "en": "As-Sa'di's wording, that the call added nothing to them but flight, is close to Nuh's own account in 71:6: but my invitation increased them not except in flight. How long that calling lasted is the subject of 23:23, and this reading does not repeat it. The point here is only its order. In the surah, the chiefs' verdict comes in 23:24 and 23:25, and the plea in 23:26; in the commentaries, the plea comes when the long road had already been walked.",
+            "bn": "সা'দীর ভাষা, ডাক তাদের পালানো ছাড়া কিছু বাড়ায়নি, ৭১:৬-এ নূহ (আঃ)-এর নিজের বয়ানের খুব কাছাকাছি: কিন্তু আমার ডাক কেবল তাদের পলায়নই বাড়িয়েছে। সে দাওয়াত কতকাল চলেছিল, তা ২৩:২৩-এর আলোচ্য বিষয়, এখানে তার পুনরাবৃত্তি হবে না। এখানে কথা কেবল ক্রমের। সূরায় নেতাদের রায় আসে ২৩:২৪ ও ২৩:২৫-এ, আর ফরিয়াদ আসে ২৩:২৬-এ। তাফসীরে ফরিয়াদ আসে তখন, যখন দীর্ঘ পথ পেরোনো হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Anger on His Lord's Behalf",
+          "bn": "রবের জন্যই রাগ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names the motive. Nuh sought his Lord's help against them ghadaban lillah, in anger for Allah's sake, because they had squandered His command and denied His messenger. The order of his two reasons matters: Allah's command comes first, His messenger second, and Nuh's own feelings do not appear at all. On this reading the anger in the plea is not the hurt of a man insulted in public. It is the anger of a servant who has watched his Lord's command treated as worthless.",
+            "bn": "সা'দী উদ্দেশ্যটার নাম বলেন। নূহ (আঃ) তাদের বিরুদ্ধে রবের সাহায্য চেয়েছিলেন গাদাবান লিল্লাহ, আল্লাহর জন্য রাগ করে, কারণ তারা তাঁর আদেশ নষ্ট করেছিল আর তাঁর রাসূলকে মিথ্যা বলেছিল। দুটি কারণের ক্রমটা লক্ষণীয়। আগে আল্লাহর আদেশ, তারপর তাঁর রাসূল। নূহ (আঃ)-এর নিজের অনুভূতির কথা সেখানে আসেই না। এ পাঠ অনুযায়ী ফরিয়াদের রাগ প্রকাশ্যে অপমানিত কোনো মানুষের ক্ষোভ নয়। এ সেই বান্দার রাগ, যে দেখেছে তার রবের আদেশকে মূল্যহীন বলে ছুড়ে ফেলা হচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di then sets beside this verse Nuh's longer prayer recorded in 71:26 and 71:27, and closes with 37:75, where Allah says that Nuh called on Him, and adds: how excellent are We as responders. He offers no further comment. Read in his order, the plea of 23:26 stands with Nuh's other recorded prayers, and the Qur'an's own verdict on that calling is praise of the Responder, not blame of the caller.",
+            "bn": "এরপর সা'দী এ আয়াতের পাশে রাখেন ৭১:২৬ ও ৭১:২৭-এ বর্ণিত নূহ (আঃ)-এর দীর্ঘতর দোয়া। শেষ করেন ৩৭:৭৫ দিয়ে, যেখানে আল্লাহ বলেন নূহ তাঁকে ডেকেছিল, আর যোগ করেন: আমি কতই না উত্তম সাড়াদাতা। এর বেশি মন্তব্য তিনি করেন না। তাঁর সাজানো ক্রমে পড়লে ২৩:২৬-এর ফরিয়াদ নূহ (আঃ)-এর অন্যান্য বর্ণিত দোয়ার সারিতেই দাঁড়ায়। আর সেই ডাকের ব্যাপারে কুরআনের নিজের রায় হলো সাড়াদাতার প্রশংসা, ডাকদাতার নিন্দা নয়।"
+          },
+          {
+            "en": "Ibn Kathir makes a pairing of his own. He sets this verse beside 54:10, where Nuh called on his Lord saying that he was overcome and asked Him to help, and then adds, and here he said: My Lord, help me, because they have denied me. He draws no lesson from the pairing beyond placing the two side by side. The Qur'an gives another of his pleas in 26:117 and 26:118, and it too begins with the denial: my people have denied me.",
+            "bn": "ইবন কাসীর নিজের মতো করে আরেকটি জোড়া বাঁধেন। এ আয়াতকে তিনি রাখেন ৫৪:১০-এর পাশে, যেখানে নূহ তাঁর রবকে ডেকে বলেছিলেন যে তিনি পরাস্ত, আর তাঁর সাহায্য চেয়েছিলেন। তারপর যোগ করেন: আর এখানে তিনি বললেন, হে আমার রব, আমাকে সাহায্য করুন, কারণ ওরা আমাকে মিথ্যাবাদী বলেছে। দুটিকে পাশাপাশি রাখার বাইরে তিনি আর কোনো শিক্ষা টানেন না। ২৬:১১৭ ও ২৬:১১৮-এ কুরআন তাঁর আরেকটি ফরিয়াদ উল্লেখ করেছে। সেটিও শুরু হয় মিথ্যা বলার কথা দিয়ে: আমার জাতি আমাকে মিথ্যাবাদী বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Line, Thirteen Verses On",
+          "bn": "তেরো আয়াত পরে একই বাক্য"
+        },
+        "p": [
+          {
+            "en": "The surah does not let this prayer stand alone. In 23:39 the messenger sent to the next generation says exactly the same words, qala rabbi unsurni bi-ma kadhdhabun, letter for letter. That passage has its own reading, and this one only notes the echo: a second people refuse a second messenger, and the plea comes back unchanged. Lut (AS) asks for help with the same verb in 29:30, against the corrupting people, so the request is one the Qur'an gives to more than one prophet.",
+            "bn": "সূরা এই দোয়াকে একা দাঁড় করিয়ে রাখে না। ২৩:৩৯-এ পরের প্রজন্মের কাছে পাঠানো রাসূল হুবহু একই কথা বলেন, কালা রাব্বিনসুরনী বিমা কাযযাবূন, অক্ষরে অক্ষরে। সে অংশের আলোচনা আলাদা। এখানে শুধু প্রতিধ্বনিটুকু লক্ষ করার বিষয়। দ্বিতীয় এক জাতি দ্বিতীয় এক রাসূলকে ফিরিয়ে দেয়, আর ফরিয়াদ ফিরে আসে অবিকল। লূত (আঃ)-ও ২৯:৩০-এ একই ক্রিয়া দিয়ে সাহায্য চান, ফাসাদকারী জাতির বিরুদ্ধে। কাজেই এই আবেদন কুরআন একাধিক নবীর মুখে দিয়েছে।"
+          },
+          {
+            "en": "Elsewhere the Qur'an reports the answer to Nuh's calling in the plea's own vocabulary. In 21:77 Allah says: and We aided him against the people who denied Our signs. Wa-nasarnahu takes up the root of unsurni, and kadhdhabu takes up kadhdhabun, except that the denial is now named as a denial of Our signs. The help he asked for came, and the denial he complained of was counted as a denial of Allah's signs. The verses that follow, 23:27 to 23:29, carry that story on, and are read in their own place.",
+            "bn": "অন্য জায়গায় কুরআন নূহ (আঃ)-এর ডাকের জবাব দিয়েছে ফরিয়াদের নিজের শব্দভাণ্ডারেই। ২১:৭৭-এ আল্লাহ বলেন: আর যারা আমার নিদর্শনকে মিথ্যা বলেছিল, সেই জাতির বিরুদ্ধে আমি তাকে সাহায্য করেছিলাম। ওয়া নাসারনাহু এসেছে উনসুরনীর ধাতু থেকে, আর কাযযাবূ এসেছে কাযযাবূনের ধাতু থেকে। পার্থক্য এটুকু, অস্বীকারকে এখন বলা হচ্ছে আমার নিদর্শনকে মিথ্যা বলা। যে সাহায্য তিনি চেয়েছিলেন, তা এসেছিল। আর যে মিথ্যা বলার অভিযোগ তিনি করেছিলেন, তা গণ্য হয়েছিল আল্লাহর নিদর্শন অস্বীকার হিসেবে। এর পরের আয়াতগুলো, ২৩:২৭ থেকে ২৩:২৯, সে কাহিনি এগিয়ে নেয়। সেগুলোর আলোচনা নিজ নিজ জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prophet's Plea, Not Ours",
+          "bn": "নবীর ফরিয়াদ, আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: one prophet, after a long calling, asking his Lord for help against the people of his own time who had denied him. It is not impatience and not a lapse; the commentators place it after long persistence, as-Sa'di calls it anger for Allah's sake, and the Qur'an answers it. Nor is it a formula handed to us. It licenses nothing against any living person or community, and no one today stands where Nuh (AS) stood, with knowledge from revelation of whom a people were.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: একজন নবী, দীর্ঘ দাওয়াতের পর, নিজের যুগের যে জাতি তাঁকে মিথ্যাবাদী বলেছিল তাদের বিরুদ্ধে রবের কাছে সাহায্য চাইছেন। এটা অধৈর্য নয়, কোনো বিচ্যুতিও নয়। তাফসীরকারেরা একে বসান দীর্ঘ অধ্যবসায়ের পরে, সা'দী একে বলেন আল্লাহর জন্য রাগ, আর কুরআন এর জবাব দিয়েছে। আবার এটা আমাদের হাতে তুলে দেওয়া কোনো মন্ত্রও নয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। নূহ (আঃ) যেখানে দাঁড়িয়ে ছিলেন, ওহীর জ্ঞান নিয়ে, আজ কেউ সেখানে দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "So the verse is not a curse to borrow for a rival, a neighbour, another nation or another group of Muslims, however sure we are that they refused something true. Their state is known to Allah, and the condemned people of Nuh are a case He has closed and reported. None of the commentaries fetched for this verse attaches a hadith to it, and this reading quotes none. What the verse preserves is a prophet's words to his Lord, kept for us to understand, not to repeat over others.",
+            "bn": "তাই প্রতিপক্ষ, প্রতিবেশী, অন্য কোনো জাতি বা মুসলিমদের অন্য কোনো দলের উপর ছোড়ার জন্য ধার করা বদদোয়া এ আয়াত নয়, তারা সত্য কিছু ফিরিয়ে দিয়েছে বলে আমরা যত নিশ্চিতই হই। তাদের অবস্থা আল্লাহ জানেন। নূহ (আঃ)-এর ধ্বংসপ্রাপ্ত জাতি এমন এক মামলা, যার নিষ্পত্তি তিনি করেছেন এবং যার খবর তিনি দিয়েছেন। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, আর এই লেখাও কোনো হাদীস উদ্ধৃত করছে না। আয়াতটি সংরক্ষণ করেছে রবের কাছে একজন নবীর কথা, যা আমাদের বোঝার জন্য, অন্যের উপর আওড়ানোর জন্য নয়।"
+          },
+          {
+            "en": "What the verse can hand a reader is narrower and harder. When we are refused for something true, Nuh's way runs past the people who mocked and straight to the Lord who sent the truth. He did not answer the charge of madness with an insult, and he did not take the matter into his own hands. He named the denial for what it was and laid it before Allah. Most of us will never have a prophet's errand. All of us can choose where to carry a wrong done for the truth's sake.",
+            "bn": "পাঠকের হাতে এ আয়াত যা তুলে দিতে পারে, তা এর চেয়ে সরু, আর কঠিনও। সত্য কথার জন্য যখন আমাদের ফিরিয়ে দেওয়া হয়, নূহ (আঃ)-এর পথ ঠাট্টাকারীদের পাশ কাটিয়ে সোজা যায় সেই রবের কাছে, যিনি সত্য পাঠিয়েছেন। পাগল বলার জবাবে তিনি গালি দেননি, নিজের হাতে বিচারও তুলে নেননি। অস্বীকারকে তিনি তার আসল নামে ডেকেছেন, আর তা আল্লাহর সামনে রেখেছেন। আমাদের বেশিরভাগের কাঁধে কখনো নবীর দায়িত্ব আসবে না। কিন্তু সত্যের খাতিরে পাওয়া কষ্ট কোথায় নিয়ে যাব, সে বাছাই আমাদের সবার হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "23:27": {
     "sections": [
       {
