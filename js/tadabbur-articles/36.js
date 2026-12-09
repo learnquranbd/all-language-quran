@@ -739,6 +739,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "When Answers Run Out",
+          "bn": "যুক্তি ফুরোলে হুমকি"
+        },
+        "p": [
+          {
+            "en": "The parable began at 36:13 with a town and the messengers who came to it. Two were sent and denied, and a third was sent to strengthen them. The town answered that they were only human beings like itself and that the Most Merciful had sent down nothing (36:15). The messengers did not trade insults. Our Lord knows, they said, that we are sent to you (36:16), and we are bound to nothing but the clear delivery (36:17). That is where the town's reply in this verse picks up.",
+            "bn": "দৃষ্টান্তটি শুরু হয়েছে ৩৬:১৩ আয়াতে, এক জনপদ আর সেখানে আসা রসূলদের কথা দিয়ে। প্রথমে দুজনকে পাঠানো হলো, লোকেরা তাঁদের মিথ্যাবাদী বলল। তখন তৃতীয় একজনকে পাঠিয়ে তাঁদের শক্তি বাড়ানো হলো। জনপদের জবাব ছিল: তোমরা তো আমাদেরই মতো মানুষ, দয়াময় কিছুই নাযিল করেননি (৩৬:১৫)। রসূলরা পাল্টা কটু কথা বলেননি। তাঁরা বললেন, আমাদের রব জানেন আমরা তোমাদের কাছে প্রেরিত (৩৬:১৬), আর স্পষ্টভাবে পৌঁছে দেওয়া ছাড়া আমাদের আর কোনো দায় নেই (৩৬:১৭)। এই আয়াতে জনপদের জবাব শুরু হয় ঠিক সেখান থেকে।"
+          },
+          {
+            "en": "Read the reply for what it lacks. The messengers had put two claims on the table: Allah knows they were sent, and their task is only to deliver. This reply disputes neither. Its answer has three parts instead: a verdict on the messengers themselves, inna tatayyarna bikum, we see an evil omen in you; a condition, la'in lam tantahu, if you do not stop; and a double threat, la-narjumannakum wa-la-yamassannakum minna 'adhabun alim, we will surely stone you, and a painful punishment from us will surely touch you.",
+            "bn": "জবাবটা পড়ুন, কী নেই সেটা খেয়াল করে। রসূলরা দুটি কথা সামনে রেখেছিলেন: আল্লাহ জানেন তাঁরা প্রেরিত, আর তাঁদের কাজ কেবল পৌঁছে দেওয়া। এ জবাবে তার কোনোটাই খণ্ডন করা হয়নি। তাদের জবাবে বরং তিনটি অংশ। প্রথমে খোদ রসূলদের ব্যাপারে রায়: ইন্না তাতাইয়ারনা বিকুম, তোমাদের মধ্যে আমরা অমঙ্গল দেখি। তারপর শর্ত: লাইন লাম তানতাহূ, যদি তোমরা না থামো। শেষে দ্বিগুণ হুমকি: লানারজুমান্নাকুম ওয়া লাইয়ামাসসান্নাকুম মিন্না আযাবুন আলীম, আমরা অবশ্যই তোমাদের পাথর মারব, আর আমাদের পক্ষ থেকে যন্ত্রণাদায়ক শাস্তি অবশ্যই তোমাদের ছোঁবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Good in Your Faces",
+          "bn": "চেহারায় কোনো কল্যাণ দেখিনি"
+        },
+        "p": [
+          {
+            "en": "Tatayyarna bikum. Ma'arif al-Qur'an defines tatayyur as seeing an evil omen in someone, or taking someone to be wretched, a carrier of misfortune. The town's words are glossed in slightly different ways. Ibn Kathir reads them as: we have seen no good on your faces for our living. As-Sa'di widens the frame from faces to the whole encounter: we have seen nothing but evil from your coming to us and your contact with us. At-Tabari, al-Qurtubi, al-Baghawi and al-Muyassar all give the plainer synonym tasha'amna bikum, we took you as an ill omen.",
+            "bn": "তাতাইয়ারনা বিকুম। মাআরিফুল কুরআনের সংজ্ঞায় তাতাইয়ুর মানে কারও মধ্যে অশুভ লক্ষণ দেখা, কাউকে হতভাগা বা দুর্ভাগ্যের বাহক মনে করা। জনপদের এই কথার ব্যাখ্যায় তাফসীরকারদের শব্দে সামান্য তফাত আছে। ইবন কাসীরের মতে এর মানে: তোমাদের চেহারায় আমরা আমাদের জীবনযাত্রার জন্য কোনো কল্যাণ দেখিনি। সা'দী চেহারা ছাড়িয়ে পুরো সাক্ষাৎটাকেই ধরেন: তোমাদের আগমন আর আমাদের সঙ্গে তোমাদের মেলামেশায় আমরা অমঙ্গল ছাড়া কিছুই দেখিনি। তাবারী, কুরতুবী, বাগাভী ও মুয়াসসার দেন সহজ প্রতিশব্দ তাশাআমনা বিকুম: আমরা তোমাদের অপয়া বলে ধরে নিয়েছি।"
+          },
+          {
+            "en": "Two early voices, both relayed by Ibn Kathir, give the omen a shape. Qatada, whom at-Tabari also cites by his own chain, has them say: if harm befalls us, it is only because of you. Mujahid has them say something heavier: no people like you ever entered a town without its inhabitants being punished. The first looks back at troubles already felt and lays them at the messengers' door. The second looks ahead and reads their very arrival as a sign that punishment will follow. Either way, the blame lands on the bearers of the message.",
+            "bn": "প্রথম যুগের দুই কণ্ঠ এই অশুভ-ধারণাকে একটা চেহারা দেয়, আর দুটিই ইবন কাসীর উদ্ধৃত করেন। কাতাদার বর্ণনায়, যা তাবারীও নিজের সনদে আনেন, তারা বলছিল: আমাদের উপর কোনো অনিষ্ট এলে তা তোমাদেরই কারণে। মুজাহিদের বর্ণনায় কথাটা আরও ভারী: তোমাদের মতো লোক যে জনপদেই ঢুকেছে, সেখানকার বাসিন্দারা শাস্তি পেয়েছে। প্রথম কথাটা পেছনে তাকায়, ঘটে যাওয়া কষ্টগুলো রসূলদের দরজায় রেখে আসে। দ্বিতীয়টা সামনে তাকায়, তাঁদের আগমনকেই শাস্তি আসার আলামত ভাবে। যেভাবেই হোক, দোষ গিয়ে পড়ে বার্তাবাহকদের ঘাড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain Held Back, Blame Handed Out",
+          "bn": "বৃষ্টি থামল, দোষ পড়ল দূতদের ঘাড়ে"
+        },
+        "p": [
+          {
+            "en": "Did something happen to the town that made it reach for an omen? The Qur'an does not say, and the commentators pass on reports without settling the matter. Al-Qurtubi cites Muqatil: rain was withheld from them for three years, and they said, this is by your ill luck. Al-Baghawi gives the same account of withheld rain without naming who reported it. Al-Qurtubi also adds a line introduced only by it is said: that the messengers stayed among them, warning them, for ten years. He attaches no source to it, and it is best held as no more than that.",
+            "bn": "জনপদে কি এমন কিছু ঘটেছিল, যার কারণে তারা অশুভ লক্ষণের কথা তুলল? কুরআন তা বলে না। তাফসীরকারেরা বর্ণনা উল্লেখ করেন, মীমাংসা করেন না। কুরতুবী মুকাতিলের সূত্রে আনেন: তিনটি বছর তাদের উপর বৃষ্টি বন্ধ ছিল, আর তারা বলেছিল, এ তোমাদের কুলক্ষণের ফল। বাগাভীও বৃষ্টি বন্ধ থাকার একই বিবরণ দেন, তবে কে বর্ণনা করেছেন তা বলেন না। কুরতুবী আরেকটি কথা জোড়েন শুধু 'বলা হয়' দিয়ে: রসূলরা দশটি বছর তাদের মধ্যে থেকে সতর্ক করে গিয়েছিলেন। এর কোনো সূত্র তিনি দেননি, তাই কথাটাকে এর বেশি ওজন না দেওয়াই ভালো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an mentions the same circumstance with its own caution: it appears in some narrations, it says, that a famine had overtaken the town. Then it turns the town's logic around. The famine came, in its words, because the people of the town had curtly turned down the good counsel of the messengers, and that is why they called the messengers wretched; or maybe, it adds, they were hurt in some other way. The town read the hardship as the messengers' doing. In Ma'arif's telling it was the fruit of refusing them. The verse itself needs none of these reports to be understood.",
+            "bn": "মাআরিফুল কুরআনও একই প্রেক্ষাপটের কথা বলে, নিজস্ব সতর্কতা রেখে: কিছু বর্ণনায় দেখা যায়, জনপদটি দুর্ভিক্ষের কবলে পড়েছিল। তারপর জনপদের যুক্তিটাই উল্টে দেয়। তার ভাষায়, দুর্ভিক্ষ এসেছিল কারণ জনপদের লোকেরা রসূলদের সদুপদেশ রূঢ়ভাবে ফিরিয়ে দিয়েছিল। সে কারণেই তারা রসূলদের হতভাগা বলেছিল, অথবা হয়তো অন্য কোনোভাবে তারা কষ্ট পেয়েছিল। জনপদ কষ্টটাকে দেখেছিল রসূলদের কাজ হিসেবে। মাআরিফুলের বর্ণনায় সেটা ছিল রসূলদের প্রত্যাখ্যান করারই ফল। তবে আয়াতটি বুঝতে এসব বর্ণনার কোনোটাই জরুরি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Strangest of Wonders",
+          "bn": "আশ্চর্যের চেয়েও আশ্চর্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di stops at the charge itself. This, he writes, is of the strangest of wonders: that those who came to them with the greatest blessing Allah bestows on His servants, and the greatest honour with which He honours them, a thing they need above every need, should be made out to have come with evil, an evil added to the evil the town was already in, so that they took it as an ill omen.",
+            "bn": "অভিযোগটার কাছেই সা'দী থমকে দাঁড়ান। তিনি লেখেন, এ আশ্চর্যের মধ্যেও সবচেয়ে আশ্চর্য ব্যাপার। যাঁরা এসেছিলেন সবচেয়ে বড় নিয়ামত নিয়ে, যা আল্লাহ বান্দাদের দান করেন, সবচেয়ে বড় সম্মান নিয়ে, যা দিয়ে তিনি তাদের সম্মানিত করেন, আর যার প্রয়োজন তাদের সব প্রয়োজনের ঊর্ধ্বে, তাঁদেরকেই বলা হলো অমঙ্গল নিয়ে এসেছেন। যেন জনপদ আগে থেকেই যে অমঙ্গলে ডুবে ছিল, তার উপর তাঁরা আরও অমঙ্গল যোগ করেছেন। আর এ কারণেই তারা তাঁদের অপয়া ভাবল।"
+          },
+          {
+            "en": "Then he names what makes such blindness possible: but being forsaken and lacking divine enabling, al-khidhlan wa 'adam at-tawfiq, does to its owner more than his enemy does to him. The point is sharp. No enemy of the town could have hurt it more than it hurt itself, by turning away the very thing it most needed and calling the gift a curse. The threat that follows grows from the same root. Once the blessing had been named the misfortune, it was a short step to deciding that its bearers must be silenced.",
+            "bn": "তারপর তিনি বলেন, এমন অন্ধত্ব আসে কোথা থেকে: আল্লাহর সাহায্য থেকে বঞ্চিত হওয়া আর তাওফীক না পাওয়া, আল-খিযলান ওয়া আদামুত তাওফীক, মানুষের নিজের যে ক্ষতি করে, তার শত্রুও তার তত বড় ক্ষতি করে না। কথাটা ধারালো। জনপদের কোনো শত্রু তার যতটা ক্ষতি করতে পারত, জনপদ নিজেই নিজের তার চেয়ে বেশি ক্ষতি করেছে। যা তার সবচেয়ে বেশি দরকার ছিল, তা-ই সে ফিরিয়ে দিয়েছে, আর উপহারকে বলেছে অভিশাপ। পরের হুমকিটাও জন্মায় একই শিকড় থেকে। নিয়ামতকে একবার অমঙ্গল বলে দেওয়ার পর তার বাহকদের মুখ বন্ধ করার সিদ্ধান্তে পৌঁছাতে আর দেরি হয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the town within a wider pattern. As is the common habit of disbelievers, it says, they would hasten to attribute any distress that afflicts them to prophets and the righteous who are nothing but their guides and benefactors. It sets the town beside Pharaoh's people, who blamed Musa (AS) and those with him in 7:131, and beside the people of Salih (AS) in 27:47, who used the same word of their prophet. Those words describe those past audiences; they are no tool for labelling anyone today.",
+            "bn": "মাআরিফুল কুরআন জনপদটিকে আরও বড় এক ধারার ভেতরে রাখে। তার ভাষায়, কাফেরদের চিরাচরিত অভ্যাস হলো, যে কষ্টই তাদের উপর আসুক, তড়িঘড়ি তার দায় চাপায় নবী ও নেককারদের উপর, অথচ তাঁরা তাদের পথপ্রদর্শক আর উপকারী ছাড়া আর কিছু নন। জনপদের পাশে সে রাখে ফিরআউনের লোকদের, যারা দুর্দিনে মূসা (আঃ) ও তাঁর সঙ্গীদের অপয়া বলেছিল (৭:১৩১), আর সালিহ (আঃ)-এর জাতিকে, যারা একই শব্দে তাঁকে অপয়া বলেছিল (২৭:৪৭)। কথাগুলো অতীতের সেই শ্রোতাদের বর্ণনা, আজ কাউকে তকমা দেওয়ার হাতিয়ার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stop What, Exactly?",
+          "bn": "থামতে হবে কোন কাজ থেকে?"
+        },
+        "p": [
+          {
+            "en": "La'in lam tantahu: if you do not stop. The verse does not say stop from what, and the commentators fill the gap. At-Tabari: if you do not stop what you have been saying, that you were sent to us to disown our gods and to forbid our worship. Al-Qurtubi: if you do not stop warning us. Al-Muyassar: if you do not hold back from your call to us. The three are close, though their weight falls in different places: on the content of the message, on the warning, on the summons itself.",
+            "bn": "লাইন লাম তানতাহূ: যদি তোমরা না থামো। কোন কাজ থেকে থামতে হবে, আয়াত তা বলে না। তাফসীরকারেরা ফাঁকটা পূরণ করেন। তাবারী বলেন: তোমরা যা বলছ, অর্থাৎ তোমাদের নাকি আমাদের কাছে পাঠানো হয়েছে আমাদের উপাস্যদের সঙ্গে সম্পর্কচ্ছেদ আর আমাদের ইবাদত থেকে নিষেধের বার্তা দিয়ে, তা থেকে যদি না থামো। কুরতুবী বলেন: আমাদের সতর্ক করা থেকে যদি না থামো। মুয়াসসার বলে: আমাদের প্রতি তোমাদের দাওয়াত থেকে যদি বিরত না হও। তিনটি ব্যাখ্যা কাছাকাছি, তবে জোর পড়ে আলাদা জায়গায়: কোথাও বার্তার বিষয়বস্তুতে, কোথাও সতর্কবাণীতে, কোথাও খোদ দাওয়াতে।"
+          },
+          {
+            "en": "Set the condition beside what the messengers had just said of their task: we are bound to nothing but the clear delivery (36:17). The town's demand lands on exactly that. It names no wrong the messengers have done, no harm, no theft, no trickery. It asks them only to stop speaking. Whichever of the three glosses is taken, what the threat sets out to end is the delivery of the message, the very thing the messengers had just named as their entire duty, and the only thing they had brought.",
+            "bn": "শর্তটাকে রাখুন রসূলদের সদ্য বলা কথার পাশে: স্পষ্টভাবে পৌঁছে দেওয়া ছাড়া আমাদের কোনো দায় নেই (৩৬:১৭)। জনপদের দাবি ঠিক সেখানেই আঘাত করে। রসূলরা কোনো অন্যায় করেছেন, কারও ক্ষতি করেছেন, কিছু চুরি করেছেন বা ধোঁকা দিয়েছেন, এমন কোনো অভিযোগ তারা তোলেনি। তারা শুধু চায় রসূলরা মুখ বন্ধ করুন। তিনটি ব্যাখ্যার যেটাই ধরা হোক, হুমকির লক্ষ্য বার্তা পৌঁছানো বন্ধ করা। অথচ রসূলরা একটু আগেই বলেছেন, এটুকুই তাঁদের পুরো দায়িত্ব, আর এটুকুই তাঁরা সঙ্গে এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stones, Death or Abuse",
+          "bn": "পাথর, মৃত্যু, নাকি গালি"
+        },
+        "p": [
+          {
+            "en": "La-narjumannakum: we will surely stone you. The commentators read rajm in three ways, and all three are set out here without a verdict. Some take the word at its plain sense, pelting with stones. Qatada, cited by at-Tabari, Ibn Kathir and al-Qurtubi, says: with stones; at-Tabari himself gives that reading under it was said. Al-Muyassar joins it to killing: we will kill you by pelting with stones. As-Sa'di reads it the same way and adds a judgement of his own: killing by stoning, the most hideous of killings.",
+            "bn": "লানারজুমান্নাকুম: আমরা অবশ্যই তোমাদের পাথর মারব। রজম শব্দটি তাফসীরকারেরা তিনটি অর্থে পড়েন। এখানে তিনটিই রাখা হলো, কোনোটার পক্ষে রায় না দিয়ে। কেউ শব্দটিকে নেন সরাসরি অর্থে, পাথর ছুড়ে মারা। কাতাদা বলেন, পাথর দিয়ে; তাঁর এ কথা আনেন তাবারী, ইবন কাসীর ও কুরতুবী। তাবারী নিজেও অর্থটি দেন 'বলা হয়েছে' কথাটি দিয়ে। মুয়াসসার এর সঙ্গে হত্যা জুড়ে দেয়: পাথর ছুড়ে আমরা তোমাদের হত্যা করব। সা'দীও একই অর্থ নেন, সঙ্গে নিজের একটি মন্তব্য যোগ করেন: পাথর মেরে হত্যা, যা হত্যার সবচেয়ে জঘন্য রূপ।"
+          },
+          {
+            "en": "Others hear in rajm simply killing. Al-Qurtubi cites al-Farra': we will kill you, with his remark that most of the rajm in the Qur'an means killing; al-Baghawi glosses it the same way before giving Qatada's stones. A third reading moves the word to the tongue. Mujahid, as Ibn Kathir reports him, says: with reviling, and al-Qurtubi records the same under it was said, noting that all of this has been discussed earlier in his work. The word is weighed at 11:91 as well. On any of the three, it was a threat against men whose only act was speech.",
+            "bn": "অন্যরা রজম মানে নেন শুধু হত্যা। কুরতুবী ফাররার কথা আনেন: আমরা তোমাদের হত্যা করব। সঙ্গে ফাররার মন্তব্যও আনেন, কুরআনে রজম শব্দের বেশির ভাগ ব্যবহারের মানে হত্যা। বাগাভীও একই অর্থ দেন, তারপর কাতাদার 'পাথর দিয়ে' কথাটি আনেন। তৃতীয় পাঠে শব্দটি জিভের কাজ। ইবন কাসীরের বর্ণনায় মুজাহিদ বলেন, গালাগালি দিয়ে। কুরতুবীও 'বলা হয়' দিয়ে এ অর্থ উল্লেখ করেন, আর জানান যে এসব আলোচনা তাঁর গ্রন্থে আগেই এসেছে। শব্দটির বিচার ১১:৯১ আয়াতেও আছে। তিনটি অর্থের যেটাই হোক, হুমকিটা ছিল এমন মানুষদের বিরুদ্ধে, যাঁদের একমাত্র কাজ ছিল কথা বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Punishment From Our Hands",
+          "bn": "আমাদের হাতের শাস্তি"
+        },
+        "p": [
+          {
+            "en": "Wa-la-yamassannakum minna 'adhabun alim: and a painful punishment from us will surely touch you. Ibn Kathir glosses it as 'uqubatun shadida, a severe penalty. At-Tabari paraphrases: a punishment that hurts will reach you from us, and al-Muyassar likewise calls it painful and aching. Al-Qurtubi gives three readings, each introduced by it is said: that it means killing; that it means painful torment; or that it means painful torment inflicted before killing.",
+            "bn": "ওয়া লাইয়ামাসসান্নাকুম মিন্না আযাবুন আলীম: আর আমাদের পক্ষ থেকে যন্ত্রণাদায়ক শাস্তি অবশ্যই তোমাদের ছোঁবে। ইবন কাসীর এর ব্যাখ্যায় বলেন উকূবাতুন শাদীদা, কঠিন সাজা। তাবারীর ভাষ্যে: আমাদের পক্ষ থেকে কষ্টদায়ক শাস্তি তোমাদের নাগাল পাবে। মুয়াসসারও একে বলে যন্ত্রণাদায়ক, পীড়াদায়ক। কুরতুবী তিনটি অর্থ দেন, প্রতিটিই 'বলা হয়' দিয়ে: এর মানে হত্যা; অথবা যন্ত্রণাদায়ক নির্যাতন; অথবা হত্যার আগে যন্ত্রণাদায়ক নির্যাতন।"
+          },
+          {
+            "en": "Notice the small word minna, from us. The messengers had come to warn; the town answers by promising a punishment of its own, as though the power to hurt were the last word in a dispute about truth. The sura does not leave the matter there. A man soon comes running from the far end of the city to plead for the messengers (36:20), and a few verses later a single shout leaves the town extinguished (36:29). The town that promised punishment from itself had no say in the end that came to it.",
+            "bn": "ছোট্ট শব্দ মিন্না, আমাদের পক্ষ থেকে, খেয়াল করুন। রসূলরা এসেছিলেন সতর্ক করতে। জনপদ জবাবে নিজেদের তরফ থেকে শাস্তির ঘোষণা দেয়, যেন সত্য নিয়ে বিবাদে আঘাত করার ক্ষমতাই শেষ কথা। সূরা ব্যাপারটা সেখানে থামিয়ে রাখে না। কিছু পরেই নগরের দূর প্রান্ত থেকে এক লোক ছুটে আসে রসূলদের পক্ষে কথা বলতে (৩৬:২০)। আর কয়েক আয়াত পরে একটিমাত্র বিকট শব্দে জনপদ নিভে যায় (৩৬:২৯)। যে জনপদ নিজের হাতে শাস্তি দেওয়ার হুমকি দিয়েছিল, নিজের পরিণতির উপর তার কোনো হাত ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Omen Thrown Back",
+          "bn": "অশুভ ফিরে গেল তাদেরই কাছে"
+        },
+        "p": [
+          {
+            "en": "The messengers' reply follows in the next verse, and it deserves to be heard whole: your omen is with you; is it because you were reminded? Rather, you are a people who transgress (36:19). Ibn Kathir, explaining the two verses as a pair, glosses the first clause: they are thrown back at you. He sets it beside the same exchange in 7:131, 27:47 and 4:78. The messengers do not argue about luck at all. They simply hand the omen back to those who cast it.",
+            "bn": "রসূলদের জবাব আসে পরের আয়াতে, আর তা পুরোটা শোনার মতো: তোমাদের অমঙ্গল তোমাদের সঙ্গেই। তোমাদের উপদেশ দেওয়া হয়েছে বলেই কি? বরং তোমরা সীমালঙ্ঘনকারী জাতি (৩৬:১৯)। ইবন কাসীর দুটি আয়াত একসঙ্গে ব্যাখ্যা করেন, আর প্রথম বাক্যটির মানে বলেন: সেগুলো তোমাদের দিকেই ফিরিয়ে দেওয়া হলো। একই ধরনের কথোপকথন হিসেবে তিনি পাশে রাখেন ৭:১৩১, ২৭:৪৭ ও ৪:৭৮ আয়াত। রসূলরা ভাগ্য নিয়ে কোনো তর্কেই যান না। যারা অশুভের তকমা ছুড়েছিল, তাদের হাতেই সেটা ফিরিয়ে দেন।"
+          },
+          {
+            "en": "Ibn Kathir also cites Qatada on the middle question: because we reminded you about Allah, you saw an evil omen in us. That sentence names what the town truly resented. Whatever hardship it had met, what it could not bear was being reminded. Ibn Kathir expands the reply in the messengers' voice: because we admonished you and told you to worship Allah Alone and with all sincerity, and in return you said what you said and threatened us. None of the commentaries fetched for this verse attaches a hadith to it.",
+            "bn": "মাঝের প্রশ্নটি নিয়ে ইবন কাসীর কাতাদার কথাও আনেন: আমরা তোমাদের আল্লাহর কথা মনে করিয়ে দিয়েছি বলেই তোমরা আমাদের মধ্যে অমঙ্গল দেখলে। জনপদের আসল আপত্তি কোথায় ছিল, এ বাক্য তা বলে দেয়। যে কষ্টই তাদের উপর এসে থাকুক, তারা আসলে সইতে পারেনি মনে করিয়ে দেওয়াটা। ইবন কাসীর রসূলদের মুখে জবাবটা আরও খুলে বলেন: আমরা তোমাদের উপদেশ দিয়েছি, একনিষ্ঠভাবে কেবল আল্লাহর ইবাদত করতে বলেছি, আর বিনিময়ে তোমরা যা বলার বলেছ আর আমাদের হুমকি দিয়েছ। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counsel Is Not Misfortune",
+          "bn": "নসিহত অমঙ্গল নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what a past town said to the messengers sent to it, and the Qur'an quotes it as that town's speech. It names no present-day city and no living community, and it describes no one alive today. Nor does it give any reader leave to treat people who bring unwelcome counsel now as bad omens, or to draw from the town's threat any licence to harm, silence or revile anyone. Whoever did that would be repeating the town's words, not learning from them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, অতীতের এক জনপদ তাদের কাছে পাঠানো রসূলদের কী বলেছিল। কুরআন সে কথা উদ্ধৃত করেছে সেই জনপদেরই কথা হিসেবে। আজকের কোনো শহর বা কোনো জীবিত জনগোষ্ঠীর নাম এতে নেই, আজ বেঁচে থাকা কারও বর্ণনাও এটি নয়। আজ যারা অপ্রিয় নসিহত নিয়ে আসে, তাদের অপয়া ভাবার অনুমতিও এ আয়াত কোনো পাঠককে দেয় না। জনপদের হুমকি থেকে কারও ক্ষতি করার, কারও মুখ বন্ধ করার বা কাউকে গালি দেওয়ার কোনো অনুমতিও এখান থেকে নেওয়া যায় না। কেউ তা করলে সে জনপদের কথারই পুনরাবৃত্তি করল, তা থেকে শিক্ষা নিল না।"
+          },
+          {
+            "en": "What the verse leaves for a reader is a question about oneself. Hardship and an unwelcome reminder sometimes arrive together, and it is easy to let the second take the blame for the first. As-Sa'di's line about being forsaken can be turned inward: a person can do himself more harm than any enemy by pushing away the counsel he most needs. When someone reminds you of Allah and your days are hard, ask what the reminder is saying before asking what it has cost you. And if you find no answer to it, let that quiet you rather than harden you.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় নিজের দিকে তাকানোর এক প্রশ্ন। কষ্ট আর অপ্রিয় নসিহত কখনো কখনো একসঙ্গে আসে। তখন কষ্টের দায়টা নসিহতের ঘাড়ে চাপিয়ে দেওয়া খুব সহজ। আল্লাহর সাহায্য থেকে বঞ্চিত হওয়া নিয়ে সা'দীর কথাটা নিজের দিকেও ফেরানো যায়: যে নসিহত মানুষের সবচেয়ে বেশি দরকার, তা ঠেলে সরিয়ে দিয়ে সে নিজের এমন ক্ষতি করে, যা কোনো শত্রুও করতে পারে না। দিন যখন কঠিন যাচ্ছে আর কেউ আপনাকে আল্লাহর কথা মনে করিয়ে দিচ্ছে, তখন নসিহতটা কী বলছে তা আগে ভাবুন, এর জন্য কী হারালেন তা পরে। আর এর কোনো জবাব খুঁজে না পেলে সেটা যেন আপনাকে শান্ত করে, কঠোর নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "36:20": {
     "sections": [
       {

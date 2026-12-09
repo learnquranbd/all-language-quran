@@ -51769,6 +51769,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Iblis only guessed that people would follow him; the guess comes true only through those who do. Disprove it in yourself with gratitude and obedience, and leave others' sides to Allah.",
     "lessonBn": "মানুষ তার পিছু নেবে, এ ছিল ইবলীসের নিছক আন্দাজ। যারা পিছু নেয়, কেবল তাদের মাধ্যমেই তা সত্যি হয়। শোকর আর আনুগত্য দিয়ে নিজের বেলায় তা ভুল প্রমাণ করুন, আর কে কোন পাশে, সে বিচার আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "36:18": {
+    "reflectionEn": "Three messengers have met every objection the town raised with patience and a plain answer. Then the town stops arguing. We see an evil omen in you, it says; stop, or we will stone you, and a painful punishment from us will touch you. Nothing in that reply answers what the messengers said. It blames the people who said it and then threatens them. The verse is a mirror. When counsel I did not want arrives in a hard season of my life, do I let the two blur into one? Do I treat the person who reminds me of what is right as the cause of my troubles? And when I run out of answers, do I go quiet, or does my voice grow harder?",
+    "reflectionBn": "জনপদের প্রতিটি আপত্তির জবাব তিনজন রসূল দিয়েছেন ধৈর্য ধরে, সোজা কথায়। এবার জনপদ তর্ক থামিয়ে দেয়। তারা বলে: তোমাদের মধ্যে আমরা অমঙ্গল দেখি। থামো, নইলে পাথর মারব, আর আমাদের হাতে কঠিন যন্ত্রণা তোমাদের ছোঁবে। রসূলরা যা বলেছেন, এ জবাবে তার কোনো উত্তর নেই। আছে শুধু যাঁরা বলেছেন তাঁদের ঘাড়ে দোষ চাপানো, তারপর হুমকি। আয়াতটি এক আয়না। যে নসিহত আমি চাইনি, তা যদি আমার জীবনের কঠিন সময়ে এসে পড়ে, দুটোকে কি আমি গুলিয়ে এক করে ফেলি? যে মানুষটি আমাকে ঠিক পথের কথা মনে করিয়ে দেয়, তাকেই কি আমার বিপদের কারণ ভাবি? আর জবাব ফুরিয়ে গেলে আমি কি চুপ করে যাই, নাকি আমার গলা আরও চড়ে?",
+    "pointsEn": [
+      "When someone's advice reached me during a bad stretch, did I blame the advice, or look at what I was doing?",
+      "Is there a person whose reminders I have started to treat as bad luck, so that I avoid them instead of answering them?",
+      "When I have no reply to a point someone makes, do I stop and think, or does my tone turn harder?",
+      "What would it cost me to tell the person who last corrected me that they were right?",
+      "Whose good counsel have I repaid with a threat, a cold shoulder or a cutting word?"
+    ],
+    "pointsBn": [
+      "খারাপ সময়ে যখন কারও পরামর্শ আমার কাছে এসেছিল, আমি কি পরামর্শটাকেই দোষ দিয়েছি, নাকি নিজের কাজের দিকে তাকিয়েছি?",
+      "এমন কেউ কি আছেন, যাঁর মনে করিয়ে দেওয়াকে আমি অপয়া ভাবতে শুরু করেছি, ফলে তাঁর কথার জবাব না দিয়ে তাঁকেই এড়িয়ে চলি?",
+      "কারও কোনো যুক্তির জবাব আমার কাছে না থাকলে আমি কি থেমে ভাবি, নাকি আমার সুর আরও কড়া হয়ে ওঠে?",
+      "শেষবার যিনি আমার ভুল ধরিয়ে দিয়েছেন, তাঁকে 'আপনিই ঠিক' বলতে আমার কী এমন ক্ষতি হতো?",
+      "কার সদুপদেশের প্রতিদান আমি দিয়েছি হুমকি, মুখ ফিরিয়ে নেওয়া বা খোঁচা দেওয়া কথা দিয়ে?"
+    ],
+    "lessonEn": "Do not treat the one who reminds you of the truth as the cause of your troubles, and when good counsel leaves you without an answer, never answer it with threats.",
+    "lessonBn": "যিনি আপনাকে সত্যের কথা মনে করিয়ে দেন, তাঁকে আপনার বিপদের কারণ ভাববেন না। আর ভালো নসিহতের জবাব খুঁজে না পেলে কখনো হুমকি দিয়ে জবাব দেবেন না।"
   }
 };
 
