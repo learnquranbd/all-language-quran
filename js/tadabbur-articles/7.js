@@ -10587,6 +10587,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:136": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eleven Words After a Vow",
+          "bn": "ভাঙা ওয়াদার পর ১১টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-ntaqamna minhum fa-aghraqnahum fi l-yamm: so We took retribution from them and drowned them in the sea, because they denied Our signs and were heedless of them. The verse is eleven words in Arabic, and it closes a sequence that has run since 7:130: years of famine and failing fruit, the omen they read into Musa (AS) in 7:131, their declaration in 7:132 that no sign would make them believe, the five signs of 7:133, and then the bargain of 7:134 and 7:135, a promise to believe if the punishment lifted, broken as soon as it did.",
+            "bn": "ফানতাকামনা মিনহুম ফাআগরাকনাহুম ফিল ইয়াম্ম: অতঃপর আমি তাদের থেকে প্রতিশোধ নিলাম আর তাদের সাগরে ডুবিয়ে দিলাম, কারণ তারা আমার নিদর্শনগুলো মিথ্যা বলেছিল আর সেগুলোর ব্যাপারে ছিল গাফেল। আরবিতে আয়াতটি ১১টি শব্দের। এর আগে ৭:১৩০ থেকে একটা ধারা চলে আসছিল। প্রথমে দুর্ভিক্ষের বছর আর ফল-ফসলের ঘাটতি। ৭:১৩১ আয়াতে তারা মূসাকে (আঃ) অলক্ষুণে ঠাওরাল। ৭:১৩২ আয়াতে ঘোষণা দিল, কোনো নিদর্শনই তাদের ঈমান আনাতে পারবে না। ৭:১৩৩ আয়াতে এল পাঁচটি নিদর্শন। তারপর ৭:১৩৪ ও ৭:১৩৫ আয়াতের দরকষাকষি: বিপদ সরে গেলে ঈমান আনবে, এই প্রতিশ্রুতি। আর বিপদ সরতেই সে প্রতিশ্রুতি ভেঙে গেল।"
+          },
+          {
+            "en": "7:130 and 7:137 both quote this verse whole. The first looks back from the earliest lean year, and the second looks past the water to the people who inherited the land. This article stays with the two places those pass over quickly: the verb that opens the verse, and its last clause, wa kanu 'anha ghafilin, and they were heedless of it. What does the pronoun 'anha point to? And what kind of heedlessness can belong to people who had just watched sign after sign arrive and leave? The commentators answer both, though not all in the same way.",
+            "bn": "৭:১৩০ ও ৭:১৩৭ আয়াতের আলোচনায় এ আয়াত পুরোটাই উদ্ধৃত হয়েছে। প্রথমটি পেছন ফিরে তাকায় প্রথম খরার বছরের দিকে, দ্বিতীয়টি তাকায় পানির ওপারে, যারা দেশের উত্তরাধিকারী হল তাদের দিকে। এ লেখা থামবে সেই দুই জায়গায়, যা ওরা দ্রুত পেরিয়ে গেছে। একটি আয়াতের শুরুর ক্রিয়া। অন্যটি শেষ বাক্যাংশ, ওয়া কানূ আনহা গাফিলীন: আর তারা এ ব্যাপারে গাফেল ছিল। আনহা সর্বনামটি কীসের দিকে ইশারা করে? আর যারা চোখের সামনে একের পর এক নিদর্শন আসতে আর চলে যেতে দেখেছে, তাদের গাফিলতিই বা কেমন? দুটো প্রশ্নেরই জবাব তাফসীরকারেরা দেন, তবে সবাই একভাবে দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Term Came Due",
+          "bn": "মেয়াদ যখন পূর্ণ হল"
+        },
+        "p": [
+          {
+            "en": "Fa-ntaqamna opens with fa, a particle of sequence, and the commentators name different hinges for it. At-Tabari ties it straight to the verse before: when they broke their pledges, We took retribution from them. The breach of 7:135 is, in his reading, the turning point. The Muyassar and as-Sa'di place the hinge in time rather than in conduct: when the appointed time for their destruction came. Ibn Kathir looks further back than either. When they defied and rebelled, he says, even though Allah had tested them with signs coming in close succession, each after the last, He took retribution from them by drowning them.",
+            "bn": "ফানতাকামনা শুরু হয়েছে 'ফা' দিয়ে, যা ধারাবাহিকতা বোঝায়। কীসের পরে এই ধারাবাহিকতা, সে প্রশ্নে তাফসীরকারেরা ভিন্ন ভিন্ন সংযোগবিন্দু দেখান। তাবারী একে সরাসরি আগের আয়াতের সঙ্গে জোড়েন: যখন তারা নিজেদের অঙ্গীকার ভাঙল, তখন আমি তাদের থেকে প্রতিশোধ নিলাম। তাঁর পাঠে ৭:১৩৫ আয়াতের ওয়াদাভঙ্গই মোড় ঘোরানোর জায়গা। মুয়াসসার আর সা'দী সংযোগটা খোঁজেন আচরণে নয়, সময়ে: যখন তাদের ধ্বংসের নির্ধারিত সময় এসে গেল। ইবন কাসীর তাকান আরও পেছনে। তিনি বলেন, আল্লাহ তাদের পরীক্ষা করেছিলেন একটার পর আরেকটা, পরপর আসা নিদর্শন দিয়ে। তবুও তারা সীমা ছাড়াল আর বিদ্রোহ করল। তখন তিনি তাদের ডুবিয়ে দিয়ে প্রতিশোধ নিলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the drowning as the end of a graded series. It counts the rijz of 7:134 as the sixth punishment and identifies it as a plague, says they were relieved of it through Musa's (AS) prayer and broke their promise again, and then: when they showed no sign of understanding, they were caught by the last punishment, death. These are not rival accounts, and none of the commentators sets them against each other. A broken pledge, a fixed time, a long run of unheeded signs: each names part of why the sea closed when it did. Together they say the end came on time and after warning.",
+            "bn": "মাআরিফুল কুরআন ডুবে মরাকে দেখে ধাপে ধাপে বাড়তে থাকা শাস্তির শেষ ধাপ হিসেবে। ৭:১৩৪ আয়াতের রিজযকে সে ষষ্ঠ শাস্তি গণ্য করে, আর বলে এটা ছিল মহামারি। মূসা (আঃ)-এর দোয়ায় তারা তা থেকে রেহাই পায়, তারপর আগের মতোই ওয়াদা ভাঙে। এরপর, মাআরিফের ভাষায়, যখন তারা বোঝার কোনো লক্ষণই দেখাল না, তখন শেষ শাস্তি এসে তাদের ধরল: মৃত্যু। এগুলো পরস্পরবিরোধী ব্যাখ্যা নয়, কোনো তাফসীরকারও এদের একটাকে আরেকটার বিপরীতে দাঁড় করান না। ভাঙা অঙ্গীকার, বাঁধা সময়, দীর্ঘদিন ধরে উপেক্ষিত নিদর্শন: প্রত্যেকটি বলে দেয়, সাগর ঠিক তখনই কেন বন্ধ হল তার একেকটা দিক। মিলিয়ে পড়লে বোঝা যায়, শেষটা এসেছিল নির্ধারিত সময়ে, আর বহু সতর্কবার্তার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Retribution Without a Grudge",
+          "bn": "প্রতিশোধ, তবে আক্রোশ নয়"
+        },
+        "p": [
+          {
+            "en": "The English word retribution can suggest a wounded party settling a score. At-Tabari's gloss does not allow that picture. Intaqamna minhum, he says, means intasarna minhum, We took victory over them, bi-ihlali naqmatina bihim, by bringing Our naqma down upon them, and he adds: that is His punishment. The naqma he describes is the penalty itself, sent down and landing, not a mood behind it. The Muyassar uses the same expression, the bringing down of Our naqma upon them, and then names what it was: their drowning in the sea. Neither commentator says anything about a grievance being satisfied.",
+            "bn": "অনুবাদের 'প্রতিশোধ' শব্দটা শুনলে মনে হতে পারে, আহত কোনো পক্ষ পুরনো হিসাব চুকিয়ে নিচ্ছে। তাবারীর ব্যাখ্যা সে ছবির সুযোগ রাখে না। তিনি বলেন, ইনতাকামনা মিনহুম মানে ইনতাসারনা মিনহুম: আমি তাদের উপর বিজয়ী হলাম, বিইহলালি নাকমাতিনা বিহিম: তাদের উপর আমার নাকমা নামিয়ে দিয়ে। তারপর যোগ করেন, সেটাই তাঁর আযাব। তাবারীর বর্ণনায় নাকমা হল শাস্তিটাই, যা নেমে আসে আর আঘাত করে, এর পেছনের কোনো মেজাজ নয়। মুয়াসসারও একই কথা বলে, তাদের উপর আমার নাকমা নামিয়ে দেওয়া, তারপর জানিয়ে দেয় সেটা কী ছিল: তাদের সাগরে ডুবিয়ে দেওয়া। কোনো ক্ষোভ মেটানোর কথা দুজনের কেউই বলেন না।"
+          },
+          {
+            "en": "That second step matters for reading the verse. Fa-aghraqnahum, and We drowned them, also opens with fa, but on the Muyassar's reading it does not add a further event after the retribution. It says what the retribution was. The retribution and the drowning are a single act, named first by its meaning and then by its form. 43:55 joins the same two verbs about the same people: intaqamna minhum fa-aghraqnahum ajma'in, We took retribution from them and drowned them all. 8:54 states it without the first verb: they denied the signs of their Lord, so We destroyed them for their sins, and We drowned the people of Pharaoh.",
+            "bn": "আয়াতটি পড়ার জন্য এই দ্বিতীয় ধাপটা গুরুত্বপূর্ণ। ফাআগরাকনাহুম, আর আমি তাদের ডুবিয়ে দিলাম, এটাও শুরু হয়েছে 'ফা' দিয়ে। কিন্তু মুয়াসসারের পাঠে এটা প্রতিশোধের পরে নতুন কোনো ঘটনা যোগ করে না, বরং বলে দেয় প্রতিশোধটা কী ছিল। প্রতিশোধ আর ডুবিয়ে দেওয়া আসলে একই কাজ। প্রথমে বলা হয়েছে তার তাৎপর্য, তারপর তার রূপ। ৪৩:৫৫ আয়াতে একই জাতির বেলায় এই দুই ক্রিয়া একসঙ্গে এসেছে: ইনতাকামনা মিনহুম ফাআগরাকনাহুম আজমাঈন, আমি তাদের থেকে প্রতিশোধ নিলাম আর সবাইকে ডুবিয়ে দিলাম। ৮:৫৪ আয়াত প্রথম ক্রিয়াটি ছাড়াই কথাটা বলে: তারা তাদের রবের নিদর্শন মিথ্যা বলেছিল, তাই তাদের গুনাহের কারণে আমি তাদের ধ্বংস করলাম, আর ফিরআউনের লোকদের ডুবিয়ে দিলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Yamm and the Parted Water",
+          "bn": "আল-ইয়াম্ম আর দুভাগ হওয়া পানি"
+        },
+        "p": [
+          {
+            "en": "Fi l-yamm: in the sea. At-Tabari, al-Qurtubi and al-Baghawi all gloss al-yamm as al-bahr, the sea, and at-Tabari shows the word at work in Arabic verse: a line of Dhu r-Rumma that likens a wide desert and the dark of night to a yamm on whose edges the Byzantines talk in a foreign tongue, and a line of rajaz that uses the word as well. The same word returns in 20:78, where Pharaoh pursues with his soldiers and there covered them from the yamm what covered them. The Qur'an does not name the sea, and none of the commentaries fetched for this verse names it either.",
+            "bn": "ফিল ইয়াম্ম: সাগরে। তাবারী, কুরতুবী আর বাগাভী তিনজনই আল-ইয়াম্মের অর্থ করেন আল-বাহর, অর্থাৎ সাগর। শব্দটা আরবি কবিতায় কীভাবে চলে, তাবারী তা দেখিয়েছেন। যুর রুম্মার এক পঙক্তিতে বিস্তীর্ণ মরুভূমি আর রাতের আঁধারকে তুলনা করা হয়েছে এমন এক ইয়াম্মের সঙ্গে, যার কিনারে রোমানরা অচেনা ভাষায় কথা বলে। আরেকটি রাজায পঙক্তিতেও শব্দটা এসেছে। ২০:৭৮ আয়াতে শব্দটা আবার আসে: ফিরআউন তার সৈন্যদের নিয়ে পিছু নেয়, আর ইয়াম্ম থেকে যা তাদের ঢেকে ফেলার ছিল, তা-ই তাদের ঢেকে ফেলে। কুরআন সাগরটির নাম বলেনি, আর এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরেও নাম নেই।"
+          },
+          {
+            "en": "How the drowning happened is told elsewhere, and two commentators bring it in. Ibn Kathir: it was the sea that Allah parted for Musa (AS). He crossed it with the Children of Israel, Pharaoh and his soldiers came down into it on their trail, and when they were all inside, it closed over them and they drowned to the last man. As-Sa'di tells the night by quoting 26:53 to 26:66 in sequence: the command to set out by night, the gatherers sent through the cities, the scorn for a small band, Musa's (AS) reply that his Lord was with him, the sea split, and the others drowned.",
+            "bn": "ডুবে মরার ঘটনা কীভাবে ঘটেছিল, তা অন্য জায়গায় বলা আছে, আর দুজন তাফসীরকার সে বর্ণনা এখানে টেনে আনেন। ইবন কাসীর বলেন, এ সেই সাগর যা আল্লাহ মূসা (আঃ)-এর জন্য দুভাগ করে দিয়েছিলেন। তিনি বানী ইসরাঈলকে নিয়ে তা পার হন। ফিরআউন আর তার সৈন্যরা তাঁদের পিছু পিছু সাগরে নামে। যখন সবাই ভেতরে ঢুকে পড়ে, পানি তাদের উপর মিলে যায়, আর তাদের শেষ লোকটিও ডুবে মরে। সা'দী সেই রাতের কথা বলেন ২৬:৫৩ থেকে ২৬:৬৬ আয়াত পরপর উদ্ধৃত করে: রাতে রওনা হওয়ার নির্দেশ, শহরে শহরে লোক জড়ো করার জন্য পাঠানো ঘোষক, ছোট একটি দলকে তুচ্ছ করা, মূসা (আঃ)-এর জবাব যে তাঁর রব তাঁর সঙ্গে আছেন, সাগর দুভাগ হওয়া, আর অন্যদের ডুবে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Blow, or the Signs",
+          "bn": "শাস্তি নাকি নিদর্শন, কোনটি থেকে গাফেল"
+        },
+        "p": [
+          {
+            "en": "Wa kanu 'anha ghafilin. The pronoun -ha has to return to something, and there are two candidates. At-Tabari chooses the naqma: they were heedless of the punishment We brought down on them, unaware before it fell on them that it was about to fall. Al-Qurtubi gives the same as his first reading and explains how a pronoun can point to a noun the verse never uses: fa-ntaqamna indicates it. Al-Baghawi likewise: heedless of the naqma before it came down. On this reading the clause describes the hour before the end, people going about their lives with no sense that anything was near.",
+            "bn": "ওয়া কানূ আনহা গাফিলীন। 'হা' সর্বনামটা কোনো কিছুর দিকে ফিরতেই হবে, আর সম্ভাব্য উত্তর দুটি। তাবারী বেছে নেন নাকমা, অর্থাৎ শাস্তি: আমি তাদের উপর যে শাস্তি নামালাম, সে ব্যাপারে তারা গাফেল ছিল। শাস্তি নামার আগে তারা টেরই পায়নি যে তা নেমে আসছে। কুরতুবীর প্রথম ব্যাখ্যাও এটাই। আয়াতে নাকমা শব্দটা নেই, তবু সর্বনাম তার দিকে ফেরে কীভাবে, সেটাও তিনি বলে দেন: ফানতাকামনা ক্রিয়াটিই তার ইঙ্গিত দেয়। বাগাভীও একই কথা বলেন: নাকমা নামার আগে তারা তা থেকে গাফেল ছিল। এই পাঠে বাক্যাংশটি শেষের ঠিক আগের সময়ের ছবি আঁকে: মানুষ নিজের মতো দিন কাটাচ্ছে, কিছু যে কাছে এসে গেছে তার কোনো আঁচই নেই।"
+          },
+          {
+            "en": "The other candidate is ayatina, Our signs, the nearer noun. At-Tabari does not shut it out. If someone took the pronoun as referring to the signs, he says, and read the sentence as and they were turning away from them, treating their turning away as heedlessness since they did not accept them, that would be a valid way to take it. Al-Qurtubi records it under it is said: heedless of the signs, meaning they took no lesson from them, until they became like people unaware of them. Al-Baghawi, also under it is said: the meaning is, turning away from Our signs.",
+            "bn": "দ্বিতীয় সম্ভাবনা আয়াতিনা, আমার নিদর্শনসমূহ, যে শব্দটা সর্বনামের বেশি কাছে। তাবারী এটাকে বাদ দেন না। তিনি বলেন, কেউ যদি সর্বনামটাকে নিদর্শনের দিকে ফেরায় আর বাক্যটা পড়ে 'তারা সেগুলো থেকে মুখ ফিরিয়ে ছিল' অর্থে, যেহেতু তারা নিদর্শন কবুল করেনি তাই তাদের মুখ ফেরানোকেই গাফিলতি বলা হয়েছে, তাহলে সেটাও গ্রহণযোগ্য এক মত হবে। কুরতুবী 'বলা হয়' দিয়ে এ মত উল্লেখ করেন: নিদর্শনগুলোর ব্যাপারে গাফেল, মানে সেগুলো থেকে তারা কোনো শিক্ষা নেয়নি, শেষে এমন হয়ে গেল যেন সেগুলোর খবরই রাখে না। বাগাভীও 'বলা হয়' দিয়ে আনেন: অর্থ হল, আমার নিদর্শন থেকে মুখ ফিরিয়ে ছিল।"
+          },
+          {
+            "en": "Three commentators read only the signs. The Muyassar: they denied the miracles that appeared at the hands of Musa (AS) and were heedless of those miracles, and that heedlessness was the cause of the denial. As-Sa'di: because they denied Allah's signs and turned away from the truth those signs pointed to. Ibn Kathir's Arabic paraphrase also attaches the pronoun to the signs. So the division is real. At-Tabari, al-Qurtubi and al-Baghawi put the punishment first and allow the signs; the Muyassar, as-Sa'di and Ibn Kathir give the signs alone. No side is chosen here, and the two readings stand together in the verse.",
+            "bn": "তিনজন তাফসীরকার শুধু নিদর্শনের অর্থই নেন। মুয়াসসার বলে: মূসা (আঃ)-এর হাতে যে মুজিযাগুলো প্রকাশ পেয়েছিল, তারা সেগুলো মিথ্যা বলেছিল আর সেগুলোর ব্যাপারে গাফেল ছিল, আর সেই গাফিলতিই ছিল মিথ্যা বলার কারণ। সা'দী বলেন: কারণ তারা আল্লাহর নিদর্শন মিথ্যা বলেছিল আর সেগুলো যে সত্যের দিকে পথ দেখায়, তা থেকে মুখ ফিরিয়ে নিয়েছিল। ইবন কাসীরের আরবি ব্যাখ্যাও সর্বনামটিকে নিদর্শনের সঙ্গেই জোড়ে। তাই মতভেদটা সত্যিকারের। তাবারী, কুরতুবী আর বাগাভী শাস্তির অর্থ আগে রাখেন, নিদর্শনের অর্থও মেনে নেন। মুয়াসসার, সা'দী আর ইবন কাসীর শুধু নিদর্শনের অর্থ দেন। এখানে কোনো পক্ষ বেছে নেওয়া হচ্ছে না। দুটি পাঠই আয়াতের ভেতরে পাশাপাশি দাঁড়িয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Away on Purpose",
+          "bn": "জেনেশুনে চোখ ফিরিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "If the pronoun is the signs, a question follows. How is anyone heedless of locusts in the fields and blood in the water? Three of the commentators answer in the same direction: the heedlessness was not missing information. At-Tabari calls it turning away and not accepting. Al-Qurtubi says they became like the heedless, as though unaware, which grants that they were not literally unaware. As-Sa'di speaks of turning away from what the signs pointed to. The Muyassar goes a step further and reverses the order of the verse's two clauses: in its account the heedlessness came first and produced the denial, rather than following from it.",
+            "bn": "সর্বনাম যদি নিদর্শনের দিকে ফেরে, তাহলে প্রশ্ন ওঠে: ক্ষেতে পঙ্গপাল আর পানিতে রক্ত দেখেও কেউ গাফেল থাকে কীভাবে? তিনজন তাফসীরকারের জবাব একই দিকে যায়: এ গাফিলতি খবর না জানার গাফিলতি নয়। তাবারী একে বলেন মুখ ফিরিয়ে নেওয়া আর কবুল না করা। কুরতুবী বলেন, তারা গাফেলদের মতো হয়ে গিয়েছিল, যেন কিছুই জানে না। অর্থাৎ আক্ষরিক অর্থে তারা অজ্ঞ ছিল না। সা'দী বলেন, নিদর্শন যে সত্য দেখায় তা থেকে তারা মুখ ফিরিয়েছিল। মুয়াসসার আরও এক ধাপ এগোয়। আয়াতের দুই বাক্যাংশের ক্রম সে উল্টে দেয়: তার ব্যাখ্যায় গাফিলতি এসেছে আগে, আর সেটাই জন্ম দিয়েছে মিথ্যা বলার। মিথ্যা বলার ফল হিসেবে গাফিলতি আসেনি।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic paraphrase puts the point into a single word. Where the verse has ghafilin, heedless, he writes taghafulihim 'anha, their taghaful towards them, a verbal form that usually carries the sense of looking away from something while knowing it is there. He does not stop to comment on the change. The verse's closing clause also returns later in the surah: 7:146 ends with the same words about those who are arrogant in the land, because they denied Our signs and were heedless of them. The commentators on our verse do not draw on it; it is noted only as a repetition.",
+            "bn": "ইবন কাসীরের আরবি ব্যাখ্যা কথাটা একটি শব্দেই ধরে ফেলে। আয়াতে যেখানে আছে গাফিলীন, অর্থাৎ গাফেল, তিনি সেখানে লেখেন তাগাফুলিহিম আনহা। তাগাফুল শব্দের সাধারণ অর্থ, কোনো কিছু যে আছে তা জেনেও তার দিক থেকে চোখ সরিয়ে রাখা। শব্দ বদলের ব্যাপারে তিনি আলাদা কোনো মন্তব্য করেননি। আয়াতের শেষ বাক্যাংশটি এই সূরাতেই পরে আবার ফিরে আসে। ৭:১৪৬ আয়াত শেষ হয় হুবহু এই কথায়, যারা যমীনে অন্যায়ভাবে অহংকার করে তাদের সম্পর্কে: কারণ তারা আমার নিদর্শন মিথ্যা বলেছিল আর সেগুলোর ব্যাপারে গাফেল ছিল। আমাদের আয়াতের তাফসীরকারেরা এটা টেনে আনেননি। এখানে শুধু পুনরাবৃত্তিটুকু দেখানো হল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hadith, and No Licence",
+          "bn": "হাদীস নেই, ছাড়পত্রও নেই"
+        },
+        "p": [
+          {
+            "en": "None of the tafsir texts read for this verse attaches a hadith to it, so no narration is brought here. Nor do they give an occasion of revelation: the verse is narrative, part of the long account of Musa (AS) and Pharaoh that this surah tells in order. The Qur'an tells the same moment to its witnesses in 2:50: when We parted the sea for you, and saved you, and drowned the people of Pharaoh while you were looking on. The drowning is set down as something seen, and the people who saw it are reminded of it, which is a different use from the warning given in our verse.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি, তাই এখানে কোনো বর্ণনা আনা হচ্ছে না। শানে নুযূলও তারা দেয়নি। আয়াতটি কাহিনির অংশ, মূসা (আঃ) আর ফিরআউনের সেই দীর্ঘ বৃত্তান্তের, যা এই সূরা ধারাবাহিকভাবে বলে চলেছে। ২:৫০ আয়াতে কুরআন একই মুহূর্তের কথা বলে তার প্রত্যক্ষদর্শীদের উদ্দেশে: যখন আমি তোমাদের জন্য সাগর দুভাগ করলাম, তোমাদের বাঁচালাম, আর ফিরআউনের লোকদের ডুবিয়ে দিলাম, আর তোমরা চেয়ে চেয়ে দেখছিলে। সেখানে ডুবে মরার ঘটনাটা চোখে দেখা ঘটনা, আর যারা দেখেছিল তাদের তা মনে করিয়ে দেওয়া হচ্ছে। আমাদের আয়াতের সতর্কবার্তা থেকে এর ব্যবহার আলাদা।"
+          },
+          {
+            "en": "And this needs saying plainly. The verse describes what happened to Pharaoh and his people at a particular point in a particular story, after particular signs, on a judgement that belonged to Allah alone. It licenses nothing against any living person or community. No nation, no present-day people of Egypt and no group anyone dislikes takes on the role of Pharaoh's army by being compared to it. The heedlessness the verse names is a condition each reader is asked to look for first in himself, which is where the last section turns.",
+            "bn": "আর এ কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে নির্দিষ্ট এক কাহিনির নির্দিষ্ট এক মুহূর্তে, নির্দিষ্ট কিছু নিদর্শনের পরে, ফিরআউন আর তার লোকদের সঙ্গে কী ঘটেছিল। সে ফয়সালা ছিল একমাত্র আল্লাহর। আজকের কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো জাতি, আজকের মিসরের কোনো মানুষ, কিংবা কারও অপছন্দের কোনো দল, তুলনা টানলেই ফিরআউনের বাহিনীর জায়গায় বসে যায় না। আয়াত যে গাফিলতির কথা বলে, প্রত্যেক পাঠককে তা খুঁজতে বলা হয়েছে আগে নিজের ভেতরে। শেষ অংশ সেদিকেই যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions at the Water's Edge",
+          "bn": "পানির কিনারে কিছু প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's phrase about signs arriving in close succession, and the Muyassar's remark that heedlessness caused the denial, describe something that needs no sea to happen. 10:92 widens it beyond Pharaoh's people: and indeed, many among mankind are heedless of Our signs. An illness, a narrow escape, a death in the family, a debt unexpectedly paid: each can arrive as a sign and leave as an anecdote. The pattern of 7:134 and 7:135, a promise made in the hard hour and old habits resumed once it passed, is the ordinary shape that heedlessness takes, and it is far more common than any flood.",
+            "bn": "পরপর আসা নিদর্শন নিয়ে ইবন কাসীরের কথা, আর গাফিলতিই মিথ্যা বলার কারণ, মুয়াসসারের এই মন্তব্য, দুটোই এমন এক অবস্থার ছবি, যা ঘটতে সাগর লাগে না। ১০:৯২ আয়াত কথাটাকে ফিরআউনের লোকদের ছাড়িয়ে নিয়ে যায়: আর নিশ্চয়ই মানুষের অনেকেই আমার নিদর্শনের ব্যাপারে গাফেল। অসুখ, অল্পের জন্য বেঁচে যাওয়া, পরিবারে কারও মৃত্যু, হঠাৎ শোধ হয়ে যাওয়া ঋণ, এগুলোর প্রত্যেকটি আসতে পারে নিদর্শন হয়ে, আর চলে যেতে পারে নিছক গল্প হয়ে। ৭:১৩৪ ও ৭:১৩৫ আয়াতের ধরনটা হল, কঠিন সময়ে ওয়াদা করা আর সময় পার হলেই পুরনো অভ্যাসে ফিরে যাওয়া। গাফিলতি সাধারণত এই চেহারাতেই আসে, আর তা যেকোনো প্লাবনের চেয়ে অনেক বেশি চেনা।"
+          },
+          {
+            "en": "So the questions this verse leaves are practical. Which warnings have I heard so often that they no longer register as warnings? What did I promise Allah in a hard season, and did I keep it when the season changed? Do I feel secure only because nothing has fallen yet, which is the heedlessness at-Tabari describes? Or do I see the signs and refuse to let them mean anything, which is the kind the Muyassar describes? Whichever reading fits me, the remedy is the same: to take a sign as a sign while there is still time to answer it.",
+            "bn": "তাই এ আয়াত যে প্রশ্নগুলো রেখে যায়, সেগুলো একেবারে বাস্তব। কোন সতর্কবার্তা এত বেশি শুনেছি যে এখন আর তা সতর্কবার্তা বলে মনে হয় না? কঠিন সময়ে আল্লাহর কাছে কী ওয়াদা করেছিলাম, আর সময় বদলানোর পর তা কি রেখেছি? কিছু এখনো নেমে আসেনি বলেই কি নিজেকে নিরাপদ ভাবছি? তাবারী এই গাফিলতির কথাই বলেন। নাকি নিদর্শন দেখেও সেগুলোকে কোনো অর্থ বহন করতে দিচ্ছি না? মুয়াসসার বলে এই গাফিলতির কথা। আমার বেলায় যে পাঠই খাটুক, প্রতিকার একই: জবাব দেওয়ার সময় থাকতে থাকতেই নিদর্শনকে নিদর্শন হিসেবে গ্রহণ করা।"
+          }
+        ]
+      }
+    ]
+  },
   "7:137": {
     "sections": [
       {

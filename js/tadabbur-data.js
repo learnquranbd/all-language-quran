@@ -44039,6 +44039,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn back to Allah as soon as you slip, with regret, leaving the act and resolving not to return, and call no sin too great: after repentance your Lord is Forgiving, Merciful.",
     "lessonBn": "পা পিছলালেই আল্লাহর দিকে ফিরে আসুন: আফসোস করুন, কাজটা ছাড়ুন, আর না ফেরার সংকল্প করুন। কোনো গুনাহকে বেশি বড় ভাববেন না। তওবার পর আপনার রব ক্ষমাশীল, দয়ালু।"
+  },
+  "7:136": {
+    "reflectionEn": "After the flood, the locusts and the blood, after a promise made in fear and broken in relief, the account closes in eleven Arabic words. The sea took them, and the verse gives two reasons: they denied the signs, and they were heedless of them. Heedless is a strange word for people who had seen so much. Some read it as heedless of the punishment, sure it would never fall; others as heedless of the signs, looking straight at them without letting them mean anything. Both describe me more often than I would like. A warning arrives, I ask for relief, relief comes, and I go back to what I was doing. Which signs in my life have I seen clearly and still not taken in?",
+    "reflectionBn": "প্লাবন, পঙ্গপাল আর রক্তের পর, ভয়ের মুহূর্তে দেওয়া আর স্বস্তি ফিরতেই ভেঙে ফেলা প্রতিশ্রুতির পর, পুরো হিসাবটা শেষ হয় আরবির এগারোটি শব্দে। সাগর তাদের গ্রাস করে নিল। আয়াত কারণ দেখায় দুটি: তারা নিদর্শনগুলো মিথ্যা বলেছিল, আর সেগুলোর ব্যাপারে ছিল গাফেল। এত কিছু চোখে দেখার পরও গাফেল, শব্দটা খটকা লাগায়। কেউ পড়েন এভাবে: তারা শাস্তির ব্যাপারে গাফেল ছিল, ভেবেছিল তা কখনো আসবে না। কেউ পড়েন: নিদর্শনের ব্যাপারেই গাফেল ছিল, চোখের সামনে দেখেও সেগুলোকে কোনো অর্থ বহন করতে দেয়নি। দুটো ছবিতেই আমি নিজেকে যতটা চাই তার চেয়ে বেশি দেখতে পাই। সতর্কবার্তা আসে, আমি মুক্তি চাই, মুক্তি আসে, আর আমি আগের কাজে ফিরে যাই। আমার জীবনের কোন নিদর্শনগুলো আমি স্পষ্ট দেখেও ভেতরে নিইনি?",
+    "pointsEn": [
+      "The last time a hardship lifted from me, how long was it before I was living exactly as I had lived before it came?",
+      "Is there a warning I have heard so often that it no longer reaches me as a warning at all?",
+      "What do I look at every day without letting it tell me anything about Allah?",
+      "Did I make a promise to Allah in a hard hour and let it drop quietly once the hour had passed?",
+      "Do I feel safe from consequences only because they have not arrived yet?"
+    ],
+    "pointsBn": [
+      "শেষবার কোনো বিপদ কেটে যাওয়ার পর কতদিন লেগেছিল আমার আগের মতো জীবনে পুরোপুরি ফিরে যেতে?",
+      "এমন কোনো সতর্কবার্তা কি আছে, যা এত বেশি শুনেছি যে এখন আর সতর্কবার্তা হিসেবে কানেই পৌঁছায় না?",
+      "রোজ কী কী চোখে দেখি, অথচ সেগুলোকে আল্লাহর ব্যাপারে আমাকে কিছুই বলতে দিই না?",
+      "কঠিন সময়ে আল্লাহর কাছে কোনো ওয়াদা করে সময়টা পার হতেই কি চুপচাপ তা ছেড়ে দিয়েছি?",
+      "পরিণাম এখনো আসেনি বলেই কি নিজেকে তা থেকে নিরাপদ মনে করছি?"
+    ],
+    "lessonEn": "Heedlessness is not innocence: a sign seen and left unheeded still counts. Let every warning and every relief turn you back to Allah before the last one comes.",
+    "lessonBn": "গাফিলতি মানে নির্দোষ থাকা নয়: দেখেও যে নিদর্শন উপেক্ষা করা হয়, তার হিসাব থেকেই যায়। শেষটা আসার আগেই প্রতিটি সতর্কবার্তা আর প্রতিটি স্বস্তি যেন আপনাকে আল্লাহর দিকে ফিরিয়ে দেয়।"
   }
 };
 
