@@ -50351,6 +50351,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The words no devil could overhear lie open in your hands. Do not leave what was so carefully guarded unheard; give it your first and fullest attention.",
     "lessonBn": "যে কথা কোনো শয়তান আড়ি পেতেও শুনতে পায়নি, তা আজ আপনার হাতে খোলা। এত যত্নে আগলে রাখা জিনিসকে না শুনে ফেলে রাখবেন না, একে দিন আপনার প্রথম ও পূর্ণ মনোযোগ।"
+  },
+  "26:197": {
+    "reflectionEn": "The verse before this one says the Qur'an is already in the scriptures of earlier peoples. This one turns to those who rejected it with a question that carries its own answer: is it not a sign for them that the learned among the Children of Israel know it? Those learned men were the very people they used to consult about religion. Now the witness they trusted pointed somewhere they did not want to go, and they walked past it. The verse describes them and passes no verdict on anyone living. But its question reaches me. Do I honour knowledge only while it agrees with me? And when what I myself know points to the truth, do I follow it, or look away?",
+    "reflectionBn": "এর আগের আয়াত বলেছে, কুরআনের কথা আগের যুগের কিতাবগুলোতেও আছে। এ আয়াত অস্বীকারকারীদের সামনে এমন এক প্রশ্ন রাখে, যার জবাব প্রশ্নের ভেতরেই: বনী ইসরাঈলের আলেমরা যে এটা জানেন, এটা কি তাদের জন্য নিদর্শন নয়? দ্বীনের ব্যাপারে এরা তো এই আলেমদের কাছেই জিজ্ঞেস করতে যেত। অথচ যে সাক্ষীর উপর তাদের এত ভরসা, সে যখন এমন দিকে ইশারা করল যেদিকে যেতে মন চায় না, তারা পাশ কাটিয়ে চলে গেল। আয়াতটি তাদের কথাই বলে, আজকের কোনো মানুষের উপর রায় দেয় না। কিন্তু প্রশ্নটা আমার কাছেও এসে পৌঁছায়। জ্ঞান যতক্ষণ আমার পক্ষে কথা বলে, ততক্ষণই কি আমি তার কদর করি? আর আমার নিজের জানা যখন সত্যের দিকে দেখায়, আমি কি সেদিকে হাঁটি, নাকি চোখ ফিরিয়ে নিই?",
+    "pointsEn": [
+      "Whose judgement do I trust in matters of faith, and would I still accept it if it told me something I did not want to hear?",
+      "Have I ever set aside clear evidence because of where it came from or who was carrying it?",
+      "When I am unsure about something, do I go to people who truly know, or settle it first and then look for someone to agree with me?",
+      "What do I know to be true that I have kept quiet about because saying it would cost me?",
+      "When my own knowledge points me somewhere, what holds me back from following it: my circle, my comfort, or my pride?"
+    ],
+    "pointsBn": [
+      "দ্বীনের ব্যাপারে আমি কার কথায় ভরসা করি? সে যদি এমন কিছু বলে যা আমি শুনতে চাই না, তখনো কি তার কথা মানব?",
+      "প্রমাণ কোথা থেকে এল বা কে নিয়ে এল, শুধু এ কারণে কি কখনো স্পষ্ট প্রমাণ সরিয়ে রেখেছি?",
+      "কোনো বিষয়ে সংশয় হলে আমি কি সত্যিই যাঁরা জানেন তাঁদের কাছে যাই? নাকি আগে নিজেই সিদ্ধান্ত নিয়ে পরে সায় দেওয়ার লোক খুঁজি?",
+      "কোন সত্য আমি জানি, অথচ বললে নিজের ক্ষতি হবে বলে চুপ করে আছি?",
+      "আমার নিজের জ্ঞান যখন কোনো দিকে দেখায়, সেদিকে যেতে আমাকে কী আটকে রাখে: চারপাশের মানুষ, নিজের আরাম, নাকি অহংকার?"
+    ],
+    "lessonEn": "Truth does not wait for your side's approval. Weigh a claim by the knowledge behind it, and when your own knowledge points to the truth, follow it.",
+    "lessonBn": "সত্য আপনার দলের সম্মতির অপেক্ষায় বসে থাকে না। কোনো দাবিকে মাপুন তার পেছনের জ্ঞান দিয়ে, আর নিজের জ্ঞান যখন সত্যের দিকে দেখায়, সেদিকেই চলুন।"
   }
 };
 

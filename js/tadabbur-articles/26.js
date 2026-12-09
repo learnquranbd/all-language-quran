@@ -13783,6 +13783,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:197": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Expecting No Reply",
+          "bn": "জবাবের অপেক্ষা নেই যে প্রশ্নে"
+        },
+        "p": [
+          {
+            "en": "A-wa-lam yakun lahum ayatan an ya'lamahu 'ulama'u bani Isra'il: was it not a sign for them that the scholars of the Children of Israel know it? Nine Arabic words, shaped as a question that expects no reply. It follows straight on from 26:196, and indeed it is in the scriptures of the earlier peoples. That verse said where the Qur'an was already present; this verse points to living people who could confirm it, and asks why that was not enough for those who turned away.",
+            "bn": "আওয়া লাম ইয়াকুন লাহুম আয়াতান আন ইয়া'লামাহু উলামাউ বানী ইসরাঈল: বনী ইসরাঈলের আলেমরা যে এটা জানেন, এটা কি তাদের জন্য নিদর্শন নয়? আরবিতে মোট নয়টি শব্দ, আর গড়নটা এমন প্রশ্নের, যার জবাব কেউ আশা করে না। আয়াতটি এসেছে ঠিক ২৬:১৯৬-এর পরে: আর নিশ্চয়ই তা আগের যুগের লোকদের কিতাবসমূহে আছে। সে আয়াত জানিয়েছিল, কুরআনের কথা আগে থেকেই কোথায় আছে। এ আয়াত দেখিয়ে দেয় জীবিত কিছু মানুষকে, যাঁরা তা নিশ্চিত করতে পারতেন। তারপর জানতে চায়, যারা মুখ ফিরিয়ে নিল, তাদের জন্য এটুকু কেন যথেষ্ট হলো না।"
+          },
+          {
+            "en": "Ibn Kathir unfolds the question this way: is it not enough for them, as a truthful witness to that, that the scholars of the Children of Israel find the mention of this Qur'an in the books they study? The Muyassar asks in nearly the same terms: does it not suffice these people, as proof that you are Allah's Messenger and that the Qur'an is true, that the scholars of the Children of Israel know this to be sound? Both turn the word ayah, sign, into a question of sufficiency.",
+            "bn": "ইবন কাসীর প্রশ্নটা খুলে বলেন এভাবে: এর পক্ষে সত্যবাদী সাক্ষী হিসেবে কি এটুকুই তাদের জন্য যথেষ্ট নয় যে, বনী ইসরাঈলের আলেমরা যেসব কিতাব পড়েন, তাতে এই কুরআনের উল্লেখ তাঁরা খুঁজে পান? মুয়াসসারও প্রায় একই কথায় জিজ্ঞেস করে: আপনি যে আল্লাহর রাসূল আর কুরআন যে সত্য, এর প্রমাণ হিসেবে কি এদের জন্য এটুকু যথেষ্ট নয় যে, বনী ইসরাঈলের আলেমরা এর সত্যতা জানেন? দুজনেই আয়াত, অর্থাৎ নিদর্শন শব্দটিকে যথেষ্ট হওয়ার প্রশ্নে পরিণত করেন।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi record two readings of the opening: Ibn 'Amir's a-wa-lam takun lahum ayatun, with ayah as the subject of the verb, and the other readers' yakun ... ayatan, with ayah as its predicate and the scholars' knowing as its subject; al-Qurtubi adds 'Asim al-Jahdari's an ta'lamahu. In every version the sign is the same thing: what the scholars knew.",
+            "bn": "কুরতুবী ও বাগাভী আয়াতের শুরুর অংশে দুটি কিরাআত উল্লেখ করেন। ইবন আমির পড়েছেন আওয়া লাম তাকুন লাহুম আয়াতুন, এতে আয়াত হয় ক্রিয়ার কর্তা। বাকি কারীরা পড়েছেন ইয়াকুন ... আয়াতান, এতে আলেমদের জানাটা কর্তা আর আয়াত তার বিধেয়। কুরতুবী আরও জানান, আসিম আল-জাহদারী পড়েছেন আন তা'লামাহু। সব পাঠেই নিদর্শন একটাই: আলেমরা যা জানতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Learned Recognised",
+          "bn": "আলেমরা যা চিনেছিলেন"
+        },
+        "p": [
+          {
+            "en": "The verb's object is a single suffix, -hu, it, and the commentators fill it in differently. At-Tabari paraphrases: was it not, for those who turn away from the reminder of your Lord that comes to you, O Muhammad, an indication that you are the Messenger of the Lord of the worlds, that the scholars of the Children of Israel know the reality and soundness of that? As-Sa'di makes it a sign of the Qur'an's soundness and of its being from Allah. Ibn Jurayj, in at-Tabari, glosses the verb itself: ya'lamahu is ya'rifuhu, recognises it.",
+            "bn": "ক্রিয়াটির কর্ম একটি মাত্র সর্বনাম, -হু, অর্থাৎ তা। তাফসীরকারেরা এর অর্থ ভরেন ভিন্ন ভিন্নভাবে। তাবারীর ব্যাখ্যা এরকম: হে মুহাম্মাদ, আপনার রবের কাছ থেকে আপনার কাছে যে উপদেশ আসে, তা থেকে যারা মুখ ফিরিয়ে নেয়, তাদের জন্য কি এটা প্রমাণ নয় যে আপনি জগতসমূহের রবের রাসূল? প্রমাণটা হলো, বনী ইসরাঈলের আলেমরা এর বাস্তবতা ও সত্যতা জানেন। সা'দী একে বানান কুরআনের সত্যতার এবং তা আল্লাহর কাছ থেকে আসার নিদর্শন। তাবারীতে ইবন জুরাইজ ক্রিয়াটিরই ব্যাখ্যা দেন: ইয়া'লামাহু মানে ইয়া'রিফুহু, অর্থাৎ তাঁরা একে চেনেন।"
+          },
+          {
+            "en": "Ibn Kathir ties the pronoun to the book: the mention of this Qur'an in the scriptures they study. Al-Baghawi ties it to the person: an ya'lamahu, he says, means that they know Muhammad ﷺ. Yet Ibn Kathir himself moves in his next line from the Qur'an's mention to what the upright among them acknowledged of the description of Muhammad ﷺ, his sending and his community. A book that describes a prophet and a prophet whom a book describes are one fact seen from two sides.",
+            "bn": "ইবন কাসীর সর্বনামটিকে কিতাবের সঙ্গে জোড়েন: তাঁদের পড়া কিতাবে এই কুরআনের উল্লেখ। বাগাভী জোড়েন ব্যক্তির সঙ্গে। তাঁর মতে আন ইয়া'লামাহু মানে, তাঁরা মুহাম্মাদ ﷺ-কে জানেন। তবে ইবন কাসীর নিজেই পরের বাক্যে কুরআনের উল্লেখ থেকে চলে যান মুহাম্মাদ ﷺ-এর গুণাবলি, তাঁর আগমন ও তাঁর উম্মতের বর্ণনায়, যা তাঁদের ন্যায়নিষ্ঠ লোকেরা স্বীকার করতেন। যে কিতাব এক নবীর বর্ণনা দেয়, আর যে নবীর বর্ণনা এক কিতাবে আছে, দুটো আসলে একই সত্য, শুধু দুই দিক থেকে দেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Salam and Those Like Him",
+          "bn": "ইবন সালাম ও তাঁর মতো যাঁরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own paraphrase leaves the scholars unnamed. He then records, under qila, it has been said, that those meant here are 'Abdullah ibn Salam (RA) and those like him among the Children of Israel who had believed in the Messenger of Allah ﷺ in his time. His first report for this is from Ibn 'Abbas (RA), through the family chain of Muhammad ibn Sa'd: 'Abdullah ibn Salam was of the scholars of the Children of Israel and of their best, and he believed in the Book of Muhammad ﷺ.",
+            "bn": "তাবারীর নিজের ব্যাখ্যায় আলেমদের কারও নাম নেই। এরপর তিনি 'কীলা', অর্থাৎ 'বলা হয়েছে' বলে উল্লেখ করেন যে, এখানে উদ্দেশ্য আবদুল্লাহ ইবন সালাম (রাঃ) এবং বনী ইসরাঈলের মধ্যে তাঁর মতো যাঁরা রাসূলুল্লাহ ﷺ-এর যুগে তাঁর উপর ঈমান এনেছিলেন। এর পক্ষে তাঁর প্রথম বর্ণনা ইবন আব্বাস (রাঃ) থেকে, মুহাম্মাদ ইবন সা'দের পারিবারিক সনদে: আবদুল্লাহ ইবন সালাম ছিলেন বনী ইসরাঈলের আলেমদের একজন, তাঁদের শ্রেষ্ঠদের একজন, আর তিনি মুহাম্মাদ ﷺ-এর কিতাবের উপর ঈমান আনেন।"
+          },
+          {
+            "en": "Mujahid says the same through two chains in at-Tabari: 'Abdullah ibn Salam and others of their scholars. The Muyassar names him as one of those among them who believed. Al-Baghawi says the scholars of the Children of Israel used to report that his mention was in their books, and names them as 'Abdullah ibn Salam and his companions. He also relays from 'Atiyya that they were five: 'Abdullah ibn Salam, Ibn Yamin, Tha'laba, Asad and Usayd. Nothing is built on that list.",
+            "bn": "তাবারীতে মুজাহিদ দুটি সনদে একই কথা বলেন: আবদুল্লাহ ইবন সালাম এবং তাঁদের অন্য আলেমরা। মুয়াসসারও তাঁর নাম নেয়, তাঁদের মধ্যে যাঁরা ঈমান এনেছিলেন তাঁদের একজন হিসেবে। বাগাভী বলেন, বনী ইসরাঈলের আলেমরা জানাতেন যে তাঁদের কিতাবে তাঁর উল্লেখ আছে, আর তাঁরা হলেন আবদুল্লাহ ইবন সালাম ও তাঁর সঙ্গীরা। আতিয়্যা থেকে তিনি আরও জানান, তাঁরা ছিলেন পাঁচজন: আবদুল্লাহ ইবন সালাম, ইবন ইয়ামীন, সা'লাবা, আসাদ ও উসাইদ। এ তালিকার উপর কিছু গড়া হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir describes the scholars by a quality rather than a list: al-'udul, the upright among them, who acknowledge what is in their hands of the description of Muhammad ﷺ, his sending and his community, as was reported by those of them who believed, such as 'Abdullah ibn Salam and Salman al-Farisi (RA), about those of them they met and their like. Al-Qurtubi's report from Mujahid also names 'Abdullah ibn Salam, Salman and others who embraced Islam. Salman's place in the list is theirs; the verse itself speaks of the scholars of the Children of Israel.",
+            "bn": "ইবন কাসীর আলেমদের পরিচয় দেন তালিকা দিয়ে নয়, একটি গুণ দিয়ে: আল-উদূল, অর্থাৎ তাঁদের মধ্যকার ন্যায়নিষ্ঠ লোকেরা। নিজেদের হাতে থাকা কিতাবে মুহাম্মাদ ﷺ-এর গুণাবলি, তাঁর আগমন ও তাঁর উম্মতের যে বর্ণনা আছে, তাঁরা তা স্বীকার করেন। তাঁদের মধ্যে যাঁরা ঈমান এনেছিলেন, যেমন আবদুল্লাহ ইবন সালাম ও সালমান ফারসী (রাঃ), তাঁরা নিজেদের দেখা লোকজন ও তাদের মতো অন্যদের সম্পর্কে এ কথাই জানিয়েছেন। কুরতুবীতে মুজাহিদের বর্ণনাতেও নাম আসে আবদুল্লাহ ইবন সালাম, সালমান এবং ইসলাম গ্রহণকারী আরও কয়েকজনের। তালিকায় সালমানকে রাখা তাঁদের কাজ। আয়াত নিজে কথা বলে বনী ইসরাঈলের আলেমদের নিয়ে।"
+          },
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith to it. A general narration, not tied to this verse, shows how Ibn Salam stood among his own people. In Sahih al-Bukhari (3329), Anas reports that Ibn Salam came to the Prophet ﷺ after his arrival in Madinah and testified that he was the Messenger of Allah. Asked about him before they knew this, his people answered: \"He is the most learned person amongst us, and the best amongst us, and the son of the best amongst us.\"",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, দেখায় নিজের লোকদের মধ্যে ইবন সালামের অবস্থান কেমন ছিল। সহীহ বুখারীতে (৩৩২৯) আনাস জানান, নবী ﷺ মদীনায় আসার পর ইবন সালাম তাঁর কাছে আসেন এবং সাক্ষ্য দেন যে তিনি আল্লাহর রাসূল। এ খবর জানার আগে তাঁর লোকদের কাছে তাঁর সম্পর্কে জিজ্ঞেস করা হলে তারা বলে: \"তিনি আমাদের মধ্যে সবচেয়ে বড় আলেম, আমাদের মধ্যে সর্বশ্রেষ্ঠ এবং আমাদের সর্বশ্রেষ্ঠ ব্যক্তির সন্তান।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Anyone Who Knew Their Books",
+          "bn": "তাদের কিতাব যে-ই জানত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a second line of reading. After Mujahid's names, he relays from Ibn 'Abbas a report that the people of Makkah sent to the Jews of Madinah to ask about Muhammad ﷺ, and that the reply concerned his description in the Torah. Al-Baghawi carries the same report and adds that it was a sign of his truthfulness. Neither gives a chain for it, so it is only mentioned here, and nothing rests on it.",
+            "bn": "কুরতুবী ব্যাখ্যার আরেকটি ধারা উল্লেখ করেন। মুজাহিদের দেওয়া নামগুলোর পর তিনি ইবন আব্বাস থেকে একটি বর্ণনা আনেন: মক্কার লোকেরা মুহাম্মাদ ﷺ সম্পর্কে জানতে মদীনার ইহুদিদের কাছে লোক পাঠিয়েছিল, আর জবাবটা ছিল তাওরাতে তাঁর বর্ণনা নিয়ে। বাগাভীও একই বর্ণনা আনেন এবং যোগ করেন, এটা ছিল তাঁর সত্যবাদিতার নিদর্শন। দুজনের কেউই এর সনদ দেননি। তাই বর্ণনাটি এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Al-Qurtubi then draws the point that matters. On this view, he says, the word 'ulama' refers to everyone who had knowledge of their books, whether he embraced Islam or not. So the phrase is read two ways. On the first, the scholars are those who believed and said openly what they knew. On the second, the word covers anyone who knew those books, including people who never followed what they knew. Al-Qurtubi sets both down, and this article leaves them side by side as well.",
+            "bn": "এরপর কুরতুবী আসল কথাটা বের করেন। তাঁর মতে এই মত অনুযায়ী উলামা শব্দটি তাদের কিতাব সম্পর্কে জ্ঞান রাখত এমন সবাইকে বোঝায়, সে ইসলাম গ্রহণ করুক বা না করুক। ফলে শব্দটির দুটি পাঠ দাঁড়ায়। প্রথম মতে আলেম তাঁরা, যাঁরা ঈমান এনেছিলেন এবং যা জানতেন তা প্রকাশ্যে বলেছিলেন। দ্বিতীয় মতে শব্দটির মধ্যে পড়ে সেসব কিতাব জানত এমন যে কেউ, এমনকি যারা নিজের জানা অনুযায়ী কখনো চলেনি তারাও। কুরতুবী দুটি মতই লিখে রেখেছেন, আর এ প্রবন্ধও দুটিকে পাশাপাশি রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Their Witness Counted",
+          "bn": "তাঁদের সাক্ষ্যের ওজন কোথায়"
+        },
+        "p": [
+          {
+            "en": "Why should the knowledge of another community count against the polytheists at all? Al-Qurtubi answers directly. The testimony of the People of the Book became a proof against them, he says, because they used to refer to the People of the Book in matters of religion, since knowledge was presumed of them. The argument meets the deniers on ground they had already chosen: it calls as witness an authority they themselves had long consulted.",
+            "bn": "অন্য এক সম্প্রদায়ের জ্ঞান মুশরিকদের বিরুদ্ধে প্রমাণ হবে কেন? কুরতুবী সরাসরি জবাব দেন। আহলে কিতাবের সাক্ষ্য মুশরিকদের বিরুদ্ধে প্রমাণ হয়ে দাঁড়িয়েছিল, কারণ দ্বীনের নানা বিষয়ে তারা আহলে কিতাবের কাছেই ফিরে যেত। ধরে নেওয়া হতো, জ্ঞান তাঁদের কাছে আছে। যুক্তিটা তাই অস্বীকারকারীদের নিজেদের বেছে নেওয়া মাঠেই তাদের মুখোমুখি হয়। যাঁদের কাছে তারা বরাবর পরামর্শ নিতে যেত, তাঁদেরকেই সাক্ষী হিসেবে দাঁড় করায়।"
+          },
+          {
+            "en": "As-Sa'di widens this into a principle. The scholars of the Children of Israel, he says, were those in whom knowledge had come to rest, who had become the most knowing of people, the people of that field. In anything over which doubt arises, one refers to those with expertise and understanding, and their word then stands as proof against others. His example comes from earlier in this surah: the sorcerers, masters of their craft, recognised that the miracle of Musa (AS) was true and was not magic, as 26:46 to 26:48 tell.",
+            "bn": "সা'দী এ কথাকে একটি নীতিতে রূপ দেন। তাঁর মতে বনী ইসরাঈলের আলেমদের কাছে জ্ঞান এসে পৌঁছেছিল, তাঁরা হয়ে উঠেছিলেন মানুষের মধ্যে সবচেয়ে জ্ঞানী, এ বিষয়ের বিশেষজ্ঞ। যে কোনো বিষয়ে সংশয় দেখা দিলে ফিরে যেতে হয় অভিজ্ঞ ও বোদ্ধা লোকদের কাছে, তখন তাঁদের কথাই অন্যদের বিরুদ্ধে প্রমাণ। তাঁর উদাহরণ এই সূরারই আগের অংশ থেকে। জাদুবিদ্যায় পাকা জাদুকরেরা চিনে ফেলেছিল যে মূসা (আঃ)-এর মু'জিযা সত্য, তা জাদু নয়। ২৬:৪৬ থেকে ২৬:৪৮ আয়াতে সে ঘটনা আছে।"
+          },
+          {
+            "en": "He ends with the sentence that carries the argument: after this, the words of the ignorant are not to be heeded. Those who know a field best are the hardest to deceive within it, so when they bear witness, objections from people who know less lose their weight. That is the position the verse describes: the denial was being kept up against the recognition of those best placed to judge.",
+            "bn": "তিনি শেষ করেন এমন এক বাক্যে, যার উপর পুরো যুক্তিটা দাঁড়িয়ে: এরপর অজ্ঞদের কথায় আর কান দেওয়ার কিছু নেই। যে বিষয় যিনি সবচেয়ে ভালো জানেন, সে বিষয়ে তাঁকে ধোঁকা দেওয়া সবচেয়ে কঠিন। তাই তাঁরা যখন সাক্ষ্য দেন, কম জানা লোকদের আপত্তি ওজন হারায়। আয়াতটি ঠিক এ অবস্থার কথাই বলে। বিচারের জন্য যাঁরা সবচেয়ে উপযুক্ত, তাঁরা সত্যটা চিনেছিলেন, অথচ অস্বীকারকারীরা তবুও অস্বীকার আঁকড়ে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Sign Was It?",
+          "bn": "নিদর্শনটা কার জন্য?"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators fetched here make the sign one for the deniers. At-Tabari's paraphrase speaks of those who turn away, and al-Baghawi of these who reject. Qatada, in at-Tabari, hears the verse another way: was it not a sign for the Prophet, a mark, that the scholars of the Children of Israel knew that they used to find him written with them? On that reading the sign is addressed to the Prophet ﷺ himself rather than to those who opposed him.",
+            "bn": "এখানে দেখা বেশির ভাগ তাফসীর নিদর্শনটিকে অস্বীকারকারীদের জন্য ধরে। তাবারীর ব্যাখ্যায় আছে মুখ ফিরিয়ে নেওয়া লোকদের কথা, বাগাভীর ব্যাখ্যায় অস্বীকারকারী এই লোকদের কথা। তাবারীতে কাতাদা আয়াতটি শোনেন অন্যভাবে: নবীর জন্য কি এটা নিদর্শন, একটা আলামত ছিল না যে, বনী ইসরাঈলের আলেমরা জানতেন, তাঁরা নিজেদের কাছে তাঁকে লিখিত পান? এ ব্যাখ্যায় নিদর্শনটা খোদ নবী ﷺ-এর উদ্দেশে, তাঁর বিরোধীদের উদ্দেশে নয়।"
+          },
+          {
+            "en": "Ibn Kathir supports what they found in their books with 7:157, which speaks of those who follow the Messenger, the unlettered Prophet, whom they find written with them in the Torah and the Injil. In his note on the verse just before, 26:196, he also cites 61:6, where 'Isa (AS) gives the good news of a messenger to come after him whose name is Ahmad. What this verse adds is that the recognition lived in people, and not only on pages.",
+            "bn": "তাঁদের কিতাবে তাঁরা যা পেতেন, ইবন কাসীর তার সমর্থনে আনেন ৭:১৫৭। সেখানে বলা হয়েছে তাদের কথা, যারা সেই রাসূল, উম্মী নবীর অনুসরণ করে, যাঁকে তারা নিজেদের কাছে তাওরাত ও ইনজীলে লিখিত পায়। ঠিক আগের আয়াত ২৬:১৯৬-এর আলোচনায় তিনি ৬১:৬-ও উল্লেখ করেন, যেখানে ঈসা (আঃ) তাঁর পরে আসা এক রাসূলের সুসংবাদ দেন, যাঁর নাম আহমাদ। এ আয়াত নতুন যা যোগ করে তা হলো, এই চেনা শুধু কাগজের পাতায় ছিল না, ছিল জীবিত মানুষের মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Any Community",
+          "bn": "কোনো জাতির উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "One limit needs stating plainly. The verse describes what the text describes: that the scholars of the Children of Israel knew it, and, in the reports, that some of them believed. It licenses nothing for or against any Jewish community or person today. It makes no claim about any modern state, people or political cause, and it gives no one a warrant to treat a living person as a witness, for or against, because of the community he was born into.",
+            "bn": "একটি সীমা সোজাসুজি বলে রাখা দরকার। আয়াতটি শুধু তা-ই বর্ণনা করে, যা এর ভাষায় আছে: বনী ইসরাঈলের আলেমরা এটা জানতেন, আর বর্ণনাগুলো অনুযায়ী তাঁদের কেউ কেউ ঈমান এনেছিলেন। আজকের কোনো ইহুদি সম্প্রদায় বা ব্যক্তির পক্ষে কিংবা বিপক্ষে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো আধুনিক রাষ্ট্র, জাতি বা রাজনৈতিক উদ্দেশ্য নিয়েও এটি কিছু বলে না। কেউ কোন সম্প্রদায়ে জন্মেছে, শুধু সে কারণে কোনো জীবিত মানুষকে পক্ষে বা বিপক্ষে সাক্ষী বানানোর অধিকারও এ আয়াত কাউকে দেয় না।"
+          },
+          {
+            "en": "Nor is the question put to the scholars. At-Tabari's paraphrase directs it at those who turn away from the reminder, and what the commentators say of the scholars concerns the worth of their testimony and those who acted on it: Ibn 'Abbas joins Ibn Salam's being of their best to his believing. The test the verse draws out, honesty with what one knows, belongs to every reader of every scripture, and to Muslims first of all.",
+            "bn": "প্রশ্নটা আলেমদের দিকেও ছোড়া হয়নি। তাবারীর ব্যাখ্যায় প্রশ্নের লক্ষ্য তারা, যারা উপদেশ থেকে মুখ ফিরিয়ে নেয়। আলেমদের নিয়ে তাফসীরকারেরা যা বলেন, তা তাঁদের সাক্ষ্যের মূল্য আর যাঁরা সে অনুযায়ী চলেছিলেন তাঁদের নিয়ে। ইবন আব্বাস ইবন সালামের শ্রেষ্ঠদের একজন হওয়াকে জুড়ে দেন তাঁর ঈমান আনার সঙ্গে। আয়াতটি যে পরীক্ষা সামনে আনে, তা নিজের জানার প্রতি সৎ থাকার পরীক্ষা। এ পরীক্ষা প্রতিটি কিতাবের প্রতিটি পাঠকের, আর সবার আগে মুসলমানদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Testimony Against Our Wishes",
+          "bn": "মনের বিরুদ্ধে যাওয়া সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "The verse holds up a mirror to a common habit. The deniers deferred to the People of the Book on religion, as al-Qurtubi notes, yet that knowledge was not enough for them once it pointed where they did not want to go. Most of us know the pattern: we quote the expert who supports us and find reasons to doubt whoever does not. If you would consult someone on a matter, his word on that matter does not lose its weight because it goes against you.",
+            "bn": "আয়াতটি আমাদের এক চেনা অভ্যাসের সামনে আয়না ধরে। কুরতুবী যেমন বলেন, দ্বীনের ব্যাপারে অস্বীকারকারীরা আহলে কিতাবের কথাকে গুরুত্ব দিত। অথচ সে জ্ঞান যখন এমন দিকে দেখাল যেদিকে তারা যেতে চায় না, তখন তা আর তাদের জন্য যথেষ্ট হলো না। এ ছক আমাদের অনেকেরই চেনা। যে বিশেষজ্ঞ আমাদের পক্ষে, তাঁর কথা উদ্ধৃত করি, আর যিনি বিপক্ষে, তাঁকে সন্দেহ করার কারণ খুঁজি। যে বিষয়ে আপনি কারও পরামর্শ নিতেন, সে বিষয়ে তাঁর কথা আপনার বিপক্ষে গেলেই ওজন হারায় না।"
+          },
+          {
+            "en": "There is a second mirror, for the one who knows. Ibn 'Abbas's words in at-Tabari pair two things in Ibn Salam: he was of their scholars and of their best, and he believed. His knowledge did not stay in his books; it decided his course. Knowing what a text says is one thing; letting it overturn what one has been, in front of one's own people, is another. Whatever we know of our own faith puts to us the same question this verse put to those who heard it first.",
+            "bn": "দ্বিতীয় আয়নাটা যে জানে তার জন্য। তাবারীতে ইবন আব্বাসের কথা ইবন সালামের মধ্যে দুটি জিনিস একসঙ্গে দেখায়: তিনি ছিলেন তাঁদের আলেম ও শ্রেষ্ঠদের একজন, আর তিনি ঈমান এনেছিলেন। তাঁর জ্ঞান কিতাবের পাতায় আটকে থাকেনি, তাঁর জীবনের পথ ঠিক করে দিয়েছে। কোনো লেখায় কী আছে তা জানা এক কথা। আর নিজের লোকদের সামনে নিজের পুরোনো অবস্থান সেই জানার কারণে উল্টে দেওয়া সম্পূর্ণ আরেক কথা। নিজের দ্বীন সম্পর্কে আমরা যা জানি, তা আমাদেরও সেই একই প্রশ্ন করে, যা এ আয়াত করেছিল এর প্রথম শ্রোতাদের।"
+          },
+          {
+            "en": "When I am unsure about a matter of faith, do I go to those who know, or settle it first and then search for agreement? When someone well placed to judge tells me I am wrong, do I weigh his reasons, or only his affiliation? And what do I already know to be true that I have not yet let change anything in me? The scholars in this verse became a sign for others. What we know can become a sign as well, if it shows in how we live.",
+            "bn": "দ্বীনের কোনো বিষয়ে সংশয় হলে আমি কি যাঁরা জানেন তাঁদের কাছে যাই, নাকি আগে নিজে সিদ্ধান্ত নিয়ে পরে সায় খুঁজি? বিচার করার যোগ্য কেউ যখন বলেন আমি ভুল করছি, আমি কি তাঁর যুক্তি মাপি, নাকি শুধু দেখি তিনি কোন দলের? আর কোন সত্য আমি আগেই জানি, অথচ এখনো আমার ভেতরে কিছুই বদলাতে দিইনি? এ আয়াতের আলেমরা অন্যদের জন্য নিদর্শন হয়েছিলেন। আমাদের জানাও নিদর্শন হতে পারে, যদি তা আমাদের জীবনযাপনে ফুটে ওঠে।"
+          }
+        ]
+      }
+    ]
+  },
   "26:198": {
     "sections": [
       {
