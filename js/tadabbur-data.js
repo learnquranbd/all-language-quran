@@ -49771,6 +49771,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep both names together: let His might stop you from taking His mercy lightly, and let His mercy stop you from despairing before His might.",
     "lessonBn": "দুটি নাম একসঙ্গে ধরে রাখুন: তাঁর পরাক্রম যেন আপনাকে তাঁর রহমতকে হালকাভাবে নিতে না দেয়, আর তাঁর রহমত যেন তাঁর পরাক্রমের সামনে আপনাকে নিরাশ হতে না দেয়।"
+  },
+  "26:30": {
+    "reflectionEn": "A king has run out of answers, so he reaches for a cell: take any god but me, and I will put you among the imprisoned. The man he threatens does not threaten back, and he does not take back a word he has said. He asks a question: even if I brought you something plain? Five words in Arabic, and the threat must now face the very thing it was raised to avoid. Would you still jail me with the proof in front of you? The question was put to a tyrant, yet it reaches me as well. When someone brings me clear proof against what I hold, do I weigh it fairly, or reach for the nearest way to stop them talking?",
+    "reflectionBn": "এক রাজার জবাব ফুরিয়ে গেছে, তাই সে হাত বাড়ায় কারাগারের দিকে: আমাকে ছাড়া আর কাউকে ইলাহ বানালে তোমাকে কয়েদিদের দলে ভরব। যাঁকে হুমকি দেওয়া হলো, তিনি পাল্টা হুমকি দেন না, আগের বলা কোনো কথাও ফিরিয়ে নেন না। তিনি শুধু একটা প্রশ্ন করেন: আমি যদি তোমার কাছে স্পষ্ট কিছু নিয়ে আসি, তবুও? আরবিতে মাত্র পাঁচটি শব্দ। তাতেই হুমকিকে দাঁড়াতে হয় ঠিক সেই জিনিসের সামনে, যা এড়াতেই তাকে আনা হয়েছিল। প্রমাণ চোখের সামনে থাকলেও কি তুমি আমাকে জেলে দেবে? প্রশ্নটা করা হয়েছিল এক জালিমকে, কিন্তু তা আমার কাছেও এসে পৌঁছায়। কেউ যখন আমার আঁকড়ে থাকা মতের বিরুদ্ধে স্পষ্ট প্রমাণ আনে, আমি কি ইনসাফের সঙ্গে তা মেপে দেখি, নাকি তার মুখ বন্ধ করার সবচেয়ে সহজ উপায়টা খুঁজি?",
+    "pointsEn": [
+      "When I am pressed or threatened in an argument, do I answer with evidence and a fair question, or with a threat of my own?",
+      "Is there a clear proof I have already been shown and keep setting aside, because accepting it would cost me something?",
+      "When I ask someone for evidence, do I want to learn from it, or do I hope to find something in it I can dispute?",
+      "Over the people I have power over, a child, a worker, a junior, would I still punish one of them if they showed me plainly that they were right?",
+      "Do I still expect fairness from those who oppose me, and speak to them as people the truth can reach?"
+    ],
+    "pointsBn": [
+      "তর্কে চাপে পড়লে বা হুমকি পেলে আমি কি প্রমাণ আর ন্যায্য প্রশ্ন দিয়ে জবাব দিই, নাকি নিজেও পাল্টা হুমকি দিই?",
+      "এমন কোনো স্পষ্ট প্রমাণ কি আমাকে আগেই দেখানো হয়েছে, যা মানলে কিছু খোয়াতে হবে বলে আমি বারবার সরিয়ে রাখছি?",
+      "কারও কাছে প্রমাণ চাইলে আমি কি তা থেকে শিখতে চাই, নাকি মনে মনে আশা করি, তাতে আপত্তি তোলার মতো কিছু পেয়ে যাব?",
+      "যাদের উপর আমার ক্ষমতা আছে, সন্তান, কর্মচারী বা অধীন কেউ, তাদের একজন যদি স্পষ্ট দেখিয়ে দেয় যে সে-ই ঠিক, তবুও কি আমি তাকে শাস্তি দেব?",
+      "যারা আমার বিরোধিতা করে, তাদের কাছ থেকেও কি আমি ইনসাফ আশা করি? তাদের সঙ্গে কি এমনভাবে কথা বলি, যেন সত্য তাদের মনেও পৌঁছাতে পারে?"
+    ],
+    "lessonEn": "When power answers you with threats, answer with evidence and a fair question; and when someone brings you clear proof, settle for fairness instead of silencing them.",
+    "lessonBn": "ক্ষমতা যখন হুমকি দিয়ে জবাব দেয়, আপনি জবাব দিন প্রমাণ আর ন্যায্য প্রশ্ন দিয়ে। আর কেউ আপনার কাছে স্পষ্ট প্রমাণ আনলে তার মুখ বন্ধ না করে ইনসাফ মেনে নিন।"
   }
 };
 

@@ -1627,6 +1627,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Against a Cell",
+          "bn": "কারাগারের জবাবে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "La-in ittakhadhta ilahan ghayri la-aj'alannaka mina al-masjunin: if you take a god other than me, I will surely place you among the imprisoned (26:29). Our verse is the reply: qala awa law ji'tuka bi-shay'in mubin, he said, even if I brought you something plain? Five Arabic words answer eight. Musa (AS) does not threaten Pharaoh in return, does not ask for mercy, and does not take back a word of what he has said about his Lord. He asks a question, and the question sets evidence down beside the threat.",
+            "bn": "লাইনিত্তাখাযতা ইলাহান গাইরী লাআজআলান্নাকা মিনাল মাসজূনীন: যদি তুমি আমাকে ছাড়া অন্য কাউকে ইলাহ বানাও, তবে অবশ্যই তোমাকে কয়েদিদের দলে ভরব (২৬:২৯)। আমাদের আয়াত তারই জবাব: কালা আওয়া লাও জি'তুকা বিশাইয়িম মুবীন, তিনি বললেন, আমি যদি তোমার কাছে স্পষ্ট কিছু নিয়ে আসি, তবুও? আটটি আরবি শব্দের জবাব আসে পাঁচ শব্দে। মূসা (আঃ) পাল্টা হুমকি দেন না, দয়াও ভিক্ষা চান না। নিজের রব সম্পর্কে যা বলেছেন, তার একটি কথাও ফিরিয়ে নেন না। তিনি একটা প্রশ্ন করেন, আর সেই প্রশ্ন হুমকির ঠিক পাশে প্রমাণকে এনে দাঁড় করায়।"
+          },
+          {
+            "en": "At-Tabari fixes the moment in one long sentence. Musa said this to Pharaoh after he had made his Lord known to him, as the Lord of the east and the west, and had called him to worship Him and to devote divinity to Him alone; and Pharaoh had answered with the threat of 26:29. Al-Baghawi is briefer: Musa said it when Pharaoh threatened him with prison. Ibn Kathir opens his note with fa-'inda dhalika, at that very point. All three tie the question to the threat.",
+            "bn": "তাবারী মুহূর্তটা বেঁধে দেন একটি লম্বা বাক্যে। মূসা (আঃ) ফেরাউনকে নিজের রবের পরিচয় দিয়েছিলেন, পূর্ব ও পশ্চিমের রব বলে। তাঁর ইবাদত করতে আর উলূহিয়্যাত কেবল তাঁর জন্য খাঁটি করতে ডেকেছিলেন। ফেরাউন জবাব দিয়েছিল ২৬:২৯ আয়াতের হুমকি দিয়ে। তখনই মূসা (আঃ) এ কথা বলেন। বাগাভী আরও সংক্ষেপে বলেন: ফেরাউন যখন তাঁকে জেলের ভয় দেখাল, তখন মূসা (আঃ) এ কথা বললেন। ইবন কাসীর তাঁর ব্যাখ্যা শুরু করেন 'ফা ইনদা যালিকা' দিয়ে, অর্থাৎ ঠিক সেই মুহূর্তে। তিনজনই প্রশ্নটাকে হুমকির সঙ্গে জুড়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb Musa Leaves Out",
+          "bn": "যে ক্রিয়া মুখে আসে না"
+        },
+        "p": [
+          {
+            "en": "The verse opens with three small particles joined together: the hamza that makes a question, the conjunction wa, and law, if. Al-Baghawi unpacks awa law ji'tuka as wa-in ji'tuka, and even if I come to you. Then he gives the sense of the whole: would you do that, even if I brought you a clear argument? The verb Musa (AS) is asking about is never spoken in the verse. Al-Baghawi supplies a general one, do that. At-Tabari and the Muyassar spell it out in full: would you make me one of the imprisoned?",
+            "bn": "আয়াতের শুরুতে তিনটি ছোট শব্দ একসঙ্গে জোড়া: প্রশ্ন বোঝানোর হামযা, 'ওয়া' (আর), আর 'লাও' (যদি)। বাগাভী 'আওয়া লাও জি'তুকা'-কে খুলে বলেন 'ওয়া ইন জি'তুকা', মানে আমি যদি তোমার কাছে আসিও। তারপর গোটা কথার অর্থ দেন: আমি যদি স্পষ্ট দলিল নিয়ে আসি, তবুও কি তুমি তা করবে? মূসা (আঃ) কোন কাজের কথা জিজ্ঞেস করছেন, আয়াত তা মুখে আনে না। বাগাভী বসান সাধারণ একটা ক্রিয়া: তা করবে? তাবারী ও মুয়াসসার পুরোটা খুলেই বলেন: তুমি কি আমাকে কয়েদিদের একজন বানাবে?"
+          },
+          {
+            "en": "Supplying the missing verb shows where the question lands. Musa (AS) is not asking leave to bring a proof, and he is not bargaining for his freedom. The question mark sits on Pharaoh's threat. Would the prison stand even against something that makes the truth plain? A threat that holds against proof is no longer a threat against a man; it is a threat against proof itself. The verse lets Pharaoh hear that about himself, and it leaves the answer to him, in the verse that follows.",
+            "bn": "বাদ পড়া ক্রিয়াটা বসিয়ে নিলে বোঝা যায়, প্রশ্নটা আসলে কোথায় গিয়ে পড়ছে। মূসা (আঃ) প্রমাণ আনার অনুমতি চাইছেন না, নিজের মুক্তি নিয়ে দর-কষাকষিও করছেন না। প্রশ্নচিহ্নটা বসেছে ফেরাউনের হুমকির উপর। যা সত্যকে স্পষ্ট করে দেয়, এমন কিছু আনা হলেও কি জেলের হুমকি বহাল থাকবে? প্রমাণের সামনেও যে হুমকি টিকে থাকে, তা আর একজন মানুষের বিরুদ্ধে হুমকি থাকে না, হয়ে যায় খোদ প্রমাণের বিরুদ্ধে হুমকি। আয়াতটি ফেরাউনকে নিজের সম্পর্কে এ কথা শুনিয়ে দেয়, আর জবাবের ভার ছেড়ে দেয় তার উপর, পরের আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Opening, Other Messengers",
+          "bn": "একই শুরু, অন্য রসূলের মুখে"
+        },
+        "p": [
+          {
+            "en": "The same opening is heard elsewhere in the Qur'an, and more than once it is a messenger's reply. In Surat az-Zukhruf, each warner whose town's affluent said they were following their fathers answers: awa law ji'tukum bi-ahda mimma wajadtum 'alayhi aba'akum, even if I brought you better guidance than that upon which you found your fathers? (43:24). The three pieces of our verse are all there: awa law, the verb ji'tu, I came, and the preposition bi, with. Only the thing offered differs. Here it is something plain; there it is better guidance.",
+            "bn": "এই শুরুটা কুরআনের আরও কয়েক জায়গায় শোনা যায়, আর একাধিকবার তা রসূলের জবাব। সূরা যুখরুফে প্রত্যেক সতর্ককারীর জনপদের সম্পদশালীরা বলেছিল, তারা বাপ-দাদার পথ ধরেই চলছে। জবাবে তিনি বলেন: আওয়া লাও জি'তুকুম বিআহদা মিম্মা ওয়াজাদতুম আলাইহি আবাআকুম, তোমাদের বাপ-দাদাকে যে পথে পেয়েছ, আমি যদি তার চেয়েও ভালো হিদায়াত নিয়ে আসি, তবুও? (৪৩:২৪)। আমাদের আয়াতের তিনটি অংশই সেখানে আছে: আওয়া লাও, জি'তু (আমি এলাম), আর বি (সঙ্গে নিয়ে)। তফাত শুধু যা আনা হচ্ছে তাতে। এখানে স্পষ্ট কিছু, সেখানে আরও ভালো হিদায়াত।"
+          },
+          {
+            "en": "In Surat al-A'raf the setting is closer still. The arrogant chiefs among the people of Shu'ayb (AS) tell him they will drive him and the believers out of their town unless they return to their religion, and he answers: awa law kunna karihin, even if we were unwilling? (7:88). A threat of eviction there meets the same opening as a threat of prison here. The Qur'an also uses it in its own voice, against those who keep to their fathers' way even if their fathers understood nothing (2:170). Each time, awa law sets a fact beside a stance and asks whether the stance survives it.",
+            "bn": "সূরা আরাফে পরিস্থিতি আরও কাছাকাছি। শুআইব (আঃ)-এর কওমের অহংকারী সর্দাররা তাঁকে বলে, তোমাকে আর তোমার সঙ্গের মুমিনদের জনপদ থেকে বের করে দেব, যদি না আমাদের ধর্মে ফিরে আসো। তিনি জবাব দেন: আওয়া লাও কুন্না কারিহীন, আমরা যদি তা অপছন্দ করি, তবুও? (৭:৮৮)। সেখানে নির্বাসনের হুমকি, এখানে জেলের হুমকি, আর দুটোর সামনেই একই শুরু। কুরআন নিজের ভাষ্যেও এ শুরু ব্যবহার করে, সেই লোকদের বিরুদ্ধে, যারা বাপ-দাদার পথ আঁকড়ে থাকে, বাপ-দাদারা কিছুই না বুঝলেও (২:১৭০)। প্রতিবার আওয়া লাও একটা অবস্থানের পাশে একটা বাস্তবতা রাখে, আর জিজ্ঞেস করে: এর পরও কি অবস্থানটা টেকে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof, or a Sign?",
+          "bn": "দলিল, নাকি নিদর্শন?"
+        },
+        "p": [
+          {
+            "en": "What is the shay' mubin, the plain thing? The commentators describe it in two vocabularies. Ibn Kathir calls it burhan qati' wadih, a decisive and clear proof, and the Muyassar uses the same burhan qati', a decisive proof from which my truthfulness becomes clear. As-Sa'di calls it aya zahira jaliyya, a manifest and evident sign of the truth of what I have brought, min khawariq al-'adat, from among the things that break the ordinary course of events. Al-Baghawi uses both: first bi-aya mubina, with a clear sign, and then, in his paraphrase, bi-hujja bayyina, with a clear argument.",
+            "bn": "শাইয়ুম মুবীন, অর্থাৎ স্পষ্ট জিনিসটা কী? তাফসীরকারেরা একে দুই ধরনের শব্দে বর্ণনা করেন। ইবন কাসীর বলেন বুরহানুন কাতিউন ওয়াদিহ, অকাট্য ও স্পষ্ট প্রমাণ। মুয়াসসারও সেই বুরহান কাতি' শব্দই নেয়: এমন অকাট্য প্রমাণ, যা থেকে আমার সত্যবাদিতা পরিষ্কার হয়ে যায়। সা'দী বলেন আয়াতুন যাহিরাতুন জালিয়্যাহ, প্রকাশ্য ও উজ্জ্বল নিদর্শন, যা আমার আনা বাণীর সত্যতা দেখিয়ে দেয়। তাঁর মতে তা খাওয়ারিকুল আদাতের অন্তর্ভুক্ত, অর্থাৎ এমন জিনিস, যা স্বাভাবিক নিয়ম ভেঙে দেয়। বাগাভী দুটোই নেন: প্রথমে বিআয়াতিম মুবীনা, স্পষ্ট নিদর্শন দিয়ে, তারপর ব্যাখ্যায় বিহুজ্জাতিম বাইয়িনা, স্পষ্ট দলিল দিয়ে।"
+          },
+          {
+            "en": "The two vocabularies look at one thing from two sides. Burhan and hujja name what the thing does in an argument: it settles the question and leaves the other side nothing to stand on. Aya and khariq al-'ada name what kind of thing it is: a sign that breaks the ordinary course of events. The commentators are not in dispute here, and the verse does not ask the reader to choose between them. Musa (AS) offered something that would be both at once, a wonder that was also an argument.",
+            "bn": "দুই ধরনের শব্দ আসলে একই জিনিসকে দুই দিক থেকে দেখে। বুরহান আর হুজ্জাহ বলে, তর্কের ভেতরে জিনিসটা কী কাজ করে: প্রশ্নের মীমাংসা করে দেয়, প্রতিপক্ষের দাঁড়ানোর জায়গা রাখে না। আয়াহ আর খারিকুল আদাহ বলে, জিনিসটা কোন জাতের: এমন নিদর্শন, যা চেনা নিয়মের ধারা ভেঙে দেয়। এখানে তাফসীরকারদের মধ্যে কোনো মতভেদ নেই, আর আয়াতও পাঠককে কোনো একটা বেছে নিতে বলে না। মূসা (আঃ) এমন কিছুর প্রস্তাব দিলেন, যা একসঙ্গে দুটোই: এমন বিস্ময়, যা দলিলও।"
+          },
+          {
+            "en": "Notice too how little the verse names. Musa (AS) does not say a staff, or a serpent, or a hand. He says bi-shay'in, with a thing, indefinite and unspecified, and lets the adjective carry all the weight. What he promises is not a particular wonder but a quality: whatever he brings will be mubin, plain. What it turned out to be is told in 26:32, which has its own page, and this verse stops at the promise.",
+            "bn": "এটাও লক্ষ করার মতো, আয়াত কত কম জিনিসের নাম নেয়। মূসা (আঃ) লাঠির কথা বলেন না, সাপের কথা বলেন না, হাতের কথাও না। বলেন বিশাইয়িন, একটা কিছু নিয়ে। শব্দটা অনির্দিষ্ট, নামহীন, আর সব ভার তিনি ছেড়ে দেন বিশেষণটার উপর। তিনি কোনো নির্দিষ্ট অলৌকিক জিনিসের কথা দেন না, কথা দেন একটা গুণের: যা-ই আনবেন, তা হবে মুবীন, স্পষ্ট। শেষ পর্যন্ত সেটা কী ছিল, তা আছে ২৬:৩২ আয়াতে, যার আলাদা পাতা আছে। এ আয়াত থেমে যায় প্রতিশ্রুতিতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plain to You, About Me",
+          "bn": "তোমার কাছে আমার সত্যতা"
+        },
+        "p": [
+          {
+            "en": "Three of the commentators read mubin as something that does the making plain, and each says who will see and what. At-Tabari's gloss is the fullest: something that makes plain to you the truth of what I say, O Pharaoh, and the reality of what I call you to. Al-Qurtubi has: so that my truthfulness becomes clear to you by it. The Muyassar has: a proof from which my truthfulness becomes clear. The plainness is not left hanging in the air. It is aimed at a hearer, and the hearer is the king who has just threatened the speaker.",
+            "bn": "তিনজন তাফসীরকার মুবীনকে পড়েন এমন কিছু হিসেবে, যা নিজেই স্পষ্ট করে দেয়। প্রত্যেকে বলে দেন, কে দেখবে আর কী দেখবে। তাবারীর ব্যাখ্যা সবচেয়ে পূর্ণাঙ্গ: এমন কিছু, যা হে ফেরাউন, তোমার কাছে স্পষ্ট করে দেবে আমি যা বলি তার সত্যতা, আর যেদিকে তোমাকে ডাকি তার বাস্তবতা। কুরতুবী বলেন: যাতে তা দিয়ে আমার সত্যবাদিতা তোমার কাছে পরিষ্কার হয়ে যায়। মুয়াসসার বলে: এমন প্রমাণ, যা থেকে আমার সত্যবাদিতা ফুটে ওঠে। স্পষ্টতা এখানে শূন্যে ঝুলে থাকে না। তার একজন শ্রোতা আছে, আর সেই শ্রোতা সেই রাজা, যে এইমাত্র বক্তাকে হুমকি দিয়েছে।"
+          },
+          {
+            "en": "At-Tabari's gloss also separates two things that are easy to run together. One is sidq ma aqul, the truth of what I say: the messenger's own honesty, his claim to have been sent. The other is haqiqat ma ad'uka ilayhi, the reality of what I call you to: the Lord he had named, Lord of the east and the west. Pharaoh had struck at both, calling the messenger mad in 26:27 and treating the Lord he preached as a rival to himself in 26:29. A single plain thing would answer both charges at once.",
+            "bn": "তাবারীর ব্যাখ্যা এমন দুটি জিনিসকে আলাদা করে দেখায়, যেগুলো সহজেই গুলিয়ে যায়। প্রথমটি সিদকু মা আকূল, আমি যা বলি তার সত্যতা: রসূলের নিজের সততা, তিনি যে প্রেরিত সেই দাবি। দ্বিতীয়টি হাকীকাতু মা আদঊকা ইলাইহি, যেদিকে তোমাকে ডাকছি তার বাস্তবতা: যে রবের কথা তিনি বলেছেন, পূর্ব ও পশ্চিমের রব। ফেরাউন দুটোতেই আঘাত করেছিল। ২৬:২৭ আয়াতে সে রসূলকে পাগল বলেছিল, আর ২৬:২৯ আয়াতে তাঁর প্রচারিত রবকে বানিয়েছিল নিজের প্রতিদ্বন্দ্বী। একটা স্পষ্ট জিনিসই দুই অভিযোগের জবাব একসঙ্গে দিয়ে দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fairness Expected Even of Pharaoh",
+          "bn": "ফেরাউনের কাছেও ইনসাফের আশা"
+        },
+        "p": [
+          {
+            "en": "Why put the question to Pharaoh at all, when he had just shown what he meant to do? At-Tabari answers directly: Musa said this to him because it is among the characters of people to rest content with fairness, and to answer to the truth once it has been made clear. His phrase is as-sukun li-l-insaf wa-l-ijaba ila al-haqq ba'd al-bayan. Al-Baghawi gives the same reason in nearly the same words: it belongs to people's character to settle down to fairness and to answer the truth after the explanation. Neither commentator names Pharaoh as an exception.",
+            "bn": "ফেরাউন এইমাত্র দেখিয়ে দিয়েছে সে কী করতে চায়, তবু তাকে এ প্রশ্ন করা কেন? তাবারী সরাসরি জবাব দেন: মূসা (আঃ) তাকে এ কথা বলেছিলেন, কারণ মানুষের স্বভাবের মধ্যে আছে ইনসাফ পেলে শান্ত হয়ে যাওয়া, আর সত্য স্পষ্ট হয়ে গেলে তাতে সাড়া দেওয়া। তাঁর ভাষায়: আস-সুকূনু লিল-ইনসাফ, ওয়াল-ইজাবাতু ইলাল হাক্কি বা'দাল বায়ান। বাগাভীও প্রায় একই শব্দে একই কারণ দেন: মানুষের চরিত্রে আছে ইনসাফের কাছে থিতু হওয়া, আর ব্যাখ্যার পরে সত্যে সাড়া দেওয়া। দুজনের কেউই ফেরাউনকে এর ব্যতিক্রম বলেন না।"
+          },
+          {
+            "en": "Read this way, the question is an act of hope as well as of courage. Musa (AS) speaks to the man in front of him as someone who still shares the common human disposition, who might yet be won by a fair hearing and a clear proof. Even with a prison named, he does not write Pharaoh off as beyond reach. The appeal is neither flattery nor surrender. It asks the king to be what people ordinarily are when the evidence is plain: willing, in the end, to let the truth settle the matter.",
+            "bn": "এভাবে পড়লে প্রশ্নটা যেমন সাহসের কাজ, তেমনি আশারও। মূসা (আঃ) সামনের মানুষটির সঙ্গে এমনভাবে কথা বলেন, যেন সে-ও মানুষের সাধারণ স্বভাবের অংশীদার। ন্যায্য শুনানি আর স্পষ্ট প্রমাণ পেলে তার মনও ফিরতে পারে। জেলের নাম উচ্চারিত হওয়ার পরও তিনি ফেরাউনকে নাগালের বাইরে বলে বাদ দেন না। এ আবেদন তোষামোদ নয়, আত্মসমর্পণও নয়। আবেদনটা রাজার কাছে চায়, প্রমাণ স্পষ্ট হলে মানুষ সাধারণত যেমন হয়, সে-ও যেন তেমন হয়: শেষ পর্যন্ত সত্যকেই ফয়সালা করতে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the King Said Bring It",
+          "bn": "রাজা কেন বলল, আনো"
+        },
+        "p": [
+          {
+            "en": "Pharaoh's answer is the next verse: qala fa'ti bihi in kunta mina as-sadiqin, he said, then bring it, if you are among the truthful (26:31). Al-Qurtubi, in his note on our verse, gives the motive behind those words. When Pharaoh heard the offer, he says, he hoped to find somewhere within it a point he could object to, and so he said, bring it. The king did not accept the test because the appeal to fairness had moved him. He accepted it in the hope that the proof itself would hand him something to attack.",
+            "bn": "ফেরাউনের জবাব পরের আয়াতে: কালা ফা'তি বিহী ইন কুনতা মিনাস সাদিকীন, সে বলল, তাহলে তা আনো, যদি তুমি সত্যবাদীদের একজন হও (২৬:৩১)। কুরতুবী আমাদের আয়াতের ব্যাখ্যায় এ কথার পেছনের মতলবটা বলে দেন। প্রস্তাবটা শুনে ফেরাউন আশা করেছিল, এর ভেতরে কোথাও আপত্তি তোলার মতো একটা জায়গা পেয়ে যাবে। তাই সে বলল, আনো। ইনসাফের আবেদনে মন গলেছিল বলে রাজা পরীক্ষাটা মেনে নেয়নি। মেনে নিয়েছিল এই আশায় যে প্রমাণটাই তাকে আক্রমণের একটা সুযোগ এনে দেবে।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir, on this group of verses, names the turn the exchange had taken: once the proof had been established against Pharaoh clearly and rationally, he resorted to force, thinking that after this there would be no further room for discussion. That turn is taken up on the page for 26:28. What our verse adds is the answer to it. The threat was meant to close the conversation, and five words opened it again. Musa (AS) gave no ground on his Lord, and he gave Pharaoh no reason to say the matter was finished.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই আয়াতগুচ্ছের আলোচনায় কথোপকথনের মোড়টার নাম দেয়: ফেরাউনের বিরুদ্ধে যুক্তি দিয়ে স্পষ্টভাবে প্রমাণ দাঁড়িয়ে যাওয়ার পর সে শক্তির আশ্রয় নিল। সে ভেবেছিল, এরপর আর আলোচনার কোনো সুযোগ থাকবে না। সেই মোড় নিয়ে কথা আছে ২৬:২৮ আয়াতের পাতায়। আমাদের আয়াত যোগ করে তার জবাব। হুমকির উদ্দেশ্য ছিল আলোচনা বন্ধ করা, আর পাঁচটি শব্দ তা আবার খুলে দিল। মূসা (আঃ) নিজের রবের প্রশ্নে এক চুলও ছাড় দেননি, আবার ফেরাউনকে এ কথা বলারও সুযোগ দেননি যে বিষয়টা মিটে গেছে।"
+          },
+          {
+            "en": "The shape of the passage makes the same point. From 26:23 to 26:31, every verse opens with the single word qala, he said, as the two men take turns: Pharaoh asks, mocks and threatens, and Musa (AS) answers. Our verse is the last time Musa speaks in that chain. The verse after Pharaoh's reply opens differently, with fa-alqa, so he threw, and from there the answer is an act rather than a word. None of the commentaries fetched for this verse attaches a hadith to it or gives an occasion of revelation.",
+            "bn": "অংশটির গড়নও একই কথা বলে। ২৬:২৩ থেকে ২৬:৩১ পর্যন্ত প্রতিটি আয়াত শুরু হয়েছে একটিমাত্র শব্দে, কালা, সে বলল। দুজনের মধ্যে পালা করে কথা চলছে: ফেরাউন প্রশ্ন করে, ঠাট্টা করে, হুমকি দেয়, আর মূসা (আঃ) জবাব দেন। এই ধারায় মূসা (আঃ)-এর শেষ কথা আমাদের আয়াত। ফেরাউনের জবাবের পরের আয়াত শুরু হয় অন্যভাবে, ফাআলকা, তখন তিনি ছুঁড়ে দিলেন। সেখান থেকে জবাব আর কথা নয়, কাজ। এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি, শানে নুযূলও দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Threat, Not a Template",
+          "bn": "এক হুমকি, কোনো নজির নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse records one threat, made by Pharaoh against God's messenger in one court in Egypt, and the reply that messenger gave. It describes what the text describes, and it licenses nothing against any living person or community. It is not a comment on any present-day state, ruler, prison or prisoner, and it gives no one the right to cast a modern government as Pharaoh or a modern detainee as Musa (AS). The Qur'an tells the scene so that its readers can examine themselves in it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মিসরের একটি দরবারে আল্লাহর রসূলের বিরুদ্ধে ফেরাউনের দেওয়া একটি হুমকি, আর সেই রসূলের জবাব, আয়াতটি শুধু এটুকুই বর্ণনা করে। আয়াত যা বর্ণনা করে, তার বাইরে কিছু বলে না, আর কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। আজকের কোনো রাষ্ট্র, শাসক, কারাগার বা বন্দি নিয়ে এখানে কোনো মন্তব্য নেই। আজকের কোনো সরকারকে ফেরাউন আর কোনো বন্দিকে মূসা (আঃ) বানানোর অধিকারও আয়াত কাউকে দেয় না। কুরআন দৃশ্যটি শোনায়, যাতে পাঠক এর ভেতরে নিজেকে যাচাই করতে পারে।"
+          },
+          {
+            "en": "Two things remain for the reader. The first is the manner of the answer. Faced with a threat, Musa (AS) did not raise his voice, retract his message, or bargain. He named evidence and asked a question that left the other man free to answer well. Anyone pressed in an argument, at home or at work, can do the same: refuse to meet force with force, refuse to give up what is true, and keep putting the evidence back where everyone can see it.",
+            "bn": "পাঠকের জন্য দুটি জিনিস থেকে যায়। প্রথমটি জবাবের ধরন। হুমকির মুখে মূসা (আঃ) গলা চড়াননি, নিজের বাণী ফিরিয়ে নেননি, দর-কষাকষিও করেননি। তিনি প্রমাণের কথা বলেছেন, আর এমন প্রশ্ন করেছেন, যাতে প্রতিপক্ষ ভালো জবাব দেওয়ার সুযোগ পায়। ঘরে হোক বা কর্মক্ষেত্রে, তর্কে চাপে পড়া যে-কেউ এভাবে চলতে পারেন: শক্তির জবাবে শক্তি দেখাবেন না, সত্য থেকে সরবেন না, আর বারবার প্রমাণটাকে সবার চোখের সামনে ফিরিয়ে আনবেন।"
+          },
+          {
+            "en": "The second is the question itself, turned around. At-Tabari and al-Baghawi rest the appeal of Musa (AS) on a trait they find in people generally, a readiness to settle for fairness once the truth is made clear. That trait is easy to praise and hard to keep, above all when the proof comes from someone over whom we hold power. The verse leaves its question with every reader who holds any position, large or small: if someone brought me something plain, would I still reach for the cell?",
+            "bn": "দ্বিতীয়টি খোদ প্রশ্নটা, তবে উল্টো দিক থেকে। তাবারী ও বাগাভী মূসা (আঃ)-এর আবেদনের ভিত্তি রাখেন মানুষের সাধারণ একটা স্বভাবে: সত্য স্পষ্ট হলে ইনসাফ মেনে নেওয়ার প্রস্তুতি। এ স্বভাবের প্রশংসা করা সহজ, ধরে রাখা কঠিন, বিশেষ করে প্রমাণটা যখন আসে এমন কারও কাছ থেকে, যার উপর আমাদের ক্ষমতা আছে। ছোট হোক বা বড়, যার হাতে কোনো ক্ষমতা আছে, এমন প্রত্যেক পাঠকের কাছে আয়াত প্রশ্নটা রেখে যায়: কেউ যদি আমার কাছে স্পষ্ট কিছু নিয়ে আসে, তবুও কি আমি কারাগারের দিকে হাত বাড়াব?"
+          }
+        ]
+      }
+    ]
+  },
   "26:32": {
     "sections": [
       {
