@@ -44239,6 +44239,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let hearing Allah's words make you long for Him; and when an answer is no, glorify Him, turn back to Him and renew your faith.",
     "lessonBn": "আল্লাহর কথা শুনে তাঁকে পাওয়ার আকাঙ্ক্ষা জাগুক; আর উত্তর না হলে তাঁর পবিত্রতা ঘোষণা করুন, তাঁর দিকে ফিরে আসুন, ঈমান নতুন করে নিন।"
+  },
+  "7:189": {
+    "reflectionEn": "One soul, and from it a mate, made so that he might find rest with her. Then a pregnancy so light at first that she hardly feels it; she stands and sits and goes about her day. Then the weight arrives, and with it the fear, and both of them turn to their Lord together: give us one who is sound. The verse moves from the first creation to a quiet house to a long wait, and the prayer belongs to both parents. I pray easily when the weight is on me, and I barely notice the light months. Do I give thanks for the rest I already have? And when I ask for something good, what do I mean: a healthy body only, or a sound heart as well?",
+    "reflectionBn": "এক প্রাণ থেকে সৃষ্টি, আর সেই প্রাণ থেকেই তার জোড়া, যাতে একজন আরেকজনের কাছে শান্তি পায়। তারপর গর্ভ আসে। শুরুতে এত হালকা যে মা প্রায় টেরই পান না। ওঠেন, বসেন, দিনের কাজ সারেন। এরপর ভার বাড়ে, সঙ্গে বাড়ে ভয়। তখন দুজনে মিলে রবকে ডাকেন: আমাদের এমন সন্তান দাও, যে হবে সুস্থ-সঠিক। আয়াতটি প্রথম সৃষ্টির কথা থেকে আমাদের নিয়ে যায় এক শান্ত ঘরে, তারপর লম্বা অপেক্ষার দিনগুলোতে। দোয়াটা বাবা-মা দুজনেরই। ভার চেপে বসলে আমি সহজেই দোয়া করি, আর হালকা মাসগুলোর কথা প্রায় খেয়ালই করি না। যে শান্তি এখনই আমার ঘরে আছে, তার জন্য কি শোকর করি? আর ভালো কিছু চাইলে আমি আসলে কী চাই: শুধু সুস্থ শরীর, নাকি সুস্থ অন্তরও?",
+    "pointsEn": [
+      "Is my home a place where the people closest to me find rest, or a place they need rest from?",
+      "What did I receive in a light season and never stop to notice, because it cost me nothing?",
+      "When a weight comes on the household, do we turn to Allah together, or does each of us carry the fear alone?",
+      "When I ask for a child, a job or a plan to turn out well, do I mean sound in body only, or sound in faith and judgement too?",
+      "Which fear drove me to prayer lately, and has the prayer outlasted the fear?"
+    ],
+    "pointsBn": [
+      "আমার ঘর কি এমন জায়গা, যেখানে সবচেয়ে কাছের মানুষেরা শান্তি পায়? নাকি এমন জায়গা, যেখান থেকে তাদের একটু রেহাই দরকার?",
+      "হালকা কোনো মৌসুমে কী পেয়েছি, যা কোনো কষ্ট ছাড়াই এসেছিল বলে একবারও খেয়াল করিনি?",
+      "সংসারে কোনো ভার নেমে এলে আমরা কি একসঙ্গে আল্লাহর দিকে ফিরি, নাকি প্রত্যেকে একা একা ভয় বয়ে বেড়াই?",
+      "সন্তান, চাকরি বা কোনো পরিকল্পনা ভালো হোক বলে যখন দোয়া করি, তখন কি শুধু শরীরের সুস্থতা চাই, নাকি দ্বীন আর বিবেচনার সুস্থতাও?",
+      "সম্প্রতি কোন ভয় আমাকে দোয়ার দিকে ঠেলে দিয়েছিল? ভয় চলে যাওয়ার পরও কি দোয়াটা টিকে আছে?"
+    ],
+    "lessonEn": "Your spouse was made for rest; when you pray for a child, ask for soundness of body, faith and mind, and stay grateful after the weight lifts.",
+    "lessonBn": "জীবনসঙ্গীকে বানানো হয়েছে শান্তির জন্য। সন্তানের জন্য দোয়া করলে শরীর, দ্বীন ও বুদ্ধি তিনটিরই সুস্থতা চান, আর ভার নেমে যাওয়ার পরও শোকরগুজার থাকুন।"
   }
 };
 

@@ -15067,6 +15067,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:189": {
+    "sections": [
+      {
+        "h": {
+          "en": "After No Benefit, No Harm",
+          "bn": "লাভ-ক্ষতির মালিকানার পর"
+        },
+        "p": [
+          {
+            "en": "Al-A'raf has just had the Prophet ﷺ say, in 7:188, that he owns no benefit or harm for himself except what Allah wills. The next verse turns from what the Messenger does not own to what Allah alone did: huwa alladhi khalaqakum, it is He who created you. Ma'arif al-Qur'an reads 7:189 as a statement of tawhid that at the same time exposes the falsehood of believing in more than one god, and it calls the creation of Adam (AS) and Hawwa' a manifestation of His perfect power.",
+            "bn": "সূরা আ'রাফ এইমাত্র ৭:১৮৮ আয়াতে নবী ﷺ-কে দিয়ে বলিয়েছে, আল্লাহ যা চান তার বাইরে নিজের কোনো লাভ বা ক্ষতির মালিক তিনি নন। রাসূল যার মালিক নন, সেখান থেকে পরের আয়াত চোখ ফেরায় সেই কাজের দিকে, যা একমাত্র আল্লাহই করেছেন: হুওয়াল্লাযী খালাকাকুম, তিনিই তোমাদের সৃষ্টি করেছেন। মাআরিফুল কুরআন ৭:১৮৯ আয়াতকে তাওহীদের ঘোষণা হিসেবে পড়ে। একই সঙ্গে আয়াতটি একাধিক ইলাহে বিশ্বাসের অসারতাও খুলে দেয়। আদম (আঃ) ও হাওয়ার সৃষ্টিকে মাআরিফ বলে আল্লাহর পূর্ণ কুদরতের এক প্রকাশ।"
+          },
+          {
+            "en": "The verse runs to twenty-nine Arabic words and names no one. It moves from the first creation to the bond between spouses, then through a pregnancy from its light first days to its heavy last ones, and ends on a prayer spoken by two people at once. What the two did afterwards belongs to 7:190, and who they were is disputed; that dispute is set out under 7:191 and is not repeated here. This article stays on the verse's own path.",
+            "bn": "আয়াতটি আরবিতে ২৯টি শব্দের, অথচ কারও নাম নেয় না। শুরু প্রথম সৃষ্টি দিয়ে, তারপর স্বামী-স্ত্রীর বন্ধন। এরপর এক গর্ভের কথা, হালকা প্রথম দিনগুলো থেকে ভারী শেষ দিনগুলো পর্যন্ত। শেষে এক দোয়া, যা দুজন মানুষ একসঙ্গে করে। এই দুজন পরে কী করল, তা ৭:১৯০ আয়াতের বিষয়। আর তারা কারা, তা নিয়ে মতভেদ আছে, যার বিবরণ ৭:১৯১ আয়াতের আলোচনায় দেওয়া আছে, এখানে আর তোলা হলো না। এই লেখা আয়াতের নিজের পথ ধরেই চলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Soul, Then Many",
+          "bn": "এক প্রাণ, তারপর অগণিত"
+        },
+        "p": [
+          {
+            "en": "Min nafsin wahidatin: from one soul. At-Tabari says the one soul is Adam, and gives the same from Mujahid and Qatada; al-Qurtubi reports it as the view of the majority of commentators, and al-Baghawi, as-Sa'di and the Muyassar agree. As-Sa'di spells out who is addressed: you, men and women, spread across the earth in all your number and scattering. Ibn Kathir reads the opening as Allah drawing attention to that single origin, from which people spread out, and sets 49:13 and 4:1 beside it.",
+            "bn": "মিন নাফসিন ওয়াহিদাহ: এক প্রাণ থেকে। তাবারী বলেন, এই এক প্রাণ হলেন আদম। মুজাহিদ ও কাতাদা থেকেও তিনি একই কথা আনেন। কুরতুবী একে অধিকাংশ মুফাসসিরের মত বলে উল্লেখ করেন, আর বাগাভী, সা'দী ও মুয়াসসারও একমত। কাদের সম্বোধন করা হচ্ছে, সা'দী তা খুলে বলেন: হে পুরুষ ও নারী, যারা সংখ্যায় এত বেশি আর পৃথিবীর এত জায়গায় ছড়িয়ে আছ। ইবন কাসীরের পাঠে আয়াতের শুরুটা সেই এক উৎসের দিকে দৃষ্টি ফেরানো, যেখান থেকে মানুষ ছড়িয়ে পড়েছে। এর পাশে তিনি রাখেন ৪৯:১৩ ও ৪:১ আয়াত।"
+          },
+          {
+            "en": "Wa ja'ala minha zawjaha: and He made from it its mate. At-Tabari explains: from the one soul, which is Adam, He made his mate Hawwa'. He then quotes Qatada that she was made from one of his ribs. Al-Baghawi glosses ja'ala as khalaqa, He created, and names Hawwa' too, as do as-Sa'di and the Muyassar. None of the files read for this verse says more about how she was made than Qatada's clause, and this article adds nothing to it.",
+            "bn": "ওয়া জা'আলা মিনহা যাওজাহা: আর তা থেকে বানালেন তার জোড়া। তাবারীর ব্যাখ্যা: এক প্রাণ, অর্থাৎ আদম থেকে তিনি বানালেন তাঁর জোড়া হাওয়াকে। এরপর তিনি কাতাদার কথা আনেন যে, হাওয়াকে বানানো হয়েছিল আদমের পাঁজরের একটি হাড় থেকে। বাগাভী জা'আলা শব্দের অর্থ করেন খালাকা, অর্থাৎ সৃষ্টি করলেন, আর তিনিও হাওয়ার নাম নেন। সা'দী ও মুয়াসসারও তা-ই করে। এই আয়াতের জন্য পড়া তাফসীরগুলোতে কীভাবে তাঁকে বানানো হলো, সে বিষয়ে কাতাদার ওই কথার বেশি কিছু নেই। এই লেখাও এর সঙ্গে কিছু যোগ করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made to Find Rest",
+          "bn": "শান্তি পাওয়ার জন্য জোড়া"
+        },
+        "p": [
+          {
+            "en": "Then the purpose: li-yaskuna ilayha, so that he might find rest with her. The glosses are close but not identical. Ibn Kathir: so that he grows familiar with her and settles with her, with 30:21 beside it. Al-Baghawi: so that he is at ease with her and takes shelter with her. Al-Qurtubi and the Muyassar: so that he is at ease with her and reassured. At-Tabari, more plainly: so that he repairs to her for his need and his pleasure.",
+            "bn": "এরপর আসে উদ্দেশ্য: লিয়াসকুনা ইলাইহা, যাতে সে তার কাছে শান্তি পায়। ক্রিয়াটির ব্যাখ্যায় মুফাসসিরদের কথা কাছাকাছি, তবে হুবহু এক নয়। ইবন কাসীর বলেন, যাতে সে তার সঙ্গে অন্তরঙ্গ হয় আর তার কাছে স্থির হয়। পাশে তিনি ৩০:২১ আয়াত উদ্ধৃত করেন। বাগাভীর ভাষায়, যাতে সে তার সঙ্গে স্বস্তি পায় আর তার কাছে আশ্রয় নেয়। কুরতুবী ও মুয়াসসার বলেন, যাতে সে তার সঙ্গে স্বস্তি পায় আর নিশ্চিন্ত হয়। তাবারী আরও খোলাখুলি বলেন: যাতে নিজের প্রয়োজন ও আনন্দের জন্য সে তার কাছে ফিরে যায়।"
+          },
+          {
+            "en": "As-Sa'di gives a reason for the rest. Because she was made from him, there arose between the two of them a fitness and an agreement that call each to settle with the other, and each was led to the other by the rein of desire. On his reading the ease is built into the way the pair were made: the one he rests with is of his own making, drawn from him, and the fit between them comes from that origin before anything else is added to it.",
+            "bn": "এই শান্তির কারণ ব্যাখ্যা করেন সা'দী। হাওয়াকে যেহেতু আদম থেকেই বানানো, তাই দুজনের মধ্যে এমন মিল আর সামঞ্জস্য তৈরি হয়েছে, যা একজনকে আরেকজনের কাছে স্থির হতে ডাকে। আর কামনার লাগাম ধরে প্রত্যেককে টেনে নিয়ে গেছে অন্যজনের দিকে। তাঁর পাঠে এই স্বস্তি জোড়ার গঠনের মধ্যেই রাখা। যার কাছে সে শান্তি পায়, তাকে তার থেকেই বানানো। তাই অন্য কিছু যোগ হওয়ার আগেই দুজনের মিল আসে সেই একই উৎস থেকে।"
+          },
+          {
+            "en": "Ibn Kathir draws a further point from the same words. There is no familiarity between two people greater than that between spouses, he says, and that is why Allah mentions that a sorcerer may, by his plotting, manage to separate a man from his wife, the matter of 2:102. Notice the order inside 7:189 itself: rest is named as the purpose of the pairing before any child is mentioned. Whatever else a marriage is for, the verse puts that first.",
+            "bn": "একই শব্দ থেকে ইবন কাসীর আরেকটি কথা বের করেন। তাঁর মতে স্বামী-স্ত্রীর মধ্যে যে অন্তরঙ্গতা, তার চেয়ে বড় অন্তরঙ্গতা দুজন মানুষের মধ্যে আর হয় না। সেজন্যই আল্লাহ উল্লেখ করেছেন যে জাদুকর কখনো কখনো চক্রান্ত করে স্বামী-স্ত্রীর মধ্যে বিচ্ছেদ ঘটাতে পারে, যে প্রসঙ্গ ২:১০২ আয়াতে এসেছে। ৭:১৮৯ আয়াতের ভেতরের ক্রমটাও খেয়াল করার মতো। কোনো সন্তানের কথা আসার আগেই জোড়া বানানোর উদ্দেশ্য হিসেবে শান্তির নাম এসেছে। বিয়ের আর যত উদ্দেশ্যই থাকুক, আয়াতটি এটাকেই আগে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Garden to Earth",
+          "bn": "জান্নাত থেকে দুনিয়ার ঘরে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi marks a seam in the middle of the verse. Everything up to li-yaskuna ilayha, the creation, the mate and the ease between them, took place in the Garden; with fa-lamma taghashshaha another state begins, in this world, after the two came down. He calls taghashshaha a kinaya, an indirect expression, for intercourse. At-Tabari glosses it as he covered her like a garment, as-Sa'di as he covered her in union, al-Baghawi as he came to her.",
+            "bn": "কুরতুবী আয়াতের মাঝখানে একটি জোড়ের দাগ দেখান। লিয়াসকুনা ইলাইহা পর্যন্ত যা কিছু, অর্থাৎ এক প্রাণের সৃষ্টি, তার জোড়া বানানো আর দুজনের মধ্যকার স্বস্তি, সবই ঘটেছিল জান্নাতে। ফালাম্মা তাগাশশাহা থেকে আয়াত শুরু করে আরেক অবস্থা, দুনিয়ায়, দুজনের নেমে আসার পর। তাগাশশাহা শব্দটিকে তিনি বলেন কিনায়া, অর্থাৎ মিলনের কথা সরাসরি না বলে ইশারায় বলা। তাবারী এর অর্থ করেন, সে তাকে চাদরের মতো ঢেকে নিল। সা'দী বলেন, মিলনের সময় সে তাকে আবৃত করল। বাগাভী বলেন, সে তার কাছে গেল।"
+          },
+          {
+            "en": "At-Tabari also notes an ellipsis. The full sense, he says, is: when he covered her, and had his need of her, she conceived; the middle clause is left out because what is said makes it plain. As-Sa'di names who stands behind the conception: when the man covered her, the Maker decreed that offspring should come into being from that desire and that union. The verse itself does not linger here; it passes from the joining straight to the pregnancy.",
+            "bn": "তাবারী এখানে একটি উহ্য অংশের কথাও বলেন। তাঁর মতে পুরো অর্থটা এমন: যখন সে তাকে ঢেকে নিল এবং তার কাছে নিজের প্রয়োজন পূরণ করল, তখন সে গর্ভবতী হলো। মাঝের অংশটা বাদ পড়েছে, কারণ যা বলা হয়েছে তা থেকেই সেটা স্পষ্ট। গর্ভের পেছনে আসলে কে, সা'দী সে কথা বলে দেন। পুরুষ যখন তাকে আবৃত করল, তখন স্রষ্টা নির্ধারণ করলেন যে ওই কামনা আর ওই মিলন থেকে বংশধর জন্ম নেবে। আয়াত নিজে এখানে থামে না। মিলন থেকে সোজা চলে যায় গর্ভের কথায়।"
+          },
+          {
+            "en": "Who is meant from this point on? The Muyassar names Adam and Hawwa' in the opening clause, then says at taghashshaha that what is meant is the kind of spouses from Adam's offspring. Ma'arif al-Qur'an likewise describes what follows as what happens in any woman's pregnancy. At-Tabari and al-Baghawi keep Adam and Hawwa' in the scene to the end of the verse. The commentators differ, and what follows reads the pregnancy as the verse describes it, whoever carries it.",
+            "bn": "এখান থেকে কাদের কথা বলা হচ্ছে? মুয়াসসার প্রথম অংশে আদম ও হাওয়ার নাম নেয়। তারপর তাগাশশাহা শব্দে এসে যোগ করে, এখানে উদ্দেশ্য আদমের বংশধরদের মধ্যকার স্বামী-স্ত্রী জাতি। মাআরিফুল কুরআনও পরের অংশকে বর্ণনা করে যেকোনো নারীর গর্ভের শুরুতে যা ঘটে, তা হিসেবে। অন্যদিকে তাবারী ও বাগাভী আয়াতের শেষ পর্যন্ত আদম ও হাওয়াকেই দৃশ্যে রাখেন। এখানে মুফাসসিররা ভিন্নমত পোষণ করেন। তাই এই লেখার বাকি অংশ গর্ভকে পড়বে আয়াত যেভাবে বর্ণনা করেছে সেভাবেই, তা যে-ই বহন করুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Weight Not Yet Felt",
+          "bn": "এখনো টের না পাওয়া ভার"
+        },
+        "p": [
+          {
+            "en": "Hamalat hamlan khafifan: she bore a light burden. Ibn Kathir says this is the beginning of pregnancy, when a woman feels no pain from it, for it is only the nutfa, then the 'alaqa, then the mudgha. As-Suddi, in at-Tabari, says simply: it is the nutfa. Al-Baghawi: the first thing a woman carries, from the nutfa, is light upon her. As-Sa'di: this is at the start, when the woman does not sense it and it does not weigh on her.",
+            "bn": "হামালাত হামলান খাফীফা: সে হালকা এক ভার বহন করল। ইবন কাসীর বলেন, এটা গর্ভের শুরু, যখন নারী এর কোনো কষ্ট টের পায় না। কারণ তখন তা কেবল নুতফা, তারপর আলাকা, তারপর মুদগা। তাবারীর বর্ণনায় সুদ্দী সংক্ষেপে বলেন: এটা নুতফা। বাগাভীর ভাষায়, নুতফা থেকে নারী প্রথম যা বহন করে, তা তার জন্য হালকা। সা'দী বলেন, এটা শুরুর দিকের কথা, যখন নারী তা অনুভবই করে না, আর তা তাকে ভারাক্রান্তও করে না।"
+          },
+          {
+            "en": "At-Tabari takes the lightness to be that of the water Hawwa' carried in her womb from Adam, adding that every woman's carrying of a man's water is light on her in the same way. Al-Qurtubi pauses on the noun: haml, with an a, is what is carried in a belly or atop a tree; himl, with an i, what is carried on a back or a head. He cites Abu Sa'id as-Sirafi that both are said of a pregnancy, haml for being hidden, himl for showing like an animal's load.",
+            "bn": "তাবারীর মতে এই হালকা ভাব হলো সেই পানির, যা হাওয়া আদম থেকে নিজের গর্ভাশয়ে বহন করেছিলেন। তিনি যোগ করেন, প্রত্যেক নারীর জন্যই পুরুষের পানি বহন করা এভাবে হালকা। কুরতুবী শব্দটির কাছে একটু থামেন। যবর দিয়ে হামল মানে যা পেটের ভেতরে বা গাছের মাথায় বহন করা হয়। যের দিয়ে হিমল মানে যা পিঠে বা মাথায় বহন করা হয়। তিনি আবু সাঈদ সীরাফীর কথা আনেন যে, নারীর গর্ভের বেলায় দুটোই বলা হয়। ভেতরে লুকানো বলে হামল, আর পশুর বোঝার মতো বাইরে দেখা যায় বলে হিমল।"
+          },
+          {
+            "en": "So the verse records a stage that most people never see, when even the mother may not know a life is there. Nothing in the text treats that stage as less real for being light. The burden is named, hamlan, before it is felt; the verse that later turns on gratitude starts counting the gift before anyone has thought to give thanks.",
+            "bn": "এভাবে আয়াতটি এমন এক পর্যায়ের কথা লিখে রাখে, যা বেশিরভাগ মানুষ কখনো দেখে না। তখন মা নিজেও হয়তো জানেন না যে ভেতরে একটি জীবন আছে। হালকা বলে এই পর্যায়কে কম বাস্তব ধরা হয়নি। ভারটা টের পাওয়ার আগেই তার নাম দেওয়া হয়েছে, হামলান। যে আয়াত পরে শোকরের প্রসঙ্গে মোড় নেবে, সেটি নিয়ামতের হিসাব শুরু করে কারও মনে শোকরের চিন্তা আসার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing and Sitting With It",
+          "bn": "গর্ভ নিয়েই ওঠা-বসা"
+        },
+        "p": [
+          {
+            "en": "Fa-marrat bihi: and she went on with it. Mujahid, in Ibn Kathir, says she carried on with her pregnancy, and Ibn Kathir notes the like from al-Hasan, Ibrahim an-Nakha'i and as-Suddi. Asked by Ayyub, al-Hasan answered sharply: if you were an Arab man you would know; it is only, she carried on with it. At-Tabari's gloss is the fullest: she carried on with the water, stood with it and sat with it, and completed the pregnancy.",
+            "bn": "ফামাররাত বিহি: আর সে তা নিয়ে চলতে থাকল। ইবন কাসীরের বর্ণনায় মুজাহিদ বলেন, সে গর্ভ নিয়ে চলতে থাকল। ইবন কাসীর জানান, হাসান, ইবরাহীম নাখঈ ও সুদ্দী থেকেও এমন কথা এসেছে। আইয়ুব জিজ্ঞেস করলে হাসান একটু কড়া উত্তর দেন: তুমি আরব হলে নিজেই বুঝতে। এর মানে শুধু এটুকু, সে তা নিয়ে চলতে থাকল। তাবারীর ব্যাখ্যা সবচেয়ে পূর্ণাঙ্গ: সে পানিটা নিয়ে চলল, তা নিয়ে উঠল-বসল, আর গর্ভ পূর্ণ করল।"
+          },
+          {
+            "en": "Others read the phrase differently. Qatada, in at-Tabari, says: her pregnancy became clear. Maymun ibn Mihran, from his father, in Ibn Kathir: she found it light. At-Tabari also lists, under the heading of those who said otherwise, Ibn 'Abbas through al-'Awfi: she was in doubt about it, have I conceived or not? Al-Qurtubi, giving the first view from al-Hasan and Mujahid, puts it in daily terms: she stands, sits and turns over, paying no attention to it until it grows heavy.",
+            "bn": "অন্যরা শব্দটি ভিন্নভাবে পড়েছেন। তাবারীর বর্ণনায় কাতাদা বলেন: তার গর্ভ স্পষ্ট হয়ে উঠল। ইবন কাসীরের বর্ণনায় মাইমুন ইবন মিহরান তাঁর পিতা থেকে বলেন: সে তা হালকা পেল। তাবারী যারা ভিন্ন কথা বলেছেন তাদের তালিকায় আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর কথাও আনেন: সে সন্দেহে পড়ল, আমি কি গর্ভবতী হয়েছি, নাকি হইনি? কুরতুবী প্রথম মতটি হাসান ও মুজাহিদ থেকে উল্লেখ করে প্রতিদিনের ভাষায় বলেন: সে ওঠে, বসে, পাশ ফেরে, আর ভারী হওয়ার আগ পর্যন্ত গর্ভের দিকে খেয়ালই করে না।"
+          },
+          {
+            "en": "Al-Qurtubi also reports two readings other than the received fa-marrat. 'Abdullah ibn 'Umar read it with a long a and no doubling, from mara, to come and go and move about. Ibn 'Abbas and Yahya ibn Ya'mar read it without the doubling, from mirya, doubt: she was unsure whether what had come upon her was a pregnancy, an illness or something else. He also mentions a view that the verb is turned around, so that the pregnancy carried on with her.",
+            "bn": "কুরতুবী প্রচলিত পাঠ ফামাররাত থেকে ভিন্ন দুটি কিরাআতের কথাও জানান। আবদুল্লাহ ইবন উমর (রাঃ) পড়েছেন আলিফসহ, তাশদীদ ছাড়া, মারা শব্দ থেকে, যার মানে আসা-যাওয়া আর চলাফেরা করা। ইবন আব্বাস (রাঃ) ও ইয়াহইয়া ইবন ইয়া'মার পড়েছেন তাশদীদ ছাড়া, মিরইয়া শব্দ থেকে, যার মানে সন্দেহ। অর্থাৎ তার যা হয়েছে তা গর্ভ, নাকি অসুখ, নাকি অন্য কিছু, তা নিয়ে সে নিশ্চিত ছিল না। কুরতুবী আরেকটি মতও উল্লেখ করেন যে ক্রিয়াটি উল্টো দিক থেকে বলা, অর্থাৎ আসলে গর্ভটাই তাকে নিয়ে চলতে থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heavy, and Calling as Two",
+          "bn": "ভারী গর্ভ, দুজনের ডাক"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma athqalat: then when she grew heavy. At-Tabari: what was light in her belly became heavy and her delivery drew near; the verb is said of a woman who has come to carry weight, as atmara is said of a man who has come to have dates. Al-Qurtubi gives the same sense, and a second view: she entered into heaviness, as asbaha is to enter the morning. As-Suddi: the child grew big in her belly.",
+            "bn": "ফালাম্মা আসকালাত: তারপর যখন সে ভারী হলো। তাবারী বলেন, পেটে যা হালকা ছিল তা ভারী হলো, আর প্রসবের সময় ঘনিয়ে এলো। নারী যখন ভারবাহী হয়ে ওঠে, তখন তার বেলায় এই ক্রিয়া বলা হয়, যেমন কারও খেজুর হলে বলা হয় আতমারা। কুরতুবীও একই অর্থ দেন, সঙ্গে আরেকটি মত যোগ করেন: সে ভারের মধ্যে প্রবেশ করল, যেমন আসবাহা মানে সকালে প্রবেশ করা। সুদ্দী বলেন: পেটে সন্তান বড় হলো।"
+          },
+          {
+            "en": "With the weight comes the fear. As-Sa'di says that at this point tenderness and anxiety for the child entered both their hearts: that it come out alive, healthy and whole, with no defect in it. Ma'arif al-Qur'an describes the same months: early on a woman moves about freely, but when the foetus grows heavy the parents become anxious for their unborn child, unsure whether it will be born whole, since a child is sometimes born deaf, dumb or blind, and with that worry they begin to pray.",
+            "bn": "ভারের সঙ্গে আসে ভয়। সা'দী বলেন, এই সময়ে দুজনেরই অন্তরে সন্তানের জন্য মমতা আর উদ্বেগ ঢুকে পড়ল: সে যেন জীবিত, সুস্থ আর অক্ষত অবস্থায় বের হয়, কোনো খুঁত ছাড়া। মাআরিফুল কুরআন একই মাসগুলোর বর্ণনা দেয়। শুরুতে নারী স্বাধীনভাবে চলাফেরা করে। কিন্তু গর্ভ ভারী হলে বাবা-মা অনাগত সন্তানকে নিয়ে উদ্বিগ্ন হয়ে পড়েন। সন্তান পূর্ণাঙ্গ হবে কি না, তা তাঁরা নিশ্চিত নন, কারণ কখনো কখনো শিশু বধির, বোবা বা অন্ধ হয়ে জন্মায়। এই দুশ্চিন্তা নিয়েই তাঁরা দোয়া শুরু করেন।"
+          },
+          {
+            "en": "Da'awa Allaha rabbahuma: the two of them called on Allah, their Lord. The verb is dual; at-Tabari has Adam and Hawwa' both say, our Lord, and al-Baghawi and al-Qurtubi refer the pronoun to the two of them. All three also relay narratives about what frightened Hawwa' in these months; al-Qurtubi himself calls such material weak hadith and Isra'iliyyat with no firm standing, and it is weighed under 7:191. The verse itself shows two parents, at the heaviest point, asking together.",
+            "bn": "দা'আওয়াল্লাহা রাব্বাহুমা: দুজনে তাদের রব আল্লাহকে ডাকল। ক্রিয়াটি দ্বিবচন। তাবারীর বর্ণনায় আদম ও হাওয়া দুজনেই বললেন: হে আমাদের রব। বাগাভী ও কুরতুবীও সর্বনামটিকে এই দুজনের দিকেই ফেরান। তিনজনই এই মাসগুলোতে হাওয়াকে কিসে ভয় দেখানো হয়েছিল, সে বিষয়ে কিছু কাহিনি আনেন। কুরতুবী নিজেই এ জাতীয় বর্ণনাকে দুর্বল হাদীস আর ভিত্তিহীন ইসরাঈলিয়্যাত বলেছেন, আর ৭:১৯১ আয়াতের আলোচনায় তা যাচাই করা হয়েছে। আয়াত নিজে দেখায়, সবচেয়ে ভারী সময়ে বাবা-মা দুজনে মিলে চাইছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sound in Every Sense",
+          "bn": "সব অর্থে সুস্থ-সঠিক"
+        },
+        "p": [
+          {
+            "en": "What did they ask for? La'in ataytana salihan: if You give us a salih child. At-Tabari reports that the people of interpretation differed. Al-Hasan said: a boy. Others said: a human being, whole and like them, not an animal. Abu l-Bakhtari said they feared it would be something less than human; Abu Salih, and ad-Dahhak from Ibn 'Abbas, that they feared it would be a beast. Ibn Kathir adds Abu Malik to that side. As-Sa'di: sound and complete in form, with nothing lacking. Al-Qurtubi: a well-formed child.",
+            "bn": "তাঁরা কী চেয়েছিলেন? লাইন আতাইতানা সালিহা: যদি তুমি আমাদের সালিহ সন্তান দাও। তাবারী জানান, তাফসীরকারেরা এখানে ভিন্নমত পোষণ করেছেন। হাসান বলেছেন: পুত্রসন্তান। অন্যরা বলেছেন: তাঁদের মতো পূর্ণাঙ্গ মানুষ, কোনো পশু নয়। আবুল বাখতারী বলেন, তাঁরা ভয় পাচ্ছিলেন, সন্তান মানুষের চেয়ে কম কিছু হয় কি না। আবু সালিহ বলেন, আর দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-ও বলেন, তাঁরা ভয় পাচ্ছিলেন সন্তান পশু হয় কি না। ইবন কাসীর এই মতে আবু মালিককেও যোগ করেন। সা'দীর মতে সালিহ মানে গঠনে সুস্থ ও পূর্ণ, কোনো খুঁত নেই। কুরতুবী বলেন: সুগঠিত সন্তান।"
+          },
+          {
+            "en": "At-Tabari then gives his own judgement. Salah can include many meanings: soundness in the evenness of the body, in religion, and in mind and management. Since no report from the Messenger settles it on one of these over the others, and no rational evidence does either, the word must be kept general, as Allah kept it general. On his reading the two asked with every meaning of the word: a body that is whole, a faith and a mind that are sound.",
+            "bn": "এরপর তাবারী নিজের সিদ্ধান্ত জানান। সালাহ শব্দে অনেক অর্থ থাকতে পারে: শারীরিক গঠনের সুস্থতা, দ্বীনের সুস্থতা, বুদ্ধি ও বিবেচনার সুস্থতা। রাসূল ﷺ থেকে এমন কোনো বর্ণনা নেই, যা এর একটি অর্থকে বাকিগুলোর উপর নির্দিষ্ট করে দেয়। বুদ্ধির দিক থেকেও এর প্রমাণ নেই। তাই আল্লাহ শব্দটিকে যেমন ব্যাপক রেখেছেন, তেমনি ব্যাপক অর্থেই নিতে হবে। তাঁর পাঠে দুজনে শব্দটির সব অর্থ নিয়েই চেয়েছিলেন: অক্ষত শরীর, সঠিক দ্বীন আর সুস্থ বুদ্ধি।"
+          },
+          {
+            "en": "No sound hadith attached to this verse appears in the files read for it; the report usually brought here is weighed, with its grading, under 7:191. The next verse, 7:190, tells what happened once the child came. The ungrateful parents it describes are a type, not a named family, and the verse licenses no judgement on any living parent or household; it is a mirror for the reader. The harder test is whether the asking stays as wide as salih once the weight has lifted.",
+            "bn": "এই আয়াতের জন্য পড়া তাফসীরগুলোতে আয়াতটির সঙ্গে যুক্ত কোনো সহীহ হাদীস পাওয়া যায় না। এখানে সাধারণত যে বর্ণনাটি আনা হয়, তার মান-নির্ণয়সহ যাচাই ৭:১৯১ আয়াতের আলোচনায় আছে। পরের আয়াত, ৭:১৯০, জানায় সন্তান আসার পর কী ঘটল। সেখানে যে অকৃতজ্ঞ বাবা-মায়ের কথা, তারা একটি ধরন, নাম ধরে বলা কোনো পরিবার নয়। কোনো জীবিত বাবা-মা বা পরিবারের বিরুদ্ধে রায় দেওয়ার অনুমতি আয়াতটি দেয় না। এটা পাঠকের নিজের জন্য আয়না। কঠিন পরীক্ষা হলো, ভার নেমে যাওয়ার পরও চাওয়াটা কি সালিহ শব্দের মতোই প্রশস্ত থাকে?"
+          }
+        ]
+      }
+    ]
+  },
   "7:191": {
     "sections": [
       {
