@@ -53249,6 +53249,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being shown the right way is a gift; never hold blindness dearer than what you have been shown, because what you choose becomes what you earn.",
     "lessonBn": "সঠিক পথ দেখতে পাওয়া আল্লাহর দান। যা দেখানো হয়েছে তার চেয়ে অন্ধত্বকে কখনো বেশি আপন করবেন না, কারণ আপনি যা বেছে নেন, সেটাই হয়ে যায় আপনার কামাই।"
+  },
+  "41:2": {
+    "reflectionEn": "Two letters, and then four words: a sending down from the Entirely Merciful, the Especially Merciful. Before the surah says what the Book is, or how its first hearers answered it, it says where the Book comes from. The surahs around it name that source as Mighty, Knowing and Wise. This one names it by mercy, twice over. The warnings still to come, the refusals, the hearing, sight and skin that will testify, all arrive from that same source. So the Book in my hands is not first a load to carry or a task to get through. It was sent down as mercy, and it asks to be received as mercy. When I open it, what am I actually coming to it for?",
+    "reflectionBn": "দুটি হরফ, তারপর মাত্র চারটি শব্দ: পরম দয়াময়, পরম দয়ালুর কাছ থেকে নাযিল করা। কিতাবটা কেমন, প্রথম শ্রোতারা একে কীভাবে নিয়েছিল, সে কথায় যাওয়ার আগেই সূরা জানিয়ে দেয় এটি কোথা থেকে এসেছে। আশপাশের সূরাগুলো এই উৎসকে চেনায় পরাক্রমশালী, সর্বজ্ঞ, প্রজ্ঞাময় নামে। এ সূরা চেনায় রহমতের নামে, তাও দুবার। সামনে যত সতর্কবাণী, মুখ ফিরিয়ে নেওয়ার যত বিবরণ, কান, চোখ আর চামড়ার যে সাক্ষ্য, সবই আসছে সেই একই উৎস থেকে। তাই হাতের এ কিতাব প্রথমেই কোনো বোঝা নয়, কোনোমতে শেষ করার কাজও নয়। এটি নেমে এসেছে রহমত হয়ে, আর চায় তাকে রহমত হিসেবেই গ্রহণ করা হোক। আমি যখন একে খুলি, আসলে কী নিতে খুলি?",
+    "pointsEn": [
+      "When I open the Qur'an, do I come to it as a duty to get through, or as a mercy sent down to me?",
+      "Of what it carries, knowledge, guidance, light and healing, which am I actually asking it for?",
+      "If its warnings come from the same Merciful source as its comfort, how should I be hearing them?",
+      "What have I turned away from, not because it was unclear, but because I did not want to listen?",
+      "What would change in my reading this week if I began each sitting by remembering who sent it down?"
+    ],
+    "pointsBn": [
+      "কুরআন খোলার সময় আমি কি একে কোনোমতে সেরে ফেলার দায় হিসেবে নিই, নাকি আমার কাছে পাঠানো রহমত হিসেবে?",
+      "এ কিতাব নিয়ে আসে জ্ঞান, হিদায়াত, নূর আর শিফা। এর মধ্যে আসলে কোনটা আমি এর কাছে চাই?",
+      "এর সতর্কবাণী আর এর সান্ত্বনা যদি একই দয়াময়ের কাছ থেকে আসে, তবে সতর্কবাণীগুলো আমার কীভাবে শোনা উচিত?",
+      "কোন কথা থেকে আমি মুখ ফিরিয়ে রেখেছি, অস্পষ্ট ছিল বলে নয়, শুনতে চাইনি বলে?",
+      "প্রতিবার পড়তে বসার শুরুতে যদি মনে করি কে এটি নাযিল করেছেন, তাহলে এ সপ্তাহে আমার পড়ায় কী বদলাবে?"
+    ],
+    "lessonEn": "The Qur'an was sent down from the Entirely Merciful, the Especially Merciful; open it as a mercy addressed to you, and look in it for guidance, light and healing.",
+    "lessonBn": "কুরআন নাযিল হয়েছে পরম দয়াময়, পরম দয়ালুর কাছ থেকে। একে আপনার প্রতি পাঠানো রহমত হিসেবে খুলুন, আর এর মধ্যে খুঁজুন হিদায়াত, নূর ও শিফা।"
   }
 };
 

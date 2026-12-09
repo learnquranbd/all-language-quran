@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "41:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words After Ha-Mim",
+          "bn": "হা-মীমের পরে চারটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fussilat opens with the two letters Ha-Mim in 41:1, and then four Arabic words make up the whole of 41:2: tanzilun mina r-rahmani r-rahim, a sending down from the Entirely Merciful, the Especially Merciful. The abridged English Ibn Kathir notes that the surah was revealed in Makkah. None of the commentaries consulted for this verse explains the letters themselves, and this article claims no meaning for them. Its subject is the four words, which name the source of everything the surah goes on to say.",
+            "bn": "সূরা ফুসসিলাত শুরু হয় ৪১:১ আয়াতের দুটি হরফ দিয়ে: হা-মীম। তারপর ৪১:২ আয়াতের পুরোটাই মাত্র চারটি আরবি শব্দ: তানযীলুম মিনার রাহমানির রাহীম, পরম দয়াময়, পরম দয়ালুর কাছ থেকে নাযিল করা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ জানায়, সূরাটি মক্কায় নাযিল হয়েছে। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই হরফ দুটির ব্যাখ্যা দেয়নি, আর এ লেখাও সেগুলোর কোনো অর্থ দাবি করে না। এখানে আলোচনা ওই চারটি শব্দ নিয়ে, যা সূরার পরের সব কথার উৎস চিনিয়ে দেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an places the surah in its family. The seven surahs that begin with Ha-Mim are known as Al Ha-Mim or al-Hawamim, and words are added to their names to tell them apart: the Ha-Mim of Surah al-Mu'min, for instance, and for this surah, Ha-Mim as-Sajdah or Ha-Mim Fussilat. Both of these names, it says, are well known. The mushaf bears the count out: Ha-Mim stands at the head of every surah from 40 to 46, and in surah 42 it is followed by three further letters, 'Ayn Sin Qaf.",
+            "bn": "মাআরিফুল কুরআন সূরাটিকে তার পরিবারের মধ্যে বসিয়ে দেখায়। হা-মীম দিয়ে শুরু হওয়া সাতটি সূরাকে বলা হয় আলে হা-মীম বা আল-হাওয়ামীম। আলাদা করে চেনার জন্য নামের সঙ্গে আরও শব্দ জুড়ে দেওয়া হয়, যেমন সূরা আল-মুমিনের হা-মীম। আর এ সূরাকে বলা হয় হা-মীম আস-সাজদাহ বা হা-মীম ফুসসিলাত। মাআরিফের ভাষায় দুটি নামই সুপরিচিত। মুসহাফ খুললেও হিসাবটা মেলে: ৪০ থেকে ৪৬ নম্বর পর্যন্ত প্রতিটি সূরার মাথায় আছে হা-মীম, আর ৪২ নম্বর সূরায় তার পরে আরও তিনটি হরফ: আইন, সীন, কাফ।"
+          },
+          {
+            "en": "Ma'arif also names the first audience. The surah's first addressees, it says, were the Quraysh, among whom the Qur'an came down in their own language. They had witnessed its marvel and countless miracles of the Prophet ﷺ, and still turned away, not even bearing to listen. Ma'arif reads the first five verses as that story in brief. If so, 41:2 is where it starts: before 41:3 describes the Book, and before 41:4 and 41:5 report the turning away, this verse names who sent it.",
+            "bn": "প্রথম শ্রোতারা কারা ছিল, মাআরিফ তাও জানায়। তার মতে সূরাটির প্রথম সম্বোধিত ছিল কুরাইশ, যাদের মাঝে তাদেরই ভাষায় কুরআন নাযিল হয়েছিল। তারা কুরআনের বিস্ময় দেখেছিল, নবী ﷺ-এর অগণিত মুজিযাও দেখেছিল। তবু মুখ ফিরিয়ে নিল, শুনতেও রাজি হলো না। মাআরিফ সূরার প্রথম পাঁচটি আয়াতকে এই কাহিনিরই সংক্ষেপ হিসেবে পড়ে। তাহলে কাহিনির শুরু ৪১:২ থেকে। ৪১:৩ কিতাবের বর্ণনা দেওয়ার আগে, ৪১:৪ ও ৪১:৫ মুখ ফেরানোর খবর দেওয়ার আগে, এ আয়াত জানিয়ে দেয় কে এটি পাঠিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parsing the First Word",
+          "bn": "প্রথম শব্দের ব্যাকরণ"
+        },
+        "p": [
+          {
+            "en": "The grammarians parse the first word in several ways, and al-Qurtubi lists them without choosing. Az-Zajjaj, giving the view of the Basrans, makes tanzil the subject and kitabun fussilat ayatuhu in 41:3 its predicate. Al-Farra' allows it to be the predicate of an implied hadha, this. Kitab may also be taken as a substitute for tanzil, or, on another view, as a description of it. A further view takes Ha-Mim as the predicate of an implied huwa, with tanzil a fresh subject and kitab its predicate. Al-Baghawi gives al-Akhfash for tanzil as the subject, though his text here breaks off before naming the predicate.",
+            "bn": "প্রথম শব্দটির ব্যাকরণ নিয়ে কয়েকটি মত আছে। কুরতুবী সেগুলো একে একে তুলে ধরেন, কোনোটিকে বেছে নেন না। যাজ্জাজ বসরার ব্যাকরণবিদদের মত হিসেবে বলেন, তানযীল উদ্দেশ্য, আর ৪১:৩ আয়াতের কিতাবুন ফুসসিলাত আয়াতুহু তার বিধেয়। ফাররার মতে এটি উহ্য 'হাযা', অর্থাৎ 'এটি', শব্দের বিধেয়ও হতে পারে। কিতাব শব্দটিকে তানযীলের বদলও ধরা যায়, আর ভিন্ন এক মতে তা তানযীলের বিশেষণ। আরেক মতে হা-মীম উহ্য 'হুওয়া'-র বিধেয়, তানযীল নতুন উদ্দেশ্য, আর কিতাব তার বিধেয়। বাগাভী আখফাশের বরাতে তানযীলকে উদ্দেশ্য বলেন, তবে এখানে পাওয়া তাঁর লেখা বিধেয়ের নাম আসার আগেই থেমে গেছে।"
+          },
+          {
+            "en": "Whatever the parsing, the commentaries agree on what is being described. At-Tabari: this Qur'an is a sending down from the presence of the Rahman, the Rahim; He sent it down upon His Prophet Muhammad ﷺ. The Muyassar says the same of this noble Qur'an. As-Sa'di speaks of this majestic Book and beautiful Qur'an. Ibn Kathir recasts the noun: the Qur'an is munazzal, something sent down. At-Tabari's report of how some Basran grammarians join this verse to the next is discussed at 41:3. On every account, the four words are about the very recitation the listener is hearing.",
+            "bn": "ব্যাকরণ যেভাবেই সাজানো হোক, তাফসীরগুলো একমত যে কথাটা কীসের। তাবারী বলেন: এই কুরআন রাহমান, রাহীমের নিকট থেকে নাযিল করা। তিনি তা নাযিল করেছেন তাঁর নবী মুহাম্মাদ ﷺ-এর উপর। মুয়াসসারও এই সম্মানিত কুরআন সম্পর্কে একই কথা বলে। সা'দী বলেন এই মহিমান্বিত কিতাব ও সুন্দর কুরআনের কথা। ইবন কাসীর শব্দটিকে একটু ঘুরিয়ে বলেন: কুরআন মুনাযযাল, অর্থাৎ নাযিলকৃত। বসরার কিছু ব্যাকরণবিদ এ আয়াতকে পরের আয়াতের সঙ্গে কীভাবে জোড়েন, তাবারীর সেই বিবরণের আলোচনা আছে ৪১:৩ আয়াতে। যার ব্যাখ্যাই ধরা হোক, চারটি শব্দের বিষয় শ্রোতার কানে আসা এই তিলাওয়াতই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Down by the Spirit",
+          "bn": "রূহের হাতে নেমে আসা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not stop at the gloss. He sets two passages beside the verse. The first is 16:102: say, the Pure Spirit has brought it down from your Lord in truth. The second runs from 26:192 to 26:194: and indeed it is the revelation of the Lord of the worlds; the Trustworthy Spirit has brought it down upon your heart, that you may be of the warners. The second passage even uses the same word, tanzil. The abridged English Ibn Kathir glosses both Spirits as Jibril (AS).",
+            "bn": "ইবন কাসীর শুধু অর্থ বলে থামেন না, আয়াতের পাশে আরও দুটি জায়গা রাখেন। প্রথমটি ১৬:১০২: বলো, রূহুল কুদুস তোমার রবের কাছ থেকে সত্যসহ এটি নাযিল করেছেন। দ্বিতীয়টি ২৬:১৯২ থেকে ২৬:১৯৪: নিশ্চয়ই এটি জগতসমূহের রবের নাযিল করা। বিশ্বস্ত রূহ এটি নিয়ে নেমে এসেছেন তোমার হৃদয়ে, যেন তুমি সতর্ককারীদের একজন হও। দ্বিতীয় জায়গাটিতে এমনকি একই শব্দ আছে: তানযীল। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ দুই জায়গার রূহকেই জিবরীল (আঃ) বলে ব্যাখ্যা করে।"
+          },
+          {
+            "en": "Read together, the passages trace a route. This verse names the source: the Entirely Merciful, the Especially Merciful. Ibn Kathir's two parallels name the carrier, the Spirit, and the place of arrival, the heart of the Prophet ﷺ. At-Tabari and the Muyassar name the recipient outright: He sent it down upon His Prophet Muhammad ﷺ. And 26:194 names the purpose, that he may warn. The Spirit's own part is discussed in the articles on 16:102 and 26:193 and is not reopened here. What 41:2 adds to the route is its first step, and two names for its Source.",
+            "bn": "জায়গাগুলো একসঙ্গে পড়লে একটা পথ ফুটে ওঠে। এ আয়াত বলে উৎসের কথা: পরম দয়াময়, পরম দয়ালু। ইবন কাসীরের আনা দুটি আয়াত বলে বাহকের কথা, অর্থাৎ রূহ, আর গন্তব্যের কথা, অর্থাৎ নবী ﷺ-এর হৃদয়। তাবারী ও মুয়াসসার প্রাপকের নামই বলে দেন: তিনি এটি নাযিল করেছেন তাঁর নবী মুহাম্মাদ ﷺ-এর উপর। আর ২৬:১৯৪ বলে লক্ষ্যের কথা: যেন তিনি সতর্ক করেন। রূহের নিজের ভূমিকা নিয়ে আলোচনা আছে ১৬:১০২ ও ২৬:১৯৩ আয়াতের লেখায়, এখানে তা আবার খোলা হচ্ছে না। ৪১:২ এ পথে যোগ করে প্রথম ধাপটি, আর উৎসের পরিচয়ে দুটি নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names Side by Side",
+          "bn": "পাশাপাশি দুটি নাম"
+        },
+        "p": [
+          {
+            "en": "The verse names its source by two names, ar-Rahman and ar-Rahim, the pair of the basmala at the head of this surah and of the Fatiha. Leaving the basmala aside, and the basmala that opens Sulayman's (AS) letter in 27:30 with it, the two names stand side by side in only four verses: 1:3 in the Fatiha; 2:163, after your god is one God; 59:22, after Knower of the unseen and the witnessed; and this verse. In the other three, they come in a declaration about Allah. Here they identify the source of a Book.",
+            "bn": "আয়াতটি উৎসের পরিচয় দেয় দুটি নামে: আর-রাহমান ও আর-রাহীম। এ সূরার মাথায় আর সূরা ফাতিহার শুরুতে যে বিসমিল্লাহ, এ সেই নামজোড়া। বিসমিল্লাহ বাদ দিলে, আর ২৭:৩০ আয়াতে সুলাইমান (আঃ)-এর চিঠির শুরুর বিসমিল্লাহও বাদ দিলে, এই দুটি নাম পাশাপাশি এসেছে মাত্র চারটি আয়াতে। ফাতিহায় ১:৩; ২:১৬৩, যেখানে আগে বলা হয়েছে তোমাদের ইলাহ একমাত্র ইলাহ; ৫৯:২২, যেখানে আগে আছে গায়েব ও প্রকাশ্যের জ্ঞাতা; আর এই আয়াত। বাকি তিনটিতে নাম দুটি আসে আল্লাহর পরিচয়ের ঘোষণায়। এখানে আসে একটি কিতাবের উৎস চেনাতে।"
+          },
+          {
+            "en": "As-Sa'di glosses the pair in a single clause: He whose mercy has encompassed all things. His wording is the Qur'an's own. In 7:156 Allah says, My mercy encompasses all things, and in 40:7, in the surah just before this, the angels who bear the Throne pray: our Lord, You have encompassed all things in mercy and knowledge. None of the commentaries consulted on this verse draws a distinction between the two names, so this article draws none. What as-Sa'di stresses instead is how far that mercy reaches, and, as the next section shows, what it gave.",
+            "bn": "সা'দী নামজোড়ার ব্যাখ্যা দেন একটি বাক্যাংশে: যাঁর রহমত সবকিছুকে ঘিরে রেখেছে। কথাটা কুরআনেরই ভাষা। ৭:১৫৬ আয়াতে আল্লাহ বলেন, আমার রহমত সবকিছুকে ঘিরে আছে। আর ঠিক আগের সূরায়, ৪০:৭ আয়াতে, আরশ বহনকারী ফেরেশতারা দোয়া করেন: হে আমাদের রব, তুমি রহমত ও জ্ঞান দিয়ে সবকিছুকে ঘিরে রেখেছ। এ আয়াতের আলোচনায় যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই দুই নামের মধ্যে পার্থক্য টানেনি, তাই এ লেখাও টানছে না। সা'দীর জোর বরং রহমতের বিস্তারে, আর পরের অংশে যেমন দেখা যাবে, সেই রহমত কী দিয়েছে তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sending as Mercy",
+          "bn": "নাযিল করাটাই রহমত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's main point comes next. Among the greatest and most sublime of His mercy, he writes, is the sending down of this Book. That sentence turns the verse from a statement of origin into a statement of gift. On his reading, the two names do not only tell the listener who sent the Qur'an. They tell him what kind of act the sending was: an act of mercy, and among its greatest. In the same sentence he calls what came through the Book among the most sublime of His blessings upon His servants.",
+            "bn": "সা'দীর মূল কথাটা আসে এরপর। তিনি লেখেন, আল্লাহর রহমতের মধ্যে সবচেয়ে বড় ও মহিমান্বিতগুলোর একটি হলো এই কিতাব নাযিল করা। এ বাক্যে আয়াতটি আর শুধু উৎসের খবর থাকে না, হয়ে ওঠে দানের খবর। তাঁর পাঠে দুটি নাম শ্রোতাকে কেবল এটুকু বলে না যে কুরআন কে পাঠিয়েছেন। বলে দেয় পাঠানোর কাজটা কেমন ছিল: রহমতের কাজ, আর রহমতের মধ্যেও সবচেয়ে বড়গুলোর একটি। একই বাক্যে তিনি এ কিতাবের মাধ্যমে যা এসেছে তাকে বলেন বান্দাদের উপর আল্লাহর সবচেয়ে মহিমান্বিত নিয়ামতগুলোর একটি।"
+          },
+          {
+            "en": "He then lists what came through it: knowledge, guidance, light, healing, mercy and abundant good. He cites no verses for the list, but several of its words are ones the Qur'an uses of itself. In 10:57, what has come from your Lord is instruction, healing for what is in the breasts, and guidance and mercy for the believers. In 17:82, what is sent down of the Qur'an is healing and mercy for the believers. In this very surah, 41:44 calls it guidance and healing for those who believe. The list is close to the Book's own account of what it carries.",
+            "bn": "এরপর তিনি গুনে বলেন, এ কিতাবের মাধ্যমে কী কী এসেছে: জ্ঞান, হিদায়াত, নূর, শিফা, রহমত আর অঢেল কল্যাণ। তালিকার পক্ষে তিনি কোনো আয়াত উল্লেখ করেননি, তবে এর কয়েকটি শব্দ কুরআন নিজের সম্পর্কেই ব্যবহার করেছে। ১০:৫৭ আয়াতে রবের কাছ থেকে যা এসেছে তা উপদেশ, অন্তরে যা আছে তার শিফা, আর মুমিনদের জন্য হিদায়াত ও রহমত। ১৭:৮২ আয়াতে কুরআনের যা নাযিল হয় তা মুমিনদের জন্য শিফা ও রহমত। আর এই সূরাতেই ৪১:৪৪ আয়াত একে বলে ঈমানদারদের জন্য হিদায়াত ও শিফা। তালিকাটা তাই অনেকটা কিতাবের নিজের মুখে নিজের পরিচয়।"
+          },
+          {
+            "en": "His closing words set the scale: it is the road to happiness in both abodes, this world and the Hereafter. So the mercy named in 41:2 is not a mood in which the Book happened to be sent. It reaches the reader through what the Book gives, now and later. A person who opens the mushaf for knowledge, for guidance in a decision, for light in a confusion, or for healing in a grief, is taking from that mercy in the very terms of as-Sa'di's list.",
+            "bn": "তাঁর শেষ কথায় মাপটা বোঝা যায়: এ কিতাবই দুই জগতে, দুনিয়া ও আখিরাতে, সুখের পথ। তাহলে ৪১:২ আয়াতে যে রহমতের নাম, তা কিতাব পাঠানোর মুহূর্তের কোনো মেজাজ নয়। সেই রহমত পাঠকের কাছে পৌঁছায় কিতাব যা দেয় তার ভেতর দিয়ে, আজও, পরেও। কেউ যখন জ্ঞানের জন্য মুসহাফ খোলেন, কোনো সিদ্ধান্তে পথ খুঁজতে, বিভ্রান্তিতে আলো পেতে বা দুঃখে শিফা পেতে, তখন তিনি সা'দীর তালিকার ভাষাতেই সেই রহমত থেকে নিচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Where Others Name Might",
+          "bn": "অন্যরা যেখানে পরাক্রমের নাম নেয়"
+        },
+        "p": [
+          {
+            "en": "Four surahs around this one open with the same word: 39:1, 45:2 and 46:2 say the sending down of the Book is from Allah, the Mighty, the Wise, and 40:2 says from Allah, the Mighty, the Knowing. Of the other Hawamim, 42:3 names Allah, the Mighty, the Wise, as the One who reveals, and 43:2 and 44:2 swear by the clear Book. Mercy is not missing from those openings: 42:5 ends on the Forgiving, the Merciful, and 44:6 speaks of mercy from your Lord. But among the seven, only 41:2 makes mercy the name of the source.",
+            "bn": "আশপাশের চারটি সূরা শুরু হয় একই শব্দে। ৩৯:১, ৪৫:২ ও ৪৬:২ বলে, কিতাবের নাযিল হওয়া পরাক্রমশালী, প্রজ্ঞাময় আল্লাহর কাছ থেকে। ৪০:২ বলে, পরাক্রমশালী, সর্বজ্ঞ আল্লাহর কাছ থেকে। বাকি হা-মীম সূরাগুলোর মধ্যে ৪২:৩ ওহী পাঠানো সত্তার নাম বলে পরাক্রমশালী, প্রজ্ঞাময় আল্লাহ, আর ৪৩:২ ও ৪৪:২ শপথ করে সুস্পষ্ট কিতাবের। এসব সূরার শুরুতে রহমত যে একেবারে নেই, তা নয়। ৪২:৫ শেষ হয় ক্ষমাশীল, পরম দয়ালু নামে, আর ৪৪:৬ বলে তোমার রবের পক্ষ থেকে রহমতের কথা। তবু সাতটির মধ্যে একমাত্র ৪১:২ উৎসের নামই দেয় রহমত দিয়ে।"
+          },
+          {
+            "en": "The pattern holds across the whole Qur'an. Ten verses begin with the word tanzil: 20:4, 32:2, 36:5, 39:1, 40:2, 41:2, 45:2, 46:2, 56:80 and 69:43. They name the Lord of the worlds, the Creator of the earth and the high heavens, or the Mighty with the Wise or the Knowing. Only 36:5 brings in mercy, pairing the Mighty with the Merciful. This verse alone names the two mercy names and nothing else. Later in the surah, 41:42 uses the same word with two other names, a sending down from the Wise, the Praiseworthy, and Ibn Kathir's English quotes it in this opening passage.",
+            "bn": "গোটা কুরআনেও ছবিটা একই। দশটি আয়াত শুরু হয় তানযীল শব্দ দিয়ে: ২০:৪, ৩২:২, ৩৬:৫, ৩৯:১, ৪০:২, ৪১:২, ৪৫:২, ৪৬:২, ৫৬:৮০ ও ৬৯:৪৩। এগুলোতে উৎসের নাম আসে জগতসমূহের রব, পৃথিবী ও সুউচ্চ আসমানের স্রষ্টা, কিংবা পরাক্রমশালীর সঙ্গে প্রজ্ঞাময় বা সর্বজ্ঞ। রহমতের কথা আছে শুধু ৩৬:৫ আয়াতে, সেখানে পরাক্রমশালীর সঙ্গে জোড়া পরম দয়ালু। দয়ার দুটি নাম, আর কোনো নাম নয়, আছে কেবল এই আয়াতে। সূরার পরের দিকে ৪১:৪২ আয়াত একই শব্দ আনে অন্য দুটি নামের সঙ্গে: প্রজ্ঞাময়, প্রশংসিতের কাছ থেকে নাযিল। ইবন কাসীরের ইংরেজি সংস্করণ সূরার শুরুর আলোচনাতেই এ আয়াত উদ্ধৃত করে।"
+          },
+          {
+            "en": "None of the commentaries consulted for this verse remarks on the contrast, so what follows is a reader's observation and no more. Fussilat goes on to tell of people who would not hear, of 'Ad and Thamud, of hearing, sight and skins that bear witness, and 41:43 will say that your Lord is a possessor of forgiveness and a possessor of painful penalty. Before any of that, the surah names its source by mercy alone. The warnings that come later are sent by the same Merciful who is named here first.",
+            "bn": "এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই এই পার্থক্য নিয়ে কিছু বলেনি। তাই সামনের কথাটা পাঠকের নিজের পর্যবেক্ষণ, এর বেশি কিছু নয়। ফুসসিলাত সামনে বলবে এমন মানুষের কথা যারা শুনতে চায়নি, আদ ও সামূদের কথা, কান, চোখ আর চামড়ার সাক্ষ্য দেওয়ার কথা। ৪১:৪৩ আয়াত বলবে, তোমার রব ক্ষমার মালিক, আবার যন্ত্রণাদায়ক শাস্তিরও মালিক। এসবের আগে সূরাটি উৎসের পরিচয় দেয় কেবল রহমতের নামে। পরে যত সতর্কবাণী আসে, সবই পাঠান সেই একই দয়াময়, যাঁর নাম এখানে সবার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mercy Turned Away From",
+          "bn": "যে রহমত থেকে মুখ ফেরানো হলো"
+        },
+        "p": [
+          {
+            "en": "The verses that follow say how this mercy was first received. 41:4 calls the Book a giver of good tidings and a warner, and then reports: but most of them turn away, so they do not hear. Ibn Kathir's English explains that most of the Quraysh understood nothing of it at all, though it was so clear. Ma'arif goes further: leave aside understanding it, they could not even bear to listen to it. What they said in reply, in 41:5, is discussed in that verse's own article and is not retold here.",
+            "bn": "এ রহমত প্রথমে কেমন অভ্যর্থনা পেয়েছিল, পরের আয়াতগুলো তা জানায়। ৪১:৪ আয়াত কিতাবটিকে বলে সুসংবাদদাতা ও সতর্ককারী, তারপর খবর দেয়: কিন্তু তাদের অধিকাংশ মুখ ফিরিয়ে নিল, তাই তারা শোনে না। ইবন কাসীরের ইংরেজি সংস্করণ ব্যাখ্যা করে, এত স্পষ্ট হওয়া সত্ত্বেও কুরাইশের অধিকাংশ এর কিছুই বোঝেনি। মাআরিফ আরও এক ধাপ এগিয়ে বলে, বোঝা তো দূরের কথা, তারা এটি শুনতেও সহ্য করতে পারত না। জবাবে তারা ৪১:৫ আয়াতে যা বলেছিল, তার আলোচনা আছে সেই আয়াতের নিজস্ব লেখায়, এখানে আবার বলা হচ্ছে না।"
+          },
+          {
+            "en": "What 41:2 adds to that story is the weight of what was refused. If the sending down was, in as-Sa'di's words, among the greatest of His mercy, then the Quraysh were not turning from a hard demand or an obscure text. They were turning from a gift, sent in their own tongue, as Ma'arif stresses. Yet the passage does not say the mercy was withdrawn. 41:6 goes straight on to the Prophet ﷺ, a man like them, still calling them to take a straight course to Him and to seek His forgiveness.",
+            "bn": "এ কাহিনিতে ৪১:২ যোগ করে প্রত্যাখ্যাত জিনিসটির ওজন। কিতাব নাযিল করা যদি সা'দীর কথামতো দয়াময়ের রহমতের সবচেয়ে বড় অংশগুলোর একটি হয়, তবে কুরাইশ কোনো কঠিন দাবি বা দুর্বোধ্য লেখা থেকে মুখ ফেরায়নি। তারা মুখ ফিরিয়েছিল এক দান থেকে, যা এসেছিল তাদের নিজেদের ভাষায়, মাআরিফ যে কথায় জোর দেয়। তবু এ অংশে রহমত ফিরিয়ে নেওয়ার কথা নেই। ৪১:৬ আয়াত সরাসরি চলে যায় নবী ﷺ-এর কথায়, যিনি তাদেরই মতো একজন মানুষ, আর তখনো তাদের ডাকছেন: তাঁর দিকে সোজা পথে চলো, তাঁর কাছে ক্ষমা চাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Opening It as a Gift",
+          "bn": "দান হিসেবে কিতাব খোলা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith or an occasion of revelation to it, so none is quoted here. What the verse asks is simple. Before the surah says anything of the Book's detail, its language or its audience, it tells the reader two things: this came down, and it came from mercy. A reader who holds on to only those two can already change how a sitting with the mushaf begins: as someone addressed by the Merciful, rather than someone starting a task.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জুড়ে দেয়নি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। আয়াতটি যা চায় তা সহজ। কিতাবের বিস্তারিত বিবরণ, তার ভাষা বা শ্রোতাদের কথা বলার আগে সূরাটি পাঠককে দুটি কথা জানায়: এটি নাযিল হয়েছে, আর এসেছে রহমত থেকে। শুধু এ দুটি কথা মনে রাখলেই মুসহাফ নিয়ে বসার শুরুটা বদলে যেতে পারে। তখন আপনি দয়াময়ের সম্বোধন শুনতে বসেছেন, কোনো দায় সারতে নয়।"
+          },
+          {
+            "en": "As-Sa'di's list can become the questions a reader brings. Which of these is it today: knowledge, guidance, light, healing? The verse also sets the tone for hearing what is hard. A Book sent down by the Merciful still warns; Ibn Kathir's parallel says it came down so that the Prophet ﷺ might be of the warners. But the warning arrives from the same source as the comfort, and the surah names that source by mercy first. Read that way, even its sternest verses belong to what was given.",
+            "bn": "সা'দীর তালিকাটাই হতে পারে পাঠকের প্রশ্নের তালিকা। আজ আমি এর কাছে কোনটা চাইছি: জ্ঞান, হিদায়াত, নূর, না শিফা? কঠিন কথাগুলো কীভাবে শুনতে হবে, আয়াতটি সে সুরও বেঁধে দেয়। দয়াময়ের পাঠানো কিতাবও সতর্ক করে। ইবন কাসীরের আনা আয়াত বলে, এটি নাযিল হয়েছে যেন নবী ﷺ সতর্ককারীদের একজন হন। কিন্তু সতর্কবাণী আসে সান্ত্বনার সেই একই উৎস থেকে, আর সূরাটি সে উৎসের পরিচয় দেয় সবার আগে রহমত দিয়ে। এভাবে পড়লে এর কঠোরতম আয়াতগুলোও সেই দানেরই অংশ।"
+          }
+        ]
+      }
+    ]
+  },
   "41:3": {
     "sections": [
       {
