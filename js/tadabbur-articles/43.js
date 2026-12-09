@@ -2063,6 +2063,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Magic First, Then a Condition",
+          "bn": "আগে জাদু, পরে শর্ত"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu, and they said, continues a speech already begun. In 43:29 Allah gave these people and their fathers enjoyment until the truth and a clear messenger reached them; in 43:30, when the truth came, they called it magic and said they disbelieved in it. At-Tabari reads the two sayings as one speech. The idolaters of Quraysh, in his paraphrase, said: this is magic, and if it is true, why was it not sent down upon a great man from one of these two towns, Makkah or at-Ta'if?",
+            "bn": "ওয়া কালূ, আর তারা বলল: কথাটা আগেই শুরু হওয়া এক বক্তব্যের ধারাবাহিকতা। ৪৩:২৯ আয়াতে আল্লাহ বলেছেন, তিনি এদের ও এদের বাপদাদাদের ভোগের সামগ্রী দিয়েছিলেন, যতদিন না সত্য আর সুস্পষ্ট রাসুল তাদের কাছে এলেন। ৪৩:৩০ আয়াতে সত্য আসার পর তারা একে জাদু বলল, আর জানিয়ে দিল যে তারা একে মানে না। তাবারী দুটো কথাকে একটানা এক বক্তব্য হিসেবে পড়েন। তাঁর ভাষ্যে কুরাইশের মুশরিকরা বলেছিল: এ তো জাদু। আর যদি সত্যই হয়, তবে এই দুই জনপদ, মক্কা বা তায়েফের কোনো একটির কোনো গণ্যমান্য লোকের উপর কেন নাযিল হল না?"
+          },
+          {
+            "en": "The Muyassar keeps the same hinge in its paraphrase: if this Qur'an is truly from Allah, why was it not sent down upon a great man from one of these two towns? People who had just pronounced the Qur'an magic now speak, for the length of one clause, as though it might be true. Ibn Kathir glosses their saying as the words of people objecting against the One who sent it down. The quarrel has left the words themselves and moved to a new question: who received them?",
+            "bn": "মুয়াসসারও তার ব্যাখ্যায় একই জোড় ধরে রাখে: এই কুরআন যদি সত্যিই আল্লাহর কাছ থেকে এসে থাকে, তবে এই দুই জনপদের কোনো একটির কোনো গণ্যমান্য লোকের উপর কেন নাযিল হল না? যারা এইমাত্র কুরআনকে জাদু বলে রায় দিল, তারাই এখন অন্তত একটি বাক্যাংশ জুড়ে এমনভাবে কথা বলছে, যেন এটা সত্য হলেও হতে পারে। ইবন কাসীর তাদের এ কথাকে দেখেন আপত্তিকারীদের কথা হিসেবে, যাদের আপত্তি খোদ নাযিলকারীর বিরুদ্ধে। ঝগড়াটা এখন আর কথাগুলো নিয়ে নয়। নতুন প্রশ্ন উঠেছে: এগুলো পেল কে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not, and Upon Whom",
+          "bn": "কেন নয়, আর কার উপর"
+        },
+        "p": [
+          {
+            "en": "Lawla here asks why not. Al-Qurtubi and Ibn Kathir both gloss it with hala: why was it not? Nuzzila means was sent down, and the sentence leaves the sender unnamed. Note what they call it. A verse earlier they called it magic; here they name it hadha al-Qur'an, this Qur'an, and the complaint concerns only where it was sent. The objection does not touch what the recitation says. It asks for a different recipient.",
+            "bn": "লাওলা এখানে প্রশ্ন তোলে: কেন হল না? কুরতুবী ও ইবন কাসীর দুজনেই এর অর্থ করেন 'হাল্লা' দিয়ে, অর্থাৎ কেন এমন হল না? নুযযিলা মানে নাযিল করা হল। কে নাযিল করলেন, বাক্যটি তা মুখে আনে না। লক্ষ করুন, জিনিসটাকে তারা কী নামে ডাকছে। এক আয়াত আগে তারা একে জাদু বলেছিল, এখানে বলছে হাযাল কুরআন, এই কুরআন। আপত্তি শুধু এটা কোথায় নাযিল হল, তা নিয়ে। তিলাওয়াতে কী বলা হচ্ছে, আপত্তিটা সেদিকে যায়ই না। সে চায় অন্য কোনো প্রাপক।"
+          },
+          {
+            "en": "The adjective comes last. The Arabic runs 'ala rajulin min al-qaryatayni 'azim, upon a man from the two towns, great, and the sentence ends on the very quality they were asking for. Ibn Kathir's paraphrase sets the word back beside the noun and adds a phrase of his own: a man great and big in their eyes, from the two towns. In their eyes carries the point, since the greatness in question is the kind they already recognised. Al-Qurtubi also notes, without saying who read it so, a reading of rajul with a still jim, rajl.",
+            "bn": "যে শব্দে তাদের আসল চাওয়া, সেই আযীম (গণ্যমান্য) এসেছে বাক্যের একেবারে শেষে। আরবিতে বাক্যটা চলে এভাবে: আলা রাজুলিম মিনাল কারইয়াতাইনি আযীম, দুই জনপদের এক লোকের উপর, গণ্যমান্য। যে গুণটা তারা চাইছিল, বাক্য থামে ঠিক সেখানেই। ইবন কাসীর ব্যাখ্যায় শব্দটাকে 'লোক'-এর পাশে ফিরিয়ে আনেন, আর নিজের দিক থেকে একটা কথা জুড়ে দেন: তাদের চোখে বড় ও গণ্যমান্য এক লোক, দুই জনপদের। 'তাদের চোখে' কথাটাতেই আসল ইঙ্গিত, কারণ যে বড়ত্বের কথা হচ্ছে, তা তাদের আগে থেকে চেনা বড়ত্ব। কুরতুবী আরও উল্লেখ করেন, কে পড়েছেন তা না বলে, যে রাজুল শব্দটি জীম সাকিন করে রাজল পড়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From One of Two Towns",
+          "bn": "দুই জনপদের কোনো একটি থেকে"
+        },
+        "p": [
+          {
+            "en": "Which two towns? Ibn Kathir names them Makkah and at-Ta'if and lists those who said so: Ibn 'Abbas, 'Ikrima, Muhammad ibn Ka'b al-Qurazi, Qatada, as-Suddi and Ibn Zayd. At-Tabari and the Muyassar give the same pair, al-Qurtubi states it without discussion, and none of the commentaries fetched for this verse proposes any other. The word al-qaryatayn is a dual and carries the definite article, as if everyone listening knew which towns were meant.",
+            "bn": "কোন দুই জনপদ? ইবন কাসীর নাম বলেন মক্কা ও তায়েফ, আর যাঁরা এ কথা বলেছেন তাঁদের তালিকাও দেন: ইবন আব্বাস (রাঃ), ইকরিমা, মুহাম্মাদ ইবন কা'ব আল-কুরাযী, কাতাদা, সুদ্দী ও ইবন যায়দ। তাবারী ও মুয়াসসারও একই জোড়ার কথা বলেন, আর কুরতুবী কোনো আলোচনা ছাড়াই সোজা লিখে দেন। এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই অন্য কোনো জোড়ার কথা তোলে না। আল-কারইয়াতাইন শব্দটা দ্বিবচন, সঙ্গে আছে নির্দিষ্ট করার 'আল'। যেন কোন দুই জনপদ, তা শ্রোতারা সবাই জানে।"
+          },
+          {
+            "en": "The harder question is how one man can come from two towns at once. Al-Qurtubi offers two ways to read min al-qaryatayn. It may mean from one of the two towns, as in 55:22, where pearls and coral come out from both of them and the sense, he says, is from one of them. Or it may mean upon one of two men, one from each town. At-Tabari and the Muyassar take the first way, writing min ihda, from one of, into their paraphrase.",
+            "bn": "কঠিন প্রশ্নটা অন্যখানে: একজন মানুষ একসঙ্গে দুই জনপদ থেকে আসে কী করে? মিনাল কারইয়াতাইন কথাটির দুটি পাঠ কুরতুবী সামনে রাখেন। প্রথম পাঠে অর্থ হল দুই জনপদের কোনো একটি থেকে, যেমন ৫৫:২২ আয়াতে মুক্তা ও প্রবাল বের হয় 'দুটো থেকে', আর তাঁর ব্যাখ্যায় সেখানে অর্থ হল এ দুটোর একটি থেকে। দ্বিতীয় পাঠে অর্থ হল দুজন লোকের একজনের উপর, যাদের একজন এক জনপদের, অন্যজন অপরটির। তাবারী ও মুয়াসসার প্রথম পথটাই ধরেন। নিজেদের ব্যাখ্যায় তাঁরা লিখে দেন 'মিন ইহদা', অর্থাৎ কোনো একটি থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names the Chains Supplied",
+          "bn": "বর্ণনাসূত্রে আসা নামগুলো"
+        },
+        "p": [
+          {
+            "en": "Who was the great man? At-Tabari carries a report back to Ibn 'Abbas: by the great one was meant al-Walid ibn al-Mughira of Quraysh, or Habib ibn 'Amr ibn 'Umayr ath-Thaqafi. Al-Baghawi gives the same pair and says it is narrated from Ibn 'Abbas, and al-Qurtubi has Ibn 'Abbas name Habib as the great man of at-Ta'if. Mujahid, in at-Tabari and al-Baghawi, names 'Utba ibn Rabi'a of Makkah and Ibn 'Abd Yalil of at-Ta'if; al-Qurtubi gives the second man's name as 'Umayr ibn 'Abd Yalil.",
+            "bn": "গণ্যমান্য লোকটি কে? তাবারী ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন: 'আযীম' বলে বোঝানো হয়েছে কুরাইশের ওয়ালীদ ইবনুল মুগীরাকে, অথবা হাবীব ইবন আমর ইবন উমায়র আস-সাকাফীকে। বাগাভীও একই জোড়া দেন এবং বলেন, এটি ইবন আব্বাস (রাঃ) থেকে বর্ণিত। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) তায়েফের গণ্যমান্য লোক হিসেবে হাবীবের নাম বলেন। তাবারী ও বাগাভীতে মুজাহিদের মতে লোক দুজন হল মক্কার উতবা ইবন রাবীআ আর তায়েফের ইবন আবদ ইয়ালীল। কুরতুবী দ্বিতীয়জনের নাম দেন উমায়র ইবন আবদ ইয়ালীল।"
+          },
+          {
+            "en": "Qatada's pair is al-Walid and 'Urwa ibn Mas'ud ath-Thaqafi of at-Ta'if, in at-Tabari, al-Qurtubi and al-Baghawi, and Ibn Zayd, in at-Tabari, calls 'Urwa the great man of the people of at-Ta'if. In one of Qatada's reports in at-Tabari, al-Walid himself is the speaker: if what Muhammad ﷺ said were true, he says, it would have been sent down on him, or on the Thaqafi whom the report names as 'Urwa ibn Mas'ud. A second report from Qatada adds something he says reached him about the clans of Quraysh; it comes as hearsay, and nothing here rests on it.",
+            "bn": "কাতাদার জোড়া হল ওয়ালীদ আর তায়েফের উরওয়া ইবন মাসঊদ আস-সাকাফী। তাবারী, কুরতুবী ও বাগাভী এ জোড়াই এনেছেন। তাবারীতে ইবন যায়দ উরওয়াকে বলেন তায়েফবাসীর গণ্যমান্য ব্যক্তি। তাবারীর আনা কাতাদার একটি বর্ণনায় বক্তা খোদ ওয়ালীদ: মুহাম্মাদ ﷺ যা বলেন তা যদি সত্য হত, তবে তা নাযিল হত তার নিজের উপর, নয়তো সেই সাকাফী লোকটির উপর, বর্ণনায় যার নাম উরওয়া ইবন মাসঊদ। কাতাদার আরেকটি বর্ণনায় কুরাইশের গোত্রগুলো নিয়ে তাঁর কানে আসা একটি কথা আছে। সেটা এসেছে শোনা কথা হিসেবেই, তাই এখানে তার উপর কিছুই দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "As-Suddi, in at-Tabari, names al-Walid and Kinana ibn 'Abd ibn 'Amr ibn 'Umayr, the great man of the people of at-Ta'if. Ibn Kathir widens the list: Malik from Zayd ibn Aslam, with ad-Dahhak and as-Suddi, gives al-Walid and Mas'ud ibn 'Amr ath-Thaqafi, and Mujahid is credited with two further answers besides his first. Ma'arif al-Qur'an, citing Ruh al-Ma'ani, gathers al-Walid and 'Utba from Makkah and 'Urwa, Habib or Kinana from at-Ta'if. One pattern stands out: the Makkan name is nearly always al-Walid, while the man from at-Ta'if changes with almost every chain.",
+            "bn": "তাবারীতে সুদ্দী নাম বলেন ওয়ালীদ আর কিনানা ইবন আবদ ইবন আমর ইবন উমায়রের, যিনি তায়েফবাসীর গণ্যমান্য ব্যক্তি। ইবন কাসীর তালিকাটা আরও লম্বা করেন। যায়দ ইবন আসলাম থেকে মালিক, সঙ্গে দাহহাক ও সুদ্দী, নাম দেন ওয়ালীদ আর মাসঊদ ইবন আমর আস-সাকাফীর। মুজাহিদের নামে প্রথম মতের বাইরে আরও দুটি মত তিনি উল্লেখ করেন। মাআরিফুল কুরআন রূহুল মাআনীর বরাতে নামগুলো এক জায়গায় জড়ো করে: মক্কা থেকে ওয়ালীদ ও উতবা, আর তায়েফ থেকে উরওয়া, হাবীব বা কিনানা। একটা ধারা চোখে পড়ে: মক্কার নামটা প্রায় সবসময় ওয়ালীদ, অথচ তায়েফের লোকটির নাম প্রায় প্রতিটি বর্ণনাসূত্রে বদলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Name Fixed by Revelation",
+          "bn": "ওহিতে কোনো নাম ঠিক করা নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets the reports out and then declines to choose. The soundest course, he says, is to say what Allah said in reporting these idolaters, since any of these men may have been meant, and Allah has given us no indication of whom they meant, neither in His Book nor on the tongue of His Messenger ﷺ; the disagreement, he adds, exists as he has shown. Ibn Kathir arrives at a similar place by another road. The apparent sense, he writes, is that they meant a great man from either of the two towns, whoever he might be.",
+            "bn": "তাবারী বর্ণনাগুলো সাজিয়ে দেন, কিন্তু কোনোটিকে বেছে নেন না। তাঁর মতে সবচেয়ে সঠিক পথ হল, আল্লাহ এই মুশরিকদের কথা জানাতে গিয়ে যা বলেছেন, ঠিক সেটুকুই বলা। কারণ এদের যে কাউকেই বোঝানো হয়ে থাকতে পারে, আর তারা কাকে বুঝিয়েছিল, সে বিষয়ে আল্লাহ তাঁর কিতাবে বা তাঁর রাসুল ﷺ-এর মুখে আমাদের জন্য কোনো ইঙ্গিত রাখেননি। মতভেদটা রয়েই গেছে, যেমন তিনি দেখিয়েছেন। ইবন কাসীর অন্য পথ ধরে প্রায় একই জায়গায় পৌঁছান। তিনি লেখেন, বাহ্যিক অর্থ হল তারা দুই জনপদের যেকোনো একটির কোনো গণ্যমান্য লোককে বুঝিয়েছিল, সে যে-ই হোক।"
+          },
+          {
+            "en": "The two positions differ in kind. At-Tabari leaves a real question open for want of evidence; Ibn Kathir reads the sentence as asking for any great man, not a particular one. Neither settles on a name, and nothing here settles on one either. Al-Qurtubi adds only a line of lineage: al-Walid ibn al-Mughira was of Makhzum, and the paternal uncle of Abu Jahl. The verse itself keeps the sentence and leaves every name out, so what it preserves is a kind of saying rather than one man's grievance.",
+            "bn": "দুটি অবস্থানের ধরন আলাদা। তাবারী প্রমাণের অভাবে একটা সত্যিকারের প্রশ্ন খোলা রাখেন। ইবন কাসীর বাক্যটাকে পড়েন নির্দিষ্ট একজনের নয়, যেকোনো গণ্যমান্য লোকের দাবি হিসেবে। কেউই কোনো নাম চূড়ান্ত করেন না, এখানেও তা করা হচ্ছে না। কুরতুবী শুধু বংশের একটা সূত্র যোগ করেন: ওয়ালীদ ইবনুল মুগীরা ছিল মাখযূম গোত্রের লোক, আবু জাহলের চাচা। আয়াত নিজে কথাটা রেখে দিয়েছে, কিন্তু কোনো নাম রাখেনি। তাই যা থেকে গেছে, তা কোনো একজন মানুষের ক্ষোভ নয়, বরং এক ধরনের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Message to Its Bearer",
+          "bn": "বার্তা ছেড়ে বাহকের দিকে"
+        },
+        "p": [
+          {
+            "en": "Read with the verse before it, the sentence shows an argument changing ground. In 43:30 the charge is laid against the message: it is magic. In 43:31, as at-Tabari and the Muyassar paraphrase it, the speakers allow for the sake of argument that the message may be true, and move the charge to the man who received it. The question now is whether this man, with his standing and means, was fit to receive them.",
+            "bn": "আগের আয়াতের সঙ্গে মিলিয়ে পড়লে দেখা যায়, যুক্তিটা জায়গা বদলাচ্ছে। ৪৩:৩০ আয়াতে অভিযোগ বার্তার বিরুদ্ধে: এ তো জাদু। ৪৩:৩১ আয়াতে, তাবারী ও মুয়াসসারের ব্যাখ্যা অনুযায়ী, বক্তারা তর্কের খাতিরে মেনে নিচ্ছে যে বার্তাটা সত্য হলেও হতে পারে, আর অভিযোগটা সরিয়ে নিচ্ছে যিনি তা পেয়েছেন, তাঁর দিকে। প্রশ্ন এখন এই: নিজের মর্যাদা আর সামর্থ্য নিয়ে এই মানুষটি এসব পাওয়ার উপযুক্ত ছিলেন কি না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an traces an earlier step in the same retreat. At first, it says, the pagans would not accept that a man who eats and drinks and walks in the markets could be Allah's messenger at all. When the Qur'an made clear that every prophet before him had been human, they took up another argument: if prophethood had to be given to a human being, why not to some wealthy man of high rank and position from Makkah or at-Ta'if, instead of the Prophet ﷺ, who was not so wealthy?",
+            "bn": "মাআরিফুল কুরআন এই পিছু হটার আরও আগের একটি ধাপ দেখায়। তার ভাষ্যে, শুরুতে মুশরিকরা মানতেই রাজি ছিল না যে, যে মানুষ খায়, পান করে, বাজারে হাঁটে, সে আল্লাহর রাসুল হতে পারে। কুরআন যখন স্পষ্ট করে দিল যে আগের সব নবীই মানুষ ছিলেন, তখন তারা নতুন যুক্তি ধরল: নবুওয়াত যদি মানুষকেই দিতে হয়, তবে মক্কা বা তায়েফের উঁচু পদ ও প্রতিপত্তির কোনো ধনী লোককে কেন নয়? কেন নবী ﷺ-কে, যাঁর তেমন ধনসম্পদ ছিল না?"
+          },
+          {
+            "en": "Ibn Kathir, commenting on the verse just before, names what lay beneath the words: \"they were arrogant and stubborn, and they pushed him away out of disbelief, envy and transgression.\" If that was the ground, no wonder the argument kept moving: when a charge is not the real reason, a failed charge is simply exchanged for another. At-Tabari's paraphrase, if it is true, then why not, shows how close the concession came to the surface: the possibility of truth was spoken aloud, and then set aside for a question of rank.",
+            "bn": "ঠিক আগের আয়াতের আলোচনায় ইবন কাসীর কথার নিচে কী ছিল, তার নাম বলেন: তারা ছিল অহংকারী ও একগুঁয়ে, আর কুফর, হিংসা ও সীমালঙ্ঘনের বশে তাঁকে ঠেলে সরিয়ে দিয়েছিল। ভিত্তি যদি এটাই হয়, তবে যুক্তির বারবার জায়গা বদলানোয় অবাক হওয়ার কিছু নেই। অভিযোগ যখন আসল কারণ নয়, তখন এক অভিযোগ না টিকলে আরেকটা এনে বসানো হয়। তাবারীর ভাষ্য, 'যদি সত্যই হয়, তবে কেন নয়', দেখায় মেনে নেওয়াটা কতটা কাছে এসে গিয়েছিল। সত্য হওয়ার সম্ভাবনাটা মুখে উচ্চারিত হল, তারপর পদমর্যাদার প্রশ্ন তুলে তা সরিয়ে রাখা হল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Scale Weighs Greatness",
+          "bn": "বড়ত্ব মাপে কার দাঁড়িপাল্লা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di meets the word 'azim on its own ground. Had they known the realities of men, he writes, and the qualities by which a man's high standing and great rank with Allah and with His creation are known, they would have known that Muhammad ibn 'Abd Allah ibn 'Abd al-Muttalib ﷺ is the greatest of men in worth, the most complete in intellect, the most abundant in knowledge, the weightiest in judgement and resolve, the most perfect in character, the widest in mercy, and the best guided and most God-fearing of them.",
+            "bn": "সা'দী 'আযীম' শব্দটার মোকাবিলা করেন তার নিজের মাঠেই। তিনি লেখেন, তারা যদি মানুষের আসল পরিচয় জানত, জানত সেই গুণগুলো, যা দিয়ে আল্লাহর কাছে ও তাঁর সৃষ্টির কাছে কারও উঁচু মর্যাদা আর বড় অবস্থান চেনা যায়, তবে তারা বুঝত যে মুহাম্মাদ ইবন আবদুল্লাহ ইবন আবদুল মুত্তালিব ﷺ-ই মর্যাদায় সব মানুষের সেরা। বুদ্ধিতে তিনি সবচেয়ে পূর্ণ, জ্ঞানে সবচেয়ে সমৃদ্ধ, বিচারবুদ্ধি ও সংকল্পে সবচেয়ে ভারী, চরিত্রে সবচেয়ে পরিপূর্ণ, দয়ায় সবচেয়ে প্রশস্ত, আর হিদায়াত ও তাকওয়ায় সবার আগে।"
+          },
+          {
+            "en": "He then turns the comparison round. How could the idolaters prefer over him a man who had not caught the scent of an atom's weight of his perfection, a man who, as part of his offence and the height of his folly, took for the god he worshipped and called upon an idol, a tree or a stone that neither harms nor benefits? How is such a man made great? For as-Sa'di, the man they proposed failed at the first question: what does he worship?",
+            "bn": "তারপর তিনি তুলনাটা উল্টে দেন। মুশরিকরা কীভাবে তাঁর উপরে এমন কাউকে প্রাধান্য দেয়, যে তাঁর পূর্ণতার অণু পরিমাণেরও ঘ্রাণ পায়নি? এমন লোক, যার অপরাধ আর চরম নির্বুদ্ধিতার অংশ হল, যে ইলাহের সে ইবাদত করে আর যাকে ডাকে, তাকে সে বানিয়ে নিয়েছে কোনো মূর্তি, গাছ বা পাথর, যা ক্ষতিও করতে পারে না, উপকারও না। এমন লোককে বড় বলা হয় কীভাবে? সা'দীর চোখে তাদের প্রস্তাবিত লোকটি প্রথম প্রশ্নেই আটকে যায়: সে কিসের ইবাদত করে?"
+          },
+          {
+            "en": "The answer belongs to the next verse and is not retold here. As-Sa'di calls the Quraysh sentence an iqtirah, a proposal, and judges it void, because the ordering of every matter, of religion and of this world, is in Allah's hand alone. Ma'arif al-Qur'an counts two answers to the objection: the first in 43:32 and the second in the verses that follow it, from 43:33 on. As-Sa'di closes by citing 10:58, to show that Allah's favour in religion is better than worldly favour.",
+            "bn": "জবাবটা নিজে পরের আয়াতের বিষয়, তাই এখানে তা আবার বলা হচ্ছে না। সা'দী কুরাইশের এ কথাকে বলেন 'ইকতিরাহ', অর্থাৎ নিজেদের বানানো প্রস্তাব, আর রায় দেন যে তা বাতিল ও অসার। কারণ দ্বীন ও দুনিয়ার সব বিষয়ের পরিচালনা শুধু আল্লাহর হাতে। মাআরিফুল কুরআন এ আপত্তির দুটি জবাব গোনে: প্রথমটি ৪৩:৩২ আয়াতে, আর দ্বিতীয়টি তার পরের আয়াতগুলোতে, ৪৩:৩৩ থেকে শুরু করে। শেষে সা'দী ১০:৫৮ আয়াত উদ্ধৃত করে দেখান, দ্বীনের নিয়ামত দুনিয়ার নিয়ামতের চেয়ে উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed by Heart and Deed",
+          "bn": "অন্তর ও আমলের পাল্লায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. A general narration, not tied to this verse, holds up the same scale. Muslim records in his Sahih (2564c): Abu Huraira reported Allah's Messenger (ﷺ) as saying: Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds. Muslim placed it in his Sahih and gives it no separate grading. Wealth was the very credential the objectors asked of a messenger, and the narration names it among the things Allah does not look to.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে সরাসরি যুক্ত নয়, একই দাঁড়িপাল্লা তুলে ধরে। মুসলিম তাঁর সহীহ গ্রন্থে (২৫৬৪, তৃতীয় পাঠ) বর্ণনা করেছেন, আবু হুরায়রা (রাঃ) জানান, আল্লাহর রাসুল ﷺ বলেছেন: নিশ্চয়ই আল্লাহ তোমাদের চেহারা ও তোমাদের সম্পদের দিকে তাকান না, বরং তিনি তাকান তোমাদের অন্তর ও তোমাদের আমলের দিকে (আমাদের অনুবাদ)। মুসলিম বর্ণনাটি তাঁর সহীহ গ্রন্থে এনেছেন, আলাদা কোনো মান উল্লেখ করেননি। আপত্তিকারীরা রাসুলের কাছে যে যোগ্যতা চেয়েছিল, তা ছিল ধনসম্পদ। আর বর্ণনাটি ঠিক সেটিকেই গোনে সেসব জিনিসের মধ্যে, যার দিকে আল্লাহ তাকান না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse reports what the idolaters of Quraysh said about the Prophet ﷺ and the Qur'an in their own time. It licenses nothing against any living person or community: not against the people of Makkah or at-Ta'if, not against any clan or family, and not against anyone descended from a man named in these reports. Nor does it offer a present-day political lesson about rulers, parties or the rich. What it records is a habit of measuring greatness by wealth and rank, and that habit is held up for each reader to examine.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, কুরাইশের মুশরিকরা তাদের নিজেদের সময়ে নবী ﷺ ও কুরআন সম্পর্কে কী বলেছিল। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। মক্কা বা তায়েফের মানুষের বিরুদ্ধে নয়, কোনো গোত্র বা পরিবারের বিরুদ্ধে নয়, এসব বর্ণনায় যাদের নাম এসেছে তাদের কোনো বংশধরের বিরুদ্ধেও নয়। শাসক, দল বা ধনীদের নিয়ে আজকের রাজনীতির কোনো শিক্ষাও এ আয়াত দেয় না। এতে ধরা আছে টাকা আর পদ দিয়ে বড়ত্ব মাপার একটা অভ্যাস, আর সেই অভ্যাসই প্রত্যেক পাঠকের সামনে রাখা হয়েছে, নিজেকে যাচাই করার জন্য।"
+          },
+          {
+            "en": "The sentence is easy to hear in oneself. A reminder from someone without standing gets weighed by the speaker's rank before its content, while a claim from an admired name passes unexamined. The opposite habit can be practised: hear what is said first, and ask about rank afterwards, if at all. As-Sa'di's list of knowledge, judgement, character, mercy, guidance and fear of Allah is a fair scale to hold up to oneself before holding any scale up to someone else.",
+            "bn": "এ বাক্যটা নিজের ভেতরেও সহজে শোনা যায়। পদমর্যাদাহীন কারও কাছ থেকে উপদেশ এলে আমরা কথার আগে বক্তার অবস্থান মাপি। আর পছন্দের কোনো নাম থেকে কোনো দাবি এলে তা যাচাই ছাড়াই পার পেয়ে যায়। উল্টো অভ্যাসটা চর্চা করা যায়: আগে শুনুন কী বলা হচ্ছে, পদমর্যাদার প্রশ্ন তুলতেই হলে পরে তুলুন। সা'দীর তালিকা, অর্থাৎ জ্ঞান, বিচারবুদ্ধি, চরিত্র, দয়া, হিদায়াত আর তাকওয়া, অন্য কারও দিকে কোনো মাপকাঠি তোলার আগে নিজের সামনে তুলে ধরার মতো ন্যায্য মাপকাঠি।"
+          }
+        ]
+      }
+    ]
+  },
   "43:32": {
     "sections": [
       {

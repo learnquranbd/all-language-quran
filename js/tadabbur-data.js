@@ -53509,6 +53509,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh every dealing and judgement by the justice Allah sent down with His Book, and do it now, for no one knows how near the Hour is.",
     "lessonBn": "প্রতিটি লেনদেন আর প্রতিটি বিচার মাপুন সেই ইনসাফ দিয়ে, যা আল্লাহ তাঁর কিতাবের সঙ্গে নাযিল করেছেন। আর তা করুন এখনই, কারণ কিয়ামত কত কাছে কেউ জানে না।"
+  },
+  "43:31": {
+    "reflectionEn": "First they called it magic. Then the complaint changed shape: if this Qur'an is really from Allah, why was it not sent down upon a great man from one of the two towns? The words were no longer being weighed; the man was being weighed instead, and on the only scale they trusted, wealth and standing among their own. The verse names nobody, so the sentence is easy to recognise in any age, including my own. Before I listen to a reminder, do I check the speaker's rank first? Do I wait for truth to come from someone I already admire, and let it pass by when it comes from someone plain?",
+    "reflectionBn": "প্রথমে তারা একে জাদু বলে উড়িয়ে দিল। তারপর আপত্তির চেহারা বদলে গেল: এই কুরআন যদি সত্যিই আল্লাহর কাছ থেকে আসে, তবে দুই জনপদের কোনো গণ্যমান্য লোকের উপর কেন নাযিল হল না? কথাগুলো আর মাপা হচ্ছে না, মাপা হচ্ছে মানুষটাকে। আর মাপার দাঁড়িপাল্লা সেটাই, যেটা তারা চিনত: টাকা আর নিজেদের লোকের মধ্যে প্রতিপত্তি। আয়াতে কারও নাম নেই, তাই কথাটা যেকোনো যুগে সহজেই চেনা যায়, আমার নিজের যুগেও। কোনো উপদেশ শোনার আগে আমি কি বক্তার পদমর্যাদা দেখে নিই? যাকে আগে থেকেই বড় মানি, শুধু তার মুখ থেকে সত্য আসার অপেক্ষায় থাকি, আর সাধারণ কেউ বললে পাশ কাটিয়ে যাই?",
+    "pointsEn": [
+      "When someone offers me sound advice, how much does their position or wealth decide whether I listen?",
+      "Whose words have I set aside because of who they were, before I had weighed what they actually said?",
+      "When an argument goes against me, do I stay with the point, or move on to finding fault with the person who made it?",
+      "What do I quietly count as greatness in a person, and would that measure survive if Allah's measure were set beside it?",
+      "Is there something I have accepted only because it came from someone I admire?"
+    ],
+    "pointsBn": [
+      "কেউ ভালো পরামর্শ দিলে আমি শুনব কি না, তার কতটা ঠিক করে দেয় তার পদ বা টাকাপয়সা?",
+      "মানুষটা কে, শুধু তা দেখে কার কথা আমি সরিয়ে রেখেছি, কথাটা আসলে কী, তা ওজন করে দেখার আগেই?",
+      "তর্কে হারতে বসলে আমি কি মূল প্রসঙ্গে থাকি, নাকি যে কথাটা বলেছে তার দোষ খুঁজতে শুরু করি?",
+      "মনে মনে কোন জিনিসকে আমি মানুষের বড়ত্ব বলে ধরি? আল্লাহর মাপকাঠির পাশে রাখলে সে মাপ কি টিকবে?",
+      "এমন কিছু কি আছে, যা আমি মেনে নিয়েছি শুধু এই কারণে যে তা এসেছে আমার পছন্দের কারও মুখ থেকে?"
+    ],
+    "lessonEn": "Weigh a message by what it says, and people by Allah's measure, never by the wealth or standing of the one who brings it.",
+    "lessonBn": "বার্তাকে মাপুন তার কথা দিয়ে, আর মানুষকে মাপুন আল্লাহর মাপকাঠিতে; যে বার্তা নিয়ে আসে, তার টাকা বা পদমর্যাদা দিয়ে কখনো নয়।"
   }
 };
 
