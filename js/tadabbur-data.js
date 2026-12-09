@@ -46417,6 +46417,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When those around you bow to what Allah commands, join them; never let pride or envy keep you standing apart, for that refusal was where the enemy's enmity began.",
     "lessonBn": "আশপাশের মানুষ যখন আল্লাহর হুকুমের সামনে মাথা নত করে, আপনিও তাদের সঙ্গে শামিল হোন। অহংকার বা হিংসাকে কখনো আপনাকে আলাদা করে দাঁড় করিয়ে রাখতে দেবেন না, কারণ শত্রুর শত্রুতা শুরু হয়েছিল ঠিক এমন অস্বীকার থেকেই।"
+  },
+  "15:51": {
+    "reflectionEn": "Allah has just told His servants that He is the Forgiving, the Merciful, and that His punishment is the painful one. Then comes a second instruction: tell them about the guests of Ibrahim. The story is not opened as a visit of angels, though angels they were. It is named from the host's side, with one word, guest, that covers the whole party. Another telling has him call them a people unknown, and still he hurried to feed them. The same visitors brought good news of a son to his house and news of punishment for the people of Lut. When someone I do not know comes to my door, do I serve first, or size them up first? And do I hear this story as news meant for me?",
+    "reflectionBn": "আল্লাহ এইমাত্র তাঁর বান্দাদের জানিয়েছেন, তিনি ক্ষমাশীল, দয়ালু, আর তাঁর শাস্তিই যন্ত্রণাদায়ক শাস্তি। এরপর আসে দ্বিতীয় নির্দেশ: তাদেরকে ইবরাহীমের মেহমানদের কথা শোনাও। কাহিনির শুরুতে ফেরেশতাদের আগমনের কথা বলা হয়নি, যদিও তাঁরা ফেরেশতাই ছিলেন। নাম দেওয়া হয়েছে মেজবানের দিক থেকে, একটিমাত্র শব্দে: মেহমান। সেই এক শব্দেই পুরো দলটা ধরা। আরেক বর্ণনায় তিনি তাঁদের বলেছেন অপরিচিত লোক, তবু তাঁদের খাওয়াতে ছুটে গেছেন। একই অতিথিরা তাঁর ঘরে আনলেন পুত্রের সুসংবাদ, আর লূতের সম্প্রদায়ের জন্য শাস্তির খবর। অচেনা কেউ যখন আমার দরজায় আসে, আমি কি আগে আপ্যায়ন করি, নাকি আগে তাকে মেপে দেখি? আর এ কাহিনি কি আমি নিজের জন্য পাঠানো খবর হিসেবে শুনি?",
+    "pointsEn": [
+      "When someone I do not know arrives at my door or my table, is my first move to serve them or to size them up?",
+      "This story was told so that its hearers would take a lesson and a model from it. Which part of Ibrahim's conduct do I actually copy, and which do I only admire?",
+      "Do I read the stories of the prophets as history about other people, or as news addressed to me?",
+      "Is there a guest, a relative or a neighbour I have kept waiting for my hospitality because the visit did not suit me?",
+      "The same visitors brought joy to one house and warning about a town. When good news reaches me, do I remember that mercy and accountability come from the same Lord?"
+    ],
+    "pointsBn": [
+      "অচেনা কেউ যখন আমার দরজায় বা দস্তরখানে এসে পড়ে, আমার প্রথম কাজ কি তার খেদমত, নাকি তাকে যাচাই করা?",
+      "এ কাহিনি শোনানো হয়েছে যাতে শ্রোতারা এখান থেকে শিক্ষা নেয় আর আদর্শ খুঁজে পায়। ইবরাহীম (আঃ)-এর আচরণের কোন অংশ আমি সত্যিই মেনে চলি, আর কোনটা শুধু মুগ্ধ হয়ে দেখি?",
+      "নবীদের কাহিনি আমি কি অন্যদের ইতিহাস হিসেবে পড়ি, নাকি আমার কাছে পাঠানো খবর হিসেবে?",
+      "এমন কোনো মেহমান, আত্মীয় বা প্রতিবেশী কি আছে, যার আপ্যায়ন আমি ফেলে রেখেছি শুধু এ কারণে যে তার আসাটা আমার সুবিধামতো হয়নি?",
+      "একই অতিথিরা এক ঘরে আনলেন আনন্দ, আর এক জনপদের ব্যাপারে আনলেন সতর্কবাণী। সুসংবাদ পেলে আমার কি মনে থাকে যে রহমত আর জবাবদিহি একই রবের কাছ থেকে আসে?"
+    ],
+    "lessonEn": "Honour the guest who comes to you, even a stranger, and hear the prophets' stories as news meant for you, a lesson and a model to follow.",
+    "lessonBn": "যে মেহমান আপনার কাছে আসে, অচেনা হলেও তাকে সম্মান করুন, আর নবীদের কাহিনি শুনুন নিজের জন্য পাঠানো খবর হিসেবে: শিক্ষা নেওয়ার আর অনুসরণ করার আদর্শ হিসেবে।"
   }
 };
 

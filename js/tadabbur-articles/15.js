@@ -3395,6 +3395,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Inform Them, a Second Time",
+          "bn": "দ্বিতীয়বার জানানোর হুকুম"
+        },
+        "p": [
+          {
+            "en": "The verse is four Arabic words: wa-nabbi'hum 'an dayfi Ibrahim, and inform them about the guests of Ibrahim. It uses the same verb as 15:49, where Allah said nabbi' 'ibadi, inform My servants that I am the Forgiving, the Merciful, and went on in 15:50 to say that His punishment is the painful punishment. The article on 15:49 reads those two verses closely and is not repeated here. In this verse the waw, and, joins a second command to the first. After the names comes a story.",
+            "bn": "আয়াতটি আরবিতে চারটি শব্দের: ওয়া নাব্বি'হুম 'আন দাইফি ইবরাহীম, আর তাদেরকে ইবরাহীমের মেহমানদের কথা জানাও। ক্রিয়াটি ১৫:৪৯ আয়াতেরই। সেখানে আল্লাহ বলেছিলেন নাব্বি' 'ইবাদী, আমার বান্দাদের জানিয়ে দাও যে আমি ক্ষমাশীল, দয়ালু। ১৫:৫০ আয়াতে তার সঙ্গে যোগ হয়েছিল, তাঁর শাস্তিই যন্ত্রণাদায়ক শাস্তি। ওই দুই আয়াতের বিস্তারিত পাঠ ১৫:৪৯-এর প্রবন্ধে আছে, এখানে আর ফিরিয়ে বলা হচ্ছে না। এ আয়াতের শুরুর ওয়াও, অর্থাৎ 'আর', প্রথম হুকুমের সঙ্গে দ্বিতীয় হুকুমটি জুড়ে দেয়। নামগুলোর পরে আসে একটি কাহিনি।"
+          },
+          {
+            "en": "The preposition 'an, about, points at something the verse does not spell out, and the commentators fill it in. Ibn Kathir adds one word: tell them, O Muhammad, about the qissa, the story, of the guests of Ibrahim. Al-Baghawi keeps to the persons: 'an adyafihi, about his guests. As-Sa'di calls it that wondrous story. The verse itself names no event, no visit, no meal and no news. It names only the guests, and everything the following verses tell is gathered under that single word.",
+            "bn": "'আন অব্যয়টির অর্থ 'সম্পর্কে'। কোন বিষয়ের দিকে এটি ইশারা করছে, আয়াত তা খুলে বলে না, তাফসীরকারেরা বলে দেন। ইবন কাসীর একটি শব্দ যোগ করেন: হে মুহাম্মাদ, তাদেরকে ইবরাহীমের মেহমানদের কিসসা, অর্থাৎ ঘটনা, জানাও। বাগাভী মানুষগুলোর কথাতেই থাকেন: 'আন আদইয়াফিহী, তাঁর অতিথিদের সম্পর্কে। সা'দী একে বলেন সেই বিস্ময়কর কাহিনি। আয়াত নিজে কোনো ঘটনার নাম নেয় না। আগমন, খাবার, সুসংবাদ, কিছুই না। নাম নেয় শুধু মেহমানদের। পরের আয়াতগুলো যা কিছু বলে, সবই এই এক শব্দের নিচে এসে জড়ো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Them, or My Servants",
+          "bn": "তারা, নাকি আমার বান্দারা"
+        },
+        "p": [
+          {
+            "en": "The verb is addressed to one person and its object is a plural pronoun, hum, them. The commentators agree on the one addressed. As-Sa'di opens with the words: Allah says to His Prophet Muhammad ﷺ. Ibn Kathir has inform them, O Muhammad, and the Muyassar inform them, O Messenger. At-Tabari goes a step further and names the hearers. Allah, exalted be His mention, says to His Prophet Muhammad ﷺ: and inform My servants, O Muhammad, about the guests of Ibrahim. In his gloss, them is 'ibadi, the servants of 15:49.",
+            "bn": "ক্রিয়াটির সম্বোধন একজনকে, আর তার কর্ম বহুবচনের সর্বনাম হুম, তাদেরকে। কাকে সম্বোধন করা হচ্ছে, এ ব্যাপারে তাফসীরকারেরা একমত। সা'দী শুরুই করেন এ কথায়: আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন। ইবন কাসীরের ভাষায়, হে মুহাম্মাদ, তাদেরকে জানাও। মুয়াসসারে আছে, হে রাসূল, তাদেরকে জানাও। তাবারী আরেক ধাপ এগিয়ে শ্রোতাদের নামও বলে দেন। তাঁর ভাষ্যে আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন: হে মুহাম্মাদ, আমার বান্দাদের ইবরাহীমের মেহমানদের কথা জানাও। অর্থাৎ তাঁর ব্যাখ্যায় 'তাদেরকে' মানে ১৫:৪৯ আয়াতের 'ইবাদী, আমার বান্দারা।"
+          },
+          {
+            "en": "This is not a dispute. The others leave the pronoun as it stands, and at-Tabari spells out whom he takes it to mean. His reading has a plain consequence. The people who have just been told that their Lord forgives and that His punishment is painful are the same people who now hear about Ibrahim's guests. The story is not addressed to a new audience. It is handed to the one already listening, through the Prophet ﷺ, who is told first to state the two truths and then to tell the story.",
+            "bn": "এখানে কোনো মতভেদ নেই। অন্যরা সর্বনামটি যেমন আছে তেমন রেখে দেন, আর তাবারী খুলে বলেন তিনি এতে কাদের বোঝেন। তাঁর এ পাঠের একটা সোজা ফল আছে। যাদের এইমাত্র শোনানো হলো যে তাদের রব ক্ষমা করেন আর তাঁর শাস্তি যন্ত্রণাদায়ক, ইবরাহীমের মেহমানদের কাহিনিও শুনছে ঠিক তারাই। কাহিনিটি নতুন কোনো শ্রোতার জন্য নয়। যে আগে থেকেই শুনছে, তার হাতেই তুলে দেওয়া হচ্ছে, নবী ﷺ-এর মাধ্যমে। তাঁকে প্রথমে বলা হলো দুটি সত্য জানাতে, তারপর কাহিনিটি শোনাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Singular Noun, Many Visitors",
+          "bn": "এক শব্দে বহু অতিথি"
+        },
+        "p": [
+          {
+            "en": "Dayf has the shape of a singular noun, yet the visitors are more than one. The very next verse says dakhalu, they entered, and qalu, they said. Ibn Kathir explains that dayf is used for one person and for a group, like zawr, visitors, and safr, travellers. Al-Baghawi widens it: dayf is a noun that falls on one, on two and on many, on male and on female. When the Muyassar and al-Baghawi paraphrase the verse, both reach for a plural form, duyuf or adyaf, so that the reader is in no doubt.",
+            "bn": "দাইফ শব্দের গঠন একবচনের, অথচ অতিথি একাধিক। ঠিক পরের আয়াতেই আছে দাখালূ, তারা প্রবেশ করল, আর কালূ, তারা বলল। ইবন কাসীর ব্যাখ্যা দেন, দাইফ শব্দটি একজনের জন্যও বলা হয়, একদলের জন্যও, যেমন যাওর, মানে দর্শনার্থী, আর সাফর, মানে মুসাফির দল। বাগাভী আরও বিস্তৃত করেন। তাঁর মতে দাইফ এমন বিশেষ্য, যা একজন, দুজন, বহুজন, পুরুষ ও নারী, সবার বেলায় খাটে। মুয়াসসার আর বাগাভী আয়াতের ব্যাখ্যা দিতে গিয়ে দুজনেই বহুবচনের রূপ নেন, দুয়ূফ বা আদইয়াফ, যাতে পাঠকের মনে কোনো সংশয় না থাকে।"
+          },
+          {
+            "en": "The same pairing appears in the one other place that calls Ibrahim's visitors by this word. Surat adh-Dhariyat opens the account in 51:24 with hal ataka hadithu dayfi Ibrahima l-mukramin: has the story of the honoured guests of Ibrahim reached you? There the singular dayf carries a plural adjective, al-mukramin. The verse in al-Hijr does not say how many guests there were, and none of the commentators fetched for it gives a number, so this article gives none either. What the word does tell us is that the party is treated as one visit to one house.",
+            "bn": "ইবরাহীমের অতিথিদের এই শব্দে ডাকা হয়েছে আর মাত্র এক জায়গায়, আর সেখানেও একই জুটি দেখা যায়। সূরা যারিয়াতে ৫১:২৪ আয়াত কাহিনি শুরু করে এভাবে: হাল আতাকা হাদীসু দাইফি ইবরাহীমাল মুকরামীন, ইবরাহীমের সম্মানিত মেহমানদের খবর কি তোমার কাছে পৌঁছেছে? সেখানে একবচনের দাইফের বিশেষণ বহুবচনের, আল-মুকরামীন। সূরা হিজরের আয়াত বলে না মেহমান কতজন ছিলেন। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই সংখ্যা দেয় না, তাই এ প্রবন্ধেও কোনো সংখ্যা নেই। শব্দটি যা জানায় তা হলো, পুরো দলটা এক ঘরে এক সাক্ষাৎ হিসেবেই ধরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named From the Host's Door",
+          "bn": "মেজবানের দরজা থেকে নাম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains the word itself. A guest is called dayf, he says, because of his idafa to you, his attaching himself to you, and his nuzul 'alayk, his alighting with you. On that account the word does not describe who a visitor is. It describes where he has come to rest: someone who has joined himself to a household for a while and stopped there. To call these visitors dayf Ibrahim is to name them by the house they came to and by the man who took them in.",
+            "bn": "কুরতুবী শব্দটির নিজেরই ব্যাখ্যা দেন। তিনি বলেন, অতিথিকে দাইফ বলা হয় দুই কারণে। এক, তার ইদাফা, অর্থাৎ সে নিজেকে আপনার সঙ্গে যুক্ত করে নেয়। দুই, তার নুযূল 'আলাইক, অর্থাৎ সে এসে আপনার কাছে ওঠে। এ ব্যাখ্যায় শব্দটি বলে না আগন্তুক কে। বলে, সে কোথায় এসে থেমেছে: এমন কেউ, যে কিছু সময়ের জন্য একটি পরিবারের সঙ্গে নিজেকে জুড়ে নিয়ে সেখানে উঠেছে। তাই দাইফু ইবরাহীম বলা মানে তাঁদের পরিচয় দেওয়া সেই ঘর দিয়ে, যেখানে তাঁরা এলেন, আর সেই মানুষ দিয়ে, যিনি তাঁদের আশ্রয় দিলেন।"
+          },
+          {
+            "en": "Set the openings of the tellings side by side and two ways of naming appear. Surat Hud in 11:69 and al-'Ankabut in 29:31 begin with ja'at rusuluna Ibrahim, Our messengers came to Ibrahim, naming the visitors from the side of the One who sent them. Al-Hijr and adh-Dhariyat begin with dayf, naming them from the side of the one who received them. Within al-Hijr, Ibrahim (AS) addresses them as al-mursalun only at 15:57, after the news of the son, and in 15:68 Lut (AS) calls the same visitors dayfi, my guests. This comparison is ours, not a commentator's.",
+            "bn": "কাহিনির বিভিন্ন বর্ণনার শুরুগুলো পাশাপাশি রাখলে নাম দেওয়ার দুটি ধরন চোখে পড়ে। সূরা হূদের ১১:৬৯ আর সূরা আনকাবূতের ২৯:৩১ আয়াত শুরু হয় জা'আত রুসুলুনা ইবরাহীম দিয়ে: আমার দূতেরা ইবরাহীমের কাছে এল। এখানে পরিচয় যিনি পাঠিয়েছেন তাঁর দিক থেকে। সূরা হিজর আর সূরা যারিয়াত শুরু করে দাইফ দিয়ে, অর্থাৎ যিনি গ্রহণ করলেন তাঁর দিক থেকে। হিজরের ভেতরেই ইবরাহীম (আঃ) তাঁদের আল-মুরসালূন বলে ডাকেন কেবল ১৫:৫৭ আয়াতে, পুত্রের সুসংবাদ পাওয়ার পর। আর ১৫:৬৮ আয়াতে লূত (আঃ) একই অতিথিদের বলেন দাইফী, আমার মেহমান। এই তুলনাটি আমাদের নিজেদের, কোনো তাফসীরকারের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels Carrying Two Kinds of News",
+          "bn": "দুই রকম খবর বয়ে আনা ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "The verse does not say who the guests were. The commentators do, in almost the same words. The Muyassar: the guests of Ibrahim from among the angels, who gave him good news of the child and of the destruction of the people of Lut. Al-Qurtubi says the same and adds that they have been mentioned before, pointing back to his commentary on Surat Hud. Al-Baghawi words the second task differently: the angels whom Allah sent to give Ibrahim good news of the child and to destroy the people of Lut. In his phrasing the destruction is their own errand, not only news they report.",
+            "bn": "মেহমানরা কারা ছিলেন, আয়াত তা বলে না। তাফসীরকারেরা বলেন, প্রায় একই ভাষায়। মুয়াসসার: ইবরাহীমের মেহমানরা ছিলেন ফেরেশতা, যাঁরা তাঁকে সন্তানের সুসংবাদ দিলেন, আর জানালেন লূতের সম্প্রদায় ধ্বংস হবে। কুরতুবীও একই কথা বলেন, আর যোগ করেন যে তাঁদের কথা আগেই এসেছে। ইশারাটা সূরা হূদের তাফসীরের দিকে। বাগাভী দ্বিতীয় কাজটি বলেন একটু অন্যভাবে: সেই ফেরেশতারা, যাঁদের আল্লাহ পাঠিয়েছিলেন ইবরাহীম (আঃ)-কে সন্তানের সুসংবাদ দিতে আর লূতের সম্প্রদায়কে ধ্বংস করতে। তাঁর ভাষায় ধ্বংস করাটা তাঁদের নিজেদেরই দায়িত্ব, শুধু জানিয়ে দেওয়ার খবর নয়।"
+          },
+          {
+            "en": "So one visit carries both halves of what 15:49 and 15:50 had just announced, mercy in a son and punishment for a town. The article on 15:53 traces how al-Hijr gives the good news first and the errand only when Ibrahim (AS) asks, and his wonder at the news belongs to 15:54. The people of Lut are described here as the text describes them, in 15:58 a people of criminals. That description belongs to them in this story. It licenses nothing against any living person or community, and no reader is made a judge of anyone by it.",
+            "bn": "তাহলে একটিমাত্র সাক্ষাতে এসে গেল ১৫:৪৯ ও ১৫:৫০ আয়াত যে দুই কথা এইমাত্র ঘোষণা করেছিল, তার দুটোই: পুত্রের মধ্যে রহমত, আর এক জনপদের জন্য শাস্তি। হিজর কীভাবে আগে সুসংবাদ দেয় আর কাজের কথা বলে কেবল ইবরাহীম (আঃ) জিজ্ঞেস করার পর, তা ১৫:৫৩-এর প্রবন্ধে আছে। সুসংবাদ শুনে তাঁর বিস্ময়ের আলোচনা ১৫:৫৪ আয়াতের। লূতের সম্প্রদায়ের বর্ণনা এখানে ঠিক ততটুকু, যতটুকু পাঠে আছে: ১৫:৫৮ আয়াতে তারা এক অপরাধী সম্প্রদায়। এ বর্ণনা এই কাহিনির ভেতরে তাদেরই। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না, আর এর জোরে কোনো পাঠক কারও বিচারক হয়ে যান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For a Lesson and a Model",
+          "bn": "শিক্ষা আর অনুসরণের জন্য বলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says why such a story is told at all. In your relating to them the news of the messengers and what happened to them, he writes, there is what calls for them to take 'ibra and iqtida', a lesson drawn and an example followed. He singles out one prophet: especially Ibrahim al-Khalil, whose milla Allah has commanded us to follow. The Qur'an gives that command in 16:123: then We revealed to you to follow the milla of Ibrahim, inclining to the truth. The guests' story is one window onto that milla.",
+            "bn": "এমন কাহিনি কেন শোনানো হয়, সা'দী তা বলে দেন। তিনি লেখেন, তুমি যখন তাদের রাসূলদের খবর আর তাঁদের জীবনে যা ঘটেছে তা শোনাও, তাতে এমন কিছু থাকে যা তাদেরকে ইবরা আর ইকতিদা-র দিকে নিয়ে যায়: শিক্ষা নেওয়া, আর আদর্শ মেনে চলা। একজন নবীকে তিনি আলাদা করে উল্লেখ করেন: বিশেষ করে ইবরাহীম খলীল, যাঁর মিল্লাত অনুসরণের হুকুম আল্লাহ আমাদের দিয়েছেন। সেই হুকুম কুরআনে আছে ১৬:১২৩ আয়াতে: তারপর আমি তোমার প্রতি ওহী পাঠালাম যে, একনিষ্ঠ ইবরাহীমের মিল্লাত অনুসরণ করো। মেহমানদের কাহিনি সেই মিল্লাতের দিকে খোলা একটি জানালা।"
+          },
+          {
+            "en": "He then names the guests and turns the honour around. His guests, as-Sa'di says, are the noble angels; Allah honoured Ibrahim by making them his guests. On this reading the honour is first Ibrahim's, in who came to his door. Surat adh-Dhariyat, for its part, calls the guests al-mukramin, the honoured ones, in 51:24. As-Sa'di's line on 15:51 and the adjective in 51:24 sit side by side without strain: honoured guests at the house of an honoured host. Reading the two together is ours; as-Sa'di speaks only of this verse.",
+            "bn": "তারপর তিনি মেহমানদের পরিচয় দেন, আর সম্মানের দিকটা ঘুরিয়ে দেখান। সা'দী বলেন, তাঁর মেহমানরা ছিলেন সম্মানিত ফেরেশতা, আর আল্লাহ তাঁদেরকে তাঁর মেহমান বানিয়ে ইবরাহীম (আঃ)-কে সম্মানিত করেছেন। এ পাঠে সম্মান আগে ইবরাহীমের, কারণ কারা তাঁর দরজায় এলেন। অন্যদিকে সূরা যারিয়াত ৫১:২৪ আয়াতে মেহমানদেরই বলে আল-মুকরামীন, সম্মানিতরা। ১৫:৫১ আয়াতে সা'দীর কথা আর ৫১:২৪ আয়াতের বিশেষণ পাশাপাশি বসে কোনো টানাপোড়েন ছাড়াই: সম্মানিত মেজবানের ঘরে সম্মানিত মেহমান। এ দুটি কথা একসঙ্গে পড়াটা আমাদের নিজেদের। সা'দী কথা বলেছেন শুধু এ আয়াত নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Doors So None Is Missed",
+          "bn": "চার দরজা, কেউ বাদ নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a short report about the host. Ibrahim (AS), he says, was given the kunya Abu d-Difan, father of guests, and his qasr, his residence, had four doors so that no one would pass him by. He gives no source or chain for it, and the article passes it on as his report and no more. Al-Qurtubi then closes his comment: what is enough on the rulings concerning guests has already been given in Surat Hud. He does not repeat those rulings under this verse, and neither does this article.",
+            "bn": "কুরতুবী মেজবান সম্পর্কে ছোট একটি বর্ণনা যোগ করেন। তিনি বলেন, ইবরাহীম (আঃ)-এর কুনিয়া ছিল আবুদ দিফান, অর্থাৎ মেহমানদের পিতা। আর তাঁর কাসর, অর্থাৎ বাসভবনে ছিল চারটি দরজা, যাতে কেউ তাঁর নজর এড়িয়ে চলে না যায়। এর কোনো সূত্র বা সনদ তিনি দেন না। তাই এ প্রবন্ধ কথাটিকে শুধু তাঁর বর্ণনা হিসেবেই উল্লেখ করছে, এর বেশি কিছু নয়। এরপর কুরতুবী আলোচনা শেষ করেন এ কথায়: মেহমান-সংক্রান্ত বিধানের যতটুকু যথেষ্ট, তা সূরা হূদে আগেই বলা হয়েছে। এ আয়াতের নিচে তিনি সেসব বিধান আর ফিরিয়ে আনেন না, এ প্রবন্ধও আনছে না।"
+          },
+          {
+            "en": "What the Qur'an itself shows of his hosting lies in the other tellings. In 51:25 he answers their greeting and calls them qawmun munkarun, a people unknown. In 51:26 and 51:27 he goes to his household, comes back with a fat calf, sets it near them and says, will you not eat? In 11:69 he did not delay in bringing a roasted calf. Al-Hijr leaves the meal out, and the article on 15:53 looks at that silence. Here it is enough to notice the order: unknown strangers first, then a fat calf brought without delay.",
+            "bn": "তাঁর আপ্যায়নের যে ছবি কুরআন নিজে দেখায়, তা আছে অন্য বর্ণনাগুলোতে। ৫১:২৫ আয়াতে তিনি তাঁদের সালামের জবাব দেন আর বলেন কাওমুন মুনকারূন, অচেনা লোক। ৫১:২৬ ও ৫১:২৭ আয়াতে তিনি ঘরের লোকদের কাছে যান, একটি মোটাতাজা বাছুর নিয়ে ফেরেন, তাঁদের কাছে রেখে বলেন: আপনারা খাবেন না? ১১:৬৯ আয়াতে আছে, ভুনা বাছুর আনতে তিনি দেরি করেননি। হিজর খাবারের কথা বাদ রেখেছে, আর সেই নীরবতার আলোচনা ১৫:৫৩-এর প্রবন্ধে। এখানে শুধু ক্রমটা খেয়াল করাই যথেষ্ট: আগে অচেনা মানুষ, তারপর দেরি না করে আনা মোটাতাজা বাছুর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honouring the Guest, Off the Verse",
+          "bn": "মেহমানের সম্মান, আয়াতের বাইরে"
+        },
+        "p": [
+          {
+            "en": "None of the commentators fetched for this verse attaches a hadith to it. One narration on guests is general, and it is given here as general, not as an explanation of the verse. Al-Bukhari records in his Sahih (6018), from Abu Huraira (RA), that Allah's Messenger ﷺ said: \"Anybody who believes in Allah and the Last Day should not harm his neighbor, and anybody who believes in Allah and the Last Day should entertain his guest generously and anybody who believes in Allah and the Last Day should talk what is good or keep quiet. (i.e. abstain from all kinds of evil and dirty talk).\"",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না। মেহমান নিয়ে একটি বর্ণনা আছে সাধারণভাবে, আর এখানে সেটি সাধারণ বর্ণনা হিসেবেই আনা হচ্ছে, আয়াতের ব্যাখ্যা হিসেবে নয়। বুখারী তাঁর সহীহ গ্রন্থে (৬০১৮) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"যে আল্লাহ ও শেষ দিবসে ঈমান রাখে, সে যেন তার প্রতিবেশীকে কষ্ট না দেয়। যে আল্লাহ ও শেষ দিবসে ঈমান রাখে, সে যেন তার মেহমানকে সম্মান করে। আর যে আল্লাহ ও শেষ দিবসে ঈমান রাখে, সে যেন ভালো কথা বলে, নয়তো চুপ থাকে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Arabic of the middle clause is fal-yukrim dayfahu, let him honour his guest. It uses the same noun as 15:51 and a verb from the same root, k-r-m, as al-mukramin in 51:24. That shared vocabulary is an observation about the words, not a claim that the Prophet ﷺ was explaining this verse. Al-Bukhari's chapter placement and any longer versions of the narration are not taken up here. What the narration does make plain, on its own terms, is that honouring a guest is tied to faith in Allah and the Last Day.",
+            "bn": "মাঝের অংশের আরবি হলো ফালইউকরিম দাইফাহু, সে যেন তার মেহমানকে সম্মান করে। এখানে ১৫:৫১ আয়াতের বিশেষ্যটিই এসেছে, আর ক্রিয়াটি এসেছে ক-র-ম ধাতু থেকে, ৫১:২৪ আয়াতের আল-মুকরামীন শব্দের ধাতুও সেটাই। শব্দের এই মিল একটি পর্যবেক্ষণ মাত্র। এর মানে এই নয় যে নবী ﷺ এ আয়াতের ব্যাখ্যা দিচ্ছিলেন। বুখারী বর্ণনাটি কোন অধ্যায়ে এনেছেন, কিংবা এর দীর্ঘতর কোনো রূপ আছে কি না, সে আলোচনা এখানে নেই। বর্ণনাটি নিজের ভাষাতেই যা স্পষ্ট করে, তা হলো মেহমানের সম্মান আল্লাহ ও শেষ দিবসের প্রতি ঈমানের সঙ্গে বাঁধা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Serving Before Knowing",
+          "bn": "চেনার আগেই খেদমত"
+        },
+        "p": [
+          {
+            "en": "Read the four words once more with the commentators beside them. The Prophet ﷺ is told to tell. The hearers, on at-Tabari's gloss, are the servants who have just heard of forgiveness and of punishment. The story is named by the guests, and a guest, on al-Qurtubi's account, is someone who has attached himself to a house and alighted there. As-Sa'di says such stories are told so that the hearers take a lesson and follow an example, above all Ibrahim's. The verse therefore asks something of whoever hears it, not only of whoever tells it.",
+            "bn": "চারটি শব্দ আরেকবার পড়ুন, তাফসীরকারদের কথা পাশে রেখে। নবী ﷺ-কে বলা হচ্ছে শোনাতে। তাবারীর ব্যাখ্যায় শ্রোতারা সেই বান্দারাই, যারা এইমাত্র ক্ষমা আর শাস্তির কথা শুনেছে। কাহিনির নাম মেহমানদের নামে। আর কুরতুবীর ব্যাখ্যায় মেহমান সে, যে কোনো ঘরের সঙ্গে নিজেকে জুড়ে নিয়ে সেখানে উঠেছে। সা'দী বলেন, এমন কাহিনি শোনানো হয় যাতে শ্রোতারা শিক্ষা নেয় আর আদর্শ মেনে চলে, সবার আগে ইবরাহীম (আঃ)-এর আদর্শ। তাই আয়াতটি শুধু যিনি শোনান তাঁর কাছে নয়, যে শোনে তার কাছেও কিছু চায়।"
+          },
+          {
+            "en": "One thing it asks is easy to state and harder to live. Ibrahim (AS) did not know who his visitors were. He called them a people unknown, and still a fat calf came quickly to their side. No reader should expect angels at the door, and the story does not promise them. What it shows is a host who served before he knew, and who learned the guests' errand only afterwards. The visitor who arrives unannounced, the traveller, the relative who comes at a bad hour: each is, in the word's own sense, someone who has come to rest at our house.",
+            "bn": "এর একটি চাওয়া বলা সহজ, পালন করা কঠিন। ইবরাহীম (আঃ) জানতেন না তাঁর অতিথিরা কারা। তিনি তাঁদের বললেন অচেনা লোক, তবু দ্রুতই তাঁদের সামনে এল মোটাতাজা বাছুর। কোনো পাঠক যেন দরজায় ফেরেশতা আশা না করেন, কাহিনিও তার প্রতিশ্রুতি দেয় না। কাহিনি দেখায় এমন এক মেজবানকে, যিনি চেনার আগেই খেদমত করলেন, আর অতিথিদের আসার উদ্দেশ্য জানলেন পরে। না জানিয়ে আসা মেহমান, পথের মুসাফির, অসময়ে আসা আত্মীয়: শব্দটির নিজস্ব অর্থে এঁরা প্রত্যেকেই এমন কেউ, যিনি এসে আমাদের ঘরে উঠেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "15:53": {
     "sections": [
       {
