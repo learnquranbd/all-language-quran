@@ -45917,6 +45917,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be careful with the penalties you name for others while you feel safe, because the standard you set may one day reach someone you love, or you yourself.",
     "lessonBn": "নিজেকে নিরাপদ ভেবে অন্যের জন্য যে শাস্তির কথা বলেন, তাতে সাবধান থাকুন। যে মাপকাঠি আপনি ঠিক করেন, তা একদিন আপনার প্রিয় কারও উপর, এমনকি আপনার নিজের উপরও পড়তে পারে।"
+  },
+  "12:102": {
+    "reflectionEn": "The story is over. The family is together, the old dream has come true, and Yusuf has prayed for a good end. Then the Qur'an turns to the one who recited it: this is news of the unseen that We reveal to you, and you were not with them when they agreed on their plan and plotted. No one in Makkah had stood beside that well. The plan was made in private, among brothers, and it was told back in full by revelation. A secret agreed against the innocent was never hidden from Allah. The verse also reminds me how little I see. How often do I describe scenes I never witnessed as if I had been standing there?",
+    "reflectionBn": "কাহিনি শেষ হয়েছে। পরিবার আবার এক জায়গায়, পুরোনো স্বপ্ন সত্য হয়েছে, ইউসুফ (আঃ) ভালো পরিণতির জন্য দোয়া করেছেন। এবার কুরআন ফিরে তাকায় তাঁর দিকে, যিনি কাহিনিটি তিলাওয়াত করে শোনালেন: এ গায়বের খবর, যা আমি তোমাকে ওয়াহী করে জানাই। তারা যখন একজোট হয়ে ফন্দি আঁটছিল, তুমি তো তাদের কাছে ছিলে না। মক্কার কেউ সেই কূপের পাশে দাঁড়িয়ে ছিল না। পরিকল্পনা হয়েছিল ভাইদের মধ্যে, গোপনে। ওয়াহী সেটাকেই পুরোপুরি খুলে বলে দিল। নির্দোষের বিরুদ্ধে গোপনে যে চুক্তি হয়, আল্লাহর কাছে তা কখনো গোপন থাকে না। আয়াতটি আমাকে এটাও মনে করিয়ে দেয় যে আমি নিজে কত কম দেখি। যে দৃশ্য আমি দেখিনি, তা কতবার এমনভাবে বর্ণনা করি যেন আমি সেখানে দাঁড়িয়ে ছিলাম?",
+    "pointsEn": [
+      "When I am hurt by a plan made behind my back, do I remember that the One who saw that well sees this too?",
+      "Do I read the Qur'an's stories as true news from my Lord, or as tales whose ending I already know?",
+      "How often this week have I described something I did not see as if I had been there?",
+      "Which earlier believer's patience could steady my heart in what I am facing now?",
+      "Is there a quiet agreement I have joined against someone that I would not want told back in full?"
+    ],
+    "pointsBn": [
+      "আমার অগোচরে করা কোনো পরিকল্পনায় যখন আঘাত পাই, তখন কি মনে রাখি যে যিনি সেই কূপের দৃশ্য দেখেছিলেন, তিনি এটাও দেখছেন?",
+      "কুরআনের কাহিনিগুলো কি আমি আমার রবের পাঠানো সত্য খবর হিসেবে পড়ি, নাকি এমন গল্প হিসেবে, যার শেষটা আমার আগেই জানা?",
+      "এ সপ্তাহে কতবার এমন কিছুর বর্ণনা দিয়েছি, যা আমি দেখিনি, অথচ বলেছি যেন নিজে সেখানে ছিলাম?",
+      "আমার আগের কোন ঈমানদারের সবর আজ আমার এই পরীক্ষায় মনকে স্থির রাখতে পারে?",
+      "কারও বিরুদ্ধে চুপিচুপি করা এমন কোনো চুক্তিতে কি আমি শরিক হয়েছি, যা পুরোপুরি খুলে বলা হলে আমি লজ্জা পাব?"
+    ],
+    "lessonEn": "Receive the Qur'an's stories as true news from Allah that steadies the heart, and remember that no plan made in secret is hidden from Him.",
+    "lessonBn": "কুরআনের কাহিনিগুলোকে আল্লাহর পাঠানো সত্য খবর হিসেবে গ্রহণ করুন, যা মনকে স্থির করে। আর মনে রাখুন, গোপনে করা কোনো পরিকল্পনাই তাঁর কাছে গোপন নয়।"
   }
 };
 

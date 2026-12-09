@@ -7367,6 +7367,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:102": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Story Turns to Its Teller",
+          "bn": "কাহিনি ফেরে বর্ণনাকারীর দিকে"
+        },
+        "p": [
+          {
+            "en": "Surah Yusuf has told its story to the end. In 12:100 the family bows and the boyhood dream of 12:4 comes true; in 12:101 Yusuf (AS) thanks his Lord for rule and knowledge and asks to die in submission. Then, with no new scene, the speech turns from the people of the story to the Prophet ﷺ who has just recited it. The turn takes fourteen Arabic words: dhalika min anba'i al-ghaybi nuhihi ilayk, wa ma kunta ladayhim idh ajma'u amrahum wa hum yamkurun.",
+            "bn": "সূরা ইউসুফ তার কাহিনি শেষ পর্যন্ত বলে ফেলেছে। ১২:১০০ আয়াতে পরিবার সিজদায় লুটিয়ে পড়ে, আর ১২:৪ আয়াতের সেই শৈশবের স্বপ্ন সত্য হয়। ১২:১০১ আয়াতে ইউসুফ (আঃ) রাজত্ব ও জ্ঞানের জন্য রবের শুকরিয়া আদায় করেন, আর মুসলিম অবস্থায় মৃত্যুর দোয়া করেন। এরপর নতুন কোনো দৃশ্য আসে না। কথা এবার কাহিনির মানুষদের ছেড়ে ফিরে যায় নবী ﷺ-এর দিকে, যিনি এইমাত্র কাহিনিটি তিলাওয়াত করে শোনালেন। এই মোড় ঘোরাতে লেগেছে আরবির চৌদ্দটি শব্দ: যালিকা মিন আমবাইল গাইবি নূহীহি ইলাইক, ওয়া মা কুনতা লাদাইহিম ইয আজমাঊ আমরাহুম ওয়া হুম ইয়ামকুরূন।"
+          },
+          {
+            "en": "That is from the news of the unseen which We reveal to you, and you were not with them when they put together their plan while they plotted. Ibn Kathir opens his comment by setting the verse against everything before it. Allah says this to His servant and Messenger, he writes, after narrating to him the account of Yusuf's brothers: how He raised Yusuf over them and gave him the good outcome, victory, rule and authority, despite the harm, ruin and destruction they had intended for him.",
+            "bn": "অর্থাৎ, এ গায়বের খবরের অংশ, যা আমি তোমাকে ওয়াহী করে জানাচ্ছি। তারা যখন একজোট হয়ে নিজেদের ব্যাপারে সিদ্ধান্ত নিচ্ছিল আর ষড়যন্ত্র করছিল, তুমি তো তখন তাদের কাছে ছিলে না। ইবন কাসীর আয়াতটিকে আগের পুরো কাহিনির পাশে রেখে আলোচনা শুরু করেন। তিনি লেখেন, আল্লাহ তাঁর বান্দা ও রাসূলকে ইউসুফের ভাইদের বৃত্তান্ত শোনানোর পর এ কথা বলছেন। সে বৃত্তান্ত হলো, ভাইয়েরা তাঁর ক্ষতি, সর্বনাশ আর বিনাশ চেয়েছিল। তবু আল্লাহ তাঁকে তাদের উপরে তুলে দিলেন, আর দিলেন শুভ পরিণতি, বিজয়, রাজত্ব ও কর্তৃত্ব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Dhalika Reaches",
+          "bn": "যালিকা কতদূর পর্যন্ত ছোঁয়"
+        },
+        "p": [
+          {
+            "en": "Dhalika, that, is a pointer, and the commentators measure how much it points at. At-Tabari reads it as the widest frame the surah allows: this report I have given you of Yusuf, of his father Ya'qub and his brothers, and of everything else in this surah. Al-Muyassar keeps to the story of Yusuf, that which was mentioned of it. As-Sa'di makes it the telling itself, the informing We have given you, and al-Baghawi simply that which I have mentioned. Each reaches back over the same ground.",
+            "bn": "যালিকা মানে ওটা বা সেটা। শব্দটি ইশারা করে, আর তাফসীরকারেরা মাপেন, ইশারাটা কতখানি জুড়ে। তাবারী সূরার ভেতরে যতটা সম্ভব ততটাই বড় করে পড়েন: ইউসুফ, তাঁর পিতা ইয়াকুব আর তাঁর ভাইদের যে খবর তোমাকে দিলাম, এবং এ সূরায় বাকি যা কিছু আছে। মুয়াসসার থাকে ইউসুফের কাহিনিতেই, অর্থাৎ যা তার মধ্যে বলা হয়েছে। সা'দীর কাছে এটা খোদ বর্ণনাটি, মানে যে খবর আমি তোমাকে জানালাম। বাগাভী বলেন শুধু, যা আমি উল্লেখ করেছি। সবাই একই কাহিনির উপর দিয়ে পেছনে ফিরে তাকান।"
+          },
+          {
+            "en": "Ibn Kathir widens it in another direction. His gloss is hadha wa amthaluhu: this and its like, O Muhammad, are among the reports of past unseen things. For him the verse speaks of a kind of telling, not only of this one story; the account of Yusuf stands in a line of reports about the past that reach the Prophet ﷺ by revelation alone. At-Tabari draws the boundary at the surah, and Ibn Kathir sets the surah within a class of narrations. The two do not collide.",
+            "bn": "ইবন কাসীর এটাকে অন্য দিকে প্রসারিত করেন। তাঁর ব্যাখ্যা হলো হাযা ওয়া আমসালুহু: হে মুহাম্মাদ, এটা এবং এ রকম আরও যা আছে, সবই অতীতের গায়বের খবর। তাঁর কাছে আয়াতটি শুধু এই একটি কাহিনির কথা বলছে না, বলছে এক ধরনের বর্ণনার কথা। অতীতের এমন অনেক বৃত্তান্ত নবী ﷺ-এর কাছে এসেছে কেবল ওয়াহীর পথে, আর ইউসুফের কাহিনি সেই সারিরই একটি। তাবারী সীমা টানেন সূরার শেষে। ইবন কাসীর পুরো সূরাটিকে বসান এক শ্রেণির বর্ণনার ভেতরে। দুটি পাঠে কোনো বিরোধ নেই।"
+          },
+          {
+            "en": "Al-Qurtubi adds a short note on the grammar. Dhalika is the subject, min anba'i al-ghayb its predicate, and nuhihi ilayk a second predicate. He then relays from az-Zajjaj that dhalika may carry the sense of alladhi, that which, with nuhihi ilayk as its predicate: what We have told you of Yusuf's affair, from the reports of the unseen, We reveal to you. Either parsing leaves the claim unchanged.",
+            "bn": "কুরতুবী ব্যাকরণের একটি ছোট টীকা যোগ করেন। যালিকা উদ্দেশ্য, মিন আমবাইল গাইব তার বিধেয়, আর নূহীহি ইলাইক দ্বিতীয় বিধেয়। এরপর তিনি যাজ্জাজের একটি মত উদ্ধৃত করেন। তাঁর মতে যালিকা এখানে আল্লাযী, অর্থাৎ 'যা', অর্থেও আসতে পারে, তখন নূহীহি ইলাইক হবে তার বিধেয়। অর্থ দাঁড়ায়: ইউসুফের ব্যাপারে যা তোমাকে শুনিয়েছি, গায়বের সেই খবর আমি তোমাকে ওয়াহী করে জানাচ্ছি। যেভাবেই বাক্যটি ভাঙা হোক, দাবিটা একই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unseen Because Unwitnessed",
+          "bn": "না-দেখা বলেই গায়ব"
+        },
+        "p": [
+          {
+            "en": "What makes this news ghayb? At-Tabari answers from the hearer's side: reports of the unseen which you did not witness and did not see with your own eyes. The unseen here is not the hidden future or a realm beyond the senses; it is a past event from which the listener was absent. As-Sa'di says the same with more weight: but for Our revealing it to you, this momentous report would never have reached you. Al-Qurtubi: you did not witness those conditions, but Allah let you look upon them.",
+            "bn": "এই খবরকে গায়ব বলা হলো কেন? তাবারী উত্তর দেন শ্রোতার দিক থেকে: এমন খবর, যা তুমি প্রত্যক্ষ করোনি, নিজের চোখে দেখোনি। তাহলে এখানে গায়ব মানে লুকানো ভবিষ্যৎ নয়, ইন্দ্রিয়ের বাইরের কোনো জগৎও নয়। এ এমন এক অতীত ঘটনা, যেখানে শ্রোতা উপস্থিত ছিলেন না। সা'দী একই কথা আরও জোর দিয়ে বলেন: আমি ওয়াহী করে না জানালে এই মহা খবর কখনোই তোমার কাছে পৌঁছাত না। কুরতুবী বলেন, সেই অবস্থাগুলো তুমি দেখোনি, কিন্তু আল্লাহ সেগুলো তোমার সামনে খুলে দিয়েছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a line of vocabulary from this phrase. The verse speaks of anba' al-ghayb, news of the unseen, and he distinguishes that from 'ilm al-ghayb, knowledge of the unseen. Citing 27:65, no one in the heavens or the earth knows the unseen except Allah, he holds that knowledge of the unseen is Allah's attribute alone. What Allah gives His messengers through revelation are reports of unseen things, and in the Qur'an's own terms, Ma'arif argues, receiving such reports is not called knowing the unseen.",
+            "bn": "মাআরিফুল কুরআন এই শব্দবন্ধ থেকে পরিভাষার একটি সীমারেখা টানে। আয়াতে আছে আমবাউল গাইব, অর্থাৎ গায়বের খবর। মাআরিফ একে আলাদা করে ইলমুল গাইব বা গায়বের জ্ঞান থেকে। ২৭:৬৫ আয়াত উদ্ধৃত করে, যেখানে বলা হয়েছে আসমান ও যমীনে আল্লাহ ছাড়া কেউ গায়ব জানে না, মাআরিফ বলে গায়বের জ্ঞান কেবল আল্লাহরই গুণ। আল্লাহ ওয়াহীর মাধ্যমে তাঁর রাসূলদের অদেখা বিষয়ের যে খবর দেন, তা খবর মাত্র। মাআরিফের যুক্তিতে, কুরআনের নিজস্ব পরিভাষায় এমন খবর পাওয়াকে গায়ব জানা বলা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Story Was Told",
+          "bn": "কাহিনিটি কেন শোনানো হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the purpose at length. We reveal it to you and make it known to you, he writes, to make your heart firm and give it courage, so that you bear patiently the harm your people inflict on you for Allah's sake. And so that you know the messengers before you: when they were patient under what befell them, held to pardon, commanded what is right and turned away from the ignorant, they won through, were aided with victory, were established in the land and overcame their enemies and the enemies of Allah's religion.",
+            "bn": "উদ্দেশ্যটি তাবারী বিস্তারিত বলেন। তাঁর ভাষায়, আমি এটা তোমাকে ওয়াহী করে জানাচ্ছি তোমার মনকে দৃঢ় করতে, তোমার হৃদয়ে সাহস জোগাতে। আল্লাহর পথে তোমার কওম তোমাকে যে কষ্ট দিচ্ছে, যেন তুমি তাতে সবর করতে পারো। আর যেন জানতে পারো তোমার আগের রাসূলদের কথা। তাঁরা যা সয়েছেন তাতে সবর করেছেন, ক্ষমাকে আঁকড়ে ধরেছেন, ভালো কাজের আদেশ দিয়েছেন আর অজ্ঞদের এড়িয়ে চলেছেন। ফলে তাঁরা সফল হয়েছেন, সাহায্য পেয়েছেন, দেশে প্রতিষ্ঠা পেয়েছেন, আর নিজেদের শত্রু ও আল্লাহর দ্বীনের শত্রুদের উপর বিজয়ী হয়েছেন।"
+          },
+          {
+            "en": "Three of his phrases, pardon, commanding the right and turning from the ignorant, are the wording of 7:199. He then closes in Allah's voice: fa-bihim ya Muhammad fa-ta'assa, wa atharahum fa-qussa, so take them as your model, O Muhammad, and follow their tracks. Ibn Kathir names a different aim. We inform you of it, he says, for the lesson ('ibra) it holds for you and the warning (itti'az) it holds for whoever opposes you.",
+            "bn": "তাঁর তিনটি কথা, ক্ষমা ধরা, ভালোর আদেশ আর অজ্ঞদের এড়িয়ে চলা, হুবহু ৭:১৯৯ আয়াতের শব্দ। এরপর তিনি আল্লাহর জবানিতে শেষ করেন: ফাবিহিম ইয়া মুহাম্মাদ ফাতাআসসা, ওয়া আসারাহুম ফাকুসসা। অর্থাৎ, হে মুহাম্মাদ, তাঁদেরকেই আদর্শ বানাও, তাঁদের পদচিহ্ন ধরে চলো। ইবন কাসীর অন্য একটি লক্ষ্যের কথা বলেন। তাঁর মতে, এটা তোমাকে জানানো হচ্ছে কারণ এতে তোমার জন্য আছে শিক্ষা (ইবরা), আর তোমার বিরোধীদের জন্য আছে সতর্কবাণী (ইত্তিআয)।"
+          },
+          {
+            "en": "A third aim is proof. Al-Muyassar: this shows your truthfulness, and that Allah reveals to you. As-Sa'di calls it the clearest evidence that what the Messenger brought is true. Ma'arif al-Qur'an builds the argument: the events were ancient, he was not present, and all Arabia knew he was ummi, untaught in reading and writing, and had lived his life in Makkah. Ma'arif also takes up his journeys to Syria and argues they gave no such opening. The three aims stack: one steadies the Prophet ﷺ, one warns those who oppose him, one answers whoever doubts.",
+            "bn": "তৃতীয় লক্ষ্য প্রমাণ। মুয়াসসার বলে, এ তোমার সত্যবাদিতার প্রমাণ, আর প্রমাণ যে আল্লাহ তোমার কাছে ওয়াহী পাঠান। সা'দী একে বলেন রাসূল যা এনেছেন তা যে সত্য, তার সবচেয়ে স্পষ্ট দলিল। মাআরিফুল কুরআন যুক্তিটা গুছিয়ে দেয়। ঘটনাগুলো বহু পুরোনো, তিনি সেখানে ছিলেন না। গোটা আরব জানত তিনি উম্মী, কারও কাছে লেখাপড়া শেখেননি, আর সারা জীবন মক্কাতেই কাটিয়েছেন। শামে তাঁর সফরগুলোর কথাও মাআরিফ তোলে, আর বলে, সেখানেও এমন কিছু শেখার সুযোগ ছিল না। তিনটি লক্ষ্য একটার উপর আরেকটা বসে। একটি নবী ﷺ-এর মন স্থির করে, একটি বিরোধীদের সতর্ক করে, আরেকটি সন্দেহকারীর জবাব দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Absent at the Hour of Decision",
+          "bn": "সিদ্ধান্তের মুহূর্তে অনুপস্থিত"
+        },
+        "p": [
+          {
+            "en": "Wa ma kunta ladayhim: and you were not with them. Ibn Kathir glosses ladayhim as present among them and not watching them. Who are they? Al-Qurtubi says Yusuf's brothers, and al-Baghawi the sons of Ya'qub, addressing the Prophet ﷺ by name. At-Tabari supports the reading with two reports. Qatada says the you is Muhammad ﷺ: you were not with them while they were throwing him into the depths of the well. And from Ibn Abbas (RA), through 'Ata' al-Khurasani, comes a single identifying line: they are the sons of Ya'qub.",
+            "bn": "ওয়া মা কুনতা লাদাইহিম: আর তুমি তাদের কাছে ছিলে না। ইবন কাসীর লাদাইহিম-এর ব্যাখ্যা দেন এভাবে: তুমি তাদের মাঝে উপস্থিত ছিলে না, তাদের দেখছিলেও না। 'তারা' কারা? কুরতুবী বলেন ইউসুফের ভাইয়েরা। বাগাভী নবী ﷺ-কে নাম ধরে সম্বোধন করে বলেন, ইয়াকুবের সন্তানেরা। তাবারী এ পাঠের পক্ষে দুটি বর্ণনা আনেন। কাতাদা বলেন, 'তুমি' মানে মুহাম্মাদ ﷺ। যখন তারা তাঁকে কূপের গভীরে ফেলছিল, তুমি তখন তাদের কাছে ছিলে না। আর আতা আল-খুরাসানীর সূত্রে ইবন আব্বাস (রাঃ) থেকে এসেছে এক লাইনের পরিচয়: তারা ইয়াকুবের সন্তানেরা।"
+          },
+          {
+            "en": "Idh ajma'u amrahum: when they put their matter together. At-Tabari unpacks the verb in three steps: they agreed, their opinions concurred, and their resolve held firm, all on one point, to cast Yusuf into the depths of the well. Al-Baghawi has 'azamu, they resolved upon casting him. Ibn Kathir: that is, upon throwing him into the pit. The clause fixes the moment of decision, the council before the deed. What the Prophet ﷺ did not see was first a talk among brothers, settled out of their father's hearing.",
+            "bn": "ইয আজমাঊ আমরাহুম: যখন তারা নিজেদের ব্যাপারটা একত্র করে পাকা করল। তাবারী ক্রিয়াটিকে খোলেন তিনটি ধাপে। তারা একমত হলো, তাদের মতামত মিলে গেল, আর তাদের সংকল্প দৃঢ় হলো। সবই একটি বিষয়ে: ইউসুফকে কূপের গভীরে ফেলে দেওয়া। বাগাভী বলেন আযামূ, অর্থাৎ তাঁকে ফেলে দেওয়ার সংকল্প করল। ইবন কাসীর বলেন, মানে তাঁকে কূপে নিক্ষেপ করার ব্যাপারে। বাক্যাংশটি ধরে রাখে সিদ্ধান্তের মুহূর্ত, কাজের আগের বৈঠক। নবী ﷺ যা দেখেননি, তা ছিল সবার আগে ভাইদের মধ্যকার এক আলাপ, যা পিতার কানের আড়ালে পাকা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom Did They Scheme Against?",
+          "bn": "চক্রান্তের নিশানা কে ছিলেন"
+        },
+        "p": [
+          {
+            "en": "Wa hum yamkurun: while they plotted. Most of the commentators fetched here make Yusuf the target. Qatada glosses it, against Yusuf; at-Tabari says the well was the plotting Allah meant; al-Baghawi and al-Qurtubi's first reading agree. Al-Qurtubi then records a second view with the words it is said: they plotted against Ya'qub, when they came to him with the shirt smeared with blood. Al-Muyassar joins the two. The brothers schemed, it says, against him and against his father, as they planned to cast him into the well.",
+            "bn": "ওয়া হুম ইয়ামকুরূন: আর তারা চক্রান্ত করছিল। এখানে যেসব তাফসীর দেখা হয়েছে, তার বেশির ভাগের মতে চক্রান্তের নিশানা ইউসুফ। কাতাদা বলেন, ইউসুফের বিরুদ্ধে। তাবারী বলেন, কূপে ফেলাই ছিল সেই চক্রান্ত, যার কথা আল্লাহ বলেছেন। বাগাভী আর কুরতুবীর প্রথম ব্যাখ্যাও তা-ই। এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে দ্বিতীয় একটি মত আনেন। তারা চক্রান্ত করেছিল ইয়াকুব (আঃ)-এর বিরুদ্ধে, যখন রক্তমাখা জামা নিয়ে তাঁর কাছে এসেছিল। মুয়াসসার দুটি মতকে মিলিয়ে দেয়। তার ভাষায়, কূপে ফেলার পরিকল্পনা করার সময় ভাইয়েরা ফন্দি এঁটেছিল তাঁর বিরুদ্ধেও, তাঁর পিতার বিরুদ্ধেও।"
+          },
+          {
+            "en": "As-Sa'di frames the plot as a pact: they made a covenant among themselves to part Yusuf from his father, in a state that none but Allah could see and none could learn unless Allah taught it. The readings differ on the target and agree on the scene, which the surah has already told in 12:8 to 12:18: the council, the request to take the boy out, the well, the evening's tears, the shirt. Here all of it is folded into two clauses, they settled their matter, and they plotted.",
+            "bn": "সা'দী চক্রান্তটিকে দেখেন এক চুক্তি হিসেবে। ইউসুফকে তাঁর পিতার কাছ থেকে আলাদা করতে তারা নিজেদের মধ্যে অঙ্গীকার করেছিল। সে অবস্থা আল্লাহ ছাড়া কেউ দেখেনি, আর আল্লাহ না শেখালে কেউ তা জানতেও পারত না। ব্যাখ্যাগুলো নিশানা নিয়ে ভিন্ন হলেও দৃশ্য নিয়ে একমত। সে দৃশ্য সূরাটি আগেই বলেছে ১২:৮ থেকে ১২:১৮ আয়াতে: বৈঠক, ছেলেটিকে বাইরে নিয়ে যাওয়ার আবদার, কূপ, সন্ধ্যার কান্না, আর জামা। এখানে সবকিছু গুটিয়ে আনা হয়েছে দুটি বাক্যাংশে: তারা নিজেদের ব্যাপার পাকা করল, আর তারা চক্রান্ত করছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Were Not There, Elsewhere Too",
+          "bn": "তুমি ছিলে না, অন্যত্রও"
+        },
+        "p": [
+          {
+            "en": "The sentence is not unique to Surah Yusuf. Ma'arif al-Qur'an points out that its first half appears in the same words in 3:44, on the story of Maryam, and with a slight change in 11:49, on the story of Nuh (AS), where it continues: you did not know them before this, neither you nor your people. Ibn Kathir quotes the second half of 3:44 as a parallel to our verse: you were not with them when they cast their pens to decide which of them should take charge of Maryam.",
+            "bn": "বাক্যটি শুধু সূরা ইউসুফেই নেই। মাআরিফুল কুরআন দেখায়, এর প্রথম অংশ হুবহু একই শব্দে এসেছে ৩:৪৪ আয়াতে, মারইয়ামের কাহিনিতে। সামান্য বদলে এসেছে ১১:৪৯ আয়াতে, নূহ (আঃ)-এর কাহিনিতে, আর সেখানে বাক্যটি এগিয়ে যায়: এর আগে তুমি এসব জানতে না, তুমিও না, তোমার কওমও না। ইবন কাসীর আমাদের আয়াতের পাশে উদ্ধৃত করেন ৩:৪৪ আয়াতের দ্বিতীয় অংশ: তুমি তাদের কাছে ছিলে না, যখন তারা কলম ফেলে ঠিক করছিল কে মারইয়ামের দায়িত্ব নেবে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di both set 28:44 beside it, from the story of Musa (AS): you were not on the western side when We decreed the command to Musa. Ibn Kathir continues with 28:45, you were not dwelling among the people of Madyan, and 28:46, you were not at the side of the Mount when We called, but as a mercy from your Lord. He ends with 38:69 to 38:70: I had no knowledge of the highest assembly when they disputed; it is only revealed to me that I am a clear warner.",
+            "bn": "ইবন কাসীর ও সা'দী দুজনেই এর পাশে রাখেন মূসা (আঃ)-এর কাহিনি থেকে ২৮:৪৪ আয়াত: আমি যখন মূসাকে বিধান দিলাম, তুমি তখন পশ্চিম প্রান্তে ছিলে না। ইবন কাসীর আরও আনেন ২৮:৪৫ আয়াত, তুমি মাদইয়ানবাসীদের মধ্যে বসবাস করছিলে না, আর ২৮:৪৬ আয়াত, আমি যখন ডেকেছিলাম তখন তুমি তূর পাহাড়ের পাশে ছিলে না, বরং এ তোমার রবের রহমত। শেষে আনেন ৩৮:৬৯ ও ৩৮:৭০ আয়াত: ঊর্ধ্বজগতের পরিষদ যখন বিতর্ক করছিল, সে সম্পর্কে আমার কোনো জ্ঞান ছিল না। আমার কাছে তো শুধু এই ওয়াহী আসে যে আমি একজন স্পষ্ট সতর্ককারী।"
+          },
+          {
+            "en": "The pattern is the same each time: a scene, the Prophet's absence from it, and revelation as the only route by which it reached him. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it. Ma'arif relays from al-Baghawi a report about the setting of the next verse; it belongs with 12:103 and is left there. What the verse itself adds is the contrast it draws: a hidden scene on one side, and on the other a full account in the mouth of a man who was nowhere near it.",
+            "bn": "প্রতিবার ছকটা একই। একটি দৃশ্য, সেখানে নবী ﷺ-এর অনুপস্থিতি, আর তাঁর কাছে সেই দৃশ্য পৌঁছানোর একমাত্র পথ ওয়াহী। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই নবী ﷺ-এর কোনো হাদীস এর সঙ্গে যুক্ত করেনি। মাআরিফ বাগাভী থেকে পরের আয়াতের প্রেক্ষাপট নিয়ে একটি বর্ণনা উদ্ধৃত করে। সেটি ১২:১০৩ আয়াতের বিষয়, তাই সেখানেই থাকল। আয়াতটি নিজে যা যোগ করে তা একটি বৈপরীত্য। এক দিকে লুকানো এক দৃশ্য, অন্য দিকে এমন একজনের মুখে তার পূর্ণ বিবরণ, যিনি তার ধারেকাছেও ছিলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speaking Only From a Sure Source",
+          "bn": "নিশ্চিত সূত্র ছাড়া কথা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: one family's brothers, one plan made against one boy, long ago. The same surah later reports their admission in 12:91, Yusuf's pardon in 12:92, and their father's promise in 12:98 to ask forgiveness for them. Nothing here licenses suspicion of any living person or community, of brothers as a class, or of anyone's descendants. The scene is told so that the Prophet ﷺ, and those who read after him, take its lesson, not so that anyone takes it as a charge against others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এক পরিবারের ভাইয়েরা, বহু আগে এক বালকের বিরুদ্ধে করা এক পরিকল্পনা। একই সূরা পরে জানায়, ১২:৯১ আয়াতে তারা দোষ স্বীকার করে, ১২:৯২ আয়াতে ইউসুফ (আঃ) তাদের ক্ষমা করেন, আর ১২:৯৮ আয়াতে পিতা তাদের জন্য ক্ষমা চাওয়ার কথা দেন। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়কে সন্দেহ করার অনুমতি এখানে নেই। ভাইদের গোটা শ্রেণিকে, কিংবা কারও বংশধরদের সন্দেহ করারও নয়। দৃশ্যটি বলা হয়েছে যাতে নবী ﷺ আর তাঁর পরে যারা পড়বে, তারা শিক্ষা নেয়। কারও বিরুদ্ধে অভিযোগ বানাতে নয়।"
+          },
+          {
+            "en": "The verse also sets a standard of speech. The one who recited this story is told, in the middle of it, that he was not there; what he knows of it rests on revelation. Whoever retells the past, a family quarrel or a public dispute, can ask the same question of himself: was I there, and if not, how sure is my source? And whoever has been the subject of a plan made behind closed doors can hold to the other half: the council that settled on the well was seen, and its whole account was later told.",
+            "bn": "আয়াতটি কথা বলার একটি মানদণ্ডও ঠিক করে দেয়। যিনি এ কাহিনি তিলাওয়াত করে শোনালেন, তাঁকেই বলা হলো তিনি সেখানে ছিলেন না। এ বিষয়ে তাঁর জ্ঞানের ভিত্তি ওয়াহী। পারিবারিক বিবাদ হোক বা জনসমক্ষের কোনো বিতর্ক, অতীতের কিছু যে-ই আবার বলতে যায়, সে নিজেকে একই প্রশ্ন করতে পারে: আমি কি সেখানে ছিলাম? না থাকলে আমার সূত্র কতটা নিশ্চিত? আর যার বিরুদ্ধে বন্ধ দরজার আড়ালে পরিকল্পনা হয়েছে, সে আঁকড়ে ধরতে পারে বাকি অর্ধেক কথাটি। কূপে ফেলার সিদ্ধান্ত যে বৈঠকে পাকা হয়েছিল, তা দেখা হয়েছিল, আর পরে তার পুরো বৃত্তান্ত বলে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "At-Tabari's closing line gives the posture to take while waiting. Fa-bihim fa-ta'assa: the earlier messengers were patient, held to pardon and were helped, and the Prophet ﷺ is told to take them as his model. Yusuf (AS) is one of them. The brothers who agreed on the well came, near the end of the same surah, to stand before him, admit their wrong and be pardoned. The story that was told to steady one heart in Makkah still steadies any reader who is wronged in secret and told to wait.",
+            "bn": "অপেক্ষার সময় কেমন থাকতে হবে, তাবারীর শেষ বাক্যে তা পাওয়া যায়। ফাবিহিম ফাতাআসসা: আগের রাসূলেরা সবর করেছিলেন, ক্ষমাকে ধরে রেখেছিলেন, আর সাহায্য পেয়েছিলেন। নবী ﷺ-কে বলা হলো তাঁদেরকেই আদর্শ বানাতে। ইউসুফ (আঃ) তাঁদেরই একজন। যে ভাইয়েরা কূপের ব্যাপারে একমত হয়েছিল, এই সূরার শেষ দিকেই তারা তাঁর সামনে দাঁড়িয়ে দোষ স্বীকার করেছে, আর ক্ষমা পেয়েছে। মক্কার এক হৃদয়কে স্থির রাখতে যে কাহিনি শোনানো হয়েছিল, তা আজও স্থির রাখে সেই পাঠককে, যার উপর গোপনে অন্যায় হয়েছে আর যাকে অপেক্ষা করতে বলা হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "12:104": {
     "sections": [
       {
