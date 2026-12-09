@@ -763,6 +763,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Call Nobody Answers",
+          "bn": "সাড়াহীন ডাকের পরে"
+        },
+        "p": [
+          {
+            "en": "Wa-lillahi yasjudu man fi s-samawati wa-l-ardi taw'an wa-karhan wa-zilaluhum bi-l-ghuduwwi wa-l-asal: and to Allah prostrates whoever is in the heavens and the earth, willingly and unwillingly, and their shadows, in the mornings and the late afternoons. It comes straight after 13:14, where those called upon besides Him answer nothing, like a man who stretches his palms toward water so that it may reach his mouth, and it never does. The surah turns from a call that reaches nowhere to a bowing that reaches everywhere.",
+            "bn": "ওয়া লিল্লাহি ইয়াসজুদু মান ফিস সামাওয়াতি ওয়াল আরদি তাওআন ওয়া কারহান ওয়া যিলালুহুম বিল গুদুওয়ি ওয়াল আসাল: আসমান ও যমীনে যে আছে, ইচ্ছায় ও অনিচ্ছায় আল্লাহকেই সিজদা করে, আর তাদের ছায়াগুলোও, সকালে ও বিকেলে। আয়াতটি এসেছে ঠিক ১৩:১৪-এর পরে। সেখানে আল্লাহকে ছেড়ে যাদের ডাকা হয়, তারা কোনো সাড়া দেয় না। যেন কেউ মুখে পানি পৌঁছাবে ভেবে পানির দিকে দুহাত বাড়িয়ে রেখেছে, অথচ পানি কখনো পৌঁছায় না। সূরাটি এখানে এমন ডাক থেকে, যা কোথাও পৌঁছায় না, চোখ ফেরায় এমন সিজদার দিকে, যা সবখানে ছড়িয়ে আছে।"
+          },
+          {
+            "en": "At-Tabari reads the verse as an answer to that refusal. If those who call on idols as partners with Allah decline to single Him out with obedience and sincere worship, then to Allah prostrate those in the heavens, the noble angels, and those on earth who believe in Him, willingly. The disbelievers, he says, prostrate to Him unwillingly, when they are compelled to prostrate.",
+            "bn": "তাবারী আয়াতটিকে পড়েন ওই অস্বীকারের জবাব হিসেবে। যারা মূর্তিকে আল্লাহর শরীক বানিয়ে ডাকে, তারা যদি আনুগত্য ও খাঁটি ইবাদত কেবল তাঁর জন্য রাখতে রাজি না হয়, তবে জেনে রাখুক: আসমানে সম্মানিত ফেরেশতারা আর যমীনে তাঁর প্রতি ঈমান আনা মুমিনরা স্বেচ্ছায় আল্লাহকে সিজদা করে। আর কাফিররা, তাবারীর ভাষায়, অনিচ্ছায় সিজদা করে, যখন তাদের সিজদায় বাধ্য করা হয়।"
+          },
+          {
+            "en": "Ibn Kathir opens with Allah's greatness and dominion, which has overpowered everything, so that everything submits to Him and prostrates, willingly from the believers and unwillingly from the idolaters. The Muyassar adds one word to the verse's fronted phrase: to Allah alone everyone in the heavens and the earth prostrates, humbled and yielding. As-Sa'di draws the conclusion the surah is building toward: if all creation prostrates to its Lord, He is the true God, and the godhood of anything else is false, which is why the next verse, 13:16, turns to that falsehood.",
+            "bn": "ইবন কাসীর শুরু করেন আল্লাহর মহত্ত্ব ও কর্তৃত্বের কথা দিয়ে। সে কর্তৃত্ব সবকিছুকে পরাভূত করেছে, তাই সবকিছু তাঁর কাছে নত হয় এবং সিজদা করে। মুমিনরা করে স্বেচ্ছায়, মুশরিকরা অনিচ্ছায়। মুয়াসসার আয়াতের শুরুতে আগে আনা শব্দটির সঙ্গে একটি শব্দ জুড়ে দেয়: আসমান ও যমীনের সবাই কেবল আল্লাহকেই সিজদা করে, বিনীত ও অনুগত হয়ে। সা'দী সেই সিদ্ধান্তে পৌঁছান, যেদিকে সূরাটি এগোচ্ছে। গোটা সৃষ্টি যদি নিজের রবকে সিজদা করে, তবে তিনিই সত্য ইলাহ, আর অন্য কারও ইলাহ হওয়া বাতিল। এ কারণেই পরের আয়াত, ১৩:১৬, সেই বাতিলের কথায় যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bowing Gladly, Bowing Unwilling",
+          "bn": "খুশি মনে নত, অনিচ্ছায় নত"
+        },
+        "p": [
+          {
+            "en": "The word pair taw'an wa-karhan is where the commentators part ways. The plainest reading comes through Qatada, which at-Tabari gives with its chain: as for the believer, he prostrates obeying; as for the disbeliever, he prostrates unwilling. Al-Qurtubi reports it from al-Hasan, Qatada and others in a sharper form: the believer prostrates willingly, and the disbeliever unwillingly, by the sword. Al-Baghawi has the same picture, naming the hypocrites and disbelievers who were compelled to prostrate by the sword.",
+            "bn": "তাওআন ওয়া কারহান, এই শব্দজোড়ায় এসে তাফসীরকারদের পথ আলাদা হয়ে যায়। সবচেয়ে সরল ব্যাখ্যা আসে কাতাদা থেকে। তাবারী সনদসহ তা উল্লেখ করেন: মুমিন সিজদা করে আনুগত্যের সঙ্গে, আর কাফির সিজদা করে অনিচ্ছায়। কুরতুবী একই কথা হাসান, কাতাদা ও অন্যদের থেকে আরও কড়া ভাষায় বর্ণনা করেন: মুমিন সিজদা করে স্বেচ্ছায়, আর কাফির অনিচ্ছায়, তলোয়ারের মুখে। বাগাভীর ছবিও একই। তিনি নাম করেন সেই মুনাফিক ও কাফিরদের, যাদের তলোয়ারের জোরে সিজদায় বাধ্য করা হয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi also keeps a second report from Qatada that moves the scene elsewhere: the disbeliever prostrates unwillingly at the point when faith no longer benefits him. Ibn Zayd, in at-Tabari, reads the pair as two ways of entering the faith: willingly is whoever entered obeying, and unwillingly is whoever did not enter except by the sword. Al-Qurtubi gives Ibn Zayd's words a little differently: whoever entered Islam out of desire, and whoever entered it out of fear, by the sword.",
+            "bn": "কুরতুবী কাতাদা থেকে আরেকটি বর্ণনাও রেখেছেন, যা দৃশ্যটাকে অন্য জায়গায় নিয়ে যায়: কাফির অনিচ্ছায় সিজদা করে তখন, যখন ঈমান আর তার কোনো কাজে আসে না। তাবারীর কাছে ইবন যায়দ শব্দজোড়াকে দেখেন দ্বীনে প্রবেশের দুই পথ হিসেবে। স্বেচ্ছায় মানে যে আনুগত্য নিয়ে প্রবেশ করেছে। অনিচ্ছায় মানে যে তলোয়ার ছাড়া প্রবেশ করেনি। কুরতুবী ইবন যায়দের কথা একটু ভিন্নভাবে আনেন: কেউ ইসলামে প্রবেশ করেছে আগ্রহ থেকে, কেউ ভয় থেকে, তলোয়ারের কারণে।"
+          },
+          {
+            "en": "These glosses about the sword are recorded here as what particular early commentators said, against the history they knew. None of the commentaries fetched for this verse draws from it an instruction to compel anyone, and this article offers none; the verse speaks of a prostration already taking place. Many of the readings that follow do not hear the sword in karhan at all.",
+            "bn": "তলোয়ার নিয়ে এই ব্যাখ্যাগুলো এখানে রাখা হলো কেবল নির্দিষ্ট কয়েকজন প্রথম যুগের তাফসীরকারের কথা হিসেবে, তাঁদের জানা ইতিহাসের প্রেক্ষাপটে। এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এখান থেকে কাউকে বাধ্য করার নির্দেশ বের করেনি। এই লেখাও তেমন কোনো নির্দেশ দিচ্ছে না। আয়াত বলছে এমন সিজদার কথা, যা এখনই ঘটে চলেছে। পরের অনেক ব্যাখ্যা কারহান শব্দে তলোয়ারের কথা শোনেই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pride the Fitra Contradicts",
+          "bn": "যে অহংকারকে ফিতরাত মানে না"
+        },
+        "p": [
+          {
+            "en": "A third line of reading does not look for an event at all. Al-Qurtubi reports az-Zajjaj: the disbeliever's unwilling prostration is the humbling that is in him and the trace of his having been made. On this view nothing has to be enforced from outside. The man who will not lower his head is still marked, in his very make-up, as something made, and that mark is already his submission, whether or not he ever consents to it.",
+            "bn": "তৃতীয় ধারার ব্যাখ্যা কোনো ঘটনা খোঁজে না। কুরতুবী যাজ্জাজের কথা উদ্ধৃত করেন: কাফিরের অনিচ্ছার সিজদা হলো তার ভেতরের বিনয়, আর তাকে যে বানানো হয়েছে তার চিহ্ন। এ ব্যাখ্যায় বাইরে থেকে কিছু চাপিয়ে দেওয়ার দরকার পড়ে না। যে লোক মাথা নোয়াতে রাজি নয়, তার গড়নের ভেতরেই লেখা আছে যে সে বানানো জিনিস। সেই চিহ্নই তার আত্মসমর্পণ, সে মেনে নিক বা না নিক।"
+          },
+          {
+            "en": "As-Sa'di reads karh in the same direction. Taw' belongs to those who bring prostration and humility by choice, like the believers; karh belongs to the one who is too proud to worship his Lord, while his own state and his fitra, the nature he was created upon, give the lie to that pride. The Muyassar has nearly the same sentence: the disbelievers submit despite themselves, because they are too proud to worship Him, and their state and their fitra belie them in that.",
+            "bn": "সা'দীও কারহ শব্দটিকে একই দিকে পড়েন। তাও' তাদের জন্য, যারা নিজের ইচ্ছায় সিজদা ও বিনয় নিয়ে আসে, যেমন মুমিনরা। আর কারহ তার জন্য, যে নিজের রবের ইবাদত করতে অহংকার করে। অথচ তার নিজের অবস্থা আর তার ফিতরাত, যে স্বভাবের উপর তাকে সৃষ্টি করা হয়েছে, সেই অহংকারকে মিথ্যা প্রমাণ করে। মুয়াসসারে প্রায় হুবহু একই বাক্য আছে: কাফিররা নিজেদের অমতেই নত হয়, কারণ তারা তাঁর ইবাদত করতে অহংকার করে, আর তাদের অবস্থা ও ফিতরাত এ ব্যাপারে তাদের মিথ্যাবাদী সাব্যস্ত করে।"
+          },
+          {
+            "en": "As-Sa'di then sets down a principle for the whole verse: the prostration of each thing is according to its state. He cites 17:44, that there is nothing which does not glorify Him with praise, though you do not understand their glorifying. The bowing of an angel, of a believer at prayer and of a shadow on the ground need not look alike to be named by one verb.",
+            "bn": "এরপর সা'দী গোটা আয়াতের জন্য একটি নীতি দাঁড় করান: প্রত্যেক জিনিসের সিজদা তার অবস্থা অনুযায়ী। তিনি ১৭:৪৪ উদ্ধৃত করেন, যেখানে বলা হয়েছে, এমন কিছু নেই যা তাঁর প্রশংসাসহ তাসবীহ পাঠ করে না, কিন্তু তোমরা তাদের তাসবীহ বোঝো না। ফেরেশতার সিজদা, নামাযে দাঁড়ানো মুমিনের সিজদা, মাটিতে পড়া ছায়ার সিজদা, এগুলো দেখতে এক রকম হতে হবে না, তবু একই ক্রিয়া দিয়ে এদের নাম নেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qushayri's Two Paths",
+          "bn": "কুশাইরীর দুই পথ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays al-Qushayri, who lays the readings out as two paths. The first takes the wording as general but its meaning as particular: the believer prostrates willingly, and some disbelievers prostrate under compulsion and out of fear, like the hypocrites, so the verse is carried over to them; al-Farra' mentioned this. On the same path it was also said that the verse concerns the believers alone. Some prostrate willingly and find it light; for others it is heavy, because taking on obligation is a hardship, yet they bear it out of sincerity and faith until they grow used to the truth.",
+            "bn": "কুরতুবী কুশাইরীর বক্তব্য তুলে ধরেন, যিনি ব্যাখ্যাগুলোকে দুই পথে ভাগ করেন। প্রথম পথে শব্দ ব্যাপক, কিন্তু উদ্দেশ্য নির্দিষ্ট। মুমিন সিজদা করে স্বেচ্ছায়, আর কিছু কাফির সিজদা করে চাপে পড়ে ও ভয়ে, যেমন মুনাফিকরা। আয়াতটি তাদের উপরই প্রযোজ্য। ফাররা এ কথা উল্লেখ করেছেন। এই পথেই আরেকটি কথা বলা হয়েছে: আয়াতটি কেবল মুমিনদের নিয়ে। তাদের কেউ স্বেচ্ছায় সিজদা করে, তার কাছে তা হালকা লাগে। কারও কাছে তা ভারী, কারণ দায়িত্বের বোঝা কাঁধে নেওয়া কষ্টের। তবু ইখলাস ও ঈমানের কারণে তারা সেই কষ্ট সয়ে যায়, যতক্ষণ না সত্যের সঙ্গে অভ্যস্ত হয়ে ওঠে।"
+          },
+          {
+            "en": "Al-Qurtubi records a related view under the words it is said: willingly describes a person whose Islam has lasted long, so that prostration has become familiar to him, and unwillingly a person who compels himself for the sake of Allah. On this view, he notes, the verse is about the believers, and the earth in it means some of those on earth.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে কাছাকাছি আরেকটি মত আনেন। স্বেচ্ছায় মানে সেই ব্যক্তি, যার ইসলাম দীর্ঘদিনের, ফলে সিজদা তার কাছে চেনা অভ্যাস হয়ে গেছে। অনিচ্ছায় মানে সেই ব্যক্তি, যে আল্লাহর জন্য নিজেকে জোর করে। কুরতুবী বলেন, এ মত অনুযায়ী আয়াতটি মুমিনদের নিয়ে, আর এখানে যমীন বলতে যমীনের কিছু মানুষকে বোঝায়।"
+          },
+          {
+            "en": "Al-Qushayri calls the second path the correct one: the verse runs on its general sense, and two ways lead on from there. In one, the believer prostrates willingly, while the disbeliever is commanded to prostrate and held to account for it. In the other, which he calls the truth, the believer prostrates with his body willingly, and every created thing, believer and disbeliever alike, prostrates in that it is created: a prostration of indication and of need toward its Maker. He compares 17:44, a glorifying of indication, not of worship. That preference is al-Qushayri's; the other readings stand beside it.",
+            "bn": "কুশাইরী দ্বিতীয় পথকে বলেন সঠিক পথ: আয়াতটি তার ব্যাপক অর্থেই চলবে। সেখান থেকে দুটি রাস্তা বেরোয়। একটিতে মুমিন স্বেচ্ছায় সিজদা করে, আর কাফিরকে সিজদার আদেশ দেওয়া হয়েছে এবং সে জন্য তাকে জবাবদিহি করতে হবে। অন্যটিকে তিনি বলেন প্রকৃত সত্য। মুমিন তার দেহ দিয়ে স্বেচ্ছায় সিজদা করে। আর মুমিন হোক বা কাফির, প্রত্যেক সৃষ্টি সিজদা করে এই অর্থে যে সে সৃষ্ট। এ সিজদা হলো স্রষ্টার দিকে ইঙ্গিতের ও তাঁর প্রতি মুখাপেক্ষিতার সিজদা। তিনি ১৭:৪৪-এর সঙ্গে তুলনা করেন, যেখানকার তাসবীহ ইঙ্গিতের তাসবীহ, ইবাদতের নয়। এ পছন্দ কুশাইরীর নিজের। অন্য ব্যাখ্যাগুলোও তার পাশে নিজ জায়গায় রয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shadows Leaning at Both Ends",
+          "bn": "দিনের দুই প্রান্তে হেলে পড়া ছায়া"
+        },
+        "p": [
+          {
+            "en": "Wa-zilaluhum: and their shadows. At-Tabari says the shadow of everyone who prostrates, willingly or unwillingly, also prostrates in the mornings and the evenings, because every person's shadow shifts as the day wanes, and he cites 16:48: their shadows incline to the right and to the left, prostrating to Allah, and they are humble. He gives Ibn Abbas: it is when the shadow of one of them shifts from his right or his left. Ibn Kathir cites the same verse of an-Nahl.",
+            "bn": "ওয়া যিলালুহুম: আর তাদের ছায়াগুলো। তাবারী বলেন, স্বেচ্ছায় হোক বা অনিচ্ছায়, যে-ই সিজদা করে, তার ছায়াও সকালে ও সন্ধ্যায় সিজদা করে। কারণ দিন ঢলে পড়লে প্রত্যেক মানুষের ছায়া সরে যায়। তিনি ১৬:৪৮ উদ্ধৃত করেন: তাদের ছায়া ডানে ও বামে হেলে পড়ে আল্লাহর প্রতি সিজদাবনত হয়ে, আর তারা বিনীত। তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: এটা তখন, যখন তাদের কারও ছায়া তার ডান বা বাম দিক থেকে সরে যায়। ইবন কাসীরও সূরা নাহলের একই আয়াত উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Al-Qurtubi explains why these two times are named: the shadows show clearly then, and lean from side to side, and that is Allah turning them as He wills; he ascribes this to Ibn Abbas and others. The Muyassar says the shadows of created things yield to Allah's greatness and move by His will at the start of the day and its end. Ibn Zayd, in at-Tabari, says it was mentioned that the shadows of all things prostrate to Him, and recites the same line of 16:48.",
+            "bn": "এই দুই সময়ের নাম কেন এল, কুরতুবী তা বুঝিয়ে দেন। এ সময়ে ছায়া স্পষ্ট দেখা যায়, আর এক দিক থেকে আরেক দিকে হেলে পড়ে। এ হলো আল্লাহর ইচ্ছামতো ছায়াকে ঘুরিয়ে দেওয়া। কথাটি তিনি ইবন আব্বাস (রাঃ) ও অন্যদের বলে উল্লেখ করেন। মুয়াসসার বলে, সৃষ্টির ছায়াগুলো আল্লাহর মহত্ত্বের কাছে নত হয় এবং দিনের শুরুতে ও শেষে তাঁর ইচ্ছায় নড়াচড়া করে। তাবারীর কাছে ইবন যায়দ জানান, বলা হয়েছে যে সব জিনিসের ছায়া তাঁকে সিজদা করে। তারপর তিনি ১৬:৪৮-এর সেই অংশটি তিলাওয়াত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minds for Shadows, or Leaning",
+          "bn": "ছায়ার বুদ্ধি, নাকি হেলে পড়া"
+        },
+        "p": [
+          {
+            "en": "Mujahid ties the shadow to its owner. In at-Tabari, through Sufyan, and in al-Baghawi, his words are: the believer's shadow prostrates willingly while he is willing, and the disbeliever's shadow prostrates willingly while he is unwilling. Al-Qurtubi gives the second half differently: the disbeliever's shadow prostrates unwillingly while he is unwilling. The transmissions differ on whether that shadow bows gladly, and the difference is left where it stands. Al-Baghawi's own gloss matches his wording: the shadows of those who prostrate, willing or unwilling, bow to Allah willingly.",
+            "bn": "মুজাহিদ ছায়াকে তার মালিকের সঙ্গে জুড়ে দেন। তাবারীতে সুফিয়ানের সূত্রে, আর বাগাভীতে, তাঁর কথা এরকম: মুমিনের ছায়া স্বেচ্ছায় সিজদা করে, আর সে নিজেও স্বেচ্ছায়। কাফিরের ছায়া স্বেচ্ছায় সিজদা করে, অথচ সে নিজে অনিচ্ছুক। কুরতুবীতে দ্বিতীয় অংশটি ভিন্ন: কাফিরের ছায়া অনিচ্ছায় সিজদা করে, আর সে নিজেও অনিচ্ছুক। ওই ছায়া খুশি মনে নত হয় কি না, এ নিয়ে বর্ণনাগুলো আলাদা, আর পার্থক্যটা যেমন আছে তেমনই রাখা হলো। বাগাভীর নিজের ব্যাখ্যা তাঁর বর্ণনার সঙ্গেই মেলে: স্বেচ্ছায় বা অনিচ্ছায় যারা সিজদা করে, তাদের ছায়া আল্লাহকে স্বেচ্ছায় সিজদা করে।"
+          },
+          {
+            "en": "Then a sharper disagreement. Al-Qurtubi reports Ibn al-Anbari: minds are given to the shadows by which they prostrate and are humble, just as the mountains were given understanding so that they addressed and were addressed. Al-Qushayri replies that this needs a second look. A mountain is a body, so it could have a mind if life is supposed for it; shadows are traces and passing states, and life cannot be supposed for them. Prostration here means leaning, so a shadow's prostration is its leaning from side to side, as the Arabs say sajadati n-nakhla, the palm tree leaned.",
+            "bn": "এরপর আরও স্পষ্ট এক মতভেদ। কুরতুবী ইবনুল আনবারীর কথা আনেন: ছায়াগুলোকে বুদ্ধি দেওয়া হয়, যা দিয়ে তারা সিজদা করে ও বিনীত হয়, যেমন পাহাড়কে বোধ দেওয়া হয়েছিল, ফলে তারা কথা বলেছে এবং তাদের সঙ্গে কথা বলা হয়েছে। কুশাইরী জবাবে বলেন, এ কথা ভেবে দেখার মতো। পাহাড় একটা দেহ, তাই তাতে প্রাণ আছে ধরে নিলে তার বুদ্ধি থাকা সম্ভব। কিন্তু ছায়া তো চিহ্ন আর ক্ষণিক অবস্থা মাত্র, তাতে প্রাণ ধরে নেওয়াই যায় না। এখানে সিজদা মানে হেলে পড়া। ছায়ার সিজদা হলো এক পাশ থেকে আরেক পাশে হেলে যাওয়া। আরবরা যেমন বলে, সাজাদাতিন নাখলা, খেজুর গাছটি হেলে পড়ল।"
+          },
+          {
+            "en": "Al-Baghawi adds two further views under the words it is said. In one, zilaluhum means their persons, so the clause speaks of the people themselves, in the early mornings and the evenings. In the other, a shadow's prostration is its being made subservient to what it was meant for. He relays both without choosing between them.",
+            "bn": "বাগাভী 'বলা হয়' কথাটি দিয়ে আরও দুটি মত আনেন। একটিতে যিলালুহুম মানে তাদের সত্তা, অর্থাৎ বাক্যটি ভোরে ও সন্ধ্যায় মানুষদের নিজেদের কথাই বলছে। অন্যটিতে ছায়ার সিজদা মানে যে কাজের জন্য তাকে বানানো হয়েছে, সে কাজে তাকে অনুগত করে রাখা। তিনি দুটিই উল্লেখ করেন, কোনোটিকে বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between 'Asr and Sunset",
+          "bn": "আসর থেকে সূর্যাস্তের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Bi-l-ghuduwwi wa-l-asal names the two ends of the day. At-Tabari, al-Qurtubi and al-Baghawi explain al-asal the same way: it is the plural of usul, which is itself the plural of asil, and the asil is the time between 'Asr and sunset. Ibn Kathir glosses al-ghuduww as the early mornings and al-asal as the last part of the day. Al-Qurtubi notes that al-ghuduww may be a verbal noun or the plural of ghadat, morning, and that its pairing with the plural al-asal favours reading it as a plural.",
+            "bn": "বিল গুদুওয়ি ওয়াল আসাল দিনের দুই প্রান্তের নাম। তাবারী, কুরতুবী ও বাগাভী আল-আসালের ব্যাখ্যা একইভাবে দেন: এটি উসুলের বহুবচন, আর উসুল নিজেই আসীলের বহুবচন। আসীল হলো আসর থেকে সূর্য ডোবা পর্যন্ত সময়। ইবন কাসীর আল-গুদুওকে বলেন ভোরবেলা, আর আল-আসালকে দিনের শেষ ভাগ। কুরতুবী জানান, আল-গুদুও ক্রিয়াবাচক বিশেষ্য হতে পারে, আবার গাদাত অর্থাৎ সকালের বহুবচনও হতে পারে। বহুবচন আল-আসালের পাশে বসায় একে বহুবচন ধরাটাই বেশি জোরালো।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi both cite a line of the poet Abu Dhu'ayb for the word: by my life, you are the house whose people I honour, and I sit in its shades in the late afternoons (our translation). Al-Qurtubi also allows two parsings of zilaluhum. It may be joined to whoever, so that the shadows share the verb prostrates; or it may begin a new clause whose predicate is left unsaid, meaning: and their shadows are prostrating, in the mornings and the late afternoons.",
+            "bn": "শব্দটির প্রমাণ হিসেবে তাবারী ও কুরতুবী দুজনেই কবি আবু যুআইবের একটি পঙ্‌ক্তি উদ্ধৃত করেন: আমার জীবনের কসম, তুমিই সেই ঘর, যার বাসিন্দাদের আমি সম্মান করি, আর বিকেলবেলা আমি তার ছায়ায় বসে থাকি (আমাদের অনুবাদ)। কুরতুবী যিলালুহুম শব্দের দুই রকম ব্যাকরণগত অবস্থানও মেনে নেন। শব্দটি 'যে আছে' কথাটির সঙ্গে যুক্ত হতে পারে, তখন ছায়াগুলোও সিজদা করে ক্রিয়ার অংশীদার। অথবা এটি নতুন বাক্যের শুরু হতে পারে, যার বিধেয় উহ্য। তখন অর্থ দাঁড়ায়: আর তাদের ছায়াগুলো সকালে ও বিকেলে সিজদারত।"
+          },
+          {
+            "en": "The mushaf marks this verse as a place of prostration. None of the commentaries fetched for it discusses that prostration, so nothing is added here about its rulings. Nor does any of them attach a hadith of the Prophet ﷺ to the verse; the reports they bring are sayings of Ibn Abbas and of later early scholars, and the most personal of them belongs to the next section.",
+            "bn": "মুসহাফে এই আয়াতকে সিজদার স্থান হিসেবে চিহ্নিত করা আছে। এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই সেই সিজদা নিয়ে আলোচনা করেনি, তাই এর বিধান নিয়ে এখানে কিছু যোগ করা হলো না। তাদের কোনোটি আয়াতটির সঙ্গে নবী ﷺ-এর কোনো হাদীসও যুক্ত করেনি। তারা যা আনে, তা ইবন আব্বাস (রাঃ) ও পরবর্তী প্রথম যুগের আলেমদের কথা। এর মধ্যে সবচেয়ে হৃদয়ছোঁয়া কথাটি আসছে পরের অংশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yes Indeed, O My Lord",
+          "bn": "অবশ্যই, হে আমার রব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, through Ibn al-Mubarak from Sufyan, preserves how one early reader answered this verse. Whenever ar-Rabi' ibn Khuthaym recited it, he would say: bala ya rabbah, yes indeed, O my Lord (our translation). It is a report about ar-Rabi', not a hadith of the Prophet ﷺ. But it turns a statement about the whole of creation into the reply of a single servant who wished to be counted among the willing.",
+            "bn": "তাবারী ইবনুল মুবারকের মাধ্যমে সুফিয়ান থেকে বর্ণনা করেন, প্রথম যুগের এক পাঠক এ আয়াতের কী জবাব দিতেন। রাবী ইবন খুসাইম যখনই আয়াতটি তিলাওয়াত করতেন, বলতেন: বালা ইয়া রাব্বাহ, অবশ্যই, হে আমার রব (আমাদের অনুবাদ)। এটি রাবীর সম্পর্কে একটি বর্ণনা, নবী ﷺ-এর হাদীস নয়। তবু এতে গোটা সৃষ্টির সম্পর্কে বলা একটি কথা হয়ে ওঠে একজন বান্দার নিজের জবাব, যে স্বেচ্ছায় সিজদাকারীদের দলে গণ্য হতে চেয়েছিল।"
+          },
+          {
+            "en": "On every reading, the verse also speaks of disbelievers who bow unwillingly. It describes what the text describes and licenses nothing against any living person or community; the commentators' words about the sword are reported history, not a warrant. The question that 13:16 puts next, who is Lord of the heavens and the earth, is left to each reader, and ar-Rabi' has already shown one way to answer it.",
+            "bn": "যে ব্যাখ্যাই ধরা হোক, আয়াতটি এমন কাফিরদের কথাও বলে, যারা অনিচ্ছায় নত হয়। আয়াত শুধু সেটুকুই বর্ণনা করে, যা তার শব্দে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ থেকে মেলে না। তলোয়ার নিয়ে তাফসীরকারদের কথাগুলো বর্ণিত ইতিহাস, কোনো ছাড়পত্র নয়। ১৩:১৬ এরপর যে প্রশ্ন তোলে, আসমান ও যমীনের রব কে, তার জবাব প্রত্যেক পাঠকের নিজের। রাবী জবাব দেওয়ার একটি পথ আগেই দেখিয়ে গেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "13:17": {
     "sections": [
       {

@@ -46017,6 +46017,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read the slow losses at the edges of your life as reminders, learn from people of knowledge while they remain, and accept that Allah's decree is never turned back.",
     "lessonBn": "জীবনের কিনারায় ধীরে ধীরে যা কমে যাচ্ছে, তাকে সতর্কবার্তা হিসেবে পড়ুন, আলেমরা থাকতে থাকতে তাঁদের কাছ থেকে শিখে নিন, আর মেনে নিন যে আল্লাহর ফয়সালা কেউ ফেরাতে পারে না।"
+  },
+  "13:15": {
+    "reflectionEn": "The verse before this one shows people calling on things that cannot answer, like a man stretching his hands toward water that never reaches his mouth. Then the view widens. Whoever is in the heavens and the earth bows to Allah, some willingly and some unwillingly, and even their shadows bow in the mornings and the late afternoons. A shadow does not pick its direction; it lengthens and turns as the sun moves. Much in me does not choose either: my breath, my sleep, my ageing all yield without asking me. What is left in my hands is whether I bow willingly, with my own forehead, and gladly. So when the shadows grow long this evening, which way will I be leaning?",
+    "reflectionBn": "এর আগের আয়াতে দেখা যায়, মানুষ এমন কিছুকে ডাকছে যা সাড়া দিতে পারে না। যেন কেউ পানির দিকে দুহাত বাড়িয়ে আছে, অথচ পানি তার মুখে কখনো পৌঁছায় না। তারপর দৃষ্টি বড় হয়ে যায়। আসমান ও যমীনে যে আছে, সবাই আল্লাহর প্রতি সিজদায় নত হয়। কেউ ইচ্ছায়, কেউ অনিচ্ছায়। এমনকি তাদের ছায়াগুলোও সকালে আর বিকেলে নত হয়। ছায়া নিজে দিক বেছে নেয় না। সূর্য সরলে সে লম্বা হয়, ঘুরে যায়। আমার ভেতরের অনেক কিছুও বেছে নেয় না। শ্বাস, ঘুম, বয়স, সব আমাকে না জিজ্ঞেস করেই মেনে চলে। আমার হাতে যা বাকি থাকে তা হলো, আমি নিজের কপাল নিয়ে খুশি মনে, স্বেচ্ছায় সিজদা করব কি না। তাই আজ বিকেলে ছায়া যখন লম্বা হবে, আমি কোন দিকে ঝুঁকে থাকব?",
+    "pointsEn": [
+      "At which prayer of my day is my prostration most willing, and at which do I drag myself to it?",
+      "What in me already yields to Allah without my say, my heartbeat, my sleep, my ageing, and does noticing it soften my pride?",
+      "When I see my shadow stretch out in the late afternoon, could I let it remind me to bow?",
+      "Where do I still call on something other than Allah, expecting an answer it cannot give?",
+      "When I recite a verse that states a truth about Him, do I answer it in my heart, or let it pass unanswered?"
+    ],
+    "pointsBn": [
+      "দিনের কোন নামাযে আমার সিজদা সবচেয়ে বেশি স্বেচ্ছায় হয়, আর কোনটায় নিজেকে টেনে নিয়ে যেতে হয়?",
+      "আমার ভেতরে কী কী আমার মত ছাড়াই আল্লাহকে মেনে চলে? হৃৎস্পন্দন, ঘুম, বয়স। এটা খেয়াল করলে কি আমার অহংকার একটু নরম হয়?",
+      "বিকেলে নিজের ছায়াকে লম্বা হতে দেখলে সেটাকে কি সিজদার কথা মনে করিয়ে দেওয়ার সুযোগ বানাতে পারি?",
+      "আল্লাহকে ছেড়ে আর কাকে আমি এখনো ডাকি, এমন জবাবের আশায় যা সে দিতেই পারে না?",
+      "তাঁর সম্পর্কে কোনো সত্য বলে এমন আয়াত পড়লে আমি কি মনে মনে তার জবাব দিই, নাকি জবাব না দিয়েই পেরিয়ে যাই?"
+    ],
+    "lessonEn": "Everything in the heavens and the earth bows to Allah, even the shadows; let your own prostration be the willing kind, given gladly rather than drawn out of you.",
+    "lessonBn": "আসমান ও যমীনের সবকিছু, এমনকি ছায়াও, আল্লাহর প্রতি নত হয়। আপনার সিজদা হোক স্বেচ্ছার সিজদা, যা খুশি মনে দেওয়া হয়, জোর করে আদায় করা নয়।"
   }
 };
 
