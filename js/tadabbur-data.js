@@ -52209,6 +52209,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A sound heart shows beyond itself: no partner or doubt within, no cursing on the tongue, no cheating or envy in dealings, and sincere counsel for those nearest.",
     "lessonBn": "সুস্থ অন্তর নিজের বাইরেও ধরা পড়ে: ভেতরে শিরক বা সংশয় নেই, জিহ্বায় লানত নেই, লেনদেনে ঠকানো বা হিংসা নেই, আর কাছের মানুষদের জন্য আছে আন্তরিক নসিহত।"
+  },
+  "37:171": {
+    "reflectionEn": "Just before this verse, the deniers make a promise about themselves: if only they had a reminder like the earlier peoples, they would have been Allah's devoted servants. The reminder came, and they turned it away. Allah answers by speaking of His own servants, the messengers, and of a word for them that went ahead of everything: ahead of the mockery, ahead of the years of being called liars, ahead of the end itself. Notice the order of the titles, servants first and then messengers. The rank rests on the service. So when what is right seems to be losing ground, whose clock am I reading? And am I trying to be Allah's servant, or only hoping to stand on the winning side?",
+    "reflectionBn": "এ আয়াতের ঠিক আগে অস্বীকারকারীরা নিজেদের ব্যাপারে একটা কথা দিয়েছিল। আগের জাতিগুলোর মতো কোনো উপদেশ যদি তাদের কাছে থাকত, তারা নাকি আল্লাহর একনিষ্ঠ বান্দা হয়ে যেত। উপদেশ এল, আর তারা তা ফিরিয়ে দিল। আল্লাহ জবাব দেন নিজের বান্দাদের কথা বলে, যাঁরা তাঁর রাসূল। তাঁদের জন্য তাঁর একটি কথা আগেই চলে গেছে, সবকিছুর আগে। ঠাট্টা-বিদ্রূপের আগে, মিথ্যাবাদী অপবাদ শোনার দীর্ঘ বছরগুলোর আগে, এমনকি শেষ পরিণামেরও আগে। উপাধি দুটোর ক্রম খেয়াল করুন: আগে বান্দা, তারপর রাসূল। মর্যাদার ভিত্তি বন্দেগি। তাহলে হক যখন হেরে যাচ্ছে বলে মনে হয়, আমি কার ঘড়ি দেখে সময় মাপছি? আর আমি কি আল্লাহর বান্দা হওয়ার চেষ্টা করছি, নাকি শুধু জয়ী দলের পাশে দাঁড়াতে চাইছি?",
+    "pointsEn": [
+      "When doing what is right seems to be losing, do I measure it by this week, or by the word Allah has already given?",
+      "The deniers said they would obey if only a reminder reached them. Which reminder has already reached me that I am still waiting to act on?",
+      "The messengers are named servants first. Where in my life am I asking for the result before doing the service?",
+      "Have I ever treated a promise made to Allah's messengers as a guarantee for my own group, whatever we do?",
+      "If I truly believed the outcome was already settled with Allah, what would steadiness look like for me this week?"
+    ],
+    "pointsBn": [
+      "হকের পথে চলা যখন হারের মতো দেখায়, আমি কি সেটা মাপি এই সপ্তাহের হিসাবে, নাকি আল্লাহ আগেই যে কথা দিয়ে রেখেছেন, তার হিসাবে?",
+      "অস্বীকারকারীরা বলেছিল, উপদেশ পৌঁছালেই তারা মেনে চলবে। কোন উপদেশ আমার কাছে অনেক আগেই পৌঁছে গেছে, অথচ তার উপর আমল করার জন্য আমি এখনো অপেক্ষা করছি?",
+      "রাসূলদের আগে বান্দা বলে ডাকা হয়েছে। জীবনের কোন জায়গায় আমি বন্দেগির কাজটা না করেই ফল চাইছি?",
+      "আল্লাহর রাসূলদের দেওয়া প্রতিশ্রুতিকে আমি কি কখনো নিজের দলের জন্য পাকা নিশ্চয়তা ধরে নিয়েছি, আমরা যা-ই করি না কেন?",
+      "পরিণাম আল্লাহর কাছে আগেই ঠিক হয়ে আছে, এ কথা সত্যিই বিশ্বাস করলে এ সপ্তাহে আমার অবিচল থাকার চেহারাটা কেমন হত?"
+    ],
+    "lessonEn": "Allah's word for His messengers was settled before their struggle began. Be His servant first, stay steady in what He asks, and do not judge His promise by one hard day.",
+    "lessonBn": "রাসূলদের জন্য আল্লাহর কথা তাঁদের সংগ্রাম শুরুর আগেই স্থির হয়ে আছে। আগে তাঁর বান্দা হোন, তিনি যা চান তাতে অবিচল থাকুন, আর একটা কঠিন দিন দেখে তাঁর প্রতিশ্রুতির বিচার করবেন না।"
   }
 };
 

@@ -10131,6 +10131,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:171": {
+    "sections": [
+      {
+        "h": {
+          "en": "Their Claim, His Servants",
+          "bn": "তাদের দাবি, তাঁর বান্দা"
+        },
+        "p": [
+          {
+            "en": "Wa laqad sabaqat kalimatuna li-'ibadina al-mursalin: and Our word has already gone before for Our servants, the messengers. These are five Arabic words, and they do not finish a sentence on their own. The word is named here, but what it says comes in the next verse, 37:172, that they are the ones who will be helped, and 37:173 adds that Allah's host is the one that prevails. This article stays with the opening verse: what the word is, how it went before, and to whom it was given.",
+            "bn": "ওয়া লাকাদ সাবাকাত কালিমাতুনা লি-ইবাদিনাল মুরসালীন: আমার বান্দাদের জন্য, অর্থাৎ রাসূলদের জন্য, আমার কথা আগেই চলে গেছে। আরবিতে মাত্র পাঁচটি শব্দ, অথচ এগুলো একা একটি বাক্য শেষ করে না। কথাটির উল্লেখ এখানে আছে, কিন্তু কথাটি কী, তা আসে পরের আয়াতে। ৩৭:১৭২ বলে, তাঁরাই সাহায্যপ্রাপ্ত হবেন। ৩৭:১৭৩ যোগ করে, আল্লাহর বাহিনীই বিজয়ী থাকবে। এ লেখা থাকবে প্রথম আয়াতটির সঙ্গেই। কথাটি কী, কীভাবে তা আগে চলে গেল, আর কাদের জন্য দেওয়া হল, আলোচনা এটুকু নিয়েই।"
+          },
+          {
+            "en": "The verse is an answer. At 37:167 to 37:169 the deniers are quoted: had we a reminder from the former peoples, we would have been 'ibad Allah al-mukhlasin, Allah's devoted servants. At 37:170 the reminder has come, they disbelieve in it, and they will come to know. Then the word 'ibad returns. They had claimed the title for themselves on a condition they never met. Here Allah gives it, in His own voice, to the messengers: 'ibadina, Our servants. The echo is in the wording; no commentator consulted draws it out.",
+            "bn": "আয়াতটি আসলে একটি জবাব। ৩৭:১৬৭ থেকে ৩৭:১৬৯ আয়াতে অস্বীকারকারীদের কথা উদ্ধৃত হয়েছে: আগের লোকদের মতো কোনো উপদেশ আমাদের কাছে থাকলে আমরা হতাম ইবাদাল্লাহিল মুখলাসীন, আল্লাহর একনিষ্ঠ বান্দা। ৩৭:১৭০ আয়াতে দেখা যায়, উপদেশ এসেছে, তারা তা অস্বীকার করেছে, আর শীঘ্রই তারা জানতে পারবে। তারপর এই আয়াত, আর তাতে ইবাদ শব্দটি ফিরে আসে। তারা উপাধিটা নিজেদের জন্য দাবি করেছিল এমন এক শর্তে, যা তারা কখনো পূরণ করেনি। এখানে আল্লাহ নিজের ভাষায় সেটি দেন রাসূলদের: ইবাদিনা, আমার বান্দারা। এই প্রতিধ্বনি শব্দচয়নের ভেতরেই আছে। এখানে দেখা কোনো তাফসীরকার আলাদা করে তা উল্লেখ করেননি।"
+          },
+          {
+            "en": "The article on 37:173 has already treated what follows from the promise: the help, the host, and Ma'arif al-Qur'an's answer to the objection that some prophets did not prevail outwardly. None of that is repeated here. The question in this verse comes earlier: before anything is said about who is helped or who prevails, the verse says that something was already said, in favour of His servants.",
+            "bn": "প্রতিশ্রুতি থেকে যা বেরিয়ে আসে, তা ৩৭:১৭৩ আয়াতের লেখায় আগেই আলোচিত হয়েছে। সেখানে আছে সাহায্যের কথা, বাহিনীর কথা। আছে মাআরিফুল কুরআনের সেই জবাবও, যা দেওয়া হয়েছে এই আপত্তির উত্তরে যে কোনো কোনো নবী বাহ্যিকভাবে বিজয়ী হননি। সেসব এখানে আবার বলা হবে না। এ আয়াতের প্রশ্ন আরও আগের। কে সাহায্য পাবে বা কে জিতবে, সে কথা ওঠার আগেই আয়াত জানিয়ে দেয়, একটি কথা আগেই বলা হয়ে গেছে। আর তা বলা হয়েছে তাঁর বান্দাদের পক্ষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb That Arrives First",
+          "bn": "যে ক্রিয়া আগে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Wa laqad joins an emphatic la to qad before a past verb: a statement about something already settled, delivered with weight. The same opening carries several turns of this surah. At 37:71 most of the former peoples had already strayed; at 37:72 Allah had already sent warners among them; at 37:75 Nuh (AS) had called on Him; at 37:114 He had conferred His favour on Musa (AS) and Harun (AS). Each of these looks back at something already done. Here the thing already done is a word.",
+            "bn": "ওয়া লাকাদ গঠনে জোর দেওয়ার লাম যুক্ত হয় কাদ-এর সঙ্গে, আর তার পরে আসে অতীতকালের ক্রিয়া। এতে বোঝায়, ব্যাপারটা আগেই স্থির হয়ে গেছে, আর কথাটা বলা হচ্ছে জোর দিয়ে। এই সূরার কয়েকটি মোড় এভাবেই শুরু। ৩৭:৭১ বলে, আগের লোকদের অধিকাংশই আগে পথভ্রষ্ট হয়েছিল। ৩৭:৭২ বলে, আল্লাহ তাদের মাঝে সতর্ককারী পাঠিয়েছিলেন। ৩৭:৭৫ জানায়, নূহ (আঃ) তাঁকে ডেকেছিলেন। ৩৭:১১৪ জানায়, তিনি মূসা (আঃ) ও হারূন (আঃ)-এর উপর অনুগ্রহ করেছিলেন। প্রতিটিই পেছন ফিরে তাকায় এমন কিছুর দিকে, যা ঘটে গেছে। এখানে যা আগেই ঘটে গেছে, তা একটি কথা।"
+          },
+          {
+            "en": "Sabaqat is from the root s-b-q, to go ahead or arrive first, and it is feminine to agree with kalima. The commentators paraphrase it in two ways. At-Tabari writes wa laqad sabaqa minna al-qawl li-rusulina, the saying went ahead from Us to Our messengers, and then explains it with mada: the decree had already passed. Ibn Kathir, in his Arabic tafsir, uses taqaddama: it came earlier. The li- of li-'ibadina is the preposition for, and Ma'arif al-Qur'an's translation gives it as in favor of Our servants.",
+            "bn": "সাবাকাত এসেছে স-ব-ক ধাতু থেকে, যার অর্থ এগিয়ে যাওয়া বা আগে পৌঁছানো। কালিমা শব্দটি স্ত্রীলিঙ্গ, তাই ক্রিয়াটিও স্ত্রীলিঙ্গে এসেছে। তাফসীরকারেরা একে দুইভাবে খুলে বলেন। তাবারী লেখেন: ওয়া লাকাদ সাবাকা মিন্নাল কাওলু লি-রুসুলিনা, আমার পক্ষ থেকে আমার রাসূলদের জন্য কথাটি আগেই চলে গেছে। তারপর মাদা শব্দ দিয়ে ব্যাখ্যা করেন: ফয়সালা আগেই সম্পন্ন হয়ে গেছে। ইবন কাসীর তাঁর আরবি তাফসীরে বলেন তাকাদ্দামা: তা আগে এসেছে। লি-ইবাদিনা শব্দের লি মানে জন্য। মাআরিফুল কুরআনের ইংরেজি অনুবাদ একে ধরেছে বান্দাদের পক্ষে, এই অর্থে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Felicity, or Al-Mujadila's Promise",
+          "bn": "সৌভাগ্য, নাকি মুজাদালার ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's note on the verse is three short statements, and the first two give different answers to what the word is. He opens with al-Farra': ay bi-s-sa'ada, that is, with felicity. On this reading the word that went before was a word of blessedness for the messengers, and al-Qurtubi does not expand it. Then, under wa qila, it is said, he gives a second view: the word meant is Allah's saying in 58:21, kataba Allahu la-aghlibanna ana wa rusuli, Allah has written: I will surely prevail, I and My messengers.",
+            "bn": "এ আয়াতে কুরতুবীর আলোচনা ছোট ছোট তিনটি কথা মাত্র। প্রথম দুটি কথা আয়াতের কালিমা নিয়ে দুই রকম উত্তর দেয়। শুরুতে তিনি আনেন ফাররার মত: আই বিস-সাআদাহ, অর্থাৎ সৌভাগ্যসহ। এই পাঠে যে কথা আগে চলে গেছে, তা রাসূলদের জন্য সৌভাগ্যের কথা। কুরতুবী একে আর বিস্তার করেননি। তারপর ওয়া কীলা, অর্থাৎ 'বলা হয়', এই শব্দে তিনি দ্বিতীয় একটি মত আনেন। সে মতে কালিমা বলতে বোঝানো হয়েছে ৫৮:২১ আয়াতে আল্লাহর এই বাণী: কাতাবাল্লাহু লা-আগলিবান্না আনা ওয়া রুসুলী। আল্লাহ লিখে দিয়েছেন, আমি ও আমার রাসূলরা অবশ্যই বিজয়ী হব।"
+          },
+          {
+            "en": "Al-Baghawi gives that second view with no qila at all. His whole comment is an identification: wa hiya qawluhu, and it is His saying, followed by 58:21. So the same reading stands hedged in one commentary and stated outright in the other. The article on 37:173 cited 58:21 beside this passage as a parallel; here two commentators go further and take it as the very word the verse means. The difference from al-Farra' is real. Felicity names a state, while 58:21 names prevailing, and both readings are left standing.",
+            "bn": "বাগাভী এই দ্বিতীয় মতটিই আনেন, তবে কীলা ছাড়া। তাঁর পুরো আলোচনা একটি শনাক্তকরণ: ওয়া হিয়া কাওলুহু, আর সেটি হল তাঁর এই বাণী, তারপর ৫৮:২১। ফলে একই ব্যাখ্যা একজনের কাছে আসে সংশয়ের সুরে, আরেকজনের কাছে সরাসরি। ৩৭:১৭৩ আয়াতের লেখায় ৫৮:২১ এসেছিল এই অংশের পাশে একটি সমান্তরাল আয়াত হিসেবে। এখানে দুজন তাফসীরকার আরও এক ধাপ এগিয়ে বলেন, আয়াতে যে কালিমার কথা, তা ওই আয়াতই। ফাররার মত থেকে এর পার্থক্য সত্যিকারের। সৌভাগ্য একটি অবস্থার নাম, আর ৫৮:২১ বলে বিজয়ের কথা। দুটি পাঠই এখানে যেমন আছে তেমন রাখা হল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled in Umm al-Kitab",
+          "bn": "উম্মুল কিতাবে স্থির ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads 37:171 and 37:172 as one statement, so that the word and its content arrive together: the saying went ahead from Us to Our messengers, innahum lahum al-mansurun, that they are the ones helped. Then he explains: mada bi-hadha minna al-qada' wal-hukm fi Umm al-Kitab. With this, the decree and the judgment from Us had already passed in Umm al-Kitab, the Mother of the Book. Its content, he says, is that theirs is an-nusra wal-ghalaba bil-hujaj: help, and prevailing by proofs.",
+            "bn": "তাবারী ৩৭:১৭১ ও ৩৭:১৭২ আয়াতকে একটি বক্তব্য হিসেবে পড়েন। ফলে কথাটি আর তার বিষয়বস্তু একসঙ্গে আসে: আমার রাসূলদের জন্য আমার পক্ষ থেকে কথা আগেই চলে গেছে, ইন্নাহুম লাহুমুল মানসূরূন, তাঁরাই সাহায্যপ্রাপ্ত। তারপর তিনি ব্যাখ্যা করেন: মাদা বিহাযা মিন্নাল কাদাউ ওয়াল হুকমু ফী উম্মিল কিতাব। অর্থাৎ এ বিষয়ে আমার ফয়সালা ও বিধান উম্মুল কিতাবে আগেই সম্পন্ন হয়ে গেছে। কী সেই ফয়সালা? তাবারীর ভাষায়, তাঁদের জন্য রয়েছে আন-নুসরাহ ওয়াল গালাবাহ বিল হুজাজ: সাহায্য, আর দলিল-প্রমাণে বিজয়।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic also places the word in a book. Taqaddama fi al-kitab al-awwal: it came earlier in the first Book, anna al-'aqiba lir-rusul wa atba'ihim fid-dunya wal-akhira, that the final outcome belongs to the messengers and their followers in this world and the Hereafter. He sets 58:21 and 40:51 beside it. The abridged English of Ibn Kathir, grouped over 37:171 to 37:179, renders al-kitab al-awwal as the first decree.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরও কথাটিকে একটি কিতাবে রাখে। তাকাদ্দামা ফিল কিতাবিল আওয়াল: প্রথম কিতাবে আগেই লেখা হয়েছে, আন্নাল আকিবাতা লির-রুসুলি ওয়া আতবাইহিম ফিদ-দুনইয়া ওয়াল আখিরাহ। অর্থাৎ দুনিয়া ও আখিরাতে শেষ পরিণাম রাসূলদের ও তাঁদের অনুসারীদের পক্ষে। এর পাশে তিনি রাখেন ৫৮:২১ ও ৪০:৫১। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৩৭:১৭১ থেকে ৩৭:১৭৯ পর্যন্ত আয়াত একসঙ্গে আলোচনা করে। সেখানে আল-কিতাবুল আওয়াল অনূদিত হয়েছে প্রথম ফয়সালা হিসেবে।"
+          },
+          {
+            "en": "The two agree that the word was settled before it was spoken here, and they differ on what it holds and for whom. At-Tabari names the messengers alone, and he specifies the prevailing as prevailing by proofs. Ibn Kathir widens it to the messengers' followers and to both worlds, and he speaks of the final outcome rather than of argument. Each wording is reported as given; the article does not merge them.",
+            "bn": "কথাটি যে এখানে উচ্চারিত হওয়ার আগেই স্থির হয়ে ছিল, এ ব্যাপারে দুজন একমত। তফাত হল, কথার ভেতরে কী আছে আর তা কাদের জন্য। তাবারী শুধু রাসূলদের নাম নেন, আর বিজয়কে নির্দিষ্ট করেন দলিল-প্রমাণের বিজয় হিসেবে। ইবন কাসীর পরিধি বাড়িয়ে রাসূলদের অনুসারীদেরও যুক্ত করেন, যুক্ত করেন দুনিয়া ও আখিরাত দুটোই। তিনি যুক্তির কথা না বলে বলেন শেষ পরিণামের কথা। প্রত্যেকের ভাষ্য যেমন আছে তেমন রাখা হল, এ লেখা দুটিকে মেলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word None Turns Back",
+          "bn": "যে কথা কেউ ফেরাতে পারে না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's whole comment on the verse is one sentence, and it describes the word rather than naming it: qad sabaqat kalimatu Allah allati la maradda laha wa la mukhalifa laha, Allah's word has gone before, which nothing turns back and nothing opposes. He gives it to two parties, li-'ibadihi al-mursalin wa jundihi al-muflihin, His servants the messengers and His successful host, so drawing the host of 37:173 into this verse. Al-Muyassar shares the first half of the phrase: kalimatuna allati la maradda laha, Our word, which none can turn back.",
+            "bn": "এ আয়াতে সা'দীর পুরো আলোচনা একটিমাত্র বাক্য। তিনি কথাটির নাম বলেন না, বরং তার স্বভাব বর্ণনা করেন: কাদ সাবাকাত কালিমাতুল্লাহিল্লাতী লা মারাদ্দা লাহা ওয়া লা মুখালিফা লাহা। আল্লাহর কথা আগেই চলে গেছে, যা কেউ ফেরাতে পারে না, যার বিরোধিতাও কেউ করতে পারে না। কথাটি তিনি দুই দলের জন্য বলেন: লি-ইবাদিহিল মুরসালীন ওয়া জুনদিহিল মুফলিহীন, তাঁর বান্দা রাসূলগণ আর তাঁর সফল বাহিনী। এভাবে ৩৭:১৭৩ আয়াতের বাহিনীকেও তিনি এই আয়াতে টেনে আনেন। মুয়াসসারেও আছে বাক্যাংশটির প্রথম ভাগ: কালিমাতুনাল্লাতী লা মারাদ্দা লাহা, আমার কথা, যা কেউ ফেরাতে পারে না।"
+          },
+          {
+            "en": "What al-Muyassar then puts inside the word, help by argument and by strength, belongs to 37:172 and 37:173 and is set out under 37:173. The Qur'an names this quality of Allah's words in another place, which none of these commentators cites here. 6:34 tells the Prophet ﷺ that messengers before him were denied, and were patient over the denial, and were harmed, until Our help came to them, and it adds: wa la mubaddila li-kalimati Allah, and none can alter the words of Allah. The link is the article's, not theirs.",
+            "bn": "এরপর মুয়াসসার কথাটির ভেতরে যা রাখে, অর্থাৎ যুক্তি ও শক্তি দিয়ে সাহায্য, তা ৩৭:১৭২ ও ৩৭:১৭৩ আয়াতের বিষয়। ৩৭:১৭৩ আয়াতের আলোচনায় তা এসেছে। আল্লাহর কথার এই গুণের কথা কুরআন আরেক জায়গায় বলেছে, যদিও এখানে কোনো তাফসীরকার সে আয়াত উল্লেখ করেননি। ৬:৩৪ আয়াতে নবী ﷺ-কে জানানো হয়, তাঁর আগেও রাসূলদের মিথ্যাবাদী বলা হয়েছিল। তাঁরা সে অপবাদে ধৈর্য ধরেছিলেন, কষ্ট সয়েছিলেন, যতক্ষণ না আমার সাহায্য তাঁদের কাছে পৌঁছেছে। তারপর আয়াত বলে: ওয়া লা মুবাদ্দিলা লিকালিমাতিল্লাহ, আল্লাহর কথা বদলানোর কেউ নেই। এই সংযোগ এ লেখার নিজের, তাফসীরকারদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answers Kept Apart",
+          "bn": "আলাদা রাখা উত্তরগুলো"
+        },
+        "p": [
+          {
+            "en": "Gathered together, the answers run as follows. Al-Farra', as al-Qurtubi reports him: a word of felicity. Unnamed in al-Qurtubi and stated by al-Baghawi: the decree of 58:21, I will surely prevail, I and My messengers. At-Tabari: the decree and judgment passed in Umm al-Kitab, that the messengers are helped and prevail by proofs. Ibn Kathir: what came earlier in the first Book, the final outcome for the messengers and their followers in both worlds. As-Sa'di and al-Muyassar: a word that nothing turns back.",
+            "bn": "কালিমাতুনা কী, এ প্রশ্নের উত্তরগুলো একসঙ্গে রাখলে দাঁড়ায় এরকম। কুরতুবীর বর্ণনায় ফাররা: সৌভাগ্যের কথা। কুরতুবীতে নামহীন মত, আর বাগাভীতে স্পষ্ট বক্তব্য: ৫৮:২১ আয়াতের ফয়সালা, আমি ও আমার রাসূলরা অবশ্যই বিজয়ী হব। তাবারী: উম্মুল কিতাবে সম্পন্ন ফয়সালা ও বিধান, যে রাসূলরা সাহায্য পাবেন আর দলিল-প্রমাণে বিজয়ী থাকবেন। ইবন কাসীর: প্রথম কিতাবে আগেই যা লেখা, দুনিয়া ও আখিরাতে রাসূল ও তাঁদের অনুসারীদের শুভ পরিণাম। সা'দী ও মুয়াসসার: এমন কথা, যা কেউ ফেরাতে পারে না।"
+          },
+          {
+            "en": "Some of these can sit together; others differ in what the word contains and in whom it covers. The article keeps those differences as differences and chooses none of them. One thing is common to every reading consulted: none ties the word to a date, a battle or a people of later times. Each speaks of the messengers, and where it widens the circle, it reaches only their followers or Allah's host.",
+            "bn": "এর কিছু মত একসঙ্গে চলতে পারে। আবার কিছু মতের তফাত আছে কথাটির ভেতরে কী আছে আর তা কাদের ঘিরে, সেখানে। এ লেখা তফাতগুলো তফাত হিসেবেই রাখে, কোনোটিকে বেছে নেয় না। তবে এখানে দেখা সব ব্যাখ্যায় একটা জিনিস এক: কেউই কথাটিকে কোনো তারিখ, কোনো যুদ্ধ বা পরবর্তী যুগের কোনো জাতির সঙ্গে জুড়ে দেননি। প্রত্যেকে রাসূলদের কথাই বলেন। কেউ পরিধি বাড়ালে তা পৌঁছায় শুধু তাঁদের অনুসারী কিংবা আল্লাহর বাহিনী পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bearers of Revealed Law",
+          "bn": "শরীয়তের বাহকগণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's third statement is a sentence from al-Hasan: lam yuqtal min ashab ash-shara'i' qattu ahad, no one of the bearers of revealed laws was ever killed. Al-Qurtubi relays it with no chain and no comment of his own. It is given here exactly, at its own scope. The term al-Hasan uses is ashab ash-shara'i', those who brought a law, not prophets in general, and this article does not widen it, does not name anyone under it, and builds no further claim on it.",
+            "bn": "কুরতুবীর তৃতীয় কথাটি হাসানের একটি বাক্য: লাম ইউকতাল মিন আসহাবিশ শারাই কাত্তু আহাদ, শরীয়তের বাহকদের কেউ কখনো নিহত হননি। কুরতুবী কোনো সনদ ছাড়াই এটি উদ্ধৃত করেছেন, নিজের কোনো মন্তব্যও জোড়েননি। এখানে বাক্যটি হুবহু রাখা হল, তার নিজের পরিধির ভেতরেই। হাসান যে শব্দ ব্যবহার করেছেন তা আসহাবুশ শারাই, অর্থাৎ যাঁরা শরীয়ত নিয়ে এসেছেন। সাধারণভাবে সব নবীর কথা তিনি বলেননি। এ লেখা তাঁর কথার পরিধি বাড়ায় না, তার আওতায় কারও নাম বসায় না, আর তার উপর ভর করে নতুন কোনো দাবিও তোলে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in its grouped comment on 37:171 to 37:173, also relays a short saying it ascribes to Ibn 'Abbas, on help deferred to the Hereafter, taking it from Thanavi's Bayan al-Qur'an and giving no chain. It is noted here, and nothing is built on it. None of the commentaries consulted attaches a hadith or an occasion of revelation to this verse, and the article supplies none. The verse's context does the work instead: it answers the deniers' broken pledge at 37:168 to 37:170.",
+            "bn": "মাআরিফুল কুরআন ৩৭:১৭১ থেকে ৩৭:১৭৩ আয়াতের সম্মিলিত আলোচনায় ইবন আব্বাস (রাঃ)-এর নামে একটি ছোট উক্তিও আনে। বিষয় আখিরাত পর্যন্ত পিছিয়ে যাওয়া সাহায্য। উক্তিটি নেওয়া হয়েছে থানভীর বায়ানুল কুরআন থেকে, কোনো সনদ ছাড়া। এখানে শুধু তার উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হল না। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি, এ লেখাও করে না। তার বদলে আয়াতের প্রসঙ্গই কথা বলে। ৩৭:১৬৮ থেকে ৩৭:১৭০ আয়াতে অস্বীকারকারীরা যে অঙ্গীকার ভেঙেছিল, এ আয়াত তারই জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Word Holds Back Judgment",
+          "bn": "যে কথা ফয়সালা ঠেকিয়ে রাখে"
+        },
+        "p": [
+          {
+            "en": "The phrase has a twin elsewhere in the Qur'an, turned the other way. Five times it says wa lawla kalimatun sabaqat min rabbika, and were it not for a word that went before from your Lord: at 10:19, 11:110, 20:129, 41:45 and 42:14. There the word is the reason judgment has not yet fallen between those who differed, and 20:129 and 42:14 tie it to a named term, ajalun musamma. And 21:101 uses the same verb for those for whom al-husna, the best, has gone before from Us.",
+            "bn": "কুরআনে এই বাক্যাংশের একটি জোড়া আছে, তবে উল্টো দিকে মুখ করা। পাঁচ জায়গায় বলা হয়েছে: ওয়া লাওলা কালিমাতুন সাবাকাত মির রাব্বিক, তোমার রবের পক্ষ থেকে একটি কথা আগে চলে না গেলে। আয়াতগুলো হল ১০:১৯, ১১:১১০, ২০:১২৯, ৪১:৪৫ ও ৪২:১৪। সেখানে মতভেদকারীদের মধ্যে এখনো ফয়সালা না হওয়ার কারণ সেই কথাটি। ২০:১২৯ ও ৪২:১৪ আয়াত একে বেঁধে দেয় একটি নির্ধারিত মেয়াদের সঙ্গে, আজালুন মুসাম্মা। আর ২১:১০১ আয়াত একই ক্রিয়া ব্যবহার করে তাদের জন্য, যাদের পক্ষে আমার কাছ থেকে আল-হুসনা, সর্বোত্তম প্রতিদান, আগেই চলে গেছে।"
+          },
+          {
+            "en": "Set beside this verse, the two uses show one pattern from two sides. For those who differed, a prior word holds the reckoning back to its term; for the messengers, a prior word secures their help. The surah places both together: right after the promise, 37:174 tells the Prophet ﷺ to turn away from them for a while, hatta hin. Read this way, the waiting is part of what was decreed, not a sign that the word has lapsed. The pairing is the article's own reading; no commentator consulted draws it.",
+            "bn": "এ আয়াতের পাশে রাখলে দুই ব্যবহার একই নকশার দুই পিঠ দেখায়। মতভেদকারীদের বেলায় আগে চলে যাওয়া কথা হিসাবকে তার মেয়াদ পর্যন্ত ঠেকিয়ে রাখে। রাসূলদের বেলায় আগে চলে যাওয়া কথা তাঁদের সাহায্য নিশ্চিত করে। সূরাটি দুটিকে পাশাপাশি রেখেছে। প্রতিশ্রুতির ঠিক পরেই ৩৭:১৭৪ আয়াত নবী ﷺ-কে বলে, কিছুকালের জন্য তাদের দিক থেকে মুখ ফিরিয়ে নাও, হাত্তা হীন। এভাবে পড়লে অপেক্ষাটাও ফয়সালারই অংশ, কথাটি বাতিল হয়ে যাওয়ার লক্ষণ নয়। এই জোড় মেলানো শব্দচয়ন থেকে এ লেখার নিজের পাঠ। এখানে দেখা কোনো তাফসীরকার এমনটি বলেননি।"
+          },
+          {
+            "en": "What the verse describes is the messengers and those who opposed them in their own time, and the commentators define the word's recipients as the messengers, their followers and Allah's host. It names no nation, army or movement of today, and it licenses nothing against any living person or community. The article passes no judgment of its own on the outcome of any prophet (AS); where the sources speak of that, they speak in their own words.",
+            "bn": "আয়াতটি যাদের কথা বলে, তাঁরা রাসূলগণ আর তাঁদের সময়ে যারা তাঁদের বিরোধিতা করেছিল। তাফসীরকারেরা কথাটির প্রাপক হিসেবে চিহ্নিত করেন রাসূলদের, তাঁদের অনুসারীদের আর আল্লাহর বাহিনীকে। আজকের কোনো জাতি, সেনাদল বা আন্দোলনের নাম এতে নেই। জীবিত কোনো মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। কোনো নবীর (আঃ) পরিণাম নিয়ে এ লেখা নিজের কোনো রায় দেয় না। উৎসগুলো যেখানে সে কথা বলে, নিজেদের ভাষাতেই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servants First, Then Sent",
+          "bn": "আগে বান্দা, তারপর প্রেরিত"
+        },
+        "p": [
+          {
+            "en": "Surah as-Saffat has been building towards this pairing of titles. Of Nuh (AS) at 37:81, Ibrahim (AS) at 37:111, Musa (AS) and Harun (AS) at 37:122 and Ilyas (AS) at 37:132 it says min 'ibadina al-mu'minin, of Our believing servants. Of Ilyas at 37:123, Lut (AS) at 37:133 and Yunus (AS) at 37:139 it says la-mina al-mursalin, truly of the messengers. Here the two titles stand together in one phrase, 'ibadina al-mursalin, and 37:181 will close the surah with peace upon the messengers.",
+            "bn": "সূরা সাফফাত ধাপে ধাপে এই দুই উপাধির মিলনের দিকে এগিয়েছে। ৩৭:৮১ আয়াতে নূহ (আঃ), ৩৭:১১১ আয়াতে ইবরাহীম (আঃ), ৩৭:১২২ আয়াতে মূসা (আঃ) ও হারূন (আঃ), আর ৩৭:১৩২ আয়াতে ইলইয়াস (আঃ) সম্পর্কে বলা হয়েছে: মিন ইবাদিনাল মু'মিনীন, আমার মু'মিন বান্দাদের অন্তর্ভুক্ত। ৩৭:১২৩ আয়াতে ইলইয়াস, ৩৭:১৩৩ আয়াতে লূত (আঃ) আর ৩৭:১৩৯ আয়াতে ইউনুস (আঃ) সম্পর্কে বলা হয়েছে: লামিনাল মুরসালীন, অবশ্যই রাসূলদের একজন। এখানে দুটি উপাধি একই বাক্যাংশে পাশাপাশি দাঁড়িয়েছে: ইবাদিনাল মুরসালীন। আর ৩৭:১৮১ আয়াত রাসূলদের উপর সালাম জানিয়ে সূরাটি শেষ করবে।"
+          },
+          {
+            "en": "The order carries a lesson. The deniers wanted the name of servant on a condition, if only a reminder came, and the messengers held it by serving; the word went before for them as servants. A reader today may hope for a share among their followers, but that hope rests on following, not on a label. A teacher who keeps teaching what is true to a thin room, a son who calls his family to prayer for years: their part is the service. The outcome belongs to the word, already gone before.",
+            "bn": "উপাধিগুলোর এই ক্রমে একটি শিক্ষা আছে। অস্বীকারকারীরা বান্দা নামটা চেয়েছিল শর্ত জুড়ে দিয়ে, উপদেশ এলে তবেই। রাসূলরা সে নাম ধরে রেখেছিলেন বন্দেগি করে, আর বান্দা হিসেবেই কথাটি তাঁদের জন্য আগে চলে গিয়েছিল। আজকের পাঠক তাঁদের অনুসারীদের কাতারে জায়গা পাওয়ার আশা করতে পারেন। কিন্তু সে আশার ভিত্তি অনুসরণ, কোনো তকমা নয়। ফাঁকা ক্লাসঘরেও যে শিক্ষক সত্য শিখিয়ে যান, যে ছেলে বছরের পর বছর পরিবারকে নামাজের দিকে ডেকে যায়, তাদের কাজ বন্দেগিটুকু। পরিণাম সেই কথার হাতে, আর সে কথা আগেই চলে গেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "37:173": {
     "sections": [
       {
