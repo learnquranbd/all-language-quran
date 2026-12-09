@@ -48133,6 +48133,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an was made easy so it could reach you; meet it ready to be guided, not ready to argue, and let it bring you both its good news and its warning.",
     "lessonBn": "কুরআনকে সহজ করা হয়েছে যাতে তা আপনার কাছে পৌঁছায়। তর্কের মন নিয়ে নয়, হিদায়াত পাওয়ার মন নিয়ে এর কাছে যান, আর এর সুসংবাদ ও সতর্কবাণী দুটোই গ্রহণ করুন।"
+  },
+  "20:36": {
+    "reflectionEn": "Eleven verses of asking, then one line of answer: you have been granted your request, O Mūsā. He was being sent to a king who had transgressed, and he had asked for a wider chest, an easier way, a looser tongue and his brother at his side. Not one item was comfort or rank. Each was something the errand needed, and each was given, with his own name spoken in the reply. He did not ask to be spared the task; he asked to be made fit for it. Before my own hard tasks, which of those two prayers do I make? And when the answer comes, do I recognise it as the strength to walk the road, rather than a road with nothing hard left on it?",
+    "reflectionBn": "এগারোটি আয়াত জুড়ে চাওয়া, তারপর এক লাইনের জবাব: হে মূসা, তোমার চাওয়া তোমাকে দেওয়া হলো। তাঁকে পাঠানো হচ্ছিল এমন এক রাজার কাছে, যে সীমা ছাড়িয়ে গেছে। তিনি চেয়েছিলেন প্রশস্ত বুক, সহজ পথ, জড়তামুক্ত জিহ্বা আর পাশে নিজের ভাইকে। এর একটাও আরাম বা পদমর্যাদার জন্য নয়। প্রতিটি জিনিস ছিল কাজটার প্রয়োজন, আর প্রতিটিই দেওয়া হলো, জবাবে তাঁর নাম ধরে ডেকে। তিনি কাজ থেকে রেহাই চাননি, চেয়েছিলেন কাজের যোগ্য হতে। আমার নিজের কঠিন কাজের সামনে আমি কোন দোয়াটা করি? আর জবাব যখন আসে, তখন কি বুঝি যে তা পথ চলার শক্তি, এমন পথ নয় যেখানে আর কোনো কষ্টই বাকি নেই?",
+    "pointsEn": [
+      "When a task frightens me, do I ask Allah to take it away, or to make me equal to it?",
+      "Of the things Mūsā asked for, a wider chest, an easier way, a clearer tongue and a helper, which do I most need for the work in front of me now?",
+      "Do my prayers for my work name what I actually need, or do they stay vague because I have not thought the task through?",
+      "When I speak for the truth, do I try to make it lovable to the listener, or only to prove that I am right?",
+      "Who stands beside me in good work, and whose helper am I?"
+    ],
+    "pointsBn": [
+      "কোনো কাজ যখন ভয় ধরায়, আমি কি আল্লাহর কাছে চাই কাজটা সরিয়ে নিতে, নাকি আমাকে তার যোগ্য করে দিতে?",
+      "প্রশস্ত বুক, সহজ পথ, স্পষ্ট জিহ্বা আর একজন সাহায্যকারী, মূসা (আঃ)-এর এসব চাওয়ার মধ্যে সামনের কাজের জন্য কোনটা আমার সবচেয়ে বেশি দরকার?",
+      "কাজের জন্য আমার দোয়ায় কি আসল প্রয়োজনগুলোর নাম থাকে? নাকি কাজটা নিয়ে ভালো করে ভাবিনি বলে দোয়াও ঝাপসা থেকে যায়?",
+      "সত্যের পক্ষে কথা বলার সময় আমি কি শ্রোতার কাছে সত্যকে প্রিয় করে তুলতে চাই, নাকি শুধু প্রমাণ করতে চাই যে আমিই ঠিক?",
+      "ভালো কাজে আমার পাশে কে আছে? আর আমি নিজে কার সাহায্যকারী?"
+    ],
+    "lessonEn": "Before a hard task, ask Allah for what the task needs rather than escape from it: a patient heart, clear speech, the right approach and good helpers.",
+    "lessonBn": "কঠিন কাজের সামনে আল্লাহর কাছে কাজ থেকে রেহাই না চেয়ে কাজের জন্য যা দরকার তা চান: ধৈর্যশীল হৃদয়, স্পষ্ট কথা, সঠিক পদ্ধতি আর ভালো সাহায্যকারী।"
   }
 };
 

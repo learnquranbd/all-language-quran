@@ -2075,6 +2075,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "He Said, and He Was Answered",
+          "bn": "দোয়ার শেষে এক লাইনের জবাব"
+        },
+        "p": [
+          {
+            "en": "Qala qad utita su'laka ya Musa: He said, you have been granted your request, O Musa. Five Arabic words close a prayer that began at 20:25 with qala rabbi-shrah li sadri, he said, my Lord, expand for me my breast, and ran without a break to 20:35, indeed You are ever seeing of us. Eleven verses of asking; one verse of reply. Both open with the same verb, qala, he said: first in the mouth of the servant, then as the word of his Lord.",
+            "bn": "কালা কাদ ঊতীতা সু'লাকা ইয়া মূসা: তিনি বললেন, হে মূসা, তোমার চাওয়া তোমাকে দেওয়া হলো। আরবিতে মাত্র পাঁচটি শব্দ। এগুলো দিয়েই শেষ হয় সেই দোয়া, যার শুরু ২০:২৫ আয়াতে: কালা রাব্বিশরাহ লী সাদরী, তিনি বললেন, হে আমার রব, আমার বুক প্রশস্ত করে দাও। তারপর কোথাও না থেমে দোয়া চলেছে ২০:৩৫ পর্যন্ত, যেখানে তিনি বলেন, তুমি তো আমাদের সবই দেখছ। ১১টি আয়াত জুড়ে চাওয়া, একটিমাত্র আয়াতে জবাব। দুটোর শুরুতেই একই ক্রিয়া, কালা, তিনি বললেন। প্রথমবার বান্দার মুখে, পরেরবার তাঁর রবের বাণী হয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an marks the seam: here Musa (AS) ended his petition, and he was rewarded with the good news that Allah had granted all his requests. Ibn Kathir opens with the same reading: hadhihi ijabatun min Allah li-rasulihi Musa fima sa'ala min rabbihi, this is an answer from Allah to His messenger Musa in what he asked of his Lord. Nothing is placed between the last word of the asking and the first word of the reply, and the reply ends on his name, ya Musa, as 20:40 will end on it again.",
+            "bn": "মাআরিফুল কুরআন জোড়ের জায়গাটা দেখিয়ে দেয়: মূসা (আঃ) এখানে তাঁর আবেদন শেষ করলেন, আর পুরস্কার হিসেবে পেলেন সুসংবাদ যে আল্লাহ তাঁর সব চাওয়া মঞ্জুর করেছেন। ইবন কাসীরও শুরু করেন একই কথায়: হাযিহী ইজাবাতুন মিনাল্লাহি লিরাসূলিহী মূসা ফীমা সাআলা মির রাব্বিহী, রবের কাছে মূসা যা চেয়েছিলেন, এ হলো তাঁর রাসূলের প্রতি আল্লাহর জবাব। চাওয়ার শেষ শব্দ আর জবাবের প্রথম শব্দের মাঝে আর কিছু নেই। জবাবটা শেষ হয় তাঁর নাম ধরে ডেকে, ইয়া মূসা। ২০:৪০ আয়াতও আবার এই নামেই শেষ হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Su'l, the Thing Requested",
+          "bn": "সু'ল মানে যা চাওয়া হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the verse as the close of an exchange. When Musa (AS) asked for the opening of his breast, the easing of his task and the rest that was mentioned, Allah ajaba su'lahu, answered his request, wa atahu talibatahu wa marghubahu, and gave him what he sought and what he longed for. Then he turns to the noun. As-su'l, he says, means at-taliba, the thing sought. It is on the pattern fu'l with the sense of maf'ul, the thing acted upon, as khubz means makhbuz, what is baked, and akl means ma'kul, what is eaten.",
+            "bn": "কুরতুবী আয়াতটিকে পড়েন এক আলাপের সমাপ্তি হিসেবে। মূসা (আঃ) যখন বুক প্রশস্ত করা, কাজ সহজ করা আর বাকি যা কিছুর উল্লেখ আছে তা চাইলেন, তখন আল্লাহ আজাবা সু'লাহু, তাঁর চাওয়ায় সাড়া দিলেন, ওয়া আতাহু তালিবাতাহু ওয়া মারগূবাহু, যা তিনি খুঁজেছিলেন আর মন থেকে কামনা করেছিলেন তা দিলেন। তারপর তিনি শব্দটির দিকে নজর দেন। আস-সু'ল মানে আত-তালিবা, যে জিনিসটা চাওয়া হয়। শব্দটির গড়ন ফু'ল, কিন্তু অর্থ দাঁড়ায় যা করা হয়েছে। যেমন খুবয মানে মাখবূয, যা সেঁকা হয়েছে, আর আকল মানে মা'কূল, যা খাওয়া হয়।"
+          },
+          {
+            "en": "The grammar carries the meaning. Su'l is not the act of asking but the thing asked for, so the verse does not only say that the prayer was heard; it says that what was asked has been handed over. Al-Baghawi glosses word by word: utita, you were given; su'laka, jami' ma sa'altahu, all that you asked. Al-Muyassar turns the passive into the first person of the Giver: qad a'taytuka kulla ma sa'alta ya Musa, I have given you all that you asked, O Musa. The giver left unnamed in the verse speaks in the paraphrase.",
+            "bn": "ব্যাকরণই এখানে অর্থ বয়ে আনে। সু'ল মানে চাওয়ার কাজটা নয়, যা চাওয়া হয়েছে সেই জিনিস। তাই আয়াত শুধু এটুকু বলছে না যে দোয়া শোনা হয়েছে। বলছে, যা চাওয়া হয়েছিল তা হাতে তুলে দেওয়া হলো। বাগাভী শব্দ ধরে ধরে অর্থ দেন: ঊতীতা মানে তোমাকে দেওয়া হলো, আর সু'লাকা মানে তুমি যা কিছু চেয়েছ তার সবটা। মুয়াসসার দাতাকে নিজের মুখে কথা বলান: কাদ আ'তাইতুকা কুল্লা মা সাআলতা ইয়া মূসা, হে মূসা, তুমি যা চেয়েছ তার সবই আমি তোমাকে দিলাম। আয়াতে দাতার নাম উহ্য, ব্যাখ্যায় তিনি নিজেই বক্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Requests, Six Grants",
+          "bn": "ছয় চাওয়া, ছয় দান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the request general. In his paraphrase Allah says to Musa (AS): you have been given what you asked your Lord, min sharhihi sadraka, His opening your breast, wa taysirihi laka amraka, His easing your task for you, the untying of the knot of your tongue, the making of your brother Harun (AS) a minister for you, the bracing of your back through him, wa ishrakihi fi ar-risalati ma'ak, and his sharing in the message with you. Six items, each answering a request made between 20:25 and 20:32, handed back in the order asked.",
+            "bn": "তাবারী চাওয়াটাকে সাধারণ কথায় ফেলে রাখেন না। তাঁর ব্যাখ্যায় আল্লাহ মূসা (আঃ)-কে বলছেন: রবের কাছে তুমি যা চেয়েছিলে, তা তোমাকে দেওয়া হলো। মিন শারহিহী সাদরাকা, তিনি তোমার বুক প্রশস্ত করেছেন। ওয়া তাইসীরিহী লাকা আমরাকা, তোমার কাজ তোমার জন্য সহজ করেছেন। তোমার জিহ্বার গিঁট খুলে দিয়েছেন, তোমার ভাই হারূন (আঃ)-কে তোমার উযীর বানিয়েছেন, তাঁকে দিয়ে তোমার পিঠ মজবুত করেছেন। ওয়া ইশরাকিহী ফির রিসালাতি মাআক, আর রিসালাতে তাঁকে তোমার অংশীদার করেছেন। মোট ছয়টি জিনিস। প্রতিটি ২০:২৫ থেকে ২০:৩২ আয়াতের কোনো না কোনো চাওয়ার জবাব, আর ফিরে এসেছে ঠিক চাওয়ার ক্রমেই।"
+          },
+          {
+            "en": "As-Sa'di agrees, u'tita jami' ma talabta, you were given all that you sought, and then spells it out in the future tense: fa-sa-nashrahu sadraka, so We will open your breast, ease your task, untie a knot from your tongue so that they understand your speech, and strengthen your arm through your brother Harun. That last clause, nashuddu 'adudaka bi-akhika, is the wording of 28:35, and he runs straight on into that verse: and We will give you both authority, so they will not reach you. Whether the knot went wholly is weighed at 20:25 to 20:28, and is not settled here.",
+            "bn": "সা'দীও একমত: ঊতীতা জামীআ মা তালাবতা, তুমি যা চেয়েছ তার সবই তোমাকে দেওয়া হলো। তারপর তিনি সেটা খুলে বলেন ভবিষ্যৎ কালের ক্রিয়ায়: ফাসানাশরাহু সাদরাকা, আমি তোমার বুক প্রশস্ত করব, তোমার কাজ সহজ করব, তোমার জিহ্বার গিঁট খুলে দেব যাতে তারা তোমার কথা বোঝে, আর তোমার ভাই হারূনকে দিয়ে তোমার বাহু শক্ত করব। শেষ কথাটি, নাশুদ্দু আদুদাকা বিআখীকা, হুবহু ২৮:৩৫ আয়াতের ভাষা। সা'দী সেখান থেকেই সে আয়াতের বাকি অংশে চলে যান: আর তোমাদের দুজনকে দেব প্রভাব ও কর্তৃত্ব, ফলে তারা তোমাদের নাগাল পাবে না। গিঁট পুরোপুরি খুলেছিল কি না, সে আলোচনা ২০:২৫ থেকে ২০:২৮ আয়াতে আছে, এখানে তার মীমাংসা করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Asking Reveals",
+          "bn": "চাওয়ার ভেতরে চেনা মানুষটি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then turns from the answer back to the asking, and finds in it a portrait of the man who asked. This request from Musa (AS), he says, yadullu 'ala kamali ma'rifatihi billah, shows the completeness of his knowledge of Allah, wa kamali fitnatihi wa ma'rifatihi lil-umur, the completeness of his insight and his grasp of affairs, wa kamali nushihi, and the completeness of his sincere goodwill. Read against the list that follows, the three fit: he knew whom to ask, he knew what the task would demand, and he wanted his words to reach the people.",
+            "bn": "এরপর সা'দী জবাব থেকে ফিরে তাকান চাওয়ার দিকে, আর তাতে দেখতে পান যিনি চেয়েছেন তাঁর ছবি। তাঁর ভাষায়, মূসা (আঃ)-এর এই চাওয়া ইয়াদুল্লু আলা কামালি মা'রিফাতিহী বিল্লাহ, প্রমাণ করে আল্লাহকে তিনি কতটা পূর্ণভাবে চিনতেন। ওয়া কামালি ফিতনাতিহী ওয়া মা'রিফাতিহী লিল উমূর, কাজকর্ম আর পরিস্থিতি তিনি কত গভীরভাবে বুঝতেন। ওয়া কামালি নুসহিহী, মানুষের প্রতি তাঁর কল্যাণকামনা কত খাঁটি ছিল। পরের তালিকার সঙ্গে মিলিয়ে পড়লে তিনটিই খাপ খায়। কার কাছে চাইতে হবে, তিনি জানতেন। কাজটা কী দাবি করবে, তাও জানতেন। আর চাইতেন, তাঁর কথা যেন মানুষের অন্তরে পৌঁছায়।"
+          },
+          {
+            "en": "Then he gives the reason. Whoever calls to Allah and guides people, above all when those he calls are ahl al-'inadi wa-t-takabburi wa-t-tughyan, people of obstinacy, arrogance and tyranny, needs first si'at sadr, a wide breast, and hilm tamm, complete forbearance, 'ala ma yusibuhu min al-adha, under the harm that reaches him. Tughyan comes from the same root as tagha, the verb 20:24 used of Pharaoh: indeed, he has transgressed. The prayer for a wide breast followed directly on that command. The words describe Pharaoh as the text describes him and license no verdict on any living person or community.",
+            "bn": "তারপর তিনি কারণ বলেন। যে আল্লাহর দিকে ডাকে আর মানুষকে পথ দেখায়, বিশেষ করে যাদের সে ডাকছে তারা যদি হয় আহলুল ইনাদি ওয়াত তাকাব্বুরি ওয়াত তুগইয়ান, জেদি, অহংকারী আর সীমালঙ্ঘনকারী, তার প্রথম দরকার সিআতু সাদর, প্রশস্ত বুক। আর দরকার হিলমুন তাম, পরিপূর্ণ সহনশীলতা, আলা মা ইউসীবুহু মিনাল আযা, যে কষ্ট তার উপর আসে তার মুখে। তুগইয়ান শব্দের মূল আর তাগা ক্রিয়ার মূল একই। ২০:২৪ আয়াতে ফেরাউন সম্পর্কে এই ক্রিয়াটিই এসেছে: সে সীমা ছাড়িয়ে গেছে। প্রশস্ত বুকের দোয়া এসেছে ঠিক সেই আদেশের পরপরই। এ কথাগুলো ফেরাউনকে বর্ণনা করে কুরআন যেভাবে করেছে সেভাবেই। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো রায় দেওয়ার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tongue for Many Exchanges",
+          "bn": "বারবার কথা-পাল্টা কথার জিহ্বা"
+        },
+        "p": [
+          {
+            "en": "Next, as-Sa'di says, the caller needs lisan fasih, an eloquent tongue with which he can say exactly what he means and intends. He presses this point harder than the others: eloquence and clear expression, for whoever holds this station, are min alzami ma yakun, among the most necessary things of all. He gives two reasons. The first is kathrat al-muraja'at wa-l-murawadat, the many exchanges and the long back-and-forth of argument. The second is the caller's need to present the truth well and adorn it as far as he can, li-yuhabbibahu ila an-nufus, to make it beloved to souls.",
+            "bn": "সা'দী বলেন, এরপর দাঈর দরকার লিসানুন ফাসীহ, এমন প্রাঞ্জল জিহ্বা, যা দিয়ে মনের কথা আর উদ্দেশ্য ঠিক ঠিক প্রকাশ করা যায়। এই বিষয়ে তিনি অন্যগুলোর চেয়ে বেশি জোর দেন। এই দায়িত্বে যে দাঁড়ায়, তার জন্য প্রাঞ্জলতা আর স্পষ্ট প্রকাশভঙ্গি মিন আলযামি মা ইয়াকূন, সবচেয়ে জরুরি জিনিসগুলোর একটি। কারণ দুটি। প্রথমটি কাসরাতুল মুরাজাআতি ওয়াল মুরাওয়াদাত, বারবার কথা আর পাল্টা কথা, দীর্ঘ তর্ক-বিতর্ক। দ্বিতীয়টি হলো, সত্যকে সুন্দর করে তুলে ধরা আর সাধ্যমতো সাজিয়ে পেশ করার প্রয়োজন, লিইউহাব্বিবাহু ইলান নুফূস, যাতে মানুষের মনে সত্য প্রিয় হয়ে ওঠে।"
+          },
+          {
+            "en": "The other half of the same work is taqbih al-batil wa tahjinuhu, showing falsehood as ugly and base, li-yunaffira 'anhu, so that people turn away from it. Eloquence in this account is neither ornament nor a contest; it serves the hearer, drawing him towards what is true and away from what is false. The surah shows how many exchanges lay ahead: Pharaoh's questions and Musa's answers in 20:49 to 20:52 are only the start. To ask for a clearer tongue, on this reading, belongs to the insight as-Sa'di praised, and marks no fault in Musa (AS).",
+            "bn": "একই কাজের বাকি অর্ধেক হলো তাকবীহুল বাতিলি ওয়া তাহজীনুহু, বাতিলকে কুৎসিত আর হীন করে দেখানো, লিইউনাফফিরা আনহু, যাতে মানুষ তা থেকে দূরে সরে যায়। এই ব্যাখ্যায় বাগ্মিতা সাজসজ্জাও নয়, প্রতিযোগিতাও নয়। তার কাজ শ্রোতার উপকার, তাকে সত্যের দিকে টানা আর মিথ্যা থেকে সরিয়ে আনা। সামনে কত কথা-চালাচালি অপেক্ষা করছিল, সূরাটি নিজেই দেখায়। ২০:৪৯ থেকে ২০:৫২ আয়াতে ফেরাউনের প্রশ্ন আর মূসার জবাব তো কেবল শুরু। এই পাঠ অনুযায়ী স্পষ্ট জিহ্বা চাওয়াটা সা'দীর প্রশংসিত সেই দূরদৃষ্টিরই অংশ। এতে মূসা (আঃ)-এর কোনো দোষ প্রকাশ পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Through the Fitting Door",
+          "bn": "মানানসই দরজা দিয়ে ঢোকা"
+        },
+        "p": [
+          {
+            "en": "The third need is that his affair be made easy, and as-Sa'di describes that ease as a method. The caller comes to houses through their doors, fa-ya'ti al-buyuta min abwabiha. He calls to the way of Allah with the three means named in 16:125: wisdom, good admonition, and arguing in the way that is best. And he deals with people kullan bi-hasabi halihi, each according to his own state. The same ease is asked for in 20:26; here as-Sa'di ties it to the Qur'an's own verse of method, so that ease means a fitting approach.",
+            "bn": "তৃতীয় প্রয়োজন হলো কাজ সহজ হওয়া, আর সা'দী এই সহজতাকে বর্ণনা করেন একটা পদ্ধতি হিসেবে। দাঈ ঘরে ঢোকে তার দরজা দিয়ে, ফাইয়া'তিল বুয়ূতা মিন আবওয়াবিহা। সে আল্লাহর পথে ডাকে ১৬:১২৫ আয়াতে বলা তিনটি উপায়ে: হিকমত, উত্তম উপদেশ, আর সবচেয়ে সুন্দর পন্থায় যুক্তিতর্ক। আর মানুষের সঙ্গে আচরণ করে কুল্লান বিহাসাবি হালিহী, প্রত্যেকের নিজের অবস্থা বুঝে। এই সহজতাই চাওয়া হয়েছিল ২০:২৬ আয়াতে। এখানে সা'দী তাকে জুড়ে দেন দাওয়াতের পদ্ধতি নিয়ে কুরআনের নিজের আয়াতের সঙ্গে। ফলে সহজতা মানে দাঁড়ায় মানানসই পথ।"
+          },
+          {
+            "en": "Ease, on this reading, does not mean a lighter errand. The commission still pointed at the same palace, and Pharaoh would still deny and refuse (20:56). What changes is the way in: the right word for this listener, the right tone for that one, and the patience to argue without contempt. The request for ease was a request to be shown the fitting door, and the grant of it is part of what this verse declares was given. A task can stay heavy and still become easy in this sense.",
+            "bn": "এই পাঠে সহজতা মানে কাজটা হালকা হয়ে যাওয়া নয়। দায়িত্ব তখনও সেই একই প্রাসাদের দিকে, আর ফেরাউন তখনও অস্বীকার করবে, মানতে রাজি হবে না (২০:৫৬)। বদলায় ঢোকার পথটা। এই শ্রোতার জন্য ঠিক কথাটি, ওই শ্রোতার জন্য ঠিক সুরটি, আর অবজ্ঞা ছাড়া যুক্তি দেওয়ার ধৈর্য। সহজতার দোয়া আসলে ছিল মানানসই দরজাটা চিনিয়ে দেওয়ার দোয়া। আর এ আয়াত যা দেওয়া হলো বলে ঘোষণা করে, এটাও তার অংশ। কাজ ভারী থেকেও এই অর্থে সহজ হয়ে উঠতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Voices That Must Have Effect",
+          "bn": "বহু কণ্ঠের অনিবার্য প্রভাব"
+        },
+        "p": [
+          {
+            "en": "The list ends with what as-Sa'di calls its completion: wa tamamu dhalik, and the completion of it all, is that whoever has these qualities should have a'wan wa wuzara', helpers and ministers, who assist him in what he seeks. His reason is short: li-anna al-aswata idha kathurat la budda an tu'aththir, because voices, when they are many, cannot fail to have an effect. Fa-li-dhalika, for that reason, Musa (AS) asked for these things, fa-u'tiyaha, and he was given them. That closing clause is as-Sa'di's restatement of this verse.",
+            "bn": "তালিকা শেষ হয় এমন জিনিসে, যাকে সা'দী বলেন এর পূর্ণতা: ওয়া তামামু যালিক, আর সবকিছুর পূর্ণতা হলো, যার মধ্যে এই গুণগুলো আছে তার থাকবে আ'ওয়ান ওয়া উযারা, সাহায্যকারী আর সহযোগী, যারা তার লক্ষ্যে তাকে সাহায্য করবে। কারণটা তিনি বলেন অল্প কথায়: লিআন্নাল আসওয়াতা ইযা কাসুরাত লা বুদ্দা আন তুআসসির, কণ্ঠ যখন অনেক হয়, তার প্রভাব না পড়ে পারে না। ফালিযালিকা, এ কারণেই মূসা (আঃ) এসব চেয়েছিলেন, ফাউতিয়াহা, আর তা তাঁকে দেওয়া হয়েছিল। শেষ কথাটি আসলে এ আয়াতেরই পুনরুক্তি, সা'দীর নিজের ভাষায়।"
+          },
+          {
+            "en": "His word wuzara' is the plural of wazir, the very word of 20:29, where Musa (AS) asked for a minister from his family and then named his brother. That request and its purpose are treated at 20:29 to 20:32; this verse is where they are granted. The grant shows itself when the command turns dual in 20:42: go, you and your brother. One voice had become two before either reached Pharaoh, and by as-Sa'di's reasoning two voices carry further than one. The helper was part of the equipment, not an afterthought.",
+            "bn": "সা'দীর শব্দ উযারা হলো উযীরের বহুবচন, আর ২০:২৯ আয়াতে ঠিক এই শব্দই এসেছে। সেখানে মূসা (আঃ) নিজের পরিবার থেকে একজন উযীর চেয়েছিলেন, তারপর নিজের ভাইয়ের নাম বলেছিলেন। সেই চাওয়া আর তার উদ্দেশ্য নিয়ে আলোচনা আছে ২০:২৯ থেকে ২০:৩২ আয়াতে। এ আয়াতে এসে তা মঞ্জুর হলো। মঞ্জুরির চেহারা দেখা যায় ২০:৪২ আয়াতে, যখন আদেশ আসে দুজনকে একসঙ্গে: তুমি আর তোমার ভাই যাও। ফেরাউনের কাছে পৌঁছানোর আগেই একটি কণ্ঠ দুটি হয়ে গেছে। আর সা'দীর যুক্তিতে, দুটি কণ্ঠ একটির চেয়ে বেশি দূর পৌঁছায়। সাহায্যকারী ছিলেন এই সফরের প্রস্তুতিরই অংশ, পরে মনে পড়া কোনো সংযোজন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Summit of Every Quality",
+          "bn": "প্রতিটি গুণের সর্বোচ্চ চূড়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes by widening the frame. Look at the condition of the prophets sent to creation, he says, and you will see them in this state, each according to his own circumstances, khususan khatamahum wa afdalahum Muhammad ﷺ, and above all the seal and best of them, Muhammad ﷺ. He stands fi adh-dhirwati al-'ulya min kulli sifati kamal, at the highest summit of every quality of perfection. What Musa (AS) asked for in the valley of Tuwa, as-Sa'di finds in the final Messenger in the fullest measure.",
+            "bn": "সা'দী শেষে দৃষ্টিটা আরও বড় করেন। তিনি বলেন, সৃষ্টির কাছে পাঠানো নবী-রাসূলদের অবস্থার দিকে তাকালে দেখবেন, প্রত্যেকেই নিজের অবস্থা অনুযায়ী এমনই ছিলেন। খুসূসান খাতামাহুম ওয়া আফদালাহুম মুহাম্মাদ ﷺ, আর সবার উপরে তাঁদের শেষজন ও শ্রেষ্ঠজন, মুহাম্মাদ ﷺ। তিনি আছেন ফিয যিরওয়াতিল উলইয়া মিন কুল্লি সিফাতি কামাল, পূর্ণতার প্রতিটি গুণের সর্বোচ্চ শিখরে। তুওয়া উপত্যকায় মূসা (আঃ) যা চেয়েছিলেন, সা'দী তা শেষ রাসূলের মধ্যে খুঁজে পান সবচেয়ে পূর্ণ মাত্রায়।"
+          },
+          {
+            "en": "He names the list again: sharh as-sadr, the opened breast; taysir al-amr, the eased task; fasahat al-lisan, an eloquent tongue; husn at-ta'bir wa-l-bayan, beauty of expression and clarity; and helpers for the truth min as-sahabati fa-man ba'dahum, from the Companions and those after them, ma laysa li-ghayrihi, such as no one else had. The Qur'an itself uses the words of 20:25 for him in 94:1: a lam nashrah laka sadrak, did We not expand for you your breast? What one prophet asked for, the other is reminded he was given.",
+            "bn": "তিনি তালিকাটা আবার উচ্চারণ করেন: শারহুস সাদর, প্রশস্ত বুক। তাইসীরুল আমর, সহজ করে দেওয়া কাজ। ফাসাহাতুল লিসান, প্রাঞ্জল জিহ্বা। হুসনুত তা'বীরি ওয়াল বায়ান, সুন্দর প্রকাশ আর স্পষ্ট বর্ণনা। আর মিনাস সাহাবাতি ফামান বা'দাহুম, সাহাবা ও তাঁদের পরের মানুষদের মধ্য থেকে সত্যের পথে এমন সব সাহায্যকারী, মা লাইসা লিগাইরিহী, যা আর কারও ছিল না। ২০:২৫ আয়াতের শব্দই কুরআন তাঁর জন্য ব্যবহার করে ৯৪:১ আয়াতে: আলাম নাশরাহ লাকা সাদরাক, আমি কি তোমার বুক প্রশস্ত করে দিইনি? একজন নবী যা চেয়েছিলেন, অন্যজনকে মনে করিয়ে দেওয়া হচ্ছে যে তা তাঁকে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered, Then Reminded",
+          "bn": "জবাবের পরেই পুরনো দানের কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens his comment with two things together: an answer to what Musa (AS) asked, wa tadhkirun lahu bi-ni'amihi as-salifa, and a reminder to him of Allah's earlier favours. The next verse makes the turn: wa laqad mananna 'alayka marratan ukhra, and We had already conferred favour on you another time (20:37). The favours themselves, from the inspiration given to his mother to his return to her arms, are taken up at 20:38 and 20:40. What matters here is the order. Today's gift is set beside the gifts of before, and the words another time say it was not the first.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শুরু করেন দুটি কথা একসঙ্গে বলে। এটি মূসা (আঃ)-এর চাওয়ার জবাব, ওয়া তাযকীরুন লাহু বিনিআমিহিস সালিফা, আবার আল্লাহর আগের নিয়ামতগুলোর কথাও তাঁকে মনে করিয়ে দেওয়া। পরের আয়াতেই সেই মোড়: ওয়া লাকাদ মানান্না আলাইকা মাররাতান উখরা, আমি তো তোমার উপর আরও একবার অনুগ্রহ করেছিলাম (২০:৩৭)। সেই অনুগ্রহগুলো, মায়ের কাছে ইলহাম থেকে শুরু করে মায়ের কোলে ফিরে যাওয়া পর্যন্ত, আলোচিত হয়েছে ২০:৩৮ ও ২০:৪০ আয়াতে। এখানে লক্ষ করার বিষয় হলো ক্রম। আজকের দানকে রাখা হয়েছে আগের দানগুলোর পাশে। আরও একবার কথাটিই বলে দেয়, এটা প্রথম নয়।"
+          },
+          {
+            "en": "None of the fetched commentaries attaches a hadith to this verse, and none gives it an occasion beyond its place in the story; it is the Qur'an's own record of an answer. It records one answer, to one prophet, for one commission, and it is read here as that. What it shows is the shape of a request that was given in full: every item named, every item aimed at the work, and the whole of it closed by the words, You are ever seeing of us, before the reply came.",
+            "bn": "যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। গল্পের ভেতরে এর অবস্থানের বাইরে আলাদা কোনো শানে নুযূলও কেউ বলেনি। এ হলো একটি জবাবের কুরআনের নিজের বিবরণ। একজন নবীকে, একটি দায়িত্বের জন্য দেওয়া একটি জবাব, আর এখানে তাকে সেভাবেই পড়া হচ্ছে। তবে এটি দেখায়, পুরোপুরি মঞ্জুর হওয়া একটি চাওয়ার চেহারা কেমন। প্রতিটি জিনিস নাম ধরে চাওয়া, প্রতিটি কাজের দিকে তাক করা। আর পুরো দোয়ার শেষে, জবাব আসার আগে, এই কথা: তুমি তো আমাদের সবই দেখছ।"
+          },
+          {
+            "en": "For anyone facing a task larger than themselves, as-Sa'di's reading turns the verse into a list that can still be prayed. A breast wide enough to bear harm without souring. A tongue that can say what it means and make the truth lovable. An approach that fits each listener. People alongside, because many voices carry. Musa (AS) asked for none of these in order to be spared the errand, and the verse does not record the errand being lifted. It records that what he asked for, in order to carry it, was given.",
+            "bn": "নিজের সাধ্যের চেয়ে বড় কোনো কাজের সামনে যিনি দাঁড়িয়ে, সা'দীর পাঠ তাঁর হাতে আয়াতটিকে এমন এক তালিকা বানিয়ে দেয়, যা আজও দোয়ায় চাওয়া যায়। এমন প্রশস্ত বুক, যা কষ্ট সয়েও তিক্ত হয় না। এমন জিহ্বা, যা মনের কথা ঠিকমতো বলে আর সত্যকে প্রিয় করে তোলে। প্রত্যেক শ্রোতার উপযোগী পথ। আর পাশে কিছু মানুষ, কারণ অনেক কণ্ঠ অনেক দূর পৌঁছায়। মূসা (আঃ) এর কোনোটাই কাজ থেকে রেহাই পেতে চাননি, আর আয়াতও বলে না যে কাজটা তুলে নেওয়া হয়েছিল। আয়াত বলে, কাজটা বয়ে নেওয়ার জন্য তিনি যা চেয়েছিলেন, তা তাঁকে দেওয়া হয়েছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "20:38": {
     "sections": [
       {
