@@ -4555,6 +4555,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words of a Turning",
+          "bn": "সাত শব্দে এক মোড়"
+        },
+        "p": [
+          {
+            "en": "The verse is seven Arabic words long: fa-raja'u ila anfusihim fa-qalu innakum antumu z-zalimun. So they returned to themselves and said, it is you who are the wrongdoers. It stands in the middle of a trial. Ibrahim (AS) has been brought before the people over the broken idols (21:61), asked whether he did it (21:62), and has answered by pointing to the largest of them and telling them to ask the idols, if they can speak (21:63). This verse records what that answer did to the crowd.",
+            "bn": "আয়াতটি আরবিতে মাত্র সাতটি শব্দের: ফারাজাউ ইলা আনফুসিহিম ফাকালু ইন্নাকুম আনতুমুয যালিমূন। তারা নিজেদের দিকে ফিরল আর বলল, তোমরাই তো যালিম। আয়াতটির জায়গা একটা বিচারের ঠিক মাঝখানে। ভাঙা মূর্তিগুলোর কারণে ইবরাহীম (আঃ)-কে লোকজনের সামনে আনা হয়েছে (২১:৬১)। তাঁকে জিজ্ঞেস করা হয়েছে, কাজটা কি তুমি করেছ (২১:৬২)। তিনি জবাবে সবচেয়ে বড় মূর্তিটির দিকে ইশারা করেছেন আর বলেছেন, ওরা যদি কথা বলতে পারে তবে ওদেরই জিজ্ঞেস করো (২১:৬৩)। সেই জবাব ভিড়ের মধ্যে কী ঘটাল, এ আয়াত তারই বিবরণ।"
+          },
+          {
+            "en": "At-Tabari ties the two verses together in his opening line. They took it to heart within themselves, he says, when Ibrahim said to them, rather, the largest of them did this, so ask them if they can speak. Ibn Kathir begins the same way: Allah is telling of Ibrahim's people at the moment he said to them what he said. The small particle fa, so, carries the sequence. No new argument, threat or sign comes between his words and their turning. One question they could not answer was enough.",
+            "bn": "তাবারী প্রথম বাক্যেই দুই আয়াতকে জুড়ে দেন। তাঁর ভাষায়, ইবরাহীম যখন তাদের বললেন, বরং ওদের এই বড়টাই কাজটা করেছে, ওরা কথা বলতে পারলে ওদের জিজ্ঞেস করো, তখন তারা কথাটা মনে মনে ভাবল। ইবন কাসীরও শুরু করেন একইভাবে: ইবরাহীম তাঁর কওমকে যা বলার বললেন, আল্লাহ সেই সময়ের কথা জানাচ্ছেন। ছোট্ট অব্যয় 'ফা' এই পরম্পরাটা বহন করে। তাঁর কথা আর তাদের ফিরে আসার মাঝখানে নতুন কোনো যুক্তি, হুমকি বা নিদর্শন আসেনি। যে প্রশ্নের জবাব তাদের কাছে ছিল না, সেই একটি প্রশ্নই যথেষ্ট হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back to Their Own Minds",
+          "bn": "নিজেদের বুদ্ধির কাছে ফেরা"
+        },
+        "p": [
+          {
+            "en": "What does it mean to return to oneself? Three commentators read it as the return of the mind. At-Tabari says they returned to their reason, raja'u ila 'uqulihim. Al-Baghawi uses the same words and puts another phrase before them: fa-tafakkaru bi-qulubihim, they thought it over with their hearts. As-Sa'di's wording carries the sense of something that had been away and came home: their reason came back to them, thabat 'alayhim 'uqulihim, and their understanding returned to them, raja'at ilayhim ahlamuhum.",
+            "bn": "নিজের দিকে ফেরা মানে কী? তিনজন তাফসীরকার একে বুঝেছেন বুদ্ধির ফিরে আসা হিসেবে। তাবারী বলেন, তারা নিজেদের বিবেকের কাছে ফিরে গেল: রাজাউ ইলা উকূলিহিম। বাগাভীও এই কথাগুলোই বলেন, তবে তার আগে আরেকটি বাক্যাংশ যোগ করেন: ফাতাফাক্কারু বিকুলূবিহিম, তারা অন্তর দিয়ে ভেবে দেখল। সা'দীর শব্দচয়নে এমন কিছুর ছবি আছে যা দূরে চলে গিয়েছিল, তারপর ঘরে ফিরেছে। তাঁর ভাষায়, তাদের বিবেক তাদের কাছে ফিরে এল, সাবাত আলাইহিম উকূলুহুম, আর তাদের বোধ আবার তাদের মধ্যে ফিরল, রাজাআত ইলাইহিম আহলামুহুম।"
+          },
+          {
+            "en": "On this reading the crowd had been outside itself. Since finding the fragments they had been asking who did this and calling for the culprit, carried along by anger. Ibrahim's reply did not argue with the anger. It put a plain question back into their hands, whether these things could speak, and a plain question has to be answered from within. As-Sa'di says what they found there: they knew that they were astray in worshipping them, and they admitted against themselves wrong and shirk.",
+            "bn": "এই ব্যাখ্যা অনুযায়ী ভিড়টা এতক্ষণ নিজের মধ্যে ছিল না। ভাঙা টুকরোগুলো দেখার পর থেকে তারা শুধু জানতে চাইছিল কে এ কাজ করল, আর দোষীকে হাজির করতে বলছিল। রাগই তাদের টেনে নিয়ে যাচ্ছিল। ইবরাহীম (আঃ)-এর জবাব সেই রাগের সঙ্গে তর্কে যায়নি। তিনি তাদের হাতে একটা সোজা প্রশ্ন ফিরিয়ে দিলেন: এরা কি কথা বলতে পারে? সোজা প্রশ্নের জবাব ভেতর থেকেই দিতে হয়। ভেতরে তারা কী পেল, সা'দী তা বলে দেন। তারা বুঝল, এগুলোর পূজা করে তারা পথভ্রষ্ট হয়ে আছে, আর নিজেদের বিরুদ্ধেই তারা জুলুম ও শিরকের কথা স্বীকার করল।"
+          },
+          {
+            "en": "The Muyassar opens with a phrase of dismay, fa-usqita fi aydihim: they were confounded. Their misguidance became plain to them, it says. How could they worship things unable to ward anything off themselves, or to answer the one who asks them? Like as-Sa'di, the Muyassar ends with an admission: they confessed against themselves wrong and shirk. In these four readings the return to oneself is a return to sight. Nothing outside them had changed; the fragments were where they had been. What changed was that they looked.",
+            "bn": "মুয়াসসার শুরু করে হতভম্ব হওয়ার একটি বাক্যাংশ দিয়ে: ফাউসকিতা ফী আইদীহিম, তারা দিশেহারা হয়ে পড়ল। মুয়াসসার বলে, তাদের পথভ্রষ্টতা তাদের সামনে স্পষ্ট হয়ে গেল। যে জিনিস নিজের উপর থেকে কিছুই ঠেকাতে পারে না, প্রশ্নকারীর প্রশ্নের জবাবও দিতে পারে না, তার পূজা তারা করে কীভাবে? সা'দীর মতো মুয়াসসারও শেষ করে একটি স্বীকারোক্তিতে: তারা নিজেদের বিরুদ্ধে জুলুম ও শিরক স্বীকার করল। এই চারটি ব্যাখ্যায় নিজের দিকে ফেরা মানে আবার দেখতে পাওয়া। বাইরের কিছুই বদলায়নি, টুকরোগুলো যেখানে ছিল সেখানেই পড়ে আছে। বদলেছে শুধু এটুকু যে তারা এবার তাকিয়ে দেখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glancing at One Another",
+          "bn": "পরস্পরের মুখের দিকে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "A second line of reading takes anfusihim, themselves, as the group rather than each heart. At-Tabari folds it into his own gloss, wa-nazara ba'duhum ila ba'd, and some of them looked at others, and then relays it as a report from Ibn Jurayj in almost the same words: some of them looked at others. It is easy to picture. A crowd that had been shouting falls quiet, and its members search one another's faces, each waiting for someone else to say what all of them now suspect.",
+            "bn": "দ্বিতীয় এক ধারার ব্যাখ্যায় আনফুসিহিম, অর্থাৎ নিজেরা, বলতে প্রত্যেকের অন্তর নয়, গোটা দলটাকে বোঝানো হয়েছে। তাবারী নিজের ব্যাখ্যাতেই কথাটা ঢুকিয়ে দেন: ওয়া নাযারা বা'দুহুম ইলা বা'দ, তাদের কেউ কেউ অন্যদের দিকে তাকাল। তারপর প্রায় একই শব্দে ইবন জুরাইজের একটি বর্ণনাও আনেন: তাদের কেউ কেউ অন্যদের দিকে তাকাল। ছবিটা কল্পনা করা কঠিন নয়। যে ভিড় এতক্ষণ চেঁচাচ্ছিল, তা হঠাৎ চুপ। সবাই একে অপরের মুখের দিকে চেয়ে আছে। সবার মনে এখন যে সন্দেহ, প্রত্যেকে অপেক্ষা করছে অন্য কেউ সেটা মুখে আনুক।"
+          },
+          {
+            "en": "Al-Qurtubi gives this reading an exact shape. They returned one to another, he says, with ruju' al-munqati' 'an hujjatihi, the return of one whose argument has been cut off, al-mutafattin li-sihhati hujjati khasmihi, who has become aware that his opponent's argument is sound. It is a precise description of losing a debate honestly. The loser has nothing more to say for his own side, and he has seen that the other side is right. Both halves are needed for an honest defeat, and al-Qurtubi names both.",
+            "bn": "কুরতুবী এই ব্যাখ্যাকে একটা নিখুঁত রূপ দেন। তাঁর ভাষায়, তারা একে অপরের দিকে ফিরল রুজূউল মুনকাতি' আন হুজ্জাতিহী হয়ে, অর্থাৎ এমন লোকের মতো যার যুক্তি ফুরিয়ে গেছে। আল মুতাফাত্তিনু লিসিহহাতি হুজ্জাতি খাসমিহী, যে টের পেয়েছে প্রতিপক্ষের যুক্তিটাই ঠিক। সততার সঙ্গে তর্কে হারার এর চেয়ে নিখুঁত বর্ণনা কঠিন। হেরে যাওয়া লোকটির নিজের পক্ষে বলার আর কিছু নেই, আর সে দেখে ফেলেছে অপর পক্ষই সঠিক। সৎ পরাজয়ের জন্য দুটোই লাগে, আর কুরতুবী দুটোরই নাম নেন।"
+          },
+          {
+            "en": "The two readings need not compete, and at-Tabari sets them side by side in one sentence: they turned it over within themselves, returned to their reason, and looked at one another. A report from Ibn Ishaq, which he also relays, gives the movement a direction. Irʿawaw, it says, they pulled back, and turned away from him, that is from Ibrahim and the charge of breaking the idols they had brought against him, back to themselves, among themselves. The accusation that had pointed outward now pointed in.",
+            "bn": "দুই ব্যাখ্যার মধ্যে কোনো বিরোধ থাকার দরকার নেই। তাবারী এক বাক্যেই দুটোকে পাশাপাশি রাখেন: তারা মনে মনে কথাটা ভাবল, বিবেকের কাছে ফিরল, আর একে অপরের দিকে তাকাল। তিনি ইবন ইসহাকের একটি বর্ণনাও আনেন, যা এই নড়াচড়াকে একটা দিক দেয়। সেখানে আছে: ইরআওয়াও, তারা থেমে পিছু হটল। ইবরাহীম (আঃ)-এর বিরুদ্ধে মূর্তি ভাঙার যে অভিযোগ তারা তুলেছিল, সেখান থেকে সরে তারা নিজেদের দিকে ফিরল, নিজেদের মধ্যে। যে অভিযোগের আঙুল এতক্ষণ বাইরের দিকে উঠেছিল, তা এখন ঘুরে এল ভেতরের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wronging the Man on Trial",
+          "bn": "কাঠগড়ার মানুষটির প্রতি অন্যায়"
+        },
+        "p": [
+          {
+            "en": "Then comes their sentence, innakum antumu z-zalimun. The Arabic says you twice, once joined to inna and once standing alone as antum, so the weight falls on the speakers: it is you, you yourselves, who are the wrongdoers. It is the same word they had used of whoever broke the idols, la-mina z-zalimin (21:59). But wrongdoers in what? Here the commentators part ways, and three answers can be traced in the texts read for this verse, each resting on a different view of what had just happened.",
+            "bn": "এরপর আসে তাদের সেই বাক্য: ইন্নাকুম আনতুমুয যালিমূন। আরবিতে 'তোমরা' এসেছে দুবার, একবার ইন্না-র সঙ্গে জুড়ে, আরেকবার আলাদা শব্দ আনতুম হয়ে। ফলে জোরটা গিয়ে পড়ে বক্তাদের নিজেদের উপর: তোমরা, তোমরা নিজেরাই যালিম। মূর্তি যে ভেঙেছে তার সম্পর্কে তারা এই শব্দটাই বলেছিল: লামিনায যালিমীন (২১:৫৯)। কিন্তু কোন ব্যাপারে যালিম? এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়। এ আয়াতের জন্য পড়া লেখাগুলোতে তিনটি জবাব পাওয়া যায়, আর প্রতিটির পেছনে আছে ঠিক আগে কী ঘটেছিল তার ভিন্ন এক পাঠ।"
+          },
+          {
+            "en": "At-Tabari's own answer looks at the trial itself. You, O company of the people, he paraphrases, are the ones wronging this man, in questioning him and in saying to him, who did this to our gods, O Ibrahim, while these gods of yours, to which he did what he did, are right here with you: so ask them. On this reading the wrong is close at hand. They had put a man in the dock while the only witnesses who could settle the matter stood silent beside them.",
+            "bn": "তাবারীর নিজের জবাব বিচারটার দিকেই তাকায়। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায় এমন: হে লোকসকল, তোমরাই এই মানুষটির উপর জুলুম করছ। তোমরা তাকে জেরা করছ, তাকে বলছ, হে ইবরাহীম, আমাদের উপাস্যদের সঙ্গে এ কাজ কে করল? অথচ যাদের সঙ্গে সে যা করার করেছে, তোমাদের সেই উপাস্যরা তো তোমাদের সামনেই হাজির। তাদেরকেই জিজ্ঞেস করো। এই পাঠে অন্যায়টা একেবারে হাতের কাছে। তারা একজন মানুষকে কাঠগড়ায় তুলেছিল, অথচ যে সাক্ষীরা বিষয়টার মীমাংসা করতে পারত, তারা তাদের পাশেই নীরব দাঁড়িয়ে।"
+          },
+          {
+            "en": "He adds that the people of interpretation said something close to this, and gives the report of Ibn Ishaq as his evidence. After pulling back, the report runs, they said among themselves: laqad zalamnahu, we have wronged him, wa-ma narahu illa kama qal, and we see it only as he said. In Ibn Ishaq's wording the you has already become we. Al-Baghawi keeps this reading too, but marks it as a second view with qila, it is said: you wrong this man by questioning him while your gods are present, so ask them.",
+            "bn": "তাবারী আরও বলেন, তাফসীরবিদরাও প্রায় এমন কথাই বলেছেন, আর প্রমাণ হিসেবে আনেন ইবন ইসহাকের বর্ণনা। বর্ণনাটি বলে, পিছু হটার পর তারা নিজেদের মধ্যে বলল: লাকাদ যালামনাহু, আমরা তার উপর জুলুম করেছি; ওয়া মা নারাহু ইল্লা কামা কাল, আর আমরা দেখছি ব্যাপারটা তার কথামতোই। ইবন ইসহাকের ভাষায় 'তোমরা' ততক্ষণে হয়ে গেছে 'আমরা'। বাগাভীও এই ব্যাখ্যা রাখেন, তবে 'কীলা', অর্থাৎ 'বলা হয়' শব্দ দিয়ে দ্বিতীয় মত হিসেবে চিহ্নিত করেন: তোমাদের উপাস্যরা তো হাজির, তাদের জিজ্ঞেস করো; এই মানুষটিকে জেরা করে তোমরা তার উপর জুলুম করছ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrong in What They Served",
+          "bn": "অন্যায়টা পূজার ভেতরেই"
+        },
+        "p": [
+          {
+            "en": "A second answer places the wrong in their worship, not in their courtroom. Al-Baghawi gives it first: you are the wrongdoers bi-'ibadatikum man la yatakallam, by worshipping one that does not speak. Al-Qurtubi expands it in a run of rhyming clauses: by worshipping what does not utter a single word, la yantiqu bi-lafza, and has no power over even a glance of its own, wa-la yamliku li-nafsihi lahza. How can it benefit its worshippers and keep harm from them, he asks, when it cannot keep the axe from its own head?",
+            "bn": "দ্বিতীয় জবাব অন্যায়টাকে খোঁজে তাদের ইবাদতের মধ্যে, বিচারসভার মধ্যে নয়। বাগাভী এটাকেই প্রথমে আনেন: তোমরা যালিম বিইবাদাতিকুম মান লা ইয়াতাকাল্লাম, এমন কিছুর ইবাদত করে যে কথা বলে না। কুরতুবী একে ছড়িয়ে দেন ছন্দ মেলানো কয়েকটি বাক্যে। তোমরা যালিম এমন কিছুর ইবাদত করে যে একটা শব্দও উচ্চারণ করে না, লা ইয়ানতিকু বিলাফযা, আর নিজের জন্য এক পলকের ক্ষমতাও রাখে না, ওয়া লা ইয়ামলিকু লিনাফসিহী লাহযা। তারপর তিনি প্রশ্ন তোলেন: যে নিজের মাথা থেকে কুড়াল ঠেকাতে পারে না, সে কীভাবে পূজারীদের উপকার করবে, তাদের থেকে বিপদ সরাবে?"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar take this reading furthest. Both have the people admit against themselves zulm and shirk, wrong and association. As-Sa'di spells out what that admission held: that what they were following was false, and that their deed was kufr and zulm. On this reading the sentence in the verse is a confession of the central error, not of a lapse in procedure. It covers their whole worship of the idols, and it is spoken by the worshippers themselves, in the one moment when they could see clearly.",
+            "bn": "সা'দী আর মুয়াসসার এই ব্যাখ্যাকে সবচেয়ে দূর পর্যন্ত নিয়ে যান। দুজনের লেখাতেই লোকেরা নিজেদের বিরুদ্ধে জুলুম ও শিরক স্বীকার করে। সেই স্বীকারোক্তির ভেতরে কী ছিল, সা'দী তা খুলে বলেন: তারা যে পথে ছিল তা বাতিল, আর তাদের কাজ ছিল কুফর ও জুলুম। এই ব্যাখ্যায় আয়াতের বাক্যটি নিয়মকানুনের কোনো ছোটখাটো ত্রুটির স্বীকৃতি নয়। এ হল মূল ভুলেরই স্বীকারোক্তি। মূর্তিপূজার পুরোটাই এর আওতায় পড়ে, আর কথাটা আসছে পূজারীদের নিজেদের মুখ থেকে, সেই একটি মুহূর্তে যখন তারা পরিষ্কার দেখতে পাচ্ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gods Left Without a Guard",
+          "bn": "পাহারাহীন ফেলে রাখা উপাস্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the sentence quite differently. They returned to themselves, he writes, bi-l-malama, with blame, fi 'adami ihtirazihim wa-hirasatihim li-alihatihim, for not having taken precautions and kept guard over their gods. And innakum antumu z-zalimun means, he says, in your having left them muhmalatan la hafiza 'indaha, neglected, with no one guarding them. The abridged English of his commentary says the same: they blamed themselves for not taking precautions and protecting their gods, because you neglected them and did not guard them.",
+            "bn": "ইবন কাসীর বাক্যটি পড়েন সম্পূর্ণ অন্যভাবে। তিনি লেখেন, তারা নিজেদের দিকে ফিরল বিলমালামা, অর্থাৎ নিজেদের দোষারোপ করে। দোষটা হল, ফী আদামি ইহতিরাযিহিম ওয়া হিরাসাতিহিম লিআলিহাতিহিম, তারা নিজেদের উপাস্যদের জন্য সাবধানতা নেয়নি, পাহারাও দেয়নি। আর ইন্নাকুম আনতুমুয যালিমূন কথাটির অর্থ, তাঁর মতে, তোমরা যালিম এ কারণে যে ওগুলোকে ফেলে রেখেছিলে মুহমালাতান লা হাফিযা ইনদাহা, অযত্নে, পাশে কোনো পাহারাদার ছাড়া। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি রূপেও একই কথা: সাবধান না হওয়া আর উপাস্যদের রক্ষা না করার জন্য তারা নিজেদের দোষ দিল, কারণ তারা ওগুলোকে অবহেলা করেছিল, পাহারা দেয়নি।"
+          },
+          {
+            "en": "On this reading the people do not yet see the falsehood of their worship. They see a lapse in security. The gods had been left alone and someone had got to them, and the fault, they tell each other, lies with those who left them unwatched. A reader may notice the irony in gods that need guarding. Ibn Kathir does not dwell on it. His gloss stays with what the people themselves were thinking at that moment, and on his reading their thinking had not yet reached the question of what the idols really were.",
+            "bn": "এই পাঠে লোকেরা তখনো নিজেদের ইবাদতের অসারতা দেখতে পায়নি। তারা দেখছে শুধু পাহারার গাফিলতি। উপাস্যদের একা ফেলে রাখা হয়েছিল, আর কেউ এসে তাদের উপর হাত দিয়েছে। তারা একে অপরকে বলছে, দোষ তাদেরই যারা ওগুলোকে নজরের বাইরে রেখেছিল। পাঠকের চোখে হয়তো বিদ্রূপটা ধরা পড়বে: যে উপাস্যকে পাহারা দিতে হয়, সে কেমন উপাস্য! ইবন কাসীর এ নিয়ে কথা বাড়ান না। তাঁর ব্যাখ্যা সেই মুহূর্তে লোকগুলো কী ভাবছিল, তার মধ্যেই থাকে। আর তাঁর পাঠ অনুযায়ী, তাদের চিন্তা তখনো মূর্তিগুলোর আসল অবস্থা পর্যন্ত পৌঁছায়নি।"
+          },
+          {
+            "en": "Three readings, then, and the texts do not reconcile them. At-Tabari takes the first and says the people of interpretation are with him. Al-Qurtubi, as-Sa'di and the Muyassar give the second; al-Baghawi gives the second first and the first as a view that is said. Ibn Kathir gives the third. The verse has room for each: a wrong done to a man, a wrong done in worship, a wrong done through carelessness. This article leaves the question where the commentators leave it, open between them.",
+            "bn": "তাহলে তিনটি পাঠ, আর লেখাগুলো এদের মধ্যে কোনো মীমাংসা করে না। তাবারী প্রথমটি নেন এবং বলেন, তাফসীরবিদরাও তাঁর পক্ষে। কুরতুবী, সা'দী আর মুয়াসসার দ্বিতীয়টি দেন। বাগাভী দ্বিতীয়টি আনেন আগে, আর প্রথমটিকে রাখেন 'বলা হয়' হিসেবে। ইবন কাসীর দেন তৃতীয়টি। আয়াতে প্রতিটিরই জায়গা আছে: একজন মানুষের প্রতি অন্যায়, ইবাদতে অন্যায়, অবহেলায় অন্যায়। তাফসীরকাররা প্রশ্নটা যেখানে রেখে গেছেন, এ লেখাও সেখানেই রাখছে, তাঁদের মধ্যে খোলা অবস্থায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Admission That Slipped Away",
+          "bn": "যে স্বীকারোক্তি টিকল না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his comment with the verse's purpose and its limit. Fa-hasala bi-dhalika l-maqsud, he writes: by this the aim was reached. Wa-lazimathumu l-hujja bi-iqrarihim, the proof became binding on them through their own admission. Then comes a single clause: wa-lakin lam yastamirru 'ala hadhihi l-hala, but they did not stay in that state. What became of them belongs to the next verse (21:65) and the verses after it. This verse holds only the moment before the turning back.",
+            "bn": "সা'দী তাঁর আলোচনা শেষ করেন আয়াতের উদ্দেশ্য আর তার সীমা দেখিয়ে। তিনি লেখেন, ফাহাসালা বিযালিকাল মাকসূদ: এর মাধ্যমে লক্ষ্য অর্জিত হল। ওয়া লাযিমাতহুমুল হুজ্জাতু বিইকরারিহিম: তাদের নিজেদের স্বীকারোক্তিতেই প্রমাণ তাদের উপর অবধারিত হয়ে গেল। তারপর একটিমাত্র বাক্যাংশ: ওয়া লাকিন লাম ইয়াসতামিররূ আলা হাযিহিল হালা, কিন্তু তারা এ অবস্থায় টিকে থাকেনি। এরপর তাদের কী হল, সে কথা পরের আয়াতের (২১:৬৫) আর তার পরের আয়াতগুলোর। এ আয়াত ধরে রেখেছে কেবল ফিরে যাওয়ার আগের মুহূর্তটুকু।"
+          },
+          {
+            "en": "That clause gives this verse its strange weight. The truth was reached, admitted aloud, and then let go. The argument had done all that an argument can do. Ibn Kathir's abridged commentary, closing its reading of this passage, cites another verse: and that was Our proof which We gave Ibrahim against his people (6:83). The proof was given and it held. No hadith attaches to this verse in any of the commentaries read for it; they explain it from its wording and from the scene around it.",
+            "bn": "এই বাক্যাংশই আয়াতটিকে এক অদ্ভুত ভার দেয়। সত্যে পৌঁছানো গেল, মুখে স্বীকারও করা হল, তারপর তা হাতছাড়া হয়ে গেল। যুক্তি দিয়ে যতটুকু করা সম্ভব, যুক্তি তার সবটাই করেছিল। ইবন কাসীরের সংক্ষিপ্ত তাফসীর এই অংশের আলোচনা শেষ করে আরেকটি আয়াত উদ্ধৃত করে: আর এ ছিল আমার প্রমাণ, যা আমি ইবরাহীমকে দিয়েছিলাম তার কওমের বিরুদ্ধে (৬:৮৩)। প্রমাণ দেওয়া হয়েছিল, আর তা টিকেও ছিল। এ আয়াতের জন্য পড়া কোনো তাফসীরেই এর সঙ্গে কোনো হাদীস যুক্ত নেই। তাঁরা আয়াতটি ব্যাখ্যা করেন এর শব্দ আর চারপাশের ঘটনা থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Staying With the Verdict",
+          "bn": "রায়ের কাছে থেকে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes Ibrahim's own people, worshippers of idols, in one moment of a story the Qur'an tells, and it describes only what the text describes. It licenses nothing against any living person or community. No one is given leave to treat others as that crowd, or to stand over anyone demanding the confession it made. The admission in the verse was the people's own, reached from within, and the reader's work with it begins with himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে ইবরাহীম (আঃ)-এর নিজের কওমকে, মূর্তিপূজারি এক জনগোষ্ঠীকে, কুরআনে বলা এক কাহিনির একটি মুহূর্তে। লেখা যা বলে, আয়াত শুধু ততটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। অন্য কাউকে সেই ভিড়ের মতো গণ্য করার, কিংবা কারও মাথার উপর দাঁড়িয়ে সেই স্বীকারোক্তি আদায়ের অধিকার কাউকে দেওয়া হয়নি। আয়াতের স্বীকারোক্তি ছিল লোকগুলোর নিজেদের, ভেতর থেকে আসা। পাঠকের কাজও তাই শুরু হয় নিজেকে দিয়ে।"
+          },
+          {
+            "en": "And there the verse becomes a mirror. Most of us know the moment it records: a position we were sure of meets a plain question, and something inside says, quietly, you were wrong. The commentators give that moment several faces, a return to reason, a glance at one another, a turn of self-blame. What the verse adds is the warning beside it. The moment came and did not last. Whoever learns to recognise it, and to act on it before pride regroups, keeps what those people held for a moment and gave back.",
+            "bn": "এখানে এসে আয়াতটি আয়না হয়ে যায়। মুহূর্তটা আমাদের অনেকেরই চেনা। যে অবস্থান নিয়ে আমরা নিশ্চিত ছিলাম, তার সামনে একটা সোজা প্রশ্ন এসে দাঁড়ায়, আর ভেতর থেকে কেউ চুপিচুপি বলে, তুমি ভুল ছিলে। তাফসীরকাররা এ মুহূর্তের কয়েকটি চেহারা দেখান: বিবেকে ফিরে আসা, একে অপরের দিকে তাকানো, নিজেকে দোষ দেওয়া। আয়াত যোগ করে পাশের সতর্কবার্তাটুকু: মুহূর্তটা এসেছিল, কিন্তু টেকেনি। যে এই মুহূর্তটাকে চিনতে শেখে, আর অহংকার আবার মাথা তোলার আগেই সে অনুযায়ী কাজ করে, সে ধরে রাখে সেই জিনিস, যা ওই লোকগুলো এক মুহূর্ত হাতে পেয়ে আবার ফিরিয়ে দিয়েছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "21:66": {
     "sections": [
       {

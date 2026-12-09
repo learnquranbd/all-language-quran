@@ -48653,6 +48653,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what you say about the truth become a firm resolve, made for Allah and aimed at falsehood, never at people, and be ready to bear its cost.",
     "lessonBn": "সত্য নিয়ে মুখের কথাকে পাকা সংকল্পে বদলে নিন। সে সংকল্প হোক আল্লাহর জন্য, নিশানা হোক মিথ্যা, কখনো মানুষ নয়। আর তার দাম দিতে প্রস্তুত থাকুন।"
+  },
+  "21:64": {
+    "reflectionEn": "For one moment the crowd goes quiet. They had a young man before them to answer for their broken gods, and he had told them to ask the gods. Now they turn back to themselves, look at one another, and say the hardest sentence a crowd can say: it is you who are the wrongdoers. The commentators differ over which wrong they meant, but the turning itself is plain: reason came back and spoke against its own owners. Then the next verse turns them on their heads again. I know that moment from the inside. The truth lands, I see it clearly, and then pride gets up and argues it away. When my own heart tells me I was wrong, do I stay there long enough to change?",
+    "reflectionBn": "এক মুহূর্তের জন্য ভিড়টা চুপ হয়ে যায়। ভাঙা দেবতাদের জবাব চাইতে তারা এক যুবককে সামনে এনেছিল, আর তিনি বলেছিলেন, দেবতাদেরই জিজ্ঞেস করো। এখন তারা নিজেদের দিকে ফেরে, একে অপরের মুখের দিকে তাকায়, আর এমন একটা কথা বলে ফেলে যা কোনো ভিড়ের মুখে আসা সবচেয়ে কঠিন: আসলে তোমরাই তো যালিম। কোন অন্যায়ের কথা তারা বুঝিয়েছিল, তা নিয়ে তাফসীরকারদের মত আলাদা। কিন্তু ফিরে আসাটা পরিষ্কার: বুদ্ধি ফিরে এসে নিজের মালিকদের বিরুদ্ধেই কথা বলল। তারপর পরের আয়াতেই তারা আবার মাথা হেঁট করে উল্টে যায়। এই মুহূর্তটা আমি ভেতর থেকে চিনি। সত্যটা এসে লাগে, আমি পরিষ্কার দেখি, তারপর অহংকার উঠে দাঁড়িয়ে যুক্তি দিয়ে সেটাকে সরিয়ে দেয়। আমার নিজের মন যখন বলে আমি ভুল ছিলাম, বদলে যাওয়া পর্যন্ত আমি কি সেখানে থামি?",
+    "pointsEn": [
+      "When did my own heart last tell me plainly that I was the one in the wrong, and what did I do in the hour after?",
+      "Is there a truth I have already admitted to myself but have not yet let change the way I live?",
+      "When a simple question leaves me without an answer, do I look for the fault in my position or in the person who asked?",
+      "What am I defending today that I would struggle to defend if I had to explain it aloud, in front of people who know me?",
+      "What would help a moment of honesty in me last, instead of fading as soon as my pride recovers?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমার নিজের মন সোজাসুজি বলেছে যে দোষটা আমারই? তার পরের এক ঘণ্টায় আমি কী করেছি?",
+      "এমন কোনো সত্য কি আছে যা নিজের কাছে মেনে নিয়েছি, অথচ এখনো আমার জীবনযাপনে তার কোনো ছাপ পড়তে দিইনি?",
+      "একটা সাধারণ প্রশ্নের সামনে যখন আমার কোনো জবাব থাকে না, তখন আমি দোষ খুঁজি নিজের অবস্থানে, নাকি যে প্রশ্ন করেছে তার মধ্যে?",
+      "আজ আমি এমন কী আঁকড়ে আছি, যা চেনা মানুষদের সামনে মুখ ফুটে ব্যাখ্যা করতে হলে আমার পক্ষে টিকিয়ে রাখা কঠিন হত?",
+      "আমার ভেতরের সৎ মুহূর্তটা কীভাবে টিকে থাকতে পারে, অহংকার সামলে ওঠার সঙ্গে সঙ্গে মিলিয়ে না গিয়ে?"
+    ],
+    "lessonEn": "When the truth lands and your own heart admits you were wrong, stay with that admission and act on it before pride turns you back.",
+    "lessonBn": "সত্যটা যখন এসে লাগে আর আপনার নিজের মন মেনে নেয় যে আপনি ভুল ছিলেন, তখন সেই স্বীকারোক্তিতে স্থির থাকুন এবং অহংকার আপনাকে ফিরিয়ে নেওয়ার আগেই সে অনুযায়ী কাজ করুন।"
   }
 };
 
