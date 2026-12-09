@@ -3719,6 +3719,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Exchange Reaches Its End",
+          "bn": "কথোপকথনের শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Fa-yawma'idhin la yanfa'u alladhina zalamu ma'dhiratuhum wa la hum yusta'tabun: so on that Day their excuse will not benefit those who did wrong, nor will they be asked to appease Him. Nine Arabic words, and the last verse of a short scene. In 30:55 the criminals swear they stayed no more than an hour. In 30:56 those given knowledge and faith answer them. This verse is the third turn, and it is spoken by neither side. It is the verdict on the whole exchange.",
+            "bn": "ফাইয়াওমাইযিল লা ইয়ানফাউল্লাযীনা যালামূ মা'যিরাতুহুম ওয়ালা হুম ইউসতা'তাবূন: সেদিন অন্যায়কারীদের ওজর কোনো কাজে আসবে না, আর আল্লাহকে সন্তুষ্ট করার কিছু তাদের কাছে চাওয়াও হবে না। আরবিতে নয়টি শব্দ, ছোট্ট এক দৃশ্যের শেষ আয়াত। ৩০:৫৫ আয়াতে অপরাধীরা কসম খেয়ে বলে, তারা এক মুহূর্তের বেশি থাকেনি। ৩০:৫৬ আয়াতে জ্ঞান ও ঈমান যাদের দেওয়া হয়েছিল, তারা জবাব দেন। এ আয়াত তৃতীয় ধাপ, আর কথাটা দুই পক্ষের কারও মুখের নয়। পুরো কথোপকথনের উপর এটাই রায়।"
+          },
+          {
+            "en": "The reply in 30:56 ends on a clause worth holding onto: wa lakinnakum kuntum la ta'lamun, but you did not used to know. The verse that follows opens with fa, so, a particle that ties what comes after it to what came before. Read in that order, the talk of excuse arrives just after the reply has named the one thing they lacked. The surah does not linger in the scene. In 30:58 it turns back to this world: We have certainly presented to the people in this Qur'an every kind of example.",
+            "bn": "৩০:৫৬ আয়াতের জবাব শেষ হয় এমন এক বাক্যে, যা মনে রাখার মতো: ওয়ালাকিন্নাকুম কুনতুম লা তা'লামূন, কিন্তু তোমরা জানতে না। পরের আয়াতটি শুরু হয় 'ফা' দিয়ে, যার অর্থ 'সুতরাং'। এই অক্ষর আগের কথার সঙ্গে পরের কথাকে বেঁধে দেয়। এই ক্রমে পড়লে দেখা যায়, যে একটা জিনিসের ঘাটতির কথা জবাবে বলা হলো, ঠিক তার পরেই আসে ওজরের প্রসঙ্গ। সূরাটি অবশ্য দৃশ্যে আটকে থাকে না। ৩০:৫৮ আয়াতে ফিরে আসে এই দুনিয়ায়: আমি মানুষদের জন্য এ কুরআনে যাবতীয় দৃষ্টান্ত বর্ণনা করেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "That Day, Those Who Wronged",
+          "bn": "সেদিন, আর যারা অন্যায় করেছে"
+        },
+        "p": [
+          {
+            "en": "The commentators place fa-yawma'idhin, on that Day, in slightly different terms. Ibn Kathir and al-Muyassar call it the Day of Resurrection. At-Tabari is more exact: the day they are raised from their graves. His gloss sits close to the wording of 30:56, where the believers twice name the Day as yawm al-ba'th, the Day of Raising. The two glosses do not contradict each other. At-Tabari's simply holds the verse at the moment of the raising, with the reply still hanging in the air.",
+            "bn": "ফাইয়াওমাইযিন, সেদিন: দিনটাকে তাফসীরকাররা একটু ভিন্ন ভাষায় চিহ্নিত করেন। ইবন কাসীর ও মুয়াসসার বলেন, কিয়ামতের দিন। তাবারী আরও নির্দিষ্ট: যেদিন তাদের কবর থেকে ওঠানো হবে। তাঁর ব্যাখ্যা ৩০:৫৬ আয়াতের শব্দের খুব কাছে, কারণ সেখানে মুমিনরা দিনটিকে দুবার ইয়াওমুল বা'স, পুনরুত্থানের দিন বলে উল্লেখ করেন। দুই ব্যাখ্যা একে অন্যের বিরোধী নয়। তাবারী শুধু আয়াতটিকে ধরে রাখেন ওঠানোর সেই মুহূর্তে, যখন জবাবের কথাগুলো তখনো বাতাসে ভাসছে।"
+          },
+          {
+            "en": "Who are alladhina zalamu, those who did wrong? At-Tabari names them: those who denied the Raising in the world. The reading fits the scene, since the whole exchange is about the Raising and how long they waited for it. Al-Muyassar keeps the general word, the wrongdoers, and adds where their road ends: rather, they are punished for their evil deeds and their sins. Al-Qurtubi, Ibn Kathir, al-Baghawi and as-Sa'di give the phrase no separate definition. The verse itself stops at a past-tense verb: those who did wrong.",
+            "bn": "আল্লাযীনা যালামূ, অন্যায় যারা করেছে, তারা কারা? তাবারী নাম ধরে বলেন: যারা দুনিয়াতে পুনরুত্থানকে মিথ্যা বলত। দৃশ্যের সঙ্গে এ ব্যাখ্যা মিলে যায়, কারণ পুরো কথোপকথনটাই পুনরুত্থান আর তার অপেক্ষার মেয়াদ নিয়ে। মুয়াসসার সাধারণ শব্দটাই রাখেন, যালিমরা। সঙ্গে বলে দেন তাদের পথ কোথায় গিয়ে থামে: বরং তাদের মন্দ কাজ আর গুনাহের জন্য তাদের শাস্তি দেওয়া হবে। কুরতুবী, ইবন কাসীর, বাগাভী ও সা'দী শব্দগুচ্ছটির আলাদা কোনো সংজ্ঞা দেননি। আয়াত নিজে থেমে থাকে অতীতকালের এক ক্রিয়ায়: যারা অন্যায় করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Excuse Made of Not Knowing",
+          "bn": "না-জানার ওজর"
+        },
+        "p": [
+          {
+            "en": "What is the excuse? Here the commentators differ in how much they say, and the difference is worth keeping. At-Tabari gives it words. Their ma'dhira, he says, is their saying: we did not know that it would happen, nor that we would be raised. It is an excuse of ignorance, and on his reading it is made on the Day of Raising itself, the Day the believers have just described with the words, but you did not used to know. Plea and reply meet on the same root, to know.",
+            "bn": "ওজরটা কী? এ প্রশ্নে তাফসীরকাররা কতখানি বলেন, তাতে তফাত আছে, আর সেই তফাতটা ধরে রাখার মতো। তাবারী ওজরটাকে ভাষা দেন। তাঁর মতে তাদের মা'যিরা হলো এই কথা: আমরা জানতাম না যে এমনটা ঘটবে, জানতাম না যে আমাদের আবার ওঠানো হবে। এ হলো অজ্ঞতার ওজর। তাঁর পাঠে এ ওজর পেশ হয় পুনরুত্থানের দিনেই, যে দিনের কথা বলতে গিয়ে মুমিনরা এইমাত্র বলেছেন, কিন্তু তোমরা জানতে না। ওজর আর জবাব এসে মেলে একই ধাতুতে: জানা।"
+          },
+          {
+            "en": "Ibn Kathir's gloss is wider and turns from belief to deeds: their excuses for what they did. Al-Baghawi simply puts the plainer word in its place, 'udhruhum, their excuse. Al-Muyassar makes it as broad as it can be: whatever excuses they put forward. The verse says ma'dhiratuhum, in the singular, and al-Muyassar's plural spreads it over every plea they might bring. One commentator names a particular excuse, one ties it to their acts, and one leaves the list open. None of them overrules the others.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা আরও বিস্তৃত, আর তাতে দৃষ্টি সরে যায় বিশ্বাস থেকে কাজের দিকে: তারা যা করেছে, তার জন্য তাদের ওজর-আপত্তি। বাগাভী শব্দটার জায়গায় বসান তার সহজ রূপ, উযরুহুম, তাদের ওজর। মুয়াসসার পরিধিটা সবচেয়ে বড় করে দেন: তারা যত ওজরই পেশ করুক। আয়াতে আছে একবচন, মা'যিরাতুহুম। মুয়াসসারের বহুবচন সেটাকে ছড়িয়ে দেয় তাদের সম্ভাব্য সব ওজরের উপর। একজন নির্দিষ্ট একটি ওজরের কথা বলেন, একজন ওজরকে বাঁধেন তাদের কাজের সঙ্গে, আরেকজন তালিকা খোলা রাখেন। কেউ কারও কথা বাতিল করেন না।"
+          },
+          {
+            "en": "The excuse at-Tabari records is a plea people reach for in every age: I never knew it would come to this. The verse does not argue with it. It reports only that on that Day it brings no benefit. At-Tabari's own wording, though, sets the excuse beside something else. He has already named these people deniers of the Raising, and in his gloss on the closing words they are not asked to turn back from what they used to deny in the world. On his reading, then, the claim of not knowing stands next to a record of denial.",
+            "bn": "তাবারী যে ওজরের কথা বলেন, সব যুগের মানুষই তার আশ্রয় নেয়: আমি তো জানতাম না, ব্যাপারটা এতদূর গড়াবে। আয়াত এ ওজরের সঙ্গে তর্কে যায় না। শুধু জানায়, সেদিন এতে কোনো লাভ হবে না। তাবারীর নিজের ভাষাতেই অবশ্য ওজরের পাশে আরেকটা জিনিস এসে দাঁড়ায়। এই লোকদের তিনি আগেই পুনরুত্থান অস্বীকারকারী বলে চিহ্নিত করেছেন। আর আয়াতের শেষ অংশের ব্যাখ্যায় বলেন, দুনিয়াতে যা তারা মিথ্যা বলত, সেদিন তা থেকে ফিরে আসতে তাদের বলা হবে না। তাঁর পাঠে তাই না-জানার দাবির ঠিক পাশেই রয়ে গেছে অস্বীকারের খতিয়ান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing That Comes Too Late",
+          "bn": "দেরিতে আসা জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the first clause with two things inside it: neither their knowledge of the Resurrection nor their excuse benefits them on that Day. The phrase knowledge of the Resurrection is striking. On that Day they do know. The Raising is happening to them, and the reply of 30:56 has told them where they stand. But the knowing comes when nothing can be done with it. In al-Qurtubi's gloss the knowledge and the excuse are named side by side, and both fail together.",
+            "bn": "কুরতুবী প্রথম বাক্যাংশে দুটি জিনিস পড়েন: সেদিন কিয়ামত সম্পর্কে তাদের জ্ঞানও কাজে আসবে না, ওজরও না। 'কিয়ামত সম্পর্কে জ্ঞান' কথাটা থমকে দেয়। সেদিন তো তারা জানে। পুনরুত্থান তখন তাদের সঙ্গেই ঘটছে, আর ৩০:৫৬ আয়াতের জবাব তাদের জানিয়ে দিয়েছে তারা কোথায় দাঁড়িয়ে। কিন্তু জ্ঞান আসে এমন সময়ে, যখন তা দিয়ে আর কিছুই করার নেই। কুরতুবীর ব্যাখ্যায় জ্ঞান আর ওজর পাশাপাশি নাম পায়, আর দুটোই একসঙ্গে ব্যর্থ হয়।"
+          },
+          {
+            "en": "He then adds a second line, introduced with qila, it was said: when the believers answered them, they asked to be returned to the world and excused themselves, and they were not excused. This saying does what the particle fa suggests. It joins the verse to the reply just before it, so that the excuse becomes their response to the believers' words: told that this is the Day of Raising, they ask to go back. Al-Qurtubi gives the saying without naming who said it, and this article leaves it as he gives it.",
+            "bn": "এরপর তিনি 'কীলা', বলা হয়েছে, শব্দ দিয়ে আরেকটি মত আনেন: মুমিনরা যখন তাদের জবাব দিলেন, তারা দুনিয়ায় ফিরে যেতে চাইল আর ওজর পেশ করল, কিন্তু তাদের ওজর মানা হলো না। 'ফা' অক্ষর যেদিকে ইঙ্গিত করে, এ মত ঠিক সেই কাজটাই করে। আয়াতটিকে জুড়ে দেয় ঠিক আগের জবাবের সঙ্গে। ফলে ওজরটা হয়ে দাঁড়ায় মুমিনদের কথার প্রত্যুত্তর: এটাই পুনরুত্থানের দিন, এ কথা শোনার পর তারা ফিরে যেতে চায়। কথাটা কে বলেছেন, কুরতুবী তা জানাননি। এ লেখাও কথাটা তাঁর দেওয়া রূপেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Pleas, Two Answers",
+          "bn": "দুই আরজি, দুই জবাব"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens the excuse into two cases. In the first, they lie: they claim the proof was never established against them, or that they were not able to believe. Then their lie is exposed by two kinds of witness. One is the testimony of the people of knowledge and faith, the same pairing of words as in 30:56, which places the speakers of the reply among the witnesses against the plea. The other is the testimony of their own skins, hands and feet. For hands and feet that speak, see 36:65.",
+            "bn": "সা'দী ওজরটাকে দুই ভাগে খুলে দেখান। প্রথম ক্ষেত্রে তারা মিথ্যা বলে। দাবি করে, তাদের বিরুদ্ধে প্রমাণ কখনো দাঁড় করানো হয়নি, অথবা ঈমান আনার সামর্থ্যই তাদের ছিল না। তখন দুই ধরনের সাক্ষী তাদের মিথ্যা ফাঁস করে দেয়। একটি হলো জ্ঞান ও ঈমানের অধিকারীদের সাক্ষ্য। জ্ঞান আর ঈমান, ৩০:৫৬ আয়াতের সেই একই শব্দজোড়া। ফলে যারা জবাব দিয়েছিলেন, তারাও গিয়ে দাঁড়ান ওজরের বিরুদ্ধে সাক্ষীদের কাতারে। অন্যটি তাদের নিজেদের চামড়া, হাত আর পায়ের সাক্ষ্য। হাত-পায়ের কথা বলার প্রসঙ্গ দেখুন ৩৬:৬৫ আয়াতে।"
+          },
+          {
+            "en": "In the second case, they seek to excuse themselves by asking to be sent back, promising not to return to what they were forbidden. They are not given it, as-Sa'di says, for the time of excuse has passed, and so their excuse is not accepted. His phrase fata waqt al-i'dhar, the time of excuse has passed, assumes that such a time once existed. He does not say whether the promise is sincere. The reason he gives is the clock.",
+            "bn": "দ্বিতীয় ক্ষেত্রে তারা ফিরে যাওয়ার আরজি জানিয়ে ওজর পেশ করে। কথা দেয়, যে কাজ থেকে নিষেধ করা হয়েছিল, আর সেদিকে ফিরবে না। সা'দী বলেন, সে সুযোগ তাদের দেওয়া হবে না, কারণ ওজর পেশের সময় পার হয়ে গেছে, তাই তাদের ওজর কবুল হবে না। 'ফাতা ওয়াকতুল ই'যার', ওজরের সময় পার হয়ে গেছে: এ কথার ভেতরেই ধরা আছে যে এমন একটা সময় একদিন ছিল। প্রতিশ্রুতিটা আন্তরিক কি না, সা'দী সে বিচারে যান না। তিনি যে কারণ দেখান, তা সময়।"
+          },
+          {
+            "en": "The two cases differ in what the wrongdoers do. In the first they deny what happened and are contradicted by witnesses. In the second they ask for another chance instead, and are refused on account of time alone. In as-Sa'di's account the first plea fails because it is false and the second because it is late. Between them they cover the two ways a person caught out tends to speak: it was not my fault, or let me try again.",
+            "bn": "দুই ক্ষেত্রের তফাত তাদের আচরণে। প্রথমটিতে তারা ঘটনাই অস্বীকার করে, আর সাক্ষীরা তাদের কথা খণ্ডন করে। দ্বিতীয়টিতে তারা বরং আরেকটা সুযোগ চায়, আর শুধু সময়ের কারণেই তা ফিরিয়ে দেওয়া হয়। সা'দীর বর্ণনায় প্রথম আরজি ব্যর্থ, কারণ তা মিথ্যা। দ্বিতীয়টি ব্যর্থ, কারণ তা দেরিতে। ধরা পড়া মানুষ সাধারণত দুভাবেই কথা বলে: দোষ আমার ছিল না, অথবা আমাকে আরেকবার সুযোগ দিন। দুই ক্ষেত্র মিলে এ দুটোকেই ঢেকে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs, Briefly",
+          "bn": "দুই ক্রিয়া, সংক্ষেপে"
+        },
+        "p": [
+          {
+            "en": "The verb that opens the verdict has two readings. Al-Qurtubi reports that 'Asim, Hamza and al-Kisa'i read la yanfa'u, with ya, and the rest la tanfa'u, with ta. Al-Baghawi puts it as the reciters of Kufa reading ya here and in Ha Mim al-Mu'min, where Nafi' joins them, while the rest read ta in both places. The other verse he means is 40:52: the Day their excuse will not benefit the wrongdoers. Neither commentator draws any difference of meaning from the two readings.",
+            "bn": "রায়ের শুরুর ক্রিয়াটি দুইভাবে পড়া হয়। কুরতুবী জানান, আসিম, হামযা ও কিসাঈ পড়েছেন 'লা ইয়ানফাউ', ইয়া দিয়ে, আর বাকিরা 'লা তানফাউ', তা দিয়ে। বাগাভী কথাটা বলেন কূফার কারীদের নামে: তাঁরা এখানে আর হা-মীম আল-মুমিন সূরায় ইয়া দিয়ে পড়েছেন, আর ওই সূরায় নাফি' তাঁদের সঙ্গে যোগ দেন। বাকিরা দুই জায়গাতেই পড়েছেন তা দিয়ে। তিনি যে আয়াতের কথা বলছেন, সেটি ৪০:৫২: যেদিন যালিমদের ওজর-আপত্তি কোনো উপকারে আসবে না। এই দুই কিরাআত থেকে অর্থের কোনো তফাত তাঁদের কেউই টানেননি।"
+          },
+          {
+            "en": "The closing verb, yusta'tabun, is discussed at length at 16:84 and 45:35, so this article keeps it to a sentence: Ibn Kathir reads it as their not being returned to the world, citing 41:24; al-Baghawi as neither amends nor a return being asked of them in the Hereafter; al-Muyassar as their not being asked to please Allah; and at-Tabari as their not being asked, that Day, to turn back from what they used to deny. Ending on it, the verse shuts two doors. The first clause shuts what they bring; the second shuts what might be asked of them.",
+            "bn": "শেষ ক্রিয়া ইউসতা'তাবূন নিয়ে বিস্তারিত আলোচনা আছে ১৬:৮৪ ও ৪৫:৩৫ আয়াতে, তাই এখানে সংক্ষেপে বলা হলো। ইবন কাসীরের মতে এর অর্থ, তাদের দুনিয়ায় ফেরত পাঠানো হবে না, আর তিনি সঙ্গে আনেন ৪১:২৪ আয়াত। বাগাভীর মতে, আখিরাতে তাদের কাছে সন্তুষ্ট করার চেষ্টাও চাওয়া হবে না, ফিরে আসাও না। মুয়াসসারের মতে, আল্লাহকে সন্তুষ্ট করার কিছু তাদের কাছে চাওয়া হবে না। তাবারীর মতে, দুনিয়াতে যা তারা মিথ্যা বলত, সেদিন তা থেকে ফিরে আসতে তাদের বলা হবে না। এ ক্রিয়ায় শেষ হয়ে আয়াত দুই দরজাই বন্ধ করে দেয়। প্রথম বাক্যাংশ বন্ধ করে তারা যা নিয়ে আসে, দ্বিতীয়টি বন্ধ করে তাদের কাছে যা চাওয়া যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Excuses Still Count",
+          "bn": "ওজরের সময় থাকতে থাকতে"
+        },
+        "p": [
+          {
+            "en": "Read from this side of that Day, the verse is a warning about timing. As-Sa'di's phrase, the time of excuse has passed, draws a border, and the reader still stands on the near side of it. Al-Muyassar names what will no longer be asked of the wrongdoers then: to please Allah by repentance and obedience. On that Day it is not asked. Here, before the border, it is still the road. The verse says what will not benefit, and leaves the reader to see what still can.",
+            "bn": "সেই দিনের এপার থেকে পড়লে আয়াতটা সময় নিয়ে এক সতর্কবার্তা। সা'দীর কথা, ওজরের সময় পার হয়ে গেছে, একটা সীমারেখা টেনে দেয়। পাঠক এখনো সেই রেখার এপারে দাঁড়িয়ে। মুয়াসসার বলে দেন, সেদিন যালিমদের কাছে কী আর চাওয়া হবে না: তওবা আর আনুগত্য দিয়ে আল্লাহকে সন্তুষ্ট করা। সেদিন তা চাওয়া হবে না। কিন্তু এপারে, সীমারেখার আগে, পথ এখনো সেটাই। আয়াত বলে দেয় কী কাজে আসবে না। কী এখনো কাজে আসে, তা দেখে নেওয়ার ভার পাঠকের।"
+          },
+          {
+            "en": "The verses around this verse keep returning to knowing. The reply in 30:56 says, you did not know. The excuse at-Tabari records says, we did not know. And 30:59 speaks of those who do not know, whose hearts Allah seals. Between them, 30:58 stands on this side of the Day: We have certainly presented to the people in this Qur'an every kind of example. The examples are given now, while learning from them is still possible. The plain question for the reader is which of them he has not yet stopped to learn.",
+            "bn": "এ আয়াতের আশপাশের আয়াতগুলো বারবার ফিরে আসে জানার প্রসঙ্গে। ৩০:৫৬ আয়াতের জবাব বলে, তোমরা জানতে না। তাবারীর উদ্ধৃত ওজর বলে, আমরা জানতাম না। আর ৩০:৫৯ আয়াত বলে তাদের কথা, যাদের জ্ঞান নেই, আল্লাহ যাদের হৃদয় মোহরাঙ্কিত করে দেন। এদের মাঝখানে ৩০:৫৮ আয়াত দাঁড়িয়ে আছে সেই দিনের এপারে: আমি মানুষদের জন্য এ কুরআনে যাবতীয় দৃষ্টান্ত বর্ণনা করেছি। দৃষ্টান্তগুলো দেওয়া হচ্ছে এখনই, যখন তা থেকে শেখা এখনো সম্ভব। পাঠকের সামনে সোজা প্রশ্ন: এর কোনটা আমি এখনো থেমে শিখে নিইনি?"
+          },
+          {
+            "en": "There is a smaller lesson here about excuses between people. After a fault, the excuse is often the first thing offered, and the repair comes later, if it comes at all. The verse shows a court in which that order no longer works: the excuse is heard, and it does not help. A reader who takes the verse to heart can practise the reverse order now, setting the wrong right first and explaining afterwards, if explaining is still needed. The habit costs little here, and the verse points toward it without commanding it.",
+            "bn": "মানুষে মানুষে ওজরের ব্যাপারেও এখানে ছোট একটা শিক্ষা আছে। কোনো ভুলের পর প্রায়ই সবার আগে আসে ওজর, শুধরানো আসে পরে, যদি আদৌ আসে। আয়াতটি এমন এক আদালতের ছবি দেখায়, যেখানে এই ক্রম আর চলে না: ওজর শোনা হয়, কিন্তু কাজে আসে না। আয়াতটিকে যিনি মনে গেঁথে নেন, তিনি এখনই উল্টো ক্রমটা অভ্যাস করতে পারেন। আগে ভুলটা শুধরে নেওয়া, তারপর দরকার থাকলে ব্যাখ্যা। দুনিয়াতে এ অভ্যাসের দাম সামান্য। আয়াত হুকুম দিয়ে নয়, ইঙ্গিতে এর দিকে ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Describing, Not Naming Anyone",
+          "bn": "বর্ণনা, কারও নামে রায় নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and this article quotes none. Nor do they give an occasion of revelation, so the verse is read in its place in the scene. What it describes is the end of those it calls alladhina zalamu, whom at-Tabari identifies as those who denied the Raising in the world. It describes them on that Day and under that Day's terms. It licenses nothing against any living person or community, and no reader may hang its description on anyone.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এ লেখাও কোনো হাদীস উদ্ধৃত করছে না। শানে নুযূলও সেগুলোতে নেই, তাই আয়াতটিকে পড়া হয়েছে দৃশ্যের ভেতরে তার নিজের জায়গায়। আয়াত বর্ণনা করে আল্লাযীনা যালামূ, অন্যায় যারা করেছে, তাদের পরিণতি। তাবারী তাদের চিহ্নিত করেন দুনিয়াতে পুনরুত্থান অস্বীকারকারী হিসেবে। বর্ণনাটা সেই দিনের, সেই দিনের শর্তে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে আয়াত কিছুরই অনুমতি দেয় না, আর এ বর্ণনা কারও গায়ে সেঁটে দেওয়ার অধিকারও কোনো পাঠকের নেই।"
+          },
+          {
+            "en": "No reader is in a position to decide whose excuse will fail on that Day, since the verse gives that knowledge to no one. What it gives the reader is a look at his own habits while the time of excuse is still open. The scene of 30:55 to 30:57 ends in a closed exchange, but the surah does not end there. It turns back to the Qur'an's examples, and finally, in 30:60, to patience and the truth of Allah's promise.",
+            "bn": "সেদিন কার ওজর ব্যর্থ হবে, তা ঠিক করার অবস্থানে কোনো পাঠক নেই, কারণ আয়াত এ জ্ঞান কাউকে দেয়নি। পাঠককে আয়াত দেয় নিজের অভ্যাসের দিকে তাকানোর সুযোগ, ওজরের সময় যতক্ষণ খোলা আছে। ৩০:৫৫ থেকে ৩০:৫৭ পর্যন্ত দৃশ্যটা শেষ হয় একটা বন্ধ কথোপকথনে। কিন্তু সূরা সেখানে থামে না। ফিরে যায় কুরআনের দৃষ্টান্তের দিকে, আর শেষে ৩০:৬০ আয়াতে ধৈর্য আর আল্লাহর ওয়াদার সত্যতার দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "30:60": {
     "sections": [
       {

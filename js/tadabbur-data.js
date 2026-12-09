@@ -51231,6 +51231,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at what rain does to dead ground and read it as evidence: the One who brings green out of dust will raise the dead, and nothing is beyond His power.",
     "lessonBn": "মরা মাটিতে বৃষ্টি কী করে তা দেখুন, আর একে প্রমাণ হিসেবে পড়ুন: যিনি ধুলো থেকে সবুজ বের করেন, তিনিই মৃতদের ওঠাবেন, আর কোনো কিছুই তাঁর ক্ষমতার বাইরে নয়।"
+  },
+  "30:57": {
+    "reflectionEn": "The guilty have sworn they stayed only an hour. Those given knowledge and faith have answered: you stayed, by Allah's decree, until this Day of Raising, but you did not know. Then comes the last word of the scene. On that Day their excuse will not benefit those who did wrong, nor will they be asked to appease Him. Not knowing, the very thing the reply named, is no shelter once the knowing has arrived. The verse is not a list of other people's excuses. It is a question about mine, while excuses can still be dropped and knowing can still be chosen. What am I keeping myself from learning, so that one day I can say I never knew?",
+    "reflectionBn": "অপরাধীরা কসম খেয়ে বলেছে, তারা মাত্র এক মুহূর্ত ছিল। যাদের জ্ঞান ও ঈমান দেওয়া হয়েছিল, তারা জবাব দিয়েছে: আল্লাহর বিধান অনুযায়ী তোমরা এই পুনরুত্থান দিবস পর্যন্তই ছিলে, কিন্তু তোমরা জানতে না। তারপর দৃশ্যের শেষ কথা। সেদিন অন্যায়কারীদের ওজর কোনো কাজে আসবে না, আর আল্লাহকে সন্তুষ্ট করার কিছু তাদের কাছে চাওয়াও হবে না। জবাবে যে ঘাটতির কথা বলা হলো, সেই না-জানা তখন আর কোনো আড়াল দেয় না, কারণ জানাটা তখন চোখের সামনে। আয়াতটা অন্যদের অজুহাতের তালিকা নয়। প্রশ্নটা আমার নিজের অজুহাত নিয়ে, যতক্ষণ সেগুলো ছেড়ে দেওয়া যায়, আর জানার পথ বেছে নেওয়া যায়। কোন জিনিস আমি জেনে নিচ্ছি না, যাতে একদিন বলতে পারি, আমি তো জানতাম না?",
+    "pointsEn": [
+      "Which of my habits do I still defend with 'I did not know', when the knowledge was within reach all along?",
+      "When someone points out my fault, how quickly does an explanation arrive, and how slowly does the change?",
+      "What has the Qur'an told me plainly that I keep treating as something I can learn later?",
+      "If the time for excuses has an end, what am I putting off today that would one day need one?",
+      "Do I let myself off with reasons I would never accept from anyone else?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাসকে আমি এখনো 'আমি তো জানতাম না' বলে আড়াল করি, অথচ জানার উপায় সব সময় হাতের কাছেই ছিল?",
+      "কেউ আমার ভুল ধরিয়ে দিলে ব্যাখ্যাটা কত তাড়াতাড়ি চলে আসে, আর বদলটা আসে কত ধীরে?",
+      "কুরআন আমাকে সোজাসুজি কী বলে দিয়েছে, যা আমি এখনো 'পরে শিখে নেব' বলে ফেলে রেখেছি?",
+      "ওজরের সময় যদি একদিন ফুরিয়েই যায়, তবে আজ কোন কাজ আমি পিছিয়ে রাখছি, যার জন্য একদিন ওজর লাগবে?",
+      "যে কারণ অন্য কারও মুখে শুনলে আমি কখনো মানতাম না, সেই কারণ দেখিয়ে কি নিজেকে ছাড় দিই?"
+    ],
+    "lessonEn": "Excuses have a season, and 'I did not know' shelters no one once the knowing arrives; learn now what you will be asked about, and set things right while you still can.",
+    "lessonBn": "ওজরের একটা সময় আছে। জানা যখন চোখের সামনে এসে যায়, তখন 'আমি জানতাম না' কাউকে আড়াল দেয় না। যা নিয়ে জিজ্ঞাসা করা হবে তা এখনই শিখে নিন, আর সময় থাকতেই শুধরে নিন।"
   }
 };
 
