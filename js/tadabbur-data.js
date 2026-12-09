@@ -47235,6 +47235,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn to Allah alone: even the best of those others call upon are themselves seeking nearness to Him, so seek it too, hoping for His mercy and fearing His punishment.",
     "lessonBn": "শুধু আল্লাহর দিকেই ফিরুন। মানুষ যাদের ডাকে, তাদের সেরা জনেরাও নিজেরাই তাঁর নৈকট্য খোঁজে। তাই আপনিও তা খুঁজুন, তাঁর রহমতের আশা আর শাস্তির ভয় নিয়ে।"
+  },
+  "17:86": {
+    "reflectionEn": "Just after hearing that human knowledge is little, the Prophet ﷺ is told this: had We willed, We could take away what We revealed to you, and you would find no one to plead for it against Us. It is no warning over any fault. The very next words say the revelation stays as a mercy from his Lord, whose favour on him is great. Yet it reaches every reader. The verses I have memorised, the meanings I have understood, the ease with which I recite: none of it is mine to keep by my own strength. It is held by the One who gave it. So do I treat what I know of His Book as a possession, or as a trust I thank Him for and live by?",
+    "reflectionBn": "মানুষের সব জ্ঞানই সামান্য, এ কথা শোনার ঠিক পরেই নবী ﷺ-কে বলা হলো: আমি চাইলে তোমার কাছে যা ওয়াহী করেছি তা তুলে নিতে পারতাম, তখন আমার বিরুদ্ধে এ নিয়ে লড়ার মতো কাউকে তুমি পেতে না। এটা কোনো ভুলের জন্য সতর্কবার্তা নয়। পরের কথাতেই আছে, ওয়াহী তাঁর কাছে থেকে গেছে তাঁর রবের রহমত হিসেবে, আর তাঁর উপর রবের অনুগ্রহ বিরাট। তবু কথাটা প্রত্যেক পাঠকের দরজায় এসে পৌঁছায়। যে আয়াতগুলো আমি মুখস্থ করেছি, যে অর্থগুলো বুঝেছি, যে সহজে তিলাওয়াত করতে পারি, তার কোনোটাই নিজের জোরে ধরে রাখার জিনিস নয়। সবই আছে দাতার হাতে। তাহলে তাঁর কিতাবের যতটুকু জানি, তাকে কি আমি নিজের সম্পত্তি ভাবি? নাকি এক আমানত, যার জন্য শোকর করি আর যা মেনে চলি?",
+    "pointsEn": [
+      "Which verse or meaning that I once knew well have I let slip through neglect, and when will I go back to it?",
+      "Do I speak of what I know as if I had earned it, or as a gift that its Giver could take back?",
+      "When I join a discussion about religion, is my aim to learn, or to test someone and make them look small?",
+      "What would I miss most if the Qur'an were lifted from my memory tomorrow, and does my daily time with it show that?",
+      "When others mock what I hold dear, does it shake my joy in it, or do I remember what I have been given?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত বা কোন অর্থ একসময় ভালো করে জানতাম, অবহেলায় হারিয়ে যেতে দিয়েছি? কবে আবার তার কাছে ফিরব?",
+      "নিজের জ্ঞানের কথা বলার সময় কি এমনভাবে বলি যেন তা আমার নিজের অর্জন? নাকি মনে রাখি, এ দান দাতা চাইলে ফিরিয়ে নিতে পারেন?",
+      "দ্বীন নিয়ে কোনো আলোচনায় ঢুকলে আমার উদ্দেশ্য কী থাকে, শেখা, নাকি কাউকে পরীক্ষা করে ছোট করা?",
+      "কাল যদি কুরআন আমার স্মৃতি থেকে তুলে নেওয়া হয়, সবচেয়ে বেশি কী হারাব? আর প্রতিদিন কুরআনের সঙ্গে আমার সময় কি সেটার সাক্ষ্য দেয়?",
+      "আমার প্রিয় জিনিস নিয়ে কেউ ঠাট্টা করলে কি তাতে আমার আনন্দ নড়ে যায়, নাকি মনে পড়ে আমাকে কী দেওয়া হয়েছে?"
+    ],
+    "lessonEn": "What you know of Allah's Book is His gift, not your possession: thank Him for it, keep it alive by use, and never use it to belittle others.",
+    "lessonBn": "আল্লাহর কিতাবের যতটুকু জানেন, তা আপনার সম্পত্তি নয়, তাঁর দান। এর জন্য শোকর করুন, চর্চা দিয়ে একে জীবিত রাখুন, আর কখনো একে অন্যকে ছোট করার কাজে লাগাবেন না।"
   }
 };
 

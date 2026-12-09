@@ -6359,6 +6359,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thirteen Words After the Ruh",
+          "bn": "রূহের জবাবের পর তেরো শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-la'in shi'na la-nadhhabanna bi-lladhi awhayna ilayka, thumma la tajidu laka bihi 'alayna wakila: and if We willed, We could surely take away that which We revealed to you; then you would find for yourself no wakil concerning it against Us. In Arabic it is thirteen words. It follows straight on from 17:85, where the question about the ruh was answered with a line about the command of the Lord and a reminder that people have been given only a little knowledge.",
+            "bn": "ওয়া লাইন শি'না লানাযহাবান্না বিল্লাযী আওহাইনা ইলাইকা, সুম্মা লা তাজিদু লাকা বিহী 'আলাইনা ওয়াকীলা। অর্থ: আমি চাইলে তোমার কাছে যা ওয়াহী করেছি, তা অবশ্যই তুলে নিতে পারতাম; তখন এ ব্যাপারে আমার বিরুদ্ধে তোমার পক্ষে কোনো ওয়াকীল তুমি পেতে না। আরবিতে আয়াতটি তেরো শব্দের। এর ঠিক আগে ১৭:৮৫, যেখানে রূহ নিয়ে প্রশ্নের জবাব এসেছে রবের আদেশের কথা দিয়ে, সঙ্গে এই স্মরণ করিয়ে দেওয়া যে মানুষকে জ্ঞান দেওয়া হয়েছে সামান্যই।"
+          },
+          {
+            "en": "The sentence is a condition held open. Wa-la'in, and if, is answered by la-nadhhabanna, We would surely take away, a verb pressed with emphasis at both ends: the la- before it and the doubled nun after it. The condition is Allah's will alone, and nothing in the verse says it will be met. The very next verse, 17:87, finishes the thought: except as a mercy from your Lord. None of the commentaries fetched for this verse gives an occasion of revelation, so it is read here by its place in the passage.",
+            "bn": "বাক্যটা একটা শর্ত, যা খোলা রেখে দেওয়া হয়েছে। ওয়া লাইন, আর যদি; তার জবাব লানাযহাবান্না, অবশ্যই তুলে নিতাম। ক্রিয়াটার দুই মাথাতেই জোর: সামনে লা, আর শেষে তাশদীদওয়ালা নূন। শর্তটা কেবল আল্লাহর ইচ্ছা। আর সে শর্ত পূরণ হবে, এমন কথা আয়াতের কোথাও নেই। পরের আয়াত ১৭:৮৭ কথাটা শেষ করে দেয়: তবে তোমার রবের রহমতে (তা রয়ে গেছে)। এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই নাযিলের কোনো উপলক্ষ বলে না। তাই আয়াতটিকে এখানে পড়া হচ্ছে আলোচনার ভেতরে তার জায়গা দেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Would Be Taken Away",
+          "bn": "কী তুলে নেওয়া হতো"
+        },
+        "p": [
+          {
+            "en": "Bi-lladhi awhayna ilayka, that which We revealed to you. Al-Qurtubi and al-Baghawi both say it plainly: the Qur'an is meant. The Muyassar names the place it would be taken from: had We willed to erase the Qur'an from your heart, We would have been able to do so. At-Tabari phrases it as knowledge: had We willed, We would take away what We gave you of knowledge, revealed to you from this Qur'an, so that you would not know it.",
+            "bn": "বিল্লাযী আওহাইনা ইলাইকা, তোমার কাছে যা ওয়াহী করেছি। কুরতুবী আর বাগাভী দুজনেই সোজা বলেন: এর মানে কুরআন। মুয়াসসার জায়গাটাও বলে দেয়, কোথা থেকে তুলে নেওয়া হতো: আমি তোমার অন্তর থেকে কুরআন মুছে দিতে চাইলে তা পারতাম। তাবারী কথাটা বলেন জ্ঞানের ভাষায়। আমি চাইলে এই কুরআন থেকে তোমার কাছে ওয়াহী করা যে জ্ঞান তোমাকে দিয়েছি, তা নিয়ে যেতাম, তখন তুমি তা আর জানতে না।"
+          },
+          {
+            "en": "The readings agree on what is meant and differ in the angle. For the Muyassar and at-Tabari the loss would be personal: the Qur'an gone from the heart of the Prophet ﷺ, the knowledge gone so that he would not know it. Al-Qurtubi widens the frame. As We had the power to send it down, he writes, We have the power to take it away, until creation forgets it. His phrase carries the loss from a single heart to everyone who holds the Book.",
+            "bn": "কী বোঝানো হয়েছে, তাতে সবাই একমত। পার্থক্য দেখার কোণে। মুয়াসসার আর তাবারীর কাছে ক্ষতিটা ব্যক্তিগত: নবী ﷺ-এর অন্তর থেকে কুরআন চলে যাওয়া, জ্ঞান চলে যাওয়া, যাতে তিনি আর তা না জানেন। কুরতুবী পরিসরটা বড় করেন। তিনি লেখেন, যেভাবে আমি তা নাযিল করতে সক্ষম ছিলাম, সেভাবে তা নিয়ে যেতেও সক্ষম, এমনভাবে যে সৃষ্টিজগৎ তা ভুলে যাবে। তাঁর এ কথায় ক্ষতিটা একক অন্তর ছাড়িয়ে পৌঁছে যায় কিতাব ধারণ করে এমন সবার কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tied Back to the Little",
+          "bn": "সেই সামান্য জ্ঞানের সঙ্গে যোগ"
+        },
+        "p": [
+          {
+            "en": "Why does this sentence come here? Al-Qurtubi answers by tying it to the close of 17:85: and you have not been given of knowledge except a little. He glosses the link in the divine voice: had I willed to take away that little, I would have been able to. The point is not that the knowledge is worth little. It is that even the little that was given still rests in the hand of the Giver.",
+            "bn": "এ বাক্য ঠিক এখানে কেন? কুরতুবী জবাব দেন একে ১৭:৮৫-এর শেষ অংশের সঙ্গে জুড়ে দিয়ে: তোমাদের জ্ঞান দেওয়া হয়েছে সামান্যই। যোগসূত্রটা তিনি বোঝান আল্লাহর কথার ভঙ্গিতে: আমি চাইলে সেই সামান্যটুকুও নিয়ে যেতে পারতাম। কথাটা এই নয় যে জ্ঞানের দাম কম। কথাটা হলো, যে সামান্যটুকু দেওয়া হয়েছে, সেটাও দাতার হাতেই রয়ে গেছে।"
+          },
+          {
+            "en": "Al-Baghawi ties it to 17:85 by a different thread. For him the meaning is: just as We withheld knowledge of the ruh from you and from others, so, had We willed, We would take away what We revealed to you. Al-Qurtubi reads the link through the word little; al-Baghawi reads it through the answer that was held back. The two do not cancel each other, and they stand here side by side.",
+            "bn": "বাগাভীও আয়াতটিকে ১৭:৮৫-এর সঙ্গে জোড়েন, তবে অন্য সুতো দিয়ে। তাঁর মতে অর্থ হলো: যেভাবে আমি রূহের জ্ঞান তোমার কাছ থেকে আর অন্যদের কাছ থেকে আটকে রেখেছি, সেভাবেই চাইলে তোমার কাছে যা ওয়াহী করেছি তা নিয়ে যেতাম। কুরতুবী যোগটা দেখেন 'সামান্য' শব্দের ভেতর দিয়ে। বাগাভী দেখেন সেই জবাবের ভেতর দিয়ে, যা আটকে রাখা হয়েছিল। একটি অন্যটিকে বাতিল করে না, তাই এখানে দুটি ব্যাখ্যাই পাশাপাশি থাকল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an carries the link into the life of the reader. The previous verse, it says, blocked the effort to find out the reality of the ruh and declared human knowledge, however great, still small beside the whole of reality. This verse adds that the sum of the knowledge people have been given is no private property of theirs: Allah can take that too if He wills. So they should be grateful to Him for whatever knowledge they have.",
+            "bn": "মাআরিফুল কুরআন যোগসূত্রটাকে পাঠকের জীবন পর্যন্ত টেনে আনে। সেখানে বলা হয়েছে, আগের আয়াত রূহের প্রকৃত রূপ খুঁজে বের করার চেষ্টার পথ বন্ধ করে দিয়েছে। জানিয়ে দিয়েছে, মানুষের জ্ঞান যত বেশিই হোক, পুরো বাস্তবতার পাশে তা ছোট। আর এ আয়াত যোগ করে: মানুষকে যতটুকু জ্ঞান দেওয়া হয়েছে, তার সবটুকুও তাদের ব্যক্তিগত মালিকানা নয়। আল্লাহ চাইলে তা-ও নিয়ে নিতে পারেন। তাই যতটুকু জ্ঞান তাদের আছে, তার জন্য তাঁর শোকর আদায় করা উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Wakil to Plead It Back",
+          "bn": "ফিরিয়ে আনার উকিল নেই"
+        },
+        "p": [
+          {
+            "en": "Thumma la tajidu laka bihi 'alayna wakila. A wakil is someone who acts on another's behalf. At-Tabari explains it here as a qayyim who would stand up for you and stop Us from doing that to you, and a helper who would come between Us and what We intend for you. In his reading the wakil would block the taking. The Muyassar holds both ideas at once: no helper to stop Us from doing it, or to give the Qur'an back to you.",
+            "bn": "সুম্মা লা তাজিদু লাকা বিহী 'আলাইনা ওয়াকীলা। ওয়াকীল মানে যে অন্যের হয়ে কাজ করে। তাবারী এখানে এর ব্যাখ্যা দেন কাইয়িম দিয়ে, অর্থাৎ এমন কেউ, যে তোমার পক্ষে দাঁড়িয়ে আমাকে তোমার সঙ্গে এমন করা থেকে ঠেকাবে। সঙ্গে এমন সাহায্যকারী, যে আমার আর তোমার ব্যাপারে আমার ইচ্ছার মাঝখানে এসে দাঁড়াবে। তাঁর পাঠে ওয়াকীলের কাজ হতো নিয়ে যাওয়াটাই আটকে দেওয়া। মুয়াসসার দুটো দিকই ধরে: এমন সাহায্যকারী নেই, যে আমাকে থামাবে, অথবা কুরআন তোমাকে ফিরিয়ে দেবে।"
+          },
+          {
+            "en": "The others look at what would come after. Al-Qurtubi: a helper who would return it to you. Al-Baghawi uses the verb behind the noun itself: someone who would take it upon himself to bring the Qur'an back to you. As-Sa'di splits the phrase in two: you would find no one to return it, and no wakil to turn to Allah on your behalf concerning it. So at-Tabari pictures someone holding the taking off, while these three picture someone pleading for the return.",
+            "bn": "বাকিরা তাকান পরের অবস্থার দিকে। কুরতুবী বলেন: এমন সাহায্যকারী, যে তা তোমাকে ফিরিয়ে দেবে। বাগাভী শব্দটার মূল ক্রিয়াটাই ব্যবহার করেন: এমন কেউ, যে কুরআন তোমার কাছে ফিরিয়ে আনার দায়িত্ব নিজের কাঁধে নেবে। সা'দী কথাটাকে দুই ভাগ করেন: ফিরিয়ে দেওয়ার কাউকে পাবে না, আর এ ব্যাপারে তোমার হয়ে আল্লাহর কাছে ধরনা দেওয়ার মতো কোনো ওয়াকীলও পাবে না। তাবারীর ছবিতে কেউ নিয়ে যাওয়াটা ঠেকিয়ে রাখছে। এই তিনজনের ছবিতে কেউ ফেরত চেয়ে আবেদন করছে।"
+          },
+          {
+            "en": "Either way the answer is the same: there is no such person. The word 'alayna, against Us, settles it. An advocate can argue a case before a judge or stand at a closed door and ask. No creature stands for anyone against the One who gave the gift in the first place, and there is no higher court where such a plea could be heard.",
+            "bn": "যেভাবেই পড়ুন, জবাব একটাই: এমন কেউ নেই। 'আলাইনা, আমার বিরুদ্ধে, শব্দটাই বিষয়টার মীমাংসা করে দেয়। উকিল বিচারকের সামনে মামলা লড়তে পারে, বন্ধ দরজায় দাঁড়িয়ে অনুরোধ করতে পারে। কিন্তু যিনি দানটা শুরুতে দিয়েছেন, তাঁর বিরুদ্ধে কারও পক্ষে দাঁড়ানোর মতো কোনো সৃষ্টি নেই। এমন আবেদন শোনার মতো তাঁর উপরে কোনো আদালতও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Refrain Turned to the Gift",
+          "bn": "একই সুর, এবার দানের দিকে"
+        },
+        "p": [
+          {
+            "en": "Thumma la tajidu, then you would not find, has been sounding through this stretch of the surah. In 17:68 those who feel safe ashore are told they would find for themselves no wakil if the land swallowed them. In 17:69 they would find for themselves no avenger against Us if the sea drowned them. In 17:75 the Prophet ﷺ is told he would find no helper against Us. Each time, the phrase shuts a door that no creature can open.",
+            "bn": "সুম্মা লা তাজিদু, তারপর তুমি পাবে না: এ কথাটা সূরার এই অংশে বারবার ফিরে আসছে। ১৭:৬৮ আয়াতে ডাঙায় নিজেদের নিরাপদ ভাবা লোকদের বলা হয়েছে, মাটি তাদের গিলে ফেললে নিজেদের জন্য কোনো ওয়াকীল তারা পাবে না। ১৭:৬৯ আয়াতে, সাগর ডুবিয়ে দিলে আমার বিরুদ্ধে প্রতিশোধ নেওয়ার কাউকে পাবে না। ১৭:৭৫ আয়াতে নবী ﷺ-কে বলা হয়েছে, আমার বিরুদ্ধে কোনো সাহায্যকারী তুমি পাবে না। প্রতিবার কথাটা এমন এক দরজা বন্ধ করে দেয়, যা কোনো সৃষ্টি খুলতে পারে না।"
+          },
+          {
+            "en": "Here the refrain turns. In 17:68, 17:69 and 17:75 it follows a punishment. In this verse it follows the loss of a gift, the revelation itself. The pair bihi 'alayna, concerning it, against Us, already stood in 17:69 in the reverse order, 'alayna bihi, about the drowning. The same grammar that told the ungrateful they had no avenger now tells the Messenger ﷺ that his gift is held by no hand but Allah's. Earlier still, 17:65 had said: and sufficient is your Lord as Wakil.",
+            "bn": "এখানে এসে সুরটা মোড় নেয়। ১৭:৬৮, ১৭:৬৯ ও ১৭:৭৫ আয়াতে কথাটা এসেছে শাস্তির পরে। এ আয়াতে এসেছে এক দান হারানোর পরে, আর সে দান স্বয়ং ওয়াহী। বিহী 'আলাইনা, এ ব্যাপারে, আমার বিরুদ্ধে: এই জোড়াটা ১৭:৬৯ আয়াতে আগেই এসেছে উল্টো ক্রমে, 'আলাইনা বিহী, ডুবিয়ে দেওয়ার প্রসঙ্গে। যে গঠন অকৃতজ্ঞদের জানিয়েছিল তাদের কোনো প্রতিশোধদাতা নেই, সেই গঠনই এবার রাসূল ﷺ-কে জানায়, তাঁর দান আল্লাহ ছাড়া আর কারও হাতে ধরা নেই। আরও আগে ১৭:৬৫ আয়াত বলে রেখেছে: ওয়াকীল হিসেবে তোমার রবই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Mas'ud's Words on It",
+          "bn": "ইবন মাসউদ (রাঃ)-এর উক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds that 'Abdullah ibn Mas'ud took the taking away to mean the Qur'an being raised from the breasts of those who recite it, and he relays this with two chains. In the first, a listener asks how that could be, when they had fixed the Qur'an in their breasts and their copies. Ibn Mas'ud answers that it will be taken away by night, and nothing of it will remain in a copy or in anyone's breast. Then he recites this verse.",
+            "bn": "তাবারী জানান, আবদুল্লাহ ইবন মাসউদ (রাঃ) এই নিয়ে যাওয়ার অর্থ বুঝতেন এভাবে: যারা কুরআন পড়ে, তাদের বুক থেকে কুরআন উঠিয়ে নেওয়া। কথাটা তাবারী দুটি সনদে আনেন। প্রথমটিতে এক শ্রোতা প্রশ্ন করেন, তা কী করে হবে? আমরা তো কুরআন বুকে আর মুসহাফে পাকা করে রেখেছি। ইবন মাসউদ (রাঃ) জবাব দেন, রাতের বেলা তা তুলে নেওয়া হবে, তখন কোনো মুসহাফে বা কারও বুকে তার কিছুই থাকবে না। তারপর তিনি এই আয়াত তিলাওয়াত করেন।"
+          },
+          {
+            "en": "In the second chain he speaks of a red wind from the direction of Sham, after which not a single verse remains in anyone's copy or heart. A man says he has gathered the Qur'an, and is told none of it would remain in his chest; again he recites this verse. Ibn Kathir carries the red-wind form in his Arabic and his abridged English, with a gloss placing it at the end of time. These are Ibn Mas'ud's own words, and neither tafsir grades them.",
+            "bn": "দ্বিতীয় সনদে তিনি শামের দিক থেকে আসা এক লাল বাতাসের কথা বলেন, যার পরে কারও মুসহাফে বা অন্তরে কুরআনের কোনো আয়াত আর থাকবে না। এক ব্যক্তি বলেন, আমি তো কুরআন জমা করে নিয়েছি। তাঁকে বলা হয়, তোমার বুকে তার কিছুই থাকবে না। এবারও তিনি এই আয়াত তিলাওয়াত করেন। ইবন কাসীর তাঁর আরবি তাফসীরে আর সংক্ষিপ্ত ইংরেজি সংস্করণে লাল বাতাসের রূপটিই আনেন, সঙ্গে ব্যাখ্যা জুড়ে দেন যে এটা শেষ যমানার কথা। এগুলো ইবন মাসউদ (রাঃ)-এর নিজের কথা, আর কোনো তাফসীরই এর মান নির্ণয় করেনি।"
+          },
+          {
+            "en": "Neither tafsir presents these words as a saying of the Prophet ﷺ, and none of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it. The report is mentioned here for what it is, a Companion reciting this verse after his own words about the last days, and the article builds nothing further on it. What the verse itself states needs no such support: the Qur'an stays with those who hold it because Allah keeps it with them.",
+            "bn": "কোনো তাফসীর এ কথাগুলোকে নবী ﷺ-এর বাণী হিসেবে পেশ করেনি। আর এ আয়াতের জন্য আনা কোনো তাফসীরই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি। তাই বর্ণনাটির উল্লেখ এখানে কেবল তার আসল পরিচয়ে: শেষ যমানা নিয়ে নিজের কথার পর একজন সাহাবি এই আয়াত তিলাওয়াত করছেন। এর উপর এ লেখা আর কিছু দাঁড় করায় না। আয়াত নিজে যা বলে, তার জন্য এমন কোনো সমর্থনের দরকারও নেই: কুরআন তার ধারকদের কাছে টিকে থাকে, কারণ আল্লাহ তা তাদের কাছে রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Him, Heard by All",
+          "bn": "বলা হলো তাঁকে, শোনানো সবাইকে"
+        },
+        "p": [
+          {
+            "en": "Who is being told this? The words are addressed to the Prophet ﷺ: ilayka, to you; laka, for yourself. Ma'arif al-Qur'an says that although the address is to him, the purpose is for his followers to listen and take the message. When even the knowledge of the Messenger of Allah ﷺ is not within his own exclusive power and control, it adds, not much can be said about anyone else.",
+            "bn": "কথাটা কাকে বলা হচ্ছে? সম্বোধন নবী ﷺ-এর প্রতি: ইলাইকা, তোমার কাছে; লাকা, তোমার জন্য। মাআরিফুল কুরআন বলে, সম্বোধন তাঁকে করা হলেও আসল উদ্দেশ্য তাঁর অনুসারীদের শোনানো, যাতে বার্তাটা তারা গ্রহণ করে। সেখানে আরও বলা হয়েছে, আল্লাহর রাসূল ﷺ-এর জ্ঞানও যখন একান্ত তাঁর নিজের ক্ষমতা আর নিয়ন্ত্রণে নেই, তখন অন্যদের ব্যাপারে বলার তেমন কিছু থাকে না।"
+          },
+          {
+            "en": "It has to be read with care. The verse does not say the Prophet ﷺ was at any risk of losing the revelation through some failing of his. It states what Allah is able to do, and 17:87 answers at once: except as a mercy from your Lord; indeed His favour upon you has ever been great. As-Sa'di reads the two verses together. He calls the Qur'an and the revelation a mercy from Allah upon His Messenger and upon His servants, and the greatest of all blessings upon the Messenger, for Allah's favour on him is beyond measure.",
+            "bn": "কথাটা সাবধানে পড়তে হবে। আয়াত এ কথা বলে না যে নবী ﷺ নিজের কোনো ত্রুটির কারণে ওয়াহী হারানোর ঝুঁকিতে ছিলেন। আয়াত জানায় আল্লাহ কী করতে সক্ষম। আর ১৭:৮৭ সঙ্গে সঙ্গেই জবাব দেয়: তবে তোমার রবের রহমতে (তা রয়ে গেছে); তোমার উপর তাঁর অনুগ্রহ সত্যিই বিরাট। সা'দী দুটি আয়াত একসঙ্গে পড়েন। তাঁর ভাষায় কুরআন ও ওয়াহী আল্লাহর রহমত, তাঁর রাসূলের উপর এবং তাঁর বান্দাদের উপর। রাসূলের উপর এ-ই সর্বশ্রেষ্ঠ নিয়ামত, কারণ তাঁর উপর আল্লাহর অনুগ্রহ এত বড় যে তার পরিমাপ করা যায় না।"
+          },
+          {
+            "en": "Ma'arif then names the misuse it has in view: wasting time on redundant investigations, above all when the aim is not to find something out but to test others or belittle them. If a person did that, it says, it is not out of the realm of possibility that such crookedness could end with everything he holds in the name of knowledge being taken away entirely. The warning is aimed at the reader, not at the Prophet ﷺ, who was first addressed.",
+            "bn": "এরপর মাআরিফ স্পষ্ট বলে দেয়, কোন অপব্যবহারের দিকে তার নজর: অপ্রয়োজনীয় অনুসন্ধানে সময় নষ্ট করা, বিশেষ করে যখন উদ্দেশ্য কিছু জানা নয়, বরং অন্যকে পরীক্ষা করা বা ছোট করা। মাআরিফের ভাষায়, কেউ এমন করলে এ বাঁকা মনোভাবের ফলে জ্ঞানের নামে তার কাছে যা আছে, পুরোটাই কেড়ে নেওয়া হতে পারে, এটা অসম্ভব কিছু নয়। এ সতর্কবার্তা পাঠকের জন্য। প্রথম যাঁকে সম্বোধন করা হয়েছে, সেই নবী ﷺ-এর জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glad of What Remains",
+          "bn": "যা রয়ে গেল, তাতে আনন্দ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a command of joy from the passage. He who favoured you with it, he writes, is able to take it away; so rejoice in it, let your eye be cooled by it, and let the denial of the deniers and the mockery of those astray not grieve you. Those people, in his words, were offered the greatest of blessings and turned it away. The verse describes the gift and its Giver. It passes no sentence on anyone living now and licenses nothing against any person or community.",
+            "bn": "সা'দী এ আয়াতগুলো থেকে আনন্দের এক নির্দেশ বের করেন। তিনি লেখেন, যিনি তোমাকে এ অনুগ্রহ দিয়েছেন, তিনি তা নিয়ে যেতেও সক্ষম। তাই এ নিয়ে আনন্দিত হও, এতে তোমার চোখ জুড়াক। আর অস্বীকারকারীদের অস্বীকার, পথভ্রষ্টদের ঠাট্টা যেন তোমাকে দুঃখ না দেয়। তাঁর ভাষায়, তাদের সামনে সবচেয়ে বড় নিয়ামত পেশ করা হয়েছিল, আর তারা তা ফিরিয়ে দিয়েছে। আয়াতটি দান আর দাতার কথা বলে। আজ বেঁচে থাকা কারও ব্যাপারে এটা কোনো রায় দেয় না, কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না।"
+          },
+          {
+            "en": "Ibn Kathir opens his comment in the same key: Allah mentions His blessing and great favour upon His servant and Messenger in revealing the Qur'an to him. He describes that Qur'an in the words of 41:42: falsehood cannot approach it from before it or from behind it, a revelation from One Wise and Praiseworthy. The challenge that follows in 17:88 belongs to its own verse. Here the stress is simpler: what was given is great, and it stays because the Giver keeps it.",
+            "bn": "ইবন কাসীরও তাঁর আলোচনা শুরু করেন একই সুরে: আল্লাহ এখানে তাঁর বান্দা ও রাসূলের প্রতি তাঁর নিয়ামত আর বিরাট অনুগ্রহের কথা বলছেন, তাঁর কাছে কুরআন নাযিল করে। সেই কুরআনের পরিচয় তিনি দেন ৪১:৪২ আয়াতের ভাষায়: বাতিল এর কাছে আসতে পারে না, সামনে থেকেও না, পেছন থেকেও না; এটা প্রজ্ঞাময়, প্রশংসিত সত্তার পক্ষ থেকে নাযিল করা। এর পরে ১৭:৮৮ আয়াতে যে চ্যালেঞ্জ আসে, তা ওই আয়াতের নিজস্ব আলোচনা। এখানে কথাটা আরও সরল: যা দেওয়া হয়েছে তা বিরাট, আর তা টিকে আছে, কারণ দাতা তা ধরে রেখেছেন।"
+          },
+          {
+            "en": "For the reader the verse becomes a question of ownership. The surahs carried in memory, the meanings learned, the ease of recitation: each is held, not owned. Gratitude for them looks like returning to them, acting on them, and keeping them from turning into a tool for scoring points. The Prophet ﷺ held what was revealed to him as a mercy from his Lord, in the words of 17:87. Whoever holds even a little of it today has no better name for it.",
+            "bn": "পাঠকের কাছে আয়াতটি তাই মালিকানার প্রশ্ন হয়ে দাঁড়ায়। স্মৃতিতে ধরে রাখা সূরা, শেখা অর্থ, সহজে তিলাওয়াত করতে পারা, এর কোনোটাই আমাদের মালিকানায় নেই, আমাদের হাতে রাখা হয়েছে মাত্র। এর শোকর মানে বারবার এর কাছে ফিরে আসা, এ অনুযায়ী আমল করা, আর একে তর্কে জেতার হাতিয়ার হতে না দেওয়া। ১৭:৮৭ আয়াতের ভাষায়, নবী ﷺ তাঁর কাছে ওয়াহী করা কিতাব ধরে রেখেছিলেন তাঁর রবের রহমত হিসেবে। আজ যার কাছে এর সামান্যটুকুও আছে, তার জন্যও এর চেয়ে ভালো নাম নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "17:90": {
     "sections": [
       {
