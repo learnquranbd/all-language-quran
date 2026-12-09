@@ -50291,6 +50291,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A warning does its work only in the one who takes it to heart; when you hear of another's ruin, look first at your own course, not at their fault.",
     "lessonBn": "সতর্কবাণী কাজ করে কেবল তার ভেতরে, যে তা মনে গেঁথে নেয়। অন্যের ধ্বংসের কথা শুনলে আগে নিজের পথের দিকে তাকান, তাদের দোষের দিকে নয়।"
+  },
+  "26:191": {
+    "reflectionEn": "Seven stories, seven messengers, and in each most of the people refused. Every story in this surah closes on the same two lines, and here they sound for the last time: and indeed your Lord, He is the Mighty, the Merciful. The people of the thicket dared their messenger to bring the sky down on them, and they met the might. This telling does not even say who was saved; elsewhere the Qur'an says Shu'ayb and those who believed with him were rescued by a mercy from God. Yet the last word of every story here is the Merciful. So I ask what I carry away from stories of ruin: fear alone, or the door that stays open to whoever turns back?",
+    "reflectionBn": "সাতটি কাহিনি, সাতজন রাসূল, আর প্রতিবারই কওমের অধিকাংশ মুখ ফিরিয়ে নিয়েছে। এ সূরার প্রতিটি কাহিনি শেষ হয় একই দুটি বাক্যে, আর এখানে সেগুলো শেষবারের মতো শোনা যায়: আর নিশ্চয় তোমার রব, তিনিই মহাপরাক্রমশালী, পরম দয়ালু। আইকাবাসীরা তাদের রাসূলকে চ্যালেঞ্জ করেছিল, পারলে আকাশ ভেঙে আমাদের উপর ফেলো। তারা মুখোমুখি হলো তাঁর প্রতাপের। এখানকার বর্ণনায় কে বাঁচল, সে কথা পর্যন্ত নেই। কুরআন অন্য জায়গায় বলেছে, শু‘আয়ব (আঃ) আর তাঁর সঙ্গে যারা ঈমান এনেছিল, তাদের আল্লাহ বাঁচিয়েছিলেন নিজের রহমতে। তবু এখানে প্রতিটি কাহিনির শেষ শব্দ হলো পরম দয়ালু। তাই নিজেকে জিজ্ঞেস করি, ধ্বংসের কাহিনি থেকে আমি কী নিয়ে ফিরি? শুধু ভয়, নাকি সেই দরজা, যা ফিরে আসা যে কারও জন্য খোলা থাকে?",
+    "pointsEn": [
+      "When I read of a people destroyed, do I look for someone else who fits the story, or for what in me resembles theirs?",
+      "Which good thing in my life today have I received without once seeing it as a trace of His mercy?",
+      "Have I heard a warning so many times that, like most of those who saw the sign, I no longer let it reach me?",
+      "What am I putting off turning back from, as though the door open to me now will always stay open?",
+      "Do I hold both names together, or keep the one that suits my mood and quietly drop the other?"
+    ],
+    "pointsBn": [
+      "কোনো জাতির ধ্বংসের কথা পড়লে আমি কি অন্য কাউকে খুঁজি, যার সঙ্গে কাহিনিটা মেলে? নাকি খুঁজি আমার ভেতরের সেই জিনিস, যা তাদের সঙ্গে মেলে?",
+      "আজ আমার জীবনে এমন কোন নিয়ামত আছে, যা পেয়েছি অথচ একবারও তাঁর রহমতের চিহ্ন বলে দেখিনি?",
+      "কোনো সতর্কবাণী কি এতবার শুনেছি যে, নিদর্শন দেখেও যারা ঈমান আনেনি তাদের অধিকাংশের মতো আমিও আর সেটাকে মনে পৌঁছাতে দিই না?",
+      "কোন কাজ থেকে ফিরে আসা আমি পিছিয়ে রাখছি, যেন আজ যে দরজা খোলা, তা চিরকাল খোলাই থাকবে?",
+      "আমি কি দুটি নামই একসঙ্গে ধরে রাখি? নাকি মেজাজের সঙ্গে যেটা মেলে সেটা রাখি, আর অন্যটা চুপচাপ ফেলে দিই?"
+    ],
+    "lessonEn": "Every story of ruin in this surah closes on His mercy. Read such stories as a warning to yourself, never as a verdict on others, and turn back while the door is open.",
+    "lessonBn": "এ সূরায় ধ্বংসের প্রতিটি কাহিনি শেষ হয় তাঁর রহমতের নামে। এমন কাহিনি নিজের জন্য সতর্কবাণী হিসেবে পড়ুন, অন্যের উপর রায় হিসেবে কখনো নয়, আর দরজা খোলা থাকতেই ফিরে আসুন।"
   }
 };
 

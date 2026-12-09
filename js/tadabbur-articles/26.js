@@ -13199,6 +13199,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:191": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Eighth and Final Refrain",
+          "bn": "আট বারের শেষ ধুয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-inna rabbaka la-huwa al-'azizu ar-rahim: and indeed your Lord, He is the Mighty, the Merciful. These five Arabic words stand in eight places in Surat ash-Shu'ara', at 26:9, 26:68, 26:104, 26:122, 26:140, 26:159, 26:175 and here, and this is the last of them. At 26:9 they sound before any story has begun, and the article on that verse takes up how they sound there. Each of the seven later times, they close the story of one messenger and his people. Here they close the seventh: Shu'ayb (AS) and the people of the thicket.",
+            "bn": "ওয়া ইন্না রাব্বাকা লাহুওয়াল আযীযুর রাহীম: আর নিশ্চয় তোমার রব, তিনিই মহাপরাক্রমশালী, পরম দয়ালু। আরবিতে পাঁচ শব্দের এই বাক্য সূরা আশ-শু‘আরায় আছে আটটি জায়গায়: ২৬:৯, ২৬:৬৮, ২৬:১০৪, ২৬:১২২, ২৬:১৪০, ২৬:১৫৯, ২৬:১৭৫, আর এখানে। এটিই শেষবার। ২৬:৯ আয়াতে বাক্যটি আসে কোনো কাহিনি শুরু হওয়ার আগেই, সেখানে এর সুর কেমন, তা ওই আয়াতের প্রবন্ধে আলোচিত হয়েছে। পরের সাতটি জায়গার প্রতিটিতে বাক্যটি একজন রাসূল ও তাঁর কওমের কাহিনির ইতি টানে। এখানে ইতি টানছে সপ্তম কাহিনির: শু‘আয়ব (আঃ) আর আইকাবাসীদের কাহিনি।"
+          },
+          {
+            "en": "That story ran from 26:176, where the people of the thicket denied the messengers, to 26:189, where the punishment of the day of the canopy seized them. Then came the line that stands before the refrain every time: indeed in that is a sign, but most of them were not believers (26:190). Then this verse. Straight after it, the surah turns away from the nations of the past: and indeed it is the revelation of the Lord of the worlds (26:192). From there the speech is about the Qur'an itself, how it came down and on whose heart.",
+            "bn": "কাহিনিটা শুরু হয়েছিল ২৬:১৭৬ আয়াতে, যেখানে আইকাবাসীরা রাসূলদের মিথ্যাবাদী বলল। শেষ হয়েছে ২৬:১৮৯ আয়াতে, যেখানে মেঘাচ্ছন্ন দিনের শাস্তি তাদের পাকড়াও করল। তারপর এল সেই বাক্য, যা প্রতিবার এই ধুয়ার ঠিক আগে থাকে: এতে অবশ্যই নিদর্শন আছে, কিন্তু তাদের অধিকাংশ ঈমান আনেনি (২৬:১৯০)। তারপর এই আয়াত। এর ঠিক পরেই সূরাটি অতীতের জাতিগুলোর কথা ছেড়ে দেয়: আর নিশ্চয় এ জগতসমূহের রবের নাযিল করা বাণী (২৬:১৯২)। সেখান থেকে কথা চলে কুরআনকে নিয়ে, তা কীভাবে নাযিল হলো আর কার হৃদয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Most Did Not Believe",
+          "bn": "অধিকাংশ ঈমান না আনার পর"
+        },
+        "p": [
+          {
+            "en": "The two verses travel together. In all eight places, the report that most did not believe is followed at once by wa-inna rabbaka, and indeed your Lord. Ibn Kathir, in the English abridgement, quotes 26:190 and 26:191 as one unit and glosses them in a single line: He is All-Mighty in His punishment of the disbelievers, and Most Merciful towards His believing servants. His Arabic tafsir gives the same two clauses on this verse: al-'aziz in His vengeance on the disbelievers, ar-rahim to His believing servants. Nothing in either version is tied to the thicket alone; the same line would fit any of the eight places.",
+            "bn": "দুটি আয়াত একসঙ্গে চলে। আটটি জায়গার প্রতিটিতে, অধিকাংশ ঈমান আনেনি, এ কথার পরপরই আসে ওয়া ইন্না রাব্বাকা, আর নিশ্চয় তোমার রব। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ২৬:১৯০ ও ২৬:১৯১ একটি অংশ হিসেবে একসঙ্গে উদ্ধৃত করে এক লাইনে ব্যাখ্যা দেয়: কাফিরদের শাস্তি দেওয়ায় তিনি মহাপরাক্রমশালী, আর তাঁর মুমিন বান্দাদের প্রতি পরম দয়ালু। এ আয়াতে তাঁর আরবি তাফসীরেও একই দুটি কথা: কাফিরদের থেকে প্রতিশোধ নেওয়ায় তিনি আযীয, তাঁর মুমিন বান্দাদের প্রতি তিনি রাহীম। দুটির কোনোটিই শুধু আইকার ঘটনার সঙ্গে বাঁধা নয়, একই কথা আটটি জায়গার যেকোনোটিতে খাটে।"
+          },
+          {
+            "en": "Notice what the verse does not do. It does not go back to the people who refused; the line before has already recorded them. It turns to the listener and to his Lord. At-Tabari writes the listener's name into his gloss: and indeed your Lord, O Muhammad. Al-Muyassar does the same with O Messenger. So the words reach the Prophet ﷺ at the end of seven stories in which most of each people turned away, and what they hand him is not a report on those people but a description of his Lord.",
+            "bn": "খেয়াল করুন, আয়াতটি কী করে না। যারা মুখ ফিরিয়ে নিয়েছিল, তাদের কাছে সে আর ফেরে না, তাদের কথা আগের বাক্যেই লেখা হয়ে গেছে। আয়াতটি ফেরে শ্রোতার দিকে, আর তাঁর রবের দিকে। তাবারী শ্রোতার নাম নিজের ব্যাখ্যার ভেতরেই বসিয়ে দেন: আর নিশ্চয় তোমার রব, হে মুহাম্মাদ। মুয়াসসারও একই কাজ করে, হে রাসূল বলে। ফলে সাতটি কাহিনির শেষে কথাগুলো পৌঁছায় নবী ﷺ-এর কাছে, যে কাহিনিগুলোর প্রতিটিতে কওমের অধিকাংশ মুখ ফিরিয়েছে। আর কথাগুলো তাঁর হাতে তুলে দেয় ওই লোকদের খবর নয়, তাঁর রবের পরিচয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Glosses Side by Side",
+          "bn": "পাশাপাশি চারটি ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Four of the commentaries fetched for this verse give it a short gloss, and all four aim the might at the same target: His enemies, or the disbelievers. At-Tabari: Mighty in His vengeance on those of His enemies on whom He took vengeance, Merciful to whoever of His creation repents and turns back to His obedience. Al-Muyassar's first clause is at-Tabari's, word for word; its second is its own: Merciful to His servants who single Him out, al-muwahhidin. Al-Qurtubi: the Unassailable, al-mani', who takes vengeance on His enemies, merciful to His friends, His awliya'. That line is his whole comment on the verse.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর চারটি সংক্ষেপে ব্যাখ্যা দেয়, আর চারটিই প্রতাপকে তাক করে একই দিকে: তাঁর শত্রু, বা কাফির। তাবারী বলেন: তাঁর শত্রুদের মধ্যে যাদের থেকে তিনি প্রতিশোধ নিয়েছেন, তাদের উপর প্রতিশোধে তিনি মহাপরাক্রমশালী। আর তাঁর সৃষ্টির যে-ই তওবা করে তাঁর আনুগত্যে ফিরে আসে, তার প্রতি পরম দয়ালু। মুয়াসসারের প্রথম অংশ হুবহু তাবারীর কথা। দ্বিতীয় অংশ তার নিজের: যে বান্দারা তাঁকে এক বলে মানে, সেই মুওয়াহহিদদের প্রতি তিনি দয়ালু। কুরতুবী বলেন: তিনি আল-মানি‘, কেউ তাঁকে ছুঁতে পারে না, তিনি শত্রুদের থেকে প্রতিশোধ নেন, আর তাঁর আওলিয়া, তাঁর বন্ধুদের প্রতি দয়ালু। এ আয়াতে তাঁর পুরো মন্তব্য এটুকুই।"
+          },
+          {
+            "en": "Al-Baghawi repeats the verse and adds nothing to it. Ibn Kathir's line has already been given: vengeance on the disbelievers, mercy to His believing servants. Set side by side, the four glosses describe the people of the mercy in four ways. They are His believing servants, for Ibn Kathir; whoever repents and turns back, for at-Tabari; those who single Him out, for al-Muyassar; His friends, for al-Qurtubi. Whether at-Tabari's wording leaves the door open to the deniers themselves is a question the article on 26:120 sets out, and it is not repeated here.",
+            "bn": "বাগাভী শুধু আয়াতটি আবার লেখেন, কিছু যোগ করেন না। ইবন কাসীরের কথা আগেই এসেছে: কাফিরদের উপর প্রতিশোধ, মুমিন বান্দাদের প্রতি রহমত। চারটি ব্যাখ্যা পাশাপাশি রাখলে দেখা যায়, রহমত যাদের কাছে পৌঁছায়, তাদের চারভাবে চেনানো হয়েছে। ইবন কাসীরের কাছে তারা তাঁর মুমিন বান্দা। তাবারীর কাছে, যে তওবা করে ফিরে আসে। মুয়াসসারের কাছে, যারা তাঁকে এক বলে মানে। কুরতুবীর কাছে, তাঁর বন্ধুরা। তাবারীর কথায় অস্বীকারকারীদের জন্যও দরজা খোলা থাকে কি না, সে প্রশ্ন ২৬:১২০ আয়াতের প্রবন্ধে আলোচিত হয়েছে। এখানে তার পুনরাবৃত্তি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beyond Anyone's Reach",
+          "bn": "কারও নাগালের বাইরে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does something different on this verse. He does not start from the story; he starts from the names. Al-'Aziz, he says, is He who by His power is beyond anyone's reach, imtana'a bi-qudratihi 'an idraki ahad, and who has subdued every creature. The verb he chooses, imtana'a, comes from the root m-n-', the same root as al-Qurtubi's word al-mani', the Unassailable. Two commentators, explaining the same name in the same place, reach for the same root: might as being out of every creature's reach.",
+            "bn": "এ আয়াতে সা'দী একটু ভিন্ন পথে চলেন। তিনি কাহিনি থেকে শুরু করেন না, শুরু করেন নাম দুটি থেকে। তাঁর ভাষায়, আল-আযীয তিনি, যিনি নিজের কুদরতের জোরে সবার নাগালের বাইরে, ইমতানা‘আ বিকুদরাতিহী ‘আন ইদরাকি আহাদ, আর যিনি প্রতিটি সৃষ্টিকে বশ করে রেখেছেন। তাঁর বেছে নেওয়া ক্রিয়া ইমতানা‘আ এসেছে ম-ন-‘ ধাতু থেকে। কুরতুবীর শব্দ আল-মানি‘ও এই ধাতুরই। একই জায়গায় একই নাম বোঝাতে গিয়ে দুজন মুফাসসির হাত বাড়ান একই ধাতুর দিকে: প্রতাপ মানে কোনো সৃষ্টির নাগাল না পাওয়া।"
+          },
+          {
+            "en": "Read after this story, the gloss carries weight. The people of the thicket called their messenger bewitched, a man like themselves and a liar, and dared him to bring fragments of the sky down on them (26:185 to 26:187). The articles on 26:186 and 26:188 take up the charge and his answer. What as-Sa'di's definition adds is the other side of the scene. Whatever they said and whatever they dared, the Lord they were defying was out of reach of all of it, and each of them was His creature.",
+            "bn": "এই কাহিনির পরে পড়লে ব্যাখ্যাটির ভার বাড়ে। আইকাবাসীরা তাদের রাসূলকে বলেছিল যাদুগ্রস্ত, তাদেরই মতো একজন মানুষ, মিথ্যাবাদী। চ্যালেঞ্জ দিয়েছিল, পারলে আকাশের টুকরো আমাদের উপর ফেলো (২৬:১৮৫ থেকে ২৬:১৮৭)। সেই অভিযোগ আর তাঁর জবাব নিয়ে আলোচনা আছে ২৬:১৮৬ ও ২৬:১৮৮ আয়াতের প্রবন্ধে। সা'দীর সংজ্ঞা দৃশ্যটির অন্য দিকটা দেখায়। তারা যা-ই বলুক, যত চ্যালেঞ্জই দিক, যে রবকে তারা অমান্য করছিল, তিনি এসবের নাগালের বাইরে। আর তাদের প্রত্যেকেই ছিল তাঁরই সৃষ্টি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Older Than the Story",
+          "bn": "কাহিনির চেয়েও পুরোনো রহমত"
+        },
+        "p": [
+          {
+            "en": "His gloss on ar-Rahim reaches wider still. Ar-Rahim, he says, is He whose attribute, wasf, is mercy; and among the effects of that mercy, its athar, is every good thing in this world and the next, from the moment Allah brought the world into being to what has no end. The distinction is careful. Mercy is what He is described by. The good things are its traces, and they run from the first moment of creation onward without a final day. Each of them comes from the same source.",
+            "bn": "রাহীম নামের ব্যাখ্যায় সা'দী আরও বড় পরিসরে যান। তিনি বলেন, আর-রাহীম তিনি, রহমত যাঁর গুণ, যাঁর ওয়াসফ। আর সেই রহমতের আসার, তার চিহ্নগুলোর মধ্যে আছে দুনিয়া ও আখিরাতের সব কল্যাণ, যেদিন আল্লাহ জগৎ সৃষ্টি করলেন সেদিন থেকে, যার কোনো শেষ নেই। পার্থক্যটা সূক্ষ্ম। রহমত তাঁর গুণ, তাঁকে এ গুণেই চেনা যায়। আর কল্যাণগুলো সেই গুণের ছাপ। সৃষ্টির প্রথম মুহূর্ত থেকে সেগুলো চলছে, থামার কোনো দিন নেই। সবগুলোর উৎস একই।"
+          },
+          {
+            "en": "Only then does as-Sa'di turn to what the story showed: of His might is that He destroyed His enemies when they denied His messengers, and of His mercy, that He saved His friends and those of the believers who followed them. His sentence speaks in plurals, enemies, messengers, friends, and so it fits every story the surah has told, not this last one alone. In his order, the destruction and the rescue come after the names. They are instances of them, and the mercy he describes began before the thicket and has no end after it.",
+            "bn": "এরপরই সা'দী ফেরেন কাহিনিটা যা দেখাল সেদিকে। তাঁর প্রতাপের একটি দিক হলো, শত্রুরা যখন তাঁর রাসূলদের অস্বীকার করল, তিনি তাদের ধ্বংস করলেন। আর তাঁর রহমতের একটি দিক হলো, তিনি তাঁর বন্ধুদের আর তাঁদের অনুসারী মুমিনদের বাঁচালেন। বাক্যটি বহুবচনে: শত্রুরা, রাসূলগণ, বন্ধুরা। তাই তা খাটে সূরার প্রতিটি কাহিনিতে, শুধু এই শেষটিতে নয়। তাঁর সাজানো ক্রমে ধ্বংস আর উদ্ধার আসে নাম দুটির পরে, নামেরই দৃষ্টান্ত হয়ে। আর যে রহমতের কথা তিনি বলেন, তা আইকার ঘটনার আগেই শুরু, পরেও তার শেষ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rescue Told Elsewhere",
+          "bn": "যে উদ্ধারের কথা অন্যত্র"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's rescue fills a silence in this telling. In ash-Shu'ara', three of the stories name a rescue outright: Musa (AS) and all who were with him (26:65), Nuh (AS) and those with him in the laden ark (26:119), Lut (AS) and his household (26:170). The stories of Hud (AS), Salih (AS) and Shu'ayb (AS) end without any. The thicket's story goes from the dare to the punishment, from 26:187 to 26:189, and says nothing of who came out alive. The last thing it says of that people is that the punishment of a great day seized them; after that come only the line about the sign and this refrain.",
+            "bn": "এখানকার বর্ণনায় যে কথাটা চুপ করে আছে, সা'দীর উল্লেখ করা উদ্ধার সেই ফাঁকটা ভরে দেয়। সূরা আশ-শু‘আরার তিনটি কাহিনিতে উদ্ধারের কথা সরাসরি আছে: মূসা (আঃ) ও তাঁর সঙ্গের সবাই (২৬:৬৫), নূহ (আঃ) ও বোঝাই নৌকায় তাঁর সঙ্গীরা (২৬:১১৯), লূত (আঃ) ও তাঁর পরিবার (২৬:১৭০)। হূদ (আঃ), সালিহ (আঃ) আর শু‘আয়ব (আঃ)-এর কাহিনি শেষ হয় উদ্ধারের কোনো উল্লেখ ছাড়াই। আইকাবাসীদের কাহিনি চ্যালেঞ্জ থেকে সোজা চলে যায় শাস্তিতে, ২৬:১৮৭ থেকে ২৬:১৮৯ পর্যন্ত। কে প্রাণে বাঁচল, সে কথা সেখানে নেই। ওই কওম সম্পর্কে এখানে শেষ কথা হলো, এক মহা দিনের শাস্তি তাদের পাকড়াও করল। তারপর আছে শুধু নিদর্শনের বাক্যটি আর এই ধুয়া।"
+          },
+          {
+            "en": "Ibn Kathir, in the English abridgement on this passage, counts the end of this people as told in three places in the Qur'an: in al-A'raf, in Hud, and here. Whether the people of the thicket and Madyan were the same people is set out in the article on 26:176. Surah Hud's account says what this one leaves unsaid: and when Our command came, We saved Shu'ayb and those who believed with him, by mercy from Us (11:94). The rescue there is called rahma, from the same root as ar-Rahim, the word on which this verse ends.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই অংশের আলোচনায় বলে, এই কওমের পরিণতির কথা কুরআনে এসেছে তিনটি জায়গায়: সূরা আল-আ‘রাফে, সূরা হূদে, আর এখানে। আইকাবাসী আর মাদইয়ান একই কওম ছিল কি না, তা ২৬:১৭৬ আয়াতের প্রবন্ধে আলোচিত হয়েছে। এখানে যা বলা হয়নি, সূরা হূদের বর্ণনা তা বলে: আর যখন আমার হুকুম এল, আমি শু‘আয়বকে আর তার সঙ্গে যারা ঈমান এনেছিল তাদের বাঁচালাম, আমার পক্ষ থেকে রহমতে (১১:৯৪)। সেখানে উদ্ধারকে বলা হয়েছে রাহমা, আর এ শব্দ আর-রাহীমের একই ধাতু থেকে, যে শব্দে এই আয়াত শেষ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Each Story Ends On",
+          "bn": "প্রতিটি কাহিনির শেষ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Something can be seen in the shape of the surah itself. Each of the seven stories closes on the same final word, ar-rahim, the Merciful, including those that end in a drowning, in a punishment that seized them, in a rain on those who had been warned, or in the day of the canopy. The surah does not comment on this, and no commentary fetched for this verse remarks on it, so it is offered here as an observation and no more. Still, a reader who has followed story after story of refusal hears that word last, every time.",
+            "bn": "সূরাটির গড়নেই একটা জিনিস চোখে পড়ে। সাতটি কাহিনির প্রতিটি শেষ হয় একই শব্দে: আর-রাহীম, পরম দয়ালু। যে কাহিনিগুলোর শেষে ডুবে মরা, শাস্তির পাকড়াও, সতর্ক করা লোকদের উপর বর্ষণ কিংবা মেঘাচ্ছন্ন দিন, সেগুলোও এর বাইরে নয়। সূরা নিজে এ নিয়ে কিছু বলে না। এ আয়াতের জন্য আনা কোনো তাফসীরও বিষয়টি উল্লেখ করে না। তাই এটি এখানে শুধু একটি পর্যবেক্ষণ, এর বেশি কিছু নয়। তবু যে পাঠক একের পর এক প্রত্যাখ্যানের কাহিনি পড়ে এসেছেন, প্রতিবার সবশেষে তিনি শোনেন এই শব্দটিই।"
+          },
+          {
+            "en": "That word does not soften the might, which has just been shown, and it does not undo the punishment. The two names stay a pair, and the order holds each time: the Mighty first, then the Merciful. For the believers in each story, as as-Sa'di reads the names, the mercy was their rescue. For the reader who comes to the stories later, the order can serve as a reminder of where they leave him: warned by what the might did, and turned toward the mercy that is still on offer.",
+            "bn": "এ শব্দ প্রতাপকে নরম করে না, যে প্রতাপ এইমাত্র দেখা গেল। শাস্তিকেও মুছে দেয় না। নাম দুটি জোড়া হয়েই থাকে, আর ক্রমটা প্রতিবার একই: আগে মহাপরাক্রমশালী, তারপর পরম দয়ালু। সা'দী নাম দুটি যেভাবে পড়েন, সে অনুযায়ী প্রতিটি কাহিনির মুমিনদের জন্য রহমত ছিল তাদের উদ্ধার। আর যে পাঠক পরে কাহিনিগুলোর কাছে আসেন, তাঁর জন্য ক্রমটা মনে করিয়ে দিতে পারে, কাহিনিগুলো তাঁকে কোথায় রেখে যায়: প্রতাপ যা করেছে তা দেখে সতর্ক, আর এখনো খোলা রহমতের দিকে মুখ ফেরানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Ours to Wield",
+          "bn": "এ প্রতাপ আমাদের হাতে নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse closes the story of a people the text says were destroyed, and its commentators speak of enemies and friends, of disbelievers and believing servants. The verse describes what the text describes: Allah's dealing with those who denied His messengers in the past. It licenses nothing against any living person or community. The might it names is His. Al-Qurtubi calls Him the Unassailable who takes vengeance, and that vengeance is not ours to borrow, to claim or to carry out in His name.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন এক কওমের কাহিনির ইতি টানে, যাদের ধ্বংসের কথা কুরআন নিজেই বলেছে। আর এর মুফাসসিরগণ কথা বলেন শত্রু ও বন্ধু নিয়ে, কাফির ও মুমিন বান্দা নিয়ে। আয়াতটি তা-ই বর্ণনা করে, যা কুরআনের বর্ণনায় আছে: অতীতে যারা তাঁর রাসূলদের অস্বীকার করেছিল, তাদের সঙ্গে আল্লাহর আচরণ। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এখানে যে প্রতাপের কথা, তা তাঁর। কুরতুবী তাঁকে বলেন অপরাজেয়, যিনি প্রতিশোধ নেন। সেই প্রতিশোধ ধার করা, নিজের বলে দাবি করা বা তাঁর নামে কার্যকর করার অধিকার আমাদের নেই।"
+          },
+          {
+            "en": "Nor is any disaster today to be read as a verdict. A heatwave, a storm or a flood that strikes a town tells no one that its people were His enemies; the article on 26:189 says the same about heat. Who is His friend and who is not, He alone knows. As for narrations: none of the commentaries fetched for this verse attaches a hadith to it, so the weight rests on the verse itself and on the glosses of those who explained it.",
+            "bn": "আজকের কোনো দুর্যোগকেও রায় হিসেবে পড়া চলে না। কোনো শহরে তাপপ্রবাহ, ঝড় বা বন্যা এলে তা কাউকে জানিয়ে দেয় না যে সেখানকার লোকেরা তাঁর শত্রু ছিল। ২৬:১৮৯ আয়াতের প্রবন্ধও তাপের ব্যাপারে একই কথা বলে। কে তাঁর বন্ধু আর কে নয়, তা একমাত্র তিনিই জানেন। আর হাদীসের কথা: এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই ভার থাকে আয়াতের উপর, আর যাঁরা তা ব্যাখ্যা করেছেন তাঁদের কথার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Refrain to Reliance",
+          "bn": "ধুয়া থেকে ভরসায়"
+        },
+        "p": [
+          {
+            "en": "The refrain is not heard again after this verse. But the two names come back once more, at 26:217, in a new form: and rely on the Mighty, the Merciful. What the surah stated in eight verses as a fact about the Lord becomes an instruction to the Prophet ﷺ: lean on Him. The article on 26:216 takes up that verse. Here it is enough to notice the movement, from hearing who He is at the close of story after story, to resting on Him.",
+            "bn": "এই আয়াতের পর ধুয়াটি আর শোনা যায় না। তবে নাম দুটি আরেকবার ফিরে আসে, ২৬:২১৭ আয়াতে, নতুন রূপে: আর ভরসা করো মহাপরাক্রমশালী, পরম দয়ালুর উপর। যে কথা সূরাটি আটটি আয়াতে রব সম্পর্কে এক সত্য হিসেবে বলেছে, তা এবার নবী ﷺ-এর প্রতি নির্দেশ হয়ে আসে: তাঁর উপর ভর দাও। সে আয়াত নিয়ে আলোচনা আছে ২৬:২১৬ আয়াতের প্রবন্ধে। এখানে শুধু গতিটা লক্ষ করাই যথেষ্ট: কাহিনির পর কাহিনির শেষে তিনি কে, তা শোনা থেকে তাঁর উপর ভর দেওয়া পর্যন্ত।"
+          },
+          {
+            "en": "A reader can carry the verse the same way. As-Sa'di's gloss gives a way to look at a day: every good thing in it is a trace of His mercy, whose effects run from the moment Allah brought the world into being, with no end. At-Tabari's gives a way to look at a fault: the mercy reaches whoever repents and turns back to His obedience. Read like this, the stories of ruin are not lists of other people's names. They ask the reader to turn back while the door stands open.",
+            "bn": "পাঠকও আয়াতটি এভাবে সঙ্গে রাখতে পারেন। সা'দীর ব্যাখ্যা একটা দিনকে দেখার চোখ দেয়: তার প্রতিটি কল্যাণ তাঁর রহমতের ছাপ, যে রহমতের প্রভাব চলছে আল্লাহ যেদিন জগৎ সৃষ্টি করলেন সেদিন থেকে, আর তার শেষ নেই। তাবারীর ব্যাখ্যা দেয় নিজের ভুলকে দেখার চোখ: যে তওবা করে তাঁর আনুগত্যে ফিরে আসে, রহমত তার কাছে পৌঁছায়। এভাবে পড়লে ধ্বংসের কাহিনিগুলো অন্যদের নামের তালিকা নয়। সেগুলো পাঠককে ডাকে, দরজা খোলা থাকতেই ফিরে আসতে।"
+          }
+        ]
+      }
+    ]
+  },
   "26:193": {
     "sections": [
       {
