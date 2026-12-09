@@ -4559,6 +4559,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:60": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Hand Gives, the Heart Trembles",
+          "bn": "হাতে দান, বুকে কাঁপন"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina yu'tuna ma ataw wa-qulubuhum wajilatun annahum ila rabbihim raji'un: and those who give what they give while their hearts are fearful, because they will be returning to their Lord. It is the last of four short descriptions that begin at 23:57, each opening with alladhina, those who. The first three name something inward: fear of their Lord, belief in His signs, and refusing Him any partner. This verse turns outward to the hand that gives, and then at once turns back to the heart.",
+            "bn": "ওয়াল্লাযীনা ইউ'তূনা মা আতাও ওয়া কুলূবুহুম ওয়াজিলাতুন আন্নাহুম ইলা রাব্বিহিম রাজি'ঊন: আর যারা যা দেওয়ার তা দেয়, অথচ তাদের অন্তর ভীত থাকে, কারণ তারা তাদের রবের কাছে ফিরে যাবে। ২৩:৫৭ থেকে শুরু হওয়া চারটি ছোট বর্ণনার এটি শেষটি। প্রতিটির শুরু আল্লাযীনা দিয়ে, অর্থাৎ যারা। প্রথম তিনটি ভেতরের কথা বলে: রবের ভয়, তাঁর নিদর্শনে ঈমান, আর তাঁর সঙ্গে কাউকে শরিক না করা। এ আয়াত প্রথমে বাইরে তাকায়, দানের হাতের দিকে। তারপর সঙ্গে সঙ্গে ফিরে আসে অন্তরে।"
+          },
+          {
+            "en": "The sentence does not end here. Its completion comes in 23:61: ula'ika yusari'una fi al-khayrati wa-hum laha sabiqun, it is those who hasten to good deeds, and they outstrip others in them. So the trembling is not the last thing said about these people; the next verse names them by what they do while they tremble. And 23:55 and 23:56 had just described people who took wealth and children as proof of favour, so the contrast is deliberate.",
+            "bn": "বাক্যটি এখানে শেষ হয়নি। পূর্ণ হয়েছে ২৩:৬১ আয়াতে: উলা-ইকা ইউসারি'ঊনা ফিল খাইরাতি ওয়া হুম লাহা সাবিকূন, এরাই কল্যাণকাজে দ্রুত এগিয়ে যায়, আর তাতে তারা অন্যদের ছাড়িয়ে যায়। কাজেই এই কাঁপনই এদের সম্পর্কে শেষ কথা নয়। পরের আয়াত তাদের চেনায়, কাঁপতে কাঁপতেও তারা কী করে, তা দিয়ে। আর ঠিক আগে ২৩:৫৫ ও ২৩:৫৬ আয়াতে এসেছে এমন লোকদের কথা, যারা ধনসম্পদ আর সন্তানকে আল্লাহর অনুগ্রহের প্রমাণ ধরে নিয়েছিল। তাই বৈপরীত্যটা ইচ্ছাকৃত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zakat, Charity, or Every Deed",
+          "bn": "যাকাত, সদকা, নাকি সব নেক আমল"
+        },
+        "p": [
+          {
+            "en": "What is it that they give? At-Tabari reads the phrase narrowly: those who hand to the people entitled to a share of the sadaqa what Allah has made obligatory for them in their wealth, and so pay Allah's rights in their property to those they are owed to. He backs this with Ibn 'Umar, who explained the phrase in one word: zakat. Al-Baghawi widens it a little: they give what they give of zakat and of charity.",
+            "bn": "তারা আসলে কী দেয়? তাবারী কথাটা সংকীর্ণ অর্থে নেন। তাঁর ব্যাখ্যায় এরা সেই লোক, যারা নিজেদের সম্পদে আল্লাহ যা ফরজ করেছেন, তা সদকার হকদারদের হাতে তুলে দেয়। এভাবে সম্পদে আল্লাহর যে হক আছে, তা যার পাওনা তার কাছে পৌঁছে দেয়। এর সমর্থনে তিনি আনেন ইবন উমর (রাঃ)-এর ব্যাখ্যা, যিনি পুরো কথাটা একটিমাত্র শব্দে বুঝিয়েছেন: যাকাত। বাগাভী পরিধিটা একটু বাড়ান: তারা যাকাত ও সদকা থেকে যা দেওয়ার তা দেয়।"
+          },
+          {
+            "en": "Several early voices that at-Tabari relays speak of spending more broadly. Mujahid: the believer spends his wealth while his heart is fearful. Ibn 'Abbas, in a report through Ibn Jurayj: the believer spends his wealth and gives in charity, his heart fearful that he will return to his Lord. Ad-Dahhak: they spend what they spend. Ibn Zayd: they give, spend and give in charity while their hearts are fearful, guarding against Allah's anger and the Fire. Wealth is still the subject, but no longer only the obligatory share.",
+            "bn": "তাবারী আগের যুগের আরও কয়েকজনের কথা আনেন, যাঁরা খরচের কথা বলেছেন আরও খোলা অর্থে। মুজাহিদ বলেন: মুমিন নিজের সম্পদ খরচ করে, আর তার অন্তর ভীত থাকে। ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ) বলেন: মুমিন সম্পদ খরচ করে, সদকা দেয়, আর তার অন্তর ভয় পায় যে তাকে রবের কাছে ফিরতে হবে। দাহহাক বলেন: তারা যা খরচ করার তা খরচ করে। ইবন যায়দ বলেন: তারা দেয়, খরচ করে, সদকা করে, আর তাদের অন্তর ভীত থাকে আল্লাহর অসন্তোষ ও জাহান্নাম থেকে বাঁচার চিন্তায়। আলোচনা তখনো সম্পদ ঘিরেই, তবে শুধু ফরজ অংশে আটকে নেই।"
+          },
+          {
+            "en": "Others let the giving stand for every good act. Al-Hasan, in at-Tabari, says they do the righteous deeds they do; Qatada, they give what they give and do the good they do. As-Sa'di goes widest: all they were commanded and are able to do, of prayer, zakat, Hajj, charity and more. The Muyassar speaks of striving in good works, and Ma'arif al-Qur'an says that though the wording names alms, a hadith shows it takes in all good deeds. Al-Qurtubi relays al-Hasan: they give sincerity.",
+            "bn": "অন্যরা এই দেওয়াকে সব ধরনের নেক কাজের প্রতীক ধরেছেন। তাবারীর বর্ণনায় হাসান বসরী বলেন, তারা যে নেক আমল করার তা করে। কাতাদা বলেন, তারা যা দেওয়ার দেয়, আর যে ভালো কাজ করার করে। সা'দীর ব্যাখ্যা সবচেয়ে প্রশস্ত: যা করার আদেশ তাদের দেওয়া হয়েছে, সাধ্যমতো তার সবটাই, নামাজ, যাকাত, হজ, সদকা আর আরও অনেক কিছু। মুয়াসসার বলে নেক কাজে প্রাণপণ চেষ্টার কথা। মাআরিফুল কুরআনের মতে শব্দটা সদকার কথা বললেও একটি হাদীস দেখায় যে সব নেক আমলই এর আওতায় পড়ে। কুরতুবী হাসান বসরীর আরেকটি কথা আনেন: তারা দেয় ইখলাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Give, or Do: Two Readings",
+          "bn": "দেওয়া, নাকি করা: দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The commentators also record a second way of reading the words. The common reading is yu'tuna ma ataw, they give what they give. At-Tabari calls it the reading of the cities and the reading he himself follows, because the authoritative readers agree on it and it matches the script of the Muslims' copies of the Qur'an. Beside it stands ya'tuna ma ataw, from the verb of coming to a thing and doing it: they do what they do.",
+            "bn": "তাফসীরকারেরা শব্দগুলোর আরেক রকম পাঠও লিখে রেখেছেন। প্রচলিত পাঠ ইউ'তূনা মা আতাও, তারা যা দেওয়ার তা দেয়। তাবারী একে বলেন বিভিন্ন নগরের পাঠ, আর তিনি নিজেও এভাবেই পড়েন। কারণ নির্ভরযোগ্য কারীরা এতে একমত, আর মুসলমানদের মুসহাফের লিপির সঙ্গেও এটি মেলে। এর পাশে আছে ইয়া'তূনা মা আতাও। এর মূল ক্রিয়ার অর্থ কোনো কিছুর কাছে আসা, কোনো কাজ করে ফেলা। তখন অর্থ দাঁড়ায়: তারা যা করার তা করে।"
+          },
+          {
+            "en": "At-Tabari reports this reading from 'A'isha (RA). Abu Khalaf says he went in to her with 'Ubayd ibn 'Umayr, and 'Ubayd asked how this phrase should be read; she answered: ya'tuna ma ataw. At-Tabari adds that she seems to have understood it as those who do the good deeds they do while afraid of Allah. Al-Baghawi says only that it is reported from her. Al-Qurtubi names three who read it so, 'A'isha, Ibn 'Abbas and an-Nakha'i, and quotes an-Nahhas calling it the known reading of Ibn 'Abbas.",
+            "bn": "তাবারী এই পাঠ বর্ণনা করেন আয়েশা (রাঃ) থেকে। আবু খালাফ বলেন, তিনি উবাইদ ইবন উমাইরের সঙ্গে তাঁর কাছে গিয়েছিলেন। উবাইদ জিজ্ঞেস করলেন, এই শব্দটা কীভাবে পড়তে হবে? তিনি বললেন: ইয়া'তূনা মা আতাও। তাবারী যোগ করেন, মনে হয় তিনি এর অর্থ বুঝেছিলেন এভাবে: যারা যে নেক কাজ করার তা করে, আর আল্লাহকে ভয় করে। বাগাভী শুধু এটুকু বলেন যে কথাটা তাঁর থেকে বর্ণিত। কুরতুবী তিনজনের নাম দেন যাঁরা এভাবে পড়েছেন: আয়েশা (রাঃ), ইবন আব্বাস (রাঃ) ও নাখাঈ। আর নাহহাসের উক্তি আনেন যে এটাই ইবন আব্বাসের পরিচিত পাঠ।"
+          },
+          {
+            "en": "Al-Farra', as al-Qurtubi quotes him, adds a careful condition: if this reading is sound from 'A'isha, it does not go against the reading of the majority. Some Arabs wrote a hamza with an alif in every position, and on that way of writing the same script can carry both readings. At-Tabari chose the first for his own recitation; al-Farra' saw no clash. This article ranks neither. Both arrive at the same place: deeds done, and a heart that trembles over them.",
+            "bn": "কুরতুবী ফাররার একটি সতর্ক শর্তও উদ্ধৃত করেন: পাঠটি যদি আয়েশা (রাঃ) থেকে সহীহভাবে প্রমাণিত হয়, তবে তা অধিকাংশের পাঠের বিরোধী হবে না। আরবদের কেউ কেউ হামযা সব অবস্থায় আলিফ দিয়ে লিখত। সেই লেখার রীতিতে একই লিপি দুটো পাঠই ধারণ করতে পারে। তাবারী নিজের তিলাওয়াতের জন্য প্রথমটি বেছে নিয়েছেন। ফাররা কোনো বিরোধ দেখেননি। এই লেখা কোনোটিকে অন্যটির ওপরে রাখে না। দুই পাঠই পৌঁছায় একই জায়গায়: আমল করা হয়েছে, আর অন্তর তা নিয়ে কাঁপছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handed to the Recording Angels",
+          "bn": "লেখক ফেরেশতাদের হাতে সোপর্দ"
+        },
+        "p": [
+          {
+            "en": "On the common reading itself, al-Qurtubi records two interpretations. The first has already appeared: they give what they give of zakat and charity while their hearts are afraid. The second reads the giving another way: they hand over to the angels who write down the deeds of Allah's servants what they hand over, and their hearts are fearful. On this line the angels, the ones receiving, are left unnamed in the verse, because the meaning is clear enough without them.",
+            "bn": "প্রচলিত পাঠের মধ্যেই কুরতুবী দুটি ব্যাখ্যা উল্লেখ করেন। প্রথমটি আগেই এসেছে: তারা যাকাত ও সদকা থেকে যা দেওয়ার তা দেয়, আর তাদের অন্তর ভয়ে থাকে। দ্বিতীয়টি দেওয়ার কথাটা পড়ে ভিন্নভাবে। বান্দাদের আমল যে ফেরেশতারা লিখে রাখেন, তাদের হাতে এরা যা সোপর্দ করার তা সোপর্দ করে, আর তাদের অন্তর ভীত থাকে। এ ব্যাখ্যায় যাঁরা গ্রহণ করছেন, সেই ফেরেশতাদের নাম আয়াতে উহ্য রাখা হয়েছে, কারণ নাম না বললেও অর্থ পরিষ্কার।"
+          },
+          {
+            "en": "He compares the omission to 12:49, wa-fihi ya'sirun, and in it they will press, where what is pressed, sesame and grapes, goes unnamed because it is obvious. The discussion, which also explains how the spelling in the master copy can carry a long vowel standing in for the hamza, closes with the words: Ibn al-Anbari related it. Read this way, the verse pictures each day's deeds being delivered into the record, and the believer trembling as he lets them go, knowing he will meet them again.",
+            "bn": "এই উহ্য রাখার তুলনা তিনি দেন ১২:৪৯ আয়াতের সঙ্গে: ওয়া ফীহি ইয়া'সিরূন, আর সে বছর তারা নিংড়াবে। কী নিংড়াবে, তিল আর আঙুর, তা বলা হয়নি, কারণ সেটা স্পষ্ট। মূল মুসহাফের বানানে হামযার জায়গায় কীভাবে দীর্ঘ স্বর বসতে পারে, সেই ব্যাখ্যাও আছে এ আলোচনায়। আর আলোচনা শেষ হয় এই কথায়: ইবনুল আনবারী এটি বর্ণনা করেছেন। এভাবে পড়লে আয়াতে একটি ছবি ফুটে ওঠে। প্রতিদিনের আমল জমা পড়ছে আমলনামায়, আর মুমিন কাঁপা অন্তরে তা হাতছাড়া করছে, জেনে যে আবার এর মুখোমুখি হতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Daughter of as-Siddiq Asks",
+          "bn": "সিদ্দীক-কন্যার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "At-Tirmidhi records (Tirmidhi 3175): Narrated 'Abdur-Rahman bin [Sa'eed bin] Wahb - that is Al-Hamdani: that 'Aishah the wife of the Prophet (ﷺ) said: \"I asked about the Messenger of Allah (ﷺ) about this Ayah: And those who give that which they give with their hearts full of fear... (23:60)\" 'Aishah said: \"Are they those who drink Khamr and steal?\" He said: \"No, O daughter of As-Siddiq. They are those who fast, perform Salat, give charity while they fear that their Lord will not accept it from them: It is these who hasten to do good deeds, and they are the foremost of them (23:61).\"",
+            "bn": "তিরমিযী বর্ণনা করেন (তিরমিযী ৩১৭৫): আবদুর রহমান ইবন সাঈদ ইবন ওয়াহব আল-হামদানী থেকে বর্ণিত, নবী ﷺ-এর স্ত্রী আয়েশা (রাঃ) বলেন: আমি রাসূলুল্লাহ ﷺ-কে এই আয়াত সম্পর্কে জিজ্ঞেস করলাম: \"আর যারা যা দেওয়ার তা দেয়, অথচ তাদের অন্তর ভীত থাকে...\" (২৩:৬০)। আয়েশা (রাঃ) বললেন: \"এরা কি তারা, যারা মদ পান করে আর চুরি করে?\" তিনি বললেন: \"না, হে সিদ্দীকের কন্যা। এরা তারা, যারা রোজা রাখে, নামাজ পড়ে, সদকা দেয়, আর ভয় পায় যে তাদের রব তা তাদের থেকে কবুল করবেন না। এরাই কল্যাণকাজে দ্রুত এগিয়ে যায়, আর তাতে তারাই অগ্রগামী\" (২৩:৬১)। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "At-Tirmidhi gives no grading on the page fetched; he notes only that it is also related from 'Abd ar-Rahman ibn Sa'id through Abu Hazim from Abu Hurayra, from the Prophet ﷺ, in similar form. Ibn Majah (Ibn Majah 4198) has it through Malik ibn Mighwal, with no grading shown. Ibn Kathir names Ahmad, at-Tirmidhi and Ibn Abi Hatim; Ma'arif al-Qur'an adds Ibn Majah. At-Tabari gives several chained variants, and al-Baghawi one with his own chain.",
+            "bn": "যে পৃষ্ঠা দেখা হয়েছে, সেখানে তিরমিযী কোনো মান উল্লেখ করেননি। তিনি শুধু জানান, হাদীসটি আবদুর রহমান ইবন সাঈদ থেকে আবু হাযিম ও আবু হুরায়রা (রাঃ)-এর সূত্রে নবী ﷺ থেকেও কাছাকাছি শব্দে বর্ণিত হয়েছে। ইবন মাজাহ (ইবন মাজাহ ৪১৯৮) এটি এনেছেন মালিক ইবন মিগওয়ালের সূত্রে, সেখানেও কোনো মান উল্লেখ নেই। ইবন কাসীর আহমাদ, তিরমিযী ও ইবন আবী হাতিমের নাম নেন, আর মাআরিফুল কুরআন এর সঙ্গে ইবন মাজাহ যোগ করে। তাবারী সনদসহ কয়েকটি ভিন্ন রূপ আনেন, আর বাগাভী একটি রূপ আনেন নিজের সনদে।"
+          },
+          {
+            "en": "The answer turns 'A'isha's guess inside out. She supposed the fearful hearts belonged to people afraid because of grave sins. The reply places the fear in people of worship: fasting, prayer, charity, and a fear that none of it will be accepted. Ibn Kathir files this under apprehension and taking care: they fear they may have fallen short in meeting the conditions of what they gave. Ma'arif al-Qur'an speaks of a lapse on their part that might keep their deeds from being accepted by Allah.",
+            "bn": "উত্তরটি আয়েশা (রাঃ)-এর অনুমানকে উল্টে দেয়। তিনি ভেবেছিলেন, এই ভীত অন্তর বুঝি বড় গুনাহের কারণে ভয় পাওয়া লোকদের। উত্তর সেই ভয়কে বসিয়ে দেয় ইবাদতকারীদের ভেতরে: রোজা, নামাজ, সদকা, আর তার পরও এ ভয় যে এর কিছুই হয়তো কবুল হবে না। ইবন কাসীর একে রাখেন আশঙ্কা ও সাবধানতার পর্যায়ে। তাদের ভয়, দানের শর্ত পূরণে হয়তো কোথাও কমতি রয়ে গেছে। মাআরিফুল কুরআন বলে, তাদের ভয় এই যে নিজেদের কোনো ত্রুটির কারণে আমলগুলো হয়তো আল্লাহর কাছে কবুল হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Because the Road Leads Back",
+          "bn": "পথটা যে তাঁর কাছেই ফেরে"
+        },
+        "p": [
+          {
+            "en": "The last clause, annahum ila rabbihim raji'un, gives the reason for the fear. At-Tabari explains the grammar: the sense is that their hearts are fearful of their returning, and when the preposition min dropped out, the clause joined directly to what precedes; some, he notes, held that it still stands as though the preposition were there. Al-Qurtubi glosses it as because they will return. Al-Baghawi: because they are certain they will return to Allah.",
+            "bn": "শেষ অংশ আন্নাহুম ইলা রাব্বিহিম রাজি'ঊন ভয়ের কারণ জানিয়ে দেয়। তাবারী এর ব্যাকরণ বুঝিয়ে বলেন। অর্থ হলো, তাদের অন্তর ফিরে যাওয়ার কথায় ভীত। মাঝখান থেকে মিন অব্যয়টি বাদ পড়ায় বাক্যাংশটি আগের অংশের সঙ্গে সরাসরি জুড়ে গেছে। তিনি এও জানান, কারও কারও মতে অব্যয়টি চোখে না পড়লেও তার প্রভাব রয়ে গেছে। কুরতুবীর ব্যাখ্যায় এর মানে: কারণ তারা ফিরে যাবে। বাগাভী বলেন: কারণ তারা নিশ্চিত জানে যে আল্লাহর কাছে তাদের ফিরে যেতে হবে।"
+          },
+          {
+            "en": "What exactly do they fear at that return? At-Tabari: that what they did will not save them from Allah's punishment. Ibn Kathir: that it will not be accepted, because they may have fallen short. As-Sa'di places the fear at the moment their deeds are laid before Him and they stand in His presence, and he names its root: they know their Lord and what He deserves of every kind of worship. The Muyassar joins acceptance and rescue together, at the time they return to Him for the reckoning.",
+            "bn": "ফিরে যাওয়ার সময় তারা ঠিক কী নিয়ে ভয় পায়? তাবারী বলেন: তারা যা করেছে, তা তাদের আল্লাহর আযাব থেকে বাঁচাতে পারবে না। ইবন কাসীর বলেন: তা কবুল হবে না, কারণ কোথাও কমতি থেকে যেতে পারে। সা'দী ভয়টাকে রাখেন সেই মুহূর্তে, যখন তাদের আমল তাঁর সামনে পেশ করা হবে আর তারা তাঁর সামনে দাঁড়াবে। এর শিকড়ও তিনি দেখান: তারা নিজেদের রবকে চেনে, আর জানে সব ধরনের ইবাদতের কতটা হক তাঁর প্রাপ্য। মুয়াসসার কবুল হওয়া আর রক্ষা পাওয়া, দুটোকে একসঙ্গে বলে, হিসাবের জন্য যখন তারা তাঁর কাছে ফিরবে।"
+          },
+          {
+            "en": "Al-Qurtubi reads the clause as a pointer to how a life ends: the God-fearing and the repentant fear the outcome and what they will meet after death. He cites Sahih al-Bukhari for it: deeds go by their endings. The entry fetched (Bukhari 6607) closes with the Prophet ﷺ saying: \"A man may do the deeds of the people of the Fire while in fact he is one of the people of Paradise, and he may do the deeds of the people of Paradise while in fact he belongs to the people of Fire, and verily, (the rewards of) the deeds are decided by the last actions (deeds)\".",
+            "bn": "কুরতুবী এই অংশে জীবনের শেষ পরিণতির দিকে ইঙ্গিত দেখেন। মুত্তাকী আর তওবাকারী ভয় পায় শেষ পরিণামকে, আর মৃত্যুর পর যা সামনে আসবে তাকে। এ কথার সমর্থনে তিনি সহীহ বুখারী থেকে আনেন: আমল তার শেষ দিয়েই বিচার হয়। খুঁজে দেখা বর্ণনাটির (বুখারী ৬৬০৭) শেষে নবী ﷺ বলেন: \"বান্দা জাহান্নামীদের আমল করে, অথচ সে জান্নাতীদেরই একজন। আবার জান্নাতীদের আমল করে, অথচ সে জাহান্নামী। আর আমলের ফয়সালা হয় শেষ আমল দিয়েই।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Excellence Paired With Apprehension",
+          "bn": "ইহসানের সঙ্গে আশঙ্কা"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan al-Basri gave the verse its best-known summary. At-Tabari relays it: the believer has joined excellence with apprehension, and the hypocrite has joined wrongdoing with a feeling of safety. Then al-Hasan recited from 23:57 to the end of this verse, and for the hypocrite's voice he quoted the words of 28:78, I was only given it because of knowledge I have. The article on 23:58 met this saying in Ibn Kathir's English, where the second figure is the disbeliever; at-Tabari's Arabic names the hypocrite and adds the recitation.",
+            "bn": "এ আয়াতের সবচেয়ে পরিচিত সারকথা দিয়েছেন হাসান বসরী। তাবারী তা বর্ণনা করেন: মুমিন ইহসানের সঙ্গে আশঙ্কাকে মিলিয়েছে, আর মুনাফিক মিলিয়েছে মন্দ কাজের সঙ্গে নিশ্চিন্ত নিরাপত্তাবোধকে। এরপর হাসান ২৩:৫৭ থেকে এ আয়াতের শেষ পর্যন্ত তিলাওয়াত করেন। আর মুনাফিকের মুখের কথা হিসেবে আনেন ২৮:৭৮ আয়াতের শব্দ: এ তো আমি পেয়েছি আমার নিজের জ্ঞানের জোরে। ২৩:৫৮ আয়াতের লেখায় এ উক্তি এসেছে ইবন কাসীরের ইংরেজি সংক্ষেপ থেকে, সেখানে দ্বিতীয়জন অবিশ্বাসী। তাবারীর আরবি পাঠে তিনি মুনাফিক, আর সঙ্গে আছে তিলাওয়াতের কথাটিও।"
+          },
+          {
+            "en": "Al-Qurtubi gives another saying of al-Hasan: we met people who were more afraid that their good deeds would be turned back on them than you are afraid of being punished for your bad deeds. He also records those he calls the people of inner promptings: the knower fears over his obedience more than over his disobedience, since repentance wipes out disobedience, while obedience asks that the duty be done rightly. Whoever mixes good and bad, al-Qurtubi adds, should fear that the threat will be carried out on him.",
+            "bn": "কুরতুবী হাসান বসরীর আরেকটি উক্তি আনেন: আমরা এমন সব মানুষ দেখেছি, নিজেদের নেক আমল ফিরিয়ে দেওয়া হবে, এ নিয়ে তাঁরা যতটা ভয় পেতেন, তোমরা নিজেদের গুনাহের শাস্তি নিয়েও ততটা ভয় পাও না। কুরতুবী এমন একদলের কথাও আনেন, যাঁদের তিনি বলেন অন্তরের ভাবনার লোক। তাঁদের মতে, আল্লাহকে যে চেনে, নিজের আনুগত্য নিয়ে তার ভয় নাফরমানি নিয়ে ভয়ের চেয়ে বেশি। কারণ তওবা নাফরমানি মুছে দেয়, কিন্তু আনুগত্যে দরকার ফরজটা ঠিকঠাক আদায় করা। আর যে ভালো-মন্দ মিশিয়ে চলে, তার সম্পর্কে কুরতুবী বলেন, শাস্তির হুমকি তার ওপর কার্যকর হয়ে যাওয়ার ভয়ে তার থাকা উচিত।"
+          },
+          {
+            "en": "The hypocrite in al-Hasan's saying is a type, not a name. The saying sets two inner postures side by side and licenses no one to read either into a neighbour's heart, or to label any living person with it. Its edge points inward, at the reader who feels secure after a wrong or treats a good deed as already settled. None of the commentaries fetched here turns this fear into doubt of Allah's mercy; they tie it to the return to Him and to acceptance.",
+            "bn": "হাসান বসরীর উক্তিতে মুনাফিক একটা ধরন, কোনো ব্যক্তির নাম নয়। উক্তিটি অন্তরের দুই অবস্থা পাশাপাশি রাখে। প্রতিবেশীর অন্তরে এর কোনোটা খুঁজে বের করার, কিংবা কোনো জীবিত মানুষের গায়ে এ তকমা লাগানোর অনুমতি এটি কাউকে দেয় না। এর ধার ভেতরের দিকে। তাক করা পাঠকের দিকে, যে অন্যায়ের পরও নিশ্চিন্ত থাকে, কিংবা কোনো নেক আমলকে আগেই পাকা হিসাব ধরে বসে থাকে। আর এখানে দেখা কোনো তাফসীরই এ ভয়কে আল্লাহর রহমতে সন্দেহে পরিণত করে না। তাঁরা একে জুড়ে দেন তাঁর কাছে ফিরে যাওয়া আর আমল কবুল হওয়ার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear That Runs Ahead",
+          "bn": "যে ভয় সামনে দৌড়ায়"
+        },
+        "p": [
+          {
+            "en": "Sa'id ibn Jubayr, in at-Tabari, says they do what they do knowing that they are on their way to death, and then adds: and it is among the glad tidings. That remark keeps the verse's fear from sliding into despair. As-Sa'di roots the trembling in their knowledge of their Lord, and it sends them forward. The next verse calls them those who hasten to good deeds, and 23:62 then tells them that no soul is charged beyond its capacity.",
+            "bn": "তাবারীর বর্ণনায় সাঈদ ইবন জুবাইর বলেন, তারা যা করার করে এ কথা জেনে যে তারা মৃত্যুর দিকে এগিয়ে চলেছে। তারপর যোগ করেন: আর এটি সুসংবাদগুলোর একটি। এই মন্তব্য আয়াতের ভয়কে হতাশায় গড়িয়ে পড়তে দেয় না। সা'দী এই কাঁপনের শিকড় দেখেন রব সম্পর্কে তাদের জ্ঞানে। আর এ কাঁপন তাদের সামনে ঠেলে দেয়। পরের আয়াত তাদের বলে কল্যাণকাজে দ্রুতগামী। আর ২৩:৬২ আয়াত এরপরই জানিয়ে দেয়, কাউকে তার সাধ্যের বাইরে দায়িত্ব দেওয়া হয় না।"
+          },
+          {
+            "en": "Then the frame closes. Those described from 23:55 felt safe in what they had been given; these give, and fear. 23:63 says the deniers' hearts are in confusion over all this, and 23:64 will show where their security ends. The verse leaves the reader a simple test: after I give, after I pray, does my heart rest on the deed, or on the Lord to whom I am returning? Fear that makes me do more, and do it better, is the fear this verse praises.",
+            "bn": "এরপর ছবির ফ্রেম পূর্ণ হয়। ২৩:৫৫ থেকে যাদের কথা এসেছে, তারা নিজেদের পাওয়া জিনিস নিয়ে নিশ্চিন্ত ছিল। আর এরা দেয়, তবু ভয় পায়। ২৩:৬৩ আয়াত বলে, অস্বীকারকারীদের অন্তর এসব বিষয়ে বিভ্রান্তিতে ডুবে আছে। আর ২৩:৬৪ দেখাবে তাদের নিরাপত্তাবোধ কোথায় গিয়ে শেষ হয়। পাঠকের জন্য আয়াতটি একটা সহজ পরীক্ষা রেখে যায়। দান করার পর, নামাজ পড়ার পর, আমার মন কি আমলের ওপর ভর দেয়, নাকি সেই রবের ওপর, যাঁর কাছে আমি ফিরে যাচ্ছি? যে ভয় আমাকে আরও বেশি আর আরও ভালো করে আমল করায়, এ আয়াত সেই ভয়েরই প্রশংসা করে।"
+          }
+        ]
+      }
+    ]
+  },
   "23:62": {
     "sections": [
       {

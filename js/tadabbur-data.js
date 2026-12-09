@@ -49211,6 +49211,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Eat only what is lawful and good, and let it carry you into good deeds; what feeds you shapes what you do and how your prayers rise.",
     "lessonBn": "শুধু হালাল ও পবিত্র জিনিস খান, আর সেই খাবারের শক্তি নেক আমলে লাগান। যা আপনাকে পুষ্ট করে, তা-ই গড়ে দেয় আপনার আমল আর আপনার দোয়ার পথ।"
+  },
+  "23:60": {
+    "reflectionEn": "This verse is not about sinners worried over their sins. It describes people who give, pray and do good, and still their hearts tremble. They do not fear that Allah will be unjust. They fear that what they brought may fall short, that it was not done as it should have been, and that they will stand before their Lord with it. That fear does not freeze them: the very next verse calls them the ones who hasten to good deeds. With me it often runs the other way. I feel settled after doing good, and safe after doing wrong. When I give, where does my heart rest? And does my fear move me forward, or hold me still?",
+    "reflectionBn": "এ আয়াত গুনাহ নিয়ে দুশ্চিন্তায় থাকা মানুষের কথা বলছে না। বলছে এমন মানুষের কথা, যারা দান করে, নামাজ পড়ে, ভালো কাজ করে, তবু তাদের অন্তর কাঁপে। আল্লাহ অবিচার করবেন, এ ভয় তাদের নেই। ভয়টা অন্য জায়গায়: যা নিয়ে এসেছে তা হয়তো যথেষ্ট নয়, যেভাবে করা উচিত ছিল হয়তো সেভাবে হয়নি, আর এই আমল হাতে নিয়েই একদিন রবের সামনে দাঁড়াতে হবে। এ ভয় তাদের থামিয়ে দেয় না। ঠিক পরের আয়াতই তাদের বলে কল্যাণকাজে দ্রুতগামী। আমার বেলায় প্রায়ই উল্টোটা ঘটে। ভালো কাজের পর আমি নিশ্চিন্ত হয়ে যাই, অন্যায়ের পরও নিজেকে নিরাপদ ভাবি। দান করার সময় আমার মন কোথায় ভর দেয়? আমার ভয় কি আমাকে সামনে এগিয়ে দেয়, নাকি এক জায়গায় আটকে রাখে?",
+    "pointsEn": [
+      "After my last prayer or act of charity, did I feel finished and satisfied, or did I wonder whether it would be accepted?",
+      "Is there a good deed I keep pointing to in my mind, as if it has already paid my way?",
+      "When I feel uneasy about the quality of my worship, does that push me to do more and do it better, or tempt me to give up?",
+      "Which wrong do I keep repeating while feeling safe about it, even as I worry over things that matter far less?",
+      "If I had to stand before my Lord tomorrow with what I gave today, what would I change about the way I give it?"
+    ],
+    "pointsBn": [
+      "শেষবার নামাজ পড়ে বা দান করে আমি কি ভেবেছি কাজ শেষ, মন ভরে গেছে? নাকি মনে প্রশ্ন জেগেছে, এটা কবুল হবে তো?",
+      "এমন কোনো নেক আমল কি আছে, যেটার দিকে আমি মনে মনে বারবার আঙুল তুলি, যেন ওটাই আমার পথ পরিষ্কার করে দিয়েছে?",
+      "নিজের ইবাদতের মান নিয়ে যখন অস্বস্তি লাগে, তখন কি তা আমাকে আরও বেশি আর আরও ভালো করে করতে ঠেলে দেয়, নাকি হাল ছেড়ে দিতে প্ররোচিত করে?",
+      "কোন অন্যায়টা আমি বারবার করেই যাচ্ছি আর নিজেকে নিরাপদ ভাবছি, অথচ এর চেয়ে অনেক ছোট ব্যাপার নিয়ে দুশ্চিন্তা করি?",
+      "আজ যা দিলাম, তা নিয়েই যদি কাল রবের সামনে দাঁড়াতে হতো, তাহলে দেওয়ার ধরনে আমি কী বদলাতাম?"
+    ],
+    "lessonEn": "Do your good deeds fully, then hold them with humble fear about their acceptance, and let that fear drive you towards more good rather than into despair.",
+    "lessonBn": "নেক আমল পুরোপুরি করুন, তারপর তা কবুল হলো কি না, সে বিষয়ে বিনয়ী ভয় মনে রাখুন। আর সেই ভয় যেন আপনাকে হতাশায় না ডুবিয়ে আরও নেক কাজের দিকে এগিয়ে দেয়।"
   }
 };
 
