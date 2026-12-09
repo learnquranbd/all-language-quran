@@ -50811,6 +50811,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh each everyday blessing against its absence. Night and day are a mercy you did not make, so give the thanks and the worship to Him alone.",
     "lessonBn": "প্রতিদিনের প্রতিটি নিয়ামতকে তার না থাকার সঙ্গে মিলিয়ে দেখুন। রাত আর দিন এমন রহমত, যা আপনি বানাননি; তাই শুকরিয়া আর ইবাদত শুধু তাঁরই প্রাপ্য।"
+  },
+  "28:58": {
+    "reflectionEn": "The verse before carries an excuse: if we follow the guidance with you, we will be snatched from our land. This verse answers by pointing at ruins. How many towns grew insolent over their way of living, and there are their homes, hardly lived in since, and We were the heirs. The fear was aimed at the wrong thing. They feared that faith would cost them their ground and their trade, when the real danger was an ease that forgets who gives it. The verse does not fault the bread, the market or the home; it faults the swagger that grows on them. So it asks me where my own fear points. Am I more afraid of what obedience might cost than of what ingratitude is already costing me?",
+    "reflectionBn": "আগের আয়াতে একটা অজুহাত শোনা যায়: তোমার সঙ্গে হিদায়াতের পথ ধরলে আমাদের নিজেদের ভূমি থেকে ছিনিয়ে নেওয়া হবে। এ আয়াত জবাব দেয় ধ্বংসস্তূপের দিকে আঙুল তুলে। কত জনপদ জীবিকার প্রাচুর্যে উদ্ধত হয়ে উঠেছিল! ওই তো তাদের ঘরবাড়ি, তাদের পরে সেখানে বসতি হয়েছে সামান্যই, আর শেষে মালিক থেকে গেছেন আল্লাহ নিজেই। তাদের ভয়টা ছিল ভুল দিকে। তারা ভেবেছিল ঈমান আনলে মাটি আর ব্যবসা হাতছাড়া হবে। অথচ আসল বিপদ ছিল সেই সচ্ছলতায়, যা দাতাকে ভুলে যায়। আয়াতটি রুটি, বাজার বা ঘরকে দোষ দেয় না। দোষ দেয় এসবের ওপর গজিয়ে ওঠা দম্ভকে। তাই প্রশ্নটা আমার দিকেও ফেরে: আমার ভয় কোন দিকে তাক করা? আনুগত্যের দাম নিয়ে আমি যতটা ভাবি, অকৃতজ্ঞতা এখনই আমার কাছ থেকে যা কেড়ে নিচ্ছে, তা নিয়ে কি ততটা ভাবি?",
+    "pointsEn": [
+      "What am I afraid of losing if I follow what I already know is right, and is that fear pointed at the right thing?",
+      "Where has my livelihood stopped being a gift I thank Allah for and become something I boast of or hide behind?",
+      "When did my work last fill my days so fully that it pushed out prayer, the Qur'an or the people I owe?",
+      "If everything I own will go back to its true Owner, how would I hold it differently today?",
+      "When I see a ruined place or a struggling people, do I reach for a verdict on them, or for humility about my own ease?"
+    ],
+    "pointsBn": [
+      "যা সঠিক বলে জানি, তা মেনে চললে কী হারানোর ভয় পাই? আর সেই ভয় কি ঠিক জিনিসের দিকে তাক করা?",
+      "আমার জীবিকা কোথায় এসে আল্লাহর শুকরিয়া আদায়ের নিয়ামত না থেকে গর্ব করার বা আড়াল নেওয়ার জিনিস হয়ে গেছে?",
+      "শেষ কবে কাজ আমার দিনগুলো এমনভাবে ভরে ফেলেছিল যে নামাজ, কুরআন বা যাদের হক আমার উপর, তারা বাদ পড়ে গেছে?",
+      "আমার সবকিছুই যদি একদিন তার আসল মালিকের কাছে ফিরে যায়, তবে আজ সেগুলো আমি কোন মন নিয়ে হাতে রাখব?",
+      "কোনো বিধ্বস্ত জনপদ বা বিপদে পড়া কোনো জাতিকে দেখলে আমি কি তাদের নিয়ে রায় দিতে বসি, নাকি নিজের সচ্ছলতা নিয়ে বিনয়ী হই?"
+    ],
+    "lessonEn": "Fear ingratitude more than the cost of obedience. Thank Allah for your livelihood instead of swaggering over it, because all you hold returns to Him, its only lasting Heir.",
+    "lessonBn": "আনুগত্যের দামের চেয়ে অকৃতজ্ঞতাকে বেশি ভয় করুন। জীবিকা নিয়ে দম্ভ না করে আল্লাহর শুকরিয়া আদায় করুন, কারণ আপনার হাতে যা আছে সবই শেষে তাঁর কাছে ফিরে যায়, তিনিই একমাত্র স্থায়ী উত্তরাধিকারী।"
   }
 };
 

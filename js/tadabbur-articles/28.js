@@ -3555,6 +3555,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fear Pointed the Wrong Way",
+          "bn": "ভুল দিকে তাক করা ভয়"
+        },
+        "p": [
+          {
+            "en": "Wa-kam ahlakna min qaryatin batirat ma'ishataha: and how many a town have We destroyed that grew insolent over its living. The verse answers the sentence just before it, where in 28:57 they say, if we follow the guidance with you, we will be snatched from our land. Al-Qurtubi, giving it from az-Zajjaj, says Allah here made clear to whoever imagined the Arabs would fight him if he believed that the fear lies more in leaving faith: how many a people disbelieved, and ruin came down on them.",
+            "bn": "ওয়া কাম আহলাকনা মিন কারইয়াতিন বাতিরাত মা'ঈশাতাহা: আর কত জনপদ আমি ধ্বংস করেছি, যারা নিজেদের জীবিকা নিয়ে উদ্ধত হয়ে উঠেছিল। আয়াতটি ঠিক আগের বাক্যের জবাব। ২৮:৫৭ আয়াতে তারা বলে, তোমার সঙ্গে হিদায়াত মেনে চললে আমাদের ভূমি থেকে আমাদের ছিনিয়ে নেওয়া হবে। কুরতুবী যাজ্জাজের সূত্রে বলেন, কেউ ভেবেছিল ঈমান আনলে আরবরা তার সঙ্গে লড়াই করবে। আল্লাহ তাকে দেখিয়ে দিলেন, ভয়ের জায়গা বরং ঈমান ছেড়ে দেওয়ায়। কত জাতি কুফরি করেছে, তারপর তাদের উপর নেমে এসেছে বরবাদি।"
+          },
+          {
+            "en": "Ibn Kathir opens the same way: Allah says this mu'arridan bi-ahli Makkah, in allusion to the people of Makka. Ma'arif al-Qur'an counts the verse as the second reply to their excuse and finds the third in 28:60, whatever thing you are given is the enjoyment of worldly life. It reasons: they should recall how other peoples' dwellings, forts and means of protection were destroyed for rejecting the truth. What they ought to fear is their own disbelief, the real cause of ruin, and not faith.",
+            "bn": "ইবন কাসীরও শুরু করেন একই কথায়: আল্লাহ এ কথা বলছেন মক্কাবাসীর দিকে ইঙ্গিত করে। মাআরিফুল কুরআন এ আয়াতকে তাদের অজুহাতের দ্বিতীয় জবাব বলে গণ্য করে, আর তৃতীয় জবাব পায় ২৮:৬০ আয়াতে: তোমাদের যা কিছু দেওয়া হয়েছে, তা দুনিয়ার জীবনের ভোগ্যবস্তু। তার যুক্তি এমন: অন্য জাতিগুলোর বসতি, দুর্গ আর আত্মরক্ষার সব উপায় কীভাবে সত্য প্রত্যাখ্যানের কারণে ধ্বংস হয়েছে, তা তাদের মনে করা উচিত। ভয় করার জিনিস তাদের নিজেদের কুফরি, যা ধ্বংসের আসল কারণ। ঈমান ভয়ের জিনিস নয়।"
+          },
+          {
+            "en": "As-Sa'di's commentary runs on from 28:57 without a break. Let them follow this noble Messenger, he says there, so that their safety and ease may be complete; and here he continues: let them beware of denying him and of batar with Allah's blessing, or they will be given fear after their safety, abasement after their honour and poverty after their wealth. That is why, he writes, Allah warned them with what He had done to the nations before them, and then said: and how many a town have We destroyed.",
+            "bn": "সা'দীর ব্যাখ্যা ২৮:৫৭ থেকে না থেমে এগিয়ে আসে। সেখানে তিনি বলেন, তারা যেন এই সম্মানিত রাসূলের অনুসরণ করে, যাতে তাদের নিরাপত্তা আর স্বাচ্ছন্দ্য পূর্ণ হয়। এখানে এসে যোগ করেন: তারা যেন তাঁকে মিথ্যা বলা থেকে আর আল্লাহর নিয়ামত পেয়ে বাতার থেকে সাবধান থাকে। নইলে নিরাপত্তার বদলে আসবে ভয়, সম্মানের বদলে লাঞ্ছনা, প্রাচুর্যের বদলে দারিদ্র্য। তিনি লেখেন, এ কারণেই আল্লাহ তাদের আগের জাতিগুলোর পরিণতি দিয়ে সতর্ক করলেন, তারপর বললেন: আর কত জনপদ আমি ধ্বংস করেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Insolent Over Plenty",
+          "bn": "প্রাচুর্য পেয়ে উদ্ধত"
+        },
+        "p": [
+          {
+            "en": "What is batar? At-Tabari glosses the phrase as a chain of verbs: its livelihood made it insolent, so it grew insolent, exulted, overstepped and denied its Lord. Ibn Kathir's chain is close to his: it overstepped, exulted and was ungrateful for Allah's blessing in the provision He had granted them. Al-Qurtubi gives az-Zajjaj's definition in a phrase: batar is overstepping with blessing. In each gloss the word names not the having of plenty but a way of carrying it, heady and thankless.",
+            "bn": "বাতার কী? তাবারী শব্দটি খোলেন কয়েকটি ক্রিয়া পরপর সাজিয়ে: জীবিকা জনপদটিকে উদ্ধত করে তুলল, তাই সে উদ্ধত হলো, মাতোয়ারা হলো, সীমা ছাড়াল, আর নিজের রবকে অস্বীকার করল। ইবন কাসীরের তালিকাও কাছাকাছি: তারা সীমা ছাড়িয়েছিল, মাতোয়ারা হয়েছিল, আর আল্লাহ যে রিজিক দিয়েছিলেন সেই নিয়ামতের নাশুকরি করেছিল। কুরতুবী যাজ্জাজের সংজ্ঞা দেন এক কথায়: নিয়ামত পেয়ে সীমা ছাড়ানোই বাতার। কোনো ব্যাখ্যাতেই শব্দটি প্রাচুর্য থাকাকে বোঝায় না। বোঝায় প্রাচুর্য বহন করার এক ধরন, যাতে আছে মত্ততা আর অকৃতজ্ঞতা।"
+          },
+          {
+            "en": "At-Tabari then brings Ibn Zayd, who defines it more sharply. Batar, he says, is the ashar of the people of heedlessness and the people of falsehood, and the riding of sins against Allah; and he adds, that is batar in blessing. Ashar is reckless exultation. Ibn Zayd gives it two companions, heedlessness and falsehood, and one deed, riding headlong into disobedience. His last clause places it inside a blessing: batar grows where there is plenty.",
+            "bn": "তারপর তাবারী আনেন ইবন যায়দের কথা, যিনি আরও ধারালোভাবে সংজ্ঞা দেন। তাঁর মতে বাতার হলো গাফিল আর বাতিলপন্থীদের আশার, আর আল্লাহর নাফরমানিতে সওয়ার হওয়া। সঙ্গে যোগ করেন, এটাই নিয়ামতে বাতার। আশার মানে বেপরোয়া মাতামাতি। ইবন যায়দ একে দুটি সঙ্গী দেন, গাফলতি আর বাতিল। আর একটি কাজ দেন, গুনাহের পিঠে চড়ে ছুটে চলা। শেষ কথাটিতে তিনি বিষয়টিকে নিয়ামতের ভেতরে রাখেন: বাতার জন্মায় সেখানেই, যেখানে প্রাচুর্য আছে।"
+          },
+          {
+            "en": "Al-Baghawi reads the phrase as insolent in its living and glosses the verb the same way: it exulted and overstepped. Then he gives 'Ata''s picture of such a town: they lived in batar, ate Allah's provision and worshipped idols. The food was His, and the worship went elsewhere. Nothing in it says the eating was wrong. What turned the provision into an accusation was the hand that took from Allah and bowed to something else.",
+            "bn": "বাগাভী বাক্যটি পড়েন 'জীবিকায় উদ্ধত' অর্থে, আর ক্রিয়াটির ব্যাখ্যাও দেন একইভাবে: মাতোয়ারা হলো, সীমা ছাড়াল। তারপর এমন জনপদের একটা ছবি দেন আতার কথায়: তারা বাতারের মধ্যে জীবন কাটিয়েছে, আল্লাহর রিজিক খেয়েছে আর মূর্তির পূজা করেছে। খাবার ছিল তাঁর, অথচ ইবাদত গেল অন্যের কাছে। খাওয়াটা অন্যায় ছিল, এমন কথা এখানে নেই। রিজিককে অভিযোগে পরিণত করেছে সেই হাত, যা নিয়েছে আল্লাহর কাছ থেকে, আর মাথা নুইয়েছে অন্য কিছুর সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Busy With the Bread",
+          "bn": "জীবিকায় ডুবে ঈমান ভোলা"
+        },
+        "p": [
+          {
+            "en": "Two commentators name how it happened. Al-Muyassar: many people of the towns We destroyed when their livelihood distracted them from faith in the messengers, so they disbelieved and overstepped. As-Sa'di uses three verbs: the town boasted of its livelihood, the livelihood distracted it, and it was taken up with it, away from faith in the messengers; so Allah destroyed them, took the blessing from them and brought retribution down on them. In both, the fault begins as preoccupation and ends as refusal.",
+            "bn": "কীভাবে এমন হলো, দুজন তাফসীরকার তা বলে দেন। মুয়াসসার বলে: জনপদগুলোর বহু মানুষকে আমি ধ্বংস করেছি, যখন জীবিকা তাদের রাসূলদের প্রতি ঈমান থেকে অন্যমনস্ক করে রেখেছিল, ফলে তারা কুফরি করল আর সীমা ছাড়াল। সা'দী আনেন তিনটি ক্রিয়া। জনপদটি জীবিকা নিয়ে গর্ব করল, জীবিকা তাকে ভুলিয়ে রাখল, আর সে তাতে এমন ব্যস্ত হলো যে রাসূলদের প্রতি ঈমান থেকে সরে রইল। তাই আল্লাহ তাদের ধ্বংস করলেন, নিয়ামত কেড়ে নিলেন, আর শাস্তি নামিয়ে দিলেন। দুই ব্যাখ্যাতেই দোষ শুরু হয় ব্যস্ততা দিয়ে, শেষ হয় প্রত্যাখ্যানে।"
+          },
+          {
+            "en": "Ibn Kathir sets the verse beside 16:112 and 16:113, the town given its provision in plenty that then denied the favours of Allah. The parallel is his. What the two share is the order of events. The blessing comes first and is real. Then it becomes the thing that fills the eye and the day, and He who sent it drops out of view.",
+            "bn": "ইবন কাসীর এ আয়াতকে রাখেন ১৬:১১২ ও ১৬:১১৩ আয়াতের পাশে। সেখানে আছে সেই জনপদের কথা, যে প্রচুর রিজিক পেয়েও আল্লাহর নিয়ামত অস্বীকার করেছিল। এ মিলটা ইবন কাসীরের দেখানো। দুটির মধ্যে মিল ঘটনার ক্রমে। প্রথমে আসে নিয়ামত, আর সেটা সত্যিকারের নিয়ামত। তারপর সেটাই চোখ আর দিন জুড়ে বসে যায়, আর যিনি পাঠিয়েছেন, তিনি চোখের আড়ালে চলে যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Act Was the Insolence",
+          "bn": "ঔদ্ধত্য আসলে কার কাজ"
+        },
+        "p": [
+          {
+            "en": "The grammar of batirat ma'ishataha is itself disputed. The noun after the verb stands in the accusative, and three explanations are given for it. At-Tabari's is that the verb has been given to the town though it really belongs to the livelihood, as people say, your opinion made you foolish so you were foolish in it, or your wealth made you insolent so you were insolent with it. Ma'ishataha is then accusative 'ala t-tafsir, by way of specification.",
+            "bn": "বাতিরাত মা'ঈশাতাহা বাক্যাংশের ব্যাকরণ নিয়েই মতভেদ আছে। ক্রিয়ার পরের বিশেষ্যটি যবরযুক্ত, আর এর তিনটি ব্যাখ্যা পাওয়া যায়। তাবারীর ব্যাখ্যা হলো, কাজটি আসলে জীবিকার, কিন্তু ক্রিয়াটি জুড়ে দেওয়া হয়েছে জনপদের সঙ্গে। যেমন বলা হয়, তোমার মত তোমাকে বোকা বানাল, তাই তুমি তাতে বোকামি করলে। কিংবা, তোমার সম্পদ তোমাকে উদ্ধত করল, তাই তুমি তা নিয়ে উদ্ধত হলে। এ ব্যাখ্যায় মা'ঈশাতাহা যবর পেয়েছে 'আলাত-তাফসীর', মানে বিষয় নির্দিষ্ট করার জন্য।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same analysis from al-Farra', with his parallels: illa man safiha nafsahu, except whoever makes a fool of himself, in 2:130, and fa-in tibna lakum 'an shay'in minhu nafsan in 4:4. He then records the objection. For the Basrans, putting a definite noun in the accusative of specification is impossible, because a specifying noun must be a single indefinite word that points to a kind, and ma'ishataha, its living, is definite.",
+            "bn": "কুরতুবী একই বিশ্লেষণ আনেন ফাররা থেকে, তাঁর দেওয়া দৃষ্টান্তসহ: ইল্লা মান সাফিহা নাফসাহু, যে নিজেকে বোকা বানায় সে ছাড়া, ২:১৩০ আয়াতে। আর ফা-ইন তিবনা লাকুম আন শাইয়িন মিনহু নাফসান, ৪:৪ আয়াতে। তারপর তিনি আপত্তিটিও লিখে রাখেন। বসরার ব্যাকরণবিদদের মতে নির্দিষ্ট বিশেষ্যকে তাময়ীয হিসেবে যবর দেওয়া অসম্ভব। কারণ তাময়ীয হতে হয় একক, অনির্দিষ্ট শব্দ, যা কোনো জাতকে নির্দেশ করে। অথচ মা'ঈশাতাহা, অর্থাৎ তার জীবিকা, নির্দিষ্ট শব্দ।"
+          },
+          {
+            "en": "A second explanation supplies a dropped preposition: fi ma'ishatiha, insolent in its living, and once fi fell away the verb reached the noun directly. Al-Qurtubi gives this from al-Mazini, and az-Zajjaj compares 7:155, where Musa (AS) chose his people, seventy men, meaning from his people. Al-Baghawi glosses the phrase the same way. A third view, which al-Qurtubi introduces with it is said, takes batirat in the sense of jahilat: the town was ignorant of the thanks owed for its living. None of the three is settled here.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় একটি অব্যয় উহ্য ধরা হয়: ফী মা'ঈশাতিহা, জীবিকায় উদ্ধত। ফী বাদ পড়ায় ক্রিয়াটি সরাসরি বিশেষ্যে গিয়ে পৌঁছেছে। কুরতুবী এ মত আনেন মাযিনী থেকে। যাজ্জাজ এর তুলনা দেন ৭:১৫৫ আয়াতের সঙ্গে, যেখানে মূসা (আঃ) তাঁর কওমের সত্তরজনকে বেছে নিলেন, মানে কওমের মধ্য থেকে। বাগাভীও বাক্যাংশটি এভাবেই ব্যাখ্যা করেন। তৃতীয় মতটি কুরতুবী আনেন 'বলা হয়' দিয়ে: এখানে বাতিরাত মানে জাহিলাত। অর্থাৎ জনপদটি জীবিকার জন্য যে শুকরিয়া পাওনা ছিল, তা জানত না। তিনটির কোনোটিকেই এখানে চূড়ান্ত ধরা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Little of Which?",
+          "bn": "সামান্য, কিন্তু কীসের"
+        },
+        "p": [
+          {
+            "en": "Fa-tilka masakinuhum lam tuskan min ba'dihim illa qalilan: and those are their dwellings, not lived in after them except a little. A little of what? The first reading takes it as a little of the dwellings: a few were lived in again, and most lie in ruin. Al-Qurtubi and Ma'arif al-Qur'an give this from az-Zajjaj. At-Tabari reads it so: the wording seems to say the dwellings were lived in a little, but the sense is a little of them, as people say, I paid your due except a little of it.",
+            "bn": "ফা-তিলকা মাসাকিনুহুম লাম তুসকান মিম বা'দিহিম ইল্লা কালীলা: ওই তো তাদের বাসস্থান, তাদের পরে সেখানে বসতি হয়নি, সামান্য ছাড়া। কীসের সামান্য? প্রথম পাঠে এর মানে ঘরগুলোর সামান্য অংশ: অল্প কিছু ঘরে আবার মানুষ থেকেছে, বেশিরভাগ পড়ে আছে ধ্বংস হয়ে। কুরতুবী আর মাআরিফুল কুরআন এ মত আনেন যাজ্জাজ থেকে। তাবারীও এভাবে পড়েন। শব্দ দেখে মনে হয়, ঘরগুলোতে সামান্য বসতি হয়েছিল। কিন্তু অর্থ হলো, ঘরগুলোর অল্প কয়েকটিতে। যেমন লোকে বলে, তোমার পাওনা শোধ করেছি, সামান্য একটু ছাড়া।"
+          },
+          {
+            "en": "Al-Muyassar keeps the same words, a little of them, and al-Baghawi lists this reading second: only the fewest were rebuilt, and most are ruin. The other reading takes the exception as a little of the dwelling itself: no one has lived there since except the traveller and the passer-by on the road, for a day or an hour. Al-Qurtubi, al-Baghawi and Ma'arif all give this from Ibn 'Abbas (RA), and Ma'arif states the difference plainly: the exemption is not for the place but for the time.",
+            "bn": "মুয়াসসারও একই কথা রাখে, ঘরগুলোর সামান্য। বাগাভী এ পাঠটি আনেন দ্বিতীয় মত হিসেবে: খুব অল্প ঘরই আবার আবাদ হয়েছে, বেশিরভাগ বিরান। অন্য পাঠে ব্যতিক্রমটা বসবাসের সামান্যতা: তাদের পরে সেখানে কেউ থাকেনি, শুধু মুসাফির আর পথচারী ছাড়া, তাও এক দিন বা এক ঘণ্টার জন্য। কুরতুবী, বাগাভী আর মাআরিফুল কুরআন, তিনজনই এ মত আনেন ইবন আব্বাস (রাঃ) থেকে। মাআরিফুল কুরআন পার্থক্যটা সোজাসুজি বলে দেয়: ব্যতিক্রমটা জায়গার নয়, সময়ের।"
+          },
+          {
+            "en": "Al-Qurtubi records an objection to the first reading. If the exception were of the dwellings, it runs, the word would be illa qalilun, in the nominative; the accusative qalilan makes the little describe the living there, not lived in except a little living. Ibn Kathir simply gives the picture: their homes were effaced, and you see nothing but their dwellings. As-Sa'di gives a cause: the houses stand empty because ruin and destruction followed one upon another for them, leaving the places desolate after them.",
+            "bn": "প্রথম পাঠের বিরুদ্ধে কুরতুবী একটি আপত্তি লিখে রাখেন। আপত্তিটা এই: ব্যতিক্রম যদি ঘরের হতো, তবে শব্দটি হতো ইল্লা কালীলুন, পেশযুক্ত। যবরযুক্ত কালীলান বসবাসেরই বিশেষণ, মানে অল্প একটু বসবাস ছাড়া সেখানে কেউ থাকেনি। ইবন কাসীর শুধু ছবিটা দেন: তাদের ঘরবাড়ি মুছে গেছে, তাদের বাসস্থান ছাড়া আর কিছুই চোখে পড়ে না। সা'দী একটা কারণ বলেন: ধ্বংস আর বিনাশ একের পর এক তাদের উপর নেমেছিল, তাই তাদের পরে জায়গাগুলো জনশূন্য পড়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heir to the Emptied Houses",
+          "bn": "শূন্য ঘরের আসল ওয়ারিস"
+        },
+        "p": [
+          {
+            "en": "Wa-kunna nahnu l-warithin: and it is We who were the inheritors. At-Tabari spells it out. None of them inherited what We laid waste of their dwellings; the houses went back to how they had been before anyone lived in them, with no owner but Allah, to whom belongs the inheritance of the heavens and the earth. Ibn Kathir says only that the towns returned to ruin with no one in them. Al-Qurtubi takes the inheritance to be what they left behind after their destruction.",
+            "bn": "ওয়া কুন্না নাহনুল ওয়ারিসীন: আর আমিই ছিলাম উত্তরাধিকারী। তাবারী খুলে বলেন বাক্যটির ভেতরের কথা। আমি যে ঘরবাড়ি বিরান করেছি, তাদের কেউ তার ওয়ারিস হয়নি। ঘরগুলো ফিরে গেছে বসতির আগের অবস্থায়, আল্লাহ ছাড়া তার আর কোনো মালিক নেই, আসমান আর জমিনের উত্তরাধিকার যাঁর। ইবন কাসীর শুধু বলেন, জনপদগুলো আবার বিরান হয়ে গেল, সেখানে কেউ রইল না। কুরতুবীর মতে উত্তরাধিকার মানে ধ্বংসের পর তারা যা রেখে গিয়েছিল।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di turn the phrase from the houses to the people. We are the inheritors of the servants, as-Sa'di writes: We cause them to die, then everything We gave them to enjoy comes back to Us, then We bring them back to Us and repay them for their deeds. Al-Muyassar says the same more briefly, without the line on the blessings returning. Al-Baghawi simply cites 19:40: indeed it is We who will inherit the earth and whoever is on it.",
+            "bn": "মুয়াসসার আর সা'দী বাক্যটিকে ঘর থেকে মানুষের দিকে ফিরিয়ে দেন। সা'দী লেখেন, আমিই বান্দাদের উত্তরাধিকারী: আমি তাদের মৃত্যু দিই, তারপর যত নিয়ামত ভোগ করতে দিয়েছিলাম সবই আমার কাছে ফিরে আসে, তারপর তাদেরও আমার কাছে ফিরিয়ে এনে তাদের আমলের প্রতিদান দিই। মুয়াসসার একই কথা বলে আরও সংক্ষেপে, নিয়ামত ফিরে আসার কথাটা বাদ দিয়ে। বাগাভী শুধু উল্লেখ করেন ১৯:৪০ আয়াত: পৃথিবী আর তার উপর যারা আছে, সবার উত্তরাধিকারী আমিই হব।"
+          },
+          {
+            "en": "Ibn Kathir also records, from Ibn Abi Hatim, that Ibn Mas'ud (RA) heard Ka'b tell 'Umar (RA) a story about Sulayman (AS) and an owl that ends with this phrase. It is Ka'b's story, not a word of the Prophet ﷺ, Ibn Kathir gives it no grading, and nothing here is built on it. None of the commentaries fetched for this verse attaches a hadith to it. The verse leaves a plain fact: owners pass, and He who gave the house receives it back.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে আরও একটি বর্ণনা আনেন। ইবন মাসউদ (রাঃ) শুনেছিলেন, কা'ব উমর (রাঃ)-কে সুলায়মান (আঃ) আর একটি পেঁচার গল্প শোনাচ্ছেন, যার শেষে এই বাক্যটি আসে। গল্পটি কা'বের, নবী ﷺ-এর কথা নয়। ইবন কাসীর এর কোনো মান উল্লেখ করেননি, আর এখানে এর উপর কিছুই দাঁড় করানো হচ্ছে না। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীরেই এর সঙ্গে যুক্ত কোনো হাদীস নেই। আয়াতটি যে কথা রেখে যায় তা সহজ: মালিকেরা চলে যায়, আর যিনি ঘর দিয়েছিলেন, তিনিই তা ফিরিয়ে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Today's Ruins",
+          "bn": "আজকের ধ্বংসে কোনো রায় নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what Allah did to towns of the past: their ruin was His act and His verdict, after their people grew insolent over His provision and turned from the messengers. It licenses nothing against any living person or community. No one may look at a ruined town today, a poor country, a flood or an earthquake, and read it as Allah's sentence on the people who suffer it. That knowledge belongs to Him alone, and those who suffer are owed help, not a verdict.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে অতীতের কিছু জনপদের সঙ্গে আল্লাহ কী করেছিলেন। তাদের ধ্বংস ছিল তাঁরই কাজ, তাঁরই ফয়সালা, যখন তারা তাঁর রিজিক পেয়ে উদ্ধত হয়েছিল আর রাসূলদের থেকে মুখ ফিরিয়েছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো বিধ্বস্ত শহর, গরিব দেশ, বন্যা বা ভূমিকম্প দেখে কেউ বলতে পারে না, এটা ওই মানুষগুলোর উপর আল্লাহর শাস্তির রায়। সে জ্ঞান একমাত্র তাঁর। যারা বিপদে আছে, তাদের প্রাপ্য সাহায্য, রায় নয়।"
+          },
+          {
+            "en": "Nor does the verse fault livelihood itself. Every gloss above names the swagger, the thanklessness and the distraction, never the trade, the harvest or the comfortable home. Ibn Kathir names ingratitude for the provision, and Ibn Zayd calls it batar in blessing: the fault lies in how the gift was received, not in the gift. A full table is a blessing to be thanked for. The warning is aimed at the heart that sits at it and forgets who set it, and that heart is first of all the reader's own.",
+            "bn": "আয়াতটি জীবিকাকেও দোষ দেয় না। উপরের প্রতিটি ব্যাখ্যা দোষ দেখায় দম্ভে, অকৃতজ্ঞতায় আর অন্যমনস্কতায়। ব্যবসা, ফসল বা আরামের ঘর কোথাও দোষী নয়। ইবন কাসীর বলেন রিজিকের নাশুকরির কথা, আর ইবন যায়দ একে বলেন নিয়ামতে বাতার। দোষ তাই নিয়ামত গ্রহণের ধরনে, নিয়ামতের মধ্যে নয়। ভরা দস্তরখান শুকরিয়া আদায়ের মতো নিয়ামত। সতর্কবাণীর লক্ষ্য সেই অন্তর, যে দস্তরখানে বসে ভুলে যায় কে তা সাজিয়েছেন। আর সে অন্তর সবার আগে পাঠকের নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fear Worth Keeping",
+          "bn": "যে ভয় পুষে রাখা দরকার"
+        },
+        "p": [
+          {
+            "en": "The fear in 28:57 was not foolish on its face. A town that took an unpopular side could lose a great deal among neighbours who were hostile to it. The verse does not argue the risk away; it sets another risk beside it. Towns have been emptied, it says, by the swagger that plenty breeds and the turning from messengers that follows. The fear they felt pointed outward, at the tribes. The fear the verse asks for points inward, at what ease does to a heart.",
+            "bn": "২৮:৫৭ আয়াতের ভয়টা বাইরে থেকে দেখলে অযৌক্তিক নয়। চারপাশের প্রতিবেশীরা যখন শত্রু, তখন অজনপ্রিয় পক্ষ নিলে একটা জনপদের অনেক কিছু হারানোর থাকে। আয়াত সেই ঝুঁকি উড়িয়ে দেয় না। বরং তার পাশে আরেকটা ঝুঁকি রাখে। জনপদ জনশূন্য হয়েছে প্রাচুর্য থেকে জন্মানো দম্ভে, আর তার পিছু পিছু আসা রাসূলদের প্রত্যাখ্যানে। তাদের ভয় ছিল বাইরের দিকে, গোত্রগুলোর দিকে। আয়াত যে ভয় চায়, তা ভেতরের দিকে: সচ্ছলতা একটা অন্তরকে কী বানিয়ে ফেলে।"
+          },
+          {
+            "en": "So the verse turns to me. What do I fear losing if I obey: a job, a standing, a circle of friends? And what am I already losing by thanking no one for what I have? Work that crowds out prayer, possessions I boast of, comfort that makes me careless of sin: these are the small beginnings of batar as the commentators describe it. Every house I live in will be inherited someday. The question is only whether I lived in it thankfully.",
+            "bn": "তাই আয়াতটি আমার দিকে ফেরে। আনুগত্য করলে আমি কী হারানোর ভয় পাই? চাকরি, সম্মান, বন্ধুদের মহল? আর যা পেয়েছি তার জন্য কারও শুকরিয়া না করে এখনই কী হারাচ্ছি? যে কাজ নামাজকে ঠেলে সরায়, যে সম্পদ নিয়ে গর্ব করি, যে আরাম গুনাহের ব্যাপারে আমাকে বেপরোয়া করে, তাফসীরকারদের বর্ণনা অনুযায়ী এগুলোই বাতারের ছোট ছোট শুরু। যে ঘরে আমি থাকি, একদিন তারও ওয়ারিস হবে অন্য কেউ। প্রশ্ন শুধু এটুকু: সে ঘরে আমি শুকরিয়া নিয়ে থেকেছিলাম কি না।"
+          }
+        ]
+      }
+    ]
+  },
   "28:59": {
     "sections": [
       {
