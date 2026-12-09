@@ -52149,6 +52149,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your ancestry is a gift you did not earn and cannot spend. Rank no one by descent; what you pass on that counts is faith and good, not blood.",
     "lessonBn": "বংশ এমন এক দান, যা আপনি কামাই করেননি, খরচও করতে পারবেন না। জন্ম দেখে কাউকে ছোট-বড় করবেন না। পরের প্রজন্মের জন্য যা সত্যিই গোনায় আসে, তা ঈমান আর নেক আমল, রক্ত নয়।"
+  },
+  "37:51": {
+    "reflectionEn": "The cups have gone round in Paradise, and the talk turns to the past. One man speaks: I had a companion. Who was he? One early reader says a devil, whispering. Another says a man, a friend or a partner in this world, speaking aloud. A third sees no contradiction, since there are devils of the jinn who whisper within and devils of mankind whose words the ears hear. Either way, the companion pressed one doubt: that nothing waits after death. The speaker held on, and now he can name it calmly, from safety. Who sits closest to me, inside my own thoughts and beside me in my days? And what do they keep telling me about the meeting with my Lord?",
+    "reflectionBn": "জান্নাতে পানপাত্র ঘুরে গেছে, এবার আলাপ গড়িয়েছে পুরোনো দিনের দিকে। একজন বলে ওঠে: আমার একজন সাথী ছিল। কে সে? প্রথম যুগের একজন বলেন, এক শয়তান, যে চুপিসারে কুমন্ত্রণা দিত। আরেকজন বলেন, দুনিয়ার এক মানুষ, বন্ধু কিংবা অংশীদার, যে মুখ খুলে কথা বলত। তৃতীয় একজন এ দুইয়ের মধ্যে কোনো বিরোধ দেখেন না। জিনদের মধ্যেও শয়তান আছে, যারা ভেতরে কুমন্ত্রণা দেয়, মানুষের মধ্যেও আছে, যাদের কথা কানে শোনা যায়। যেটাই হোক, সাথীটি একটা সন্দেহই বারবার গুঁজে দিত: মৃত্যুর পর কিছু নেই। বক্তা তবু ঈমান আঁকড়ে ছিলেন। আজ নিরাপদ জায়গায় বসে তিনি শান্ত গলায় সে কথা বলতে পারছেন। আমার সবচেয়ে কাছে কে থাকে, আমার ভাবনার ভেতরে আর আমার দিনগুলোর পাশে? আর রবের সঙ্গে সাক্ষাতের ব্যাপারে তারা আমাকে কী শোনায়?",
+    "pointsEn": [
+      "Which thought keeps telling me the reckoning is far off or unreal, and have I ever asked where that thought comes from?",
+      "Who do I spend the most hours with, and do their words make the meeting with Allah feel nearer to me or more absurd?",
+      "When someone blames me for holding on to what I believe, do I hold on, or loosen my grip a little to make the blame stop?",
+      "When I recite the closing surah of the Qur'an, do I mean the refuge it asks for from both kinds of whisperer it names?",
+      "Could I be that companion for someone else, the voice beside them that makes faith sound foolish?"
+    ],
+    "pointsBn": [
+      "কোন ভাবনাটা আমাকে বারবার বোঝায় যে হিসাবের দিন অনেক দূরে, কিংবা আদৌ আসবে না? সে ভাবনা কোথা থেকে আসে, কখনো কি জানতে চেয়েছি?",
+      "দিনের সবচেয়ে বেশি সময় আমি কার সঙ্গে কাটাই? তার কথায় আল্লাহর সঙ্গে সাক্ষাৎ আমার কাছে আরও কাছের মনে হয়, নাকি হাস্যকর?",
+      "যা বিশ্বাস করি তা আঁকড়ে থাকার জন্য কেউ দোষ দিলে আমি কি অটল থাকি, নাকি দোষারোপ থামাতে হাতের মুঠো একটু আলগা করে দিই?",
+      "কুরআনের শেষ সূরাটি পড়ার সময় তাতে যে দুই রকম কুমন্ত্রণাদাতার কথা আছে, দুটো থেকেই কি সত্যিই আশ্রয় চাই?",
+      "আমি নিজেই কি কারও জন্য সেই সাথী হয়ে উঠছি, পাশে বসে যার কথায় ঈমানকে বোকামি মনে হয়?"
+    ],
+    "lessonEn": "The pull away from faith can whisper from within or speak from beside you. Seek refuge from both, and judge every voice you keep close by where it leads.",
+    "lessonBn": "ঈমান থেকে সরিয়ে নেওয়ার টান ভেতর থেকে ফিসফিস করে আসতে পারে, পাশের মানুষের মুখ থেকেও আসতে পারে। দুটো থেকেই আশ্রয় চান, আর কাছে রাখা প্রতিটি কণ্ঠকে বিচার করুন সে আপনাকে কোথায় নিয়ে যায় তা দেখে।"
   }
 };
 

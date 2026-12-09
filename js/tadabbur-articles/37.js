@@ -3539,6 +3539,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Voice at the Gathering",
+          "bn": "মজলিসে এক কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Qala qa'ilun minhum inni kana li qarin: a speaker among them will say, indeed I had a companion. The verses before it have set a scene: a cup from a flowing spring passed around (37:45), and companions with restrained, lovely eyes (37:48). Then 37:50 has the people of Paradise turn to one another, asking. Ibn Kathir describes what they ask about: their situation, how they were in this world and what they suffered, and he calls this verse part of that conversation. At-Tabari frames it the same way: a speaker from the people of Paradise said this when they had turned to one another, asking.",
+            "bn": "কালা কাইলুম মিনহুম ইন্নী কানা লী কারীন: তাদের একজন বলবে, আমার একজন সাথী ছিল। আগের আয়াতগুলো একটা আসর সাজিয়ে রেখেছে। প্রবাহিত ঝর্ণার পানপাত্র ঘুরছে (৩৭:৪৫), পাশে আছে সংযত দৃষ্টির ডাগর চোখের সঙ্গিনীরা (৩৭:৪৮)। তারপর ৩৭:৫০ আয়াতে জান্নাতবাসীরা একে অপরের দিকে ফিরে প্রশ্ন করতে থাকে। কী নিয়ে প্রশ্ন, ইবন কাসীর তা বলে দেন: তাদের অবস্থা, দুনিয়ায় তারা কেমন ছিল, আর কী কষ্ট সয়েছে। তাঁর ভাষায়, এই আয়াত সেই আলাপেরই একটা অংশ। তাবারীও এভাবেই শুরু করেন: জান্নাতবাসীরা যখন পরস্পরের দিকে ফিরে প্রশ্ন করছিল, তখন তাদের একজন এ কথা বলল।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both gloss minhum, among them, as of the people of Paradise. The verse leaves the speaker unnamed, and the names some reports give him are taken up under 37:53. Nothing here settles who he was. What he brings to the gathering is not a pleasure he is enjoying but a person he once had. Kana li qarin: there was, for me, a companion. Three commentators add where: as-Sa'di, al-Baghawi and al-Muyassar each supply fi ad-dunya, in the world. The English translation given with this verse brackets the same addition, [on earth], and the Bengali translation opens with it in parentheses. The bond belongs wholly to the past.",
+            "bn": "মিনহুম, অর্থাৎ তাদের মধ্য থেকে। কুরতুবী আর বাগাভী দুজনেই এর ব্যাখ্যা দেন: জান্নাতবাসীদের মধ্য থেকে। আয়াত বক্তার নাম বলে না। কিছু বর্ণনায় তাঁর যে নাম আসে, তা নিয়ে ৩৭:৫৩ আয়াতের আলোচনায় কথা হয়েছে। তিনি কে ছিলেন, তার মীমাংসা করার কিছু এখানে নেই। লক্ষ করার মতো বিষয় হলো, আসরে তিনি এমন কোনো নিয়ামতের কথা তোলেননি যা এখন ভোগ করছেন। তুলেছেন এমন এক মানুষের কথা, যে একসময় তাঁর ছিল। কানা লী কারীন: আমার একজন সাথী ছিল। কোথায় ছিল, তিনজন তাফসীরকার তা জুড়ে দেন। সা'দী, বাগাভী আর মুয়াসসার প্রত্যেকেই বলেন, ফিদ দুনইয়া, দুনিয়াতে। আয়াতের সঙ্গে দেওয়া ইংরেজি অনুবাদও বন্ধনীতে একই কথা যোগ করে, [on earth], আর বাংলা অনুবাদ শুরুই হয় (দুনিয়ায়) দিয়ে। সম্পর্কটা পুরোপুরি অতীতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Companion Who Stayed Close",
+          "bn": "যে সাথী পাশ ছাড়ত না"
+        },
+        "p": [
+          {
+            "en": "Two glosses settle on the same word. Al-Muyassar paraphrases the verse as: I had in the world a sahib mulazim, a companion who kept close to me. Al-Qurtubi explains qarin as sadiq mulazim, a friend who stays at one's side. Mulazim describes someone who does not leave a person, who keeps to him. Neither commentator reaches for a word that means a mere acquaintance. The companion in this verse was no passer-by whose remarks could be easily set aside. On both glosses he was a constant presence, the kind of person whose words are heard every day.",
+            "bn": "দুটি ব্যাখ্যা এসে থামে একই শব্দে। মুয়াসসার আয়াতটির মর্ম বলেন এভাবে: দুনিয়ায় আমার ছিল এক সাহিব মুলাযিম, এমন সাথী যে সবসময় আমার সঙ্গে লেগে থাকত। কুরতুবী কারীনের ব্যাখ্যা দেন সাদীক মুলাযিম, অর্থাৎ এমন বন্ধু যে পাশ ছাড়ে না। মুলাযিম বলা হয় তাকে, যে কারও সঙ্গ ছেড়ে যায় না, লেগে থাকে। দুজনের কেউই এমন শব্দ বেছে নেননি যা নিছক চেনাজানা বোঝায়। তাই এ সাথী পথচলতি কেউ ছিল না, যার কথা সহজেই এড়িয়ে যাওয়া যেত। দুই ব্যাখ্যাতেই সে সারাক্ষণের সঙ্গী, যার কথা রোজ কানে আসে।"
+          },
+          {
+            "en": "Qarin is built on the root q-r-n, which elsewhere in the Qur'an gives muqarranin, bound together, for people chained side by side in 14:49 and 38:38. The commentators' mulazim points the same way, to nearness. As-Sa'di adds what that nearness carried: in the world, he says, this companion denied the resurrection and blamed me for affirming it. That is the whole of his gloss on this verse, and the story is already inside it. Two people close enough to talk every day; one holds to the rising after death, and the other holds it against him.",
+            "bn": "কারীন শব্দের মূল ক-র-ন। কুরআনের অন্য জায়গায় এই মূল থেকেই এসেছে মুকাররানীন, একসঙ্গে বাঁধা, শিকলে পাশাপাশি বাঁধা লোকদের কথায় (১৪:৪৯ ও ৩৮:৩৮)। তাফসীরকারদের মুলাযিম শব্দটিও ইঙ্গিত করে সেই কাছাকাছি থাকার দিকে। এই ঘনিষ্ঠতার ভেতরে কী ছিল, সা'দী তা জানান: দুনিয়ায় সে পুনরুত্থান অস্বীকার করত, আর তাতে বিশ্বাস রাখার জন্য আমাকে দোষ দিত। এ আয়াতে সা'দীর ব্যাখ্যা এটুকুই, অথচ গোটা কাহিনিটা এর ভেতরেই আছে। দুজন মানুষ, রোজ কথা হয় এত কাছের। একজন মৃত্যুর পর ওঠার বিশ্বাস আঁকড়ে আছে, অন্যজন সেটাকেই তার দোষ বলে ধরে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid's One-Word Answer",
+          "bn": "মুজাহিদের এক শব্দের উত্তর"
+        },
+        "p": [
+          {
+            "en": "Who was this companion? At-Tabari opens the question plainly: the people of interpretation differed over the qarin mentioned here. Some said the companion was a devil, and that he was the one who used to say to the speaker, are you of those who affirm, meaning the resurrection after death. At-Tabari gives this reading through two lines of transmission that meet at Ibn Abi Najih, who reports it from Mujahid. Mujahid's whole answer is a single word: shaytan, a devil. Ibn Kathir quotes him the same way, and in al-Baghawi he says: he was a devil.",
+            "bn": "এই সাথী কে ছিল? তাবারী প্রশ্নটা খোলাখুলি তোলেন: এখানে যে কারীনের কথা এসেছে, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। কেউ বলেছেন, সাথীটি ছিল এক শয়তান। সে-ই বক্তাকে বলত, তুমি কি সত্যিই বিশ্বাসীদের একজন? অর্থাৎ মৃত্যুর পর পুনরুত্থানে বিশ্বাস করো? তাবারী এ মতটি আনেন দুটি বর্ণনাসূত্রে, যেগুলো গিয়ে মিলেছে ইবন আবী নাজীহের কাছে, আর তিনি এটা বর্ণনা করেন মুজাহিদ থেকে। মুজাহিদের পুরো উত্তর একটিমাত্র শব্দ: শয়তান। ইবন কাসীরও তাঁর কথা এভাবেই উদ্ধৃত করেন, আর বাগাভীর বর্ণনায় মুজাহিদ বলেন: সে ছিল শয়তান।"
+          },
+          {
+            "en": "Al-Qurtubi records the same reading but puts it second, under qila, it has been said, after his own gloss of a close friend: by the companion is meant his companion from among the devils, who used to whisper to him denial of the resurrection. On this reading the question of 37:52 was never put to the speaker across a room. It came as a whisper, the way Ibn Kathir describes a devil of the jinn at work, within the soul. Sitting in Paradise, the speaker can now name where that whisper came from.",
+            "bn": "কুরতুবীও মতটি উল্লেখ করেন, তবে দ্বিতীয় স্থানে, কীলা অর্থাৎ 'বলা হয়েছে' দিয়ে। প্রথমে তিনি নিজের ব্যাখ্যা দেন: ঘনিষ্ঠ বন্ধু। তারপর লেখেন, কারীন বলতে বোঝানো হয়েছে শয়তানদের মধ্য থেকে তার সঙ্গীকে, যে তাকে পুনরুত্থান অস্বীকারের কুমন্ত্রণা দিত। এই পাঠে ৩৭:৫২ আয়াতের প্রশ্নটি কেউ মুখোমুখি বসে বক্তাকে করেনি। এসেছিল কুমন্ত্রণা হয়ে, মনের ভেতরে, ঠিক যেভাবে ইবন কাসীর জিন-শয়তানের কাজের বর্ণনা দেন। জান্নাতে বসে বক্তা এখন বলতে পারছেন, সেই কুমন্ত্রণা আসত কোথা থেকে।"
+          },
+          {
+            "en": "The Qur'an's own text sets the word beside shaytan more than once. In 4:38, of those who spend to be seen, it says: whoever has Satan as a qarin, what an evil qarin he is. In 43:36 Allah says that whoever turns blind to the remembrance of the Most Merciful, We assign him a devil, and he is to him a qarin; in 43:38 that man, coming to his Lord, wishes the distance of east and west lay between them. None of the commentaries fetched for 37:51 cites these verses, so they stand here only as the word's company elsewhere, not as proof for Mujahid.",
+            "bn": "কুরআনের নিজের ভাষাতেই শব্দটি একাধিকবার শয়তানের পাশে বসেছে। ৪:৩৮ আয়াতে লোক দেখানো দানকারীদের প্রসঙ্গে বলা হয়েছে: শয়তান যার কারীন হয়, কত নিকৃষ্ট সে কারীন! ৪৩:৩৬ আয়াতে আল্লাহ বলেন, যে দয়াময়ের স্মরণ থেকে চোখ ফিরিয়ে নেয়, আমি তার জন্য এক শয়তান নিযুক্ত করি, আর সে-ই হয় তার কারীন। ৪৩:৩৮ আয়াতে সেই লোক রবের কাছে পৌঁছে আফসোস করে, তাদের দুজনের মাঝে যদি পূর্ব আর পশ্চিমের দূরত্ব থাকত! ৩৭:৫১ আয়াতের জন্য দেখা কোনো তাফসীর এ আয়াতগুলো টানেনি। তাই এগুলো এখানে কেবল শব্দটির অন্য জায়গার ব্যবহার হিসেবে রাখা হলো, মুজাহিদের মতের প্রমাণ হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Partner From Adam's Children",
+          "bn": "আদম সন্তানদের মধ্যকার শরীক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives the other side. Others said this qarin was a sharik, a partner he had from among the children of Adam, or a sahib, a companion. His report reaches Ibn 'Abbas through several generations of one family, and Ibn Kathir quotes the same words from Ibn 'Abbas by way of al-'Awfi: it is the idolater who has, in this world, a companion from among the people of faith. The notes on 37:53 already cite this report and the story of two partners told under it, so here it only names the side: on this reading the qarin was a human being.",
+            "bn": "এরপর তাবারী অন্য পক্ষের কথা আনেন। অন্যরা বলেছেন, এই কারীন ছিল আদম সন্তানদের মধ্যকার তার এক শরীক, অর্থাৎ অংশীদার, অথবা এক সাহিব, অর্থাৎ সঙ্গী। এর পক্ষে তাঁর বর্ণনাটি ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছেছে একই পরিবারের কয়েক পুরুষের হাত ঘুরে। ইবন কাসীর একই কথা উদ্ধৃত করেন আওফীর সূত্রে, ইবন আব্বাস (রাঃ) থেকে: সে হলো সেই মুশরিক, দুনিয়ায় যার একজন ঈমানদার সঙ্গী থাকে। ৩৭:৫৩ আয়াতের আলোচনায় এই বর্ণনা আর এর সঙ্গে বলা দুই অংশীদারের কাহিনি আগেই এসেছে। এখানে এর কাজ শুধু পক্ষটির নাম বলা: এই পাঠে কারীন ছিল রক্তমাংসের মানুষ।"
+          },
+          {
+            "en": "At-Tabari's framing is worth a second look. He does not simply say a friend. He offers two kinds of human closeness, a partner or a companion: the bond of shared business, or of shared days. Ma'arif al-Qur'an reads the verse in the same human way, calling him the believer's disbelieving acquaintance, one who denied the possibility of the Hereafter during his mortal life. On this side the question of 37:52 was heard aloud, from a face the believer knew and perhaps trusted. That is a different trial from a voice within, and a harder one to walk away from.",
+            "bn": "তাবারীর উপস্থাপনাটা আরেকবার দেখার মতো। তিনি শুধু 'বন্ধু' বলে থামেননি। মানুষে মানুষে ঘনিষ্ঠতার দুটি ধরন তিনি সামনে রাখেন: অংশীদার, নয়তো সঙ্গী। একটি ব্যবসার বাঁধন, অন্যটি একসঙ্গে দিন কাটানোর। মাআরিফুল কুরআনও আয়াতটিকে মানুষের প্রসঙ্গেই পড়ে। তার ভাষায় সে ছিল ঈমানদারের এক অবিশ্বাসী পরিচিতজন, যে পার্থিব জীবনে আখিরাতের সম্ভাবনাই অস্বীকার করত। এই পাঠে ৩৭:৫২ আয়াতের প্রশ্নটা শোনা গেছে খোলা গলায়, চেনা এক মুখ থেকে, হয়তো ভরসার মুখ থেকেও। ভেতরের কণ্ঠের পরীক্ষা থেকে এ পরীক্ষা আলাদা, আর এর কাছ থেকে সরে আসা আরও কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Brothers or Two Partners",
+          "bn": "দুই ভাই, নাকি দুই অংশীদার"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi lays out the disagreement in four short lines. Mujahid: he was a devil. Others: he was of mankind. Then the human reading itself divides. Muqatil says: they were two brothers. The rest say: they were two partners, one a disbeliever and the other a believer, and they are the two men whose story Allah tells in Surat al-Kahf, in the parable that opens at 18:32. Al-Baghawi gives the pair names as well. The notes on 37:53 deal with that identification and the al-Kahf link, so what is new in al-Baghawi for this verse is Muqatil's line.",
+            "bn": "বাগাভী মতভেদটা সাজান চারটি ছোট লাইনে। মুজাহিদ: সে ছিল শয়তান। অন্যরা: সে ছিল মানুষ। তারপর মানুষের পাঠটি নিজেই দুই ভাগ হয়ে যায়। মুকাতিল বলেন: তারা ছিল দুই ভাই। বাকিরা বলেন: তারা ছিল দুই অংশীদার, একজন কাফির, অন্যজন মুমিন। আর এরা সেই দুজন, যাদের কাহিনি আল্লাহ সূরা কাহফে বলেছেন, ১৮:৩২ আয়াতে শুরু হওয়া দৃষ্টান্তে। বাগাভী দুজনের নামও দেন। সেই শনাক্তকরণ আর কাহফের যোগসূত্র নিয়ে ৩৭:৫৩ আয়াতের আলোচনায় কথা হয়েছে। তাই এ আয়াতের জন্য বাগাভীর কাছে নতুন যা পাওয়া যায়, তা মুকাতিলের কথাটি।"
+          },
+          {
+            "en": "Muqatil's two brothers move the denial inside a family. A brother is not chosen the way a partner is, and he cannot be left at the end of a contract. Al-Baghawi does not weigh Muqatil against the partners reading, and nothing in the verse decides between them; the Qur'an says only qarin. No commentary fetched for this verse attaches a hadith of the Prophet ﷺ to it, and none names an occasion of revelation. Brothers and partners alike are the commentators' reports about who the companion may have been, not facts the verse supplies.",
+            "bn": "মুকাতিলের দুই ভাই অস্বীকারকে পরিবারের ভেতরে নিয়ে আসে। অংশীদারকে যেভাবে বেছে নেওয়া যায়, ভাইকে সেভাবে বাছা যায় না। চুক্তি ফুরোলে তাকে ছেড়ে চলে যাওয়াও যায় না। বাগাভী মুকাতিলের কথাকে অংশীদারের মতের সঙ্গে মেপে দেখেননি, আর আয়াতেও এমন কিছু নেই যা একটিকে বেছে দেয়। কুরআন শুধু বলে, কারীন। এ আয়াতের জন্য দেখা কোনো তাফসীর নবী ﷺ-এর কোনো হাদীস এর সঙ্গে জোড়েনি, কোনো শানে নুযূলও উল্লেখ করেনি। ভাই হোক বা অংশীদার, দুটোই সাথীটি কে হতে পারে তা নিয়ে তাফসীরকারদের বর্ণনা, আয়াতের দেওয়া তথ্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Kathir Sees No Contradiction",
+          "bn": "ইবন কাসীরের চোখে বিরোধ নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir quotes both sides, Mujahid's devil and Ibn 'Abbas's idolater, and then does something the others do not. Wa la tanafi, he writes: there is no contradiction between what Mujahid said and what Ibn 'Abbas said. His reason is that a shaytan may be of the jinn, and then he whispers within the soul, or he may be of mankind, and then he speaks words that the ears hear. On this account the word devil names what the companion did, not what he was made of, and a human companion can fit it.",
+            "bn": "ইবন কাসীর দুই পক্ষকেই উদ্ধৃত করেন, মুজাহিদের শয়তান আর ইবন আব্বাস (রাঃ)-এর মুশরিক। তারপর তিনি এমন কিছু করেন যা অন্যরা করেননি। তিনি লেখেন, ওয়া লা তানাফী: মুজাহিদ আর ইবন আব্বাসের কথায় কোনো বিরোধ নেই। কারণ শয়তান জিনদের মধ্যেও হয়, তখন সে মনের ভেতরে কুমন্ত্রণা দেয়। আবার মানুষের মধ্যেও হয়, তখন সে এমন কথা বলে যা কানে শোনা যায়। এই হিসাবে শয়তান শব্দটি বলে দেয় সাথীটি কী করত, সে কী দিয়ে তৈরি তা নয়। তাই একজন মানুষ সঙ্গীও এ নামের আওতায় পড়তে পারে।"
+          },
+          {
+            "en": "He grounds this in two passages. In 6:112 Allah says He made for every prophet an enemy, devils from mankind and jinn, inspiring each other with decorative speech in delusion; Ibn Kathir quotes its middle clause. Then he cites the last surah of the Qur'an, quoting its closing verses: from the evil of the retreating whisperer, who whispers into the breasts of mankind, from among the jinn and mankind (114:4 to 114:6). Each of the two, he says, whispers. The surah itself names both sources in its final line.",
+            "bn": "এ কথার ভিত্তি হিসেবে তিনি দুটি জায়গা দেখান। ৬:১১২ আয়াতে আল্লাহ বলেন, তিনি প্রত্যেক নবীর জন্য শত্রু বানিয়েছেন মানুষ ও জিনের মধ্যকার শয়তানদের, যারা ধোঁকা দিতে একে অপরকে চাকচিক্যময় কথা শেখায়। ইবন কাসীর আয়াতটির মাঝের অংশটুকু উদ্ধৃত করেন। এরপর তিনি কুরআনের শেষ সূরার শেষ আয়াতগুলো তুলে দেন: সেই কুমন্ত্রণাদাতার অনিষ্ট থেকে যে বারবার পিছিয়ে যায়, যে মানুষের অন্তরে কুমন্ত্রণা দেয়, জিনদের মধ্য থেকে ও মানুষের মধ্য থেকে (১১৪:৪ থেকে ১১৪:৬)। তাঁর কথায়, দুই দলই কুমন্ত্রণা দেয়। সূরাটি নিজেই শেষ লাইনে দুই উৎসের নাম বলে দেয়।"
+          },
+          {
+            "en": "This is Ibn Kathir's own position, and it should be kept as his. At-Tabari introduces the two readings with ikhtalafa ahl at-ta'wil, the interpreters differed, and al-Baghawi sets them out as separate answers. Al-Qurtubi leads with a close friend and leaves the devil under it has been said. Where they record a disagreement, Ibn Kathir dissolves it. Both approaches are on the page, and this article takes no side between them. What Ibn Kathir's reading offers is a way to hold Mujahid and Ibn 'Abbas together without forcing either of them to give way.",
+            "bn": "এটা ইবন কাসীরের নিজস্ব মত, তাঁর নামেই এটাকে রাখা উচিত। তাবারী দুই পাঠের শুরুতে বলেন, ইখতালাফা আহলুত তাবীল, ব্যাখ্যাকারেরা মতভেদ করেছেন। বাগাভীও দুটোকে আলাদা আলাদা উত্তর হিসেবে সাজান। কুরতুবী শুরু করেন ঘনিষ্ঠ বন্ধুর অর্থ দিয়ে, আর শয়তানের মতটি রাখেন 'বলা হয়েছে'-র অধীনে। তাঁরা যেখানে মতভেদ লিখে রাখেন, ইবন কাসীর সেখানে মতভেদটাই মিটিয়ে দেন। দুই ধারাই পাতায় আছে, আর এ লেখা কোনোটির পক্ষ নিচ্ছে না। ইবন কাসীরের পাঠ এটুকু দেয়: মুজাহিদ আর ইবন আব্বাসকে একসঙ্গে ধরে রাখা যায়, কাউকে পিছু হটতে বাধ্য না করেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whispered Within, Spoken Aloud",
+          "bn": "ভেতরে কুমন্ত্রণা, বাইরে কথা"
+        },
+        "p": [
+          {
+            "en": "Whichever companion it was, the commentators agree on what he pressed. On the devil reading in al-Qurtubi, he whispered denial of the resurrection. In at-Tabari's statement of the devil reading, he was the one who asked whether the speaker really affirmed the rising after death. Al-Baghawi says he denied the resurrection in the world, and as-Sa'di says the same. The doubt has one content and two possible routes, inward as a whisper or outward as speech. Its actual words come in the next two verses, 37:52 and 37:53, and they are not rebuilt here.",
+            "bn": "সাথী যে-ই হোক, সে কী গুঁজে দিত তা নিয়ে তাফসীরকারেরা একমত। কুরতুবীর উল্লেখ করা শয়তান-পাঠে সে পুনরুত্থান অস্বীকারের কুমন্ত্রণা দিত। তাবারী শয়তান-পাঠটি যেভাবে উপস্থাপন করেন, তাতে সে-ই জিজ্ঞেস করত, মৃত্যুর পর আবার ওঠায় বক্তা সত্যিই বিশ্বাস করেন কি না। বাগাভী বলেন, দুনিয়ায় সে পুনরুত্থান অস্বীকার করত, সা'দীও একই কথা বলেন। সন্দেহ একটাই, তবে পৌঁছানোর পথ দুটি হতে পারে: ভেতরে কুমন্ত্রণা হয়ে, নয়তো বাইরে কথা হয়ে। তার আসল শব্দগুলো আসছে পরের দুই আয়াতে, ৩৭:৫২ ও ৩৭:৫৩। সেগুলো এখানে আবার সাজানো হচ্ছে না।"
+          },
+          {
+            "en": "As-Sa'di adds one verb that changes the picture: yalumuni, he used to blame me. The companion did not only disagree; he held the speaker's faith against him. In the constant company that al-Muyassar and al-Qurtubi describe, blame of that kind lands every day, and it can wear a person down without ever winning the argument. This man held firm, and 37:57 will name what held him. Here he says only, I had a companion. Set beside 43:38, where the misled man wishes his qarin far away, the calm of this past tense is the relief of one who came through.",
+            "bn": "সা'দী একটি ক্রিয়া যোগ করেন, যা ছবিটা বদলে দেয়: ইয়ালূমুনী, সে আমাকে দোষ দিত। সাথীটি শুধু ভিন্নমত পোষণ করত না, বক্তার ঈমানকেই তার দোষ বলে ধরত। মুয়াসসার আর কুরতুবী যে সারাক্ষণের সঙ্গের কথা বলেন, সেখানে এমন দোষারোপ রোজ এসে পড়ে। তর্কে না জিতেও তা মানুষকে ক্ষইয়ে দিতে পারে। এই মানুষটি তবু অটল ছিলেন, আর কী তাঁকে ধরে রেখেছিল, ৩৭:৫৭ আয়াত তা বলবে। এখানে তিনি শুধু বলেন, আমার একজন সাথী ছিল। ৪৩:৩৮ আয়াতে বিপথগামী লোকটি তার কারীনকে দূরে চায়। তার পাশে রাখলে এ আয়াতের শান্ত অতীত কালে ধরা পড়ে পার হয়ে আসা মানুষের স্বস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Warrant to Name a Devil",
+          "bn": "কাউকে শয়তান বলার ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "The verse describes one disbeliever's end, recalled by one man in Paradise, and the verses after it place that companion in the middle of the Fire. It describes that and nothing more, and it licenses nothing against any living person or community. Ibn Kathir's word devil, used of a human companion, belongs to a scene whose verdict Allah has already given. It gives no reader the right to brand a friend, a relative or a business partner a devil, or to name anyone for the Fire. Hearts in this world are hidden, and the reckoning belongs to Allah alone.",
+            "bn": "আয়াতটি বর্ণনা করে একজন অবিশ্বাসীর পরিণতি, যা জান্নাতের একজন মানুষ স্মরণ করছেন। পরের আয়াতগুলো সেই সাথীকে দেখায় জাহান্নামের মাঝখানে। আয়াত এটুকুই বলে, এর বেশি নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। মানুষ সঙ্গীর বেলায় ইবন কাসীর যে শয়তান শব্দ ব্যবহার করেন, তা এমন এক দৃশ্যের কথা, যার রায় আল্লাহ আগেই দিয়ে দিয়েছেন। এতে কোনো পাঠক বন্ধু, আত্মীয় বা ব্যবসার অংশীদারকে শয়তান বলে দাগিয়ে দেওয়ার অধিকার পান না, কাউকে নাম ধরে জাহান্নামি ঘোষণা করারও না। দুনিয়ায় অন্তর গোপন থাকে, আর হিসাব কেবল আল্লাহর।"
+          },
+          {
+            "en": "What the verse does hand the reader is a question about nearness. Ibn Kathir's two kinds of whisperer meet in the closing surah of the Qur'an, which teaches the believer to seek refuge from both and ends by naming the jinn and mankind together. The companion in this verse was mulazim, always near, and the doubt he pressed was about the meeting with Allah. A reader can weigh the voices kept closest, the one within and the ones beside, by that same measure. Does this voice make the return to my Lord easier to believe, or easier to mock?",
+            "bn": "আয়াতটি পাঠকের হাতে যা তুলে দেয়, তা কাছের মানুষদের নিয়ে একটা প্রশ্ন। ইবন কাসীরের দুই রকম কুমন্ত্রণাদাতাকে একসঙ্গে পাওয়া যায় কুরআনের শেষ সূরায়। সূরাটি মুমিনকে দুটো থেকেই আশ্রয় চাইতে শেখায়, আর শেষ হয় জিন ও মানুষের নাম একসঙ্গে নিয়ে। এ আয়াতের সাথী ছিল মুলাযিম, সারাক্ষণের সঙ্গী, আর সে যে সন্দেহ গুঁজে দিত তা ছিল আল্লাহর সঙ্গে সাক্ষাৎ নিয়ে। পাঠকও নিজের সবচেয়ে কাছের কণ্ঠগুলোকে, ভেতরেরটা আর পাশেরগুলো, একই মাপে মেপে দেখতে পারেন। এ কণ্ঠ কি রবের কাছে ফেরাকে বিশ্বাস করা সহজ করে, নাকি ঠাট্টা করা?"
+          }
+        ]
+      }
+    ]
+  },
   "37:53": {
     "sections": [
       {
