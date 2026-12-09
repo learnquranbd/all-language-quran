@@ -46397,6 +46397,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The end of those who denied before you is already known: do not walk a road of refusal whose end you have been shown, and follow the way of those who were saved.",
     "lessonBn": "আগে যারা অস্বীকার করেছিল, তাদের পরিণাম তো জানা। যে প্রত্যাখ্যানের পথের শেষ আপনাকে দেখানো হয়েছে, সে পথে হাঁটবেন না, যারা রক্ষা পেয়েছিল তাদের পথ ধরুন।"
+  },
+  "15:31": {
+    "reflectionEn": "One verse earlier every angel bows, all of them together. Then two words break the line: except Iblis. He stands in the same place and hears the same command, yet he will not be counted among those who bow. The verse does not say he could not. It says he refused, and what he refused was a company as much as an act. Pride and envy kept him upright, and that refusal was the first move of an enmity aimed at Adam and his children, which means at me. So the scene asks something quiet of me. When the people around me turn to what Allah asks, what keeps me standing apart? And is the reason I give myself really a reason?",
+    "reflectionBn": "এক আয়াত আগেই সব ফেরেশতা একসঙ্গে সাজদায় লুটিয়ে পড়েছে, একজনও বাকি নেই। তারপর দুটি শব্দে সারিটা ভেঙে যায়: ইবলীস ছাড়া। সে একই জায়গায় দাঁড়িয়ে, একই হুকুম শুনেছে, তবু সাজদাকারীদের দলে নাম লেখাতে রাজি নয়। আয়াত বলে না যে সে পারেনি। বলে, সে অস্বীকার করেছে। আর সে কেবল একটা কাজ থেকে নয়, একটা দলে শামিল হওয়া থেকেও মুখ ফিরিয়েছে। অহংকার আর হিংসা তাকে খাড়া করে রেখেছিল। সেই অস্বীকারই ছিল আদম (আঃ) ও তাঁর সন্তানদের বিরুদ্ধে শত্রুতার প্রথম চাল, মানে আমার বিরুদ্ধেও। তাই দৃশ্যটা চুপিচুপি আমাকে একটা প্রশ্ন করে। আশপাশের মানুষ যখন আল্লাহর হুকুমের দিকে ঝুঁকে পড়ে, কোন জিনিস আমাকে আলাদা করে দাঁড় করিয়ে রাখে? আর নিজেকে যে কারণটা শোনাই, সেটা কি আসলেই কোনো কারণ?",
+    "pointsEn": [
+      "When the people around me turn to prayer or to a good deed, what keeps me standing apart, and is it a reason or only a mood?",
+      "Which act of obedience have I been refusing, not by saying no out loud, but simply by never joining in?",
+      "Where does envy of the honour someone else has received quietly decide what I will and will not do?",
+      "If my small refusals were the first steps of something, where would they be leading me?",
+      "Which gathering of people doing good could I join this week, instead of watching it from the side?"
+    ],
+    "pointsBn": [
+      "আশপাশের সবাই যখন নামাজে বা কোনো ভালো কাজে এগিয়ে যায়, আমাকে কী আলাদা করে রাখে? সেটা কি সত্যিকারের কারণ, নাকি নিছক মেজাজ?",
+      "কোন আমলটা আমি মুখে না বলে, শুধু কখনো শামিল না হয়েই এড়িয়ে চলেছি?",
+      "অন্য কেউ যে সম্মান পেয়েছে, তার প্রতি হিংসা কোথায় চুপচাপ ঠিক করে দেয় আমি কী করব আর কী করব না?",
+      "আমার ছোট ছোট অস্বীকারগুলো যদি কোনো কিছুর প্রথম ধাপ হয়, তবে সেগুলো আমাকে কোথায় নিয়ে যাচ্ছে?",
+      "ভালো কাজে ব্যস্ত কোন মানুষদের সঙ্গে এ সপ্তাহে আমি যোগ দিতে পারি, পাশে দাঁড়িয়ে শুধু দেখার বদলে?"
+    ],
+    "lessonEn": "When those around you bow to what Allah commands, join them; never let pride or envy keep you standing apart, for that refusal was where the enemy's enmity began.",
+    "lessonBn": "আশপাশের মানুষ যখন আল্লাহর হুকুমের সামনে মাথা নত করে, আপনিও তাদের সঙ্গে শামিল হোন। অহংকার বা হিংসাকে কখনো আপনাকে আলাদা করে দাঁড় করিয়ে রাখতে দেবেন না, কারণ শত্রুর শত্রুতা শুরু হয়েছিল ঠিক এমন অস্বীকার থেকেই।"
   }
 };
 

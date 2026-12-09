@@ -2223,6 +2223,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words After All of Them",
+          "bn": "সবার পরে দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The passage has been building towards one scene. In 15:28 and 15:29 Allah tells the angels that He will create a human being from clay, and that once He has proportioned him and breathed into him of His spirit, they are to fall down before him in prostration. Verse 15:30 reports that they did, and it stacks up the words of totality: fa-sajada al-mala'ikatu kulluhum ajma'un, so the angels prostrated, all of them, together. Nothing in that line leaves room for anyone missing.",
+            "bn": "অংশটা ধাপে ধাপে একটা দৃশ্যের দিকে এগোচ্ছিল। ১৫:২৮ ও ১৫:২৯ আয়াতে আল্লাহ ফেরেশতাদের জানান, তিনি কাদামাটি থেকে মানুষ সৃষ্টি করবেন। তাকে পূর্ণ রূপ দিয়ে তাতে নিজের রূহ ফুঁকে দেওয়ার পর তারা যেন তার সামনে সাজদায় পড়ে যায়। ১৫:৩০ আয়াত জানায়, তারা তা-ই করেছে। সেখানে সম্পূর্ণতার শব্দ একটার পর একটা সাজানো: ফাসাজাদাল মালাইকাতু কুল্লুহুম আজমাউন, ফেরেশতারা সাজদা করল, তাদের সবাই, একসঙ্গে। এ বাক্যে কারও বাদ পড়ার জায়গা নেই।"
+          },
+          {
+            "en": "Then 15:31 opens with illa, except, and the whole picture turns on a single name: illa Iblis, aba an yakuna ma'a s-sajidin, except Iblis; he refused to be with those who prostrated. Seven Arabic words carry the one refusal in the scene. The verse gives no reason and records no speech. It reports only that he refused, and it names what he refused in a particular way, which the commentators noticed. The question put to him and his answer come next, in 15:32 and 15:33.",
+            "bn": "তারপর ১৫:৩১ শুরু হয় ইল্লা দিয়ে, মানে ছাড়া। আর পুরো ছবিটা ঘুরে যায় একটা নামে: ইল্লা ইবলীস, আবা আন ইয়াকূনা মাআস সাজিদীন, ইবলীস ছাড়া; সে সাজদাকারীদের সঙ্গে থাকতে অস্বীকার করল। আরবিতে সাতটি শব্দ, আর তাতেই দৃশ্যের একমাত্র অস্বীকার। আয়াত কোনো কারণ বলে না, কারও কথাও তুলে ধরে না। শুধু জানায় যে সে অস্বীকার করেছে। তবে কী অস্বীকার করেছে, সেটা বলে একটু বিশেষ ভঙ্গিতে, আর তাফসীরকারেরা তা লক্ষ করেছেন। তাকে করা প্রশ্ন আর তার জবাব আসে পরে, ১৫:৩২ ও ১৫:৩৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "None Held Back but One",
+          "bn": "একজন ছাড়া কেউ পিছিয়ে থাকেনি"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar, glossing 15:30 and 15:31 together, makes the contrast explicit. The angels all prostrated as their Lord had commanded them, lam yamtani' minhum ahad, not one of them held back; lakin Iblis imtana'a, but Iblis held back from prostrating to Adam (AS) along with the angels who prostrated. It uses one verb, imtana'a, for what none of the angels did and for what Iblis did. The sentence is built so that a single exception stands against a total that is otherwise complete.",
+            "bn": "মুয়াসসার ১৫:৩০ ও ১৫:৩১ একসঙ্গে ব্যাখ্যা করেছে, আর বৈপরীত্যটা খুলে বলেছে। রব যেমন হুকুম দিয়েছিলেন, ফেরেশতারা সবাই তেমনই সাজদা করল। লাম ইয়ামতানি মিনহুম আহাদ, তাদের একজনও পিছিয়ে থাকেনি। লাকিন ইবলীস ইমতানাআ, কিন্তু ইবলীস সাজদাকারী ফেরেশতাদের সঙ্গে আদম (আঃ)-কে সাজদা করা থেকে বিরত থাকল। ফেরেশতাদের কেউ যা করেনি আর ইবলীস যা করল, দুটোর জন্যই মুয়াসসার একই ক্রিয়া ব্যবহার করেছে: ইমতানাআ, বিরত থাকা। বাক্যটা এমনভাবে গড়া যে বাকি সবটা পূর্ণ, আর তার বিপরীতে দাঁড়িয়ে আছে একটিমাত্র ব্যতিক্রম।"
+          },
+          {
+            "en": "At-Tabari's gloss fixes the refusal in time and place. Iblis, he says, refused to be with those who prostrated, in their prostration to Adam when they prostrated, and so he did not prostrate to him with them. Each phrase ties the refusal to the very moment the others obeyed: the same command, the same occasion, the same one to be honoured. Ibn Kathir, in the abridged English tafsir on 15:28 to 15:33, draws the same picture in a phrase: Iblis, amidst all the angels, refused to prostrate. Al-Baghawi simply repeats the verse's wording and adds nothing.",
+            "bn": "তাবারীর ব্যাখ্যা অস্বীকারটাকে সময় আর জায়গার সঙ্গে বেঁধে দেয়। তিনি বলেন, ফেরেশতারা যখন আদমকে সাজদা করছিল, ইবলীস তখন তাদের সেই সাজদায় শামিল হতে অস্বীকার করল। ফলে তাদের সঙ্গে সে তাঁকে সাজদা করল না। প্রতিটি অংশ অস্বীকারটাকে ঠিক সেই মুহূর্তে আটকে রাখে, যখন বাকিরা হুকুম মানছিল। হুকুম একই, উপলক্ষ একই, যাঁকে সম্মান জানানোর কথা তিনিও একই। ইবন কাসীর সংক্ষিপ্ত ইংরেজি তাফসীরে ১৫:২৮ থেকে ১৫:৩৩ প্রসঙ্গে একই ছবি আঁকেন এক কথায়: সব ফেরেশতার মাঝখানে থেকেও ইবলীস সাজদা করতে অস্বীকার করল। বাগাভী শুধু আয়াতের শব্দগুলো আবার উল্লেখ করেন, কিছু যোগ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refusing to Be Among Them",
+          "bn": "তাদের দলে থাকতে অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, which treats 15:31 to 15:40 together, stops at the wording. The verse could have said aba an yasjud, he refused to prostrate. It says instead aba an yakuna ma'a s-sajidin, he refused to be among those who prostrated. Ma'arif reads this as a hint: the main prostrators were the angels, and Iblis, being present with them, was bound by reason to join them. His fault, as it puts it, was his failure to join, and it was against that failure that the divine wrath was directed.",
+            "bn": "মাআরিফুল কুরআন ১৫:৩১ থেকে ১৫:৪০ একসঙ্গে আলোচনা করে, আর এখানে শব্দচয়নের উপর থামে। আয়াত বলতে পারত আবা আন ইয়াসজুদ, সে সাজদা করতে অস্বীকার করল। কিন্তু বলেছে আবা আন ইয়াকূনা মাআস সাজিদীন, সে সাজদাকারীদের দলভুক্ত হতে অস্বীকার করল। মাআরিফের মতে এতে একটা ইঙ্গিত আছে। মূল সাজদাকারী ছিল ফেরেশতারা। ইবলীস তাদের মাঝে উপস্থিত ছিল, তাই যুক্তির দাবিতেই তার উচিত ছিল তাদের সঙ্গে শামিল হওয়া। মাআরিফের ভাষায়, তার অপরাধ ছিল এই শামিল না হওয়া, আর আল্লাহর ক্রোধ নেমেছিল ঠিক সেই ব্যর্থতার উপর।"
+          },
+          {
+            "en": "The reading answers a question Ma'arif raises: the command in this surah is addressed to the angels, so how was Iblis bound by it? It points to 7:12, What prevented you from prostrating when I commanded you, as showing that he too was commanded, and the article on 15:33 sets that argument out. What this verse adds is the phrasing. The refusal is described not only as an act withheld but as a company declined, a place in the ranks that was his to take and that he would not take.",
+            "bn": "এ পাঠ মাআরিফের তোলা একটা প্রশ্নের জবাব দেয়। এ সূরায় হুকুমটা দেওয়া হয়েছে ফেরেশতাদের, তাহলে ইবলীস তাতে বাঁধা পড়ল কীভাবে? মাআরিফ ৭:১২ আয়াতের দিকে ইঙ্গিত করে: আমি যখন তোমাকে হুকুম দিলাম, তখন সাজদা করতে কিসে তোমাকে বাধা দিল? এ থেকে বোঝা যায়, হুকুম তার উপরও ছিল। ১৫:৩৩ আয়াতের প্রবন্ধে সেই যুক্তি বিস্তারিত আছে। এ আয়াত যোগ করে শুধু শব্দের ভঙ্গিটা। এখানে অস্বীকারকে দেখানো হয়েছে কেবল একটা কাজ ফেলে রাখা হিসেবে নয়, একটা দল প্রত্যাখ্যান করা হিসেবেও। কাতারে তার জন্য জায়গা ছিল, অথচ সে সেখানে দাঁড়াতে রাজি হয়নি।"
+          },
+          {
+            "en": "The next verse keeps the same words. In 15:32 Allah asks, ma laka alla takuna ma'a s-sajidin, what is the matter with you that you are not with those who prostrate? The question repeats the phrase of 15:31 almost exactly, so the narration and the address to Iblis use one measure. He is asked about where he is standing, among the bowing or apart from them. The answer he gives in 15:33 is about what he and Adam were made of, and it belongs to its own verse.",
+            "bn": "পরের আয়াতেও একই শব্দ ফিরে আসে। ১৫:৩২ আয়াতে আল্লাহ জিজ্ঞেস করেন, মা লাকা আল্লা তাকূনা মাআস সাজিদীন, তোমার কী হলো যে তুমি সাজদাকারীদের সঙ্গে নেই? প্রশ্নটা ১৫:৩১ আয়াতের কথাটাই প্রায় হুবহু ফিরিয়ে আনে। ফলে ঘটনার বর্ণনা আর ইবলীসকে করা প্রশ্ন, দুটোই একই মাপকাঠিতে মাপা। তাকে জিজ্ঞেস করা হচ্ছে সে কোথায় দাঁড়িয়ে আছে, সাজদাকারীদের মাঝে, নাকি তাদের থেকে আলাদা হয়ে। ১৫:৩৩ আয়াতে সে যে জবাব দেয়, তা তার আর আদমের সৃষ্টির উপাদান নিয়ে, আর সেটা সেই আয়াতেরই আলোচনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pride, Envy and Overreach",
+          "bn": "অহংকার, হিংসা আর বাড়াবাড়ি"
+        },
+        "p": [
+          {
+            "en": "The verse gives no motive; it reports the refusal and moves on. At-Tabari supplies the motive in three words. Iblis did not prostrate with them, he says, takabburan wa hasadan wa baghyan: out of arrogance, envy and transgression. He does not explain the three or rank them. He sets them side by side, as if each were one face of the same refusal. None of them is a reason that could be offered to Allah as an excuse. Each describes what was happening inside the one who refused.",
+            "bn": "আয়াত কোনো উদ্দেশ্যের কথা বলে না। অস্বীকারের খবর দিয়েই এগিয়ে যায়। তাবারী তিনটি শব্দে উদ্দেশ্যটা জানিয়ে দেন। তিনি বলেন, ইবলীস তাদের সঙ্গে সাজদা করেনি তাকাব্বুরান ওয়া হাসাদান ওয়া বাগইয়ান, মানে অহংকার, হিংসা আর সীমালঙ্ঘনের কারণে। তিনটির কোনোটার ব্যাখ্যা তিনি দেন না, কোনোটাকে আগে-পরেও রাখেন না। পাশাপাশি বসিয়ে দেন, যেন একই অস্বীকারের তিনটি চেহারা। এর কোনোটাই এমন কারণ নয় যা আল্লাহর সামনে অজুহাত হিসেবে পেশ করা যায়। প্রতিটিই বলে, যে অস্বীকার করছিল, তার ভেতরে তখন কী চলছিল।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English tafsir, gives a longer list: Iblis refused out of envy, disbelief, stubbornness, arrogance and false pride. He opens the passage by saying that Allah honoured Adam (AS) by commanding the angels to prostrate to him, and among the parallels he cites is 17:62, Do you see this one whom You have honoured above me? Read together, the envy has an object, the honour given to another. The two lists meet in arrogance and envy. That is detail, not disagreement: none of the commentaries fetched for this verse disputes its meaning.",
+            "bn": "ইবন কাসীর সংক্ষিপ্ত ইংরেজি তাফসীরে আরও লম্বা তালিকা দেন: হিংসা, কুফর, একগুঁয়েমি, অহংকার আর মিথ্যা দম্ভ থেকে ইবলীস অস্বীকার করেছিল। অংশটার শুরুতেই তিনি বলেন, ফেরেশতাদের সাজদার হুকুম দিয়ে আল্লাহ আদম (আঃ)-কে সম্মানিত করেছিলেন। যে সমান্তরাল আয়াতগুলো তিনি উল্লেখ করেন, তার একটি ১৭:৬২: বলুন তো, এই যাকে আপনি আমার উপর সম্মান দিলেন? দুটো একসঙ্গে পড়লে হিংসার লক্ষ্যটা স্পষ্ট হয়: অন্যকে দেওয়া সম্মান। দুই তালিকা মিলেছে অহংকার আর হিংসায়। পার্থক্য শুধু বিস্তারে, মতভেদে নয়। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর অর্থ নিয়ে দ্বিমত করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Enmity Started",
+          "bn": "শত্রুতার শুরু যেখানে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's whole comment on the verse is one sentence, and it looks forward rather than back: wa hadhihi awwalu 'adawatihi li-Adama wa dhurriyyatihi, and this is the first of his enmity to Adam and his offspring. On his reading the refusal is not a single bad moment that ended where it happened. It is a beginning. And the word dhurriyya, offspring, carries the enmity past Adam (AS) himself to everyone descended from him, which includes every person who has ever read or heard this verse.",
+            "bn": "এ আয়াতে সা'দীর পুরো মন্তব্য একটিমাত্র বাক্য, আর তা পেছনে নয়, সামনে তাকায়: ওয়া হাযিহী আওয়ালু আদাওয়াতিহী লি-আদামা ওয়া যুররিয়্যাতিহী, এটাই আদম ও তাঁর বংশধরদের প্রতি তার শত্রুতার শুরু। তাঁর পাঠে অস্বীকারটা কোনো এক মুহূর্তের ভুল নয়, যা সেখানেই শেষ হয়ে গেছে। এ একটা সূচনা। যুররিয়্যা শব্দের অর্থ বংশধর। এ শব্দ শত্রুতাটাকে আদম (আঃ)-এর গণ্ডি পেরিয়ে তাঁর প্রত্যেক সন্তানের কাছে পৌঁছে দেয়। যে মানুষ কখনো এ আয়াত পড়েছে বা শুনেছে, সে-ও তার মধ্যে পড়ে।"
+          },
+          {
+            "en": "The surah shows where that beginning leads, and the later verses are only pointed to here. Iblis asks for respite in 15:36, and in 15:39 and 15:40 he declares his aim against Adam's descendants, excepting only Allah's sincere servants. Taken with Ibn Kathir's remark that the prostration was an honour given to Adam, as-Sa'di's sentence suggests an order worth noticing. The first act of enmity towards humankind was not an attack on anyone. It was a refusal to honour one of them when Allah had honoured him.",
+            "bn": "সেই সূচনা কোথায় গিয়ে পৌঁছায়, সূরাটা তা দেখায়। পরের আয়াতগুলোর দিকে এখানে শুধু ইশারা করা হলো। ১৫:৩৬ আয়াতে ইবলীস অবকাশ চায়। ১৫:৩৯ ও ১৫:৪০ আয়াতে আদমের বংশধরদের বিরুদ্ধে নিজের লক্ষ্য ঘোষণা করে, শুধু আল্লাহর একনিষ্ঠ বান্দাদের বাদ রেখে। ইবন কাসীর বলেছেন, সাজদাটা ছিল আদমকে দেওয়া সম্মান। সেই কথার পাশে সা'দীর বাক্যটা রাখলে একটা ক্রম চোখে পড়ে। মানুষের প্রতি প্রথম শত্রুতা কারও উপর হামলা ছিল না। আল্লাহ যাকে সম্মান দিলেন, তাকে সম্মান জানাতে অস্বীকার করাই ছিল সেই প্রথম শত্রুতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Exception From Another Kind",
+          "bn": "ভিন্ন জাত থেকে ব্যতিক্রম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's note on this verse is about its first word, illa, and it is a jurist's note. The question is whether an exception may take out something of a different kind from what it is excepted from, as when a man acknowledges that he owes a dinar except a garment, or ten garments except a measure of wheat. Ash-Shafi'i, he reports, holds such an exception valid, and holds it so alike for goods that are measured, goods that are weighed and goods otherwise quantified.",
+            "bn": "এ আয়াতে কুরতুবীর আলোচনা প্রথম শব্দ ইল্লা নিয়ে, আর সেটা একজন ফকীহের আলোচনা। প্রশ্ন হলো, ব্যতিক্রম দিয়ে কি এমন জিনিস বাদ দেওয়া যায়, যা মূল জিনিসের জাতের নয়? যেমন কেউ স্বীকার করল, আমার কাছে অমুকের এক দীনার পাওনা, একটা কাপড় ছাড়া। কিংবা ১০টি কাপড়, এক মাপ গম ছাড়া। কুরতুবী জানান, শাফিঈর মতে এমন ব্যতিক্রম বৈধ। মাপের জিনিস, ওজনের জিনিস কিংবা অন্যভাবে পরিমাণ ঠিক করা জিনিস, সবখানেই তাঁর কাছে নিয়মটা এক।"
+          },
+          {
+            "en": "Malik and Abu Hanifa, al-Qurtubi goes on, allow an exception of something measured from something weighed, or the reverse, so that dirhams may be excepted from wheat. But an exception of valued goods from measured or weighed ones, ten dinars except a garment, is not valid, and the one who acknowledged the debt owes the full sum. Muhammad ibn al-Hasan rejects an exception from another kind altogether. Al-Qurtubi names the sides; for ash-Shafi'i he argues that the word of exception is used both within a kind and outside it.",
+            "bn": "কুরতুবী আরও বলেন, মালিক ও আবু হানীফা মাপের জিনিস থেকে ওজনের জিনিস, কিংবা ওজনের জিনিস থেকে মাপের জিনিস বাদ দেওয়া বৈধ মনে করেন। তাই গম থেকে দিরহাম বাদ দেওয়া চলে। কিন্তু মাপ বা ওজনের জিনিস থেকে দাম-ধরা জিনিস বাদ দেওয়া, যেমন ১০ দীনার, একটা কাপড় ছাড়া, তাঁদের মতে বৈধ নয়। তখন স্বীকারকারীকে পুরো অঙ্কই দিতে হবে। মুহাম্মাদ ইবনুল হাসান ভিন্ন জাত থেকে ব্যতিক্রম একেবারেই মানেন না। কুরতুবী সব পক্ষের নাম বলেন, আর শাফিঈর পক্ষে যুক্তি দেন যে ব্যতিক্রমের শব্দ একই জাতের ভেতরেও চলে, বাইরেও।"
+          },
+          {
+            "en": "His evidence is the Qur'an and poetry. In 19:62 the people of the Garden hear no idle talk there, illa salaman, only peace: peace excepted from idle talk. Likewise, he says, the angels prostrated, illa Iblis, and he cites 18:50, except Iblis; he was of the jinn. Then a line of verse: a land with no companion in it except male gazelles and white camels, animals excepted from human company, and a second line from an-Nabigha. The genus of Iblis enters only here, inside a legal argument; Ma'arif and Ibn Kathir describe him simply as present among the angels, and this article settles nothing on it.",
+            "bn": "তাঁর প্রমাণ কুরআন আর কবিতা। ১৯:৬২ আয়াতে জান্নাতবাসীরা সেখানে কোনো অনর্থক কথা শুনবে না, ইল্লা সালামা, কেবল সালাম ছাড়া। অর্থাৎ অনর্থক কথা থেকে সালামকে বাদ দেওয়া হয়েছে। তিনি বলেন, এখানেও তেমনই: ফেরেশতারা সাজদা করল, ইল্লা ইবলীস। সঙ্গে উল্লেখ করেন ১৮:৫০, ইবলীস ছাড়া; সে ছিল জ্বিনদের একজন। তারপর একটা কবিতার পঙ্‌ক্তি: এমন এক জনপদ, যেখানে কোনো সঙ্গী নেই, পুরুষ হরিণ আর সাদা উট ছাড়া। মানুষের সঙ্গ থেকে এখানে পশুকে বাদ দেওয়া হয়েছে। আরেকটি পঙ্‌ক্তি নাবিগার। ইবলীসের জাতের প্রশ্ন এখানে আসে কেবল একটা ফিকহি যুক্তির ভেতরে। মাআরিফ ও ইবন কাসীর তাকে শুধু ফেরেশতাদের মাঝে উপস্থিত বলে বর্ণনা করেন। এ প্রবন্ধ এ প্রশ্নের কোনো মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Sources Do Not Add",
+          "bn": "তাফসীরে যা পাওয়া যায় না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic tafsir on this verse contains one item only, and it comes with his own verdict. He notes that at-Tabari transmitted here a report through Shabib ibn Bishr from 'Ikrima from Ibn 'Abbas, about angels who were given the same command before Adam's creation. Ibn Kathir calls it gharib 'ajib, strange and astonishing, says that its being established from Ibn 'Abbas is doubtful, and judges that it appears to be from the Isra'iliyyat, and Allah knows best. It is mentioned here with that verdict, and nothing is built on it.",
+            "bn": "এ আয়াতে ইবন কাসীরের আরবি তাফসীরে একটিমাত্র বিষয় আছে, আর সঙ্গে আছে তাঁর নিজের রায়। তিনি জানান, তাবারী এখানে শাবীব ইবন বিশর থেকে, তিনি ইকরিমা থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা এনেছেন। বিষয়: আদমের সৃষ্টির আগে কিছু ফেরেশতাকে একই হুকুম দেওয়ার কথা। ইবন কাসীর একে বলেন গারীব আজীব, অদ্ভুত ও বিস্ময়কর। ইবন আব্বাস থেকে এর প্রমাণ নিয়ে তিনি সন্দেহ প্রকাশ করেন, আর বলেন, বাহ্যত এটা ইসরাঈলি বর্ণনা, আল্লাহই ভালো জানেন। তাঁর এ রায়সহ বর্ণনাটির কথা শুধু উল্লেখ করা হলো। এর উপর কিছুই দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, and none is supplied here. Nor do they give it an occasion of revelation; it sits inside the surah's telling of Adam's creation and Iblis's refusal. The same refusal is told elsewhere, at 2:34, 7:12, 17:62, 18:50 and 38:74 to 38:76, each passage with its own wording and its own verse to explain it. The words to be weighed here are only these seven.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, এখানেও কোনো হাদীস আনা হয়নি। আয়াতটি নাযিলের কোনো উপলক্ষও তারা উল্লেখ করেনি। আদমের সৃষ্টি আর ইবলীসের অস্বীকারের যে কাহিনি সূরাটি বলছে, আয়াতটি তার ভেতরেই বসানো। একই অস্বীকারের কথা কুরআনের অন্য জায়গাতেও আছে: ২:৩৪, ৭:১২, ১৭:৬২, ১৮:৫০, আর ৩৮:৭৪ থেকে ৩৮:৭৬। প্রতিটি অংশের নিজস্ব শব্দ আছে, আর প্রতিটির ব্যাখ্যা তার নিজের আয়াতে। এখানে ভেবে দেখার জন্য শব্দ কেবল এই সাতটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Iblis Is No One's Label",
+          "bn": "ইবলীস কারও উপাধি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what Iblis did, and it licenses nothing against any living person or community. Nobody may use it to call a rival Iblis, or to brand a people, a family or a group as sharing his refusal. Where a commentator touches on what Iblis was, as al-Qurtubi does in passing, the question concerns him alone and is not a category for sorting human beings. The verse turns the reader's eyes inward, towards the reader's own refusals, and not outward towards anyone else.",
+            "bn": "কথাটা খোলাখুলি বলা দরকার। আয়াতটি ইবলীসের কাজের বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। প্রতিপক্ষকে ইবলীস ডাকা, কিংবা কোনো জাতি, পরিবার বা গোষ্ঠীর গায়ে তার অস্বীকারের ছাপ লাগানো, এ আয়াত দিয়ে কারও জন্য বৈধ হয় না। কুরতুবী যেমন প্রসঙ্গক্রমে ইবলীসের জাত নিয়ে কথা তুলেছেন, সে প্রশ্ন শুধু তাকে নিয়েই। মানুষকে ভাগ করার কোনো মাপকাঠি তা নয়। আয়াতটি পাঠকের চোখ ফেরায় নিজের দিকে, নিজের অস্বীকারগুলোর দিকে। অন্য কারও দিকে আঙুল তোলার জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joining the Rows That Bow",
+          "bn": "সাজদার কাতারে শামিল হওয়া"
+        },
+        "p": [
+          {
+            "en": "Read with Ma'arif's hint, the verse names a temptation that is easy to miss: not refusing a command outright, but declining to be counted with those who obey it. A person can stand at the edge of every good gathering with a reason ready, too busy, too tired, too different from the people in it. The commentaries name what lay beneath that stance in Iblis: arrogance, envy and transgression. The honest question is whether any of the three is quietly holding me upright while others bow.",
+            "bn": "মাআরিফের ইঙ্গিত মাথায় রেখে পড়লে আয়াতটি এমন এক প্রলোভনের নাম বলে, যা সহজে চোখ এড়িয়ে যায়। সরাসরি হুকুম অমান্য করা নয়, বরং যারা হুকুম মানছে তাদের দলে নিজেকে গুনতে না দেওয়া। মানুষ প্রতিটি ভালো জমায়েতের কিনারে দাঁড়িয়ে থাকতে পারে, হাতে তৈরি অজুহাত নিয়ে: ব্যস্ত, ক্লান্ত, ওদের মতো নই। ইবলীসের সেই অবস্থানের তলায় কী ছিল, তাফসীরগুলো তার নাম বলে দিয়েছে: অহংকার, হিংসা আর সীমালঙ্ঘন। সৎ প্রশ্নটা তাই এই: অন্যরা যখন সাজদায় যায়, এই তিনটির কোনোটা কি চুপচাপ আমাকে খাড়া করে রেখেছে?"
+          },
+          {
+            "en": "The verse also offers the remedy by its shape. Every angel bowed, and the line was whole except at one place. To join is to close that gap. Joining asks for no special standing, only a willingness to be one among many in obeying Allah, to let an honour given to someone else pass without resentment, and to take the place in the ranks that was always open. As-Sa'di saw an enmity begin at this refusal; the reader can begin something else at the opposite choice.",
+            "bn": "আয়াতটির গড়নেই প্রতিকারের ইশারা আছে। সব ফেরেশতা সাজদা করেছিল। সারিটা পূর্ণ ছিল, শুধু এক জায়গায় ফাঁক। শামিল হওয়া মানে সেই ফাঁকটা বন্ধ করা। এর জন্য বিশেষ কোনো মর্যাদা লাগে না। লাগে শুধু আল্লাহর হুকুম মানার বেলায় অনেকের মধ্যে একজন হতে রাজি থাকা। অন্য কাউকে দেওয়া সম্মান মনে ক্ষোভ না রেখে মেনে নেওয়া। আর কাতারে যে জায়গাটা বরাবর খালি ছিল, সেখানে গিয়ে দাঁড়ানো। সা'দী এই অস্বীকারে একটা শত্রুতার শুরু দেখেছিলেন। পাঠক উল্টো পথটা বেছে নিয়ে শুরু করতে পারেন অন্য কিছু।"
+          }
+        ]
+      }
+    ]
+  },
   "15:33": {
     "sections": [
       {
