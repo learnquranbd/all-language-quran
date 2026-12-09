@@ -48793,6 +48793,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Convey the truth you know fully and to everyone alike, claim no knowledge Allah has kept to Himself, and live ready for a promise whose time is unknown.",
     "lessonBn": "যে সত্য জানেন তা পুরোটা আর সবার কাছে সমানভাবে পৌঁছে দিন, আল্লাহ যে জ্ঞান নিজের কাছে রেখেছেন তার দাবি করবেন না, আর যে ওয়াদার সময় অজানা তার জন্য প্রস্তুত হয়ে থাকুন।"
+  },
+  "22:42": {
+    "reflectionEn": "Nine words, and not one of them tells the Prophet ﷺ to argue harder. If they deny you, the verse says, then before them the people of Nuh denied, and 'Ad, and Thamud. The comfort is a list of names. He is placed in a long line of messengers who were refused, and his deniers in a long line of peoples who refused. Being rejected did not make those messengers wrong, and being many did not make their deniers right. When something true that I carry is met with a shrug or a sneer, do I take the refusal as a verdict on the truth? Or do I remember how old this pattern is, stay patient, and keep going?",
+    "reflectionBn": "নয়টি শব্দ, তার একটিও নবী ﷺ-কে আরও জোরে তর্ক করতে বলে না। আয়াত বলছে, তারা যদি আপনাকে মিথ্যা বলে, তবে তাদের আগে নূহের সম্প্রদায়ও মিথ্যা বলেছিল, ‘আদও, সামূদও। সান্ত্বনাটা আসলে কয়েকটি নামের তালিকা। তাঁকে দাঁড় করানো হলো প্রত্যাখ্যাত রাসূলদের দীর্ঘ সারিতে, আর তাঁর অস্বীকারকারীদের দাঁড় করানো হলো প্রত্যাখ্যানকারী জাতিগুলোর সারিতে। প্রত্যাখ্যাত হয়েছিলেন বলে সেই রাসূলরা ভুল প্রমাণিত হননি। সংখ্যায় বেশি ছিল বলে অস্বীকারকারীরাও ঠিক হয়ে যায়নি। আমার হাতে থাকা কোনো সত্য কথা যখন কেউ তাচ্ছিল্যে উড়িয়ে দেয়, তখন কি আমি সেই প্রত্যাখ্যানকেই সত্যের বিচার বলে ধরে নিই? নাকি মনে করি, এ ধারা কত পুরোনো, তারপর ধৈর্য ধরে নিজের পথে চলতে থাকি?",
+    "pointsEn": [
+      "The last time something true I said was rejected, did I start doubting the truth itself, or only my way of saying it?",
+      "When I am mocked for doing what is right, whose example do I reach for: the crowd around me, or the patient people who came before?",
+      "Do I quietly measure what is right by how many people accept it?",
+      "Is there someone I have brushed aside, not because they were wrong, but because agreeing with them would cost me something?",
+      "What would it mean this week to keep doing right without needing anyone's approval for it?"
+    ],
+    "pointsBn": [
+      "শেষবার আমার বলা কোনো সত্য কথা যখন কেউ মানেনি, আমি কি সত্যটাকেই সন্দেহ করতে শুরু করেছিলাম, নাকি শুধু নিজের বলার ধরনটাকে?",
+      "সঠিক কাজ করার জন্য যখন লোকে বিদ্রূপ করে, আমি কার দৃষ্টান্ত আঁকড়ে ধরি: চারপাশের ভিড়ের, নাকি আগের যুগের ধৈর্যশীল মানুষদের?",
+      "কতজন মেনে নিল, সেটা দিয়েই কি আমি মনে মনে ঠিক-ভুল মাপি?",
+      "এমন কেউ কি আছে, যাকে আমি উড়িয়ে দিয়েছি তার কথা ভুল ছিল বলে নয়, বরং তার কথা মানলে আমার কিছু হারাতে হতো বলে?",
+      "এ সপ্তাহে কারও বাহবার অপেক্ষা না করে সঠিক কাজ চালিয়ে যাওয়ার মানে আমার জীবনে কী দাঁড়ায়?"
+    ],
+    "lessonEn": "Rejection is old and proves nothing against the truth. When what is right in your hands is refused, remember those who came before, be patient, and keep going.",
+    "lessonBn": "প্রত্যাখ্যান নতুন কিছু নয়, আর তা সত্যকে মিথ্যা প্রমাণ করে না। আপনার হাতের সঠিক জিনিসটি কেউ না মানলে আগের মানুষদের কথা মনে করুন, ধৈর্য ধরুন, আর চলতে থাকুন।"
   }
 };
 

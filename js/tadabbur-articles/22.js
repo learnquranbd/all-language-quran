@@ -2399,6 +2399,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Passage Turns to Him",
+          "bn": "কথার মুখ এবার তাঁর দিকে"
+        },
+        "p": [
+          {
+            "en": "The verses just before speak about the believers in the third person: Allah defends those who believe (22:38), permission is given to those who are fought because they were wronged (22:39), they were driven from their homes only for saying our Lord is Allah (22:40), and if established in the land they keep up the prayer (22:41). Then the address turns to one person. Wa-in yukadhdhibuka fa-qad kadhdhabat qablahum qawmu Nuhin wa-'Adun wa-Thamud: and if they deny you, then before them the people of Nuh denied, and 'Ad, and Thamud.",
+            "bn": "আগের আয়াতগুলো মু'মিনদের কথা বলছিল খানিকটা দূর থেকে, তাদের সম্পর্কে: আল্লাহ মু'মিনদের রক্ষা করেন (২২:৩৮), যাদের বিরুদ্ধে যুদ্ধ করা হয় তাদের অনুমতি দেওয়া হলো কারণ তাদের উপর জুলুম হয়েছে (২২:৩৯), শুধু 'আমাদের রব আল্লাহ' বলার কারণে তাদের ঘর থেকে বের করে দেওয়া হয়েছে (২২:৪০), আর ক্ষমতা পেলে তারা নামায কায়েম করে (২২:৪১)। এরপর কথা ঘুরে যায় একজন মানুষের দিকে। ওয়া ইন ইউকাযযিবূকা ফাকাদ কাযযাবাত কাবলাহুম কাওমু নূহিন ওয়া ‘আদুন ওয়া সামূদ: তারা যদি আপনাকে মিথ্যা বলে, তবে তাদের আগে নূহের সম্প্রদায়ও মিথ্যা বলেছিল, ‘আদও, সামূদও।"
+          },
+          {
+            "en": "Who are they? The verse does not say, and the commentators fill the gap the same way. At-Tabari paraphrases it as: if these who associate partners with Allah deny you, O Muhammad, and he glosses before them as before the idolaters of Quraysh. The Muyassar reads it as your people, O Messenger. As-Sa'di has these idolaters, and Ibn Kathir speaks of those among his own people who opposed him. The denial in view, then, is the one the Prophet ﷺ met at home, from his own kin and city.",
+            "bn": "তারা কারা? আয়াত নাম বলে না, আর তাফসীরকারেরা ফাঁকটা পূরণ করেন একইভাবে। তাবারী আয়াতটি খুলে বলেন এভাবে: হে মুহাম্মাদ, আল্লাহর সঙ্গে শরীককারী এই লোকেরা যদি আপনাকে মিথ্যা বলে। আর 'তাদের আগে' কথাটির ব্যাখ্যায় তিনি বলেন, কুরাইশের মুশরিকদের আগে। মুয়াসসার পড়ে: হে রাসূল, আপনার সম্প্রদায়। সা'দী বলেন এই মুশরিকরা, আর ইবন কাসীর বলেন তাঁর নিজের সম্প্রদায়ের মধ্যে যারা তাঁর বিরোধিতা করেছিল। অর্থাৎ এখানে যে অস্বীকারের কথা, তা নবী ﷺ পেয়েছিলেন ঘরের ভেতর থেকে, নিজের আত্মীয় আর নিজের শহরের মানুষের কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Condolence Before Any Command",
+          "bn": "আদেশের আগে সমবেদনা"
+        },
+        "p": [
+          {
+            "en": "On what the verse is for, every commentary fetched for it says the same thing in nearly the same words. Ibn Kathir: Allah says this consoling His Prophet Muhammad over the denial of those of his people who opposed him. Al-Baghawi: He consoles His Prophet ﷺ. At-Tabari: consoling His Prophet over the harm the idolaters did him. Al-Qurtubi uses two words together, tasliya and ta'ziya, consolation and condolence, the second being the word Arabic also uses for comforting someone in grief. There is no rival reading in these files to report.",
+            "bn": "আয়াতটি কী উদ্দেশ্যে, এ প্রশ্নে এ আয়াতের যত তাফসীর আনা হয়েছে, সবাই প্রায় একই ভাষায় একই কথা বলেন। ইবন কাসীর বলেন, আল্লাহ এ কথা বলছেন তাঁর নবী মুহাম্মাদকে সান্ত্বনা দিতে, কারণ তাঁর সম্প্রদায়ের বিরোধীরা তাঁকে মিথ্যা বলছিল। বাগাভী বলেন, তিনি তাঁর নবী ﷺ-কে সান্ত্বনা দিচ্ছেন। তাবারী বলেন, মুশরিকদের দেওয়া কষ্টের মুখে তিনি নবীকে সান্ত্বনা দিচ্ছেন। কুরতুবী দুটি শব্দ পাশাপাশি রাখেন: তাসলিয়া আর তা'যিয়া, অর্থাৎ সান্ত্বনা আর সমবেদনা। দ্বিতীয় শব্দটি আরবিতে শোকগ্রস্ত মানুষকে প্রবোধ দেওয়ার বেলায়ও ব্যবহৃত হয়। এসব তাফসীরে এর বিপরীত কোনো ব্যাখ্যা নেই।"
+          },
+          {
+            "en": "At-Tabari adds a second purpose beside the first: the verse also urges him to patience over the insult and the denial that reached him from them. Yet the verse itself contains no command. It does not say be patient, or answer them, or leave them. It states a fact about the past and lets the fact do the work. The instruction to be patient sits in the commentators' glosses, drawn out of the comfort, as if the comfort were meant to make the patience possible before anyone asked for it.",
+            "bn": "তাবারী প্রথম উদ্দেশ্যের পাশে আরেকটি উদ্দেশ্য যোগ করেন: আয়াতটি তাদের দেওয়া গালমন্দ আর মিথ্যা বলার মুখে নবীকে ধৈর্যের দিকে উৎসাহও দেয়। অথচ আয়াতের ভেতরে কোনো আদেশ নেই। ধৈর্য ধরুন, জবাব দিন, কিংবা তাদের ছেড়ে দিন, এমন কিছুই বলা হয়নি। আয়াত অতীতের একটি সত্য জানিয়ে দেয়, তারপর সেই সত্যকেই কাজ করতে দেয়। ধৈর্যের নির্দেশটা এসেছে তাফসীরকারদের ব্যাখ্যায়, সান্ত্বনার ভেতর থেকে বের করে আনা। যেন সান্ত্বনাটা দেওয়াই হয়েছে এমনভাবে, যাতে কেউ চাওয়ার আগেই ধৈর্য ধরা সহজ হয়ে যায়।"
+          },
+          {
+            "en": "The Qur'an makes the same move elsewhere with the first of the three names. At the close of Nuh's long story in Surat Hud, the Prophet ﷺ is told that this is news of the unseen he did not know before, and then: fa-sbir, inna l-'aqibata li-l-muttaqin, so be patient; the outcome belongs to the God-conscious (11:49). There the story comes first and the word patience follows it openly. Here the story is reduced to a single name, and the patience is left for the listener to supply.",
+            "bn": "তিনটি নামের প্রথমটি নিয়ে কুরআন অন্য জায়গায়ও একই কাজ করেছে। সূরা হূদে নূহ (আঃ)-এর দীর্ঘ কাহিনির শেষে নবী ﷺ-কে বলা হয়, এগুলো অদৃশ্যের খবর, যা আপনি আগে জানতেন না। তারপর: ফাসবির, ইন্নাল ‘আকিবাতা লিল মুত্তাকীন, অতএব ধৈর্য ধরুন, শেষ পরিণাম মুত্তাকীদেরই (১১:৪৯)। সেখানে আগে কাহিনি এসেছে, তারপর খোলাখুলি ধৈর্যের কথা। এখানে গোটা কাহিনি ছোট হয়ে একটি নামে এসে ঠেকেছে, আর ধৈর্যের কথাটা শ্রোতাকেই নিজে থেকে বুঝে নিতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refused Despite the Proof",
+          "bn": "প্রমাণ থাকা সত্ত্বেও প্রত্যাখ্যান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names what was being denied. If they deny you, he writes, in what you have brought them of the truth and the proof, and in the punishment you promise them for their disbelief. Two things, then: a message carrying its own evidence, and a warning. Ibn Kathir, quoting the passage from this verse to and Musa was denied in 22:44, adds a single qualifier: this was despite the clear signs and plain proofs that had come. In both glosses the refusal is not presented as a gap in the evidence.",
+            "bn": "কী অস্বীকার করা হচ্ছিল, তাবারী তা স্পষ্ট করে দেন। তাঁর ভাষায়: তারা যদি আপনাকে মিথ্যা বলে, আপনি তাদের কাছে যে সত্য আর প্রমাণ নিয়ে এসেছেন সে বিষয়ে, আর কুফরের জন্য তাদের যে শাস্তির কথা আপনি শোনান সে বিষয়ে। অর্থাৎ দুটি জিনিস: নিজের প্রমাণ নিজেই বহন করে এমন একটি বার্তা, আর একটি সতর্কবাণী। ইবন কাসীর এ আয়াত থেকে ২২:৪৪ আয়াতের 'আর মূসাকে মিথ্যা বলা হয়েছিল' পর্যন্ত উদ্ধৃত করে একটি কথা জুড়ে দেন: এটা ঘটেছিল স্পষ্ট নিদর্শন আর পরিষ্কার প্রমাণ আসার পরও। দুই ব্যাখ্যাতেই প্রত্যাখ্যানের কারণ হিসেবে প্রমাণের ঘাটতির কথা আসেনি।"
+          },
+          {
+            "en": "The Qur'an says as much in a verse that opens almost the same way. Fa-in kadhdhabuka, then if they deny you, messengers before you were denied who came with clear proofs, and scriptures, and the illuminating Book (3:184). Clarity on one side and refusal on the other stand together in one sentence. Nothing in the commentaries fetched for 22:42 attaches a hadith to this verse; the one narration quoted in the grouped commentary concerns the respite in 22:44 and is left to that verse.",
+            "bn": "প্রায় একই ভঙ্গিতে শুরু হওয়া আরেকটি আয়াতে কুরআন নিজেই কথাটা বলেছে। ফাইন কাযযাবূকা: তারা যদি আপনাকে মিথ্যা বলে, তবে আপনার আগেও রাসূলদের মিথ্যা বলা হয়েছে, যাঁরা এসেছিলেন স্পষ্ট প্রমাণ, সহীফা আর আলো দানকারী কিতাব নিয়ে (৩:১৮৪)। এক বাক্যেই এক দিকে স্পষ্টতা, অন্য দিকে প্রত্যাখ্যান। ২২:৪২ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। দলবদ্ধ তাফসীরে যে একটি বর্ণনা উদ্ধৃত হয়েছে, সেটি ২২:৪৪ আয়াতের অবকাশ দেওয়ার প্রসঙ্গে, তাই সেটি ওই আয়াতের জন্যই রাখা হলো।"
+          },
+          {
+            "en": "This matters for how the comfort works. If the earlier peoples had refused for lack of evidence, their story would say nothing to a messenger whose evidence was plain. Because they refused with the proofs in front of them, their story says something exact: refusal is not a verdict on what was brought. A truth does not become doubtful because it is turned down, and the one who carries it need not read rejection as failure of the message.",
+            "bn": "সান্ত্বনাটা কীভাবে কাজ করে, এখানেই তা বোঝা যায়। আগের জাতিগুলো যদি প্রমাণের অভাবে অস্বীকার করত, তাহলে যে রাসূলের প্রমাণ স্পষ্ট, তাঁর জন্য সেই কাহিনিতে কোনো বার্তা থাকত না। কিন্তু তারা প্রমাণ চোখের সামনে রেখেই অস্বীকার করেছিল। তাই কাহিনিটা একটা নির্দিষ্ট কথা বলে: প্রত্যাখ্যান আনা বার্তার বিরুদ্ধে কোনো রায় নয়। কেউ না মানলেই সত্য সন্দেহজনক হয়ে যায় না। আর যিনি তা বহন করেন, প্রত্যাখ্যানকে তাঁর বার্তার ব্যর্থতা ভাবার কারণ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not the First Messenger Refused",
+          "bn": "প্রত্যাখ্যাত প্রথম রাসূল নন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di puts the comfort in a sentence with two halves. If these idolaters deny you, you are not the first messenger to be denied, and they are not the first nation to deny its messenger. The first half takes away the loneliness of being the first to suffer something. The second half does something less expected: it places the deniers too in a company, and a company with a known ending. Both the one refused and those refusing are shown that they stand in a line much older than themselves.",
+            "bn": "সা'দী সান্ত্বনাটা দেন দুই অংশের একটি বাক্যে। এই মুশরিকরা যদি আপনাকে মিথ্যা বলে, তবে আপনি প্রথম রাসূল নন যাঁকে মিথ্যা বলা হলো, আর তারাও প্রথম জাতি নয় যারা নিজেদের রাসূলকে মিথ্যা বলল। প্রথম অংশ সেই একাকীত্ব দূর করে, যা কোনো কষ্টের প্রথম ভুক্তভোগী হলে আসে। দ্বিতীয় অংশ যা করে, তা ততটা প্রত্যাশিত নয়। অস্বীকারকারীদেরও সে একটি দলে দাঁড় করায়, আর সে দলের পরিণতি জানা। যাঁকে প্রত্যাখ্যান করা হলো আর যারা প্রত্যাখ্যান করল, দুই পক্ষই দেখতে পায়, তারা দাঁড়িয়ে আছে নিজেদের চেয়ে অনেক পুরোনো এক সারিতে।"
+          },
+          {
+            "en": "At-Tabari gives that line a name. Their denial, he says, is the sunna of their brothers among the nations that have passed away, nations that denied the messengers of Allah and associated others with Him, and it is their minhaj, their method, before them. The word brothers is his, and it makes the kinship one of conduct, not of blood or land. Then he draws the consequence for the Prophet ﷺ: fa-la yasuddannaka dhalik, so let that not turn you aside. A pattern that has a name cannot ambush anyone.",
+            "bn": "তাবারী এ সারির একটা নাম দেন। তাঁর মতে তাদের এই অস্বীকার হলো বিগত জাতিগুলোর মধ্যে তাদের ভাইদের সুন্নাত, অর্থাৎ চলে আসা রীতি। সেসব জাতি আল্লাহর রাসূলদের মিথ্যা বলেছিল আর আল্লাহর সঙ্গে শরীক করেছিল। এটাই তাদের আগের লোকদের মিনহাজ, অর্থাৎ চলার পথ। 'ভাই' শব্দটা তাবারীর নিজের, আর তা আত্মীয়তাকে রক্ত বা ভূখণ্ডের নয়, আচরণের সম্পর্ক বানিয়ে দেয়। তারপর নবী ﷺ-এর জন্য তিনি সিদ্ধান্ত টানেন: ফালা ইয়াসুদ্দান্নাকা যালিক, এটা যেন আপনাকে পথ থেকে সরিয়ে না দেয়। যে ধারার নাম জানা, সে ধারা কাউকে অতর্কিতে ধরতে পারে না।"
+          },
+          {
+            "en": "There is a second line implied in the first. If denial has a lineage, so does the patience of those who were denied. Nothing here makes any reader a prophet, and the verse is addressed to one man. But whoever holds to what is true and meets scorn for it may take from the verse that the scorn is not new, that it was met before by better people, and that it decided nothing about the truth then either.",
+            "bn": "প্রথম সারির ভেতরেই আরেকটি সারির ইঙ্গিত আছে। অস্বীকারের যদি বংশধারা থাকে, তবে যাঁদের অস্বীকার করা হয়েছিল তাঁদের ধৈর্যেরও আছে। এখানে কোনো পাঠককে নবী বানানো হচ্ছে না, আয়াতের সম্বোধনও একজন মানুষের প্রতি। তবু যে কেউ সত্য আঁকড়ে ধরে বিদ্রূপের মুখে পড়েন, তিনি এ আয়াত থেকে এতটুকু নিতে পারেন: এই বিদ্রূপ নতুন নয়। তাঁর চেয়ে অনেক উত্তম মানুষেরা আগেই এর মুখোমুখি হয়েছেন। আর তখনও এ বিদ্রূপ সত্য সম্পর্কে কোনো কিছুর মীমাংসা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Refusers Named, Not the Refused",
+          "bn": "নাম এসেছে প্রত্যাখ্যানকারীদের"
+        },
+        "p": [
+          {
+            "en": "Set this verse beside 35:4. Both open with the same words, wa-in yukadhdhibuka fa-qad, and if they deny you, then. In 35:4 the sentence goes on kudhdhibat rusulun min qablik, messengers before you were denied: the verb is passive and the messengers are its subject. In 22:42 the verb is active, kadhdhabat, and its subject is the peoples who did the denying, named one by one. The same comfort is told from two sides. There the Prophet ﷺ is shown his companions; here he is shown the record of his opponents' forerunners.",
+            "bn": "এ আয়াতটি ৩৫:৪ আয়াতের পাশে রেখে দেখুন। দুটোই শুরু হয় একই শব্দে: ওয়া ইন ইউকাযযিবূকা ফাকাদ, তারা যদি আপনাকে মিথ্যা বলে, তবে। ৩৫:৪ আয়াতে বাক্যটি এগোয় এভাবে: কুযযিবাত রুসুলুম মিন কাবলিক, আপনার আগে রাসূলদের মিথ্যা বলা হয়েছে। সেখানে মিথ্যা বলার শিকার রাসূলরাই বাক্যের কেন্দ্রে। ২২:৪২ আয়াতে কাজটি করছে জাতিগুলো: কাযযাবাত, তারা মিথ্যা বলেছিল, আর একে একে তাদের নাম আসে। একই সান্ত্বনা দুই দিক থেকে বলা। সেখানে নবী ﷺ-কে দেখানো হয় তাঁর সঙ্গীদের, এখানে দেখানো হয় তাঁর বিরোধীদের পূর্বসূরিদের খতিয়ান।"
+          },
+          {
+            "en": "The phrase kadhdhabat qablahum qawmu Nuh, before them the people of Nuh denied, opens a roll of nations again at 38:12 and at 50:12. Surat ash-Shu'ara gives each people its own verse: the people of Nuh denied the messengers (26:105), 'Ad denied the messengers (26:123), Thamud denied the messengers (26:141). Here the three are packed into the end of one short verse. Nuh's people are named after their prophet, while 'Ad and Thamud are named by their own names, as at-Tabari's paraphrase also gives them: the people of Nuh, and the people of 'Ad and Thamud.",
+            "bn": "কাযযাবাত কাবলাহুম কাওমু নূহ, তাদের আগে নূহের সম্প্রদায় মিথ্যা বলেছিল: এই বাক্যাংশ দিয়ে ৩৮:১২ ও ৫০:১২ আয়াতেও জাতিগুলোর তালিকা শুরু হয়। সূরা আশ-শু'আরা প্রতিটি জাতিকে আলাদা আয়াত দিয়েছে: নূহের সম্প্রদায় রাসূলদের মিথ্যা বলেছিল (২৬:১০৫), ‘আদ রাসূলদের মিথ্যা বলেছিল (২৬:১২৩), সামূদ রাসূলদের মিথ্যা বলেছিল (২৬:১৪১)। এখানে তিনটি নাম একটি ছোট আয়াতের শেষ অংশে একসঙ্গে গাঁথা। নূহের জাতির পরিচয় তাদের নবীর নামে, অথচ ‘আদ আর সামূদ এসেছে নিজেদের নামে। তাবারীর ব্যাখ্যাতেও তাদের এভাবেই আনা হয়েছে: নূহের সম্প্রদায়, আর ‘আদ ও সামূদের সম্প্রদায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A List That Keeps Going",
+          "bn": "যে তালিকা থামে না"
+        },
+        "p": [
+          {
+            "en": "The list does not stop at Thamud. The next verse adds two more peoples without a verb of its own: wa-qawmu Ibrahima wa-qawmu Lut, and the people of Ibrahim and the people of Lut (22:43). The verse after that carries the roll on to Madyan and to Musa, and only then says what followed the denial; that belongs to 22:44. The Muyassar reads 22:42 to 22:44 as one continuous sentence, and as-Sa'di comments on them together. The verse studied here holds its opening and its first three names.",
+            "bn": "তালিকা সামূদে এসে থামে না। পরের আয়াত নিজস্ব কোনো ক্রিয়া ছাড়াই আরও দুটি জাতির নাম যোগ করে: ওয়া কাওমু ইবরাহীমা ওয়া কাওমু লূত, আর ইবরাহীমের সম্প্রদায় ও লূতের সম্প্রদায় (২২:৪৩)। তার পরের আয়াত তালিকাটিকে মাদইয়ান আর মূসা (আঃ) পর্যন্ত নিয়ে যায়, আর তখনই বলে অস্বীকারের পর কী ঘটেছিল। সে আলোচনা ২২:৪৪ আয়াতের। মুয়াসসার ২২:৪২ থেকে ২২:৪৪ পর্যন্ত পুরোটা একটানা এক বাক্য হিসেবে পড়ে, আর সা'দী তিনটি আয়াতের ব্যাখ্যা একসঙ্গে দেন। এখানে আমাদের আয়াতের ভাগে পড়েছে শুরুর কথাটি আর প্রথম তিনটি নাম।"
+          },
+          {
+            "en": "Each name stands for a story the Qur'an tells at length elsewhere, and the verse only points to it. Nuh and his people: 11:25 to 11:49, and the whole of Surat Nuh. 'Ad and their brother Hud: 11:50 to 11:60, and 46:21 to 46:25. Thamud and their brother Salih: 11:61 to 11:68, and 91:11 to 91:15. A single name here works like a reference in a margin. Whoever knows the story hears all of it in one word; whoever does not is sent to find it.",
+            "bn": "প্রতিটি নামের পেছনে একটি কাহিনি, যা কুরআন অন্য জায়গায় বিস্তারিত বলেছে। এ আয়াত শুধু সেদিকে ইশারা করে। নূহ (আঃ) ও তাঁর সম্প্রদায়: ১১:২৫ থেকে ১১:৪৯, আর পুরো সূরা নূহ। ‘আদ ও তাদের ভাই হূদ (আঃ): ১১:৫০ থেকে ১১:৬০, আর ৪৬:২১ থেকে ৪৬:২৫। সামূদ ও তাদের ভাই সালিহ (আঃ): ১১:৬১ থেকে ১১:৬৮, আর ৯১:১১ থেকে ৯১:১৫। এখানে একটি নাম যেন বইয়ের কিনারায় লেখা একটি সূত্র। যিনি কাহিনিটা জানেন, এক শব্দেই পুরোটা তাঁর মনে পড়ে যায়। আর যিনি জানেন না, তাঁকে তা খুঁজে পড়তে পাঠানো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience Until the Term",
+          "bn": "নির্ধারিত সময় পর্যন্ত ধৈর্য"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi turns the list into an example to follow. Prophets before you were denied, he writes, and they were patient until Allah destroyed those who denied, so take them as your model and be patient: fa-qtadi bihim wa-sbir. The Qur'an says the same of the messengers in 6:34: they were patient over being denied and harmed until Our help came to them. In both, the patience comes first and lasts for a while, and the help comes at the end of it, not at the start.",
+            "bn": "কুরতুবী তালিকাটিকে অনুসরণযোগ্য দৃষ্টান্তে পরিণত করেন। তিনি লেখেন, আপনার আগের নবীদেরও মিথ্যা বলা হয়েছিল, আর তাঁরা ধৈর্য ধরেছিলেন যতক্ষণ না আল্লাহ মিথ্যা বলা লোকদের ধ্বংস করেছেন। অতএব তাঁদের অনুসরণ করুন আর ধৈর্য ধরুন: ফাকতাদি বিহিম ওয়াসবির। ৬:৩৪ আয়াতে কুরআনও রাসূলদের সম্পর্কে একই কথা বলে: তাঁদের মিথ্যা বলা হয়েছিল, কষ্ট দেওয়া হয়েছিল, আর তাঁরা ধৈর্য ধরেছিলেন, যতক্ষণ না আমার সাহায্য তাঁদের কাছে এসেছিল। দুই জায়গাতেই আগে ধৈর্য, আর তা চলে কিছুকাল। সাহায্য আসে তার শেষে, শুরুতে নয়।"
+          },
+          {
+            "en": "At-Tabari sets out the order in full. Let the denial not turn you aside, he says, for the humiliating punishment lies ahead of them, and My help to you and your followers against them comes after that, just as My punishment came upon their forebears among the earlier nations after a respite, once their appointed terms were reached. The respite and the seizing are the subject of 22:44 and 22:48 and are not retold here. What 22:42 holds is the promise that the pattern has an ending.",
+            "bn": "তাবারী পুরো ক্রমটা সাজিয়ে দেন। তিনি বলেন, এই অস্বীকার যেন আপনাকে পথ থেকে সরিয়ে না দেয়। কারণ লাঞ্ছনাকর শাস্তি তাদের সামনে অপেক্ষা করছে, আর তাদের বিরুদ্ধে আপনার ও আপনার অনুসারীদের প্রতি আমার সাহায্য আসবে তার পরে। ঠিক যেভাবে আগের জাতিগুলোর মধ্যে তাদের পূর্বপুরুষদের উপর আমার শাস্তি এসেছিল অবকাশের পর, যখন তাদের নির্ধারিত মেয়াদ পূর্ণ হয়েছিল। অবকাশ আর পাকড়াও ২২:৪৪ ও ২২:৪৮ আয়াতের বিষয়, তাই এখানে আবার বলা হলো না। ২২:৪২ আয়াতের ভাগে আছে এই প্রতিশ্রুতি: এ ধারার একটা শেষ আছে।"
+          },
+          {
+            "en": "As-Sa'di draws the warning that the comfort carries for the other side. Let these deniers take a lesson from those peoples, he writes, lest what struck them strike these too, for they are no better than them, and no exemption has been written for them in the books Allah sent down. His wording recalls 54:43: are your disbelievers better than those, or do you have an exemption in the scriptures? The same verse that steadies the messenger tells his opponents that being later is no protection.",
+            "bn": "সান্ত্বনার ভেতরে অপর পক্ষের জন্য যে সতর্কবাণী আছে, সা'দী তা বের করে আনেন। তিনি লেখেন, এই অস্বীকারকারীরা যেন ওই জাতিগুলো থেকে শিক্ষা নেয়, নইলে তাদের উপর যা এসেছিল, এদের উপরও তা আসতে পারে। কেননা এরা তাদের চেয়ে উত্তম নয়, আর আল্লাহর নাযিল করা কিতাবগুলোতে এদের জন্য কোনো দায়মুক্তিও লেখা হয়নি। তাঁর এ ভাষা মনে করিয়ে দেয় ৫৪:৪৩ আয়াত: তোমাদের কাফিররা কি ওদের চেয়ে উত্তম, নাকি কিতাবগুলোতে তোমাদের জন্য কোনো দায়মুক্তি আছে? যে আয়াত রাসূলকে স্থির রাখে, সে-ই তাঁর বিরোধীদের জানিয়ে দেয়, পরে আসাটা কোনো রক্ষাকবচ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names From the Past Only",
+          "bn": "নামগুলো শুধু অতীতের"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names peoples of the distant past and says of them what the Qur'an says: they denied their messengers. It describes what the text describes and licenses nothing against any living person or community. It gives no one the right to call a neighbour, a rival or a nation of today 'Ad or Thamud, and the deniers it has in view are those who opposed the Prophet ﷺ in his own time. Who stands where before Allah is His to judge, not ours.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সুদূর অতীতের কয়েকটি জাতির নাম নেয়, আর তাদের সম্পর্কে কুরআন যা বলে তা-ই বলে: তারা নিজেদের রাসূলদের মিথ্যা বলেছিল। আয়াত শুধু ততটুকুই বর্ণনা করে, যতটুকু কুরআনের ভাষ্যে আছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। প্রতিবেশী, প্রতিপক্ষ বা আজকের কোনো জাতিকে ‘আদ বা সামূদ বলে ডাকার অধিকারও কাউকে দেয় না। আয়াতে যে অস্বীকারকারীদের কথা, তারা নবী ﷺ-এর নিজের যুগের বিরোধী। আল্লাহর কাছে কে কোথায় দাঁড়িয়ে, তার বিচার তাঁর, আমাদের নয়।"
+          },
+          {
+            "en": "What the verse leaves with the reader is a comfort and a question. The comfort: when something true is refused, the refusal is old and proves nothing against it, and patience has walked this road before. The question is harder. The list is a list of people who heard the truth with its proofs and turned it away. Before taking comfort as the one refused, it is worth asking where I stand when a truth reaches me and accepting it would cost me something.",
+            "bn": "আয়াতটি পাঠকের হাতে রেখে যায় একটি সান্ত্বনা আর একটি প্রশ্ন। সান্ত্বনাটা হলো: সত্য কোনো কথা কেউ না মানলে, সেই প্রত্যাখ্যান পুরোনো ব্যাপার, তা সত্যকে মিথ্যা প্রমাণ করে না, আর এ পথে ধৈর্য আগেও হেঁটেছে। প্রশ্নটা কঠিন। তালিকাটা এমন মানুষদের, যারা প্রমাণসহ সত্য শুনেছিল, তারপর ফিরিয়ে দিয়েছিল। প্রত্যাখ্যাতের আসনে বসে সান্ত্বনা নেওয়ার আগে নিজেকে জিজ্ঞেস করা ভালো: কোনো সত্য যখন আমার কাছে আসে, আর তা মানতে গেলে আমার কিছু হারাতে হয়, তখন আমি কোন দিকে দাঁড়াই?"
+          }
+        ]
+      }
+    ]
+  },
   "22:45": {
     "sections": [
       {
