@@ -43819,6 +43819,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you defend an inherited name, ask what proof Allah sent down for it; and when only His decision remains, wait for it as one who hopes for His help.",
     "lessonBn": "উত্তরাধিকারে পাওয়া কোনো নামের পক্ষে লড়ার আগে জিজ্ঞেস করুন, আল্লাহ তার পক্ষে কী প্রমাণ নাযিল করেছেন; আর যখন শুধু তাঁর ফয়সালা বাকি থাকে, তখন তাঁর সাহায্যের আশা নিয়ে অপেক্ষা করুন।"
+  },
+  "7:75": {
+    "reflectionEn": "The chiefs of Thamud stop arguing with Salih and turn to the people they have looked down on. Their question is built to unsettle: do you really know that he is sent from his Lord? The believers do not take the bait. They do not stage a debate about whether he was sent. They say what they hold: in what he was sent with, we are believers. The verse names the chiefs by something they did, they were arrogant, and names the believers by something done to them, they were made weak. Rank and contempt settled nothing that day. When someone tries to shake my faith with a sneer, do I answer from what I hold, or from what they think of me?",
+    "reflectionBn": "সামূদের সর্দাররা সালিহ (আঃ)-এর সঙ্গে তর্ক থামিয়ে ঘুরে দাঁড়াল সেই মানুষদের দিকে, যাদের তারা বরাবর তুচ্ছ ভেবেছে। প্রশ্নটা বানানো হয়েছিল মন টলানোর জন্য: তোমরা কি সত্যিই জানো, সে তার রবের পাঠানো? মুমিনরা সেই ফাঁদে পা দিলেন না। তিনি প্রেরিত কি না, তা নিয়ে তর্কের আসর বসালেন না। নিজেরা কী ধরে আছেন, শুধু সেটুকু বললেন: তিনি যা নিয়ে প্রেরিত, তাতে আমরা ঈমান এনেছি। আয়াত সর্দারদের পরিচয় দেয় তাদের নিজের কাজ দিয়ে, তারা অহংকার করেছিল। আর মুমিনদের পরিচয় দেয় তাঁদের উপর করা কাজ দিয়ে, তাঁদের দুর্বল বানিয়ে রাখা হয়েছিল। সেদিন পদমর্যাদা বা অবজ্ঞা কিছুই ঠিক করে দেয়নি। কেউ যখন বিদ্রূপ দিয়ে আমার ঈমান নাড়াতে চায়, আমি কি জবাব দিই নিজের বিশ্বাস থেকে, নাকি সে আমাকে কী ভাবে, তা থেকে?",
+    "pointsEn": [
+      "When someone questions my faith in order to unsettle me, do I state plainly what I believe, or get pulled into defending my own standing?",
+      "Whom do I quietly treat as weak because of money, family or position, and has that ever made me wave away what they said?",
+      "Do I weigh a truth by who follows it, the respected or the humble, rather than by what it says?",
+      "If a question about my religion came wrapped in contempt, could I still answer it calmly and in few words?",
+      "Is any part of my refusal of good advice really about the person who brought it?"
+    ],
+    "pointsBn": [
+      "কেউ আমাকে টলানোর জন্য আমার ঈমান নিয়ে প্রশ্ন তুললে আমি কি সোজাসুজি বলি আমি কী বিশ্বাস করি, নাকি নিজের মান বাঁচানোর তর্কে জড়িয়ে পড়ি?",
+      "টাকা, বংশ বা পদের কারণে কাদের আমি মনে মনে দুর্বল ধরে নিই? সেই কারণে কি কখনো তাদের কথা উড়িয়ে দিয়েছি?",
+      "কোনো সত্যকে আমি কি মাপি কারা তা মানছে সেটা দেখে, সম্মানিতরা না সাধারণ মানুষ, নাকি সত্যটা কী বলছে তা দেখে?",
+      "আমার দ্বীন নিয়ে প্রশ্ন যদি অবজ্ঞায় মোড়ানো হয়ে আসে, তবু কি আমি শান্তভাবে, অল্প কথায় জবাব দিতে পারব?",
+      "ভালো পরামর্শ ফিরিয়ে দেওয়ার পেছনে কি আসলে পরামর্শদাতা মানুষটির প্রতি আমার মনোভাবই কাজ করছে?"
+    ],
+    "lessonEn": "Answer a challenge to your faith by naming what you hold, and never let rank, or someone's contempt, decide what is true.",
+    "lessonBn": "ঈমান নিয়ে কেউ চ্যালেঞ্জ করলে নিজে কী ধরে আছেন সেটাই বলুন, আর পদমর্যাদা বা কারও অবজ্ঞাকে কখনো সত্য-মিথ্যার মাপকাঠি হতে দেবেন না।"
   }
 };
 

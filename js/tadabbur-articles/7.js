@@ -5975,6 +5975,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Chiefs Turn to the Believers",
+          "bn": "সর্দাররা ফিরল মুমিনদের দিকে"
+        },
+        "p": [
+          {
+            "en": "7:73 and 7:74 are Salih's (AS) speech to Thamud: worship Allah, you have no god but Him; this is the she-camel of Allah, a sign for you; remember that He made you successors after Ad, and do not spread corruption in the land. The prophet has finished, and the story moves somewhere unexpected. The next voice is not the people replying to him. It is a conversation inside the people, between two groups his message had already separated. The chiefs speak about Salih (AS), but not to him. They speak to those who listened.",
+            "bn": "৭:৭৩ ও ৭:৭৪ আয়াত সামূদের প্রতি সালিহ (আঃ)-এর ভাষণ। আল্লাহর ইবাদত করো, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই। এই আল্লাহর উটনী, তোমাদের জন্য নিদর্শন। মনে রেখো, ‘আদের পরে তিনি তোমাদের স্থলাভিষিক্ত করেছেন, তাই যমীনে ফাসাদ ছড়িয়ো না। নবীর কথা শেষ হলো, আর কাহিনি মোড় নিল অপ্রত্যাশিত দিকে। এরপর যে কণ্ঠ শোনা যায়, তা নবীর প্রতি জাতির জবাব নয়। এ হলো জাতির ভেতরের এক আলাপ, সেই দুই দলের মধ্যে, যাদের তাঁর দাওয়াত আগেই আলাদা করে দিয়েছিল। সর্দাররা কথা বলছে সালিহ (আঃ)-কে নিয়ে, কিন্তু তাঁকে উদ্দেশ করে নয়। তারা কথা বলছে তাঁদের সঙ্গে, যাঁরা তাঁর কথা শুনেছিলেন।"
+          },
+          {
+            "en": "The verse is twenty-three Arabic words, built as an exchange. The speakers are named with care: al-mala', the notables; alladhina stakbaru, who were arrogant; min qawmihi, of his people. The addressees are named twice over: lilladhina stud'ifu, to those who were made weak, li-man amana minhum, to those of them who believed. Then comes a question of six words, and an answer of five. 7:76 closes the exchange with the chiefs' reply: Indeed we, in that which you have believed, are disbelievers. After that the Qur'an reports no further talk between the two groups.",
+            "bn": "আয়াতটি আরবিতে তেইশ শব্দের, আর গড়ন একটি কথোপকথনের। বক্তাদের পরিচয় দেওয়া হয়েছে যত্ন করে: আল-মালা, অর্থাৎ নেতৃস্থানীয়রা; আল্লাযীনাস তাকবারূ, যারা অহংকার করেছিল; মিন কাওমিহী, তাঁর জাতির মধ্য থেকে। যাদের উদ্দেশে বলা, তাঁদের পরিচয় এসেছে দুবার: লিল্লাযীনাস তুদ‘ইফূ, যাদের দুর্বল করে রাখা হয়েছিল; লিমান আমানা মিনহুম, তাঁদের মধ্যে যাঁরা ঈমান এনেছিলেন। তারপর ছয়টি শব্দের একটি প্রশ্ন, আর পাঁচটি শব্দের একটি জবাব। ৭:৭৬ আয়াতে সর্দারদের পাল্টা কথায় আলাপ শেষ হয়: তোমরা যাতে ঈমান এনেছ, আমরা তা অস্বীকার করি। এরপর কুরআন দুই দলের মধ্যে আর কোনো কথাবার্তার উল্লেখ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Counted as the Weak",
+          "bn": "দুর্বল বলতে কাদের বোঝানো হলো"
+        },
+        "p": [
+          {
+            "en": "Why name the addressees twice? Al-Qurtubi answers with grammar: li-man amana minhum is a badal, a restatement standing in place of the first phrase, because the weakened are the believers. He then classes it as the badal of part from whole. As-Sa'di reads the second phrase as a narrowing. Since the weakened were not all believers, the chiefs addressed those of them who believed. On one reading the two phrases name the same people; on the other, the believers were a part of a larger weakened class, and the verse marks off that part.",
+            "bn": "যাদের উদ্দেশে বলা, তাঁদের নাম দুবার কেন? কুরতুবী জবাব দেন ব্যাকরণ দিয়ে। লিমান আমানা মিনহুম হলো বদল, অর্থাৎ প্রথম বাক্যাংশের জায়গায় বসা পুনরুক্তি, কারণ দুর্বল করে রাখা লোকেরাই মুমিন। এরপর তিনি একে গণ্য করেন সমগ্র থেকে অংশের বদল হিসেবে। সা'দী দ্বিতীয় বাক্যাংশকে পড়েন সীমা টানা হিসেবে। দুর্বল করে রাখা সবাই মুমিন ছিল না, তাই সর্দাররা কথা বলেছিল তাদের মধ্যে যাঁরা ঈমান এনেছিলেন তাঁদের সঙ্গে। এক পাঠে দুই বাক্যাংশ একই মানুষদের নাম। অন্য পাঠে মুমিনরা ছিলেন দুর্বলদের বড় এক দলের অংশমাত্র, আর আয়াত সেই অংশটুকু আলাদা করে চিহ্নিত করেছে।"
+          },
+          {
+            "en": "The other commentators describe the weak by their place in society. At-Tabari makes them ahl al-maskanah, the people of poverty among Salih's followers and those who believed in him, as against the men of rank and leadership. Al-Baghawi calls them al-atba', the followers, set against the nobles and leaders. Al-Muyassar describes the believers as those whom the chiefs had made weak and held in contempt. Al-Baghawi also records a reading: Ibn 'Amir recites wa-qala al-mala', with the conjunction wa, and the chiefs said. These glosses describe Thamud; none of them settles the question between al-Qurtubi and as-Sa'di.",
+            "bn": "অন্য মুফাসসিররা দুর্বলদের চিনিয়েছেন সমাজে তাঁদের অবস্থান দিয়ে। তাবারীর মতে তাঁরা আহলুল মাসকানাহ, সালিহ (আঃ)-এর অনুসারী ও তাঁর প্রতি ঈমান আনা লোকদের মধ্যে যারা দরিদ্র। বিপরীতে আছে মর্যাদা ও নেতৃত্বের অধিকারীরা। বাগাভী তাঁদের বলেন আল-আতবা‘, অর্থাৎ অনুসারী সাধারণ মানুষ, আর অন্য পাশে অভিজাত ও নেতারা। মুয়াসসার বলে, এঁরা সেই মুমিন, যাদের সর্দাররা দুর্বল বানিয়ে রেখেছিল আর তুচ্ছ জ্ঞান করত। বাগাভী একটি কিরাআতও উল্লেখ করেন: ইবন আমির পড়েন ওয়া কালাল মালা, শুরুতে ‘ওয়া’ যোগ করে। এসব ব্যাখ্যা সামূদের সমাজের ছবি দেয়। কুরতুবী আর সা'দীর মতভেদের মীমাংসা এগুলোর কোনোটিই করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fault Chosen, a Name Imposed",
+          "bn": "নিজের দোষ, অন্যের দেওয়া নাম"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an brings a point from ar-Razi's Tafsir Kabir about how the two groups are described. The trait of the disbelievers comes in the active voice, istakbaru, they were arrogant. The state of the believers comes in the passive, istud'ifu, they were made weak. Ar-Razi, as Ma'arif reports him, draws the meaning out. Arrogance was what the chiefs chose to do of their own accord; it was blameworthy, and in the end it became the cause of their punishment. Weakness was not something the believers did at all.",
+            "bn": "মাআরিফুল কুরআন দুই দলের বর্ণনা নিয়ে ইমাম রাযীর তাফসীরে কাবীর থেকে একটি কথা এনেছে। অস্বীকারকারীদের বৈশিষ্ট্য এসেছে এমন ক্রিয়ায়, যার কর্তা তারা নিজেরাই: ইসতাকবারূ, তারা অহংকার করেছিল। মুমিনদের অবস্থা এসেছে এমন ক্রিয়ায়, যেখানে কাজটা তাঁদের উপর করা হয়েছে: উসতুদ‘ইফূ, তাঁদের দুর্বল বানানো হয়েছিল। মাআরিফের বর্ণনায় রাযী এর অর্থ খুলে বলেন। অহংকার ছিল সর্দারদের নিজেদের বেছে নেওয়া কাজ। তা ছিল নিন্দনীয়, আর শেষ পর্যন্ত সেটাই তাদের শাস্তির কারণ হয়েছে। দুর্বলতা মুমিনদের নিজেদের কোনো কাজই ছিল না।"
+          },
+          {
+            "en": "It was, in ar-Razi's words as Ma'arif renders them, something said by the disbelievers, a label that had nothing to do with the believers' real state and carried no blame for them. The blame, he says, falls on those who call others weak and low without reason. The commentators who define the chiefs' arrogance agree on its object. At-Tabari: they were arrogant against following Salih (AS) and believing in Allah and in him. As-Sa'di: they were proud against the truth. Al-Baghawi: they held themselves too great to believe in Salih (AS).",
+            "bn": "মাআরিফ যেভাবে রাযীর কথা তুলে ধরেছে, তাতে এই দুর্বলতা ছিল অস্বীকারকারীদের মুখের কথা। মুমিনদের আসল অবস্থার সঙ্গে সেই তকমার কোনো সম্পর্ক ছিল না, আর তাতে তাঁদের কোনো দোষও ছিল না। তাঁর মতে দোষ তাদেরই, যারা অকারণে অন্যদের দুর্বল ও হীন বলে আর তেমনই ভাবে। সর্দারদের অহংকারের সংজ্ঞা যাঁরা দিয়েছেন, অহংকারটা কীসের বিরুদ্ধে, সে বিষয়ে তাঁরা একমত। তাবারী বলেন, তারা সালিহ (আঃ)-এর অনুসরণ এবং আল্লাহ ও তাঁর প্রতি ঈমান আনার ব্যাপারে অহংকার করেছিল। সা'দী বলেন, তারা সত্যের সামনে অহংকার করেছিল। বাগাভী বলেন, সালিহ (আঃ)-এর প্রতি ঈমান আনাকে তারা নিজেদের মর্যাদার চেয়ে নিচু ভেবেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do You Really Know",
+          "bn": "তোমরা কি সত্যিই জানো"
+        },
+        "p": [
+          {
+            "en": "A-ta'lamuna anna Salihan mursalun min rabbih: do you know that Salih is sent from his Lord? As-Sa'di reduces the question to its core: is he truthful or a liar? Al-Muyassar puts a word into it, haqiqatan, do you know for a fact that Allah has sent Salih to us? The commentators also differ over one small addition. At-Tabari glosses the question as Allah sent him to us and to you. Al-Baghawi supplies only ilaykum, sent to you. In the first, the claim as the chiefs phrase it takes in the chiefs too; in the second, it is aimed at the believers alone.",
+            "bn": "আতা‘লামূনা আন্না সালিহান মুরসালুম মির রাব্বিহ: তোমরা কি জানো, সালিহ তার রবের পক্ষ থেকে প্রেরিত? সা'দী প্রশ্নটাকে এক কথায় নামিয়ে আনেন: সে সত্যবাদী, না মিথ্যাবাদী? মুয়াসসার এতে একটি শব্দ জুড়ে দেয়, হাকীকাতান। তোমরা কি সত্যি সত্যি জানো যে আল্লাহ সালিহকে আমাদের কাছে পাঠিয়েছেন? ছোট একটি সংযোজন নিয়েও মুফাসসিরদের মধ্যে ভিন্নতা আছে। তাবারী প্রশ্নের ব্যাখ্যায় বলেন, আল্লাহ তাকে আমাদের কাছে ও তোমাদের কাছে পাঠিয়েছেন। বাগাভী যোগ করেন শুধু ইলাইকুম, তোমাদের কাছে পাঠানো। প্রথম ব্যাখ্যায় সর্দারদের মুখের দাবিটা তাদের নিজেদেরও শামিল করে। দ্বিতীয়টিতে দাবিটা শুধু মুমিনদের দিকে তাক করা।"
+          },
+          {
+            "en": "Who is being asked matters as much as what. The question goes to the people the chiefs had, in al-Muyassar's words, made weak and held in contempt, and it asks them about knowledge. Heard as a test of nerve, it asks whether people of no standing can claim to know something the great men of the town do not. The verb is ta'lamuna, to know, not to suppose or to have heard. Whatever the chiefs intended, the believers were not drawn into proving their standing. Their answer, as the next section shows, went somewhere else entirely.",
+            "bn": "প্রশ্নটা কী, তার মতোই গুরুত্বপূর্ণ প্রশ্নটা কাকে করা হচ্ছে। মুয়াসসারের ভাষায়, সর্দাররা যাদের দুর্বল করে রেখেছিল আর তুচ্ছ ভাবত, প্রশ্ন যাচ্ছে তাঁদের কাছেই। আর প্রশ্ন করা হচ্ছে জ্ঞান নিয়ে। একভাবে শুনলে এটা সাহসের পরীক্ষা। শহরের বড় মানুষেরা যা জানে না, কোনো মর্যাদাহীন মানুষ কি তা জানার দাবি করতে পারে? ক্রিয়াটা তা‘লামূন, জানা। অনুমান করা বা শোনা নয়। সর্দারদের উদ্দেশ্য যা-ই থাকুক, মুমিনরা নিজেদের মর্যাদা প্রমাণের লড়াইয়ে নামেননি। তাঁদের জবাব গেছে সম্পূর্ণ অন্য দিকে, যা পরের অংশে দেখা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering With What They Held",
+          "bn": "যা ধরে ছিলেন, তা দিয়েই জবাব"
+        },
+        "p": [
+          {
+            "en": "Inna bima ursila bihi mu'minun: in what he was sent with, we are believers. At-Tabari fills out the phrase: in what Allah sent Salih with, of truth and guidance, we are believers, meaning we affirm it and acknowledge that it is from Allah, that Allah commanded it, and that it was at Allah's command that Salih called us to it. As-Sa'di names its contents: the oneness of Allah, what he told about Him, and His command and prohibition. Al-Muyassar adds the practical side: we affirm what Allah sent him with, and we follow his law.",
+            "bn": "ইন্না বিমা উরসিলা বিহী মু’মিনূন: তিনি যা নিয়ে প্রেরিত, তাতে আমরা ঈমান এনেছি। তাবারী বাক্যটি ভরাট করে বলেন: আল্লাহ সালিহকে যে সত্য ও হিদায়াত দিয়ে পাঠিয়েছেন, তাতে আমরা ঈমান এনেছি। অর্থাৎ আমরা তা সত্য বলে মানি, স্বীকার করি যে তা আল্লাহর কাছ থেকে এসেছে, আল্লাহই তার হুকুম দিয়েছেন, আর আল্লাহর হুকুমেই সালিহ আমাদের সেদিকে ডেকেছেন। সা'দী এর বিষয়বস্তুর নাম বলেন: আল্লাহর তাওহীদ, তাঁর সম্পর্কে দেওয়া খবর, আর তাঁর আদেশ ও নিষেধ। মুয়াসসার যোগ করে আমলের দিকটা: আল্লাহ তাঁকে যা দিয়ে পাঠিয়েছেন, আমরা তা সত্য বলে মানি এবং তাঁর শরীয়ত অনুসরণ করি।"
+          },
+          {
+            "en": "The chiefs asked whether they knew he was sent. The believers answered about what he was sent with. Ma'arif al-Qur'an reports the Kashshaf of az-Zamakhshari on why this is an eloquent reply. In effect the believers said: whether he is a messenger of Allah is not worth debating, for it is plain and settled, and so is the fact that what he says is a message from Allah. If anything here is worth discussing, it is who believes in him and who does not. As for us, praise be to Allah, we believe in what he brought.",
+            "bn": "সর্দাররা জানতে চেয়েছিল, তিনি যে প্রেরিত, তা তারা জানে কি না। মুমিনরা জবাব দিলেন তিনি কী নিয়ে প্রেরিত, তা নিয়ে। মাআরিফুল কুরআন যামাখশারীর কাশশাফ থেকে উদ্ধৃত করেছে, কেন এই জবাব এত অলংকারপূর্ণ। মুমিনদের কথার সারমর্ম যেন এই: তিনি আল্লাহর রাসূল কি না, সেটা তর্কের বিষয়ই নয়, কারণ তা স্পষ্ট ও নিশ্চিত। তিনি যা বলেন, তা যে আল্লাহর কাছ থেকে আনা বাণী, সেটাও নিশ্চিত। এখানে আলোচনার মতো কিছু থাকলে তা হলো, কে তাঁর প্রতি ঈমান আনে আর কে আনে না। আমাদের কথা যদি বলো, আলহামদুলিল্লাহ, তিনি যা এনেছেন তাতে আমরা ঈমান এনেছি।"
+          },
+          {
+            "en": "7:76 gives the chiefs' reply: inna billadhi amantum bihi kafirun, indeed we, in that which you have believed, are disbelievers. Set beside the believers' sentence, it keeps the same frame: inna, then bi- and its object, then mu'minun or kafirun. What it changes is the object. The believers spoke of what he was sent with; the chiefs speak of what you have believed in, and the word sent does not appear. Ma'arif notes that even this eloquent answer did not soften them: they replied coldly and arrogantly that they rejected what the believers had accepted.",
+            "bn": "৭:৭৬ আয়াতে সর্দারদের পাল্টা কথা: ইন্না বিল্লাযী আমানতুম বিহী কাফিরূন, তোমরা যাতে ঈমান এনেছ, আমরা তা অস্বীকার করি। মুমিনদের বাক্যের পাশে রাখলে কাঠামো একই দেখা যায়। শুরুতে ইন্না, তারপর বি দিয়ে বিষয়, শেষে মু’মিনূন বা কাফিরূন। বদলেছে শুধু যে বিষয়ে কথা, সেটা। মুমিনরা বলেছিলেন, তিনি যা নিয়ে প্রেরিত। সর্দাররা বলছে, তোমরা যাতে ঈমান এনেছ। প্রেরিত শব্দটা তাদের মুখে আর আসেনি। মাআরিফ বলে, এমন অলংকারপূর্ণ জবাবও তাদের মন নরম করতে পারেনি। তারা ঠান্ডা গলায়, অহংকারের সঙ্গে জানিয়ে দিল, মুমিনরা যা মেনে নিয়েছেন, তারা তা প্রত্যাখ্যান করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question at Heraclius's Court",
+          "bn": "হিরাক্লিয়াসের দরবারে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. Ibn Kathir's text here is his whole commentary on 7:73, and its narrations about the Prophet ﷺ passing the dwellings of Thamud at al-Hijr concern the story as a whole; they are taken up with 7:74. Within that block Ibn Kathir also relates, without naming a source, a story of a chief of Thamud who believed when the sign appeared and of other nobles whom their peers talked out of believing. It is mentioned here as his telling only, and nothing in this article rests on it.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করেনি। এখানে ইবন কাসীরের লেখাটি আসলে ৭:৭৩ আয়াতের পুরো তাফসীর। হিজরে সামূদের বসতির পাশ দিয়ে নবী ﷺ-এর যাওয়া নিয়ে তাতে যে বর্ণনাগুলো আছে, সেগুলো গোটা কাহিনির সঙ্গে সম্পর্কিত, আর ৭:৭৪ আয়াতের আলোচনায় সেগুলো এসেছে। ওই অংশে ইবন কাসীর কোনো সূত্রের নাম না দিয়ে একটি কাহিনিও বলেছেন। নিদর্শন প্রকাশ পেলে সামূদের এক সর্দার ঈমান আনেন, আর অন্য কিছু অভিজাতকে তাদের সঙ্গীরা ঈমান আনা থেকে ফিরিয়ে রাখে। এখানে কেবল তাঁর বর্ণনা হিসেবে এর উল্লেখ করা হলো, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "A sound narration not attached to this verse touches its theme. Near the opening of his Sahih, al-Bukhari records a long report from Ibn 'Abbas in which Abu Sufyan describes being questioned by Heraclius about the Prophet ﷺ. Among the questions: 'Do the nobles or the poor follow him?' Abu Sufyan answered: 'It is the poor who follow him.' Summing up afterwards, Heraclius observed that all the messengers had been followed by this class of people. The Arabic of the question pairs ashraf, nobles, with du'afa', the weak, from the same root as istud'ifu in our verse.",
+            "bn": "একটি সহীহ বর্ণনা এ আয়াতের সঙ্গে যুক্ত নয়, তবে এর বিষয়ের সঙ্গে মেলে। বুখারী তাঁর সহীহের শুরুর দিকে ইবন আব্বাস (রাঃ)-এর সূত্রে একটি দীর্ঘ বর্ণনা এনেছেন। তাতে আবু সুফিয়ান বলেন, হিরাক্লিয়াস কীভাবে তাঁকে নবী ﷺ সম্পর্কে প্রশ্ন করেছিলেন। প্রশ্নগুলোর একটি: ‘মানুষের মধ্যে অভিজাতরা তাঁর অনুসরণ করে, নাকি দুর্বলরা?’ আবু সুফিয়ানের জবাব: ‘বরং দুর্বলরাই।’ (আমাদের অনুবাদ) পরে সব জবাব মিলিয়ে হিরাক্লিয়াস মন্তব্য করেন, সব রাসূলের অনুসারী এই শ্রেণির মানুষই ছিল। প্রশ্নটির আরবিতে পাশাপাশি এসেছে আশরাফ, অর্থাৎ অভিজাত, আর দু‘আফা, অর্থাৎ দুর্বল। এই দ্বিতীয় শব্দটি আমাদের আয়াতের উসতুদ‘ইফূর একই ধাতু থেকে।"
+          },
+          {
+            "en": "The remark is Heraclius's inference, recorded in a sahih collection, not a ruling of the Prophet ﷺ, and it describes who tends to answer a messenger first. It does not say that being poor makes anyone right. As-Sa'di's reading of our verse is the needed balance here: the weakened of Thamud were not all believers, which is why the chiefs had to single out those of them who believed. Poverty did not make the believers; their answer did. And the chiefs' arrogance, by every gloss above, lay in refusing the truth, not in owning property.",
+            "bn": "মন্তব্যটি হিরাক্লিয়াসের নিজের অনুমান, একটি সহীহ সংকলনে লিপিবদ্ধ। এটি নবী ﷺ-এর কোনো নির্দেশ নয়। এতে শুধু বলা হয়েছে, রাসূলের ডাকে সাধারণত প্রথমে সাড়া দেয় কারা। গরিব হলেই কেউ সঠিক, এমন কথা এতে নেই। এখানে সা'দীর পাঠটি প্রয়োজনীয় ভারসাম্য আনে। সামূদের দুর্বল করে রাখা সবাই মুমিন ছিল না, তাই সর্দারদের আলাদা করে বলতে হয়েছিল, তাদের মধ্যে যাঁরা ঈমান এনেছিলেন। দারিদ্র্য তাঁদের মুমিন বানায়নি, বানিয়েছে তাঁদের জবাব। আর উপরের প্রতিটি ব্যাখ্যা অনুযায়ী সর্দারদের অহংকার ছিল সত্য প্রত্যাখ্যানে, সম্পদের মালিকানায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Template for Today",
+          "bn": "আজকের শ্রেণিভেদের নকশা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: the chiefs of Thamud, in the time of Salih (AS), who were arrogant against the truth and spoke with contempt to those who believed. It licenses nothing against any living person or community. It does not hand anyone a template for naming today's rich, rulers or any class as the arrogant of this verse, or for naming themselves as its weakened believers. The Qur'an judged these chiefs by what they did with the message, and that judgement belongs to Allah, not to readers sorting their neighbours.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: সালিহ (আঃ)-এর যুগে সামূদের সর্দাররা, যারা সত্যের সামনে অহংকার করেছিল আর ঈমানদারদের সঙ্গে অবজ্ঞা নিয়ে কথা বলেছিল। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। আজকের ধনী, শাসক বা কোনো শ্রেণিকে এ আয়াতের অহংকারী বলে চিহ্নিত করার ছাঁচও এটি কারও হাতে তুলে দেয় না। নিজেদের এর দুর্বল মুমিন বলে ঘোষণা করার ছাঁচও দেয় না। কুরআন এই সর্দারদের বিচার করেছে বাণীর সঙ্গে তাদের আচরণ দেখে। সে বিচার আল্লাহর, প্রতিবেশীদের ভাগ করে চলা পাঠকদের নয়।"
+          },
+          {
+            "en": "The same care applies to the believers. Ar-Razi's point, as Ma'arif reports it, cuts both ways: weakness was a label put on them, so it was neither their fault nor their merit. What the verse records of them is a sentence about their faith. Anyone can be in either position on a given day, the one holding a little power over others or the one being looked down on. The verse asks the reader which answer they would give from each, not which group they were born into.",
+            "bn": "মুমিনদের বেলায়ও একই সতর্কতা দরকার। মাআরিফের বর্ণনায় রাযীর কথাটা দুই দিকেই কাটে। দুর্বলতা ছিল তাঁদের গায়ে লাগানো তকমা, তাই তা তাঁদের দোষও নয়, গুণও নয়। আয়াত তাঁদের সম্পর্কে যা লিপিবদ্ধ করেছে, তা হলো তাঁদের ঈমানের একটি বাক্য। যেকোনো দিন যে কেউ দুই অবস্থানের যেকোনোটিতে থাকতে পারে। কখনো অন্যদের উপর সামান্য ক্ষমতা হাতে, কখনো অন্যের অবজ্ঞার পাত্র। আয়াত পাঠককে জিজ্ঞেস করে, প্রতিটি অবস্থান থেকে আপনি কোন জবাব দেবেন। কোন দলে আপনার জন্ম, সেটা তার প্রশ্ন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Words When Questioned",
+          "bn": "প্রশ্নের মুখে পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "The believers' reply is a working model for anyone whose faith is questioned in order to unsettle them. It is short. It does not insult the questioner or return the contempt. It does not try to win the argument about status that the question invited. It names what they hold and leaves it there. At-Tabari's gloss gives it its substance: that the message is from Allah, that Allah commanded it, that the call came by His command. When a sneer arrives dressed as a question, the answer can be this calm, and this brief.",
+            "bn": "যার ঈমান নিয়ে প্রশ্ন তোলা হয় তাকে টলানোর জন্য, তার জন্য মুমিনদের এই জবাব কাজে লাগানোর মতো এক নমুনা। জবাবটা ছোট। প্রশ্নকারীকে অপমান করে না, অবজ্ঞার বদলে অবজ্ঞা ফিরিয়ে দেয় না। প্রশ্নটা মর্যাদা নিয়ে যে লড়াইয়ের দিকে ডাকছিল, সেই লড়াই জেতার চেষ্টাও করে না। নিজেরা কী ধরে আছেন, শুধু তার নাম বলে থেমে যায়। তাবারীর ব্যাখ্যা এর সারবস্তু দেখিয়ে দেয়: বাণীটি আল্লাহর কাছ থেকে, আল্লাহই তার হুকুম দিয়েছেন, আর ডাকটা এসেছে তাঁরই হুকুমে। বিদ্রূপ যখন প্রশ্নের পোশাক পরে আসে, জবাব এমন শান্ত আর এমন সংক্ষিপ্ত হতে পারে।"
+          },
+          {
+            "en": "The other side of the verse is a mirror for the questioner in us. There are people we quietly count as weak, because of their money, their family or their place at work, and their words weigh less with us for it. Ar-Razi, as Ma'arif reports him, puts the blame on those who call others weak without reason. Before asking anyone whether they really know, it is worth asking what we are really weighing: the message in front of us, or the rank of the person who brought it.",
+            "bn": "আয়াতের অন্য দিকটা আমাদের ভেতরের প্রশ্নকারীর জন্য আয়না। এমন কিছু মানুষ আছে, যাদের আমরা মনে মনে দুর্বল ধরে নিই। কারণ তাদের টাকা, তাদের বংশ বা কর্মস্থলে তাদের অবস্থান। সেজন্য তাদের কথার ওজনও আমাদের কাছে কমে যায়। মাআরিফের বর্ণনায় রাযী দোষ চাপান তাদের উপর, যারা অকারণে অন্যদের দুর্বল বলে। কাউকে ‘তুমি কি সত্যিই জানো’ জিজ্ঞেস করার আগে নিজেকে জিজ্ঞেস করা ভালো, আমি আসলে কী মাপছি। সামনে রাখা বাণীটা, নাকি যে মানুষটি তা নিয়ে এসেছে, তার পদমর্যাদা?"
+          }
+        ]
+      }
+    ]
+  },
   "7:77": {
     "sections": [
       {
