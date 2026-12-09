@@ -46257,6 +46257,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every plan you make is already with Allah, known and answerable, so make none you would hide from Him, and do not fear any scheme against the truth.",
     "lessonBn": "আপনার প্রতিটি পরিকল্পনা আগে থেকেই আল্লাহর কাছে, তিনি তা জানেন আর তার জবাব দিতে হবে। তাই এমন কোনো পরিকল্পনা করবেন না যা তাঁর কাছে লুকাতে চান, আর সত্যের বিরুদ্ধে কোনো ফন্দিকে ভয় পাবেন না।"
+  },
+  "14:15": {
+    "reflectionEn": "Five words, and the verse does not say who did the asking. Wa-staftahu: they sought a decision, asked Allah to open the way between two sides. The commentators read it two ways. The messengers, threatened with exile and pressed to abandon their faith, asked their Lord for help. Or the deniers, sure of themselves, dared Him to send the punishment if the message was true. Either way the asking was answered, and every obstinate tyrant came away with nothing. The same request can rise from two very different hearts: one that has nothing left to lean on but Allah, and one so certain of itself that it challenges Him. Which of the two speaks when I ask Allah to settle something?",
+    "reflectionBn": "মাত্র পাঁচটি শব্দ, অথচ চাওয়াটা কার, আয়াত তা বলে না। ওয়াসতাফতাহু: তারা ফায়সালা চাইল, চাইল আল্লাহ যেন দুই পক্ষের মাঝখানের পথ খুলে দেন। তাফসীরকারেরা কথাটা দুইভাবে পড়েছেন। এক পাঠে চেয়েছিলেন রাসূলগণ। তাঁদের দেশছাড়া করার হুমকি দেওয়া হচ্ছিল, ঈমান ছাড়ার চাপ দেওয়া হচ্ছিল, তাই তাঁরা রবের কাছে সাহায্য চাইলেন। আরেক পাঠে চেয়েছিল অস্বীকারকারীরা। নিজেদের উপর তাদের এত আস্থা যে আল্লাহকেই বলে বসল, বার্তা সত্য হলে শাস্তি পাঠাও। যেভাবেই পড়ি, চাওয়ার জবাব এসেছে, আর প্রত্যেক উদ্ধত হঠকারী খালি হাতে ফিরেছে। একই আবেদন দুই রকম হৃদয় থেকে উঠতে পারে। একটির আল্লাহ ছাড়া আর কোনো ভরসা নেই। অন্যটি নিজের ব্যাপারে এত নিশ্চিত যে আল্লাহকেই চ্যালেঞ্জ করে। আল্লাহর কাছে যখন কোনো বিষয়ের মীমাংসা চাই, আমার ভেতরের কোন হৃদয়টা তখন কথা বলে?",
+    "pointsEn": [
+      "When I ask Allah to settle a quarrel between me and someone else, do I want the truth to win, or only me?",
+      "Is there a truth I have already seen but keep at arm's length, stepping aside each time it comes near?",
+      "Have I ever dared a consequence simply because I was sure it would never arrive?",
+      "Where in my life do I behave as if nobody has any rightful claim on me?",
+      "When I am pressed to give up what is right, do I turn first to Allah, or to my own anger?"
+    ],
+    "pointsBn": [
+      "আমার আর অন্য কারও মধ্যে বিবাদ মেটাতে যখন আল্লাহর কাছে চাই, তখন কি আমি সত্যের জয় চাই, নাকি শুধু নিজের?",
+      "এমন কোনো সত্য কি আছে, যা আমি দেখেছি, তবু দূরে সরিয়ে রাখি, কাছে এলেই পাশ কাটিয়ে যাই?",
+      "পরিণাম কখনো আসবে না, এই ভরসায় কি কখনো কোনো পরিণামকে আমি চ্যালেঞ্জ করেছি?",
+      "জীবনের কোন জায়গায় আমি এমন আচরণ করি, যেন আমার উপর কারও কোনো হক নেই?",
+      "সঠিক পথ ছাড়ার চাপ এলে আমি আগে কার দিকে ফিরি, আল্লাহর দিকে, নাকি নিজের রাগের দিকে?"
+    ],
+    "lessonEn": "When you are wronged, take it to Allah and wait for His decision, and guard yourself against the arrogance that turns from the truth and dares its consequence.",
+    "lessonBn": "অন্যায়ের শিকার হলে বিষয়টা আল্লাহর কাছে সোপর্দ করুন আর তাঁর ফায়সালার অপেক্ষা করুন। আর সেই অহংকার থেকে নিজেকে বাঁচান, যা সত্য থেকে মুখ ফিরিয়ে তার পরিণামকেই চ্যালেঞ্জ করে।"
   }
 };
 

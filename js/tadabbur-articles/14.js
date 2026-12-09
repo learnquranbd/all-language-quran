@@ -1207,6 +1207,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words After the Promise",
+          "bn": "প্রতিশ্রুতির পরে পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-staftahu wa-khaba kullu jabbarin 'anid: and they sought a decision, and every obstinate tyrant was disappointed. Five Arabic words close a long exchange. From 14:9 to 14:12 past nations meet their messengers with suspicion, and the messengers answer them. In 14:13 the deniers threaten to drive the messengers out unless they return to the old religion, and their Lord reveals to the messengers that He will destroy the wrongdoers. The promise of 14:14, to settle them in the land afterwards, stands just before this verse.",
+            "bn": "ওয়াসতাফতাহু ওয়া খাবা কুল্লু জাব্বারিন আনীদ: তারা ফায়সালা চাইল, আর প্রত্যেক উদ্ধত হঠকারী ব্যর্থ হলো। আরবিতে মাত্র পাঁচটি শব্দ, অথচ এগুলো দিয়েই শেষ হয় এক দীর্ঘ কথোপকথন। ১৪:৯ থেকে ১৪:১২ পর্যন্ত অতীতের জাতিগুলো নিজেদের রাসূলদের সন্দেহের চোখে দেখে, আর রাসূলগণ তাদের জবাব দেন। ১৪:১৩ আয়াতে অস্বীকারকারীরা হুমকি দেয়, পুরোনো ধর্মে ফিরে না এলে রাসূলদের দেশ থেকে বের করে দেবে। তখন রব রাসূলদের ওহি করে জানান, তিনি জালিমদের ধ্বংস করবেন। এর পরে তাদের দেশে বসবাস করানোর যে প্রতিশ্রুতি, তা ১৪:১৪ আয়াতে, ঠিক এ আয়াতের আগে।"
+          },
+          {
+            "en": "The verse names no subject. They sought: but who? The nearest plural is the messengers who received the revelation, yet the deniers have been speaking throughout, and the commentators divide over whose request this was. The second half turns from the request to its outcome, and to a kind of person caught in it, the jabbar 'anid, the obstinate tyrant. What lies before him, the Hell and the drink of 14:16 and 14:17, is those verses' own subject. This article stays with the request and the loss.",
+            "bn": "আয়াতে কর্তার নাম নেই। তারা চাইল, কিন্তু কারা? সবচেয়ে কাছের বহুবচন হলো রাসূলগণ, যাঁদের কাছে ওহি এসেছিল। আবার অস্বীকারকারীরাও পুরো আলোচনায় কথা বলে যাচ্ছে। তাই চাওয়াটা কার, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। আয়াতের দ্বিতীয় অংশ চাওয়া থেকে চোখ ফেরায় তার ফলাফলের দিকে, আর সেখানে এক বিশেষ ধরনের মানুষের দিকে: জাব্বার আনীদ, উদ্ধত হঠকারী। তার সামনে যে জাহান্নাম আর যে পানীয় অপেক্ষা করছে, তা ১৪:১৬ ও ১৪:১৭ আয়াতের আলোচ্য বিষয়। এ লেখা থাকবে চাওয়া আর ব্যর্থতার কথাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Allah to Open",
+          "bn": "আল্লাহর কাছে খুলে দেওয়ার আবেদন"
+        },
+        "p": [
+          {
+            "en": "Istaftaha comes from the root f-t-h, which carries opening; this form asks for it. Four of the commentaries gloss it with the same word, istansaru: they sought help and victory. At-Tabari puts it so: the messengers sought victory over their peoples, asking Allah for help against them. Al-Qurtubi, al-Baghawi and Ibn Kathir open with the same gloss. Al-Qurtubi also illustrates the verb with a report about the Prophet ﷺ seeking victory, which he gives without a source; it is mentioned here only, and nothing is built on it.",
+            "bn": "ইসতাফতাহা শব্দের মূল ফ-ত-হ, যার অর্থ খোলা। ক্রিয়ার এই রূপ সেই খোলাকে চেয়ে নেয়। চারটি তাফসীর শব্দটির ব্যাখ্যা দেয় একই শব্দে, ইসতানসারু: তারা সাহায্য আর বিজয় চাইল। তাবারীর ভাষায়, রাসূলগণ নিজ নিজ জাতির বিরুদ্ধে বিজয় চাইলেন, তাদের বিরুদ্ধে আল্লাহর সাহায্য প্রার্থনা করলেন। কুরতুবী, বাগাভী ও ইবন কাসীরও একই ব্যাখ্যা দিয়ে শুরু করেন। কুরতুবী শব্দটির উদাহরণ হিসেবে নবী ﷺ-এর বিজয় প্রার্থনা বিষয়ে একটি বর্ণনাও আনেন, তবে কোনো উৎস উল্লেখ করেন না। তাই এখানে শুধু তার উল্লেখটুকু রইল, তার উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "The Muyassar spells out both senses in one line: the messengers asked their Lord for victory over their enemies and for judgment between them. As-Sa'di words it as seeking Allah's fath and His furqan, His separating of His friends from His enemies. Ibn Kathir shows the same verb in use in 8:19, where Allah tells the idolaters: if you sought a decision, the decision has come to you, and if you desist, it is better for you. The word takes no side, so the verse can be read in two directions.",
+            "bn": "মুয়াসসার এক বাক্যে দুটি অর্থই খুলে বলে: রাসূলগণ রবের কাছে শত্রুদের বিরুদ্ধে বিজয় চাইলেন, আর চাইলেন তাদের মাঝে ফায়সালা। সা'দী একে বলেন আল্লাহর ফাতহ আর ফুরকান চাওয়া, অর্থাৎ তাঁর বন্ধু আর শত্রুদের আলাদা করে দেওয়া। ইবন কাসীর একই ক্রিয়ার ব্যবহার দেখান ৮:১৯ আয়াতে। সেখানে আল্লাহ মুশরিকদের বলেন, তোমরা ফায়সালা চেয়েছিলে, ফায়সালা তো তোমাদের কাছে এসে গেছে। আর যদি বিরত হও, তবে তা তোমাদের জন্যই ভালো। শব্দটা নিজে কোনো পক্ষ নেয় না, তাই আয়াতটি দুই দিকে পড়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Messengers Ask for Help",
+          "bn": "রাসূলগণ সাহায্য চাইলেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the first reading to Ibn 'Abbas, Mujahid and Qatada: the messengers sought their Lord's help against their peoples. At-Tabari adopts it in his own words and says the people of interpretation spoke along the same lines. His reports bear it out. Mujahid, through several chains: the messengers, all of them; they sought help. Qatada, in two chains: the messengers sought help against their peoples. Ibn Jurayj, after relaying Mujahid, adds his own short gloss: they sought the decision against their peoples.",
+            "bn": "প্রথম পাঠটি ইবন কাসীর জুড়ে দেন ইবন আব্বাস, মুজাহিদ ও কাতাদার নামে: রাসূলগণ নিজ নিজ জাতির বিরুদ্ধে রবের সাহায্য চাইলেন। তাবারী নিজের ভাষায় এ অর্থই গ্রহণ করেন, আর বলেন, তাফসীরের আলেমগণও এভাবেই বলেছেন। তাঁর উদ্ধৃত বর্ণনাগুলো তা সমর্থন করে। কয়েকটি সূত্রে মুজাহিদ বলেন: সব রাসূল, তাঁরা সাহায্য চাইলেন। দুটি সূত্রে কাতাদা বলেন: রাসূলগণ নিজেদের জাতির বিরুদ্ধে সাহায্য চাইলেন। ইবন জুরাইজ মুজাহিদের কথা উদ্ধৃত করার পর নিজের ছোট্ট ব্যাখ্যা যোগ করেন: তাঁরা নিজেদের জাতির বিরুদ্ধে ফায়সালা চাইলেন।"
+          },
+          {
+            "en": "At-Tabari also records a longer report from Ibn 'Abbas that sets the verse inside the story. The messengers and the believers were held weak by their peoples, overpowered and called liars, and summoned to return to their creed. Allah refused to let them go back to the creed of disbelief. He ordered them to rely on Him and to seek the decision against the tyrants, and He promised to settle them in the land after them. Allah fulfilled what He had promised them, and they sought the decision as He had commanded.",
+            "bn": "তাবারী ইবন আব্বাস থেকে আরেকটি দীর্ঘ বর্ণনা আনেন, যা আয়াতটিকে কাহিনির ভেতরে বসিয়ে দেয়। রাসূল আর মু'মিনদের তাঁদের জাতি দুর্বল মনে করত। তাঁদের উপর জোর খাটাত, তাঁদের মিথ্যাবাদী বলত, আর নিজেদের ধর্মে ফিরে আসতে ডাকত। কুফরের ধর্মে তাঁদের ফিরে যাওয়া আল্লাহ মেনে নেননি। তিনি তাঁদের হুকুম দিলেন তাঁর উপর ভরসা করতে, আর জালিমদের বিরুদ্ধে ফায়সালা চাইতে। ওয়াদা করলেন, তাদের পরে তাঁদের দেশে বসবাস করাবেন। আল্লাহ সে ওয়াদা পূরণ করলেন, আর তাঁরা ফায়সালা চাইলেন ঠিক যেভাবে তিনি হুকুম দিয়েছিলেন।"
+          },
+          {
+            "en": "The Muyassar reads the verse the same way and completes the scene: the messengers took refuge with their Lord and asked Him for victory, He answered them, and every arrogant person perished. Al-Baghawi gives this reading to Mujahid and Qatada and names the moment: when the messengers despaired of their peoples believing, they sought Allah's help and prayed for punishment on them. He cites the prayers of Nuh (AS) in 71:26 and of Musa (AS) in 10:88. Al-Qurtubi adds, from Ibn 'Abbas and others, that the messengers were given permission to make this request.",
+            "bn": "মুয়াসসারও আয়াতটি এভাবেই পড়ে, আর দৃশ্যটা পূর্ণ করে দেয়। রাসূলগণ রবের আশ্রয় নিলেন, তাঁর কাছে বিজয় চাইলেন। তিনি তাঁদের ডাকে সাড়া দিলেন, আর প্রত্যেক অহংকারী ধ্বংস হলো। বাগাভী এ পাঠ মুজাহিদ ও কাতাদার নামে আনেন, আর মুহূর্তটাও চিনিয়ে দেন। জাতির ঈমান আনার আশা যখন রাসূলগণ ছেড়ে দিলেন, তখন তাঁরা আল্লাহর সাহায্য চাইলেন আর তাদের উপর শাস্তির দোয়া করলেন। প্রমাণ হিসেবে তিনি আনেন ৭১:২৬ আয়াতে নূহ (আঃ)-এর দোয়া আর ১০:৮৮ আয়াতে মূসা (আঃ)-এর দোয়া। কুরতুবী ইবন আব্বাস ও অন্যদের সূত্রে যোগ করেন, এ আবেদনের অনুমতি রাসূলদের দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nations That Dared the Verdict",
+          "bn": "যারা শাস্তিকে ডেকে আনল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then records that Ibn Zayd read the verse against these reports: it was the nations who sought the decision, and they were answered. Their seeking, he said, was a seeking of calamity. They said: O Allah, if what Muhammad has brought is the truth from You, rain stones on us from the sky, or bring us a painful punishment, the words of 8:32 in his telling. The people of Hud sought it the same way in 7:70: bring us what you promise us, if you are truthful.",
+            "bn": "এরপর তাবারী জানান, ইবন যাইদ এসব বর্ণনার উল্টো দিকে আয়াতটি পড়েছেন। তাঁর মতে ফায়সালা চেয়েছিল জাতিগুলো, আর তাদের চাওয়া মঞ্জুরও হয়েছিল। তিনি বলেন, তাদের চাওয়াটা ছিল বিপদ ডেকে আনা। তারা বলেছিল: হে আল্লাহ, মুহাম্মাদ যা এনেছে তা যদি সত্যিই তোমার কাছ থেকে আসা সত্য হয়, তবে আমাদের উপর আকাশ থেকে পাথর বর্ষণ করো, অথবা আমাদের যন্ত্রণাদায়ক শাস্তি দাও। তাঁর বর্ণনায় এ হলো ৮:৩২ আয়াতের কথা। হূদের জাতিও ৭:৭০ আয়াতে একইভাবে চেয়েছিল: তুমি যদি সত্যবাদী হও, তবে যার ওয়াদা করছ তা নিয়ে এসো।"
+          },
+          {
+            "en": "So, in Ibn Zayd's words, the istiftah was the punishment itself. He goes on: when they asked for it to come down, they were told that it had a fixed term. They answered that they did not want to be put off until the Day of Resurrection, and said, in the words of 38:16, our Lord, hasten our share to us before the Day of Account.",
+            "bn": "অর্থাৎ ইবন যাইদের ভাষায়, ইসতিফতাহ মানে শাস্তি চাওয়া। তিনি আরও বলেন, তারা যখন শাস্তি নামিয়ে আনতে বলল, তাদের জানানো হলো এর একটা নির্দিষ্ট সময় আছে। তারা বলল, কিয়ামত পর্যন্ত অপেক্ষা করতে তারা রাজি নয়। তারপর ৩৮:১৬ আয়াতের ভাষায় বলল: হে আমাদের রব, হিসাবের দিনের আগেই আমাদের প্রাপ্য তাড়াতাড়ি দিয়ে দাও।"
+          },
+          {
+            "en": "Al-Baghawi gives this second reading to Ibn 'Abbas and Muqatil, with the nations saying: O Allah, if these messengers are truthful, punish us. Al-Qurtubi also reports Ibn Zayd's reading and notes that it is narrated from Ibn 'Abbas as well. As-Sa'di adopts it outright: the disbelievers were the ones who sought and hastened Allah's decision, His separating of His friends from His enemies, and what they sought came to them. Otherwise, he adds, Allah is forbearing and does not hasten punishment upon whoever disobeys Him.",
+            "bn": "বাগাভী এ দ্বিতীয় পাঠটি ইবন আব্বাস ও মুকাতিলের নামে আনেন। তাঁর বর্ণনায় জাতিগুলো বলেছিল: হে আল্লাহ, এই রাসূলরা যদি সত্যবাদী হয়, তবে আমাদের শাস্তি দাও। কুরতুবীও ইবন যাইদের পাঠটি উল্লেখ করেন, আর জানান যে এটি ইবন আব্বাস থেকেও বর্ণিত। সা'দী সরাসরি এ পাঠই গ্রহণ করেন। তাঁর মতে কাফিররাই আল্লাহর ফায়সালা চেয়েছিল, তাড়াহুড়া করেছিল যেন তিনি তাঁর বন্ধু আর শত্রুদের আলাদা করে দেন। আর যা চেয়েছিল, তা-ই তাদের কাছে এল। তিনি যোগ করেন, তা না হলে আল্লাহ তো সহনশীল, যে তাঁর নাফরমানি করে তাকে শাস্তি দিতে তিনি তাড়াহুড়া করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer From Each Side",
+          "bn": "দুই পক্ষেরই প্রার্থনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reports a third account, again from Ibn 'Abbas, in which both sides asked. The messenger said: they have called me a liar, so open a judgment between me and them. The nations said: if these men are truthful, punish us. He sets beside it two other challenges from the Qur'an's stories: bring us Allah's punishment if you are of the truthful, and bring us what you promise us if you are of the messengers. On this account the five words gather two prayers that rose from opposite sides.",
+            "bn": "কুরতুবী তৃতীয় একটি বর্ণনাও আনেন, এটিও ইবন আব্বাস থেকে। এতে দুই পক্ষই চেয়েছিল। রাসূল বললেন: তারা আমাকে মিথ্যাবাদী বলেছে, তাই আমার আর তাদের মাঝে ফায়সালার পথ খুলে দাও। আর জাতিগুলো বলল: এরা যদি সত্যবাদী হয়, তবে আমাদের শাস্তি দাও। এর পাশে কুরতুবী কুরআনের কাহিনিগুলো থেকে আরও দুটি চ্যালেঞ্জ রাখেন। একটি: তুমি সত্যবাদী হলে আমাদের উপর আল্লাহর শাস্তি নিয়ে এসো। আরেকটি: তুমি রাসূল হলে যার ওয়াদা করছ তা নিয়ে এসো। এ বর্ণনা অনুযায়ী পাঁচটি শব্দ দুই বিপরীত দিক থেকে ওঠা দুটি প্রার্থনাকে এক জায়গায় ধরে রাখে।"
+          },
+          {
+            "en": "Ibn Kathir, after giving the first two readings, says that both may be intended. He points to Badr: the idolaters of Quraysh sought the decision against themselves that day, while the Messenger of Allah ﷺ sought it and asked for help, and Allah said to the idolaters in 8:19, if you sought a decision, the decision has come to you. So at-Tabari and the Muyassar take the messengers' side, as-Sa'di the nations', Ibn Kathir allows both, and al-Qurtubi reports all three without choosing. This article settles none of it.",
+            "bn": "প্রথম দুটি পাঠ উল্লেখ করার পর ইবন কাসীর বলেন, দুটোই উদ্দেশ্য হতে পারে। উদাহরণ হিসেবে তিনি বদরের কথা বলেন। সেদিন কুরাইশের মুশরিকরা নিজেদের বিরুদ্ধেই ফায়সালা চেয়েছিল, আর আল্লাহর রাসূল ﷺ ফায়সালা চেয়েছিলেন, সাহায্য চেয়েছিলেন। তখন আল্লাহ ৮:১৯ আয়াতে মুশরিকদের বললেন, তোমরা ফায়সালা চেয়েছিলে, ফায়সালা তো এসে গেছে। মোটকথা, তাবারী ও মুয়াসসার রাসূলদের পক্ষে, সা'দী জাতিগুলোর পক্ষে, ইবন কাসীর দুটোকেই সম্ভব বলেন, আর কুরতুবী তিনটি মতই কোনোটি বেছে না নিয়ে উল্লেখ করেন। এ লেখা এর কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words, One Stance",
+          "bn": "দুই শব্দে একই স্বভাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the second half in one breath: every arrogant, unjust one perished, who had turned aside from affirming the oneness of Allah and devoting worship to Him alone. He treats 'anid, 'aanid and 'anud as one meaning, and lists the noun forms built on jabbar. Mujahid, in the reports he records, defines the 'anid as one set against the truth and keeping clear of it. Ibrahim, in two reports, calls him the one who veers off from the truth.",
+            "bn": "আয়াতের দ্বিতীয় অংশের ব্যাখ্যা তাবারী দেন এক নিঃশ্বাসে: ধ্বংস হলো প্রত্যেক অহংকারী অত্যাচারী, যে আল্লাহর একত্বের স্বীকৃতি আর একমাত্র তাঁরই জন্য খাঁটি ইবাদত থেকে সরে গিয়েছিল। আনীদ, আনিদ আর আনূদ, তিনটিকে তিনি একই অর্থের শব্দ ধরেন, আর জাব্বার থেকে গড়া বিশেষ্যগুলোর তালিকা দেন। তাঁর উদ্ধৃত বর্ণনায় মুজাহিদ আনীদের সংজ্ঞা দেন এভাবে: যে সত্যের বিরুদ্ধে দাঁড়ায় আর সত্য থেকে দূরে থাকে। দুটি বর্ণনায় ইবরাহীম বলেন, সে হলো সত্য থেকে পাশ কাটিয়ে সরে যাওয়া লোক।"
+          },
+          {
+            "en": "Qatada, in at-Tabari's reports, gives the sharpest definition: the obstinate tyrant is the one who refused to say la ilaha illa llah. In another chain he adds: obstinate against the truth, turning away from it. Ibn Zayd defines the 'anid as one who leaves the road, citing an Arab saying that the worst among them is the one who strays from the path, and defines the jabbar simply as one who acts the tyrant. Muqatil, in both al-Qurtubi and al-Baghawi, says only: the arrogant.",
+            "bn": "তাবারীর উদ্ধৃত বর্ণনায় কাতাদার সংজ্ঞাটি সবচেয়ে ধারালো: উদ্ধত হঠকারী সে, যে লা ইলাহা ইল্লাল্লাহ বলতে অস্বীকার করেছে। আরেক সূত্রে তিনি যোগ করেন: সত্যের বিরুদ্ধে গোঁ ধরে থাকা, সত্য থেকে মুখ ফিরিয়ে নেওয়া। ইবন যাইদের মতে আনীদ হলো যে পথ ছেড়ে বেরিয়ে যায়। এর সমর্থনে তিনি আরবদের একটি প্রবাদ আনেন: তাদের মধ্যে সবচেয়ে খারাপ সে, যে রাস্তা ছেড়ে বেরিয়ে যায়। আর জাব্বারের সংজ্ঞা দেন সংক্ষেপে: যে জোর খাটিয়ে অত্যাচারী সাজে। কুরতুবী ও বাগাভী দুজনেই মুকাতিলের কথা আনেন, যিনি শুধু বলেন: অহংকারী।"
+          },
+          {
+            "en": "Al-Qurtubi, relaying an-Nahhas on the lexicographers, defines the jabbar as the arrogant man who sees no right of anyone over him, and derives 'anid from a word for the side: one who goes off to one side, turning away. Ibn Kaysan, as al-Qurtubi relays him, calls him the one with his nose held high. Al-Baghawi defines the jabbar as one who sees no one above him, and notes that seeking a height with nothing beyond it is a description that belongs to Allah alone. Al-Qurtubi's own judgement is that here the two words mean one thing.",
+            "bn": "কুরতুবী অভিধানবিদদের মত নাহহাসের সূত্রে উদ্ধৃত করে জাব্বারের সংজ্ঞা দেন: সেই অহংকারী, যে নিজের উপর কারও কোনো হক আছে বলে মনে করে না। আর আনীদ শব্দটি তিনি টানেন 'পাশ' অর্থের একটি শব্দ থেকে: যে মুখ ফিরিয়ে এক পাশে সরে যায়। কুরতুবীর উদ্ধৃতিতে ইবন কায়সান বলেন, সে নাক উঁচু করে চলা লোক। বাগাভী জাব্বারের সংজ্ঞা দেন: যে নিজের উপরে আর কাউকে দেখে না। সঙ্গে তিনি মনে করিয়ে দেন, যে উচ্চতার উপরে আর কিছু নেই, তা চাওয়ার এই গুণ কেবল আল্লাহরই হতে পারে। কুরতুবীর নিজের মত হলো, এ আয়াতে শব্দ দুটির অর্থ একই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lost, or Perished",
+          "bn": "ব্যর্থ, নাকি ধ্বংস"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi glosses it as lost, and records under 'it is said' that it means perished; at-Tabari and the Muyassar both say halaka, perished. As-Sa'di widens it to both worlds: lost in this world and the next is whoever acted the tyrant against Allah, against the truth and against Allah's servants, grew arrogant in the land, and opposed the messengers and set himself against them. Ibn Kathir joins the loss to the prayer: the tyrant failed and lost when the prophets strove in earnest supplication to their Lord, the Mighty, the Able.",
+            "bn": "বাগাভী খাবা শব্দের ব্যাখ্যা দেন ক্ষতিগ্রস্ত হওয়া, আর 'বলা হয়' কথাটি জুড়ে উল্লেখ করেন যে এর অর্থ ধ্বংস হওয়া। তাবারী ও মুয়াসসার দুজনেই বলেন হালাকা, অর্থাৎ ধ্বংস হলো। সা'দী এর পরিধি দুই জগতে ছড়িয়ে দেন। দুনিয়া আর আখিরাত দুই জায়গাতেই ক্ষতিগ্রস্ত সে, যে আল্লাহর বিরুদ্ধে, সত্যের বিরুদ্ধে আর আল্লাহর বান্দাদের বিরুদ্ধে জুলুমবাজ হয়েছে, পৃথিবীতে অহংকার করেছে, রাসূলদের বিরোধিতা করেছে আর তাঁদের সঙ্গে শত্রুতা করেছে। ইবন কাসীর এই ক্ষতিকে দোয়ার সঙ্গে জুড়ে দেন: নবীগণ যখন পরাক্রমশালী, সর্বশক্তিমান রবের কাছে কাতর হয়ে দোয়ায় মগ্ন হলেন, তখনই জালিম ব্যর্থ ও ক্ষতিগ্রস্ত হলো।"
+          },
+          {
+            "en": "Ibn Kathir sets beside the phrase 50:24 to 50:26, where every stubborn disbeliever who set up another god with Allah is cast into Hell. He then cites a narration about Hell on the Day of Resurrection that names every obstinate tyrant, without naming any collection. A report in at-Tirmidhi uses the same phrase, and at-Tirmidhi grades it hasan gharib sahih. Since its collector calls it gharib, it is mentioned here and not quoted, and neither report is attached to this verse. None of the commentaries consulted attaches a sound hadith to 14:15.",
+            "bn": "ইবন কাসীর এ বাক্যের পাশে রাখেন ৫০:২৪ থেকে ৫০:২৬ আয়াত, যেখানে আল্লাহর সঙ্গে অন্য উপাস্য দাঁড় করানো প্রত্যেক হঠকারী কাফিরকে জাহান্নামে নিক্ষেপ করার কথা আছে। এরপর তিনি কিয়ামতের দিন জাহান্নাম বিষয়ে একটি বর্ণনা আনেন, যাতে প্রত্যেক উদ্ধত হঠকারীর কথা আছে, কিন্তু কোনো হাদিসগ্রন্থের নাম দেন না। তিরমিযীতে একই শব্দবন্ধসহ একটি বর্ণনা আছে, আর তিরমিযী নিজে একে হাসান গারীব সহীহ বলেছেন। সংকলক নিজেই যেহেতু একে গারীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। আর দুটির কোনোটিই এ আয়াতের সঙ্গে যুক্ত নয়। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই ১৪:১৫ আয়াতের সঙ্গে কোনো সহীহ হাদিস যুক্ত করেনি।"
+          },
+          {
+            "en": "Al-Qurtubi also records, from al-Mahdawi and under 'it is said', that the tyrant meant in the verse is Abu Jahl. The wording itself is general, every obstinate tyrant, and al-Qurtubi gives the identification only as one view among others. His own summary is wider: everyone far from the truth is a jabbar and an 'anid, that is, arrogant.",
+            "bn": "কুরতুবী মাহদাভীর সূত্রে আর 'বলা হয়' কথাটি জুড়ে আরও উল্লেখ করেন যে আয়াতে যে জালিমের কথা, সে আবু জাহল। অথচ আয়াতের ভাষা সাধারণ: প্রত্যেক উদ্ধত হঠকারী। কুরতুবীও এই চিহ্নিতকরণকে কেবল একটি মত হিসেবেই আনেন। তাঁর নিজের সারকথা আরও বিস্তৃত: সত্য থেকে দূরে সরে যাওয়া প্রত্যেকেই জাব্বার ও আনীদ, অর্থাৎ অহংকারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody's Warrant Against Anyone",
+          "bn": "কারও বিরুদ্ধে কারও ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes past nations, their messengers and their tyrants as the text itself describes them, and a decision that Allah Himself gave. It licenses nothing against any living person or community, Muslim or not, and it makes no reader the judge of who today is a jabbar 'anid. The messengers' prayer against their peoples came, in al-Qurtubi's report, with permission, and in Ibn 'Abbas's report in at-Tabari, by command. Neither report turns it into a pattern for anyone to call down ruin on neighbours.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অতীতের জাতি, তাদের রাসূল আর তাদের জালিমদের বর্ণনা দেয়, ঠিক যেভাবে কুরআন নিজে দিয়েছে। আর যে ফায়সালার কথা বলে, তা আল্লাহ নিজেই দিয়েছেন। আজকের কোনো ব্যক্তি বা গোষ্ঠীর বিরুদ্ধে, সে মুসলিম হোক বা অমুসলিম, এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ কে জাব্বার আনীদ, তা ঠিক করার বিচারকও কোনো পাঠককে বানায় না। কুরতুবীর বর্ণনায় রাসূলদের দোয়া ছিল অনুমতি পেয়ে, আর তাবারীর উদ্ধৃত ইবন আব্বাসের বর্ণনায় হুকুম পেয়ে। কোনো বর্ণনাই একে প্রতিবেশীর উপর ধ্বংস ডেকে আনার আদর্শ বানায় না।"
+          },
+          {
+            "en": "What the verse hands the reader is a mirror. The definitions gathered above describe a stance anyone can drift into: setting oneself against a truth already seen, keeping it at a distance, holding the nose high, behaving as if no one has a rightful claim on oneself. As-Sa'di's remark that Allah is forbearing and does not hasten punishment upon those who disobey Him leaves room to turn back while there is time. Before asking Allah to decide between oneself and another, it is worth asking which of the two the definitions describe.",
+            "bn": "আয়াতটি পাঠকের হাতে তুলে দেয় একটা আয়না। উপরে যে সংজ্ঞাগুলো জড়ো হলো, সেগুলো এমন এক স্বভাবের ছবি, যার দিকে যে কেউ ধীরে ধীরে গড়িয়ে যেতে পারে। দেখা সত্যের বিরুদ্ধে দাঁড়ানো, তাকে দূরে ঠেলে রাখা, নাক উঁচু করে চলা, যেন নিজের উপর কারও কোনো হক নেই। সা'দী বলেছেন, আল্লাহ সহনশীল, নাফরমানদের শাস্তি দিতে তিনি তাড়াহুড়া করেন না। এ কথায় সময় থাকতে ফিরে আসার সুযোগটা খোলা থাকে। নিজের আর অন্যের মাঝে আল্লাহর ফায়সালা চাওয়ার আগে তাই নিজেকে একবার জিজ্ঞেস করা ভালো, এই সংজ্ঞাগুলো দুজনের মধ্যে কার সঙ্গে মেলে।"
+          }
+        ]
+      }
+    ]
+  },
   "14:18": {
     "sections": [
       {
