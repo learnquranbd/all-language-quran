@@ -4835,6 +4835,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words to Close a Case",
+          "bn": "নয় শব্দে মামলার ইতি"
+        },
+        "p": [
+          {
+            "en": "In nine Arabic words, Ibrahim (AS) says the last thing this passage gives him before his people reply with fire: uffin lakum wa-lima ta'buduna min duni llah, afala ta'qilun. Uff to you and to what you worship instead of Allah; then will you not use reason? The ground was laid in the verses before. The idols lie broken, the people have brought him out before everyone, and when he told them to ask the largest idol, they lowered their heads and said, you already know these do not speak (21:65).",
+            "bn": "আরবি নয়টি শব্দ: উফফিল লাকুম ওয়া লিমা তা'বুদূনা মিন দূনিল্লাহ, আফালা তা'কিলূন। ধিক তোমাদের, আর আল্লাহকে ছেড়ে তোমরা যাদের ইবাদত কর তাদেরও; এরপরও কি তোমরা বুদ্ধি খাটাবে না? এই অংশে ইবরাহীম (আঃ)-এর মুখে এটাই শেষ কথা, এর পরেই তাঁর কওম জবাব দেয় আগুন দিয়ে। জমিন তৈরি হয়েছিল আগের আয়াতগুলোতেই। মূর্তিগুলো ভাঙা পড়ে আছে, লোকেরা তাঁকে সবার সামনে হাজির করেছে। তিনি যখন বললেন বড় মূর্তিটাকেই জিজ্ঞেস কর, তারা মাথা নিচু করে বলল, তুমি তো জানই এরা কথা বলে না (২১:৬৫)।"
+          },
+          {
+            "en": "The question in 21:66 has its own article, and its ground is not retraced here. This verse moves differently. It opens not with a question but with a sound, and only then returns to asking. The movement runs from verdict to appeal: first a word of disgust, then an invitation to think. Both halves matter. A reading that keeps only the first turns the verse into an insult. A reading that keeps only the second loses the weight of what the crowd had just admitted with their own mouths.",
+            "bn": "২১:৬৬ আয়াতের প্রশ্ন নিয়ে আলাদা লেখা আছে, সে আলোচনা এখানে আবার টানা হবে না। এই আয়াতের চলন অন্যরকম। শুরুতে কোনো প্রশ্ন নেই, আছে একটা আওয়াজ। প্রশ্ন ফিরে আসে তার পরে। অর্থাৎ প্রথমে রায়, তারপর আহ্বান। আগে বিরক্তির একটা শব্দ, তারপর ভেবে দেখার ডাক। দুটো অংশই জরুরি। কেউ যদি শুধু প্রথম অংশটা ধরে রাখে, আয়াতটা তার হাতে হয়ে যায় গালি। আর কেউ শুধু দ্বিতীয় অংশ ধরলে হারিয়ে যায় সেই ভার, যা ভিড়ের লোকেরা এইমাত্র নিজের মুখে স্বীকার করে নিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Sound Uff Carries",
+          "bn": "উফ শব্দের ভেতরে কী"
+        },
+        "p": [
+          {
+            "en": "Uff is barely a word. It is the sound of distaste, and each commentator fetched for this verse puts it into plain Arabic his own way. At-Tabari renders it qubhan lakum, ugliness upon you, and upon the gods you worship besides Allah. Al-Muyassar, explaining 21:66 and 21:67 together, uses the same word, qubhan, ugliness upon you and upon your gods, and opens with the tone of the whole speech: Ibrahim spoke belittling the standing of the idols. Al-Qurtubi's gloss is shorter still: an-natnu lakum, the stench be upon you.",
+            "bn": "উফ প্রায় কোনো শব্দই নয়, বিরক্তির একটা আওয়াজ। এই আয়াতের জন্য যাঁদের তাফসীর দেখা হয়েছে, তাঁরা প্রত্যেকে নিজের মতো করে একে সাদা আরবিতে খুলে বলেছেন। তাবারী লেখেন কুবহান লাকুম: কদর্যতা তোমাদের উপর, আর আল্লাহকে ছেড়ে যেসব উপাস্যের ইবাদত কর তাদের উপরও। মুয়াসসার ২১:৬৬ ও ২১:৬৭ আয়াত একসাথে ব্যাখ্যা করে। সেখানেও একই শব্দ, কুবহান, তোমাদের ও তোমাদের উপাস্যদের উপর কদর্যতা। আর শুরুতেই জানায় পুরো কথাটা কোন সুরে বলা: মূর্তিগুলোর মর্যাদাকে তুচ্ছ করে ইবরাহীম কথাটা বলেছিলেন। কুরতুবীর ব্যাখ্যা আরও ছোট: আন-নাতনু লাকুম, দুর্গন্ধ তোমাদের উপর।"
+          },
+          {
+            "en": "Al-Baghawi gives two words where the others give one: tabban wa-qadharan lakum, ruin and filth upon you. As-Sa'di does not translate the sound at all. He unfolds it into exclamations: how far astray you are, how losing is your bargain, how base you are, you and what you worshipped besides Allah. Read together, these are not rival opinions. Each commentator catches a different layer of one reaction: what is ugly to look at, foul to smell, ruinous in its outcome and losing in its trade.",
+            "bn": "অন্যরা যেখানে এক শব্দ দেন, বাগাভী সেখানে দেন দুটি: তাব্বান ওয়া কাযারান লাকুম, ধ্বংস আর নোংরামি তোমাদের উপর। সা'দী আওয়াজটার কোনো প্রতিশব্দই দেন না। তিনি একে খুলে দেন কয়েকটি বিস্ময়বাক্যে: কত বিপথগামী তোমরা! কত লোকসানের তোমাদের সওদা! কত হীন তোমরা, তোমরা আর আল্লাহকে ছেড়ে যাদের ইবাদত করেছ তারা! পাশাপাশি রাখলে এগুলো পরস্পরবিরোধী মত নয়। একই প্রতিক্রিয়ার আলাদা আলাদা স্তর একেকজন ধরেছেন। যা দেখতে কদর্য, গন্ধে দুর্গন্ধময়, পরিণামে ধ্বংসাত্মক আর লেনদেনে লোকসানের।"
+          },
+          {
+            "en": "As-Sa'di's phrase about the bargain deserves a moment. Akhsara safqatakum speaks of a trade, something handed over and something received in return. The people had handed over their worship, their loyalty and their fear. The earlier verses show what they received in exchange: figures that could not tell them who had broken them. As-Sa'di frames the whole error as a losing deal, and the sound that opens the verse fits that frame. It is the reaction of someone who sees, at a glance, how much has been given away for nothing.",
+            "bn": "সওদা নিয়ে সা'দীর কথাটায় একটু থামা দরকার। আখসারা সাফকাতাকুম কথাটা লেনদেনের: কিছু দিয়ে বিনিময়ে কিছু নেওয়া। লোকেরা দিয়েছিল তাদের ইবাদত, আনুগত্য আর ভয়। বিনিময়ে কী পেয়েছিল, আগের আয়াতগুলোই দেখিয়ে দেয়। পেয়েছিল কিছু মূর্তি, যারা বলতেও পারে না কে তাদের ভেঙেছে। সা'দী পুরো ভুলটাকে দেখেন লোকসানের এক সওদা হিসেবে। আয়াতের শুরুর আওয়াজটাও সেই ছবির সঙ্গে মেলে। এক নজরে যে দেখে ফেলে কত কিছু বিনা মূল্যে বিলিয়ে দেওয়া হয়েছে, তার মুখ থেকে এমন আওয়াজই বেরোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worshipper and Worshipped Together",
+          "bn": "পূজারি ও পূজিত একসাথে"
+        },
+        "p": [
+          {
+            "en": "The sound does not fall on the people alone. Lakum wa-lima ta'buduna: to you, and to what you worship. At-Tabari keeps both in his gloss, ugliness to you and to the gods. As-Sa'di repeats the pairing, you and what you worshipped besides Allah. Worshipper and worshipped stand under the one word. The idol is not spared because it is only stone, and the people are not spared because they were only following custom. The pairing treats the error as one thing: a bond between people and objects that should never have been formed.",
+            "bn": "আওয়াজটা শুধু লোকদের উপর পড়ে না। লাকুম ওয়া লিমা তা'বুদূন: তোমাদের প্রতি, আর তোমরা যার ইবাদত কর তার প্রতিও। তাবারী তাঁর ব্যাখ্যায় দুটোই রাখেন, তোমাদের উপর কদর্যতা আর উপাস্যদের উপরও। সা'দীও জোড়াটা ধরে রাখেন, তোমরা আর আল্লাহকে ছেড়ে যাদের ইবাদত করেছ তারা। পূজারি আর পূজিত, দুজনেই দাঁড়িয়ে আছে একই শব্দের নিচে। মূর্তি নিছক পাথর বলে ছাড় পায় না। লোকেরাও শুধু প্রথা মেনে চলেছে বলে রেহাই পায় না। এই জোড় বেঁধে দেওয়া ভুলটাকে একটাই জিনিস বানিয়ে দেয়: মানুষ আর বস্তুর মাঝে এমন এক বন্ধন, যা কখনো গড়েই ওঠা উচিত ছিল না।"
+          },
+          {
+            "en": "Notice the small word lima, to what. The verse does not call the idols gods here. It calls them what you worship, naming them by the act done to them rather than by any power of their own. At-Tabari and al-Muyassar do say gods, alihah, in their glosses, since that is what the people called them in 21:62. The verse's own wording withholds the title. And min duni llah, instead of Allah, names Him who was left out, so the rebuke points past the broken statues to the place they had been given.",
+            "bn": "ছোট্ট শব্দটা খেয়াল করুন: লিমা, যার প্রতি। আয়াত এখানে মূর্তিগুলোকে উপাস্য বা ইলাহ বলে ডাকেনি। বলেছে, তোমরা যার ইবাদত কর। অর্থাৎ ওদের পরিচয় দিয়েছে ওদের উপর করা কাজ দিয়ে, ওদের নিজের কোনো ক্ষমতা দিয়ে নয়। তাবারী আর মুয়াসসার তাদের ব্যাখ্যায় অবশ্য আলিহা, উপাস্যরা, শব্দটাই বলেছেন, কারণ ২১:৬২ আয়াতে লোকেরা নিজেরাই ওদের এ নামে ডেকেছিল। আয়াতের নিজের শব্দ কিন্তু উপাধিটা দেয় না। আর মিন দূনিল্লাহ, আল্লাহকে ছেড়ে, কথাটা সেই সত্তার নাম নেয় যাঁকে বাদ রাখা হয়েছিল। ফলে ভর্ৎসনা ভাঙা মূর্তি ছাড়িয়ে পৌঁছে যায় সেই আসনে, যেখানে ওদের বসানো হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reason Asked to Follow Through",
+          "bn": "বুদ্ধিকে শেষ পর্যন্ত যেতে বলা"
+        },
+        "p": [
+          {
+            "en": "Afala ta'qilun: then will you not use reason? At-Tabari spells out what reason, once used, would have seen. Will you not understand, he paraphrases, the ugliness of what you do in worshipping what neither harms nor benefits, and so leave its worship and worship Allah, who originated the heavens and the earth and in whose hand benefit and harm lie. In his reading the question has a destination. Reason is not asked merely to notice that the idols are helpless. It is asked to carry that notice through to a different act of worship.",
+            "bn": "আফালা তা'কিলূন: এরপরও কি তোমরা বুদ্ধি খাটাবে না? বুদ্ধি খাটালে কী চোখে পড়ত, তাবারী তা খুলে বলেন। তাঁর ভাষ্যে প্রশ্নটা এরকম: যা ক্ষতিও করে না, উপকারও করে না, তার ইবাদত করে তোমরা যে কদর্য কাজ করছ, তা কি বুঝবে না? বুঝলে তো ওর ইবাদত ছেড়ে দিতে, আর ইবাদত করতে আল্লাহর, যিনি আসমান ও জমিন সৃষ্টি করেছেন, উপকার আর ক্ষতি যাঁর হাতে। তাবারীর পাঠে প্রশ্নটার একটা গন্তব্য আছে। বুদ্ধিকে শুধু এটুকু দেখতে বলা হচ্ছে না যে মূর্তিগুলো অসহায়। বলা হচ্ছে, সেই দেখাকে টেনে নিয়ে যাও ভিন্ন এক ইবাদত পর্যন্ত।"
+          },
+          {
+            "en": "Al-Muyassar puts it more briefly: will you not reason, and so perceive the evil of what you are on? Al-Baghawi turns it into a question about capacity: have you no mind with which to recognise this? The three glosses stand on one line. Reason, on these readings, is not cleverness or learning. It is the plain faculty that tells a person when what he does contradicts what he knows. The crowd had the information already; their own answer in 21:65 shows it. What the question presses on is whether they will let that faculty decide.",
+            "bn": "মুয়াসসার কথাটা আরও সংক্ষেপে বলে: তোমরা কি বুঝবে না, যাতে টের পাও কোন মন্দের উপর আছ? বাগাভী প্রশ্নটাকে করেন সামর্থ্যের প্রশ্ন: তোমাদের কি এমন বুদ্ধি নেই, যা দিয়ে এটা চিনতে পার? তিনটি ব্যাখ্যা একই রেখায় দাঁড়ায়। এসব পাঠে বুদ্ধি মানে চালাকি নয়, পাণ্ডিত্যও নয়। বুদ্ধি সেই সাদামাটা ক্ষমতা, যা মানুষকে জানিয়ে দেয় কখন তার কাজ তার জানার উল্টো দিকে যাচ্ছে। ভিড়ের লোকদের কাছে তথ্যের অভাব ছিল না। ২১:৬৫ আয়াতে তাদের নিজেদের জবাবই তার সাক্ষী। প্রশ্নটা চাপ দেয় অন্য জায়গায়: সেই ক্ষমতাকে তারা সিদ্ধান্ত নিতে দেবে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Kathir Reaches for Tadabbur",
+          "bn": "ইবন কাসীরের মুখে তাদাব্বুর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's gloss on the closing question uses the word this module is named for. Afala ta'qilun, he writes, means afala tatadabbaruna: will you not reflect on the misguidance and gross disbelief you are in? He does not set reasoning and reflecting side by side as two separate steps. He lets one word explain the other. To use your mind, on his paraphrase, is to turn it on your own condition and look at it steadily, instead of looking past it at what everyone else is doing.",
+            "bn": "শেষ প্রশ্নটার ব্যাখ্যায় ইবন কাসীর যে শব্দ বেছে নেন, এই অংশের নামও সেই শব্দে। তিনি লেখেন, আফালা তা'কিলূন মানে আফালা তাতাদাব্বারূন: তোমরা যে গোমরাহি আর ঘোর কুফরের মধ্যে আছ, তা নিয়ে কি তাদাব্বুর করবে না, গভীরভাবে ভাববে না? বুদ্ধি খাটানো আর গভীর ভাবনাকে তিনি দুটি আলাদা ধাপ হিসেবে পাশাপাশি বসান না। একটা শব্দ দিয়ে অন্যটার ব্যাখ্যা দেন। তাঁর ভাষ্যে বুদ্ধি খাটানোর মানে, মনটাকে নিজের অবস্থার দিকে ফেরানো আর স্থির চোখে তা দেখা। অন্যরা কী করছে, সেদিকে তাকিয়ে নিজের অবস্থা এড়িয়ে যাওয়া নয়।"
+          },
+          {
+            "en": "He then describes that misguidance sharply: it is the kind that passes only with someone ignorant, unjust and wicked, jahil zalim fajir. The adjectives are Ibn Kathir's, and they describe the people of this story, Ibrahim's (AS) own idol-worshipping community at the end of an argument they had lost. They explain why such an error could survive at all: it needed people who would not look at it closely. Read that way, the words are a warning about what lets falsehood circulate, not a label to pin on anyone living today.",
+            "bn": "এরপর সেই গোমরাহির বর্ণনা তিনি দেন কড়া ভাষায়: এমন গোমরাহি, যা চলে কেবল জাহিল, জালিম ও ফাজির লোকের কাছে, অর্থাৎ অজ্ঞ, অন্যায়কারী আর পাপাচারী। বিশেষণগুলো ইবন কাসীরের। এগুলো এই কাহিনির লোকদের বর্ণনা, ইবরাহীম (আঃ)-এর নিজের মূর্তিপূজারি কওমের, যারা এইমাত্র তর্কে হেরেছে। এমন ভুল আদৌ কীভাবে টিকে ছিল, বিশেষণগুলো তারই ব্যাখ্যা। টিকে থাকতে তার দরকার ছিল এমন লোক, যারা খুঁটিয়ে দেখবে না। এভাবে পড়লে কথাগুলো একটা সতর্কবার্তা: মিথ্যা কীসের জোরে চলে। আজকের কোনো জীবিত মানুষের গায়ে সাঁটার তকমা এগুলো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes Open, Reason Set Aside",
+          "bn": "চোখ খোলা, বুদ্ধি তালাবন্ধ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the hardest line. If you used your reason, he paraphrases, you would have recognised this state of affairs. But since you abandoned reason and took up ignorance and misguidance 'ala basira, with your eyes open, the beasts became better off than you. The comparison is his, and it is a judgement on these particular people as he understood them. It is not this article's verdict on anyone. It is worth weighing, though, for what it says about why their state was so grave.",
+            "bn": "সবচেয়ে কঠিন রেখাটা টানেন সা'দী। তাঁর ভাষ্যে কথাটা দাঁড়ায় এরকম: তোমরা বুদ্ধি খাটালে এই অবস্থাটা চিনতে পারতে। কিন্তু তোমরা বুদ্ধি হারিয়েছ, আর অজ্ঞতা ও গোমরাহি বেছে নিয়েছ আলা বাসীরা, জেনে-বুঝে, চোখ খোলা রেখে। ফলে চতুষ্পদ জন্তুরাও তোমাদের চেয়ে ভালো অবস্থায় রইল। তুলনাটা সা'দীর। এটা এই নির্দিষ্ট লোকদের সম্পর্কে তাঁর বোঝা থেকে দেওয়া রায়। এই লেখা কারও সম্পর্কে এমন রায় দিচ্ছে না। তবু কথাটা ওজন করে দেখার মতো, কারণ তাদের অবস্থা কেন এত গুরুতর ছিল, তা এখানে ধরা পড়ে।"
+          },
+          {
+            "en": "The weight lies in 'ala basira. As-Sa'di does not picture people who never saw the truth; he pictures people who saw it and went the other way. The verses before this one fit that picture. It was the crowd who said, you already know these do not speak (21:65), and a moment of their own self-reproach is recorded at 21:64. An animal follows its nature without knowing better. A person who knows better and acts against it has fallen, on as-Sa'di's reckoning, below that.",
+            "bn": "ভারটা আলা বাসীরা কথাটায়। সা'দী এমন লোকদের ছবি আঁকেন না, যারা কখনো সত্য দেখেনি। তাঁর ছবি সেই লোকদের, যারা দেখেছে, তারপর উল্টো পথে হেঁটেছে। আগের আয়াতগুলো এই ছবির সঙ্গে মিলে যায়। তুমি তো জানই এরা কথা বলে না, কথাটা ভিড়ের লোকেরাই বলেছিল (২১:৬৫)। আর নিজেদের দোষ দেওয়ার একটা মুহূর্তও তাদের ছিল, যা আছে ২১:৬৪ আয়াতে। জন্তু নিজের স্বভাব মেনে চলে, এর চেয়ে ভালো কিছু তার জানা নেই। কিন্তু যে মানুষ ভালোটা জানে, তারপরও তার উল্টো করে, সা'দীর হিসাবে সে নেমে গেছে তারও নিচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof That Bound Them",
+          "bn": "যে প্রমাণ তাদের বেঁধে ফেলল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his note on this verse with a verdict on the whole exchange: fa-aqama 'alayhim al-hujjata wa-alzamahum biha, he established the proof against them and bound them to it. The second verb matters. A proof that is merely stated can be ignored. A proof that binds holds the listener to the consequence of what he has already granted. Ibn Kathir then cites Allah's words, and that was Our proof which We gave Ibrahim against his people (6:83), and so places the argument with the One who gave it.",
+            "bn": "এই আয়াতের আলোচনা ইবন কাসীর শেষ করেন পুরো কথোপকথনের উপর একটা রায় দিয়ে: ফা আকামা আলাইহিমুল হুজ্জাতা ওয়া আলযামাহুম বিহা, তিনি তাদের বিরুদ্ধে প্রমাণ দাঁড় করালেন এবং তা দিয়ে তাদের বেঁধে ফেললেন। দ্বিতীয় ক্রিয়াটাই আসল। যে প্রমাণ শুধু বলা হয়, তা উপেক্ষা করা যায়। কিন্তু যে প্রমাণ বেঁধে ফেলে, শ্রোতা নিজে যা মেনে নিয়েছে তার পরিণতি থেকে তাকে আর সরতে দেয় না। এরপর ইবন কাসীর আল্লাহর বাণী উদ্ধৃত করেন: এ ছিল আমার প্রমাণ, যা আমি ইবরাহীমকে দিয়েছিলাম তার কওমের বিরুদ্ধে (৬:৮৩)। এভাবে যুক্তিটাকে তিনি ফিরিয়ে দেন তাঁর কাছে, যিনি তা দিয়েছিলেন।"
+          },
+          {
+            "en": "Al-Baghawi says nearly the same from the other side, and his note breaks off mid-sentence: when the proof had bound them and they were unable to answer. The completion lies in the next verse, where the people reply not with an argument but with a command to burn him (21:68). That turn belongs to that verse. Here it is enough to see what al-Baghawi saw: this rebuke and this last question mark the point where reasoning ended for them. None of the tafsir texts fetched for this verse attaches a hadith to it, so none is offered here.",
+            "bn": "প্রায় একই কথা বাগাভী বলেন উল্টো দিক থেকে, আর তাঁর বাক্যটা মাঝপথে থেমে যায়: যখন প্রমাণ তাদের বেঁধে ফেলল আর তারা জবাব দিতে অক্ষম হল। বাক্যের বাকিটা আছে পরের আয়াতে। সেখানে লোকেরা কোনো যুক্তি দিয়ে জবাব দেয় না, জবাব দেয় তাঁকে পুড়িয়ে ফেলার হুকুম দিয়ে (২১:৬৮)। সেই মোড়ের আলোচনা ওই আয়াতের। এখানে বাগাভী যা দেখেছেন, সেটুকু দেখাই যথেষ্ট: এই ভর্ৎসনা আর এই শেষ প্রশ্নেই তাদের জন্য যুক্তির পালা শেষ হয়ে যায়। এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস আনা হল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Word for Our Quarrels",
+          "bn": "আমাদের ঝগড়ার শব্দ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Uff here is a prophet's word to his own idol-worshipping people, spoken at the end of a public argument they had already lost by their own admission. The verse describes what the text describes, and it licenses nothing against any living person or community. It gives no one permission to sneer at neighbours of another faith, to call people foul, or to borrow the commentators' hard adjectives for a quarrel of his own. Whoever turns this verse into a taunt has kept its sound and lost its purpose.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এখানে উফ হলো একজন নবীর কথা, তাঁর নিজের মূর্তিপূজারি কওমের প্রতি। কথাটা বলা হয়েছিল প্রকাশ্য এক তর্কের শেষে, যে তর্কে তারা নিজেদের স্বীকারোক্তিতেই হেরে গিয়েছিল। আয়াত সেটুকুই বর্ণনা করে যা পাঠে আছে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। ভিন্ন ধর্মের প্রতিবেশীকে ঠাট্টা করার, মানুষকে নোংরা বলে ডাকার, কিংবা তাফসীরকারদের কড়া বিশেষণ ধার করে নিজের ঝগড়ায় কাজে লাগানোর কোনো অনুমতি এখানে নেই। যে এই আয়াতকে খোঁচা বানায়, সে এর আওয়াজটা রেখেছে, উদ্দেশ্যটা হারিয়েছে।"
+          },
+          {
+            "en": "That purpose sits in the second half. The verse does not end on uff; it ends on a question, and the question is an appeal. At-Tabari reads it as an invitation to see the ugliness of the act, leave it, and worship the One who holds benefit and harm. On that reading, Ibrahim (AS), who had just broken their idols, still speaks to his people as minds able to think. His last words to them before the fire are not a curse but a door left open, even if they refuse to walk through it.",
+            "bn": "সেই উদ্দেশ্য আছে আয়াতের দ্বিতীয় অর্ধেকে। আয়াত উফ-এ শেষ হয় না, শেষ হয় একটা প্রশ্নে, আর প্রশ্নটা আসলে আহ্বান। তাবারী একে পড়েন এক দাওয়াত হিসেবে: কাজটার কদর্যতা দেখো, তা ছেড়ে দাও, আর ইবাদত কর তাঁর, উপকার আর ক্ষতি যাঁর হাতে। এই পাঠে ইবরাহীম (আঃ) সদ্য তাদের মূর্তি ভেঙেছেন, তবু তাদের সঙ্গে কথা বলছেন এমন মানুষ হিসেবে, যাদের ভাবার ক্ষমতা এখনো আছে। আগুনের আগে তাদের প্রতি তাঁর শেষ কথা কোনো অভিশাপ নয়। খোলা রেখে যাওয়া একটা দরজা, যদিও তারা সে দরজা দিয়ে ঢুকতে রাজি হয়নি।"
+          },
+          {
+            "en": "So the question comes home. Afala ta'qilun can be asked of anyone who knows a thing is empty and still bows to it, and the safest person to ask it of is oneself. What do I already admit cannot help me, and still serve with my time, my fear or my hope? Where does my reason only comment while habit does the deciding? Ibn Kathir's word for the remedy was tadabbur. Pondering this verse means letting its question land on my own life before I let it land on anyone else's.",
+            "bn": "তাই প্রশ্নটা শেষে ফিরে আসে নিজের ঘরে। কোনো কিছু ফাঁপা জেনেও যে তার সামনে মাথা নোয়ায়, আফালা তা'কিলূন প্রশ্নটা তাকেই করা যায়। আর সবচেয়ে নিরাপদে যাকে করা যায়, সে আমি নিজে। কোন জিনিস আমার কোনো কাজে আসবে না বলে আমি নিজেই মানি, অথচ তার পেছনে সময়, ভয় আর আশা ঢেলে চলেছি? কোথায় আমার বুদ্ধি শুধু মন্তব্য করে, আর সিদ্ধান্ত নেয় অভ্যাস? ইবন কাসীর এর প্রতিকারের নাম দিয়েছিলেন তাদাব্বুর। এই আয়াত নিয়ে ভাবা মানে, প্রশ্নটাকে অন্য কারও জীবনে নামানোর আগে নিজের জীবনে নামতে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "21:69": {
     "sections": [
       {

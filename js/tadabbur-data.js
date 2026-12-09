@@ -48673,6 +48673,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the truth lands and your own heart admits you were wrong, stay with that admission and act on it before pride turns you back.",
     "lessonBn": "সত্যটা যখন এসে লাগে আর আপনার নিজের মন মেনে নেয় যে আপনি ভুল ছিলেন, তখন সেই স্বীকারোক্তিতে স্থির থাকুন এবং অহংকার আপনাকে ফিরিয়ে নেওয়ার আগেই সে অনুযায়ী কাজ করুন।"
+  },
+  "21:67": {
+    "reflectionEn": "The question has been asked, and no one answers it. So Ibrahim breathes out one short sound, uff, the noise people make at something foul, and lets it fall on the crowd and on their statues together. Then a last question: will you not use your reason? They had already said it themselves: these do not speak. The knowledge was there; what was missing was letting it decide anything. That is the uncomfortable part for me. It is possible to know that something cannot help me, to admit it out loud, and still go on serving it. The verse gives me no licence to throw its sharp word at other people. It asks what I keep doing with my eyes open.",
+    "reflectionBn": "প্রশ্নটা করা হয়ে গেছে, কেউ জবাব দিচ্ছে না। তখন ইবরাহীম (আঃ) ছোট্ট একটা শব্দ উচ্চারণ করেন: উফ। দুর্গন্ধময় কিছুর সামনে মানুষের মুখ থেকে যে বিরক্তির আওয়াজ বেরোয়, এ সেই শব্দ। তিনি তা ছুড়ে দেন ভিড়ের দিকে, আর একসাথে তাদের মূর্তিগুলোর দিকেও। তারপর শেষ প্রশ্ন: তোমরা কি বুদ্ধি খাটাবে না? এরা যে কথা বলতে পারে না, এ কথা তারা নিজেরাই মুখে বলেছিল। জানা ছিল ঠিকই, শুধু সেই জানাকে কোনো সিদ্ধান্ত নিতে দেওয়া হয়নি। আমার অস্বস্তি এখানেই। কোনো কিছু আমার কোনো কাজে আসবে না, তা জেনে, মুখে স্বীকার করেও তার পেছনে লেগে থাকা যায়। আয়াতের এই কড়া শব্দ অন্যের গায়ে ছোড়ার অনুমতি আমি এখান থেকে পাই না। আয়াত বরং আমাকেই জিজ্ঞেস করে: চোখ খোলা রেখেও আমি কোন কাজটা করে চলেছি?",
+    "pointsEn": [
+      "What do I already admit is useless to me, yet still give my time, my hope or my fear to?",
+      "When I run out of answers to a truth, do I give in to it, or look for some other way around it?",
+      "Is my reason doing the deciding in my life, or only the commenting afterwards?",
+      "When I am sure I am right, do I speak so that the listener can see, or so that he is beaten?",
+      "Which habit do I keep only because everyone around me keeps it, without ever having thought it through?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসকে আমি নিজেই অকেজো বলে মানি, অথচ তার পেছনে এখনো সময়, আশা বা ভয় খরচ করি?",
+      "কোনো সত্যের সামনে জবাব ফুরিয়ে গেলে আমি কি তা মেনে নিই, নাকি পাশ কাটানোর অন্য পথ খুঁজি?",
+      "আমার জীবনে সিদ্ধান্তটা কি বুদ্ধি নেয়, নাকি বুদ্ধি শুধু পরে বসে মন্তব্য করে?",
+      "নিজেকে সঠিক বলে নিশ্চিত হলে আমি কি এমনভাবে কথা বলি যাতে শ্রোতা বুঝতে পারে, নাকি যাতে সে হেরে যায়?",
+      "কোন অভ্যাসটা আমি ধরে রেখেছি শুধু চারপাশের সবাই ধরে রেখেছে বলে, কখনো ভেবে না দেখে?"
+    ],
+    "lessonEn": "Knowing that something cannot help you is not enough; let that knowledge decide what you serve, and turn your reason on your own habits before anyone else's.",
+    "lessonBn": "কোনো কিছু যে আপনার কোনো উপকার করতে পারে না, শুধু তা জানাই যথেষ্ট নয়। সেই জানাকেই ঠিক করতে দিন আপনি কার পেছনে লাগবেন, আর বুদ্ধির আলো অন্যের আগে নিজের অভ্যাসের উপর ফেলুন।"
   }
 };
 
