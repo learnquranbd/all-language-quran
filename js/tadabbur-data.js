@@ -53569,6 +53569,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer Allah's call when it reaches you, pray for others as readily as for yourself, and trust Him to give beyond what you ask.",
     "lessonBn": "আল্লাহর ডাক কানে এলে সাড়া দিন, নিজের জন্য যেমন, অন্যের জন্যও তেমনি সহজে দোয়া করুন, আর ভরসা রাখুন, আপনি যা চান তিনি তার চেয়েও বেশি দেন।"
+  },
+  "43:9": {
+    "reflectionEn": "If you asked them who created the heavens and the earth, the verse says, they would not hesitate: the Almighty, the All-Knowing created them. The answer is right, and it comes from their own mouths. Yet the people who gave it went on bowing to idols that create nothing. The verse does not catch them in ignorance of who the Creator is. It catches them in the gap between what they say and what they do. That gap is not only theirs to examine. I too would answer the question correctly, without a pause. Does my answer reach my day? If He is the Almighty, why do I fear people so much? If He is the All-Knowing, what do I still do as though no one saw?",
+    "reflectionBn": "আয়াত বলছে, তাদের যদি জিজ্ঞেস করা হয় আকাশ আর পৃথিবী কে সৃষ্টি করেছে, তারা একটুও দ্বিধা করবে না: মহাপরাক্রমশালী, সর্বজ্ঞ সত্তাই এগুলো সৃষ্টি করেছেন। উত্তরটা সঠিক, আর তা তাদের নিজেদের মুখেরই কথা। অথচ এ উত্তর যারা দিত, তারাই এমন সব মূর্তির সামনে মাথা নোয়াত, যারা কিছুই সৃষ্টি করে না। স্রষ্টাকে না চেনার জন্য আয়াত তাদের ধরছে না। ধরছে মুখের কথা আর হাতের কাজের মাঝখানের ফাঁকটার জন্য। সে ফাঁক শুধু তাদের হিসাবের বিষয় নয়। এ প্রশ্নের সঠিক উত্তর আমিও মুহূর্তেই দিয়ে দেব। কিন্তু আমার সে উত্তর কি আমার দিনযাপন পর্যন্ত পৌঁছায়? তিনিই যদি মহাপরাক্রমশালী হন, মানুষকে আমি এত ভয় পাই কেন? তিনিই যদি সর্বজ্ঞ হন, কোন কাজটা আমি এখনো এমনভাবে করি যেন কেউ দেখছে না?",
+    "pointsEn": [
+      "When I say that Allah alone created everything, which part of my week shows that I mean it?",
+      "Whose disapproval do I fear more than His, though I would call Him the Almighty without a second thought?",
+      "What do I do in private that I would not do if I kept in mind that nothing is hidden from Him?",
+      "Where have I accepted a truth in words and then gone on living as though I had never heard it?",
+      "When I am reminded of something I already know, do I answer that I know it and change nothing?"
+    ],
+    "pointsBn": [
+      "আমি যখন বলি সবকিছু আল্লাহ একাই সৃষ্টি করেছেন, আমার সপ্তাহের কোন অংশটা দেখায় যে কথাটা আমি মন থেকে বলি?",
+      "এক মুহূর্ত না ভেবেই আমি তাঁকে মহাপরাক্রমশালী বলি। তবু তাঁর চেয়ে বেশি কার অসন্তুষ্টিকে আমি ভয় পাই?",
+      "তাঁর কাছে কিছুই গোপন নেই, এ কথা মনে থাকলে নির্জনে যে কাজ আমি করতাম না, এমন কোন কাজ আমি করি?",
+      "কোন সত্যকে আমি মুখে মেনে নিয়েছি, অথচ চলছি এমনভাবে যেন কথাটা কখনো শুনিইনি?",
+      "জানা কোনো কথা কেউ মনে করিয়ে দিলে আমি কি শুধু বলি 'জানি', তারপর কিছুই বদলাই না?"
+    ],
+    "lessonEn": "Admitting that Allah alone created all things is only a beginning; let that admission shape whom you worship, whom you fear and how you act when unseen.",
+    "lessonBn": "সবকিছু আল্লাহ একাই সৃষ্টি করেছেন, এ স্বীকারোক্তি কেবল শুরু। কার ইবাদত করবেন, কাকে ভয় করবেন আর কেউ না দেখলে কেমন চলবেন, সবকিছু সেই স্বীকারোক্তি দিয়ে গড়ে তুলুন।"
   }
 };
 

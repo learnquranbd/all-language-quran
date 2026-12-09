@@ -583,6 +583,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked After the Ruins",
+          "bn": "ধ্বংসের কথার পরেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa-la'in sa'altahum man khalaqa s-samawati wa-l-ard: and if you asked them who created the heavens and the earth. The verse comes straight after a short run of history. In 43:6 and 43:7 Allah recalls how many prophets He sent among the earlier peoples, and that every prophet who came to them was mocked. Then 43:8 closes the account: We destroyed those stronger than these in might, and the example of the earlier peoples has gone before. The verse in hand follows at once, and the subject moves from the ruin of nations to the making of the sky and the ground.",
+            "bn": "ওয়া লাইন সাআলতাহুম মান খালাকাস সামাওয়াতি ওয়াল আরদ: আর আপনি যদি তাদের জিজ্ঞেস করেন, আকাশমণ্ডলী ও পৃথিবী কে সৃষ্টি করেছে। আয়াতটি এসেছে ইতিহাসের ছোট্ট এক পর্বের ঠিক পরে। ৪৩:৬ ও ৪৩:৭ আয়াতে আল্লাহ মনে করিয়ে দেন, আগের জাতিগুলোর কাছে তিনি কত নবী পাঠিয়েছেন, আর যে নবীই তাদের কাছে এসেছেন, তাঁকেই তারা ঠাট্টা করেছে। তারপর ৪৩:৮ হিসাবটা শেষ করে: এদের চেয়ে বেশি শক্তিধরদেরও আমি ধ্বংস করেছি, আর আগের জাতিগুলোর দৃষ্টান্ত গত হয়ে গেছে। এরপরই আমাদের আয়াত। জাতিগুলোর ধ্বংসাবশেষ থেকে কথা সরে আসে আকাশ আর মাটির সৃষ্টিতে।"
+          },
+          {
+            "en": "The sentence is built as a condition whose answer is already fixed. La'in, and if, sets out the question as something the Prophet ﷺ might ask; la-yaqulunna, they will surely say, gives the reply before anyone has asked. Allah tells His Messenger in advance what the deniers will answer, and the answer turns out to be true. Of the verse's ten Arabic words, six set out the question and four give the reply, and three of those four are the deniers' own words: khalaqahunna al-'Aziz al-'Alim, the Almighty, the All-Knowing created them.",
+            "bn": "বাক্যটা শর্তের ছাঁচে গড়া, আর তার উত্তর আগে থেকেই ঠিক করা। লাইন, অর্থাৎ 'আর যদি', প্রশ্নটাকে এমনভাবে রাখে যেন নবী ﷺ তা করতে পারেন। লাইয়াকূলুন্না, 'তারা অবশ্যই বলবে', কেউ জিজ্ঞেস করার আগেই উত্তরটা জানিয়ে দেয়। অস্বীকারকারীরা কী জবাব দেবে, আল্লাহ তা আগেভাগেই তাঁর রাসূলকে বলে দিচ্ছেন, আর জবাবটা সত্যও বটে। আয়াতের ১০টি আরবি শব্দের ৬টিতে প্রশ্ন, ৪টিতে উত্তর। সেই ৪টির ৩টি অস্বীকারকারীদের নিজেদের মুখের কথা: খালাকাহুন্নাল আযীযুল আলীম, মহাপরাক্রমশালী, সর্বজ্ঞ সত্তা এগুলো সৃষ্টি করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Put to Your Own People",
+          "bn": "নিজের কওমের কাছে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Who are the people asked? At-Tabari reads the verse as Allah saying: if you ask, O Muhammad, these mushrikun of your people. The mushrikun are those who associate partners with Allah. The Muyassar has the same words, with O Messenger in place of the name. Al-Baghawi says only: your people. Al-Qurtubi glosses the pronoun with a single word, the mushrikun. Ibn Kathir describes them by what they did: these who associate others with Allah and worship others along with Him. As-Sa'di opens by saying that Allah is giving news about the mushrikun. Three of them, at-Tabari, the Muyassar and al-Baghawi, name them outright as the Prophet's ﷺ own people.",
+            "bn": "প্রশ্নটা কাদের করা হচ্ছে? তাবারীর পাঠে আল্লাহ বলছেন: হে মুহাম্মাদ, আপনার কওমের এই মুশরিকদের আপনি যদি জিজ্ঞেস করেন। মুশরিক মানে যারা আল্লাহর সঙ্গে শরিক করে। মুয়াসসারেও হুবহু এ কথা, শুধু নামের জায়গায় আছে 'হে রাসূল'। বাগাভী বলেন কেবল: আপনার কওম। কুরতুবী সর্বনামটার ব্যাখ্যা সেরে দেন এক শব্দে: মুশরিকরা। ইবন কাসীর তাদের চেনান তাদের কাজ দিয়ে: যারা আল্লাহর সঙ্গে শরিক করে আর তাঁর সঙ্গে অন্যের ইবাদত করে। সা'দী শুরুই করেন এই বলে যে আল্লাহ মুশরিকদের সম্পর্কে খবর দিচ্ছেন। তাবারী, মুয়াসসার আর বাগাভী, এই তিনজন স্পষ্ট করেই বলেন, এরা নবী ﷺ-এর নিজের কওম।"
+          },
+          {
+            "en": "At-Tabari also fills out the question as he restates it: who created the seven heavens and the earths, fa-ahdathahunna wa-ansha'ahunna, and brought them into being and originated them? His two added verbs spell out what khalaqa means in this question: bringing into existence what was not there before. The Muyassar stays with the verse's own words, the heavens and the earth. Al-Qurtubi uses a similar pair when he states what the deniers conceded: al-khalq wa-l-ijad, creating and bringing into being. On every reading here, the question is about origin: who made the heavens and the earth exist at all.",
+            "bn": "প্রশ্নটা নিজের ভাষায় বলতে গিয়ে তাবারী তাতে আরও কিছু জুড়ে দেন: সাতটি আসমান আর জমিনগুলো কে সৃষ্টি করেছেন, ফাআহদাসাহুন্না ওয়া আনশাআহুন্না, অর্থাৎ অস্তিত্বে এনেছেন আর গড়ে তুলেছেন? বাড়তি দুটি ক্রিয়া দিয়ে তিনি বুঝিয়ে দেন, এ প্রশ্নে খালাকা মানে আগে যা ছিল না, তাকে অস্তিত্বে আনা। মুয়াসসার আয়াতের নিজের শব্দেই থাকে: আকাশমণ্ডলী ও পৃথিবী। অস্বীকারকারীরা কী মেনে নিয়েছিল, তা বলতে গিয়ে কুরতুবীও প্রায় একই রকম জোড়া ব্যবহার করেন: আল-খালক ওয়াল ঈজাদ, সৃষ্টি করা আর অস্তিত্বে আনা। যে পাঠই ধরুন, প্রশ্নটা উৎস নিয়ে: আকাশ আর পৃথিবীকে আদৌ অস্তিত্বে আনল কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names in Their Mouths",
+          "bn": "তাদের মুখে দুটি নাম"
+        },
+        "p": [
+          {
+            "en": "Their reply, as the verse gives it, does not dodge the question. The question asked man khalaqa, who created, and the reply opens with the same verb, khalaqahunna, created them, before it names the Creator. The pronoun -hunna, them, takes in the heavens and the earth together. Then the Creator is named, not by a bare name but by two of His names, al-'Aziz and al-'Alim. In the verse as worded, the deniers themselves call the Maker of the heavens and the earth mighty, and call Him knowing.",
+            "bn": "আয়াত যেভাবে তাদের জবাব তুলে ধরে, তাতে তারা প্রশ্ন এড়িয়ে যায় না। প্রশ্ন ছিল মান খালাকা, কে সৃষ্টি করেছে। জবাবও শুরু হয় সেই একই ক্রিয়া দিয়ে, খালাকাহুন্না, এগুলো সৃষ্টি করেছেন, তারপর আসে স্রষ্টার উল্লেখ। শেষের -হুন্না সর্বনামটি আকাশমণ্ডলী আর পৃথিবীকে একসঙ্গে ধরে রাখে। এরপর স্রষ্টার পরিচয়, তবে খালি নামে নয়, তাঁর দুটি নামে: আল-আযীয ও আল-আলীম। আয়াতের ভাষায়, আকাশ ও পৃথিবীর স্রষ্টাকে অস্বীকারকারীরা নিজেরাই বলছে পরাক্রমশালী, বলছে সর্বজ্ঞ।"
+          },
+          {
+            "en": "The commentators read the two names as a plain admission about Allah. Ibn Kathir says the meaning is that they will surely confess that the Creator of all that is Allah, alone, with no partner. As-Sa'di puts it into their mouths directly: they will surely say, Allah alone, with no partner; he then explains the two names that follow. Al-Baghawi writes that they acknowledged Allah as its Creator, and acknowledged His might and His knowledge. So the reply concedes more than a bare name. It concedes a Creator who has might and who knows.",
+            "bn": "তাফসীরকারেরা দুটি নামকে আল্লাহ সম্পর্কে সোজাসাপটা স্বীকারোক্তি হিসেবেই পড়েন। ইবন কাসীর বলেন, এর অর্থ হলো তারা অবশ্যই স্বীকার করবে যে এসবের স্রষ্টা আল্লাহ, তিনি একা, তাঁর কোনো শরিক নেই। সা'দী কথাটা সরাসরি তাদের মুখেই বসিয়ে দেন: তারা অবশ্যই বলবে, আল্লাহ, একা, তাঁর কোনো শরিক নেই। তারপর তিনি পরের নাম দুটির ব্যাখ্যা দেন। বাগাভী লেখেন, তারা মেনে নিয়েছিল যে আল্লাহই এর স্রষ্টা, মেনে নিয়েছিল তাঁর পরাক্রম আর তাঁর জ্ঞানও। তাহলে জবাবটা শুধু একটা নাম উচ্চারণের চেয়ে বেশি কিছু মেনে নেয়। মেনে নেয় এমন স্রষ্টাকে, যাঁর পরাক্রম আছে, যিনি জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Might Every Creature Yields To",
+          "bn": "যে শক্তির কাছে সব নত"
+        },
+        "p": [
+          {
+            "en": "What does al-'Aziz mean on their lips? At-Tabari glosses it as mighty fi sultanihi wa-ntiqamihi min a'da'ihi, in His dominion and in His vengeance on His enemies. The Muyassar keeps the first half, mighty in His dominion, and leaves the vengeance out. As-Sa'di explains the name by what it means for everything else: al-'Aziz alladhi danat li-'izzatihi jami'u l-makhluqat, the Almighty, to whose might all created things have yielded. Three glosses, then, each stressing something a little different: rule, retribution, and the submission of the whole creation.",
+            "bn": "তাদের মুখে আল-আযীয শব্দের মানে কী? তাবারী এর ব্যাখ্যা দেন এভাবে: ফী সুলতানিহী ওয়ানতিকামিহী মিন আ'দাইহী, নিজের রাজত্বে আর শত্রুদের উপর প্রতিশোধ নেওয়ায় তিনি পরাক্রমশালী। মুয়াসসার প্রথম অংশটুকু রাখে, রাজত্বে পরাক্রমশালী, আর প্রতিশোধের কথা বাদ দেয়। সা'দী নামটা বোঝান বাকি সবকিছুর কাছে তার অর্থ দিয়ে: আল-আযীযুল্লাযী দানাত লিইযযাতিহী জামীউল মাখলূকাত, তিনি সেই মহাপরাক্রমশালী, যাঁর পরাক্রমের সামনে সব সৃষ্টি নত হয়েছে। তাহলে ব্যাখ্যা তিনটি, প্রত্যেকটির জোর একটু আলাদা জায়গায়: রাজত্বে, প্রতিশোধে, আর গোটা সৃষ্টির আনুগত্যে।"
+          },
+          {
+            "en": "Notice where at-Tabari places this gloss. His paraphrase runs on without a break: they will surely say, He created them, the Almighty in His dominion and in His vengeance on His enemies, the All-Knowing of them and of what is in them. The explanation sits inside the reply he reports, as his reading of the names they used. He draws no lesson from that placement, and none is drawn here on his behalf. Al-Baghawi, for his part, sums up this half of their answer as an acknowledgement of Allah's 'izz, His might.",
+            "bn": "তাবারী ব্যাখ্যাটা কোথায় বসিয়েছেন, সেটা লক্ষ করার মতো। তাঁর বিবরণ এক টানে চলে: তারা অবশ্যই বলবে, এগুলো সৃষ্টি করেছেন সেই পরাক্রমশালী, যিনি নিজের রাজত্বে আর শত্রুদের উপর প্রতিশোধে প্রবল, সেই সর্বজ্ঞ, যিনি এগুলো আর এগুলোর ভেতরের সবকিছু জানেন। মানে ব্যাখ্যাটা তাঁর উদ্ধৃত জবাবের ভেতরেই বসে আছে, তাদের ব্যবহার করা নামগুলোর তাঁর নিজের পাঠ হিসেবে। এ বিন্যাস থেকে তিনি কোনো শিক্ষা বের করেননি, তাঁর হয়ে এখানেও কোনো শিক্ষা বের করা হচ্ছে না। বাগাভী অবশ্য জবাবের এ অংশটুকু গুটিয়ে আনেন এভাবে: তারা আল্লাহর ইযযত, অর্থাৎ পরাক্রম মেনে নিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Outward, Inward, First and Last",
+          "bn": "প্রকাশ্য, গোপন, শুরু ও শেষ"
+        },
+        "p": [
+          {
+            "en": "The second name is al-'Alim, the All-Knowing. At-Tabari and the Muyassar gloss it in almost the same words: al-'Alim bihinna wa-ma fihinna mina l-ashya', knowing them and all the things that are in them, la yakhfa 'alayhi shay', nothing is hidden from Him. Their gloss ties the knowledge to the very things just named as created. The heavens and the earth, and whatever they hold, are known to Him who made them. In the reply as these two read it, the deniers grant not only that He made the world, but that none of it escapes Him.",
+            "bn": "দ্বিতীয় নাম আল-আলীম, সর্বজ্ঞ। তাবারী আর মুয়াসসার প্রায় একই শব্দে এর ব্যাখ্যা দেন: আল-আলীম বিহিন্না ওয়ামা ফীহিন্না মিনাল আশইয়া, এগুলোকে আর এগুলোর ভেতরের সব জিনিসকে তিনি জানেন, লা ইয়াখফা আলাইহি শাই, তাঁর কাছে কিছুই গোপন থাকে না। এ ব্যাখ্যা জ্ঞানকে বেঁধে দেয় ঠিক সেই জিনিসগুলোর সঙ্গে, যেগুলোকে একটু আগেই সৃষ্ট বলা হলো। আকাশ, পৃথিবী আর এদের ভেতরে যা কিছু আছে, সবই তাঁর জানা, যিনি এগুলো বানিয়েছেন। এই দুজনের পাঠে অস্বীকারকারীরা শুধু এটুকু মানছে না যে জগৎ তিনি বানিয়েছেন। মানছে, এর কিছুই তাঁর নজর এড়ায় না।"
+          },
+          {
+            "en": "As-Sa'di widens the reach in two pairs. Al-'Alim, he says, is the knower bi-zawahiri l-umuri wa-bawatiniha, wa-awa'iliha wa-awakhiriha: of the outward of things and their inward, of their beginnings and their ends. Nothing in his gloss is limited to the sky and the soil. What shows and what is concealed, how a matter starts and how it ends, all of it falls within the knowledge that the deniers themselves named. That breadth matters for the argument as-Sa'di makes next from their own reply, which the following section takes up.",
+            "bn": "সা'দী এর পরিধি আরও বাড়িয়ে দেন, দুই জোড়া শব্দে। তিনি বলেন, আল-আলীম হলেন তিনি, যিনি জানেন বিযাওয়াহিরিল উমূরি ওয়া বাওয়াতিনিহা, ওয়া আওয়াইলিহা ওয়া আওয়াখিরিহা: বিষয়ের বাইরের দিক আর ভেতরের দিক, তার শুরু আর তার শেষ। তাঁর ব্যাখ্যায় জ্ঞান শুধু আকাশ আর মাটিতে আটকে নেই। যা চোখে পড়ে আর যা লুকানো, কোনো কিছু কীভাবে শুরু হয় আর কীভাবে শেষ হয়, সবই সেই জ্ঞানের ভেতরে, যার কথা অস্বীকারকারীরা নিজেরাই বলেছে। এই বিস্তার গুরুত্বপূর্ণ, কারণ সা'দী এরপর তাদেরই জবাব থেকে একটা যুক্তি দাঁড় করান। পরের অংশে সে কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Admitted, Then Set Aside",
+          "bn": "স্বীকার করেও পাশ কাটানো"
+        },
+        "p": [
+          {
+            "en": "If they granted all this, where did they go wrong? Al-Qurtubi answers in a line: fa-aqarru lahu bi-l-khalqi wa-l-ijad, thumma 'abadu ma'ahu ghayrahu jahlan minhum. They acknowledged that He creates and brings into being, then worshipped others alongside Him, out of ignorance. Ibn Kathir names what those others were: with all this, they worship along with Him al-asnam wa-l-andad, idols and rivals. In both readings the admission is real. The fault lies in what follows it, and al-Qurtubi gives its cause in a single word, jahl, ignorance.",
+            "bn": "এত কিছু মেনে নেওয়ার পর তাহলে গলদটা কোথায়? কুরতুবী এক বাক্যে জবাব দেন: ফাআকাররূ লাহু বিল খালকি ওয়াল ঈজাদ, সুম্মা আবাদূ মাআহু গাইরাহু জাহলান মিনহুম। তারা মেনে নিয়েছিল যে সৃষ্টি করা আর অস্তিত্বে আনা তাঁরই কাজ, তারপর অজ্ঞতাবশত তাঁর সঙ্গে অন্যদের ইবাদত করেছে। সেই অন্যরা কারা, ইবন কাসীর তা বলে দেন: এসব সত্ত্বেও তারা তাঁর সঙ্গে আল-আসনাম ওয়াল আনদাদ, অর্থাৎ মূর্তি আর প্রতিদ্বন্দ্বীদের পূজা করে। দুই পাঠেই স্বীকারোক্তিটা সত্যিকারের। গলদ তার পরের কাজে। আর তার কারণ কুরতুবী বলেন এক শব্দে: জাহল, অজ্ঞতা।"
+          },
+          {
+            "en": "Al-Baghawi adds a second failure to the first. They acknowledged that Allah is its Creator, acknowledged His might and His knowledge, then worshipped other than Him wa-ankaru qudratahu 'ala l-ba'th, and denied His power to raise the dead. He gives the cause as li-farti jahlihim, the extremity of their ignorance. He sets the two side by side and takes no further step: the might and knowledge they granted, the raising they refused. The passage turns to the raising itself two verses on, at 43:11: thus will you be brought forth.",
+            "bn": "বাগাভী প্রথম ভুলের সঙ্গে আরেকটা ভুল যোগ করেন। তারা মেনে নিয়েছিল যে আল্লাহই এর স্রষ্টা, মেনে নিয়েছিল তাঁর পরাক্রম আর জ্ঞান, তারপর তাঁকে ছেড়ে অন্যের ইবাদত করেছে, ওয়া আনকারূ কুদরাতাহু আলাল বা'স, আর মৃতদের আবার জীবিত করার ব্যাপারে তাঁর ক্ষমতা অস্বীকার করেছে। কারণ হিসেবে তিনি বলেন লিফারতি জাহলিহিম, তাদের অজ্ঞতার চরম মাত্রা। দুটি কথা তিনি পাশাপাশি রাখেন, এর বেশি এগোন না: যে পরাক্রম আর জ্ঞান তারা মানল, আর যে পুনরুত্থান তারা মানল না। দুই আয়াত পরে, ৪৩:১১-এ, কথা নিজেই পুনরুত্থানের দিকে ফেরে: এভাবেই তোমাদের বের করা হবে।"
+          },
+          {
+            "en": "As-Sa'di turns the confession into an argument against those who made it. If they affirm that, he asks, how do they assign to Him a son, a consort and a partner? And how do they associate with Him what neither creates nor provides, neither causes death nor gives life? Both questions rest on their own words. Their reply named a Creator who is Almighty and All-Knowing; what they set beside Him in worship, by his description, creates nothing and provides nothing. The charge of giving Him offspring has its own place at 43:15 and is not retold here.",
+            "bn": "সা'দী স্বীকারোক্তিটাকেই যুক্তি বানিয়ে ফিরিয়ে দেন স্বীকারকারীদের দিকে। তিনি প্রশ্ন তোলেন, তারা যখন এটা মানেই, তখন তাঁর জন্য সন্তান, সঙ্গিনী আর শরিক সাব্যস্ত করে কীভাবে? আর এমন কিছুকে তাঁর শরিক বানায় কীভাবে, যে সৃষ্টিও করে না, রিযিকও দেয় না, মৃত্যুও দেয় না, জীবনও দেয় না? দুটি প্রশ্নই দাঁড়িয়ে আছে তাদের নিজেদের কথার উপর। তাদের জবাবে স্রষ্টা মহাপরাক্রমশালী, সর্বজ্ঞ। আর ইবাদতে তাঁর পাশে তারা যাদের বসায়, সা'দীর বর্ণনায় তারা কিছুই সৃষ্টি করে না, কোনো রিযিকও দেয় না। তাঁর সন্তান আছে বলার অভিযোগের আলোচনা ৪৩:১৫ আয়াতে, এখানে তা আবার বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Report Ends Here",
+          "bn": "তাদের কথার ইতি এখানেই"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi closes his note with a sentence about the text itself: ila hahuna tamma l-ikhbaru 'anhum, up to here the report about them is complete. On his reading, the deniers' words end with al-'Alim. What comes next, in 43:10, alladhi ja'ala lakumu l-arda mahdan, He who made the earth a bed for you, is no longer their speech. It is Allah's own continuation, and it addresses the hearers as you. Among the commentaries consulted here, only al-Baghawi says this outright, and the reading rests on his note alone.",
+            "bn": "বাগাভী তাঁর আলোচনা শেষ করেন খোদ বাক্য নিয়ে একটি মন্তব্যে: ইলা হাহুনা তাম্মাল ইখবারু আনহুম, এ পর্যন্ত এসে তাদের সম্পর্কে বিবরণ পূর্ণ হলো। তাঁর পাঠে অস্বীকারকারীদের কথা শেষ হয় আল-আলীম শব্দে। এরপর ৪৩:১০-এ যা আসে, আল্লাযী জাআলা লাকুমুল আরদা মাহদা, যিনি তোমাদের জন্য পৃথিবীকে বিছানা বানিয়েছেন, তা আর তাদের কথা নয়। সেটা আল্লাহর নিজের কথার ধারাবাহিকতা, আর তা শ্রোতাদের সম্বোধন করে 'তোমাদের' বলে। এখানে দেখা তাফসীরগুলোর মধ্যে কেবল বাগাভীই কথাটা স্পষ্ট করে বলেন। তাই এ পাঠের ভিত্তি শুধু তাঁর মন্তব্যই।"
+          },
+          {
+            "en": "The verse that follows, 43:10, goes on to give the earth as a bed and roads laid across it so that people may find their way. It moves from the bare fact the deniers granted, that the heavens and the earth were created, to the ways that creation is laid out for those who live in it. Al-Qurtubi, for his part, notes only that this matter has already been discussed in more than a single place, without naming where. None of the commentaries consulted here attaches a hadith or an occasion of revelation to this verse.",
+            "bn": "পরের আয়াত, ৪৩:১০, পৃথিবীকে বিছানা আর তার বুকে পথ বানিয়ে দেওয়ার কথা বলে, যাতে মানুষ পথ খুঁজে পায়। অস্বীকারকারীরা যে নিছক সত্যটা মেনেছিল, আকাশ আর পৃথিবী সৃষ্ট, কথা সেখান থেকে এগিয়ে যায় সেই সৃষ্টি তার বাসিন্দাদের জন্য কীভাবে সাজানো, সে দিকে। কুরতুবী শুধু এটুকু বলেন যে বিষয়টা আগেই একাধিক জায়গায় আলোচিত হয়েছে, কোথায় তা তিনি বলেন না। এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Admission Put to Work",
+          "bn": "স্বীকারোক্তি যখন কাজে নামে"
+        },
+        "p": [
+          {
+            "en": "This needs stating plainly. The people the verse describes are the mushrikun of the Prophet's ﷺ own time, those the commentators call his people, who granted the Creator and worshipped idols beside Him. The verse reports what they would say and what they did. It gives no licence to lift that description onto any person or community living today, and no warrant for treating anyone as the people of this verse. Its use for a reader lies elsewhere, in the mirror it holds up.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যাদের কথা বলছে, তারা নবী ﷺ-এর নিজের যুগের মুশরিক। তাফসীরকারেরা তাদের বলেছেন তাঁর কওম, যারা স্রষ্টাকে মানত আবার তাঁর পাশে মূর্তিপূজাও করত। তারা কী বলত আর কী করত, আয়াত শুধু তারই বিবরণ দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের গায়ে সেই বিবরণ চাপিয়ে দেওয়ার কোনো অনুমতি এ আয়াত দেয় না। কাউকে এ আয়াতের লোক বলে দাগিয়ে দেওয়ারও কোনো সুযোগ এতে নেই। পাঠকের জন্য এর কাজ অন্য জায়গায়: এ আয়াত একটা আয়না ধরে।"
+          },
+          {
+            "en": "The mirror is the gap itself. Their reply was right, and the verse quotes it without correcting it. What failed was the step from the reply to the life that should have followed. A believer may answer the same question just as quickly and just as correctly, and still let the answer stay on the tongue. Read beside as-Sa'di's gloss on al-'Aziz, the Almighty to whose might every created thing yields, the name puts a quiet question to anyone who says it: whose displeasure do I fear more than His, and whose approval do I work harder to win?",
+            "bn": "আয়নাটা হলো ওই ফাঁকটাই। তাদের জবাব ঠিক ছিল, আয়াত কোনো সংশোধন ছাড়াই তা উদ্ধৃত করেছে। ব্যর্থতা ছিল জবাব থেকে জীবনে যাওয়ার ধাপে। একজন মুমিনও একই প্রশ্নের উত্তর ঠিক ততটাই দ্রুত আর নির্ভুলভাবে দিতে পারেন, অথচ উত্তরটা মুখেই থেকে যেতে পারে। সা'দী আল-আযীযের ব্যাখ্যায় বলেছেন, তিনি সেই মহাপরাক্রমশালী, যাঁর পরাক্রমের সামনে সব সৃষ্টি নত। কথাটার পাশে রেখে পড়লে নামটা তার উচ্চারণকারীকে নিঃশব্দে জিজ্ঞেস করে: তাঁর চেয়ে বেশি কার অসন্তুষ্টিকে আমি ভয় পাই? কার সন্তুষ্টির জন্য আমি তাঁর সন্তুষ্টির চেয়েও বেশি খাটি?"
+          },
+          {
+            "en": "The second name asks the harder question. If al-'Alim knows the outward and the inward of things, then nothing done in private is done unseen, and nothing hidden in the heart is hidden from Him. To give the right answer about the Creator and then live as though He did not see is an echo, on a smaller scale, of the very gap this verse exposes. What is needed is not a new belief. It is the old answer, already on the tongue, carried into worship, into fear and hope, and into what we do when nobody else is watching.",
+            "bn": "দ্বিতীয় নামটা আরও কঠিন প্রশ্ন তোলে। আল-আলীম যদি বিষয়ের বাইরের দিক আর ভেতরের দিক দুটোই জানেন, তাহলে নির্জনে করা কোনো কাজই অদেখা থাকে না, অন্তরে লুকানো কোনো কিছুই তাঁর কাছে লুকানো থাকে না। স্রষ্টা সম্পর্কে সঠিক উত্তর দিয়ে তারপর এমনভাবে চলা, যেন তিনি দেখছেন না, এ যেন ছোট মাপে সেই ফাঁকেরই প্রতিধ্বনি, যা এ আয়াত খুলে দেখায়। দরকার নতুন কোনো বিশ্বাস নয়। দরকার মুখে থাকা সেই পুরোনো উত্তরটাকেই ইবাদতে, ভয় ও আশায়, আর কেউ না দেখলে আমরা যা করি তার ভেতরে বয়ে নিয়ে যাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "43:11-12": {
     "sections": [
       {
