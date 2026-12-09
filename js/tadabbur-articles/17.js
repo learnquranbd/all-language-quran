@@ -8287,6 +8287,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:109": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Falling, Described Twice",
+          "bn": "একই লুটিয়ে পড়া, দুবার বর্ণিত"
+        },
+        "p": [
+          {
+            "en": "Five Arabic words: wa-yakhirruna lil-adhqani yabkuna wa-yaziduhum khushu'a. They close a short passage that opens in 17:107 with a command to the Prophet ﷺ: say, believe in it or do not believe. Those who were given knowledge before it, the passage goes on, fall to their chins in prostration when it is recited to them, and in 17:108 they say: glory be to our Lord, the promise of our Lord has been fulfilled. This verse turns back to the same people and the same falling, and adds what the first description left out, the tears.",
+            "bn": "আরবিতে মাত্র পাঁচটি শব্দ: ওয়া ইয়াখিররূনা লিল আযকানি ইয়াবকূনা ওয়া ইয়াযীদুহুম খুশূআ। ছোট একটি অংশ এখানে শেষ হয়, যার শুরু ১৭:১০৭ আয়াতে নবী ﷺ-কে দেওয়া এক নির্দেশ দিয়ে: বলুন, তোমরা এতে ঈমান আনো বা না আনো। এরপর বলা হয়, এর আগে যাদের জ্ঞান দেওয়া হয়েছিল, তাদের সামনে তা তিলাওয়াত করা হলে তারা থুতনির উপর সাজদায় লুটিয়ে পড়ে। ১৭:১০৮ আয়াতে তারা বলে, আমাদের রব পবিত্র, আমাদের রবের ওয়াদা পূর্ণ হয়েছেই। এ আয়াত সেই মানুষদের কাছে, সেই লুটিয়ে পড়ার কাছেই ফিরে আসে। আর যোগ করে প্রথম বর্ণনায় যা ছিল না: তাদের কান্না।"
+          },
+          {
+            "en": "Does the repeated verb mean they prostrate a second time? Ibn Kathir answers directly: wa-yakhirruna here joins one description to another, not one prostration to another. He supports this with a line of poetry that praises a single king under three titles: the noble chief, the son of the valiant, and the lion of the troop in the crush of battle. One man, three names; one falling, described twice. The first description gave the outward act and its words of praise. The second looks closer, at the weeping and at the humility that grows with it.",
+            "bn": "ক্রিয়াটি আবার এসেছে বলে কি তারা দ্বিতীয়বার সাজদা করে? ইবন কাসীর সোজা উত্তর দেন। এখানে ওয়া ইয়াখিররূনা এক গুণের সঙ্গে আরেক গুণ জুড়ে দিচ্ছে, এক সাজদার সঙ্গে আরেক সাজদা নয়। প্রমাণ হিসেবে তিনি এক কবিতার চরণ আনেন, যেখানে একজন রাজাকেই তিনটি উপাধিতে প্রশংসা করা হয়েছে: সম্মানিত সর্দার, বীরের সন্তান, আর যুদ্ধের ভিড়ে বাহিনীর সিংহ। মানুষ একজন, নাম তিনটি। তেমনি লুটিয়ে পড়া একবারই, বর্ণনা দুবার। প্রথম বর্ণনায় এসেছে বাইরের কাজটা আর মুখের তাসবীহ। দ্বিতীয়টি আরও কাছ থেকে দেখায় কান্না আর তার সঙ্গে বেড়ে চলা বিনয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believers From the Earlier Books",
+          "bn": "আগের কিতাবের মুমিনেরা"
+        },
+        "p": [
+          {
+            "en": "Who are the ones falling? At-Tabari names them as the people given knowledge from among the believers of the two Books, before the Furqan was sent down: when the Qur'an is recited to them, they fall to their chins weeping. The Ibn Kathir English abridgement, which takes 17:107 to 17:109 as a single group, describes them as the righteous among the People of the Book who held to their Books and valued them without distorting them. On that group it adds that they fell in gratitude that Allah had let them live to meet this Messenger.",
+            "bn": "লুটিয়ে পড়ছে কারা? তাবারী তাদের পরিচয় দেন এভাবে: ফুরকান নাযিলের আগে দুই কিতাবের মুমিনদের মধ্যে যাদের জ্ঞান দেওয়া হয়েছিল, তারা। কুরআন তাদের সামনে পড়া হলে তারা কাঁদতে কাঁদতে থুতনির উপর লুটিয়ে পড়ে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১৭:১০৭ থেকে ১৭:১০৯ পর্যন্ত একসঙ্গে আলোচনা করে। সেখানে তাদের বলা হয়েছে আহলে কিতাবের নেককার লোক, যারা নিজেদের কিতাব আঁকড়ে ধরেছিল, তার কদর করেছিল, বিকৃত করেনি। সেই আলোচনায় আরও আছে, তারা লুটিয়ে পড়েছিল শোকর আদায়ে। আল্লাহ তাদের এতদিন বাঁচিয়ে রেখেছেন যে এই রাসূলের দেখা তারা পেয়েছে।"
+          },
+          {
+            "en": "As-Sa'di puts names to the description. These, he says, are like those among the believers of the People of the Book on whom Allah bestowed His favour, such as 'Abdullah ibn Salam and others, who believed in the time of the Prophet ﷺ and after it. The last words matter. The description is not sealed inside a single generation; it stays open to whoever knew the earlier revelation and then heard this one and believed. Across these readings the order is the same: knowledge first, then recognition when the recitation comes, then the tears.",
+            "bn": "সা'দী এই বর্ণনার সঙ্গে নাম জুড়ে দেন। তাঁর মতে এরা আহলে কিতাবের সেই মুমিনদের মতো, যাদের উপর আল্লাহ অনুগ্রহ করেছেন। যেমন আবদুল্লাহ ইবন সালাম (রাঃ) ও অন্যরা, যারা নবী ﷺ-এর যুগে এবং তার পরেও ঈমান এনেছেন। শেষ কথাটুকু গুরুত্বপূর্ণ। বর্ণনাটি এক প্রজন্মের ভেতরে আটকে নেই। আগের ওহী যে জানত, তারপর এ ওহী শুনে ঈমান এনেছে, তার জন্য কথাটা খোলা থাকে। এই তাফসীরগুলোতে ক্রম একই থাকে। আগে জ্ঞান, তিলাওয়াত এলে তাকে চিনে নেওয়া, তারপর চোখের পানি।"
+          },
+          {
+            "en": "The verse praises people who believed, and it describes only what it describes: those of the People of the Book who heard the Qur'an and submitted to it. It puts no label on any community living today, Jewish or Christian, and licenses nothing against any living person. Nor does it praise every scholar of the earlier Books as such; it praises those whose knowledge carried them to faith when the recitation reached them. It gives no one a way to weigh a neighbour's sincerity by his tears. The question it leaves the reader is closer to home: what does my own knowledge do when I hear it?",
+            "bn": "আয়াতটি ঈমান আনা মানুষদের প্রশংসা করে, আর যা বর্ণনা করে কেবল সেটুকুই বলে: আহলে কিতাবের যারা কুরআন শুনে তার সামনে মাথা নত করেছে। আজকের কোনো ইহুদি বা খ্রিস্টান সম্প্রদায়ের গায়ে এ আয়াত কোনো তকমা লাগায় না, কোনো জীবিত মানুষের বিরুদ্ধে কিছুর অনুমতিও দেয় না। আগের কিতাবের প্রত্যেক আলেমকেও ঢালাওভাবে প্রশংসা করে না। প্রশংসা তাদের, যাদের জ্ঞান তিলাওয়াত শুনে তাদের ঈমানে পৌঁছে দিয়েছে। কারও চোখের পানি মেপে তার আন্তরিকতা যাচাইয়ের সুযোগও এখানে নেই। পাঠকের জন্য প্রশ্নটা বরং ঘরের কাছে: কুরআন শুনলে আমার নিজের জ্ঞান কী করে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Two Jawbones Meet",
+          "bn": "যেখানে দুই চোয়াল মেলে"
+        },
+        "p": [
+          {
+            "en": "Lil-adhqan, to the chins. Al-Qurtubi defines adhqan as the plural of dhaqan, the place where the two jawbones meet. He reports al-Hasan's reading that the adhqan here stand for the beards: they lay them on the ground in prostration, and that is the furthest reach of humility. He then explains the small preposition. The lam carries the sense of 'ala, upon, as the Arabs say saqata li-fihi, he fell upon his mouth. To fall lil-adhqan is to fall upon the chin, not merely toward it.",
+            "bn": "লিল আযকান, থুতনির উপর। কুরতুবী বলেন, আযকান হলো যাকান শব্দের বহুবচন, যেখানে দুই চোয়ালের হাড় এসে মেলে। তিনি হাসানের ব্যাখ্যাও আনেন। তাঁর মতে আযকান এখানে দাড়ি বোঝায়: সাজদার সময় তারা দাড়ি মাটিতে রাখে, আর বিনয়ের চূড়ান্ত সীমা এটাই। এরপর কুরতুবী ছোট্ট অব্যয়টির ব্যাখ্যা দেন। এখানে লাম অক্ষরটি আলা, অর্থাৎ উপরে, অর্থে এসেছে। আরবরা বলে সাকাতা লিফীহি, সে মুখের উপর পড়ে গেল। তাই লিল আযকান মানে থুতনির দিকে নয়, একেবারে থুতনির উপর পড়া।"
+          },
+          {
+            "en": "Ibn 'Abbas, as al-Qurtubi reports him, read it as the faces, and said the chin is singled out only because it is the nearest part of a person's face. As-Sa'di glosses it in two words, on their faces. Al-Muyassar says they fall prostrate on their faces, and al-Baghawi that they drop upon their faces weeping. Al-Qurtubi sets al-Hasan's beards and Ibn 'Abbas's faces side by side without weighing one against the other. Both point to the same posture: the head brought all the way down, the face given to the ground.",
+            "bn": "কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) এর অর্থ করেছেন চেহারা। থুতনির কথা আলাদা করে এসেছে শুধু এজন্য যে, মানুষের চেহারার সবচেয়ে কাছের অংশ এটাই। সা'দী দুই শব্দে ব্যাখ্যা দেন: তাদের চেহারার উপর। মুয়াসসার বলে, তারা চেহারার উপর সাজদায় পড়ে যায়। বাগাভী বলেন, তারা কাঁদতে কাঁদতে চেহারার উপর লুটিয়ে পড়ে। কুরতুবী হাসানের দাড়ি আর ইবন আব্বাসের চেহারা পাশাপাশি রাখেন, একটিকে অন্যটির উপর প্রাধান্য দেন না। দুটিই একই ভঙ্গির দিকে ইশারা করে। মাথা পুরোপুরি নামানো, মুখ মাটিতে সঁপে দেওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi adds a legal remark from Ibn Khuwayz Mandad: prostrating on the chin is permissible, because the chin here stands for the face. A thing may be named by what lies next to it, and a whole by one of its parts; one says kharra li-wajhihi sajidan, he fell on his face prostrating, though he did not prostrate on his cheek and his eye. The passage closes with a half-line of verse, he fell flat upon the hands and the mouth, meaning upon his face and hands. It is one jurist's view, reported here as his.",
+            "bn": "কুরতুবী এখানে ইবন খুওয়াইয মিনদাদের একটি ফিকহি মন্তব্য যোগ করেন। তাঁর মতে থুতনির উপর সাজদা করা জায়েয, কারণ এখানে থুতনি দিয়ে চেহারাই বোঝানো হয়েছে। কোনো জিনিসকে তার পাশের জিনিসের নামে ডাকা যায়, পুরোটাকে তার একটা অংশের নামেও। যেমন বলা হয় খাররা লিওয়াজহিহী সাজিদান, সে চেহারার উপর সাজদায় পড়ল, যদিও গাল বা চোখের উপর সে সাজদা করেনি। আলোচনা শেষ হয় একটি কবিতার আধা চরণে: সে হাত আর মুখের উপর লুটিয়ে পড়ল, অর্থাৎ চেহারা ও হাতের উপর। এটি একজন ফকীহর মত, তাঁর নামেই উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weeping Inside the Prayer",
+          "bn": "সালাতের ভেতরের কান্না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a ruling from the single word yabkun. It is evidence, he says, that weeping in prayer is allowed when it comes from fear of Allah, or from grief over one's own disobedience in Allah's religion, and that it neither breaks the prayer nor harms it. He supports this with a report of the Prophet ﷺ at prayer, which Abu Dawud records from Mutarrif from his father, 'Abdullah ibn ash-Shikhkhir: \"I saw the Messenger of Allah (ﷺ) praying and a sound came from his breast like the rumbling of a mill owing to weeping.\" Abu Dawud gives no grading for it.",
+            "bn": "ইয়াবকূন, এই একটি শব্দ থেকেই কুরতুবী একটি বিধান বের করেন। তাঁর মতে এটি প্রমাণ করে, আল্লাহর ভয়ে বা দ্বীনের ব্যাপারে নিজের নাফরমানির কষ্টে সালাতে কান্না জায়েয। এতে সালাত ভাঙে না, ক্ষতিও হয় না। সমর্থনে তিনি সালাতরত নবী ﷺ-এর একটি বর্ণনা আনেন। আবু দাউদ তা বর্ণনা করেছেন মুতাররিফ থেকে, তিনি তাঁর পিতা আবদুল্লাহ ইবনুশ শিখখীর (রাঃ) থেকে: \"আমি রাসূলুল্লাহ ﷺ-কে সালাত আদায় করতে দেখলাম। কান্নার কারণে তাঁর বুক থেকে যাঁতার ঘর্ঘর আওয়াজের মতো শব্দ বের হচ্ছিল।\" (আমাদের অনুবাদ) আবু দাউদ এর কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Al-Qurtubi gives the report first through Ibn al-Mubarak, where the sound is likened to a boiling cooking pot, and then notes that Abu Dawud's book has the mill. An-Nasa'i records it through the same chain of Hammad ibn Salama from Thabit, with the sound likened to water boiling, and he too gives no grading. The weeping is the same in each; only the comparison changes. On moaning in prayer, al-Qurtubi lists differing views from Malik, ath-Thawri, Ibn al-Qasim, ash-Shafi'i, Abu Hanifa and Abu Yusuf, each drawing the line in a different place. We leave that difference as it stands.",
+            "bn": "কুরতুবী বর্ণনাটি প্রথমে আনেন ইবনুল মুবারকের সূত্রে। সেখানে শব্দটিকে তুলনা করা হয়েছে টগবগ করে ফুটতে থাকা হাঁড়ির সঙ্গে। তারপর তিনি জানান, আবু দাউদের কিতাবে আছে যাঁতার কথা। নাসায়ী হাম্মাদ ইবন সালামা থেকে, তিনি সাবিত থেকে, এই একই সূত্রে বর্ণনাটি এনেছেন, সেখানে তুলনা ফুটন্ত পানির সঙ্গে। তিনিও কোনো মান উল্লেখ করেননি। কান্না সবখানে একই, শুধু উপমা বদলেছে। সালাতে কাতরানোর আওয়াজ নিয়ে কুরতুবী মালিক, সাওরী, ইবনুল কাসিম, শাফিঈ, আবু হানীফা ও আবু ইউসুফের ভিন্ন ভিন্ন মত তুলে ধরেন। প্রত্যেকে সীমারেখা টেনেছেন আলাদা জায়গায়। সেই মতভেদ আমরা যেমন আছে তেমনই রাখছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until Milk Returns to the Udder",
+          "bn": "দুধ ওলানে ফেরার আগে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi says weeping at the recitation of the Qur'an is mustahabb, a recommended act, and Ma'arif al-Qur'an reports the same from Tafsir Mazhari. Al-Baghawi then gives, with his own chain, a report from Abu Hurayra that at-Tirmidhi also records in his Jami' (no. 1633). In at-Tirmidhi's wording, the Messenger of Allah ﷺ said: \"A man who wept out of the fear of Allah shall not enter the Fire until the milk returns to the udder; and dust in the cause of Allah and the smoke of Hell shall not come together.\" At-Tirmidhi grades it hasan sahih.",
+            "bn": "বাগাভী বলেন, কুরআন তিলাওয়াতের সময় কান্না মুস্তাহাব, অর্থাৎ পছন্দনীয় আমল। মাআরিফুল কুরআনও তাফসীরে মাযহারী থেকে একই কথা জানায়। এরপর বাগাভী নিজের সনদে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আনেন, যা তিরমিযীও তাঁর জামিতে (নং ১৬৩৩) এনেছেন। তিরমিযীর ভাষায় রাসূলুল্লাহ ﷺ বলেছেন: \"আল্লাহর ভয়ে যে মানুষ কেঁদেছে, সে জাহান্নামে প্রবেশ করবে না, যতক্ষণ না দুধ ওলানে ফিরে যায়। আর আল্লাহর পথের ধুলা ও জাহান্নামের ধোঁয়া একত্র হবে না।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "The image explains itself, and Ma'arif al-Qur'an spells it out: milk once drawn cannot be put back into the udder, and just as that cannot happen, it cannot happen that a person who weeps from fear of Allah goes to Hell. This is a general narration, not attached to this verse. Nothing in its wording mentions the verse, and at-Tirmidhi does not connect the two; al-Baghawi brings it here because the verse praises tears, and the hadith tells what tears shed from fear of Allah are worth.",
+            "bn": "উপমাটি নিজেই নিজের ব্যাখ্যা। মাআরিফুল কুরআন তা খুলেও বলে: একবার দোহানো দুধ আর ওলানে ফেরানো যায় না। সেটা যেমন অসম্ভব, আল্লাহর ভয়ে কাঁদা মানুষের জাহান্নামে যাওয়াও তেমনি অসম্ভব। তবে হাদীসটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে সরাসরি যুক্ত নয়। এর ভাষায় আয়াতটির কোনো উল্লেখ নেই, তিরমিযীও দুটিকে মেলাননি। বাগাভী এটি এখানে এনেছেন কারণ আয়াত চোখের পানির প্রশংসা করে, আর হাদীস জানায় আল্লাহর ভয়ে ঝরা পানির মূল্য কত।"
+          },
+          {
+            "en": "Other reports travel with the commentaries but could not be confirmed here. Al-Baghawi also relays, through his own chain from Bahz ibn Hakim, a further report on weeping from fear of Allah. Ma'arif al-Qur'an cites two more on the same theme, one from al-Bayhaqi and al-Hakim, and one from Nadr ibn Sa'd that Ruh al-Ma'ani attributes to at-Tirmidhi. None of the three was found with a grading on a page fetched for this verse, so they are only named here, and nothing in this article is built on them.",
+            "bn": "তাফসীরগুলোর সঙ্গে আরও কিছু বর্ণনা আসে, কিন্তু এখানে সেগুলো যাচাই করা যায়নি। বাগাভী নিজের সনদে বাহয ইবন হাকীম থেকে আল্লাহর ভয়ে কান্না নিয়ে আরেকটি বর্ণনা আনেন। মাআরিফুল কুরআন একই বিষয়ে আরও দুটি বর্ণনা উল্লেখ করে। একটি বায়হাকী ও হাকিম থেকে। অন্যটি নাদর ইবন সা'দ (রাঃ) থেকে, যা রূহুল মাআনী তিরমিযীর নামে উল্লেখ করেছে। এ আয়াতের জন্য খোঁজা কোনো পাতায় এ তিনটির কোনোটির মান পাওয়া যায়নি। তাই এখানে শুধু নাম উল্লেখ করা হলো, এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Humility That Keeps Growing",
+          "bn": "যে বিনয় বেড়েই চলে"
+        },
+        "p": [
+          {
+            "en": "Wa-yaziduhum khushu'a: and it increases them in humility. At-Tabari explains khushu' as submission to Allah's command and to obeying Him, and a lowering of oneself before Him; what increases it, in his reading, is what the Qur'an holds of admonitions and lessons. Al-Muyassar follows the same line: hearing the Qur'an and its admonitions increases them in submission to Allah's command and to His great power. The tears are not the end of the matter. The words that brought them keep working after them.",
+            "bn": "ওয়া ইয়াযীদুহুম খুশূআ: আর তা তাদের বিনয় বাড়িয়ে দেয়। তাবারীর ব্যাখ্যায় খুশূ মানে আল্লাহর হুকুম ও তাঁর আনুগত্যের সামনে মাথা নোয়ানো, তাঁর সামনে নিজেকে ছোট করা। তাঁর মতে এই বিনয় বাড়ায় কুরআনের ভেতরের উপদেশ আর শিক্ষাগুলো। মুয়াসসারও একই পথে চলে: কুরআন ও তার উপদেশ শোনা আল্লাহর হুকুম আর তাঁর মহাশক্তির সামনে তাদের আনুগত্য বাড়িয়ে দেয়। তাই চোখের পানিতেই কথা শেষ নয়। যে কথাগুলো পানি এনেছে, তার পরেও সেগুলো কাজ করে চলে।"
+          },
+          {
+            "en": "The commentators name the subject of the verb in slightly different ways. For as-Sa'di it is the Qur'an; for al-Baghawi, the sending down of the Qur'an, with khushu' as humility before their Lord. Ibn Kathir's Arabic says Allah increases them, and he glosses khushu' as faith and surrender, citing 47:17. Al-Qurtubi refers his discussion of the word back to Surah al-Baqara. The readings sit together: whether the subject named is the Qur'an or He who sent it down, the increase reaches them through the recitation.",
+            "bn": "ক্রিয়াটির কর্তা কে, তাফসীরকারেরা তা একটু ভিন্নভাবে বলেন। সা'দীর মতে কুরআন। বাগাভীর মতে কুরআনের নাযিল হওয়া, আর খুশূ মানে তাদের রবের সামনে বিনয়। ইবন কাসীরের আরবি তাফসীরে আছে, আল্লাহ তাদের খুশূ বাড়িয়ে দেন। তিনি খুশূর অর্থ করেন ঈমান ও আত্মসমর্পণ, আর ৪৭:১৭ আয়াতের উল্লেখ করেন। কুরতুবী শব্দটির আলোচনার জন্য সূরা বাকারার দিকে ফিরিয়ে দেন। মতগুলো একসঙ্গে টিকে থাকে। কর্তা কুরআন হোক বা কুরআন যিনি নাযিল করেছেন তিনি, বৃদ্ধিটা তাদের কাছে পৌঁছায় তিলাওয়াতের পথ ধরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge That Should Bring Tears",
+          "bn": "যে জ্ঞানে চোখ ভেজার কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays, through two chains that both run through 'Abdullah ibn al-Mubarak from Mis'ar, a saying of 'Abd al-A'la at-Taymi: whoever is given knowledge that does not make him weep is fit not to have been given knowledge that benefits him, because Allah described the people of knowledge; and he recited 17:107 and the verse after it. In the second chain he goes on to recite this verse as well. Al-Qurtubi gives the saying from the Musnad of ad-Darimi. It is a Successor's saying, not a hadith of the Prophet ﷺ.",
+            "bn": "তাবারী দুটি সনদে আবদুল আ'লা আত-তাইমির একটি উক্তি আনেন। দুটি সনদই মিসআর থেকে আবদুল্লাহ ইবনুল মুবারকের মাধ্যমে এসেছে। উক্তিটি এই: যাকে এমন জ্ঞান দেওয়া হয়েছে যা তাকে কাঁদায় না, সে এরই যোগ্য যে তাকে উপকারী জ্ঞান দেওয়া হয়নি। কারণ আল্লাহ জ্ঞানীদের গুণ বর্ণনা করেছেন। এরপর তিনি ১৭:১০৭ ও তার পরের আয়াত পড়েন। দ্বিতীয় সনদে তিনি এ আয়াতটিও পড়েন। কুরতুবী উক্তিটি এনেছেন দারিমীর মুসনাদ থেকে। এটি একজন তাবিঈর কথা, নবী ﷺ-এর হাদীস নয়।"
+          },
+          {
+            "en": "Al-Qurtubi draws the lesson out. The verse, he says, intensifies the description of these people and praises them, and it is fitting for everyone who bears the mark of knowledge and has gained some of it to run toward this rank: to be humble on hearing the Qur'an, to lower himself and be abased. Ruh al-Ma'ani, as Ma'arif al-Qur'an reports it, says this should be the state of the scholars. Ibn Zayd, in at-Tabari, calls this verse an answer to and explanation of 19:58, which al-Baghawi names as its parallel.",
+            "bn": "কুরতুবী শিক্ষাটা খুলে বলেন। তাঁর মতে আয়াতটি এই মানুষদের গুণ জোর দিয়ে বর্ণনা করে, তাদের প্রশংসা করে। যে-ই জ্ঞানের পরিচয় বহন করে আর কিছু জ্ঞান অর্জন করেছে, তার উচিত এই স্তরের দিকে ছুটে যাওয়া। কুরআন শোনার সময় সে বিনীত হবে, নিজেকে নত করবে, ছোট করবে। মাআরিফুল কুরআনের বর্ণনায় রূহুল মাআনী বলে, আলেমদের অবস্থা এমনই হওয়া উচিত। আর তাবারীর তাফসীরে ইবন যায়দ বলেন, এ আয়াত ১৯:৫৮ আয়াতের জবাব ও ব্যাখ্যা। বাগাভী ওই আয়াতকে এর সমতুল্য আয়াত বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming Back Until It Humbles",
+          "bn": "বিনীত না হওয়া পর্যন্ত ফিরে আসা"
+        },
+        "p": [
+          {
+            "en": "In the mushaf the verse ends with the sign of prostration, and the Bengali translation marks it as a sajdah. The tafsir files read for this verse give no further ruling on that prostration, so none is added here. What they do give is a portrait. People who already knew something of revelation heard the Qur'an, recognised it, went down to the ground and wept, and the hearing left them humbler than before. The verse stops on that growing word, and 17:110 turns to how Allah is to be called upon.",
+            "bn": "মুসহাফে আয়াতটির শেষে সাজদার চিহ্ন আছে, বাংলা অনুবাদেও একে সাজদার আয়াত বলে চিহ্নিত করা হয়েছে। এ আয়াতের জন্য পড়া তাফসীরগুলো সেই সাজদা নিয়ে আর কোনো বিধান দেয় না, তাই এখানেও কিছু যোগ করা হলো না। তাফসীরগুলো যা দেয় তা একটা ছবি। ওহীর কিছু জ্ঞান যাদের আগে থেকেই ছিল, তারা কুরআন শুনল, চিনে নিল, মাটিতে লুটিয়ে পড়ল, কাঁদল। আর এই শোনা তাদের আগের চেয়ে বিনীত করে দিল। আয়াত থামে সেই বাড়তে থাকা শব্দে। এরপর ১৭:১১০ আয়াত বলে আল্লাহকে কীভাবে ডাকতে হবে।"
+          },
+          {
+            "en": "For a reader today the verse is a measure more than a demand. Tears cannot be forced, and the verse praises tears that come, not tears performed. But at-Taymi's saying leaves a question no one else can answer for us: has what I know of the Qur'an ever made me weep, or at least made me humbler? If the answer is no, the verse points to what moved its first hearers: to sit with the recitation, let its admonitions land, and keep returning until it increases us too.",
+            "bn": "আজকের পাঠকের কাছে আয়াতটি দাবির চেয়ে বেশি একটা মাপকাঠি। জোর করে কান্না আনা যায় না। আয়াত প্রশংসা করে সেই কান্নার, যা আপনা থেকে আসে, দেখানোর কান্নার নয়। তবু তাইমির উক্তি একটা প্রশ্ন রেখে যায়, যার উত্তর আমাদের হয়ে কেউ দিতে পারবে না। কুরআনের যতটুকু জানি, তা কি কখনো আমাকে কাঁদিয়েছে, অন্তত আরও বিনীত করেছে? উত্তর যদি না হয়, আয়াত সেই পথই দেখায় যা প্রথম শ্রোতাদের নাড়া দিয়েছিল। তিলাওয়াতের সামনে বসে থাকা, তার উপদেশগুলো মনে বসতে দেওয়া, আর বারবার ফিরে আসা, যতক্ষণ না তা আমাদেরও বাড়িয়ে দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "17:110": {
     "sections": [
       {

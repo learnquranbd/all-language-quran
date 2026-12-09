@@ -47393,6 +47393,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Make your promises about the future within Allah's will: the resolve is yours today, but the patience to keep it when the moment comes is His to give.",
     "lessonBn": "ভবিষ্যৎ নিয়ে ওয়াদা করুন আল্লাহর ইচ্ছার ভেতরে থেকে। সংকল্প আজ আপনার হাতে, কিন্তু সময় এলে তা রক্ষার ধৈর্য দেওয়ার মালিক তিনি।"
+  },
+  "17:109": {
+    "reflectionEn": "The verse before showed these hearers going down in prostration and glorifying their Lord. This one stays with the same moment and looks closer: chins to the ground, and they are weeping. It does not say what they saw that others missed. It says only that they had been given knowledge before the recitation came, and that the recitation reached what they knew. Then a quiet addition: it increases them in humility. Hearing it again does not wear it thin; it deepens what it finds. That is a hard verse to sit with. I have heard the Qur'an many times. Has what I know of it ever brought me to tears, or has it only made me a more confident listener?",
+    "reflectionBn": "আগের আয়াতে দেখা গেছে, এই শ্রোতারা সাজদায় লুটিয়ে পড়ছে আর রবের পবিত্রতা ঘোষণা করছে। এ আয়াত সেই মুহূর্তেই থেমে থাকে, শুধু আরও কাছ থেকে দেখায়। থুতনি মাটিতে, আর তারা কাঁদছে। অন্যরা যা দেখেনি তারা কী দেখেছিল, আয়াত তা বলে না। শুধু বলে, তিলাওয়াত আসার আগেই তাদের জ্ঞান দেওয়া হয়েছিল, আর তিলাওয়াত গিয়ে সেই জ্ঞানকে ছুঁয়েছে। তারপর ছোট্ট একটা কথা যোগ হয়: তা তাদের বিনয় আরও বাড়িয়ে দেয়। বারবার শুনলেও কথাটা ফিকে হয় না, যেখানে পৌঁছায় সেখানে আরও গভীরে নামে। এ আয়াতের সামনে বসে থাকা সহজ নয়। কুরআন তো আমি বহুবার শুনেছি। এর যতটুকু জানি, তা কি কখনো আমার চোখে পানি এনেছে? নাকি শুধু আমাকে আরও আত্মবিশ্বাসী এক শ্রোতা বানিয়েছে?",
+    "pointsEn": [
+      "When did a verse last stop me in the middle of what I was doing, and what did I do with that moment?",
+      "Has what I have learned of the deen made me softer before Allah, or only quicker to correct other people?",
+      "Do I recite and listen at a pace that leaves room for a verse to reach me, or do I hurry to the end of the page?",
+      "Is my humility before Allah greater this year than last, and what in my reading of the Qur'an could make it grow?",
+      "If tears do not come, do I still bring a lowered head and a humbled heart to the recitation, or do I wait to feel something first?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো আয়াত আমাকে কাজের মাঝখানে থামিয়ে দিয়েছিল? সেই মুহূর্তটা নিয়ে আমি কী করেছিলাম?",
+      "দ্বীনের যা শিখেছি, তা কি আমাকে আল্লাহর সামনে নরম করেছে, নাকি শুধু অন্যের ভুল ধরতে আরও তৎপর বানিয়েছে?",
+      "আমি কি এমন গতিতে পড়ি ও শুনি যাতে কোনো আয়াত মনে পৌঁছানোর সুযোগ পায়? নাকি পাতার শেষে পৌঁছানোর তাড়ায় থাকি?",
+      "আল্লাহর সামনে আমার বিনয় কি গত বছরের চেয়ে এ বছর বেড়েছে? কুরআন পড়ার কোন অভ্যাস তা বাড়াতে পারে?",
+      "চোখে পানি না এলেও কি নত মাথা আর বিনীত মন নিয়ে তিলাওয়াতের সামনে বসি, নাকি আগে কিছু অনুভব করার অপেক্ষায় থাকি?"
+    ],
+    "lessonEn": "Let what you know of the Qur'an bring you lower before Allah, not higher above others; read and listen until its words humble you, then come back for more.",
+    "lessonBn": "কুরআনের যতটুকু জানেন, তা যেন আপনাকে অন্যের উপরে না তুলে আল্লাহর সামনে আরও নত করে। এর কথা আপনাকে বিনীত না করা পর্যন্ত পড়ুন ও শুনুন, তারপর আবার ফিরে আসুন।"
   }
 };
 
