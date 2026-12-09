@@ -4954,5 +4954,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "39:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ringed Round the Throne",
+          "bn": "আরশ ঘিরে ফেরেশতারা"
+        },
+        "p": [
+          {
+            "en": "Wa tara al-mala'ikata haffina min hawli al-'arsh: and you will see the angels ringed round the Throne. This is the last verse of az-Zumar. In 39:71 to 39:74 two crowds were driven to their gates, and the people of Paradise spoke their own praise of the Lord who had kept His promise to them. Now the view widens. Ibn Kathir names the link: having told of His judgement on the people of Paradise and of the Fire, setting each in the place that fits it, as the Just who does not wrong, Allah tells of His angels encircling His glorious Throne.",
+            "bn": "ওয়া তারাল মালাইকাতা হাফফীনা মিন হাওলিল আরশ: আর তুমি দেখবে, ফেরেশতারা আরশের চারপাশ ঘিরে আছে। সূরা যুমারের এটিই শেষ আয়াত। ৩৯:৭১ থেকে ৩৯:৭৪ আয়াতে দুই দলকে তাদের দরজার দিকে হাঁকিয়ে নেওয়া হয়েছে। জান্নাতবাসীরা সেখানে নিজেদের মুখে সেই রবের প্রশংসা করেছে, যিনি তাদের দেওয়া কথা রেখেছেন। এবার দৃশ্যটা বড় হয়ে যায়। দুইয়ের যোগসূত্র ইবন কাসীর ধরিয়ে দেন। জান্নাতবাসী ও জাহান্নামবাসীর ব্যাপারে আল্লাহ তাঁর ফয়সালা জানিয়েছেন, প্রত্যেককে রেখেছেন তার উপযুক্ত জায়গায়। তিনি ন্যায়পরায়ণ, কারও উপর জুলুম করেন না। এরপরই তিনি জানান তাঁর ফেরেশতাদের কথা, যারা তাঁর মহিমান্বিত আরশ ঘিরে আছে।"
+          },
+          {
+            "en": "Who is the you who sees? At-Tabari, al-Qurtubi and al-Muyassar take the address to be to the Prophet ﷺ: you will see, O Muhammad, or, in al-Muyassar's words, O Prophet. As-Sa'di leaves it open: you who look upon that great Day, whoever you are. Both readings are on the page, and the second takes nothing from the first. Al-Qurtubi also fixes the time in his gloss: the angels encircle the Throne on that Day. The surah's last look, then, is not at the gates but at the angels and the Throne.",
+            "bn": "যে দেখবে, সেই ‘তুমি’ কে? তাবারী, কুরতুবী ও মুয়াসসারের মতে সম্বোধন নবী ﷺ-কে: হে মুহাম্মাদ, তুমি দেখবে। মুয়াসসারের ভাষায়, হে নবী। সা'দী ব্যাপারটা খোলা রাখেন: সেই মহাদিবসের যে-কোনো দর্শক, তুমি যে-ই হও। দুটি পাঠই তাফসীরে আছে, আর দ্বিতীয়টি প্রথমটি থেকে কিছু কেড়ে নেয় না। কুরতুবী সময়টাও বেঁধে দেন: ফেরেশতারা আরশ ঘিরে থাকবে সেই দিন। সূরার শেষ দৃষ্টি তাই দরজাগুলোর দিকে নয়, ফেরেশতা আর আরশের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Edges, Sides and a Small Min",
+          "bn": "কিনারা, পাশ আর ছোট্ট ‘মিন’"
+        },
+        "p": [
+          {
+            "en": "Haffin is glossed by most of the commentators here as muhdiqin, encircling. At-Tabari gives that word from Qatada and from as-Suddi, and al-Qurtubi uses it too. Al-Baghawi stacks three: encircling, surrounding the Throne, and going round it at its hawafi, that is, its sides. Al-Qurtubi traces the word to hafat, the edges and sides of a thing. On its singular the grammarians part ways: al-Akhfash says it is haff, while al-Farra' says it has none, since the name falls on them only when they are gathered. At-Tabari and as-Suddi gloss al-'arsh as as-sarir, the throne-seat, and this article keeps to that gloss.",
+            "bn": "হাফফীন শব্দের ব্যাখ্যায় এখানকার বেশির ভাগ তাফসীরকার বলেছেন মুহদিকীন, অর্থাৎ চারদিক থেকে ঘিরে থাকা। তাবারী শব্দটি এনেছেন কাতাদা ও সুদ্দী থেকে, কুরতুবীও একই শব্দ নেন। বাগাভী তিনটি কথা পরপর সাজান: ঘিরে আছে, আরশকে বেষ্টন করে আছে, আর তার হাওয়াফী অর্থাৎ পাশগুলো ধরে চারদিকে আছে। কুরতুবী শব্দটির মূল খোঁজেন হাফাত-এ, যার মানে কোনো জিনিসের কিনারা ও পাশ। একবচন নিয়ে ব্যাকরণবিদেরা একমত নন। আখফাশ বলেন, একবচন হাফফ। ফাররা বলেন, এর কোনো একবচন নেই, কারণ নামটি তাদের উপর খাটে কেবল যখন তারা একসঙ্গে থাকে। আর আল-আরশ শব্দের অর্থ তাবারী ও সুদ্দী বলেছেন আস-সারীর, অর্থাৎ সিংহাসন। এ লেখা সেই ব্যাখ্যার বাইরে যাবে না।"
+          },
+          {
+            "en": "Then the small word min in min hawli, from around. Why is it there, when haffina hawla al-'arsh would carry the meaning? At-Tabari records a dispute among the grammarians. A Basran grammarian held that min was added for emphasis, as in ma ja'ani min ahad, not a soul came to me. Others answered that words like hawl and qabl are adverbs, which take min or drop it freely. At-Tabari's own preference is emphasis. Al-Qurtubi gives the adverb explanation first, that a verb reaches an adverb with a particle or without, and then al-Akhfash's view that min is extra, for emphasis.",
+            "bn": "এরপর মিন হাওলি কথাটির ছোট্ট ‘মিন’। হাফফীনা হাওলাল আরশ বললেই তো অর্থ পূর্ণ হতো, তাহলে মিন কেন? তাবারী জানান, এ নিয়ে ব্যাকরণবিদদের মধ্যে মতভেদ আছে। বসরার এক ব্যাকরণবিদের মতে মিন যোগ হয়েছে জোর দেওয়ার জন্য, যেমন মা জাআনী মিন আহাদ: আমার কাছে কেউই আসেনি। অন্যরা জবাব দেন, হাওল আর কাবলের মতো শব্দ ক্রিয়াবিশেষণ। এগুলোর আগে মিন বসতেও পারে, বাদও পড়তে পারে। তাবারী নিজে জোর দেওয়ার মতটিকেই পছন্দ করেন। কুরতুবী আগে ক্রিয়াবিশেষণের ব্যাখ্যা দেন: ক্রিয়া ক্রিয়াবিশেষণে পৌঁছায় অব্যয় দিয়েও, অব্যয় ছাড়াও। তারপর আনেন আখফাশের মত, মিন এখানে অতিরিক্ত, জোর দেওয়ার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise Woven Into Glorifying",
+          "bn": "প্রশংসায় গাঁথা তাসবীহ"
+        },
+        "p": [
+          {
+            "en": "Yusabbihuna bi-hamdi rabbihim: they glorify with the praise of their Lord. At-Tabari reads it as prayer: they pray around Allah's Throne in thanks to Him. He adds a point of usage. Arabs sometimes put the ba' into tasbih and sometimes leave it out, saying sabbih bi-hamdi-llah and sabbih hamda-llah alike, and the Qur'an does both: sabbih isma rabbika al-a'la (87:1), and fa-sabbih bi-smi rabbika al-'azim (56:74). Al-Qurtubi relays the same observation from ath-Tha'labi. Al-Muyassar gives the plain sense of the verb: they declare their Lord free of everything that does not befit Him.",
+            "bn": "ইউসাব্বিহূনা বিহামদি রাব্বিহিম: তারা তাদের রবের প্রশংসাসহ তাঁর পবিত্রতা ঘোষণা করে। তাবারী একে নামায হিসেবে পড়েন: আল্লাহর শোকর আদায়ে তারা তাঁর আরশের চারপাশে নামায পড়ে। সঙ্গে তিনি ভাষার একটি রীতিও জানান। আরবরা তাসবীহের সঙ্গে কখনো ‘বা’ যোগ করে, কখনো বাদ দেয়। সাব্বিহ বিহামদিল্লাহ আর সাব্বিহ হামদাল্লাহ, দুটোই তারা বলে। কুরআনেও দুটোই আছে: সাব্বিহিসমা রাব্বিকাল আ'লা (৮৭:১), আর ফাসাব্বিহ বিসমি রাব্বিকাল আযীম (৫৬:৭৪)। কুরতুবী একই কথা সা'লাবী থেকে উদ্ধৃত করেন। মুয়াসসার ক্রিয়াটির সরল অর্থ দেন: যা কিছু তাঁর মর্যাদার উপযুক্ত নয়, তা থেকে তারা তাদের রবকে পবিত্র ঘোষণা করে।"
+          },
+          {
+            "en": "Ibn Kathir unfolds the verb into a series: they glorify their Lord, extol Him, magnify Him, hallow Him, and declare Him free of every defect and of injustice. That last word fits the moment, for he places their glorifying just as the case has been separated, the matter decided and the verdict given with justice. As-Sa'di describes them standing in their Lord's service, gathered round His Throne, humbled before His majesty, acknowledging His perfection, absorbed in His beauty. Their tasbih, he says, declares Him free of all that does not befit His majesty, whether the idolaters ascribed it to Him or not.",
+            "bn": "ইবন কাসীর ক্রিয়াটিকে কয়েকটি ধাপে খুলে দেখান: তারা তাদের রবের পবিত্রতা ঘোষণা করে, তাঁর মহিমা গায়, তাঁর বড়ত্ব স্বীকার করে, তাঁকে পবিত্র বলে, আর সব ত্রুটি ও জুলুম থেকে তাঁকে মুক্ত ঘোষণা করে। শেষ শব্দটি মুহূর্তের সঙ্গে মিলে যায়। কারণ তাঁর বর্ণনায় এই তাসবীহ আসে ঠিক তখন, যখন মামলার নিষ্পত্তি হয়ে গেছে, বিষয়টির ফয়সালা হয়ে গেছে, রায় হয়েছে ন্যায়ের সঙ্গে। সা'দী তাদের ছবি আঁকেন এভাবে: রবের খেদমতে তারা দাঁড়িয়ে, তাঁর আরশের চারপাশে জড়ো হয়ে, তাঁর প্রতাপের সামনে বিনীত, তাঁর পূর্ণতা স্বীকার করে, তাঁর সৌন্দর্যে ডুবে আছে। তিনি বলেন, তাদের তাসবীহ ঘোষণা করে যে তাঁর প্রতাপের অযোগ্য সবকিছু থেকে তিনি পবিত্র, মুশরিকরা তা তাঁর উপর আরোপ করুক বা না করুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Delight Where Duty Was",
+          "bn": "দায়ের জায়গায় আনন্দ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a word on the manner of that glorifying: the angels do it taking delight in it, not as worship imposed on them, and he glosses it, as at-Tabari does, as praying around the Throne in thanks to their Lord. Al-Baghawi brings the same idea as a report introduced with it is said: this is a tasbih of delight, not a tasbih of worship, because obligation falls away on that Day. Al-Qurtubi states the point in his own voice and gives no reason; al-Baghawi supplies the reason, under it is said.",
+            "bn": "সেই তাসবীহের ধরন নিয়ে কুরতুবী একটি কথা যোগ করেন: ফেরেশতারা তা করে আনন্দ নিয়ে, চাপিয়ে দেওয়া ইবাদত হিসেবে নয়। এরপর তাবারীর মতো তিনিও ব্যাখ্যা দেন, রবের শোকর আদায়ে তারা আরশের চারপাশে নামায পড়ে। বাগাভী একই ভাবনা আনেন ‘বলা হয়’ দিয়ে: এ আনন্দের তাসবীহ, ইবাদতের তাসবীহ নয়, কারণ সেদিন তাকলীফ, অর্থাৎ বিধান পালনের দায়, উঠে যায়। কুরতুবী কথাটি বলেন নিজের ভাষায়, কোনো কারণ দেখান না। বাগাভী কারণটা দেন, তবে ‘বলা হয়’-এর আড়ালে।"
+          },
+          {
+            "en": "The reading draws a line between two kinds of glorifying. Here, praise is commanded, and a believer keeps it up even on days when the heart is slow. There, on this reading, the same words are said for the sweetness of saying them. The texts describe the angels on that Day; they set nothing against anyone's prayer today. What a reader can take is a direction of travel: the remembrance kept up now as a duty is the very remembrance that can, with time, become something loved.",
+            "bn": "এ পাঠ দুই ধরনের তাসবীহের মধ্যে একটা রেখা টানে। এখানে প্রশংসা আদেশ হিসেবে আসে। মন যেদিন ভারী হয়ে থাকে, সেদিনও মুমিন তা চালিয়ে যান। সেখানে, এ পাঠ অনুযায়ী, একই কথা বলা হবে শুধু বলার মাধুর্যের জন্য। তাফসীরগুলো সেই দিনের ফেরেশতাদের বর্ণনা দেয়। আজ কারও নামাযকে তার বিপরীতে দাঁড় করায় না। পাঠক এখান থেকে একটা দিশা নিতে পারেন: যে জিকির আজ দায় হিসেবে চালিয়ে যাওয়া হয়, সময়ের সঙ্গে সেই জিকিরই প্রিয় হয়ে উঠতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Whom the Verdict Fell",
+          "bn": "রায় কাদের মাঝে"
+        },
+        "p": [
+          {
+            "en": "Wa qudiya baynahum bil-haqq: and judgement was given between them with truth. The clause repeats words from 39:69, and the commentators differ over who them is. Ibn Kathir: between all creatures. As-Sa'di: between the first and the last of creation. Al-Qurtubi and al-Baghawi: between the people of Paradise and the people of the Fire. At-Tabari: between the prophets who were brought, the witnesses, and their nations, the gathering set out in 39:69; al-Qurtubi records this too, under it is said. The readings sit side by side, and the verse does not choose among them.",
+            "bn": "ওয়া কুদিয়া বাইনাহুম বিল-হাক্ক: আর তাদের মাঝে সত্যের সঙ্গে ফয়সালা করা হলো। বাক্যটি ৩৯:৬৯ আয়াতের কথাই আবার বলে। ‘তাদের’ বলতে কারা, তা নিয়ে তাফসীরকারদের মত ভিন্ন। ইবন কাসীর বলেন, সমস্ত সৃষ্টির মাঝে। সা'দী বলেন, সৃষ্টির আগের ও পরের সবার মাঝে। কুরতুবী ও বাগাভীর মতে, জান্নাতবাসী আর জাহান্নামবাসীর মাঝে। তাবারীর মতে, উপস্থিত করা নবীগণ, সাক্ষীগণ ও তাদের উম্মতের মাঝে, যাদের সমাবেশের কথা ৩৯:৬৯ আয়াতে এসেছে। কুরতুবীও ‘বলা হয়’ দিয়ে এ মতটি এনেছেন। মতগুলো পাশাপাশি থাকে, আয়াত নিজে এদের কোনোটিকে বেছে নেয় না।"
+          },
+          {
+            "en": "What the judgement does is told in plain terms. At-Tabari and al-Muyassar both say Allah settled the people of faith in Paradise and the people of disbelief in the Fire; at-Tabari specifies faith in Allah and in what His messengers brought. As-Sa'di explains bil-haqq as a truth with no ambiguity in it, which even the party it goes against does not deny. Ibn Kathir's three verbs make the same point: the case separated, the matter decided, the verdict given with justice. The verse records no debate still running, only a decision with nothing left open.",
+            "bn": "ফয়সালার ফল সোজা কথায় বলা আছে। তাবারী ও মুয়াসসার দুজনেই বলেন, আল্লাহ ঈমানদারদের জান্নাতে আর কুফরকারীদের জাহান্নামে থাকার জায়গা দিলেন। তাবারী স্পষ্ট করেন, ঈমান মানে আল্লাহর উপর আর তাঁর রাসূলরা যা এনেছেন তার উপর ঈমান। সা'দী বিল-হাক্ক-এর ব্যাখ্যা দেন এভাবে: এমন সত্য, যাতে কোনো অস্পষ্টতা নেই, আর রায় যার বিরুদ্ধে যায় সেও তা অস্বীকার করে না। ইবন কাসীরের তিনটি ক্রিয়াও একই কথা বলে: মামলার নিষ্পত্তি, বিষয়ের ফয়সালা, ন্যায়ের সঙ্গে রায়। আয়াত তাই কোনো চলমান বিতর্কের খবর দেয় না। খবর দেয় এমন এক সিদ্ধান্তের, যার কিছুই আর খোলা নেই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes the judgement between the people of Paradise and the people of the Fire on that Day, given by Allah alone. It licenses nothing against any living person or community, and it hands no reader a verdict to pass on a neighbour, a rival or a nation. What it gives the reader is a question about the reader's own record, while that record can still be added to.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেই দিনে জান্নাতবাসী ও জাহান্নামবাসীর মাঝে বিচারের বর্ণনা দেয়, আর সে বিচার করেন কেবল আল্লাহ। জীবিত কোনো মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো জাতির উপর রায় ঘোষণার ভার কোনো পাঠকের হাতে তুলে দেয় না। পাঠককে সে দেয় কেবল একটি প্রশ্ন, তার নিজের আমলনামা নিয়ে, যতক্ষণ সেখানে কিছু যোগ করার সময় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Praise With No Speaker",
+          "bn": "বক্তার নাম ছাড়া প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Wa qila al-hamdu lillahi rabbi al-'alamin: and it was said, praise belongs to Allah, Lord of the worlds. The verb is passive and the sayer is not named, and Ibn Kathir builds on exactly that. The saying, he notes, is not ascribed to any speaker but left open, which shows that all creatures bore witness to Him with praise. In his words the whole of existence spoke it, what has speech and the dumb beasts alike, praising Allah for His judgement and His justice. As-Sa'di reads the silence the same way: the sayer goes unmentioned to show that all creation spoke the praise of their Lord and His wisdom.",
+            "bn": "ওয়া কীলাল হামদু লিল্লাহি রাব্বিল আলামীন: আর বলা হলো, সব প্রশংসা আল্লাহর, যিনি সারা জগতের রব। ক্রিয়াটি কর্মবাচ্যে, বক্তার নাম নেই। ইবন কাসীর ঠিক এখান থেকেই কথা শুরু করেন। তিনি বলেন, কথাটি কোনো বক্তার দিকে সম্পৃক্ত করা হয়নি, খোলা রাখা হয়েছে। এতে বোঝা যায়, সমস্ত সৃষ্টি তাঁর প্রশংসার সাক্ষ্য দিয়েছে। তাঁর ভাষায়, গোটা সৃষ্টিজগৎ কথাটি উচ্চারণ করেছে, যাদের বাকশক্তি আছে তারাও, বাকহীন পশুরাও। সবাই আল্লাহর ফয়সালা ও ন্যায়ের জন্য তাঁর প্রশংসা করেছে। সা'দীও নীরবতাটিকে একইভাবে পড়েন: বক্তার উল্লেখ নেই, যাতে বোঝা যায় সব সৃষ্টি তাদের রবের প্রশংসা আর তাঁর প্রজ্ঞার কথা উচ্চারণ করেছে।"
+          },
+          {
+            "en": "Others name a speaker. Al-Qurtubi says the believers say it: praise to Allah for the favours and kindness He rewarded us with, and for helping us against those who wronged us. Al-Baghawi says the people of Paradise say it, in thanks to Allah, when His promise to them has been fulfilled. Al-Qurtubi also records, under it is said, that the words are the angels', and on that view their praise is for His justice and His decree. At-Tabari names no sayer: in his gloss the close of the judgement was sealed with thanks to Him who began their creation. These are the sides, and the verse leaves its sayer unnamed.",
+            "bn": "অন্যরা বক্তার নাম বলেন। কুরতুবীর মতে কথাটি বলবে মুমিনরা: সব প্রশংসা আল্লাহর, তিনি প্রতিদান হিসেবে আমাদের যে নিয়ামত ও অনুগ্রহ দিয়েছেন তার জন্য, আর যারা আমাদের উপর জুলুম করেছিল তাদের বিরুদ্ধে আমাদের সাহায্য করার জন্য। বাগাভীর মতে বলবে জান্নাতবাসীরা, আল্লাহর শোকর হিসেবে, যখন তাদের সঙ্গে করা তাঁর ওয়াদা পূর্ণ হলো। কুরতুবী ‘বলা হয়’ দিয়ে আরেকটি মতও আনেন: কথাটি ফেরেশতাদের। সে হিসেবে তাদের প্রশংসা তাঁর ন্যায় ও ফয়সালার জন্য। তাবারী কোনো বক্তার নাম বলেন না। তাঁর ব্যাখ্যায় বিচারের সমাপ্তি টানা হলো তাঁর শোকর দিয়ে, যিনি তাদের সৃষ্টির সূচনা করেছিলেন। মতগুলো এই, আর আয়াত বক্তাকে নামহীনই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favour Praised, Justice Praised",
+          "bn": "অনুগ্রহের প্রশংসা, ন্যায়ের প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar and as-Sa'di use the same pair of phrases for what this praise holds. It is said over what Allah decreed between the people of Paradise and the people of the Fire, and it is two praises at once: a praise of grace and favour, and a praise of justice and wisdom. At-Tabari's gloss reaches as wide: thanks to Him who began their creation, to whom divinity belongs, and who owns all that is in the heavens and the earth, angels, jinn, humans and every other kind of creature.",
+            "bn": "এই প্রশংসার ভেতরে কী আছে, তা বলতে মুয়াসসার ও সা'দী একই জোড়া কথা ব্যবহার করেন। জান্নাতবাসী ও জাহান্নামবাসীর ব্যাপারে আল্লাহ যে ফয়সালা দিলেন, তার উপর কথাটি বলা হয়। আর তা একসঙ্গে দুই প্রশংসা: অনুগ্রহ ও কল্যাণের প্রশংসা, আর ন্যায় ও প্রজ্ঞার প্রশংসা। তাবারীর ব্যাখ্যাও ততটাই বিস্তৃত: শোকর তাঁর, যিনি তাদের সৃষ্টির সূচনা করেছেন, উপাস্য হওয়ার অধিকার যাঁর, আর আসমান-জমিনের সব সৃষ্টি যাঁর মালিকানায়, ফেরেশতা, জিন, মানুষ আর বাকি সব রকমের সৃষ্টি।"
+          },
+          {
+            "en": "Read beside the two crowds of 39:71 to 39:73, the pair falls naturally on the two outcomes: favour toward those admitted, justice toward those condemned. The second praise is the harder to say. People praise readily when an outcome goes their way. To praise a verdict because it is just, whoever it falls on, is to trust the Judge above our own wishes. A believer can practise that now: thanking Allah in ease, and, in a loss or a ruling that goes against us, still saying that He is just and wise.",
+            "bn": "৩৯:৭১ থেকে ৩৯:৭৩ আয়াতের দুই দলের পাশে রেখে পড়লে জোড়াটি স্বাভাবিকভাবেই দুই পরিণতির উপর বসে যায়: যাদের ভেতরে নেওয়া হলো তাদের প্রতি অনুগ্রহ, যাদের বিরুদ্ধে রায় গেল তাদের প্রতি ন্যায়। দ্বিতীয় প্রশংসাটিই বলা কঠিন। ফল নিজের পক্ষে গেলে মানুষ সহজেই প্রশংসা করে। কিন্তু রায় ন্যায্য বলে তার প্রশংসা করা, সে রায় যার উপরই পড়ুক, মানে নিজের ইচ্ছার চেয়ে বিচারকের উপর বেশি ভরসা রাখা। মুমিন এখনই এর অনুশীলন করতে পারেন। সুখের দিনে আল্লাহর শোকর করুন। আর ক্ষতি হলে বা কোনো রায় নিজের বিরুদ্ধে গেলেও বলুন, তিনি ন্যায়পরায়ণ, তিনি প্রজ্ঞাময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Opened and Closed With Praise",
+          "bn": "প্রশংসায় শুরু, প্রশংসায় শেষ"
+        },
+        "p": [
+          {
+            "en": "Qatada's remark on this verse is carried by at-Tabari, Ibn Kathir and al-Qurtubi. Allah opened the beginning of creation with praise, saying al-hamdu lillahi alladhi khalaqa as-samawati wa al-ard, praise belongs to Allah who created the heavens and the earth (6:1), and He closed it with praise, saying: and judgement was given between them with truth, and it was said, praise belongs to Allah, Lord of the worlds. On this reading, the story of creation has praise at both ends.",
+            "bn": "এ আয়াত নিয়ে কাতাদার একটি মন্তব্য তাবারী, ইবন কাসীর ও কুরতুবী তিনজনেই এনেছেন। আল্লাহ সৃষ্টির সূচনা করেছেন প্রশংসা দিয়ে: আলহামদু লিল্লাহিল্লাযী খালাকাস সামাওয়াতি ওয়াল আরদ, সব প্রশংসা আল্লাহর, যিনি আসমান ও জমিন সৃষ্টি করেছেন (৬:১)। আর শেষও করেছেন প্রশংসা দিয়ে: আর তাদের মাঝে সত্যের সঙ্গে ফয়সালা করা হলো, আর বলা হলো, সব প্রশংসা আল্লাহর, যিনি সারা জগতের রব। এ পাঠ অনুযায়ী সৃষ্টির কাহিনির দুই প্রান্তেই প্রশংসা।"
+          },
+          {
+            "en": "On narrations: none of the commentaries fetched for this verse attaches a sound hadith to it. Al-Qurtubi closes his commentary on the surah with a report from Ibn 'Umar (RA) concerning the Prophet ﷺ and the end of this surah. He introduces it only with it is narrated, names no collection and gives no grading, so it is mentioned here and nothing is built on it.",
+            "bn": "বর্ণনার কথা: এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। কুরতুবী সূরার তাফসীর শেষ করেন ইবন উমর (রাঃ) থেকে একটি বর্ণনা দিয়ে, যা নবী ﷺ ও এ সূরার শেষাংশ বিষয়ে। তিনি তা আনেন কেবল ‘বর্ণিত আছে’ বলে, কোনো হাদীসগ্রন্থের নাম বলেন না, মানও জানান না। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "In al-Qurtubi's text, Qatada's words are followed by a conclusion: following that example is binding, by opening every matter with His praise and closing it with His praise. Two of the commentators close their work on the surah in that spirit. As-Sa'di ends his commentary on the surah with the words by the praise of Allah and His help, and Ibn Kathir ends his with and to Allah belongs praise. A reader can carry the same habit into a day, a meal, a piece of work or a lesson, and so practise now the words that will close that Day.",
+            "bn": "কুরতুবীর লেখায় কাতাদার কথার পরেই একটি সিদ্ধান্ত আসে: এই আদর্শ মেনে চলা জরুরি, অর্থাৎ প্রতিটি কাজ শুরু করা তাঁর প্রশংসা দিয়ে, শেষ করাও তাঁর প্রশংসা দিয়ে। দুজন তাফসীরকার এ সূরার তাফসীর সেই ভাবেই শেষ করেছেন। সা'দী সূরার তাফসীর শেষ করেন এ কথায়: আল্লাহর প্রশংসা ও তাঁর সাহায্যে সমাপ্ত। ইবন কাসীর শেষ করেন: আর প্রশংসা আল্লাহরই। পাঠকও এ অভ্যাস নিজের দিন, খাবার, কাজ বা পড়াশোনায় নিয়ে আসতে পারেন। তাহলে যে কথায় সেই দিনের সমাপ্তি হবে, তার অনুশীলন আজই শুরু হয়ে যায়।"
+          }
+        ]
+      }
+    ]
   }
 });

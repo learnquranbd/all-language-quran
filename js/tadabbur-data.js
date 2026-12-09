@@ -52729,6 +52729,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The return a soul will beg for on seeing the punishment is the life you have now: spend it doing good and obeying your Lord while it is still yours.",
     "lessonBn": "শাস্তি দেখে মানুষ যে ফেরার জন্য কাকুতি করবে, সেটাই আপনার আজকের জীবন। জীবনটা যতক্ষণ আপনার হাতে, ততক্ষণ তা ভালো কাজে আর রবের আনুগত্যে খরচ করুন।"
+  },
+  "39:75": {
+    "reflectionEn": "This is the surah's last scene. Two crowds have been driven to two sets of gates, and both have gone in. Now the angels stand ringed round the Throne, glorifying their Lord with His praise. The judgement has been given with truth, and a sentence is spoken without its speaker being named: praise belongs to Allah, Lord of the worlds. It is said over both outcomes, over the favour shown to some and the justice done to others, and nothing is left to dispute. That praise will be spoken whether I join it or not. Can I say it now, on ordinary days, before anything about me is settled? Do I open and close my work with it, or praise Him only when things go my way?",
+    "reflectionBn": "সূরার শেষ দৃশ্য এটি। দুই দলকে দুই দরজার দিকে হাঁকিয়ে নেওয়া হয়েছে, দুই দলই ভেতরে চলে গেছে। এখন ফেরেশতারা আরশ ঘিরে দাঁড়িয়ে, প্রশংসার সঙ্গে তাদের রবের পবিত্রতা ঘোষণা করছে। বিচার হয়ে গেছে সত্যের সঙ্গে। তারপর একটি কথা উচ্চারিত হয়, কিন্তু কে বলল তা জানানো হয় না: সব প্রশংসা আল্লাহর, যিনি সারা জগতের রব। কথাটা বলা হয় দুই পরিণতির উপরেই। কারও প্রতি অনুগ্রহ, কারও প্রতি ন্যায়বিচার, আর তর্ক করার মতো কিছুই বাকি থাকে না। আমি যোগ দিই বা না দিই, এই প্রশংসা সেদিন উচ্চারিত হবেই। আমার নিজের ব্যাপারে কিছু চূড়ান্ত হওয়ার আগেই, এই সাধারণ দিনগুলোতে, আমি কি কথাটা বলতে পারি? আমি কি নিজের কাজ এ দিয়েই শুরু করি আর এ দিয়েই শেষ করি, নাকি তাঁর প্রশংসা করি কেবল তখন, যখন সবকিছু আমার মনমতো হয়?",
+    "pointsEn": [
+      "When did I last begin a piece of work with Allah's praise, and close it the same way?",
+      "Do I praise Allah only for what pleases me, or can I also praise Him as just when an outcome is not the one I wanted?",
+      "If I pictured the angels ringed round the Throne, glorifying Him, which of my careless words about Allah would I want to take back?",
+      "Which wrong between me and someone else am I leaving for that Day to settle, when I could put it right now?",
+      "Which act of worship do I carry today only as a duty, and what would help it become something I take delight in?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো কাজ আল্লাহর প্রশংসা দিয়ে শুরু করেছি, আর একইভাবে শেষ করেছি?",
+      "আমি কি আল্লাহর প্রশংসা করি কেবল যা আমার ভালো লাগে তার জন্য? নাকি ফলাফল মনমতো না হলেও তাঁকে ন্যায়বিচারক বলে প্রশংসা করতে পারি?",
+      "আরশ ঘিরে ফেরেশতারা তাঁর পবিত্রতা ঘোষণা করছে, এই ছবিটা মনে আনলে আল্লাহকে নিয়ে বলা আমার কোন বেখেয়াল কথাগুলো ফিরিয়ে নিতে ইচ্ছে করবে?",
+      "অন্য কারও সঙ্গে আমার কোন অন্যায়ের হিসাব আমি সেই দিনের মীমাংসার জন্য ফেলে রাখছি, অথচ আজই তা মিটিয়ে নেওয়া যায়?",
+      "কোন ইবাদত আজ আমি কেবল দায় হিসেবে বয়ে বেড়াই? কী করলে সেটা আমার কাছে আনন্দের জিনিস হয়ে উঠবে?"
+    ],
+    "lessonEn": "Live now in the praise that closes the Day of Judgement: begin and end your affairs with Allah's praise, and praise Him for His justice as well as His favour.",
+    "lessonBn": "বিচারদিবস যে প্রশংসায় শেষ হয়, আজই তার মধ্যে বাঁচুন: নিজের কাজ আল্লাহর প্রশংসা দিয়ে শুরু করুন ও শেষ করুন, আর তাঁর অনুগ্রহের মতো তাঁর ন্যায়বিচারের জন্যও তাঁর প্রশংসা করুন।"
   }
 };
 
