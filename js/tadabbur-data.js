@@ -47533,6 +47533,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When an answer belongs to Allah alone, say 'Allah knows best' and leave it with Him. He sees and hears everything, and He is the only guardian you have.",
     "lessonBn": "যে উত্তর কেবল আল্লাহর কাছে, সেখানে 'আল্লাহই ভালো জানেন' বলে বিষয়টা তাঁর হাতেই ছেড়ে দিন। তিনি সবকিছু দেখেন ও শোনেন, আর তিনিই আপনার একমাত্র অভিভাবক।"
+  },
+  "18:47": {
+    "reflectionEn": "Mountains are the picture of permanence. People steer by them, shelter behind them and call a steady person as firm as a mountain. This verse sets them moving. With them go the trees, the walls and every hollow, until the earth lies open and nothing on it can screen anyone. Then comes the gathering, and its last words: not one of them left behind. No one is overlooked or forgotten in a far corner. Much of what I hide behind now works like a mountain: a reputation, a busy schedule, a crowd, the hope that no one is looking. On that Day I will stand on open ground before my Lord. What do I want to be carrying when every cover is gone?",
+    "reflectionBn": "পাহাড় মানেই স্থায়িত্বের ছবি। মানুষ পাহাড় দেখে পথ চেনে, পাহাড়ের আড়ালে আশ্রয় নেয়, অটল মানুষকে বলে পাহাড়ের মতো। এই আয়াত সেই পাহাড়কেই চালিয়ে দেয়। সঙ্গে চলে যায় গাছপালা, দেয়াল, সব খানাখন্দ। শেষে জমিন পড়ে থাকে খোলা, কাউকে আড়াল করার মতো কিছুই তাতে থাকে না। তারপর একত্র করা, আর আয়াতের শেষ কথা: তাদের একজনকেও বাদ দেওয়া হবে না। কেউ নজর এড়াবে না, দূরের কোনো কোণে কেউ হারিয়েও যাবে না। আজ আমি যার আড়ালে লুকাই, তার অনেকটাই আসলে পাহাড়ের মতো কাজ করে: সুনাম, ব্যস্ততা, ভিড়, আর এই আশা যে কেউ দেখছে না। সেদিন আমাকে খোলা মাঠে আমার রবের সামনে দাঁড়াতে হবে। সব আড়াল সরে গেলে আমি হাতে কী নিয়ে দাঁড়াতে চাই?",
+    "pointsEn": [
+      "What do I hide behind today, from others or from myself, that will not be standing on that Day?",
+      "If nothing in my life were screened from view, which habit would I most want to have changed first?",
+      "Do I treat what feels permanent to me, my home, my work, my health, as though it could never move?",
+      "When I feel unseen or forgotten, does it steady me that not one person will be left out of the gathering?",
+      "The verse states its ending plainly. What would I change this week if I took it as plainly?"
+    ],
+    "pointsBn": [
+      "আজ আমি কিসের আড়ালে লুকাই, অন্যের কাছ থেকে কিংবা নিজের কাছ থেকে, যা সেদিন আর দাঁড়িয়ে থাকবে না?",
+      "আমার জীবনের কিছুই যদি আড়ালে না থাকত, তবে কোন অভ্যাসটা সবার আগে বদলে ফেলতে চাইতাম?",
+      "যা আমার কাছে চিরস্থায়ী মনে হয়, আমার ঘর, কাজ, সুস্থতা, সেগুলোকে কি আমি এমনভাবে দেখি যেন এরা কখনো নড়বে না?",
+      "নিজেকে যখন অদেখা বা ভুলে যাওয়া মনে হয়, তখন কি এ কথায় মন স্থির হয় যে সেদিনের সমাবেশ থেকে একজন মানুষও বাদ পড়বে না?",
+      "আয়াতটি নিজের পরিণতির কথা সোজাসুজি বলে দিয়েছে। আমিও যদি কথাটা তেমন সোজাসুজি নিতাম, এ সপ্তাহে কী বদলাতাম?"
+    ],
+    "lessonEn": "On that Day nothing will screen you, not mountains, walls or crowds. Live now as one who will stand on open ground before his Lord, with no one left out.",
+    "lessonBn": "সেদিন পাহাড়, দেয়াল বা ভিড়, কিছুই আপনাকে আড়াল করবে না। এখনই এমনভাবে বাঁচুন, যেন আপনাকে খোলা মাঠে রবের সামনে দাঁড়াতে হবে, যেখানে কেউ বাদ পড়বে না।"
   }
 };
 

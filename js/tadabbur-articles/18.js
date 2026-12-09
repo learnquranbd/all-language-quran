@@ -3439,6 +3439,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Day Hung on Which Word",
+          "bn": "দিনটি কোন কথায় বাঁধা"
+        },
+        "p": [
+          {
+            "en": "Two likenesses have just been struck. In 18:45 the rain's green harvest dries into chaff that the winds carry off, and in 18:46 wealth and sons are weighed against the good deeds that endure. Now the passage turns to a Day. Wa yawma nusayyiru l-jibal: and the Day We set the mountains moving. Ibn Kathir opens by saying that Allah is telling of the terrors of the Day of Resurrection and the immense things that happen in it. As-Sa'di frames it almost the same way: a Day of terrors that unsettle and hardships that alarm.",
+            "bn": "এর আগেই দুটি উপমা দেওয়া হয়েছে। ১৮:৪৫ আয়াতে বৃষ্টিতে গজানো সবুজ ফসল শুকিয়ে খড়কুটো হয়, বাতাস তা উড়িয়ে নেয়। ১৮:৪৬ আয়াতে ধনসম্পদ আর সন্তানকে মাপা হয় স্থায়ী নেক আমলের পাশে রেখে। এবার আলোচনা এক দিনের দিকে ফেরে। ওয়া ইয়াওমা নুসাইয়িরুল জিবাল: আর যেদিন আমি পাহাড়গুলোকে চালিয়ে দেব। ইবন কাসীর শুরুতেই বলেন, আল্লাহ এখানে কিয়ামত দিবসের ভয়াবহতা আর সেদিনের বিরাট বিরাট ঘটনার খবর দিচ্ছেন। সা'দীর কথাও প্রায় একই রকম: সেদিনের আতঙ্ক মানুষকে অস্থির করে, আর তার কাঠিন্য ভয়ে কাঁপিয়ে দেয়।"
+          },
+          {
+            "en": "What does the opening and attach to? Al-Qurtubi reports that some grammarians joined it to the verse before, reading it as: the enduring good deeds are better with your Lord on the Day We set the mountains moving. He then quotes an-Nahhas: this is a mistake, because of the waw. The other view he gives supplies a verb, and remember the Day, and the Muyassar writes that verb into its gloss: mention to them the Day We remove the mountains from their places. Read this way, the verse is a scene set before its hearers, as the likeness in 18:45 was struck for them.",
+            "bn": "শুরুর 'ওয়া' (আর) শব্দটি কিসের সঙ্গে যুক্ত? কুরতুবী জানান, কোনো কোনো ব্যাকরণবিদ একে আগের আয়াতের সঙ্গে জুড়ে পড়েছেন। তাঁদের পাঠে অর্থ দাঁড়ায়: যেদিন আমি পাহাড় চালিয়ে দেব, সেদিন স্থায়ী নেক আমলই তোমার রবের কাছে উত্তম। এরপর তিনি নাহহাসের কথা আনেন: এ পাঠ ভুল, কারণ মাঝে 'ওয়া' আছে। কুরতুবীর দেওয়া অন্য মতে এখানে একটি ক্রিয়া উহ্য: আর সেই দিনকে স্মরণ কর। মুয়াসসার সেই ক্রিয়াটিই ব্যাখ্যায় লিখে দেয়: তাদের কাছে সেই দিনের কথা বল, যেদিন আমি পাহাড়গুলোকে নিজ নিজ জায়গা থেকে সরিয়ে দেব। এভাবে পড়লে আয়াতটি শ্রোতাদের সামনে মেলে ধরা এক দৃশ্য, যেমন ১৮:৪৫ আয়াতের উপমাটি তাদের জন্যই দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways to Recite Nusayyiru",
+          "bn": "নুসাইয়িরু পড়ার তিন ধারা"
+        },
+        "p": [
+          {
+            "en": "The first verb is recited in more than one way. Al-Baghawi reports that Ibn Kathir, Abu 'Amr and Ibn 'Amir read tusayyaru, passive, with the mountains as its subject: the Day the mountains are set moving. The Ibn Kathir here is the Qur'an reader of that name, not the commentator quoted elsewhere in this article. Al-Baghawi gives this reading's evidence as 81:3, wa idha l-jibalu suyyirat, and when the mountains are set moving. The rest, he says, read nusayyiru with the first-person nun, so that Allah names Himself as the one who moves them, and the mountains are its object.",
+            "bn": "আয়াতের প্রথম ক্রিয়াটি একাধিকভাবে পড়া হয়েছে। বাগাভী জানান, ইবন কাসীর, আবু আমর ও ইবন আমির পড়েছেন 'তুসাইয়ারু', যেখানে কে চালাবেন তা বলা হয়নি, শুধু পাহাড়ের কথা: যেদিন পাহাড়গুলোকে চালানো হবে। এখানকার ইবন কাসীর কুরআনের একজন কারী, এ লেখায় অন্যত্র যাঁর তাফসীর উদ্ধৃত হয়েছে সেই মুফাসসির নন। বাগাভী এ পাঠের দলিল দেন ৮১:৩ আয়াত থেকে: ওয়া ইযাল জিবালু সুইয়িরাত, আর যখন পাহাড়গুলোকে চালানো হবে। বাকিরা, তাঁর ভাষায়, পড়েছেন 'নুসাইয়িরু', 'নূন' দিয়ে, অর্থাৎ 'আমি চালাব'। এ পাঠে আল্লাহ নিজেই বলছেন, পাহাড়গুলোকে তিনি চালাবেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same passive reading and adds al-Hasan to those who recited it. He then records a third: Ibn Muhaysin and Mujahid read tasiru l-jibalu, from the simple verb sara, the mountains travel. For that reading he points to 52:10, wa tasiru l-jibalu sayra, and the mountains travel on. Al-Qurtubi also reports a choice. Abu 'Ubayd preferred the first reading, nusayyiru with the nun, because of the next clause, wa hasharnahum, and We gathered them, which speaks in the same first person. Al-Qurtubi records the choice and does not argue the other readings down.",
+            "bn": "কুরতুবীও 'তুসাইয়ারু' পাঠটি উল্লেখ করেন এবং এর পাঠকদের মধ্যে আল-হাসানের নাম যোগ করেন। তারপর তিনি তৃতীয় একটি পাঠ জানান। ইবন মুহাইসিন ও মুজাহিদ পড়েছেন 'তাসীরুল জিবালু', সাধারণ ক্রিয়া 'সারা' থেকে, অর্থাৎ পাহাড়গুলো চলবে। এ পাঠের সমর্থনে তিনি ৫২:১০ আয়াত দেখান: ওয়া তাসীরুল জিবালু সাইরা, আর পাহাড়গুলো চলতে থাকবে। কুরতুবী একটি পছন্দের কথাও জানান। আবু উবাইদ প্রথম পাঠ, 'নূন'-যুক্ত 'নুসাইয়িরু', বেছে নিয়েছিলেন। কারণ পরের বাক্যাংশ 'ওয়া হাশারনাহুম', আর আমি তাদের একত্র করলাম, সেখানেও আল্লাহ 'আমি' বলেই কথা বলছেন। কুরতুবী পছন্দটি লিখে রাখেন, অন্য পাঠগুলোকে খণ্ডন করেন না।"
+          },
+          {
+            "en": "So three pictures sit inside one word, each with its own echo elsewhere in the Qur'an. In one, Allah says We move them, and the next clause continues in that voice. In another, the mountains are moved and the mover goes unnamed, as in 81:3. In the third, the mountains themselves travel, as in 52:10. None of the commentators quoted here treats one as cancelling the others. Whichever is recited, the mountains do not stay where they stand, and the verse moves straight from them to the ground they leave behind.",
+            "bn": "এক শব্দের ভেতরে তাই তিনটি ছবি, আর প্রতিটির প্রতিধ্বনি কুরআনের অন্য কোথাও আছে। এক পাঠে আল্লাহ বলেন, আমি সেগুলোকে চালাব, আর পরের বাক্যও সেই সুরেই এগোয়। আরেক পাঠে পাহাড়কে চালানো হয়, চালনাকারীর নাম উহ্য থাকে, যেমন ৮১:৩ আয়াতে। তৃতীয় পাঠে পাহাড় নিজেই চলে, যেমন ৫২:১০ আয়াতে। এখানে উদ্ধৃত তাফসীরগুলোর কোনোটিই একটি পাঠ দিয়ে অন্যটিকে বাতিল করেনি। যে পাঠেই তিলাওয়াত হোক, পাহাড় নিজের জায়গায় থাকে না। আর আয়াত সেখান থেকে সোজা চলে যায় পাহাড়ের ছেড়ে যাওয়া জমিনের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Clouds, Wool, Then Dust",
+          "bn": "মেঘের মতো, পশমের মতো, শেষে ধুলো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the moving mountains through other verses. In 52:9 and 52:10 the sky sways and the mountains travel, which he glosses as leaving their places and passing away. In 27:88 you see them and think them fixed, while they pass as clouds pass. In 101:5 they become like carded wool. Then 20:105 to 20:107: My Lord will blast them away, and leave the ground a level plain, with no crookedness and no rise in it. He reads that as the mountains going, the ground levelling out, and the earth left a single smooth surface, with neither valley nor mountain.",
+            "bn": "পাহাড় চলার কথা ইবন কাসীর ব্যাখ্যা করেন কুরআনের অন্য আয়াত দিয়ে। ৫২:৯ ও ৫২:১০ আয়াতে আকাশ দুলবে আর পাহাড় চলবে। তাঁর ব্যাখ্যায় এর মানে, পাহাড় নিজের জায়গা ছেড়ে চলে যাবে, মিলিয়ে যাবে। ২৭:৮৮ আয়াতে আপনি পাহাড় দেখে ভাববেন সেগুলো স্থির, অথচ সেগুলো মেঘের মতো ভেসে চলছে। ১০১:৫ আয়াতে পাহাড় হবে ধুনা পশমের মতো। তারপর ২০:১০৫ থেকে ২০:১০৭: আমার রব সেগুলোকে চূর্ণ করে উড়িয়ে দেবেন, জমিনকে করে রাখবেন সমতল ময়দান, যেখানে কোনো বাঁক বা উঁচু-নিচু দেখা যাবে না। ইবন কাসীর বলেন, পাহাড় চলে যাবে, ভূমি সমান হয়ে যাবে, পৃথিবী থাকবে এক মসৃণ সমতল, না উপত্যকা, না পাহাড়।"
+          },
+          {
+            "en": "At-Tabari puts it in three verbs: We move the mountains off the earth, crumble them, and make them haba'an munbaththa, scattered dust. Al-Qurtubi gives two stages. First Allah removes them from their places on the face of the earth and drives them as clouds are driven, citing 27:88. Then they are broken and fall back to the earth, as 56:5 and 56:6 say: the mountains crumbled to powder and became scattered dust. Al-Baghawi defines the verb itself plainly: tasyir of the mountains is moving them from place to place.",
+            "bn": "তাবারী কথাটি বলেন তিনটি ক্রিয়ায়: আমি পাহাড়গুলোকে জমিন থেকে সরিয়ে নেব, গুঁড়িয়ে দেব, আর বানিয়ে দেব 'হাবাআন মুমবাসসা', বিক্ষিপ্ত ধুলো। কুরতুবী দুটি ধাপ দেখান। প্রথমে আল্লাহ পাহাড়গুলোকে পৃথিবীর বুকে তাদের জায়গা থেকে সরিয়ে দেবেন, মেঘ যেমন চালানো হয় তেমনি চালাবেন। এখানে তিনি ২৭:৮৮ আয়াত উদ্ধৃত করেন। তারপর সেগুলো ভেঙে আবার জমিনে ঝরে পড়বে, যেমন ৫৬:৫ ও ৫৬:৬ আয়াতে আছে: পাহাড় চূর্ণবিচূর্ণ হয়ে বিক্ষিপ্ত ধুলোয় পরিণত হবে। বাগাভী ক্রিয়াটির সোজা সংজ্ঞা দেন: পাহাড়ের 'তাসয়ীর' মানে সেগুলোকে এক জায়গা থেকে আরেক জায়গায় সরিয়ে নেওয়া।"
+          },
+          {
+            "en": "As-Sa'di lays the stages out in order. Allah removes the mountains from their places and makes them heaps of sand, then like carded wool, then they dwindle and fade away and become scattered dust. The earth then stands out and becomes a level plain with no crookedness and no rise in it, the wording of 20:106 and 20:107. The commentators order the images differently, but all end in the same place: the most fixed thing on earth is gone, and the ground lies flat.",
+            "bn": "সা'দী ধাপগুলো সাজিয়ে দেন ক্রমানুসারে। আল্লাহ পাহাড়গুলোকে তাদের জায়গা থেকে সরিয়ে বালির স্তূপ বানাবেন। তারপর সেগুলো হবে ধুনা পশমের মতো। তারপর ক্ষয়ে ক্ষয়ে মিলিয়ে যাবে, হয়ে যাবে বিক্ষিপ্ত ধুলো। এরপর জমিন বেরিয়ে আসবে এক সমতল ময়দান হয়ে, যেখানে কোনো বাঁক নেই, উঁচু-নিচু নেই। এ শব্দগুলো ২০:১০৬ ও ২০:১০৭ আয়াতের। তাফসীরকারেরা ছবিগুলো সাজিয়েছেন ভিন্ন ভিন্নভাবে। তবু সবগুলো গিয়ে থামে একই জায়গায়: পৃথিবীর সবচেয়ে অটল জিনিসটি আর নেই, জমিন পড়ে আছে সমান হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Cover, No Hollow",
+          "bn": "না আড়াল, না গর্ত"
+        },
+        "p": [
+          {
+            "en": "Wa tara l-arda barizah: and you see the earth barizah. At-Tabari defines it as visible, and explains: its appearing to the eyes of those who look, with nothing to screen it, no mountain and no tree, is its buruz. He says a group of the people of interpretation said much the same. From Mujahid, by two routes, he gives: no cover on it and no hollow, no building and no stone. From Qatadah: there is no building on it and no tree. Ibn Kathir gives no cover and no hollow from both men, and no building and no tree from Qatadah.",
+            "bn": "ওয়া তারাল আরদা বারিযাহ: আর তুমি জমিনকে দেখবে 'বারিযাহ'। তাবারী এর অর্থ করেন দৃশ্যমান, আর ব্যাখ্যা দেন: যারা তাকায় তাদের চোখের সামনে জমিন খোলা পড়ে থাকবে, পাহাড় বা গাছ, কিছুই তাকে আড়াল করবে না। এটাই তার 'বুরূয'। তিনি বলেন, তাফসীরকারদের একটি দল প্রায় একই কথা বলেছেন। মুজাহিদ থেকে দুটি সূত্রে তিনি আনেন: তাতে কোনো আড়াল নেই, কোনো গর্ত নেই, কোনো দালান নেই, কোনো পাথর নেই। কাতাদা থেকে আনেন: তার উপর না কোনো দালান থাকবে, না গাছ। ইবন কাসীর 'আড়াল নেই, গর্ত নেই' কথাটি আনেন দুজনের নামেই, আর 'দালান নেই, গাছ নেই' কাতাদার নামে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same meaning and says why: its fruits have been uprooted, its mountains torn out and its buildings pulled down, so it lies exposed. He adds that this is the position of the people of tafsir. Al-Baghawi lists what is missing as tree, mountain and plant, and points to 20:107, where no crookedness or rise is seen. The Muyassar names the missing cover differently: nothing remains on the earth to screen it of the created things that used to stand on it. Each list is short, and each ends with the same open ground.",
+            "bn": "কুরতুবীও একই অর্থ দেন, সঙ্গে কারণটাও বলেন: জমিনের ফলমূল উপড়ে ফেলা হয়েছে, পাহাড় তুলে নেওয়া হয়েছে, দালানকোঠা ভেঙে ফেলা হয়েছে, তাই তা খোলা পড়ে আছে। তিনি যোগ করেন, তাফসীরকারদের মত এটাই। বাগাভী যা নেই তার তালিকা দেন: গাছ, পাহাড় আর উদ্ভিদ। সঙ্গে দেখান ২০:১০৭ আয়াত, যেখানে কোনো বাঁক বা উঁচু-নিচু চোখে পড়বে না। মুয়াসসার আড়ালের কথাটা বলে অন্যভাবে: জমিনের উপর যেসব সৃষ্টি দাঁড়িয়ে ছিল, তার কিছুই আর তাকে ঢেকে রাখবে না। প্রতিটি তালিকা ছোট, আর প্রতিটি শেষ হয় একই খোলা মাঠে।"
+          },
+          {
+            "en": "Ibn Kathir turns from the ground to the people on it. Barizah, he says, means plain and open, with no landmark for anyone and no place to hide anyone. Rather, all of creation stands out in the open before their Lord, and nothing of them is hidden from Him. With mountains, trees and walls gone, there is no direction to run in and no place out of view.",
+            "bn": "ইবন কাসীর জমিন থেকে দৃষ্টি ফেরান তার উপরের মানুষের দিকে। তাঁর ব্যাখ্যায় 'বারিযাহ' মানে খোলা ও প্রকাশ্য। সেখানে কারও জন্য কোনো চিহ্ন নেই, কাউকে আড়াল করার কোনো জায়গা নেই। বরং গোটা সৃষ্টি তাদের রবের সামনে খোলা ময়দানে দাঁড়িয়ে, তাদের কিছুই তাঁর কাছে গোপন নয়। পাহাড়, গাছ, দেয়াল যখন নেই, তখন পালানোর কোনো দিক থাকে না, লুকানোর কোনো জায়গাও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Inside Brought Out",
+          "bn": "ভেতরের সব বাইরে"
+        },
+        "p": [
+          {
+            "en": "A second reading of barizah looks below the surface rather than across it. Al-Qurtubi gives it with the words it is said: what is in the earth comes out, its treasures and its dead, as in 84:4, and it casts out what is within it and is emptied, and 99:2, and the earth brings out its burdens. He names this as the view of 'Ata'. Al-Baghawi reports 'Ata' too: it is the coming out of what lies inside the earth, the dead and others, so that you see its inside on its outside.",
+            "bn": "'বারিযাহ'র দ্বিতীয় একটি ব্যাখ্যা জমিনের উপরিভাগ নয়, তার ভেতরের দিকে তাকায়। কুরতুবী 'বলা হয়' বলে এটি উল্লেখ করেন: জমিনের ভেতরে যা আছে তা বেরিয়ে আসবে, তার গুপ্তধন আর তার মৃতেরা। এর পক্ষে তিনি দেখান ৮৪:৪ আয়াত, আর জমিন তার ভেতরের সবকিছু বাইরে ফেলে দিয়ে খালি হয়ে যাবে, এবং ৯৯:২ আয়াত, আর জমিন তার ভার বের করে দেবে। তিনি জানান, এটি আতার মত। বাগাভীও আতার কথা আনেন: এ হলো জমিনের ভেতরে থাকা মৃত ও অন্য সবকিছুর বেরিয়ে আসা, ফলে তুমি জমিনের ভেতরটা তার বাইরে দেখতে পাবে।"
+          },
+          {
+            "en": "At-Tabari has a related report, also introduced with it is said: the earth is barizah in that its people, who were in its belly, are now exposed on its back. So the commentators keep two meanings. The first, which al-Qurtubi calls the position of the people of tafsir, is a surface stripped of everything that screened it. The second, from 'Ata' and the report in at-Tabari, is a depth that gives back what it held. None of the commentators quoted here argues against either meaning, and this article leaves both standing.",
+            "bn": "তাবারীতেও কাছাকাছি একটি বর্ণনা আছে, সেটিও 'বলা হয়' দিয়ে শুরু: জমিন 'বারিযাহ' এই অর্থে যে তার অধিবাসীরা, যারা তার পেটের ভেতরে ছিল, এখন তার পিঠের উপর খোলা পড়ে আছে। তাফসীরকারেরা তাই দুটি অর্থই রাখেন। প্রথমটিকে কুরতুবী তাফসীরকারদের মত বলেছেন: জমিনের উপরিভাগ, যা থেকে সব আড়াল সরিয়ে নেওয়া হয়েছে। দ্বিতীয়টি আতার এবং তাবারীর ওই বর্ণনার: জমিনের গভীর, যা নিজের ভেতরে রাখা সবকিছু ফিরিয়ে দেয়। এখানে উদ্ধৃত তাফসীরগুলোর কোনোটিই কোনো অর্থের বিরুদ্ধে যুক্তি দেয়নি, এ লেখাও দুটিকেই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered From Deserts and Seabeds",
+          "bn": "মরুভূমি ও সাগরতল থেকে একত্র"
+        },
+        "p": [
+          {
+            "en": "Wa hasharnahum: and We gathered them. At-Tabari says: We gathered them to the place where the reckoning is held. Al-Qurtubi says to the standing-place, al-Baghawi to the standing-place and the reckoning, all together, and the Muyassar, the first and the last, for the standing of the reckoning. Ibn Kathir names the range: the first of them and the last, with none left, young or old. He sets beside it 56:49 and 56:50, and 11:103, a Day for which mankind is gathered.",
+            "bn": "ওয়া হাশারনাহুম: আর আমি তাদের একত্র করলাম। তাবারী বলেন: আমি তাদের জড়ো করলাম সেই জায়গায়, যেখানে হিসাব হবে। কুরতুবী বলেন, দাঁড়ানোর ময়দানে। বাগাভী বলেন, সবাইকে একসঙ্গে দাঁড়ানোর ময়দানে ও হিসাবের জন্য। মুয়াসসার বলে, আগের ও পরের সবাইকে, হিসাবের জন্য দাঁড়ানোর ময়দানে। ইবন কাসীর জানান কারা: তাদের প্রথম জন থেকে শেষ জন পর্যন্ত, ছোট বা বড় কেউ বাদ যাবে না। এর পাশে তিনি রাখেন ৫৬:৪৯ ও ৫৬:৫০ আয়াত, আর ১১:১০৩ আয়াত, যেদিনের জন্য সব মানুষকে একত্র করা হবে।"
+          },
+          {
+            "en": "Al-Qurtubi widens the circle: their righteous and their wicked, their jinn and their humans. As-Sa'di describes where they come from. Allah gathers all of creation on that levelled earth, leaving none of them, the first and the last, from the depths of the open deserts and the beds of the seas. He gathers them after they had been scattered and restores them, after they had been torn apart, as a new creation. At-Tabari puts the same in a single clause: We left none of them beneath the earth. Whatever had become of a body, no one is left out.",
+            "bn": "কুরতুবী পরিধিটা আরও বড় করেন: তাদের নেককার ও বদকার, তাদের জিন ও মানুষ, সবাই। সা'দী বলেন, তারা আসবে কোথা থেকে। আল্লাহ সেই সমতল জমিনে গোটা সৃষ্টিকে একত্র করবেন, কাউকে বাদ দেবেন না। আগের ও পরের সবাইকে আনবেন বিস্তীর্ণ মরুভূমির গভীর থেকে, সাগরের তলদেশ থেকে। ছড়িয়ে-ছিটিয়ে যাওয়ার পর তিনি তাদের জড়ো করবেন। ছিন্নভিন্ন হয়ে যাওয়ার পর তাদের ফিরিয়ে আনবেন নতুন সৃষ্টি হিসেবে। তাবারী একই কথা বলেন এক বাক্যে: তাদের কাউকে আমি মাটির নিচে রেখে দিইনি। শরীরের যা-ই হয়ে থাকুক, কেউ বাদ পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pools, Braids and Broken Faith",
+          "bn": "জলাশয়, বেণি আর ভাঙা কথা"
+        },
+        "p": [
+          {
+            "en": "Fa-lam nughadir minhum ahada: and We did not leave out a single one of them. At-Tabari glosses nughadir as we did not leave, we did not keep back. He notes that Arabs say both ma ghadartu min al-qawmi ahadan and ma aghdartu, I left none of the people behind, and cites a line of rajaz verse that uses the second form. Al-Qurtubi gives the same sense, ghadartu kadha, I left it, and supports it with a line of 'Antara's poetry in which a fallen fighter is left lying in the dust.",
+            "bn": "ফালাম নুগাদির মিনহুম আহাদা: আর তাদের একজনকেও আমি বাদ রাখিনি। তাবারী 'নুগাদির'-এর অর্থ করেন: আমি ছেড়ে দিইনি, কাউকে রেখে দিইনি। তিনি জানান, আরবরা দুভাবেই বলে, 'মা গাদারতু মিনাল কাওমি আহাদান' আর 'মা আগদারতু', অর্থাৎ দলের কাউকে আমি পেছনে ফেলে আসিনি। দ্বিতীয় রূপের প্রমাণে তিনি রাজায ছন্দের একটি পঙক্তি উদ্ধৃত করেন। কুরতুবীও একই অর্থ দেন, 'গাদারতু কাযা', আমি এটা ছেড়ে এসেছি। সমর্থনে আনেন আনতারার কবিতার একটি পঙক্তি, যেখানে এক পড়ে যাওয়া যোদ্ধাকে ধুলোয় পড়ে থাকা অবস্থায় ফেলে আসা হয়।"
+          },
+          {
+            "en": "Then al-Qurtubi traces the root through ordinary words. Mughadarah is leaving. Ghadr, treachery, comes from it, because it leaves off keeping faith. A ghadir, a pool of water, is so called because the water went on and left it behind. A woman's ghada'ir, her braids, take the name because she places them behind her. Each pictures something left behind; on that Day, no one is. The same verb returns two verses later, in 18:49, where the record leaves nothing small or great.",
+            "bn": "এরপর কুরতুবী ধাতুটিকে অনুসরণ করেন রোজকার কয়েকটি শব্দের ভেতর দিয়ে। 'মুগাদারা' মানে ছেড়ে যাওয়া। 'গাদর', অর্থাৎ বিশ্বাসঘাতকতা, এসেছে এখান থেকেই, কারণ তা কথা রাখা ছেড়ে দেয়। পানির জলাশয়কে 'গাদীর' বলা হয়, কারণ পানি চলে গিয়ে তাকে পেছনে ফেলে গেছে। নারীর বেণিকে বলা হয় 'গাদাইর', কারণ সে তা পেছনে রাখে। প্রতিটি শব্দে পেছনে কিছু ফেলে যাওয়ার ছবি। অথচ সেদিন কেউ পেছনে পড়ে থাকবে না। একই ক্রিয়া দুই আয়াত পরে, ১৮:৪৯ আয়াতে, আবার আসে, যেখানে আমলনামা ছোট-বড় কিছুই বাদ রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Open Ground Before the Rows",
+          "bn": "সারির আগে খোলা মাঠ"
+        },
+        "p": [
+          {
+            "en": "The verse is the first step of a scene that the next ones complete. In 18:48 the gathered are set before their Lord in rows, and in 18:49 the record is laid down; each is a verse of its own and is only pointed to here. None of the tafsir texts consulted for this verse attaches a hadith to it, so it is read through the Qur'an's own parallels, as Ibn Kathir reads it. It describes all of creation, the first and the last, and singles out no people or place in this world.",
+            "bn": "আয়াতটি একটি দৃশ্যের প্রথম ধাপ, পরের আয়াতগুলো দৃশ্যটি পূর্ণ করে। ১৮:৪৮ আয়াতে একত্র করা মানুষদের সারি বেঁধে তাদের রবের সামনে হাজির করা হয়। ১৮:৪৯ আয়াতে আমলনামা সামনে রাখা হয়। দুটিই আলাদা আয়াত, এখানে কেবল সেদিকে ইশারা করা হলো। এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই একে পড়তে হয় কুরআনের নিজের সমান্তরাল আয়াতগুলো দিয়ে, যেভাবে ইবন কাসীর পড়েছেন। আয়াতটি আগের ও পরের সমগ্র সৃষ্টির কথা বলে, এ দুনিয়ার কোনো জাতি বা জায়গাকে আলাদা করে চিহ্নিত করে না।"
+          },
+          {
+            "en": "Read in its place in the sura, the verse finishes what the parables began. The proud man's garden fell on its trellises, the rain's harvest became chaff, and here the mountains themselves move and the ground lies bare. Much of what a person leans on in this life works like a mountain: something tall to shelter behind, a fixed point to steer by, a place to stay out of sight. The verse takes all of it away and leaves people standing in the open before their Lord, every one of them present.",
+            "bn": "সূরার ভেতরে নিজের জায়গায় রেখে পড়লে দেখা যায়, উপমাগুলো যা শুরু করেছিল, এ আয়াত তা শেষ করে। অহংকারী লোকটির বাগান মাচানসহ ভেঙে পড়েছিল, বৃষ্টির ফসল হয়েছিল খড়কুটো, আর এখানে পাহাড়ই সরে যায়, জমিন পড়ে থাকে খালি। এ জীবনে মানুষ যার উপর ভর দেয়, তার অনেকটাই পাহাড়ের মতো: আড়াল নেওয়ার মতো উঁচু কিছু, পথ চেনার মতো স্থির কোনো চিহ্ন, চোখের আড়ালে থাকার মতো কোনো জায়গা। আয়াত সব সরিয়ে নেয়। মানুষকে দাঁড় করায় খোলা ময়দানে, তাদের রবের সামনে, একজনও অনুপস্থিত নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "18:50": {
     "sections": [
       {
