@@ -49791,6 +49791,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When power answers you with threats, answer with evidence and a fair question; and when someone brings you clear proof, settle for fairness instead of silencing them.",
     "lessonBn": "ক্ষমতা যখন হুমকি দিয়ে জবাব দেয়, আপনি জবাব দিন প্রমাণ আর ন্যায্য প্রশ্ন দিয়ে। আর কেউ আপনার কাছে স্পষ্ট প্রমাণ আনলে তার মুখ বন্ধ না করে ইনসাফ মেনে নিন।"
+  },
+  "26:21": {
+    "reflectionEn": "Pharaoh has just raised an old killing in front of the whole court, to shame the man who brought him a message. The answer hides nothing. I fled from you when I feared you: the fear is named, and so is the running, to the very people he once ran from. Then the sentence turns. My Lord granted me judgement and made me one of the messengers. The gift comes after the flight, and it comes as a gift, given rather than earned. Pharaoh points back to a past; Musa points to what his Lord did after it. Many of us carry a chapter we would rather not hear read aloud. Will I let that chapter, or the person who raises it, decide what God may still give?",
+    "reflectionBn": "গোটা দরবারের সামনে ফেরাউন পুরোনো এক হত্যার কথা তুলেছে। উদ্দেশ্য একটাই: যে মানুষটি তার কাছে বার্তা নিয়ে এসেছে, তাকে লজ্জায় ফেলা। জবাবে কিছুই লুকানো হয় না। ‘তোমাদের ভয়ে আমি তোমাদের কাছ থেকে পালিয়ে গিয়েছিলাম।’ ভয়ের কথা খোলাখুলি বলা হলো, পালানোর কথাও। আর বলা হলো ঠিক তাদের সামনে, যাদের কাছ থেকে একদিন তিনি পালিয়েছিলেন। তারপর বাক্যটা মোড় নেয়: ‘অতঃপর আমার রব আমাকে হুকম দান করলেন, আর আমাকে রসূলদের একজন করলেন।’ দানটা এল পালানোর পরে, আর এল দান হিসেবেই, উপার্জন হিসেবে নয়। ফেরাউন আঙুল তোলে অতীতের দিকে, মূসা দেখান সেই অতীতের পরে তাঁর রব কী করেছেন। আমাদের অনেকেরই এমন একটা অধ্যায় আছে, যা কেউ জোরে পড়ে শোনাক, তা আমরা চাই না। সেই অধ্যায়, কিংবা যে তা টেনে আনে, সে-ই কি ঠিক করে দেবে আল্লাহ আমাকে আর কী দিতে পারেন?",
+    "pointsEn": [
+      "Which fear from my past am I still unwilling to name plainly, even to myself?",
+      "When someone raises an old failure of mine to silence me, do I deny it, freeze, or answer with what came after?",
+      "Which good thing in my life have I quietly counted as earned, when it reached me as a gift?",
+      "Whose past do I keep treating as a bar to what God may have given them since?",
+      "What would it take for me to stand calmly in front of something I once ran from?"
+    ],
+    "pointsBn": [
+      "অতীতের কোন ভয়টা আমি এখনো খোলাখুলি স্বীকার করতে চাই না, এমনকি নিজের কাছেও?",
+      "কেউ আমার পুরোনো কোনো ব্যর্থতা তুলে যখন আমাকে চুপ করাতে চায়, আমি কি অস্বীকার করি, থমকে যাই, নাকি জবাব দিই তার পরে যা ঘটেছে তা দিয়ে?",
+      "জীবনের কোন ভালো জিনিসটাকে আমি মনে মনে নিজের উপার্জন ধরে নিয়েছি, অথচ তা এসেছিল দান হিসেবে?",
+      "কার অতীতকে আমি বারবার এমন বাধা বানিয়ে রাখি, যেন তারপরে আল্লাহ তাকে কিছুই দিতে পারেন না?",
+      "যার কাছ থেকে একদিন পালিয়েছিলাম, তার সামনে শান্তভাবে দাঁড়াতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Own your fear and your flight plainly, and name what came after as God's gift; a chapter you once ran from does not decide what He may still give you.",
+    "lessonBn": "নিজের ভয় আর পালানোর কথা খোলাখুলি স্বীকার করুন, আর তার পরে যা পেয়েছেন তাকে আল্লাহর দান বলে চিনুন। যে অধ্যায় থেকে একদিন পালিয়েছিলেন, তা ঠিক করে দেয় না তিনি আপনাকে আর কী দেবেন।"
   }
 };
 

@@ -1175,6 +1175,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Steps After the Deed",
+          "bn": "ঘটনার পরে তিনটি ধাপ"
+        },
+        "p": [
+          {
+            "en": "Pharaoh has met the message of 26:16 and 26:17 with a man's past: did we not raise you among us as a child (26:18), and then you did your deed which you did (26:19). Musa (AS) answers in two breaths. The first, in 26:20, takes up the deed: I did it, then, while I was of those astray. The second is our verse: fa-farartu minkum lamma khiftukum, fa-wahaba li rabbi hukman wa ja'alani mina al-mursalin. So I fled from you when I feared you; then my Lord granted me judgement and made me one of the messengers.",
+            "bn": "২৬:১৬ ও ২৬:১৭ আয়াতের বার্তার জবাবে ফেরাউন টেনে আনল এক মানুষের অতীত। আমরা কি তোমাকে শিশুকালে আমাদের মধ্যে লালনপালন করিনি (২৬:১৮)? তারপর তুমি তোমার সেই কাজটা করেছ, যা করেছ (২৬:১৯)। মূসা (আঃ) জবাব দেন দুই দফায়। প্রথম দফা ২৬:২০ আয়াতে, সেখানে তিনি কাজটার কথা নেন: ‘আমি তা করেছিলাম তখন, যখন আমি ছিলাম পথ না জানাদের একজন।’ দ্বিতীয় দফা আমাদের আয়াত: ফাফারারতু মিনকুম লাম্মা খিফতুকুম, ফাওয়াহাবা লী রাব্বী হুকমান ওয়া জাআলানী মিনাল মুরসালীন। ‘তোমাদের ভয়ে আমি তোমাদের কাছ থেকে পালিয়েছিলাম। অতঃপর আমার রব আমাকে হুকম দান করলেন, আর আমাকে রসূলদের একজন করলেন।’"
+          },
+          {
+            "en": "The verse moves in three steps, and their order carries the meaning. A flight, driven by fear; a gift, from his Lord; an appointment, to the company of the sent. Ibn Kathir reads the whole as a turn in time: the first state has ended and another matter has come. Allah has now sent me to you, he has Musa (AS) say; if you obey Him you will be safe, and if you oppose Him you will perish. What Pharaoh raised belongs to before. What stands in front of him now is a messenger.",
+            "bn": "আয়াতটি এগোয় তিনটি ধাপে, আর ধাপগুলোর ক্রমেই অর্থ লুকিয়ে আছে। প্রথমে ভয় থেকে পালানো, তারপর রবের দেওয়া দান, শেষে প্রেরিতদের দলে নিয়োগ। ইবন কাসীর পুরো আয়াতকে পড়েন সময়ের এক মোড় হিসেবে: আগের অবস্থা শেষ হয়ে গেছে, এসেছে নতুন এক বিষয়। তাঁর ভাষ্যে মূসা (আঃ) বলছেন, আল্লাহ এখন আমাকে তোমার কাছে পাঠিয়েছেন। তাঁর আনুগত্য করলে তুমি নিরাপদ থাকবে, তাঁর বিরোধিতা করলে ধ্বংস হবে। ফেরাউন যা তুলেছে, তা আগের কালের কথা। আর এখন তার সামনে দাঁড়িয়ে আছেন একজন রসূল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Chiefs to Madyan",
+          "bn": "সভাসদদের ভয়ে মাদইয়ানে"
+        },
+        "p": [
+          {
+            "en": "Farartu minkum: I fled from you. The pronoun is plural, and at-Tabari says whom it means: you, the assembly of the chiefs of Pharaoh's people. Lamma khiftukum, when I feared you, he explains as the fear that you would kill me for my killing of the slain man among you. On his reading the fear had a precise object: his own death at their hands, in return for the life he had taken. As-Sa'di fixes it to a moment: when you went back and forth among yourselves about killing me, I fled.",
+            "bn": "ফাফারারতু মিনকুম: আমি তোমাদের কাছ থেকে পালিয়েছিলাম। সর্বনামটি বহুবচন। কাদের বোঝানো হচ্ছে, তাবারী তা বলে দেন: তোমরা, ফেরাউনের কওমের সভাসদদের দল। লাম্মা খিফতুকুম, যখন তোমাদের ভয় পেলাম, এর ব্যাখ্যায় তিনি বলেন, ভয়টা ছিল এই যে, তোমাদের যে লোকটি আমার হাতে মারা গেছে, তার বদলে তোমরা আমাকে হত্যা করবে। তাঁর পাঠে ভয়ের লক্ষ্য ছিল একেবারে নির্দিষ্ট: যে প্রাণ তাঁর হাতে গেছে, তার বদলে তাদের হাতে নিজের মৃত্যু। সা'দী ভয়টাকে বাঁধেন একটি মুহূর্তে: যখন তোমরা নিজেদের মধ্যে আমাকে হত্যা নিয়ে কথা চালাচালি করছিলে, তখন আমি পালালাম।"
+          },
+          {
+            "en": "Where he fled is named by others. Al-Baghawi says simply: to Madyan. Al-Qurtubi says he went out from among them to Madyan, and ties the verse to Surat al-Qasas, quoting 28:21: so he went out from it, fearful, watchful; and that, he adds, was at the time of the killing. Al-Muyassar puts the reply in Musa's mouth: I went out from among you, fleeing to Madyan, when I feared you would kill me for what I did without intent. As-Sa'di adds the years: I stayed there for years, then came to you.",
+            "bn": "কোথায় পালিয়েছিলেন, তা বলেন অন্যরা। বাগাভী সংক্ষেপে বলেন: মাদইয়ানে। কুরতুবী বলেন, তিনি তাদের মাঝ থেকে বেরিয়ে মাদইয়ানে চলে যান। এরপর তিনি আয়াতটিকে জুড়ে দেন সূরা কাসাসের সঙ্গে, উদ্ধৃত করেন ২৮:২১: অতঃপর তিনি সেখান থেকে বেরিয়ে পড়লেন ভীত অবস্থায়, সতর্ক চোখে। তিনি যোগ করেন, এটা ঘটেছিল হত্যার সময়ে। মুয়াসসার জবাবটা মূসার মুখেই রাখে: আমি তোমাদের মাঝ থেকে পালিয়ে মাদইয়ানে চলে গেলাম, কারণ ভয় পেয়েছিলাম, অনিচ্ছায় যা করেছি তার জন্য তোমরা আমাকে মেরে ফেলবে। সা'দী জুড়ে দেন বছরগুলোর কথা: সেখানে আমি কয়েক বছর থাকলাম, তারপর তোমাদের কাছে এলাম।"
+          },
+          {
+            "en": "The verse makes one more quiet shift. Musa (AS) speaks of fleeing from you and fearing you in the plural, the chiefs on at-Tabari's reading. In the next verse he turns to Pharaoh alone, in the singular: tamunnuha, you hold it as a favour; 'abbadta, you enslaved (26:22). At-Tabari closes his comment on our verse in the singular too: by His sending me to you, O Pharaoh. The man who once ran from a council now stands before its head, sent.",
+            "bn": "আয়াতটিতে আরেকটি নীরব বদল আছে। পালানো আর ভয় পাওয়ার কথা মূসা (আঃ) বলেন বহুবচনে, তাবারীর পাঠে যা সভাসদদের বোঝায়। পরের আয়াতে তিনি একবচনে ফেরেন শুধু ফেরাউনের দিকে: তামুন্নুহা, তুমি যার খোঁটা দিচ্ছ; আব্বাদতা, তুমি দাস বানিয়েছ (২৬:২২)। আমাদের আয়াতের ব্যাখ্যাও তাবারী শেষ করেন একবচনে: হে ফেরাউন, তোমার কাছে আমাকে পাঠানোর মাধ্যমে। যে মানুষ একদিন একটি সভা থেকে পালিয়েছিল, সে আজ সেই সভার প্রধানের সামনে দাঁড়িয়ে, প্রেরিত হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear Spoken in Court",
+          "bn": "দরবারে উচ্চারিত ভয়"
+        },
+        "p": [
+          {
+            "en": "Musa (AS) does not dress the flight up. He calls it farar, flight, and gives fear as its cause, in front of the very men he had feared. The fear was not new to the story. When he was first sent, he told his Lord: and they have a charge of crime against me, and I fear they will kill me (26:14). Ibn Kathir, in the abridged English, explains that charge: he had killed that Egyptian, which was the reason that he left the land of Egypt. The article on 26:12 dwells on that conversation; it is pointed to here, not retold.",
+            "bn": "মূসা (আঃ) পালানোর ঘটনাকে কোনো সাজানো রূপ দেন না। একে তিনি বলেন ফিরার, পালানো, আর কারণ হিসেবে বলেন ভয়ের কথা। বলেন ঠিক সেই লোকদের সামনে, যাদের তিনি ভয় পেয়েছিলেন। ভয়টা কাহিনিতে নতুন নয়। প্রথম যখন তাঁকে পাঠানো হয়, তিনি রবকে বলেছিলেন: আমার বিরুদ্ধে তাদের একটি অভিযোগ আছে, তাই আমার ভয় হয় তারা আমাকে হত্যা করবে (২৬:১৪)। ইবন কাসীর, সংক্ষিপ্ত ইংরেজি ভাষ্যে, অভিযোগটা খুলে বলেন: তিনি সেই মিসরীয় লোকটিকে মেরে ফেলেছিলেন, আর এটাই ছিল মিসর ছেড়ে যাওয়ার কারণ। ২৬:১২ আয়াতের প্রবন্ধে সেই কথোপকথন নিয়ে বিস্তারিত আলোচনা আছে। এখানে শুধু সেদিকে ইঙ্গিত করা হলো।"
+          },
+          {
+            "en": "The answer he received then was kalla, no: go both of you with Our signs; indeed, We are with you, listening (26:15). Our verse shows what that answer made possible. The fear is still spoken of, in the past tense and without any attempt to look braver than he was; and yet the man who speaks it is standing in the court he fled, carrying the message he was given. Naming a fear and being ruled by it are two different things, and the verse lets the reader see the difference.",
+            "bn": "তখন তিনি জবাব পেয়েছিলেন: কাল্লা, কক্ষনো না। তোমরা দুজন আমার নিদর্শন নিয়ে যাও, আমি তোমাদের সঙ্গে আছি, সব শুনছি (২৬:১৫)। সেই জবাব কী সম্ভব করে তুলেছিল, আমাদের আয়াত তা দেখায়। ভয়ের কথা এখনো বলা হচ্ছে, অতীত কালে, নিজেকে বেশি সাহসী দেখানোর কোনো চেষ্টা ছাড়াই। অথচ যিনি বলছেন, তিনি দাঁড়িয়ে আছেন সেই দরবারেই, যেখান থেকে একদিন পালিয়েছিলেন, হাতে তাঁর পাওয়া বার্তা। ভয়ের নাম মুখে আনা আর ভয়ের হাতে চালিত হওয়া দুটি আলাদা ব্যাপার। আয়াতটি পাঠককে সেই পার্থক্যটা দেখিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hukm He Was Given",
+          "bn": "যে হুকম তাঁকে দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Fa-wahaba li rabbi hukman: then my Lord granted me hukm. The commentators give the word more than one sense. At-Tabari takes it as prophethood, which is al-hukm, and supports it from as-Suddi through his own chain: al-hukm is prophethood. Al-Qurtubi gives the same meaning, prophethood, from as-Suddi and others, and al-Baghawi likewise says it means prophethood. Al-Qurtubi then reports two further readings: that of az-Zajjaj, the teaching of the Torah, in which is Allah's hukm; and, introduced with it is said, knowledge and understanding.",
+            "bn": "ফাওয়াহাবা লী রাব্বী হুকমান: অতঃপর আমার রব আমাকে হুকম দান করলেন। শব্দটির একাধিক অর্থ তাফসীরকারেরা দিয়েছেন। তাবারী একে নবুওয়ত অর্থে নেন, বলেন হুকম মানেই নবুওয়ত। নিজের সনদে তিনি সুদ্দীর কথাও আনেন: হুকম হলো নবুওয়ত। কুরতুবীও সুদ্দী ও অন্যদের সূত্রে একই অর্থ দেন, নবুওয়ত। বাগাভীও বলেন, এর অর্থ নবুওয়ত। এরপর কুরতুবী আরও দুটি মত উল্লেখ করেন। যাজ্জাজের মতে, এর অর্থ তাওরাতের শিক্ষা, যার মধ্যে আছে আল্লাহর হুকম। আর ‘বলা হয়’ কথাটি দিয়ে আনেন আরেকটি মত: জ্ঞান ও বোঝাপড়া।"
+          },
+          {
+            "en": "Al-Baghawi gives the knowledge reading a name: Muqatil said it means knowledge and understanding. Al-Muyassar joins the senses instead of choosing between them, paraphrasing the gift as prophethood and knowledge. The same noun, with the same verb, sits in the prayer of Ibrahim (AS): rabbi hab li hukman, my Lord, grant me hukm (26:83). The article on 26:83 to 26:85 sets out the early readings of the word there at length, and they are not argued again here. What Ibrahim (AS) asks for, Musa (AS) reports as received.",
+            "bn": "জ্ঞানের অর্থটির সঙ্গে বাগাভী একজনের নাম জুড়ে দেন: মুকাতিল বলেছেন, এর অর্থ জ্ঞান ও বোঝাপড়া। মুয়াসসার কোনো একটা বেছে না নিয়ে দুটোকে মিলিয়ে দেয়। তার ব্যাখ্যায় দানটা হলো নবুওয়ত ও জ্ঞান। এই একই শব্দ, একই ক্রিয়ার সঙ্গে, আছে ইবরাহীম (আঃ)-এর দোয়ায়: রাব্বি হাব লী হুকমান, হে আমার রব, আমাকে হুকম দান করুন (২৬:৮৩)। ২৬:৮৩ থেকে ২৬:৮৫ আয়াতের প্রবন্ধে সেখানে শব্দটির প্রাচীন ব্যাখ্যাগুলো বিস্তারিত সাজানো আছে, এখানে আর সেই বিতর্কে যাওয়া হলো না। ইবরাহীম (আঃ) যা চেয়েছিলেন, মূসা (আঃ) জানাচ্ছেন তা তিনি পেয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Granted, Not Earned",
+          "bn": "উপার্জন নয়, দান"
+        },
+        "p": [
+          {
+            "en": "The verb is wahaba, granted, the verb of a gift, and the giver is named: rabbi, my Lord. Musa (AS) does not say that he became a prophet, or that he won the rank through his years away; he says his Lord gave. Al-Muyassar makes the point explicit with a single word, tafaddulan: my Lord granted me prophethood and knowledge as a favour from Himself. Ma'arif al-Qur'an says it in the same spirit: then Allah was kind to him and honoured him with the prophethood.",
+            "bn": "ক্রিয়াটি ওয়াহাবা, দান করলেন। এটা উপহারের ক্রিয়া, আর দাতার নামও বলা আছে: রাব্বী, আমার রব। মূসা (আঃ) বলেন না যে তিনি নবী হয়ে উঠেছেন, কিংবা দূরে কাটানো বছরগুলোর জোরে এই মর্যাদা অর্জন করেছেন। তিনি বলেন, তাঁর রব দিয়েছেন। মুয়াসসার একটিমাত্র শব্দে কথাটা স্পষ্ট করে দেয়: তাফাদ্দুলান, অর্থাৎ নিজের অনুগ্রহে আমার রব আমাকে নবুওয়ত ও জ্ঞান দান করলেন। মাআরিফুল কুরআনও একই সুরে বলে: তারপর আল্লাহ তাঁর প্রতি দয়া করলেন এবং তাঁকে নবুওয়তের সম্মান দিলেন।"
+          },
+          {
+            "en": "As-Sa'di draws the argument out of this. Pharaoh's objection, he says, was that of a man ignorant or feigning ignorance, for he made the killing a bar to Musa's being a messenger. The reply showed that Allah's favour is withheld from no one: so why do you deny what Allah has granted me of hukm and messengership? Two favours stand in the exchange. Pharaoh counts his upbringing of the boy as a favour, and 26:22 answers that claim. Musa (AS) sets a gift of his Lord before it, a gift no court can confer or revoke.",
+            "bn": "সা'দী এখান থেকেই যুক্তিটা বের করে আনেন। তাঁর মতে, ফেরাউনের আপত্তি ছিল অজ্ঞ বা অজ্ঞতার ভান করা লোকের আপত্তি। কারণ সে ওই হত্যাকে মূসার রসূল হওয়ার পথে বাধা বানিয়েছিল। জবাবে দেখানো হলো, আল্লাহর অনুগ্রহ থেকে কাউকে আটকে রাখা হয় না। তাহলে আল্লাহ আমাকে যে হুকম ও রিসালাত দিয়েছেন, তা তোমরা অস্বীকার করছ কেন? এই কথোপকথনে দুটি অনুগ্রহ মুখোমুখি দাঁড়িয়ে। ছেলেটিকে লালনপালন করাকে ফেরাউন নিজের অনুগ্রহ বলে গোনে, আর সেই দাবির জবাব আসে ২৬:২২ আয়াতে। মূসা (আঃ) তার আগেই সামনে রাখেন রবের দান, যা কোনো দরবার দিতেও পারে না, কেড়ে নিতেও পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Among Those Sent",
+          "bn": "প্রেরিতদের সারিতে গণ্য"
+        },
+        "p": [
+          {
+            "en": "Wa ja'alani mina al-mursalin: and made me one of the messengers. At-Tabari paraphrases it: He joined me to the number of those He sent to His creation, conveying His message from Him to them. Then he adds the clause that brings it into the room: by His sending me to you, O Pharaoh. The messengership is not a title from the past. It is the errand of that very day, the words of 26:16 still hanging in the air: we are the messengers of the Lord of the worlds.",
+            "bn": "ওয়া জাআলানী মিনাল মুরসালীন: আর আমাকে রসূলদের একজন করলেন। তাবারী এর ব্যাখ্যা দেন এভাবে: তিনি আমাকে তাঁদের দলে যুক্ত করলেন, যাঁদের তিনি তাঁর সৃষ্টির কাছে পাঠিয়েছেন, তাঁর পক্ষ থেকে তাঁর বার্তা তাদের কাছে পৌঁছে দিতে। তারপর তিনি যোগ করেন সেই কথাটা, যা আয়াতটিকে দরবারের ভেতরে নিয়ে আসে: হে ফেরাউন, তোমার কাছে আমাকে পাঠানোর মাধ্যমে। রিসালাত এখানে অতীতের কোনো উপাধি নয়। এ সেদিনেরই দায়িত্ব। ২৬:১৬ আয়াতের কথা তখনো বাতাসে ভাসছে: আমরা বিশ্বজগতের প্রতিপালকের রসূল।"
+          },
+          {
+            "en": "Ibn Kathir's paraphrase, met at the start, points the same way: the sending is to you, Pharaoh, and the choice it brings is yours now. And Musa (AS) names the sender, again, as rabbi, my Lord. Pharaoh soon takes up that word, Lord, in a question of his own: and what is the Lord of the worlds (26:23)? The answer begins in 26:24 and belongs to that verse. Here it is enough to notice how the claim is made. Musa (AS) does not plead for his standing or raise his voice; he states what his Lord did, calmly and in the first person.",
+            "bn": "শুরুতে দেখা ইবন কাসীরের ব্যাখ্যাও একই দিকে ইঙ্গিত করে: পাঠানো হয়েছে তোমার কাছেই, হে ফেরাউন, আর তা থেকে যে বাছাই আসে, তা এখন তোমার হাতে। আর যিনি পাঠিয়েছেন, মূসা (আঃ) আবারও তাঁকে ডাকেন রাব্বী বলে, আমার রব। কিছু পরেই ফেরাউন ‘রব’ শব্দটা তুলে নেয় নিজের প্রশ্নে: বিশ্বজগতের প্রতিপালক আবার কী (২৬:২৩)? জবাব শুরু হয় ২৬:২৪ আয়াতে, সেটা সেই আয়াতেরই আলোচনা। এখানে শুধু লক্ষ করার বিষয়, দাবিটা কীভাবে করা হলো। মূসা (আঃ) নিজের মর্যাদার জন্য অনুনয় করেন না, গলাও চড়ান না। তাঁর রব কী করেছেন, তা তিনি বলেন শান্তভাবে, নিজের মুখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Revelation, Without Intent",
+          "bn": "ওহীর আগে, অনিচ্ছায়"
+        },
+        "p": [
+          {
+            "en": "How do the commentators hold the deed and the gift together? Each, in his own words, places the deed before the mission. Al-Muyassar has Musa (AS) say: I did what you mentioned before Allah revealed to me and sent me as a messenger, and it describes the act as done min ghayri 'amd, without intent. Ibn Kathir, in the abridged English, glosses the closing words of 26:20 the same way: before revelation was sent to me and before Allah made me a Prophet and sent me with this Message.",
+            "bn": "কাজটি আর দানটিকে তাফসীরকারেরা একসঙ্গে কীভাবে ধরেন? প্রত্যেকে নিজের ভাষায় কাজটিকে রাখেন রিসালাতের আগে। মুয়াসসারে মূসা (আঃ) বলছেন: তুমি যা বললে, তা আমি করেছিলাম আল্লাহ আমার কাছে ওহী পাঠানোর আগে, আমাকে রসূল করে পাঠানোর আগে। কাজটিকে মুয়াসসার বলে মিন গাইরি আমদ, অর্থাৎ অনিচ্ছায় ঘটা। ইবন কাসীর, সংক্ষিপ্ত ইংরেজি ভাষ্যে, ২৬:২০ আয়াতের শেষ কথাগুলোর ব্যাখ্যা দেন একইভাবে: আমার কাছে ওহী আসার আগে, আল্লাহ আমাকে নবী বানানোর এবং এই বার্তা দিয়ে পাঠানোর আগে।"
+          },
+          {
+            "en": "As-Sa'di gives the fullest account. Musa (AS), he says, made clear that his killing came about 'ala wajh ad-dalal wa al-khata': in his words, by way of not knowing and of mistake, without the killing itself being intended. On as-Sa'di's account, that is what undoes Pharaoh's objection: an act from before the mission, not aimed at a life, is no bar to a mission Allah chose to give. This article keeps to the commentators' own words on that act and adds no verdict of its own about a prophet of Allah.",
+            "bn": "সবচেয়ে পূর্ণাঙ্গ বিবরণ দেন সা'দী। তাঁর ভাষায়, মূসা (আঃ) স্পষ্ট করে দিয়েছিলেন যে হত্যাটি ঘটেছিল আলা ওয়াজহিদ দালালি ওয়াল খাতা হিসেবে, অর্থাৎ না জেনে আর ভুলবশত, যাতে হত্যা করাটা উদ্দেশ্যই ছিল না। সা'দীর বিবরণে এখানেই ফেরাউনের আপত্তি ভেঙে পড়ে। রিসালাতের আগের এমন কাজ, যার লক্ষ্য প্রাণ নেওয়া ছিল না, আল্লাহ যে রিসালাত দিতে চেয়েছেন তার পথে বাধা হতে পারে না। এ প্রবন্ধ ওই কাজ নিয়ে তাফসীরকারদের নিজেদের কথাতেই থাকে, আল্লাহর একজন নবী সম্পর্কে নিজের পক্ষ থেকে কোনো রায় যোগ করে না।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it, and none reports an occasion of revelation; the verse sits inside the long exchange at Pharaoh's court. One thing more needs saying plainly. The verse describes what the text describes: a messenger, a tyrant and his chiefs, in one court, long ago. It licenses nothing against any living person or community, Egyptian or otherwise, and it offers no key to any political quarrel of the present day. Its subject is a messenger's honest answer, not anyone's enemies now.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও বলেনি। আয়াতটি ফেরাউনের দরবারের দীর্ঘ কথোপকথনের একটি অংশ। আরও একটি কথা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা পাঠে আছে: একজন রসূল, এক অত্যাচারী শাসক আর তার সভাসদরা, একটি দরবারে, বহু আগে। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে, মিসরীয় হোক বা অন্য কেউ, এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো রাজনৈতিক বিবাদের চাবিও এটা নয়। এর বিষয় একজন রসূলের সৎ জবাব, আজকের কারও শত্রু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Came After the Running",
+          "bn": "পালানোর পরে যা এল"
+        },
+        "p": [
+          {
+            "en": "The verse speaks beyond its court. Many of us carry a chapter we would rather not hear read aloud: a time we ran, a fear that decided for us, a season that felt wasted. Musa (AS) neither hides his flight nor lets it have the last word. He names the running and the fear in the plain past tense, and then he names what his Lord did after. Honesty about what happened and hope in what was given sit in the same sentence, and neither cancels the other.",
+            "bn": "আয়াতটির কথা দরবারের সীমা ছাড়িয়ে যায়। আমাদের অনেকেরই এমন একটা অধ্যায় আছে, যা কেউ জোরে পড়ে শোনাক, তা চাই না। হয়তো কোনো সময় পালিয়েছিলাম, হয়তো ভয়ই আমাদের হয়ে সিদ্ধান্ত নিয়েছিল, হয়তো একটা সময় মনে হয়েছিল নষ্ট হয়ে গেছে। মূসা (আঃ) নিজের পালানোর কথা লুকান না, আবার শেষ কথাটাও তাকে বলতে দেন না। পালানো আর ভয়ের কথা তিনি বলেন সাদামাটা অতীত কালে, তারপর বলেন তার পরে তাঁর রব কী করেছেন। যা ঘটেছে তা নিয়ে সততা, আর যা পাওয়া গেছে তা নিয়ে আশা, একই বাক্যে পাশাপাশি থাকে। কোনোটাই অন্যটাকে মুছে দেয় না।"
+          },
+          {
+            "en": "There is a second lesson, for the other side of the table. As-Sa'di's line, that Allah's favour is withheld from no one, cuts against an easy habit: treating someone's past as a permanent bar to what God may give them. We do it to others when we decide that whatever they once did has closed them off from grace. We do it to ourselves when we decide that a chapter we regret has shut every door. The verse refuses both, and puts the giving back where it belongs, with the Lord who gives.",
+            "bn": "টেবিলের অন্য পাশের জন্যও একটা শিক্ষা আছে, দ্বিতীয় শিক্ষা। সা'দীর কথা, আল্লাহর অনুগ্রহ থেকে কাউকে আটকে রাখা হয় না, আমাদের এক সহজ অভ্যাসের বিরুদ্ধে দাঁড়ায়। সেই অভ্যাস হলো কারও অতীতকে চিরস্থায়ী বাধা বানিয়ে ফেলা, যেন আল্লাহ তাকে আর কিছুই দিতে পারেন না। অন্যদের বেলায় আমরা এটা করি, যখন ধরে নিই যে একদিন সে যা করেছিল, তা তার জন্য অনুগ্রহের দরজা বন্ধ করে দিয়েছে। নিজের বেলায় করি, যখন ভাবি যে অনুশোচনার কোনো অধ্যায় সব দরজাই বন্ধ করে দিয়েছে। আয়াতটি দুটোই নাকচ করে, আর দেওয়ার ক্ষমতা ফিরিয়ে দেয় তাঁর হাতে, যিনি দান করেন।"
+          },
+          {
+            "en": "And there is a lesson about credit. When good comes after hardship, it is tempting to tell the story as our own achievement: I endured, I grew, I became. Musa's sentence hands the turn to his Lord. He fled; his Lord granted; his Lord appointed. Fear moved his feet once, but it did not write the ending. When I look back at my own years of running, the question the verse leaves me is whether I can say, as plainly as he did, what I ran from, and who gave what came after.",
+            "bn": "আর আছে কৃতিত্বের প্রশ্ন। কষ্টের পরে ভালো কিছু এলে গল্পটা নিজের সাফল্য হিসেবে বলতে ইচ্ছে করে: আমি সয়েছি, আমি বড় হয়েছি, আমি হয়ে উঠেছি। মূসার বাক্য মোড়টা তুলে দেয় তাঁর রবের হাতে। তিনি পালিয়েছিলেন, তাঁর রব দান করলেন, তাঁর রব নিয়োগ দিলেন। ভয় একসময় তাঁর পা চালিয়েছিল, কিন্তু শেষটা লেখেনি। নিজের পালিয়ে বেড়ানো বছরগুলোর দিকে যখন ফিরে তাকাই, আয়াতটি আমার সামনে একটা প্রশ্ন রেখে যায়। তাঁর মতো সোজাসুজি কি আমি বলতে পারি, কী থেকে পালিয়েছিলাম, আর পরে যা এল তা কে দিলেন?"
+          }
+        ]
+      }
+    ]
+  },
   "26:22": {
     "sections": [
       {
