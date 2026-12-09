@@ -2643,6 +2643,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Address Divides",
+          "bn": "যেখানে সম্বোধন দু'ভাগ হয়"
+        },
+        "p": [
+          {
+            "en": "Ya bani Adam, imma ya'tiyannakum rusulun minkum yaqussuna 'alaykum ayati: O children of Adam, if messengers come to you from among you, relating My verses to you, then whoever is mindful and sets things right, there will be no fear for them, nor will they grieve. That is 7:35, and on its own it gives only one of two outcomes. 7:36 begins with a plain wa, and, and gives the other: those who deny Our verses and are too proud for them are the companions of the Fire, abiding in it.",
+            "bn": "ইয়া বানী আদামা, ইম্মা ইয়া'তিয়ান্নাকুম রুসুলুম মিনকুম ইয়াকুস্সূনা আলাইকুম আয়াতী: হে আদম সন্তান, তোমাদের মধ্য থেকেই যদি তোমাদের কাছে রাসূলরা আসে, যারা তোমাদের আমার আয়াত শোনায়, তবে যে তাকওয়া অবলম্বন করবে আর নিজেকে শুধরে নেবে, তার কোনো ভয় নেই, সে দুঃখও পাবে না। এটি ৭:৩৫। একা পড়লে এখানে দুটি পরিণতির একটিই মেলে। ৭:৩৬ শুরু হয় সাদামাটা একটি ওয়া দিয়ে, অর্থাৎ 'আর', তারপর বাকিটা জানায়: যারা আমার আয়াতকে মিথ্যা বলে আর সেগুলোর ব্যাপারে অহংকার করে, তারাই আগুনের বাসিন্দা, সেখানে তারা চিরকাল থাকবে।"
+          },
+          {
+            "en": "The commentators read the two verses as one announcement. Ibn Kathir says that Allah warned the children of Adam that He would send them messengers relating His verses, and that He gave good news and gave warning. At-Tabari opens his comment on 7:35 by saying that Allah is here telling His creation what He has prepared for His own party, the people of obedience and faith, and what He has prepared for the party of Satan. His comment on 7:36 then begins wa-amma man kadhdhaba: and as for whoever denied.",
+            "bn": "তাফসীরকারেরা দুটি আয়াতকে একটিই ঘোষণা হিসেবে পড়েন। ইবন কাসীর বলেন, আল্লাহ আদম সন্তানদের সতর্ক করলেন যে তিনি তাদের কাছে রাসূল পাঠাবেন, যাঁরা তাঁর আয়াত শোনাবেন। সেইসঙ্গে তিনি সুসংবাদও দিলেন, সতর্কও করলেন। তাবারী ৭:৩৫-এর ব্যাখ্যা শুরু করেন এই বলে যে, আল্লাহ এখানে তাঁর সৃষ্টিকে জানাচ্ছেন নিজের দলের জন্য, অর্থাৎ আনুগত্য ও ঈমানের লোকদের জন্য তিনি কী প্রস্তুত রেখেছেন, আর শয়তানের দলের জন্য কী রেখেছেন। তারপর ৭:৩৬-এর ব্যাখ্যা তিনি শুরু করেন ওয়া আম্মা মান কাযযাবা দিয়ে: আর যে মিথ্যা বলল, তার কথা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Messengers From Your Own Clans",
+          "bn": "নিজেদের গোত্রেরই রাসূল"
+        },
+        "p": [
+          {
+            "en": "What, then, was denied? At-Tabari reads minkum, from among you, as from yourselves, from your own clans and tribes. Yaqussuna 'alaykum ayati he explains as reciting to you the verses of My Book and making known My proofs and signs of the truth of what they brought, and of the oneness they called you to. The denial in 7:36 is therefore not of something strange arriving from outside. It is a refusal of a message carried by one of the hearers' own people, in their own speech, with its evidence set out.",
+            "bn": "তাহলে মিথ্যা বলা হলো কোন জিনিসকে? তাবারী মিনকুম, 'তোমাদের মধ্য থেকে' কথাটির ব্যাখ্যা দেন এভাবে: তোমাদের নিজেদের মধ্য থেকে, তোমাদেরই গোত্র ও কবীলা থেকে। ইয়াকুস্সূনা আলাইকুম আয়াতী মানে, তাঁর ভাষায়, তারা তোমাদের কাছে আমার কিতাবের আয়াত তিলাওয়াত করে। তারা যে সত্য নিয়ে এসেছে আর যে তাওহীদের দিকে ডাকছে, তার পক্ষে আমার প্রমাণ ও নিদর্শনও তোমাদের চিনিয়ে দেয়। কাজেই ৭:৩৬-এর অস্বীকার বাইরে থেকে আসা অচেনা কোনো জিনিসের অস্বীকার নয়। শ্রোতাদের নিজেদেরই একজন, তাদেরই ভাষায়, প্রমাণসহ যে বার্তা এনেছেন, এ হলো তাকে ফিরিয়ে দেওয়া।"
+          },
+          {
+            "en": "Al-Baghawi records a disagreement over whom 7:35 addresses. It was said that all the messengers are meant. Muqatil said that ya bani Adam here means the idolaters among the Arabs, and the messengers means Muhammad ﷺ alone. Al-Baghawi leaves the two side by side. He also relays from Ibn 'Abbas (RA) that ayati, My verses, means My obligations and My rulings. As-Sa'di places the verse after the Garden: once Allah had brought the children of Adam out of it, He tested them by sending messengers and sending down books.",
+            "bn": "৭:৩৫ কাদের সম্বোধন করছে, তা নিয়ে বাগাভী একটি মতভেদ উল্লেখ করেন। একটি মত হলো, এখানে সব রাসূলের কথাই বলা হয়েছে। মুকাতিল বলেন, এখানে ইয়া বানী আদাম বলতে আরবের মুশরিকদের বোঝানো হয়েছে, আর রাসূল বলতে কেবল মুহাম্মাদ ﷺ-কে। বাগাভী দুটি মতই পাশাপাশি রেখে দেন। ইবন আব্বাস (রাঃ) থেকে তিনি আরও আনেন যে আয়াতী, অর্থাৎ আমার আয়াত, মানে আমার ফরজ বিধান ও আমার হুকুম-আহকাম। সা'দী আয়াতটিকে স্থাপন করেন জান্নাতের ঘটনার পরে। আল্লাহ আদম সন্তানদের সেখান থেকে বের করে আনার পর রাসূল পাঠিয়ে আর কিতাব নাযিল করে তাদের পরীক্ষায় ফেললেন।"
+          },
+          {
+            "en": "As-Sa'di then states the pair in a single line: Allah mentioned the merit of the one who answers the messengers and the loss of the one who does not. At-Tabari adds a grammatical question that bears on the pair. Imma, if, needs an answering clause, and the grammarians differed over where it is. Some said the answer is left unstated, implied by what follows, as though He had said: so obey them. Others said the answer is fa-man ittaqa itself, whoever is mindful among you. At-Tabari reports both.",
+            "bn": "এরপর সা'দী গোটা জোড়াটাকে এক বাক্যে বলে দেন: যে রাসূলদের ডাকে সাড়া দেয় তার মর্যাদা, আর যে সাড়া দেয় না তার ক্ষতি, দুটোই আল্লাহ উল্লেখ করলেন। তাবারী একটি ব্যাকরণগত প্রশ্ন তোলেন, যা এই জোড়ার সঙ্গেই জড়িত। ইম্মা, অর্থাৎ 'যদি', শব্দটির পর একটি জবাব-বাক্য লাগে। সেটি কোথায়, তা নিয়ে আরবি ভাষাবিদরা একমত হননি। কারও মতে জবাবটি উহ্য, পরের কথা থেকেই বোঝা যায়, যেন বলা হয়েছে: তাহলে তাদের আনুগত্য করো। অন্যদের মতে ফামানিত্তাকা, 'তোমাদের মধ্যে যে তাকওয়া অবলম্বন করে', এটিই জবাব। তাবারী দুটো মতই উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs Facing Two Verbs",
+          "bn": "দুই ক্রিয়ার মুখোমুখি দুই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Each half of the pair turns on two verbs: ittaqa wa-aslaha, was mindful and set right, against kadhdhabu wa-stakbaru, denied and were too proud. At-Tabari glosses the first pair at length. To be mindful is to believe what the messengers brought and to fear Allah by doing what He commanded and stopping at what He forbade. To set right is to repair the deeds a person used to spoil with disobedience, by keeping clear of the sin.",
+            "bn": "জোড়ার প্রতিটি অর্ধেক দাঁড়িয়ে আছে দুটি করে ক্রিয়ার উপর। এক দিকে ইত্তাকা ওয়া আসলাহা: তাকওয়া অবলম্বন করল আর শুধরে নিল। অন্য দিকে কাযযাবূ ওয়াসতাকবারূ: মিথ্যা বলল আর অহংকার করল। প্রথম জোড়ার ব্যাখ্যা তাবারী বিস্তারিত দেন। তাকওয়া মানে রাসূলরা যা এনেছেন তার উপর ঈমান আনা, আর আল্লাহকে ভয় করা এভাবে যে তিনি যা আদেশ করেছেন তা পালন করা এবং যা নিষেধ করেছেন সেখানে থেমে যাওয়া। শুধরে নেওয়া মানে, আগে যে আমলগুলো নাফরমানি দিয়ে নষ্ট করা হতো, গুনাহ থেকে দূরে থেকে সেগুলো ঠিক করে নেওয়া।"
+          },
+          {
+            "en": "The others are briefer. Ibn Kathir says the mindful one left what is forbidden and did what is obedience. As-Sa'di says he guarded against what Allah forbade, from shirk to the major and minor sins, and set right his deeds, the outward and the inward. Al-Baghawi has him guard against shirk and set his deed right, and adds a second reading under it was said: he made sincere what lies between him and his Lord. None of them treats the two verbs as saying the same thing twice.",
+            "bn": "অন্যরা সংক্ষেপে বলেন। ইবন কাসীরের মতে তাকওয়াবান সেই, যে হারাম ছেড়েছে আর আনুগত্যের কাজ করেছে। সা'দী বলেন, আল্লাহ যা হারাম করেছেন, শিরক থেকে শুরু করে বড় ও ছোট গুনাহ পর্যন্ত, সে তা থেকে বেঁচে থেকেছে। আর নিজের প্রকাশ্য ও গোপন আমল শুধরে নিয়েছে। বাগাভীর ব্যাখ্যায় সে শিরক থেকে বেঁচেছে আর নিজের আমল ঠিক করেছে। 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি ব্যাখ্যা যোগ করেন: নিজের আর রবের মাঝের সম্পর্কটুকু সে খাঁটি করে নিয়েছে। তাঁদের কেউই দুটি ক্রিয়াকে একই কথার পুনরাবৃত্তি হিসেবে পড়েন না।"
+          },
+          {
+            "en": "On the far side the same division appears. Ibn Kathir reads kadhdhabu as their hearts denying the verses, and istakbaru as their being too proud to act on them. As-Sa'di puts it as a pair of negatives: their hearts did not believe in the verses, and their limbs did not submit to them. Set beside the glosses on 7:35, the shape is plain. Each side has a verb for what happens inside a person and a verb for what his life then does with it.",
+            "bn": "অপর দিকেও একই ভাগ দেখা যায়। ইবন কাসীর কাযযাবূ পড়েন এভাবে: তাদের অন্তর আয়াতগুলোকে মিথ্যা বলেছে। আর ইসতাকবারূ মানে, সেগুলোর উপর আমল করতে তারা অহংকার করেছে। সা'দী কথাটি বলেন দুটি নেতিবাচক বাক্যে: তাদের অন্তর আয়াতের উপর ঈমান আনেনি, তাদের অঙ্গপ্রত্যঙ্গও আয়াতের সামনে নত হয়নি। ৭:৩৫-এর ব্যাখ্যাগুলোর পাশে রাখলে ছবিটা পরিষ্কার হয়ে যায়। দুই দিকেই একটি ক্রিয়া মানুষের ভেতরের অবস্থার, আরেকটি ক্রিয়া সেই অবস্থা নিয়ে তার জীবন কী করে তার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proud, and Turned Away From What",
+          "bn": "অহংকার, কিন্তু কীসের থেকে"
+        },
+        "p": [
+          {
+            "en": "Wa-stakbaru 'anha: and they were too proud for them. The preposition 'an carries a sense of moving away from something, and the verse leaves unsaid what exactly the pride turned away from. The commentators fill the gap, and each fills it differently. Al-Baghawi says they were too proud for faith in the verses. Ibn Kathir, as seen, says too proud to act on them. Al-Muyassar says ista'law 'an ittiba'iha: they held themselves above following them.",
+            "bn": "ওয়াসতাকবারূ আনহা: আর তারা সেগুলোর ব্যাপারে অহংকার করল। আন অব্যয়টির মধ্যে কোনো কিছু থেকে সরে যাওয়ার ভাব আছে। কিন্তু অহংকার ঠিক কীসের থেকে সরে গেল, আয়াত তা খুলে বলেনি। তাফসীরকারেরা ফাঁকটা পূরণ করেন, প্রত্যেকে নিজের মতো করে। বাগাভী বলেন, আয়াতের উপর ঈমান আনতে তারা অহংকার করেছে। ইবন কাসীর বলেন, আগেই যেমন দেখা গেল, আয়াত অনুযায়ী আমল করতে। মুয়াসসার বলে ইসতা'লাও আন ইত্তিবাইহা: আয়াতের অনুসরণের চেয়ে তারা নিজেদের উঁচু ভেবেছে।"
+          },
+          {
+            "en": "At-Tabari gives the fullest list. In his paraphrase Allah speaks of the one who rejected My oneness, disbelieved in what My messengers brought, and was too proud to accept as true My proofs and evidences. Al-Muyassar names the verses themselves in the same spirit: the proofs pointing to Allah's oneness. Neither reads ayat here as the verses of a written page only. For both, what was refused was evidence set out by a messenger.",
+            "bn": "সবচেয়ে পূর্ণ তালিকা দেন তাবারী। তাঁর ভাষ্যে আল্লাহ বলছেন সেই লোকের কথা, যে আমার তাওহীদকে অস্বীকার করল, আমার রাসূলরা যা এনেছেন তার সঙ্গে কুফরি করল, আর আমার দলিল-প্রমাণ সত্য বলে মেনে নিতে অহংকার করল। মুয়াসসারও আয়াতগুলোকে একই দৃষ্টিতে চিহ্নিত করে: আল্লাহর একত্বের দিকে ইঙ্গিত করা প্রমাণসমূহ। দুজনের কেউই এখানে আয়াত বলতে শুধু লিখিত পৃষ্ঠার আয়াত বোঝেন না। তাঁদের কাছে যা ফিরিয়ে দেওয়া হয়েছে, তা হলো একজন রাসূলের সামনে রাখা প্রমাণ।"
+          },
+          {
+            "en": "These need not be ranked against one another. Read together, they trace the road a verse travels in a person: it asks to be accepted as true, then believed, then followed, then acted on. The verse itself joins the two verbs, and the people it names both denied and disdained. What the glosses add is that pride is not only a matter of what one says about a verse. On Ibn Kathir's reading it shows itself in the deed that is never done.",
+            "bn": "এগুলোকে একটির বিপরীতে আরেকটিকে দাঁড় করানোর দরকার নেই। একসঙ্গে পড়লে মানুষের ভেতরে আয়াতের যাত্রাপথটা দেখা যায়। আয়াত চায় তাকে সত্য বলে মেনে নেওয়া হোক, তারপর তার উপর ঈমান আনা হোক, তারপর তাকে অনুসরণ করা হোক, তারপর তার উপর আমল করা হোক। আয়াতটি নিজে দুটি ক্রিয়াকে একসঙ্গে জুড়েছে। যাদের কথা এখানে, তারা মিথ্যাও বলেছে, অহংকারও করেছে। ব্যাখ্যাগুলো যা যোগ করে তা হলো, অহংকার শুধু আয়াত সম্পর্কে মুখের কথার ব্যাপার নয়। ইবন কাসীরের ব্যাখ্যায় তা প্রকাশ পায় সেই আমলে, যা কখনো করা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Pride Is Named Too",
+          "bn": "অহংকারের নামও কেন এল"
+        },
+        "p": [
+          {
+            "en": "If they denied the verses, why add that they were too proud for them? Al-Baghawi raises the point directly. Pride is mentioned, he says, because every denier and every disbeliever is proud. He does not treat istikbar as a second offence stacked on the first, but as something every such denial carries with it. His evidence is 37:35, said of those who will share in the punishment: when they were told there is no god but Allah, they were arrogant. That verse carries its own article here and is cited, not retold.",
+            "bn": "তারা যদি আয়াতকে মিথ্যাই বলে থাকে, তাহলে আবার অহংকারের কথা কেন? বাগাভী প্রশ্নটির সরাসরি জবাব দেন। তাঁর মতে অহংকারের উল্লেখ এসেছে, কারণ প্রত্যেক মিথ্যারোপকারী ও প্রত্যেক কাফিরই অহংকারী। ইসতিকবারকে তিনি প্রথম অপরাধের উপর চাপানো দ্বিতীয় অপরাধ হিসেবে দেখেন না। দেখেন এমন কিছু হিসেবে, যা প্রতিটি অস্বীকারের সঙ্গেই থাকে। প্রমাণ হিসেবে তিনি আনেন ৩৭:৩৫। সেখানে শাস্তিতে শরিক হওয়া লোকদের সম্পর্কে বলা হয়েছে: তাদের যখন বলা হতো আল্লাহ ছাড়া কোনো ইলাহ নেই, তখন তারা অহংকার করত। সে আয়াতের আলাদা প্রবন্ধ এখানে আছে, তাই শুধু উল্লেখ করা হলো, আবার বলা হলো না।"
+          },
+          {
+            "en": "Al-Baghawi's point changes how the verse reads. On this account, denial is not simply a failure to understand. The messengers of 7:35 came from among their hearers and set out proofs, in at-Tabari's words, of the truth of what they brought. What stood in the way was not a lack of light but an unwillingness to bow to it. That is why the pair in 7:35 begins with taqwa: a mindfulness that is, among other things, a readiness to be told something by Allah and to yield.",
+            "bn": "বাগাভীর এই কথায় আয়াতটির পাঠ বদলে যায়। এ ব্যাখ্যায় অস্বীকার কেবল না-বোঝার ব্যাপার নয়। ৭:৩৫-এর রাসূলরা এসেছিলেন শ্রোতাদের মধ্য থেকেই। তাবারীর ভাষায়, তাঁরা যা এনেছেন তার সত্যতার প্রমাণও তাঁরা সামনে রেখেছিলেন। পথ আটকে ছিল আলোর অভাব নয়, আলোর সামনে মাথা নোয়াতে অনিচ্ছা। এ কারণেই ৭:৩৫-এর জোড়া শুরু হয় তাকওয়া দিয়ে। এই সচেতনতার একটি দিক হলো আল্লাহর কাছ থেকে কিছু শোনার জন্য প্রস্তুত থাকা, আর শুনে মেনে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Contempt Answered in Kind",
+          "bn": "অবজ্ঞার জবাবে অবজ্ঞা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the outcome as a mirror of the deed, and his wording makes the match audible. Because they held His verses in contempt, istahanu, and clung, lazamu, to denying them, they are humiliated, uhinu, with a punishment that is lasting and clinging, mulazim. The contempt they showed returns as the contempt they receive, and the denial they clung to returns as a punishment that clings to them. He adds nothing to the verse; he names the fit between deed and outcome.",
+            "bn": "সা'দী পরিণতিটাকে পড়েন কাজের প্রতিচ্ছবি হিসেবে, আর তাঁর শব্দচয়নে মিলটা কানেও ধরা পড়ে। তারা তাঁর আয়াতকে তুচ্ছ জ্ঞান করেছিল, ইসতাহানূ। আর আয়াতকে মিথ্যা বলায় লেগে ছিল, লাযামূ। তাই তাদের অপমানিত করা হয়, উহীনূ, এমন শাস্তি দিয়ে যা স্থায়ী এবং লেগে থাকে, মুলাযিম। যে অবজ্ঞা তারা দেখিয়েছিল, তা অপমান হয়ে তাদের কাছেই ফিরে আসে। যে মিথ্যারোপ তারা আঁকড়ে ছিল, তা ফিরে আসে এমন শাস্তি হয়ে যা তাদের আঁকড়ে থাকে। সা'দী আয়াতে কিছু যোগ করেন না। কাজ আর পরিণতির মধ্যকার মিলটুকুর নাম দেন মাত্র।"
+          },
+          {
+            "en": "On hum fiha khalidun, they will abide in it, the commentators speak plainly and alike. Ibn Kathir says they remain in it with a remaining made everlasting, and the English abridgement of his work renders it as without end to their dwelling in it. At-Tabari says they remain in the fire of Jahannam and will never come out of it. Al-Muyassar uses nearly the same words: remaining in it, never leaving it.",
+            "bn": "হুম ফীহা খালিদূন, সেখানে তারা চিরকাল থাকবে, এ অংশে তাফসীরকারেরা স্পষ্ট এবং একই রকম কথা বলেন। ইবন কাসীর বলেন, তারা সেখানে থাকবে এমনভাবে, যে থাকাকে চিরস্থায়ী করে দেওয়া হয়েছে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটি এসেছে এভাবে: সেখানে তাদের বসবাসের কোনো শেষ নেই। তাবারী বলেন, তারা জাহান্নামের আগুনে থাকবে, সেখান থেকে কখনো বের হবে না। মুয়াসসারও প্রায় একই শব্দে বলে: সেখানে অবস্থানকারী, কখনো বের হবে না।"
+          },
+          {
+            "en": "Now set this beside the other half. At-Tabari reads the no fear of 7:35 as no fear on the Day of Resurrection of Allah's punishment, and the no grief as no grief over the worldly things the mindful left and the desires they kept away from, once they see what Allah has honoured them with. As-Sa'di says that when fear and grief are removed, complete safety, happiness and everlasting success remain. The mindful are given a lasting good, the deniers a lasting punishment.",
+            "bn": "এবার এটিকে অন্য অর্ধেকের পাশে রাখুন। তাবারী ৭:৩৫-এর 'ভয় নেই' কথাটির ব্যাখ্যা দেন: কিয়ামতের দিন আল্লাহর শাস্তির কোনো ভয় তাদের থাকবে না। আর 'দুঃখ নেই' মানে, আল্লাহ তাদের যে সম্মান দিয়েছেন তা দেখার পর, দুনিয়ার যা কিছু তারা ছেড়ে এসেছে আর যে কামনা থেকে দূরে থেকেছে, তার জন্য কোনো আফসোস থাকবে না। সা'দী বলেন, ভয় ও দুঃখ দূর হলে বাকি থাকে পূর্ণ নিরাপত্তা, সৌভাগ্য আর চিরস্থায়ী সাফল্য। তাকওয়াবানদের জন্য স্থায়ী কল্যাণ, মিথ্যারোপকারীদের জন্য স্থায়ী শাস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pair Heard Before",
+          "bn": "আগেও শোনা এক জোড়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di set 7:35 after the departure from the Garden, and the Qur'an has said something very close at that moment before. In 2:38, after the command to go down, comes: when guidance comes to you from Me, whoever follows My guidance, there will be no fear for them, nor will they grieve. Then 2:39: those who disbelieve and deny Our signs are the companions of the Fire, abiding in it. The closing words of 2:39 and 7:36 are the same, and 20:123 and 20:124 give the same fork with other outcomes.",
+            "bn": "সা'দী ৭:৩৫-কে জান্নাত থেকে বিদায়ের পরের ঘটনা হিসেবে পড়েছেন। আর ঠিক সেই মুহূর্তে কুরআন আগেও প্রায় একই কথা বলেছে। ২:৩৮-এ নেমে যাওয়ার আদেশের পর আসে: আমার কাছ থেকে যখন তোমাদের কাছে হিদায়াত আসবে, তখন যে আমার হিদায়াত অনুসরণ করবে, তার কোনো ভয় নেই, সে দুঃখও পাবে না। তারপর ২:৩৯: যারা কুফরি করে আর আমার আয়াতকে মিথ্যা বলে, তারাই আগুনের বাসিন্দা, সেখানে চিরকাল থাকবে। ২:৩৯ আর ৭:৩৬-এর শেষাংশ হুবহু এক। ২০:১২৩ ও ২০:১২৪ একই দুই পথের কথা বলে, তবে ভিন্ন পরিণতির ভাষায়।"
+          },
+          {
+            "en": "Within this surah the formula returns once more, reversed. 7:42 says of those who believed and did righteous deeds: ula'ika ashab al-jannah, hum fiha khalidun, those are the companions of the Garden, abiding in it. Only one word differs from the end of 7:36. None of the commentators fetched for 7:36 attaches a hadith to it, and none is offered here. The verse is read from its own words, its partner in 7:35, and the glosses above.",
+            "bn": "এই সূরার ভেতরেই বাক্যটি আরেকবার ফিরে আসে, উল্টো দিক থেকে। যারা ঈমান এনেছে আর নেক আমল করেছে, তাদের সম্পর্কে ৭:৪২ বলে: উলাইকা আসহাবুল জান্নাহ, হুম ফীহা খালিদূন, তারাই জান্নাতের বাসিন্দা, সেখানে তারা চিরকাল থাকবে। ৭:৩৬-এর শেষাংশ থেকে এখানে শুধু একটি শব্দ আলাদা। ৭:৩৬-এর জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হয়নি। আয়াতটি পড়া হলো তার নিজের শব্দ, ৭:৩৫-এ তার জোড়া, আর উপরের ব্যাখ্যাগুলো দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Half Am I Writing",
+          "bn": "আমি কোন অর্ধেক লিখছি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a stance taken toward Allah's verses and the outcome Allah attaches to it. It licenses no verdict on any living person or community, and it appoints no reader to sort the people around him into its two halves. The address is ya bani Adam, which includes the one reading it. The fitting use of the pair is to ask where one's own answer is heading, not to assign other people their places.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি আল্লাহর আয়াতের প্রতি একটি অবস্থানের বর্ণনা দেয়, আর সেই অবস্থানের সঙ্গে আল্লাহ যে পরিণতি জুড়ে দিয়েছেন তা জানায়। জীবিত কোনো মানুষ বা কোনো সম্প্রদায় সম্পর্কে রায় দেওয়ার অনুমতি এ আয়াত দেয় না। আশপাশের মানুষদের এর দুই ভাগে বাছাই করার দায়িত্বও কোনো পাঠককে দেয় না। সম্বোধনটি ইয়া বানী আদাম, যার মধ্যে পাঠক নিজেও আছেন। এই জোড়ার সঠিক ব্যবহার হলো নিজের জবাবটা কোন দিকে যাচ্ছে তা জিজ্ঞেস করা, অন্যদের জায়গা ঠিক করে দেওয়া নয়।"
+          },
+          {
+            "en": "Read that way, the verse sharpens the glosses on 7:35 into questions. Is there a command I accept in my heart but hold away from my hands? Is there a verse I would follow if it did not cost me standing in front of others? As-Sa'di's two negatives, a heart that did not believe and limbs that did not submit, describe the deniers. Their positive counterparts, a heart that believes and limbs that yield, describe what the mindful of 7:35 are asked to build.",
+            "bn": "এভাবে পড়লে আয়াতটি ৭:৩৫-এর ব্যাখ্যাগুলোকে প্রশ্নে পরিণত করে। এমন কোনো হুকুম কি আছে, যা অন্তরে মানি অথচ হাত-পা থেকে দূরে রাখি? এমন কোনো আয়াত কি আছে, যা মানুষের সামনে মর্যাদা না হারালে অনুসরণ করতাম? সা'দীর দুটি নেতিবাচক কথা, এমন অন্তর যা ঈমান আনেনি আর এমন অঙ্গ যা নত হয়নি, মিথ্যারোপকারীদের বর্ণনা। এর ইতিবাচক রূপ, ঈমানদার অন্তর আর অনুগত অঙ্গ, হলো ৭:৩৫-এর তাকওয়াবানকে যা গড়ে তুলতে বলা হয়েছে তার ছবি।"
+          },
+          {
+            "en": "There is also mercy in the order. The promise came first, in 7:35, and the warning second. Al-Baghawi's reading of the promise, no fear when people fear and no grief when they grieve, is held out before the Fire is ever named. The verse that follows is not a door slammed but the other side of an offer. Each time a verse reaches a person, the address of 7:35 is renewed, and the answer is still being written.",
+            "bn": "ক্রমটির মধ্যে রহমতও আছে। প্রতিশ্রুতি এসেছে আগে, ৭:৩৫-এ, আর সতর্কবাণী পরে। প্রতিশ্রুতির যে ব্যাখ্যা বাগাভী দেন, মানুষ যখন ভয় পাবে তখন তাদের ভয় নেই, মানুষ যখন দুঃখ পাবে তখন তারা দুঃখ পাবে না, তা সামনে রাখা হয়েছে আগুনের নাম আসার আগেই। পরের আয়াতটি তাই সজোরে বন্ধ করা দরজা নয়। এটি একটি প্রস্তাবের অপর পিঠ। যতবার কোনো আয়াত কারও কাছে পৌঁছায়, ৭:৩৫-এর সম্বোধন নতুন করে আসে। জবাব লেখা তখনো শেষ হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "7:38": {
     "sections": [
       {

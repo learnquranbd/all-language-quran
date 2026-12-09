@@ -43699,6 +43699,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Rely on Allah alone and own your choices; no one's promise to carry your sin can move it, because each soul bears only its own load.",
     "lessonBn": "কেবল আল্লাহর উপর ভরসা রাখুন আর নিজের সিদ্ধান্তের দায় নিজে নিন। কারও আশ্বাসে আপনার গুনাহ সরে যায় না, কারণ প্রত্যেকে কেবল নিজের বোঝাই বইবে।"
+  },
+  "7:36": {
+    "reflectionEn": "Two verses, one address. The first tells the children of Adam that messengers will come from among them, reciting His verses, and that whoever guards himself and sets things right will have no fear and no grief. The second, this one, names the other answer: to deny those same verses and be too proud for them. No third answer is offered. A verse, once heard, does not stay neutral; it is either taken in or turned away from. Denial need not be loud. It can be a heart that quietly does not believe, and pride can be a hand that never moves to act. When a verse reaches me, which half of the pair am I writing myself into?",
+    "reflectionBn": "দুটি আয়াত, একটিই সম্বোধন। প্রথমটি আদম সন্তানদের জানায়, তাদেরই মধ্য থেকে রাসূলরা আসবেন, তাঁর আয়াত পড়ে শোনাবেন। যে নিজেকে বাঁচিয়ে চলবে আর নিজেকে শুধরে নেবে, তার কোনো ভয় নেই, কোনো দুঃখও নেই। দ্বিতীয়টি, এই আয়াত, অন্য জবাবটির নাম বলে দেয়: সেই আয়াতগুলোকেই মিথ্যা বলা আর সেগুলোর সামনে অহংকার দেখানো। তৃতীয় কোনো জবাবের কথা এখানে নেই। একবার কানে পৌঁছানোর পর আয়াত আর নিরপেক্ষ থাকে না। হয় তাকে গ্রহণ করা হয়, নয়তো তার থেকে মুখ ফেরানো হয়। অস্বীকার সবসময় উচ্চকণ্ঠ হয় না। হতে পারে এমন এক অন্তর, যা চুপচাপ বিশ্বাস করে না। অহংকারও হতে পারে এমন এক হাত, যা আমলের জন্য কখনো নড়ে না। কোনো আয়াত যখন আমার কাছে পৌঁছায়, এই জোড়ার কোন অর্ধেকে আমি নিজের নাম লিখছি?",
+    "pointsEn": [
+      "Which verse have I heard many times and agreed with, yet never once acted on?",
+      "Is there a command I keep at a distance because obeying it would make me feel smaller in front of people?",
+      "When a verse corrects something I am used to doing, is my first move to look for a way around it?",
+      "What would it mean for me, this week, to set right one deed I know I have been spoiling?",
+      "Do I hear the warning in the Qur'an as addressed to others, and only the good news as addressed to me?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত আমি বহুবার শুনেছি, মেনেও নিয়েছি, অথচ একবারও আমল করিনি?",
+      "এমন কোনো হুকুম কি আছে, যা আমি দূরে সরিয়ে রাখি, কারণ তা মানলে মানুষের সামনে নিজেকে ছোট মনে হবে?",
+      "কোনো আয়াত যখন আমার অভ্যস্ত কোনো কাজ শুধরে দেয়, আমার প্রথম চেষ্টা কি তা এড়িয়ে যাওয়ার পথ খোঁজা?",
+      "এ সপ্তাহে যে আমলটা আমি নষ্ট করে চলেছি বলে জানি, তার একটাকে শুধরে নেওয়া আমার জন্য কী অর্থ বহন করবে?",
+      "কুরআনের সতর্কবাণী কি আমি অন্যদের উদ্দেশে বলা মনে করি, আর সুসংবাদটুকু শুধু নিজের জন্য?"
+    ],
+    "lessonEn": "Every verse that reaches you asks for an answer; meet it with belief in the heart and obedience in the deed, never with denial or pride.",
+    "lessonBn": "যে আয়াতই আপনার কাছে পৌঁছায়, তা একটা জবাব চায়। অস্বীকার বা অহংকার দিয়ে নয়, অন্তরের ঈমান আর আমলের আনুগত্য দিয়ে তার জবাব দিন।"
   }
 };
 
