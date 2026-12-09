@@ -50371,6 +50371,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Truth does not wait for your side's approval. Weigh a claim by the knowledge behind it, and when your own knowledge points to the truth, follow it.",
     "lessonBn": "সত্য আপনার দলের সম্মতির অপেক্ষায় বসে থাকে না। কোনো দাবিকে মাপুন তার পেছনের জ্ঞান দিয়ে, আর নিজের জ্ঞান যখন সত্যের দিকে দেখায়, সেদিকেই চলুন।"
+  },
+  "27:1": {
+    "reflectionEn": "An-Naml opens with two letters and then a claim about what is in your hands: these are the verses of the Qur'an and of a clear Book. One revelation carries two names. It is recited, carried on the tongue and heard; it is written, kept on the page and read. And it is clear: plain in what it commands and forbids, plain in what it promises and warns, plain about where it comes from. Yet the very next verse says for whom it is guidance and good news: the believers. The same light falls on every eye, and not every eye opens to it. So the question this verse leaves is not whether the Book is clear. It is whether I come to it to be shown something.",
+    "reflectionBn": "সূরা নামল শুরু হয় দুটি হরফ দিয়ে, তারপর আসে আপনার হাতে থাকা জিনিসটি নিয়ে একটি দাবি: এগুলো কুরআনের আয়াত, এক সুস্পষ্ট কিতাবের আয়াত। একই ওহির দুই নাম। এটি তিলাওয়াত হয়, মুখে মুখে চলে, কানে পৌঁছায়। আবার এটি লেখা হয়, পাতায় থাকে, চোখে পড়া হয়। আর এটি স্পষ্ট। কী করতে বলে আর কী নিষেধ করে, কী প্রতিশ্রুতি দেয় আর কী সতর্ক করে, কোথা থেকে এসেছে, সবই খোলাখুলি। তবু ঠিক পরের আয়াতই জানিয়ে দেয়, এ হিদায়াত ও সুসংবাদ কাদের জন্য: মুমিনদের জন্য। আলো সবার চোখে একইভাবে পড়ে, কিন্তু সব চোখ খোলে না। তাই এ আয়াত যে প্রশ্ন রেখে যায়, তা কিতাব স্পষ্ট কি না তা নিয়ে নয়। প্রশ্নটা হলো, আমি কি কিছু দেখতে চেয়ে এর কাছে আসি?",
+    "pointsEn": [
+      "Do I meet the Qur'an more as something I recite or as something I read and study, and which of the two have I been neglecting?",
+      "When a verse is plain about what it asks of me, do I act on it, or keep looking for a reading that asks less?",
+      "What is the last thing the Qur'an made clear to me that I had not seen before, and what did I do with it?",
+      "Do I open the Book to be shown something, or only to be able to say I finished my portion for the day?",
+      "If the same light reaches everyone, what in my own heart might be keeping some of it out?"
+    ],
+    "pointsBn": [
+      "কুরআনের সঙ্গে আমার দেখা কি বেশি হয় তিলাওয়াতে, নাকি পড়ে বুঝতে গিয়ে? দুটোর কোনটাকে আমি অবহেলা করে আসছি?",
+      "কোনো আয়াত যখন সোজাসুজি বলে দেয় আমার কাছে কী চাওয়া হচ্ছে, আমি কি সে অনুযায়ী আমল করি, নাকি এমন কোনো ব্যাখ্যা খুঁজি যা কম দাবি করে?",
+      "কুরআন শেষবার কোন কথাটা আমার সামনে স্পষ্ট করেছে, যা আগে আমি দেখিনি? তারপর আমি তা নিয়ে কী করেছি?",
+      "কিতাব খুলি কি কিছু দেখার জন্য, নাকি শুধু এটুকু বলতে পারার জন্য যে আজকের অংশটা শেষ হলো?",
+      "আলো যদি সবার কাছে একইভাবে পৌঁছায়, তবে আমার নিজের মনের কোন জিনিস তার কিছুটা আটকে রাখছে?"
+    ],
+    "lessonEn": "The Qur'an is both recited and written, and plain in what it asks. Come to it to be shown, and let what it makes clear change what you do.",
+    "lessonBn": "কুরআন একাধারে তিলাওয়াতের জিনিস আর লেখা কিতাব, আর যা চায় তা স্পষ্ট করে বলে। এর কাছে আসুন কিছু দেখার জন্য, আর যা স্পষ্ট হয় তা দিয়ে নিজের আমল বদলান।"
   }
 };
 

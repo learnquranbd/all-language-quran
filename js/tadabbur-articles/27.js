@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "27:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Letters, Then a Claim",
+          "bn": "দুই হরফ, তারপর এক দাবি"
+        },
+        "p": [
+          {
+            "en": "Ta Sin. Tilka ayatu al-Qur'ani wa-kitabin mubin: these are the verses of the Qur'an and of a clear Book. The verse that opens Surat an-Naml is six Arabic words long, the letter pair Ta Sin counted as a single word. Al-Qurtubi records that the surah is Makkan in its entirety by the statement of all, with ninety-three verses, though some put it at ninety-four. Al-Baghawi also marks it Makkan. The sentence does not stop where the verse ends. It runs straight on into the next: guidance and good tidings for the believers (27:2).",
+            "bn": "ত্বা-সীন। তিলকা আয়াতুল কুরআনি ওয়া কিতাবিম মুবীন: এগুলো কুরআনের আয়াত, আর এক সুস্পষ্ট কিতাবের আয়াত। সূরা নামলের প্রথম এই আয়াতে আরবি শব্দ ছয়টি, ত্বা-সীন হরফ জোড়াকে একটি শব্দ ধরে। কুরতুবী জানান, সবার কথামতোই সূরাটি পুরোপুরি মক্কী, আয়াত ৯৩টি, যদিও কেউ কেউ ৯৪টি বলেছেন। বাগাভীও একে মক্কী বলেছেন। আয়াত শেষ হলেও বাক্য থামে না, সোজা গিয়ে মেশে পরের আয়াতে: মুমিনদের জন্য হিদায়াত ও সুসংবাদ (২৭:২)।"
+          },
+          {
+            "en": "Where the verse sits is part of what it means. The next verses name the believers the promise is for, then turn to those who do not believe in the Hereafter, and 27:6 tells the Prophet ﷺ from whom the Qur'an reaches him. Verses 27:3 and 27:6 have their own reflections. This reflection stays with the opening sentence and two things it says about the Book: that it bears two names at once, and that it is mubin, clear. Al-Qurtubi, al-Baghawi and Ibn Kathir all gloss tilka, literally those, as these. Al-Qurtubi adds that what is pointed to is this surah.",
+            "bn": "আয়াতটি কোথায় বসেছে, সেটাও তার অর্থের অংশ। পরের আয়াতগুলো প্রথমে বলে দেয় প্রতিশ্রুতিটা কোন মুমিনদের জন্য, তারপর ফেরে আখিরাতে অবিশ্বাসীদের দিকে। আর ২৭:৬ আয়াত নবী ﷺ-কে জানায়, কুরআন তাঁর কাছে কার কাছ থেকে আসে। ২৭:৩ ও ২৭:৬ আয়াতের আলাদা আলোচনা আছে। এখানে আমরা থাকব শুরুর বাক্যটির সঙ্গে, আর কিতাব সম্পর্কে তার দুটি কথার সঙ্গে: কিতাবের দুটি নাম একসঙ্গে, আর তা মুবীন, সুস্পষ্ট। তিলকা শব্দের আক্ষরিক অর্থ 'ওগুলো', কিন্তু কুরতুবী, বাগাভী ও ইবন কাসীর তিনজনই এর অর্থ করেছেন 'এগুলো'। কুরতুবী যোগ করেন, ইঙ্গিতটা এই সূরার দিকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By the Hearing, the Subtle",
+          "bn": "সর্বশ্রোতা, সূক্ষ্মদর্শীর শপথ"
+        },
+        "p": [
+          {
+            "en": "On the letters themselves, most of the commentaries fetched for this verse point back. Al-Muyassar and al-Qurtubi refer the reader to what was said at the opening of al-Baqara; Ibn Kathir's English abridgement does the same, and his Arabic text reprints his general list of views. The reflection on 26:1, which opens with Ta Sin Mim, has already walked through that list, and it is not retold here. At-Tabari also says he has explained these letters earlier in his book. What he adds at this verse is one report, and a consequence he draws from it.",
+            "bn": "হরফগুলোর অর্থ নিয়ে এ আয়াতের জন্য আনা তাফসীরগুলোর বেশিরভাগ পাঠককে পেছনে ফেরত পাঠায়। মুয়াসসার আর কুরতুবী বলেন, এ আলোচনা সূরা বাকারার শুরুতে হয়ে গেছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও তা-ই করে, আর তাঁর আরবি পাঠে মতামতের পুরো তালিকাটি আবার ছাপা আছে। ত্বা-সীন-মীম দিয়ে শুরু হওয়া ২৬:১ আয়াতের আলোচনায় সেই তালিকা একবার ঘুরে দেখা হয়েছে, এখানে আর তার পুনরাবৃত্তি হবে না। তাবারীও জানান, নিজের কিতাবের আগের অংশে তিনি এ হরফগুলোর কথা বলে এসেছেন। এ আয়াতে তিনি নতুন যা আনেন তা হলো একটি বর্ণনা, আর তা থেকে টানা একটি সিদ্ধান্ত।"
+          },
+          {
+            "en": "He gives the report with its chain, through 'Ali ibn Abi Talha from Ibn 'Abbas (RA): Ta Sin is an oath Allah swore, and it is among the names of Allah. Al-Baghawi relays from Ibn 'Abbas only that it is a name of Allah. On this view, at-Tabari says, the meaning must be: by the All-Hearing, the Subtle, these verses that I have sent down to you, O Muhammad, are the verses of the Qur'an and the verses of a clear Book. He does not say which letter stands for which name. Read this way, the verse is a sworn statement about what the Book is.",
+            "bn": "বর্ণনাটি তিনি সনদসহ আনেন, আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে: ত্বা-সীন একটি শপথ, যা আল্লাহ করেছেন, আর এটি আল্লাহর নামগুলোর একটি। বাগাভী ইবন আব্বাস (রাঃ) থেকে শুধু এটুকু আনেন যে এটি আল্লাহর একটি নাম। তাবারী বলেন, এ মত মানলে অর্থ দাঁড়াবে: সর্বশ্রোতা, সূক্ষ্মদর্শীর শপথ, হে মুহাম্মাদ, তোমার কাছে আমি যে আয়াতগুলো নাযিল করেছি, সেগুলো কুরআনের আয়াত, এক সুস্পষ্ট কিতাবের আয়াত। কোন হরফ কোন নামের জায়গায়, তা তিনি বলেন না। এভাবে পড়লে আয়াতটি হয়ে যায় শপথ করে বলা একটি কথা, আর সে কথা কিতাবটি আসলে কী, তা নিয়েই।"
+          },
+          {
+            "en": "Ibn Kathir, after his list, relays that Ibn Jarir went on to explain each view and to show that none excludes another. The letters can be names of surahs and also names of Allah with which He opens them, each letter pointing to a name and an attribute of His. Nothing prevents one letter, Ibn Jarir is reported to say, from pointing to a name, an attribute and a span of time, since one word can carry many meanings. His example is umma: a religion (43:22), a man obedient to Allah (16:120), a group of people (28:23 and 16:36), and a span of time (12:45).",
+            "bn": "ইবন কাসীর মতামতের তালিকা শেষ করে জানান, ইবন জারীর প্রতিটি মতের ব্যাখ্যা দিয়ে দেখিয়েছেন যে কোনোটি অন্যটিকে বাতিল করে না। হরফগুলো সূরার নামও হতে পারে, আবার আল্লাহর নামও, যা দিয়ে তিনি সূরা শুরু করেন। প্রতিটি হরফ তাঁর কোনো নাম ও গুণের দিকে ইঙ্গিত করে। ইবন জারীরের বলে বর্ণিত কথা হলো, একই হরফ একসঙ্গে নাম, গুণ আর সময়ের মেয়াদ বোঝালে কোনো বাধা নেই, কারণ একটি শব্দ অনেক অর্থ বহন করতে পারে। তাঁর উদাহরণ উম্মাহ শব্দটি: দ্বীন (৪৩:২২), আল্লাহর অনুগত মানুষ (১৬:১২০), মানুষের দল (২৮:২৩ ও ১৬:৩৬), আর সময়ের একটি পর্ব (১২:৪৫)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Book Called by Two Names",
+          "bn": "দুই নামে ডাকা এক কিতাব"
+        },
+        "p": [
+          {
+            "en": "The verse gives the Book two names in a single breath, al-Qur'an and kitab. Al-Muyassar puts it plainly: the Qur'an is the Book, and Allah joined the two names for it. Al-Qurtubi notices something in the grammar. Al-Qur'an comes with the definite article and kitabin mubin comes without it, yet both are definite in meaning. He compares it to saying of a man that he is a man of reason, or that he is the man of reason. Whichever form the speaker uses, the same man is meant, and the same Book is meant here.",
+            "bn": "আয়াতটি একই নিঃশ্বাসে কিতাবকে দুটি নামে ডাকে: আল-কুরআন আর কিতাব। মুয়াসসার সোজা কথায় বলেন, কুরআনই সেই কিতাব, আল্লাহ এর জন্য দুটি নাম একসঙ্গে এনেছেন। কুরতুবী নজর দেন ব্যাকরণে। আল-কুরআন এসেছে নির্দিষ্টবাচক 'আল' সহ, আর কিতাবিম মুবীন এসেছে তা ছাড়া, অথচ অর্থে দুটোই নির্দিষ্ট। তাঁর তুলনাটা এমন: কারও সম্পর্কে বলা যায় 'অমুক বুদ্ধিমান এক লোক', আবার বলা যায় 'অমুক সেই বুদ্ধিমান লোক'। যেভাবেই বলা হোক, মানুষটি একই। এখানেও কিতাব একটিই।"
+          },
+          {
+            "en": "Why two names? Al-Qurtubi's answer is brief: because it is something that appears by being written and appears by being recited. He leaves the derivation of the two words to his discussion of al-Baqara, and the point needs little more. The same revelation reaches people through the ear and through the eye. It travels in recitation and is kept in writing. The verse names both at its very opening, so neither the reciter's voice nor the written page can be treated as an afterthought to the other.",
+            "bn": "দুই নাম কেন? কুরতুবীর জবাব ছোট: কারণ এটি এমন জিনিস, যা প্রকাশ পায় লেখার মাধ্যমে, আবার প্রকাশ পায় পাঠের মাধ্যমে। শব্দ দুটির উৎপত্তির আলোচনা তিনি রেখে এসেছেন সূরা বাকারায়, আর কথাটা বুঝতে এর বেশি লাগেও না। একই ওহি মানুষের কাছে পৌঁছায় কান দিয়ে, আবার চোখ দিয়েও। তিলাওয়াতে তা মুখে মুখে চলে, লেখায় তা সংরক্ষিত থাকে। আয়াত একেবারে শুরুতেই দুটোর নাম নিয়েছে। তাই কারির কণ্ঠ কিংবা লেখা পাতা, কোনোটিকেই অন্যটির তুলনায় গৌণ ভাবার সুযোগ নেই।"
+          },
+          {
+            "en": "Al-Qurtubi then points to al-Hijr, which opens tilka ayatu al-kitabi wa-qur'anin mubin (15:1). There the order is reversed: the Book comes first and definite, the Qur'an second and indefinite. His explanation is that each of the two names can serve either as a definite name or as a description. At-Tabari adds the grammar of an-Naml's own phrase: kitabin is in the genitive because it is joined to al-Qur'an. So the verses are the verses of the Qur'an and the verses of a clear Book, which is how al-Qurtubi and al-Baghawi spell the phrase out.",
+            "bn": "এরপর কুরতুবী দেখান সূরা হিজরের শুরু: তিলকা আয়াতুল কিতাবি ওয়া কুরআনিম মুবীন (১৫:১)। সেখানে ক্রম উল্টো। কিতাব আগে এবং নির্দিষ্টবাচক, কুরআন পরে এবং অনির্দিষ্ট। তাঁর ব্যাখ্যা, দুটি নামের যেকোনোটিকে নির্দিষ্ট নাম হিসেবেও আনা যায়, বিশেষণ হিসেবেও। নামলের বাক্যাংশের ব্যাকরণটা ধরিয়ে দেন তাবারী: কিতাবিন শব্দটি আল-কুরআনের সঙ্গে যুক্ত বলেই যের-যুক্ত, মাজরূর। অর্থাৎ আয়াতগুলো কুরআনের আয়াত, আবার এক সুস্পষ্ট কিতাবেরও আয়াত। কুরতুবী আর বাগাভী বাক্যাংশটি ঠিক এভাবেই খুলে বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear to the One Who Ponders",
+          "bn": "যে ভেবে দেখে, তার কাছে স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "Mubin is read in two directions in the commentaries fetched here. For al-Muyassar and Ibn Kathir it means clear, plain in itself. For at-Tabari it means making something plain to a reader, and he says what. It shows whoever ponders it and thinks on it with understanding that it is from Allah, that He sent it down to the Prophet ﷺ, and that neither he nor anyone else among Allah's creatures made it up. His reason: no creature is able to bring its like, even if jinn and humankind backed each other in the attempt. The wording recalls 17:88.",
+            "bn": "মুবীন শব্দটি এখানকার তাফসীরগুলোতে দুই দিক থেকে ব্যাখ্যা পেয়েছে। মুয়াসসার আর ইবন কাসীরের কাছে এর অর্থ নিজেই স্পষ্ট, পরিষ্কার। তাবারীর কাছে এর অর্থ পাঠকের সামনে কিছু স্পষ্ট করে দেওয়া, আর কী স্পষ্ট করে তাও তিনি বলে দেন। যে এ কিতাব নিয়ে ভাবে, বুঝে বুঝে চিন্তা করে, তার কাছে এটি পরিষ্কার করে দেয় যে এটি আল্লাহর কাছ থেকে এসেছে, তিনিই নবী ﷺ-এর কাছে তা নাযিল করেছেন। নবী ﷺ নিজে তা বানাননি, আল্লাহর সৃষ্টির আর কেউও না। কারণ সৃষ্টির কেউ এর মতো কিছু আনতে পারে না, জিন আর মানুষ পরস্পরের সাহায্যকারী হলেও। কথাটা মনে করিয়ে দেয় ১৭:৮৮ আয়াত।"
+          },
+          {
+            "en": "Notice the condition at-Tabari builds into it. The Book shows where it comes from to whoever ponders it, man tadabbarahu, and who thinks on it with understanding. That is the verb from which this module takes its name. The clarity belongs to the Book itself. But in at-Tabari's wording the seeing of it comes to the reader who turns the verses over, asks what they mean and stays with them. A glance passing quickly across the page is not what he describes, and it is not what the verse rewards.",
+            "bn": "তাবারী এখানে যে শর্তটি জুড়ে দেন, সেটা খেয়াল করুন। কিতাব তার উৎস দেখিয়ে দেয় সেই পাঠককে, যে তা নিয়ে তাদাব্বুর করে, মান তাদাব্বারাহু, আর বুঝে চিন্তা করে। এই তাদাব্বুর শব্দ থেকেই এ আলোচনা-মালার নাম। স্পষ্টতা কিতাবেরই গুণ। কিন্তু তাবারীর ভাষায় তা চোখে পড়ে সেই পাঠকের, যে আয়াতগুলো উল্টে-পাল্টে দেখে, অর্থ জানতে চায়, আর সেখানে কিছুক্ষণ থামে। পাতার ওপর দিয়ে তাড়াহুড়ো করে চোখ বুলিয়ে যাওয়ার কথা তিনি বলেননি, আয়াতও সে পাঠের পুরস্কার দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Command, Promise and Proof",
+          "bn": "আদেশ, প্রতিশ্রুতি আর প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "The other commentators name what has been made plain. For al-Qurtubi it is called mubin because in it He has made plain His command and His prohibition, the lawful and the forbidden, His promise and His threat. Al-Muyassar calls its verses clear in meaning and plain in what they point to, regarding the knowledge, wisdom and laws the Book holds, and names it al-kitab al-'aziz, the mighty Book. Ibn Kathir's gloss is the shortest of all: bayyin wadih, plain and evident. His English abridgement renders it the same way and moves on to the next verse.",
+            "bn": "বাকি তাফসীরকারেরা বলেন, কী কী স্পষ্ট করা হয়েছে। কুরতুবীর মতে একে মুবীন বলা হয়েছে, কারণ আল্লাহ এতে তাঁর আদেশ ও নিষেধ, হালাল ও হারাম, প্রতিশ্রুতি ও হুঁশিয়ারি খোলাখুলি বলে দিয়েছেন। মুয়াসসার বলেন, এর আয়াতগুলো অর্থে সুস্পষ্ট, আর কিতাবে যে জ্ঞান, হিকমত ও বিধান আছে, সেদিকে ইঙ্গিতেও পরিষ্কার। কিতাবটিকে তিনি বলেন আল-কিতাবুল আযীয, মহাপরাক্রান্ত কিতাব। সবচেয়ে ছোট ব্যাখ্যা ইবন কাসীরের: বাইয়িন ওয়াদিহ, সুস্পষ্ট ও পরিষ্কার। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণও একই অর্থ দিয়ে পরের আয়াতে চলে যায়।"
+          },
+          {
+            "en": "Put side by side, these readings describe two kinds of clarity. At-Tabari's is clarity about the source: a reader who reflects comes to see that no human being composed this. Al-Qurtubi's and al-Muyassar's is clarity about the content: what to do and what to leave, what is promised and what is warned of. The first answers whether the Book can be trusted; the second answers what it asks once it is trusted. The reflection on 15:1 sets out what at-Tabari and al-Baghawi said of mubin at that verse. The readings here are those given at this verse.",
+            "bn": "পাশাপাশি রাখলে এখানে দুই রকম স্পষ্টতা দেখা যায়। তাবারীরটা উৎস নিয়ে: যে পাঠক ভাবে, সে বুঝতে পারে কোনো মানুষ এ বাণী রচনা করেনি। কুরতুবী আর মুয়াসসারেরটা বিষয়বস্তু নিয়ে: কী করতে হবে, কী ছাড়তে হবে, কিসের প্রতিশ্রুতি, কিসের হুঁশিয়ারি। প্রথমটি জবাব দেয়, এ কিতাবে আস্থা রাখা যায় কি না। দ্বিতীয়টি জবাব দেয়, আস্থা রাখার পর কিতাব কী চায়। ১৫:১ আয়াতের আলোচনায় সেখানে তাবারী ও বাগাভী মুবীন নিয়ে যা বলেছেন, তা এসেছে। এখানে যা বলা হলো, তা এই আয়াতেরই ব্যাখ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs as Plain as the Sun",
+          "bn": "সূর্যের মতো স্পষ্ট নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse first for its tone. Allah, he says, alerts His servants to the greatness of the Qur'an and points to it with a pointing that signals honour. Then he opens the word ayat. These are the highest of signs, the strongest of proofs and the clearest of indications, pointing to the noblest aims, the best of deeds and the purest of character. They carry truthful reports and good commands, and they forbid every harmful deed and every blameworthy trait.",
+            "bn": "সা'দী প্রথমে আয়াতের সুরটা ধরেন। তিনি বলেন, আল্লাহ এখানে বান্দাদের কুরআনের মহত্ত্বের দিকে সজাগ করছেন, আর তার দিকে এমনভাবে ইশারা করছেন যাতে সম্মান বোঝা যায়। তারপর তিনি আয়াত শব্দটি খুলে বলেন। এগুলো সর্বোচ্চ নিদর্শন, সবচেয়ে মজবুত প্রমাণ, সবচেয়ে পরিষ্কার দলিল। এগুলো পথ দেখায় সবচেয়ে মহৎ লক্ষ্য, সেরা আমল আর সবচেয়ে পবিত্র চরিত্রের দিকে। এতে আছে সত্য সংবাদ আর উত্তম আদেশ, আর আছে প্রতিটি ক্ষতিকর কাজ ও প্রতিটি নিন্দনীয় স্বভাবের নিষেধ।"
+          },
+          {
+            "en": "His most vivid line is about their clarity. To an insight that has light in it, these verses are as plain as the sun is to the eyes. They tell of the unseen, past and future, just as it was and as it will be. They call to knowing the Mighty Lord through His beautiful names, His lofty attributes and His perfect acts. And they have made His messengers and His close friends known to us, describing them until it is as though we were looking at them with our own eyes.",
+            "bn": "স্পষ্টতা নিয়ে তাঁর বাক্যটিই সবচেয়ে উজ্জ্বল। যে অন্তর্দৃষ্টিতে আলো আছে, তার কাছে এ আয়াতগুলো ততটাই স্পষ্ট, যতটা চোখের কাছে সূর্য। এগুলো অতীত আর ভবিষ্যতের গায়েবের খবর দেয়, যা ঘটেছে আর যা ঘটবে ঠিক সেভাবেই। এগুলো ডাকে মহান রবকে চিনতে, তাঁর সুন্দর নাম, উঁচু গুণাবলি আর পূর্ণাঙ্গ কাজের ভেতর দিয়ে। আর এগুলো আমাদের চিনিয়েছে তাঁর রাসূলদের ও তাঁর প্রিয় বান্দাদের। এমনভাবে তাঁদের বর্ণনা দিয়েছে, যেন আমরা নিজের চোখে তাঁদের দেখছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Light Not All Took",
+          "bn": "যে আলো সবাই নেয়নি"
+        },
+        "p": [
+          {
+            "en": "Then as-Sa'di turns. For all this, he says, many people did not benefit from these verses, nor were the obstinate guided by them. He gives the reason in a phrase: to guard the verses from anyone in whom there is no good, and in whose heart there is no soundness and no purity. Only those whom Allah singled out for faith were guided by them, those whose hearts were lit by it and whose inner selves were made clear.",
+            "bn": "তারপর সা'দীর কথা মোড় নেয়। তিনি বলেন, এত কিছুর পরও বহু মানুষ এ আয়াতগুলো থেকে উপকার পায়নি, আর একগুঁয়েরা এগুলো থেকে হিদায়াত পায়নি। কারণটা তিনি এক কথায় বলেন: আয়াতগুলোকে হেফাজত করা এমন লোক থেকে, যার মধ্যে কোনো কল্যাণ নেই, যার অন্তরে নেই সততা, নেই পবিত্রতা। হিদায়াত পেয়েছে কেবল তারা, যাদের আল্লাহ ঈমানের জন্য বেছে নিয়েছেন, যাদের অন্তর তাতে আলোকিত হয়েছে আর ভেতরটা পরিষ্কার হয়েছে।"
+          },
+          {
+            "en": "The next verse says something close in its own words: the Book is guidance and good tidings for the believers (27:2). As-Sa'di's reading does not settle how Allah's singling out and a person's own turning meet, and this reflection does not try to. It does place the question where a reader can act on it. A Book as plain as the sun, by his description, lacks nothing in light. What stays open is the state of the heart that receives it.",
+            "bn": "ঠিক পরের আয়াতও নিজের ভাষায় কাছাকাছি কথা বলে: কিতাবটি মুমিনদের জন্য হিদায়াত ও সুসংবাদ (২৭:২)। আল্লাহর বেছে নেওয়া আর মানুষের নিজের ফিরে আসা কীভাবে মেলে, সে প্রশ্নের মীমাংসা সা'দীর এ ব্যাখ্যায় নেই, এ আলোচনাও তা করতে যাবে না। তবে প্রশ্নটাকে তা এমন জায়গায় রাখে, যেখানে পাঠকের করার কিছু আছে। তাঁর বর্ণনায় যে কিতাব সূর্যের মতো স্পষ্ট, তাতে আলোর কোনো ঘাটতি নেই। খোলা থাকে শুধু সেই অন্তরের অবস্থা, যার কাছে আলোটা পৌঁছায়।"
+          },
+          {
+            "en": "Two further points keep the passage in proportion. As-Sa'di describes how the Book has been received; his words license no verdict against any living person or community who has not yet taken it, and what is in any heart is known to Allah. And the guarding he speaks of is Allah's own, not a task handed to readers. Those who do not believe in the Hereafter are taken up from 27:4, and that verse is left to its own reflection.",
+            "bn": "কথাটা যাতে মাত্রা না ছাড়ায়, সেজন্য দুটি বিষয় মনে রাখা দরকার। সা'দী বলছেন, মানুষ কিতাবটিকে কীভাবে নিয়েছে। কোনো জীবিত মানুষ বা জনগোষ্ঠী এখনো তা গ্রহণ করেনি বলে তাদের বিরুদ্ধে রায় দেওয়ার অনুমতি তাঁর কথায় নেই। কার অন্তরে কী আছে, তা আল্লাহই জানেন। আর যে হেফাজতের কথা তিনি বলেন, তা আল্লাহর নিজের কাজ, পাঠকের হাতে তুলে দেওয়া কোনো দায়িত্ব নয়। আখিরাতে অবিশ্বাসীদের প্রসঙ্গ শুরু হয় ২৭:৪ থেকে, সে আয়াতের আলোচনা তার নিজের জায়গায় হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited, Read, and Shown",
+          "bn": "তিলাওয়াত, পাঠ, আর দেখা"
+        },
+        "p": [
+          {
+            "en": "No commentary fetched for this verse attaches a hadith to it, and none is offered here. What the verse gives instead is a way of coming to the Book. It is Qur'an, so it is to be recited and listened to. It is kitab, so it is to be read, kept and returned to on the page. Both names belong to one revelation, and a believer who only recites it, or only studies it, has met it under one of its two names.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এখানেও হাদীস আনা হয়নি। হাদীসের বদলে আয়াতটি দেয় কিতাবের কাছে আসার একটা পথ। এটি কুরআন, তাই তিলাওয়াত করতে হয়, কান পেতে শুনতে হয়। এটি কিতাব, তাই পড়তে হয়, যত্নে রাখতে হয়, বারবার পাতায় ফিরে আসতে হয়। দুটি নামই একই ওহির। যে শুধু তিলাওয়াত করে, কিংবা শুধু অধ্যয়ন করে, সে এর দুই নামের একটির সঙ্গেই পরিচিত হয়েছে।"
+          },
+          {
+            "en": "It is also mubin, and each reading of that word asks something of the reader: at-Tabari's a mind that ponders, al-Qurtubi's a readiness to take a command as a command and a promise as a promise, as-Sa'di's a heart with some good in it, ready to be lit. The surah that opens here soon brings prophets before the reader: Musa (AS) at the fire, Sulayman (AS) among the birds and the ants. As-Sa'di's line, as though we were looking at them, can be tested on those very pages.",
+            "bn": "কিতাবটি মুবীনও, আর এ শব্দের প্রতিটি ব্যাখ্যা পাঠকের কাছে কিছু চায়। তাবারীরটা চায় ভাবনাশীল মন। কুরতুবীরটা চায় আদেশকে আদেশ আর প্রতিশ্রুতিকে প্রতিশ্রুতি হিসেবে নেওয়ার প্রস্তুতি। সা'দীরটা চায় এমন অন্তর, যাতে কিছু কল্যাণ আছে, যা আলো নিতে তৈরি। এ আয়াত দিয়ে যে সূরার শুরু, তা অল্প পরেই নবীদের পাঠকের সামনে আনে: আগুনের কাছে মূসা (আঃ), পাখি আর পিঁপড়ার মাঝে সুলাইমান (আঃ)। সা'দীর কথাটা, যেন আমরা নিজের চোখে তাঁদের দেখছি, পাঠক সেই পাতাগুলোতেই যাচাই করে নিতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "27:3": {
     "sections": [
       {
