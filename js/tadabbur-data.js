@@ -46955,6 +46955,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The gaps between people here are real but passing; the Hereafter's degrees are greater and decided by deeds, so spend your envy and effort on the rank that lasts.",
     "lessonBn": "দুনিয়ায় মানুষে মানুষে ফারাক সত্যি, তবে তা ক্ষণিকের। আখিরাতের স্তর আরও বড়, আর তা ঠিক হয় আমল দিয়ে। তাই হিংসা আর চেষ্টা খরচ করুন সেই মর্যাদার জন্য, যা টিকে থাকে।"
+  },
+  "16:107": {
+    "reflectionEn": "The verse before this one passes a heavy verdict, and this one stops to give the reason. It is not a gap in the evidence or a doubt nobody could answer. It is a ranking: they loved this life above the next, and guidance was not pressed on people who had already turned it away. No one is named, so the mirror is left for me. Most of my choices are not between faith and disbelief. They are smaller trades, an hour, a principle, a silence, made because something close at hand outweighed what is promised later. Where in my week does the nearer thing win without a contest? And when guidance reaches me, do I take it, or hand it back?",
+    "reflectionBn": "আগের আয়াত কঠিন এক রায় দিয়েছে, আর এ আয়াত থেমে তার কারণ বলে দিচ্ছে। কারণটা প্রমাণের ঘাটতি নয়, জবাবহীন কোনো সংশয়ও নয়। কারণ হলো পছন্দের ক্রম: তারা আখিরাতের উপরে দুনিয়ার জীবনকে বেশি ভালোবেসেছে, আর যারা হিদায়াত আগেই ফিরিয়ে দিয়েছে, তাদের উপর তা চাপিয়ে দেওয়া হয়নি। আয়াতে কারও নাম নেই, তাই আয়নাটা আমার সামনেই রইল। আমার বেশির ভাগ সিদ্ধান্ত ঈমান আর কুফরের মাঝে নয়। সেগুলো ছোট ছোট লেনদেন: একটা ঘণ্টা, একটা নীতি, একটা চুপ থাকা। হাতের কাছের জিনিসটা পরে প্রতিশ্রুত জিনিসের চেয়ে ভারী মনে হয়েছিল বলেই সেগুলো করেছি। আমার সপ্তাহের কোথায় কাছের জিনিসটা কোনো লড়াই ছাড়াই জিতে যায়? আর হিদায়াত যখন আমার কাছে আসে, আমি কি তা গ্রহণ করি, নাকি ফিরিয়ে দিই?",
+    "pointsEn": [
+      "What did I give up this week, even something small, because the gain was immediate and the reward felt far away?",
+      "If someone looked only at how I spend my time and money, which life would they say I love more?",
+      "When a reminder reaches me, a verse or a word of honest advice, do I let it in, or look for a reason to send it back?",
+      "Is there anything I would quietly set my religion aside for, if the price offered were high enough?",
+      "How can I keep this verse as a question for myself rather than a label for someone else?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কী ছেড়ে দিয়েছি, ছোট কিছু হলেও, শুধু এ জন্য যে লাভটা তখনই হাতে আসছিল আর প্রতিদান মনে হচ্ছিল অনেক দূরে?",
+      "কেউ যদি শুধু দেখে আমি সময় আর টাকা কোথায় খরচ করি, সে কোন জীবনকে আমার বেশি প্রিয় বলবে?",
+      "কোনো আয়াত বা আন্তরিক কোনো নসিহত যখন আমার কাছে পৌঁছায়, আমি কি তা ভেতরে ঢুকতে দিই, নাকি ফিরিয়ে দেওয়ার অজুহাত খুঁজি?",
+      "দাম যথেষ্ট বেশি হলে এমন কিছু কি আছে, যার জন্য আমি চুপিচুপি দ্বীনকে একপাশে সরিয়ে রাখতাম?",
+      "এ আয়াতকে অন্যের গায়ে লাগানোর তকমা না বানিয়ে নিজের জন্য প্রশ্ন হিসেবে কীভাবে ধরে রাখব?"
+    ],
+    "lessonEn": "Keep the Hereafter above this world in your choices, and when guidance reaches you, take it rather than hand it back.",
+    "lessonBn": "নিজের সিদ্ধান্তে আখিরাতকে দুনিয়ার উপরে রাখুন, আর হিদায়াত যখন আপনার কাছে আসে, তা ফিরিয়ে না দিয়ে গ্রহণ করুন।"
   }
 };
 

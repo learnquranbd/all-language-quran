@@ -7599,6 +7599,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "That, Pointing Backward",
+          "bn": "পেছনে ফেরানো ইঙ্গিত"
+        },
+        "p": [
+          {
+            "en": "Dhalika bi-annahum istahabbu al-hayata ad-dunya 'ala al-akhirah: that is because they preferred the worldly life over the Hereafter. The verse opens with a pointer. Dhalika, that, reaches back to the verdict at the close of 16:106, where those who turn from faith willingly are told that upon them is wrath from Allah and for them is a great punishment. Al-Qurtubi names the referent in a few words: that is, that wrath. The verse is a clause of reasons attached to a sentence already passed.",
+            "bn": "যালিকা বিআন্নাহুমুস্তাহাব্বুল হায়াতাদ দুনইয়া আলাল আখিরাহ: এর কারণ, তারা আখিরাতের উপরে দুনিয়ার জীবনকে বেশি ভালোবেসেছে। আয়াতের শুরুতেই একটি ইঙ্গিত। যালিকা মানে ‘ওটা’, আর শব্দটা পেছনে ফিরে ১৬:১০৬-এর শেষ রায়ের দিকে আঙুল তোলে। সেখানে বলা হয়েছে, যারা স্বেচ্ছায় ঈমান ছেড়ে যায়, তাদের উপর আল্লাহর গযব, আর তাদের জন্য মহা শাস্তি। কুরতুবী অল্প কথায় বলে দেন ইঙ্গিতটা কীসের দিকে: অর্থাৎ ওই গযব। তাহলে এ আয়াত আসলে আগে ঘোষিত এক রায়ের সঙ্গে জুড়ে দেওয়া কারণের বাক্য।"
+          },
+          {
+            "en": "At-Tabari reads the pointer more widely. His paraphrase runs: Allah's wrath descended on them and the great punishment became due to them, on account of what follows. On his reading, dhalika covers both halves of the verdict in 16:106, the wrath and the punishment, while al-Qurtubi's gloss names only the wrath. The difference is small, and neither denies the other. What matters for the reader is the shape of the passage. The Qur'an does not leave its sentence bare. Having pronounced it, it stops to say why.",
+            "bn": "তাবারী ইঙ্গিতটাকে আরেকটু চওড়া করে পড়েন। তাঁর ভাষ্য এমন: তাদের উপর আল্লাহর গযব নেমেছে আর মহা শাস্তি তাদের জন্য অবধারিত হয়েছে, পরের কথাগুলোর কারণে। তাঁর পাঠে যালিকা ১৬:১০৬-এর রায়ের দুই অংশই ধরে, গযব এবং শাস্তি। কুরতুবীর ব্যাখ্যায় শুধু গযবের নাম আছে। তফাতটা সামান্য, আর কেউ অন্যজনের কথা নাকচ করেন না। পাঠকের কাছে আসল ব্যাপার হলো অংশটির গড়ন। কুরআন তার রায়কে ব্যাখ্যাহীন ফেলে রাখে না। রায় ঘোষণার পর থেমে কারণটাও বলে দেয়।"
+          },
+          {
+            "en": "The passage has said something close to this before. Shortly before, 16:104 states that those who do not believe in the signs of Allah, Allah will not guide them, and for them is a painful punishment. Here the same two elements return, the punishment and the guidance that is not given, now joined to a cause the earlier verse did not name: a love of this life set above the next. The charge between them in 16:103, that a human being was teaching the Prophet ﷺ, belongs to its own verse.",
+            "bn": "এর কাছাকাছি কথা এই অংশে আগেও এসেছে। এর একটু আগে ১৬:১০৪ বলছে, যারা আল্লাহর আয়াতে ঈমান আনে না, আল্লাহ তাদের হিদায়াত দেন না, আর তাদের জন্য আছে যন্ত্রণাদায়ক শাস্তি। এখানে সেই দুটি জিনিস আবার ফিরে এসেছে: শাস্তি, আর না-দেওয়া হিদায়াত। তবে এবার সঙ্গে যুক্ত হয়েছে এমন এক কারণ, যা আগের আয়াতে বলা হয়নি। সেটা হলো আখিরাতের উপরে দুনিয়ার জীবনকে বেশি ভালোবাসা। মাঝখানে ১৬:১০৩-এ যে অভিযোগ এসেছে, এক মানুষ নবী ﷺ-কে শিখিয়ে দেয়, তার আলোচনা সেই আয়াতের জায়গাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Filling In the Pronoun",
+          "bn": "‘তারা’ বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "The verse says they, and names no one. The commentators fill the pronoun in different ways. At-Tabari, explaining this verse, calls them these mushrikun, these idolaters: Allah's wrath descended on these mushrikun. Ibn Kathir reads it as describing people who turned back from faith. They preferred this life to the next, he says, and so they ventured on the apostasy they ventured on for the sake of this world. The abridged English of his commentary puts it the same way: they left the faith for the sake of this world.",
+            "bn": "আয়াত বলছে ‘তারা’, কারও নাম নেয়নি। তাফসীরকারেরা সর্বনামটা ভরাট করেন ভিন্ন ভিন্নভাবে। তাবারী এ আয়াতের ব্যাখ্যায় তাদের বলেন ‘এই মুশরিকরা’: আল্লাহর গযব নেমেছে এই মুশরিকদের উপর। ইবন কাসীর আয়াতটি পড়েন ঈমান থেকে ফিরে যাওয়া লোকদের বর্ণনা হিসেবে। তাঁর কথায়, তারা আখিরাতের চেয়ে দুনিয়াকে বেশি ভালোবেসেছে, তাই দুনিয়ার জন্যই যে মুরতাদ হওয়ার পথে পা বাড়ানোর, সে পথে পা বাড়িয়েছে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একই কথা বলে: তারা দুনিয়ার জন্য দ্বীন ছেড়ে গেছে।"
+          },
+          {
+            "en": "As-Sa'di sharpens the picture. They turned back on their heels, he writes, coveting some scrap of the debris of this world, wanting it, and caring nothing for the good of the Hereafter. The Muyassar goes furthest in joining the verses together. It reads 16:105 to 16:107 as one continuous statement: the one who invents falsehood is the one who spoke the word of disbelief and turned back after his faith, and the wrath upon such people comes from their putting the world and its adornment first.",
+            "bn": "সা'দী ছবিটা আরও তীক্ষ্ণ করেন। তিনি লেখেন, তারা পিঠ ফিরিয়ে পেছনে চলে গেছে দুনিয়ার ভাঙাচোরা টুকরো থেকে কিছু পাওয়ার লোভে। সেদিকেই তাদের ঝোঁক, আর আখিরাতের কল্যাণের প্রতি তারা উদাসীন। মুয়াসসার আয়াতগুলোকে সবচেয়ে ঘনিষ্ঠভাবে জুড়ে দেয়। ১৬:১০৫ থেকে ১৬:১০৭ পর্যন্ত সে একটানা এক বক্তব্য হিসেবে পড়ে। মিথ্যা রচনা করে সেই লোক, যে কুফরের কথা মুখে এনেছে আর ঈমানের পর ফিরে গেছে। আর এমন লোকদের উপর গযবের কারণ, তারা দুনিয়া ও তার চাকচিক্যকে আগে রেখেছে।"
+          },
+          {
+            "en": "So there are two descriptions of the same people. At-Tabari's word names them by the community they belong to; Ibn Kathir, as-Sa'di and the Muyassar name them by the act of turning back for worldly gain. This article does not choose between them. The verse itself identifies no individual, no clan and no town. It describes a choice and what follows from it, and every name put on the pronoun is the commentator's own, attributed to him here.",
+            "bn": "তাহলে একই লোকদের দুই রকম বর্ণনা পাওয়া গেল। তাবারীর শব্দ তাদের চেনায় তারা কোন দলের লোক, সে দিক দিয়ে। ইবন কাসীর, সা'দী ও মুয়াসসার চেনান তাদের কাজ দিয়ে: দুনিয়ার লাভের জন্য ফিরে যাওয়া। এ লেখা দুটির কোনোটির পক্ষ নিচ্ছে না। আয়াত নিজে কোনো ব্যক্তি, গোত্র বা জনপদের নাম বলে না। সে শুধু একটি সিদ্ধান্ত আর তার পরিণতির কথা বলে। সর্বনামের উপর যে নামই বসানো হোক, তা তাফসীরকারের নিজের কথা, আর এখানে তাঁর নামেই উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Bi Governing Two",
+          "bn": "এক ‘বি’, দুই কারণ"
+        },
+        "p": [
+          {
+            "en": "The verse gives its cause in two parts joined by wa, and. The first is bi-annahum istahabbu, because they preferred. The second is wa-anna Allaha la yahdi al-qawma al-kafirin, and that Allah does not guide the disbelieving people. Al-Qurtubi settles how the second part attaches. The anna, he says, stands in the genitive position, coordinated with bi-annahum. Put plainly, the preposition bi, because of, governs both clauses: the verdict rests on their preference and also on the fact that Allah does not guide such a people.",
+            "bn": "আয়াত তার কারণ বলে দুই ভাগে, মাঝখানে ‘ওয়া’, অর্থাৎ ‘আর’। প্রথম ভাগ বিআন্নাহুমুস্তাহাব্বূ: কারণ তারা বেশি ভালোবেসেছে। দ্বিতীয় ভাগ ওয়া আন্নাল্লাহা লা ইয়াহদিল কাওমাল কাফিরীন: আর এ কারণে যে আল্লাহ কাফির সম্প্রদায়কে হিদায়াত দেন না। দ্বিতীয় ভাগটা কীসের সঙ্গে জুড়েছে, কুরতুবী তা মীমাংসা করে দেন। তিনি বলেন, এই ‘আন্না’ যের-অবস্থানে আছে, ‘বিআন্নাহুম’-এর উপর আতফ হয়ে। সোজা কথায়, ‘বি’ অর্থাৎ ‘কারণে’ অব্যয়টি দুটো বাক্যাংশকেই ধরে রেখেছে। রায়ের ভিত্তি তাদের ওই পছন্দ, আর এটাও যে আল্লাহ এমন সম্প্রদায়কে হিদায়াত দেন না।"
+          },
+          {
+            "en": "At-Tabari's paraphrase makes the same structure visible without naming the grammar. He writes min ajli annahum, on account of their having chosen, and then wa li-anna Allah, and because Allah does not grant success. The Muyassar does the same with bi-sabab, by reason of: by reason of their preferring the world, and that Allah does not guide the disbelievers. Ibn Kathir runs the two together in a single sentence. They preferred this life, they ventured on apostasy for its sake, and Allah did not guide their hearts.",
+            "bn": "তাবারী ব্যাকরণের নাম না নিয়েও একই গড়ন স্পষ্ট করে দেন। তিনি লেখেন মিন আজলি আন্নাহুম, অর্থাৎ তারা বেছে নিয়েছে বলে। তারপর ওয়া লিআন্নাল্লাহ, আর এ জন্য যে আল্লাহ তাওফীক দেন না। মুয়াসসারও একই কাজ করে ‘বিসাবাব’ শব্দ দিয়ে, মানে ‘এর কারণে’। দুনিয়াকে প্রাধান্য দেওয়ার কারণে, আর এ কারণে যে আল্লাহ কাফিরদের হিদায়াত দেন না। ইবন কাসীর দুটি কারণকে এক বাক্যে গেঁথে দেন। তারা দুনিয়াকে বেশি ভালোবেসেছে, তার জন্য মুরতাদ হওয়ার পথে পা বাড়িয়েছে, আর আল্লাহ তাদের অন্তরকে হিদায়াত দেননি।"
+          },
+          {
+            "en": "Two causes, then, and the commentators keep both in view. One lies with the people: what they loved, and what they ranked it above. The other lies with Allah: a guidance He does not give to those described. The verse places them side by side and does not explain, in this sentence, how the two meet, and this article will not supply a theory of its own. What the commentators do add is the order in which they set the two out, and that comes in a later section.",
+            "bn": "তাহলে কারণ দুটি, আর তাফসীরকারেরা দুটোকেই চোখের সামনে রাখেন। একটি মানুষের দিকে: তারা কী ভালোবেসেছে, আর কীসের উপরে তাকে স্থান দিয়েছে। অন্যটি আল্লাহর দিকে: যাদের বর্ণনা এসেছে, তাদের তিনি হিদায়াত দেন না। আয়াত দুটোকে পাশাপাশি রেখেছে। দুটো কীভাবে মেলে, এই বাক্যে তার ব্যাখ্যা দেয়নি, আর এ লেখাও নিজের কোনো তত্ত্ব জুড়ে দেবে না। তাফসীরকারেরা যা যোগ করেন, তা হলো দুটোকে তাঁরা কোন ক্রমে সাজান। সে কথা আসবে পরের এক অংশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loved Above, Not Merely Loved",
+          "bn": "শুধু ভালোবাসা নয়, উপরে রাখা"
+        },
+        "p": [
+          {
+            "en": "Istahabbu is built on the root h-b-b, the root of hubb, love. With the preposition 'ala, over or above, it becomes a comparison: to love one thing in preference to another. Al-Qurtubi glosses it with a plainer verb, ikhtaruha, they chose it over the Hereafter, and at-Tabari reaches for the same verb in his paraphrase, ikhtaru. Read closely, the fault the verse names is a ranking. It does not say that they loved the life of this world. It says they loved it over the life to come.",
+            "bn": "ইসতাহাব্বূ শব্দের মূল হা-বা-বা, যে মূল থেকে এসেছে হুব্ব, ভালোবাসা। সঙ্গে ‘আলা’ অব্যয়, মানে ‘উপরে’, যুক্ত হলে তা তুলনা হয়ে দাঁড়ায়: এক জিনিসকে আরেক জিনিসের চেয়ে বেশি ভালোবাসা। কুরতুবী এর অর্থ করেন আরও সাদামাটা এক ক্রিয়া দিয়ে, ইখতারূহা: তারা আখিরাতের বদলে এটাকেই বেছে নিয়েছে। তাবারীও তাঁর ভাষ্যে একই ক্রিয়া ব্যবহার করেন, ইখতারূ। মনোযোগ দিয়ে পড়লে দেখা যায়, আয়াত যে দোষের কথা বলছে, তা হলো ক্রম উল্টে দেওয়া। আয়াত বলছে না যে তারা দুনিয়ার জীবনকে ভালোবেসেছে। বলছে, তারা তাকে আখিরাতের উপরে ভালোবেসেছে।"
+          },
+          {
+            "en": "The Qur'an uses this verb with 'ala in three other places, and each time one thing is set above its opposite. In 9:23 the believers are told not to take their fathers and brothers as allies if they have preferred disbelief over belief. In 14:3 the very pair found here appears again, in the present tense: those who prefer the worldly life over the Hereafter and avert people from the way of Allah, of whom that verse says they are in extreme error. Our verse uses the past tense. The preference is described as already made.",
+            "bn": "‘আলা’-সহ এই ক্রিয়া কুরআনে আরও তিনটি জায়গায় এসেছে, আর প্রতিবার একটি জিনিসকে তার বিপরীতের উপরে রাখা হয়েছে। ৯:২৩-এ মুমিনদের বলা হয়েছে, পিতা ও ভাইয়েরা যদি ঈমানের চেয়ে কুফরকে বেশি ভালোবাসে, তবে তাদের অভিভাবক-বন্ধু বানিয়ো না। ১৪:৩-এ ঠিক এই জোড়াটাই আবার এসেছে, বর্তমান কালে: যারা আখিরাতের চেয়ে দুনিয়ার জীবনকে বেশি ভালোবাসে আর মানুষকে আল্লাহর পথ থেকে ফিরিয়ে রাখে। সে আয়াত তাদের বলে বহু দূরের গোমরাহিতে। আমাদের আয়াতে ক্রিয়াটা অতীত কালে। পছন্দটা এখানে করা হয়ে গেছে।"
+          },
+          {
+            "en": "The fourth use, 41:17, stands out beside our verse. As for Thamud, Allah says, We guided them, but they preferred blindness over guidance, so the thunderbolt of humiliating punishment seized them for what they used to earn. There guidance comes first, the preference second, the punishment third. No commentator fetched for 16:107 cites that verse, and the comparison is this article's own. Across all four, though, istahabba names a choice between two things in which the lesser of the two was taken.",
+            "bn": "চতুর্থ ব্যবহারটি ৪১:১৭-এ, আর আমাদের আয়াতের পাশে সেটা বিশেষভাবে চোখে পড়ে। আল্লাহ বলছেন, সামূদকে আমি হিদায়াত দিয়েছিলাম, কিন্তু তারা হিদায়াতের চেয়ে অন্ধত্বকে বেশি ভালোবাসল, ফলে তাদের কামাইয়ের কারণে অপমানজনক শাস্তির বজ্র তাদের ধরে ফেলল। সেখানে আগে হিদায়াত, তারপর পছন্দ, তারপর শাস্তি। ১৬:১০৭-এর জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিতে এ আয়াতের উল্লেখ নেই। তুলনাটা এ লেখার নিজের। তবে চারটি জায়গাতেই ইসতাহাব্বা এমন এক বাছাইয়ের নাম, যেখানে দুটির মধ্যে কম মূল্যেরটা নেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adornment Against Lasting Bliss",
+          "bn": "চাকচিক্য বনাম স্থায়ী নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "What exactly was preferred? The commentators answer in different words, and the differences are worth keeping. At-Tabari sets two phrases against each other: they chose zinat al-hayat ad-dunya, the adornment of the life of this world, over na'im al-akhirah, the bliss of the Hereafter. The Muyassar pairs them the same way, the world and its adornment against the Hereafter and its reward, and it uses two words for the choice: ithar, giving something precedence, and tafdil, ranking it higher. On their wording, what was taken was an adornment, and what was given up was a reward.",
+            "bn": "ঠিক কোন জিনিসটাকে বেশি ভালোবাসা হলো? তাফসীরকারেরা উত্তর দেন ভিন্ন ভিন্ন শব্দে, আর সেই তফাতগুলো মনে রাখার মতো। তাবারী দুটি শব্দগুচ্ছকে মুখোমুখি দাঁড় করান। তারা বেছে নিয়েছে যীনাতাল হায়াতিদ দুনইয়া, দুনিয়ার জীবনের চাকচিক্য, আর ছেড়েছে নাঈমাল আখিরাহ, আখিরাতের নিয়ামত। মুয়াসসারও একইভাবে জোড়া বাঁধে: একদিকে দুনিয়া ও তার চাকচিক্য, অন্যদিকে আখিরাত ও তার সওয়াব। বাছাইয়ের জন্য সে দুটি শব্দ ব্যবহার করে: ঈসার, অর্থাৎ অগ্রাধিকার দেওয়া, আর তাফদীল, অর্থাৎ উঁচু স্থান দেওয়া। তাঁদের ভাষায়, নেওয়া হয়েছে চাকচিক্য, আর ছেড়ে দেওয়া হয়েছে প্রতিদান।"
+          },
+          {
+            "en": "As-Sa'di's words are harsher. What drew them back, he says, was greed for shay'in min hutam ad-dunya, some bit of the world's hutam. The Qur'an uses that word in 57:20 for crops that turn yellow and become scattered debris, in the same verse that calls the life of this world amusement, diversion and adornment. As-Sa'di then sets a sharp pair side by side: raghbah, desire, for that scrap, and zuhd, the word usually kept for turning away from the world, here turned away from the good of the Hereafter.",
+            "bn": "সা'দীর ভাষা আরও কঠোর। তিনি বলেন, তাদের পেছনে টেনে নিয়েছে শাইয়িন মিন হুতামিদ দুনইয়ার লোভ, দুনিয়ার হুতামের সামান্য অংশ। কুরআন ৫৭:২০-এ এই শব্দ ব্যবহার করেছে সেই ফসলের জন্য, যা হলুদ হয়ে শেষে খড়কুটায় পরিণত হয়। সেই আয়াতই দুনিয়ার জীবনকে বলেছে খেলা, তামাশা আর সাজসজ্জা। সা'দী এরপর পাশাপাশি রাখেন দুটি শব্দ। একটি রাগবাহ, ওই টুকরোর প্রতি আকাঙ্ক্ষা। অন্যটি যুহদ, যে শব্দ সাধারণত দুনিয়া থেকে মুখ ফেরানোর জন্য বলা হয়। এখানে সেই মুখ ফেরানো আখিরাতের কল্যাণ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Choice, the Withholding",
+          "bn": "বাছাইয়ের পরে হিদায়াত রুদ্ধ"
+        },
+        "p": [
+          {
+            "en": "Then the second cause: wa-anna Allaha la yahdi al-qawma al-kafirin. Al-Baghawi glosses the verb in a word, la yurshiduhum, He does not direct them aright. At-Tabari renders it through tawfiq: Allah does not grant success to the people who deny His signs, and he attaches a condition, ma'a israrihim 'ala juhudiha, while they persist in denying them. The Muyassar says He does not grant them success toward the truth and what is right. Ibn Kathir has it that Allah did not guide their hearts, nor make them firm on the true religion.",
+            "bn": "এবার দ্বিতীয় কারণ: ওয়া আন্নাল্লাহা লা ইয়াহদিল কাওমাল কাফিরীন। বাগাভী ক্রিয়াটির অর্থ বলেন এক শব্দে, লা ইউরশিদুহুম: তিনি তাদের সঠিক পথে চালান না। তাবারী এর ব্যাখ্যা করেন তাওফীক দিয়ে। আল্লাহ সেই সম্প্রদায়কে তাওফীক দেন না, যারা তাঁর আয়াত অস্বীকার করে। সঙ্গে তিনি একটি শর্ত জুড়ে দেন, মাআ ইসরারিহিম আলা জুহূদিহা: অস্বীকারে তারা অনড় থাকা অবস্থায়। মুয়াসসার বলে, তিনি তাদের হক ও সঠিকের দিকে তাওফীক দেন না। ইবন কাসীরের ভাষায়, আল্লাহ তাদের অন্তরকে হিদায়াত দেননি, সত্য দ্বীনের উপর অবিচলও রাখেননি।"
+          },
+          {
+            "en": "As-Sa'di spells out the order. When they chose disbelief over faith, he writes, Allah withheld guidance from them, because disbelief had become their description. In his account the withholding follows the choice, and at-Tabari, Ibn Kathir and the Muyassar set the two out in the same sequence. He then touches 16:108, the sealing of hearts, hearing and sight, and ends on mercy: they were deprived of the mercy of Allah that encompasses all things, the wording of 7:156, because it came to them and they returned it, and was offered to them and they did not accept it.",
+            "bn": "ক্রমটা খুলে বলেন সা'দী। তিনি লেখেন, তারা যখন ঈমানের বদলে কুফরকে বেছে নিল, আল্লাহ তাদের থেকে হিদায়াত আটকে দিলেন, কারণ কুফর তখন তাদের পরিচয় হয়ে গেছে। তাঁর বর্ণনায় আগে তাদের বাছাই, পরে হিদায়াত রুদ্ধ হওয়া। তাবারী, ইবন কাসীর ও মুয়াসসারও দুটিকে এই ক্রমেই সাজান। এরপর তিনি ১৬:১০৮-এর দিকে ইঙ্গিত করেন, অন্তর, কান ও চোখে মোহরের কথা। শেষ করেন রহমতের কথায়। তারা বঞ্চিত হলো আল্লাহর সেই রহমত থেকে, যা সব কিছুকে ঘিরে আছে, ৭:১৫৬-এর ভাষায়। কারণ রহমত তাদের কাছে এসেছিল, তারা ফিরিয়ে দিয়েছে। তাদের সামনে পেশ করা হয়েছিল, তারা কবুল করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Sold for Worldly Goods",
+          "bn": "দুনিয়ার পণ্যে দ্বীন বিক্রি"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation for it. There is, however, a narration in Sahih Muslim with the same picture of faith traded for gain. It is general, and no source ties it to this verse. Muslim records it in his Sahih from Abu Hurairah, that the Messenger of Allah ﷺ said the words below. The comparison with 16:107 is this article's, not a commentator's, and nothing here is built on it beyond the likeness.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনো শানে নুযূলও দেয়নি। তবে সহীহ মুসলিমে একটি বর্ণনা আছে, যেখানে লাভের বিনিময়ে ঈমান বিকিয়ে দেওয়ার একই ছবি। বর্ণনাটি সাধারণ, কোনো সূত্র একে এ আয়াতের সঙ্গে জোড়েনি। ইমাম মুসলিম তাঁর সহীহ গ্রন্থে আবু হুরায়রা (রাঃ) থেকে এটি বর্ণনা করেছেন, রাসূলুল্লাহ ﷺ নিচের কথাগুলো বলেছেন। ১৬:১০৭-এর সঙ্গে তুলনাটা এ লেখার নিজের, কোনো তাফসীরকারের নয়। মিলটুকু দেখানো ছাড়া এর উপর আর কিছু দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "\"Be prompt in doing good deeds (before you are overtaken) by turbulence which would be like a part of the dark night. During (that stormy period) a man would be a Muslim in the morning and an unbeliever in the evening or he would be a believer in the evening and an unbeliever in the morning, and would sell his faith for worldly goods.\" (Muslim 118). In the Arabic, the last clause is yabi'u dinahu bi-'aradin min ad-dunya, the words rendered above as selling his faith for worldly goods.",
+            "bn": "“ফিতনা আসার আগেই নেক আমলে তাড়াহুড়া করো, যে ফিতনা হবে অন্ধকার রাতের টুকরোর মতো। মানুষ সকালে মুমিন থাকবে, সন্ধ্যায় কাফির হয়ে যাবে। অথবা সন্ধ্যায় মুমিন থাকবে, সকালে কাফির হয়ে যাবে। দুনিয়ার সামান্য সামগ্রীর বিনিময়ে সে নিজের দ্বীন বিক্রি করে দেবে।” (আমাদের অনুবাদ) (মুসলিম ১১৮)। আরবিতে শেষ বাক্যাংশটি ইয়াবীউ দীনাহূ বিআরাদিম মিনাদ দুনইয়া, যার অর্থ ওপরে এসেছে: দুনিয়ার সামগ্রীর বিনিময়ে নিজের দ্বীন বিক্রি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pinned on No One Living",
+          "bn": "কোনো জীবিত মানুষের গায়ে নয়"
+        },
+        "p": [
+          {
+            "en": "This verse describes people who turned back from faith willingly and for the world's sake, and the verdict pronounced on them. It licenses nothing against any living person or community. It gives no reader the right to decide that a neighbour, a relative or a group has preferred this world and been refused guidance. The commentators who fill in the pronoun are explaining the verse, not handing out labels. What the verse leaves with the reader is a question about the reader's own choices.",
+            "bn": "এ আয়াত বর্ণনা করছে সেই লোকদের, যারা স্বেচ্ছায় আর দুনিয়ার জন্য ঈমান থেকে ফিরে গেছে, আর তাদের উপর ঘোষিত রায়ের কথা। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো পাঠক এ আয়াত হাতে নিয়ে প্রতিবেশী, আত্মীয় বা কোনো দল সম্পর্কে রায় দিতে পারেন না যে তারা দুনিয়াকে বেশি ভালোবেসেছে আর হিদায়াত থেকে বঞ্চিত হয়েছে। যে তাফসীরকারেরা সর্বনামের ব্যাখ্যা দেন, তাঁরা আয়াত বোঝাচ্ছেন, কারও গায়ে তকমা লাগাচ্ছেন না। আয়াত পাঠকের হাতে যা রেখে যায়, তা তার নিজের সিদ্ধান্ত নিয়ে একটি প্রশ্ন।"
+          },
+          {
+            "en": "That question is about ranking. Few readers will face the choice in its starkest form, but the verb istahabba fits smaller trades as well: a prayer pushed back for a deal, an honest word swallowed to keep an advantage. The commentators set the preference first and the withheld guidance after, and a reader can take that order as a reason to watch the rankings made every day. The passage does not close on this verdict. 16:110 turns to those who emigrated after being tried, then strove and were patient, and calls their Lord Forgiving and Merciful.",
+            "bn": "প্রশ্নটা হলো কাকে উপরে রাখি। খুব কম পাঠককেই এই বাছাইয়ের সবচেয়ে কঠিন রূপের মুখোমুখি হতে হবে। তবে ইসতাহাব্বা ক্রিয়াটা ছোট লেনদেনেও খাটে: একটা ব্যবসার জন্য নামাজ পিছিয়ে দেওয়া, কিংবা সুবিধা ধরে রাখতে সত্য কথাটা গিলে ফেলা। তাফসীরকারেরা আগে রাখেন পছন্দকে, পরে হিদায়াত রুদ্ধ হওয়াকে। পাঠক এই ক্রমকে নিজের রোজকার অগ্রাধিকারগুলোর দিকে নজর রাখার কারণ হিসেবে নিতে পারেন। অংশটি এ রায়ে শেষ হয়নি। ১৬:১১০ ফিরে তাকায় তাদের দিকে, যারা পরীক্ষায় পড়ার পর হিজরত করেছে, তারপর চেষ্টা করেছে ও সবর করেছে, আর জানিয়ে দেয় তাদের রব ক্ষমাশীল, দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "16:110": {
     "sections": [
       {
