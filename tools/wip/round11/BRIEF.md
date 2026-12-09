@@ -45,6 +45,8 @@ sunnah.com returns 403, so don't try it.
 - One collection's wording, quoted whole. Report the collector's grading and never
   upgrade it. If no tafsir attaches a sound hadith, say so in one sentence. A general
   narration must be marked as not attached to the verse.
+- A hadith's English is the quranx English, copied exactly. If you render the Arabic
+  yourself, add "(our translation)" right after the quote (Bengali: "(আমাদের অনুবাদ)").
 - Words raised to the Prophet ﷺ (or divine speech) that are NOT confirmed on a fetched
   quranx page, or that the collector himself grades gharib/weak (or that a tafsir only
   relays from Ahmad, Ibn Abi Hatim, at-Tayalisi, etc.): MENTION only
