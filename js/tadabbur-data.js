@@ -49691,6 +49691,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch the shade lengthen and shrink each day, and let that steady order lead you to the Lord who keeps it, instead of hiding Him from you.",
     "lessonBn": "প্রতিদিন ছায়ার লম্বা হওয়া আর ছোট হয়ে আসা খেয়াল করুন। এই অটল নিয়ম যেন রবকে আড়াল না করে, বরং যিনি তা ধরে রেখেছেন, আপনাকে তাঁর দিকেই নিয়ে যায়।"
+  },
+  "25:37": {
+    "reflectionEn": "Only one messenger was sent to the people of Nuh, yet the verse says they denied the messengers. To turn away from the one who brings the truth is to turn away from everyone who brought that same truth, since they all called to one Lord. Their whole story fits in a single clause: they denied, We drowned them, We made them a sign. A lifetime of patient calling ended in water, and the water became a lesson for all who came after. Every ship that still crosses the sea carries the memory of a rescue. Beyond the drowning, a painful punishment stands ready. The question is not whether the sign was clear enough. It is whether I truly hope to meet the One who sent it.",
+    "reflectionBn": "নূহ (আঃ)-এর জাতির কাছে রসূল এসেছিলেন একজনই। অথচ আয়াত বলছে, তারা রসূলদের মিথ্যা বলেছিল। সত্যের বাহককে যে ফিরিয়ে দেয়, সে আসলে ফিরিয়ে দেয় সেই একই সত্য নিয়ে আসা সবাইকে, কারণ সবার ডাক ছিল এক রবের দিকে। তাদের পুরো কাহিনি এক বাক্যে ধরা: তারা মিথ্যা বলল, আমি ডুবিয়ে দিলাম, আর তাদের বানালাম নিদর্শন। এক জীবনের ধৈর্যভরা দাওয়াত শেষ হলো পানিতে, আর সেই পানিই পরের সব মানুষের জন্য হয়ে রইল শিক্ষা। আজও সাগর পাড়ি দেওয়া প্রতিটি জাহাজ বয়ে বেড়ায় এক উদ্ধারের স্মৃতি। ডুবে মরাই শেষ নয়, তার ওপারে কষ্টদায়ক শাস্তি তৈরি হয়ে আছে। প্রশ্নটা তাই নিদর্শন যথেষ্ট স্পষ্ট ছিল কি না, তা নয়। প্রশ্ন হলো, যিনি নিদর্শন পাঠিয়েছেন, তাঁর সাক্ষাতের আশা কি আমি সত্যিই রাখি?",
+    "pointsEn": [
+      "Do I take the parts of revelation that suit me and quietly set the rest aside, as if the truth could be accepted in pieces?",
+      "Nuh kept calling his people for longer than any of us will live, and few answered. Where have I stopped inviting others to good because the response was small?",
+      "Which rescue in my own life has become so ordinary that I no longer remember who saved me from it?",
+      "If signs were never what was missing, what in me holds back from acting on what I already know?",
+      "Do I live like someone who expects to meet Allah, or like someone who has quietly stopped expecting it?"
+    ],
+    "pointsBn": [
+      "ওহির যে অংশ আমার মনমতো, তা কি আমি নিই আর বাকিটা চুপচাপ সরিয়ে রাখি, যেন সত্যকে টুকরো টুকরো করে মানা যায়?",
+      "নূহ (আঃ) তাঁর জাতিকে ডেকেছেন আমাদের কারও আয়ুর চেয়েও দীর্ঘ সময় ধরে, সাড়া দিয়েছে অল্প কজন। সাড়া কম পেয়েছি বলে কোথায় আমি মানুষকে ভালোর দিকে ডাকা ছেড়ে দিয়েছি?",
+      "আমার জীবনের কোন উদ্ধার এত সাধারণ হয়ে গেছে যে কে আমাকে বাঁচিয়েছিলেন, তা আর মনে পড়ে না?",
+      "নিদর্শনের অভাব যদি কখনো আসল সমস্যা না হয়ে থাকে, তবে যা আগে থেকেই জানি, সে অনুযায়ী চলতে আমার ভেতরের কোন জিনিস বাধা দেয়?",
+      "আমি কি এমন মানুষের মতো বাঁচি যে আল্লাহর সাক্ষাতের অপেক্ষায় আছে, নাকি এমন মানুষের মতো, যে নিঃশব্দে সে অপেক্ষা ছেড়ে দিয়েছে?"
+    ],
+    "lessonEn": "Accept the truth whole, from every messenger who brought it, and read the drowned people of Nuh as a sign addressed to your own heart while there is still time to answer.",
+    "lessonBn": "সত্যকে পুরোটা মেনে নিন, যে রসূলই তা এনে থাকুন। আর নূহ (আঃ)-এর ডুবে যাওয়া জাতিকে দেখুন নিজের হৃদয়ের প্রতি পাঠানো নিদর্শন হিসেবে, সাড়া দেওয়ার সময় থাকতে থাকতেই।"
   }
 };
 

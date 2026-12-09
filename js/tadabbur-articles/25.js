@@ -2239,6 +2239,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "Next in the Line of Warnings",
+          "bn": "সতর্কবার্তার সারিতে পরের নাম"
+        },
+        "p": [
+          {
+            "en": "Wa-qawma Nuhin lamma kadhdhabu ar-rusul: and the people of Nuh, when they denied the messengers. The verse before had sent Musa (AS) and Harun (AS) to 'the people who have denied Our signs' and closed with 'Then We destroyed them with complete destruction' (25:36). Ibn Kathir reads the passage from 25:35 to 25:40 as a warning to the idolaters who denied and opposed the Prophet ﷺ, setting before them the punishment that came upon earlier nations who rejected their messengers. The people of Nuh are the next name in that line.",
+            "bn": "ওয়া কাওমা নূহিন লাম্মা কাযযাবুর রুসুল: আর নূহের জাতি, যখন তারা রসূলদের মিথ্যা বলল। ঠিক আগের আয়াতে মূসা (আঃ) ও হারূন (আঃ)-কে পাঠানো হয়েছিল 'সেই জাতির কাছে, যারা আমার নিদর্শনগুলোকে মিথ্যা বলেছে'। আয়াতটি শেষ হয়েছিল এ কথায়: 'অতঃপর আমি তাদের সম্পূর্ণ ধ্বংস করে দিলাম' (২৫:৩৬)। ইবন কাসীর ২৫:৩৫ থেকে ২৫:৪০ পর্যন্ত পুরো অংশটিকে পড়েন এক হুঁশিয়ারি হিসেবে। যে মুশরিকরা নবী ﷺ-কে মিথ্যা বলেছিল আর তাঁর বিরোধিতা করেছিল, তাদের সামনে তিনি তুলে ধরেন আগের জাতিগুলোর পরিণতি, যারা নিজেদের রসূলদের ফিরিয়ে দিয়েছিল। সেই সারিতে পরের নামটি নূহ (আঃ)-এর জাতির।"
+          },
+          {
+            "en": "Even the case ending of the first word links the two verses. The noun qawm, people, stands in the accusative, and al-Qurtubi lists four explanations: it is joined to the 'them' of 'We destroyed them' in 25:36; it means 'and remember the people of Nuh'; it is the object of a verb left unsaid and explained by the one that follows, 'We drowned the people of Nuh, We drowned them'; or, as al-Farra' held, aghraqnahum governs it directly. An-Nahhas rejected that last view, al-Qurtubi reports, because the verb does not take two objects. On the first reading, Nuh's people are counted among those just destroyed.",
+            "bn": "প্রথম শব্দের শেষ স্বরটিও দুই আয়াতকে জুড়ে দেয়। 'কাওম' (জাতি) শব্দের শেষে যবর কেন, কুরতুবী তার চারটি ব্যাখ্যা দেন। এক, এটি ২৫:৩৬-এর 'আমি তাদের ধ্বংস করলাম' কথার 'তাদের'-এর সঙ্গে যুক্ত। দুই, এর অর্থ 'আর নূহের জাতির কথা স্মরণ করো'। তিন, এখানে একটি ক্রিয়া উহ্য, পরের ক্রিয়াটিই যার ব্যাখ্যা দেয়: 'আমি নূহের জাতিকে ডুবিয়েছি, ডুবিয়েছি তাদের'। চার, ফাররার মতে 'আগরাকনাহুম' ক্রিয়াটিই সরাসরি শব্দটিকে নিয়ন্ত্রণ করছে। কুরতুবী জানান, নাহহাস এই শেষ মত নাকচ করেছেন, কারণ ক্রিয়াটি দুটি কর্ম নেয় না। প্রথম ব্যাখ্যা ধরলে নূহ (আঃ)-এর জাতি গণ্য হয় সদ্য ধ্বংস হওয়া লোকদের সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Messengers, Though One Was Sent",
+          "bn": "একজন এলেন, তবু বহুবচন"
+        },
+        "p": [
+          {
+            "en": "The verse says they denied ar-rusul, the messengers, in the plural. Yet Ibn Kathir is plain that none was sent to them but Nuh alone, and al-Qurtubi states the same fact: at that time they had no messenger except Nuh. At-Tabari keeps the plural in his paraphrase, 'when they denied Our messengers and turned back on them the truth they had brought', and moves on. The same plural returns in 26:105, where the people of Nuh deny 'the messengers' once more. The wording is deliberate, and the commentators explain it in two ways.",
+            "bn": "আয়াত বলছে, তারা 'আর-রুসুল' অর্থাৎ রসূলদের মিথ্যা বলেছিল। শব্দটি বহুবচন। অথচ ইবন কাসীর স্পষ্ট বলেন, তাদের কাছে নূহ (আঃ) ছাড়া আর কাউকে পাঠানো হয়নি। কুরতুবীও একই তথ্য দেন: সে সময় তাদের কাছে নূহ ছাড়া কোনো রসূল ছিলেন না। তাবারী নিজের ব্যাখ্যায় বহুবচনটাই রেখে দেন, 'যখন তারা আমার রসূলদের মিথ্যা বলল আর তাঁরা যে সত্য এনেছিলেন তা তাঁদের মুখের ওপর ফিরিয়ে দিল', তারপর এগিয়ে যান। ২৬:১০৫ আয়াতেও নূহ (আঃ)-এর জাতি সম্পর্কে আবার এসেছে সেই বহুবচন, 'রসূলদের'। শব্দচয়ন তাই ইচ্ছাকৃত, আর তাফসীরকারেরা এর দুই রকম ব্যাখ্যা দেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sharpens the puzzle: the people of Nuh had never seen the earlier prophets, nor had they rejected them. In what sense, then, did they deny the messengers? The abridged English of Ibn Kathir answers with a supposition: had Allah sent all His messengers to them, they would have denied every one, because there is no difference between one messenger and another. On that reading, their refusal of Nuh was a refusal of the message itself, and the message would have met the same answer whoever carried it.",
+            "bn": "মাআরিফুল কুরআন প্রশ্নটাকে আরও ধারালো করে। আগের নবীদের নূহ (আঃ)-এর জাতি দেখেনি, তাঁদের প্রত্যাখ্যানও করেনি। তাহলে কোন অর্থে তারা রসূলদের মিথ্যা বলল? ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ উত্তর দেয় একটি অনুমান দিয়ে: আল্লাহ যদি তাঁর সব রসূলকে তাদের কাছে পাঠাতেন, তারা প্রত্যেককেই মিথ্যা বলত, কারণ একজন রসূল আর আরেকজন রসূলের মধ্যে কোনো পার্থক্য নেই। এই ব্যাখ্যায় নূহ (আঃ)-কে ফিরিয়ে দেওয়া মানে বার্তাটাকেই ফিরিয়ে দেওয়া। যিনিই তা নিয়ে আসতেন, একই জবাব পেতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Every Messenger",
+          "bn": "এক কালেমা, সব রসূল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's first answer is that the verse names the whole class while meaning Nuh alone. Nuh was sent with la ilaha illa Allah, there is no god but Allah, and with faith in whatever Allah would send down. So when his people denied him, their denial reached every messenger sent after him with that same word. On this reading the plural looks forward in time: in rejecting Nuh, they rejected in advance all who would later carry his message.",
+            "bn": "কুরতুবীর প্রথম ব্যাখ্যা: আয়াত এখানে গোটা শ্রেণির নাম নিয়েছে, কিন্তু উদ্দেশ্য শুধু নূহ (আঃ)। তাঁকে পাঠানো হয়েছিল লা ইলাহা ইল্লাল্লাহ, আল্লাহ ছাড়া কোনো ইলাহ নেই, এই কালেমা দিয়ে, আর আল্লাহ যা নাযিল করবেন তার প্রতি ঈমানের দাওয়াত দিয়ে। তাই তাঁর জাতি যখন তাঁকে মিথ্যা বলল, সেই মিথ্যারোপ গিয়ে পৌঁছাল তাঁর পরে এই একই কালেমা নিয়ে আসা প্রত্যেক রসূলের কাছে। এ ব্যাখ্যায় বহুবচনটি তাকায় সময়ের সামনের দিকে। নূহ (আঃ)-কে ফিরিয়ে দিয়ে তারা আগেভাগেই ফিরিয়ে দিল সেই বার্তার পরবর্তী সব বাহককে।"
+          },
+          {
+            "en": "His second answer, introduced with 'it is said', is the one several others give: whoever denies one messenger has denied them all, because no distinction is made among them in faith, and because every prophet confirms all of Allah's other prophets, so denying one is denying each prophet who confirmed him. Al-Baghawi puts it in a line: the plural is used because whoever denies a single messenger denies all. Al-Muyassar says the same, and Ma'arif al-Qur'an grounds it in the principles of religion, which all the prophets taught alike.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটি তিনি আনেন 'বলা হয়' কথাটি দিয়ে, আর অন্য কয়েকজন তাফসীরকারও এটাই বলেন। যে একজন রসূলকে মিথ্যা বলে, সে সব রসূলকেই মিথ্যা বলে। কারণ ঈমানের বেলায় তাঁদের মধ্যে কোনো ভেদ করা হয় না। তা ছাড়া প্রত্যেক নবীই আল্লাহর বাকি সব নবীকে সত্য বলে মানেন। তাই একজন নবীকে অস্বীকার করা মানে তাঁকে যাঁরা সত্য বলে মেনেছেন, সেই সব নবীকেই অস্বীকার করা। বাগাভী কথাটা সারেন এক লাইনে: একজন রসূলকে যে মিথ্যা বলে সে সবাইকেই মিথ্যা বলে, তাই বহুবচন। মুয়াসসারও একই কথা বলে। মাআরিফুল কুরআন এর ভিত্তি দেখায় দ্বীনের মূলনীতিতে, যা সব নবী একইভাবে শিখিয়েছেন।"
+          },
+          {
+            "en": "The two answers do not compete. One traces the line of messengers through time; the other looks at the bond that holds them together. Both arrive at the same place: the message cannot be split. The believers' own words in 2:285 state it from the other side: 'We make no distinction between any of His messengers.' For the reader the point turns inward. To accept a truth from a voice I like, and refuse the same truth from another, is to make the messenger the measure rather than the message.",
+            "bn": "দুটি ব্যাখ্যা পরস্পরবিরোধী নয়। একটি দেখে সময়ের ধারায় রসূলদের সারি, অন্যটি দেখে সেই বন্ধন, যা তাঁদের এক সুতোয় বেঁধে রেখেছে। দুটিই পৌঁছায় একই জায়গায়: বার্তাকে ভাগ করা যায় না। ২:২৮৫ আয়াতে মুমিনদের নিজেদের মুখে একই কথা উচ্চারিত হয়েছে উল্টো দিক থেকে: 'আমরা তাঁর রসূলদের কারও মধ্যে পার্থক্য করি না।' পাঠকের জন্য কথাটা ঘুরে আসে নিজের দিকে। পছন্দের মানুষের মুখে সত্য শুনলে মেনে নিলাম, আর অপছন্দের মানুষের মুখে সেই একই সত্য শুনে ফিরিয়ে দিলাম, এর মানে বার্তার বদলে বাহককেই মাপকাঠি বানানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Centuries Folded Into a Clause",
+          "bn": "এক বাক্যে বহু শতাব্দী"
+        },
+        "p": [
+          {
+            "en": "Lamma kadhdhabu ar-rusula aghraqnahum: when they denied the messengers, We drowned them. Behind those few words lies a long history. Ibn Kathir notes that Nuh stayed among them a thousand years less fifty, the span the Qur'an itself gives in 29:14, calling them to Allah and warning them of His punishment, and that only a few believed with him; the abridged English cites 11:40 for this. At-Tabari, al-Qurtubi and al-Muyassar all name the means: the Flood, at-tufan. Al-Qurtubi refers the reader back to Surah Hud, where the story is told at length, as it is in Surah Nuh.",
+            "bn": "লাম্মা কাযযাবুর রুসুলা আগরাকনাহুম: যখন তারা রসূলদের মিথ্যা বলল, আমি তাদের ডুবিয়ে দিলাম। এই কটি শব্দের পেছনে আছে দীর্ঘ এক ইতিহাস। ইবন কাসীর মনে করিয়ে দেন, নূহ (আঃ) তাদের মধ্যে ছিলেন পঞ্চাশ কম এক হাজার বছর, কুরআন নিজেও ২৯:১৪ আয়াতে এই হিসাবই দেয়। এই পুরো সময় তিনি তাদের আল্লাহর দিকে ডেকেছেন, তাঁর শাস্তির ভয় দেখিয়েছেন, অথচ তাঁর সঙ্গে ঈমান এনেছিল অল্প কয়েকজন। সংক্ষিপ্ত ইংরেজি সংস্করণ এ কথার জন্য ১১:৪০ আয়াত উল্লেখ করে। তাবারী, কুরতুবী ও মুয়াসসার তিনজনই ডোবানোর মাধ্যমের নাম বলেন: তুফান, অর্থাৎ মহাপ্লাবন। কুরতুবী পাঠককে ফেরত পাঠান সূরা হূদে, যেখানে কাহিনিটি বিস্তারিত এসেছে, যেমন এসেছে সূরা নূহেও।"
+          },
+          {
+            "en": "Ibn Kathir then states the outcome without softening it: for this reason Allah drowned them all, not one of them remained, and of the children of Adam none was left on the face of the earth except the people of the ship. The verse itself spends no words on the ark, the rising water or the long years of calling. Set beside that long count of years, the speed is its own lesson: the respite was long, the ending came at once, and the time to answer was the time before it came.",
+            "bn": "এরপর ইবন কাসীর পরিণতিটা বলেন কোনো রাখঢাক ছাড়াই। এ কারণেই আল্লাহ তাদের সবাইকে ডুবিয়ে দিলেন, তাদের একজনও বাকি রইল না। নৌকার আরোহীরা ছাড়া পৃথিবীর বুকে আদমসন্তানদের আর কেউ টিকে থাকল না। আয়াত নিজে নৌকা, ফুলে ওঠা পানি কিংবা দাওয়াতের দীর্ঘ বছরগুলো নিয়ে একটি শব্দও খরচ করে না। বছরের ওই দীর্ঘ হিসাবের পাশে রাখলে এই দ্রুততাই এক শিক্ষা। অবকাশ ছিল দীর্ঘ, পরিণতি এল এক নিমেষে। সাড়া দেওয়ার সময় ছিল সেটা আসার আগ পর্যন্তই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lesson, or Mark of Power",
+          "bn": "শিক্ষা, নাকি কুদরতের চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alnahum li-n-nasi ayah: and We made them a sign for mankind. At-Tabari says what the sign is: Our drowning and destruction of them, made an admonition and a lesson, 'izah wa-'ibrah, for people to take warning by. Al-Baghawi calls it a lesson for those who came after them, and al-Muyassar likewise makes their drowning a lesson for people. Ibn Kathir also reads ayah as 'ibrah, a lesson to be drawn. For these commentators the sign faces forward, towards the generations who would hear of it.",
+            "bn": "ওয়া জাআলনাহুম লিন্নাসি আয়াহ: আর আমি তাদের মানুষের জন্য নিদর্শন বানালাম। নিদর্শনটা কী, তাবারী বলে দেন: তাদের ডুবিয়ে দেওয়া আর ধ্বংস করাকেই আমি বানালাম উপদেশ ও শিক্ষা, ইযাহ ওয়া ইবরাহ, যা থেকে মানুষ সতর্ক হবে। বাগাভী বলেন, এ শিক্ষা তাদের পরে যারা এসেছে তাদের জন্য। মুয়াসসারও তাদের ডুবে যাওয়াকে মানুষের জন্য শিক্ষা বলে। ইবন কাসীরও আয়াহ শব্দের অর্থ করেন ইবরাহ, যা থেকে শিক্ষা নেওয়া হয়। এই তাফসীরকারদের কাছে নিদর্শনের মুখ সামনের দিকে, সেই প্রজন্মগুলোর দিকে, যারা পরে এ ঘটনার কথা শুনবে।"
+          },
+          {
+            "en": "Al-Qurtubi puts the weight elsewhere. For him the sign is 'alamah zahirah 'ala qudratina, a plain mark of Our power. The difference is one of emphasis, not a dispute. One reading asks what the hearer should learn from the drowned; the other asks what the drowning shows about the One who brought it about. The two fit together: the event displays a power no people can withstand, and that is exactly why it can serve as a warning.",
+            "bn": "কুরতুবী জোর দেন অন্য জায়গায়। তাঁর কাছে নিদর্শন মানে আলামাতুন যাহিরাতুন আলা কুদরাতিনা, আমার কুদরতের স্পষ্ট চিহ্ন। পার্থক্যটা জোরের, বিরোধের নয়। একটি ব্যাখ্যা জানতে চায়, ডুবে যাওয়া লোকদের থেকে শ্রোতা কী শিখবে। অন্যটি জানতে চায়, যিনি এই ডোবানো ঘটালেন, তাঁর সম্পর্কে ঘটনাটি কী দেখায়। দুটি সহজেই মিলে যায়। ঘটনাটি এমন এক ক্ষমতা দেখায়, যার সামনে কোনো জাতি টিকতে পারে না, আর ঠিক এ কারণেই তা সতর্কবাণী হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ships That Keep the Memory",
+          "bn": "জাহাজে বয়ে চলা স্মৃতি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir joins the verse to 69:11 and 69:12: 'Indeed, when the water overflowed, We carried you in the sailing ship, that We might make it for you a reminder and that a conscious ear would be conscious of it.' He explains that Allah left people ships to ride across the depths of the seas, so that they would remember His favour in saving them from drowning and in making them descendants of those who believed in Him and confirmed His command.",
+            "bn": "ইবন কাসীর এ আয়াতকে জুড়ে দেন ৬৯:১১ ও ৬৯:১২ আয়াতের সঙ্গে: 'পানি যখন সীমা ছাড়িয়ে গেল, আমি তোমাদের তুলে নিলাম চলন্ত নৌযানে, যাতে একে তোমাদের জন্য স্মারক বানাই, আর মনোযোগী কান তা ধরে রাখে।' তাঁর ব্যাখ্যা: আল্লাহ মানুষের জন্য জাহাজ রেখে দিয়েছেন, যাতে চড়ে তারা গভীর সমুদ্র পাড়ি দেয়। উদ্দেশ্য, তারা যেন আল্লাহর অনুগ্রহ মনে রাখে। তিনি তাদের ডুবে মরা থেকে বাঁচিয়েছেন, আর তাদের বানিয়েছেন সেই মানুষদের বংশধর, যারা তাঁর প্রতি ঈমান এনেছিল আর তাঁর আদেশকে সত্য বলে মেনেছিল।"
+          },
+          {
+            "en": "Read this way, the sign has two faces. One is the people who drowned; the other is the few who were carried, from whom, on Ibn Kathir's account, those who came after descend. The same water is a warning and a rescue at once. Every vessel that crosses the sea becomes a quiet reminder of a deliverance that happened long before its passengers were born. The conscious ear of 69:12 is the one that catches that reminder in the ordinary, without waiting for something extraordinary to happen first.",
+            "bn": "এভাবে পড়লে নিদর্শনের দুটি দিক। একদিকে ডুবে যাওয়া জাতি, অন্যদিকে নৌকায় তুলে নেওয়া অল্প কজন। ইবন কাসীরের বর্ণনা অনুযায়ী পরের মানুষেরা তাঁদেরই বংশধর। একই পানি একসঙ্গে হুঁশিয়ারি আর উদ্ধার। সাগর পাড়ি দেওয়া প্রতিটি জাহাজ তাই এক নীরব স্মারক, এমন এক মুক্তির, যা যাত্রীদের জন্মের বহু আগে ঘটে গেছে। ৬৯:১২ আয়াতের মনোযোগী কান সেটাই, যা সাধারণের মধ্যেই এই স্মারক শুনতে পায়। অসাধারণ কিছু ঘটার অপেক্ষায় সে বসে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Ready Beyond the Water",
+          "bn": "পানির ওপারে প্রস্তুত শাস্তি"
+        },
+        "p": [
+          {
+            "en": "Wa-a'tadna li-z-zalimina 'adhaban aliman: and We have prepared for the wrongdoers a painful punishment. At-Tabari glosses a'tadna as a'dadna, We have made ready. The word speaks of something already prepared, not merely threatened. He reads the wrongdoers as those who disbelieved in Allah and places the punishment in the Hereafter, besides the hastened punishment that had already come upon them in this world. Al-Baghawi says the same in nearly the same words. On this reading the drowning was not the end of their account.",
+            "bn": "ওয়া আ'তাদনা লিয্যালিমীনা আযাবান আলীমা: আর আমি যালিমদের জন্য কষ্টদায়ক শাস্তি প্রস্তুত করে রেখেছি। তাবারী 'আ'তাদনা'র অর্থ করেন 'আ'দাদনা', আমি তৈরি করে রেখেছি। শব্দটি এমন কিছুর কথা বলে, যা শুধু হুমকি নয়, আগে থেকেই তৈরি। তাবারীর মতে এখানে যালিম তারাই, যারা আল্লাহকে অস্বীকার করেছে। শাস্তিটা তিনি রাখেন আখিরাতে, দুনিয়াতে তাদের ওপর যে আগাম শাস্তি এসে গেছে তার অতিরিক্ত হিসেবে। বাগাভীও প্রায় একই ভাষায় একই কথা বলেন। এ ব্যাখ্যায় ডুবে মরাতেই তাদের হিসাব শেষ হয়ে যায়নি।"
+          },
+          {
+            "en": "Who, then, are 'the wrongdoers'? Here the commentators part ways. Al-Qurtubi's main reading keeps the word close: the idolaters among the people of Nuh, punished in the Hereafter, and at-Tabari and al-Baghawi likewise tie it to the drowned. But al-Qurtubi also records, under 'it is said', a wider reading: this is My way with every wrongdoer. Al-Muyassar widens it as well: the punishment is for them and for whoever follows their path of denial, on the Day of Resurrection.",
+            "bn": "তাহলে 'যালিম' কারা? এখানে তাফসীরকারদের পথ আলাদা হয়। কুরতুবীর মূল ব্যাখ্যা শব্দটিকে কাছেই রাখে: নূহ (আঃ)-এর জাতির মুশরিকরা, যাদের শাস্তি আখিরাতে। তাবারী ও বাগাভীও একে ডুবে যাওয়া লোকদের সঙ্গেই যুক্ত করেন। কিন্তু কুরতুবী 'বলা হয়' কথাটি দিয়ে একটি প্রশস্ত ব্যাখ্যাও উল্লেখ করেন: প্রত্যেক যালিমের সঙ্গে এটাই আমার নিয়ম। মুয়াসসারও অর্থটা প্রশস্ত করে। তার মতে কিয়ামতের দিনের এ শাস্তি তাদের জন্য, আর মিথ্যারোপে যারা তাদের পথ ধরবে তাদের জন্যও।"
+          },
+          {
+            "en": "The verse names 'the wrongdoers' instead of repeating 'them', and the word is wide enough to carry both readings. Read narrowly, it is a verdict on one drowned people. Read broadly, it states a rule that outlasts them. The sources hold both, and this article takes no side between them. On one point all four agree: the punishment prepared lies in the Hereafter, beyond the water.",
+            "bn": "আয়াত 'তাদের' কথাটি আবার না বলে বলেছে 'যালিমদের', আর শব্দটি দুই ব্যাখ্যাই ধারণ করার মতো প্রশস্ত। সংকীর্ণ অর্থে পড়লে এটি ডুবে যাওয়া একটি জাতির ওপর রায়। প্রশস্ত অর্থে পড়লে এটি এমন এক নিয়ম, যা তাদের পরেও টিকে থাকে। উৎসগুলোতে দুটি মতই আছে, আর এ লেখা কোনো পক্ষ নেয় না। একটি বিষয়ে চারজনই একমত: প্রস্তুত শাস্তিটি আখিরাতে, পানির ওপারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Were Never the Shortage",
+          "bn": "নিদর্শনের কমতি ছিল না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads 25:35 to 25:40 as one passage. Allah points to these stories, which He tells at length elsewhere, to warn those being addressed against persisting in denial of their own messenger, lest what struck these nations strike them too. Those nations, he says, were no worse than them, and their messengers were no better than the messenger sent to them. He quotes 54:43: 'Are your disbelievers better than those, or have you immunity in the scriptures?'",
+            "bn": "সা'দী ২৫:৩৫ থেকে ২৫:৪০ পর্যন্ত আয়াতগুলোকে একটি অংশ হিসেবে পড়েন। এই কাহিনিগুলো আল্লাহ অন্য জায়গায় বিস্তারিত বলেছেন, এখানে শুধু ইঙ্গিত দিয়েছেন। উদ্দেশ্য, যাদের সম্বোধন করা হচ্ছে তারা যেন নিজেদের রসূলকে মিথ্যা বলায় অটল না থাকে, নইলে এই জাতিগুলোর ওপর যা এসেছিল তা তাদের ওপরও আসবে। সা'দী বলেন, ওই জাতিগুলো এদের চেয়ে খারাপ ছিল না, আর তাদের রসূলরাও এদের কাছে পাঠানো রসূলের চেয়ে উত্তম ছিলেন না। তিনি ৫৪:৪৩ আয়াত উদ্ধৃত করেন: 'তোমাদের কাফিররা কি ওদের চেয়ে ভালো, নাকি আসমানী কিতাবে তোমাদের জন্য অব্যাহতি লেখা আছে?'"
+          },
+          {
+            "en": "Then he names what held them back. It was not a shortage of signs, for enough had come to them to leave no room for doubt. It was that they did not hope for a raising or a resurrection: they did not hope to meet their Lord, nor fear His punishment, and so they held to their stubbornness. The drowned people of Nuh are a sign, but a sign is heeded only by someone who expects to stand before the One who sent it. None of the commentaries consulted here attaches a hadith to this verse.",
+            "bn": "এরপর তিনি দেখান, আসলে কী তাদের আটকে রেখেছিল। নিদর্শনের কমতি নয়। তাদের কাছে এত নিদর্শন এসেছিল যে সন্দেহের কোনো অবকাশ ছিল না। আসল কারণ, তারা পুনরুত্থানের, আবার জীবিত হয়ে ওঠার আশা রাখত না। রবের সাক্ষাতের আশা করত না, তাঁর শাস্তিকেও ভয় করত না। তাই জেদ আঁকড়ে রইল। নূহ (আঃ)-এর ডুবে যাওয়া জাতি একটি নিদর্শন। কিন্তু নিদর্শনে কান দেয় সে-ই, যে বিশ্বাস করে, যিনি তা পাঠিয়েছেন তাঁর সামনে একদিন দাঁড়াতে হবে। এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading the Flood Aright",
+          "bn": "প্লাবনকে ঠিকভাবে পড়া"
+        },
+        "p": [
+          {
+            "en": "One thing must be said without hedging. The verse describes what befell the people of Nuh, who denied the messenger sent to them after long years of warning, and it describes that and nothing more. It gives no one licence to name any living person, nation or community as their heirs, and no ground to read a present-day flood, storm or disaster as Allah's verdict on the people it strikes. That judgement was Allah's alone, about one people, in one story. Whoever turns this sign into a charge against others has read it backwards.",
+            "bn": "একটি কথা কোনো দ্বিধা ছাড়াই বলা দরকার। আয়াতটি বর্ণনা করে নূহ (আঃ)-এর জাতির পরিণতি, যারা বহু বছরের সতর্কবাণীর পরও তাদের কাছে পাঠানো রসূলকে মিথ্যা বলেছিল। আয়াত শুধু সেটুকুই বলে, এর বেশি নয়। কোনো জীবিত মানুষ, জাতি বা সম্প্রদায়কে তাদের উত্তরসূরি বলে চিহ্নিত করার অনুমতি এ আয়াত কাউকে দেয় না। আজকের কোনো বন্যা, ঝড় বা দুর্যোগকে আক্রান্ত মানুষদের ওপর আল্লাহর রায় বলে পড়ার ভিত্তিও দেয় না। সে রায় ছিল একমাত্র আল্লাহর, একটি জাতি আর একটি কাহিনিকে ঘিরে। যে এই নিদর্শনকে অন্যদের বিরুদ্ধে অভিযোগ বানায়, সে একে উল্টো পড়েছে।"
+          },
+          {
+            "en": "What the verse does ask is turned inward. It asks whether I accept the truth whole, or only from voices I already like, the very splitting of the messengers that the plural rules out. It asks whether the reminders around me, the ship, the rescue, the ordinary safety of each day, still register as signs. And it asks the question as-Sa'di found at the root of the deniers' refusal: do I actually expect to meet my Lord? The time to answer is the time before the water rises.",
+            "bn": "আয়াত যা চায়, তার মুখ নিজের দিকে। প্রশ্ন করে, আমি কি সত্যকে পুরোটা মেনে নিই, নাকি শুধু পছন্দের মানুষের মুখ থেকে এলে তবেই? রসূলদের এভাবে ভাগ করাকেই তো বহুবচনটি নাকচ করে দিয়েছে। প্রশ্ন করে, আমার চারপাশের স্মারকগুলো, জাহাজ, উদ্ধার, প্রতিদিনের সাধারণ নিরাপত্তা, এখনো কি আমার কাছে নিদর্শন হয়ে ধরা দেয়? আর সেই প্রশ্নও করে, যা সা'দী অস্বীকারকারীদের প্রত্যাখ্যানের মূলে খুঁজে পেয়েছেন: আমি কি সত্যিই আমার রবের সাক্ষাতের আশা রাখি? সাড়া দেওয়ার সময় পানি ওঠার আগ পর্যন্তই।"
+          }
+        ]
+      }
+    ]
+  },
   "25:38": {
     "sections": [
       {
