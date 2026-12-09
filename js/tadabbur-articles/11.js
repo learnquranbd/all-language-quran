@@ -2295,6 +2295,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Warner Came Saying",
+          "bn": "সতর্ককারী যা নিয়ে এলেন"
+        },
+        "p": [
+          {
+            "en": "11:25 ended on Nuh's own voice: indeed, I am to you a clear warner. This verse says what the warning held. An la ta'budu illa Allah: that you not worship except Allah. Inni akhafu 'alaykum 'adhaba yawmin alim: indeed, I fear for you the punishment of a painful day. It is eleven words in Arabic, in two clauses. The first is a command, shaped as a prohibition with one exception. The second is not a command at all. In it the speaker tells his people what he feels.",
+            "bn": "১১:২৫ আয়াত শেষ হয়েছিল নূহ (আঃ)-এর নিজের কণ্ঠে: আমি তোমাদের জন্য স্পষ্ট সতর্ককারী। এ আয়াত জানায়, সেই সতর্কবাণীতে কী ছিল। আন লা তা'বুদূ ইল্লাল্লাহ: তোমরা আল্লাহ ছাড়া কারও ইবাদত করো না। ইন্নী আখাফু আলাইকুম আযাবা ইয়াওমিন আলীম: আমি তোমাদের জন্য এক যন্ত্রণাদায়ক দিনের আযাবের ভয় করি। আরবিতে ১১টি শব্দ, দুটি অংশে ভাগ করা। প্রথম অংশ একটি আদেশ, যার গড়ন নিষেধের, সঙ্গে একটিমাত্র ব্যতিক্রম। দ্বিতীয় অংশে কোনো আদেশই নেই। সেখানে বক্তা নিজের কওমকে জানাচ্ছেন, তাঁর মনে কী হচ্ছে।"
+          },
+          {
+            "en": "The previous verse is recited in two sound ways, inni and anni, and its own article has already set out the readers and at-Tabari's verdict on them. For this verse the difference matters in one respect only: it changes how the small word an, that, attaches to what came before. The commentators explain that link first. After it, this article takes the two clauses in turn, then the reports al-Baghawi gives on how long Nuh (AS) called his people, and finally what the verse leaves for a reader today.",
+            "bn": "আগের আয়াতের দুটি বিশুদ্ধ কিরাআত আছে, ইন্নী আর আন্নী, আর সেই আয়াতের প্রবন্ধে কারীদের নাম ও তাবারীর মীমাংসা আগেই বলা হয়েছে। এ আয়াতের জন্য পার্থক্যটা কেবল একটি জায়গায় জরুরি। ছোট শব্দ আন, অর্থাৎ 'যে', আগের কথার সঙ্গে কীভাবে জুড়বে, তা এই হরকতের উপর নির্ভর করে। মুফাসসিরগণ প্রথমে এই সংযোগটাই ব্যাখ্যা করেন। তারপর এ প্রবন্ধ দুটি অংশ একে একে দেখবে। এরপর আসবে নূহ (আঃ) কত বছর তাঁর কওমকে ডেকেছিলেন, সে বিষয়ে বাগাভীর আনা বর্ণনাগুলো। শেষে থাকবে, আজকের পাঠকের জন্য আয়াতটি কী রেখে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Small An Hangs",
+          "bn": "ছোট্ট আন কোথায় জোড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains both cases. Whoever reads inni with kasra makes the verb arsalna, We sent, govern the an of that you not worship. The sense is then: We sent Nuh to his people with the message that you not worship except Allah, and say to them, I am to you a clear warner. Whoever reads anni with fatha refers this an back to the earlier anni. The sense becomes: We sent Nuh to his people with the message that I am to you a clear warner, that you not worship except Allah.",
+            "bn": "দুটো অবস্থাই তাবারী ব্যাখ্যা করেন। যিনি ইন্নী পড়েন যের দিয়ে, তাঁর পাঠে আরসালনা, অর্থাৎ 'আমি পাঠিয়েছি', ক্রিয়াটিই 'আন লা তা'বুদূ'-র আন শব্দটিকে নিয়ন্ত্রণ করে। অর্থ তখন দাঁড়ায়: আমি নূহকে তার কওমের কাছে পাঠিয়েছি এই বার্তা দিয়ে যে, তোমরা আল্লাহ ছাড়া কারও ইবাদত করো না, আর তাদের বলো, আমি তোমাদের জন্য স্পষ্ট সতর্ককারী। যিনি আন্নী পড়েন যবর দিয়ে, তিনি এই আনকে ফিরিয়ে জুড়ে দেন আগের আন্নীর সঙ্গে। তখন অর্থ হয়: আমি নূহকে পাঠিয়েছি এই বার্তা দিয়ে যে, আমি তোমাদের জন্য স্পষ্ট সতর্ককারী, যে তোমরা আল্লাহ ছাড়া কারও ইবাদত করো না।"
+          },
+          {
+            "en": "Al-Qurtubi describes the kasra reading from the other side. For him it makes inni lakum nadhirun mubin a parenthesis, an aside set into the sentence, so that the main line runs: We sent him with the message that you not worship except Allah; I fear for you the punishment of a painful day. The Muyassar simply supplies a verb, I command you not to worship except Allah. On every account the sentence that began with Allah's act of sending comes to rest on one demand.",
+            "bn": "কুরতুবী যের-এর কিরাআতকে দেখেন অন্য দিক থেকে। তাঁর মতে এতে 'ইন্নী লাকুম নাযীরুম মুবীন' হয়ে যায় বাক্যের ভেতরে ঢুকিয়ে দেওয়া একটি পার্শ্ব-কথা। মূল বাক্যটা তখন এমন: আমি তাঁকে পাঠিয়েছি এই বার্তা দিয়ে যে, তোমরা আল্লাহ ছাড়া কারও ইবাদত করো না, আমি তোমাদের জন্য যন্ত্রণাদায়ক দিনের আযাবের ভয় করি। মুয়াসসার শুধু একটি ক্রিয়া জুড়ে দেয়: আমি তোমাদের আদেশ করছি, আল্লাহ ছাড়া কারও ইবাদত করো না। যে ব্যাখ্যাই ধরা হোক, আল্লাহর পাঠানো দিয়ে যে বাক্যের শুরু, তা গিয়ে থামে একটিমাত্র দাবিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving Every Other Object",
+          "bn": "বাকি সব উপাস্য ছেড়ে"
+        },
+        "p": [
+          {
+            "en": "The command has two moves in one line: a no and an except. La ta'budu removes every object of worship, and illa Allah returns one. The commentators gloss both moves. Al-Qurtubi: leave the idols and do not worship them, and obey Allah alone. As-Sa'di: make worship sincere for Allah alone, and leave everything that is worshipped besides Allah. Ibn Kathir, in his English abridgement on 11:25 to 11:27 together, says Nuh (AS) was the first messenger Allah sent to the people of the earth, who were polytheists worshipping idols.",
+            "bn": "আদেশটির এক লাইনে দুটি ধাপ: একটি 'না', একটি 'ছাড়া'। লা তা'বুদূ সব উপাস্যকে সরিয়ে দেয়, ইল্লাল্লাহ ফিরিয়ে আনে কেবল একজনকে। মুফাসসিরগণ দুটো ধাপই ব্যাখ্যা করেন। কুরতুবী বলেন, মূর্তিগুলো ছেড়ে দাও, তাদের ইবাদত করো না, আর কেবল আল্লাহর আনুগত্য করো। সা'দী বলেন, ইবাদত একমাত্র আল্লাহর জন্য খাঁটি করো, আর আল্লাহ ছাড়া যার যার ইবাদত হয়, সবই ছেড়ে দাও। ইবন কাসীর ১১:২৫ থেকে ১১:২৭ একসঙ্গে আলোচনা করতে গিয়ে, তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরে বলেন, পৃথিবীর মানুষের কাছে আল্লাহর পাঠানো প্রথম রাসূল ছিলেন নূহ (আঃ)। সেই মানুষেরা ছিল মুশরিক, মূর্তিপূজায় লিপ্ত।"
+          },
+          {
+            "en": "At-Tabari puts the positive side in his own terms: single Allah out with tawhid and make your worship sincere to Him, for He has no partner in His creation. The last clause is a reason, and it carries the argument of the whole command. The One who shares His creating with no one is the One whose worship is shared with no one. The command answers exactly what Ibn Kathir's description names: worship that had been handed to idols beside Him.",
+            "bn": "ইতিবাচক দিকটা তাবারী বলেন নিজের ভাষায়: তাওহীদের মাধ্যমে আল্লাহকে একক করে নাও, আর ইবাদত তাঁর জন্য খাঁটি করো, কারণ তাঁর সৃষ্টিতে তাঁর কোনো শরীক নেই। শেষ অংশটা একটা কারণ, আর গোটা আদেশের যুক্তি এর ভেতরেই। সৃষ্টি করায় যাঁর কোনো অংশীদার নেই, ইবাদত পাওয়াতেও তাঁর কোনো অংশীদার থাকে না। ইবন কাসীরের বর্ণনা যে ভুলের নাম দেয়, আদেশটি ঠিক তারই জবাব: আল্লাহর পাশে মূর্তিদের হাতে তুলে দেওয়া ইবাদত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear With a Condition",
+          "bn": "শর্তে বাঁধা এক ভয়"
+        },
+        "p": [
+          {
+            "en": "Inni akhafu 'alaykum: I fear for you. Four of the commentators read a condition into it. Ibn Kathir: if you continue in what you are upon, Allah will punish you with a painful, aching, hard punishment in the abode of the Hereafter. At-Tabari: if you do not devote your worship to Allah alone, single Him out with tawhid and cast off the rivals and idols besides Him, then I fear for you, from Allah, the punishment of a painful day.",
+            "bn": "ইন্নী আখাফু আলাইকুম: আমি তোমাদের জন্য ভয় করি। চারজন মুফাসসির এ অংশের ভেতরে একটি শর্ত পড়েছেন। ইবন কাসীর বলেন, তোমরা যে অবস্থায় আছ তাতেই যদি অটল থাকো, আল্লাহ তোমাদের আখিরাতে যন্ত্রণাদায়ক, ব্যথাভরা, কঠিন শাস্তি দেবেন। তাবারীর ভাষ্য: তোমরা যদি ইবাদত শুধু আল্লাহর জন্য নির্দিষ্ট না করো, তাওহীদে তাঁকে একক না মানো, আর তাঁকে ছাড়া যত প্রতিদ্বন্দ্বী ও মূর্তি আছে সেগুলো ঝেড়ে না ফেলো, তবে আমি তোমাদের জন্য আল্লাহর পক্ষ থেকে এক যন্ত্রণাদায়ক দিনের আযাবের ভয় করি।"
+          },
+          {
+            "en": "The Muyassar sets the condition between dashes, inside Nuh's sentence: I fear for you, if you do not single out Allah alone in worship, the punishment of a day that hurts. As-Sa'di words it: if you do not uphold the tawhid of Allah and obey me. That last pair, Allah's oneness and obedience to His messenger, is what Nuh (AS) asks elsewhere in the Qur'an. In 71:3 he says worship Allah, fear Him and obey me, and in 26:108 fear Allah and obey me.",
+            "bn": "মুয়াসসার শর্তটা বসিয়ে দেয় নূহের বাক্যের ভেতরেই, দুটি ড্যাশের মাঝখানে: আমি তোমাদের জন্য ভয় করি, যদি তোমরা ইবাদতে শুধু আল্লাহকে একক না মানো, এমন এক দিনের আযাবের, যা কষ্ট দেয়। সা'দী শর্তটা বলেন এভাবে: যদি তোমরা আল্লাহর তাওহীদ প্রতিষ্ঠা না করো আর আমার আনুগত্য না করো। আল্লাহর একত্ব আর তাঁর রাসূলের আনুগত্য, এ জোড়াটাই কুরআনের অন্য জায়গায় নূহ (আঃ) চেয়েছেন। ৭১:৩ আয়াতে তিনি বলেন, আল্লাহর ইবাদত করো, তাঁকে ভয় করো আর আমার আনুগত্য করো। ২৬:১০৮ আয়াতে বলেন, আল্লাহকে ভয় করো আর আমার আনুগত্য করো।"
+          },
+          {
+            "en": "None of these glosses reads the fear as hesitation about the message. In each one it is tied to a condition, and the condition is in the listeners' hands. The preposition matters too: 'alaykum, for you, over you. Nuh (AS) does not say he fears his people. He says he fears for them, on their behalf. A messenger who fears what may happen to the people refusing him is the opposite of indifferent to them.",
+            "bn": "এসব ব্যাখ্যার কোনোটিই এ ভয়কে বার্তা নিয়ে দ্বিধা বলে পড়ে না। প্রতিটিতে ভয়টা একটা শর্তে বাঁধা, আর শর্ত পূরণ করা না-করা শ্রোতাদেরই হাতে। অব্যয়টাও লক্ষ করার মতো: আলাইকুম, তোমাদের জন্য, তোমাদের উপর। নূহ (আঃ) বলেন না যে তিনি কওমকে ভয় পান। তিনি বলেন, তাদের জন্য তাঁর ভয় হয়, তাদেরই হয়ে। যারা তাঁকে প্রত্যাখ্যান করছে, তাদের কী হবে ভেবে যে রাসূল ভয় পান, তিনি তাদের প্রতি উদাসীন নন। উদাসীনতার ঠিক উল্টোটাই তাঁর ভয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling the Day Itself Painful",
+          "bn": "দিনটিকেই যন্ত্রণাদায়ক বলা"
+        },
+        "p": [
+          {
+            "en": "The Arabic puts alim, painful, in the genitive, agreeing with yawm, day, rather than with 'adhab, punishment. At-Tabari stops on this. He says the verse makes painful a description of the day, although it properly describes the punishment, since the punishment takes place in that day. His own paraphrase keeps both halves: the punishment of a day whose penalty and torment are painful for whoever is punished in it. The pain belongs to the punishment; the verse lets it name the whole day.",
+            "bn": "আরবিতে আলীম, অর্থাৎ যন্ত্রণাদায়ক, শব্দটি যের-যুক্ত, মিলেছে ইয়াওম বা দিনের সঙ্গে, আযাব বা শাস্তির সঙ্গে নয়। তাবারী এখানে থামেন। তিনি বলেন, আয়াতটি যন্ত্রণাদায়ক বিশেষণটি দিনের উপর বসিয়েছে, যদিও আসলে তা শাস্তির গুণ, কারণ শাস্তিটা ঘটবে সেই দিনেই। তাঁর নিজের ব্যাখ্যায় দুটো দিকই ধরা আছে: এমন এক দিনের আযাব, যেদিন যাকে শাস্তি দেওয়া হবে, তার জন্য সেদিনের দণ্ড ও আযাব যন্ত্রণাদায়ক। যন্ত্রণা শাস্তিরই। কিন্তু আয়াত সেই যন্ত্রণা দিয়েই গোটা দিনটার নাম দিয়েছে।"
+          },
+          {
+            "en": "He supports the usage with 6:96, where Allah made the night sakan, a rest. Rest, at-Tabari notes, is really a quality of those who rest in the night, not of the night itself, yet the verse gives it to the night. The same figure is at work here: a time is named by what happens inside it. Al-Baghawi glosses alim with a single word, mu'lim, causing pain. The Muyassar renders the phrase as the punishment of a day that hurts.",
+            "bn": "এ ব্যবহারের পক্ষে তিনি আনেন ৬:৯৬ আয়াত, যেখানে আল্লাহ রাতকে করেছেন সাকান, বিশ্রাম। তাবারী বলেন, বিশ্রাম আসলে তাদের গুণ যারা রাতে বিশ্রাম নেয়, রাতের নিজের নয়। তবু আয়াত গুণটা দিয়েছে রাতকেই। এখানেও সেই একই রীতি: কোনো সময়ের নাম দেওয়া হয় তার ভেতরে যা ঘটে তা দিয়ে। বাগাভী আলীমের অর্থ দেন এক শব্দে, মু'লিম, যা যন্ত্রণা দেয়। মুয়াসসার পুরো কথাটা বলে এভাবে: এমন এক দিনের আযাব, যা ব্যথা দেয়।"
+          },
+          {
+            "en": "Ibn Kathir places that day in the abode of the Hereafter. The phrase painful day is rare in the Qur'an: apart from this verse it comes only in 43:65, woe to those who did wrong from the punishment of a painful day. Read with at-Tabari's note, the word tells the listener how the day will feel to whoever is punished in it, which is exactly the thing a man afraid for his people would want them to hear before it arrives.",
+            "bn": "ইবন কাসীর সেই দিনকে রাখেন আখিরাতের জগতে। 'যন্ত্রণাদায়ক দিন' কথাটা কুরআনে বিরল। এ আয়াত ছাড়া এটি আছে কেবল ৪৩:৬৫ আয়াতে: যারা যুলুম করেছে, তাদের জন্য দুর্ভোগ এক যন্ত্রণাদায়ক দিনের আযাবের কারণে। তাবারীর ব্যাখ্যার আলোয় পড়লে শব্দটা শ্রোতাকে জানায়, যাকে শাস্তি দেওয়া হবে, তার কাছে দিনটা কেমন লাগবে। নিজের কওমের জন্য যিনি ভয় পান, দিনটা আসার আগেই তিনি তাদের ঠিক এ কথাটাই শোনাতে চাইবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Words for One Day",
+          "bn": "এক দিনের চার বিশেষণ"
+        },
+        "p": [
+          {
+            "en": "The words inni akhafu 'alaykum 'adhaba yawm, I fear for you the punishment of a day, occur six times in the Qur'an, and the adjective changes. In 7:59 Nuh (AS) himself, after worship Allah, you have no god other than Him, fears for his people the punishment of a tremendous day, 'azim. Hud (AS) says the same 'azim to 'Ad in 26:135 and in 46:21. Shu'ayb (AS) in 11:84 fears for Madyan the punishment of an encompassing day, muhit.",
+            "bn": "ইন্নী আখাফু আলাইকুম আযাবা ইয়াওম, আমি তোমাদের জন্য এক দিনের আযাবের ভয় করি: এ কথাগুলো কুরআনে আছে ছয়টি জায়গায়, আর প্রতিবার দিনের বিশেষণ বদলায়। ৭:৫৯ আয়াতে নূহ (আঃ) নিজেই বলেন, আল্লাহর ইবাদত করো, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই। তারপর কওমের জন্য তিনি ভয় করেন এক মহাদিবসের আযাবের, আযীম। আদ জাতিকে হূদ (আঃ) একই আযীম শব্দে বলেন ২৬:১৩৫ ও ৪৬:২১ আয়াতে। ১১:৮৪ আয়াতে শু'আইব (আঃ) মাদইয়ানের জন্য ভয় করেন এক পরিবেষ্টনকারী দিনের আযাবের, মুহীত।"
+          },
+          {
+            "en": "The sixth is in this surah's own opening. 11:3 ends on the fear of the punishment of a great day, kabir, after 11:2 has set out the call that you not worship except Allah. 46:21 joins the two as well, giving Hud the call and the fear together, and 41:14 says the messengers came to 'Ad and Thamud with that same call. So the command and the fear travel together across prophets. Tremendous, great, encompassing, painful: four words, and this verse holds the one that speaks of how the day will be felt.",
+            "bn": "ষষ্ঠটি এই সূরার শুরুতেই। ১১:২ আয়াত আহ্বান জানায়, তোমরা আল্লাহ ছাড়া কারও ইবাদত করো না। তারপর ১১:৩ শেষ হয় এক বড় দিনের আযাবের ভয় দিয়ে, কাবীর। ৪৬:২১ আয়াতও দুটিকে একসঙ্গে জুড়েছে। সেখানে হূদ (আঃ)-এর মুখে আহ্বান আর ভয় দুটোই আছে। আর ৪১:১৪ আয়াত জানায়, আদ ও সামূদের কাছেও রাসূলগণ এসেছিলেন ঠিক এই আহ্বান নিয়ে। অর্থাৎ নবী থেকে নবীতে আদেশ আর ভয় একসঙ্গে চলেছে। আযীম, কাবীর, মুহীত, আলীম: চারটি শব্দ। এ আয়াতের ভাগে পড়েছে সেই একটি, যা বলে দিনটা কেমন অনুভূত হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Long He Kept Calling",
+          "bn": "কত কাল তিনি ডেকে গেলেন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi, after glossing alim, adds reports about Nuh's age. From Ibn 'Abbas: Nuh (AS) was sent after 40 years, stayed calling his people for 950 years, and lived 60 years after the flood, so that his life was 1,050 years. Muqatil said he was sent at 100. It was said: at 50. And it was said: at 250, calling for 950 years and living 250 after the flood, a life of 1,450 years.",
+            "bn": "আলীমের অর্থ বলার পর বাগাভী নূহ (আঃ)-এর বয়স নিয়ে কয়েকটি বর্ণনা যোগ করেন। ইবন আব্বাস (রাঃ) থেকে: ৪০ বছর বয়সে নূহ (আঃ) প্রেরিত হন, ৯৫০ বছর কওমকে দাওয়াত দেন, আর প্লাবনের পর বাঁচেন ৬০ বছর। সব মিলিয়ে তাঁর বয়স ১,০৫০ বছর। মুকাতিল বলেন, তিনি প্রেরিত হন ১০০ বছর বয়সে। বলা হয়, ৫০ বছর বয়সে। আরও বলা হয়, ২৫০ বছর বয়সে। তখন দাওয়াত ৯৫০ বছর, প্লাবনের পর আরও ২৫০ বছর, মোট ১,৪৫০ বছর।"
+          },
+          {
+            "en": "The reports disagree on his age when he was sent and on the years after the flood, and al-Baghawi gives them side by side without choosing; the last two come only as it was said. This article settles none of them. The Qur'an itself gives one figure, in 29:14: he remained among them a thousand years less fifty. Al-Baghawi quotes that verse at the end and reads remained as remained calling. Both reports that give a length for the calling give that same 950.",
+            "bn": "বর্ণনাগুলো মেলে না: প্রেরণের সময় তাঁর বয়স কত ছিল, আর প্লাবনের পর তিনি কত বছর বেঁচেছিলেন, দুটো নিয়েই ভিন্নতা আছে। বাগাভী এগুলো পাশাপাশি রাখেন, কোনোটি বেছে নেন না। শেষের দুটো তিনি আনেন কেবল 'বলা হয়' বলে। এ প্রবন্ধও কোনোটির পক্ষে রায় দেয় না। কুরআন নিজে একটিই সংখ্যা দেয়, ২৯:১৪ আয়াতে: তিনি তাদের মধ্যে ছিলেন পঞ্চাশ কম এক হাজার বছর। বাগাভী শেষে আয়াতটি উদ্ধৃত করেন, আর 'ছিলেন' শব্দের অর্থ করেন 'দাওয়াত দিতে দিতে ছিলেন'। যে দুটি বর্ণনা দাওয়াতের মেয়াদ বলে, দুটোতেই সংখ্যাটা ওই ৯৫০।"
+          },
+          {
+            "en": "None of the fetched commentaries attaches a hadith to this verse, and none is brought here. What 29:14 does add is scale. The eleven words of 11:26 are not a single speech made once. Read with al-Baghawi's gloss on that verse, they are the content of a call that went on, in the Qur'an's own figure, for 950 years, and the surah gives the whole of it in one short verse: a command and a fear.",
+            "bn": "যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এখানেও কোনো হাদীস আনা হয়নি। ২৯:১৪ আয়াত যা যোগ করে, তা হলো ব্যাপ্তি। ১১:২৬ আয়াতের ১১টি শব্দ একবার দেওয়া একটি ভাষণ নয়। সেই আয়াতের উপর বাগাভীর ব্যাখ্যার সঙ্গে মিলিয়ে পড়লে বোঝা যায়, কুরআনের নিজের হিসাবে ৯৫০ বছর ধরে চলা দাওয়াতের সারকথা এগুলো। সূরাটি সেই পুরো দাওয়াত তুলে ধরেছে একটি ছোট আয়াতে: একটি আদেশ, আর একটি ভয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warning Someone You Fear For",
+          "bn": "যার জন্য ভয়, তাকে সতর্ক করা"
+        },
+        "p": [
+          {
+            "en": "The answer comes at once. In 11:27 the chiefs of his people reply that they see in him only a man like themselves, followed by the lowest among them; that verse has its own reading and is only pointed to here. The exchange goes on, and later in the passage Nuh (AS) speaks of his counsel in 11:34 and of what they will come to know in 11:39. The call and the fear stated in this verse are what all of that answers.",
+            "bn": "জবাব আসে সঙ্গে সঙ্গেই। ১১:২৭ আয়াতে তাঁর কওমের নেতারা বলে, তারা তাঁকে নিজেদের মতোই একজন মানুষ দেখছে, যাঁর অনুসারী কেবল তাদের মধ্যকার নিচু লোকেরা। সে আয়াতের আলোচনা তার নিজের জায়গায়, এখানে শুধু ইশারা করা হলো। কথোপকথন চলতে থাকে। পরে ১১:৩৪ আয়াতে নূহ (আঃ) তাঁর নসীহতের কথা বলেন, আর ১১:৩৯ আয়াতে বলেন, তারা শিগগিরই জানতে পারবে। এসবই আসলে এ আয়াতে বলা আহ্বান আর ভয়ের জবাব।"
+          },
+          {
+            "en": "Nuh's people refused, and they are long gone. The verse describes what the text describes: one prophet, sent to one people, telling them what he asked of them and what he feared for them. It licenses nothing against any living person or community. Nobody today is Nuh's people, and nobody today carries his commission, so no one may name others as those whom the painful day will reach. The fear in this verse is a prophet's care for those in front of him, and it cannot be turned into a verdict.",
+            "bn": "নূহের কওম প্রত্যাখ্যান করেছিল, আর তারা বহু আগেই বিলুপ্ত। আয়াতটি কেবল তা-ই বর্ণনা করে যা পাঠে আছে: একজন নবী, একটি কওমের কাছে পাঠানো, যিনি তাদের জানাচ্ছেন তিনি কী চান আর তাদের জন্য কী ভয় করেন। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ কেউ নূহের কওম নয়। আজ কারও কাঁধে তাঁর দায়িত্বও নেই। তাই যন্ত্রণাদায়ক দিন কাদের কাছে পৌঁছাবে, অন্যদের নাম ধরে তা বলার অধিকার কারও নেই। এ আয়াতের ভয় হলো সামনে থাকা মানুষগুলোর জন্য একজন নবীর মমতা। তাকে রায়ে বদলে দেওয়া যায় না।"
+          },
+          {
+            "en": "What can be carried is the shape. The command comes first and is plain: Allah alone, and nothing beside Him. The stakes come second and are spoken as fear, not as threat. The condition stays in the listener's hands. Someone reminding a friend can keep that order: say what Allah asked, say honestly what is at stake, and say it as someone afraid for the other person. And someone being reminded can listen for that fear before taking offence at the words.",
+            "bn": "যা নিয়ে যাওয়া যায়, তা হলো গড়নটা। আগে আসে আদেশ, আর তা স্পষ্ট: শুধু আল্লাহ, তাঁর পাশে কিছু নয়। তারপর আসে কী ঝুঁকিতে আছে সে কথা, আর তা বলা হয় ভয় হিসেবে, হুমকি হিসেবে নয়। শর্ত থেকে যায় শ্রোতার হাতেই। কেউ কোনো বন্ধুকে নসীহত করলে এই ক্রম ধরে রাখতে পারেন। আল্লাহ কী চেয়েছেন, তা বলুন। কী ঝুঁকিতে আছে, সৎভাবে বলুন। আর বলুন এমন মানুষের মতো, যার সত্যিই অন্যজনের জন্য ভয় হচ্ছে। আর যাকে নসীহত করা হচ্ছে, কথায় আঘাত পাওয়ার আগে তিনি সেই ভয়টা শোনার চেষ্টা করতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:29": {
     "sections": [
       {

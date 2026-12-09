@@ -45377,6 +45377,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The worst loss is not of money but of oneself and one's final home. Check what you trade away each day, and apply the verdict to yourself, never to others.",
     "lessonBn": "সবচেয়ে বড় ক্ষতি টাকার নয়, নিজেকে আর শেষ ঠিকানাকে হারানো। রোজ কী ছেড়ে দিচ্ছেন তা যাচাই করুন, আর এ রায় নিজের উপর খাটান, কখনো অন্যের উপর নয়।"
+  },
+  "11:26": {
+    "reflectionEn": "Nuh (AS) has just been named a clear warner, and now we hear the warning itself. It takes eleven words. First a command: worship none but Allah. Then a feeling: indeed, I fear for you the punishment of a painful day. He does not say he wants them punished, nor that he is certain they will be. He says he is afraid, and afraid for them. The fear hangs on a condition: if they keep to what they worship besides Allah, that day will reach them as pain. This is care with an edge to it. When someone warns me, can I hear the fear for me inside the words? And when I warn others, is it fear for them that moves me?",
+    "reflectionBn": "নূহ (আঃ)-কে এইমাত্র স্পষ্ট সতর্ককারী বলা হলো, এবার শোনা যাচ্ছে সতর্কবাণীটা নিজেই। আরবিতে মাত্র এগারোটি শব্দ। প্রথমে একটি আদেশ: আল্লাহ ছাড়া কারও ইবাদত করো না। তারপর মনের একটি অনুভূতি: আমি তোমাদের জন্য এক যন্ত্রণাদায়ক দিনের আযাবের ভয় করি। তিনি বলেন না যে তিনি তাদের শাস্তি চান। এটাও বলেন না যে শাস্তি তাদের হবেই। তিনি বলেন, তাঁর ভয় হয়, আর সে ভয় তাদেরই জন্য। ভয়টা একটা শর্তে বাঁধা। আল্লাহ ছাড়া যাদের ইবাদত করছে, তা আঁকড়ে থাকলে সেই দিন তাদের কাছে আসবে যন্ত্রণা হয়ে। এ হলো ধার আছে এমন মমতা। কেউ আমাকে সতর্ক করলে আমি কি তার কথার ভেতরে আমার জন্য তার ভয়টা শুনতে পাই? আর আমি যখন অন্যকে সতর্ক করি, আমাকে কি তাদের জন্য ভয়ই চালায়?",
+    "pointsEn": [
+      "Is there anything in my life that receives a share of the hope, fear or devotion that belongs to Allah alone?",
+      "When someone warned me recently, did I hear their worry for me, or only the criticism?",
+      "When I correct someone, is it fear for them that moves me, or the wish to be proved right?",
+      "Do I picture the painful day as something that could reach me, or only other people?",
+      "If I had eleven words to tell someone I love what matters most, what would they be?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে এমন কিছু কি আছে, যে আল্লাহর একার প্রাপ্য আশা, ভয় বা ভক্তির একটা অংশ পেয়ে যাচ্ছে?",
+      "সম্প্রতি কেউ আমাকে সতর্ক করেছিল। আমি কি তার মনে আমার জন্য দুশ্চিন্তাটা শুনেছি, নাকি শুধু সমালোচনাটাই কানে গেছে?",
+      "কাউকে শোধরাতে গেলে আমাকে কী চালায়: তার জন্য ভয়, নাকি নিজেকে সঠিক প্রমাণ করার ইচ্ছা?",
+      "যন্ত্রণাদায়ক সেই দিনকে আমি কি নিজের জন্যও সম্ভব বলে ভাবি, নাকি কেবল অন্যদের জন্য?",
+      "প্রিয় কাউকে সবচেয়ে জরুরি কথাটা বলতে যদি এগারোটি শব্দ পেতাম, কী বলতাম?"
+    ],
+    "lessonEn": "Give Allah alone your worship and leave whatever competes with Him. When you warn anyone, warn as Nuh (AS) did: afraid for the listener, never against him.",
+    "lessonBn": "ইবাদত শুধু আল্লাহর জন্য রাখুন, তাঁর সঙ্গে যা পাল্লা দেয় তা ছেড়ে দিন। কাউকে সতর্ক করলে নূহ (আঃ)-এর মতো করুন: শ্রোতার জন্য ভয় নিয়ে, তার বিরুদ্ধে নয়।"
   }
 };
 
