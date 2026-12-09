@@ -53529,6 +53529,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh a message by what it says, and people by Allah's measure, never by the wealth or standing of the one who brings it.",
     "lessonBn": "বার্তাকে মাপুন তার কথা দিয়ে, আর মানুষকে মাপুন আল্লাহর মাপকাঠিতে; যে বার্তা নিয়ে আসে, তার টাকা বা পদমর্যাদা দিয়ে কখনো নয়।"
+  },
+  "43:35": {
+    "reflectionEn": "The list grows verse by verse: roofs of silver, stairways, doors, couches, and now gold to finish it. Then one short clause folds the whole display away: all of that is only the enjoyment of the life of this world. Enjoyment here means something used for a while and then gone. Against it the verse sets the Hereafter, kept with your Lord for those who are mindful of Him. The scale is not rich against poor; it is the passing against what is kept. A splendid house proves nothing about its owner's standing with Allah, and a bare one proves nothing either. So when I measure a person, myself included, where do my eyes go first: to the gold on the walls, or to the taqwa in the heart?",
+    "reflectionBn": "তালিকাটা আয়াতে আয়াতে বেড়েই চলেছে: রুপার ছাদ, সিঁড়ি, দরজা, পালঙ্ক, আর শেষে সোনা। তারপর ছোট্ট এক বাক্যে পুরো জাঁকজমক গুটিয়ে যায়: এসবই দুনিয়ার জীবনের ভোগের সামগ্রী মাত্র। ভোগের সামগ্রী মানে যা কিছুদিন কাজে লাগে, তারপর ফুরিয়ে যায়। এর উল্টো দিকে আয়াত রাখে আখিরাতকে, যা রবের কাছে জমা আছে মুত্তাকীদের জন্য। এখানে মাপকাঠি ধনী আর গরিবের তুলনা নয়। তুলনাটা যা চলে যায় আর যা রবের কাছে থেকে যায়, তার মধ্যে। ঝলমলে বাড়ি দিয়ে প্রমাণ হয় না যে মালিক আল্লাহর কাছে মর্যাদাবান, আর খালি ঘর দিয়েও প্রমাণ হয় না যে সে তুচ্ছ। তাহলে মানুষকে মাপার সময়, নিজেকেও, আমার চোখ আগে কোথায় যায়: দেয়ালের সোনায়, নাকি অন্তরের তাকওয়ায়?",
+    "pointsEn": [
+      "When I see a grand house or a full account, what do I conclude about its owner before I even notice I have concluded anything?",
+      "Is there something I own that I quietly treat as proof that Allah is pleased with me?",
+      "When I lack what others have, do I read it as a verdict on my worth?",
+      "What am I doing this week that will still be mine with my Lord when everything on the list is gone?",
+      "Whom have I looked down on, or looked up to, only because of what they own?"
+    ],
+    "pointsBn": [
+      "জমকালো বাড়ি বা ভরা ব্যাংক হিসাব দেখলে মালিকের ব্যাপারে মনে মনে কী ধরে নিই, আর সেটা যে ধরে নিলাম, তা কি টেরও পাই?",
+      "আমার এমন কিছু কি আছে, যাকে চুপচাপ ধরে নিয়েছি আল্লাহ আমার উপর খুশি থাকার প্রমাণ বলে?",
+      "অন্যদের যা আছে তা আমার না থাকলে, আমি কি সেটাকে আমার মূল্যের রায় বলে পড়ি?",
+      "এ সপ্তাহে এমন কী করছি, যা তালিকার সবকিছু ফুরিয়ে গেলেও রবের কাছে আমার হয়ে থেকে যাবে?",
+      "শুধু কার কী আছে তা দেখে আমি কাকে ছোট ভেবেছি, আর কাকে বড়?"
+    ],
+    "lessonEn": "Gold and comfort are only the passing enjoyment of this life; measure yourself and others by mindfulness of Allah, for the Hereafter with Him is kept for the God-fearing.",
+    "lessonBn": "সোনা আর আরাম দুনিয়ার জীবনের ক্ষণিকের ভোগ মাত্র। নিজেকে আর অন্যকে মাপুন আল্লাহভীতি দিয়ে, কারণ তাঁর কাছে আখিরাত রাখা আছে মুত্তাকীদের জন্য।"
   }
 };
 

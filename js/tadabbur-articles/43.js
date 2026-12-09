@@ -2499,6 +2499,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Gold to Close the List",
+          "bn": "সোনায় এসে তালিকা শেষ"
+        },
+        "p": [
+          {
+            "en": "The verse is twelve Arabic words in three clauses, and its first word completes a sentence that began two verses earlier. In 43:33 Allah says that, were it not that people would become one community, He would have given those who disbelieve in the Most Merciful roofs of silver for their houses and stairways to climb; 43:34 adds doors and couches to recline on. Then 43:35 opens with wa-zukhrufan, and zukhruf too, and the list is complete. The second clause weighs all of it; the third names what outweighs it.",
+            "bn": "আয়াতটিতে আরবি শব্দ বারোটি, বাক্যাংশ তিনটি। প্রথম শব্দটি এমন এক বাক্য পূর্ণ করে, যা শুরু হয়েছিল দুই আয়াত আগে। ৪৩:৩৩ আয়াতে আল্লাহ বলেন, মানুষ সবাই একই দলে পরিণত হওয়ার আশঙ্কা না থাকলে, যারা দয়াময়কে অস্বীকার করে তাদের ঘরের জন্য তিনি রুপার ছাদ আর ওঠার সিঁড়ি বানিয়ে দিতেন। ৪৩:৩৪ তাতে যোগ করে দরজা আর হেলান দিয়ে বসার পালঙ্ক। তারপর ৪৩:৩৫ শুরু হয় ওয়া যুখরুফান দিয়ে, অর্থাৎ যুখরুফও। এতে তালিকা পূর্ণ হয়। দ্বিতীয় বাক্যাংশ পুরো তালিকাটা ওজন করে, আর তৃতীয়টি জানায় এর চেয়ে ভারী কী।"
+          },
+          {
+            "en": "At-Tabari carries the verb across: and We would have made for them, along with that, zukhruf. Al-Baghawi supplies the same words, and al-Qurtubi gives them as one of his two explanations of why the word is in the accusative. The whole passage answers the objection quoted in 43:31, that the Qur'an should have come down to a great man of the two towns, and Ma'arif al-Qur'an calls these verses the second reply to it.",
+            "bn": "তাবারী আগের আয়াতের ক্রিয়াটি এখানে টেনে আনেন: আর এর সঙ্গে তাদের জন্য যুখরুফও বানিয়ে দিতাম। বাগাভীও একই শব্দ বসান। শব্দটির শেষে যবর কেন, তার যে দুটি ব্যাখ্যা কুরতুবী দেন, এটি তার একটি। পুরো অংশটি ৪৩:৩১ আয়াতে উদ্ধৃত আপত্তির জবাব। তারা বলেছিল, কুরআন কেন দুই জনপদের কোনো বড় মানুষের উপর নাযিল হলো না? মাআরিফুল কুরআন এ আয়াতগুলোকে বলে সেই আপত্তির দ্বিতীয় জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gold, Goods or Engravings",
+          "bn": "সোনা, আসবাব, নাকি নকশা"
+        },
+        "p": [
+          {
+            "en": "Most of the reports make zukhruf gold. At-Tabari takes it so himself and says the people of interpretation held the same, naming Ibn 'Abbas, Qatada, as-Suddi and ad-Dahhak, each with the one word: gold. Ibn Kathir names Ibn 'Abbas, Qatada, as-Suddi and Ibn Zayd for that gloss. Al-Baghawi and al-Qurtubi both cite the parallel phrase in 17:93, a house of zukhruf, and al-Qurtubi gives 'gold' from Ibn 'Abbas and others. The Muyassar simply renders the word as gold.",
+            "bn": "বেশির ভাগ বর্ণনায় যুখরুফ মানে সোনা। তাবারী নিজেও তা-ই বলেন, আর জানান যে তাফসীরকারদের মতও এমনই। তিনি নাম নেন ইবন আব্বাস (রাঃ), কাতাদা, সুদ্দী ও দাহহাকের, যাঁদের প্রত্যেকে একটিমাত্র শব্দে বলেছেন: সোনা। ইবন কাসীর এ অর্থের জন্য নাম নেন ইবন আব্বাস (রাঃ), কাতাদা, সুদ্দী ও ইবন যায়দের। বাগাভী ও কুরতুবী দুজনেই ১৭:৯৩ আয়াতের মিলে যাওয়া কথাটি আনেন: যুখরুফের ঘর। কুরতুবী 'সোনা' অর্থটি দেন ইবন আব্বাস (রাঃ) ও অন্যদের সূত্রে। মুয়াসসার শব্দটির অর্থ সরাসরি লেখে সোনা।"
+          },
+          {
+            "en": "Ibn Zayd's name appears on both sides. In at-Tabari he reads the word wide: zukhruf is the name for the things already listed, the roofs, stairways, doors and couches, as furniture, furnishings and goods. Al-Qurtubi reports Ibn Zayd the same way, as the goods and furniture people keep in their homes. Ibn Kathir, as noted, counts him among those who said gold. The sources differ on what he said, and the difference is left as it stands.",
+            "bn": "ইবন যায়দের নাম দুই পক্ষেই পাওয়া যায়। তাবারীর বর্ণনায় তিনি শব্দটিকে বড় পরিসরে নেন। তাঁর মতে আগে যা যা বলা হয়েছে, সেই ছাদ, সিঁড়ি, দরজা আর পালঙ্ক, আসবাব, বিছানাপত্র ও সামগ্রী হিসেবে এগুলোরই নাম যুখরুফ। কুরতুবীও ইবন যায়দ থেকে একই কথা আনেন: ঘরে রাখা সামগ্রী ও আসবাব। আর ইবন কাসীর, আগেই যেমন বলা হলো, তাঁকে গোনেন সোনা-অর্থের পক্ষে। তিনি আসলে কী বলেছিলেন, তা নিয়ে সূত্রগুলো আলাদা। পার্থক্যটা যেমন আছে তেমনই রাখা হলো।"
+          },
+          {
+            "en": "Al-Hasan is reported two ways. At-Tabari has him on the phrase a house of zukhruf: gold. Al-Qurtubi gives his gloss as engravings, and adds that the root means adornment: zakhraftu d-dar, I adorned the house; tazakhrafa, he adorned himself. As-Sa'di reads the word broadly: He would have adorned their worldly life for them with every kind of adornment and given them what they desire. Why the word is in the accusative, at-Tabari and al-Qurtubi each explain two ways; that is only noted here.",
+            "bn": "হাসান থেকে বর্ণনা এসেছে দুইভাবে। তাবারীতে তিনি 'যুখরুফের ঘর' কথাটির অর্থ বলেন সোনা। কুরতুবীতে তাঁর ব্যাখ্যা নকশা, অর্থাৎ খোদাই করা কারুকাজ। কুরতুবী আরও বলেন, শব্দটির মূল অর্থ সাজসজ্জা: যাখরাফতুদ দার মানে আমি ঘরটা সাজালাম, আর তাযাখরাফা মানে সে সাজগোজ করল। সা'দীও শব্দটিকে বড় পরিসরে নেন: আল্লাহ তাদের দুনিয়াকে নানা রকম সাজসজ্জায় সাজিয়ে দিতেন, আর তারা যা চায় তা-ই দিতেন। শব্দটির শেষে যবর কেন, তার দুটি করে ব্যাখ্যা তাবারী ও কুরতুবী দুজনেই দেন। এখানে শুধু তা উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lamma, Heavy and Light",
+          "bn": "লাম্মা পড়ার দুই ধরন"
+        },
+        "p": [
+          {
+            "en": "Wa-in kullu dhalika lamma mata'u l-hayati d-dunya. The reciters differ over the doubling of one letter. Al-Qurtubi reports that 'Asim, Hamza and Hisham from Ibn 'Amir read lamma with a doubled mim, and the rest read it light. Al-Baghawi names Hamza and 'Asim for the doubled form and explains it: in is a negative and lamma means illa, so the clause says that all of that is nothing but the enjoyment of worldly life. Read light, he says, in opens the statement and ma is an added particle: all of that is the enjoyment of worldly life, which passes away and goes.",
+            "bn": "ওয়া ইন কুল্লু যালিকা লাম্মা মাতাউল হায়াতিদ দুনইয়া। এখানে কারীদের মতভেদ একটিমাত্র অক্ষরের তাশদীদ নিয়ে। কুরতুবী জানান, আসিম, হামযা এবং ইবন আমির থেকে হিশাম মীমে তাশদীদ দিয়ে লাম্মা পড়েন, বাকিরা পড়েন তাশদীদ ছাড়া, হালকা করে। বাগাভী তাশদীদওয়ালা পাঠের জন্য হামযা ও আসিমের নাম নেন এবং ব্যাখ্যা দেন: এখানে ইন মানে 'না', আর লাম্মা মানে ইল্লা, অর্থাৎ 'ছাড়া'। তখন অর্থ দাঁড়ায়: এসব দুনিয়ার জীবনের ভোগ ছাড়া আর কিছুই নয়। তাশদীদ ছাড়া পড়লে, তিনি বলেন, ইন বক্তব্যের সূচনা করে আর মা বাড়তি শব্দ। তখন অর্থ: এসবই দুনিয়ার জীবনের ভোগ, যা চলে যায়, হারিয়ে যায়।"
+          },
+          {
+            "en": "Both readings arrive at one place. The doubled form restricts and the light form affirms, and either way everything listed in 43:33 to 43:35 is called worldly enjoyment and nothing more. At-Tabari and the Muyassar paraphrase with the restriction: and all of that is nothing but. Al-Qurtubi also reports from Abu Raja' a third vowelling, lima, with a comment on its grammar from Abu l-Fath and a comparison with readings of 2:26 and 6:154. It is noted here, and nothing in this article rests on it.",
+            "bn": "দুই পাঠ শেষে একই জায়গায় পৌঁছায়। তাশদীদওয়ালা পাঠ সীমা টেনে দেয়, হালকা পাঠ জোর দিয়ে বলে। যেভাবেই পড়া হোক, ৪৩:৩৩ থেকে ৪৩:৩৫ পর্যন্ত যা কিছু গোনা হয়েছে, সবই দুনিয়ার ভোগ, এর বেশি কিছু নয়। তাবারী ও মুয়াসসার অর্থ খুলে বলেন সীমা টানা বাক্যে: এসব ভোগ ছাড়া আর কিছুই নয়। কুরতুবী আবু রাজা থেকে তৃতীয় আরেকটি উচ্চারণও আনেন, লিমা। সঙ্গে আছে আবুল ফাতহের ব্যাকরণগত মন্তব্য, আর ২:২৬ ও ৬:১৫৪ আয়াতের কিছু পাঠের সঙ্গে তুলনা। এখানে শুধু উল্লেখ করা হলো, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enjoyment for a Season",
+          "bn": "কিছুদিনের ভোগ"
+        },
+        "p": [
+          {
+            "en": "Mata' is what is used and enjoyed. At-Tabari's paraphrase is plain: none of these things, the roofs, stairways, doors and couches of silver and the gold, is anything but an enjoyment that the people of this world enjoy in this world. The others add how long it lasts. Al-Baghawi: it passes away and goes. The Muyassar: a little enjoyment, and passing. Ibn Kathir: it belongs to the world that perishes and passes away, and is contemptible with Allah.",
+            "bn": "মাতা মানে যা ব্যবহার করা হয়, ভোগ করা হয়। তাবারীর ব্যাখ্যা সোজাসাপ্টা: রুপার ছাদ, সিঁড়ি, দরজা, পালঙ্ক আর সোনা, এর কোনোটাই এমন ভোগ ছাড়া কিছু নয়, যা দুনিয়ার মানুষ দুনিয়াতেই ভোগ করে। অন্যরা যোগ করেন, এ ভোগ কতদিনের। বাগাভী বলেন, তা চলে যায়, হারিয়ে যায়। মুয়াসসার বলে, অল্প ভোগ, ক্ষণস্থায়ী ভোগ। ইবন কাসীর বলেন, এসব সেই দুনিয়ার জিনিস, যা ধ্বংস হয়, ফুরিয়ে যায়, আর আল্লাহর কাছে তুচ্ছ।"
+          },
+          {
+            "en": "As-Sa'di's description is the sharpest. All these things, he writes, are the enjoyment of worldly life, munaghghasa, mukaddara, faniya: spoiled, clouded and perishing. The first two words describe pleasure that is troubled even while it lasts, not only pleasure that ends. He also draws a lesson from the passage: Allah withholds some things of this world from His servants for their own good. Here His mercy held Him back, lest love of the world rush them into disbelief and many sins.",
+            "bn": "সবচেয়ে ধারালো বর্ণনা সা'দীর। তিনি লেখেন, এসবই দুনিয়ার জীবনের ভোগ: মুনাগ্গাসা, মুকাদ্দারা, ফানিয়া। অর্থাৎ বিস্বাদ, ঘোলাটে, ধ্বংসশীল। প্রথম দুটি শব্দ শুধু ফুরিয়ে যাওয়া সুখের কথা বলে না, বলে এমন সুখের কথা যা থাকতে থাকতেই তেতো হয়ে যায়। এ অংশ থেকে তিনি আরেকটি শিক্ষাও নেন: আল্লাহ বান্দাদের কল্যাণের জন্য দুনিয়ার কিছু জিনিস তাদের থেকে আটকে রাখেন। এখানে তাঁর রহমতই তাঁকে বিরত রেখেছে, যাতে দুনিয়ার মোহে তারা কুফরি আর অনেক গুনাহের দিকে ছুটে না যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid in Full Here",
+          "bn": "পাওনা এখানেই মিটে যায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives a reason the disbeliever may be handed so much. Allah hastens to them, for the good deeds they do in this world, things to eat and drink, so that they arrive at the Hereafter with no good deed left with Him for which to reward them. This, he says, is what a sound hadith reports, but he neither quotes it nor names its collector.",
+            "bn": "অবিশ্বাসীদের হাতে এত কিছু কেন তুলে দেওয়া হতে পারে, ইবন কাসীর তার একটা কারণ বলেন। দুনিয়াতে তারা যে ভালো কাজ করে, তার বদলে আল্লাহ এখানেই আগেভাগে তাদের খাবার-দাবার দিয়ে দেন। ফলে আখিরাতে পৌঁছে তারা দেখবে, তাঁর কাছে এমন কোনো নেকি বাকি নেই যার প্রতিদান তারা পাবে। তিনি বলেন, একটি সহীহ হাদিসে এ কথাই এসেছে, তবে হাদিসটি উদ্ধৃত করেন না, সংকলকের নামও বলেন না।"
+          },
+          {
+            "en": "A report in Sahih Muslim makes the same point, though no commentator here names it. Muslim (2808) records it from Anas in more than one wording; the second reads: \"Anas b. Malik reported that Allah's Messenger (ﷺ) thus told him: When a non-believer does good he is made to taste Its reward in this world. And so far as the believer is concerned, Allah stores (the reward) of his virtues for the Hereafter and provides him sustenance in accordance with his obedience to Him.\" It is a general saying, not an account of why the verse came down.",
+            "bn": "এখানকার কোনো তাফসীরকার নাম না নিলেও, সহীহ মুসলিমের একটি বর্ণনায় একই কথা আছে। মুসলিম (২৮০৮) আনাস ইবন মালিক (রাঃ) থেকে এটি একটির বেশি ভাষ্যে এনেছেন। দ্বিতীয় ভাষ্যে আনাস (রাঃ) জানান, আল্লাহর রাসূল ﷺ তাঁকে বলেছেন: \"কাফির যখন কোনো ভালো কাজ করে, বিনিময়ে দুনিয়াতেই তাকে তার স্বাদ দেওয়া হয়। আর মুমিনের নেকিগুলো আল্লাহ আখিরাতের জন্য জমা রাখেন, আর তাঁর আনুগত্যের বদলে দুনিয়াতেও তাকে রিযিক দেন।\" এটি একটি সাধারণ বাণী, আয়াত কেন নাযিল হলো তার বিবরণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the World Weighs",
+          "bn": "দুনিয়ার ওজন কতটুকু"
+        },
+        "p": [
+          {
+            "en": "The narration most often set beside this verse, from Sahl ibn Sa'd and raised to the Prophet ﷺ, concerns how much the world weighs with Allah. Ibn Kathir says at-Tirmidhi and Ibn Majah record it and that at-Tirmidhi called it hasan sahih. Al-Qurtubi gives at-Tirmidhi's grade as hasan gharib, and the text of at-Tirmidhi consulted here (2320) reads sahih, but gharib through this route. Al-Baghawi gives it with his own chain, and Ibn Kathir cites at-Tabarani's. With the grade reported three ways, two of them gharib, it is only mentioned here.",
+            "bn": "এ আয়াতের পাশে যে বর্ণনাটি সবচেয়ে বেশি রাখা হয়, তা সাহল ইবন সা'দ (রাঃ) থেকে নবী ﷺ-এর কথা হিসেবে এসেছে। বিষয়টা আল্লাহর কাছে দুনিয়ার ওজন। ইবন কাসীর বলেন, তিরমিযী ও ইবন মাজাহ এটি বর্ণনা করেছেন, আর তিরমিযী একে হাসান সহীহ বলেছেন। কুরতুবীর বর্ণনায় তিরমিযীর দেওয়া মান হাসান গরীব। আর এখানে তিরমিযীর যে পাঠ দেখা হয়েছে (২৩২০), তাতে আছে: সহীহ, তবে এ সূত্রে গরীব। বাগাভী এটি নিজের সনদে আনেন, আর ইবন কাসীর তাবারানীর সনদের কথা বলেন। মানটি তিনটি ভিন্ন রূপে এসেছে, যার দুটিতে গরীব। তাই এখানে কেবল উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Al-Baghawi brings, with his own chain through Ibn al-Mubarak, a report that at-Tirmidhi records (2321) and grades hasan: \"Al-Mustawrid bin Shaddad said: \"I was with the caravan of those who stopped with the Messenger of Allah (s.a.w) at a dead lamb. The Messenger of Allah (s.a.w) said: 'Do you think that this was insignificant to its owners when they threw it away?' They said:'Yes! It is because of its insignificance that they threw it away O Messenger of Allah!' He said: 'The world is more insignificant to Allah than this to its owners.'\"\"",
+            "bn": "বাগাভী ইবনুল মুবারকের মাধ্যমে নিজের সনদে একটি বর্ণনা আনেন, যা তিরমিযী (২৩২১) বর্ণনা করে হাসান বলেছেন। মুসতাওরিদ ইবন শাদ্দাদ (রাঃ) বলেন, তিনি সেই কাফেলায় ছিলেন, যারা একটি মরা ভেড়ার ছানার পাশে রাসূলুল্লাহ ﷺ-এর সঙ্গে থেমেছিল। রাসূলুল্লাহ ﷺ বললেন: \"তোমাদের কী মনে হয়, মালিকেরা যখন এটাকে ফেলে দিল, তখন কি এটা তাদের কাছে তুচ্ছ ছিল না?\" তাঁরা বললেন: \"জি, তুচ্ছ বলেই তো ফেলে দিয়েছে, হে আল্লাহর রাসূল!\" তিনি বললেন: \"মালিকদের কাছে এটা যতটা তুচ্ছ, আল্লাহর কাছে দুনিয়া তার চেয়েও তুচ্ছ।\""
+          },
+          {
+            "en": "Al-Qurtubi brings another, from Abu Hurayra, which at-Tirmidhi records (2324) and grades hasan sahih: \"Abu Hurairah narrated that the Messenger of Allah (s.a.w) said: \"The world is a prison for the believer and Paradise for the disbeliever.\"\" Neither report is tied to this verse as its occasion; both are general sayings that the commentators set beside it. No commentary fetched gives an occasion of revelation for the verse.",
+            "bn": "কুরতুবী আরেকটি বর্ণনা আনেন আবু হুরায়রা (রাঃ) থেকে, যা তিরমিযী (২৩২৪) বর্ণনা করে হাসান সহীহ বলেছেন। রাসূলুল্লাহ ﷺ বলেছেন: \"দুনিয়া মুমিনের জন্য কারাগার, আর কাফিরের জন্য জান্নাত।\" এর কোনোটিই এ আয়াত নাযিলের উপলক্ষ হিসেবে আসেনি। দুটিই সাধারণ বাণী, তাফসীরকারেরা আয়াতের পাশে রেখেছেন। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই নাযিলের কোনো উপলক্ষ বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept With Your Lord",
+          "bn": "রবের কাছে জমা রাখা"
+        },
+        "p": [
+          {
+            "en": "Wa-l-akhiratu 'inda rabbika li-l-muttaqin: and the Hereafter, with your Lord, is for the God-fearing. At-Tabari reads the Hereafter here as its adornment and splendour, the zayn of the abode of the Hereafter and its baha', kept with your Lord for those who feared Allah, dreaded His punishment, strove in obeying Him and were wary of disobeying Him, for them alone and not for others of His creation. He supports the restriction with Qatada, who glosses the clause in one word: khususan, specially.",
+            "bn": "ওয়াল আখিরাতু ইনদা রাব্বিকা লিল মুত্তাকীন: আর আখিরাত তোমার রবের কাছে মুত্তাকীদের জন্য। তাবারী এখানে আখিরাত বলতে বোঝেন তার সাজ আর সৌন্দর্য, আখিরাতের ঘরের যাইন আর বাহা। তা রবের কাছে রাখা আছে তাদের জন্য, যারা আল্লাহকে ভয় করেছে, তাঁর শাস্তিকে ডরিয়েছে, তাঁর আনুগত্যে চেষ্টা করেছে আর তাঁর নাফরমানি থেকে সাবধান থেকেছে। এটা কেবল তাদেরই, তাঁর সৃষ্টির অন্য কারও নয়। এ সীমার পক্ষে তিনি কাতাদার কথা আনেন, যিনি পুরো বাক্যাংশ একটিমাত্র শব্দে খুলে বলেন: খুসূসান, বিশেষভাবে।"
+          },
+          {
+            "en": "The others agree on the restriction. Al-Baghawi: specially, meaning Paradise. Ibn Kathir: it is theirs alone, and no one else shares it with them. The Muyassar: the bliss of the Hereafter is stored with your Lord for the God-fearing and not for others. Al-Qurtubi: Paradise, for whoever was mindful and afraid. Set beside al-Qurtubi's note that zukhruf at root means adornment, at-Tabari's gloss places one adornment against another: the one the verse lists and calls passing, and the one kept with your Lord.",
+            "bn": "বাকিরাও এ সীমায় একমত। বাগাভী বলেন: বিশেষভাবে, অর্থাৎ জান্নাত। ইবন কাসীর: এটা কেবল তাদের, অন্য কেউ এতে তাদের অংশীদার হবে না। মুয়াসসার: আখিরাতের নিয়ামত রবের কাছে জমা রাখা আছে মুত্তাকীদের জন্য, অন্য কারও জন্য নয়। কুরতুবী: জান্নাত, তার জন্য যে তাকওয়া অবলম্বন করেছে আর ভয় করেছে। কুরতুবী বলেছেন, যুখরুফের মূল অর্থ সাজসজ্জা। সে কথার পাশে রাখলে তাবারীর ব্যাখ্যা একটা সাজের বিপরীতে আরেকটা সাজ দাঁড় করায়। একটির তালিকা দিয়ে আয়াত তাকে ক্ষণিকের ভোগ বলেছে, অন্যটি জমা আছে রবের কাছে।"
+          },
+          {
+            "en": "As-Sa'di phrases the clause as a comparison: the Hereafter with Allah is better for those mindful of their Lord, who carry out His commands and avoid what He forbids, because its bliss is complete in every respect. He borrows the wording that comes later in this surah, at 43:71: in it is whatever souls desire and eyes delight in, and they abide in it forever. Then he closes: how great is the difference between the two abodes.",
+            "bn": "সা'দী বাক্যাংশটিকে তুলনার ভাষায় বলেন: যারা রবের আদেশ মানে আর নিষেধ থেকে দূরে থাকে, সেই মুত্তাকীদের জন্য আল্লাহর কাছে আখিরাতই উত্তম। কারণ তার নিয়ামত সব দিক থেকে পূর্ণ। এরপর তিনি এ সূরারই সামনের ৪৩:৭১ আয়াতের ভাষা ধার করেন: সেখানে আছে মন যা চায় আর চোখ যাতে তৃপ্ত হয়, আর তারা সেখানে চিরকাল থাকবে। শেষে তিনি বলেন: দুই ঘরের মধ্যে ব্যবধান কত বিশাল!"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Rank in Riches",
+          "bn": "সম্পদে মর্যাদা মাপা চলে না"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an ties the passage back to the objection of 43:31. Some qualities are needed in the one chosen as a prophet, it says, but abundance of wealth cannot be the ground of that choice: wealth is so worthless in Allah's view that, but for the fear that all people would become disbelievers, He would have showered gold and silver on every disbeliever. Hence, it says, a person's wealth is no cause of superiority, and his poverty no sign that he is lower in rank. The qualities prophethood needs were found in the Prophet ﷺ in perfection.",
+            "bn": "মাআরিফুল কুরআন অংশটিকে আবার ৪৩:৩১ আয়াতের আপত্তির সঙ্গে জুড়ে দেয়। তার কথা: একজনকে নবী হিসেবে বেছে নিতে কিছু গুণ অবশ্যই লাগে, কিন্তু সম্পদের প্রাচুর্য সে বাছাইয়ের ভিত্তি হতে পারে না। আল্লাহর দৃষ্টিতে ধনসম্পদ এতই মূল্যহীন যে, সব মানুষ কাফির হয়ে যাওয়ার আশঙ্কা না থাকলে তিনি সব কাফিরের উপর সোনা-রুপা ঢেলে দিতেন। তাই, মাআরিফুল কুরআন বলে, কারও সম্পদ তার শ্রেষ্ঠত্বের কারণ নয়, আর কারও দারিদ্র্য তার নিচু মর্যাদার চিহ্ন নয়। নবুওয়াতের জন্য যে গুণ দরকার, তা নবী ﷺ-এর মধ্যে ছিল পূর্ণমাত্রায়।"
+          },
+          {
+            "en": "The verse describes what Allah would have given those who disbelieve in the Most Merciful, and how little it would weigh. It licenses nothing against any living person or community. It gives no ground for calling the wealthy of any people rejected or the poor of any people favoured, and no one may read another's faith from their house. Qatada's remark in at-Tabari, that by Allah garments worn to be noticed used to be disliked, points the lesson inward, to one's own clothes and rooms.",
+            "bn": "আয়াতটি বলে, যারা দয়াময়কে অস্বীকার করে তাদের আল্লাহ কী দিতে পারতেন, আর তার দাম কত সামান্য হতো। এ আয়াত আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। কোনো জাতির ধনীদের প্রত্যাখ্যাত বলার, বা কোনো জাতির গরিবদের প্রিয়পাত্র বলার কোনো ভিত্তিও এতে নেই। কারও বাড়িঘর দেখে তার ঈমান মাপার অধিকারও কারও নেই। তাবারীতে কাতাদার একটি মন্তব্য আছে: আল্লাহর কসম, লোকের নজর কাড়ার পোশাক অপছন্দ করা হতো। কথাটা শিক্ষাটাকে নিজের দিকে ফেরায়, নিজের পোশাক আর নিজের ঘরের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Eye's First Count",
+          "bn": "চোখের প্রথম হিসাব"
+        },
+        "p": [
+          {
+            "en": "The verse does not describe a believer's house at all. It describes a house that was never built, for people who disbelieve, and says what it would have been worth. The commentators' words for that worth are few and plain: passing, little, contemptible, clouded, gone. Read with them, the silver and the gold become a test of the eye. When I walk into a splendid house, or scroll past someone's comforts, what do I conclude about the owner, and about myself, before I notice that I have concluded anything?",
+            "bn": "এ আয়াত কোনো মুমিনের ঘরের বর্ণনা দেয় না। বর্ণনা দেয় এমন ঘরের, যা কখনো বানানো হয়নি, কাফিরদের জন্য। আর বলে দেয়, সে ঘরের দাম কত হতো। সে দামের জন্য তাফসীরকারদের শব্দগুলো অল্প আর সোজা: ক্ষণিক, সামান্য, তুচ্ছ, ঘোলাটে, বিলীন। তাঁদের সঙ্গে পড়লে রুপা আর সোনা হয়ে যায় চোখের পরীক্ষা। কোনো জমকালো বাড়িতে ঢুকে, কিংবা কারও আরাম-আয়েশের ছবি দেখতে দেখতে, মালিকের ব্যাপারে আর নিজের ব্যাপারে আমি কী ধরে নিই? আর সেটা যে ধরে নিলাম, তা টের পাওয়ার আগেই?"
+          },
+          {
+            "en": "The last clause asks where my effort is being stored. Taqwa, as at-Tabari spells it out, is fearing Allah's punishment, striving in obedience and staying wary of disobedience. All three are done today, in ordinary rooms, with or without gold on the walls. What is kept with my Lord is kept by Him, and it is the part of the account that the verse sets against everything on the list.",
+            "bn": "শেষ বাক্যাংশটা জানতে চায়, আমার পরিশ্রম কোথায় জমা হচ্ছে। তাবারী তাকওয়ার যে ব্যাখ্যা দেন, তাতে আছে আল্লাহর শাস্তিকে ভয় করা, তাঁর আনুগত্যে চেষ্টা করা আর নাফরমানি থেকে সাবধান থাকা। তিনটি কাজই আজকের, সাধারণ ঘরে বসেই করা যায়, দেয়ালে সোনা থাকুক বা না থাকুক। রবের কাছে যা জমা থাকে, তা তিনিই রাখেন। তালিকার সবকিছুর বিপরীতে আয়াত এটাকেই দাঁড় করিয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "43:36": {
     "sections": [
       {
