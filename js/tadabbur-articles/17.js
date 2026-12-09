@@ -5763,6 +5763,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Name for the Warning Before",
+          "bn": "আগের সতর্কবাণীর একটা নাম"
+        },
+        "p": [
+          {
+            "en": "Sunnata man qad arsalna qablaka min rusulina, wa la tajidu li-sunnatina tahwila: the way of those We sent before you of Our messengers, and you will not find in Our way any alteration. Eleven Arabic words, and the first of them cannot stand alone. It leans back on 17:76, where the Prophet ﷺ is told that his people had nearly unsettled him from the land to drive him out of it, and that had they done so, they would not have remained after him except a little.",
+            "bn": "সুন্নাতা মান কাদ আরসালনা কাবলাকা মির রুসুলিনা, ওয়ালা তাজিদু লিসুন্নাতিনা তাহওয়ীলা: তোমার আগে আমি আমার যে রসূলদের পাঠিয়েছিলাম, তাদের বেলায়ও এটাই ছিল নিয়ম। আর আমার নিয়মে তুমি কোনো হেরফের পাবে না। আরবিতে ১১টি শব্দ। প্রথম শব্দটি একা দাঁড়াতে পারে না, ভর দেয় ১৭:৭৬ আয়াতের উপর। সেখানে নবী ﷺ-কে জানানো হয়েছে, তাঁর জাতি তাঁকে দেশ থেকে উৎখাত করে বের করে দেওয়ার উপক্রম করেছিল। আর তা করলে তাঁর পরে তারা নিজেরাও অল্পকালের বেশি টিকতে পারত না।"
+          },
+          {
+            "en": "This verse gives that warning a name and a history. What would happen to those people is not a fresh decree made for one city. It is a sunnah, a settled way, already seen with the messengers sent before. In 17:73 to 17:75 the idolaters tried hard to draw the Prophet ﷺ away from what was revealed to him, and Allah held him firm. In 17:76 they turn from persuasion to pressure. This verse answers the pressure as the earlier verses answered the persuasion: how it ends is Allah's to decide, not theirs.",
+            "bn": "এ আয়াত সেই সতর্কবাণীকে একটা নাম দেয়, সঙ্গে দেয় তার অতীত। ওই লোকদের যা হবে, তা এক শহরের জন্য নতুন করে নেওয়া কোনো সিদ্ধান্ত নয়। এ এক সুন্নাহ, এক স্থির নিয়ম, যা আগের রসূলদের বেলায়ও দেখা গেছে। ১৭:৭৩ থেকে ১৭:৭৫ আয়াতে মুশরিকরা নবী ﷺ-কে ওয়াহী থেকে সরিয়ে নিতে জোর চেষ্টা চালিয়েছিল, আর আল্লাহ তাঁকে অটল রেখেছিলেন। ১৭:৭৬ আয়াতে তারা ফুসলানো ছেড়ে চাপ দেওয়া শুরু করে। আগের আয়াতগুলো যেমন ফুসলানোর জবাব দিয়েছিল, এ আয়াত তেমনি চাপের জবাব দেয়। শেষটা কী হবে, তা ঠিক করবেন আল্লাহ, তারা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Way With Those Who Expel",
+          "bn": "বিতাড়নকারীদের প্রতি আমার নিয়ম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse as Allah's own continuation of the threat: had they driven you out, they would not have stayed after you except a little, and We would have destroyed them with a punishment from Us, as is Our way with those of Our messengers We sent before you. He then states the pattern outright. That is what We used to do with nations when they drove their messengers out from among them. And you will not find, he adds, any turning of Our way from the course it has run.",
+            "bn": "তাবারী আয়াতটিকে পড়েন আগের হুমকিরই ধারাবাহিকতা হিসেবে, আল্লাহর নিজের কথায়। তোমাকে বের করে দিলে তোমার পরে তারা অল্পকালই টিকত, আর আমি নিজের পক্ষ থেকে শাস্তি দিয়ে তাদের ধ্বংস করতাম, যেমন তোমার আগে পাঠানো রসূলদের বেলায় আমার নিয়ম ছিল। তারপর তিনি নিয়মটা খোলাখুলি বলেন। কোনো জাতি যখন নিজেদের মাঝ থেকে তাদের রসূলকে বের করে দিত, তাদের সঙ্গে আমি এমনই করতাম। আর তিনি যোগ করেন, আমার নিয়ম যে পথে চলে এসেছে, সেখান থেকে তার কোনো মোড় ঘোরানো তুমি পাবে না।"
+          },
+          {
+            "en": "He supports this with a report from Qatadah, through Bishr, Yazid and Sa'id: the way of the nations and messengers before you was the same; when they belied their messengers and drove them out, they were given no respite before Allah sent His punishment down on them. Qatadah's wording makes the order explicit: expulsion came after denial. These nations first called their messengers liars, and only then pushed them out of their midst.",
+            "bn": "এর সমর্থনে তাবারী বিশর, ইয়াযীদ ও সাঈদের সূত্রে কাতাদার একটি বক্তব্য আনেন। তোমার আগের জাতি আর রসূলদের নিয়মও এমনই ছিল। তারা যখন তাদের রসূলদের মিথ্যাবাদী বলেছে আর বের করে দিয়েছে, তখন আল্লাহ তাদের উপর শাস্তি নামানো পর্যন্ত তাদের আর অবকাশ দেওয়া হয়নি। তাবারীর ব্যাখ্যায় যা ইঙ্গিতে ছিল, কাতাদার কথায় তা স্পষ্ট হয়ে যায়। বের করে দেওয়ার আগে ছিল অস্বীকার। এ নিয়মের জাতিগুলো আগে রসূলদের মিথ্যাবাদী বলেছে, তারপরই তাঁদের নিজেদের মাঝ থেকে ঠেলে বের করেছে।"
+          },
+          {
+            "en": "The other commentaries say the same. Al-Muyassar: that is Allah's way in destroying the nation that drives its messenger out from among it. Ma'arif al-Qur'an widens what counts as expulsion: when a people expel their prophet from his homeland, or compel him to leave by scaring and harassing him, they too are not left to go on living there, and the punishment of Allah visits them. As-Sa'di, writing on 17:76 and 17:77 together, makes the rule general: every nation that belied its messenger and drove him out, Allah hastened its punishment. On what the way is, they do not differ.",
+            "bn": "অন্য তাফসীরগুলোও একই কথা বলে। মুয়াসসার: যে জাতি নিজেদের মাঝ থেকে তাদের রসূলকে বের করে দেয়, তাকে ধ্বংস করাই আল্লাহর নিয়ম। মাআরিফুল কুরআন বের করে দেওয়ার পরিধি আরেকটু বাড়ায়। কোনো জাতি যদি তাদের নবীকে জন্মভূমি থেকে তাড়িয়ে দেয়, কিংবা ভয় দেখিয়ে আর হয়রানি করে চলে যেতে বাধ্য করে, তবে তাদেরও সেখানে বসবাস করতে দেওয়া হয় না, আল্লাহর শাস্তি তাদের উপর নেমে আসে। সা'দী ১৭:৭৬ ও ১৭:৭৭ আয়াত একসঙ্গে ব্যাখ্যা করে নিয়মটাকে সবার উপর প্রযোজ্য বলেন। যে জাতিই তার রসূলকে মিথ্যাবাদী বলেছে আর বের করে দিয়েছে, আল্লাহ তাকে দ্রুত শাস্তি দিয়েছেন। নিয়মটা কী, এ নিয়ে তাঁদের মধ্যে কোনো মতভেদ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fatha on Sunnata",
+          "bn": "সুন্নাতা শব্দের যবর"
+        },
+        "p": [
+          {
+            "en": "Why does the verse open with sunnata, with a fatha, and not sunnatu? The answer decides how tightly 17:77 is bound to 17:76. At-Tabari says the word takes its fatha from the meaning of they would not remain after you except a little, because that phrase means: We would have punished them after a little, like Our way with the nations of those We sent before you. On this account the way is not a new sentence. It is the measure of the punishment just threatened.",
+            "bn": "আয়াতটি কেন সুন্নাতু নয়, সুন্নাতা দিয়ে শুরু, শেষে যবর নিয়ে? এ প্রশ্নের উত্তরেই ঠিক হয় ১৭:৭৭ আয়াত ১৭:৭৬ আয়াতের সঙ্গে কতটা শক্ত করে বাঁধা। তাবারী বলেন, শব্দটি যবর পেয়েছে 'তোমার পরে তারা অল্পকালই টিকত' কথাটির অর্থ থেকে। কারণ ওই কথার মানে হলো: অল্পকাল পরেই আমি তাদের শাস্তি দিতাম, তোমার আগে পাঠানো রসূলদের জাতিগুলোর বেলায় আমার নিয়মের মতো করে। এ হিসাবে নিয়মের কথাটা নতুন কোনো বাক্য নয়। একটু আগে যে শাস্তির হুমকি এসেছে, এ তারই মাপকাঠি।"
+          },
+          {
+            "en": "Al-Qurtubi lists three explanations. Al-Farra' supplies a verb: they are punished like the way of those We sent; the preposition dropped and the verb acted on the noun directly. Others read: We set a way, the way of those We sent. A third reading assumes a dropped ka, like: they would not stay after you but a little, like the way of those We sent; al-Baghawi gives this one alone. Al-Qurtubi notes what follows for recitation: on the third reading one does not pause at illa qalila, while on the first two one does.",
+            "bn": "কুরতুবী তিনটি ব্যাখ্যা উল্লেখ করেন। ফাররা একটি ক্রিয়া ধরে নেন: আমার পাঠানো রসূলদের বেলায় যেমন নিয়ম ছিল, তেমনি তাদের শাস্তি দেওয়া হবে। মাঝের অব্যয়টি পড়ে গেছে, তাই ক্রিয়াটি সরাসরি শব্দটির উপর কাজ করেছে। কেউ কেউ পড়েন: আমি এক নিয়ম স্থির করেছি, আমার পাঠানো রসূলদের নিয়ম। তৃতীয় ব্যাখ্যায় ধরা হয়, 'কা' অর্থাৎ 'মতো' শব্দটি উহ্য। তখন অর্থ দাঁড়ায়: রসূলদের নিয়মের মতোই তোমার পরে তারা অল্পকাল টিকত। বাগাভী শুধু এ ব্যাখ্যাটিই দেন। কুরতুবী তিলাওয়াতের দিকটাও দেখান। তৃতীয় ব্যাখ্যায় ইল্লা কালীলা-তে থামা হয় না, প্রথম দুটিতে থামা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named for Them, Kept by Him",
+          "bn": "নাম তাঁদের, রক্ষক তিনি"
+        },
+        "p": [
+          {
+            "en": "Look at how the verse names the way. In its first half it is sunnata man qad arsalna, the way of those We sent: the way things went for the messengers and their peoples. In its second half it is li-sunnatina, Our way. At-Tabari joins both halves in his gloss, Our way concerning those We sent before you, and Qatadah's report calls it the way of the nations and the messengers. The messengers are where the pattern was seen; Allah is its keeper.",
+            "bn": "আয়াতটি নিয়মের নাম কীভাবে দেয়, খেয়াল করুন। প্রথম অংশে সুন্নাতা মান কাদ আরসালনা, আমার পাঠানো রসূলদের নিয়ম, মানে রসূল আর তাঁদের জাতিগুলোর বেলায় যা ঘটেছে। দ্বিতীয় অংশে লিসুন্নাতিনা, আমার নিয়ম। তাবারী নিজের ব্যাখ্যায় দুই অংশকে জুড়ে দেন: তোমার আগে পাঠানো রসূলদের ব্যাপারে আমার নিয়ম। আর কাতাদার বক্তব্যে একে বলা হয়েছে জাতিসমূহ ও রসূলদের নিয়ম। রসূলদের জীবনে নিয়মটা দেখা গেছে, কিন্তু তা বহাল রাখেন আল্লাহ।"
+          },
+          {
+            "en": "Wa la tajidu li-sunnatina tahwila: you will not find in Our way any tahwil, any turning aside. Al-Baghawi glosses it as tabdil, change. Al-Qurtubi and al-Muyassar both say: there is no failing in its promise. As-Sa'di uses both words at once, the way of Allah that is neither turned nor changed, in all nations. The Qur'an sets the two words side by side in 35:43: you will never find in the way of Allah any change, and you will never find in the way of Allah any alteration.",
+            "bn": "ওয়ালা তাজিদু লিসুন্নাতিনা তাহওয়ীলা: আমার নিয়মে তুমি কোনো তাহওয়ীল, কোনো মোড় ঘোরানো পাবে না। বাগাভী এর অর্থ করেন তাবদীল, অর্থাৎ বদল। কুরতুবী আর মুয়াসসার দুজনেই বলেন: এর প্রতিশ্রুতিতে কোনো খেলাপ নেই। সা'দী দুটো শব্দই একসঙ্গে ব্যবহার করেন। আল্লাহর নিয়ম ঘোরানোও হয় না, বদলানোও হয় না, সব জাতির বেলায়। কুরআন নিজেই ৩৫:৪৩ আয়াতে শব্দ দুটি পাশাপাশি রেখেছে: তুমি আল্লাহর নিয়মে কখনো কোনো পরিবর্তন পাবে না, আর আল্লাহর নিয়মে কখনো কোনো ব্যতিক্রমও পাবে না।"
+          },
+          {
+            "en": "The phrase is not confined to this passage. In 33:62 the Qur'an speaks of the established way of Allah with those who passed on before; in 48:23, of the way of Allah which has occurred before; and in 40:85, of the way of Allah which has preceded among His servants, that faith brings no benefit once the punishment is seen. Three of these, 35:43, 33:62 and 48:23, close with the same assurance that no change will be found in it. What Allah did with peoples before tells the listener what He will do, because His way does not drift.",
+            "bn": "শব্দবন্ধটি শুধু এখানেই আসেনি। ৩৩:৬২ আয়াতে কুরআন বলে, যারা আগে গত হয়েছে তাদের বেলায় আল্লাহর স্থির নিয়মের কথা। ৪৮:২৩ আয়াতে বলে, আল্লাহর নিয়ম, যা আগেও চলে এসেছে। ৪০:৮৫ আয়াতে বলে, তাঁর বান্দাদের মধ্যে আগে থেকে চলে আসা আল্লাহর নিয়ম: শাস্তি চোখে দেখার পর ঈমান আর কাজে আসে না। এর তিনটি, ৩৫:৪৩, ৩৩:৬২ আর ৪৮:২৩, শেষ হয় একই আশ্বাসে: এ নিয়মে কোনো বদল পাওয়া যাবে না। আগের জাতিগুলোর সঙ্গে আল্লাহ যা করেছেন, তা থেকেই শ্রোতা বুঝতে পারে তিনি সামনে কী করবেন। কারণ তাঁর নিয়ম এদিক-ওদিক সরে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Their Prophet Stayed",
+          "bn": "নবী যতদিন তাদের মাঝে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi describes the way from the other side. Allah's way with the messengers, when nations belied them, is that He does not punish those nations as long as their prophet is among them; once their prophet has gone out from among them, He punishes them. On this reading the messenger's presence holds the punishment back even from the people who reject him, and his departure removes that shelter. Ibn Kathir's wording runs the same way: this is Our custom with those who disbelieved in Our messengers and harmed them; the messenger is driven out from among them, and the punishment comes to them.",
+            "bn": "বাগাভী নিয়মটাকে দেখান উল্টো দিক থেকে। জাতিগুলো যখন রসূলদের মিথ্যাবাদী বলেছে, তখন রসূলদের ব্যাপারে আল্লাহর নিয়ম ছিল এই: নবী যতদিন তাদের মাঝে আছেন, ততদিন তিনি সে জাতিকে শাস্তি দেন না। নবী তাদের মাঝ থেকে বেরিয়ে গেলে তিনি তাদের শাস্তি দেন। এ ব্যাখ্যায় রসূলের উপস্থিতিই শাস্তিকে আটকে রাখে, এমনকি যারা তাঁকে অস্বীকার করে তাদের থেকেও। তিনি চলে গেলে সে আড়াল সরে যায়। ইবন কাসীরের ভাষাও একই দিকে যায়। যারা আমার রসূলদের অস্বীকার করেছে আর তাঁদের কষ্ট দিয়েছে, তাদের সঙ্গে এটাই আমার রীতি: রসূলকে তাদের মাঝ থেকে বের করে দেওয়া হয়, আর তাদের উপর শাস্তি আসে।"
+          },
+          {
+            "en": "Then Ibn Kathir adds a qualification. Had the Prophet ﷺ not been the Messenger of mercy, there would have come upon them in this world such vengeance as no one could withstand. For this he cites 8:33: And Allah would not punish them while you are among them. The pattern held for Quraysh, then, but on his account the mercy carried by this messenger shaped how it fell on them.",
+            "bn": "তারপর ইবন কাসীর একটি শর্ত জুড়ে দেন। নবী ﷺ যদি রহমতের রসূল না হতেন, তবে দুনিয়াতেই তাদের উপর এমন প্রতিশোধ নেমে আসত, যা সহ্য করার সাধ্য কারও নেই। এর পক্ষে তিনি ৮:৩৩ আয়াত আনেন: তুমি তাদের মাঝে থাকা অবস্থায় আল্লাহ তাদের শাস্তি দেবেন না। তাঁর ব্যাখ্যায় তাই কুরাইশের বেলায়ও নিয়মটা খেটেছে, তবে এ রসূলের বয়ে আনা রহমত ঠিক করে দিয়েছে শাস্তিটা কী রূপে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road to Badr",
+          "bn": "বদরের পথে"
+        },
+        "p": [
+          {
+            "en": "When did the way reach Quraysh? Ibn Kathir, in the English abridgment of his commentary on 17:76 and 17:77, says these verses were revealed concerning the disbelievers of Quraysh when they wanted to expel the Messenger of Allah ﷺ from among themselves. Allah warned them, he says, that if they expelled him they would not stay in Makkah for very long after that. And this is what happened after he migrated from them, when their persecution had become so intense.",
+            "bn": "কুরাইশের কাছে নিয়মটা কখন পৌঁছাল? ১৭:৭৬ ও ১৭:৭৭ আয়াতের ইংরেজি সংক্ষিপ্ত ইবন কাসীরে আছে, কুরাইশের কাফিররা যখন আল্লাহর রসূল ﷺ-কে নিজেদের মাঝ থেকে বের করে দিতে চেয়েছিল, তখন এ আয়াতগুলো নাযিল হয়। তিনি বলেন, আল্লাহ তাদের সতর্ক করলেন: তাঁকে বের করে দিলে তারপর তারা মক্কায় বেশিদিন থাকতে পারবে না। আর তাদের নির্যাতন যখন চরমে পৌঁছাল এবং তিনি তাদের ছেড়ে হিজরত করলেন, তার পরে ঠিক তা-ই ঘটল।"
+          },
+          {
+            "en": "Only a year and a half after that, in Ibn Kathir's account, Allah brought the two sides together on the battlefield of Badr without any appointment made beforehand, caused the Prophet ﷺ to prevail over them, and their leaders were killed. As-Sa'di tells the same outcome in his own words. When those who disbelieved plotted against him and drove him out, they did not stay but a little before Allah struck them at Badr, killed their chiefs and broke their power; and he closes the line with praise to Allah.",
+            "bn": "ইবন কাসীরের বর্ণনায়, এর মাত্র দেড় বছর পর আল্লাহ কোনো আগাম ঠিক করা সময় ছাড়াই দুই পক্ষকে বদরের ময়দানে মুখোমুখি করলেন। নবী ﷺ-কে তাদের উপর বিজয় দিলেন, আর তাদের নেতারা নিহত হলো। সা'দী নিজের ভাষায় একই পরিণতির কথা বলেন। কাফিররা যখন তাঁর বিরুদ্ধে চক্রান্ত করে তাঁকে বের করে দিল, তারপর তারা অল্পকালই টিকতে পেরেছিল। এরপর আল্লাহ বদরে তাদের উপর আঘাত হানলেন, তাদের সর্দারদের মারলেন আর তাদের শক্তি চূর্ণ করে দিলেন। বাক্যটি তিনি শেষ করেন আল্লাহর প্রশংসা দিয়ে।"
+          },
+          {
+            "en": "The Qur'an speaks of the driving out itself in other places. In 8:30 it recalls when those who disbelieved plotted to restrain him, kill him or evict him. In 9:40 it says Allah aided him when the disbelievers had driven him out, one of two, in the cave. And 47:13 speaks of the city which drove him out, and of stronger cities that were destroyed.",
+            "bn": "বের করে দেওয়ার ঘটনাটির কথা কুরআন অন্য জায়গাতেও বলেছে। ৮:৩০ আয়াতে স্মরণ করানো হয়েছে, কাফিররা তাঁকে বন্দী করার, হত্যা করার কিংবা দেশ থেকে বের করে দেওয়ার চক্রান্ত করেছিল। ৯:৪০ আয়াত বলে, কাফিররা যখন তাঁকে বের করে দিয়েছিল আর তিনি ছিলেন গুহায় দুজনের একজন, তখন আল্লাহ তাঁকে সাহায্য করেছিলেন। আর ৪৭:১৩ আয়াত বলে সেই জনপদের কথা, যা তাঁকে বের করে দিয়েছিল, আর তার চেয়ে শক্তিশালী অনেক জনপদের কথা, যেগুলো ধ্বংস হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Messengers Told to Leave",
+          "bn": "রসূলদের বলা হয়েছিল চলে যেতে"
+        },
+        "p": [
+          {
+            "en": "Who were the messengers before? The verse does not list them, and the commentaries fetched for it name none. The Qur'an itself, though, records the threat more than once. The people of Lut (AS) answered him only by saying, evict them from your city (7:82, and again 27:56). The arrogant chiefs among the people of Shu'ayb (AS) swore to evict him and those who believed with him unless they returned to their religion (7:88). And 14:13 gathers the pattern in one line: those who disbelieved said to their messengers, we will surely drive you out of our land.",
+            "bn": "আগের সেই রসূলরা কারা? আয়াতটি তাঁদের নাম বলে না, আর এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, সেগুলোও কারও নাম নেয় না। তবে কুরআন নিজেই এ হুমকির কথা একাধিকবার জানিয়েছে। লূত (আঃ)-এর জাতির একমাত্র জবাব ছিল: এদের তোমাদের জনপদ থেকে বের করে দাও (৭:৮২, আবার ২৭:৫৬)। শুআয়ব (আঃ)-এর জাতির উদ্ধত সর্দাররা কসম খেয়ে বলেছিল, তাঁকে আর তাঁর সঙ্গী মুমিনদের তারা জনপদ থেকে বের করে দেবেই, যদি না তাঁরা তাদের ধর্মে ফিরে আসেন (৭:৮৮)। আর ১৪:১৩ আয়াত পুরো ছবিটা এক বাক্যে ধরে: কাফিররা তাদের রসূলদের বলেছিল, আমরা তোমাদের অবশ্যই আমাদের দেশ থেকে বের করে দেব।"
+          },
+          {
+            "en": "The same passage in Surah Ibrahim gives the other half. Their Lord inspired to them: We will surely destroy the wrongdoers, and We will surely cause you to dwell in the land after them (14:13 and 14:14). As-Sa'di draws a closing lesson from this passage that fits it. When Allah wills to destroy a nation, its crime multiplies and grows great, so that the word from Allah becomes due upon it and He brings the punishment down on it, as is His way with nations when they drive out their messenger.",
+            "bn": "সূরা ইবরাহীমের সে জায়গাতেই বাকি অর্ধেকটাও আছে। রব তাঁদের কাছে ওয়াহী পাঠালেন: আমি অবশ্যই যালিমদের ধ্বংস করব, আর তাদের পরে তোমাদের সে দেশে বসবাস করতে দেব (১৪:১৩ ও ১৪:১৪)। সা'দী এ আয়াতগুলো থেকে শেষে যে শিক্ষাটা টানেন, তা এর সঙ্গে মেলে। আল্লাহ যখন কোনো জাতিকে ধ্বংস করতে চান, তখন তাদের অপরাধ বহুগুণ হয়ে বড় হতে থাকে। শেষে আল্লাহর বাণী তাদের উপর অবধারিত হয়ে যায়, আর তিনি তাদের উপর শাস্তি নামান। রসূলকে বের করে দেওয়া জাতিগুলোর বেলায় এটাই তাঁর নিয়ম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pattern Tied to Messengers",
+          "bn": "রসূলদের সঙ্গে বাঁধা নিয়ম"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what Allah did with past nations that drove out their messengers, and what it warned the Quraysh who sought to drive out the Prophet ﷺ. It licenses nothing against any living person or community. The way the commentators describe is tied to messengers, and 33:40 names Muhammad ﷺ the seal of the prophets. No one today may cast himself as the expelled messenger and his opponents as the doomed nation, and no present-day expulsion or disaster may be read as this verse fulfilled.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। রসূলদের বের করে দেওয়া অতীতের জাতিগুলোর সঙ্গে আল্লাহ কী করেছেন, আর নবী ﷺ-কে বের করে দিতে চাওয়া কুরাইশকে আয়াতটি কী সতর্কবাণী দিয়েছে, আয়াত শুধু তা-ই বর্ণনা করে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। তাফসীরকারেরা যে নিয়মের কথা বলেন, তা রসূলদের সঙ্গে বাঁধা। আর ৩৩:৪০ আয়াত মুহাম্মাদ ﷺ-কে শেষ নবী বলে ঘোষণা করেছে। তাই আজ কেউ নিজেকে বিতাড়িত রসূলের জায়গায়, আর প্রতিপক্ষকে ধ্বংসের যোগ্য জাতির জায়গায় বসাতে পারে না। এ যুগের কোনো উচ্ছেদ বা দুর্যোগকেও এ আয়াতের বাস্তবায়ন বলে পড়া যায় না।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and this article quotes none. Nor does it reach past what they say about how the way unfolded: they name Badr and stop there. As-Sa'di also draws lessons from 17:73 to 17:77 about the servant's need to be kept firm by Allah and about how rank raises the weight of a fault; those belong with 17:74 and 17:75, and the article on 17:75 takes them up.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করেনি। এ লেখাও কোনো হাদীস উদ্ধৃত করছে না। নিয়মটা কীভাবে বাস্তবে ঘটেছে, সে ব্যাপারে তাফসীরগুলো যা বলে, এ লেখা তার বাইরেও যায় না। তারা বদরের নাম বলে সেখানেই থেমেছে। সা'দী ১৭:৭৩ থেকে ১৭:৭৭ আয়াত থেকে আরও কিছু শিক্ষা টানেন: আল্লাহ অটল না রাখলে বান্দা টিকতে পারে না, আর মর্যাদা যত উঁচু, ভুলের ভারও তত বেশি। এগুলোর জায়গা ১৭:৭৪ ও ১৭:৭৫ আয়াত, আর ১৭:৭৫ আয়াতের লেখায় সেগুলো আলোচিত হয়েছে।"
+          },
+          {
+            "en": "What the verse leaves the reader is the steadiness of the way itself. Those who hold to the truth may be pressed, provoked and pushed out, and the verse does not promise them ease. It promises that the end belongs to Allah, and that He does not deal with each generation by a different rule. The passage then turns at once, in 17:78 to 17:80, to prayer, the night vigil and a du'a for every going in and coming out. The believer under pressure is given worship to stand on, not a list of enemies.",
+            "bn": "পাঠকের হাতে আয়াতটি রেখে যায় নিয়মের এই অটলতা। যারা সত্য আঁকড়ে থাকে, তাদের উপর চাপ আসতে পারে, তাদের উসকানো হতে পারে, ঠেলে বের করেও দেওয়া হতে পারে। আয়াত তাদের আরামের প্রতিশ্রুতি দেয় না। প্রতিশ্রুতি দেয় এই যে শেষটা আল্লাহর হাতে, আর প্রজন্ম বদলালে তাঁর আচরণের নিয়ম বদলায় না। এর পরপরই ১৭:৭৮ থেকে ১৭:৮০ আয়াতে প্রসঙ্গ ঘুরে যায় নামায, রাতের তাহাজ্জুদ আর প্রতিটি প্রবেশ ও প্রস্থানের দু'আর দিকে। চাপের মুখে থাকা মুমিনকে দেওয়া হয় দাঁড়ানোর জন্য ইবাদত, শত্রুর তালিকা নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "17:78-79": {
     "sections": [
       {

@@ -47255,6 +47255,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you know of Allah's Book is His gift, not your possession: thank Him for it, keep it alive by use, and never use it to belittle others.",
     "lessonBn": "আল্লাহর কিতাবের যতটুকু জানেন, তা আপনার সম্পত্তি নয়, তাঁর দান। এর জন্য শোকর করুন, চর্চা দিয়ে একে জীবিত রাখুন, আর কখনো একে অন্যকে ছোট করার কাজে লাগাবেন না।"
+  },
+  "17:77": {
+    "reflectionEn": "The verse before it turns a threat around. They had nearly pushed the Prophet ﷺ out of his land, and had they done it, they would not have stayed long after him. This verse gives that warning a name. It is no one-off decree. It is the way Allah dealt with every people who drove out the messenger sent to them, and no one will find that way bent or turned aside. A way that does not change is a warning to whoever stands against the truth, and a steadying word to whoever is pushed aside for holding it. So I ask which side of that way my choices stand on. And when doing right costs me my place, do I still trust that His way holds?",
+    "reflectionBn": "আগের আয়াতে একটা হুমকি উল্টে গেছে। তারা নবী ﷺ-কে তাঁর দেশ থেকে প্রায় উৎখাত করে ফেলেছিল। তা করলে তাঁর পরে তারা নিজেরাও বেশিদিন টিকতে পারত না। এ আয়াত সেই সতর্কবাণীর একটা নাম দেয়। এটা কোনো একবারের সিদ্ধান্ত নয়। যে জাতিই নিজের কাছে পাঠানো রসূলকে বের করে দিয়েছে, তাদের সঙ্গে আল্লাহর আচরণ এমনই ছিল। আর সে নিয়মে কেউ কোনো বাঁক বা হেরফের খুঁজে পাবে না। যে নিয়ম বদলায় না, সত্যের বিরুদ্ধে যে দাঁড়ায় তার জন্য তা সতর্কবাণী। আর সত্য আঁকড়ে থাকার দায়ে যাকে ঠেলে সরানো হয়, তার জন্য তা ভরসার কথা। তাই নিজেকে জিজ্ঞেস করি, আমার সিদ্ধান্তগুলো সে নিয়মের কোন পাশে দাঁড়িয়ে আছে? আর ঠিক কাজ করতে গিয়ে যখন নিজের জায়গা হারাই, তখনও কি ভরসা রাখি যে তাঁর নিয়ম আগের মতোই অটল?",
+    "pointsEn": [
+      "When holding to what is right has cost me ground, did I treat that as the end of the story, or wait for His way to unfold?",
+      "Do I read the stories of past peoples as history about others, or as a way that still runs and could reach me?",
+      "Is there some truth I have pushed out of my own life because it was uncomfortable to keep it close?",
+      "When I hear of hardship falling on others, do I rush to call it a punishment, when only revelation can say what a thing is?",
+      "What would change in my patience if I truly believed that Allah's way does not alter?"
+    ],
+    "pointsBn": [
+      "ঠিক পথে থাকতে গিয়ে যখন কিছু হারিয়েছি, তখন কি ভেবেছি গল্প এখানেই শেষ? নাকি অপেক্ষা করেছি, তাঁর নিয়ম কীভাবে খোলে তা দেখতে?",
+      "আগের জাতিগুলোর কাহিনি কি আমি অন্যদের ইতিহাস হিসেবে পড়ি? নাকি এমন এক নিয়ম হিসেবে, যা এখনও চলছে আর আমার কাছেও পৌঁছাতে পারে?",
+      "কোনো সত্যকে কি আমি নিজের জীবন থেকে বের করে দিয়েছি, শুধু এ কারণে যে তাকে কাছে রাখা অস্বস্তিকর ছিল?",
+      "অন্যের উপর বিপদ নেমেছে শুনলে আমি কি তাড়াহুড়ো করে সেটাকে শাস্তি বলে দিই? অথচ কোনো ঘটনা আসলে কী, তা কেবল ওয়াহীই বলতে পারে।",
+      "আল্লাহর নিয়ম বদলায় না, এ কথায় সত্যিই বিশ্বাস করলে আমার সবরে কী বদল আসত?"
+    ],
+    "lessonEn": "Allah's way with those who drive out the truth does not change; hold to what is right even when it costs you, and leave the outcome to Him.",
+    "lessonBn": "যারা সত্যকে বের করে দেয়, তাদের প্রতি আল্লাহর নিয়ম বদলায় না। দাম দিতে হলেও ঠিক পথে অটল থাকুন, আর পরিণতি তাঁর হাতে ছেড়ে দিন।"
   }
 };
 
