@@ -46497,6 +46497,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you stand between people and a wrong, remind them of Allah first, and guard those in your care as if their harm were your own disgrace.",
     "lessonBn": "মানুষ আর অন্যায়ের মাঝখানে দাঁড়াতে হলে আগে তাদের আল্লাহর কথা মনে করিয়ে দিন, আর আপনার দায়িত্বে যারা আছে তাদের এমনভাবে আগলে রাখুন যেন তাদের ক্ষতি আপনার নিজেরই অপমান।"
+  },
+  "15:35": {
+    "reflectionEn": "Two sentences close the account. First: depart, for you are driven out. Then this one: and upon you is the curse until the Day of Recompense. The one who hears it had been asked a plain question and had answered with a comparison. What fell on him was distance: from the place he held, from mercy, from every good. Nothing here was hurried. The refusal came first, and he did not take it back. The curse is laid on one named being, and the verse hands it to no one else. It asks something quieter of me. Where am I holding on to a refusal and calling it self-respect? And what comes out of my mouth when I am angry?",
+    "reflectionBn": "দুটি বাক্যে হিসাব শেষ হয়। প্রথমটি: বেরিয়ে যাও, তুমি বিতাড়িত। তারপর এই আয়াত: বিচার দিবস পর্যন্ত তোমার উপর লা‘নত। যে এ কথা শুনছে, তাকে একটা সোজা প্রশ্ন করা হয়েছিল, আর সে জবাব দিয়েছিল তুলনা টেনে। তার উপর নেমে এল দূরত্ব। যে মর্যাদায় সে ছিল তা থেকে দূরত্ব, রহমত থেকে দূরত্ব, সব কল্যাণ থেকে দূরত্ব। এখানে কিছুই তাড়াহুড়ো করে হয়নি। আগে এসেছে অস্বীকার, আর সে তা ফিরিয়ে নেয়নি। লা‘নতটা পড়েছে নাম ধরে একজনের উপর, আয়াত তা আর কারও হাতে তুলে দেয় না। আমার কাছে এ আয়াত চায় আরও নীরব কিছু। কোন অস্বীকার আমি আঁকড়ে ধরে আছি আর তার নাম দিয়েছি আত্মসম্মান? আর রাগের মাথায় আমার মুখ থেকে কী বের হয়?",
+    "pointsEn": [
+      "Is there a command of Allah I have been quietly refusing, and what reason have I given myself for it?",
+      "When I am shown that I was wrong, do I turn back, or do I start arguing for the place I have already taken?",
+      "How often does a curse or an insult leave my mouth when I am angry, and at whom?",
+      "When I seek refuge in Allah from Satan, do I mean the words, or are they only a habit of the tongue?",
+      "What would being far from Allah's mercy mean for me, and what am I doing today that keeps me near it?"
+    ],
+    "pointsBn": [
+      "আল্লাহর এমন কোনো আদেশ কি আছে, যা আমি চুপচাপ অমান্য করে চলেছি? নিজেকে তার কী কারণ দেখিয়েছি?",
+      "কেউ যখন দেখিয়ে দেয় যে আমি ভুল ছিলাম, আমি কি ফিরে আসি, নাকি যে অবস্থান নিয়ে ফেলেছি তার পক্ষে তর্ক শুরু করি?",
+      "রাগের সময় কতবার আমার মুখ থেকে অভিশাপ বা গালি বের হয়, আর কার উদ্দেশে?",
+      "শয়তান থেকে আল্লাহর কাছে আশ্রয় চাওয়ার সময় আমি কি কথাগুলোর অর্থ মনে রাখি, নাকি সেগুলো কেবল মুখের অভ্যাস?",
+      "আল্লাহর রহমত থেকে দূরে থাকা আমার জন্য কী মানে রাখে? আর আজ আমি কী করছি, যা আমাকে সে রহমতের কাছে রাখে?"
+    ],
+    "lessonEn": "Distance from mercy followed a refusal that was held onto: turn back quickly when you have refused Allah, seek refuge from Satan, and keep curses off your own tongue.",
+    "lessonBn": "রহমত থেকে দূরত্ব এসেছিল আঁকড়ে রাখা অস্বীকারের পরে। আল্লাহর আদেশ অমান্য করলে দ্রুত ফিরে আসুন, শয়তান থেকে আশ্রয় চান, আর নিজের জিহ্বাকে অভিশাপ থেকে দূরে রাখুন।"
   }
 };
 

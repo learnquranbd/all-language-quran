@@ -2515,6 +2515,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words After Rajim",
+          "bn": "রাজীমের পরে ছয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-inna 'alayka l-la'nata ila yawmi d-din: and indeed, upon you is the curse until the Day of Recompense. Six words in Arabic, and they finish a sentence that began in the verse before. In 15:34 Allah says to Iblis, depart from it, for you are rajim, driven out. This verse joins that order with wa, and, so the expulsion and the curse are spoken as one decree. Ibn Kathir reads the pair that way, moving in a single sentence from the command to leave to the curse that follows him.",
+            "bn": "ওয়া ইন্না আলাইকাল লা‘নাতা ইলা ইয়াওমিদ দীন: আর নিশ্চয় বিচার দিবস পর্যন্ত তোমার উপর লা‘নত। আরবিতে ছয়টি শব্দ, আর এগুলো আগের আয়াতে শুরু হওয়া কথাটাকে শেষ করে। ১৫:৩৪ আয়াতে আল্লাহ ইবলীসকে বলেন, এখান থেকে বেরিয়ে যাও, কারণ তুমি রাজীম, বিতাড়িত। এ আয়াত ‘ওয়া’, অর্থাৎ ‘আর’ দিয়ে সেই আদেশের সঙ্গে জুড়ে যায়। ফলে বের করে দেওয়া আর লা‘নত এক সিদ্ধান্ত হিসেবেই উচ্চারিত হয়। ইবন কাসীরও জোড়াটা এভাবেই পড়েন। একটিমাত্র বাক্যে তিনি বেরিয়ে যাওয়ার আদেশ থেকে সরাসরি চলে যান সেই লা‘নতে, যা তার পিছু নেয়।"
+          },
+          {
+            "en": "What came before is pointed to and not retold. In 15:31 Iblis refused to be with those who prostrated, and the reply he gave when asked, in 15:33, has its own article; so does his plea for respite in 15:36, which comes next. Ma'arif al-Qur'an, in a passage grouped over 15:31 to 15:40, closes its discussion of the command to prostrate with a line that bears on this verse: the divine wrath, it says, was against his failure to join the angels who prostrated.",
+            "bn": "আগে যা ঘটেছে, এখানে শুধু তার দিকে ইশারা করা হলো, নতুন করে বলা হলো না। ১৫:৩১ আয়াতে ইবলীস সাজদাকারীদের সঙ্গে থাকতে অস্বীকার করে। জিজ্ঞেস করার পর সে যে জবাব দেয়, ১৫:৩৩ আয়াতে, তার আলাদা প্রবন্ধ আছে। পরের আয়াতে তার অবকাশ চাওয়া, ১৫:৩৬, সেটারও আছে। মা‘আরিফুল কুরআন ১৫:৩১ থেকে ১৫:৪০ পর্যন্ত আয়াত একসঙ্গে আলোচনা করেছে। সাজদার আদেশ নিয়ে কথা শেষ করতে গিয়ে সেখানে একটি বাক্য আছে, যা এ আয়াতের সঙ্গে সরাসরি যুক্ত: আল্লাহর ক্রোধ নেমেছিল সাজদাকারী ফেরেশতাদের সঙ্গে শামিল না হওয়ার কারণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Curse, Glossed as Mine",
+          "bn": "লা‘নত মানে আমার লা‘নত"
+        },
+        "p": [
+          {
+            "en": "Here the curse carries the definite article: al-la'na, the curse. Where the same scene is told in Surah Sad, the word is la'nati, My curse (38:78). Al-Qurtubi's entire comment on this verse is a short line that joins the two: ay la'nati, ka-ma fi surati Sad, that is, My curse, as in Surah Sad. On his gloss, al-la'na here means what la'nati says there. The curse is Allah's own, not a misfortune of uncertain source.",
+            "bn": "এ আয়াতে লা‘নত শব্দটি এসেছে নির্দিষ্টবাচক ‘আল’ নিয়ে: আল-লা‘নাহ, সেই লা‘নত। সূরা সাদে একই দৃশ্যের বর্ণনায় শব্দটি লা‘নাতী, আমার লা‘নত (৩৮:৭৮)। এ আয়াতে কুরতুবীর পুরো মন্তব্য ছোট্ট একটি লাইন, আর তা দুটি শব্দকে মিলিয়ে দেয়: আই লা‘নাতী, কামা ফী সূরাতি সাদ, অর্থাৎ আমার লা‘নত, যেমনটি সূরা সাদে আছে। তাঁর ব্যাখ্যায় এখানকার আল-লা‘নাহ মানে সেখানকার লা‘নাতী। লা‘নতটা আল্লাহর নিজের, অজানা কোনো উৎস থেকে আসা দুর্ভাগ্য নয়।"
+          },
+          {
+            "en": "The article on 38:78 already sets the two wordings side by side and follows what the commentators on Surah Sad say about the curse there, so that comparison is not repeated. What al-Qurtubi adds from this side is useful: he reads this verse by that verse, so a reader of al-Hijr may borrow the plainer word from Surah Sad. Nothing in his line suggests that the two differ in meaning, and nothing further is claimed here about why the wording changes between the surahs.",
+            "bn": "৩৮:৭৮ আয়াতের প্রবন্ধে দুটি শব্দরূপ পাশাপাশি রাখা হয়েছে, আর সূরা সাদের তাফসীরকারেরা সেখানে লা‘নত নিয়ে কী বলেন তাও দেখা হয়েছে। তাই সে তুলনা এখানে আবার করা হলো না। এদিক থেকে কুরতুবী যা যোগ করেন, তা কাজের। তিনি এ আয়াতকে পড়েন ওই আয়াতের আলোয়। ফলে সূরা হিজরের পাঠক সূরা সাদের স্পষ্টতর শব্দটি ধার নিতে পারেন। তাঁর লাইনে এমন কোনো ইঙ্গিত নেই যে দুটির অর্থ আলাদা। আর এক সূরা থেকে আরেক সূরায় শব্দ কেন বদলায়, সে ব্যাপারে এখানে আর কোনো দাবি করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Anger Shown by a Driving Out",
+          "bn": "তাড়িয়ে দেওয়ায় প্রকাশিত ক্রোধ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases the verse through what Allah did: wa-inna ghadaba Llahi 'alayka bi-ikhrajihi iyyaka mina s-samawati wa-tardika 'anha, and indeed Allah's anger is upon you, by His putting you out of the heavens and His driving you from them. It is anger, and it takes the form of an exit: Iblis is moved out of a place and driven away from it. The sentence that closes his account is also the sentence that changes where he stands.",
+            "bn": "তাবারী আয়াতটির ব্যাখ্যা দেন আল্লাহ যা করেছেন তার মধ্য দিয়ে: ওয়া ইন্না গাদাবাল্লাহি আলাইকা বি-ইখরাজিহী ইয়্যাকা মিনাস সামাওয়াতি ওয়া তারদিকা আনহা। অর্থাৎ তোমার উপর আল্লাহর ক্রোধ, তিনি তোমাকে আসমান থেকে বের করে দিয়েছেন আর সেখান থেকে তাড়িয়ে দিয়েছেন। লা‘নত এখানে ক্রোধ, আর সে ক্রোধ প্রকাশ পেয়েছে বের করে দেওয়ায়। ইবলীসকে একটা জায়গা থেকে সরিয়ে দেওয়া হয়, সেখান থেকে তাড়িয়ে দেওয়া হয়। যে বাক্যে তার হিসাব শেষ হয়, সেই বাক্যই বদলে দেয় সে কোথায় দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "At-Tabari does not define la'na here. He says he has explained its meaning in other places, fully enough that he need not repeat it, and then he stops. That deferral is worth noticing. His comment on this verse is not a dictionary entry but an application: in this scene, he says, the curse is the anger that shows itself in the expulsion. Those other passages of his were not consulted for this verse, so nothing from them is reported here.",
+            "bn": "তাবারী এখানে লা‘নতের সংজ্ঞা দেন না। তিনি বলেন, অন্য জায়গায় তিনি এর অর্থ এমনভাবে বুঝিয়ে দিয়েছেন যে এখানে আবার বলার দরকার নেই। এটুকু বলেই তিনি থামেন। এই পিছিয়ে রাখাটা লক্ষ করার মতো। এ আয়াতে তাঁর মন্তব্য অভিধানের ভুক্তি নয়, বরং প্রয়োগ। তাঁর কথায়, এ দৃশ্যে লা‘নত হলো সেই ক্রোধ, যা বের করে দেওয়ার মধ্যে প্রকাশ পেয়েছে। তাঁর ওই অন্য আলোচনাগুলো এ আয়াতের জন্য দেখা হয়নি। তাই সেখান থেকে কিছু এখানে আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blame, Reproach and Distance",
+          "bn": "নিন্দা, দোষ আর দূরত্ব"
+        },
+        "p": [
+          {
+            "en": "The Muyassar, which comments on 15:34 and 15:35 together, gives the curse a second content: al-la'na wa-l-bu'd min rahmati, the curse and distance from My mercy. In the same sentence it glosses rajim, the last word of 15:34: fa-innaka matrudun min kulli khayr, for you are driven away from every good. So where at-Tabari speaks of a place left behind, the Muyassar speaks of what is lost with it.",
+            "bn": "মুয়াসসার ১৫:৩৪ ও ১৫:৩৫ আয়াত একসঙ্গে ব্যাখ্যা করেছে, আর লা‘নতের আরেকটা অর্থ সামনে আনে: আল-লা‘নাতু ওয়াল বু‘দু মিন রাহমাতী, লা‘নত আর আমার রহমত থেকে দূরত্ব। একই বাক্যে সে ১৫:৩৪ আয়াতের শেষ শব্দ রাজীমেরও ব্যাখ্যা দেয়: ফা-ইন্নাকা মাতরূদুন মিন কুল্লি খাইর, কারণ তুমি সব কল্যাণ থেকে বিতাড়িত। তাবারী যেখানে বলেন ছেড়ে আসা জায়গার কথা, মুয়াসসার সেখানে বলে জায়গার সঙ্গে কী হারিয়ে গেল তার কথা।"
+          },
+          {
+            "en": "As-Sa'di uses a pair of words before he reaches the same distance: adh-dhamm wa-l-'ayb, blame and reproach, wa-l-bu'd 'an rahmati Llah, and distance from Allah's mercy. His first pair adds something the others leave unsaid. The curse is not only a removal; it is also a verdict of blame that attaches to the one who earned it. Read together, the three commentators describe the curse from three sides: what it does to his place, what it does to his share of mercy, and what it says about him.",
+            "bn": "সা'দী একই দূরত্বের কথায় পৌঁছানোর আগে আরও দুটি শব্দ ব্যবহার করেন: আয-যাম্মু ওয়াল আইব, নিন্দা আর দোষারোপ, ওয়াল বু‘দু আন রাহমাতিল্লাহ, আর আল্লাহর রহমত থেকে দূরত্ব। প্রথম জোড়াটা এমন কিছু যোগ করে, যা অন্যরা বলেননি। লা‘নত কেবল সরিয়ে দেওয়া নয়। এটা নিন্দার এক রায়ও, যে তা কামাই করেছে তার গায়ে যা লেগে থাকে। তিনজন তাফসীরকারকে একসঙ্গে পড়লে লা‘নতটা তিন দিক থেকে দেখা যায়। তার জায়গার কী হলো, রহমতে তার ভাগের কী হলো, আর তার সম্পর্কে এ লা‘নত কী বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heavens, Garden or High Rank",
+          "bn": "আসমান, জান্নাত নাকি উঁচু মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "The verse before says: depart from it, minha. It does not name the place, and the commentators consulted fill the pronoun in three ways. At-Tabari, in his comment on this verse, has Iblis put out of the heavens, mina s-samawat. The Muyassar has fa-khruj mina l-janna, depart from the Garden. Ibn Kathir, in the Arabic consulted, speaks of al-manzila allati kana fiha mina l-mala'i l-a'la, the rank he held among the highest assembly; the abridged English renders it as the position he held among the highest of heights.",
+            "bn": "আগের আয়াতে আছে: এখান থেকে বেরিয়ে যাও, মিনহা। জায়গাটার নাম সেখানে বলা হয়নি, আর যে তাফসীরগুলো দেখা হয়েছে সেগুলো সর্বনামটি তিনটি ভিন্ন উপায়ে ভরাট করে। তাবারী এ আয়াতের ব্যাখ্যায় বলেন, ইবলীসকে বের করা হয়েছিল আসমান থেকে, মিনাস সামাওয়াত। মুয়াসসার বলে, ফাখরুজ মিনাল জান্নাহ, জান্নাত থেকে বেরিয়ে যাও। ইবন কাসীরের আরবি পাঠে আছে আল-মানযিলাতুল্লাতী কানা ফীহা মিনাল মালায়িল আ‘লা, ঊর্ধ্বজগতের সমাবেশে সে যে মর্যাদায় ছিল। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা এসেছে এভাবে: সর্বোচ্চ উচ্চতায় সে যে অবস্থানে ছিল।"
+          },
+          {
+            "en": "None of these sources argues against the others here, so the three readings are left side by side, and none is preferred. What they share is plain enough: Iblis had a place, whatever its name, and he was told to leave it. The verse that holds the pronoun, 15:34, has no article of its own yet, so the question is only noted here. The parallels in 7:13, 7:18 and 38:77, which use the same word minha, are pointed to without comment.",
+            "bn": "এখানে কোনো উৎসই অন্যটির বিরুদ্ধে যুক্তি দেয় না। তাই তিনটি পাঠ পাশাপাশি রাখা হলো, কোনোটিকে প্রাধান্য দেওয়া হলো না। তাদের মধ্যে যা মিল, তা যথেষ্ট পরিষ্কার। নাম যা-ই হোক, ইবলীসের একটা জায়গা ছিল, আর তাকে সেখান থেকে চলে যেতে বলা হয়েছিল। যে আয়াতে সর্বনামটি আছে, সেই ১৫:৩৪ আয়াতের নিজস্ব প্রবন্ধ এখনো নেই, তাই প্রশ্নটা এখানে শুধু উল্লেখ করা হলো। ৭:১৩, ৭:১৮ ও ৩৮:৭৭ আয়াতেও একই শব্দ মিনহা আছে। সেগুলোর দিকে কেবল ইশারা করা হলো, কোনো মন্তব্য ছাড়া।"
+          },
+          {
+            "en": "Ibn Kathir describes the order itself with a careful word. Allah commanded Iblis to leave amran kawniyyan la yukhalafu wa la yumana', a command of His decree, which is not disobeyed and cannot be resisted. He does not, in this passage, set it against the earlier command to prostrate. Yet the reader of 15:32 and 15:33 already knows that the earlier command was refused. The order to leave was of another kind. Iblis argued with the first; when the second was given, he could not stay.",
+            "bn": "আদেশটি কেমন ছিল, ইবন কাসীর তা বলেন একটি সতর্ক শব্দে। আল্লাহ ইবলীসকে বেরিয়ে যেতে বলেছিলেন আমরান কাওনিয়্যান লা ইউখালাফু ওয়া লা ইউমানা‘ হিসেবে। অর্থাৎ এমন আদেশ, যা তাঁর ফয়সালা থেকে আসে, যা অমান্য করা যায় না, যাকে ঠেকানোও যায় না। এ অংশে তিনি একে সাজদার আগের আদেশের সঙ্গে মিলিয়ে দেখান না। তবে ১৫:৩২ ও ১৫:৩৩ আয়াত যিনি পড়েছেন, তিনি জানেন আগের আদেশটি অমান্য করা হয়েছিল। বেরিয়ে যাওয়ার আদেশ ছিল ভিন্ন ধরনের। প্রথম আদেশের সঙ্গে ইবলীস তর্ক করেছিল। দ্বিতীয়টি আসার পর সে আর থাকতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clinging Until the Requital",
+          "bn": "প্রতিফলের দিন পর্যন্ত লেগে থাকা"
+        },
+        "p": [
+          {
+            "en": "Ila yawmi d-din, until the Day of Recompense. The commentators consulted who name the day agree on it. At-Tabari calls it yawm al-mujazat, the Day of Requital, and adds wa-dhalika yawm al-qiyama, and that is the Day of Resurrection. The Muyassar spells out what happens on it: the day on which people are raised for reckoning and recompense. Ibn Kathir also names it the Day of Resurrection. Both glosses take din as repayment, the settling of accounts.",
+            "bn": "ইলা ইয়াওমিদ দীন, বিচার দিবস পর্যন্ত। যে তাফসীরগুলো দেখা হয়েছে, তার মধ্যে যারা দিনটির নাম বলে, তারা এ ব্যাপারে একমত। তাবারী একে বলেন ইয়াওমুল মুজাযাত, প্রতিফলের দিন, তারপর যোগ করেন: ওয়া যালিকা ইয়াওমুল কিয়ামাহ, আর সেটা কিয়ামতের দিন। মুয়াসসার সেদিন কী হবে তা খুলে বলে: যেদিন মানুষকে হিসাব আর প্রতিফলের জন্য ওঠানো হবে। ইবন কাসীরও একে কিয়ামতের দিন বলেন। দুটি ব্যাখ্যাই দীনকে নেয় প্রতিদান অর্থে, অর্থাৎ হিসাব চুকিয়ে দেওয়া।"
+          },
+          {
+            "en": "What does the curse do until then? Ibn Kathir answers with a run of descriptions: a curse la tazalu muttasilatan bihi, lahiqatan lahu, mutawatiratan 'alayhi, that never stops being joined to him, follows close behind him, and comes upon him again and again until the Day of Resurrection. The abridged English puts it as a curse that would hound him. The picture is of something that keeps pace with Iblis wherever he goes.",
+            "bn": "সেদিন পর্যন্ত লা‘নত কী করে? ইবন কাসীর এর জবাব দেন পরপর কয়েকটি বিশেষণে: লা তাযালু মুত্তাসিলাতান বিহী, লাহিকাতান লাহু, মুতাওয়াতিরাতান আলাইহি। অর্থাৎ এমন লা‘নত, যা কখনো তার থেকে বিচ্ছিন্ন হয় না, তার ঠিক পেছনে পেছনে চলে, আর কিয়ামতের দিন পর্যন্ত বারবার তার উপর এসে পড়ে। সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, এ লা‘নত তাকে তাড়া করে ফিরবে। ছবিটা এমন কিছুর, যা ইবলীস যেখানেই যায় তার সঙ্গে সঙ্গে চলে।"
+          },
+          {
+            "en": "As-Sa'di draws a further conclusion. In this verse and those like it, he says, there is evidence that Iblis will go on in his disbelief and in his distance from good. The until, then, is not read by any commentator consulted here as a release. None of them says the curse lifts when that Day comes, and nothing of the kind is said here. What follows the Day is told in other verses, among them 7:18 and 38:85, and the article on 38:78 takes up the question of until more fully.",
+            "bn": "সা'দী আরও একটি সিদ্ধান্ত টানেন। তাঁর মতে এ আয়াত আর এর মতো আয়াতগুলোতে প্রমাণ আছে যে ইবলীস তার কুফরি আর কল্যাণ থেকে দূরত্বে স্থির থাকবে। তাহলে ‘পর্যন্ত’ শব্দটিকে এখানে দেখা কোনো তাফসীরকার মুক্তির সময়সীমা হিসেবে পড়েননি। সেদিন এলে লা‘নত উঠে যাবে, এমন কথা তাঁদের কেউ বলেননি, এখানেও বলা হচ্ছে না। সেদিনের পরে কী হবে, তা অন্য আয়াতে বলা আছে, যেমন ৭:১৮ ও ৩৮:৮৫। আর ‘পর্যন্ত’ শব্দের প্রশ্নটি ৩৮:৭৮ আয়াতের প্রবন্ধে আরও বিস্তারিত আলোচিত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports Told Alongside",
+          "bn": "পাশে বলা দুটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi brings an addition, and he introduces it with qila, it is said, without naming who said it: that the people of the heavens curse Iblis as the people of the earth curse him, so that he is cursed in heaven and on earth. Because he gives no source, it is reported here only as a saying he records, and nothing is built on it. The verse itself says only that the curse is upon him; who else joins in it is not part of its wording.",
+            "bn": "বাগাভী একটি কথা যোগ করেন, আর শুরু করেন কীলা দিয়ে, অর্থাৎ বলা হয়। কে বলেছেন, তা তিনি জানান না। কথাটি হলো, আসমানের অধিবাসীরা ইবলীসকে লা‘নত করে, যেমন জমিনের অধিবাসীরা করে, ফলে সে আসমানেও লা‘নতপ্রাপ্ত, জমিনেও। তিনি কোনো উৎস দেননি, তাই কথাটা এখানে কেবল তাঁর উল্লেখ করা একটি উক্তি হিসেবেই আনা হলো, এর উপর কিছু দাঁড় করানো হলো না। আয়াত নিজে শুধু বলে, লা‘নত তার উপর। আর কে কে তাতে শরিক হয়, সেটা আয়াতের শব্দে নেই।"
+          },
+          {
+            "en": "The abridged English of Ibn Kathir carries a report from Sa'id ibn Jubayr, a Successor, which it says Ibn Abi Hatim recorded. It concerns a change in Iblis's form when he was cursed, and a sound linked to that moment. It is the word of a Successor, not a hadith of the Prophet ﷺ, and the text consulted gives no grading for it. It is noted only so that the reader knows it exists; its details are not used here.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে তাবিঈ সাঈদ ইবন জুবাইরের একটি বর্ণনা আছে। সেখানে বলা হয়েছে, ইবন আবী হাতিম তা বর্ণনা করেছেন। বর্ণনাটির বিষয়, লা‘নতের সময় ইবলীসের চেহারায় একটা পরিবর্তন, আর সে মুহূর্তের সঙ্গে যুক্ত একটা আওয়াজ। এটা একজন তাবিঈর কথা, নবী ﷺ-এর হাদিস নয়। যে পাঠ দেখা হয়েছে, তাতে এর কোনো মান উল্লেখ নেই। পাঠক যেন জানেন এমন একটি বর্ণনা আছে, শুধু সেজন্য উল্লেখ করা হলো। এর খুঁটিনাটি এখানে কাজে লাগানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refuge First, Then His Curse",
+          "bn": "আগে আশ্রয়, তারপর আল্লাহর লা‘নত"
+        },
+        "p": [
+          {
+            "en": "No commentary consulted for this verse attaches a hadith of the Prophet ﷺ to it, and none gives an occasion of revelation. One sound narration, not attached to this verse, shows the Prophet ﷺ facing Iblis himself. Sahih Muslim (542) records from Abu ad-Darda' that the Prophet ﷺ was heard in prayer seeking refuge and then cursing, and was seen stretching out his hand. Afterwards he said: \"Allah's enemy Iblis came with a flame of fire to put it in my face, so I said three times: 'I Seek refuge in Allah from thee.' Then I said three times: 'I curse thee with Allah's full curse.'\"",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে নবী ﷺ-এর কোনো হাদিস জুড়ে দেয়নি, কোনো শানে নুযূলও দেয়নি। একটি সহীহ বর্ণনা আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়। সেখানে দেখা যায়, নবী ﷺ খোদ ইবলীসের মুখোমুখি। সহীহ মুসলিম (৫৪২) আবুদ দারদা (রাঃ) থেকে বর্ণনা করে, নামাজের মধ্যে নবী ﷺ-কে আশ্রয় চাইতে আর তারপর লা‘নত করতে শোনা গেল, আর তাঁকে হাত বাড়িয়ে দিতে দেখা গেল। পরে তিনি বললেন: আল্লাহর দুশমন ইবলীস আগুনের একটা শিখা নিয়ে এসেছিল আমার মুখে লাগিয়ে দিতে। তখন আমি তিনবার বললাম, আমি তোমার থেকে আল্লাহর কাছে আশ্রয় চাই। তারপর তিনবার বললাম, আমি তোমাকে আল্লাহর পূর্ণ লা‘নত দিয়ে লা‘নত করি।"
+          },
+          {
+            "en": "The order in that report is worth seeing. Refuge comes first, and then the curse, and the curse is not his own invention but Allah's: bi-la'nati Llahi t-tamma, with Allah's complete curse. He names the being already cursed in this verse, and he names no one else. Muslim records the narration in his Sahih, and it is given here as he records it: a general narration about Iblis, not an explanation of 15:35, and not a model for cursing anyone else.",
+            "bn": "বর্ণনাটির ক্রম লক্ষ করার মতো। আগে আশ্রয়, তারপর লা‘নত। আর সে লা‘নত তাঁর নিজের বানানো নয়, আল্লাহর: বি-লা‘নাতিল্লাহিত তাম্মাহ, আল্লাহর পূর্ণ লা‘নত দিয়ে। তিনি নাম ধরেছেন তারই, যে এ আয়াতে আগেই লা‘নতপ্রাপ্ত, আর কারও নয়। মুসলিম তাঁর সহীহ গ্রন্থে বর্ণনাটি এনেছেন, আর এখানে তা আনা হলো তিনি যেভাবে এনেছেন সেভাবেই। এটা ইবলীস সম্পর্কে একটি সাধারণ বর্ণনা, ১৫:৩৫ আয়াতের ব্যাখ্যা নয়, আর অন্য কাউকে লা‘নত করার নমুনাও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tongue Kept From Cursing",
+          "bn": "অভিশাপ থেকে সংযত জিহ্বা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse records a curse spoken by Allah on a single named being, Iblis, for a refusal the Qur'an itself describes. It licenses nothing against any living person or community, and it hands no one a list of people to curse. This article curses no one in its own voice. The same collection also records the Prophet ﷺ saying: \"It does not seem proper for a Siddiq that he should be an invoker of curse\" (Muslim 2597), and: \"The invoker of curse would neither be intercessor nor witness on the Day of Resurrection\" (Muslim 2598).",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নাম ধরে একজন নির্দিষ্ট সত্তার উপর আল্লাহর উচ্চারিত লা‘নতের কথা বলে। সে ইবলীস, আর কারণ এমন এক অস্বীকার, যার বর্ণনা কুরআন নিজেই দিয়েছে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। লা‘নত করার জন্য কারও হাতে কোনো তালিকাও তুলে দেয় না। এ প্রবন্ধ নিজের ভাষায় কাউকে লা‘নত করে না। একই গ্রন্থে নবী ﷺ-এর এ কথাও আছে: কোনো সিদ্দীকের জন্য অভিশাপদাতা হওয়া শোভা পায় না (মুসলিম ২৫৯৭)। আরও আছে: যারা অভিশাপ দেয়, কিয়ামতের দিন তারা সুপারিশকারীও হবে না, সাক্ষীও হবে না (মুসলিম ২৫৯৮)।"
+          },
+          {
+            "en": "So the verse turns inward. Ma'arif ties the wrath to his failure to join those who prostrated, and when Iblis was asked why, his answer in 15:33 was a reason for refusing, not a return. As-Sa'di reads this verse as evidence that he will go on as he is. The distance from mercy that the commentators describe came at the end of a refusal that was kept. The reader is left with a quieter question: is there a refusal I have held on to, and dressed up as a reason?",
+            "bn": "তাই আয়াতটি ভেতরের দিকে ফেরে। মা‘আরিফুল কুরআন ক্রোধকে যুক্ত করেছে সাজদাকারীদের সঙ্গে শামিল না হওয়ার সঙ্গে। আর ইবলীসকে যখন কারণ জিজ্ঞেস করা হলো, ১৫:৩৩ আয়াতে তার জবাব ছিল অস্বীকারের পক্ষে যুক্তি, ফিরে আসা নয়। সা'দী এ আয়াতকে প্রমাণ হিসেবে পড়েন যে সে যেমন আছে তেমনই থেকে যাবে। তাফসীরকারেরা রহমত থেকে যে দূরত্বের কথা বলেন, তা এসেছিল আঁকড়ে রাখা এক অস্বীকারের শেষে। পাঠকের জন্য থেকে যায় একটা নীরব প্রশ্ন: এমন কোনো অস্বীকার কি আমি ধরে রেখেছি, যাকে যুক্তির পোশাক পরিয়ে দিয়েছি?"
+          },
+          {
+            "en": "Two practical things follow. Each recitation of the Qur'an begins by seeking refuge in Allah from Satan, the outcast, and this verse shows whom that refuge is from and why it is needed. And when anger rises, the curse stays off the tongue, whether its target is a person or anything else, because the curse in this verse belongs to Allah, was laid by Him on Iblis by name, and was never handed to anyone to spread.",
+            "bn": "এখান থেকে দুটি কাজের কথা আসে। কুরআনের প্রতিটি তিলাওয়াত শুরু হয় বিতাড়িত শয়তান থেকে আল্লাহর কাছে আশ্রয় চেয়ে। এ আয়াত দেখিয়ে দেয়, সে আশ্রয় কার থেকে, আর কেন তা দরকার। আর রাগ যখন চড়ে যায়, তখন অভিশাপ যেন জিহ্বায় না আসে, লক্ষ্য মানুষ হোক বা অন্য কিছু। কারণ এ আয়াতের লা‘নত আল্লাহর। তিনিই তা রেখেছেন নাম ধরে ইবলীসের উপর। ছড়িয়ে দেওয়ার জন্য তা কাউকে দেওয়া হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "15:36": {
     "sections": [
       {
