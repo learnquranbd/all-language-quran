@@ -8627,6 +8627,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:113": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Summons Left Unsaid",
+          "bn": "ডাক পাঠানোর কথা উহ্য"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'a as-saharatu fir'awna, qalu inna lana la-ajran in kunna nahnu al-ghalibin: and the magicians came to Pharaoh; they said, indeed for us is a wage if we are the victors. The verse is eleven Arabic words. In 7:111 the chiefs advised Pharaoh to hold Musa (AS) and his brother back and send gatherers through the cities, and 7:112 finished their counsel: they will bring you every learned magician. The next thing the reader sees is the magicians already standing in the court.",
+            "bn": "ওয়া জাআস সাহারাতু ফিরআউনা, কালূ ইন্না লানা লা-আজরান ইন কুন্না নাহনুল গালিবীন: যাদুকররা ফিরআউনের কাছে এল, তারা বলল, আমরা বিজয়ী হলে নিশ্চয় আমাদের জন্য পারিশ্রমিক আছে। আরবিতে আয়াতটি ১১টি শব্দের। ৭:১১১ আয়াতে সভাসদরা ফিরআউনকে পরামর্শ দিয়েছিল, মূসা (আঃ) ও তাঁর ভাইকে আটকে রাখো, আর নগরে নগরে লোক পাঠাও। ৭:১১২ আয়াতে সে পরামর্শ শেষ হয়: তারা তোমার কাছে প্রত্যেক বিজ্ঞ যাদুকরকে নিয়ে আসবে। এর পরেই পাঠক দেখেন, যাদুকররা দরবারে হাজির।"
+          },
+          {
+            "en": "Al-Qurtubi names what has been skipped. The mention of the sending is left out, he says, because the hearer already knows it: the messengers went out, the gathering happened, and the Qur'an does not stop to narrate it. Al-Baghawi fills the same gap with one word, wa-jtama'u, and they assembled. Al-Qurtubi also explains a small feature of the grammar. The verse says qalu, they said, with no fa, so, joining it to their arrival, because the meaning is: when they came, they said.",
+            "bn": "যে অংশটুকু বাদ পড়েছে, কুরতুবী তার নাম বলে দেন। তাঁর ভাষায়, লোক পাঠানোর কথা এখানে উল্লেখ করা হয়নি, কারণ শ্রোতা তা আগেই জানে। দূতেরা বেরিয়েছে, যাদুকরেরা জড়ো হয়েছে, কুরআন সে বিবরণে সময় দেয়নি। বাগাভী একই ফাঁক ভরেন একটি শব্দে: ওয়াজতামাঊ, অর্থাৎ তারা সমবেত হল। কুরতুবী ব্যাকরণের একটি ছোট দিকও খুলে বলেন। আয়াতে কালূ, তারা বলল, শব্দের আগে ফা নেই, যা আগমনের সঙ্গে কথাটাকে জুড়ত। কারণ অর্থটা হল: যখন তারা এল, তখনই বলল।"
+          },
+          {
+            "en": "So the scene opens on speech. Nothing is said about the journey, the crowd or the day. Ma'arif al-Qur'an supplies the day afterwards from 20:59, the day of adornment, with the people gathered after sunrise. What the verse chooses to record is the first sentence the magicians spoke in Pharaoh's presence, and that sentence is about their wage. The condition they attach to it is just as plain in the Arabic, in kunna nahnu al-ghalibin, with the pronoun nahnu, we, stated outright: if it is we who are the victors.",
+            "bn": "তাই দৃশ্যটা খোলে একটি কথা দিয়ে। সফর, ভিড় বা নির্ধারিত দিনের কোনো বিবরণ এখানে নেই। দিনটির কথা মাআরিফুল কুরআন পরে ২০:৫৯ আয়াত থেকে এনে দেয়: সাজসজ্জার দিন, সূর্য ওঠার পর মানুষকে জড়ো করা হবে। এই আয়াত তুলে রাখে শুধু ফিরআউনের সামনে যাদুকরদের মুখের প্রথম বাক্যটি, আর সে বাক্য তাদের পারিশ্রমিক নিয়ে। সঙ্গে জুড়ে দেওয়া শর্তটিও আরবিতে স্পষ্ট: ইন কুন্না নাহনুল গালিবীন। এখানে নাহনু, অর্থাৎ আমরা, সর্বনামটি আলাদা করে বলা হয়েছে: যদি বিজয়ী আমরাই হই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim, or a Question",
+          "bn": "দাবি, নাকি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The opening word is read two ways. Al-Baghawi reports that the people of the Hijaz and Hafs read inna lana, as a statement, and the rest read it as a question, a-inna lana, is there indeed a wage for us? He adds that there is no difference among them over the parallel verse in the surah of the Poets, which all read as a question (26:41). Al-Qurtubi names the readers of the statement form as Nafi' and Ibn Kathir. Both readings are transmitted, and the commentators here report them without ruling either out.",
+            "bn": "আয়াতের শুরুর শব্দটি দুইভাবে পড়া হয়। বাগাভী জানান, হিজাযের কারীগণ ও হাফস পড়েছেন ইন্না লানা, অর্থাৎ বিবৃতি হিসেবে। বাকিরা পড়েছেন প্রশ্ন হিসেবে: আ-ইন্না লানা, আমাদের জন্য সত্যিই কি পারিশ্রমিক আছে? তিনি আরও বলেন, সূরা শুআরার সমান্তরাল আয়াতে (২৬:৪১) কোনো মতভেদ নেই, সেখানে সবাই প্রশ্নের রূপে পড়েন। কুরতুবী বিবৃতির পাঠের কারী হিসেবে নাফি' ও ইবন কাসীরের নাম বলেন। দুটি পাঠই বর্ণিত, আর তাফসীরকারেরা এখানে কোনোটিকে বাতিল না করে দুটিই উল্লেখ করেন।"
+          },
+          {
+            "en": "The two readings colour the sentence differently without changing what is being asked for. Read as a question, the magicians are enquiring, and al-Muyassar renders it that way: is there a prize and wealth for us if we overcome Musa? Read as a statement, they are setting a term, and al-Qurtubi's gloss fits that form: they bound Pharaoh to give them wealth if they won. At-Tabari's own explanation also runs as a statement, indeed there is a reward for us, though one report he relays puts the words in the question form.",
+            "bn": "দুই পাঠে বাক্যের সুর আলাদা হয়, কিন্তু যা চাওয়া হচ্ছে তা একই থাকে। প্রশ্ন হিসেবে পড়লে যাদুকররা জানতে চাইছে। মুয়াসসার সেভাবেই অর্থ করেছে: মূসাকে হারাতে পারলে আমাদের জন্য পুরস্কার আর সম্পদ আছে তো? বিবৃতি হিসেবে পড়লে তারা শর্ত বেঁধে দিচ্ছে। কুরতুবীর ব্যাখ্যা এই রূপের সঙ্গে মেলে: জিতলে তাদের সম্পদ দিতে হবে, এ কথায় তারা ফিরআউনকে বাধ্য করেছিল। তাবারীর নিজের ব্যাখ্যাও বিবৃতির ধাঁচে: নিশ্চয় আমাদের জন্য প্রতিদান আছে। তবে তাঁর উদ্ধৃত একটি বর্ণনায় কথাগুলো এসেছে প্রশ্নের রূপে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reward, Fee or Prize",
+          "bn": "প্রতিদান, মজুরি না বখশিশ"
+        },
+        "p": [
+          {
+            "en": "The word they use is ajr, and the commentators gloss it in several ways. At-Tabari explains it as thawab, a reward, for our overcoming Musa, from you. As-Suddi, in the report at-Tabari carries, says: a gift you give us. Al-Baghawi has ju'l and mal, a fee and wealth. Al-Qurtubi and al-Muyassar both have ja'iza and mal, a prize and wealth. Each gloss keeps the transaction in view.",
+            "bn": "তারা যে শব্দ ব্যবহার করেছে তা আজর, আর তাফসীরকারেরা এর ব্যাখ্যা দেন কয়েকভাবে। তাবারী বলেন, এর মানে সাওয়াব, অর্থাৎ মূসাকে হারানোর জন্য তোমার কাছ থেকে প্রতিদান। তাবারীর উদ্ধৃত বর্ণনায় সুদ্দী বলেন: এমন উপহার, যা তুমি আমাদের দেবে। বাগাভীর ব্যাখ্যা জু'ল ও মাল, অর্থাৎ মজুরি ও সম্পদ। কুরতুবী ও মুয়াসসার দুজনেই বলেন জাইযা ও মাল, অর্থাৎ পুরস্কার ও সম্পদ। প্রতিটি ব্যাখ্যাতেই লেনদেনের ছবিটা স্পষ্ট থাকে।"
+          },
+          {
+            "en": "Ibn Kathir describes the verse as Allah telling of what Pharaoh and the magicians stipulated between them, the magicians he had called in to oppose Musa (AS): if they overcame Musa, he would reward them and give them a lavish gift. His wording is a mutual agreement, tasharata, each side setting terms. Pharaoh's half of that agreement is the next verse, and Ibn Kathir already summarises it here: he promised them what they wanted, and to make them his companions and those near to him. That answer belongs to 7:114, and is left there.",
+            "bn": "ইবন কাসীর আয়াতটিকে দেখেন এভাবে: মূসা (আঃ)-এর মোকাবিলার জন্য ফিরআউন যে যাদুকরদের ডেকে এনেছিল, তাদের সঙ্গে ফিরআউনের কী শর্ত হয়েছিল, আল্লাহ তা জানাচ্ছেন। তারা মূসাকে হারাতে পারলে সে তাদের প্রতিদান দেবে, দেবে বিপুল উপহার। তাঁর শব্দ তাশারাতা, অর্থাৎ দুই পক্ষই শর্ত রাখছে। চুক্তিতে ফিরআউনের অংশটা পরের আয়াতে। ইবন কাসীর এখানেই তা সংক্ষেপে বলে দেন: তারা যা চেয়েছিল তা দেওয়ার প্রতিশ্রুতি সে দিয়েছিল, আর বলেছিল তাদের নিজের সঙ্গী ও ঘনিষ্ঠদের মধ্যে রাখবে। সে জবাব ৭:১১৪ আয়াতের, আলোচনাও সেখানেই থাকুক।"
+          },
+          {
+            "en": "Notice where the condition sits. The wage is not asked for the attempt but for the result: in kunna nahnu al-ghalibin, if we are the victors. As-Sa'di puts the whole verse in one participle: they came to Pharaoh seeking the recompense from him if they won. The men who arrive here are not uncertain of their skill, and the reports below show them confident. What they want settled before the contest is the price of the victory they expect, and they want it settled with the king.",
+            "bn": "শর্তটা কোথায় বসানো, সেটা লক্ষ করুন। তারা চেষ্টার জন্য পারিশ্রমিক চায়নি, চেয়েছে ফলাফলের জন্য: ইন কুন্না নাহনুল গালিবীন, যদি আমরা বিজয়ী হই। সা'দী পুরো আয়াতকে একটি শব্দে ধরেছেন: তারা ফিরআউনের কাছে এসেছিল, জিতলে তার কাছ থেকে প্রতিদান চাইতে চাইতে। এরা নিজেদের দক্ষতা নিয়ে সন্দিহান নয়। নিচের বর্ণনাগুলোতেও তাদের আত্মবিশ্বাস চোখে পড়ে। প্রতিযোগিতার আগে তারা যা পাকা করে নিতে চায়, তা হল প্রত্যাশিত বিজয়ের দাম। আর সেই দাম তারা ঠিক করে নিতে চায় রাজার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports From the Waiting Room",
+          "bn": "দরবারের অপেক্ষাকক্ষের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays several reports about this moment, and they are held here as reports: none is from the Prophet ﷺ, and nothing below rests on them. Through Sa'id ibn Jubayr from Ibn Abbas, the magicians ask what this sorcerer works with, are told snakes, and say that no people on earth know sorcery, snakes, ropes and staffs better than they do; so what is our wage? Pharaoh answers that they are his kin and his intimates, and he will do for them whatever they like.",
+            "bn": "এ মুহূর্ত নিয়ে তাবারী কয়েকটি বর্ণনা উদ্ধৃত করেন। এখানে সেগুলো শুধু বর্ণনা হিসেবেই রাখা হল: কোনোটিই নবী ﷺ থেকে নয়, আর নিচের কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই। সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনায় আছে, যাদুকররা জানতে চায় এই যাদুকর কী দিয়ে কাজ করে। উত্তর আসে, সাপ দিয়ে। তারা বলে, যাদু, সাপ, দড়ি আর লাঠির কাজ পৃথিবীতে আমাদের চেয়ে ভালো কেউ জানে না, তাহলে আমাদের পারিশ্রমিক কী? ফিরআউন জবাব দেয়, তোমরা আমার আত্মীয়, আমার আপনজন, তোমরা যা চাও তা-ই করব।"
+          },
+          {
+            "en": "A second report, through Ikrima from Ibn Abbas, has Pharaoh decide that Musa can only be matched by people of his own kind, and send scholars of the Israelites to a town in Egypt called al-Farama to teach sorcery. When the appointed day came, their teacher said nothing of earthly sorcery could beat them, unless it were a matter from heaven. A third, from Ibn Ishaq, has Pharaoh promise honour, preference and nearness, and the magicians ask whether that will really be theirs if they win.",
+            "bn": "দ্বিতীয় বর্ণনাটি ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে। তাতে আছে, ফিরআউন ঠিক করে, মূসার মোকাবিলা করতে পারবে শুধু তাঁরই জাতের লোক। তাই সে বনী ইসরাঈলের কিছু আলেমকে মিসরের ফারামা নামের এক জনপদে পাঠায় যাদু শেখাতে। নির্ধারিত দিনে তাদের শিক্ষক বলে, পৃথিবীর কোনো যাদু এদের হারাতে পারবে না, যদি না ব্যাপারটা আসমান থেকে আসে। তৃতীয় বর্ণনাটি ইবন ইসহাকের। তাতে ফিরআউন সম্মান, মর্যাদা ও নৈকট্যের প্রতিশ্রুতি দেয়, আর যাদুকররা জানতে চায়, জিতলে সত্যিই কি তা তাদের হবে?"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Mazhari and al-Qurtubi, adds that some reports have Musa (AS) ask the chief of the magicians whether they would believe if he defeated them, and the chief reply that defeat was out of the question, but that if it came they would declare their faith before Pharaoh. The reports also disagree widely on how many magicians came, and no figure is adopted here. No sound hadith is attached to this verse in the commentaries consulted.",
+            "bn": "মাআরিফুল কুরআন মাযহারী ও কুরতুবীর বরাতে আরও জানায়, কিছু বর্ণনামতে মূসা (আঃ) যাদুকরদের প্রধানকে জিজ্ঞেস করেছিলেন, তিনি জিতলে তারা ঈমান আনবে কি না। প্রধান উত্তর দেয়, হারার কোনো প্রশ্নই ওঠে না। তবে যদি হার হয়, তারা ফিরআউনের সামনেই প্রকাশ্যে ঈমানের ঘোষণা দেবে। যাদুকরদের সংখ্যা নিয়েও বর্ণনাগুলোর মধ্যে বড় অমিল আছে, এখানে কোনো সংখ্যা গ্রহণ করা হল না। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিতে এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Two Ledgers",
+          "bn": "এক শব্দ, দুই হিসাব"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws the lesson from the order of events. The first thing the sorcerers did, it says, was to secure an assurance about the reward they would get for their performance, because worldly people are after worldly gains and do nothing unless they are sure of them. Against that it sets the words the prophets and their followers keep repeating, quoting 26:109: I do not ask you for any wage for it; my wage is only with the Lord of the worlds.",
+            "bn": "মাআরিফুল কুরআন শিক্ষাটা বের করে ঘটনার ক্রম থেকে। তার ভাষায়, যাদুকররা সবার আগে যা করেছিল তা হল, নিজেদের কাজের বিনিময়ে কী পাবে, সে ব্যাপারে নিশ্চয়তা আদায় করে নেওয়া। কারণ দুনিয়াদার মানুষ দুনিয়ার লাভের পেছনেই ছোটে, লাভ নিশ্চিত না হলে কিছুই করে না। এর বিপরীতে মাআরিফুল কুরআন ২৬:১০৯ আয়াত উদ্ধৃত করে সেই কথা তুলে ধরে, যা নবীরা ও তাঁদের অনুসারীরা বারবার বলে এসেছেন: আমি এর জন্য তোমাদের কাছে কোনো পারিশ্রমিক চাই না, আমার পারিশ্রমিক তো শুধু জগতসমূহের রবের কাছে।"
+          },
+          {
+            "en": "The word is the same in both places. The magicians say inna lana la-ajran; the prophet in 26:109 says in ajriya illa 'ala rabbi al-'alamin, my ajr is only with the Lord of the worlds. Ma'arif explains the second: the prophets convey the message for the good and guidance of people, seek no financial gain against it, and look for their reward from Allah alone. One party settles its ajr with Pharaoh before it begins; the other refuses to settle it with any listener at all.",
+            "bn": "দুই জায়গায় শব্দ একটিই, আজর। যাদুকররা বলে, ইন্না লানা লা-আজরান। আর ২৬:১০৯ আয়াতে নবী বলেন, ইন আজরিয়া ইল্লা আলা রাব্বিল আলামীন, আমার আজর শুধু জগতসমূহের রবের কাছে। মাআরিফুল কুরআন দ্বিতীয় কথাটির ব্যাখ্যা দেয়: নবীরা আল্লাহর বাণী পৌঁছান মানুষের কল্যাণ ও হিদায়াতের জন্য, এর বিনিময়ে কোনো অর্থ চান না, প্রতিদান খোঁজেন শুধু আল্লাহর কাছে। এক পক্ষ কাজ শুরুর আগেই ফিরআউনের সঙ্গে আজরের হিসাব মিটিয়ে নেয়। অন্য পক্ষ কোনো শ্রোতার সঙ্গেই সে হিসাব করতে রাজি নয়।"
+          },
+          {
+            "en": "The contrast is not between being paid and working for nothing. Nothing in the verse condemns a wage as such, and Ma'arif's point concerns what the work is for and whom it is settled with. The magicians are hired to defeat a messenger on behalf of a king, and their only question is the size of the reward if they succeed. What they never ask, in the verse, is whether the man they are being paid to defeat might be telling the truth.",
+            "bn": "তফাতটা পারিশ্রমিক নেওয়া আর বিনা পয়সায় কাজ করার মধ্যে নয়। আয়াতের কোথাও পারিশ্রমিককে নিজে থেকে দোষের বলা হয়নি। মাআরিফুল কুরআনের কথাও কাজটা কিসের জন্য আর হিসাবটা কার সঙ্গে, তা নিয়ে। যাদুকরদের ভাড়া করা হয়েছে রাজার হয়ে একজন রাসূলকে হারানোর জন্য। আর তাদের একমাত্র প্রশ্ন, সফল হলে প্রতিদান কত বড় হবে। আয়াতে তারা যে প্রশ্নটা কখনো করে না, তা হল: যাকে হারানোর জন্য তাদের টাকা দেওয়া হচ্ছে, তিনি হয়তো সত্যই বলছেন কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Bargain Ended",
+          "bn": "দরকষাকষির শেষ কোথায়"
+        },
+        "p": [
+          {
+            "en": "The sentence in this verse is only half of a negotiation. Pharaoh's answer comes in 7:114, yes, and you will be among those brought near, and it adds nearness to the wage they asked for; that verse is for its own reading. Then the contest runs its course: the magicians offer Musa (AS) the first throw (7:115), they bewitch the eyes of the people (7:116), and Allah inspires Musa to throw his staff, which swallows what they had fabricated (7:117).",
+            "bn": "এই আয়াতের বাক্যটি এক দরকষাকষির অর্ধেক মাত্র। ফিরআউনের জবাব আসে ৭:১১৪ আয়াতে: হ্যাঁ, আর তোমরা অবশ্যই আমার ঘনিষ্ঠদের মধ্যে থাকবে। তারা যে পারিশ্রমিক চেয়েছিল, তার সঙ্গে সে নৈকট্যও জুড়ে দেয়। তবে সে আয়াতের আলোচনা তার নিজের জায়গায়। এরপর প্রতিযোগিতা এগোয়। যাদুকররা মূসা (আঃ)-কে আগে নিক্ষেপের সুযোগ দেয় (৭:১১৫), তারা মানুষের চোখে যাদু করে (৭:১১৬)। তারপর আল্লাহ মূসাকে লাঠি ফেলার নির্দেশ দেন, আর লাঠিটা তাদের বানানো সবকিছু গিলে ফেলে (৭:১১৭)।"
+          },
+          {
+            "en": "The men who opened with their wage ended somewhere else entirely. In 7:120 they fall down in prostration, and by 7:126 they are asking their Lord to pour patience upon them and let them die as Muslims, under Pharaoh's threat. The verses that follow tell that story, and it is not retold here. It is enough to see that the first recorded words of these magicians were a request for payment from Pharaoh, and their last in this surah were a request made to Allah.",
+            "bn": "যারা পারিশ্রমিকের কথা দিয়ে শুরু করেছিল, তারা পৌঁছাল একেবারে অন্য জায়গায়। ৭:১২০ আয়াতে তারা সিজদায় লুটিয়ে পড়ে। আর ৭:১২৬ আয়াতে এসে, ফিরআউনের হুমকির মুখে, তারা রবের কাছে চায়, তিনি যেন তাদের উপর ধৈর্য ঢেলে দেন আর মুসলিম অবস্থায় মৃত্যু দেন। সে কাহিনি পরের আয়াতগুলোর, এখানে আবার বলা হল না। এটুকু দেখাই যথেষ্ট: এই যাদুকরদের মুখে প্রথম যে কথা কুরআন তুলে রেখেছে, তা ছিল ফিরআউনের কাছে পারিশ্রমিকের দাবি। আর এ সূরায় তাদের শেষ কথা ছিল আল্লাহর কাছে চাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking the Price First",
+          "bn": "আগে দাম জানতে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes Pharaoh's court and the magicians he gathered against Musa (AS), at one moment in their story. It licenses nothing against any living person, any profession or any group, and it is not a verdict on anyone who is paid for their skill. Its use is as a mirror. The magicians are the most skilled people in the land, they are about to put that skill in the service of a lie, and the only thing they want clear beforehand is what it will pay.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ফিরআউনের দরবার আর মূসা (আঃ)-এর বিরুদ্ধে জড়ো করা যাদুকরদের কাহিনির একটি মুহূর্তের বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ, কোনো পেশা বা কোনো গোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যারা নিজের দক্ষতার বিনিময়ে পারিশ্রমিক নেন, তাদের উপরও এটা কোনো রায় নয়। আয়াতটির কাজ আয়নার। যাদুকররা দেশের সবচেয়ে দক্ষ লোক। নিজেদের দক্ষতাকে তারা এক মিথ্যার সেবায় লাগাতে যাচ্ছে। আর আগেভাগে তারা শুধু একটা জিনিসই পরিষ্কার করে নিতে চায়: এতে কত পাওয়া যাবে।"
+          },
+          {
+            "en": "The reader can test the same order in himself. Before taking a side in a quarrel, before lending a voice or a skill to someone powerful, which question comes first: whether the cause is true, or what it will bring? Ma'arif's contrast suggests a simple practice. Settle the reward for good work with Allah before the work begins, as the prophets did, and then the question of what people will give afterwards loses its grip on the decision. A wage can be accepted without being the reason.",
+            "bn": "একই ক্রম পাঠক নিজের মধ্যেও যাচাই করে দেখতে পারেন। কোনো বিবাদে পক্ষ নেওয়ার আগে, কোনো ক্ষমতাবানের হয়ে নিজের কণ্ঠ বা দক্ষতা খাটানোর আগে, মনে প্রথম কোন প্রশ্নটা জাগে? ব্যাপারটা সত্য কি না, নাকি এতে কী মিলবে? মাআরিফুল কুরআনের তুলনা থেকে একটা সহজ অভ্যাস বেরিয়ে আসে। ভালো কাজের প্রতিদানের হিসাব কাজ শুরুর আগেই আল্লাহর সঙ্গে মিটিয়ে নিন, যেমন নবীরা করতেন। তখন মানুষ পরে কী দেবে, সে প্রশ্ন আর সিদ্ধান্তের লাগাম ধরে রাখতে পারে না। পারিশ্রমিক নেওয়া যায়, কিন্তু সেটা যেন কাজের কারণ না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions Before the Contest",
+          "bn": "প্রতিযোগিতার আগের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "When I agree to do something for someone with power over me, have I asked what it is for, or only what it pays? Is there a cause I would argue for if the reward were large enough, though I suspect it is wrong? The magicians attached their wage to winning. Which of my good deeds do I quietly tie to an outcome, so that if it fails I feel the effort itself was wasted?",
+            "bn": "ক্ষমতাবান কারও হয়ে কোনো কাজ করতে রাজি হওয়ার সময় আমি কি জিজ্ঞেস করেছি, কাজটা কিসের জন্য? নাকি শুধু জানতে চেয়েছি, কত পাব? এমন কোনো পক্ষ কি আছে, যাকে ভুল বলে সন্দেহ করি, তবু প্রতিদান যথেষ্ট বড় হলে তার হয়ে যুক্তি দিতাম? যাদুকররা নিজেদের পারিশ্রমিক বেঁধে দিয়েছিল জয়ের শর্তে। আমার কোন কোন ভালো কাজকে আমি চুপচাপ কোনো ফলের সঙ্গে বেঁধে রাখি, যাতে ফল না এলে মনে হয় পরিশ্রমটাই বৃথা গেল?"
+          },
+          {
+            "en": "If the reward I am counting on from people never arrived, which of my efforts would I still continue, and which would stop by next week? The prophets said their wage was with the Lord of the worlds. What would it look like, in one task this week, to say that sentence quietly to myself before beginning, and then to do the work as though no one else were keeping the account?",
+            "bn": "মানুষের কাছ থেকে যে প্রতিদানের আশা করে আছি, তা যদি কখনো না আসে, আমার কোন চেষ্টাগুলো তবু চলবে, আর কোনগুলো আগামী সপ্তাহেই থেমে যাবে? নবীরা বলেছিলেন, তাঁদের পারিশ্রমিক জগতসমূহের রবের কাছে। এ সপ্তাহের অন্তত একটি কাজের শুরুতে কথাটা মনে মনে নিজেকে বলে নিলে কেমন হয়? তারপর কাজটা এমনভাবে করা, যেন হিসাব রাখছেন আর কেউ নন, শুধু তিনি।"
+          }
+        ]
+      }
+    ]
+  },
   "7:116": {
     "sections": [
       {

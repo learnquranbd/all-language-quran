@@ -43899,6 +43899,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A first refusal can harden into the reason for every later one; when a clear proof comes, weigh it on its own, not against what you already said.",
     "lessonBn": "প্রথম প্রত্যাখ্যান পরের সব প্রত্যাখ্যানের কারণ হয়ে জমে যেতে পারে। স্পষ্ট প্রমাণ এলে তা আলাদা করে ওজন করুন, আগে যা বলেছেন তার সঙ্গে মিলিয়ে নয়।"
+  },
+  "7:113": {
+    "reflectionEn": "The best sorcerers in the land have been summoned to meet a challenge to the king, and the first thing out of their mouths is about their pay. Not who this man is, not what his staff means, not whether he might be right. A wage, if we are the winners. The Qur'an records the sentence and moves on, but it lingers. Elsewhere the prophets say the opposite: I ask you for no wage; my wage is with the Lord of the worlds. Between those two sentences lies a question about every task I take on. Before I ask whether a thing is true, or right, or worth doing, do I already know what it pays?",
+    "reflectionBn": "রাজার বিরুদ্ধে এক চ্যালেঞ্জের মোকাবিলা করতে দেশের সেরা যাদুকরদের ডেকে আনা হয়েছে। এসেই তাদের মুখে প্রথম কথা: পারিশ্রমিক কত? লোকটা কে, তার লাঠির মানে কী, সে হয়তো সত্যই বলছে কি না, এসব প্রশ্ন তখনো ওঠেনি। আমরা জিতলে আমাদের মজুরি চাই। কুরআন কথাটা উল্লেখ করে সামনে এগিয়ে যায়, কিন্তু কথাটা মনে গেঁথে থাকে। অন্যত্র নবীরা ঠিক উল্টোটা বলেন: আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না, আমার পারিশ্রমিক জগতসমূহের রবের কাছে। এই দুই কথার মাঝখানে আমার হাতে নেওয়া প্রতিটি কাজের জন্য একটা প্রশ্ন দাঁড়িয়ে আছে। কোনো কিছু সত্য কি না, ঠিক কি না, করার মতো কি না, এসব ভাবার আগেই কি আমি জেনে নিই, এতে কত পাব?",
+    "pointsEn": [
+      "In the last decision I made about my time, which question did I ask first: is it right, or what do I get?",
+      "Is there work I do for Allah that I would quietly stop if no one noticed or thanked me?",
+      "When I am called to stand against the truth on someone else's behalf, do I ask what it pays before I ask what it costs?",
+      "Which of my efforts would survive if the reward I am counting on never arrived?",
+      "What would change in my week if I settled my wage with Allah before I began, rather than with people after?"
+    ],
+    "pointsBn": [
+      "সময় নিয়ে শেষ যে সিদ্ধান্তটা নিয়েছি, সেখানে প্রথম প্রশ্ন কোনটা ছিল: কাজটা ঠিক কি না, নাকি এতে আমার কী লাভ?",
+      "আল্লাহর জন্য করি এমন কোনো কাজ কি আছে, যা কেউ খেয়াল না করলে বা ধন্যবাদ না দিলে আমি চুপচাপ ছেড়ে দিতাম?",
+      "অন্যের হয়ে সত্যের বিরুদ্ধে দাঁড়ানোর ডাক এলে, এর দাম কী দিতে হবে তা ভাবার আগেই কি জিজ্ঞেস করি, এতে কত পাব?",
+      "যে প্রতিদানের আশায় বসে আছি তা কখনো না এলে আমার কোন কোন চেষ্টা টিকে থাকবে?",
+      "কাজ শুরুর আগেই যদি আমার পারিশ্রমিকের হিসাব আল্লাহর সঙ্গে মিটিয়ে নিই, মানুষের সঙ্গে পরে নয়, তাহলে এ সপ্তাহে কী বদলাবে?"
+    ],
+    "lessonEn": "Before you ask what a task will pay, ask whether it is right and whom it serves; the wage that lasts is settled with Allah, not bargained from the powerful.",
+    "lessonBn": "কোনো কাজে কত পাবেন, সে প্রশ্নের আগে জিজ্ঞেস করুন কাজটা ঠিক কি না আর তা কার কাজে লাগছে। যে পারিশ্রমিক টিকে থাকে, তার হিসাব আল্লাহর সঙ্গে, ক্ষমতাবানের সঙ্গে দরকষাকষি করে তা মেলে না।"
   }
 };
 
