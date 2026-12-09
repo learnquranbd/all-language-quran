@@ -1047,6 +1047,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Idh Attaches",
+          "bn": "ইয শব্দটি কোথায় জোড়া"
+        },
+        "p": [
+          {
+            "en": "The verse opens with idh, when, and the word does not stand on its own. At-Tabari ties it back to the verse before: idh, he says, belongs to lamassakum, a great punishment would have touched you for what you plunged into concerning ʿĀʾishah (RA), at the time when you were receiving it with your tongues. On his reading 24:14 names the punishment that was held back, and 24:15 names the moment that earned it. The two verses run as one sentence.",
+            "bn": "আয়াতের শুরু ইয দিয়ে, অর্থাৎ যখন। শব্দটি একা দাঁড়িয়ে নেই। তাবারী একে আগের আয়াতের সঙ্গে জুড়ে দেন। তাঁর কথায়, ইয যুক্ত লামাসসাকুম-এর সঙ্গে: আয়েশা (রাঃ)-র ব্যাপারে তোমরা যে কথায় ডুবে গিয়েছিলে, তার জন্য মহা শাস্তি তোমাদের ছুঁয়ে ফেলত, সেই সময়ে, যখন তোমরা জিভে জিভে কথাটা লুফে নিচ্ছিলে। এ পাঠে ২৪:১৪ বলে কোন শাস্তি ঠেকিয়ে রাখা হয়েছিল, আর ২৪:১৫ বলে কোন মুহূর্তে সে শাস্তি পাওনা হয়েছিল। দুটি আয়াত মিলে যেন একটিই বাক্য।"
+          },
+          {
+            "en": "What follows is a short indictment in three clauses: you received it with your tongues, you said with your mouths what you had no knowledge of, and you reckoned it light. None of the three describes inventing the lie. Those who came with it were named in 24:11, with the one who took the greater share. This verse turns to everyone else, those who heard and passed it on, and shows them what their part looked like from where Allah sees it.",
+            "bn": "এরপর তিন অংশে ছোট্ট এক অভিযোগনামা। তোমরা জিভে জিভে তা লুফে নিয়েছিলে। যে বিষয়ে তোমাদের জ্ঞান ছিল না, তা মুখে বলছিলে। আর তোমরা একে হালকা ভেবেছিলে। তিনটির একটিও মিথ্যা বানানোর বর্ণনা নয়। যারা অপবাদ নিয়ে এসেছিল, তাদের কথা ২৪:১১ আয়াতে এসে গেছে, যে এর বড় অংশের দায় নিয়েছিল তার কথাও। এ আয়াত ফিরেছে বাকি সবার দিকে, যারা শুনেছিল আর অন্যকে শুনিয়েছিল। আল্লাহ যেখান থেকে দেখেন, সেখান থেকে তাদের ভূমিকা কেমন দেখায়, আয়াত তা-ই তাদের সামনে মেলে ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Tongue to Tongue",
+          "bn": "এক জিভ থেকে আরেক জিভে"
+        },
+        "p": [
+          {
+            "en": "Talaqqawnahu, in the reading of the mushaf, comes from talaqqi, receiving something from someone. At-Tabari explains it: you received the lie that the band of slanderers brought, accepted it, and related it one from another, as one says, I received these words from so-and-so, meaning I took them from him. Mujahid, in both chains at-Tabari gives, says only this: you related it one from another. Ibn Kathir has the same gloss from Mujahid and Saʿid ibn Jubayr, and al-Baghawi from Mujahid and Muqatil.",
+            "bn": "মুসহাফের পাঠে শব্দটি তালাক্কাওনাহু, এসেছে তালাক্কী থেকে, অর্থাৎ কারও কাছ থেকে কিছু গ্রহণ করা। তাবারী ব্যাখ্যা করেন: অপবাদকারী দলটি যে মিথ্যা নিয়ে এসেছিল, তোমরা তা গ্রহণ করেছিলে, মেনে নিয়েছিলে, আর একজন আরেকজনের কাছ থেকে বর্ণনা করছিলে। লোকে যেমন বলে, এ কথা আমি অমুকের কাছ থেকে পেয়েছি, মানে তার কাছ থেকে নিয়েছি। তাবারী মুজাহিদের দুটি সনদ আনেন, আর দুটিতেই তাঁর কথা এটুকুই: তোমরা একে অন্যের কাছ থেকে তা বর্ণনা করছিলে। ইবন কাসীর একই ব্যাখ্যা আনেন মুজাহিদ ও সাঈদ ইবন জুবাইরের সূত্রে, বাগাভী আনেন মুজাহিদ ও মুকাতিলের সূত্রে।"
+          },
+          {
+            "en": "The commentators then picture the scene. At-Tabari reports that a man among them would meet another and say: has such and such about ʿĀʾishah not reached you? He did it, at-Tabari adds, to spread the indecency about her. Al-Baghawi gives al-Kalbi's version: a man meets a man and says, I have heard such and such. Ibn Kathir supplies the voices: this one says, I heard it from so-and-so; so-and-so said such a thing; some of them mentioned such a thing.",
+            "bn": "এরপর তাফসীরকারেরা দৃশ্যটা চোখের সামনে আনেন। তাবারী বর্ণনা করেন, তাদের একজন আরেকজনের সঙ্গে দেখা হলে বলত: আয়েশার ব্যাপারে অমুক অমুক কথা কি তোমার কানে আসেনি? তাবারী যোগ করেন, এভাবে সে তাঁর নামে অশ্লীলতার কথা ছড়িয়ে দিতে চাইত। বাগাভী আনেন কালবীর বর্ণনা: একজন আরেকজনের দেখা পেয়ে বলে, আমি এমন এমন শুনেছি। ইবন কাসীর যেন কণ্ঠগুলোই শুনিয়ে দেন। কেউ বলে, আমি অমুকের কাছে শুনেছি। অমুক এমন বলেছে। ওদের কেউ কেউ এমন কথা তুলেছে।"
+          },
+          {
+            "en": "Al-Baghawi relays az-Zajjaj: one of you throws it to another. As-Sa'di uses a sharper verb, talaqqafunahu, you snatch it up, adding that they drew the talk out of one another. The Muyassar pairs the same snatching with passing it from mouth to mouth. Ma'arif al-Qur'an takes the word as asking one another and repeating before others, here meaning to repeat hearsay without probe and proof. And the verse says tongues, where news is usually received by the ears.",
+            "bn": "বাগাভী যাজ্জাজের কথা আনেন: তোমাদের একজন আরেকজনের দিকে তা ছুড়ে দিচ্ছিলে। সা'দী আরও তীক্ষ্ণ ক্রিয়া বেছে নেন, তালাক্কাফূনাহু, অর্থাৎ তোমরা তা লুফে নিচ্ছিলে। সঙ্গে বলেন, তারা একে অন্যের কাছ থেকে কথাটা খুঁচিয়ে বের করছিল। মুয়াসসার এই লুফে নেওয়ার পাশে রাখে মুখে মুখে ছড়িয়ে দেওয়ার কথা। মাআরিফুল কুরআনের মতে শব্দটির অর্থ একে অন্যকে জিজ্ঞেস করা আর অন্যদের সামনে আবার বলা, এখানে যাচাই আর প্রমাণ ছাড়াই শোনা কথা আওড়ানো। আর খেয়াল করুন, আয়াত বলছে জিভের কথা, অথচ খবর সাধারণত গ্রহণ করে কান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reading She Recited",
+          "bn": "যে পাঠ তিনি পড়তেন"
+        },
+        "p": [
+          {
+            "en": "ʿĀʾishah (RA) recited the words differently. Al-Bukhari records from Ibn Abi Mulaykah that she \"used to recite idh taliqunahu bi-alsinatikum and say: al-walq is lying.\" Ibn Abi Mulaykah added: \"And she knew that better than others, because it was revealed about her\" (our translation). That is Sahih al-Bukhari 4144; a second entry, 4752, has him say only that he heard her recite it so. Ibn Kathir cites the report as being in Sahih al-Bukhari, and at-Tabari gives it with his own chains through Ibn Abi Mulaykah.",
+            "bn": "আয়েশা (রাঃ) শব্দগুলো পড়তেন অন্যভাবে। ইবন আবী মুলাইকার সূত্রে আল-বুখারী বর্ণনা করেন, তিনি \"পড়তেন ইয তালিকূনাহু বিআলসিনাতিকুম, আর বলতেন: আল-ওয়ালক মানে মিথ্যা বলা।\" ইবন আবী মুলাইকা যোগ করেন: \"আর অন্যদের চেয়ে তিনি এ বিষয়ে বেশি জানতেন, কারণ এটা তাঁকে নিয়েই নাযিল হয়েছিল\" (আমাদের অনুবাদ)। এটি সহীহ বুখারীর ৪১৪৪ নম্বর বর্ণনা। আরেকটি বর্ণনায়, ৪৭৫২ নম্বরে, তিনি শুধু বলেন, তাঁকে এভাবে পড়তে শুনেছেন। ইবন কাসীর বর্ণনাটি সহীহ বুখারীর বলে উল্লেখ করেন। তাবারী ইবন আবী মুলাইকা পর্যন্ত নিজের সনদে বর্ণনাটি আনেন।"
+          },
+          {
+            "en": "In her reading the verb is not talaqqa, to receive, but walaqa, and at-Tabari explains what she meant by it: when you persisted in your lie against her and your slander with your tongues, as one says walaqa fulanun fi s-sayr, so-and-so pressed on in his journey. Ibn Kathir gives the same sense: the lie whose teller keeps on with it. Al-Baghawi notes the reading in a line, from walq, which is lying. Al-Qurtubi gives it to Ibn Yaʿmar and ʿĀʾishah (RA), adding that they knew this matter best.",
+            "bn": "তাঁর পাঠে ক্রিয়াটি তালাক্কা, অর্থাৎ গ্রহণ করা, নয়। ক্রিয়াটি ওয়ালাকা। তাবারী ব্যাখ্যা করেন তিনি কী বোঝাতে চেয়েছেন: যখন তোমরা তাঁর বিরুদ্ধে নিজেদের মিথ্যায় আর অপবাদে জিভ চালিয়ে যাচ্ছিলে, থামছিলে না। আরবরা বলে, ওয়ালাকা ফুলানুন ফিস-সাইর, অমুক পথ চলায় লেগে রইল, থামল না। ইবন কাসীরও একই অর্থ দেন: এমন মিথ্যা, যা বলনেওয়ালা বলেই চলে। বাগাভী এক লাইনে পাঠটি উল্লেখ করেন, ওয়ালক থেকে, যার অর্থ মিথ্যা। কুরতুবী পাঠটি ইবন ইয়া'মার ও আয়েশা (রাঃ)-র বলে জানান, আর যোগ করেন, এ বিষয়ে তাঁরাই সবচেয়ে বেশি জানতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Reading the Cities Kept",
+          "bn": "শহরের কারিরা যে পাঠ রাখলেন"
+        },
+        "p": [
+          {
+            "en": "There was a third wording. At-Tabari reports that in the reading of Ubayy it was tatalaqqawnahu, with two letters ta, and al-Qurtubi gives the same to Ubayy and Ibn Masʿud. At-Tabari adds that this is the reading of the cities in substance, except that they recite it with a single ta, because that is how it stands in their copies. Al-Qurtubi lists further variants, among them one from Muhammad ibn as-Samayfaʿ, tulqunahu, from ilqaʾ, casting, which he calls a clear reading.",
+            "bn": "আরও একটি পাঠ ছিল। তাবারী জানান, উবাইয়ের পাঠে শব্দটি ছিল তাতালাক্কাওনাহু, দুটি তা অক্ষর দিয়ে। কুরতুবীও উবাই ও ইবন মাসঊদের নামে একই পাঠ আনেন। তাবারী যোগ করেন, শহরগুলোর পাঠও মর্মে এটিই। তফাত শুধু এই যে তাঁরা পড়েন একটি তা দিয়ে, কারণ তাঁদের মুসহাফে শব্দটি সেভাবেই লেখা। কুরতুবী আরও কয়েকটি পাঠ তুলে ধরেন। তার একটি মুহাম্মাদ ইবন আস-সামাইফা'র, তুলকূনাহু, ইলকা অর্থাৎ ছুড়ে দেওয়া থেকে। কুরতুবী একে স্পষ্ট পাঠ বলেন।"
+          },
+          {
+            "en": "On how to weigh the readings, two commentators part ways. At-Tabari, after explaining ʿĀʾishah's (RA) reading at length, writes: the reading I do not permit anything other than is idh talaqqawnahu, the reading of the cities, because the authorities among the reciters agree on it. Ibn Kathir ranks rather than excludes. The first reading, he says, is better known and the majority hold to it, but the second is narrated from the Mother of the Believers, ʿĀʾishah (RA).",
+            "bn": "পাঠগুলোর ওজন কীভাবে করা হবে, এ প্রশ্নে দুই তাফসীরকারের পথ আলাদা। আয়েশা (রাঃ)-র পাঠ বিস্তারিত ব্যাখ্যা করার পর তাবারী লেখেন: ইয তালাক্কাওনাহু ছাড়া অন্য কোনো পাঠ আমি বৈধ মনে করি না। এটিই শহরগুলোর পাঠ, কারণ কারিদের মধ্যে যাঁদের কথা প্রমাণ, তাঁরা এ পাঠে একমত। ইবন কাসীর কোনো পাঠ বাদ দেন না, ক্রম সাজান। তাঁর কথায়, প্রথম পাঠটি বেশি প্রসিদ্ধ, অধিকাংশ আলেম এর উপর। তবে দ্বিতীয় পাঠটি উম্মুল মু'মিনীন আয়েশা (রাঃ) থেকে বর্ণিত।"
+          },
+          {
+            "en": "The difference stands as each of them states it. At-Tabari will recite by the mushaf's reading alone; Ibn Kathir puts the mushaf's reading first and keeps hers in view as a narrated reading. Neither takes anything from the verse's sense. Whether the tongues were receiving the lie or pressing on in it, they were doing what the next clause names.",
+            "bn": "মতপার্থক্যটা থাকুক যেভাবে তাঁরা নিজেরা বলেছেন। তাবারী তিলাওয়াতে মুসহাফের পাঠ ছাড়া আর কিছু নেবেন না। ইবন কাসীর মুসহাফের পাঠকে আগে রাখেন, আর আয়েশা (রাঃ)-র পাঠকে বর্ণিত পাঠ হিসেবে সামনে রাখেন। দুজনের কেউই আয়াতের অর্থ থেকে কিছু কমান না। জিভগুলো মিথ্যাটা গ্রহণ করছিল, নাকি তাতে লেগে ছিল, যেটাই হোক, তারা সেটাই করছিল যার নাম পরের অংশে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said With the Mouth Alone",
+          "bn": "শুধু মুখের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-taquluna bi-afwahikum: and you said with your mouths. All speech comes from the mouth, so why name it? Al-Qurtubi answers in three words: mubalaghah, ilzam, taʾkid, intensifying, binding it on them, and emphasis. The phrase is there to fasten the act on the speakers. At-Tabari then supplies what was said: you were saying, we heard that ʿĀʾishah did such and such, while you knew neither the reality of it nor whether it was sound.",
+            "bn": "ওয়া তাকূলূনা বিআফওয়াহিকুম: আর তোমরা মুখে বলছিলে। কথা তো মুখ দিয়েই বলা হয়, তাহলে মুখের নাম নেওয়া কেন? কুরতুবী উত্তর দেন তিনটি শব্দে: মুবালাগা, ইলযাম, তা'কীদ। অর্থাৎ জোর বাড়ানো, দায়টা তাদের ঘাড়ে বেঁধে দেওয়া, আর কথাটা পাকা করা। শব্দগুলো আছে কাজটা বক্তাদের সঙ্গেই এঁটে দিতে। এরপর তাবারী জানান কী বলা হচ্ছিল। তোমরা বলছিলে, আমরা শুনেছি আয়েশা এমন এমন করেছেন। অথচ ব্যাপারটার আসল রূপ কী, বা তা আদৌ ঠিক কি না, তোমরা কিছুই জানতে না।"
+          },
+          {
+            "en": "Ibn Kathir's gloss is shorter: you say what you do not know. As-Sa'di finds two forbidden things in the clause, and the Muyassar names the same two: speaking falsehood, and speaking without knowledge. They are distinct faults, and here they met in a single sentence. What should have been said instead comes in 24:16: why, when you heard it, did you not say, it is not for us to speak of this? The remedy the passage gives is not better information but declining to speak.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা আরও ছোট: তোমরা এমন কথা বলো যা জানো না। সা'দী এই অংশে দুটি নিষিদ্ধ কাজ দেখেন, মুয়াসসারও ঠিক ওই দুটির নাম নেয়: বাতিল কথা বলা, আর না জেনে কথা বলা। দুটি আলাদা দোষ, আর এখানে দুটোই এক বাক্যে এসে মিলেছে। এর বদলে কী বলা উচিত ছিল, তা আসছে ২৪:১৬ আয়াতে: তোমরা যখন এটা শুনলে, কেন বললে না, এ নিয়ে কথা বলা আমাদের কাজ নয়? অধ্যায়টি যে প্রতিকার দেয়, তা আরও খবর জোগাড় করা নয়। প্রতিকার হলো মুখ না খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Light, Weighed Heavy",
+          "bn": "নিজের চোখে হালকা, আল্লাহর কাছে ভারী"
+        },
+        "p": [
+          {
+            "en": "Wa-tahsabunahu hayyinan: and you reckoned it light. Al-Qurtubi says the pronoun refers to the talk, the plunging into it and the broadcasting of it. What they thought light, then, was their own part. At-Tabari spells out the thought: you supposed that your saying it, relating it with your tongues and taking it one from another, was easy and simple, with no sin on you in it and no harm. Al-Baghawi and al-Qurtubi gloss it the same way: a slight thing, with no sin attaching.",
+            "bn": "ওয়া তাহসাবূনাহু হাইয়িনান: আর তোমরা একে হালকা ভেবেছিলে। কুরতুবী বলেন, সর্বনামটি ফিরেছে কথাটার দিকে, তাতে ডুবে যাওয়া আর তা রটিয়ে দেওয়ার দিকে। তাহলে যা তারা হালকা ভেবেছিল, তা তাদের নিজেদের ভূমিকা। তাবারী ভাবনাটা খুলে বলেন। তোমরা ধরে নিয়েছিলে, কথাটা বলা, জিভে জিভে বর্ণনা করা, একজনের কাছ থেকে আরেকজনের নেওয়া, এসব সহজ ব্যাপার, এতে তোমাদের কোনো গুনাহ নেই, কোনো দোষ নেই। বাগাভী ও কুরতুবীর ব্যাখ্যাও একই: সামান্য ব্যাপার, যাতে কোনো গুনাহ লাগে না।"
+          },
+          {
+            "en": "Wa-huwa ʿinda Allahi ʿazim: while with Allah it was immense. At-Tabari gives the reason in one clause: because by it you were hurting the Messenger of Allah ﷺ and his wife. Al-Qurtubi and al-Baghawi place the weight in the burden of sin, fi l-wizr. The verse sets two scales side by side, the speakers' and Allah's, and does not ask which of them the crowd agreed on. Only one of them would be used.",
+            "bn": "ওয়া হুয়া ইন্দাল্লাহি আযীম: অথচ আল্লাহর কাছে তা ছিল গুরুতর। তাবারী কারণটা বলেন এক বাক্যে: কারণ এর মাধ্যমে তোমরা আল্লাহর রাসূল ﷺ আর তাঁর স্ত্রীকে কষ্ট দিচ্ছিলে। কুরতুবী ও বাগাভী ভারটা দেখেন গুনাহের বোঝায়, ফিল-উইযর। আয়াত পাশাপাশি দুটি দাঁড়িপাল্লা রাখে, একটি বক্তাদের, একটি আল্লাহর। লোকজন কোনটায় একমত হয়েছিল, সে প্রশ্ন আয়াত তোলে না। ওজন হবে কেবল একটিতে।"
+          },
+          {
+            "en": "Ibn Kathir reasons from the person the words touched. Even had she not been the wife of the Prophet ﷺ, he says, it would not have been a light thing; how then, when she is the wife of the unlettered Prophet, the Seal of the Prophets? It is immense with Allah, he writes, that such things be said of His Messenger's wife, for Allah is jealous over this, and He would not ordain such a thing for the wife of any of His prophets. That is his argument; the verse itself states the weighing.",
+            "bn": "ইবন কাসীর যুক্তি টানেন সেই মানুষটির দিক থেকে, যাঁকে নিয়ে কথাগুলো বলা হয়েছিল। তাঁর কথায়, তিনি নবী ﷺ-এর স্ত্রী না হলেও ব্যাপারটা হালকা হতো না। তাহলে কেমন হয়, যখন তিনি উম্মী নবীর স্ত্রী, যিনি নবীদের মোহর? তিনি লেখেন, আল্লাহর রাসূলের স্ত্রী সম্পর্কে এমন কথা বলা আল্লাহর কাছে গুরুতর। কারণ এ ব্যাপারে আল্লাহর আত্মমর্যাদাবোধ আছে, আর তাঁর কোনো নবীর স্ত্রীর জন্য তিনি এমন কিছু নির্ধারণ করেন না। এটি ইবন কাসীরের যুক্তি। আয়াত নিজে শুধু ওজনের কথাটা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Not Given Thought",
+          "bn": "যে কথা মেপে বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Under these closing words Ibn Kathir cites a hadith he places in the two Sahihs. Al-Bukhari's wording, from Abu Hurayrah, reports the Prophet ﷺ as saying: \"A slave (of Allah) may utter a word which pleases Allah without giving it much importance, and because of that Allah will raise him to degrees (of reward): a slave (of Allah) may utter a word (carelessly) which displeases Allah without thinking of its gravity and because of that he will be thrown into the Hell-Fire.\" (Sahih al-Bukhari 6478)",
+            "bn": "আয়াতের এই শেষ কথাগুলোর নিচে ইবন কাসীর একটি হাদীস আনেন, যা তাঁর ভাষায় দুই সহীহ গ্রন্থে আছে। আবূ হুরায়রা (রাঃ)-র সূত্রে আল-বুখারীর ভাষ্যে নবী ﷺ বলেছেন: \"বান্দা কখনো আল্লাহর সন্তুষ্টির এমন কথা বলে, যাকে সে তেমন গুরুত্ব দেয় না, অথচ তার কারণে আল্লাহ তার মর্যাদা অনেক ধাপ উঁচু করে দেন। আর বান্দা কখনো আল্লাহর অসন্তুষ্টির এমন কথা বলে, যাকে সে তেমন গুরুত্ব দেয় না, অথচ তার কারণে সে জাহান্নামে গিয়ে পড়ে।\" (সহীহ বুখারী ৬৪৭৮)"
+          },
+          {
+            "en": "Ibn Kathir's own wording adds a measure: farther than what lies between heaven and earth. In the entries we checked the measure differs. Al-Bukhari (6477) and Muslim (2988) speak of the distance of the east, Muslim adding and the west. The hadith is general; Ibn Kathir brings it here, but it is not reported as said about this verse. Its point and the verse's point still meet: the speaker did not weigh the word, and the word was weighed regardless.",
+            "bn": "ইবন কাসীরের উদ্ধৃত ভাষ্যে একটি মাপও আছে: আসমান আর জমিনের মাঝের দূরত্বের চেয়েও দূরে। আমরা যে বর্ণনাগুলো মিলিয়ে দেখেছি, সেগুলোতে মাপটা আলাদা। আল-বুখারী (৬৪৭৭) ও মুসলিম (২৯৮৮) পূর্ব দিকের দূরত্বের কথা বলেন, মুসলিমে সঙ্গে পশ্চিমও আছে। হাদীসটি সাধারণ। ইবন কাসীর একে এখানে এনেছেন, কিন্তু এ আয়াত প্রসঙ্গে বলা হয়েছে বলে বর্ণিত নয়। তবু হাদীসের বক্তব্য আর আয়াতের বক্তব্য এক জায়গায় মেলে। বক্তা কথাটা মেপে দেখেনি, কিন্তু কথাটার ওজন ঠিকই মাপা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi makes a different comparison. Counted it light, he says, is like the Prophet's ﷺ words in the hadith of the two graves: they are being punished, and not for something great, meaning great in your estimation. Al-Bukhari records that hadith (216) from Ibn ʿAbbas, and in it the Prophet ﷺ at once goes on to say that it was indeed great, and names the two faults: one did not guard himself from his urine, and the other went about with tale-bearing. That hadith too is general, not spoken about this verse.",
+            "bn": "কুরতুবী আরেকটি তুলনা আনেন। তাঁর মতে, হালকা ভেবেছিলে কথাটি দুই কবরের হাদীসে নবী ﷺ-এর কথার মতো: তাদের শাস্তি হচ্ছে, অথচ কোনো বড় কারণে নয়, অর্থাৎ তোমাদের চোখে বড় নয়। আল-বুখারী ইবন আব্বাস (রাঃ)-র সূত্রে হাদীসটি বর্ণনা করেছেন (২১৬)। সেখানে নবী ﷺ সঙ্গে সঙ্গেই বলেন, হ্যাঁ, কারণটা বড়ই, আর দুটি দোষের নাম নেন। একজন পেশাব থেকে নিজেকে বাঁচিয়ে চলত না, আরেকজন চোগলখুরি করে বেড়াত। এ হাদীসটিও সাধারণ, এ আয়াত প্রসঙ্গে বলা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Lightness Doubles the Sin",
+          "bn": "হালকা ভাবলে গুনাহ বাড়ে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws from counted it light the reason some took part at all. Because they thought it light, he says, some of the believers ventured into it, those who repented of it and were purified after that. The rumour did not travel only through people of ill will. On his reading it also passed through believers, carried by how small it seemed. His mention of their repentance matters as well: the verse rebukes people who had a road back, and who took it.",
+            "bn": "হালকা ভেবেছিলে কথাটি থেকে সা'দী বের করেন, কেউ কেউ কেন এতে জড়িয়েছিল। তাঁর কথায়, হালকা ভেবেছিল বলেই মু'মিনদের কেউ কেউ এতে পা বাড়িয়েছিল, যারা পরে এ থেকে তওবা করেছিল আর পবিত্র হয়েছিল। গুজবটা শুধু মন্দ নিয়তের লোকদের মুখেই ঘোরেনি। সা'দীর পাঠে তা মু'মিনদের মুখেও ঘুরেছিল, ব্যাপারটা ছোট মনে হয়েছিল বলে। তাদের তওবার কথা তিনি যে আলাদা করে বলেন, সেটাও গুরুত্বপূর্ণ। আয়াত যাদের তিরস্কার করছে, তাদের সামনে ফেরার পথ খোলা ছিল, আর তারা সে পথে ফিরেও এসেছিল।"
+          },
+          {
+            "en": "He then states the rule he finds here. In this, he says, is an eloquent rebuke against committing sins while making light of them, for a servant's reckoning a sin small does not help him in the least, and does not lighten its punishment. Rather it multiplies the sin and makes falling into it again easier. The Muyassar closes on the same note: in this is an eloquent rebuke against carelessness in spreading falsehood.",
+            "bn": "এরপর তিনি এখান থেকে একটি নিয়ম বের করেন। তাঁর কথায়, এতে আছে কড়া সতর্কবাণী, যাতে কেউ গুনাহকে তুচ্ছ ভেবে তাতে জড়িয়ে না পড়ে। কারণ বান্দা গুনাহকে ছোট ভাবলে তাতে তার কোনো লাভ নেই, শাস্তিও তাতে একটুও কমে না। উল্টো গুনাহটা আরও বেড়ে যায়, আর আবার সেই গুনাহে জড়ানো তার জন্য সহজ হয়ে যায়। মুয়াসসারও শেষ করে একই সুরে: এতে আছে বাতিল কথা ছড়ানোয় গা-ছাড়া ভাবের বিরুদ্ধে কড়া সতর্কবাণী।"
+          },
+          {
+            "en": "This verse belongs to the passage that cleared ʿĀʾishah (RA), and her innocence is settled by revelation; nothing here reopens it. The verse describes what particular people said at a particular time, believers among them who, as as-Sa'di says, repented and were purified. It licenses nothing against any living person or community, and no reviving of the charge. What it leaves the reader is a question about his own tongue, and the warning of 24:17 never to return to the like of it.",
+            "bn": "এ আয়াত সেই অধ্যায়ের অংশ, যা আয়েশা (রাঃ)-কে নির্দোষ ঘোষণা করেছে। তাঁর নির্দোষিতা ওহি দিয়ে মীমাংসিত, এখানে কোনো কিছুই সে প্রশ্ন নতুন করে খোলে না। নির্দিষ্ট এক সময়ে নির্দিষ্ট কিছু মানুষ যা বলেছিল, আয়াত তারই বর্ণনা দেয়। সা'দী যেমন বলেন, তাদের মধ্যে মু'মিনরাও ছিল, যারা তওবা করে পবিত্র হয়েছিল। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, পুরোনো অভিযোগ আবার তোলারও না। পাঠকের জন্য সে রেখে যায় নিজের জিভ নিয়ে একটি প্রশ্ন, আর ২৪:১৭ আয়াতের সতর্কবাণী: এমন কাজে আর কখনো ফিরে যেয়ো না।"
+          }
+        ]
+      }
+    ]
+  },
   "24:17": {
     "sections": [
       {

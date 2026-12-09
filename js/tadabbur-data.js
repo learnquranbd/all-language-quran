@@ -49431,6 +49431,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Where no witness saw, leave the verdict to Allah who knows, and never turn away from a truth you know about yourself.",
     "lessonBn": "যেখানে কোনো সাক্ষী দেখেনি, সেখানে রায় ছেড়ে দিন আল্লাহর হাতে, যিনি জানেন। আর নিজের সম্পর্কে যে সত্য আপনি জানেন, তা থেকে কখনো মুখ ফিরিয়ে নেবেন না।"
+  },
+  "24:15": {
+    "reflectionEn": "Three verbs carry this verse, and none of them is inventing. You received it with your tongues: the story was caught and handed on, one speaker to the next. You said with your mouths what you had no knowledge of: words with nothing behind them but their sound. And you counted it light: it felt like ordinary talk, a small thing everyone was already saying. With Allah it was immense. The danger the verse names is not only the lie. It is how easy the lie felt to pass along. I may never invent a charge against anyone. But how often does something reach my tongue that never passed my judgment, and how often do I call it nothing because everyone already knows?",
+    "reflectionBn": "এ আয়াতের ভার তিনটি ক্রিয়ার উপর, আর তার একটিও বানিয়ে বলা নয়। তোমরা জিভে জিভে তা লুফে নিয়েছিলে: কাহিনিটা একজনের মুখ থেকে আরেকজনের মুখে হাতবদল হচ্ছিল। যে বিষয়ে তোমাদের কোনো জ্ঞান ছিল না, তা তোমরা মুখে বলছিলে: কথাগুলোর পেছনে আওয়াজ ছাড়া আর কিছু ছিল না। আর তোমরা একে হালকা ভেবেছিলে: মনে হচ্ছিল সাধারণ আলাপ, সবাই তো বলছেই। অথচ আল্লাহর কাছে তা ছিল গুরুতর। আয়াত যে বিপদের নাম নেয়, তা শুধু মিথ্যাটা নয়। মিথ্যাটা অন্যের কাছে পৌঁছে দেওয়া যে কত সহজ লেগেছিল, বিপদ সেখানেও। আমি হয়তো কারও নামে কখনো অভিযোগ বানাব না। কিন্তু কতবার এমন কথা আমার জিভে উঠে আসে, যা আমার বিচার-বিবেচনা পার হয়ে আসেনি? আর কতবার আমি তাকে কিছুই না বলে উড়িয়ে দিই, শুধু এই ভেবে যে সবাই তো জানেই?",
+    "pointsEn": [
+      "What did I last repeat about another person that I had only heard, and could I say how I knew it was true?",
+      "When a story reaches me, do I ask where it came from before I ask who else should hear it?",
+      "Which of my habits of speech have I stopped weighing because they feel small and everyone shares them?",
+      "If the person I spoke about had been standing beside me, would I have said it in the same way?",
+      "What would it take for me to answer the next rumour with silence instead of a question that keeps it going?"
+    ],
+    "pointsBn": [
+      "অন্য কারও সম্পর্কে শেষ কোন কথাটা আমি আবার বলেছি, যা শুধু শুনেছিলাম? সেটা যে সত্য, তা আমি কীভাবে জানলাম, বলতে পারব কি?",
+      "কোনো কাহিনি কানে এলে আমি কি আগে জানতে চাই কোথা থেকে এল, নাকি আগে ভাবি আর কাকে শোনানো যায়?",
+      "কথা বলার কোন অভ্যাসগুলো আমি আর মেপে দেখি না, কারণ সেগুলো ছোট মনে হয় আর সবাই তো তা-ই করে?",
+      "যার কথা বলছিলাম, সে যদি আমার পাশেই দাঁড়িয়ে থাকত, আমি কি একই ভাবে বলতাম?",
+      "পরের গুজবটার জবাবে এমন প্রশ্ন না করে, যা গুজবটাকে আরও চালু রাখে, চুপ থাকতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Before you pass on what you heard about someone, ask whether you actually know it, for a word you count as light may be immense with Allah.",
+    "lessonBn": "কারও সম্পর্কে শোনা কথা অন্যকে বলার আগে নিজেকে জিজ্ঞেস করুন, সত্যিই কি তা জানেন? যে কথা আপনার কাছে হালকা, আল্লাহর কাছে তা হতে পারে গুরুতর।"
   }
 };
 
