@@ -44817,6 +44817,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never be glad to have escaped a duty; weigh the passing discomfort you avoid against the lasting heat it may cost, and grieve, not celebrate, when you fall short.",
     "lessonBn": "কোনো দায়িত্ব এড়াতে পেরে খুশি হবেন না। যে ক্ষণিকের কষ্ট এড়াচ্ছেন, তার পাশে রাখুন সেই স্থায়ী তাপ যা এর বিনিময়ে জুটতে পারে। আর ঘাটতি হলে উৎসব নয়, আফসোস করুন।"
+  },
+  "9:97": {
+    "reflectionEn": "The verse names a group by where they lived: the desert dwellers around Madinah in that day, harder in disbelief and hypocrisy, and more likely not to know the limits of what Allah sent down. Two verses later the same passage speaks of desert dwellers whose spending brings them near to Allah, so the land was never the whole story. What made the difference was distance: from those who teach, from gatherings where revelation is heard, from people of good. That distance can be kept anywhere, in a city flat as easily as in a tent. The verse is no verdict on any people or village today. It asks where I stand. How far am I from what was sent down, and who around me keeps me close to it?",
+    "reflectionBn": "আয়াতটি একদল মানুষকে চিনিয়ে দেয় তাদের বসবাসের জায়গা দিয়ে: সে সময় মদীনার আশপাশের মরুবাসী বেদুঈন। কুফর আর নিফাকে তারা বেশি কঠিন, আর আল্লাহ যা নাজিল করেছেন তার সীমারেখা না জানার তারাই বেশি উপযুক্ত। অথচ দুই আয়াত পরেই এমন বেদুঈনের কথা আছে, যাদের খরচ তাদের আল্লাহর কাছে নিয়ে যায়। তাহলে মাটিটাই আসল কথা ছিল না। আসল কথা দূরত্ব। যারা শেখান তাঁদের থেকে দূরে, যে মজলিসে ওহি শোনা যায় তা থেকে দূরে, ভালো মানুষের সঙ্গ থেকে দূরে। এমন দূরত্ব তাঁবুতে যেমন তৈরি হয়, শহরের ফ্ল্যাটেও তেমনি হয়। আজকের কোনো জাতি বা গ্রামের মানুষের উপর এ আয়াত কোনো রায় নয়। প্রশ্নটা বরং আমার দিকে: আল্লাহর নাজিল করা বাণী থেকে আমি কত দূরে আছি? আর আমার চারপাশে কে আমাকে তার কাছে ধরে রাখে?",
+    "pointsEn": [
+      "How much of what Allah sent down could I explain to someone else, and where did I learn it?",
+      "Which gathering of learning or remembrance has dropped out of my week, and what has taken its place?",
+      "Who are the people of good I actually sit with, and when did I last do so?",
+      "When a ruling I do not know comes up, do I go and ask, or settle for not knowing?",
+      "Have I ever looked down on someone for where they come from, when the verse speaks of what people lacked, not where they lived?"
+    ],
+    "pointsBn": [
+      "আল্লাহ যা নাজিল করেছেন তার কতটুকু আমি আরেকজনকে বুঝিয়ে বলতে পারব? আর সেটুকু আমি শিখেছি কোথা থেকে?",
+      "দ্বীন শেখার বা জিকিরের কোন মজলিস আমার সপ্তাহ থেকে হারিয়ে গেছে? তার জায়গা দখল করেছে কী?",
+      "ভালো মানুষদের মধ্যে কাদের সঙ্গে আমি সত্যিই বসি? শেষবার কবে বসেছিলাম?",
+      "কোনো বিধান না জানা থাকলে আমি কি গিয়ে জিজ্ঞেস করি, নাকি না জেনেই দিন কাটিয়ে দিই?",
+      "কারও জন্মস্থান বা এলাকা দেখে কি কখনো তাকে ছোট ভেবেছি? অথচ আয়াত কথা বলছে মানুষের ঘাটতি নিয়ে, তার ঠিকানা নিয়ে নয়।"
+    ],
+    "lessonEn": "Hardness grows with distance from revelation and from good company. Close that distance wherever you live, and never turn this verse into contempt for any people.",
+    "lessonBn": "ওহি আর ভালো মানুষের সঙ্গ থেকে যত দূরে, অন্তর তত কঠিন হয়। যেখানেই থাকুন, সেই দূরত্ব কমান, আর এ আয়াতকে কখনো কোনো জনগোষ্ঠীকে তুচ্ছ করার হাতিয়ার বানাবেন না।"
   }
 };
 

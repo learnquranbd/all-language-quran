@@ -6971,6 +6971,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:97": {
+    "sections": [
+      {
+        "h": {
+          "en": "Beyond the Edge of Madinah",
+          "bn": "মদীনার সীমানা পেরিয়ে"
+        },
+        "p": [
+          {
+            "en": "Verses 9:94 to 9:96 dealt with those who would make excuses and swear oaths when the army came home. Now the passage looks outward. Al-Qurtubi opens by saying that once Allah had mentioned the hypocrites in Madinah, He mentioned those who lived outside it and far from it, the a'rab, and said their disbelief is harder. Ma'arif al-Qur'an reads the move the same way: the previous verses described the hypocrites of Madinah, and these describe those of the desert around its outskirts.",
+            "bn": "৯:৯৪ থেকে ৯:৯৬ আয়াতের কথা ছিল তাদের নিয়ে, যারা বাহিনী ফিরে এলে ওজর দেখাবে আর কসম খাবে। এবার দৃষ্টি যায় বাইরের দিকে। কুরতুবী তাঁর আলোচনা শুরু করেন এভাবে: মদীনার মুনাফিকদের কথা বলার পর আল্লাহ তাদের কথা তুললেন, যারা মদীনার বাইরে, তা থেকে দূরে থাকত। তারা আ'রাব, আর আল্লাহ বললেন, তাদের কুফর বেশি কঠিন। মাআরিফুল কুরআনও ধারাটা একইভাবে পড়ে। আগের আয়াতগুলোতে ছিল মদীনার মুনাফিকদের বিবরণ, আর এ আয়াতগুলো মদীনার উপকণ্ঠের মরুবাসীদের নিয়ে।"
+          },
+          {
+            "en": "The word itself needs care: al-A'rab is not the plural of al-'arab. Al-Qurtubi, relaying al-Jawhari, says the 'arab are a people who dwell in towns, and the a'rab among them are the desert dwellers specifically; one of them is called a'rabi. He adds that the muhajirun and the ansar are 'arab, not a'rab. Ma'arif al-Qur'an likewise calls it a collective noun for the bedouins of the desert. On these definitions the word names a way of living, not a lineage.",
+            "bn": "শব্দটা নিয়েই আগে একটু সাবধান হওয়া দরকার। আল-আ'রাব শব্দটি আল-আরব শব্দের বহুবচন নয়। কুরতুবী জাওহারীর বরাতে বলেন, আরব একটি জাতি, আর তাদের লোকেরা শহর-নগরের বাসিন্দা। তাদের মধ্যে যারা শুধু মরুভূমিতে থাকে, তারাই আ'রাব। তাদের একজনকে বলা হয় আ'রাবী। তিনি আরও বলেন, মুহাজির ও আনসাররা আরব, আ'রাব নন। মাআরিফুল কুরআনও একে মরুবাসী বেদুঈনদের সমষ্টিবাচক নাম বলে। এ সংজ্ঞা ধরলে শব্দটি একটা জীবনযাত্রার নাম, কোনো বংশের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harder Than the Town's Own",
+          "bn": "শহরের মুনাফিকদের চেয়েও কঠিন"
+        },
+        "p": [
+          {
+            "en": "Harder than whom? Ibn Kathir sets the frame first: Allah informs us that among the a'rab are disbelievers, hypocrites and believers, and that their disbelief and hypocrisy is greater and harder than that of others. The comparison is disbelief against disbelief, hypocrisy against hypocrisy. At-Tabari names the other side: harder in denying Allah's oneness, and harder in hypocrisy, than the settled people of the villages and towns. As-Sa'di is exact: harder than those of the towns in whom there is disbelief and hypocrisy.",
+            "bn": "কার চেয়ে বেশি কঠিন? ইবন কাসীর আগে কাঠামোটা ঠিক করে দেন। আল্লাহ জানাচ্ছেন, আ'রাবদের মধ্যে কাফির আছে, মুনাফিক আছে, মুমিনও আছে। আর তাদের কুফর ও নিফাক অন্যদের কুফর ও নিফাকের চেয়ে বড় ও কঠিন। তুলনাটা তাহলে কুফরের সঙ্গে কুফরের, নিফাকের সঙ্গে নিফাকের। তাবারী অন্য পক্ষের নাম বলেন: গ্রাম ও নগরের স্থায়ী বাসিন্দাদের চেয়ে তারা আল্লাহর একত্ব অস্বীকারে বেশি কঠিন, নিফাকেও বেশি কঠিন। সা'দী আরও নিখুঁত। তাঁর কথায়, শহরবাসীদের মধ্যে যাদের ভেতর কুফর ও নিফাক আছে, তাদের চেয়ে কঠিন।"
+          },
+          {
+            "en": "So the verse does not weigh a believing desert dweller against a believing townsman. As-Sa'di ends on this point: town and desert both hold disbelievers and hypocrites, but in the desert it is harder and coarser. Al-Qurtubi counts three descriptions the passage gives the a'rab: disbelief and hypocrisy here; the one who treats his spending as a fine, in 9:98; and the one who believes and treats it as nearness, in 9:99. This verse's charge does not reach the third.",
+            "bn": "অর্থাৎ মরুর একজন মুমিনকে শহরের একজন মুমিনের সঙ্গে আয়াতটি মাপছে না। সা'দী তাঁর আলোচনা শেষ করেন ঠিক এ কথায়: শহর আর মরু, দুই জায়গাতেই কাফির ও মুনাফিক আছে, তবে মরুতে তা বেশি কঠিন, বেশি রূঢ়। কুরতুবী গুনে দেখান, এ অংশে আ'রাবদের তিনটি বর্ণনা এসেছে। এখানে কুফর ও নিফাক। ৯:৯৮ আয়াতে সেই লোক, যে নিজের খরচকে জরিমানা মনে করে। আর ৯:৯৯ আয়াতে সেই লোক, যে ঈমান আনে আর খরচকে নৈকট্যের উপায় মনে করে। এ আয়াতের অভিযোগ তৃতীয়জনকে ছোঁয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Distance Hardens",
+          "bn": "দূরত্ব যেভাবে মন কঠিন করে"
+        },
+        "p": [
+          {
+            "en": "Why harder? At-Tabari gives the cause in a single sentence. Allah described them so because of their jafa', the hardness of their hearts, and how seldom they saw people of good; for that reason their hearts were harder and their knowledge of the rights of Allah was less. Al-Muyassar keeps his first two causes and widens the third: their distance from knowledge and the learned, and from gatherings of admonition and remembrance.",
+            "bn": "কেন বেশি কঠিন? তাবারী কারণটা এক বাক্যে বলেন। আল্লাহ তাদের এভাবে বর্ণনা করেছেন তাদের রূঢ়তার জন্য, অন্তরের কাঠিন্যের জন্য, আর ভালো মানুষদের খুব কম দেখার জন্য। এ কারণেই তাদের অন্তর বেশি কঠিন, আর আল্লাহর হক সম্পর্কে তাদের জ্ঞান কম। মুয়াসসার প্রথম দুটি কারণ রাখেন, তৃতীয়টা আরেকটু ছড়িয়ে বলেন: জ্ঞান আর আলিমদের থেকে দূরত্ব, ওয়াজ ও জিকিরের মজলিস থেকে দূরত্ব।"
+          },
+          {
+            "en": "Al-Qurtubi sets two explanations side by side. Qatada said it is because they are farther from knowing the sunan. Others, under the words it is said, held it is because they are harder of heart, coarser of speech, rougher of nature and farther from hearing the revelation. Al-Baghawi joins the two strands: their distance from hearing the Qur'an and from knowing the sunan. Qatada's line also appears in at-Tabari, attached to the next clause: they have less knowledge of the sunan.",
+            "bn": "কুরতুবী দুটি ব্যাখ্যা পাশাপাশি রাখেন। কাতাদা বলেছেন, কারণ তারা সুন্নাহ জানা থেকে বেশি দূরে। আর 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি মত আনেন: তাদের অন্তর বেশি কঠিন, কথা বেশি রুক্ষ, স্বভাব বেশি কর্কশ, আর ওহি শোনা থেকে তারা বেশি দূরে। বাগাভী দুটো সুতো গেঁথে দেন: কুরআন শোনা আর সুন্নাহ জানা থেকে তাদের দূরত্ব। কাতাদার কথাটি তাবারীতেও আছে, তবে পরের অংশের ব্যাখ্যায়। সেখানে কাতাদা বলেন, সুন্নাহর জ্ঞান তাদের কম।"
+          },
+          {
+            "en": "As-Sa'di explains it from the other side, by what the town gives. Its people are nearer to knowing the limits of what Allah sent down, and that knowledge produces sound ideas and a will towards the good they know, which does not arise in the desert. They are gentler of nature, readier to follow the one who calls, and they sit and mix with the people of faith more. For that, he says, they are more apt for good.",
+            "bn": "সা'দী একই কথা ব্যাখ্যা করেন উল্টো দিক থেকে, শহর মানুষকে কী দেয় তা দিয়ে। শহরের লোকেরা আল্লাহর নাজিল করা সীমারেখা জানার বেশি কাছে থাকে। সেই জ্ঞান তাদের মনে সুন্দর ধারণা জন্মায়, আর যে কল্যাণ তারা জেনেছে তার দিকে ইচ্ছা জাগায়। মরুতে এমনটা হয় না। তাদের স্বভাবে কোমলতা থাকে, যে ডাকে তার কথা মানার প্রস্তুতি থাকে। ঈমানদারদের সঙ্গে তারা বসে, মেলামেশাও করে বেশি। তাঁর কথায়, এ জন্যই কল্যাণের দিকে তারা বেশি উপযুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Limits Left Unlearned",
+          "bn": "যে সীমারেখা অজানা রইল"
+        },
+        "p": [
+          {
+            "en": "Wa-ajdaru alla ya'lamu: and more fitting not to know. At-Tabari and al-Qurtubi both gloss ajdar as akhlaq, more apt; al-Baghawi adds ahra, more likely. Al-Qurtubi traces the word to jadr al-ha'it, the raising of a wall, so that to be ajdar of something is to be nearer to it and more deserving of it. Grammatically, he notes, an stands where the preposition bi was dropped, a drop allowed only with an, since it points to the future.",
+            "bn": "ওয়া আজদারু আল্লা ইয়া'লামূ: আর না জানারই তারা বেশি উপযুক্ত। তাবারী ও কুরতুবী দুজনেই আজদার-এর অর্থ করেন আখলাক, অর্থাৎ বেশি মানানসই। বাগাভী যোগ করেন আহরা, অর্থাৎ বেশি সম্ভাব্য। কুরতুবী শব্দটির শিকড় খোঁজেন জাদরুল হাইত কথায়, মানে গাঁথুনি দিয়ে দেয়াল উঁচু করা। তাই কোনো কিছুর আজদার হওয়া মানে তার বেশি কাছে থাকা, তার বেশি হকদার হওয়া। ব্যাকরণের একটা কথাও তিনি বলেন। এখানে 'বি' অব্যয়টি বাদ পড়েছে, আর তার জায়গায় আছে 'আন'। এমন বাদ দেওয়া চলে কেবল 'আন'-এর সঙ্গে, কারণ 'আন' ভবিষ্যতের দিকে ইঙ্গিত করে।"
+          },
+          {
+            "en": "What are the hudud of what Allah sent down? Qatada, in at-Tabari, says the sunan. Al-Qurtubi's first gloss is the obligations of the law; then, under it is said, he gives a second: Allah's proofs concerning His lordship and the sending of messengers, which they miss through how little they reflect. As-Sa'di names both layers together: the roots of faith and the rulings of command and prohibition. Al-Muyassar speaks of the limits of the religion and the laws and rulings Allah sent down.",
+            "bn": "আল্লাহর নাজিল করা বাণীর 'হুদূদ' বা সীমারেখা বলতে কী বোঝায়? তাবারীর বর্ণনায় কাতাদা বলেন, সুন্নাহ। কুরতুবীর প্রথম ব্যাখ্যা শরীয়তের ফরজ বিধানসমূহ। তারপর 'বলা হয়' দিয়ে তিনি দ্বিতীয় ব্যাখ্যা আনেন: রুবূবিয়্যাত আর রসূল পাঠানোর ব্যাপারে আল্লাহর প্রমাণসমূহ, যা তারা ধরতে পারে না, কারণ তারা খুব কম ভাবে। সা'দী দুটো স্তরই একসঙ্গে বলেন: ঈমানের মূলনীতি, আর আদেশ-নিষেধের বিধান। মুয়াসসার বলেন দ্বীনের সীমারেখা আর আল্লাহর নাজিল করা শরীয়ত ও বিধানের কথা।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir both bring a scene through al-A'mash from Ibrahim. A bedouin sat with Zayd ibn Suhan as he talked with his companions; Zayd's hand had been struck on the day of Nahawand. The bedouin said he liked Zayd's talk, but the hand made him uneasy. Zayd answered that it was the left. The bedouin said he did not know whether they cut off the right or the left. Zayd said Allah had spoken the truth, and recited this verse. Both give it as an illustration, not an occasion.",
+            "bn": "তাবারী ও ইবন কাসীর দুজনেই আ'মাশের সূত্রে ইবরাহীম থেকে একটি দৃশ্য আনেন। যায়দ ইবন সূহান তাঁর সঙ্গীদের সঙ্গে কথা বলছিলেন, এমন সময় এক বেদুঈন এসে তাঁর পাশে বসল। নাহাওয়ান্দের দিন যায়দের হাতে আঘাত লেগেছিল। বেদুঈন বলল, যায়দের কথা তার ভালো লাগছে, কিন্তু তাঁর হাত দেখে মনে খটকা লাগছে। যায়দ জানালেন, ওটা বাম হাত। বেদুঈন বলল, সে জানে না তারা ডান হাত কাটে না বাম হাত। তখন যায়দ বললেন, আল্লাহ সত্য বলেছেন, তারপর এ আয়াত পড়লেন। দুজনেই এটি আনেন দৃষ্টান্ত হিসেবে, নাজিলের উপলক্ষ হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Brought Under the Verse",
+          "bn": "আয়াতের আলোচনায় আনা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir next brings a saying through Imam Ahmad from Ibn 'Abbas, also recorded, he notes, by Abu Dawud, at-Tirmidhi and an-Nasa'i. In an-Nasa'i's Sunan (4309) it reads: \"Whoever lives in the desert, he becomes hard-hearted, and whoever follows game becomes preoccupied with it (and neglectful toward other duties), and whoever follows the ruler will put himself through trial.\" An-Nasa'i gives it no grading of his own. At-Tirmidhi (2256) calls it hasan gharib and says he knows it only through ath-Thawri. It is a general saying, not reported about this verse.",
+            "bn": "এরপর ইবন কাসীর একটি বাণী আনেন, ইমাম আহমাদের সূত্রে, ইবন আব্বাস (রাঃ) থেকে। তিনি জানান, আবূ দাঊদ, তিরমিযী ও নাসাঈও এটি বর্ণনা করেছেন। নাসাঈর সুনানে (৪৩০৯) এর ভাষা এমন: \"যে মরুভূমিতে বাস করে, সে কঠিন হৃদয়ের হয়ে যায়; যে শিকারের পেছনে ছোটে, সে তাতেই মগ্ন হয়ে (অন্য দায়িত্বে) উদাসীন হয়; আর যে শাসকের পিছু নেয়, সে নিজেকে ফিতনায় ফেলে।\" (আমাদের অনুবাদ) নাসাঈ নিজে এর কোনো মান উল্লেখ করেননি। তিরমিযী (২২৫৬) একে বলেছেন হাসান গরীব, আর জানিয়েছেন, সাওরীর সূত্র ছাড়া তিনি এটি চেনেন না। এটি একটি সাধারণ বাণী, এ আয়াত প্রসঙ্গে বর্ণিত নয়।"
+          },
+          {
+            "en": "Ibn Kathir adds a report from Sahih Muslim (2317), also general and not about this verse: \"'A'isha (Allah be pleased with her) reported that there came a few desert Arabs to Allah's Messenger (ﷺ) and said: Do you kiss your children? He said: Yes. Thereupon they said: By Allah but we do not kiss our children. Thereupon Allah's Messenger (ﷺ) said: Then what can I do if Allah has deprived you of mercy? Ibn Numair said: (We has deprived) your heart of mercy.\" The hardness it names sits in a heart.",
+            "bn": "ইবন কাসীর সহীহ মুসলিম (২৩১৭) থেকে একটি বর্ণনা যোগ করেন। এটিও সাধারণ, এ আয়াত নিয়ে নয়। আয়িশা (রাঃ) বলেন, কয়েকজন বেদুঈন রসূলুল্লাহ ﷺ-এর কাছে এসে জিজ্ঞেস করল, আপনারা কি আপনাদের শিশুদের চুমু খান? উত্তর এল, হ্যাঁ। তারা বলল, কিন্তু আল্লাহর কসম, আমরা চুমু খাই না। তখন রসূলুল্লাহ ﷺ বললেন, \"আল্লাহ যদি তোমাদের থেকে রহমত তুলে নিয়ে থাকেন, তাহলে আমার কী করার আছে?\" (আমাদের অনুবাদ) ইবন নুমাইরের বর্ণনায় আছে: \"তোমার অন্তর থেকে রহমত।\" (আমাদের অনুবাদ) যে কাঠিন্যের কথা এখানে, তার জায়গা অন্তর।"
+          },
+          {
+            "en": "Ibn Kathir also relays, naming no collection and no grading, a report about a bedouin's gift and whose gifts the Prophet ﷺ would accept; it is mentioned here only. His own conclusion: because harshness and roughness were found among the people of the desert, Allah sent no messenger from among them, only from the people of towns, citing 12:109. None of the tafsirs read for this verse ties a sound hadith to it as the occasion of its revelation.",
+            "bn": "ইবন কাসীর আরেকটি বর্ণনাও আনেন, কোনো হাদীসগ্রন্থের নাম বা মান উল্লেখ না করে। বিষয় এক বেদুঈনের উপহার, আর নবী ﷺ কাদের উপহার গ্রহণ করবেন সে কথা। এখানে শুধু তার উল্লেখটুকুই থাকল। ইবন কাসীরের নিজের সিদ্ধান্ত হলো, মরুবাসীদের মধ্যে কর্কশতা আর রূঢ়তা ছিল বলে আল্লাহ তাদের মধ্য থেকে কোনো রসূল পাঠাননি। রসূলরা এসেছেন জনপদের মানুষদের মধ্য থেকে, আর এ কথার পক্ষে তিনি ১২:১০৯ আয়াত উল্লেখ করেন। এ আয়াতের জন্য পড়া কোনো তাফসীরই একে নাজিলের উপলক্ষ হিসেবে কোনো সহীহ হাদীসের সঙ্গে যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Rulings, Two Sides",
+          "bn": "তিন বিধান, দুই পক্ষ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi derives three rulings from the shortfall the verse shows. First, they have no right in fay' and ghanima. He cites Sahih Muslim (1731) from Buraydah, where the Prophet ﷺ instructs a commander about people who accept Islam but will not move to the abode of the muhajirun: \"If they refuse to migrate, tell them that they will have the status of Bedouin Muslims and will be subjected to the Commands of Allah like other Muslims, but they will not get any share from the spoils of war or Fai' except when they actually fight with the Muslims (against the disbelievers).\"",
+            "bn": "কুরতুবীর যুক্তি, আয়াত যেহেতু তাদের ঘাটতি দেখিয়েছে, তাই এ থেকে তিনটি বিধান আসে। প্রথমটি হলো, ফাই ও গনীমতে তাদের কোনো হক নেই। তিনি সহীহ মুসলিম (১৭৩১) থেকে বুরাইদা (রাঃ)-এর বর্ণনা আনেন। সেখানে নবী ﷺ এক সেনাপতিকে নির্দেশ দিচ্ছেন এমন লোকদের ব্যাপারে, যারা ইসলাম গ্রহণ করে কিন্তু মুহাজিরদের এলাকায় চলে আসতে রাজি নয়: \"তারা যদি হিজরত করতে অস্বীকার করে, তবে তাদের জানিয়ে দাও, তারা মুসলিম বেদুঈনদের মতো হবে। মুমিনদের উপর আল্লাহর যে বিধান চলে, তাদের উপরও তা-ই চলবে। কিন্তু মুসলিমদের সঙ্গে জিহাদ না করলে গনীমত ও ফাইয়ে তাদের কোনো অংশ থাকবে না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The second ruling is that the testimony of desert people against townsfolk is set aside, for the suspicion it carries. Abu Hanifa allowed it, on the ground that not every suspicion is weighed and all Muslims are upright in his view. Ash-Shafi'i allowed it when the witness is upright and approved, and al-Qurtubi calls that the correct view. His reasoning returns to the three descriptions: to reject the testimony of the believer of 9:99 would be to class him with the other two, and that, he says, is false.",
+            "bn": "দ্বিতীয় বিধান হলো, শহরবাসীর বিরুদ্ধে মরুবাসীর সাক্ষ্য বাদ যাবে, কারণ তাতে সন্দেহের সুযোগ থাকে। আবূ হানীফা এ সাক্ষ্য বৈধ বলেছেন। তাঁর যুক্তি, প্রতিটি সন্দেহ বিবেচনায় আসে না, আর তাঁর মতে সব মুসলিমই ন্যায়পরায়ণ। শাফিঈ বৈধ বলেছেন, যদি সাক্ষী ন্যায়পরায়ণ ও গ্রহণযোগ্য হয়। কুরতুবী এটাকেই সঠিক বলেন। তাঁর যুক্তি আবার সেই তিনটি বর্ণনায় ফিরে যায়। ৯:৯৯ আয়াতের মুমিনের সাক্ষ্য বাতিল করা মানে তাকে বাকি দুই দলের কাতারে ফেলা, আর তাঁর ভাষায়, সেটা বাতিল কথা।"
+          },
+          {
+            "en": "The third is that their leading townspeople in prayer is barred, for their ignorance of the sunna and their neglect of the Friday prayer. Abu Mijlaz disliked a bedouin leading the prayer, and Malik said he should not lead even if he is the best reciter among them. Sufyan ath-Thawri, ash-Shafi'i, Ishaq and the jurists of ra'y held that prayer behind a bedouin is valid, and Ibn al-Mundhir chose that view when he keeps the limits of the prayer. Al-Qurtubi records both sides and leaves them standing.",
+            "bn": "তৃতীয় বিধান হলো, শহরবাসীদের নামাজে তাদের ইমামতি নিষেধ, কারণ তারা সুন্নাহ জানে না আর জুমআ ছেড়ে দেয়। আবূ মিজলায বেদুঈনের ইমামতি অপছন্দ করতেন। মালিক বলেছেন, সে ইমামতি করবে না, যদিও সে-ই সবচেয়ে ভালো কারী হয়। সুফইয়ান সাওরী, শাফিঈ, ইসহাক আর রায়-পন্থী ফকীহরা বলেছেন, বেদুঈনের পেছনে নামাজ জায়েজ। ইবনুল মুনযির এ মতটি বেছে নিয়েছেন, শর্ত হলো সে নামাজের নিয়মকানুন ঠিকঠাক পালন করবে। এ বিষয়ে কুরতুবী দুই পক্ষের মতই লিখে রাখেন, কোনোটিকে বাদ দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing Whom, Wise in What",
+          "bn": "কাকে জানেন, কিসে প্রজ্ঞা"
+        },
+        "p": [
+          {
+            "en": "Wallahu 'alimun hakim. At-Tabari reads both names against what came before: Allah knows who learns the limits He sent down to His Messenger, and who among His creation is hypocrite or disbeliever; none is hidden from Him. He is Wise in managing them and in His forbearance from punishing them, though He knows their secrets and how they deceive His friends. Al-Baghawi is brief: Knowing what is in His creatures' hearts, Wise in the obligations He laid down.",
+            "bn": "ওয়াল্লাহু আলীমুন হাকীম। তাবারী দুটি নামই আগের কথার সঙ্গে মিলিয়ে পড়েন। কে তাঁর রসূলের উপর নাজিল করা সীমারেখা জানে, আর তাঁর সৃষ্টির মধ্যে কে মুনাফিক, কে কাফির, আল্লাহ সবই জানেন। তাদের কেউ তাঁর কাছে গোপন নয়। আর তিনি প্রজ্ঞাময় তাদের পরিচালনায়, আর শাস্তি না দিয়ে তাদের প্রতি সহনশীলতায়। অথচ তাদের গোপন কথা আর তাঁর বন্ধুদের সঙ্গে তাদের প্রতারণা, সবই তিনি জানেন। বাগাভী সংক্ষেপে বলেন: সৃষ্টির অন্তরে যা আছে তা তিনি জানেন, আর যে ফরজ বিধান দিয়েছেন তাতে তিনি প্রজ্ঞাময়।"
+          },
+          {
+            "en": "Ibn Kathir reads the pair differently. Allah is Knowing of who deserves to be taught faith and knowledge, and Wise in how He has divided among His servants knowledge and ignorance, faith, disbelief and hypocrisy; He is not asked about what He does, because of His knowledge and wisdom. Al-Muyassar keeps it general: Knowing the state of all of them, Wise in governing the affairs of His servants. At-Tabari's reading stresses forbearance with what is hidden; Ibn Kathir's stresses the dividing of knowledge itself.",
+            "bn": "ইবন কাসীর জোড়াটি পড়েন অন্যভাবে। ঈমান আর জ্ঞান শেখানোর উপযুক্ত কে, আল্লাহ তা জানেন। আর বান্দাদের মধ্যে জ্ঞান ও অজ্ঞতা, ঈমান, কুফর ও নিফাক তিনি যেভাবে বণ্টন করেছেন, তাতে তিনি প্রজ্ঞাময়। তাঁর জ্ঞান ও প্রজ্ঞার কারণেই তিনি যা করেন তার জন্য তাঁকে প্রশ্ন করা হয় না। মুয়াসসার কথাটা সাধারণভাবে রাখেন: তাদের সবার অবস্থা তিনি জানেন, আর বান্দাদের বিষয় পরিচালনায় তিনি প্রজ্ঞাময়। তাবারীর পাঠে জোর পড়ে গোপন বিষয়ে সহনশীলতার উপর। ইবন কাসীরের পাঠে জোর পড়ে জ্ঞানের বণ্টনের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Distance, Not Descent",
+          "bn": "দূরত্বের কথা, বংশের নয়"
+        },
+        "p": [
+          {
+            "en": "9:101 places hypocrites among the desert dwellers around Madinah and also among the people of Madinah itself. 48:11 speaks of the bedouins who stayed behind, and 49:14 of bedouins who said they believed. And 9:99, two verses on, speaks of desert dwellers whose spending is a means of nearness to Allah. Read together, the passage will not let one word stand for a whole people. Hypocrisy is found in the city too, and faith is found in the desert.",
+            "bn": "৯:১০১ আয়াত মুনাফিক দেখায় মদীনার আশপাশের বেদুঈনদের মধ্যে, আবার মদীনাবাসীদের মধ্যেও। ৪৮:১১ আয়াতে আছে পেছনে থেকে যাওয়া বেদুঈনদের কথা, আর ৪৯:১৪ আয়াতে সেই বেদুঈনদের কথা, যারা বলেছিল, আমরা ঈমান এনেছি। আর দুই আয়াত পরে ৯:৯৯ আয়াতে আছে এমন মরুবাসীর কথা, যাদের খরচ আল্লাহর নৈকট্যের উপায়। সব মিলিয়ে পড়লে এ অংশ একটি শব্দকে গোটা জনগোষ্ঠীর নাম হতে দেয় না। নিফাক শহরেও আছে, ঈমান মরুতেও আছে।"
+          },
+          {
+            "en": "So it must be said plainly. The verse describes the disbelievers and hypocrites among the desert dwellers of that time, and its comparison, as the commentators frame it, is with the disbelievers and hypocrites of the towns. It is not a verdict on any people, tribe or ethnicity, nor on village and rural people today, and it licenses nothing against any living person or community. The causes the commentators name are roughness, hard hearts, and distance from knowledge and from people of good. None of them is a matter of birth.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে সে সময়ের মরুবাসীদের মধ্যকার কাফির ও মুনাফিকদের। আর তাফসীরকারদের ব্যাখ্যায় তাদের তুলনা শহরের কাফির ও মুনাফিকদের সঙ্গে। আজকের কোনো জাতি, গোত্র বা জনগোষ্ঠীর উপর, কিংবা গ্রাম ও পল্লীর মানুষের উপর এটি কোনো রায় নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। তাফসীরকারেরা যে কারণগুলোর কথা বলেন তা হলো রূঢ়তা, কঠিন অন্তর, আর জ্ঞান ও ভালো মানুষ থেকে দূরত্ব। এর কোনোটিই জন্মের ব্যাপার নয়।"
+          },
+          {
+            "en": "That turns the verse towards the reader. Distance from those who teach, from gatherings where revelation is recited, and from the company of believers can be kept in a city as easily as in a desert. As-Sa'di's account of the town is an account of what nearness does: knowledge brings sound ideas and a will for good, and sitting with the people of faith softens. The verse leaves a question: where does my own week place me: within hearing of what was sent down, or out of its range?",
+            "bn": "এভাবে আয়াতটি পাঠকের দিকে ঘুরে দাঁড়ায়। যারা শেখান তাঁদের থেকে, যেখানে ওহি তিলাওয়াত হয় সেই মজলিস থেকে, মুমিনদের সঙ্গ থেকে দূরে থাকা মরুভূমিতে যেমন সম্ভব, শহরেও তেমনি সম্ভব। শহর নিয়ে সা'দীর বর্ণনা আসলে নৈকট্যের ফলের বর্ণনা। জ্ঞান সুন্দর ধারণা আর কল্যাণের ইচ্ছা জাগায়, ঈমানদারদের সঙ্গে বসা মনকে নরম করে। আয়াত যে প্রশ্নটা রেখে যায় তা হলো, আমার সপ্তাহ আমাকে কোথায় রাখছে? আল্লাহর নাজিল করা বাণী যেখানে কানে পৌঁছায় সেখানে, নাকি তার নাগাল থেকে অনেক দূরে?"
+          }
+        ]
+      }
+    ]
+  },
   "9:99": {
     "sections": [
       {
