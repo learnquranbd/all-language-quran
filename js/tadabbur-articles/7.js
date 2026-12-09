@@ -931,6 +931,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words in Answer",
+          "bn": "চার শব্দে উত্তর"
+        },
+        "p": [
+          {
+            "en": "7:13 ends with a command and a verdict: get out, for you are among the debased. 7:14 is what Iblis says next, and it is not a plea for pardon: reprieve me until the Day they are raised. 7:15 is the answer, and in Arabic it runs to four words: qala innaka mina l-munzarin, He said: indeed, you are among those reprieved. Nothing in it praises him, nothing withdraws the verdict of 7:13, and nothing in it yet says how long the reprieve will last.",
+            "bn": "৭:১৩ আয়াত শেষ হয় একটি হুকুম আর একটি রায় দিয়ে: বেরিয়ে যা, তুই অধমদের একজন। ৭:১৪ আয়াতে ইবলিস এর পরে যা বলে, তা ক্ষমার আবেদন নয়। সে বলে, যেদিন তাদের উঠানো হবে সেদিন পর্যন্ত আমাকে অবকাশ দাও। ৭:১৫ আয়াত তার জবাব, আরবিতে মাত্র চারটি শব্দ: কালা ইন্নাকা মিনাল মুনযারীন, তিনি বললেন, নিশ্চয়ই তুই অবকাশপ্রাপ্তদের অন্তর্ভুক্ত। এতে তার কোনো প্রশংসা নেই, ৭:১৩ আয়াতের রায়ও ফিরিয়ে নেওয়া হয়নি। অবকাশ কতদিনের, সে কথাও এখানে বলা নেই।"
+          },
+          {
+            "en": "The brevity is the first thing to notice. The request named a day; the answer names a group. The verses that follow show what he did with the answer the moment he had it: 7:16 and 7:17 are his vow, and 7:18 sends him out reproached and expelled. This article stays with the four words and the questions the commentators put to them: how long, among whom, why at all, and what the grant does not mean.",
+            "bn": "প্রথমে চোখে পড়ে জবাবের সংক্ষিপ্ততা। চাওয়ার মধ্যে ছিল একটা দিনের নাম, আর জবাবে এল একটা দলের নাম। জবাব হাতে পেয়েই সে কী করল, পরের আয়াতগুলো তা দেখায়। ৭:১৬ ও ৭:১৭ আয়াতে তার প্রতিজ্ঞা, আর ৭:১৮ আয়াতে তাকে ধিকৃত ও বিতাড়িত করে বের করে দেওয়া হয়। এ লেখা ওই চারটি শব্দের কাছেই থাকবে, আর তাফসীরকারেরা সেগুলো নিয়ে যে প্রশ্ন তুলেছেন সেগুলোর কাছে: কতদিন, কাদের সঙ্গে, কেন, আর এই মঞ্জুরির অর্থ কী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Anzirni and Its Answer",
+          "bn": "আনযিরনী, আর তার উত্তর"
+        },
+        "p": [
+          {
+            "en": "Request and reply come from one root, n-z-r, in its sense of waiting and putting off. At-Tabari glosses Iblis's anzirni with a string of near-synonyms: delay me, give me a term, extend my appointed time, and do not make me die, until the Day creation is raised. Al-Baghawi glosses al-munzarin with one word, al-mu'akhkharin, those whose end is put back. Because the two words share a root, the reply sounds at first like a plain yes to everything Iblis asked.",
+            "bn": "চাওয়া আর জবাব, দুটোই একই ধাতু ন-য-র থেকে, যার এক অর্থ অপেক্ষা করানো, পিছিয়ে দেওয়া। ইবলিসের আনযিরনী শব্দটি তাবারী কয়েকটি কাছাকাছি শব্দে খুলে বলেন: আমাকে পিছিয়ে দাও, আমাকে মেয়াদ দাও, আমার নির্ধারিত সময় বাড়িয়ে দাও, আর সৃষ্টিকে যেদিন উঠানো হবে সেদিন পর্যন্ত আমাকে মৃত্যু দিয়ো না। বাগাভী আল-মুনযারীন বোঝান এক শব্দে, আল-মুআখখারীন, যাদের শেষ পিছিয়ে দেওয়া হয়েছে। দুই শব্দের ধাতু এক বলে প্রথম শুনতে মনে হয়, ইবলিস যা যা চেয়েছিল সবকিছুতেই সোজা হ্যাঁ বলা হলো।"
+          },
+          {
+            "en": "Al-Muyassar, the plainest of the commentaries, turns the four words into a sentence of decree: you are among those for whom I have written a deferral of their term until the first blowing of the horn, when all creation dies. Its paraphrase already carries a date, and the date is not the one Iblis named. That gap is the main question the verse raises, and it is taken up below.",
+            "bn": "মুয়াসসার সবচেয়ে সহজ ভাষার তাফসীর। চারটি শব্দকে এ তাফসীর তাকদীরের এক বাক্যে রূপ দেয়: তুই তাদের একজন, যাদের মেয়াদ আমি পিছিয়ে লিখে রেখেছি শিঙায় প্রথম ফুঁক পর্যন্ত, যখন সব সৃষ্টি মারা যাবে। খেয়াল করুন, এই ব্যাখ্যার ভেতরেই একটা দিন বসানো আছে, আর সেটা ইবলিসের বলা দিন নয়। এই ফাঁকটাই আয়াতের প্রধান প্রশ্ন, সামনে সে আলোচনা আসছে।"
+          },
+          {
+            "en": "Al-Qurtubi notices a smaller puzzle in the request itself. Iblis says until the Day they are raised, yet no one has been mentioned whom they could refer to. His answer is that the story concerns Adam (AS) and his offspring, so the context shows that they are the ones who will be raised. The pronoun points at the children of Adam, who are in his sentence before he says a word about his plans for them.",
+            "bn": "চাওয়াটার ভেতরেই কুরতুবী আরেকটা ছোট ধাঁধা লক্ষ করেন। ইবলিস বলে, যেদিন তাদের উঠানো হবে। অথচ 'তাদের' বলতে কাদের বোঝাবে, এমন কারও কথা আগে আসেনি। কুরতুবীর জবাব, কাহিনিটা আদম (আঃ) আর তাঁর সন্তানদের নিয়ে। প্রসঙ্গই বলে দেয়, উঠানো হবে তাদেরকেই। তাহলে সর্বনামটা আদমের সন্তানদের দিকেই ইঙ্গিত করছে। তাদের নিয়ে নিজের পরিকল্পনার কথা মুখে আনার আগেই তারা ইবলিসের বাক্যে ঢুকে পড়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Else Is Reprieved?",
+          "bn": "অবকাশ পায় আর কারা?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari raises an objection against the wording itself. Among those reprieved implies a group: is anyone besides Iblis reprieved until that Day, so that he can be told he is one of them? His answer is yes. Every creature whose soul Allah has not taken before that Day, those on whom the Hour arrives, are reprieved by their own terms until it. So Iblis was told, in at-Tabari's words, that he is among those whom Allah will not cause to die until that Day.",
+            "bn": "তাবারী শব্দগঠন নিয়েই একটা আপত্তি তোলেন। 'অবকাশপ্রাপ্তদের অন্তর্ভুক্ত' কথাটা একটা দল বোঝায়। তাহলে ইবলিস ছাড়া আর কেউ কি সেদিন পর্যন্ত অবকাশ পেয়েছে, যাতে তাকে বলা যায়, তুইও তাদের একজন? তাবারীর উত্তর, হ্যাঁ। সেদিনের আগে যাদের রূহ আল্লাহ কবজ করেননি, যাদের উপর কিয়ামত এসে পড়বে, নিজ নিজ মেয়াদের হিসাবে তারাও সেদিন পর্যন্ত অবকাশপ্রাপ্ত। তাই তাবারীর ভাষায়, ইবলিসকে বলা হয়েছিল: তুই তাদের একজন, যাদের আল্লাহ সেদিনের আগে মৃত্যু দেবেন না।"
+          },
+          {
+            "en": "The point is small and exact, and explains the word min, among. Iblis was not given a rank unique in kind. He was placed in a group whose only shared feature is that its members are still alive when the end begins. At-Tabari adds a point about what this verse alone can prove: had Allah deferred him one day, or less, or more, he would already count among the reprieved and the promise would be kept. The length has to come from elsewhere.",
+            "bn": "কথাটা ছোট, কিন্তু নিখুঁত। মিন, অর্থাৎ 'অন্তর্ভুক্ত', ছোট্ট এই শব্দটার ব্যাখ্যা এতেই মেলে। ইবলিসকে আলাদা জাতের কোনো মর্যাদা দেওয়া হয়নি। তাকে রাখা হয়েছে এমন এক দলে, যাদের মধ্যে মিল কেবল এটুকু: শেষের শুরুতেও তারা বেঁচে থাকবে। তাবারী আরও বলেন, শুধু এ আয়াত থেকে মেয়াদ প্রমাণ হয় না। আল্লাহ যদি তাকে একদিন, বা তার কম বা বেশি সময় দিতেন, তাতেও সে অবকাশপ্রাপ্তদের একজন হয়ে যেত, আর ওয়াদাও পূরণ হতো। মেয়াদের দৈর্ঘ্য তাই জানতে হবে অন্য জায়গা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day of the Known Time",
+          "bn": "নির্ধারিত সময়ের দিন"
+        },
+        "p": [
+          {
+            "en": "It does come from elsewhere. In 15:36 to 15:38 and 38:79 to 38:81 the same exchange is told again, and there the answer adds a phrase: until the Day of the known time, ila yawmi l-waqti l-ma'lum. At-Tabari says that without that other verse this one would give no evidence of the term; with it, the time is known. His reading of the whole runs: Iblis said, delay me until the Day creation is raised, and Allah said, you are reprieved until the Day the horn is blown and all in the heavens and the earth swoon, except whom Allah wills.",
+            "bn": "অন্য জায়গাতেই তা পাওয়া যায়। ১৫:৩৬ থেকে ১৫:৩৮ এবং ৩৮:৭৯ থেকে ৩৮:৮১ আয়াতে একই কথোপকথন আবার এসেছে, আর সেখানে জবাবে একটা অংশ বাড়তি: ইলা ইয়াওমিল ওয়াকতিল মা'লূম, নির্ধারিত সময়ের দিন পর্যন্ত। তাবারী বলেন, ওই আয়াত না থাকলে এ আয়াত থেকে মেয়াদের কোনো প্রমাণ মিলত না, ওটার কারণেই সময়টা জানা গেল। পুরো কথোপকথন তিনি এভাবে বোঝেন: ইবলিস বলল, সৃষ্টিকে যেদিন উঠানো হবে সেদিন পর্যন্ত আমাকে পিছিয়ে দাও। আল্লাহ বললেন, তুই অবকাশ পেলি সেদিন পর্যন্ত, যেদিন শিঙায় ফুঁক দেওয়া হবে আর আসমান-জমিনের সবাই বেহুঁশ হয়ে পড়বে, আল্লাহ যাদের চান তারা ছাড়া।"
+          },
+          {
+            "en": "He supports this with a report from as-Suddi, number 14360 in his commentary, through Musa ibn Harun. As-Suddi quotes the request and the answer and says: He did not reprieve him until the Day of raising, but reprieved him until the Day of the known time, which is the Day the horn is blown the first blowing, and all in the heavens and the earth swoon and die. Al-Baghawi and al-Muyassar also name the first blowing, and al-Baghawi points to 15:38 as the place where the term is made plain.",
+            "bn": "এর সমর্থনে তিনি সুদ্দীর একটি বর্ণনা আনেন, তাঁর তাফসীরে যার নম্বর ১৪৩৬০, মূসা ইবন হারূনের সূত্রে। সুদ্দী চাওয়া আর জবাব দুটোই উদ্ধৃত করে বলেন: তিনি তাকে পুনরুত্থানের দিন পর্যন্ত অবকাশ দেননি। অবকাশ দিয়েছেন নির্ধারিত সময়ের দিন পর্যন্ত। সেটা হলো শিঙায় প্রথম ফুঁকের দিন, যখন আসমান-জমিনের সবাই বেহুঁশ হয়ে মারা যাবে। বাগাভী আর মুয়াসসারও প্রথম ফুঁকের কথাই বলেন। বাগাভী দেখিয়ে দেন, মেয়াদটা স্পষ্ট করা হয়েছে ১৫:৩৮ আয়াতে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same reading from Ibn Abbas, as-Suddi and others: he was reprieved until the first blowing, when all creatures die. Then he adds what that implies about the request. Iblis had asked to be reprieved until the second blowing, when people stand before the Lord of the worlds, and Allah refused him that. On this reading the reply of 7:15 is a grant that sounds complete and is not. He gets his time, but not the day he named, and the death he asked to be spared still reaches him.",
+            "bn": "কুরতুবীও ইবন আব্বাস (রাঃ), সুদ্দী এবং আরও কয়েকজনের সূত্রে একই কথা আনেন: তাকে অবকাশ দেওয়া হয়েছে প্রথম ফুঁক পর্যন্ত, যখন সব সৃষ্টি মারা যাবে। তারপর তিনি চাওয়াটার ব্যাপারে এর অর্থ খুলে বলেন। ইবলিস চেয়েছিল দ্বিতীয় ফুঁক পর্যন্ত অবকাশ, যখন মানুষ রাব্বুল আলামীনের সামনে দাঁড়াবে। আল্লাহ তা দিতে অস্বীকার করলেন। এই পাঠে ৭:১৫ আয়াতের জবাব শুনতে পূর্ণ মঞ্জুরি মনে হলেও আসলে পূর্ণ নয়। সময় সে পেল, কিন্তু নিজের বলা দিনটা পেল না। আর যে মৃত্যু থেকে রেহাই চেয়েছিল, তা তাকে ঠিকই ধরবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Days, or One Long Day",
+          "bn": "দুই দিন, নাকি এক দীর্ঘ দিন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sets out the same view and quotes as-Suddi's report from at-Tabari. It reads the result as a prayer answered, though not completely: Iblis asked for a respite until the Day of Resurrection and was given one until a time kept in Allah's knowledge. It finds the reason in 55:26 and 55:27: all on the earth will perish and the Face of your Lord remains. Had Iblis been kept alive through that moment the promise would not hold, so he dies with the rest of creation and is raised when all others are raised.",
+            "bn": "মাআরিফুল কুরআনও একই মত তুলে ধরে, আর তাবারী থেকে সুদ্দীর বর্ণনাটি উদ্ধৃত করে। তার পাঠে দোয়া কবুল হয়েছে, তবে পুরোপুরি নয়। ইবলিস চেয়েছিল কিয়ামতের দিন পর্যন্ত অবকাশ, পেল এমন এক সময় পর্যন্ত, যা আল্লাহর জ্ঞানে সংরক্ষিত। কারণটা মাআরিফুল কুরআন খুঁজে পায় ৫৫:২৬ ও ৫৫:২৭ আয়াতে: পৃথিবীর উপর যা আছে সবই ধ্বংস হবে, আর থেকে যাবে আপনার রবের চেহারা। ওই মুহূর্ত পার হয়েও ইবলিস বেঁচে থাকলে সে ওয়াদা টিকত না। তাই বাকি সৃষ্টির সঙ্গে সেও মরবে, আর সবাইকে যখন উঠানো হবে, তাকেও তখন উঠানো হবে।"
+          },
+          {
+            "en": "Then Ma'arif cites Maulana Ashraf Ali Thanawi's Bayan al-Qur'an and adds a different way of seeing the two names. From the first blowing of the horn until people enter Paradise or Hell is one long day, with different things happening at different times within it. Such a day can be called after any of its events: the day of the horn, the day of perishing, the day of raising, the day of recompense. Seen that way, the day Iblis named and the day he was given need not be two separate dates.",
+            "bn": "এরপর মাআরিফুল কুরআন মাওলানা আশরাফ আলী থানভীর বায়ানুল কুরআন থেকে দুই নামকে দেখার আরেকটা পথ দেখায়। শিঙায় প্রথম ফুঁক থেকে জান্নাত বা জাহান্নামে প্রবেশ পর্যন্ত পুরোটা একটা দীর্ঘ দিন। তার ভেতরে ভিন্ন ভিন্ন সময়ে ভিন্ন ভিন্ন ঘটনা ঘটবে। এমন দিনকে তার যেকোনো ঘটনার নামে ডাকা যায়: শিঙার দিন, ধ্বংসের দিন, পুনরুত্থানের দিন, প্রতিদানের দিন। এভাবে দেখলে ইবলিস যে দিনের নাম নিয়েছিল আর যে দিন পর্যন্ত সে সময় পেল, দুটো আলাদা তারিখ হওয়া জরুরি নয়।"
+          },
+          {
+            "en": "So the commentators leave two readings. In one, the days are distinct and the request was answered with a change. In the other, the two names may belong to one long day seen from different points within it. This article does not try to settle it. What both readings keep is the plainer fact underneath: the time was granted, and it ends at a point Allah fixed, not at a point Iblis chose for himself.",
+            "bn": "তাহলে তাফসীরকারদের কাছ থেকে দুটো পাঠ পাওয়া গেল। একটিতে দিন দুটো আলাদা, আর চাওয়াটা কবুল হয়েছে বদল করে। অন্যটিতে দুই নাম হয়তো একই দীর্ঘ দিনের, ভেতরের ভিন্ন ভিন্ন জায়গা থেকে দেখা। এ লেখা বিষয়টার মীমাংসা করতে যাবে না। তবে নিচের সোজা সত্যটা দুই পাঠেই টিকে থাকে: সময় দেওয়া হয়েছে, আর তা শেষ হবে আল্লাহর ঠিক করা জায়গায়, ইবলিসের পছন্দের জায়গায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Time Was Given",
+          "bn": "সময়টা কেন দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Why grant the request at all? Ibn Kathir answers in a sentence: Allah answered him in what he asked because of the wisdom, will and decree He has in it, which cannot be opposed or blocked; none can reverse His judgment, and He is swift in reckoning. The abridged English Ibn Kathir, which quotes the parallel in 15:36 and 15:37, says the same in its own words. Notice where the sentence ends. It ends on reckoning, not on favour.",
+            "bn": "চাওয়াটা মঞ্জুর করা হলো কেন? ইবন কাসীর এক বাক্যে জবাব দেন: তিনি তার চাওয়া পূরণ করলেন, কারণ এতে তাঁর হিকমত, ইচ্ছা আর ফয়সালা আছে, যার বিরোধিতা করা যায় না, যাকে ঠেকানোও যায় না। তাঁর হুকুম কেউ উল্টাতে পারে না, আর তিনি দ্রুত হিসাব গ্রহণকারী। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১৫:৩৬ ও ১৫:৩৭ আয়াতের সমান্তরাল উদ্ধৃত করে নিজের ভাষায় একই কথা বলে। খেয়াল করুন বাক্যটা কোথায় গিয়ে থামে। থামে হিসাবের কথায়, অনুগ্রহের কথায় নয়।"
+          },
+          {
+            "en": "As-Sa'di names the wisdom more exactly. Since Allah's wisdom required that His servants be tried and tested, so that the truthful would be told apart from the liar, and those who obey Him from those who obey His enemy, He answered Iblis's request. In this reading the reprieve is not mainly about Iblis at all. It is about the people who will meet him on the road, and about what they choose when they do.",
+            "bn": "সা'দী হিকমতটা আরও স্পষ্ট করে বলেন। আল্লাহর হিকমতের দাবি ছিল বান্দাদের পরীক্ষা করা, যাতে সত্যবাদী আর মিথ্যাবাদী আলাদা হয়ে যায়, আর আলাদা হয়ে যায় কে তাঁর আনুগত্য করে আর কে তাঁর শত্রুর। সে কারণেই তিনি ইবলিসের চাওয়া পূরণ করলেন। এই পাঠে অবকাশটা মূলত ইবলিসকে নিয়ে নয়। এটা সেই মানুষদের নিয়ে, পথে যাদের সঙ্গে তার দেখা হবে, আর দেখা হলে তারা কোন পথ বেছে নেয়।"
+          },
+          {
+            "en": "The two explanations sit together without strain. One rests the grant on a decree that nothing resists, ending in a swift reckoning. The other says what the decree serves: a test in which each person's loyalty comes into the open. Neither treats the time as a gift to Iblis for his own sake. Both make it the setting of a trial for others, with a close already fixed and a reckoning waiting at that close.",
+            "bn": "দুই ব্যাখ্যা পাশাপাশি বসে কোনো টানাপোড়েন ছাড়াই। একটি বলে, মঞ্জুরি এসেছে এমন ফয়সালা থেকে যাকে কিছুই ঠেকাতে পারে না, আর যার শেষে আছে দ্রুত হিসাব। অন্যটি বলে, সেই ফয়সালা কোন কাজে লাগে: এমন এক পরীক্ষায়, যেখানে প্রত্যেকের আনুগত্য খোলাখুলি প্রকাশ পায়। কেউই সময়টাকে ইবলিসের জন্য তার নিজের খাতিরে উপহার বলে দেখে না। দুজনের কাছেই এটা অন্যদের পরীক্ষার ময়দান, যার সমাপ্তি আগেই ঠিক করা, আর সমাপ্তিতে অপেক্ষা করছে হিসাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered Is Not Approved",
+          "bn": "কবুল মানেই সন্তুষ্টি নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a further question from the verse. 13:14 says that the call of the disbelievers is only in error, and it is often taken to mean that a disbeliever's prayer is never answered. Yet here the foremost disbeliever asked and was given. Ma'arif's answer is that in this world even a disbeliever's prayer may be answered, and that 13:14 concerns the Hereafter, where it will not be. That reading of 13:14 is Ma'arif's; the verse is cited here only for the question it raises.",
+            "bn": "মাআরিফুল কুরআন এ আয়াত থেকে আরেকটা প্রশ্ন তোলে। ১৩:১৪ আয়াত বলে, কাফিরদের ডাক কেবল বিফলেই যায়। সাধারণত এর অর্থ ধরা হয়, কাফিরের দোয়া কখনো কবুল হয় না। অথচ এখানে সবচেয়ে বড় কাফির চাইল, আর পেয়েও গেল। মাআরিফুল কুরআনের জবাব, দুনিয়াতে কাফিরের দোয়াও কবুল হতে পারে। ১৩:১৪ আয়াতের কথা আখিরাত নিয়ে, সেখানে তা কবুল হবে না। ১৩:১৪ আয়াতের এই ব্যাখ্যা মাআরিফুল কুরআনের। আয়াতটি এখানে শুধু প্রশ্নটা দেখানোর জন্য আনা হলো।"
+          },
+          {
+            "en": "Whatever one makes of that, the scene itself rules out one conclusion. Being answered is not being approved. 7:13 has already called him debased, 7:15 grants his request, and 7:18 sends him out reproached and expelled, with Hell promised to him and to whoever follows him. A delay given to someone under that verdict does not soften it. The surah makes a related point about nations in 7:34: every nation has a term, and when it comes it is neither put back nor brought forward an hour.",
+            "bn": "সে প্রশ্নের উত্তর যে যেভাবেই নিক, দৃশ্যটা নিজেই একটা সিদ্ধান্ত বাতিল করে দেয়। চাওয়া পূরণ হওয়া আর পছন্দের পাত্র হওয়া এক কথা নয়। ৭:১৩ আয়াত আগেই তাকে অধম বলেছে। ৭:১৫ আয়াত তার চাওয়া মঞ্জুর করে, আর ৭:১৮ আয়াত তাকে ধিকৃত ও বিতাড়িত করে বের করে দেয়, সঙ্গে তার জন্য ও তার অনুসারীদের জন্য জাহান্নামের ঘোষণা। এমন রায়ের নিচে থাকা কাউকে সময় দিলে রায় নরম হয় না। জাতিদের ব্যাপারে এই সূরা ৭:৩৪ আয়াতে কাছাকাছি কথা বলে: প্রত্যেক জাতির একটা মেয়াদ আছে, তা এসে গেলে এক মুহূর্তও পেছানো বা এগোনো যায় না।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none is added here. Something more needs saying plainly. The verse describes what it describes, the reprieve of Iblis by his Lord. It licenses nothing against any living person or community, and it gives no one a way to decide which of the people around them belong to him. The test as-Sa'di names is put to each reader about himself, not about his neighbour.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, তাই এখানেও কোনো হাদীস আনা হয়নি। আরেকটা কথা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে: রবের পক্ষ থেকে ইবলিসকে অবকাশ দেওয়া। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটা কিছুরই অনুমতি দেয় না। আশপাশের কে ইবলিসের দলের, তা ঠিক করার কোনো উপায়ও এটা কাউকে দেয় না। সা'দী যে পরীক্ষার কথা বলেন, তা প্রত্যেক পাঠকের সামনে রাখা হয়েছে তার নিজের ব্যাপারে, প্রতিবেশীর ব্যাপারে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Time Still Lent to Us",
+          "bn": "আমাদের হাতে ধার করা সময়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's answer to his own objection has a quiet consequence. In his reading the others among the reprieved are ordinary people, those Allah has not taken when the Hour arrives. Iblis's company in this verse is human. Every reader is living, for now, on a term that Allah has fixed and that nobody can move. The difference is not that he has time and we do not. It is what the time is spent on. He turned his at once to a plan against the children of Adam, set out in 7:16 and 7:17 and seen at work in 7:20 and 7:21.",
+            "bn": "নিজের আপত্তির যে উত্তর তাবারী দেন, তার একটা নীরব ফল আছে। তাঁর পাঠে অবকাশপ্রাপ্ত বাকিরা সাধারণ মানুষ, কিয়ামত আসা পর্যন্ত আল্লাহ যাদের রূহ কবজ করেননি। এ আয়াতে ইবলিসের সঙ্গীরা মানুষই। প্রত্যেক পাঠকও আপাতত বেঁচে আছেন এমন এক মেয়াদে, যা আল্লাহ ঠিক করে রেখেছেন, আর কেউ তা নড়াতে পারে না। তফাতটা এই নয় যে তার সময় আছে আর আমাদের নেই। তফাত হলো সময়টা কোথায় খরচ হয়। সে তার সময় সঙ্গে সঙ্গে লাগিয়েছে আদমের সন্তানদের বিরুদ্ধে ফন্দিতে। ৭:১৬ ও ৭:১৭ আয়াতে সেই ফন্দির ঘোষণা, আর ৭:২০ ও ৭:২১ আয়াতে তার কাজ।"
+          },
+          {
+            "en": "The verse leaves the reader with something to do rather than only something to fear. If the wisdom behind the respite is a test, as as-Sa'di says, then every extra day is a day inside the test, not a holiday from it. If the reckoning is swift, as Ibn Kathir closes, a respite that feels long will feel short when it ends. Today's portion of that time can still be spent the other way: on obeying the One who granted it, and on turning back to Him while the term is open.",
+            "bn": "আয়াতটি পাঠকের হাতে শুধু ভয় নয়, একটা কাজও তুলে দেয়। সা'দীর কথামতো অবকাশের পেছনের হিকমত যদি পরীক্ষা হয়, তবে প্রতিটি বাড়তি দিন পরীক্ষার ভেতরের দিন, তা থেকে ছুটি নয়। ইবন কাসীর যেমন শেষ করেন, হিসাব যদি দ্রুত হয়, তবে যে অবকাশ এখন লম্বা মনে হয়, শেষ হলে তা ছোটই মনে হবে। সেই সময়ের আজকের অংশটা এখনো উল্টো পথে খরচ করা যায়: যিনি সময় দিয়েছেন তাঁর আনুগত্যে, আর মেয়াদ খোলা থাকতেই তাঁর দিকে ফিরে আসায়।"
+          }
+        ]
+      }
+    ]
+  },
   "7:17": {
     "sections": [
       {

@@ -43559,6 +43559,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read Allah's Book as preparation for meeting Him, and answer His favours by doing good, for He completes His gifts upon those who do good.",
     "lessonBn": "আল্লাহর কিতাব পড়ুন তাঁর সঙ্গে সাক্ষাতের প্রস্তুতি হিসেবে, আর নেক আমল দিয়ে তাঁর নিয়ামতের জবাব দিন, কারণ যারা উত্তম কাজ করে তাদের উপরই তিনি দান পূর্ণ করেন।"
+  },
+  "7:15": {
+    "reflectionEn": "Iblis has just been told to get out, debased. In the verse before this one he asks for one thing: time, until the Day people are raised. The answer is four words long: you are among those reprieved. No praise comes with it and no pardon, and the verses after it show what he meant to do with the hours. So a request can be granted to someone Allah is not pleased with. My own life is also a deferral with an end already fixed, and the same days can be spent on turning back or on a plan against others. If I am still here today, what was the time given for, and what am I filling it with?",
+    "reflectionBn": "এইমাত্র তাকে বলা হয়েছে, বেরিয়ে যা, তুই অধমদের একজন। এর আগের আয়াতে সে একটাই জিনিস চায়: সময়, মানুষ যেদিন আবার উঠবে সেদিন পর্যন্ত। জবাব মাত্র চার শব্দের: তুই অবকাশপ্রাপ্তদের দলে। সঙ্গে কোনো প্রশংসা নেই, ক্ষমাও নেই। আর পরের আয়াতগুলো দেখিয়ে দেয়, সময়টা দিয়ে সে কী করতে চেয়েছিল। তাহলে বোঝা গেল, যার উপর আল্লাহ সন্তুষ্ট নন, তার চাওয়াও পূরণ হতে পারে। আমার নিজের জীবনও এক অবকাশ, যার শেষটা আগেই ঠিক করা। একই দিনগুলো ফিরে আসার কাজে লাগানো যায়, আবার অন্যের বিরুদ্ধে ফন্দি আঁটাতেও খরচ করা যায়। আজও যদি বেঁচে থাকি, সময়টা কীসের জন্য দেওয়া হলো, আর আমি তা ভরছি কী দিয়ে?",
+    "pointsEn": [
+      "When something I asked for was granted, did I take it as proof that Allah was pleased with me, without looking at what I was doing?",
+      "If I knew my term ended on a fixed day, what would I stop putting off?",
+      "How much of today's respite went on obeying Him, and how much on following His enemy?",
+      "Is there a delay in my life that I have read as approval, when it may simply be more time to turn back?",
+      "If someone could watch how I spend my extra days, would they guess what I believe the time is for?"
+    ],
+    "pointsBn": [
+      "যা চেয়েছিলাম তা পেয়ে গেলে কি ধরে নিয়েছি আল্লাহ আমার উপর খুশি, নিজের আমলের দিকে একবারও না তাকিয়ে?",
+      "যদি জানতাম আমার মেয়াদ একটা নির্দিষ্ট দিনে শেষ, তাহলে কোন কাজটা আর ফেলে রাখতাম না?",
+      "আজকের অবকাশের কতটা গেল তাঁর হুকুম মানায়, আর কতটা তাঁর শত্রুর পিছে ছোটায়?",
+      "জীবনের কোনো বিলম্বকে কি আমি সন্তুষ্টির আলামত ভেবে বসে আছি, অথচ তা হয়তো শুধু ফিরে আসার জন্য বাড়তি সময়?",
+      "কেউ যদি দেখত আমি বাড়তি দিনগুলো কীভাবে কাটাই, সে কি আন্দাজ করতে পারত সময়টা আমার মতে কীসের জন্য?"
+    ],
+    "lessonEn": "Time granted is not approval: even Iblis was given his respite, so spend the days you are lent on returning to Allah before the fixed end arrives.",
+    "lessonBn": "সময় পাওয়া মানেই সন্তুষ্টি নয়। ইবলিসও অবকাশ পেয়েছিল। তাই যে দিনগুলো ধার পেয়েছেন, নির্দিষ্ট শেষটা আসার আগেই সেগুলো আল্লাহর দিকে ফেরায় খরচ করুন।"
   }
 };
 
