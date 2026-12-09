@@ -51011,6 +51011,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who laid the Qur'an on you will bring you back to your return, so carry it faithfully and leave the verdict on who is guided to Allah.",
     "lessonBn": "যিনি আপনার উপর কুরআনের দায়িত্ব দিয়েছেন, তিনিই আপনাকে ফেরার ঠিকানায় ফিরিয়ে নেবেন। তাই বিশ্বস্ততার সঙ্গে তা বয়ে নিন, আর কে হিদায়াতের উপর, সে রায় আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "29:27": {
+    "reflectionEn": "He had left behind a people whose only answer had been to kill him or burn him. The next verse counts what came to him after he left. A son, Ishaq, and a grandson, Ya'qub. Prophethood and scripture placed in his line, so that the guidance of later generations ran through his family. A reward in this world, and, still waiting, a place among the righteous in the next. Nothing given here was taken out of what waits there. So I ask what I have left for Allah's sake, and whether I trust Him to make it good. And when good reaches me here, do I take it as a wage, or as His generosity?",
+    "reflectionBn": "তিনি পেছনে রেখে এসেছেন এমন এক কওম, যাদের একমাত্র জবাব ছিল: তাঁকে মেরে ফেলো, নয়তো আগুনে পোড়াও। পরের আয়াত গুনে দেয়, ছেড়ে আসার পর তিনি কী পেলেন। ছেলে ইসহাক, নাতি ইয়াকুব। তাঁর বংশে রাখা হলো নবুওয়াত আর কিতাব, ফলে পরের প্রজন্মগুলোর হিদায়াত বয়ে গেছে তাঁরই পরিবারের ভেতর দিয়ে। দুনিয়াতে প্রতিদান, আর আখিরাতে তোলা আছে সৎকর্মশীলদের মাঝে জায়গা। এখানে যা দেওয়া হলো, ওখানকার পাওনা থেকে তা কেটে নেওয়া হয়নি। তাই নিজেকে জিজ্ঞেস করি: আল্লাহর জন্য আমি কী ছেড়েছি? তিনি তা পুষিয়ে দেবেন, এ ভরসা কি আমার আছে? আর দুনিয়াতে যখন কোনো কল্যাণ আসে, আমি কি তাকে নিজের পারিশ্রমিক ভাবি, নাকি তাঁর দয়া?",
+    "pointsEn": [
+      "What have I left behind for Allah's sake, and do I still count it as a loss?",
+      "When something good comes to me in this life, do I receive it as a gift to thank Him for, or as a wage I am owed?",
+      "What guidance would I want to pass on through my family, and am I living it where they can see it?",
+      "Do I ever treat a noble ancestry, my own or anyone else's, as if it were righteousness in itself?",
+      "If my reckoning came tonight, what would I hope to be counted among?"
+    ],
+    "pointsBn": [
+      "আল্লাহর জন্য আমি কী কী ছেড়ে এসেছি? সেগুলোকে কি আজও লোকসান বলে গুনি?",
+      "এ জীবনে কোনো ভালো কিছু পেলে আমি কি তাকে শোকর করার মতো দান হিসেবে নিই, নাকি ভাবি এটা আমার পাওনা ছিল?",
+      "নিজের পরিবারের ভেতর দিয়ে কোন হিদায়াত আমি সামনে পৌঁছে দিতে চাই? সেটা কি আমি এমনভাবে মেনে চলি যে তারা দেখতে পায়?",
+      "নিজের হোক বা অন্যের, অভিজাত বংশকে কি কখনো এমনভাবে দেখি যেন বংশটাই নেককারি?",
+      "আজ রাতেই যদি হিসাবের পালা আসে, কাদের দলে গণ্য হওয়ার আশা আমি করতে পারি?"
+    ],
+    "lessonEn": "Leave for Allah whatever stands between you and Him; He repays in this world without reducing the next, and what counts is the guidance you carry, not the line you come from.",
+    "lessonBn": "আল্লাহ আর আপনার মাঝে যা বাধা হয়ে দাঁড়ায়, তাঁর জন্য তা ছেড়ে দিন। তিনি দুনিয়াতেও প্রতিদান দেন, আখিরাতের পাওনা না কমিয়েই। আর আসল কথা আপনি কোন হিদায়াত বয়ে চলেছেন, কোন বংশ থেকে এসেছেন তা নয়।"
   }
 };
 

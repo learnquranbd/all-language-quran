@@ -1643,6 +1643,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Given After He Left",
+          "bn": "ছেড়ে আসার পরের দান"
+        },
+        "p": [
+          {
+            "en": "Wa-wahabna lahu Ishaqa wa-Ya'quba: and We gave him Ishaq and Ya'qub. The verse follows 29:26, with its declaration, I am emigrating to my Lord, and as-Sa'di ties the gift to that departure: it came after he had emigrated to ash-Sham. At-Tabari glosses the verb as provision from Allah's own presence: Ishaq as a son, and Ya'qub after him as a son's son. Al-Qurtubi sets the order inside the household, Ishaq given after Isma'il and Ya'qub from Ishaq.",
+            "bn": "ওয়া ওয়াহাবনা লাহু ইসহাকা ওয়া ইয়াকুবা: আর আমি তাঁকে দান করলাম ইসহাক ও ইয়াকুব। আয়াতটি এসেছে ২৯:২৬-এর ঠিক পরে, যেখানে ঘোষণা ছিল: আমি আমার রবের দিকে হিজরত করছি। সা'দী দানটিকে সেই যাত্রার সঙ্গেই জুড়ে দেন। তাঁর ভাষায়, এ দান এসেছিল শামে হিজরতের পরে। তাবারী ক্রিয়াটির ব্যাখ্যা দেন আল্লাহর নিজের পক্ষ থেকে দেওয়া রিজিক হিসেবে: ইসহাক ছেলে হিসেবে, আর তাঁর পরে ইয়াকুব ছেলের ছেলে হিসেবে। কুরতুবী পরিবারের ভেতরের ক্রমটাও বলে দেন। ইসমাঈলের পরে দেওয়া হয় ইসহাককে, আর ইয়াকুব আসেন ইসহাকের ঘরে।"
+          },
+          {
+            "en": "Ibn Kathir reads the gift beside 19:49 and 21:72, where the same two names close Ibrahim's (AS) parting from his people. Those articles take up the son and the grandson, and the saying of Ibn 'Abbas (RA) that both are Ibrahim's sons, which at-Tabari also carries here. Ibn Kathir's verdict on that saying is worth one line: it means that a son's son stands in the place of a son, a thing, he says, hardly hidden from anyone of lesser standing than Ibn 'Abbas.",
+            "bn": "ইবন কাসীর এ দানকে পড়েন ১৯:৪৯ আর ২১:৭২-এর পাশে রেখে। সেখানেও ইবরাহীম (আঃ) নিজের কওম ছেড়ে আসার পর এই দুটি নামই আসে। ছেলে আর নাতির আলোচনা সেই প্রবন্ধগুলোতে হয়েছে। ইবন আব্বাস (রাঃ)-এর কথা, দুজনই ইবরাহীমের ছেলে, সেটাও সেখানে আছে। তাবারী এখানেও কথাটি এনেছেন। তবে কথাটি নিয়ে ইবন কাসীরের রায় একটা লাইনে রাখার মতো: এর মানে, ছেলের ছেলে ছেলের জায়গাতেই দাঁড়ায়। তিনি বলেন, ইবন আব্বাসের চেয়ে নিচের স্তরের কারও কাছেও এ কথা গোপন থাকার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Noble, Four Times Over",
+          "bn": "চার পুরুষের মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then fixes the line itself. That Ya'qub was the son of Ishaq, he says, is stated in the Qur'an and established by the Sunna. For the Qur'an he cites 2:133, where Ya'qub, as death approached, asked his sons what they would worship after him, and they answered: your God and the God of your fathers, Ibrahim, Isma'il and Ishaq. For the Sunna he cites a report he places in the two Sahihs. We quote it as al-Bukhari records it (3390), from Ibn 'Umar (RA).",
+            "bn": "এরপর ইবন কাসীর বংশধারাটাই পাকা করে দেন। তাঁর কথা, ইয়াকুব যে ইসহাকের ছেলে, কুরআন তা স্পষ্ট বলেছে আর সুন্নাহ তা প্রতিষ্ঠিত করেছে। কুরআন থেকে তিনি আনেন ২:১৩৩। মৃত্যু ঘনিয়ে এলে ইয়াকুব ছেলেদের জিজ্ঞেস করেছিলেন, আমার পরে তোমরা কার ইবাদত করবে। তারা জবাব দিয়েছিল: আপনার ইলাহ আর আপনার পিতৃপুরুষ ইবরাহীম, ইসমাঈল ও ইসহাকের ইলাহের। সুন্নাহ থেকে তিনি আনেন এমন এক বর্ণনা, যা তাঁর ভাষায় দুই সহীহতেই আছে। আমরা তা উদ্ধৃত করছি বুখারী (৩৩৯০) যেভাবে ইবন উমর (রাঃ) থেকে লিপিবদ্ধ করেছেন।"
+          },
+          {
+            "en": "The Prophet ﷺ said: \"The noble, son of the noble, son of the noble, son of the noble: Yusuf son of Ya'qub son of Ishaq son of Ibrahim, peace be upon them\" (our translation). It stands in al-Bukhari's Sahih. Four links, and each is called karim. The verse names two of them as gifts to Ibrahim (AS); the report carries the line one generation further, to the son of Ya'qub. A different saying about Yusuf (AS), the report on who is the most noble of people, is taken up at 6:84 to 6:87 and is not repeated here.",
+            "bn": "নবী ﷺ বলেছেন: \"সম্মানিত, সম্মানিতের পুত্র, সম্মানিতের পুত্র, সম্মানিতের পুত্র: ইয়াকুবের পুত্র ইউসুফ, ইসহাকের পুত্র ইয়াকুব, ইবরাহীমের পুত্র ইসহাক, তাঁদের সবার উপর শান্তি\" (আমাদের অনুবাদ)। বর্ণনাটি বুখারীর সহীহ গ্রন্থে আছে। শিকল চারটি কড়ার, আর প্রতিটি কড়াকে বলা হয়েছে কারীম। আয়াত এদের দুজনকে ইবরাহীম (আঃ)-এর প্রতি দান বলে উল্লেখ করে। বর্ণনাটি ধারাকে আরও একটা প্রজন্ম এগিয়ে নেয়, ইয়াকুবের ছেলে পর্যন্ত। ইউসুফ (আঃ)-কে নিয়ে আরেকটি ভিন্ন বর্ণনা আছে, মানুষের মধ্যে সবচেয়ে সম্মানিত কে, সে প্রশ্নের জবাবে। তার আলোচনা হয়েছে ৬:৮৪ থেকে ৬:৮৭-এ, এখানে আর তুলছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Prophet From Outside It",
+          "bn": "এ বংশের বাইরে কোনো নবী নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alna fi dhurriyyatihi n-nubuwwata wa-l-kitab: and We placed in his offspring prophethood and the scripture. Here the commentators speak with one voice. Al-Qurtubi: Allah sent no prophet after Ibrahim (AS) except from his loins. Al-Baghawi gives the same sentence under yuqal, it is said, with nasl, his progeny, in place of the loins. As-Sa'di widens it to the books: after him no prophet came except from his offspring, and no scripture came down except upon his offspring, until they were sealed with the Prophet Muhammad ﷺ.",
+            "bn": "ওয়া জাআলনা ফী যুররিয়্যাতিহিন নুবুওয়াতা ওয়াল কিতাব: আর তাঁর বংশধরদের মধ্যে আমি রেখে দিলাম নবুওয়াত ও কিতাব। এখানে তাফসীরকারদের কথা এক। কুরতুবী বলেন, ইবরাহীম (আঃ)-এর পরে আল্লাহ যে নবীই পাঠিয়েছেন, তাঁর ঔরস থেকেই পাঠিয়েছেন। বাগাভীও একই কথা আনেন 'ইউকালু', অর্থাৎ 'বলা হয়' শব্দে, ঔরসের জায়গায় বলেন নাসল, তাঁর বংশ। সা'দী কথাটা কিতাব পর্যন্ত টেনে নেন। তাঁর পরে যে নবীই এসেছেন, তাঁর বংশ থেকে এসেছেন, আর যে কিতাবই নেমেছে, তাঁর বংশধরদের উপরই নেমেছে। শেষে এ ধারার সমাপ্তি ঘটেছে নবী মুহাম্মাদ ﷺ-এর মাধ্যমে।"
+          },
+          {
+            "en": "Ibn Kathir calls it a khil'a saniyya 'azima, a great and splendid robe of honour, and sets it beside two others: that Allah took Ibrahim (AS) as His khalil, His intimate friend, as 4:125 says, and made him an imam for people, as 2:124 says. Then he traces the two branches. Every prophet of the Children of Israel, he writes, came from the line of Ya'qub son of Ishaq son of Ibrahim, down to the last of them, 'Isa son of Maryam (AS), who stood among them giving glad tidings of a prophet still to come.",
+            "bn": "ইবন কাসীর একে বলেন খিলআ সানিয়্যা আযীমা, মহান ও উজ্জ্বল সম্মানের পোশাক। তিনি একে রাখেন আরও দুই সম্মানের পাশে। আল্লাহ ইবরাহীম (আঃ)-কে খলীল, অর্থাৎ অন্তরঙ্গ বন্ধু বানিয়েছেন, যেমন ৪:১২৫ বলছে। আর তাঁকে মানুষের ইমাম বানিয়েছেন, যেমন ২:১২৪ বলছে। এরপর তিনি দুই শাখার খোঁজ নেন। তাঁর ভাষায়, বনী ইসরাঈলের প্রত্যেক নবী এসেছেন ইবরাহীমের পুত্র ইসহাক, তাঁর পুত্র ইয়াকুবের ধারা থেকে। এ ধারা নেমে এসেছে তাঁদের শেষজন, মারইয়ামের পুত্র ঈসা (আঃ) পর্যন্ত। তিনি তাদের মাঝে দাঁড়িয়ে সুসংবাদ দিয়েছিলেন এমন এক নবীর, যিনি তখনো আসেননি।"
+          },
+          {
+            "en": "That prophet, in Ibn Kathir's words, is the Arab, Qurashi, Hashimi Prophet ﷺ, the seal of the messengers without qualification, whom Allah chose from the heart of the Arabs, from the line of Isma'il son of Ibrahim (AS). He adds: no prophet came from the line of Isma'il besides him. So the house of Ya'qub carried prophethood through generation after generation, and the house of Isma'il carried it once, in the last of the messengers.",
+            "bn": "ইবন কাসীরের ভাষায় সেই নবী হলেন আরব, কুরাইশী, হাশিমী নবী ﷺ, কোনো শর্ত ছাড়াই সব রাসূলের শেষজন। আল্লাহ তাঁকে বেছে নিয়েছেন খাঁটি আরবদের একেবারে মাঝখান থেকে, ইবরাহীমের পুত্র ইসমাঈল (আঃ)-এর বংশধারা থেকে। তিনি আরও বলেন: ইসমাঈলের বংশে তিনি ছাড়া আর কোনো নবী আসেননি। ইয়াকুবের ঘর তাই নবুওয়াত বহন করেছে প্রজন্মের পর প্রজন্ম। আর ইসমাঈলের ঘর তা বহন করেছে একবার, রাসূলদের শেষজনের মধ্য দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Book Standing for Many",
+          "bn": "এক শব্দে অনেক কিতাব"
+        },
+        "p": [
+          {
+            "en": "Al-kitab is singular, though more than one scripture came down in this line. At-Tabari reads it as plural in meaning, the books, put in the form of a familiar Arabic turn of speech: kathura d-dirhamu wa-d-dinaru 'inda fulan, the dirham and the dinar abound with so-and-so. No one hearing that pictures a single coin of each; the singular names a kind, and the kind is plentiful. Al-Muyassar simply paraphrases the clause in the plural: We placed in his offspring the prophets and the books.",
+            "bn": "আল-কিতাব শব্দটি একবচন, অথচ এ বংশে নেমেছে একাধিক কিতাব। তাবারী একে অর্থের দিক থেকে বহুবচন ধরেন, মানে কিতাবসমূহ। শুধু রূপটা নেওয়া হয়েছে আরবদের পরিচিত এক বাকরীতি থেকে: কাসুরাদ দিরহামু ওয়াদ দীনারু ইনদা ফুলান, অমুকের কাছে দিরহাম আর দীনার প্রচুর। এ কথা শুনে কেউ একটা দিরহাম আর একটা দীনারের কথা ভাবে না। একবচন এখানে জাতের নাম, আর সে জাত অঢেল। মুয়াসসার বাক্যটি সোজা বহুবচনেই বলে দেয়: তাঁর বংশধরদের মধ্যে আমি রাখলাম নবীদের আর কিতাবগুলোকে।"
+          },
+          {
+            "en": "Al-Qurtubi gives another reason for the singular: al-kitab is meant as a verbal noun, like an-nubuwwa beside it, so it names the thing itself and does not count copies. He then says what it gathers: the Tawrat, sent down on Musa (AS), who was of Ibrahim's offspring; the Injil on 'Isa (AS), of his offspring; and the Furqan on Muhammad ﷺ, of his offspring. Read with as-Sa'di's sentence above, the singular carries one plain claim: every scripture after Ibrahim (AS) came into the world through his descendants.",
+            "bn": "একবচনের আরেকটি কারণ দেন কুরতুবী। তাঁর মতে আল-কিতাব এখানে মাসদার, পাশের আন-নুবুওয়াত শব্দটির মতোই। তাই শব্দটি কিতাবের সংখ্যা গোনে না, বিষয়টাকেই বোঝায়। তারপর তিনি বলে দেন এর ভেতরে কী কী আছে। তাওরাত নেমেছে মূসা (আঃ)-এর উপর, যিনি ইবরাহীমের বংশধর। ইনজীল নেমেছে ঈসা (আঃ)-এর উপর, তিনিও তাঁর বংশধর। আর ফুরকান নেমেছে মুহাম্মাদ ﷺ-এর উপর, তিনিও তাঁরই বংশের। ওপরে সা'দীর যে কথা এসেছে, তার সঙ্গে মিলিয়ে পড়লে একবচনটি একটাই সোজা দাবি বহন করে: ইবরাহীম (আঃ)-এর পরে প্রতিটি কিতাব দুনিয়াতে এসেছে তাঁর বংশধরদের হাত দিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Springs of Guidance, Not Pedigree",
+          "bn": "হিদায়াতের উৎস, বংশগৌরব নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then says what kind of honour this is. It is among the greatest of virtues and distinctions, he writes, that the mawadd, the springs, of guidance, mercy, felicity and success should lie in a man's offspring, and that at their hands the guided were guided, the believers believed and the righteous became righteous. On his reading the honour is measured by what flowed through the line to others: the people who found their way because a prophet of this house called them to it.",
+            "bn": "এ কেমন সম্মান, সা'দী তা খুলে বলেন। তাঁর মতে সবচেয়ে বড় মর্যাদা আর গৌরবের একটি হলো এই যে হিদায়াত, রহমত, সৌভাগ্য আর সাফল্যের মাওয়াদ্দ, মানে উৎসগুলো, একজন মানুষের বংশধরদের মধ্যে রাখা হলো। তাদের হাতেই হিদায়াতপ্রাপ্তরা হিদায়াত পেয়েছে, মুমিনরা ঈমান এনেছে, আর নেককাররা নেককার হয়েছে। তাঁর পাঠে সম্মানের মাপকাঠি তাই এ বংশ থেকে অন্যদের দিকে কী বয়ে গেছে, সেটা। সেইসব মানুষ, যারা পথ খুঁজে পেয়েছে এ ঘরের কোনো নবী ডেকেছিলেন বলে।"
+          },
+          {
+            "en": "That reading closes a door some might try to open. The verse honours a line for the prophethood and scripture Allah placed in it; it grants no rank today to anyone for a descent, and licenses no claim by any people or family over another. Ibrahim (AS) had asked about his own offspring in 2:124 and was answered that Allah's covenant does not reach the wrongdoers. And 16:120 and 16:121 praise him for being devout, upright and grateful: qualities anyone can take up, not a pedigree anyone can inherit.",
+            "bn": "এ পাঠ এমন একটি দরজা বন্ধ করে দেয়, যা কেউ খোলার চেষ্টা করতে পারে। আয়াতটি একটি বংশকে সম্মান দেয় সেই নবুওয়াত আর কিতাবের জন্য, যা আল্লাহ তাতে রেখেছেন। বংশের জোরে আজ কাউকে কোনো মর্যাদা দেয় না। কোনো জাতি বা পরিবারকে অন্যের উপর দাবি তোলার অনুমতিও দেয় না। ২:১২৪-এ ইবরাহীম (আঃ) নিজের বংশধরদের কথা জিজ্ঞেস করেছিলেন, আর জবাব এসেছিল: আল্লাহর অঙ্গীকার জালিমদের পর্যন্ত পৌঁছায় না। আর ১৬:১২০ ও ১৬:১২১ তাঁর প্রশংসা করে অনুগত, একনিষ্ঠ ও কৃতজ্ঞ হওয়ার জন্য। এসব গুণ যে কেউ অর্জন করতে পারে। এগুলো উত্তরাধিকারে পাওয়ার মতো বংশপরিচয় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid Here, Not Deducted There",
+          "bn": "এখানে পাওয়া, ওখানে কাটা নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-atainahu ajrahu fi d-dunya: and We gave him his reward in this world. At-Tabari's own explanation is the place to begin. Allah gave him, he says, the thawab, the recompense, of his bala' fina, his trial in Our cause, here in this world. And with that he is among the righteous in the Hereafter, with the reward of the righteous there as well, his share not diminished by what he was given here for his trial in Allah.",
+            "bn": "ওয়া আতাইনাহু আজরাহু ফিদ দুনইয়া: আর আমি তাঁকে দুনিয়াতে তাঁর প্রতিদান দিলাম। শুরু করা যায় তাবারীর নিজের ব্যাখ্যা দিয়ে। তাঁর কথা, আমার পথে তিনি যে বালা, যে পরীক্ষা সয়েছেন, তার সাওয়াব আল্লাহ তাঁকে এই দুনিয়াতেই দিয়েছেন। তার সঙ্গে আখিরাতেও তিনি সৎকর্মশীলদের দলে, সেখানেও পাবেন সৎকর্মশীলদের প্রতিদান। আল্লাহর পথে পরীক্ষার বদলে দুনিয়াতে যা পেয়েছেন, তার জন্য আখিরাতের ভাগ থেকে কিছুই কমানো হবে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a general rule from the clause: the real reward for good deeds comes in the Hereafter, but a small part of it is given in this world too. It adds that some authentic hadith describe worldly benefits of good deeds and the bad outcomes of evil ones, and points to a booklet in which the scholar it calls Hakim al-Ummah gathered them, Jaza' al-A'mal. We have not checked those reports one by one, so we only name the book and the rule it serves.",
+            "bn": "মাআরিফুল কুরআন এ অংশ থেকে একটি সাধারণ নীতি বের করে। নেক আমলের আসল প্রতিদান মিলবে আখিরাতে, তবে তার ছোট্ট একটা অংশ দুনিয়াতেও দেওয়া হয়। গ্রন্থটি আরও বলে, কিছু সহীহ হাদীসে নেক আমলের দুনিয়াবি সুফল আর বদ আমলের মন্দ পরিণতির কথা এসেছে। যাঁকে সে হাকীমুল উম্মাত বলে উল্লেখ করে, তিনি এসব এক পুস্তিকায় জড়ো করেছেন, নাম জাযাউল আমাল। সেই বর্ণনাগুলো আমরা একটা একটা করে যাচাই করিনি। তাই শুধু বইটির নাম আর যে নীতির জন্য তা লেখা, সেটুকুই বলছি।"
+          },
+          {
+            "en": "As-Sa'di's list of the worldly reward runs partly along lines already set out at 16:122: the beautiful wife, the wide provision, the children who cooled his eye. But he ends it with gifts no one else can see: knowing Allah and loving Him, and inaba, turning back to Him. Ibn Kathir's list adds al-mawrid al-'adhb, a sweet place to draw water, and joins it all to obedience in every respect, citing 53:37: and Ibrahim, who fulfilled. He did, Ibn Kathir explains, all he was commanded.",
+            "bn": "দুনিয়ার প্রতিদানের যে তালিকা সা'দী দেন, তার কিছুটা আগেই এসেছে ১৬:১২২-এর আলোচনায়: অপরূপ সুন্দরী স্ত্রী, প্রশস্ত রিজিক, চোখ জুড়ানো সন্তান। কিন্তু তালিকা তিনি শেষ করেন এমন কিছু দানে, যা বাইরে থেকে কেউ দেখতে পায় না: আল্লাহকে চেনা, তাঁকে ভালোবাসা, আর ইনাবা, মানে বারবার তাঁর দিকে ফিরে যাওয়া। ইবন কাসীরের তালিকায় যোগ হয় আল-মাওরিদুল আযব, পানি তোলার মিঠা ঘাট। আর সবকিছুকে তিনি জুড়ে দেন সব দিক থেকে আনুগত্যের সঙ্গে, প্রমাণ হিসেবে আনেন ৫৩:৩৭: আর ইবরাহীম, যিনি পূর্ণ করেছিলেন। ইবন কাসীরের ব্যাখ্যা, তাঁকে যা যা আদেশ করা হয়েছিল, তিনি সবই পালন করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Senders, One Reply",
+          "bn": "দুই প্রেরক, এক জবাব"
+        },
+        "p": [
+          {
+            "en": "The early authorities name the reward in a word or two each, and their readings overlap rather than exclude one another. In at-Tabari, Mujahid says ath-thana', praise; Ibn 'Abbas (RA), in another report, says adh-dhikr al-hasan, a good name remembered; and Qatadah, at more length, well-being, righteous work and good praise. At-Tabari has a further Ibn 'Abbas report pairing a righteous child with praise, but it comes through Mandal from a narrator left unnamed, so we only note it. Al-Baghawi reports as-Suddi: the righteous child.",
+            "bn": "প্রথম যুগের আলেমরা এ প্রতিদানের নাম দেন এক-দুই শব্দে। তাঁদের পাঠগুলো একে অন্যকে বাদ দেয় না, বরং একটার উপর আরেকটা এসে পড়ে। তাবারীর বর্ণনায় মুজাহিদ বলেন আস-সানা, প্রশংসা। আরেক বর্ণনায় ইবন আব্বাস (রাঃ) বলেন আয-যিকরুল হাসান, মানুষের মুখে সুনাম। কাতাদা বলেন একটু বিস্তারে: সুস্থতা, নেক আমল আর সুন্দর প্রশংসা। তাবারী ইবন আব্বাস থেকে আরেকটি বর্ণনাও আনেন, যেখানে নেক সন্তান আর প্রশংসা একসঙ্গে এসেছে। কিন্তু সেটি এসেছে মানদাল থেকে, এমন এক বর্ণনাকারীর মাধ্যমে যাঁর নাম নেই। তাই আমরা শুধু উল্লেখ করে রাখছি। বাগাভী সুদ্দী থেকে আনেন: নেক সন্তান।"
+          },
+          {
+            "en": "Two more readings come under qila, it was said. Al-Baghawi's: that he was shown his place in Paradise. Al-Qurtubi's: that most of the prophets were from his offspring. The commentators set these beside the others without refuting any, and this article does not choose among them. Praise and a good name, a righteous child, a sight of his place in the Garden, a line of prophets: any of these could be what this world gave a man who had left his homeland behind.",
+            "bn": "আরও দুটি পাঠ আসে 'কীলা', অর্থাৎ 'বলা হয়েছে' শব্দে। বাগাভীর পাঠ: জান্নাতে তাঁর জায়গাটি তাঁকে দেখানো হয়েছিল। কুরতুবীর পাঠ: বেশির ভাগ নবী তাঁর বংশ থেকেই এসেছেন। তাফসীরকারেরা এগুলোকে অন্য পাঠের পাশে রেখেছেন, কোনোটাকে খণ্ডন করেননি। এ প্রবন্ধও এদের মধ্যে একটাকে বেছে নিচ্ছে না। প্রশংসা আর সুনাম, নেক সন্তান, জান্নাতে নিজের জায়গা দেখতে পাওয়া, নবীদের এক ধারা: এর যেকোনোটিই হতে পারে সেই মানুষের দুনিয়ার পাওনা, যিনি নিজের দেশ পেছনে ফেলে এসেছিলেন।"
+          },
+          {
+            "en": "One answer reached the books by two routes, and the routes differ on who asked. At-Tabari has it through Layth: Mujahid sent a man named Qasim to 'Ikrimah to ask about the verse. 'Ikrimah said his reward in this world is that every milla, every religious community, takes him as its ally, and that with Allah he is among the righteous. The man went back, and Mujahid said: asaba, he has hit the mark. Al-Qurtubi tells it through Sufyan from Humayd ibn Qays, with Sa'id ibn Jubayr sending the man.",
+            "bn": "একটি জবাব কিতাবে পৌঁছেছে দুই পথে, আর প্রশ্নটা কে পাঠিয়েছিলেন, তা নিয়ে পথ দুটি মেলে না। তাবারী তা আনেন লাইসের সূত্রে। মুজাহিদ কাসিম নামের এক লোককে ইকরিমার কাছে পাঠালেন আয়াতটি সম্পর্কে জিজ্ঞেস করতে। ইকরিমা বললেন, দুনিয়াতে তাঁর প্রতিদান হলো, প্রতিটি মিল্লাত, মানে প্রতিটি ধর্মীয় সম্প্রদায় তাঁকে নিজেদের আপন বলে গ্রহণ করে, আর আল্লাহর কাছে তিনি সৎকর্মশীলদের একজন। লোকটি ফিরে গেলে মুজাহিদ বললেন: আসাবা, ঠিক জায়গায় লেগেছে। কুরতুবী একই ঘটনা আনেন সুফইয়ান থেকে, হুমাইদ ইবন কায়সের সূত্রে। তাঁর বর্ণনায় লোকটিকে পাঠিয়েছিলেন সাঈদ ইবন জুবাইর।"
+          },
+          {
+            "en": "In al-Qurtubi's telling, 'Ikrimah's words run a little differently: the people of all the religions claim him and say, he is one of us. And Sa'id's verdict is sadaqa, he has spoken truly. We give each book the sender it names and settle nothing between them. The thought itself, that every faith lays claim to Ibrahim (AS), is drawn out at 26:83 to 26:85 and at 16:122, and is not retold here.",
+            "bn": "কুরতুবীর বর্ণনায় ইকরিমার কথাটা একটু অন্যভাবে এসেছে: সব ধর্মের লোকেরা তাঁকে নিজেদের বলে দাবি করে আর বলে, তিনি আমাদেরই একজন। আর সাঈদের রায়: সাদাকা, তিনি সত্য বলেছেন। প্রতিটি কিতাব যে প্রেরকের নাম বলে, আমরা তা সেভাবেই রাখছি, দুইয়ের মধ্যে কোনো মীমাংসা করছি না। প্রতিটি ধর্মই যে ইবরাহীম (আঃ)-কে নিজের বলে দাবি করে, সে ভাবনা খোলাসা হয়েছে ২৬:৮৩ থেকে ২৬:৮৫ এবং ১৬:১২২-এর আলোচনায়। এখানে আর বলছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted With Them Yonder",
+          "bn": "ওপারে তাঁদের কাতারে"
+        },
+        "p": [
+          {
+            "en": "Wa-innahu fi l-akhirati la-mina s-salihin: and in the Hereafter he is among the righteous. Al-Baghawi reads it as in the zumra, the company, of the righteous, and reports Ibn 'Abbas (RA): like Adam and Nuh. As-Sa'di goes further: rather, he and Muhammad ﷺ are the best of the righteous without qualification, and the highest of them in rank. So, he concludes, Allah joined for him the happiness of this world and of the next.",
+            "bn": "ওয়া ইন্নাহু ফিল আখিরাতি লামিনাস সালিহীন: আর আখিরাতে তিনি অবশ্যই সৎকর্মশীলদের একজন। বাগাভী এর অর্থ করেন সৎকর্মশীলদের যুমরা, মানে দলের মধ্যে। আর ইবন আব্বাস (রাঃ) থেকে আনেন: যেমন আদম ও নূহ। সা'দী আরও এগিয়ে যান। তাঁর কথা, বরং তিনি আর মুহাম্মাদ ﷺ কোনো শর্ত ছাড়াই সৎকর্মশীলদের মধ্যে শ্রেষ্ঠ, মর্যাদায় সবার উপরে। তাই তাঁর উপসংহার, আল্লাহ তাঁর জন্য দুনিয়া আর আখিরাত দুইয়ের সৌভাগ্যই একসঙ্গে মিলিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir lays the verse beside 16:120 to 16:122, which end on the same words, and in the Hereafter he is among the righteous, after praising Ibrahim (AS) as devout to Allah, upright, and grateful for His favours. Heard twice, the clause sounds like a refrain over his whole life. Whatever he was given in this world, the last word both passages say about him concerns the company he keeps in the next.",
+            "bn": "ইবন কাসীর আয়াতটিকে রাখেন ১৬:১২০ থেকে ১৬:১২২-এর পাশে। সেখানেও শেষ কথাটা এক: আর আখিরাতে তিনি অবশ্যই সৎকর্মশীলদের একজন। তার আগে সেখানে ইবরাহীম (আঃ)-এর প্রশংসা আসে আল্লাহর অনুগত, একনিষ্ঠ আর তাঁর নিয়ামতের শোকরগুজার হিসেবে। দুই জায়গায় শুনলে বাক্যটিকে মনে হয় তাঁর গোটা জীবনের উপর বারবার ফিরে আসা এক ধুয়া। দুনিয়াতে তিনি যা-ই পেয়ে থাকুন, তাঁকে নিয়ে দুই জায়গারই শেষ কথা হলো আখিরাতে তিনি কাদের সঙ্গে থাকবেন।"
+          },
+          {
+            "en": "Al-Qurtubi ends his comment with a sentence that turns the verse toward the reader: all of this is an urging to follow Ibrahim (AS) in patience upon the true religion. The order of the passage bears him out. The gifts come after the fire of 29:24 and the leaving of 29:26, not before them. The verse promises no one Ibrahim's gifts. It shows how Allah answered one man who held firm, and al-Qurtubi asks whoever reads it to hold firm in the same way.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন এমন একটি বাক্যে, যা আয়াতটিকে পাঠকের দিকে ঘুরিয়ে দেয়: এ সবকিছুই সত্য দ্বীনের উপর সবর করে ইবরাহীম (আঃ)-এর অনুসরণের প্রতি উৎসাহ। আয়াতগুলোর ক্রমও তাঁর কথার সাক্ষী। দানগুলো এসেছে ২৯:২৪-এর আগুন আর ২৯:২৬-এর দেশত্যাগের পরে, আগে নয়। আয়াতটি কাউকে ইবরাহীমের দানগুলোর প্রতিশ্রুতি দেয় না। দেখায়, অবিচল থাকা একজন মানুষকে আল্লাহ কীভাবে জবাব দিয়েছিলেন। আর কুরতুবী প্রত্যেক পাঠককে বলেন, একইভাবে অবিচল থাকতে।"
+          }
+        ]
+      }
+    ]
+  },
   "29:28": {
     "sections": [
       {
