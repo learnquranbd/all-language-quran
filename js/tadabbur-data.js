@@ -46057,6 +46057,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read Allah's patience with you as an open door to return, not as proof that you are safe, and keep hope in His forgiveness beside fear of His penalty.",
     "lessonBn": "আপনার প্রতি আল্লাহর ধৈর্যকে নিরাপদ থাকার প্রমাণ ভাববেন না, বরং ফিরে আসার খোলা দরজা ভাবুন। আর তাঁর মাগফিরাতের আশার পাশে তাঁর শাস্তির ভয়ও ধরে রাখুন।"
+  },
+  "14:3": {
+    "reflectionEn": "Right after the warning of woe, the verse describes the people it falls on, and the description is made of choices, not labels. They love this life above the next, until the next drops out of their reckoning. They block the road for others, so their own error has company. And they want Allah's way bent: hunting for a flaw in it, or reading it until it agrees with what they wanted already. The way itself stays straight; only the walker strays, and the verse calls that distance far. It names those who reject the message, yet the same traits can take root in any heart, mine too. So the honest question is not who these people are, but which of the three I recognise.",
+    "reflectionBn": "দুর্ভোগের সতর্কবাণীর ঠিক পরেই আয়াতটি বলে দেয়, সেই দুর্ভোগ কাদের উপর। বর্ণনাটা কোনো তকমা দিয়ে নয়, কয়েকটা বেছে নেওয়া পথ দিয়ে। তারা পরকালের চেয়ে দুনিয়ার জীবনকে বেশি ভালোবাসে, এতটাই যে পরকাল তাদের হিসাব থেকেই হারিয়ে যায়। তারা অন্যদের পথও আটকে দেয়, যাতে নিজেদের ভুলের সঙ্গী জোটে। আর তারা চায় আল্লাহর পথটা বাঁকা হোক: তাতে খুঁত খোঁজে, নয়তো এমনভাবে পড়ে যাতে আগে থেকে যা চেয়েছিল তার সঙ্গে মিলে যায়। পথ নিজে সোজাই থাকে, পথিকই সরে যায়। আর আয়াত সেই দূরত্বকে বলে বহু দূর। কথাটা বলা হয়েছে বার্তা প্রত্যাখ্যানকারীদের নিয়ে, তবু এই স্বভাবগুলো যেকোনো অন্তরে শিকড় গাড়তে পারে, আমারটাতেও। তাই আসল প্রশ্ন এটা নয় যে এরা কারা। প্রশ্ন হলো, এই তিনটির কোনটা আমি নিজের মধ্যে চিনতে পারি।",
+    "pointsEn": [
+      "When a duty to Allah clashes with a comfort of this world, which of the two usually gives way in my day?",
+      "Has anything I said or did made the way of Allah look harder or uglier to someone than it really is?",
+      "When I open the Qur'an on a question, do I come to learn its answer, or to find support for the answer I already hold?",
+      "Whom am I helping to walk Allah's way this month, and is there anyone I have quietly turned back from it?",
+      "What one deed done only for the next life can I put ahead of a deed done only for this one, starting today?"
+    ],
+    "pointsBn": [
+      "আল্লাহর প্রতি কোনো দায়িত্বের সঙ্গে যখন দুনিয়ার কোনো আরামের টক্কর লাগে, আমার দিনে সাধারণত কোনটা হার মানে?",
+      "আমার কোনো কথা বা কাজ কি কারও চোখে আল্লাহর পথকে আসলের চেয়ে কঠিন বা কুৎসিত করে তুলেছে?",
+      "কোনো প্রশ্ন নিয়ে যখন কুরআন খুলি, আমি কি তার উত্তর শিখতে আসি, নাকি আগে থেকে ধরে রাখা উত্তরের পক্ষে দলিল খুঁজতে?",
+      "এ মাসে আমি কাকে আল্লাহর পথে চলতে সাহায্য করছি? আর এমন কেউ কি আছে, যাকে আমি চুপচাপ সে পথ থেকে ফিরিয়ে দিয়েছি?",
+      "শুধু পরকালের জন্য করা কোন একটা আমল আমি আজ থেকেই শুধু দুনিয়ার জন্য করা কোনো কাজের আগে রাখতে পারি?"
+    ],
+    "lessonEn": "Put the Hereafter ahead of this world's comforts, come to Allah's way to learn from it rather than to bend it, and help others onto it instead of turning them away.",
+    "lessonBn": "দুনিয়ার আরামের আগে পরকালকে রাখুন, আল্লাহর পথকে বাঁকাতে নয়, তা থেকে শিখতে আসুন, আর অন্যদের সে পথ থেকে ফিরিয়ে না দিয়ে তাতে উঠতে সাহায্য করুন।"
   }
 };
 

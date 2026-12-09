@@ -163,6 +163,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Woe, Then Its Reasons",
+          "bn": "দুর্ভোগ, তারপর তার কারণ"
+        },
+        "p": [
+          {
+            "en": "The verse does not open a new subject. 14:2 closed with woe for the disbelievers from a severe punishment, and 14:3 says who they are by what they do. Ma'arif al-Qur'an reads it as naming three states in which the deniers of the Qur'an are found, three distinct traits of character: they prefer this life to the next, they turn others from Allah's way, and they seek crookedness in it. A closing clause then states where those traits lead.",
+            "bn": "আয়াতটি নতুন কোনো প্রসঙ্গ শুরু করে না। ১৪:২ শেষ হয়েছিল কাফিরদের জন্য কঠিন শাস্তির দুর্ভোগের ঘোষণায়। ১৪:৩ বলে দেয় তারা কারা, তাদের কাজ দিয়ে চিনিয়ে। মাআরিফুল কুরআন এখানে কুরআন অস্বীকারকারীদের তিনটি অবস্থা দেখতে পায়, তিনটি আলাদা চারিত্রিক বৈশিষ্ট্য: তারা পরকালের চেয়ে দুনিয়ার জীবনকে বেশি পছন্দ করে, অন্যদের আল্লাহর পথ থেকে ফিরিয়ে রাখে, আর সে পথে বক্রতা খোঁজে। শেষ বাক্যটি জানায়, এই স্বভাব তাদের কোথায় নিয়ে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi records three ways of parsing the opening word, alladhina, 'those who'. It may describe al-kafirin at the end of 14:2, making the two verses one sentence; it may be the predicate of an unstated 'they are'; or it may begin a fresh sentence whose predicate is ula'ika, 'those', in the last clause. The meaning hardly moves. On any parsing, the people under the woe of 14:2 are the people drawn here, and at-Tabari, reaching the end of the verse, names them plainly: these disbelievers who prefer the life of this world to the Hereafter.",
+            "bn": "শুরুর শব্দ আল্লাযীনা, অর্থাৎ 'যারা', কীভাবে বাক্যে বসে, তার তিনটি ব্যাখ্যা কুরতুবী উল্লেখ করেন। এক, এটা ১৪:২-এর শেষ শব্দ আল-কাফিরীনের বিশেষণ, ফলে দুই আয়াত মিলে একটি বাক্য। দুই, এর আগে 'তারা হলো' কথাটা উহ্য আছে। তিন, এখান থেকে নতুন বাক্য শুরু, যার বিধেয় শেষ অংশের উলাইকা, 'ওরাই'। অর্থে তেমন কোনো ফারাক হয় না। যেভাবেই পড়া হোক, ১৪:২-এর দুর্ভোগ যাদের উপর, এখানে তাদেরই ছবি। তাবারীও আয়াতের শেষে এসে তাদের নাম সোজাসুজি বলে দেন: এরা সেই কাফির, যারা আখিরাতের চেয়ে দুনিয়ার জীবনকে বেশি পছন্দ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding This Life Dearer",
+          "bn": "দুনিয়ার জীবনকে বেশি প্রিয় ভাবা"
+        },
+        "p": [
+          {
+            "en": "Yastahibbuna is built on the root of love, h-b-b, yet the commentators gloss it with verbs of choosing. At-Tabari: they choose the life of this world, its enjoyment and their acts of disobedience to Allah in it, over obedience to Allah and the deeds that bring them near His pleasure and benefit them in the Hereafter. Al-Baghawi and al-Qurtubi give the single word yakhtaruna, they choose. Al-Muyassar puts the contrast into two adjectives: they choose the passing life of this world and leave the Hereafter, which lasts.",
+            "bn": "ইয়াসতাহিব্বূনা শব্দের মূল ভালোবাসার ধাতু হ-ব-ব। তবু তাফসীরকারেরা এর ব্যাখ্যা দেন বেছে নেওয়ার ক্রিয়া দিয়ে। তাবারীর ভাষায়, তারা দুনিয়ার জীবন, তার ভোগের সামগ্রী আর সেখানে আল্লাহর নাফরমানিকে বেছে নেয়। বিনিময়ে ছেড়ে দেয় আল্লাহর আনুগত্য আর সেই আমল, যা তাদের আল্লাহর সন্তুষ্টির কাছে নিয়ে যেত এবং আখিরাতে কাজে আসত। বাগাভী আর কুরতুবী একটি শব্দেই বলেন: ইয়াখতারূনা, তারা বেছে নেয়। মুয়াসসার পার্থক্যটা দুটি বিশেষণে ধরে দেয়: তারা ক্ষণস্থায়ী দুনিয়াকে বেছে নেয় আর চিরস্থায়ী আখিরাতকে ছেড়ে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir describes an active ranking: they put this life first and prefer it, they work for this world and have forgotten the Hereafter, leaving it behind their backs. As-Sa'di describes a settled state instead: they are content with it and at ease in it, and heedless of the abode to come. Ma'arif al-Qur'an traces the consequence: such people will accept any loss in the Hereafter for the sake of a worldly gain or comfort, because their craving for this life has blinded them, so they stay content in darkness.",
+            "bn": "ইবন কাসীরের বর্ণনায় এটা সক্রিয় এক বাছাই: তারা দুনিয়াকে আগে রাখে, তাকেই প্রাধান্য দেয়, দুনিয়ার জন্য খাটে আর আখিরাতকে ভুলে পিঠের পেছনে ফেলে রাখে। সা'দী দেখান এক স্থির অবস্থা: তারা দুনিয়াতেই সন্তুষ্ট, তাতেই নিশ্চিন্ত, আর পরকালের ঘর সম্পর্কে উদাসীন। মাআরিফুল কুরআন এর পরিণতিটা খুলে বলে। এমন মানুষ দুনিয়ার সামান্য লাভ বা আরামের জন্য আখিরাতের যেকোনো ক্ষতি মেনে নেয়। দুনিয়ার লালসা তাদের চোখ ঢেকে দিয়েছে, তাই অন্ধকারেই তারা খুশি থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a different angle under 'it is said': they seek this world by a way that is not its own, since Allah's favour is sought only through obeying Him and never through disobeying Him. At-Tabari reports that the grammarians differed over why 'ala, 'over', follows this verb. Some Basran grammarians held that the verb is joined to it as a particle standing for another, as Arabs say darabuhu fi s-sayf, 'they struck him in the sword', meaning with it. Others said the verb carries the sense of yu'thiruna, 'they prefer', which does take 'ala.",
+            "bn": "কুরতুবী 'বলা হয়' বলে আরেকটি দিক যোগ করেন: তারা দুনিয়াকে খোঁজে তার নিজের পথে নয়, ভুল পথে। কারণ আল্লাহর অনুগ্রহ কেবল তাঁর আনুগত্যের মাধ্যমেই চাওয়া যায়, তাঁর নাফরমানি করে কখনো নয়। তাবারী জানান, এই ক্রিয়ার পরে 'আলা, অর্থাৎ 'উপরে', কেন এল, তা নিয়ে আরবি ভাষাবিদদের মতভেদ আছে। বসরার কিছু ব্যাকরণবিদের মতে, একটি অব্যয় এখানে আরেকটির জায়গায় বসেছে। আরবরা যেমন বলে দারাবূহু ফিস সাইফ, 'তারা তাকে তলোয়ারে মারল', মানে তলোয়ার দিয়ে। অন্যরা বলেন, ক্রিয়াটি এখানে ইউ'সিরূনা, 'তারা প্রাধান্য দেয়', অর্থ বহন করছে, আর সেই ক্রিয়া 'আলা নিয়েই বসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Barring the Road to Others",
+          "bn": "অন্যের পথ আটকে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The second trait turns from the self to other people. At-Tabari explains wa-yasudduna 'an sabili llah as preventing whoever wanted to believe in Allah and follow His Messenger in what he brought from Allah. Al-Baghawi says they keep people from accepting Allah's religion, and al-Muyassar that they keep them from following it. Ibn Kathir defines the way itself as following the messengers. Al-Qurtubi says they turn people away from it, and gives as the view of Ibn 'Abbas and others that the way is the religion of Allah which the messengers brought.",
+            "bn": "দ্বিতীয় স্বভাবটি নিজের গণ্ডি ছেড়ে অন্য মানুষের দিকে যায়। ওয়া ইয়াসুদ্দূনা 'আন সাবীলিল্লাহ-র ব্যাখ্যায় তাবারী বলেন, যে আল্লাহর উপর ঈমান আনতে চায় আর রসূল আল্লাহর কাছ থেকে যা এনেছেন তাতে তাঁকে অনুসরণ করতে চায়, তারা তাকে বাধা দেয়। বাগাভীর মতে তারা মানুষকে আল্লাহর দীন কবুল করা থেকে আটকায়। মুয়াসসার বলে, দীন মেনে চলা থেকে আটকায়। ইবন কাসীর পথটার সংজ্ঞা দেন: রসূলদের অনুসরণ। কুরতুবী বলেন, তারা মানুষকে সে পথ থেকে ফিরিয়ে দেয়। আর পথ মানে রসূলদের আনা আল্লাহর দীন, এটা তিনি ইবন আব্বাস ও অন্যদের মত হিসেবে উল্লেখ করেন।"
+          },
+          {
+            "en": "As-Sa'di describes the way as the road Allah set up for His servants and made clear in His books and on the tongues of His messengers, and says that those who block it have openly broken with their Master in enmity and war. Ma'arif al-Qur'an reads the step from the first trait to the second as injustice heaped on injustice. Such people are content to stay in the layers of darkness they chose for themselves, and then, to hide their own error, they keep others too from the broad road of light, the way of Allah.",
+            "bn": "সা'দীর বর্ণনায় এ সেই পথ, যা আল্লাহ তাঁর বান্দাদের জন্য স্থাপন করেছেন এবং তাঁর কিতাবগুলোতে ও রসূলদের মুখে স্পষ্ট করে দিয়েছেন। তিনি বলেন, যারা এ পথ আটকায়, তারা শত্রুতা আর যুদ্ধ নিয়ে নিজেদের মালিকের সঙ্গে প্রকাশ্যে সম্পর্ক ছিন্ন করেছে। মাআরিফুল কুরআন প্রথম স্বভাব থেকে দ্বিতীয়টিতে যাওয়াকে দেখে জুলুমের উপর জুলুম হিসেবে। নিজেদের বেছে নেওয়া অন্ধকারের স্তরে থাকতেই তারা রাজি। তারপর নিজেদের ভুল ঢাকতে তারা অন্যদেরও আলোর প্রশস্ত পথ থেকে, অর্থাৎ আল্লাহর পথ থেকে আটকে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wanting a Straight Road Bent",
+          "bn": "সোজা পথকে বাঁকা দেখতে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-yabghunaha 'iwajan, and they seek it crooked, draws the widest spread of readings. Ibn Kathir: they would love Allah's way to be crooked, leaning and swerving, while it is straight in itself, and neither those who oppose it nor those who abandon it can harm it. Ma'arif al-Qur'an gives a first sense which it credits to Ibn Kathir: they are always on the lookout for some crookedness or fault in the straight path, to win an occasion to raise an objection or throw a taunt. On this reading the bend exists only in their wish.",
+            "bn": "ওয়া ইয়াবগূনাহা 'ইওয়াজা, আর তারা তাতে বক্রতা খোঁজে। এই অংশেই ব্যাখ্যার বৈচিত্র্য সবচেয়ে বেশি। ইবন কাসীর বলেন, তারা চায় আল্লাহর পথ বাঁকা হোক, হেলে পড়ুক, সরে যাক। অথচ পথটা নিজে সোজা, যে তার বিরোধিতা করে বা তাকে ছেড়ে যায়, কেউ তার কোনো ক্ষতি করতে পারে না। মাআরিফুল কুরআন প্রথম যে অর্থটি দেয়, তা ইবন কাসীরের বলে উল্লেখ করে: তারা সবসময় ওই সোজা পথে কোনো বাঁক বা খুঁত খুঁজে বেড়ায়, যাতে আপত্তি তোলার বা খোঁচা দেওয়ার একটা সুযোগ মেলে। এই পাঠে বক্রতাটা আছে শুধু তাদের ইচ্ছার মধ্যে।"
+          },
+          {
+            "en": "Others place the bend in what they do to the way. At-Tabari: they seek Allah's way, which is the religion He sent His Messenger with, 'iwajan, meaning distortion and alteration by lies and falsehood. Al-Qurtubi: they seek a swerve and slant in it so that it agrees with their desires and serves their needs and aims; al-Muyassar likewise: they want it a crooked road to suit their desires. As-Sa'di reads it as a campaign of image: they are eager to make the way look disgraceful and ugly, so as to drive people away from it.",
+            "bn": "অন্যরা বক্রতাটা দেখেন পথের সঙ্গে তাদের আচরণে। তাবারীর মতে, আল্লাহর পথ মানে সেই দীন, যা দিয়ে তিনি তাঁর রসূলকে পাঠিয়েছেন। তারা তাতে 'ইওয়াজ খোঁজে, অর্থাৎ মিথ্যা আর বানোয়াট কথা দিয়ে তাকে বিকৃত ও বদলে দিতে চায়। কুরতুবী বলেন, তারা তাতে এমন বাঁক আর হেলে পড়া খোঁজে, যাতে তা তাদের খেয়ালখুশির সঙ্গে মেলে আর তাদের প্রয়োজন ও উদ্দেশ্য পূরণ করে। মুয়াসসারও একই কথা বলে: নিজেদের মর্জির সঙ্গে মেলাতে তারা পথটাকে বাঁকা চায়। সা'দী একে দেখেন ভাবমূর্তি নষ্টের চেষ্টা হিসেবে। তারা পথটাকে হেয় আর কুৎসিত করে দেখাতে উঠেপড়ে লাগে, যাতে মানুষ তা থেকে দূরে সরে যায়।"
+          },
+          {
+            "en": "Al-Baghawi first explains it as seeking the way while swerving from its true course, then records under 'it is said' that the pronoun -ha refers to this world: they seek the world by a path that bends away from the truth, towards what is forbidden. Al-Qurtubi notes that sabil, 'way', is treated as both masculine and feminine; the pronoun that points back to it here is feminine. At-Tabari and al-Qurtubi add a word note: 'iwaj, with an i, is used for religion, land and whatever does not stand upright, while 'awaj, with an a, is used for upright things such as a wall or a spear.",
+            "bn": "বাগাভী প্রথমে বলেন, তারা পথটা খোঁজে আসল লক্ষ্য থেকে সরে গিয়ে। তারপর 'বলা হয়' বলে আরেকটি মত আনেন: -হা সর্বনামটি দুনিয়ার দিকে ফিরেছে। অর্থাৎ তারা দুনিয়াকে খোঁজে সত্য থেকে সরে যাওয়া পথে, হারামের দিকে। কুরতুবী মনে করিয়ে দেন, সাবীল বা 'পথ' শব্দটি পুংলিঙ্গ ও স্ত্রীলিঙ্গ দুভাবেই ব্যবহৃত হয়। এখানে তার দিকে ফেরা সর্বনামটি স্ত্রীলিঙ্গ। তাবারী আর কুরতুবী শব্দটির একটি সূক্ষ্ম দিকও দেখান। 'ইওয়াজ, প্রথম অক্ষরে ই-কার দিয়ে, বলা হয় দীন, জমি আর যা খাড়া হয়ে দাঁড়িয়ে থাকে না তার বেলায়। আর 'আওয়াজ, আ-কার দিয়ে, বলা হয় খাড়া জিনিসের বেলায়, যেমন দেয়াল বা বর্শা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arriving With the Answer Ready",
+          "bn": "উত্তর হাতে নিয়ে কিতাবের কাছে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an gives a second sense of the same phrase, which it draws from Tafsir al-Qurtubi: these people keep searching the way of Allah, meaning the Qur'an and the Sunnah, for something that agrees with their own ideas and wishes, so that they can present it as proof that their position is true. Ma'arif then describes the procedure behind it. An idea is formed first, out of a person's own error or under some outside influence; the texts are then combed for support, and any word that seems to fit is taken as a Qur'anic proof.",
+            "bn": "মাআরিফুল কুরআন একই অংশের দ্বিতীয় একটি অর্থ দেয়, যা তাফসীরে কুরতুবী থেকে নেওয়া। এরা আল্লাহর পথ, মানে কুরআন ও সুন্নাহ, ঘেঁটে এমন কিছু খোঁজে, যা তাদের নিজেদের ধারণা আর ইচ্ছার সঙ্গে মেলে। উদ্দেশ্য, সেটাকে নিজেদের অবস্থান সঠিক হওয়ার দলিল হিসেবে দেখানো। তারপর মাআরিফ এর পেছনের পদ্ধতিটা বর্ণনা করে। আগে একটা ধারণা দাঁড় করানো হয়, নিজের ভুল থেকে কিংবা বাইরের কোনো প্রভাবে। তারপর সেটার সমর্থন পেতে কিতাব আর সুন্নাহ তন্ন তন্ন করে খোঁজা হয়। কোনো শব্দ একটু মিলে গেলেই সেটাকে কুরআনের দলিল ধরে নেওয়া হয়।"
+          },
+          {
+            "en": "Ma'arif calls this method wrong in principle and states the alternative as a believer's duty: first empty the mind of personal ideas and wishes, then consult the Book of Allah and the Sunnah of His Prophet ﷺ, and let whatever is clearly established there become his creed. The point is about the order of approach, not about any named party. The first asks the text a question; the second presses it to repeat an answer already decided. On this reading, the second is what seeking the way crooked looks like.",
+            "bn": "মাআরিফ বলে, এ পদ্ধতি মূলেই ভুল। মুমিনের দায়িত্ব হলো উল্টোটা। প্রথমে নিজের ধারণা আর ইচ্ছা থেকে মনকে খালি করতে হবে। তারপর আল্লাহর কিতাব আর তাঁর নবী ﷺ-এর সুন্নাহর কাছে যেতে হবে। সেখানে যা স্পষ্টভাবে প্রমাণিত হয়, সেটাই হবে তার আকীদা। কথাটা কোনো নির্দিষ্ট দলকে নিয়ে নয়, কোন ক্রমে কিতাবের কাছে যাওয়া হচ্ছে তা নিয়ে। একভাবে আমরা কিতাবকে প্রশ্ন করি আর উত্তর শুনি। অন্যভাবে আগেই ঠিক করে রাখা উত্তরটা তার মুখ থেকে বের করিয়ে নিতে চাই। এই পাঠ অনুযায়ী দ্বিতীয়টিই পথে বক্রতা খোঁজার চেহারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Distance Measured From Truth",
+          "bn": "সত্য থেকে মাপা দূরত্ব"
+        },
+        "p": [
+          {
+            "en": "Ula'ika fi dalalin ba'id: those are in far error. At-Tabari spells out the image of distance: they are in a going-away from the truth that is far, a course taken without guidance, a swerving from the straight line of the road. Al-Qurtubi keeps it short: a going-away from the truth, far from it. Al-Muyassar measures the distance twice: astray from the truth, and far from every means of guidance.",
+            "bn": "উলাইকা ফী দালালিম বা'ঈদ: ওরাই রয়েছে বহু দূরের গোমরাহিতে। তাবারী দূরত্বের ছবিটা খুলে বলেন: তারা সত্য থেকে অনেক দূরে সরে গেছে, হিদায়াত ছাড়াই একটা পথ ধরেছে, রাস্তার সোজা রেখা থেকে বেঁকে গেছে। কুরতুবী সংক্ষেপে বলেন: সত্য থেকে সরে যাওয়া, তা থেকে বহু দূরে। মুয়াসসার দূরত্বটা দুবার মাপে: সত্য থেকে পথভ্রষ্ট, আর হিদায়াতের সব উপায় থেকে দূরে।"
+          },
+          {
+            "en": "As-Sa'di gives the reason the distance is so great: they went astray and led others astray, and set themselves against Allah and His Messenger and fought them, so what error could be further than this? Ibn Kathir says that in seeking the way crooked they are in ignorance and in error far from the truth, and no setting right is to be hoped for them while their state is this. Ma'arif al-Qur'an says they have strayed so far that returning has become difficult. Ibn Kathir's qualifier matters: the hope is withheld for as long as that state lasts.",
+            "bn": "দূরত্বটা এত বেশি কেন, সা'দী তার কারণ বলেন: তারা নিজেরা পথ হারিয়েছে, অন্যদেরও পথ হারিয়েছে, আল্লাহ ও তাঁর রসূলের বিরুদ্ধে দাঁড়িয়েছে, তাঁদের সঙ্গে লড়েছে। এর চেয়ে দূরের গোমরাহি আর কী হতে পারে? ইবন কাসীর বলেন, পথকে বাঁকা দেখার এই চেষ্টায় তারা অজ্ঞতা আর সত্য থেকে বহু দূরের গোমরাহিতে আছে। আর তাদের অবস্থা যতক্ষণ এমন, ততক্ষণ তাদের সংশোধনের আশা করা যায় না। মাআরিফুল কুরআন বলে, তারা এত দূরে চলে গেছে যে ফিরে আসা কঠিন হয়ে পড়েছে। ইবন কাসীরের শর্তটা খেয়াল করার মতো: আশা থামিয়ে রাখা হয়েছে কেবল ওই অবস্থা যতদিন থাকে, ততদিনের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Road, Walked Forward",
+          "bn": "একই পথ, সামনের দিকে চলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment with the mirror image. The people of faith, he says, are the reverse of these: they believe in Allah and His signs, they prefer the Hereafter to this world, they call to Allah's way and present it in its best light as far as they are able, and they make its straightness plain. Each trait is answered in turn. Love of the next life replaces love of this world, inviting replaces barring, and showing the road straight replaces wanting it bent.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন উল্টো ছবিটা দেখিয়ে। ঈমানদাররা, তিনি বলেন, এদের ঠিক বিপরীত। তারা আল্লাহ ও তাঁর আয়াতের উপর ঈমান আনে, দুনিয়ার চেয়ে আখিরাতকে বেশি প্রিয় ভাবে, আল্লাহর পথের দিকে ডাকে, যতটা পারে পথটাকে সুন্দর করে তুলে ধরে, আর তার সোজা হওয়াটা মানুষের সামনে স্পষ্ট করে। তিনটি স্বভাবের প্রতিটির জবাব এখানে আছে। দুনিয়ার ভালোবাসার জায়গায় আখিরাতের ভালোবাসা, পথ আটকানোর জায়গায় পথে ডাকা, আর পথকে বাঁকা চাওয়ার জায়গায় তার সোজা রূপটা দেখানো।"
+          },
+          {
+            "en": "The way does not depend on its defenders for its straightness. Ibn Kathir has already said that it is straight in itself and that no one who opposes or abandons it harms it. As-Sa'di, right after describing the effort to make it look ugly, answers with the wording of 9:32: but Allah refuses except to complete His light, even if the disbelievers dislike it. What the believer adds is not straightness but visibility: the call, the fair presentation, the plain showing that as-Sa'di names. The road is kept by Allah; whether others can see it clearly is partly in our hands.",
+            "bn": "পথের সোজা থাকা তার রক্ষকদের উপর নির্ভর করে না। ইবন কাসীর আগেই বলেছেন, পথ নিজেই সোজা, যে তার বিরোধিতা করে বা তাকে ছেড়ে যায়, কেউ তার ক্ষতি করতে পারে না। সা'দী পথটাকে কুৎসিত দেখানোর চেষ্টার কথা বলার পরপরই ৯:৩২-এর ভাষায় জবাব দেন: কিন্তু আল্লাহ তাঁর নূরকে পূর্ণ না করে ছাড়বেন না, কাফিররা তা যতই অপছন্দ করুক। মুমিন পথটাকে সোজা বানায় না, সোজা পথটা মানুষের চোখে স্পষ্ট করে। সা'দীর ভাষায় এ কাজ হলো ডাকা, সুন্দর করে তুলে ধরা আর পরিষ্কার করে দেখানো। পথের হেফাজত আল্লাহর হাতে। অন্যরা তা স্পষ্ট দেখতে পাবে কিনা, তার কিছুটা আমাদের হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Traits to Check Within",
+          "bn": "নিজের ভেতরে তিন স্বভাবের খোঁজ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi widens the frame: everyone who prefers this world and its glitter, loves to stay in its comforts above the comforts of the Hereafter, and turns people from Allah's way, is included in this verse. Ma'arif al-Qur'an, citing him, says that although the three traits are tied here to disbelievers, any Muslim in whom they are found also deserves the warning. It lists them: loving worldly life over concern for the Hereafter to the point of avoiding the light of faith; keeping people from Allah's way; and misreading the Qur'an and Sunnah to fit personal ideas and wishes.",
+            "bn": "কুরতুবী পরিসরটা বড় করেন। যে-ই দুনিয়া আর তার চাকচিক্যকে প্রাধান্য দেয়, আখিরাতের নিয়ামতের চেয়ে দুনিয়ার আরামে টিকে থাকা বেশি পছন্দ করে, আর মানুষকে আল্লাহর পথ থেকে ফিরিয়ে দেয়, সে এই আয়াতের আওতায় পড়ে। মাআরিফুল কুরআন তাঁর বরাতে বলে, তিনটি স্বভাব এখানে কাফিরদের সঙ্গে জোড়া হলেও যে মুসলিমের মধ্যে এগুলো পাওয়া যায়, সতর্কবাণী তার উপরও বর্তায়। তালিকাটাও সে দেয়: আখিরাতের চিন্তার উপরে দুনিয়ার ভালোবাসাকে এতটা তোলা যে ঈমানের আলো এড়িয়ে চলা শুরু হয়; মানুষকে আল্লাহর পথ থেকে আটকানো; আর নিজের ধারণা ও ইচ্ছার মাপে কুরআন-সুন্নাহর ভুল ব্যাখ্যা করা।"
+          },
+          {
+            "en": "Al-Qurtubi supports this with a saying of the Prophet ﷺ about misguiding leaders, which he calls sound but gives without naming a collection and in slightly different wording. At-Tirmidhi records it from Thawban: \"I only fear for my Ummah from the misguiding A'immah.\" In the same entry Thawban also reports: \"There will never cease to be a group from my Ummah manifest upon the truth, they will not be harmed by those who forsake them until Allah's Decree comes.\" At-Tirmidhi grades it hasan sahih (Tirmidhi 2229). It is a general narration that al-Qurtubi brings to the verse, not one reported as attached to its revelation.",
+            "bn": "কুরতুবী এর সমর্থনে পথভ্রষ্টকারী নেতাদের নিয়ে নবী ﷺ-এর একটি বাণী আনেন। তিনি একে সহীহ বলেন, তবে কোনো সংকলনের নাম বলেন না, আর তাঁর শব্দও সামান্য ভিন্ন। তিরমিযী এটি সাওবান (রাঃ) থেকে বর্ণনা করেছেন: \"আমি আমার উম্মতের ব্যাপারে কেবল পথভ্রষ্টকারী নেতাদের ভয় করি।\" (আমাদের অনুবাদ) একই বর্ণনায় সাওবান (রাঃ) আরও জানান: \"আমার উম্মতের একটি দল সবসময় সত্যের উপর প্রকাশ্যে টিকে থাকবে। যারা তাদের ছেড়ে যাবে, তারা তাদের কোনো ক্ষতি করতে পারবে না, যতক্ষণ না আল্লাহর ফয়সালা আসে।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন (তিরমিযী ২২২৯)। এটি একটি সাধারণ বর্ণনা, যা কুরতুবী আয়াতের সঙ্গে যুক্ত করেছেন। আয়াত নাজিলের সঙ্গে এর সম্পর্কের কোনো বর্ণনা নেই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes those who prefer this life and bar Allah's way, the disbelievers the text itself names, and it licenses nothing against any living person or community. Al-Qurtubi's widening and Ma'arif's list are an invitation to look inward, not a register for sorting other people. Read that way, the verse leaves three honest questions: what gives way in me when this life and the next pull against each other, whom my words and habits draw towards the road or turn back from it, and whether I come to the Qur'an to learn or to be agreed with.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে তাদের, যারা দুনিয়ার জীবনকে প্রাধান্য দেয় আর আল্লাহর পথ আটকায়, অর্থাৎ সেই কাফিরদের, যাদের কথা আয়াত নিজেই বলেছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কুরতুবীর পরিসর বাড়ানো আর মাআরিফের তালিকা নিজের ভেতরে তাকানোর আহ্বান, অন্যদের বাছাই করার খাতা নয়। এভাবে পড়লে আয়াতটি তিনটি সৎ প্রশ্ন রেখে যায়। দুনিয়া আর আখিরাত যখন দুদিকে টানে, আমার ভেতরে কোনটা হার মানে? আমার কথা আর অভ্যাস কাকে পথের দিকে টানে, কাকে ফিরিয়ে দেয়? আর আমি কুরআনের কাছে যাই শিখতে, নাকি সায় পেতে?"
+          }
+        ]
+      }
+    ]
+  },
   "14:6": {
     "sections": [
       {
