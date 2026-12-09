@@ -50871,6 +50871,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring your fears to Allah and expect His help in the form He chooses: a companion beside you, a clear truth to stand on, and an outcome that unfolds in His time.",
     "lessonBn": "নিজের ভয়গুলো আল্লাহর কাছে নিয়ে যান, আর তাঁর সাহায্য আশা করুন তিনি যে রূপে দেন সে রূপেই: পাশে একজন সঙ্গী, পায়ের নিচে স্পষ্ট সত্য, আর তাঁর ঠিক করা সময়ে পূর্ণ হওয়া পরিণতি।"
+  },
+  "28:51": {
+    "reflectionEn": "They had demanded a miracle like Musa's, then dismissed it all as two works of magic. The reply is not thunder but six quiet words: We have joined the word for them, so that perhaps they will remember. A rope grows strong when strand is added to strand, and the message came that way, part after part: a story here, a warning there, a promise already kept beside a promise still to come. Nothing was held back until they were ready, and nothing stopped when they turned away. The same patient word keeps reaching me, in a recitation, in a verse I half know, in a reminder I never asked for. The verse ends on a hope, and the answer to that hope belongs to the one who hears.",
+    "reflectionBn": "তারা মূসা (আঃ)-এর মতো মুজিযা দাবি করেছিল, তারপর সবকিছুকে দুই জাদু বলে উড়িয়ে দিয়েছিল। জবাবে কোনো বজ্রপাত আসেনি। এসেছে ছয়টি শান্ত শব্দ: আমি তাদের জন্য বাণী একের পর এক জুড়ে দিয়েছি, যাতে তারা উপদেশ নেয়। সুতার সঙ্গে সুতা জুড়লে দড়ি মজবুত হয়। বাণীও এসেছে সেভাবে, অংশের পর অংশ। কোথাও একটা কাহিনি, কোথাও একটা সতর্কবাণী। পূরণ হয়ে যাওয়া ওয়াদার পাশে এমন ওয়াদা, যা এখনো আসার বাকি। তারা প্রস্তুত হবে, সে অপেক্ষায় কিছু আটকে রাখা হয়নি। তারা মুখ ফিরিয়ে নিলেও ধারা থামেনি। সেই ধৈর্যশীল বাণী আমার কাছেও আসতেই থাকে: কোনো তিলাওয়াতে, আধা-চেনা কোনো আয়াতে, না-চাওয়া কোনো নসিহতে। আয়াতের শেষে একটা আশা ঝুলে থাকে। সেই আশার জবাব দেওয়ার দায় যে শোনে, তার।",
+    "pointsEn": [
+      "Which reminder has reached me more than once this year, and what did I do with it each time it came?",
+      "Am I waiting for one overwhelming sign before I change, while the small ones keep arriving one after another?",
+      "When the Qur'an retells a story I already know, do I listen again for what it is telling me now, or skim past it as familiar?",
+      "When someone I care about does not listen the first time, do I give up on them, or say it again with patience?",
+      "Which part of the message have I heard many times and still not tied into my own life?"
+    ],
+    "pointsBn": [
+      "এ বছর কোন নসিহত আমার কাছে একাধিকবার এসেছে? প্রতিবার তা নিয়ে আমি কী করেছি?",
+      "বদলানোর আগে আমি কি একটা বিশাল নিদর্শনের অপেক্ষায় বসে আছি, অথচ ছোট ছোট নিদর্শন একের পর এক এসেই যাচ্ছে?",
+      "কুরআন যখন আমার জানা কোনো কাহিনি আবার শোনায়, আমি কি নতুন করে কান পাতি, নাকি চেনা বলে পাশ কাটিয়ে যাই?",
+      "প্রিয় কেউ প্রথমবার কথা না শুনলে আমি কি হাল ছেড়ে দিই, নাকি ধৈর্য ধরে আবার বলি?",
+      "বাণীর কোন অংশ আমি বহুবার শুনেছি, অথচ এখনো নিজের জীবনের সঙ্গে জুড়ে নিইনি?"
+    ],
+    "lessonEn": "Allah sent His word part after part, and again and again, so that people might remember. Take each reminder when it reaches you, and pass it on with patience.",
+    "lessonBn": "মানুষ যেন উপদেশ নেয়, তাই আল্লাহ তাঁর বাণী পাঠিয়েছেন অংশের পর অংশ, বারবার। প্রতিটি নসিহত যখন আসে, গ্রহণ করুন, আর ধৈর্য নিয়ে অন্যের কাছে পৌঁছে দিন।"
   }
 };
 

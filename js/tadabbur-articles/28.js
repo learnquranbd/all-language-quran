@@ -3395,6 +3395,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words After the Challenge",
+          "bn": "চ্যালেঞ্জের পরে ছয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad wassalna lahumu l-qawla la'allahum yatadhakkarun: and We have joined the word for them, so that they might remember. In the Arabic it is six words, and it comes straight after a hard exchange. In 28:48 the Makkans ask why the Prophet ﷺ was not given what Musa (AS) was given, and dismiss what came as two works of magic, each backing the other. In 28:49 they are challenged to bring a better guide from Allah. In 28:50 he is told that if they do not answer, they follow only their desires. The reply here is no new argument. It names what Allah had been doing all along.",
+            "bn": "ওয়া লাকাদ ওয়াসসালনা লাহুমুল কাওলা লাআল্লাহুম ইয়াতাযাক্কারূন: আমি তাদের জন্য বাণী জুড়ে জুড়ে পাঠিয়েছি, যাতে তারা উপদেশ নেয়। আরবিতে মোট ছয়টি শব্দ, আর তা আসে এক কঠিন বাদানুবাদের ঠিক পরে। ২৮:৪৮ আয়াতে মক্কার লোকেরা প্রশ্ন তোলে, মূসা (আঃ)-কে যা দেওয়া হয়েছিল, নবী ﷺ-কে তেমনটা কেন দেওয়া হলো না। যা এসেছে, তাকে তারা বলে দুটি জাদু, একটা আরেকটাকে সমর্থন করে। ২৮:৪৯ আয়াতে তাদের বলা হয়, আল্লাহর কাছ থেকে এর চেয়ে ভালো পথ দেখানো কিতাব নিয়ে এসো। ২৮:৫০ আয়াতে নবী ﷺ-কে জানানো হয়, তারা সাড়া না দিলে বুঝে নাও, তারা শুধু প্রবৃত্তির পেছনে চলে। এখানে জবাবটা নতুন কোনো যুক্তি নয়। আল্লাহ শুরু থেকে যা করে আসছিলেন, আয়াতটি তারই নাম বলে দেয়।"
+          },
+          {
+            "en": "What follows shows who did listen. 28:52 speaks of those to whom We gave the Scripture before it, who believe in it, and 28:53 gives their words when it is recited to them: we have believed in it; it is the truth from our Lord. So the verse stands between those who were sent the word in succession and turned from it, and those who heard it and knew it. The commentators take it apart piece by piece: the verb wassalna and its image, what the word carried, who lahum, them, refers to, and the hope in la'allahum yatadhakkarun.",
+            "bn": "পরের আয়াতগুলো দেখায়, কারা আসলে কান দিয়েছিল। ২৮:৫২ আয়াত বলে তাদের কথা, যাদের আগে কিতাব দেওয়া হয়েছিল এবং যারা এতে ঈমান আনে। ২৮:৫৩ আয়াতে তাদের মুখের কথা: যখন তাদের সামনে তিলাওয়াত করা হয়, তারা বলে, আমরা এতে ঈমান এনেছি, এ আমাদের রবের কাছ থেকে আসা সত্য। ফলে আয়াতটি দাঁড়িয়ে আছে দুই দলের মাঝখানে। একদলের কাছে বাণী এসেছে ধারাবাহিকভাবে, তারা মুখ ফিরিয়েছে। অন্য দল শুনেছে এবং চিনে নিয়েছে। তাফসীরকারেরা আয়াতটিকে অংশে অংশে খুলে দেখেন: ওয়াসসালনা ক্রিয়া আর তার ভেতরের ছবি, বাণী কী বহন করেছিল, লাহুম বা তাদের বলতে কারা, আর লাআল্লাহুম ইয়াতাযাক্কারূন কথাটির ভেতরের আশা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ropes Spliced Strand by Strand",
+          "bn": "সুতায় সুতায় জোড়া দড়ি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins with the picture inside the verb. Its root, he says, is the joining of ropes to one another, wasl al-hibal ba'diha bi-ba'd, and he quotes a poet: so say to the Banu Marwan, what is the matter with a pledge, and a weak rope that is forever being joined? (our translation). Al-Qurtubi gives the same origin and the same line, then adds a verse of Imru' al-Qays that speaks of a joined thread, a word from the same root as wassalna. A rope is not twisted in a single piece. Strands and lengths are added until it holds.",
+            "bn": "তাবারী শুরু করেন ক্রিয়াটির ভেতরের ছবি দিয়ে। তিনি বলেন, এর মূলে আছে দড়ির সঙ্গে দড়ি জোড়া দেওয়া, ওয়াসলুল হিবালি বা'দিহা বি-বা'দ। এরপর তিনি এক কবির পঙক্তি আনেন: বনু মারওয়ানকে বলো, এ কেমন অঙ্গীকার, এ কেমন দুর্বল দড়ি, যাকে কেবল জোড়াই দিতে হয়? (আমাদের অনুবাদ)। কুরতুবীও একই মূল আর একই পঙক্তি দেন। তারপর ইমরুউল কায়সের একটি পঙক্তি যোগ করেন, যেখানে জোড়া লাগানো এক সুতার কথা আছে। শব্দটা ওয়াসসালনার একই ধাতু থেকে। দড়ি এক টানে পাকানো হয় না। সুতা আর টুকরো জুড়তে জুড়তে তা শক্ত হয়ে ওঠে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the same image from the related noun tawsil, which it says literally means strengthening a rope by adding more strings to its strands. Here, it explains, the meaning is that Allah has kept the guidance continuous, and that certain subjects of counsel are repeated in the Qur'an to make them more effective. Al-Qurtubi also records that al-Hasan read the verb as wasalna, without the doubled middle letter. He notes the reading and moves straight on, and the doubled form, wassalna, is the wording of the verse as it is written and recited.",
+            "bn": "মাআরিফুল কুরআনও একই ছবি টানে এর সমগোত্রীয় শব্দ তাওসীল থেকে। তার ব্যাখ্যায় শব্দটির আক্ষরিক অর্থ, দড়ির আঁশে আরও সুতা যোগ করে তাকে মজবুত করা। এখানে এর মানে, আল্লাহ হিদায়াতের ধারা অবিচ্ছিন্ন রেখেছেন। আর কুরআনে কিছু নসিহতের বিষয় বারবার আসে, যাতে তা আরও গভীরে দাগ কাটে। কুরতুবী আরও উল্লেখ করেন, হাসান ক্রিয়াটি পড়েছেন ওয়াসালনা, মাঝের অক্ষরে তাশদীদ ছাড়া। তিনি কিরাআতটি উল্লেখ করেই সামনে এগিয়ে যান। মুসহাফে লেখা আর তিলাওয়াতে পড়া রূপটি তাশদীদসহ ওয়াসসালনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plain, Detailed, Made Complete",
+          "bn": "স্পষ্ট, বিস্তারিত, পূর্ণাঙ্গ"
+        },
+        "p": [
+          {
+            "en": "Then the glosses. At-Tabari says the people of interpretation said much what he said, though their wordings differ: some said bayyanna, some said fassalna. Bayyanna, We made it plain, comes from Ibn 'Abbas (RA) in al-Baghawi and al-Qurtubi, from Sufyan ibn 'Uyayna in at-Tabari and al-Qurtubi, and from as-Suddi in Ibn Kathir and al-Qurtubi. Fassalna, We set it out in detail, is Mujahid's gloss in at-Tabari and Ibn Kathir.",
+            "bn": "এবার শব্দটির ব্যাখ্যা। তাবারী বলেন, তাফসীরবিদেরা মোটামুটি তাঁর কথাই বলেছেন, যদিও তাঁদের শব্দ আলাদা। কেউ বলেছেন বাইয়ান্না, কেউ ফাসসালনা। বাইয়ান্না মানে আমি স্পষ্ট করেছি। এ ব্যাখ্যা ইবন আব্বাস (রাঃ)-এর, বাগাভী ও কুরতুবীর বর্ণনায়। সুফইয়ান ইবন উয়াইনারও, তাবারী ও কুরতুবীর বর্ণনায়। আর সুদ্দীরও, ইবন কাসীর ও কুরতুবীর বর্ণনায়। ফাসসালনা মানে আমি বিশদভাবে খুলে বলেছি। এটা মুজাহিদের ব্যাখ্যা, তাবারী ও ইবন কাসীরে।"
+          },
+          {
+            "en": "Al-Muyassar joins the two: fassalna wa-bayyanna, We set out and made plain the Qur'an, as a mercy to your people, O Messenger. A third gloss comes through al-Qurtubi from Abu 'Ubayda and al-Akhfash: wassalna means atmamna, We completed it, as when you join something to something else, ka-silatika sh-shay'. The glosses hardly compete. A word set out part by part becomes plain as it goes, and when the parts are all joined it is complete. The rope holds all three meanings at once: each added strand shows more of where it runs, and the rope grows until it reaches.",
+            "bn": "মুয়াসসার দুই ব্যাখ্যাকে এক করে বলে: ফাসসালনা ওয়া বাইয়ান্না। হে রাসূল, তোমার কওমের প্রতি রহমত হিসেবে আমি কুরআনকে বিশদ করেছি, স্পষ্ট করেছি। তৃতীয় ব্যাখ্যা আসে কুরতুবীর মাধ্যমে, আবু উবাইদা ও আখফাশ থেকে: ওয়াসসালনা মানে আতমামনা, আমি তা পূর্ণ করেছি, যেমন তুমি এক জিনিসকে আরেক জিনিসের সঙ্গে জুড়ে দাও। ব্যাখ্যাগুলোর মধ্যে বিরোধ খুব সামান্য। অংশে অংশে খুলে বলা কথা চলতে চলতে স্পষ্ট হয়। সব অংশ জোড়া লাগলে তা পূর্ণ হয়। দড়ির ছবিতে তিনটি অর্থই একসঙ্গে ধরা আছে। প্রতিটি নতুন সুতা দেখিয়ে দেয় দড়িটা কোন দিকে যাচ্ছে, আর দড়ি লম্বা হতে হতে গন্তব্যে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Little by Little, as Mercy",
+          "bn": "অল্প অল্প করে, রহমত হয়ে"
+        },
+        "p": [
+          {
+            "en": "A second line of glosses hears in wassalna not plainness but succession. Al-Qurtubi's first gloss is atba'na ba'dahu ba'dan, We made part of it follow part, and We sent messenger after messenger. Al-Baghawi gives al-Farra': We sent down the verses of the Qur'an, each following the last. Al-Qurtubi then cites ahl al-ma'ani, the scholars of meaning: We made it continuous and successive, sending the Qur'an down part following part, promise and threat, stories and lessons, counsels and admonitions, wanting them to remember and so succeed. Here the rope is lengthened over time rather than thickened.",
+            "bn": "ব্যাখ্যার আরেকটি ধারা ওয়াসসালনার মধ্যে স্পষ্টতার চেয়ে বেশি শোনে ধারাবাহিকতা। কুরতুবীর প্রথম ব্যাখ্যা: আতবা'না বা'দাহু বা'দা, আমি এর এক অংশের পেছনে আরেক অংশ পাঠিয়েছি, আর রাসূলের পর রাসূল পাঠিয়েছি। বাগাভী আনেন ফাররার কথা: আমি কুরআনের আয়াত নাযিল করেছি একটার পর একটা। এরপর কুরতুবী আহলুল মাআনী, অর্থতত্ত্বের আলেমদের কথা আনেন: আমি কুরআনকে লাগাতার আর ধারাবাহিক করেছি, এক অংশের পর আরেক অংশ নাযিল করেছি। তাতে আছে ওয়াদা আর হুঁশিয়ারি, কাহিনি আর শিক্ষা, নসিহত আর উপদেশ। উদ্দেশ্য, তারা যেন উপদেশ নেয় আর সফল হয়। এখানে দড়ি মোটা হচ্ছে না, সময়ের সঙ্গে লম্বা হচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di gives the reason. Wassalna, he writes, means We made it follow on and kept it joined, sending it down little by little, shay'an fa-shay'an, as mercy to them and kindness. They might remember, he says, when its verses are repeated to them and its clear proofs come down at the moment they are needed. Its coming in separate parts was therefore a mercy to them, so why did they object to what was for their own good? Al-Qurtubi, too, reads the verse as a reply to those who asked why the Qur'an was not given to Muhammad ﷺ all at once.",
+            "bn": "সা'দী কারণটাও বলে দেন। তাঁর ভাষায় ওয়াসসালনা মানে, আমি একে লাগাতার রেখেছি, জুড়ে জুড়ে পাঠিয়েছি, অল্প অল্প করে নাযিল করেছি, শাইআন ফাশাইআ। তা করেছি তাদের প্রতি রহমত ও মমতা থেকে। তিনি বলেন, এর আয়াত যখন তাদের সামনে বারবার আসে, আর এর স্পষ্ট প্রমাণগুলো নামে ঠিক প্রয়োজনের মুহূর্তে, তখন তারা হয়তো উপদেশ নেবে। কাজেই ভাগে ভাগে নাযিল হওয়াটা ছিল তাদের জন্য রহমত। তাহলে নিজেদের কল্যাণের জিনিস নিয়েই তারা আপত্তি তুলল কেন? কুরতুবীও আয়াতটিকে তাদের জবাব হিসেবে পড়েন, যারা বলেছিল, মুহাম্মাদ ﷺ-কে পুরো কুরআন একবারে কেন দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This World Joined to the Next",
+          "bn": "দুনিয়ার খবরে আখিরাতের খবর"
+        },
+        "p": [
+          {
+            "en": "What, then, was joined? Qatada, in at-Tabari and Ibn Kathir: Allah joined the word for them in this Qur'an, telling them how He had dealt with those who went before and how He will deal. Al-Baghawi has the first half, and Muqatil: We made plain to the disbelievers of Makka the reports the Qur'an holds of past nations, and how they were punished for their denial. At-Tabari's own gloss gathers these: the reports of those who passed, the punishment that came on them when they belied Our messengers, and what We will do with whoever follows in their tracks, so that they remember, take the lesson and are admonished.",
+            "bn": "তাহলে জোড়া দেওয়া হলো কী? কাতাদা বলেন, তাবারী ও ইবন কাসীরের বর্ণনায়: আল্লাহ এই কুরআনে তাদের জন্য বাণী জুড়ে দিয়েছেন। তিনি জানিয়েছেন, আগে যারা গেছে তাদের সঙ্গে তিনি কী করেছেন, আর ভবিষ্যতে কী করবেন। বাগাভী এর প্রথম অংশটুকু আনেন, সঙ্গে মুকাতিলের কথা: মক্কার কাফিরদের কাছে আমি স্পষ্ট করেছি কুরআনে থাকা অতীত জাতিগুলোর খবর, অস্বীকারের কারণে তাদের কেমন শাস্তি হয়েছিল। তাবারীর নিজের ব্যাখ্যায় এসব এক জায়গায় আসে: বিগত লোকদের খবর, আমার রাসূলদের মিথ্যা বলায় তাদের উপর নেমে আসা শাস্তি, আর তাদের পথ যে ধরবে, তার সঙ্গে আমি কী করব। উদ্দেশ্য, তারা যেন স্মরণ করে, শিক্ষা নেয়, সতর্ক হয়।"
+          },
+          {
+            "en": "Ibn Zayd's line goes furthest. We joined for them, he says, the news of this world with the news of the Hereafter, until it is as if they had seen the Hereafter and witnessed it while still in this world. At-Tabari, al-Qurtubi and al-Baghawi all carry it. In at-Tabari's fuller version he adds: through the signs We show them in this world and things like them. Then he recited 11:103, indeed in that is a sign for those who fear the punishment of the Hereafter, and said: We will fulfil for them what We promised in the Hereafter, as We fulfilled for the prophets what We promised them.",
+            "bn": "ইবন যায়দের কথা সবচেয়ে দূর পর্যন্ত যায়। তিনি বলেন, আমি তাদের জন্য দুনিয়ার খবরের সঙ্গে আখিরাতের খবর জুড়ে দিয়েছি। এমনভাবে যে, যেন তারা আখিরাত চোখে দেখেছে, দুনিয়াতে থেকেই তা প্রত্যক্ষ করেছে। তাবারী, কুরতুবী ও বাগাভী তিনজনই কথাটি এনেছেন। তাবারীর পূর্ণ বর্ণনায় তিনি যোগ করেন: দুনিয়াতে আমি তাদের যেসব নিদর্শন আর তার মতো জিনিস দেখাই, তার মাধ্যমে। তারপর তিনি ১১:১০৩ তিলাওয়াত করেন: নিশ্চয়ই এতে নিদর্শন আছে তার জন্য, যে আখিরাতের শাস্তিকে ভয় করে। আর বলেন: আখিরাতে দেওয়া ওয়াদা আমি তাদের জন্য পূরণ করব, যেমন নবীদের দেওয়া ওয়াদা আমি পূরণ করেছি।"
+          },
+          {
+            "en": "At-Tabari's version ends with what that fulfilment was: judging between the prophets and their peoples. So the joining runs two ways. It ties story to story across the generations, and what was seen in this world to what is promised in the next. A promise already seen kept, as with Musa (AS) and Pharaoh earlier in this surah, makes the promise still to come believable. The last strand is the one no listener has yet seen, and the strands before it carry its weight.",
+            "bn": "তাবারীর বর্ণনায় বাক্যটি শেষ হয় সেই পূরণের বিবরণ দিয়ে: নবী আর তাঁদের কওমের মধ্যে ফয়সালা করে দেওয়া। কাজেই এ জোড়া দুই দিকে চলে। এক দিকে প্রজন্মের পর প্রজন্মের কাহিনি একটার সঙ্গে আরেকটা বাঁধা। অন্য দিকে দুনিয়াতে যা দেখা গেছে, তার সঙ্গে বাঁধা আখিরাতে যা ওয়াদা করা হয়েছে। এই সূরাতেই আগে মূসা (আঃ) আর ফিরআউনের কাহিনিতে পূরণ হওয়া ওয়াদা চোখের সামনে আছে। তা দেখে ভবিষ্যতের ওয়াদাও বিশ্বাস করা সহজ হয়। শেষ সুতাটা এখনো কোনো শ্রোতা দেখেনি। আগের সুতাগুলোই তার ভার বয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quraysh, the Jews, or Both",
+          "bn": "কুরাইশ, ইহুদি, নাকি উভয়ই"
+        },
+        "p": [
+          {
+            "en": "Who are lahum, them? The commentators give three answers. Mujahid, by two chains in at-Tabari, says Quraysh, and al-Qurtubi has the same from him. Ibn Kathir reports it from Mujahid and others and calls it the evident sense, wa-hadha huwa az-zahir. Others said the Jews. At-Tabari's own opening gloss takes in both: We joined the word, O Muhammad, for your people of Quraysh and for the Jews of the Children of Israel. Al-Qurtubi lists the three views, Quraysh, the Jews, and all of them together, and does not choose between them.",
+            "bn": "লাহুম, অর্থাৎ তাদের, বলতে কারা? তাফসীরকারেরা তিনটি উত্তর দেন। তাবারীতে দুটি সনদে মুজাহিদ বলেন, কুরাইশ। কুরতুবীও তাঁর থেকে একই কথা আনেন। ইবন কাসীর এটি মুজাহিদ ও অন্যদের থেকে বর্ণনা করে বলেন, এটাই বাহ্যিক অর্থ, ওয়া হাযা হুয়ায যাহির। আবার কেউ কেউ বলেছেন, ইহুদিরা। তাবারীর নিজের শুরুর ব্যাখ্যা দুই দলকেই ধরে: হে মুহাম্মাদ, তোমার কওম কুরাইশ আর বনী ইসরাঈলের ইহুদিদের জন্য আমি বাণী জুড়ে দিয়েছি। কুরতুবী তিনটি মতই উল্লেখ করেন: কুরাইশ, ইহুদি, আর সবাই একসঙ্গে। কোনোটিকে তিনি বেছে নেন না।"
+          },
+          {
+            "en": "The view that the Jews are meant rests on a report at-Tabari gives on this verse itself. Rifa'a al-Qurazi is reported as saying that it came down about ten men, himself among them. A second chain names the speaker 'Atiyya al-Qurazi and runs the passage on as far as 28:53, we were Muslims before it. Ibn Kathir relays Rifa'a's report through Ibn Jarir and Ibn Abi Hatim, and pauses on who this Rifa'a was: Ibn Qaraza al-Qurazi, he says, while Ibn Manda named him Rifa'a ibn Samaw'al. Neither at-Tabari nor Ibn Kathir grades it, so it stands as an attributed account belonging to this verse.",
+            "bn": "ইহুদিদের কথা বোঝানো হয়েছে, এই মতের ভিত্তি একটি বর্ণনা, যা তাবারী এই আয়াতের আলোচনাতেই আনেন। রিফাআ আল-কুরাযী থেকে বর্ণিত, আয়াতটি দশজন লোকের ব্যাপারে নাযিল হয়েছিল, আর তিনি নিজে তাঁদের একজন। আরেকটি সনদে বক্তা আতিয়্যা আল-কুরাযী, আর সেখানে অংশটি চলে ২৮:৫৩ পর্যন্ত, যেখানে আছে: এর আগেও আমরা মুসলিম ছিলাম। ইবন কাসীর রিফাআর বর্ণনাটি ইবন জারীর ও ইবন আবী হাতিমের সূত্রে আনেন। তারপর থামেন এই রিফাআ কে, সে প্রশ্নে। তাঁর মতে ইবন কারাযা আল-কুরাযী, অথচ ইবন মানদাহ তাঁকে বলেছেন রিফাআ ইবন সামাওআল। তাবারী বা ইবন কাসীর, কেউই বর্ণনাটির মান নির্ণয় করেননি। তাই এটি এই আয়াতেরই এক সূত্রনির্ভর বর্ণনা হিসেবে থাকে।"
+          },
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a saying of the Prophet ﷺ to it. The verse itself names no one. Whether them means Quraysh, the Jews of that time, or both, it describes what was sent to particular people in a particular hour and how some of them received it. It licenses nothing against any community living today, Arab or Jewish, and gives no reader a charge to carry against a neighbour. Its pressure falls the other way, on whoever has the word in hand now and has not yet let it remind him.",
+            "bn": "এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো বাণী যুক্ত করেনি। আয়াত নিজে কারও নাম বলে না। তাদের বলতে কুরাইশ হোক, সে সময়ের ইহুদিরা হোক, বা উভয়ই, আয়াতটি নির্দিষ্ট সময়ে নির্দিষ্ট মানুষের কাছে কী পাঠানো হয়েছিল আর তাদের কেউ কেউ তা কীভাবে নিয়েছিল, সেটুকুই বলে। আজকের কোনো জনগোষ্ঠী, আরব হোক বা ইহুদি, কারও বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিবেশীর বিরুদ্ধে কোনো অভিযোগ তোলার হাতিয়ারও কোনো পাঠককে দেয় না। এর চাপ বরং উল্টো দিকে পড়ে: আজ যার হাতে বাণী আছে, অথচ সে এখনো তাকে উপদেশ দেওয়ার সুযোগ দেয়নি, তার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hope in La'allahum",
+          "bn": "লাআল্লাহুম শব্দের আশা"
+        },
+        "p": [
+          {
+            "en": "La'allahum yatadhakkarun, so that they might remember. Remember what, and to what end? Ibn 'Abbas (RA), in al-Qurtubi: they would remember Muhammad ﷺ and believe in him. At-Tabari carries a related word from him, he means Muhammad, and explains it as though Ibn 'Abbas meant that they might remember Allah's covenant with them concerning Muhammad, and so affirm his prophethood and believe him. 'Ali ibn 'Isa, in al-Qurtubi: they would remember, and fear that what struck those before them would strike them too.",
+            "bn": "লাআল্লাহুম ইয়াতাযাক্কারূন, যাতে তারা স্মরণ করে। কী স্মরণ করবে, আর তার ফল কী হবে? কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন: তারা মুহাম্মাদ ﷺ-কে স্মরণ করবে, আর তাঁর প্রতি ঈমান আনবে। তাবারী তাঁর থেকে কাছাকাছি একটি কথা আনেন, এখানে মুহাম্মাদ উদ্দেশ্য। তাবারী এর ব্যাখ্যা দেন: ইবন আব্বাস যেন বোঝাতে চেয়েছেন, মুহাম্মাদের ব্যাপারে তাদের প্রতি আল্লাহর যে অঙ্গীকার, তারা তা স্মরণ করবে, তাঁর নবুওয়াত মেনে নেবে, তাঁকে সত্য বলে গ্রহণ করবে। কুরতুবীর বর্ণনায় আলী ইবন ঈসা বলেন: তারা স্মরণ করবে, আর ভয় পাবে, আগের লোকদের উপর যা নেমেছিল তা তাদের উপরও নেমে আসতে পারে।"
+          },
+          {
+            "en": "An-Naqqash, as al-Qurtubi relates, has them take admonition from the Qur'an and leave the worship of idols. At-Tabari's own gloss is that they would remember, then take the lesson and be admonished, and al-Muyassar says much the same. As-Sa'di ties the remembering to the way the word was sent: it comes when its verses are repeated to them and its proofs arrive at the moment of need. The readings sit close together, recalling, fearing, leaving and believing, and none of them shuts out the others.",
+            "bn": "কুরতুবী নাক্কাশের মত বর্ণনা করেন: তারা কুরআন থেকে উপদেশ নিয়ে মূর্তিপূজা ছেড়ে দেবে। তাবারীর নিজের ব্যাখ্যা, তারা স্মরণ করবে, তারপর শিক্ষা নেবে, সতর্ক হবে। মুয়াসসারও প্রায় একই কথা বলে। সা'দী স্মরণকে জুড়ে দেন বাণী পাঠানোর ধরনের সঙ্গে: আয়াত যখন বারবার তাদের সামনে আসে, আর প্রমাণ নামে ঠিক প্রয়োজনের সময়, তখনই স্মরণ জাগে। ব্যাখ্যাগুলো পাশাপাশি থাকে: মনে পড়া, ভয় পাওয়া, ছেড়ে দেওয়া, ঈমান আনা। কোনোটিই অন্যটিকে বাদ দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying It a Third Time",
+          "bn": "তৃতীয়বারও বলে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a rule for preaching from the verse. An important trait of the prophets' preaching, it says, was that they conveyed the truth continuously, and rejection did not deter them. If someone did not listen the first time, they said it a second time, and if that failed, a third, without any sign of exhaustion. It adds a limit: no preacher or well-wisher has power to change a heart, but the prophets could keep up the effort without losing heart. Even today, it says, the same principle applies, and those who preach should take serious note of it.",
+            "bn": "মাআরিফুল কুরআন এ আয়াত থেকে দাওয়াতের একটি নিয়ম বের করে। তার ভাষায়, নবীদের দাওয়াতের এক বড় বৈশিষ্ট্য ছিল, তাঁরা লাগাতার সত্য পৌঁছে দিতেন। প্রত্যাখ্যান তাঁদের থামাতে পারত না। কেউ প্রথমবার না শুনলে দ্বিতীয়বার বলতেন। তাতেও কাজ না হলে তৃতীয়বার। ক্লান্তির কোনো ছাপ তাঁদের মধ্যে দেখা যেত না। সঙ্গে একটা সীমাও টেনে দেয়: কোনো দাঈ বা শুভাকাঙ্ক্ষীর হাতে কারও অন্তর বদলানোর ক্ষমতা নেই। তবে নবীরা হতাশ না হয়ে চেষ্টা চালিয়ে যেতে পারতেন। আজও একই নীতি খাটে, বলে মাআরিফুল কুরআন, আর যাঁরা দাওয়াত দেন, তাঁদের কথাটা গুরুত্ব দিয়ে মনে রাখা উচিত।"
+          },
+          {
+            "en": "The surah sets that limit in words a few verses on, in 28:56: you do not guide whom you love, but Allah guides whom He wills. The word is joined strand by strand, and whoever carries it keeps adding strands; whether it holds a heart is not his to decide. And the word has been joined for me too, in a verse heard in prayer, a story met again, a warning that keeps coming back. Each return is part of the joining, not a repetition to skip, and the hope in la'allahum is still waiting for my answer.",
+            "bn": "এ সূরা কয়েক আয়াত পরেই, ২৮:৫৬ আয়াতে, সেই সীমা স্পষ্ট ভাষায় বলে দেয়: তুমি যাকে ভালোবাস তাকে হিদায়াত দিতে পার না, বরং আল্লাহ যাকে চান হিদায়াত দেন। বাণী জোড়া লাগে সুতায় সুতায়। যে তা বয়ে নিয়ে যায়, সে সুতা জুড়তেই থাকে। সেই দড়ি কোনো অন্তরকে বাঁধবে কি না, তা তার হাতে নেই। আর বাণী আমার জন্যও জোড়া হয়ে এসেছে: নামাজে শোনা একটি আয়াতে, আবার দেখা হওয়া একটি কাহিনিতে, বারবার ফিরে আসা একটি সতর্কবাণীতে। প্রতিবার ফিরে আসা সেই জোড়ারই অংশ, এড়িয়ে যাওয়ার মতো পুনরাবৃত্তি নয়। আর লাআল্লাহুম কথাটির আশা এখনো আমার জবাবের অপেক্ষায়।"
+          }
+        ]
+      }
+    ]
+  },
   "28:54": {
     "sections": [
       {
