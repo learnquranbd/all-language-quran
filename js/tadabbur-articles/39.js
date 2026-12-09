@@ -2715,6 +2715,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Phrase in Two Tenses",
+          "bn": "এক কথা, দুই কাল"
+        },
+        "p": [
+          {
+            "en": "The verse closes a short argument. In 39:49 a man rescued from harm says of the blessing that followed: I have only been given it because of knowledge. 39:50 answers that those before them had already said it, and what they used to earn availed them nothing. Then 39:51 opens with fa, so: fa-asabahum sayyi'atu ma kasabu, so the evils of what they earned struck them. The verse is fifteen Arabic words long, and its central phrase, sayyi'atu ma kasabu, the evils of what they earned, is said in it twice.",
+            "bn": "আয়াতটি ছোট্ট এক তর্কের শেষ কথা। ৩৯:৪৯ আয়াতে বিপদ থেকে রেহাই পাওয়া এক মানুষ পরে পাওয়া নিয়ামত সম্পর্কে বলে: এটা আমাকে দেওয়া হয়েছে কেবল জ্ঞানের জোরে। ৩৯:৫০ জবাব দেয়, তাদের আগের লোকেরাও এ কথা বলেছিল, আর তারা যা কামাত তা তাদের কোনো কাজে আসেনি। এরপর ৩৯:৫১ শুরু হয় 'ফা' দিয়ে, অর্থাৎ 'ফলে': ফাআসাবাহুম সাইয়িআতু মা কাসাবূ, ফলে তাদের কামাইয়ের মন্দ তাদের আঘাত করল। আরবিতে আয়াতটি পনেরো শব্দের। আর এর মূল কথাটি, সাইয়িআতু মা কাসাবূ, অর্থাৎ যা তারা কামিয়েছে তার মন্দ, এতে এসেছে দুবার।"
+          },
+          {
+            "en": "The two occurrences differ in time and in target. The first has a past verb, asabahum, it struck them, and its subject is the earlier peoples. The second has a future verb, sa-yusibuhum, it will strike them, and its subject is alladhina zalamu min ha'ula', those of these present people who do wrong. A third clause closes the verse: wa-ma hum bi-mu'jizin, and they will not escape. What already happened is set down as the evidence for what will happen, and the last clause shuts the only door the listeners might have hoped for.",
+            "bn": "দুই জায়গায় কথাটির কাল আলাদা, লক্ষ্যও আলাদা। প্রথমবার ক্রিয়াটি অতীত: আসাবাহুম, তাদের আঘাত করেছিল। এখানে তারা মানে আগের জাতিগুলো। দ্বিতীয়বার ক্রিয়াটি ভবিষ্যৎ: সাইউসীবুহুম, তাদের আঘাত করবে। এখানে তারা মানে আল্লাযীনা যালামূ মিন হা-উলা-ই, অর্থাৎ এখনকার এই লোকদের মধ্যে যারা জুলুম করে। শেষে আরেকটি বাক্যাংশ আয়াতটি বন্ধ করে: ওয়ামা হুম বিমু'জিযীন, তারা পালিয়ে বাঁচতে পারবে না। আয়াতটি অতীতের ঘটনাকে সামনে আনে ভবিষ্যতের প্রমাণ হিসেবে। আর শেষ বাক্যাংশটি বন্ধ করে দেয় সেই একমাত্র দরজা, যেদিক দিয়ে বেরিয়ে যাওয়ার আশা শ্রোতারা করতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hastened in This World",
+          "bn": "দুনিয়াতেই আগাম সাজা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the first clause as a report about the past. Those of the bygone nations who said this saying, he explains, were struck by the wabal of the evils they earned among their deeds, the heavy outcome they brought on themselves, and they were hastened with disgrace in the abode of this world. The Muyassar repeats his gloss almost word for word: they were hastened with disgrace in the life of this world. On this reading the first striking did not wait for the Day of Resurrection. It came early, while those people were still in the world.",
+            "bn": "তাবারী প্রথম বাক্যাংশটিকে অতীতের খবর হিসেবে পড়েন। তাঁর ব্যাখ্যায়, বিগত জাতিগুলোর যারা এ কথা বলেছিল, তাদের উপর পড়েছিল তাদের মন্দ আমলের ওয়াবাল, অর্থাৎ নিজেদের ডেকে আনা ভারী পরিণাম। আর দুনিয়ার ঘরেই তাদের উপর তড়িঘড়ি লাঞ্ছনা নেমে এসেছিল। মুয়াসসার প্রায় হুবহু তাঁর কথাই বলে: দুনিয়ার জীবনেই দ্রুত তাদের লাঞ্ছনায় ফেলা হয়েছিল। এই পাঠে প্রথম আঘাতটি কিয়ামত দিবসের অপেক্ষায় থাকেনি। সে লোকেরা দুনিয়াতে থাকতেই তা আগেভাগে এসে পড়েছিল।"
+          },
+          {
+            "en": "At-Tabari's example is Qarun, who answered his admonishers with the same claim and whom the earth swallowed with his house (28:81); Ibn Kathir points to the same man in 28:76 to 28:78 and to 34:35, and the story is told at 39:49. What deserves notice here is how at-Tabari names the cause. The earlier peoples were struck, he says, for their saying it, and the later ones will be struck as those were. In his reading the sentence of 39:49 is no harmless boast. Saying it is part of what brought the striking.",
+            "bn": "তাবারীর উদাহরণ কারূন। উপদেশ শুনে সেও একই দাবি করেছিল, আর জমিন তাকে তার বাড়িসহ গিলে নিয়েছিল (২৮:৮১)। ইবন কাসীরও একই লোকের দিকে ইঙ্গিত করেন ২৮:৭৬ থেকে ২৮:৭৮ আয়াতে, সঙ্গে ৩৪:৩৫ আয়াতের দিকেও। সে কাহিনি বলা হয়েছে ৩৯:৪৯-এর আলোচনায়। এখানে লক্ষ করার বিষয় হলো, তাবারী কারণটা কীভাবে বলেন। তাঁর কথায়, আগের লোকেরা আঘাত পেয়েছিল কথাটা মুখে আনার কারণে, আর পরের লোকেরাও আঘাত পাবে ঠিক তাদের মতোই। তাঁর পাঠে ৩৯:৪৯-এর বাক্যটি নিছক নিরীহ বড়াই নয়। ওই কথা বলাটাও আঘাত ডেকে আনার কারণগুলোর মধ্যে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Recompense Named Evil",
+          "bn": "যে প্রতিফলের নামও মন্দ"
+        },
+        "p": [
+          {
+            "en": "Read literally, the clause says that the evils themselves struck them. A misdeed is something a person does, so the commentators supply the word the verse leaves unspoken. Al-Qurtubi: the recompense of the evils of their deeds. Al-Baghawi: their recompense, meaning the punishment. At-Tabari and the Muyassar use wabal, the evil consequence. Al-Qurtubi also states the rule behind the wording: the recompense of an evil may itself be called an evil. The punishment is given the name of the act that earned it, and so the verse can say that the evils struck them.",
+            "bn": "আক্ষরিক অর্থে বাক্যটি বলছে, মন্দ কাজগুলো নিজেরাই তাদের আঘাত করল। অথচ মন্দ কাজ তো মানুষ নিজে করে। তাই তাফসীরকারেরা আয়াতের না-বলা শব্দটি জুড়ে দেন। কুরতুবী বলেন: তাদের মন্দ আমলের প্রতিফল। বাগাভী বলেন: তার প্রতিফল, মানে আযাব। তাবারী ও মুয়াসসার আনেন ওয়াবাল শব্দটি, অর্থাৎ মন্দ পরিণাম। শব্দচয়নের পেছনের নিয়মটাও কুরতুবী বলে দেন: মন্দের প্রতিফলকেও কখনো মন্দ বলা হয়। শাস্তি পায় সেই কাজেরই নাম, যে কাজ তাকে ডেকে এনেছে। তাই আয়াত বলতে পারে, মন্দগুলোই তাদের আঘাত করল।"
+          },
+          {
+            "en": "As-Sa'di takes a different route to the same place. Sayyi'at in this position, he says, means punishments, and his reason rests on the word's own root: because they tasu', they distress a person and grieve him. The deed was evil in what it was; the result is evil in how it feels to the person it reaches. On his gloss a single word covers both, the act seen from outside and the consequence felt from within.",
+            "bn": "সা'দী একই জায়গায় পৌঁছান অন্য পথে। তাঁর মতে এ জায়গায় সাইয়িআত মানে শাস্তিসমূহ। তাঁর দেওয়া কারণটি দাঁড়িয়ে আছে শব্দের মূল ধাতুর উপরেই: কারণ এগুলো মানুষকে 'তাসূউ', অর্থাৎ কষ্ট দেয়, দুঃখে ফেলে। কাজটা মন্দ ছিল তার নিজের স্বভাবে। আর পরিণামটা মন্দ এই হিসেবে যে, যার উপর পড়ে তার কাছে তা কষ্টের। তাঁর ব্যাখ্যায় একই শব্দ দুটোকেই ধরে রাখে: বাইরে থেকে দেখা কাজ, আর ভেতর থেকে টের পাওয়া পরিণাম।"
+          },
+          {
+            "en": "The Qur'an uses this naming openly in 42:40: the recompense of an evil is an evil like it. Al-Qurtubi does not cite that verse here, but it shows the usage he describes. For a reader the effect is sobering. The verse does not present what struck the earlier peoples as something foreign that fell on them from outside. It calls it by the name of their own deeds, as though what they had sent out had come back to the door it left from.",
+            "bn": "কুরআন এই নামকরণ খোলাখুলি করেছে ৪২:৪০ আয়াতে: মন্দের প্রতিফল তারই মতো মন্দ। কুরতুবী এখানে সে আয়াতের উল্লেখ করেননি, তবে তিনি যে ব্যবহারের কথা বলেন, আয়াতটি তারই নমুনা। পাঠকের জন্য ব্যাপারটা ভাবনার। আগের জাতিগুলোর উপর যা পড়েছিল, আয়াত তাকে বাইরে থেকে এসে পড়া অচেনা কিছু হিসেবে দেখায় না। তাকে ডাকে তাদেরই আমলের নামে, যেন তারা যা পাঠিয়েছিল, তা ঘুরে এসে দাঁড়িয়েছে সেই দরজাতেই, যেখান থেকে বেরিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Harvests of One Verb",
+          "bn": "এক ক্রিয়ার দুই ফসল"
+        },
+        "p": [
+          {
+            "en": "The verb kasaba, to earn, links the verse to the one before it. 39:50 says that ma kanu yaksibun, what they used to earn, availed them nothing, and Ibn Kathir explains it as all that they had gathered: it did not save them. 39:51 says that the evils of ma kasabu, what they earned, struck them, and at-Tabari and the Muyassar specify what kind of earning that is: min al-a'mal, of deeds. The same root carries two harvests in two verses. The earning they counted on, what they had piled up, did nothing for them. The earning they never counted reached them.",
+            "bn": "কাসাবা, অর্থাৎ কামানো, এই ক্রিয়াটি আয়াতটিকে আগের আয়াতের সঙ্গে জুড়ে দেয়। ৩৯:৫০ বলে, মা কানূ ইয়াকসিবূন, তারা যা কামাত, তা তাদের কোনো কাজে আসেনি। ইবন কাসীর এর ব্যাখ্যা দেন: যা কিছু তারা জমিয়েছিল, তা তাদের বাঁচাতে পারেনি। ৩৯:৫১ বলে, মা কাসাবূ, তারা যা কামিয়েছে, তার মন্দ তাদের আঘাত করল। এখানে তাবারী ও মুয়াসসার স্পষ্ট করে দেন কোন কামাইয়ের কথা: মিনাল আ'মাল, আমলের কামাই। দুটি আয়াতে একই ধাতু দুই রকম ফসলের কথা বলে। যে কামাইয়ের উপর তারা ভরসা করেছিল, সেই জমানো সম্পদ কিছুই করতে পারল না। আর যে কামাইয়ের হিসাব তারা কখনো করেনি, সেটাই এসে তাদের ধরল।"
+          },
+          {
+            "en": "The phrase also reaches further back. 39:48, speaking of the Day of Resurrection, says wa-bada lahum sayyi'atu ma kasabu: the evils of what they earned will appear to them. So within four verses the same three words occur three times. On that Day they appear; in the past they struck; for the wrongdoers now addressed they will strike. The man of 39:49 claimed his gain as his own work. The passage replies that a person's real earnings are what he did, and that these, unlike his wealth, do not stay behind.",
+            "bn": "কথাটি আরও পেছনেও পৌঁছায়। ৩৯:৪৮ আয়াত কিয়ামত দিবসের কথা বলতে গিয়ে বলে, ওয়া বাদা লাহুম সাইয়িআতু মা কাসাবূ: তাদের কামাইয়ের মন্দ সেদিন তাদের সামনে প্রকাশ হয়ে পড়বে। অর্থাৎ চারটি আয়াতের মধ্যে একই তিনটি শব্দ এসেছে তিনবার। সেদিন সেগুলো প্রকাশ পাবে, অতীতে সেগুলো আঘাত করেছিল, আর এখন যাদের সম্বোধন করা হচ্ছে তাদের জালিমদের সেগুলো আঘাত করবে। ৩৯:৪৯-এর মানুষটি নিজের লাভকে নিজের কৃতিত্ব বলে দাবি করেছিল। এই আয়াতগুলোর জবাব: মানুষের আসল কামাই তার আমল। আর ধনসম্পদের মতো তা পেছনে পড়ে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Of These, the Ones Who Wronged",
+          "bn": "এদের মধ্যে যারা জুলুম করেছে"
+        },
+        "p": [
+          {
+            "en": "Who are alladhina zalamu min ha'ula', those who did wrong of these? At-Tabari makes the clause Allah's address to His Prophet ﷺ: those who disbelieved in Allah, O Muhammad, of your people, wronged themselves and said this saying. The Muyassar keeps the address: those of your people, O Messenger, who wronged themselves and said this saying. Al-Baghawi says that here Allah threatens the disbelievers of Makkah. Ibn Kathir glosses ha'ula' simply as those being addressed, and adds that it will strike them just as it struck the earlier ones.",
+            "bn": "আল্লাযীনা যালামূ মিন হা-উলা-ই, এদের মধ্যে যারা জুলুম করেছে, তারা কারা? তাবারী বাক্যটিকে পড়েন নবী ﷺ-এর প্রতি আল্লাহর সম্বোধন হিসেবে: হে মুহাম্মাদ, তোমার কওমের যারা আল্লাহকে অস্বীকার করেছে, নিজেদের উপর জুলুম করেছে আর এ কথা বলেছে। মুয়াসসারও সম্বোধনটা রাখে: হে রাসূল, তোমার কওমের যারা নিজেদের উপর জুলুম করেছে আর এ কথা বলেছে। বাগাভী বলেন, এখানে আল্লাহ মক্কার কাফিরদের শাস্তির হুমকি দিচ্ছেন। ইবন কাসীর হা-উলা-ই শব্দের ব্যাখ্যা দেন শুধু এটুকু: যাদের সম্বোধন করা হচ্ছে। আর যোগ করেন, আগের লোকদের যেমন আঘাত করেছিল, তেমনি এদেরও করবে।"
+          },
+          {
+            "en": "Al-Qurtubi defines the wrong: zalamu means ashraku, they associated partners with Allah, and he places them min ha'ula'i al-umma, of this umma. As-Suddi, in a report at-Tabari cites in support of his own reading, divides the two verses the same way: those before them are the past nations, and those who did wrong of these are of the umma of Muhammad ﷺ. Each reading ties the threat to a wrong: disbelief, association of partners, or the saying itself. The verse narrows it with min, of: not these people as a whole, but those of them who did wrong.",
+            "bn": "কুরতুবী জুলুমের সংজ্ঞা দেন: যালামূ মানে আশরাকূ, তারা আল্লাহর সঙ্গে শরিক করেছে। আর তাদের অবস্থান বলেন মিন হা-উলা-ইল উম্মাহ, এই উম্মাহর মধ্য থেকে। তাবারী নিজের পাঠের সমর্থনে সুদ্দীর যে বর্ণনা আনেন, তাতেও দুটি আয়াত একইভাবে ভাগ করা: তাদের আগের লোকেরা মানে বিগত জাতিগুলো, আর এদের মধ্যে যারা জুলুম করেছে তারা মুহাম্মাদ ﷺ-এর উম্মাহর মধ্য থেকে। প্রতিটি পাঠ হুমকিটিকে বেঁধে দেয় কোনো না কোনো জুলুমের সঙ্গে: কুফর, শিরক, কিংবা ওই কথাটাই। আয়াত নিজেও 'মিন' দিয়ে পরিধি ছোট করে আনে। গোটা জনগোষ্ঠী নয়, কেবল তাদের মধ্যে যারা জুলুম করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunger, the Sword, Badr",
+          "bn": "ক্ষুধা, তরবারি আর বদর"
+        },
+        "p": [
+          {
+            "en": "How would the threat be carried out? At-Tabari answers with what he took to be its fulfilment. They will not escape, he says, but it will strike them, the way of Allah with those who passed on before, and you will not find any change in the way of Allah (33:62). Then: so He did that to them; He brought His disgrace down on them in the near term of this world, and killed them by the sword on the day of Badr. Al-Qurtubi names the means without naming an event: they will be struck by hunger and the sword.",
+            "bn": "হুমকিটা বাস্তবে কীভাবে ঘটবে? তাবারী জবাব দেন সেই ঘটনা দিয়ে, যাকে তিনি এর বাস্তবায়ন মনে করেন। তাঁর কথায়, তারা পালাতে পারবে না, বরং তা তাদের আঘাত করবে। আগে যারা গত হয়েছে তাদের ক্ষেত্রে এটাই আল্লাহর রীতি, আর আল্লাহর রীতিতে তুমি কোনো পরিবর্তন পাবে না (৩৩:৬২)। তারপর তিনি বলেন: আল্লাহ তাদের সঙ্গে তা-ই করলেন। দুনিয়াতেই অচিরে তাদের উপর নিজের লাঞ্ছনা নামালেন, আর বদরের দিনে তরবারি দিয়ে তাদের হত্যা করলেন। কুরতুবী কোনো ঘটনার নাম না নিয়ে কেবল মাধ্যমের কথা বলেন: ক্ষুধা আর তরবারি দিয়ে তারা আঘাত পাবে।"
+          },
+          {
+            "en": "These are the commentators' own applications, and they should be read as theirs: Badr is at-Tabari's reading of the threat, and hunger and the sword are al-Qurtubi's. This needs saying plainly. The verse describes what the text describes: earlier peoples struck for what they earned, and a warning to the wrongdoers among those the Prophet ﷺ addressed. It licenses nothing against any living person or community. It gives no one the right to point at a flood, a sickness, a war or a poverty falling on any people today and pronounce it the evil of what they earned.",
+            "bn": "এগুলো তাফসীরকারদের নিজস্ব প্রয়োগ, আর তাঁদের নামেই সেগুলো পড়তে হবে। বদরের কথা তাবারীর পাঠ, ক্ষুধা আর তরবারির কথা কুরতুবীর। কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু পাঠে আছে: আগের জাতিগুলো তাদের কামাইয়ের কারণে আঘাত পেয়েছিল, আর নবী ﷺ যাদের সম্বোধন করেছিলেন, তাদের জালিমদের প্রতি এসেছিল সতর্কবাণী। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ কোনো জাতির উপর বন্যা, রোগ, যুদ্ধ বা দারিদ্র্য নেমে এলে তার দিকে আঙুল তুলে 'এ তাদের কামাইয়ের মন্দ' বলে রায় দেওয়ার অধিকার এটি কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Race Already Decided",
+          "bn": "যে দৌড়ের ফল আগেই জানা"
+        },
+        "p": [
+          {
+            "en": "Wa-ma hum bi-mu'jizin: and they will not escape. At-Tabari spells it out as flight: they will not slip away from their Lord or outrun Him, fleeing in the land from His punishment when it comes down on them. The Muyassar and al-Qurtubi use the same pair of words: they are not getting away from Allah, nor getting ahead of Him. The English abridgement of Ibn Kathir renders it: they will never be able to escape. The picture in each gloss is a race, and the verse announces its result before anyone has started running.",
+            "bn": "ওয়ামা হুম বিমু'জিযীন: তারা পালিয়ে বাঁচতে পারবে না। তাবারী একে পালানোর ছবিতে খুলে বলেন: তাদের উপর আযাব নেমে এলে জমিনে ছুটে পালিয়ে তারা তাদের রবের হাত ফসকে যেতে পারবে না, তাঁকে পেছনে ফেলে এগিয়েও যেতে পারবে না। মুয়াসসার ও কুরতুবী একই শব্দজোড়া ব্যবহার করেন: তারা আল্লাহকে এড়িয়ে যেতে পারবে না, তাঁকে ছাড়িয়েও যেতে পারবে না। ইবন কাসীরের ইংরেজি সংক্ষেপে এর অনুবাদ: তারা কখনোই পালাতে পারবে না। প্রতিটি ব্যাখ্যায় ছবিটা দৌড়ের। আর কেউ দৌড় শুরু করার আগেই আয়াত তার ফল ঘোষণা করে দেয়।"
+          },
+          {
+            "en": "Al-Baghawi gives a reason instead of a synonym: they are not escaping, because their return is to Allah. His gloss moves the question. It is no longer whether a person can run fast enough or far enough, but where every road he takes comes out. Escape needs a place beyond reach, somewhere the road does not lead back. On al-Baghawi's reading there is no such place, because every path ends in the return to Him, however long it seems to run.",
+            "bn": "বাগাভী সমার্থক শব্দ না দিয়ে কারণ দেখান: তারা পালাতে পারবে না, কারণ তাদের ফিরে যাওয়া আল্লাহরই কাছে। তাঁর ব্যাখ্যা প্রশ্নটাকেই সরিয়ে দেয়। প্রশ্ন আর এটা থাকে না যে মানুষ কত জোরে বা কত দূরে দৌড়াতে পারে। প্রশ্ন হয়ে দাঁড়ায়, সে যে পথই ধরুক, সে পথ গিয়ে শেষ হয় কোথায়। পালাতে হলে এমন জায়গা চাই, যা নাগালের বাইরে, যেখান থেকে পথ আর ফিরে আসে না। বাগাভীর পাঠে এমন কোনো জায়গা নেই। পথ যত লম্বাই মনে হোক, প্রতিটি পথ শেষ হয় তাঁর কাছে ফিরে যাওয়ায়।"
+          },
+          {
+            "en": "As-Sa'di's comment joins the verse's two halves: they are no better than those, and no immunity was written for them in the scriptures. His wording follows 54:43: are your disbelievers better than those, or do you have an immunity in the scriptures? The earlier peoples were struck for what they earned. The later ones have no different nature and no written exemption, so nothing sets them apart from the same outcome. The past clause becomes a mirror held up to the future one.",
+            "bn": "সা'দীর মন্তব্য আয়াতের দুই অংশকে জোড়া দেয়: তারা ওদের চেয়ে ভালো নয়, আর আসমানি কিতাবগুলোতে তাদের জন্য কোনো দায়মুক্তি লেখা হয়নি। তাঁর কথাগুলো ৫৪:৪৩ আয়াতের শব্দ অনুসরণ করে: তোমাদের কাফিররা কি ওদের চেয়ে ভালো, নাকি কিতাবগুলোতে তোমাদের জন্য দায়মুক্তি লেখা আছে? আগের লোকেরা তাদের কামাইয়ের জন্য আঘাত পেয়েছিল। পরের লোকদের স্বভাবও আলাদা নয়, তাদের হাতে লিখিত ছাড়পত্রও নেই। তাই একই পরিণাম থেকে তাদের আলাদা করে রাখার মতো কিছু নেই। অতীতের বাক্যাংশটি এভাবে ভবিষ্যতের বাক্যাংশের সামনে আয়না হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision, Then an Open Door",
+          "bn": "রিযিক, তারপর খোলা দরজা"
+        },
+        "p": [
+          {
+            "en": "The verse after it, 39:52, asks: do they not know that Allah extends provision for whom He wills and restricts it? Ibn Kathir explains: He gives plenty to some and restricts the provision of others, and in that is a lesson and a proof. Read after 39:51, the question removes the ground the claim of 39:49 stood on. Wealth was never a certificate of merit, since provision widens and narrows by His will. Nor is a delay before the consequence the immunity that, in as-Sa'di's words, was never written for them.",
+            "bn": "পরের আয়াত, ৩৯:৫২, প্রশ্ন করে: তারা কি জানে না, আল্লাহ যার জন্য ইচ্ছা রিযিক প্রশস্ত করেন আর যার জন্য ইচ্ছা সংকুচিত করেন? ইবন কাসীর ব্যাখ্যা করেন: তিনি কাউকে প্রচুর দেন, কারও রিযিক সীমিত রাখেন, আর এতে আছে শিক্ষা ও প্রমাণ। ৩৯:৫১-এর পরে প্রশ্নটি পড়লে ৩৯:৪৯-এর দাবির পায়ের নিচের মাটি সরে যায়। সম্পদ কখনো যোগ্যতার সনদ ছিল না, কারণ রিযিক বাড়ে-কমে তাঁরই ইচ্ছায়। আর পরিণাম আসতে দেরি হওয়াও সেই দায়মুক্তি নয়, সা'দীর ভাষায় যা তাদের জন্য কখনো লেখা হয়নি।"
+          },
+          {
+            "en": "The passage does not end on the threat. Two verses later, 39:53 calls on those who have transgressed against themselves not to despair of Allah's mercy, and 39:54 and 39:55 urge a return to Him before the punishment comes. The same audience that hears it will strike them is told, almost at once, how to turn back. None of the commentaries fetched for this verse attaches a hadith to it, and none is needed to see the shape of the passage: a warning, with the door still open behind it.",
+            "bn": "আয়াতগুলো হুমকিতে এসে থেমে যায় না। দুই আয়াত পরেই ৩৯:৫৩ ডাক দেয়, যারা নিজেদের উপর বাড়াবাড়ি করেছে তারা যেন আল্লাহর রহমত থেকে নিরাশ না হয়। আর ৩৯:৫৪ ও ৩৯:৫৫ তাগিদ দেয়, আযাব আসার আগেই তাঁর দিকে ফিরে এসো। যে শ্রোতারা শুনল 'তাদের আঘাত করবে', তাদেরকেই প্রায় সঙ্গে সঙ্গে ফেরার পথ দেখিয়ে দেওয়া হলো। এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। আর আয়াতগুলোর গড়ন বুঝতে হাদীসের দরকারও পড়ে না: সামনে সতর্কবাণী, পেছনে তখনো খোলা দরজা।"
+          },
+          {
+            "en": "The verse's own audience was the people of the Prophet's ﷺ time, and on at-Tabari's reading the threat came true at Badr. A reader today takes from it a pattern, not a verdict on anyone else. What a person earns is not left behind in the past. It travels toward him, and the time to change what is on its way is the time before it arrives. So the question the verse leaves with you is about yourself: what are you earning now, and would you want to meet it?",
+            "bn": "আয়াতের নিজের শ্রোতা ছিল নবী ﷺ-এর সময়ের লোকেরা, আর তাবারীর পাঠে হুমকিটি সত্য হয়েছিল বদরে। আজকের পাঠক এ থেকে নেন একটা নিয়ম, অন্য কারও বিরুদ্ধে কোনো রায় নয়। মানুষ যা কামায়, তা অতীতে ফেলে আসা যায় না। তা তার দিকেই এগিয়ে আসে। আর পথে থাকা জিনিসটা বদলানোর সময় হলো তা এসে পৌঁছানোর আগের সময়টুকু। তাই আয়াত আপনার কাছে যে প্রশ্ন রেখে যায়, তা আপনার নিজেকে নিয়েই: এখন আপনি কী কামাচ্ছেন, আর সেটার মুখোমুখি হতে কি আপনি চাইবেন?"
+          }
+        ]
+      }
+    ]
+  },
   "39:53": {
     "sections": [
       {

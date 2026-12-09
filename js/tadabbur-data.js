@@ -52569,6 +52569,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The treasuries of Allah's mercy are His alone. Do not resent what He gives another, and do not act as though you decide who deserves guidance or good.",
     "lessonBn": "আল্লাহর রহমতের ভান্ডার কেবল তাঁরই। অন্যকে তিনি যা দেন তাতে মনে কষ্ট পাবেন না, আর কে হিদায়াত বা কল্যাণের যোগ্য, তা যেন আপনিই ঠিক করেন, এমন আচরণ করবেন না।"
+  },
+  "39:51": {
+    "reflectionEn": "The same words come twice in a single verse: the evils of what they earned. First they struck people long gone, who had said what the man of the previous verse says, that what they were given came from their own knowledge. Then they will strike those of the present hearers who do wrong, and no one outruns them. Their wealth did nothing for them; their deeds reached them. What a person earns does not stay behind in the past. It travels toward him. Yet the threat is spoken in the future tense, and a warning heard in time is a mercy. What am I earning now that I would not want to meet? And what can I still undo before it arrives?",
+    "reflectionBn": "একই আয়াতে একই কথা দুবার এসেছে: তাদের কামাইয়ের মন্দ। প্রথমবার তা আঘাত করেছিল অনেক আগে চলে যাওয়া লোকদের। তারাও বলেছিল, যা পেয়েছি নিজের জ্ঞানের জোরে পেয়েছি, ঠিক আগের আয়াতের সেই মানুষটির মতো। দ্বিতীয়বার কথাটা ভবিষ্যতের: এখনকার শ্রোতাদের মধ্যে যারা জুলুম করে, তাদেরও তা আঘাত করবে, আর কেউ তাকে পেছনে ফেলে পালাতে পারবে না। তাদের ধনসম্পদ কোনো কাজে আসেনি, কাজে এসেছে কেবল তাদের আমল, আর তা ফিরে এসেছে তাদেরই দিকে। মানুষ যা কামায়, তা অতীতে পড়ে থাকে না, তার দিকেই এগিয়ে আসে। তবু হুমকিটা ভবিষ্যৎ কালে বলা, আর সময় থাকতে শোনা সতর্কবাণী আসলে রহমত। আমি এখন কী কামাচ্ছি, যার মুখোমুখি হতে আমি চাই না? আর সেটা এসে পৌঁছানোর আগে কী এখনো শুধরে নিতে পারি?",
+    "pointsEn": [
+      "If what I did this week came back to me as its result, which deed would I least want to meet?",
+      "Where have I credited a gain to my own cleverness, as the man in the previous verse did, and forgotten who gave it?",
+      "Do I take the delay of a consequence as proof that there will not be one?",
+      "When hardship falls on someone else, do I rush to call it what they earned, a verdict this verse never handed to me?",
+      "Which wrong can I set right today, while the warning is still about the future?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে যা করেছি, তা যদি ফল হয়ে আমার কাছে ফিরে আসে, কোন কাজটার মুখোমুখি হতে আমার সবচেয়ে বেশি ভয়?",
+      "আগের আয়াতের মানুষটির মতো কোথায় আমি কোনো লাভকে নিজের বুদ্ধির কৃতিত্ব বলে ধরে নিয়েছি, আর ভুলে গেছি কে দিয়েছেন?",
+      "পরিণাম আসতে দেরি হচ্ছে বলে কি আমি ধরে নিই যে পরিণাম আর আসবেই না?",
+      "অন্য কারও উপর বিপদ এলে আমি কি তাড়াহুড়ো করে বলে ফেলি, এ তার কামাইয়ের ফল? অথচ এমন রায় দেওয়ার ভার এ আয়াত আমাকে দেয়নি।",
+      "সতর্কবাণীটা যতক্ষণ ভবিষ্যতের কথা বলছে, তার মধ্যেই আজ কোন অন্যায়টা আমি শুধরে নিতে পারি?"
+    ],
+    "lessonEn": "What you earn comes back to you, so never take wealth or delay as a sign of safety: turn back to Allah and set your wrongs right while there is time.",
+    "lessonBn": "মানুষ যা কামায় তা তার কাছেই ফিরে আসে। তাই ধনসম্পদ বা পরিণামের দেরিকে নিরাপত্তার আলামত ভাববেন না। সময় থাকতেই আল্লাহর দিকে ফিরে আসুন, আর নিজের অন্যায়গুলো শুধরে নিন।"
   }
 };
 
