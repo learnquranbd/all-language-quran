@@ -43321,6 +43321,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn your whole self toward the One who made the heavens and the earth, and let that turning also mean turning away from everything that sets.",
     "lessonBn": "যিনি আসমান ও জমিন সৃষ্টি করেছেন, পুরো নিজেকে তাঁর দিকে ফেরান, আর সেই ফেরার অর্থ হোক, যা কিছু ডুবে যায় তা থেকে মুখ ফিরিয়ে নেওয়া।"
+  },
+  "6:66": {
+    "reflectionEn": "Nine words in Arabic, and two of them carry the hardest news a messenger can be given: your people. Those who had known him longest called the message false. The verse does not soften that. It sets a short, firm clause beside it: and it is the truth. Their refusal changes nothing about what the message is. Then comes a sentence for him to say aloud: I am not a keeper over you. His task was to deliver it plainly and warn clearly, and to leave their hearts and their deeds to the One who judges. When those closest to me turn from what I know is true, do I start doubting the truth, or reach for a control over them that was never mine?",
+    "reflectionBn": "আরবিতে মাত্র নয়টি শব্দ। তার দুটিতেই এমন খবর, যা একজন রাসূলের জন্য সবচেয়ে কঠিন: তোমার কওম। যারা তাঁকে সবচেয়ে বেশি দিন ধরে চিনত, তারাই বাণীটাকে মিথ্যা বলল। আয়াত কথাটা নরম করে না। তার পাশে ছোট্ট একটা দৃঢ় বাক্য বসিয়ে দেয়: অথচ এটাই সত্য। ওরা মানল কি মানল না, তাতে বাণীর সত্যতায় কিছুই বদলায় না। এরপর তাঁকে মুখে বলার জন্য একটা বাক্য দেওয়া হয়: আমি তোমাদের উপর তত্ত্বাবধায়ক নই। তাঁর কাজ ছিল পরিষ্কার করে পৌঁছে দেওয়া, স্পষ্ট করে সতর্ক করা। ওদের অন্তর আর আমলের ভার যিনি বিচার করবেন, তাঁর হাতে। আমার সবচেয়ে কাছের মানুষেরা যখন এমন কিছু থেকে মুখ ফিরিয়ে নেয়, যা আমি সত্য বলে জানি, তখন কি আমি সত্যটাকেই সন্দেহ করতে শুরু করি? নাকি ওদের উপর এমন নিয়ন্ত্রণ খাটাতে চাই, যা কখনো আমার ছিলই না?",
+    "pointsEn": [
+      "When people I love reject something true, does my confidence in it rise and fall with their opinion?",
+      "Is there a truth I have been weighing by how many accept it, rather than by where it came from?",
+      "Where have I tried to be someone's keeper, pushing past reminding them into watching and pressing them?",
+      "Have I said clearly what I needed to say, or used 'I am not responsible for them' as a reason never to say it?",
+      "If I am the one turning away from something, what would it take for me to hear it as truth and not as one more opinion?"
+    ],
+    "pointsBn": [
+      "প্রিয় মানুষেরা কোনো সত্য প্রত্যাখ্যান করলে সে সত্যের উপর আমার আস্থা কি তাদের মতের সঙ্গে ওঠানামা করে?",
+      "এমন কোনো সত্য কি আছে, যাকে আমি মাপছি কতজন মানল তা দিয়ে, কোথা থেকে এল তা দিয়ে নয়?",
+      "কোথায় আমি কারও তত্ত্বাবধায়ক হতে চেয়েছি, মনে করিয়ে দেওয়া ছাড়িয়ে তার উপর নজরদারি আর চাপ দেওয়া পর্যন্ত চলে গেছি?",
+      "যা বলা দরকার ছিল, তা কি আমি পরিষ্কার করে বলেছি? নাকি 'ওদের দায় তো আমার নয়' বলে কথাটা কখনো মুখেই আনিনি?",
+      "মুখ ফিরিয়ে নেওয়া মানুষটা যদি আমি নিজেই হই, তবে কথাটাকে আরেকটা মত হিসেবে নয়, সত্য হিসেবে শুনতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Hold to the truth even when those closest to you deny it, convey it clearly, and leave their hearts to Allah, for you were never made their keeper.",
+    "lessonBn": "কাছের মানুষেরা অস্বীকার করলেও সত্যকে আঁকড়ে থাকুন, পরিষ্কার করে পৌঁছে দিন, আর তাদের অন্তরের ভার আল্লাহর হাতে ছেড়ে দিন, কারণ আপনাকে তাদের তত্ত্বাবধায়ক বানানো হয়নি।"
   }
 };
 

@@ -5059,6 +5059,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words After the Warning",
+          "bn": "সতর্কবাণীর পরে নয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The verse is nine words in Arabic, in two halves. Wa-kadhdhaba bihi qawmuka wa-huwa l-haqq: and your people have denied it, while it is the truth. Qul lastu 'alaykum bi-wakil: say, I am not a keeper over you. The first half tells the Prophet ﷺ what his people have done. The second gives him a sentence to say to them. Even that sentence speaks about him rather than about them: it defines his role once the refusal has happened, and stops there.",
+            "bn": "আরবিতে আয়াতটি নয়টি শব্দের, দুই ভাগে। ওয়া কাযযাবা বিহী কাওমুকা ওয়া হুয়াল হাক্ক: তোমার কওম একে মিথ্যা বলেছে, অথচ এটাই সত্য। কুল লাসতু আলাইকুম বিওয়াকীল: বলো, আমি তোমাদের উপর তত্ত্বাবধায়ক নই। প্রথম ভাগে নবী ﷺ-কে জানানো হচ্ছে, তাঁর কওম কী করেছে। দ্বিতীয় ভাগে তাঁকে একটা বাক্য দেওয়া হচ্ছে, যা তিনি ওদের বলবেন। সেই বাক্যও ওদের নিয়ে নয়, তাঁকে নিয়ে। প্রত্যাখ্যান ঘটে যাওয়ার পর তাঁর দায়িত্ব কতটুকু, বাক্যটা শুধু সেটুকু ঠিক করে দেয়, এর বেশি কিছু বলে না।"
+          },
+          {
+            "en": "It follows straight on from 6:65, where he was told to say that Allah is able to send punishment upon them; the reflection on that verse treats what the warning contains. Before it, 6:63 and 6:64 asked who rescues them from the darkness of land and sea, answered that Allah does, and noted that they still associate others with Him. After it, 6:67 says that every report has its settled time, and you will come to know.",
+            "bn": "আয়াতটি সরাসরি ৬:৬৫-এর পরে, যেখানে তাঁকে বলতে বলা হয়েছিল যে আল্লাহ ওদের উপর শাস্তি পাঠাতে সক্ষম। সেই সতর্কবাণীতে কী কী আছে, তা ওই আয়াতের আলোচনায় এসেছে। তার আগে ৬:৬৩ ও ৬:৬৪ প্রশ্ন তুলেছে, জল-স্থলের অন্ধকার থেকে কে ওদের উদ্ধার করে। উত্তরও দিয়েছে: আল্লাহ। তবু ওরা তাঁর সঙ্গে শরিক করে। আর পরে ৬:৬৭ বলে, প্রতিটি খবরের একটা থিতু হওয়ার সময় আছে, আর তোমরা শীঘ্রই জানবে।"
+          },
+          {
+            "en": "So the verse stands at a hinge. The argument has been made, the warning given, and now the rejection is recorded. What is left is to say what the messenger's task is after that rejection, and the closing command does exactly that. It is short because it has no need to be long: one clause of report, one of correction, one of instruction.",
+            "bn": "তাই আয়াতটা যেন একটা কবজা, যার উপর আলোচনা মোড় নেয়। যুক্তি দেওয়া হয়ে গেছে, সতর্ক করা হয়ে গেছে, এবার প্রত্যাখ্যানের খবরটা লিখে রাখা হলো। বাকি থাকে একটাই প্রশ্ন: এরপর রাসূলের কাজ কী? শেষের আদেশটা ঠিক সেই প্রশ্নের জবাব। আয়াত ছোট, কারণ বড় হওয়ার দরকার নেই। একটা অংশ খবর দেয়, একটা ভুল শুধরে দেয়, একটা নির্দেশ দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denied What: Book or Threat",
+          "bn": "কী অস্বীকার করল: কিতাব, নাকি হুমকি"
+        },
+        "p": [
+          {
+            "en": "The commentators read the pronoun in bihi, it, two ways. Most take it to be the Quran. Ibn Kathir: the Quran you brought them, along with the guidance and the clear explanation. At-Tabari relays from as-Suddi, in report 13381 of his tafsir: Quraysh denied the Quran, and it is the truth. Al-Qurtubi and as-Sa'di both gloss it as the Quran, al-Muyassar writes this Quran, and al-Baghawi gives the Quran as his first reading.",
+            "bn": "বিহী শব্দের সর্বনাম 'এটা' কীসের দিকে ফেরে, তাফসীরকারেরা তা দুইভাবে পড়েছেন। বেশিরভাগের মতে এটা কুরআন। ইবন কাসীর বলেন: যে কুরআন তুমি ওদের কাছে এনেছ, সঙ্গে হিদায়াত আর স্পষ্ট বর্ণনা। তাবারী তাঁর তাফসীরের ১৩৩৮১ নম্বর বর্ণনায় সুদ্দী থেকে আনেন: কুরাইশ কুরআনকে মিথ্যা বলেছে, অথচ তা সত্য। কুরতুবী ও সা'দী দুজনেই একে কুরআন বলে ব্যাখ্যা করেন। মুয়াসসার লেখে 'এই কুরআন'। বাগাভীও প্রথম মত হিসেবে কুরআনের কথাই বলেন।"
+          },
+          {
+            "en": "At-Tabari's own wording points elsewhere: your people, O Muhammad, have denied what you say, what you tell them and the threat you threaten them with. He then names that threat as the one just issued in 6:65, made against them for persisting in their shirk. Al-Baghawi records a second view under and it is said: it means the punishment. So the two sides are the Quran as a whole, and the warned punishment in particular, which at-Tabari and al-Baghawi's second view hold.",
+            "bn": "তাবারীর নিজের ভাষ্য অন্য দিকে ইঙ্গিত করে। তিনি বলেন: হে মুহাম্মাদ, তুমি যা বলো, যে খবর দাও আর যে শাস্তির হুমকি শোনাও, তোমার কওম তা মিথ্যা বলেছে। এরপর তিনি স্পষ্ট করেন, এ হুমকি সেটাই, যা ৬:৬৫-এ এইমাত্র দেওয়া হলো, শিরকে অটল থাকার কারণে। বাগাভী 'বলা হয়' দিয়ে দ্বিতীয় একটি মত আনেন: এখানে উদ্দেশ্য শাস্তি। ফলে দুটি দিক দাঁড়ায়। এক দিকে পুরো কুরআন। অন্য দিকে বিশেষভাবে সতর্ক করা শাস্তি, যা তাবারীর মত এবং বাগাভীর দ্বিতীয় মত।"
+          },
+          {
+            "en": "At-Tabari himself does not set the two against each other. After giving his reading, he writes that the people of interpretation said something like it, and the report he brings to show this is as-Suddi's, which says the Quran. This article lists both readings and leaves them side by side, as the commentators do, without ruling between them.",
+            "bn": "তাবারী নিজে দুটিকে মুখোমুখি দাঁড় করান না। নিজের ব্যাখ্যা দেওয়ার পর তিনি লেখেন, ব্যাখ্যাকারেরাও প্রায় এ কথাই বলেছেন। আর প্রমাণ হিসেবে যে বর্ণনা আনেন, সেটা সুদ্দীর, যেখানে বলা আছে কুরআন। এ লেখা দুটি মতই উল্লেখ করছে এবং তাফসীরকারদের মতো পাশাপাশি রেখে দিচ্ছে, কোনোটির পক্ষে রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Truth Refusal Cannot Move",
+          "bn": "প্রত্যাখ্যানে যে সত্য নড়ে না"
+        },
+        "p": [
+          {
+            "en": "The second clause, wa-huwa l-haqq, is set directly against the denial, and each commentator says in his own way what kind of truth it is. Ibn Kathir: the truth beyond which there is no truth. As-Sa'di: the truth in which there is no doubt and to which no uncertainty attaches. Al-Muyassar: the Book that is truthful in everything it brought. Al-Qurtubi reads it more narrowly: al-qasas al-haqq, the true accounts, the reports the Quran relates.",
+            "bn": "দ্বিতীয় অংশ, ওয়া হুয়াল হাক্ক, সরাসরি অস্বীকারের মুখোমুখি বসানো। এটা কেমন সত্য, প্রত্যেক তাফসীরকার নিজের ভাষায় তা বলেছেন। ইবন কাসীরের মতে, এমন সত্য যার পরে আর কোনো সত্য নেই। সা'দীর মতে, এমন সত্য যাতে কোনো সংশয় নেই, কোনো সন্দেহও তাকে ছুঁতে পারে না। মুয়াসসার বলে, এ সেই কিতাব যা নিজের আনা প্রতিটি বিষয়ে সত্যবাদী। কুরতুবী অর্থটা একটু সরু করে পড়েন: আল-কাসাসুল হাক্ক, অর্থাৎ সত্য কাহিনি, কুরআন যেসব ঘটনা বর্ণনা করে।"
+          },
+          {
+            "en": "At-Tabari, true to his reading of it, explains al-haqq as the threat: the truth about which there is no doubt that it will come to pass, if they do not repent and turn back from their disobedience to Allah and their shirk, to obedience to Allah and faith in Him. On his reading the threat is certain and also conditional: the way out is named in the same sentence that confirms it.",
+            "bn": "তাবারী 'এটা'-র যে অর্থ নিয়েছেন, তার সঙ্গে মিলিয়েই আল-হাক্ক ব্যাখ্যা করেন হুমকি হিসেবে। তাঁর ভাষায়, এমন সত্য যা নিশ্চিতভাবে ঘটবে, যদি ওরা তওবা না করে, আল্লাহর নাফরমানি আর শিরক ছেড়ে আল্লাহর আনুগত্য ও ঈমানের দিকে ফিরে না আসে। তাঁর ব্যাখ্যায় হুমকি একদিকে নিশ্চিত, অন্যদিকে শর্তযুক্ত। যে বাক্য সতর্কবাণীকে পাকা করছে, বেরোনোর পথটাও বলা হয়েছে সেই বাক্যেই।"
+          },
+          {
+            "en": "Al-Qurtubi also records that Ibn Abi 'Abla read the verb with a feminine ending, wa-kadhdhabat. As the verse stands in the mushaf, it puts the denial and the truth in one line, and the truth has the last word in it. The denial is a fact about the people; the truth is a fact about the message. A message does not become false because many refuse it, nor true because many accept it.",
+            "bn": "কুরতুবী আরও জানান, ইবন আবী আবলা ক্রিয়াটি স্ত্রীলিঙ্গের চিহ্ন দিয়ে পড়েছেন: ওয়া কাযযাবাত। মুসহাফে যেভাবে আছে, সেভাবে আয়াতটি অস্বীকার আর সত্যকে একই লাইনে রেখেছে, এবং শেষ কথাটা সত্যের। অস্বীকার মানুষগুলোর অবস্থা জানায়। সত্য জানায় বাণীটা কী। অনেকে প্রত্যাখ্যান করলেই কোনো বাণী মিথ্যা হয়ে যায় না, আবার অনেকে মেনে নিলেই সত্য হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refused by His Own Tribe",
+          "bn": "নিজের গোত্রের প্রত্যাখ্যান"
+        },
+        "p": [
+          {
+            "en": "Qawmuka, your people. Ibn Kathir names them: Quraysh. As-Suddi, in the report at-Tabari carries, says the same. Ma'arif al-Qur'an adds the detail that gives the word its weight: the Prophet ﷺ was himself of the same tribe. The denial did not come from strangers, but from his own tribe. Al-Muyassar phrases it with a careful limit, the disbelievers among your people, so that those of his tribe who believed are not counted with the deniers.",
+            "bn": "কাওমুকা, তোমার কওম। ইবন কাসীর নাম বলে দেন: কুরাইশ। তাবারীর আনা বর্ণনায় সুদ্দীও একই কথা বলেন। মাআরিফুল কুরআন এমন একটি তথ্য যোগ করে, যাতে শব্দটার ভার বোঝা যায়: নবী ﷺ নিজেও ছিলেন সেই গোত্রেরই মানুষ। অস্বীকারটা অচেনা লোকদের কাছ থেকে আসেনি। এসেছিল তাঁর নিজের গোত্র থেকে। মুয়াসসার কথাটা একটা সীমা টেনে বলে: তোমার কওমের কাফিররা। ফলে তাঁর গোত্রের যারা ঈমান এনেছিল, তারা অস্বীকারকারীদের দলে পড়ে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also reads the reply in a particular setting. In its account, the Prophet ﷺ was told to say to those asking about the precise time when the promised punishment would come that he had not been appointed to do that for them. The time of everything, it adds, is fixed in Allah's knowledge, and it will come when it comes. That reading belongs to Ma'arif, and it ties this verse closely to the one after it.",
+            "bn": "মাআরিফুল কুরআন জবাবটাকে একটা নির্দিষ্ট প্রেক্ষাপটে পড়ে। তার বর্ণনায়, প্রতিশ্রুত শাস্তি ঠিক কবে আসবে, যারা এ প্রশ্ন করছিল, নবী ﷺ-কে তাদের বলতে বলা হয়েছে যে এ কাজের জন্য তাঁকে নিযুক্ত করা হয়নি। মাআরিফ আরও বলে, সবকিছুর সময় আল্লাহর জ্ঞানে নির্ধারিত, আর তা আসবে নিজের সময়েই। এ ব্যাখ্যা মাআরিফের নিজের, আর এটি আয়াতটিকে পরের আয়াতের সঙ্গে ঘনিষ্ঠভাবে জুড়ে দেয়।"
+          },
+          {
+            "en": "The verse describes what it describes: Quraysh of the Prophet's own day, as the commentators name them, who denied what had come to them. It puts no label on any people living now, and it licenses nothing against any person or community. Your people is a word spoken to one man about his own tribe. What it leaves for a later reader is not a verdict on others but the experience it names: being refused by those one belongs to.",
+            "bn": "আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: নবী ﷺ-এর নিজের সময়ের কুরাইশ, তাফসীরকারেরা যাদের নাম বলেছেন, যারা তাদের কাছে আসা বাণী মিথ্যা বলেছিল। আজকের কোনো জনগোষ্ঠীর গায়ে এ আয়াত কোনো তকমা লাগায় না, কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। তোমার কওম কথাটা একজন মানুষকে তাঁর নিজের গোত্র সম্পর্কে বলা। পরের যুগের পাঠকের জন্য এখানে অন্যদের নিয়ে কোনো রায় নেই। আছে কেবল এক অভিজ্ঞতার নাম: আপন লোকদের কাছেই প্রত্যাখ্যাত হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Watcher, Accountant, Enforcer",
+          "bn": "পাহারাদার, হিসাবরক্ষক, জবরদস্তিকারী"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss wakil with a small cluster of words. At-Tabari: say to them, O Muhammad, I am not a hafiz over you nor a raqib, a keeper nor a watcher; I am only a messenger who conveys to you what I was sent with. As-Suddi, in the same report: al-wakil is al-hafiz. Ibn Kathir: I am not a keeper over you, and I have not been put in charge of you. Al-Muyassar repeats keeper and watcher, adding: I am only Allah's messenger.",
+            "bn": "ওয়াকীল শব্দের ব্যাখ্যায় তাফসীরকারেরা কয়েকটি কাছাকাছি শব্দ ব্যবহার করেন। তাবারী বলেন: হে মুহাম্মাদ, ওদের বলো, আমি তোমাদের উপর হাফীয নই, রাকীবও নই, অর্থাৎ রক্ষকও নই, পাহারাদারও নই। আমি কেবল একজন রাসূল, যা নিয়ে আমাকে পাঠানো হয়েছে তা তোমাদের কাছে পৌঁছে দিই। একই বর্ণনায় সুদ্দী বলেন, ওয়াকীল মানে হাফীয। ইবন কাসীর বলেন: আমি তোমাদের রক্ষক নই, তোমাদের দায়িত্বও আমাকে দেওয়া হয়নি। মুয়াসসারও রক্ষক ও পাহারাদারের কথা বলে, সঙ্গে যোগ করে: আমি কেবল আল্লাহর রাসূল।"
+          },
+          {
+            "en": "Al-Hasan, as al-Qurtubi relays him, gives the word a different edge: I am not the keeper of your deeds, so that I would repay you for them; I am only a warner, and I have conveyed. As-Sa'di uses almost the same words without naming anyone: keeping your deeds and repaying you for them; I am only a warner and one who conveys. On this reading the wakil is not a guard over people's movements but the one who records their deeds and settles the account.",
+            "bn": "কুরতুবীর বর্ণনায় আল-হাসান শব্দটার আরেকটা দিক দেখান: আমি তোমাদের আমলের রক্ষক নই যে সেগুলোর প্রতিদান দেব। আমি কেবল একজন সতর্ককারী, আর আমি পৌঁছে দিয়েছি। সা'দী কারও নাম না নিয়ে প্রায় একই কথা বলেন: তোমাদের আমল সংরক্ষণ করা আর তার প্রতিদান দেওয়া আমার কাজ নয়, আমি কেবল সতর্ককারী ও পৌঁছে দেওয়ার লোক। এ ব্যাখ্যায় ওয়াকীল মানুষের চলাফেরার পাহারাদার নয়। সে হলো আমলের হিসাব রাখে আর হিসাব চুকিয়ে দেয় এমন কেউ।"
+          },
+          {
+            "en": "Al-Baghawi gives raqib, a watcher, and then under and it is said a third shade: not one given power over you to bind you to Islam whether you wish it or refuse it; I am only a messenger. So there are three pictures: the watcher who keeps an eye, the keeper who records deeds and repays them, and the one with power to compel. At-Tabari, al-Muyassar, al-Hasan, as-Sa'di and al-Baghawi, whichever picture they draw, all close in the same place: he is a messenger, a warner, one who conveys.",
+            "bn": "বাগাভী রাকীব শব্দটা দেন, অর্থাৎ পাহারাদার। তারপর 'বলা হয়' দিয়ে তৃতীয় একটা দিক আনেন: আমি তোমাদের উপর এমন ক্ষমতাপ্রাপ্ত নই যে তোমরা চাও বা না চাও, তোমাদের ইসলামে বেঁধে দেব। আমি কেবল একজন রাসূল। তাহলে ছবি তিনটি: যে নজর রাখে, যে আমল লিখে রাখে আর প্রতিদান দেয়, আর যার জোর খাটানোর ক্ষমতা আছে। তাবারী, মুয়াসসার, আল-হাসান, সা'দী আর বাগাভী যে ছবিই আঁকুন, সবাই শেষ করেন একই কথায়: তিনি একজন রাসূল, একজন সতর্ককারী, যিনি পৌঁছে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mine to Convey, Yours to Hear",
+          "bn": "আমার কাজ পৌঁছানো, তোমাদের শোনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets the verse beside 18:29: and say, the truth is from your Lord, so whoever wills, let him believe, and whoever wills, let him disbelieve. Then he spells out the division of duties: mine is to convey, and yours is to hear and obey. Whoever follows me will be happy in this world and the next, and whoever opposes me will be wretched in this world and the next. The duties are divided, but the outcome is not a matter of indifference.",
+            "bn": "ইবন কাসীর আয়াতটিকে ১৮:২৯-এর পাশে রাখেন: আর বলো, সত্য তোমাদের রবের পক্ষ থেকে। যার ইচ্ছা ঈমান আনুক, যার ইচ্ছা কুফরি করুক। তারপর তিনি দায়িত্ব ভাগ করে দেখান: আমার কাজ পৌঁছে দেওয়া, তোমাদের কাজ শোনা ও মেনে চলা। যে আমার অনুসরণ করবে, সে দুনিয়া ও আখিরাতে সৌভাগ্যবান হবে। যে আমার বিরোধিতা করবে, সে দুনিয়া ও আখিরাতে হতভাগা হবে। দায়িত্ব ভাগ হয়েছে ঠিকই, কিন্তু পরিণাম কোনোভাবেই গুরুত্বহীন নয়।"
+          },
+          {
+            "en": "Al-Qurtubi, after al-Hasan's words, names a parallel: wa ma ana 'alaykum bi-hafiz, and I am not a keeper over you, wording the Quran carries later in this surah at 6:104. He then notes a disagreement. Some said the verse is abrogated by the verse of fighting; others said it is not abrogated, since their faith was never within his power. Al-Qurtubi gives both and settles nothing, and the reflection on 6:70 treats the abrogation question at length.",
+            "bn": "আল-হাসানের কথার পর কুরতুবী একটা সমান্তরাল আয়াতাংশ উল্লেখ করেন: ওয়া মা আনা আলাইকুম বিহাফীয, আমি তোমাদের উপর রক্ষক নই। এ শব্দগুলো এই সূরাতেই পরে ৬:১০৪-এ আছে। এরপর তিনি একটা মতভেদের কথা বলেন। কেউ বলেছেন, আয়াতটি যুদ্ধের আয়াত দিয়ে রহিত। আবার কেউ বলেছেন, রহিত নয়, কারণ ওদের ঈমান আনা কখনোই তাঁর সাধ্যের মধ্যে ছিল না। কুরতুবী দুটি মতই উল্লেখ করেন, কোনোটির নিষ্পত্তি করেন না। রহিত হওয়ার প্রশ্নটি ৬:৭০-এর আলোচনায় বিস্তারিত এসেছে।"
+          },
+          {
+            "en": "This article takes neither side of that question, and draws no ruling from the verse for any present-day dispute about compulsion or power. It reads the verse in the setting the commentators give it: a messenger, refused by his tribe, told what his task is and what it is not. None of the tafsirs consulted for this verse attaches a hadith to it, so no narration is brought here.",
+            "bn": "এ লেখা ওই প্রশ্নে কোনো পক্ষ নিচ্ছে না। জবরদস্তি বা ক্ষমতা নিয়ে আজকের কোনো বিতর্কে এ আয়াত থেকে কোনো বিধানও টানছে না। তাফসীরকারেরা আয়াতটিকে যে প্রেক্ষাপটে রেখেছেন, এখানে সেভাবেই পড়া হচ্ছে: একজন রাসূল, নিজের গোত্র যাঁকে প্রত্যাখ্যান করেছে, তাঁকে জানিয়ে দেওয়া হচ্ছে তাঁর কাজ কী আর কী নয়। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো বর্ণনা আনা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Every Report Comes to Rest",
+          "bn": "প্রতিটি খবর যেখানে থিতু হয়"
+        },
+        "p": [
+          {
+            "en": "The next verse, 6:67, completes the sentence: for every report there is a settled time, and you will come to know. At-Tabari explains it as a point where each report comes to rest and an end it reaches, at which its truth and honesty are told apart from any lie and falsehood. As-Suddi, in the report at-Tabari carries for this verse, says the Quran's news settled on the day of Badr, with the punishment it had been promising them. Ibn Kathir sets 38:88 beside it.",
+            "bn": "পরের আয়াত, ৬:৬৭, বাক্যটা পূর্ণ করে: প্রতিটি খবরের একটা থিতু হওয়ার সময় আছে, আর তোমরা শীঘ্রই জানবে। তাবারীর ব্যাখ্যায়, প্রতিটি খবরের একটা জায়গা আছে যেখানে সে স্থির হয়, একটা শেষ সীমা আছে যেখানে গিয়ে পৌঁছায়। সেখানে গিয়েই বোঝা যায় কোনটা সত্য ও খাঁটি, আর কোনটা মিথ্যা ও বাতিল। এ আয়াতের জন্য তাবারী যে বর্ণনা আনেন, তাতে সুদ্দী বলেন, কুরআনের খবর থিতু হয়েছিল বদরের দিন, যে শাস্তির কথা তা ওদের শোনাচ্ছিল তা নিয়ে। ইবন কাসীর এর পাশে রাখেন ৩৮:৮৮।"
+          },
+          {
+            "en": "So the messenger was asked neither to make the warning come true nor to fix its hour. Ma'arif al-Qur'an says that for everything there is a point of time determined in Allah's knowledge, and that it will come in its own time. The task given in 6:66 and the assurance in 6:67 belong together: say it plainly, and leave the when to Allah.",
+            "bn": "অর্থাৎ সতর্কবাণী সত্যি করে দেখানো বা তার সময় ঠিক করে দেওয়া, কোনোটাই রাসূলের দায়িত্ব ছিল না। মাআরিফুল কুরআন বলে, সবকিছুর একটা সময় আল্লাহর জ্ঞানে নির্ধারিত আছে, আর তা আসবে নিজের সময়েই। ৬:৬৬-এর দায়িত্ব আর ৬:৬৭-এর আশ্বাস একসঙ্গে চলে: পরিষ্কার করে বলে দাও, আর কবে হবে তা আল্লাহর উপর ছেড়ে দাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Nearest Turn Away",
+          "bn": "কাছের মানুষ মুখ ফেরালে"
+        },
+        "p": [
+          {
+            "en": "Anyone who passes on something true, a parent reminding a child, a teacher, a friend who speaks up, will meet refusal sooner or later, and often from the people closest to them. The truth stays the truth whether or not it is accepted, and refusal, even from those nearest, is not evidence against it. That spares whoever conveys it two mistakes: doubting the message because it was turned down, and taking the refusal as a personal defeat.",
+            "bn": "যে কেউ সত্য কথা অন্যের কাছে পৌঁছায়, যেমন সন্তানকে মনে করিয়ে দেওয়া বাবা-মা, শিক্ষক, কিংবা মুখ খোলা কোনো বন্ধু, আগে বা পরে তাকে প্রত্যাখ্যানের মুখে পড়তে হয়। আর প্রায়ই তা আসে সবচেয়ে কাছের মানুষদের কাছ থেকে। কেউ মানুক বা না মানুক, সত্য সত্যই থাকে। আপন লোকেরা প্রত্যাখ্যান করলেও তা সত্যের বিরুদ্ধে প্রমাণ হয়ে যায় না। এতে পৌঁছে দেওয়া মানুষটি দুটি ভুল থেকে বাঁচে: প্রত্যাখ্যাত হয়েছে বলে বাণীকেই সন্দেহ করা, আর প্রত্যাখ্যানকে নিজের ব্যক্তিগত পরাজয় ধরে নেওয়া।"
+          },
+          {
+            "en": "The second clause guards against the opposite mistakes. I am not a keeper over you was said after the warning had been delivered, not in place of it, and most of the glosses above pair it with conveying and warning. So it gives no cover for staying silent and calling that respect. Nor does it invite anyone to become the watcher of other people's deeds, as if settling their account were theirs to do: the messenger was told that role was not his.",
+            "bn": "দ্বিতীয় অংশ উল্টো দিকের ভুলগুলো থেকে রক্ষা করে। আমি তোমাদের উপর তত্ত্বাবধায়ক নই, কথাটা বলা হয়েছিল সতর্কবাণী পৌঁছানোর পরে, তার বদলে নয়। উপরের বেশিরভাগ ব্যাখ্যাই একে জুড়েছে পৌঁছে দেওয়া আর সতর্ক করার সঙ্গে। তাই চুপ থেকে সেটাকে ভদ্রতা বলে চালানোর সুযোগ এখানে নেই। আবার অন্যের আমলের পাহারাদার সেজে বসে হিসাব চুকানোর ভার নিজের হাতে নেওয়ারও সুযোগ নেই। রাসূলকেই জানিয়ে দেওয়া হয়েছিল, সে ভূমিকা তাঁর নয়।"
+          },
+          {
+            "en": "And the verse can be heard from the other side. If I am among those who hear something true and turn away, the clause wa-huwa l-haqq still stands over my refusal. My denial tells something about me; it tells nothing about the message. The next verse adds that every report has its settled time. The question the verse leaves with a reader is not only whether others will accept, but whether I will, before that time arrives.",
+            "bn": "আয়াতটি উল্টো দিক থেকেও শোনা যায়। সত্য শুনে যারা মুখ ফিরিয়ে নেয়, আমি যদি তাদেরই একজন হই, তবু ওয়া হুয়াল হাক্ক কথাটা আমার প্রত্যাখ্যানের উপরেও দাঁড়িয়ে থাকে। আমার অস্বীকার আমার সম্পর্কে কিছু জানায়, বাণীর সম্পর্কে কিছুই জানায় না। পরের আয়াত যোগ করে, প্রতিটি খবরের একটা থিতু হওয়ার সময় আছে। তাই পাঠকের সামনে আয়াতটি যে প্রশ্ন রেখে যায়, তা শুধু অন্যরা মানবে কি না তা নয়। প্রশ্নটা হলো, সেই সময় আসার আগে আমি নিজে মানব কি না।"
+          }
+        ]
+      }
+    ]
+  },
   "6:68-69": {
     "sections": [
       {
