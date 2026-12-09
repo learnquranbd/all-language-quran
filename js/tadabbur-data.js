@@ -45297,6 +45297,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wealth and splendour are a trust, not proof of being right. Use what you are given to bring people nearer to Allah's way, and leave the judgment of others to Him.",
     "lessonBn": "ধনসম্পদ আর জাঁকজমক আমানত, ঠিক পথে থাকার প্রমাণ নয়। যা পেয়েছেন তা মানুষকে আল্লাহর পথের কাছে আনতে কাজে লাগান, আর অন্যের বিচার তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "11:1": {
+    "reflectionEn": "Before a single command, the surah describes the Book that carries them. Its verses were made firm, with no defect a doubter could pry at and no falsehood mixed in. Then they were set out in detail: what is lawful and what is not, what is promised and what is warned. All of it comes from One who is Wise, putting each thing in its place, and Aware of where every matter ends. I often treat the Qur'an as a set of fragments to sample. This verse asks me to trust it as a whole, built with care. Where do I call a clear verse vague because its meaning costs me something? And where do I skip the detail because the outline feels enough?",
+    "reflectionBn": "কোনো আদেশ দেওয়ার আগে সূরাটি সেই কিতাবের পরিচয় দেয়, যে কিতাব আদেশগুলো বহন করে। এর আয়াতগুলো সুদৃঢ় করা হয়েছে। সন্দেহবাদী খুঁত ধরার মতো কোনো ফাঁক এতে নেই, মিথ্যার কোনো মিশেলও নেই। তারপর আয়াতগুলো খুলে খুলে বলা হয়েছে: কী হালাল আর কী হারাম, কিসের প্রতিশ্রুতি আর কিসের সতর্কবাণী। সবই এসেছে এমন একজনের কাছ থেকে, যিনি প্রজ্ঞাময়, প্রতিটি জিনিস যথাস্থানে রাখেন, আর যিনি জানেন প্রতিটি বিষয় শেষে কোথায় গিয়ে দাঁড়ায়। আমি প্রায়ই কুরআনকে টুকরো টুকরো অংশের সংকলন ভেবে এখান-ওখান থেকে চেখে দেখি। এ আয়াত চায়, আমি একে যত্নে গাঁথা এক পূর্ণ গ্রন্থ হিসেবে ভরসা করি। কোন স্পষ্ট আয়াতকে আমি অস্পষ্ট বলে পাশ কাটাই, শুধু এ কারণে যে তার অর্থ মানতে আমার কিছু ছাড়তে হয়? আর কোথায় আমি খুঁটিনাটি এড়িয়ে যাই, মোটা দাগের ধারণাকেই যথেষ্ট ভেবে?",
+    "pointsEn": [
+      "Which verse do I keep calling unclear, when the truth is that its meaning is clear and costly?",
+      "When I meet a command I do not yet understand, do I remember that it comes from One who is Wise and knows where things end?",
+      "Do I know the detail of what the Qur'an makes lawful and unlawful in my own work and home, or only the outline?",
+      "How much of the Qur'an have I read through in order, verse by verse, rather than in pieces others picked for me?",
+      "What would change in my week if I truly trusted that nothing in this Book needs correcting?"
+    ],
+    "pointsBn": [
+      "কোন আয়াতকে আমি বারবার অস্পষ্ট বলি, অথচ আসল কথা হলো তার অর্থ স্পষ্ট, শুধু মানতে কষ্ট হয়?",
+      "যে আদেশের হিকমত এখনো বুঝিনি, তার সামনে দাঁড়িয়ে কি মনে রাখি যে তা এসেছে প্রজ্ঞাময় এমন একজনের কাছ থেকে, যিনি সব কিছুর পরিণাম জানেন?",
+      "আমার কাজের জায়গায় আর ঘরের ভেতরে কুরআন কী হালাল আর কী হারাম করেছে, তার খুঁটিনাটি কি আমি জানি, নাকি শুধু মোটা দাগের ধারণা রাখি?",
+      "কুরআনের কতটুকু আমি ক্রমানুসারে, আয়াতের পর আয়াত পড়ে শেষ করেছি, অন্যের বেছে দেওয়া টুকরো অংশের বাইরে?",
+      "এ কিতাবের কোনো কিছুই সংশোধনের দরকার নেই, এ কথায় যদি সত্যিই ভরসা করতাম, তাহলে আমার এই সপ্তাহটা কেমন বদলে যেত?"
+    ],
+    "lessonEn": "The Qur'an's verses were made firm and then set out in detail by One Wise and Aware: read it as a whole, trust its rulings, and learn its details.",
+    "lessonBn": "কুরআনের আয়াতগুলো সুদৃঢ় করে তারপর বিশদভাবে খুলে বলেছেন প্রজ্ঞাময়, সর্বজ্ঞ আল্লাহ। তাই একে পূর্ণ গ্রন্থ হিসেবে পড়ুন, এর বিধানে ভরসা রাখুন, আর এর খুঁটিনাটি শিখুন।"
   }
 };
 

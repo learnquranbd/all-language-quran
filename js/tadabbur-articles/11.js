@@ -11,6 +11,158 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "11:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah Opening on Its Book",
+          "bn": "কিতাবের পরিচয়ে সূরার শুরু"
+        },
+        "p": [
+          {
+            "en": "Surat Hud opens with ten Arabic words: Alif Lam Ra, then kitabun uhkimat ayatuhu thumma fussilat min ladun hakimin khabir, a Book whose verses were made firm and then set out in detail, from One Wise and Aware. Al-Qurtubi reports the surah as Makki in the view of al-Hasan, 'Ikrima, 'Ata' and Jabir, while Ibn 'Abbas (RA) and Qatada except one verse, wa-aqimi s-salata tarafayi n-nahar, establish the prayer at the two ends of the day (11:114). Al-Baghawi names the same exception and counts the surah at one hundred and twenty-three verses.",
+            "bn": "সূরা হূদ শুরু হয় দশটি আরবি শব্দে: আলিফ লাম রা, তারপর কিতাবুন উহকিমাত আয়াতুহু সুম্মা ফুসসিলাত মিন লাদুন হাকীমিন খাবীর। অর্থাৎ এমন এক কিতাব, যার আয়াতগুলো সুদৃঢ় করা হয়েছে, তারপর বিশদভাবে খুলে বলা হয়েছে, প্রজ্ঞাময় ও সর্বজ্ঞ একজনের পক্ষ থেকে। কুরতুবী জানান, হাসান, ইকরিমা, আতা ও জাবিরের মতে সূরাটি মাক্কী। ইবন আব্বাস (রাঃ) ও কাতাদা শুধু একটি আয়াতকে এর বাইরে রাখেন: ওয়া আকিমিস সালাতা তারাফাইন নাহার, দিনের দুই প্রান্তে সালাত কায়েম করুন (১১:১১৪)। বাগাভীও একই ব্যতিক্রমের কথা বলেন, আর সূরার আয়াত গোনেন একশো তেইশটি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes Hud as a surah that tells, in a manner of its own, of punishments that fell on whole peoples and of the terrors of the Day of Judgment. Al-Qurtubi, Ibn Kathir and Ma'arif also open the surah with a report about grey hair, which at-Tirmidhi records from Ibn 'Abbas (no. 3297) and grades hasan gharib, known to him from Ibn 'Abbas by this one route only. Ibn Kathir adds routes through Abu Ya'la and at-Tabarani, and says one through Ibn Mas'ud has an abandoned narrator and a broken link. It is only mentioned here; the article on 11:112 discusses it.",
+            "bn": "মাআরিফুল কুরআনের বর্ণনায় হূদ এমন এক সূরা, যা নিজস্ব ভঙ্গিতে শোনায় গোটা গোটা জাতির উপর নেমে আসা শাস্তির কথা, আর কিয়ামতের দিনের বিভীষিকার কথা। কুরতুবী, ইবন কাসীর ও মাআরিফুল কুরআন সূরার শুরুতে পাকা চুল নিয়ে একটি বর্ণনাও আনেন। তিরমিযী সেটি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেছেন (নং ৩২৯৭) এবং একে হাসান গরীব বলেছেন। তাঁর জানামতে ইবন আব্বাস থেকে এটি এই একটিমাত্র সূত্রেই এসেছে। ইবন কাসীর আবু ইয়া'লা ও তাবারানীর সূত্রও উল্লেখ করেন। ইবন মাসঊদ (রাঃ) থেকে আসা সূত্রটি সম্পর্কে তিনি বলেন, এতে একজন পরিত্যক্ত বর্ণনাকারী আছেন, আর সনদের মাঝখানে একটি যোগসূত্র ছিন্ন। এখানে বর্ণনাটির শুধু উল্লেখই থাকল; ১১:১১২-এর প্রবন্ধে এ নিয়ে আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Letters, Referred Back",
+          "bn": "তিন হরফ, আগের আলোচনায় ফেরত"
+        },
+        "p": [
+          {
+            "en": "Of Alif Lam Ra the commentators on this verse say little, and they say it by pointing elsewhere. At-Tabari writes that he has already set out the disagreement over the letters and the view he holds sound, which spares him repeating it here. Ibn Kathir says the discussion of the spelled letters came at the opening of al-Baqara and is enough without repetition; al-Muyassar sends the reader to the same place, and al-Qurtubi simply notes that the word on it has come before. Ma'arif al-Qur'an calls such letters a secret between Allah and His Messenger ﷺ. No meaning is assigned to them here.",
+            "bn": "আলিফ লাম রা নিয়ে এ আয়াতের তাফসীরকারেরা বলেন অল্পই, আর যা বলেন তা-ও অন্য জায়গার দিকে ইশারা করে। তাবারী লেখেন, এই হরফগুলো নিয়ে মতভেদ আর তাঁর নিজের কাছে সঠিক মতটি তিনি আগেই বলে এসেছেন, তাই এখানে আর দোহরানোর দরকার নেই। ইবন কাসীর বলেন, বিচ্ছিন্ন হরফগুলোর আলোচনা সূরা বাকারার শুরুতে হয়ে গেছে, পুনরাবৃত্তির প্রয়োজন নেই। মুয়াসসারও পাঠককে সেখানেই পাঠায়, আর কুরতুবী শুধু জানান যে এ বিষয়ে কথা আগেই বলা হয়েছে। মাআরিফুল কুরআনের মতে এমন হরফ আল্লাহ ও তাঁর রাসূল ﷺ-এর মাঝের এক রহস্য। এখানে এগুলোর কোনো অর্থ ঠিক করে দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "What at-Tabari does add is grammar. Kitab, a Book, is in the nominative because words are understood before it: hadha kitab, this is a Book, meaning the Qur'an that Allah sent down to His Prophet ﷺ. On the view of those who take Alif Lam Ra to stand for all the letters of the alphabet in which the Qur'an came down, he notes, the sentence would run, these letters are a Book, and kitab would take its case from the letters themselves. Al-Qurtubi and al-Baghawi both read it as hadha kitab. As-Sa'di fills the word out: this is a mighty Book.",
+            "bn": "তাবারী এখানে যা যোগ করেন, তা ব্যাকরণের কথা। কিতাব শব্দটি পেশযুক্ত, কারণ এর আগে কিছু শব্দ উহ্য আছে: হাযা কিতাব, এটি এক কিতাব। এখানে কিতাব মানে সেই কুরআন, যা আল্লাহ তাঁর নবী ﷺ-এর উপর নাযিল করেছেন। কেউ কেউ মনে করেন, আলিফ লাম রা দিয়ে বোঝানো হয়েছে বর্ণমালার সব হরফ, যেগুলো দিয়ে কুরআন নাযিল হয়েছে। তাবারী বলেন, সে মত অনুযায়ী বাক্যটি দাঁড়ায়: এই হরফগুলোই এক কিতাব, আর কিতাব শব্দটি তার পেশ পায় হরফগুলো থেকেই। কুরতুবী ও বাগাভী দুজনেই একে হাযা কিতাব অর্থে পড়েন। সা'দী শব্দটিকে আরেকটু ভরাট করেন: এটি এক মহান কিতাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs With Then Between",
+          "bn": "দুই ক্রিয়ার মাঝে সুম্মা"
+        },
+        "p": [
+          {
+            "en": "Two passive verbs carry the verse. Uhkimat is from ihkam, and at-Tabari defines the ihkam of a thing as setting it right and making it sound, islah and itqan. Al-Qurtubi calls ihkam keeping speech from corruption: the verses were set in a firm order that no contradiction or defect reaches. Ma'arif al-Qur'an, citing al-Qurtubi, describes a balancing of meaningful speech so exact that it leaves no likelihood of error in word or disorder in meaning. As-Sa'di: perfected and made excellent, its reports true, its commands and prohibitions just, its words eloquent and its meanings radiant.",
+            "bn": "আয়াতের ভার বইছে দুটি কর্মবাচ্য ক্রিয়া। উহকিমাত এসেছে ইহকাম থেকে। তাবারীর সংজ্ঞায় কোনো জিনিসের ইহকাম মানে তাকে ঠিকঠাক করা আর মজবুত করে গড়া, ইসলাহ ও ইতকান। কুরতুবীর মতে ইহকাম হলো কথাকে বিকৃতি থেকে রক্ষা করা। আয়াতগুলো এমন মজবুত বিন্যাসে সাজানো, যেখানে কোনো স্ববিরোধ বা খুঁত পৌঁছায় না। মাআরিফুল কুরআন কুরতুবীর বরাতে বলে, এ হলো অর্থপূর্ণ কথার এমন নিখুঁত ভারসাম্য, যাতে শব্দে ভুল বা অর্থে বিশৃঙ্খলার কোনো সম্ভাবনা থাকে না। সা'দীর ভাষায়: নিপুণ ও সুন্দর করে গড়া। এর খবরগুলো সত্য, আদেশ-নিষেধ ন্যায়সংগত, শব্দ প্রাঞ্জল আর অর্থ উজ্জ্বল।"
+          },
+          {
+            "en": "Fussilat is from tafsil. For at-Tabari it is distinguishing the verses one from another by making plain what they contain. Ma'arif gives the root sense as separating two things and making each distinct, and notes that this is why the sections of Arabic books are headed fasl. As-Sa'di: distinguished and made clear with the highest kind of clarity. Between the two verbs stands thumma, then. The commentators differ over what each verb was done with, and that difference fills the next three sections.",
+            "bn": "ফুসসিলাত এসেছে তাফসীল থেকে। তাবারীর কাছে এর মানে, আয়াতগুলোর ভেতরে কী আছে তা স্পষ্ট করে দিয়ে একটিকে অন্যটি থেকে আলাদা করা। মাআরিফুল কুরআন বলে, শব্দটির মূল অর্থ দুটি জিনিসকে পৃথক করে প্রত্যেকটিকে আলাদা চেনার মতো করা। এ কারণেই আরবি বইয়ের অনুচ্ছেদগুলোর শিরোনাম হয় ফাসল। সা'দী বলেন, আয়াতগুলো আলাদা করে সর্বোচ্চ মানের স্পষ্টতায় বুঝিয়ে দেওয়া হয়েছে। দুই ক্রিয়ার মাঝে দাঁড়িয়ে আছে সুম্মা, তারপর। তাফসীরকারদের মতভেদ হলো, প্রতিটি ক্রিয়া কী দিয়ে সম্পন্ন হয়েছে তা নিয়ে। সেই মতভেদই পরের তিনটি অংশের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Command First, or Reward First",
+          "bn": "আগে আদেশ, নাকি আগে প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "The first reading pairs the two verbs with two kinds of content. At-Tabari gives it from al-Hasan through three chains: made firm by command and prohibition, then detailed by reward and punishment; in one of them the second half is detailed by the threat. Al-Qurtubi gives the same from al-Hasan and Abu l-'Aliya, naming promise and threat alongside reward and punishment, and al-Baghawi has al-Hasan say detailed by promise and threat.",
+            "bn": "প্রথম ব্যাখ্যায় দুই ক্রিয়ার সঙ্গে জোড়া হয় দুই ধরনের বিষয়। তাবারী তিনটি সনদে হাসান থেকে এটি আনেন: আদেশ ও নিষেধ দিয়ে সুদৃঢ় করা হয়েছে, তারপর সওয়াব ও শাস্তি দিয়ে বিশদ করা হয়েছে। এক সনদে দ্বিতীয় অংশটি হলো সতর্কবাণী দিয়ে বিশদ করা। কুরতুবী একই কথা আনেন হাসান ও আবুল আলিয়া থেকে, সওয়াব ও শাস্তির পাশে প্রতিশ্রুতি ও সতর্কবাণীর কথাও বলেন। বাগাভীর বর্ণনায় হাসান বলেন, প্রতিশ্রুতি ও সতর্কবাণী দিয়ে বিশদ করা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari does not hide that al-Hasan is also reported the other way round. Through two chains, one by way of Ibn Jurayj and one from 'Abbad ibn al-'Awwam through an unnamed man, the verses were made firm by reward and punishment and then detailed by command and prohibition. At-Tabari records it as a saying of al-Hasan contrary to the first and leaves it there. Both reports are kept here, as he keeps them.",
+            "bn": "তাবারী এ কথাও গোপন করেন না যে হাসান থেকে উল্টো বর্ণনাও এসেছে। দুটি সনদে, একটি ইবন জুরাইজের মাধ্যমে আর অন্যটি আব্বাদ ইবনুল আওয়াম থেকে এক অজ্ঞাতনামা ব্যক্তির মাধ্যমে, বলা হয়েছে: সওয়াব ও শাস্তি দিয়ে সুদৃঢ় করা হয়েছে, তারপর আদেশ ও নিষেধ দিয়ে বিশদ করা হয়েছে। তাবারী একে প্রথম বর্ণনার বিপরীত হিসেবে হাসানের আরেকটি উক্তি বলে লিখে রাখেন, আর সেখানেই থামেন। তাবারী যেভাবে দুটি বর্ণনাই রেখেছেন, এখানেও সেভাবেই রাখা হলো।"
+          },
+          {
+            "en": "The second reading is Qatada's, and it puts different things on each side. Through Sa'id, at-Tabari gives it: Allah made the verses firm against falsehood, then detailed them by His knowledge, making plain their lawful and unlawful, obedience to Him and disobedience. Through Ma'mar it is shorter: firm against falsehood, then detailed, that is, made plain. Al-Qurtubi has Qatada say made firm against falsehood, then detailed by the lawful and the unlawful. Al-Baghawi's Qatada adds a consequence: Allah made them firm, so there is no discrepancy in them and no contradiction.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটি কাতাদার, আর তাতে দুই পাশে বসে ভিন্ন জিনিস। সাঈদের সূত্রে তাবারী তা আনেন: আল্লাহ আয়াতগুলোকে বাতিল থেকে সুদৃঢ় করেছেন, তারপর নিজের ইলম দিয়ে সেগুলো বিশদ করেছেন। হালাল ও হারাম, তাঁর আনুগত্য ও নাফরমানি, সবই স্পষ্ট করে দিয়েছেন। মা'মারের সূত্রে কথাটি আরও ছোট: বাতিল থেকে সুদৃঢ়, তারপর বিশদ, মানে স্পষ্ট করা। কুরতুবীর বর্ণনায় কাতাদা বলেন, বাতিল থেকে সুদৃঢ় করা হয়েছে, তারপর হালাল-হারাম দিয়ে বিশদ করা হয়েছে। বাগাভীর বর্ণনায় কাতাদা একটি ফলের কথা যোগ করেন: আল্লাহ এগুলোকে সুদৃঢ় করেছেন, তাই এতে কোনো অসংগতি নেই, কোনো স্ববিরোধও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Later Book Above It",
+          "bn": "এর উপরে পরের কোনো কিতাব নেই"
+        },
+        "p": [
+          {
+            "en": "A third reading comes from Ibn 'Abbas (RA). In al-Baghawi, uhkimat means it was not abrogated by a Book, as the earlier Books and laws were abrogated by it. Al-Qurtubi gives it as: no Book abrogated it, unlike the Torah and the Injil. On this reading, he says, the meaning is that some of its verses were made firm by being made abrogating and not abrogated, a point he has discussed before. A word for a whole kind, he adds, can fall on a part of it, as in the phrase I ate Zayd's food, meaning some of his food.",
+            "bn": "তৃতীয় ব্যাখ্যাটি ইবন আব্বাস (রাঃ)-এর। বাগাভীর বর্ণনায় উহকিমাত মানে, অন্য কোনো কিতাব একে রহিত করেনি, যেভাবে আগের কিতাব ও শরীয়তগুলো এর মাধ্যমে রহিত হয়েছে। কুরতুবী কথাটি এভাবে আনেন: কোনো কিতাব একে রহিত করেনি, তাওরাত ও ইনজীলের বিপরীতে। তিনি বলেন, এ ব্যাখ্যা অনুযায়ী অর্থ হলো: এর কিছু আয়াতকে রহিতকারী বানিয়ে, অরহিত রেখে সুদৃঢ় করা হয়েছে। এ বিষয়ে তিনি আগেও আলোচনা করেছেন। তিনি যোগ করেন, গোটা জাতের নাম কখনো তার একাংশকেও বোঝায়, যেমন কেউ বলে: যায়দের খাবার খেয়েছি, মানে তার খাবারের কিছুটা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes Ibn 'Abbas's view through al-Qurtubi and widens it. Muhkam here, it says, stands against mansukh, abrogated. The earlier Books were abrogated once the Qur'an came, but with this Book the line of prophets and revelations ended, so it will not be abrogated until the Last Day. The abrogation of some of its verses by other verses of the same Qur'an, Ma'arif adds, does not contradict this.",
+            "bn": "মাআরিফুল কুরআন কুরতুবীর বরাতে ইবন আব্বাস (রাঃ)-এর মতটি নিয়ে আরও বিস্তৃত করে। তার মতে এখানে মুহকাম শব্দটি মানসূখ, অর্থাৎ রহিত-এর বিপরীত। কুরআন আসার পর আগের কিতাবগুলো রহিত হয়েছে। কিন্তু এ কিতাবের সঙ্গেই নবী আগমন আর ওহী নাযিলের ধারা শেষ হয়ে গেছে, তাই কিয়ামত পর্যন্ত এটি রহিত হবে না। মাআরিফুল কুরআন আরও বলে, একই কুরআনের কিছু আয়াত দিয়ে অন্য কিছু আয়াত রহিত হওয়া এর বিরোধী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whole, Then Verse by Verse",
+          "bn": "আগে সমগ্র, তারপর আয়াত ধরে"
+        },
+        "p": [
+          {
+            "en": "Some read the second verb as explanation. At-Tabari gives Mujahid's gloss through six chains: fussilat means fussirat, explained, and he says this is close to his own view; Qatada's buyyinat, made plain, he calls similar in meaning to Mujahid's. Al-Qurtubi gives Mujahid a fuller form: made firm as a whole, then made plain by setting out verse after verse, with all that is needed of proof for the oneness of Allah, prophethood, the resurrection and the rest. Firmness, on this account, belongs to the whole, and detail comes as it is unfolded.",
+            "bn": "কেউ কেউ দ্বিতীয় ক্রিয়াটিকে ব্যাখ্যা অর্থে পড়েন। তাবারী ছয়টি সনদে মুজাহিদের ব্যাখ্যা আনেন: ফুসসিলাত মানে ফুসসিরাত, ব্যাখ্যা করা হয়েছে। তিনি বলেন, এ কথা তাঁর নিজের মতের কাছাকাছি। কাতাদার বুইয়িনাত, অর্থাৎ স্পষ্ট করা হয়েছে, এটিকে তিনি মুজাহিদের কথার সমার্থক বলেন। কুরতুবী মুজাহিদের কথা আনেন আরও পূর্ণ রূপে: সমগ্রভাবে সুদৃঢ় করা হয়েছে, তারপর একটির পর একটি আয়াত উল্লেখ করে স্পষ্ট করা হয়েছে। তাতে আছে আল্লাহর একত্ব, নবুওয়াত, পুনরুত্থান আর অন্যান্য বিষয়ের প্রয়োজনীয় সব দলিল। এ ব্যাখ্যায় দৃঢ়তা গোটা কিতাবের গুণ, আর খুঁটিনাটি আসে তা খুলে বলার সঙ্গে সঙ্গে।"
+          },
+          {
+            "en": "Two further views come under it has been said. Al-Qurtubi relays both: the verses were gathered in the Preserved Tablet, then detailed in the revelation; and fussilat means sent down portion by portion, so that they would be pondered. Al-Baghawi gives the second too, sent down little by little. Ma'arif al-Qur'an offers two possibilities: verses on belief, worship, dealings, social life and morals were separated and each described clearly; or the whole Qur'an, held in the Preserved Tablet, was revealed in instalments as conditions required, so that it would be easier to preserve and to act on.",
+            "bn": "আরও দুটি মত এসেছে 'বলা হয়' শিরোনামে। কুরতুবী দুটিই আনেন। একটি হলো, আয়াতগুলো লাওহে মাহফূযে একত্রে সংরক্ষিত ছিল, তারপর নাযিলের সময় বিশদ করা হয়েছে। অন্যটি হলো, ফুসসিলাত মানে অল্প অল্প করে নাযিল করা হয়েছে, যাতে মানুষ তা নিয়ে চিন্তা করে। বাগাভীও দ্বিতীয়টি আনেন: একটু একটু করে নাযিল করা। মাআরিফুল কুরআন দুটি সম্ভাবনার কথা বলে। হয়তো আকীদা, ইবাদত, লেনদেন, সামাজিক জীবন আর আখলাকের আয়াতগুলো আলাদা করে প্রতিটি স্পষ্টভাবে বলা হয়েছে। নয়তো লাওহে মাহফূযে রাখা পুরো কুরআন পরিস্থিতির প্রয়োজনে কিস্তিতে কিস্তিতে নাযিল হয়েছে, যাতে তা সংরক্ষণ করা আর সে অনুযায়ী আমল করা সহজ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Commentator's Own Choice",
+          "bn": "প্রত্যেক মুফাসসিরের নিজস্ব বাছাই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states his preference. The sounder of the two sayings, he writes, is that Allah made the verses firm against corruption, defect and falsehood, then detailed them by command and prohibition. His reason is the word itself: the ihkam of a thing is setting it right and perfecting it, so the ihkam of the Qur'an's verses is guarding them from any defect in them, or any falsehood that a man with a swerve in him could use to attack them. Al-Muyassar follows the same line: made firm against defect and falsehood, then made clear by command and prohibition and by the lawful and the unlawful.",
+            "bn": "তাবারী নিজের পছন্দ জানিয়ে দেন। তাঁর মতে দুই উক্তির মধ্যে অধিক সঠিক হলো: আল্লাহ আয়াতগুলোকে বিকৃতি, খুঁত ও বাতিল থেকে সুদৃঢ় করেছেন, তারপর আদেশ ও নিষেধ দিয়ে বিশদ করেছেন। তাঁর যুক্তি শব্দটির অর্থের মধ্যেই। কোনো জিনিসের ইহকাম মানে তাকে ঠিকঠাক করা আর নিখুঁত করা। তাই কুরআনের আয়াতের ইহকাম মানে এমন সব খুঁত থেকে সেগুলোকে রক্ষা করা, অথবা এমন কোনো বাতিল থেকে, যার সুযোগ নিয়ে বক্র মনের কেউ আঘাত হানতে পারত। মুয়াসসারও একই পথে চলে: খুঁত ও বাতিল থেকে সুদৃঢ় করা হয়েছে, তারপর আদেশ-নিষেধ আর হালাল-হারামের বর্ণনা দিয়ে স্পষ্ট করা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi's verdict sits close to this: the best that has been said on uhkimat, he writes, is Qatada's, that the verses were all made firm, with no defect and no falsehood in them. Ibn Kathir compresses the matter into a phrase: firm in its wording, detailed in its meaning, so the Book is complete in form and in meaning. He calls this the sense of what is reported from Mujahid and Qatada and says Ibn Jarir chose it. None of the readings is struck out, and none is set above the rest.",
+            "bn": "কুরতুবীর রায় এর কাছাকাছি। তিনি লেখেন, উহকিমাত নিয়ে যা বলা হয়েছে তার মধ্যে সবচেয়ে সুন্দর কাতাদার কথা: আয়াতগুলোর সবই সুদৃঢ় করা হয়েছে, এতে কোনো খুঁত নেই, কোনো বাতিলও নেই। ইবন কাসীর পুরো বিষয়টি এক বাক্যে গুটিয়ে আনেন: শব্দে সুদৃঢ়, অর্থে বিশদ। ফলে কিতাবটি রূপে ও অর্থে পূর্ণাঙ্গ। তিনি বলেন, মুজাহিদ ও কাতাদা থেকে যা বর্ণিত, এ তারই মর্ম, আর ইবন জারীর এটিকেই বেছে নিয়েছেন। কোনো ব্যাখ্যা বাদ দেওয়া হচ্ছে না, কোনোটিকে অন্যগুলোর উপরেও তোলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wise in Ordering, Aware of Ends",
+          "bn": "বিন্যাসে প্রজ্ঞাময়, পরিণামে অবগত"
+        },
+        "p": [
+          {
+            "en": "The verse ends on its source. Min ladun is explained as min 'ind, from the presence of, by Qatada in at-Tabari and by al-Qurtubi. Hakim, for at-Tabari, is wise in managing things and measuring them out, and khabir is aware of what their outcomes come to; al-Muyassar repeats both. Ibn Kathir: Wise in His words and His rulings, Aware of the ends of matters. As-Sa'di: the Hakim puts things in their places and gives them their due ranks, and commands and forbids only what His wisdom requires; the Khabir sees both the outward and the inward.",
+            "bn": "আয়াত শেষ হয় উৎসের কথা বলে। মিন লাদুন অর্থ মিন ইনদ, অর্থাৎ কাছ থেকে। তাবারীর বর্ণনায় কাতাদা আর কুরতুবী দুজনেই এ ব্যাখ্যা দেন। তাবারীর কাছে হাকীম মানে যিনি সব কিছুর ব্যবস্থাপনা ও পরিমাপ নির্ধারণে প্রজ্ঞাময়, আর খাবীর মানে যিনি জানেন সেগুলোর পরিণাম কোথায় গিয়ে ঠেকে। মুয়াসসারও দুটি কথাই বলে। ইবন কাসীরের ভাষায়: তিনি তাঁর কথায় ও বিধানে প্রজ্ঞাময়, বিষয়গুলোর পরিণাম সম্পর্কে অবগত। সা'দী বলেন, হাকীম প্রতিটি জিনিসকে তার জায়গায় রাখেন, প্রত্যেককে তার প্রাপ্য মর্যাদায় বসান, আর তাঁর হিকমত যা দাবি করে তা ছাড়া কোনো আদেশ বা নিষেধ দেন না। আর খাবীর বাহির ও ভেতর দুটোই দেখেন।"
+          },
+          {
+            "en": "Al-Qurtubi glosses hakim as muhkim, the One who makes matters firm, and khabir as aware of all that is and all that is not. His gloss draws out what the Arabic shows: uhkimat and hakim share the root h-k-m, so a Book whose verses were made firm comes from One described by the same root. Ma'arif al-Qur'an sets this against human foresight. People, however intelligent, see within a limited frame and often misjudge what later times and conditions will bring; He knows every particle, present and future, and issues His commands with all of it in view.",
+            "bn": "কুরতুবী হাকীমের ব্যাখ্যা দেন মুহকিম, অর্থাৎ যিনি সব বিষয়কে সুদৃঢ় করেন। আর খাবীর মানে, যা হয়েছে আর যা হয়নি, সব কিছু সম্পর্কে যিনি অবগত। আরবিতে যা দেখা যায়, তাঁর ব্যাখ্যা সেটাই সামনে আনে। উহকিমাত আর হাকীম, দুটিরই মূল ধাতু হ-ক-ম। যে কিতাবের আয়াতগুলো সুদৃঢ় করা হয়েছে, তা এসেছে সেই একই ধাতুর গুণে বর্ণিত সত্তার কাছ থেকে। মাআরিফুল কুরআন এর পাশে রাখে মানুষের দূরদৃষ্টিকে। মানুষ যত বুদ্ধিমানই হোক, তার দেখা একটি সীমিত গণ্ডির ভেতরে। ভবিষ্যতের ভিন্ন সময় ও পরিস্থিতিতে কী ঘটবে, তা আঁচ করতে গিয়ে সে প্রায়ই ভুল করে। আর আল্লাহ বর্তমান ও ভবিষ্যতের প্রতিটি কণা জানেন, সব কিছু সামনে রেখেই তাঁর আদেশ দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading a Book Built Whole",
+          "bn": "যত্নে গাঁথা কিতাব পড়া"
+        },
+        "p": [
+          {
+            "en": "Whatever each verb was done with, the readings above describe a Book put together with care, with nothing in it left loose. That changes how a reader meets a verse that is hard. The difficulty is not a crack in the text. At-Tabari pictures someone with a swerve in him searching for a place to strike, and says the verses were guarded against exactly that. The honest response to a hard verse is to keep reading, to ask those who know, and to suspect one's own understanding before the text.",
+            "bn": "প্রতিটি ক্রিয়া কী দিয়ে সম্পন্ন হয়েছে, সে প্রশ্নের উত্তর যা-ই হোক, উপরের ব্যাখ্যাগুলো এমন এক কিতাবের ছবি আঁকে, যা যত্ন করে গাঁথা, যার কিছুই ঢিলেঢালা রাখা হয়নি। কঠিন কোনো আয়াতের সামনে পাঠক কীভাবে দাঁড়াবেন, তা এ কথাতেই বদলে যায়। কঠিন লাগা মানে পাঠে ফাটল নয়। তাবারী এমন একজনের ছবি আঁকেন, যার মনে বক্রতা আছে আর যে আঘাত হানার জায়গা খুঁজছে। তিনি বলেন, আয়াতগুলোকে ঠিক এর থেকেই রক্ষা করা হয়েছে। তাই কঠিন আয়াতের সামনে সৎ পথ হলো পড়ে যাওয়া, যাঁরা জানেন তাঁদের জিজ্ঞেস করা, আর কিতাবকে সন্দেহ করার আগে নিজের বোঝাকে সন্দেহ করা।"
+          },
+          {
+            "en": "The detail matters as much as the firmness. On most of the readings above, fussilat means the lawful and the unlawful, the command and the promise, were set out where they can be found, and a reader who stops at the outline leaves that work unused. The closing names fit together too: the Wise put each ruling in its place, and the Aware knows where each choice ends, including a reader's own. Then 11:2 says what all of it was sent to bring about: alla ta'budu illa Allah, that you worship none but Allah, from a messenger who is to you a warner and a bearer of good news.",
+            "bn": "দৃঢ়তা যতটা জরুরি, খুঁটিনাটিও ততটাই। উপরের বেশির ভাগ ব্যাখ্যায় ফুসসিলাত মানে হালাল-হারাম, আদেশ আর প্রতিশ্রুতি এমনভাবে খুলে রাখা হয়েছে যে খুঁজলেই পাওয়া যায়। যে পাঠক মোটা দাগে থেমে যান, তিনি সেই খুলে বলাটাকে কাজে লাগান না। শেষের দুটি নামও একে অন্যের সঙ্গে মিলে যায়। প্রজ্ঞাময় প্রতিটি বিধান তার জায়গায় রেখেছেন, আর সর্বজ্ঞ জানেন প্রতিটি সিদ্ধান্ত শেষে কোথায় গিয়ে দাঁড়ায়, পাঠকের নিজের সিদ্ধান্তও। এরপর ১১:২ জানিয়ে দেয়, এ সব কিছু কিসের জন্য পাঠানো: আল্লা তা'বুদূ ইল্লাল্লাহ, তোমরা আল্লাহ ছাড়া কারও ইবাদত করবে না। আর যে রাসূল এ বাণী আনেন, তিনি তোমাদের জন্য সতর্ককারী ও সুসংবাদদাতা।"
+          }
+        ]
+      }
+    ]
+  },
   "11:3": {
     "sections": [
       {
