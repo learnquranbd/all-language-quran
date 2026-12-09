@@ -11259,6 +11259,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:151": {
+    "sections": [
+      {
+        "h": {
+          "en": "Come Up and Hear It",
+          "bn": "উঠে এসো, শুনে যাও"
+        },
+        "p": [
+          {
+            "en": "Ta'alaw: come. The command reaches, through the Prophet ﷺ, the people of the preceding verses, who had fenced off crops and cattle and called it Allah's law. At-Tabari names them: those who set idols up as equals to their Lord and claimed that Allah had forbidden what they themselves forbade. Al-Baghawi adds that they had asked what it was that Allah had forbidden. The answer is a recitation, and at-Tabari, al-Baghawi and Ibn Kathir gloss it alike: in truth, not guesswork; at-Tabari and Ibn Kathir add that it is revelation.",
+            "bn": "তা'আলাও: এসো। নবী ﷺ-এর মুখ দিয়ে এই ডাক পৌঁছায় আগের আয়াতগুলোর সেই লোকদের কাছে, যারা ফসল আর পশুর উপর বেড়া দিয়ে সেটাকে আল্লাহর বিধান বলে চালাত। তাবারী তাদের পরিচয় দেন: যারা মূর্তিকে রবের সমকক্ষ বানিয়েছিল, আর দাবি করত যে নিজেরা যা হারাম করেছে, আল্লাহই তা হারাম করেছেন। বাগাভী যোগ করেন, তারা জানতে চেয়েছিল, আল্লাহ আসলে কী হারাম করেছেন? জবাব আসে তিলাওয়াত হয়ে। তাবারী, বাগাভী ও ইবন কাসীর তিনজনই এর একই ব্যাখ্যা দেন: সত্য কথা, অনুমান নয়। তাবারী ও ইবন কাসীর যোগ করেন, এ হলো ওহী।"
+          },
+          {
+            "en": "The word ta'alaw carries more than come. Al-Qurtubi relays Ibn ash-Shajari: the verb is from rising, as if someone seated were told to lift himself up and step forward. Ma'arif al-Qur'an hears a hint in it: the caller stands on high ground and summons those below to climb up. Al-Qurtubi draws a duty from the command: as the Prophet ﷺ was told to call everyone to hear what Allah forbade, the scholars after him must make it plain, and he cites 3:187.",
+            "bn": "তা'আলাও শব্দে শুধু 'এসো' নেই, আরও কিছু আছে। কুরতুবী ইবনুশ শাজারীর ব্যাখ্যা উদ্ধৃত করেন: ক্রিয়াটি এসেছে উঁচু হওয়া থেকে। যেন যাকে ডাকা হচ্ছে সে বসে ছিল, তাকে বলা হলো, উঠে দাঁড়াও, সামনে এগিয়ে এসো। মাআরিফুল কুরআন এতে একটা ইঙ্গিত দেখে: ডাকছেন যিনি, তিনি উঁচু জায়গায় দাঁড়িয়ে, আর নিচের লোকদের ডাকছেন উপরে উঠে আসতে। কুরতুবী এই আদেশ থেকে একটা দায়িত্বও বের করেন। নবী ﷺ-কে যেমন বলা হয়েছিল সবাইকে ডেকে আল্লাহর হারাম করা বিষয়গুলো শোনাতে, তেমনি তাঁর পরের আলেমদেরও কর্তব্য মানুষকে তা খুলে বলা। এর দলিল হিসেবে তিনি ৩:১৮৭ আয়াত আনেন।"
+          },
+          {
+            "en": "This verse opens a recitation that runs to 6:153, each verse closing on this has He instructed you; the article on 6:152 sets out that frame and is not repeated here. In this verse come the first charges: no partner beside Him, goodness to parents, children spared, indecency kept at a distance, life held sacred. Ma'arif al-Qur'an counts ten across the three verses. As-Sa'di stresses the reach of what is announced: a prohibition general and binding on everyone, taking in food and drink, words and deeds.",
+            "bn": "এই আয়াত দিয়ে যে তিলাওয়াত শুরু, তা চলে ৬:১৫৩ পর্যন্ত, আর প্রতিটি আয়াত শেষ হয় 'এ বিষয়ে তিনি তোমাদের নির্দেশ দিয়েছেন' কথাটি দিয়ে। এই কাঠামোর আলোচনা আছে ৬:১৫২ আয়াতের প্রবন্ধে, এখানে তা আর বলা হচ্ছে না। এই আয়াতে আসে প্রথম নির্দেশগুলো: তাঁর সঙ্গে কোনো শরীক নয়, বাবা-মায়ের প্রতি সদ্ব্যবহার, সন্তানের প্রাণরক্ষা, অশ্লীলতা থেকে দূরত্ব, আর প্রাণের পবিত্রতা। মাআরিফুল কুরআন তিনটি আয়াত মিলিয়ে দশটি বিষয় গোনে। সা'দী জোর দেন ঘোষণার ব্যাপ্তির উপর: এ নিষেধ সবার জন্য, সবার উপর বাধ্যতামূলক, আর তা খাদ্য-পানীয়, কথা ও কাজ সবকিছুকে ঘিরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forbidden: That You Not Associate",
+          "bn": "হারাম: যেন শরীক না করো"
+        },
+        "p": [
+          {
+            "en": "A careful reader pauses at the next clause. What your Lord has forbidden you: alla tushriku, that you do not associate anything with Him. Read flatly, it sounds as though not associating were the forbidden thing. Al-Baghawi raises exactly this objection, since what is forbidden is shirk, not the leaving of it, and he lists the answers given. The commentators name several and settle on none, and neither does this article. Every answer keeps the meaning; they differ only over how the words join.",
+            "bn": "পরের বাক্যে এসে মনোযোগী পাঠক একটু থামেন। তোমাদের রব তোমাদের উপর যা হারাম করেছেন: আল্লা তুশরিকূ, যেন তাঁর সঙ্গে কিছুই শরীক না করো। সোজাসুজি পড়লে মনে হয়, শরীক না করাটাই বুঝি হারাম। বাগাভী ঠিক এই আপত্তিটাই তোলেন। হারাম তো শিরক, শিরক ছেড়ে দেওয়া নয়। তারপর তিনি এর জবাবগুলো সাজিয়ে দেন। তাফসীরকারেরা কয়েকটি জবাব উল্লেখ করেন, কোনোটিকে চূড়ান্ত বলেন না। এই প্রবন্ধও বলবে না। প্রতিটি জবাবেই অর্থ অটুট থাকে। মতভেদ শুধু শব্দগুলো কীভাবে জোড়া লেগেছে তা নিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi's first answer, which at-Tabari also gives, takes the clause as a fresh statement: it is that you do not associate. A second treats la as an extra particle, as in 7:12, what prevented you from prostrating, so the sense becomes He forbade you to associate. A third ends the sentence at your Lord and reads alaykum as a charge, upon you is this: do not associate. Az-Zajjaj, through al-Baghawi, offers two more: I recite to you the prohibition of shirk, or I charge you not to associate.",
+            "bn": "বাগাভীর প্রথম জবাব, যা তাবারীও দেন: বাক্যটি নতুন এক বিবরণ, অর্থাৎ 'তা হলো এই যে, শরীক কোরো না।' দ্বিতীয় জবাবে 'লা' অতিরিক্ত, যেমন ৭:১২ আয়াতে 'কিসে তোমাকে সিজদা করা থেকে বিরত রাখল'। তখন অর্থ দাঁড়ায়, তিনি শরীক করা হারাম করেছেন। তৃতীয় জবাবে বাক্য শেষ হয় 'তোমাদের রব' পর্যন্ত এসে, আর 'আলাইকুম' হয়ে যায় দায়িত্ব চাপানোর শব্দ: তোমাদের উপর কর্তব্য এই, শরীক কোরো না। বাগাভীর সূত্রে যাজ্জাজ আরও দুটি পথ দেখান: আমি তোমাদের শিরকের নিষেধাজ্ঞা পড়ে শোনাচ্ছি, অথবা আমি তোমাদের নির্দেশ দিচ্ছি যেন শরীক না করো।"
+          },
+          {
+            "en": "Al-Qurtubi adds names. Ibn ash-Shajari allows an implied I recite or the charge read from alaykum; an-Nahhas makes the clause stand in for what your Lord has forbidden; al-Farra' preferred la as a plain prohibition, since the clauses after it open with wa la, and do not. Ibn Kathir hears an unspoken verb, He enjoined you, which the verse's close supplies: this has He instructed you. Ma'arif al-Qur'an, citing al-Kashshaf, notes that some items come as commands, so that their opposite is what is forbidden.",
+            "bn": "কুরতুবী আরও কয়েকজনের নাম যোগ করেন। ইবনুশ শাজারী দুটোই সম্ভব মনে করেন: ঊহ্য 'আমি পড়ে শোনাই', অথবা 'আলাইকুম' থেকে আসা দায়িত্বের অর্থ। নাহহাস বাক্যটিকে 'তোমাদের রব যা হারাম করেছেন' কথাটির ব্যাখ্যা-রূপ বলে ধরেন। ফাররা পছন্দ করেছেন 'লা'-কে সরাসরি নিষেধ ধরা, কারণ এর পরের বাক্যগুলো শুরু হয়েছে 'ওয়া লা', অর্থাৎ 'আর কোরো না' দিয়ে। ইবন কাসীর এখানে একটি না-বলা ক্রিয়া শোনেন: তিনি তোমাদের অসিয়ত করেছেন। আয়াতের শেষ কথাই তার প্রমাণ: এ বিষয়ে তিনি তোমাদের নির্দেশ দিয়েছেন। মাআরিফুল কুরআন কাশশাফের বরাতে বলে, কিছু বিষয় এসেছে আদেশ হিসেবে, যাতে এর উল্টোটাই হয় হারাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Even a Little Beside Him",
+          "bn": "সামান্যতম শরীকও নয়"
+        },
+        "p": [
+          {
+            "en": "The first charge is the widest. Shay'an, anything, is left indefinite, and as-Sa'di reads it as neither little nor much. He defines shirk as worshipping a created thing as Allah is worshipped, venerating it as He is venerated, or directing to it anything proper to His lordship and divinity. When a servant leaves all of it, he becomes a muwahhid, sincere to Allah in every state, and that is Allah's right over His servants. The Muyassar names the acts concerned: fear, hope, supplication and the rest of worship, all for Him alone.",
+            "bn": "প্রথম নির্দেশটিই সবচেয়ে ব্যাপক। শাইআন, অর্থাৎ কোনো কিছু, শব্দটি অনির্দিষ্ট রাখা হয়েছে। সা'দী এর অর্থ করেন: অল্পও নয়, বেশিও নয়। তাঁর সংজ্ঞায় শিরক হলো কোনো সৃষ্টির ইবাদত করা যেভাবে আল্লাহর ইবাদত করা হয়, তাকে সম্মান করা যেভাবে আল্লাহকে করা হয়, অথবা আল্লাহর রুবূবিয়াত ও উলূহিয়াতের বিশেষ কোনো কিছু তার দিকে ফিরিয়ে দেওয়া। বান্দা যখন এর সবটা ছেড়ে দেয়, তখন সে হয় মুওয়াহহিদ, সব অবস্থায় আল্লাহর প্রতি একনিষ্ঠ। বান্দাদের উপর আল্লাহর হক এটাই। মুয়াসসার কাজগুলোর নামও বলে দেয়: ভয়, আশা, দোয়া আর বাকি সব ইবাদত, সবই শুধু তাঁর জন্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, drawing on Tafsir Mazhari, lets the word reach hidden shirk too: affirming Allah as Maker of all while pinning every hope on others, or worshipping to be seen. Ibn Kathir brings the report of Abu Dharr (RA), which al-Bukhari records (1237): news came to the Prophet ﷺ from his Lord that whoever of his community dies associating nothing with Allah enters Paradise, even if he committed zina and theft. Beside it Ibn Kathir sets 4:116, on what Allah does and does not forgive.",
+            "bn": "মাআরিফুল কুরআন তাফসীরে মাযহারীর সূত্র ধরে একই শব্দকে গোপন শিরক পর্যন্ত টেনে নেয়। মুখে বিশ্বাস, সবকিছুর স্রষ্টা আল্লাহ, অথচ কাজে সব আশা ঝুলিয়ে রাখা অন্যদের উপর। কিংবা লোক দেখানোর জন্য ইবাদত করা। ইবন কাসীর আনেন আবু যর (রাঃ)-এর বর্ণনা আনেন, যা বুখারী সংকলন করেছেন (১২৩৭)। নবী ﷺ-এর কাছে তাঁর রবের পক্ষ থেকে সংবাদ এল: তাঁর উম্মতের যে কেউ আল্লাহর সঙ্গে কিছু শরীক না করে মারা যাবে, সে জান্নাতে যাবে, যদিও সে যিনা করে থাকে, চুরি করে থাকে। এর পাশে ইবন কাসীর রাখেন ৪:১১৬ আয়াত, আল্লাহ কী ক্ষমা করেন আর কী করেন না, সে বিষয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parents, Placed Straight After",
+          "bn": "ঠিক তার পরেই বাবা-মা"
+        },
+        "p": [
+          {
+            "en": "Wa bil-walidayni ihsana: and to parents, excellence. As-Sa'di observes that after His own right Allah begins with the most emphatic of the rights, and he defines this ihsan as every generous word and fine deed that brings parents benefit or gladness; where such ihsan is found, he adds, undutifulness is gone. Al-Qurtubi lists what it covers: dutiful kindness, protecting and sheltering them, carrying out their instruction, freeing them if they are enslaved, and never lording it over them. Both lists are concrete; neither stops at a feeling.",
+            "bn": "ওয়া বিল ওয়ালিদাইনি ইহসানা: আর বাবা-মায়ের প্রতি উত্তম আচরণ। সা'দী লক্ষ করেন, নিজের হকের পরেই আল্লাহ শুরু করেছেন সবচেয়ে জোরালো হক দিয়ে। এই ইহসানের সংজ্ঞা তিনি দেন এভাবে: এমন প্রতিটি সুন্দর কথা আর ভালো কাজ, যাতে বাবা-মায়ের উপকার হয় বা তাঁরা খুশি হন। আর যেখানে এমন ইহসান থাকে, সেখানে অবাধ্যতা থাকে না। কুরতুবী এর ভেতরের বিষয়গুলো গুনিয়ে দেন: তাঁদের সঙ্গে সদাচরণ, তাঁদের দেখেশুনে রাখা ও আগলে রাখা, তাঁদের কথা মেনে চলা, তাঁরা দাস হলে মুক্ত করা, আর কখনো তাঁদের উপর কর্তৃত্ব না ফলানো। দুটো তালিকাই হাতে-কলমে, কোনোটাই শুধু মনের অনুভূতিতে থেমে থাকে না।"
+          },
+          {
+            "en": "Ibn Kathir notes how often Allah pairs obedience to Himself with goodness to parents, as in 17:23 and 2:83. He brings 31:14 and 31:15 as well, where a child is told not to obey parents who press him towards shirk yet to keep them company kindly in this world, and he draws out that goodness to them is commanded even when they are mushrik. Ma'arif al-Qur'an notes that the duty is worded positively, because merely not hurting parents falls short; they are to be kept pleased.",
+            "bn": "ইবন কাসীর দেখান, আল্লাহ কত বার নিজের আনুগত্যের সঙ্গে বাবা-মায়ের প্রতি সদ্ব্যবহারকে জুড়ে দিয়েছেন, যেমন ১৭:২৩ ও ২:৮৩ আয়াতে। তিনি ৩১:১৪ ও ৩১:১৫ আয়াতও আনেন। সেখানে সন্তানকে বলা হয়েছে, বাবা-মা শিরকের দিকে চাপ দিলে তাঁদের কথা মানবে না, কিন্তু দুনিয়াতে তাঁদের সঙ্গে ভালোভাবে থাকবে। এখান থেকে ইবন কাসীর বের করেন, বাবা-মা মুশরিক হলেও তাঁদের প্রতি সদ্ব্যবহারের আদেশ বহাল থাকে। মাআরিফুল কুরআন লক্ষ করে, কর্তব্যটা বলা হয়েছে ইতিবাচক ভাষায়। কারণ বাবা-মাকে শুধু কষ্ট না দেওয়াই যথেষ্ট নয়, তাঁদের খুশি রাখতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Provision Named First",
+          "bn": "আগে তোমাদের রিযিকের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa la taqtulu awladakum min imlaq: do not kill your children out of poverty. At-Tabari explains imlaq as the state of a man whose provisions have run out and whose wealth is gone, and glosses the clause: do not bury your children alive for fear of poverty, for Allah provides for you and them, and their provision is not your burden. He records the same sense from Ibn Abbas (RA), Qatadah, as-Suddi and ad-Dahhak, and from Ibn Jurayj that their devils bid them bury their children for fear of want.",
+            "bn": "ওয়া লা তাকতুলূ আওলাদাকুম মিন ইমলাক: অভাবের কারণে তোমাদের সন্তানদের হত্যা কোরো না। তাবারী ইমলাকের অর্থ বলেন: মানুষের এমন দশা, যখন তার পাথেয় ফুরিয়ে গেছে, সম্পদ শেষ। আয়াতাংশের ব্যাখ্যা তিনি করেন এভাবে: দারিদ্র্যের ভয়ে সন্তানদের জীবন্ত কবর দিয়ো না। আল্লাহই তোমাদের ও তাদের রিযিক দেন, তাদের রিযিকের দায় তোমাদের ঘাড়ে নয়। একই অর্থ তিনি বর্ণনা করেন ইবন আব্বাস (রাঃ), কাতাদা, সুদ্দী ও দাহহাক থেকে। আর ইবন জুরাইজ থেকে বর্ণনা করেন, তাদের শয়তানরাই তাদের বলত অভাবের ভয়ে সন্তানদের মাটিচাপা দিতে।"
+          },
+          {
+            "en": "Al-Qurtubi notes that some killed sons as well as daughters for fear of poverty. Ibn Kathir compares 17:31, which says khashyata imlaq, for fear of poverty yet to come, and so names the children's provision first: We provide for them and for you. Here the poverty has already arrived, so the parents are reassured first: We provide for you and for them. As-Sa'di reasons that if killing your own children under such pressure is forbidden, killing without cause, or killing others' children, is forbidden all the more.",
+            "bn": "কুরতুবী জানান, অভাবের ভয়ে কেউ কেউ মেয়েদের সঙ্গে ছেলেদেরও হত্যা করত। ইবন কাসীর মিলিয়ে দেখেন ১৭:৩১ আয়াতের সঙ্গে। সেখানে আছে খাশইয়াতা ইমলাক, অর্থাৎ ভবিষ্যতে অভাব আসার ভয়ে। তাই সেখানে সন্তানের রিযিকের কথা আগে: আমি তাদের রিযিক দিই, তোমাদেরও। এখানে অভাব আগেই এসে গেছে, তাই আশ্বাস আগে বাবা-মায়ের জন্য: আমি তোমাদের রিযিক দিই, তাদেরও। সা'দীর যুক্তি: এমন চাপের মধ্যেও নিজের সন্তানকে হত্যা যদি নিষিদ্ধ হয়, তবে বিনা কারণে হত্যা, বা অন্যের সন্তানকে হত্যা আরও বেশি নিষিদ্ধ।"
+          },
+          {
+            "en": "Ibn Kathir ties the clause to a hadith of Abdullah ibn Mas'ud (RA). In al-Bukhari's wording (4761), the Prophet ﷺ was asked which sin is greatest with Allah; he said to set up a rival to Allah when He created you, then to kill your child for fear he will eat with you, then to commit zina with your neighbour's wife; and 25:68 came down confirming his words. The verse speaks to the mushrikun of Makkah about a practice of the Jahiliyya. It describes them and licenses no charge against any living person, and its promise of provision is a general reassurance.",
+            "bn": "ইবন কাসীর এই অংশকে আবদুল্লাহ ইবন মাসঊদ (রাঃ)-এর একটি হাদীসের সঙ্গে যুক্ত করেন। বুখারীর বর্ণনায় (৪৭৬১) নবী ﷺ-কে জিজ্ঞেস করা হলো, আল্লাহর কাছে সবচেয়ে বড় গুনাহ কোনটি? তিনি বললেন, আল্লাহর সমকক্ষ দাঁড় করানো, অথচ তিনিই তোমাকে সৃষ্টি করেছেন। তারপর, তোমার সঙ্গে খাবে এই ভয়ে নিজের সন্তানকে হত্যা করা। তারপর, প্রতিবেশীর স্ত্রীর সঙ্গে যিনা করা। আর তাঁর কথার সত্যায়ন করে নাযিল হলো ২৫:৬৮ আয়াত। আয়াতটি মক্কার মুশরিকদের সম্বোধন করছে, জাহিলিয়াতের এক প্রথা নিয়ে। এটি তাদের বর্ণনা দেয়, আজকের কোনো জীবিত মানুষের বিরুদ্ধে অভিযোগ তোলার অনুমতি দেয় না। আর রিযিকের প্রতিশ্রুতি এখানে সবার জন্য এক সাধারণ আশ্বাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Shows, What Hides",
+          "bn": "যা প্রকাশ্য, যা লুকানো"
+        },
+        "p": [
+          {
+            "en": "Wa la taqrabu al-fawahish ma zahara minha wa ma batan: and do not approach indecencies, the apparent and the concealed. At-Tabari reads it at full width: the forbidden things done openly and those done in secret, all of it forbidden. He does not dismiss narrower readings, yet holds that the plain wording covers every indecency, and the plain sense of Allah's Book may not be turned to a hidden sense without proof that must be accepted. Al-Qurtubi goes wider still: the apparent is every kind of sin, and the hidden is the opposition the heart resolves on, as in 6:120.",
+            "bn": "ওয়া লা তাকরাবুল ফাওয়াহিশা মা যাহারা মিনহা ওয়া মা বাতান: অশ্লীলতার কাছেও যেয়ো না, তার যা প্রকাশ্য আর যা গোপন। তাবারী এটিকে পুরো বিস্তারে পড়েন: যে নিষিদ্ধ কাজ খোলাখুলি করা হয় আর যা করা হয় গোপনে, সবই হারাম। সংকীর্ণ ব্যাখ্যাগুলো তিনি বাতিল করেন না। তবু তাঁর মত, আয়াতের বাহ্যিক শব্দ সব অশ্লীলতাকে ঘিরে রাখে। আর অবশ্য-গ্রহণীয় দলিল ছাড়া আল্লাহর কিতাবের বাহ্যিক অর্থকে কোনো গোপন অর্থের দিকে ঘোরানো যায় না। কুরতুবী আরও ব্যাপক অর্থ নেন: প্রকাশ্য মানে সব ধরনের গুনাহ, আর গোপন মানে অন্তর যে বিরুদ্ধাচরণের সংকল্প করে, যেমন ৬:১২০ আয়াতে।"
+          },
+          {
+            "en": "The narrower readings differ among themselves. Ibn Abbas (RA), through Ali ibn Abi Talhah, and ad-Dahhak say the people of the Jahiliyya saw no harm in zina done in secret and found it ugly only in public, so Allah forbade both; al-Baghawi gives the same. As-Suddi makes the apparent the adulteresses of the shops. Mujahid makes it marrying two sisters together or a father's wife after him, and the hidden zina. Ad-Dahhak, by another chain, says the apparent is wine and the hidden zina, as al-Baghawi also records.",
+            "bn": "সংকীর্ণ ব্যাখ্যাগুলোও আবার একরকম নয়। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) এবং দাহহাক বলেন, জাহিলিয়াতের লোকেরা গোপন যিনায় দোষ দেখত না, শুধু প্রকাশ্যটাকে খারাপ ভাবত। তাই আল্লাহ দুটোই হারাম করলেন। বাগাভীও একই কথা বলেন। সুদ্দীর মতে প্রকাশ্য হলো দোকানঘরের ব্যভিচারিণীরা। মুজাহিদের মতে প্রকাশ্য হলো দুই বোনকে একসঙ্গে বিয়ে করা, কিংবা বাবার মৃত্যুর পর তাঁর স্ত্রীকে বিয়ে করা, আর গোপন হলো যিনা। দাহহাক অন্য এক সূত্রে বলেন, প্রকাশ্য হলো মদ, গোপন হলো যিনা। বাগাভীও এটি উল্লেখ করেন।"
+          },
+          {
+            "en": "As-Sa'di defines the fawahish as the great, outrageous sins, and makes the point the verb carries: forbidding approach is stronger than forbidding the act, for it reaches the preliminaries and the means that lead there. Ibn Kathir brings a hadith al-Bukhari records (4634) from Abdullah ibn Mas'ud (RA): None has more ghayrah than Allah, and for that He forbade indecencies, what is apparent of them and what is concealed; and none loves praise more than Allah, and for that He praised Himself (our translation). Abu Wa'il confirmed that Abdullah had raised it to the Prophet ﷺ.",
+            "bn": "সা'দী ফাওয়াহিশের সংজ্ঞা দেন: বড় বড় জঘন্য গুনাহ। তারপর ক্রিয়াটি যে কথা বহন করে তা দেখান। কাজটি নিষেধ করার চেয়ে তার কাছে যাওয়া নিষেধ করা বেশি জোরালো, কারণ তাতে কাজের আগের ধাপ আর সেদিকে নিয়ে যাওয়া সব উপায়ও নিষেধের ভেতরে আসে। ইবন কাসীর একটি হাদীস আনেন, যা বুখারী (৪৬৩৪) আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে সংকলন করেছেন: আল্লাহর চেয়ে বেশি আত্মমর্যাদাবোধ কারও নেই, তাই তিনি অশ্লীল কাজ হারাম করেছেন, তার যা প্রকাশ্য আর যা গোপন। আর আল্লাহর চেয়ে বেশি প্রশংসা ভালোবাসে এমন কেউ নেই, তাই তিনি নিজের প্রশংসা নিজেই করেছেন। আবু ওয়াইল নিশ্চিত করেছেন যে আবদুল্লাহ এটি নবী ﷺ পর্যন্ত পৌঁছে দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Soul Allah Made Sacred",
+          "bn": "আল্লাহ যে প্রাণকে পবিত্র করেছেন"
+        },
+        "p": [
+          {
+            "en": "Wa la taqtulu an-nafs allati harrama Allahu illa bil-haqq. At-Tabari and al-Baghawi identify that soul as a believer or a mu'ahad, someone under a covenant. As-Sa'di spells out its reach: every Muslim, male or female, young or old, righteous or sinful, and the non-Muslim whose life a covenant protects. Ibn Kathir brings a hadith of Abdullah ibn Amr (RA) that al-Bukhari records (6914): whoever kills a mu'ahid will not smell the fragrance of Paradise, though its fragrance is found at a distance of forty years.",
+            "bn": "ওয়া লা তাকতুলুন নাফসাল্লাতী হাররামাল্লাহু ইল্লা বিল হাক্ক: আল্লাহ যে প্রাণকে হারাম করেছেন, ন্যায়সঙ্গত কারণ ছাড়া তাকে হত্যা কোরো না। তাবারী ও বাগাভী বলেন, এই প্রাণ হলো মুমিনের প্রাণ, অথবা মুআহাদের, যে চুক্তির আশ্রয়ে আছে। সা'দী এর পরিধি খুলে বলেন: প্রত্যেক মুসলিম, পুরুষ হোক বা নারী, ছোট হোক বা বড়, নেককার হোক বা গুনাহগার, আর সেই অমুসলিম, চুক্তি যার প্রাণ রক্ষা করে। ইবন কাসীর আবদুল্লাহ ইবন আমর (রাঃ)-এর একটি হাদীস আনেন, যা বুখারী সংকলন করেছেন (৬৯১৪): যে কোনো মুআহাদকে হত্যা করবে, সে জান্নাতের ঘ্রাণও পাবে না, অথচ তার ঘ্রাণ পাওয়া যায় চল্লিশ বছরের পথের দূরত্ব থেকে।"
+          },
+          {
+            "en": "Bil-haqq, by right, at-Tabari defines as what Allah made a cause: retaliation for a life taken, stoning for zina after marriage, or apostasy. Al-Baghawi and the Muyassar give the same three, and al-Bukhari records (6878) the hadith of Ibn Mas'ud (RA) that names them. These are the category the jurists discuss, and this article goes no further. The verse describes what the text describes and licenses nothing against any living person, community or state. Al-Qurtubi's further cases, and the words he relays from Uthman (RA) to his besiegers, are only mentioned here.",
+            "bn": "বিল হাক্ক, অর্থাৎ ন্যায়সঙ্গত কারণ। তাবারী এর সংজ্ঞা দেন: আল্লাহ যাকে কারণ বানিয়েছেন, যেমন প্রাণের বদলে কিসাস, বিবাহিত অবস্থায় যিনার জন্য রজম, অথবা মুরতাদ হওয়া। বাগাভী ও মুয়াসসার একই তিনটি বিষয় বলেন, আর বুখারী (৬৮৭৮) ইবন মাসঊদ (রাঃ)-এর সেই হাদীস সংকলন করেছেন, যাতে এই তিনটির নাম আছে। এগুলো ফকীহদের আলোচনার বিষয়, এই প্রবন্ধ এর বেশি এগোবে না। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ, সম্প্রদায় বা রাষ্ট্রের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। কুরতুবীর বাড়তি দৃষ্টান্তগুলো, আর অবরোধকারীদের উদ্দেশে উসমান (রাঃ)-এর যে কথা তিনি বর্ণনা করেন, এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Charged So That You Reason",
+          "bn": "নির্দেশ, যেন বিবেক খাটাও"
+        },
+        "p": [
+          {
+            "en": "Dhalikum wassakum bihi la'allakum ta'qilun. Al-Qurtubi defines wasiyyah as an emphatic command. As-Sa'di reads the ending as a sequence: understand His charge from Allah, then guard it, then carry it out, and he draws from the verse that a servant fulfils Allah's command in proportion to his understanding. At-Tabari notes that the charge was laid on believers and disbelievers alike. Al-Qurtubi relays Ibn Abbas (RA): these firm verses of al-An'am are agreed on by the laws of all peoples and were never abrogated in any religion.",
+            "bn": "যালিকুম ওয়াসসাকুম বিহী লা'আল্লাকুম তা'কিলূন: এ বিষয়ে তিনি তোমাদের নির্দেশ দিয়েছেন, যাতে তোমরা বুঝে চলো। কুরতুবী অসিয়তের সংজ্ঞা দেন: জোরালো আদেশ। সা'দী শেষ কথাটিকে কয়েকটি ধাপে পড়েন: আল্লাহর কাছ থেকে তাঁর নির্দেশ বুঝে নেওয়া, তারপর তা মনে রাখা, তারপর তা পালন করা। আয়াত থেকে তিনি এটাও বের করেন যে বান্দার বুঝ যতটা, আল্লাহর আদেশ পালনও ততটা। তাবারী লক্ষ করেন, এই নির্দেশ মুমিন ও কাফির সবার উপরই রাখা হয়েছে। কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা উদ্ধৃত করেন: আনআমের এই সুদৃঢ় আয়াতগুলোতে সব জাতির শরীয়ত একমত, কোনো ধর্মেই এগুলো কখনো রহিত হয়নি।"
+          },
+          {
+            "en": "Other sayings attached to these verses are only mentioned here: a saying of Ibn Abbas (RA) calling them the Mother of the Book and a report from Ubadah (RA) on a pledge, both relayed by Ibn Kathir from al-Hakim, and in al-Qurtubi, ar-Rabi' ibn Khuthaym's unopened scroll and Ka'b al-Ahbar's link to the Torah; 6:154 turns to the Book of Musa (AS). The verse came to people strict about food and careless about worship, family and blood. That mismatch is still easy to fall into, and the closing word asks for reason.",
+            "bn": "এই আয়াতগুলোর সঙ্গে জোড়া আরও কিছু কথা এখানে শুধু উল্লেখ করা হলো। ইবন আব্বাস (রাঃ)-এর একটি উক্তি, যাতে এগুলোকে উম্মুল কিতাব বলা হয়েছে, আর বাইআত নিয়ে উবাদা (রাঃ)-এর একটি বর্ণনা, দুটোই ইবন কাসীর হাকিম থেকে উদ্ধৃত করেছেন। কুরতুবীতে আছে রাবী' ইবন খুসাইমের না-খোলা লিপির কথা, আর তাওরাতের সঙ্গে কা'ব আল-আহবারের যোগসূত্র। ৬:১৫৪ আয়াত যাবে মূসা (আঃ)-এর কিতাবের দিকে। আয়াতটি এসেছিল এমন লোকদের কাছে, যারা খাবার নিয়ে কড়া, অথচ ইবাদত, পরিবার আর রক্তের ব্যাপারে উদাসীন। এই গরমিলে পড়া আজও সহজ, আর আয়াতের শেষ শব্দ ডাকছে বুদ্ধি খাটাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:152": {
     "sections": [
       {

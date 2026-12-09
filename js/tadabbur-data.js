@@ -43659,6 +43659,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "An oath, a claim of seniority or a sincere tone is not evidence; weigh every piece of advice against what Allah has said, however solemnly it is sworn.",
     "lessonBn": "কসম, আগে থাকার দাবি বা আন্তরিক সুর কোনোটাই প্রমাণ নয়। যত গম্ভীর কসম খেয়েই বলা হোক, প্রতিটি উপদেশ আল্লাহর কথার সঙ্গে মিলিয়ে দেখুন।"
+  },
+  "6:151": {
+    "reflectionEn": "People who had forbidden crops and cattle on their own say are told: come, and hear what your Lord actually forbade. The list that follows is short and heavy. Associate nothing with Him. Be good to your parents. Do not kill your children out of fear of poverty, since He who feeds them feeds you too. Do not even go near indecency, whether it shows or stays hidden. Do not take a life Allah has made sacred. Their rules had been about food; His were about worship, family, honour and blood. I can also pour my care into small rules of my own making while the weighty charges go untended. Which of these am I nearest to neglecting, and what road is quietly leading me there?",
+    "reflectionBn": "যারা নিজেদের মনগড়া নিয়মে ফসল আর পশু হারাম করে নিয়েছিল, তাদের ডেকে বলা হলো: এসো, শোনো তোমাদের রব আসলে কী হারাম করেছেন। এরপর যে তালিকা আসে, তা ছোট কিন্তু ভারী। তাঁর সঙ্গে কিছুই শরীক কোরো না। বাবা-মায়ের সঙ্গে সদ্ব্যবহার করো। অভাবের ভয়ে সন্তানদের হত্যা কোরো না, কারণ যিনি তাদের খাওয়ান তিনিই তোমাদেরও খাওয়ান। অশ্লীলতার কাছেও যেয়ো না, তা প্রকাশ্য হোক বা গোপন। আল্লাহ যে প্রাণকে পবিত্র করেছেন, তা হত্যা কোরো না। তাদের নিয়মগুলো ছিল খাবার নিয়ে। আল্লাহর নিষেধ ইবাদত, পরিবার, সম্ভ্রম আর রক্ত নিয়ে। আমিও নিজের বানানো ছোট ছোট নিয়মে মন ঢেলে দিতে পারি, আর ওদিকে ভারী দায়িত্বগুলো পড়ে থাকে অবহেলায়। এর মধ্যে কোনটা অবহেলা করার সবচেয়ে কাছে আমি আছি? আর কোন পথ চুপিচুপি আমাকে সেদিকে টেনে নিচ্ছে?",
+    "pointsEn": [
+      "If I wrote down everything I treat as forbidden, how much of it came from Allah and how much from habit or the people around me?",
+      "Is there anything I fear, hope in or call upon in a way that belongs to Allah alone?",
+      "When did I last do something for my parents only because it would please them, without being asked?",
+      "Which worry about money is shaping a decision I am making about the people who depend on me?",
+      "What road, screen or company brings me near an indecency I would never commit in the open?"
+    ],
+    "pointsBn": [
+      "যা কিছুকে আমি নিষিদ্ধ মনে করি, তার তালিকা লিখলে কতটা আসবে আল্লাহর কাছ থেকে, আর কতটা অভ্যাস বা চারপাশের মানুষের কাছ থেকে?",
+      "এমন কিছু কি আছে, যাকে আমি এমনভাবে ভয় করি, যার উপর এমনভাবে আশা রাখি বা যাকে এমনভাবে ডাকি, যা শুধু আল্লাহরই প্রাপ্য?",
+      "কেউ না বললেও শুধু খুশি করার জন্য বাবা-মায়ের জন্য শেষ কবে কিছু করেছি?",
+      "টাকার কোন দুশ্চিন্তা আমার উপর নির্ভরশীল মানুষদের ব্যাপারে নেওয়া আমার কোনো সিদ্ধান্তকে প্রভাবিত করছে?",
+      "কোন পথ, কোন স্ক্রিন বা কোন সঙ্গ আমাকে এমন অশ্লীলতার কাছে নিয়ে যায়, যা প্রকাশ্যে আমি কখনো করতাম না?"
+    ],
+    "lessonEn": "Put first what Allah put first: worship Him alone, honour your parents, trust Him with provision, keep far from indecency, and hold sacred every life He made sacred.",
+    "lessonBn": "আল্লাহ যা আগে রেখেছেন, আপনিও তা আগে রাখুন: শুধু তাঁরই ইবাদত করুন, বাবা-মাকে সম্মান করুন, রিযিকের ব্যাপারে তাঁর উপর ভরসা রাখুন, অশ্লীলতা থেকে দূরে থাকুন, আর তিনি যে প্রাণকে পবিত্র করেছেন তাকে পবিত্র জানুন।"
   }
 };
 
