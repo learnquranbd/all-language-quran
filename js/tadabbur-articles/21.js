@@ -2191,6 +2191,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question Still Hanging",
+          "bn": "প্রশ্নটা এখনো ঝুলে আছে"
+        },
+        "p": [
+          {
+            "en": "Wa ja'alna fi l-ardi rawasiya an tamida bihim: and We placed in the earth firmly set mountains, lest it sway with them. The verse opens with and, and at-Tabari reads it as still governed by the question of the verse before, a-wa lam yara, have they not seen. He paraphrases: have these disbelievers not seen, too, among Our proofs against them and against all Our creation, that We set firm mountains in the earth? The joined and parted heavens and the water of life belong to 21:30; this verse brings the argument down to the ground.",
+            "bn": "ওয়া জাআলনা ফিল আরদি রাওয়াসিয়া আন তামীদা বিহিম: আর আমি পৃথিবীতে গেঁথে দিয়েছি অটল পাহাড়, যাতে তা তাদের নিয়ে দুলে না ওঠে। আয়াতের শুরু 'আর' দিয়ে। তাবারীর মতে আগের আয়াতের প্রশ্নটা এখানেও বহাল আছে: আওয়া লাম ইয়ারা, তারা কি দেখেনি? তাঁর ভাষায় কথাটা দাঁড়ায় এমন: এই কাফিররা কি এটাও দেখেনি, তাদের এবং আমার গোটা সৃষ্টির বিরুদ্ধে আমার প্রমাণগুলোর মধ্যে এও আছে যে আমি পৃথিবীতে অটল পাহাড় বসিয়েছি? আকাশ আর পৃথিবীর জোড়া থাকা ও আলাদা হওয়া, পানি থেকে প্রাণ, এসব ২১:৩০ আয়াতের বিষয়। এ আয়াত যুক্তিটাকে নামিয়ে আনে পায়ের নিচের মাটিতে।"
+          },
+          {
+            "en": "From 21:30 to 21:32 the speaker says ja'alna, We made, four times: life from water, the mountains and the passes in this verse, and the sky as a guarded ceiling in 21:32, which follows. The proof is the kind anyone can check by looking. At-Tabari names its first audience as the disbelievers who heard it, and in the same phrase widens it to all creation. The verse describes what the text describes, an argument set before those who denied at the time. It licenses nothing against any living person or community.",
+            "bn": "২১:৩০ থেকে ২১:৩২ পর্যন্ত চারটি জায়গায় এসেছে জাআলনা, আমি বানিয়েছি। একবার পানি থেকে প্রাণ, এ আয়াতে দুবার, পাহাড় আর গিরিপথ, তারপর ২১:৩২ আয়াতে সুরক্ষিত ছাদ হিসেবে আকাশ। প্রমাণটা এমন, যা যে কেউ চোখ মেলে যাচাই করে নিতে পারে। তাবারী এর প্রথম শ্রোতা বলেছেন সেই কাফিরদের, যারা তখন তা শুনেছিল। আবার একই বাক্যে তিনি একে ছড়িয়ে দিয়েছেন গোটা সৃষ্টির দিকে। আয়াত শুধু তা-ই বর্ণনা করে যা তাতে আছে: সেকালের অস্বীকারকারীদের সামনে রাখা একটি যুক্তি। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named for Staying Put",
+          "bn": "যারা জায়গা ছাড়ে না"
+        },
+        "p": [
+          {
+            "en": "Rawasi is a plural, and at-Tabari gives its singular, rasiya, and its sense: the firm, the fixed. The noun it describes is left unsaid, and Qatada, in at-Tabari's report, supplies it in one word: jibal, mountains. Al-Qurtubi and al-Baghawi say the same in two words, jibalan thawabit, mountains that stay fixed. So the verse names the mountains by what they do rather than by what they are: these are the things that do not move, set into a thing that otherwise would.",
+            "bn": "রাওয়াসী বহুবচন। তাবারী এর একবচন বলেন রাসিয়া, আর অর্থ বলেন যা অটল, যা নড়ে না। কোন জিনিস অটল, আয়াতে তার নাম নেই। তাবারীর বর্ণনায় কাতাদা এক শব্দে সেই ফাঁক পূরণ করেন: জিবাল, পাহাড়। কুরতুবী আর বাগাভীও একই কথা বলেন দুই শব্দে, জিবালান সাওয়াবিত, স্থির পাহাড়। অর্থাৎ আয়াত পাহাড়কে চেনায় তার কাজ দিয়ে, তার চেহারা দিয়ে নয়। এরা সেই জিনিস যারা নড়ে না, আর এদের গেঁথে দেওয়া হয়েছে এমন কিছুর ভেতরে, যা এদের ছাড়া নড়ত।"
+          },
+          {
+            "en": "Ibn Kathir unfolds the verb. Allah anchored the earth with the mountains, settled it and gave it weight, so a mountain is less an ornament on the ground than a load placed in it. As-Sa'di adds a second verb and a reason: because the earth would not settle except with mountains, He anchored it with them and drove them in as pegs, awtadaha. The word recalls 78:7, which calls the mountains awtad, stakes. Al-Muyassar's plain gloss says only that He created in the earth mountains that hold it steady.",
+            "bn": "ইবন কাসীর ক্রিয়াটার ভেতরটা খুলে দেখান। আল্লাহ পাহাড় দিয়ে পৃথিবীকে নোঙর করেছেন, একে থিতু করেছেন, ভার দিয়েছেন। তাহলে পাহাড় মাটির উপরের সাজসজ্জা যতটা, তার চেয়ে বেশি মাটির ভেতরে রাখা এক ভার। সা'দী আরেকটি ক্রিয়া আর একটি কারণ যোগ করেন। পাহাড় ছাড়া পৃথিবী স্থির থাকত না, তাই তিনি পাহাড় দিয়ে একে নোঙর করেছেন, পাহাড়কে কীলকের মতো পুঁতে দিয়েছেন: আওতাদাহা। শব্দটা মনে করিয়ে দেয় ৭৮:৭ আয়াত, যেখানে পাহাড়কে বলা হয়েছে আওতাদ, কীলক। মুয়াসসার সাদামাটা কথায় শুধু বলে, তিনি পৃথিবীতে এমন পাহাড় সৃষ্টি করেছেন যা একে স্থির রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lest, or for Fear It Sway",
+          "bn": "যাতে না দোলে, না দোলার ভয়ে"
+        },
+        "p": [
+          {
+            "en": "An tamida bihim reads word for word 'that it sway with them', and the sense is plainly the reverse. Al-Qurtubi reports two grammatical accounts. The Kufans, he says, take it as li-alla tamida: so that it does not sway or move, and settling upon it is made complete. The Basrans take the meaning as karahiyata an tamida, out of dislike that it should sway. He sets the two side by side without choosing, and notes that the matter was covered in full in Surat an-Nahl, at 16:15, where nearly the same words come.",
+            "bn": "আন তামীদা বিহিম শব্দে শব্দে দাঁড়ায়, 'যে তা তাদের নিয়ে দোলে', অথচ অর্থটা স্পষ্টতই উল্টো। কুরতুবী ব্যাকরণের দুটি ব্যাখ্যা জানান। কূফার আলেমদের মতে এর মানে লিআল্লা তামীদা: যাতে তা না দোলে, না নড়ে, আর এর উপর থিতু হয়ে থাকা পূর্ণ হয়। বসরার আলেমদের মতে মানে হলো কারাহিয়াতা আন তামীদা: তা দুলে উঠুক, এটা অপছন্দ বলে। দুটিকে তিনি পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না। আর জানান, সূরা নাহলে ১৬:১৫ আয়াতে, যেখানে প্রায় একই শব্দ এসেছে, বিষয়টি পুরোপুরি আলোচিত হয়েছে।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi give the sense without the grammar: at-Tabari has an la tatakaffa'a bihim, that it not tip over with them, and al-Baghawi kay la tamida, so that it does not sway. As for the word itself, al-Qurtubi defines al-mayd as moving and turning round, and cites the idiom mada ra'suhu, his head went round. Ma'arif al-Qur'an renders it as being convulsed. In every gloss the picture is the same: ground that will not keep still under the people who stand on it.",
+            "bn": "তাবারী আর বাগাভী ব্যাকরণে না গিয়ে সরাসরি অর্থ বলেন। তাবারীর শব্দ আন লা তাতাকাফ্ফাআ বিহিম, যাতে তা তাদের নিয়ে উল্টে না পড়ে। বাগাভীর শব্দ কাই লা তামীদা, যাতে না দোলে। আর মূল শব্দ মাইদ সম্পর্কে কুরতুবী বলেন, এর মানে নড়াচড়া আর ঘুরপাক খাওয়া। প্রমাণ হিসেবে তিনি আরবদের কথা আনেন: মাদা রা'সুহু, তার মাথা ঘুরে গেল। মাআরিফুল কুরআন একে বলে প্রবল ঝাঁকুনি। ব্যাখ্যা যার যা-ই হোক, ছবিটা একই। যে মাটির উপর মানুষ দাঁড়িয়ে, তা কিছুতেই স্থির থাকছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waking to Pegged Ground",
+          "bn": "ঘুম ভেঙে কীলকে বাঁধা মাটি"
+        },
+        "p": [
+          {
+            "en": "Qatada, in a report at-Tabari carries with its chain in support of his own reading, tells it as a scene. They were on the earth, he says, and it was heaving with them, tamuru bihim, never settling; then they woke in the morning to find that Allah had made the mountains, the rawasi, pegs for the earth. That is Qatada's account. What it adds to the verse is the sense of before and after: a home that keeps moving cannot be lived in, and the stillness arrived as something given.",
+            "bn": "কাতাদার একটি বর্ণনা তাবারী সনদসহ এনেছেন নিজের ব্যাখ্যার সমর্থনে। কাতাদা ঘটনাটা বলেন একটি দৃশ্যের মতো। মানুষ পৃথিবীর উপর ছিল, আর পৃথিবী তাদের নিয়ে টলছিল, তামূরু বিহিম, কিছুতেই থিতু হচ্ছিল না। তারপর ভোরে উঠে তারা দেখল, আল্লাহ পাহাড়গুলোকে, অর্থাৎ রাওয়াসীকে, পৃথিবীর কীলক বানিয়ে দিয়েছেন। এটা কাতাদার বর্ণনা। আয়াতের সঙ্গে এটুকু সে যোগ করে: আগে আর পরের তফাত। যে ঘর সারাক্ষণ দোলে, তাতে বাস করা যায় না। আর স্থিরতা এসেছে দান হিসেবে, কারও অর্জন হিসেবে নয়।"
+          },
+          {
+            "en": "The commentators then say what the stillness is for. At-Tabari: so that people would be able to stand firm on its back. As-Sa'di lists what a swaying earth would take away: the servants could not dwell in it, could not plough it, could not settle on it; by anchoring it with mountains, Allah brought about the benefits that followed. Ma'arif al-Qur'an puts the same thing as danger: any violent movement of the earth would be catastrophic for those who live on it. The favour is counted in ordinary days, a house that stays where it was built, a field that can be sown.",
+            "bn": "এরপর তাফসীরকারেরা বলেন, এই স্থিরতা কিসের জন্য। তাবারী বলেন, যাতে মানুষ এর পিঠের উপর অটল হয়ে দাঁড়াতে পারে। দুলতে থাকা পৃথিবী কী কী কেড়ে নিত, সা'দী তার তালিকা দেন। বান্দারা এতে বাস করতে পারত না, চাষ করতে পারত না, থিতু হতে পারত না। পাহাড় দিয়ে নোঙর করে আল্লাহ সেসব কল্যাণ ও উপকার এনে দিয়েছেন, যা তারপর এসেছে। মাআরিফুল কুরআন একই কথা বলে বিপদের দিক থেকে: পৃথিবীর যে কোনো প্রবল নড়াচড়া এর বাসিন্দাদের জন্য সর্বনাশ ডেকে আনত। এ নিয়ামতের হিসাব হয় রোজকার জীবনে। যেখানে বানানো, সেখানেই দাঁড়িয়ে থাকা ঘর। বীজ বোনা যায় এমন খেত।"
+          },
+          {
+            "en": "Ibn Kathir adds a remark of his own when he explains why the earth would otherwise sway. It is, he says, submerged in water except for about a quarter, which lies open to the air and the sun, so that its people may look at the sky and the dazzling signs, wisdom and proofs it holds. That is his reasoning, in his own words; the verse itself states only the purpose, lest it sway with them. Nothing here needs a modern scientific gloss, and none is offered. The verse is allowed to say what it says.",
+            "bn": "পাহাড় না থাকলে পৃথিবী কেন দুলত, তা বোঝাতে গিয়ে ইবন কাসীর নিজের একটি মন্তব্য যোগ করেন। তাঁর কথায়, পৃথিবীর মোটামুটি এক চতুর্থাংশ ছাড়া বাকিটা পানিতে ডুবে আছে। ওই অংশটুকু খোলা রয়েছে বাতাস আর রোদের দিকে, যাতে এর বাসিন্দারা আকাশ আর তাতে থাকা চোখধাঁধানো নিদর্শন, হিকমত ও প্রমাণগুলো দেখতে পায়। এটা তাঁর নিজের যুক্তি, তাঁর নিজের ভাষায়। আয়াত শুধু উদ্দেশ্যটা বলে: যাতে তা তাদের নিয়ে না দোলে। আধুনিক বিজ্ঞানের কোনো ব্যাখ্যা এখানে জুড়ে দেওয়ার দরকার নেই, দেওয়াও হচ্ছে না। আয়াত যা বলে, তাকে ততটুকুই বলতে দেওয়া হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between the Peaks, or Everywhere",
+          "bn": "পাহাড়ের ফাঁকে, নাকি সবখানে"
+        },
+        "p": [
+          {
+            "en": "Then comes wa ja'alna fiha fijajan subulan, and We made therein wide passes as roads. The pronoun in fiha, therein, can point back to two things. Ibn Abbas, in a report at-Tabari carries from Ibn Jurayj and introduces with the words 'as is mentioned from him', said it means within the rawasi: the passes are between the mountains. Al-Qurtubi gives the same reading from Ibn Abbas, and al-Baghawi glosses fiha simply as in the rawasi, adding that Allah made roads between the mountains so that people could reach their destinations.",
+            "bn": "তারপর আসে ওয়া জাআলনা ফীহা ফিজাজান সুবুলা: আর আমি তাতে বানিয়েছি চওড়া গিরিপথ, চলার রাস্তা হিসেবে। ফীহা, তাতে, এই সর্বনাম দুটি জিনিসের যে কোনোটির দিকে ফিরতে পারে। ইবন জুরাইজের সূত্রে তাবারী ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন, শুরুতে বলে নেন 'তাঁর থেকে যেমন উল্লেখ করা হয়'। তাতে বলা হয়েছে, ফীহা মানে রাওয়াসী, অর্থাৎ গিরিপথগুলো পাহাড়ের মাঝখানে। কুরতুবীও ইবন আব্বাস (রাঃ) থেকে একই ব্যাখ্যা আনেন। বাগাভী সোজা বলেন, ফীহা মানে পাহাড়গুলোতে। সঙ্গে যোগ করেন, আল্লাহ পাহাড়ের মাঝে রাস্তা বানিয়েছেন, যাতে মানুষ নিজেদের গন্তব্যে পৌঁছাতে পারে।"
+          },
+          {
+            "en": "At-Tabari takes the other reading and explains why. He refers the pronoun to the earth, because the earth takes in both plain and mountain; all of it is earth, and Allah has made wide ways for His creatures in all of it. Nothing in the verse, he argues, shows that only some of the earth's passes are meant and not others, so the general reading is the more fitting. Al-Qurtubi records this second view and names it as at-Tabari's choice.",
+            "bn": "তাবারী অন্য ব্যাখ্যাটি নেন, আর কারণও বলেন। তিনি সর্বনামটিকে ফেরান পৃথিবীর দিকে, কারণ পৃথিবী বললে সমতল আর পাহাড় দুটোই এর ভেতরে আসে। সবটাই তো পৃথিবী, আর আল্লাহ এর সবখানেই নিজের সৃষ্টির জন্য চওড়া পথ বানিয়েছেন। তাঁর যুক্তি, আয়াতে এমন কোনো ইঙ্গিত নেই যে পৃথিবীর কিছু পথ বোঝানো হয়েছে আর বাকিগুলো নয়। কাজেই ব্যাপক অর্থ নেওয়াই বেশি সংগত। কুরতুবী এই দ্বিতীয় মতটিও উল্লেখ করেন, আর জানিয়ে দেন যে এটা তাবারীর পছন্দ।"
+          },
+          {
+            "en": "The difference is real, and both readings are kept here as the commentators keep them. On Ibn Abbas's reading the verse turns on a sharp image: the very mountains that hold the earth still are opened from within, so the barrier carries its own way through. On at-Tabari's reading the gift widens to every track across plain and valley as well. The first is the narrower picture and the second the wider claim. The words carry either, and the preference for the wider one is at-Tabari's own.",
+            "bn": "মতভেদটা সত্যিকারের, আর তাফসীরকারেরা যেভাবে দুটি মত রেখেছেন, এখানেও সেভাবেই রাখা হলো। ইবন আব্বাস (রাঃ)-এর ব্যাখ্যায় আয়াতের কেন্দ্রে একটি তীক্ষ্ণ ছবি। যে পাহাড় পৃথিবীকে স্থির রাখে, সেই পাহাড়ের ভেতরেই পথ খোলা হয়েছে। বাধার মধ্যেই রয়ে গেছে পার হওয়ার রাস্তা। তাবারীর ব্যাখ্যায় নিয়ামতটা আরও ছড়িয়ে পড়ে, সমতল আর উপত্যকার প্রতিটি পথও এর মধ্যে আসে। প্রথমটি ছোট পরিসরের ছবি, দ্বিতীয়টি বড় পরিসরের দাবি। আয়াতের শব্দ দুটোই বহন করতে পারে। বড়টিকে বেছে নেওয়া তাবারীর নিজের সিদ্ধান্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gap That Leads Somewhere",
+          "bn": "যে ফাঁক কোথাও পৌঁছে দেয়"
+        },
+        "p": [
+          {
+            "en": "Fijaj is the plural of fajj. Al-Qurtubi and al-Baghawi both define the fajj as the wide road between two mountains, and both say that subulan, roads, explains fijaj. Al-Qurtubi gives the reason the explanation is needed: a fajj may be a through-road that people travel, or it may not be. Adding subul settles it. These are not dead-end gaps in a ridge but passes that lead somewhere and are walked. The same pair comes in the reverse order in 71:20, subulan fijajan, in the words of Nuh (AS) to his people.",
+            "bn": "ফিজাজ বহুবচন, একবচন ফাজ্জ। কুরতুবী আর বাগাভী দুজনেই ফাজ্জের সংজ্ঞা দেন: দুই পাহাড়ের মাঝখানের চওড়া রাস্তা। দুজনেই বলেন, সুবুলা শব্দটি ফিজাজের ব্যাখ্যা। ব্যাখ্যার দরকার কেন, কুরতুবী তা-ও বলেন। ফাজ্জ এমন রাস্তা হতে পারে যা এপার থেকে ওপারে গেছে আর মানুষ তাতে চলে, আবার এমনও হতে পারে যা কোথাও যায়নি। সুবুল শব্দ যোগ হওয়ায় প্রশ্ন মিটে যায়। এগুলো পাহাড়ের গায়ে কানাগলি নয়। এগুলো এমন গিরিপথ, যা কোথাও পৌঁছায়, আর যাতে মানুষ হাঁটে। ৭১:২০ আয়াতে নূহ (আঃ) তাঁর কওমকে যা বলেছিলেন, সেখানে এই জোড়া এসেছে উল্টো ক্রমে: সুবুলান ফিজাজা।"
+          },
+          {
+            "en": "Qatada glosses fijaj differently. In at-Tabari's report he says they are a'lam, landmarks. At-Tabari's own gloss of the pair is masalik, ways to travel, with fajj as the singular, and he explains subul as roads, the plural of sabil. So the wide pass is understood by most as a way through and by Qatada as the sign that marks a way. A traveller in the hills needs both, the opening itself and some means of finding it, and the verse gives no reason to think either was forgotten.",
+            "bn": "ফিজাজের অন্য রকম ব্যাখ্যা দেন কাতাদা। তাবারীর বর্ণনায় তিনি বলেন, ফিজাজ মানে আ'লাম, পথের নিশানা। তাবারী নিজে জোড়াটির অর্থ বলেন মাসালিক, চলাচলের পথ, যার একবচন ফাজ্জ। আর সুবুলের অর্থ বলেন রাস্তা, সাবীলের বহুবচন। তাহলে চওড়া গিরিপথকে বেশির ভাগ ব্যাখ্যাকার দেখেন পার হওয়ার পথ হিসেবে, আর কাতাদা দেখেন পথ চেনানোর নিশানা হিসেবে। পাহাড়ি এলাকার পথিকের দুটোই লাগে: খোলা পথ, আর সেই পথ খুঁজে পাওয়ার উপায়। আয়াত পড়ে মনে হওয়ার কারণ নেই যে এর কোনোটি বাদ পড়েছে।"
+          },
+          {
+            "en": "Ibn Kathir describes what anyone can see. A mountain stands as a barrier between this land and that one, and Allah makes a gap in it, so that people pass from here to there, from region to region and from country to country. As-Sa'di draws out the mercy in it. Mountains join one another over great distances; had they stayed as they were, lofty peaks and towering summits, travel between many lands would have been cut off. So, from His wisdom and mercy, He placed between them passes, roads that are easy and not rugged.",
+            "bn": "ইবন কাসীর এমন কিছুর বর্ণনা দেন যা সবাই দেখে। পাহাড় এক দেশ আর আরেক দেশের মাঝে দেয়াল হয়ে দাঁড়িয়ে থাকে। আল্লাহ তাতে একটা ফাঁক করে দেন, যাতে মানুষ এখান থেকে ওখানে যেতে পারে, এক অঞ্চল থেকে আরেক অঞ্চলে, এক দেশ থেকে আরেক দেশে। এর ভেতরের রহমতটুকু বের করে আনেন সা'দী। পাহাড়ের পর পাহাড় জুড়ে থাকে বহু দূর পর্যন্ত। সেগুলো যদি যেমন ছিল তেমনই থাকত, উঁচু উঁচু চূড়া আর খাড়া শৃঙ্গ হয়ে, তাহলে বহু জনপদের মধ্যে যোগাযোগ বন্ধ হয়ে যেত। তাই নিজের হিকমত আর রহমতে তিনি সেগুলোর মাঝে গিরিপথ রেখেছেন। সে পথ সহজ, দুর্গম নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided Along Two Kinds of Road",
+          "bn": "দুই রকম পথের হিদায়াত"
+        },
+        "p": [
+          {
+            "en": "La'allahum yahtadun: that they may be guided. Several commentators take the guidance first as finding the way. At-Tabari: He made these passes so that they would be guided to travel through the earth. Al-Baghawi: guided to their destinations. Ibn Kathir ends his account of the gaps through the mountains with this phrase, as their purpose. As-Sa'di: that they may be guided to reach what they seek among the lands. Al-Muyassar names their livelihoods, ma'ayish, as one thing the roads lead people to.",
+            "bn": "লাআল্লাহুম ইয়াহতাদূন: যাতে তারা পথ পায়। কয়েকজন তাফসীরকার এই হিদায়াতকে প্রথমে নেন রাস্তা খুঁজে পাওয়া অর্থে। তাবারী বলেন, এসব গিরিপথ তিনি বানিয়েছেন যাতে তারা পৃথিবীতে চলাফেরার পথ পায়। বাগাভী বলেন, যাতে তারা নিজেদের গন্তব্যের পথ পায়। ইবন কাসীর পাহাড়ের ফাঁকের বর্ণনা শেষ করেন এই কথাটুকু দিয়ে, ফাঁকগুলোর উদ্দেশ্য হিসেবে। সা'দী বলেন, যাতে তারা বিভিন্ন জনপদে নিজেদের চাওয়া জিনিসের কাছে পৌঁছাতে পারে। মুয়াসসার উল্লেখ করে জীবিকার কথা, মাআয়িশ, রাস্তা মানুষকে যেদিকে নিয়ে যায় তার একটি হিসেবে।"
+          },
+          {
+            "en": "Others read a second guidance in the same words. Al-Muyassar joins it directly to the first: the roads were made in hope that creation would be guided to their livelihoods and to the oneness of their Creator. As-Sa'di likewise adds: and that they may be guided, by reasoning from this, to the oneness of the Bestower, al-Mannan. Al-Qurtubi records the reading with qila, it is said: that they be guided, by taking a lesson from it, to their religion. None of them sets the two guidances against each other.",
+            "bn": "একই শব্দে কেউ কেউ দ্বিতীয় আরেকটি হিদায়াত পড়েন। মুয়াসসার প্রথমটির সঙ্গে সরাসরি একে জুড়ে দেয়। রাস্তাগুলো বানানো হয়েছে এই আশায় যে সৃষ্টি তার জীবিকার পথ পাবে, আর পাবে নিজের স্রষ্টার একত্বের পথও। সা'দীও যোগ করেন, যাতে তারা এ থেকে যুক্তি টেনে মহাদাতা আল-মান্নানের একত্বে পৌঁছাতে পারে। কুরতুবী এই ব্যাখ্যা আনেন কীলা দিয়ে, অর্থাৎ 'বলা হয়'। যাতে তারা এ থেকে শিক্ষা নিয়ে নিজেদের দ্বীনের পথ পায়। এঁদের কেউই দুই হিদায়াতকে একটির বিপরীতে আরেকটিকে দাঁড় করান না।"
+          },
+          {
+            "en": "The same close comes in 16:15, after mountains, rivers and roads, la'allakum tahtadun, and in 43:10, after the earth made a bed with roads upon it. A road reaches its end and a traveller arrives; the verse leaves it to him whether he also arrives at the One who laid the road. No hadith is attached to this verse in the commentaries read for it, so none is quoted here. The verse is left to make its argument from mountains and passes alone, as it does.",
+            "bn": "এই একই সমাপ্তি এসেছে ১৬:১৫ আয়াতে, পাহাড়, নদী আর রাস্তার কথার পর: লাআল্লাকুম তাহতাদূন। আবার ৪৩:১০ আয়াতেও, পৃথিবীকে বিছানা বানানো আর তাতে রাস্তা করে দেওয়ার পর। রাস্তা একসময় শেষ হয়, পথিক পৌঁছে যায়। কিন্তু যিনি রাস্তা বানিয়েছেন তাঁর কাছেও সে পৌঁছাল কি না, সে ভার আয়াত পথিকের উপরেই ছেড়ে দেয়। এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিতে এর সঙ্গে যুক্ত কোনো হাদীস নেই, তাই এখানে কোনো হাদীস উদ্ধৃত হলো না। আয়াত যেভাবে তার যুক্তি দাঁড় করায়, শুধু পাহাড় আর গিরিপথ দিয়ে, সেভাবেই তাকে রেখে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Holds Under My Feet",
+          "bn": "পায়ের নিচে যা ধরে রাখে"
+        },
+        "p": [
+          {
+            "en": "The verse that follows, 21:32, turns to the sky and closes on people who turn away from its signs. The ground offers signs that are harder to miss, because they lie underfoot, and yet most people notice the steadiness of the earth only on the day it fails. This verse asks for the notice before that day: a floor that holds, a road that crosses a ridge, each placed there by the same One, with the purpose given in two words, la'allahum yahtadun.",
+            "bn": "পরের আয়াত, ২১:৩২, আকাশের দিকে ফেরে, আর শেষ হয় এমন লোকদের কথায় যারা তার নিদর্শন থেকে মুখ ফিরিয়ে নেয়। মাটির নিদর্শন তো আরও কাছে, একেবারে পায়ের নিচে। তবু বেশির ভাগ মানুষ মাটির স্থিরতা টের পায় কেবল সেদিন, যেদিন তা আর স্থির থাকে না। এ আয়াত সেই দিনের আগেই খেয়াল করতে বলে। যে মেঝে ভার সয়ে যায়, যে রাস্তা পাহাড়ের শিরদাঁড়া পার হয়ে যায়, সবই একই জনের রাখা। আর উদ্দেশ্যটাও বলে দেওয়া হয়েছে দুই শব্দে: লাআল্লাহুম ইয়াহতাদূন।"
+          },
+          {
+            "en": "For a reader, the verse leaves two questions. The first is gratitude: the steadiness I live on is not mine to make or to keep. The second is direction: every road I take ends somewhere, and the reading that finds two guidances in la'allahum yahtadun turns that into a question. Does the traveller arrive only at his town, or also at its Maker? And a ridge with a pass cut through it is a fair picture of how help often comes: not by removing the mountain, but by opening a way across it.",
+            "bn": "পাঠকের সামনে আয়াত দুটি প্রশ্ন রেখে যায়। প্রথমটি শুকরিয়ার। যে স্থিরতার উপর আমি বেঁচে আছি, তা বানানো বা ধরে রাখা আমার কাজ নয়। দ্বিতীয়টি দিকের। আমার প্রতিটি রাস্তা কোথাও গিয়ে শেষ হয়। লাআল্লাহুম ইয়াহতাদূন-এ যাঁরা দুই রকম হিদায়াত দেখেছেন, তাঁদের পাঠ একে প্রশ্ন বানিয়ে দেয়: পথিক কি শুধু শহরে পৌঁছায়, নাকি শহরের স্রষ্টার কাছেও? আর যে পাহাড়ের বুক চিরে গিরিপথ গেছে, তা সাহায্য আসার এক চেনা ছবি। পাহাড় সরিয়ে দিয়ে নয়, তার ভেতর দিয়ে পথ খুলে দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "21:33": {
     "sections": [
       {

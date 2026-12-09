@@ -48553,6 +48553,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let Allah alone hold the place of god in your heart: love Him, hope in Him, fear Him and call on Him, for He alone knows everything.",
     "lessonBn": "আপনার অন্তরে ইলাহর আসনে কেবল আল্লাহকেই রাখুন। ভালোবাসা, আশা, ভয় আর ডাক সবই তাঁর জন্য, কারণ সব কিছুর জ্ঞান একমাত্র তাঁরই।"
+  },
+  "21:31": {
+    "reflectionEn": "I walk on ground that does not move, and I almost never think about it. This verse makes me think about it. Mountains were set in the earth so that it would not sway with the people on it, and wide passes were opened as roads, so the barrier and the way across it come from the same Hand. That they may be guided: to the towns they are making for, and to the One who laid the way. Every road I take is laid on a sign. When I arrive, do I stop at my destination, or does the road lead me further? The steadiness under my feet is a gift I never asked for and could not hold up myself for one hour.",
+    "reflectionBn": "যে মাটির উপর দিয়ে হাঁটি, তা নড়ে না। এ নিয়ে আমি প্রায় কখনো ভাবি না। এ আয়াত ভাবতে বাধ্য করে। পৃথিবীতে পাহাড় গেঁথে দেওয়া হয়েছে, যাতে মানুষকে নিয়ে তা দুলতে না থাকে। আবার সেই পাহাড়ের ফাঁকেই খুলে দেওয়া হয়েছে চওড়া গিরিপথ, চলার রাস্তা হিসেবে। বাধাটা যাঁর, পার হওয়ার পথটাও তাঁরই দেওয়া। যাতে তারা পথ পায়: যে জনপদে যাচ্ছে সেখানকার পথ, আর যিনি পথ বিছিয়েছেন তাঁর দিকের পথ। আমার প্রতিটি রাস্তা কোনো না কোনো নিদর্শনের উপর পাতা। গন্তব্যে পৌঁছে কি আমি সেখানেই থেমে যাই, নাকি রাস্তা আমাকে আরও দূরে নিয়ে যায়? পায়ের নিচের এই স্থিরতা আমি চেয়ে নিইনি। এক ঘণ্টার জন্যও নিজে তা ধরে রাখার সাধ্য আমার নেই।",
+    "pointsEn": [
+      "When did I last thank Allah for ground that held still under me, a gift I usually notice only when it shakes?",
+      "Which mountain in my life turned out to have a pass through it that I did not cut myself?",
+      "On the roads I travel every day, am I guided only to where I am going, or also to the One who laid the way?",
+      "What steadying things in my life, a person, a habit, a prayer, have I come to treat as part of the scenery?",
+      "Where do I see a barrier and stop, instead of looking for the way Allah may already have opened through it?"
+    ],
+    "pointsBn": [
+      "পায়ের নিচের মাটি স্থির ছিল বলে শেষ কবে আল্লাহর শুকরিয়া আদায় করেছি? এ নিয়ামত তো সাধারণত চোখে পড়ে কেবল মাটি কেঁপে উঠলে।",
+      "আমার জীবনের কোন পাহাড়ের ভেতর দিয়ে এমন পথ বেরিয়েছে, যা আমি নিজে কেটে বানাইনি?",
+      "রোজ যে রাস্তায় চলি, তা কি আমাকে শুধু গন্তব্যেই পৌঁছায়, নাকি যিনি রাস্তা বানিয়েছেন তাঁর দিকেও নিয়ে যায়?",
+      "কোন মানুষ, কোন অভ্যাস, কোন নামাজ আমার জীবনকে স্থির রাখছে, অথচ আমি সেগুলোকে চারপাশের দৃশ্যের অংশ ভেবে নিয়েছি?",
+      "কোথায় আমি বাধা দেখেই থেমে যাই, অথচ খুঁজে দেখি না আল্লাহ হয়তো আগেই তার ভেতর দিয়ে পথ খুলে রেখেছেন?"
+    ],
+    "lessonEn": "The steady ground and the roads through the mountains are gifts you did not make; let every journey you finish also lead your heart to the One who laid the way.",
+    "lessonBn": "স্থির মাটি আর পাহাড়ের ভেতর দিয়ে চলার পথ, কোনোটাই আপনার বানানো নয়। প্রতিটি সফর শেষে মনটাকেও সেই সত্তার দিকে নিয়ে যান, যিনি পথ বিছিয়ে দিয়েছেন।"
   }
 };
 
