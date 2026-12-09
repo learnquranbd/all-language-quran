@@ -315,6 +315,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Below the Surface of Life",
+          "bn": "জীবনের উপরিভাগের নিচে"
+        },
+        "p": [
+          {
+            "en": "The verse before this one passes a verdict: they know what is apparent of the life of this world, and of the Hereafter they are heedless (30:7). What follows is not a further charge but a question. Awa-lam yatafakkaru fi anfusihim: have they not reflected within themselves? Ma'arif al-Qur'an reads 30:8 and 30:9 as an appendix to that verdict. People sunk in the passing glitter of this world, it says, have forgotten what the world really is and how it ends.",
+            "bn": "আগের আয়াত একটা রায় দিয়েছে: তারা দুনিয়ার জীবনের বাইরের দিকটা জানে, আর আখিরাতের ব্যাপারে তারা উদাসীন (৩০:৭)। এরপর যা আসে, তা নতুন কোনো অভিযোগ নয়, একটা প্রশ্ন। আওয়ালাম ইয়াতাফাক্কারূ ফী আনফুসিহিম: তারা কি নিজেদের মধ্যে ভেবে দেখেনি? মাআরিফুল কুরআন ৩০:৮ ও ৩০:৯ আয়াতকে পড়ে ওই রায়েরই পরিশিষ্ট হিসেবে। তার কথায়, দুনিয়ার ক্ষণিকের চাকচিক্যে যারা ডুবে আছে, তারা ভুলে গেছে এ দুনিয়া আসলে কী আর এর শেষ কোথায়।"
+          },
+          {
+            "en": "The verse then moves in three steps. A question asks for thought. A statement gives the thought its matter: Allah did not create the heavens and the earth and what lies between them except bi-l-haqq, with truth, and a named term, ajalin musamma. A closing sentence names what follows when the thinking is skipped: many of the people are disbelievers in the meeting with their Lord. At-Tabari identifies those asked as the deniers of the Resurrection among the Prophet's ﷺ own people.",
+            "bn": "আয়াতটা এগোয় তিনটি ধাপে। প্রথমে একটা প্রশ্ন, যা ভাবতে বলে। তারপর একটা বক্তব্য, যা ভাবনার বিষয়টা জোগায়: আল্লাহ আকাশমণ্ডলী, পৃথিবী আর এ দুয়ের মাঝের সবকিছু সৃষ্টি করেছেন কেবল বিল-হাক্ক, অর্থাৎ হক দিয়ে, আর আজালিম মুসাম্মা, অর্থাৎ নির্ধারিত এক মেয়াদ দিয়ে। শেষ বাক্যটা জানিয়ে দেয়, ভাবনা বাদ পড়লে কী দাঁড়ায়: অনেক মানুষ তাদের রবের সঙ্গে সাক্ষাৎকে অস্বীকার করে। তাবারী বলেন, যাদের প্রশ্ন করা হচ্ছে তারা নবী ﷺ-এর নিজের কওমের সেই লোকেরা, যারা পুনরুত্থানকে মিথ্যা বলত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Within Them, or About Them",
+          "bn": "নিজেদের ভেতরে, না নিজেদের নিয়ে"
+        },
+        "p": [
+          {
+            "en": "The phrase fi anfusihim, in themselves, divides the commentators. For at-Tabari it gives the reflection its object. They are to think about Allah's creating them: that He made them when they were nothing, then turned them through state after state until they became men, so that they would know the One who did this is able to bring them back after their perishing as a new creation. Al-Muyassar keeps the same object. On this reading the first evidence for the return is the reader's own life.",
+            "bn": "ফী আনফুসিহিম, অর্থাৎ নিজেদের মধ্যে, এই কথাটা নিয়ে তাফসীরকারেরা দুই ভাগ। তাবারীর মতে এটাই ভাবনার বিষয়। তাদের ভাবতে বলা হচ্ছে, আল্লাহ তাদের কীভাবে সৃষ্টি করেছেন। তারা কিছুই ছিল না, তিনি তাদের বানিয়েছেন। তারপর এক অবস্থা থেকে আরেক অবস্থায় ঘুরিয়ে এনে পূর্ণ মানুষ করেছেন। এ নিয়ে ভাবলে তারা বুঝত, যিনি এ কাজ করেছেন, তিনি তাদের ধ্বংসের পর আবার নতুন করে সৃষ্টি করতেও সক্ষম। মুয়াসসারও ভাবনার একই বিষয় ধরে রাখে। এ পাঠে ফিরে যাওয়ার প্রথম প্রমাণ পাঠকের নিজের জীবন।"
+          },
+          {
+            "en": "Al-Qurtubi parses the phrase differently. Fi anfusihim, he says, is a zarf, the place where the thinking happens, and not its object. His reason: they were not commanded to reflect on the creation of their own selves, but to put reflection to work on the creation of the heavens and the earth and themselves, so that they would know Allah created none of it except with truth. Since his list still includes the selves, the dispute is over what the phrase does in the sentence, not over whether a person may think about his own making.",
+            "bn": "কুরতুবী বাক্যটার গঠন পড়েন অন্যভাবে। তাঁর মতে ফী আনফুসিহিম হলো যারফ, অর্থাৎ ভাবনাটা কোথায় ঘটছে তার স্থান, ভাবনার বিষয় নয়। কারণ হিসেবে তিনি বলেন, তাদের নিজেদের সৃষ্টি নিয়ে ভাবতে আদেশ করা হয়নি। আদেশ করা হয়েছে আকাশ, পৃথিবী আর নিজেদের সৃষ্টি নিয়ে ভাবনাকে কাজে লাগাতে, যাতে তারা জানে আল্লাহ এসবের কিছুই হক ছাড়া সৃষ্টি করেননি। লক্ষ করার মতো বিষয়, তাঁর তালিকায় নিজেরাও আছে। তাই মতভেদটা হলো বাক্যে এই শব্দগুচ্ছের কাজ কী, তা নিয়ে। মানুষ নিজের সৃষ্টি নিয়ে ভাবতে পারে কি না, তা নিয়ে নয়।"
+          },
+          {
+            "en": "Ibn Kathir does not parse the phrase, but his gloss points the thinking outward: looking, pondering and contemplating Allah's creation of the upper world and the lower, and the many kinds between them, which point to His existence and His being alone in creating. Al-Qurtubi relays az-Zajjaj that a word is left unsaid here, fa-ya'lamu, so that they would know, and at-Tabari and Ibn Kathir each supply that very verb in their paraphrase. The two readings stand, and no side is taken here.",
+            "bn": "ইবন কাসীর শব্দগুচ্ছটির ব্যাকরণে যান না, তবে তাঁর ব্যাখ্যা ভাবনাকে বাইরের দিকে নিয়ে যায়। তাঁর মতে আয়াতটি আল্লাহর সৃষ্টি নিয়ে ভাবনার দিকে মনোযোগ টানে, যে সৃষ্টি তাঁর অস্তিত্বের আর একা সৃষ্টিকর্তা হওয়ার প্রমাণ। এখানে ভাবনা মানে দেখা, চিন্তা করা আর গভীরভাবে লক্ষ করা: ঊর্ধ্বজগৎ, নিম্নজগৎ আর এ দুয়ের মাঝের নানা জাতের সৃষ্টি আল্লাহ কীভাবে বানিয়েছেন। কুরতুবী যাজ্জাজের কথা উদ্ধৃত করেন যে এখানে একটা শব্দ উহ্য আছে, ফাইয়া'লামূ, যাতে তারা জানে। তাবারী আর ইবন কাসীর দুজনেই নিজেদের ব্যাখ্যায় ঠিক এই ক্রিয়াটাই বসিয়েছেন। দুটি পাঠই রইল, এখানে কোনো পক্ষ নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Argument From Stages",
+          "bn": "ধাপে ধাপে গড়ার যুক্তি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di follows the first reading and turns it into an argument. In their own selves, he says, are signs by which they know that the One who brought them out of nothing will bring them back. He traces the stages in a single line, from a drop to a clinging clot to a lump of flesh, to a human into whom the spirit has been breathed, then child, youth, old man and the very old. The fuller list belongs to 51:20 and 51:21; what is new here is where as-Sa'di takes it.",
+            "bn": "সা'দী প্রথম পাঠটা গ্রহণ করে একে একটা যুক্তিতে পরিণত করেন। তিনি বলেন, তাদের নিজেদের মধ্যেই এমন নিদর্শন আছে, যা দেখে তারা বুঝতে পারে: যিনি তাদের শূন্য থেকে অস্তিত্বে এনেছেন, তিনি পরে আবার ফিরিয়েও আনবেন। এক বাক্যেই তিনি ধাপগুলো গুনে যান। নুতফা থেকে আলাকা, আলাকা থেকে মুদগা, তারপর রূহ ফুঁকে দেওয়া মানুষ, তারপর শিশু, যুবক, বৃদ্ধ, শেষে অতিবৃদ্ধ। এ ধাপগুলোর পূর্ণ তালিকা আছে ৫১:২০ ও ৫১:২১ আয়াতের আলোচনায়। এখানে নতুন হলো, সা'দী ধাপগুলোকে কোথায় নিয়ে যান।"
+          },
+          {
+            "en": "It does not befit the Maker who moved them through all of that, he concludes, to leave them suda, neglected and unattended: not forbidden and not commanded, not rewarded and not punished. Put plainly, the care shown in the making is itself the argument for the reckoning. On as-Sa'di's reading, the self that the verse asks people to think about already holds the answer to the denial with which the verse ends.",
+            "bn": "তাঁর সিদ্ধান্ত: যিনি তাদের এতগুলো ধাপ পার করিয়েছেন, তাঁর পক্ষে মানায় না তাদের সুদা, অর্থাৎ অবহেলায় ফেলে রাখা। এমনভাবে ছেড়ে দেওয়া, যেখানে তাদের কোনো নিষেধ নেই, আদেশ নেই, পুরস্কার নেই, শাস্তিও নেই। সোজা কথায়, গড়ার মধ্যে যে যত্ন, সেটাই হিসাবের পক্ষে যুক্তি। সা'দীর পাঠে, আয়াত যে নিজেদের নিয়ে ভাবতে বলে, সেখানেই আয়াতের শেষে আসা অস্বীকারের জবাব আগে থেকে রাখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made for the Truth",
+          "bn": "হকের জন্যই গড়া"
+        },
+        "p": [
+          {
+            "en": "The middle clause says the heavens, the earth and what is between them were made illa bi-l-haqq, only with truth. 45:22 and 46:3 work through the phrase; these are this verse's glosses. Al-Qurtubi gathers several. Al-Farra' reads it as li-l-haqq, for the truth, meaning reward and punishment. Others say: to establish the truth; with justice; with wisdom. Al-Qurtubi remarks that the meaning of these is close, then adds a further gloss: bi-l-haqq means that He is the Truth and created them for the truth, which is the evidence of His oneness and His power.",
+            "bn": "মাঝের বাক্যটা বলে, আকাশ, পৃথিবী আর এ দুয়ের মাঝের সবকিছু তৈরি হয়েছে ইল্লা বিল-হাক্ক, কেবল হক দিয়ে। কথাটার বিস্তারিত আলোচনা হয়েছে ৪৫:২২ ও ৪৬:৩ আয়াতে। এখানে শুধু এ আয়াতের ব্যাখ্যাগুলো। কুরতুবী কয়েকটি মত একসঙ্গে আনেন। ফাররা পড়েন লিল-হাক্ক, হকের জন্য, আর হক মানে সওয়াব ও শাস্তি। অন্যরা বলেন: হক প্রতিষ্ঠার জন্য; ইনসাফ দিয়ে; হিকমত দিয়ে। কুরতুবী মন্তব্য করেন, এগুলোর অর্থ কাছাকাছি। তারপর আরেকটি মত যোগ করেন: বিল-হাক্ক মানে তিনি নিজেই হক, আর হকের জন্যই এসব সৃষ্টি করেছেন। সেই হক হলো তাঁর একত্ব ও তাঁর কুদরতের প্রমাণ।"
+          },
+          {
+            "en": "Al-Baghawi keeps two of these: for the truth, or, it is said, to establish the truth. Al-Muyassar joins several in a single line: Allah created them only to establish justice and reward and punishment, and as a pointer to His oneness and His power. For Ibn Kathir they were not made suda wa-la batilan, neither aimless nor in falsehood, but with truth. As-Sa'di gives the clause a purpose in the words of another verse: li-yabluwakum ayyukum ahsanu 'amala, to test you as to which of you is best in deeds, the wording of 67:2.",
+            "bn": "বাগাভী এর দুটি রাখেন: হকের জন্য, অথবা, বলা হয়, হক প্রতিষ্ঠার জন্য। মুয়াসসার এক বাক্যে কয়েকটিকে জুড়ে দেয়: আল্লাহ এসব সৃষ্টি করেছেন কেবল ইনসাফ এবং সওয়াব ও শাস্তি কায়েমের জন্য, আর তাঁর একত্ব ও কুদরতের দিকে ইশারা হিসেবে। ইবন কাসীরের মতে সৃষ্টিকে সুদা ওয়ালা বাতিলান বানানো হয়নি, অর্থাৎ উদ্দেশ্যহীন করে নয়, অসার করেও নয়, বরং হক দিয়ে। সা'দী বাক্যটির উদ্দেশ্য বলেন আরেক আয়াতের ভাষায়: লিইয়াবলুওয়াকুম আইয়ুকুম আহসানু আমালা, তোমাদের পরীক্ষা করার জন্য যে কে আমলে সবচেয়ে ভালো। এ হুবহু ৬৭:২ আয়াতের ভাষা।"
+          },
+          {
+            "en": "At-Tabari glosses the phrase as bi-l-'adl wa-iqamat al-haqq, with justice and the establishing of truth, and his comment on the opening question spells it out. Once brought back, he writes, they are repaid, the doer of good for his good and the doer of evil for his evil. He wrongs none of them by punishing one for another's crime, and withholds from none the reward of his own deed, for He is the Just who does not oppress. In his reading, the truth of the sky reaches each person's own account.",
+            "bn": "তাবারী কথাটার ব্যাখ্যা দেন বিল-আদলি ওয়া ইকামাতিল হাক্ক, অর্থাৎ ইনসাফ দিয়ে আর হক প্রতিষ্ঠা করে। শুরুর প্রশ্নের ব্যাখ্যাতেই তিনি দেখিয়ে দিয়েছেন সেই ইনসাফ দেখতে কেমন। তিনি লেখেন, ফিরিয়ে আনার পর তাদের প্রতিদান দেওয়া হবে। সৎকর্মশীল পাবে তার সৎকাজের প্রতিদান, মন্দকারী পাবে তার মন্দের প্রতিফল। আল্লাহ কারও উপর যুলম করেন না যে একজনকে অন্যের অপরাধে শাস্তি দেবেন। কাউকে তার নিজের আমলের প্রতিদান থেকে বঞ্চিতও করেন না। কারণ তিনি ন্যায়বিচারক, অবিচার করেন না। তাবারীর পাঠে, যে হকের উপর আকাশ দাঁড়িয়ে, তা নেমে এসেছে প্রত্যেক মানুষের নিজের হিসাব পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Named Term Arrives",
+          "bn": "নির্ধারিত মেয়াদ যখন আসে"
+        },
+        "p": [
+          {
+            "en": "Wa ajalin musamma, and a named term. The pairing also opens 46:3 and is discussed there. Most identify the term as the Day of Resurrection: Ibn Kathir, al-Muyassar, and al-Qurtubi, who calls it the term the heavens and the earth reach and end at. Al-Baghawi agrees: a known time at which, once reached, they pass away. At-Tabari describes the moment: when that time is reached He brings it all to nothing, the earth is changed for another earth, and the heavens, and they come forth to Allah, the One, the Subduer, in the wording of 14:48.",
+            "bn": "ওয়া আজালিম মুসাম্মা, আর নির্ধারিত এক মেয়াদ। হক আর মেয়াদের এই জোড়া ৪৬:৩ আয়াতেও আছে, আলোচনা হয়েছে সেখানে। বেশিরভাগ তাফসীরকার মেয়াদটিকে কিয়ামতের দিন বলেছেন: ইবন কাসীর, মুয়াসসার আর কুরতুবী। কুরতুবীর ভাষায়, এ সেই মেয়াদ যেখানে পৌঁছে আকাশ ও পৃথিবী শেষ হয়ে যায়। বাগাভীও একই কথা বলেন। তাঁর বর্ণনায় এ এক জানা সময়, যেখানে পৌঁছলে সবকিছু বিলীন হয়ে যায়। তাবারী মুহূর্তটার ছবি আঁকেন: সে সময় এলে আল্লাহ সবকিছু বিলুপ্ত করে দেবেন, পৃথিবী বদলে যাবে অন্য পৃথিবীতে, আকাশও বদলে যাবে, আর সবাই হাজির হবে এক ও পরাক্রমশালী আল্লাহর সামনে। এ হলো ১৪:৪৮ আয়াতের ভাষা।"
+          },
+          {
+            "en": "As-Sa'di says the remaining of the heavens and the earth is timed to a term by which this world is ended and the Resurrection comes, and the earth is changed for another, and the heavens. Al-Qurtubi then records a different reading, introduced with wa qila, and it is said: the named term is the time He named for each thing He created, in which that thing was to be made. On this reading the term marks a beginning, the appointed moment of a thing's making, rather than its end. Both readings are kept here.",
+            "bn": "সা'দী বলেন, আকাশ ও পৃথিবীর টিকে থাকা বাঁধা আছে এমন এক মেয়াদ পর্যন্ত, যেখানে দুনিয়া শেষ হবে, কিয়ামত আসবে, আর পৃথিবী বদলে যাবে অন্য পৃথিবীতে, আকাশও বদলে যাবে। এরপর কুরতুবী ওয়া কীলা, অর্থাৎ 'বলা হয়' কথাটা দিয়ে ভিন্ন একটি পাঠ আনেন। সে পাঠে নির্ধারিত মেয়াদ হলো সেই সময়, যা আল্লাহ প্রতিটি সৃষ্টির জন্য ঠিক করে রেখেছেন, যাতে সেই সময়েই জিনিসটা সৃষ্টি হয়। এ পাঠে মেয়াদ কোনো কিছুর শেষ নয়, বরং শুরুর নির্ধারিত মুহূর্ত। এখানে দুটি পাঠই রাখা হলো।"
+          },
+          {
+            "en": "Between the two, al-Qurtubi comments on the first. In this, he says, is tanbih 'ala l-fana', a warning of passing away; a warning that every created thing has a term; and a warning of reward for the doer of good and punishment for the doer of evil. The clause that dates the sky also dates the reader. To settle into a world that will end as though it never would is exactly what 30:7 described: knowing the surface of this life well, and nothing of what comes after it.",
+            "bn": "দুটি পাঠের মাঝখানে কুরতুবী প্রথমটার উপর মন্তব্য করেন। তাঁর ভাষায়, এতে আছে তানবীহ আলাল ফানা, বিলীন হওয়ার ব্যাপারে সতর্কতা। আরও আছে এ সতর্কতা যে প্রতিটি সৃষ্টির একটা মেয়াদ আছে, আর আছে সৎকর্মশীলের পুরস্কার ও মন্দকারীর শাস্তির কথা। যে বাক্য আকাশের মেয়াদ বেঁধে দেয়, সেটাই পাঠকের মেয়াদও বেঁধে দেয়। যে দুনিয়া একদিন শেষ হবে, সেখানে এমনভাবে থিতু হয়ে বসা যেন তা কখনো শেষ হবে না, ঠিক এটাই ৩০:৭ আয়াতের বর্ণনা: এ জীবনের উপরিভাগ ভালোভাবে জানা, আর এর পরে কী আসছে সে বিষয়ে কিছুই না জানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Denial Without Evidence",
+          "bn": "দলিলহীন অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "The verse ends: wa inna kathiran mina n-nasi bi-liqa'i rabbihim la-kafirun, and indeed many of the people, in the meeting with their Lord, are disbelievers. Al-Qurtubi's note on the grammar fits in one sentence: the lam on la-kafirun is for emphasis, and bi-liqa'i rabbihim has been brought forward from its natural place after that word, so that the sense is la-kafiruna bi-liqa'i rabbihim, disbelievers in the raising after death. The word order puts the meeting first, and the denial of it last.",
+            "bn": "আয়াত শেষ হয় এভাবে: ওয়া ইন্না কাসীরাম মিনান নাসি বিলিকা'ই রাব্বিহিম লাকাফিরূন, আর নিশ্চয় অনেক মানুষ তাদের রবের সাক্ষাৎকে অস্বীকার করে। ব্যাকরণ নিয়ে কুরতুবীর মন্তব্য একটি বাক্যেই বলা যায়। লাকাফিরূন শব্দের লাম জোর দেওয়ার জন্য, আর বিলিকা'ই রাব্বিহিম অংশটা নিজের স্বাভাবিক জায়গা থেকে আগে এসেছে, ফলে অর্থ দাঁড়ায় লাকাফিরূনা বিলিকা'ই রাব্বিহিম, অর্থাৎ মৃত্যুর পর পুনরুত্থানকে অস্বীকারকারী। আরবি বাক্যে সাক্ষাতের কথা এসেছে আগে, আর তার অস্বীকার এসেছে একেবারে শেষে।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar give the same gloss in the same words: jahidun munkirun, rejecting and denying, out of ignorance that their return is to Allah after they perish, and out of heedlessness of the Hereafter. That last word, ghafla, takes the reader back to ghafilun in 30:7: the heedless there are the same people here, their heedlessness now hardened into denial. Al-Muyassar names those asked to think as the deniers of Allah's messengers and of meeting Him, and as-Sa'di uses the same pair.",
+            "bn": "তাবারী আর মুয়াসসার হুবহু একই ভাষায় ব্যাখ্যা দেন: জাহিদূন মুনকিরূন, অর্থাৎ প্রত্যাখ্যানকারী ও অস্বীকারকারী। কারণ তারা জানে না যে বিলীন হয়ে যাওয়ার পর তাদের ফিরে যেতে হবে আল্লাহর কাছে, আর তারা আখিরাত থেকে গাফেল। গাফলা শব্দটা পাঠককে ফিরিয়ে নেয় ৩০:৭ আয়াতের গাফিলূন শব্দে। সেখানে যারা উদাসীন, এখানেও তারাই। তফাত শুধু এই যে উদাসীনতা এখন শক্ত হয়ে অস্বীকারে পরিণত হয়েছে। মুয়াসসার যাদের ভাবতে বলা হচ্ছে তাদের পরিচয় দেয় আল্লাহর রাসূলদের ও তাঁর সাক্ষাৎকে অস্বীকারকারী হিসেবে, সা'দীও একই জোড়া ব্যবহার করেন।"
+          },
+          {
+            "en": "As-Sa'di draws the practical result. Because they disbelieve in the meeting, they did not prepare for it, and did not believe the messengers who told of it. Then he judges the disbelief itself: it is kufr 'an ghayri dalil, disbelief without evidence, while the decisive proofs have pointed to the raising and the recompense. On this account the denial is not the end of an argument but the absence of any. Hence, perhaps, the opening question: a conclusion reached without thought is answered first by thought.",
+            "bn": "সা'দী এর বাস্তব ফলটা দেখান। সাক্ষাতে বিশ্বাস করে না বলেই তারা তার জন্য প্রস্তুতি নেয়নি। যে রাসূলগণ এর খবর দিয়েছেন, তাঁদেরও বিশ্বাস করেনি। তারপর তিনি অস্বীকারটারই বিচার করেন: এ কুফর আন গাইরি দালীল, দলিল ছাড়াই কুফর। অথচ অকাট্য প্রমাণগুলো পুনরুত্থান আর প্রতিদানের দিকেই ইশারা করেছে। এ হিসেবে অস্বীকারটা কোনো যুক্তির উপসংহার নয়, বরং যুক্তির অনুপস্থিতি। হয়তো এ কারণেই আয়াতের শুরুতে ভাবনার প্রশ্ন। ভাবনা ছাড়া যে সিদ্ধান্তে পৌঁছানো হয়েছে, তার প্রথম জবাব ভাবনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reason First, Then the Road",
+          "bn": "আগে যুক্তি, তারপর পথ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an builds its reading on justice. People are to recognise the Creator through His creation, then look for what He likes and dislikes. Good deeds should be rewarded and evil ones punished, since treating good and bad alike is against justice. Yet this world does not settle the account in full: very often the evil-doers thrive here, while those who keep away from evil suffer hardship. So a time must come when this order ends and every person's deeds are reckoned. Even the sky and the earth, it adds, would testify that they are not permanent.",
+            "bn": "মাআরিফুল কুরআন নিজের ব্যাখ্যা দাঁড় করায় ইনসাফের উপর। মানুষের কাজ হলো সৃষ্টির ভেতর দিয়ে স্রষ্টাকে চেনা, তারপর খুঁজে দেখা তিনি কী পছন্দ করেন আর কী অপছন্দ করেন। নেক আমলের পুরস্কার আর মন্দ কাজের শাস্তি থাকা চাই, কারণ ভালো-মন্দকে এক পাল্লায় মাপা ইনসাফের বিরোধী। অথচ এ দুনিয়ায় হিসাব পুরোপুরি মেটে না। প্রায়ই দেখা যায়, অন্যায়কারী এখানে বেশ ভালো থাকে, আর যারা মন্দ থেকে দূরে থাকে তারা কষ্ট আর বিপদে ভোগে। তাই এমন এক সময় আসা জরুরি, যখন এ ব্যবস্থা শেষ হবে আর প্রত্যেকের আমলের হিসাব হবে। মাআরিফুল কুরআন আরও বলে, আকাশ আর পৃথিবী নিজেরাই সাক্ষ্য দিত যে এরা চিরস্থায়ী নয়।"
+          },
+          {
+            "en": "Ma'arif then names the relation between this verse and the next. This verse, it says, is a matter of logical rationale; in 30:9, worldly thinking and experience are brought as testimony, and the Makkans are told to travel and look at the end of those before them. The pairing is worth keeping: first an argument the mind can make while sitting still, then evidence the feet can walk to. None of the commentaries fetched for this verse attaches a hadith to it.",
+            "bn": "এরপর মাআরিফুল কুরআন এ আয়াত আর পরের আয়াতের সম্পর্কটা ধরিয়ে দেয়। তার ভাষায়, এ আয়াত বুদ্ধির যুক্তির বিষয়। আর ৩০:৯ আয়াতে দুনিয়ার চিন্তা ও অভিজ্ঞতাকে সাক্ষী হিসেবে আনা হয়েছে, মক্কাবাসীকে বলা হয়েছে সফর করে পূর্ববর্তীদের পরিণাম দেখে আসতে। জোড়াটা মনে রাখার মতো। প্রথমে এমন যুক্তি, যা মানুষ এক জায়গায় বসেই ভেবে নিতে পারে। তারপর এমন প্রমাণ, যার কাছে পায়ে হেঁটে যাওয়া যায়। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thinking Before the Meeting",
+          "bn": "সাক্ষাতের আগে ভাবনা"
+        },
+        "p": [
+          {
+            "en": "The verse says kathiran mina n-nas, many of the people, not all of them. It describes a stance; it names no one, and it licenses nothing against any living person or community. The commentators read the ones asked as those who denied the Resurrection, the messengers and the meeting, and the verse's answer to them is an invitation to think, not a sentence passed. A reader who uses it to sort his neighbours has skipped the question it opens with.",
+            "bn": "আয়াত বলেছে কাসীরাম মিনান নাস, অনেক মানুষ, সব মানুষ নয়। আয়াতটি একটা মনোভাবের বর্ণনা দেয় মাত্র। এতে কারও নাম নেই, আর আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। তাফসীরকারদের পাঠে প্রশ্নটা ছিল তাদের প্রতি, যারা পুনরুত্থান, রাসূলগণ আর রবের সাক্ষাৎকে অস্বীকার করত। তাদের প্রতি আয়াতের জবাব হলো ভাবনার আমন্ত্রণ, কোনো রায় নয়। কেউ যদি এ আয়াত দিয়ে প্রতিবেশীদের ভাগ করতে বসে, তবে আয়াতের শুরুর প্রশ্নটাই সে এড়িয়ে গেছে।"
+          },
+          {
+            "en": "The question is put to the reader as well. On either reading of fi anfusihim, the work begins within: the self is what is thought about, or the place where the thinking happens. 41:53 promises signs in the horizons and within themselves until it becomes clear to them that it is the truth. What 30:8 asks is modest by comparison: an honest hour to set your own beginning beside the named term of the sky and ask whether you are ready to meet your Lord.",
+            "bn": "প্রশ্নটা পাঠকের দিকেও আসে। ফী আনফুসিহিম যেভাবেই পড়া হোক, কাজটা শুরু হয় ভেতর থেকে। নিজের সত্তা হয় ভাবনার বিষয়, নয়তো ভাবনার জায়গা। ৪১:৫৩ আয়াত দিগন্তে আর মানুষের নিজেদের মধ্যে নিদর্শন দেখানোর প্রতিশ্রুতি দেয়, যতক্ষণ না তাদের কাছে স্পষ্ট হয় যে এটাই সত্য। সে তুলনায় ৩০:৮ আয়াত যা চায় তা সামান্যই। একটা সৎ, নিরিবিলি ঘণ্টা। সে সময়ে আপনি নিজের শুরুটা আকাশের নির্ধারিত মেয়াদের পাশে রেখে দেখবেন, আর নিজেকে জিজ্ঞেস করবেন, রবের সঙ্গে সাক্ষাতের জন্য আপনি কি প্রস্তুত?"
+          }
+        ]
+      }
+    ]
+  },
   "30:9": {
     "sections": [
       {

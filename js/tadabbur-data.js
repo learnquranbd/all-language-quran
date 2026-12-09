@@ -51151,6 +51151,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Notice the safety you live inside as a gift from Allah, thank Him for it by worshipping Him alone, and do not hand your belief to what is empty.",
     "lessonBn": "যে নিরাপত্তার ভেতরে আপনি বাস করেন, তাকে আল্লাহর দান বলে চিনুন। একমাত্র তাঁরই ইবাদত করে তাঁর শোকর আদায় করুন, আর ফাঁপা কোনো কিছুর হাতে নিজের ঈমান তুলে দেবেন না।"
+  },
+  "30:8": {
+    "reflectionEn": "The verse before this one says people know the surface of worldly life and are heedless of the Hereafter. This one asks a question that costs nothing: have they not thought within themselves? No journey is needed for it. Each of us was once nothing, then was carried through stage after stage into the person now reading. The heavens, the earth and all between them were made with truth, and each runs to a named term. What is made with such care is not left to drift with no command, no account and no return. Then the verse names the real gap: many people deny the meeting with their Lord. I may know much of this world's surface. Have I given one quiet hour to where it ends?",
+    "reflectionBn": "আগের আয়াত বলেছে, মানুষ দুনিয়ার জীবনের বাইরের দিকটা জানে, কিন্তু আখিরাতের ব্যাপারে উদাসীন। এ আয়াত এমন এক প্রশ্ন রাখে, যার উত্তর দিতে কিছুই খরচ হয় না: তারা কি নিজেদের মনে ভেবে দেখে না? এর জন্য কোথাও সফরে যেতে হয় না। আমরা প্রত্যেকে একদিন কিছুই ছিলাম না। তারপর ধাপে ধাপে পার হয়ে আজকের এই মানুষ হয়েছি, যে এখন এ লেখা পড়ছে। আকাশ, পৃথিবী আর এ দুয়ের মাঝের সবকিছু তৈরি হয়েছে হক দিয়ে, আর সবই চলছে নির্ধারিত এক মেয়াদের দিকে। এত যত্নে যা গড়া, তাকে আদেশ, হিসাব আর ফেরার ঠিকানা ছাড়া এমনি ভেসে যেতে দেওয়া হয় না। তারপর আয়াত আসল ফাঁকটা দেখিয়ে দেয়: অনেক মানুষ রবের সঙ্গে সাক্ষাৎকেই অস্বীকার করে। দুনিয়ার উপরিভাগের অনেক কিছু হয়তো আমি জানি। কিন্তু এর শেষ কোথায়, তা ভাবতে কি কখনো একটা নিরিবিলি ঘণ্টা দিয়েছি?",
+    "pointsEn": [
+      "When did I last sit alone, unhurried, and think about the plain fact that I was once nothing at all?",
+      "What do I know well about the surface of this world, and how much do I know about the meeting it leads to?",
+      "If the heavens run to a named term, what am I doing today as though my own term had no name?",
+      "Do I live like someone who will be asked about his deeds, or like someone who expects to be left alone?",
+      "Is my distance from the Hereafter built on a proof I have weighed, or on never having stopped to think?"
+    ],
+    "pointsBn": [
+      "শেষ কবে একা, তাড়াহুড়া ছাড়া বসে এই সহজ সত্যটা নিয়ে ভেবেছি যে একদিন আমি কিছুই ছিলাম না?",
+      "দুনিয়ার উপরিভাগের কোন কোন জিনিস আমি ভালো করে জানি? আর এ দুনিয়া যে সাক্ষাতের দিকে নিয়ে যায়, তার কতটুকু জানি?",
+      "আকাশেরও যদি মেয়াদ বাঁধা থাকে, তাহলে আজ আমি কোন কাজটা এমনভাবে করছি, যেন আমার নিজের মেয়াদ বাঁধা নেই?",
+      "আমি কি এমন মানুষের মতো চলি, যাকে তার আমলের হিসাব দিতে হবে? নাকি এমন কারও মতো, যে ভাবে তাকে কেউ কিছু জিজ্ঞেস করবে না?",
+      "আখিরাত থেকে আমার এই দূরত্ব কি এমন কোনো প্রমাণের উপর দাঁড়িয়ে, যা আমি যাচাই করে দেখেছি? নাকি শুধু এ কারণে যে কখনো থেমে ভাবিনি?"
+    ],
+    "lessonEn": "Think within yourself: the One who made you from nothing, and made the heavens with truth to a named term, will bring you to meet Him, so prepare for that meeting.",
+    "lessonBn": "নিজের মনে ভেবে দেখুন: যিনি আপনাকে শূন্য থেকে বানিয়েছেন, আর আকাশ ও পৃথিবীকে হক দিয়ে এক নির্ধারিত মেয়াদের জন্য গড়েছেন, তাঁর সঙ্গে আপনার সাক্ষাৎ হবেই। তাই সে সাক্ষাতের প্রস্তুতি নিন।"
   }
 };
 
