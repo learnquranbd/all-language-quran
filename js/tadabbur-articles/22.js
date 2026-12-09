@@ -5799,6 +5799,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Idols to Envoys",
+          "bn": "মূর্তির কথা থেকে দূতের কথায়"
+        },
+        "p": [
+          {
+            "en": "The verses just before this one set out a likeness: those invoked besides Allah cannot create a fly, and cannot win back what a fly snatches from them (22:73). Then 22:74 passes judgement: \"They have not appraised Allah with true appraisal. Indeed, Allah is Powerful and Exalted in Might.\" This verse then turns from the false objects of worship to the true bearers of His word: Allahu yastafi mina l-mala'ikati rusulan wa mina n-nas, Allah chooses messengers from the angels and from people. Inna llaha sami'un basir: Allah is Hearing, Seeing.",
+            "bn": "ঠিক আগের আয়াতগুলোতে একটি দৃষ্টান্ত এসেছে: আল্লাহকে ছেড়ে যাদের ডাকা হয়, তারা একটা মাছিও সৃষ্টি করতে পারে না, আর মাছি কিছু ছিনিয়ে নিলে তা উদ্ধারও করতে পারে না (২২:৭৩)। তারপর ২২:৭৪ রায় দেয়: \"তারা আল্লাহর যথাযোগ্য মর্যাদা দেয় না, আল্লাহ নিশ্চিতই ক্ষমতাশালী, মহা পরাক্রান্ত।\" এরপর এ আয়াত মিথ্যা উপাস্যদের প্রসঙ্গ ছেড়ে তাঁর বাণীর সত্যিকার বাহকদের দিকে ফেরে: আল্লাহু ইয়াসতাফী মিনাল মালাইকাতি রুসুলাও ওয়া মিনান নাস, আল্লাহ ফেরেশতাদের মধ্য থেকে রাসূল বেছে নেন, মানুষের মধ্য থেকেও। ইন্নাল্লাহা সামীউম বাসীর: আল্লাহ সব শোনেন, সব দেখেন।"
+          },
+          {
+            "en": "As-Sa'di reads the turn as a planned sequence. Once Allah had made clear His own perfection and the weakness of the idols, and that He alone is worshipped by right, He made clear the standing of the messengers and the virtues that set them apart from the rest of creation. He comments on verses 75 and 76 together, as one passage.",
+            "bn": "সা'দী এই মোড়কে দেখেন সাজানো একটি ধারা হিসেবে। আল্লাহ প্রথমে নিজের পূর্ণতা দেখালেন, মূর্তিগুলোর দুর্বলতা দেখালেন, আর জানিয়ে দিলেন যে সত্যিকার উপাস্য কেবল তিনিই। এরপর তিনি দেখালেন রাসূলদের অবস্থান, আর যেসব গুণে তাঁরা বাকি সৃষ্টি থেকে আলাদা। সা'দী ৭৫ ও ৭৬ নম্বর আয়াতের ব্যাখ্যা একসঙ্গে দেন, একটি অংশ হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi reads the verse as part of the surah's closing. In his words the surah ends by affirming that Allah chose Muhammad ﷺ to convey the message, so his being sent is nothing unprecedented; his word is bid'i, a thing with nothing before it. If Allah has always chosen messengers, from angels and from people, the sending of Muhammad ﷺ continues the pattern rather than breaking it.",
+            "bn": "কুরতুবী আয়াতটিকে পড়েন সূরার সমাপ্তির অংশ হিসেবে। তাঁর ভাষায় সূরাটি শেষ হচ্ছে এই ঘোষণা দিয়ে যে, রিসালাত পৌঁছে দেওয়ার জন্য আল্লাহ মুহাম্মাদ ﷺ-কে বেছে নিয়েছেন। কাজেই তাঁর আগমন অভূতপূর্ব কিছু নয়। কুরতুবীর শব্দটি 'বিদয়ী', মানে এমন নতুন কিছু, যার আগে কোনো নজির নেই। আল্লাহ যদি সবসময়ই ফেরেশতা ও মানুষের মধ্য থেকে রাসূল বেছে থাকেন, তবে মুহাম্মাদ ﷺ-এর প্রেরণ সেই ধারায় ছেদ নয়, ধারারই ধারাবাহিকতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb of Selection",
+          "bn": "বাছাইয়ের ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The sentence places the name of Allah before the verb: Allahu yastafi. The verb is form VIII of the root s-f-w, in the imperfect; al-Qurtubi, speaking of the Prophet ﷺ, uses the past form, istafa, He chose. Al-Baghawi glosses yastafi with one word, yakhtar, He chooses. As-Sa'di gives two, yakhtar wa yajtabi, He chooses and He singles out, and later calls the messengers safwat al-khalq, the choicest of creation, using a noun from the same root as the verb.",
+            "bn": "বাক্যে ক্রিয়ার আগে এসেছে আল্লাহর নাম: আল্লাহু ইয়াসতাফী। ক্রিয়াটি স-ফ-ও ধাতুর অষ্টম রূপ, বর্তমান-ভবিষ্যৎ কালে। কুরতুবী নবী ﷺ-এর প্রসঙ্গে অতীত রূপটি ব্যবহার করেন: ইসতাফা, তিনি বেছে নিয়েছেন। বাগাভী ইয়াসতাফীর অর্থ দেন এক শব্দে: ইয়াখতার, তিনি বেছে নেন। সা'দী দেন দুই শব্দে: ইয়াখতারু ওয়া ইয়াজতাবী, তিনি বাছেন ও আলাদা করে নেন। পরে তিনি রাসূলদের বলেন সাফওয়াতুল খালক, সৃষ্টির বাছাই করা সেরা অংশ। সাফওয়া শব্দটি ক্রিয়ার একই ধাতু থেকে।"
+          },
+          {
+            "en": "At-Tabari draws out something the wording leaves unsaid. The word rusulan, messengers, appears once, after the angels. When the verse adds wa mina n-nas, and from people, it does not repeat the noun. At-Tabari spells out the sense: Allah chooses messengers from the angels, and from people also messengers. One noun serves both halves of the sentence, so the angel who carries revelation and the human who delivers it share a single title.",
+            "bn": "শব্দবিন্যাসে যা অনুক্ত থেকে গেছে, তাবারী তা খুলে বলেন। রুসুলান, অর্থাৎ রাসূলগণ, শব্দটি এসেছে একবার, ফেরেশতাদের পরে। ওয়া মিনান নাস, মানুষের মধ্য থেকেও, বলার সময় আয়াত শব্দটি আর পুনরাবৃত্তি করেনি। তাবারী অর্থটা স্পষ্ট করে দেন: আল্লাহ ফেরেশতাদের মধ্য থেকে রাসূল বেছে নেন, আর মানুষের মধ্য থেকেও রাসূল। একটি শব্দই বাক্যের দুই অংশের কাজ করছে। তাই যে ফেরেশতা ওহী বহন করেন আর যে মানুষ তা অন্যদের কাছে পৌঁছে দেন, দুজনের উপাধি একই।"
+          },
+          {
+            "en": "The choosing has two fields, then, but one Chooser. The verse does not say how the chosen are found, and it leaves no one else room to put a name forward. It reports an act that belongs to Allah alone. Al-Baghawi puts the point in a phrase: the choice is His, and He chooses whom He wills of His creation.",
+            "bn": "বাছাইয়ের ক্ষেত্র তাহলে দুটি, কিন্তু যিনি বাছেন তিনি একজন। কাকে কীভাবে খুঁজে নেওয়া হয়, আয়াত তা বলে না। অন্য কারও নাম প্রস্তাব করার সুযোগও রাখে না। আয়াত শুধু এমন এক কাজের খবর দেয়, যা একান্তই আল্লাহর। বাগাভী কথাটা বলেন এক বাক্যে: বাছাইয়ের অধিকার তাঁর, তিনি নিজের সৃষ্টির মধ্য থেকে যাকে ইচ্ছা বেছে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carriers From the Unseen",
+          "bn": "অদৃশ্য জগতের বাহক"
+        },
+        "p": [
+          {
+            "en": "Who are the angel messengers? At-Tabari answers with examples: messengers such as Jibril and Mika'il, whom Allah used to send to His prophets. The Muyassar says the same in brief: Allah chooses from the angels messengers to His prophets, and from people messengers to convey His messages to creation. On this reading the angel's errand runs from Allah to the human prophet, and the prophet's errand runs from Allah's word to the people.",
+            "bn": "ফেরেশতা রাসূল কারা? তাবারী উদাহরণ দিয়ে উত্তর দেন: জিবরীল ও মীকাঈলের মতো রাসূল, যাঁদের আল্লাহ তাঁর নবীদের কাছে পাঠাতেন। মুয়াসসার সংক্ষেপে একই কথা বলে: আল্লাহ ফেরেশতাদের মধ্য থেকে বেছে নেন নবীদের কাছে পাঠানোর রাসূল, আর মানুষের মধ্য থেকে বেছে নেন সৃষ্টির কাছে তাঁর বাণী পৌঁছানোর রাসূল। এ ব্যাখ্যায় ফেরেশতার কাজ আল্লাহর কাছ থেকে মানুষ-নবী পর্যন্ত, আর নবীর কাজ আল্লাহর বাণীকে মানুষের কাছে পৌঁছানো।"
+          },
+          {
+            "en": "Ibn Kathir widens the angels' office. He says Allah chooses messengers from the angels \"in what He wills of His law and His decree\". The law, shar', is what He reveals; the decree, qadar, is what He ordains shall happen. On his wording, angels are sent not only with revelation to prophets but also with whatever of His decree He wills. The Qur'an says in another place that Allah \"made the angels messengers\" (35:1).",
+            "bn": "ইবন কাসীর ফেরেশতাদের দায়িত্বের পরিধি আরও বড় করে দেখান। তিনি বলেন, আল্লাহ ফেরেশতাদের মধ্য থেকে রাসূল বেছে নেন \"তাঁর শরীয়ত ও তাঁর তাকদীরের যে বিষয়ে তিনি চান\"। শরীয়ত মানে তাঁর নাযিল করা বিধান। তাকদীর মানে যা ঘটবে বলে তিনি ফয়সালা করেন। তাঁর এ কথা অনুযায়ী ফেরেশতারা কেবল নবীদের কাছে ওহী নিয়েই আসেন না, আল্লাহর তাকদীরের যে কাজে তিনি চান, সে কাজেও প্রেরিত হন। কুরআন অন্য জায়গায় বলেছে, আল্লাহ \"ফেরেশতাদের দূত বানিয়েছেন\" (৩৫:১)।"
+          },
+          {
+            "en": "Al-Baghawi names four: Jibril, Mika'il, Israfil and 'Azra'il, \"and others\". The last of those names is al-Baghawi's naming; the verse itself names no angel, and at-Tabari stops at the first two. What the verse fixes is the office rather than a roster: among the angels, as among people, some are chosen to carry what Allah sends, and the choosing is His.",
+            "bn": "বাগাভী চারজনের নাম বলেন: জিবরীল, মীকাঈল, ইসরাফীল ও আযরাঈল, \"এবং অন্যরা\"। শেষ নামটি বাগাভীর দেওয়া নাম। আয়াত নিজে কোনো ফেরেশতার নাম নেয়নি, আর তাবারী থেমেছেন প্রথম দুজনে। আয়াত যা নির্দিষ্ট করে, তা নামের তালিকা নয়, দায়িত্বের পদ। মানুষের মতো ফেরেশতাদের মধ্যেও কিছুজনকে বেছে নেওয়া হয় আল্লাহর পাঠানো জিনিস বহন করার জন্য, আর বাছাই করেন তিনিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chosen From Among People",
+          "bn": "মানুষের মধ্য থেকে বাছাই"
+        },
+        "p": [
+          {
+            "en": "The second half, wa mina n-nas, is where the verse meets its first listeners. At-Tabari explains it as His prophets whom He sent to His servants from the children of Adam. Al-Baghawi gives names: Ibrahim, Musa, 'Isa and Muhammad ﷺ, and others of the prophets, peace be upon them. Ibn Kathir and the Muyassar state the purpose in almost the same words. These messengers are chosen to convey His messages, and the Muyassar adds to whom: to creation.",
+            "bn": "দ্বিতীয় অংশে, ওয়া মিনান নাস, আয়াত তার প্রথম শ্রোতাদের সামনে এসে দাঁড়ায়। তাবারী এর ব্যাখ্যা দেন: তাঁর নবীগণ, যাঁদের তিনি আদম সন্তানদের মধ্য থেকে নিজের বান্দাদের কাছে পাঠিয়েছেন। বাগাভী নাম উল্লেখ করেন: ইবরাহীম (আঃ), মূসা (আঃ), ঈসা (আঃ) ও মুহাম্মাদ ﷺ, আর অন্য নবীগণ। ইবন কাসীর ও মুয়াসসার উদ্দেশ্যটা বলেন প্রায় একই ভাষায়: এই রাসূলদের বাছাই করা হয় তাঁর বাণী পৌঁছে দেওয়ার জন্য। মুয়াসসার যোগ করে, কাদের কাছে: সৃষ্টির কাছে।"
+          },
+          {
+            "en": "As-Sa'di gives a description that covers both halves. The messengers, from the angels and from people, are the purest of their kind, the most complete in the qualities of honour, and the most deserving of being chosen. The messengers, he says, are nothing other than the choicest of creation, without qualification. The verse itself ranks neither kind above the other. It names both and gives each the same title, and as-Sa'di's reading leaves each the best of its own kind.",
+            "bn": "সা'দী এমন এক বর্ণনা দেন, যা দুই অংশকেই ধরে। ফেরেশতা হোক বা মানুষ, রাসূলগণ নিজ নিজ জাতের সবচেয়ে পবিত্রজন। মর্যাদার গুণে তাঁরা সবচেয়ে পূর্ণ, বাছাই হওয়ার সবচেয়ে বেশি যোগ্য। তাঁর ভাষায়, রাসূলগণ কোনো শর্ত ছাড়াই সৃষ্টির বাছাই করা সেরা অংশ। আয়াত নিজে এক জাতকে আরেক জাতের উপরে স্থান দেয় না। দুই জাতেরই উল্লেখ করে, দুজনকেই এক উপাধি দেয়। আর সা'দীর ব্যাখ্যায় প্রত্যেকে নিজ জাতের সেরা।"
+          },
+          {
+            "en": "For the people first addressed, the human half was the harder one to accept. An angel's errand takes place out of sight; a human messenger stands among the people he is sent to, known by name and by family. It is much harder to accept that a man one knows has been chosen over oneself, and that is where the objection gathered.",
+            "bn": "প্রথম শ্রোতাদের কাছে মানুষ-রাসূলের অংশটাই মেনে নেওয়া ছিল কঠিন। ফেরেশতার কাজ চলে চোখের আড়ালে। কিন্তু মানুষ-রাসূল দাঁড়িয়ে থাকেন সেই লোকদেরই মাঝে, যাদের কাছে তাঁকে পাঠানো হয়েছে। সবাই তাঁর নাম জানে, বংশ জানে। চেনা একজন মানুষকে নিজের উপর বেছে নেওয়া হয়েছে, এ মেনে নেওয়া অনেক কঠিন। আপত্তিটা জমাট বেঁধেছিল ঠিক এখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Him and Not Us",
+          "bn": "আমরা নই, সে কেন"
+        },
+        "p": [
+          {
+            "en": "Three of the commentators connect the verse with one objection. At-Tabari introduces it with \"it has been said\", qila: the verse was sent down when the idolaters said, a-unzila 'alayhi dh-dhikru min baynina, has the Reminder been sent down to him from among us? Allah's reply to them, in at-Tabari's paraphrase, was: that is Mine and in My hand, not in the hand of My creation; I choose from among them whom I will for the message. Al-Baghawi states the occasion directly, without a qualifying word.",
+            "bn": "তিনজন মুফাসসির আয়াতটিকে একটি আপত্তির সঙ্গে যুক্ত করেন। তাবারী কথাটি আনেন 'বলা হয়েছে', কীলা, শব্দ দিয়ে: মুশরিকরা যখন বলল, আউনযিলা আলাইহিয যিকরু মিম বাইনিনা, আমাদের মধ্যে তার উপরই কি উপদেশবাণী নামল? তখন এ আয়াত নাযিল হয়। তাবারীর ভাষ্যে তাদের প্রতি আল্লাহর জবাব ছিল এই: সেটা আমার এখতিয়ার, আমার হাতে, আমার সৃষ্টির হাতে নয়। রিসালাতের জন্য তাদের মধ্যে যাকে চাই, আমি বেছে নিই। বাগাভী নাযিলের এ উপলক্ষ বলেন সরাসরি, কোনো সংশয়সূচক শব্দ ছাড়া।"
+          },
+          {
+            "en": "Al-Qurtubi also reports it with qila, and he alone names the speaker: al-Walid ibn al-Mughira said it, and the verse came down. He draws the same conclusion as al-Baghawi, that the choosing belongs to Allah. The objection's wording appears in the Qur'an itself, at 38:8: \"Has the message been revealed to him out of [all of] us?\" None of the commentaries fetched for this verse attaches a hadith to it or gives a chain for the occasion.",
+            "bn": "কুরতুবীও কথাটি আনেন কীলা দিয়ে, আর বক্তার নাম বলেন কেবল তিনিই: ওয়ালীদ ইবনুল মুগীরা এ কথা বলেছিল, তখন আয়াত নাযিল হয়। তাঁর সিদ্ধান্তও বাগাভীর মতো: বাছাইয়ের অধিকার আল্লাহর। আপত্তির শব্দগুলো কুরআনেই আছে, ৩৮:৮ আয়াতে: \"আমাদের মধ্যে তার কাছেই কি বাণী পাঠানো হয়েছে?\" এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, উপলক্ষের কোনো সনদও দেয়নি।"
+          },
+          {
+            "en": "One thing should be said plainly. The verse describes the objection of idolaters who opposed the Prophet ﷺ in his own time, and the answer Allah gave them. It licenses nothing against any living person or community, and it gives no one the right to cast a present-day opponent as the man the verse had in view. The objection is recorded so that the reader can recognise its shape, first of all in his own heart.",
+            "bn": "একটি কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে নবী ﷺ-এর সমকালীন সেই মুশরিকদের আপত্তি, যারা তাঁর বিরোধিতা করেছিল, আর আল্লাহ তাদের যে জবাব দিয়েছেন তা। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো প্রতিপক্ষকে আয়াতের সেই লোক বানিয়ে দেওয়ার অধিকারও কাউকে দেয় না। আপত্তিটা লিখে রাখা হয়েছে যাতে পাঠক তার চেহারা চিনতে পারেন, সবার আগে নিজের অন্তরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Heard What They Said",
+          "bn": "তাদের কথা তিনি শুনেছেন"
+        },
+        "p": [
+          {
+            "en": "The verse ends inna llaha sami'un basir, and the commentators give each name its own object. At-Tabari: Allah hears what the idolaters say about Muhammad ﷺ and about what he brought from his Lord, and He sees whom He chooses for His message from His creation. Al-Qurtubi: He hears the words of His servants and sees whom He chooses. Al-Baghawi is the shortest: He hears their saying, and sees whom He chooses for His message. In all three, the hearing answers the objection and the seeing answers the choice.",
+            "bn": "আয়াত শেষ হয় ইন্নাল্লাহা সামীউম বাসীর দিয়ে, আর মুফাসসিররা দুটি নামের প্রত্যেকটিকে আলাদা বিষয়ের সঙ্গে যুক্ত করেন। তাবারী বলেন, মুহাম্মাদ ﷺ সম্পর্কে আর তিনি রবের কাছ থেকে যা এনেছেন সে সম্পর্কে মুশরিকরা যা বলে, আল্লাহ তা শোনেন। আর নিজের সৃষ্টির মধ্যে যাকে তিনি রিসালাতের জন্য বাছেন, তাকে দেখেন। কুরতুবী বলেন, তিনি বান্দাদের কথা শোনেন, আর যাকে বাছেন তাকে দেখেন। বাগাভী সবচেয়ে সংক্ষেপে: তিনি তাদের কথা শোনেন, আর রিসালাতের জন্য যাকে বাছেন তাকে দেখেন। তিনজনের ব্যাখ্যাতেই শোনা হলো আপত্তির জবাব, আর দেখা হলো বাছাইয়ের জবাব।"
+          },
+          {
+            "en": "Ibn Kathir adds a third element to the pair. Allah hears what His servants say, sees them, and knows who among them deserves the message. He cites 6:124: \"Allah is most knowing of where He places His message.\" The Muyassar widens basir to cover everything: He sees all things, and among them whom He chooses for the message. Each reading ties the two names to the matter of the verse.",
+            "bn": "ইবন কাসীর এ জোড়ার সঙ্গে তৃতীয় একটি বিষয় যোগ করেন। আল্লাহ বান্দাদের কথা শোনেন, তাদের দেখেন, আর জানেন তাদের মধ্যে কে রিসালাতের যোগ্য। তিনি ৬:১২৪ আয়াত উদ্ধৃত করেন: \"আল্লাহ খুব ভালভাবেই জানেন তাঁর রিসালাতের দায়িত্ব কোথায় দিতে হবে।\" মুয়াসসার বাসীর শব্দটিকে সবকিছুর উপর ছড়িয়ে দেয়: তিনি সবকিছু দেখেন, আর সেসবের মধ্যে দেখেন রিসালাতের জন্য যাকে বাছেন তাকেও। প্রতিটি ব্যাখ্যা দুটি নামকে আয়াতের মূল বিষয়ের সঙ্গে বেঁধে রাখে।"
+          },
+          {
+            "en": "The same pair of names closes 22:61 in this surah. Here they arrive at a point of dispute. The objectors spoke, and their speech was heard in full; the one they objected to was seen, and seen more completely than they could ever see him. The two names settle the argument without answering it word for word.",
+            "bn": "এ সূরার ২২:৬১ আয়াতও শেষ হয়েছে এই একই জোড়া নাম দিয়ে। এখানে নাম দুটি আসে বিতর্কের এক জায়গায়। আপত্তিকারীরা কথা বলেছিল, আর তাদের কথা পুরোটাই শোনা হয়েছে। যাঁর বিরুদ্ধে আপত্তি, তাঁকে দেখা হয়েছে, আর তারা তাঁকে যতটা দেখতে পেত, তার চেয়ে অনেক বেশি পূর্ণভাবে। দুটি নাম যুক্তির প্রতিটি শব্দের জবাব না দিয়েও বিতর্কের মীমাংসা করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Choice Made in Full Knowledge",
+          "bn": "পূর্ণ জ্ঞানে করা বাছাই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the closing names into an argument. The One who chose and selected the messengers is not ignorant of the realities of things, and does not know one thing while missing another. He is the Hearing, the Seeing, whose knowledge, hearing and sight encompass all things. So His choice of them comes from knowledge on His part that they are fit for it, and that revelation is rightly placed in them, as He says: \"Allah is most knowing of where He places His message.\"",
+            "bn": "সা'দী আয়াতের শেষের নাম দুটিকে একটি যুক্তিতে পরিণত করেন। যিনি রাসূলদের বাছাই করেছেন ও বেছে নিয়েছেন, তিনি বস্তুর প্রকৃত অবস্থা সম্পর্কে অজ্ঞ নন। এমনও নন যে এক জিনিস জানেন আর আরেক জিনিস জানেন না। তিনি সামী, বাসীর। তাঁর জ্ঞান, শোনা ও দেখা সবকিছুকে ঘিরে রেখেছে। কাজেই রাসূলদের তিনি বাছেন এই জ্ঞান থেকে যে, তাঁরা এর উপযুক্ত, আর ওহী তাঁদের মধ্যেই ঠিকঠাক স্থান পায়। যেমন তিনি বলেছেন: \"আল্লাহ খুব ভালভাবেই জানেন তাঁর রিসালাতের দায়িত্ব কোথায় দিতে হবে।\""
+          },
+          {
+            "en": "The shape of that argument is worth noticing. A human choice can fail in two ways: the chooser may not know the candidate well enough, or may know part of him and miss the rest. As-Sa'di's wording closes both doors. The Chooser here lacks no knowledge, and His knowledge is not partial, so the choice is never a gamble and never a favour handed to someone unfit to carry it.",
+            "bn": "যুক্তিটার গড়ন লক্ষ করার মতো। মানুষের বাছাই দুইভাবে ভুল হতে পারে। যে বাছে, সে হয়তো প্রার্থীকে যথেষ্ট চেনে না। অথবা তার কিছুটা চেনে, বাকিটা তার চোখ এড়িয়ে যায়। সা'দীর কথায় দুটি পথই বন্ধ। এখানে যিনি বাছেন, তাঁর জ্ঞানে কোনো ঘাটতি নেই, আর তাঁর জ্ঞান আংশিকও নয়। তাই এ বাছাই কখনো ঝুঁকির খেলা নয়, আবার অযোগ্য কারও হাতে তুলে দেওয়া অনুগ্রহও নয়।"
+          },
+          {
+            "en": "The next verse follows straight on: \"He knows what is [presently] before them and what will be after them. And to Allah will be returned [all] matters\" (22:76). It has its own place, and it is quoted here only because as-Sa'di reads the two verses as one passage. The present verse is complete without it.",
+            "bn": "পরের আয়াত ঠিক এর পরেই আসে: \"তিনি জানেন তাদের সামনে যা আছে আর তাদের পেছনে যা আছে, আর সমস্ত ব্যাপার (চূড়ান্ত ফয়সালার জন্য) আল্লাহর কাছে ফিরে যায়\" (২২:৭৬)। সে আয়াতের আলোচনা তার নিজের জায়গায়। এখানে তা উদ্ধৃত হলো শুধু এ কারণে যে, সা'দী দুটি আয়াতকে একটি অংশ হিসেবে পড়েন। বর্তমান আয়াত তাকে ছাড়াই পূর্ণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking the Chooser at His Word",
+          "bn": "যিনি বাছেন, তাঁর উপর আস্থা"
+        },
+        "p": [
+          {
+            "en": "The objection recorded in 38:8 was not a request for evidence. It was a complaint about rank: why him, from among us? At-Tabari's paraphrase answers it at that level. It says whose decision this is, that is Mine and in My hand, and the verse closes on His hearing and His sight. A choice made by Allah does not wait on the approval of those who were passed over.",
+            "bn": "৩৮:৮ আয়াতে যে আপত্তির কথা আছে, তা প্রমাণ চাওয়া ছিল না। ছিল মর্যাদা নিয়ে নালিশ: আমাদের মধ্যে সে কেন? তাবারীর ভাষ্য জবাব দেয় ঠিক সেই স্তরে। বলে দেয়, সিদ্ধান্তটা কার: সেটা আমার এখতিয়ার, আমার হাতে। আর আয়াত শেষ হয় তাঁর শোনা ও দেখার কথা দিয়ে। আল্লাহর বাছাই তাদের সম্মতির অপেক্ষায় থাকে না, যাদের বাছাই করা হয়নি।"
+          },
+          {
+            "en": "The verse concerns messengers alone, but the reflex it exposes is wider. Few now complain that revelation came to the wrong man, yet the same question wakes when a gift, a role or a trust goes to someone else: why them, and not me? Human choosers can be ignorant or partial. Of Allah's own choosing, the verse says plainly that it is made by the One who hears and sees.",
+            "bn": "আয়াতের বিষয় কেবল রাসূলগণ। কিন্তু যে মনোভাব এতে ধরা পড়ে, তার পরিসর আরও বড়। ওহী ভুল মানুষের কাছে গেছে, এমন অভিযোগ আজ কম লোকেই তোলে। অথচ কোনো নিয়ামত, দায়িত্ব বা আমানত অন্য কারও হাতে গেলে সেই একই প্রশ্ন জেগে ওঠে: ও কেন, আমি কেন নই? মানুষ যখন বাছে, সে অজ্ঞ হতে পারে, পক্ষপাতদুষ্টও হতে পারে। কিন্তু আল্লাহর নিজের বাছাই সম্পর্কে আয়াত স্পষ্ট জানিয়ে দেয়: তা করেন তিনি, যিনি শোনেন ও দেখেন।"
+          },
+          {
+            "en": "For a believer the practical consequence is simple. If Allah chose Muhammad ﷺ in full knowledge, then following him is not deference to a man who happened to rise, but acceptance of a choice made by the Hearing, the Seeing. And if the messengers are, in as-Sa'di's phrase, the choicest of creation, then the fitting response to them is not rivalry or suspicion but learning: reading what they brought, and letting it shape what one does.",
+            "bn": "একজন মু'মিনের জন্য এর বাস্তব ফল সহজ। আল্লাহ যদি পূর্ণ জ্ঞানে মুহাম্মাদ ﷺ-কে বেছে থাকেন, তবে তাঁকে অনুসরণ করা কোনো সফল মানুষের প্রতি শ্রদ্ধা জানানো নয়। তা হলো সামী, বাসীর আল্লাহর করা বাছাইকে মেনে নেওয়া। আর সা'দীর ভাষায় রাসূলগণ যদি সৃষ্টির বাছাই করা সেরা অংশ হন, তবে তাঁদের প্রতি সঠিক সাড়া প্রতিদ্বন্দ্বিতা বা সন্দেহ নয়, শেখা। তাঁরা যা নিয়ে এসেছেন তা পড়া, আর সে শিক্ষাকে নিজের আমলের গড়ন ঠিক করতে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "22:78": {
     "sections": [
       {

@@ -49013,6 +49013,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When people pick at the details of your faith, look to its root, keep inviting to your Lord, and let certainty of the straight path make you steady, not quarrelsome.",
     "lessonBn": "কেউ আপনার দ্বীনের খুঁটিনাটি নিয়ে খোঁচালে মূলের দিকে তাকান, রবের দিকে ডাকা চালিয়ে যান, আর সরল পথের নিশ্চয়তা যেন আপনাকে স্থির করে, ঝগড়াটে নয়।"
+  },
+  "22:75": {
+    "reflectionEn": "The verse opens with a name and a verb: Allah chooses. From the angels He takes messengers, and from people as well. The sentence gives no reasons and calls for no vote. Then it closes on two names. He hears, so nothing said about His choice goes unheard. He sees, so whoever He chooses is chosen in full sight of who that person is. Elsewhere the Qur'an records people asking why the message came down to one man and not to them. That question has a long life. It rises in me when a gift, a role or a trust goes to someone else. The verse does not ask me to admire every choice I see. It asks me to remember who chooses, and that He never chooses blind.",
+    "reflectionBn": "আয়াতের শুরুতে একটি নাম আর একটি ক্রিয়া: আল্লাহ বেছে নেন। ফেরেশতাদের মধ্য থেকে তিনি রাসূল বেছে নেন, মানুষের মধ্য থেকেও। এ বাছাইয়ের কারণের কোনো তালিকা আয়াতে নেই, কারও মত নেওয়ার কথাও নেই। শেষে আসে তাঁর দুটি নাম। তিনি শোনেন, তাই তাঁর বাছাই নিয়ে যে কথাই বলা হোক, তাঁর কানে পৌঁছায়। তিনি দেখেন, তাই যাকে তিনি বাছেন, সে কেমন মানুষ তা পুরোপুরি জেনেই বাছেন। কুরআন অন্য জায়গায় এমন লোকদের কথা বলেছে, যারা প্রশ্ন তুলেছিল: আমাদের বাদ দিয়ে ওই একজনের উপরই বাণী নামল কেন? এ প্রশ্ন আজও মরেনি। কোনো নিয়ামত, কোনো দায়িত্ব বা আমানত অন্য কারও হাতে গেলে আমার ভেতরেও প্রশ্নটা মাথা তোলে। আয়াত আমাকে চোখে পড়া প্রতিটি বাছাইয়ের প্রশংসা করতে বলে না। বলে, মনে রাখুন কে বাছেন, আর তিনি কখনো না জেনে বাছেন না।",
+    "pointsEn": [
+      "When something good is given to a person near me, is my first thought gladness for them or the question why not me?",
+      "What have I said about Allah's decisions that I would not want Him to hear, knowing that He is the Hearing?",
+      "Where in my life do I wait for reasons from Allah before I will accept what He has decided?",
+      "Do I follow the Prophet ﷺ as someone chosen with knowledge, and does my following show that I believe it?",
+      "If messengers are the purest of their kind, what does keeping their company in my reading and my practice ask of me?"
+    ],
+    "pointsBn": [
+      "আমার কাছের কেউ কোনো ভালো কিছু পেলে আমার মনে প্রথমে কী আসে: তার জন্য খুশি, নাকি এই প্রশ্ন যে আমি পেলাম না কেন?",
+      "আল্লাহর কোন সিদ্ধান্ত নিয়ে আমি এমন কথা বলেছি, যা তিনি শুনুন তা আমি চাইব না, অথচ জানি তিনি সব শোনেন?",
+      "জীবনের কোন জায়গায় আমি আল্লাহর ফয়সালা মেনে নেওয়ার আগে তাঁর কাছে কারণ দাবি করে বসে থাকি?",
+      "নবী ﷺ-কে কি আমি এমন একজন হিসেবে মানি, যাঁকে আল্লাহ জেনেশুনে বেছে নিয়েছেন? আমার অনুসরণে কি সে বিশ্বাসের ছাপ আছে?",
+      "রাসূলগণ যদি নিজ নিজ জাতের সবচেয়ে পবিত্রজন হন, তবে পড়ায় আর আমলে তাঁদের সঙ্গ ধরে রাখা আমার কাছে কী দাবি করে?"
+    ],
+    "lessonEn": "Allah chooses His messengers, from the angels and from people, hearing and seeing all. Meet His choice without envy or objection, and follow the one He chose.",
+    "lessonBn": "আল্লাহ ফেরেশতা ও মানুষের মধ্য থেকে রাসূল বেছে নেন, সব শুনে, সব দেখে। তাঁর বাছাইয়ের সামনে হিংসা বা আপত্তি নয়, যাঁকে তিনি বেছেছেন তাঁকে অনুসরণ করুন।"
   }
 };
 
