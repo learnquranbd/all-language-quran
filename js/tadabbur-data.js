@@ -44599,6 +44599,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Trust does not excuse you from preparing: make ready what you can before the need arrives, keep your reason for it clean, and count nothing spent for Allah as lost.",
     "lessonBn": "তাওয়াক্কুল প্রস্তুতি থেকে ছুটি দেয় না। প্রয়োজন আসার আগেই সাধ্যমতো তৈরি থাকুন, উদ্দেশ্য খাঁটি রাখুন, আর আল্লাহর জন্য খরচ করা কিছুকেই লোকসান ভাববেন না।"
+  },
+  "9:1": {
+    "reflectionEn": "Every other surah of the Qur'an opens with In the name of Allah, the Most Merciful, the Especially Merciful. This one opens with a single word, bara'a: a release, a cutting of ties. It speaks to the believers about pacts their Prophet had made, and calls those pacts theirs. Then it is proclaimed in the open, the verses after it give time, spare those who kept faith, and leave repentance on offer. Even an ending, then, is done in daylight, with notice, and with a door left open. That asks something of me. When I end a commitment, do I say so plainly and fairly, or let it die in silence? And do I own the promises made in my name?",
+    "reflectionBn": "কুরআনের বাকি সব সূরা শুরু হয় পরম করুণাময়, অসীম দয়ালু আল্লাহর নামে। এই সূরা শুরু হয় একটিমাত্র শব্দে, বারাআ: দায়মুক্তি, সম্পর্কের বাঁধন খুলে ফেলা। কথাটা বলা হচ্ছে মুমিনদের, এমন সব চুক্তি নিয়ে যা তাদের নবী করেছিলেন, অথচ আয়াত সেগুলোকে তাদেরই চুক্তি বলছে। ঘোষণাটা হয় প্রকাশ্যে। পরের আয়াতগুলো সময় দেয়, যারা কথা রেখেছে তাদের আলাদা করে রাখে, আর তওবার দরজা খোলা রাখে। তাহলে সম্পর্ক শেষ করার কাজটাও হয় দিনের আলোয়, আগাম জানিয়ে, একটা দরজা খোলা রেখে। আমার কাছে এর দাবি আছে। কোনো দায়িত্ব বা সম্পর্ক যখন আমি শেষ করি, তখন কি পরিষ্কার ও ন্যায্যভাবে বলে দিই, নাকি চুপচাপ মরে যেতে দিই? আর আমার নামে যে কথা দেওয়া হয়েছে, তার দায় কি আমি নিজের বলে মানি?",
+    "pointsEn": [
+      "When I end an agreement, a job or a friendship, do I say so openly and give fair notice, or let it lapse in silence and leave the other person guessing?",
+      "Which promises were made in my name, by my family, my employer or my community, that I quietly treat as someone else's business?",
+      "Is there someone who kept faith with me whom I am tempted to drop along with those who did not?",
+      "Even in a passage of severance the way back stays open; whom have I written off for good, and on what authority?"
+    ],
+    "pointsBn": [
+      "কোনো চুক্তি, চাকরি বা বন্ধুত্ব যখন শেষ করি, তখন কি খোলাখুলি বলি আর ন্যায্য সময় দিই? নাকি চুপচাপ ফুরিয়ে যেতে দিই, আর অন্যজন আন্দাজ করতে থাকে?",
+      "আমার পরিবার, আমার প্রতিষ্ঠান বা আমার সমাজ আমার নামে কোন কোন কথা দিয়েছে, যেগুলোকে আমি মনে মনে অন্যের ব্যাপার ভেবে বসে আছি?",
+      "কেউ কি আছে যে আমার সঙ্গে কথা রেখেছে, অথচ যারা রাখেনি তাদের সঙ্গে তাকেও ছেঁটে ফেলতে মন চাইছে?",
+      "সম্পর্কচ্ছেদের আয়াতেও ফেরার পথ খোলা থাকে। আমি কাকে চিরদিনের মতো বাতিল করে দিয়েছি, আর কার দেওয়া অধিকারে?"
+    ],
+    "lessonEn": "Even a severance can be done honestly: openly, with notice, sparing those who kept faith; and a promise made in your name by those you follow is yours to keep.",
+    "lessonBn": "সম্পর্কচ্ছেদও সৎভাবে করা যায়: প্রকাশ্যে, আগাম জানিয়ে, যারা কথা রেখেছে তাদের বাদ দিয়ে। আর যাদের আপনি মেনে চলেন, তারা আপনার নামে যে কথা দেয়, তা রক্ষার দায় আপনারও।"
   }
 };
 

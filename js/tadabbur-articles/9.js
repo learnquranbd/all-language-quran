@@ -11,6 +11,146 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "9:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Verdict for a First Word",
+          "bn": "প্রথম শব্দেই রায়"
+        },
+        "p": [
+          {
+            "en": "Bara'atun mina Allahi wa rasulihi ila alladhina 'ahadtum mina al-mushrikin: a disassociation from Allah and His Messenger, to those of the polytheists with whom you made a treaty. Al-Qurtubi explains the word: you say bari'tu mina ash-shay' when you remove a thing from yourself and cut whatever tied you to it. The Muyassar reads the verse as a declaration that the pacts between the Muslims and the polytheists are being let go. Al-Baghawi relays az-Zajjaj: Allah and His Messenger are free of granting them pacts, and of keeping to those pacts, once they have broken them.",
+            "bn": "বারাআতুম মিনাল্লাহি ওয়া রাসূলিহী ইলাল্লাযীনা আহাদতুম মিনাল মুশরিকীন: মুশরিকদের মধ্যে যাদের সঙ্গে তোমরা চুক্তি করেছিলে, তাদের প্রতি আল্লাহ ও তাঁর রসূলের পক্ষ থেকে দায়মুক্তির ঘোষণা। কুরতুবী শব্দটা বুঝিয়ে দেন। কোনো জিনিসকে নিজের থেকে সরিয়ে দিলে আর তার সঙ্গে যোগসূত্র কেটে ফেললে আরবরা বলে, বারি'তু মিনাশ শাই'। মুয়াসসারের পাঠে আয়াতটি এক ঘোষণা: মুসলিম আর মুশরিকদের মধ্যকার চুক্তিগুলো ছেড়ে দেওয়া হচ্ছে। বাগাভী যাজ্জাজের ব্যাখ্যা আনেন। তারা চুক্তি ভাঙার পর আল্লাহ ও তাঁর রসূল তাদের আর চুক্তি দেওয়া থেকেও মুক্ত, সেই চুক্তি রক্ষা করা থেকেও মুক্ত।"
+          },
+          {
+            "en": "The first word has nothing in front of it. At-Tabari supplies the missing piece: this is a bara'a, just as 24:1 opens with surah, meaning this is a surah. He allows a second parsing, with bara'a as the subject and to those as its predicate, and calls it a sound view, but he prefers the first, because Arabs leave this unspoken over whatever is plainly before them. Al-Qurtubi accepts both parsings, and also records a variant case ending for the word attributed to 'Isa ibn 'Umar.",
+            "bn": "প্রথম শব্দের আগে কিছু নেই। তাবারী না-বলা অংশটা পূরণ করেন: এটি এক বারাআ। ঠিক যেমন ২৪:১ শুরু হয় সূরাতুন দিয়ে, যার মানে, এটি এক সূরা। তিনি আরেকটি বিশ্লেষণও মেনে নেন, যেখানে বারাআ উদ্দেশ্য আর ইলাল্লাযীনা অংশটি তার বিধেয়। এ মতকে তিনি সঠিক বলেন, তবু প্রথমটাই তাঁর পছন্দ। কারণ চোখের সামনে যা আছে, তার আগে আরবরা 'এটি' শব্দটা উহ্য রাখে। কুরতুবী দুটো বিশ্লেষণই গ্রহণ করেন, আর ঈসা ইবন উমরের নামে শব্দটির ভিন্ন এক হরকতের কথাও উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Uthman Asked About the Gap",
+          "bn": "ফাঁকটা নিয়ে উসমানকে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "This is the one surah that is not preceded by the basmala, and one explanation comes from a question put to the man who gathered the mushaf. At-Tirmidhi records (3086): Narrated Ibn 'Abbas: \"I said to 'Uthman bin 'Affan: 'What was your reasoning with Al-Anfal - while it is from the Muthani (Surah with less than one-hundred Ayat), and Bara'ah while it is from the Mi'in (Surah with about one-hundred Ayat), then you put them together, without writing the line Bismillahir-Rahmanir-Rahim between them, and you placed them with the seven long (Surah) - why did you do that?'",
+            "bn": "এটিই একমাত্র সূরা, যার আগে বিসমিল্লাহ নেই। এর একটি ব্যাখ্যা এসেছে মুসহাফ যিনি একত্র করেছিলেন, তাঁকে করা এক প্রশ্ন থেকে। তিরমিযী (৩০৮৬) বর্ণনা করেন, ইবন আব্বাস (রাঃ) বলেন: আমি উসমান ইবন আফফান (রাঃ)-কে বললাম, আনফাল তো মাসানীর অন্তর্ভুক্ত, আর বারাআ মিঈনের। কী ভেবে আপনারা এ দুটোকে পাশাপাশি জুড়ে দিলেন, মাঝখানে বিসমিল্লাহির রাহমানির রাহীমের লাইনটা লিখলেন না, আর দুটোকে রাখলেন সাতটি দীর্ঘ সূরার সারিতে? কিসে আপনাদের এ কাজে উদ্বুদ্ধ করল? (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "'Uthman's answer begins with how the Qur'an was placed while it was still coming down. So 'Uthman said: 'A long time might pass upon the Messenger of Allah (ﷺ) without anything being revealed to him, and then sometimes a Surah with numerous (Ayat) might be revealed. So when something was revealed, he would call for someone who could write, and say: \"Put these Ayat in the Surah which mentions this and that in it.\" When an Ayah was revealed, he would say: \"Put this Ayah in the Surah which mentions this and that in it.\"'",
+            "bn": "উসমান (রাঃ)-এর জবাব শুরু হয় কুরআন নাযিল হওয়ার কালে আয়াতগুলো কীভাবে জায়গা পেত, সেই কথা দিয়ে। তিনি বললেন: রাসূলুল্লাহ ﷺ-এর উপর দিয়ে সময় পার হতো, আর তাঁর কাছে নাযিল হতো বহু আয়াতের সূরা। কিছু নাযিল হলে তিনি লেখকদের কাউকে ডেকে বলতেন, এ আয়াতগুলো অমুক অমুক বিষয়ের উল্লেখ আছে যে সূরায়, সেখানে রাখো। আর একটি আয়াত নাযিল হলে বলতেন, এ আয়াতটি অমুক অমুক বিষয়ের উল্লেখ আছে যে সূরায়, সেখানে রাখো। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "He went on: 'Now Al-Anfal was among the first of those revealed in Al-Madinah, and Bara'ah among the last of those revealed of the Qur'an, and its narrations (those of Bara'ah) resembled its narrations (those of Al-Anfal), so we thought that it was part of it. Then the Messenger of Allah (ﷺ) died, and it was not made clear to us whether it was part of it. So it is for this reason that we put them together without writing Bismillahir-Rahmanir-Rahim between them, and we put that with the seven long (Surahs).'\" At-Tirmidhi grades it hasan.",
+            "bn": "তিনি আরও বললেন: আনফাল ছিল মদীনায় প্রথম দিকে নাযিল হওয়া সূরাগুলোর একটি, আর বারাআ কুরআনের শেষ দিকের। এর কাহিনি ছিল ওর কাহিনির মতো, তাই আমি ধারণা করলাম এটি ওরই অংশ। তারপর রাসূলুল্লাহ ﷺ-এর ইন্তেকাল হলো, অথচ এটি ওর অংশ কি না, তিনি আমাদের স্পষ্ট করে বলে যাননি। এ কারণেই আমি দুটোকে পাশাপাশি রেখেছি, মাঝে বিসমিল্লাহির রাহমানির রাহীমের লাইন লিখিনি, আর একে রেখেছি সাতটি দীর্ঘ সূরার সারিতে। (আমাদের অনুবাদ) তিরমিযী একে হাসান বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Answers, One Preferred",
+          "bn": "পাঁচ জবাব, একটি অগ্রগণ্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds that Ahmad, Abu Dawud, an-Nasa'i, Ibn Hibban and al-Hakim relay the same exchange by other routes; Abu Dawud's version (786) carries no grading from him. Ibn Kathir's own conclusion is plain: the basmala is not said at the head of this surah because the Companions did not write it there in the master copy, following 'Uthman. Al-Qurtubi draws a further point from 'Uthman's words. The surahs were all set in order by the Prophet's ﷺ own word and explanation, and Bara'a alone was joined to al-Anfal without an instruction, because death overtook him before he had made it clear.",
+            "bn": "ইবন কাসীর যোগ করেন, আহমাদ, আবু দাউদ, নাসাঈ, ইবন হিব্বান ও হাকিম অন্য সূত্রে এই কথোপকথনই বর্ণনা করেছেন। আবু দাউদের বর্ণনায় (৭৮৬) তাঁর নিজের কোনো মান নির্ণয় নেই। ইবন কাসীরের নিজের সিদ্ধান্ত সাদামাটা: সাহাবীরা উসমান (রাঃ)-এর অনুসরণে মূল মুসহাফে এ সূরার শুরুতে বিসমিল্লাহ লেখেননি, তাই এখানে তা পড়া হয় না। উসমান (রাঃ)-এর কথা থেকে কুরতুবী আরেকটি বিষয় বের করেন। সব সূরা সাজানো হয়েছিল নবী ﷺ-এর নিজের কথা ও ব্যাখ্যা অনুযায়ী। কেবল বারাআকেই কোনো নির্দেশ ছাড়া আনফালের সঙ্গে জোড়া হয়েছে, কারণ বিষয়টা স্পষ্ট করে দেওয়ার আগেই তাঁর ইন্তেকাল হয়ে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi counts five explanations in all. The first, introduced with it is said, is an Arab custom: when a people meant to end a pact, they wrote to the other side without a basmala, and the surah, read out by 'Ali at the season, kept to that usage. The second is 'Uthman's answer. A third, from Malik and reported also from Ibn 'Ajlan and Sa'id ibn Jubayr, is that the surah's opening portion fell away and the basmala with it. A fourth, from Kharija and Abu 'Isma, is that the Companions differed over whether the two were one surah or two.",
+            "bn": "কুরতুবী সব মিলিয়ে পাঁচটি ব্যাখ্যা গোনেন। প্রথমটি তিনি আনেন 'বলা হয়েছে' বলে: আরবদের একটা রীতি ছিল। কোনো গোত্রের সঙ্গে চুক্তি ভাঙতে চাইলে তারা অপর পক্ষকে চিঠি লিখত, তাতে বিসমিল্লাহ থাকত না। মৌসুমে আলী (রাঃ) যখন সূরাটি পড়ে শোনান, তখন সেই রীতিই রক্ষা করা হয়। দ্বিতীয়টি উসমান (রাঃ)-এর জবাব। তৃতীয়টি ইমাম মালিকের, ইবন আজলান ও সাঈদ ইবন জুবাইর থেকেও এমন বর্ণনা আছে: সূরার শুরুর অংশ হারিয়ে যায়, আর তার সঙ্গে বিসমিল্লাহও। চতুর্থটি খারিজা ও আবু ইসমার: দুটো এক সূরা নাকি দুই, তা নিয়ে সাহাবীদের মধ্যে মতভেদ ছিল।"
+          },
+          {
+            "en": "The fifth, relayed from 'Ali through Ibn 'Abbas and echoed by al-Mubarrad and Sufyan ibn 'Uyayna, reads the omission from the surah's subject rather than from its history. Al-Qurtubi's own choice is none of the five. The sound view, he says, citing al-Qushayri, is that the basmala was not written because Jibril (AS) did not bring it down with this surah. He also quotes Ibn al-'Arabi, who sees in the Companions' joining of two surahs with similar stories, where no text guided them, a proof that analogy has a place in the religion.",
+            "bn": "পঞ্চমটি আলী (রাঃ) থেকে ইবন আব্বাস (রাঃ)-এর সূত্রে বর্ণিত, আর মুবাররাদ ও সুফিয়ান ইবন উয়াইনার কথাতেও তার প্রতিধ্বনি আছে। এ ব্যাখ্যা বিসমিল্লাহ না থাকার কারণ খোঁজে সূরার ইতিহাসে নয়, তার বিষয়বস্তুতে। কুরতুবী নিজে এ পাঁচটির কোনোটিকেই বেছে নেন না। কুশাইরীর বরাতে তিনি বলেন, সঠিক কথা হলো, জিবরীল (আঃ) এ সূরার সঙ্গে বিসমিল্লাহ নিয়ে আসেননি, তাই তা লেখা হয়নি। তিনি ইবন আরাবীর একটি মতও উদ্ধৃত করেন। কোনো স্পষ্ট নির্দেশ না পেয়ে সাহাবীরা মিল দেখে দুটি সূরাকে পাশাপাশি রেখেছিলেন, আর ইবন আরাবী এতে দেখেন, দ্বীনে কিয়াসেরও জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading Across the Seam",
+          "bn": "দুই সূরার জোড়ার কাছে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, on this opening, treats 'Uthman's account as the real cause and 'Ali's as a fine point that does not contradict it. It then gives the jurists' practical rule. Someone who has been reciting al-Anfal and carries on into this surah does not say the basmala. Someone who begins reciting at the start of this surah, or somewhere inside it, says it and then recites. Ma'arif calls it a mistaken notion that the basmala may never be said with this surah, and says that replacing it with a formula seeking refuge from the Fire has no proof from the Prophet ﷺ or his Companions.",
+            "bn": "মাআরিফুল কুরআন এ সূরার সূচনায় উসমান (রাঃ)-এর বিবরণকেই আসল কারণ ধরে, আর আলী (রাঃ)-এর কথাকে দেখে এমন এক সূক্ষ্ম দিক হিসেবে, যা আসল কারণের বিরোধী নয়। তারপর ফকীহদের দেওয়া বাস্তব নিয়মটা জানায়। কেউ আনফাল পড়তে পড়তে এ সূরায় ঢুকলে বিসমিল্লাহ পড়বেন না। আর কেউ এ সূরার শুরু থেকে বা মাঝখানের কোথাও থেকে তিলাওয়াত শুরু করলে বিসমিল্লাহ পড়ে নেবেন। এ সূরার সঙ্গে কখনোই বিসমিল্লাহ পড়া যাবে না, এ ধারণাকে মাআরিফ ভুল বলে। তার জায়গায় জাহান্নাম থেকে আশ্রয় চাওয়ার কোনো বাক্য পড়ার পক্ষে নবী ﷺ বা সাহাবীদের থেকে কোনো প্রমাণ নেই, এ কথাও বলে।"
+          },
+          {
+            "en": "Ma'arif also describes how the copy was laid out: a space was left at the end of al-Anfal, like the place where the basmala stands before other surahs, in case Bara'a was a surah of its own. Whichever explanation is preferred, the page itself shows a particular care. The Companions would not write even the most familiar line of the Qur'an where they had no instruction to write it, and they would not erase a possible boundary either. They chose a blank over a guess. That is a fair model for anyone handling what they did not author.",
+            "bn": "মাআরিফ মুসহাফের বিন্যাসটাও বর্ণনা করে। আনফালের শেষে একটু জায়গা খালি রাখা হয়, অন্য সূরার আগে যেখানে বিসমিল্লাহ থাকে, তেমন। বারাআ যদি আলাদা সূরা হয়, সেই সম্ভাবনার জন্য। যে ব্যাখ্যাই গ্রহণ করুন, পাতাটা নিজেই এক বিশেষ সতর্কতার সাক্ষী। নির্দেশ ছিল না বলে সাহাবীরা কুরআনের সবচেয়ে পরিচিত লাইনটিও সেখানে লেখেননি। আবার দুই সূরার মাঝের সম্ভাব্য সীমারেখাও মুছে দেননি। আন্দাজের চেয়ে ফাঁকা জায়গাকেই তাঁরা শ্রেয় মনে করেছেন। নিজের রচনা নয় এমন কিছুর ভার যার হাতে, তার জন্য এ এক চমৎকার আদর্শ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Surah That Exposes",
+          "bn": "যে সূরা মুখোশ খুলে দেয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both open the surah with a name Ibn 'Abbas gave it, and al-Bukhari has the exchange (4882): Narrated Sa`id bin Jubair: I asked Ibn `Abbas about Surat Al-Tauba, and he said, \"Surat Al-Tauba? It is exposure (of all the evils of the infidels and the hypocrites). And it continued revealing (that the oft-repeated expression): '...and of them...and of them.' till they started thinking that none would be left unmentioned therein.\" I said, \"What about) Surat Al-Anfal?\" He replied, \"Surat Al-Anfal was revealed in connection with the Badr Battle.\" I said, \"(What about) Surat Al-Hashr?\" He replied, \"It was revealed in connection with Bani an-Nadir.\"",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই সূরার আলোচনা শুরু করেন ইবন আব্বাস (রাঃ)-এর দেওয়া একটি নাম দিয়ে। কথোপকথনটি বুখারীতে আছে (৪৮৮২)। সাঈদ ইবন জুবাইর বলেন, আমি ইবন আব্বাস (রাঃ)-কে সূরা তাওবা সম্পর্কে জিজ্ঞেস করলাম। তিনি বললেন, তাওবা? সে তো ফাদিহা, মুখোশ খুলে দেওয়া সূরা। নাযিল হতেই থাকল, ওয়া মিনহুম, ওয়া মিনহুম, আর তাদের মধ্যে কেউ কেউ, আর তাদের মধ্যে কেউ কেউ। শেষে তারা ভাবতে লাগল, তাদের কারও কথাই এতে বাদ থাকবে না। আমি বললাম, সূরা আনফাল? তিনি বললেন, তা নাযিল হয়েছে বদর নিয়ে। আমি বললাম, সূরা হাশর? তিনি বললেন, তা নাযিল হয়েছে বনু নাযীর নিয়ে। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Qurtubi relays from al-Qushayri that the surah came down during the Tabuk expedition and after it, that its opening casts the disbelievers' pacts back to them, and that the surah lays bare the hypocrites' secrets. He also lists al-Buhuth and al-Mub'athira among its names. It came near the very end of the revelation as well. Ibn Kathir cites al-Bukhari for this, and the wording there (4654) is: Narrated Al-Bara: The last Verse that was revealed was: 'They ask you for a legal verdict: Say: Allah directs (thus) about Al-Kalalah (those who leave no descendants or ascendants as heirs).' And the last Sura which was revealed was Baraatun (9).",
+            "bn": "কুশাইরীর বরাতে কুরতুবী জানান, সূরাটি নাযিল হয়েছে তাবুক অভিযানের সময় ও তার পরে। এর শুরুতে কাফিরদের চুক্তি তাদের দিকে ফিরিয়ে দেওয়া হয়েছে, আর সূরাটিতে মুনাফিকদের গোপন কথা ফাঁস করা হয়েছে। এ সূরার নামের তালিকায় তিনি বুহূস ও মুবা'সিরার কথাও বলেন। নাযিলের দিক থেকেও সূরাটি একেবারে শেষ পর্বের। ইবন কাসীর এ জন্য বুখারীর উদ্ধৃতি দেন, আর সেখানে (৪৬৫৪) বারা (রাঃ) বলেন: সবশেষে নাযিল হওয়া আয়াত, ইয়াসতাফতূনাকা কুলিল্লাহু ইউফতীকুম ফিল কালালাহ, আর সবশেষে নাযিল হওয়া সূরা বারাআ (৯)। (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pacts He Made, Called Yours",
+          "bn": "তাঁর চুক্তি, তোমাদের নামে"
+        },
+        "p": [
+          {
+            "en": "Notice who is addressed. The verse says those with whom you made a treaty, speaking to the believers, though the pacts were the Prophet's ﷺ. At-Tabari explains: none but the Messenger ﷺ, or someone acting at his command, concluded those pacts, yet the believers are addressed because his pacts over his community were their pacts. They were content with all he did among them and accepted the agreements he made on their behalf, so his pact became as their own. Al-Baghawi and al-Qurtubi give the same reason: he made the pacts, his Companions consented, so it is as if they had made them.",
+            "bn": "লক্ষ করুন, কাকে সম্বোধন করা হচ্ছে। আয়াত বলছে, যাদের সঙ্গে তোমরা চুক্তি করেছিলে। কথাটা মুমিনদের বলা, অথচ চুক্তিগুলো করেছিলেন নবী ﷺ। তাবারী ব্যাখ্যা দেন: রাসূল ﷺ নিজে, অথবা তাঁর আদেশে কেউ, এ ছাড়া আর কেউ সে চুক্তি সম্পাদন করেনি। তবু সম্বোধন মুমিনদের, কারণ উম্মতের পক্ষে তাঁর করা চুক্তি তাদেরই চুক্তি। তাদের মাঝে তিনি যা করতেন, তাতে তারা সন্তুষ্ট ছিল, তাদের পক্ষে তাঁর করা চুক্তি তারা মেনে নিত। তাই তাঁর চুক্তি দাঁড়াল তাদের নিজেদের চুক্তির মতো। বাগাভী ও কুরতুবীও একই কারণ দেন: চুক্তি করেছিলেন তিনি, সাহাবীরা তাতে রাজি ছিলেন, ফলে যেন তারাই চুক্তি করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi carries the principle further. What the leaders of disbelief contracted for their people was likewise counted to their people and held against them, since gaining the consent of every single person is impossible; when the leader concludes something for a benefit he sees, it binds all whom he governs. The lesson reaches past treaties. A word given by those who rightly speak for you is a word you carry. It is not yours to break quietly on the ground that you never signed it, and its keeping, or its breach, is counted to you as well.",
+            "bn": "কুরতুবী নীতিটাকে আরও এগিয়ে নেন। কুফরের নেতারা নিজেদের জাতির পক্ষে যে চুক্তি করত, তা-ও সেই জাতির বলেই গণ্য হতো, তাদের বিরুদ্ধেই ধরা হতো। কারণ প্রত্যেক মানুষের আলাদা সম্মতি নেওয়া অসম্ভব। তাই শাসক কল্যাণ দেখে কোনো চুক্তি করলে তা তার অধীন সবার উপর বাধ্যতামূলক হয়। শিক্ষাটা চুক্তির গণ্ডি ছাড়িয়ে যায়। যারা ন্যায়সংগতভাবে আপনার হয়ে কথা বলে, তাদের দেওয়া কথার ভার আপনারও। আমি তো সই করিনি, এই অজুহাতে চুপিচুপি তা ভাঙার অধিকার আপনার নেই। সে কথা রক্ষা হোক বা ভঙ্গ, তার হিসাব আপনার খাতাতেও ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back From Tabuk, Hajj Ahead",
+          "bn": "তাবুক থেকে ফেরা, সামনে হজ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir places the surah's opening after the return from Tabuk, when the Prophet ﷺ had the pilgrimage in mind. He recalled that the polytheists would attend that season as usual and circle the House naked, disliked mixing with them, and sent Abu Bakr as leader of that year's Hajj, to teach the people their rites and tell the polytheists they would not perform Hajj after it. Ibn Kathir adds that 'Ali was then sent after him to convey on the Prophet's ﷺ behalf, as his close kinsman. In the versions at-Tabari relays, Abu Bakr went on to lead the pilgrimage.",
+            "bn": "ইবন কাসীর সূরার শুরুর অংশের নাযিলকে রাখেন তাবুক থেকে ফেরার পরে, যখন নবী ﷺ হজ করার কথা ভাবছিলেন। তাঁর মনে পড়ল, মুশরিকরা বরাবরের মতো এ মৌসুমেও আসবে, আর উলঙ্গ হয়ে কাবা তাওয়াফ করবে। তাদের সঙ্গে মেলামেশা তিনি অপছন্দ করলেন, আর সে বছরের হজের আমীর করে পাঠালেন আবু বকর (রাঃ)-কে, যেন তিনি মানুষকে হজের বিধান শেখান এবং মুশরিকদের জানিয়ে দেন, এ বছরের পর তারা আর হজ করতে পারবে না। ইবন কাসীর যোগ করেন, এরপর আলী (রাঃ)-কে তাঁর পেছনে পাঠানো হয় নবী ﷺ-এর পক্ষে ঘোষণা পৌঁছাতে, কারণ তিনি ছিলেন তাঁর নিকটাত্মীয়। তাবারীর আনা বিবরণগুলোতে হজের নেতৃত্ব দেন আবু বকর (রাঃ)-ই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets out the sequence: Makkah was conquered in the year 8, Hunayn followed that same year, Tabuk came in Rajab of the year 9, and the announcement ending the pacts in Dhu al-Hijja of the year 9. Al-Baghawi gives the reason the commentators state. When the Prophet ﷺ went out to Tabuk, the hypocrites spread alarming rumours and the polytheists began breaking the pacts between them and him, so Allah commanded that their pacts be cast back, as in 8:58. On this reading the severance answers breaches already made, and its notice was given in the open.",
+            "bn": "মাআরিফুল কুরআন ঘটনাক্রম সাজিয়ে দেয়: হিজরি ৮ সালে মক্কা বিজয়, সে বছরই হুনাইন, হিজরি ৯ সালের রজবে তাবুক, আর ৯ সালেরই যিলহজে চুক্তি শেষ করার ঘোষণা। বাগাভী জানান তাফসীরকারদের বলা কারণ। নবী ﷺ যখন তাবুকের পথে বের হলেন, মুনাফিকরা ভয় ছড়ানো গুজব রটাতে লাগল, আর মুশরিকরা তাঁর সঙ্গে থাকা চুক্তি ভাঙতে শুরু করল। তখন আল্লাহ তাদের চুক্তি তাদের দিকে ফিরিয়ে দেওয়ার আদেশ দিলেন, যেমনটা আছে ৮:৫৮ আয়াতে। এ ব্যাখ্যায় সম্পর্কচ্ছেদটা আগেই ঘটে যাওয়া চুক্তিভঙ্গের জবাব, আর তার ঘোষণা হয়েছে প্রকাশ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bound to That Season",
+          "bn": "সেই মৌসুমেই বাঁধা"
+        },
+        "p": [
+          {
+            "en": "Whom the four months of the next verse covered is 9:2's question, and at-Tabari sets out the sides at length: Ibn Ishaq's general pact with the polytheists, Ibn 'Abbas and ad-Dahhak giving four months to those with pacts and fifty nights to those without, as-Suddi and Mujahid, az-Zuhri counting from Shawwal, and al-Kalbi limiting them to pacts shorter than four months. At-Tabari's verdict: the four months were for pacts without a term or broken by the other side, while those who kept a fixed-term pact had it honoured to the end. As-Sa'di applies them to pacts without a term or of four months or less.",
+            "bn": "পরের আয়াতের চারটি মাস কাদের জন্য, সেটা ৯:২-এর প্রশ্ন। তাবারী সেখানে মতগুলো বিস্তারিত সাজান। ইবন ইসহাকের মতে মুশরিকদের সঙ্গে ছিল এক সাধারণ চুক্তি। ইবন আব্বাস (রাঃ) ও দাহহাকের মতে চুক্তিওয়ালাদের চার মাস, আর চুক্তিহীনদের পঞ্চাশ রাত। আছে সুদ্দী ও মুজাহিদের বক্তব্য, যুহরীর শাওয়াল থেকে গণনা, আর কালবীর মত, যিনি একে চার মাসের কম মেয়াদি চুক্তিতে সীমিত রাখেন। তাবারীর সিদ্ধান্ত: চার মাস ছিল মেয়াদহীন চুক্তি আর অপর পক্ষ ভেঙে ফেলেছে এমন চুক্তির জন্য। নির্দিষ্ট মেয়াদের চুক্তি যারা রক্ষা করেছে, তাদের চুক্তি শেষ পর্যন্ত পালন করা হয়। সা'দী একে প্রয়োগ করেন মেয়াদহীন চুক্তি আর চার মাস বা তার কম মেয়াদি চুক্তির উপর।"
+          },
+          {
+            "en": "So the verse describes what the text describes: a notice, in the year 9, to the polytheists who then held pacts with the Prophet ﷺ, about those pacts. It licenses nothing against any living person or community. What it leaves the reader is a manner of ending things: openly, by those entitled to act, with notice and with time, while 9:4 spares those who kept faith and 9:3 keeps repentance on offer. And it heads its surah without a basmala: those entrusted with the text would not add a line they had not been given.",
+            "bn": "তাহলে আয়াতটি ঠিক তা-ই বর্ণনা করে, যা এর পাঠে আছে: হিজরি ৯ সালে, সে সময় নবী ﷺ-এর সঙ্গে চুক্তিবদ্ধ মুশরিকদের প্রতি, সেই চুক্তিগুলো নিয়ে এক ঘোষণা। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। পাঠকের জন্য এটি রেখে যায় সম্পর্ক শেষ করার এক রীতি: প্রকাশ্যে, যার অধিকার আছে তার হাতে, আগাম জানিয়ে ও সময় দিয়ে। পাশে ৯:৪ যারা কথা রেখেছে তাদের আলাদা রাখে, আর ৯:৩ তওবার পথ খোলা রাখে। আর সূরার মাথায় আয়াতটি দাঁড়িয়ে আছে বিসমিল্লাহ ছাড়া। যাঁদের হাতে কুরআন সোপর্দ ছিল, তাঁরা এমন লাইন যোগ করেননি যা তাঁদের দেওয়া হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "9:3": {
     "sections": [
       {
