@@ -49711,6 +49711,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Accept the truth whole, from every messenger who brought it, and read the drowned people of Nuh as a sign addressed to your own heart while there is still time to answer.",
     "lessonBn": "সত্যকে পুরোটা মেনে নিন, যে রসূলই তা এনে থাকুন। আর নূহ (আঃ)-এর ডুবে যাওয়া জাতিকে দেখুন নিজের হৃদয়ের প্রতি পাঠানো নিদর্শন হিসেবে, সাড়া দেওয়ার সময় থাকতে থাকতেই।"
+  },
+  "25:27": {
+    "reflectionEn": "The sky has split and the angels have come down, and the verse turns from all of that to one man and his two hands. He bites them. Then a wish comes out of him: would that I had taken a way with the Messenger. Notice what he regrets. Not a lack of knowledge, for the next verses say the reminder had reached him. Not a lack of time, for the wish looks back over a whole life. He regrets a road he could have taken and did not. On that Day the bite changes nothing. The same wish, made today, can change everything, because today the road is open. Standing there, what would I wish I had begun? And what keeps me from beginning it now?",
+    "reflectionBn": "আকাশ ফেটে গেছে, ফেরেশতারা নেমে এসেছেন। এত বড় দৃশ্য থেকে আয়াতটি চোখ ফেরায় একজন মানুষের দিকে, তার দুই হাতের দিকে। সে নিজের হাত কামড়ায়। তারপর তার মুখ থেকে বেরিয়ে আসে এক আক্ষেপ: হায়, যদি রাসূলের সঙ্গে একটা পথ ধরতাম! খেয়াল করুন, তার আফসোসটা কিসের। না জানার জন্য নয়, পরের আয়াতগুলোই বলে উপদেশ তার কাছে পৌঁছেছিল। সময়ের অভাবের জন্যও নয়, এ আক্ষেপ গোটা একটা জীবনের দিকে ফিরে তাকায়। তার আফসোস এমন এক পথের জন্য, যা সে ধরতে পারত, অথচ ধরেনি। সেদিন হাত কামড়ে কিছুই বদলায় না। অথচ এই একই ইচ্ছা আজ করলে সব বদলে যেতে পারে, কারণ আজ পথটা খোলা। সেখানে দাঁড়িয়ে আমি কোন কাজটা শুরু করে আসার আফসোস করব? আর আজই তা শুরু করতে আমাকে আটকাচ্ছে কী?",
+    "pointsEn": [
+      "Which part of the Messenger's ﷺ way have I known about for years and still not begun to walk?",
+      "When his way and the way of the people around me part, which one do I usually take, and what decides it?",
+      "What regret am I carrying today that could still become a change if I acted on it this week?",
+      "If I pictured that Day honestly, what would I wish I had started now?",
+      "Whose road am I following without ever having chosen it?"
+    ],
+    "pointsBn": [
+      "রাসূল ﷺ-এর পথের কোন অংশটা আমি বছরের পর বছর ধরে জানি, অথচ সে পথে এখনো পা বাড়াইনি?",
+      "তাঁর পথ আর আমার চারপাশের মানুষের পথ যখন আলাদা হয়ে যায়, আমি সাধারণত কোনটা ধরি? আর সিদ্ধান্তটা আসলে কিসে হয়?",
+      "আজ এমন কোন আফসোস আমি বয়ে বেড়াচ্ছি, যা এ সপ্তাহেই কাজে নামলে এখনো বদলে যেতে পারে?",
+      "সেই দিনটার কথা সত্যিই ভাবলে, কোন কাজটা আজ শুরু করে রাখার ইচ্ছা আমার হবে?",
+      "কার পথে আমি হাঁটছি, অথচ নিজে কখনো সে পথ বেছে নিইনি?"
+    ],
+    "lessonEn": "Regret on the Day of Judgment bites its own hands and changes nothing. Take your way with the Messenger ﷺ now, while the road is open and the choice is still yours.",
+    "lessonBn": "বিচার দিবসের আফসোস নিজের হাত কামড়ায়, কিছুই বদলাতে পারে না। পথ খোলা থাকতে, বেছে নেওয়ার সুযোগ হাতে থাকতেই রাসূল ﷺ-এর সঙ্গে নিজের পথ ধরে নিন।"
   }
 };
 

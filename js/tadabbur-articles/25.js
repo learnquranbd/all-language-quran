@@ -1779,6 +1779,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Sky to Two Hands",
+          "bn": "আকাশ থেকে দুটি হাতে"
+        },
+        "p": [
+          {
+            "en": "Surah al-Furqan has just painted the Day on the largest scale it has. In 25:25 the sky splits open with clouds and the angels are sent down; in 25:26 true sovereignty that Day belongs to the Most Merciful, and the Day is hard on the disbelievers. Then 25:27 opens with wa yawma, and the Day, and narrows the whole scene to one figure and his two hands. Al-Muyassar reads the opening as a word to the Prophet ﷺ: and mention, O Messenger, the Day on which the one who wronged himself bites on his hands.",
+            "bn": "বিচার দিবসের সবচেয়ে বিশাল ছবিটা সূরা আল-ফুরকান এইমাত্র এঁকে শেষ করেছে। ২৫:২৫ আয়াতে মেঘমালা নিয়ে আকাশ ফেটে যায়, ফেরেশতাদের নামিয়ে আনা হয়। ২৫:২৬ আয়াতে বলা হয়, সেদিন সত্যিকারের রাজত্ব দয়াময়ের, আর দিনটি কাফিরদের জন্য বড় কঠিন। তারপর ২৫:২৭ শুরু হয় ওয়া ইয়াওমা দিয়ে, অর্থাৎ আর সেই দিন। গোটা দৃশ্য গুটিয়ে আসে একজন মানুষ আর তার দুই হাতে। মুয়াসসার শুরুটাকে পড়ে নবী ﷺ-এর প্রতি সম্বোধন হিসেবে: হে রাসূল, স্মরণ করুন সেই দিনের কথা, যেদিন নিজের উপর জুলুমকারী নিজের দুই হাত কামড়াবে।"
+          },
+          {
+            "en": "With this verse a confession begins that runs for three verses. Here the man wishes he had taken a way with the Messenger. In 25:28 he cries out in woe and wishes he had never taken so-and-so as a close friend, and in 25:29 he says that friend led him away from the reminder after it had come to him. The friend, his name and his method are treated with 25:29. This article stays with what belongs to this verse alone: the man, the bite, and the road he wishes he had taken.",
+            "bn": "এখান থেকে শুরু হয় এক স্বীকারোক্তি, যা চলে টানা তিনটি আয়াত জুড়ে। এ আয়াতে লোকটি আফসোস করে, রাসূলের সঙ্গে যদি একটা পথ ধরত! ২৫:২৮ আয়াতে সে হায় হায় করে ওঠে, অমুককে যদি অন্তরঙ্গ বন্ধু না বানাত! আর ২৫:২৯ আয়াতে সে বলে, উপদেশ তার কাছে আসার পরও ওই বন্ধুই তাকে তা থেকে সরিয়ে নিয়েছিল। বন্ধুটি কে, তার নাম কী, কোন কৌশলে সে বিপথে নিল, সে আলোচনা ২৫:২৯ আয়াতের সঙ্গে। এ লেখা থাকবে শুধু এই আয়াতের নিজস্ব বিষয় নিয়ে: লোকটি, তার কামড়, আর যে পথ না ধরার আফসোস সে করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wrong Done to Oneself",
+          "bn": "নিজের উপর নিজের জুলুম"
+        },
+        "p": [
+          {
+            "en": "Who is az-zalim, the wrongdoer? The commentators fetched for this verse answer first by describing him, not by naming him. At-Tabari calls him the one who wronged himself, the one who associated partners with his Lord. Al-Muyassar likewise has the one who wronged himself. As-Sa'di says his wrong was his shirk, his disbelief and his denial of the messengers. Ibn Kathir describes a man who parted from the path of the Messenger and from what he brought from Allah, the clear truth in which there is no doubt, and walked a road other than his.",
+            "bn": "আয-যালিম, অর্থাৎ এই জালিম কে? এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, সেগুলো প্রথমে তার নাম বলে না, পরিচয় দেয়। তাবারী বলেন, সে নিজের উপর জুলুম করেছে, রবের সঙ্গে শরিক করেছে। মুয়াসসারও বলে, নিজের উপর জুলুমকারী। সা'দীর ভাষায় তার জুলুম হলো শিরক, কুফর আর রাসূলদের অস্বীকার। ইবন কাসীর এমন একজন লোকের ছবি দেন, যে রাসূলের পথ ছেড়ে দিয়েছিল। আল্লাহর কাছ থেকে তিনি যে সুস্পষ্ট সত্য এনেছিলেন, যাতে কোনো সন্দেহের অবকাশ নেই, সেটাও ছেড়েছিল। তারপর সে হেঁটেছিল তাঁর পথ ছাড়া অন্য এক পথে।"
+          },
+          {
+            "en": "Ibn Kathir then states the verse's reach in so many words. Whether it came down about 'Uqbah ibn Abi Mu'ayt or about another of the wretched, it is general to every wrongdoer. Every wrongdoer, he says, will regret on the Day of Resurrection with the utmost regret and bite on his hands, saying this very sentence. That is the reading this article leads with. The verse describes a kind of person by what he did with his life, and any reader can measure himself against that description without knowing anyone's name.",
+            "bn": "এরপর ইবন কাসীর আয়াতের পরিধি সোজাসুজি বলে দেন। আয়াতটি উকবা ইবন আবী মুআইতকে নিয়ে নাজিল হোক বা অন্য কোনো হতভাগাকে নিয়ে, এর কথা প্রত্যেক জালিমের জন্য। তাঁর ভাষায়, কিয়ামতের দিন প্রত্যেক জালিম চরম আফসোস করবে, নিজের হাত কামড়াবে আর ঠিক এ কথাটাই বলবে। এ লেখা এই ব্যাখ্যাকেই সামনে রাখে। আয়াতটি একজন মানুষকে চেনায় জীবন দিয়ে সে কী করেছে তা দিয়ে। কারও নাম না জেনেও যেকোনো পাঠক নিজেকে এ বর্ণনার পাশে রেখে মেপে দেখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name the Reports Attach",
+          "bn": "বর্ণনায় জুড়ে যাওয়া নাম"
+        },
+        "p": [
+          {
+            "en": "Several commentators also give the wrongdoer a name. Al-Qurtubi writes that the people of tafsir, among them Ibn 'Abbas (RA) and Sa'id ibn al-Musayyab, specified that the wrongdoer here is 'Uqbah ibn Abi Mu'ayt, and his close friend Umayyah ibn Khalaf. He then relays from Ibn 'Abbas, Qatadah and others that 'Uqbah had resolved on Islam and Ubayy ibn Khalaf held him back. Al-Baghawi names 'Uqbah and gives the friend as Ubayy, and from ash-Sha'bi he relays Umayyah instead. The reports differ over the friend, and nothing here settles between them.",
+            "bn": "কয়েকজন তাফসীরকার জালিমের একটা নামও উল্লেখ করেন। কুরতুবী লেখেন, ইবন আব্বাস (রাঃ) ও সাঈদ ইবনুল মুসাইয়িবসহ তাফসীরের আলেমরা নির্দিষ্ট করে বলেছেন, এখানে জালিম হলো উকবা ইবন আবী মুআইত, আর তার অন্তরঙ্গ বন্ধু উমাইয়া ইবন খালাফ। তারপর তিনি ইবন আব্বাস (রাঃ), কাতাদা ও অন্যদের থেকে আনেন, উকবা ইসলাম গ্রহণের মনস্থির করেছিল, কিন্তু উবাই ইবন খালাফ তাকে আটকে দেয়। বাগাভী উকবার নাম বলেন, বন্ধু হিসেবে ধরেন উবাইকে। আবার শা'বী থেকে তিনি আনেন উমাইয়ার নাম। বন্ধুর পরিচয় নিয়ে বর্ণনাগুলো আলাদা, আর এখানে কোনোটিকে চূড়ান্ত ধরা হচ্ছে না।"
+          },
+          {
+            "en": "Al-Baghawi, and as-Suhayli as al-Qurtubi relays him, also tell of an occasion: a meal 'Uqbah hosted, the testimony of faith he gave there, and a friend who then demanded he go back and spit in the Prophet's ﷺ face. Neither gives a chain for it, so it is mentioned here as their report and nothing is built on it; the article on 25:29 sets out its versions. Al-Qurtubi and al-Baghawi also record that 'Uqbah was killed as a captive at Badr and Ubayy at Uhud.",
+            "bn": "বাগাভী, আর কুরতুবীর উদ্ধৃতিতে সুহাইলী, একটা উপলক্ষের কথাও বলেন। উকবা এক ভোজের আয়োজন করেছিল, সেখানে সে কালেমার সাক্ষ্য দিয়েছিল। পরে তার বন্ধু দাবি করে, সে যেন ফিরে গিয়ে নবী ﷺ-এর মুখে থুথু দেয়। তাঁদের কেউই এর সনদ দেননি। তাই এটি তাঁদের বর্ণনা হিসেবেই উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। কাহিনির বিভিন্ন রূপ ২৫:২৯ আয়াতের লেখায় আছে। কুরতুবী ও বাগাভী আরও জানান, উকবা বদরে বন্দি অবস্থায় নিহত হয়, আর উবাই উহুদে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: one wrongdoer's regret on the Day of Judgment. It names no one, and it licenses nothing against any living person or community. It gives no one the standing to point at a neighbour and assign him the bitten hands. Its lesson turns the other way, toward the reader's own path and own company, chosen now, while choosing still counts. In this verse the bitten hands belong to anyone who leaves the Messenger's road for another, and the question it leaves is which road the reader is on.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কেবল ততটুকুই বর্ণনা করে, যতটুকু এর পাঠে আছে: বিচার দিবসে একজন জালিমের আফসোস। আয়াত কারও নাম নেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীর দিকে আঙুল তুলে ওই কামড়ানো হাত তার বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। এর শিক্ষা উল্টো দিকে ফেরে, পাঠকের নিজের পথ আর নিজের সঙ্গীর দিকে। সেগুলো বেছে নিতে হবে এখনই, যখন বেছে নেওয়ার মূল্য আছে। এ আয়াতে কামড়ানো হাত তারই, যে রাসূলের পথ ছেড়ে অন্য পথ ধরে। আর আয়াতটি পাঠকের কাছে প্রশ্ন রেখে যায়, সে নিজে কোন পথে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Teeth on His Own Hands",
+          "bn": "নিজের হাতেই নিজের দাঁত"
+        },
+        "p": [
+          {
+            "en": "Ya'addu 'ala yadayhi: he bites on his hands, and the word for hands is dual, so it is both of them. Al-Qurtubi pauses first on the verb, giving its past form and noting that al-Kisa'i also reports that past with a fatha on the first dad, 'adadtu. Then he says what the act is: fi'l an-nadim al-hazin, the act of the grieving penitent, done because he obeyed his close friend. At-Tabari gives the same act two motives, nadam and asaf, regret and sorrow, over what he neglected in regard to Allah.",
+            "bn": "ইয়াআদ্দু আলা ইয়াদাইহি: সে তার হাত কামড়ায়। হাতের শব্দটি দ্বিবচন, অর্থাৎ দুই হাতই। কুরতুবী প্রথমে ক্রিয়াটি নিয়ে একটু থামেন। তিনি এর অতীতকালের রূপ উল্লেখ করেন, আর জানান যে কিসাঈ সেই অতীত রূপটি প্রথম দাদে যবর দিয়েও বর্ণনা করেছেন: আদাদতু। তারপর তিনি বলেন কাজটা আসলে কী: ফি'লুন নাদিমিল হাযীন, অনুতপ্ত শোকার্ত মানুষের কাজ। বন্ধুর আনুগত্য করেছিল বলেই এ কামড়। তাবারী এ কাজের দুটি কারণ বলেন, নাদাম আর আসাফ, অনুশোচনা আর দুঃখ। আল্লাহর ব্যাপারে সে যা অবহেলা করেছিল, তারই জন্য।"
+          },
+          {
+            "en": "At-Tabari's phrase, ma farrata fi janbi Allah, echoes the wording of 39:56, where a soul cries out in anguish over what it neglected in regard to Allah. Al-Baghawi uses the same words, and both add that the man ruined himself through disbelief by obeying the friend who barred him from his Lord's path. As-Sa'di stacks four words of grief into one line: ta'assufan, tahassuran, huznan, asafan, in grief and anguish, sadness and sorrow. Ibn Kathir has him bite his hands hasratan wa asafan, in anguish and sorrow.",
+            "bn": "তাবারীর কথাটি, মা ফাররাতা ফী জানবিল্লাহ, ৩৯:৫৬ আয়াতের শব্দেরই প্রতিধ্বনি। সেখানে এক আত্মা হাহাকার করে বলে, হায়, আল্লাহর ব্যাপারে আমি কত অবহেলা করেছি! বাগাভীও একই শব্দ ব্যবহার করেন। দুজনেই যোগ করেন, যে বন্ধু তাকে রবের পথ থেকে আটকে রেখেছিল, তার আনুগত্য করে কুফরের মধ্য দিয়ে সে নিজেকে ধ্বংস করেছে। সা'দী এক লাইনে চারটি শোকের শব্দ সাজান: তাআসসুফান, তাহাসসুরান, হুযনান, আসাফান। আফসোস, হাহাকার, দুঃখ আর বেদনা। ইবন কাসীরের ভাষায় সে হাত কামড়ায় হাসরাতান ওয়া আসাফান, হাহাকার আর দুঃখে।"
+          },
+          {
+            "en": "The same verb appears in 3:119, where those who say we believe when they meet the believers bite their fingertips at them in private, min al-ghayz, out of rage. There the bite is anger aimed at others. Here the commentators fetched read it as regret turned on oneself. Al-Baghawi also relays from 'Ata' a far more graphic picture of this biting. He gives no chain for it, and it is left aside here, since nothing in the verse needs it to be understood.",
+            "bn": "একই ক্রিয়া এসেছে ৩:১১৯ আয়াতেও। সেখানে যারা মুমিনদের সামনে বলে আমরা ঈমান এনেছি, তারা একান্তে তাদের উপর নিজেদের আঙুলের মাথা কামড়ায়, মিনাল গাইয, অর্থাৎ ক্রোধে। সেখানে কামড় অন্যের প্রতি রাগ। আর এখানে তাফসীরকারেরা একে পড়েন নিজের প্রতি অনুশোচনা হিসেবে। বাগাভী আতা থেকে এ কামড়ের আরও ভয়াবহ এক ছবি বর্ণনা করেন। এর কোনো সনদ তিনি দেননি, তাই এখানে তা বাদ রাখা হলো। আয়াতটি বোঝার জন্য এর কোনো প্রয়োজনও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Regret That No Longer Helps",
+          "bn": "যে আফসোস আর কাজে আসে না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names what makes this regret so heavy. On the Day of Resurrection, he writes, the man will regret at a point where regret will not benefit him, nadima haythu la yanfa'uhu an-nadam. The bite is real and the sorrow is real, but neither can now be turned into anything. To show that this holds for every wrongdoer, he sets beside the verse 33:66 to 33:68: on the Day their faces are turned about in the Fire, they will say, would that we had obeyed Allah and obeyed the Messenger.",
+            "bn": "এ আফসোস কেন এত ভারী, ইবন কাসীর তা ধরিয়ে দেন। তিনি লেখেন, কিয়ামতের দিন লোকটি অনুতপ্ত হবে এমন সময়ে, যখন অনুশোচনা আর তার কোনো উপকারে আসবে না: নাদিমা হাইসু লা ইয়ানফাউহুন নাদাম। কামড়টা সত্যি, দুঃখটাও সত্যি, কিন্তু কোনোটাকেই তখন আর কোনো কাজে লাগানো যায় না। কথাটা যে প্রত্যেক জালিমের বেলায় খাটে, তা দেখাতে তিনি আয়াতটির পাশে রাখেন ৩৩:৬৬ থেকে ৩৩:৬৮। যেদিন আগুনে তাদের মুখ উলটপালট করা হবে, তারা বলবে, হায়, আমরা যদি আল্লাহর আনুগত্য করতাম, রাসূলের আনুগত্য করতাম!"
+          },
+          {
+            "en": "The passage he cites goes on: our Lord, we obeyed our masters and our great ones, and they led us astray from the way; our Lord, give them double the punishment. The two passages share their words. Both open the wish with layta, would that; both look to the Messenger; and the way, as-sabil, that the man of 25:27 wishes he had taken is the way that 33:67 says the chiefs led them from. One is a man and his friend, the other a people and their leaders. Ibn Kathir cites it as a parallel, and nothing more is drawn from it here.",
+            "bn": "তাঁর উদ্ধৃত অংশটি এগিয়ে চলে: হে আমাদের রব, আমরা আমাদের নেতা আর বড়দের কথা মেনেছিলাম, তারাই আমাদের পথ থেকে সরিয়ে দিয়েছে। হে আমাদের রব, তাদের দ্বিগুণ শাস্তি দিন। দুই জায়গার শব্দ একই সুতোয় বাঁধা। দুটোই আক্ষেপ শুরু করে লাইতা দিয়ে, অর্থাৎ হায় যদি। দুটোরই দৃষ্টি রাসূলের দিকে। আর ২৫:২৭ আয়াতে যে আস-সাবীল, যে পথ না ধরার আফসোস, ৩৩:৬৭ আয়াতে সেই পথ থেকেই নেতারা তাদের সরিয়ে নিয়েছিল। একদিকে এক লোক আর তার বন্ধু, অন্যদিকে এক জাতি আর তার নেতারা। ইবন কাসীর একে সমান্তরাল উদাহরণ হিসেবেই আনেন, এখানেও এর বেশি কিছু টানা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya Laytani, Recited Two Ways",
+          "bn": "ইয়া লাইতানী, দুই রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "The wish itself is ya laytani ittakhadhtu, oh, would that I had taken. Al-Baghawi records how it is recited: Abu 'Amr reads ya laytaniya, giving the ya' of laytani a fatha, and the others read it with that ya' silent. The difference sits on a single letter, the ya' that means me, and the words of the wish are the same in both. Right after the wish comes the verb ittakhadhtu, I had taken, and that verb carries the whole passage. Al-Baghawi records both recitations without preferring either.",
+            "bn": "আক্ষেপের বাক্যটি হলো ইয়া লাইতানিত্তাখাযতু, হায়, যদি আমি ধরতাম। এর পাঠ নিয়ে বাগাভী জানান, আবু আমর পড়েন ইয়া লাইতানিয়া, লাইতানীর ইয়া অক্ষরে যবর দিয়ে। অন্যরা পড়েন সেই ইয়া অক্ষরটি সাকিন রেখে। পার্থক্য কেবল একটি অক্ষরে, যে ইয়া মানে আমি। আক্ষেপের শব্দগুলো দুই পাঠেই এক। আক্ষেপের ঠিক পরেই আসে ক্রিয়া ইত্তাখাযতু, আমি গ্রহণ করতাম। এই ক্রিয়াটিই গোটা অংশটাকে ধরে রাখে। বাগাভী দুটো পাঠই উল্লেখ করেন, কোনোটিকে অগ্রাধিকার দেন না।"
+          },
+          {
+            "en": "The same verb returns twice in the verses after it. In 25:28 the man says, would that I had not taken so-and-so as a close friend: lam attakhidh. In 25:30 the Messenger says his people have taken this Qur'an as a thing abandoned: ittakhadhu. A way taken, a friend taken, a Book taken as abandoned. At-Tabari, al-Qurtubi and al-Baghawi each set fi ad-dunya, in the world, inside the wish: would that I had taken, in the world, a way with the Messenger. The wish is spoken on the Day, but it looks back to the only place where a way could be taken.",
+            "bn": "পরের আয়াতগুলোতে একই ক্রিয়া আরও দুবার ফিরে আসে। ২৫:২৮ আয়াতে লোকটি বলে, হায়, অমুককে যদি অন্তরঙ্গ বন্ধু হিসেবে গ্রহণ না করতাম: লাম আত্তাখিয। ২৫:৩০ আয়াতে রাসূল বলেন, তাঁর জাতি এ কুরআনকে পরিত্যক্ত করে রেখেছিল: ইত্তাখাযূ। একটি পথ গ্রহণ, একজন বন্ধু গ্রহণ, আর একটি কিতাবকে পরিত্যক্ত বানিয়ে রাখা। তাবারী, কুরতুবী ও বাগাভী তিনজনই আক্ষেপের ভেতরে ফিদ দুনইয়া, অর্থাৎ দুনিয়ায়, কথাটি বসিয়ে দেন: হায়, দুনিয়ায় থাকতে যদি রাসূলের সঙ্গে একটা পথ ধরতাম! আক্ষেপ উচ্চারিত হয় সেই দিনে, কিন্তু তার দৃষ্টি পেছনে, সেই একমাত্র জায়গায়, যেখানে পথ ধরা যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Way Would Lead",
+          "bn": "পথটা কোথায় নিয়ে যেত"
+        },
+        "p": [
+          {
+            "en": "Sabil, a way: the commentators fill the word from different ends. At-Tabari calls it a road to rescue from Allah's punishment. Al-Qurtubi calls it a road to Paradise. Al-Muyassar spells the wish out: would that I had kept company with the Messenger of Allah, Muhammad ﷺ, and followed him in taking Islam as a road to Paradise. Al-Baghawi has: would that I had followed Muhammad ﷺ and taken with him a way to guidance. As-Sa'di defines the way by what it is made of: belief in him, affirming him and following him.",
+            "bn": "সাবীল, অর্থাৎ পথ। তাফসীরকারেরা শব্দটির অর্থ ভরে তোলেন ভিন্ন ভিন্ন প্রান্ত থেকে। তাবারীর মতে এটি আল্লাহর শাস্তি থেকে মুক্তির পথ। কুরতুবীর মতে জান্নাতের পথ। মুয়াসসার আক্ষেপটা খুলে বলে এভাবে: হায়, যদি আল্লাহর রাসূল মুহাম্মাদ ﷺ-এর সঙ্গী হতাম, ইসলামকে জান্নাতের পথ হিসেবে গ্রহণ করে তাঁর অনুসরণ করতাম! বাগাভীর ভাষায়: হায়, যদি মুহাম্মাদ ﷺ-এর অনুসরণ করতাম, তাঁর সঙ্গে হিদায়াতের পথ ধরতাম! সা'দী পথটির সংজ্ঞা দেন তার উপাদান দিয়ে: তাঁর উপর ঈমান, তাঁকে সত্য বলে মেনে নেওয়া আর তাঁর অনুসরণ।"
+          },
+          {
+            "en": "These are not rival readings. They describe one road from different points along it: its first steps in belief and following, its course in guidance, its end in rescue and the Garden. The small word ma'a, with, matters too. Al-Muyassar's kept company and al-Baghawi's taken with him both keep it: the wish is not for a road found alone, but for a road walked beside the Messenger. Ibn Kathir describes the other choice. The wrongdoer, he writes, parted from the Messenger's path and walked another road.",
+            "bn": "এগুলো পরস্পরবিরোধী ব্যাখ্যা নয়। একই পথকে দেখা হয়েছে তার ভিন্ন ভিন্ন জায়গা থেকে। শুরুটা ঈমান আর অনুসরণে, চলার পথ হিদায়াত, আর শেষে শাস্তি থেকে মুক্তি ও জান্নাত। ছোট্ট শব্দ মাআ, অর্থাৎ সঙ্গে, সেটিরও ওজন আছে। মুয়াসসারের 'সঙ্গী হতাম' আর বাগাভীর 'তাঁর সঙ্গে পথ ধরতাম', দুটোই শব্দটাকে ধরে রাখে। আক্ষেপটা একা খুঁজে পাওয়া কোনো পথের জন্য নয়, রাসূলের পাশে হাঁটা পথের জন্য। উল্টো বাছাইটার ছবি দেন ইবন কাসীর। তাঁর ভাষায়, জালিম রাসূলের পথ ছেড়ে অন্য এক পথে হেঁটেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking the Road Today",
+          "bn": "আজই পথে নামা"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a graded hadith to it. The meal story comes without a chain, and the hadith on companionship are discussed with 25:29. What the verse offers instead needs no chain: a man who had the message within reach, who took another road, and who understands the cost only when it can no longer be paid. Al-Muyassar, reading the three verses together, closes them with a warning against keeping company with a bad companion, since such a one may become the cause of his companion entering the Fire.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে মান নির্ধারিত কোনো হাদীস যুক্ত করেনি। ভোজের কাহিনির কোনো সনদ নেই। আর সঙ্গ নিয়ে হাদীসগুলোর আলোচনা ২৫:২৯ আয়াতের সঙ্গে। আয়াতটি যা দেয়, তার জন্য কোনো সনদ লাগে না: একজন মানুষ, বার্তা যার নাগালেই ছিল, অথচ সে অন্য পথ ধরেছিল। আর দামটা সে বুঝল তখন, যখন তা শোধ করার কোনো উপায় আর নেই। তিনটি আয়াত একসঙ্গে পড়ে মুয়াসসার শেষে খারাপ সঙ্গ থেকে সাবধান করে, কেননা এমন সঙ্গী তার সঙ্গীর জাহান্নামে যাওয়ার কারণ হয়ে উঠতে পারে।"
+          },
+          {
+            "en": "Heard today, the wish is still one that can be granted. The bite on that Day will change nothing; a step taken now changes the road. The step is often small: letting the Sunnah decide when it asks something of me, keeping company that leaves me nearer the Qur'an, starting the good I already know and keep postponing. Ibn Kathir's word was that regret on that Day will not benefit. Regret felt today still can, if it turns into a way taken with the Messenger ﷺ.",
+            "bn": "আজ শুনলে এ আক্ষেপ এখনো এমন এক ইচ্ছা, যা পূরণ হতে পারে। সেদিনের কামড় কিছুই বদলাবে না, কিন্তু আজকের একটি পদক্ষেপ পথটাই বদলে দেয়। পদক্ষেপটা প্রায়ই ছোট। সুন্নাহ যখন কিছু চায়, সিদ্ধান্তটা তাকেই নিতে দেওয়া। এমন সঙ্গ রাখা, যা আমাকে কুরআনের কাছে নিয়ে আসে। যে ভালো কাজ ঠিক বলে জানি অথচ পিছিয়েই চলেছি, সেটা শুরু করে দেওয়া। ইবন কাসীরের কথা ছিল, সেদিনের অনুশোচনা কোনো উপকারে আসবে না। আজকের অনুশোচনা এখনো আসতে পারে, যদি তা রাসূল ﷺ-এর সঙ্গে পথ ধরায় রূপ নেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "25:29": {
     "sections": [
       {
