@@ -49511,6 +49511,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything in the heavens and the earth glorifies Allah in its own way; know your own prayer and keep it, for Allah knows what every creature does.",
     "lessonBn": "আসমান ও যমীনের সবকিছু নিজের মতো করে আল্লাহর তাসবীহ পড়ে। আপনি নিজের সালাত চিনে নিন আর তা আঁকড়ে রাখুন, কারণ প্রত্যেক সৃষ্টি যা করে আল্লাহ তা জানেন।"
+  },
+  "24:33": {
+    "reflectionEn": "Three people stand inside this verse, and none of them holds the power over their own next step. A young man wants to marry and cannot afford it; he is told to keep chaste, and promised that Allah's bounty will reach him. A slave asks for a written path to his freedom; his owner is told to agree if he sees good in him, and then to give from wealth that was Allah's before it was his. A slave girl wants to stay chaste while her master profits from forcing her; the verse forbids it and turns its forgiveness towards her. Each depends on someone stronger. Where do I hold that kind of power, and what am I doing with it?",
+    "reflectionBn": "এ আয়াতের ভেতরে তিনজন মানুষ দাঁড়িয়ে আছে। নিজের পরের পদক্ষেপ কারও নিজের হাতে নেই। এক যুবক বিয়ে করতে চায়, কিন্তু সামর্থ্য নেই। তাকে বলা হলো সংযমী থাকতে, আর কথা দেওয়া হলো, আল্লাহর অনুগ্রহ তার কাছে পৌঁছাবে। এক দাস মুক্তির জন্য লিখিত চুক্তি চায়। মালিককে বলা হলো, তার মধ্যে কল্যাণ দেখলে রাজি হয়ে যাও, তারপর সেই সম্পদ থেকে তাকে দাও, যা তোমার হওয়ার আগে আল্লাহর ছিল। এক দাসী পবিত্র থাকতে চায়, আর তার মালিক তাকে জোর করে উপার্জন করতে চায়। আয়াত এটা নিষেধ করে, আর নিজের ক্ষমাকে ঘুরিয়ে দেয় সেই দাসীর দিকে। তিনজনই নির্ভর করে তার চেয়ে ক্ষমতাবান কারও উপর। এমন ক্ষমতা আমার হাতে কোথায় আছে, আর আমি তা দিয়ে কী করছি?",
+    "pointsEn": [
+      "If marriage is out of reach for me for now, what am I doing with the waiting: guarding it, or slowly wearing it down?",
+      "Is there someone whose way forward depends on my saying yes, and have I been slow to say it?",
+      "Do I treat what I own as mine alone, or as wealth Allah handed me so that some of it would pass on?",
+      "Have I ever profited, even at a distance, from pressure placed on someone weaker who wanted to do right?",
+      "When I see a person wronged by force, do I lay the blame where the verse lays it, on the one who forced them?"
+    ],
+    "pointsBn": [
+      "বিয়ে যদি এখন আমার নাগালের বাইরে থাকে, অপেক্ষার এ সময়টা নিয়ে আমি কী করছি? একে আগলে রাখছি, নাকি ধীরে ধীরে ক্ষয় করে ফেলছি?",
+      "এমন কেউ কি আছে, যার সামনে এগোনো আমার হ্যাঁ বলার উপর নির্ভর করে? আর সেই হ্যাঁ বলতে আমি কি দেরি করছি?",
+      "যা আমার মালিকানায় আছে, তা কি শুধু আমার বলে ধরি? নাকি ভাবি, আল্লাহ এ সম্পদ আমার হাতে দিয়েছেন যাতে এর কিছু অংশ অন্যের কাছে যায়?",
+      "দুর্বল কেউ সৎ থাকতে চাইছিল, আর তার উপর চাপ দেওয়া হয়েছে, দূর থেকে হলেও সেই চাপের লাভ কি কখনো আমার ঘরে এসেছে?",
+      "কাউকে জোর করে অন্যায়ে ঠেলে দেওয়া হলে আমি কি দোষটা সেখানে রাখি, যেখানে আয়াত রেখেছে, অর্থাৎ যে জোর করেছে তার উপর?"
+    ],
+    "lessonEn": "If you cannot yet marry, keep chaste and trust Allah's bounty; and where another's freedom or honour depends on you, help them towards it and never profit from their weakness.",
+    "lessonBn": "বিয়ের সামর্থ্য না থাকলে সংযমী থাকুন, আর আল্লাহর অনুগ্রহের উপর ভরসা রাখুন। কারও মুক্তি বা সম্মান যদি আপনার উপর নির্ভর করে, তাকে সেদিকে এগিয়ে দিন, তার দুর্বলতা থেকে কখনো লাভ তুলবেন না।"
   }
 };
 

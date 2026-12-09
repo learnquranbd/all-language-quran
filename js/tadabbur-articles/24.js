@@ -2383,6 +2383,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "For Those the Last Verse Missed",
+          "bn": "আগের আয়াত যাদের ছুঁতে পারেনি"
+        },
+        "p": [
+          {
+            "en": "The verse before, 24:32, commands and promises: marry off the unmarried among you, and the righteous among your male and female slaves; if they are poor, Allah will enrich them from His bounty. Then 24:33 turns to those that command cannot yet reach: people unable to marry, people not free to arrange their own lives, and slave women pushed by their masters towards the very indecency this surah opened by condemning.",
+            "bn": "ঠিক আগের আয়াত, ২৪:৩২, আদেশ দেয়, প্রতিশ্রুতিও দেয়। তোমাদের অবিবাহিতদের বিয়ে দাও, আর তোমাদের সৎ দাস-দাসীদেরও। তারা গরিব হলে আল্লাহ নিজ অনুগ্রহে তাদের অভাব দূর করবেন। এরপর ২৪:৩৩ ফেরে তাদের দিকে, যাদের কাছে ওই আদেশ এখনো পৌঁছায় না। কেউ বিয়েই করতে পারে না। কেউ নিজের জীবন নিজে সাজানোর মতো স্বাধীন নয়। আর কিছু দাসীকে তাদের মালিকেরা ঠেলে দিচ্ছিল সেই অশ্লীলতার দিকে, যার নিন্দা দিয়েই এ সূরা শুরু হয়েছে।"
+          },
+          {
+            "en": "So the verse holds three rulings at once. Let those who find no means to marry keep chaste. Grant a written contract of freedom to the slave who asks for it, if you see good in him, and help him pay it. Do not force your slave girls into prostitution for worldly gain. In each, someone depends on a person with more power, and the ruling tells the stronger party what it owes the weaker.",
+            "bn": "তাই আয়াতটি একসঙ্গে তিনটি বিধান দেয়। বিয়ের সামর্থ্য যাদের নেই, তারা সংযমী থাকুক। যে দাস মুক্তির লিখিত চুক্তি চায়, তার মধ্যে কল্যাণ দেখলে চুক্তি করো, আর সেই অর্থ শোধে তাকে সাহায্য করো। দুনিয়ার লাভের জন্য দাসীদের ব্যভিচারে বাধ্য করো না। প্রতিটিতেই কেউ নির্ভর করছে তার চেয়ে ক্ষমতাবান কারও উপর। আর প্রতিটি বিধান শক্তিমানকে বলে দেয়, দুর্বলের প্রতি তার দায় কী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Finding No Way to Marry",
+          "bn": "বিয়ের কোনো পথ না পেলে"
+        },
+        "p": [
+          {
+            "en": "Wa-l-yasta'fifi alladhina la yajiduna nikahan: and let those who find no marriage keep chaste, that is, work at chastity, as al-Qurtubi explains the verb. At-Tabari and al-Baghawi take them as those who lack the bridal gift and the upkeep. As-Sa'di reads wider: those unable to marry through their own poverty, their guardians' or masters' poverty, or a guardian's refusal they cannot overcome, since the narrower reading would leave out slaves and anyone whose marriage rests with a guardian. Al-Qurtubi likewise calls narrowing the command to the penniless weak.",
+            "bn": "ওয়ালইয়াসতা'ফিফিল্লাযীনা লা ইয়াজিদূনা নিকাহা: যারা বিয়ের সুযোগ পায় না, তারা যেন সংযম রক্ষা করে। কুরতুবী ক্রিয়াটির অর্থ বলেন, পবিত্র থাকার চেষ্টা করা, তার পেছনে খাটা। তাবারী আর বাগাভীর মতে এরা তারা, যাদের মোহর আর ভরণপোষণের সামর্থ্য নেই। সা'দী অর্থটা আরও প্রশস্ত করেন: যারা বিয়ে করতে অক্ষম, নিজের দারিদ্র্যে, অভিভাবক বা মালিকের দারিদ্র্যে, কিংবা অভিভাবক রাজি নন আর তাঁকে রাজি করানোর উপায় নেই বলে। কারণ সংকীর্ণ ব্যাখ্যায় দাস-দাসী আর যাদের বিয়ে অভিভাবকের হাতে, তারা বাদ পড়ে যায়। কুরতুবীও আদেশটিকে শুধু টাকাহীনদের মধ্যে আটকে রাখাকে দুর্বল বলেন।"
+          },
+          {
+            "en": "Hatta yughniyahumu llahu min fadlihi: until Allah enriches them from His bounty. As-Sa'di hears a promise to whoever keeps chaste, and a call to wait for relief so the present does not crush him. Al-Qurtubi lists the shapes it may take: the means to marry, a woman content with a small bridal gift, or the desire itself leaving him. Ma'arif al-Qur'an, citing Tafsir Mazhari, adds that the enrichment promised in 24:32 is for those who marry to guard their chastity; whoever lacks the means should wait patiently, helped by fasting often.",
+            "bn": "হাত্তা ইউগনিয়াহুমুল্লাহু মিন ফাদলিহ: যতক্ষণ না আল্লাহ নিজ অনুগ্রহে তাদের অভাবমুক্ত করেন। সা'দী এতে শোনেন সংযমী মানুষের জন্য প্রতিশ্রুতি, আর মুক্তির অপেক্ষায় থাকার ডাক, যাতে বর্তমান অবস্থা তাকে পিষে না ফেলে। কুরতুবী সেই সচ্ছলতার কয়েকটি রূপ বলেন: বিয়ের খরচ জুটে যাওয়া, অল্প মোহরে রাজি কোনো নারী পাওয়া, কিংবা কামনাটাই চলে যাওয়া। মাআরিফুল কুরআন তাফসীরে মাযহারীর বরাতে যোগ করে, ২৪:৩২ আয়াতে সচ্ছলতার যে প্রতিশ্রুতি, তা তাদের জন্য, যারা পবিত্রতা রক্ষার জন্য বিয়ে করে। যার সামর্থ্য নেই, সে ধৈর্য ধরে অপেক্ষা করবে, আর বেশি বেশি রোজা রাখবে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di bring the hadith behind that advice. Al-Bukhari records from 'Abdullah ibn Mas'ud (RA) that they were young and had no wealth when the Prophet ﷺ told them: \"O young people! Whoever among you can marry, should marry, because it helps him lower his gaze and guard his modesty (i.e. his private parts from committing illegal sexual intercourse etc.), and whoever is not able to marry, should fast, as fasting diminishes his sexual power.\" Ibn Kathir also relays 'Ikrima's counsel for a man with desire and no wife: to look into the dominion of the heavens and the earth until Allah enriches him.",
+            "bn": "ইবন কাসীর আর সা'দী এ পরামর্শের পেছনের হাদীসটি আনেন। বুখারী আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে বর্ণনা করেন, তাঁরা তখন যুবক, হাতে কোনো সম্পদ নেই, আর নবী ﷺ তাঁদের বললেন: \"হে যুবকেরা! তোমাদের মধ্যে যে বিয়ের সামর্থ্য রাখে, সে যেন বিয়ে করে। কারণ এটা দৃষ্টিকে নিচু রাখতে আর লজ্জাস্থান রক্ষা করতে সাহায্য করে। আর যে বিয়ে করতে পারে না, সে যেন রোজা রাখে, কারণ রোজা তার কামনাকে দমিয়ে রাখে।\" ইবন কাসীর ইকরিমার একটি পরামর্শও আনেন, সেই পুরুষের জন্য যার মনে কামনা জাগে অথচ স্ত্রী নেই: সে আসমান ও জমিনের রাজত্বের দিকে তাকিয়ে চিন্তা করুক, যতক্ষণ না আল্লাহ তাকে সচ্ছল করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Buying Back One's Own Self",
+          "bn": "নিজেকে নিজে কিনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Slavery here is a historical institution, and the verse speaks into it as it stood; nothing below is a programme for present-day politics. Kitaba, al-Baghawi explains, is a contract in which the owner tells his slave: I contract you for a named sum in fixed instalments, and when you have paid it you are free. As-Sa'di sees two goods in it: freedom for the slave, and a fair return for the owner, since a slave working towards release may earn more than he would in bondage. Ma'arif al-Qur'an calls its essence the opening of the doors of freedom.",
+            "bn": "দাসপ্রথা এখানে একটি ঐতিহাসিক প্রতিষ্ঠান, আর আয়াতটি কথা বলছে সেই সময়ের বাস্তবতার ভেতরে। নিচের কোনো কথাই আজকের রাজনীতির কর্মসূচি নয়। বাগাভী কিতাবা বুঝিয়ে দেন: মালিক তার দাসকে বলে, এত পরিমাণ অর্থে, নির্দিষ্ট কিস্তিতে, আমি তোমার সঙ্গে চুক্তি করলাম, শোধ হলে তুমি মুক্ত। সা'দী এতে দুটি কল্যাণ দেখেন। দাস পায় মুক্তি, মালিক পায় ন্যায্য বিনিময়। কারণ মুক্তির আশায় খাটা দাস দাসত্বে থাকার চেয়ে বেশি উপার্জন করতে পারে। মাআরিফুল কুরআনের ভাষায়, এর মূল কথা মুক্তির দরজা খুলে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Must the Owner Say Yes?",
+          "bn": "মালিককে কি রাজি হতেই হবে"
+        },
+        "p": [
+          {
+            "en": "Fa-katibuhum: then contract with them. Is this a duty when the slave asks, or a recommendation? Ibn Kathir sets out both sides. For obligation: 'Ata' was asked whether he must contract a slave he knew had money, and said, I see it as nothing but obligatory. Al-Bukhari mentions without a full chain, as Ibn Kathir notes, that Sirin asked Anas (RA) for a contract and was refused; 'Umar (RA) told Anas to grant it, struck him with his whip when he refused, and recited the verse.",
+            "bn": "ফাকাতিবূহুম: তবে তাদের সঙ্গে চুক্তি করো। দাস চাইলে এটা কি মালিকের উপর ফরজ, নাকি কেবল উত্তম? ইবন কাসীর দুই পক্ষই তুলে ধরেন। ফরজের পক্ষে: আতাকে জিজ্ঞেস করা হয়েছিল, যে দাসের কাছে টাকা আছে বলে জানি, তার সঙ্গে চুক্তি করা কি আমার উপর ওয়াজিব? তিনি বলেন, আমি তো একে ওয়াজিব ছাড়া আর কিছু দেখি না। ইবন কাসীর জানান, বুখারী পূর্ণ সনদ ছাড়া উল্লেখ করেছেন: সীরীন আনাস (রাঃ)-এর কাছে চুক্তি চাইলেন, তিনি রাজি হলেন না। উমর (রাঃ) আনাসকে চুক্তি করতে বললেন। তিনি অস্বীকার করলে উমর তাঁকে চাবুক দিয়ে মারলেন আর আয়াতটি তিলাওয়াত করলেন।"
+          },
+          {
+            "en": "Anas then wrote the contract. Ibn Kathir adds that at-Tabari has 'Umar's words, you shall certainly contract him, with a chain he calls sahih. Ad-Dahhak called the command a firm resolve, which Ibn Kathir notes was ash-Shafi'i's earlier view. At-Tabari himself chooses obligation: the command's plain form is a command, and Allah's command binds unless the Book or the sunnah shows it to be a recommendation. Al-Qurtubi lists 'Ikrima, Masruq, 'Amr ibn Dinar and others on this side.",
+            "bn": "এরপর আনাস চুক্তি লিখে দেন। ইবন কাসীর আরও জানান, তাবারীর কাছে উমরের কথাটি আছে, 'তুমি অবশ্যই তার সঙ্গে চুক্তি করবে', আর এর সনদকে তিনি সহীহ বলেন। দাহহাক এ আদেশকে বলেছেন দৃঢ় নির্দেশ। ইবন কাসীরের ভাষ্যে এটাই ছিল শাফিঈর পুরনো মত। তাবারী নিজেও ফরজের মতটি বেছে নেন। তাঁর যুক্তি, আয়াতের বাহ্যিক রূপ আদেশের, আর আল্লাহর আদেশ মানা বাধ্যতামূলক, যতক্ষণ না কিতাব বা সুন্নাহ দেখায় যে এটা কেবল উৎসাহ। কুরতুবী এ পক্ষে ইকরিমা, মাসরূক, আমর ইবন দীনার প্রমুখের নাম দেন।"
+          },
+          {
+            "en": "On the other side, Ibn Kathir says many scholars took it as guidance and recommendation, leaving the owner free. Ash-Sha'bi said: if he wishes he contracts him, and if not, not. Malik said he had never heard of any imam forcing a man to contract his slave; it is a permission from Allah to people, not a duty. Ath-Thawri and Abu Hanifa held the same, and ash-Shafi'i in his later view. Al-Qurtubi argues that the command hangs on the owner knowing good in the slave, an inward matter left to the owner's own word. The disagreement stands.",
+            "bn": "অন্য পক্ষে ইবন কাসীর বলেন, অনেক আলেম একে পথনির্দেশ ও উৎসাহ হিসেবে নিয়েছেন। তাঁদের মতে মালিক স্বাধীন। শা'বী বলেন, চাইলে চুক্তি করবে, না চাইলে করবে না। মালিক বলেন, কোনো ইমাম কাউকে তার দাসের সঙ্গে চুক্তি করতে বাধ্য করেছেন, এমন কথা তিনি কখনো শোনেননি। এটা আল্লাহর পক্ষ থেকে মানুষকে দেওয়া অনুমতি, ফরজ নয়। সাওরী আর আবু হানীফার মতও এটাই, আর শাফিঈর পরের মতও। কুরতুবীর যুক্তি, আদেশটি ঝুলে আছে মালিকের এই জানার উপর যে দাসের মধ্যে কল্যাণ আছে। এটা ভেতরের ব্যাপার, তাই মালিকের কথাই সেখানে ধরা হবে। মতভেদটা এভাবেই রয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good That Lives Within Him",
+          "bn": "যে কল্যাণ তার ভেতরে থাকে"
+        },
+        "p": [
+          {
+            "en": "In 'alimtum fihim khayran: if you know good in them. Ibn Kathir gathers the readings: some said trustworthiness, some truthfulness, some wealth, some a means of livelihood and earning. At-Tabari weighs them and chooses a strength to work and earn, faithfulness to what the slave has bound himself to, and truthful speech. He sets wealth aside with a point of grammar. The verse says fihim, in them, and wealth is not in a slave; at most it is with him or his.",
+            "bn": "ইন আলিমতুম ফীহিম খাইরা: যদি তোমরা তাদের মধ্যে কল্যাণ দেখতে পাও। ইবন কাসীর ব্যাখ্যাগুলো একসঙ্গে আনেন। কেউ বলেছেন আমানতদারি, কেউ সত্যবাদিতা, কেউ সম্পদ, কেউ জীবিকার উপায় ও উপার্জনের সামর্থ্য। তাবারী এগুলো মেপে দেখে বেছে নেন তিনটি গুণ: খেটে উপার্জনের শক্তি, নিজের উপর যে দায় নিয়েছে তা পূরণ করা, আর কথায় সত্যবাদিতা। সম্পদের ব্যাখ্যা তিনি সরিয়ে রাখেন ব্যাকরণের যুক্তিতে। আয়াত বলছে ফীহিম, তাদের মধ্যে। সম্পদ দাসের ভেতরে থাকে না, বড়জোর তার কাছে থাকে বা তার মালিকানায় থাকে।"
+          },
+          {
+            "en": "As-Sa'di reads khayr as the ability to earn together with soundness in religion. He then draws out the verse's other side: an owner is not commanded to begin a contract the slave never asked for, and if he knows the opposite of good, that the man has no way to earn and would become a burden on people, or would use his freedom for corruption, he is not commanded to contract him and is even told not to.",
+            "bn": "সা'দী খাইর বলতে বোঝেন উপার্জনের সামর্থ্য আর দ্বীনের সঠিকতা, দুটো একসঙ্গে। তারপর তিনি আয়াতের উল্টো দিকটাও বের করে আনেন। দাস নিজে না চাইলে মালিককে আগ বাড়িয়ে চুক্তি করতে বলা হয়নি। আর মালিক যদি কল্যাণের উল্টোটা জানে, যেমন লোকটির উপার্জনের কোনো পথ নেই, মুক্ত হলে সে মানুষের উপর বোঝা হবে, কিংবা স্বাধীনতা পেয়ে ফাসাদে জড়াবে, তবে তাকে চুক্তির আদেশ দেওয়া হয়নি, বরং নিষেধই করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth That Was His First",
+          "bn": "যে সম্পদ আগে তাঁরই ছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-atuhum min mali llahi alladhi atakum: and give them from the wealth of Allah which He has given you. Ibn Kathir reports three answers. The owner should reduce part of the contract: so Ibn 'Abbas through 'Ali ibn Abi Talha, and Mujahid and 'Ata', with amounts given as a quarter, a third or a half. Or it is the share Allah set for them in zakat: so al-Hasan, Zayd ibn Aslam and his son 'Abd ar-Rahman, and Muqatil ibn Hayyan, a view at-Tabari chooses.",
+            "bn": "ওয়া আতূহুম মিম মালিল্লাহিল্লাযী আতাকুম: আর আল্লাহ তোমাদের যে সম্পদ দিয়েছেন, তা থেকে তাদের দাও। ইবন কাসীর তিনটি উত্তর আনেন। এক, মালিক চুক্তির অর্থ থেকে কিছু কমিয়ে দেবে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ), আর মুজাহিদ ও আতা এ মতের। পরিমাণ নিয়ে কেউ বলেছেন এক-চতুর্থাংশ, কেউ এক-তৃতীয়াংশ, কেউ অর্ধেক। দুই, এ হলো যাকাতে আল্লাহর নির্ধারিত তাদের অংশ। এ মত হাসান, যায়দ ইবন আসলাম ও তাঁর ছেলে আবদুর রহমান, আর মুকাতিল ইবন হাইয়ানের। তাবারী এ মতটিই বেছে নেন।"
+          },
+          {
+            "en": "His reason: the command binds, and no one has a binding claim on another Muslim's wealth except what Allah set for the zakat recipients, among whom are those in bondage, fi r-riqab, in 9:60. The third answer is that everyone is urged to help: so an-Nakha'i and Qatadah; Ibn 'Abbas said Allah commanded the believers to help in freeing slaves. Ibn Kathir calls the first view the best known. As-Sa'di keeps the reduction, the help of others and the zakat share together.",
+            "bn": "তাবারীর যুক্তি, আদেশটি বাধ্যতামূলক। আর এক মুসলিমের সম্পদে অন্যের বাধ্যতামূলক হক নেই, শুধু যাকাতের হকদারদের জন্য আল্লাহ যা নির্ধারণ করেছেন তা ছাড়া। ৯:৬০ আয়াতে সেই হকদারদের মধ্যে আছে ফির রিকাব, অর্থাৎ যারা দাসত্বে আবদ্ধ। তিন, সবাইকে সাহায্যে উৎসাহ দেওয়া হয়েছে। নাখঈ ও কাতাদার মত এটাই। ইবন আব্বাস (রাঃ) বলেন, আল্লাহ মু'মিনদের আদেশ দিয়েছেন দাসমুক্তিতে সাহায্য করতে। ইবন কাসীর প্রথম মতটিকে সবচেয়ে প্রসিদ্ধ বলেন। সা'দী মালিকের ছাড় দেওয়া, অন্যদের সাহায্য আর যাকাতের অংশ, তিনটিকেই একসঙ্গে রাখেন।"
+          },
+          {
+            "en": "The Companions' practice shows the spirit. Ibn Kathir relays that 'Umar (RA) handed his contracted slave Abu Umayya back his first instalment to put towards his contract, saying he feared he would not live to the last; 'Ikrima called it the first instalment paid in Islam. Ibn 'Umar (RA) reduced only at the end, fearing the slave might fail and his gift return to him. At-Tabari relays from 'Ali (RA) a quarter of the contract; a version raising it to the Prophet ﷺ Ibn Kathir calls gharib, its raising munkar.",
+            "bn": "সাহাবীদের আমলে এর প্রাণটা বোঝা যায়। ইবন কাসীর বর্ণনা করেন, উমর (রাঃ)-এর সঙ্গে চুক্তিবদ্ধ দাস আবু উমাইয়া প্রথম কিস্তি নিয়ে এলে তিনি তা ফিরিয়ে দেন, যাতে সে তা নিজের চুক্তি শোধে লাগায়। তাঁর কথা, শেষ কিস্তি পর্যন্ত বেঁচে থাকব কি না, সে ভয় আমার আছে। ইকরিমা বলেন, এটাই ইসলামে আদায় হওয়া প্রথম কিস্তি। ইবন উমর (রাঃ) ছাড় দিতেন শুধু শেষে, এই ভয়ে যে দাস শোধ করতে না পারলে তাঁর দান আবার তাঁর কাছেই ফিরে আসবে। তাবারী আলী (রাঃ) থেকে চুক্তির এক-চতুর্থাংশের কথা আনেন। কথাটিকে নবী ﷺ পর্যন্ত পৌঁছানো এক বর্ণনাকে ইবন কাসীর গরীব বলেন, আর নবীর দিকে তা সম্পৃক্ত করাকে মুনকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Women Who Complained",
+          "bn": "দুই দাসীর নালিশ"
+        },
+        "p": [
+          {
+            "en": "The third ruling ends a Jahiliyya custom: Ibn Kathir explains that an owner would send his slave woman out to commit zina and take a levy from her, and Islam forbade it. Muslim records in his Sahih from Jabir: \"A slave girl of 'Abdullah ibn Ubayy ibn Salul called Musayka, and another called Umayma: he used to compel the two of them to zina. They complained of it to the Prophet ﷺ, and Allah sent down: 'And do not compel your slave girls to prostitution' up to His words 'Forgiving, Merciful.'\" (our translation)",
+            "bn": "তৃতীয় বিধানটি একটি প্রথার জবাব। ইবন কাসীর ব্যাখ্যা করেন, জাহিলী যুগে কারও দাসী থাকলে সে তাকে ব্যভিচারে পাঠাত আর তার কাছ থেকে নির্দিষ্ট কর আদায় করত। ইসলাম এসে তা নিষেধ করল। মুসলিম তাঁর সহীহ গ্রন্থে জাবির (রাঃ) থেকে বর্ণনা করেন: \"আবদুল্লাহ ইবন উবাই ইবন সালূলের এক দাসীর নাম মুসাইকা, আরেকজনের নাম উমাইমা। সে তাদের দুজনকে ব্যভিচারে বাধ্য করত। তারা নবী ﷺ-এর কাছে এ নিয়ে নালিশ করল। তখন আল্লাহ নাযিল করলেন: 'তোমাদের দাসীদের ব্যভিচারে বাধ্য করো না' থেকে 'ক্ষমাশীল, পরম দয়ালু' পর্যন্ত।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Muslim's report is not the only account of the occasion. Az-Zuhri, as-Suddi and Muqatil ibn Hayyan give other versions, with a woman named Mu'adha and differing details; they are mentioned here, not retold. Al-Qurtubi says the verse came down about this man and the hypocrites who did as he did. It licenses nothing against any living person or community.",
+            "bn": "আয়াতের উপলক্ষ নিয়ে মুসলিমের বর্ণনাই একমাত্র বিবরণ নয়। যুহরী, সুদ্দী আর মুকাতিল ইবন হাইয়ান অন্য বিবরণ দেন, তাতে মুআযা নামের এক দাসীর কথা আছে, খুঁটিনাটিও ভিন্ন। এখানে সেগুলো শুধু উল্লেখ করা হলো, বিস্তারিত বলা হলো না। কুরতুবী বলেন, আয়াতটি নেমেছে এই লোক আর তার মতো কাজ করা মুনাফিকদের ব্যাপারে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Desire Chastity",
+          "bn": "তারা যদি পবিত্র থাকতে চায়"
+        },
+        "p": [
+          {
+            "en": "In aradna tahassunan: if they desire chastity. Does the condition mean compulsion is allowed when a woman does not want chastity? Every commentator here says no, though they explain it differently. Ibn Kathir: the phrase follows what usually happened, so no contrary meaning is drawn from it. Al-Qurtubi, following Ibn al-'Arabi, and as-Sa'di: compulsion is only conceivable when she wants to stay chaste; if she wants zina there is no compulsion, and as-Sa'di adds that her master is then bound to stop her.",
+            "bn": "ইন আরাদনা তাহাসসুনা: যদি তারা পবিত্র থাকতে চায়। তাহলে কি দাসী পবিত্রতা না চাইলে জোর করা বৈধ? এখানকার প্রত্যেক তাফসীরকার বলেন, না, তবে ব্যাখ্যা দেন ভিন্ন ভিন্ন। ইবন কাসীরের মতে শর্তটি এসেছে সাধারণত যা ঘটত সেই অবস্থা ধরে, তাই এর উল্টো অর্থ টানা যাবে না। কুরতুবী, ইবনুল আরাবীর অনুসরণে, আর সা'দী বলেন: বাধ্য করার কথা ভাবাই যায় শুধু তখন, যখন সে পবিত্র থাকতে চায়। সে নিজেই ব্যভিচার চাইলে সেখানে জোরের প্রশ্ন ওঠে না। সা'দী যোগ করেন, তখন তাকে থামানো মালিকের উপর ফরজ।"
+          },
+          {
+            "en": "Az-Zajjaj and al-Husayn ibn al-Fadl, al-Qurtubi reports, moved the clause back to the command of 24:32 to marry off the unmarried, a view he counts as weak. Ma'arif al-Qur'an notes the consensus that compulsion is barred whether or not the woman voices that wish. Then li-tabtaghu 'arada l-hayati d-dunya: to seek the passing goods of this life. Ibn Kathir names them as her earnings, her bridal payments and her children, and adds the Prophet's ﷺ word, in Muslim from Rafi' ibn Khadij: \"The price of a dog is evil, the earning of a prostitute is evil and the earning of a cupper is evil.\"",
+            "bn": "কুরতুবী জানান, যাজ্জাজ আর হুসাইন ইবনুল ফাদল এ অংশটিকে ফিরিয়ে নিয়ে গেছেন ২৪:৩২ আয়াতে অবিবাহিতদের বিয়ে দেওয়ার আদেশের সঙ্গে। কুরতুবী এ মতকে দুর্বল গণ্য করেন। মাআরিফুল কুরআন উম্মাহর ঐকমত্যের কথা বলে: দাসী সে ইচ্ছা প্রকাশ করুক বা না করুক, জোর করা নিষিদ্ধ। তারপর লিতাবতাগূ আরাদাল হায়াতিদ দুনইয়া: দুনিয়ার ক্ষণিকের সামগ্রী পাওয়ার জন্য। ইবন কাসীর এর অর্থ বলেন তাদের উপার্জন, তাদের বিনিময়ের অর্থ আর তাদের সন্তান। সঙ্গে আনেন নবী ﷺ-এর কথা, মুসলিমে রাফি' ইবন খাদীজ (রাঃ) থেকে: \"কুকুরের মূল্য নিকৃষ্ট, ব্যভিচারিণীর উপার্জন নিকৃষ্ট, আর শিঙা লাগানো লোকের উপার্জন নিকৃষ্ট।\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Facing the Forced",
+          "bn": "জোরের শিকারের দিকে রহমত"
+        },
+        "p": [
+          {
+            "en": "Wa-man yukrihhunna fa-inna llaha min ba'di ikrahihinna ghafurun rahim: and whoever compels them, then after their compulsion Allah is Forgiving, Merciful. To whom? Ibn Kathir and at-Tabari answer: to the women, and the sin lies on whoever forced them. So said Ibn 'Abbas, Mujahid, Qatadah, az-Zuhri and Zayd ibn Aslam, and al-Hasan would say, to them, by Allah, to them, by Allah. Al-Muyassar says the same.",
+            "bn": "ওয়া মাই ইউকরিহহুন্না ফাইন্নাল্লাহা মিম বা'দি ইকরাহিহিন্না গাফূরুর রাহীম: আর যে তাদের বাধ্য করে, তবে বাধ্য করার পর আল্লাহ ক্ষমাশীল, পরম দয়ালু। কার প্রতি? ইবন কাসীর আর তাবারীর উত্তর, ওই নারীদের প্রতি, আর গুনাহ তার ঘাড়ে, যে তাদের বাধ্য করেছে। এ কথা ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা, যুহরী আর যায়দ ইবন আসলামের। হাসান বলতেন, তাদের প্রতি, আল্লাহর কসম, তাদের প্রতি, আল্লাহর কসম। মুয়াসসারও একই কথা বলে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, from Mazhari, agrees: the woman forced is pardoned, and the sin passes to whoever forced her. As-Sa'di hears in the ending an invitation to the forcer too: let him repent and leave what angers Allah, and Allah will forgive him. And he shames that master gently: it does not befit you that your slave women should be more chaste than you, while you do this to them for a passing trifle.",
+            "bn": "মাআরিফুল কুরআন মাযহারীর বরাতে একমত: জোরের শিকার দাসী ক্ষমা পায়, আর গুনাহ চলে যায় যে জোর করেছে তার ঘাড়ে। সা'দী আয়াতের শেষাংশে যে জোর করেছে তার জন্যও আহ্বান শোনেন: সে তওবা করুক, আল্লাহ যাতে অসন্তুষ্ট হন তা ছেড়ে দিক, তবে আল্লাহ তাকেও ক্ষমা করবেন। ওই মালিককে তিনি নরম ভাষায় লজ্জাও দেন: তোমার দাসীরা তোমার চেয়ে বেশি পবিত্র থাকবে, আর তুমি দুনিয়ার ক্ষণিকের সামান্য লাভের জন্য তাদের সঙ্গে এমন করবে, এ তোমাকে মানায় না।"
+          },
+          {
+            "en": "The verse describes what it describes: people without the means to marry, slaves seeking their freedom, slave women forced by a master, and a single hypocrite. It licenses nothing against any poor person, any woman, or any living community. What it leaves the reader is narrower and harder: wherever someone's chastity, freedom or honour waits on your choice, you are the one the verse is speaking to. The verse after it, 24:34, calls these clear signs and an admonition for the God-fearing.",
+            "bn": "আয়াতটি যা বর্ণনা করে, ঠিক তাই বর্ণনা করে: বিয়ের সামর্থ্যহীন মানুষ, মুক্তি চাওয়া দাস, মালিকের জোরের শিকার দাসী, আর একজন মুনাফিক। কোনো গরিব মানুষ, কোনো নারী বা কোনো জীবিত সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুর অনুমতি দেয় না। পাঠকের জন্য যা থাকে, তা আরও সরু আর আরও কঠিন। কারও পবিত্রতা, মুক্তি বা সম্মান যেখানে আপনার সিদ্ধান্তের অপেক্ষায়, সেখানে আয়াত আপনাকেই সম্বোধন করছে। পরের আয়াত, ২৪:৩৪, এগুলোকে বলে সুস্পষ্ট নিদর্শন আর মুত্তাকীদের জন্য উপদেশ।"
+          }
+        ]
+      }
+    ]
+  },
   "24:35": {
     "sections": [
       {
