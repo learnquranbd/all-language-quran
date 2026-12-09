@@ -49091,6 +49091,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Death is not the last step of your story. You will be raised and repaid for what you did, so live today as someone who will be asked.",
     "lessonBn": "মৃত্যু আপনার কাহিনির শেষ ধাপ নয়। আপনাকে আবার ওঠানো হবে আর যা করেছেন তার প্রতিদান দেওয়া হবে। তাই আজকের দিনটা কাটান এমন মানুষের মতো, যাকে জিজ্ঞেস করা হবে।"
+  },
+  "23:29": {
+    "reflectionEn": "Nuh has already been taught words of praise for his rescue. Now he is given a second sentence, for the moment of being set down: My Lord, set me down at a blessed landing, and You are the best of those who set others down. He does not ask for rich soil or a strong roof. He asks that the arrival itself be blessed, and he names Allah as the host who receives him. A life is a string of arrivals: a new house, a new city, a new job, a hospital ward, the first morning after a loss. I usually walk in wondering what I will find there. How often do I walk in asking who is receiving me?",
+    "reflectionBn": "নূহ (আঃ)-কে উদ্ধারের জন্য প্রশংসার কথা আগেই শেখানো হয়েছে। এবার তাঁকে দেওয়া হলো দ্বিতীয় একটি বাক্য, নামিয়ে দেওয়ার মুহূর্তের জন্য: হে আমার রব, আমাকে বরকতময়ভাবে নামিয়ে দাও, আর তুমিই সবচেয়ে ভালো নামিয়ে দেনেওয়ালা। তিনি উর্বর মাটি চাননি, মজবুত ছাদও চাননি। চেয়েছেন, পৌঁছানোটাই যেন বরকতময় হয়। আর যিনি তাঁকে গ্রহণ করবেন, সেই আতিথ্যদাতা হিসেবে আল্লাহর নাম নিয়েছেন। জীবন মানেই একের পর এক পৌঁছানো: নতুন বাসা, নতুন শহর, নতুন চাকরি, হাসপাতালের ওয়ার্ড, বড় কোনো ক্ষতির পরের প্রথম সকাল। আমি সাধারণত ঢুকি এই ভাবনা নিয়ে যে ভেতরে কী পাব। কতবার ঢুকি এই প্রশ্ন নিয়ে যে আমাকে গ্রহণ করছেন কে?",
+    "pointsEn": [
+      "What arrival is ahead of me this month, and have I asked Allah to bless it before I started asking things of it?",
+      "When I settle somewhere new, do I see Allah as the One who set me there, or only the landlord, employer or agent who arranged it?",
+      "Which landing in my life felt like a loss at the time and later turned out to hold the blessing?",
+      "Do my prayers end by naming who Allah is, or only by repeating what I want?",
+      "Whom have I received lately, and was I the kind of host who made their arrival easier?"
+    ],
+    "pointsBn": [
+      "এ মাসে কোথায় আমার পৌঁছানোর কথা? সেখানকার কাছে কিছু চাওয়ার আগে আমি কি আল্লাহর কাছে চেয়েছি, যেন পৌঁছানোটা বরকতময় হয়?",
+      "নতুন কোথাও থিতু হলে আমি কি দেখি যে আল্লাহই আমাকে সেখানে নামিয়েছেন, নাকি শুধু বাড়িওয়ালা, মালিক বা দালালকেই দেখি, যারা ব্যবস্থাটা করেছে?",
+      "জীবনের কোন অবতরণকে তখন ক্ষতি মনে হয়েছিল, অথচ পরে দেখা গেল বরকত সেখানেই ছিল?",
+      "আমার দোয়া কি শেষ হয় আল্লাহ কে, তা উচ্চারণ করে, নাকি শুধু নিজের চাওয়াটা আবার বলে?",
+      "সম্প্রতি কাকে আমি গ্রহণ করেছি? আমি কি এমন আতিথ্যদাতা ছিলাম, যাতে তার পৌঁছানোটা সহজ হয়েছে?"
+    ],
+    "lessonEn": "Before asking anything of the place where Allah sets you down, ask Him to bless the arrival itself, and trust Him as the best of hosts.",
+    "lessonBn": "আল্লাহ যেখানে আপনাকে নামাবেন, সেখানকার কাছে কিছু চাওয়ার আগে তাঁর কাছে চান, পৌঁছানোটাই যেন বরকতময় হয়। আর সর্বোত্তম আশ্রয়দাতা হিসেবে তাঁর উপর ভরসা রাখুন।"
   }
 };
 

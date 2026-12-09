@@ -2095,6 +2095,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Sentence for Nuh",
+          "bn": "নূহ (আঃ)-কে শেখানো দ্বিতীয় বাক্য"
+        },
+        "p": [
+          {
+            "en": "Wa qul rabbi anzilni munzalan mubarakan wa anta khayru al-munzilin: and say, My Lord, set me down at a blessed landing, and You are the best of those who set down. The verse opens with wa, and, and with the same command, qul, say, that 23:28 used. There Nuh (AS) was taught a sentence of praise for the moment he and those with him were settled on the ship. Here he is taught a second sentence, and this one is a request.",
+            "bn": "ওয়া কুল রব্বি আনযিলনী মুনযালান মুবারাকান ওয়া আনতা খাইরুল মুনযিলীন: আর বলো, হে আমার রব, আমাকে বরকতময়ভাবে নামিয়ে দাও, আর তুমিই সর্বোত্তম নামিয়ে দেনেওয়ালা। আয়াতের শুরু 'ওয়া' (আর) দিয়ে, সঙ্গে সেই একই আদেশ 'কুল' (বলো), যা ২৩:২৮ আয়াতেও এসেছে। সেখানে নূহ (আঃ)-কে শেখানো হয়েছিল প্রশংসার একটি বাক্য, যখন তিনি আর তাঁর সঙ্গীরা নৌকায় স্থির হয়ে বসবেন সেই মুহূর্তের জন্য। এখানে শেখানো হচ্ছে দ্বিতীয় বাক্য, আর এটি একটি প্রার্থনা।"
+          },
+          {
+            "en": "At-Tabari fills in the scene in his paraphrase: say, when Allah has kept you safe and brought you out of the ship and you have come down from it, My Lord, set me down at a blessed landing place on the earth. He then reports that the people of interpretation said the same. In Arabic the verse runs to eight words. It asks for one thing, and it closes on a statement about the One who is being asked.",
+            "bn": "তাবারী তাঁর ব্যাখ্যায় দৃশ্যটা ভরিয়ে দেন: আল্লাহ যখন তোমাকে নিরাপদ রাখবেন, নৌকা থেকে বের করে আনবেন আর তুমি তা থেকে নেমে আসবে, তখন বলো, হে আমার রব, আমাকে জমিনের এক বরকতময় অবতরণস্থলে নামিয়ে দাও। তারপর তিনি জানান, তাফসীরকারেরাও এমনটাই বলেছেন। আরবিতে আয়াতটি মাত্র আটটি শব্দের। চাওয়া একটাই, আর শেষ হয় যাঁর কাছে চাওয়া হচ্ছে, তাঁর সম্পর্কে একটি কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Root Turned Three Ways",
+          "bn": "এক ধাতুর তিন রূপ"
+        },
+        "p": [
+          {
+            "en": "Three of those eight words grow from one root, n-z-l, the root of coming down. Al-Qurtubi, citing the lexicographer al-Jawhari, glosses nuzul as hulul, settling in a place. Anzilni is the request: set me down, let me alight. Munzalan is what is asked for, the landing itself or, on one reading discussed below, the place of landing. Al-munzilin names those who set others down, and Allah is called the best of them. Request, object, praise: the one root turns through three forms and comes back to the Lord who is asked.",
+            "bn": "এই আটটি শব্দের তিনটিই এসেছে একই ধাতু ন-য-ল থেকে, যার মূল অর্থ নেমে আসা। কুরতুবী অভিধানবিদ জাওহারীর বরাতে নুযূলের অর্থ বলেন 'হুলূল', অর্থাৎ কোথাও গিয়ে অবস্থান নেওয়া। 'আনযিলনী' হলো আবেদন: আমাকে নামিয়ে দাও, আমাকে থামাও। 'মুনযাল' হলো যা চাওয়া হচ্ছে: নামাটা নিজেই, অথবা নিচে আলোচিত এক কিরাআত অনুযায়ী নামার জায়গা। 'মুনযিলীন' মানে যাঁরা অন্যদের নামিয়ে দেন, আর আল্লাহকে বলা হয়েছে তাঁদের মধ্যে সর্বোত্তম। আবেদন, চাওয়ার বিষয়, তারপর প্রশংসা। একই ধাতু তিন রূপে ঘুরে ফিরে আসে সেই রবের কাছে, যাঁর কাছে চাওয়া হচ্ছে।"
+          },
+          {
+            "en": "The shape is not unique to this verse. In 17:80 the Prophet ﷺ is told, with the same opening words wa qul rabbi: say, My Lord, make me enter an entrance of truth and make me leave an exit of truth. There too each verb is followed by a noun of its own root, mudkhal after adkhilni and mukhraj after akhrijni. Both verses teach a prayer for a threshold. They do not ask what will be found on the other side; they ask that the crossing itself be good.",
+            "bn": "এ গড়ন শুধু এই আয়াতের নয়। ১৭:৮০ আয়াতে নবী ﷺ-কে একই শব্দে শুরু করে বলা হয়েছে, ওয়া কুল রব্বি: বলো, হে আমার রব, আমাকে সত্যের প্রবেশে প্রবেশ করাও, আর সত্যের প্রস্থানে বের করো। সেখানেও প্রতিটি ক্রিয়ার পরে আসে একই ধাতুর বিশেষ্য: আদখিলনীর পরে মুদখাল, আখরিজনীর পরে মুখরাজ। দুই আয়াতই শেখায় চৌকাঠে দাঁড়িয়ে করার দোয়া। ওপারে কী পাওয়া যাবে, সে প্রশ্ন সেখানে নেই। চাওয়া শুধু এটুকু, পার হওয়াটাই যেন কল্যাণের হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Landing or a Place",
+          "bn": "নামা, নাকি নামার জায়গা"
+        },
+        "p": [
+          {
+            "en": "The word munzalan was read in two ways, and the commentators record both. At-Tabari says the general body of readers in the great cities read munzalan, with damma on the mim and fatha on the zay, meaning set me down with a blessed setting-down. 'Asim, he reports, read manzilan, with fatha on the mim and kasra on the zay, meaning set me down in a blessed place, a spot. One vowel moves, and the noun shifts from the act of landing to the ground landed on.",
+            "bn": "মুনযালান শব্দটি দুইভাবে পড়া হয়েছে, আর তাফসীরকারেরা দুটিই লিখে রেখেছেন। তাবারী বলেন, বড় বড় নগরের অধিকাংশ কারী পড়েছেন 'মুনযালান', মীমে পেশ আর যায়ে যবর দিয়ে। অর্থ: আমাকে বরকতময়ভাবে নামিয়ে দাও। আর তাঁর বর্ণনায় আসিম পড়েছেন 'মানযিলান', মীমে যবর আর যায়ে যের দিয়ে। অর্থ: আমাকে এক বরকতময় জায়গায়, এক স্থানে নামাও। একটি স্বরচিহ্ন সরে যেতেই শব্দটা নামার কাজ থেকে সরে আসে নামার মাটিতে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same pair and names more readers. Most read munzalan as a verbal noun, the setting-down; Zirr ibn Hubaysh, Abu Bakr reporting from 'Asim, and al-Mufaddal read manzilan, the place. Al-Baghawi likewise credits manzilan to Abu Bakr from 'Asim, explained as the place of landing, and gives munzalan to the rest. So at-Tabari names 'Asim alone, while the other two specify Abu Bakr's transmission from him. Both point to the same reader; they differ only in how closely they trace the line.",
+            "bn": "কুরতুবীও একই জোড়া দেন, সঙ্গে আরও কয়েকজন কারীর নাম। অধিকাংশ পড়েছেন মুনযালান, ক্রিয়াবাচক বিশেষ্য হিসেবে, অর্থাৎ নামানো। যির ইবন হুবাইশ, আসিম থেকে আবূ বাকর, আর মুফাদ্দাল পড়েছেন মানযিলান, অর্থাৎ জায়গা। বাগাভীও মানযিলান পাঠটিকে আসিম থেকে আবূ বাকরের বর্ণনা বলে উল্লেখ করেন, অর্থ নামার জায়গা, আর বাকিদের পাঠ বলেন মুনযালান। অর্থাৎ তাবারী শুধু আসিমের নাম নেন, আর অন্য দুজন নির্দিষ্ট করে বলেন আসিম থেকে আবূ বাকরের সূত্রের কথা। দুই পক্ষই একই কারীর দিকে ইঙ্গিত করেন, পার্থক্য শুধু সূত্রটা কতটা খুঁটিয়ে দেখানো হয়েছে তাতে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note from al-Jawhari: manzal, with fatha on both letters, can itself mean nuzul, the alighting, so that one says nazaltu nuzulan wa manzalan, and he cites a line of verse in which manzal stands as a verbal noun. None of the three commentators settles between the readings, and neither does this article. Read either way, the sense holds. One reading asks that the coming down be blessed; the other asks for blessed ground to come down on.",
+            "bn": "কুরতুবী জাওহারী থেকে আরেকটি টীকাও যোগ করেন: মীম ও যা দুটিতেই যবর দিয়ে 'মানযাল' শব্দটিও নুযূল, অর্থাৎ নামা বোঝাতে পারে, যেমন বলা হয় নাযালতু নুযূলান ওয়া মানযালান। প্রমাণ হিসেবে তিনি একটি কবিতার চরণ আনেন, যেখানে মানযাল ক্রিয়াবাচক বিশেষ্য। তিনজন তাফসীরকারের কেউই দুই পাঠের মধ্যে ফয়সালা দেননি, এ লেখাও দেবে না। যেভাবেই পড়া হোক, অর্থ ঠিক থাকে। এক পাঠে চাওয়া হচ্ছে নামাটা যেন বরকতময় হয়, অন্য পাঠে চাওয়া হচ্ছে নামার জন্য বরকতময় মাটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stepping Off or Stepping In",
+          "bn": "নামার সময়, নাকি ওঠার"
+        },
+        "p": [
+          {
+            "en": "When was the prayer to be said? At-Tabari gives Mujahid's answer with its chains, through Ibn Abi Najih and again through Ibn Jurayj: a blessed landing, for Nuh, when he came down from the ship. Al-Qurtubi attributes the same view to Ibn 'Abbas and Mujahid, that this was when he left the ship, and pairs it with 11:48, where Nuh (AS) is told: descend in peace from Us, with blessings on you and on nations from those with you.",
+            "bn": "দোয়াটা কখন পড়ার কথা? তাবারী মুজাহিদের উত্তর দেন সনদসহ, ইবন আবী নাজীহের সূত্রে এবং আবার ইবন জুরাইজের সূত্রে: বরকতময় অবতরণ মানে নূহ (আঃ)-এর জন্য, যখন তিনি নৌকা থেকে নামলেন। কুরতুবী একই মত ইবন আব্বাস (রাঃ) ও মুজাহিদের নামে আনেন, এটি নৌকা থেকে বের হওয়ার সময়ের কথা। সঙ্গে তিনি মিলিয়ে দেন ১১:৪৮ আয়াত, যেখানে নূহ (আঃ)-কে বলা হয়েছে: আমার পক্ষ থেকে শান্তি নিয়ে নেমে যাও, তোমার উপর আর তোমার সঙ্গীদের থেকে আসা জাতিগুলোর উপর বরকতসহ।"
+          },
+          {
+            "en": "Al-Qurtubi then records a second view with qila, it is said: the words were for when he entered the ship, and on that view mubarak, blessed, means blessed with safety and rescue. Al-Baghawi keeps both open. Under the reading manzilan he reports that some took the place to be the ship after boarding and others the land after disembarking, and he adds that either is possible. Two scenes, then: a man stepping onto the planks of the ship, or a man stepping off them onto the ground.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' শব্দে দ্বিতীয় একটি মত আনেন: কথাগুলো নৌকায় ঢোকার সময়ের। সে মতে 'মুবারাক' বা বরকতময় মানে নিরাপত্তা ও মুক্তির বরকত। বাগাভী দুটো পথই খোলা রাখেন। মানযিলান পাঠের আলোচনায় তিনি জানান, কেউ বলেছেন জায়গাটা হলো ওঠার পরের নৌকা, কেউ বলেছেন নামার পরের জমিন। তারপর যোগ করেন, দুটোই সম্ভব। তাহলে দৃশ্য দুটি: একজন মানুষ নৌকার তক্তায় পা রাখছেন, অথবা সেই তক্তা থেকে নেমে মাটিতে পা রাখছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Blessing Held",
+          "bn": "বরকতের ভেতরে কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi's note on the other reading, munzalan, explains what the blessing would contain in each scene. In the ship, he says, the blessing is rescue, al-najat. In the landing after coming out, it is the abundance of descendants from his three sons. Al-Muyassar puts the request in plain words: my Lord, make easy for me a landing that is blessed and safe. Safety on board, a lineage after it, an easy and secure arrival: the commentators fill the one word mubarak in more than one way.",
+            "bn": "অন্য পাঠ মুনযালানের আলোচনায় বাগাভী বুঝিয়ে দেন, দুই দৃশ্যে বরকতের ভেতরে কী থাকত। নৌকার ভেতরে বরকত হলো নাজাত, অর্থাৎ রক্ষা পাওয়া। আর বের হয়ে নামার পরে বরকত হলো তাঁর তিনজন ছেলের থেকে আসা বহু বংশধর। মুয়াসসার চাওয়াটা সহজ কথায় বলে: হে রব, আমার জন্য এমন অবতরণ সহজ করে দাও, যা বরকতময় ও নিরাপদ। নৌকায় নিরাপত্তা, তারপর বংশধারা, আর সহজ ও নিরাপদ পৌঁছানো। একটিমাত্র 'মুবারাক' শব্দকে তাফসীরকারেরা ভরেছেন একাধিকভাবে।"
+          },
+          {
+            "en": "As-Sa'di reads the prayer as a request for one more favour. A further blessing still remained for them, he writes, so they were to ask Allah for it: that He make a blessed landing place easy for them. And Allah answered the prayer. As his evidence he cites 11:44, where the ship came to rest on al-Judi, and 11:48, the command to descend in peace and with blessings. On his reading, the close of the story as Surah Hud tells it is the answer to the request taught here.",
+            "bn": "সা'দী দোয়াটিকে পড়েন আরও একটি নিয়ামতের আবেদন হিসেবে। তিনি লেখেন, তাঁদের জন্য আরেকটি নিয়ামত তখনও বাকি ছিল, তাই তাঁরা যেন তার জন্য আল্লাহর কাছে চান: আল্লাহ যেন তাঁদের জন্য এক বরকতময় অবতরণস্থল সহজ করে দেন। আর আল্লাহ দোয়াটি কবুল করলেন। প্রমাণ হিসেবে তিনি আনেন ১১:৪৪ আয়াত, যেখানে নৌকা জুদীর উপর এসে থামে, আর ১১:৪৮ আয়াত, শান্তি ও বরকত নিয়ে নেমে যাওয়ার আদেশ। তাঁর পাঠে সূরা হূদে বর্ণিত কাহিনির সমাপ্তিটাই এখানে শেখানো দোয়ার জবাব।"
+          },
+          {
+            "en": "The verse as-Sa'di quotes also contains the words away with the wrongdoing people (11:44). That line, like the flood itself, concerns one people in one event that scripture narrates. Our verse does not mention them at all; its words are about a landing and the Lord who grants it. It licenses nothing against any living person or community, and no one may borrow its story to cast a neighbour or a nation as the people of the flood. What it hands the reader is a request, not a verdict.",
+            "bn": "সা'দী যে আয়াত উদ্ধৃত করেন, তাতে এ কথাও আছে: যালিম সম্প্রদায় দূর হোক (১১:৪৪)। সে কথা, প্লাবনের মতোই, একটি নির্দিষ্ট ঘটনায় একটি নির্দিষ্ট জাতির ব্যাপারে, যে ঘটনা কুরআন নিজে বর্ণনা করেছে। আমাদের আয়াতে তাদের কোনো উল্লেখই নেই। এর কথাগুলো একটি অবতরণ আর সেই রবকে নিয়ে, যিনি তা দান করেন। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। প্রতিবেশী বা কোনো জাতিকে প্লাবনের লোক বানাতে এ কাহিনি ধার করার অধিকার কারও নেই। পাঠকের হাতে আয়াতটি দেয় একটি প্রার্থনা, কোনো রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Best of Those Who Lodge",
+          "bn": "যিনি সবচেয়ে ভালো আশ্রয় দেন"
+        },
+        "p": [
+          {
+            "en": "The request ends with wa anta khayru al-munzilin. At-Tabari expands it: You are the best of all who give servants their lodgings, khayru man anzala 'ibadahu al-manazil. On that gloss a munzil is one who lodges others, who gives arrivals a place to stay. The same phrase occurs once more in the Qur'an, on human lips. In 12:59 Yusuf (AS), having furnished his brothers with their supplies, says: do you not see that I give full measure and that I am the best of hosts?",
+            "bn": "দোয়ার শেষ বাক্য: ওয়া আনতা খাইরুল মুনযিলীন। তাবারী তা খুলে বলেন: বান্দাদের থাকার জায়গা যারা দেয়, তুমি তাদের সবার সেরা। সে ব্যাখ্যায় মুনযিল তিনি, যিনি অন্যদের আশ্রয় দেন, আগন্তুককে থাকার জায়গা দেন। কুরআনে কথাটি আর মাত্র একটি জায়গায় এসেছে, মানুষের মুখে। ১২:৫৯ আয়াতে ইউসুফ (আঃ) ভাইদের রসদ গুছিয়ে দেওয়ার পর বলেন: তোমরা কি দেখছ না, আমি পুরো মাপে দিই, আর আমি সবচেয়ে ভালো আতিথ্যদাতা?"
+          },
+          {
+            "en": "Yusuf's claim rested on dealing his brothers had already seen. The prayer makes the same claim for Allah in advance, inside the asking itself: You are the best of those who lodge. Elsewhere the Qur'an uses nuzul, from the same root, for the accommodation given to those who arrive: gardens as nuzul from Allah for those who feared their Lord (3:198), and nuzul from One Forgiving, Merciful (41:32). So the request does not end on the need of the one asking. It ends on the character of the One asked, and leaves the choice of ground to Him.",
+            "bn": "ইউসুফ (আঃ)-এর দাবির ভিত্তি ছিল তাঁর লেনদেন, যা ভাইয়েরা আগেই নিজের চোখে দেখেছে। এ দোয়া আল্লাহর ব্যাপারে একই দাবি করে আগেভাগে, চাওয়ার ভেতরেই: আশ্রয়দাতাদের মধ্যে তুমিই সর্বোত্তম। কুরআন অন্য জায়গায় একই ধাতুর 'নুযুল' শব্দ ব্যবহার করেছে আগন্তুকের আপ্যায়ন বোঝাতে: যারা রবকে ভয় করে, তাদের জন্য জান্নাত, আল্লাহর পক্ষ থেকে নুযুল (৩:১৯৮), আর পরম ক্ষমাশীল, পরম দয়ালুর পক্ষ থেকে নুযুল (৪১:৩২)। চাওয়াটা তাই প্রার্থীর প্রয়োজনে গিয়ে শেষ হয় না। শেষ হয় যাঁর কাছে চাওয়া, তাঁর গুণে। আর কোন মাটিতে নামানো হবে, সে বাছাই ছেড়ে দেওয়া হয় তাঁরই হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught for Every Alighting",
+          "bn": "প্রতিটি যাত্রাবিরতির শিক্ষা"
+        },
+        "p": [
+          {
+            "en": "Was the prayer for Nuh alone? Al-Muyassar says otherwise: in this, it writes, is a teaching from Allah to His servants, that when they alight they should say these words. Al-Qurtubi goes further. Taken as a whole, he says, the verse is Allah teaching His servants to say this when they ride and when they alight, and even when they enter their homes and give the greeting. The prayer for one landing after one flood becomes a sentence for every arrival.",
+            "bn": "দোয়াটা কি শুধু নূহ (আঃ)-এর জন্য? মুয়াসসার অন্য কথা বলে: এতে আছে আল্লাহর পক্ষ থেকে তাঁর বান্দাদের জন্য শিক্ষা, তারা যখন কোথাও নামবে, তখন যেন এ কথা বলে। কুরতুবী আরও এগিয়ে যান। তাঁর মতে মোটের উপর আয়াতটি আল্লাহর শেখানো কথা, বান্দারা সওয়ারিতে উঠলে আর নামলে এটা বলবে। এমনকি নিজের ঘরে ঢুকে সালাম দেওয়ার সময়ও। একটি প্লাবনের পর একটি অবতরণের দোয়া এভাবে হয়ে যায় প্রতিটি পৌঁছানোর বাক্য।"
+          },
+          {
+            "en": "Al-Qurtubi also relays, with the passive ruwiya, it is reported, and with no source or chain, a report that 'Ali (RA) used to say these words on entering the mosque. Since he gives no source, it is noted here and nothing is built on it. The teaching does not depend on it. Two of the commentaries fetched for this verse read it as instruction for ordinary believers, and the words themselves contain nothing that belongs only to a prophet or only to a ship.",
+            "bn": "কুরতুবী 'রুবিয়া' (বর্ণিত আছে) শব্দে, কোনো সূত্র বা সনদ ছাড়া, একটি বর্ণনাও আনেন যে আলী (রাঃ) মসজিদে ঢোকার সময় এ কথাগুলো বলতেন। তিনি কোনো সূত্র দেননি, তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। শিক্ষাটা অবশ্য এর উপর নির্ভর করে না। এ আয়াতের জন্য দেখা তাফসীরগুলোর মধ্যে দুটি আয়াতটিকে সাধারণ মুমিনদের জন্য শিক্ষা হিসেবে পড়ে। আর শব্দগুলোতে এমন কিছু নেই, যা কেবল কোনো নবীর বা কেবল কোনো নৌকার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Refuge Where You Stop",
+          "bn": "যেখানে থামবেন, সেখানে আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. A narration about alighting, not tied to this verse by any of them, stands in Sahih Muslim (2708). Khaula bint Hakim Sulamiyya reported: I heard Allah's Messenger (ﷺ) as saying: When anyone lands at a place, and then says: \"I seek refuge in the Perfect Word of Allah from the evil of what He has created,\" nothing would harm him until he marches from that stopping place.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। কোথাও নেমে থামা নিয়ে একটি বর্ণনা আছে সহীহ মুসলিমে (২৭০৮), যদিও তাঁদের কেউ একে এ আয়াতের সঙ্গে জোড়েননি। খাওলা বিনতে হাকীম সুলামিয়্যা (রাঃ) বলেন, আমি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছি: কেউ যদি কোনো জায়গায় নামে, তারপর বলে, আমি আল্লাহর পরিপূর্ণ কালিমাসমূহের আশ্রয় চাই তাঁর সৃষ্টির অনিষ্ট থেকে, তবে সেখান থেকে রওনা হওয়া পর্যন্ত কোনো কিছুই তার ক্ষতি করবে না।"
+          },
+          {
+            "en": "Muslim places it in his Sahih. One detail of its Arabic is worth noticing: man nazala manzilan, whoever alights at a manzil, uses the place form that the reading credited to 'Asim gives our verse. The verse asks that the landing be blessed; the hadith gives a sentence of refuge for the time spent there. Neither replaces the other. One is a prayer taught to a prophet in the story of the flood, the other a practice for anyone who stops on the way.",
+            "bn": "মুসলিম হাদীসটি তাঁর সহীহ গ্রন্থে এনেছেন। এর আরবির একটি খুঁটিনাটি খেয়াল করার মতো: 'মান নাযালা মানযিলান', যে কোনো মানযিলে নামে। এখানে শব্দটি সেই স্থানবাচক রূপে, আসিমের নামে বর্ণিত পাঠে আমাদের আয়াতেও যে রূপ আসে। আয়াত চায়, নামাটাই যেন বরকতময় হয়। হাদীস দেয় সেখানে থাকার সময়টুকুর জন্য আশ্রয়ের একটি বাক্য। একটি অন্যটির জায়গা নেয় না। একটি প্লাবনের কাহিনিতে এক নবীকে শেখানো দোয়া, অন্যটি পথে থামা যেকোনো মানুষের অভ্যাস।"
+          },
+          {
+            "en": "Life is full of landings: a first night in a new home, a first day in a new city or post, a bed on a hospital ward, a return after long absence. We usually arrive thinking about what we will find. The verse teaches a different first thought: ask that the arrival itself be blessed, and name the One who receives you as the best of hosts. The passage then closes on Allah's own comment on the whole story: in that are signs, and We are ever testing (23:30).",
+            "bn": "জীবন ভরা নানা অবতরণে: নতুন ঘরে প্রথম রাত, নতুন শহরে বা নতুন কাজে প্রথম দিন, হাসপাতালের ওয়ার্ডে একটা বিছানা, দীর্ঘ অনুপস্থিতির পর ফিরে আসা। সাধারণত আমরা পৌঁছাই এই ভাবনা নিয়ে যে সেখানে কী পাব। আয়াতটি শেখায় অন্য এক প্রথম ভাবনা: চান, পৌঁছানোটাই যেন বরকতময় হয়, আর যিনি আপনাকে গ্রহণ করছেন, তাঁকে ডাকুন সর্বোত্তম আশ্রয়দাতা বলে। এরপর পুরো কাহিনির উপর আল্লাহর নিজের মন্তব্য দিয়ে অংশটি শেষ হয়: এতে অবশ্যই নিদর্শন আছে, আর আমি তো পরীক্ষা করেই থাকি (২৩:৩০)।"
+          }
+        ]
+      }
+    ]
+  },
   "23:32": {
     "sections": [
       {
