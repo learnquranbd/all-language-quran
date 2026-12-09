@@ -43919,6 +43919,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you ask what a task will pay, ask whether it is right and whom it serves; the wage that lasts is settled with Allah, not bargained from the powerful.",
     "lessonBn": "কোনো কাজে কত পাবেন, সে প্রশ্নের আগে জিজ্ঞেস করুন কাজটা ঠিক কি না আর তা কার কাজে লাগছে। যে পারিশ্রমিক টিকে থাকে, তার হিসাব আল্লাহর সঙ্গে, ক্ষমতাবানের সঙ্গে দরকষাকষি করে তা মেলে না।"
+  },
+  "7:132": {
+    "reflectionEn": "After the lean years and the blaming, Pharaoh's people gave Musa (AS) their answer before he had shown them anything more: whatever sign you bring us to bewitch us with, we will not believe you. They even called it a sign, and in the same breath decided what it would be. The verdict came first; any evidence would be filed under it. That is a door locked from the inside, and no knock opens it. Most of us keep a smaller version: a person whose every kindness we read as a motive, a correction we hear only as an attack, a truth already labelled. Which of my conclusions could a sign still reach, and which have I arranged so that nothing ever could?",
+    "reflectionBn": "খরার বছর গেল, দোষারোপও হল। তারপর মূসা (আঃ) নতুন কিছু দেখানোর আগেই ফিরআউনের লোকেরা জবাব দিয়ে রাখল: আমাদের জাদু করতে তুমি যে নিদর্শনই আনো, আমরা তোমাকে বিশ্বাস করব না। লক্ষ করুন, তারা নিজেরাই একে নিদর্শন বলল, আর একই নিঃশ্বাসে ঠিক করে ফেলল সেটা কী হবে। রায় আগে, প্রমাণ পরে, আর প্রমাণ এলে তাকে সেই রায়ের খাতায়ই তুলে রাখা হবে। এ দরজা ভেতর থেকে তালা দেওয়া, বাইরের কড়া নাড়ায় তা খোলে না। আমাদের অনেকের কাছেও এর ছোট একটা সংস্করণ থাকে। কারও প্রতিটি ভালো কাজে আমরা মতলব খুঁজি, কোনো সংশোধন শুনি শুধু আক্রমণ হিসেবে, কোনো সত্যের গায়ে আগেই লেবেল সেঁটে দিই। আমার কোন সিদ্ধান্তে এখনো কোনো নিদর্শন পৌঁছাতে পারে? আর কোনটাকে আমি এমনভাবে সাজিয়েছি যে সেখানে কিছুই আর পৌঁছাবে না?",
+    "pointsEn": [
+      "Is there someone whose every kindness I have already decided to explain away, so that nothing they do could change my mind about them?",
+      "When a reminder unsettles me, do I ask whether it is true, or only whether it is trying to move me from my habits?",
+      "Have I ever asked for proof while privately resolved to reject whatever came?",
+      "On the question I argue about most, what would actually change my mind, and have I ever admitted it, even to myself?",
+      "Which signs in my own life have I filed under a ready label instead of letting them speak?"
+    ],
+    "pointsBn": [
+      "এমন কেউ কি আছে, যার প্রতিটি ভালো কাজকে আমি আগেই অন্য কিছু বলে উড়িয়ে দেওয়ার সিদ্ধান্ত নিয়ে রেখেছি, যাতে সে যা-ই করুক, তার ব্যাপারে আমার ধারণা না বদলায়?",
+      "কোনো নসিহত আমাকে অস্বস্তিতে ফেললে আমি কি জানতে চাই কথাটা সত্য কি না, নাকি শুধু খুঁজি সেটা আমাকে আমার অভ্যাস থেকে সরাতে চাইছে কি না?",
+      "আমি কি কখনো প্রমাণ চেয়েছি, অথচ মনে মনে ঠিক করে রেখেছি যা-ই আসুক, মানব না?",
+      "যে বিষয় নিয়ে আমি সবচেয়ে বেশি তর্ক করি, সেখানে আসলে কী পেলে আমার মত বদলাত? নিজের কাছেও কি কখনো তা স্বীকার করেছি?",
+      "আমার নিজের জীবনের কোন নিদর্শনগুলোকে আমি কথা বলতে না দিয়ে আগে থেকে তৈরি কোনো লেবেলের নিচে চাপা দিয়ে রেখেছি?"
+    ],
+    "lessonEn": "Do not decide in advance what a sign will turn out to be; a verdict reached before the evidence locks the door from inside, and no sign can open it.",
+    "lessonBn": "নিদর্শন আসার আগেই ঠিক করে রাখবেন না সেটা কী হবে। প্রমাণের আগে দেওয়া রায় দরজাটা ভেতর থেকে বন্ধ করে দেয়, আর কোনো নিদর্শন তখন আর তা খুলতে পারে না।"
   }
 };
 

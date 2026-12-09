@@ -9683,6 +9683,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:132": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer Given in Advance",
+          "bn": "আগেভাগে দেওয়া জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu: and they said. At-Tabari names the speakers as Pharaoh's people, speaking to Musa (AS) himself; al-Baghawi calls them the Copts, and the Muyassar, like at-Tabari, says Pharaoh's people. The verse comes at a definite point in the story. In 7:130 Allah seized them with years of drought and a shortfall of fruit so that they might take heed. In 7:131 they called good times their due and read bad ones as an ill omen from Musa (AS) and those with him. This verse is what they said next, and they said it to his face.",
+            "bn": "ওয়া কালূ: আর তারা বলল। তাবারী বক্তাদের পরিচয় দেন ফিরআউনের লোকজন বলে, যারা কথাটা বলছে সরাসরি মূসা (আঃ)-কে। বাগাভী তাদের বলেন কিবতি, আর মুয়াসসার তাবারীর মতোই বলে ফিরআউনের সম্প্রদায়। কাহিনির একটা নির্দিষ্ট মোড়ে আয়াতটি এসেছে। ৭:১৩০ আয়াতে আল্লাহ তাদের ধরেছিলেন খরার বছর আর ফলের ঘাটতি দিয়ে, যাতে তারা শিক্ষা নেয়। ৭:১৩১ আয়াতে তারা সুদিনকে নিজেদের পাওনা বলেছে, আর দুর্দিনকে মূসা (আঃ) ও তাঁর সঙ্গীদের অলক্ষুণে প্রভাব বলে ধরেছে। এরপর তারা যা বলল, এ আয়াত সেটাই। আর কথাটা তারা বলেছে তাঁর মুখের ওপর।"
+          },
+          {
+            "en": "Al-Qurtubi adds a report introduced with the words it is said, qila: that Musa (AS) remained among the Copts for twenty years after the sorcerers fell down in prostration, showing them signs until Allah drowned Pharaoh, and that this verse was their saying through those years. He names no source for the figure, so it stays a report. What the text itself shows is enough: the contest with the sorcerers in 7:113 to 7:126 is over, the lean years have come, and the people are answering before anything further has been shown.",
+            "bn": "কুরতুবী 'বলা হয়' (কীলা) শব্দ দিয়ে একটি বর্ণনা যোগ করেন। তাতে আছে, জাদুকরেরা সিজদায় লুটিয়ে পড়ার পর মূসা (আঃ) আরও বিশ বছর কিবতিদের মাঝে ছিলেন, তাদের নিদর্শন দেখাতেন, শেষে আল্লাহ ফিরআউনকে ডুবিয়ে দেন। আর ওই বছরগুলোতে তাদের কথা ছিল এটাই। এই সংখ্যার কোনো সূত্র তিনি উল্লেখ করেননি, তাই এটি একটি বর্ণনা হয়েই থাকে। আয়াতের নিজের বক্তব্যই যথেষ্ট। ৭:১১৩ থেকে ৭:১২৬ পর্যন্ত জাদুকরদের সঙ্গে প্রতিযোগিতা শেষ, খরার বছর শুরু হয়ে গেছে, আর নতুন কিছু দেখানোর আগেই লোকেরা জবাব দিয়ে বসে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mahma, Taken Apart Three Ways",
+          "bn": "মাহমা শব্দের তিন ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Mahma is the first word of their answer, and the grammarians took it apart differently. Al-Qurtubi reports al-Khalil: its base is ma ma, the first conditional and the second an added ma of emphasis, as ma is added in imma, haythuma, aynama and kayfama; disliking two identical words, the Arabs changed the first alif to ha. He reports al-Kisa'i: its base is mah, meaning stop, followed by ma. And he notes others who hold it a single word of condition in the sense of in. Al-Baghawi glosses it as mata ma; at-Tabari relays Ibn Zayd's in ma ta'tina, with ma added.",
+            "bn": "তাদের জবাবের প্রথম শব্দ মাহমা, আর ব্যাকরণবিদেরা শব্দটিকে ভিন্ন ভিন্নভাবে ভেঙেছেন। কুরতুবী খলীলের মত উল্লেখ করেন: এর মূল মা মা। প্রথম মা শর্তের, দ্বিতীয়টি জোর দেওয়ার জন্য বাড়তি, যেমন ইম্মা, হাইসুমা, আইনামা, কাইফামা শব্দে মা যোগ হয়। একই উচ্চারণের দুটি শব্দ পাশাপাশি রাখা আরবদের পছন্দ হয়নি, তাই প্রথম আলিফকে তারা হা বানিয়ে দেয়। কিসাঈর মত তিনি এভাবে আনেন: মূলে আছে মাহ, অর্থাৎ থামো, তারপর মা। আরেক দলের মতে এটি ইন অর্থে শর্তের একক শব্দ। বাগাভী এর অর্থ করেন মাতা মা, অর্থাৎ যখনই। তাবারী ইবন যায়দের ব্যাখ্যা আনেন: ইন মা তা'তিনা, যেখানে মা বাড়তি।"
+          },
+          {
+            "en": "Whichever origin is right, every reading above treats what follows as a condition. At-Tabari paraphrases: O Musa, whatever mark and indication you bring us. Ibn Kathir widens the range further: whatever sign you bring us, whatever indication or proof you set up. The structure is the point. A condition normally waits on what arrives. Here the clause about what might arrive is left wide open, while the answer, fa-ma nahnu laka bi-mu'minin, is closed before a single sign of the new kind has been seen. The outcome does not depend on the condition at all.",
+            "bn": "মূল যেটাই হোক, ওপরের সব ব্যাখ্যাই পরের অংশটুকুকে শর্ত হিসেবে পড়ে। তাবারী অর্থ করেন: হে মূসা, যে আলামত আর প্রমাণই তুমি আমাদের কাছে আনো। ইবন কাসীর পরিধিটা আরও বাড়িয়ে দেন: যে নিদর্শনই আনো, যে দলিল বা প্রমাণই দাঁড় করাও। বাক্যের গড়নটাই এখানে আসল কথা। সাধারণত শর্ত অপেক্ষা করে কী আসে তার জন্য। এখানে কী আসতে পারে, সে অংশ পুরো খোলা, অথচ জবাবটা, ফামা নাহনু লাকা বিমু'মিনীন, নতুন কোনো নিদর্শন দেখার আগেই বন্ধ। ফলাফল শর্তের ওপর মোটেও নির্ভর করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign, by Their Own Word",
+          "bn": "তাদের মুখেই নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Min ayatin: any sign at all. At-Tabari glosses aya as 'alama wa dalala, a mark and an indication; al-Baghawi says simply a mark, and the Muyassar a sign, an indication and a proof. Notice whose word it is. As the Qur'an reports them, the speakers do not say whatever trick or whatever performance. They use the word for a sign, the word the Qur'an uses for its own verses and for Allah's proofs in the world. They grant the category and deny the content: whatever comes will be an aya, and it will still be refused.",
+            "bn": "মিন আয়াতিন: যেকোনো নিদর্শন। তাবারী আয়াত শব্দের অর্থ করেন আলামা ও দালালা, অর্থাৎ চিহ্ন ও প্রমাণ। বাগাভী শুধু বলেন চিহ্ন, আর মুয়াসসার বলে নিদর্শন, প্রমাণ ও দলিল। শব্দটা কার মুখের, খেয়াল করুন। কুরআন তাদের কথা যেভাবে উদ্ধৃত করেছে, তাতে তারা 'যে কৌশলই দেখাও' বা 'যে খেলাই দেখাও' বলেনি। তারা বলেছে নিদর্শন, যে শব্দ কুরআন নিজের আয়াতের জন্য আর পৃথিবীতে ছড়ানো আল্লাহর প্রমাণের জন্য ব্যবহার করে। শ্রেণিটা তারা মেনে নিচ্ছে, কিন্তু ভেতরের কথাটা মানছে না। যা আসবে তা নিদর্শনই হবে, তবু তা প্রত্যাখ্যাত হবে।"
+          },
+          {
+            "en": "The last clause has its own shape. Fa-ma nahnu laka bi-mu'minin: we are not believers in you. At-Tabari reads it as: we will not, in that, affirm you as being in the right in what you call us to. Al-Baghawi and the Muyassar both reduce mu'minin to musaddiqin, people who affirm a thing as true. The sentence is nominal. It is not a verb about the future, we will not believe, but a statement of what they are: we are not believers in you. The refusal is presented as part of who they are, before any sign has been tested.",
+            "bn": "শেষ অংশটার গড়নও আলাদা। ফামা নাহনু লাকা বিমু'মিনীন: আমরা তোমার প্রতি বিশ্বাসী নই। তাবারী এর অর্থ করেন: তুমি আমাদের যেদিকে ডাকছ, সে ব্যাপারে তুমি যে সত্যের ওপর আছ, তা আমরা মেনে নেব না। বাগাভী আর মুয়াসসার দুজনেই মু'মিনীন শব্দের অর্থ করেন মুসাদ্দিকীন, অর্থাৎ সত্য বলে স্বীকারকারী। বাক্যটা ক্রিয়াহীন। ভবিষ্যতের কোনো কাজের কথা এখানে নেই, 'আমরা বিশ্বাস করব না' বলা হয়নি। বলা হয়েছে তারা কী: আমরা তোমার প্রতি বিশ্বাসী নই। কোনো নিদর্শন যাচাই করার আগেই অস্বীকারকে তারা নিজেদের পরিচয়ের অংশ বানিয়ে ফেলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bewitched, Meaning Moved",
+          "bn": "জাদু মানে সরিয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Li-tasharana biha: to bewitch us with it. Every commentator fetched for this verse explains the verb by what the magic would do to them. At-Tabari: to turn us, talfitana, from the religion of Pharaoh that we are on. Al-Qurtubi: to turn us away from what we are on. Al-Baghawi: to move us from the religion we hold. The Muyassar: to turn us from the religion of Pharaoh we follow. At-Tabari and al-Qurtubi both point back to an earlier place where they explained the word sihr, rather than repeating it here.",
+            "bn": "লিতাসহারানা বিহা: যাতে তা দিয়ে আমাদের জাদু করতে পারো। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সবগুলোই ক্রিয়াটার ব্যাখ্যা দেয় জাদু তাদের কী করবে তা দিয়ে। তাবারী বলেন: যাতে আমাদের ফিরিয়ে দাও (তালফিতানা) ফিরআউনের সেই দীন থেকে, যার ওপর আমরা আছি। কুরতুবী বলেন: যাতে আমরা যার ওপর আছি, তা থেকে আমাদের সরিয়ে দাও। বাগাভী বলেন: যাতে আমাদের দীন থেকে আমাদের অন্যত্র নিয়ে যাও। মুয়াসসারও বলে: ফিরআউনের যে দীন আমরা মানি, তা থেকে আমাদের ফেরাতে। সিহর শব্দের ব্যাখ্যা তাবারী ও কুরতুবী দুজনেই আগে কোথাও দিয়েছেন বলে উল্লেখ করেন, এখানে আর দোহরাননি।"
+          },
+          {
+            "en": "Read through those glosses, the charge of sorcery names the effect they feared: being moved. What they called magic was whatever might pull them off the religion they had inherited. At 7:109 the chiefs had already called Musa (AS) a skilled sorcerer. Here the label has become a policy, applied in advance to everything still to come. A word that once described a performance now covers any pull away from custom, and that turns it into an answer to every argument without engaging with a single one of them.",
+            "bn": "এই ব্যাখ্যাগুলোর আলোয় পড়লে জাদুর অভিযোগটা আসলে তাদের ভয়ের নাম: সরে যাওয়ার ভয়। উত্তরাধিকারসূত্রে পাওয়া দীন থেকে যা কিছু তাদের টেনে সরাতে পারে, তাকেই তারা জাদু বলছিল। ৭:১০৯ আয়াতে সরদারেরা আগেই মূসা (আঃ)-কে দক্ষ জাদুকর বলেছিল। এখানে সেই লেবেল নীতিতে পরিণত হয়েছে, ভবিষ্যতে যা-ই আসুক, আগেভাগেই তার গায়ে সাঁটা। যে শব্দ একসময় একটা প্রদর্শনীর বর্ণনা ছিল, এখন তা প্রথা থেকে দূরে নেওয়া যেকোনো টানকেই বোঝায়। ফলে কোনো যুক্তির মুখোমুখি না হয়েই শব্দটা সব যুক্তির জবাব হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled Before Anything Came",
+          "bn": "কিছু আসার আগেই মীমাংসা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the clearest line through the verse. They said it, he writes, making plain to Musa (AS) that they would not let up and would not move off their falsehood. He then voices their thought in the first person: it has been settled with us that you are a sorcerer, so whatever sign you bring, we are certain that it is sorcery, and we will neither believe you nor affirm you. In his reading the conclusion was not drawn from the signs; it was in place before them.",
+            "bn": "সাদী আয়াতটির সবচেয়ে স্পষ্ট ব্যাখ্যা দেন। তাঁর ভাষায়, কথাটা বলে তারা মূসা (আঃ)-কে জানিয়ে দিল যে তারা থামবে না, নিজেদের বাতিল অবস্থান থেকে একচুলও নড়বে না। এরপর তিনি তাদের মনের কথা তাদের মুখেই বসান: আমাদের কাছে স্থির হয়ে গেছে যে তুমি জাদুকর। তাই যে নিদর্শনই আনো, আমরা নিশ্চিত, সেটা জাদু। তোমাকে আমরা বিশ্বাসও করব না, সত্য বলেও মানব না। তাঁর পাঠে সিদ্ধান্তটা নিদর্শন থেকে বের হয়ে আসেনি। নিদর্শন আসার আগেই সেটা জায়গামতো বসানো ছিল।"
+          },
+          {
+            "en": "Then he gives his judgement on the stance: this is the utmost that obstinacy can reach, when it brings the unbelievers to the point where the two states are equal to them, whether signs are sent down to them or not. A sign exists to make a difference. For a mind in that condition its arrival and its absence weigh exactly the same, and the evidence has been made irrelevant before it exists. Nothing in the world outside has to change for such a person to stay where he is.",
+            "bn": "তারপর এই অবস্থান নিয়ে তিনি রায় দেন: হঠকারিতা এর চেয়ে বেশি দূর যেতে পারে না। কাফিরদের সে এমন জায়গায় নিয়ে যায়, যেখানে নিদর্শন নাযিল হোক বা না হোক, দুই অবস্থাই তাদের কাছে সমান। নিদর্শনের কাজই তো কোনো একটা পার্থক্য তৈরি করা। কিন্তু এমন মনের কাছে নিদর্শনের আসা আর না-আসার ওজন হুবহু এক। প্রমাণ জন্মানোর আগেই তাকে অপ্রাসঙ্গিক করে রাখা হয়েছে। এমন মানুষকে নিজের জায়গায় আটকে রাখতে বাইরের দুনিয়ায় কিছুই বদলানোর দরকার পড়ে না।"
+          },
+          {
+            "en": "Ibn Kathir opens on the same note. The verse, he says, is Allah's report of the rebellion of Pharaoh's people, their insolence, their obstinacy against the truth and their persistence in falsehood. His paraphrase of their words runs: whatever sign you bring us, and whatever indication and proof you set up, we will reject it; we will not accept it from you, nor believe in you or in what you came with. In his wording the rejection is planned for evidence that has not yet appeared, and it covers the bearer and the message alike.",
+            "bn": "ইবন কাসীরও শুরু করেন একই সুরে। তাঁর মতে আয়াতটি ফিরআউনের লোকদের বিদ্রোহ, ঔদ্ধত্য, সত্যের বিরুদ্ধে হঠকারিতা আর বাতিলের ওপর গোঁ ধরে থাকার ব্যাপারে আল্লাহর দেওয়া খবর। তাদের কথার অর্থ তিনি এভাবে করেন: যে নিদর্শনই আনো, যে দলিল আর প্রমাণই দাঁড় করাও, আমরা তা ফিরিয়ে দেব। তোমার কাছ থেকে তা গ্রহণ করব না, তোমার প্রতি ঈমান আনব না, তুমি যা এনেছ তার প্রতিও না। তাঁর ভাষায় প্রত্যাখ্যানের পরিকল্পনা হয়ে আছে এমন প্রমাণের জন্য, যা এখনো আসেইনি। আর সেটা বাহক আর বার্তা, দুটোকেই ঘিরে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Sign, One Reply",
+          "bn": "সব নিদর্শনের একই উত্তর"
+        },
+        "p": [
+          {
+            "en": "The Qur'an describes this posture more than once, and in this same surah it names it outright. 7:146 says of those who are arrogant in the land without right: if they see every sign, they will not believe in it. 6:25 says the same of some who listened to the Prophet ﷺ, and 10:96 and 10:97 say that those against whom the word of their Lord has come due will not believe even if every sign comes to them, until they see the painful punishment. 54:2 gives the reflex in a phrase: when they see a sign they turn away and call it passing magic.",
+            "bn": "এই মনোভাবের কথা কুরআন একাধিকবার বলেছে, আর এই সূরাতেই সরাসরি নাম ধরে বলেছে। ৭:১৪৬ আয়াত বলে, যারা অন্যায়ভাবে পৃথিবীতে অহংকার করে, তারা সব নিদর্শন দেখলেও তাতে ঈমান আনবে না। ৬:২৫ আয়াত একই কথা বলে নবী ﷺ-এর কথায় কান পাতা কিছু লোক সম্পর্কে। ১০:৯৬ ও ১০:৯৭ আয়াত বলে, যাদের ব্যাপারে রবের বাণী সত্য হয়ে গেছে, প্রতিটি নিদর্শন এলেও তারা ঈমান আনবে না, যতক্ষণ না যন্ত্রণাদায়ক শাস্তি দেখে। ৫৪:২ আয়াত এক কথায় অভ্যাসটা তুলে ধরে: কোনো নিদর্শন দেখলেই তারা মুখ ফিরিয়ে বলে, এ তো চলে আসা জাদু।"
+          },
+          {
+            "en": "15:14 and 15:15 push it to the limit: open a gate in the sky for them to keep climbing through, and they would say their eyes had been dazzled and they were a bewitched people. The story of Pharaoh's people adds two notes of its own. 27:13 and 27:14 say that when the signs came they called them plain magic and rejected them, though their own selves were certain of them, out of wrongdoing and arrogance. And 17:101 has Pharaoh turn the word on Musa (AS) himself: I think, O Musa, that you are bewitched.",
+            "bn": "১৫:১৪ ও ১৫:১৫ আয়াত ব্যাপারটাকে শেষ সীমায় নিয়ে যায়: আকাশের একটা দরজা খুলে দেওয়া হলে আর তারা তাতে উঠতে থাকলেও বলত, আমাদের চোখ ধাঁধিয়ে দেওয়া হয়েছে, বরং আমরা জাদুগ্রস্ত এক সম্প্রদায়। ফিরআউনের লোকদের কাহিনি এর সঙ্গে আরও দুটি কথা যোগ করে। ২৭:১৩ ও ২৭:১৪ আয়াত বলে, নিদর্শন আসার পর তারা একে স্পষ্ট জাদু বলল, আর জুলুম ও অহংকারের বশে তা প্রত্যাখ্যান করল, অথচ তাদের অন্তর এর সত্যতায় নিশ্চিত ছিল। আর ১৭:১০১ আয়াতে ফিরআউন শব্দটা উল্টো মূসা (আঃ)-এর দিকেই ছুড়ে দেয়: হে মূসা, আমার তো মনে হয় তুমি জাদুগ্রস্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Vow, Then Its Reverse",
+          "bn": "শপথ, তারপর উল্টো শপথ"
+        },
+        "p": [
+          {
+            "en": "The verses that follow answer the declaration without arguing with it. 7:133, with its flood, locusts, lice, frogs and blood, is the reply, and it is treated there. Then comes a turn worth noticing. In 7:134, under the punishment, the same people promise la-nu'minanna laka, we will surely believe you, if only he has it lifted. It is the same root and the same laka as fa-ma nahnu laka bi-mu'minin, turned the other way. 7:135 says they broke their word once it was lifted; 7:136 records how it ended; and in 43:49 they ask for his prayer while addressing him as ya ayyuha as-sahir.",
+            "bn": "পরের আয়াতগুলো এই ঘোষণার জবাব দেয় তর্ক না করেই। ৭:১৩৩ আয়াতে প্লাবন, পঙ্গপাল, উকুন, ব্যাঙ আর রক্ত, এটাই জবাব, আর সে আলোচনা সেখানেই। তারপর একটা মোড় চোখে পড়ার মতো। ৭:১৩৪ আয়াতে শাস্তির চাপে সেই একই লোকেরা প্রতিশ্রুতি দেয় লানু'মিনান্না লাকা, শাস্তি সরিয়ে দিলে আমরা অবশ্যই তোমার প্রতি ঈমান আনব। ফামা নাহনু লাকা বিমু'মিনীনের সেই একই ধাতু, সেই একই লাকা, শুধু উল্টো দিকে ঘোরানো। ৭:১৩৫ বলে, শাস্তি সরে যেতেই তারা কথা ভাঙল। ৭:১৩৬ জানায় শেষটা কী হল। আর ৪৩:৪৯ আয়াতে তারা তাঁর কাছে দোয়া চায় 'ইয়া আইয়ুহাস সাহির' বলে সম্বোধন করেই।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so none is brought here. And this needs saying plainly: the verse reports what Pharaoh's people said to a prophet sent to them, and the surah reports how their story ended. It licenses nothing against any living person or community, Copt, Egyptian or anyone else, and it gives no one the right to decide that a particular neighbour has closed his heart for good. Only Allah knows whose door is shut. The verse is held up as a mirror for the reader, not as a label for others.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীরেই এর সঙ্গে কোনো হাদীস যুক্ত করা হয়নি, তাই এখানেও কোনো হাদীস আনা হল না। আর একটা কথা সোজাসুজি বলা দরকার। আয়াতটি জানায়, তাদের কাছে পাঠানো এক নবীকে ফিরআউনের লোকেরা কী বলেছিল, আর সূরাটি জানায় তাদের কাহিনির শেষ কেমন হয়েছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, কিবতি হোক, মিসরীয় হোক বা অন্য কেউ, এ আয়াত কিছুরই অনুমতি দেয় না। কোনো নির্দিষ্ট প্রতিবেশীর অন্তর চিরতরে বন্ধ হয়ে গেছে, এমন রায় দেওয়ার অধিকারও কাউকে দেয় না। কার দরজা বন্ধ, তা শুধু আল্লাহই জানেন। আয়াতটি পাঠকের সামনে ধরা এক আয়না, অন্যের গায়ে সাঁটার লেবেল নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Door Unbolted",
+          "bn": "দরজার খিল খুলে রাখা"
+        },
+        "p": [
+          {
+            "en": "The posture is not confined to Pharaoh's court. It has a recognisable shape: the question is answered before it is asked, and the evidence is given its name in advance. Someone decides a colleague is ambitious, and every helpful act becomes a manoeuvre. A family decides a relative is difficult, and every apology becomes a tactic. A person decides a hard verse belongs to another age, and every explanation becomes special pleading. Nothing can count against the verdict, because the verdict has already allowed for everything that might come.",
+            "bn": "এই মনোভাব শুধু ফিরআউনের দরবারে সীমাবদ্ধ নয়। এর চেহারাটা চেনা যায়: প্রশ্ন ওঠার আগেই উত্তর ঠিক, প্রমাণ আসার আগেই তার নাম ঠিক। কেউ ধরে নিল সহকর্মীটি উচ্চাভিলাষী, ব্যস, তার প্রতিটি সাহায্য হয়ে গেল চাল। কোনো পরিবার ধরে নিল এক আত্মীয় ঝামেলার মানুষ, তার প্রতিটি ক্ষমা চাওয়া হয়ে গেল কৌশল। কেউ ধরে নিল কোনো কঠিন আয়াত অন্য যুগের জন্য, তখন যেকোনো ব্যাখ্যাই তার কাছে খোঁড়া অজুহাত। রায়ের বিরুদ্ধে কিছুই আর টেকে না, কারণ যা কিছু আসতে পারে, সবকিছুর হিসাব রায়ের মধ্যেই আগে থেকে ধরা আছে।"
+          },
+          {
+            "en": "As-Sa'di's measure makes a fair test to turn on oneself: is there a matter on which a sign's coming and its not coming would leave me exactly where I am? If so, the question is no longer about evidence. The glosses on li-tasharana point to what to look for underneath. These people feared being moved from what they were on. Often what answers for us is not a reason but an attachment, and it is easier to call the pull magic than to ask honestly where it is pulling.",
+            "bn": "সাদীর মাপকাঠিটা নিজের ওপর প্রয়োগ করে দেখার মতো: এমন কোনো বিষয় কি আছে, যেখানে নিদর্শন আসা আর না-আসা, দুটোই আমাকে ঠিক একই জায়গায় রেখে দেবে? যদি থাকে, তবে প্রশ্নটা আর প্রমাণের নয়। লিতাসহারানার ব্যাখ্যাগুলো দেখিয়ে দেয় নিচে কী খুঁজতে হবে। এই লোকেরা ভয় পাচ্ছিল নিজেদের অবস্থান থেকে সরে যাওয়ার। প্রায়ই আমাদের হয়ে যে জবাব দেয়, সে কোনো যুক্তি নয়, কোনো টান বা আসক্তি। টানটা কোন দিকে নিয়ে যাচ্ছে তা সৎভাবে জিজ্ঞেস করার চেয়ে তাকে জাদু বলে দেওয়া অনেক সহজ।"
+          },
+          {
+            "en": "The way out is small and practical. Before rejecting something, say what would change your mind, and mean it. Keep a short list of voices you have stopped hearing, and give one of them a fair hearing this month. When a reminder lands hard, let it stand for a day before naming it. And ask Allah for a heart that a sign can still reach, so that when one comes, as signs have come to every generation, it finds the bolt drawn back and someone willing to open.",
+            "bn": "বেরোনোর পথ ছোট আর হাতে-কলমে করার মতো। কোনো কিছু ফিরিয়ে দেওয়ার আগে বলুন, কী পেলে আপনার মত বদলাত, আর কথাটা মন থেকে বলুন। যাদের কথা শোনা বন্ধ করে দিয়েছেন, তাদের একটা ছোট তালিকা রাখুন, আর এ মাসে অন্তত একজনকে মন দিয়ে শুনুন। কোনো নসিহত গায়ে লাগলে নাম দেওয়ার আগে একটা দিন তাকে থাকতে দিন। আর আল্লাহর কাছে এমন এক অন্তর চান, যেখানে নিদর্শন এখনো পৌঁছাতে পারে। প্রতিটি যুগেই তো নিদর্শন এসেছে। যখন আসবে, সে যেন দেখে খিল খোলা, আর ভেতরে কেউ দরজা খুলতে প্রস্তুত।"
+          }
+        ]
+      }
+    ]
+  },
   "7:133": {
     "sections": [
       {
