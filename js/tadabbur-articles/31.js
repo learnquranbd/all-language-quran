@@ -591,6 +591,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "31:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Wisdom After the Challenge",
+          "bn": "চ্যালেঞ্জের পরে প্রজ্ঞা"
+        },
+        "p": [
+          {
+            "en": "The verse before closes on a challenge: this is the creation of Allah, so show Me what those besides Him have created (31:11). Then the surah turns from the sky, the mountains and the rain to a single man: wa-laqad atayna Luqmana al-hikma, and We certainly gave Luqman wisdom. The Muyassar paraphrases the whole verse in one breath: We gave a righteous servant from among Our servants, Luqman, wisdom, and We said to him, thank Allah for His favours upon you.",
+            "bn": "আগের আয়াত শেষ হয় এক চ্যালেঞ্জে: এ হলো আল্লাহর সৃষ্টি, এবার আমাকে দেখাও তিনি ছাড়া অন্যরা কী সৃষ্টি করেছে (৩১:১১)। এরপর সূরা আকাশ, পাহাড় আর বৃষ্টির কথা থেকে সরে একজন মানুষের দিকে ফেরে: ওয়া লাকাদ আতাইনা লুকমানাল হিকমাহ, আর আমি অবশ্যই লুকমানকে প্রজ্ঞা দিয়েছিলাম। মুয়াসসার পুরো আয়াতটা এক নিঃশ্বাসে বলে দেয়: আমার বান্দাদের মধ্যে এক নেককার বান্দা লুকমানকে আমি প্রজ্ঞা দিয়েছিলাম, আর তাকে বলেছিলাম, তোমার উপর আল্লাহর যত নিয়ামত, তার জন্য তাঁর শোকর আদায় করো।"
+          },
+          {
+            "en": "What that wisdom sounded like comes next. In 31:13 Luqman tells his son: O my son, do not associate anything with Allah; association is a great injustice. As-Sa'di says Allah mentions some of what shows Luqman's wisdom in that counsel, and so sets out the roots of wisdom and its great principles. Parts of the counsel are taken up at 31:14 and at 31:17 to 31:19. This verse holds the gift itself, given before a word of the counsel is spoken.",
+            "bn": "সেই প্রজ্ঞা শুনতে কেমন, তা আসে ঠিক পরেই। ৩১:১৩ আয়াতে লুকমান ছেলেকে বলেন: হে আমার বৎস, আল্লাহর সঙ্গে কিছুকে শরিক কোরো না; নিশ্চয় শিরক বিরাট যুলম। সা'দী বলেন, এই উপদেশে আল্লাহ লুকমানের প্রজ্ঞার কিছু নিদর্শন উল্লেখ করেছেন, আর তাতেই প্রজ্ঞার মূল ও বড় বড় নীতি তুলে ধরেছেন। উপদেশের কিছু অংশের আলোচনা আছে ৩১:১৪ আয়াতে এবং ৩১:১৭ থেকে ৩১:১৯ আয়াতে। এ আয়াতে আছে দানটি নিজেই, যা দেওয়া হয়েছিল উপদেশের একটি কথা বলার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lineage, Era and Trade",
+          "bn": "বংশ, যুগ আর পেশা"
+        },
+        "p": [
+          {
+            "en": "The verse names him and says nothing more of who he was. The commentaries fill the gap with reports, and the reports do not agree. Ibn Ishaq, as al-Qurtubi and al-Baghawi relay him, traces Luqman to Ba'ura' (al-Baghawi has Na'ur), son of Nahur, son of Tarih, who is Azar, the father of Ibrahim (AS). As-Suhayli, in al-Qurtubi, gives a different line and calls him a Nubian from Ayla. Wahb ibn Munabbih makes him the son of the sister of Ayyub (AS), and Muqatil the son of his maternal aunt.",
+            "bn": "আয়াতটি তাঁর নাম বলে, তিনি কে ছিলেন সে বিষয়ে আর কিছু বলে না। তাফসীরগুলো সেই ফাঁক ভরে নানা বর্ণনায়, আর বর্ণনাগুলো এক কথা বলে না। কুরতুবী ও বাগাভীর বরাতে ইবন ইসহাক লুকমানের বংশ নিয়ে যান বাউরা পর্যন্ত (বাগাভীতে নাউর), তারপর নাহুর, তারপর তারিহ, যিনি আযর, ইবরাহীম (আঃ)-এর পিতা। কুরতুবীতে সুহাইলী ভিন্ন এক বংশধারা দেন এবং তাঁকে আইলার এক নুবীয় বলেন। ওয়াহব ইবন মুনাব্বিহের মতে তিনি আইয়ুব (আঃ)-এর বোনের ছেলে, আর মুকাতিলের মতে তাঁর খালাতো ভাই।"
+          },
+          {
+            "en": "Al-Waqidi, in al-Baghawi and al-Qurtubi, makes him a judge among the Children of Israel, and Ibn Kathir notes others who place that judgeship in the time of Dawud (AS). Under the words it is said, al-Qurtubi adds that Luqman lived a thousand years and gave legal answers until Dawud (AS) was sent, then stopped, saying: should I not hold back, now that I have been spared the need? Even the trade differs: Khalid ar-Rab'i makes him a carpenter, Sa'id ibn al-Musayyib a tailor, others a shepherd.",
+            "bn": "বাগাভী ও কুরতুবীতে ওয়াকিদী তাঁকে বনী ইসরাঈলের এক বিচারক বলেন, আর ইবন কাসীর জানান, অন্যরা সেই বিচারকাজকে দাউদ (আঃ)-এর যুগে স্থাপন করেন। 'বলা হয়' কথাটি জুড়ে কুরতুবী আরও আনেন: লুকমান হাজার বছর বেঁচে ছিলেন, দাউদ (আঃ) প্রেরিত হওয়া পর্যন্ত ফতোয়া দিতেন, তারপর থেমে যান। তাঁর কথা ছিল: আমার প্রয়োজন যখন মিটিয়ে দেওয়া হয়েছে, তখন কি আমি থেমে যাব না? পেশা নিয়েও কথা এক নয়: খালিদ আর-রাবঈর মতে কাঠমিস্ত্রি, সাঈদ ইবনুল মুসাইয়িবের মতে দর্জি, অন্যদের মতে রাখাল।"
+          },
+          {
+            "en": "The reports also describe him, and that is said here once and plainly. Mujahid, in at-Tabari, calls him a Black slave with thick lips and cracked feet; Jabir ibn 'Abdullah, in Ibn Kathir, a short, flat-nosed man from Nubia. Both commentators carry what Sa'id ibn al-Musayyib told a Black man who came to him with a question: do not grieve because you are Black, for among the best of people were three of the Black people, Bilal, Mahja' the freed slave of 'Umar ibn al-Khattab, and Luqman the Wise, a Black Nubian with full lips.",
+            "bn": "বর্ণনাগুলো তাঁর চেহারার কথাও বলে, আর এখানে তা একবারই সোজাসুজি বলা হলো। তাবারীতে মুজাহিদ বলেন, তিনি ছিলেন মোটা ঠোঁট আর ফাটা পায়ের এক কৃষ্ণাঙ্গ গোলাম। ইবন কাসীরে জাবির ইবন আবদুল্লাহ (রাঃ) বলেন, খাটো, চ্যাপ্টা নাকের, নুবা অঞ্চলের মানুষ। এই দুই তাফসীরেই আছে, এক কৃষ্ণাঙ্গ লোক সাঈদ ইবনুল মুসাইয়িবের কাছে কিছু জানতে এলে তিনি বলেন: কালো বলে দুঃখ কোরো না। মানুষের মধ্যে শ্রেষ্ঠদের তিনজন ছিলেন কৃষ্ণাঙ্গ: বিলাল (রাঃ), উমর ইবনুল খাত্তাবের (রাঃ) আযাদ করা গোলাম মাহজা' (রাঃ), আর লুকমান হাকীম, পুরু ঠোঁটের এক কালো নুবীয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Righteous Servant or Prophet",
+          "bn": "নেককার বান্দা, নাকি নবী"
+        },
+        "p": [
+          {
+            "en": "Here lies the verse's main dispute. Ibn Kathir opens with it: the Salaf differed over whether Luqman was a prophet or a righteous servant without prophethood, and most held the second. In at-Tabari, Mujahid says Luqman was a righteous man and not a prophet, and Qatada that he was not a prophet and received no revelation. Sa'id ibn al-Musayyib, in Ibn Kathir and al-Qurtubi: Allah gave him wisdom and withheld prophethood from him. Al-Qurtubi calls this the view of the majority of the people of interpretation: he was a wali, a friend of Allah, not a prophet.",
+            "bn": "এ আয়াতের মূল মতভেদ এখানেই। ইবন কাসীর এ দিয়েই শুরু করেন: লুকমান নবী ছিলেন, নাকি নবুওয়াত ছাড়া এক নেককার বান্দা, এ নিয়ে সালাফ মতভেদ করেছেন, আর বেশিরভাগ দ্বিতীয় মতের পক্ষে। তাবারীতে মুজাহিদ বলেন, লুকমান ছিলেন নেককার মানুষ, নবী নন; কাতাদা বলেন, তিনি নবী ছিলেন না, তাঁর কাছে ওহিও আসেনি। ইবন কাসীর ও কুরতুবীতে সাঈদ ইবনুল মুসাইয়িব: আল্লাহ তাঁকে প্রজ্ঞা দিয়েছেন, নবুওয়াত দেননি। কুরতুবী একে তাফসীরবিদদের সংখ্যাগরিষ্ঠের মত বলেন: তিনি ছিলেন ওলী, আল্লাহর বন্ধু, নবী নন।"
+          },
+          {
+            "en": "The other view has one named holder. At-Tabari introduces it with the words others said he was a prophet, and gives a single report: 'Ikrima said, Luqman was a prophet. Al-Baghawi states that the scholars agreed he was wise and not a prophet, except 'Ikrima, who said he was one, and he was alone in this view. Al-Qurtubi names ash-Sha'bi beside 'Ikrima and draws the consequence: on their view, the wisdom in this verse would be prophethood. So the dispute runs through the verse's own key word, and how one reads al-hikma depends on which side one takes.",
+            "bn": "অন্য মতের প্রবক্তা হিসেবে নাম আছে একজনেরই। তাবারী মতটি শুরু করেন 'অন্যরা বলেন, তিনি নবী ছিলেন' বলে, আর একটিমাত্র বর্ণনা আনেন: ইকরিমা বলেন, লুকমান নবী ছিলেন। বাগাভী জানান, আলেমরা একমত যে তিনি প্রজ্ঞাবান ছিলেন, নবী ছিলেন না, কেবল ইকরিমা ছাড়া। তিনি তাঁকে নবী বলেছেন, আর এ মতে তিনি একা। কুরতুবী ইকরিমার পাশে শা'বীর নামও আনেন, আর এর ফলটা দেখিয়ে দেন: তাঁদের মতে এ আয়াতের হিকমা মানে নবুওয়াত। ফলে মতভেদটা আয়াতের মূল শব্দটির ভেতর দিয়েই বয়ে যায়। আল-হিকমাকে কীভাবে পড়বেন, তা নির্ভর করে আপনি কোন মত নেন তার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Weighing Leans",
+          "bn": "পাল্লা যেদিকে ঝোঁকে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the reasoning behind the majority. Some of the reports, he says, state outright that Luqman was not a prophet, and others point that way, because a man touched by slavery does not fit prophethood: messengers were sent from the noble lineages of their peoples. That is why most of the Salaf held he was not a prophet. The opposite view is transmitted only from 'Ikrima, if the chain to him is sound, for it comes through Jabir, who is Jabir ibn Yazid al-Ju'fi, and he is weak.",
+            "bn": "সংখ্যাগরিষ্ঠ মতের পেছনের যুক্তি ইবন কাসীর খুলে বলেন। তাঁর ভাষায়, কিছু বর্ণনায় সরাসরিই আছে যে লুকমান নবী ছিলেন না, আর কিছু বর্ণনা সেদিকে ইঙ্গিত করে। কারণ যাঁকে দাসত্ব ছুঁয়েছে, তাঁর সঙ্গে নবুওয়াত মেলে না: রাসূলরা প্রেরিত হতেন নিজ নিজ কওমের সম্ভ্রান্ত বংশ থেকে। এ কারণেই সালাফের অধিকাংশ বলেছেন, তিনি নবী ছিলেন না। উল্টো মতটি কেবল ইকরিমা থেকে বর্ণিত, তাও যদি তাঁর পর্যন্ত সনদ সহীহ হয়। কেননা তা এসেছে জাবিরের মাধ্যমে, আর এই জাবির হলেন জাবির ইবন ইয়াযীদ আল-জু'ফী, যিনি দুর্বল।"
+          },
+          {
+            "en": "Al-Qurtubi gives his own conclusion: the correct view is that he was a man made wise by the wisdom of Allah, and a judge among the Children of Israel. Ma'arif al-Qur'an takes the majority view as established and adds that the command be grateful could have reached him through ilham, the inspiration attributed to the friends of Allah. As-Sa'di declines to settle it: the commentators differed, and Allah mentions of him only that He gave him wisdom. The weighing is theirs, and it is reported here as theirs.",
+            "bn": "কুরতুবী নিজের সিদ্ধান্ত জানান: সঠিক কথা হলো, তিনি ছিলেন আল্লাহর দেওয়া প্রজ্ঞায় প্রজ্ঞাবান এক মানুষ, আর বনী ইসরাঈলের এক বিচারক। মাআরিফুল কুরআন সংখ্যাগরিষ্ঠের মতকে প্রতিষ্ঠিত ধরে নিয়ে যোগ করে: 'শোকর করো' আদেশটি তাঁর কাছে পৌঁছে থাকতে পারে ইলহামের মাধ্যমে, যে অন্তর্প্রেরণা আল্লাহর ওলীদের বেলায় বলা হয়। সা'দী মীমাংসায় যান না। তাঁর কথা: তাফসীরকারেরা মতভেদ করেছেন, আর আল্লাহ তাঁর সম্পর্কে কেবল এটুকুই বলেছেন যে তাঁকে প্রজ্ঞা দিয়েছেন। ওজন করার কাজটা তাঁদের, আর এখানে তা তাঁদের নামেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Held at a Distance",
+          "bn": "দূরে রাখা কয়েকটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir also relays, from Ibn Abi Hatim, a report from Qatada that Luqman was offered a choice between prophethood and wisdom and chose wisdom. He calls it a strange report, whose narrator Sa'id ibn Bashir has a weakness for which he was criticised, and sets beside it Sa'id ibn Abi 'Aruba's report from Qatada: understanding in Islam; he was not a prophet. Al-Baghawi gives the choice under the words some said, and Ma'arif al-Qur'an, after Ibn Kathir, calls it unusual. Nothing here rests on it.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিম থেকে কাতাদার একটি বর্ণনাও আনেন: লুকমানকে নবুওয়াত ও প্রজ্ঞার মধ্যে বেছে নিতে বলা হয়েছিল, আর তিনি প্রজ্ঞা বেছে নেন। তিনি একে অদ্ভুত বর্ণনা বলেন, যার বর্ণনাকারী সাঈদ ইবন বাশীরের দুর্বলতার জন্য তাঁর সমালোচনা হয়েছে। এর পাশে রাখেন সাঈদ ইবন আবী আরূবার সূত্রে কাতাদার কথা: ইসলামের সমঝ; তিনি নবী ছিলেন না। বাগাভী বেছে নেওয়ার কথাটি আনেন 'কেউ কেউ বলেন' বলে, আর মাআরিফুল কুরআন ইবন কাসীরের অনুসরণে একে অস্বাভাবিক বলে। এখানে কিছুই এর উপর দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "One report goes further, to the Prophet ﷺ himself. Al-Qurtubi brings it under the words it is narrated, from Ibn 'Atiyya with an addition from ath-Tha'labi: a report traced to Ibn 'Umar and ascribed to the Prophet ﷺ, concerning Luqman's standing. Al-Baghawi tells a version under it is narrated, ascribed to no one. Neither gives a chain or a grading, so it is only mentioned here: it is not retold, and nothing in this article is built on it.",
+            "bn": "একটি বর্ণনা আরও এগিয়ে নবী ﷺ পর্যন্ত পৌঁছায়। কুরতুবী একে আনেন 'বর্ণিত আছে' বলে, ইবন আতিয়্যা থেকে, সঙ্গে সা'লাবীর একটি সংযোজন: ইবন উমর (রাঃ)-এর সূত্রে নবী ﷺ-এর দিকে সম্বন্ধিত এক বর্ণনা, লুকমানের মর্যাদা নিয়ে। বাগাভী এর একটি রূপ আনেন 'বর্ণিত আছে' বলে, কারও দিকে সম্বন্ধ না করে। কেউই সনদ বা মান উল্লেখ করেননি। তাই এখানে কেবল এর উল্লেখ রইল। বর্ণনাটি পুনরায় বলা হয়নি, আর এ লেখার কিছুই এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Understanding, Intellect, Right Speech",
+          "bn": "সমঝ, বুদ্ধি, সঠিক কথা"
+        },
+        "p": [
+          {
+            "en": "What, then, was the wisdom? At-Tabari answers first: Allah gave Luqman understanding in religion, intellect, and rightness in speech, and he says the people of interpretation said the same. His chains from Mujahid give those three, without prophethood; another gives the single word al-sawab, rightness, and one transmitter adds, rightness outside prophethood. Qatada: understanding in Islam. Two further glosses from Mujahid stand apart: the Qur'an, in a chain with an unnamed link, and al-amana, trustworthiness.",
+            "bn": "তাহলে প্রজ্ঞাটা কী ছিল? তাবারী আগে উত্তর দেন: আল্লাহ লুকমানকে দিয়েছিলেন দ্বীনের সমঝ, বুদ্ধি আর কথায় সঠিকতা। তিনি জানান, তাফসীরবিদরাও এমনই বলেছেন। মুজাহিদ থেকে তাঁর সনদগুলো এই তিনটি জিনিসই দেয়, সঙ্গে 'নবুওয়াত ছাড়া' কথাটি। আরেক সনদে আছে একটিমাত্র শব্দ, আস-সাওয়াব, সঠিকতা; একজন বর্ণনাকারী যোগ করেন, নবুওয়াতের বাইরের সঠিকতা। কাতাদা বলেন: ইসলামের সমঝ। মুজাহিদের আরও দুটি ব্যাখ্যা আলাদা ধরনের। একটি হলো কুরআন, এমন সনদে যার এক বর্ণনাকারীর নাম নেই। অন্যটি আল-আমানাহ, বিশ্বস্ততা।"
+          },
+          {
+            "en": "Later commentators widen the circle. Al-Baghawi: intellect, knowledge and acting on it, and rightness in affairs. Al-Qurtubi: rightness in beliefs, understanding of religion, and intellect. Ibn Kathir: understanding, knowledge and expression, which his abridged English renders as eloquence. The Muyassar folds the early answer into its paraphrase: understanding of religion, soundness of intellect and rightness in speech. Taken together, the glosses reach from the tongue to the mind, to belief and to deeds, since al-Baghawi puts acting on knowledge inside the word itself.",
+            "bn": "পরের তাফসীরকারেরা পরিধিটা বাড়ান। বাগাভী: বুদ্ধি, জ্ঞান ও সেই জ্ঞান অনুযায়ী আমল, আর কাজকর্মে সঠিকতা। কুরতুবী: আকীদায় সঠিকতা, দ্বীনের সমঝ ও বুদ্ধি। ইবন কাসীর: বোধ, জ্ঞান ও প্রকাশক্ষমতা, যাকে তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণ বাগ্মিতা বলে অনুবাদ করে। মুয়াসসার প্রথম যুগের উত্তরটিই নিজের ভাষ্যে গেঁথে নেয়: দ্বীনের সমঝ, সুস্থ বুদ্ধি ও কথায় সঠিকতা। সব মিলিয়ে ব্যাখ্যাগুলো জিহ্বা থেকে মন, বিশ্বাস আর আমল পর্যন্ত ছড়িয়ে যায়, কারণ বাগাভী জ্ঞান অনুযায়ী আমলকে শব্দটির ভেতরেই রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Learned, Yet Not Wise",
+          "bn": "আলেম, তবু প্রাজ্ঞ নন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the sharpest line. Hikma, he says, is knowing the truth as it truly is, together with its wisdom: knowledge of the rulings and of the inner reasons and soundness within them. Then comes the sentence that carries his point: a person may be learned and still not be wise. Wisdom requires knowledge, and action as well, and for that reason, he says, it has been explained as beneficial knowledge and righteous deeds. On his account knowing alone does not reach the word; what is known has to be lived.",
+            "bn": "সবচেয়ে স্পষ্ট রেখাটি টানেন সা'দী। তাঁর মতে হিকমা হলো সত্যকে তার প্রকৃত রূপে জানা, সঙ্গে তার ভেতরের প্রজ্ঞাও জানা: বিধিবিধানের জ্ঞান, আর সেগুলোর ভেতরে থাকা রহস্য ও সুদৃঢ়তার পরিচয়। তারপর আসে তাঁর মূল বাক্য: মানুষ আলেম হয়েও প্রাজ্ঞ না হতে পারে। প্রজ্ঞা জ্ঞান দাবি করে, আমলও দাবি করে। এ কারণেই, তিনি বলেন, হিকমার ব্যাখ্যা করা হয়েছে উপকারী জ্ঞান ও নেক আমল দিয়ে। তাঁর হিসাবে কেবল জানলেই এ শব্দের নাগাল মেলে না। যা জানা হলো, তা জীবনে নামাতে হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an counts the word: hikma occurs in the Qur'an twenty times, carrying wisdom, knowledge, reason, forbearance, patience, prophethood and correctness of opinion. It quotes Abu Hayyan, for whom hikma is speech that teaches a lesson which goes down into the heart and is kept and passed on, and Ibn 'Abbas: intellect, understanding and intelligence. It sees no contradiction among the meanings, and closes on Thanawi's rendering: knowledge that has been put into practice. The same word, given to Dawud (AS), is taken up at 38:20.",
+            "bn": "মাআরিফুল কুরআন শব্দটা গুনে দেখায়: কুরআনে হিকমা এসেছে বিশ বার, অর্থ বহন করে প্রজ্ঞা, জ্ঞান, বুদ্ধি, সহনশীলতা, ধৈর্য, নবুওয়াত ও মতের নির্ভুলতা। সেখানে আবু হাইয়ানের কথা আছে: হিকমা এমন কথা, যার শিক্ষা অন্তরে গিয়ে বসে, মানুষ তা ধরে রাখে এবং অন্যের কাছে পৌঁছে দেয়। আছে ইবন আব্বাস (রাঃ)-এর কথাও: বুদ্ধি, বোধ ও মেধা। এসব অর্থের মধ্যে সেখানে কোনো বিরোধ দেখা হয় না, আর আলোচনা শেষ হয় থানভীর ব্যাখ্যায়: যে জ্ঞান বাস্তবে আমলে আনা হয়েছে। দাউদ (আঃ)-কে দেওয়া একই শব্দের আলোচনা আছে ৩৮:২০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sayings Kept Under His Name",
+          "bn": "তাঁর নামে রক্ষিত কথা"
+        },
+        "p": [
+          {
+            "en": "The commentaries also keep sayings that show the wisdom at work. At-Tabari, from 'Amr ibn Qays, has a man who once grazed sheep with Luqman ask what raised him so high, and the answer comes: truthful speech, and silence about what does not concern me. Al-Qurtubi notes that Luqman's sayings are many. Asked which people are worst, he said: the one who does not care if people see him doing wrong. Al-Qurtubi adds that this too is, in meaning, traced to the Prophet ﷺ, and cites a hadith that is general and not attached to this verse.",
+            "bn": "তাফসীরগুলো এমন কিছু কথাও ধরে রেখেছে, যাতে প্রজ্ঞাটা কাজে দেখা যায়। তাবারী আমর ইবন কাইসের সূত্রে আনেন, একসময় লুকমানের সঙ্গে ভেড়া চরাত এমন একজন তাঁকে জিজ্ঞেস করে, কিসে তিনি এত উঁচুতে উঠলেন। উত্তর আসে: সত্য কথা, আর যা আমার কাজের নয় তা নিয়ে চুপ থাকা। কুরতুবী বলেন, লুকমানের প্রজ্ঞার কথা অনেক। সবচেয়ে মন্দ মানুষ কে, জিজ্ঞেস করা হলে তিনি বলেন: সেই লোক, মানুষ তাকে মন্দ কাজ করতে দেখল কি না, তাতে যার কিছু যায় আসে না। কুরতুবী যোগ করেন, এ কথাও অর্থের দিক থেকে নবী ﷺ পর্যন্ত পৌঁছায়, আর একটি হাদীস আনেন। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "Al-Bukhari records it in his Sahih (6069): Narrated Abu Huraira: I heard Allah's Messenger (ﷺ) saying. \"All the sins of my followers will be forgiven except those of the Mujahirin (those who commit a sin openly or disclose their sins to the people). An example of such disclosure is that a person commits a sin at night and though Allah screens it from the public, then he comes in the morning, and says, 'O so-and-so, I did such-and-such (evil) deed yesterday,' though he spent his night screened by his Lord (none knowing about his sin) and in the morning he removes Allah's screen from himself.\"",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে (৬০৬৯) হাদীসটি এনেছেন। আবু হুরায়রা (রাঃ) বলেন, আমি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছি: \"আমার উম্মতের সবাই ক্ষমা পাবে, কেবল যারা প্রকাশ্যে গুনাহ জাহির করে তারা ছাড়া। আর নির্লজ্জতার মধ্যে এটাও পড়ে: কেউ রাতে কোনো কাজ করল, তারপর সকাল হলো, অথচ আল্লাহ তা ঢেকে রেখেছেন। তখন সে বলে, অমুক, আমি গতরাতে এই এই করেছি। অথচ তার রব সারারাত তা ঢেকে রেখেছিলেন, আর সকালে সে নিজেই নিজের উপর থেকে আল্লাহর পর্দা সরিয়ে দেয়।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks Inside the Gift",
+          "bn": "দানের ভেতরেই শোকর"
+        },
+        "p": [
+          {
+            "en": "Then an-ushkur li-llah, be grateful to Allah. At-Tabari paraphrases: praise Allah for the bounty He gave you, and makes the clause an explanation of the wisdom itself, since part of the wisdom Luqman was given was his thanking Allah for what He gave him. Al-Qurtubi gives two readings of the particle an: explanatory, meaning We said to him, be grateful; or forming a verbal noun, like Sibawayh's I wrote to him that he should stand, a reading Sibawayh thinks far-fetched. Az-Zajjaj reads purpose: We gave Luqman wisdom so that he would thank Allah.",
+            "bn": "তারপর আনিশকুর লিল্লাহ, আল্লাহর শোকর আদায় করো। তাবারীর ব্যাখ্যা: আল্লাহ তোমাকে যে অনুগ্রহ দিয়েছেন, তার জন্য তাঁর হামদ করো। আর বাক্যাংশটিকে তিনি প্রজ্ঞারই ব্যাখ্যা বানান, কারণ লুকমানকে যে প্রজ্ঞা দেওয়া হয়েছিল, আল্লাহর দানের জন্য তাঁর শোকর ছিল তারই অংশ। কুরতুবী 'আন' অব্যয়টির দুটি পাঠ দেখান। এক, ব্যাখ্যাসূচক: অর্থাৎ আমি তাকে বললাম, শোকর করো। দুই, ক্রিয়াকে বিশেষ্যে পরিণত করা, যেমন সিবাওয়াইহের উদাহরণ, আমি তাকে লিখলাম যে সে উঠুক; এ পাঠকে সিবাওয়াইহ দূরবর্তী মনে করেন। যাজ্জাজ উদ্দেশ্যের অর্থে পড়েন: আমি লুকমানকে প্রজ্ঞা দিলাম, যাতে সে আল্লাহর শোকর করে।"
+          },
+          {
+            "en": "Al-Qurtubi records one more reading under the words it is said: he was told to give thanks, he gave thanks, and he was wise by his thanks. Ma'arif al-Qur'an, taking the command as the content of the wisdom, concludes that gratitude for Allah's blessings is the greatest wisdom. Ibn Kathir names what the thanks were for: the favour by which Allah singled him out among his kind and his time. Al-Qurtubi defines thanks to Allah as obeying His commands, and as-Sa'di gives its purpose: that Allah bless the gift for him and increase him from His bounty.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি জুড়ে আরও একটি পাঠ আনেন: তাঁকে শোকর করতে বলা হলো, তিনি শোকর করলেন, আর সেই শোকরেই তিনি প্রজ্ঞাবান হলেন। মাআরিফুল কুরআন আদেশটিকে প্রজ্ঞারই বিষয়বস্তু ধরে সিদ্ধান্ত টানে: আল্লাহর নিয়ামতের শোকরই সবচেয়ে বড় প্রজ্ঞা। শোকর কিসের জন্য, ইবন কাসীর তা বলেন: সেই অনুগ্রহের জন্য, যা দিয়ে আল্লাহ তাঁকে তাঁর সমগোত্রীয় ও সমকালীন মানুষের মধ্যে আলাদা করেছিলেন। কুরতুবীর সংজ্ঞায় আল্লাহর শোকর হলো তাঁর আদেশের আনুগত্য। আর সা'দী এর উদ্দেশ্য বলেন: যাতে আল্লাহ সেই দানে তাঁর জন্য বরকত দেন এবং নিজ অনুগ্রহ থেকে আরও বাড়িয়ে দেন।"
+          },
+          {
+            "en": "The verse then says where thanks and its refusal land. At-Tabari: whoever thanks Allah thanks for himself, since Allah rewards that thanks abundantly and saves him by it from ruin; whoever denies the favour harms himself. Allah has no need of the thanks, which adds nothing to His authority, as denial takes nothing from His dominion. Hamid, he says, means praised in every state, whether the servant denies His favours or gives thanks. The same close is discussed at 27:40 and 35:15; here it returns the gift to where it began, with Allah.",
+            "bn": "এরপর আয়াত বলে দেয়, শোকর আর নাশোকরি কোথায় গিয়ে পড়ে। তাবারী: যে আল্লাহর শোকর করে, সে নিজের জন্যই করে, কারণ আল্লাহ সেই শোকরের বিনিময়ে প্রচুর সওয়াব দেন এবং এর মাধ্যমে তাকে ধ্বংস থেকে বাঁচান। আর যে নিয়ামত অস্বীকার করে, সে নিজেরই ক্ষতি করে। শোকরের কোনো প্রয়োজন আল্লাহর নেই। শোকর তাঁর কর্তৃত্বে কিছু যোগ করে না, যেমন অস্বীকারে তাঁর রাজত্ব থেকে কিছু কমে না। আর হামীদ, তিনি বলেন, মানে সব অবস্থায় প্রশংসিত, বান্দা তাঁর নিয়ামত অস্বীকার করুক বা শোকর করুক। একই সমাপ্তির আলোচনা আছে ২৭:৪০ ও ৩৫:১৫ আয়াতে। এখানে তা দানকে ফিরিয়ে নেয় সেখানে, যেখান থেকে তার শুরু: আল্লাহর কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "31:14": {
     "sections": [
       {

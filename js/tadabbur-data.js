@@ -51409,6 +51409,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give wanting Allah's Face, not a larger gift in return: what is meant to swell in people's wealth does not grow with Allah, and what is given for Him is what multiplies.",
     "lessonBn": "বড় কোনো ফেরত উপহারের আশায় নয়, আল্লাহর চেহারা চেয়ে দিন। মানুষের সম্পদে ফুলে ওঠার জন্য যা দেওয়া হয়, তা আল্লাহর কাছে বাড়ে না। তাঁর জন্য যা দেওয়া হয়, বহুগুণ হয় সেটাই।"
+  },
+  "31:12": {
+    "reflectionEn": "The verse before dares anyone to show what something besides Allah has created. Then the surah turns to one man and names his gift: wisdom. No title, no lineage and no wealth come with it. The first thing recorded of that wisdom is a command: be grateful to Allah. The wise one, it seems, is first of all the one who notices where his gifts came from. A plain account follows. Thanks profits the one who gives it, and ingratitude costs Allah nothing, for He needs no one and is praised either way. So what do I know that I have not yet lived by? And when something good reaches me, do I take the credit, or do I give thanks?",
+    "reflectionBn": "আগের আয়াত চ্যালেঞ্জ ছুড়ে দেয়: আল্লাহ ছাড়া অন্য কেউ কী সৃষ্টি করেছে, দেখাও। তারপর সূরা একজন মানুষের দিকে ফেরে, আর তাঁকে কী দেওয়া হয়েছিল তার নাম বলে: হিকমা, প্রজ্ঞা। সঙ্গে কোনো উপাধি নেই, বংশের পরিচয় নেই, ধনসম্পদের কথাও নেই। সেই প্রজ্ঞার যে কথাটি সবার আগে লেখা হয়েছে, তা এক আদেশ: আল্লাহর শোকর আদায় করো। জ্ঞানী মানুষ যেন সবার আগে সে-ই, যে খেয়াল করে তার নিয়ামতগুলো কোথা থেকে এল। তারপর সোজা হিসাব। শোকরের লাভ শোকরকারীর নিজেরই, আর নাশোকরিতে আল্লাহর কিছুই যায় আসে না। তিনি কারও মুখাপেক্ষী নন, সব অবস্থায় প্রশংসিত। তাহলে আমি কী জানি, যা এখনো জীবনে নামাইনি? আর ভালো কিছু হাতে এলে আমি কি কৃতিত্বটা নিজের ঘরে তুলি, নাকি শোকর করি?",
+    "pointsEn": [
+      "What is one thing I know to be right that I have not yet put into practice?",
+      "When did I last thank Allah for a particular gift by name, and not just in general?",
+      "Is my thanks only words, or does it show in how I use what I was given?",
+      "Which of my abilities do I quietly treat as my own achievement rather than as something given?",
+      "When I neglect gratitude, do I picture Allah losing something, or do I see that the loss is mine?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা আমি সঠিক বলে জানি, অথচ এখনো আমলে আনিনি?",
+      "শেষ কবে আল্লাহর কোনো নির্দিষ্ট নিয়ামতের নাম ধরে শোকর করেছি, শুধু মোটা দাগে নয়?",
+      "আমার শোকর কি কেবল মুখের কথা, নাকি যা পেয়েছি তা কীভাবে কাজে লাগাই, তাতেও তার ছাপ পড়ে?",
+      "আমার কোন যোগ্যতাকে আমি মনে মনে নিজের কামাই ভাবি, দান বলে দেখি না?",
+      "শোকরে গাফিলতি করলে আমি কি ভাবি আল্লাহর কিছু কমে গেল, নাকি বুঝি ক্ষতিটা আমারই?"
+    ],
+    "lessonEn": "Count wisdom and every gift as given by Allah: thank Him for them and act on what you know, for the good of that thanks comes back to you.",
+    "lessonBn": "প্রজ্ঞা আর প্রতিটি নিয়ামতকে আল্লাহর দান বলে জানুন। এর জন্য তাঁর শোকর করুন, যা জানেন তা আমলে আনুন, কারণ সেই শোকরের লাভ আপনার কাছেই ফিরে আসে।"
   }
 };
 
