@@ -52829,6 +52829,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every soul is repaid exactly for what it earned, with nothing docked and nothing added. Deal justly with others now, and prepare for a reckoning that is swift and near.",
     "lessonBn": "প্রত্যেক প্রাণ তার উপার্জনের ঠিক ঠিক প্রতিফল পাবে, কিছু কাটা হবে না, কিছু চাপানোও হবে না। তাই এখনই অন্যদের সঙ্গে ইনসাফ করুন, আর দ্রুত ও নিকটবর্তী হিসাবের জন্য প্রস্তুত হোন।"
+  },
+  "41:28": {
+    "reflectionEn": "The passage has just heard people tell each other not to listen to this Qur'an and to drown it out with noise. Now it names where that road ends: the Fire, a home they will not leave, a recompense for rejecting signs that were clear. The name it gives them, enemies of Allah, is His to give, and the verse keeps it on those it describes. It is not a label for me to fasten on anyone I know. What it leaves me is a question about my own listening. When the Qur'an is recited near me, do I stop? Do I let its proofs reach me, or talk over them? And what noise in my day keeps me from hearing it at all?",
+    "reflectionBn": "আগের আয়াতে কিছু লোক একে অপরকে বলছিল, এ কুরআন শুনো না, পড়ার সময় হট্টগোল করো। এবার আয়াতটি জানিয়ে দেয় সে পথ কোথায় গিয়ে থামে: জাহান্নাম, এমন আবাস যেখান থেকে আর বের হওয়া নেই, স্পষ্ট নিদর্শন অস্বীকার করার প্রতিফল। তাদের যে নাম এখানে দেওয়া হলো, আল্লাহর দুশমন, সে নাম দেওয়ার অধিকার তাঁরই। আয়াত সে নাম রেখেছে তাদের উপরেই, যাদের কথা সে বলছে। আমার চেনা কারও গায়ে সেঁটে দেওয়ার জন্য এ নাম নয়। আমার জন্য আয়াতটি রেখে যায় নিজের কান নিয়ে প্রশ্ন। আশপাশে কুরআন তিলাওয়াত হলে আমি কি থামি? তার দলিলগুলোকে কি ভেতরে পৌঁছাতে দিই, নাকি তার উপর দিয়ে কথা বলে যাই? আর আমার দিনের কোন শোরগোল আমাকে তা শুনতেই দেয় না?",
+    "pointsEn": [
+      "When the Qur'an is recited near me, do I fall quiet and listen, or carry on as if it were background sound?",
+      "What noise in my own day, a screen, a habit or a crowd, most often drowns out what I already know is true?",
+      "Is there a sign I have seen clearly, in the Qur'an or in my own life, that I still keep pushing away?",
+      "When I read a verse like this, do I look for someone to fit the name on, or do I check my own heart first?",
+      "What could I do this week to help someone hear the Qur'an, rather than turn them away from it?"
+    ],
+    "pointsBn": [
+      "আমার আশপাশে কুরআন তিলাওয়াত হলে আমি কি চুপ করে শুনি, নাকি পেছনের আওয়াজ ভেবে নিজের কাজ চালিয়ে যাই?",
+      "আমার দিনের কোন শোরগোল, হোক তা স্ক্রিন, অভ্যাস বা ভিড়, আমার জানা সত্যটাকে সবচেয়ে বেশি চাপা দেয়?",
+      "কুরআনে বা নিজের জীবনে এমন কোনো নিদর্শন কি দেখেছি, যা স্পষ্ট বুঝেও এখনো ঠেলে সরিয়ে রাখছি?",
+      "এমন আয়াত পড়ে আমি কি নামটা বসানোর মতো কাউকে খুঁজি, নাকি আগে নিজের অন্তরটা দেখে নিই?",
+      "কাউকে কুরআন থেকে ফিরিয়ে না দিয়ে বরং তা শুনতে সাহায্য করতে এ সপ্তাহে আমি কী করতে পারি?"
+    ],
+    "lessonEn": "Listen when the Qur'an is recited and let its clear signs reach you; this verse shows where rejecting them ends, as a warning to heed, not a label to hand out.",
+    "lessonBn": "কুরআন তিলাওয়াত হলে মন দিয়ে শুনুন, তার স্পষ্ট নিদর্শনকে অন্তরে পৌঁছাতে দিন। সেগুলো অস্বীকারের পরিণাম এ আয়াত দেখায় সতর্ক হওয়ার জন্য, কারও গায়ে তকমা লাগানোর জন্য নয়।"
   }
 };
 

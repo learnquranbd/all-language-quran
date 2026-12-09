@@ -1463,6 +1463,138 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Noise Was Heading",
+          "bn": "হট্টগোলের পথ কোথায় থামে"
+        },
+        "p": [
+          {
+            "en": "Dhalika jaza'u a'da'i-llahi an-nar; lahum fiha daru-l-khuld; jaza'an bima kanu bi-ayatina yajhadun: that is the recompense of the enemies of Allah, the Fire; for them in it is the abode of eternity, a recompense for their rejecting Our signs. The verse is fourteen Arabic words long, and it comes straight after a scene of chosen deafness. In 41:26 the deniers tell each other not to listen to this Qur'an and to make noise over it, hoping to prevail. In 41:27 Allah promises them a severe punishment and a recompense for the worst of what they used to do.",
+            "bn": "যালিকা জাযাউ আ'দাইল্লাহিন নার; লাহুম ফীহা দারুল খুলদ; জাযাআম বিমা কানূ বিআয়াতিনা ইয়াজহাদূন: এ-ই আল্লাহর দুশমনদের প্রতিফল, জাহান্নাম; সেখানে তাদের জন্য আছে চিরকালের আবাস, আমার নিদর্শনগুলো অস্বীকার করার প্রতিফল হিসেবে। আরবিতে আয়াতটি চৌদ্দ শব্দের। এর ঠিক আগে আছে জেনেশুনে কান বন্ধ রাখার এক দৃশ্য। ৪১:২৬ আয়াতে অস্বীকারকারীরা একে অপরকে বলে, এ কুরআন শুনো না, পড়ার সময় হট্টগোল করো, তাহলে হয়তো জিতে যাবে। ৪১:২৭ আয়াতে আল্লাহ অঙ্গীকার করেন, তাদের কঠিন শাস্তির স্বাদ দেবেন এবং তাদের নিকৃষ্টতম কাজের প্রতিফল দেবেন।"
+          },
+          {
+            "en": "Ibn Kathir introduces 41:27 as Allah taking the Qur'an's side and exacting retribution from those among the people of disbelief who showed it hostility, in return for what they resorted to against the Qur'an and on hearing it. His commentary adds nothing of its own on this verse: the English abridgement quotes it together with 41:29 and comments only on the next verse, so his remarks belong there. The commentators who do stop here are at-Tabari, al-Qurtubi, al-Baghawi, as-Sa'di and the Muyassar. Their glosses are short, so each clause below rests on a few lines of their Arabic.",
+            "bn": "৪১:২৭ আয়াতের শুরুতে ইবন কাসীর বলেন, আল্লাহ এখানে কুরআনের পক্ষ নিচ্ছেন। কুফরির লোকদের মধ্যে যারা কুরআনের সঙ্গে শত্রুতা করেছে, তিনি তাদের থেকে বদলা নিচ্ছেন। এ বদলা কুরআনের বিরুদ্ধে আর তা শোনার সময় তারা যে পথ ধরেছিল তার। এ আয়াতে তাঁর নিজস্ব কোনো ব্যাখ্যা নেই। ইংরেজি সংক্ষিপ্ত সংস্করণ আয়াতটি ৪১:২৯-এর সঙ্গে একসঙ্গে উদ্ধৃত করে আর কথা বলে শুধু পরের আয়াত নিয়ে, তাই তাঁর মন্তব্য সেখানকার। এখানে যাঁরা থেমে ব্যাখ্যা দেন, তাঁরা তাবারী, কুরতুবী, বাগাভী, সা'দী ও মুয়াসসার। তাঁদের টীকা ছোট। তাই নিচের প্রতিটি অংশ দাঁড়িয়ে আছে তাঁদের আরবির কয়েক লাইনের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "That, Pointing Back",
+          "bn": "যালিকার ইশারা পেছনে"
+        },
+        "p": [
+          {
+            "en": "The verse opens with dhalika, that, and the commentators agree that it points back, though not to quite the same thing. At-Tabari reads the opening as: this recompense, with which these who disbelieved from among the idolaters of Quraysh are requited, is the recompense of the enemies of Allah. For him the word is the requital itself, and the people are the ones just described in 41:26 and 41:27, whom he names as the idolaters of Quraysh. The Muyassar repeats his sentence almost word for word but leaves Quraysh out, keeping it general: these who disbelieved.",
+            "bn": "আয়াত শুরু হয় যালিকা দিয়ে, মানে ওটা। তাফসীরকারেরা একমত যে শব্দটি পেছনের দিকে ইশারা করে, তবে ঠিক একই জিনিসের দিকে নয়। তাবারী শুরুর অংশটা পড়েন এভাবে: কুরাইশের মুশরিকদের মধ্যে যারা কুফরি করেছে, তাদের যে প্রতিফল দেওয়া হয়, সেটাই আল্লাহর দুশমনদের প্রতিফল। তাঁর কাছে শব্দটি প্রতিফলকেই বোঝায়। আর লোকগুলো তারাই, যাদের কথা ৪১:২৬ ও ৪১:২৭ আয়াতে এইমাত্র এসেছে, তিনি যাদের চিহ্নিত করেন কুরাইশের মুশরিক বলে। মুয়াসসার প্রায় হুবহু তাঁর বাক্যটিই বলে, তবে কুরাইশের নাম বাদ দিয়ে কথাটা সাধারণ রাখে: এই কুফরকারীরা।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi point instead to the punishment just named. Al-Qurtubi glosses dhalika as that severe punishment, and al-Baghawi as the severe punishment that has been mentioned, both reaching back to 'adhaban shadidan, a severe punishment, in 41:27. The difference is slight: at-Tabari's reading points to the requital and theirs to the punishment, and both stand in the verse before. What they share matters more. 41:28 does not open a new subject. It tells a reader who has just watched the noise-makers what end the previous verse promised them.",
+            "bn": "কুরতুবী ও বাগাভী ইশারাটা দেখেন এইমাত্র বলা শাস্তির দিকে। কুরতুবী যালিকার ব্যাখ্যা করেন, ওই কঠিন শাস্তি। বাগাভী বলেন, যে কঠিন শাস্তির কথা বলা হলো। দুজনেই ফিরে যান ৪১:২৭ আয়াতের আযাবান শাদীদান, অর্থাৎ কঠিন শাস্তি, কথাটির কাছে। পার্থক্যটা সামান্য। তাবারীর পাঠে ইশারা প্রতিফলের দিকে, তাঁদের পাঠে শাস্তির দিকে, আর দুটোই আগের আয়াতে আছে। মিলের জায়গাটাই বেশি জরুরি। ৪১:২৮ নতুন কোনো প্রসঙ্গ খোলে না। শোরগোলকারীদের দৃশ্য যে পাঠক এইমাত্র দেখলেন, আয়াতটি তাঁকে জানিয়ে দেয়, আগের আয়াত তাদের কোন পরিণামের কথা দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word for an Answer",
+          "bn": "এক শব্দের উত্তর"
+        },
+        "p": [
+          {
+            "en": "Then comes a single word: an-nar, the Fire. At-Tabari marks a turn here. Allah, he says, then began a fresh report about the nature of that recompense and what it is, and said: it is the Fire. An-nar is therefore an explanation of the recompense and a rendering of it, and it takes the nominative case by being referred back to it. Al-Baghawi says the same in fewer words: then He explained that recompense, saying the Fire, meaning it is the Fire. The recompense was first named in general; one word now gives it a place.",
+            "bn": "তারপর আসে একটিমাত্র শব্দ: আন-নার, আগুন। তাবারী এখানে একটা মোড় দেখেন। তিনি বলেন, এরপর আল্লাহ নতুন করে খবর দিতে শুরু করলেন, সেই প্রতিফলের ধরন কী আর তা আসলে কী, এবং বললেন: তা আগুন। তাই আন-নার প্রতিফলের ব্যাখ্যা, তার অনুবাদও বলা যায়। প্রতিফলের দিকে ফিরে যায় বলেই শব্দটি পেশযুক্ত, মারফূ'। বাগাভী একই কথা বলেন আরও কম শব্দে: এরপর তিনি সে প্রতিফল খুলে বললেন, বললেন আগুন, অর্থাৎ তা আগুন। প্রতিফলের কথা প্রথমে এসেছিল সাধারণভাবে। এবার এক শব্দে তার ঠিকানা মিলল।"
+          },
+          {
+            "en": "Al-Qurtubi lays out the grammar with two options and does not choose between them. Dhalika is the subject and jaza' the predicate; an-nar is either a substitute (badal) for jaza', or the predicate of a subject left unstated: it is the Fire. Either way, he says, the clause stands as an explanation of the first. Al-Baghawi's gloss, it is the Fire, supplies exactly that unstated subject. The sense does not change on any account: the verse names a recompense and then says at once what it is, before saying anything about how long it lasts.",
+            "bn": "কুরতুবী ব্যাকরণটা সাজান দুটি সম্ভাবনা রেখে, কোনোটিকে বেছে নেন না। যালিকা উদ্দেশ্য, জাযা বিধেয়। আন-নার হয় জাযার বদল, অর্থাৎ তার জায়গায় বসা পদ, নয়তো এমন এক উদ্দেশ্যের বিধেয়, যা উহ্য আছে: তা আগুন। যেভাবেই ধরা হোক, তিনি বলেন, এ বাক্যাংশ প্রথম বাক্যের ব্যাখ্যা হিসেবে বসেছে। বাগাভীর টীকা, তা আগুন, ঠিক সেই উহ্য উদ্দেশ্যটাই পূরণ করে দেয়। কোনো বিশ্লেষণেই অর্থ বদলায় না। আয়াত আগে একটা প্রতিফলের নাম নেয়, সঙ্গে সঙ্গে বলে দেয় তা কী, তারপর বলে তা কতকাল থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Carries This Name",
+          "bn": "এ নাম কাদের"
+        },
+        "p": [
+          {
+            "en": "A'da' Allah, the enemies of Allah, is the verse's name for those it describes, and the same phrase opened the scene at 41:19, where they are gathered to the Fire. As-Sa'di defines them: those who made war on Him and on His friends, through disbelief and denial, through disputation and through fighting. At-Tabari, as seen above, speaks of the disbelievers among the idolaters of Quraysh who receive this recompense. Ibn Kathir, introducing 41:27, speaks of those who showed hostility to the Qur'an. As-Sa'di and Ibn Kathir describe the enmity by what was done: war on Allah and His friends, hostility to His revelation.",
+            "bn": "আ'দাউল্লাহ, আল্লাহর দুশমন: আয়াত যাদের বর্ণনা দিচ্ছে, তাদের নাম এটাই। ৪১:১৯ আয়াতে এ নাম দিয়েই দৃশ্যটা শুরু হয়েছিল, যেখানে তাদের আগুনের দিকে জড়ো করা হয়। সা'দী তাদের পরিচয় দেন এভাবে: যারা কুফরি ও মিথ্যা প্রতিপন্ন করার মাধ্যমে, তর্কবিতর্ক ও লড়াইয়ের মাধ্যমে আল্লাহর বিরুদ্ধে আর তাঁর ওলীদের বিরুদ্ধে যুদ্ধ করেছে। তাবারী, আগেই যেমন দেখা গেল, কথা বলেন কুরাইশের মুশরিকদের মধ্যকার কাফিরদের নিয়ে, যাদের এ প্রতিফল দেওয়া হয়। ৪১:২৭ আয়াতের শুরুতে ইবন কাসীর বলেন তাদের কথা, যারা কুরআনের সঙ্গে শত্রুতা করেছে। সা'দী ও ইবন কাসীর শত্রুতাকে চেনান কাজ দিয়ে: আল্লাহ ও তাঁর ওলীদের বিরুদ্ধে যুদ্ধ, তাঁর বাণীর প্রতি বৈরিতা।"
+          },
+          {
+            "en": "That name stays where the Qur'an puts it. The verse describes the end of those the text itself calls enemies of Allah, and it licenses nothing against any living person or community. No reader may lift the title from this verse and fix it on a neighbour, an opponent or a people: Allah gives the name, and the Qur'an has already said to whom. The lesson the Muyassar draws from the verse is about conduct rather than about people to be named, and it is taken up at the end of this article.",
+            "bn": "নামটা থাকবে সেখানেই, যেখানে কুরআন তা রেখেছে। কুরআন নিজে যাদের আল্লাহর দুশমন বলেছে, আয়াতটি তাদের পরিণামের বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। এ আয়াত থেকে খেতাবটা তুলে নিয়ে প্রতিবেশী, প্রতিপক্ষ বা কোনো জাতির গায়ে বসানোর অধিকার কোনো পাঠকের নেই। নাম দেন আল্লাহ, আর কাদের দিয়েছেন তা কুরআন আগেই বলে দিয়েছে। মুয়াসসার আয়াত থেকে যে শিক্ষা টানে, তা আচরণ নিয়ে, নাম ধরে কাউকে চিহ্নিত করা নিয়ে নয়। সে কথা আসবে এ লেখার শেষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Home That Is the Fire",
+          "bn": "আগুনই যখন ঘর"
+        },
+        "p": [
+          {
+            "en": "Lahum fiha daru-l-khuld: for them in it is the abode of eternity. The wording holds a small puzzle. The Fire has just been named as the recompense, and now an abode is said to be in it, as if the abode were something other than the Fire. At-Tabari meets the question head on. The abode which Allah says is theirs in the Fire, he writes, is the Fire itself. The phrasing is good Arabic, he explains, because the two words differ: abode and Fire are two words for the one place.",
+            "bn": "লাহুম ফীহা দারুল খুলদ: সেখানে তাদের জন্য আছে চিরকালের আবাস। শব্দগুলোর মধ্যে ছোট একটা ধাঁধা আছে। আগুনকে এইমাত্র প্রতিফল বলা হলো, এখন বলা হচ্ছে আবাসটা তার ভেতরে, যেন আবাস আগুন ছাড়া অন্য কিছু। তাবারী প্রশ্নটার মুখোমুখি হন সরাসরি। তিনি লেখেন, আগুনের ভেতরে যে আবাস তাদের জন্য বলে আল্লাহ জানিয়েছেন, তা আগুনই। তাঁর ব্যাখ্যায় আরবিতে এ বাক্য সুন্দর, কারণ শব্দ দুটি আলাদা। আবাস আর আগুন একই জায়গার দুই নাম।"
+          },
+          {
+            "en": "He gives an example from ordinary speech. One says: you have, of your town, a fine home, and of Kufa a noble home, when the home meant is Kufa, and the town itself. The home is not a building inside the town; it is the town, called by another word, and the change of word lets the sentence sound natural. So here the Fire is their home, named twice. Al-Baghawi does not take up the puzzle. He glosses fiha simply as in the Fire, and passes on to what kind of abode it is.",
+            "bn": "সাধারণ কথাবার্তা থেকে তিনি একটা উদাহরণ দেন। লোকে বলে: তোমার শহর থেকে তোমার জন্য আছে ভালো এক ঘর, আর কূফা থেকে সম্মানজনক এক ঘর। অথচ ঘর বলতে বোঝানো হচ্ছে কূফাকেই, শহরটাকেই। ঘরটা শহরের ভেতরের কোনো দালান নয়। শহরটাকেই অন্য শব্দে ডাকা হয়েছে, আর শব্দ বদলানোয় কথাটা স্বাভাবিক শোনায়। এখানেও তেমনি আগুনই তাদের ঘর, দুই নামে বলা। বাগাভী ধাঁধাটায় যান না। তিনি ফীহার মানে করেন সোজাসুজি, আগুনের মধ্যে, তারপর চলে যান আবাসটা কেমন সে কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Staying With No Term Set",
+          "bn": "মেয়াদহীন অবস্থান"
+        },
+        "p": [
+          {
+            "en": "Khuld is staying, and each commentator defines it in his own words. At-Tabari: the abode of remaining and lingering, without end or term. Al-Baghawi: the abode of residence, from which there is no moving away. The Muyassar: the abode of lasting permanence. As-Sa'di adds what that permanence means for those inside it: an abiding without end, in which the punishment is not lightened for them for an hour, and they are given no help. Three of the four speak of duration; as-Sa'di speaks of what that duration is like to live through.",
+            "bn": "খুলদ মানে থেকে যাওয়া। প্রত্যেক তাফসীরকার নিজের ভাষায় এর সংজ্ঞা দেন। তাবারী: থাকা আর অবস্থান করার ঘর, যার কোনো শেষ নেই, কোনো মেয়াদ নেই। বাগাভী: বসবাসের ঘর, যেখান থেকে অন্য কোথাও সরে যাওয়া নেই। মুয়াসসার: স্থায়ী, চিরকালের ঘর। সা'দী যোগ করেন, ভেতরের মানুষের কাছে এ স্থায়িত্বের মানে কী: এমন চিরস্থায়ী অবস্থান, যেখানে এক ঘণ্টার জন্যও তাদের শাস্তি হালকা করা হয় না, আর কেউ তাদের সাহায্যও করে না। চারজনের তিনজন বলেন সময়ের দৈর্ঘ্য নিয়ে। সা'দী বলেন, সে সময়টা কাটাতে কেমন লাগে।"
+          },
+          {
+            "en": "The surah has already said as much in other words. In 41:24 the Fire is called a residence for them: if they endure, it remains their residence, and if they ask to be allowed to make amends, they will not be among those allowed. Here that residence acquires its name, dar, a house, and its term, khuld. A house is normally where a person comes back to and settles; this house, in al-Baghawi's words, has no moving out of it. The verse names the place and its length, and then turns straight to the reason.",
+            "bn": "সূরাটি অন্য শব্দে এ কথা আগেই বলেছে। ৪১:২৪ আয়াতে আগুনকে বলা হয়েছে তাদের আবাস: তারা সবর করলেও আগুনই তাদের ঠিকানা, আর সন্তুষ্টি অর্জনের সুযোগ চাইলেও সে সুযোগ তাদের দেওয়া হবে না। এখানে সেই আবাস পেল তার নাম, দার, অর্থাৎ ঘর, আর তার মেয়াদ, খুলদ। ঘর সাধারণত এমন জায়গা, যেখানে মানুষ ফিরে আসে, থিতু হয়। এ ঘর থেকে, বাগাভীর ভাষায়, বের হয়ে অন্য কোথাও যাওয়া নেই। জায়গাটার নাম আর মেয়াদ বলে দিয়েই আয়াত সরাসরি চলে যায় কারণের কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proofs Refused, Recompense Given",
+          "bn": "প্রত্যাখ্যাত দলিল, প্রাপ্য প্রতিফল"
+        },
+        "p": [
+          {
+            "en": "Jaza'an bima kanu bi-ayatina yajhadun: a recompense for their rejecting Our signs. The word for recompense opens the verse and closes it, so the whole statement sits inside it. At-Tabari paraphrases the clause in Allah's voice: We did to them what We did, requiting them with the Fire for their deed, as a recompense from Us for their rejecting, in this world, Our signs by which We argued against them. The verb is cast as something they kept doing, kanu yajhadun, they used to reject: a settled practice, not a single moment.",
+            "bn": "জাযাআম বিমা কানূ বিআয়াতিনা ইয়াজহাদূন: আমার নিদর্শনগুলো অস্বীকার করার প্রতিফল হিসেবে। প্রতিফল শব্দ দিয়ে আয়াত শুরু, প্রতিফল দিয়েই শেষ, পুরো কথাটা যেন সেই শব্দে ঘেরা। তাবারী অংশটির ব্যাখ্যা দেন আল্লাহর জবানিতে: তাদের সঙ্গে আমি যা করলাম, তাদের কাজের বদলে আগুন দিয়ে যে প্রতিফল দিলাম, তা আমার পক্ষ থেকে প্রতিফল। কারণ দুনিয়ায় তারা আমার সেই নিদর্শনগুলো অস্বীকার করেছিল, যা দিয়ে আমি তাদের বিরুদ্ধে দলিল দাঁড় করিয়েছিলাম। ক্রিয়াটি এসেছে কানূ ইয়াজহাদূন রূপে, তারা অস্বীকার করে চলত। এ এক পাকা অভ্যাসের বর্ণনা, এক মুহূর্তের নয়।"
+          },
+          {
+            "en": "What are the signs? For at-Tabari, the signs by which Allah argued against them. For the Muyassar, Our arguments and Our proofs. As-Sa'di calls them clear signs and decisive proofs that yield certainty, and draws his conclusion: the greatest wrong and the worst obstinacy is to reject them and disbelieve in them. Notice also the voice. The verse speaks of Allah by name at its start, in the enemies of Allah, and closes with Allah speaking of Our signs. He who names the enemies claims the rejected signs as His own.",
+            "bn": "নিদর্শন বলতে কী? তাবারীর কাছে, যেসব নিদর্শন দিয়ে আল্লাহ তাদের বিরুদ্ধে দলিল দিয়েছেন। মুয়াসসারের কাছে, আমার যুক্তি আর আমার প্রমাণ। সা'দী সেগুলোকে বলেন স্পষ্ট নিদর্শন, অকাট্য প্রমাণ, যা ইয়াকীন এনে দেয়। তারপর তিনি সিদ্ধান্ত টানেন: এগুলো অস্বীকার করা আর এগুলোর প্রতি কুফরি করাই সবচেয়ে বড় জুলুম, সবচেয়ে বড় হঠকারিতা। বলার ধরনটাও খেয়াল করুন। আয়াতের শুরুতে আল্লাহর কথা আসে তাঁর নাম ধরে: আল্লাহর দুশমন। শেষে তিনি নিজেই বলেন: আমার নিদর্শন। যিনি দুশমনদের নাম দিলেন, প্রত্যাখ্যাত নিদর্শনগুলোকে তিনি নিজের বলে দাবি করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silence Where They Made Noise",
+          "bn": "শোরগোলের জায়গায় নীরবতা"
+        },
+        "p": [
+          {
+            "en": "The Muyassar ends its gloss with a lesson drawn from the verse itself: it shows how grave a crime it is to turn people away from the Qur'an and to bar them from reflecting on it and from its guidance, by whatever means. That reaches back to 41:26, where the means was noise. Ma'arif al-Qur'an, commenting on 41:26, draws the duty that answers it: making noise to disturb the recitation is a sign of disbelief, while listening quietly when the Qur'an is recited is necessary and a sign of faith. Ibn Kathir, on the same verse, cites 7:204: when the Qur'an is recited, listen to it and be silent.",
+            "bn": "মুয়াসসার তার টীকা শেষ করে আয়াত থেকেই টানা এক শিক্ষা দিয়ে। মানুষকে মহান কুরআন থেকে ফিরিয়ে রাখা, তার তাদাব্বুর আর হিদায়াত থেকে আটকে দেওয়া, যে উপায়েই হোক, কত বড় অপরাধ, আয়াতটি তা দেখায়। কথাটা ফিরে যায় ৪১:২৬ আয়াতে, যেখানে উপায় ছিল শোরগোল। মাআরিফুল কুরআন ৪১:২৬ আয়াতের আলোচনায় এর বিপরীত দায়িত্বটা টানে: তিলাওয়াতে বিঘ্ন ঘটাতে শোরগোল করা কুফরের আলামত, আর কুরআন তিলাওয়াতের সময় চুপ করে শোনা ওয়াজিব এবং ঈমানের আলামত। একই আয়াতের আলোচনায় ইবন কাসীর ৭:২০৪ উদ্ধৃত করেন: যখন কুরআন পড়া হয়, মন দিয়ে শোনো আর চুপ থাকো।"
+          },
+          {
+            "en": "None of the commentaries consulted here attaches a hadith to this verse, so none is quoted. What the verse leaves a living reader is a choice the passage has already laid out. The deniers chose noise, and the verse names where that ended for them. A reader can take the other path: fall silent when the Qur'an is recited, let its proofs land rather than talking over them, and never become the noise that keeps someone else from hearing it. The verse is a warning to be heeded, not a list of names to be drawn up.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত হলো না। জীবিত পাঠকের জন্য আয়াতটি রেখে যায় একটা বাছাই, যার ছক আগের আয়াতগুলোতেই আঁকা। অস্বীকারকারীরা বেছে নিয়েছিল শোরগোল, আর আয়াত জানিয়ে দেয় তার শেষ কোথায় হয়েছিল। পাঠক উল্টো পথ ধরতে পারেন। কুরআন তিলাওয়াত হলে চুপ হয়ে যাওয়া, তার দলিলের উপর দিয়ে কথা না বলে সেগুলোকে ভেতরে পৌঁছাতে দেওয়া, আর কখনো এমন শোরগোল না হওয়া, যা অন্যকে কুরআন শুনতে দেয় না। আয়াতটি সতর্কবাণী, মেনে চলার জন্য। কারও নামের তালিকা বানানোর জন্য নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "41:30": {
     "sections": [
       {
