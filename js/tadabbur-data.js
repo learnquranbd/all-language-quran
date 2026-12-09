@@ -44539,6 +44539,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count no loss as final while Allah can see good in your heart; He can replace what was taken with something better, and forgive besides.",
     "lessonBn": "আপনার অন্তরে আল্লাহ যতক্ষণ ভালো কিছু দেখতে পান, কোনো ক্ষতিকে শেষ কথা ভাববেন না। যা নেওয়া হয়েছে, তিনি তার চেয়ে উত্তম কিছু দিতে পারেন, সঙ্গে ক্ষমাও।"
+  },
+  "9:17": {
+    "reflectionEn": "They carried water to the pilgrims and kept up the Sacred Mosque, and they were proud of it. The verse does not argue about whether the work was real. It asks what the work was standing on. A house raised for the worship of Allah alone is not kept alive by worship given to others beside Him, and service that does not rest on faith is called here deeds that came to nothing. The verse was said about the idolaters of that day, and it hands no one a list of people to turn away. It turns the question inward. Whatever I do in a house of Allah, the cleaning, the giving, the organising, whom is it for, and what is it resting on?",
+    "reflectionBn": "তারা হাজীদের পানি পান করাত, মাসজিদুল হারামের দেখাশোনা করত, আর এ নিয়ে তাদের গর্বের শেষ ছিল না। কাজগুলো আসলেই হয়েছিল কি না, আয়াত সে তর্কে যায় না। আয়াতের প্রশ্ন অন্য জায়গায়: কাজটা দাঁড়িয়ে ছিল কিসের উপর? যে ঘর তোলা হয়েছে শুধু আল্লাহর ইবাদতের জন্য, তাঁর সঙ্গে অন্যকে শরিক করা ইবাদত দিয়ে সে ঘর আবাদ হয় না। ঈমানের উপর না দাঁড়ানো খেদমতকে আয়াত বলছে বরবাদ হয়ে যাওয়া আমল। কথাটা বলা হয়েছিল সে সময়ের মুশরিকদের নিয়ে। কাকে মাসজিদ থেকে ফিরিয়ে দিতে হবে, এমন কোনো তালিকা আয়াত কারও হাতে তুলে দেয় না। বরং প্রশ্নটা ঘুরে আসে নিজের দিকে। আল্লাহর ঘরে আমি যা কিছু করি, ঝাড়ু দেওয়া, দান করা, আয়োজন করা, তা কার জন্য? আর তা দাঁড়িয়ে আছে কিসের উপর?",
+    "pointsEn": [
+      "When I serve in a mosque or a good cause, whose notice am I quietly hoping for?",
+      "Is there a good work I lean on as proof of my standing, the way a title or a role can be leaned on?",
+      "If the intention beneath my most visible service were taken away, what would be left of it?",
+      "Do I keep a house of Allah alive with my own prayer inside it, or only with what I give to it?",
+      "When I read a verse about other people, do I look first for whom it condemns, or for what it asks of me?"
+    ],
+    "pointsBn": [
+      "মাসজিদে বা কোনো ভালো কাজে যখন খেদমত করি, মনে মনে কার নজরে পড়ার আশা রাখি?",
+      "পদবি বা দায়িত্বের মতো কোনো নেক কাজকে কি আমি নিজের মর্যাদার প্রমাণ বানিয়ে তার উপর ভর দিয়ে থাকি?",
+      "আমার সবচেয়ে চোখে পড়া খেদমতের নিচ থেকে নিয়তটা সরিয়ে নিলে তার আর কতটুকু বাকি থাকে?",
+      "আল্লাহর ঘর কি আমি আবাদ রাখি ভেতরে দাঁড়িয়ে নিজের নামায দিয়ে, নাকি শুধু বাইরে থেকে দেওয়া দান দিয়ে?",
+      "অন্যদের নিয়ে কোনো আয়াত পড়লে আমি আগে খুঁজি সেটা কাকে দোষী করছে, নাকি সেটা আমার কাছে কী চাইছে?"
+    ],
+    "lessonEn": "Service to a house of Allah stands on faith and sincerity, not on the work alone; ask what your good deeds rest on and whom they are for.",
+    "lessonBn": "আল্লাহর ঘরের খেদমত দাঁড়িয়ে থাকে ঈমান আর ইখলাসের উপর, শুধু কাজের উপর নয়। নিজের নেক আমল কিসের উপর দাঁড়িয়ে আছে আর কার জন্য, তা যাচাই করে দেখুন।"
   }
 };
 

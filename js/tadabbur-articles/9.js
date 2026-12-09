@@ -751,6 +751,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not Fitting for Them",
+          "bn": "তাদের সাজে না"
+        },
+        "p": [
+          {
+            "en": "The passage has just told the believers, in 9:16, that they will not be left alone until it is made evident who among them strives and takes no confidant besides Allah, His Messenger and the believers. Ma'arif al-Qur'an reads 9:17 and 9:18 together as instructions to cleanse al-Masjid al-Haram and the other mosques of false modes of worship and put right worship in their place. The idolaters of Makkah, it says, counted their own rites as worship and were proud to be the custodians of the House.",
+            "bn": "ঠিক আগের আয়াত, ৯:১৬, মু'মিনদের জানিয়ে দিয়েছে: কে জিহাদ করে আর আল্লাহ, তাঁর রসূল ও মু'মিনদের বাদ দিয়ে কাউকে অন্তরঙ্গ বানায় না, তা প্রকাশ না হওয়া পর্যন্ত তাদের এমনি ছেড়ে দেওয়া হবে না। মাআরিফুল কুরআন ৯:১৭ ও ৯:১৮ একসঙ্গে পড়ে। তার মতে এ দুই আয়াতের নির্দেশ হলো মাসজিদুল হারাম আর অন্য মাসজিদগুলোকে ভ্রান্ত ইবাদতের রীতি থেকে পরিষ্কার করা, আর সেখানে সঠিক ইবাদত বসানো। মাআরিফ বলে, মক্কার মুশরিকরা নিজেদের আচার-অনুষ্ঠানকেই ইবাদত ভাবত, আর কা'বার তত্ত্বাবধায়ক হওয়া নিয়ে তাদের গর্ব ছিল।"
+          },
+          {
+            "en": "Ma kana li-l-mushrikin: it is not for the idolaters. At-Tabari, Ibn Kathir and al-Baghawi all gloss it as ma yanbaghi, it is not fitting; as-Sa'di doubles it, neither fitting nor becoming, and the Muyassar says it is not their affair. At-Tabari gives the reason in a single line: mosques are kept up only for the worship of Allah in them, not for disbelief in Him, so whoever disbelieves in Allah, keeping up His mosques is not his business. Al-Qurtubi adds the grammar: an ya'muru is the subject of kana, and shahidin describes their state.",
+            "bn": "মা কানা লিল-মুশরিকীন: মুশরিকদের কাজ এটা নয়। তাবারী, ইবন কাসীর ও বাগাভী তিনজনই এর ব্যাখ্যা দেন মা ইয়ামবাগী দিয়ে, অর্থাৎ তাদের সাজে না। সা'দী কথাটা দুবার বলেন: সাজে না, মানায়ও না। মুয়াসসার বলে, এ তাদের কাজের মধ্যে পড়ে না। কারণটা তাবারী এক বাক্যে দেন। মাসজিদ আবাদ করা হয় কেবল তাতে আল্লাহর ইবাদতের জন্য, তাঁকে অস্বীকার করার জন্য নয়। তাই যে আল্লাহকে অস্বীকার করে, তাঁর মাসজিদ আবাদ করা তার কাজ নয়। কুরতুবী ব্যাকরণটাও দেখিয়ে দেন: আন ইয়া'মুরূ হলো কানা-এর কর্তা, আর শাহিদীন তাদের অবস্থার বিবরণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Building, Sitting, or Serving",
+          "bn": "গড়া, বসা, নাকি খেদমত"
+        },
+        "p": [
+          {
+            "en": "The verb ya'muru is where the commentators part ways, and 9:18 keeps the same verb, so whatever reading is chosen here travels with it. Al-Baghawi reports that a group took it as 'imara in its familiar sense: building mosques and repairing them when they fall into ruin. On that view the unbeliever is kept from such work, so that even if he left a bequest for it, the bequest would not be carried out. Others, he says, took the word to mean entering the mosque and sitting in it.",
+            "bn": "ইয়া'মুরূ ক্রিয়াটিতে এসেই তাফসীরকারদের পথ আলাদা হয়ে যায়। ৯:১৮ আয়াতেও একই ক্রিয়া আছে, তাই এখানে যে অর্থ নেওয়া হয়, তা সেখানেও গিয়ে পৌঁছায়। বাগাভী জানান, একদল আলিম 'ইমারাকে নিয়েছেন তার চেনা অর্থে: মাসজিদ নির্মাণ করা, আর ভেঙে পড়লে মেরামত করা। এ মতে কাফিরকে এ কাজ থেকে বিরত রাখা হবে। এমনকি সে এর জন্য ওসিয়ত করে গেলেও সে ওসিয়ত কার্যকর করা হবে না। বাগাভী আরও বলেন, কেউ কেউ শব্দটির অর্থ ধরেছেন মাসজিদে প্রবেশ করা ও সেখানে বসা।"
+          },
+          {
+            "en": "Al-Hasan, in al-Baghawi's report, put it as a matter of standing: it is not for the idolaters to be left alone and so become the people of al-Masjid al-Haram. Al-Qurtubi's first explanation, introduced with it is said, looks at the House's offices. The verse means they have no hajj once the ban on al-Masjid al-Haram had been proclaimed among them; the affairs of the House, its custodianship, the watering of pilgrims and their provisioning, had been with the idolaters, and the verse showed they were not fit for them. Its rightful people are the believers.",
+            "bn": "বাগাভীর বর্ণনায় হাসান কথাটিকে দেখেন অধিকারের প্রশ্ন হিসেবে: মুশরিকদের এমনি ছেড়ে রাখা হবে আর তারা মাসজিদুল হারামের লোক হয়ে বসবে, তা হওয়ার নয়। কুরতুবী প্রথম যে ব্যাখ্যাটি 'বলা হয়' দিয়ে আনেন, তার নজর কা'বার দায়িত্বগুলোর দিকে। মাসজিদুল হারামে তাদের প্রবেশ নিষেধের ঘোষণা হয়ে যাওয়ার পর তাদের আর হজ্জ নেই। কা'বার চাবি রাখা, হাজীদের পানি পান করানো, তাঁদের খাবারের ব্যবস্থা, এসব দায়িত্ব এতদিন মুশরিকদের হাতে ছিল। আয়াত জানিয়ে দিল, তারা এর যোগ্য নয়। এর যোগ্য হলো মু'মিনরা।"
+          },
+          {
+            "en": "As-Sa'di reads the verb as worship: keeping the mosques up with prayer and every other kind of obedience. Ma'arif al-Qur'an declines to narrow it, calling 'imara a word of many facets that covers the building itself, its upkeep down to security, cleaning and supplies, and the believers who present themselves there for worship; the 'umra, it notes, takes its name from the same idea. The shipped reflection on 9:18 follows the verb as keeping a place alive. Al-Qurtubi also records a variant from Ibn as-Samayqa', yu'miru, meaning to make it inhabited or to help in its upkeep.",
+            "bn": "সা'দী ক্রিয়াটি পড়েন ইবাদতের অর্থে: নামায আর অন্য সব রকম আনুগত্য দিয়ে মাসজিদ আবাদ রাখা। মাআরিফুল কুরআন অর্থটাকে সংকীর্ণ করতে রাজি নয়। তার মতে 'ইমারা বহুমুখী শব্দ। এতে আছে মূল ভবন, আছে নিরাপত্তা, পরিচ্ছন্নতা ও প্রয়োজনীয় জিনিসের জোগানসহ তার রক্ষণাবেক্ষণ, আর আছে ইবাদতের জন্য সেখানে হাজির হওয়া মু'মিনরা। মাআরিফ এটাও মনে করিয়ে দেয় যে উমরাহ নামটিও এসেছে একই ধারণা থেকে। ৯:১৮ নিয়ে যে আলোচনা আগে প্রকাশিত হয়েছে, তা এ ক্রিয়াকে দেখেছে কোনো জায়গাকে জীবন্ত রাখার অর্থে। কুরতুবী ইবনুস সামাইকা'র একটি ভিন্ন পাঠও উল্লেখ করেন, ইউ'মিরূ। এর অর্থ মাসজিদকে লোকজনে ভরে তোলা, কিংবা তার রক্ষণাবেক্ষণে সাহায্য করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Mosque, or Every Mosque",
+          "bn": "এক মাসজিদ, নাকি সব মাসজিদ"
+        },
+        "p": [
+          {
+            "en": "The verse's object has two readings. At-Tabari reports that the general body of readers in Madina and Kufa recited masajid Allah, the mosques of Allah, in the plural, while some Meccans and Basrans recited masjid Allah, in the singular, meaning al-Masjid al-Haram. Al-Qurtubi names those behind the singular: Ibn 'Abbas, Sa'id ibn Jubayr, 'Ata' ibn Abi Rabah, Mujahid, Ibn Kathir, Abu 'Amr, Ibn Muhaysin and Ya'qub. This Ibn Kathir is the Meccan reciter. Ibn Kathir the later commentator says whoever reads the singular means al-Masjid al-Haram, the noblest mosque on earth, founded by Ibrahim (AS) for the worship of Allah alone.",
+            "bn": "আয়াতের কর্মপদটি দুইভাবে পড়া হয়েছে। তাবারী জানান, মদীনা ও কূফার সাধারণ কারীরা পড়েছেন মাসাজিদাল্লাহ, বহুবচনে, অর্থাৎ আল্লাহর মাসজিদসমূহ। আর মক্কা ও বসরার কিছু কারী পড়েছেন মাসজিদাল্লাহ, একবচনে, যার অর্থ মাসজিদুল হারাম। একবচনের পাঠকদের নাম কুরতুবী গুনে দেন: ইবন আব্বাস, সাঈদ ইবন জুবাইর, আতা ইবন আবী রাবাহ, মুজাহিদ, ইবন কাসীর, আবূ আমর, ইবন মুহাইসিন ও ইয়া'কূব। এই ইবন কাসীর মক্কার কারী। পরবর্তী কালের তাফসীরকার ইবন কাসীর বলেন, যে একবচনে পড়ে, সে বোঝায় মাসজিদুল হারাম। পৃথিবীর সবচেয়ে সম্মানিত এ মাসজিদের ভিত্তি গেঁথেছিলেন ইবরাহীম (আঃ), শুধু এক আল্লাহর ইবাদতের জন্য।"
+          },
+          {
+            "en": "Al-Baghawi supports the singular from two verses that name the Sacred Mosque outright, the maintenance of al-Masjid al-Haram in 9:19 and let them not approach al-Masjid al-Haram in 9:28, and holds that the plural reading means the same one mosque. Al-Hasan explains why it would be called mosques: because it is the qibla of all mosques, to which al-Qurtubi's version adds, and their imam. Al-Farra', quoted by al-Baghawi, notes that the Arabs may speak of one thing in the plural, as a man who rides a single packhorse says he has taken up riding packhorses.",
+            "bn": "একবচনের পক্ষে বাগাভী দুটি আয়াত টানেন, যেখানে মাসজিদুল হারামের নাম সরাসরি এসেছে: ৯:১৯ আয়াতে মাসজিদুল হারাম আবাদ করার কথা, আর ৯:২৮ আয়াতে তারা যেন মাসজিদুল হারামের কাছে না আসে। তাঁর মতে বহুবচনের পাঠেও উদ্দেশ্য সেই একটিই মাসজিদ। একটি মাসজিদকে কেন মাসাজিদ বলা হলো, হাসান তার ব্যাখ্যা দেন: কারণ এটি সব মাসজিদের কিবলা। কুরতুবীর বর্ণনায় এর সঙ্গে যোগ হয়েছে, আর সবার ইমাম। বাগাভী ফাররার কথাও আনেন। আরবরা কখনো একটি জিনিসকে বহুবচনে বলে। একটিমাত্র মালবাহী ঘোড়ায় চড়া লোকও বলে, আমি ঘোড়ায় চড়া ধরেছি।"
+          },
+          {
+            "en": "At-Tabari observes that all the readers agree on the plural in 9:18, because the plural can carry both the one and the many, as the Arabs can describe a single garment with a plural word. Al-Qurtubi relays the same agreement from an-Nahhas, reports that Abu 'Ubayd chose the plural as more general, since the particular falls under the general, and himself judges the plural the more correct reading because it holds both meanings. None of these files rejects the singular as a reading; what they differ over is how wide the verse is drawn.",
+            "bn": "তাবারী লক্ষ করেন, ৯:১৮ আয়াতে সব কারীই বহুবচনে পড়েছেন। কারণ বহুবচন এক আর অনেক দুটোই বহন করতে পারে, যেমন আরবরা একটিমাত্র কাপড়ের বর্ণনাও বহুবচনের শব্দে দেয়। কুরতুবী নাহহাস থেকে এই একমত হওয়ার কথা উদ্ধৃত করেন। তিনি জানান, আবূ উবাইদ বহুবচন বেছে নিয়েছিলেন, কারণ তা বেশি ব্যাপক, আর বিশেষটি ব্যাপকের ভেতরেই পড়ে। কুরতুবী নিজেও বহুবচনকে বেশি সঠিক মনে করেন, কেননা তাতে দুটো অর্থই ধরে। এসব তাফসীরের কোনোটিই একবচনের পাঠকে বাতিল বলে না। তাদের মতভেদ শুধু এ নিয়ে, আয়াতের সীমা কতদূর টানা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Witness Without a Confession",
+          "bn": "মুখে না বলেও সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Shahidina 'ala anfusihim bi-l-kufr: witnessing against themselves with disbelief. Al-Baghawi and al-Qurtubi read it as wa hum shahidun, while they are witnesses, the pronoun dropped and the word put in the accusative. What the witness consists of is the next question. As-Suddi, through two chains in at-Tabari, says: ask the Christian what he is, and he says a Christian; the Jew says a Jew; the Sabian says a Sabian; and the idolater, asked his religion, says an idolater. At-Tabari's first chain adds that none but the Arabs would ever say that last.",
+            "bn": "শাহিদীনা আলা আনফুসিহিম বিল-কুফর: নিজেদের বিরুদ্ধে কুফরের সাক্ষ্য দিয়ে। বাগাভী ও কুরতুবী একে পড়েন ওয়া হুম শাহিদূন অর্থে, অর্থাৎ অথচ তারা সাক্ষী। সর্বনামটি বাদ পড়েছে, আর শব্দটি নসবের রূপ নিয়েছে। এরপর প্রশ্ন, সাক্ষ্যটা কী? তাবারী দুটি সনদে সুদ্দীর কথা আনেন। খ্রিস্টানকে জিজ্ঞেস করুন সে কী, সে বলবে খ্রিস্টান। ইহুদি বলবে ইহুদি, সাবি বলবে সাবি। আর মুশরিককে তার দ্বীন জিজ্ঞেস করলে সে বলবে, মুশরিক। তাবারীর প্রথম সনদে এটুকু যোগ আছে: শেষ কথাটি আরবরা ছাড়া আর কেউ মুখে আনত না।"
+          },
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring as-Suddi's words, and Ibn Kathir frames them: they witness by their state and by their speech. A second reading makes the witness an act. Ad-Dahhak reports from Ibn 'Abbas, in al-Baghawi, that it was their prostration to idols: Quraysh had set their idols outside the House by its foundations, circled the House naked, and bowed to the idols after every circuit, gaining from Allah only more distance. Al-Qurtubi's report from Ibn 'Abbas pairs the prostration with their own admission that the idols were made things.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই সুদ্দীর কথাটি আনেন। ইবন কাসীর তার আগে একটা কাঠামো দিয়ে দেন: তারা সাক্ষ্য দেয় নিজেদের অবস্থা দিয়ে, নিজেদের কথা দিয়েও। দ্বিতীয় ব্যাখ্যায় সাক্ষ্যটা একটা কাজ। বাগাভীর বর্ণনায় দাহহাক ইবন আব্বাস (রাঃ) থেকে জানান, সেটা ছিল মূর্তির সামনে তাদের সিজদা। কুরাইশরা কা'বার বাইরে ভিত্তির কাছে মূর্তি দাঁড় করিয়ে রেখেছিল। তারা উলঙ্গ হয়ে কা'বা তাওয়াফ করত, আর প্রতিটি চক্কর শেষে মূর্তিকে সিজদা দিত। এতে আল্লাহর কাছ থেকে তাদের দূরত্বই শুধু বেড়েছে। কুরতুবী ইবন আব্বাস (রাঃ) থেকে যা আনেন, তাতে সিজদার সঙ্গে আছে তাদের নিজেদের স্বীকারোক্তি যে মূর্তিগুলো সৃষ্ট বস্তু।"
+          },
+          {
+            "en": "Al-Hasan, in al-Baghawi, takes a third line: they never said we are disbelievers, but their own speech testified to disbelief against them. As-Sa'di places the witness deeper, in their state and their natural disposition, adding that many of them knew they stood on disbelief and falsehood. Ma'arif al-Qur'an keeps two meanings open, what they did as idolaters and how they named themselves when asked. Al-Baghawi also relays, through al-Kalbi from Abu Salih from Ibn 'Abbas, a reading that the witness was against their Messenger; he gives it no grading, and nothing here rests on it.",
+            "bn": "বাগাভীর বর্ণনায় হাসানের পথ তৃতীয়। তারা কখনো বলেনি, আমরা কাফির। কিন্তু তাদের নিজেদের কথাবার্তাই তাদের বিরুদ্ধে কুফরের সাক্ষী হয়ে আছে। সা'দী সাক্ষ্যটাকে আরও গভীরে খোঁজেন, তাদের অবস্থা আর ফিতরাতে। তিনি যোগ করেন, তাদের অনেকেই জানত যে তারা কুফর ও বাতিলের উপর আছে। মাআরিফুল কুরআন দুটি অর্থই খোলা রাখে: মুশরিক হিসেবে তারা যা করত, আর জিজ্ঞেস করলে নিজেদের যে পরিচয় দিত। বাগাভী কালবী থেকে, তিনি আবূ সালিহ থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে আরেকটি ব্যাখ্যাও আনেন, যাতে সাক্ষ্যটা তাদের রসূলের বিরুদ্ধে। বাগাভী এর কোনো মান উল্লেখ করেননি, আর এখানে এর উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Merits Counted After Badr",
+          "bn": "বদরের পর গুণের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gives an occasion, from Ibn 'Abbas with no chain shown. When al-'Abbas was taken captive at Badr, the Muslims reproached him for disbelief and for cutting the ties of kinship, and 'Ali (RA) spoke harshly to him. He answered that they named his side's faults and not its merits: we keep up al-Masjid al-Haram, keep the door of the Ka'ba and water the pilgrims; and the verse came down in reply. Al-Qurtubi tells it under it is said, adding the freeing of captives, and Ma'arif al-Qur'an carries it too. The article on 9:20 has already followed the Badr reports.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ) থেকে একটি শানে নুযূল আনেন, কোনো সনদ না দেখিয়ে। বদরে আব্বাস বন্দি হলে মুসলমানরা তাঁকে কুফর আর আত্মীয়তার বন্ধন ছিন্ন করার জন্য তিরস্কার করেন, আর আলী (রাঃ) তাঁকে কড়া কথা বলেন। আব্বাস জবাব দেন, তোমরা শুধু আমাদের দোষ গুনছ, গুণের কথা বলছ না। আমরা মাসজিদুল হারাম আবাদ রাখি, কা'বার দরজার পাহারা দিই, হাজীদের পানি পান করাই। তখন জবাব হিসেবে এ আয়াত নাযিল হয়। কুরতুবী ঘটনাটি আনেন 'বলা হয়' দিয়ে, আর তাঁর বর্ণনায় বন্দিমুক্তির কথাও আছে। মাআরিফুল কুরআনেও এটি আছে। বদরের বর্ণনাগুলো নিয়ে ৯:২০-এর আলোচনা আগেই বিস্তারিত বলেছে।"
+          },
+          {
+            "en": "Ma'arif is careful to say this was before al-'Abbas (RA) accepted Islam; the verse answers a claim, and the man who made it later embraced Islam. Al-Baghawi draws a ruling from the verse: it made it binding on the Muslims to keep the idolaters from this work. Al-Qurtubi, right after the report, says that the Muslims must therefore take charge of the mosques' affairs and keep the idolaters from entering them. These are the conclusions of two commentators, each set out in his own commentary on this verse and attributed to him here.",
+            "bn": "মাআরিফ সতর্ক হয়ে বলে দেয়, ঘটনাটা আব্বাস (রাঃ)-এর ইসলাম গ্রহণের আগের। আয়াত জবাব দিয়েছে একটা দাবির, আর দাবিটা যিনি করেছিলেন, পরে তিনি নিজেই মুসলমান হয়েছেন। বাগাভী আয়াত থেকে একটি বিধান বের করেন: এ আয়াত মুসলমানদের উপর দায়িত্ব দিয়েছে মুশরিকদের এ কাজ থেকে বিরত রাখার। কুরতুবী ঘটনাটি বলার ঠিক পরেই বলেন, তাই মুসলমানদের কর্তব্য মাসজিদের বিষয়াদির দায়িত্ব নিজেদের হাতে নেওয়া, আর মুশরিকদের সেখানে প্রবেশ করতে না দেওয়া। এগুলো দুই তাফসীরকারের সিদ্ধান্ত, এই আয়াতের তাফসীরে তাঁরা নিজেরাই লিখেছেন, আর এখানে তাঁদের নামেই উদ্ধৃত।"
+          },
+          {
+            "en": "The verse describes the idolaters of Makkah in the Prophet's time ﷺ, their rites at the House and their pride in its offices, and it says what it says about them. It licenses nothing against any living person or community. This article draws no present-day rule from it about who may enter a mosque or give to one; that is a question for qualified scholars working from the whole of the law, not for a reflection on a single verse.",
+            "bn": "আয়াতটি নবী ﷺ-এর যুগের মক্কার মুশরিকদের কথা বলছে: কা'বায় তাদের আচার-অনুষ্ঠান, আর কা'বার দায়িত্ব নিয়ে তাদের গর্ব। তাদের সম্পর্কে আয়াত যা বলেছে, তা-ই বলেছে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কে মাসজিদে প্রবেশ করতে পারবে বা কে মাসজিদে দান করতে পারবে, এ নিয়ে আজকের দিনের কোনো বিধান এই লেখা আয়াত থেকে বের করছে না। সে প্রশ্ন যোগ্য আলিমদের, যাঁরা গোটা শরীয়াহ সামনে রেখে বিচার করেন। একটি আয়াতের উপর লেখা চিন্তাভাবনার কাজ সেটা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds Without a Root",
+          "bn": "শিকড় ছাড়া আমল"
+        },
+        "p": [
+          {
+            "en": "Ula'ika habitat a'maluhum: those, their deeds have come to nothing. At-Tabari glosses habitat as became void, their rewards gone, because the deeds were not for Allah but for Shaytan. Al-Baghawi gives the shorter reason: because they were for other than Allah, Mighty and Majestic. Ibn Kathir says it was because of their shirk, and the Muyassar places the voiding on the Day of Resurrection. On at-Tabari's gloss, the work at the House is not denied as work, water carried and a building kept; what is gone is its reward.",
+            "bn": "উলাইকা হাবিতাত আ'মালুহুম: এদের আমল বরবাদ হয়ে গেছে। তাবারী হাবিতাতের ব্যাখ্যা দেন: বাতিল হয়ে গেছে, তার প্রতিদান হারিয়ে গেছে। কারণ সে আমল আল্লাহর জন্য ছিল না, ছিল শয়তানের জন্য। বাগাভী কারণটা আরও সংক্ষেপে বলেন: কেননা তা ছিল মহিমান্বিত আল্লাহ ছাড়া অন্যের জন্য। ইবন কাসীর বলেন, এর কারণ তাদের শিরক। মুয়াসসার জানায়, আমলগুলো বাতিল হবে কিয়ামতের দিন। তাবারীর ব্যাখ্যা ধরলে কা'বায় তাদের কাজকে কাজ হিসেবে অস্বীকার করা হচ্ছে না। পানি বয়ে আনা হয়েছিল, ভবনের দেখাশোনাও হয়েছিল। যা হারিয়ে গেছে, তা এর প্রতিদান।"
+          },
+          {
+            "en": "As-Sa'di reasons from a condition. Faith is the condition for deeds to be accepted; when the root is missing in them and their deeds are void, how can they claim to be the maintainers of Allah's mosques? Ibn Kathir sets beside the verse 8:34, which says the idolaters are not the guardians of al-Masjid al-Haram, and its guardians are only the God-fearing. Then wa fi n-nari hum khalidun, and in the Fire they abide: at-Tabari glosses it as remaining there forever, neither living nor dead.",
+            "bn": "সা'দী যুক্তি দেন একটি শর্ত থেকে। ঈমানই আমল কবুল হওয়ার শর্ত। যাদের মধ্যে মূলটাই নেই, আর আমলও বাতিল, তারা কোন মুখে দাবি করে যে আল্লাহর মাসজিদ তারাই আবাদ করে? ইবন কাসীর আয়াতটির পাশে রাখেন ৮:৩৪, যেখানে বলা হয়েছে মুশরিকরা মাসজিদুল হারামের অভিভাবক নয়, এর অভিভাবক কেবল মুত্তাকীরা। তারপর ওয়া ফিন-নারি হুম খালিদূন, আর আগুনে তারা চিরকাল থাকবে। তাবারী এর ব্যাখ্যা দেন: সেখানে তারা চিরদিন থাকবে, না জীবিত, না মৃত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Run of Verses Here",
+          "bn": "আয়াতের এই ধারায়"
+        },
+        "p": [
+          {
+            "en": "The verse sits in a run about the Sacred House. 9:18, which follows, names who does maintain the mosques of Allah, and the article on it sets out that list. 9:19 asks whether watering pilgrims and maintaining al-Masjid al-Haram can be made equal to faith and striving. 9:28 bars the idolaters from approaching al-Masjid al-Haram after that year, and 9:23 turns to fathers and brothers who prefer disbelief to faith.",
+            "bn": "আয়াতটি কা'বা ঘিরে একটানা কয়েকটি আয়াতের অংশ। পরের আয়াত ৯:১৮ জানিয়ে দেয়, আল্লাহর মাসজিদ আসলে কারা আবাদ করে, আর সে আয়াতের আলোচনায় তালিকাটি খুলে বলা হয়েছে। ৯:১৯ প্রশ্ন তোলে, হাজীদের পানি পান করানো আর মাসজিদুল হারাম আবাদ রাখাকে কি ঈমান ও জিহাদের সমান ধরা যায়? ৯:২৮ সে বছরের পর মুশরিকদের মাসজিদুল হারামের কাছে আসতে নিষেধ করে। আর ৯:২৩ কথা বলে সেই বাবা ও ভাইদের নিয়ে, যারা ঈমানের চেয়ে কুফরকে বেশি ভালোবাসে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none is brought here. The occasion is a report from Ibn 'Abbas without a stated chain, so the article keeps it as background and builds no point on it. What the verse rests on is in its own words: a house built for one purpose, a people whose worship ran against that purpose, and a verdict on what their service was worth.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হয়নি। শানে নুযূলটি ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা, যার সনদ উল্লেখ নেই। তাই লেখাটি একে পটভূমি হিসেবে রেখেছে, এর উপর কোনো কথা দাঁড় করায়নি। আয়াত দাঁড়িয়ে আছে তার নিজের কথার উপর: এক উদ্দেশ্যে গড়া একটি ঘর, এমন এক জাতি যাদের ইবাদত সে উদ্দেশ্যের বিপরীতে চলত, আর তাদের খেদমতের মূল্য নিয়ে একটি রায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Service Stands On",
+          "bn": "খেদমত দাঁড়িয়ে কিসের উপর"
+        },
+        "p": [
+          {
+            "en": "The idolaters did not lack effort. They carried water, kept the door and knew every corner of the House. The verse asks about what lay underneath the effort, and at-Tabari names it: whether the deeds were for Allah. That question is not only theirs. Anyone who sweeps a mosque, serves on its committee or pays for its carpets does something good, and can still do it for the name it brings, for a family's standing, or for the quiet pleasure of being needed.",
+            "bn": "মুশরিকদের পরিশ্রমের কমতি ছিল না। তারা পানি বয়ে আনত, দরজা পাহারা দিত, কা'বার প্রতিটি কোণ চিনত। আয়াতের প্রশ্ন সেই পরিশ্রমের নিচে কী ছিল, তা নিয়ে। তাবারী সেটার নাম বলে দেন: আমলগুলো আল্লাহর জন্য ছিল কি না। এ প্রশ্ন কেবল তাদের নয়। যে মাসজিদ ঝাড়ু দেয়, কমিটিতে বসে, কিংবা কার্পেটের টাকা দেয়, সে ভালো কাজই করে। তবু কাজটা হতে পারে নামের জন্য, পরিবারের সম্মানের জন্য, কিংবা অন্যের কাছে প্রয়োজনীয় হওয়ার চাপা তৃপ্তির জন্য।"
+          },
+          {
+            "en": "As-Sa'di's word for the missing root is faith, and the verse that follows hands believers a list rather than a title. A reader might take from this verse one private habit: before a visible good deed, to ask whom it is for, and after it, not to count it as a merit owed. Al-'Abbas once counted such merits aloud, and later accepted Islam himself; the verse answered his claim and left his door open.",
+            "bn": "যে মূলটা হারিয়ে গিয়েছিল, সা'দী তার নাম দেন ঈমান। পরের আয়াত মু'মিনদের হাতে কোনো পদবি দেয় না, দেয় একটা তালিকা। এ আয়াত থেকে পাঠক একটি নিভৃত অভ্যাস নিয়ে যেতে পারেন। চোখে পড়ার মতো কোনো ভালো কাজের আগে নিজেকে জিজ্ঞেস করা, এটা কার জন্য। আর কাজের পরে সেটাকে নিজের পাওনা গুণ বলে না গোনা। আব্বাস একসময় এমন গুণ মুখে গুনে শুনিয়েছিলেন, পরে তিনি নিজেই মুসলমান হয়েছেন। আয়াত তাঁর দাবির জবাব দিয়েছিল, কিন্তু তাঁর জন্য দরজা খোলা রেখেছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "9:18": {
     "sections": [
       {
