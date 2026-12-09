@@ -3239,6 +3239,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not There When the Call Came",
+          "bn": "ডাক আসার মুহূর্তে অনুপস্থিত"
+        },
+        "p": [
+          {
+            "en": "Wa ma kunta bi-janibi at-Turi idh nadayna: and you were not at the side of the Mount when We called. It is the third such sentence in a row. In 28:44 the Prophet ﷺ was not on the western side, and in 28:45 he was not living among the people of Madyan. Now it is the Mount itself. At-Tabari glosses it: you were not, O Muhammad, at the side of the mountain. Al-Baghawi names the place: the mountain on which Allah spoke to Musa (AS).",
+            "bn": "ওয়ামা কুনতা বিজানিবিত তূরি ইয নাদাইনা: আর যখন আমি ডেকেছিলাম, তখন তুমি তূরের পাশে ছিলে না। পরপর এটি এ ধরনের তৃতীয় বাক্য। ২৮:৪৪ আয়াতে নবী ﷺ পশ্চিম প্রান্তে ছিলেন না, ২৮:৪৫ আয়াতে মাদইয়ানবাসীদের মাঝে বসবাস করছিলেন না। এবার স্বয়ং পাহাড়। তাবারীর ব্যাখ্যা: হে মুহাম্মাদ, তুমি পাহাড়ের পাশে ছিলে না। বাগাভী জায়গাটা চিনিয়ে দেন: সেই পাহাড়, যার উপর আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন।"
+          },
+          {
+            "en": "As-Sa'di sets out the argument. The Prophet ﷺ told what happened to Musa in these places as it was, adding nothing and leaving nothing out. Such knowledge comes by two routes only: being there to see it, or going there to learn it from those who knew. Even then, as-Sa'di notes, it would not by itself prove him a messenger, since witnessing and study are open to anyone. But friend and foe knew that neither had happened. What remains is revelation.",
+            "bn": "এই বাক্যগুলোর যুক্তি সা'দী গুছিয়ে বলেন। এসব জায়গায় মূসা (আঃ)-এর সঙ্গে যা ঘটেছিল, নবী ﷺ তা বলেছেন ঠিক যেমন ঘটেছিল, কিছু বাড়াননি, কিছু বাদও দেননি। এমন জ্ঞান আসার পথ মাত্র দুটি। হয় তিনি সেখানে হাজির থেকে নিজে দেখেছেন, নয়তো সেসব জায়গায় গিয়ে সেখানকার লোকদের কাছ থেকে শিখেছেন। সা'দী বলেন, তেমন হলে শুধু এ বর্ণনা দিয়ে তাঁর রসূল হওয়া প্রমাণ হতো না, কারণ দেখে বা পড়ে জানা যে কারও পক্ষেই সম্ভব, নবীদের বিশেষত্ব নয়। কিন্তু দুটোর কোনোটাই ঘটেনি, আর বন্ধু-শত্রু সবাই তা জানত। বাকি থাকে কেবল ওহী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Musa Was the One Called",
+          "bn": "ডাক যদি মূসার প্রতি হয়"
+        },
+        "p": [
+          {
+            "en": "The verse says only nadayna, We called, and not whom. That is its real question, and the commentators divide over it. The first answer is Musa (AS). Ibn Kathir relays it from Qatada in a single word, Musa, and remarks, with an Allah knows best, that this is closer to 28:44: the same point, made here in a more specific form, the call. He then lists verses that speak of that call: 26:10, 79:16 and 19:52.",
+            "bn": "আয়াত শুধু বলে নাদাইনা, আমি ডেকেছিলাম। কাকে ডেকেছিলাম, তা বলে না। এখানেই তাফসীরকারদের মতভেদ, আর আয়াতের আসল প্রশ্নও এটিই। প্রথম উত্তর: মূসা (আঃ)। ইবন কাসীর কাতাদা থেকে তা আনেন এক শব্দে, মূসা। তারপর 'আল্লাহই ভালো জানেন' বলে মন্তব্য করেন, এ ব্যাখ্যা ২৮:৪৪ আয়াতের সঙ্গে বেশি মেলে। তাঁর মতে এখানে একই কথা এসেছে ভিন্ন আর আরও নির্দিষ্ট এক রূপে, ডাকের রূপে। কুরআন যেসব আয়াতে এই ডাকের কথা বলে, তিনি সেগুলো গুনিয়ে দেন: ২৬:১০, ৭৯:১৬ ও ১৯:৫২।"
+          },
+          {
+            "en": "Those who say Musa still differ over which call it was. As-Sa'di makes it the commissioning: We called Musa and commanded him to go to the wrongdoing people, convey Our message to them, and show them Our signs and wonders that We have told you of. Al-Muyassar keeps to the verse's bare words: when We called Musa. Al-Baghawi, under it is said, gives the call's words as take the Book with strength, which places it at the giving of the Book.",
+            "bn": "যাঁরা মূসা (আঃ)-কে ডাকের লক্ষ্য ধরেন, কোন ডাক, তা নিয়ে তাঁদের মধ্যেও ভিন্নতা আছে। সা'দীর কাছে এটি দায়িত্ব অর্পণের মুহূর্ত। আমি মূসাকে ডেকে আদেশ দিলাম, জালিম জাতির কাছে যাও, তাদের কাছে আমার বার্তা পৌঁছাও, আর আমার নিদর্শন ও বিস্ময়কর ঘটনাবলি তাদের দেখাও, যার কাহিনি আমি তোমাকে শুনিয়েছি। মুয়াসসার আয়াতের শব্দের বাইরে যায় না: যখন আমি মূসাকে ডেকেছিলাম। বাগাভী 'বলা হয়' বলে ডাকের কথাটা আনেন: কিতাব শক্ত করে ধরো। সেই বর্ণনামতে ডাকটি কিতাব দেওয়ার মুহূর্তের।"
+          },
+          {
+            "en": "Al-Qurtubi places it at a third moment: just as you were not at the western side when Allah sent Musa to Pharaoh, so you were not at the side of the Mount when We called Musa, as he came to the appointed meeting with the seventy. For him the two verses mark two scenes, and this appointment is what the Qur'an recounts in 7:155. None of the fetched texts weighs these moments against each other. At any of them, he was not there.",
+            "bn": "কুরতুবী ডাকটাকে রাখেন তৃতীয় এক মুহূর্তে। তিনি লেখেন, আল্লাহ যখন মূসাকে ফিরআউনের কাছে পাঠালেন, তখন তুমি যেমন পশ্চিম প্রান্তে হাজির ছিলে না, তেমনি তূরের পাশেও ছিলে না, যখন সত্তরজনকে নিয়ে মূসা নির্ধারিত সাক্ষাতে এলেন আর আমি তাঁকে ডাকলাম। তাঁর হিসেবে দুই আয়াত দুটি আলাদা দৃশ্যের, আর এই সাক্ষাতের কথা কুরআন বলেছে ৭:১৫৫ আয়াতে। এখানে সংগৃহীত তাফসীরগুলো এ মুহূর্তগুলোর কোনোটিকে অন্যটির চেয়ে ভারী করে না। যে মুহূর্তই হোক, তিনি সেখানে ছিলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named in the Call Itself",
+          "bn": "ডাকের ভেতরেই তাঁর পরিচয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari also says Musa, and then gives the words he was called with: you were not, O Muhammad, at the side of the mountain when We called Musa with fa-sa-aktubuha lilladhina yattaqun, through to alladhina yattabi'una ar-rasula an-nabiyya al-ummiyya. These are 7:156 and 7:157: I will write it, My mercy, for those who are mindful of Me, give zakat and believe in Our signs, who follow the Messenger, the unlettered Prophet. In the Qur'an they answer Musa's own prayer at the appointment of the seventy.",
+            "bn": "তাবারীও মূসা (আঃ)-কেই ডাকের লক্ষ্য ধরেন, তবে ডাকে কী বলা হয়েছিল, তা-ও জানিয়ে দেন। তাঁর ব্যাখ্যা: হে মুহাম্মাদ, তুমি পাহাড়ের পাশে ছিলে না, যখন আমি মূসাকে ডেকেছিলাম এই কথা বলে, ফাসাআকতুবুহা লিল্লাযীনা ইয়াত্তাকূন, আর তার পর থেকে আল্লাযীনা ইয়াত্তাবিঊনার রাসূলান নাবিয়্যাল উম্মিয়্যা পর্যন্ত। এ দুটি ৭:১৫৬ ও ৭:১৫৭ আয়াতের কথা। আমার রহমত আমি লিখে দেব তাদের জন্য, যারা তাকওয়া অবলম্বন করে, যাকাত দেয় ও আমার আয়াতে ঈমান আনে, যারা অনুসরণ করে সেই রসূলের, যিনি উম্মী নবী। কুরআনে এ কথা এসেছে সত্তরজনের সাক্ষাতে মূসার নিজের দোয়ার জবাবে।"
+          },
+          {
+            "en": "On this reading the verse turns back on itself. The call at the Mount, as at-Tabari gives it, already described the unlettered Messenger whom the mindful would follow, so the man reciting the verse in Makkah was absent from a call that spoke of him. At-Tabari then brings the reports about the community of Muhammad ﷺ with kama, as, treating them as the same event, and a narrator in a chain he lists ties it to Musa's prayer in 7:156.",
+            "bn": "এ ব্যাখ্যায় আয়াতটি যেন নিজের দিকেই ফিরে তাকায়। তাবারীর বর্ণনামতে তূরের সেই ডাকেই ছিল সেই উম্মী রসূলের পরিচয়, তাকওয়াবানেরা যাঁর অনুসরণ করবে। মক্কায় যিনি এ আয়াত তিলাওয়াত করছেন, যে ডাকের সময় তিনি অনুপস্থিত ছিলেন, সে ডাকেই তাঁর কথা বলা হয়েছিল। নিজের ব্যাখ্যার পর তাবারী মুহাম্মাদ ﷺ-এর উম্মত নিয়ে বর্ণনাগুলো আনেন 'কামা', অর্থাৎ 'যেমন' শব্দ দিয়ে, দুটিকে একই ঘটনা ধরে। তাঁর আনা এক সনদের এক বর্ণনাকারী একে জুড়ে দেন ৭:১৫৬ আয়াতে মূসার দোয়ার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Was His Community Called?",
+          "bn": "নাকি ডাক ছিল তাঁর উম্মতের প্রতি?"
+        },
+        "p": [
+          {
+            "en": "The second answer is that the call reached the community of Muhammad ﷺ. Ibn Kathir relays it from Muqatil ibn Hayyan: your community, in the loins of their fathers, that they should believe in you when you were sent. At-Tabari relays this side from Qatada too, in a report that the community was called. So the two tafsirs carry Qatada on opposite sides, Musa in Ibn Kathir and the community in at-Tabari; each is given here as its tafsir gives it.",
+            "bn": "দ্বিতীয় উত্তর: ডাক পৌঁছেছিল মুহাম্মাদ ﷺ-এর উম্মতের কাছে। ইবন কাসীর এটি আনেন মুকাতিল ইবন হাইয়ান থেকে: তোমার উম্মতকে, যখন তারা বাপ-দাদাদের ঔরসে, যেন তুমি প্রেরিত হলে তারা তোমার উপর ঈমান আনে। তাবারী এ পক্ষেই কাতাদার একটি বর্ণনা আনেন, যাতে উম্মতকে ডাকার কথা আছে। ফলে দুই তাফসীরে কাতাদা দুই দিকে। ইবন কাসীরে তিনি বলেন মূসা, তাবারীতে তিনি আনেন উম্মতের কথা। এখানে প্রতিটি বর্ণনা সেই তাফসীরের নামেই রাখা হলো, যেখানে তা আছে। দুটিকে মেলানোর চেষ্টা করা হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi spells out what the verse would mean on this side: you were not at the side of the Mount when We spoke to Musa and called your community, and told him of the mercy We had written for you and your community until the end of the world; but We did that as a mercy from Us to you all. On this reading the mercy in the verse's second half becomes the reason for the call itself.",
+            "bn": "এই পক্ষে আয়াতের অর্থ কী দাঁড়ায়, কুরতুবী তা খুলে বলেন। তুমি তূরের পাশে ছিলে না, যখন আমি মূসার সঙ্গে কথা বলেছিলাম আর তোমার উম্মতকে ডেকেছিলাম, আর তাঁকে জানিয়েছিলাম, দুনিয়ার শেষ পর্যন্ত তোমার ও তোমার উম্মতের জন্য কী রহমত লিখে রেখেছি। কিন্তু তা আমি করেছি তোমাদের প্রতি আমার রহমত হিসেবে। এ পাঠে আয়াতের দ্বিতীয় অর্ধের রহমতই হয়ে যায় ডাকটির কারণ।"
+          },
+          {
+            "en": "The two answers are kept here as two. Ibn Kathir calls Qatada's Musa the closer to 28:44. Al-Qurtubi and al-Baghawi give Musa first and then the reports, at-Tabari joins the two, and as-Sa'di and al-Muyassar mention only Musa. None of them calls the other answer wrong, and this article does not choose between them. The argument from absence holds on either reading.",
+            "bn": "দুটি উত্তর এখানে দুটিই রাখা হলো। ইবন কাসীর কাতাদার 'মূসা'-কে ২৮:৪৪ আয়াতের বেশি কাছের বলেন। কুরতুবী ও বাগাভী আগে মূসার কথা বলে তারপর বর্ণনাগুলো আনেন, তাবারী দুটিকে মিলিয়ে দেন, আর সা'দী ও মুয়াসসার কেবল মূসার কথাই বলেন। কেউই অন্য উত্তরকে ভুল বলেননি, আর এ লেখাও কোনোটি বেছে নেয় না। অনুপস্থিতির যুক্তি দুই পাঠেই সমান টেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Hurayra's Words, or Abu Zur'a's?",
+          "bn": "আবু হুরায়রার কথা, নাকি আবু যুরআর?"
+        },
+        "p": [
+          {
+            "en": "The report behind the second answer comes by several routes, and the sources differ over whose words it is. Ibn Kathir cites an-Nasa'i's Sunan, in its tafsir section, through Hamza az-Zayyat, al-A'mash, 'Ali ibn Mudrik and Abu Zur'a, from Abu Hurayra (RA), as Abu Hurayra's own statement, adding that Ibn Jarir and Ibn Abi Hatim have it so through Hamza. But Ibn Jarir, he notes, also has it through Waki' and Yahya ibn 'Isa from al-A'mash as Abu Zur'a's own words. Allah knows best, he ends.",
+            "bn": "দ্বিতীয় উত্তরের পেছনের বর্ণনাটি এসেছে কয়েকটি সূত্রে, আর কথাটা কার, তা নিয়ে উৎসগুলোই একমত নয়। ইবন কাসীর নাসাঈর উদ্ধৃতি দেন তাঁর সুনানের তাফসীর অংশ থেকে। সূত্র: হামযা আয-যাইয়াত, আ'মাশ, আলী ইবন মুদরিক ও আবু যুরআ হয়ে আবু হুরায়রা (রাঃ), কথাটি আবু হুরায়রার নিজের। তিনি যোগ করেন, ইবন জারীর ও ইবন আবী হাতিমও হামযার সূত্রে একইভাবে এনেছেন। এরপর জানান, ইবন জারীর ওয়াকী ও ইয়াহইয়া ইবন ঈসার সূত্রে আ'মাশ থেকে একে আবু যুরআর নিজের কথা হিসেবেও এনেছেন। শেষে বলেন, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Al-Qurtubi relays 'Amr ibn Dinar raising it to the Prophet ﷺ, a longer wording from Abu Hurayra, also given in a report from Ibn 'Abbas (RA), and a story from Wahb in which Musa (AS) asks to be shown this community. Al-Baghawi gives Wahb, Abu Zur'a, and a longer version from Ibn 'Abbas that some narrators raised. None of the fetched texts grades any route, and whether the words reach the Prophet ﷺ at all is disputed within them.",
+            "bn": "কুরতুবী আনেন আমর ইবন দীনারের বর্ণনা, যিনি একে নবী ﷺ পর্যন্ত পৌঁছান। সঙ্গে আনেন আবু হুরায়রা (রাঃ)-এর এক দীর্ঘতর ভাষ্য, এক বর্ণনায় যা ইবন আব্বাস (রাঃ)-এর নামে। আরও আনেন ওয়াহবের এক কাহিনি, যাতে মূসা (আঃ) এই উম্মতকে দেখতে চান। বাগাভী আনেন ওয়াহব, আবু যুরআ, আর ইবন আব্বাসের এক দীর্ঘ ভাষ্য, যা তাঁর ভাষায় কেউ কেউ নবী ﷺ পর্যন্ত পৌঁছে দিয়েছেন। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এসব সূত্রের মান নির্ণয় করেনি। কথাগুলো আদৌ নবী ﷺ পর্যন্ত পৌঁছায় কি না, তা নিয়ে তাদের ভেতরেই মতভেদ।"
+          },
+          {
+            "en": "So the report is mentioned here, not quoted, and nothing in this article rests on it; the article on 28:44 set the same saying of Abu Zur'a aside for the same reason. None of the tafsirs fetched for this verse attaches a graded, sound hadith to it. The argument needs none. Its first hearers could check for themselves that the man reciting it had never stood at the Mount.",
+            "bn": "তাই বর্ণনাটির কেবল উল্লেখ রইল, উদ্ধৃতি নয়, আর এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। ২৮:৪৪ আয়াতের লেখাতেও আবু যুরআর এ কথা একই কারণে পাশে সরিয়ে রাখা হয়েছিল। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে মান-নির্ণীত সহীহ কোনো হাদীস জুড়ে দেয়নি। আয়াতের যুক্তির তা দরকারও নেই। প্রথম শ্রোতারা নিজেরাই যাচাই করতে পারত, যিনি এ আয়াত পড়ছেন, তিনি কখনো তূরে দাঁড়াননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Mercy Was",
+          "bn": "রহমতটা আসলে কী"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin rahmatan min rabbik: but a mercy from your Lord. Ibn Kathir supplies the unsaid verb: you witnessed none of this, but Allah revealed it to you and told you of it, a mercy from Him to you, and to His servants by sending you to them. At-Tabari is close: We made it known to you, sent it down to you, told it all in Our Book, and sent you with it as a messenger, a mercy from Us to you and to them.",
+            "bn": "ওয়ালাকির রাহমাতাম মির রাব্বিক: কিন্তু তোমার রবের পক্ষ থেকে রহমত। বাক্যাংশটি ছোট, এর ক্রিয়াপদ উহ্য। ইবন কাসীর ভাবটা পূর্ণ করে দেন। এর কিছুই তুমি দেখোনি, কিন্তু আল্লাহ তা তোমার কাছে ওহী করেছেন, তোমাকে জানিয়েছেন। এ তোমার প্রতি তাঁর রহমত, আর তোমাকে বান্দাদের কাছে পাঠিয়ে তাদের প্রতিও রহমত। তাবারীর কথাও প্রায় এক। আমি তোমাকে তা চিনিয়েছি, তোমার কাছে নাযিল করেছি, আমার কিতাবে সবটা তোমাকে শুনিয়েছি, আর তা দিয়ে তোমাকে রসূল করে পাঠিয়েছি, তোমার ও তাদের প্রতি আমার রহমত হিসেবে।"
+          },
+          {
+            "en": "Al-Baghawi finds three gifts in the word: We had mercy on you by sending you, by revealing to you, and by showing you reports that had been hidden from you. At-Tabari also records how the early authorities named the mercy. Mujahid said it was prophethood. Qatada said it was what We have narrated to you. Ibn Zayd said it was the Qur'an We sent down to you. Prophethood, the narrated stories and the Qur'an are three answers that sit easily together.",
+            "bn": "বাগাভী এক শব্দের ভেতরে তিনটি দান খুঁজে পান: তোমাকে পাঠিয়ে, তোমার কাছে ওহী করে, আর তোমার কাছ থেকে আড়ালে থাকা খবর তোমাকে জানিয়ে আমি তোমার প্রতি রহমত করেছি। রহমতটা কী, প্রথম যুগের আলিমরা তার কী নাম দিয়েছেন, তাবারী তা-ও লিখে রাখেন। মুজাহিদ বলেন, তোমার রবের রহমত ছিল নবুওয়াত। কাতাদা বলেন, যা আমি তোমাকে শুনিয়েছি। ইবন যায়দ বলেন, যে কুরআন আমি তোমার উপর নাযিল করেছি। নবুওয়াত, শোনানো কাহিনি আর কুরআন, এই তিন উত্তর একসঙ্গে সহজেই থাকতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi records how the grammarians read the accusative rahmatan. Al-Akhfash: a verbal noun, but We had mercy on you, a mercy. Az-Zajjaj: a purpose, He did that for you for the sake of mercy. Al-Kisa'i: the predicate of an unstated kana, but it was a mercy, and he allows the nominative, it is a mercy; az-Zajjaj reads the nominative as but that was done as a mercy. An-Nahhas gives the sense: you did not witness the prophets' stories, nor were they recited to you, but We sent you and revealed them to you for mercy.",
+            "bn": "যবরযুক্ত রাহমাতান শব্দটি ব্যাকরণবিদেরা কীভাবে পড়েছেন, কুরতুবী তা লিখে রাখেন। আখফাশের মতে এটি মাসদার: কিন্তু আমি তোমার প্রতি রহমত করেছি। যাজ্জাজের মতে এটি উদ্দেশ্য বোঝায়: রহমতের জন্যই তিনি তোমার সঙ্গে এমনটি করেছেন। কিসাঈর মতে এটি উহ্য কানা-র খবর: কিন্তু তা ছিল রহমত। কিসাঈ পেশযুক্ত পাঠও বৈধ বলেন, অর্থ: তা রহমত। যাজ্জাজ পেশের অর্থ করেন, কিন্তু তা করা হয়েছে রহমত হিসেবে। নাহহাস অর্থটা সহজ করে দেন। নবীদের কাহিনি তুমি দেখোনি, কেউ তোমাকে পড়েও শোনায়নি, কিন্তু আমি তোমাকে পাঠিয়েছি আর রহমতের জন্য তা তোমার কাছে ওহী করেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A People Long Without a Warner",
+          "bn": "দীর্ঘকাল সতর্ককারীহীন এক জাতি"
+        },
+        "p": [
+          {
+            "en": "Li-tundhira qawman ma atahum min nadhirin min qablik: to warn a people to whom no warner came before you. At-Tabari names them as the Arabs, to whom Allah sent His Messenger ﷺ as a mercy, to warn them of His punishment for worshipping idols and setting up rivals beside Him. Al-Qurtubi also says the Arabs, and al-Baghawi the people of Makka. As-Sa'di says the Arabs and Quraysh, among whom a divine message was unknown when he was sent, and for long ages before.",
+            "bn": "লিতুনযিরা কাওমাম মা আতাহুম মিন নাযীরিম মিন কাবলিক: যাতে তুমি এমন এক জাতিকে সতর্ক কর, তোমার আগে যাদের কাছে কোনো সতর্ককারী আসেনি। তাবারী বলেন, এরা আরব, যাদের কাছে আল্লাহর রসূল ﷺ প্রেরিত হয়েছিলেন। আল্লাহ তাঁকে রহমত হিসেবে পাঠান, যাতে মূর্তিপূজা আর আল্লাহর সঙ্গে প্রতিমা ও সমকক্ষ দাঁড় করানোর জন্য তিনি তাদের আল্লাহর শাস্তির ভয় দেখান। কুরতুবীও বলেন আরব। বাগাভী আরও নির্দিষ্ট করে বলেন মক্কাবাসী। সা'দী বলেন আরব ও কুরাইশ। রসূল প্রেরণের সময়ে, আর তার আগের দীর্ঘ যুগ ধরে, রিসালাত তাদের কাছে ছিল অচেনা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an identifies them as the Arabs, the descendants of Isma'il (AS), to whom no prophet was sent after him until the Prophet ﷺ. It meets an obvious objection: 35:24 says there is no community but a warner has passed among them. There is no conflict, Ma'arif explains. This verse means that among this people there had been no prophet for a long time after Isma'il, and the coming of the Prophet ﷺ filled that gap.",
+            "bn": "মাআরিফুল কুরআনের মতে এই জাতি আরব, ইসমাঈল (আঃ)-এর বংশধর। তাঁর পর থেকে নবী ﷺ আসা পর্যন্ত তাদের মধ্যে কোনো নবী পাঠানো হয়নি। একটা স্বাভাবিক আপত্তির জবাবও সেখানে আছে। ৩৫:২৪ আয়াত বলে, এমন কোনো উম্মত নেই, যাদের মধ্যে কোনো সতর্ককারী আসেনি। মাআরিফুল কুরআন বলে, দুই আয়াতে কোনো বিরোধ নেই। এ আয়াতের অর্থ, ইসমাঈলের পর দীর্ঘকাল এই জাতির মধ্যে কোনো নবী ছিলেন না, আর নবী ﷺ-এর আগমনে সেই শূন্যতা পূরণ হয়।"
+          },
+          {
+            "en": "As-Sa'di heads off a different misreading. That he warned the Arabs does not mean he was not sent to others. He was an Arab, the Qur'an sent down to him was Arabic, and the Arabs were the first he called directly; so his message was to them as a root, and to others as a branch. He cites 10:2, where revelation comes to a man from among them to warn mankind, and 7:158: say, O people, I am the Messenger of Allah to you all.",
+            "bn": "আরেকটি ভুল বোঝার পথ সা'দী আগেই বন্ধ করে দেন। তিনি আরবদের সতর্ক করেছেন, এর মানে এই নয় যে অন্যদের কাছে তিনি প্রেরিত নন। তিনি নিজে আরব, তাঁর উপর নাযিল হওয়া কুরআন আরবি, আর তাঁর দাওয়াত সরাসরি প্রথম পেয়েছিল আরবরাই। তাই তাঁর রিসালাত আরবদের জন্য মূল, আর অন্যদের জন্য তার শাখা। সা'দী দলিল হিসেবে আনেন ১০:২ আয়াত, যেখানে তাদেরই একজনের কাছে ওহী আসে মানুষকে সতর্ক করার জন্য। আর আনেন ৭:১৫৮ আয়াত: বলো, হে মানুষ, আমি তোমাদের সবার প্রতি আল্লাহর রসূল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Were to Remember",
+          "bn": "যা তাদের মনে পড়ার কথা"
+        },
+        "p": [
+          {
+            "en": "La'allahum yatadhakkarun: that they might remember. Al-Muyassar and as-Sa'di give it a content: the good he brought, to do it, and the evil he forbade, to leave it. At-Tabari makes it a return: to recall the wrong of the disbelief they persist in, and turn to affirming Allah's oneness and worshipping Him alone. Ibn Kathir: that they be guided by what he brought from Allah. As-Sa'di adds the duty that follows, to hasten to believe and to thank a blessing beyond measure.",
+            "bn": "লাআল্লাহুম ইয়াতাযাক্কারূন: যাতে তারা উপদেশ গ্রহণ করে। মুয়াসসার ও সা'দী এই স্মরণের একটা বিষয়বস্তু দেন। তিনি যে ভালো নিয়ে এসেছেন, তা মনে করে করা, আর যে মন্দ নিষেধ করেছেন, তা মনে করে ছাড়া। তাবারীর কাছে এটি ফিরে আসা। যে কুফরে তারা অটল, তার ভুলটা মনে পড়া, তারপর আল্লাহর একত্ব মেনে একমাত্র তাঁরই ইবাদতে ফেরা। ইবন কাসীর সংক্ষেপে বলেন, তিনি আল্লাহর কাছ থেকে যা এনেছেন, তা দিয়ে যেন তারা হিদায়াত পায়। সা'দী পরের দায়িত্বটাও বলে দেন: দ্রুত ঈমান আনা, আর এমন নিয়ামতের শোকর করা, যার মূল্য মাপা যায় না।"
+          },
+          {
+            "en": "The verse describes what it describes: the Arabs and Quraysh of the Prophet's ﷺ time, the first people the warning reached after a long silence. It passes no verdict on any people today, Arab or otherwise, and licenses nothing against any living person or community. Nor does it let anyone brand a people today as the unwarned. The commentators speak of a single people at a single time, before the message reached them.",
+            "bn": "আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে: নবী ﷺ-এর যুগের আরব ও কুরাইশ, দীর্ঘ নীরবতার পর সতর্কবাণী যাদের কাছে প্রথম পৌঁছেছিল। আজকের কোনো জাতির ব্যাপারে, আরব হোক বা অন্য কেউ, আয়াত কোনো রায় দেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। আজ কোনো জাতিকে সতর্কবাণী-না-পাওয়া বলে দাগিয়ে দেওয়ার সুযোগও এতে নেই। তাফসীরকারেরা কথা বলেছেন নির্দিষ্ট এক সময়ের নির্দিষ্ট এক জাতি নিয়ে, বার্তা পৌঁছানোর আগের অবস্থায়।"
+          },
+          {
+            "en": "For the reader, the verse closes its argument from absence with a word about presence. The Prophet ﷺ was not at the Mount, and neither was I. Yet the call nobody in Makkah heard has been told to me in words I can read, and the verse names that telling a mercy. The warning has come; I cannot say no warner reached me. What is left is its last word, yatadhakkarun: to let what I know become what I remember, and then act on it.",
+            "bn": "পাঠকের জন্য আয়াতটি অনুপস্থিতির যুক্তি শেষ করে উপস্থিতির এক কথায়। নবী ﷺ তূরে ছিলেন না, আমিও ছিলাম না। তবু যে ডাক মক্কার কেউ শোনেনি, তার খবর আজ এমন ভাষায় আমার কাছে এসেছে, যা আমি পড়তে পারি। আর আয়াত এই জানানোকেই রহমত বলছে। সতর্কবাণী এসে গেছে। কোনো সতর্ককারী আসেনি, এ কথা আমি আর বলতে পারি না। বাকি থাকে আয়াতের শেষ শব্দ, ইয়াতাযাক্কারূন: যা জানি তাকে মনে রাখা, তারপর সে অনুযায়ী আমল করা।"
+          }
+        ]
+      }
+    ]
+  },
   "28:47": {
     "sections": [
       {

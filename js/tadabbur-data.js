@@ -50971,6 +50971,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one can carry your sins for you, yet whoever urges another into wrong carries a load of his own for it; so guard both what you follow and what you invite to.",
     "lessonBn": "আপনার গুনাহ কেউ আপনার হয়ে বইতে পারবে না। তবে যে অন্যকে অন্যায়ে ঠেলে দেয়, সে এর জন্য নিজের বোঝা বয়। তাই কার পেছনে চলছেন আর কাকে কিসের দিকে ডাকছেন, দুটোই সামলে রাখুন।"
+  },
+  "28:46": {
+    "reflectionEn": "Three times in a row the Prophet ﷺ is told where he was not. Not on the western side, not among the people of Madyan, and now not at the side of the Mount when the call came. Yet he told what happened there, and told it truly. The verse does not leave that gap empty. It fills it with one word: mercy. What he could not have seen was given to him, so that a people who had gone long without a warner would at last be warned, and might remember. I was not at the Mount either. The same news has reached me by the same mercy. Have I let it warn me, or only let it inform me?",
+    "reflectionBn": "পরপর তিনবার নবী ﷺ-কে মনে করিয়ে দেওয়া হলো, তিনি কোথায় ছিলেন না। পশ্চিম প্রান্তে ছিলেন না, মাদইয়ানবাসীদের মাঝেও না, আর এবার তূরের পাশেও না, যখন ডাক এসেছিল। তবু সেখানে যা ঘটেছিল, তিনি ঠিক ঠিক বলে গেছেন। আয়াত এই ফাঁকটা খালি রাখে না, একটি শব্দে ভরে দেয়: রহমত। যা তাঁর দেখার কোনো উপায় ছিল না, তা তাঁকে জানানো হয়েছে, যাতে বহুকাল কোনো সতর্ককারী না পাওয়া এক জাতি অবশেষে সতর্কবাণী শোনে আর উপদেশ নেয়। তূরের পাশে আমিও ছিলাম না। একই খবর একই রহমতের পথ ধরে আমার কাছেও এসেছে। আমি কি তাকে শুধু জানার জিনিস করে রেখেছি, নাকি সতর্ক হওয়ার ডাক হিসেবে নিয়েছি?",
+    "pointsEn": [
+      "Almost everything I believe about the unseen reached me as news I never witnessed. Do I hold it as a trusted report, or as an old story?",
+      "The verse calls being warned a mercy. When a warning reaches me, from the Qur'an or from someone sincere, do I take it as kindness or as an insult?",
+      "What have I heard so often that it no longer reminds me of anything?",
+      "A people went long without a warner, and then one came. Who near me has never heard the message clearly, and how could I bring it to them gently?",
+      "If today I truly remembered what I already know, what one good would I begin, and what one wrong would I leave?"
+    ],
+    "pointsBn": [
+      "গায়েবের ব্যাপারে আমি যা বিশ্বাস করি, তার প্রায় সবই আমার কাছে এসেছে না-দেখা খবর হয়ে। আমি কি তাকে নির্ভরযোগ্য সংবাদ হিসেবে ধরি, নাকি পুরোনো কিসসা হিসেবে?",
+      "আয়াত সতর্ক করাকেই রহমত বলছে। কুরআন থেকে বা কোনো আন্তরিক মানুষের মুখ থেকে সতর্কবাণী এলে আমি কি তাকে দয়া হিসেবে নিই, নাকি অপমান হিসেবে?",
+      "কোন কথা এত বেশিবার শুনেছি যে এখন আর তা আমাকে কিছুই মনে করিয়ে দেয় না?",
+      "এক জাতি বহুকাল কোনো সতর্ককারী পায়নি, তারপর একজন এলেন। আমার কাছের কে বার্তাটা কখনো পরিষ্কার করে শোনেনি? নরম ভাষায় তার কাছে তা কীভাবে পৌঁছে দিতে পারি?",
+      "যা আমি আগেই জানি, আজ যদি সত্যিই তা মনে করি, তবে কোন একটি ভালো কাজ শুরু করব, আর কোন একটি অন্যায় ছেড়ে দেব?"
+    ],
+    "lessonEn": "The Prophet ﷺ told what he never witnessed because Allah revealed it, and sending him was a mercy. Let the warning that has reached you do its work: remember, and act.",
+    "lessonBn": "নবী ﷺ যা কখনো চোখে দেখেননি তা বলেছেন, কারণ আল্লাহ তা ওহী করেছেন, আর তাঁকে পাঠানোই ছিল রহমত। যে সতর্কবাণী আপনার কাছে পৌঁছেছে, তাকে কাজ করতে দিন: মনে রাখুন, আর সে অনুযায়ী আমল করুন।"
   }
 };
 
