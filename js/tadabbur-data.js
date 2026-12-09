@@ -52689,6 +52689,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every quarrel and wrong left unsettled will be heard again before Allah, so ask pardon and repay what you owe today, while it can still be settled.",
     "lessonBn": "যে ঝগড়া আর অন্যায় মেটানো হয়নি, আল্লাহর সামনে তা আবার উঠবে। তাই আজই মাফ চেয়ে নিন, পাওনা শোধ করুন, যতক্ষণ মেটানোর সুযোগ আছে।"
+  },
+  "39:34": {
+    "reflectionEn": "Two verses earlier the passage named the most unjust of people: the one who lies about Allah and turns the truth away when it reaches him. Then it turns to the one who brought the truth and those who accepted it, and in eight Arabic words says what waits for them: whatever they wish, with their Lord. The verse names no fruit and no palace. It leaves the list open and closes instead on a title: that is the reward of the muhsinun, the doers of good. So the question it leaves me with is not what I would wish for there. It is whether that title fits me here, in how I stand before Allah and in how I treat His servants.",
+    "reflectionBn": "দুই আয়াত আগে কুরআন সবচেয়ে বড় যালিমের কথা বলেছে: যে আল্লাহর নামে মিথ্যা বলে, আর সত্য সামনে এলে তা ফিরিয়ে দেয়। তারপর কথা ঘুরে যায় অন্য দিকে। যিনি সত্য নিয়ে এসেছেন আর যারা তা মেনে নিয়েছে, তাদের জন্য কী অপেক্ষা করছে, আরবিতে মাত্র আটটি শব্দে তা বলা হয়েছে: রবের কাছে তারা যা চাইবে, তা-ই পাবে। কোনো ফল বা প্রাসাদের নাম আয়াতে নেই। তালিকাটা খোলা রেখে আয়াত শেষ হয় একটি উপাধিতে: এটাই মুহসিনদের প্রতিদান, যারা সৎকর্ম করে। তাই আয়াতটি আমার সামনে যে প্রশ্ন রেখে যায়, তা এই নয় যে সেখানে আমি কী চাইব। প্রশ্ন হলো, এখানে এই উপাধি আমার গায়ে মানায় কি না। আল্লাহর সামনে আমি কীভাবে দাঁড়াই, আর তাঁর বান্দাদের সঙ্গে কেমন আচরণ করি, সেখানেই এর উত্তর।",
+    "pointsEn": [
+      "When a verse or a sound reminder shows me I was wrong, is my first move to accept it, or to look for a reason to set it aside?",
+      "In my last prayer, did I stand as someone who knows Allah sees him, or was my mind somewhere else?",
+      "Who around me has felt my good dealing this week: a parent, a neighbour, a colleague, someone who can do nothing for me?",
+      "Which of Allah's commands am I keeping, and which of His prohibitions am I still stepping past?",
+      "Do I think about the reward with my Lord often enough for it to shape what I choose today?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত বা সঠিক কোনো উপদেশ যখন দেখিয়ে দেয় যে আমি ভুল ছিলাম, আমি কি সঙ্গে সঙ্গে তা মেনে নিই, নাকি পাশ কাটানোর অজুহাত খুঁজি?",
+      "শেষ যে নামাজটা পড়েছি, তাতে কি এমন মানুষের মতো দাঁড়িয়েছিলাম যে জানে আল্লাহ তাকে দেখছেন? নাকি মন পড়ে ছিল অন্য কোথাও?",
+      "এ সপ্তাহে আমার সদাচরণ কে কে টের পেয়েছে? মা-বাবা, প্রতিবেশী, সহকর্মী, নাকি এমন কেউ যে আমার জন্য কিছুই করতে পারবে না?",
+      "আল্লাহর কোন কোন হুকুম আমি মেনে চলছি, আর তাঁর কোন নিষেধ এখনো ডিঙিয়ে যাচ্ছি?",
+      "রবের কাছে রাখা প্রতিদানের কথা আমি কি এত বেশি ভাবি যে আজকের সিদ্ধান্তগুলো তা দিয়ে বদলে যায়?"
+    ],
+    "lessonEn": "Accept the truth when it reaches you, and strive to be among the doers of good: worship Allah as one who knows He sees you, and do good to His servants.",
+    "lessonBn": "সত্য সামনে এলে তা মেনে নিন, আর মুহসিনদের একজন হওয়ার চেষ্টা করুন: আল্লাহর ইবাদত করুন এমনভাবে, যেন জানেন তিনি আপনাকে দেখছেন, আর তাঁর বান্দাদের প্রতি সদাচরণ করুন।"
   }
 };
 

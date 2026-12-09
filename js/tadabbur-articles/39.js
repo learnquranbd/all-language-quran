@@ -2147,6 +2147,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Pronoun Reaching Back",
+          "bn": "সর্বনাম যাদের দিকে ফেরে"
+        },
+        "p": [
+          {
+            "en": "Lahum, for them, is the verse's first word, and it points backwards. The passage had said in 39:31 that people will dispute before their Lord on the Day of Resurrection. Then 39:32 asked who is more unjust than whoever lies about Allah and denies the truth when it comes to him, and 39:33 set the opposite figure beside him: he who brought the truth and believed in it, those are the muttaqun, the mindful. Lahum means them. The reward of 39:34 belongs to the people of 39:33.",
+            "bn": "আয়াতের প্রথম শব্দ লাহুম, অর্থাৎ তাদের জন্য। শব্দটা পেছনের দিকে ইশারা করে। ৩৯:৩১ আয়াতে বলা হয়েছিল, কিয়ামতের দিন মানুষ তাদের রবের সামনে বিবাদ করবে। তারপর ৩৯:৩২ প্রশ্ন তোলে, যে আল্লাহর নামে মিথ্যা বলে আর সত্য আসার পর তা অস্বীকার করে, তার চেয়ে বড় যালিম কে? ৩৯:৩৩ তার পাশে দাঁড় করায় ঠিক বিপরীত মানুষটিকে: যিনি সত্য নিয়ে এসেছেন আর যারা তা সত্য বলে মেনেছে, তারাই মুত্তাকী। লাহুম বলতে এদেরকেই বোঝানো হয়েছে। ৩৯:৩৪ আয়াতের প্রতিদান ৩৯:৩৩ আয়াতের মানুষদের জন্য।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English of his commentary on this group of verses, reports that Mujahid, Qatadah, ar-Rabi' ibn Anas and Ibn Zayd said that he who brought the truth was the Messenger ﷺ, and that Ibn Zayd took those who believed in it to be the Muslims. He relays from Ibn Abbas (RA) that the muttaqun are those who fear and shun shirk. Ma'arif al-Qur'an reads as-sidq, the truth, as the teachings the Prophet ﷺ brought, the Qur'an and the hadith besides it, and says believing in it includes all believers who testified to it.",
+            "bn": "এই আয়াতগুচ্ছের তাফসীরে ইবন কাসীর (সংক্ষিপ্ত ইংরেজি সংস্করণ) জানান, মুজাহিদ, কাতাদা, রাবী ইবন আনাস ও ইবন যায়দের মতে সত্য নিয়ে আগমনকারী হলেন রাসূলুল্লাহ ﷺ। ইবন যায়দ আরও বলেছেন, যারা তা সত্য বলে মেনেছে, তারা হলো মুসলিমরা। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন, মুত্তাকী তারা, যারা শিরককে ভয় করে এবং তা থেকে দূরে থাকে। মাআরিফুল কুরআনের ব্যাখ্যায় আস-সিদক, অর্থাৎ সত্য, হলো নবী ﷺ যে শিক্ষা নিয়ে এসেছেন: কুরআন, এবং কুরআনের পাশাপাশি হাদীস। আর তা সত্য বলে মেনে নেওয়ার মধ্যে পড়ে সেই সব মুমিন, যারা এর সাক্ষ্য দিয়েছে।"
+          },
+          {
+            "en": "So the verse is not a free-standing promise. It is the second half of a contrast between two responses to revelation: one lies about Allah and turns the truth away when it arrives, the other brings it or accepts it. The contrast describes what the text describes. It licenses no one to sort living people into either column, or to treat any community as the liar of 39:32. What it does ask is that the reader look at his own record: when the truth reached me, which of the two did I do?",
+            "bn": "অতএব আয়াতটি আলাদা কোনো প্রতিশ্রুতি নয়। ওহীর প্রতি দুই রকম সাড়ার যে তুলনা চলছে, এটি তার দ্বিতীয় অংশ। একজন আল্লাহর নামে মিথ্যা বলে, আর সত্য এলে তা ফিরিয়ে দেয়। অন্যজন সত্য নিয়ে আসে, কিংবা তা মেনে নেয়। আয়াত যা বর্ণনা করে, তুলনাটা ঠিক ততটুকুই। জীবিত মানুষদের এই দুই দলে ভাগ করার, কিংবা কোনো সম্প্রদায়কে ৩৯:৩২ আয়াতের মিথ্যাবাদী ধরে নেওয়ার অনুমতি এতে কাউকে দেওয়া হয়নি। আয়াত বরং পাঠককে নিজের দিকে তাকাতে বলে: সত্য যখন আমার কাছে এসেছিল, দুটোর কোনটা আমি করেছিলাম?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eight Words, Two Clauses",
+          "bn": "আট শব্দের দুই অংশ"
+        },
+        "p": [
+          {
+            "en": "In Arabic the verse is eight words long and falls into two clauses. The first, lahum ma yasha'una 'inda rabbihim, states what they have: whatever they wish, with their Lord. The second, dhalika jaza'u l-muhsinin, gives it a name: that is the reward of the doers of good. Ma, whatever, is left open and lists nothing. Yasha'un, they wish, is an imperfect verb, the form Arabic uses for what is ongoing or still to come.",
+            "bn": "আরবিতে আয়াতটিতে আটটি শব্দ, আর তা দুই ভাগে বিভক্ত। প্রথম ভাগ লাহুম মা ইয়াশাউনা ইনদা রাব্বিহিম জানায় তারা কী পাবে: রবের কাছে তারা যা চাইবে, তা-ই। দ্বিতীয় ভাগ যালিকা জাযাউল মুহসিনীন একে একটা নাম দেয়: এটাই সৎকর্মশীলদের প্রতিদান। মা শব্দটির অর্থ যা কিছু। এটি খোলা রাখা হয়েছে, কোনো তালিকা দেওয়া হয়নি। ইয়াশাউন, অর্থাৎ তারা চায়। ক্রিয়াটি এসেছে এমন রূপে, যা দিয়ে আরবি ভাষা চলমান বা আগামী কোনো কিছু বোঝায়।"
+          },
+          {
+            "en": "Almost the same words come in 42:22, said of those who believed and did righteous deeds, in the meadows of the gardens: lahum ma yasha'una 'inda rabbihim. The first six words match exactly. Then the two verses part. There the clause closes with dhalika huwa l-fadlu l-kabir, that is the great bounty. Here it closes with dhalika jaza'u l-muhsinin, that is the reward of the doers of good. One verse calls the gift a bounty and the other calls it a recompense, and a reader does well to keep both words in view.",
+            "bn": "প্রায় হুবহু একই কথা এসেছে ৪২:২২ আয়াতে। সেখানে বলা হচ্ছে তাদের কথা, যারা ঈমান এনেছে আর সৎকাজ করেছে, যারা থাকবে জান্নাতের বাগিচায়: লাহুম মা ইয়াশাউনা ইনদা রাব্বিহিম। প্রথম ছয়টি শব্দ হুবহু এক। এরপর দুই আয়াত দুই দিকে যায়। সেখানে বাক্য শেষ হয় যালিকা হুয়াল ফাদলুল কাবীর দিয়ে, অর্থাৎ এটাই মহা অনুগ্রহ। আর এখানে শেষ হয় যালিকা জাযাউল মুহসিনীন দিয়ে, অর্থাৎ এটাই সৎকর্মশীলদের প্রতিদান। এক আয়াত এই দানকে বলছে অনুগ্রহ, আরেক আয়াত বলছে প্রতিদান। পাঠকের উচিত দুটো শব্দই মনে রাখা।"
+          },
+          {
+            "en": "Other verses give the promise with a change of place. In 16:31 and 50:35 it is tied to fiha, in it, meaning the gardens; 50:35 adds wa-ladayna mazid, and with Us there is more. 16:31 closes with kadhalika yajzi llahu l-muttaqin, thus does Allah reward the mindful, the very title 39:33 gave these people. In 39:34 there is no fiha. The promise is set 'inda rabbihim, with their Lord, and it is over that phrase that the commentators take different paths.",
+            "bn": "অন্য কয়েকটি আয়াতে একই প্রতিশ্রুতি এসেছে স্থানের সামান্য বদল নিয়ে। ১৬:৩১ ও ৫০:৩৫ আয়াতে তা বাঁধা ফীহা শব্দের সঙ্গে, অর্থাৎ সেখানে, মানে জান্নাতে। ৫০:৩৫ এর সঙ্গে যোগ করে ওয়া লাদাইনা মাযীদ: আর আমার কাছে আছে আরও বেশি। ১৬:৩১ শেষ হয় কাযালিকা ইয়াজযিল্লাহুল মুত্তাকীন দিয়ে, অর্থাৎ আল্লাহ মুত্তাকীদের এভাবেই প্রতিদান দেন। ৩৯:৩৩ আয়াত এই মানুষদের ঠিক এই উপাধিই দিয়েছে। ৩৯:৩৪ আয়াতে ফীহা নেই। প্রতিশ্রুতিটা রাখা হয়েছে ইনদা রাব্বিহিম, অর্থাৎ তাদের রবের কাছে। আর এই শব্দবন্ধেই তাফসীরকারেরা ভিন্ন ভিন্ন পথে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Place, or a Mark of Honour",
+          "bn": "স্থান, নাকি সম্মানের ইঙ্গিত"
+        },
+        "p": [
+          {
+            "en": "Three commentators fill 'inda rabbihim in three ways. Ibn Kathir reads it as Paradise: whatever they ask for there, they find. At-Tabari reads it through time: they will have it with their Lord on the Day of Resurrection. Al-Qurtubi also places the bliss in Paradise, but he explains 'inda from ordinary speech: as it is said, laka ikramun 'indi, you have honour with me, meaning that it will reach you from me. On his explanation, 'inda tells from whom the gift comes; it is a word of honour rather than of place.",
+            "bn": "ইনদা রাব্বিহিম শব্দবন্ধকে তিনজন তাফসীরকার তিনভাবে ব্যাখ্যা করেছেন। ইবন কাসীরের মতে এর অর্থ জান্নাত: সেখানে তারা যা চাইবে, তা-ই পাবে। তাবারী একে দেখেন সময়ের দিক থেকে: কিয়ামতের দিন রবের কাছে তারা এসব পাবে। কুরতুবীও নিয়ামতকে জান্নাতেই রাখেন, তবে ইনদা শব্দের ব্যাখ্যা দেন মানুষের রোজকার কথা থেকে। যেমন কেউ বলে, লাকা ইকরামুন ইনদী, আমার কাছে তোমার সম্মান আছে, অর্থাৎ আমার কাছ থেকে তা তোমার কাছে পৌঁছাবে। তাঁর ব্যাখ্যায় ইনদা জানায় দানটা কার কাছ থেকে আসছে। শব্দটি এখানে স্থানের নয়, সম্মানের।"
+          },
+          {
+            "en": "The three answers sit side by side, and this article does not rank them. Ibn Kathir and at-Tabari say where and when; al-Qurtubi says from whom. The reader can also notice that this verse says 'inda rabbihim where 16:31 and 50:35 say fiha. A place can be pictured and measured. A gift that comes from their own Lord, as honour comes from its giver, speaks of a relationship as much as of a reward.",
+            "bn": "তিনটি উত্তর পাশাপাশি থাকে। এ লেখা এদের কোনোটিকে অন্যটির উপরে রাখছে না। ইবন কাসীর ও তাবারী বলেন কোথায় এবং কখন, আর কুরতুবী বলেন কার কাছ থেকে। পাঠক আরও খেয়াল করতে পারেন, ১৬:৩১ ও ৫০:৩৫ আয়াত যেখানে ফীহা বলেছে, এই আয়াত সেখানে বলেছে ইনদা রাব্বিহিম। কোনো স্থানের প্রতিশ্রুতি হলে তার ছবি আঁকা যায়, মাপজোখ করা যায়। কিন্তু দানটা যখন আসে তাদের নিজের রবের কাছ থেকে, যেমন সম্মান আসে সম্মানদাতার কাছ থেকে, তখন তা শুধু প্রতিদানের কথা বলে না, সম্পর্কের কথাও বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked For, Then Found",
+          "bn": "চাইলেই হাতে আসে"
+        },
+        "p": [
+          {
+            "en": "On what the open word ma holds, each commentator gives a gloss of his own. Ibn Kathir's is the shortest: mahma talabu wajadu, whatever they seek, they find. At-Tabari's has two parts: what their souls desire and what their eyes delight in. His wording follows 43:71, where Paradise holds ma tashtahihi l-anfusu wa-taladhdhu l-a'yun, whatever souls desire and what delights the eyes, though he does not cite that verse here. The Muyassar's gloss is a single phrase: of the kinds of pleasures and of things desired.",
+            "bn": "খোলা শব্দ মা-র ভেতরে কী আছে, প্রত্যেক তাফসীরকার নিজের মতো করে তা বলেছেন। সবচেয়ে ছোট ব্যাখ্যা ইবন কাসীরের: মাহমা তালাবূ ওয়াজাদূ, যা-ই তারা চাইবে, তা-ই পাবে। তাবারীর ব্যাখ্যার দুটি অংশ: তাদের মন যা কামনা করবে, আর তাদের চোখ যাতে তৃপ্তি পাবে। তাঁর শব্দগুলো ৪৩:৭১ আয়াতের সঙ্গে মিলে যায়, যেখানে জান্নাত সম্পর্কে বলা হয়েছে মা তাশতাহীহিল আনফুসু ওয়া তালাযযুল আ'ইউন: মন যা চায় আর চোখ যাতে তৃপ্ত হয়। যদিও এখানে তিনি সেই আয়াতের উল্লেখ করেননি। মুয়াসসারের ব্যাখ্যা এক বাক্যাংশের: নানা রকম আনন্দ আর কামনার জিনিস থেকে।"
+          },
+          {
+            "en": "As-Sa'di's gloss is the fullest. He begins: of the reward, what no eye has seen, no ear has heard, and has not occurred to a human heart. Then he spells out the whatever: everything their will and their wish attaches to, of the kinds of pleasures and desired things, is theirs, mu'add muhayya', made ready and prepared. Al-Qurtubi's gloss is: of the bliss in Paradise. Read together, the glosses keep the open word inside a frame of reward and of Paradise, and none of them takes it outside.",
+            "bn": "সবচেয়ে বিস্তারিত ব্যাখ্যা সা'দীর। তিনি শুরু করেন এভাবে: সওয়াবের মধ্য থেকে এমন কিছু, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের মনে কখনো উদয়ও হয়নি। এরপর তিনি যা কিছু কথাটা খুলে বলেন: নানা রকম আনন্দ আর কামনার জিনিসের মধ্যে যেখানেই তাদের ইচ্ছা ও চাওয়া গিয়ে ঠেকবে, তা তাদের জন্য হাজির থাকবে, মুআদ্দ মুহাইয়া, আগে থেকেই তৈরি ও সাজানো। কুরতুবীর ব্যাখ্যা: জান্নাতের নিয়ামতের মধ্য থেকে। সব ব্যাখ্যা একসঙ্গে পড়লে দেখা যায়, খোলা শব্দটি থাকে সওয়াব আর জান্নাতের কাঠামোর ভেতরে। কোনো ব্যাখ্যাই একে তার বাইরে নিয়ে যায় না।"
+          },
+          {
+            "en": "As-Sa'di's two words, made ready and prepared, add something the shorter glosses leave implicit: the reward is not assembled when the wish is spoken. It is waiting. At-Tabari's gloss adds a second thing: the wish is described from inside the person, as what the soul desires and what gives the eye pleasure. Between them the commentators picture people whose wishes meet no refusal, set against a passage in which, two verses earlier, others met the truth with refusal.",
+            "bn": "সা'দীর দুটি শব্দ, তৈরি ও সাজানো, এমন একটা কথা যোগ করে যা ছোট ব্যাখ্যাগুলোতে স্পষ্ট নয়। চাওয়ার মুহূর্তে প্রতিদান জোগাড় করা হয় না, তা আগে থেকেই অপেক্ষায় থাকে। তাবারীর ব্যাখ্যা আরেকটি দিক যোগ করে। চাওয়াটাকে তিনি দেখান মানুষের ভেতর থেকে: মন যা কামনা করে, চোখ যাতে আনন্দ পায়। দুটো মিলিয়ে তাফসীরকারেরা এমন মানুষদের ছবি আঁকেন, যাদের কোনো চাওয়া ফিরিয়ে দেওয়া হয় না। অথচ দুই আয়াত আগেই আরেক দল সত্যকে ফিরিয়ে দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wording Borrowed From Two Reports",
+          "bn": "দুটি বর্ণনা থেকে নেওয়া ভাষা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it or gives an occasion for its revelation. As-Sa'di's gloss, though, uses the wording of a hadith qudsi that is not attached to this verse, without naming it. In al-Bukhari's wording, it opens: Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Allah said, \"I have prepared for My Pious slaves things which have never been seen by an eye, or heard by an ear, or imagined by a human being.\" (Sahih al-Bukhari 3244) The report then points to 32:17, whose own article treats it.",
+            "bn": "এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। আয়াতটি নাযিলের কোনো উপলক্ষও তারা উল্লেখ করেনি। তবে সা'দীর ব্যাখ্যায় এক হাদীসে কুদসীর ভাষা এসেছে, যদিও তিনি হাদীসটির নাম নেননি। হাদীসটি এই আয়াতের সঙ্গে যুক্ত নয়। বুখারীর বর্ণনায় হাদীসটির শুরু এরকম: আবু হুরায়রা (রাঃ) বলেন, রাসূলুল্লাহ ﷺ বলেছেন: \"আল্লাহ বলেন, আমি আমার নেক বান্দাদের জন্য এমন জিনিস তৈরি করে রেখেছি, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের মনে কখনো উদয়ও হয়নি।\" (আমাদের অনুবাদ) (সহীহ বুখারী ৩২৪৪) বর্ণনাটি এরপর ৩২:১৭ আয়াতের দিকে ইশারা করে। সেই আয়াতের নিজস্ব প্রবন্ধে এ নিয়ে আলোচনা আছে।"
+          },
+          {
+            "en": "His definition of the muhsinun borrows from another hadith, also not attached to this verse: the long report in which Jibril (AS) questions the Prophet ﷺ about faith, Islam and ihsan. In al-Bukhari's wording, from Abu Hurayrah (RA), when asked what ihsan is, Allah's Messenger (ﷺ) replied, \"To worship Allah as if you see Him, and if you cannot achieve this state of devotion then you must consider that He is looking at you.\" (Sahih al-Bukhari 50) As-Sa'di's Arabic follows the Arabic of this answer closely.",
+            "bn": "মুহসিনদের সংজ্ঞাতেও সা'দী আরেকটি হাদীসের ভাষা নিয়েছেন। এটিও এই আয়াতের সঙ্গে যুক্ত নয়। সেটি সেই দীর্ঘ বর্ণনা, যেখানে জিবরীল (আঃ) নবী ﷺ-কে ঈমান, ইসলাম ও ইহসান সম্পর্কে প্রশ্ন করেন। বুখারীর বর্ণনায় আবু হুরায়রা (রাঃ) জানান, ইহসান কী, এ প্রশ্নের উত্তরে রাসূলুল্লাহ ﷺ বলেন: \"তুমি আল্লাহর ইবাদত করবে এমনভাবে, যেন তাঁকে দেখছ। আর যদি তাঁকে না-ও দেখো, তবে তিনি তো তোমাকে দেখছেন।\" (আমাদের অনুবাদ) (সহীহ বুখারী ৫০) সা'দীর আরবি বাক্যটি এই উত্তরের আরবিকেই কাছ থেকে অনুসরণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muhsin, Defined More Than Once",
+          "bn": "মুহসিনের একাধিক সংজ্ঞা"
+        },
+        "p": [
+          {
+            "en": "The verse closes on a title, al-muhsinun, and the commentators fill it differently. At-Tabari: whoever did good in this world, obeyed Allah in it, carried out His command, and refrained from what He forbade there. The Muyassar: whoever obeyed his Lord with the obedience truly due to Him, and worshipped Him with the worship truly due to Him. Both definitions turn on obedience. At-Tabari spells it out as a command done and a prohibition left, and the Muyassar adds a measure: as is His due.",
+            "bn": "আয়াতের শেষ শব্দ একটি উপাধি, আল-মুহসিনূন। তাফসীরকারেরা এর ব্যাখ্যা দিয়েছেন ভিন্ন ভিন্নভাবে। তাবারীর মতে মুহসিন সে, যে দুনিয়াতে সৎকাজ করেছে, সেখানে আল্লাহর আনুগত্য করেছে, তাঁর হুকুম পালন করেছে, আর তিনি যা নিষেধ করেছেন তা থেকে বিরত থেকেছে। মুয়াসসারের মতে মুহসিন সে, যে রবের আনুগত্য করেছে যেমন আনুগত্য তাঁর প্রাপ্য, আর তাঁর ইবাদত করেছে যেমন ইবাদত তাঁর প্রাপ্য। দুটো সংজ্ঞারই কেন্দ্রে আনুগত্য। তাবারী তা ভেঙে বলেন: হুকুম পালন আর নিষেধ বর্জন। মুয়াসসার যোগ করে একটা মাপকাঠি: যেমনটা তাঁর হক।"
+          },
+          {
+            "en": "As-Sa'di gives two layers. The muhsinun are those who worship Allah as though they see Him, and if they do not see Him, He sees them; then, repeating the word, they are al-muhsinun ila 'ibadi llah, those who do good to the servants of Allah. His first layer looks to the quality of worship, the second to dealings with people. Al-Qurtubi does not define the word. He names what it earns: the reward of the muhsinun is praise in this world and reward in the next.",
+            "bn": "সা'দী দুটি স্তরের কথা বলেন। প্রথমত, মুহসিন তারা, যারা আল্লাহর ইবাদত করে যেন তাঁকে দেখছে, আর তারা তাঁকে না দেখলেও তিনি তো তাদের দেখছেন। তারপর শব্দটা আবার উল্লেখ করে তিনি বলেন, তারা আল-মুহসিনূনা ইলা ইবাদিল্লাহ, অর্থাৎ আল্লাহর বান্দাদের প্রতি সদাচরণকারী। প্রথম স্তরের নজর ইবাদতের মানের দিকে, দ্বিতীয়টির নজর মানুষের সঙ্গে লেনদেনের দিকে। কুরতুবী শব্দটির সংজ্ঞা দেন না। তিনি বলেন এর বিনিময়ে কী মেলে: মুহসিনদের প্রতিদান হলো দুনিয়াতে প্রশংসা আর আখিরাতে সওয়াব।"
+          },
+          {
+            "en": "The readings are not the same, and this article does not choose among them. At-Tabari and the Muyassar describe the muhsin by obedience; as-Sa'di adds an inward quality of worship and an outward kindness to people; al-Qurtubi widens the reward to include this world. Within the passage, one group is named twice: 39:33 calls them al-muttaqun and 39:34 al-muhsinun. Earlier in the surah, 39:10 also speaks of good for those who do good, and that verse's own article treats it.",
+            "bn": "ব্যাখ্যাগুলো এক নয়, আর এ লেখা এদের মধ্যে কোনোটিকে বেছে নিচ্ছে না। তাবারী ও মুয়াসসার মুহসিনকে চেনান আনুগত্য দিয়ে। সা'দী যোগ করেন ইবাদতের ভেতরের একটি গুণ, আর মানুষের প্রতি বাইরের সদাচরণ। কুরতুবী প্রতিদানকে দুনিয়া পর্যন্ত বিস্তৃত করেন। এই আয়াতগুচ্ছে একই দলকে দুই নামে ডাকা হয়েছে: ৩৯:৩৩ আয়াতে তারা আল-মুত্তাকূন, আর ৩৯:৩৪ আয়াতে আল-মুহসিনূন। সূরার আগের অংশে ৩৯:১০ আয়াতেও সৎকর্মশীলদের জন্য কল্যাণের কথা আছে। সে বিষয়ে ওই আয়াতের নিজস্ব প্রবন্ধে আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So That the Worst Is Covered",
+          "bn": "যাতে মন্দটুকু ঢেকে যায়"
+        },
+        "p": [
+          {
+            "en": "The thought of 39:34 is finished in the next verse, which opens with li-, so that: so that Allah may remove from them the worst of what they did and reward them their due for the best of what they used to do. Ibn Kathir, in the abridged English, quotes the two verses together and sets beside them 46:16, where Allah says of a group: those are the ones from whom We will accept the best of what they did and overlook their misdeeds, among the companions of Paradise.",
+            "bn": "৩৯:৩৪ আয়াতের কথা পূর্ণ হয় পরের আয়াতে, যার শুরু লি দিয়ে, অর্থাৎ যাতে: যাতে আল্লাহ তাদের কৃতকর্মের সবচেয়ে মন্দটুকু মুছে দেন, আর তাদের সবচেয়ে ভালো আমলের মাপে তাদের প্রতিদান দেন। ইবন কাসীর (সংক্ষিপ্ত ইংরেজি সংস্করণে) দুটি আয়াত একসঙ্গে উদ্ধৃত করেন। তারপর তাদের পাশে রাখেন ৪৬:১৬ আয়াত, যেখানে আল্লাহ একদল মানুষ সম্পর্কে বলেন: এরাই তারা, যাদের সর্বোত্তম আমল আমি কবুল করি আর যাদের মন্দ কাজগুলো উপেক্ষা করি। তারা জান্নাতবাসীদের অন্তর্ভুক্ত।"
+          },
+          {
+            "en": "For a reader who knows his own record, this sequel matters. The promise of whatever they wish is followed at once by the covering of the worst and a reward measured by the best, both done by Allah. The title muhsin, then, is not presented as a claim to a spotless record. Ma'arif al-Qur'an spends most of its note on this group on how wrongs are settled at the reckoning, a subject that belongs to 39:31 and is left to that verse.",
+            "bn": "যে পাঠক নিজের আমলনামার খবর রাখেন, তাঁর কাছে এই পরের অংশটা গুরুত্বপূর্ণ। যা চাইবে তা-ই পাবে, এই প্রতিশ্রুতির পরপরই আসে মন্দটুকু মুছে দেওয়া আর সবচেয়ে ভালো আমলের মাপে প্রতিদান দেওয়ার কথা। দুটো কাজই আল্লাহর। কাজেই মুহসিন উপাধিকে এখানে নিখুঁত আমলনামার দাবি হিসেবে পেশ করা হয়নি। মাআরিফুল কুরআন এই আয়াতগুচ্ছের আলোচনার বেশির ভাগ জুড়ে বলেছে, হিসাবের দিন অন্যায়ের পাওনা কীভাবে মেটানো হবে। সে বিষয়টি ৩৯:৩১ আয়াতের, তাই তা সেখানকার জন্যই রেখে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wish Held Inside Its Frame",
+          "bn": "কাঠামোর ভেতরের চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Whatever they wish is an open phrase, and an open phrase can be pulled out of its place. The commentators do not pull it. Four of the glosses fetched for this verse name its frame outright: of the reward for as-Sa'di, of the bliss in Paradise for al-Qurtubi, in Paradise for Ibn Kathir, on the Day of Resurrection for at-Tabari. The verse itself adds: with their Lord. The wishes it speaks of belong to people at-Tabari describes as having stopped at what Allah forbade. Nothing in it promises or excuses a forbidden pursuit here.",
+            "bn": "যা চাইবে তা-ই, কথাটা খোলা। আর খোলা কথাকে তার জায়গা থেকে টেনে অন্য অর্থে নেওয়া যায়। তাফসীরকারেরা তা করেননি। এই আয়াতের যেসব ব্যাখ্যা দেখা হয়েছে, তার চারটি সরাসরি কাঠামোটা বলে দেয়। সা'দীর কাছে তা সওয়াবের মধ্য থেকে, কুরতুবীর কাছে জান্নাতের নিয়ামতের মধ্য থেকে, ইবন কাসীরের কাছে জান্নাতে, তাবারীর কাছে কিয়ামতের দিন। আর আয়াত নিজেই বলছে, রবের কাছে। যাদের চাওয়ার কথা এখানে, তাবারীর বর্ণনায় তারা এমন মানুষ, যারা আল্লাহর নিষেধের সীমায় এসে থেমে গেছে। এ দুনিয়ায় কোনো হারামের পেছনে ছোটার প্রতিশ্রুতি বা অজুহাত এ আয়াতে নেই।"
+          },
+          {
+            "en": "That leaves a working question. The verse states a reward and names whom it is for. At-Tabari and the Muyassar point to obedience, and as-Sa'di to worship offered as though seeing and to good done to people. Each is a measure a reader can hold up to an ordinary day: a prayer, a duty done, a temptation left alone, a kindness to someone who can give nothing back. The verse does not hand out the title. It describes those who carry it, and the Lord with whom their wishes are kept.",
+            "bn": "তাহলে হাতে থাকে একটি কাজের প্রশ্ন। আয়াত একটি প্রতিদানের কথা বলে, আর বলে দেয় তা কাদের জন্য। তাবারী ও মুয়াসসার দেখান আনুগত্যের দিকে। সা'দী দেখান এমন ইবাদতের দিকে, যেন আল্লাহকে দেখা যাচ্ছে, আর মানুষের প্রতি সদাচরণের দিকে। প্রত্যেকটিই এমন মাপকাঠি, যা দিয়ে পাঠক নিজের একটি সাধারণ দিন মেপে দেখতে পারেন: একটি নামাজ, একটি পালিত দায়িত্ব, এড়িয়ে যাওয়া একটি প্রলোভন, এমন কারও প্রতি একটু দয়া, যে বিনিময়ে কিছুই দিতে পারবে না। আয়াত উপাধিটা বিলিয়ে দেয় না। আয়াত বর্ণনা করে কারা এর বাহক, আর সেই রবের কথা, যাঁর কাছে তাদের চাওয়াগুলো জমা আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "39:36": {
     "sections": [
       {
