@@ -1339,6 +1339,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Woken in the State They Slept",
+          "bn": "যে অবস্থায় ঘুম, সে অবস্থায় জাগা"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhalika ba'athnahum: and in the same way We raised them. The verse ties the waking to the sleep the surah has just described. Al-Baghawi spells out the comparison: as We put them to sleep in the cave and kept their bodies from decay over the long years, so We raised them from a sleep that resembles death. Al-Qurtubi defines ba'th as stirring something out of stillness, and says they woke in the very state they had slept in, their clothes and condition unchanged.",
+            "bn": "ওয়া কাযালিকা বাআসনাহুম: আর এভাবেই আমি তাদের জাগিয়ে তুললাম। সূরা এইমাত্র যে ঘুমের কথা বলেছে, আয়াতটি জাগরণকে সেই ঘুমের সঙ্গে জুড়ে দেয়। বাগাভী তুলনাটা খুলে বলেন: যেভাবে আমি তাদের গুহায় ঘুম পাড়িয়েছিলাম আর দীর্ঘ যুগ ধরে তাদের দেহ পচন থেকে রক্ষা করেছিলাম, সেভাবেই মৃত্যুর মতো সেই ঘুম থেকে তাদের জাগালাম। কুরতুবীর সংজ্ঞায় বাআস মানে স্থির কিছুকে নাড়া দিয়ে তোলা। তিনি বলেন, পোশাক আর হালচাল নিয়ে যে অবস্থায় তারা ঘুমিয়েছিল, ঠিক সেই অবস্থাতেই জেগে উঠল।"
+          },
+          {
+            "en": "Ibn Kathir puts it in terms of the body: they rose with bodies, hair and skin sound, having lost nothing of their state or appearance, and this after 309 years, the figure the surah itself gives in 18:25. At-Tabari lists what had been guarded: their bodies from decay over the length of time, their clothes from rotting as the days passed, and the youths themselves from anyone reaching them or any eye looking in.",
+            "bn": "ইবন কাসীর কথাটা বলেন দেহের দিক থেকে। তারা উঠল সুস্থ দেহ, চুল আর চামড়া নিয়ে, নিজেদের অবস্থা বা চেহারার কিছুই হারায়নি। অথচ ততদিনে পেরিয়ে গেছে ৩০৯ বছর, যে হিসাব সূরা নিজেই দিয়েছে ১৮:২৫ আয়াতে। কী কী রক্ষা পেয়েছিল, তাবারী তার তালিকা দেন। দীর্ঘ সময়েও দেহ ক্ষয় থেকে, দিনের পর দিন পেরোলেও পোশাক পচন থেকে, আর যুবকেরা নিজেরা কারও কাছে পৌঁছে যাওয়া বা কোনো চোখের উঁকি থেকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads kadhalika as a comparison between two events that are alike in being signs of Allah's power. Their sleep was unlike the ordinary sleep of people, and their rising, healthy and fit after so long without nourishment, lay just as far outside natural habit. The word that links them asks the reader to see the waking as no less a sign than the sleep.",
+            "bn": "মাআরিফুল কুরআন কাযালিকা শব্দটিকে দুটি ঘটনার তুলনা হিসেবে পড়ে, যে দুটিই আল্লাহর কুদরতের নিদর্শন। তাদের ঘুম মানুষের সাধারণ ঘুমের মতো ছিল না। আবার এত দীর্ঘ সময় কোনো খাবার ছাড়া কাটিয়ে সুস্থ সবল হয়ে জেগে ওঠাও তেমনি স্বাভাবিক নিয়মের বাইরে। দুটিকে জুড়ে দেওয়া শব্দটি পাঠককে বলে, জাগরণকেও ঘুমের চেয়ে কম নিদর্শন ভাববেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Outcome, Not an Aim",
+          "bn": "লক্ষ্য নয়, পরিণতি"
+        },
+        "p": [
+          {
+            "en": "Li-yatasa'alu baynahum: that they might question one another. The small particle li-, normally 'so that', carries a real disagreement. Al-Qurtubi calls it the lam of outcome, lam as-sayrura or lam al-'aqiba, and compares it with 28:8, where Pharaoh's household picked up the infant Musa (AS) only for him to become an enemy and a grief to them. So, he concludes, their raising was not for the sake of their asking. Al-Baghawi says the same: they were not raised for the question.",
+            "bn": "লিয়াতাসাআলূ বাইনাহুম: যাতে তারা পরস্পরকে জিজ্ঞেস করে। ছোট্ট অব্যয় 'লি' সাধারণত বোঝায় 'যাতে', কিন্তু এখানে তা নিয়ে সত্যিকারের মতভেদ আছে। কুরতুবী একে বলেন পরিণতির লাম, লামুস সাইরূরা বা লামুল আকিবা। তুলনা টানেন ২৮:৮ আয়াতের সঙ্গে, যেখানে ফিরআউনের পরিবার শিশু মূসা (আঃ)-কে তুলে নিল, আর শেষে তিনিই হলেন তাদের শত্রু ও দুঃখের কারণ। তাই তাঁর সিদ্ধান্ত, তাদের জাগানো প্রশ্ন করানোর জন্য ছিল না। বাগাভীও একই কথা বলেন: প্রশ্নের জন্য তাদের জাগানো হয়নি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Abu Hayyan and al-Qurtubi, explains that the asking is not the reason for the raising but what naturally follows it: people who wake from a long sleep ask how long it lasted. It adds that Allah also intended the youths themselves to come to know how long they had slept, and that this knowing began with their questions to each other and ended with what 18:21 relates, when the people of the city came to know of them.",
+            "bn": "মাআরিফুল কুরআন আবু হাইয়ান ও কুরতুবীর বরাতে বুঝিয়ে দেয়, প্রশ্ন করাটা জাগানোর কারণ নয়, বরং তার স্বাভাবিক ফল। দীর্ঘ ঘুম থেকে উঠলে মানুষ জানতে চায় কতক্ষণ ঘুমিয়েছে। সেখানে আরও আছে, আল্লাহ এটাও চেয়েছিলেন যে যুবকেরা নিজেরাই জানুক তারা কত দীর্ঘ সময় ঘুমিয়েছে। সেই জানার শুরু তাদের পরস্পরের প্রশ্ন দিয়ে, আর শেষ ১৮:২১ আয়াতের ঘটনায়, যখন নগরবাসী তাদের কথা জেনে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Woken in Order to Ask",
+          "bn": "নাকি প্রশ্নের জন্যই জাগা"
+        },
+        "p": [
+          {
+            "en": "Others read the lam as purpose. As-Sa'di explains: Allah raised them so that they would search the matter together and arrive at the truth of how long they had stayed. He then draws an inference and marks it as his own with 'perhaps': that Allah afterwards let them know the length for certain. His grounds are that Allah raised them to ask and does nothing in vain, and that 18:21 makes them a proof, which they could not have been had their state stayed unknown.",
+            "bn": "অন্যরা লামটিকে উদ্দেশ্য হিসেবে পড়েন। সা'দীর ব্যাখ্যা: আল্লাহ তাদের জাগালেন যেন তারা মিলে বিষয়টা খতিয়ে দেখে আর কতকাল ছিল তার সত্যে পৌঁছায়। তারপর তিনি একটি অনুমান টানেন, আর 'হয়তো' শব্দ দিয়ে বুঝিয়ে দেন এটা তাঁর নিজের অনুমান: পরে আল্লাহ তাদের নিশ্চিতভাবে সময়টা জানিয়ে দিয়েছিলেন। তাঁর যুক্তি হলো, আল্লাহ তাদের জাগিয়েছিলেন প্রশ্ন করার জন্য, আর তিনি অনর্থক কিছু করেন না। তা ছাড়া ১৮:২১ আয়াত তাদের প্রমাণ বানিয়েছে। তাদের অবস্থা অজানা থাকলে তারা প্রমাণ হতে পারত না।"
+          },
+          {
+            "en": "At-Tabari does not discuss the particle, but he states Allah's side of the waking: to make them know the greatness of His authority and the wonder of His work in creation, and to deepen their insight into what they stood for, their freedom from the worship of other gods and their devotion to Allah alone. He relays reports, one from 'Ikrimah, that tie the waking to a dispute in the town over whether the body is raised with the spirit. His own preference takes the words as they stand: Allah raised them to ask one another.",
+            "bn": "তাবারী এই অব্যয় নিয়ে আলোচনায় যান না, তবে জাগরণের পেছনে আল্লাহর উদ্দেশ্যটা বলেন। যেন তারা তাঁর রাজত্বের বিশালতা আর সৃষ্টির মাঝে তাঁর বিস্ময়কর কাজ চিনতে পারে। আর যে পথে তারা দাঁড়িয়েছিল, অন্য ইলাহদের ইবাদত থেকে মুক্ত থাকা ও এক আল্লাহর ইবাদতে একনিষ্ঠ হওয়া, তাতে তাদের অন্তর্দৃষ্টি যেন আরও গভীর হয়। তিনি কিছু বর্ণনা আনেন, তার একটি ইকরিমা থেকে, যা জাগরণকে জুড়ে দেয় শহরের এক বিতর্কের সঙ্গে: দেহও কি রূহের সঙ্গে পুনরুত্থিত হবে? তবে তাঁর নিজের পছন্দ শব্দগুলোকে যেমন আছে তেমনই নেওয়া: আল্লাহ তাদের জাগিয়েছেন যেন তারা পরস্পরকে জিজ্ঞেস করে।"
+          },
+          {
+            "en": "Then, at-Tabari adds, Allah let the townspeople come upon them, so that, seeing youths who had neither greyed nor aged through all those years, they would be certain of His power to raise the dead from their graves for the Day of Resurrection, as 18:21 says. Two readings of one letter stand side by side. One hears an outcome that followed the waking, the other a purpose for which it came; neither denies that the waking was a sign.",
+            "bn": "তাবারী আরও বলেন, এরপর আল্লাহ নগরবাসীকে তাদের সন্ধান পাইয়ে দিলেন। এত যুগ পরেও যুবকদের চুল পাকেনি, তারা বুড়ো হয়নি। তা দেখে মানুষ যেন নিশ্চিত হয় যে মৃতকে কবর থেকে তুলে কিয়ামতের দিনে হাজির করার ক্ষমতা আল্লাহর আছে। ১৮:২১ আয়াত ঠিক এ কথাই বলে। এক হরফের দুই পাঠ এখানে পাশাপাশি থাকে। একটি শোনে জাগরণের পরে আসা পরিণতি, অন্যটি শোনে জাগরণের উদ্দেশ্য। কোনোটিই অস্বীকার করে না যে জাগরণ ছিল একটি নিদর্শন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day, or Part of One",
+          "bn": "একদিন, নাকি তারও কম"
+        },
+        "p": [
+          {
+            "en": "Qala qa'ilun minhum kam labithtum: a speaker among them said, how long have you stayed? At-Tabari says the length of their sleep struck them as strange, and the others answered, a day or part of a day, supposing it to be so. Ibn Kathir, al-Qurtubi and Ma'arif al-Qur'an give the reason for that guess: they had entered the cave early in the day and woke at its end, so the whole sleep seemed to fit inside a single day.",
+            "bn": "কালা কাইলুম মিনহুম কাম লাবিসতুম: তাদের একজন বলল, তোমরা কতক্ষণ ছিলে? তাবারী বলেন, এত লম্বা ঘুম তাদের নিজেদের কাছেই অদ্ভুত ঠেকেছিল। বাকিরা ধারণা করে জবাব দিল, একদিন বা দিনের কিছু অংশ। এই আন্দাজের কারণ বলেন ইবন কাসীর, কুরতুবী আর মাআরিফুল কুরআন। তারা গুহায় ঢুকেছিল দিনের শুরুতে, আর জাগল দিনের শেষে। তাই পুরো ঘুমটা তাদের কাছে একটা দিনের ভেতরেই আঁটা মনে হয়েছিল।"
+          },
+          {
+            "en": "Al-Baghawi lets the answer correct itself in stages. Waking in the evening, they said, a day; then they saw some of the sun still left and added, or part of a day; then, looking at the length of their hair and nails, they knew they had stayed longer than a day. As-Sa'di notes that the answer rested on the speaker's supposition, and that a doubt had entered them about how long they had been there.",
+            "bn": "বাগাভীর বর্ণনায় জবাবটা ধাপে ধাপে নিজেকে শুধরে নেয়। বিকেলে জেগে তারা বলল, একদিন। তারপর দেখল সূর্য তখনো কিছুটা বাকি, তাই জুড়ে দিল, বা দিনের কিছু অংশ। এরপর নিজেদের লম্বা চুল আর নখের দিকে তাকিয়ে বুঝল, একদিনের বেশি সময় কেটে গেছে। সা'দী লক্ষ করেন, জবাবটা ছিল বক্তার ধারণানির্ভর। কতকাল ছিল তা নিয়ে তাদের মনে সংশয় ঢুকে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handing the Count Back",
+          "bn": "হিসাবটা তাঁর কাছেই ফেরত"
+        },
+        "p": [
+          {
+            "en": "Qalu rabbukum a'lamu bima labithtum: they said, your Lord knows best how long you stayed. At-Tabari: they handed the knowledge over to Allah. The Muyassar has those to whom the matter was unclear say, entrust the knowledge of it to Allah. Ibn Kathir sees some hesitation in them over how long they had slept, and then a turn to what mattered most at that moment, their need for food and drink. Ma'arif al-Qur'an says they set the debate aside as unnecessary and attended to the need of the hour.",
+            "bn": "কালূ রাব্বুকুম আ'লামু বিমা লাবিসতুম: তারা বলল, তোমরা কতকাল ছিলে তা তোমাদের রবই ভালো জানেন। তাবারীর ভাষায়, তারা জ্ঞানটা আল্লাহর হাতে সঁপে দিল। মুয়াসসারে আছে, যাদের কাছে ব্যাপারটা ঘোলাটে ঠেকেছিল তারা বলল, এর জ্ঞান আল্লাহর উপর ছেড়ে দাও। ইবন কাসীর এখানে দেখেন কতটা ঘুমিয়েছে তা নিয়ে খানিক দ্বিধা। তারপর তারা মন দিল সে মুহূর্তের সবচেয়ে জরুরি বিষয়ে, খাবার আর পানীয়ের প্রয়োজনে। মাআরিফুল কুরআন বলে, অদরকারি তর্ক সরিয়ে রেখে তারা সময়ের চাহিদার দিকে নজর দিল।"
+          },
+          {
+            "en": "Among the lessons as-Sa'di draws, two belong here. Allah raised them to inquire, so the verse urges seeking knowledge and discussing it together. And whoever finds a matter unclear should return it to the One who knows it and stop at the limit of what he knows. The verse names no one: a speaker asks, and 'they' close the debate. Al-Qurtubi and al-Baghawi give the leader a name taken from later reports. The phrase they settled on returns in 18:22, where the Prophet ﷺ is told to say of their number: my Lord knows best.",
+            "bn": "সা'দী এখান থেকে কয়েকটি শিক্ষা বের করেন, তার দুটি এখানে প্রাসঙ্গিক। আল্লাহ তাদের জাগিয়েছিলেন খোঁজ নিতে, তাই আয়াতটি জ্ঞান অর্জন আর তা নিয়ে মিলে আলোচনার প্রেরণা দেয়। আর কোনো বিষয় যার কাছে অস্পষ্ট, সে যেন তা যিনি জানেন তাঁর কাছে ফিরিয়ে দেয়, নিজের সীমায় থেমে যায়। আয়াত কারও নাম বলে না। একজন বক্তা প্রশ্ন করে, আর 'তারা' তর্কের ইতি টানে। কুরতুবী ও বাগাভী পরবর্তী কালের বর্ণনা থেকে তাদের নেতার একটি নাম দেন। যে কথায় তারা থামল, সেই কথাই ফিরে আসে ১৮:২২ আয়াতে। সেখানে নবী ﷺ-কে তাদের সংখ্যা সম্পর্কে বলতে বলা হয়েছে: আমার রবই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silver Carried From Home",
+          "bn": "ঘর থেকে আনা রুপা"
+        },
+        "p": [
+          {
+            "en": "Fab'athu ahadakum bi-wariqikum hadhihi ila al-madina: so send one of you with this silver of yours to the city. Al-Qurtubi records two readings: wariq, with the ra voweled, from the Meccan reader Ibn Kathir, Nafi', Ibn 'Amir, al-Kisa'i and Hafs from 'Asim; and warq, with the ra silent, from Abu 'Amr, Hamzah and Abu Bakr from 'Asim, who dropped the vowel for lightness, both being dialects. Al-Baghawi gives the same split and says the meaning is one: silver, minted or not.",
+            "bn": "ফাবআসূ আহাদাকুম বিওয়ারিকিকুম হাযিহী ইলাল মাদীনা: তোমাদের একজনকে তোমাদের এই রুপার মুদ্রা দিয়ে শহরে পাঠাও। কুরতুবী দুটি কিরাআত উল্লেখ করেন। 'রা' হরফে যের দিয়ে ওয়ারিক পড়েছেন মক্কার কারী ইবন কাসীর, নাফি', ইবন আমির, কিসাঈ আর আসিম থেকে হাফস। 'রা' সাকিন করে ওয়ারক পড়েছেন আবু আমর, হামযা আর আসিম থেকে আবু বকর। ভারী লাগায় তাঁরা যেরটি বাদ দিয়েছেন, আর দুটিই আরবদের প্রচলিত উচ্চারণ। বাগাভীও একই ভাগ দেখান এবং বলেন অর্থ একই: রুপা, ছাপ দেওয়া মুদ্রা হোক বা না হোক।"
+          },
+          {
+            "en": "At-Tabari calls all the readings known dialects of Arabic with the same meaning. He prefers wariq as the original form, the others having come from a wish to lighten it, without denying that they are sound. Ibn Kathir the commentator says they had brought dirhams from their homes for their needs, had given some away in charity and kept the rest. Ma'arif al-Qur'an, citing al-Bahr al-Muhit, draws from the coins that providing for life's necessary expenses is not contrary to zuhd or tawakkul.",
+            "bn": "তাবারীর মতে সব কিরাআতের অর্থ এক, আর সবই আরবি ভাষার পরিচিত রূপ। তবে মূল রূপ হিসেবে তিনি ওয়ারিক পড়াই বেশি পছন্দ করেন, বাকিগুলো এসেছে উচ্চারণ হালকা করার তাগিদে। সঙ্গে স্পষ্ট করেন, অন্যগুলোর বিশুদ্ধতা তিনি অস্বীকার করছেন না। মুফাসসির ইবন কাসীর বলেন, প্রয়োজনের জন্য তারা ঘর থেকে দিরহাম এনেছিল, কিছু সদকা করেছিল আর বাকিটা রেখে দিয়েছিল। মাআরিফুল কুরআন আল-বাহরুল মুহীতের বরাতে বলে, জীবনের জরুরি খরচের ব্যবস্থা রাখা যুহদ বা তাওয়াক্কুলের পরিপন্থী নয়।"
+          },
+          {
+            "en": "As-Sa'di finds in the sending of one man with the group's money the validity of agency, wakala, in buying and selling, and of partnership in it. Ibn Kathir notes the definite article in al-madina: it is the known city, the one they had left. At-Tabari names it Afsus; al-Qurtubi and al-Baghawi add that it was later called Tarsus. These are the commentators' identifications. The verse itself says only 'the city'.",
+            "bn": "দলের টাকা দিয়ে একজনকে পাঠানো থেকে সা'দী বের করেন, কেনাবেচায় ওয়াকালা, অর্থাৎ প্রতিনিধি নিয়োগ বৈধ, আর তাতে শরিকানাও বৈধ। ইবন কাসীর লক্ষ করেন আল-মাদীনা শব্দের নির্দিষ্টবাচক 'আল': এ সেই চেনা শহর, যেখান থেকে তারা বেরিয়ে এসেছিল। তাবারী শহরটির নাম বলেন আফসূস। কুরতুবী ও বাগাভী যোগ করেন, পরে এর নাম হয় তারসূস। এগুলো তাফসীরকারদের শনাক্তকরণ। আয়াত নিজে শুধু 'শহর' বলেই থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Purest Food in Town",
+          "bn": "শহরের সবচেয়ে পবিত্র খাবার"
+        },
+        "p": [
+          {
+            "en": "Fal-yanzur ayyuha azka ta'aman: and let him see which of its people has the azka food. At-Tabari reports three explanations of azka: 'Ikrimah said the most plentiful; Sa'id ibn Jubayr, by two chains, the most lawful; Qatadah, the best. Al-Baghawi adds ad-Dahhak's 'the most wholesome' and Muqatil ibn Hayyan's 'the finest'. Two more views come as things said: the cheapest, in al-Baghawi and al-Qurtubi, and the most blessed, in al-Qurtubi. Ma'arif al-Qur'an follows Sa'id ibn Jubayr: azka here denotes halal food.",
+            "bn": "ফালইয়ানযুর আইয়ুহা আযকা তাআমা: সে যেন দেখে নগরবাসীর মধ্যে কার খাবার সবচেয়ে আযকা। আযকা শব্দের তিনটি ব্যাখ্যা তাবারী উল্লেখ করেন। ইকরিমার মতে সবচেয়ে বেশি পরিমাণ। সাঈদ ইবন জুবাইরের মতে, যা দুটি সনদে বর্ণিত, সবচেয়ে হালাল। আর কাতাদার মতে সবচেয়ে উত্তম। বাগাভী যোগ করেন দাহহাকের মত, সবচেয়ে তাইয়্যিব, আর মুকাতিল ইবন হাইয়ানের মত, সবচেয়ে উৎকৃষ্ট। 'বলা হয়' হিসেবে আরও দুটি মত আসে: সবচেয়ে সস্তা, বাগাভী ও কুরতুবীতে, আর সবচেয়ে বরকতময়, কুরতুবীতে। মাআরিফুল কুরআন সাঈদ ইবন জুবাইরের মত নেয়: এখানে আযকা মানে হালাল খাবার।"
+          },
+          {
+            "en": "Ibn Kathir glosses azka as the most wholesome, citing 24:21 and 87:14 for the root's sense of purity, and notes that zakah takes its name from it because it makes wealth good and pure. He mentions 'the most plentiful' and answers that the first view is correct, since what they sought was good, lawful food, little or much. At-Tabari prefers 'the most lawful and pure', and ends his argument with a line worth keeping: the good lawful thing, even if little, is more than the foul unlawful thing, even if much.",
+            "bn": "ইবন কাসীর আযকার অর্থ করেন সবচেয়ে তাইয়্যিব। শব্দমূলে যে পবিত্রতার অর্থ আছে, তা দেখাতে তিনি আনেন ২৪:২১ ও ৮৭:১৪। তিনি বলেন, যাকাত নামও এখান থেকেই, কারণ তা সম্পদকে ভালো ও পবিত্র করে। 'সবচেয়ে বেশি' মতটি উল্লেখ করে তাঁর জবাব, প্রথম মতটিই সঠিক। কারণ তাদের লক্ষ্য ছিল ভালো হালাল খাবার, অল্প হোক বা বেশি। তাবারীর পছন্দ 'সবচেয়ে হালাল ও পবিত্র'। যুক্তির শেষে তিনি এমন এক কথা বলেন যা মনে রাখার মতো: ভালো হালাল জিনিস অল্প হলেও মন্দ হারামের চেয়ে বেশি, সে হারাম যত বেশিই হোক।"
+          },
+          {
+            "en": "Why would lawfulness be in doubt? At-Tabari allows that they meant the most lawful because they had left a people of idols and would not eat what they slaughtered. Al-Qurtubi relays from Ibn 'Abbas (RA): the most lawful slaughter, since the townsfolk slaughtered in the idol's name, though some among them hid their faith. Al-Baghawi reads it as food not gained by usurpation or any unlawful means. As-Sa'di reads it as the tastiest, permitting good food short of extravagance. Ma'arif al-Qur'an rules that where most food on sale is haram, eating it without first inquiring is not permitted.",
+            "bn": "হালাল হওয়া নিয়ে সন্দেহই বা উঠবে কেন? তাবারী সম্ভাবনা হিসেবে বলেন, তারা মূর্তিপূজারি জাতিকে ছেড়ে এসেছিল, তাই সে জাতির জবাই করা পশু খাওয়া বৈধ মনে করত না। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন: সবচেয়ে হালাল জবাই, কারণ শহরের লোকেরা মূর্তির নামে জবাই করত, যদিও কিছু লোক ঈমান গোপন রাখত। বাগাভীর ব্যাখ্যায়, এমন খাবার যা জবরদখল বা অন্য কোনো হারাম পথে আসেনি। সা'দীর ব্যাখ্যায় অর্থ সবচেয়ে সুস্বাদু, আর তাতে অপচয়ের সীমা না ছাড়িয়ে ভালো খাবারের অনুমতি। মাআরিফুল কুরআনের বিধান: যেখানে বিক্রি হওয়া বেশিরভাগ খাবার হারাম, সেখানে আগে খোঁজ না নিয়ে খাওয়া জায়েয নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Soft Steps, Sealed Lips",
+          "bn": "নরম পা, বন্ধ মুখ"
+        },
+        "p": [
+          {
+            "en": "Wal-yatalattaf: and let him be gentle and careful. At-Tabari: gentle in what he buys, on the road and in entering the city. Ibn Kathir: in his going out and on his way, in his buying and in his return, hiding himself as much as he can. Al-Baghawi: gentle on the road and in the city, staying covered and quiet. The Muyassar places the care in the bargaining itself, gentle with the seller so that they are not exposed. As-Sa'di adds that he should keep his brothers' state hidden.",
+            "bn": "ওয়ালইয়াতালাত্তাফ: সে যেন কোমলভাবে, সাবধানে চলে। তাবারীর ব্যাখ্যায়, কেনাকাটায়, রাস্তায় আর শহরে ঢোকার সময় নরম ও সতর্ক থাকবে। ইবন কাসীর বলেন, বের হওয়া আর যাওয়ার পথে, কেনার সময় আর ফেরার পথে, যতটা পারে নিজেকে আড়ালে রাখবে। বাগাভীর ভাষায়, রাস্তায় ও শহরে নম্র থাকবে, চলবে আড়ালে, চুপচাপ। মুয়াসসার সতর্কতাটা রাখে দরদামের মধ্যেই: বিক্রেতার সঙ্গে নরমভাবে কেনাবেচা করবে, যেন তারা ধরা না পড়ে। সা'দী যোগ করেন, সে তার ভাইদের অবস্থাও গোপন রাখবে।"
+          },
+          {
+            "en": "Wa-la yush'iranna bikum ahada: and let him make no one aware of you. Al-Qurtubi records, as something said, a further sense: if he himself is discovered, let him not drag his brothers into what has befallen him. The reason follows in 18:20, which Ibn Kathir and as-Sa'di read with this verse: if their people found them, they would stone them or force them back into their religion. That threat came from a particular people of the past, the idol-worshippers they had fled. The verse describes them and licenses nothing against any living person or community.",
+            "bn": "ওয়ালা ইউশইরান্না বিকুম আহাদা: আর কাউকে যেন তোমাদের কথা জানতে না দেয়। কুরতুবী 'বলা হয়' হিসেবে আরেকটি অর্থ আনেন: সে নিজে ধরা পড়লেও যেন ভাইদের নিজের বিপদে জড়িয়ে না ফেলে। কারণটা আসে ১৮:২০ আয়াতে, ইবন কাসীর আর সা'দী যা এই আয়াতের সঙ্গে মিলিয়ে পড়েন: তাদের জাতি খোঁজ পেলে পাথর মেরে হত্যা করবে, নয়তো জোর করে নিজেদের ধর্মে ফিরিয়ে নেবে। এই হুমকি এসেছিল অতীতের এক নির্দিষ্ট জাতির কাছ থেকে, যে মূর্তিপূজারিদের ছেড়ে তারা পালিয়েছিল। আয়াত তাদের বর্ণনা দেয় মাত্র। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "Around this verse the commentaries carry long stories. At-Tabari relays them from Wahb ibn Munabbih, Ibn Ishaq and 'Ikrimah, with names for kings and for the youth who was sent. Al-Qurtubi relays from Ibn 'Abbas (RA), through an-Nahhas, that their coins were like the hoofs of young camels. These are reports, not the Qur'an's own telling, and none of the commentaries consulted attaches a hadith to this verse. What the verse keeps is enough: young believers who woke unsure, said so, and then did with care what was theirs to do.",
+            "bn": "এই আয়াত ঘিরে তাফসীরগুলোতে লম্বা লম্বা কাহিনি আছে। তাবারী সেগুলো আনেন ওয়াহব ইবন মুনাব্বিহ, ইবন ইসহাক ও ইকরিমা থেকে, তাতে রাজাদের আর যাকে পাঠানো হয়েছিল তার নামও আছে। কুরতুবী নাহহাসের সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন, তাদের মুদ্রা ছিল উটের বাচ্চার খুরের মতো। এগুলো বর্ণনা, কুরআনের নিজের বয়ান নয়। আর যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করে না। আয়াত নিজে যা ধরে রাখে তা-ই যথেষ্ট: কয়েকজন তরুণ মুমিন জেগে উঠে নিশ্চিত হতে পারল না, সে কথা মুখে স্বীকার করল, তারপর যে কাজ তাদের নিজেদের, তা যত্নের সঙ্গে করল।"
+          }
+        ]
+      }
+    ]
+  },
   "18:23-24": {
     "sections": [
       {

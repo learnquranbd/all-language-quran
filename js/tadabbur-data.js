@@ -47493,6 +47493,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your people and your means cannot shield you from what Allah decrees. Enjoy them without boasting, and make Him the one you turn to before the day you need defending.",
     "lessonBn": "আপনার লোকজন আর আপনার সামর্থ্য আল্লাহর ফয়সালা থেকে আপনাকে আড়াল করতে পারবে না। গর্ব না করে এগুলো ভোগ করুন, আর রক্ষার দরকার পড়ার আগেই তাঁকে বানান আপনার ফিরে যাওয়ার ঠিকানা।"
+  },
+  "18:19": {
+    "reflectionEn": "They woke as if from a single night and asked the honest question: how long have we been here? Some answered from what they could see, a day or part of a day. Others stopped where their seeing stopped and said: your Lord knows best how long you stayed. Then, without lingering in the argument, they turned to the need in front of them. Send one of us with this money, let him look for the purest food, let him go gently, and let no one learn of us. Knowledge handed back to its Owner, effort spent on what was theirs to do, care over what went into their mouths. Where do I argue past what I know, and where do I neglect what is plainly mine to do?",
+    "reflectionBn": "যেন এক রাতের ঘুম ভেঙে উঠল, আর উঠেই তারা সোজা প্রশ্নটা করল: আমরা এখানে কতক্ষণ ছিলাম? কেউ চোখের সামনে যা দেখছিল তা থেকে জবাব দিল, একদিন বা দিনের কিছু অংশ। অন্যরা যেখানে দেখা শেষ, সেখানেই থেমে গেল। বলল, কতকাল ছিলে তা তোমাদের রবই ভালো জানেন। তারপর তর্কে আটকে না থেকে সামনের প্রয়োজনে মন দিল। আমাদের একজনকে এই মুদ্রা দিয়ে শহরে পাঠাও। সে দেখুক কোন খাবার সবচেয়ে পবিত্র, চলুক সাবধানে, আর কেউ যেন আমাদের খবর না পায়। যে জ্ঞান নিজের নাগালে নেই তা মালিকের কাছে ফিরিয়ে দেওয়া, যে কাজ নিজের তাতে পুরো চেষ্টা, আর পেটে কী যাচ্ছে সে ব্যাপারে সতর্ক থাকা। আমি কোথায় নিজের জানার সীমা ছাড়িয়ে তর্ক করি? আর কোথায় এমন কাজ ফেলে রাখি, যা স্পষ্টতই আমার?",
+    "pointsEn": [
+      "Which question do I keep turning over that only Allah can answer, and what task is waiting while I turn it?",
+      "When I do not know something, can I say so as plainly as they did, instead of guessing to save face?",
+      "How carefully do I ask where my food and my money come from, and would a little that is lawful content me more than much that is doubtful?",
+      "When others trust me with an errand, do I carry it out with the care and discretion they are counting on?",
+      "Whose safety or good name depends on what I keep to myself?"
+    ],
+    "pointsBn": [
+      "কোন প্রশ্ন আমি বারবার নাড়াচাড়া করি, যার উত্তর কেবল আল্লাহই জানেন? আর সেই ফাঁকে কোন কাজ পড়ে আছে?",
+      "কোনো কিছু না জানলে আমি কি তাদের মতো সোজাসুজি বলতে পারি যে জানি না, নাকি মান বাঁচাতে আন্দাজে কিছু বলে ফেলি?",
+      "আমার খাবার আর টাকা কোথা থেকে আসছে, তা আমি কতটা যত্ন নিয়ে খোঁজ করি? সন্দেহের অনেকের চেয়ে হালালের অল্পে কি আমি বেশি তৃপ্ত হই?",
+      "অন্যরা যখন আমার হাতে কোনো দায়িত্ব দিয়ে পাঠায়, তারা যে যত্ন আর গোপনীয়তা আশা করে, আমি কি সেভাবেই কাজটা করি?",
+      "আমি কী গোপন রাখি তার উপর কার নিরাপত্তা বা সম্মান নির্ভর করছে?"
+    ],
+    "lessonEn": "Return to Allah the questions that are beyond you and turn to the work in front of you; seek what is lawful and pure, and go about it with care.",
+    "lessonBn": "যে প্রশ্নের উত্তর আপনার নাগালের বাইরে, তা আল্লাহর কাছে সোপর্দ করে সামনের কাজে মন দিন। হালাল ও পবিত্র জিনিস খুঁজুন, আর কাজটা করুন সাবধানে।"
   }
 };
 
