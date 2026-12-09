@@ -51729,6 +51729,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You carry a trust that greater things declined; keep it the same inside as outside, and when you fall short, turn back, for the One who entrusted it ends on forgiveness and mercy.",
     "lessonBn": "যে আমানত আসমান-যমীন বইতে ভয় পেয়েছিল, আপনি তা বয়ে চলেছেন। ভেতরে-বাইরে তা একই রকম রাখুন, আর ঘাটতি হলে ফিরে আসুন, কারণ যিনি আমানত দিয়েছেন, তাঁর শেষ কথা মাগফিরাত আর রহমত।"
+  },
+  "34:54": {
+    "reflectionEn": "Saba' ends on a barrier. The deniers who once threw guesses at the unseen now want something with all their hearts, and a barrier stands between them and it. What was it they wanted? Commentators gave several answers: faith, a chance to repent, a return to the world, or the wealth and family they had to leave behind. One of them held that the answers do not conflict. The verse also gives the cause: they had lived in a doubt that unsettled them, and they let it stay until their time was gone. Others before them met the same end. The reader is still on this side of that barrier. What am I leaving unsettled, as though there will always be time?",
+    "reflectionBn": "সূরা সাবা শেষ হয় একটা আড়াল দিয়ে। যারা একসময় অদৃশ্য নিয়ে আন্দাজের ঢিল ছুড়ত, তারা এখন মনপ্রাণ দিয়ে কিছু একটা চায়। অথচ তাদের আর সেই চাওয়ার মাঝে দাঁড়িয়ে গেছে এক আড়াল। কী চেয়েছিল তারা? মুফাসসিররা নানা উত্তর দিয়েছেন: ঈমান, তওবার সুযোগ, দুনিয়ায় ফিরে যাওয়া, কিংবা পেছনে ফেলে আসা ধনসম্পদ আর পরিবার। তাঁদের একজন বলেন, এসব উত্তরে কোনো বিরোধ নেই। কারণটাও আয়াত জানিয়ে দেয়: তারা এমন এক সন্দেহে দিন কাটিয়েছে, যা মনকে অস্থির রাখে। সময় ফুরানো পর্যন্ত সেই সন্দেহ তারা মিটিয়ে নেয়নি। তাদের আগের লোকদেরও একই পরিণতি হয়েছিল। পাঠক এখনো সেই আড়ালের এপারে আছেন। কোন বিষয়টা আমি অমীমাংসিত ফেলে রেখেছি, যেন সময় কখনো ফুরাবে না?",
+    "pointsEn": [
+      "Is there a doubt I keep at arm's length, never pressing it toward an answer because the answer would ask something of me?",
+      "If a barrier came down today between me and this world, what would I most wish I had already done?",
+      "Which repentance have I been putting off, as if the door will stay open for as long as I like?",
+      "Of all I spend my days wanting, how much could come with me, and how much would I leave behind my back?",
+      "Whose way am I following, and where did that way end for those who walked it before?"
+    ],
+    "pointsBn": [
+      "এমন কোনো সন্দেহ কি আছে, যাকে আমি দূরে সরিয়ে রাখি, উত্তরের দিকে কখনো এগোই না, কারণ উত্তর পেলে আমাকে কিছু একটা বদলাতে হবে?",
+      "আজই যদি আমার আর এই দুনিয়ার মাঝে আড়াল নেমে আসে, কোন কাজটা আগেই করে রাখলে সবচেয়ে ভালো হতো বলে মনে হবে?",
+      "কোন তওবা আমি পিছিয়ে চলেছি, যেন দরজা যতদিন খুশি খোলাই থাকবে?",
+      "সারাদিন যা কিছু চেয়ে বেড়াই, তার কতটুকু আমার সঙ্গে যাবে, আর কতটুকু পিঠের পেছনে ফেলে যেতে হবে?",
+      "আমি কাদের পথে চলছি? আর আগে যারা সেই পথে হেঁটেছে, তাদের পথ শেষ হয়েছে কোথায়?"
+    ],
+    "lessonEn": "Settle your doubts and turn to Allah while the way is open; once the barrier falls, faith, repentance and everything you desired are put out of reach.",
+    "lessonBn": "পথ খোলা থাকতেই সন্দেহ মিটিয়ে আল্লাহর দিকে ফিরে আসুন। আড়াল একবার নেমে এলে ঈমান, তওবা আর মনের সব চাওয়াই নাগালের বাইরে চলে যায়।"
   }
 };
 

@@ -3538,5 +3538,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "34:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where Saba' Is Sealed",
+          "bn": "যেখানে সাবার সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Wa-hila baynahum wa-bayna ma yashtahun: and a barrier is set between them and what they desire. These fifteen Arabic words close Surah Saba'. At-Tabari, al-Qurtubi, Ibn Kathir, as-Sa'di and Ma'arif al-Qur'an each end their commentary on the surah here. The scene they finish began in 34:51, with the deniers terrified and seized from a place near, and went on in 34:52, where they cry, we believe in it. The 34:52 article follows that scene. This verse adds three last strokes: a barrier, a precedent and a cause.",
+            "bn": "ওয়া হীলা বাইনাহুম ওয়া বাইনা মা ইয়াশতাহূন: আর তাদের ও তাদের কামনার মাঝে আড়াল টেনে দেওয়া হলো। আরবিতে পনেরোটি শব্দ, আর এখানেই সূরা সাবা শেষ। তাবারী, কুরতুবী, ইবন কাসীর, সা'দী ও মাআরিফুল কুরআন, সবাই এখানে এসে সূরার তাফসীর শেষ করেছেন। দৃশ্যটা শুরু হয়েছিল ৩৪:৫১ আয়াতে। অস্বীকারকারীরা আতঙ্কিত, আর কাছের জায়গা থেকেই তাদের পাকড়াও করা হচ্ছে। ৩৪:৫২ আয়াতে তারা চিৎকার করে বলে, আমরা এতে ঈমান আনলাম। সেই দৃশ্যের আলোচনা ৩৪:৫২ আয়াতের প্রবন্ধে আছে। এ আয়াত তাতে শেষ তিনটি আঁচড় যোগ করে: একটি আড়াল, একটি পূর্বদৃষ্টান্ত, আর একটি কারণ।"
+          },
+          {
+            "en": "The verb hila is passive, and the clause does not name who sets the barrier. Al-Qurtubi traces it to the root h-w-l: the waw's vowel passed to the ha', the waw turned into a ya', and its own vowel was dropped as too heavy. At-Tabari supplies the agent at the next clause, in Allah's voice: We set the barrier between them. His opening paraphrase fixes the moment: a barrier was set between these idolaters, terrified and saying we believe in it, and what they desired then, faith in what they had denied in the world. And there was no way for them to it.",
+            "bn": "হীলা ক্রিয়াটি কর্মবাচ্যে। আড়াল কে টানলেন, বাক্যটি নিজে তা বলে না। কুরতুবী এর মূল দেখান হা-ওয়াও-লাম। ওয়াও-এর স্বরচিহ্ন সরে গেছে হা-এর উপর, ওয়াও বদলে হয়েছে ইয়া, আর ভারী বলে তার নিজের স্বরচিহ্ন বাদ পড়েছে। কর্তার নাম তাবারী নেন পরের বাক্যাংশে পৌঁছে, আল্লাহর জবানিতে: আমরাই তাদের মাঝে আড়াল টেনেছি। তাঁর শুরুর ব্যাখ্যা মুহূর্তটা স্থির করে দেয়। এই মুশরিকরা যখন আতঙ্কিত হয়ে বলল, আমরা ঈমান আনলাম, তখন তাদের আর তাদের সেই সময়ের কামনার মাঝে আড়াল পড়ল। সেই কামনা হলো, দুনিয়ায় যা অস্বীকার করত, তার উপর ঈমান। আর সেখানে পৌঁছানোর কোনো পথ তাদের ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Barred From Faith Itself",
+          "bn": "খোদ ঈমান থেকে আটকে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What is it they desire? The first answer is faith itself. At-Tabari gives it from al-Hasan al-Basri through four separate chains, each in nearly the same words: a barrier was set between them and faith in Allah, or simply, between them and faith. Ibn Kathir names al-Hasan, ad-Dahhak and others for the same reading, and al-Baghawi puts faith first in his list of what was barred.",
+            "bn": "তারা কী কামনা করে? প্রথম উত্তর: খোদ ঈমান। তাবারী এ মত হাসান বসরী থেকে চারটি আলাদা সনদে আনেন, প্রায় একই কথায়: তাদের আর আল্লাহর উপর ঈমানের মাঝে আড়াল টানা হলো। কোনো সনদে শুধু এটুকু: তাদের আর ঈমানের মাঝে। ইবন কাসীর এ ব্যাখ্যার পক্ষে হাসান বসরী, দাহহাক ও আরও কয়েকজনের নাম নেন। বাগাভীর তালিকাতেও আটকে দেওয়া জিনিসগুলোর প্রথমটি ঈমান।"
+          },
+          {
+            "en": "At-Tabari argues for his choice. These people, he says, wished only when they saw Allah's punishment with their own eyes, and Allah has already told what they wished for: they said, we believe in it. Allah answered, how can they reach it from a place far away, when they had disbelieved before, in the world? Since the passage runs that way, it is more fitting to read and a barrier is set between them and what they desire as news that they have no way to what they wished for, than as news about anything else.",
+            "bn": "তাবারী নিজের পছন্দের পক্ষে যুক্তি দেন। তাঁর কথা হলো, এরা আকাঙ্ক্ষা করেছিল কেবল তখন, যখন আল্লাহর আযাব নিজের চোখে দেখল। আর কী চেয়েছিল, আল্লাহ তা জানিয়েই দিয়েছেন: তারা বলেছিল, আমরা এতে ঈমান আনলাম। আল্লাহ জবাব দিয়েছেন, এত দূরের জায়গা থেকে তারা এর নাগাল পাবে কীভাবে, অথচ আগে দুনিয়াতে তারা একে অস্বীকার করেছিল? প্রসঙ্গ যখন এমন, তখন এ বাক্যকে এই খবর হিসেবে পড়াই বেশি সংগত যে তারা যা চেয়েছিল, সেখানে পৌঁছানোর কোনো পথ তাদের নেই। অন্য কোনো বিষয়ের খবর ধরে পড়া ততটা সংগত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Repent, or to Go Back",
+          "bn": "তওবা, নাকি ফিরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Close beside faith stand answers about turning back, and at-Tabari files them under his own reading, not among the others. Mujahid, through Shibl from Ibn Abi Najih, says: barred from returning to the world in order to repent. Qatada says the people longed for obedience to Allah, wishing they had practised it in the world, when they saw what they saw. Al-Qurtubi calls this Qatada's position and gives its reason: such obedience belonged to the world, and the world had passed away by then. He also records, as it is said: rescue from the punishment.",
+            "bn": "ঈমানের ঠিক পাশেই আছে ফিরে আসার কথা। তাবারী এগুলো রেখেছেন নিজের মতের অধীনে, অন্য দলের মধ্যে নয়। মুজাহিদ, শিবলের সূত্রে ইবন আবী নাজীহ থেকে, বলেন: তওবা করার জন্য দুনিয়ায় ফিরে যাওয়া থেকে তাদের আটকে দেওয়া হলো। কাতাদা বলেন, যা দেখার তা যখন তারা দেখল, তখন মনে আকাঙ্ক্ষা জাগল, আহা, দুনিয়াতে যদি আল্লাহর আনুগত্য করে আসতাম! কুরতুবী একে কাতাদার মত বলে উল্লেখ করেন, কারণও দেন: সেই আনুগত্যের জায়গা ছিল দুনিয়া, আর তখন দুনিয়া বিদায় নিয়েছে। 'বলা হয়' বলে তিনি আরও আনেন: আযাব থেকে মুক্তি।"
+          },
+          {
+            "en": "Al-Baghawi gathers three in a single line: faith, repentance and the return to the world. Al-Muyassar joins two: repentance, and going back to the world so as to believe. Ibn Kathir gives repentance its own name, from as-Suddi, and says of it: this is the choice of Ibn Jarir, that is, at-Tabari. The text of at-Tabari read for this verse, quoted in the section before, argues for faith and does not cite as-Suddi here. Both statements stand here as written.",
+            "bn": "বাগাভী এক লাইনে তিনটি জিনিস একসঙ্গে বলেন: ঈমান, তওবা আর দুনিয়ায় ফিরে যাওয়া। মুয়াসসার দুটি জুড়ে দেয়: তওবা, আর ঈমান আনার জন্য দুনিয়ায় ফেরা। ইবন কাসীর সুদ্দী থেকে তওবার কথাটা আলাদা করে আনেন, তারপর বলেন: এটাই ইবন জারীরের, অর্থাৎ তাবারীর, পছন্দ। অথচ এ আয়াতে তাবারীর যে লেখা পড়া হয়েছে, আগের অংশে যার উদ্ধৃতি এসেছে, তা যুক্তি দেয় ঈমানের পক্ষে, আর এখানে সুদ্দীর নামও নেয় না। দুটি কথাই এখানে যেমন লেখা, তেমনই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Left Behind Them",
+          "bn": "যা তারা পেছনে ফেলে এল"
+        },
+        "p": [
+          {
+            "en": "Other answers look to the world itself. At-Tabari introduces it with others said: barred from what they desire of wealth, children and the splendour of the world. Mujahid appears here too, now through Warqa' from the same Ibn Abi Najih: from wealth, or a child, or splendour. Ibn Zayd says: in the world they were in, and life. Ibn Kathir gives Mujahid as this world, with its wealth, splendour and family, says the like is reported from Ibn 'Abbas, Ibn 'Umar and ar-Rabi' ibn Anas, and adds that it is the view of al-Bukhari and a group.",
+            "bn": "অন্য উত্তরগুলো তাকায় খোদ দুনিয়ার দিকে। তাবারী এ মত শুরু করেন 'অন্যরা বলেছেন' বলে: ধনসম্পদ, সন্তান আর দুনিয়ার চাকচিক্য, তাদের কামনার এসব জিনিস থেকে তাদের আটকে দেওয়া হলো। মুজাহিদ এখানেও আছেন, এবার ওয়ারকার সূত্রে, সেই ইবন আবী নাজীহ থেকেই: সম্পদ, কিংবা সন্তান, কিংবা চাকচিক্য। ইবন যায়দ বলেন: যে দুনিয়ায় তারা ছিল, আর জীবন। ইবন কাসীরের বর্ণনায় মুজাহিদের কথা: এই দুনিয়া, তার সম্পদ, চাকচিক্য আর পরিবার। তিনি জানান, এমন কথা ইবন আব্বাস (রাঃ), ইবন উমর (রাঃ) ও রাবী' ইবন আনাস থেকেও বর্ণিত। সঙ্গে যোগ করেন, এটাই বুখারী ও একদল আলেমের মত।"
+          },
+          {
+            "en": "As-Sa'di fills out the list: desires and pleasures, children, wealth, servants and soldiers. Then the picture: they were left alone with their deeds; they came singly, as they were created, and left what they had been granted behind their backs. His wording echoes 6:94, where Allah says to such people, you have come to Us singly as We created you the first time. Al-Qurtubi and al-Baghawi each record this reading under it is said: for al-Qurtubi, their wealth and families in the world; for al-Baghawi, the bliss of the world and its bloom.",
+            "bn": "সা'দী তালিকাটা আরও ভরিয়ে দেন: প্রবৃত্তির চাওয়া আর ভোগের স্বাদ, সন্তান, সম্পদ, সেবক আর সৈন্যসামন্ত। তারপর একটি ছবি আঁকেন: তারা নিজেদের আমল নিয়ে একা পড়ে গেল। এল একা একা, যেমন তাদের সৃষ্টি করা হয়েছিল, আর যা কিছু দেওয়া হয়েছিল, সব ফেলে এল পিঠের পেছনে। তাঁর এ কথায় ৬:৯৪ আয়াতের প্রতিধ্বনি আছে, যেখানে আল্লাহ এমন লোকদের বলেন: তোমরা আমার কাছে এসেছ একা একা, যেমন প্রথমবার তোমাদের সৃষ্টি করেছিলাম। কুরতুবী আর বাগাভী দুজনেই এ মত আনেন 'বলা হয়' বলে। কুরতুবীর ভাষায়: দুনিয়াতে তাদের ধনসম্পদ আর পরিবার। বাগাভীর ভাষায়: দুনিয়ার সুখ আর তার জৌলুস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Worlds at Once",
+          "bn": "একসঙ্গে দুই জগৎ"
+        },
+        "p": [
+          {
+            "en": "So is it faith, or the world? Ibn Kathir answers directly: the correct view is that there is no contradiction between the two sayings. A barrier was set between them and their desires in the world, and between them and what they sought in the Hereafter, and they were kept from it. Ma'arif al-Qur'an likewise holds both. On the Day of Judgement they will seek salvation and Paradise and fail to have it; at the time of death, the worldly wealth they wished for is kept from them by the barrier of death.",
+            "bn": "তাহলে ঈমান, নাকি দুনিয়া? ইবন কাসীর সরাসরি উত্তর দেন: সঠিক কথা হলো, দুই মতের মধ্যে কোনো বিরোধ নেই। দুনিয়াতে তাদের কামনার জিনিস আর তাদের মাঝে আড়াল পড়েছে, আবার আখিরাতে যা চাইল, তার মাঝেও। দুটো থেকেই তারা বঞ্চিত। মাআরিফুল কুরআনও দুটোই রাখে। কিয়ামতের দিন তারা মুক্তি আর জান্নাত চাইবে, কিন্তু পাবে না। আবার মৃত্যুর সময়েও কথাটা খাটে: যে দুনিয়াবি সম্পদ তারা চাইত, মৃত্যুর আড়াল তাকে তাদের কাছ থেকে সরিয়ে রাখে।"
+          },
+          {
+            "en": "At-Tabari weighed the same answers and chose faith, because the passage has just reported what they wished for. Ibn Kathir and Ma'arif al-Qur'an let the barrier fall across both worlds. The two positions stand side by side here. Ma yashtahun, what they desire, names no object in the Arabic, and that open place is where the readings divide.",
+            "bn": "তাবারী একই উত্তরগুলো ওজন করে বেছে নিয়েছিলেন ঈমান, কারণ ঠিক আগেই আয়াত জানিয়েছে তারা কী চেয়েছিল। ইবন কাসীর আর মাআরিফুল কুরআন আড়ালটাকে দুই জগতেই বিছিয়ে দেন। দুটি অবস্থানই এখানে পাশাপাশি থাকল। মা ইয়াশতাহূন, অর্থাৎ যা তারা কামনা করে, কথাটি আরবিতে কোনো নির্দিষ্ট জিনিসের নাম নেয় না। মতের ভাগাভাগি ঠিক এই খোলা জায়গাটাতেই।"
+          },
+          {
+            "en": "Ibn Kathir also records, from Ibn Abi Hatim, a long report through 'Ikrima from Ibn 'Abbas about a young Israelite heir. He himself calls it gharib and says its soundness is in question. He reads its fit to the verse in this sense: that the disbelievers all die with their souls clinging to the life of this world, as this deluded man went after what he wanted and death came on him suddenly. The article does not treat the report as the occasion of the verse, and draws nothing else from it.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিম থেকে আরও একটি লম্বা বর্ণনা আনেন। সনদ ইকরিমা হয়ে ইবন আব্বাস (রাঃ) পর্যন্ত, আর গল্পটা বনী ইসরাঈলের এক তরুণ উত্তরাধিকারীকে নিয়ে। তিনি নিজেই একে গারীব বলেন, আর জানান, এর বিশুদ্ধতা নিয়ে প্রশ্ন আছে। আয়াতের সঙ্গে এর মিল তিনি দেখান এই অর্থে: কাফিররা সবাই এমন অবস্থায় মারা যায় যে তাদের প্রাণ দুনিয়ার জীবনে আটকে থাকে। যেমন ধোঁকায় পড়া এই লোকটি নিজের চাওয়ার পেছনে ছুটেছিল, আর হঠাৎ মৃত্যু এসে তাকে ধরে ফেলল। প্রবন্ধ এ বর্ণনাকে আয়াত নাযিলের প্রেক্ষাপট ধরে না, এ থেকে অন্য কিছুও নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Kind, Who Went Before",
+          "bn": "আগে যারা একই পথে ছিল"
+        },
+        "p": [
+          {
+            "en": "Kama fu'ila bi-ashya'ihim min qabl: as was done with their kind before. At-Tabari and al-Qurtubi both explain the shape of the word. Ashya' is the plural of shiya', and shiya' is the plural of shi'a, so ashya' is a plural of a plural. Ma'arif al-Qur'an gives the sense of the singular: one who follows someone and thinks as he does is called his shi'a, his partisan. The ashya' of these deniers, then, are all who held the same course before them.",
+            "bn": "কামা ফুইলা বিআশইয়াইহিম মিন কাবল: যেমনটা আগে করা হয়েছিল তাদের সমগোত্রীয়দের সঙ্গে। শব্দটির গড়ন তাবারী আর কুরতুবী দুজনেই বুঝিয়ে দেন। আশইয়া' হলো শিয়া'-এর বহুবচন, আর শিয়া' হলো শী'আর বহুবচন। অর্থাৎ আশইয়া' বহুবচনেরও বহুবচন। একবচনের অর্থ দেয় মাআরিফুল কুরআন: যে কাউকে অনুসরণ করে আর তার মতো করে ভাবে, তাকে বলা হয় তার শী'আ, তার অনুসারী। তাহলে এই অস্বীকারকারীদের আশইয়া' হলো তারা সবাই, যারা তাদের আগে একই পথ ধরে চলেছিল।"
+          },
+          {
+            "en": "Who exactly? A report in at-Tabari through Ibn Abi Najih: the disbelievers before them. Al-Qurtubi: those who passed among the bygone generations that disbelieved. Al-Baghawi: their peers, those in the same state among the disbelievers. Al-Muyassar: their likes among the disbelievers of former nations. As-Sa'di: the earlier nations, when destruction came to them. Every gloss looks back in time. The verse describes, as the text describes, the idolaters of that day and the nations before them. It licenses nothing against any living person or community, and no one alive is to be counted among these ashya'.",
+            "bn": "ঠিক কারা? ইবন আবী নাজীহের সূত্রে তাবারীর এক বর্ণনায়: তাদের আগের কাফিররা। কুরতুবী: অতীতের কাফির প্রজন্মগুলোর যারা গত হয়েছে। বাগাভী: তাদের সমকক্ষ, কাফিরদের মধ্যে যারা একই অবস্থায় ছিল। মুয়াসসার: পূর্ববর্তী জাতিগুলোর কাফিরদের মধ্যে তাদের মতো লোকেরা। সা'দী: আগের জাতিগুলো, যখন তাদের উপর ধ্বংস নেমে এসেছিল। প্রতিটি ব্যাখ্যাই অতীতের দিকে তাকায়। আয়াতটি সেই সময়ের মুশরিক আর তাদের আগের জাতিগুলোর কথাই বলে, ঠিক যেভাবে পাঠে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ বেঁচে থাকা কাউকে এই আশইয়া'-র মধ্যে গণ্য করার সুযোগও নেই।"
+          },
+          {
+            "en": "And what was done to them? At-Tabari, again in Allah's voice: We did not accept their faith at that time, just as We did not accept it, at such a time, from their likes. Qatada, in at-Tabari, places the precedent in this world: when they saw the punishment, faith was not accepted from them. Al-Baghawi says faith and repentance were not accepted at the time of despair. Ibn Kathir recalls the nations who denied the messengers and wished they had believed once Allah's might came, and sets 40:84 and 40:85 beside it.",
+            "bn": "আর তাদের সঙ্গে কী করা হয়েছিল? তাবারী আবারও আল্লাহর জবানিতে বলেন: সে সময় আমরা তাদের ঈমান কবুল করিনি, যেমন এমন সময়ে তাদের মতো অন্যদের ঈমানও কবুল করিনি। তাবারীর বর্ণনায় কাতাদা দৃষ্টান্তটা রাখেন এই দুনিয়াতেই: আযাব দেখার পর তাদের ঈমান কবুল করা হয়নি। বাগাভী বলেন, হতাশার সময়ে তাদের ঈমান ও তওবা কবুল হয়নি। ইবন কাসীর স্মরণ করান রসূলদের অস্বীকারকারী অতীত জাতিগুলোর কথা। আল্লাহর শাস্তি নেমে আসার পর তারা চেয়েছিল, আহা, যদি ঈমান আনতাম! তিনি পাশে রাখেন ৪০:৮৪ ও ৪০:৮৫ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doubt That Breeds Disquiet",
+          "bn": "যে সন্দেহ অস্থিরতা জন্মায়"
+        },
+        "p": [
+          {
+            "en": "Innahum kanu fi shakkin murib: indeed, they were in disquieting doubt. Doubt of what? Al-Qurtubi: of the messengers, the Raising, the Garden and the Fire; and, as it is said, of religion and tawhid, adding that the meaning is one. Al-Muyassar names the messengers, the Raising and the Reckoning, and al-Baghawi the Raising and the punishment coming down on them. Ma'arif al-Qur'an puts it in terms of the Prophet ﷺ: they did not believe in his prophethood, nor were they certain that the Qur'an is Allah's word.",
+            "bn": "ইন্নাহুম কানূ ফী শাক্কিম মুরীব: নিশ্চয়ই তারা ছিল অস্থির-করা সন্দেহে। কিসের সন্দেহ? কুরতুবী বলেন: রসূলদের ব্যাপারে, পুনরুত্থান, জান্নাত আর জাহান্নামের ব্যাপারে। 'বলা হয়' বলে আরেকটি কথা আনেন: দ্বীন ও তাওহীদের ব্যাপারে। তারপর বলেন, অর্থ একই। মুয়াসসার নাম নেয় রসূল, পুনরুত্থান আর হিসাবের। বাগাভী বলেন, পুনরুত্থান আর তাদের উপর আযাব নেমে আসার ব্যাপারে। মাআরিফুল কুরআন কথাটা বলে নবী ﷺ-কে ঘিরে: তারা তাঁর নবুওয়াতে ঈমান আনেনি, আর কুরআন যে আল্লাহর বাণী, সে বিষয়েও তাদের দৃঢ় বিশ্বাস ছিল না।"
+          },
+          {
+            "en": "At-Tabari is the most concrete. Before, in the world, they doubted the punishment their prophet had warned of: unless they turned back from disbelief and the worship of idols, Allah would destroy them, soon in this world and later in the Hereafter. Murib, he says, is a doubt that brings on its holder something that disquiets him with harm. He takes it from araba ar-rajul, said of a man who did something suspicious, and quotes a rajaz line about one Abu Dhu'ayb who sniffs at the poet whenever he returns, as though, at-Tabari explains, I had brought him something suspicious.",
+            "bn": "তাবারীর ব্যাখ্যা সবচেয়ে নির্দিষ্ট। আগে, দুনিয়াতে, তারা সন্দেহে ছিল সেই আযাব নিয়ে, যার ব্যাপারে তাদের নবী সতর্ক করেছিলেন। কুফর আর মূর্তিপূজা থেকে ফিরে না এলে আল্লাহ তাদের ধ্বংস করবেন, দুনিয়াতে শিগগিরই, আর আখিরাতে পরে। তাবারী বলেন, মুরীব এমন সন্দেহ, যা তার ধারকের উপর ক্ষতির অস্থিরতা ডেকে আনে। শব্দটি তিনি নেন আরাবার রাজুল কথাটি থেকে, যা বলা হয় সন্দেহজনক কাজ করে বসা লোকের বেলায়। সাক্ষী হিসেবে আনেন রাজায ছন্দের একটি কবিতা। কবির নালিশ, আবু যুআইব নামের এক লোক, তিনি বাইরে থেকে ফিরলেই তাঁর গা শুঁকে দেখে। তাবারীর ব্যাখ্যায় শেষ কথাটির মানে: যেন আমি তার কাছে সন্দেহজনক কিছু নিয়ে এসেছি।"
+          },
+          {
+            "en": "Al-Qurtubi gives two ways to read murib. It may mean something that arouses suspicion, from araba ar-rajul, a man became suspect. Or, for those who take it from rayb, doubt and accusation, shakkun murib is emphasis, as the Arabs say 'ajabun 'ajib, a wondrous wonder. Al-Baghawi says it cast suspicion and accusation on them. As-Sa'di turns to the heart: a doubt producing suspicion and disquiet of heart, and so they did not believe, and were not granted a chance to make amends when they asked for one. The same phrase recurs in 11:110 and 14:9.",
+            "bn": "কুরতুবী মুরীব শব্দটি পড়ার দুটি পথ দেখান। এক, যা সন্দেহ জাগায়। আরাবার রাজুল মানে লোকটি সন্দেহভাজন হয়ে গেল। দুই, যাঁরা শব্দটি রাইব থেকে নেন, অর্থাৎ সন্দেহ ও অভিযোগ, তাঁদের মতে শাক্কুন মুরীব জোর দেওয়ার রীতি। আরবরা যেমন বলে আজাবুন আজীব, আশ্চর্যের চেয়েও আশ্চর্য। বাগাভী বলেন, এ সন্দেহ তাদের উপর সংশয় আর অভিযোগ চাপিয়ে দেয়। সা'দী তাকান হৃদয়ের দিকে: এমন সন্দেহ, যা সংশয় আর মনের অস্থিরতা জন্ম দেয়। এ কারণেই তারা ঈমান আনেনি। আর যখন ভুল শুধরে নেওয়ার সুযোগ চাইল, সে সুযোগ মেলেনি। একই কথা ১১:১১০ ও ১৪:৯ আয়াতেও এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dying on Doubt, Raised on It",
+          "bn": "সন্দেহে মৃত্যু, সন্দেহেই ওঠা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ties it to what came before: in the world they were in doubt and suspicion, and that is why faith was not accepted from them when they saw the punishment. At-Tabari and Ibn Kathir both place kanu, they were, in the world: the doubt was the state they lived in. Ibn Kathir then closes his commentary on the surah with a saying of Qatada: beware of doubt and suspicion, for whoever dies on doubt is raised on it, and whoever dies on certainty is raised on it.",
+            "bn": "ইবন কাসীর একে আগের কথার সঙ্গে জুড়ে দেন: দুনিয়াতে তারা সন্দেহ আর সংশয়ে ছিল, তাই আযাব চোখে দেখার সময় তাদের ঈমান কবুল হয়নি। কানূ, অর্থাৎ তারা ছিল, শব্দটিকে তাবারী আর ইবন কাসীর দুজনেই দুনিয়ার জীবনের সঙ্গে জোড়েন। সন্দেহটাই ছিল তাদের জীবনের অবস্থা। এরপর ইবন কাসীর সূরার তাফসীর শেষ করেন কাতাদার একটি কথা দিয়ে: সন্দেহ আর সংশয় থেকে সাবধান! যে সন্দেহের উপর মারা যায়, তাকে সন্দেহের উপরই ওঠানো হবে। আর যে ইয়াকীনের উপর মারা যায়, তাকে ওঠানো হবে ইয়াকীনের উপর।"
+          },
+          {
+            "en": "No commentary read for this verse attaches a hadith to it. A general narration, not tied to this verse, runs close to Qatada's words. Muslim records it in his Sahih (2878): \"Jabir reported: I heard Allah's Apostle (ﷺ) as saying. Every servant would be raised (in the same very state) in which he dies.\" Qatada's warning and this report point the same way.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে জোড়া নয়, কাতাদার কথার খুব কাছাকাছি। মুসলিম তাঁর সহীহ গ্রন্থে (২৮৭৮) তা এনেছেন: জাবির (রাঃ) বলেন, আমি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছি: প্রত্যেক বান্দাকে সেই অবস্থাতেই ওঠানো হবে, যে অবস্থায় সে মারা যায় (আমাদের অনুবাদ)। কাতাদার সতর্কবাণী আর এই হাদীস একই দিকে ইশারা করে।"
+          },
+          {
+            "en": "Saba' thus ends by naming the cause after the result. The barrier came at the moment of seeing; the doubt had been there long before it. Earlier in the surah, 34:46 asked the same hearers for one thing: to stand for Allah in pairs or alone, and then reflect. The reader still stands on the near side of the barrier, before what al-Baghawi calls the time of despair, while that kind of reflection can still change where a life ends.",
+            "bn": "এভাবে সূরা সাবা ফলের পরে কারণের নাম বলে শেষ হয়। আড়াল এসেছিল দেখার মুহূর্তে, অথচ সন্দেহ ছিল তার অনেক আগে থেকে। এ সূরারই ৩৪:৪৬ আয়াত একই শ্রোতাদের কাছে একটিমাত্র জিনিস চেয়েছিল: আল্লাহর জন্য দুজন দুজন করে বা একা একা দাঁড়াও, তারপর চিন্তা করো। পাঠক এখনো আড়ালের এপারে দাঁড়িয়ে, বাগাভী যাকে হতাশার সময় বলেন, তার আগে। এখনো এমন চিন্তা বদলে দিতে পারে, একটি জীবন কোথায় গিয়ে শেষ হবে।"
+          }
+        ]
+      }
+    ]
   }
 });
