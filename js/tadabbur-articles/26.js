@@ -451,6 +451,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Soil to Its Lord",
+          "bn": "মাটি থেকে মাটির রবের দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-inna rabbaka la-huwa al-'azizu ar-rahim: and indeed your Lord, He is the Mighty, the Merciful. The verse is five Arabic words. It comes straight after two verses that point at the ground: did they not look at the earth, how much We have produced in it of every noble kind (26:7)? Indeed in that is a sign, yet most of them were not believers (26:8). The sign has been shown and the refusal recorded. Then the speech turns from the earth to Him who made it grow.",
+            "bn": "ওয়া ইন্না রাব্বাকা লাহুয়াল আযীযুর রাহীম: আর নিশ্চয় তোমার রব, তিনিই মহাপরাক্রমশালী, পরম দয়ালু। আয়াতটি আরবিতে পাঁচ শব্দের। এর ঠিক আগের দুটি আয়াত মাটির দিকে আঙুল তোলে। তারা কি যমীনের দিকে তাকায়নি, আমি তাতে কত রকমের উৎকৃষ্ট জোড়া উদ্গত করেছি (২৬:৭)? নিশ্চয় এতে নিদর্শন আছে, তবু তাদের অধিকাংশ ঈমান আনেনি (২৬:৮)। নিদর্শন দেখানো হলো, প্রত্যাখ্যানও লিপিবদ্ধ হলো। এবার কথা ঘুরে যায় মাটি থেকে সেই সত্তার দিকে, যিনি তাতে ফসল ফলিয়েছেন।"
+          },
+          {
+            "en": "The sentence is built to leave no doubt. It opens with inna, indeed; it sets la-, a second mark of emphasis, on the pronoun; and it adds huwa, He, before two names that each carry the definite article. The address is to one listener: rabbuka, your Lord. At-Tabari spells the listener out: and your Lord, O Muhammad, He is the Mighty in His vengeance. The Prophet ﷺ is told who his Lord is at the very moment most of those around him were refusing.",
+            "bn": "বাক্যটির গঠনেই সন্দেহের কোনো ফাঁক রাখা হয়নি। শুরুতে ইন্না, নিশ্চয়। সর্বনামের গায়ে লা, জোর দেওয়ার দ্বিতীয় চিহ্ন। তারপর হুয়া, তিনি, আর তার পরে দুটি নাম, দুটিই নির্দিষ্টবাচক আল-যুক্ত। সম্বোধন একজনকে: রাব্বুকা, তোমার রব। তাবারী সেই শ্রোতার নাম খুলে বলেন: আর হে মুহাম্মাদ, তোমার রব, তিনিই তাঁর প্রতিশোধে মহাপরাক্রমশালী। চারপাশের অধিকাংশ মানুষ যখন মুখ ফিরিয়ে নিচ্ছে, ঠিক সেই মুহূর্তে নবী ﷺ-কে জানানো হচ্ছে, তাঁর রব কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Noble Kind, a Proof",
+          "bn": "প্রতিটি উৎকৃষ্ট জোড়াই প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "The names answer the sign, so the sign matters. Ma'arif al-Qur'an, in its comment on the group 26:7 to 26:11, explains zawj karim: zawj literally means a pair, which is why man and woman, male and female, are each called zawj, and many trees have male and female among them; the word is also used for a kind, so every species of tree can be called a zawj. Karim, it says, means a nice and favourite thing.",
+            "bn": "নাম দুটি নিদর্শনের জবাব, তাই নিদর্শনটা গুরুত্বপূর্ণ। মাআরিফুল কুরআন ২৬:৭ থেকে ২৬:১১ আয়াতের একত্র আলোচনায় যাওজুন কারীম কথাটি ব্যাখ্যা করে। যাওজ শব্দের আক্ষরিক অর্থ জোড়া। এ কারণেই পুরুষ ও নারী, নর ও মাদি, প্রত্যেককে যাওজ বলা হয়, আর বহু গাছের মধ্যেও নর ও মাদি আছে। শব্দটি কোনো বিশেষ প্রকার বোঝাতেও আসে, সে অর্থে গাছের প্রতিটি প্রজাতিই যাওজ। আর কারীম মানে সুন্দর ও পছন্দের জিনিস।"
+          },
+          {
+            "en": "Al-Muyassar, on 26:7 to 26:9 together, names the argument: every good and useful kind of plant, which none but the Lord of the worlds can make grow, and in bringing plants out of the earth is a clear indication of the perfection of God's power. At-Tabari, on 26:8, says what the sign proves to those who denied the resurrection: the power by which God made that growth come up from the earth after its drought will not fail to raise the dead, alive, from their graves.",
+            "bn": "মুয়াসসার ২৬:৭ থেকে ২৬:৯ একসঙ্গে ধরে যুক্তিটা খুলে দেয়। প্রতিটি সুন্দর ও উপকারী উদ্ভিদ, যা রাব্বুল আলামীন ছাড়া কেউ গজাতে পারে না। মাটি থেকে উদ্ভিদ বের করে আনার মধ্যেই আল্লাহর পূর্ণ ক্ষমতার স্পষ্ট প্রমাণ। তাবারী ২৬:৮ আয়াতের আলোচনায় বলেন, পুনরুত্থান অস্বীকারকারীদের কাছে এ নিদর্শন কী প্রমাণ করে। খরার পর যে ক্ষমতা দিয়ে আল্লাহ মাটি থেকে এই উদ্ভিদ বের করেন, মৃতদের কবর থেকে জীবিত করে তুলতে সে ক্ষমতা অক্ষম হবে না।"
+          },
+          {
+            "en": "Ibn Kathir, in the English abridgement, which takes 26:1 to 26:9 as one passage, introduces 26:7 by naming the might before 26:9 does: God tells those who dared to oppose His Messenger that He is the Subduer, the Almighty, the All-Powerful, who created the earth and caused every good kind of crop, fruit and animal to grow in it. So al-'Aziz does not arrive out of nowhere. The Mighty is the One whose work they were standing on. A few verses earlier, 26:4 spoke of a sign from the sky; this one lies underfoot.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ ২৬:১ থেকে ২৬:৯ একটি অংশ হিসেবে পড়ে। ২৬:৯ নামটি উচ্চারণ করার আগেই, ২৬:৭ আয়াতের শুরুতে সেখানে পরাক্রমের কথা এসে যায়। যারা আল্লাহর রাসূলের বিরোধিতা করার স্পর্ধা দেখিয়েছে, আল্লাহ তাদের জানাচ্ছেন: তিনি পরাভূতকারী, মহাপরাক্রমশালী, সর্বশক্তিমান, যিনি যমীন সৃষ্টি করেছেন এবং তাতে উৎকৃষ্ট সব শস্য, ফল ও প্রাণী উৎপন্ন করেছেন। তাই আল-আযীয নামটি হঠাৎ আসে না। যাঁর সৃষ্টির উপর তারা দাঁড়িয়ে আছে, তিনিই সেই পরাক্রমশালী। কয়েক আয়াত আগে ২৬:৪ বলেছিল আকাশ থেকে নিদর্শনের কথা। এটি পড়ে আছে পায়ের নিচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Might Nothing Can Resist",
+          "bn": "যে পরাক্রম কেউ রুখতে পারে না"
+        },
+        "p": [
+          {
+            "en": "Al-'Aziz comes first. The commentators agree that it means strength, and differ on where they aim it. Some aim it at the whole of creation. Ibn Kathir: He who has overcome everything, subdued it and prevailed over it. As-Sa'di: He who has subdued every creature, and to whom the upper world and the lower have submitted. Al-Muyassar: Mighty over every creature. On these readings the might is the order that holds all things, the same power that pushes a shoot up through the soil in 26:7.",
+            "bn": "প্রথমে আল-আযীয। তাফসীরকারেরা একমত যে এর অর্থ শক্তি ও প্রতাপ, তবে সেই শক্তি কার দিকে, তা নিয়ে তাঁদের ঝোঁক আলাদা। কেউ একে গোটা সৃষ্টির উপর বিস্তৃত করেন। ইবন কাসীর বলেন, তিনি সেই সত্তা যিনি সব কিছুর উপর প্রবল, সব কিছুকে বশ করেছেন ও পরাভূত করেছেন। সা'দী বলেন, তিনি প্রতিটি সৃষ্টিকে বশ করেছেন, ঊর্ধ্বজগৎ ও নিম্নজগৎ তাঁর সামনে নত। মুয়াসসার বলে, প্রতিটি সৃষ্টির উপর পরাক্রমশালী। এ পাঠে পরাক্রম মানে সেই নিয়ম যা সব কিছুকে ধরে রাখে, সেই শক্তি যা ২৬:৭-এর অঙ্কুরকে মাটি ফুঁড়ে উপরে তোলে।"
+          },
+          {
+            "en": "Others aim it at those who resist. Ibn Kathir relays from Abu l-'Aliya, Qatada, ar-Rabi' ibn Anas and Ibn Ishaq: Mighty in His vengeance, and in taking redress from whoever went against His command and worshipped another besides Him. Al-Qurtubi glosses it as al-mani', the Unassailable, who takes vengeance on His enemies. Al-Baghawi: Mighty in vengeance on His enemies. At-Tabari: Mighty in His vengeance; no one on whom He means to take vengeance can hold out against Him.",
+            "bn": "অন্যরা একে ফেরান তাদের দিকে, যারা বিরোধিতা করে। ইবন কাসীর আবুল আলিয়া, কাতাদা, রাবী ইবন আনাস ও ইবন ইসহাকের কথা উদ্ধৃত করেন: যে তাঁর আদেশের বিরুদ্ধে গেছে আর তাঁকে ছেড়ে অন্যের ইবাদত করেছে, তার থেকে প্রতিশোধ ও প্রতিকার নেওয়ায় তিনি পরাক্রমশালী। কুরতুবী শব্দটির অর্থ করেন আল-মানি', অর্থাৎ অজেয়, যিনি তাঁর শত্রুদের থেকে প্রতিশোধ নেন। বাগাভী বলেন, শত্রুদের থেকে প্রতিশোধ নেওয়ায় পরাক্রমশালী। তাবারী বলেন, প্রতিশোধে তিনি পরাক্রমশালী, যার থেকে তিনি প্রতিশোধ নিতে চান, সে তাঁকে ঠেকাতে পারে না।"
+          },
+          {
+            "en": "At-Tabari then puts the meaning into God's own voice: if I bring My punishment down on these who deny you, O Muhammad, and who turn away from whatever reminder reaches them from Me, nothing will hold them back from Me. The two aims are not at war. The first reads al-'Aziz as the might in which everything already stands; the second as the might that the deniers will meet. The verse holds both, and so do its commentators, each with a different weight.",
+            "bn": "তাবারী এরপর অর্থটি আল্লাহর নিজের জবানিতে বলেন: হে মুহাম্মাদ, যারা তোমাকে মিথ্যা বলে আর আমার কাছ থেকে আসা উপদেশ থেকে মুখ ফেরায়, তাদের উপর আমি যদি আমার শাস্তি নামাই, তবে আমার হাত থেকে কেউ তাদের আটকাতে পারবে না। দুই ঝোঁকের মধ্যে কোনো লড়াই নেই। এক পাঠে আল-আযীয সেই পরাক্রম, যার মধ্যে সব কিছু আগে থেকেই দাঁড়িয়ে আছে। অন্য পাঠে সেই পরাক্রম, যার মুখোমুখি অস্বীকারকারীদের একদিন হতে হবে। আয়াত দুটোই ধরে রাখে, তাফসীরকারেরাও রাখেন, প্রত্যেকে নিজের মতো ভার দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Mercy Reaches",
+          "bn": "রহমত পৌঁছায় কার কাছে"
+        },
+        "p": [
+          {
+            "en": "Ar-Rahim divides the commentators more. Ibn Kathir reads it as mercy towards His creation: He does not hurry against whoever disobeys Him, but defers him and gives him a term, then seizes him with the seizing of One mighty and able. He then relays Sa'id ibn Jubayr: Merciful to whoever repents to Him and turns back. At-Tabari stands close to Sa'id: possessed of mercy towards any of His creatures who repents of his disbelief and disobedience, so that He does not punish him, after his repentance, for the crime that went before.",
+            "bn": "আর-রাহীম নিয়ে তাফসীরকারদের মত আরও বেশি ভাগ হয়। ইবন কাসীরের মতে এ দয়া তাঁর সৃষ্টির প্রতি: যে তাঁর নাফরমানি করে, তার বিরুদ্ধে তিনি তাড়াহুড়া করেন না, বরং অবকাশ দেন, সময় বাড়িয়ে দেন, তারপর একজন পরাক্রমশালী ক্ষমতাবানের মতো পাকড়াও করেন। এরপর তিনি সাঈদ ইবন জুবাইরের কথা আনেন: যে তাঁর কাছে তওবা করে ও ফিরে আসে, তার প্রতি তিনি দয়ালু। তাবারীর কথা সাঈদের কাছাকাছি। তাঁর সৃষ্টির যে কেউ কুফর ও নাফরমানি থেকে তওবা করে, তার প্রতি তিনি দয়াবান। তওবার পর আগের অপরাধের জন্য তিনি তাকে শাস্তি দেন না।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi pair the two names as two directions: Mighty against His enemies, Merciful to His awliya', those who are His. As-Sa'di opens the widest door: Merciful, whose mercy has encompassed everything and whose generosity has reached every living thing. Al-Muyassar says the same in fewer words: He whose mercy encompasses everything. That phrase is the Qur'an's own wording at 7:156, where God says: My mercy encompasses all things.",
+            "bn": "কুরতুবী ও বাগাভী নাম দুটিকে দুই দিকে ভাগ করেন: শত্রুদের বিরুদ্ধে পরাক্রমশালী, আর তাঁর আউলিয়া, অর্থাৎ যারা তাঁর আপন, তাদের প্রতি দয়ালু। সা'দী দরজাটা খোলেন সবচেয়ে প্রশস্ত করে। তিনি দয়ালু, যাঁর রহমত সব কিছুকে ঘিরে আছে, যাঁর দান পৌঁছে গেছে প্রতিটি প্রাণীর কাছে। মুয়াসসার একই কথা বলে অল্প কথায়: যাঁর রহমত সব কিছুতে পরিব্যাপ্ত। কথাটি কুরআনেরই ভাষা। ৭:১৫৬ আয়াতে আল্লাহ বলেন: আমার রহমত সব কিছুকে ঘিরে আছে।"
+          },
+          {
+            "en": "So the mercy is read in widening rings: towards His own; towards whoever repents; towards all His creation, the disobedient included, in the term He grants; towards everything. These are different readings, and the commentators give them without striking each other out. This article does the same and settles none of them. What no one among them does is let either name go: each reading of ar-Rahim stands next to a reading of al-'Aziz.",
+            "bn": "তাহলে রহমতের পাঠ যেন ক্রমে বড় হতে থাকা কয়েকটি বৃত্ত। তাঁর আপনজনদের প্রতি। যে তওবা করে তার প্রতি। নাফরমানসহ গোটা সৃষ্টির প্রতি, যে অবকাশ তিনি দেন তার মধ্য দিয়ে। আর সব কিছুর প্রতি। এগুলো ভিন্ন ভিন্ন পাঠ, আর তাফসীরকারেরা একে অন্যের পাঠ কেটে না দিয়েই পাশাপাশি রেখেছেন। এ লেখাও সেভাবেই রাখে, কোনোটির পক্ষে রায় দেয় না। তবে তাঁদের কেউই কোনো একটি নাম ছেড়ে দেননি। আর-রাহীমের প্রতিটি পাঠের পাশেই দাঁড়িয়ে আছে আল-আযীযের একটি পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rule Proposed for the Surah",
+          "bn": "গোটা সূরার জন্য এক সূত্র"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports, through his chain from al-Qasim, al-Husayn and Hajjaj, a sweeping view from Ibn Jurayj: everything in ash-Shu'ara' of His words al-'aziz ar-rahim concerns the nations of the past that He destroyed. He says Mighty, when He took vengeance on His enemies; Merciful to the believers, when He saved them from what He destroyed His enemies with. On that reading the pair is a closing verdict. A story ends, one side has fallen, the other has been brought out, and the two names name both outcomes.",
+            "bn": "তাবারী তাঁর সনদে, কাসিম, হুসাইন ও হাজ্জাজের সূত্রে, ইবন জুরাইজের একটি ব্যাপক মত বর্ণনা করেন। সূরা শুআরায় আল-আযীযুর রাহীম বলে যত কথা এসেছে, সবই অতীতের সেই জাতিগুলোর ব্যাপারে, যাদের আল্লাহ ধ্বংস করেছেন। তিনি পরাক্রমশালী, যখন শত্রুদের থেকে প্রতিশোধ নিলেন। তিনি মুমিনদের প্রতি দয়ালু, যখন শত্রুদের যা দিয়ে ধ্বংস করলেন, তা থেকে তাদের বাঁচালেন। এ পাঠে নাম দুটি যেন সমাপ্তির রায়। একটি কাহিনি শেষ হয়, এক পক্ষ ধ্বংস হয়, অন্য পক্ষ উদ্ধার পায়, আর দুটি নাম দুই পরিণতির নাম হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "At-Tabari does not take that view here, and he says why. He chose his own reading in this place, he explains, because 26:9 comes right after God's threat to a people of shirk who denied the resurrection and who had not been destroyed. The verse therefore cannot be turned into news from God about what He did to them and how He destroyed them. He leaves Ibn Jurayj room: perhaps he meant the places where the words follow God's report of the nations He destroyed, and there, God willing, it is so.",
+            "bn": "তাবারী এখানে এ মত নেন না, কারণও বলেন। তিনি জানান, এই জায়গায় তিনি নিজের পাঠটি বেছে নিয়েছেন, কারণ ২৬:৯ এসেছে শিরককারী ও পুনরুত্থান অস্বীকারকারী এমন এক সম্প্রদায়কে দেওয়া আল্লাহর হুঁশিয়ারির ঠিক পরে, যাদের তখনো ধ্বংস করা হয়নি। তাই আয়াতটিকে তাদের সঙ্গে আল্লাহ কী করেছেন বা কীভাবে ধ্বংস করেছেন, তার সংবাদ বানানো যায় না। তবু তিনি ইবন জুরাইজের জন্য জায়গা রাখেন। হয়তো তিনি সেই জায়গাগুলোর কথা বলতে চেয়েছেন, যেখানে কথাটি ধ্বংস হওয়া জাতিদের সংবাদের পরে আসে। সেখানে, ইনশাআল্লাহ, ব্যাপারটা তেমনই।"
+          },
+          {
+            "en": "As-Sa'di's comment on this very verse holds something close to the other reading. After his general gloss he adds: Mighty, who destroyed the wretched with kinds of punishment; Merciful to the fortunate, whom He saved from every evil and trial. So the two positions both stand among the commentators on 26:9. At-Tabari keeps it bound to people still alive and still being warned; as-Sa'di reads into it the saving and destroying that the coming stories tell. Both are given here, and neither is chosen.",
+            "bn": "ঠিক এই আয়াতেই সা'দীর ব্যাখ্যায় অন্য পাঠের কাছাকাছি একটি কথা পাওয়া যায়। সাধারণ ব্যাখ্যার পর তিনি যোগ করেন: পরাক্রমশালী, যিনি হতভাগাদের নানা রকম শাস্তি দিয়ে ধ্বংস করেছেন। দয়ালু সৌভাগ্যবানদের প্রতি, যাদের তিনি সব অনিষ্ট ও বিপদ থেকে রক্ষা করেছেন। অর্থাৎ ২৬:৯ আয়াতের তাফসীরকারদের মধ্যে দুটি অবস্থানই আছে। তাবারী আয়াতটিকে বেঁধে রাখেন তখনো জীবিত, তখনো সতর্ক করা হচ্ছে এমন মানুষদের সঙ্গে। সা'দী এতে পড়েন সেই উদ্ধার ও ধ্বংসের কথা, যা সামনের কাহিনিগুলো শোনাবে। দুটি পাঠই এখানে রাখা হলো, কোনোটিকে বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Any Story Is Told",
+          "bn": "কোনো কাহিনি শুরুর আগেই"
+        },
+        "p": [
+          {
+            "en": "The same five words come back later in the surah, after the stories of nations, and Ibn Jurayj's rule takes in every one of them. But here they sound before any story has been told. The very next verse, 26:10, opens the first of them, with God calling Moses (AS) to the wrongdoing people. At this point nothing has yet fallen. The names are spoken over people still in the middle of their own story, and to a messenger who is still calling them.",
+            "bn": "একই পাঁচটি শব্দ সূরার পরের দিকে আবার ফিরে আসে, বিভিন্ন জাতির কাহিনির শেষে, আর ইবন জুরাইজের সূত্র সেগুলোর সবকটিকে ধরে। কিন্তু এখানে শব্দগুলো উচ্চারিত হচ্ছে কোনো কাহিনি বলার আগেই। ঠিক পরের আয়াত, ২৬:১০, প্রথম কাহিনিটি শুরু করে, যেখানে আল্লাহ মূসা (আঃ)-কে যালিম সম্প্রদায়ের কাছে যেতে ডাকছেন। এই জায়গায় এখনো কেউ ধ্বংস হয়নি। নাম দুটি উচ্চারিত হচ্ছে এমন মানুষদের উপর, যাদের কাহিনি এখনো চলছে, আর এমন এক রাসূলকে শুনিয়ে, যিনি এখনো তাদের ডেকে চলেছেন।"
+          },
+          {
+            "en": "That changes how the names sound. When they close a story, the reader already knows the end and hears them as a summing up. Here there is no end to sum up. A reader of the Qur'an stands where those first listeners stood: inside a story whose last line is not yet written. The verse does not tell such a reader which name his own story will close on. It tells him who his Lord is, and leaves both names in front of him.",
+            "bn": "এতে নাম দুটির সুর বদলে যায়। কাহিনির শেষে এলে পাঠক আগেই পরিণতি জানে, তাই নাম দুটি শোনায় সারসংক্ষেপের মতো। এখানে সারসংক্ষেপ করার মতো কোনো পরিণতি নেই। কুরআনের পাঠকও দাঁড়িয়ে আছে সেই প্রথম শ্রোতাদের জায়গায়, এমন এক কাহিনির ভেতরে, যার শেষ লাইন এখনো লেখা হয়নি। কোন নামে তার নিজের কাহিনি শেষ হবে, আয়াত তা বলে দেয় না। আয়াত শুধু জানায় তার রব কে, আর দুটি নামই তার সামনে রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enemies and Friends, His to Name",
+          "bn": "শত্রু-মিত্র চেনানো তাঁরই কাজ"
+        },
+        "p": [
+          {
+            "en": "The commentators speak of enemies and awliya', of the wretched and the fortunate, of those destroyed and those saved. This needs saying plainly. The verse describes what the text describes: the might and mercy of God, and, in its readings, His dealing with those who opposed His messengers. It licenses nothing against any living person or community. Who is His enemy and who is His friend, who is wretched and who fortunate, is His to know. At-Tabari's own point is that the people warned here had not been destroyed.",
+            "bn": "তাফসীরকারেরা শত্রু ও আউলিয়ার কথা বলেন, হতভাগা ও সৌভাগ্যবানের কথা বলেন, ধ্বংসপ্রাপ্ত ও উদ্ধারপ্রাপ্তদের কথা বলেন। তাই কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে: আল্লাহর পরাক্রম ও রহমত, আর তাফসীরের পাঠে, তাঁর রাসূলদের বিরোধীদের সঙ্গে তাঁর আচরণ। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কে তাঁর শত্রু আর কে তাঁর বন্ধু, কে হতভাগা আর কে সৌভাগ্যবান, তা তিনিই জানেন। তাবারীর নিজের যুক্তিই তো এই যে, এখানে যাদের সতর্ক করা হচ্ছে, তারা তখনো ধ্বংস হয়নি।"
+          },
+          {
+            "en": "Notice also which way the readings of mercy point. In Sa'id ibn Jubayr's words and in at-Tabari's, ar-Rahim reaches whoever repents, and repentance is something a reader can only do for himself. The verse is a poor tool for sorting other people and a fine tool for searching your own heart. As for narrations: none of the commentaries fetched for this verse attaches a hadith to it, so the weight rests on the verse itself and on the reading of those who explained it.",
+            "bn": "রহমতের পাঠগুলো কোন দিকে মুখ করে আছে, সেটাও লক্ষ করার মতো। সাঈদ ইবন জুবাইর ও তাবারীর কথায় আর-রাহীমের রহমত পৌঁছায় তার কাছে, যে তওবা করে। আর তওবা এমন কাজ, যা পাঠক কেবল নিজের জন্যই করতে পারে। অন্য মানুষকে ভাগ করার হাতিয়ার হিসেবে এ আয়াত অচল, নিজের অন্তর খুঁজে দেখার জন্য এটি চমৎকার। হাদীসের কথা বললে, এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই ভার থাকে আয়াতের উপর আর এর ব্যাখ্যাকারদের পাঠের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names in One Breath",
+          "bn": "এক নিঃশ্বাসে দুই নাম"
+        },
+        "p": [
+          {
+            "en": "Every commentator above who explains the names explains the pair, never one name alone, and that may be the plainest lesson of the verse. A heart that keeps only al-'Aziz grows afraid until it stops hoping, and stops returning because it thinks return is pointless. A heart that keeps only ar-Rahim grows comfortable until it stops caring, and keeps doing wrong because it thinks nothing will follow. The verse puts both names in one sentence, under one pronoun, about one Lord, and does not let the reader take one and leave the other.",
+            "bn": "ওপরে যাঁরাই নাম দুটির ব্যাখ্যা দিয়েছেন, জোড়া ধরেই দিয়েছেন, কোথাও একটিকে আলাদা করেননি। আয়াতের সবচেয়ে সরল শিক্ষা হয়তো এটাই। যে অন্তর শুধু আল-আযীয ধরে রাখে, সে ভয় পেতে পেতে আশা ছেড়ে দেয়। ফেরাটাই অর্থহীন ভেবে আর ফেরে না। যে অন্তর শুধু আর-রাহীম ধরে রাখে, সে নিশ্চিন্ত হতে হতে বেপরোয়া হয়ে যায়। কিছুই ঘটবে না ভেবে অন্যায় করেই চলে। আয়াত দুটি নামকে রেখেছে একটি বাক্যে, একটি সর্বনামের অধীনে, একই রবের পরিচয়ে। পাঠককে একটি নিয়ে অন্যটি ফেলে যেতে দেয় না।"
+          },
+          {
+            "en": "Read with 26:7 and 26:8, the verse also gives a way to practise this. Look at the ground as the commentators did: every useful plant is, for al-Muyassar, a clear sign of God's power, and for at-Tabari a proof that the dead will rise. Let what grows remind you who is Mighty. Then remember that the same Lord, in Ibn Kathir's reading, gives the disobedient a term, and in Sa'id ibn Jubayr's and at-Tabari's is merciful to the one who repents. Call on Him by both names, and live as one who believes both.",
+            "bn": "২৬:৭ ও ২৬:৮-এর সঙ্গে পড়লে আয়াতটি এর চর্চার একটা পথও দেখায়। তাফসীরকারেরা যেভাবে মাটির দিকে তাকিয়েছেন, সেভাবে তাকান। মুয়াসসারের কাছে প্রতিটি উপকারী উদ্ভিদ আল্লাহর ক্ষমতার স্পষ্ট প্রমাণ, তাবারীর কাছে মৃতদের জীবিত হয়ে ওঠার দলিল। যা গজিয়ে ওঠে, তা আপনাকে মনে করিয়ে দিক, পরাক্রমশালী কে। তারপর মনে রাখুন, ইবন কাসীরের পাঠে একই রব নাফরমানকে অবকাশ দেন, আর সাঈদ ইবন জুবাইর ও তাবারীর পাঠে যে তওবা করে, তার প্রতি দয়া করেন। দুই নামেই তাঁকে ডাকুন, আর এমনভাবে বাঁচুন যেন দুটোই আপনি সত্যি বিশ্বাস করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "26:10": {
     "sections": [
       {

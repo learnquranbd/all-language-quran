@@ -49751,6 +49751,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever doubt or objection comes your way, take it back to the Qur'an: its answer is the truth, set out more clearly than any argument raised against it.",
     "lessonBn": "যে সংশয় বা আপত্তিই আসুক, তা কুরআনের কাছে নিয়ে যান। তার জবাবই সত্য, আর তার বিরুদ্ধে তোলা যেকোনো যুক্তির চেয়ে বেশি পরিষ্কার করে বলা।"
+  },
+  "26:9": {
+    "reflectionEn": "The verse before looks at the ground: every noble kind of growth brought out of the earth, a sign, and still most did not believe. Then five words lift the eyes to the One behind it: your Lord, He is the Mighty, the Merciful. The two names arrive together, and neither cancels the other. Might alone would leave no room for hope; mercy alone would leave no reason for care. A heart easily keeps one name and lets the other go, fearing until it despairs, or hoping until it grows careless. The words are spoken to a messenger grieving over people who turned away, and they hold both. Which of the two names do I let go of first?",
+    "reflectionBn": "আগের আয়াতের চোখ মাটির দিকে: যমীন থেকে বের হয়েছে সব ধরনের উৎকৃষ্ট উদ্ভিদ, তাতে নিদর্শন আছে, তবু বেশির ভাগ মানুষ ঈমান আনেনি। এরপর পাঁচটি শব্দ দৃষ্টি তুলে নেয় এসবের পেছনে যিনি আছেন, তাঁর দিকে: তোমার রব, তিনিই মহাপরাক্রমশালী, পরম দয়ালু। নাম দুটি আসে একসঙ্গে, একটি অন্যটিকে মুছে দেয় না। শুধু পরাক্রম থাকলে আশার জায়গা থাকত না। শুধু দয়া থাকলে সাবধান হওয়ার কারণ থাকত না। মানুষের মন সহজেই একটা নাম আঁকড়ে ধরে, অন্যটা ছেড়ে দেয়। কেউ ভয় পেতে পেতে নিরাশ হয়ে পড়ে, কেউ আশা করতে করতে বেপরোয়া হয়ে যায়। কথাটা বলা হচ্ছে এমন এক রাসূলকে, যিনি মুখ ফিরিয়ে নেওয়া মানুষদের জন্য দুঃখে ভারাক্রান্ত, আর আয়াত দুটো নামই ধরে রাখে। দুই নামের কোনটা আমার হাত থেকে আগে ছুটে যায়?",
+    "pointsEn": [
+      "When I look at a field, a tree or the food on my plate, do I see a sign pointing past itself, or only something to use?",
+      "Which of the two names shapes my days more, the might I fear or the mercy I lean on, and what happens to me when I lose sight of the other?",
+      "When people around me turn away from the truth, do I find myself wishing for God's might against them, or asking for His mercy on them?",
+      "Is there a wrong I keep returning to because I count on His mercy, as if His might were not just as real?",
+      "Is there a fault I have stopped trying to leave because I see only His might, as if His mercy could not reach it?"
+    ],
+    "pointsBn": [
+      "একটা ফসলের মাঠ, একটা গাছ কিংবা পাতের খাবারের দিকে তাকালে আমি কি এমন নিদর্শন দেখি যা নিজের বাইরে কিছুর দিকে ইশারা করে, নাকি শুধু কাজে লাগানোর একটা জিনিস দেখি?",
+      "দুই নামের কোনটা আমার দিনগুলোকে বেশি গড়ে দেয়: যে পরাক্রমকে ভয় করি, নাকি যে দয়ার উপর ভরসা রাখি? আর অন্যটা চোখের আড়াল হলে আমার কী হয়?",
+      "আশপাশের মানুষ সত্য থেকে মুখ ফেরালে আমি কি মনে মনে তাদের বিরুদ্ধে আল্লাহর পরাক্রম চাই, নাকি তাদের জন্য তাঁর রহমত চাই?",
+      "এমন কোনো গুনাহ কি আছে, যাতে আমি বারবার ফিরে যাই তাঁর রহমতের ভরসায়, যেন তাঁর পরাক্রম ততটা সত্য নয়?",
+      "এমন কোনো দোষ কি আছে, যা ছাড়ার চেষ্টাই আমি ছেড়ে দিয়েছি, কারণ শুধু তাঁর পরাক্রম দেখি, যেন তাঁর রহমত সেখানে পৌঁছাতে পারে না?"
+    ],
+    "lessonEn": "Keep both names together: let His might stop you from taking His mercy lightly, and let His mercy stop you from despairing before His might.",
+    "lessonBn": "দুটি নাম একসঙ্গে ধরে রাখুন: তাঁর পরাক্রম যেন আপনাকে তাঁর রহমতকে হালকাভাবে নিতে না দেয়, আর তাঁর রহমত যেন তাঁর পরাক্রমের সামনে আপনাকে নিরাশ হতে না দেয়।"
   }
 };
 
