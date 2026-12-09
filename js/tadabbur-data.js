@@ -47055,6 +47055,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer a hard truth by weighing what it says, not by hunting for someone to blame for it, and never make the weak a tool in your quarrel.",
     "lessonBn": "কঠিন সত্যের জবাব দিন তার কথাটা ওজন করে, দোষ চাপানোর মতো কাউকে খুঁজে নয়। আর দুর্বল মানুষকে কখনো নিজের ঝগড়ার হাতিয়ার বানাবেন না।"
+  },
+  "17:31": {
+    "reflectionEn": "Some fathers in pre-Islamic Arabia did the sums and decided a newborn, most often a daughter, was a mouth they could not feed. The verse answers the sum before it answers the deed: We provide for them, and for you. The child's provision is named first, as if to say she arrives with her share already written, and you are fed alongside her, not instead of her. Then the verdict comes without softening: killing them is a great sin. Few of us face that choice, but the same arithmetic of fear still reaches into how I count my children, my dependants and every mouth at my table. When I look at those who rely on me, do I see a cost, or people whose provision comes with them?",
+    "reflectionBn": "জাহিলী আরবের কিছু বাবা হিসাব কষে ঠিক করত, নবজাতক, বেশির ভাগ সময় মেয়েটি, এমন এক মুখ যাকে খাওয়ানোর সাধ্য তার নেই। আয়াত কাজটার আগে সেই হিসাবেরই জবাব দেয়: আমিই তাদের রিযক দিই, তোমাদেরও। সন্তানের রিযকের কথা আসে আগে। যেন বলা হচ্ছে, মেয়েটি নিজের ভাগ লেখা অবস্থায়ই আসে, আর আপনি খান তার পাশাপাশি, তার বদলে নয়। এরপর রায় আসে কোনো নরম সুর ছাড়াই: তাদের হত্যা করা মহাপাপ। আমাদের কজনকেই বা এমন সিদ্ধান্তের সামনে দাঁড়াতে হয়? কিন্তু ভয়ের সেই অঙ্ক আজও ঢুকে পড়ে আমি কীভাবে সন্তান, নির্ভরশীল মানুষ আর দস্তরখানের প্রতিটি মুখকে গুনি তার মধ্যে। যারা আমার উপর নির্ভর করে, তাদের দিকে তাকালে আমি কি খরচ দেখি, নাকি এমন মানুষ, যাদের রিযক তাদের সঙ্গেই আসে?",
+    "pointsEn": [
+      "When I picture the people who depend on me, what is the first feeling that rises, gratitude or calculation?",
+      "Which worry about money tomorrow is quietly deciding how I treat someone today?",
+      "Do I believe that the provision of those in my care is written with Allah, or do I act as though it all rests on my wages?",
+      "How do I speak about the birth of a daughter in my family, and does it differ from how I speak about a son?",
+      "Whom could I support this month, trusting that the One who feeds them also feeds me?"
+    ],
+    "pointsBn": [
+      "আমার উপর নির্ভরশীল মানুষগুলোর কথা ভাবলে মনে প্রথম কী জাগে, শোকর নাকি হিসাব?",
+      "আগামী দিনের টাকার কোন দুশ্চিন্তাটা চুপিসারে ঠিক করে দিচ্ছে, আজ আমি কারও সঙ্গে কেমন আচরণ করব?",
+      "আমার দায়িত্বে যারা আছে, তাদের রিযক আল্লাহর কাছে লেখা, এ কথা কি আমি বিশ্বাস করি? নাকি এমনভাবে চলি যেন সবটাই আমার বেতনের উপর ঝুলে আছে?",
+      "পরিবারে মেয়ে জন্মালে আমি কী বলি? ছেলে জন্মালে যা বলি, তার থেকে কি তা আলাদা শোনায়?",
+      "এ মাসে কার পাশে দাঁড়াতে পারি, এই ভরসায় যে যিনি তাকে খাওয়ান, তিনি আমাকেও খাওয়ান?"
+    ],
+    "lessonEn": "Never let fear of want make you see a child or any dependant as a burden; Allah provides for them and for you.",
+    "lessonBn": "অভাবের ভয়ে কোনো সন্তান বা নির্ভরশীল মানুষকে কখনো বোঝা ভাববেন না; আল্লাহই তাদের রিযক দেন, আপনাকেও।"
   }
 };
 

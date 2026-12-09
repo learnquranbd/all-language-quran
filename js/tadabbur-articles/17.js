@@ -1763,6 +1763,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Still Under the Same Decree",
+          "bn": "একই ফরমানের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Wa-la taqtulu awladakum khashyata imlaq: and do not kill your children for fear of want. At-Tabari begins by placing the sentence. He reads it back to the head of the passage, wa-qada rabbuka alla ta'budu illa iyyahu, your Lord has decreed that you worship none but Him (17:23), and says taqtulu stands in the accusative position because it is joined to alla ta'budu. On his reading the prohibition is grammatically part of the same decree that began with worship and kindness to parents. Ma'arif al-Qur'an counts it the sixth injunction in a run of instructions it describes as human rights.",
+            "bn": "ওয়া লা তাকতুলূ আওলাদাকুম খাশইয়াতা ইমলাক: অভাবের ভয়ে তোমরা তোমাদের সন্তানদের হত্যা করো না। তাবারী শুরুতেই বাক্যটির জায়গা ঠিক করে দেন। তিনি একে ফিরিয়ে নেন অনুচ্ছেদের শুরুর কথায়: ওয়া কাদা রাব্বুকা আল্লা তা'বুদূ ইল্লা ইয়্যাহু, তোমার রব ফয়সালা দিয়েছেন যে তোমরা তাঁকে ছাড়া আর কারও ইবাদত করবে না (১৭:২৩)। তাঁর ব্যাখ্যায় তাকতুলূ শব্দটি আল্লা তা'বুদূর সঙ্গে যুক্ত, তাই ব্যাকরণে তার অবস্থান নসব। অর্থাৎ ইবাদত আর বাবা-মায়ের প্রতি সদাচরণ দিয়ে যে ফরমান শুরু হয়েছিল, এই নিষেধও সেই একই ফরমানের অংশ। মাআরিফুল কুরআন একে গোনে মানুষের হক বিষয়ক নির্দেশমালার ষষ্ঠ নির্দেশ হিসেবে।"
+          },
+          {
+            "en": "The neighbours show the road that leads here. The passage has moved from parents (17:23 and 17:24) to the kin, the poor and the traveller (17:26), then to the hand that is neither chained to the neck nor stretched out all the way (17:29). Then 17:30 states that your Lord extends provision for whom He wills and restricts it. Al-Muyassar opens its explanation of this verse from exactly that point: since you know that provision is in Allah's hand, do not kill your children for fear of poverty. After it come 17:32, on zina, and 17:33, on taking a life.",
+            "bn": "আশপাশের আয়াতগুলো দেখায় পথটা কীভাবে এখানে এসে পৌঁছেছে। অনুচ্ছেদ শুরু হয়েছে বাবা-মা দিয়ে (১৭:২৩ ও ১৭:২৪), তারপর আত্মীয়, মিসকীন আর মুসাফির (১৭:২৬), তারপর সেই হাত, যা গলায় বাঁধাও নয়, পুরোপুরি মেলে দেওয়াও নয় (১৭:২৯)। এরপর ১৭:৩০ জানায়, আপনার রব যার জন্য ইচ্ছা রিযক বাড়িয়ে দেন, যার জন্য ইচ্ছা মেপে দেন। মুয়াসসার এ আয়াতের ব্যাখ্যা ঠিক সেখান থেকেই শুরু করে: যখন জানলেন রিযক আল্লাহর হাতে, তখন দারিদ্র্যের ভয়ে সন্তানদের হত্যা করবেন না। এর পরে আসে ১৭:৩২, যিনা নিয়ে, আর ১৭:৩৩, প্রাণ নেওয়া নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Girls Counted as a Burden",
+          "bn": "মেয়েকে যখন বোঝা ভাবা হতো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says Allah addressed this to the Arabs because they used to kill the females among their children, fearing for themselves the cost of providing for them. He supports it with two reports from Qatada. In the first, the people of the Jahiliyya killed their children for fear of want, so Allah admonished them and told them that their provision and their children's provision rest with Allah. In the second, through another chain, Qatada says only: they used to kill the girls. Al-Baghawi uses the specific verb: they would bury their daughters alive, ya'iduna banatihim, for fear of want.",
+            "bn": "তাবারী বলেন, আল্লাহ এ কথা আরবদের উদ্দেশে বলেছেন, কারণ তারা নিজেদের সন্তানদের মধ্যে মেয়েদের মেরে ফেলত। ভয় ছিল, তাদের পেছনে খরচ করতে গিয়ে নিজেরাই টানাটানিতে পড়বে। এর সমর্থনে তিনি কাতাদা থেকে দুটি বর্ণনা আনেন। প্রথমটিতে আছে, জাহিলিয়াতের লোকেরা অভাবের ভয়ে সন্তান হত্যা করত। তাই আল্লাহ তাদের উপদেশ দিলেন এবং জানিয়ে দিলেন, তাদের রিযক আর তাদের সন্তানদের রিযক আল্লাহরই দায়িত্বে। অন্য এক সনদে আসা দ্বিতীয়টিতে কাতাদা শুধু বলেন: তারা মেয়েদের মেরে ফেলত। বাগাভী নির্দিষ্ট ক্রিয়াটিই ব্যবহার করেন: অভাবের ভয়ে তারা মেয়েদের জীবন্ত কবর দিত, ইয়াইদূনা বানাতিহিম।"
+          },
+          {
+            "en": "Ibn Kathir adds a detail of law. The people of the Jahiliyya did not let daughters inherit, and a man might kill his daughter so that his dependants would not multiply. He sets the prohibition beside the inheritance command in which Allah enjoins parents concerning their children (4:11): the Lord who guarded the children's shares also forbade taking their lives. Ma'arif al-Qur'an describes the custom as some people killing their children, particularly daughters, at birth, fearing the expense of their upkeep, and calls it a cruel custom the verse came to correct. The verse itself says awlad, children, and names no sex.",
+            "bn": "ইবন কাসীর এর সঙ্গে আইনের একটি দিক যোগ করেন। জাহিলিয়াতের লোকেরা মেয়েদের মীরাস দিত না, আর কেউ কেউ নিজের মেয়েকেই মেরে ফেলত, যাতে পোষ্যের সংখ্যা না বাড়ে। তিনি এই নিষেধকে রাখেন মীরাসের সেই বিধানের পাশে, যেখানে আল্লাহ সন্তানদের ব্যাপারে বাবা-মাকে নির্দেশ দেন (৪:১১)। যে রব সন্তানদের অংশের হেফাজত করেছেন, তিনিই তাদের প্রাণ কেড়ে নেওয়া নিষেধ করেছেন। মাআরিফুল কুরআনের বর্ণনায়, কিছু লোক ভরণপোষণের খরচের ভয়ে জন্মের সময়েই সন্তানদের, বিশেষ করে মেয়েদের, মেরে ফেলত। একে সে বলে এক নিষ্ঠুর প্রথা, যা শোধরাতেই আয়াতটি এসেছে। তবে আয়াত নিজে বলে আওলাদ, সন্তান। ছেলে বা মেয়ে, কারও নাম আলাদা করে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Left but Smooth Stone",
+          "bn": "হাতে শুধু মসৃণ পাথর"
+        },
+        "p": [
+          {
+            "en": "Imlaq is poverty. At-Tabari glosses khashyata imlaq as fear of scarcity and poverty, and brings the early glosses: Ibn 'Abbas, poverty; Mujahid, want and poverty; Qatada, fear of want. Al-Qurtubi defines it as poverty and owning nothing, then opens the picture inside the word. Amlaqa al-rajul, he explains, means nothing was left to the man but the malaqat, the great smooth stones, and he cites a poet of Hudhayl who uses malaqat for such rocks. From the lexicographer Shamir he adds that the verb works both ways: a man amlaqa when he became poor, and time amlaqa what was in his hand.",
+            "bn": "ইমলাক মানে দারিদ্র্য। তাবারী খাশইয়াতা ইমলাকের অর্থ করেন অভাব আর দারিদ্র্যের ভয়, তারপর আগের যুগের ব্যাখ্যাগুলো আনেন। ইবন আব্বাস (রাঃ) বলেছেন দারিদ্র্য, মুজাহিদ বলেছেন অভাব ও দারিদ্র্য, কাতাদা বলেছেন অভাবের আশঙ্কা। কুরতুবী সংজ্ঞা দেন: দারিদ্র্য, নিজের বলে কিছু না থাকা। তারপর শব্দের ভেতরের ছবিটা খুলে দেখান। আমলাকার রাজুল মানে লোকটির কাছে মালাকাত ছাড়া কিছুই রইল না, আর মালাকাত হলো বড় বড় মসৃণ পাথর। এ অর্থে তিনি হুযাইল গোত্রের এক কবির পঙক্তি উদ্ধৃত করেন। ভাষাবিদ শামির থেকে আরও জানান, ক্রিয়াটি দুভাবেই চলে: মানুষ আমলাকা করল মানে সে গরিব হয়ে গেল, আর সময় আমলাকা করল মানে তার হাতে যা ছিল তা কেড়ে নিল।"
+          },
+          {
+            "en": "The picture fits the fear the verse names. On Ibn Kathir's reading, taken up next, the fear is of poverty still to come: the parent in view is not starving at this moment but looking ahead at a field of bare rock. The verse does not mock the fear or call poverty unreal. It moves the question of provision from the parent's hands to Allah's, and it does so in the very next phrase, before the verdict on the deed. The worry is answered first; only then is the act condemned. That order leaves the frightened parent no excuse and no reason to despair.",
+            "bn": "আয়াত যে ভয়ের নাম নিয়েছে, ছবিটা তার সঙ্গে মিলে যায়। ইবন কাসীরের ব্যাখ্যায়, যা পরে আসছে, এ ভয় সামনের দারিদ্র্যের। যে বাবা-মায়ের কথা হচ্ছে, তারা এই মুহূর্তে না খেয়ে নেই। তারা সামনে তাকিয়ে দেখছে ন্যাড়া পাথরের মাঠ। আয়াত এই ভয়কে ঠাট্টা করে না, দারিদ্র্যকে অবাস্তবও বলে না। বরং রিযকের প্রশ্নটা বাবা-মায়ের হাত থেকে সরিয়ে আল্লাহর হাতে রাখে, আর তা করে ঠিক পরের বাক্যাংশেই, কাজটির রায় দেওয়ার আগে। আগে দুশ্চিন্তার জবাব, তারপর কাজের নিন্দা। এই ক্রমের ফলে ভীত বাবা-মায়ের হাতে কোনো অজুহাতও থাকে না, হতাশ হওয়ার কারণও থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Bread Named Before Yours",
+          "bn": "আপনার আগে তাদের রিযক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains khashyata imlaq as fear that you will become poor later on, and draws the consequence: that is why the verse puts the children's provision first, nahnu narzuquhum wa iyyakum, We provide for them and for you. In al-An'am the wording is min imlaq, which he glosses simply as from poverty, and there the order turns: nahnu narzuqukum wa iyyahum, We provide for you and for them (6:151). Set side by side, his reading gives two situations. Where the want is only feared, the child's share is promised first; where the phrase is from poverty, the parent's own bread comes first.",
+            "bn": "ইবন কাসীর খাশইয়াতা ইমলাকের ব্যাখ্যা করেন এভাবে: ভবিষ্যতে গরিব হয়ে পড়ার ভয়। তারপর এর ফল টানেন: এ কারণেই আয়াত সন্তানদের রিযকের কথা আগে এনেছে, নাহনু নারযুকুহুম ওয়া ইয়্যাকুম, আমিই তাদের রিযক দিই, তোমাদেরও। সূরা আনআমে শব্দটি মিন ইমলাক, তিনি এর অর্থ করেন সরাসরি দারিদ্র্যের কারণে। সেখানে ক্রমও উল্টে গেছে: নাহনু নারযুকুকুম ওয়া ইয়্যাহুম, আমিই তোমাদের রিযক দিই, তাদেরও (৬:১৫১)। দুটো পাশাপাশি রাখলে তাঁর ব্যাখ্যায় দুই অবস্থা দাঁড়ায়। যেখানে অভাব কেবল আশঙ্কা, সেখানে সন্তানের ভাগের প্রতিশ্রুতি আগে। যেখানে কথা দারিদ্র্যের কারণে, সেখানে বাবা-মায়ের নিজের রুটির কথা আগে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads a further hint in the order: Allah indicates that He gives to the children first, then to the parents, and that when He sees a servant supporting his family or helping the weak, He gives him in proportion. It cites a hadith of this meaning without naming a collection. Al-Bukhari (2896) records one close in sense, not attached to this verse, reported by Mus'ab bin Sa'd. Once Sa`d (bin Abi Waqqas) thought that he was superior to those who were below him in rank. On that the Prophet (ﷺ) said, \"You gain no victory or livelihood except through (the blessings and invocations of) the poor amongst you.\"",
+            "bn": "মাআরিফুল কুরআন এই ক্রমে আরেকটি ইঙ্গিত দেখে। আল্লাহ বুঝিয়ে দিয়েছেন, তিনি আগে সন্তানদের দেন, তারপর বাবা-মাকে। আর কোনো বান্দাকে পরিবার চালাতে বা দুর্বলদের সাহায্য করতে দেখলে তিনি সেই অনুপাতে তাকে দেন। মাআরিফ এ অর্থের একটি হাদীস আনে, তবে কোনো গ্রন্থের নাম বলে না। বুখারী (২৮৯৬) কাছাকাছি অর্থের একটি বর্ণনা রেখেছেন, যা এ আয়াতের সঙ্গে যুক্ত নয়। মুসআব ইবন সা'দ জানান, সা'দ ইবন আবী ওয়াক্কাস (রাঃ) একবার মনে করলেন, তাঁর চেয়ে নিচু অবস্থানের লোকদের উপর তাঁর শ্রেষ্ঠত্ব আছে। তখন নবী ﷺ বললেন: \"তোমাদের দুর্বলদের কারণেই কি তোমরা সাহায্য আর রিযক পাও না?\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kinder Than the Child's Father",
+          "bn": "বাবার চেয়েও বেশি দয়ালু"
+        },
+        "p": [
+          {
+            "en": "Two commentators open the verse with the same observation. Ibn Kathir: this noble verse shows that Allah is more merciful to His servants than a father to his child, since He forbids killing children just as He gave instructions about children in inheritance. As-Sa'di: this is of His mercy to His servants, for He is more merciful to them than their parents; He forbade parents to kill their children for fear of poverty and took on the provision of all of them. Al-Muyassar puts the same guarantee in plain words: He provides for the children as He provides for the fathers.",
+            "bn": "দুজন তাফসীরকার আয়াতটি একই পর্যবেক্ষণ দিয়ে শুরু করেন। ইবন কাসীর বলেন, এই মহান আয়াত প্রমাণ করে, বাবা নিজের সন্তানের প্রতি যতটা দয়ালু, আল্লাহ তাঁর বান্দাদের প্রতি তার চেয়েও বেশি দয়ালু। কারণ মীরাসে তিনি যেমন সন্তানদের ব্যাপারে নির্দেশ দিয়েছেন, তেমনি সন্তান হত্যাও নিষেধ করেছেন। সা'দী বলেন, এ তাঁর বান্দাদের প্রতি রহমত, কারণ তিনি তাদের প্রতি তাদের বাবা-মায়ের চেয়েও বেশি দয়ালু। দারিদ্র্যের ভয়ে সন্তান হত্যা করতে তিনি বাবা-মাকে নিষেধ করেছেন এবং সবার রিযকের দায়িত্ব নিজে নিয়েছেন। মুয়াসসার একই নিশ্চয়তা সহজ ভাষায় বলে: তিনি সন্তানদের রিযক দেন, যেমন বাবাদের দেন।"
+          },
+          {
+            "en": "The thought turns the usual picture around. We think of the parent as the child's protector, and most parents are. In the case the verse addresses, the parent has become the danger, and the newborn has no voice in the household's reckoning. So Allah speaks for the child who cannot. In the report at-Tabari relays from Qatada, Allah admonished them, wa'azahum, and told them that their provision and their children's rest with Him. The verse is addressed to the adults, but its mercy is aimed at the smallest person in the house.",
+            "bn": "এ চিন্তা চেনা ছবিটাকে উল্টে দেয়। আমরা বাবা-মাকে সন্তানের রক্ষক ভাবি, আর বেশির ভাগ বাবা-মা তা-ই। কিন্তু আয়াত যে অবস্থার কথা বলছে, সেখানে বাবা-মা নিজেই বিপদ হয়ে দাঁড়িয়েছে। সংসারের হিসাব-নিকাশে নবজাতকের কোনো কথা বলার সুযোগ নেই। তাই যে কথা বলতে পারে না, আল্লাহ তার হয়ে কথা বলেন। কাতাদার যে বর্ণনা তাবারী এনেছেন, তাতে আছে, আল্লাহ তাদের উপদেশ দিলেন, ওয়াআজাহুম, এবং জানালেন, তাদের রিযক আর তাদের সন্তানদের রিযক তাঁরই দায়িত্বে। আয়াতের সম্বোধন বড়দের প্রতি, কিন্তু এর রহমতের লক্ষ্য ঘরের সবচেয়ে ছোট মানুষটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sin Chosen, Not a Slip",
+          "bn": "ভুল নয়, জেনেশুনে গুনাহ"
+        },
+        "p": [
+          {
+            "en": "The verse closes inna qatlahum kana khit'an kabira, and the readers differed over the key word. Al-Qurtubi calls khit'an, with kasra and a silent ta, the reading of the majority, and at-Tabari prefers it because the authoritative readers agree on it and the rest are isolated. Ibn 'Amir and Abu Ja'far read khata'an, as al-Qurtubi and al-Baghawi both report. For Ibn Kathir of Mecca, the reader rather than the commentator, both give a lengthened form, khita'an; an-Nahhas knew no sense for it and Abu Hatim judged it an error, while Abu 'Ali defended it. Al-Baghawi's summary: all carry one meaning, a great sin.",
+            "bn": "আয়াত শেষ হয় ইন্না কাতলাহুম কানা খিত'আন কাবীরা দিয়ে, আর মূল শব্দটির উচ্চারণে কারীদের মধ্যে মতভেদ আছে। কুরতুবী বলেন, খা-তে যের আর তা সাকিন দিয়ে খিত'আন অধিকাংশ কারীর কিরাআত। তাবারীও এটিকেই অগ্রাধিকার দেন, কারণ প্রামাণ্য কারীরা এতে একমত, বাকিগুলো বিচ্ছিন্ন। কুরতুবী ও বাগাভী দুজনেই জানান, ইবন আমির ও আবু জাফর পড়েছেন খাতাআন। মক্কার ইবন কাসীরের জন্য, যিনি কারী, তাফসীরকার নন, দুজনেই দীর্ঘ রূপ খিতাআন উল্লেখ করেন। নাহহাস এর কোনো অর্থ খুঁজে পাননি, আবু হাতিম একে ভুল বলেছেন, আর আবু আলী এর পক্ষে যুক্তি দিয়েছেন। বাগাভীর সারকথা: সবগুলোর অর্থ একটিই, বড় গুনাহ।"
+          },
+          {
+            "en": "At-Tabari then fixes the sense. Read as khit'an, the word can come from khati'a, to sin, and he reports that the Arabs say khati'tu when a man sins on purpose and akhta'tu when a wrong befalls him without intent. His conclusion: the meaning is ithm and khati'a, sin, not an error in the act, because they killed them deliberately and not by mistake, and it was for that deliberateness that their Lord reproached them. He gives Mujahid and Ibn 'Abbas glossing the word as khati'a. Al-Qurtubi relays the same distinction from al-Azhari: khati'a when the wrong is intended, akhta'a when it is not.",
+            "bn": "এরপর তাবারী অর্থটা স্থির করেন। খিত'আন পড়লে শব্দটি আসতে পারে খাতিআ থেকে, যার মানে গুনাহ করা। তিনি আরবদের থেকে বর্ণনা করেন, কেউ জেনেশুনে গুনাহ করলে তারা বলে খাতি'তু, আর অনিচ্ছায় কোনো অন্যায় ঘটে গেলে বলে আখতা'তু। তাঁর সিদ্ধান্ত: এখানে অর্থ ইসম ও খাতীআ, অর্থাৎ গুনাহ, কাজের মধ্যে ঘটে যাওয়া ভুল নয়। কারণ তারা ভুল করে নয়, জেনেশুনেই সন্তানদের হত্যা করত, আর তাদের রব সেই ইচ্ছাকৃত কাজের জন্যই তাদের তিরস্কার করেছেন। মুজাহিদ ও ইবন আব্বাস (রাঃ) থেকেও তিনি আনেন, শব্দটির অর্থ খাতীআ। কুরতুবী আযহারী থেকে একই পার্থক্য তুলে ধরেন: অন্যায় ইচ্ছাকৃত হলে খাতিআ, অনিচ্ছাকৃত হলে আখতাআ।"
+          },
+          {
+            "en": "Then kabir, great. As-Sa'di explains it as among the gravest of the major sins and gives three reasons: the mercy that has gone out of the heart, the great undutifulness, and the boldness to kill children who had committed no sin and no disobedience. Each reason looks at the killer as much as the killed. A heart that can do this has already lost something before the child is lost. The word the verse chooses leaves no room for the plea that it simply happened; the fear may have been real, but the hand was not forced.",
+            "bn": "তারপর কাবীর, বড়। সা'দী একে বলেন কবীরা গুনাহগুলোর মধ্যে সবচেয়ে গুরুতরগুলোর একটি, আর কারণ দেখান তিনটি। অন্তর থেকে রহমত উঠে যাওয়া, আপনজনের হক চরমভাবে নষ্ট করা, আর এমন শিশুদের হত্যার দুঃসাহস, যারা কোনো গুনাহ বা নাফরমানি করেনি। প্রতিটি কারণ যতটা নিহতের দিকে তাকায়, ততটাই হত্যাকারীর দিকেও। যে অন্তর এ কাজ পারে, শিশুটি হারানোর আগেই সে নিজের ভেতরের কিছু একটা হারিয়ে ফেলেছে। আয়াত যে শব্দ বেছে নিয়েছে, তাতে 'এমনিই ঘটে গেছে' বলার সুযোগ থাকে না। ভয় হয়তো সত্যিই ছিল, কিন্তু হাতকে কেউ বাধ্য করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Second Only to Shirk",
+          "bn": "শিরকের ঠিক পরেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir cites a hadith he says is in the two Sahihs. Al-Bukhari's wording (4477) reads as follows. Narrated `Abdullah: I asked the Prophet, \"What is the greatest sin in the Sight of Allah?\" He said, \"That you set up a rival unto Allah though He Alone created you.\" I said, \"That is indeed a great sin.\" Then asked, \"What is next?\" He said, \"To kill your son lest he should share your food with you.\" I asked, \"What is next?\" He said, \"To commit illegal sexual intercourse with the wife of your neighbor.\" It is in Sahih al-Bukhari, and Muslim records it as well (86).",
+            "bn": "ইবন কাসীর একটি হাদীস আনেন এবং বলেন, তা দুই সহীহ গ্রন্থে আছে। বুখারীর (৪৪৭৭) ভাষ্যে আবদুল্লাহ ইবন মাসঊদ (রাঃ) বলেন: \"আমি নবী ﷺ-কে জিজ্ঞেস করলাম, আল্লাহর কাছে সবচেয়ে বড় গুনাহ কোনটি? তিনি বললেন, আল্লাহর সমকক্ষ দাঁড় করানো, অথচ তিনিই তোমাকে সৃষ্টি করেছেন। আমি বললাম, এ তো সত্যিই বড় গুনাহ। তারপর কোনটি? তিনি বললেন, তোমার সঙ্গে খাবে এই ভয়ে নিজের সন্তানকে হত্যা করা। আমি জিজ্ঞেস করলাম, তারপর কোনটি? তিনি বললেন, প্রতিবেশীর স্ত্রীর সঙ্গে ব্যভিচার করা।\" (আমাদের অনুবাদ) হাদীসটি সহীহ বুখারীতে আছে, মুসলিমও (৮৬) এটি বর্ণনা করেছেন।"
+          },
+          {
+            "en": "The second answer carries the verse's own motive. The Arabic is an taqtula waladaka takhafu an yat'ama ma'aka: that you kill your child, afraid he will eat with you. It is the same fear of want, put into one plain image of a shared plate. Walad means a child of either sex; the English rendering above says son. The report is not given as the occasion of this verse, and in one of Muslim's chains it ends by saying that Allah revealed 25:68 in confirmation. What it adds here is rank: the deed comes directly after setting up a rival to Allah.",
+            "bn": "দ্বিতীয় উত্তরটিতে আয়াতের নিজের কারণটাই আছে। আরবি পাঠ: আন তাকতুলা ওয়ালাদাকা তাখাফু আন ইয়াত'আমা মা'আক, অর্থাৎ সন্তান তোমার সঙ্গে খাবে, এই ভয়ে তাকে হত্যা করা। অভাবের সেই একই ভয়, একসঙ্গে খাওয়ার থালার এক সহজ ছবিতে বলা। ওয়ালাদ শব্দে ছেলে-মেয়ে দুই-ই বোঝায়। হাদীসটি এ আয়াতের শানে নুযূল হিসেবে আসেনি। মুসলিমের এক সনদে বরং এর শেষে আছে, আল্লাহ এর সত্যায়নে ২৫:৬৮ নাযিল করেছেন। এখানে হাদীসটি যা যোগ করে তা হলো স্থান: আল্লাহর সঙ্গে সমকক্ষ দাঁড় করানোর ঠিক পরেই এ কাজের জায়গা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mouths Counted Against Pay",
+          "bn": "বেতনের সঙ্গে মুখ গোনা"
+        },
+        "p": [
+          {
+            "en": "A word on what the verse is and is not. It describes, as the commentators report it, a custom of the Jahiliyya in which some fathers killed their children, chiefly daughters, for fear of want. The verse names that past practice and forbids it; it licenses nothing against any living person or community, and gives no ground for scorn of any people, past or present. Nor is it a word against women. The girls the commentators name are the ones the verse defends, and the Lord who forbade their killing is the One who gave daughters their share in inheritance.",
+            "bn": "আয়াতটি কী বলে আর কী বলে না, সে বিষয়ে একটি কথা। তাফসীরকারদের বর্ণনা অনুযায়ী এটি জাহিলিয়াতের এক প্রথার কথা বলে। তখন কিছু বাবা অভাবের ভয়ে সন্তানদের, বিশেষ করে মেয়েদের, মেরে ফেলত। আয়াত সেই অতীত প্রথার নাম নিয়ে তা নিষেধ করেছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। অতীত বা বর্তমানের কোনো জাতিকে তুচ্ছ করারও ভিত্তি দেয় না। নারীদের বিরুদ্ধেও এ আয়াতে কিছু নেই। তাফসীরকারেরা যে মেয়েদের কথা বলেছেন, আয়াত তাদেরই রক্ষা করছে। আর যে রব তাদের হত্যা নিষেধ করেছেন, তিনিই মীরাসে মেয়েদের অংশ নির্ধারণ করেছেন।"
+          },
+          {
+            "en": "The fear itself has not left the world. Few readers will ever stand where those fathers stood, but the same arithmetic still creeps into how a household counts its mouths: a dependant seen only as a cost, a relative's need weighed only against one's own pay, a newborn greeted with a sum before a prayer. The verse answers that arithmetic in three Arabic words, We provide for them and for you, before it says anything about sin. The ring of commands closes at 17:39, which calls them part of the wisdom your Lord revealed. Here the wisdom begins with trust.",
+            "bn": "ভয়টা কিন্তু দুনিয়া থেকে চলে যায়নি। সেই বাবাদের জায়গায় পাঠকদের খুব কমজনকেই কখনো দাঁড়াতে হবে। তবু সেই একই অঙ্ক চুপিসারে ঢুকে পড়ে সংসারের মুখ গোনার হিসাবে। নির্ভরশীল কাউকে শুধু খরচ হিসেবে দেখা হয়। আত্মীয়ের প্রয়োজন মাপা হয় কেবল নিজের বেতনের সঙ্গে। নবজাতককে দোয়ার আগে স্বাগত জানায় একটা হিসাব। গুনাহের কথা বলার আগেই আয়াত তিনটি আরবি শব্দে সেই অঙ্কের জবাব দেয়: আমিই তাদের রিযক দিই, তোমাদেরও। নির্দেশমালার এই বৃত্ত শেষ হয় ১৭:৩৯-এ, যেখানে এগুলোকে বলা হয়েছে আপনার রবের ওহী করা হিকমতের অংশ। এখানে সেই হিকমতের শুরু তাওয়াক্কুল দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "17:33": {
     "sections": [
       {
