@@ -52269,6 +52269,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weakness is not abandonment. Allah's care can reach a servant at his barest, weakest point, before his strength returns, so turn to Him from there and look for the help already on its way.",
     "lessonBn": "দুর্বলতা মানে পরিত্যক্ত হওয়া নয়। শক্তি ফিরে আসার আগেই, সবচেয়ে অসহায় আর নিঃস্ব অবস্থাতেই আল্লাহর যত্ন বান্দার কাছে পৌঁছাতে পারে। তাই সেখান থেকেই তাঁর দিকে ফিরুন, আর যে সাহায্য আগেই রওনা হয়েছে তা খুঁজে দেখুন।"
+  },
+  "37:95": {
+    "reflectionEn": "The whole town has come running, angry over its broken gods, and one man answers with four words: do you worship what you carve? He brings no evidence from outside. Everyone standing there already knew whose hands had shaped those figures and whose tools had cut them, because the hands and the tools were their own. The next verse finishes the thought: Allah created them and what they make. A carved thing cannot rise above its carver, and the carver is himself made. The question still travels. What have I shaped with my own effort, a plan, a name, a way of living, and then begun to serve as though it held me up, rather than I it?",
+    "reflectionBn": "দেবতা ভাঙার খবরে গোটা জনপদ রেগে ছুটে এসেছে। একজন মানুষ জবাব দিলেন মাত্র চারটি শব্দে: তোমরা কি তারই ইবাদত কর, যা নিজেরা খোদাই কর? বাইরে থেকে কোনো প্রমাণ তিনি আনেননি। সেখানে যারা দাঁড়িয়ে, তারা সবাই জানত মূর্তিগুলো কার হাতে গড়া, কার যন্ত্রে কাটা। হাতও তাদের, যন্ত্রও তাদের। পরের আয়াত কথাটা শেষ করে: আল্লাহই তাদের সৃষ্টি করেছেন, আর তারা যা বানায় তাও। খোদাই করা জিনিস খোদাইকারীর ওপরে উঠতে পারে না, আর খোদাইকারী নিজেও সৃষ্ট। প্রশ্নটা আজও পুরোনো হয়নি। নিজের চেষ্টায় আমি কী গড়েছি? কোনো পরিকল্পনা, কোনো সুনাম, জীবনের কোনো ধারা? আর তারপর কি তারই সেবায় লেগে গেছি, যেন সে-ই আমাকে ধরে রেখেছে, আমি তাকে নয়?",
+    "pointsEn": [
+      "What have I built with my own effort that I now defend, fear for or obey as though it had built me?",
+      "When I admire something I made, do I also remember who made the hands that made it?",
+      "When someone needs correcting, do I begin from what they already know to be true, or from charges they will only resist?",
+      "Facing anger from many people at once, can I stay steady enough to ask a clear question instead of answering heat with heat?",
+      "Which of my hopes rest on something whose making I watched from beginning to end?"
+    ],
+    "pointsBn": [
+      "নিজের চেষ্টায় গড়া কোন জিনিসকে আমি এখন এমনভাবে আগলাই, তার জন্য ভয় পাই বা তার কথামতো চলি, যেন সে-ই আমাকে গড়েছে?",
+      "নিজের বানানো কিছু দেখে মুগ্ধ হলে আমি কি এটাও মনে রাখি, যে হাত দিয়ে বানিয়েছি, সেই হাত কে বানিয়েছেন?",
+      "কাউকে শোধরাতে হলে আমি কি শুরু করি এমন কথা দিয়ে যা সে নিজেই সত্য বলে জানে, নাকি এমন অভিযোগ দিয়ে যা সে কেবল ঠেকাতেই চাইবে?",
+      "অনেক মানুষ একসঙ্গে রেগে এলে আমি কি স্থির থেকে একটা পরিষ্কার প্রশ্ন করতে পারি, নাকি রাগের জবাব রাগ দিয়েই দিই?",
+      "আমার কোন আশাগুলো এমন জিনিসের ওপর দাঁড়িয়ে, যার তৈরি হওয়াটা আমি শুরু থেকে শেষ পর্যন্ত নিজের চোখে দেখেছি?"
+    ],
+    "lessonEn": "What your own hands have shaped cannot deserve your worship. Keep your devotion for the One who made you and everything you make.",
+    "lessonBn": "নিজের হাতে গড়া কোনো কিছুই আপনার ইবাদতের যোগ্য হতে পারে না। আপনার ইবাদত শুধু তাঁরই জন্য রাখুন, যিনি আপনাকে সৃষ্টি করেছেন, আর আপনি যা কিছু বানান তাও।"
   }
 };
 

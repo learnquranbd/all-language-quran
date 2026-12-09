@@ -6451,6 +6451,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:95": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Against a Crowd",
+          "bn": "জনতার সামনে চারটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The preceding verse ends with a whole town hurrying towards Ibrahim (AS) (37:94). This verse is his reply, and in Arabic it is four words: qala a-ta'buduna ma tanhitun, he said: do you worship what you carve? Ibn Kathir remarks that the story is told briefly here and at length in Surat al-Anbiya, and this article keeps to what these verses themselves say. Between the crowd's arrival and his question, the surah gives the people no words of their own. It moves from their running straight to his reply.",
+            "bn": "আগের আয়াত শেষ হয় এই দৃশ্যে: গোটা জনপদ ছুটে আসছে ইবরাহীম (আঃ)-এর দিকে (৩৭:৯৪)। এ আয়াত তাঁর জবাব, আর আরবিতে তা মাত্র চারটি শব্দ: কালা আতা‘বুদূনা মা তানহিতূন। তিনি বললেন, তোমরা কি তারই ইবাদত কর, যা তোমরা খোদাই কর? ইবন কাসীর মন্তব্য করেন, কাহিনিটি এখানে সংক্ষেপে এসেছে, আর সূরা আল-আম্বিয়ায় বিস্তারিতভাবে। এই লেখা তাই থাকবে এই আয়াতগুলোর নিজের কথার মধ্যে। জনতার আগমন আর তাঁর প্রশ্নের মাঝখানে সূরাটি লোকদের মুখে কোনো কথা দেয়নি। তাদের দৌড় থেকে সোজা চলে গেছে তাঁর জবাবে।"
+          },
+          {
+            "en": "The Muyassar describes the manner of the reply in a short phrase: Ibrahim (AS) met them bi-thabat, with steadiness. The word suits the scene the verses build. Many people arrive at speed; a single man stays where he is and speaks. The verse records no raised voice and no retreat, only the verb qala, he said, followed by his question. Steadiness here is not stubbornness. It is the composure of someone who has already thought the matter through, and who knows that the question he is about to ask has no good answer.",
+            "bn": "জবাবের ধরনটা মুয়াসসার বলে দেয় ছোট্ট এক কথায়: ইবরাহীম (আঃ) তাদের মুখোমুখি হয়েছিলেন বিসাবাত, অর্থাৎ অবিচল থেকে। আয়াতগুলো যে দৃশ্য গড়ে তোলে, তার সঙ্গে শব্দটা খুব মানায়। অনেক লোক তাড়াহুড়া করে আসছে। আর একজন মানুষ নিজের জায়গায় দাঁড়িয়ে কথা বলছেন। আয়াতে চড়া গলার কথা নেই, পিছু হটারও কথা নেই। আছে শুধু কালা, তিনি বললেন, আর তারপর তাঁর প্রশ্ন। এই অবিচলতা জেদ নয়। এ সেই মানুষের স্থিরতা, যিনি ব্যাপারটা আগেই ভেবে রেখেছেন, আর জানেন, যে প্রশ্ন তিনি করতে যাচ্ছেন, তার কোনো ভালো জবাব নেই।"
+          },
+          {
+            "en": "The question also closes a circle that the passage opened. Ibrahim's (AS) first words to his father and his people in this surah were: what do you worship? (37:85). Ten verses later the same verb returns, ta'buduna, and this time the question carries its own answer inside it: what you carve. The surah records no reply from them to the first question. The scene in between, their departure, the broken figures and the rush, has made the answer plain enough for him to name it himself.",
+            "bn": "প্রশ্নটা একটা বৃত্তও পূর্ণ করে, যা এই অংশের শুরুতে খোলা হয়েছিল। এ সূরায় পিতা আর নিজ জাতির উদ্দেশে ইবরাহীম (আঃ)-এর প্রথম কথা ছিল: তোমরা কিসের ইবাদত কর? (৩৭:৮৫)। দশটি আয়াত পরে একই ক্রিয়া ফিরে আসে, তা‘বুদূনা, আর এবার প্রশ্নের ভেতরেই উত্তরটা বসানো: যা তোমরা খোদাই কর। প্রথম প্রশ্নের কোনো জবাব তাদের মুখে এ সূরা উল্লেখ করেনি। মাঝখানের দৃশ্য, তাদের চলে যাওয়া, ভাঙা মূর্তি আর ছুটে আসা জনতা, উত্তরটা এতটাই স্পষ্ট করে দিয়েছে যে তিনি নিজেই তার নাম বলে দিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question Left Unwritten",
+          "bn": "যে প্রশ্ন লেখা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads a gap in the wording. There is an ellipsis here, he says, fihi hadhf: the people said, who has done this to our gods? and he answered them muhtajjan, making his case. The words he supplies match, word for word, the people's question in Surat al-Anbiya (21:59), though here the surah leaves them unspoken. On al-Qurtubi's reading, then, the verse opens in the middle of an exchange and keeps only the half of it that carries an argument. The accusation is implied; the reply is recorded.",
+            "bn": "কুরতুবী শব্দবিন্যাসে একটা ফাঁক দেখতে পান। তাঁর ভাষায়, ফীহি হাযফ, এখানে কিছু কথা উহ্য আছে। লোকেরা বলেছিল, আমাদের দেবতাদের সঙ্গে এ কাজ কে করেছে? আর তিনি তাদের জবাব দিয়েছিলেন মুহতাজ্জান, অর্থাৎ যুক্তি দাঁড় করিয়ে। কুরতুবী যে কথাগুলো পূরণ করেন, সূরা আল-আম্বিয়ায় লোকদের প্রশ্নের সঙ্গে তা হুবহু মিলে যায় (২১:৫৯)। এখানে অবশ্য সূরাটি সে কথা উচ্চারণ করেনি। কুরতুবীর পড়া অনুযায়ী আয়াত তাহলে শুরু হয় এক কথোপকথনের মাঝখান থেকে, আর তার যে অর্ধেকে যুক্তি আছে, শুধু সেটুকুই রাখে। অভিযোগটা বুঝে নিতে হয়, লেখা থাকে কেবল জবাব।"
+          },
+          {
+            "en": "Al-Baghawi frames the reply the same way. Ibrahim (AS), he writes, said this to them 'ala wajh al-hijaj, by way of argument; his word and al-Qurtubi's share the root h-j-j, from which hujja, a proof, also comes. Ibn Kathir, whose account of the people's approach is discussed under 37:94, names the reproach in it: he set about rebuking and faulting them, ta'nibihim wa 'aybihim. Argument and reproach sit together in the question without strain. It is an argument because it rests on a fact no one present could deny, and a reproach because that fact was their own conduct.",
+            "bn": "বাগাভীও জবাবটাকে দেখেন একইভাবে। তিনি লেখেন, ইবরাহীম (আঃ) তাদের এ কথা বলেছিলেন আলা ওয়াজহিল হিজাজ, অর্থাৎ যুক্তিতর্কের পথ ধরে। বাগাভীর শব্দ আর কুরতুবীর শব্দ একই ধাতু থেকে, হ-জ-জ, যেখান থেকে এসেছে হুজ্জাহ, মানে প্রমাণ। লোকদের এগিয়ে আসার যে বিবরণ ইবন কাসীর দেন, তার আলোচনা হয়েছে ৩৭:৯৪ আয়াতে। এখানে তিনি প্রশ্নটার ভেতরের ভর্ৎসনাটাও দেখান: তা'নীবিহিম ওয়া আইবিহিম, তিনি তাদের ভর্ৎসনা করতে আর দোষ ধরিয়ে দিতে লাগলেন। যুক্তি আর ভর্ৎসনা প্রশ্নটার মধ্যে পাশাপাশি থাকে, কোনো টানাপোড়েন ছাড়াই। এটা যুক্তি, কারণ এর ভিত্তি এমন এক সত্য, যা উপস্থিত কেউ অস্বীকার করতে পারত না। আবার ভর্ৎসনাও, কারণ সেই সত্য ছিল তাদের নিজেদেরই আচরণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Gloss Adds Hands",
+          "bn": "প্রতিটি ব্যাখ্যায় হাতের কথা"
+        },
+        "p": [
+          {
+            "en": "The verse does not say with your hands. All six Arabic commentaries consulted here say it. At-Tabari: do you worship, O people, what you carve with your hands, of idols? Al-Qurtubi: idols that you carve with your hands. Al-Baghawi: what you carve with your hands. Ibn Kathir: idols that you yourselves carve and make with your hands. As-Sa'di: you carve it with your hands and make it. The Muyassar: idols you carve and fashion with your hands. Six commentaries, six different sentences, and the same word, bi-aydikum, in each.",
+            "bn": "আয়াতে ‘নিজের হাতে’ কথাটা নেই। অথচ এখানে দেখা ছয়টি আরবি তাফসীরের প্রত্যেকটিতে তা আছে। তাবারী: হে লোকেরা, মূর্তিগুলোর মধ্যে যা তোমরা নিজের হাতে খোদাই কর, তারই কি ইবাদত কর? কুরতুবী: যে মূর্তি তোমরা নিজের হাতে খোদাই কর। বাগাভী: যা তোমরা নিজের হাতে খোদাই কর। ইবন কাসীর: যে মূর্তি তোমরা নিজেরাই খোদাই কর, নিজের হাতে বানাও। সা'দী: তোমরা নিজের হাতে তা খোদাই কর, বানাও। মুয়াসসার: যে মূর্তি তোমরা খোদাই কর, নিজের হাতে তৈরি কর। ছয়টি তাফসীর, ছয়টি আলাদা বাক্য, অথচ প্রতিটিতে একই শব্দ: বিআইদীকুম, তোমাদের হাত দিয়ে।"
+          },
+          {
+            "en": "The addition is not decoration. Naht is work done by a hand holding a tool, and the commentators make that hand visible so that the contrast cannot be missed. Worship is meant to rise towards what stands above the worshipper; here it rises towards what the worshipper's own fingers shaped. At-Tabari also records, through his chain to Qatada, a one-word gloss on the verse's open what: al-asnam, the idols. This verse does not name the figures at all. It calls them only what you carve, and lets that description carry the argument.",
+            "bn": "এই সংযোজন অলংকার নয়। নাহত মানেই এমন কাজ, যা হাত করে যন্ত্র ধরে। তাফসীরকারেরা সেই হাতটাকে চোখের সামনে এনে দেন, যাতে বৈপরীত্যটা কারও চোখ এড়িয়ে না যায়। ইবাদত তো ওঠার কথা উপাসকের চেয়ে উঁচু কারও দিকে। অথচ এখানে তা উঠছে এমন জিনিসের দিকে, যা উপাসকের নিজের আঙুলে গড়া। তাবারী তাঁর সনদে কাতাদা থেকে আয়াতের খোলা ‘মা’ (যা) শব্দের এক শব্দের ব্যাখ্যাও এনেছেন: আল-আসনাম, মূর্তিগুলো। এ আয়াত মূর্তিগুলোর কোনো নামই নেয় না। শুধু বলে, যা তোমরা খোদাই কর, আর এই বর্ণনাকেই যুক্তির ভার বইতে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shavings and the Tool",
+          "bn": "চাঁছা টুকরো আর যন্ত্র"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops to define the verb. Naht, he writes, is najr and bary: hewing and paring, cutting a thing down to its shape. He gives its forms, nahatahu yanhituhu nahtan, with an i-vowel on the middle root letter in the present tense, meaning he pared it. Then he names two related words. Nuhata is the parings, what falls away when something is carved; minhat is that with which one carves, the tool. With those two words his entry holds the whole vocabulary of a workshop: the object, what is cut from it, and what cuts it.",
+            "bn": "কুরতুবী ক্রিয়াটির সংজ্ঞা দিতে একটু থামেন। তিনি লেখেন, নাহত মানে নাজর আর বারী: চেঁছে-কেটে কোনো জিনিসকে তার আকারে আনা। ক্রিয়ার রূপগুলোও তিনি দেন: নাহাতাহু ইয়ানহিতুহু নাহতান, বর্তমান কালে ধাতুর মাঝের অক্ষরে যের দিয়ে, যার অর্থ সে তা চেঁছেছে। তারপর তিনি সম্পর্কিত দুটি শব্দের কথা বলেন। নুহাতা হলো চাঁছা টুকরো, খোদাই করার সময় যা ঝরে পড়ে। আর মিনহাত হলো যা দিয়ে খোদাই করা হয়, মানে যন্ত্রটি। এই দুটি শব্দ যোগ হতেই তাঁর ব্যাখ্যায় একটা কারখানার পুরো শব্দভান্ডার এসে যায়: জিনিসটা, তা থেকে কেটে ফেলা অংশ, আর যা দিয়ে কাটা হয়।"
+          },
+          {
+            "en": "Read with those words in mind, the question becomes concrete. The figure the people came running to defend had once been a rough block. Pieces were cut from it and swept away, and a tool did the cutting and was then put back among the other tools. The idol and its parings came from the same material, and only the carver's choice decided which part would be bowed to and which part thrown out. The verse does not name the material, and none of the commentators consulted here names it either; translations that add stone in brackets supply it themselves.",
+            "bn": "এই শব্দগুলো মাথায় রেখে পড়লে প্রশ্নটা চোখের সামনে ভেসে ওঠে। লোকেরা যে মূর্তির পক্ষ নিয়ে ছুটে এসেছিল, একসময় তা ছিল এবড়োখেবড়ো একটা খণ্ড। তা থেকে টুকরো কেটে ঝাঁট দিয়ে ফেলে দেওয়া হয়েছে। যে যন্ত্রে কাটা হয়েছে, কাজ শেষে সেটা অন্য যন্ত্রগুলোর পাশে রেখে দেওয়া হয়েছে। মূর্তি আর তার চাঁছা টুকরো এসেছে একই উপাদান থেকে। কোন অংশের সামনে মাথা নত হবে আর কোন অংশ ফেলে দেওয়া হবে, তা ঠিক করেছে কেবল খোদাইকারীর ইচ্ছা। আয়াত উপাদানের নাম বলে না, এখানে দেখা কোনো তাফসীরও বলে না। যে অনুবাদ বন্ধনীতে ‘পাথর’ যোগ করে, সে নিজের পক্ষ থেকেই তা যোগ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carving Houses, Carving Gods",
+          "bn": "ঘর খোদাই, দেবতা খোদাই"
+        },
+        "p": [
+          {
+            "en": "The same verb appears three more times in the Qur'an, and each time the carvers are Thamud, the people of Salih (AS). Salih (AS) reminds them that they carve homes out of the mountains (7:74). They used to carve houses from the mountains, feeling secure (15:82). They carve homes out of the mountains with skill (26:149). In each case the verb stands in the same present-tense form as here, and in each it names a real skill, practised on hard rock. Nothing in the word itself carries blame. It is the name of a craft.",
+            "bn": "কুরআনে এই ক্রিয়া আরও তিনবার এসেছে, আর প্রতিবারই খোদাইকারী হলো সামূদ, সালিহ (আঃ)-এর জাতি। সালিহ (আঃ) তাদের মনে করিয়ে দেন, তারা পাহাড় কেটে ঘর বানায় (৭:৭৪)। তারা পাহাড় খোদাই করে ঘর বানাত, নিজেদের নিরাপদ ভেবে (১৫:৮২)। তারা দক্ষতার সঙ্গে পাহাড় কেটে ঘর বানায় (২৬:১৪৯)। প্রতিটি জায়গায় ক্রিয়াটি এখানকার মতোই বর্তমান কালের রূপে, আর প্রতিটি জায়গায় তা শক্ত পাথরে খাটানো এক সত্যিকারের দক্ষতার নাম। শব্দটার নিজের মধ্যে কোনো দোষ নেই। এটা একটা কারিগরির নাম।"
+          },
+          {
+            "en": "Set beside those verses, this one shows the same skill aimed elsewhere. In 15:82 the carvers of houses are described as feeling secure while they carved. Here the carvers of figures go further: they worship what they carved. Both passages show people leaning on the work of their own hands, and the second shows how far that leaning can go. The link is drawn here from the Qur'an's own wording; the commentators consulted on this verse do not make it. What the question targets is not the craft but the order between the maker and the thing made.",
+            "bn": "ওই আয়াতগুলোর পাশে রাখলে দেখা যায়, এখানে একই দক্ষতা অন্য দিকে চালিত। ১৫:৮২ আয়াতে ঘরের খোদাইকারীদের বর্ণনা এসেছে এভাবে: খোদাই করার সময় তারা নিজেদের নিরাপদ ভাবত। আর এখানে মূর্তির খোদাইকারীরা আরও এক ধাপ এগিয়ে যায়: নিজেদের খোদাই করা জিনিসেরই ইবাদত করে। দুই জায়গাতেই মানুষ ভর দিচ্ছে নিজের হাতের কাজের ওপর, আর দ্বিতীয়টি দেখায়, সেই ভর কতদূর যেতে পারে। এ যোগসূত্র এখানে টানা হয়েছে কুরআনের নিজের শব্দ থেকে। এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, সেগুলো এ কথা বলে না। প্রশ্নটার লক্ষ্য কারিগরি নয়। লক্ষ্য হলো যে গড়ে আর যা গড়া হয়, এ দুয়ের মধ্যকার ক্রম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Asking How",
+          "bn": "প্রশ্ন যখন ‘কীভাবে’"
+        },
+        "p": [
+          {
+            "en": "On its surface the verse asks a yes-or-no question: do you worship? The people's answer was not in doubt; they had just come running on the figures' behalf. As-Sa'di and the Muyassar both restate the question with a different word, kayf, how. As-Sa'di: so how do you worship them, when you are the ones who made them? The Muyassar: how do you worship idols that you yourselves carve? Both turn a question about fact into a question about reason. Nobody needed telling what they worshipped. They needed asking how it could make sense.",
+            "bn": "বাইরে থেকে দেখলে আয়াতের প্রশ্নের জবাব হয় হ্যাঁ, নয়তো না: তোমরা কি ইবাদত কর? লোকদের জবাব নিয়ে কোনো সন্দেহ ছিল না। মূর্তিগুলোর পক্ষ নিয়েই তো তারা এইমাত্র ছুটে এসেছে। সা'দী আর মুয়াসসার দুজনেই প্রশ্নটা আবার বলেন অন্য শব্দে, কাইফা, কীভাবে। সা'দী: তাহলে কীভাবে তোমরা ওদের ইবাদত কর, যখন তোমরাই ওদের বানিয়েছ? মুয়াসসার: যে মূর্তি তোমরা নিজেরাই খোদাই কর, কীভাবে তার ইবাদত কর? দুজনেই ঘটনা নিয়ে প্রশ্নকে বানিয়ে দেন যুক্তি নিয়ে প্রশ্ন। তারা কিসের ইবাদত করে, তা কাউকে বলে দিতে হয়নি। জিজ্ঞেস করার ছিল, এটা কীভাবে যুক্তিসংগত হয়।"
+          },
+          {
+            "en": "They lean on the same pronoun as well. As-Sa'di writes wa antum alladhina sana'tumuhum, when you are the ones who made them; the Muyassar writes tanhitunaha antum, you carve them, you yourselves; Ibn Kathir and al-Qurtubi likewise set antum, you, before the verb. The bracketed yourselves in the English translation marks the same stress. The whole argument turns on who did the carving. Had the figures come from somewhere unknown, the question would have had less purchase. They had not. The people being questioned were the people who had made them.",
+            "bn": "সর্বনামের ওপরও তাঁরা একইভাবে জোর দেন। সা'দী লেখেন, ওয়া আনতুমুল্লাযীনা সানা‘তুমূহুম, অথচ তোমরাই তো ওদের বানিয়েছ। মুয়াসসার লেখেন, তানহিতূনাহা আনতুম, তোমরা নিজেরাই ওদের খোদাই কর। ইবন কাসীর আর কুরতুবীও ক্রিয়ার আগে বসিয়েছেন আনতুম, তোমরা। ইংরেজি অনুবাদে বন্ধনীর ভেতরে ‘তোমরা নিজেরা’ অর্থের যে শব্দ, সেটাও এই জোরই ধরে রাখে। পুরো যুক্তি ঘোরে একটা কথাকে ঘিরে: খোদাই করেছে কে। মূর্তিগুলো যদি অজানা কোথাও থেকে আসত, প্রশ্নটার ধার কিছুটা কম হতো। কিন্তু তা তো আসেনি। যাদের প্রশ্ন করা হচ্ছিল, তারাই ছিল সেগুলোর কারিগর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Carver Is Also Made",
+          "bn": "খোদাইকারীও সৃষ্ট"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at the carving. He carries the question into the next verse: and you abandon al-ikhlas, sincere devotion, to Allah, who created you, wa ma ta'malun, quoting 37:96 in its own words. The Muyassar does the same: and you abandon the worship of your Lord, who created you. Read this way, 37:95 and 37:96 make one argument in two steps. What you carve was made by you. You were made by Allah. Worship that passes over the Maker and settles on what His creatures made has gone wrong twice over.",
+            "bn": "সা'দী খোদাইয়ের কথায় থেমে যান না। প্রশ্নটাকে তিনি টেনে নিয়ে যান পরের আয়াতে: আর তোমরা ছেড়ে দাও আল্লাহর জন্য ইখলাস, অর্থাৎ খাঁটি ইবাদত, অথচ তিনিই তোমাদের সৃষ্টি করেছেন। এখানে তিনি ৩৭:৯৬ আয়াতের নিজের শব্দই উদ্ধৃত করেন, ওয়ামা তা‘মালূন সমেত। মুয়াসসারও তাই করে: আর তোমরা ছেড়ে দাও তোমাদের রবের ইবাদত, যিনি তোমাদের সৃষ্টি করেছেন। এভাবে পড়লে ৩৭:৯৫ আর ৩৭:৯৬ মিলে একটি যুক্তি, দুই ধাপে। যা তোমরা খোদাই কর, তা তোমাদের বানানো। আর তোমাদের বানিয়েছেন আল্লাহ। যে ইবাদত স্রষ্টাকে পাশ কাটিয়ে তাঁর সৃষ্টির বানানো জিনিসে গিয়ে থামে, তা দুই দিক থেকেই ভুল পথে গেছে।"
+          },
+          {
+            "en": "What exactly wa ma ta'malun covers, your deeds or the things you make, is a question for 37:96, where Ibn Kathir weighs both senses and holds that the two go together; it is left to that verse here. For this verse the commentators' point is simpler and needs no ruling on that question. On either sense the carver stands on the created side of the line, and so does everything that leaves his hands. Nothing he shapes crosses to the other side by being bowed to, however fine the work or however old the custom.",
+            "bn": "ওয়ামা তা‘মালূন ঠিক কী বোঝায়, তোমাদের কাজকর্ম, নাকি তোমাদের বানানো জিনিস, সে প্রশ্ন ৩৭:৯৬ আয়াতের। সেখানে ইবন কাসীর দুটি অর্থই বিবেচনা করেন, আর বলেন, দুটি একসঙ্গেই চলে। প্রশ্নটা তাই সেই আয়াতের জন্যই রেখে দেওয়া হলো। এ আয়াতে তাফসীরকারদের বক্তব্য আরও সরল, ওই প্রশ্নের মীমাংসা ছাড়াই তা দাঁড়িয়ে যায়। যে অর্থই নেওয়া হোক, খোদাইকারী দাঁড়িয়ে আছে রেখার সৃষ্ট দিকটায়, আর তার হাত থেকে যা বেরোয়, তাও। কাজ যত সূক্ষ্ম হোক, প্রথা যত পুরোনো হোক, সে যা গড়ে, মাথা নত পাওয়ার জোরে তা রেখার ওপারে চলে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Question Still Asks",
+          "bn": "প্রশ্নটা আজও যা জানতে চায়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse records an argument a prophet made to an ancient people about figures they had carved and worshipped. It describes what the text describes and licenses nothing against any living person or community. It gives no warrant to mock what anyone holds sacred today; the argument it preserves is addressed to the listener's reason, not aimed at anyone's dignity. None of the tafsirs consulted here attaches a hadith to this verse or reports an occasion of revelation for it. The verse is a step in a narrative.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তুলে ধরে প্রাচীন এক জাতির কাছে একজন নবীর যুক্তি, তাদের নিজেদের খোদাই করা মূর্তি নিয়ে, যাদের তারা ইবাদত করত। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটা কোনো কিছুর অনুমতি দেয় না। আজ কেউ যা পবিত্র মনে করে, তা নিয়ে ঠাট্টা করার কোনো ছাড়পত্রও এতে নেই। এ আয়াত যে যুক্তি ধরে রেখেছে, তা শ্রোতার বিবেচনার কাছে আবেদন, কারও মর্যাদায় আঘাত নয়। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনো শানে নুযূলও উল্লেখ করেনি। আয়াতটি একটা কাহিনির একটি ধাপ।"
+          },
+          {
+            "en": "The question still reaches readers who keep no carved figures, and it reaches them on its own terms. Everyone makes things: a plan worked out over years, a name built piece by piece, a system designed to keep life safe. None of these is wrong to make. The trouble begins when the made thing starts to be served, feared for and trusted as though it had made its maker. The verse asks the maker to remember which way the making runs: from Allah to the carver, from the carver to what he carves, and never back.",
+            "bn": "যারা কোনো খোদাই করা মূর্তি রাখে না, প্রশ্নটা তাদের কাছেও পৌঁছায়, নিজের শর্তেই। মানুষ মাত্রই কিছু না কিছু গড়ে: বছরের পর বছর ধরে সাজানো কোনো পরিকল্পনা, একটু একটু করে গড়া সুনাম, জীবনকে নিরাপদ রাখতে বানানো কোনো ব্যবস্থা। এসব গড়ায় দোষ নেই। সমস্যা শুরু হয় তখন, যখন গড়া জিনিসটার সেবা চলতে থাকে, তার জন্য ভয় জাগে, তার ওপর এমন ভরসা আসে, যেন সে-ই তার কারিগরকে গড়েছে। আয়াত কারিগরকে মনে করিয়ে দেয়, গড়ার ধারা কোন দিকে বয়: আল্লাহ থেকে খোদাইকারীর দিকে, খোদাইকারী থেকে তার খোদাই করা জিনিসের দিকে। উল্টো দিকে কখনো নয়।"
+          },
+          {
+            "en": "There is a lesson, too, in how the reply was given. Ibrahim (AS) faced people who had arrived at a run, and he did not answer heat with heat. He asked a question built from facts the crowd itself supplied: they carved, and they worshipped. Their next recorded words are not an answer to it but an order to build a structure and throw him into the fire (37:97). The question was left standing. Four words, asked steadily, had said something that no order to build a fire could unsay.",
+            "bn": "জবাবটা কীভাবে দেওয়া হয়েছিল, তাতেও শিক্ষা আছে। ইবরাহীম (আঃ)-এর সামনে ছিল ছুটে আসা মানুষ, আর তিনি রাগের জবাবে রাগ দেখাননি। তিনি প্রশ্ন করেছেন এমন তথ্য দিয়ে, যা জনতা নিজেই জুগিয়েছে: তারা খোদাই করে, আবার তারাই ইবাদত করে। এরপর তাদের যে কথা লিপিবদ্ধ আছে, তা এ প্রশ্নের জবাব নয়। তা একটা আদেশ: তার জন্য একটা ঘর বানাও, তারপর তাকে আগুনে ফেলে দাও (৩৭:৯৭)। প্রশ্নটা দাঁড়িয়েই রইল। অবিচলভাবে করা চারটি শব্দ যা বলে দিয়েছিল, আগুন জ্বালানোর কোনো আদেশ তা আর মুছে দিতে পারেনি।"
+          }
+        ]
+      }
+    ]
+  },
   "37:97": {
     "sections": [
       {
