@@ -46117,6 +46117,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Spend your best effort on the Garden whose food and shade never end, rather than on pleasures that are already running out.",
     "lessonBn": "যে আনন্দ এখনই ফুরিয়ে আসছে তার বদলে আপনার সেরা চেষ্টাটুকু ঢালুন সেই জান্নাতের জন্য, যার খাবার আর ছায়া কখনো শেষ হয় না।"
+  },
+  "13:18": {
+    "reflectionEn": "After the parables of foam and ore, the verse sorts people by what they did with a call: some answered their Lord, and some did not. The first have the best. The second would hand over the whole earth, and as much again with it, to buy their way out, and it would buy nothing. The offer comes only when nothing can be bought. Then a reckoning that lets nothing slip, and a bed in the Fire. Answering, by contrast, never asked for the earth: only a heart that yields and a life that follows. The call is still open while I read this. What am I holding back from it, and what would I wish, on that Day, that I had given while giving still counted?",
+    "reflectionBn": "ফেনা আর গলানো ধাতুর দৃষ্টান্তের পর আয়াতটি মানুষকে ভাগ করে একটা প্রশ্নে: ডাক শুনে তারা কী করেছে। কেউ রবের ডাকে সাড়া দিয়েছে, কেউ দেয়নি। প্রথম দলের জন্য সর্বোত্তম প্রতিদান। দ্বিতীয় দল নিজেদের ছাড়িয়ে নিতে গোটা পৃথিবী দিয়ে দিত, সঙ্গে আরও ততটা। কিন্তু তাতে কিছুই কেনা যেত না। এ প্রস্তাব আসে ঠিক তখন, যখন আর কোনো কেনাবেচা চলে না। তারপর এমন হিসাব, যাতে কিছুই ছাড় পায় না, আর আগুনের এক বিছানা। অথচ সাড়া দিতে কখনো পৃথিবী লাগেনি। লেগেছে শুধু নত হওয়া একটা অন্তর আর মেনে চলা একটা জীবন। এ লেখা পড়ার সময়ও ডাকটা খোলা আছে। আমি তা থেকে কী আটকে রাখছি? সেদিন আমি কী কামনা করব যে, দেওয়ার মূল্য থাকতে থাকতেই তা দিয়ে দিতাম?",
+    "pointsEn": [
+      "What has my Lord called me to that I have heard clearly but have not yet answered?",
+      "Is my answer to Allah only in my words, or has it reached my heart and my hands as well?",
+      "What am I holding on to tightly now that on that Day I would give away for nothing in return?",
+      "Which small wrongs do I treat as too slight to count, when the verse speaks of an account that lets nothing slip?",
+      "If I pictured my own reckoning tonight, which matter would I most want to have settled with Allah and with people first?"
+    ],
+    "pointsBn": [
+      "আমার রব আমাকে কোন কাজের দিকে ডেকেছেন, যা আমি স্পষ্ট শুনেছি অথচ এখনো সাড়া দিইনি?",
+      "আল্লাহর ডাকে আমার সাড়া কি শুধু মুখের কথায়, নাকি তা আমার অন্তর আর হাত পর্যন্তও পৌঁছেছে?",
+      "এখন কোন জিনিস আমি শক্ত করে আঁকড়ে আছি, যা সেদিন বিনিময়ে কিছু না পেয়েও দিয়ে দিতে চাইব?",
+      "কোন ছোট অন্যায়গুলোকে আমি গোনার মতো নয় বলে ধরে নিই, অথচ আয়াত এমন হিসাবের কথা বলে যাতে কিছুই ছাড় পায় না?",
+      "আজ রাতে নিজের হিসাবের দিনটা কল্পনা করলে কোন বিষয়টা আমি সবার আগে আল্লাহর সঙ্গে আর মানুষের সঙ্গে মিটিয়ে রাখতে চাইব?"
+    ],
+    "lessonEn": "Answer Allah's call now, with your heart and your deeds, while answering still counts; on that Day the whole earth twice over could not buy what a sincere response buys today.",
+    "lessonBn": "আল্লাহর ডাকে এখনই সাড়া দিন, অন্তর দিয়ে আর আমল দিয়ে, যতক্ষণ সাড়া দেওয়ার মূল্য আছে। আজ আন্তরিক সাড়া যা এনে দেয়, সেদিন দুই পৃথিবী দিয়েও তা কেনা যাবে না।"
   }
 };
 

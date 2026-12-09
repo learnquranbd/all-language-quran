@@ -1227,6 +1227,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Groups After the Parables",
+          "bn": "দৃষ্টান্তের পর দুই দল"
+        },
+        "p": [
+          {
+            "en": "Lil-ladhina stajabu li-rabbihimu l-husna: for those who answered their Lord is the best. The verse comes straight after the two parables of 13:17, the foam on the torrent and the foam on molten ore, and as-Sa'di reads it as their sequel. Once Allah had set the truth apart from falsehood, he says, He mentioned that people are of two kinds: those who answer their Lord, whose reward He then names, and those who do not, whose punishment He then names.",
+            "bn": "লিল্লাযীনাসতাজাবূ লিরাব্বিহিমুল হুসনা: যারা তাদের রবের ডাকে সাড়া দিয়েছে, তাদের জন্য সর্বোত্তম প্রতিদান। আয়াতটি এসেছে ১৩:১৭ আয়াতের দুই দৃষ্টান্তের ঠিক পরে, প্লাবনের ফেনা আর গলানো ধাতুর ফেনা। সা'দী একে সেই দৃষ্টান্তেরই পরের ধাপ হিসেবে পড়েন। তাঁর কথায়, আল্লাহ যখন সত্যকে মিথ্যা থেকে আলাদা করে দেখালেন, তখন জানালেন মানুষ দুই ভাগে বিভক্ত। একদল রবের ডাকে সাড়া দেয়, আল্লাহ তাদের প্রতিদানের কথা বললেন। আরেক দল সাড়া দেয় না, তিনি তাদের শাস্তির কথা বললেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Tafsir al-Jalalayn on 13:16 to 13:18 as one passage, states what the parables come to: falsehood may look prominent for a while, like foam, but it is finally thrown away, and what is true remains. The verse's key verb has already appeared in 13:14, where the gods called on besides Allah do not respond to those who call them. Here the same verb, istajaba, is asked of people toward their Lord.",
+            "bn": "মাআরিফুল কুরআন ১৩:১৬ থেকে ১৩:১৮ পর্যন্ত অংশকে একটি আলোচনা হিসেবে ধরে, তাফসীরে জালালাইন উদ্ধৃত করে দৃষ্টান্তের সারকথা বলে দেয়। মিথ্যা কিছুক্ষণ ফেনার মতো উপরে ভেসে থাকতে পারে, কিন্তু শেষে তা ছুড়ে ফেলা হয়, আর যা সত্য তা টিকে থাকে। এর মূল ক্রিয়াটি আগেই এসেছে ১৩:১৪ আয়াতে। সেখানে আল্লাহকে ছেড়ে যাদের ডাকা হয়, তারা ডাকনেওয়ালাদের কোনো সাড়া দেয় না। এখানে সেই একই ক্রিয়া, ইসতাজাবা, মানুষের কাছে চাওয়া হচ্ছে তাদের রবের প্রতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Answering Their Lord Means",
+          "bn": "রবের ডাকে সাড়ার অর্থ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari spells the answer out as a sequence. They believed in Allah when He called them to faith in Him, obeyed Him, followed His Messenger, and believed the Messenger in what he brought them from Allah. Ibn Kathir's gloss runs close: they obeyed Allah and His Messenger, submitted to His commands, and believed His reports, about the past and about what is still to come. Al-Baghawi puts it in a few words: they answered their Lord and obeyed Him.",
+            "bn": "তাবারী সাড়া দেওয়াটা ধাপে ধাপে খুলে বলেন। আল্লাহ যখন তাদের ঈমানের দিকে ডাকলেন, তারা তাঁর উপর ঈমান আনল, তাঁর আনুগত্য করল, তাঁর রাসূলের অনুসরণ করল। রাসূল আল্লাহর কাছ থেকে যা এনেছেন, তাতে তাঁকে সত্য বলে মেনে নিল। ইবন কাসীরের ব্যাখ্যাও কাছাকাছি। তারা আল্লাহ ও তাঁর রাসূলের আনুগত্য করেছে, তাঁর আদেশের কাছে মাথা নত করেছে, আর তাঁর দেওয়া খবর সত্য বলে মেনেছে, অতীতের খবরও, সামনে যা আসছে তার খবরও। বাগাভী বলেন অল্প কথায়: তারা রবের ডাকে সাড়া দিয়েছে আর তাঁর আনুগত্য করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi starts from the word. Istajaba, he says, means ajaba, to answer, and he supports it with a line of poetry in which a caller finds no one to answer him. What they answered, in his reading, is what Allah called them to: His oneness and the prophethoods. As-Sa'di describes the same answer from inside the person. Their hearts yielded to knowledge and faith, their limbs yielded to command and prohibition, and they came into agreement with their Lord in what He wants from them.",
+            "bn": "কুরতুবী শুরু করেন শব্দটা থেকে। তাঁর মতে ইসতাজাবা আর আজাবা একই অর্থের, মানে সাড়া দেওয়া। এর সমর্থনে তিনি কবিতার একটি চরণ আনেন, যেখানে ডাকনেওয়ালা কোনো জবাবদাতা খুঁজে পায় না। তাঁর ব্যাখ্যায় তারা সাড়া দিয়েছে আল্লাহর সেই ডাকে, যা ছিল তাওহীদ আর নবুওয়াতের দিকে। সা'দী একই সাড়াকে দেখেন মানুষের ভেতর থেকে। তাদের অন্তর নত হয়েছে জ্ঞান ও ঈমানের কাছে, অঙ্গপ্রত্যঙ্গ নত হয়েছে আদেশ ও নিষেধের কাছে। ফলে রব তাদের কাছে যা চান, তাতে তারা রবের সঙ্গে একমত হয়ে গেছে।"
+          },
+          {
+            "en": "The second group is defined by the same call, refused. At-Tabari: they did not answer Allah when He called them to His oneness and to affirming His lordship, did not obey Him in what He commanded, and did not follow His Messenger. Al-Qurtubi: they did not answer the call to faith in Him. As-Sa'di adds when the refusal came: after He had struck the parables for them and made the truth plain to them. Their state, he says, is the state that is not good.",
+            "bn": "দ্বিতীয় দলের পরিচয়ও সেই একই ডাক দিয়ে, তবে প্রত্যাখ্যাত ডাক। তাবারীর ভাষায়, আল্লাহ যখন তাদের তাওহীদের দিকে আর তাঁর রুবূবিয়্যাত মেনে নেওয়ার দিকে ডাকলেন, তারা সাড়া দেয়নি। তাঁর আদেশ মানেনি, তাঁর রাসূলের অনুসরণও করেনি। কুরতুবীর ভাষায়, তারা তাঁর উপর ঈমান আনার ডাকে সাড়া দেয়নি। সা'দী জুড়ে দেন প্রত্যাখ্যানটা কখন ঘটেছে: আল্লাহ তাদের জন্য দৃষ্টান্ত দেওয়ার আর সত্য স্পষ্ট করে দেওয়ার পরে। তাঁর মতে তাদের অবস্থা এমন, যা ভালো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Husna, Read Three Ways",
+          "bn": "আল-হুসনার তিন রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "Al-husna, the best, stands without a noun, and several commentators fetched here supply a single word for it. At-Tabari says plainly that al-husna is Paradise, and gives a report from Qatada with the same gloss. Al-Baghawi writes the word and nothing more: Paradise. Al-Muyassar sets the two outcomes side by side: Paradise for the believers who obeyed Allah and His Messenger, and the Fire for those who did not obey Him and disbelieved.",
+            "bn": "আল-হুসনা মানে সর্বোত্তম, কিন্তু কিসের সর্বোত্তম, আয়াত তা বলেনি। এখানে দেখা কয়েকজন তাফসীরকার একটিমাত্র শব্দে ফাঁকটা পূরণ করেন। তাবারী সোজাসুজি বলেন, আল-হুসনা হলো জান্নাত, আর কাতাদা থেকে একই ব্যাখ্যার একটি বর্ণনাও আনেন। বাগাভী শুধু শব্দটাই লেখেন: জান্নাত। মুয়াসসার দুটি পরিণতি পাশাপাশি রাখে। যে মুমিনরা আল্লাহ ও তাঁর রাসূলের আনুগত্য করেছে, তাদের জন্য জান্নাত। আর যারা আনুগত্য করেনি, কুফরি করেছে, তাদের জন্য আগুন।"
+          },
+          {
+            "en": "Others keep the word wider. Ibn Kathir takes it as the good reward, and supports this from two places where the same word names a recompense: the words of Dhul-Qarnayn in 18:87 and 18:88, that whoever believes and does good will have al-husna as reward, and 10:26, for those who did good is al-husna and more besides. Al-Qurtubi says it is called al-husna because it is at the very limit of goodness, then records a further view under 'it is said': victory in this world and lasting bliss tomorrow.",
+            "bn": "অন্যরা শব্দটাকে আরও প্রশস্ত রাখেন। ইবন কাসীর একে উত্তম প্রতিদান হিসেবে নেন। সমর্থনে আনেন এমন দুটি জায়গা, যেখানে একই শব্দ প্রতিদান বোঝায়। একটি ১৮:৮৭ ও ১৮:৮৮ আয়াতে যুলকারনাইনের কথা: যে ঈমান আনে আর সৎকাজ করে, তার প্রতিদান আল-হুসনা। অন্যটি ১০:২৬ আয়াত: যারা ভালো কাজ করেছে তাদের জন্য আল-হুসনা, তার উপর আরও বেশি। কুরতুবী বলেন, এর নাম আল-হুসনা কারণ তা সৌন্দর্য ও কল্যাণের শেষ সীমায়। এরপর 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: দুনিয়াতে বিজয়, আর আগামীতে স্থায়ী নিয়ামত।"
+          },
+          {
+            "en": "As-Sa'di reads al-husna as the good state and the good reward together. Theirs, he says, are the noblest of qualities and the finest of merits, and of reward, both hastened and deferred, what no eye has seen, no ear has heard, and has never occurred to a human heart. The readings differ in reach, from Paradise alone to a good begun in this life and completed in the next, and none of the texts fetched here rejects the others.",
+            "bn": "সা'দী আল-হুসনাকে পড়েন উত্তম অবস্থা আর উত্তম প্রতিদান, দুটো একসঙ্গে। তাঁর ভাষায়, তাদের জন্য আছে সবচেয়ে মহৎ গুণ আর সবচেয়ে উত্তম মর্যাদা। প্রতিদানও আছে, দুনিয়াতে নগদ আর আখিরাতে বাকি: এমন কিছু, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের অন্তরে কখনো কল্পনাও আসেনি। পাঠগুলোর পার্থক্য পরিধিতে: শুধু জান্নাত থেকে শুরু করে এমন কল্যাণ পর্যন্ত, যা এ জীবনে শুরু হয়ে পরের জীবনে পূর্ণ হয়। এখানে দেখা কোনো তাফসীর অন্য মতগুলো বাতিল করে না।"
+          },
+          {
+            "en": "As-Sa'di names no source for that phrase. It is the wording of a hadith that al-Bukhari placed in his Sahih: Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Allah said, \"I have prepared for My Pious slaves things which have never been seen by an eye, or heard by an ear, or imagined by a human being.\" If you wish, you can recite this Verse from the Holy Qur'an:--\"No soul knows what is kept hidden for them, of joy as a reward for what they used to do.\" (32.17) (Sahih al-Bukhari 3244). The narration ties itself to 32:17, not to this verse; as-Sa'di borrows its words.",
+            "bn": "সা'দী বাক্যটির কোনো সূত্র উল্লেখ করেননি। এটি একটি হাদীসের ভাষা, যা বুখারী তাঁর সহীহ গ্রন্থে এনেছেন। আবু হুরায়রা (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ বলেছেন: \"আল্লাহ বলেছেন, আমি আমার নেক বান্দাদের জন্য এমন জিনিস প্রস্তুত করে রেখেছি, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের অন্তরে যার কল্পনাও আসেনি। তোমরা চাইলে পড়ো: 'কোনো প্রাণ জানে না, তাদের কাজের প্রতিদান হিসেবে তাদের জন্য কী চোখজুড়ানো জিনিস লুকিয়ে রাখা হয়েছে' (৩২.১৭)।\" (আমাদের অনুবাদ) (বুখারী ৩২৪৪)। বর্ণনাটি নিজেকে জুড়েছে ৩২:১৭ আয়াতের সঙ্গে, এ আয়াতের সঙ্গে নয়। সা'দী শুধু এর ভাষাটুকু ধার করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Earth and as Much Again",
+          "bn": "পৃথিবী, সঙ্গে আরও ততটা"
+        },
+        "p": [
+          {
+            "en": "Law anna lahum ma fi l-ardi jami'an wa-mithlahu ma'ahu la-ftadaw bih: if they had all that is in the earth and its like with it, they would ransom themselves with it. At-Tabari reads the condition at full stretch. Suppose everything in the earth were theirs as property, and as much again, and suppose such a thing were then accepted from them in exchange for the punishment Allah has prepared for them in Hell: they would hand it all over to ransom themselves from it.",
+            "bn": "লাও আন্না লাহুম মা ফিল আরদি জামীআন ওয়া মিসলাহু মাআহু লাফতাদাও বিহী: পৃথিবীতে যা কিছু আছে সব যদি তাদের হতো, সঙ্গে আরও ততটা, তবে নিজেদের ছাড়িয়ে নিতে তারা সবই দিয়ে দিত। তাবারী শর্তটাকে টেনে নেন শেষ সীমা পর্যন্ত। ধরা যাক, পৃথিবীর সবকিছু তাদের মালিকানায়, সঙ্গে আরও ততটা। ধরা যাক, জাহান্নামে আল্লাহ তাদের জন্য যে শাস্তি প্রস্তুত রেখেছেন, তার বদলে এসব তাদের কাছ থেকে কবুলও করা হলো। তাহলে সেই শাস্তি থেকে নিজেদের ছাড়াতে তারা সবটাই তুলে দিত।"
+          },
+          {
+            "en": "Ibn Kathir places the offer in the Hereafter and pictures it as the earth's fill of gold and its like with it. It would not be accepted, he says, because on the Day of Resurrection Allah accepts from them neither exchange nor compensation. Al-Muyassar and al-Baghawi also set the offer on that Day, as a ransom from Allah's punishment and from the Fire. As-Sa'di lists gold, silver and the rest, says it would not be accepted, and asks: how could they ever have it?",
+            "bn": "ইবন কাসীর প্রস্তাবটিকে রাখেন আখিরাতে, আর তার ছবি আঁকেন এভাবে: পৃথিবী ভরা সোনা, সঙ্গে আরও ততটা। তাঁর কথায়, তা কবুল হতো না, কারণ কিয়ামতের দিন আল্লাহ তাদের কাছ থেকে কোনো বিনিময় বা ক্ষতিপূরণ গ্রহণ করবেন না। মুয়াসসার আর বাগাভীও প্রস্তাবটিকে রাখেন সেই দিনে, আল্লাহর শাস্তি আর আগুন থেকে মুক্তিপণ হিসেবে। সা'দী সোনা, রুপা আর বাকি সবকিছুর কথা বলেন, জানান যে তা কবুল হবে না, তারপর প্রশ্ন করেন: আর এসব তারা পাবেই বা কোথায়?"
+          },
+          {
+            "en": "Al-Qurtubi takes all that is in the earth as wealth, and points to its counterpart in Al 'Imran: 3:91, where the earth's fill of gold will not be accepted from any who disbelieved and died disbelieving, even if offered as ransom. Read together, the two verses close the door from both sides: here the ransom is more than anyone could own, and there it is refused even if offered.",
+            "bn": "কুরতুবী 'পৃথিবীতে যা কিছু আছে' বলতে সম্পদ বোঝেন, আর আলে ইমরানে এর সমান্তরাল আয়াত দেখিয়ে দেন: ৩:৯১, যেখানে কুফরি করে কাফির অবস্থায় মারা গেছে এমন কারও কাছ থেকে পৃথিবী ভরা সোনাও কবুল হবে না, মুক্তিপণ হিসেবে দিলেও না। দুটি আয়াত একসঙ্গে পড়লে দরজাটা দুই দিক থেকেই বন্ধ। এখানে মুক্তিপণ এত বড় যে কারও পক্ষে তার মালিক হওয়া সম্ভব নয়। সেখানে দিলেও তা ফিরিয়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Forgiven, Nothing Missed",
+          "bn": "কিছুই মাফ নয়, কিছুই বাদ নয়"
+        },
+        "p": [
+          {
+            "en": "Ula'ika lahum su'u l-hisab: those will have the worst of reckonings. At-Tabari explains it as Allah taking them to account for all their sins, forgiving them none of it and punishing them for all of it. He gives two reports, both through Farqad as-Sabakhi. In the first, Shahr ibn Hawshab told them that the worst reckoning is that nothing of theirs is overlooked. In the second, Ibrahim an-Nakha'i asked Farqad whether he knew what it was, and when he said no, answered: a man is reckoned for the whole of his sin, and none of it is forgiven.",
+            "bn": "উলাইকা লাহুম সূউল হিসাব: তাদের জন্য সবচেয়ে মন্দ হিসাব। তাবারী ব্যাখ্যা করেন, আল্লাহ তাদের সব গুনাহর হিসাব নেবেন, তার কোনোটাই মাফ করবেন না, বরং সবগুলোর জন্য শাস্তি দেবেন। এর সমর্থনে তিনি দুটি বর্ণনা আনেন, দুটোই ফারকাদ সাবাখীর সূত্রে। প্রথমটিতে শাহর ইবন হাওশাব তাদের বলেন, মন্দ হিসাব মানে তাদের কোনো কিছুই ছাড় দেওয়া হবে না। দ্বিতীয়টিতে ইবরাহীম নাখঈ ফারকাদকে জিজ্ঞেস করেন, মন্দ হিসাব কী, তা কি তুমি জানো? ফারকাদ বললেন, না। ইবরাহীম বললেন: মানুষের পুরো গুনাহর হিসাব নেওয়া হবে, তার কিছুই মাফ হবে না।"
+          },
+          {
+            "en": "Al-Baghawi relays an-Nakha'i's answer in the same words. Al-Qurtubi relays it too, but his copy ends differently: nothing of it goes missing, rather than nothing of it is forgiven. Before it he gives his own gloss, which looks at both pans of the scale: no good deed of theirs is accepted, and no bad deed of theirs is passed over. Al-Muyassar says they are called to account for every evil deed they sent ahead.",
+            "bn": "বাগাভী নাখঈর উত্তরটি একই শব্দে উদ্ধৃত করেন। কুরতুবীও তা আনেন, তবে তাঁর বর্ণনার শেষটা আলাদা: কিছুই মাফ হবে না, এর বদলে আছে কিছুই বাদ পড়বে না। তার আগে তিনি নিজের ব্যাখ্যা দেন, যা দাঁড়িপাল্লার দুই দিকই দেখে। তাদের কোনো নেক আমল কবুল হবে না, আর কোনো মন্দ কাজ ছাড় পাবে না। মুয়াসসার বলে, তারা আগে যত মন্দ কাজ পাঠিয়েছে, প্রতিটির হিসাব তাদের দিতে হবে।"
+          },
+          {
+            "en": "As-Sa'di widens the account to what was left undone. It reaches every evil deed they sent ahead and every right of Allah and of His servants that they let go to waste, all of it written against them, and he cites 18:49, where they cry out at a book that leaves nothing small or great uncounted. Ibn Kathir's gloss is the most minute: they are examined over the naqir and the qitmir, the great and the trivial. He then adds a sentence without naming its source: whoever is closely examined in the reckoning is punished.",
+            "bn": "সা'দী হিসাবকে টেনে নেন সেই সব কাজ পর্যন্ত, যা করা হয়নি। তারা আগে যত মন্দ কাজ পাঠিয়েছে, আর আল্লাহর হক ও তাঁর বান্দাদের হক যা নষ্ট করেছে, সবই হিসাবে আসবে। সবকিছু তাদের বিরুদ্ধে লিখে রাখা হয়েছে। তিনি ১৮:৪৯ আয়াত উদ্ধৃত করেন, যেখানে তারা এমন এক কিতাব দেখে আর্তনাদ করে, যা ছোট-বড় কিছুই না গুনে ছাড়েনি। ইবন কাসীরের ব্যাখ্যা সবচেয়ে সূক্ষ্ম: নাকীর আর কিতমীর, বড় আর তুচ্ছ, সবকিছু নিয়ে তাদের খুঁটিয়ে জেরা করা হবে। এরপর তিনি সূত্রের নাম না নিয়ে একটি বাক্য যোগ করেন: যার হিসাব খুঁটিয়ে জেরা করা হয়, তাকে শাস্তি পেতেই হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Presented, or Closely Questioned",
+          "bn": "শুধু পেশ, নাকি খুঁটিয়ে জেরা"
+        },
+        "p": [
+          {
+            "en": "That added sentence is the wording of a hadith al-Bukhari placed in his Sahih: Narrated Ibn Abi Mulaika: `Aisha said, \"The Prophet (ﷺ) said, 'Anybody whose account (record) is questioned will surely be punished.' I said, 'Doesn't Allah say: 'He surely will receive an easy reckoning?' (84.8) The Prophet (ﷺ) replied. 'This means only the presentation of the account.\"' (Sahih al-Bukhari 6536). Ibn Kathir uses only the Prophet's first sentence, and names no collection for it.",
+            "bn": "যোগ করা বাক্যটি একটি হাদীসের ভাষা, যা বুখারী তাঁর সহীহ গ্রন্থে এনেছেন। ইবন আবী মুলাইকা থেকে বর্ণিত, আয়েশা (রাঃ) বলেন, নবী ﷺ বলেছেন: 'যার হিসাব খুঁটিয়ে জেরা করা হবে, তাকে অবশ্যই শাস্তি দেওয়া হবে।' আমি বললাম, 'আল্লাহ কি বলেননি: তার হিসাব নেওয়া হবে সহজ হিসাব (৮৪.৮)?' নবী ﷺ উত্তর দিলেন, 'এর মানে কেবল আমলনামা পেশ করা।' (আমাদের অনুবাদ) (বুখারী ৬৫৩৬)। ইবন কাসীর এর থেকে শুধু নবী ﷺ-এর প্রথম বাক্যটি নিয়েছেন, আর কোনো হাদীসগ্রন্থের নাম বলেননি।"
+          },
+          {
+            "en": "The hadith speaks of the reckoning in general and is not attached to this verse; Ibn Kathir is the one who joins them, and no tafsir fetched for 13:18 attaches a sound hadith to the verse itself. Its distinction still sheds light here. There is a reckoning that is only the presentation of a record, and a reckoning that questions every item, and the second ends in punishment. Three verses later, 13:21 describes the people of understanding as those who fear su'a l-hisab, this same worst reckoning, while fearing it can still change something.",
+            "bn": "হাদীসটি সাধারণভাবে হিসাবের কথা বলে, এ আয়াতের সঙ্গে যুক্ত নয়। দুটিকে জুড়েছেন ইবন কাসীর নিজে। ১৩:১৮ আয়াতের জন্য দেখা কোনো তাফসীর আয়াতটির সঙ্গে সরাসরি কোনো সহীহ হাদীস যুক্ত করে না। তবু হাদীসের পার্থক্যটা এখানে আলো ফেলে। এক রকম হিসাব কেবল আমলনামা পেশ করা। আরেক রকম হিসাবে প্রতিটি বিষয় ধরে জেরা হয়, আর তার শেষ শাস্তিতে। তিনটি আয়াত পরে ১৩:২১ আয়াত বুদ্ধিমানদের পরিচয় দেয় এভাবে: তারা সূউল হিসাবকে ভয় করে, এই একই মন্দ হিসাবকে, যখন সে ভয় এখনো কিছু বদলাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bed Spread by Its Sleepers",
+          "bn": "নিজের হাতে পাতা বিছানা"
+        },
+        "p": [
+          {
+            "en": "Wa-ma'wahum jahannamu wa-bi'sa l-mihad: and their refuge is Hell, and wretched is the resting place. At-Tabari explains ma'wa as the dwelling they will live in on the Day of Resurrection, and mihad as bedding, the spread laid under a sleeper: wretched is that bed, Hell, which is their refuge on that Day. Al-Qurtubi glosses ma'wa as their dwelling and their place of staying. Al-Muyassar joins the two words: their dwelling and abode is Hell, and it will be a bed for them.",
+            "bn": "ওয়া মা'ওয়াহুম জাহান্নামু ওয়া বি'সাল মিহাদ: আর তাদের আশ্রয় জাহান্নাম, আর তা কতই না নিকৃষ্ট বিছানা। তাবারী মা'ওয়া বলতে বোঝান সেই নিবাস, যেখানে কিয়ামতের দিন তারা থাকবে। আর মিহাদ মানে শয্যা, ঘুমন্ত মানুষের নিচে পাতা বিছানা। কত নিকৃষ্ট সেই বিছানা, জাহান্নাম, যা সেদিন তাদের আশ্রয়। কুরতুবী মা'ওয়ার অর্থ করেন তাদের নিবাস আর অবস্থানের জায়গা। মুয়াসসার দুটি শব্দকে এক করে বলে: তাদের নিবাস ও ঠিকানা জাহান্নাম, আর সেটাই হবে তাদের বিছানা।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Muyassar add a detail that turns the image back on its owners: it is the bed they spread for themselves. Al-Baghawi words it as wretched is what has been spread for them. As-Sa'di describes Hell as gathering every punishment: severe hunger, aching thirst, scorching fire, zaqqum, zamharir and dari', and every kind Allah has mentioned. Ma'wa and mihad are words of shelter and rest; here they name the opposite.",
+            "bn": "কুরতুবী আর মুয়াসসার একটি কথা যোগ করেন, যা ছবিটাকে তার মালিকদের দিকেই ফিরিয়ে দেয়: এটা সেই বিছানা, যা তারা নিজেরাই নিজেদের জন্য পেতেছে। বাগাভীর ভাষায়, কতই না নিকৃষ্ট যা তাদের জন্য পাতা হয়েছে। সা'দী জাহান্নামের বর্ণনা দেন সব শাস্তির সমষ্টি হিসেবে: তীব্র ক্ষুধা, যন্ত্রণাদায়ক তৃষ্ণা, জ্বলন্ত আগুন, যাক্কুম, যামহারীর, দারী, আর আল্লাহ যত রকম শাস্তির কথা বলেছেন সবই। মা'ওয়া আর মিহাদ আসলে আশ্রয় আর বিশ্রামের শব্দ। এখানে তারা বোঝায় ঠিক উল্টোটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering While Answering Counts",
+          "bn": "মূল্য থাকতেই সাড়া"
+        },
+        "p": [
+          {
+            "en": "The verse describes, in Allah's speech, the end of those who did not answer their Lord, and the commentators place the ransom, the reckoning and the refuge on the Day of Resurrection. It describes what the text describes and licenses nothing against any living person or community. It names no individual, and it hands no reader the reckoning to carry out on anyone. The verse after it, 13:19, sets the person who knows against the person who is blind, and 13:20 begins naming those who take heed.",
+            "bn": "আয়াতটি আল্লাহর বাণীতে বর্ণনা করে তাদের পরিণতি, যারা রবের ডাকে সাড়া দেয়নি। আর তাফসীরকারেরা মুক্তিপণ, হিসাব আর আশ্রয়, সবই রাখেন কিয়ামতের দিনে। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। আয়াত কারও নাম নেয়নি, আর কোনো পাঠকের হাতে কারও হিসাব নেওয়ার ভারও তুলে দেয়নি। এর পরের আয়াত ১৩:১৯ যে জানে আর যে অন্ধ, এ দুজনকে মুখোমুখি দাঁড় করায়। আর ১৩:২০ থেকে শুরু হয় উপদেশ গ্রহণকারীদের পরিচয়।"
+          },
+          {
+            "en": "The verse spends one word on the first group and four clauses on the second: the best, set against a ransom refused, a reckoning that lets nothing slip, a refuge and a bed. What the refusers would pay on that Day is the earth and as much again, and it buys nothing. What the answer asks of a person now is smaller and nearer: in at-Tabari's words, faith, obedience and following the Messenger; in as-Sa'di's, a heart that yields and limbs that follow. The verse leaves that answer to be given while it still counts.",
+            "bn": "প্রথম দলের জন্য আয়াত খরচ করেছে একটিমাত্র শব্দ, আর দ্বিতীয় দলের জন্য চারটি বাক্যাংশ। এক দিকে সর্বোত্তম প্রতিদান। অন্য দিকে ফিরিয়ে দেওয়া মুক্তিপণ, এমন হিসাব যাতে কিছুই ছাড় পায় না, এক আশ্রয় আর এক বিছানা। প্রত্যাখ্যানকারীরা সেদিন দিতে চাইবে পৃথিবী আর তার সমান আরও, অথচ তাতে কিছুই কেনা যাবে না। সাড়া আজ মানুষের কাছে যা চায়, তা এর চেয়ে ছোট, আর হাতের কাছেই। তাবারীর ভাষায় ঈমান, আনুগত্য আর রাসূলের অনুসরণ। সা'দীর ভাষায় নত হওয়া অন্তর আর মেনে চলা অঙ্গপ্রত্যঙ্গ। আয়াত সেই সাড়া দেওয়ার কাজটা রেখে দিয়েছে এখনকার জন্য, যতক্ষণ তার মূল্য আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "13:20": {
     "sections": [
       {
