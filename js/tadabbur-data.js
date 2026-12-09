@@ -44159,6 +44159,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the truth you know steer both what you tell others and how you judge between them; the verse describes a quality to be lived, not a label any group owns.",
     "lessonBn": "যে সত্য আপনি জানেন, তা দিয়েই অন্যকে পথ দেখান আর মানুষের মধ্যে ফয়সালা করুন। আয়াতটি এমন এক গুণের বর্ণনা, যা জীবনে ধারণ করতে হয়; কোনো দলের নিজস্ব তকমা নয়।"
+  },
+  "7:173": {
+    "reflectionEn": "A child does not choose the house it is born into, the first words it hears, or the gods its elders keep. So the excuse sounds fair: we only did what our fathers did, so would You punish us for their wrong? The verse names that excuse in advance, before anyone can make it, and sets it beside the first one, that we never knew. Each of us was given something older than any upbringing, and eyes for the signs around us and within us. What was handed to me still has to be examined, because an inheritance is not a proof. Which of my beliefs have I checked, and which have I only received? And when the truth comes against habit, do I follow it?",
+    "reflectionBn": "কোন ঘরে জন্ম হবে, প্রথম কোন কথাগুলো কানে আসবে, বড়রা কোন উপাস্যকে মানবে, শিশু তার কিছুই বেছে নেয় না। তাই অজুহাতটা শুনতে ন্যায্যই লাগে: আমরা তো বাপদাদাকে যা করতে দেখেছি, তাই করেছি। তাদের দোষে কি আমাদের শাস্তি দেবেন? কেউ এ কথা মুখে আনার আগেই আয়াতটি তা উল্লেখ করে দেয়, আর রেখে দেয় প্রথম অজুহাতের পাশে, যে আমরা কিছুই জানতাম না। আমাদের প্রত্যেককে এমন কিছু দেওয়া হয়েছে, যা যেকোনো লালনপালনের চেয়ে পুরোনো। আর দেওয়া হয়েছে চোখ, চারপাশের ও নিজের ভেতরের নিদর্শন দেখার জন্য। উত্তরাধিকারে যা পেয়েছি, তা যাচাই করে দেখতেই হবে। পাওয়া জিনিস নিজে কোনো প্রমাণ নয়। আমার কোন বিশ্বাসগুলো আমি যাচাই করেছি, আর কোনগুলো শুধু হাতে পেয়েছি? আর সত্য যখন অভ্যাসের বিপরীতে এসে দাঁড়ায়, তখন আমি কি সত্যের পেছনে চলি?",
+    "pointsEn": [
+      "Which belief or practice did I simply receive from my family, and have I ever weighed it against what Allah revealed?",
+      "When someone shows me that a custom I keep has no basis, is my first answer that this is how we have always done it?",
+      "Where am I blaming the people before me for a fault that I am still choosing to carry on?",
+      "Which sign around me or within me have I been looking away from, because looking at it would cost me a habit?",
+      "What am I handing on to those after me that they may one day have to examine and set down?"
+    ],
+    "pointsBn": [
+      "কোন বিশ্বাস বা আমল আমি শুধু পরিবার থেকে পেয়েছি? আল্লাহ যা নাযিল করেছেন, তার সঙ্গে মিলিয়ে কখনো কি সেটা ওজন করে দেখেছি?",
+      "আমার পালন করা কোনো প্রথার যে ভিত্তি নেই, কেউ তা দেখিয়ে দিলে আমার প্রথম জবাব কি এই হয় যে আমরা তো বরাবর এভাবেই করে আসছি?",
+      "কোথায় আমি আগের লোকদের ঘাড়ে এমন দোষ চাপাচ্ছি, যা আমি নিজেই এখনো বেছে নিয়ে চালিয়ে যাচ্ছি?",
+      "চারপাশের বা নিজের ভেতরের কোন নিদর্শন থেকে আমি চোখ ফিরিয়ে রেখেছি, কারণ সেদিকে তাকালে একটা অভ্যাস ছাড়তে হবে?",
+      "পরের প্রজন্মের হাতে আমি কী তুলে দিচ্ছি, যা হয়তো একদিন তাদের যাচাই করে নামিয়ে রাখতে হবে?"
+    ],
+    "lessonEn": "Weigh what you inherited against what Allah revealed: an upbringing explains a belief but never excuses it, and the signs within you and around you are always open.",
+    "lessonBn": "উত্তরাধিকারে যা পেয়েছেন, আল্লাহর নাযিল করা বাণীর সঙ্গে তা মিলিয়ে দেখুন। লালনপালন দিয়ে একটা বিশ্বাসের ব্যাখ্যা মেলে, কিন্তু অজুহাত মেলে না। আর আপনার ভেতরে ও চারপাশে নিদর্শন সবসময় খোলা।"
   }
 };
 

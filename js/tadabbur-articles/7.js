@@ -13255,6 +13255,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:173": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Plea Foreseen",
+          "bn": "আগেভাগে ধরা দ্বিতীয় অজুহাত"
+        },
+        "p": [
+          {
+            "en": "Aw taqulu: or lest you say. The verse opens with the word or, so it cannot stand on its own. Verse 7:172 told how the children of Adam were called to testify, am I not your Lord, and named a purpose: lest you say on the Day of Resurrection that you were unaware of this. How that testimony took place, as an event or as nature itself, is read on that verse's own page. This verse adds a second plea to the first, and the commentators fetched here read it as the same sentence running on.",
+            "bn": "আও তাকূলূ: অথবা যাতে তোমরা না বল। আয়াতটির শুরুই ‘অথবা’ দিয়ে, তাই একে আলাদা করে পড়া যায় না। ৭:১৭২ আয়াতে বলা হয়েছে, আদম সন্তানদের সাক্ষী বানিয়ে জিজ্ঞেস করা হয়েছিল, আমি কি তোমাদের রব নই। সেখানে উদ্দেশ্যও বলা আছে: যাতে কিয়ামতের দিন তোমরা না বল, আমরা এ বিষয়ে বেখবর ছিলাম। সেই সাক্ষ্য কীভাবে ঘটেছিল, একটা ঘটনা হিসেবে নাকি মানুষের স্বভাবের ভেতরে, সে আলোচনা ওই আয়াতের নিজের পাতায়। এ আয়াত প্রথম অজুহাতের সঙ্গে দ্বিতীয় আরেকটি জুড়ে দেয়। এখানে যেসব তাফসীর দেখা হয়েছে, সবগুলোই একে আগের বাক্যেরই ধারাবাহিকতা হিসেবে পড়ে।"
+          },
+          {
+            "en": "At-Tabari spells the sentence out in full. We bore witness against you, you who affirmed that Allah is your Lord, so that you would not say on that Day: we did not know this and were heedless of it; or say: our fathers associated partners before us, we were their offspring after them and followed their way, so will You destroy us for the shirk of those of our fathers who committed it, and for our following their way in ignorance of the truth? As-Sa'di calls it a second argument they might bring, and Ma'arif al-Qur'an another possible excuse.",
+            "bn": "তাবারী পুরো বাক্যটা খুলে বলেন। তোমরা যারা স্বীকার করেছ যে আল্লাহই তোমাদের রব, তোমাদের বিরুদ্ধে আমরা সাক্ষী রইলাম, যাতে সেদিন তোমরা বলতে না পার, আমরা এটা জানতাম না, এ ব্যাপারে গাফেল ছিলাম। কিংবা বলতে না পার, আমাদের আগে বাপদাদারা শিরক করেছে, আমরা তাদের পরের বংশধর, তাদের পথেই চলেছি। তাহলে আমাদের পূর্বপুরুষদের মধ্যে যারা শিরক করেছে তাদের শিরকের জন্য, আর সত্য না জেনে তাদের পথে চলার জন্য কি আপনি আমাদের ধ্বংস করবেন? সা'দী একে বলেন তাদের সম্ভাব্য আরেকটি যুক্তি, আর মাআরিফুল কুরআন বলে আরেকটি সম্ভাব্য অজুহাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Copied, Step by Step",
+          "bn": "পায়ে পায়ে অনুকরণ"
+        },
+        "p": [
+          {
+            "en": "Innama ashraka aba'una min qabl: it was only our fathers who associated partners, before. The word innama narrows the guilt to the fathers, and min qabl places it before the speakers were born. Then wa-kunna dhurriyyatan min ba'dihim: and we were offspring after them. Al-Qurtubi notes that dhurriyya can mean one child or many, and that here it is plural. He glosses the clause in two words, iqtadayna bihim: we took them as our model. Al-Baghawi says the same: we were their followers, so we imitated them.",
+            "bn": "ইন্নামা আশরাকা আবাউনা মিন কাবল: শিরক তো করেছিল কেবল আমাদের বাপদাদারা, আগে। ‘ইন্নামা’ শব্দটি দোষটাকে পূর্বপুরুষদের মধ্যেই সীমিত করে দেয়, আর ‘মিন কাবল’ সেটাকে ঠেলে দেয় বক্তাদের জন্মেরও আগে। তারপর ওয়া কুন্না যুররিয়্যাতাম মিম বা'দিহিম: আর আমরা ছিলাম তাদের পরের বংশধর। কুরতুবী জানান, ‘যুররিয়্যা’ শব্দে একজন সন্তানও বোঝায়, অনেকেও বোঝায়, আর এখানে অর্থটা বহুবচনের। বাক্যাংশটির ব্যাখ্যা তিনি দেন দুই শব্দে, ইকতাদাইনা বিহিম: আমরা তাদের আদর্শ মেনে চলেছি। বাগাভীও একই কথা বলেন: আমরা ছিলাম তাদের অনুসারী, তাই তাদের অনুকরণ করেছি।"
+          },
+          {
+            "en": "Two commentators add a detail the verse leaves unspoken. The Muyassar and al-Baghawi both put into the plea: our fathers associated partners and broke the covenant, wa-naqadu al-'ahd, and we followed them. In their wording, the excuse admits that a covenant existed and that someone broke it; it only moves the breaking one generation back. As-Sa'di's paraphrase is vivid: hadhawna hadhwahum, we copied them step for step, and followed them in their falsehood.",
+            "bn": "আয়াতে যা মুখে বলা হয়নি, দুজন তাফসীরকার তা যোগ করেন। মুয়াসসার আর বাগাভী দুজনেই অজুহাতের ভেতরে এ কথা বসান: আমাদের বাপদাদারা শিরক করেছে আর অঙ্গীকার ভেঙেছে, ওয়া নাকাদুল আহদ, আমরা তাদের অনুসরণ করেছি। তাঁদের ভাষায় অজুহাতটা নিজেই মেনে নেয় যে একটা অঙ্গীকার ছিল, আর কেউ তা ভেঙেছে। সে শুধু ভাঙার দায়টা এক প্রজন্ম পিছিয়ে দেয়। সা'দীর ভাষা আরও জীবন্ত: হাযাওনা হাযওয়াহুম, আমরা পায়ে পায়ে তাদের নকল করেছি, তাদের বাতিলের পেছনে চলেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Falsifiers",
+          "bn": "মুবতিলূন কারা"
+        },
+        "p": [
+          {
+            "en": "A-fa-tuhlikuna bima fa'ala al-mubtilun: will You then destroy us for what the falsifiers did? The mubtilun are those who deal in batil, the false. At-Tabari defines them as those who made a false claim, abtalu fi da'wahum, in claiming a god other than Allah. The Muyassar reads them as those who rendered their deeds void, abtalu a'malahum, by making a partner with Allah in worship. Al-Baghawi folds the word into the fathers themselves: for the crime of our fathers, the falsifiers.",
+            "bn": "আফাতুহলিকুনা বিমা ফাআলাল মুবতিলূন: বাতিলপন্থীরা যা করেছে, তার জন্য কি আপনি আমাদের ধ্বংস করবেন? মুবতিলূন মানে যারা বাতিল নিয়ে কারবার করে। তাবারীর সংজ্ঞায় তারা সেই লোক, যারা আল্লাহ ছাড়া অন্য ইলাহের দাবি তুলে মিথ্যা দাবি করেছে, আবতালূ ফী দা'ওয়াহুম। মুয়াসসার বলে, তারা ইবাদতে আল্লাহর সঙ্গে শরিক বানিয়ে নিজেদের আমল বরবাদ করেছে, আবতালূ আ'মালাহুম। বাগাভী শব্দটাকে সরাসরি পূর্বপুরুষদের গায়ে বসিয়ে দেন: আমাদের বাতিলপন্থী বাপদাদাদের অপরাধের জন্য।"
+          },
+          {
+            "en": "Two of them also gloss the verb. Tuhlikuna is literally destroy us; the Muyassar and al-Baghawi both render it tu'adhdhibuna, punish us, so the fear inside the plea is punishment. Then notice how the sentence is built. The speakers never say what they themselves did. Their fathers did it, the falsifiers did it; they were only offspring, arriving afterwards. The whole plea is assembled from other people's actions, and that is the very thing the verse is about to refuse.",
+            "bn": "দুজন ক্রিয়াপদটারও ব্যাখ্যা দেন। তুহলিকুনা শব্দের সোজা অর্থ আমাদের ধ্বংস করবেন। মুয়াসসার আর বাগাভী দুজনেই এর জায়গায় বলেন তুআযযিবুনা, আমাদের শাস্তি দেবেন। অর্থাৎ অজুহাতের ভেতরে ভয়টা শাস্তির। এবার বাক্যের গড়নটা লক্ষ করুন। বক্তারা নিজেরা কী করেছে, একবারও বলে না। করেছে তাদের বাপদাদা, করেছে বাতিলপন্থীরা। তারা তো শুধু পরে আসা বংশধর। পুরো অজুহাতটা গাঁথা অন্যের কাজ দিয়ে, আর আয়াত ঠিক এটাকেই ফিরিয়ে দিতে যাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya' or Ta' in the Verb",
+          "bn": "ইয়া না তা, দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The verb is read two ways. At-Tabari reports that some readers of Makkah and Basra read an yaqulu with ya', lest they say, a statement about people absent, while most readers of Madina and Kufa read an taqulu with ta', as direct address from the witnesses to those witnessed against. Al-Qurtubi names Abu 'Amr among the ya' readers, in both verbs, an yaqulu and aw yaqulu, matching the third-person wording around them.",
+            "bn": "ক্রিয়াপদটি দুইভাবে পড়া হয়েছে। তাবারী জানান, মক্কা ও বসরার কিছু কারী পড়েছেন আন ইয়াকূলূ, ইয়া দিয়ে, অর্থাৎ যাতে তারা না বলে। এখানে কথাটা অনুপস্থিত লোকদের সম্পর্কে খবর। মদীনা ও কূফার অধিকাংশ কারী পড়েছেন আন তাকূলূ, তা দিয়ে। তখন এটা সাক্ষীদের পক্ষ থেকে যাদের বিরুদ্ধে সাক্ষ্য, তাদের সরাসরি সম্বোধন। কুরতুবী ইয়া-র কারীদের মধ্যে আবু আমরের নাম বলেন। তিনি দুটো ক্রিয়াই ইয়া দিয়ে পড়েছেন, আন ইয়াকূলূ ও আও ইয়াকূলূ, আশপাশের নাম পুরুষের শব্দগুলোর সঙ্গে মিল রেখে।"
+          },
+          {
+            "en": "The others, al-Qurtubi says, read ta' in both, tying them to the address that came first, am I not your Lord. The two commentators weigh the readings differently. At-Tabari's verdict is that both are sound in meaning and agree in interpretation though their words differ, since Arabs do this when relating speech, as in 3:187, where latubayyinunnahu is also read with ya'. Al-Qurtubi relays Makki choosing ta', for the soundness of its meaning and because the majority read it. Who spoke the word shahidna is taken up under 7:172.",
+            "bn": "কুরতুবী বলেন, বাকিরা দুটোই পড়েছেন তা দিয়ে, আগের সম্বোধনের সঙ্গে মিলিয়ে: আমি কি তোমাদের রব নই। দুই কিরাআতকে দুই তাফসীরকার এক পাল্লায় মাপেন না। তাবারীর রায়ে দুটোই অর্থে সঠিক। শব্দ আলাদা হলেও ব্যাখ্যা এক, কারণ কারও কথা বর্ণনা করার সময় আরবরা এমনটা করে থাকে। নমুনা হিসেবে তিনি দেখান ৩:১৮৭ আয়াত, যেখানে লাতুবাইয়্যিনুন্নাহু শব্দটি ইয়া দিয়েও পড়া হয়। আর কুরতুবী উদ্ধৃত করেন মাক্কীকে, যিনি তা-কে বেছে নিয়েছেন অর্থের বিশুদ্ধতার কারণে, আর অধিকাংশ কারী সেভাবে পড়েছেন বলে। শাহিদনা কথাটি কে বলেছিল, সে আলোচনা ৭:১৭২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Excuse for the Imitator",
+          "bn": "অন্ধ অনুসারীর অজুহাত নেই"
+        },
+        "p": [
+          {
+            "en": "The commentators fetched here agree that the plea is closed, and differ in how they close it. Al-Qurtubi reads will You then destroy us as meaning: You do not do this. The speakers, on that reading, are pleading that Allah would never punish them for someone else's deed. His reply is one short sentence: la 'udhra li-l-muqallid fi at-tawhid, there is no excuse for the imitator in the matter of Allah's oneness. Where the question is who your Lord is, having copied someone is not a defence.",
+            "bn": "এখানে দেখা তাফসীরগুলো একমত যে অজুহাতটা টেকে না। তবে কীভাবে টেকে না, সে ব্যাখ্যায় তারা আলাদা। কুরতুবী ‘আপনি কি আমাদের ধ্বংস করবেন’ প্রশ্নটার অর্থ করেন: আপনি তো এমন করেন না। এ পাঠে বক্তারা আসলে মিনতি করছে, অন্যের কাজের জন্য আল্লাহ তাদের শাস্তি দেবেন না। কুরতুবীর জবাব ছোট্ট একটা বাক্য: লা উযরা লিল মুকাল্লিদি ফিত তাওহীদ, তাওহীদের প্রশ্নে অন্ধ অনুসারীর কোনো অজুহাত নেই। প্রশ্ন যখন আপনার রব কে, তখন ‘আমি অমুককে দেখে করেছি’ কোনো আত্মপক্ষ নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an grants the plea its premise and turns it around. The verse, it says, holds that they will not be punished for the acts of their forefathers. It was their own fault and their apathetic attitude that brought on the disaster, because the covenant had sown the seed of truth in their hearts, and it was not hard to see that stones they shaped into idols, or fire, or trees, could never be their creator or help them in need.",
+            "bn": "মাআরিফুল কুরআন অজুহাতের মূল কথাটা মেনে নিয়ে তার মোড় ঘুরিয়ে দেয়। সেখানে বলা হয়েছে, আয়াতটির কথা হলো, পূর্বপুরুষদের কাজের জন্য তাদের শাস্তি হবে না। সর্বনাশ ডেকে এনেছে তাদের নিজেদের দোষ আর উদাসীনতা। কারণ অঙ্গীকার তাদের হৃদয়ে সত্যের বীজ বুনে দিয়েছিল। নিজের হাতে গড়া পাথরের মূর্তি, কিংবা আগুন বা গাছ যে তাদের স্রষ্টা হতে পারে না, প্রয়োজনে সাহায্যও করতে পারে না, এটা বোঝা তাদের জন্য কঠিন ছিল না।"
+          },
+          {
+            "en": "As-Sa'di places the answer inside the person. Allah has deposited in your natures what shows you that what your fathers held is false, and that the truth is what the messengers brought; this, he says, stands up to what you found your fathers upon, and rises above it. Al-Baghawi frames it as a reminder: once Allah has reminded them that the covenant on tawhid was taken, they cannot argue with words like these.",
+            "bn": "সা'দী জবাবটা খোঁজেন মানুষের নিজের ভেতরে। আল্লাহ তোমাদের ফিতরাতে এমন কিছু রেখে দিয়েছেন, যা দেখিয়ে দেয় বাপদাদারা যা ধরে ছিল তা বাতিল, আর সত্য সেটাই যা রাসূলরা নিয়ে এসেছেন। তিনি বলেন, এই জিনিস বাপদাদাকে যে পথে পেয়েছ তার মোকাবিলা করে, আর তাকে ছাড়িয়ে ওপরে ওঠে। বাগাভী বিষয়টা দেখেন স্মরণ করিয়ে দেওয়া হিসেবে। তাওহীদের উপর অঙ্গীকার নেওয়ার কথা আল্লাহ মনে করিয়ে দেওয়ার পর এমন কথা দিয়ে আর যুক্তি দেখানো তাদের পক্ষে সম্ভব নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Hunafa', Then Drawn Off",
+          "bn": "হানীফ সৃষ্টি, পরে বিপথে টানা"
+        },
+        "p": [
+          {
+            "en": "Under this passage Ibn Kathir pairs the verses with 30:30 and brings a hadith from Sahih Muslim (2865), from 'Iyad ibn Himar, part of a long sermon in which the Prophet ﷺ relays what his Lord taught him. In the quranx English it reads: \"I have created My servants as one having a natural inclination to the worship of Allah but it is Satan who turns them away from the right religion and he makes unlawful what has been declared lawful for them and he commands them to ascribe partnership with Me, although he has no justification for that.\"",
+            "bn": "এই অংশের ব্যাখ্যায় ইবন কাসীর আয়াতগুলোর পাশে রাখেন ৩০:৩০ আয়াত, সঙ্গে আনেন সহীহ মুসলিমের (২৮৬৫) একটি হাদীস, ইয়াদ ইবন হিমার (রাঃ) থেকে, যা দীর্ঘ এক খুতবার অংশ। সেখানে নবী ﷺ তাঁর রবের শেখানো কথা জানান: \"আমি আমার বান্দাদের সবাইকে হানীফ, একনিষ্ঠ করে সৃষ্টি করেছি। পরে শয়তানেরা তাদের কাছে এসে তাদের দ্বীন থেকে তাদের সরিয়ে নিয়েছে, আমি তাদের জন্য যা হালাল করেছিলাম তা তাদের উপর হারাম করেছে, আর তাদের হুকুম দিয়েছে আমার সঙ্গে এমন কিছুকে শরিক করতে, যার পক্ষে আমি কোনো দলিল নাযিল করিনি।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The hadith does not mention this verse; the pairing is Ibn Kathir's. But it describes the sequence the plea leaves out: people made upright, then drawn away by something that came later. The Qur'an repeats the fathers' excuse in other places and answers it each time. In this same surah, at 7:28, those who commit an indecency say they found their fathers doing it. In 2:170 the reply is: even though their fathers understood nothing and were not guided? In 43:24 a warner asks: even if I brought you better guidance than what you found your fathers upon?",
+            "bn": "হাদীসটিতে এ আয়াতের উল্লেখ নেই। দুটোকে পাশাপাশি রেখেছেন ইবন কাসীর। তবে অজুহাতটা যে ধাপগুলো চেপে যায়, হাদীসটি ঠিক সেগুলোই বলে: মানুষকে সোজা করে গড়া হয়েছিল, পরে আসা কিছু একটা তাকে টেনে সরিয়ে নিয়েছে। বাপদাদার অজুহাত কুরআনে আরও জায়গায় এসেছে, আর প্রতিবারই তার জবাবও এসেছে। এই সূরারই ৭:২৮ আয়াতে অশ্লীল কাজ করে লোকেরা বলে, বাপদাদাকে এমন করতে দেখেছি। ২:১৭০ আয়াতে জবাব আসে: তাদের বাপদাদা যদি কিছুই না বুঝে থাকে, হিদায়াতও না পেয়ে থাকে, তবুও? ৪৩:২৪ আয়াতে একজন সতর্ককারী জিজ্ঞেস করেন: বাপদাদাকে যে পথে পেয়েছ, তার চেয়ে ভালো পথনির্দেশ যদি আমি নিয়ে আসি, তবুও?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgotten, Yet Still Binding",
+          "bn": "ভুলে যাওয়া অঙ্গীকারের দায়"
+        },
+        "p": [
+          {
+            "en": "Here the commentators genuinely part. As-Sa'di calls his own reading, built on what was placed in human nature and on the signs, the correct reading of these verses. He reports the view that the proof meant here is the covenant taken when Allah drew Adam's offspring from his back, and rejects it: nothing in the verse points to it, he says, and no one remembers that covenant or has it cross his mind, so how would Allah argue against them with something of which they have no knowledge and no trace?",
+            "bn": "এখানে তাফসীরকারদের পথ সত্যিই আলাদা হয়ে যায়। সা'দী মানুষের ফিতরাতে রাখা জিনিস আর নিদর্শনের উপর দাঁড়ানো নিজের ব্যাখ্যাকেই এ আয়াতগুলোর সঠিক ব্যাখ্যা বলেন। তিনি সেই মতটিও উল্লেখ করেন, যাতে এখানকার প্রমাণ হলো সেই অঙ্গীকার, যা আল্লাহ আদমের পিঠ থেকে তাঁর বংশধরদের বের করে নিয়েছিলেন। তারপর মতটি নাকচ করেন। তাঁর কথায়, আয়াতে এর কোনো ইঙ্গিত নেই। ওই অঙ্গীকারের কথা কারও মনে নেই, কোনো মানুষের মাথায় তা আসেও না। যে বিষয়ের কোনো খবর বা চিহ্ন তাদের কাছে নেই, তা দিয়ে আল্লাহ তাদের বিরুদ্ধে প্রমাণ দাঁড় করাবেন কীভাবে?"
+          },
+          {
+            "en": "Al-Qurtubi relays an answer to exactly this objection, from at-Turtushi: the covenant binds human beings even though they do not remember it in this life, as a divorce binds a man who was witnessed pronouncing it and has since forgotten it. Al-Qurtubi adds that when people acknowledged their Lord and then grew distracted from Him, He reminded them through His prophets, and closed the reminder with the best of His chosen ones, so that His proof would stand against them. He cites 88:21 and 88:22: remind, for you are only a reminder; you are not a controller over them.",
+            "bn": "ঠিক এই আপত্তির একটা জবাব কুরতুবী উদ্ধৃত করেন তুরতুশী থেকে। এ জীবনে মনে না থাকলেও অঙ্গীকারটা মানুষের উপর বর্তায়, যেমন কেউ তালাক দিয়েছে আর তার সাক্ষীও আছে, পরে সে ভুলে গেলেও তালাক বহাল থাকে। কুরতুবী আরও বলেন, সৃষ্টিজগৎ আল্লাহকে রব বলে স্বীকার করার পর যখন তাঁর কথা ভুলে গেল, তিনি নবীদের মাধ্যমে তাদের স্মরণ করিয়ে দিলেন। সেই স্মরণ করানো শেষ করলেন তাঁর বাছাই করা বান্দাদের মধ্যে শ্রেষ্ঠজনকে দিয়ে, যাতে তাদের বিরুদ্ধে তাঁর প্রমাণ কায়েম হয়। তিনি উদ্ধৃত করেন ৮৮:২১ ও ৮৮:২২ আয়াত: তুমি উপদেশ দাও, তুমি তো একজন উপদেশদাতা মাত্র, তুমি তাদের উপর জবরদস্তিকারী নও।"
+          },
+          {
+            "en": "This page does not settle between them. As with the two readings on the 7:172 page, as-Sa'di's objection and at-Turtushi's reply stand side by side, each under its owner's name. On either reading the verse reaches the same end: the plea of inheritance does not hold. What they dispute is the proof itself, whether a covenant spoken once and binding even when forgotten, or a nature and a world of signs that are present every day.",
+            "bn": "এই পাতা দুই মতের মধ্যে কোনো রায় দেয় না। ৭:১৭২ আয়াতের পাতায় দুই ব্যাখ্যা যেমন পাশাপাশি রাখা, সা'দীর আপত্তি আর তুরতুশীর জবাবও তেমনি পাশাপাশি থাকবে, যার যার নামে। যেভাবেই পড়া হোক, আয়াত পৌঁছায় একই জায়গায়: উত্তরাধিকারের অজুহাত টেকে না। মতভেদ শুধু প্রমাণটা নিয়ে। সেটা কি একবার নেওয়া অঙ্গীকার, যা ভুলে গেলেও বহাল থাকে? নাকি ফিতরাত আর নিদর্শনে ভরা এক জগৎ, যা প্রতিদিনই চোখের সামনে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Plea Reaches",
+          "bn": "অজুহাতটা কাদের মুখে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets out three positions on whom the verse covers. By the first, its wording leaves out anyone whose fathers were not idolaters. By the second, it is specific to those from whom the covenant was taken on the tongues of the prophets. By the third, it is general to all people, since everyone knows that he was once a child who was fed and raised, and that he has One who governs him and created him; that, on this view, is what made them testify over themselves means.",
+            "bn": "আয়াতটি কাদের বেলায় খাটে, এ নিয়ে কুরতুবী তিনটি মত উল্লেখ করেন। প্রথম মতে, আয়াতের শব্দ থেকেই বাদ পড়ে যায় তারা, যাদের বাপদাদা মুশরিক ছিল না। দ্বিতীয় মতে, এটা কেবল তাদের জন্য, যাদের কাছ থেকে নবীদের মুখে অঙ্গীকার নেওয়া হয়েছে। তৃতীয় মতে, এটা সব মানুষের জন্য। কারণ প্রত্যেকেই জানে, একসময় সে শিশু ছিল, তাকে খাইয়ে-পরিয়ে বড় করা হয়েছে, আর তার একজন পরিচালক ও স্রষ্টা আছেন। এ মতে ‘তাদেরকে তাদের নিজেদের উপর সাক্ষী বানালেন’ কথাটির অর্থ এটাই।"
+          },
+          {
+            "en": "Al-Qurtubi also reports that some argued from this verse that whoever dies young enters Paradise, because of his affirmation in the first covenant, while whoever reaches the age of reason is not sufficed by it. Those who hold this say the children of idolaters are in Paradise, and al-Qurtubi calls that the sound view in this chapter. He says plainly that the question is disputed, because the reports differ, and defers the fuller discussion to Surat ar-Rum. This page records his view as his and leaves the dispute where he found it.",
+            "bn": "কুরতুবী আরও জানান, কেউ কেউ এ আয়াত থেকে দলিল নিয়েছেন যে ছোট বয়সে যে মারা যায় সে জান্নাতে যাবে, প্রথম অঙ্গীকারে তার স্বীকারোক্তির কারণে। আর যে বুদ্ধির বয়সে পৌঁছায়, প্রথম অঙ্গীকার তার জন্য যথেষ্ট নয়। এ মতের লোকেরা বলেন, মুশরিকদের শিশুরা জান্নাতে, আর কুরতুবী একে এ অধ্যায়ের সঠিক মত বলেন। তবে তিনি খোলাখুলি স্বীকার করেন, বর্ণনাগুলো ভিন্ন বলে বিষয়টিতে মতভেদ আছে। বিস্তারিত আলোচনা তিনি রেখে দেন সূরা রূমের জন্য। এই পাতা তাঁর মতকে তাঁর মত হিসেবেই রাখে, আর মতভেদটা যেমন পেয়েছে তেমনই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing What Was Handed Down",
+          "bn": "হাতে পাওয়া দ্বীন যাচাই"
+        },
+        "p": [
+          {
+            "en": "The verse closes an excuse, and it licenses nothing else. It describes what people will say about their own fathers on the Day of Resurrection. It gives no one licence to pass judgement on anyone's parents or ancestors, or on any living person or community. The verse after it, 7:174, says: thus We detail the signs, so that perhaps they will return. The door it names is return. After that, 7:175 turns to a man who was given the signs and slipped out of them.",
+            "bn": "আয়াতটি একটা অজুহাতের পথ বন্ধ করে, এর বাইরে আর কোনো কিছুর অনুমতি দেয় না। কিয়ামতের দিন মানুষ নিজের বাপদাদা সম্পর্কে কী বলবে, আয়াত শুধু সেটাই বর্ণনা করে। কারও বাবা-মা বা পূর্বপুরুষের বিচার করার অনুমতি এটা কাউকে দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধেও না। পরের আয়াত, ৭:১৭৪, বলে: এভাবেই আমি নিদর্শনগুলো বিশদভাবে বর্ণনা করি, যাতে তারা ফিরে আসে। দরজাটার নাম ফিরে আসা। এর পরেই ৭:১৭৫ আয়াত বলে এমন এক লোকের কথা, যাকে নিদর্শন দেওয়া হয়েছিল, আর সে সেগুলো থেকে খসে বেরিয়ে গেল।"
+          },
+          {
+            "en": "For the reader the verse becomes a question about inheritance. Everyone receives a religion before he can examine it: words, habits, what the household honours and what it fears. The plea in this verse treats that as the end of the matter; the verse treats it as the beginning. A prayer fits it: O Allah, let me keep what my parents gave me that is true, set down what is not, and never look on them with contempt. And a question to carry: which of my beliefs have I ever looked at, and which have I only received?",
+            "bn": "পাঠকের কাছে আয়াতটি উত্তরাধিকার নিয়ে একটা প্রশ্ন হয়ে দাঁড়ায়। যাচাই করার বয়স হওয়ার আগেই প্রত্যেকে একটা দ্বীন হাতে পায়: কিছু কথা, কিছু অভ্যাস, ঘরে কীসের সম্মান আর কীসের ভয়। আয়াতের অজুহাতটা এখানেই কথা শেষ করে দেয়, আর আয়াত এখান থেকেই শুরু করে। একটা দোয়া এখানে মানায়: হে আল্লাহ, বাবা-মা আমাকে যা দিয়েছেন তার মধ্যে যা সত্য তা ধরে রাখার তাওফীক দিন, যা সত্য নয় তা নামিয়ে রাখার শক্তি দিন, আর তাদের প্রতি কখনো তাচ্ছিল্য আসতে দেবেন না। আর সঙ্গে রাখার মতো একটা প্রশ্ন: আমার কোন বিশ্বাস আমি কখনো খুঁটিয়ে দেখেছি, আর কোনটা শুধু হাতে পেয়েছি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:176": {
     "sections": [
       {
