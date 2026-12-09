@@ -1191,6 +1191,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:17-18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Worshipper and Worshipped Summoned",
+          "bn": "পূজারি ও পূজিত একসঙ্গে হাজির"
+        },
+        "p": [
+          {
+            "en": "These two verses come straight after 25:15 and 25:16, where the Fire is set beside the Garden of eternity. Wa-yawma yahshuruhum: and the Day He gathers them, together with what they worship besides Allah. At-Tabari names the gathered as those who denied the Hour, the worshippers of idols, which ties them back to 25:11. As-Sa'di says the passage tells of the idolaters and their partners on the Day of Resurrection: the partners disown them, and their striving comes to nothing.",
+            "bn": "এ দুই আয়াত এসেছে ২৫:১৫ ও ২৫:১৬ আয়াতের ঠিক পরে, যেখানে আগুনকে রাখা হয়েছে চিরস্থায়ী জান্নাতের পাশে। ওয়া ইয়াওমা ইয়াহশুরুহুম: যেদিন তিনি তাদের একত্র করবেন, আর আল্লাহকে ছেড়ে তারা যাদের ইবাদত করত তাদেরও। তাবারী বলেন, এখানে যাদের জড়ো করা হবে তারা কিয়ামাত অস্বীকারকারী মূর্তিপূজারি। ফলে আয়াতটি গিয়ে মেলে ২৫:১১ আয়াতের সঙ্গে। সা'দীর ভাষায়, এখানে কিয়ামাতের দিনে মুশরিক আর তাদের শরিকদের অবস্থার খবর দেওয়া হচ্ছে। শরিকেরা তাদের থেকে নিজেদের দায় ঝেড়ে ফেলবে, আর তাদের সব চেষ্টা বৃথা যাবে।"
+          },
+          {
+            "en": "Then comes the question: a-antum adlaltum 'ibadi ha'ula'i am hum dallu as-sabil? Did you lead these servants of Mine astray, or did they stray from the way themselves? The words are spoken to the worshipped, yet the commentators agree on whom they are aimed at. Al-Qurtubi calls it a question of rebuke to the disbelievers. As-Sa'di says Allah addresses the worshipped by way of reproach to those who worshipped them. Ibn Kathir opens his comment by calling the whole scene the reproach of the disbelievers for what they worshipped.",
+            "bn": "তারপর প্রশ্ন: আআনতুম আদলালতুম ইবাদী হাউলায়ি আম হুম দাল্লুস সাবীল? তোমরাই কি আমার এই বান্দাদের পথভ্রষ্ট করেছিলে, নাকি তারা নিজেরাই পথ হারিয়েছিল? কথাগুলো বলা হচ্ছে যাদের ইবাদত করা হতো তাদের উদ্দেশে। কিন্তু নিশানা আসলে কারা, সে ব্যাপারে তাফসীরকারেরা একমত। কুরতুবী একে বলেন কাফিরদের প্রতি ভর্ৎসনার প্রশ্ন। সা'দী বলেন, আল্লাহ পূজিতদের সম্বোধন করছেন তাদের পূজারিদের ধমক দেওয়ার জন্য। ইবন কাসীরও তাঁর আলোচনা শুরু করেন এ কথা দিয়ে যে, পুরো দৃশ্যটাই কাফিরদের উপাসনার জন্য তাদের তিরস্কার।"
+          },
+          {
+            "en": "The question does not seek something Allah does not know. Ibn Kathir unfolds it: did you call these people to worship you instead of Me, or did they worship you of their own accord, with no call from you? He and as-Sa'di both set it beside 5:116 and 5:117, where 'Isa (AS) is asked whether he told people to take him and his mother as gods. He answers with the same first word, subhanak, and says, You know what is in my self.",
+            "bn": "প্রশ্নটা এমন কিছু জানার জন্য নয় যা আল্লাহর অজানা। ইবন কাসীর তা খুলে বলেন: তোমরা কি এদের ডেকেছিলে আমাকে ছেড়ে তোমাদের ইবাদত করতে, নাকি তোমাদের কোনো ডাক ছাড়াই এরা নিজেরা তোমাদের পূজা করেছে? তিনি আর সা'দী দুজনেই এর পাশে রাখেন ৫:১১৬ ও ৫:১১৭ আয়াত। সেখানে ঈসা (আঃ)-কে জিজ্ঞেস করা হয়, তিনি কি মানুষকে বলেছিলেন তাঁকে আর তাঁর মাকে ইলাহ বানাতে। তিনিও জবাব শুরু করেন সুবহানাকা দিয়ে, আর বলেন, আমার মনে যা আছে তুমি তা জানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Are the Worshipped Here?",
+          "bn": "এখানে পূজিত কারা?"
+        },
+        "p": [
+          {
+            "en": "The commentators do not agree on who stands beside the worshippers. At-Tabari gives Mujahid's answer through two chains, one via Ibn Abi Najih and one via Ibn Jurayj: 'Isa, 'Uzayr and the angels. Ibn Kathir quotes the same words from Mujahid. At-Tabari's own gloss is wider, the angels, humans and jinn whom people worshipped besides Allah. On the next verse he names the speakers of the reply as the angels whom these idolaters worshipped, and 'Isa (AS).",
+            "bn": "পূজারিদের পাশে কারা দাঁড়াবে, এ নিয়ে তাফসীরকারেরা একমত নন। তাবারী মুজাহিদের জবাব দুটি সনদে এনেছেন, একটি ইবন আবী নাজীহের মাধ্যমে, অন্যটি ইবন জুরাইজের মাধ্যমে: ঈসা, উযাইর ও ফেরেশতারা। ইবন কাসীরও মুজাহিদের এই কথাটিই উদ্ধৃত করেন। তবে তাবারীর নিজের ব্যাখ্যা আরও বিস্তৃত। তাঁর মতে এরা সেই ফেরেশতা, মানুষ ও জিন, আল্লাহকে ছেড়ে যাদের ইবাদত করা হতো। পরের আয়াতে তিনি জবাবদাতাদের নাম বলেন: এই মুশরিকরা যে ফেরেশতাদের পূজা করত তারা, আর ঈসা (আঃ)।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi widen Mujahid's list and then set a second view against it. Al-Qurtubi reports from Mujahid and Ibn Jurayj the angels, humans, jinn, the Messiah and 'Uzayr; al-Baghawi reports from Mujahid the angels, jinn, humans, 'Isa and 'Uzayr. Against this, al-Qurtubi gives ad-Dahhak and 'Ikrima, and al-Baghawi gives 'Ikrima, ad-Dahhak and al-Kalbi, for a plain answer: the idols.",
+            "bn": "কুরতুবী আর বাগাভী মুজাহিদের তালিকা আরও লম্বা করেন, তারপর এর বিপরীতে আরেকটি মত রাখেন। কুরতুবী মুজাহিদ ও ইবন জুরাইজ থেকে বর্ণনা করেন: ফেরেশতা, মানুষ, জিন, মাসীহ আর উযাইর। বাগাভী মুজাহিদ থেকে আনেন: ফেরেশতা, জিন, মানুষ, ঈসা ও উযাইর। এর উল্টো দিকে কুরতুবী দাহহাক ও ইকরিমার নাম নেন, আর বাগাভী নেন ইকরিমা, দাহহাক ও কালবীর নাম। তাঁদের জবাব সোজা: মূর্তিগুলো।"
+          },
+          {
+            "en": "That reading raises an obvious question, and al-Qurtubi puts it himself: if the idols are gathered, how can they speak when they are lifeless matter? His answer is that Allah makes them speak on the Day of Resurrection, as He makes hands and feet speak. Ibn Kathir keeps the wording open, the angels and others. The sources leave both answers standing, and so do we. Either way the reply in the next verse belongs to those who were worshipped, not to those who worshipped them.",
+            "bn": "এই ব্যাখ্যায় একটা প্রশ্ন স্বাভাবিকভাবেই ওঠে, আর কুরতুবী নিজেই তা তোলেন। মূর্তিদের যদি হাজির করা হয়, তবে প্রাণহীন জড় বস্তু কথা বলবে কীভাবে? তাঁর জবাব: কিয়ামাতের দিন আল্লাহ তাদের কথা বলাবেন, যেমন তিনি হাত-পাকে কথা বলাবেন। ইবন কাসীর শব্দটা খোলা রাখেন: ফেরেশতা ও অন্যরা। উৎসগুলো দুই জবাবই রেখে দিয়েছে, আমরাও কোনোটির পক্ষ নিচ্ছি না। যে ব্যাখ্যাই ধরা হোক, পরের আয়াতের জবাব পূজিতদের মুখের কথা, পূজারিদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Gathers, or We Gather",
+          "bn": "তিনি জড়ো করেন, না আমরা"
+        },
+        "p": [
+          {
+            "en": "The verse has two well-known readings at its opening. Al-Baghawi lists them: yahshuruhum, He will gather them, with the letter ya', was read by Ibn Kathir (the reader 'Abd Allah ibn Kathir, not the commentator), Abu Ja'far, Ya'qub and Hafs; the rest read nahshuruhum, We will gather them. For the verb that follows, all read fa-yaqulu, and He will say, except Ibn 'Amir, who read fa-naqulu, and We will say. Hafs's reading gives He gathers and He says.",
+            "bn": "আয়াতের শুরুতে দুটি প্রসিদ্ধ কিরাআত আছে। বাগাভী তালিকা দেন: ইয়া অক্ষর দিয়ে ইয়াহশুরুহুম, তিনি তাদের জড়ো করবেন, পড়েছেন ইবন কাসীর (কারী আবদুল্লাহ ইবন কাসীর, তাফসীরকার নন), আবু জা'ফর, ইয়াকূব ও হাফস। বাকিরা পড়েছেন নাহশুরুহুম, আমি তাদের জড়ো করব। পরের ক্রিয়াটি সবাই পড়েছেন ফা-ইয়াকূলু, তিনি বলবেন। ব্যতিক্রম শুধু ইবন আমির, তিনি পড়েছেন ফা-নাকূলু, আমি বলব। হাফসের কিরাআতে: তিনি জড়ো করবেন, তিনি বলবেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds names to the ya' side, among them Ibn Muhaysin, Humayd, and Abu 'Amr in ad-Duri's transmission, and says Abu 'Ubayd and Abu Hatim chose it because of the words around it: 'ala rabbika just before, in 25:16, and 'ibadi, My servants, just after. The nun, he says, is the plural of majesty. At-Tabari sets the two readings side by side and closes the question: both are well known and close in meaning, and whichever a reader follows, he is right.",
+            "bn": "কুরতুবী ইয়া-র পক্ষে আরও কিছু নাম যোগ করেন। তাঁদের মধ্যে আছেন ইবন মুহাইসিন, হুমাইদ, আর দূরীর বর্ণনায় আবু আমর। তিনি বলেন, আবু উবাইদ ও আবু হাতিম এ কিরাআত বেছে নিয়েছেন আশপাশের শব্দের কারণে। ঠিক আগে ২৫:১৬ আয়াতে আছে আলা রাব্বিকা, তোমার রবের উপর। আর ঠিক পরে আছে ইবাদী, আমার বান্দারা। তাঁর মতে নূন এসেছে মহিমা প্রকাশের বহুবচন হিসেবে। তাবারী দুই কিরাআত পাশাপাশি রেখে প্রশ্নটার মীমাংসা করেন: দুটিই প্রসিদ্ধ, অর্থও কাছাকাছি। যে যেটা পড়ে, সে ঠিকই পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glory to You Before Anything",
+          "bn": "সবার আগে তাঁর পবিত্রতা"
+        },
+        "p": [
+          {
+            "en": "The reply opens with qalu subhanak, they will say: Glory be to You. Al-Baghawi glosses it as declaring Allah far above having any god beside Him. As-Sa'di says they declared Him free of the idolaters' shirk and cleared themselves of it. At-Tabari has the angels and 'Isa say, in effect: we declare You exalted, and free of what these idolaters ascribed to You. The order matters; their own innocence comes second.",
+            "bn": "জবাব শুরু হয় কালূ সুবহানাকা দিয়ে, তারা বলবে: তুমি পবিত্র। বাগাভীর ব্যাখ্যায়, তাঁর সঙ্গে অন্য কোনো ইলাহ থাকা থেকে তারা আল্লাহকে পবিত্র ঘোষণা করল। সা'দী বলেন, মুশরিকদের শিরক থেকে তারা তাঁকে পবিত্র বলল, আর নিজেদেরও তা থেকে মুক্ত করল। তাবারীর ভাষায় ফেরেশতারা ও ঈসা যেন বলছে: আমরা তোমার মহিমা ঘোষণা করি, এই মুশরিকরা তোমার প্রতি যা আরোপ করেছে তা থেকে তুমি মুক্ত। ক্রমটা লক্ষ করার মতো। নিজেদের নির্দোষ হওয়ার কথা আসে পরে।"
+          },
+          {
+            "en": "Then: ma kana yanbaghi lana an nattakhidha min dunika min awliya', it was not for us to take any patrons besides You. At-Tabari and al-Baghawi read it as loyalty: it was never for us to befriend Your enemies; You are our patron, not they. A second meaning, which al-Baghawi brings with it is said, turns on worship: it was not for us to order them to worship us while we worship You. As-Sa'di draws it out: if we ourselves need to worship You and disown the worship of others, how would we command anyone to worship us?",
+            "bn": "তারপর: মা কানা ইয়ানবাগী লানা আন নাত্তাখিযা মিন দূনিকা মিন আওলিয়া, তোমাকে ছেড়ে কোনো অভিভাবক গ্রহণ করা আমাদের কাজ ছিল না। তাবারী ও বাগাভী একে বন্ধুত্বের কথা হিসেবে পড়েন। তোমার শত্রুদের সঙ্গে বন্ধুত্ব করা আমাদের সাজে না, তুমিই আমাদের অভিভাবক, ওরা নয়। দ্বিতীয় অর্থটি বাগাভী আনেন 'বলা হয়' দিয়ে, আর তা ইবাদত নিয়ে। আমরা নিজেরাই তোমার ইবাদত করি, তাহলে ওদের কীভাবে বলব আমাদের ইবাদত করতে? সা'দী কথাটা আরও খুলে বলেন। তোমার ইবাদত আমাদের নিজেদেরই প্রয়োজন, অন্যের ইবাদত থেকে আমরা মুক্ত। এমন অবস্থায় কাউকে আমাদের ইবাদতের হুকুম দেব কী করে?"
+          },
+          {
+            "en": "Ibn Kathir joins the two: it is not for any created being, neither us nor them, to worship anyone but You; we did not call them to it, they did it of their own accord, without our command or approval, and we are clear of them and their worship. He, at-Tabari and as-Sa'di set the reply beside 34:40 and 34:41, where the angels say, You are our patron, not they. As-Sa'di adds 46:6: when people are gathered, the ones they called on become their enemies and deny their worship.",
+            "bn": "ইবন কাসীর দুই অর্থ এক করে দেন। কোনো সৃষ্টির জন্যই, আমাদের জন্যও না, ওদের জন্যও না, তোমাকে ছেড়ে অন্য কারও ইবাদত বৈধ নয়। আমরা ওদের এদিকে ডাকিনি। ওরা নিজের ইচ্ছায় করেছে, আমাদের হুকুম বা সম্মতি ছাড়াই। ওদের থেকে আর ওদের ইবাদত থেকে আমরা মুক্ত। তিনি, তাবারী ও সা'দী এ জবাবের পাশে রাখেন ৩৪:৪০ ও ৩৪:৪১ আয়াত, যেখানে ফেরেশতারা বলে, তুমিই আমাদের অভিভাবক, ওরা নয়। সা'দী এর সঙ্গে যোগ করেন ৪৬:৬ আয়াত: মানুষকে যখন জড়ো করা হবে, যাদের তারা ডাকত তারাই হয়ে যাবে তাদের শত্রু, আর তাদের ইবাদতকে অস্বীকার করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking Patrons, or Being Taken",
+          "bn": "অভিভাবক গ্রহণ, নাকি গৃহীত হওয়া"
+        },
+        "p": [
+          {
+            "en": "Most readers say nattakhidha, that we take. At-Tabari and al-Qurtubi report that al-Hasan and Abu Ja'far, Yazid ibn al-Qa'qa', read nuttakhadha, that we be taken: it was not for us to be taken as patrons besides You. At-Tabari explains it: the worshipped disown before Allah that it was ever theirs to be worshipped besides Him, as 'Isa (AS) answers in 5:116 and 5:117. Ibn Kathir gives the same meaning, none should worship us, for we are Your servants in need of You, and calls it close to the first.",
+            "bn": "অধিকাংশ কারী পড়েন নাত্তাখিযা, আমরা গ্রহণ করব। তাবারী ও কুরতুবী জানান, হাসান আর আবু জা'ফর ইয়াযীদ ইবনুল কা'কা পড়েছেন নুত্তাখাযা, আমাদের গ্রহণ করা হবে। অর্থাৎ তোমাকে ছেড়ে আমাদের অভিভাবক বানানো হোক, এটা আমাদের প্রাপ্য ছিল না। তাবারীর ব্যাখ্যায়, আল্লাহকে ছেড়ে তাদের ইবাদত করা হবে, এমন অধিকার কখনো তাদের ছিল বলে পূজিতরা আল্লাহর সামনে অস্বীকার করছে, যেমন ৫:১১৬ ও ৫:১১৭ আয়াতে ঈসা (আঃ) জবাব দেন। ইবন কাসীরও একই অর্থ দেন: কেউ আমাদের ইবাদত করুক, তা সাজে না, আমরা তো তোমার বান্দা, তোমার মুখাপেক্ষী। তাঁর মতে এ অর্থ প্রথমটির কাছাকাছি।"
+          },
+          {
+            "en": "At-Tabari prefers the active reading and gives three reasons: the readers' agreement on it; the parallel in 34:40 and 34:41, where the angels disown any patron but Allah; and a point of Arabic, that this negating min goes on a noun, not on a predicate. Al-Qurtubi reports a grammatical objection from Abu 'Amr ibn al-'Ala', 'Isa ibn 'Umar and Abu 'Ubayda, which an-Nahhas found persuasive. Al-Baghawi explains the passive reading another way, with the second min as a connective, a view al-Qurtubi also records. We record the debate as theirs and rule on no reading.",
+            "bn": "তাবারী কর্তৃবাচ্য কিরাআতটিকে অগ্রাধিকার দেন, আর তিনটি কারণ বলেন। প্রথমত, কারীরা এ কিরাআতে একমত। দ্বিতীয়ত, ৩৪:৪০ ও ৩৪:৪১ আয়াতে একই ঘটনা আছে, যেখানে ফেরেশতারা আল্লাহ ছাড়া অন্য অভিভাবককে অস্বীকার করে। তৃতীয়ত আরবি ভাষার একটি নিয়ম: না-বাচক এই মিন বসে বিশেষ্যের উপর, বিধেয়ের উপর নয়। কুরতুবী আবু আমর ইবনুল আলা, ঈসা ইবন উমার ও আবু উবাইদার একটি ব্যাকরণগত আপত্তি উল্লেখ করেন, আর জানান নাহহাস সেই যুক্তিকে জোরালো মনে করেছেন। বাগাভী কর্মবাচ্য কিরাআতটি ভিন্নভাবে ব্যাখ্যা করেন: সেখানে দ্বিতীয় মিন সংযোজক অব্যয়। কুরতুবীও এ মত উল্লেখ করেছেন। এ বিতর্ক আমরা তাঁদের কথা হিসেবেই রাখছি, কোনো কিরাআতের বিরুদ্ধে রায় দিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease That Wore Memory Away",
+          "bn": "যে আরাম স্মৃতি ক্ষইয়ে দিল"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin matta'tahum wa-aba'ahum: but You gave them and their fathers enjoyment. At-Tabari says wealth and health in this world. Al-Baghawi names long life, health and blessing. Al-Qurtubi gives health, wealth and long life, and places it after the messengers had died. Ibn Kathir puts it as time: so long a span passed over them that they forgot. As-Sa'di speaks of the pleasures of this world, its desires and the self's pursuits, and the Muyassar of wealth and well-being.",
+            "bn": "ওয়া লাকিন মাত্তা'তাহুম ওয়া আবাআহুম: বরং তুমি ওদের আর ওদের বাপ-দাদাদের ভোগের সামগ্রী দিয়েছিলে। তাবারী বলেন, দুনিয়ার ধনসম্পদ আর সুস্বাস্থ্য। বাগাভী বলেন দীর্ঘ আয়ু, সুস্থতা ও নিয়ামতের কথা। কুরতুবী বলেন সুস্থতা, সচ্ছলতা ও দীর্ঘ জীবন, আর তা রাসূলদের মৃত্যুর পরের কালে। ইবন কাসীর একে দেখেন সময়ের হিসাবে: এত লম্বা কাল ওদের উপর দিয়ে গেল যে ওরা ভুলে গেল। সা'দী বলেন দুনিয়ার স্বাদ, কামনা আর মনের চাহিদার কথা। মুয়াসসার বলে সম্পদ আর নিরাপদ সুস্থ জীবনের কথা।"
+          },
+          {
+            "en": "Hatta nasu adh-dhikr: until they forgot the dhikr. Al-Qurtubi records two views. Ibn Zayd says it is the Qur'an sent down on the messengers, which they left unpractised; the other view makes it gratitude for the kindness and favours shown them. Ibn Kathir reads it as what was sent down through the messengers, the call to worship Allah alone. Al-Baghawi says they left the admonition and faith in the Qur'an, and adds, with it is said, that they left remembrance of You and grew heedless.",
+            "bn": "হাত্তা নাসুয যিকর: শেষে তারা যিকর ভুলে গেল। কুরতুবী দুটি মত উল্লেখ করেন। ইবন যায়দ বলেন, এ হলো রাসূলদের উপর নাজিল হওয়া কুরআন, যার উপর আমল তারা ছেড়ে দিয়েছিল। অন্য মতে, এ হলো তাদের প্রতি যে দয়া ও নিয়ামত দেখানো হয়েছিল, তার শোকর। ইবন কাসীরের মতে, রাসূলদের মাধ্যমে যা নাজিল হয়েছিল, অর্থাৎ এক আল্লাহর ইবাদতের দাওয়াত, তারা সেটাই ভুলে গিয়েছিল। বাগাভী বলেন, তারা উপদেশ আর কুরআনের প্রতি ঈমান ছেড়ে দিয়েছিল। 'বলা হয়' দিয়ে তিনি আরেকটি অর্থ যোগ করেন: তারা তোমার জিকির ছেড়ে দিয়ে গাফিল হয়ে গিয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi's own gloss ties the forgetting to what followed: they left remembrance of You and set up partners with You, out of exultation and ignorance, and worshipped us without our command. As-Sa'di finds a structure in the reply. The worshipped name what stood in the way of guidance, the enjoyment that turned them from it, and what was missing that guidance needs, any good in them. Where the requirement is absent and the obstacle present, he says, every kind of harm is found.",
+            "bn": "কুরতুবীর নিজের ব্যাখ্যায় ভুলে যাওয়ার সঙ্গে পরের ঘটনাটাও জোড়া লাগে। তারা তোমার জিকির ছেড়ে দিল, অহংকারে আর অজ্ঞতায় তোমার সঙ্গে শরিক করল, আর আমাদের হুকুম ছাড়াই আমাদের পূজা করল। সা'দী এ জবাবের ভেতরে একটা কাঠামো দেখেন। পূজিতরা দুটি জিনিসের কথা বলে। একটি হিদায়াতের পথে বাধা, সেই ভোগবিলাস যা তাদের সঠিক পথ থেকে ফিরিয়ে রেখেছিল। অন্যটি হিদায়াতের জন্য যা দরকার তার অভাব: তাদের মধ্যে কোনো কল্যাণ ছিল না। তিনি বলেন, যেখানে প্রয়োজনীয় জিনিসটি নেই আর বাধাটি আছে, সেখানে সব রকমের অনিষ্টই পাওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unsold Goods, Unsown Land",
+          "bn": "অবিক্রীত পণ্য, অনাবাদি জমি"
+        },
+        "p": [
+          {
+            "en": "Wa-kanu qawman bura: and they were a people bur. Through the chain of 'Ali from Ibn 'Abbas, at-Tabari gives halka, perished, and Mujahid says the same. Al-Hasan says those with no good in them; Ibn Zayd, nothing of good in them at all; and Ibn Kathir adds that Malik relays the same from az-Zuhri. A second chain in at-Tabari has Ibn 'Abbas say: a people whose deeds were already gone while they were still in this world, with no righteous deeds to their name.",
+            "bn": "ওয়া কানূ কাওমান বূরা: আর তারা ছিল এক বূর জাতি। আলীর সূত্রে ইবন আব্বাস থেকে তাবারী অর্থ আনেন হালকা, অর্থাৎ ধ্বংসপ্রাপ্ত। মুজাহিদও একই কথা বলেন। হাসান বলেন, যাদের মধ্যে কোনো কল্যাণ নেই। ইবন যায়দের ভাষায়, কল্যাণের কিছুই তাদের মধ্যে নেই। ইবন কাসীর জানান, মালিকও যুহরী থেকে একই অর্থ বর্ণনা করেছেন। তাবারীর আরেকটি সনদে ইবন আব্বাস বলেন: এরা এমন লোক, দুনিয়াতে থাকতেই যাদের আমল বরবাদ হয়ে গিয়েছিল, কোনো নেক আমল তাদের ছিল না।"
+          },
+          {
+            "en": "The word's roots in daily speech give the picture. At-Tabari says bur serves for one and for many, as in their homes became bur, empty, and that a market or food is said to go bur when no one seeks or buys it, so that it is like something perished. Al-Qurtubi reports Shahr ibn Hawshab: bawar is corruption and stagnation, from goods that fail to sell. Al-Hasan, in al-Qurtubi, takes it from land left unsown. At-Tabari concludes that here it means their deeds were void, not having been done for Allah.",
+            "bn": "শব্দটির শিকড় রোজকার কথাবার্তায়, আর সেখান থেকেই ছবিটা ফোটে। তাবারী বলেন, বূর একজনের জন্যও বসে, অনেকের জন্যও। যেমন বলা হয়, তাদের ঘরবাড়ি বূর হয়ে গেল, মানে খালি পড়ে রইল। বাজার বা খাবারের বেলায়ও বলা হয়, যখন কেউ তা চায় না, কেনে না, ফলে তা যেন ধ্বংস হয়ে যাওয়া জিনিস। কুরতুবী শাহর ইবন হাওশাবের কথা আনেন: বাওয়ার মানে নষ্ট হওয়া আর অচল হয়ে পড়া, যেমন পণ্য বিক্রি না হয়ে পড়ে থাকে। কুরতুবীর বর্ণনায় হাসান শব্দটি নেন অনাবাদি জমি থেকে, যেখানে ফসল হয় না। তাবারীর সিদ্ধান্ত: এখানে অর্থ হলো, তাদের আমল বাতিল ছিল, কারণ তা আল্লাহর জন্য ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir cites a line by Ibn az-Zib'ara, said when he accepted Islam, and at-Tabari cites it as witness to the word: O Messenger of the Sovereign, my tongue now mends what it tore when I was bur (our translation). Al-Qurtubi also relays, with no chain or source, a saying of Abu d-Darda' to the people of Hims and a short narration that use the word; we build nothing on either. None of the commentaries we read attaches a sound hadith to these two verses.",
+            "bn": "ইবন কাসীর ইবনুয যিবা'রার একটি কবিতার চরণ আনেন, যা তিনি ইসলাম গ্রহণের সময় বলেছিলেন। তাবারীও শব্দটির সাক্ষী হিসেবে চরণটি উদ্ধৃত করেন: হে মালিকের রাসূল, আমি যখন বূর ছিলাম, তখন যা ছিঁড়েছিলাম, আমার জিহ্বা এখন তা সেলাই করছে (আমাদের অনুবাদ)। কুরতুবী কোনো সনদ বা উৎস ছাড়াই আবুদ দারদা (রাঃ)-এর হিমসবাসীদের উদ্দেশে বলা একটি কথা আর একটি ছোট বর্ণনা আনেন, যেখানে শব্দটি আছে। এ দুটির কোনোটির উপর আমরা কিছু দাঁড় করাচ্ছি না। আমাদের পড়া তাফসীরগুলোর কোনোটিই এ দুই আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Comfort Becomes a Mirror",
+          "bn": "আরাম যখন আয়না হয়ে ওঠে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The two verses describe the idolaters at the gathering and what those they worshipped will say of them; they describe what the text describes, and license nothing against any living person or community. Nor does the scene cast any blame on 'Isa (AS), on the angels, or on anyone righteous who was worshipped without consent: they are the ones who answer, and their answer clears them. The next verse, 25:19, turns to the worshippers: So they have denied you in what you say.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ দুই আয়াত হাশরের দিনে মুশরিকদের অবস্থা আর তাদের পূজিতরা তাদের সম্পর্কে কী বলবে, সেটুকুই বর্ণনা করে। পাঠ্য যা বলে আয়াত তা-ই বলে, আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। ঈসা (আঃ), ফেরেশতারা, কিংবা যে নেককারের অনুমতি ছাড়াই তার পূজা করা হয়েছে, তাদের উপরও এ দৃশ্য কোনো দোষ চাপায় না। জবাব তো তারাই দিচ্ছে, আর সেই জবাবই তাদের নির্দোষ প্রমাণ করে। পরের আয়াত ২৫:১৯ ফেরে পূজারিদের দিকে: তোমরা যা বলতে, তারা তো তা মিথ্যা প্রমাণ করল।"
+          },
+          {
+            "en": "What the verses leave with the reader is the reply's diagnosis. The gift named in it is not condemned in itself; between them, at-Tabari, al-Qurtubi and al-Baghawi gloss it plainly as wealth, health and long life. The loss came from what the ease crowded out. As-Sa'di's summary, they guarded their world and wasted their religion, reads as a question a comfortable life can put to itself: is the ease I have been given keeping the reminder alive in me, or slowly letting it go?",
+            "bn": "আয়াত দুটি পাঠকের হাতে রেখে যায় জবাবের ভেতরে ধরিয়ে দেওয়া কারণটুকু। যে দানের কথা এখানে এসেছে, তা নিজে নিন্দনীয় নয়। তাবারী, কুরতুবী ও বাগাভী মিলে একে সাদামাটা ভাষায় বলেন সম্পদ, সুস্থতা আর দীর্ঘ জীবন। ক্ষতি এসেছে সেখান থেকে, যা এই আরাম ঠেলে সরিয়ে দিয়েছিল। সা'দীর সারকথা হলো, তারা দুনিয়া আগলে রাখল আর দ্বীন নষ্ট করল। স্বচ্ছন্দ জীবনের মানুষ এ কথা নিজেকেই প্রশ্ন হিসেবে করতে পারে: যে আরাম আমাকে দেওয়া হয়েছে, তা কি আমার ভেতরে উপদেশকে জীবিত রাখছে, নাকি ধীরে ধীরে হারিয়ে যেতে দিচ্ছে?"
+          }
+        ]
+      }
+    ]
+  },
   "25:20": {
     "sections": [
       {

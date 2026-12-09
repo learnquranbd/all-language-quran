@@ -49631,6 +49631,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A messenger who ate bread and walked the markets lost nothing by it. Weigh a message by its truth, not its bearer's wealth, and let your daily work carry your faith.",
     "lessonBn": "যে রসূল রুটি খেতেন আর বাজারে হাঁটতেন, তাতে তাঁর মর্যাদা একটুও কমেনি। বাণীকে মাপুন তার সত্য দিয়ে, বাহকের ধনসম্পদ দিয়ে নয়, আর আপনার রোজকার কাজেই ঈমানকে বয়ে নিন।"
+  },
+  "25:17-18": {
+    "reflectionEn": "On the Day of gathering, those who were worshipped are brought out beside those who worshipped them, and a question is put: did you lead these servants of Mine astray, or did they lose the way themselves? The answer begins with glory to God: it was never for us to take any patron but You. Then comes the cause. You gave them and their fathers ease and long enjoyment, until they forgot the reminder and became a people in whom nothing good was growing. The comfort was not evil in itself; the loss came from what it crowded out. So the verse turns to me. What is my ease doing to my remembering? Is my good life making me grateful, or making me forget?",
+    "reflectionBn": "হাশরের দিন যাদের ইবাদত করা হতো, তাদের এনে দাঁড় করানো হবে তাদের পূজারিদের পাশে। তারপর প্রশ্ন আসবে: তোমরাই কি আমার এই বান্দাদের পথ ভুলিয়েছিলে, নাকি তারা নিজেরাই পথ হারিয়েছিল? জবাবের শুরু আল্লাহর পবিত্রতা ঘোষণা দিয়ে। তোমাকে ছেড়ে অন্য কাউকে অভিভাবক বানানো আমাদের কাজ ছিল না। তারপর তারা আসল কারণটা ধরিয়ে দেয়। তুমি ওদের আর ওদের বাপ-দাদাদের লম্বা সময় ধরে আরাম আর ভোগের সুযোগ দিয়েছিলে। শেষে ওরা উপদেশ ভুলে গেল, হয়ে গেল এমন এক জাতি যাদের মধ্যে ভালো কিছু আর জন্মাত না। আরাম নিজে মন্দ ছিল না। ক্ষতিটা এসেছে আরাম যা ঠেলে সরিয়ে দিয়েছিল, সেখান থেকে। তাই আয়াতটি এবার আমার দিকে ফেরে। আমার স্বাচ্ছন্দ্য আমার জিকিরের কী হাল করছে? ভালো দিনগুলো কি আমাকে শোকরগুজার বানাচ্ছে, নাকি ভুলিয়ে দিচ্ছে?",
+    "pointsEn": [
+      "After a long stretch of things going well, has my remembrance of God grown, or quietly thinned out?",
+      "What do I lean on as a protector besides God, and would it stand with me on the Day of gathering?",
+      "Which habits did I take from my parents without ever weighing them against what was revealed?",
+      "When I have gone wrong, how quickly do I say that someone else led me there?",
+      "Which part of my life is lying fallow like unsown land, and what would it take to plant it again?"
+    ],
+    "pointsBn": [
+      "লম্বা সময় ধরে সব কিছু ভালো চলার পর আল্লাহর জিকির কি আমার মধ্যে বেড়েছে, নাকি চুপচাপ কমে গেছে?",
+      "আল্লাহকে ছেড়ে আমি কিসের উপর ভরসা করি, আর হাশরের দিন সেটা কি আমার পাশে দাঁড়াবে?",
+      "বাবা-মায়ের কাছ থেকে কোন অভ্যাসগুলো আমি নিয়েছি, যা কখনো ওহির সঙ্গে মিলিয়ে দেখিনি?",
+      "ভুল পথে গেলে আমি কত তাড়াতাড়ি বলে ফেলি যে অন্য কেউ আমাকে সেখানে নিয়ে গেছে?",
+      "আমার জীবনের কোন অংশটা অনাবাদি জমির মতো পড়ে আছে, আর সেখানে আবার চাষ শুরু করতে কী লাগবে?"
+    ],
+    "lessonEn": "Ease and long comfort are gifts, not proof that one is right; do not let them crowd out the remembrance of God, or the good they were given for will wither.",
+    "lessonBn": "আরাম আর দীর্ঘ স্বাচ্ছন্দ্য আল্লাহর দান, নিজে ঠিক পথে থাকার প্রমাণ নয়। এগুলোকে আল্লাহর জিকির ঠেলে সরাতে দেবেন না, নইলে যে ভালোর জন্য এগুলো দেওয়া হয়েছিল, সেটাই শুকিয়ে যাবে।"
   }
 };
 
