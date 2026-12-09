@@ -4471,6 +4471,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "Back at the Rock, Someone Waiting",
+          "bn": "পাথরের কাছে ফিরে, একজনের দেখা"
+        },
+        "p": [
+          {
+            "en": "Fa-wajada 'abdan min 'ibadina: and the two of them found a servant from among Our servants. The verb is dual. It carries Musa (AS) and his young man to the end of the walk the previous verse began, when they turned back and followed their own footprints. As-Sa'di opens his comment on the arrival itself: when the two reached him, they found a servant of Ours. The finding happens at the very place the sign had pointed to, the spot where the fish was lost, whose story belongs to 18:61 to 18:63.",
+            "bn": "ফাওয়াজাদা আবদাম মিন ইবাদিনা: তখন তাঁরা দুজন আমার বান্দাদের মধ্য থেকে এক বান্দাকে পেলেন। ক্রিয়াটি দ্বিবচন। আগের আয়াতে মূসা (আঃ) আর তাঁর সঙ্গী যুবক নিজেদের পায়ের চিহ্ন ধরে পিছু ফিরেছিলেন। এখানে সেই হাঁটার শেষ। সাদী তাঁর ব্যাখ্যা শুরু করেন পৌঁছানোর মুহূর্ত দিয়েই: তাঁরা দুজন যখন তাঁর কাছে পৌঁছলেন, আমার এক বান্দাকে পেলেন। দেখা হলো ঠিক সেই জায়গায়, আলামত যেখানে ইঙ্গিত করেছিল, যেখানে মাছটি হারিয়ে গিয়েছিল। মাছের সেই কাহিনি ১৮:৬১ থেকে ১৮:৬৩ আয়াতের বিষয়।"
+          },
+          {
+            "en": "In twelve Arabic words the verse gives three descriptions: a servant, a mercy given, a knowledge taught. Allah speaks throughout in the plural of majesty, 'ibadina, ataynahu, 'allamnahu, and tags each gift with a phrase of nearness, min 'indina, from Us, and min ladunna, from Our own presence. The verse does not say what the man looked like, how old he was, or what he was called. Everything it chooses to tell concerns his tie to Allah: whose servant he was, whose mercy he held, and who had taught him.",
+            "bn": "বারোটি আরবি শব্দে আয়াত তিনটি পরিচয় দেয়: এক বান্দা, তাঁকে দেওয়া রহমত, আর তাঁকে শেখানো জ্ঞান। পুরো আয়াতে আল্লাহ কথা বলছেন মর্যাদার বহুবচনে: ইবাদিনা, আতাইনাহু, আল্লামনাহু। প্রতিটি দানের সঙ্গে জুড়ে দিয়েছেন নৈকট্যের একটি শব্দ: মিন ইনদিনা, আমার কাছ থেকে; মিন লাদুন্না, আমার নিজের পক্ষ থেকে। লোকটি দেখতে কেমন ছিলেন, বয়স কত, নাম কী, আয়াত এসবের কিছুই বলে না। যা বলে, সবই আল্লাহর সঙ্গে তাঁর সম্পর্ক নিয়ে: তিনি কার বান্দা, কার রহমত তাঁর কাছে, আর কে তাঁকে শিখিয়েছেন।"
+          },
+          {
+            "en": "Why the journey was made at all, at-Tabari reports in two ways. In one, Musa (AS) was asked whether anyone on earth knew more than he did and said no, or thought it to himself; Allah disliked this and wished to show him that one of His servants knew more, and that such matters belong to the One who knows them. Others said Musa asked Allah to guide him to a scholar whose knowledge he could add to his own. For this second view at-Tabari relays a report through Harun ibn 'Antara from Ibn 'Abbas; it carries no grading, and nothing here rests on it.",
+            "bn": "সফরটা কেন হয়েছিল, তাবারী তা দুইভাবে বর্ণনা করেন। এক বর্ণনায়, মূসা (আঃ)-কে জিজ্ঞেস করা হয়েছিল, পৃথিবীতে তাঁর চেয়ে বেশি জানেন এমন কেউ আছেন কি না। তিনি বললেন, না। অথবা মনে মনে এমনটা ভেবেছিলেন। আল্লাহ তা অপছন্দ করলেন। তিনি জানাতে চাইলেন, তাঁর বান্দাদের একজন আরও বেশি জানেন, আর বোঝাতে চাইলেন, এমন বিষয় যিনি জানেন তাঁর হাতেই ছেড়ে দিতে হয়। অন্যরা বলেছেন, মূসা নিজেই আল্লাহর কাছে চেয়েছিলেন এমন এক আলিমের সন্ধান, যাঁর জ্ঞান থেকে নিজের জ্ঞান বাড়াতে পারেন। এই দ্বিতীয় মতের পক্ষে তাবারী হারূন ইবন আনতারার সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন। বর্ণনাটির কোনো মান নির্ণয় করা নেই, তাই এখানে এর উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name the Hadith Supplies",
+          "bn": "নামটি জানায় হাদীস"
+        },
+        "p": [
+          {
+            "en": "The Qur'an leaves him unnamed; the commentators do not. Ibn Kathir says this is al-Khidr, as the sound hadiths from the Messenger of Allah ﷺ show, and sets out the long report of Ubayy ibn Ka'b that al-Bukhari recorded. Al-Qurtubi says he is al-Khidr in the view of the majority and as the established hadiths require. Al-Muyassar and as-Sa'di both name him. Ma'arif al-Qur'an notes that the Qur'an calls him only a servant from among Our servants, while the hadith in Sahih al-Bukhari gives his name.",
+            "bn": "কুরআন তাঁর নাম বলেনি, তবে তাফসীরকারেরা বলেছেন। ইবন কাসীর বলেন, ইনি খিযির, রাসূলুল্লাহ ﷺ থেকে আসা সহীহ হাদীসগুলো তা-ই দেখায়। তারপর তিনি উবাই ইবন কা'ব (রাঃ)-এর সেই দীর্ঘ বর্ণনা তুলে ধরেন, যা বুখারী লিপিবদ্ধ করেছেন। কুরতুবী বলেন, অধিকাংশ আলিমের মতে এবং প্রতিষ্ঠিত হাদীসের দাবি অনুযায়ী ইনি খিযির। মুয়াসসার আর সাদী দুজনেই তাঁর নাম নিয়েছেন। মাআরিফুল কুরআন মনে করিয়ে দেয়, কুরআন তাঁকে কেবল আমার বান্দাদের এক বান্দা বলেছে, নামটা এসেছে সহীহ বুখারীর হাদীসে।"
+          },
+          {
+            "en": "One short report puts it most directly. Ibn 'Abbas and al-Hurr ibn Qays al-Fazari disagreed over who Musa's companion was. Ibn 'Abbas said al-Khidr, and when Ubayy ibn Ka'b passed by, Ibn 'Abbas called him over and asked whether he had heard the Prophet ﷺ speak of him. He had, and he related it. Al-Bukhari records the exchange (74), and at-Tabari carries it under this verse through his own chains. The line that reaches our verse reads, in the quranx English: \"So they went back retracing their footsteps, and found Khadir.\"",
+            "bn": "একটি ছোট বর্ণনায় কথাটা সবচেয়ে সরাসরি এসেছে। মূসার সঙ্গী কে ছিলেন, তা নিয়ে ইবন আব্বাস (রাঃ) আর হুর ইবন কায়স আল-ফাযারীর মধ্যে মতভেদ হলো। ইবন আব্বাস বললেন, খিযির। উবাই ইবন কা'ব (রাঃ) পাশ দিয়ে যাচ্ছিলেন। ইবন আব্বাস তাঁকে ডেকে জানতে চাইলেন, তিনি নবী ﷺ-কে এ বিষয়ে কিছু বলতে শুনেছেন কি না। তিনি শুনেছিলেন, এবং তা বর্ণনা করলেন। বুখারী এই কথোপকথন লিপিবদ্ধ করেছেন (৭৪), আর তাবারী নিজের সনদে এটি এ আয়াতের অধীনে এনেছেন। আমাদের আয়াতের কাছে এসে বর্ণনাটি বলে: \"তখন তাঁরা পায়ের চিহ্ন ধরে ফিরে গেলেন এবং খিযিরকে পেলেন।\""
+          },
+          {
+            "en": "Al-Qurtubi also reports the dissent, only to set it aside. Someone whose word, he says, is not counted held that Musa's companion was not al-Khidr but another scholar, and al-Qushayri related that view too. The passage goes on to note that a group called him only a righteous servant, then gives the verdict: the correct view is that he was al-Khidr, since the report from the Prophet ﷺ came with that. A further view, that he was an angel, belongs to the question of what he was, taken up below.",
+            "bn": "কুরতুবী ভিন্নমতটাও জানান, তবে তা সরিয়ে রাখার জন্যই। তাঁর ভাষায়, এমন একজন, যার কথা গণ্য করা হয় না, বলেছেন মূসার সঙ্গী খিযির নন, অন্য এক আলিম। কুশাইরীও এ মত বর্ণনা করেছেন। এরপর অনুচ্ছেদে আসে, একদল তাঁকে কেবল একজন সৎ বান্দা বলেছেন। তারপর রায়: সঠিক কথা হলো তিনি খিযির, কারণ নবী ﷺ থেকে আসা বর্ণনা এটাই বলে। তিনি ফেরেশতা ছিলেন, এমন আরেকটি মতও আছে। সেটা তাঁর পরিচয়ের প্রশ্ন, যার আলোচনা সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Man Wrapped in Cloth",
+          "bn": "কাপড়ে ঢাকা এক মানুষ"
+        },
+        "p": [
+          {
+            "en": "The verse says only that they found him. Al-Bukhari's long report from Ubayy ibn Ka'b, which Ibn Kathir sets under this verse, lets us see the moment. In the quranx English of al-Bukhari 4725: \"There they found a man covered with a garment. Moses greeted him. Al-Khadir said astonishingly. 'Is there such a greeting in your land?' Moses said, 'I am Moses.' He said, 'Are you the Moses of the children of Israel?'\" The first word between them is a greeting of peace, and the stranger at once places him as the Musa of the Children of Israel.",
+            "bn": "আয়াত শুধু বলে, তাঁরা তাঁকে পেলেন। মুহূর্তটা চোখে দেখা যায় উবাই ইবন কা'ব (রাঃ)-এর দীর্ঘ বর্ণনায়, যা বুখারী লিপিবদ্ধ করেছেন আর ইবন কাসীর এ আয়াতের অধীনে এনেছেন। বুখারীর ৪৭২৫ নম্বর হাদীসে আছে: \"সেখানে তাঁরা কাপড়ে ঢাকা এক ব্যক্তিকে পেলেন। মূসা তাঁকে সালাম দিলেন। খিযির অবাক হয়ে বললেন, তোমার দেশে এমন সালাম কোথায়? মূসা বললেন, আমি মূসা। তিনি বললেন, বনী ইসরাঈলের মূসা?\" তাঁদের মধ্যে প্রথম কথাটাই ছিল শান্তির সালাম। আর অচেনা মানুষটি সঙ্গে সঙ্গে তাঁকে চিনে নিলেন বনী ইসরাঈলের মূসা হিসেবে।"
+          },
+          {
+            "en": "A second route in al-Bukhari (4726), through Ibn Jurayj, adds details from the men in its chain. 'Uthman ibn Abi Sulayman said they found him on a green carpet in the middle of the sea. Sa'id ibn Jubayr described the garment: one end tucked under his feet and the other under his head. The report names who said each of these details, so they stand as the narrators' descriptions rather than as words of the Prophet ﷺ. From here the narration moves to the request of 18:66, which keeps its own place.",
+            "bn": "বুখারীতে ইবন জুরাইজের সূত্রে আরেকটি বর্ণনা আছে (৪৭২৬)। তাতে সনদের লোকেরা কিছু খুঁটিনাটি যোগ করেছেন। উসমান ইবন আবী সুলাইমান বলেছেন, তাঁরা তাঁকে পেয়েছিলেন সাগরের মাঝখানে একটি সবুজ গালিচার উপর। সাঈদ ইবন জুবাইর কাপড়ের বর্ণনা দিয়েছেন: এক প্রান্ত পায়ের নিচে, অন্য প্রান্ত মাথার নিচে গোঁজা। কোন খুঁটিনাটি কে বলেছেন, বর্ণনাতেই তা বলা আছে। তাই এগুলো বর্ণনাকারীদের দেওয়া বিবরণ, নবী ﷺ-এর কথা নয়। এরপর বর্ণনা চলে যায় ১৮:৬৬ আয়াতের অনুরোধে, যার আলোচনা তার নিজের জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Name Comes From",
+          "bn": "নামটি কোথা থেকে এল"
+        },
+        "p": [
+          {
+            "en": "Why that name? Here the sources need care. Al-Qurtubi brings a hadith from at-Tirmidhi (3151), narrated by Abu Hurayra, on why al-Khidr was so called. At-Tirmidhi grades it hasan sahih gharib, and because of that last word this article mentions it without quoting it. Al-Bukhari also records a narration from Abu Hurayra on the name (3402). Nothing below is built on the wording of either; what follows comes from the commentators' own explanations of the name.",
+            "bn": "এ নাম কেন? এখানে সাবধান হওয়া দরকার। কুরতুবী তিরমিযী (৩১৫১) থেকে আবূ হুরাইরা (রাঃ)-এর বর্ণিত একটি হাদীস আনেন, খিযিরকে কেন এ নামে ডাকা হয় সে বিষয়ে। তিরমিযী একে হাসান সহীহ গারীব বলেছেন। শেষ শব্দটি, গারীব, থাকার কারণে এই প্রবন্ধ হাদীসটির শুধু উল্লেখ করছে, শব্দ উদ্ধৃত করছে না। বুখারীও নামটি নিয়ে আবূ হুরাইরা (রাঃ) থেকে একটি বর্ণনা লিপিবদ্ধ করেছেন (৩৪০২)। নিচের কোনো কথাই এ দুটির শব্দের উপর দাঁড় করানো হয়নি। পরের আলোচনা নামটি নিয়ে তাফসীরকারদের নিজস্ব ব্যাখ্যা থেকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the literal sense, green or verdant, and says the commentators at large explain that grass would grow wherever he sat, whatever the land. Al-Qurtubi adds a different explanation from Mujahid: he was called al-Khidr because whenever he prayed, what was around him turned green. That is Mujahid's own account, not a word of the Prophet ﷺ. At-Tabari carries a naming report through Qatada only as something mentioned to them, with no connected chain. Either way, the name records life rising around a servant of Allah.",
+            "bn": "মাআরিফুল কুরআন শব্দটির আক্ষরিক অর্থ দেয়: সবুজ, সজীব। সেখানে বলা হয়েছে, অধিকাংশ তাফসীরকারের ব্যাখ্যা হলো, তিনি যেখানেই বসতেন, জমি যেমনই হোক, ঘাস গজিয়ে উঠত। কুরতুবী মুজাহিদের আরেকটি ব্যাখ্যা আনেন: তিনি যখনই নামাজ পড়তেন, চারপাশটা সবুজ হয়ে যেত, তাই তাঁর নাম খিযির। এটা মুজাহিদের নিজের ব্যাখ্যা, নবী ﷺ-এর কথা নয়। তাবারী নামের একটি বর্ণনা কাতাদার সূত্রে আনেন কেবল 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে, কোনো সংযুক্ত সনদ ছাড়া। যেভাবেই হোক, নামটি মনে রাখে আল্লাহর এক বান্দার চারপাশে জেগে ওঠা প্রাণের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Granted Before Knowledge",
+          "bn": "জ্ঞানের আগে রহমত"
+        },
+        "p": [
+          {
+            "en": "Ataynahu rahmatan min 'indina: We had given him a mercy from Us. At-Tabari glosses it as We gifted him a mercy from Our presence. What that mercy was, the commentators read differently. Al-Qurtubi says the mercy in this verse is prophethood, and then gives, as a thing that is said, that it is ni'ma, a blessing. Al-Baghawi gives only the second: a blessing from Us. As-Sa'di reads it as a special mercy Allah gave him, by which his knowledge grew and his conduct became good. Al-Muyassar repeats the words without a gloss.",
+            "bn": "আতাইনাহু রাহমাতাম মিন ইনদিনা: আমার কাছ থেকে তাঁকে রহমত দিয়েছিলাম। তাবারী এর ব্যাখ্যা করেন: আমার পক্ষ থেকে তাঁকে রহমত দান করেছিলাম। সেই রহমত কী ছিল, তা নিয়ে তাফসীরকারদের পাঠ ভিন্ন। কুরতুবী বলেন, এ আয়াতে রহমত মানে নবুয়ত। তারপর 'বলা হয়' বলে আনেন আরেকটি অর্থ: নিয়ামত। বাগাভী কেবল দ্বিতীয়টাই বলেন: আমার কাছ থেকে নিয়ামত। সাদীর পাঠে এটি আল্লাহর দেওয়া এক বিশেষ রহমত, যার বদৌলতে তাঁর জ্ঞান বেড়েছিল আর আমল সুন্দর হয়েছিল। মুয়াসসার শব্দগুলো ব্যাখ্যা ছাড়াই আবার বলে।"
+          },
+          {
+            "en": "The disagreement is not idle; it runs straight into the question of his prophethood, taken up below. On any reading, though, the order stands: mercy comes before knowledge in the verse. As-Sa'di's gloss shows why the order matters. Mercy, for him, is what made the knowledge grow and the deeds good. The same word returns at the close of the story, in 18:82, where the treasure kept for two orphans is called a mercy from your Lord. The servant given mercy here ends his errand there by naming mercy again.",
+            "bn": "মতভেদটা অর্থহীন নয়। এটা সরাসরি গিয়ে মেশে তাঁর নবুয়তের প্রশ্নে, যার আলোচনা সামনে আসছে। তবে যে পাঠই নিন, ক্রমটা বদলায় না: আয়াতে রহমত আগে, জ্ঞান পরে। ক্রমটা কেন গুরুত্বপূর্ণ, সাদীর ব্যাখ্যায় তা বোঝা যায়। তাঁর মতে রহমতের কারণেই জ্ঞান বেড়েছে, আমল সুন্দর হয়েছে। কাহিনির শেষে, ১৮:৮২ আয়াতে, শব্দটি আবার ফিরে আসে। সেখানে দুই ইয়াতীমের জন্য রাখা ধনকে বলা হয়েছে তোমার রবের কাছ থেকে রহমত। এখানে যে বান্দা রহমত পেয়েছেন, সেখানে তিনি নিজের দায়িত্ব শেষ করেন আবার রহমতের নাম নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught From Our Own Presence",
+          "bn": "নিজের কাছ থেকে শেখানো ইলম"
+        },
+        "p": [
+          {
+            "en": "Wa-'allamnahu min ladunna 'ilma: and We had taught him, from Our own presence, a knowledge. Qatada, through at-Tabari, glosses min ladunna simply as from Us, and al-Muyassar calls it a great knowledge. The commentators then name its kind in different ways. Al-Qurtubi says it is knowledge of the unseen. Al-Baghawi says it is knowledge of the inner, given by ilham, inspiration, and closes the same sentence by saying that al-Khidr was not a prophet in the view of most people of knowledge. One names what was known; the other names how it came.",
+            "bn": "ওয়া আল্লামনাহু মিল লাদুন্না ইলমা: আর আমার নিজের পক্ষ থেকে তাঁকে এক জ্ঞান শিখিয়েছিলাম। তাবারীর সূত্রে কাতাদা মিন লাদুন্নার ব্যাখ্যা করেন সোজা কথায়: আমার কাছ থেকে। মুয়াসসার একে বলে মহান জ্ঞান। এরপর জ্ঞানটা কোন ধরনের, সে প্রশ্নে তাফসীরকারেরা আলাদা কথা বলেন। কুরতুবী বলেন, এ হলো গায়েবের জ্ঞান। বাগাভী বলেন, এ হলো ভেতরের জ্ঞান, যা এসেছে ইলহামের মাধ্যমে। একই বাক্যের শেষে তিনি বলেন, অধিকাংশ আলিমের মতে খিযির নবী ছিলেন না। একজন বলছেন কী জানা গিয়েছিল, অন্যজন বলছেন কীভাবে এসেছিল।"
+          },
+          {
+            "en": "Al-Qurtubi also gives Ibn 'Atiyya's account of how the two men's knowledge differed. Al-Khidr's knowledge, he says, was a knowing of inner things revealed to him, so that the outward rulings could not measure his acts; Musa's knowledge was of rulings and verdicts on people's outward words and deeds. The article on 18:68 explores these two kinds of knowing at length. Here the point is narrower: the verse names the source of al-Khidr's knowledge, min ladunna, and says nothing that makes it larger than the knowledge of Musa (AS).",
+            "bn": "কুরতুবী ইবন আতিয়্যার কথাও আনেন: দুজনের জ্ঞান কোথায় আলাদা ছিল। তাঁর মতে খিযিরের জ্ঞান ছিল ভেতরের বিষয় জানার জ্ঞান, যা তাঁর কাছে ওয়াহী করা হয়েছিল। তাই প্রকাশ্য বিধানের মাপকাঠিতে তাঁর কাজ মাপা যেত না। আর মূসার জ্ঞান ছিল বিধান ও ফতোয়ার জ্ঞান, মানুষের প্রকাশ্য কথা ও কাজের ভিত্তিতে। এই দুই ধরনের জানার বিস্তারিত আলোচনা আছে ১৮:৬৮ আয়াতের প্রবন্ধে। এখানে কথাটা আরও সরু: আয়াত খিযিরের জ্ঞানের উৎস জানায়, মিন লাদুন্না। মূসা (আঃ)-এর জ্ঞানের চেয়ে তা বড় ছিল, এমন কিছু আয়াত বলে না।"
+          },
+          {
+            "en": "As-Sa'di says as much outright. Al-Khidr had been given knowledge that Musa was not given, he writes, yet Musa (AS) was more learned than him in most things, and especially in the knowledge of faith and its foundations. He was one of the resolute messengers, whom Allah preferred over the rest of creation in knowledge, in deeds and in more besides. A particular portion is not a higher rank. The verse marks what al-Khidr was given for one errand; it does not set the servant above the prophet who came to learn from him.",
+            "bn": "সাদী কথাটা খোলাখুলিই বলেন। খিযিরকে এমন জ্ঞান দেওয়া হয়েছিল যা মূসাকে দেওয়া হয়নি, ঠিক। তবু বেশিরভাগ বিষয়ে মূসা (আঃ) তাঁর চেয়ে বেশি জানতেন, বিশেষ করে ঈমান ও দ্বীনের মূল বিষয়ের জ্ঞানে। কারণ তিনি ছিলেন উলুল আযম রাসূলদের একজন, জ্ঞানে, আমলে ও আরও নানা দিকে আল্লাহ যাঁদের বাকি সৃষ্টির উপর মর্যাদা দিয়েছেন। বিশেষ একটি অংশ পাওয়া মানে উঁচু মর্যাদা পাওয়া নয়। একটি নির্দিষ্ট দায়িত্বের জন্য খিযিরকে যা দেওয়া হয়েছিল, আয়াত সেটুকুই জানায়। যে নবী তাঁর কাছে শিখতে এসেছিলেন, তাঁর উপরে বান্দাকে আয়াত বসায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prophet, or Righteous Servant?",
+          "bn": "নবী, নাকি সৎ বান্দা?"
+        },
+        "p": [
+          {
+            "en": "Was he a prophet? The sources split, and each side claims the larger number. Al-Qurtubi says al-Khidr is a prophet in the view of the majority, and argues that the verse bears witness to it: the inner meanings of his acts could come only by revelation, and a person follows only someone above him. He notes the view that he was a righteous servant and not a prophet, and, as a thing that is said, that he was an angel; then he closes: the first is correct. Al-Muyassar calls him a prophet, and so, Ma'arif al-Qur'an says, do the majority.",
+            "bn": "তিনি কি নবী ছিলেন? এ প্রশ্নে সূত্রগুলো দুই ভাগ, আর দুই পক্ষই নিজেদের দিকে বেশি আলিম দাবি করে। কুরতুবী বলেন, অধিকাংশের মতে খিযির নবী। তাঁর যুক্তি, আয়াতই এর সাক্ষী। কারণ তাঁর কাজের ভেতরের অর্থ ওয়াহী ছাড়া জানা সম্ভব নয়, আর মানুষ অনুসরণ করে কেবল নিজের চেয়ে উঁচু কাউকে। তিনি এ মতও উল্লেখ করেন যে তিনি সৎ বান্দা ছিলেন, নবী নন। আর 'বলা হয়' বলে আনেন, তিনি ছিলেন একজন ফেরেশতা। শেষে বলেন: প্রথম মতটিই সঠিক। মুয়াসসার তাঁকে নবী বলে। মাআরিফুল কুরআনও বলে, অধিকাংশ আলিম তাঁকে নবী মানেন।"
+          },
+          {
+            "en": "On the other side, as-Sa'di says he was a righteous servant, not a prophet, on the sound view, and al-Baghawi says he was not a prophet in the view of most people of knowledge. The article on 18:82 sets out this debate around the words I did it not of my own accord, and it stays open here. Al-Muyassar adds in passing that Allah caused him to die; this article takes no side on that either. One principle Ma'arif al-Qur'an draws stands apart from the dispute: no friend of Allah may contravene the outward law on the strength of this story.",
+            "bn": "অন্য পক্ষে সাদী বলেন, সঠিক মত হলো তিনি একজন সৎ বান্দা, নবী নন। বাগাভী বলেন, অধিকাংশ আলিমের মতে তিনি নবী ছিলেন না। ১৮:৮২ আয়াতের প্রবন্ধে, এ আমি নিজের পক্ষ থেকে করিনি কথাটিকে ঘিরে, এই বিতর্ক বিস্তারিত এসেছে। এখানে প্রশ্নটা খোলাই থাকল। মুয়াসসার প্রসঙ্গক্রমে বলে, আল্লাহ তাঁকে মৃত্যু দিয়েছেন। এ ব্যাপারেও এই প্রবন্ধ কোনো পক্ষ নেয় না। তবে মাআরিফুল কুরআন যে নীতিটি টানে, তা এই বিতর্কের বাইরে: এই কাহিনির জোরে আল্লাহর কোনো ওলী প্রকাশ্য শরীয়তের বিরুদ্ধে যেতে পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found Only on the Way Back",
+          "bn": "ফেরার পথেই দেখা"
+        },
+        "p": [
+          {
+            "en": "The verse introduces the man by his servanthood before anything else. Before mercy, before knowledge, it says 'abdan min 'ibadina, a servant from among Our servants. Whatever grace he had was given, ataynahu; whatever he knew was taught, 'allamnahu. Neither verb leaves the receiver room to call the gift his own making. If that holds for a man whose knowledge a great prophet travelled to find, it holds more surely for whatever we ourselves have learned, whether from a book, a teacher or a long life.",
+            "bn": "আয়াত লোকটির পরিচয় দেয় সবার আগে তাঁর বান্দা হওয়া দিয়ে। রহমতের আগে, জ্ঞানের আগে বলে: আবদাম মিন ইবাদিনা, আমার বান্দাদের মধ্য থেকে এক বান্দা। তাঁর যত অনুগ্রহ, সব দেওয়া হয়েছিল: আতাইনাহু। যা কিছু জানতেন, সব শেখানো হয়েছিল: আল্লামনাহু। এই দুই ক্রিয়ার কোনোটিই গ্রহণকারীকে দানটা নিজের অর্জন বলার সুযোগ দেয় না। যাঁর জ্ঞানের খোঁজে একজন মহান নবী পথে বেরিয়েছিলেন, তাঁর বেলায় যদি এ কথা খাটে, তবে বই, শিক্ষক বা দীর্ঘ জীবন থেকে আমরা যা শিখেছি, তার বেলায় আরও বেশি খাটে।"
+          },
+          {
+            "en": "And the finding came on the way back. They had walked past the place; only when they turned and followed their own footprints did they find him. A prophet whom as-Sa'di counts among the resolute messengers still retraced his steps to meet someone who knew what he did not, and then, in 18:66, asked to follow him. The verses after that test his patience, and 18:69 records his promise. For us the lesson sits close: seek knowledge where it is, even behind you, and ask Allah for the mercy that makes it good.",
+            "bn": "আর দেখাটা হয়েছিল ফেরার পথে। জায়গাটা পেরিয়ে তাঁরা এগিয়ে গিয়েছিলেন। নিজেদের পায়ের চিহ্ন ধরে পিছু ফেরার পরই তাঁকে পেলেন। সাদী যাঁকে উলুল আযম রাসূলদের মধ্যে গণ্য করেন, সেই নবীও পথ ফিরে হেঁটেছেন এমন একজনের সঙ্গে দেখা করতে, যিনি তাঁর না-জানা কিছু জানতেন। তারপর ১৮:৬৬ আয়াতে তাঁর সঙ্গী হওয়ার অনুমতি চেয়েছেন। পরের আয়াতগুলোতে তাঁর ধৈর্যের পরীক্ষা, আর ১৮:৬৯ আয়াতে তাঁর প্রতিশ্রুতি। আমাদের জন্য শিক্ষাটা কাছেই: জ্ঞান যেখানে আছে সেখানেই খুঁজুন, পেছনে ফেলে আসা পথে হলেও। আর আল্লাহর কাছে সেই রহমতও চান, যা জ্ঞানকে কল্যাণকর করে।"
+          }
+        ]
+      }
+    ]
+  },
   "18:68": {
     "sections": [
       {

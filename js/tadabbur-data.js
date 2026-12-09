@@ -47553,6 +47553,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "On that Day nothing will screen you, not mountains, walls or crowds. Live now as one who will stand on open ground before his Lord, with no one left out.",
     "lessonBn": "সেদিন পাহাড়, দেয়াল বা ভিড়, কিছুই আপনাকে আড়াল করবে না। এখনই এমনভাবে বাঁচুন, যেন আপনাকে খোলা মাঠে রবের সামনে দাঁড়াতে হবে, যেখানে কেউ বাদ পড়বে না।"
+  },
+  "18:65": {
+    "reflectionEn": "They had walked back along their own footprints to the rock where the fish slipped away, and there they found him. The verse does not give his name. It calls him a servant from among Our servants, and then names two gifts: a mercy from Us, and a knowledge taught from Our own presence. Servanthood comes first, the gifts follow, and both are described as coming from Allah, not earned and not owned. The one who travelled to meet him was himself a great prophet, and still he went looking. What I most need to learn may be found only after I turn back and retrace my steps. Do I still believe someone knows what I do not? And whose gift do I take my own knowledge to be?",
+    "reflectionBn": "নিজেদের পায়ের চিহ্ন ধরে তাঁরা ফিরে গেলেন সেই পাথরের কাছে, যেখানে মাছটি পানিতে নেমে গিয়েছিল। সেখানেই তাঁরা তাঁকে পেলেন। আয়াত তাঁর নাম বলে না। বলে শুধু: আমার বান্দাদের মধ্য থেকে এক বান্দা। তারপর দুটি দানের কথা: আমার কাছ থেকে রহমত, আর আমার নিজের পক্ষ থেকে শেখানো জ্ঞান। আগে বান্দা হওয়া, তারপর দান। দুটোই আল্লাহর কাছ থেকে আসা, অর্জিত নয়, নিজের মালিকানারও নয়। যিনি তাঁর খোঁজে বেরিয়েছিলেন, তিনি নিজেই একজন মহান নবী। তবু তিনি খুঁজতে বেরিয়েছিলেন। আমার যা সবচেয়ে বেশি শেখা দরকার, হয়তো তা মিলবে কেবল পিছু ফিরে নিজের পথ আবার হাঁটার পর। আমি কি এখনো বিশ্বাস করি যে কেউ এমন কিছু জানেন যা আমি জানি না? আর নিজের জ্ঞানকে আমি কার দান বলে মনে করি?",
+    "pointsEn": [
+      "When did I last turn back along my own path to look for something I had walked straight past?",
+      "Do I still expect to meet people who know what I do not, or have I quietly stopped looking?",
+      "If what I know was taught to me, why do I sometimes speak of it as my own achievement?",
+      "Which do I ask Allah for more often: knowledge, or the mercy that makes knowledge good?",
+      "How would I treat a teacher whose name nobody around me had ever heard?"
+    ],
+    "pointsBn": [
+      "শেষ কবে নিজের পথ ধরে পিছু ফিরে এমন কিছু খুঁজেছি, যার পাশ দিয়ে সোজা হেঁটে চলে গিয়েছিলাম?",
+      "আমি কি এখনো আশা রাখি যে এমন মানুষের দেখা পাব যিনি আমার না-জানা কথা জানেন, নাকি চুপচাপ খোঁজা ছেড়ে দিয়েছি?",
+      "যা জানি তা যদি আমাকে শেখানোই হয়ে থাকে, তবে কেন মাঝে মাঝে সেটাকে নিজের কৃতিত্ব বলে বলি?",
+      "আল্লাহর কাছে আমি কোনটা বেশি চাই: জ্ঞান, নাকি সেই রহমত যা জ্ঞানকে কল্যাণকর করে?",
+      "যে শিক্ষকের নাম আমার আশপাশের কেউ কখনো শোনেনি, তাঁর সঙ্গে আমি কেমন আচরণ করতাম?"
+    ],
+    "lessonEn": "Whatever you know is a gift from Allah, and so is the mercy that makes it good. Keep seeking those who know more, even when the road leads back.",
+    "lessonBn": "আপনি যা জানেন তা আল্লাহর দান, আর যে রহমত সেই জ্ঞানকে কল্যাণকর করে, সেটাও তাঁরই দান। যাঁরা বেশি জানেন তাঁদের খোঁজ চালিয়ে যান, পথ যদি পেছনেও ফেরায়।"
   }
 };
 
