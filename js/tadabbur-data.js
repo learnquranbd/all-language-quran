@@ -50211,6 +50211,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give good counsel without sending a bill, so that nothing stands between people and the truth; and when counsel reaches you, weigh the word, not the motive you suspect behind it.",
     "lessonBn": "ভালো পরামর্শ দিন বিনিময়ের দাবি ছাড়া, যাতে মানুষ আর সত্যের মাঝে কিছু না দাঁড়ায়। আর পরামর্শ পেলে সন্দেহ করা মতলব নয়, কথাটাই ওজন করুন।"
+  },
+  "26:134": {
+    "reflectionEn": "Hud has named herds and sons. He closes the list with two words: gardens and springs. None of it was made by the people who held it. They could tend an orchard and dig to the water, but the water and the life inside the seed were given. The same two words return elsewhere in the Qur'an, for peoples driven out of their gardens and for the God-fearing, who are placed in gardens they will never leave. The gift carries the same name either way. What differed was the heart of the one walking among the trees. So the reminder reaches my own table. The water I drink without a thought, the fruit I eat, the shade I pass under: are they scenery to me, or a message?",
+    "reflectionBn": "পশুপাল আর সন্তানের কথা হূদ (আঃ) আগেই বলেছেন। এবার দুটি শব্দে তিনি তালিকাটা শেষ করেন: বাগান আর ঝর্ণা। এর কোনোটাই যারা ভোগ করত, তাদের হাতে বানানো নয়। বাগানের যত্ন তারা নিতে পারত, মাটি খুঁড়ে পানির কাছে পৌঁছাতেও পারত। কিন্তু পানি নিজে আর বীজের ভেতরের প্রাণ, দুটোই ছিল দান। কুরআনে এই দুটি শব্দ আরও কয়েক জায়গায় ফিরে আসে। কোথাও এমন জাতির কথায়, যাদের বাগান থেকে বের করে দেওয়া হয়েছে। কোথাও মুত্তাকীদের কথায়, যাদের এমন বাগানে রাখা হবে, যেখান থেকে তাদের আর কখনো বের করা হবে না। দানের নাম দুই জায়গাতেই এক। তফাত গড়েছে গাছের সারির মাঝে হাঁটা মানুষটির অন্তর। তাই কথাটা আমার নিজের দস্তরখানেও এসে পৌঁছায়। না ভেবে যে পানি খাই, যে ফল মুখে তুলি, যে ছায়ার নিচ দিয়ে হেঁটে যাই, সেগুলো কি আমার কাছে শুধু দৃশ্য, নাকি একটা বার্তা?",
+    "pointsEn": [
+      "Which gift in my life have I lived beside for so long that I no longer notice it was given?",
+      "The next time I drink a glass of water, can I remember that I did not make it, and say so?",
+      "The same gardens were lost by some and promised to others. What in my own heart is deciding where my comforts are leading me?",
+      "When I counsel someone, do I also name what they have been given, or only count what they have done wrong?",
+      "Do my blessings make me more careful before God, or only more comfortable?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন দানের পাশে এত দিন ধরে বাস করছি যে সেটা যে কেউ দিয়েছেন, তা আর চোখেই পড়ে না?",
+      "এরপর যখন এক গ্লাস পানি খাব, তখন কি মনে রাখতে পারব যে এ পানি আমি বানাইনি, আর মুখ ফুটে তা স্বীকার করতে পারব?",
+      "একই বাগান কেউ হারিয়েছে, আবার কাউকে তার প্রতিশ্রুতি দেওয়া হয়েছে। আমার আরাম-আয়েশ আমাকে কোন দিকে নিয়ে যাচ্ছে, আমার অন্তরের কোন জিনিস তা ঠিক করে দিচ্ছে?",
+      "কাউকে নসীহত করার সময় আমি কি তাকে দেওয়া নিয়ামতগুলোর কথাও বলি, নাকি শুধু তার ভুলগুলোই গুনে যাই?",
+      "আমার নিয়ামতগুলো কি আমাকে আল্লাহর ব্যাপারে আরও সাবধান করে, নাকি শুধু আরও আরামপ্রিয় করে তোলে?"
+    ],
+    "lessonEn": "No one who enjoys a garden or a spring made it. Treat every comfort as a gift pointing to its Giver, and let it turn you to fear and thank Him.",
+    "lessonBn": "বাগান বা ঝর্ণা যে ভোগ করে, সে নিজে তা বানায়নি। প্রতিটি আরামকে দেখুন দাতার দিকে ইশারা করা দান হিসেবে, আর সেই দান যেন আপনাকে তাঁর ভয় ও শুকরিয়ার দিকে ফিরিয়ে আনে।"
   }
 };
 

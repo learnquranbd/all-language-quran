@@ -9287,6 +9287,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:134": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words Without a Verb",
+          "bn": "ক্রিয়াহীন দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa jannatin wa 'uyun: and gardens and springs. Two Arabic words make the whole verse, and neither of them is a verb. The verse finishes a sentence begun two verses earlier, when Hud (AS) told his people, 'Ad, to fear Him who provided them with what they know (26:132), and then began to name the provision: grazing livestock and sons (26:133). Here the naming ends. Four gifts are set out across two short verses, and this verse carries the last pair.",
+            "bn": "ওয়া জান্নাতিন ওয়া উয়ুন: আর বাগান ও ঝর্ণা। গোটা আয়াত এই দুটি আরবি শব্দ, আর এর কোনোটাই ক্রিয়া নয়। দুই আয়াত আগে যে বাক্য শুরু হয়েছিল, এ আয়াত সেটাই শেষ করে। ২৬:১৩২ আয়াতে হূদ (আঃ) তাঁর জাতি আদকে বলেছিলেন, তাঁকে ভয় করো যিনি তোমাদের সেই সব দিয়েছেন যা তোমরা জানো। তারপর ২৬:১৩৩ আয়াতে দানগুলোর নাম বলা শুরু করেন: গবাদি পশু আর সন্তান। এখানে এসে নাম বলা শেষ হয়। দুটি ছোট আয়াতে মোট চারটি দান, আর শেষ জোড়াটি এই আয়াতে।"
+          },
+          {
+            "en": "The endings show how closely the verse is bound to what came before. In the written text both nouns close on a doubled kasra: jannatin, 'uyunin. For 'uyun, a broken plural, that ending can only be the genitive, and the genitive has one source in this sentence: the preposition bi in amaddakum bi-an'amin, He provided you with livestock. So the gardens and springs stand under the same verb as the herds and the sons. Hud opens no new thought; he keeps counting under one heading, what He supplied you with, until the count is done.",
+            "bn": "আগের আয়াতের সঙ্গে এ আয়াত কতটা গাঁথা, শব্দের শেষ অংশই তা দেখিয়ে দেয়। লিখিত পাঠে দুটি বিশেষ্যের শেষেই তানবীনসহ যের: জান্নাতিন, উয়ুনিন। উয়ুন ভাঙা বহুবচন, তাই এর বেলায় এই শেষাংশ কেবল মাজরূর অবস্থাই বোঝাতে পারে। আর এ বাক্যে সেই অবস্থার উৎস একটাই: আমাদ্দাকুম বি-আনআমিন, তিনি তোমাদের পশুপাল জুগিয়েছেন, এর 'বি' অব্যয়টি। ফলে বাগান আর ঝর্ণাও পশুপাল ও সন্তানের মতো একই ক্রিয়ার অধীনে দাঁড়িয়ে। হূদ (আঃ) নতুন কোনো কথা শুরু করেননি। একটিই শিরোনামের নিচে তিনি গুনে চলেছেন, তিনি তোমাদের কী কী জুগিয়েছেন, যতক্ষণ না গোনা শেষ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Orchards and Running Water",
+          "bn": "বাগবাগিচা আর বয়ে চলা পানি"
+        },
+        "p": [
+          {
+            "en": "The commentators say little on this verse, and what they say lies close together. At-Tabari's whole note is two words, as short as the verse itself: wa-l-basatin wa-l-anhar, and orchards and rivers. Al-Baghawi gives the same pair, writing that jannat and 'uyun mean basatin wa anhar. Both, then, gloss the gardens as orchards and take the springs as rivers: water seen as it runs across the land, not only at the point where it rises from the ground.",
+            "bn": "এ আয়াতে তাফসীরকারেরা কথা বলেন অল্প, আর তাঁদের কথাগুলো কাছাকাছি। তাবারীর পুরো টীকা আয়াতের মতোই মাত্র দুটি শব্দের: ওয়াল-বাসাতীন ওয়াল-আনহার, অর্থাৎ বাগবাগিচা আর নদী। বাগাভীও একই জোড়া দেন। তাঁর ভাষায় জান্নাত আর উয়ুন মানে বাসাতীন ওয়া আনহার। দুজনেই তাহলে বাগান বলতে বাগবাগিচা বোঝেন, আর ঝর্ণাকে ধরেন নদী হিসেবে। পানিকে তাঁরা দেখেন জমির ওপর দিয়ে বয়ে চলা অবস্থায়, শুধু মাটি ফুঁড়ে ওঠার জায়গাটিতে নয়।"
+          },
+          {
+            "en": "Al-Muyassar, which paraphrases 26:131 to 26:134 as one passage, adds two details. The gardens are al-basatin al-muthmira, orchards that bear fruit. And the springs arrive with a verb and a subject: wa fajjara lakum al-ma'a min al-'uyun al-jariya, and He made water burst forth for you from flowing springs. Where at-Tabari and al-Baghawi name the things, the Muyassar names the act and the One who did it. The water was not simply there. It was released, and released for them.",
+            "bn": "মুয়াসসার ২৬:১৩১ থেকে ২৬:১৩৪ পর্যন্ত আয়াতগুলোর ভাবার্থ একসঙ্গে দেয়, আর তাতে দুটি কথা যোগ হয়। বাগানগুলো আল-বাসাতীনুল মুসমিরা, ফলে ভরা বাগান। আর ঝর্ণার সঙ্গে আসে একটি ক্রিয়া ও তার কর্তা: ওয়া ফাজ্জারা লাকুমুল মাআ মিনাল উয়ুনিল জারিয়া, তিনি তোমাদের জন্য বহমান ঝর্ণা থেকে পানি উৎসারিত করেছেন। তাবারী আর বাগাভী জিনিসগুলোর নাম বলেন। মুয়াসসার বলে কাজটার কথা, আর কাজটা কে করেছেন সে কথা। পানি এমনি এমনি সেখানে ছিল না। তাকে বের করে আনা হয়েছিল, আর আনা হয়েছিল তাদেরই জন্য।"
+          },
+          {
+            "en": "As-Sa'di's note is shorter still: hadha tadhkiruhum bi-n-ni'am, this is reminding them of the favours. He names what the list is for, not what is on it. There is no disagreement here to report. The glosses differ only in what each brings forward: the plain objects, the giver's act, the purpose of naming them. Read together they make one picture: orchards heavy with fruit, water running through them, and a prophet naming both as gifts.",
+            "bn": "সা'দীর টীকা আরও ছোট: হাযা তাযকীরুহুম বিন-নিআম, এ হলো তাদের নিয়ামতগুলোর কথা মনে করিয়ে দেওয়া। তালিকায় কী আছে তা নয়, তালিকাটা কিসের জন্য, তিনি সেটাই বলেন। এখানে কোনো মতভেদ নেই। প্রত্যেকে আলাদা একটা দিক সামনে আনেন মাত্র: কেউ জিনিসগুলো, কেউ দাতার কাজ, কেউ নাম নেওয়ার উদ্দেশ্য। একসঙ্গে পড়লে ছবিটা পূর্ণ হয়। ফলের ভারে নুয়ে পড়া বাগান, তার ভেতর দিয়ে বয়ে চলা পানি, আর একজন নবী, যিনি দুটোকেই দান বলে চিনিয়ে দিচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground and Water After Herds",
+          "bn": "পশুপালের পরে মাটি ও পানি"
+        },
+        "p": [
+          {
+            "en": "Set the two verses side by side and the list has a shape. Livestock and sons, in 26:133, are wealth that lives and moves. Gardens and springs are the land and its water, the part of a people's plenty that stays where it is. That shape is a reading of the order, not a claim any commentator makes here. Still, it marks something real. The first pair can be bred and raised. The second rests, at its root, on water that no one in the story made.",
+            "bn": "দুটি আয়াত পাশাপাশি রাখলে তালিকার একটা গড়ন চোখে পড়ে। ২৬:১৩৩ আয়াতের পশুপাল আর সন্তান এমন সম্পদ, যা বেঁচে থাকে আর চলাফেরা করে। বাগান আর ঝর্ণা হলো জমি আর তার পানি, প্রাচুর্যের সেই অংশ, যা এক জায়গায় থেকে যায়। এই গড়ন আয়াতের ক্রম থেকে আমাদের নিজেদের পাঠ, এখানে কোনো তাফসীরকারের বক্তব্য নয়। তবু এতে একটা সত্য ধরা পড়ে। প্রথম জোড়াকে লালন করা যায়, বাড়িয়ে তোলা যায়। দ্বিতীয়টির গোড়ায় আছে পানি, আর সে পানি কাহিনির কেউ বানায়নি।"
+          },
+          {
+            "en": "That is where the Muyassar's verb carries weight. A people can plant an orchard and cut a channel, but its sentence gives the bursting forth of the water to God: fajjara lakum, He made it burst for you. Al-Qurtubi's line on this verse points the same way, saying that God made these things serve them and favoured them with them. The conclusion he draws is taken up on the page for 26:133.",
+            "bn": "এখানেই মুয়াসসারের ক্রিয়াটির ওজন বোঝা যায়। মানুষ বাগান লাগাতে পারে, নালা কাটতে পারে। কিন্তু মুয়াসসারের বাক্যে পানি উৎসারিত করার কাজটা আল্লাহর: ফাজ্জারা লাকুম, তিনি তোমাদের জন্য তা উৎসারিত করেছেন। এ আয়াতে কুরতুবীর কথাও একই দিকে ইঙ্গিত করে। তিনি বলেন, আল্লাহ এসব তাদের কাজে লাগিয়ে দিয়েছেন, আর এসব দিয়ে তাদের প্রতি অনুগ্রহ করেছেন। এ থেকে তিনি যে সিদ্ধান্ত টানেন, তার আলোচনা আছে ২৬:১৩৩ আয়াতের পাতায়।"
+          },
+          {
+            "en": "Then the list stops. In 26:135 Hud says: I fear for you the punishment of a great day. Ibn Kathir quotes 26:132 to 26:135 as one run and says that Hud called them to God by encouragement and by warning, and it did them no good; the page on 26:133 takes that method up. Here it is enough to see where this verse stands: at the last item of the encouragement, one breath before the warning.",
+            "bn": "এরপর তালিকা থেমে যায়। ২৬:১৩৫ আয়াতে হূদ (আঃ) বলেন: আমি তোমাদের জন্য এক মহাদিবসের শাস্তির আশঙ্কা করি। ইবন কাসীর ২৬:১৩২ থেকে ২৬:১৩৫ পর্যন্ত আয়াতগুলো একটানা উদ্ধৃত করে বলেন, হূদ (আঃ) তাদের আল্লাহর দিকে ডেকেছেন আগ্রহ জাগিয়ে আর ভয় দেখিয়ে, কিন্তু তাতে তাদের কোনো লাভ হয়নি। এই পদ্ধতির আলোচনা আছে ২৬:১৩৩ আয়াতের পাতায়। এখানে শুধু এটুকু দেখাই যথেষ্ট যে আয়াতটি কোথায় দাঁড়িয়ে: উৎসাহের তালিকার শেষ দানে, সতর্কবাণীর ঠিক এক নিঃশ্বাস আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pair Spoken Seven Times",
+          "bn": "সাতবার আসা একটি জোড়া"
+        },
+        "p": [
+          {
+            "en": "The phrase jannat wa 'uyun, gardens and springs, occurs seven times in the Qur'an, always in this order and always with nothing between the two words. Four of the seven concern this world. In 26:57 Pharaoh's people are brought out of gardens and springs. Here, in 26:134, 'Ad are reminded of theirs. In 26:147 Salih (AS) asks Thamud whether they will be left secure among gardens and springs. And in 44:25 the Qur'an counts how much Pharaoh's people left behind of gardens and springs.",
+            "bn": "জান্নাতিন ওয়া উয়ুন, বাগান আর ঝর্ণা, এই শব্দজোড়া কুরআনে এসেছে সাতবার। প্রতিবার একই ক্রমে, আর দুটি শব্দের মাঝে অন্য কোনো শব্দ নেই। সাতটির চারটি এই দুনিয়ার কথা। ২৬:৫৭ আয়াতে ফেরাউনের লোকদের বাগান আর ঝর্ণা থেকে বের করে আনা হয়। এখানে, ২৬:১৩৪ আয়াতে, আদকে তাদের বাগান-ঝর্ণার কথা মনে করিয়ে দেওয়া হয়। ২৬:১৪৭ আয়াতে সালিহ (আঃ) সামূদকে জিজ্ঞেস করেন, তোমাদের কি বাগান আর ঝর্ণার মাঝে নিরাপদে রেখে দেওয়া হবে? আর ৪৪:২৫ আয়াতে কুরআন হিসাব দেয়, ফেরাউনের লোকেরা কত বাগান আর ঝর্ণা পেছনে ফেলে গেছে।"
+          },
+          {
+            "en": "The other three concern the life to come, and they share a subject: inna l-muttaqina fi jannatin wa 'uyun, the God-fearing will be among gardens and springs, in 15:45 and again word for word in 51:15. In 44:52 the pair follows 44:51, which sets the God-fearing in a secure station. Small words mark the difference. Pharaoh's people go min, out of the gardens. Thamud are asked whether they will stay fi, in them. The God-fearing are simply placed fi, in them, in a sentence that opens with inna, indeed.",
+            "bn": "বাকি তিনটি আখিরাতের কথা, আর তিনটিরই বিষয় এক: ইন্নাল মুত্তাকীনা ফী জান্নাতিন ওয়া উয়ুন, মুত্তাকীরা থাকবে বাগান আর ঝর্ণার মাঝে। ১৫:৪৫ আয়াতে এ কথা আছে, ৫১:১৫ আয়াতে আবার হুবহু একই শব্দে। ৪৪:৫২ আয়াতে জোড়াটি আসে ৪৪:৫১ আয়াতের পরে, যেখানে মুত্তাকীদের রাখা হয়েছে নিরাপদ অবস্থানে। ছোট ছোট অব্যয়ই পার্থক্যটা চিনিয়ে দেয়। ফেরাউনের লোকেরা বাগান থেকে বের হয়, সেখানে 'মিন'। সামূদকে প্রশ্ন করা হয়, তারা কি বাগানের ভেতরে, 'ফী', থেকে যাবে? আর মুত্তাকীদের সোজাসুজি রাখা হয় বাগানের ভেতরে, 'ফী', এমন এক বাক্যে, যার শুরু 'ইন্না', নিশ্চয়ই, দিয়ে।"
+          },
+          {
+            "en": "One more verb completes the contrast. Of Pharaoh's people 26:57 says fa-akhrajnahum, so We brought them out. And 15:48 says of the God-fearing of 15:45 that they will never be brought out of it: wa ma hum minha bi-mukhrajin, from the same root, kh-r-j. None of the commentaries fetched for this verse draws these links; they are the Qur'an's own wording set side by side. The gardens carry one name in both settings. What changes is whether the people in them are removed or kept.",
+            "bn": "আরেকটি ক্রিয়া বৈপরীত্যটা পূর্ণ করে। ফেরাউনের লোকদের সম্পর্কে ২৬:৫৭ আয়াত বলে: ফা-আখরাজনাহুম, আমি তাদের বের করে আনলাম। আর ১৫:৪৮ আয়াতে ১৫:৪৫ আয়াতের মুত্তাকীদের সম্পর্কে বলা হয়, সেখান থেকে তাদের কখনো বের করা হবে না: ওয়া মা হুম মিনহা বিমুখরাজীন। দুটি শব্দই একই ধাতু (خ ر ج) থেকে। এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এই যোগসূত্রগুলো টানে না। এগুলো কুরআনের নিজের শব্দ, শুধু পাশাপাশি রাখা। দুই জায়গাতেই বাগানের নাম এক। বদলায় কেবল এটুকু: ভেতরের মানুষদের বের করে দেওয়া হচ্ছে, নাকি রেখে দেওয়া হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb Hud Kept Repeating",
+          "bn": "যে ক্রিয়া হূদ (আঃ) বারবার বলেছেন"
+        },
+        "p": [
+          {
+            "en": "A second thread runs through the wording. Hud's appeal turns on one verb, and he uses it four times in a few verses: ala tattaqun, will you not fear God (26:124); fa-ttaqu llaha wa ati'un, so fear Allah and obey me (26:126, and again at 26:131); and wa-ttaqu lladhi amaddakum, fear Him who provided you (26:132). The noun in 15:45, 44:51 and 51:15, al-muttaqin, the God-fearing, is built on the same root, w-q-y.",
+            "bn": "শব্দচয়নে আরেকটি সুতো আছে। হূদ (আঃ)-এর দাওয়াত একটি ক্রিয়াকে ঘিরে, আর অল্প কয়েকটি আয়াতের ভেতরে চারটি জায়গায় তিনি সেটা বলেন। আলা তাত্তাকূন, তোমরা কি ভয় করবে না (২৬:১২৪)। ফাত্তাকুল্লাহা ওয়া আতীঊন, কাজেই আল্লাহকে ভয় করো আর আমার আনুগত্য করো (২৬:১২৬, আবার ২৬:১৩১)। আর ওয়াত্তাকুল্লাযী আমাদ্দাকুম, তাঁকে ভয় করো যিনি তোমাদের জুগিয়েছেন (২৬:১৩২)। ১৫:৪৫, ৪৪:৫১ আর ৫১:১৫ আয়াতের বিশেষ্য আল-মুত্তাকীন, যারা আল্লাহকে ভয় করে চলে, সেটিও একই ধাতু (و ق ي) থেকে গড়া।"
+          },
+          {
+            "en": "So the people of this verse were called to taqwa toward Him who gave them gardens and springs, and elsewhere the Qur'an names the people of taqwa as those who will dwell among gardens and springs. Read that way, the verse holds more than a reminder of what 'Ad had; it hints at what the gift could have become. This reading comes from the text's own vocabulary, not from the commentators on this verse, and adds nothing to what the Qur'an says of 'Ad.",
+            "bn": "তাহলে এ আয়াতের মানুষদের ডাকা হয়েছিল সেই সত্তার তাকওয়ার দিকে, যিনি তাদের বাগান আর ঝর্ণা দিয়েছেন। আর কুরআন অন্য জায়গায় বলে, তাকওয়ার মানুষেরাই থাকবে বাগান আর ঝর্ণার মাঝে। এভাবে পড়লে আয়াতটি শুধু আদের কী ছিল তা মনে করায় না, দানটা কী হয়ে উঠতে পারত, তার দিকেও ইঙ্গিত দেয়। এই পাঠ কুরআনের নিজের শব্দভান্ডার থেকে নেওয়া, এ আয়াতের তাফসীরকারদের বক্তব্য নয়। আর আদ সম্পর্কে কুরআন যা বলেছে, তার সঙ্গে এটি কিছুই যোগ করে না।"
+          },
+          {
+            "en": "The theme of safety follows the same line. Salih asked Thamud whether they would be left aminin, secure, in what they had (26:146). In 15:46 those entering the garden are told to enter in peace, aminin, secure, and 44:51 places the God-fearing in a maqam amin, a secure station. In this world the safety was a question put to people who had been warned. In those verses it is a gift, and it is given to those who feared.",
+            "bn": "নিরাপত্তার প্রসঙ্গও একই পথে চলে। সালিহ (আঃ) সামূদকে জিজ্ঞেস করেছিলেন, যা কিছু তোমাদের আছে, তার মাঝে কি তোমাদের আমিনীন, নিরাপদে, রেখে দেওয়া হবে (২৬:১৪৬)? ১৫:৪৬ আয়াতে জান্নাতে প্রবেশকারীদের বলা হয়: শান্তির সঙ্গে প্রবেশ করো, আমিনীন, নিরাপদে। আর ৪৪:৫১ আয়াত মুত্তাকীদের রাখে মাকামিন আমীন, নিরাপদ অবস্থানে। দুনিয়াতে নিরাপত্তা ছিল সতর্ক করা মানুষদের সামনে রাখা একটা প্রশ্ন। ওই আয়াতগুলোতে তা দান, আর সেই দান পায় তারা, যারা ভয় করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fresh Water and a Question",
+          "bn": "মিঠা পানি আর একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it. The narration below is general guidance on holding such gifts and is not attached to 26:134. Muslim records in his Sahih (2038), from Abu Hurayra (RA), that the Prophet ﷺ went out and found Abu Bakr and 'Umar, who told him that hunger had brought them out; he said the same had brought him out. They went to the house of a man of the Ansar, who had gone to fetch fresh water.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদিস জোড়েনি। নিচের বর্ণনাটি আনা হলো এমন দান কীভাবে ধরে রাখতে হয় সে বিষয়ে সাধারণ নির্দেশনা হিসেবে, ২৬:১৩৪ আয়াতের সঙ্গে যুক্ত বর্ণনা হিসেবে নয়। মুসলিম তাঁর সহীহ গ্রন্থে (২০৩৮) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন: নবী ﷺ বাইরে বেরিয়ে আবু বকর (রাঃ) আর উমর (রাঃ)-কে পেলেন। তাঁরা জানালেন, ক্ষুধা তাঁদের ঘর থেকে বের করে এনেছে। তিনি বললেন, তাঁকেও একই জিনিস বের করে এনেছে। তাঁরা গেলেন এক আনসারীর বাড়িতে। তিনি তখন মিঠা পানি আনতে গিয়েছিলেন।"
+          },
+          {
+            "en": "When the man returned he brought them a bunch of dates, some dry and some fresh, and slaughtered a sheep, and they ate and drank their fill. Then the Prophet ﷺ said to Abu Bakr and 'Umar: “By Him in Whose Hand is my life, you will certainly be questioned about this bounty on the Day of judgment. Hunger brought you out of your house, then you did not return until this bounty came to you.” Muslim carries it in his Sahih and gives it no separate grading.",
+            "bn": "আনসারী ফিরে এসে তাঁদের সামনে খেজুরের একটি ছড়া রাখলেন, তাতে শুকনো আর তাজা দুই রকম খেজুরই ছিল। তারপর একটি বকরি জবাই করলেন। তাঁরা পেট ভরে খেলেন, তৃপ্তি ভরে পান করলেন। তখন নবী ﷺ আবু বকর আর উমরকে বললেন: “সেই সত্তার কসম, যাঁর হাতে আমার প্রাণ, কিয়ামতের দিন এই নিয়ামত সম্পর্কে তোমাদের অবশ্যই জিজ্ঞেস করা হবে। ক্ষুধা তোমাদের ঘর থেকে বের করে এনেছিল, তারপর এই নিয়ামত না পাওয়া পর্যন্ত তোমরা ঘরে ফেরোনি।” (আমাদের অনুবাদ) মুসলিম হাদিসটি তাঁর সহীহ গ্রন্থে এনেছেন, আলাদা করে কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "The meal was dates from a palm, water fetched fresh and meat besides, and it came after hunger. Still it was named a bounty that would be asked about. The Qur'an says as much in 102:8: then you will surely be asked that Day about pleasure. Set beside Hud's list, the narration makes the question personal. If one meal after hunger will be asked about, so will an orchard, a spring, or a single glass of clean water.",
+            "bn": "খাবারটা ছিল খেজুর গাছের ফল, সদ্য আনা মিঠা পানি, সঙ্গে গোশত, আর তা এসেছিল ক্ষুধার পরে। তবু একে বলা হলো এমন নিয়ামত, যার হিসাব চাওয়া হবে। কুরআনও ১০২:৮ আয়াতে একই কথা বলে: তারপর সেদিন অবশ্যই তোমাদের নিয়ামত সম্পর্কে জিজ্ঞেস করা হবে। হূদ (আঃ)-এর তালিকার পাশে রাখলে বর্ণনাটি প্রশ্নটাকে একান্ত ব্যক্তিগত করে তোলে। ক্ষুধার পরের এক বেলার খাবার নিয়েই যদি প্রশ্ন হয়, তবে একটা বাগান, একটা ঝর্ণা কিংবা এক গ্লাস পরিষ্কার পানি নিয়েও প্রশ্ন হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ruin That Licenses Nothing",
+          "bn": "ধ্বংসের কাহিনি কাউকে সনদ দেয় না"
+        },
+        "p": [
+          {
+            "en": "'Ad denied Hud, and 26:139 reports that they were destroyed. This verse belongs to the time before that, while the gifts were still in their hands and the call was still open. It describes what the text describes: a prophet naming God's gifts to his own people. It licenses nothing against any living person or community, and it gives no one the right to read another's drought, or another's harvest, as God's verdict on them.",
+            "bn": "আদ হূদ (আঃ)-কে অস্বীকার করেছিল, আর ২৬:১৩৯ আয়াত জানায়, তাদের ধ্বংস করা হয়েছিল। এ আয়াত তার আগের সময়ের, যখন দানগুলো তখনো তাদের হাতে, দাওয়াতের দরজাও খোলা। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: একজন নবী নিজের জাতির কাছে আল্লাহর দানগুলোর নাম বলছেন। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কারও খরা কিংবা কারও ভালো ফসলকে আল্লাহর রায় বলে পড়ার অধিকারও এ আয়াত কাউকে দেয় না।"
+          },
+          {
+            "en": "Nor does it make plenty suspect. The gardens and springs are named here as favours, and the same two words name the reward of the God-fearing. Green land and running water are not the snare in this story, and enjoying them is not the fault. What the passage shows failing in 'Ad is their answer to the One who gave, and that is something each reader can examine only in himself.",
+            "bn": "এ আয়াত প্রাচুর্যকেও সন্দেহের চোখে দেখতে শেখায় না। বাগান আর ঝর্ণার নাম এখানে এসেছে নিয়ামত হিসেবে, আর একই দুটি শব্দে মুত্তাকীদের প্রতিদানের কথাও বলা হয়েছে। সবুজ জমি আর বহমান পানি এ কাহিনির ফাঁদ নয়, এগুলো ভোগ করাও দোষ নয়। আদের মধ্যে যা ব্যর্থ হয়েছিল, তা হলো দাতার প্রতি তাদের সাড়া। আর সেটা প্রত্যেক পাঠক কেবল নিজের ভেতরেই যাচাই করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Springs Within Reach",
+          "bn": "হাতের কাছের ঝর্ণা"
+        },
+        "p": [
+          {
+            "en": "Most readers today own no orchard and no spring, yet the verse is not far away. Water comes from a tap, fruit from a market stall, shade from a tree on the walk to work. Each is a small share of gardens and springs, and each arrives by a chain of rain, soil and labour that no single person made. The Muyassar's phrase can be said over every glass: fajjara lakum, He made it burst forth for you.",
+            "bn": "আজকের বেশির ভাগ পাঠকের কোনো বাগান নেই, নিজের কোনো ঝর্ণাও নেই। তবু আয়াতটি দূরের নয়। পানি আসে কল থেকে, ফল আসে বাজারের দোকান থেকে, ছায়া আসে কাজে যাওয়ার পথের কোনো গাছ থেকে। এর প্রতিটিই বাগান আর ঝর্ণার ছোট্ট একটা ভাগ। আর প্রতিটি পৌঁছায় বৃষ্টি, মাটি আর শ্রমের এমন এক শিকল বেয়ে, যা কোনো একজন মানুষের তৈরি নয়। মুয়াসসারের কথাটি প্রতিটি গ্লাসের ওপর বলা যায়: ফাজ্জারা লাকুম, তিনি তোমাদের জন্য তা উৎসারিত করেছেন।"
+          },
+          {
+            "en": "Hud's way of speaking also offers a method. After rebuking the idle landmarks, the palaces and the tyranny of 26:128 to 26:130, he did not stop at blame. He named what his people had been given, gift after gift, and only then spoke of his fear for them. A reader can do the same with his own life: count the gardens and springs he has, name their Giver, and let the counting lead where Hud meant it to lead, to the fear of God and to obedience.",
+            "bn": "হূদ (আঃ)-এর কথা বলার ধরনেও একটা পদ্ধতি আছে। ২৬:১২৮ থেকে ২৬:১৩০ আয়াতে তিনি অনর্থক স্মৃতিস্তম্ভ, প্রাসাদ আর নিষ্ঠুরতার জন্য তাদের তিরস্কার করেছেন, কিন্তু তিরস্কারে থেমে যাননি। জাতিকে কী কী দেওয়া হয়েছে, একটির পর একটি তার নাম বলেছেন, তারপরই কেবল তাদের নিয়ে নিজের আশঙ্কার কথা বলেছেন। পাঠকও নিজের জীবনে তা-ই করতে পারেন। নিজের বাগান আর ঝর্ণাগুলো গুনুন, সেগুলোর দাতার নাম নিন। তারপর গোনাটাকে সেখানে পৌঁছাতে দিন, যেখানে হূদ (আঃ) পৌঁছাতে চেয়েছিলেন: আল্লাহর ভয় আর আনুগত্যে।"
+          },
+          {
+            "en": "The two words also hold out a hope. In the Qur'an the same gardens and springs that were lost by those who denied are promised to those who fear God, and promised as a place they will never be brought out of. The verse leaves its reader with the opening 'Ad were also given: to let the gift turn him toward its Giver while the call is still open.",
+            "bn": "দুটি শব্দে একটা আশাও আছে। অস্বীকারকারীরা যে বাগান আর ঝর্ণা হারিয়েছে, কুরআনে সেই একই নামের বাগান আর ঝর্ণার প্রতিশ্রুতি দেওয়া হয়েছে আল্লাহভীরুদের, আর সেখান থেকে তাদের কখনো বের করা হবে না। আদকেও যে সুযোগ দেওয়া হয়েছিল, আয়াতটি পাঠকের সামনে সেটাই রেখে যায়: দাওয়াতের দরজা খোলা থাকতেই দান যেন তাকে দাতার দিকে ফিরিয়ে নেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "26:136": {
     "sections": [
       {
