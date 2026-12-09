@@ -47333,6 +47333,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A tyrant's intention is never the last word; Allah's decree is. Trust Him under pressure, and never be the one who removes a truth's bearer instead of answering it.",
     "lessonBn": "জালিমের ইচ্ছা কখনো শেষ কথা নয়, শেষ কথা আল্লাহর ফয়সালা। চাপের মুখে তাঁর উপর ভরসা রাখুন, আর সত্যের জবাব না দিয়ে সত্যবাহককে সরিয়ে দেওয়ার লোক কখনো হবেন না।"
+  },
+  "17:93": {
+    "reflectionEn": "The list grows stranger as it goes: a house of gold, a climb into the sky, and then a twist. Even if he climbed, they say, they would not believe the climb until a book came down that they could read for themselves. The sign is refused before it is given. The reply he is told to give claims no power at all: glory be to my Lord, was I ever anything but a human messenger? He does not argue the list item by item. He hands it back to the One who decides. I make lists too. Do I tell Allah what would finally convince me, while quietly deciding in advance that nothing will?",
+    "reflectionBn": "তালিকাটা যত এগোয়, ততই অদ্ভুত হয়: সোনার ঘর, আসমানে চড়ে যাওয়া, তারপর এক মোচড়। তিনি যদি চড়েও যান, তারা বলে, সেই চড়াকেও তারা বিশ্বাস করবে না, যতক্ষণ না এমন এক কিতাব নামে যা তারা নিজেরা পড়তে পারে। নিদর্শন আসার আগেই নাকচ হয়ে আছে। আর তাঁকে যে জবাব শেখানো হয়, তাতে নিজের কোনো ক্ষমতার দাবি নেই: আমার রব পবিত্র, আমি কি একজন মানুষ রসূল ছাড়া আর কিছু? তিনি তালিকার প্রতিটি দাবি ধরে ধরে তর্কে নামেন না। পুরো তালিকাটা ফিরিয়ে দেন তাঁর হাতে, ফায়সালা যাঁর। আমিও তো তালিকা বানাই। আমি কি আল্লাহকে বলি, কী হলে শেষমেশ মানব, অথচ মনে মনে আগেই ঠিক করে রাখি যে কিছুতেই মানব না?",
+    "pointsEn": [
+      "Which condition have I set, aloud or in my heart, before I will act on something I already know to be true?",
+      "When I ask Allah for a sign, am I ready to follow it, or have I already decided to doubt whatever comes?",
+      "When someone mocks what I believe with impossible demands, can I answer as plainly and calmly as this reply does?",
+      "Do I expect the people who teach me the faith to be more than human, and lose patience when they turn out not to be?",
+      "Where am I treating Allah's answer to my du'a as something I can schedule and design myself?"
+    ],
+    "pointsBn": [
+      "যা সত্য বলে আমি আগেই জানি, তার উপর আমল করার আগে মুখে বা মনে মনে কোন শর্তটা জুড়ে রেখেছি?",
+      "আল্লাহর কাছে কোনো নিদর্শন চাইলে আমি কি তা মেনে চলতে তৈরি থাকি, নাকি যা-ই আসুক তাতে সন্দেহ করার সিদ্ধান্ত আগেই নিয়ে রাখি?",
+      "কেউ অসম্ভব সব দাবি তুলে আমার বিশ্বাস নিয়ে ঠাট্টা করলে আমি কি এই জবাবের মতো সোজা আর শান্তভাবে উত্তর দিতে পারি?",
+      "যাঁরা আমাকে দ্বীন শেখান, তাঁদের কাছে কি আমি মানুষের চেয়ে বেশি কিছু আশা করি, আর তাঁরা মানুষ বলে ধরা পড়লে ধৈর্য হারাই?",
+      "দোয়ার জবাব কবে আর কেমনভাবে আসবে, তা কি আমি নিজেই ঠিক করে দিতে চাইছি?"
+    ],
+    "lessonEn": "Stop setting terms for Allah before you will believe or obey; His Messenger claimed no power of his own, and every sign is Allah's alone to give or withhold.",
+    "lessonBn": "ঈমান আনা বা আনুগত্য করার আগে আল্লাহর উপর শর্ত চাপানো বন্ধ করুন। তাঁর রসূল নিজের কোনো ক্ষমতার দাবি করেননি, আর কোনো নিদর্শন দেওয়া বা না দেওয়া একমাত্র আল্লাহর হাতে।"
   }
 };
 

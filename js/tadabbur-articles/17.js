@@ -7103,6 +7103,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:93": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Items on the List",
+          "bn": "তালিকার শেষ দাবিগুলো"
+        },
+        "p": [
+          {
+            "en": "The run of demands that opened at 17:90 closes here. This verse adds the last items: a house of zukhruf, a climb into the sky, and then a condition laid on the climb itself, that they would not believe in it until he brought down a book they could read. Only then comes the answer the Prophet ﷺ is told to give: glory be to my Lord, was I ever anything but a human messenger? At-Tabari says these words came from a council of Quraysh gathered to dispute with him.",
+            "bn": "১৭:৯০ আয়াতে যে দাবির সারি শুরু হয়েছিল, তা এখানে এসে শেষ হয়। এ আয়াত তালিকায় যোগ করে শেষ কয়েকটি দাবি: যুখরুফের একটা ঘর, আসমানে চড়ে যাওয়া। তারপর সেই চড়ার উপরেও এক শর্ত: পড়ার মতো একখানা কিতাব না নামানো পর্যন্ত তারা ওই আরোহণও বিশ্বাস করবে না। এরপরই আসে সেই জবাব, যা নবী ﷺ-কে দিতে বলা হয়: আমার রব পবিত্র, আমি কি একজন মানুষ রসূল ছাড়া আর কিছু? তাবারী বলেন, এসব কথা এসেছিল কুরাইশের একদল নেতার কাছ থেকে, যারা তাঁর সঙ্গে বিতর্ক করতে জড়ো হয়েছিল।"
+          },
+          {
+            "en": "That gathering, behind the Ka'ba, and who said what in it, is told in the article on 17:90 and is not retold here. Two notes belong to this verse. At-Tabari records that a narrator named in the chain only as Sa'id, when asked whether the demands beginning at 17:90 came down about 'Abdullah ibn Abi Umayyah, answered only: they have claimed so. Al-Baghawi says of the climb into the sky that it was 'Abdullah's own saying. Neither is more than an attribution, and Ibn Kathir adds that 'Abdullah later became a sincere Muslim and turned to Allah in repentance.",
+            "bn": "কা'বার পেছনের সেই বৈঠক আর তাতে কে কী বলেছিল, তা ১৭:৯০ আয়াতের প্রবন্ধে বলা হয়েছে, এখানে আর বলা হচ্ছে না। এ আয়াতের সঙ্গে দুটি কথা জুড়ে আছে। তাবারী এক বর্ণনা আনেন সাঈদ নামের এক বর্ণনাকারী থেকে, সনদে যাঁর শুধু এ নামটুকুই আছে। তাঁকে জিজ্ঞেস করা হয়েছিল, ১৭:৯০ থেকে শুরু হওয়া দাবিগুলো কি আবদুল্লাহ ইবন আবী উমাইয়ার ব্যাপারে নাযিল হয়েছিল। তিনি শুধু বলেছিলেন: লোকে তেমনটা দাবি করে। বাগাভী বলেন, আসমানে চড়ার দাবিটা আবদুল্লাহরই কথা। দুটোই কেবল কথাটা তার নামে জুড়ে দেওয়া, এর বেশি কিছু নয়। আর ইবন কাসীর যোগ করেন, আবদুল্লাহ পরে খাঁটি মুসলিম হয়েছিলেন এবং তওবা করে আল্লাহর দিকে ফিরে এসেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A House Made of Zukhruf",
+          "bn": "যুখরুফে গড়া ঘর"
+        },
+        "p": [
+          {
+            "en": "Aw yakuna laka baytun min zukhruf: or that you have a house of zukhruf. At-Tabari glosses it at once as a house of gold, and supports the gloss with chains to Ibn 'Abbas, to Mujahid by two routes and to Qatadah by two, each saying the word here means gold. Ibn Kathir gives the same three names for the same meaning. Al-Muyassar simply writes gold in its place. As-Sa'di reads it a little wider: a house adorned with gold and other things.",
+            "bn": "আও ইয়াকূনা লাকা বাইতুম মিন যুখরুফ: অথবা তোমার একটা যুখরুফের ঘর হবে। তাবারী সঙ্গে সঙ্গেই এর অর্থ করেন সোনার ঘর। তাঁর সমর্থনে আনেন ইবন আব্বাস (রাঃ) পর্যন্ত সনদ, মুজাহিদ পর্যন্ত দুটি সূত্র আর কাতাদা পর্যন্ত দুটি সূত্র। প্রত্যেকেই বলেন, এখানে শব্দটির মানে সোনা। ইবন কাসীরও একই অর্থে এ তিনজনের নাম নেন। মুয়াসসার শব্দটির জায়গায় সরাসরি সোনা লিখে দেয়। সা'দী একটু বড় করে পড়েন: সোনা ও অন্যান্য জিনিসে সাজানো ঘর।"
+          },
+          {
+            "en": "The root sense of the word is wider still. Al-Baghawi and al-Qurtubi both say its origin is adornment; al-Qurtubi adds that muzakhraf means adorned, and that the zakharif of water are its streaks. Mujahid's admission, in at-Tabari and al-Qurtubi, is striking: he did not know what zukhruf was until he found it in the reading of Ibn Mas'ud, a house of gold. Ibn Kathir notes the same wording in Ibn Mas'ud's reading. It stands here as a reported reading that explains the word.",
+            "bn": "শব্দটির মূল অর্থ আরও বিস্তৃত। বাগাভী ও কুরতুবী দুজনেই বলেন, এর গোড়ার মানে সাজসজ্জা। কুরতুবী আরও বলেন, মুযাখরাফ মানে সাজানো, আর পানির যাখারিফ মানে পানির গায়ে ফুটে ওঠা রেখা। তাবারী ও কুরতুবীতে মুজাহিদের এক স্বীকারোক্তি আছে, যা মনে দাগ কাটে। যুখরুফ কী, তিনি জানতেন না, যতক্ষণ না ইবন মাসঊদ (রাঃ)-এর কিরাআতে পেলেন: সোনার ঘর। ইবন কাসীরও ইবন মাসঊদ (রাঃ)-এর কিরাআতে একই শব্দের কথা বলেন। এখানে এটি বর্ণিত এক কিরাআত হিসেবেই থাকছে, যা শব্দটির অর্থ খুলে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi also gives the thinking behind the demand: we will not yield to you in this poverty we see. The objection is to the messenger's empty hands. In their reckoning, a man without a house of gold could not be carrying a message from the Lord of all things. The verse does not answer by producing the house. It answers at its close by stating plainly what he is.",
+            "bn": "দাবির পেছনের চিন্তাটাও কুরতুবী তুলে ধরেন: তোমার এই যে দারিদ্র্য আমরা দেখছি, এ অবস্থায় আমরা তোমার কাছে মাথা নোয়াব না। আপত্তিটা আসলে রসূলের খালি হাত নিয়ে। তাদের হিসাবে যার সোনার ঘর নেই, সে সব কিছুর রবের বার্তা বয়ে আনতে পারে না। আয়াত এর জবাবে ঘর হাজির করে না। শেষ অংশে এসে সোজাসুজি বলে দেয়, তিনি আসলে কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why In and Not To",
+          "bn": "আসমানের দিকে, নাকি আসমানে"
+        },
+        "p": [
+          {
+            "en": "Aw tarqa fi s-sama': or you climb into the sky. At-Tabari explains it as going up by steps to the sky, and then pauses on a small word. One climbs to the sky, not in it, so why fi, in? Because, he says, the people's words were: climb in a ladder to the sky, and fi was kept to point to that sense. One says raqitu fi s-sullam, I climbed on the ladder, and he cites a line of verse built the same way.",
+            "bn": "আও তারকা ফিস সামা: অথবা তুমি আসমানে চড়ে যাবে। তাবারী এর ব্যাখ্যা করেন ধাপে ধাপে আসমানের দিকে ওঠা বলে, তারপর ছোট্ট একটা শব্দে এসে থামেন। মানুষ তো আসমানের দিকে ওঠে, আসমানের ভেতরে নয়। তাহলে এখানে ফী, মানে ভেতরে, কেন? তাঁর জবাব: লোকেরা আসলে বলেছিল, সিঁড়িতে চড়ে আসমানে ওঠো, আর সেই অর্থ বোঝাতেই ফী রাখা হয়েছে। আরবিতে বলা হয় রাকীতু ফিস সুল্লাম, আমি সিঁড়িতে চড়লাম। একই গড়নের এক পঙক্তি কবিতাও তিনি উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Ibn Kathir draws the scene they asked for: you go up a ladder while we watch you. As-Sa'di calls it a climb the senses can witness, an ascent of the body. Al-Muyassar likewise has him going up by steps into the sky. Al-Qurtubi, on the next clause, treats li-ruqiyyika as a verbal noun, the act of climbing, so that the phrase means: we will not believe on account of your climb.",
+            "bn": "ইবন কাসীর তাদের চাওয়া দৃশ্যটা এঁকে দেন: তুমি সিঁড়ি বেয়ে উঠবে, আর আমরা তাকিয়ে দেখব। সা'দী একে বলেন ইন্দ্রিয়ে ধরা পড়ার মতো আরোহণ, শরীর নিয়েই চড়া। মুয়াসসারেও আছে, তিনি ধাপ বেয়ে আসমানে উঠবেন। কুরতুবী পরের অংশে লিরুকিয়্যিকা শব্দটিকে ক্রিয়াবাচক বিশেষ্য ধরেন, অর্থাৎ চড়ার কাজটা। তাতে বাক্যের মানে দাঁড়ায়: তোমার চড়ার কারণে আমরা ঈমান আনব না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Letter by Every Pillow",
+          "bn": "প্রত্যেকের শিয়রে একখানা পত্র"
+        },
+        "p": [
+          {
+            "en": "Then comes the condition that turns the list on itself. Even the climb would not be enough; they would believe in it only if he brought down a book they could read. Mujahid's description, given by at-Tabari and Ibn Kathir, is vivid: a sheet for each man, found by his head in the morning, addressed from the Lord of the worlds to so-and-so. Qatadah, in at-Tabari, puts it more plainly: a book of our own, in which we are commanded to follow you. Al-Baghawi gives the same sense.",
+            "bn": "এরপর আসে সেই শর্ত, যা গোটা তালিকাকে নিজের দিকেই ঘুরিয়ে দেয়। চড়াটাও যথেষ্ট হবে না। তারা তা বিশ্বাস করবে কেবল তখন, যখন তিনি এমন এক কিতাব নামিয়ে আনবেন যা তারা পড়তে পারে। তাবারী ও ইবন কাসীরে মুজাহিদের বর্ণনাটা চোখে ভাসার মতো: প্রত্যেক লোকের জন্য একখানা পাতা, সকালে উঠে সে তা পাবে নিজের শিয়রে, তাতে লেখা থাকবে, বিশ্বজগতের রবের পক্ষ থেকে অমুকের প্রতি। তাবারীতে কাতাদা কথাটা আরও সোজা করে বলেন: আমাদের জন্য খাস এক কিতাব, যাতে আমাদের হুকুম দেওয়া হবে তোমাকে অনুসরণ করতে। বাগাভীও একই অর্থ দেন।"
+          },
+          {
+            "en": "Al-Muyassar describes a book from Allah, spread open, in which they would read that he is truly the Messenger of Allah, and has them say they would not believe his ascent until he came back carrying it. Al-Qurtubi reads it as a book from Allah to each of them, and sets beside it 74:52, where each of them wants to be handed scrolls spread open.",
+            "bn": "মুয়াসসার বলে, আল্লাহর কাছ থেকে খোলা অবস্থায় আসা এক কিতাব, যাতে তারা পড়বে যে তিনি সত্যিই আল্লাহর রসূল। তাদের মুখে সে এ কথাও রাখে: সেই কিতাব নিয়ে ফিরে না আসা পর্যন্ত তাঁর আরোহণ তারা মানবে না। কুরতুবীর ব্যাখ্যায় এটি আল্লাহর পক্ষ থেকে তাদের প্রত্যেকের কাছে আলাদা এক কিতাব। পাশে তিনি রাখেন ৭৪:৫২ আয়াত, যেখানে তাদের প্রত্যেকে চায় তার হাতে খোলা সহীফা তুলে দেওয়া হোক।"
+          },
+          {
+            "en": "Notice what the condition does. The climb was itself a sign they had named, yet they discount it before it happens: a man seen going up could still be doubted unless he returned with a personal letter. A request built this way cannot be met, because every answer is marked insufficient in advance. As-Sa'di calls such demands obstinacy and attempts to make him fail, the words of the most foolish and unjust, carrying a rejection of the truth and poor manners towards Allah.",
+            "bn": "শর্তটা কী করে, খেয়াল করুন। আসমানে চড়া তো তাদেরই নাম করা নিদর্শন, অথচ ঘটার আগেই তারা সেটাকে খারিজ করে রাখে। কাউকে উপরে উঠতে দেখলেও সন্দেহ থেকে যাবে, যদি না সে নিজের নামে লেখা চিঠি নিয়ে ফেরে। এভাবে সাজানো দাবি কখনো পূরণ হওয়ার নয়, কারণ যে উত্তরই আসুক, তাকে আগেই অপর্যাপ্ত বলে ধরে রাখা হয়েছে। সা'দী এমন দাবিকে বলেন জেদ আর তাঁকে অক্ষম প্রমাণের চেষ্টা। তাঁর ভাষায় এ হলো সবচেয়ে নির্বোধ ও জালিম লোকদের কথা, যার ভেতরে আছে সত্যকে ফিরিয়ে দেওয়া আর আল্লাহর সঙ্গে বেয়াদবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qul, or Qala?",
+          "bn": "কুল, নাকি কালা"
+        },
+        "p": [
+          {
+            "en": "The reply opens with a verb that the readers transmit in two forms. Al-Baghawi reports that Ibn Kathir, the Qur'an reader and not the commentator of the same name, and Ibn 'Amir read qala, he said, meaning Muhammad ﷺ; the others read it as a command: say, O Muhammad. Al-Qurtubi gives the same difference by region: the people of Makkah and of Sham read qala, he said, and the rest read qul, say, as a command addressed to him.",
+            "bn": "জবাবের শুরুতে যে ক্রিয়া, কারীরা তা দুই রূপে বর্ণনা করেছেন। বাগাভী জানান, ইবন কাসীর ও ইবন আমির পড়েছেন কালা, অর্থাৎ তিনি বললেন, মানে মুহাম্মাদ ﷺ বললেন। এখানে ইবন কাসীর মানে কিরাআতের ইমাম, একই নামের তাফসীরকার নন। বাকিরা পড়েছেন আদেশ হিসেবে: হে মুহাম্মাদ, বলো। কুরতুবী একই পার্থক্য তুলে ধরেন অঞ্চল ধরে: মক্কা ও শামের লোকেরা পড়েছেন কালা, তিনি বললেন। আর বাকিরা পড়েছেন কুল, বলো, তাঁর প্রতি আদেশ হিসেবে।"
+          },
+          {
+            "en": "Both readings are transmitted, and neither commentator ranks one above the other here. Read as qul, the words are taught to him in advance: this is how to answer them. Read as qala, the verse reports what he said when the demands were put to him. The wording of the reply is the same in both, and so is what it claims. The difference lies in whether the reader hears the instruction being given or the Prophet ﷺ already speaking it.",
+            "bn": "দুটো কিরাআতই বর্ণিত, আর এখানে কোনো তাফসীরকার একটিকে অন্যটির উপরে রাখেননি। কুল পড়লে কথাগুলো তাঁকে আগেই শিখিয়ে দেওয়া হচ্ছে: ওদের এভাবে জবাব দাও। কালা পড়লে আয়াত জানাচ্ছে, দাবিগুলো তোলার পর তিনি কী বলেছিলেন। জবাবের শব্দ দুই কিরাআতেই এক, দাবিও এক। তফাত শুধু এখানে: পাঠক কি শুনছেন নির্দেশ দেওয়া হচ্ছে, নাকি শুনছেন নবী ﷺ নিজেই কথাটা বলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glory Above Their Terms",
+          "bn": "তাদের শর্তের ঊর্ধ্বে তিনি"
+        },
+        "p": [
+          {
+            "en": "Subhana rabbi, glory be to my Lord. Every commentator hears it as declaring Allah above something; they differ on what. At-Tabari: above what the idolaters ascribe to Him, and exalted above being brought before them with His angels, or above my having any way to what they ask, which reaches back to 17:92. Ibn Kathir: above anyone putting himself forward before Him in any matter of His rule and dominion. He does what He wills; if He wills He answers you, and if He wills He does not.",
+            "bn": "সুবহানা রব্বী, আমার রব পবিত্র। প্রত্যেক তাফসীরকারই এতে শোনেন আল্লাহকে কোনো কিছুর ঊর্ধ্বে ঘোষণা করা। মতভেদ হলো, কিসের ঊর্ধ্বে। তাবারীর মতে, মুশরিকরা তাঁর প্রতি যা আরোপ করে তার ঊর্ধ্বে। ফেরেশতাদের সঙ্গে তাঁকে তাদের সামনে এনে হাজির করার কথা থেকেও তিনি মহান। কিংবা তারা যা চায়, তার কোনোটির দিকে আমার কোনো পথ থাকার কথা থেকেও। এ ব্যাখ্যা ফিরে যায় ১৭:৯২ আয়াতের দাবির দিকে। ইবন কাসীরের মতে, তাঁর রাজত্ব ও কর্তৃত্বের কোনো বিষয়ে কেউ তাঁর আগে বেড়ে কথা বলবে, এ থেকে তিনি পবিত্র। তিনি যা চান তাই করেন। চাইলে তোমাদের ডাকে সাড়া দেবেন, না চাইলে দেবেন না।"
+          },
+          {
+            "en": "Al-Qurtubi gives two senses, Allah above being unable to do anything and above being objected to in what He does, and then, under the words it is said, a third: the whole phrase is wonder at the excess of their disbelief and demands. Al-Muyassar takes that line: he spoke in wonder at their stubbornness. As-Sa'di sets Allah above His rulings and signs following their whims. Al-Baghawi: had Allah willed to send down what they asked, He would have, but He does not send signs at human proposal.",
+            "bn": "কুরতুবী দুটি অর্থ দেন: আল্লাহ কোনো কিছুতে অক্ষম হওয়া থেকে পবিত্র, আর তাঁর কাজে কেউ আপত্তি তুলবে, এ থেকেও পবিত্র। তারপর 'বলা হয়' কথাটি দিয়ে আনেন তৃতীয় অর্থ: পুরো বাক্যটা তাদের কুফরি আর দাবির বাড়াবাড়ি দেখে বিস্ময় প্রকাশ। মুয়াসসার এ পথই ধরে: তাদের জেদ দেখে বিস্মিত হয়ে তিনি কথাটা বলেছিলেন। সা'দী বলেন, আল্লাহর বিধান আর নিদর্শন তাদের খেয়ালখুশির পেছনে চলবে, এ থেকে তিনি পবিত্র। বাগাভীর ব্যাখ্যা: তারা যা চেয়েছে আল্লাহ তা নামাতে চাইলে নামাতেন, কিন্তু মানুষের ফরমায়েশমতো তিনি নিদর্শন নামান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Human Who Conveys",
+          "bn": "মানুষ, যিনি পৌঁছে দেন"
+        },
+        "p": [
+          {
+            "en": "Hal kuntu illa basharan rasula: was I ever anything but a human messenger? At-Tabari spells it out: am I anything but one of His servants from the children of Adam? How could I do what you ask? Only my Creator and yours can do it. I am a messenger who conveys what I was sent with. Al-Baghawi says it in one line: what you have asked is not within human capacity. The reply does not deny that Allah could do any of it. It denies that the messenger could.",
+            "bn": "হাল কুনতু ইল্লা বাশারার রসূলা: আমি কি একজন মানুষ রসূল ছাড়া আর কিছু? তাবারী কথাটা খুলে বলেন: আমি তো আদম সন্তানদের মধ্য থেকে তাঁর বান্দাদেরই একজন। তোমরা যা চাইছ, তা আমি করব কীভাবে? তা পারেন কেবল আমার ও তোমাদের স্রষ্টা। আমি একজন রসূল, যা দিয়ে পাঠানো হয়েছে তা তোমাদের কাছে পৌঁছে দিই। বাগাভী এক লাইনে বলেন: তোমরা যা চেয়েছ, তা মানুষের সাধ্যের বাইরে। জবাবটা অস্বীকার করে না যে আল্লাহ এর যে কোনোটি করতে পারেন। অস্বীকার করে শুধু এটুকু যে রসূল তা পারেন।"
+          },
+          {
+            "en": "Al-Qurtubi answers some deniers who said this was no convincing reply, and calls them mistaken. The messengers before him, he argues, did not bring their peoples whatever they wanted; they kept to the signs Allah gave them, and once those proved the case, their peoples had no right to propose others. If Allah had to grant every proposed sign, He would also have to send whichever messengers people chose, and each person could say: I will not believe until I get a sign unlike what my neighbour asked for. That, he says, would hand the ordering of things to people, when it belongs to Allah.",
+            "bn": "কিছু অস্বীকারকারী বলেছিল, এটা কোনো সন্তোষজনক জবাব নয়। কুরতুবী তাদের জবাব দেন এবং বলেন, তারা ভুল করেছে। তাঁর যুক্তি: আগের রসূলরাও নিজেদের কওমের চাওয়া সব কিছু এনে দেননি। আল্লাহ তাঁদের যে নিদর্শন দিয়েছিলেন, তাতেই তাঁরা সীমিত থেকেছেন। সেগুলো দিয়ে প্রমাণ প্রতিষ্ঠিত হয়ে গেলে কওমের আর অন্য নিদর্শন ফরমায়েশ করার অধিকার থাকে না। আল্লাহকে যদি ফরমায়েশ করা প্রতিটি নিদর্শন দিতেই হতো, তবে লোকে যাকে বাছাই করে তাকেই রসূল করে পাঠাতে হতো। তখন প্রত্যেকে বলতে পারত: অন্যরা যা চেয়েছে তার চেয়ে ভিন্ন নিদর্শন না পেলে আমি ঈমান আনব না। তাঁর ভাষায়, এর শেষ পরিণতি হলো ব্যবস্থাপনার ভার মানুষের হাতে চলে যাওয়া, অথচ সে ভার আল্লাহর।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 17:90 to 17:93 together, notes that the taught answer holds no retort, only the plain truth that a messenger conveys and is not given divine powers; the article on 17:90 draws out that lesson for those who call others to Allah. Why a human messenger was a mercy and not a lack is the ground of 17:94 and 17:95, and is left to them.",
+            "bn": "মাআরিফুল কুরআন ১৭:৯০ থেকে ১৭:৯৩ পর্যন্ত আয়াতগুলো একসঙ্গে আলোচনা করে বলে, শেখানো জবাবে কোনো পাল্টা খোঁচা নেই। আছে শুধু সাদা সত্য: রসূল বার্তা পৌঁছে দেন, তাঁকে খোদায়ি ক্ষমতা দেওয়া হয় না। যাঁরা মানুষকে আল্লাহর দিকে ডাকেন, তাঁদের জন্য এর শিক্ষা ১৭:৯০ আয়াতের প্রবন্ধে খুলে বলা হয়েছে। মানুষ রসূল কেন ঘাটতি নয় বরং রহমত, সে আলোচনা ১৭:৯৪ ও ১৭:৯৫ আয়াতের, তাই তা সেখানেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Valley Offered in Gold",
+          "bn": "মক্কার উপত্যকা, সোনা নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ends his comment on this verse with a narration from Ahmad through Abu Umamah, noting that at-Tirmidhi also narrated it, in his chapter on zuhd. It is Jami' at-Tirmidhi 2347, a report about the valley of Makkah being offered to the Prophet ﷺ as gold. At-Tirmidhi calls it hasan, and on the same page says that 'Ali ibn Yazid, one of its narrators, is weak in hadith.",
+            "bn": "ইবন কাসীর এ আয়াতের আলোচনা শেষ করেন আহমাদের সূত্রে আবূ উমামা (রাঃ) থেকে একটি বর্ণনা দিয়ে। সঙ্গে জানান, তিরমিযীও তা বর্ণনা করেছেন যুহদের অধ্যায়ে। বর্ণনাটি জামি' আত-তিরমিযী ২৩৪৭, বিষয়: নবী ﷺ-এর জন্য মক্কার উপত্যকাকে সোনা বানিয়ে দেওয়ার প্রস্তাব। তিরমিযী একে হাসান বলেছেন, আবার একই জায়গায় বলেছেন, এর এক বর্ণনাকারী আলী ইবন ইয়াযীদ হাদীসে দুর্বল।"
+          },
+          {
+            "en": "Ibn Kathir repeats both notes, and we add no grading of our own. Because of that weakness, its wording is not quoted here. It is not reported as the occasion of this verse, and no tafsir fetched for it attaches a sound hadith to the verse itself. Ibn Kathir simply places it after the demand for a house of gold, and nothing further is built on it here.",
+            "bn": "ইবন কাসীর দুটি মন্তব্যই উল্লেখ করেন। আমরা নিজেদের পক্ষ থেকে কোনো মান যোগ করছি না। ওই দুর্বলতার কারণে এর শব্দগুলো এখানে উদ্ধৃত করা হচ্ছে না। এটি এ আয়াত নাযিলের উপলক্ষ হিসেবে বর্ণিত নয়। আর এ আয়াতের জন্য আনা কোনো তাফসীর আয়াতটির সঙ্গে কোনো সহীহ হাদীস জোড়েনি। ইবন কাসীর শুধু সোনার ঘরের দাবির পরে এটি রেখেছেন। এর উপর ভর করে এখানে আর কিছু দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs on Our Own Terms",
+          "bn": "নিজের শর্তে নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "This verse reports what a group of Quraysh chiefs demanded at one moment in Makkah, and the answer given to them. It describes that and nothing more. It licenses no contempt for any living person or community, and no one should read their own opponents into these few men, some of whom, as Ibn Kathir notes, later became sincere Muslims. What the verse condemns is a stance, not a people.",
+            "bn": "এ আয়াত জানায় মক্কায় এক বিশেষ সময়ে কুরাইশের একদল নেতা কী দাবি করেছিল, আর তাদের কী জবাব দেওয়া হয়েছিল। আয়াত এটুকুই বর্ণনা করে, এর বেশি কিছু নয়। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের প্রতি অবজ্ঞার কোনো অনুমতি এতে নেই। নিজের বিরোধীদের এই কয়েকজনের জায়গায় বসিয়ে পড়ারও সুযোগ নেই। ইবন কাসীর যেমন জানান, এদের কেউ কেউ পরে খাঁটি মুসলিম হয়েছিলেন। আয়াত দোষী করে একটা অবস্থানকে, কোনো জাতিকে নয়।"
+          },
+          {
+            "en": "What the verse does hold up is a stance that can live in anyone: deciding in advance what Allah must do before believing or obeying, and marking any answer insufficient before it arrives. The reply cuts that at the root. The messenger has no power to bargain with, and He who holds all power answers, in Ibn Kathir's words, if He wills. What remains with the listener is the message already delivered, and whether to accept it.",
+            "bn": "আয়াত যে অবস্থানটা সামনে তুলে ধরে, তা যে কারও ভেতরে বাসা বাঁধতে পারে: ঈমান আনা বা আনুগত্য করার আগে আল্লাহর কী করা উচিত তা আগেভাগে ঠিক করে রাখা, আর জবাব আসার আগেই তাকে অপর্যাপ্ত বলে দাগিয়ে দেওয়া। জবাবটা এর শিকড়েই আঘাত করে। রসূলের হাতে দর কষাকষির মতো কোনো ক্ষমতা নেই। আর যাঁর হাতে সব ক্ষমতা, ইবন কাসীরের ভাষায় তিনি সাড়া দেন যদি চান। শ্রোতার কাছে থেকে যায় শুধু পৌঁছে যাওয়া বার্তাটা, আর তা গ্রহণ করবে কি না, সেই প্রশ্ন।"
+          }
+        ]
+      }
+    ]
+  },
   "17:95": {
     "sections": [
       {
