@@ -47853,6 +47853,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are wronged and have no proof of your own, keep to what Allah asked of you and leave your defence to Him; His answer may come from where no one expects.",
     "lessonBn": "অন্যায়ভাবে অভিযুক্ত হলে আর নিজের পক্ষে প্রমাণ না থাকলে আল্লাহ যা বলেছেন তা-ই আঁকড়ে থাকুন, আত্মপক্ষের ভার তাঁর ওপর ছেড়ে দিন। তাঁর জবাব আসতে পারে এমন জায়গা থেকে, যা কেউ ভাবেনি।"
+  },
+  "19:35": {
+    "reflectionEn": "The child in the cradle has just said: I am the servant of Allah. Then the voice changes, and Allah speaks of Himself. It is not for Allah to take a son; glory be to Him. When He decrees a matter, He only says to it, Be, and it is. The verse answers a belief with two things: a word that clears Allah of what does not befit Him, and a reminder of how He brings things about. A birth without a father is no strain on the One whose command is a single word. That same word stands over every matter I find too heavy. Do I speak of Allah with the care this verse uses? And do I measure what He can do by what I can do?",
+    "reflectionBn": "দোলনার শিশুটি সবে বলেছে: আমি আল্লাহর বান্দা। এরপর কথার সুর বদলে যায়, আল্লাহ নিজের কথা বলেন। সন্তান গ্রহণ করা আল্লাহর কাজ নয়, তিনি পবিত্র। কোনো কিছু করার সিদ্ধান্ত নিলে তিনি শুধু বলেন, হও, আর তা হয়ে যায়। একটা বিশ্বাসের জবাব আয়াতটি দেয় দুইভাবে। এক কথায় আল্লাহকে মুক্ত করে দেয় তাঁর অযোগ্য সব কিছু থেকে, তারপর মনে করিয়ে দেয় তিনি কীভাবে কোনো কিছু অস্তিত্বে আনেন। যাঁর হুকুম একটিমাত্র শব্দ, বাবা ছাড়া একটি জন্ম তাঁর কাছে কোনো কষ্টের ব্যাপার নয়। যে কাজগুলো আমার কাছে খুব ভারী মনে হয়, সেই একই শব্দ সেগুলোর উপরও আছে। আল্লাহর কথা বলতে গিয়ে আমি কি এ আয়াতের মতো সাবধান থাকি? আর তিনি কী পারেন, তা কি আমি মাপি আমি নিজে কী পারি তা দিয়ে?",
+    "pointsEn": [
+      "When I say subhan Allah, do I mean that He is clear of every lack, or has it become a sound I make without thinking?",
+      "Is there a matter in my life I have quietly decided Allah cannot change, only because I cannot change it?",
+      "How do I speak of Allah in jokes, oaths and complaints, and could those words sit beside this verse?",
+      "When someone believes differently about Allah, do I answer the belief calmly, as this verse does, or turn on the person?",
+      "Which good thing reached me without the cause I expected, and have I thanked the One who needed no cause?"
+    ],
+    "pointsBn": [
+      "সুবহানাল্লাহ বলার সময় আমি কি সত্যিই বোঝাই যে তিনি সব ত্রুটি থেকে মুক্ত? নাকি কথাটা না ভেবেই মুখ থেকে বেরিয়ে আসা একটা আওয়াজ হয়ে গেছে?",
+      "জীবনের এমন কোনো বিষয় কি আছে, যেটা আমি মনে মনে ধরে নিয়েছি আল্লাহ বদলাতে পারবেন না, শুধু এ কারণে যে আমি নিজে তা বদলাতে পারি না?",
+      "ঠাট্টায়, কসমে আর অভিযোগে আমি আল্লাহর কথা কীভাবে বলি? সেই কথাগুলো কি এ আয়াতের পাশে রাখার মতো?",
+      "কেউ আল্লাহ সম্পর্কে ভিন্ন বিশ্বাস রাখলে আমি কি এ আয়াতের মতো শান্তভাবে বিশ্বাসটার জবাব দিই, নাকি মানুষটার উপরই চড়াও হই?",
+      "কোন ভালো জিনিস আমার কাছে এসেছে আমার ভাবা কারণ ছাড়াই? যাঁর কোনো কারণের দরকার হয়নি, তাঁর শুকরিয়া কি আমি আদায় করেছি?"
+    ],
+    "lessonEn": "Keep your words about Allah clear of anything unworthy of Him, and never judge what He can do by what is hard for you: His command is a single word.",
+    "lessonBn": "আল্লাহ সম্পর্কে আপনার কথা তাঁর অযোগ্য সব কিছু থেকে মুক্ত রাখুন, আর আপনার কাছে যা কঠিন তা দিয়ে কখনো মাপবেন না তিনি কী পারেন: তাঁর হুকুম একটিমাত্র শব্দ।"
   }
 };
 

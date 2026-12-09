@@ -2683,6 +2683,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Voice After the Cradle",
+          "bn": "দোলনার পরে যাঁর কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Ma kana li-llahi an yattakhidha min walad: it is not for Allah to take a son. Up to 19:33 the child in the cradle has been speaking, and 19:34 names him: that is 'Isa (AS), son of Maryam. Now the speaker is no longer the child. Ibn Kathir marks the turn: once Allah had mentioned that He created him a servant and a prophet, He declared His own holy self far above the claim. The verse stands right after the child's first words in 19:30, I am the servant of Allah.",
+            "bn": "মা কানা লিল্লাহি আন ইয়াত্তাখিযা মিন ওয়ালাদ: সন্তান গ্রহণ করা আল্লাহর কাজ নয়। ১৯:৩৩ পর্যন্ত কথা বলছিল দোলনার শিশুটি, আর ১৯:৩৪ তার পরিচয় দেয়: তিনিই মারইয়ামের পুত্র ঈসা (আঃ)। এবার বক্তা আর সেই শিশু নন। মোড়টা ইবন কাসীর চিহ্নিত করেন এভাবে: আল্লাহ যখন জানালেন যে তিনি তাঁকে বান্দা ও নবী করে সৃষ্টি করেছেন, তখন নিজের পবিত্র সত্তাকে ওই দাবির বহু ঊর্ধ্বে ঘোষণা করলেন। আয়াতটি এসেছে ১৯:৩০-এ শিশুর মুখের প্রথম কথার ঠিক পরে: আমি আল্লাহর বান্দা।"
+          },
+          {
+            "en": "At-Tabari opens his comment with the verdict the verse carries: those who said that 'Isa is the son of Allah have disbelieved, and have made their fabrication against Him enormous. Only then does he paraphrase the words. The verse itself has sixteen Arabic words and moves in three steps: a denial, a single word of glorification, subhanahu, and a statement of how Allah brings anything into being. The sections below follow that order, letting each commentator speak to the part he actually explains, and marking where they read the same words differently.",
+            "bn": "তাবারী তাঁর আলোচনা শুরু করেন আয়াতের ভেতরের রায়টি দিয়ে: যারা বলেছে ঈসা আল্লাহর পুত্র, তারা কুফরি করেছে এবং আল্লাহর বিরুদ্ধে তাদের মিথ্যা রটনাকে বিরাট করে তুলেছে। এর পরেই তিনি শব্দগুলোর ব্যাখ্যায় যান। আয়াতে আরবি শব্দ ষোলোটি, আর তা এগোয় তিনটি ধাপে। প্রথমে অস্বীকার, তারপর তাসবীহের একটিমাত্র শব্দ, সুবহানাহু, শেষে আল্লাহ কীভাবে কোনো কিছু অস্তিত্বে আনেন তার বিবরণ। নিচের অংশগুলো এই ক্রমেই চলবে। প্রত্যেক তাফসীরকার যে অংশটি সত্যিই ব্যাখ্যা করেছেন, সেখানেই তাঁর কথা আসবে, আর একই শব্দ যেখানে তাঁরা ভিন্নভাবে পড়েছেন, তা আলাদা করে দেখানো হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unfitting, and Never Happening",
+          "bn": "অশোভন, আর কখনো ঘটেও না"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators gloss ma kana li- as a denial of fitness. At-Tabari: it does not befit Allah to take a son, it is not proper for Him, and it does not happen. Al-Qurtubi: it does not befit Him and is not permissible. As-Sa'di: it does not befit Him and is not suitable, because it is among impossible things. The Muyassar: it is not fitting for Him. Read together, the glosses deny two things at once, that a son would suit Allah and that one could exist at all; at-Tabari's it does not happen and as-Sa'di's impossible carry the second.",
+            "bn": "মা কানা লি- কথাটিকে বেশির ভাগ তাফসীরকার ব্যাখ্যা করেন শোভনীয়তার অস্বীকার হিসেবে। তাবারী বলেন, সন্তান গ্রহণ আল্লাহর জন্য শোভন নয়, তাঁর জন্য সংগত নয়, আর তা ঘটেও না। কুরতুবী বলেন, তাঁর জন্য তা শোভন নয়, বৈধও নয়। সা'দী বলেন, তা তাঁর জন্য শোভন নয়, মানানসইও নয়, কারণ এটা অসম্ভব বিষয়গুলোর একটি। মুয়াসসার বলে, তা তাঁর জন্য মানানসই নয়। সব ব্যাখ্যা পাশাপাশি রাখলে দুটি জিনিস একসঙ্গে অস্বীকার হয়। সন্তান আল্লাহর জন্য মানানসই নয়, আর আদৌ থাকতেও পারে না। দ্বিতীয় কথাটা বহন করে তাবারীর 'ঘটেও না' আর সা'দীর 'অসম্ভব'।"
+          },
+          {
+            "en": "A second gloss looks at Allah's attributes rather than at propriety. Al-Qurtubi gives it after his first: it is not of His attribute to take a child. Al-Baghawi makes it his main gloss of the clause. Al-Baghawi then adds, under the words it is said, that the lam has been moved: the sense is ma kana Allahu li-yattakhidha min walad, Allah was not one to take a son. He offers that without weighing it against his own gloss. At-Tabari also supports his reading with a line of the poet 'Amr ibn Ahmar; that line was treated at 19:91 and is not repeated here.",
+            "bn": "দ্বিতীয় এক ব্যাখ্যা শোভনীয়তার দিকে না তাকিয়ে তাকায় আল্লাহর গুণের দিকে। কুরতুবী প্রথম ব্যাখ্যার পরে এটিও দেন: সন্তান গ্রহণ তাঁর গুণের অন্তর্ভুক্ত নয়। বাগাভীর কাছে বাক্যটির মূল ব্যাখ্যা এটিই। এরপর বাগাভী 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: লাম অক্ষরটি জায়গা বদলেছে। তখন অর্থ দাঁড়ায় মা কানাল্লাহু লিয়াত্তাখিযা মিন ওয়ালাদ, আল্লাহ সন্তান গ্রহণ করার মতো নন। নিজের ব্যাখ্যার সঙ্গে এ মতটিকে তিনি তুলনা করে দেখান না। তাবারী তাঁর ব্যাখ্যার পক্ষে কবি আমর ইবন আহমারের একটি পঙক্তিও আনেন। সেটি ১৯:৯১-এর আলোচনায় এসেছে, এখানে আর পুনরাবৃত্তি করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken From His Own Servants",
+          "bn": "নিজের বান্দাদের মধ্য থেকেই?"
+        },
+        "p": [
+          {
+            "en": "The grammar is brief. Al-Qurtubi and at-Tabari both say that the clause an yattakhidha, that He should take, stands in the nominative as the subject of kana. Al-Qurtubi adds that min before walad is a connective particle, so that the meaning is simply to take a son. In plain terms, the thing denied is the act of taking itself: the sentence says that taking a son is not something that belongs to Allah. The Arabic verb is ittakhadha, to take or adopt for oneself, and two of the commentators dwell on where such a son would be taken from.",
+            "bn": "ব্যাকরণের কথা সংক্ষিপ্ত। কুরতুবী ও তাবারী দুজনেই বলেন, আন ইয়াত্তাখিযা, অর্থাৎ তিনি গ্রহণ করবেন, এই বাক্যাংশটি কানা-র কর্তা হিসেবে রফা অবস্থায় আছে। কুরতুবী যোগ করেন, ওয়ালাদ শব্দের আগের মিন একটি সংযোজক অব্যয়। ফলে অর্থ দাঁড়ায় সোজা: সন্তান গ্রহণ করা। সহজ কথায়, অস্বীকার করা হচ্ছে গ্রহণের কাজটিকেই। বাক্যটি বলছে, সন্তান গ্রহণ আল্লাহর সঙ্গে খাটে এমন কোনো ব্যাপার নয়। আরবি ক্রিয়াটি ইত্তাখাযা, অর্থাৎ নিজের জন্য গ্রহণ করা বা বানিয়ে নেওয়া। এমন সন্তান তবে আসবে কোথা থেকে, দুজন তাফসীরকার সে কথায় থামেন।"
+          },
+          {
+            "en": "The Muyassar answers in its paraphrase: it is not fitting for Allah to take a son from among His servants and His creation. As-Sa'di asks it as a question: how would He take a son from His own servants and those He owns? At-Tabari states the ground behind both: everything besides Him is His creation. Whoever might be called His son would already be one of His creatures, and so His servant. That is the very word the child used of himself in 19:30, and the surah returns to it in 19:93, where everyone in the heavens and earth comes to the Most Merciful as a servant.",
+            "bn": "মুয়াসসার তার ব্যাখ্যাতেই উত্তর দেয়: নিজের বান্দা ও সৃষ্টির মধ্য থেকে সন্তান গ্রহণ করা আল্লাহর জন্য মানানসই নয়। সা'দী কথাটা তোলেন প্রশ্নের আকারে: নিজের বান্দা আর নিজের মালিকানাধীনদের মধ্য থেকে তিনি সন্তান নেবেন কীভাবে? দুটির পেছনের ভিত্তি তাবারী সরাসরি বলে দেন: তিনি ছাড়া সব কিছুই তাঁর সৃষ্টি। কাজেই যাকে তাঁর সন্তান বলা হবে, সে আগে থেকেই তাঁর একটি সৃষ্টি, তাই তাঁর বান্দা। ১৯:৩০-এ শিশুটি নিজের জন্য ঠিক এই শব্দই বলেছিল। সূরাটি আবার এতে ফেরে ১৯:৯৩-এ, যেখানে আসমান ও জমিনের প্রত্যেকে দয়াময়ের কাছে আসে বান্দা হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owner of Every Dominion",
+          "bn": "সব রাজত্বের মালিক"
+        },
+        "p": [
+          {
+            "en": "Why is it impossible, and not merely unfitting? As-Sa'di gives his reason in one line: because He is al-Ghani, al-Hamid, the owner of all dominions. Al-Ghani is the one free of every need, al-Hamid the one praised in Himself. One way to hear his point, offered as a reading and not as his words: a child is taken to meet a want, to carry a name, to give help, to inherit. Allah has no want of that kind, and all that might be taken is already His. As-Sa'di's question follows from it: so how would He take a child from His own servants and the ones He owns?",
+            "bn": "কেন এটা শুধু অশোভন নয়, একেবারে অসম্ভব? সা'দী কারণটা দেন একটিমাত্র বাক্যে: কারণ তিনি আল-গনী, আল-হামীদ, সব রাজত্বের মালিক। আল-গনী মানে যিনি সব প্রয়োজন থেকে মুক্ত, আল-হামীদ মানে যিনি নিজেই প্রশংসিত। তাঁর কথাটা এভাবেও শোনা যায়, তবে এটা আমাদের বোঝা, তাঁর শব্দ নয়। মানুষ সন্তান নেয় কোনো অভাব পূরণ করতে: নাম টিকিয়ে রাখতে, সাহায্য পেতে, উত্তরাধিকারী রেখে যেতে। আল্লাহর এমন কোনো অভাব নেই, আর যা কিছু নেওয়া যেতে পারে, সবই আগে থেকে তাঁর। সা'দীর প্রশ্নটা আসে সেখান থেকেই: তবে নিজের বান্দা আর নিজের মালিকানাধীনদের মধ্য থেকে তিনি সন্তান নেবেন কীভাবে?"
+          },
+          {
+            "en": "As-Sa'di draws a second reason from the end of the verse itself. If His decree and His will run through the upper world and the lower, how could He have a child? Put plainly, in our words: one who commands a thing and it simply is has no use for a son to act for Him, and nothing in either world stands outside His reach. As-Sa'di gives further grounds on the parallel wording of 19:92, deficiency and need among them; those were set out with the passage at 19:91. Here he keeps to dominion, sufficiency and a will that nothing resists.",
+            "bn": "দ্বিতীয় কারণটি সা'দী নেন আয়াতের শেষ অংশ থেকেই। ঊর্ধ্বজগৎ আর নিম্নজগৎ, দুই জায়গাতেই যদি তাঁর ফয়সালা ও ইচ্ছা কার্যকর থাকে, তবে তাঁর সন্তান থাকবে কীভাবে? আমাদের ভাষায় সোজা করে বললে: যিনি কোনো কিছুকে হুকুম দিলেই তা হয়ে যায়, তাঁর হয়ে কাজ করার জন্য সন্তানের কোনো প্রয়োজন নেই। কোনো জগতের কিছুই তাঁর নাগালের বাইরে নয়। ১৯:৯২-এর প্রায় একই শব্দের আয়াতে সা'দী আরও কারণ দেন, তার মধ্যে আছে ত্রুটি আর অভাবের কথা। সেগুলো এসেছে ১৯:৯১-এর আলোচনায়। এখানে তিনি থাকেন রাজত্ব, অমুখাপেক্ষিতা আর এমন এক ইচ্ছার কথায়, যাকে কিছুই ঠেকাতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word of Glorification",
+          "bn": "এক শব্দের তাসবীহ"
+        },
+        "p": [
+          {
+            "en": "Subhanahu, glory be to Him, is a single word in the Arabic, set between the denial and the proof. At-Tabari glosses it as tanzih and tabri'a: declaring Allah clear and free of having what the disbelievers ascribed to Him, those who say that 'Isa is the son of Allah. Al-Qurtubi: then He declared Himself clear of their saying, glory be to Him above having a child. As-Sa'di widens it slightly: He is clear and holy above a child and above every deficiency. The Muyassar: He is clear and holy above that.",
+            "bn": "সুবহানাহু, তিনি পবিত্র। আরবিতে এটি একটিমাত্র শব্দ, বসেছে অস্বীকার আর প্রমাণের মাঝখানে। তাবারী এর ব্যাখ্যা করেন তানযীহ ও তাবরিআ দিয়ে: কাফিররা আল্লাহর প্রতি যা আরোপ করেছে, অর্থাৎ যারা বলে ঈসা আল্লাহর পুত্র, তা থেকে আল্লাহকে পবিত্র ও মুক্ত ঘোষণা করা। কুরতুবী বলেন, এরপর আল্লাহ তাদের কথা থেকে নিজেকে পবিত্র ঘোষণা করলেন: তাঁর সন্তান থাকবে, এ থেকে তিনি পবিত্র। সা'দী কথাটা একটু প্রসারিত করেন: তিনি সন্তান থেকে এবং সব ত্রুটি থেকে পবিত্র ও মহিমান্বিত। মুয়াসসার বলে: তিনি এ থেকে পবিত্র ও মহান।"
+          },
+          {
+            "en": "Ibn Kathir's gloss is sharper: glory be to Him, far exalted above what these ignorant, wrongdoing, transgressing people say. Those three words of judgement are his, spoken of the saying's authors, and this article reports them as his rather than adopting them. What every commentator shares is the core of tasbih: it clears Allah of something said about Him. That is the meaning inside the subhan Allah a Muslim repeats in remembrance many times a day. Here the word is seen doing its first work, answering a specific claim about Him.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা আরও কড়া: তিনি পবিত্র, এই অজ্ঞ, জালিম, সীমালঙ্ঘনকারী লোকেরা তাঁর সম্পর্কে যা বলে তার বহু ঊর্ধ্বে। রায়ের এই তিনটি শব্দ তাঁর নিজের, কথাটি যারা বলেছে তাদের সম্পর্কে বলা। এ লেখা শব্দগুলো তাঁর বলেই উল্লেখ করছে, নিজের করে নিচ্ছে না। সব তাফসীরকার যেখানে একমত, তা তাসবীহের মূল কথা: আল্লাহ সম্পর্কে বলা কোনো কথা থেকে তাঁকে মুক্ত ঘোষণা করা। একজন মুসলিম দিনে বহুবার জিকিরে যে সুবহানাল্লাহ বলেন, তার ভেতরের অর্থ এটাই। এখানে শব্দটিকে দেখা যায় তার প্রথম কাজে: তাঁর সম্পর্কে নির্দিষ্ট এক দাবির জবাব দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whatever He Wills, Small or Great",
+          "bn": "যা চান, ছোট হোক বা বড়"
+        },
+        "p": [
+          {
+            "en": "Idha qada amran: when He decrees a matter. The commentators read qada as His will directed at bringing something about. Al-Baghawi: when He wills to bring a matter into being. Ibn Kathir: whenever He wills a thing, He only commands it, and it becomes as He wills. The Muyassar adds the range: when He decrees any matter and wills it, small or great, it is not withheld from Him. As-Sa'di says the same of matters small and great: nothing refuses Him and nothing is hard for Him. Al-Qurtubi says only that the clause was treated in full in al-Baqara, at 2:117.",
+            "bn": "ইযা কাদা আমরান: যখন তিনি কোনো বিষয় স্থির করেন। তাফসীরকারেরা কাদা শব্দটিকে পড়েন কোনো কিছু ঘটানোর দিকে তাঁর ইচ্ছা হিসেবে। বাগাভী বলেন, যখন তিনি কোনো বিষয় অস্তিত্বে আনতে চান। ইবন কাসীর বলেন, যখনই তিনি কিছু চান, শুধু হুকুম দেন, আর তা তাঁর ইচ্ছামতো হয়ে যায়। মুয়াসসার পরিধিটা জুড়ে দেয়: যে বিষয়ই তিনি স্থির করেন ও চান, ছোট হোক বা বড়, তা তাঁর কাছে আটকে থাকে না। সা'দীও ছোট-বড় সব বিষয়ের কথা বলেন: কিছুই তাঁকে ফিরিয়ে দেয় না, কিছুই তাঁর জন্য কঠিন নয়। কুরতুবী শুধু জানান, সূরা বাকারায় ২:১১৭ আয়াতে এর পূর্ণ আলোচনা হয়ে গেছে।"
+          },
+          {
+            "en": "At-Tabari states the rule in general before applying it. This, he says, is how Allah originates things and invents them: when He decrees the creating or producing of a thing, He says Be, and it is, existing and newly come to be. Its creation is not great upon Him, because He does not create it with effort and burden, nor produce it with labour and strain. In 2:117 the same words follow Originator of the heavens and the earth; here they follow a birth. The command given for the heavens is the command given for a child.",
+            "bn": "নিয়মটা তাবারী আগে সাধারণভাবে বলেন, তারপর প্রয়োগ করেন। তাঁর ভাষায়, আল্লাহ এভাবেই সব কিছুর সূচনা করেন, উদ্ভাবন করেন। কোনো কিছু সৃষ্টি বা গঠন করার ফয়সালা করলে তিনি বলেন, হও, আর তা অস্তিত্ব নিয়ে নতুন করে হয়ে যায়। সেটা সৃষ্টি করা তাঁর কাছে বড় কোনো ব্যাপার নয়, কারণ তিনি তা কষ্ট আর ভার বয়ে সৃষ্টি করেন না, পরিশ্রম আর চাপ সয়ে গড়েন না। ২:১১৭-এ এই শব্দগুলো এসেছে আসমান ও জমিনের স্রষ্টার কথার পরে, আর এখানে এসেছে এক জন্মের কথার পরে। আসমানের জন্য যে হুকুম, একটি শিশুর জন্যও সেই হুকুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Be, Spoken Over a Birth",
+          "bn": "এক জন্মের উপর 'হও'"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then applies the rule to 'Isa (AS). Allah began his creation as a fresh beginning and produced him without any male coming to his mother; He said to him Be, and he was. As-Sa'di frames it as a question: if, whenever He wills a thing, He says to it Be and it is, how can His bringing 'Isa into being without a father be thought far-fetched? On both readings the clause is not a general remark set down here at random. It answers the very wonder the story has just told.",
+            "bn": "এরপর তাবারী নিয়মটি ঈসা (আঃ)-এর বেলায় প্রয়োগ করেন। আল্লাহ তাঁর সৃষ্টি শুরু করেছেন একেবারে নতুনভাবে। তাঁর মায়ের কাছে কোনো পুরুষের আগমন ছাড়াই তাঁকে গড়েছেন, তাঁকে বলেছেন হও, আর তিনি হয়ে গেছেন। সা'দী কথাটা রাখেন প্রশ্নের আকারে: তিনি যখনই কিছু চান, তাকে বলেন হও আর তা হয়ে যায়। তবে বাবা ছাড়া ঈসাকে অস্তিত্বে আনা অবিশ্বাস্য মনে হবে কেন? দুজনের পাঠেই বাক্যটি এখানে খেয়ালখুশিমতো বসানো কোনো সাধারণ মন্তব্য নয়। গল্পটি এইমাত্র যে বিস্ময়ের কথা বলেছে, এটি তারই জবাব।"
+          },
+          {
+            "en": "Ibn Kathir points to another surah for the same answer, citing 3:59 and 3:60: the likeness of 'Isa with Allah is like that of Adam; He created him from dust, then said to him Be, and he was. The truth is from your Lord, so do not be among the doubters. Under 19:34 he had already cited the second of those verses for the phrase about those who dispute. Read side by side, and put in our words, the comparison is plain: if Adam came to be with no father and no mother, a child with a mother and no father is no harder.",
+            "bn": "একই জবাবের জন্য ইবন কাসীর আরেক সূরার দিকে ইঙ্গিত করেন, উদ্ধৃত করেন ৩:৫৯ ও ৩:৬০: আল্লাহর কাছে ঈসার দৃষ্টান্ত আদমের মতো। তিনি তাঁকে মাটি থেকে সৃষ্টি করেছেন, তারপর বলেছেন হও, আর তিনি হয়ে গেছেন। এ সত্য তোমার রবের পক্ষ থেকে, কাজেই তুমি সন্দেহকারীদের অন্তর্ভুক্ত হয়ো না। ১৯:৩৪-এর আলোচনায় তিনি দ্বিতীয় আয়াতটি আগেই এনেছিলেন, যারা বিতর্ক করে তাদের প্রসঙ্গে। দুটি অংশ পাশাপাশি রাখলে, আমাদের ভাষায়, তুলনাটা স্পষ্ট। বাবা-মা কেউ ছাড়াই যদি আদম অস্তিত্বে আসতে পারেন, তবে মা আছেন অথচ বাবা নেই, এমন সন্তান তার চেয়ে কঠিন নয়।"
+          },
+          {
+            "en": "One more thread runs inside Surah Maryam itself, offered as an observation from the text and not as any commentator's reading. When Maryam asked how she could have a boy, the answer in 19:21 ended: and it is a matter already decreed, amran maqdiyya. The same two words return here as qada amran, when He decrees a matter. And twice in the surah, in 19:9 to Zakariyya (AS) and in 19:21 to Maryam, the Lord says: it is easy for Me. At-Tabari's not by effort or toil says the same thing in prose.",
+            "bn": "সূরা মারইয়ামের ভেতরেই আরও একটি সূত্র আছে। এটা পাঠ থেকে আমাদের একটি পর্যবেক্ষণ, কোনো তাফসীরকারের মত নয়। মারইয়াম যখন জানতে চাইলেন কীভাবে তাঁর ছেলে হবে, ১৯:২১-এর জবাব শেষ হয়েছিল এ কথায়: আর এটা স্থির হয়ে যাওয়া বিষয়, আমরান মাকদিয়্যা। সেই দুটি শব্দই এখানে ফিরে আসে কাদা আমরান হয়ে: যখন তিনি কোনো বিষয় স্থির করেন। সূরাটিতে দুবার, ১৯:৯-এ যাকারিয়া (আঃ)-কে আর ১৯:২১-এ মারইয়ামকে, রব বলেন: এটা আমার জন্য সহজ। তাবারীর 'কষ্ট বা পরিশ্রম ছাড়া' কথাটি গদ্যে সেই একই কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim Answered, Not People",
+          "bn": "দাবির জবাব, মানুষের বিরুদ্ধে নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives a cause of revelation. Ibn Kathir's English abridgement carries reports under the verses that follow, and two of them are treated elsewhere in this collection: the hadith on Allah's patience with those who ascribe a child to Him, at 19:91 from Muslim 2804, and 'Ubada's report that 'Isa is Allah's servant and messenger, at 19:37 from al-Bukhari 3435. A third, on the son of Adam who denies Allah, is at 19:68 from al-Bukhari 4974. They are pointed to here, not quoted again.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করে না, শানে নুযূলও দেয় না। ইবন কাসীরের ইংরেজি সংক্ষেপে পরের আয়াতগুলোর অধীনে কিছু বর্ণনা আছে, তার দুটি এ সংকলনের অন্য জায়গায় আলোচিত। একটি হলো আল্লাহর প্রতি যারা সন্তান আরোপ করে, তাদের উপর তাঁর ধৈর্যের হাদীস, ১৯:৯১-এ মুসলিম (২৮০৪) থেকে। আরেকটি উবাদা (রাঃ)-এর বর্ণনা, যাতে আছে ঈসা আল্লাহর বান্দা ও রাসূল, ১৯:৩৭-এ বুখারী (৩৪৩৫) থেকে। তৃতীয়টি, আদমসন্তান যে আল্লাহকে অস্বীকার করে তার কথা, আছে ১৯:৬৮-এ বুখারী (৪৯৭৪) থেকে। এখানে শুধু সেগুলোর দিকে ইঙ্গিত করা হলো, আবার উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "This has to be said plainly. The verse refutes a belief about Allah. It describes what the text describes and licenses nothing against any living person or community: no insult, no contempt, no harm and no withholding of any right owed to them. The neighbouring verses, 19:34 and 19:37, already deal with who held which view, and that is not retold here. The next verse, 19:36, has 'Isa (AS) himself say: Allah is my Lord and your Lord, so worship Him. The surah returns to the same claim in 19:88 to 19:92.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি আল্লাহ সম্পর্কে একটি বিশ্বাস খণ্ডন করে। পাঠ যা বর্ণনা করে, আয়াত শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না: অপমানের নয়, অবজ্ঞার নয়, ক্ষতির নয়, তাদের প্রাপ্য কোনো হক আটকে রাখারও নয়। কে কোন মত ধরেছিল, পাশের আয়াত ১৯:৩৪ ও ১৯:৩৭ সে আলোচনা আগেই করেছে, এখানে আর বলা হলো না। পরের আয়াত ১৯:৩৬-এ ঈসা (আঃ) নিজেই বলেন: আল্লাহ আমার রব এবং তোমাদেরও রব, কাজেই তাঁর ইবাদত করো। একই দাবির কাছে সূরাটি আবার ফেরে ১৯:৮৮ থেকে ১৯:৯২ আয়াতে।"
+          },
+          {
+            "en": "For the reader, the verse asks two things. The first is care in what is said about Allah, and in how one answers what others say about Him. The verse clears Him in a single word and moves straight to proof, without abuse of anyone. The second is trust. If a birth without a father cost Allah no effort, as at-Tabari put it, then no matter a person carries is beyond the reach of Be. The Muyassar's small or great covers both what feels heavy to us and what we never thought to ask about.",
+            "bn": "পাঠকের কাছে আয়াতটি দুটি জিনিস চায়। প্রথমটি হলো আল্লাহ সম্পর্কে যা বলা হয় তাতে সাবধানতা, আর অন্যরা তাঁর সম্পর্কে যা বলে তার জবাব দেওয়াতেও সাবধানতা। আয়াতটি একটিমাত্র শব্দে তাঁকে পবিত্র ঘোষণা করে সোজা প্রমাণে চলে যায়, কাউকে গালি দেয় না। দ্বিতীয়টি তাওয়াক্কুল। তাবারীর ভাষায়, বাবা ছাড়া একটি জন্ম যদি আল্লাহর কোনো পরিশ্রম না নিয়ে থাকে, তবে মানুষ যে বোঝাই বয়ে বেড়াক, তা 'হও'-এর নাগালের বাইরে নয়। মুয়াসসারের 'ছোট হোক বা বড়' কথাটি আমাদের কাছে ভারী মনে হওয়া বিষয় আর যা চাওয়ার কথা কখনো ভাবিনি, দুটোকেই ধরে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:37": {
     "sections": [
       {
