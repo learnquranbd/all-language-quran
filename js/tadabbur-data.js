@@ -51489,6 +51489,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your obedience steady and join it to good deeds, however small; the more you have been given, the more each of your deeds weighs.",
     "lessonBn": "আনুগত্যে অটল থাকুন আর তার সঙ্গে নেক আমল জুড়ে দিন, তা যত ছোটই হোক। আপনাকে যত বেশি দেওয়া হয়েছে, আপনার প্রতিটি আমলের ওজন তত বেশি।"
+  },
+  "32:5": {
+    "reflectionEn": "Every week something reaches me that I never ordered: a door that opens, a loss, a worry, a provision I had stopped expecting. This verse traces all of it to one place. He arranges the affair from the heaven down to the earth, and then it rises back to Him, in a day whose measure is a thousand years of our counting. What arrives in my life has come a long way, and none of it slipped past the One who sent it down. The distance does not slow Him; it only shows how short my clocks are. So the question is not whether my affairs are being arranged. It is whether I meet each arrangement as His, and whether what I send back up is worth the climb.",
+    "reflectionBn": "প্রতি সপ্তাহেই এমন কিছু আমার কাছে এসে পৌঁছায়, যা আমি কখনো চাইনি। কোনো দরজা খুলে যায়, কোনো ক্ষতি হয়, কোনো দুশ্চিন্তা চেপে বসে, আবার কোনো রিজিক আসে যার আশা আমি ছেড়েই দিয়েছিলাম। এ আয়াত সবকিছুর উৎস দেখিয়ে দেয় একটি জায়গায়। তিনি আকাশ থেকে পৃথিবী পর্যন্ত সব বিষয় পরিচালনা করেন, তারপর তা আবার তাঁরই দিকে উঠে যায়, এমন এক দিনে যার পরিমাপ আমাদের গোনা হাজার বছর। আমার জীবনে যা আসে, তা অনেক দূর পথ পেরিয়ে আসে। আর যিনি তা পাঠিয়েছেন, তাঁর নজর এড়িয়ে এর কিছুই আসেনি। এই দূরত্ব তাঁকে ধীর করে না, বরং দেখিয়ে দেয় আমার ঘড়িগুলো কত ছোট। তাই প্রশ্ন এটা নয় যে আমার বিষয়গুলোর ব্যবস্থা হচ্ছে কি না। প্রশ্ন হলো, প্রতিটি ব্যবস্থাকে আমি তাঁর ব্যবস্থা বলে গ্রহণ করি কি না, আর আমি যা উপরে পাঠাই তা এত দীর্ঘ যাত্রার উপযুক্ত কি না।",
+    "pointsEn": [
+      "What came into my life this week that I filed under chance, and how would I meet it if I saw it as something He arranged?",
+      "When an arrangement runs against what I wanted, do I quarrel with it, or ask what it is asking of me?",
+      "If today's words and deeds were carried up to Him tonight, which of them would I want to have sent?",
+      "Do I measure Allah's timing by my own short clock, and lose patience when an answer is slow to come down?",
+      "Whose provision or honour passes through my hands, and do I treat it as a trust from the One who sent it?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার জীবনে যা এসেছে, তার কোনটাকে আমি নিছক কাকতালীয় বলে ধরে নিয়েছি? যদি দেখতাম এটা তাঁরই ব্যবস্থা, তাহলে কীভাবে গ্রহণ করতাম?",
+      "কোনো ব্যবস্থা যখন আমার চাওয়ার উল্টো দিকে যায়, আমি কি তার সঙ্গে ঝগড়া করি, নাকি ভাবি এর মাধ্যমে আমার কাছে কী চাওয়া হচ্ছে?",
+      "আজকের কথা আর আমল যদি আজ রাতেই তাঁর কাছে তুলে নেওয়া হয়, এর কোনগুলো পাঠাতে পেরে আমি খুশি হব?",
+      "আমি কি আল্লাহর সময়কে আমার নিজের ছোট ঘড়ি দিয়ে মাপি, আর জবাব নামতে দেরি হলে ধৈর্য হারিয়ে ফেলি?",
+      "কার রিজিক বা কার সম্মান আমার হাত দিয়ে যায়? যিনি তা পাঠিয়েছেন, তাঁর আমানত হিসেবে কি আমি তা সামলাই?"
+    ],
+    "lessonEn": "All that reaches you is arranged by Allah and sent down from above; meet it as His decree, and send up to Him deeds worth the ascent.",
+    "lessonBn": "আপনার কাছে যা কিছু পৌঁছায়, আল্লাহই তা পরিচালনা করে উপর থেকে পাঠান। একে তাঁর ফয়সালা বলে গ্রহণ করুন, আর তাঁর কাছে এমন আমল পাঠান যা ওই আরোহণের যোগ্য।"
   }
 };
 

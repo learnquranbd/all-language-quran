@@ -299,6 +299,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "32:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Throne, the Arranging",
+          "bn": "আরশের পরে পরিচালনা"
+        },
+        "p": [
+          {
+            "en": "Yudabbiru al-amra mina s-sama'i ila l-ard: He arranges the affair from the heaven to the earth. The sentence runs on from 32:4, where Allah created the heavens and the earth, rose over the Throne, and left the listener no protector or intercessor besides Him. Now the passage shows Him governing what He made, and 32:6 seals it: that is the Knower of the unseen and the witnessed, the Mighty, the Merciful. At-Tabari's paraphrase: it is Allah who arranges the affair of His creation.",
+            "bn": "ইউদাব্বিরুল আমরা মিনাস সামা-ই ইলাল আরদ: তিনি আকাশ থেকে পৃথিবী পর্যন্ত সব বিষয় পরিচালনা করেন। বাক্যটি এসেছে ৩২:৪ থেকে। সেখানে আল্লাহ আকাশমণ্ডলী ও পৃথিবী সৃষ্টি করে আরশে সমুন্নত হয়েছেন, আর বলে দিয়েছেন, তিনি ছাড়া শ্রোতার কোনো অভিভাবক নেই, সুপারিশকারীও নেই। এবার দেখানো হচ্ছে, নিজের সৃষ্টিকে তিনি কীভাবে চালান। ৩২:৬ কথাটা পূর্ণ করে: তিনিই অদৃশ্য ও দৃশ্যমানের জ্ঞাতা, মহাপরাক্রমশালী, পরম দয়ালু। তাবারীর ব্যাখ্যায়: আল্লাহই তাঁর সৃষ্টির সব বিষয় পরিচালনা করেন।"
+          },
+          {
+            "en": "The commentators gloss the verb briefly. Al-Baghawi says He makes the affair firm and sends down al-qada' wa-l-qadar, the decree and its measure; al-Qurtubi gives that sending down as the saying of Ibn Abbas. Both add, under it is said, that what descends is the revelation, coming down with Jibril (AS). The Muyassar widens it to the affair of all created things. Tadbir's root in dubur, and al-Qurtubi's angel list on 10:3, are left to that verse's article.",
+            "bn": "তাফসীরকারেরা ক্রিয়াটির অর্থ বলেন অল্প কথায়। বাগাভী বলেন, তিনি বিষয়টিকে সুদৃঢ় করেন এবং কাযা ও কদর, অর্থাৎ ফয়সালা ও তার পরিমাপ, নাযিল করেন। কুরতুবী এই কথাটি ইবন আব্বাস (রাঃ)-এর বক্তব্য হিসেবে আনেন। দুজনেই 'বলা হয়' বলে আরেকটি মত যোগ করেন: যা নেমে আসে তা ওহী, যা নামে জিবরীল (আঃ)-এর সঙ্গে। মুয়াসসার পরিসরটা বড় করে দেখে: সমস্ত সৃষ্টির বিষয়। দুবুর থেকে তাদবীর শব্দের উৎপত্তি আর ১০:৩ আয়াতে কুরতুবীর ফেরেশতা-তালিকা রইল সেই আয়াতের প্রবন্ধের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raising Some, Lowering Others",
+          "bn": "কাউকে ওঠান, কাউকে নামান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di will not narrow al-amr. It is the command of qadar and the command of shar', of decree and of law, and He alone arranges all of it. Through these arrangements, he writes, He makes happy and makes wretched, enriches and impoverishes, gives might and abases, honours and disgraces, raises some peoples and lowers others, and sends down provision. The list repays a slow reading: wealth and want, standing and humiliation, the rise of one people and the fall of another, all inside a single verb whose subject is Allah.",
+            "bn": "সা'দী আল-আমরকে সংকীর্ণ করেন না। তাঁর মতে এতে আছে কদরের আদেশ আর শরীয়তের আদেশ, অর্থাৎ তাকদীর ও বিধান, আর এর সবকিছুর পরিচালনা একা তাঁরই হাতে। সা'দী লেখেন, এসব ব্যবস্থা দিয়েই তিনি কাউকে সৌভাগ্যবান করেন, কাউকে হতভাগা; কাউকে ধনী করেন, কাউকে অভাবী; কাউকে ইজ্জত দেন, কাউকে লাঞ্ছিত করেন; কাউকে সম্মান দেন, কাউকে হেয় করেন; কোনো কোনো জাতিকে উপরে তোলেন, অন্যদের নামিয়ে দেন; আর রিজিক নাযিল করেন। তালিকাটা ধীরে পড়ার মতো। সচ্ছলতা আর অভাব, মর্যাদা আর অপমান, একটি জাতির উত্থান আর আরেকটির পতন, সবই একটিমাত্র ক্রিয়ার ভেতরে, যার কর্তা আল্লাহ।"
+          },
+          {
+            "en": "Ibn Kathir follows the descent to its full depth: His command comes down from the highest heavens to the furthest bounds of the seventh earth, as in 65:12, where the command descends among the heavens and the earths. Then the return: deeds are raised to their register above the lowest heaven. As-Sa'di has the same two movements, the affair coming down from Him and ascending to Him. The law-and-decree pairing is drawn out in the article on 65:12.",
+            "bn": "ইবন কাসীর নেমে আসার পথটা শেষ পর্যন্ত অনুসরণ করেন: তাঁর আদেশ সর্বোচ্চ আসমান থেকে নেমে আসে সপ্তম জমিনের শেষ সীমা পর্যন্ত, যেমন ৬৫:১২ আয়াতে আদেশ আসমানগুলো আর জমিনগুলোর মাঝে নেমে আসে। তারপর ফেরার পালা: আমলগুলো তুলে নেওয়া হয় নিকটতম আসমানের উপরে তাদের দফতরে। সা'দীর কথাতেও একই দুটি গতি: বিষয়টি তাঁর কাছ থেকে নামে, আবার তাঁরই দিকে ওঠে। শরীয়ত আর তাকদীরের এই জোড়ার বিস্তারিত আলোচনা আছে ৬৫:১২ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Charged With the World",
+          "bn": "দুনিয়ার দায়িত্বে চারজন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays, through 'Amr ibn Murra, a saying of 'Abd ar-Rahman ibn Sabit: four arrange the affair of this world. Jibril is entrusted with the winds and the armies, Mika'il with the rain and the water, and the angel of death with taking the souls, while Israfil comes down to them with the command. Al-Qurtubi gives it as Ibn Sabit's own words, not as a hadith, and it differs from his list on 10:3, where Jibril carries revelation and Israfil the Trumpet; each is kept as given.",
+            "bn": "কুরতুবী আমর ইবন মুররার সূত্রে আবদুর রহমান ইবন সাবিতের একটি কথা উদ্ধৃত করেন: দুনিয়ার বিষয় পরিচালনা করেন চারজন। জিবরীলের দায়িত্বে বাতাস ও বাহিনী, মীকাঈলের দায়িত্বে বৃষ্টি ও পানি, মৃত্যুর ফেরেশতার দায়িত্বে রূহ কবজ করা। আর ইসরাফীল আদেশ নিয়ে তাঁদের কাছে নেমে আসেন। কুরতুবী এটি এনেছেন ইবন সাবিতের নিজের কথা হিসেবে, হাদীস হিসেবে নয়। ১০:৩ আয়াতে তাঁর দেওয়া তালিকা থেকে এটি আলাদা, সেখানে জিবরীল ওহী বহন করেন আর ইসরাফীল শিঙার দায়িত্বে। দুটি তালিকাই রাখা হলো যেভাবে তিনি দিয়েছেন।"
+          },
+          {
+            "en": "He then records, under it is said, a layered picture. The Throne is the place of arranging, tadbir; below the Throne is the place of detailing, tafsil; and below the heavens is the place of turning about, tasrif. For the first two he cites 13:2, where Allah rises over the Throne, arranges the affair and details the signs; for the third, 25:50: We have turned it about among them that they might remember. He reports the picture without arguing for it.",
+            "bn": "এরপর তিনি 'বলা হয়' বলে একটি স্তরে স্তরে সাজানো ছবি তুলে ধরেন। আরশ হলো পরিচালনার স্থান, তাদবীর। আরশের নিচে বিশদ বিবরণের স্থান, তাফসীল। আর আসমানগুলোর নিচে ঘুরিয়ে ফিরিয়ে বণ্টনের স্থান, তাসরীফ। প্রথম দুটির জন্য তিনি ১৩:২ উদ্ধৃত করেন, যেখানে আল্লাহ আরশে সমুন্নত হন, বিষয় পরিচালনা করেন এবং নিদর্শনগুলো বিশদ করেন। তৃতীয়টির জন্য আনেন ২৫:৫০: আমি তা তাদের মাঝে ঘুরিয়ে ফিরিয়ে দিয়েছি, যাতে তারা উপদেশ নেয়। ছবিটি তিনি বর্ণনা করেন, এর পক্ষে যুক্তি দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Climbs, and Toward Where",
+          "bn": "কে ওঠে, কোন দিকে ওঠে"
+        },
+        "p": [
+          {
+            "en": "Thumma ya'ruju ilayh: then it ascends to Him. Who or what climbs? Al-Qurtubi gathers the answers. For Yahya ibn Sallam it is Jibril, rising to the heaven after bringing down the revelation; for an-Naqqash, the angel who arranges the affair; for Ibn Shajara, the news of the people of the earth, carried up by angels. Al-Baghawi has Jibril ascend with the command. On these readings, al-Qurtubi notes, the verb's subject is an angel left unnamed because the sense supplies him; 70:4 names the angels outright.",
+            "bn": "সুম্মা ইয়া'রুজু ইলাইহি: তারপর তা তাঁর দিকে উঠে যায়। কে বা কী ওঠে? কুরতুবী উত্তরগুলো এক জায়গায় আনেন। ইয়াহইয়া ইবন সাল্লামের মতে তিনি জিবরীল, যিনি ওহী নিয়ে নামার পর আবার আসমানে ওঠেন। নাক্কাশের মতে সেই ফেরেশতা, যিনি বিষয় পরিচালনা করেন। ইবন শাজারার মতে পৃথিবীবাসীর খবরাখবর, যা ফেরেশতারা বহন করে নিয়ে যান। বাগাভীর বর্ণনায় জিবরীল আদেশ নিয়ে ওপরে যান। কুরতুবী লক্ষ করেন, এসব মতে ক্রিয়ার কর্তা একজন ফেরেশতা, যাঁর নাম নেওয়া হয়নি, কারণ অর্থ থেকেই তা বোঝা যায়। ৭০:৪ আয়াতে ফেরেশতাদের কথা সরাসরিই এসেছে।"
+          },
+          {
+            "en": "Ilayhi, to Him, has its own range. Al-Qurtubi lets the pronoun return to the heaven, in the dialect that treats that word as masculine; or to the angel's own station; or to the name of Allah, meaning the place in which He has settled it. On that last reading, returning to Allah is returning to the heaven, to Sidrat al-Muntaha, to which rises what is taken up from the earth and from which descends what comes down. The sense, he says, is established in Sahih Muslim; the lote tree is treated under 53:14.",
+            "bn": "ইলাইহি, তাঁর দিকে: এ শব্দ নিয়েও একাধিক মত। কুরতুবীর মতে সর্বনামটি ফিরতে পারে আসমানের দিকে, সেই উপভাষা অনুযায়ী যেখানে শব্দটি পুংলিঙ্গ; কিংবা ফেরেশতার নিজের অবস্থানের দিকে; কিংবা আল্লাহর নামের দিকে, অর্থাৎ সেই স্থান যেখানে তিনি তাকে স্থির করেছেন। শেষ মতটি ধরলে আল্লাহর দিকে ফেরা মানে আসমানের দিকে ফেরা, সিদরাতুল মুনতাহার দিকে। পৃথিবী থেকে যা তুলে নেওয়া হয় তা সেখানেই ওঠে, আর যা নিচে নামে তা সেখান থেকেই নামে। তিনি বলেন, এর মর্ম সহীহ মুসলিমে প্রমাণিত। সিদরাতুল মুনতাহার আলোচনা আছে ৫৩:১৪ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "Al-Baghawi glosses ilayhi simply as to Allah, adding under it is said the place of the angel whom Allah commanded to ascend there. Al-Qurtubi records two variant readings without comment: Ibn Abi 'Abla's yu'raju, in the passive, it is made to ascend; and ya'uddun, with ya', so that the verse speaks of what they count rather than what you count.",
+            "bn": "বাগাভী ইলাইহির অর্থ সোজাসুজি বলেন, আল্লাহর দিকে। আর 'বলা হয়' বলে যোগ করেন: সেই ফেরেশতার স্থানের দিকে, যাঁকে আল্লাহ সেখানে উঠতে আদেশ করেছেন। কুরতুবী কোনো মন্তব্য ছাড়াই দুটি কিরাআত উল্লেখ করেন। ইবন আবী আবলা পড়েছেন ইউ'রাজু, কর্মবাচ্যে: তাকে উঠিয়ে নেওয়া হয়। আর ইয়া অক্ষর দিয়ে ইয়াউদ্দূন পড়াও হয়েছে, তখন অর্থ দাঁড়ায় 'তোমরা যা গোনো'র বদলে 'তারা যা গোনে'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Readings of One Day",
+          "bn": "এক দিনের পাঁচ ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Fi yawmin kana miqdaruhu alfa sanatin mimma ta'uddun: in a day whose measure is a thousand years of what you count. At-Tabari says the interpreters differed over what is meant, and sets out five views. In the first, the affair comes down and goes back up within a single day of ours, and that day's journey measures a thousand years: 500 from heaven to earth and 500 back. He gives it from Mujahid through Layth, and from Qatada through Sa'id.",
+            "bn": "ফী ইয়াওমিন কানা মিকদারুহু আলফা সানাতিম মিম্মা তাউদ্দূন: এমন এক দিনে, যার পরিমাপ তোমাদের গণনার হাজার বছর। তাবারী বলেন, এর অর্থ নিয়ে তাফসীরবিদদের মধ্যে মতভেদ হয়েছে, আর তিনি পাঁচটি মত সাজিয়ে দেন। প্রথম মতে বিষয়টি আমাদের একটি দিনের মধ্যেই নামে এবং আবার উপরে ফিরে যায়। সেই দিনের যাত্রার পরিমাপ হাজার বছর: আকাশ থেকে পৃথিবী ৫০০, আর ফেরার পথে ৫০০। তিনি এ মত এনেছেন লাইসের সূত্রে মুজাহিদ থেকে, আর সাঈদের সূত্রে কাতাদা থেকে।"
+          },
+          {
+            "en": "Qatada's wording through Ma'mar is the most vivid: the affairs come down and go up in a single day whose measure is a thousand years, 500 until it descends and 500 until it ascends. Ibn Abbas, through 'Ikrima, says in one of these days of yours, the road between heaven and earth being 500 years. Ad-Dahhak, through Juwaybir, has the angels go up and come down in one of our days, a journey of a thousand years. All keep the day ours and give the thousand years to the road.",
+            "bn": "মা'মারের সূত্রে কাতাদার ভাষ্য সবচেয়ে জীবন্ত: বিষয়গুলো একটি দিনেই নামে আর ওঠে, যার পরিমাপ হাজার বছর, নামতে ৫০০, উঠতে ৫০০। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) বলেন, তোমাদের এই দিনগুলোর একটিতে, আর আকাশ ও পৃথিবীর মাঝের পথ ৫০০ বছরের। জুওয়াইবিরের সূত্রে দাহহাকের বর্ণনায় ফেরেশতারা আমাদের একটি দিনেই ওঠেন আর নামেন, আর সে পথ হাজার বছরের। সবার কথাতেই দিনটা আমাদের দিন, আর হাজার বছর হলো পথের দৈর্ঘ্য।"
+          },
+          {
+            "en": "The second view takes the day as one of the six in which Allah created the heavens and the earth, each like a thousand years of your counting; at-Tabari gives it from Ibn Abbas through Simak and 'Ikrima, and from ad-Dahhak, and those days are discussed under 32:4. The third keeps the day in this world: the angels ascend to Him in a day of a thousand years. Ibn Abbas says, through 'Ali ibn Abi Talha, this is in this world; 'Ikrima, through Simak, that between heaven and earth is a thousand years' journey.",
+            "bn": "দ্বিতীয় মতে দিনটি সেই ছয়টি দিনের একটি, যেগুলোতে আল্লাহ আকাশমণ্ডলী ও পৃথিবী সৃষ্টি করেছেন, আর প্রতিটি দিন তোমাদের গণনার হাজার বছরের মতো। তাবারী এ মত এনেছেন সিমাক ও ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর দাহহাক থেকে। ওই দিনগুলোর আলোচনা আছে ৩২:৪ আয়াতের প্রবন্ধে। তৃতীয় মত দিনটিকে দুনিয়াতেই রাখে: ফেরেশতারা হাজার বছর পরিমাপের এক দিনে তাঁর দিকে ওঠেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, এটা দুনিয়ার কথা। সিমাকের সূত্রে ইকরিমা বলেন, আকাশ ও পৃথিবীর মাঝে হাজার বছরের পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thousand Years Decreed at Once",
+          "bn": "এক দফায় হাজার বছরের ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "The same names, Ibn Abbas, 'Ikrima and ad-Dahhak, thus stand behind more than one view, each through a different chain. The fourth view moves the thousand years from the road to the decree. Through Ibn Jurayj, Mujahid says: He decrees the affair of everything for a thousand years and hands it to the angels, then, when those years have passed, for another thousand, and so on forever. The day, he says, is that Be is said to what is handed over, and it is; but He called it a day.",
+            "bn": "এভাবে একই নামগুলো, ইবন আব্বাস (রাঃ), ইকরিমা আর দাহহাক, একটির বেশি মতের পেছনে আছেন, প্রতিবার ভিন্ন সনদে। চতুর্থ মত হাজার বছরকে পথ থেকে সরিয়ে ফয়সালার মধ্যে নিয়ে যায়। ইবন জুরাইজের সূত্রে মুজাহিদ বলেন: তিনি হাজার বছরের জন্য সবকিছুর বিষয় ফয়সালা করে ফেরেশতাদের হাতে তুলে দেন। সেই বছরগুলো পেরিয়ে গেলে আরও হাজার বছরের ফয়সালা, আর এভাবেই চিরকাল। তিনি বলেন, দিন মানে হলো, যা তুলে দেওয়া হয় তাকে বলা হয় 'হও', আর তা হয়ে যায়। কিন্তু তিনি একে দিন নাম দিয়েছেন।"
+          },
+          {
+            "en": "Of 22:47, a day with your Lord is like a thousand years of what you count, Mujahid said: it is the very same. Al-Qurtubi gives Mujahid's picture too and ties it to grammar: on this view the pronoun of miqdaruhu, its measure, returns to the arranging; others return it to the ascent. The fifth view, from Ibn Zayd citing some of the people of knowledge, makes the thousand years the length of the climb alone, from the earth until the ascent reaches its end.",
+            "bn": "২২:৪৭ আয়াতে আছে, তোমার রবের কাছে এক দিন তোমাদের গণনার হাজার বছরের মতো। এ আয়াত সম্পর্কে মুজাহিদ বলেন: দুটো হুবহু একই। কুরতুবীও মুজাহিদের এই ছবি এনেছেন এবং একে ব্যাকরণের সঙ্গে জুড়েছেন: এ মতে মিকদারুহু, অর্থাৎ তার পরিমাপ, শব্দের সর্বনাম ফেরে পরিচালনার দিকে। কেউ কেউ তা ফেরান ওঠার দিকে। পঞ্চম মত ইবন যায়দের, যিনি কয়েকজন আলিমের কথা উদ্ধৃত করেন: হাজার বছর শুধু ওঠার দৈর্ঘ্য, পৃথিবী থেকে শুরু করে আরোহণ শেষ সীমায় পৌঁছা পর্যন্ত।"
+          },
+          {
+            "en": "Having laid out the five, at-Tabari gives his preference: the first. The day's measure, in the affair's descent to the earth and its ascent to Him, is a thousand years of your days, 500 down and 500 up. His reason is brief: it is the most apparent of the verse's meanings and the closest to the plain wording of the revelation. Al-Qurtubi, through al-Mahdawi, records the same as at-Tabari's choice.",
+            "bn": "পাঁচটি মত সাজানোর পর তাবারী নিজের পছন্দ জানান: প্রথমটি। বিষয়টির পৃথিবীতে নামা আর তাঁর দিকে ওঠা মিলিয়ে সেই দিনের পরিমাপ তোমাদের দিনের হিসাবে হাজার বছর, নামতে ৫০০, উঠতে ৫০০। কারণটা তিনি বলেন সংক্ষেপে: এটাই আয়াতের সবচেয়ে স্পষ্ট অর্থ, আর অবতীর্ণ বাণীর বাহ্যিক শব্দের সবচেয়ে কাছাকাছি। কুরতুবী মাহদাভীর সূত্রে জানান, এটাই তাবারীর গৃহীত মত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Crossed in an Eye's Blink",
+          "bn": "চোখের পলকে পার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reports from Ibn Abbas that the road would take a thousand years if anyone but the angel travelled it, and adds from az-Zamakhshari that Jibril, by the speed of his going, crosses it in one of our days. Al-Baghawi agrees: a son of Adam would need a thousand years, while the angels cross it in a single day. Ibn Kathir reports from Mujahid, Qatada and ad-Dahhak that the angel's descent is a 500-year journey and his ascent the same, but he crosses it in the blink of an eye.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, ফেরেশতা ছাড়া অন্য কেউ এ পথে চললে লাগত হাজার বছর। সঙ্গে যামাখশারী থেকে যোগ করেন, জিবরীল তাঁর চলার গতির কারণে তা আমাদের একটি দিনেই পার হয়ে যান। বাগাভীও একমত: আদমসন্তানের লাগত হাজার বছর, অথচ ফেরেশতারা তা পার হন এক দিনে। ইবন কাসীর মুজাহিদ, কাতাদা ও দাহহাক থেকে বর্ণনা করেন, ফেরেশতার নামা ৫০০ বছরের পথ, ওঠাও তত, কিন্তু তিনি তা পার হন চোখের পলকে।"
+          },
+          {
+            "en": "As-Sa'di closes the gap further: the affair ascends to Him and reaches Him in an instant. The figures themselves vary. Al-Qurtubi notes, through al-Mawardi, that by Qatada and as-Suddi the descent is 500 years and the ascent 500, while by Ibn Abbas and ad-Dahhak each is a thousand. So Ibn Abbas, given 500 each way through 'Ikrima, is given a thousand each way here. Ibn Kathir puts the lowest heaven 500 years' journey from the earth, and its thickness at 500 more.",
+            "bn": "সা'দী দূরত্বটা আরও ছোট করে আনেন: বিষয়টি তাঁর দিকে ওঠে এবং মুহূর্তের মধ্যে তাঁর কাছে পৌঁছে যায়। সংখ্যাগুলো অবশ্য সব বর্ণনায় এক নয়। কুরতুবী মাওয়ারদীর সূত্রে জানান, কাতাদা ও সুদ্দীর মতে নামা ৫০০ বছর, ওঠা ৫০০। আর ইবন আব্বাস (রাঃ) ও দাহহাকের মতে দুটোই হাজার বছর করে। অর্থাৎ ইকরিমার সূত্রে ইবন আব্বাস (রাঃ)-এর নামে প্রতি দিকে ৫০০, আর এখানে প্রতি দিকে হাজার। ইবন কাসীর বলেন, নিকটতম আসমান পৃথিবী থেকে ৫০০ বছরের পথ দূরে, আর তার পুরুত্ব আরও ৫০০ বছর।"
+          },
+          {
+            "en": "Then the word day itself. Al-Qurtubi says it names a span measured at a thousand of the world's years, not a daytime held between two nights, for that is not how things are with Allah. The Arabs call an era a day, he notes, citing a poet: two days, a day of assemblies and councils, and a day of journeying against the enemy. The poet did not mean two particular days, he explains, but that his people's time fell into two halves, each called a day.",
+            "bn": "এবার 'দিন' শব্দটি নিজেই। কুরতুবী বলেন, এখানে দিন মানে দুনিয়ার হাজার বছরে মাপা একটি কাল, দুই রাতের মাঝখানের দিনের আলোটুকু নয়, কারণ আল্লাহর কাছে ব্যাপারটা তেমন নয়। তিনি জানান, আরবরা যুগকেও দিন বলে, আর একজন কবির পঙক্তি আনেন: দুটি দিন, একটি দিন সভা আর মজলিসের, আরেকটি দিন শত্রুর দিকে যাত্রার। তিনি ব্যাখ্যা করেন, কবি নির্দিষ্ট দুটি দিন বোঝাননি। বোঝাতে চেয়েছেন, তাঁদের সময় দুই ভাগে বিভক্ত, আর প্রতিটি ভাগকে তিনি দিন বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stopping Where Knowledge Stops",
+          "bn": "জ্ঞান যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "A further reading sets the verse at the end of time. Al-Baghawi reports from some that He arranges the affair for the length of the world's days; then, once the world has passed away and the rule of rulers has ceased, the affair returns to Him on a day whose measure is a thousand years, the Day of Resurrection. Al-Qurtubi gives the same under it is said, and another view besides: He arranges this world until the Hour, then the affair rises to Him and He judges it.",
+            "bn": "আরেকটি ব্যাখ্যা আয়াতটিকে সময়ের শেষ প্রান্তে নিয়ে যায়। বাগাভী কারও কারও থেকে বর্ণনা করেন: দুনিয়া যতদিন আছে, তিনি বিষয় পরিচালনা করেন। তারপর দুনিয়া ধ্বংস হলে, শাসকদের শাসন থেমে গেলে, বিষয়টি তাঁর কাছে ফিরে যায় এমন এক দিনে, যার পরিমাপ হাজার বছর। সেটি কিয়ামতের দিন। কুরতুবীও 'বলা হয়' বলে একই কথা আনেন, সঙ্গে আরেকটি মতও: তিনি কিয়ামত পর্যন্ত দুনিয়া পরিচালনা করেন, তারপর বিষয়টি তাঁর দিকে ওঠে, আর তিনি তার ফয়সালা করেন।"
+          },
+          {
+            "en": "Set beside 70:4, where the angels' day of ascent measures fifty thousand years, the verse raises an obvious question, and al-Qurtubi calls the pairing a difficulty. 'Abdullah ibn Fayruz ad-Daylami asked Ibn Abbas about both verses, and he declined to explain them; that answer, and others' reconciliations, are in the article on 70:4. Al-Qurtubi adds the sequel. Sa'id ibn al-Musayyib, asked the same, said: I do not know. Told of Ibn Abbas's reply, he said: this is Ibn Abbas; he guarded against speaking on it, and he knows more than me.",
+            "bn": "৭০:৪ আয়াতে ফেরেশতাদের ওঠার দিনের পরিমাপ পঞ্চাশ হাজার বছর। দুটো আয়াত পাশাপাশি রাখলে প্রশ্নটা আপনিই ওঠে, আর কুরতুবী এ জোড়াকে কঠিন জট বলেন। আবদুল্লাহ ইবন ফাইরুয দাইলামী দুটো আয়াত সম্পর্কেই ইবন আব্বাস (রাঃ)-কে জিজ্ঞেস করেছিলেন, আর তিনি এর ব্যাখ্যা দিতে রাজি হননি। সেই জবাব আর অন্যদের সমন্বয়ের চেষ্টা আছে ৭০:৪ আয়াতের প্রবন্ধে। কুরতুবী এখানে পরের ঘটনাটি যোগ করেন। সাঈদ ইবনুল মুসাইয়িবকে একই প্রশ্ন করা হলে তিনি বলেন: আমি জানি না। ইবন আব্বাস (রাঃ)-এর জবাব শুনে তিনি বলেন: ইনি ইবন আব্বাস, এ বিষয়ে কথা বলা থেকে তিনি বিরত থেকেছেন, অথচ তিনি আমার চেয়ে বেশি জানেন।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. Al-Qurtubi ends with a report from Abu Hurayra, raised to the Prophet ﷺ, on the vast stature of an angel sent to him, but names no collection and gives no grading, so it is only mentioned here. Ibn Kathir, reading the verse with 32:6, says the One who arranges all this sees what His servants do, and all their deeds, great and small, ascend to Him. The arranging comes down; the record goes up. Between the two runs a life.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। কুরতুবী শেষে আবূ হুরায়রা (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন, তাঁর কাছে পাঠানো এক ফেরেশতার বিশাল আকৃতি নিয়ে। কিন্তু তিনি কোনো হাদীসগ্রন্থের নাম বা মান উল্লেখ করেননি, তাই এখানে শুধু উল্লেখটুকুই রইল। ইবন কাসীর আয়াতটি ৩২:৬-এর সঙ্গে মিলিয়ে পড়ে বলেন, যিনি এসব পরিচালনা করেন, তিনি বান্দাদের সব কাজ দেখেন, আর তাদের ছোট-বড় সব আমল তাঁর দিকে ওঠে। ব্যবস্থা নেমে আসে, হিসাব উঠে যায়। এ দুইয়ের মাঝখান দিয়ে বয়ে চলে একটি জীবন।"
+          }
+        ]
+      }
+    ]
+  },
   "32:7": {
     "sections": [
       {
