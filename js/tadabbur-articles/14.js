@@ -1207,6 +1207,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Ash, Before the Plain",
+          "bn": "ছাইয়ের পরে, ময়দানের আগে"
+        },
+        "p": [
+          {
+            "en": "A-lam tara anna Allaha khalaqa s-samawati wa-l-arda bi-l-haqq: have you not seen that Allah created the heavens and the earth in truth? In yasha' yudhhibkum wa-ya'ti bi-khalqin jadid: if He wills, He can do away with you and bring a new creation. It stands between the likeness in 14:18, where the deeds of those who disbelieve in their Lord are compared to ash in a storm, and the scene of 14:21, where all come out before Allah together.",
+            "bn": "আলাম তারা আন্নাল্লাহা খালাকাস সামাওয়াতি ওয়াল আরদা বিল হাক্ক: তুমি কি দেখোনি যে আল্লাহ আসমানসমূহ ও যমীন হক সহকারে সৃষ্টি করেছেন? ইন ইয়াশা' ইউযহিবকুম ওয়া ইয়া'তি বিখালকিন জাদীদ: তিনি চাইলে তোমাদের সরিয়ে দিতে পারেন এবং নতুন এক সৃষ্টি নিয়ে আসতে পারেন। এর আগে ১৪:১৮ আয়াত, যেখানে রবকে অস্বীকারকারীদের আমলকে ঝড়ের দিনের ছাইয়ের সঙ্গে তুলনা করা হয়েছে। এর পরে ১৪:২১ আয়াত, যেখানে সবাই একসঙ্গে আল্লাহর সামনে বেরিয়ে আসবে।"
+          },
+          {
+            "en": "Between the two, the voice turns from story to argument. The narrative of messengers and their peoples, closed by the likeness of the ash, gives way to a question about the sky and the ground, and the question ends in a warning addressed to the listener. A short verse follows, 14:20, which says only that this is not hard for Allah; this article points to it and leaves it there. The verse opens with a singular you, tara, and closes with a plural you, yudhhibkum, and the commentators differ over whom the first one addresses.",
+            "bn": "এ দুইয়ের মাঝখানে বক্তব্যের ধরন বদলে যায়। রসূল আর তাঁদের কওমের কাহিনি ছাইয়ের দৃষ্টান্তে এসে থামে, তারপর আসে আকাশ আর যমীন নিয়ে একটি প্রশ্ন। প্রশ্নটির শেষে শ্রোতার উদ্দেশে একটি সতর্কবাণী। এরপর ছোট্ট আয়াত ১৪:২০ শুধু এটুকু বলে যে এ কাজ আল্লাহর জন্য কঠিন নয়। এ লেখা সেদিকে ইশারা করেই থেমে যাবে। আয়াতের শুরুতে 'তুমি' একবচন: তারা। শেষে 'তোমরা' বহুবচন: ইউযহিবকুম। প্রথম 'তুমি' কাকে উদ্দেশ করে বলা, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question of Knowing",
+          "bn": "জানার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Nobody watched the heavens being made, so what kind of seeing is asked for? At-Tabari answers in his first lines: have you not seen, O Muhammad, with the eye of your heart, so that you know that Allah brought the heavens and the earth into being. Al-Qurtubi says the same in other words: the seeing here is the seeing of the heart, because the meaning is, has your knowledge not reached it? The question is about knowing, and the sky is the evidence laid open for it.",
+            "bn": "আসমান তৈরি হতে কেউ দেখেনি। তাহলে এখানে কোন দেখার কথা? তাবারী শুরুতেই জবাব দেন: হে মুহাম্মাদ, তুমি কি অন্তরের চোখে দেখোনি, যাতে জানতে পারো যে আল্লাহ আসমান ও যমীন সৃষ্টি করেছেন? কুরতুবী একই কথা বলেন অন্যভাবে। তাঁর মতে এখানে দেখা মানে অন্তরের দেখা, কারণ প্রশ্নের অর্থ হল: তোমার জ্ঞান কি সে পর্যন্ত পৌঁছায়নি? তাহলে প্রশ্নটা জানা নিয়ে। আর আকাশ হল সে জানার জন্য খুলে রাখা প্রমাণ।"
+          },
+          {
+            "en": "Who is being asked? At-Tabari reads the singular as spoken by Allah to His Prophet Muhammad ﷺ. The Muyassar renders the question as have you not known, O you who are addressed, and adds in parentheses that what is meant is people in general. Al-Qurtubi, reaching the plural that follows, glosses it as O people. So on at-Tabari's reading the question goes first to the Prophet ﷺ and through him to his hearers; on the Muyassar's it goes to every reader from the start. Both readings are on record, and this article settles neither.",
+            "bn": "প্রশ্নটা কাকে করা হচ্ছে? তাবারীর মতে একবচনের এ সম্বোধন আল্লাহর পক্ষ থেকে তাঁর নবী মুহাম্মাদ ﷺ-কে। মুয়াসসার প্রশ্নটির অর্থ করে: হে সম্বোধিত ব্যক্তি, তুমি কি জানো না? আর বন্ধনীতে যোগ করে, উদ্দেশ্য সাধারণভাবে সব মানুষ। পরের বহুবচনে পৌঁছে কুরতুবী তার ব্যাখ্যা দেন: হে মানুষ। তাবারীর পাঠে প্রশ্নটা প্রথমে নবী ﷺ-কে, তাঁর মাধ্যমে শ্রোতাদের। মুয়াসসারের পাঠে শুরু থেকেই প্রত্যেক পাঠককে। দুটো মতই তাফসীরে আছে, আর এ লেখা কোনোটিকে চূড়ান্ত বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khalaqa, or Khaliqu",
+          "bn": "খালাকা, নাকি খালিকু"
+        },
+        "p": [
+          {
+            "en": "The verb itself is read in two ways. Al-Qurtubi and al-Baghawi both report that Hamza and al-Kisa'i read khaliqu s-samawati wa-l-ard, the active participle joined to what follows, so that the earth takes the genitive: that Allah is the Creator of the heavens and the earth. Al-Baghawi adds that the other readers read khalaqa, the past tense, with the earth in the accusative: that Allah created the heavens and the earth. Both are recorded readings, and neither commentator ranks one above the other.",
+            "bn": "মূল ক্রিয়াটিই দুইভাবে পড়া হয়। কুরতুবী ও বাগাভী দুজনেই জানান, হামযা ও কিসাঈ পড়েছেন 'খালিকুস সামাওয়াতি ওয়াল আরদ্বি'। এখানে কর্তাবাচক বিশেষ্য পরের শব্দের সঙ্গে যুক্ত, তাই আরদ শব্দটি সম্বন্ধপদে। অর্থ দাঁড়ায়: আল্লাহ আসমান ও যমীনের স্রষ্টা। বাগাভী যোগ করেন, বাকি কারীগণ পড়েছেন 'খালাকা', অতীতকালের ক্রিয়া, আর আরদ কর্মপদে। অর্থ: আল্লাহ আসমান ও যমীন সৃষ্টি করেছেন। দুটোই স্বীকৃত কিরাআত। কোনো তাফসীরকারই একটিকে অন্যটির উপরে স্থান দেননি।"
+          },
+          {
+            "en": "Al-Baghawi notes that the same two readers do the same in Surat an-Nur, reading khaliqu kulli dabbatin at 24:45, again as a joined participle, where the others read the past tense. In plain grammar the difference is one of form. Khalaqa reports an act, done and finished; khaliqu describes Allah by the act, as the One whose work the heavens and the earth are. The commentators fetched here build no argument on it, and neither does this article.",
+            "bn": "বাগাভী জানান, সূরা নূরেও এ দুই কারী একই কাজ করেছেন। ২৪:৪৫ আয়াতে তাঁরা পড়েছেন 'খালিকু কুল্লি দাব্বাহ', সেখানেও যুক্ত কর্তাবাচক রূপে, আর অন্যরা পড়েছেন অতীতকালে। ব্যাকরণের দিক থেকে পার্থক্যটা রূপের। খালাকা একটি সম্পন্ন কাজের খবর দেয়। খালিকু সেই কাজ দিয়েই আল্লাহর পরিচয় দেয়: আসমান আর যমীন যাঁর সৃষ্টি, তিনি সেই স্রষ্টা। এখানে দেখা তাফসীরগুলো এ পার্থক্যের উপর কোনো যুক্তি দাঁড় করায়নি, এ লেখাও করবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bi-l-Haqq: Not Made in Vain",
+          "bn": "বিল হাক্ক: অনর্থক নয়"
+        },
+        "p": [
+          {
+            "en": "Bi-l-haqq, in truth, is the hinge of the first half, and each commentator turns it a little differently. Al-Baghawi puts it negatively and then positively: He did not create them in vain, batilan; He created them only for a great matter. Al-Qurtubi states the purpose briefly: so that they might serve as evidence of His power. The heavens and the earth, on his reading, are made in a way that points beyond themselves, and whoever looks at them is meant to arrive at their Maker.",
+            "bn": "বিল হাক্ক, অর্থাৎ হক সহকারে, আয়াতের প্রথম অর্ধেকের কেন্দ্রবিন্দু। প্রত্যেক তাফসীরকার একে একটু ভিন্ন দিক থেকে খোলেন। বাগাভী আগে না-বাচক, পরে হ্যাঁ-বাচক ভাষায় বলেন: তিনি এ দুটোকে বাতিল, মানে অনর্থক, সৃষ্টি করেননি। সৃষ্টি করেছেন এক মহান বিষয়ের জন্য। কুরতুবী উদ্দেশ্যটা সংক্ষেপে বলেন: যাতে এগুলো দিয়ে তাঁর কুদরতের প্রমাণ নেওয়া যায়। তাঁর ব্যাখ্যায় আসমান-যমীন এমনভাবে গড়া যে নিজেদের ছাড়িয়ে আরও দূরে ইশারা করে। যে এগুলোর দিকে তাকায়, তার পৌঁছানোর কথা এগুলোর স্রষ্টা পর্যন্ত।"
+          },
+          {
+            "en": "The Muyassar widens the purpose. Allah brought the heavens and the earth into being in the right way, the way that shows His wisdom, and did not create them as idle play, 'abathan. He created them so that they would be taken as evidence of His oneness and the completeness of His power, so that people worship Him alone and associate nothing with Him. Here the argument does not stop at power. It runs from the made thing to the Maker, and from the Maker to the worship owed to Him alone.",
+            "bn": "মুয়াসসার উদ্দেশ্যটাকে আরও প্রশস্ত করে। আল্লাহ আসমান ও যমীনকে সঠিক রূপে অস্তিত্বে এনেছেন, যে রূপ তাঁর হিকমতের সাক্ষ্য দেয়। এগুলোকে তিনি খেলাচ্ছলে, আবাসান, সৃষ্টি করেননি। করেছেন এজন্য যে এগুলো দিয়ে তাঁর একত্ব আর পরিপূর্ণ কুদরতের প্রমাণ নেওয়া হবে। ফলে মানুষ শুধু তাঁরই ইবাদত করবে, তাঁর সঙ্গে কিছুকে শরীক করবে না। এখানে যুক্তি কুদরতে এসে থামে না। সৃষ্টি থেকে যায় স্রষ্টায়, আর স্রষ্টা থেকে সেই ইবাদতে, যা একমাত্র তাঁরই প্রাপ্য।"
+          },
+          {
+            "en": "As-Sa'di gathers the most into the phrase. The heavens and the earth were created so that creatures would worship Allah and know Him, so that He would command them and forbid them, and so that from them and what they contain they would infer the attributes of perfection that belong to Him. In his account the same sky that proves power also grounds the command: a world made for a purpose is a world in which instructions are given, and in which those instructed will be asked what they did with them.",
+            "bn": "সা'দী এ শব্দগুচ্ছে সবচেয়ে বেশি অর্থ জমা করেন। আসমান ও যমীন সৃষ্টি হয়েছে যাতে সৃষ্টিজগৎ আল্লাহর ইবাদত করে আর তাঁকে চেনে। যাতে তিনি তাদের আদেশ দেন, নিষেধ করেন। আর যাতে এ দুটো ও এর ভেতরের সবকিছু থেকে তারা তাঁর পরিপূর্ণ গুণাবলির প্রমাণ নেয়। তাঁর ব্যাখ্যায় যে আকাশ কুদরতের প্রমাণ, সেটাই আবার হুকুমের ভিত্তি। উদ্দেশ্য নিয়ে গড়া দুনিয়ায় নির্দেশ আসে। আর যাদের নির্দেশ দেওয়া হয়, তাদের একদিন জিজ্ঞেস করা হবে সে নির্দেশ নিয়ে তারা কী করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Larger Work Vouches",
+          "bn": "বড় সৃষ্টিই সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the whole verse as an argument about the next life. Allah, he says, is informing us of His power to restore bodies on the Day of Resurrection, by telling us that He created the heavens and the earth, which are greater than the creation of people. Then he lingers over the evidence: the heavens in their height, breadth and immensity, with fixed stars and moving ones; the earth with its level ground and hollows and mountains, its wastes and seas, its trees, plants and animals in all their kinds and colours.",
+            "bn": "ইবন কাসীর পুরো আয়াতটিকে আখিরাতের পক্ষে একটি যুক্তি হিসেবে পড়েন। তাঁর ভাষায়, আল্লাহ এখানে কিয়ামতের দিন দেহগুলো ফিরিয়ে আনার ব্যাপারে তাঁর কুদরতের খবর দিচ্ছেন। খবরটা দিচ্ছেন এভাবে যে তিনি আসমান ও যমীন সৃষ্টি করেছেন, আর তা মানুষ সৃষ্টির চেয়ে বড়। এরপর তিনি প্রমাণগুলোর উপর একটু থামেন। আকাশের উচ্চতা, বিস্তার আর বিশালতা, তাতে স্থির তারা আর চলমান তারা। যমীন, তার সমতল আর নিচু ভূমি, পাহাড়, মরু আর সাগর। গাছপালা, উদ্ভিদ আর প্রাণী, নানা জাত আর নানা রঙে।"
+          },
+          {
+            "en": "His point is a question: is not the One able to create all this able to give life again? He supports it with two passages. The first is 46:33, which asks whether they do not see that Allah, who created the heavens and the earth and was not wearied by creating them, is able to give life to the dead. The second is 36:77 to 36:83, the man who forgets his own creation and asks who will revive rotten bones, answered by the One who made them the first time.",
+            "bn": "তাঁর বক্তব্য একটি প্রশ্নে: যিনি এসব সৃষ্টি করতে সক্ষম, তিনি কি আবার জীবন দিতে সক্ষম নন? এর সমর্থনে তিনি দুটি অংশ উদ্ধৃত করেন। প্রথমটি ৪৬:৩৩, যেখানে জিজ্ঞেস করা হয়েছে, তারা কি দেখে না যে আল্লাহ আসমান-যমীন সৃষ্টি করেছেন, তাতে ক্লান্ত হননি, তিনি মৃতকে জীবিত করতে সক্ষম? দ্বিতীয়টি ৩৬:৭৭ থেকে ৩৬:৮৩। সেখানে এক মানুষ নিজের সৃষ্টির কথা ভুলে জিজ্ঞেস করে, পচে যাওয়া হাড়কে কে জীবিত করবে? উত্তর আসে: যিনি প্রথমবার এগুলো বানিয়েছেন, তিনিই।"
+          },
+          {
+            "en": "As-Sa'di arrives at the same place from his reading of bi-l-haqq. Among the purposes he lists is that people should know that the One who created the heavens and the earth, for all their size and breadth, is able to bring them back as a new creation, to repay them for their good and their evil, and that His power and will fall short of nothing in this. On both readings the sky is not decoration. It is the greater work that makes the promise of a second creation believable.",
+            "bn": "সা'দী বিল হাক্কের ব্যাখ্যা থেকে একই জায়গায় পৌঁছান। যেসব উদ্দেশ্যের কথা তিনি বলেন, তার একটি হল মানুষ যেন জানে: যিনি এত বিশাল আর প্রশস্ত আসমান-যমীন সৃষ্টি করেছেন, তিনি তাদের নতুন সৃষ্টিরূপে ফিরিয়ে আনতে সক্ষম। ফিরিয়ে আনবেন তাদের ভালো আর মন্দের প্রতিদান দিতে। আর এ কাজে তাঁর কুদরত ও ইচ্ছা কোথাও কম পড়ে না। দুজনের ব্যাখ্যাতেই আকাশ নিছক সাজসজ্জা নয়। বড় সৃষ্টিটাই দ্বিতীয়বার সৃষ্টির প্রতিশ্রুতিকে বিশ্বাসযোগ্য করে তোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Partner in the Making",
+          "bn": "সৃষ্টিতে কোনো শরীক নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari ties the second half to a point he draws from the first. Allah, he says, brought the heavens and the earth into being in truth, alone in bringing them into being, without a backer or a helper. Then he joins the halves: He who was alone in creating and originating that, without helper or partner, if He wills to take you away, will take you away and end you, and will bring another creation besides you in your place, renewing their creation. Solitude in the first act is his ground for ease in the second.",
+            "bn": "তাবারী আয়াতের প্রথম অর্ধেক থেকে একটি কথা বের করে দ্বিতীয় অর্ধেককে তার সঙ্গে জুড়ে দেন। তাঁর ভাষায়, আল্লাহ আসমান-যমীনকে হক সহকারে অস্তিত্বে এনেছেন। এনেছেন একা, কোনো সহায়ক বা সাহায্যকারী ছাড়া। তারপর তিনি দুই অংশকে জোড়া দেন। যিনি কোনো সাহায্যকারী বা শরীক ছাড়া একাই এসব সৃষ্টি করেছেন, তিনি তোমাদের সরিয়ে দিতে চাইলে সরিয়ে দেবেন, নিঃশেষ করে দেবেন। আর তোমাদের জায়গায় তোমরা ছাড়া অন্য সৃষ্টি এনে নতুন করে গড়বেন। তাবারীর কাছে প্রথম কাজে একক হওয়াটাই দ্বিতীয় কাজ সহজ হওয়ার ভিত্তি।"
+          },
+          {
+            "en": "Al-Qurtubi puts the same balance as a matter of power: He is able to bring to an end just as He was able to bring things into existence. And he draws the practical conclusion at once: so do not disobey Him, for if you disobey Him, He will take you away and bring a new creation. On his reading the clause is not a speculation about cosmic possibilities. It is a warning, said to people who are free to obey or refuse, and it is aimed at the refusal.",
+            "bn": "কুরতুবী একই ভারসাম্যকে কুদরতের ভাষায় বলেন: তিনি যেমন সবকিছুকে অস্তিত্বে আনতে সক্ষম ছিলেন, তেমনি নিঃশেষ করতেও সক্ষম। আর সঙ্গে সঙ্গে বাস্তব সিদ্ধান্তটাও টানেন: কাজেই তাঁর নাফরমানি কোরো না। নাফরমানি করলে তিনি তোমাদের সরিয়ে দেবেন, আর নতুন সৃষ্টি নিয়ে আসবেন। তাঁর ব্যাখ্যায় বাক্যটি মহাবিশ্বের সম্ভাবনা নিয়ে কোনো জল্পনা নয়। এ এক সতর্কবাণী, তাদের উদ্দেশে যারা মানতেও পারে, অমান্যও করতে পারে। আর সতর্কবাণীর লক্ষ্য সেই অমান্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Replaced, or Raised Again",
+          "bn": "বদলে দেওয়া, নাকি পুনরুত্থান"
+        },
+        "p": [
+          {
+            "en": "What is the new creation? One group of commentators says: another people, better in obedience. Al-Baghawi glosses it as others besides you, more obedient to Allah than you. The Muyassar says: He would bring a people other than you who obey Allah. Al-Qurtubi says better and more obedient than you, and gives a reason: if the newcomers were like the first, there would be no point in the exchange. On this reading the threat is replacement within history, one generation set aside for another.",
+            "bn": "নতুন সৃষ্টি বলতে কী বোঝানো হয়েছে? একদল তাফসীরকারের মতে, অন্য এক জাতি, যারা আনুগত্যে উত্তম। বাগাভীর ব্যাখ্যা: তোমরা ছাড়া অন্য লোক, যারা তোমাদের চেয়ে আল্লাহর বেশি অনুগত। মুয়াসসার বলে: তিনি তোমাদের বদলে এমন জাতি আনবেন, যারা আল্লাহর আনুগত্য করে। কুরতুবী বলেন: তোমাদের চেয়ে উত্তম আর অধিক অনুগত। সঙ্গে একটা কারণও দেন: নতুনরা যদি আগেরদের মতোই হয়, তবে বদল করে কোনো লাভ নেই। এ পাঠে হুমকিটা ইতিহাসের ভেতরেই বদলে দেওয়ার, এক প্রজন্ম সরিয়ে আরেক প্রজন্ম আনার।"
+          },
+          {
+            "en": "As-Sa'di keeps that meaning and sets a second one beside it. It may mean, he says, that if He wills He removes you and brings a people other than you who are more obedient to Allah. And it may mean that if He wills He ends you and then brings them back by the resurrection as a new creation. He adds that what comes after the verse, the scenes of the Day of Resurrection, points towards the second possibility. He states both and leans to the second, and he gives the reason for the lean.",
+            "bn": "সা'দী এ অর্থটা রাখেন, আর তার পাশে দ্বিতীয় একটি অর্থও রাখেন। তাঁর ভাষায়, এর অর্থ হতে পারে: তিনি চাইলে তোমাদের সরিয়ে তোমাদের চেয়ে আল্লাহর বেশি অনুগত অন্য জাতি আনবেন। আবার এর অর্থ এও হতে পারে: তিনি চাইলে তোমাদের নিঃশেষ করবেন, তারপর পুনরুত্থানের মাধ্যমে নতুন সৃষ্টিরূপে আবার ফিরিয়ে আনবেন। তিনি যোগ করেন, আয়াতের পরে কিয়ামতের যে দৃশ্যগুলো আসছে, সেগুলো দ্বিতীয় সম্ভাবনার দিকে ইঙ্গিত করে। দুটোই তিনি উল্লেখ করেন, দ্বিতীয়টির দিকে ঝোঁকেন, আর ঝোঁকার কারণও জানান।"
+          },
+          {
+            "en": "Ibn Kathir, who opened with the resurrection, explains this clause in the abridged English as replacement: if you defy His order, He takes you away and brings in your place another creation unlike you. He sets beside it 35:15 to 35:17, 47:38, 5:54 and 4:133, each speaking of Allah bringing others in the place of those addressed. This article names both readings with those who hold them, and chooses neither.",
+            "bn": "ইবন কাসীর শুরু করেছিলেন পুনরুত্থান দিয়ে, কিন্তু সংক্ষিপ্ত ইংরেজি সংস্করণে এ অংশের ব্যাখ্যা দেন বদলে দেওয়া হিসেবে: তোমরা তাঁর আদেশ অমান্য করলে তিনি তোমাদের সরিয়ে দেবেন, তোমাদের জায়গায় আনবেন তোমাদের মতো নয় এমন অন্য সৃষ্টি। এর পাশে তিনি রাখেন ৩৫:১৫ থেকে ৩৫:১৭, ৪৭:৩৮, ৫:৫৪ আর ৪:১৩৩। প্রতিটিতেই সম্বোধিতদের জায়গায় আল্লাহর অন্যদের নিয়ে আসার কথা। এ লেখা দুটো মতই তার ধারকদের নামসহ উল্লেখ করছে, কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held in Trust, Not Owned",
+          "bn": "আমানত, মালিকানা নয়"
+        },
+        "p": [
+          {
+            "en": "One limit needs stating plainly. The warning to remove you is addressed, on al-Qurtubi's reading, to those who disobey, and the verse names no people, nation or group. It describes what Allah is able to do and gives no one licence to declare that any living person or community has been, or is about to be, set aside. Whoever uses it to pronounce on others has turned a warning meant for his own heart into a verdict on someone else's, which the verse does not give him.",
+            "bn": "একটা সীমা সোজাসুজি বলা দরকার। কুরতুবীর ব্যাখ্যায় সরিয়ে দেওয়ার এ সতর্কবাণী তাদের প্রতি, যারা নাফরমানি করে। আর আয়াতটি কোনো জাতি, দেশ বা দলের নাম নেয়নি। আল্লাহ কী করতে সক্ষম, আয়াত সেটুকুই বলে। কোনো জীবিত মানুষ বা সম্প্রদায়কে সরিয়ে দেওয়া হয়েছে বা হবে, এমন ঘোষণা দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। যে নিজের অন্তরের জন্য আসা সতর্কবাণী দিয়ে অন্যের উপর রায় দেয়, সে আয়াতের কাছ থেকে এমন কিছু নেয়, যা আয়াত তাকে দেয়নি।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so this article quotes none. What the verse offers instead is a pair of facts set side by side. The heavens and the earth were made with a purpose, and the people living under them are not indispensable to their Maker. The first gives life weight: nothing in it is idle play. The second takes away a certain kind of self-importance: no generation carries the world because the world needs it.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এ লেখায়ও কোনো হাদীস উদ্ধৃত হয়নি। আয়াতটি বরং পাশাপাশি দুটি সত্য সামনে রাখে। আসমান-যমীন সৃষ্টি হয়েছে উদ্দেশ্য নিয়ে। আর এর নিচে যারা বাস করে, তারা তাদের স্রষ্টার কাছে অপরিহার্য নয়। প্রথম সত্য জীবনকে ভার দেয়: এর কিছুই খেলাচ্ছলে নয়। দ্বিতীয় সত্য এক ধরনের আত্মম্ভরিতা কেড়ে নেয়। দুনিয়ার প্রয়োজনে কোনো প্রজন্ম দুনিয়াকে বয়ে বেড়ায় না।"
+          },
+          {
+            "en": "Together they turn the verse into a question about how one holds one's place. A role in a family, a work, a community, even a lifetime, is held as a trust and not as a possession. The commentators who read obedience into the new creation suggest what keeps a people in its place, and those who read resurrection suggest where every place is finally accounted for. Either way, the sky overhead is an argument, and the time under it is short enough to use.",
+            "bn": "দুটো মিলে আয়াতটি একটি প্রশ্ন হয়ে দাঁড়ায়: নিজের জায়গাটা আমি কীভাবে ধরে রেখেছি? পরিবারে, কাজে, সমাজে কোনো ভূমিকা, এমনকি গোটা জীবনটাই আমানত, মালিকানা নয়। যে তাফসীরকারেরা নতুন সৃষ্টিতে আনুগত্যের কথা পড়েন, তাঁরা ইঙ্গিত দেন কোন জিনিস একটি জাতিকে তার জায়গায় টিকিয়ে রাখে। আর যাঁরা পুনরুত্থানের কথা পড়েন, তাঁরা দেখান প্রতিটি জায়গার শেষ হিসাব কোথায় হবে। যেভাবেই পড়া হোক, মাথার উপরের আকাশ একটি যুক্তি। আর তার নিচে আমাদের সময়টুকু এত ছোট যে কাজে লাগাতেই হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "14:21": {
     "sections": [
       {

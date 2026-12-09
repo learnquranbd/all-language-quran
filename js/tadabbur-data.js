@@ -46157,6 +46157,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold what came down from your Lord as the truth and act on it, even when most people around you do not believe.",
     "lessonBn": "আপনার রবের কাছ থেকে যা নাযিল হয়েছে, তাকে সত্য জেনে আঁকড়ে ধরুন আর তার উপর আমল করুন, আশপাশের অধিকাংশ মানুষ ঈমান না আনলেও।"
+  },
+  "14:19": {
+    "reflectionEn": "The verse does not ask me to look up so much as to know: the heavens and the earth were made with truth, for a purpose, not as idle play. Then a short sentence unsettles any sense of being needed: if He wills, He removes you and brings a new creation. The One who raised the sky is not wearied by raising people again, and He depends on no single generation to carry what He wants done. That is humbling, and it is freeing too. My place here is a trust, not a possession. Am I spending it on the purpose it was given for, or living as if the world needed me more than I need the One who made it?",
+    "reflectionBn": "আয়াতটি আমাকে শুধু চোখ তুলে আকাশ দেখতে বলে না, বলে জানতে। আসমান আর যমীন সৃষ্টি হয়েছে হক নিয়ে, একটা উদ্দেশ্যে, খেলার ছলে নয়। তারপর ছোট্ট একটি বাক্য আমার নিজেকে অপরিহার্য ভাবার অহংকারে ধাক্কা দেয়: তিনি চাইলে তোমাদের সরিয়ে দেবেন আর নতুন সৃষ্টি নিয়ে আসবেন। যিনি আকাশ বানিয়েছেন, মানুষকে আবার গড়তে তাঁর ক্লান্তি নেই। তাঁর কাজ চালিয়ে নিতে কোনো এক প্রজন্মের উপর তিনি নির্ভরশীলও নন। কথাটা বিনয় শেখায়, আবার ভারও নামিয়ে দেয়। এ দুনিয়ায় আমার জায়গাটা আমানত, মালিকানা নয়। যে উদ্দেশ্যে তা দেওয়া হয়েছে, আমি কি সেখানেই তা খরচ করছি? নাকি এমনভাবে বাঁচছি যেন দুনিয়ার আমাকে দরকার, অথচ আমার যে স্রষ্টাকে দরকার তা ভুলে বসে আছি?",
+    "pointsEn": [
+      "When did I last look at the sky or the land around me and let it point me to the One who made it, rather than just to the weather?",
+      "If creation was made with truth and not in vain, what in my own week is being done in vain?",
+      "Where do I behave as though my family, my work or my community could not go on without me, and what would change if I held that place as a trust?",
+      "Does the thought that Allah can bring a new creation frighten me into obedience, or do I let it pass as something said about other people?",
+      "What would it take for me to be among those He keeps because they obey, rather than among those He replaces?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আকাশ বা চারপাশের যমীনের দিকে তাকিয়ে শুধু আবহাওয়ার কথা না ভেবে তার স্রষ্টার কথা ভেবেছি?",
+      "সৃষ্টি যদি হক নিয়ে হয়ে থাকে, অনর্থক না হয়ে থাকে, তবে আমার এ সপ্তাহের কোন কাজগুলো অনর্থক যাচ্ছে?",
+      "কোথায় আমি এমন আচরণ করি যেন আমাকে ছাড়া আমার পরিবার, কাজ বা সমাজ চলবেই না? জায়গাটাকে আমানত ভাবলে কী বদলাত?",
+      "আল্লাহ নতুন সৃষ্টি আনতে পারেন, এ কথা কি আমাকে আনুগত্যের দিকে ঠেলে দেয়, নাকি ভাবি এটা অন্যদের নিয়ে বলা কথা?",
+      "যাদের তিনি সরিয়ে দেন তাদের মধ্যে নয়, আনুগত্যের কারণে যাদের রেখে দেন তাদের মধ্যে থাকতে আমার কী বদলাতে হবে?"
+    ],
+    "lessonEn": "Read the heavens and the earth as made for a purpose, and hold your place in the world as a trust, knowing that Allah needs no one of us.",
+    "lessonBn": "আসমান-যমীনকে উদ্দেশ্য নিয়ে বানানো সৃষ্টি হিসেবে পড়ুন, আর দুনিয়ায় নিজের জায়গাকে আমানত হিসেবে ধরে রাখুন। মনে রাখুন, আল্লাহ আমাদের কারও মুখাপেক্ষী নন।"
   }
 };
 
