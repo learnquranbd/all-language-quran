@@ -3571,6 +3571,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Proof Within Oneself",
+          "bn": "নিজের ভেতরেই প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "The verses before it move from rain that revives dead earth to people who cannot be made to hear. 30:53 closes that run: you will only make hear those who believe in Our verses, so they are Muslims. Then the surah turns from the sky to the listener's own body: Allahu alladhi khalaqakum min da'fin, it is Allah who created you from weakness. Al-Qurtubi calls this another proof of His power, set this time in man's own self, so that he may take heed.",
+            "bn": "এর আগের আয়াতগুলো বৃষ্টি দিয়ে মৃত ভূমিকে জীবিত করার কথা বলে, তারপর আসে এমন লোকদের কথা, যাদের শোনানো যায় না। ৩০:৫৩ সেই ধারাটা শেষ করে এভাবে: তুমি কেবল তাদেরকেই শোনাতে পারবে, যারা আমার আয়াতে ঈমান আনে, ফলে তারা আত্মসমর্পণকারী। এরপর সূরা আকাশ থেকে চোখ ফিরিয়ে আনে শ্রোতার নিজের শরীরের দিকে: আল্লাহুল্লাযী খালাকাকুম মিন দা'ফ, আল্লাহ তিনিই, যিনি তোমাদের সৃষ্টি করেছেন দুর্বলতা থেকে। কুরতুবী একে বলেন তাঁর কুদরতের আরেকটি প্রমাণ, এবার রাখা হয়েছে মানুষের নিজের সত্তার ভেতরে, যাতে সে শিক্ষা নেয়।"
+          },
+          {
+            "en": "At-Tabari names the first audience. Allah, he says, is addressing those of the Quraysh idolaters who denied the Raising, arguing against them that He is able to do it, and whatever else He wills. Ma'arif al-Qur'an opens on the same note: the greater part of this surah aims at removing the doubts of those who deny the Hereafter. 30:55, on the Hour that follows, has its own article.",
+            "bn": "প্রথম শ্রোতা কারা, তাবারী তা বলে দেন। তাঁর মতে আল্লাহ এখানে কথা বলছেন কুরাইশের সেই মুশরিকদের সঙ্গে, যারা পুনরুত্থান অস্বীকার করত। তিনি তাদের বিরুদ্ধে যুক্তি দাঁড় করাচ্ছেন যে, তিনি তা করতে সক্ষম, আর যা চান তা-ও। মাআরিফুল কুরআনের আলোচনাও শুরু হয় একই সুরে: এ সূরার বড় অংশের লক্ষ্য আখিরাত অস্বীকারকারীদের সংশয় দূর করা। এর পরে আসা কিয়ামতের প্রসঙ্গ নিয়ে ৩০:৫৫-এর আলাদা প্রবন্ধ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Stages in One Breath",
+          "bn": "এক নিঃশ্বাসে তিন পর্ব"
+        },
+        "p": [
+          {
+            "en": "The verse in full: Allahu alladhi khalaqakum min da'fin thumma ja'ala min ba'di da'fin quwwatan thumma ja'ala min ba'di quwwatin da'fan wa-shaybatan, yakhluqu ma yasha'u wa-huwa al-'alimu al-qadir. It is Allah who created you from weakness, then made after weakness strength, then made after strength weakness and white hair. He creates what He wills, and He is the Knowing, the Competent. The word for weakness comes three times and the word for strength twice, and each of the two later stages opens with thumma, then.",
+            "bn": "পুরো আয়াতটি এই: আল্লাহুল্লাযী খালাকাকুম মিন দা'ফিন সুম্মা জাআলা মিন বা'দি দা'ফিন কুওয়াতান সুম্মা জাআলা মিন বা'দি কুওয়াতিন দা'ফাওঁ ওয়া শাইবাহ, ইয়াখলুকু মা ইয়াশা, ওয়া হুওয়াল আলীমুল কাদীর। আল্লাহ তিনিই, যিনি তোমাদের সৃষ্টি করেছেন দুর্বলতা থেকে, তারপর দুর্বলতার পর দিয়েছেন শক্তি, তারপর শক্তির পর দিয়েছেন দুর্বলতা ও পাকা চুল। তিনি যা চান সৃষ্টি করেন, আর তিনি সর্বজ্ঞ, সর্বশক্তিমান। দুর্বলতার শব্দটি এসেছে তিনবার, শক্তির শব্দ দুবার। আর পরের দুটি পর্বের প্রতিটি শুরু হয়েছে 'সুম্মা' দিয়ে, মানে তারপর।"
+          },
+          {
+            "en": "The verbs shift as well. The first stage takes khalaqa, created; the two after it take ja'ala, made. The final weakness has shaybah, white hair, joined to it, a mark that others can see. Al-Qurtubi adds a note of grammar. Shaybah is a masdar, a verbal noun, like shayb, and a masdar is fit to stand for the whole; the same, he says, holds for the words for weakness and strength.",
+            "bn": "ক্রিয়াও বদলে যায়। প্রথম পর্বে 'খালাকা', সৃষ্টি করেছেন। পরের দুটিতে 'জাআলা', বানিয়েছেন বা দিয়েছেন। শেষের দুর্বলতার সঙ্গে জুড়ে দেওয়া হয়েছে 'শাইবাহ', পাকা চুল, এমন এক চিহ্ন, যা অন্যরাও দেখতে পায়। কুরতুবী এখানে শব্দ নিয়ে একটা কথা যোগ করেন। শাইবাহ শব্দটি মাসদার, 'শাইব'-এর মতো, আর মাসদার গোটা বিষয়টাকে বোঝাতে পারে। তাঁর মতে দুর্বলতা আর শক্তির শব্দ দুটির বেলায়ও একই কথা খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Weakness Came First",
+          "bn": "শুরুর দুর্বলতা কোনটি"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators take the first weakness to be the drop. At-Tabari glosses min da'f as from a nutfa and despised water, from which He produced you as well-formed human beings; Qatada, in his chain, says simply: from a nutfa. Al-Muyassar has weak, despised water, which is the nutfa. Al-Baghawi spells out the phrase: from something possessed of weakness, meaning water possessed of weakness, and cites 77:20, have We not created you from a despised water? That verse has its own article.",
+            "bn": "অধিকাংশ তাফসীরকারের মতে প্রথম দুর্বলতা হলো শুক্রবিন্দু। তাবারী 'মিন দা'ফ'-এর ব্যাখ্যা দেন: নুতফা ও তুচ্ছ পানি থেকে, যা থেকে তিনি তোমাদের পূর্ণাঙ্গ মানুষ করে গড়েছেন। তাঁর সনদে কাতাদা সংক্ষেপে বলেন: নুতফা থেকে। মুয়াসসার বলে, দুর্বল ও তুচ্ছ পানি, অর্থাৎ নুতফা। বাগাভী শব্দবন্ধটা খুলে বলেন: দুর্বলতার অধিকারী কিছু থেকে, মানে দুর্বলতাসম্পন্ন পানি থেকে। সঙ্গে তিনি আনেন ৭৭:২০: আমি কি তোমাদের তুচ্ছ পানি থেকে সৃষ্টি করিনি? সে আয়াত নিয়ে আলাদা প্রবন্ধ আছে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the drop first, then, under the words it is said, a second reading: min da'f means in a state of weakness, the condition people were in at the start, infancy and smallness. As-Sa'di joins the two. The weakness, for him, is the first stages of creation, from nutfa to clot to lump, until the child became a living thing in the womb and was born; in childhood it is in utmost weakness, with no strength or ability.",
+            "bn": "কুরতুবী আগে শুক্রবিন্দুর কথা বলেন, তারপর 'বলা হয়' কথাটি দিয়ে দ্বিতীয় একটি ব্যাখ্যা আনেন: মিন দা'ফ মানে দুর্বল অবস্থায়, শুরুতে মানুষ যে অবস্থায় ছিল, অর্থাৎ শৈশব আর ছোট বয়স। সা'দী দুটিকে এক করে দেখেন। তাঁর কাছে এই দুর্বলতা হলো সৃষ্টির প্রথম পর্বগুলো: নুতফা থেকে আলাকা, আলাকা থেকে মুদগা, তারপর মায়ের গর্ভে প্রাণী হয়ে ওঠা, তারপর জন্ম। আর শৈশবে সে থাকে চরম দুর্বলতায়, শক্তি বা সামর্থ্য বলতে কিছুই থাকে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an lingers over that infant. Its origin, it says, is a drop with neither strength nor sense nor life. Once born, the child is made sick by a little cold or heat, and can neither ask for its needs nor remove its own distress. Even crying for its parents and sucking at the breast had to be taught, by none other than the Power that created it. From there to youth, Ma'arif says, the slow growth of life and strength is a clear sign of His power, if people would only reflect.",
+            "bn": "মাআরিফুল কুরআন সেই শিশুটির কাছে একটু থামে। তার মূল, সেখানে বলা হয়েছে, এমন এক ফোঁটা, যার না আছে শক্তি, না বোধ, না প্রাণ। জন্মের পর সামান্য ঠান্ডা বা গরমেই সে অসুস্থ হয়ে পড়ে। নিজের প্রয়োজনের কথা বলতে পারে না, নিজের কষ্টও দূর করতে পারে না। মা-বাবার জন্য কাঁদা, বুকের দুধ টেনে খাওয়া, এটুকুও তাকে শেখাতে হয়েছে। আর শিখিয়েছেন সেই সত্তাই, যিনি তাকে সৃষ্টি করেছেন। মাআরিফুল কুরআনের ভাষায়, সেখান থেকে যৌবন পর্যন্ত প্রাণ ও শক্তির এই ধীর বেড়ে ওঠা তাঁর কুদরতের স্পষ্ট নিদর্শন, যদি মানুষ ভেবে দেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Middle Years and After",
+          "bn": "মাঝবয়স ও তার পরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the middle stage as strength to act, given after your weakness in smallness and childhood. Then He brought about weakness through decrepitude and age, away from the strength you had in your youth, and with it shaybah. Qatada, in his chain, names the second weakness al-haram, decrepitude, and glosses shaybah as ash-shamat, grey mixing into dark hair. Al-Qurtubi calls the strength ash-shabibah, youth, and the later weakness al-haram. Al-Muyassar sets the weakness of childhood against the strength of manhood, then the weakness of age.",
+            "bn": "তাবারী মাঝের পর্বটিকে বলেন কাজকর্মের শক্তি, যা এসেছে ছোট বয়স আর শৈশবের দুর্বলতার পর। তারপর তিনি আনেন জরা ও বার্ধক্যের দুর্বলতা, যৌবনে যে শক্তি ছিল তা থেকে ফিরিয়ে, সঙ্গে শাইবাহ। তাঁর সনদে কাতাদা দ্বিতীয় দুর্বলতার নাম দেন 'আল-হারাম', জরা। আর শাইবাহর ব্যাখ্যা দেন 'আশ-শামাত', কালো চুলে পাক ধরা। কুরতুবীর কাছে শক্তি মানে যৌবন, আর পরের দুর্বলতা মানে জরা। মুয়াসসার শৈশবের দুর্বলতার পাশে রাখে পুরুষের পূর্ণ শক্তিকে, তারপর বার্ধক্যের দুর্বলতা।"
+          },
+          {
+            "en": "Ibn Kathir walks through the stages from dust to senility, a list told in the articles on 22:5, 23:14 and 40:67. On this verse he adds what the last stage takes: resolve, movement and grip weaken, the hair turns grey, and qualities outward and inward change. Nothing in the wording makes that stage a disgrace. The verb that gave the strength also gives the weakness, and as-Sa'di reads He creates what He wills as according to His wisdom. The old stand where a long life ends up.",
+            "bn": "ইবন কাসীর মাটি থেকে অতিবার্ধক্য পর্যন্ত পর্বগুলো একে একে গুনে যান। সেই তালিকা ২২:৫, ২৩:১৪ ও ৪০:৬৭-এর প্রবন্ধে বলা আছে। এ আয়াতে তিনি যোগ করেন, শেষ পর্ব কী কেড়ে নেয়: মনোবল, নড়াচড়া আর হাতের জোর দুর্বল হয়, চুল পেকে যায়, ভেতর-বাইরের গুণাবলি বদলে যায়। আয়াতের শব্দে সেই পর্বকে লজ্জার কিছু বলা হয়নি। যে ক্রিয়া দিয়ে শক্তি দেওয়া হয়েছে, দুর্বলতাও এসেছে সেই ক্রিয়ায়। আর সা'দী 'তিনি যা চান সৃষ্টি করেন' কথাটির অর্থ করেন: তাঁর হিকমত অনুযায়ী। দীর্ঘ জীবন যেখানে গিয়ে পৌঁছায়, বয়স্করা দাঁড়িয়ে আছেন সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Da'f or Du'f",
+          "bn": "দা'ফ না দু'ফ"
+        },
+        "p": [
+          {
+            "en": "The word itself is read two ways. Al-Qurtubi reports that 'Asim and Hamza read it with fath, da'f, in all three places, and the rest with damm, du'f. They are two dialects, he says, and the damm is the dialect of the Prophet ﷺ. He also reports al-Jahdari reading fath in the first two and damm in the third, intending to join the two dialects. The Arabic printed in this app reads da'f, with fath, and the transliteration here follows it.",
+            "bn": "শব্দটি নিজেই দুইভাবে পড়া হয়। কুরতুবী জানান, আসিম ও হামযা তিনটি জায়গাতেই পড়েছেন যবর দিয়ে, 'দা'ফ', আর বাকিরা পেশ দিয়ে, 'দু'ফ'। তাঁর মতে এ দুটি দুই আঞ্চলিক ভাষারীতি, আর পেশ হলো নবী ﷺ-এর ভাষারীতি। জাহদারীর পড়ার কথাও তিনি বলেন: প্রথম দুটিতে যবর, তৃতীয়টিতে পেশ, দুই রীতিকে একসঙ্গে মেলানোর উদ্দেশ্যে। এই অ্যাপে ছাপা আরবি পাঠে আছে 'দা'ফ', যবর দিয়ে। এখানকার প্রতিবর্ণীকরণও সেটাই অনুসরণ করেছে।"
+          },
+          {
+            "en": "Whose dialect is whose? Al-Qurtubi relays al-Farra': the damm is the dialect of Quraysh and the fath that of Tamim. Al-Baghawi says the same without naming him. On meaning, al-Qurtubi quotes al-Jawhari: da'f and du'f alike are the opposite of strength. Then, under it is said, a distinction: fath for weakness of judgement, damm for weakness of the body. For this usage he cites, with no source or grading, a narration about a man who was often cheated in his trading. It is mentioned here, not quoted.",
+            "bn": "কোন রীতি কাদের? কুরতুবী ফাররার কথা আনেন: পেশ কুরাইশের রীতি, আর যবর তামীম গোত্রের। বাগাভীও একই কথা বলেন, তবে ফাররার নাম নেন না। অর্থের দিক থেকে কুরতুবী জাওহারীকে উদ্ধৃত করেন: দা'ফ আর দু'ফ, দুটিই শক্তির বিপরীত। তারপর 'বলা হয়' দিয়ে একটি পার্থক্য আনেন: যবর দিলে বুদ্ধি-বিবেচনার দুর্বলতা, পেশ দিলে শরীরের দুর্বলতা। এ ব্যবহারের নজির হিসেবে তিনি কোনো সূত্র বা মান উল্লেখ না করে একটি বর্ণনা আনেন, এক লোকের ব্যাপারে, যে কেনাবেচায় প্রায়ই ঠকে যেত। এখানে শুধু তার উল্লেখ থাকল, উদ্ধৃতি নয়।"
+          },
+          {
+            "en": "Al-Qurtubi records one more form, from the Kufan grammarians, who allowed da'af, with fath on the middle letter, as they did for any word whose second or third letter is a guttural. The articles on 56:55 and 70:43 already use the pair da'f and du'f to explain other words. Here the pair sits inside the verse itself. On al-Jawhari's account, either vowel leaves the meaning where it was.",
+            "bn": "কুরতুবী আরও একটি রূপের কথা লেখেন, কূফার ব্যাকরণবিদদের সূত্রে। তাঁরা মাঝের হরফে যবর দিয়ে 'দাআফ' পড়াও বৈধ বলেছেন, যেমন বলেছেন এমন যেকোনো শব্দের বেলায়, যার দ্বিতীয় বা তৃতীয় হরফটি কণ্ঠনালীর হরফ। দা'ফ আর দু'ফ জোড়াটি দিয়ে অন্য শব্দ বোঝানোর কাজ ৫৬:৫৫ ও ৭০:৪৩-এর প্রবন্ধে আগেই হয়েছে। এখানে জোড়াটি বসে আছে খোদ এ আয়াতের ভেতরেই। জাওহারীর কথা অনুযায়ী, যে স্বরেই পড়া হোক, অর্থ একই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Recitation Set Right",
+          "bn": "এক তিলাওয়াতের সংশোধন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir attaches a narration to this very word. Abu Dawud has it from 'Atiyya ibn Sa'd al-'Awfi through Ibn 'Umar (RA) (3978), and through Abu Sa'id al-Khudri (RA) (3979); both concern how the word is voiced, and Abu Dawud grades neither. At-Tirmidhi relays the report through Fudayl ibn Marzuq and calls it hasan gharib, known to him only through Fudayl. Ibn Kathir also gives a chain from Ahmad. Under that grading the reports are mentioned here, not quoted.",
+            "bn": "ঠিক এই শব্দটির সঙ্গে ইবন কাসীর একটি বর্ণনা জুড়ে দেন। আবু দাউদ তা এনেছেন আতিয়্যা ইবন সা'দ আল-আওফী থেকে, ইবন উমার (রাঃ)-এর সূত্রে (৩৯৭৮), আর আবু সাঈদ খুদরী (রাঃ)-এর সূত্রে (৩৯৭৯)। দুটোই শব্দটির উচ্চারণ নিয়ে, আর আবু দাউদ কোনোটিরই মান উল্লেখ করেননি। তিরমিযী বর্ণনাটি ফুদাইল ইবন মারযূকের সূত্রে এনে একে হাসান গরীব বলেন, ফুদাইলের সূত্র ছাড়া এটি তাঁর জানা নেই। ইবন কাসীর আহমাদের একটি সনদও উল্লেখ করেন। এই মানের কারণে বর্ণনাগুলো এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi, in his own passage on the word, calls the damm the dialect of the Prophet ﷺ, and lists 'Asim and Hamza reading fath, with al-Jahdari's mix besides; in his account both stand as dialects. This article settles nothing between the readings. Both voicings name the same weakness, the weakness the verse places at the start of a life and again at its end, after the strength between them.",
+            "bn": "কুরতুবী শব্দটির আলোচনায় পেশকে নবী ﷺ-এর ভাষারীতি বলেন, আর আসিম ও হামযার যবরের পাঠ এবং জাহদারীর মিশ্র পাঠও উল্লেখ করেন; তাঁর বর্ণনায় দুটোই ভাষারীতি হিসেবে স্বীকৃত। এ লেখা পাঠগুলোর মধ্যে কোনো মীমাংসা করে না। দুই উচ্চারণই একই দুর্বলতার নাম, যে দুর্বলতা আয়াতটি জীবনের শুরুতে রাখে, আর মাঝের শক্তির পরে আবার শেষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength Between Two Weaknesses",
+          "bn": "দুই দুর্বলতার মাঝে শক্তি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads yakhluqu ma yasha'u, He creates what He wills, as according to His wisdom, and then names part of that wisdom. He shows the servant his own weakness: that his strength is surrounded by two weaknesses, and that he has nothing of himself but deficiency. Had Allah not strengthened him, he would never have reached strength and ability at all. And had his strength gone on increasing, as-Sa'di says, he would have transgressed, oppressed and grown insolent.",
+            "bn": "সা'দী 'ইয়াখলুকু মা ইয়াশা', তিনি যা চান সৃষ্টি করেন, কথাটির অর্থ করেন: তাঁর হিকমত অনুযায়ী। তারপর সেই হিকমতের একটা দিক খুলে বলেন। আল্লাহ বান্দাকে তার নিজের দুর্বলতা দেখিয়ে দেন: তার শক্তি দুই দুর্বলতা দিয়ে ঘেরা, আর নিজের পক্ষ থেকে তার কাছে ঘাটতি ছাড়া কিছু নেই। আল্লাহ শক্তি না দিলে সে কখনো শক্তি ও সামর্থ্যে পৌঁছাত না। আর তার শক্তি যদি বাড়তেই থাকত, সা'দী বলেন, তবে সে সীমা ছাড়িয়ে যেত, জুলুম করত, ঔদ্ধত্যে মেতে উঠত।"
+          },
+          {
+            "en": "The other half of his comment turns from the servant to his Lord. It is so that the servants may know the perfection of Allah's power, which never ceases, by which He creates things and manages affairs, and which no tiring, weakness or deficiency touches in any way. The verse lets the two stand side by side. Human strength rises and falls inside a single lifetime. On as-Sa'di's reading, His power is the one strength with no second weakness waiting for it.",
+            "bn": "তাঁর কথার বাকি অর্ধেক বান্দা থেকে ফিরে যায় তার রবের দিকে। এসবের উদ্দেশ্য, বান্দারা যেন আল্লাহর কুদরতের পূর্ণতা জানতে পারে। সে কুদরত কখনো থামে না। তা দিয়েই তিনি সবকিছু সৃষ্টি করেন, সব কাজের ব্যবস্থাপনা করেন, আর কোনো ক্লান্তি, দুর্বলতা বা ঘাটতি কোনোভাবেই তাকে ছুঁতে পারে না। আয়াতটি এ দুটিকে পাশাপাশি দাঁড় করায়। মানুষের শক্তি একটিমাত্র জীবনের ভেতরেই ওঠে আর নামে। সা'দীর ব্যাখ্যায় তাঁর কুদরতই একমাত্র শক্তি, যার পেছনে দ্বিতীয় কোনো দুর্বলতা অপেক্ষা করে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the same warning from the side of temperament. Man, it says, gets so absorbed in the present that he forgets the past and the future. At the peak of his strength he shows off his powers, forgets his Creator and His commands, and cries out the words of 41:15: who is stronger than us in might? It is in his own interest, Ma'arif says, to keep the coming weakness in mind while he is still strong, and not to forget how he reached strength gradually from weakness.",
+            "bn": "মাআরিফুল কুরআন একই সতর্কবাণী দেয় মানুষের স্বভাবের দিক থেকে। সেখানে বলা হয়েছে, মানুষ বর্তমান নিয়ে এতটাই ডুবে থাকে যে অতীত আর ভবিষ্যৎ দুটোই ভুলে যায়। শক্তি যখন তুঙ্গে, তখন সে নিজের ক্ষমতা জাহির করে, স্রষ্টা আর তাঁর হুকুম ভুলে বসে, আর ৪১:১৫-এর সেই কথাটাই বলে ওঠে: শক্তিতে আমাদের চেয়ে বড় কে? মাআরিফুল কুরআনের মতে মানুষের নিজের স্বার্থেই উচিত, শক্ত থাকতেই সামনের দুর্বলতার কথা মনে রাখা, আর ভুলে না যাওয়া যে দুর্বলতা থেকে ধাপে ধাপে সে কীভাবে শক্তিতে পৌঁছেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Knowing, the Competent",
+          "bn": "জ্ঞানী ও ক্ষমতাবান"
+        },
+        "p": [
+          {
+            "en": "The verse closes on two names: wa-huwa al-'alimu al-qadir, and He is the Knowing, the Competent. At-Tabari glosses them as knowing in the management of His creation, and able to do whatever He wills, with nothing He wants beyond Him. Al-Muyassar has knowing His creation, able over all things. Ibn Kathir takes He creates what He wills to mean that He does what He wills and disposes of His servants as He wishes. Al-Baghawi's list of what He creates is brief: weakness and strength, youth and grey hair.",
+            "bn": "আয়াত শেষ হয় দুটি নামে: ওয়া হুওয়াল আলীমুল কাদীর, আর তিনি সর্বজ্ঞ, সর্বশক্তিমান। তাবারীর ব্যাখ্যায়, তিনি নিজ সৃষ্টির ব্যবস্থাপনা সম্পর্কে জ্ঞানী, আর যা চান তাতে সক্ষম। যা তিনি চান, তার কিছুই তাঁর নাগালের বাইরে নয়। মুয়াসসার বলে, তিনি নিজ সৃষ্টি সম্পর্কে জ্ঞানী, সবকিছুর উপর ক্ষমতাবান। ইবন কাসীর 'তিনি যা চান সৃষ্টি করেন' কথাটির অর্থ করেন: তিনি যা চান তা-ই করেন, আর নিজের বান্দাদের যেভাবে চান পরিচালনা করেন। বাগাভীর তালিকা ছোট: তিনি সৃষ্টি করেন দুর্বলতা ও শক্তি, যৌবন ও পাকা চুল।"
+          },
+          {
+            "en": "Then at-Tabari ties the verse back to its first audience. As He did these things, he writes, so He causes His creation to die and gives them life when He wills; know that the One who did these acts by His power gives life to the dead when He wills. Ma'arif al-Qur'an ends the same way: knowing all this, is there any room for doubt that He can resurrect the dead whenever He likes? The argument needs no distant evidence. Every reader has already passed through the first stage of the verse.",
+            "bn": "এরপর তাবারী আয়াতটিকে তার প্রথম শ্রোতাদের কাছে ফিরিয়ে নেন। তিনি লেখেন, যেভাবে তিনি এসব করেছেন, সেভাবেই তিনি যখন চান নিজের সৃষ্টিকে মৃত্যু দেন, আবার জীবিত করেন। জেনে রাখো, যিনি নিজ কুদরতে এসব কাজ করেছেন, তিনি যখন চান মৃতকে জীবিত করেন। মাআরিফুল কুরআনও শেষ করে একই কথায়: এত কিছু জানার পরও কি সন্দেহের কোনো অবকাশ থাকে যে তিনি যখন ইচ্ছা মৃতকে আবার জীবিত করতে পারেন? এ যুক্তির জন্য দূরের কোনো প্রমাণ লাগে না। প্রত্যেক পাঠক আয়াতের প্রথম পর্বটা ইতিমধ্যেই পার হয়ে এসেছেন।"
+          },
+          {
+            "en": "What the verse asks of a reader is modest and concrete. Strength is on loan, and a loan is spent with care: the strong years are for learning, serving and carrying what others cannot. The weakness at the end is no disgrace in the verse. It comes from the Giver of the strength, and whoever lives long will reach it. Those already there were once where the strong are now, and honouring them is part of remembering where your own strength came from.",
+            "bn": "পাঠকের কাছে আয়াতটির চাওয়া ছোট, কিন্তু বাস্তব। শক্তি ধার করা জিনিস, আর ধারের জিনিস খরচ করতে হয় হিসাব করে। শক্তির বছরগুলো শেখার, খেদমতের, আর অন্যেরা যে বোঝা বইতে পারে না তা বয়ে দেওয়ার জন্য। আয়াতে শেষের দুর্বলতা কোনো লজ্জার বিষয় নয়। শক্তির দাতাই দুর্বলতারও দাতা, আর যে দীর্ঘ জীবন পাবে, সে-ই সেখানে পৌঁছাবে। আজ যাঁরা সেখানে আছেন, তাঁরাও একদিন ছিলেন আজকের শক্তিমানদের জায়গায়। তাঁদের সম্মান করা মানে মনে রাখা, নিজের শক্তি কোথা থেকে এসেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "30:55": {
     "sections": [
       {

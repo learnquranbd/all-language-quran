@@ -51291,6 +51291,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not obey parents who press you toward shirk, yet keep doing them good in this world, and walk the way of those who turn back to Allah.",
     "lessonBn": "বাবা-মা শিরকের দিকে চাপ দিলে তাদের কথা মানবেন না, তবু দুনিয়াতে তাদের প্রতি সদাচরণ চালিয়ে যান, আর যারা আল্লাহর দিকে ফিরে আসে তাদের পথে চলুন।"
+  },
+  "30:54": {
+    "reflectionEn": "Look at a newborn's hand, curled and too weak to hold anything for long, then at the same hand thirty years on, lifting a child onto a shoulder. Look again forty years later, as it trembles around a cup. The verse draws that whole arc in one breath: weakness, then strength, then weakness and white hair. The strength in the middle was never earned. It was given, and it is being taken back on a schedule no one bargains over. That is not a bleak thought but a steadying one. Strength held as a loan is spent differently from strength held as a possession. While mine is at its height, what am I spending it on, and who weaker than me has felt its weight?",
+    "reflectionBn": "একটা নবজাতকের হাতের দিকে তাকান। মুঠো করা ছোট্ট হাত, কিছু বেশিক্ষণ ধরে রাখার শক্তিও নেই। ত্রিশ বছর পর সেই হাতই একটা শিশুকে তুলে কাঁধে বসায়। আরও চল্লিশ বছর পর আবার দেখুন, কাপ ধরতে গিয়ে হাতটা কাঁপছে। এই পুরো পথটা আয়াত এক নিঃশ্বাসে এঁকে দেয়: দুর্বলতা, তারপর শক্তি, তারপর আবার দুর্বলতা আর পাকা চুল। মাঝখানের শক্তিটা কেউ নিজে অর্জন করেনি। এটা দেওয়া হয়েছে, আর ফেরতও নেওয়া হচ্ছে এমন এক হিসাবে, যা নিয়ে কারও দর-কষাকষি চলে না। কথাটা মন ভেঙে দেওয়ার মতো নয়, বরং মনকে স্থির করে। শক্তিকে ধার ভাবলে মানুষ তা খরচ করে এক রকম, নিজের সম্পত্তি ভাবলে আরেক রকম। আমার শক্তি যখন তুঙ্গে, তা আমি কোথায় খরচ করছি? আর আমার চেয়ে দুর্বল কে তার ভার টের পেয়েছে?",
+    "pointsEn": [
+      "Which of my strengths do I talk about as if I had made it myself, and when did I last thank the One who gave it?",
+      "If the weakness at the end of the verse reached me next year, what would I wish I had done with this one?",
+      "How do I speak to and serve the elderly around me, who were once as strong as I am now?",
+      "Where has my strength made me impatient with someone weaker: a child, a parent, a newcomer?",
+      "Do I truly believe that the One who brought me from weakness to strength can raise me after death, and does the way I spend my days show it?"
+    ],
+    "pointsBn": [
+      "আমার কোন শক্তির কথা আমি এমনভাবে বলি, যেন ওটা আমি নিজেই বানিয়েছি? যিনি দিয়েছেন, শেষ কবে তাঁর শুকরিয়া আদায় করেছি?",
+      "আয়াতের শেষের দুর্বলতা যদি আগামী বছরই আমার কাছে পৌঁছে যায়, তখন এ বছরটা নিয়ে কী করা উচিত ছিল বলে আফসোস হবে?",
+      "আমার চারপাশের বয়স্ক মানুষেরা একসময় আজকের আমার মতোই শক্ত-সমর্থ ছিলেন। তাঁদের সঙ্গে আমি কীভাবে কথা বলি, তাঁদের কতটা খেদমত করি?",
+      "আমার শক্তি কোথায় আমাকে দুর্বল কারও প্রতি অধৈর্য করে তুলেছে, সে শিশু হোক, মা-বাবা হোক বা নতুন আসা কেউ?",
+      "যিনি আমাকে দুর্বলতা থেকে শক্তিতে এনেছেন, তিনি মৃত্যুর পরও আমাকে আবার উঠাতে পারেন, এ কথা কি আমি সত্যিই বিশ্বাস করি? আমার দিন কাটানোর ধরনে কি তার ছাপ আছে?"
+    ],
+    "lessonEn": "Your strength is lent for a season between two weaknesses; spend it in obedience and in serving the weak, and let it remind you that He can raise the dead.",
+    "lessonBn": "আপনার শক্তি দুই দুর্বলতার মাঝখানে কিছুদিনের জন্য ধার দেওয়া। আল্লাহর আনুগত্যে আর দুর্বলের সেবায় তা খরচ করুন, আর মনে রাখুন, যিনি এভাবে গড়েন, তিনি মৃতকেও জীবিত করতে পারেন।"
   }
 };
 
