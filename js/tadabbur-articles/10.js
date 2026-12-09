@@ -2123,6 +2123,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "There, After the Disowning",
+          "bn": "সেখানে, অস্বীকারের পরে"
+        },
+        "p": [
+          {
+            "en": "Hunalika tablu kullu nafsin ma aslafat: there, every soul will be tested by what it sent ahead. The verse is sixteen Arabic words in three clauses: a testing, a return, and a loss. It comes straight after the scene of 10:28 and 10:29, in which the partners deny that they were ever worshipped and call Allah to witness between them and their worshippers. That exchange is the ground this verse stands on, and its first word, hunalika, there, points back to it.",
+            "bn": "হুনালিকা তাবলূ কুল্লু নাফসিম মা আসলাফাত: সেখানে প্রতিটি প্রাণকে পরীক্ষা করা হবে তার আগে পাঠানো আমল দিয়ে। আরবিতে আয়াতটি ষোলো শব্দের, ভাগ তিনটি: এক পরীক্ষা, এক প্রত্যাবর্তন, এক হারিয়ে যাওয়া। এর ঠিক আগে ১০:২৮ ও ১০:২৯ আয়াতের দৃশ্য। সেখানে শরীকেরা অস্বীকার করে যে কেউ কখনো তাদের ইবাদত করেছে, আর নিজেদের ও উপাসকদের মাঝে আল্লাহকে সাক্ষী মানে। এ আয়াত দাঁড়িয়ে আছে সেই কথোপকথনের জমিনের উপরেই, আর এর প্রথম শব্দ হুনালিকা, অর্থাৎ সেখানে, আঙুল তুলে সেদিকেই দেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi parses hunalika as an adverb in the accusative and glosses it as at that time. Ibn Kathir places it in the standing for the reckoning on the Day of Resurrection, and al-Muyassar likewise speaks of that standing for the reckoning. As-Sa'di says simply: on that Day. So a word that ordinarily points to a place here marks a moment as well, and every commentator fetched for this verse names the same moment: the reckoning that follows the gathering of 10:28.",
+            "bn": "কুরতুবী হুনালিকাকে ধরেন নাসব অবস্থার কালবাচক শব্দ হিসেবে, আর অর্থ করেন: সেই সময়ে। ইবন কাসীর একে রাখেন কিয়ামতের দিন হিসাবের জন্য দাঁড়ানোর জায়গায়। আল-মুয়াসসারও বলে হিসাবের সেই অবস্থানের কথা। সা'দী শুধু বলেন: সেদিন। সাধারণত যে শব্দ কোনো জায়গার দিকে ইশারা করে, এখানে তা একটা মুহূর্তকেও চিহ্নিত করছে। আর এ আয়াতের জন্য যত তাফসীর পড়া হয়েছে, সবাই একই মুহূর্তের নাম নেন: ১০:২৮ আয়াতের সমাবেশের পরের হিসাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tested, Known, Tasted",
+          "bn": "পরীক্ষা, জানা, স্বাদ নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Tablu comes from the root b-l-w, to test or try. At-Tabari gives the sense of this reading as: at that time every soul is tested by what it put forward of good or evil. He names Mujahid among those who read it so and explained it so, and carries Mujahid's gloss, tukhtabar, it is tested, by three chains, all running through Ibn Abi Najih. Al-Baghawi opens with the same word, and Ibn Kathir agrees: in the standing for the reckoning every soul is tested and comes to know what it sent ahead of its deeds, good and evil.",
+            "bn": "তাবলূ এসেছে ব-ল-ও ধাতু থেকে, যার অর্থ পরীক্ষা করা, যাচাই করা। এই পাঠের অর্থ তাবারী দেন এভাবে: সেই সময়ে প্রতিটি প্রাণকে পরীক্ষা করা হবে, ভালো-মন্দ যা সে আগে পাঠিয়েছে তা দিয়ে। যাঁরা এভাবে পড়েছেন ও ব্যাখ্যা করেছেন, তাঁদের মধ্যে তিনি মুজাহিদের নাম নেন। মুজাহিদের ব্যাখ্যা তুখতাবার, অর্থাৎ পরীক্ষা করা হবে, তিনি তিনটি সনদে আনেন, তিনটিই ইবন আবী নাজীহের মাধ্যমে। বাগাভীও শুরু করেন এই শব্দ দিয়েই, ইবন কাসীরও একমত: হিসাবের অবস্থানে প্রতিটি প্রাণকে পরীক্ষা করা হবে, আর সে জেনে যাবে ভালো-মন্দ কোন আমল সে আগে পাঠিয়েছিল।"
+          },
+          {
+            "en": "Others pressed the verb towards knowing and experiencing. Al-Qurtubi lists three glosses side by side: tadhuq, it tastes; al-Kalbi's ta'lam, it comes to know; and Mujahid's tukhtabar. Al-Baghawi records the knowing sense without a name: it comes to know it and stands over it. As-Sa'di says each soul examines its deeds and its earnings and is repaid according to them, good for good and evil for evil. Al-Muyassar adds that it sees them with its own eyes. Beside the verse Ibn Kathir sets 86:9, the Day the secrets are tested, and 75:13.",
+            "bn": "কেউ কেউ ক্রিয়াটিকে টেনে নিয়েছেন জানা ও অভিজ্ঞতার দিকে। কুরতুবী তিনটি অর্থ পাশাপাশি রাখেন: তাযূক, অর্থাৎ স্বাদ নেবে; কালবীর মতে তা'লাম, অর্থাৎ জানবে; আর মুজাহিদের তুখতাবার। বাগাভী কারও নাম ছাড়াই জানার অর্থটি উল্লেখ করেন: সে তা জানবে এবং তার মুখোমুখি দাঁড়াবে। সা'দী বলেন, প্রতিটি প্রাণ নিজের আমল ও উপার্জন খুঁটিয়ে দেখবে, আর সে অনুযায়ী প্রতিদান পাবে। ভালো হলে ভালো, মন্দ হলে মন্দ। আল-মুয়াসসার যোগ করে, সে এগুলো নিজের চোখে দেখবে। ইবন কাসীর আয়াতের পাশে রাখেন ৮৬:৯, যেদিন গোপন বিষয় যাচাই করা হবে, আর ৭৫:১৩।"
+          },
+          {
+            "en": "Ma aslafat, what it sent ahead, is in the past tense: the deeds were done earlier, in the world, and are only met here. Al-Qurtubi takes the phrase as the recompense of what it did and put forward, so the soul meets the outcome as well as the deed. He also reports, under the weak marker qila, it is said, a gloss of the verb as tuslimu: it hands over, against its will, the dues it owes to their owners. Nothing further is built on it here.",
+            "bn": "মা আসলাফাত, অর্থাৎ যা সে আগে পাঠিয়েছে, ক্রিয়াটি অতীত কালের। আমলগুলো করা হয়েছিল আগে, দুনিয়াতে। এখানে কেবল সেগুলোর মুখোমুখি হওয়া। কুরতুবী বাক্যাংশটির অর্থ করেন: সে যা করেছে ও আগে পাঠিয়েছে তার প্রতিদান। অর্থাৎ প্রাণটি শুধু আমলের নয়, তার ফলেরও মুখোমুখি হবে। দুর্বলতা বোঝানো 'কীলা', অর্থাৎ 'বলা হয়', শব্দ দিয়ে তিনি আরেকটি ব্যাখ্যাও আনেন: তুসলিমু, অর্থাৎ নিজের ইচ্ছার বিরুদ্ধে সে তার উপর থাকা পাওনা হকদারদের হাতে তুলে দেবে। এর উপর এখানে আর কিছু দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tatlu, Read With Two Ta's",
+          "bn": "দুই তা দিয়ে পড়া তাতলূ"
+        },
+        "p": [
+          {
+            "en": "A second reading changes the dots on one letter. Al-Qurtubi reports that Hamza and al-Kisa'i read tatlu, with two ta's; al-Baghawi names Hamza, al-Kisa'i and Ya'qub. At-Tabari, naming no readers, says that a group of the people of Kufa and some of the people of the Hijaz read it so. The mushaf in the reading of Hafs, the text quoted with this page, has tablu, and tablu remains the text here. The other reading sits beside it, because the commentators read the verse through both.",
+            "bn": "দ্বিতীয় একটি পাঠে একটি অক্ষরের নুকতা বদলে যায়। কুরতুবী জানান, হামযা ও কিসাঈ পড়েছেন তাতলূ, দুই তা দিয়ে। বাগাভী নাম নেন হামযা, কিসাঈ ও ইয়া'কূবের। তাবারী আলাদা করে কারীদের নাম না নিয়ে বলেন, কূফার একদল আর হিজাযের কিছু লোক এভাবে পড়েছেন। এ পাতার সঙ্গে যে আয়াত উদ্ধৃত, তা হাফসের পাঠে লেখা মুসহাফ, সেখানে আছে তাবলূ। এখানে মূল পাঠ তাবলূই থাকছে। অন্য পাঠটি থাকছে তার পাশে, কারণ তাফসীরকারেরা আয়াতটি পড়েছেন দুই পাঠের আলোয়।"
+          },
+          {
+            "en": "Those who read tatlu divided over what the verb means. The first sense is reading: each soul reads its record. At-Tabari reports it from some, al-Qurtubi gives it as each soul reading the book written against it, and al-Baghawi as reading its sahifa, its page. At-Tabari supports it with 17:13, where a person is brought out a book that he finds spread open, and Ibn Kathir cites 17:13 under this verse as well. On this sense the testing passes through a written record, and its reader is also its subject.",
+            "bn": "যাঁরা তাতলূ পড়েছেন, ক্রিয়াটির অর্থ নিয়ে তাঁরা একমত হননি। প্রথম অর্থ পড়া: প্রতিটি প্রাণ নিজের আমলনামা পড়বে। তাবারী এটি কিছু লোকের কাছ থেকে উল্লেখ করেন। কুরতুবী বলেন, প্রতিটি প্রাণ পড়বে তার বিরুদ্ধে লিখে রাখা কিতাব। বাগাভী বলেন, পড়বে নিজের সহীফা, অর্থাৎ নিজের পাতা। তাবারী এর সমর্থনে আনেন ১৭:১৩, যেখানে মানুষের সামনে এমন কিতাব বের করা হবে যা সে খোলা অবস্থায় পাবে। ইবন কাসীরও এ আয়াতের আলোচনায় ১৭:১৩ উল্লেখ করেন। এ অর্থে পরীক্ষা হয় লিখিত দলিলের মাধ্যমে। যে পড়ছে, দলিলটা তারই সম্পর্কে।"
+          },
+          {
+            "en": "A second sense is following. At-Tabari reports from some that each soul follows what it put forward in the world for that Day. Al-Qurtubi attributes this to as-Suddi and quotes a line of verse for the usage: inna l-muriba yattabi'u l-muriba, kama ra'aytu dh-dhiba yatlu dh-dhiba, the suspect follows the suspect, as I saw the wolf follow the wolf. A third sense comes from Ibn Zayd, through at-Tabari: tatlu means that it sees with its own eyes what it did. Al-Baghawi lists the same gloss without a name.",
+            "bn": "দ্বিতীয় অর্থ অনুসরণ করা। তাবারী কিছু লোকের কাছ থেকে উল্লেখ করেন, দুনিয়াতে সেই দিনের জন্য যা সে আগে পাঠিয়েছে, প্রতিটি প্রাণ তার পিছু নেবে। কুরতুবী এ মত সুদ্দীর বলে উল্লেখ করেন, আর শব্দটির এ ব্যবহারের প্রমাণে কবিতার একটি লাইন আনেন: ইন্নাল মুরীবা ইয়াত্তাবিউল মুরীবা, কামা রায়াইতুয যীবা ইয়াতলুয যীবা। অর্থাৎ সন্দেহভাজন সন্দেহভাজনের পিছু নেয়, যেমন আমি দেখেছি নেকড়ে নেকড়ের পিছু চলে। তৃতীয় অর্থ ইবন যায়দের, তাবারীর সূত্রে: তাতলূ মানে, সে যা করেছে তা নিজের চোখে দেখবে। বাগাভী কারও নাম ছাড়া একই ব্যাখ্যা উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Readings Land Together",
+          "bn": "দুই পাঠ এক জায়গায় মেলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari settles the question in his own voice. Both are well-known readings, he says, each read by leading imams of recitation, and the two are close in meaning, so whichever a reciter follows, he is right. His reasoning joins them. Whoever follows in the Hereafter what he sent ahead from the world is brought by it to where it leads, and there he learns what he sent of good or evil. Whoever learns it there learns it only after arriving where his deeds have placed him. Either way, he follows and he is tested.",
+            "bn": "তাবারী নিজের ভাষায় প্রশ্নটির মীমাংসা করেন। তিনি বলেন, দুটিই প্রসিদ্ধ পাঠ, প্রতিটিই পড়েছেন কিরাআতের বড় বড় ইমাম, আর দুটির অর্থ কাছাকাছি। তাই কারী যেটিই পড়ুন, তিনি সঠিক। তাঁর যুক্তি দুটিকে এক করে দেয়। দুনিয়া থেকে যে যা আগে পাঠিয়েছে, আখিরাতে সে তার পিছু নিলে সেটাই তাকে টেনে নিয়ে যায় তার গন্তব্যে। সেখানে গিয়েই সে জানে, ভালো-মন্দ কী পাঠিয়েছিল। আবার যে সেখানে জানে, সে জানে আমল তাকে যেখানে পৌঁছে দিয়েছে সেখানে পৌঁছানোর পরেই। দুই অবস্থাতেই সে অনুসরণকারী, দুই অবস্থাতেই পরীক্ষিত।"
+          },
+          {
+            "en": "At-Tabari also relays, under the tatlu reading, a report raised to the Prophet ﷺ that connects it with this verse. He says himself that it comes by a route and a chain that he does not accept, ghayr murtada. Its wording is therefore neither quoted nor paraphrased here, and nothing in this article rests on it. The narration Ibn Kathir points to under the same reading can be checked, and the next section takes it up.",
+            "bn": "তাতলূ পাঠের আলোচনায় তাবারী নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও আনেন, যা এ পাঠকে এ আয়াতের সঙ্গে যুক্ত করে। তবে তিনি নিজেই বলেন, এর সূত্র ও সনদ তাঁর কাছে গ্রহণযোগ্য নয়, গাইরু মুরতাদা। তাই বর্ণনাটির শব্দ এখানে উদ্ধৃত করা হচ্ছে না, ভাবার্থও দেওয়া হচ্ছে না। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। একই পাঠের আলোচনায় ইবন কাসীর যে হাদীসের দিকে ইশারা করেন, তা যাচাই করা যায়। পরের অংশে তা আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind What They Worshipped",
+          "bn": "উপাস্যের পিছু পিছু"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reports that some read tatlu, and that of those, some explained it as reading, some as following what the soul put forward of good and evil, and some by a hadith. He quotes that hadith in a short form and names no collection. His exact wording was not found as worded in the collections checked for this page, so it is not quoted in his form. Its closing lines, though, match a long hadith narrated by Abu Hurayra that both al-Bukhari and Muslim record.",
+            "bn": "ইবন কাসীর জানান, কেউ কেউ তাতলূ পড়েছেন। তাঁদের কেউ এর অর্থ করেছেন পড়া, কেউ করেছেন ভালো-মন্দ যা আগে পাঠানো হয়েছে তার পিছু নেওয়া, আর কেউ ব্যাখ্যা করেছেন একটি হাদীস দিয়ে। হাদীসটি তিনি সংক্ষেপে উদ্ধৃত করেন, কোনো হাদীসগ্রন্থের নাম নেন না। এ পাতার জন্য যে গ্রন্থগুলো যাচাই করা হয়েছে, সেখানে তাঁর হুবহু শব্দ পাওয়া যায়নি। তাই তাঁর রূপে এটি উদ্ধৃত করা হচ্ছে না। তবে এর শেষ অংশ আবূ হুরায়রা (রাঃ) বর্ণিত একটি দীর্ঘ হাদীসের সঙ্গে মিলে যায়, যা বুখারী ও মুসলিম দুজনেই সংকলন করেছেন।"
+          },
+          {
+            "en": "In Sahih al-Bukhari (7437), in a long hadith on seeing Allah on the Day of Resurrection, Abu Hurayra reports that the Prophet ﷺ said: \"Allah will gather all the people on the Day of Resurrection, and say, 'Whoever worshipped something (in the world) should follow (that thing),' so, whoever worshipped the sun will follow the sun, and whoever worshiped the moon will follow the moon, and whoever used to worship certain (other false) deities, he will follow those deities.\" Al-Bukhari places it in his Sahih, and Muslim records the same hadith (182).",
+            "bn": "সহীহ বুখারীতে (৭৪৩৭) কিয়ামতের দিন আল্লাহকে দেখা সম্পর্কে একটি দীর্ঘ হাদীসে আবূ হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"কিয়ামতের দিন আল্লাহ সব মানুষকে একত্র করবেন এবং বলবেন, যে যার ইবাদত করত, সে যেন তার অনুসরণ করে। তখন যে সূর্যের ইবাদত করত সে সূর্যের অনুসরণ করবে, যে চাঁদের ইবাদত করত সে চাঁদের অনুসরণ করবে, আর যে তাগূতদের ইবাদত করত সে তাগূতদের অনুসরণ করবে।\" (আমাদের অনুবাদ) বুখারী এটি তাঁর সহীহ গ্রন্থে রেখেছেন, আর মুসলিমও একই হাদীস সংকলন করেছেন (১৮২)।"
+          },
+          {
+            "en": "Neither al-Bukhari nor Muslim attaches this hadith to 10:30. The link to this verse is an interpretation that Ibn Kathir reports from some commentators, and it belongs to the tatlu reading only. Read with that caution, it shows following what one sent ahead at its starkest: worship given in the world becomes the direction a person takes on that Day. On tablu, the reading of the text here, the verse stands complete without it.",
+            "bn": "বুখারী বা মুসলিম কেউই এ হাদীসকে ১০:৩০ আয়াতের সঙ্গে যুক্ত করেননি। এ আয়াতের সঙ্গে এর সংযোগ একটি ব্যাখ্যা মাত্র, যা ইবন কাসীর কিছু তাফসীরকারের কাছ থেকে উল্লেখ করেন। আর সে ব্যাখ্যা কেবল তাতলূ পাঠের সঙ্গেই খাটে। এ সতর্কতা মাথায় রেখে পড়লে হাদীসটি দেখায়, আগে পাঠানো জিনিসের পিছু নেওয়ার সবচেয়ে নগ্ন রূপ কেমন। দুনিয়াতে যার ইবাদত করা হয়েছে, সেদিন সে-ই হয়ে যায় মানুষের চলার দিক। তবে এখানকার পাঠ তাবলূ ধরলে আয়াতটি এ হাদীস ছাড়াই পূর্ণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Master Where No Helper Remains",
+          "bn": "সাহায্যকারী নেই, তবু মাওলা"
+        },
+        "p": [
+          {
+            "en": "Wa ruddu ila Llahi mawlahumu l-haqq: and they are returned to Allah, their Master, the Truth. Al-Baghawi reads returned to Allah as returned to His judgement, so that He alone judges among them. At-Tabari names who is returned: these mushrikun go back on that Day to Allah, their Lord and Owner, the True beyond doubt, not to the lords they had claimed among their gods and rivals. Ibn Kathir widens it: all affairs return to Allah, the Just Judge, who decides them and sends the people of the Garden and of the Fire each to their place.",
+            "bn": "ওয়া রুদ্দূ ইলাল্লাহি মাওলাহুমুল হাক্ক: আর তাদের ফিরিয়ে নেওয়া হবে আল্লাহর কাছে, যিনি তাদের সত্যিকারের মাওলা। বাগাভী আল্লাহর কাছে ফেরানোর অর্থ করেন তাঁর বিচারের কাছে ফেরানো, যেখানে তাদের ব্যাপারে ফয়সালা করবেন একা তিনিই। কাদের ফেরানো হবে, তাবারী তা স্পষ্ট করেন: এই মুশরিকরা সেদিন ফিরে যাবে আল্লাহর কাছে, যিনি তাদের রব ও মালিক, এমন সত্য যাতে কোনো সন্দেহ নেই। তাদের দাবি করা দেব-দেবী আর সমকক্ষদের কাছে নয়। ইবন কাসীর কথাটা আরও প্রশস্ত করেন: সব বিষয় ফিরে যাবে ন্যায়বিচারক আল্লাহর কাছে। তিনি ফয়সালা করবেন, আর জান্নাতি ও জাহান্নামিদের প্রত্যেককে তার জায়গায় পাঠাবেন।"
+          },
+          {
+            "en": "Mawlahum raises a question that two commentators answer. 47:11 says that the kafirun have no mawla, so how can Allah be called their mawla here? Al-Baghawi answers that mawla there means helper, and here means owner: the One who takes charge of their affairs and owns them. Al-Qurtubi gives the same answer in other words. He is not their mawla in help and support, but He is their mawla in provision and in the steady flow of His favours.",
+            "bn": "মাওলাহুম শব্দটি একটি প্রশ্ন তোলে, আর দুজন তাফসীরকার তার জবাব দেন। ৪৭:১১ আয়াত বলে, কাফিরদের কোনো মাওলা নেই। তাহলে এখানে আল্লাহকে তাদের মাওলা বলা হলো কীভাবে? বাগাভীর জবাব: সেখানে মাওলা মানে সাহায্যকারী, আর এখানে মানে মালিক, যিনি তাদের সব বিষয়ের দায়িত্ব নেন ও সেগুলোর মালিক। কুরতুবী একই জবাব দেন অন্য ভাষায়। সাহায্য ও সহযোগিতার দিক থেকে তিনি তাদের মাওলা নন। কিন্তু রিযিক দেওয়া আর অবিরাম নিয়ামত ঢেলে দেওয়ার দিক থেকে তিনি তাদেরও মাওলা।"
+          },
+          {
+            "en": "Al-haqq follows as a description of Allah. Al-Qurtubi explains why He describes Himself so: because truth is from Him, just as He describes Himself as just because justice is from Him, so that every justice and every truth comes from His side. He also reports from Ibn 'Abbas that mawlahumu l-haqq means He who repays them with truth. Grammatically, he says, al-haqq is in the genitive, as a substitute for the divine name or a description of it. The phrase rabbukumu l-haqq two verses later, in 10:32, has its own page.",
+            "bn": "এরপর আল-হাক্ক শব্দটি আসে আল্লাহর গুণ হিসেবে। কুরতুবী ব্যাখ্যা করেন, তিনি নিজেকে হাক্ক বলেছেন, কারণ সত্য তাঁর কাছ থেকেই আসে। ঠিক যেমন নিজেকে ন্যায়বিচারক বলেছেন, কারণ ন্যায় তাঁরই কাছ থেকে আসে। অর্থাৎ সব ন্যায় আর সব সত্যের উৎস তিনিই। তিনি ইবন আব্বাস (রাঃ)-এর মতও উল্লেখ করেন: মাওলাহুমুল হাক্ক মানে, যিনি তাদের প্রতিদান দেবেন সত্যের ভিত্তিতে। ব্যাকরণের দিক থেকে কুরতুবী বলেন, আল-হাক্ক শব্দটি জের অবস্থায় আছে, আল্লাহ নামের বদল বা গুণ হিসেবে। দুই আয়াত পরে ১০:৩২ আয়াতে রাব্বুকুমুল হাক্ক কথাটি আসে, তার আলোচনা সেই পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gone, Not Argued Down",
+          "bn": "খণ্ডন নয়, উধাও"
+        },
+        "p": [
+          {
+            "en": "Wa dalla 'anhum ma kanu yaftarun: and what they used to invent strays away from them. At-Tabari reads dalla as came to nothing: their fabrication and lie against Allah became void, the claim that their idols were partners of Allah and would bring them near to Him. He then gives Ibn Zayd's explanation: what they invented were the rivals and gods they used to call on with Him, made into rivals and gods alongside Allah out of fabrication and lies. Al-Baghawi glosses dalla as vanished and became void.",
+            "bn": "ওয়া দাল্লা আনহুম মা কানূ ইয়াফতারূন: আর তারা যা বানিয়ে বলত, তা তাদের কাছ থেকে হারিয়ে যাবে। তাবারী দাল্লার অর্থ করেন বাতিল হয়ে যাওয়া। আল্লাহর নামে তাদের বানানো মিথ্যা অকেজো হয়ে যাবে। সেই মিথ্যা হলো এই দাবি যে তাদের মূর্তিগুলো আল্লাহর শরীক, আর এরা তাদের আল্লাহর নৈকট্যে পৌঁছে দেবে। এরপর তিনি ইবন যায়দের ব্যাখ্যা আনেন: তাদের বানানো জিনিস হলো সেই সমকক্ষ ও উপাস্যরা, যাদের তারা আল্লাহর সঙ্গে ডাকত। মিথ্যা আর বানোয়াট কথা দিয়েই তারা এদের আল্লাহর সমকক্ষ ও উপাস্য বানিয়েছিল। বাগাভী দাল্লার অর্থ করেন: মিলিয়ে গেল, বাতিল হয়ে গেল।"
+          },
+          {
+            "en": "Others name the invention differently. As-Sa'di says it was their claim that the shirk they held was sound, and that what they worshipped besides Allah would benefit them and push the punishment away. Al-Baghawi makes it the denial they practised in the world. Ibn Kathir and al-Muyassar make it whatever the mushrikun worshipped besides Allah as a fabrication against Him. Gods, a claim about gods, a denial: three descriptions of one lie. The verse does not show it being argued down. It shows it missing at the moment it was counted on.",
+            "bn": "অন্যরা বানানো জিনিসটির নাম দেন ভিন্নভাবে। সা'দী বলেন, তা ছিল তাদের এই দাবি যে তাদের শিরক সঠিক, আর আল্লাহকে ছেড়ে তারা যাদের ইবাদত করত তারা তাদের উপকার করবে, আযাব ঠেকিয়ে দেবে। বাগাভীর মতে তা দুনিয়াতে তাদের মিথ্যা প্রতিপন্ন করা। ইবন কাসীর ও আল-মুয়াসসারের মতে তা আল্লাহর নামে মিথ্যা রচনা করে আল্লাহকে ছেড়ে মুশরিকরা যাদের ইবাদত করত তারা। উপাস্য, উপাস্য নিয়ে দাবি, আর অস্বীকার। একই মিথ্যার তিনটি বর্ণনা। আয়াত দেখায় না যে সেই মিথ্যাকে তর্কে হারানো হলো। দেখায়, যে মুহূর্তে তার উপর ভরসা ছিল, ঠিক তখনই তা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Soul Includes the Reader",
+          "bn": "প্রতিটি প্রাণে পাঠকও আছেন"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: those who associated partners with Allah, on the Day of reckoning, returned to Him while what they invented goes missing. It is a scene of the Hereafter, decided by Allah alone, and it licenses no judgement, label or action against any living person or community. The reader's share in the verse is not to place other people inside it, but to look at what he himself is sending ahead.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে: হিসাবের দিনে আল্লাহর সঙ্গে শরীককারীরা তাঁর কাছে ফিরে যাবে, আর তাদের বানানো সব কিছু হারিয়ে যাবে। এ আখিরাতের দৃশ্য, যার ফয়সালা একমাত্র আল্লাহর হাতে। আজ বেঁচে থাকা কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কোনো রায়, তকমা বা পদক্ষেপের অনুমতি এ আয়াত দেয় না। পাঠকের ভাগে এ আয়াত থেকে যা আসে, তা অন্যকে এর ভেতরে বসানো নয়। বরং নিজে কী আগে পাঠাচ্ছেন, সেদিকে তাকানো।"
+          },
+          {
+            "en": "Kullu nafs, every soul, takes in whoever reads it. On tablu, the material of the test is what was sent ahead and nothing else; on tatlu it is a record read, a road followed, or a sight seen. Each sense points the same way: the time to decide what goes ahead is now. The verse leaves a double question. What am I sending, and what am I leaning on beside Allah that I expect to be there and that will not be? Ma'arif al-Qur'an says of that plain that \"all options of trust and support one usually looks up to will stand terminated.\"",
+            "bn": "কুল্লু নাফস, অর্থাৎ প্রতিটি প্রাণ, এর মধ্যে পাঠকও আছেন। তাবলূ পাঠে পরীক্ষার উপকরণ কেবল আগে পাঠানো আমল, আর কিছু নয়। তাতলূ পাঠে তা হয় পড়া আমলনামা, নয়তো অনুসরণ করা পথ, নয়তো চোখে দেখা দৃশ্য। সব অর্থ একই দিকে দেখায়: কী আগে যাবে, তা ঠিক করার সময় এখনই। আয়াত দুটো প্রশ্ন রেখে যায়। আমি কী পাঠাচ্ছি? আর আল্লাহকে ছেড়ে এমন কিসের উপর ভর দিচ্ছি, যাকে সেখানে পাব বলে আশা করি অথচ পাব না? মাআরিফুল কুরআন সেই ময়দান সম্পর্কে বলে, মানুষ সাধারণত যত ভরসা আর আশ্রয়ের দিকে তাকায়, সেদিন সবই শেষ হয়ে যাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "10:32": {
     "sections": [
       {

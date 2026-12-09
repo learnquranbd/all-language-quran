@@ -45037,6 +45037,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Belief and refusal both stay open until death, and only Allah knows who ends where. Write no one off, assume nothing about yourself, and keep following the Qur'an.",
     "lessonBn": "মৃত্যু পর্যন্ত ঈমান আর অস্বীকার দুটোর পথই খোলা থাকে, আর কে কোথায় গিয়ে শেষ করবে তা জানেন শুধু আল্লাহ। কাউকে বাতিল করবেন না, নিজের ব্যাপারে নিশ্চিন্ত হবেন না, কুরআন মেনে চলতে থাকুন।"
+  },
+  "10:30": {
+    "reflectionEn": "The partners have just disowned the people who worshipped them, and the verse says: there. On that ground every soul is tested by what it sent ahead. Nothing is borrowed from anyone else; the only material is what that soul moved forward while it still could. Then they are returned to Allah, their Master in truth, and what they invented simply goes missing. The verse does not show those inventions being argued down. It shows them gone. Whatever I lean on today is either something I am sending ahead to that Day or something that will vanish before it. So the question is not only what I believe, but what I am sending, and what I trust that will not be there when I look for it.",
+    "reflectionBn": "শরীকেরা এইমাত্র তাদের উপাসকদের অস্বীকার করেছে, আর আয়াত বলছে: সেখানে। সেই ময়দানে প্রতিটি প্রাণকে পরীক্ষা করা হবে তার আগে পাঠানো আমল দিয়ে। কারও কাছ থেকে ধার করা কিছু সেখানে চলবে না। হাতে থাকবে কেবল সেটুকু, যা সে সময় থাকতে নিজেই আগে পাঠিয়েছে। তারপর তাদের ফিরিয়ে নেওয়া হবে আল্লাহর কাছে, যিনি সত্যিকারের মাওলা। আর তাদের বানানো সব কিছু হারিয়ে যাবে। আয়াত দেখায় না যে সেগুলোকে তর্কে হারানো হলো। দেখায়, সেগুলো স্রেফ নেই। আজ আমি যার উপর ভর দিই, হয় তা সেই দিনের জন্য আগে পাঠানো আমল, নয়তো এমন কিছু যা সেদিনের আগেই মিলিয়ে যাবে। তাই প্রশ্ন শুধু এই নয় যে আমি কী বিশ্বাস করি। প্রশ্ন হলো, আমি কী পাঠাচ্ছি, আর এমন কিসের উপর ভরসা করছি যা খুঁজতে গেলে সেখানে পাওয়া যাবে না।",
+    "pointsEn": [
+      "If what I have sent ahead were laid out before me today, which part would I most want to have sent differently?",
+      "What am I relying on, a person, a habit or a comforting thought, as though it could stand up for me on that Day?",
+      "The verse calls Allah their Master in truth. In my daily choices, who or what actually acts as my master?",
+      "What one deed could I send ahead this week that I would be glad to meet there?",
+      "When I hear about the testing of that Day, do I picture other people being tested, or my own record?"
+    ],
+    "pointsBn": [
+      "আমার আগে পাঠানো সব আমল যদি আজই আমার সামনে মেলে ধরা হয়, কোন অংশটা আমি সবচেয়ে বেশি অন্যভাবে পাঠাতে চাইতাম?",
+      "কোনো মানুষ, কোনো অভ্যাস বা কোনো সান্ত্বনার ভাবনা, কিসের উপর আমি এমনভাবে ভরসা করছি যেন সেদিন তা আমার পক্ষে দাঁড়াবে?",
+      "আয়াত আল্লাহকে বলছে তাদের সত্যিকারের মাওলা। আমার রোজকার সিদ্ধান্তে আসলে কে বা কী আমার মনিব হয়ে বসে আছে?",
+      "এ সপ্তাহে এমন কোন একটা আমল আমি আগে পাঠাতে পারি, যার সঙ্গে সেখানে দেখা হলে আমি খুশি হব?",
+      "সেই দিনের পরীক্ষার কথা শুনলে আমার চোখে কি অন্য মানুষের ছবি ভাসে, নাকি নিজের আমলনামা?"
+    ],
+    "lessonEn": "Every soul meets only what it sent ahead, and every false support goes missing. Send good ahead now, and lean on Allah alone, your Master in truth.",
+    "lessonBn": "প্রতিটি প্রাণ কেবল তার আগে পাঠানো আমলেরই মুখোমুখি হবে, আর সব মিথ্যা ভরসা হারিয়ে যাবে। তাই এখনই ভালো আমল আগে পাঠান, আর ভরসা রাখুন একমাত্র আল্লাহর উপর, যিনি আপনার সত্যিকারের মাওলা।"
   }
 };
 
