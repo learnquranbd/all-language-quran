@@ -1955,6 +1955,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Why the Long Road Is Walked",
+          "bn": "এত দূরের পথ কেন"
+        },
+        "p": [
+          {
+            "en": "Li-yashhadu manafi'a lahum: so that they may witness benefits for themselves. The verse finishes the sentence that 22:27 began. Ibrahim (AS) is told to proclaim the pilgrimage, and people will come on foot and on lean camels from every distant pass; this verse then gives the purpose of their coming. Al-Muyassar reads the whole passage as still addressed to Ibrahim: announce to the people, O Ibrahim, that the Hajj is obligatory on them, and they will come to you, walking and riding, so as to attend benefits for themselves.",
+            "bn": "লিয়াশহাদূ মানাফিআ লাহুম: যাতে তারা নিজেদের জন্য রাখা কল্যাণগুলো প্রত্যক্ষ করতে পারে। ২২:২৭ আয়াতে যে বাক্য শুরু হয়েছিল, এ আয়াত তা শেষ করে। ইবরাহীম (আঃ)-কে বলা হয়েছিল হজের ঘোষণা দিতে। মানুষ আসবে পায়ে হেঁটে, আসবে শীর্ণ উটের পিঠে, বহু দূরের গিরিপথ বেয়ে। কেন আসবে, সেটাই এখানে বলা হচ্ছে। মুয়াসসারের পাঠে পুরো অংশটাই তখনও ইবরাহীমকে সম্বোধন করে বলা: হে ইবরাহীম, মানুষকে জানিয়ে দাও যে তাদের উপর হজ ফরজ। তারা হেঁটে ও সওয়ার হয়ে তোমার কাছে আসবে, নিজেদের কল্যাণের জায়গায় হাজির হতে।"
+          },
+          {
+            "en": "Yashhadu here does not mean to bear testimony. Al-Baghawi glosses it as li-yahduru, to be present, and al-Qurtubi says the same and defines ash-shuhud as al-hudur, attendance. What is promised is something to be present at, not only something to hear about: the good of the Hajj belongs to those who make the journey of the previous verse and stand where it happens.",
+            "bn": "ইয়াশহাদূ শব্দটি এখানে সাক্ষ্য দেওয়ার অর্থে আসেনি। বাগাভী এর ব্যাখ্যা দেন লিয়াহদুরূ দিয়ে, অর্থাৎ যাতে তারা উপস্থিত হয়। কুরতুবীও তাই বলেন, আর সংজ্ঞা দেন: শুহূদ মানে হুদূর, হাজির থাকা। তাহলে প্রতিশ্রুতিটা শুধু কানে শোনার কিছু নয়, নিজে গিয়ে হাজির হওয়ার মতো কিছু। হজের কল্যাণ তাদের, যারা আগের আয়াতের সেই সফর পাড়ি দিয়ে, যেখানে তা ঘটে সেখানে গিয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Markets, Reward or Pardon",
+          "bn": "বাজার, সওয়াব নাকি মাফ"
+        },
+        "p": [
+          {
+            "en": "What are these benefits? At-Tabari says the people of interpretation differed, and sets out three groups. Some said trade and the goods of this world: Ibn 'Abbas, through Abu Razin, said the markets; Abu Razin himself said their markets; Sa'id ibn Jubayr said trade. Others joined reward in the next life to trade. Mujahid is reported both ways, once as trade and whatever of this world and the next pleases Allah, and once as reward in the hereafter and trade in this world.",
+            "bn": "এই কল্যাণগুলো আসলে কী? তাবারী শুরুতেই বলেন, ব্যাখ্যাকারেরা এ নিয়ে মতভেদ করেছেন, তারপর তিনটি দল সাজিয়ে দেখান। কেউ বলেছেন ব্যবসা আর দুনিয়ার লাভ। আবূ রযীনের সূত্রে ইবন আব্বাস (রাঃ) বলেছেন: বাজারগুলো। আবূ রযীন নিজে বলেছেন: তাদের বাজার। সাঈদ ইবন জুবাইর বলেছেন: ব্যবসা। অন্যরা বলেছেন আখিরাতের সওয়াব আর সঙ্গে দুনিয়ার ব্যবসা। মুজাহিদের কাছ থেকে দুরকম শব্দেই কথাটি এসেছে। কোথাও তিনি বলেন ব্যবসা, আর দুনিয়া ও আখিরাতের যা কিছু আল্লাহকে সন্তুষ্ট করে। কোথাও বলেন আখিরাতে সওয়াব, দুনিয়ায় ব্যবসা।"
+          },
+          {
+            "en": "A third group said pardon and forgiveness. At-Tabari gives it from Abu Ja'far, Muhammad ibn 'Ali, in two reports, the first with the single word al-'afw, pardon, and the second with maghfira, forgiveness. Al-Qurtubi adds a reading that at-Tabari does not list, and puts it first as his own gloss: the benefits are the rites themselves, such as 'Arafat and al-Mash'ar al-Haram. Forgiveness and trade follow, each introduced with it is said.",
+            "bn": "তৃতীয় দল বলেছেন: মাফ আর মাগফিরাত। তাবারী মতটি এনেছেন আবূ জাফর মুহাম্মাদ ইবন আলীর কাছ থেকে, দুটি বর্ণনায়। প্রথমটিতে শুধু একটি শব্দ, আল-আফও, মাফ। দ্বিতীয়টিতে মাগফিরাত। কুরতুবী এমন একটি ব্যাখ্যা যোগ করেন যা তাবারীর তালিকায় নেই, আর সেটিকেই নিজের ব্যাখ্যা হিসেবে সবার আগে রাখেন: কল্যাণ মানে হজের আচারগুলো নিজেই, যেমন আরাফাত আর মাশআরুল হারাম। এরপর আসে মাগফিরাত আর ব্যবসার কথা, দুটোই 'বলা হয়' দিয়ে শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plural Left Wide Open",
+          "bn": "খোলা রাখা বহুবচন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari judges the nearest to the truth to be that Allah meant benefits of both kinds, the deeds that please Him and trade, because He made them general: everything the season brings and everything Makkah is visited for, of this world and the next, without singling any of it out by a report or by reason. Al-Qurtubi gives the general reading from Mujahid and 'Ata', says Ibn al-'Arabi chose it, and explains why: it gathers rite, trade, forgiveness and the good of both worlds.",
+            "bn": "তাবারীর বিচারে সত্যের সবচেয়ে কাছের কথা হলো, আল্লাহ দুই ধরনের কল্যাণই বুঝিয়েছেন: যে আমল তাঁকে খুশি করে, আর ব্যবসা। কারণ আল্লাহ কল্যাণকে ব্যাপক রেখেছেন। হজের মৌসুম যা কিছু নিয়ে আসে, মক্কায় মানুষ যে কারণেই আসে, দুনিয়ার হোক বা আখিরাতের, সবই এর ভেতরে। কোনো বর্ণনা বা যুক্তি দিয়ে তিনি এর কোনো অংশকে আলাদা করে নির্দিষ্ট করেননি। কুরতুবী ব্যাপক অর্থটি আনেন মুজাহিদ ও আতা থেকে, বলেন ইবনুল আরাবী এটিই বেছে নিয়েছেন, আর কারণও দেন: এ অর্থ হজের আচার, ব্যবসা, মাগফিরাত আর দুই জাহানের কল্যাণ, সবকিছুকে এক করে।"
+          },
+          {
+            "en": "Ibn Kathir gives the same breadth from Ibn 'Abbas: the benefits of the next world are the pleasure of Allah, and those of this world are what the pilgrims gain in profit and trade. He cites 2:198, there is no blame on you in seeking bounty from your Lord, and al-Qurtubi notes there is no disagreement that the bounty there means trade. As-Sa'di adds that some acts of worship can only be done at the House, and that the worldly gains are plain for anyone to see.",
+            "bn": "ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে একই ব্যাপ্তির কথা আনেন। আখিরাতের কল্যাণ হলো আল্লাহর সন্তুষ্টি, আর দুনিয়ার কল্যাণ হলো হাজীরা মুনাফা আর ব্যবসায় যা পায়। তিনি ২:১৯৮ আয়াতের উল্লেখ করেন: তোমাদের রবের অনুগ্রহ খোঁজায় তোমাদের কোনো দোষ নেই। কুরতুবী জানান, সেখানে অনুগ্রহ মানে যে ব্যবসা, তাতে কোনো মতভেদ নেই। সাদী যোগ করেন, কিছু ইবাদত আছে যা কেবল ওই ঘরের কাছেই করা যায়। আর দুনিয়াবি লাভের কথা তো সবার চোখের সামনেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notices that manafi' comes without the definite article, and takes that as pointing to benefits without a fixed limit, spiritual and material. Among the spiritual ones it cites a report from Abu Hurayrah, which al-Bukhari records (1521): \"Narrated Abu Huraira: The Prophet (p.b.u.h) said, 'Whoever performs Hajj for Allah's pleasure and does not have sexual relations with his wife, and does not do evil or sins then he will return (after Hajj free from all sins) as if he were born anew.'\"",
+            "bn": "মাআরিফুল কুরআন লক্ষ করে, মানাফি শব্দটি নির্দিষ্টবাচক আলিফ-লাম ছাড়া এসেছে। তার মতে এটি এমন কল্যাণের দিকে ইশারা, যার কোনো বাঁধা সীমা নেই, আত্মিকও আছে, বস্তুগতও আছে। আত্মিক কল্যাণের দৃষ্টান্তে সে আবূ হুরাইরা (রাঃ)-এর একটি বর্ণনা আনে, যা বুখারী উদ্ধৃত করেছেন (১৫২১): নবী ﷺ বলেছেন, \"যে আল্লাহর জন্য হজ করল, অশ্লীল কথা ও কাজে জড়াল না, গুনাহেও লিপ্ত হলো না, সে ফিরে আসবে সেই দিনের মতো, যেদিন তার মা তাকে জন্ম দিয়েছিল।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Answers on the Days",
+          "bn": "দিন নিয়ে চারটি জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-yadhkuru isma llahi fi ayyamin ma'lumat: and mention the name of Allah on known days. Which days? Ibn Kathir sets out four views. The first is the ten days of Dhu l-Hijja, from Ibn 'Abbas through Sa'id ibn Jubayr, a report he says al-Bukhari gives without its chain but in a form of certainty. Al-Baghawi calls it the view of most mufassirun, and says the days are called known because people take care to reckon them, the Hajj falling at their end.",
+            "bn": "ওয়া ইয়াযকুরুসমাল্লাহি ফী আইয়ামিম মা'লূমাত: আর নির্দিষ্ট দিনগুলোতে আল্লাহর নাম উচ্চারণ করে। কোন দিনগুলো? ইবন কাসীর চারটি মত সাজান। প্রথম মত: জিলহজের প্রথম দশটি দিন। এটি সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা। ইবন কাসীর বলেন, বুখারী এটি সনদ ছাড়া আনলেও নিশ্চয়তার ভঙ্গিতে এনেছেন। বাগাভী একে অধিকাংশ মুফাসসিরের মত বলেন। দিনগুলোকে 'জানা' বলা হয়েছে, কারণ মানুষ যত্ন করে এর হিসাব রাখে, হজ যে এর শেষ মাথায়।"
+          },
+          {
+            "en": "The second is the Day of Sacrifice and the three days after it, from Ibn 'Abbas through Miqsam; al-Baghawi reports it from 'Ali. The third is the Day of Sacrifice and the two days after it: Ibn 'Umar, by a chain Ibn Kathir calls sound up to him, counted the known days and the counted days together as four. The fourth adds 'Arafa: Ibn Kathir gives 'Arafa, the Day of Sacrifice and the day after, and Zayd ibn Aslam's 'Arafa, the Day of Sacrifice and the days of tashriq, which al-Baghawi reports from Ibn 'Abbas through 'Ata'.",
+            "bn": "দ্বিতীয় মত: কুরবানীর দিন আর তার পরের তিনটি দিন। এটি মিকসামের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা। বাগাভী মতটি আলী (রাঃ) থেকে বর্ণনা করেন। তৃতীয় মত: কুরবানীর দিন আর তার পরের দুটি দিন। ইবন কাসীর যে সনদকে ইবন উমার (রাঃ) পর্যন্ত বিশুদ্ধ বলেন, তাতে ইবন উমার 'জানা দিন' আর 'গোনা দিন' মিলিয়ে মোট চারটি দিন ধরেছেন। চতুর্থ মতে আরাফার দিনও ঢুকে পড়ে। ইবন কাসীর একটি রূপ দেন: আরাফা, কুরবানীর দিন আর তার পরের দিন। আরেকটি রূপ যায়দ ইবন আসলামের: আরাফা, কুরবানীর দিন আর আইয়ামে তাশরীক। বাগাভী এই শেষ কথাটি আতার সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন।"
+          },
+          {
+            "en": "Ibn Kathir notes that the second and third views draw support from the verse's own words, over what He has provided them of livestock, since that means naming Allah at the slaughter; al-Baghawi reports that az-Zajjaj chose the Day of Sacrifice with the days of tashriq for the same reason. At-Tabari lists three views here and refers the decision back to his commentary on al-Baqara. Al-Muyassar gives the tenth and three days after; Ma'arif al-Qur'an gives the tenth to the twelfth. Ibn 'Abbas himself is reported on more than a single side, and this article settles none of it.",
+            "bn": "ইবন কাসীর দেখান, দ্বিতীয় আর তৃতীয় মত আয়াতের নিজের শব্দ থেকেই সমর্থন পায়: তিনি তাদের যে চতুষ্পদ জন্তু রিযিক হিসেবে দিয়েছেন, তার উপর। কারণ এর মানে জবাইয়ের সময় আল্লাহর নাম নেওয়া। বাগাভী জানান, যাজ্জাজও একই কারণে কুরবানীর দিন আর আইয়ামে তাশরীককে বেছে নিয়েছেন। তাবারী এখানে তিনটি মত গুনিয়ে মীমাংসার জন্য পাঠককে সূরা বাকারার তাফসীরে ফেরত পাঠান। মুয়াসসার বলে দশম দিন আর তার পরের তিনটি দিন। মাআরিফুল কুরআন বলে দশম থেকে দ্বাদশ। ইবন আব্বাস (রাঃ) থেকেই একাধিক দিকের বর্ণনা এসেছে। এ লেখা কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Ten Days Carry",
+          "bn": "দশটি দিনের মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "Under the first view Ibn Kathir brings the hadith of Ibn 'Abbas with al-Bukhari's own chain. Al-Bukhari records it (969): \"Narrated Ibn `Abbas: The Prophet (ﷺ) said, 'No good deeds done on other days are superior to those done on these (first ten days of Dhul Hijja).' Then some companions of the Prophet (ﷺ) said, 'Not even Jihad?' He replied, 'Not even Jihad, except that of a man who does it by putting himself and his property in danger (for Allah's sake) and does not return with any of those things.'\"",
+            "bn": "প্রথম মতের আলোচনায় ইবন কাসীর বুখারীর নিজস্ব সনদে ইবন আব্বাস (রাঃ)-এর হাদীসটি আনেন। বুখারী এটি বর্ণনা করেছেন (৯৬৯): নবী ﷺ বলেছেন, \"অন্য কোনো দিনের আমল এই দিনগুলোর (জিলহজের প্রথম দশটি দিনের) আমলের চেয়ে উত্তম নয়।\" কয়েকজন সাহাবী জিজ্ঞেস করলেন, \"জিহাদও নয়?\" তিনি বললেন, \"জিহাদও নয়। তবে সেই মানুষের কথা আলাদা, যে নিজের জান আর মাল ঝুঁকিতে ফেলে (আল্লাহর পথে) বেরিয়ে গেল, আর এর কোনো কিছু নিয়েই ফিরল না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "At-Tirmidhi records it too (757), with the wording those ten days, and grades it hasan sahih gharib. It supports the first view without by itself deciding what the verse means. Ibn Kathir also relays from al-Bukhari that Ibn 'Umar and Abu Hurayrah would go out to the market in the ten days and say the takbir, and the people said it with them. He records a debate as well: some rank these ten above the last ten of Ramadan, others prefer Ramadan's for the Night of Decree, and others say these days are better and those nights.",
+            "bn": "তিরমিযীও হাদীসটি বর্ণনা করেছেন (৭৫৭), 'এই দশটি দিন' শব্দে, আর একে হাসান সহীহ গরীব বলেছেন। প্রথম মতের পেছনে এর সমর্থন আছে, তবে আয়াতের অর্থ এটি একাই ঠিক করে দেয় না। ইবন কাসীর বুখারী থেকে আরও জানান, ইবন উমার (রাঃ) আর আবূ হুরাইরা (রাঃ) এই দশ দিনে বাজারে গিয়ে তাকবীর দিতেন, আর তাঁদের সঙ্গে লোকেরাও তাকবীর দিত। তিনি একটি বিতর্কও তুলে ধরেন। কেউ এই দশটি দিনকে রমজানের শেষ দশকের উপরে রাখেন। কেউ লাইলাতুল কদরের কারণে রমজানের শেষ দশককে এগিয়ে রাখেন। আর কেউ মাঝামাঝি পথ নেন: এই দিনগুলোর দিন উত্তম, ওই দিনগুলোর রাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Name Over the Provision",
+          "bn": "রিযিকের উপর তাঁর নাম"
+        },
+        "p": [
+          {
+            "en": "The remembrance named here has an object: 'ala ma razaqahum min bahimati l-an'am, over what He has provided them of livestock. Al-Qurtubi says the mention of Allah's name means the tasmiya at slaughter, such as saying bismillah wa-llahu akbar, O Allah, from You and for You, or reciting my prayer and my sacrifice from 6:162. He gives the reason: the unbelievers slaughtered over the names of their idols, so the Lord made plain that slaughter is due in His name. At-Tabari identifies the animals as the offerings and sacrificial camels the pilgrims brought, of camels, cattle and sheep.",
+            "bn": "এখানে যে জিকিরের কথা, তার একটা লক্ষ্য আছে: আলা মা রাযাকাহুম মিন বাহীমাতিল আনআম, তিনি তাদের যে চতুষ্পদ জন্তু রিযিক হিসেবে দিয়েছেন তার উপর। কুরতুবী বলেন, আল্লাহর নাম উচ্চারণ মানে জবাইয়ের সময় তাসমিয়া। যেমন বলা: বিসমিল্লাহি ওয়াল্লাহু আকবার, হে আল্লাহ, তোমার কাছ থেকে, তোমারই জন্য। অথবা ৬:১৬২ আয়াতের 'আমার নামাজ, আমার কুরবানী' পড়া। কারণটাও তিনি বলেন। কাফেররা জবাই করত তাদের মূর্তির নামে। তাই রব স্পষ্ট করে দিলেন, জবাই হতে হবে তাঁর নামে। তাবারী পশুগুলোকে চিহ্নিত করেন হাজীদের আনা হাদী আর কুরবানীর উট হিসেবে, যা উট, গরু আর ছাগল-ভেড়া থেকে।"
+          },
+          {
+            "en": "Ibn Kathir names the livestock as camels, cattle, and sheep and goats, as Surat al-An'am lays them out in eight in pairs (6:143). The verb is razaqahum, He provided them: the animal is a gift before it is an offering. As-Sa'di says the name is spoken in thanks for what He provided and made easy. Ma'arif al-Qur'an puts it bluntly: the main object of this slaughter is not the meat but the name of Allah recited over the animal, which is the essence of the worship, and the meat is a further favour. The phrase returns in 22:34, said there of every community given a rite.",
+            "bn": "ইবন কাসীর চতুষ্পদ জন্তুগুলোর নাম দেন: উট, গরু আর ছাগল-ভেড়া, সূরা আনআমে যেমন জোড়ায় জোড়ায় আটটি করে গোনা হয়েছে (৬:১৪৩)। ক্রিয়াপদটি রাযাকাহুম, তিনি তাদের রিযিক দিয়েছেন। অর্থাৎ পশুটি কুরবানী হওয়ার আগে একটি দান। সাদী বলেন, আল্লাহ যা দিয়েছেন আর সহজ করে দিয়েছেন, তার শোকর হিসেবেই নামটি নেওয়া হয়। মাআরিফুল কুরআন সোজাসুজি বলে: এই জবাইয়ের মূল উদ্দেশ্য গোশত নয়, বরং পশুর উপর উচ্চারিত আল্লাহর নাম। সেটাই ইবাদতের প্রাণ। গোশত তার উপর বাড়তি এক অনুগ্রহ। একই কথা আবার আসে ২২:৩৪ আয়াতে, সেখানে প্রত্যেক জাতির প্রসঙ্গে, যাদের ইবাদতের রীতি দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave to Eat One's Own",
+          "bn": "নিজের কুরবানী খাওয়ার অনুমতি"
+        },
+        "p": [
+          {
+            "en": "Fa-kulu minha: so eat of them. At-Tabari calls it a command of permission, not of obligation, and argues from agreement: all the authorities hold that a man who slaughters his offering there and does not eat from it has neglected no duty, so eating cannot be a duty. Mujahid, Ibrahim and 'Ata', in his reports, called it a rukhsa, a concession: eat if you wish, or do not. Mujahid compares it to 5:2, when you leave ihram, hunt, and 62:10, when the prayer is ended, disperse.",
+            "bn": "ফাকুলূ মিনহা: তাই তা থেকে খাও। তাবারী একে বলেন অনুমতির আদেশ, বাধ্যবাধকতার নয়। যুক্তি দেন সবার ঐকমত্য থেকে। সব আলিমই মানেন, যে সেখানে নিজের হাদী জবাই করে তা থেকে খেল না, সে কোনো ফরজ ছেড়ে দেয়নি। কাজেই খাওয়া ফরজ হতে পারে না। তাঁর বর্ণনায় মুজাহিদ, ইবরাহীম আর আতা একে বলেছেন রুখসাত, ছাড়: চাইলে খাও, না চাইলে খেয়ো না। মুজাহিদ এর তুলনা দেন ৫:২ আয়াতের সঙ্গে, ইহরাম খুললে শিকার করো, আর ৬২:১০ আয়াতের সঙ্গে, নামাজ শেষ হলে ছড়িয়ে পড়ো।"
+          },
+          {
+            "en": "Ibn Kathir calls the view that eating is obligatory strange, gharib, and says most hold it a concession or a recommendation. Al-Qurtubi gives recommendation to the majority, and says a stray group made both eating and feeding obligatory from the outward wording. Ibn Kathir has Malik, through Ibn Wahb, liking that a man eat from his sacrifice because Allah says eat. The same command comes again in 22:36.",
+            "bn": "খাওয়া ওয়াজিব, এই মতকে ইবন কাসীর বলেন গরীব, অদ্ভুত। তাঁর মতে অধিকাংশের কাছে এটি ছাড় অথবা মুস্তাহাব। কুরতুবী মুস্তাহাব হওয়ার মতটিকে জমহুরের মত বলেন, আর জানান, একটি বিচ্ছিন্ন দল শব্দের বাহ্যিক রূপ ধরে খাওয়া আর খাওয়ানো দুটোকেই ওয়াজিব বানিয়েছিল। ইবন কাসীর ইবন ওয়াহবের সূত্রে মালিকের কথা আনেন: নিজের কুরবানী থেকে খাওয়া তাঁর পছন্দ, কারণ আল্লাহ বলেছেন 'খাও'। একই আদেশ আবার এসেছে ২২:৩৬ আয়াতে।"
+          },
+          {
+            "en": "Why tell people to eat at all? Ibrahim an-Nakha'i, in Ibn Kathir, says the idolaters did not eat from their sacrifices, so the Muslims were given leave; al-Baghawi says the people of the Jahiliyya ate nothing of the meat of their offerings, and al-Qurtubi that Allah commanded His Prophet ﷺ to differ from them. The Prophet's own practice is reported by Jabir in his account of the Farewell Hajj, recorded by Muslim (1218): after the sacrifice he ordered a piece from each camel to be cooked in a pot, and he and 'Ali ate of the meat and drank of the broth.",
+            "bn": "খেতে বলারই বা দরকার কেন? ইবন কাসীরে ইবরাহীম নাখঈর কথা আছে: মুশরিকরা নিজেদের কুরবানী থেকে খেত না, তাই মুসলিমদের অনুমতি দেওয়া হলো। বাগাভী বলেন, জাহিলিয়াতের লোকেরা তাদের হাদীর গোশত থেকে কিছুই খেত না। কুরতুবী বলেন, আল্লাহ তাঁর নবী ﷺ-কে তাদের উল্টো করার আদেশ দিলেন। নবী ﷺ নিজে কী করেছিলেন, তা জাবির (রাঃ) বিদায় হজের বিবরণে জানান, যা মুসলিম বর্ণনা করেছেন (১২১৮)। কুরবানীর পর তিনি প্রতিটি উট থেকে এক টুকরো করে নিয়ে হাঁড়িতে রান্না করার আদেশ দেন। তারপর তিনি আর আলী (রাঃ) সেই গোশত খান, ঝোলও পান করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worn Down and Empty-Handed",
+          "bn": "দুর্দশায় জীর্ণ, হাত শূন্য"
+        },
+        "p": [
+          {
+            "en": "Wa-at'imu l-ba'isa l-faqir: and feed the miserable and poor. At-Tabari defines al-ba'is as a person afflicted by hunger, chronic illness and need, and al-faqir as a person who has nothing. In his report from Ibn 'Abbas the phrase means the chronically ill poor man. Al-Qurtubi reads al-faqir as a description of al-ba'is, a single person touched by bu's, hardship and severe poverty, and notes that the word is also used of someone struck by a calamity even when he is not poor.",
+            "bn": "ওয়া আতইমুল বাইসাল ফাকীর: আর দুর্দশাগ্রস্ত অভাবীকে খাওয়াও। তাবারীর সংজ্ঞায় বাইস সেই মানুষ, যাকে ক্ষুধা, দীর্ঘস্থায়ী রোগ আর অভাব কাবু করেছে। আর ফাকীর সে, যার কিছুই নেই। ইবন আব্বাস (রাঃ) থেকে তাঁর বর্ণনায় এর অর্থ দীর্ঘ রোগে পঙ্গু অভাবী মানুষ। কুরতুবী ফাকীর শব্দটিকে বাইসের বিশেষণ হিসেবে পড়েন, অর্থাৎ দুজন নয়, একই মানুষ। যাকে বু'স, মানে কষ্ট আর কঠিন দারিদ্র্য, ছুঁয়ে গেছে। তিনি এটাও জানান, কেউ গরীব না হলেও কোনো বিপদে পড়লে তাকেও বাইস বলা হয়।"
+          },
+          {
+            "en": "The early authorities draw the figure differently. 'Ikrima said al-ba'is is the person driven by need, with misery upon him, and al-faqir the person who holds back from asking. In at-Tabari, Mujahid's ba'is is the person who stretches out his hands to you; in Ibn Kathir's text Mujahid says he is the person who does not stretch out his hand, so the two books carry opposite wordings from him, and neither is preferred here. Qatada said the chronically ill, Muqatil ibn Hayyan the blind, and Ibn Zayd identified him with al-qani', a word that 22:36 takes up.",
+            "bn": "প্রথম যুগের আলিমরা মানুষটির ছবি আঁকেন ভিন্ন ভিন্নভাবে। ইকরিমা বলেন, বাইস হলো অভাবে নিরুপায় মানুষ, দুর্দশা যার উপর চেপে আছে। আর ফাকীর সে, যে চাওয়া থেকে নিজেকে সংযত রাখে। তাবারীর বর্ণনায় মুজাহিদের বাইস সে, যে আপনার দিকে হাত বাড়িয়ে দেয়। ইবন কাসীরের পাঠে মুজাহিদ বলেন উল্টো: যে হাত বাড়ায় না। দুই কিতাবে তাঁর কাছ থেকে দুটি বিপরীত শব্দ এসেছে, এখানে কোনোটিকে এগিয়ে রাখা হচ্ছে না। কাতাদা বলেছেন দীর্ঘস্থায়ী রোগী, মুকাতিল ইবন হাইয়ান বলেছেন অন্ধ। আর ইবন যায়দ তাকে কানি' বলেছেন, যে শব্দটি ২২:৩৬ আয়াতে আসে।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar keep to the core: a person whose poverty is severe. Whichever face is meant, the verse joins its two commands in a single breath. The pilgrims came from far roads to witness benefits for themselves, and the instruction that closes the verse sends part of that benefit straight to people who could not have come for it on their own.",
+            "bn": "সাদী আর মুয়াসসার মূল কথাতেই থাকেন: যার দারিদ্র্য কঠিন। যে চেহারাই উদ্দেশ্য হোক, আয়াত দুটি আদেশকে এক নিঃশ্বাসে জুড়ে দিয়েছে। হাজীরা দূরের পথ পাড়ি দিয়ে এসেছিলেন নিজেদের কল্যাণ দেখতে। আর আয়াতের শেষ নির্দেশটি সে কল্যাণের একটা অংশ সোজা পৌঁছে দেয় এমন মানুষের কাছে, যারা নিজের জোরে তার জন্য আসতে পারত না।"
+          }
+        ]
+      }
+    ]
+  },
   "22:30": {
     "sections": [
       {

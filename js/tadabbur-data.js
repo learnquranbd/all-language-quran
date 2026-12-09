@@ -48953,6 +48953,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "In the Fire no one walks away from the punishment. Here you still can walk away from what leads there, so turn back to Allah now, while the door is open.",
     "lessonBn": "জাহান্নামে শাস্তি থেকে কেউ সরে যেতে পারবে না। এখানে এখনো যা সেদিকে নিয়ে যায় তা থেকে সরে আসা যায়, তাই দরজা খোলা থাকতেই আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "22:28": {
+    "reflectionEn": "Ibrahim calls, and people come from every far road, on foot and on worn-out camels. This verse says why they come: to witness benefits for themselves. The Qur'an does not list them. Forgiveness, a rite completed, a trade made honestly, a name spoken over an animal on days Allah has marked: all of it is held open, and none of it is pressed on anyone. Then the gift turns outward. Eat from it, and feed whoever is worn down by hardship and has nothing. A journey that began with my own good ends at someone else's table. What am I travelling toward, in worship or in work? And when the benefit reaches me, how far does it go past my own plate?",
+    "reflectionBn": "ইবরাহীম (আঃ) ডাক দেন, আর মানুষ আসে দূরদূরান্তের পথ বেয়ে, কেউ পায়ে হেঁটে, কেউ পথক্লান্ত শীর্ণ উটের পিঠে। কেন আসে, এ আয়াত তা জানিয়ে দেয়: নিজেদের কল্যাণ নিজের চোখে দেখতে। কুরআন সে কল্যাণের তালিকা দেয়নি। মাগফিরাত, পূর্ণ করা ইবাদত, সৎভাবে করা ব্যবসা, আল্লাহর ঠিক করে দেওয়া দিনগুলোতে পশুর উপর তাঁর নাম নেওয়া, সবই খোলা রাখা আছে, কোনোটাই কারও ঘাড়ে চাপানো হয়নি। তারপর দানের মুখ ঘুরে যায় বাইরের দিকে। নিজেরা খাও, আর খাওয়াও তাকে, কষ্টে যে জীর্ণ, যার হাতে কিছুই নেই। নিজের কল্যাণের খোঁজে যে সফর শুরু হয়েছিল, তা শেষ হয় অন্যের দস্তরখানে। ইবাদতে হোক বা কাজে, আমি আসলে কিসের দিকে চলেছি? আর কল্যাণ যখন আমার হাতে আসে, তা আমার নিজের থালা ছাড়িয়ে কতদূর পৌঁছায়?",
+    "pointsEn": [
+      "When I go to an act of worship, do I go to witness its good, or only to get it finished?",
+      "Which days has Allah marked out that I let pass like any others, and what would I fill them with if I felt their weight?",
+      "Over what I was given this year, have I spoken His name, or spoken only of my own effort?",
+      "Who near me is worn down by hardship, and does any share of what I eat reach their plate?",
+      "Do I keep a clear line between what I take for myself and what I give, or does my own share swallow the rest?"
+    ],
+    "pointsBn": [
+      "কোনো ইবাদতে যখন যাই, তার কল্যাণ দেখতে যাই, নাকি কেবল কাজটা সেরে ফেলতে?",
+      "আল্লাহ যে দিনগুলোকে আলাদা করে চিহ্নিত করেছেন, সেগুলো কি আমি আর দশটা সাধারণ দিনের মতো পার করে দিই? ওগুলোর ওজন টের পেলে কী দিয়ে ভরাতাম?",
+      "এ বছর যা পেয়েছি, তার উপর কি আল্লাহর নাম নিয়েছি, নাকি শুধু নিজের খাটুনির কথাই বলেছি?",
+      "আমার আশেপাশে কে কষ্টে জীর্ণ হয়ে আছে? আমি যা খাই, তার কোনো ভাগ কি তার থালায় পৌঁছায়?",
+      "নিজের জন্য যা রাখি আর যা বিলিয়ে দিই, তার মাঝে কি স্পষ্ট সীমারেখা আছে, নাকি আমার নিজের ভাগই বাকি সব গিলে ফেলে?"
+    ],
+    "lessonEn": "Go to worship to witness its good, mention Allah's name over what He gives you, then let the benefit reach those worn down by need.",
+    "lessonBn": "ইবাদতে যান তার কল্যাণ দেখতে, আল্লাহ যা দিয়েছেন তার উপর তাঁর নাম নিন, তারপর সে কল্যাণ পৌঁছে দিন অভাবে জীর্ণ মানুষের কাছে।"
   }
 };
 
