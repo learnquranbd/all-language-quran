@@ -2111,6 +2111,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Hand Raised Toward Him",
+          "bn": "শিশুর দিকে তোলা হাত"
+        },
+        "p": [
+          {
+            "en": "Fa-asharat ilayh: so she pointed to him. Two words of Arabic carry the whole of Maryam's (AS) answer to the crowd. They had just spoken over her in 19:28, naming her lineage, her father and her mother, and the reply they receive is not a sentence but a gesture toward the infant she had carried to them in 19:27. Then comes their retort: kayfa nukallimu man kana fi l-mahdi sabiyya, how can we speak to one who is in the cradle a child? The verse ends there, on a question, and the answer belongs to 19:30.",
+            "bn": "ফাআশারাত ইলাইহি: তখন তিনি তার দিকে ইশারা করলেন। আরবিতে মাত্র দুটি শব্দ, অথচ জনতার সামনে মারইয়াম (আঃ)-এর পুরো জবাব এর ভেতরেই। ১৯:২৮ আয়াতে ওরা তাঁর বংশ, তাঁর বাবা আর মাকে টেনে এনে কথা শুনিয়েছিল। জবাবে ওরা কোনো বাক্য পেল না, পেল একটা ইশারা। ইশারাটা সেই শিশুর দিকে, যাকে কোলে করে তিনি ১৯:২৭ আয়াতে তাদের কাছে এনেছিলেন। এরপর ওদের পাল্টা কথা: কাইফা নুকাল্লিমু মান কানা ফিল মাহদি সাবিয়্যা, দোলনার শিশুর সঙ্গে আমরা কথা বলব কীভাবে? আয়াত এখানেই থামে, একটা প্রশ্নে। জবাবটা ১৯:৩০ আয়াতের।"
+          },
+          {
+            "en": "The commentators agree on what the gesture said. Qatada, in at-Tabari, puts it as: she told them to speak to him. Wahb ibn Munabbih, by a chain at-Tabari gives through Ibn Ishaq, and Ibn Jurayj both supply the same unspoken words: speak to him. Maymun ibn Mihran, quoted by Ibn Kathir, turns the gesture into exactly those words, kallimuhu. As-Sa'di and al-Baghawi gloss the pointing the same way, and the Muyassar adds the purpose: she pointed to her newborn 'Isa (AS) so that they would ask him and speak to him.",
+            "bn": "ইশারাটা কী বলছিল, এ নিয়ে তাফসীরকারদের মধ্যে কোনো দ্বিমত নেই। তাবারীর বর্ণনায় কাতাদা বলেন: তিনি তাদের বললেন ওর সঙ্গে কথা বলতে। তাবারী ইবন ইসহাকের মাধ্যমে একটি সনদে ওয়াহব ইবন মুনাব্বিহ থেকে, আর ইবন জুরাইজ থেকেও একই না-বলা কথাটি আনেন: ওর সঙ্গে কথা বলো। ইবন কাসীর মাইমূন ইবন মিহরানের যে উক্তি আনেন, তাতে ইশারাটা হুবহু এই কথা হয়ে যায়: কাল্লিমূহু। সা'দী আর বাগাভীও ইশারার একই ব্যাখ্যা দেন। মুয়াসসার উদ্দেশ্যটাও বলে দেয়: তিনি সদ্যজাত ঈসা (আঃ)-এর দিকে ইশারা করলেন, যাতে ওরা তাঁকেই জিজ্ঞেস করে, তাঁর সঙ্গেই কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did She Say Anything First?",
+          "bn": "আগে কি তিনি মুখ খুলেছিলেন?"
+        },
+        "p": [
+          {
+            "en": "Whether she spoke before she pointed is a real question, because 19:26 told her to say, if she saw anyone, that she had vowed a fast to the Most Merciful and would not speak to any human that day. At-Tabari opens his comment by saying that when her people spoke to her, she told them what 'Isa (AS) had commanded her to say, and then pointed to him, meaning: speak to him. He then cites as-Suddi: when they said that her father was not a man of evil, she told them what Allah had commanded her, and when after that they pressed her to talk, she pointed to 'Isa.",
+            "bn": "ইশারার আগে তিনি কিছু বলেছিলেন কি না, প্রশ্নটা অমূলক নয়। কারণ ১৯:২৬ আয়াতে তাঁকে বলা হয়েছিল, কোনো মানুষ দেখলে বলবে: আমি রহমানের জন্য রোজার মানত করেছি, আজ কোনো মানুষের সঙ্গে কথা বলব না। তাবারী তাঁর ব্যাখ্যা শুরুই করেন এভাবে: লোকেরা যখন ওসব কথা বলল, ঈসা (আঃ) তাঁকে যা বলতে বলেছিলেন তিনি তা-ই বললেন, তারপর তাঁর দিকে ইশারা করলেন, অর্থাৎ ওর সঙ্গে কথা বলো। এরপর তিনি সুদ্দীর বর্ণনা আনেন। ওরা যখন বলল তোমার বাবা খারাপ লোক ছিল না, তিনি আল্লাহর দেওয়া হুকুমটুকু তাদের জানালেন। এরপর ওরা তাঁকে কথা বলাতে চাপ দিলে তিনি ঈসার দিকে ইশারা করলেন।"
+          },
+          {
+            "en": "Al-Qurtubi reads the same verse the other way. Maryam (AS), he says, kept to what she had been commanded, which was to leave off speech. Nothing in this verse reports that she uttered the words 'I have vowed to the Most Merciful a fast'; it reports only that she pointed. For him that strengthens the view of those who said the command 'say' in 19:26 meant saying it by sign. Ibn Kathir's wording sits nearer to this side: on that day she was fasting and silent, so she referred the speaking to him and pointed them to address him.",
+            "bn": "কুরতুবী একই আয়াত পড়েন উল্টো দিক থেকে। তাঁর কথায়, মারইয়াম (আঃ) কথা না বলার যে হুকুম পেয়েছিলেন, তা-ই আঁকড়ে ছিলেন। আমি রহমানের জন্য রোজার মানত করেছি, এ কথা তিনি মুখে উচ্চারণ করেছিলেন বলে এ আয়াতে কিছু নেই। আয়াত শুধু জানায়, তিনি ইশারা করলেন। কুরতুবীর মতে এতে তাঁদের মত জোরালো হয়, যাঁরা বলেন ১৯:২৬ আয়াতের 'বলবে' মানে ইশারায় বলা। ইবন কাসীরের ভাষ্য এই দিকেরই কাছাকাছি। সেদিন তিনি রোজা রেখেছিলেন, নীরব ছিলেন, তাই কথা বলার দায় শিশুর দিকে ঠেলে দিলেন আর তাকে সম্বোধন করতে ইশারা করলেন।"
+          },
+          {
+            "en": "As-Sa'di ties the gesture straight to the instruction of 19:26: she pointed because she had been told that, when people addressed her, she was to say she had vowed a fast to the Most Merciful and would speak to no human that day. He does not say whether that sentence was spoken aloud or signed. So the sources leave two pictures side by side: a brief declaration and then a gesture, as as-Suddi and at-Tabari have it, or a gesture alone, as al-Qurtubi argues. On either picture, what she offered the crowd was the vow and the child, not an argument of her own.",
+            "bn": "সা'দী ইশারাটাকে সরাসরি ১৯:২৬ আয়াতের নির্দেশের সঙ্গে জুড়ে দেন। তাঁকে বলা হয়েছিল, লোকে কথা বললে জানাবে যে তিনি রহমানের জন্য রোজার মানত করেছেন, আজ কোনো মানুষের সঙ্গে কথা বলবেন না। সে কারণেই তিনি ইশারা করলেন। বাক্যটা মুখে বলা হয়েছিল নাকি ইশারায়, সা'দী তা বলেন না। ফলে সূত্রগুলো দুটি ছবি পাশাপাশি রেখে দেয়। সুদ্দী ও তাবারীর মতে আগে ছোট্ট একটি ঘোষণা, তারপর ইশারা। কুরতুবীর মতে শুধুই ইশারা। যে ছবিই ধরুন, জনতার সামনে তিনি রেখেছিলেন মানত আর শিশুটিকে, নিজের পক্ষে কোনো যুক্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof That Was Not Hers",
+          "bn": "যে প্রমাণ তাঁর নিজের নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi relays from Ibn Mas'ud why she pointed at all: since she had no proof of her own, she pointed to him so that his speech would be her proof. The remark is short, and it explains the scene. A young woman holding a newborn, with no husband, had nothing she could say that would clear her before that crowd. Read in that light, the gesture is not evasion. She hands the case to the one witness whose word could never be taken as her own pleading, and that witness is the child who cannot yet speak.",
+            "bn": "বাগাভী ইবন মাসঊদ (রাঃ) থেকে বর্ণনা করেন, তিনি আদৌ কেন ইশারা করলেন। নিজের পক্ষে কোনো প্রমাণ তাঁর ছিল না, তাই তিনি শিশুর দিকে ইশারা করলেন, যাতে তার কথাই তাঁর প্রমাণ হয়। কথাটা ছোট, কিন্তু পুরো দৃশ্যটা এতে খুলে যায়। কোলে সদ্যজাত শিশু, স্বামী নেই, এমন এক তরুণী ওই জনতার সামনে নিজেকে নির্দোষ প্রমাণ করতে কী-ই বা বলতে পারতেন? এভাবে দেখলে ইশারাটা পাশ কাটানো নয়। মামলাটা তিনি তুলে দিলেন এমন একজন সাক্ষীর হাতে, যার কথাকে কেউ তাঁর আত্মপক্ষের ওকালতি বলতে পারবে না। আর সেই সাক্ষী এমন এক শিশু, যে এখনো কথাই বলতে শেখেনি।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement, introducing 19:27 to 19:33 as one passage, frames her silence the same way. She was commanded to fast that day and speak to no human, because her affair would be taken care of and her proof would be established; she accepted Allah's command and readily received His decree. Her silence, then, was not a retreat. It was the form obedience took that day. She carried the child back to her own people herself, as 19:27 says, and then stood among them while they spoke, leaving the answer where she had been told it lay.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১৯:২৭ থেকে ১৯:৩৩ পর্যন্ত আয়াতগুলোকে এক অংশ হিসেবে শুরু করার সময় তাঁর নীরবতাকে একই চোখে দেখে। সেদিন তাঁকে রোজা রাখতে আর কোনো মানুষের সঙ্গে কথা না বলতে হুকুম দেওয়া হয়েছিল, কারণ তাঁর বিষয়টি সামলে নেওয়া হবে, তাঁর প্রমাণ প্রতিষ্ঠিত হবে। তিনি আল্লাহর হুকুম মেনে নিলেন, তাঁর ফয়সালা সহজে গ্রহণ করলেন। তাহলে এই নীরবতা পিছু হটা ছিল না। সেদিন আনুগত্যের চেহারাটাই ছিল এমন। ১৯:২৭ আয়াত বলছে, শিশুকে তিনি নিজেই কোলে করে নিজের লোকদের কাছে নিয়ে এলেন। তারপর ওরা যখন কথা শোনাচ্ছিল, তিনি তাদের মাঝে দাঁড়িয়ে রইলেন। জবাবের ভার রেখে দিলেন সেখানেই, যেখানে রাখতে তাঁকে বলা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard as Scorn, or Wonder",
+          "bn": "ঠাট্টা ভাবল, নাকি বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "How did the crowd take the gesture? Ibn Kathir describes them as scoffing at her, thinking she was belittling them and toying with them. Maymun ibn Mihran, whom he quotes, gives their words: on top of the calamity she has brought us, she orders us to speak to one who is a child in the cradle! The Muyassar has them say it in rebuke of her. Al-Baghawi, under the words 'in the story', has the people grow angry and say: with what you have done, you also mock us? All of this is the crowd's voice, reported as theirs.",
+            "bn": "ইশারাটা জনতা কীভাবে নিল? ইবন কাসীর বলেন, ওরা তাঁকে বিদ্রূপ করল। ওদের ধারণা ছিল, তিনি ওদের হেয় করছেন, ওদের নিয়ে খেলছেন। তিনি মাইমূন ইবন মিহরানের যে উক্তি আনেন, তাতে ওদের কথাটা এমন: যে বিপদ সে ঘটিয়ে এনেছে তার ওপর আবার হুকুম করছে দোলনার একটি শিশুর সঙ্গে কথা বলতে! মুয়াসসারের ভাষ্যে ওরা কথাটা বলেছিল তাঁকে তিরস্কার করে। বাগাভী 'কাহিনিতে আছে' বলে আনেন, লোকেরা রেগে গেল আর বলল: যা করার তা তো করেছ, এখন আবার আমাদের নিয়ে ঠাট্টা করছ? এ সবই জনতার কণ্ঠ, তাদের কথা হিসেবেই বর্ণিত।"
+          },
+          {
+            "en": "As-Suddi, in Ibn Kathir, and al-Qurtubi, under 'it is narrated', go one step further: they report that the people called her making light of them harder to bear than the very charge they had already laid on her. That sentence belongs to the accusers and stands on an accusation the following verses overturn. It shows how sure of themselves they were, and nothing more. A reader who repeats it should repeat it only as what a mistaken crowd said, never as a description of Maryam (AS), whom the Qur'an clears in the child's own words.",
+            "bn": "ইবন কাসীরে সুদ্দীর বর্ণনা আর কুরতুবীতে 'বর্ণিত আছে' বলে আনা কথাটি আরও একটা ধাপ এগোয়। তাতে আছে, লোকেরা বলেছিল, তিনি যে ওদের তুচ্ছ করছেন, এটা ওদের কাছে আগেই চাপানো অভিযোগের চেয়েও বেশি অসহ্য। এ বাক্য অভিযোগকারীদের নিজেদের। আর এর ভিত্তি এমন এক অভিযোগ, যা পরের আয়াতগুলোই খণ্ডন করে দেয়। এতে কেবল বোঝা যায় ওরা নিজেদের ধারণায় কতটা নিশ্চিত ছিল, এর বেশি কিছু নয়। কেউ কথাটা উল্লেখ করলে ভুল এক জনতার কথা হিসেবেই করবেন। মারইয়াম (আঃ)-এর বর্ণনা হিসেবে কখনো নয়, কারণ কুরআন শিশুর নিজের মুখের কথায় তাঁকে নির্দোষ ঘোষণা করেছে।"
+          },
+          {
+            "en": "As-Sa'di hears something else in the same question. For him they were astonished, because no custom had ever run that way and nothing of the kind had come from anyone at that age. Al-Qurtubi says they put the question to her by way of taqrir, a question that presses the hearer to concede what seems plain. The words can carry both: scorn at what they took for a jest at their expense, and amazement at a thing outside all experience. The commentators hold both readings, and the verse itself does not settle which was uppermost in them.",
+            "bn": "সা'দী একই প্রশ্নে অন্য সুর শোনেন। তাঁর মতে ওরা অবাক হয়েছিল, কারণ এমন কিছুর কোনো রেওয়াজ কখনো ছিল না, আর ওই বয়সে কারও কাছ থেকে এমন কিছু কখনো ঘটেনি। কুরতুবী বলেন, ওরা প্রশ্নটা করেছিল তাকরীরের ঢঙে। তাকরীর এমন প্রশ্ন, যা শ্রোতাকে স্পষ্ট মনে হওয়া জিনিসটা মেনে নিতে বাধ্য করে। শব্দগুলো দুটো অর্থই বইতে পারে। একদিকে বিদ্রূপ, কারণ ওরা ভেবেছিল ওদের নিয়ে তামাশা হচ্ছে। অন্যদিকে বিস্ময়, কারণ ব্যাপারটা সব অভিজ্ঞতার বাইরে। তাফসীরকারেরা দুটো পাঠই রেখেছেন, আর ওদের মনে কোনটা বেশি ছিল, আয়াত নিজে তা ঠিক করে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone Was Once a Babe",
+          "bn": "দোলনায় তো সবাই ছিল"
+        },
+        "p": [
+          {
+            "en": "Man kana fi l-mahdi sabiyya reads 'one who was in the cradle a child', yet everyone once was, so al-Qurtubi says kana cannot be the past; it means 'is now', and al-Baghawi glosses it as 'is'. At-Tabari makes it complete kana, 'is found', comparing 17:93 and Zuhayr's verse. Abu 'Ubayda, in al-Qurtubi and al-Baghawi, calls it redundant. A view in al-Qurtubi takes it as kana of occurrence, as in 2:280. Ibn al-Anbari, in al-Qurtubi, rejects both, since kana governs sabiyya, and reads man as conditional: whoever is a child in the cradle, how shall we speak to him? He compares 25:10, and the passage calls this the sound view.",
+            "bn": "মান কানা ফিল মাহদি সাবিয়্যা, শব্দে শব্দে অর্থ: এমন একজন, যে দোলনায় শিশু ছিল। অথচ দোলনায় তো সবাই একদিন ছিল। তাই কুরতুবী বলেন, এখানে কানা অতীত বোঝায় না, বোঝায় 'এখন আছে'। বাগাভীও এর অর্থ করেন 'আছে'। তাবারী একে পূর্ণ কানা ধরেন, অর্থাৎ 'বিদ্যমান হয়েছে', আর তুলনা টানেন ১৭:৯৩ আয়াত ও যুহাইরের এক পঙক্তির সঙ্গে। কুরতুবী ও বাগাভী আবু উবাইদার মত আনেন: কানা এখানে বাড়তি। কুরতুবীতে আরেক মত, এটি ঘটে যাওয়া অর্থের কানা, যেমন ২:২৮০ আয়াতে। কুরতুবীতেই ইবনুল আনবারী দুটোই নাকচ করেন, কারণ কানা এখানে সাবিয়্যাকে নসব দিয়েছে। তাঁর মতে মান শর্তবাচক: যে দোলনার শিশু, তার সঙ্গে কথা বলব কীভাবে? তিনি ২৫:১০ আয়াতের তুলনা দেন, আর কুরতুবীর এ অংশে এ মতকেই সঠিক বলা হয়েছে।"
+          },
+          {
+            "en": "The word al-mahd is itself read in more than one way. Qatada, in at-Tabari, says the mahd here is the lap, and al-Baghawi gives that first: he is in the mahd, meaning her lap. Al-Baghawi then adds, as a lesser view, that it is the cradle itself, and al-Qurtubi reports that it was a bed made like a cradle. Al-Qurtubi also records a third sense: one whose way, being so small, is still to be laid to sleep in a cradle. Ibn Kathir keeps to the plain picture, one present in his cradle in infancy, and the Muyassar adds that he was still a nursing baby.",
+            "bn": "আল-মাহদ শব্দটিরও একাধিক ব্যাখ্যা আছে। তাবারীর বর্ণনায় কাতাদা বলেন, এখানে মাহদ মানে কোল। বাগাভীও প্রথমে এ অর্থই দেন: সে মাহদে আছে, মানে মায়ের কোলে। তারপর দুর্বলতর মত হিসেবে যোগ করেন, এটি আসল দোলনাই। কুরতুবী বর্ণনা করেন, সেটি ছিল দোলনার মতো করে বানানো একটি খাট। কুরতুবী তৃতীয় এক অর্থও রাখেন: এত ছোট যে যার এখনো দোলনায় ঘুমানোরই বয়স। ইবন কাসীর সাদামাটা ছবিটাই রাখেন: শৈশবের অবস্থায় নিজের দোলনায় থাকা এক শিশু। মুয়াসসার যোগ করে, সে তখনো দুধের শিশু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Infant Answered",
+          "bn": "শিশুর জবাবের আগমুহূর্ত"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a sound hadith to it. What they carry instead are brief reports about the moment between the crowd's question and the child's reply. Al-Baghawi relays one from as-Suddi, and another under 'it is said', describing the infant leaving off nursing and turning toward the people; Ibn Kathir's English abridgement gives a similar report from Nawf al-Bikali under 19:30. None of these is attributed to the Prophet ﷺ, and they are mentioned here only to mark where this verse hands over to the next.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তার বদলে আছে জনতার প্রশ্ন আর শিশুর জবাবের মাঝের মুহূর্তটি নিয়ে ছোট ছোট কিছু বর্ণনা। বাগাভী একটি আনেন সুদ্দী থেকে, আরেকটি 'বলা হয়' বলে। দুটোতেই আছে, শিশু দুধ খাওয়া ছেড়ে লোকদের দিকে ফিরল। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১৯:৩০ আয়াতের আলোচনায় নাওফ আল-বিকালী থেকে প্রায় একই রকম বর্ণনা দেয়। এগুলোর কোনোটিই নবী ﷺ-এর কথা হিসেবে বর্ণিত নয়। এখানে এগুলোর উল্লেখ শুধু এটুকু দেখাতে, কোথায় এ আয়াত পরের আয়াতের হাতে কথাটা তুলে দেয়।"
+          },
+          {
+            "en": "The crowd's question was meant to close the matter: an infant cannot be spoken to, so an infant cannot answer. The next verse opens with qala, he said, and its first words are 'I am the servant of Allah'. What that answer means is for 19:30 to explain. What this verse does is set it up. The crowd names the one thing that cannot happen, and Allah lets exactly that thing happen in front of them. Their own question becomes the measure of the sign they are about to witness.",
+            "bn": "জনতার প্রশ্নটা ছিল ব্যাপারটা চুকিয়ে দেওয়ার জন্য। দুধের শিশুর সঙ্গে কথা বলা যায় না, কাজেই সে জবাবও দিতে পারে না। পরের আয়াত শুরু হয় কালা দিয়ে, সে বলল। আর তার প্রথম কথা: আমি আল্লাহর বান্দা। সে জবাবের অর্থ খুলে বলার দায়িত্ব ১৯:৩০ আয়াতের। এ আয়াতের কাজ মঞ্চটা তৈরি করা। জনতা ঠিক সেই একটা জিনিসের নাম নেয়, যা কিছুতেই ঘটতে পারে না। আর আল্লাহ তাদের চোখের সামনে ঠিক সেটাই ঘটিয়ে দেন। ওদের নিজেদের প্রশ্নই হয়ে দাঁড়ায় সেই নিদর্শনের মাপকাঠি, যা ওরা একটু পরেই দেখতে যাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Charge the Child Undoes",
+          "bn": "যে অপবাদ শিশুর মুখে খণ্ডিত"
+        },
+        "p": [
+          {
+            "en": "One thing must be kept straight in reading this scene. The suspicion in the crowd's voice is theirs, not the Qur'an's. Ibn Kathir says plainly that when they spoke, they were hinting at a charge of indecency against her and hurling a fabrication at her; the English abridgement renders it 'slandering her and falsely accusing her'. The reader already knows from 19:19 to 19:21 how the child came to be, and the infant's speech from 19:30 to 19:33 answers the crowd. Her innocence is not an open question that this verse leaves for anyone to weigh.",
+            "bn": "এ দৃশ্য পড়তে গিয়ে একটা বিষয় পরিষ্কার রাখা জরুরি। জনতার কণ্ঠে যে সন্দেহ, তা ওদের, কুরআনের নয়। ইবন কাসীর স্পষ্ট বলেন, ওরা কথা বলছিল তাঁর বিরুদ্ধে অশ্লীলতার অপবাদের ইঙ্গিত দিয়ে, তাঁর ওপর মিথ্যা চাপিয়ে দিয়ে। ইংরেজি সংক্ষিপ্ত সংস্করণে আছে, ওরা তাঁর নামে অপবাদ দিচ্ছিল, মিথ্যা অভিযোগ করছিল। শিশুটি কীভাবে এল, পাঠক তা আগেই ১৯:১৯ থেকে ১৯:২১ আয়াতে জেনে গেছেন। আর ১৯:৩০ থেকে ১৯:৩৩ আয়াতে শিশুর কথাই জনতাকে জবাব দেয়। তাঁর নির্দোষিতা এমন কোনো খোলা প্রশ্ন নয়, যা এ আয়াত কারও বিচারের জন্য রেখে দিয়েছে।"
+          },
+          {
+            "en": "This verse describes what one crowd said to one woman on one day, as the text describes it, and nothing beyond that. It licenses nothing against any person or community living today, nor against the descendants of those who spoke, nor against anyone who tells the story differently. And it gives no one leave to repeat a charge against a woman's honour, in jest or in earnest, on the strength of appearances. The crowd judged by what it could see, and what it saw misled it.",
+            "bn": "এ আয়াত বর্ণনা করে একটি দিনে একজন নারীকে একদল লোক যা বলেছিল, পাঠ যেভাবে বলে ঠিক সেভাবে। এর বাইরে কিছু নয়। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যারা কথাগুলো বলেছিল তাদের বংশধরদের বিরুদ্ধেও নয়, কাহিনিটা অন্যভাবে যারা বলে তাদের বিরুদ্ধেও নয়। আর বাইরের চেহারা দেখে কোনো নারীর ইজ্জত নিয়ে অভিযোগ তোলার অনুমতিও এ আয়াত কাউকে দেয় না, ঠাট্টা করে হোক বা গুরুত্ব দিয়ে। জনতা বিচার করেছিল চোখে যা দেখেছিল তা দিয়ে, আর সেই দেখাই তাদের ভুল পথে নিয়ে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Answer to Him",
+          "bn": "জবাবের ভার তাঁর হাতে"
+        },
+        "p": [
+          {
+            "en": "The verse leaves the reader with two postures to weigh. One is the crowd's: certain of what they saw, offended by what they did not understand, and quick to call the unheard-of impossible. As-Sa'di's account of their wonder, that nothing like it had ever happened, is exactly the kind of reasoning the next verse breaks. What has never been seen is not for that reason beyond Allah, and a gesture one cannot read is not for that reason an insult. Both lessons sit inside their single question.",
+            "bn": "আয়াতটি পাঠকের সামনে দুটি অবস্থান রেখে যায়। একটা জনতার: চোখে যা দেখেছে তাতে পুরো নিশ্চিত, যা বোঝেনি তাতে আহত, আর যা কখনো শোনেনি তাকে অসম্ভব বলতে তৎপর। সা'দী ওদের বিস্ময়ের যে কারণ বলেন, এমন কিছু আগে কখনো ঘটেনি, ঠিক এ ধরনের যুক্তিই পরের আয়াত ভেঙে দেয়। যা কখনো দেখা যায়নি, তা সে কারণে আল্লাহর ক্ষমতার বাইরে নয়। আর যে ইশারা বোঝা যায় না, সে কারণে তা অপমানও নয়। ওদের এক প্রশ্নের ভেতরেই দুটি শিক্ষা লুকিয়ে আছে।"
+          },
+          {
+            "en": "The other posture is Maryam's (AS). She had been told what to do, and she did it, though it looked like folly to everyone watching. Her silence was neither weakness nor stubbornness; it was obedience held under pressure, with the defence left to Him who had commanded the silence. Few people will face a trial like hers. Many will face a smaller version of it: a moment when the right thing is to stop explaining, keep to what Allah asked, and wait for Him to answer in His own way and time.",
+            "bn": "অন্য অবস্থানটি মারইয়াম (আঃ)-এর। তাঁকে বলা হয়েছিল কী করতে হবে, আর তিনি তা-ই করেছিলেন, যদিও চারপাশের সবার চোখে তা বোকামি মনে হচ্ছিল। তাঁর নীরবতা দুর্বলতা ছিল না, জেদও ছিল না। চাপের মুখে ধরে রাখা আনুগত্য ছিল সেটা। আত্মপক্ষের ভার তিনি ছেড়ে দিয়েছিলেন তাঁর হাতে, যিনি নীরব থাকার হুকুম দিয়েছিলেন। তাঁর মতো পরীক্ষার মুখে খুব কম মানুষই পড়বে। কিন্তু ছোট আকারে অনেকেই পড়বে। এমন মুহূর্ত আসবে, যখন সঠিক কাজ হলো ব্যাখ্যা থামিয়ে দেওয়া, আল্লাহ যা চেয়েছেন তা আঁকড়ে থাকা, আর তাঁর নিজের পথে, নিজের সময়ে তাঁর জবাবের অপেক্ষা করা।"
+          }
+        ]
+      }
+    ]
+  },
   "19:31": {
     "sections": [
       {

@@ -47833,6 +47833,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take your fears about what comes after you to Allah, name your limits plainly, and ask Him for people who will carry the good forward.",
     "lessonBn": "আপনার পরে কী হবে, সেই ভয় আল্লাহর কাছে নিয়ে যান। নিজের সীমাবদ্ধতা খোলাখুলি বলুন, আর তাঁর কাছে এমন মানুষ চান যারা কল্যাণকে সামনে বয়ে নেবে।"
+  },
+  "19:29": {
+    "reflectionEn": "Her people stand over her with a charge in their mouths, and she says nothing. She lifts a hand toward the baby in her arms: speak to him. To them it looks like an insult. How can we talk to an infant in the cradle? She had no argument to offer and did not try to build one. She had been told to keep silent and leave the answer to her Lord, and she kept to it while they mocked. The very next verse shows that the answer was already in her arms. When I am wrongly accused, do I reach for every word I have, or can I do what is right, hold my tongue where I should, and let Allah clear me in His own way?",
+    "reflectionBn": "তার লোকজন তাকে ঘিরে দাঁড়িয়ে, মুখে অপবাদ। তিনি কিছুই বলেন না। কোলের শিশুটির দিকে হাত তুলে ইশারা করেন: ওকে জিজ্ঞেস করো। ওদের চোখে এটা অপমান। দোলনার শিশুর সঙ্গে আবার কথা বলা যায় নাকি? নিজের পক্ষে দেওয়ার মতো কোনো যুক্তি তাঁর ছিল না, আর তিনি যুক্তি খাড়া করার চেষ্টাও করেননি। তাঁকে বলা হয়েছিল চুপ থাকতে আর জবাবের ভার রবের ওপর ছেড়ে দিতে। ওরা ঠাট্টা করল, তিনি সেই হুকুমেই অটল রইলেন। ঠিক পরের আয়াতেই দেখা যায়, জবাব তো তাঁর কোলেই ছিল। আমার নামে মিথ্যা দোষ চাপলে আমি কি হাতের কাছে যত কথা আছে সব ছুড়ে দিই? নাকি যা ঠিক তা-ই করি, যেখানে চুপ থাকা দরকার সেখানে চুপ থাকি, আর আমাকে নির্দোষ প্রমাণের ভার আল্লাহর হাতে ছেড়ে দিই?",
+    "pointsEn": [
+      "When someone misjudges me, how much of my reply is about the truth and how much is about winning?",
+      "Is there a matter I am still trying to settle with words that I should be handing to Allah with patience?",
+      "Have I read someone's silence or gesture as contempt, when they may have been keeping a promise I knew nothing about?",
+      "What do I call impossible today only because I have never seen it happen?",
+      "When I hear a charge against someone's honour, do I pass it on, or hold back until the truth is clear?"
+    ],
+    "pointsBn": [
+      "কেউ আমাকে ভুল বুঝলে আমার জবাবের কতটুকু সত্যের জন্য, আর কতটুকু শুধু জেতার জন্য?",
+      "এমন কোনো বিষয় কি আছে, যা আমি এখনো কথা দিয়ে মেটাতে চাইছি, অথচ সবর করে আল্লাহর হাতে ছেড়ে দেওয়া উচিত?",
+      "কারও নীরবতা বা ইশারাকে কি আমি অবজ্ঞা ভেবে নিয়েছি, অথচ হয়তো সে এমন কোনো ওয়াদা রাখছিল যার খবর আমি জানতাম না?",
+      "শুধু কখনো ঘটতে দেখিনি বলেই আজ আমি কোন জিনিসকে অসম্ভব বলে রায় দিই?",
+      "কারও ইজ্জত নিয়ে অভিযোগ কানে এলে আমি কি তা আরেকজনের কানে তুলে দিই, নাকি সত্য পরিষ্কার না হওয়া পর্যন্ত মুখ বন্ধ রাখি?"
+    ],
+    "lessonEn": "When you are wronged and have no proof of your own, keep to what Allah asked of you and leave your defence to Him; His answer may come from where no one expects.",
+    "lessonBn": "অন্যায়ভাবে অভিযুক্ত হলে আর নিজের পক্ষে প্রমাণ না থাকলে আল্লাহ যা বলেছেন তা-ই আঁকড়ে থাকুন, আত্মপক্ষের ভার তাঁর ওপর ছেড়ে দিন। তাঁর জবাব আসতে পারে এমন জায়গা থেকে, যা কেউ ভাবেনি।"
   }
 };
 
