@@ -50451,6 +50451,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you settle a matter that touches others, ask them in earnest, and make asking a habit of ordinary days so that it is trusted when a hard day comes.",
     "lessonBn": "অন্যদের জীবন ছুঁয়ে যায় এমন কোনো বিষয় চূড়ান্ত করার আগে তাদের আন্তরিকভাবে জিজ্ঞেস করুন। আর সাধারণ দিনেই পরামর্শ চাওয়াকে অভ্যাস বানিয়ে নিন, যাতে কঠিন দিনে আপনার জিজ্ঞাসায় মানুষ ভরসা পায়।"
+  },
+  "27:21": {
+    "reflectionEn": "The roll call comes up one short. The hoopoe is missing, and Sulayman (AS) speaks with the full weight of a king: I will surely punish him severely, or slaughter him. Then a third clause arrives and turns the whole sentence: or he will bring me a clear authority. What began as a threat ends as a hearing. The missing bird stands condemned only if it has no reason, and the door for its excuse is built into the very words of the warning. As it turns out, it had a reason worth hearing. So I look at my own quick verdicts. When someone is not where they should be, do I leave room in my sentence for what I do not yet know?",
+    "reflectionBn": "হাজিরা নিতে গিয়ে দেখা গেল, একজন নেই। হুদহুদ অনুপস্থিত। সুলাইমান (আঃ) কথা বললেন রাজার পুরো ওজন নিয়ে: আমি অবশ্যই তাকে কঠিন শাস্তি দেব, অথবা তাকে জবাই করব। তারপর এল তৃতীয় কথাটি, আর গোটা বাক্যের মোড় ঘুরে গেল: অথবা সে আমার কাছে স্পষ্ট প্রমাণ নিয়ে আসবে। যা শুরু হয়েছিল হুমকি দিয়ে, তা শেষ হলো শুনানিতে। পাখিটি দোষী হবে কেবল তখনই, যদি তার কোনো কারণ না থাকে। তার ওজর পেশ করার দরজা সতর্কবাণীর ভেতরেই খোলা রাখা হয়েছে। শেষে দেখা গেল, তার কাছে শোনার মতো কারণই ছিল। তাই নিজের তাড়াহুড়োর রায়গুলোর দিকে তাকাই। কেউ যেখানে থাকার কথা সেখানে না থাকলে, যা এখনো জানি না, তার জন্য কি আমার রায়ে কোনো জায়গা রাখি?",
+    "pointsEn": [
+      "When someone is not where they should be, how quickly do I decide for myself what their absence means?",
+      "Do my warnings to those in my care include a real way for them to explain, or only consequences?",
+      "Whose explanation have I refused to hear because I had already settled on the penalty?",
+      "When I am the one who is missing or late, do I return with a clear account, or hope no one asks?",
+      "Is my firmness with those under me measured by the size of their fault, or by the size of my irritation?"
+    ],
+    "pointsBn": [
+      "কেউ যেখানে থাকার কথা সেখানে না থাকলে, তার না থাকার মানে আমি কত তাড়াতাড়ি নিজেই ঠিক করে ফেলি?",
+      "আমার দায়িত্বে যারা আছে, তাদের প্রতি আমার সতর্কবাণীতে কি নিজের কথা বলার সত্যিকারের সুযোগ থাকে, নাকি থাকে শুধু পরিণতির ভয়?",
+      "শাস্তি আগেই ঠিক করে ফেলেছিলাম বলে কার ব্যাখ্যা আমি শুনতেই চাইনি?",
+      "যখন আমি নিজেই অনুপস্থিত বা দেরি করে ফেলি, তখন কি স্পষ্ট হিসাব নিয়ে ফিরি, নাকি আশা করি কেউ জিজ্ঞেস করবে না?",
+      "অধীনদের প্রতি আমার কঠোরতা কি তাদের দোষের মাপে মাপা, নাকি আমার বিরক্তির মাপে?"
+    ],
+    "lessonEn": "Be firm about duty, but before you punish an absence, leave room for an excuse and hear it, and let the size of the fault, not your anger, set the penalty.",
+    "lessonBn": "দায়িত্বের ব্যাপারে দৃঢ় থাকুন, কিন্তু কারও অনুপস্থিতির শাস্তি দেওয়ার আগে তার ওজরের জন্য জায়গা রাখুন, ওজর শুনুন, আর শাস্তির মাপ ঠিক করুক দোষের পরিমাণ, আপনার রাগ নয়।"
   }
 };
 

@@ -1303,6 +1303,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Gap in the Ranks",
+          "bn": "সারিতে এক শূন্যস্থান"
+        },
+        "p": [
+          {
+            "en": "The scene opens in 27:20. Sulayman (AS) inspects the birds that served him and asks: why do I not see the hoopoe, or is he among the absent? Al-Muyassar explains that he had a particular, well-known hoopoe and did not find it, and when it became clear that the bird was away, he said the words of this verse. As-Sa'di says that he then grew angry with it and threatened it. Al-Baghawi puts it briefly: then he threatened it for its absence.",
+            "bn": "দৃশ্যের শুরু ২৭:২০ আয়াতে। সুলাইমান (আঃ) তাঁর অধীন পাখিদের খোঁজখবর নিলেন, তারপর বললেন: কী ব্যাপার, হুদহুদকে দেখছি না যে? নাকি সে অনুপস্থিতদের দলে? মুয়াসসার ব্যাখ্যা করে, তাঁর কাছে ছিল বিশেষ একটি হুদহুদ, যাকে সবাই চিনত। সেটিকে তিনি খুঁজে পেলেন না। যখন পরিষ্কার হলো যে পাখিটি সত্যিই নেই, তখন তিনি এ আয়াতের কথাগুলো বললেন। সা'দী বলেন, এরপর তিনি তার উপর রাগান্বিত হলেন এবং তাকে হুমকি দিলেন। বাগাভী এক কথায় সারেন: তারপর অনুপস্থিতির জন্য তিনি তাকে শাস্তির ভয় দেখালেন।"
+          },
+          {
+            "en": "In Arabic the verse is nine words, built on three verbs sealed with the heavy nun of emphasis: la-u'adhdhibannahu 'adhaban shadidan, I will surely punish him with a severe punishment; aw la-adhbahannahu, or I will surely slaughter him; aw la-ya'tiyanni bi-sultanin mubin, or he will surely bring me a clear authority. At-Tabari reads the opening as an oath: once Sulayman was told the hoopoe had not come and was absent, he swore. The third clause, as the commentators show, is of another kind.",
+            "bn": "আরবিতে আয়াতটি নয়টি শব্দের। ভর তিনটি ক্রিয়ার উপর, আর প্রতিটির শেষে জোর দেওয়ার ভারী নূন: লা-উআযযিবান্নাহু আযাবান শাদীদা, আমি অবশ্যই তাকে কঠিন শাস্তি দেব; আও লা-আযবাহান্নাহু, অথবা অবশ্যই তাকে জবাই করব; আও লা-ইয়া'তিয়ান্নী বিসুলতানিম মুবীন, অথবা সে অবশ্যই আমার কাছে স্পষ্ট প্রমাণ নিয়ে আসবে। তাবারী শুরুর অংশকে কসম হিসেবে পড়েন। সুলাইমানকে যখন জানানো হলো যে হুদহুদ হাজির হয়নি, সে অনুপস্থিত, তখন তিনি কসম করলেন। তবে তাফসীরকারেরা দেখান, তৃতীয় অংশটির ধরন আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Feathers, Sun and Ants",
+          "bn": "পালক, রোদ আর পিঁপড়া"
+        },
+        "p": [
+          {
+            "en": "What was the severe punishment? At-Tabari says that, as was reported of him, Sulayman's way of punishing a bird was to pluck its feathers, and that the people of interpretation said the same. He gives it from Ibn Abbas through Sa'id ibn Jubayr, and from Qatada and ad-Dahhak. Mujahid, in Ibn Abi Najih's report, says all of its feathers; in Ibn Jurayj's report from him, all the hoopoe's feathers, so that it could not doze for a moment. Yazid ibn Ruman speaks of plucking the wing, or in al-Qurtubi's wording, both wings.",
+            "bn": "কঠিন শাস্তিটা কী ছিল? তাবারী বলেন, তাঁর সম্পর্কে যা বর্ণিত আছে, সে অনুযায়ী কোনো পাখিকে শাস্তি দিতে হলে সুলাইমান তার পালক ছিঁড়ে ফেলতেন। তাফসীরবিদেরাও একই কথা বলেছেন। এ মত তিনি আনেন সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর কাতাদা ও দাহহাক থেকে। ইবন আবী নাজীহের বর্ণনায় মুজাহিদ বলেন, সব পালক। ইবন জুরাইজের বর্ণনায় তাঁর কথা আরও স্পষ্ট: হুদহুদের সব পালক ছিঁড়ে ফেলা, যাতে সে এক মুহূর্তও ঝিমোতে না পারে। ইয়াযীদ ইবন রূমান বলেন ডানার পালক ছেঁড়ার কথা, কুরতুবীর ভাষ্যে দুই ডানার।"
+          },
+          {
+            "en": "Others add the sun. At-Tabari has Ibn Abbas, by two chains, one through Mujahid, say: plucking him and setting him in the sun, and Husayn ibn Abi Shaddad says the same. Ibn Kathir gives it from 'Abdullah ibn Shaddad, then reports from several of the early generation that he would pluck its feathers and leave it lying for the small ants and the ants to eat. These are all words of the Companions and those after them; the verse itself leaves the punishment unnamed.",
+            "bn": "কেউ কেউ এর সঙ্গে রোদের কথা যোগ করেন। তাবারীতে ইবন আব্বাস (রাঃ) দুটি সনদে, যার একটি মুজাহিদের মাধ্যমে, বলেন: পালক ছিঁড়ে রোদে ফেলে রাখা। হুসাইন ইবন আবী শাদ্দাদও একই কথা বলেন। ইবন কাসীর কথাটি আনেন আবদুল্লাহ ইবন শাদ্দাদ থেকে। তারপর সালাফের কয়েকজনের মত উল্লেখ করেন: পালক ছিঁড়ে তাকে ফেলে রাখা হবে, ছোট পিঁপড়া আর পিঁপড়া তাকে খেয়ে ফেলবে। এগুলো সবই সাহাবি ও তাঁদের পরবর্তীদের কথা। আয়াত নিজে শাস্তির নাম বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cage, Tar or Dismissal",
+          "bn": "খাঁচা, আলকাতরা, না বরখাস্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi says plainly that they differed over the punishment he threatened. The most apparent of the sayings, in his judgement, is that he would pluck its feathers and tail and cast it bare in the sun, defenceless against ants and the creeping things of the earth. He then gives Muqatil and Ibn Hayyan: I will smear him with tar and set him in the sun. Then, as things that were said, three more: I will lock him in a cage; I will part him from his mate; I will imprison him with his opposite.",
+            "bn": "বাগাভী খোলাখুলি বলেন, যে শাস্তির হুমকি দেওয়া হয়েছিল, তা নিয়ে মতভেদ আছে। তাঁর বিচারে সবচেয়ে স্পষ্ট মত হলো: পালক ও লেজ ছিঁড়ে পাখিটিকে ন্যাড়া অবস্থায় রোদে ফেলে রাখা হবে, পিঁপড়া আর মাটির পোকামাকড় থেকে বাঁচার কোনো উপায় তার থাকবে না। এরপর তিনি মুকাতিল ও ইবন হাইয়ানের কথা আনেন: আমি তার গায়ে আলকাতরা মাখিয়ে রোদে রাখব। তারপর 'বলা হয়েছে' বলে আরও তিনটি মত: তাকে খাঁচায় বন্দি করব; তাকে তার সঙ্গী থেকে আলাদা করব; তাকে তার বিপরীত স্বভাবের কারও সঙ্গে আটকে রাখব।"
+          },
+          {
+            "en": "Al-Qurtubi's list, also under it was said, runs further. The punishment was to place him with his opposites, and he cites a saying: the narrowest of prisons is the company of opposites. Or to bind him to serving his peers; or the cage; or the sun after plucking; or sending him away from my service, for kings discipline by withdrawal. The readings stand side by side, and beyond al-Baghawi's preference neither commentator decides between them. Nor does this reflection.",
+            "bn": "কুরতুবীর তালিকা আরও লম্বা, সেটিও 'বলা হয়েছে' দিয়ে। শাস্তি হলো তাকে বিপরীত স্বভাবের সঙ্গীদের মাঝে রাখা। এখানে তিনি একটি উক্তি আনেন: সবচেয়ে সংকীর্ণ কারাগার হলো বিপরীত স্বভাবের লোকের সঙ্গে বসবাস। অথবা সমকক্ষদের সেবায় তাকে বাধ্য করা; অথবা খাঁচা; অথবা পালক ছেঁড়ার পর রোদ; অথবা নিজের খেদমত থেকে তাকে দূরে সরিয়ে দেওয়া, কারণ রাজারা দূরে সরিয়ে রেখেই আদব শেখান। মতগুলো পাশাপাশি দাঁড়িয়ে আছে। বাগাভীর পছন্দটুকু ছাড়া কোনো তাফসীরকার এগুলোর মধ্যে ফয়সালা করেননি। এ লেখাও করবে না।"
+          },
+          {
+            "en": "The second clause is glossed alike. At-Tabari reads aw la-adhbahannahu as or I will kill him, and ad-Dahhak says the same there; Ibn Kathir has killing him, and al-Baghawi, I will cut his throat. As-Sa'di places the first threat below the second: a severe punishment short of killing. A scholar in Ibn Zayd's report reasons the same way. Asked what the severe punishment could be, if the second is slaughter, he answered: plucking its feathers and leaving it a quivering scrap of flesh.",
+            "bn": "দ্বিতীয় অংশের ব্যাখ্যা সবার কাছে একই রকম। তাবারী আও লা-আযবাহান্নাহুর অর্থ করেন: অথবা তাকে হত্যা করব। সেখানে দাহহাকও তা-ই বলেন। ইবন কাসীর বলেন, অর্থাৎ তাকে মেরে ফেলা; বাগাভী বলেন, তার গলা কেটে ফেলব। সা'দী প্রথম হুমকিকে রাখেন দ্বিতীয়টির নিচে: হত্যার চেয়ে কম, তবে কঠিন শাস্তি। ইবন যায়দের বর্ণনায় এক আলিমও একইভাবে ভাবেন। তাঁকে জিজ্ঞেস করা হয়েছিল, দ্বিতীয়টি যদি জবাই হয়, তবে কঠিন শাস্তিটা কী? তিনি বলেন: পালক ছিঁড়ে তাকে কাঁপতে থাকা এক টুকরো মাংস বানিয়ে ফেলে রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hearing Inside the Threat",
+          "bn": "হুমকির ভেতরেই শুনানি"
+        },
+        "p": [
+          {
+            "en": "Then comes the third clause: or he will bring me a clear authority. As-Sa'di sees in it the measure of the man. It was, he says, from the completeness of Sulayman's scrupulousness and fairness that he did not swear to punishment or killing alone, because that is only for a sin, and the absence might have had a clear excuse. So he made the exception, out of his scrupulousness and his acumen. The threat carried its own hearing inside it.",
+            "bn": "এরপর তৃতীয় অংশ: অথবা সে আমার কাছে স্পষ্ট প্রমাণ নিয়ে আসবে। সা'দী এর মধ্যে মানুষটির মাপ দেখতে পান। তিনি বলেন, সুলাইমানের পরহেজগারি আর ইনসাফ ছিল পূর্ণাঙ্গ। তাই তিনি শুধু শাস্তি বা হত্যার কসম করেননি, কারণ এমন সাজা কেবল গুনাহর জন্যই হয়। আর হতে পারে, অনুপস্থিতির পেছনে স্পষ্ট কোনো ওজর ছিল। এই পরহেজগারি আর বিচক্ষণতা থেকেই তিনি ব্যতিক্রমটি রেখে দিলেন। হুমকির ভেতরেই ছিল শুনানির ব্যবস্থা।"
+          },
+          {
+            "en": "Al-Muyassar gives each clause its reason: a severe punishment for his absence, as discipline; or slaughter as a penalty, since he had neglected the task he was made to serve; or a manifest proof that holds an excuse for his absence. Ma'arif al-Qur'an draws the counsel for anyone in charge. There is, it says, a subtle hint that when someone falters, a ruler or administrator should investigate thoroughly before punishing; the punishment should be enforced only when the guilt is established, and otherwise the person should be forgiven.",
+            "bn": "মুয়াসসার প্রতিটি অংশের সঙ্গে কারণ জুড়ে দেয়। কঠিন শাস্তি অনুপস্থিতির জন্য, আদব শেখাতে। জবাই সাজা হিসেবে, কারণ যে কাজে তাকে নিয়োজিত করা হয়েছিল, তাতে সে গাফিলতি করেছে। আর স্পষ্ট প্রমাণ, যার মধ্যে থাকবে অনুপস্থিতির ওজর। মাআরিফুল কুরআন এখান থেকে দায়িত্বশীলদের জন্য নসিহত বের করে। তার মতে আয়াতে সূক্ষ্ম ইঙ্গিত আছে: কেউ কাজে ত্রুটি করলে শাসক বা প্রশাসকের উচিত শাস্তির আগে ভালো করে তদন্ত করা। দোষ প্রমাণিত হলেই কেবল শাস্তি কার্যকর হবে, নইলে তাকে মাফ করে দিতে হবে।"
+          },
+          {
+            "en": "Ma'arif also calls it part of political sagacity to punish an absentee after due scrutiny. The story keeps that order. The threat is spoken while the hoopoe is away, yet nothing is done before it returns and speaks. Even after its report, Sulayman (AS) says in 27:27: we will see whether you have told the truth or are of the liars. The excuse is heard first, and then it is tested.",
+            "bn": "মাআরিফুল কুরআন আরও বলে, যথাযথ যাচাইয়ের পরই অনুপস্থিতকে শাস্তি দেওয়া রাজনৈতিক প্রজ্ঞার অংশ। কাহিনিও এই ক্রম মেনে চলে। হুমকি দেওয়া হয় হুদহুদের অনুপস্থিতিতে, অথচ সে ফিরে এসে কথা বলার আগে কিছুই করা হয় না। তার খবর শোনার পরও সুলাইমান (আঃ) ২৭:২৭ আয়াতে বলেন: আমরা দেখব, তুমি সত্য বলেছ, নাকি তুমি মিথ্যাবাদীদের একজন। আগে ওজর শোনা হয়, তারপর তা যাচাই করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Sultan Means Proof",
+          "bn": "সুলতান যখন দলিল"
+        },
+        "p": [
+          {
+            "en": "Sultan is often rendered authority, as in the translation here; the commentators read it as proof. At-Tabari glosses it as a proof whose soundness and truth are plain to whoever hears it. He relays from Ibn Abbas, through Sa'id ibn Jubayr, that every sultan in the Qur'an is a proof, and the same from 'Ikrima. In another report 'Ikrima heard Ibn Abbas say it and add: the hoopoe had a sultan.",
+            "bn": "সুলতান শব্দের অনুবাদ প্রায়ই করা হয় কর্তৃত্ব বা অনুমোদন; তাফসীরকারেরা এখানে একে পড়েন প্রমাণ হিসেবে। তাবারীর ব্যাখ্যায় এর অর্থ এমন দলিল, যার সত্যতা আর বাস্তবতা শ্রোতার কাছে পরিষ্কার। তারপর তিনি সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: কুরআনে যেখানেই সুলতান, সেখানেই তার অর্থ দলিল। ইকরিমা থেকেও একই কথা আনেন। আরেক বর্ণনায় ইকরিমা ইবন আব্বাস (রাঃ)-কে এ কথা বলতে শোনেন, সঙ্গে এটুকুও: হুদহুদের কাছে সুলতান ছিল।"
+          },
+          {
+            "en": "In a further report in at-Tabari, Ibn Abbas says: a clear evidence by which I would excuse him, and compares the words of 40:35, those who dispute about the signs of Allah without any sultan, that is, without evidence. Ad-Dahhak makes the same comparison. Qatada says: a clear excuse. Wahb ibn Munabbih: a proof that excuses him in his absence. Ibn Zayd: an excuse for which I would excuse him. Ibn Kathir: a clear, evident excuse.",
+            "bn": "তাবারীর আরেক বর্ণনায় ইবন আব্বাস (রাঃ) বলেন: এমন স্পষ্ট প্রমাণ, যার ভিত্তিতে আমি তার ওজর মেনে নিতে পারি। সঙ্গে তিনি তুলনা টানেন ৪০:৩৫ আয়াতের সঙ্গে: যারা কোনো সুলতান ছাড়াই আল্লাহর আয়াত নিয়ে বিতর্ক করে, অর্থাৎ কোনো প্রমাণ ছাড়া। দাহহাকও একই তুলনা টানেন। কাতাদা বলেন: স্পষ্ট ওজর। ওয়াহব ইবন মুনাব্বিহ বলেন: এমন দলিল, যা তার অনুপস্থিতির ওজর হবে। ইবন যায়দ বলেন: এমন ওজর, যা আমি মেনে নেব। ইবন কাসীর বলেন: পরিষ্কার, সুস্পষ্ট ওজর।"
+          },
+          {
+            "en": "So the authority Sulayman (AS) asks for is not a rank but an argument, and he names it before he knows whether it exists. In the same breath as the oath, he sets the terms on which he will accept an answer. When the bird returns in 27:22 with certain news, the remark of Ibn Abbas holds true: the hoopoe had a sultan.",
+            "bn": "তাহলে সুলাইমান (আঃ) যে সুলতান চাইছেন, তা কোনো পদমর্যাদা নয়, একটি যুক্তি। আর তা আদৌ আছে কি না জানার আগেই তিনি সেটির নাম বলে দিচ্ছেন। কসমের সঙ্গে একই নিঃশ্বাসে তিনি ঠিক করে দেন, কোন শর্তে জবাব গ্রহণ করবেন। ২৭:২২ আয়াতে পাখিটি যখন নিশ্চিত খবর নিয়ে ফেরে, তখন ইবন আব্বাস (রাঃ)-এর কথাটিই সত্য হয়ে ওঠে: হুদহুদের কাছে সুলতান ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did He Make an Exception?",
+          "bn": "তিনি কি ব্যতিক্রম রেখেছেন?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir relays a short exchange from Sufyan ibn 'Uyayna and 'Abdullah ibn Shaddad. When the hoopoe came back, the birds said to it: what kept you? Sulayman has vowed your blood. It asked: did he make an exception? They said yes, and recited his words to the end: or he will bring me a clear authority. The hoopoe said: then I am saved. At-Tabari has a shorter form from 'Abdullah ibn Shaddad: the birds met it and told it, and it said, did he not make an exception?",
+            "bn": "ইবন কাসীর সুফইয়ান ইবন উয়াইনা ও আবদুল্লাহ ইবন শাদ্দাদ থেকে ছোট্ট একটি কথোপকথন আনেন। হুদহুদ ফিরে এলে পাখিরা তাকে বলল: কিসে তোমাকে আটকে রেখেছিল? সুলাইমান তো তোমার রক্ত ঝরানোর মানত করেছেন! সে জিজ্ঞেস করল: তিনি কি কোনো ব্যতিক্রম রেখেছেন? তারা বলল, হ্যাঁ, আর শেষ পর্যন্ত তাঁর কথাগুলো শুনিয়ে দিল: অথবা সে আমার কাছে স্পষ্ট প্রমাণ নিয়ে আসবে। হুদহুদ বলল: তাহলে আমি বেঁচে গেছি। তাবারীতে আবদুল্লাহ ইবন শাদ্দাদ থেকে আরও সংক্ষিপ্ত রূপ আছে: পাখিরা তার সঙ্গে দেখা করে খবরটা দিল, আর সে বলল, তিনি কি ব্যতিক্রম রাখেননি?"
+          },
+          {
+            "en": "This is a report from the early generation, not from the Prophet ﷺ, and it is told as such. Its point already sits in the verse. The bird does not ask how angry the king was or how severe the threat; it asks whether the sentence left a door. It trusts that the words of Sulayman (AS) will be kept as spoken, the exception included.",
+            "bn": "এটি সালাফের বর্ণনা, নবী ﷺ থেকে নয়, আর এখানে সেভাবেই বলা হলো। এর মূল কথাটা অবশ্য আয়াতেই আছে। পাখিটি জানতে চায় না রাজা কতটা রেগে আছেন, বা হুমকি কতটা কঠিন। সে শুধু জানতে চায়, বাক্যে কোনো দরজা খোলা আছে কি না। তার ভরসা, সুলাইমান (আঃ)-এর কথা যেমন বলা হয়েছে, তেমনই রাখা হবে, ব্যতিক্রমটুকুসহ।"
+          },
+          {
+            "en": "Two more things are attached to this moment. Ibn Kathir relays from Mujahid, and al-Qurtubi from 'Ikrima through the book Nawadir al-Usul, a saying that links the hoopoe's escape to how it treated its mother, or its parents. It is their word, not a word of the Prophet ﷺ, and nothing is built on it here. Al-Baghawi tells a long story of where the hoopoe went and how it was brought back, introduced only as what the scholars mentioned, with no chain. It is not retold here.",
+            "bn": "এ মুহূর্তের সঙ্গে আরও দুটি বিষয় জুড়ে আছে। ইবন কাসীর মুজাহিদ থেকে, আর কুরতুবী নাওয়াদিরুল উসূল গ্রন্থের সূত্রে ইকরিমা থেকে একটি উক্তি আনেন, যা হুদহুদের রেহাই পাওয়াকে তার মায়ের, বা মা-বাবার, প্রতি আচরণের সঙ্গে জুড়ে দেয়। এটি তাঁদের কথা, নবী ﷺ-এর কথা নয়, আর এর উপর এখানে কিছু দাঁড় করানো হয়নি। বাগাভী এক দীর্ঘ কাহিনি বলেন: হুদহুদ কোথায় গিয়েছিল আর কীভাবে তাকে ফিরিয়ে আনা হলো। কাহিনিটি তিনি আনেন শুধু 'আলিমরা যা উল্লেখ করেছেন' বলে, কোনো সনদ ছাড়া। এখানে তা আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed by the Fault",
+          "bn": "দোষের মাপে শাস্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his comment with a ruling: the verse shows that a penalty is set by the size of the fault, not the size of the body, though whoever is punished is treated gently in its timing and manner. He explains why Sulayman (AS) took this line with the hoopoe: as sternness towards the disobedient, and as a penalty for neglecting his turn of duty and his rank. Then, closing with Allah knows best, he adds that it is as though Allah permitted this to him, as He permitted slaughtering cattle and birds for food and other benefits.",
+            "bn": "কুরতুবী তাঁর আলোচনা শুরু করেন একটি বিধান দিয়ে: আয়াতটি দেখায়, শাস্তি নির্ধারিত হয় দোষের পরিমাণ অনুযায়ী, শরীরের আকার অনুযায়ী নয়। তবে যাকে শাস্তি দেওয়া হয়, তার প্রতি সময় ও পদ্ধতিতে নরম আচরণ করা হয়। সুলাইমান (আঃ) কেন হুদহুদের প্রতি এমন অবস্থান নিলেন, তাও তিনি বলেন: নাফরমানদের প্রতি কঠোরতা দেখাতে, আর নিজের পালা ও পদের দায়িত্বে গাফিলতির সাজা হিসেবে। তারপর 'আল্লাহই ভালো জানেন' বলে শেষ করার আগে তিনি যোগ করেন: যেন আল্লাহ তাঁকে এর অনুমতি দিয়েছিলেন, যেমন খাদ্য ও অন্যান্য উপকারের জন্য গবাদি পশু আর পাখি জবাইয়ের অনুমতি দিয়েছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an relays the point from al-Qurtubi and carries it into practice. The permission given to Sulayman (AS), it says, resembles the permission, still valid, to slaughter animals for their flesh, bones and skin. Likewise, if domestic animals such as the cow, horse, camel or donkey fail in their normal work, it is permissible even now to discipline them moderately. Punishing animals other than domestic ones, it adds, is not permissible under Islamic law.",
+            "bn": "মাআরিফুল কুরআন কথাটি কুরতুবী থেকে এনে বাস্তব জীবনে নিয়ে যায়। তার মতে সুলাইমান (আঃ)-কে দেওয়া অনুমতি সেই অনুমতির মতো, যা আজও বহাল: মাংস, হাড় ও চামড়া কাজে লাগানোর জন্য পশু জবাই করা। তেমনি গরু, ঘোড়া, উট বা গাধার মতো গৃহপালিত পশু যদি তাদের স্বাভাবিক কাজ না করে, তবে আদব শেখাতে এখনো তাদের পরিমিত শাস্তি দেওয়া জায়েয। তবে গৃহপালিত নয় এমন প্রাণীকে শাস্তি দেওয়া, মাআরিফ যোগ করে, ইসলামী শরীয়তে জায়েয নয়।"
+          },
+          {
+            "en": "Al-Qurtubi also pauses on the third verb. The lam of la-ya'tiyanni, he says, is not the lam of an oath, because Sulayman (AS) cannot swear to what the hoopoe will do; but because it follows la-u'adhdhibannahu, which can be sworn to, it is treated the same way. He and al-Baghawi both note that Ibn Kathir the reciter, a different man from the commentator, alone read la-ya'tiyannani with two nuns; the others read one doubled nun.",
+            "bn": "কুরতুবী তৃতীয় ক্রিয়াটির ব্যাকরণেও থামেন। তিনি বলেন, লা-ইয়া'তিয়ান্নীর লাম কসমের লাম নয়, কারণ হুদহুদ কী করবে, তার উপর সুলাইমান (আঃ) কসম খেতে পারেন না। তবে লা-উআযযিবান্নাহুর ঠিক পরে এসেছে বলে, যার উপর কসম খাওয়া যায়, একে সেটির মতোই ধরা হয়েছে। কুরতুবী ও বাগাভী দুজনই জানান, কারী ইবন কাসীর, যিনি তাফসীরকার ইবন কাসীর নন, একাই পড়েছেন লা-ইয়া'তিয়ান্নানী, দুটি নূন দিয়ে। বাকিরা পড়েছেন তাশদীদযুক্ত একটি নূন দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Threat Does Not Permit",
+          "bn": "এ হুমকি যার অনুমতি দেয় না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what a prophet-king said about a single bird in his own host, under a permission that al-Qurtubi, hedging with as though, ascribes to Allah. It gives no one today leave to torment animals; Ma'arif al-Qur'an limits even moderate discipline to domestic animals that fail their work. Nor does it license punishing a person on suspicion. Its own third clause, as as-Sa'di and Ma'arif read it, makes the verdict wait on the excuse.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, এক নবী-রাজা তাঁর নিজের বাহিনীর একটি পাখি সম্পর্কে কী বলেছিলেন, এমন এক অনুমতির অধীনে, যাকে কুরতুবী 'যেন' শব্দে সাবধানে আল্লাহর দিকে সম্পর্কিত করেন। আজ কাউকে প্রাণী নির্যাতনের অনুমতি এ আয়াত দেয় না। মাআরিফুল কুরআন পরিমিত আদব শেখানোকেও সীমিত রাখে সেই গৃহপালিত পশুর মধ্যে, যারা নিজের কাজ করে না। সন্দেহের বশে কোনো মানুষকে শাস্তি দেওয়ার অনুমতিও এতে নেই। সা'দী ও মাআরিফের পাঠে আয়াতের নিজের তৃতীয় অংশই রায়কে ওজরের অপেক্ষায় রাখে।"
+          },
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith of the Prophet ﷺ to it; what they give are the words of the Companions and those after them. A narration about not killing the hoopoe is discussed with 27:24 and is not repeated here. The story's own sequel is the better commentary: the bird comes back with certain news, and the threat gives way to a hearing.",
+            "bn": "এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। সেগুলোতে যা আছে, তা সাহাবি ও তাঁদের পরবর্তীদের কথা। হুদহুদকে হত্যা না করা নিয়ে যে বর্ণনা আছে, তার আলোচনা ২৭:২৪ আয়াতে, এখানে তা আর আনা হলো না। কাহিনির নিজের পরের অংশই সবচেয়ে ভালো ব্যাখ্যা: পাখিটি নিশ্চিত খবর নিয়ে ফেরে, আর হুমকির জায়গা নেয় শুনানি।"
+          },
+          {
+            "en": "So the verse leaves a habit to practise. Firmness about duty is not the fault here; a king who counts his birds is right to ask after a missing bird. The question is whether firmness has room inside it for what has not yet been heard. Before deciding what someone's absence means, we can do what this sentence does: name the consequence, name in the same breath what would clear them, and then wait to see which arrives.",
+            "bn": "তাই আয়াতটি চর্চা করার মতো একটি অভ্যাস রেখে যায়। দায়িত্বের ব্যাপারে দৃঢ়তা এখানে দোষের কিছু নয়। যে রাজা নিজের পাখিদের গুনে দেখেন, হারানো পাখির খোঁজ নেওয়া তাঁর জন্য ঠিকই। প্রশ্ন হলো, সেই দৃঢ়তার ভেতরে এখনো না-শোনা কথার জন্য জায়গা আছে কি না। কারও অনুপস্থিতির মানে ঠিক করার আগে আমরাও এই বাক্যের মতো করতে পারি: পরিণতির কথা বলি, একই নিঃশ্বাসে বলি কী পেলে সে দায়মুক্ত হবে, তারপর অপেক্ষা করি, কোনটি আসে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:24": {
     "sections": [
       {
