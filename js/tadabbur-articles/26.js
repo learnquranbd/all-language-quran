@@ -5643,6 +5643,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:78": {
+    "sections": [
+      {
+        "h": {
+          "en": "Naming the One Exception",
+          "bn": "একমাত্র ব্যতিক্রমের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Ibrahim (AS) has asked his people to look honestly at what they and their forefathers worship (26:75 and 26:76), and has declared all of it an enemy to him, except the Lord of the worlds (26:77). This verse says who that Lord is. At-Tabari does not pause between the two verses. His comment runs them together as a single sentence: they are an enemy to me, except the Lord of the worlds, who created me, and He guides me. In his reading the verse is the description that completes the exception.",
+            "bn": "ইবরাহীম (আঃ) তাঁর জাতিকে বলেছেন, তারা আর তাদের পূর্বপুরুষেরা কীসের পূজা করে, তা যেন খোলা চোখে একবার দেখে (২৬:৭৫ ও ২৬:৭৬)। তারপর ঘোষণা দিয়েছেন, এর সবই তাঁর শত্রু, কেবল বিশ্বজগতের রব ছাড়া (২৬:৭৭)। সেই রব কে, এ আয়াত সেটাই বলে দেয়। তাবারী দুটি আয়াতের মাঝে থামেন না। তাঁর ব্যাখ্যায় দুটো মিলে একটাই বাক্য: তারা আমার শত্রু, বিশ্বজগতের রব ছাড়া, যিনি আমাকে সৃষ্টি করেছেন, তিনিই আমাকে পথ দেখান। তাঁর পাঠে এ আয়াত সেই বর্ণনা, যা ব্যতিক্রমের কথাটাকে পূর্ণ করে।"
+          },
+          {
+            "en": "Al-Baghawi marks the same turn in his own words: then he described the object of his worship. Ibn Kathir paraphrases Ibrahim (AS): I worship none but Him who does these things. Al-Muyassar sets the two sides against each other. What you worship besides Allah, it has him say, are enemies to me; but the Lord of the worlds, the owner of their affair, He alone is the One I worship. The description that begins here runs on to 26:82. This article stays with its first line.",
+            "bn": "বাগাভী একই মোড়টা ধরেন নিজের ভাষায়: তারপর তিনি নিজের মাবুদের বর্ণনা দিলেন। ইবন কাসীর ইবরাহীম (আঃ)-এর কথাটা নিজের ভাষায় বলেন: যিনি এসব কাজ করেন, আমি কেবল তাঁরই ইবাদত করি। মুয়াসসার দুই পক্ষকে মুখোমুখি দাঁড় করায়। তার ভাষ্যে ইবরাহীম (আঃ) বলছেন, আল্লাহকে ছেড়ে তোমরা যাদের পূজা কর, তারা আমার শত্রু; কিন্তু বিশ্বজগতের রব, যিনি তাদের সব ব্যাপারের মালিক, একমাত্র তাঁরই আমি ইবাদত করি। এখানে যে বর্ণনা শুরু হলো, তা চলেছে ২৬:৮২ পর্যন্ত। এ লেখা থাকবে তার প্রথম লাইনটি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Created Once, Guided Still",
+          "bn": "সৃষ্টি অতীতে, পথ দেখানো এখনো"
+        },
+        "p": [
+          {
+            "en": "The verse is four Arabic words: alladhi khalaqani fa-huwa yahdin. Its two verbs stand in different tenses. Khalaqani, He created me, is past: something done and complete. Yahdin, He guides me, is present: something still going on as Ibrahim (AS) speaks. Between them stands fa, joining the second clause to the first. Creation is told as a finished fact, and guidance as continuing. At-Tabari's gloss keeps the present tense: He guides me to what is right in speech and action, and keeps setting me on the course of right conduct.",
+            "bn": "আয়াতটিতে আরবি শব্দ মাত্র চারটি: আল্লাযী খালাকানী ফাহুয়া ইয়াহদীন। এর দুটি ক্রিয়া দুই কালের। খালাকানী, তিনি আমাকে সৃষ্টি করেছেন: অতীত কাল, কাজটা হয়ে গেছে, পূর্ণ হয়ে গেছে। ইয়াহদীন, তিনি আমাকে পথ দেখান: বর্তমান কাল, ইবরাহীম (আঃ) যখন কথা বলছেন তখনো কাজটা চলছে। মাঝখানে আছে ফা, যা পরের অংশকে আগের অংশের সঙ্গে জুড়ে দেয়। সৃষ্টির কথা এসেছে সম্পন্ন ঘটনা হিসেবে, হিদায়াতের কথা চলমান ঘটনা হিসেবে। তাবারীর ব্যাখ্যাও বর্তমান কালেই থাকে: কথা ও কাজে যা সঠিক, তিনি আমাকে সেদিকে পথ দেখান, আর সঠিক আচরণের পথে আমাকে সোজা রাখেন।"
+          },
+          {
+            "en": "As-Sa'di reads the verse as two favours with a single source. Allah, he writes, is alone in the favour of creation and the favour of guidance to what serves a person's religious and worldly good. Al-Muyassar adds a detail to the first favour: He created me in the best form. Tanwir al-Miqbas, a commentary attributed to Ibn Abbas, names where that creation began: from a sperm drop. Each of them places the two favours in the same hand.",
+            "bn": "সা'দী আয়াতটিকে পড়েন একই উৎস থেকে আসা দুটি নিয়ামত হিসেবে। তিনি লেখেন, সৃষ্টির নিয়ামত আর দ্বীন ও দুনিয়ার কল্যাণের দিকে হিদায়াতের নিয়ামত, দুটিতেই আল্লাহ একক। মুয়াসসার প্রথম নিয়ামতটির সঙ্গে একটা খুঁটিনাটি যোগ করে: তিনি আমাকে সৃষ্টি করেছেন সবচেয়ে সুন্দর গঠনে। ইবন আব্বাস (রাঃ)-এর নামে প্রচলিত তাফসীর তানবীরুল মিকবাস জানায়, সেই সৃষ্টির শুরু কোথা থেকে: এক ফোঁটা বীর্য থেকে। প্রত্যেকেই দুটি নিয়ামত রাখেন একই হাতে।"
+          },
+          {
+            "en": "Maududi, in Tafhim al-Qur'an, reads the two halves as two separate reasons why Allah alone is worthy of worship. The first: being a creature, Ibrahim (AS) could worship only his Creator, since none besides Allah had any share in creating him. The second: Allah did not create man and then leave him to look for other supporters, but took on the arrangements for his guidance, protection and needs. His example is the newborn, for whom milk is ready in the mother's breast, and whom an unseen power teaches how to suck.",
+            "bn": "মওদূদী তাফহীমুল কুরআনে আয়াতের দুই অংশকে পড়েন দুটি আলাদা কারণ হিসেবে, কেন একমাত্র আল্লাহই ইবাদতের যোগ্য। প্রথম কারণ: ইবরাহীম (আঃ) একজন সৃষ্টি, তাই তিনি কেবল তাঁর স্রষ্টারই ইবাদত করতে পারেন, কারণ তাঁকে সৃষ্টি করায় আল্লাহ ছাড়া আর কারও কোনো অংশ নেই। দ্বিতীয় কারণ: আল্লাহ মানুষকে বানিয়ে ছেড়ে দেননি যে সে অন্য সহায় খুঁজে বেড়াবে। তার হিদায়াত, হেফাজত আর প্রয়োজন মেটানোর ব্যবস্থার দায়িত্বও তিনি নিয়েছেন। মওদূদীর উদাহরণ নবজাতক শিশু। জন্মের মুহূর্তেই মায়ের বুকে তার জন্য দুধ তৈরি থাকে, আর এক অদৃশ্য শক্তি তাকে শিখিয়ে দেয় কীভাবে চুষে খেতে হয়।"
+          },
+          {
+            "en": "Maududi also explains why the first reason carried weight with this audience. The people, he writes, also knew and believed that Allah alone was their Creator, without any partner. On his reading, then, Ibrahim (AS) opens from ground his hearers already shared, and builds on it the claim that worship belongs to the Creator alone. The guidance half of the verse carries the case a step further, to a Lord who did not stop at making them.",
+            "bn": "প্রথম কারণটি কেন এই শ্রোতাদের কাছে ভারী ছিল, মওদূদী তা-ও ব্যাখ্যা করেন। তিনি লেখেন, লোকেরাও জানত এবং বিশ্বাস করত যে আল্লাহই তাদের একমাত্র স্রষ্টা, তাঁর কোনো শরিক নেই। তাঁর পাঠে ইবরাহীম (আঃ) তাই শুরু করেন এমন জায়গা থেকে, যা শ্রোতারাও মানত, আর তার উপর দাঁড় করান এই দাবি যে ইবাদত কেবল স্রষ্টারই প্রাপ্য। আয়াতের হিদায়াতের অংশটি যুক্তিকে আরও এক ধাপ এগিয়ে নেয়, এমন এক রবের দিকে, যিনি বানিয়েই থেমে যাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided Towards What",
+          "bn": "পথ দেখান, কিন্তু কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "The commentators agree on who guides. Where the guidance leads, they put differently. At-Tabari, as quoted above, speaks of what is right in speech and action. Al-Qurtubi says only: He directs me to the religion. Al-Jalalayn says it in its own words: He guides me to the proper religion. Al-Baghawi names the destination: He directs me to the path of salvation. Tanwir al-Miqbas joins keeping to leading: He preserves me on the right religion and guides me to the truth.",
+            "bn": "পথ যে আল্লাহই দেখান, এ নিয়ে তাফসীরকারেরা একমত। পথটা কোন দিকে, সেটা তাঁরা বলেন ভিন্ন ভিন্নভাবে। তাবারীর কথা আগেই এসেছে: কথা ও কাজে যা সঠিক। কুরতুবী শুধু এটুকু বলেন: তিনি আমাকে দ্বীনের দিকে পথ দেখান। জালালাইন নিজের ভাষায় বলে: তিনি আমাকে সঠিক দ্বীনের দিকে পথ দেখান। বাগাভী গন্তব্যের নাম বলেন: তিনি আমাকে মুক্তির পথ দেখান। তানবীরুল মিকবাস পথ দেখানোর সঙ্গে ধরে রাখাকেও জুড়ে দেয়: তিনি আমাকে সঠিক দ্বীনের উপর টিকিয়ে রাখেন আর সত্যের দিকে পথ দেখান।"
+          },
+          {
+            "en": "Two commentators widen the field. As-Sa'di, as seen, speaks of a person's religious and worldly good. Al-Muyassar's wording is close but not the same: He directs me to the interests of this world and the next. At-Tustari, a Sufi commentator, reads the verse as a road towards nearness: He who created me for His adoration guides me to proximity with Him. Three of these glosses also share a verb: al-Qurtubi, al-Baghawi and al-Muyassar all render yahdi with yurshidu, He directs aright.",
+            "bn": "দুজন তাফসীরকার ক্ষেত্রটা আরও বড় করেন। সা'দীর কথা আগেই এসেছে: দ্বীন ও দুনিয়ার কল্যাণ। মুয়াসসারের ভাষা কাছাকাছি, তবে হুবহু মেলে না: তিনি আমাকে দুনিয়া ও আখিরাতের কল্যাণের দিকে পথ দেখান। সুফি তাফসীরকার তুসতারী আয়াতটিকে পড়েন নৈকট্যের পথ হিসেবে: যিনি আমাকে তাঁর ইবাদতের জন্য সৃষ্টি করেছেন, তিনি আমাকে তাঁর নৈকট্যের দিকে পথ দেখান। এসব ব্যাখ্যার তিনটি আবার একটি ক্রিয়াও ভাগ করে নেয়। কুরতুবী, বাগাভী আর মুয়াসসার, তিনজনই ইয়াহদীর অর্থ করেন ইউরশিদু দিয়ে, অর্থাৎ তিনি সঠিক দিশা দেন।"
+          },
+          {
+            "en": "Set side by side, the readings fall into groups. Al-Qurtubi, al-Jalalayn and al-Baghawi keep the word to religion and its end, salvation. As-Sa'di and al-Muyassar let it reach this world's affairs as well as the next. At-Tabari's speech and action covers conduct as a whole, and at-Tustari's nearness stands apart from both groups. None of them argues against another; the difference lies in reach. The verse itself names no destination. Yahdin has an object, me, and nothing after it.",
+            "bn": "পাশাপাশি রাখলে ব্যাখ্যাগুলো কয়েকটি দলে ভাগ হয়ে যায়। কুরতুবী, জালালাইন আর বাগাভী শব্দটিকে রাখেন দ্বীন আর তার শেষ গন্তব্য মুক্তির মধ্যে। সা'দী আর মুয়াসসার একে আখিরাতের সঙ্গে দুনিয়ার কাজকর্ম পর্যন্তও পৌঁছে দেন। তাবারীর কথা ও কাজ গোটা আচরণকেই ঘিরে নেয়, আর তুসতারীর নৈকট্য এই দুই দলের কোনোটাতেই পড়ে না। কেউ কারও বিরুদ্ধে যুক্তি দেননি, পার্থক্য কেবল পরিসরে। আয়াত নিজে কোনো গন্তব্যের নাম বলে না। ইয়াহদীন শব্দে আছে শুধু 'আমাকে', তার পরে আর কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Measure, Then a Path",
+          "bn": "আগে পরিমাপ, তারপর পথ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse wider still, as a statement about all creation. He is the Creator, he writes in his Arabic commentary, who decreed a measure and guided the creatures to it, so that each runs its course on what was decreed for it. The abridged English version narrows this to people: each person follows the path which is decreed for him. The Arabic speaks of al-khala'iq, the creatures, and of kull, each of them, without restricting either to human beings.",
+            "bn": "ইবন কাসীর আয়াতটিকে পড়েন আরও বড় পরিসরে, গোটা সৃষ্টিজগতের কথা হিসেবে। আরবি তাফসীরে তিনি লেখেন, তিনিই স্রষ্টা, যিনি একটা পরিমাপ নির্ধারণ করেছেন আর সৃষ্টিকুলকে সেদিকে পথ দেখিয়েছেন। ফলে প্রত্যেকে চলে তার জন্য যা নির্ধারিত, সেই পথে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ কথাটাকে মানুষের মধ্যে সীমিত করে ফেলে: প্রত্যেক মানুষ সেই পথ ধরে, যা তার জন্য নির্ধারিত। অথচ আরবিতে আছে আল-খালাইক, সৃষ্টিকুল, আর কুল্ল, তাদের প্রত্যেকে। কোনোটিই কেবল মানুষের কথা বলে না।"
+          },
+          {
+            "en": "The Qur'an pairs creating and guiding in the same way in other places. Surah al-A'la speaks of Him who created and proportioned, and who destined and then guided (87:2 and 87:3). Musa (AS), asked by Pharaoh who his Lord is, answers: our Lord is He who gave each thing its form and then guided it (20:50). Ibn Kathir's phrase, qaddara qadran wa-hada, is close to 87:3, though he does not cite it in the text fetched for this verse. Those verses speak of everything; Ibrahim (AS) speaks of himself.",
+            "bn": "সৃষ্টি আর হিদায়াতকে কুরআন অন্য জায়গাতেও এভাবে জোড়া বাঁধে। সূরা আল-আ'লা বলে তাঁর কথা, যিনি সৃষ্টি করেছেন ও সুঠাম করেছেন, যিনি পরিমাপ নির্ধারণ করেছেন, অতঃপর পথ দেখিয়েছেন (৮৭:২ ও ৮৭:৩)। ফিরআউন যখন জানতে চায় তাদের রব কে, মূসা (আঃ) উত্তর দেন: আমাদের রব তিনি, যিনি প্রত্যেক বস্তুকে তার আকৃতি দিয়েছেন, অতঃপর পথ দেখিয়েছেন (২০:৫০)। ইবন কাসীরের বাক্যাংশ কাদ্দারা কাদরান ওয়া হাদা ৮৭:৩ আয়াতের খুব কাছাকাছি, যদিও এ আয়াতের জন্য সংগ্রহ করা লেখায় তিনি সেটি উদ্ধৃত করেননি। ওই আয়াতগুলো সবকিছুর কথা বলে, আর ইবরাহীম (আঃ) বলছেন নিজের কথা।"
+          },
+          {
+            "en": "Ibn Kathir then adds a second sentence: He is the One who guides whom He wills and leaves astray whom He wills. He states it without discussion, and this article takes no side in the questions theologians have raised around it. Al-Qurtubi, commenting on 26:81, meets a nearby question. If these favours reach every creature, how could Ibrahim (AS) offer them as evidence of his own guidance, when others were not guided by them? The answer he records is that they were cited to argue that obedience is owed, because whoever bestows favour must be obeyed, and the passage calls this a sound argument.",
+            "bn": "এরপর ইবন কাসীর আরেকটি বাক্য যোগ করেন: তিনিই সেই একমাত্র সত্তা, যিনি যাকে চান পথ দেখান, যাকে চান পথভ্রষ্ট করেন। কথাটা তিনি কোনো আলোচনা ছাড়াই বলে যান। এ নিয়ে ধর্মতাত্ত্বিকেরা যেসব প্রশ্ন তুলেছেন, এ লেখা তার কোনো পক্ষ নেয় না। কুরতুবী ২৬:৮১ আয়াতের ব্যাখ্যায় কাছাকাছি এক প্রশ্নের মুখোমুখি হন। এসব নিয়ামত যদি সব সৃষ্টির কাছেই পৌঁছায়, তাহলে ইবরাহীম (আঃ) কীভাবে এগুলোকে নিজের হিদায়াতের প্রমাণ হিসেবে পেশ করলেন, যখন অন্যরা এগুলো দেখে হিদায়াত পায়নি? তিনি যে উত্তর উদ্ধৃত করেন তা হলো: আনুগত্য যে প্রাপ্য, তা প্রমাণ করতেই এগুলোর উল্লেখ, কারণ যিনি নিয়ামত দেন, তাঁর আনুগত্য করা আবশ্যক। লেখাটি একে যথার্থ যুক্তি বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb on Ibrahim's Lips",
+          "bn": "ইবরাহীম (আঃ)-এর মুখে একই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The same verb returns on the lips of Ibrahim (AS) elsewhere in the Qur'an. Watching the moon set, he says: unless my Lord guides me, I will surely be among the people gone astray (6:77). When his people argue with him, he asks: do you argue with me concerning Allah while He has guided me (6:80)? As-Sa'di, closing this passage at 26:82, quotes that very verse. And in Surah as-Saffat he says: indeed, I will go to my Lord; He will guide me (37:99).",
+            "bn": "এই একই ক্রিয়া কুরআনের অন্য জায়গাতেও ইবরাহীম (আঃ)-এর মুখে ফিরে আসে। চাঁদ ডুবে যেতে দেখে তিনি বলেন: আমার রব যদি আমাকে পথ না দেখান, আমি অবশ্যই পথভ্রষ্ট লোকদের দলে পড়ে যাব (৬:৭৭)। জাতির লোকেরা যখন তাঁর সঙ্গে বিতর্কে নামে, তিনি জিজ্ঞেস করেন: তোমরা কি আল্লাহর ব্যাপারে আমার সঙ্গে বিতর্ক করছ, অথচ তিনি আমাকে পথ দেখিয়েছেন (৬:৮০)? এ অংশের শেষে ২৬:৮২ আয়াতের ব্যাখ্যায় সা'দী ঠিক এ আয়াতটিই উদ্ধৃত করেন। আর সূরা আস-সাফফাতে তিনি বলেন: আমি আমার রবের দিকে চললাম, তিনি আমাকে পথ দেখাবেন (৩৭:৯৯)।"
+          },
+          {
+            "en": "Read together, the verses give the word several tenses. In 6:77 guidance is a need he names, in 6:80 a fact he defends, here a present he lives in, and in 37:99 a future he counts on. In 43:27 he joins the two halves of this verse once more: except Him who created me, for He will guide me. Musa (AS) at the sea says sa-yahdin too (26:62). And to his father, Ibrahim (AS) offers to guide, but only after naming where the knowledge came from: there has come to me of knowledge that which has not come to you (19:43).",
+            "bn": "আয়াতগুলো একসঙ্গে পড়লে শব্দটিকে নানা কালে পাওয়া যায়। ৬:৭৭ আয়াতে হিদায়াত এমন এক প্রয়োজন, যার কথা তিনি মুখে আনেন। ৬:৮০ আয়াতে তা এক বাস্তবতা, যার পক্ষে তিনি দাঁড়ান। এখানে তা চলমান বর্তমান, যার ভেতরে তিনি আছেন। আর ৩৭:৯৯ আয়াতে তা এক ভবিষ্যৎ, যার উপর তিনি ভরসা রাখেন। ৪৩:২৭ আয়াতে তিনি আবার এ আয়াতের দুই অংশকে মিলিয়ে দেন: তবে তিনি ছাড়া, যিনি আমাকে সৃষ্টি করেছেন, তিনিই আমাকে পথ দেখাবেন। সাগরের তীরে মূসা (আঃ)-ও বলেছিলেন সাইয়াহদীন (২৬:৬২)। আর পিতাকে ইবরাহীম (আঃ) পথ দেখানোর প্রস্তাব দেন, তবে তার আগে জানিয়ে দেন জ্ঞানটা কোথা থেকে এসেছে: আমার কাছে এমন জ্ঞান এসেছে, যা আপনার কাছে আসেনি (১৯:৪৩)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guide Me and Set Me Straight",
+          "bn": "আমাকে পথ দেখান, সোজা রাখুন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. A narration in Sahih Muslim (2725), not tied to this verse, uses the very pair of words at-Tabari reached for in his gloss: 'Ali reported that Allah's Messenger (ﷺ) said to him: Say,\" O Allah, direct me to the right path and make me adhere to the straight path,\" and when you make a mention of right guidance, keep in mind the right path and when you consider of the straight (path), keep in mind the straightness of the arrow.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে সহীহ মুসলিমে (২৭২৫) একটি বর্ণনা আছে, যা এ আয়াতের সঙ্গে সম্পৃক্ত নয়, কিন্তু তাতে ঠিক সেই শব্দজোড়া আছে, যা তাবারী তাঁর ব্যাখ্যায় ব্যবহার করেছেন। আলী (রাঃ) বলেন, রাসূলুল্লাহ ﷺ তাঁকে বলেছেন: বলো, হে আল্লাহ, আমাকে পথ দেখান এবং আমাকে সোজা রাখুন। আর হিদায়াতের কথা বলার সময় মনে রেখো পথিকের পথ খুঁজে পাওয়ার কথা, আর সোজা থাকার কথা বলার সময় মনে রেখো তীরের সোজা থাকার কথা (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "In the Arabic the command is allahumma ihdini wa-saddidni: O Allah, guide me and set me straight (our translation). The Prophet ﷺ then tells him what to picture: with guidance, a traveller finding the road; with sadad, the straightness of an arrow. At-Tabari's gloss on this verse sets the same two roots side by side: the verse's yahdin, He guides me, and his own yusaddiduni, He keeps me set straight. In his reading, the verse reports as a present fact what the narration teaches as a request.",
+            "bn": "আরবিতে নির্দেশটি হলো আল্লাহুম্মাহদিনী ওয়া সাদ্দিদনী: হে আল্লাহ, আমাকে পথ দেখান এবং আমাকে সোজা রাখুন (আমাদের অনুবাদ)। এরপর নবী ﷺ তাঁকে বলে দেন মনে কোন ছবি রাখতে হবে: হিদায়াতের বেলায় পথিকের পথ খুঁজে পাওয়া, সাদাদের বেলায় তীরের সোজা থাকা। এ আয়াতের ব্যাখ্যায় তাবারীও এই দুই ধাতুকে পাশাপাশি রাখেন: আয়াতের ইয়াহদীন, তিনি আমাকে পথ দেখান, আর তাঁর নিজের ইউসাদ্দিদুনী, তিনি আমাকে সোজা রাখেন। তাঁর পাঠে বর্ণনাটি যা প্রার্থনা হিসেবে শেখায়, আয়াতটি তা জানায় চলমান বাস্তবতা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Credit Given to the Guide",
+          "bn": "কৃতিত্ব পথপ্রদর্শকের প্রাপ্য"
+        },
+        "p": [
+          {
+            "en": "What the verse leaves unsaid is as telling as what it says. Ibrahim (AS) has just set himself against what his people and their forefathers worship, and he is right. Yet he does not say: I found the way, or I reasoned my way out. He says: He guides me. The guiding is Allah's act, and Ibrahim (AS) only receives it. The man who has the better of the argument hands the credit for being right to the Lord who made him.",
+            "bn": "আয়াতটি যা বলে না, তা-ও যা বলে তার মতোই অর্থবহ। ইবরাহীম (আঃ) এইমাত্র নিজের জাতি আর তাদের পূর্বপুরুষদের উপাস্যের বিরুদ্ধে দাঁড়িয়েছেন, আর সঠিক তিনিই। তবু তিনি বলেন না, পথটা আমি খুঁজে পেয়েছি, কিংবা যুক্তি খাটিয়ে বেরিয়ে এসেছি। তিনি বলেন: তিনিই আমাকে পথ দেখান। পথ দেখানোর কাজটি আল্লাহর, ইবরাহীম (আঃ) কেবল তা পান। যুক্তিতে এগিয়ে থাকা মানুষটি সঠিক হওয়ার কৃতিত্ব তুলে দেন সেই রবের হাতে, যিনি তাঁকে বানিয়েছেন।"
+          },
+          {
+            "en": "Tanwir al-Miqbas and at-Tabari both read the guidance as something that keeps holding: He preserves me on the right religion; He keeps setting me on the course of right conduct. On that reading the guided person never reaches a point where guidance can be put away. The present tense of yahdin fits it. Guidance in this verse is not an achievement Ibrahim (AS) has banked, but a relation he is still inside, with the Lord who began it by creating him.",
+            "bn": "তানবীরুল মিকবাস আর তাবারী, দুটি ব্যাখ্যাই হিদায়াতকে দেখে এমন কিছু হিসেবে, যা ধরে রাখে: তিনি আমাকে সঠিক দ্বীনের উপর টিকিয়ে রাখেন; তিনি আমাকে সঠিক আচরণের পথে সোজা রাখেন। এই পাঠে হিদায়াত পাওয়া মানুষ কখনো এমন জায়গায় পৌঁছায় না, যেখানে হিদায়াত তুলে রেখে দেওয়া যায়। ইয়াহদীনের বর্তমান কাল এর সঙ্গে মেলে। এ আয়াতে হিদায়াত ইবরাহীম (আঃ)-এর জমিয়ে রাখা কোনো অর্জন নয়। এ এমন সম্পর্ক, যার ভেতরে তিনি এখনো আছেন, সেই রবের সঙ্গে, যিনি তাঁকে সৃষ্টি করে এ সম্পর্কের সূচনা করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where I Let Him Lead",
+          "bn": "কোথায় তাঁকে পথ দেখাতে দিই"
+        },
+        "p": [
+          {
+            "en": "The commentators' range of readings turns into questions for the reader. At-Tabari's speech and action: do I look to Allah for guidance in what I say and do, or only in what I believe? Al-Baghawi's salvation: is the end of the road in view when I choose a direction? As-Sa'di's and al-Muyassar's worldly good: have I left my work, my money and my family's choices outside the field where I expect Him to guide me?",
+            "bn": "তাফসীরকারদের নানা ব্যাখ্যা পাঠকের সামনে কয়েকটি প্রশ্ন হয়ে দাঁড়ায়। তাবারীর কথা ও কাজ: আমি কি কথাবার্তা আর কাজকর্মে আল্লাহর কাছে পথ খুঁজি, নাকি শুধু বিশ্বাসের ব্যাপারে? বাগাভীর মুক্তি: কোনো দিক বেছে নেওয়ার সময় পথের শেষটা কি আমার চোখে থাকে? সা'দী আর মুয়াসসারের দ্বীন-দুনিয়ার কল্যাণ: আমার কাজ, টাকাপয়সা আর পরিবারের সিদ্ধান্তগুলো কি আমি সেই সীমানার বাইরে রেখে দিয়েছি, যার ভেতরে তাঁর কাছে পথ দেখানোর আশা করি?"
+          },
+          {
+            "en": "Maududi's newborn is the verse's logic in small. Does He who created not know (67:14)? The guidance that reaches the infant before it can ask is the same care that reaches the adult who does ask. Ibrahim (AS) puts the two halves together in one breath: who created me, and He guides me. A reader can take a hard decision in the same order, recalling first who made them, and then asking that Lord for the way.",
+            "bn": "মওদূদীর নবজাতক শিশুর উদাহরণে আয়াতের যুক্তিটা ছোট আকারে ধরা পড়ে। যিনি সৃষ্টি করেছেন, তিনি কি জানেন না (৬৭:১৪)? চাইতে শেখার আগেই যে যত্ন শিশুর কাছে পৌঁছায়, সেই একই যত্ন পৌঁছায় সেই প্রাপ্তবয়স্কের কাছে, যে চেয়ে নেয়। ইবরাহীম (আঃ) এক নিঃশ্বাসে দুই অংশ জুড়ে দেন: যিনি আমাকে সৃষ্টি করেছেন, তিনিই আমাকে পথ দেখান। পাঠকও কঠিন কোনো সিদ্ধান্ত নিতে পারেন এই একই ক্রমে: আগে মনে করবেন কে তাঁকে বানিয়েছেন, তারপর সেই রবের কাছে পথ চাইবেন।"
+          }
+        ]
+      }
+    ]
+  },
   "26:80": {
     "sections": [
       {

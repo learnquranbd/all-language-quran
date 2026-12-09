@@ -50091,6 +50091,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Refusing one truthful word refuses more than one speaker: all that the word carries, and all who will repeat it. Weigh what you are turning away before you turn.",
     "lessonBn": "একটি সত্য কথা ফিরিয়ে দেওয়া মানে শুধু একজন বক্তাকে ফেরানো নয়, সেই কথার ভেতরের সবকিছু আর যারা তা আবার বলবে তাদের সবাইকে ফেরানো। ফেরানোর আগে ওজন করে দেখুন কী ফেরাচ্ছেন।"
+  },
+  "26:78": {
+    "reflectionEn": "He has just told his people that everything they worship is an enemy to him, except the Lord of the worlds. Then he says who that Lord is, in four Arabic words: the One who created me, and He guides me. The making is spoken of as done, in the past. The guiding is spoken of as now, still going on while he speaks. He does not say that he found the way, or reasoned it out. He was right, and he stood alone, yet he gave the credit to the One who made him. Where do I really look for direction: in prayer only, or in my work, my money and my choices too? And when I speak of being guided, do I talk as if I own it?",
+    "reflectionBn": "এইমাত্র তিনি নিজের জাতিকে বলে দিয়েছেন, তারা যাদের পূজা করে তারা সবাই তাঁর শত্রু, কেবল বিশ্বজগতের রব ছাড়া। এবার জানালেন সেই রব কে, আরবিতে মাত্র চার শব্দে: যিনি আমাকে সৃষ্টি করেছেন, তিনিই আমাকে পথ দেখান। সৃষ্টির কথা এসেছে অতীত কালে, কাজটা হয়ে গেছে। পথ দেখানোর কথা এসেছে বর্তমানে, তিনি কথা বলছেন আর সে কাজ তখনো চলছে। তিনি বলেননি, পথটা আমি নিজে খুঁজে পেয়েছি বা যুক্তি খাটিয়ে বের করেছি। তিনি সঠিক ছিলেন, একা দাঁড়িয়ে ছিলেন, তবু কৃতিত্বটা দিলেন তাঁকেই, যিনি তাঁকে বানিয়েছেন। আমি আসলে দিশা খুঁজি কোথায়? শুধু নামাজে, নাকি কাজে, টাকাপয়সায় আর নিজের সিদ্ধান্তেও? আর হিদায়াত পাওয়ার কথা যখন বলি, তখন কি এমনভাবে বলি যেন জিনিসটা আমার নিজের সম্পত্তি?",
+    "pointsEn": [
+      "When did I last ask the One who made me for direction in a decision that seemed purely worldly?",
+      "Do I treat guidance as something I received once, or as something I need to be given again today?",
+      "The last time I turned out to be right, whom did I credit: myself, or Allah?",
+      "Which part of my life, my speech, my work or my family, have I quietly kept outside the reach of His guidance?",
+      "If my Creator knows what I was made for, what am I spending myself on that He did not make me for?"
+    ],
+    "pointsBn": [
+      "যিনি আমাকে বানিয়েছেন, নিছক দুনিয়াবি মনে হওয়া কোনো সিদ্ধান্তে শেষ কবে তাঁর কাছে দিশা চেয়েছি?",
+      "হিদায়াতকে কি আমি একবার পেয়ে যাওয়া জিনিস ভাবি, নাকি এমন কিছু, যা আজও নতুন করে চেয়ে নিতে হয়?",
+      "শেষবার যখন আমার কথাটাই সঠিক প্রমাণিত হলো, কৃতিত্ব দিলাম কাকে: নিজেকে, নাকি আল্লাহকে?",
+      "আমার কথাবার্তা, কাজকর্ম বা পরিবার, জীবনের কোন অংশটা আমি চুপচাপ তাঁর হিদায়াতের নাগালের বাইরে রেখে দিয়েছি?",
+      "আমাকে কীসের জন্য বানানো হয়েছে, আমার স্রষ্টা তা জানেন। তাহলে যে কাজের জন্য তিনি আমাকে বানাননি, তাতে আমি নিজেকে কতটা খরচ করছি?"
+    ],
+    "lessonEn": "The One who created you is the One who guides you; look to Him for direction in every part of life, and credit Him, not yourself, when you find the way.",
+    "lessonBn": "যিনি আপনাকে সৃষ্টি করেছেন, তিনিই আপনাকে পথ দেখান। জীবনের প্রতিটি ক্ষেত্রে দিশার জন্য তাঁর দিকে তাকান, আর পথ খুঁজে পেলে কৃতিত্ব নিজেকে নয়, তাঁকেই দিন।"
   }
 };
 
