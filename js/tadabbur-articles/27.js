@@ -4723,6 +4723,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Questions Stop",
+          "bn": "যেখানে প্রশ্নমালা থামে"
+        },
+        "p": [
+          {
+            "en": "Our verse is the fifth and last of those that open with amman, He who, in answer to the question put in 27:59; the articles on 27:60 and 27:62 have already traced that frame. Here the evidence comes as two works. One spans the whole life of creation: He begins it, then repeats it. The other reaches every table each day: He provides for you from the sky and from the earth. Then the refrain heard in all five returns, a-ilahun ma'a Allah, is there a god with Allah?",
+            "bn": "'আম্মান' (নাকি তিনি, যিনি) দিয়ে শুরু হওয়া আয়াতগুলোর পঞ্চম ও শেষটি এই আয়াত। সবগুলোই ২৭:৫৯ আয়াতের প্রশ্নের জবাব, আর সেই কাঠামো ২৭:৬০ ও ২৭:৬২ আয়াতের প্রবন্ধে আগেই আলোচিত হয়েছে। এখানে প্রমাণ আসে দুটি কাজের রূপে। একটি গোটা সৃষ্টির জীবন জুড়ে: তিনি সৃষ্টির সূচনা করেন, তারপর তার পুনরাবৃত্তি করেন। অন্যটি রোজ প্রতিটি দস্তরখানে পৌঁছায়: আকাশ ও জমিন থেকে তিনি মানুষের রিযিক জোগান। তারপর ফিরে আসে সেই প্রশ্ন, যা পাঁচটি আয়াতেই শোনা যায়: আ-ইলাহুম মাআল্লাহ, আল্লাহর সঙ্গে কি আর কোনো ইলাহ আছে?"
+          },
+          {
+            "en": "What changes is the close. The four verses before it each end with a remark. 27:60 says they are a people who set up equals; 27:61, that most of them do not know; 27:62, that little do you remember; 27:63, that Allah is high above what they associate with Him. This verse ends instead with a command handed to the Prophet ﷺ: qul hatu burhanakum in kuntum sadiqin, say: bring your proof, if you are truthful. After four descriptions comes a demand, and the series turns from showing its evidence to asking the other side for theirs.",
+            "bn": "বদলায় শুধু শেষটা। আগের চারটি আয়াতের প্রত্যেকটি শেষ হয় একটি মন্তব্যে। ২৭:৬০ বলে, তারা এমন সম্প্রদায় যারা সমকক্ষ দাঁড় করায়। ২৭:৬১ বলে, তাদের অধিকাংশই জানে না। ২৭:৬২ বলে, অতি সামান্যই তোমরা উপদেশ গ্রহণ কর। ২৭:৬৩ বলে, তারা যা শরীক করে আল্লাহ তার বহু ঊর্ধ্বে। এ আয়াত কিন্তু থামে নবী ﷺ-এর হাতে তুলে দেওয়া এক নির্দেশে: কুল হাতূ বুরহানাকুম ইন কুনতুম সাদিকীন, বল, সত্যবাদী হলে তোমাদের প্রমাণ নিয়ে এসো। চারটি বর্ণনার পর আসে একটি দাবি। নিজের প্রমাণ দেখানো শেষ, এবার অন্য পক্ষের প্রমাণ চাওয়ার পালা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who, Not a Second Question",
+          "bn": "দ্বিতীয় প্রশ্ন নয়, 'যিনি'"
+        },
+        "p": [
+          {
+            "en": "At-Tabari ends his comment on this verse with a note on grammar. The man in amman, and the ma in amma yushrikun at 27:59, together with the verses after it up to wa man yarzuqukum mina s-sama'i wa-l-ard, carry the sense of alladhi, the one who, and not the sense of a question. His reason is a rule: a question does not enter upon a question. In other words, am already asks, so the word after it names the One asked about.",
+            "bn": "এ আয়াতের আলোচনা তাবারী শেষ করেন ব্যাকরণের একটি টীকা দিয়ে। 'আম্মান'-এর 'মান', ২৭:৫৯ আয়াতের 'আম্মা ইউশরিকূন'-এর 'মা', আর পরের আয়াতগুলোতে 'ওয়া মান ইয়ারযুকুকুম মিনাস সামায়ি ওয়াল আরদ' পর্যন্ত এ শব্দগুলোর অর্থ 'আল্লাযী', অর্থাৎ যিনি বা যা। এগুলো প্রশ্নবোধক নয়। কারণ হিসেবে তিনি একটি নিয়ম বলেন: প্রশ্নের উপর প্রশ্ন বসে না। সোজা কথায়, 'আম' শব্দটিই প্রশ্ন করছে। তাই তার পরের শব্দ আবার প্রশ্ন করে না, সে কেবল তাঁর পরিচয় দেয়, যাঁকে ঘিরে প্রশ্নটা।"
+          },
+          {
+            "en": "Two details follow from his wording. The stretch he describes ends with a clause from this very verse, so in his reading the run of amman closes here. And our verse holds two such words, not one: amman yabda'u, He who begins, and wa man yarzuqukum, and He who provides; his note covers both. The paraphrases of al-Muyassar and as-Sa'di put the same alladhi into their own sentences. Al-Muyassar opens, 'And ask them: who is the one who originates creation', and as-Sa'di, 'Who is he who begins creation?'",
+            "bn": "তাঁর কথা থেকে দুটি বিষয় বেরিয়ে আসে। তিনি যে অংশের কথা বলেন, তা শেষ হয় এই আয়াতেরই একটি বাক্যাংশে। ফলে তাঁর পাঠে 'আম্মান'-এর ধারা এখানেই থামে। আর এ আয়াতে এমন শব্দ একটি নয়, দুটি: 'আম্মান ইয়াবদাউ', যিনি সূচনা করেন, এবং 'ওয়া মান ইয়ারযুকুকুম', আর যিনি রিযিক দেন। তাঁর টীকা দুটোকেই ধরে। মুয়াসসার আর সা'দীর ব্যাখ্যাতেও নিজ নিজ বাক্যে সেই 'আল্লাযী' এসেছে। মুয়াসসার শুরু করেন এভাবে: 'আর তাদের জিজ্ঞেস কর, কে সেই সত্তা যিনি সৃষ্টিকে অস্তিত্বে আনেন'। সা'দী লেখেন: 'কে তিনি, যিনি সৃষ্টির সূচনা করেন?'"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made With No Pattern Before",
+          "bn": "আগের কোনো নমুনা ছাড়াই"
+        },
+        "p": [
+          {
+            "en": "Yabda'u al-khalq, He begins creation. At-Tabari explains the beginning with two verbs: yunshi'uhu min ghayr asl, He brings it into being from no prior basis, and yabtadi'uhu, He originates it. As-Sa'di uses three: He begins creation, brings created things into being, and starts their making. Al-Muyassar keeps to one, yunshi'u al-khalq, He originates creation. Of these, at-Tabari's min ghayr asl is the sharpest. Before the first making there was nothing to start from and nothing to copy.",
+            "bn": "ইয়াবদাউল খালক, তিনি সৃষ্টির সূচনা করেন। তাবারী এই সূচনাকে খোলেন দুটি ক্রিয়ায়: 'ইউনশিউহু মিন গাইরি আসল', কোনো পূর্বভিত্তি ছাড়াই তিনি তা অস্তিত্বে আনেন, আর 'ইয়াবতাদিউহু', তিনিই তার উদ্ভাবক। সা'দী ব্যবহার করেন তিনটি: তিনি সৃষ্টির সূচনা করেন, সৃষ্টবস্তুকে অস্তিত্ব দেন, তাদের গঠনের শুরু করেন। মুয়াসসার থাকেন একটিতে: 'ইউনশিউল খালক', তিনি সৃষ্টিকে অস্তিত্বে আনেন। এদের মধ্যে তাবারীর 'মিন গাইরি আসল' কথাটাই সবচেয়ে ধারালো। প্রথম সৃষ্টির আগে এমন কিছু ছিল না, যা থেকে শুরু করা যায় বা যার নকল করা যায়।"
+          },
+          {
+            "en": "Ibn Kathir begins with the source of the act: it is He who, bi-qudratihi wa sultanihi, by His power and His authority, begins creation and then repeats it. He sets two verses beside this one. One is 85:12 and 85:13, where He is the One who begins and repeats. The other is 30:27, whose wording is nearly ours: wa huwa alladhi yabda'u l-khalqa thumma yu'iduh, and He is the one who begins creation, then repeats it. There the words are a statement; here they are a question.",
+            "bn": "ইবন কাসীর শুরু করেন কাজটির উৎস দিয়ে: তিনিই নিজের কুদরত ও কর্তৃত্বে (বিকুদরাতিহী ওয়া সুলতানিহী) সৃষ্টির সূচনা করেন, তারপর তার পুনরাবৃত্তি করেন। এর পাশে তিনি আরও দুটি আয়াত রাখেন। একটি ৮৫:১২ ও ৮৫:১৩, যেখানে বলা হয়েছে তিনিই সূচনা করেন, তিনিই পুনরাবৃত্তি করেন। অন্যটি ৩০:২৭, যার শব্দ প্রায় হুবহু এ আয়াতের: ওয়া হুয়াল্লাযী ইয়াবদাউল খালকা সুম্মা ইউঈদুহু, তিনিই সৃষ্টির সূচনা করেন, তারপর তার পুনরাবৃত্তি করেন। সেখানে কথাটা বিবৃতি, এখানে প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Undone, Then Made Again",
+          "bn": "বিলীন করে আবার গড়া"
+        },
+        "p": [
+          {
+            "en": "Thumma yu'iduh, then He repeats it. At-Tabari does not move straight from the first making to the second. He places a stage between them: He originates it, then annihilates it when He wills, yufnihi idha sha'a, then repeats it when He wills, kahay'atihi qabla an yufniyahu, in the form it had before He annihilated it. Al-Muyassar keeps the same order in fewer words: He originates creation, then annihilates it when He wills, then repeats it. At-Tabari is the one who says outright that what returns, returns in its earlier form.",
+            "bn": "সুম্মা ইউঈদুহু, তারপর তিনি তার পুনরাবৃত্তি করেন। প্রথম সৃষ্টি থেকে তাবারী সরাসরি দ্বিতীয়টিতে যান না। মাঝখানে একটি ধাপ রাখেন। তিনি সৃষ্টি করেন, তারপর যখন চান বিলীন করে দেন (ইউফনীহি ইযা শাআ), তারপর যখন চান আবার ফিরিয়ে আনেন, বিলীন করার আগে যে আকৃতিতে ছিল সেই আকৃতিতেই (কাহাইআতিহী কাবলা আন ইউফনিয়াহু)। মুয়াসসার কম কথায় একই ক্রম রাখেন: তিনি সৃষ্টিকে অস্তিত্বে আনেন, যখন চান বিলীন করেন, তারপর আবার ফিরিয়ে আনেন। যা ফিরে আসে তা আগের আকৃতিতেই ফেরে, এ কথা স্পষ্ট করে বলেন তাবারী।"
+          },
+          {
+            "en": "Others name the moment of the return. Al-Baghawi glosses the repeating in two words, ba'd al-mawt, after death. As-Sa'di places it yawm al-ba'th wa-n-nushur, on the Day of the Raising and the Gathering. The two kinds of comment sit side by side. At-Tabari and al-Muyassar trace the sequence: making, ending, making again. Al-Baghawi and as-Sa'di say where the second making falls. For any listener that places it on the far side of his own death.",
+            "bn": "অন্যরা ফিরিয়ে আনার সময়টার নাম বলেন। বাগাভী পুনরাবৃত্তির ব্যাখ্যা দেন দুই শব্দে: বা'দাল মাওত, মৃত্যুর পর। সা'দী তা রাখেন 'ইয়াওমাল বা'সি ওয়ান নুশূর'-এ, পুনরুত্থান ও সমাবেশের দিনে। দুই ধরনের ব্যাখ্যা পাশাপাশি বসে যায়। তাবারী আর মুয়াসসার ক্রমটা দেখান: গড়া, বিলীন করা, আবার গড়া। বাগাভী আর সা'দী দেখান দ্বিতীয় গড়া কোথায় এসে পড়ে। যে কোনো শ্রোতার জন্য তার মানে, আবার গড়ার মুহূর্তটা রয়েছে তার নিজের মৃত্যুর ওপারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Deniers About the Return",
+          "bn": "অস্বীকারকারীর সামনে ফেরার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A question hides inside this verse. The people addressed did not accept the raising; a few verses on, the surah records them calling it legends of the former peoples (27:67 and 27:68). Why, then, does a list of things they are asked to concede include He repeats it? Al-Qurtubi meets this at the start of his comment: kanu yuqirruna annahu al-khaliq ar-raziq, fa-alzamahum al-i'ada. They used to acknowledge that He is the Creator and the Provider, so He held them bound by that to the repeating.",
+            "bn": "আয়াতের ভেতরে একটা প্রশ্ন লুকিয়ে আছে। যাদের সম্বোধন করা হচ্ছে, তারা পুনরুত্থান মানত না। কয়েক আয়াত পরেই সূরাটি তাদের কথা তুলে ধরে: এসব পূর্বকালের কাহিনি ছাড়া কিছু নয় (২৭:৬৭ ও ২৭:৬৮)। তাহলে যেসব কথা তাদের দিয়ে স্বীকার করানো হচ্ছে, তার তালিকায় 'তিনি তার পুনরাবৃত্তি করেন' কেন? কুরতুবী তাঁর আলোচনার শুরুতেই এর জবাব দেন: কানূ ইউকিররূনা আন্নাহুল খালিকুর রাযিক, ফাআলযামাহুমুল ই'আদা। তারা মানত যে তিনিই স্রষ্টা, তিনিই রিযিকদাতা। তাই সেই স্বীকারোক্তি দিয়েই তিনি পুনরাবৃত্তির কথাটা তাদের উপর অনিবার্য করে দিলেন।"
+          },
+          {
+            "en": "He then gives the link: if He is able to begin, the ability to repeat follows of necessity, wa huwa ahwanu 'alayh, and that is easier for Him, the words of 30:27. On this reading the verse asks the hearers to grant nothing new. It takes what they already granted, that He made them and feeds them, and shows what that admission carries inside it. Al-Qurtubi's gloss on the refrain then gathers all four works into a single question: is there a god with Allah who creates, provides, begins and repeats?",
+            "bn": "তারপর এক বাক্যে তিনি যোগসূত্রটা দেখান: যিনি শুরু করতে সক্ষম, আবার গড়ার সক্ষমতা তাঁর থাকতেই হবে, 'ওয়া হুয়া আহওয়ানু আলাইহ', আর সেটা তাঁর জন্য আরও সহজ। শব্দগুলো ৩০:২৭ আয়াতের। এ পাঠে আয়াতটি শ্রোতার কাছে নতুন কোনো স্বীকৃতি চায় না। তারা আগেই যা মেনে নিয়েছে, অর্থাৎ তিনি তাদের সৃষ্টি করেছেন আর তিনিই খাওয়ান, সেটুকু নিয়েই দেখিয়ে দেয় ওই স্বীকারোক্তির ভেতরে আর কী আছে। প্রশ্নবাক্যের ব্যাখ্যায় কুরতুবী চারটি কাজকে এক লাইনে জড়ো করেন: আল্লাহর সঙ্গে কি এমন কোনো ইলাহ আছে, যে সৃষ্টি করে, রিযিক দেয়, সূচনা করে ও পুনরাবৃত্তি করে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain From Above, Crops From Below",
+          "bn": "উপরে বৃষ্টি, নিচে ফসল"
+        },
+        "p": [
+          {
+            "en": "Wa man yarzuqukum mina s-sama'i wa-l-ard, and He who provides for you from the sky and the earth. The commentators read the pair alike. At-Tabari: from the one He sends down al-ghayth, the rain, and from the other He grows plants, li-aqwatikum wa aqwati an'amikum, for your food and the food of your cattle. Al-Muyassar: from the sky by sending down rain, and from the earth by growing crops and more besides. Al-Baghawi: from the sky the rain, from the earth the plants. As-Sa'di: by rain and by plants.",
+            "bn": "ওয়া মান ইয়ারযুকুকুম মিনাস সামায়ি ওয়াল আরদ, আর যিনি আকাশ ও পৃথিবী থেকে তোমাদের রিযিক দেন। জোড়াটি তাফসীরকারেরা একইভাবে পড়েন। তাবারী বলেন: একটি থেকে তিনি নামান 'গাইস', অর্থাৎ বৃষ্টি, আর অন্যটি থেকে উদগত করেন উদ্ভিদ, 'লিআকওয়াতিকুম ওয়া আকওয়াতি আনআমিকুম', তোমাদের খাবার আর তোমাদের গবাদিপশুর খাবারের জন্য। মুয়াসসার: আকাশ থেকে বৃষ্টি নামিয়ে, আর মাটি থেকে ফসল ও আরও নানা কিছু গজিয়ে। বাগাভী: আকাশ থেকে বৃষ্টি, মাটি থেকে উদ্ভিদ। সা'দী: বৃষ্টি আর উদ্ভিদ দিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir reads the provision the same way, as the rain He sends down from the sky and the barakat al-ard, the blessings of the earth, that He makes grow. He cites 86:11 and 86:12, by the sky which gives rain again and again, and the earth which splits, and a line found word for word in both 34:2 and 57:4: He knows what goes into the earth and what comes out of it, what comes down from the sky and what rises into it. His Arabic edition keys it to 57:4, the English abridgement to 34:2.",
+            "bn": "ইবন কাসীরও রিযিককে একইভাবে পড়েন: আকাশ থেকে যে বৃষ্টি তিনি নামান, আর মাটির যে বরকত (বারাকাতুল আরদ) তিনি উদগত করেন। তিনি উদ্ধৃত করেন ৮৬:১১ ও ৮৬:১২: শপথ আকাশের, যা বারবার বৃষ্টি দেয়, আর শপথ পৃথিবীর, যা বিদীর্ণ হয়। সঙ্গে আনেন এমন একটি বাক্য, যা হুবহু আছে ৩৪:২ ও ৫৭:৪ দুই জায়গাতেই: মাটিতে যা প্রবেশ করে আর তা থেকে যা বের হয়, আকাশ থেকে যা নামে আর তাতে যা ওঠে, তিনি সব জানেন। তাঁর আরবি সংস্করণে বাক্যটির সূত্র ৫৭:৪, ইংরেজি সংক্ষিপ্ত সংস্করণে ৩৪:২।"
+          },
+          {
+            "en": "Then he traces the path the water takes. In the Arabic, He sends down blessed water from the sky and settles it in the earth, fa-yuskinuhu fi l-ard; the English abridgement adds that it then comes forth as springs. By it He brings out kinds of crops, fruits and flowers in many colours. He closes with 20:54: eat and pasture your cattle; in that are signs for people of understanding. Like at-Tabari's gloss, it counts the herds' food within the provision.",
+            "bn": "তারপর তিনি পানির পথটা দেখান। আরবি পাঠে আছে: তিনি আকাশ থেকে বরকতময় পানি নামান, তারপর তা মাটিতে স্থির করে রাখেন (ফাইউসকিনুহু ফিল আরদ)। ইংরেজি সংক্ষিপ্ত সংস্করণ যোগ করে, পরে তা ঝরনা হয়ে বেরিয়ে আসে। সেই পানি দিয়ে তিনি নানা রঙের ফসল, ফল আর ফুল বের করে আনেন। শেষে তিনি আনেন ২০:৫৪: তোমরা খাও, আর তোমাদের পশু চরাও; নিশ্চয়ই এতে বুদ্ধিমানদের জন্য নিদর্শন আছে। তাবারীর ব্যাখ্যার মতো সেই আয়াতও পশুর খাবারকে রিযিকের মধ্যেই গোনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Did This, Who Is Worshipped",
+          "bn": "কে করেছে, নাকি কার ইবাদত"
+        },
+        "p": [
+          {
+            "en": "A-ilahun ma'a Allah, is there a god with Allah? Ibn Kathir gives the question two senses and leaves both standing. On the first, it asks whether any god besides Him did this: fa'ala hadha. On the second, brought in as the other view, wa 'ala l-qawli l-akhar, it asks whether any god is to be worshipped beside Him: yu'bad. The English abridgement renders the pair as 'who did this' and, 'according to another interpretation', 'after this (who could be worth worship)'. He states no preference, and this article settles none.",
+            "bn": "আ-ইলাহুম মাআল্লাহ, আল্লাহর সঙ্গে কি আর কোনো ইলাহ আছে? ইবন কাসীর প্রশ্নটির দুটি অর্থ দেন, আর দুটিই রেখে দেন। প্রথম অর্থে প্রশ্নটা হলো, তিনি ছাড়া আর কোনো ইলাহ কি এটা করেছে: 'ফাআলা হাযা'। দ্বিতীয় অর্থটি তিনি আনেন 'অন্য মত অনুযায়ী' (ওয়া আলাল কাওলিল আখার) বলে: তাঁর সঙ্গে আর কোনো ইলাহ কি ইবাদত পাওয়ার যোগ্য: 'ইউ'বাদ'। ইংরেজি সংক্ষিপ্ত সংস্করণে জোড়াটি এসেছে এভাবে: 'কে এটা করেছে', আর 'অন্য ব্যাখ্যা অনুযায়ী', 'এরপর কে ইবাদতের যোগ্য হতে পারে'। তিনি কোনোটিকে প্রাধান্য দেন না, এ প্রবন্ধও কোনোটির পক্ষ নেয় না।"
+          },
+          {
+            "en": "The other commentators gloss the question without taking up the two views. At-Tabari asks about the doing: is there a god besides Allah who does that? Al-Qurtubi does the same with four verbs: who creates, provides, begins and repeats. As-Sa'di adds ability: doing that and able to do it? Al-Muyassar's sentence holds both senses at once. Its noun is ma'bud, one who is worshipped, and its verb is the doing: is there an object of worship besides Allah who does that? In his one sentence the two senses meet.",
+            "bn": "অন্য তাফসীরকারেরা এই দুই মতের আলোচনায় না গিয়েই প্রশ্নটির ব্যাখ্যা দেন। তাবারী জিজ্ঞেস করেন কাজটি নিয়ে: আল্লাহ ছাড়া এমন কোনো ইলাহ কি আছে, যে এসব করে? কুরতুবীও তাই করেন, চারটি ক্রিয়া দিয়ে: যে সৃষ্টি করে, রিযিক দেয়, সূচনা করে, পুনরাবৃত্তি করে। সা'দী যোগ করেন সক্ষমতা: যে এটা করে এবং করতে সক্ষম? মুয়াসসারের বাক্যে দুটি অর্থই একসঙ্গে আছে। তাঁর বিশেষ্য 'মা'বূদ', যার ইবাদত করা হয়, আর ক্রিয়াটি কাজের: আল্লাহ ছাড়া কোনো মা'বূদ কি আছে, যে এটা করে? তাঁর একটি বাক্যেই দুই অর্থ মিলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim Owes Its Proof",
+          "bn": "দাবির ঘাড়ে প্রমাণের দায়"
+        },
+        "p": [
+          {
+            "en": "Qul hatu burhanakum, say: bring your proof. At-Tabari makes the command answer a claim. If they assert that a god other than Allah does this, aw shay'an minhu, or any part of it, then say to them, O Muhammad ﷺ: bring your argument that something besides Allah does it, if you are truthful in your claim. Al-Qurtubi gives two objects for the proof: your argument that I have a partner, or your argument that anyone other than Allah made a single one of these things. Both set the bar at one share, not the whole.",
+            "bn": "কুল হাতূ বুরহানাকুম, বল, তোমাদের প্রমাণ নিয়ে এসো। তাবারী নির্দেশটিকে একটি দাবির জবাব হিসেবে পড়েন। তারা যদি দাবি করে যে আল্লাহ ছাড়া অন্য কোনো ইলাহ এসব করে, 'আও শাইআন মিনহু', কিংবা এর কোনো অংশও করে, তাহলে হে মুহাম্মাদ ﷺ, তাদের বল: আল্লাহ ছাড়া অন্য কিছু এসব করে, এর পক্ষে তোমাদের দলিল আনো, যদি নিজেদের দাবিতে সত্যবাদী হও। কুরতুবী প্রমাণের দুটি বিষয় বলেন। হয় আমার কোনো শরীক আছে, তার দলিল; নয়তো আল্লাহ ছাড়া কেউ এসবের একটি জিনিসও বানিয়েছে, তার দলিল। দুজনেই মানদণ্ড রাখেন একটিমাত্র অংশে, পুরোটায় নয়।"
+          },
+          {
+            "en": "The others name the claim itself. Al-Muyassar: if you are truthful in your assertion that Allah has a partner in His dominion and in His worship, fi mulkihi wa 'ibadatih. Al-Baghawi: your argument for your saying that there is another god with Allah. Ibn Kathir: proof of the soundness of what you claim, the worship of other gods. Then he adds: wa qad 'ulima annahu la hujjata lahum wa la burhan, and it is known that they have no argument and no proof. He cites 23:117: whoever calls on another god with Allah has no proof for it.",
+            "bn": "অন্যরা দাবিটার নাম বলেন। মুয়াসসার: তোমরা যদি এ কথায় সত্যবাদী হও যে আল্লাহর রাজত্বে ও ইবাদতে তাঁর শরীক আছে (ফী মুলকিহী ওয়া ইবাদাতিহী)। বাগাভী: আল্লাহর সঙ্গে আরেক ইলাহ আছে, তোমাদের এ কথার দলিল। ইবন কাসীর: অন্য ইলাহদের ইবাদতের যে দাবি তোমরা কর, তার সঠিকতার প্রমাণ। তারপর তিনি যোগ করেন: 'ওয়া কাদ উলিমা আন্নাহু লা হুজ্জাতা লাহুম ওয়া লা বুরহান', আর জানা কথা, তাদের কোনো দলিল নেই, কোনো প্রমাণও নেই। সঙ্গে আনেন ২৩:১১৭: যে আল্লাহর সঙ্গে অন্য ইলাহকে ডাকে, তার পক্ষে তার কাছে কোনো প্রমাণ নেই।"
+          },
+          {
+            "en": "As-Sa'di spells out the logic of the demand. Suppose you say the idols have a share with Him in any of this. Then that is mujarrad da'wa, a bare claim, so make it good with proof. Otherwise, know that you are in falsehood with no argument, and return to al-adilla al-yaqiniyya, the certain evidences, and the decisive proofs, which show that Allah alone disposes of all things and alone deserves every kind of worship. On his reading the burden rests on the claimant; the verse has already laid out its own evidence.",
+            "bn": "দাবির পেছনের যুক্তিটা খুলে বলেন সা'দী। ধরা যাক, তোমরা বলছ মূর্তিগুলোর এসবের কোনো কিছুতে তাঁর সঙ্গে অংশীদারি আছে। সেটা তাহলে 'মুজাররাদ দা'ওয়া', নিছক দাবি। প্রমাণ দিয়ে তা সত্য করে দেখাও। নইলে জেনে রাখ, তোমরা বাতিলের উপর আছ, তোমাদের কোনো দলিল নেই। তাহলে ফিরে এসো 'আল-আদিল্লাতুল ইয়াকীনিয়্যা', নিশ্চিত দলিল আর অকাট্য প্রমাণের দিকে, যা দেখায় সব কিছুর পরিচালনা একা আল্লাহর হাতে, আর সব ধরনের ইবাদত একমাত্র তাঁরই প্রাপ্য। তাঁর পাঠে প্রমাণের দায় দাবিদারের ঘাড়ে। আর নিজের পক্ষের প্রমাণ আয়াতটি আগেই সামনে রেখে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Demand, Turned Inward",
+          "bn": "একই দাবি, নিজের দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse records a challenge put to those who set up partners with Allah when it was revealed, and it describes only what it describes. It names no group of today and licenses nothing against any living person or community. Its own form points the other way: it does not close a dispute by force, but asks for evidence and waits for it. As-Sa'di's last words on it are an invitation, not a sentence: return to the certain proofs. Whoever carries this verse into an argument should carry its manner with it too.",
+            "bn": "আয়াতটি বর্ণনা করে একটি চ্যালেঞ্জ, যা নাযিলের সময় আল্লাহর সঙ্গে শরীক সাব্যস্তকারীদের সামনে রাখা হয়েছিল। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। আজকের কোনো দলের নাম এতে নেই, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। এর গঠন বরং উল্টো দিকে ইশারা করে। জোর খাটিয়ে বিতর্ক শেষ করে না, প্রমাণ চায় আর তার অপেক্ষা করে। সা'দীর শেষ কথাও রায় নয়, আহ্বান: নিশ্চিত দলিলের দিকে ফিরে এসো। কেউ এ আয়াত নিয়ে তর্কে নামলে তার আদবটুকুও সঙ্গে নেওয়া চাই।"
+          },
+          {
+            "en": "The demand also turns inward. The proofs the verse sets on its own side are not hidden: a life that was once nothing, a return that has been promised, rain that comes down, a crop that comes up, cattle that graze. A believer who never looks at these holds the right answer without its reasons. Asking for proof is the verse's challenge to others; noticing the proof is its gift to the one who already believes. Every meal is a small chance to read its second half again.",
+            "bn": "দাবিটা নিজের দিকেও ফেরে। আয়াত নিজের পক্ষে যে প্রমাণ রাখে, তা লুকানো নয়: একসময় যে জীবন কিছুই ছিল না, যে প্রত্যাবর্তনের ওয়াদা দেওয়া হয়েছে, যে বৃষ্টি নামে, যে ফসল ওঠে, যে পশু চরে। যে মুমিন কখনো এগুলোর দিকে তাকায়নি, সঠিক উত্তর তার হাতে আছে ঠিকই, কিন্তু আয়াত তার পক্ষে যে যুক্তি দেয়, তা সে দেখে নেয়নি। প্রমাণ চাওয়া অন্যদের প্রতি আয়াতের চ্যালেঞ্জ। প্রমাণটা চোখে পড়া, যে আগে থেকেই ঈমান এনেছে তার জন্য উপহার। প্রতিবার খেতে বসা এ আয়াতের দ্বিতীয় অর্ধেকটা আবার পড়ার একটা ছোট সুযোগ।"
+          }
+        ]
+      }
+    ]
+  },
   "27:66": {
     "sections": [
       {

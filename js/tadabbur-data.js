@@ -50651,6 +50651,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your Lord's bounty reaches you even in the time He grants. Do not grow so busy with His gifts that you forget the Giver; thank Him by worshipping Him alone.",
     "lessonBn": "আপনার রবের অনুগ্রহ আপনাকে দেওয়া সময়টুকুতেও পৌঁছায়। তাঁর দানে এতটা ব্যস্ত হবেন না যে দাতাকেই ভুলে যান। শুধু তাঁরই ইবাদত করে তাঁর শোকর আদায় করুন।"
+  },
+  "27:64": {
+    "reflectionEn": "Five verses in a row ask the same thing: is there a god with Allah? This fifth time, the asking ends in a demand. He begins creation and will repeat it. He feeds you with rain sent down from the sky and growth brought up from the earth. Then the Prophet ﷺ is told to say: bring your proof, if you are truthful. The demand is small. No rival is asked to have done all of this; a single share would be enough, and none is shown. So the verse turns toward me. What do I lean on as if it could begin me, bring me back or feed me? And could I show the proofs of my own faith, or only repeat its words?",
+    "reflectionBn": "পরপর পাঁচটি আয়াত একই প্রশ্ন করে: আল্লাহর সঙ্গে আর কোনো ইলাহ আছে কি? পঞ্চমবারে এসে প্রশ্নটা একটা দাবিতে গিয়ে থামে। তিনি সৃষ্টির সূচনা করেন, আবার তার পুনরাবৃত্তিও ঘটাবেন। আকাশ থেকে বৃষ্টি নামিয়ে আর মাটি থেকে ফসল তুলে তিনিই আপনাকে খাওয়ান। তারপর নবী ﷺ-কে বলতে বলা হয়: সত্যবাদী হলে তোমাদের প্রমাণ নিয়ে এসো। দাবিটা খুব বড় নয়। প্রতিদ্বন্দ্বীকে এর সবটুকু করে দেখাতে হবে না, সামান্য একটা ভাগ দেখালেই চলে। অথচ সেটুকুও কেউ দেখাতে পারে না। তাই আয়াতটি এবার আমার দিকে ফেরে। কীসের উপর আমি এমনভাবে ভর দিই, যেন সে আমাকে শুরু করতে পারে, ফিরিয়ে আনতে পারে বা খাওয়াতে পারে? আর নিজের ঈমানের প্রমাণগুলো কি আমি দেখাতে পারি, নাকি শুধু তার বুলিগুলোই আওড়াই?",
+    "pointsEn": [
+      "What do I count on for my provision in a way that quietly leaves Allah out of the account?",
+      "If someone asked me today for the proof behind my faith, could I point to the signs this verse names, or only to what I was told?",
+      "If I asked my hopes and fears, as this verse asks, to show even a small share in what Allah does, which of them would fall apart?",
+      "When I eat today, will I remember the rain that came down and the crop that came up, and who sent both?",
+      "If He who began me will bring me back, what do I want to be found carrying when He does?"
+    ],
+    "pointsBn": [
+      "রিযিকের জন্য আমি কীসের উপর এমনভাবে ভরসা করি, যাতে হিসাব থেকে নিঃশব্দে আল্লাহই বাদ পড়ে যান?",
+      "আজ কেউ যদি আমার ঈমানের পেছনের প্রমাণ জানতে চায়, আমি কি এ আয়াতে বলা নিদর্শনগুলো দেখাতে পারব, নাকি শুধু শোনা কথাই বলব?",
+      "এ আয়াতের মতো আমিও যদি নিজের আশা আর ভয়গুলোর কাছে প্রমাণ চাই, আল্লাহর কাজে সামান্য একটা ভাগ দেখাতে বলি, তাহলে কোনগুলো টিকবে না?",
+      "আজ খেতে বসে কি মনে পড়বে, কোন বৃষ্টি নেমে এসেছিল আর কোন ফসল মাটি ফুঁড়ে উঠেছিল, আর দুটোই কে পাঠিয়েছেন?",
+      "যিনি আমাকে প্রথমবার সৃষ্টি করেছেন, তিনি যখন আবার ফিরিয়ে আনবেন, তখন আমার হাতে কী দেখতে চাই?"
+    ],
+    "lessonEn": "Ask every rival hope what this verse asks: did it begin you, can it bring you back, does it feed you? What can show no share deserves no share of your worship.",
+    "lessonBn": "এ আয়াত যা জিজ্ঞেস করে, আপনার প্রতিটি বিকল্প ভরসাকেও তা-ই জিজ্ঞেস করুন: সে কি আপনাকে শুরু করেছে, ফিরিয়ে আনতে পারবে, খাওয়ায়? যে কোনো ভাগ দেখাতে পারে না, আপনার ইবাদতের কোনো ভাগও তার প্রাপ্য নয়।"
   }
 };
 
