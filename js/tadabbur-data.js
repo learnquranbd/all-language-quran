@@ -48273,6 +48273,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Choose with care whom you follow, for followers go where their leader goes, and never mistake the power to pursue for safety from what Allah decrees.",
     "lessonBn": "কার পেছনে চলবেন তা ভেবেচিন্তে বাছুন, কারণ অনুসারীরা সেখানেই যায় যেখানে নেতা যায়। আর ধাওয়া করার শক্তিকে কখনো আল্লাহর ফয়সালা থেকে নিরাপত্তা ভাববেন না।"
+  },
+  "20:85": {
+    "reflectionEn": "Musa (AS) hurried ahead to meet his Lord, and on the mountain he was told what he could not yet see: We have tried your people after you, and the Sāmirī has led them astray. One short sentence, two hands at work. The trial is Allah's; the misleading is a man's, who offered a lowing calf to people who had only lately walked through the sea. They were not left without a guide, for his brother stayed among them. Still, a short absence was enough for a confident voice to fill the gap. So I ask what fills my own gaps. When the teacher I lean on is away, whose voice do I follow? And when a test arrives, do I know it for one?",
+    "reflectionBn": "রবের সঙ্গে সাক্ষাতের টানে মূসা (আঃ) আগেভাগে চলে গিয়েছিলেন। পাহাড়ে পৌঁছে তিনি এমন খবর শুনলেন, যা তখনো তাঁর চোখের আড়ালে: তোমার পরে আমি তোমার সম্প্রদায়কে পরীক্ষায় ফেলেছি, আর সামিরী তাদের পথভ্রষ্ট করেছে। ছোট্ট একটি বাক্য, অথচ তাতে দুই হাতের কাজ। পরীক্ষাটা আল্লাহর, আর বিপথে টানা এক মানুষের। সমুদ্র পার হয়ে আসা লোকদের সামনে সে হাজির করল হাম্বা রব তোলা এক বাছুর। তারা পথপ্রদর্শকহীন ছিল না, তাঁর ভাই তাদের মাঝেই ছিলেন। তবু অল্প দিনের অনুপস্থিতিতেই এক আত্মবিশ্বাসী গলা ফাঁকা জায়গাটা দখল করে নিল। তাই নিজেকে জিজ্ঞেস করি, আমার ফাঁকগুলো কী দিয়ে ভরে? যাঁর উপর ভরসা করি তিনি দূরে থাকলে আমি কার কথা মানি? আর পরীক্ষা এলে আমি কি তাকে পরীক্ষা বলে চিনতে পারি?",
+    "pointsEn": [
+      "When the person who usually keeps me steady is away, what habits or company do I drift toward?",
+      "Which voice in my life sounds so sure of itself that I have stopped checking what it says against what I know of Allah?",
+      "Can I name one recent hardship as a test, and say honestly whether I held firm in it?",
+      "When people around me go wrong, do I lay all the blame on whoever misled them, or also ask what my own part was?",
+      "If someone I respect came back after forty days, what would I want them to find me doing?"
+    ],
+    "pointsBn": [
+      "যে মানুষটি সাধারণত আমাকে স্থির রাখেন, তিনি দূরে থাকলে আমি কোন অভ্যাস বা কোন সঙ্গের দিকে গড়িয়ে যাই?",
+      "আমার জীবনে কোন গলাটা এত নিশ্চিত শোনায় যে, আল্লাহ সম্পর্কে যা জানি তার সঙ্গে মিলিয়ে দেখা আমি ছেড়েই দিয়েছি?",
+      "সাম্প্রতিক কোনো কষ্টকে কি আমি পরীক্ষা বলে চিহ্নিত করতে পারি, আর সত্যি করে বলতে পারি সেখানে আমি অটল ছিলাম কি না?",
+      "আশপাশের লোকেরা ভুল পথে গেলে আমি কি সব দোষ শুধু পথভ্রষ্টকারীর ঘাড়ে চাপাই, নাকি নিজের ভাগটাও খুঁজে দেখি?",
+      "শ্রদ্ধার কেউ চল্লিশ দিন পর ফিরে এলে আমাকে কী করতে দেখুক, আমি তা চাই?"
+    ],
+    "lessonEn": "A test often arrives in the gap a guide leaves behind. Know your Lord well enough that no confident voice can lead you astray while you wait.",
+    "lessonBn": "পথপ্রদর্শক সরে গেলে যে ফাঁক তৈরি হয়, পরীক্ষা প্রায়ই সেখানেই আসে। রবকে এতটা চিনে রাখুন, যাতে অপেক্ষার দিনগুলোতে কোনো আত্মবিশ্বাসী গলা আপনাকে বিপথে নিতে না পারে।"
   }
 };
 

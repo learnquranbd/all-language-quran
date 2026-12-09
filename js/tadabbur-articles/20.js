@@ -5611,6 +5611,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:85": {
+    "sections": [
+      {
+        "h": {
+          "en": "News Given on the Mountain",
+          "bn": "পাহাড়ে পাওয়া সংবাদ"
+        },
+        "p": [
+          {
+            "en": "Qala fa-inna qad fatanna qawmaka min ba'dika wa-adallahumu s-Samiri: He said, We have tried your people after you, and the Sāmirī has led them astray. Nine Arabic words, answering an exchange already under way. In 20:83 Allah asked Musa (AS) what had made him hasten ahead of his people, and in 20:84 Musa answered that they were close on his tracks. This verse is the reply to that answer, and it carries news Musa (AS) did not yet have: the people he described as close behind him had meanwhile been tried and led astray.",
+            "bn": "কালা ফাইন্না কাদ ফাতান্না কাওমাকা মিম বা'দিকা ওয়া আদাল্লাহুমুস সামিরী: তিনি বললেন, তোমার পরে আমি তোমার সম্প্রদায়কে পরীক্ষায় ফেলেছি, আর সামিরী তাদের পথভ্রষ্ট করেছে। আরবিতে নয়টি শব্দ, আর এগুলো চলমান এক কথোপকথনের জবাব। ২০:৮৩ আয়াতে আল্লাহ মূসা (আঃ)-কে জিজ্ঞেস করেছিলেন, সম্প্রদায়কে পেছনে রেখে তিনি এত তাড়াতাড়ি এলেন কেন। ২০:৮৪ আয়াতে মূসা জবাব দিলেন, তারা তো আমার পদচিহ্ন ধরেই আসছে। এ আয়াত সেই জবাবের উত্তর। এতে এমন খবর আছে যা মূসা (আঃ)-এর কাছে তখনো পৌঁছায়নি। যাদের তিনি ঠিক পেছনে আসছে বলে জানতেন, এর মধ্যেই তারা পরীক্ষায় পড়েছে, বিপথেও গেছে।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse as a report: Allah informed His prophet Musa of what had happened among the Children of Israel after him, their worship of the calf which that Sāmirī had made for them. He adds a point of timing. In this same period, he says, Allah wrote for Musa the Tablets containing the Torah, and he cites 7:145, where the Tablets carry admonition and the detailing of all things. Two things run side by side, then: revelation being written for the prophet, and a calf being worshipped in the camp he had left.",
+            "bn": "ইবন কাসীর আয়াতটিকে একটি সংবাদ হিসেবে পড়েন। আল্লাহ তাঁর নবী মূসাকে জানিয়ে দিলেন, তাঁর পরে বানী ইসরাঈলের মধ্যে কী ঘটেছে: সেই সামিরী তাদের জন্য যে বাছুর বানিয়েছিল, তারা তার পূজা শুরু করেছে। এর সঙ্গে তিনি সময়ের একটা কথা জুড়ে দেন। তাঁর বক্তব্য, ঠিক এই সময়টাতেই আল্লাহ মূসার জন্য তাওরাত ধারণকারী ফলকগুলো লিখে দেন। প্রমাণ হিসেবে তিনি ৭:১৪৫ আয়াত আনেন, যেখানে ফলকে আছে উপদেশ আর সব বিষয়ের বিশদ বিবরণ। তাহলে দুটি ঘটনা চলছিল পাশাপাশি। একদিকে নবীর জন্য ওহি লেখা হচ্ছে, অন্যদিকে তাঁর ছেড়ে আসা শিবিরে চলছে বাছুরপূজা।"
+          },
+          {
+            "en": "The verse opens with fa-inna, a linking 'so' that ties the news to what Musa (AS) had just said. He had spoken of his people as following; the reply tells him what had become of them. The verb comes with qad and in the past: qad fatanna, We have tried. The test is not announced as coming. It has already happened, and Musa learns of it as something done. The next verse, 20:86, shows what he did with that knowledge: he went back to his people, angry and grieved.",
+            "bn": "আয়াতের শুরু ফাইন্না দিয়ে। এই ফা একটা সংযোগ, যা খবরটাকে মূসা (আঃ)-এর সদ্য বলা কথার সঙ্গে বেঁধে দেয়। তিনি বলেছিলেন, তাঁর লোকেরা পেছনে আসছে। জবাবে তাঁকে জানানো হলো, তাদের কী দশা হয়েছে। ক্রিয়াটি এসেছে অতীত কালে, সঙ্গে কাদ: কাদ ফাতান্না, আমি পরীক্ষায় ফেলেছি। পরীক্ষা আসবে, এমন ঘোষণা এটা নয়। পরীক্ষা হয়ে গেছে, আর মূসা তা জানছেন ঘটে যাওয়া বিষয় হিসেবে। খবরটা পেয়ে তিনি কী করলেন, তা দেখায় পরের আয়াত ২০:৮৬। তিনি রাগে আর দুঃখে নিজের সম্প্রদায়ের কাছে ফিরে গেলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty Nights, a Deputy Behind",
+          "bn": "চল্লিশ রাত, পেছনে প্রতিনিধি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's comment filed at this verse actually explains the previous verse, 20:84, but it sets the scene. Relaying Ibn Ishaq, he says that when Allah destroyed Pharaoh and his people, He promised Musa thirty nights, then completed them with ten, so the appointed term came to forty nights. Musa appointed Harun as his deputy among the Children of Israel, and with him the Sāmirī, leading them on Musa's track to bring them up to him. The name this verse ends on is already present in that earlier picture, inside the company Harun led.",
+            "bn": "এই আয়াতের ঘরে তাবারীর যে আলোচনা রাখা আছে, তা আসলে আগের আয়াত ২০:৮৪-এর ব্যাখ্যা। তবু পটভূমিটা তাতে পরিষ্কার হয়। ইবন ইসহাক থেকে তিনি বর্ণনা করেন, আল্লাহ যখন ফেরাউন ও তার লোকদের ধ্বংস করলেন, তখন মূসাকে ত্রিশ রাতের প্রতিশ্রুতি দিলেন, পরে আরও দশটি রাত যোগ করে তা পূর্ণ করলেন। এভাবে নির্ধারিত মেয়াদ দাঁড়াল চল্লিশ রাতে। মূসা বানী ইসরাঈলের মধ্যে হারূনকে নিজের প্রতিনিধি করে গেলেন, আর তাঁর সঙ্গে ছিল সামিরী। হারূন তাদের নিয়ে মূসার পথ ধরে এগোচ্ছিলেন, যাতে তাঁর কাছে পৌঁছে দেন। যে নামে এ আয়াত শেষ হয়, সেই নাম আগের ছবিতেই আছে, হারূনের নেতৃত্বাধীন দলের ভেতরে।"
+          },
+          {
+            "en": "Ibn Kathir gives the same frame: thirty nights with ten more added, forty in all, and Musa making haste to the mountain after leaving his brother Harun in charge of the Children of Israel. He explains 'they are close on my footsteps' as meaning that they had arrived and settled near the mountain. On li-tarda in 20:84, at-Tabari writes 'so that You may be pleased with me', and relays Ibn Zayd: 'to please You'. In both tellings, Musa's haste was haste toward his Lord's good pleasure.",
+            "bn": "ইবন কাসীরও একই কাঠামো দেন। ত্রিশ রাত, তার সঙ্গে আরও দশটি, মোট চল্লিশ। ভাই হারূনকে বানী ইসরাঈলের দায়িত্বে রেখে মূসা দ্রুত পাহাড়ের দিকে রওনা হলেন। 'তারা আমার পদচিহ্ন ধরেই আসছে' কথাটির ব্যাখ্যায় তিনি বলেন, তারা পৌঁছে গিয়েছিল এবং পাহাড়ের কাছে অবস্থান নিয়েছিল। ২০:৮৪ আয়াতের লিতারদা শব্দের ব্যাখ্যায় তাবারী লেখেন, যাতে আপনি আমার উপর সন্তুষ্ট হন। ইবন যায়দ থেকেও তিনি আনেন: আপনাকে সন্তুষ্ট করার জন্য। দুই বর্ণনাতেই মূসার তাড়াহুড়ো ছিল রবের সন্তুষ্টির দিকে তাড়াহুড়ো।"
+          },
+          {
+            "en": "This article reads no fault into either brother. Musa (AS) went ahead to his Lord, seeking his Lord's pleasure, and he left his people in the care of a prophet. Harun's warning to them, given before Musa came back, is recorded in 20:90 and discussed there; it is not retold here. What this verse sets out is narrower and sharper: who did what while the leader was away. Allah says what He did, and He names the man who led them astray.",
+            "bn": "এই লেখা দুই ভাইয়ের কারও উপর দোষ চাপায় না। মূসা (আঃ) রবের সন্তুষ্টির খোঁজে আগে গিয়েছিলেন, আর লোকদের রেখে গিয়েছিলেন একজন নবীর তত্ত্বাবধানে। মূসা ফেরার আগেই হারূন (আঃ) তাদের সতর্ক করেছিলেন, সে কথা ২০:৯০ আয়াতে আছে এবং সেখানেই তার আলোচনা হয়েছে। এখানে তা আবার বলা হচ্ছে না। এ আয়াত যা জানায়, তার পরিধি ছোট কিন্তু ধার বেশি: নেতা দূরে থাকার সময় কে কী করেছে। আল্লাহ বলছেন তিনি কী করেছেন, আর নাম ধরে জানাচ্ছেন কে তাদের বিপথে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tried, and Found Not Holding",
+          "bn": "পরীক্ষা, আর টিকতে না পারা"
+        },
+        "p": [
+          {
+            "en": "Fatanna comes from fitna, and the first sense the commentators give it here is a test. Al-Qurtubi opens with it: We tested them and examined them, to see whether they would reason their way to Allah, Mighty and Majestic. The Muyassar puts it plainly: We put your people to trial after you parted from them, through the worship of the calf. Al-Baghawi also writes ibtalayna, We tried, and narrows the object to those Musa had left behind with Harun.",
+            "bn": "ফাতান্না এসেছে ফিতনা থেকে। এখানে তাফসীরকারেরা প্রথমে যে অর্থ দেন, তা হলো পরীক্ষা। কুরতুবী শুরুতেই বলেন: আমি তাদের যাচাই করেছি, পরখ করেছি, দেখার জন্য যে তারা মহান আল্লাহকে চিনে নিতে যুক্তি খাটায় কি না। মুয়াসসার সোজা কথায় বলে: তোমার বিদায়ের পর বাছুরপূজার মাধ্যমে আমি তোমার সম্প্রদায়কে পরীক্ষায় ফেলেছি। বাগাভীও লেখেন ইবতালাইনা, আমি পরীক্ষা নিয়েছি। তবে তিনি পরীক্ষার পাত্রকে নির্দিষ্ট করে দেন: মূসা যাদের হারূনের কাছে রেখে গিয়েছিলেন, তারা।"
+          },
+          {
+            "en": "As-Sa'di adds the outcome. We tried them and tested them through their worship of the calf, he writes, and they did not hold firm; when the ordeal reached them, they disbelieved. He then reads the second clause straight into the scene it compresses, quoting 20:88: the Sāmirī brought out for them a calf with a lowing sound, the Children of Israel were tempted by it and worshipped it, and Harun forbade them, and they did not stop. That scene belongs to its own verses and is only pointed to here.",
+            "bn": "সা'দী এর সঙ্গে পরিণতিটাও বলেন। তাঁর ভাষায়, বাছুরপূজার মাধ্যমে আমি তাদের পরীক্ষা নিলাম, যাচাই করলাম, কিন্তু তারা ধৈর্য ধরে টিকে থাকতে পারল না। পরীক্ষা যখন তাদের কাছে পৌঁছাল, তারা কুফরি করল। এরপর তিনি আয়াতের দ্বিতীয় অংশকে সরাসরি সেই ঘটনার সঙ্গে জুড়ে দেন, যার সংক্ষিপ্ত রূপ এটি, আর উদ্ধৃত করেন ২০:৮৮ আয়াত। সামিরী তাদের জন্য হাম্বা রব তোলা এক বাছুর বের করল, বানী ইসরাঈল তাতে মজে গিয়ে তার পূজা করল। হারূন তাদের নিষেধ করলেন, তবু তারা থামল না। সে ঘটনার আলোচনা তার নিজের আয়াতে, এখানে শুধু ইঙ্গিত।"
+          },
+          {
+            "en": "On this reading a trial is a question put to a people, and they answer it by what they do. Al-Qurtubi's phrase frames the question as one of understanding: would they reason their way to Allah? The verses just before recall what they had already received, rescue from their enemy and manna and quails (20:80). The calf asked whether all of that had reached their minds, or only their eyes. As-Sa'di records the answer they gave, and it is brief: they did not hold firm.",
+            "bn": "এই পাঠে পরীক্ষা মানে একটা প্রশ্ন, যা একটি জাতির সামনে রাখা হয়। আর তারা উত্তর দেয় কাজ দিয়ে। কুরতুবীর কথায় প্রশ্নটা বোঝাপড়ার: তারা কি যুক্তি খাটিয়ে আল্লাহ পর্যন্ত পৌঁছাবে? এর ঠিক আগের আয়াতগুলো মনে করিয়ে দেয়, তারা আগেই কী পেয়েছিল: শত্রুর হাত থেকে মুক্তি, আর মান্না ও সালওয়া (২০:৮০)। বাছুরটা যেন জানতে চাইল, এসব কি তাদের মন পর্যন্ত পৌঁছেছিল, নাকি শুধু চোখ পর্যন্ত। তারা কী উত্তর দিয়েছিল, সা'দী তা এক কথায় জানান: তারা টিকতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Cast Into the Fitna",
+          "bn": "নাকি ফিতনায় নিক্ষেপ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records a second sense under qila, it is said: fatannahum means We cast them into the fitna, that is, We made the worship of the calf seem fair to them. He supports it from Musa's own words in 7:155, in hiya illa fitnatuk, it is only Your trial. On this reading the verb does more than set an examination before them. It says the fitna itself came from Allah, and Musa (AS) is cited as having said as much in his prayer.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' শব্দে দ্বিতীয় একটি অর্থ উল্লেখ করেন। ফাতান্নাহুম মানে আমি তাদের ফিতনায় নিক্ষেপ করেছি, অর্থাৎ বাছুরপূজাকে তাদের চোখে আকর্ষণীয় করে দেখিয়েছি। এর সমর্থনে তিনি আনেন ৭:১৫৫ আয়াতে মূসার নিজের কথা: ইন হিয়া ইল্লা ফিতনাতুক, এ তো আপনারই পরীক্ষা। এ পাঠে ক্রিয়াটি শুধু তাদের সামনে একটা যাচাই রাখে না। এটি বলে, ফিতনাটাই এসেছে আল্লাহর কাছ থেকে। আর মূসা (আঃ) নিজের দোয়ায় এমন কথাই বলেছিলেন বলে প্রমাণ হিসেবে তা আনা হয়।"
+          },
+          {
+            "en": "Both senses stand in al-Qurtubi, the first as his own gloss and the second marked as a report. The other commentators here who gloss the verb write ibtalayna and do not take up the second. This article leaves the difference where the sources leave it. Whichever is taken, the verse keeps its two agents apart. The trial is spoken in the plural of majesty, fatanna, We tried. The leading astray is given another subject, named: adallahum as-Samiri. The verse does not say 'We led them astray'. It says a man did.",
+            "bn": "দুটি অর্থই কুরতুবীতে আছে। প্রথমটি তাঁর নিজের ব্যাখ্যা, দ্বিতীয়টি 'বলা হয়' চিহ্ন দিয়ে আনা। এখানে দেখা বাকি তাফসীরকারদের মধ্যে যাঁরা ক্রিয়াটির ব্যাখ্যা দেন, তাঁরা ইবতালাইনা লেখেন, দ্বিতীয় অর্থে যান না। এই লেখা মতভেদটিকে সেখানেই রাখছে, যেখানে উৎসগুলো রেখেছে। যে অর্থই নেওয়া হোক, আয়াত তার দুই কর্তাকে আলাদা রাখে। পরীক্ষার কথা এসেছে মহিমাসূচক বহুবচনে: ফাতান্না, আমি পরীক্ষা নিয়েছি। বিপথে নেওয়ার কাজের কর্তা ভিন্ন, এবং তার নাম বলা আছে: আদাল্লাহুমুস সামিরী। আয়াত বলে না যে আমি তাদের বিপথে নিয়েছি। বলে, একজন মানুষ নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Through Him They Strayed",
+          "bn": "তার হাত ধরেই বিপথে"
+        },
+        "p": [
+          {
+            "en": "Wa-adallahumu s-Samiri: and the Sāmirī led them astray. Al-Qurtubi gives two ways the verb can hold: he called them to misguidance, or he was its cause. Al-Baghawi combines the two. The Sāmirī called them and turned them to the worship of the calf, he writes, and the misleading is ascribed to him because it was through him that they went astray. The Muyassar keeps the verse's own shape, with an emphatic inna: and the Sāmirī has indeed led them astray.",
+            "bn": "ওয়া আদাল্লাহুমুস সামিরী: আর সামিরী তাদের পথভ্রষ্ট করেছে। কুরতুবী ক্রিয়াটির দুটি সম্ভাব্য অর্থ দেন: সে তাদের গোমরাহির দিকে ডেকেছে, অথবা সে-ই ছিল গোমরাহির কারণ। বাগাভী দুটোকে একসঙ্গে ধরেন। তাঁর ভাষায়, সামিরী তাদের ডেকেছিল এবং বাছুরপূজার দিকে ঘুরিয়ে দিয়েছিল। আর পথভ্রষ্ট করার কাজটা তার নামে বলা হয়েছে, কারণ তার মাধ্যমেই তারা বিপথে গিয়েছিল। মুয়াসসার আয়াতের গড়নটাই রাখে, জোরদার ইন্না যোগ করে: নিশ্চয়ই সামিরী তাদের পথভ্রষ্ট করেছে।"
+          },
+          {
+            "en": "Al-Baghawi's note answers a question the clause raises. The people did the worshipping, so why is the misleading credited to one man? Because they strayed through him: the straying was theirs, the cause was his. Neither half cancels the other. Their own excuse, which pushes the weight outward, comes in 20:87 and is discussed at that verse. Here the divine report is brief and holds both at once: they were tried, and he misled them.",
+            "bn": "বাগাভীর এই মন্তব্য একটা প্রশ্নের জবাব দেয়। পূজা তো করেছিল লোকেরা, তাহলে পথভ্রষ্ট করার দায় একজনের নামে কেন? কারণ তারা বিপথে গিয়েছিল তারই মাধ্যমে। বিপথে যাওয়াটা তাদের, কারণটা তার। একটা অন্যটাকে বাতিল করে না। তাদের নিজেদের অজুহাত, যাতে তারা দায়টা বাইরে ঠেলে দেয়, এসেছে ২০:৮৭ আয়াতে, আর সেখানেই তার আলোচনা। এখানে আল্লাহর দেওয়া সংবাদ সংক্ষিপ্ত, অথচ দুটোকেই ধরে রাখে: তাদের পরীক্ষা নেওয়া হয়েছে, আর সে তাদের বিপথে নিয়েছে।"
+          },
+          {
+            "en": "Min ba'dika, after you, al-Baghawi glosses as after your setting out for the mountain, and the Muyassar as after you parted from them; both read it as a marker of time. The verb adalla has already appeared six verses earlier: wa-adalla Fir'awnu qawmahu wa-ma hada, Pharaoh led his people astray and did not guide them (20:79). The people delivered from one man who led astray met another soon after, this time from within their own camp.",
+            "bn": "মিম বা'দিকা, তোমার পরে। বাগাভী এর ব্যাখ্যা দেন, পাহাড়ের উদ্দেশে তোমার রওনা হওয়ার পরে। মুয়াসসার বলে, তাদের ছেড়ে তোমার চলে যাওয়ার পরে। দুজনেই একে সময়ের চিহ্ন হিসেবে পড়েন। আদাল্লা ক্রিয়াটি ছয়টি আয়াত আগেও এসেছে: ওয়া আদাল্লা ফির'আউনু কাওমাহু ওয়ামা হাদা, ফেরাউন তার জাতিকে বিপথে নিয়েছিল, সঠিক পথ দেখায়নি (২০:৭৯)। যে লোকেরা একজন পথভ্রষ্টকারীর হাত থেকে মুক্তি পেল, কিছুদিনের মধ্যেই তারা আরেক পথভ্রষ্টকারীর দেখা পেল, এবার নিজেদের শিবিরের ভেতর থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Origins for One Man",
+          "bn": "একজন মানুষ, চার পরিচয়"
+        },
+        "p": [
+          {
+            "en": "The verse names him only as as-Sāmirī and says nothing of his origin. Al-Qurtubi gathers what was said. Ibn 'Abbas: he came from a people who worshipped cattle, arrived in the land of Egypt and entered the religion of the Children of Israel outwardly, while his heart kept the cattle worship it held. It is said: he was a Copt, a neighbour of Musa, who believed in him and left with him. It is said: he was a notable of the Children of Israel, from a tribe called as-Samira, known in Sham. Sa'id ibn Jubayr: he was from Kirman.",
+            "bn": "আয়াতে তার পরিচয় শুধু আস-সামিরী, তার উৎস সম্পর্কে কিছু বলা নেই। কুরতুবী এ বিষয়ে যা বলা হয়েছে তা একত্র করেন। ইবন আব্বাস (রাঃ) বলেন, সে ছিল গরুপূজারী এক জাতির লোক। মিসরের ভূমিতে এসে পড়ে সে বাহ্যিকভাবে বানী ইসরাঈলের ধর্মে ঢোকে, অথচ মনে রয়ে যায় গরুপূজার টান। বলা হয়, সে ছিল এক কিবতি, মূসার প্রতিবেশী, যে তাঁর উপর ঈমান এনে তাঁর সঙ্গে বেরিয়ে আসে। আরও বলা হয়, সে ছিল বানী ইসরাঈলের এক নেতৃস্থানীয় ব্যক্তি, সামেরা নামে পরিচিত এক গোত্রের লোক, যারা শামে সুপরিচিত। সাঈদ ইবন জুবায়র বলেন, সে ছিল কিরমানের অধিবাসী।"
+          },
+          {
+            "en": "Ibn Kathir adds one detail and labels its source: in the Israelite books, he says, his name was Harun as well. Ma'arif al-Qur'an repeats al-Qurtubi's accounts and gives his name, 'as generally believed', as Musa ibn Zafar. It also relays, from Ibn Jarir from Ibn 'Abbas, a report about his infancy, hidden in a cave and nourished by Jibril, and quotes a couplet that sets the two men named Musa side by side. These are reports and a poet's lines; the article mentions them and builds nothing on them.",
+            "bn": "ইবন কাসীর একটি তথ্য যোগ করেন, আর উৎসটাও জানিয়ে দেন: ইসরাঈলী গ্রন্থাবলিতে আছে, তার নামও ছিল হারূন। মাআরিফুল কুরআন কুরতুবীর বিবরণগুলো আবার উল্লেখ করে, আর বলে, প্রচলিত ধারণা অনুযায়ী তার নাম ছিল মূসা ইবন যাফার। সেখানে ইবন জারীরের সূত্রে ইবন আব্বাস (রাঃ) থেকে তার শৈশব নিয়ে একটি বর্ণনাও আছে: গুহায় লুকিয়ে রাখা শিশু, যাকে জিবরীল (আঃ) খাবার জোগাতেন। মূসা নামের দুই মানুষকে পাশাপাশি দাঁড় করানো একটি কবিতার দুই পঙ্‌ক্তিও সেখানে উদ্ধৃত। এগুলো বর্ণনা আর কবির কথা। এই লেখা শুধু উল্লেখ করছে, এর উপর কিছু দাঁড় করাচ্ছে না।"
+          },
+          {
+            "en": "None of these accounts is settled by the text. Of al-Qurtubi's four, two carry a name and two are marked 'it is said'; Ibn Kathir's detail comes from Israelite books, which he names as such. The labels tell a reader how much weight each detail can bear. The verse itself does without all of them. It needs no biography to make its point: a man who walked among the people became the man through whom they strayed.",
+            "bn": "এর কোনো বিবরণই আয়াত নিশ্চিত করে না। কুরতুবীর চারটির মধ্যে দুটির সঙ্গে বর্ণনাকারীর নাম আছে, দুটিতে আছে শুধু 'বলা হয়'। ইবন কাসীরের তথ্যটি ইসরাঈলী গ্রন্থের, আর তিনি নিজেই তা বলে দেন। এসব চিহ্ন পাঠককে জানায়, কোন তথ্য কতটা ভার বইতে পারে। আয়াত নিজে এগুলোর কোনোটির উপর নির্ভর করে না। জীবনী ছাড়াই তার কথা পরিষ্কার: যে লোকটি এই জাতির মাঝেই চলাফেরা করত, সে-ই হয়ে উঠল তাদের বিপথে যাওয়ার মাধ্যম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Numbers, Reports and Silence",
+          "bn": "সংখ্যা, বর্ণনা আর নীরবতা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi puts a figure on those left with Harun, six hundred thousand, and says the calf tempted all of them but a remnant. The size of that remnant is already discussed at 20:90 and 20:94 and is not repeated here. Ibn Kathir's English abridgement, which treats 20:83 to 20:89 together, carries further reports on the calf's sound and name; they concern 20:88 and are left for that verse.",
+            "bn": "হারূনের কাছে যারা রয়ে গিয়েছিল, বাগাভী তাদের সংখ্যা বলেন ৬ লাখ। তাঁর বক্তব্য, অল্প কিছু লোক ছাড়া বাকি সবাই বাছুরের ফিতনায় পড়েছিল। সেই অল্পসংখ্যকের হিসাব ২০:৯০ ও ২০:৯৪ আয়াতের আলোচনায় এসে গেছে, এখানে আর বলা হচ্ছে না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ২০:৮৩ থেকে ২০:৮৯ পর্যন্ত একসঙ্গে আলোচনা করে। সেখানে বাছুরের আওয়াজ ও নাম নিয়ে আরও বর্ণনা আছে। সেগুলো ২০:৮৮ আয়াতের বিষয়, তাই সেখানকার জন্য রেখে দেওয়া হলো।"
+          },
+          {
+            "en": "No commentator fetched for this verse attaches a hadith to it, and none is quoted here. Nor do they give an occasion of revelation; the verse sits inside a continuous story, an answer within a dialogue. The verse was never meant to carry a census or a biography. It carries a report from Allah to His prophet about what had happened in his absence.",
+            "bn": "এ আয়াতের জন্য যাঁদের তাফসীর দেখা হয়েছে, তাঁদের কেউ এর সঙ্গে কোনো হাদীস যুক্ত করেননি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। নাযিলের কোনো উপলক্ষও তাঁরা উল্লেখ করেন না। আয়াতটি একটানা এক কাহিনির অংশ, একটি কথোপকথনের ভেতরের জবাব। এ আয়াতের কাজ জনসংখ্যার হিসাব বা কারও জীবনী দেওয়া নয়। এর কাজ, নবীর অনুপস্থিতিতে কী ঘটেছে, আল্লাহর পক্ষ থেকে নবীকে সে খবর জানানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Guide Steps Away",
+          "bn": "পথপ্রদর্শক সরে গেলে"
+        },
+        "p": [
+          {
+            "en": "This verse describes what happened among one people at one time: a trial, a man who misled them, and many who followed him. It licenses nothing against any living person or community, Jewish or otherwise, and no one may use the Sāmirī's name as a label for an opponent. Read for oneself, its shape is plain. A guide stepped away for an appointed time and a good reason, and left a trusted deputy. In the gap, a confident voice offered something to worship, and many accepted.",
+            "bn": "এ আয়াত একটি নির্দিষ্ট সময়ে একটি জাতির মধ্যে যা ঘটেছিল, তার বর্ণনা দেয়: একটি পরীক্ষা, একজন পথভ্রষ্টকারী, আর অনেক অনুসারী। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে, ইহুদি হোক বা অন্য কেউ, এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিপক্ষকে দাগিয়ে দিতে সামিরীর নাম ব্যবহার করারও কোনো অধিকার কারও নেই। নিজের জন্য পড়লে এর গড়ন সহজ। একজন পথপ্রদর্শক নির্দিষ্ট সময়ের জন্য, ভালো কারণে, একটু সরে গেলেন, রেখে গেলেন বিশ্বস্ত প্রতিনিধি। সেই ফাঁকে এক আত্মবিশ্বাসী গলা পূজার জন্য একটা কিছু হাজির করল, আর অনেকেই তা মেনে নিল।"
+          },
+          {
+            "en": "Allah calls the whole episode a trial, and the question it puts to a reader is less where the guide was than what the people knew of their Lord without him. Faith that holds only while the teacher is present has not yet been tested. Al-Qurtubi's first gloss points the way: the trial asked whether they would reason their way to Allah. Knowledge of Him that a person carries for himself is what keeps a lowing calf, however cleverly made, from passing for a god.",
+            "bn": "পুরো ঘটনাকে আল্লাহ পরীক্ষা বলেছেন। তাই পাঠকের সামনে প্রশ্নটা এই নয় যে পথপ্রদর্শক তখন কোথায় ছিলেন। প্রশ্ন হলো, তাঁকে ছাড়া লোকেরা নিজেদের রব সম্পর্কে কতটা জানত। শিক্ষক সামনে থাকলেই যে ঈমান টিকে থাকে, তার পরীক্ষা এখনো হয়নি। কুরতুবীর প্রথম ব্যাখ্যা পথটা দেখিয়ে দেয়: পরীক্ষাটা ছিল, তারা যুক্তি খাটিয়ে আল্লাহকে চিনে নেয় কি না। আল্লাহ সম্পর্কে যে জ্ঞান মানুষ নিজের ভেতরে বয়ে বেড়ায়, সেটাই হাম্বা রব তোলা বাছুরকে, যত চতুরভাবেই বানানো হোক, ইলাহ বলে ভাবতে দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "20:87": {
     "sections": [
       {
