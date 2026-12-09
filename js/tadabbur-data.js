@@ -48373,6 +48373,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do righteous deeds with faith and leave the counting to Allah: nothing will be added to your sins that is not yours, and nothing taken from your good.",
     "lessonBn": "ঈমানের সঙ্গে নেক আমল করুন, হিসাব আল্লাহর হাতে ছেড়ে দিন। আপনার নয় এমন গুনাহ আপনার ঘাড়ে চাপবে না, আর আপনার নেকি থেকেও কিছু কমবে না।"
+  },
+  "20:119": {
+    "reflectionEn": "Six Arabic words close the promise made to Adam (AS) in the Garden: you will not thirst there, and you will not be exposed to the sun's heat. Thirst is a heat felt within; the sun is a heat that strikes from without. Both were answered before he ever asked, and the warning about the enemy had already been given. Only then does the whisper come. I live under both kinds of heat. Most days I drink without noticing the water and step into shade without noticing the shade. Before I listen to any voice telling me what I lack, have I counted what has already been given to me?",
+    "reflectionBn": "জান্নাতে আদম (আঃ)-কে দেওয়া প্রতিশ্রুতি শেষ হয় ছয়টি আরবি শব্দে: সেখানে তুমি তৃষ্ণার্ত হবে না, রোদের তাপেও পুড়বে না। তৃষ্ণা এক তাপ, যা জ্বলে ভেতরে। রোদ আরেক তাপ, যা বাইরে থেকে এসে লাগে। চাওয়ার আগেই দুটোরই ব্যবস্থা হয়ে গিয়েছিল, আর শত্রু সম্পর্কে সতর্কবাণীও আগেই দেওয়া হয়েছিল। এরপরই আসে কুমন্ত্রণা। আমি নিজে এই দুই তাপের মধ্যেই বাঁচি। বেশির ভাগ দিন পানি খাই, অথচ পানিটা চোখে পড়ে না। ছায়ায় ঢুকি, অথচ ছায়াটা টের পাই না। কেউ যখন বলে আমার কী নেই, তার কথায় কান দেওয়ার আগে আমি কি গুনে দেখেছি, কী কী আমাকে আগেই দেওয়া হয়েছে?",
+    "pointsEn": [
+      "When did I last drink a glass of water and actually register it as a gift?",
+      "Which inner heat, a craving or a restlessness, am I treating as if one more possession could quench it?",
+      "What ease in my life am I so used to that I would notice it only once it was gone?",
+      "When a voice tells me I am missing something, do I first count what I already have?",
+      "To whom could I give water or shade this week, in the plain sense or the wider one?"
+    ],
+    "pointsBn": [
+      "শেষ কবে এক গ্লাস পানি খেয়ে সত্যিই মনে হয়েছে, এটা একটা দান?",
+      "ভেতরের কোন জ্বালা, কোনো লোভ বা অস্থিরতাকে আমি এমনভাবে দেখছি, যেন আরেকটা জিনিস পেলেই তা নিভে যাবে?",
+      "জীবনের কোন আরামে আমি এত অভ্যস্ত যে তা হারালে তবেই টের পাব?",
+      "কেউ যখন বলে আমার কিছু একটা নেই, আমি কি আগে গুনে দেখি আমার কী আছে?",
+      "এ সপ্তাহে কাকে আমি পানি বা ছায়া দিতে পারি, সোজা অর্থে কিংবা বড় অর্থে?"
+    ],
+    "lessonEn": "Count the water and shade you already have as gifts from Allah, and weigh what you hold before you listen to any voice that says you lack something.",
+    "lessonBn": "যে পানি আর ছায়া আপনার আছে, তা আল্লাহর দান বলে গুনে রাখুন। আর কেউ বলুক আপনার কিছু নেই, তার কথা শোনার আগে মেপে দেখুন আপনার হাতে কী আছে।"
   }
 };
 

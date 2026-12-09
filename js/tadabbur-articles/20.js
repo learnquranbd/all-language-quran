@@ -7855,6 +7855,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:119": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words That Complete It",
+          "bn": "যে ছয় শব্দে কথাটি পূর্ণ"
+        },
+        "p": [
+          {
+            "en": "Wa-annaka la tazma'u fiha wa la tadha: and that you will not thirst therein, nor be exposed to the sun's heat. In Arabic it is six words, and it completes a sentence that begins in 20:118, where Allah tells Adam (AS) that he will not go hungry in the Garden nor go unclothed. Both verses follow directly on the warning of 20:117: the one who refused to prostrate is an enemy to Adam and his wife, so let him not drive the two of them out, or Adam will come to toil. The two verses then describe what staying would mean.",
+            "bn": "ওয়া আন্নাকা লা তাযমাউ ফীহা ওয়া লা তাদহা: আর সেখানে তুমি তৃষ্ণার্ত হবে না, রোদের তাপেও পুড়বে না। আরবিতে মাত্র ছয়টি শব্দ। এরা একটি বাক্য পূর্ণ করে, যার শুরু ২০:১১৮ আয়াতে। সেখানে আল্লাহ আদম (আঃ)-কে বলেন, জান্নাতে তিনি ক্ষুধার্ত হবেন না, বস্ত্রহীনও হবেন না। দুটি আয়াতই আসে ২০:১১৭-এর সতর্কবাণীর ঠিক পরে। যে সেজদা করতে অস্বীকার করেছে, সে আদম আর তাঁর স্ত্রীর শত্রু। কাজেই সে যেন দুজনকে বের করে না দেয়, তাহলে কষ্টের জীবনে পড়তে হবে। এরপর দুই আয়াত মিলে বলে, এখানে থেকে গেলে জীবন কেমন।"
+          },
+          {
+            "en": "As-Sa'di reads 20:118 and 20:119 together under a single heading and sums them up in a line: He guaranteed him that food and drink, clothing and water would continue, and that there would be no fatigue and no toil. That closing pair stands against the toil the warning named. Right after this verse, in 20:120, the whisper begins. So this verse is the last thing said to Adam (AS) in the passage before Satan speaks. This article stays with it: its reading, its two key words, and the shade some commentators describe.",
+            "bn": "সা'দী ২০:১১৮ ও ২০:১১৯ আয়াতকে এক শিরোনামে একসঙ্গে পড়েন, আর এক বাক্যে সারকথা বলেন: আল্লাহ তাঁকে নিশ্চয়তা দিলেন যে খাবার, পানীয়, পোশাক আর পানি চলতেই থাকবে, ক্লান্তি বা খাটুনি থাকবে না। শেষের এই জোড়াটি সতর্কবাণীতে বলা কষ্টের ঠিক উল্টো দিকে দাঁড়ায়। এ আয়াতের ঠিক পরে, ২০:১২০ আয়াতে, শুরু হয় কুমন্ত্রণা। অর্থাৎ শয়তান মুখ খোলার আগে এ অংশে আদম (আঃ)-কে বলা শেষ কথা এটিই। এই লেখা এ আয়াতেই থাকবে: এর পাঠভেদ, এর মূল দুটি শব্দ, আর কিছু তাফসীরকার যে ছায়ার কথা বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Annaka or Innaka",
+          "bn": "আন্নাকা, নাকি ইন্নাকা"
+        },
+        "p": [
+          {
+            "en": "The first word is read two ways, and at-Tabari sets out both. Some readers of Medina and Kufa read wa-innaka, with a kasra, joining it to inna laka at the start of 20:118. Some readers of Medina and the general body of readers of Kufa and Basra read wa-annaka, with a fatha, joining it to the an inside alla taju'a, so that the sense runs: yours is this, and this. Read that way, the verse is not a fresh statement but the second half of one gift: it is yours not to hunger, and yours not to thirst.",
+            "bn": "প্রথম শব্দটি দুইভাবে পড়া হয়, তাবারী দুটোই উল্লেখ করেন। মদীনা ও কূফার কিছু কারী পড়েন ওয়া ইন্নাকা, যেরসহ, আর একে জুড়ে দেন ২০:১১৮ আয়াতের শুরুর ইন্না লাকা-র সঙ্গে। মদীনার কিছু কারী এবং কূফা ও বসরার অধিকাংশ কারী পড়েন ওয়া আন্নাকা, যবরসহ। তাঁরা একে জুড়ে দেন আল্লা তাজূআ-র ভেতরের আন-এর সঙ্গে। তখন অর্থ দাঁড়ায়: তোমার জন্য এটাও আছে, ওটাও আছে। এভাবে পড়লে আয়াতটি নতুন কোনো ঘোষণা নয়, বরং একই দানের দ্বিতীয় অর্ধেক। তোমার জন্য বরাদ্দ যে ক্ষুধা লাগবে না, আর বরাদ্দ যে তৃষ্ণাও লাগবে না।"
+          },
+          {
+            "en": "At-Tabari says which he prefers. The fatha reading is the more pleasing of the two to him, because Allah promised all of this to Adam (AS) when He settled him in the Garden; so for the clause to be joined to alla taju'a is more fitting than for it to stand as the predicate of a new subject. Then he adds a qualification that matters as much as the preference: the other reading is not far from being right. He states a choice and leaves the other reading standing, and this article does the same.",
+            "bn": "তাবারী জানিয়ে দেন কোনটি তাঁর পছন্দ। যবরের পাঠটিই তাঁর কাছে দুটির মধ্যে বেশি মনঃপূত। কারণ আল্লাহ আদম (আঃ)-কে জান্নাতে বসবাস করানোর সময় এ সবকিছুরই প্রতিশ্রুতি দিয়েছিলেন। তাই বাক্যাংশটি আল্লা তাজূআ-র সঙ্গে যুক্ত থাকাই বেশি সংগত, নতুন কোনো উদ্দেশ্যের বিধেয় হয়ে আলাদা দাঁড়ানোর চেয়ে। এরপর তিনি একটি কথা যোগ করেন, যার গুরুত্ব তাঁর পছন্দের চেয়ে কম নয়: অন্য পাঠটিও সঠিক থেকে দূরে নয়। তিনি নিজের পছন্দ বলেন, কিন্তু অন্য পাঠটিকে বাতিল করেন না। এই লেখাও সেভাবেই রাখছে।"
+          },
+          {
+            "en": "Al-Qurtubi names the readers where at-Tabari names cities. Abu 'Amr and the Kufans, except 'Asim in the transmission of Abu Bakr from him, read wa-annaka with a fatha, joined to alla taju'a. He allows a second account of the fatha too: the clause may stand in the place of a nominative, meaning and yours it is that you will not thirst there. The remaining readers read it with a kasra, either as a fresh start or joined to inna laka. Neither commentator calls the other reading a mistake, and on either reading the verse promises the same two things.",
+            "bn": "তাবারী শহরের নাম বলেন, কুরতুবী বলেন কারীদের নাম। আবু আমর এবং কূফার কারীরা যবরসহ ওয়া আন্নাকা পড়েন, আল্লা তাজূআ-র সঙ্গে যুক্ত করে। তবে আবু বকর আসিম থেকে যে বর্ণনা দেন, তাতে আসিম এর বাইরে। কুরতুবী যবরের আরেকটি ব্যাখ্যাও সম্ভব বলেন: বাক্যাংশটি কর্তৃকারকের স্থানে বসতে পারে, অর্থ হবে, আর তোমার জন্য আছে এই যে সেখানে তুমি তৃষ্ণার্ত হবে না। বাকি কারীরা যেরসহ পড়েন, হয় নতুন বাক্যের শুরু হিসেবে, নয়তো ইন্না লাকা-র সঙ্গে জুড়ে। দুজনের কেউই অন্য পাঠকে ভুল বলেন না। আর যেভাবেই পড়া হোক, আয়াতটি একই দুটি জিনিসের প্রতিশ্রুতি দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For as Long as You Stay",
+          "bn": "যতদিন সেখানে থাকবে"
+        },
+        "p": [
+          {
+            "en": "La tazma'u fiha: you will not thirst there. Al-Qurtubi glosses it with a single word, you will not be thirsty, and adds that zama' is thirst. Al-Baghawi gives the same gloss. The Muyassar keeps the shape of both verses in one line: and yours it is that you will not thirst in this Garden, nor will the heat of the sun strike you. At-Tabari carries two reports from Ibn 'Abbas. Through 'Ali b. Abi Talha he says: no thirst and no heat will strike you there. Through a second chain he says: no heat and no harm will strike you.",
+            "bn": "লা তাযমাউ ফীহা: সেখানে তুমি তৃষ্ণার্ত হবে না। কুরতুবী এক শব্দে অর্থ বলেন, তুমি পিপাসার্ত হবে না, আর জানিয়ে দেন যে যামা মানে তৃষ্ণা। বাগাভীও একই অর্থ দেন। মুয়াসসার দুই আয়াতের গড়ন এক লাইনে ধরে রাখে: আর তোমার জন্য এই যে এ জান্নাতে তুমি পিপাসার্ত হবে না, সূর্যের তাপও তোমাকে লাগবে না। তাবারী ইবন আব্বাস (রাঃ) থেকে দুটি বর্ণনা আনেন। আলী ইবন আবী তালহার সূত্রে তিনি বলেন: সেখানে তোমাকে তৃষ্ণা বা তাপ স্পর্শ করবে না। আরেক সূত্রে তিনি বলেন: তাপ বা কষ্ট কোনোটাই তোমাকে স্পর্শ করবে না।"
+          },
+          {
+            "en": "At-Tabari's own gloss carries a small clause worth slowing down for: you will not thirst in the Garden for as long as you remain in it. The promise is tied to staying, and two verses earlier, 20:117 has already named the one who would try to end that stay. At-Tabari draws no lesson from the clause; he only states the sense. But it shows how closely the promise and the warning sit together. The ease is real and complete, and it is held inside a place that one can be made to leave.",
+            "bn": "তাবারীর নিজের ব্যাখ্যায় ছোট একটি বাক্যাংশ আছে, যেখানে একটু থামা দরকার: যতদিন তুমি জান্নাতে থাকবে, ততদিন সেখানে তৃষ্ণার্ত হবে না। প্রতিশ্রুতিটি থেকে যাওয়ার সঙ্গে বাঁধা। আর দুই আয়াত আগে, ২০:১১৭-এ, কে সেই থাকা শেষ করে দিতে চাইবে, তার নাম আগেই বলা হয়েছে। তাবারী এই বাক্যাংশ থেকে কোনো শিক্ষা বের করেন না, শুধু অর্থটুকু বলেন। তবু এতে বোঝা যায়, প্রতিশ্রুতি আর সতর্কবাণী কত কাছাকাছি বসানো। আরাম সত্যি এবং পূর্ণ, কিন্তু তা রাখা আছে এমন এক জায়গায়, যেখান থেকে বের করে দেওয়া সম্ভব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing Bare to the Sun",
+          "bn": "খোলা রোদের নিচে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "Wa la tadha is the rarer word of the two. At-Tabari explains it: you will not come out into the sun so that its heat hurts you. He supports the sense with a line by 'Umar b. Abi Rabi'a about a man who, when the sun comes across his path, yadha, stands exposed to it, and who in the evening feels the cold. At-Tabari then says that the people of interpretation said the like, and names Sa'id b. Jubayr and Qatada, each glossing it in the same few words: the sun will not strike you. Al-Qurtubi quotes the same line of verse.",
+            "bn": "দুটি শব্দের মধ্যে ওয়া লা তাদহা তুলনামূলক কম চেনা। তাবারী এর ব্যাখ্যা দেন: তুমি রোদে বেরিয়ে আসবে না যে তার তাপ তোমাকে কষ্ট দেবে। অর্থের সমর্থনে তিনি উমর ইবন আবী রাবীআর একটি পঙক্তি আনেন। সেখানে এক লোকের কথা, সূর্য সামনে এলে যে রোদে খোলা দাঁড়িয়ে থাকে, আর সন্ধ্যায় শীতে কাঁপে। পঙক্তিতে রোদে দাঁড়ানোর জন্য এই ক্রিয়াটিই এসেছে। তাবারী এরপর বলেন, তাফসীরকারেরা এমনটাই বলেছেন। নাম নেন সাঈদ ইবন জুবাইর আর কাতাদার, দুজনেই একই কয়েকটি শব্দে অর্থ দেন: সূর্য তোমাকে স্পর্শ করবে না। কুরতুবীও একই পঙক্তি উদ্ধৃত করেন।"
+          },
+          {
+            "en": "The other commentators fetched here keep to that sense. Al-Qurtubi: you will not come out into the sun and feel its heat. Al-Baghawi: you will not be exposed to the sun so that its heat hurts you. As-Sa'di: the sun will not strike you with its heat. Al-Qurtubi also records from Abu Zayd how the root moves. Daha the road, he says, when it appears and shows itself. With a kasra the verb means to sweat, and in both vowellings it can mean to come out into the sun. Being out in the open, unsheltered, runs through all of these.",
+            "bn": "এখানে যাঁদের তাফসীর দেখা হয়েছে, বাকিরাও এই অর্থেই থাকেন। কুরতুবী: তুমি রোদে বেরিয়ে তার তাপ টের পাবে না। বাগাভী: তুমি রোদের সামনে খোলা হবে না যে তার তাপ তোমাকে কষ্ট দেবে। সা'দী: সূর্য তার তাপ নিয়ে তোমাকে স্পর্শ করবে না। কুরতুবী আবু যায়দ থেকে ধাতুটির নানা ব্যবহারও লিখে রাখেন। রাস্তা যখন সামনে স্পষ্ট হয়ে দেখা দেয়, তখন বলা হয় দাহা। যেরসহ পড়লে ক্রিয়াটির অর্থ ঘামা। আবার দুই রকম স্বরচিহ্নেই এর অর্থ হতে পারে রোদে বেরিয়ে আসা। খোলা জায়গায়, আড়ালহীন অবস্থায় থাকার ভাবটি এর সবগুলোতেই আছে।"
+          },
+          {
+            "en": "A less common sense is on record, and it is mentioned here only as such. A footnote in the printed edition of at-Tabari, quoting the lexicon Lisan al-'Arab, gives al-Farra' as saying that no harmful sun will strike you, and then notes that in some tafsir la tadha means you will not sweat; al-Azhari judged the first meaning closer to right. None of the commentators fetched for this verse takes sweating as its meaning. Each of them reads the word as the sun and the heat it brings, and this article follows them.",
+            "bn": "আরেকটি কম প্রচলিত অর্থও লিপিবদ্ধ আছে। এখানে শুধু সেটুকুই উল্লেখ করা হচ্ছে। তাবারীর মুদ্রিত সংস্করণের এক পাদটীকা অভিধান লিসানুল আরব থেকে উদ্ধৃত করে জানায়, ফাররা বলেছেন: কষ্টদায়ক রোদ তোমাকে লাগবে না। তারপর পাদটীকাটি বলে, কোনো কোনো তাফসীরে লা তাদহা মানে তুমি ঘামবে না। আর আযহারী প্রথম অর্থটিকেই সঠিকের বেশি কাছাকাছি বলেছেন। এ আয়াতে যাঁদের তাফসীর দেখা হয়েছে, তাঁদের কেউই ঘামাকে এর অর্থ ধরেননি। সবাই শব্দটি পড়েছেন সূর্য আর তার তাপ হিসেবে। এই লেখাও তাঁদেরই অনুসরণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shade Like the Dawn Hour",
+          "bn": "ফজরের সময়ের মতো ছায়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives a reason the sun could do no harm there: there is no sun in the Garden, only extended shade, like the time between the break of dawn and sunrise. He follows it with Abu l-'Aliya, who said the day of the Garden is like this, and pointed to the hour when people pray the dawn prayer. Al-Baghawi carries the same idea from 'Ikrima: neither the sun nor its harm will strike you, because there is no sun in the Garden, and its people are in extended shade, zill mamdud, the phrase the Qur'an itself uses in 56:30.",
+            "bn": "রোদ সেখানে কেন কষ্ট দিতে পারত না, কুরতুবী তার একটি কারণ বলেন: জান্নাতে কোনো সূর্য নেই, আছে শুধু বিস্তৃত ছায়া, যেমন থাকে সুবহে সাদিক থেকে সূর্যোদয় পর্যন্ত সময়টায়। এরপর তিনি আবুল আলিয়ার কথা আনেন। তিনি বলেছেন, জান্নাতের দিন এমনই, আর ইশারা করেছেন সেই সময়ের দিকে, যখন মানুষ ফজরের নামায পড়ে। বাগাভী একই ভাবনা আনেন ইকরিমা থেকে: সূর্য বা তার কষ্ট কোনোটাই তোমাকে লাগবে না, কারণ জান্নাতে সূর্য নেই। এর অধিবাসীরা থাকে বিস্তৃত ছায়ায়, যিল্লিম মামদূদ। কুরআন নিজেও ৫৬:৩০ আয়াতে এ কথাটিই ব্যবহার করেছে।"
+          },
+          {
+            "en": "These are the words of 'Ikrima and Abu l-'Aliya as al-Qurtubi and al-Baghawi relay them, together with al-Qurtubi's own statement. None of them is a hadith, and this article builds no picture of the Garden on them. They are recorded as one reading of the verse, beside the plainer reading of at-Tabari and the rest, which simply says the sun will not hurt you. None of the tafsir fetched for this verse attaches a sound hadith to it. The narrations Ibn Kathir brings in this passage concern the tree and the eating in the verses that follow, not this one.",
+            "bn": "এগুলো ইকরিমা আর আবুল আলিয়ার কথা, কুরতুবী ও বাগাভী যেভাবে বর্ণনা করেছেন। সঙ্গে আছে কুরতুবীর নিজের বক্তব্য। এর কোনোটিই হাদীস নয়, আর এই লেখা এগুলোর উপর জান্নাতের কোনো ছবি দাঁড় করায় না। এগুলো আয়াতের একটি ব্যাখ্যা হিসেবে লিপিবদ্ধ, তাবারী ও অন্যদের সাদামাটা ব্যাখ্যার পাশে, যা শুধু বলে রোদ তোমাকে কষ্ট দেবে না। এ আয়াতের জন্য যত তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। এ অংশে ইবন কাসীর যেসব বর্ণনা আনেন, সেগুলো পরের আয়াতগুলোর গাছ আর খাওয়ার প্রসঙ্গে, এ আয়াতের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pilgrim Sent Into the Sun",
+          "bn": "রোদে পাঠানো এক মুহরিম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a usage note from the pilgrimage. He cites a report, saying only that it is in the hadith and naming no collection, in which Ibn 'Umar saw a man in ihram who had put himself in the shade, and told him, with this verb, to come out into the sun. Al-Qurtubi's interest is the vowelling. The hadith transmitters pronounce the command one way, and al-Asma'i corrects it to the form of the verb found in this verse, because, he says, Ibn 'Umar was ordering the man to come out into the sun. It is cited for the word, and this article draws no ruling about ihram from it.",
+            "bn": "কুরতুবী হজের প্রসঙ্গ থেকে শব্দটির একটি ব্যবহার তুলে আনেন। তিনি একটি বর্ণনা উল্লেখ করেন, শুধু বলেন যে তা হাদীসে আছে, কোনো গ্রন্থের নাম নেন না। তাতে ইবন উমর (রাঃ) ইহরাম বাঁধা এক লোককে ছায়ায় বসে থাকতে দেখেন, আর এই ক্রিয়াটি দিয়েই তাকে রোদে বেরিয়ে আসতে বলেন। কুরতুবীর আগ্রহ উচ্চারণে। হাদীস বর্ণনাকারীরা আদেশটি এক রকম উচ্চারণে পড়েন। আসমাঈ তা শুধরে এ আয়াতের ক্রিয়ার রূপে নিয়ে আসেন, কারণ তাঁর মতে ইবন উমর (রাঃ) লোকটিকে রোদে বেরোতেই বলছিলেন। বর্ণনাটি এসেছে শব্দের জন্য। ইহরাম নিয়ে কোনো বিধান এই লেখা এখান থেকে টানে না।"
+          },
+          {
+            "en": "Al-Qurtubi then quotes an unattributed line of verse that turns the same verb toward the Hereafter. Its sense, in our rendering, is: I went out into the sun for Him, so that I might take shade in His shade when, on the Resurrection, shade has shrunk away. The line is poetry, cited for its usage, and it makes no claim about what this verse means. But together with the pilgrimage report it shows the plain picture the word carries: a person standing in the open, with nothing between him and the heat. That is the state the verse tells Adam (AS) he will not know in the Garden.",
+            "bn": "এরপর কুরতুবী অজ্ঞাত কবির একটি পঙক্তি উদ্ধৃত করেন, যেখানে একই ক্রিয়া আখিরাতের দিকে মোড় নেয়। আমাদের ভাষায় তার মর্ম মোটামুটি এই: আমি তাঁর জন্য রোদে দাঁড়িয়েছি, যাতে কিয়ামতের দিন, যখন ছায়া গুটিয়ে আসবে, তাঁর ছায়ায় আশ্রয় পাই। এ পঙক্তি কবিতা, আনা হয়েছে শব্দের ব্যবহার দেখাতে। আয়াতের অর্থ নিয়ে এর কোনো দাবি নেই। তবু হজের বর্ণনাটির সঙ্গে মিলিয়ে দেখলে শব্দটি যে ছবি বয়ে আনে তা স্পষ্ট হয়: খোলা জায়গায় দাঁড়ানো এক মানুষ, তার আর তাপের মাঝে কোনো আড়াল নেই। আয়াতটি আদম (আঃ)-কে বলছে, জান্নাতে তাঁকে এ অবস্থা দেখতে হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heat Within, Heat Without",
+          "bn": "ভেতরের তাপ, বাইরের তাপ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse as a matched pair, as he read the one before it. On 20:118, in the abridged English of his tafsir, he says hunger is an inner humiliation and nakedness an outer one. Here he says these two are also opposites: zama' is the heat of the inside, which is thirst, and duha is the heat of the outside. The pairing explains why these two needs are named together. One is a burning within the body that only water ends; the other is a burning on the skin that only shade ends, and both are answered in a single verse.",
+            "bn": "ইবন কাসীর আয়াতটিকে একটি মেলানো জোড়া হিসেবে পড়েন, যেমন পড়েছেন আগের আয়াতকে। ২০:১১৮ আয়াতে, তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি রূপে, তিনি বলেন ক্ষুধা ভেতরের অপমান, আর বস্ত্রহীনতা বাইরের অপমান। এখানে তিনি বলেন, এ দুটিও পরস্পরের বিপরীত: যামা হলো ভেতরের তাপ, অর্থাৎ তৃষ্ণা, আর দুহা হলো বাইরের তাপ। এই জোড় বুঝিয়ে দেয়, এ দুই প্রয়োজন কেন একসঙ্গে এসেছে। একটি শরীরের ভেতরের জ্বালা, যা কেবল পানিতে নেভে। অন্যটি চামড়ার উপরের জ্বালা, যা কেবল ছায়ায় থামে। আর দুটোরই জবাব এসেছে একটিমাত্র আয়াতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 20:118 and 20:119 together, takes up a question a reader might raise. If there is no hunger or thirst in Paradise, is there still pleasure in eating and drinking? Its answer is that one should not doubt it. Hunger and thirst will not be felt there to the point of any hardship; food will be at hand as soon as it is wanted, and cold water given the moment one wishes to drink. What is taken away is the distress of need, not the enjoyment of the thing itself.",
+            "bn": "মাআরিফুল কুরআন ২০:১১৮ ও ২০:১১৯ আয়াত একসঙ্গে ব্যাখ্যা করতে গিয়ে একটি প্রশ্ন তোলে, যা পাঠকের মনে আসতে পারে। জান্নাতে যদি ক্ষুধা আর তৃষ্ণা না-ই থাকে, তবে খাওয়া-দাওয়ায় কি আর মজা থাকবে? জবাব হলো, এ নিয়ে সন্দেহের কিছু নেই। সেখানে ক্ষুধা-তৃষ্ণা এতটা অনুভূত হবে না যে কষ্ট লাগে। খাবার মন চাওয়ামাত্র হাজির হবে, আর পান করতে ইচ্ছা হলেই ঠান্ডা পানি এসে যাবে। যা সরিয়ে নেওয়া হয়েছে তা প্রয়োজনের যন্ত্রণা, জিনিসটির স্বাদ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water and Shade Down Here",
+          "bn": "দুনিয়ার পানি আর ছায়া"
+        },
+        "p": [
+          {
+            "en": "This verse is Allah's own speech to Adam (AS), and it describes a promise, not a fault. What followed is told by Allah Himself in 20:120 and 20:121, and the command to go down comes in 20:123; those verses carry their own discussion. Read on its own, this verse is a gift spelled out before any test arrives. Ibn Kathir, on the warning in 20:117, sets out what leaving would bring: fatigue, discomfort and worry in seeking sustenance, against a life in the Garden of ease, without burdens or difficulties. That contrast is the setting of this verse.",
+            "bn": "এ আয়াত আদম (আঃ)-এর প্রতি আল্লাহর নিজের কথা। এতে বর্ণনা আছে একটি প্রতিশ্রুতির, কোনো দোষের নয়। এরপর যা ঘটেছে, আল্লাহ নিজেই তা বলেছেন ২০:১২০ ও ২০:১২১ আয়াতে, আর নেমে যাওয়ার আদেশ এসেছে ২০:১২৩ আয়াতে। সেসব আয়াতের আলোচনা সেখানেই। আলাদা করে পড়লে এ আয়াত এক দানের বিবরণ, কোনো পরীক্ষা আসার আগেই খুলে বলা। ২০:১১৭ আয়াতের সতর্কবাণী প্রসঙ্গে ইবন কাসীর বলেন, বেরিয়ে গেলে কী হবে: রিযিকের খোঁজে ক্লান্তি, কষ্ট আর দুশ্চিন্তা। আর জান্নাতে ছিল আরামের জীবন, কোনো বোঝা বা কষ্ট ছাড়া। এ আয়াতের পটভূমি এই তুলনাই।"
+          },
+          {
+            "en": "The reader lives on the far side of that contrast. We thirst, and the sun beats down; water and shade are things we work for and sometimes go without. That is exactly why the verse repays attention. Every drink that ends a thirst and every patch of shade that ends a glare is a small mercy of the kind the Garden held in full, and each is easy to pass over. The verse invites a habit of counting: naming what has been given, before listening to any voice, from inside or outside, that insists something is missing.",
+            "bn": "পাঠক বাস করেন সেই তুলনার অন্য পাশে। আমাদের তৃষ্ণা পায়, মাথার উপর রোদ চড়ে। পানি আর ছায়ার জন্য খাটতে হয়, কখনো তা জোটেও না। ঠিক এ কারণেই আয়াতটি মনোযোগের দাবি রাখে। যে চুমুক তৃষ্ণা মেটায়, যে এক টুকরো ছায়া রোদের ঝলক থেকে বাঁচায়, প্রতিটিই ছোট্ট এক রহমত, যার পূর্ণ রূপ ছিল জান্নাতে। আর প্রতিটিই সহজে চোখ এড়িয়ে যায়। আয়াতটি তাই গুনে রাখার অভ্যাস গড়তে ডাকে। ভেতর থেকে হোক বা বাইরে থেকে, কোনো কণ্ঠ যখন বলে কিছু একটা নেই, তার কথা শোনার আগে নাম ধরে গুনে নিন কী কী দেওয়া হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "20:120": {
     "sections": [
       {
