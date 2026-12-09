@@ -46437,6 +46437,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour the guest who comes to you, even a stranger, and hear the prophets' stories as news meant for you, a lesson and a model to follow.",
     "lessonBn": "যে মেহমান আপনার কাছে আসে, অচেনা হলেও তাকে সম্মান করুন, আর নবীদের কাহিনি শুনুন নিজের জন্য পাঠানো খবর হিসেবে: শিক্ষা নেওয়ার আর অনুসরণ করার আদর্শ হিসেবে।"
+  },
+  "15:61": {
+    "reflectionEn": "Five words, and the scene has moved. The same messengers who brought Ibrahim (AS) the news of a son now reach the household of Lut (AS). Nothing in the verse announces what they carry. They arrive, and the next words are his: you are people unknown. The reader already knows their errand; the host at the door does not. Much of what Allah sends into a life comes like this, through an ordinary door, before its meaning is clear. When the town later comes for them, Lut calls them my guests. Do I judge what reaches me by how it looks on arrival? And do I keep faith and good conduct while I still do not know what it is?",
+    "reflectionBn": "মাত্র পাঁচটি শব্দ, আর দৃশ্য বদলে গেছে। যে প্রেরিতরা ইবরাহীম (আঃ)-কে পুত্রের সুসংবাদ দিয়েছিলেন, তাঁরাই এবার পৌঁছালেন লূত (আঃ)-এর পরিবারের কাছে। তাঁরা কী নিয়ে এসেছেন, আয়াত তার কিছুই ঘোষণা করে না। তাঁরা আসেন, আর পরের কথাটা লূতের: আপনারা তো অপরিচিত লোক। পাঠক তাঁদের কাজ আগেই জানেন, দরজায় দাঁড়ানো গৃহকর্তা জানেন না। জীবনে আল্লাহ যা পাঠান, তার অনেকটাই এভাবে আসে। সাধারণ দরজা দিয়ে আসে, অর্থ পরিষ্কার হওয়ার আগেই। পরে শহরের লোকেরা যখন তাঁদের জন্য ছুটে আসে, লূত তাঁদের বলেন আমার মেহমান। যা আমার কাছে আসে, আসার মুহূর্তের চেহারা দেখেই কি তার বিচার করে ফেলি? আর জিনিসটা কী, তা না বোঝা পর্যন্ত ঈমান আর ভালো আচরণ কি ধরে রাখতে পারি?",
+    "pointsEn": [
+      "What has reached my door lately that I judged by its first appearance, before I knew what it carried?",
+      "When I meet someone I do not know, does my conduct wait until I learn who they are?",
+      "Where in my life am I like the reader who knows the outcome, and where like the host who does not?",
+      "Can I keep trusting Allah through a moment whose meaning has not yet been shown to me?",
+      "Who in my care has arrived as a stranger and is still waiting to be treated as a guest?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি আমার দরজায় এমন কী এসেছে, যার ভেতরে কী আছে না জেনেই প্রথম দেখায় তার বিচার করে ফেলেছি?",
+      "অচেনা কারও সঙ্গে দেখা হলে আমার আচরণ কি তার পরিচয় জানা পর্যন্ত অপেক্ষা করে থাকে?",
+      "জীবনের কোথায় আমি সেই পাঠকের মতো, যে শেষটা জানে? আর কোথায় সেই গৃহকর্তার মতো, যে জানে না?",
+      "যে মুহূর্তের অর্থ এখনো আমাকে দেখানো হয়নি, তার ভেতর দিয়েও কি আমি আল্লাহর উপর ভরসা রেখে চলতে পারি?",
+      "আমার দায়িত্বে থাকা কে অচেনা হয়ে এসেছিল, আর এখনো মেহমানের মর্যাদা পাওয়ার অপেক্ষায় আছে?"
+    ],
+    "lessonEn": "Allah's decree often reaches a door looking ordinary. Keep faith and good conduct toward what arrives, even before you understand what it carries.",
+    "lessonBn": "আল্লাহর ফয়সালা অনেক সময় সাধারণ চেহারায় দরজায় এসে পৌঁছায়। যা আসে, তার ভেতরে কী আছে বোঝার আগেও ঈমান আর ভালো আচরণ ধরে রাখুন।"
   }
 };
 

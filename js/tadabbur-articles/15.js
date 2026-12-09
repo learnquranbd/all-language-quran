@@ -3983,6 +3983,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Turn the Scene",
+          "bn": "পাঁচ শব্দে দৃশ্যবদল"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma ja'a Ala Lutin al-mursalun: and when the messengers came to the family of Lut. Five Arabic words, and the speech that filled 15:57 to 15:60 is over. There the messengers stood before Ibrahim (AS), answered his question about their errand, and named the people they were sent to and the household that would be spared. Now, with a single fa, the surah carries them from his house to that of Lut (AS). Nothing is said of the road between, how long it took, or the hour of their arrival.",
+            "bn": "ফালাম্মা জাআ আলা লূতিনিল মুরসালূন: আর যখন প্রেরিতরা লূতের পরিবারের কাছে এলেন। আরবিতে মাত্র পাঁচটি শব্দ। ১৫:৫৭ থেকে ১৫:৬০ পর্যন্ত যে কথোপকথন চলছিল, তা এখানে শেষ। সেখানে প্রেরিতরা ইবরাহীম (আঃ)-এর সামনে দাঁড়িয়ে তাঁর প্রশ্নের জবাব দিয়েছিলেন, জানিয়েছিলেন কোন জাতির কাছে তাঁদের পাঠানো হয়েছে আর কোন পরিবারকে রক্ষা করা হবে। এবার একটিমাত্র 'ফা' দিয়ে সূরা তাঁদের নিয়ে যায় ইবরাহীমের ঘর থেকে লূত (আঃ)-এর ঘরে। মাঝের পথ কত লম্বা ছিল, কত সময় লেগেছিল, কোন প্রহরে তাঁরা পৌঁছালেন, এর কিছুই বলা হয়নি।"
+          },
+          {
+            "en": "The verse is not a full sentence either. Lamma, when, opens a clause that waits for its answer, and the answer comes only in 15:62: qala, he said. The commentators treat the two verses as one thought. As-Sa'di heads his comment as the explanation of the two verses, 61 and 62, and quotes them as one sentence, and the Muyassar's single gloss covers both. Read this way, 15:61 sets a stage. Someone arrives, and the next thing the Qur'an records is the host's first words.",
+            "bn": "আয়াতটি নিজে একটি পূর্ণ বাক্যও নয়। 'লাম্মা' অর্থ যখন। এ শব্দ এমন এক অংশ শুরু করে, যার জবাব আসা বাকি থাকে। জবাব আসে ১৫:৬২ আয়াতে গিয়ে: কালা, সে বলল। তাফসীরকারেরাও দুই আয়াতকে এক ভাবনা হিসেবে পড়েন। সা'দী তাঁর আলোচনার শিরোনাম দেন ৬১ ও ৬২, এই দুই আয়াতের তাফসীর, আর দুটিকে এক বাক্য হিসেবেই উদ্ধৃত করেন। মুয়াসসারের একটিমাত্র ব্যাখ্যাও দুটি আয়াতকে একসঙ্গে ধরে। এভাবে পড়লে ১৫:৬১ শুধু মঞ্চ সাজায়। কেউ এসে পৌঁছান, আর এরপর কুরআন যা লিপিবদ্ধ করে তা গৃহকর্তার প্রথম কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Here by Their Errand",
+          "bn": "পরিচয় এখানে কাজের নামে"
+        },
+        "p": [
+          {
+            "en": "The last word is the subject: al-mursalun, the ones sent. The verse puts the object first, Ala Lutin, and holds back who came until the end. It gives them no new name. Al-mursalun, with the definite article, reads as the visitors already met in this surah. In 15:57 Ibrahim (AS) addressed them as ayyuha al-mursalun, O messengers, and in 15:58 they answered inna ursilna, we have been sent. The title in 15:61 is the title they carried there, so the reader recognises them at once.",
+            "bn": "শেষ শব্দটিই কর্তা: আল-মুরসালূন, যাঁদের পাঠানো হয়েছে। আয়াত আগে বলে কার কাছে, আলা লূত, আর কে এলেন তা রেখে দেয় একেবারে শেষে। নতুন কোনো নামও দেয় না। নির্দিষ্টবাচক 'আল' যুক্ত আল-মুরসালূন শব্দে বোঝা যায়, এঁরা সেই অতিথিরাই, যাঁদের সঙ্গে সূরায় আগেই দেখা হয়েছে। ১৫:৫৭ আয়াতে ইবরাহীম (আঃ) তাঁদের ডেকেছিলেন আইয়ুহাল মুরসালূন, হে প্রেরিতরা। ১৫:৫৮ আয়াতে তাঁরা জবাব দিয়েছিলেন ইন্না উরসিলনা, আমাদের পাঠানো হয়েছে। ১৫:৬১ আয়াতে সেই উপাধিই ফিরে এসেছে, তাই পাঠক তাঁদের সঙ্গে সঙ্গে চিনে ফেলেন।"
+          },
+          {
+            "en": "The surah first brought the same visitors in under another name. It opens their story in 15:51 with wa nabbi'hum 'an dayfi Ibrahim, and inform them about the guests of Ibrahim. In that scene they are named by the house that received them. At Lut's door the narration names them by their mission instead. Later in this telling Lut (AS) gives them the first name again: in 15:68 he tells the townsmen, inna ha'ula'i dayfi, these are my guests. Guests to those who host them, messengers of Him who sent them.",
+            "bn": "এই অতিথিদের সূরা প্রথম এনেছিল অন্য নামে। ১৫:৫১ আয়াতে তাঁদের কাহিনি শুরু হয় এভাবে: ওয়া নাব্বি'হুম আন দাইফি ইবরাহীম, তাদের ইবরাহীমের মেহমানদের খবর জানিয়ে দাও। সে দৃশ্যে তাঁদের পরিচয় যে ঘর তাঁদের আপ্যায়ন করেছে সেই ঘরের নামে। লূতের দরজায় এসে বর্ণনা তাঁদের পরিচয় দেয় তাঁদের দায়িত্বের নামে। পরে এই বর্ণনাতেই লূত (আঃ) আবার প্রথম নামটি ফিরিয়ে আনেন। ১৫:৬৮ আয়াতে তিনি শহরের লোকদের বলেন, ইন্না হাউলাই দাইফী, এরা আমার মেহমান। যে ঘর তাঁদের আশ্রয় দেয় তার কাছে তাঁরা মেহমান, আর যিনি পাঠিয়েছেন তাঁর কাছে প্রেরিত।"
+          },
+          {
+            "en": "The move itself is the verse's work. One group of messengers carried two pieces of news: a son for Ibrahim, and ruin for a town. The first was delivered in 15:53, the good tidings of a learned boy. The second was only announced to Ibrahim, and now its bearers have reached the place where it will fall. The surah marks the change with no fresh introduction and no new name. It keeps the same word, so the reader watches the same envoys turn from a house of good news to a town under judgement.",
+            "bn": "এক জায়গা থেকে আরেক জায়গায় সরে যাওয়াটাই এ আয়াতের আসল কাজ। একই প্রেরিতদের হাতে ছিল দুটি খবর। একটি ইবরাহীমের জন্য পুত্রের সুসংবাদ, অন্যটি এক জনপদের ধ্বংসের ঘোষণা। প্রথমটি দেওয়া হয়ে গেছে ১৫:৫৩ আয়াতে, এক জ্ঞানী পুত্রের সুসংবাদ হিসেবে। দ্বিতীয়টি ইবরাহীমকে কেবল জানানো হয়েছিল। এবার তার বাহকেরা পৌঁছে গেছেন সেখানে, যেখানে তা নেমে আসবে। এই পালাবদলের জন্য সূরা নতুন কোনো ভূমিকা দেয় না, নতুন নামও দেয় না। একই শব্দ ধরে রাখে, যাতে পাঠক দেখতে পান, সেই একই দূতেরা সুসংবাদের ঘর ছেড়ে চলেছেন বিচারের মুখে দাঁড়ানো এক জনপদের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glosses That Pass Quickly",
+          "bn": "দ্রুত পেরিয়ে যাওয়া ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The commentators fetched for this verse say little about it, and what they say is plain. At-Tabari writes: when the messengers of Allah came to Ala Lut, Lut did not recognise them, ankarahum Lut fa-lam ya'rifhum. He changes ja'a into ata, both meaning came, and turns al-mursalun into rusulu-llah, the messengers of Allah, naming the One who sent them. Then, in the same breath, he passes to Lut's response, which the Qur'an gives in the next verse.",
+            "bn": "এ আয়াতের যেসব তাফসীর দেখা হয়েছে, সেগুলো এখানে অল্প কথা বলে, আর যা বলে তা সরল। তাবারী লেখেন: আল্লাহর রাসূলেরা যখন লূত পরিবারের কাছে এলেন, লূত তাঁদের চিনতে পারলেন না, আনকারাহুম লূত ফালাম ইয়া'রিফহুম। তিনি জাআ ক্রিয়াটিকে বদলে লেখেন আতা, দুটোরই অর্থ এলেন। আল-মুরসালূনকে লেখেন রুসুলুল্লাহ, আল্লাহর রাসূলেরা, ফলে কে পাঠিয়েছেন তা স্পষ্ট হয়ে যায়। তারপর একই নিঃশ্বাসে তিনি চলে যান লূতের প্রতিক্রিয়ায়, যা কুরআন দিয়েছে পরের আয়াতে।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic is a single line: Allah tells of Lut when the angels came to him in the form of young men with handsome faces, fi surati shababin hisani al-wujuh, and entered upon him in his house, fa-dakhalu 'alayhi darahu. His abridged English says the same and moves straight to Lut's words. The Muyassar writes: when the angels, the ones sent, reached Lut, he said to them, you are a people not known to me. As-Sa'di quotes the verse and comments only on Lut's reply.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর একটিমাত্র লাইন। আল্লাহ লূতের কথা জানাচ্ছেন, যখন ফেরেশতারা সুন্দর চেহারার যুবকের রূপ ধরে তাঁর কাছে এলেন, ফী সূরাতি শাবাবিন হিসানিল উজূহ, আর তাঁর বাড়িতে তাঁর কাছে প্রবেশ করলেন, ফাদাখালূ আলাইহি দারাহু। তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরও একই কথা বলে সোজা চলে যায় লূতের কথায়। মুয়াসসার লেখে: প্রেরিত ফেরেশতারা যখন লূতের কাছে পৌঁছালেন, তিনি তাঁদের বললেন, আপনারা আমার অচেনা লোক। সা'দী আয়াতটি উদ্ধৃত করেন, আর ব্যাখ্যা দেন কেবল লূতের জবাবের।"
+          },
+          {
+            "en": "Two of the files have nothing of their own. Al-Qurtubi's text for this verse states that there is no commentary on it, and al-Baghawi's simply repeats the verse. A five-word verse that brings visitors to a door raises few questions of wording, and most of what these commentators say about the scene sits on the verses that follow: what Lut said to the strangers, what they told him, and what he was ordered to do. Those belong to 15:62 to 15:66, and this page leaves them there.",
+            "bn": "দুটি তাফসীরে এ আয়াতে নিজস্ব কিছু নেই। কুরতুবীর এ আয়াতের পাঠে লেখা আছে, এর কোনো তাফসীর নেই। বাগাভী শুধু আয়াতটিই আবার উল্লেখ করেন। যে পাঁচ শব্দের আয়াত অতিথিদের দরজায় এনে দাঁড় করায়, তার শব্দ নিয়ে প্রশ্ন ওঠে কম। এই তাফসীরকারেরা দৃশ্যটি নিয়ে যা বলেন, তার বেশির ভাগ পরের আয়াতগুলোয়: লূত অচেনা লোকদের কী বললেন, তাঁরা তাঁকে কী জানালেন, আর তাঁকে কী করার নির্দেশ দেওয়া হলো। সেসব ১৫:৬২ থেকে ১৫:৬৬ আয়াতের বিষয়, এই লেখা সেগুলো সেখানেই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Young Men Inside a House",
+          "bn": "ঘরের ভেতরে সুদর্শন যুবকেরা"
+        },
+        "p": [
+          {
+            "en": "Of the details the sources add, Ibn Kathir's are the fullest. The verse says only that the sent ones came. Ibn Kathir names them as angels, describes the form they took, young men with handsome faces, and places the meeting inside a building: they entered Lut's dar, his house. The Muyassar also names them angels. At-Tabari keeps to the verse's own word, rusul, messengers, and says nothing of how they looked. Ibn Kathir gives his description without a chain, and no other file fetched here adds to it.",
+            "bn": "উৎসগুলো যেসব খুঁটিনাটি যোগ করে, তার মধ্যে ইবন কাসীরের বর্ণনাই সবচেয়ে বিস্তারিত। আয়াত শুধু বলে, প্রেরিতরা এলেন। ইবন কাসীর তাঁদের ফেরেশতা বলে চিহ্নিত করেন, তাঁরা কোন রূপে এসেছিলেন তা বলেন, সুন্দর চেহারার যুবক। আর সাক্ষাতের জায়গা দেখান একটি বাড়ির ভেতরে: তাঁরা লূতের দার, অর্থাৎ বাড়িতে প্রবেশ করলেন। মুয়াসসারও তাঁদের ফেরেশতা বলে। তাবারী থাকেন আয়াতের নিজের শব্দের কাছাকাছি, রুসুল, রাসূলেরা, আর তাঁদের চেহারা নিয়ে কিছুই বলেন না। ইবন কাসীর বর্ণনাটি দেন কোনো সনদ ছাড়া, আর এখানে দেখা অন্য কোনো তাফসীর তাতে কিছু যোগ করে না।"
+          },
+          {
+            "en": "The verse does not say why Lut failed to know them, and the sources fetched here do not join his not knowing them to their human form as cause and effect. A reader may hold the two side by side and see how a prophet could have angels under his roof and not know who stood before him. But al-Hijr's own interest is narrower. It records the arrival and the host's word, and leaves the reader, who knows more than the host, to feel the distance between what was seen and what was there.",
+            "bn": "লূত কেন তাঁদের চিনতে পারলেন না, আয়াত তা বলে না। এখানে দেখা উৎসগুলোও তাঁর না চেনা আর অতিথিদের মানুষের রূপকে কারণ ও ফল হিসেবে জোড়া লাগায় না। পাঠক চাইলে দুটি কথা পাশাপাশি রেখে ভাবতে পারেন, একজন নবীর ঘরে ফেরেশতারা আছেন, অথচ সামনে কারা দাঁড়িয়ে তা তিনি জানেন না। তবে সূরা হিজরের নিজের মনোযোগ এর চেয়ে সরু। সে শুধু আগমন আর গৃহকর্তার কথাটুকু লিখে রাখে। আর পাঠককে, যিনি গৃহকর্তার চেয়ে বেশি জানেন, অনুভব করতে দেয় চোখে যা দেখা গেল আর আসলে যা ছিল, তার মাঝের দূরত্ব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To the Household, Through Lut",
+          "bn": "পরিবারের কাছে, লূতের মাধ্যমে"
+        },
+        "p": [
+          {
+            "en": "The verse says the messengers came to Ala Lut, the family or people of Lut, not to Lut by name. Who exactly that word covers is a question the commentators answer at 15:59, where they differ over whether it means his household or those who followed his religion. That page sets out their positions, and they are not retold here. At 15:61 the glosses do something simpler. Ibn Kathir and the Muyassar write that the angels came to Lut himself, and at-Tabari keeps Ala Lut but makes Lut the person who did not know them.",
+            "bn": "আয়াত বলে, প্রেরিতরা এলেন আলা লূতের কাছে, অর্থাৎ লূতের পরিবার বা লোকজনের কাছে, নাম ধরে শুধু লূতের কাছে নয়। শব্দটি ঠিক কাদের বোঝায়, সে প্রশ্নের জবাব তাফসীরকারেরা দিয়েছেন ১৫:৫৯ আয়াতে। সেখানে তাঁদের মতভেদ আছে: এর অর্থ তাঁর ঘরের লোক, নাকি যাঁরা তাঁর দ্বীন অনুসরণ করত। সে আলোচনা সেই আয়াতের লেখায় আছে, এখানে আবার বলা হচ্ছে না। ১৫:৬১ আয়াতে ব্যাখ্যাগুলো আরও সহজ কাজ করে। ইবন কাসীর ও মুয়াসসার লেখেন, ফেরেশতারা এলেন লূতের নিজের কাছে। তাবারী আলা লূত শব্দটি রাখেন, তবে যিনি তাঁদের চিনলেন না, তিনি লূত।"
+          },
+          {
+            "en": "So in every gloss the household is where the visitors arrive, and Lut is the one who answers for it. The verse shows the same pattern: the arrival is at Ala Lut, but the verb that answers it in 15:62 is singular, qala, he said. The house receives; its head speaks. The small shift fits the rest of the scene. The commands of 15:65 are given to Lut alone: to set out with his family by night, to follow behind them, and to let no one among them look back.",
+            "bn": "প্রতিটি ব্যাখ্যায় তাই অতিথিরা পৌঁছান পরিবারের কাছে, আর পরিবারের হয়ে কথা বলেন লূত। আয়াতের গঠনেও একই ছবি। আগমন আলা লূতের কাছে, কিন্তু ১৫:৬২ আয়াতে যে ক্রিয়া তার জবাব দেয় তা একবচন, কালা, সে বলল। ঘর অতিথি গ্রহণ করে, আর ঘরের কর্তা কথা বলেন। ছোট এই বদল দৃশ্যের বাকি অংশের সঙ্গে মিলে যায়। ১৫:৬৫ আয়াতের নির্দেশগুলো দেওয়া হয়েছে একা লূতকে: রাতের একাংশে পরিবার নিয়ে বেরিয়ে পড়তে, তাদের পেছনে পেছনে চলতে, আর তাদের কেউ যেন পেছনে ফিরে না তাকায়, তা দেখতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Arrival, Three Tellings",
+          "bn": "এক আগমন, তিন বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The Qur'an tells this arrival three times. Surah Hud, in 11:77, has wa-lamma ja'at rusuluna Lutan si'a bihim wa daqa bihim dhar'an: and when Our messengers came to Lut, he was anguished for them and felt for them great discomfort. Surah al-'Ankabut repeats almost the same words in 29:33, opening with wa-lamma an ja'at. Al-Hijr's version is the shortest of the three, and it differs from the other two in nearly every part.",
+            "bn": "এই আগমনের কথা কুরআন বলেছে তিনবার। সূরা হূদের ১১:৭৭ আয়াতে আছে: ওয়া লাম্মা জাআত রুসুলুনা লূতান সীআ বিহিম ওয়া দাকা বিহিম যারআ। অর্থাৎ আমার প্রেরিতরা যখন লূতের কাছে এলেন, তিনি তাঁদের জন্য বিচলিত হলেন, তাঁদের নিয়ে মন ভীষণ অস্থির হলো। সূরা আনকাবূতের ২৯:৩৩ আয়াত প্রায় একই শব্দ আবার বলে, শুরু হয় ওয়া লাম্মা আন জাআত দিয়ে। তিন বর্ণনার মধ্যে সূরা হিজরেরটি সবচেয়ে ছোট। আর অন্য দুটির সঙ্গে প্রায় প্রতিটি অংশেই তার পার্থক্য আছে।"
+          },
+          {
+            "en": "In Hud and al-'Ankabut the visitors are rusuluna, Our messengers, with Allah speaking of them as His own; here they are al-mursalun, under the title from Ibrahim's scene. There they come to Lutan, to Lut himself; here to Ala Lut, to his household. There the word order puts the messengers first and Lut after; here the household comes first and the messengers last. And there the answer to lamma is Lut's distress, si'a bihim; here the answer is his speech in 15:62.",
+            "bn": "হূদ ও আনকাবূতে অতিথিরা রুসুলুনা, আমার প্রেরিতরা। আল্লাহ সেখানে তাঁদের কথা বলছেন নিজের দূত হিসেবে। এখানে তাঁরা আল-মুরসালূন, ইবরাহীমের দৃশ্য থেকে আসা উপাধিতে। সেখানে তাঁরা আসেন লূতান, অর্থাৎ লূতের নিজের কাছে। এখানে আসেন আলা লূতের কাছে, তাঁর পরিবারের কাছে। সেখানে শব্দের ক্রমে প্রেরিতরা আগে, লূত পরে। এখানে পরিবার আগে, প্রেরিতরা একেবারে শেষে। আর সেখানে লাম্মার জবাব লূতের অস্থিরতা, সীআ বিহিম। এখানে জবাব তাঁর মুখের কথা, যা আসে ১৫:৬২ আয়াতে।"
+          },
+          {
+            "en": "None of this means the tellings disagree. Each surah chooses which side of one moment to show. Hud and al-'Ankabut look inside Lut (AS), at the anguish and discomfort he felt on his visitors' account; Hud adds his words, this is a trying day. Al-Hijr keeps his inner state out of view and gives only what he said to them. It also opens with fa, binding the arrival tightly to the speech before it, where the other two open with wa. Read together, the three show one scene from more than one side.",
+            "bn": "এর মানে এই নয় যে বর্ণনাগুলো পরস্পরবিরোধী। একই মুহূর্তের কোন দিকটি দেখানো হবে, প্রতিটি সূরা তা বেছে নেয়। হূদ ও আনকাবূত তাকায় লূত (আঃ)-এর ভেতরের দিকে, অতিথিদের কারণে তাঁর মনে যে অস্থিরতা আর অস্বস্তি জেগেছিল সেদিকে। হূদ তাঁর মুখের কথাও যোগ করে: আজ বড় কঠিন দিন। হিজর তাঁর মনের অবস্থা আড়ালে রাখে, দেয় শুধু অতিথিদের উদ্দেশে বলা কথাটুকু। এ সূরা শুরু করে 'ফা' দিয়ে, যা আগমনকে আগের কথোপকথনের সঙ্গে শক্ত করে বেঁধে দেয়। অন্য দুটি শুরু হয় 'ওয়া' দিয়ে। তিনটি একসঙ্গে পড়লে একই দৃশ্য কয়েক দিক থেকে দেখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Step in the Story Only",
+          "bn": "কাহিনির একটি ধাপমাত্র"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith of the Prophet ﷺ to it, so none is cited here. None gives an occasion of revelation either; the verse is one step in the story of the guests that begins at 15:51 and reaches the overturning of the town in 15:74. The Ma'arif al-Qur'an file returned for this verse covers 15:48 to 15:57, on other matters, and is set aside. What the townspeople did when they heard of the visitors, and what came at sunrise, belong to 15:67 and 15:73.",
+            "bn": "এ আয়াতের যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। কোনো শানে নুযূলও কেউ দেননি। আয়াতটি মেহমানদের কাহিনির একটি ধাপ, যে কাহিনি শুরু হয় ১৫:৫১ আয়াতে আর পৌঁছায় ১৫:৭৪ আয়াতে জনপদ উল্টে দেওয়া পর্যন্ত। এ আয়াতের জন্য মাআরিফুল কুরআনের যে অংশ এসেছে, তা ১৫:৪৮ থেকে ১৫:৫৭ আয়াতের অন্য বিষয় নিয়ে, তাই তা বাদ রাখা হয়েছে। অতিথিদের খবর শুনে শহরের লোকেরা কী করল, আর সূর্যোদয়ে কী এল, তা ১৫:৬৭ ও ১৫:৭৩ আয়াতের বিষয়।"
+          },
+          {
+            "en": "This needs saying plainly. The people these messengers came to judge are described in the following verses as the text describes them, and their end was Allah's judgement, carried by His messengers and reported in His Book. The verse describes what it describes. It licenses nothing against any living person or community, and it makes no reader into an envoy sent against a town. What reaches Lut's household in 15:61 is a decree from Allah, not a task handed to anyone who reads about it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এই প্রেরিতরা যে জাতির বিচার নিয়ে এসেছিলেন, পরের আয়াতগুলো তাদের যেভাবে বর্ণনা করেছে, তারা ঠিক সেভাবেই বর্ণিত। তাদের পরিণতি ছিল আল্লাহর ফয়সালা, তাঁর প্রেরিতরা তা বহন করেছেন, আর তাঁর কিতাব তা জানিয়েছে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। কোনো পাঠককে কোনো জনপদের বিরুদ্ধে পাঠানো দূতও বানায় না। ১৫:৬১ আয়াতে লূতের পরিবারের কাছে যা পৌঁছায়, তা আল্লাহর ফয়সালা, পাঠকের হাতে তুলে দেওয়া কোনো দায়িত্ব নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Visitors Not Yet Recognised",
+          "bn": "যে অতিথিদের এখনো চেনা হয়নি"
+        },
+        "p": [
+          {
+            "en": "The verse leaves a reader standing where the host stands. In Ibn Kathir's picture Lut (AS) has in his house people he does not know, and the reader knows what he does not: these are the messengers of Allah, and with them come both his own rescue and the end of a town. The meaning of the visit was complete from the moment they arrived; only its recognition waited. Many arrivals in a life are like that. A meeting, a letter, a hardship comes through an ordinary door, and what it carries is not yet visible.",
+            "bn": "আয়াতটি পাঠককে দাঁড় করায় গৃহকর্তার জায়গায়। ইবন কাসীরের ছবিতে লূত (আঃ)-এর ঘরে এমন লোক, যাঁদের তিনি চেনেন না। পাঠক জানেন যা তিনি জানেন না: এঁরা আল্লাহর প্রেরিত, আর এঁদের সঙ্গে এসেছে তাঁর নিজের মুক্তি এবং এক জনপদের সমাপ্তি। অতিথিরা আসামাত্রই আগমনের অর্থ পূর্ণ ছিল, দেরি হচ্ছিল কেবল চিনতে। জীবনের অনেক আগমনই এমন। কোনো সাক্ষাৎ, কোনো চিঠি, কোনো কষ্ট সাধারণ দরজা দিয়ে ঢোকে, আর তার ভেতরে কী আছে তা তখনো চোখে পড়ে না।"
+          },
+          {
+            "en": "What the scene asks is not that a reader guess every visitor's secret. It asks for faith and decent conduct while the meaning is still hidden. Lut's later words in 15:68, these are my guests, so do not shame me, show a host who stands by those under his roof. A believer can carry that habit into an ordinary week: to receive what comes, people and events alike, with trust in the One who sends them, and to wait for Allah to make plain, in His time, what each arrival held.",
+            "bn": "দৃশ্যটি পাঠকের কাছে প্রত্যেক অতিথির গোপন কথা আন্দাজ করার দাবি রাখে না। দাবি রাখে, অর্থ আড়ালে থাকতেই ঈমান আর ভদ্র আচরণ ধরে রাখার। ১৫:৬৮ আয়াতে লূতের পরের কথা, এরা আমার মেহমান, কাজেই আমাকে লাঞ্ছিত কোরো না, দেখায় এমন এক গৃহকর্তাকে, যিনি নিজের ছাদের নিচে থাকা মানুষের পাশে দাঁড়ান। একজন মুমিন এই অভ্যাস নিয়ে যেতে পারেন তাঁর সাধারণ দিনগুলোতে। মানুষ হোক বা ঘটনা, যা আসে তা গ্রহণ করবেন যিনি পাঠান তাঁর উপর ভরসা রেখে। আর অপেক্ষা করবেন, প্রতিটি আগমনের ভেতরে কী ছিল, আল্লাহ তা নিজের সময়ে স্পষ্ট করে দেবেন।"
+          }
+        ]
+      }
+    ]
+  },
   "15:63": {
     "sections": [
       {
