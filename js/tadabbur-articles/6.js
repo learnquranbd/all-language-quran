@@ -11419,6 +11419,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:154": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Path, the Torah",
+          "bn": "সরল পথের পরে তাওরাত"
+        },
+        "p": [
+          {
+            "en": "This verse follows the three verses of charges that open in 6:151 with say, come, I will recite what your Lord has forbidden you, and close in 6:153 with the straight path. It then turns to an earlier scripture: thumma atayna Musa al-kitab, then We gave Musa the Book. Ibn Kathir explains the turn. Having described the Qur'an as My straight path, Allah follows it with praise of the Torah and of its messenger. He adds that Allah often pairs the two Books, and points to 46:12, 28:48 and 46:30.",
+            "bn": "৬:১৫১ থেকে ৬:১৫৩ পর্যন্ত তিনটি আয়াতে একের পর এক নির্দেশ এসেছে। শুরু হয়েছে 'বলুন, এসো, তোমাদের রব তোমাদের উপর যা হারাম করেছেন তা পড়ে শোনাই' দিয়ে, আর শেষ হয়েছে সরল পথের কথায়। এরপরই এ আয়াত ফিরে তাকায় আগের এক কিতাবের দিকে: সুম্মা আতাইনা মূসাল কিতাব, তারপর আমি মূসাকে কিতাব দিয়েছিলাম। এই মোড় ঘোরার কারণ ইবন কাসীর ব্যাখ্যা করেন। কুরআনকে 'আমার সরল পথ' বলার পর আল্লাহ তাওরাত ও তার রাসূলের প্রশংসা করেছেন। তিনি আরও বলেন, আল্লাহ প্রায়ই দুই কিতাবকে পাশাপাশি উল্লেখ করেন। দৃষ্টান্ত হিসেবে দেখান ৪৬:১২, ২৮:৪৮ ও ৪৬:৩০।"
+          },
+          {
+            "en": "Musa (AS) came long before, so what does then order here? The article on 6:153 already sets out the main answers, and they need only naming. At-Tabari supplies an unspoken say, carried over from 6:151: then say, O Muhammad, your Lord gave Musa the Book. Ibn Kathir says this is open to question. He, as-Sa'di and al-Baghawi read an order of telling, not of time. Al-Qurtubi records, each under it is said, that thumma stands for and, or that the sense is: then, We had already given Musa the Book.",
+            "bn": "মূসা (আঃ) তো এসেছিলেন বহু আগে। তাহলে এখানে 'তারপর' কিসের পরে? ৬:১৫৩-এর আলোচনায় প্রধান উত্তরগুলো আগেই এসেছে, এখানে শুধু নামগুলো বলা যথেষ্ট। তাবারী একটি না-বলা 'বলুন' ধরে নেন, যা ৬:১৫১ থেকে চলে এসেছে: তারপর বলুন, হে মুহাম্মাদ, আপনার রব মূসাকে কিতাব দিয়েছিলেন। ইবন কাসীরের মতে এ কথা প্রশ্নসাপেক্ষ। তিনি নিজে, সা'দী আর বাগাভী এখানে সময়ের ক্রম দেখেন না, দেখেন বর্ণনার ক্রম। কুরতুবী 'বলা হয়েছে' বলে আরও মত আনেন। কারও মতে সুম্মা এখানে 'ওয়া', মানে 'এবং'। কারও মতে কথাটা দাঁড়ায় এমন: তারপর, আমি তো আগেই মূসাকে কিতাব দিয়ে রেখেছিলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tamam, a Gift Made Whole",
+          "bn": "তামাম: পূর্ণ করে দেওয়া দান"
+        },
+        "p": [
+          {
+            "en": "Tamaman is the first word the verse uses of the Book. Al-Qurtubi parses it as an object of purpose or as a verbal noun: the Book was given for completion, or as a completion. What, then, is completed? At-Tabari's paraphrase is Our favours with him and Our kindnesses towards him, so that Our honour to him is made whole. As-Sa'di: the completion of His favour and the perfecting of His kindness. The Muyassar: a completion of His favour upon the doers of good among the people of Musa's religion.",
+            "bn": "কিতাবের পরিচয়ে আয়াতের প্রথম শব্দ তামামান। কুরতুবী এর ব্যাকরণ দুভাবে করেন: উদ্দেশ্যবাচক কর্ম, অথবা ক্রিয়াবাচক বিশেষ্য। অর্থাৎ কিতাব দেওয়া হয়েছিল পূর্ণ করার জন্য, কিংবা পূর্ণতা হিসেবে। প্রশ্ন হলো, পূর্ণ হলো কী? তাবারীর ভাষ্যে তা আল্লাহর নিয়ামত ও অনুগ্রহ, যাতে মূসা (আঃ)-এর প্রতি তাঁর সম্মান পুরোপুরি পূর্ণ হয়। সা'দীর ভাষায়, তাঁর নিয়ামতের পূর্ণতা আর তাঁর ইহসানের পরিপূর্ণতা। মুয়াসসার বলে, মূসা (আঃ)-এর দ্বীনের অনুসারীদের মধ্যে যারা সৎকর্মশীল, তাদের উপর আল্লাহর নিয়ামতের পূর্ণতা।"
+          },
+          {
+            "en": "Ibn Kathir reads the word from the side of the Book itself: We gave him the Book We sent down to him complete and whole, gathering everything he needed in his law. He sets it beside 7:145, and We wrote for him on the tablets of every thing. So in the commentaries the same word carries a favour made complete for the one who receives it, and a Book complete in what it holds. The verse then names upon whom the completion falls, and there the commentators part ways.",
+            "bn": "ইবন কাসীর শব্দটা পড়েন কিতাবের দিক থেকে। তাঁর ব্যাখ্যায়, মূসা (আঃ)-এর উপর নাযিল করা কিতাব ছিল পূর্ণাঙ্গ ও সম্পূর্ণ, তাঁর শরীয়তে যা কিছু লাগে সবই তাতে একত্র। পাশে তিনি রাখেন ৭:১৪৫: আর আমি তাঁর জন্য ফলকে সব বিষয়ের কথা লিখে দিয়েছিলাম। ফলে তাফসীরে একই শব্দ দুটি অর্থ বহন করে। একদিকে, যিনি পেলেন তাঁর জন্য পূর্ণ করা নিয়ামত। অন্যদিকে, ধারণ করা বিষয়ে পূর্ণাঙ্গ কিতাব। এরপর আয়াত বলে দেয় পূর্ণতা কার উপর, আর ঠিক সেখানেই তাফসীরকারদের পথ আলাদা হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Good That Musa Did",
+          "bn": "মূসা (আঃ)-এর নিজের নেক আমল"
+        },
+        "p": [
+          {
+            "en": "Ala alladhi ahsana: upon the one who did good. One reading takes him to be Musa (AS) himself. Ar-Rabi' b. Anas, in at-Tabari: he did good in what Allah gave him. Al-Qurtubi gives ar-Rabi' and al-Farra' the sense of a completion upon Musa's doing good in his obedience to Allah. Al-Baghawi spells it out: the favour completed upon him for his excellence in obedience and worship, in conveying the message and carrying out the command. Ibn Kathir: a reward for his doing good in deeds and his upholding of Our commands and obedience to Us.",
+            "bn": "আলাল্লাযী আহসানা: যিনি উত্তম কাজ করেছেন তাঁর উপর। একটি ব্যাখ্যায় এই ব্যক্তি স্বয়ং মূসা (আঃ)। তাবারীতে রাবী ইবন আনাস বলেন, আল্লাহ তাঁকে যা দিয়েছিলেন তাতে তিনি উত্তমভাবে কাজ করেছেন। কুরতুবী রাবী ও ফাররার নামে অর্থ দেন এভাবে: আল্লাহর আনুগত্যে মূসা (আঃ)-এর সৎকর্মের উপর পূর্ণতা। বাগাভী খুলে বলেন, ইবাদত ও আনুগত্যে তাঁর উৎকর্ষ, রিসালাত পৌঁছে দেওয়া আর আদেশ পালনের জন্যই তাঁর উপর নিয়ামত পূর্ণ করা হয়েছে। ইবন কাসীরের ভাষায়, এ হলো আমলে তাঁর ইহসান এবং আমার আদেশ ও আনুগত্যে অটল থাকার প্রতিদান।"
+          },
+          {
+            "en": "Ibn Kathir sets this reading beside verses in which good is met with good. 55:60: is the reward of doing good anything but good? 2:124, where Ibrahim (AS) is tested with words, fulfils them and is made a leader for mankind. And 32:24, where leaders are raised among the Children of Israel when they were patient and certain of Our signs. In 2:124 the verb for fulfilling, atammahunna, shares its root, t-m-m, with tamaman here. In each verse he cites, what is given comes after what was done.",
+            "bn": "এই ব্যাখ্যার পাশে ইবন কাসীর এমন কয়েকটি আয়াত রাখেন, যেখানে ভালোর জবাব আসে ভালো দিয়ে। ৫৫:৬০: উত্তম কাজের প্রতিদান উত্তম ছাড়া আর কী? ২:১২৪: ইবরাহীম (আঃ)-কে কয়েকটি কথা দিয়ে পরীক্ষা করা হলো, তিনি সেগুলো পূর্ণ করলেন, আর তাঁকে মানুষের ইমাম বানানো হলো। ৩২:২৪: বনী ইসরাঈলের মধ্য থেকে নেতা বানানো হয়েছিল, যখন তারা সবর করেছিল আর আমার আয়াতে দৃঢ় বিশ্বাস রেখেছিল। ২:১২৪-এ 'পূর্ণ করলেন' অর্থের আতাম্মাহুন্না আর এখানকার তামামান একই ধাতু ত-ম-ম থেকে। তাঁর উদ্ধৃত প্রতিটি আয়াতে দান আসে কাজের পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon Everyone Who Did Good",
+          "bn": "সৎকর্মশীল সবার উপর"
+        },
+        "p": [
+          {
+            "en": "Another reading makes alladhi stand for a whole class. Mujahid, in at-Tabari: upon the believers, and by another chain, the believers and the doers of good. Abu Ubayda, in al-Baghawi: upon everyone who did good, meaning We made Musa's excellence plain over them. Al-Hasan, in al-Qurtubi: among them were people who did good and people who did not, so Allah sent down the Book as a completion upon those who did. At-Tabari, al-Qurtubi and al-Baghawi all record Ibn Mas'ud's reading, ala alladhina ahsanu, upon those who did good. As-Sa'di and the Muyassar take this side.",
+            "bn": "আরেক ব্যাখ্যায় আল্লাযী শব্দটি পুরো একটি শ্রেণিকে বোঝায়। তাবারীতে মুজাহিদ বলেন, মুমিনদের উপর। আরেক সনদে, মুমিন ও সৎকর্মশীলদের উপর। বাগাভীতে আবু উবাইদা বলেন, যে-ই উত্তম কাজ করেছে তাদের সবার উপর। অর্থাৎ তাদের উপর মূসা (আঃ)-এর মর্যাদা স্পষ্ট করে দিয়েছি। কুরতুবীতে হাসান বলেন, তাদের মধ্যে সৎকর্মশীলও ছিল, অসৎকর্মশীলও ছিল। তাই আল্লাহ কিতাব নাযিল করলেন সৎকর্মশীলদের উপর পূর্ণতা হিসেবে। তাবারী, কুরতুবী ও বাগাভী তিনজনই ইবন মাসঊদ (রাঃ)-এর কিরাআত উল্লেখ করেন: আলাল্লাযীনা আহসানূ, যারা উত্তম কাজ করেছে তাদের উপর। সা'দী ও মুয়াসসার এই মতই নেন।"
+          },
+          {
+            "en": "Ibn Kathir quotes al-Baghawi on this reading, that the doers of good are the prophets and the believers and that Musa's excellence was made plain over them. He compares 7:144: O Musa, I have chosen you over the people with My messages and My speech. Then he adds, in his own words, that this choosing does not entail Musa being chosen over Muhammad ﷺ, the seal of the prophets, nor over al-Khalil, Ibrahim (AS), because other evidence shows otherwise. The remark is Ibn Kathir's, made to close off a conclusion the reading might seem to invite.",
+            "bn": "এ ব্যাখ্যায় ইবন কাসীর বাগাভীর কথা উদ্ধৃত করেন: সৎকর্মশীল মানে নবীগণ ও মুমিনগণ, আর তাদের উপর মূসা (আঃ)-এর মর্যাদা প্রকাশ করা হয়েছে। এরপর তুলনা টানেন ৭:১৪৪-এর সঙ্গে: হে মূসা, আমি আমার রিসালাত ও আমার বাক্যালাপ দিয়ে তোমাকে মানুষের উপর বেছে নিয়েছি। তারপর নিজের ভাষায় যোগ করেন, এই বেছে নেওয়ার অর্থ এই নয় যে মূসা (আঃ)-কে শেষ নবী মুহাম্মাদ ﷺ-এর উপর, কিংবা খলীল ইবরাহীম (আঃ)-এর উপর প্রাধান্য দেওয়া হয়েছে। অন্য দলিল তা প্রমাণ করে। মন্তব্যটি ইবন কাসীরের। এ ব্যাখ্যা থেকে কেউ যে ভুল উপসংহার টানতে পারে, সে পথ তিনি আগেই বন্ধ করে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing Four Readings",
+          "bn": "চার ব্যাখ্যার ওজন"
+        },
+        "p": [
+          {
+            "en": "Two further readings appear. Al-Baghawi and al-Qurtubi record, each under it is said, that ahsana here means knew well: the Torah was given in addition to the knowledge and wisdom Musa already had. Others take the good as Allah's own. Ibn Zayd, in at-Tabari: a completion from Allah, and His kindness by which He guided them. Muhammad b. Yazid and Abdullah b. Zayd, in al-Qurtubi: Allah's kindness to Musa, or to His prophets, in the message and more. Qatada, in at-Tabari, widens the frame: whoever does good in this world, Allah's honour is completed for him in the next.",
+            "bn": "আরও দুটি ব্যাখ্যা পাওয়া যায়। বাগাভী ও কুরতুবী 'বলা হয়েছে' উল্লেখ করে আনেন, এখানে আহসানা মানে ভালোভাবে জানা। অর্থাৎ মূসা (আঃ)-এর আগে থেকে যে জ্ঞান ও হিকমত ছিল, তার উপর বাড়তি হিসেবে তাওরাত দেওয়া হলো। অন্য কেউ উত্তম কাজটিকে আল্লাহর নিজের বলে ধরেন। তাবারীতে ইবন যায়দ বলেন, আল্লাহর পক্ষ থেকে পূর্ণতা, আর তাঁর সেই অনুগ্রহ যা দিয়ে তিনি তাদের হিদায়াত দিয়েছেন। কুরতুবীতে মুহাম্মাদ ইবন ইয়াযীদ ও আবদুল্লাহ ইবন যায়দ বলেন, রিসালাত ও অন্যান্য দানে মূসা (আঃ)-এর প্রতি, কিংবা নবীদের প্রতি, আল্লাহর অনুগ্রহ। তাবারীতে কাতাদা পরিসরটা বাড়িয়ে দেন: দুনিয়াতে যে উত্তম কাজ করে, আখিরাতে আল্লাহর সম্মান তার জন্য পূর্ণ করা হয়।"
+          },
+          {
+            "en": "At-Tabari then states his own choice: We gave Musa the Book as a completion of Our favours with him, upon the good Musa did in carrying out Our command and prohibition. His reason is that this is the most apparent meaning of the words, and that giving Musa his Book was a great favour granted for his past good deeds and sound obedience. Against Ibn Zayd he argues from the grammar. Allah speaks of Himself as We gave; had the good been His, the verse would say ahsanna, We did good, or else speak of Allah in the third person.",
+            "bn": "এরপর তাবারী নিজের পছন্দ জানান: আমি মূসাকে কিতাব দিয়েছি তাঁর প্রতি আমার নিয়ামত পূর্ণ করতে, আমার আদেশ-নিষেধ পালনে তিনি যে উত্তম কাজ করেছেন তার উপর। কারণ হিসেবে বলেন, শব্দগুলোর সবচেয়ে প্রকাশ্য অর্থ এটাই। তা ছাড়া মূসা (আঃ)-কে কিতাব দেওয়া ছিল বিরাট নিয়ামত, যা এসেছিল তাঁর আগের নেক আমল আর সুন্দর আনুগত্যের জন্য। ইবন যায়দের মতের বিরুদ্ধে তাঁর যুক্তি ব্যাকরণের। আল্লাহ নিজের কথা বলছেন 'আমি দিয়েছি' বলে। উত্তম কাজটি যদি তাঁর নিজের হতো, তবে আয়াতে থাকত আহসান্না, আমি অনুগ্রহ করেছি, অথবা পুরো বাক্যে আল্লাহর কথা আসত নাম পুরুষে।"
+          },
+          {
+            "en": "Mujahid's plural, he says, has nothing in the wording to show it, though he grants that Ibn Mas'ud's reading supports it and that Arabic can use alladhi for a whole class, as in 103:2. His rule: where the sense is disputed, the meaning closest to the plain wording comes first, unless reason or a report clearly shows otherwise. He records Yahya b. Ya'mar's ahsanu, that which is best, and will not permit reciting it, sound Arabic though it is, since it departs from the readers of the cities. Ibn Kathir sees no conflict between the kindness reading and the first, and says at-Tabari joined them.",
+            "bn": "মুজাহিদের বহুবচনের ব্যাখ্যা প্রসঙ্গে তাবারী বলেন, শব্দে এর পক্ষে কোনো প্রমাণ নেই। তবে তিনি মানেন, ইবন মাসঊদ (রাঃ)-এর কিরাআত একে সমর্থন করে, আর আরবিতে আল্লাযী দিয়ে পুরো শ্রেণি বোঝানো যায়, যেমন ১০৩:২-এ। তাঁর নীতি হলো, অর্থ নিয়ে মতভেদ হলে শব্দের প্রকাশ্য অর্থের সবচেয়ে কাছেরটাই আগে, যদি না যুক্তি বা বর্ণনা স্পষ্টভাবে অন্য কিছু দেখায়। ইয়াহইয়া ইবন ইয়ামারের কিরাআত আহসানু, অর্থাৎ যা সর্বোত্তম, তিনি উল্লেখ করেন। আরবিতে এর সঠিক ভিত্তি থাকলেও তা পড়ার অনুমতি তিনি দেন না, কারণ নগরগুলোর কারীগণ যার উপর একমত, এটি তার বিপরীত। ইবন কাসীর আল্লাহর অনুগ্রহের ব্যাখ্যা আর প্রথম ব্যাখ্যার মধ্যে কোনো বিরোধ দেখেন না। তিনি বলেন, তাবারী দুটোকে মিলিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Detail, Guidance and Mercy",
+          "bn": "বিবরণ, হিদায়াত ও রহমত"
+        },
+        "p": [
+          {
+            "en": "Wa-tafsilan li-kulli shay': and a setting out in detail of every thing. The commentators measure every thing by the Book's purpose. At-Tabari: making plain every matter of the religion they were commanded, all that Musa's people and followers needed of it. Qatada, in at-Tabari: in it were its lawful and its forbidden. Al-Baghawi: an explanation of everything needed of the laws of the religion. As-Sa'di lists what needed detail: the lawful and the forbidden, command and prohibition, beliefs and the like. Ibn Kathir, as noted, points to the tablets of 7:145.",
+            "bn": "ওয়া তাফসীলান লিকুল্লি শাইয়িন: আর সব বিষয়ের বিশদ বিবরণ। তাফসীরকারেরা 'সব বিষয়' মাপেন কিতাবের উদ্দেশ্য দিয়ে। তাবারী বলেন, দ্বীনের যেসব বিষয়ে তাদের আদেশ দেওয়া হয়েছিল তার প্রতিটি স্পষ্ট করা, মূসা (আঃ)-এর কওম ও অনুসারীদের দ্বীনের যা কিছু প্রয়োজন সবই। তাবারীতে কাতাদা বলেন, তাতে ছিল তার হালাল ও হারাম। বাগাভী বলেন, দ্বীনের বিধানের যা কিছু দরকার তার বর্ণনা। সা'দী গুনে দেখান কোন কোন বিষয়ের বিবরণ দরকার ছিল: হালাল-হারাম, আদেশ-নিষেধ, আকীদা এবং এ জাতীয় বিষয়। ইবন কাসীর, আগেই যেমন বলা হয়েছে, ৭:১৪৫-এর ফলকের দিকে ইঙ্গিত করেন।"
+          },
+          {
+            "en": "Wa-hudan: and guidance. At-Tabari: setting them upright on the straight road and making the paths of right conduct plain to them, so that they would not go astray. As-Sa'di: it guides them to good and makes evil known to them, in the roots of the religion and in its branches. Wa-rahmatan: and mercy. At-Tabari: mercy and tenderness from Us towards them, to rescue them from misguidance and the blindness of confusion. As-Sa'di: through it come happiness, mercy and much good. The Muyassar glosses guidance as pointing the way to the straight path.",
+            "bn": "ওয়া হুদান: আর হিদায়াত। তাবারীর ব্যাখ্যায়, সরল পথে তাদের সোজা করে দাঁড় করানো আর সঠিক পথের রাস্তাগুলো তাদের সামনে স্পষ্ট করা, যাতে তারা পথ না হারায়। সা'দী বলেন, কিতাব তাদের কল্যাণের পথ দেখায় আর মন্দকে চিনিয়ে দেয়, দ্বীনের মূল বিষয়ে যেমন, শাখাগত বিষয়েও তেমন। ওয়া রাহমাতান: আর রহমত। তাবারী বলেন, তাদের প্রতি আমার পক্ষ থেকে দয়া ও মমতা, যাতে গোমরাহি আর দিশাহারা অন্ধত্ব থেকে তাদের উদ্ধার করি। সা'দীর ভাষায়, এর মাধ্যমে আসে সৌভাগ্য, রহমত আর অঢেল কল্যাণ। মুয়াসসার হিদায়াতের অর্থ করে সরল পথের দিশা।"
+          },
+          {
+            "en": "The same pair returns three verses later. In 6:157 the clear proof that has now come is called hudan wa-rahmah, guidance and mercy, the very words used here of the Torah; and 6:155 tells its hearers to follow the blessed Book sent down so that they may receive mercy. Ibn Kathir reads 6:154 as praise of the Book sent down to Musa and 6:155 as a call to follow the Qur'an. What is said in praise of the earlier Book is said again of the later Book, the pairing he noted at the start.",
+            "bn": "এই জোড়া শব্দ ফিরে আসে তিনটি আয়াত পরে। ৬:১৫৭-এ এখন যে সুস্পষ্ট প্রমাণ এসেছে তাকে বলা হয়েছে হুদান ওয়া রাহমাহ, হিদায়াত ও রহমত। এখানে তাওরাতের জন্য ঠিক এ শব্দগুলোই এসেছে। আর ৬:১৫৫ শ্রোতাদের বলে, নাযিল করা বরকতময় কিতাবের অনুসরণ করো, যাতে তোমাদের উপর রহমত হয়। ইবন কাসীর ৬:১৫৪-কে পড়েন মূসা (আঃ)-এর উপর নাযিল হওয়া কিতাবের প্রশংসা হিসেবে, আর ৬:১৫৫-কে কুরআন অনুসরণের আহ্বান হিসেবে। আগের কিতাবের প্রশংসায় যা বলা হলো, পরের কিতাবের বেলায় তা-ই আবার বলা হলো। শুরুতে তিনি দুই কিতাবকে পাশাপাশি রাখার যে রীতির কথা বলেছিলেন, এ তারই উদাহরণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Book Is Heading",
+          "bn": "কিতাবের গন্তব্য যেখানে"
+        },
+        "p": [
+          {
+            "en": "La'allahum bi-liqa'i rabbihim yu'minun: that perhaps they would believe in the meeting with their Lord. Al-Baghawi gives Ibn Abbas: so that they would believe in the resurrection and affirm the reward and the punishment. The Muyassar: hoping that they would affirm the raising after death, the reckoning and the recompense, and work for that. As-Sa'di explains why a book of law ends here: the Torah held decisive proofs of the resurrection and of recompense for deeds, which obliged them to believe in meeting their Lord and to make ready for it.",
+            "bn": "লাআল্লাহুম বিলিকায়ি রাব্বিহিম ইউমিনূন: হয়তো তারা তাদের রবের সঙ্গে সাক্ষাতে ঈমান আনবে। বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: যাতে তারা পুনরুত্থানে ঈমান আনে আর পুরস্কার ও শাস্তিকে সত্য বলে মানে। মুয়াসসার বলে, এই আশায় যে তারা মৃত্যুর পর পুনরুত্থান, হিসাব ও প্রতিদানকে সত্য বলে মানবে, আর সে জন্য আমল করবে। বিধানের কিতাব এখানে এসে কেন থামে, সা'দী তার কারণ বলেন। তাওরাতে পুনরুত্থান আর আমলের প্রতিদানের অকাট্য প্রমাণ ছিল। সেসব প্রমাণ তাদের উপর রবের সঙ্গে সাক্ষাতে ঈমান আনা আর তার জন্য প্রস্তুতি নেওয়া অপরিহার্য করে দেয়।"
+          },
+          {
+            "en": "At-Tabari reads the clause as the end the whole gift serves. Musa was given the Book as a completion of Allah's honour to him, a setting out of his religion's laws, guidance for whoever followed him and mercy for whoever was astray, so that Allah would rescue such a person, and so that, hearing the admonitions Allah gave in it, he would believe in meeting his Lord, turn back from disbelief in Him and in meeting Him after death, obey his Lord and affirm what Musa (AS) brought.",
+            "bn": "তাবারী এই অংশকে দেখেন পুরো দানের লক্ষ্য হিসেবে। মূসা (আঃ)-কে কিতাব দেওয়া হয়েছিল তাঁর প্রতি আল্লাহর সম্মান পূর্ণ করতে, তাঁর দ্বীনের বিধান খুলে বলতে। তা ছিল অনুসারীদের জন্য হিদায়াত, আর পথহারাদের জন্য রহমত, যাতে আল্লাহ তাদের উদ্ধার করেন। কিতাবে দেওয়া আল্লাহর উপদেশ শুনে মানুষ যেন রবের সঙ্গে সাক্ষাতে ঈমান আনে। আল্লাহকে আর মৃত্যুর পর তাঁর সঙ্গে সাক্ষাৎকে অস্বীকার করার যে অবস্থায় সে আছে, তা থেকে যেন ফিরে আসে। তারপর যেন রবের আনুগত্য করে, আর মূসা (আঃ) যা নিয়ে এসেছেন তা সত্য বলে মানে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it or gives an occasion of revelation, so the reading rests on the wording and the commentators. The wording itself ties the passage together. 6:150 describes those who do not believe in the Hereafter, and this verse names belief in the meeting with the Lord as the aim of a revealed Book. In at-Tabari's paraphrase, the detailed laws, the guidance and the mercy are not set against that aim; each of them leads towards it.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও দেয়নি। তাই ব্যাখ্যা দাঁড়িয়ে আছে আয়াতের শব্দ আর তাফসীরকারদের কথার উপর। শব্দগুলো নিজেই গোটা অংশকে বেঁধে রাখে। ৬:১৫০ বলে তাদের কথা, যারা আখিরাতে বিশ্বাস করে না। আর এ আয়াত বলে, নাযিল হওয়া কিতাবের লক্ষ্যই হলো রবের সঙ্গে সাক্ষাতে ঈমান। তাবারীর ভাষ্যে বিশদ বিধান, হিদায়াত আর রহমত এ লক্ষ্যের বিপরীতে দাঁড়ায় না। প্রতিটিই সেদিকে নিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading Towards the Meeting",
+          "bn": "সাক্ষাতের দিকে মুখ করে পড়া"
+        },
+        "p": [
+          {
+            "en": "Several lines meet here for a reader today. On the reading at-Tabari prefers, a scripture was given as a favour completed upon a servant's good conduct, and Ibn Kathir's parallels, Ibrahim (AS) fulfilling his tests and the patient made leaders, keep that pattern in view. On the reading of Mujahid and al-Hasan, the Book was completed upon all who did good. Either way, doing good is where the completion falls. A believer holding the Qur'an has been given a Book too, and may fairly ask what good he is bringing to it.",
+            "bn": "আজকের পাঠকের জন্য এখানে কয়েকটি সুতো এসে মিলেছে। তাবারী যে ব্যাখ্যা পছন্দ করেন, তাতে কিতাব এসেছে এক বান্দার নেক আমলের উপর পূর্ণ করা নিয়ামত হিসেবে। ইবন কাসীরের উদ্ধৃত আয়াতগুলোও, ইবরাহীম (আঃ)-এর পরীক্ষা পূর্ণ করা আর সবরকারীদের নেতা হওয়া, সেই ধারাটা চোখের সামনে রাখে। মুজাহিদ ও হাসানের ব্যাখ্যায় কিতাব পূর্ণতা হয়ে এসেছে সব সৎকর্মশীলের উপর। যেভাবেই পড়ি, পূর্ণতা নামে নেক আমলের উপরই। কুরআন হাতে থাকা মুমিনকেও একটি কিতাব দেওয়া হয়েছে। তিনি নিজেকে জিজ্ঞেস করতেই পারেন, এ কিতাবের কাছে তিনি কোন নেক আমল নিয়ে আসছেন।"
+          },
+          {
+            "en": "The verse also says what a revealed Book is for. Detail of the lawful and the forbidden, guidance and mercy are all real and all named, yet the clause that closes the verse points past them to the meeting with the Lord. As-Sa'di's word for the fitting response is isti'dad, making ready. A person can know a great deal of the Qur'an and still not be preparing. The question the verse leaves is whether this week's reading has made me any readier for that meeting, and, if it has not, what should change.",
+            "bn": "কিতাব কিসের জন্য নাযিল হয়, আয়াতটি সেটাও বলে দেয়। হালাল-হারামের বিবরণ, হিদায়াত, রহমত, সবই সত্য, সবই আয়াতে আছে। তবু আয়াতের শেষ অংশ এগুলো ছাড়িয়ে ইশারা করে রবের সঙ্গে সাক্ষাতের দিকে। এর যথাযথ জবাবের জন্য সা'দী যে শব্দ ব্যবহার করেন তা ইসতিদাদ, মানে প্রস্তুতি নেওয়া। কুরআনের অনেক কিছু জেনেও কেউ প্রস্তুতিহীন থেকে যেতে পারে। আয়াত শেষে প্রশ্নটা রেখে যায়: এ সপ্তাহের তিলাওয়াত কি আমাকে সেই সাক্ষাতের জন্য একটুও বেশি প্রস্তুত করেছে? যদি না করে থাকে, তবে কী বদলানো দরকার?"
+          }
+        ]
+      }
+    ]
+  },
   "6:156": {
     "sections": [
       {

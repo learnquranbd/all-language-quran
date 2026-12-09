@@ -43539,6 +43539,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything you have came from Allah, so never treat what you set aside for Him as the part that can always be cut when something else needs room.",
     "lessonBn": "আপনার সবকিছুই আল্লাহর দেওয়া। তাই তাঁর জন্য যা আলাদা করে রেখেছেন, অন্য কিছুর জায়গা লাগলেই সেটা কেটে ফেলার অংশ বানাবেন না।"
+  },
+  "6:154": {
+    "reflectionEn": "Straight after the path is laid out, the verse turns back to Musa and the Book he was given, and says what that Book was. It completed a favour upon him who did good. It set out in detail whatever the religion needed. It was guidance, and it was mercy. Then it names the aim: that perhaps they would believe in meeting their Lord. A gift completed on doing good, and a scripture whose purpose lies at a meeting still ahead. A Book is not finished with me once I have understood it. When I open the Qur'an, do I read it as information I hold, or as preparation for standing before the One who sent it?",
+    "reflectionBn": "সরল পথের কথা শেষ হতেই আয়াতটি ফিরে যায় মূসা (আঃ)-এর কাছে, তাঁকে দেওয়া কিতাবের কাছে, আর বলে দেয় সেই কিতাব কী ছিল। যিনি উত্তম কাজ করেছিলেন, তাঁর উপর তা ছিল নিয়ামতের পূর্ণতা। দ্বীনের যা কিছু দরকার, তাতে ছিল তার বিশদ বিবরণ। তা ছিল হিদায়াত, ছিল রহমত। তারপর আয়াত লক্ষ্যটাও বলে দেয়: হয়তো তারা রবের সঙ্গে সাক্ষাতে ঈমান আনবে। নেক আমলের উপর পূর্ণ করা দান, আর এমন কিতাব যার গন্তব্য সামনের এক সাক্ষাৎ। কিতাব বুঝে ফেললেই আমার সঙ্গে তার কাজ শেষ হয় না। কুরআন খুললে আমি কি তা পড়ি নিছক জানা কথা হিসেবে, নাকি যিনি পাঠিয়েছেন তাঁর সামনে দাঁড়ানোর প্রস্তুতি হিসেবে?",
+    "pointsEn": [
+      "Which favour in my life have I received without yet answering it with doing good?",
+      "Of what I know from the Qur'an about what is lawful and forbidden, how much do I act on, and how much do I only know?",
+      "Where this week did the Book set me straight, and where did I go looking for guidance somewhere else?",
+      "If I truly expected to meet my Lord, what would I prepare differently this month?",
+      "Do I speak of the Book given to Musa (AS) with the respect the Qur'an itself shows it?"
+    ],
+    "pointsBn": [
+      "জীবনে কোন নিয়ামত পেয়েছি, অথচ নেক আমল দিয়ে এখনো তার জবাব দিইনি?",
+      "হালাল-হারাম নিয়ে কুরআন থেকে যা জানি, তার কতটা আমলে আছে, আর কতটা শুধু জানার মধ্যেই আটকে আছে?",
+      "এ সপ্তাহে কোথায় কিতাব আমাকে সোজা করে দিয়েছে, আর কোথায় আমি হিদায়াত খুঁজতে অন্য কোথাও গেছি?",
+      "সত্যিই যদি রবের সঙ্গে সাক্ষাতের আশা রাখতাম, এ মাসে কোন প্রস্তুতিটা অন্যভাবে নিতাম?",
+      "মূসা (আঃ)-কে দেওয়া কিতাবের কথা বলার সময় আমি কি সেই সম্মান রাখি, যা কুরআন নিজে তাকে দিয়েছে?"
+    ],
+    "lessonEn": "Read Allah's Book as preparation for meeting Him, and answer His favours by doing good, for He completes His gifts upon those who do good.",
+    "lessonBn": "আল্লাহর কিতাব পড়ুন তাঁর সঙ্গে সাক্ষাতের প্রস্তুতি হিসেবে, আর নেক আমল দিয়ে তাঁর নিয়ামতের জবাব দিন, কারণ যারা উত্তম কাজ করে তাদের উপরই তিনি দান পূর্ণ করেন।"
   }
 };
 
