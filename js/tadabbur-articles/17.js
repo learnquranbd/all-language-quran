@@ -1039,6 +1039,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Clauses on One Scale",
+          "bn": "এক দাঁড়িপাল্লায় চার বাক্য"
+        },
+        "p": [
+          {
+            "en": "The verse comes straight after the open record of 17:13 and the command to read it in 17:14, and it answers the question those verses leave behind: whose account is it? Four clauses follow. Whoever is guided is guided for himself; whoever strays strays against himself; no bearer of burdens bears another's burden; and We never punish until We send a messenger. Ibn Kathir reads the last two together. Of the burden clause he says it is part of Allah's justice and mercy to His servants, and of the messenger clause, a report of His justice.",
+            "bn": "আয়াতটি এসেছে ১৭:১৩-এর খোলা আমলনামা আর ১৭:১৪-এর 'পড়ো তোমার কিতাব' আদেশের ঠিক পরে। ওই দুই আয়াত যে প্রশ্নটা রেখে যায়, এ আয়াত তার জবাব দেয়: হিসাবটা কার? এরপর চারটি বাক্য। যে হিদায়াত পায়, নিজের জন্যই পায়। যে পথ হারায়, নিজের বিরুদ্ধেই হারায়। কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না। আর রসূল না পাঠিয়ে আমি শাস্তি দিই না। ইবন কাসীর শেষ দুটিকে একসঙ্গে পড়েন। বোঝার বাক্য সম্পর্কে তিনি বলেন, এ বান্দাদের প্রতি আল্লাহর ইনসাফ ও রহমতের অংশ। আর রসূলের বাক্যটি সম্পর্কে বলেন, এ তাঁর ইনসাফের সংবাদ।"
+          },
+          {
+            "en": "As-Sa'di gathers the four into a single sentence of meaning. Each person's guidance and straying belong to that person; no one carries anyone's sin, and no one can push from him even an atom's weight of harm. Then he names the attribute behind the last clause: Allah is the most just of the just, and He punishes no one until the proof has been set up against him by the message, and he then sets himself against it. The next verse, 17:16, turns to a town's ruin.",
+            "bn": "সা'দী চারটি বাক্যের অর্থ এক কথায় গুছিয়ে দেন। প্রত্যেকের হিদায়াত আর গুমরাহি তার নিজেরই। কেউ কারও গুনাহ বইবে না, কেউ কারও উপর থেকে অণু পরিমাণ অনিষ্টও সরাতে পারবে না। তারপর শেষ বাক্যের পেছনের গুণটির নাম বলেন: আল্লাহ ইনসাফকারীদের মধ্যে সবচেয়ে বড় ইনসাফকারী। রিসালাতের মাধ্যমে কারও বিরুদ্ধে প্রমাণ দাঁড় করানো না হলে, আর সে সেই প্রমাণের বিরোধিতায় না নামলে, তিনি তাকে শাস্তি দেন না। পরের আয়াত ১৭:১৬ জনপদের ধ্বংসের কথায় যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Profits From the Road",
+          "bn": "পথের লাভ কার ঘরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains man ihtada as whoever keeps straight on the road of truth and follows it, the religion with which Allah sent His Prophet ﷺ. By holding to it and believing, that person benefits no one but himself. Whoever swerves from the right way, takes a road without guidance and rejects what came from Allah, harms no one but himself, because by it he makes Allah's anger and painful punishment fall due on himself. Fa-innama yadillu 'alayha, he adds, means that he earns the sin of his straying upon himself and upon no one else.",
+            "bn": "তাবারী 'মান ইহতাদা'-র ব্যাখ্যা দেন এভাবে: যে সত্যের পথে সোজা থাকে আর তা মেনে চলে। সে পথ হলো আল্লাহর সেই দীন, যা দিয়ে তিনি তাঁর নবী ﷺ-কে পাঠিয়েছেন। এ পথ আঁকড়ে থেকে আর ঈমান এনে মানুষটি নিজেকে ছাড়া আর কারও উপকার করে না। আর যে সোজা পথ থেকে সরে যায়, হিদায়াতহীন রাস্তা ধরে, আল্লাহর কাছ থেকে আসা সত্যকে অস্বীকার করে, সে নিজেকে ছাড়া কারও ক্ষতি করে না। কারণ এর ফলে সে আল্লাহর গজব আর কষ্টদায়ক শাস্তি নিজের উপর অবধারিত করে নেয়। তাবারী আরও বলেন, 'ফা-ইন্নামা ইয়াদিল্লু আলাইহা' মানে, পথ হারানোর গুনাহ সে নিজের ঘাড়েই কামায়, অন্য কারও ঘাড়ে নয়।"
+          },
+          {
+            "en": "The other commentators keep the same pairing of for and against. Al-Baghawi glosses the first clause as its reward is his and the second as because its punishment is upon it. The Muyassar says the reward returns to him alone and the penalty returns to him alone. Al-Qurtubi puts it as a principle of reckoning: each person is held to account for himself and not for anyone else. Ibn Kathir adds that whoever strays only wrongs himself, and the ill result of it comes back on him.",
+            "bn": "অন্য মুফাসসিররাও 'পক্ষে' আর 'বিপক্ষে'-র এই জোড়া ধরে রাখেন। বাগাভী প্রথম বাক্যের ব্যাখ্যায় বলেন, এর সওয়াব তারই। আর দ্বিতীয় বাক্যের ব্যাখ্যায় বলেন, কারণ এর শাস্তি তারই উপর। মুয়াসসার বলে, প্রতিদান ফিরে আসে শুধু তার কাছে, শাস্তিও ফিরে আসে শুধু তার কাছে। কুরতুবী একে হিসাবের নীতি হিসেবে বলেন: প্রত্যেককে জবাব দিতে হবে নিজের জন্য, অন্য কারও জন্য নয়। ইবন কাসীর যোগ করেন, যে পথ হারায় সে শুধু নিজের উপরই জুলুম করে, আর তার কুফল তার কাছেই ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wizr, a Weight on the Back",
+          "bn": "উইযর: পিঠে চাপানো ভার"
+        },
+        "p": [
+          {
+            "en": "La taziru waziratun wizra ukhra. At-Tabari explains that the feminine word stands for a soul: no soul that carries a load carries the load of another soul. Wizr, he says, is sin, its plural awzar, as in 20:87, where the people say they were made to carry awzar from the ornaments of the folk. The sense is that no sinner bears another's sin; each soul has its own sin and not that of any other. He then cites Qatadah, who swore by Allah that Allah loads no servant with another's sin and takes him to task only for his own deed.",
+            "bn": "লা তাযিরু ওয়াযিরাতুন উইযরা উখরা। তাবারী বলেন, স্ত্রীলিঙ্গ শব্দটি এখানে 'নফস' বা প্রাণের জায়গায় বসেছে। মানে, বোঝা বহনকারী কোনো প্রাণ অন্য প্রাণের বোঝা বইবে না। তাঁর ব্যাখ্যায় উইযর মানে গুনাহ, বহুবচনে আওযার। যেমন ২০:৮৭ আয়াতে লোকেরা বলে, সম্প্রদায়ের অলংকারের 'আওযার' তাদের বইতে দেওয়া হয়েছিল। অর্থ দাঁড়ায়: এক গুনাহগার আরেকজনের গুনাহ বহন করবে না। প্রত্যেক প্রাণের ঘাড়ে তার নিজের গুনাহ, অন্য কারও নয়। এরপর তাবারী কাতাদার কথা আনেন। কাতাদা আল্লাহর কসম খেয়ে বলেছেন, আল্লাহ কোনো বান্দার উপর অন্যের গুনাহ চাপান না, তাকে ধরেন শুধু তার নিজের আমলের জন্য।"
+          },
+          {
+            "en": "Al-Qurtubi starts from the weight itself. Wizr is the heavy load, and he links it to 6:31, where people carry their awzar on their backs, the weights of their sins. From the same root comes wazir, the minister who carries the weight of a ruler's state. He also relays from Ibn 'Abbas, with no chain given, that the verse came down about al-Walid ibn al-Mughira and an offer he made to the people of Makkah concerning their sins. Without a chain it cannot be treated as an established occasion of revelation, and nothing here rests on it.",
+            "bn": "কুরতুবী শুরু করেন ভার শব্দটি দিয়েই। উইযর মানে ভারী বোঝা। তিনি একে মেলান ৬:৩১ আয়াতের সঙ্গে, যেখানে মানুষ নিজেদের আওযার পিঠে বয়ে বেড়ায়, মানে গুনাহের ভার। একই ধাতু থেকে এসেছে 'ওয়াযীর', অর্থাৎ মন্ত্রী, যে শাসকের রাজ্যের ভার কাঁধে নেয়। কুরতুবী ইবন আব্বাস (রাঃ)-এর সূত্রে একটি বর্ণনাও আনেন, তবে কোনো সনদ উল্লেখ করেন না। তাতে বলা হয়েছে, আয়াতটি নাযিল হয়েছিল ওয়ালীদ ইবন মুগীরা সম্পর্কে, মক্কাবাসীর গুনাহ নিয়ে সে যে প্রস্তাব দিয়েছিল তার প্রসঙ্গে। সনদ ছাড়া এটিকে প্রতিষ্ঠিত শানে নুযূল ধরা যায় না, আর এখানে কোনো কথা এর উপর দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Second Load, Still One's Own",
+          "bn": "দ্বিতীয় বোঝাও নিজেরই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets the clause beside 35:18: if a heavily laden soul calls another to carry its load, nothing of it will be carried. Then he faces two verses that seem to pull the other way. In 29:13 those who misled others will carry their own loads and loads besides their own, and in 16:25 they carry some of the burdens of those they misled without knowledge. There is no contradiction, he says. Those who called others to error bear the sin of their own straying, and a further sin for leading others astray.",
+            "bn": "ইবন কাসীর বাক্যটিকে রাখেন ৩৫:১৮ আয়াতের পাশে: ভারাক্রান্ত কোনো প্রাণ যদি অন্য কাউকে তার বোঝা বইতে ডাকে, তার কিছুই বহন করা হবে না। তারপর তিনি এমন দুটি আয়াতের মুখোমুখি হন, যা আপাতদৃষ্টিতে উল্টো দিকে টানে। ২৯:১৩ আয়াতে যারা অন্যদের বিপথে নিয়েছে, তারা নিজেদের বোঝার সঙ্গে আরও বোঝা বইবে। আর ১৬:২৫ আয়াতে তারা বইবে সেই লোকদের বোঝার একাংশ, যাদের তারা না জেনে বিপথে নিয়েছে। তাঁর মতে এখানে কোনো বিরোধ নেই। যারা মানুষকে ভ্রান্তির দিকে ডেকেছে, তারা বইবে নিজেদের পথভ্রষ্টতার গুনাহ, আর অন্যদের বিপথে নেওয়ার আরেকটি গুনাহ।"
+          },
+          {
+            "en": "That second load, Ibn Kathir stresses, is taken without anything being reduced from the burdens of those they misled, and without the misleaders carrying anything for them. The extra weight is the caller's own act of calling, not another person's sin moved across. So the clause shuts two doors at once: no follower can shelter behind someone who promised to answer for him, and the one who makes such a promise only adds to his own account. Al-Qurtubi adds a scene of a mother and son on the Day, but names no source for it, so it is left aside here.",
+            "bn": "ইবন কাসীর জোর দিয়ে বলেন, এই দ্বিতীয় বোঝা চাপে এমনভাবে যে বিপথে যাওয়া লোকদের বোঝা থেকে কিছুই কমে না, আর বিপথে নেওয়া লোকেরাও তাদের হয়ে কিছু বয়ে দেয় না। বাড়তি ভারটা ডাকদাতার নিজের ডাকারই ফল, অন্যের গুনাহ সরে এসে তার ঘাড়ে চাপেনি। তাই এই বাক্য একসঙ্গে দুটি দরজা বন্ধ করে দেয়। কেউ বলতে পারবে না, 'দায় তো ও নিয়েছিল', আর যে এমন দায় নেওয়ার কথা দেয়, সে কেবল নিজের হিসাবই ভারী করে। কুরতুবী কিয়ামতের দিনের এক মা ও ছেলের একটি দৃশ্য আনেন, কিন্তু তার কোনো সূত্র উল্লেখ করেন না। তাই এখানে তা বাদ রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tears Over the Dead",
+          "bn": "মৃতের জন্য কান্না"
+        },
+        "p": [
+          {
+            "en": "This clause was once recited in a real dispute, and Sahih al-Bukhari (1286) preserves it. At the funeral of a daughter of 'Uthman in Makkah, Ibn 'Umar urged 'Amr ibn 'Uthman to forbid the crying, citing the Prophet ﷺ as saying: \"The dead person is tortured by the crying of his relatives.\" Ibn 'Abbas said 'Umar used to say something of the kind, and told how 'Umar, after he was stabbed, said it to Suhayb as he came in weeping. When 'Umar died, Ibn 'Abbas put the matter to 'A'isha.",
+            "bn": "এই বাক্যটি একবার বাস্তব এক বিতর্কে পড়া হয়েছিল, আর সহীহ বুখারী (১২৮৬) তা সংরক্ষণ করেছে। মক্কায় উসমান (রাঃ)-এর এক মেয়ের জানাযায় ইবন উমর (রাঃ) আমর ইবন উসমানকে কান্না থামাতে বলেন। প্রমাণ হিসেবে তিনি নবী ﷺ-এর এ কথা উল্লেখ করেন: \"মৃত ব্যক্তিকে তার পরিবারের কান্নার কারণে শাস্তি দেওয়া হয়।\" (আমাদের অনুবাদ) ইবন আব্বাস (রাঃ) বলেন, উমর (রাঃ)-ও এ ধরনের কথা বলতেন। তিনি শোনান, ছুরিকাহত হওয়ার পর সুহাইব কাঁদতে কাঁদতে ঢুকলে উমর (রাঃ) তাঁকে এ কথাই বলেছিলেন। উমর (রাঃ)-এর মৃত্যুর পর ইবন আব্বাস বিষয়টি আয়েশা (রাঃ)-এর সামনে তোলেন।"
+          },
+          {
+            "en": "Her answer, in al-Bukhari's report: \"May Allah be merciful to `Umar. By Allah, Allah's Messenger (ﷺ) did not say that a believer is punished by the weeping of his relatives. But he said, Allah increases the punishment of a non-believer because of the weeping of his relatives.\" Then she added: \"The Qur'an is sufficient for you (to clear up this point) as Allah has stated: 'No burdened soul will bear another's burden.'\" The narrator, Ibn Abi Mulayka, ends by saying that Ibn 'Umar said nothing after that. Al-Qurtubi records her use of the clause under this very verse.",
+            "bn": "বুখারীর বর্ণনায় আয়েশা (রাঃ)-এর জবাব ছিল: \"আল্লাহ উমরের প্রতি রহম করুন। আল্লাহর কসম, রসূলুল্লাহ ﷺ এ কথা বলেননি যে মুমিনকে তার পরিবারের কান্নার কারণে শাস্তি দেওয়া হয়। বরং তিনি বলেছেন, কাফিরের পরিবারের কান্নার কারণে আল্লাহ তার শাস্তি বাড়িয়ে দেন।\" (আমাদের অনুবাদ) তারপর তিনি যোগ করেন: \"তোমাদের জন্য কুরআনই যথেষ্ট: 'কোনো বোঝা বহনকারী অন্যের বোঝা বহন করবে না।'\" (আমাদের অনুবাদ) বর্ণনাকারী ইবন আবী মুলাইকা শেষে বলেন, এরপর ইবন উমর (রাঃ) আর কিছুই বলেননি। কুরতুবী ঠিক এই আয়াতের আলোচনাতেই আয়েশা (রাঃ)-এর এভাবে আয়াতটি পেশ করার কথা উল্লেখ করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi reports that she was moved to it because she had not heard the saying and took it to contradict the verse, and he sees no ground for rejecting it: 'Umar, his son, al-Mughira ibn Shu'ba and Qayla bint Makhrama all narrated it firmly. For him the verse and the saying do not clash: the saying applies when wailing was the dead man's own bequest and custom, as in the Jahiliyya, and al-Bukhari leaned to this. A group, Dawud among them, held that he is punished for neglecting to forbid it, citing 66:6. The readings are left side by side.",
+            "bn": "কুরতুবী জানান, কথাটি তিনি নিজে শোনেননি আর আয়াতের সঙ্গে সাংঘর্ষিক মনে করেছিলেন, তাই এমন জবাব দেন। কুরতুবীর মতে কথাটি প্রত্যাখ্যানের সুযোগ নেই। উমর (রাঃ), তাঁর ছেলে, মুগীরা ইবন শু'বা আর কাইলা বিনতে মাখরামা সবাই দৃঢ়ভাবে এটি বর্ণনা করেছেন। তাঁর মতে আয়াত আর হাদীসে বিরোধ নেই। হাদীসটি প্রযোজ্য তখন, যখন বিলাপ ছিল মৃতের নিজেরই ওসিয়ত ও রীতি, যেমন জাহিলিয়াতে চলত। বুখারীও এ দিকেই ঝুঁকেছেন। দাউদসহ একদল আলিমের মতে, মৃত্যুর আগে নিষেধ না করার অবহেলার জন্যই তার শাস্তি, আর তাঁরা ৬৬:৬ আয়াত দিয়ে দলিল দেন। মতগুলো এখানে পাশাপাশিই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Before the Warner Comes",
+          "bn": "সতর্ককারী আসার আগে নয়"
+        },
+        "p": [
+          {
+            "en": "Wa ma kunna mu'adhdhibina hatta nab'atha rasula. At-Tabari reads it as Allah saying that He would not destroy a people until He had left them no excuse by sending messengers, and had set the proof against them through signs that cut their excuses away. He cites Qatadah: Allah punishes no one until word from Allah has reached him first, or a clear proof has come to him, and He punishes no one except for his own sin. Al-Baghawi gives the reason in two phrases: to set up the proof and to cut off the excuse.",
+            "bn": "ওয়া মা কুন্না মুআযযিবীনা হাত্তা নাবআছা রসূলা। তাবারীর ব্যাখ্যায় আল্লাহ বলছেন, রসূল পাঠিয়ে কোনো সম্প্রদায়ের সব অজুহাত শেষ না করা পর্যন্ত, আর তাদের অজুহাত কেটে দেওয়া নিদর্শন দিয়ে প্রমাণ দাঁড় না করানো পর্যন্ত, তিনি তাদের ধ্বংস করেন না। তাবারী কাতাদার কথা আনেন: আল্লাহর পক্ষ থেকে আগে খবর না পৌঁছানো পর্যন্ত, কিংবা স্পষ্ট প্রমাণ না আসা পর্যন্ত, আল্লাহ কাউকে শাস্তি দেন না। আর কাউকে শাস্তি দেন শুধু তার নিজের গুনাহের জন্য। বাগাভী কারণটা বলেন দুই কথায়: প্রমাণ দাঁড় করানো, আর অজুহাতের পথ বন্ধ করা।"
+          },
+          {
+            "en": "The Muyassar names the means: the proof is set up by sending messengers and sending down books. Two commentators draw a rule of knowledge from it. Al-Baghawi says the verse shows that whatever is obligatory became obligatory through revelation heard, not through reason. Al-Qurtubi reads it the same way: Allah did not leave creation without purpose but sent messengers, so rulings are established only by the revealed law. He sets this against some theologians who held that reason by itself makes things good or bad, permitted or forbidden.",
+            "bn": "মুয়াসসার মাধ্যমটির নাম বলে: রসূল পাঠিয়ে আর কিতাব নাযিল করে প্রমাণ দাঁড় করানো হয়। দুজন মুফাসসির এখান থেকে জ্ঞানের একটি নীতি বের করেন। বাগাভী বলেন, আয়াতটি দেখায় যে যা কিছু ফরয হয়েছে, তা ফরয হয়েছে ওহি শোনার মাধ্যমে, বুদ্ধি দিয়ে নয়। কুরতুবীও একইভাবে পড়েন: আল্লাহ সৃষ্টিকে উদ্দেশ্যহীন ছেড়ে দেননি, বরং রসূল পাঠিয়েছেন। তাই বিধান সাব্যস্ত হয় কেবল শরীয়ত দিয়েই। কিছু কালামশাস্ত্রবিদ বলতেন, বুদ্ধি নিজেই কোনো কিছুকে ভালো বা মন্দ, বৈধ বা নিষিদ্ধ ঠিক করে দেয়। কুরতুবী তাঁদের এ মতের বিপরীতে কথাটি বলেন।"
+          },
+          {
+            "en": "Which punishment is meant? Al-Qurtubi reports that the majority take it as worldly: Allah does not destroy a nation until a message and a warning have reached it. A group holds that it covers this world and the next, citing 67:8, where the keepers of Hell ask each crowd thrown in whether no warner came to them. Ibn Kathir cites the same passage with 39:71 and 35:37, and concludes that Allah enters no one into the Fire until a messenger has been sent to him. Al-Qurtubi gives both views and does not choose between them here.",
+            "bn": "কোন শাস্তির কথা বলা হচ্ছে? কুরতুবী জানান, অধিকাংশ আলিম একে দুনিয়ার শাস্তি ধরেন: রিসালাত আর সতর্কবাণী না পৌঁছানো পর্যন্ত আল্লাহ কোনো জাতিকে ধ্বংস করেন না। আরেকদল বলেন, এ কথা দুনিয়া ও আখিরাত দুটোকেই শামিল করে। তাঁদের দলিল ৬৭:৮ আয়াত, যেখানে জাহান্নামে নিক্ষিপ্ত প্রতিটি দলকে তার রক্ষীরা জিজ্ঞেস করে, তোমাদের কাছে কি কোনো সতর্ককারী আসেনি? ইবন কাসীর এই আয়াতের সঙ্গে ৩৯:৭১ আর ৩৫:৩৭ আয়াতও আনেন। তাঁর সিদ্ধান্ত: রসূল পাঠানোর আগে আল্লাহ কাউকে জাহান্নামে প্রবেশ করান না। কুরতুবী এখানে দুটি মতই উল্লেখ করেন, কোনোটিকে বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Call Never Arrived",
+          "bn": "যেখানে দাওয়াত পৌঁছায়নি"
+        },
+        "p": [
+          {
+            "en": "What of those the call never reached? Ma'arif al-Qur'an sets out three positions among jurists. Some hold, on this verse, that such people will not be punished despite their disbelief. Others hold that denying what reason can grasp, such as the existence and oneness of God, will be punished even if no messenger's call arrived, though ordinary sins are not punished before the message comes. Still others take rasul here in a wide sense, so that it includes human reason itself, which is in a way a messenger from Allah. Ma'arif lists them without choosing.",
+            "bn": "যাদের কাছে দাওয়াত কখনো পৌঁছায়নি, তাদের কী হবে? মাআরিফুল কুরআন ফকীহদের মধ্যে তিনটি মত তুলে ধরে। একদল এ আয়াতের ভিত্তিতে বলেন, কুফর সত্ত্বেও এমন লোকদের শাস্তি হবে না। আরেকদলের মতে, বুদ্ধি দিয়ে যা বোঝা যায়, যেমন আল্লাহর অস্তিত্ব আর তাঁর একত্ব, তা অস্বীকার করলে শাস্তি হবে, কোনো রসূলের দাওয়াত না পৌঁছালেও। তবে সাধারণ গুনাহের জন্য বার্তা পৌঁছানোর আগে শাস্তি নেই। তৃতীয় একদল এখানে 'রসূল' শব্দটিকে ব্যাপক অর্থে নেন। তাঁদের মতে মানুষের বুদ্ধিও এর মধ্যে পড়ে, কারণ সেটাও এক অর্থে আল্লাহর পাঠানো দূত। মাআরিফ মতগুলো উল্লেখ করে, কোনোটিকে বেছে নেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi quotes Ibn 'Atiyya: Adam's mission with the oneness of God, the beliefs spread among his children, the signs pointing to the Maker and sound natures made faith binding on everyone, renewed again in the time of Nuh (AS). Ibn 'Atiyya adds that the verse's wording can bear the same reasoning for those the message never reached, the people of the intervals between prophets, whose existence only some scholars posit. As-Sa'di is direct: Allah does not punish one who yields to the proof or whom His proof never reached, and the verse has been cited for such people, since Allah is free of injustice.",
+            "bn": "কুরতুবী ইবন আতিয়্যার কথা উদ্ধৃত করেন। তাওহীদ নিয়ে আদম (আঃ)-এর প্রেরণ, তাঁর সন্তানদের মধ্যে বিশ্বাস ছড়িয়ে পড়া, স্রষ্টার দিকে ইঙ্গিত করা নিদর্শন আর মানুষের সুস্থ ফিতরাত, এসব মিলে সবার উপর ঈমান আবশ্যক করেছে। নূহ (আঃ)-এর যুগে তা আবার নতুন হয়েছে। ইবন আতিয়্যা যোগ করেন, যাদের কাছে বার্তা পৌঁছায়নি, তাদের ব্যাপারেও আয়াতের শব্দ একই যুক্তির সুযোগ রাখে। এরা দুই নবীর মধ্যবর্তী বিরতির যুগের মানুষ, যাদের অস্তিত্ব কেবল কিছু আলিম ধরে নিয়েছেন। সা'দী সরাসরি বলেন, যে প্রমাণের সামনে মাথা নত করে, কিংবা যার কাছে আল্লাহর প্রমাণ পৌঁছায়নি, আল্লাহ তাকে শাস্তি দেন না। আর এমন লোকদের ব্যাপারে এ আয়াত দলিল হিসেবে আনা হয়েছে, কারণ আল্লাহ জুলুম থেকে পবিত্র।"
+          },
+          {
+            "en": "As-Sa'di and Ma'arif, citing Tafsir Mazhari, also apply the verse to the children of idolaters who die young, and Ibn Kathir records a long dispute about them. Some placed them in Paradise, citing Samura's report in al-Bukhari of the Prophet's ﷺ dream; some with their fathers, citing 'A'isha's report in Abu Dawud; some held back, on al-Bukhari's report (1384) that he said, \"Allah knows what sort of deeds they would have done.\" Others held they are tested on the Day; Ibn Kathir prefers this and calls its reports mutually supporting, while Ibn 'Abd al-Barr calls them not strong and al-Qurtubi calls Abu Hurayra's version mawquf and not sound.",
+            "bn": "সা'দী আর মাআরিফ (তাফসীরে মাযহারীর সূত্রে) এ আয়াতকে মুশরিকদের সেই সন্তানদের ক্ষেত্রেও খাটান, যারা ছোট অবস্থায় মারা যায়। ইবন কাসীর তাদের নিয়ে দীর্ঘ মতভেদ লিপিবদ্ধ করেছেন। কেউ তাদের জান্নাতে রেখেছেন, দলিল বুখারীতে নবী ﷺ-এর স্বপ্ন নিয়ে সামুরা (রাঃ)-এর বর্ণনা। কেউ বলেছেন তারা পিতাদের সঙ্গে, দলিল আবু দাউদে আয়েশা (রাঃ)-এর বর্ণনা। কেউ রায় দেওয়া থেকে বিরত থেকেছেন বুখারীর বর্ণনার (১৩৮৪) ভিত্তিতে, যেখানে তিনি ﷺ বলেছেন, \"তারা কী আমল করত, আল্লাহ তা জানেন।\" (আমাদের অনুবাদ) আরেকদলের মতে কিয়ামতের দিন তাদের পরীক্ষা নেওয়া হবে। ইবন কাসীর এ মত পছন্দ করেন এবং এর বর্ণনাগুলোকে পরস্পরের সমর্থক বলেন। ইবন আবদিল বার্র অবশ্য সেগুলোকে শক্তিশালী নয় বলেছেন, আর কুরতুবী আবু হুরাইরা (রাঃ)-এর বর্ণনাটিকে মাওকূফ ও অশুদ্ধ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Restraint, Then My Own Load",
+          "bn": "সংযম, তারপর নিজের বোঝা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir notes that several early scholars, among them Ibn 'Abbas, al-Qasim ibn Muhammad and Muhammad ibn al-Hanafiyya, disliked speaking on this question at all, because it needs sound proofs and invites talk without knowledge. That restraint suits the verse. It describes Allah's way with peoples and with the Day, as the text describes it, and licenses no one to pronounce on the fate of any living person or community.",
+            "bn": "ইবন কাসীর জানান, প্রথম যুগের কয়েকজন আলিম, তাঁদের মধ্যে ইবন আব্বাস (রাঃ), কাসিম ইবন মুহাম্মাদ আর মুহাম্মাদ ইবনুল হানাফিয়্যা, এ বিষয়ে কথা বলাই অপছন্দ করতেন। কারণ এর জন্য দরকার মজবুত দলিল, আর বিষয়টি না জেনে কথা বলার দরজা খুলে দেয়। এই সংযম আয়াতের সঙ্গে মানানসই। আয়াতটি জাতিগুলোর সঙ্গে আর কিয়ামতের দিনের ব্যাপারে আল্লাহর নিয়মের বর্ণনা দেয়, ঠিক যেভাবে পাঠ তা বলে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের পরিণতি নিয়ে রায় দেওয়ার অনুমতি এটি কাউকে দেয় না।"
+          },
+          {
+            "en": "What the verse hands the reader is narrower and harder. My guidance is for me and my straying is against me. No parent, teacher or crowd can carry my load, and promising to carry someone else's only adds to mine. The message has reached me, so the excuse the last clause protects is not mine to claim. The question it leaves is about the load I carry now.",
+            "bn": "আয়াতটি পাঠকের হাতে যা তুলে দেয়, তা আরও সরু আর আরও কঠিন। আমার হিদায়াত আমার জন্য, আমার পথ হারানো আমারই বিরুদ্ধে। বাবা-মা, উস্তাদ বা ভিড়, কেউ আমার বোঝা বইতে পারবে না। আর অন্যের বোঝা বইব বলে কথা দিলে শুধু আমার নিজের বোঝাই বাড়ে। বার্তা তো আমার কাছে পৌঁছে গেছে। তাই শেষ বাক্যটি যে অজুহাতের সুরক্ষা দেয়, তা দাবি করার সুযোগ আমার নেই। প্রশ্ন থাকে একটাই: এখন আমি কোন বোঝা বয়ে বেড়াচ্ছি?"
+          }
+        ]
+      }
+    ]
+  },
   "17:17": {
     "sections": [
       {

@@ -47135,6 +47135,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Lean on Allah alone. Whatever you serve or trust in His place will disown you on the Day you need it most.",
     "lessonBn": "ভরসা করুন কেবল আল্লাহর উপর। তাঁর জায়গায় যার পূজা বা যার উপর ভরসা করবেন, সবচেয়ে প্রয়োজনের দিনে সে-ই আপনাকে অস্বীকার করবে।"
+  },
+  "17:15": {
+    "reflectionEn": "Four short clauses, and each one returns my life to my own hands. If I take the right road, the gain is mine; if I stray, the loss lands on me and no one else. Nobody can carry my load, and I cannot slip it onto anyone's back: not a parent's, not a teacher's, not a crowd's. Then the verse closes on mercy. No one is punished before a messenger has come and the truth has been made plain. That is the fairness of the One who judges. It also takes away my excuses. The message has reached me. What am I carrying today that I keep hoping someone else will answer for?",
+    "reflectionBn": "চারটি ছোট বাক্য, আর প্রতিটি আমার জীবনটা আমার নিজের হাতেই ফিরিয়ে দেয়। সঠিক পথে চললে লাভটা আমার। পথ হারালে ক্ষতিটাও এসে পড়ে আমারই ঘাড়ে, আর কারও নয়। আমার বোঝা কেউ বইতে পারবে না, আমিও তা অন্য কারও পিঠে চাপাতে পারব না। বাবা-মায়ের পিঠে না, উস্তাদের পিঠে না, ভিড়ের পিঠেও না। তারপর আয়াতটি শেষ হয় রহমতের কথায়। রসূল আসার আর সত্য স্পষ্ট হওয়ার আগে কাউকে শাস্তি দেওয়া হয় না। যিনি বিচার করবেন, এ তাঁর ইনসাফ। সঙ্গে সঙ্গে আমার অজুহাতগুলোও এখানে ফুরিয়ে যায়। বার্তা তো আমার কাছে পৌঁছে গেছে। আজ কোন বোঝা আমি বয়ে বেড়াচ্ছি, যার জবাব অন্য কেউ দেবে বলে মনে মনে আশা করি?",
+    "pointsEn": [
+      "Which of my habits do I quietly blame on my family, my friends or the place I grew up?",
+      "When I do something good, do I remember that the gain is mine and not a favour I am doing for Allah?",
+      "Have I ever followed someone into a wrong because they said they would answer for it?",
+      "The message has reached me: what part of it am I still treating as if it had not?",
+      "Whose load have I made heavier by inviting them to something I knew was wrong?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাসের দায় আমি মনে মনে পরিবার, বন্ধু বা যেখানে বড় হয়েছি সেই পরিবেশের উপর চাপিয়ে দিই?",
+      "কোনো নেক কাজ করলে কি মনে রাখি যে লাভটা আমারই, আল্লাহর উপর কোনো অনুগ্রহ করছি না?",
+      "কেউ 'দায় আমার' বলেছে বলে কি কখনো তার পিছু পিছু কোনো অন্যায়ে ঢুকে পড়েছি?",
+      "বার্তা তো আমার কাছে পৌঁছেছে। তার কোন অংশটাকে আমি এখনো এমনভাবে দেখি, যেন তা পৌঁছায়ইনি?",
+      "জেনেশুনে ভুল কাজে ডেকে আমি কার বোঝা ভারী করে দিয়েছি?"
+    ],
+    "lessonEn": "Your guidance and your straying are your own account; no one can carry your burden for you, and the message has already reached you, so act on it.",
+    "lessonBn": "আপনার হিদায়াত আর আপনার পথভ্রষ্টতা আপনার নিজেরই হিসাব। আপনার বোঝা কেউ বয়ে দেবে না, আর বার্তা তো আপনার কাছে পৌঁছেই গেছে, তাই সে অনুযায়ী আমল করুন।"
   }
 };
 
