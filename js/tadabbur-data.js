@@ -46457,6 +46457,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's decree often reaches a door looking ordinary. Keep faith and good conduct toward what arrives, even before you understand what it carries.",
     "lessonBn": "আল্লাহর ফয়সালা অনেক সময় সাধারণ চেহারায় দরজায় এসে পৌঁছায়। যা আসে, তার ভেতরে কী আছে বোঝার আগেও ঈমান আর ভালো আচরণ ধরে রাখুন।"
+  },
+  "15:65": {
+    "reflectionEn": "The order comes at night, and it is short. Take your family out while part of the night remains. Walk behind them. Let no one turn to look back. Keep going to where you are told. Lut (AS) is not placed at the front to be seen leading; he is placed at the back, where he can see who is slowing and who might stop. And the road ahead is not mapped for him, only promised: go where you are commanded. Safety here rests on an instruction obeyed in the dark, with not every reason given. Do I guard the ones behind me, or only my own pace? And when I am told to leave something, do I keep turning my head toward it?",
+    "reflectionBn": "আদেশ আসে রাতে, আর খুব সংক্ষেপে। রাতের কিছু অংশ থাকতেই পরিবার নিয়ে বেরিয়ে পড়ো। তাদের পেছনে পেছনে চলো। কেউ যেন পেছন ফিরে না তাকায়। যেখানে যেতে বলা হচ্ছে, সেদিকে চলে যাও। লূত (আঃ)-কে সামনে রাখা হয়নি, যেখানে সবাই তাঁকে নেতা হিসেবে দেখবে। তাঁকে রাখা হয়েছে সবার পেছনে, যেখান থেকে চোখে পড়ে কে ধীর হয়ে যাচ্ছে, কে থেমে যেতে পারে। সামনের পথের নকশাও তাঁকে দেওয়া হয়নি, শুধু কথা দেওয়া হয়েছে: যেখানে আদেশ করা হচ্ছে, সেখানে যাও। এখানে নিরাপত্তা নির্ভর করছে অন্ধকারে একটি আদেশ মেনে চলার উপর, যার সব কারণ জানানো হয়নি। আমি কি আমার পেছনের মানুষগুলোকে আগলে রাখি, নাকি শুধু নিজের গতির খেয়াল রাখি? আর কিছু ছেড়ে যেতে বলা হলে আমি কি বারবার সেদিকেই ঘাড় ফেরাই?",
+    "pointsEn": [
+      "Who in my home or circle is walking slowest right now, and have I placed myself where I would notice if they stopped?",
+      "What have I already decided to leave behind that I still keep turning back to look at?",
+      "When the next step is clear but the destination is not, do I take the step, or wait until I can see the whole road?",
+      "Do I prefer to lead from the front where I am seen, or am I willing to walk at the back where the guarding is done?",
+      "When others meet the consequence of what they did, do I stop to watch, or keep to my own road and my own account?"
+    ],
+    "pointsBn": [
+      "আমার ঘরে বা আশপাশের মানুষদের মধ্যে এখন সবচেয়ে ধীরে কে চলছে? সে থেমে গেলে যেন চোখে পড়ে, এমন জায়গায় কি আমি নিজেকে রেখেছি?",
+      "কোন জিনিস ছেড়ে আসব বলে ঠিক করেছি, অথচ এখনো বারবার পেছন ফিরে সেদিকে তাকাই?",
+      "পরের পদক্ষেপটা যখন পরিষ্কার কিন্তু গন্তব্য অজানা, তখন কি আমি পা বাড়াই, নাকি পুরো পথ দেখা না পর্যন্ত বসে থাকি?",
+      "আমি কি সামনে থেকে নেতৃত্ব দিতে ভালোবাসি, যেখানে সবাই দেখে? নাকি পেছনে হাঁটতেও রাজি, যেখানে আসলে আগলে রাখার কাজটা হয়?",
+      "অন্যরা যখন নিজেদের কাজের পরিণাম ভোগ করে, আমি কি দাঁড়িয়ে তা দেখি, নাকি নিজের পথে আর নিজের হিসাবে মন দিই?"
+    ],
+    "lessonEn": "Leave what you are told to leave without turning back, walk where you can protect those weaker than you, and trust Allah with the road ahead.",
+    "lessonBn": "যা ছেড়ে যেতে বলা হয়েছে তা পেছন ফিরে না তাকিয়ে ছেড়ে যান, এমন জায়গায় হাঁটুন যেখান থেকে দুর্বলদের আগলে রাখা যায়, আর সামনের পথের ভার আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 

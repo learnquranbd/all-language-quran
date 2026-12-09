@@ -4275,6 +4275,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "Orders Given in the Dark",
+          "bn": "অন্ধকারে দেওয়া চার আদেশ"
+        },
+        "p": [
+          {
+            "en": "Fa-asri bi-ahlika bi-qit'in mina l-layl: so set out with your family during a portion of the night. In Surat al-Hijr the verse is fourteen Arabic words, and it carries four commands in a row: set out, follow behind them, let no one look back, continue on. The messengers have just told Lut (AS), in 15:63 and 15:64, what they have brought and that they speak the truth. Ibn Kathir reads the whole verse as their speech: Allah tells of the angels that they ordered him to travel by night with his family.",
+            "bn": "ফাআসরি বিআহলিকা বিকিতইম মিনাল লাইল: কাজেই রাতের এক অংশে পরিবার নিয়ে বেরিয়ে পড়ো। সূরা হিজরের এ আয়াত আরবিতে চৌদ্দ শব্দের। এর ভেতরে পরপর চারটি আদেশ: বেরিয়ে পড়ো, তাদের পেছনে চলো, কেউ যেন পেছন ফিরে না তাকায়, সামনে এগিয়ে যাও। ঠিক আগে, ১৫:৬৩ ও ১৫:৬৪ আয়াতে, ফেরেশতারা লূত (আঃ)-কে জানিয়েছেন তাঁরা কী নিয়ে এসেছেন, আর তাঁরা সত্যই বলছেন। ইবন কাসীর পুরো আয়াতটিকে তাঁদেরই কথা হিসেবে পড়েন। আল্লাহ জানাচ্ছেন, ফেরেশতারা লূতকে আদেশ দিলেন পরিবার নিয়ে রাতে বেরিয়ে যেতে।"
+          },
+          {
+            "en": "The Muyassar, which comments on 15:64 and 15:65 together, makes the link plain. It runs the two verses as one speech: do not fear; we have brought the punishment your people doubted and would not believe, and the truth from Allah, so go out from among them, and with you your believing family. On that reading, the order to leave is the practical side of the news. No commentary consulted for this verse records an occasion of revelation, and none is supplied. The decree itself, that the last of them would be cut off by morning, is reported in 15:66 and read on its own page.",
+            "bn": "মুয়াসসার ১৫:৬৪ ও ১৫:৬৫ একসঙ্গে ব্যাখ্যা করে, আর তাতে দুই আয়াতের যোগসূত্রটা পরিষ্কার হয়ে যায়। দুটোকে সে একটানা এক বক্তব্য হিসেবে সাজায়: ভয় পেয়ো না। তোমার কওম যে আজাব নিয়ে সন্দেহ করত, যা তারা বিশ্বাস করত না, আমরা তা-ই নিয়ে এসেছি। আল্লাহর কাছ থেকে সত্য নিয়ে এসেছি। কাজেই তাদের মাঝখান থেকে বেরিয়ে যাও, সঙ্গে থাকুক তোমার ঈমানদার পরিবার। এ পাঠে বেরিয়ে যাওয়ার আদেশ খবরটারই হাতে-কলমে দিক। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিতে শানে নুযূল নেই, এখানেও কিছু যোগ করা হয়নি। আর সিদ্ধান্তটি, অর্থাৎ ভোর হতেই তাদের শেষজন পর্যন্ত নির্মূল হবে, তা এসেছে ১৫:৬৬ আয়াতে, তার আলোচনা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asra and Sara, Both Read",
+          "bn": "আসরা ও সারা, দুই পাঠই শুদ্ধ"
+        },
+        "p": [
+          {
+            "en": "The first word can be read two ways. Al-Qurtubi notes that it was recited with the alif joined and with it cut, fa-sri and fa-asri, and calls them two eloquent dialects. He shows both in the Qur'an: wa-l-layli idha yasr, by the night when it passes, in 89:4, from sara; and subhana lladhi asra, exalted is He who took His servant by night, in 17:1, from asra. He adds a line of an-Nabigha that, in his words, joins the two dialects in one verse.",
+            "bn": "প্রথম শব্দটি দুইভাবে পড়া হয়েছে। কুরতুবী জানান, আলিফ যুক্ত করে আর আলাদা করে, দুইভাবেই তিলাওয়াত হয়েছে: ফাসরি ও ফাআসরি। দুটোকেই তিনি বলেন বিশুদ্ধ দুই আঞ্চলিক রীতি। দুটোরই নজির তিনি কুরআন থেকে দেখান। ৮৯:৪ আয়াতে ওয়াল লাইলি ইযা ইয়াসর, শপথ রাতের যখন তা চলে যায়, এটা সারা থেকে। আর ১৭:১ আয়াতে সুবহানাল্লাযী আসরা, পবিত্র তিনি যিনি তাঁর বান্দাকে রাতে ভ্রমণ করিয়েছেন, এটা আসরা থেকে। সঙ্গে তিনি নাবিগার এক পঙক্তি আনেন। তাঁর ভাষায়, সেখানে কবি দুই রীতিকে একই চরণে মিলিয়েছেন।"
+          },
+          {
+            "en": "He then records, under qila, it is said, a finer distinction: asra is to travel from the start of the night, sara from its end, and for daytime only sara is used. He reports it without ruling on it. Among his witnesses is a line of 'Abdullah ibn Rawaha: at morning the people praise the night journey, and the veils of sleep clear from them. Al-Qurtubi cites it for the word. A reader may still notice how it fits a family who would see at daybreak why they had walked in the dark.",
+            "bn": "এরপর তিনি কীলা, অর্থাৎ 'বলা হয়' দিয়ে আরও সূক্ষ্ম এক পার্থক্য উল্লেখ করেন। রাতের শুরু থেকে চলাকে বলে আসরা, শেষভাগ থেকে চলাকে সারা। দিনের বেলার চলাকে শুধু সারাই বলা হয়। কথাটি তিনি বর্ণনা করেন, তবে এর পক্ষে বা বিপক্ষে রায় দেন না। তাঁর সাক্ষ্যগুলোর মধ্যে আছে আবদুল্লাহ ইবন রাওয়াহা (রাঃ)-এর একটি পঙক্তি: ভোরবেলা লোকেরা রাতের সফরের প্রশংসা করে, আর ঘুমের পর্দা তাদের চোখ থেকে সরে যায়। কুরতুবী এটি এনেছেন শব্দের প্রমাণ হিসেবে। তবু পাঠকের চোখে পড়তে পারে, যে পরিবার ভোরের আলোয় বুঝবে কেন তাদের অন্ধকারে হাঁটতে হয়েছিল, তাদের সঙ্গে পঙক্তিটি কতটা মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Slice of the Night",
+          "bn": "রাতের ঠিক কোন অংশে"
+        },
+        "p": [
+          {
+            "en": "Bi-qit'in mina l-layl, in a portion of the night, is where the commentators spread out. Al-Qurtubi gathers the readings. Ibn 'Abbas: bi-ta'ifatin mina l-layl, with a part of the night. Ad-Dahhak: bi-baqiyyatin mina l-layl, with what remains of it. Then three more, each under qila: in a darkness of the night; after the night has grown still; in a watch of it, a hazi'. All of these, he says, are close to one another. He adds a last qila, that it means half the night, taking qit' from cutting a thing in two.",
+            "bn": "বিকিতইম মিনাল লাইল, রাতের এক অংশে, এখানে এসে তাফসীরকারদের ব্যাখ্যা ছড়িয়ে পড়ে। কুরতুবী মতগুলো একসঙ্গে জড়ো করেন। ইবন আব্বাস (রাঃ) বলেন: বিতাইফাতিম মিনাল লাইল, রাতের একটা ভাগে। দাহহাক বলেন: বিবাকিয়্যাতিম মিনাল লাইল, রাতের বাকি অংশে। এরপর কীলা দিয়ে আরও তিনটি: রাতের অন্ধকারে, রাত নিঝুম হয়ে আসার পর, রাতের এক প্রহরে, যাকে বলে হাযী। কুরতুবীর মতে এগুলো সবই কাছাকাছি অর্থ। শেষে আরেকটি কীলা যোগ করেন: এর মানে অর্ধেক রাত। কোনো কিছুকে কেটে দুই ভাগ করা থেকে কিত শব্দটি নেওয়া, এই যুক্তিতে।"
+          },
+          {
+            "en": "He also asks the obvious question. Sura, travel by night, can only be at night, so what does a portion of the night add? His answer: without it, the journey could have been at the night's beginning. On that answer the phrase rules out setting off at nightfall. At-Tabari gives Ibn Zayd's gloss, through Yunus and Ibn Wahb, in two words: ba'd al-layl, some of the night. Ibn Kathir and the Muyassar both put it as after part of the night had passed.",
+            "bn": "কুরতুবী স্বাভাবিক প্রশ্নটাও তোলেন। সুরা মানেই তো রাতের সফর, রাত ছাড়া তা হয় না। তাহলে 'রাতের এক অংশে' বলে নতুন কী যোগ হলো? তাঁর জবাব: কথাটা না বললে সফরটা রাতের একেবারে শুরুতেও হতে পারত। এ জবাব অনুযায়ী শব্দগুচ্ছটি সন্ধ্যা নামতেই রওনা দেওয়ার সম্ভাবনা বাদ দেয়। তাবারী ইউনুস ও ইবন ওয়াহবের সূত্রে ইবন যায়দের ব্যাখ্যা আনেন মাত্র দুই শব্দে: বা'দুল লাইল, রাতের কিছু অংশ। ইবন কাসীর ও মুয়াসসার দুজনেই বলেন: রাতের কিছু অংশ পেরিয়ে যাওয়ার পর।"
+          },
+          {
+            "en": "As-Sa'di reads the timing for its purpose: fi athna'ihi, in the course of it, when eyes sleep and no one knows of your going. On his reading the hour was chosen for concealment. Side by side, the glosses do not settle one hour. Ad-Dahhak's remainder leans towards the end of the night, the half-night reading towards its middle, and Ibn Kathir's wording only past its start. Al-Qurtubi calls most of them close and does not choose. Every reading shares one thing: the family left in the dark.",
+            "bn": "সা'দী সময়টাকে পড়েন তার উদ্দেশ্য দিয়ে: ফী আসনাইহি, রাতের মাঝে, যখন চোখগুলো ঘুমিয়ে থাকে আর কেউ টের পায় না যে লূত বেরিয়ে গেছেন। তাঁর পাঠে সময়টা বেছে নেওয়া হয়েছিল গোপনীয়তার জন্য। ব্যাখ্যাগুলো পাশাপাশি রাখলে দেখা যায়, কোনো একটি নির্দিষ্ট প্রহরে সবাই একমত নন। দাহহাকের 'বাকি অংশ' ঝোঁকে রাতের শেষের দিকে, অর্ধেক রাতের মত ঝোঁকে মাঝখানে, আর ইবন কাসীরের কথা শুধু এটুকু বলে যে রাতের শুরুটা পেরিয়ে গেছে। কুরতুবী অধিকাংশ মতকে কাছাকাছি বলেন, কোনোটিকে বেছে নেন না। তবে একটি কথায় সব মত এক: পরিবারটি বেরিয়েছিল অন্ধকারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking Behind His Household",
+          "bn": "পরিবারের পেছনে পেছনে"
+        },
+        "p": [
+          {
+            "en": "Wa-ttabi' adbarahum: and follow behind them. Ibn Zayd's gloss, carried by at-Tabari, says whose backs are meant: adbara ahlihi, the backs of his family. Al-Baghawi turns it into a plain instruction: sir khalfahum, travel behind them. The head of the household, a prophet, is placed not at the front of the line but at its tail. The commentators then give the reason, and they give two that sit well together without being the same.",
+            "bn": "ওয়াত্তাবি' আদবারাহুম: আর তাদের পেছনে পেছনে চলো। কার পেছনে, তা বলে দেয় ইবন যায়দের ব্যাখ্যা, যা তাবারী বর্ণনা করেছেন: আদবারা আহলিহি, তাঁর পরিবারের পেছনে। বাগাভী একে সোজা নির্দেশের রূপ দেন: সির খালফাহুম, তাদের পেছনে পেছনে চলো। পরিবারের কর্তা, যিনি নিজে একজন নবী, তাঁকে সারির সামনে রাখা হয়নি, রাখা হয়েছে একেবারে শেষে। কেন, তাফসীরকারেরা তার কারণও বলেন। কারণ দুটি। দুটো একসঙ্গে বেশ মানায়, তবে হুবহু এক নয়।"
+          },
+          {
+            "en": "Ibn Kathir gives the first: li-yakuna ahfaza lahum, so that he would guard them better. Al-Qurtubi and the Muyassar give the second in nearly the same words: so that none of them lags behind and the punishment reaches him. One reason looks at the family as people in his keeping, all within his sight. The other looks at the danger behind, where whoever fell back would be caught by what was coming. Both put the one responsible where a loss would happen first.",
+            "bn": "প্রথম কারণটি ইবন কাসীরের: লিইয়াকূনা আহফাযা লাহুম, যাতে তিনি তাদের আরও ভালোভাবে আগলে রাখতে পারেন। দ্বিতীয়টি কুরতুবী ও মুয়াসসারের, প্রায় একই ভাষায়: যাতে তাদের কেউ পিছিয়ে না পড়ে, আর আজাব তাকে ধরে না ফেলে। প্রথম কারণের চোখ পরিবারের দিকে। তারা তাঁর দায়িত্বে, সবাই তাঁর নজরের ভেতরে। দ্বিতীয় কারণের চোখ পেছনের বিপদের দিকে। যে পিছিয়ে পড়বে, আসন্ন আজাব তাকেই ধরবে। দুই কারণই দায়িত্বশীল মানুষটিকে দাঁড় করায় ঠিক সেখানে, যেখানে ক্ষতি ঘটলে সবার আগে ঘটত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Leader at the Rear",
+          "bn": "কাফেলার শেষে যিনি থাকতেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then draws a parallel of his own. Just so, he says, the Messenger of Allah ﷺ would walk at the rear on campaigns, urging on the weak and carrying whoever had been left stranded. He names no collection. The closest canonical entry found is in Sunan Abu Dawud, number 2639, from Jabir ibn 'Abdullah: \"The Messenger of Allah (ﷺ) used to keep to the rear when travelling and urge on the weak. He would take someone up behind him and make supplication for them all.\"",
+            "bn": "এরপর ইবন কাসীর নিজে থেকে একটি তুলনা টানেন। তিনি বলেন, ঠিক এভাবেই রাসূলুল্লাহ ﷺ যুদ্ধযাত্রায় বাহিনীর একেবারে পেছনে থাকতেন, দুর্বলদের এগিয়ে যেতে তাড়া দিতেন, আর যে পথে আটকে পড়েছে তাকে তুলে নিতেন। কোন হাদীসগ্রন্থ থেকে, তা তিনি বলেন না। প্রামাণ্য সংকলনে সবচেয়ে কাছাকাছি যে বর্ণনা পাওয়া গেছে, তা সুনানে আবু দাউদে, নম্বর ২৬৩৯, জাবির ইবন আবদুল্লাহ (রাঃ) থেকে: \"রাসূলুল্লাহ ﷺ সফরে পেছনে থেকে যেতেন, দুর্বলকে সামনে এগিয়ে দিতেন, কাউকে নিজের বাহনের পেছনে তুলে নিতেন, আর তাদের সবার জন্য দোয়া করতেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Three cautions go with it. Abu Dawud himself gives no grading of it. Its wording is not Ibn Kathir's: it speaks of travel, not campaigns, and of taking someone up behind him, not of carrying the stranded, so it is quoted in its own words and Ibn Kathir's phrasing is not treated as a hadith text. And it is a general report of how the Prophet ﷺ travelled, which no commentary consulted attaches to this verse. What it offers is a second picture of the same place in the line.",
+            "bn": "এর সঙ্গে তিনটি সতর্কতা রাখা দরকার। আবু দাউদ নিজে এর কোনো মান নির্ধারণ করেননি। এর ভাষাও ইবন কাসীরের ভাষা নয়। এখানে আছে সফরের কথা, যুদ্ধযাত্রার নয়। আছে কাউকে বাহনের পেছনে তুলে নেওয়ার কথা, আটকে পড়াকে বহন করার নয়। তাই বর্ণনাটি উদ্ধৃত হয়েছে তার নিজের ভাষায়, আর ইবন কাসীরের বাক্যকে হাদীসের পাঠ হিসেবে ধরা হয়নি। তৃতীয়ত, এটি নবী ﷺ কীভাবে সফর করতেন তার সাধারণ বিবরণ। যেসব তাফসীর দেখা হয়েছে, তার কোনোটি একে এ আয়াতের সঙ্গে যুক্ত করেনি। এটি যা দেয় তা হলো, সারির সেই একই জায়গার আরেকটি ছবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Turning of the Head",
+          "bn": "ঘাড় ফিরিয়ে তাকানো নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-la yaltafit minkum ahad: and let not anyone among you look back. The commentators agree on the words and differ on the reason. Ibn Kathir ties it to a sound: when you hear the cry falling on the people, do not turn towards them; leave them to the punishment and the exemplary penalty that has come down on them. His abridged English puts it as not turning round at the screams of their torment. On this reading the ban concerns the scene behind them, which is not theirs to watch.",
+            "bn": "ওয়ালা ইয়ালতাফিত মিনকুম আহাদ: তোমাদের কেউ যেন পেছন ফিরে না তাকায়। শব্দের অর্থে তাফসীরকারেরা একমত, তবে কারণ বলায় তাঁদের পথ আলাদা। ইবন কাসীর একে জুড়ে দেন একটি আওয়াজের সঙ্গে। তাঁর ব্যাখ্যায়: কওমের উপর যখন বিকট আওয়াজ নেমে আসার শব্দ শুনবে, তখন তাদের দিকে ফিরো না। তাদের উপর যে আজাব আর দৃষ্টান্তমূলক শাস্তি নেমেছে, তার মধ্যেই তাদের ছেড়ে দাও। তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরেও একই কথা: তাদের আজাবের আর্তনাদ শুনে ঘুরে তাকাবে না। এ পাঠে নিষেধটা পেছনের দৃশ্য নিয়ে। সে দৃশ্য দেখা তাদের কাজ নয়।"
+          },
+          {
+            "en": "Al-Qurtubi reads it for speed: they were forbidden to turn so that they would press on and get far from the town before the morning took them by surprise. He then reports, under qila, another sense altogether: la yaltafit means la yatakhallaf, let no one stay behind. As-Sa'di is close to al-Qurtubi's first reading: badiru wa-asri'u, make haste and be quick. The Muyassar keeps the order as a warning: beware that any of you turns.",
+            "bn": "কুরতুবী একে পড়েন গতির দিক থেকে। তাঁদের ফিরে তাকাতে নিষেধ করা হয়েছিল, যাতে তাঁরা জোর কদমে চলেন আর ভোর হঠাৎ এসে পড়ার আগেই জনপদ থেকে অনেক দূরে সরে যান। এরপর তিনি কীলা দিয়ে একেবারে ভিন্ন এক অর্থ উল্লেখ করেন: লা ইয়ালতাফিত মানে লা ইয়াতাখাল্লাফ, কেউ যেন পেছনে থেকে না যায়। সা'দীর ব্যাখ্যা কুরতুবীর প্রথম পাঠের কাছাকাছি: বাদিরূ ওয়া আসরিঊ, তাড়াতাড়ি করো, দ্রুত চলো। মুয়াসসার আদেশটিকে রাখে সাবধানবাণীর রূপে: সাবধান, তোমাদের কেউ যেন ফিরে না তাকায়।"
+          },
+          {
+            "en": "Al-Baghawi gives two more. First, so that they would not be struck with terror by the punishment when it came down on their people. Second, under qila: Allah made it a sign for those of Lut's family who would be saved. These readings are not ranked here. One looks at the travellers' pace, one at the scene they leave, one at their fear, and one at a mark set on them. The verse holds them all in four Arabic words, and the commentators did not narrow it to one.",
+            "bn": "বাগাভী আরও দুটি কারণ বলেন। এক, কওমের উপর আজাব নামলে তা দেখে তাঁরা যেন আতঙ্কে দিশেহারা না হন। দুই, কীলা দিয়ে: লূত-পরিবারের যাঁরা রক্ষা পাবেন, আল্লাহ এটাকে তাঁদের আলামত বানিয়েছিলেন। এখানে এই মতগুলোর মধ্যে কোনোটিকে অগ্রাধিকার দেওয়া হচ্ছে না। একটি মত দেখে যাত্রীদের গতি, একটি দেখে পেছনে ফেলে আসা দৃশ্য, একটি দেখে তাঁদের ভয়, আরেকটি দেখে তাঁদের গায়ে লাগানো এক চিহ্ন। আয়াতের আরবি চারটি শব্দ এর সবকটিকে ধরে রাখে, আর তাফসীরকারেরাও একে একটিমাত্র অর্থে বেঁধে দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Toward Where You Are Sent",
+          "bn": "যেদিকে যেতে বলা হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Wa-mdu haythu tu'marun: and continue on to where you are commanded. The verb is passive and the verse names no place, but the commentators do. Ibn 'Abbas says ash-Sham, in both al-Qurtubi and al-Baghawi. Muqatil's answer differs between the two books: al-Qurtubi's text gives Safad, a town of the towns of Lut, while al-Baghawi's gives Zughar. Al-Baghawi adds, under qila, al-Urdunn. Al-Qurtubi also relays, under qila and with no source, a story about a place in the land of al-Khalil; it is left aside here.",
+            "bn": "ওয়ামদূ হাইসু তু'মারূন: আর যেখানে যেতে আদেশ করা হচ্ছে, সেদিকে চলে যাও। ক্রিয়াটি কর্মবাচ্যে, আয়াত কোনো জায়গার নাম বলে না, তবে তাফসীরকারেরা বলেন। ইবন আব্বাস (রাঃ) বলেন শাম, কুরতুবী ও বাগাভী দুজনের বর্ণনাতেই। মুকাতিলের জবাব দুই কিতাবে দুই রকম। কুরতুবীর পাঠে আছে সাফাদ, লূতের জনপদগুলোর একটি। বাগাভীর পাঠে আছে যুগার। বাগাভী কীলা দিয়ে আরও যোগ করেন উরদুন। কুরতুবী কীলা দিয়ে, কোনো সূত্র ছাড়া, খলীল (ইবরাহীম আঃ)-এর দেশে এক জায়গা নিয়ে একটি কাহিনিও আনেন। সেটি এখানে নেওয়া হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di read the clause less for its map than for its manner. Ibn Kathir: it was as if someone were with them guiding them on the way. As-Sa'di: as if they had a guide with them showing them where to turn. The Muyassar names the purpose: hasten to where Allah has commanded you, so that you may be in a safe place. What Lut (AS) and his family receive, then, is not a destination they chose but a direction they were given, the next step clear before the road's end was.",
+            "bn": "ইবন কাসীর ও সা'দী এ অংশটি পড়েন মানচিত্রের চেয়ে বেশি চলার ধরন দিয়ে। ইবন কাসীর বলেন: যেন তাদের সঙ্গে কেউ ছিলেন, যিনি তাদের পথ দেখিয়ে নিচ্ছিলেন। সা'দী বলেন: যেন তাদের সঙ্গে একজন পথপ্রদর্শক ছিলেন, যিনি বলে দিচ্ছিলেন কোন দিকে মুখ ফেরাতে হবে। মুয়াসসার উদ্দেশ্যটা বলে দেয়: আল্লাহ যেখানে যেতে আদেশ করেছেন, সেদিকে দ্রুত চলো, যাতে নিরাপদ জায়গায় পৌঁছাতে পারো। অর্থাৎ লূত (আঃ) ও তাঁর পরিবার নিজেরা কোনো গন্তব্য বেছে নেননি। তাঁরা পেয়েছিলেন একটি দিক। পথের শেষ দেখা যাওয়ার আগেই পরের পদক্ষেপটা পরিষ্কার ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Departure, Not a Verdict",
+          "bn": "বিদায়ের আদেশ, রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a particular people of the past, the people of Lut (AS), only as the text describes them, and an order given to one family on one night. The punishment it points to is Allah's act, not any person's. It licenses nothing against any living person or community, and hands no reader a verdict to pronounce on anyone or a part to play in anyone's ruin. Even the ban on looking back, as Ibn Kathir reads it, asks the saved to turn away, not to look on.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অতীতের একটি নির্দিষ্ট জাতি, লূত (আঃ)-এর কওম সম্পর্কে শুধু ততটুকুই বলে, যতটুকু পাঠে আছে। আর বলে একটি পরিবারকে এক রাতে দেওয়া একটি আদেশের কথা। যে আজাবের দিকে আয়াত ইঙ্গিত করে, তা আল্লাহর কাজ, কোনো মানুষের নয়। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো পাঠকের হাতে কারও বিরুদ্ধে রায় ঘোষণার ভার দেয় না, কারও ধ্বংসে ভূমিকা রাখার সুযোগও দেয় না। ইবন কাসীরের পাঠে এমনকি পেছন ফিরে না তাকানোর নিষেধও রক্ষা পাওয়া মানুষদের বলে মুখ ফিরিয়ে নিতে, তাকিয়ে দেখতে নয়।"
+          },
+          {
+            "en": "A word on the sources. Ibn Kathir's abridged English treats 15:65 and 15:66 together, and only its lines on this verse are used. The Ma'arif al-Qur'an text returned for this verse covers 15:48 to 15:57 and is set aside as off-verse. No commentary consulted attaches a hadith to this verse; the report from Abu Dawud above is general, quoted only beside Ibn Kathir's parallel. The messengers' arrival in 15:61 and their words in 15:64 are pointed to, not retold, and the morning that follows belongs to 15:66.",
+            "bn": "সূত্র নিয়ে কয়েকটি কথা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ১৫:৬৫ ও ১৫:৬৬ একসঙ্গে আলোচনা করে। এখানে নেওয়া হয়েছে শুধু এ আয়াত নিয়ে তার কথাগুলো। এ আয়াতের জন্য মাআরিফুল কুরআনের যে অংশ পাওয়া গেছে, তা ১৫:৪৮ থেকে ১৫:৫৭ পর্যন্ত আয়াতের আলোচনা, তাই তা বাদ রাখা হয়েছে। যেসব তাফসীর দেখা হয়েছে, তার কোনোটি এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। উপরে আবু দাউদের যে বর্ণনা এসেছে, তা সাধারণ বর্ণনা, এনেছি শুধু ইবন কাসীরের তুলনার পাশে রাখতে। ১৫:৬১ আয়াতে ফেরেশতাদের আগমন আর ১৫:৬৪ আয়াতে তাঁদের কথার দিকে শুধু ইঙ্গিত করা হয়েছে, আর পরের ভোরের আলোচনা ১৫:৬৬ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarding the Slow Ones",
+          "bn": "পিছিয়ে পড়াদের আগলে রাখা"
+        },
+        "p": [
+          {
+            "en": "What does the verse ask of a reader who will never leave a town by night? What follows is reflection, not report, but the commentators' reasons give it shape. Whoever is placed last is placed there to guard: so that he would protect them better, so that none would fall behind. Every household, and every group setting out on something hard, has its slow walkers. A parent, a teacher, an imam or anyone in charge can ask whether they lead from where they are seen, or from where a loss would be noticed first.",
+            "bn": "যে পাঠক কোনোদিন রাতের অন্ধকারে জনপদ ছেড়ে পালাবেন না, তাঁর কাছে এ আয়াত কী চায়? এখান থেকে যা বলা হচ্ছে তা চিন্তা, বর্ণনা নয়। তবে তাফসীরকারদের দেওয়া কারণগুলোই এর কাঠামো জোগায়। যাঁকে সবার শেষে রাখা হলো, তাঁকে রাখা হলো পাহারার জন্য: যাতে তিনি সবাইকে আরও ভালোভাবে আগলে রাখেন, যাতে কেউ পিছিয়ে না পড়ে। প্রতিটি পরিবারে, কঠিন কোনো কাজে রওনা দেওয়া প্রতিটি দলে, কিছু ধীর পায়ের মানুষ থাকে। বাবা-মা, শিক্ষক, ইমাম, কিংবা যে-কোনো দায়িত্বশীল নিজেকে জিজ্ঞেস করতে পারেন: আমি কি সেখান থেকে নেতৃত্ব দিই যেখানে সবাই আমাকে দেখে, নাকি সেখান থেকে যেখানে কেউ হারিয়ে গেলে সবার আগে চোখে পড়ে?"
+          },
+          {
+            "en": "The ban on looking back gives a second question. On al-Qurtubi's reading it is about not slowing down; on Ibn Kathir's, about not lingering over what befell others; on al-Baghawi's, about not being undone by fear. Each fits something in ordinary life: a habit already left but still glanced at, someone else's fall watched too closely, a dread that stops the feet. And the last command gathers the rest: continue to where you are commanded, as if a guide walked with you. The next step can be clear before the road's end is.",
+            "bn": "পেছন ফিরে না তাকানোর নিষেধ থেকে আসে দ্বিতীয় প্রশ্ন। কুরতুবীর পাঠে এর মানে গতি না কমানো। ইবন কাসীরের পাঠে, অন্যের উপর যা নেমেছে তার দিকে তাকিয়ে না থাকা। বাগাভীর পাঠে, ভয়ে ভেঙে না পড়া। প্রতিটিই রোজকার জীবনের কিছু না কিছুর সঙ্গে মেলে। যে অভ্যাস ছেড়ে এসেছি, তবু আড়চোখে তাকাই। অন্যের পতন, যা দরকারের চেয়ে বেশি মন দিয়ে দেখি। এমন আতঙ্ক, যা পা থামিয়ে দেয়। আর শেষ আদেশটি বাকিগুলোকে একসঙ্গে বেঁধে দেয়: যেখানে যেতে বলা হয়েছে সেদিকে চলো, যেন একজন পথপ্রদর্শক সঙ্গে হাঁটছেন। পথের শেষ দেখা না গেলেও পরের পদক্ষেপটা পরিষ্কার হতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "15:66": {
     "sections": [
       {
