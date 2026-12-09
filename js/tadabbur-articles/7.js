@@ -6699,6 +6699,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:84": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words to Close It",
+          "bn": "আট শব্দে কাহিনির ইতি"
+        },
+        "p": [
+          {
+            "en": "Lut's account in al-A'raf runs five verses, 7:80 to 7:84, and this is the last of them: wa-amtarna 'alayhim mataran, fa-nzur kayfa kana 'aqibatu l-mujrimin. Eight Arabic words, in two halves. The first reports an act of Allah in His own voice: We rained upon them a rain. The second turns away from the people to the listener: so look how was the end of the criminals. The next verse, 7:85, opens Madyan's account, and the surah moves on without a pause.",
+            "bn": "সূরা আ'রাফে লূত (আঃ)-এর কাহিনি পাঁচ আয়াতের, ৭:৮০ থেকে ৭:৮৪। এটি তার শেষ আয়াত: ওয়া আমতারনা আলাইহিম মাতারান, ফানজুর কাইফা কানা আকিবাতুল মুজরিমীন। আরবিতে আটটি শব্দ, দুই ভাগে। প্রথম ভাগে আল্লাহ নিজের কাজের কথা নিজেই বলছেন: আমি তাদের উপর এক বৃষ্টি বর্ষণ করলাম। দ্বিতীয় ভাগে কথা ওই জাতির দিক থেকে সরে আসে শ্রোতার দিকে: তাহলে দেখো, অপরাধীদের পরিণতি কেমন হয়েছিল। পরের আয়াত ৭:৮৫ থেকে মাদইয়ানের কাহিনি শুরু। সূরা কোনো বিরতি না নিয়েই এগিয়ে যায়।"
+          },
+          {
+            "en": "The article on 7:80 follows the whole story through to this rain, and this one does not retell it. Here the eight words are read on their own: the verb chosen for the rain, what the commentators say fell, the reports that gather around the event, the word mujrimin, and the fact that the look is addressed to one person. The question underneath is why a verse this short is enough to close a story, and what it asks of the one who reads it.",
+            "bn": "পুরো কাহিনি এই বৃষ্টি পর্যন্ত ৭:৮০ আয়াতের প্রবন্ধে বলা হয়েছে, এখানে তা আর ফিরিয়ে বলা হবে না। এখানে আটটি শব্দকে আলাদা করে পড়া হবে। বৃষ্টির জন্য কোন ক্রিয়া বাছা হলো, তাফসীরকারেরা বলেন কী নেমেছিল, ঘটনাটিকে ঘিরে কী কী বর্ণনা জমেছে, মুজরিমীন শব্দের মানে কী, আর দেখার নির্দেশটি কেন একজনকে লক্ষ্য করে। ভেতরের প্রশ্নটা হলো, এত ছোট একটি আয়াত কীভাবে গোটা কাহিনির ইতি টানার জন্য যথেষ্ট হয়, আর যে পড়ে তার কাছে আয়াতটি কী চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Kept for Punishment",
+          "bn": "শাস্তির জন্য রাখা ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi, on this verse, relays a remark on usage from Abu 'Ubayda: of punishment one says amtara, and of mercy, matara. The verse uses the first form, amtarna, We rained, and pairs it with the noun matar, a rain, left indefinite and unexplained. Al-Baghawi gives the note in one line and draws nothing further from it, and it is offered here the same way: a philologist's observation, recorded by a commentator on this verse, not a rule to be tested against every place the word occurs.",
+            "bn": "বাগাভী এই আয়াতে আবু উবাইদার একটি ভাষাগত মন্তব্য উদ্ধৃত করেছেন: শাস্তির বেলায় বলা হয় আমতারা, আর রহমতের বেলায় মাতারা। আয়াতে এসেছে প্রথম রূপটি, আমতারনা, আমি বর্ষণ করলাম। সঙ্গে আছে মাতার শব্দটি, অর্থাৎ এক বৃষ্টি, অনির্দিষ্ট রেখে, কোনো ব্যাখ্যা ছাড়া। বাগাভী কথাটা এক লাইনে বলেছেন, এর থেকে আর কিছু বের করেননি। এখানেও সেভাবেই রাখা হলো। এ এক ভাষাবিদের পর্যবেক্ষণ, যা একজন তাফসীরকার এই আয়াতের আলোচনায় তুলে রেখেছেন। শব্দটি যেখানেই এসেছে সেখানে মিলিয়ে দেখার মতো কোনো নিয়ম এটি নয়।"
+          },
+          {
+            "en": "What can be seen without any rule is how the Qur'an speaks of this rain elsewhere. In 26:173 and 27:58 the same opening returns word for word, wa-amtarna 'alayhim mataran, and there the verse finishes the thought: fa-sa'a mataru l-mundharin, and evil was the rain of those who had been warned. In 25:40 the place is called the town that was rained upon with the rain of evil. Where 7:84 leaves the rain unnamed, those verses name its quality. A word that in ordinary speech brings relief is made to carry the opposite.",
+            "bn": "কোনো নিয়ম ছাড়াই যা চোখে পড়ে, তা হলো কুরআন অন্য জায়গায় এই বৃষ্টির কথা কীভাবে বলেছে। ২৬:১৭৩ ও ২৭:৫৮ আয়াতে হুবহু একই শুরু ফিরে এসেছে, ওয়া আমতারনা আলাইহিম মাতারান। সেখানে আয়াতটি কথাটা শেষও করেছে: ফাসাআ মাতারুল মুনযারীন, যাদের সতর্ক করা হয়েছিল তাদের উপর বর্ষিত বৃষ্টি ছিল কত নিকৃষ্ট! ২৫:৪০ আয়াতে জায়গাটিকে বলা হয়েছে সেই জনপদ, যার উপর মন্দ বৃষ্টি বর্ষিত হয়েছিল। ৭:৮৪ বৃষ্টির পরিচয় খুলে বলেনি, ওই আয়াতগুলো তার ধরন জানিয়ে দেয়। সাধারণ কথায় বৃষ্টি মানে স্বস্তি। এখানে সেই শব্দই বয়ে আনে উল্টো জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stones, Sulphur, Heat",
+          "bn": "পাথর, গন্ধক আর উত্তাপ"
+        },
+        "p": [
+          {
+            "en": "What fell? The commentators fetched for this verse answer from other passages rather than from these words. Ibn Kathir says the rain here is explained by 11:82 and 11:83, the stones of baked clay; al-Baghawi says it means stones of sijjil; the Muyassar, a rain of stones; at-Tabari, a rain of stones of sijjil by which We destroyed them. As-Sa'di adds two words of his own: hot, severe stones. The Muyassar and as-Sa'di both join the rain to the overturning of the land, its top made its bottom, as 11:82 and 15:74 describe.",
+            "bn": "কী নেমেছিল? এই আয়াতের যেসব তাফসীর দেখা হয়েছে, সেগুলো উত্তর দেয় এই শব্দগুলো থেকে নয়, অন্য আয়াত থেকে। ইবন কাসীর বলেন, এখানকার বৃষ্টির ব্যাখ্যা ১১:৮২ ও ১১:৮৩ আয়াতে, পোড়া মাটির পাথর। বাগাভী বলেন, এর মানে সিজ্জীলের পাথর। মুয়াসসার বলে, পাথরের বৃষ্টি। তাবারী বলেন, সিজ্জীলের পাথরের বৃষ্টি, যা দিয়ে আমি তাদের ধ্বংস করলাম। সা'দী নিজের দুটি শব্দ যোগ করেন: উত্তপ্ত, কঠিন পাথর। মুয়াসসার আর সা'দী দুজনেই বৃষ্টির সঙ্গে জুড়ে দেন জনপদ উল্টে দেওয়ার কথা, যার উপরের দিক নিচে করে দেওয়া হয়েছিল, যেমনটা ১১:৮২ ও ১৫:৭৪ আয়াতে আছে।"
+          },
+          {
+            "en": "Al-Baghawi then sets a different report beside the stones, under the name of Wahb: sulphur and fire. He does not weigh the two against each other, and the article leaves it as Wahb's report. Ma'arif al-Qur'an, reading 11:82 and 11:83, explains the layered stones as stones that fell so ceaselessly that one lay on top of the next, and says that some commentators held each stone was marked with the name of the person it was meant for. That last point is a view Ma'arif relays, not something this verse states.",
+            "bn": "এরপর বাগাভী পাথরের পাশে আরেকটি বর্ণনা রাখেন, ওয়াহবের নামে: গন্ধক আর আগুন। দুটির মধ্যে কোনটি ঠিক, তা তিনি মেপে দেখেননি। এখানেও কথাটি ওয়াহবের বর্ণনা হিসেবেই থাকল। মাআরিফুল কুরআন ১১:৮২ ও ১১:৮৩ আয়াত পড়ে স্তরে স্তরে সাজানো পাথরের ব্যাখ্যা দেয় এভাবে: পাথর এমন একটানা পড়েছিল যে একটির উপর আরেকটি জমে উঠছিল। সেখানে আরও বলা হয়েছে, কোনো কোনো তাফসীরকারের মতে প্রতিটি পাথরে লেখা ছিল যার জন্য সেটি নির্ধারিত, তার নাম। শেষ কথাটি মাআরিফের উদ্ধৃত একটি মত। এই আয়াত তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Came First",
+          "bn": "আগে কোনটি, পরে কোনটি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an raises a question this verse leaves alone: in what order did the punishments come? 15:73 says the Cry seized them at sunrise, and only then, in 15:74, come the overturning and the rain of stones. From the outward arrangement of the words, Ma'arif says, the Cry came first, then the crust of the land was turned over, and then the stones fell to set a seal on their disgrace. It then allows the other order as well: the stones may have come before the overturning.",
+            "bn": "এই আয়াত যে প্রশ্ন তোলে না, মাআরিফুল কুরআন সেটি তোলে: শাস্তিগুলো কোন ক্রমে এসেছিল? ১৫:৭৩ আয়াত বলছে, সূর্যোদয়ের সময় এক বিকট আওয়াজ তাদের পাকড়াও করল। তারপর ১৫:৭৪ আয়াতে আসে জনপদ উল্টে দেওয়া আর পাথর বর্ষণ। মাআরিফের মতে শব্দের বাহ্যিক বিন্যাস দেখলে মনে হয়, আগে এসেছিল আওয়াজ, তারপর মাটির উপরিভাগ উল্টে দেওয়া হয়, আর শেষে পাথর পড়ে তাদের লাঞ্ছনায় সিলমোহর দিতে। তবে অন্য ক্রমও সেখানে সম্ভব বলা হয়েছে: পাথর আগে পড়ে থাকতে পারে, জনপদ উল্টানো পরে।"
+          },
+          {
+            "en": "Its reason is a principle about the Qur'an's style: it is not necessary, Ma'arif says, that something mentioned earlier should also have happened earlier. That keeps a reader from building a timeline the text does not give. 7:84 names only the rain. 11:82 names the overturning and the rain together, 15:73 adds the Cry, and 54:34 speaks of a hasib, a shower of stones. Each passage takes from the one event what its own setting needs, and none of them is set against the others.",
+            "bn": "এর পেছনে মাআরিফ কুরআনের বর্ণনাভঙ্গির একটি নীতি দেখান: আগে উল্লেখ হয়েছে বলেই কোনো ঘটনা আগে ঘটেছে, এমন জরুরি নয়। এই নীতি পাঠককে এমন সময়ক্রম বানানো থেকে বিরত রাখে, যা মূল পাঠে নেই। ৭:৮৪ শুধু বৃষ্টির কথা বলে। ১১:৮২ জনপদ উল্টানো আর বৃষ্টি দুটোই বলে, ১৫:৭৩ তার সঙ্গে যোগ করে আওয়াজ, আর ৫৪:৩৪ বলে হাসিবের কথা, পাথর-ছোড়া ঝড়। একই ঘটনা থেকে প্রতিটি আয়াত নিজের প্রসঙ্গের যতটুকু দরকার ততটুকুই নিয়েছে। কোনোটিকে অন্যটির বিপরীতে দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Around the Event",
+          "bn": "ঘটনাকে ঘিরে যত বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi, on this verse, gives a short narrative. Lut left with his family in a portion of the night, as Allah described it in 11:81. Then Jibril was commanded, and he put his wing beneath their towns, uprooted them and raised them until the people of heaven heard the crowing of their cocks and the barking of their dogs; then he turned them upside down, and stones of baked clay were rained on them. It is said, al-Qurtubi adds, that the stones fell on those of them who were away.",
+            "bn": "কুরতুবী এই আয়াতে একটি ছোট বিবরণ দেন। লূত (আঃ) রাতের এক অংশে পরিবার নিয়ে বেরিয়ে পড়েন, যেমনটা আল্লাহ ১১:৮১ আয়াতে বলেছেন। তারপর জিবরীল (আঃ)-কে হুকুম দেওয়া হলো। তিনি তাদের শহরগুলোর নিচে নিজের ডানা ঢুকিয়ে সেগুলো উপড়ে তুললেন, এত উপরে তুললেন যে আসমানের বাসিন্দারা তাদের মোরগের ডাক আর কুকুরের ঘেউ ঘেউ শুনতে পেল। তারপর সেগুলো উল্টে দিলেন, আর তাদের উপর পোড়া মাটির পাথর বর্ষিত হলো। কুরতুবী যোগ করেন, বলা হয়ে থাকে, পাথরগুলো পড়েছিল তাদের মধ্যে যারা তখন বাইরে ছিল তাদের উপর।"
+          },
+          {
+            "en": "He closes with numbers, and hedges both: there were, as is mentioned, four towns, and it is said five, holding four hundred thousand people. Then he says the story will come more clearly in Surah Hud. Ma'arif al-Qur'an also has Jibril lift the crust of the land and throw it back upside down. These are reports carried in the commentaries with no chain given here. None of the commentaries fetched for this verse attaches a sound hadith to the rain or the overturning, and the article builds nothing on the figures.",
+            "bn": "শেষে তিনি কিছু সংখ্যা দেন, আর দুটোতেই সতর্ক থাকেন। যতটুকু উল্লেখ পাওয়া যায়, জনপদ ছিল চারটি। আবার বলা হয়, পাঁচটি, যেখানে চার লাখ মানুষ থাকত। তারপর তিনি বলেন, লূত (আঃ)-এর কাহিনি সূরা হূদে আরও স্পষ্ট করে আসবে। মাআরিফুল কুরআনেও আছে, জিবরীল (আঃ) মাটির উপরিভাগ তুলে উল্টে ফেলে দেন। এগুলো তাফসীরে বহন করা বর্ণনা, এখানে কোনো সনদ দেওয়া হয়নি। এই আয়াতের যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই বৃষ্টি বা জনপদ উল্টানোর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। এই প্রবন্ধ সংখ্যাগুলোর উপর কিছুই দাঁড় করায় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also sees a fit between punishment and deed. Of all the punishments sent on Lut's people, it says, the turning of the land upside down has a particular correspondence with their act, because they were guilty of perversion. That is Ma'arif's reading of 11:82, not a statement of 7:84. Where the Qur'an gives its own reason elsewhere, it is brief: 29:34 says the punishment came down from the sky because they kept transgressing. This verse names the people only by what they had become, al-mujrimin.",
+            "bn": "মাআরিফুল কুরআন শাস্তি আর কাজের মধ্যে একটি মিলও দেখে। তার মতে লূত (আঃ)-এর জাতির উপর আসা সব শাস্তির মধ্যে জনপদ উল্টে দেওয়ার সঙ্গে তাদের কাজের এক বিশেষ সামঞ্জস্য আছে, কারণ তারা বিকৃতির অপরাধে লিপ্ত ছিল। এটি ১১:৮২ আয়াত নিয়ে মাআরিফের ব্যাখ্যা, ৭:৮৪ আয়াতের বক্তব্য নয়। কুরআন অন্য জায়গায় নিজে যে কারণ বলেছে, তা সংক্ষিপ্ত। ২৯:৩৪ আয়াত বলছে, আসমান থেকে শাস্তি নেমেছিল, কারণ তারা নাফরমানি করে যাচ্ছিল। এই আয়াত তাদের পরিচয় দেয় শুধু তারা যা হয়ে গিয়েছিল তা দিয়ে: আল-মুজরিমীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Dared",
+          "bn": "যারা দুঃসাহস দেখাল"
+        },
+        "p": [
+          {
+            "en": "The verse calls them al-mujrimin, the criminals, and three commentators gloss the word in nearly the same breath. At-Tabari: they belied Allah and His messenger, then committed (ijtaramu) acts of disobedience to Allah, rode the indecencies and made lawful what Allah had forbidden. Ibn Kathir: those who were audacious in disobeying Allah and belied His messengers. The Muyassar: those who dared (ijtara'u) to disobey Allah and belied His messengers. In each gloss, a deed done boldly and a messenger refused are joined in one description.",
+            "bn": "আয়াতটি তাদের বলেছে আল-মুজরিমীন, অপরাধীরা। তিনজন তাফসীরকার শব্দটির প্রায় একই ব্যাখ্যা দেন। তাবারীর ভাষায়: তারা আল্লাহ ও তাঁর রাসূলকে মিথ্যা বলেছিল, তারপর আল্লাহর নাফরমানিতে লিপ্ত হয়েছিল (ইজতারামূ), অশ্লীলতায় চড়ে বসেছিল, আর আল্লাহ যা হারাম করেছেন তা হালাল করে নিয়েছিল। ইবন কাসীরের ভাষায়: যারা আল্লাহর নাফরমানিতে দুঃসাহস দেখিয়েছে আর তাঁর রাসূলদের মিথ্যা বলেছে। মুয়াসসারের ভাষায়: যারা আল্লাহর নাফরমানিতে স্পর্ধা দেখিয়েছে (ইজতারাউ) আর তাঁর রাসূলদের মিথ্যা বলেছে। প্রতিটি ব্যাখ্যায় দুটো জিনিস এক বর্ণনায় বাঁধা: বেপরোয়া হয়ে করা কাজ, আর রাসূলকে প্রত্যাখ্যান।"
+          },
+          {
+            "en": "The joining matters. Ibn Kathir and the Muyassar write messengers in the plural, though Lut (AS) was the one sent to these people; 26:160 likewise says the people of Lut belied the messengers. As-Sa'di names what the end was: destruction and lasting disgrace. As these glosses use it, mujrim does not describe a single lapse. It describes a daring that has already closed its ears to the one who warned. The passage gave their answer a whole verse, 7:82, before it reached the rain.",
+            "bn": "এই জোড়টার গুরুত্ব আছে। এই জাতির কাছে পাঠানো হয়েছিল লূত (আঃ)-কে, তবু ইবন কাসীর আর মুয়াসসার রাসূল শব্দটি লিখেছেন বহুবচনে। ২৬:১৬০ আয়াতও বলে, লূতের জাতি রাসূলদের মিথ্যা বলেছিল। সা'দী পরিণতির নাম বলে দেন: ধ্বংস আর স্থায়ী লাঞ্ছনা। এই ব্যাখ্যাগুলোতে মুজরিম কোনো একবারের পদস্খলনের নাম নয়। এ এমন স্পর্ধা, যা সতর্ককারীর কথায় আগেই কান বন্ধ করে দিয়েছে। বৃষ্টির কথায় পৌঁছানোর আগে কাহিনিটি তাদের জবাবের জন্য পুরো একটি আয়াত রেখেছে, ৭:৮২।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Look Addressed to One",
+          "bn": "দেখার নির্দেশ একজনকে"
+        },
+        "p": [
+          {
+            "en": "Fa-nzur, so look, is singular. At-Tabari and Ibn Kathir both read it as spoken to the Prophet ﷺ: look, O Muhammad. The Muyassar says: look, O Messenger. At-Tabari spells out what the look is meant to ask: how was their end, and what did it come to? The point here is the address itself. The account of a people who planned to drive out their prophet is told to a Prophet whose own opponents, as 8:30 records, would plot to drive him out, and he is asked to look before anyone else.",
+            "bn": "ফানজুর, দেখো, শব্দটি একবচন। তাবারী আর ইবন কাসীর দুজনেই পড়েছেন, কথাটা নবী ﷺ-কে বলা: হে মুহাম্মাদ, দেখো। মুয়াসসার বলে: হে রাসূল, দেখো। এই দেখার মধ্যে কী প্রশ্ন থাকার কথা, তাবারী খুলে বলেন: তাদের পরিণতি কেমন হলো, আর শেষে তারা কোথায় গিয়ে ঠেকল? এখানে মূল কথা সম্বোধনটিই। যে জাতি নিজেদের নবীকে বের করে দিতে চেয়েছিল, তার কাহিনি শোনানো হচ্ছে এমন এক নবীকে, যাঁকে বের করে দেওয়ার ষড়যন্ত্র তাঁর বিরোধীরাও করবে, যেমনটা ৮:৩০ আয়াতে আছে। আর দেখার নির্দেশ প্রথমে তাঁকেই।"
+          },
+          {
+            "en": "The same formula returns twice nearby, and the shift in number is worth noticing. In 7:86 Shu'ayb (AS) says to his own people wa-nzuru, look, in the plural: see how was the end of the corrupters. They are asked to look at others while there is still time for them. In 7:103, after Musa (AS) is sent to Pharaoh and his chiefs, the singular returns: fa-nzur, how was the end of the corrupters. The command stays the same; who is asked to look changes with who is listening.",
+            "bn": "কাছাকাছি আরও দুবার একই কথা ফিরে এসেছে, আর বচনের এই বদল খেয়াল করার মতো। ৭:৮৬ আয়াতে শু'আয়ব (আঃ) নিজের জাতিকে বলেন ওয়ানজুরূ, বহুবচনে: দেখো, বিপর্যয় সৃষ্টিকারীদের পরিণতি কেমন হয়েছিল। তাদের বলা হচ্ছে অন্যদের দিকে তাকাতে, যখন তাদের নিজেদের হাতে এখনো সময় আছে। ৭:১০৩ আয়াতে মূসা (আঃ)-কে ফিরআউন ও তার সভাসদদের কাছে পাঠানোর কথার পর আবার একবচন ফিরে আসে: ফানজুর, বিপর্যয় সৃষ্টিকারীদের পরিণতি কেমন হয়েছিল। নির্দেশ একই থাকে। কে শুনছে, তার উপর নির্ভর করে কাকে দেখতে বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruins Beside the Road",
+          "bn": "পথের ধারে ধ্বংসাবশেষ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads 11:83, and they are not far from the wrongdoers, as a warning to the people of Arabia: these overturned towns lay on the road they took to Syria, and still they drew no lesson from them. The Qur'an makes the same point more than once. 15:76 says the site lies on an established road. 37:137 and 37:138 say: you pass by them in the morning and at night; will you not reason? And 25:40 asks of those who came upon the town that was rained upon: did they not see it?",
+            "bn": "মাআরিফুল কুরআন ১১:৮৩ আয়াতের শেষাংশ, আর তা জালিমদের থেকে দূরে নয়, পড়েছে আরবদের জন্য সতর্কবাণী হিসেবে। উল্টে দেওয়া এই জনপদগুলো ছিল শামে যাওয়ার পথের ধারে, তবু তারা এখান থেকে কোনো শিক্ষা নেয়নি। কুরআন নিজেও কথাটা একাধিকবার বলেছে। ১৫:৭৬ আয়াত বলছে, জায়গাটি এক প্রতিষ্ঠিত পথের ধারে। ৩৭:১৩৭ ও ৩৭:১৩৮ আয়াত বলছে: তোমরা সকালে আর রাতে তাদের পাশ দিয়ে যাও, তবু কি বুঝবে না? আর ২৫:৪০ আয়াত প্রশ্ন করে, যারা সেই বৃষ্টি-বর্ষিত জনপদের কাছে এসেছিল, তারা কি তা দেখেনি?"
+          },
+          {
+            "en": "Ma'arif adds that the sites remain between Bayt al-Maqdis and the Jordan river, around the Dead Sea, and that this is said to be Sodom. The article leaves the geography as Ma'arif's report, because the verse's concern is not the map. It is the distance between passing a place and looking at it. 25:40 does not say the travellers failed to see the town. It says they did not hope for a rising, and without that hope the sight taught them nothing.",
+            "bn": "মাআরিফ আরও বলে, জায়গাগুলো আজও আছে বায়তুল মাকদিস আর জর্দান নদীর মাঝে, মৃত সাগরের আশপাশে, আর বলা হয়, এটিই সেই সাদূম। ভূগোলের কথাটি এখানে মাআরিফের বর্ণনা হিসেবেই থাকল, কারণ আয়াতের চিন্তা মানচিত্র নিয়ে নয়। চিন্তা হলো কোনো জায়গার পাশ দিয়ে চলে যাওয়া আর সত্যিই তার দিকে তাকানোর মধ্যকার ফারাক নিয়ে। ২৫:৪০ আয়াত বলে না যে পথিকেরা জনপদটি দেখতে পায়নি। আয়াত বলছে, তারা পুনরুত্থানের আশা রাখত না। সেই আশা ছিল না বলে দেখেও তারা কিছু শেখেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Without Gloating",
+          "bn": "দেখা, তবে উল্লাস ছাড়া"
+        },
+        "p": [
+          {
+            "en": "The verse describes what the text describes: a people who belied their messenger and persisted in what Allah forbade, and a punishment Allah Himself sent. The rain is His act, We rained, and no human hand appears in the sentence. It licenses nothing against any living person or community, and it hands no one a share in what only Allah did. The one instruction it gives a reader is to look, and looking is something a person does to his own heart before anyone else's.",
+            "bn": "আয়াতটি ঠিক ততটুকুই বলে, যতটুকু পাঠে আছে: এক জাতি, যারা নিজেদের রাসূলকে মিথ্যা বলেছিল আর আল্লাহর নিষেধ করা কাজে অটল ছিল, আর এক শাস্তি, যা আল্লাহ নিজে পাঠিয়েছেন। বৃষ্টি তাঁর কাজ, আমি বর্ষণ করলাম। বাক্যে কোনো মানুষের হাত নেই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যা কেবল আল্লাহ করেছেন, তাতে কাউকে অংশীদারও বানায় না। পাঠককে আয়াত একটিই নির্দেশ দেয়: দেখো। আর এই দেখা শুরু হয় অন্যের নয়, নিজের অন্তর থেকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an closes its comment with a prayer: may Allah keep us safe from His punishment and His wrath. That is the posture the look asks for. A reader can look at this verse as at someone else's catastrophe, from a safe height, or as a warning about a road anyone can take: daring grows by small permissions, and a counsel refused once is easier to refuse again. The look this verse asks for ends in fear for oneself, in tawbah, and in a du'a like that one, not in contempt for anyone.",
+            "bn": "মাআরিফুল কুরআন নিজের আলোচনা শেষ করে একটি দোয়া দিয়ে: আল্লাহ আমাদের তাঁর শাস্তি আর ক্রোধ থেকে নিরাপদ রাখুন। এই দেখার জন্য ঠিক এই মনোভাবই দরকার। পাঠক আয়াতটিকে দুইভাবে দেখতে পারেন। নিরাপদ উঁচু জায়গায় দাঁড়িয়ে অন্যের সর্বনাশ দেখার মতো করে। অথবা এমন এক পথের সতর্কবাণী হিসেবে, যে পথে যে কেউ হাঁটতে পারে। ছোট ছোট ছাড় দিতে দিতে স্পর্ধা বাড়ে, আর একবার ফিরিয়ে দেওয়া নসিহত পরের বার ফিরিয়ে দেওয়া আরও সহজ হয়। এই আয়াত যে দেখা চায়, তার শেষ হয় নিজের জন্য ভয়ে, তওবায়, আর ওই রকম একটি দোয়ায়। কারও প্রতি তাচ্ছিল্যে নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "7:85": {
     "sections": [
       {

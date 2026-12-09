@@ -43839,6 +43839,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer a challenge to your faith by naming what you hold, and never let rank, or someone's contempt, decide what is true.",
     "lessonBn": "ঈমান নিয়ে কেউ চ্যালেঞ্জ করলে নিজে কী ধরে আছেন সেটাই বলুন, আর পদমর্যাদা বা কারও অবজ্ঞাকে কখনো সত্য-মিথ্যার মাপকাঠি হতে দেবেন না।"
+  },
+  "7:84": {
+    "reflectionEn": "The whole account of Lut's people ends in eight words. There is no scene of the night, no count of the dead, no tour of the ruins: only a rain, and then an instruction to look. The verse says what was done and turns at once to the one listening. To look here is not to watch a disaster from a safe distance. It is to ask what brought a people to that end, and the passage has already said: a deed they dared, a counsel they refused, a messenger they planned to drive out. This surah sounds the same call to look more than once, and the looking is meant to change the one who looks, not to entertain him.",
+    "reflectionBn": "লূত (আঃ)-এর জাতির পুরো কাহিনি শেষ হয় আটটি শব্দে। রাতের কোনো দৃশ্য নেই, কত মানুষ মরল তার হিসাব নেই, ধ্বংসস্তূপের বর্ণনা নেই। আছে শুধু এক বৃষ্টি, আর তারপর একটি নির্দেশ: দেখো। আয়াতটি যা ঘটেছে তা বলেই সঙ্গে সঙ্গে শ্রোতার দিকে ফেরে। এই দেখা নিরাপদ দূরত্বে দাঁড়িয়ে কোনো বিপর্যয়ের তামাশা দেখা নয়। এর মানে জিজ্ঞেস করা, কোন পথ একটা জাতিকে এই পরিণতিতে নিয়ে গেল। আগের আয়াতগুলো উত্তর দিয়ে রেখেছে: দুঃসাহসে করা এক কাজ, ফিরিয়ে দেওয়া এক নসিহত, আর এক রাসূলকে বের করে দেওয়ার ফন্দি। দেখার এই ডাক এ সূরায় একাধিকবার এসেছে। সেই দেখা যে দেখে তাকেই বদলে দেওয়ার জন্য, তার মন ভোলানোর জন্য নয়।",
+    "pointsEn": [
+      "When I read of a people who were destroyed, do I look for what brought them there, or only at what fell on them?",
+      "Where have I grown bold about something I know Allah has forbidden, only because nothing has happened to me yet?",
+      "Which reminder did I last answer with mockery or irritation instead of thought?",
+      "When I hear of someone else's ruin, is my first feeling relief that it was them, or fear for myself and a prayer to be kept safe?",
+      "What endings have I passed this year, in other lives or in my own, without stopping to look?"
+    ],
+    "pointsBn": [
+      "ধ্বংস হয়ে যাওয়া কোনো জাতির কথা পড়ার সময় আমি কি খুঁজি কোন পথ তাদের সেখানে নিয়ে গেল, নাকি শুধু তাকিয়ে থাকি তাদের উপর কী নেমে এল সেদিকে?",
+      "আল্লাহ যা নিষেধ করেছেন বলে জানি, এমন কোন কাজে আমি সাহসী হয়ে উঠেছি শুধু এ কারণে যে এখনো আমার কিছু হয়নি?",
+      "শেষ কোন নসিহতের জবাব আমি দিয়েছি ভেবে দেখার বদলে ঠাট্টা বা বিরক্তি দিয়ে?",
+      "অন্য কারও সর্বনাশের খবর শুনে আমার প্রথম অনুভূতি কী হয়: আমি তো বেঁচে গেছি, এই স্বস্তি? নাকি নিজের জন্য ভয় আর নিরাপদ থাকার দোয়া?",
+      "এ বছর অন্যের জীবনে বা নিজের জীবনে কোন কোন পরিণতির পাশ দিয়ে আমি থেমে না দেখেই চলে গেছি?"
+    ],
+    "lessonEn": "Look at how wrongdoing ends, not as a spectator but as someone who could take the same road, and let the looking make you humbler and quicker to turn back.",
+    "lessonBn": "অন্যায়ের পরিণতি দেখুন দর্শক হয়ে নয়, এমন একজন হয়ে যে নিজেও ওই পথে হাঁটতে পারে। সেই দেখা যেন আপনাকে আরও বিনয়ী করে, আর ফিরে আসতে আরও তাড়াতাড়ি।"
   }
 };
 
