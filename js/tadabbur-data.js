@@ -52509,6 +52509,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone comes to you the wrong way or speaks too boldly, hear them out before you rebuke, and judge between people with truth, leaning toward neither side.",
     "lessonBn": "কেউ ভুল পথে এলে বা বেশি কড়া কথা বললে ধমক দেওয়ার আগে তার কথা শুনুন, আর মানুষের মাঝে হক মতো বিচার করুন, কোনো পক্ষের দিকে না ঝুঁকে।"
+  },
+  "38:63": {
+    "reflectionEn": "The question in the Fire runs on into a second verse, and the speakers try two answers. Either we were wrong about those men and our laughter was misplaced, or they are here somewhere and our eyes have slipped past them. The first answer admits a mistake. The second keeps the old verdict standing and blames the eyes. Even there, part of them reaches for the guess that would leave them in the right. Some readers hear in the second answer an older habit: eyes that had slid past those men in the world, never stopping long enough to see them. So I ask whom my own eyes slide past, and when I am shown a judgment was wrong, which answer I reach for first.",
+    "reflectionBn": "আগুনের ভেতরের প্রশ্নটা গড়িয়ে যায় পরের আয়াতে, আর বক্তারা দুটো উত্তর হাতড়ায়। হয় ওই লোকদের ব্যাপারে আমরা ভুল করেছিলাম, আমাদের হাসিঠাট্টা ছিল অন্যায়। নয়তো তারা এখানেই কোথাও আছে, আমাদের চোখ তাদের এড়িয়ে গেছে। প্রথম উত্তরে ভুল মেনে নেওয়া আছে। দ্বিতীয় উত্তর পুরোনো রায়টা বহাল রাখে, দোষ চাপায় চোখের ওপর। সেখানে দাঁড়িয়েও তাদের মন এমন অনুমান খোঁজে, যাতে নিজেরা ঠিকই থেকে যায়। কেউ কেউ দ্বিতীয় উত্তরে পুরোনো এক অভ্যাসের ছাপ দেখেন: দুনিয়াতেও তাদের চোখ ওই মানুষগুলোর ওপর দিয়ে চলে যেত, থেমে কখনো ভালো করে দেখত না। তাই নিজেকে জিজ্ঞেস করি, আমার চোখ কাদের ওপর দিয়ে পিছলে যায়? আর কোনো রায় ভুল প্রমাণ হলে আমি প্রথমে কোন উত্তরটা আঁকড়ে ধরি?",
+    "pointsEn": [
+      "When I find out I misjudged someone, is my first move to admit it, or to look for an explanation that lets my verdict stand?",
+      "Whom do my eyes pass over in a room, at work or in the masjid, without ever really looking at them?",
+      "Is there someone I have turned into a running joke, and what has the laughter kept me from seeing in them?",
+      "Which opinions about other people have I repeated so often that they now shape what I see?",
+      "If those I look down on turned out to be better than me, what would I want to have said to them today?"
+    ],
+    "pointsBn": [
+      "কারও ব্যাপারে আমার ধারণা ভুল ছিল জানতে পারলে আমি প্রথমে কী করি? ভুলটা মেনে নিই, নাকি এমন ব্যাখ্যা খুঁজি যাতে আমার রায়টাই টিকে থাকে?",
+      "মজলিসে, কর্মস্থলে বা মসজিদে কাদের ওপর দিয়ে আমার চোখ চলে যায়, কখনো ভালো করে তাকায় না?",
+      "কাউকে কি আমি স্থায়ী ঠাট্টার বিষয় বানিয়ে ফেলেছি? সেই হাসি তার ভেতরের কোন জিনিসটা আমাকে দেখতে দেয়নি?",
+      "অন্যদের নিয়ে কোন ধারণাগুলো এত বার মুখে এনেছি যে সেগুলোই এখন ঠিক করে দেয় আমি কী দেখি?",
+      "যাদের আমি ছোট চোখে দেখি, তারা যদি আমার চেয়ে ভালো বলে প্রমাণিত হয়, আজ তাদের কী বলে রাখতে চাইতাম?"
+    ],
+    "lessonEn": "When your judgment of someone proves wrong, admit it plainly instead of hunting for a way to keep it, and look properly at people your eyes have learned to pass over.",
+    "lessonBn": "কারও ব্যাপারে আপনার রায় ভুল প্রমাণ হলে তা টিকিয়ে রাখার পথ না খুঁজে সোজাসুজি ভুল স্বীকার করুন, আর যাদের ওপর দিয়ে চোখ চলে যাওয়ার অভ্যাস হয়ে গেছে, তাদের দিকে ভালো করে তাকান।"
   }
 };
 

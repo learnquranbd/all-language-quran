@@ -4023,6 +4023,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Guesses in Six Words",
+          "bn": "ছয় শব্দে দুই অনুমান"
+        },
+        "p": [
+          {
+            "en": "A-ttakhadhnahum sikhriyyan am zaghat 'anhum al-absar: did we take them as a laughing-stock, or have our eyes swerved away from them? Six Arabic words finish a question that began in 38:62, where people in the Fire ask why they cannot see men they used to count among the worst. Who is speaking there and who is missing is taken up under that verse and is not retold here. This verse holds only the two explanations the speakers offer themselves, and the readings and grammar that shape them.",
+            "bn": "আ-ত্তাখাযনাহুম সিখরিয়্যান আম যাগাত আনহুমুল আবসার: আমরা কি তাদের ঠাট্টার পাত্র বানিয়েছিলাম, নাকি আমাদের চোখ তাদের থেকে সরে গেছে? আরবিতে ছয়টি শব্দ। এগুলো সেই প্রশ্নের শেষাংশ, যার শুরু ৩৮:৬২ আয়াতে। সেখানে আগুনের বাসিন্দারা জানতে চায়, যাদের তারা সবচেয়ে খারাপদের দলে গুনত, সেই লোকদের কেন দেখা যাচ্ছে না। কারা বলছে আর কারা নেই, সে আলোচনা ওই আয়াতের অধীনে হয়েছে, এখানে আর ফিরিয়ে আনা হলো না। এ আয়াতে আছে কেবল দুটি ব্যাখ্যা, যা বক্তারা নিজেদের মনকে দেয়। সঙ্গে আছে কিরাআত আর ব্যাকরণের সেই প্রশ্নগুলো, যা এ দুটির চেহারা বদলে দেয়।"
+          },
+          {
+            "en": "The two halves are joined by am, or, and they face different ways. Ibn Kathir glosses the first with a short phrase, ay fi'd-dunya, meaning in the world: the laughing happened there. On most of the readings below, the second describes the scene in which the speakers now stand, searching faces in the Fire. The very next verse, 38:64, steps outside the scene and calls all of it truth: the disputing of the people of the Fire. These six words are the last this passage gives the speakers to say.",
+            "bn": "দুই অংশকে জুড়েছে 'আম', অর্থাৎ নাকি, আর দুটির মুখ দুই দিকে। প্রথম অংশের ব্যাখ্যায় ইবন কাসীর ছোট্ট একটি কথা বলেন: আই ফিদ-দুনইয়া, মানে দুনিয়াতে। ঠাট্টা হয়েছিল সেখানেই। নিচের বেশির ভাগ ব্যাখ্যায় দ্বিতীয় অংশটি বর্তমানের দৃশ্য, যেখানে বক্তারা আগুনের ভেতর দাঁড়িয়ে চেনা মুখ খুঁজছে। ঠিক পরের আয়াত, ৩৮:৬৪, দৃশ্যের বাইরে থেকে পুরোটাকে বলে সত্য: জাহান্নামিদের পারস্পরিক বিবাদ। এ অংশে বক্তাদের মুখে দেওয়া শেষ কথা এই ছয়টি শব্দই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hamza Sounded or Joined",
+          "bn": "হামযা উচ্চারিত, না মিলিত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by noting that the readers differed over the first word. Most readers of Madina and Sham, with some of Kufa, pronounced a-ttakhadhnahum with the hamza sounded and opened, as a question. Most readers of Kufa and Basra, with some of Makka, joined it to the word before, so that the line runs min al-ashrari-ttakhadhnahum, as a statement. On that reading the clause stops asking and starts describing: men we used to count among the worst, whom we had taken as a laughing-stock.",
+            "bn": "তাবারী শুরুতেই জানান, প্রথম শব্দটির পাঠে কারীদের মধ্যে মতভেদ আছে। মদীনা ও শামের অধিকাংশ কারী এবং কুফার কেউ কেউ পড়েছেন আ-ত্তাখাযনাহুম, হামযা উচ্চারণ করে, যবর দিয়ে, প্রশ্ন হিসেবে। কুফা ও বসরার অধিকাংশ কারী এবং মক্কার কেউ কেউ শব্দটিকে আগের শব্দের সঙ্গে মিলিয়ে পড়েছেন: মিনাল আশরারিত্তাখাযনাহুম। এভাবে পড়লে এটি আর প্রশ্ন থাকে না, হয়ে যায় বিবৃতি। বাক্যাংশটি তখন কিছু জিজ্ঞেস করে না, লোকগুলোর বর্ণনা দেয়: যাদের আমরা সবচেয়ে খারাপদের দলে গুনতাম, যাদের আমরা ঠাট্টার পাত্র বানিয়েছিলাম।"
+          },
+          {
+            "en": "Al-Qurtubi names the readers. Joining it: Ibn Kathir of Makka, the reader and not the commentator, with al-A'mash, Abu 'Amr, Hamza and al-Kisa'i. Reading the question: Abu Ja'far, Shayba, Nafi', 'Asim and Ibn 'Amir. Al-Baghawi gives the joined reading to the people of Basra, Hamza and al-Kisa'i, who start the word with an i-sound when they begin a recitation there, and the question to everyone else, so his list leaves the Makkan reader on the question side. The text printed above carries the question hamza.",
+            "bn": "কুরতুবী কারীদের নাম ধরে বলেন। মিলিয়ে পড়েছেন মক্কার ইবন কাসীর (ইনি কারী, তাফসীরকার ইবন কাসীর নন), সঙ্গে আ'মাশ, আবু আমর, হামযা ও কিসাঈ। প্রশ্ন হিসেবে পড়েছেন আবু জাফর, শায়বা, নাফি', আসিম ও ইবন আমির। বাগাভী মিলিয়ে পড়ার কিরাআত দেন বসরাবাসী, হামযা ও কিসাঈকে। এঁরা এ শব্দ দিয়ে তিলাওয়াত শুরু করলে আলিফে যের দেন। বাকি সবার পাঠ তাঁর মতে প্রশ্নবোধক। ফলে তাঁর তালিকায় মক্কার কারী পড়েন প্রশ্নের দলে। ওপরে ছাপা পাঠে প্রশ্নের হামযাটি আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question After a Question",
+          "bn": "প্রশ্নের পিঠে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers the joined reading, as a statement, and gives his reason: a question has already been asked just before it, in ma lana la nara, why do we not see. After that, a statement fits better. He still grants the question reading a sense that can be understood. As he says he has shown earlier, when a question carries wonder and rebuke, the Arabs sometimes put it as a question and sometimes bring it out as a statement. On his account, then, both readings can carry the same rebuke.",
+            "bn": "তাবারী মিলিয়ে পড়া বিবৃতির পাঠটিকেই বেছে নেন, কারণও বলেন। ঠিক আগেই একটি প্রশ্ন এসে গেছে: মা লানা লা নারা, আমরা কেন দেখছি না? তার পরে বিবৃতিই বেশি মানায়। তবু প্রশ্নের পাঠকেও তিনি বোধগম্য অর্থ দেন। তাঁর ভাষায়, আগেই তিনি দেখিয়েছেন যে বিস্ময় আর ভর্ৎসনার প্রশ্নকে আরবরা কখনো প্রশ্নের আকারে বলে, কখনো বিবৃতির আকারে। তাঁর হিসাবে তাই দুই পাঠেই একই ভর্ৎসনা থাকতে পারে।"
+          },
+          {
+            "en": "Al-Baghawi reports that ahl al-ma'ani, the scholars of meaning, also prefer the joined reading, because the speakers knew they had taken those men as a laughing-stock, so a real question does not fit. Those who read the question answer that it follows the wording, not the meaning, so as to balance the am that comes next. Al-Farra', quoted by both al-Baghawi and al-Qurtubi, calls it the kind of question whose meaning is rebuke and wonder. On that view it is asked by people who already know the answer.",
+            "bn": "বাগাভী জানান, আহলুল মাআনী, অর্থাৎ যাঁরা শব্দের অর্থ ও বাক্যের মর্ম নিয়ে কাজ করেন, তাঁরাও মিলিয়ে পড়াকেই অগ্রাধিকার দেন। কারণ বক্তারা জানত, ওই লোকদের তারা ঠাট্টার পাত্র বানিয়েছিল। কাজেই সত্যিকারের প্রশ্ন এখানে খাপ খায় না। প্রশ্নের পাঠ যাঁরা পড়েন, তাঁদের জবাব: এ প্রশ্ন শব্দের গড়ন মেনে, অর্থ মেনে নয়, যাতে পরের 'আম'-এর সঙ্গে ভারসাম্য থাকে। বাগাভী ও কুরতুবী দুজনেই ফাররার কথা আনেন: এ সেই প্রশ্ন, যার অর্থ ভর্ৎসনা ও বিস্ময়। এ মত অনুযায়ী প্রশ্নকারীরা উত্তরটা আগে থেকেই জানে।"
+          },
+          {
+            "en": "The choice also moves the pause. Al-Qurtubi explains that those who join the word do not stop at al-ashrar, since ittakhadhnahum is then a hal, a clause describing the men's state. An-Nahhas and as-Sijistani called it an adjective of rijal, men; Ibn al-Anbari called that an error, since an adjective, he said, is neither past nor future. Those who read the question stop at al-ashrar. Then am changes too: with the question, it weighs two options against each other; without it, al-Qurtubi and al-Baghawi both say it means bal, rather.",
+            "bn": "পাঠ বদলালে থামার জায়গাও বদলায়। কুরতুবী বলেন, যাঁরা মিলিয়ে পড়েন তাঁরা আল-আশরারে থামেন না, কারণ তখন ইত্তাখাযনাহুম একটি হাল, অর্থাৎ লোকগুলোর অবস্থা বর্ণনা করা বাক্যাংশ। নাহহাস ও সিজিস্তানী একে বলেছেন রিজাল (পুরুষেরা) শব্দের বিশেষণ। ইবনুল আনবারী এটাকে ভুল বলেছেন, কারণ তাঁর মতে বিশেষণ অতীতও হয় না, ভবিষ্যৎও না। প্রশ্নের পাঠে আল-আশরারে থামতে হয়। তখন 'আম'-ও বদলে যায়। প্রশ্ন থাকলে এটি দুটি সম্ভাবনাকে পাশাপাশি রেখে মাপে। প্রশ্ন না থাকলে কুরতুবী ও বাগাভী দুজনেই বলেন, এর অর্থ 'বাল', বরং।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Laughter, or Forced Labour",
+          "bn": "ঠাট্টা, নাকি জোর খাটানো"
+        },
+        "p": [
+          {
+            "en": "The second word is also read two ways. Al-Qurtubi lists those who read sukhriyyan, with a damma: Abu Ja'far, Nafi', Shayba, al-Mufaddal, Hubayra, Yahya, al-A'mash, Hamza and al-Kisa'i. The rest read sikhriyyan, with a kasra, as printed above. He then quotes Abu 'Ubayda on the difference: whoever reads the kasra takes the word from hazu', mockery, and whoever reads the damma takes it from taskhir, pressing someone into service. In his list, 'Asim stands with the kasra. So the vowel decides whether the men had been a joke to the speakers or a tool in their hands.",
+            "bn": "দ্বিতীয় শব্দটিও দুইভাবে পড়া হয়। কুরতুবী জানান, সীনে পেশ দিয়ে সুখরিয়্যান পড়েছেন আবু জাফর, নাফি', শায়বা, মুফাদ্দাল, হুবায়রা, ইয়াহইয়া, আ'মাশ, হামযা ও কিসাঈ। বাকিরা পড়েছেন যের দিয়ে সিখরিয়্যান, যেমনটা ওপরে ছাপা আছে। পার্থক্যটা তিনি বোঝান আবু উবায়দার কথায়: যে যের দিয়ে পড়ে, সে শব্দটি নেয় হুযু, অর্থাৎ ঠাট্টা থেকে। আর যে পেশ দিয়ে পড়ে, সে নেয় তাসখীর থেকে, মানে কাউকে জোর করে কাজে খাটানো। তাঁর তালিকা অনুযায়ী আসিম যেরের দলে। অর্থাৎ স্বরচিহ্নই ঠিক করে দেয়, লোকগুলো বক্তাদের কাছে ছিল হাসির খোরাক, নাকি খাটানোর হাতিয়ার।"
+          },
+          {
+            "en": "At-Tabari reports the same distinction from a Basran scholar of Arabic whom he does not name. With the kasra, the word means mockery, laughing at someone. With the damma, it comes from sukhra, forced labour: they pressed those men into service, yastaskhirunahum, which is glossed in the same breath as yastadhillunahum, they kept them low. On the damma reading the charge inside the clause grows. The men had been worked and humbled, not only laughed at, and the speakers are now looking for the very people they had used.",
+            "bn": "তাবারীও একই পার্থক্য তুলে ধরেন বসরার এক আরবিভাষাবিদের বরাতে, যাঁর নাম তিনি বলেননি। যের দিয়ে পড়লে অর্থ ঠাট্টা, কাউকে নিয়ে হাসাহাসি। পেশ দিয়ে পড়লে শব্দটি এসেছে সুখরা থেকে, অর্থাৎ জোর করে খাটানো। তারা ওই লোকদের খাটাত, ইয়াসতাসখিরূনাহুম, আর সঙ্গে সঙ্গেই তার ব্যাখ্যা: ইয়াসতাযিল্লূনাহুম, তাদের হেয় করে রাখত। পেশের পাঠে তাই বাক্যাংশের অভিযোগ ভারী হয়। লোকগুলোকে শুধু হাসির খোরাক বানানো হয়নি, খাটানো হয়েছে, নিচু করে রাখা হয়েছে। আর বক্তারা এখন খুঁজছে ঠিক সেই মানুষদেরই, যাদের তারা কাজে লাগিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Missed, Mistaken or Unseen",
+          "bn": "হারানো, ভুল, না অদেখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives the early glosses. Mujahid, through Ibn Abi Najih, explains the first half with a single word, akhta'nahum, we got them wrong, and the second as: or have our eyes swerved, so that we do not see them? Through Layth, Mujahid's gloss is shorter still: are they in the Fire, and we do not know their place? Al-Qurtubi gives Mujahid's wording as: we took them as a laughing-stock in the world and so we erred, or our eyes swerved from them and we did not know their place.",
+            "bn": "এরপর তাবারী আগের যুগের ব্যাখ্যাগুলো আনেন। ইবন আবী নাজীহের সূত্রে মুজাহিদ প্রথম অংশ বোঝান একটিমাত্র শব্দে: আখতা'নাহুম, তাদের ব্যাপারে আমরা ভুল করেছি। আর দ্বিতীয় অংশ: নাকি আমাদের চোখ সরে গেছে, তাই তাদের দেখছি না? লাইসের সূত্রে মুজাহিদের ব্যাখ্যা আরও ছোট: তারা কি আগুনেই আছে, আর আমরা তাদের জায়গা চিনছি না? কুরতুবী মুজাহিদের কথা আনেন এভাবে: দুনিয়ায় তাদের ঠাট্টার পাত্র বানিয়ে আমরা ভুল করেছি, নাকি আমাদের চোখ সরে গেছে, তাই তাদের জায়গা জানতে পারিনি।"
+          },
+          {
+            "en": "Ad-Dahhak, also in at-Tabari, says these were people who used to mock Muhammad ﷺ and his companions. He and his companions were taken to the Garden and the mockers to the Fire, where they ask whether their eyes have swerved, so that they cannot tell where those men are. Qatada says they missed the people of the Garden: had they taken them as a laughing-stock in the world, or have the eyes swerved while those men are with them in the Fire? Al-Baghawi glosses zaghat as malat, turned aside, and records the view that the men are in the Fire but screened from sight.",
+            "bn": "তাবারীতে দাহহাকের কথাও আছে। এরা ছিল এমন লোক, যারা মুহাম্মাদ ﷺ ও তাঁর সাহাবিদের নিয়ে ঠাট্টা করত। তাঁকে ও তাঁর সাহাবিদের নিয়ে যাওয়া হলো জান্নাতে, আর এদের আগুনে। সেখানে তারা বলে, আমাদের চোখ কি সরে গেছে, তাই জানি না তারা কোথায়? কাতাদা বলেন, তারা জান্নাতবাসীদের খুঁজে পায়নি। দুনিয়ায় কি তাদের ঠাট্টার পাত্র বানিয়েছিল, নাকি চোখ সরে গেছে, অথচ তারা সঙ্গেই আগুনে আছে? বাগাভী 'যাগাত'-এর অর্থ দেন মালাত, হেলে গেছে, পাশে সরে গেছে। তিনি এ মতও উল্লেখ করেন যে লোকগুলো আগুনেই আছে, কেবল চোখের আড়ালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looked Past in the World",
+          "bn": "দুনিয়াতেই চোখ এড়িয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Two other voices move the swerving eyes out of the Fire and back into the world. Al-Qurtubi quotes al-Hasan: kullu dhalika qad fa'alu, they did all of that. They took those men as a laughing-stock, and their eyes swerved away from them in the world, looking down on them. On this reading the am no longer separates two guesses about the present moment. Both halves describe the past, set side by side, and the speakers are confessing a pair of old habits rather than weighing where the missing men might be.",
+            "bn": "আরও দুজনের ব্যাখ্যায় চোখ সরে যাওয়ার ঘটনা আগুন থেকে ফিরে যায় দুনিয়ায়। কুরতুবী হাসানের উক্তি আনেন: কুল্লু যালিকা কাদ ফাআলূ, এর সবই তারা করেছে। তারা ওই লোকদের ঠাট্টার পাত্র বানিয়েছিল, আবার দুনিয়াতেই তুচ্ছ জ্ঞান করে তাদের দিক থেকে চোখ ফিরিয়ে রেখেছিল। এ ব্যাখ্যায় 'আম' বর্তমান মুহূর্ত নিয়ে দুটি অনুমানকে আলাদা করে না। দুই অংশই অতীতের কথা, পাশাপাশি বসানো। বক্তারা তখন হারানো লোকদের সম্ভাব্য জায়গা মাপছে না, নিজেদের পুরোনো দুই অভ্যাসের কথা স্বীকার করছে।"
+          },
+          {
+            "en": "Al-Baghawi gives a similar line from Ibn Kaysan: or were they better than us, and we did not know? Our eyes used to swerve from them in the world, and we did not count them as anything. Read this way, the swerving was not a failure of sight inside the Fire. It was a habit formed long before, of looking past certain people as if they were not there, and the laughter in the first half sits naturally beside it. The sources keep the reading in the world and the reading in the Fire side by side.",
+            "bn": "বাগাভী একই ধাঁচের কথা আনেন ইবন কায়সান থেকে: নাকি তারা আমাদের চেয়ে ভালো ছিল, আর আমরা জানতাম না? দুনিয়ায় আমাদের চোখ তাদের এড়িয়ে যেত, আমরা তাদের কিছুই গণ্য করতাম না। এভাবে পড়লে চোখ সরে যাওয়া মানে আগুনের ভেতরে দেখতে না পাওয়া নয়। এ অনেক আগের এক অভ্যাস, কিছু মানুষের দিকে এমনভাবে তাকানো, যেন তারা সেখানে নেই-ই। প্রথম অংশের ঠাট্টাও স্বাভাবিকভাবেই বসে আছে তার পাশে। দুনিয়ার ব্যাখ্যা আর আগুনের ব্যাখ্যা, দুটোই সূত্রগুলোতে পাশাপাশি রাখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Dye That Took Hold",
+          "bn": "অন্তরে বসে যাওয়া রং"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di frames their not seeing as a choice between two matters. Either we were mistaken in counting them among the wicked, and they were in fact among the good, our talk about them only mockery and ridicule. And this, he says, is what actually happened. He supports it with Allah's words to the people of the Fire in 23:109 and 23:110: a party of My servants used to say, our Lord, we have believed, so forgive us and have mercy on us, but you took them as a laughing-stock. The word there is sikhriyyan again.",
+            "bn": "সা'দী তাদের দেখতে না পাওয়াকে দুটি সম্ভাবনার মাঝে রাখেন। হয় তাদের খারাপদের দলে গোনায় আমরা ভুল করেছি, আসলে তারা ভালোদের দলে, আর তাদের নিয়ে আমাদের কথাবার্তা ছিল নিছক ঠাট্টা-বিদ্রূপ। তিনি বলেন, বাস্তবে এটাই ঘটেছে। প্রমাণ হিসেবে আনেন জাহান্নামিদের উদ্দেশে আল্লাহর বাণী, ২৩:১০৯ ও ২৩:১১০: আমার বান্দাদের একদল বলত, হে আমাদের রব, আমরা ঈমান এনেছি, আমাদের ক্ষমা করো, আমাদের প্রতি দয়া করো; কিন্তু তোমরা তাদের ঠাট্টার পাত্র বানিয়েছিলে। সেখানেও শব্দটি সেই সিখরিয়্যান।"
+          },
+          {
+            "en": "The second matter is that their eyes have missed them: the men are being punished alongside them, only unseen. His own phrase is tajawazathum absaruna, our eyes passed over them. As-Sa'di then offers two ways to account for their saying so. It may be what is truly in their hearts. The beliefs they held in the world, and how often they had consigned the people of faith to the Fire, took hold of their hearts and became a dye on them, a sibgha. They entered the Fire in that state, and said what they said.",
+            "bn": "দ্বিতীয় সম্ভাবনা: আমাদের চোখ তাদের এড়িয়ে গেছে, তারা আমাদের সঙ্গেই শাস্তি পাচ্ছে, শুধু চোখে পড়ছে না। তাঁর নিজের ভাষায়: তাজাওয়াযাতহুম আবসারুনা, আমাদের চোখ তাদের পেরিয়ে চলে গেছে। এমন কথা তারা কেন বলবে, তার দুটি ব্যাখ্যা দেন সা'দী। হতে পারে, এটাই তাদের মনের আসল বিশ্বাস। দুনিয়ায় যে আকীদা তারা পোষণ করত, আর ঈমানদারদের তারা যতবার জাহান্নামি বলে রায় দিয়েছে, সেসব তাদের অন্তরে গেঁথে গিয়ে রঙের মতো বসে গিয়েছিল। আরবিতে শব্দটি সিবগা। সেই অবস্থাতেই তারা আগুনে ঢুকেছে, আর যা বলার তা-ই বলেছে।"
+          },
+          {
+            "en": "Or, he says, their words are tamwih, a false gloss: as they dressed things up in the world, they dress them up even in the Fire. That, in his reading, is why the people of al-A'raf say to the people of the Fire in 7:49: are these the ones you swore Allah would not reach with mercy? Ibn Kathir treats the same guess as a comfort they cannot have: yusallun anfusahum bil-muhal, they console themselves with the impossible. Then they learn the men are in the high ranks, and he points to 7:44 to 7:49.",
+            "bn": "অথবা, তিনি বলেন, এ কথা তামবীহ, অর্থাৎ মিথ্যাকে সাজিয়ে সত্যের মতো দেখানো। দুনিয়ায় যেমন তারা সাজিয়ে কথা বলত, আগুনে গিয়েও তেমনি বলছে। তাঁর মতে এ কারণেই ৭:৪৯ আয়াতে আ'রাফবাসীরা জাহান্নামিদের বলে: এরাই কি তারা, যাদের সম্পর্কে তোমরা কসম খেয়ে বলতে, আল্লাহ এদের কাছে রহমত পৌঁছাবেন না? ইবন কাসীর একই অনুমানকে দেখেন এমন সান্ত্বনা হিসেবে, যা পাওয়ার নয়: ইউসাল্লূনা আনফুসাহুম বিল-মুহাল, অসম্ভব দিয়ে তারা নিজেদের প্রবোধ দেয়। তারপর তারা জানতে পারে, ওই লোকেরা উঁচু মর্যাদায় আছে। এখানে তিনি ৭:৪৪ থেকে ৭:৪৯ আয়াতের দিকে ইঙ্গিত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Answer, Given Now",
+          "bn": "প্রথম উত্তরটা এখনই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what people already in the Fire say, as the verse itself names them, after judgment has been given. It sorts no one into the Fire, and gives no reader leave to look at a living person or community and guess who will be present or missing on that Day. The scene is told so that it can be heard in time, not so that anyone can be placed inside it. None of the commentaries fetched for this verse attaches a hadith to it, so none is cited here, and none of them gives an occasion of revelation for it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় তাদের কথা, যারা বিচার শেষে আগুনে পৌঁছে গেছে, যেভাবে আয়াত নিজেই তাদের পরিচয় দেয়। এটি কাউকে আগুনের দলে ভাগ করে দেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়ের দিকে তাকিয়ে সেদিন কে থাকবে আর কে থাকবে না, তা আন্দাজ করার অনুমতিও কোনো পাঠককে দেয় না। দৃশ্যটা শোনানো হয়েছে যাতে সময় থাকতে শোনা যায়, কাউকে তার ভেতরে বসিয়ে দেওয়ার জন্য নয়। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এখানে কোনো হাদীস উদ্ধৃত হলো না। শানে নুযূলও কেউ উল্লেখ করেননি।"
+          },
+          {
+            "en": "Read side by side, the commentators leave a quiet lesson. On as-Sa'di's account, the first guess, we were wrong about them, was the true one, yet the speakers set a second beside it. On al-Hasan's and Ibn Kaysan's, their eyes had been sliding past those men long before. Both point back to the world, where looking again can still change something. A reader can give the first answer while it helps: I was wrong about him; I laughed where I should have looked. Then 38:64 closes the scene, and 38:65 turns to the warner.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি পড়লে একটা নীরব শিক্ষা মেলে। সা'দীর হিসাবে প্রথম অনুমানটাই সত্য ছিল, তাদের ব্যাপারে আমরা ভুল করেছি। তবু বক্তারা তার পাশে আরেকটা অনুমান বসিয়ে দিয়েছে। হাসান আর ইবন কায়সানের মতে তাদের চোখ বহু আগে থেকেই ওই লোকদের এড়িয়ে যেত। দুটি কথাই দেখিয়ে দেয় দুনিয়ার দিকে, যেখানে নতুন করে তাকালে এখনো কিছু বদলায়। পাঠক প্রথম উত্তরটা দিতে পারেন এখনই, যখন তাতে কাজ হয়: তার ব্যাপারে আমি ভুল করেছিলাম, যেখানে তাকানো উচিত ছিল সেখানে হেসেছি। তারপর ৩৮:৬৪ দৃশ্যটা শেষ করে, আর ৩৮:৬৫ ফেরে সতর্ককারীর দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "38:65": {
     "sections": [
       {
