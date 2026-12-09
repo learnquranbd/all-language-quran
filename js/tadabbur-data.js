@@ -45857,6 +45857,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Warn those you love of what you fear for them and take the careful step, remembering that your knowledge is Allah's gift and only His decree prevails.",
     "lessonBn": "যাদের ভালোবাসেন, তাদের নিয়ে যে ভয় পান তা তাদের জানিয়ে দিন এবং সাবধানী পদক্ষেপ নিন। মনে রাখুন, আপনার জ্ঞান আল্লাহর দান, আর কেবল তাঁর ফয়সালাই কার্যকর হয়।"
+  },
+  "12:79": {
+    "reflectionEn": "The brothers stand before the 'Aziz of Egypt and offer a trade. The boy has an old father, they say, so keep one of us in his place; we can see you are a man who does good. It sounds generous, even noble. His answer opens with refuge in Allah: we will take only the one with whom we found our goods, and anything else would make us wrongdoers. Notice what his words name and what they leave unsaid. They report where the goods were found, nothing more. A kindness that lets an innocent person pay for another's deed is no kindness. When someone asks me to be generous, do I first ask who will carry the cost?",
+    "reflectionBn": "ভাইয়েরা মিসরের আযীযের সামনে দাঁড়িয়ে একটা বিনিময়ের প্রস্তাব দেয়। ছেলেটির বাবা বৃদ্ধ মানুষ, তাই তার বদলে আমাদের একজনকে রেখে দিন। আমরা তো দেখছি আপনি একজন সদাচারী মানুষ। কথাটা শুনতে উদার, এমনকি মহৎও লাগে। তাঁর জবাব শুরু হয় আল্লাহর আশ্রয় চেয়ে: যার কাছে আমাদের মাল পেয়েছি, তাকে ছাড়া আর কাউকে আমরা ধরব না, তা করলে আমরা জালিম হয়ে যাব। খেয়াল করুন, তাঁর কথায় কী আছে আর কী নেই। মাল কোথায় পাওয়া গেছে, শুধু সেটুকুই তিনি বলেন। যে দয়ার দাম চুকায় একজন নির্দোষ মানুষ, তা আসলে দয়াই নয়। কেউ যখন আমাকে উদার হতে বলে, আমি কি আগে খোঁজ নিই, এর বোঝাটা কার ঘাড়ে পড়বে?",
+    "pointsEn": [
+      "When someone asks me to be generous, do I first ask who will actually pay for that generosity?",
+      "Have I ever let a person who was not at fault carry a blame or a penalty because it was easier than facing the one responsible?",
+      "When I speak about someone under suspicion, do my words stay with what I know, or run ahead to what I assume?",
+      "Is there an agreement I made that a moving plea is now tempting me to break, and would breaking it wrong someone else?",
+      "When people praise me as good in order to get something from me, can I still hold to what is right?"
+    ],
+    "pointsBn": [
+      "কেউ যখন আমাকে উদার হতে বলে, আমি কি আগে ভেবে দেখি, এই উদারতার দাম আসলে কে দেবে?",
+      "দায়ী মানুষটির মুখোমুখি হওয়ার চেয়ে সহজ বলে কি কখনো নির্দোষ কাউকে দোষ বা শাস্তি বইতে দিয়েছি?",
+      "সন্দেহের মধ্যে থাকা কারও কথা বলতে গিয়ে আমি কি যা জানি সেখানেই থামি, নাকি যা ধরে নিই সেদিকে ছুটে যাই?",
+      "আমার দেওয়া কোনো কথা কি আছে, যা কারও আবেগী অনুরোধে এখন ভাঙতে মন চাইছে? আর তা ভাঙলে কি অন্য কারও উপর জুলুম হবে?",
+      "কিছু আদায় করতে লোকে যখন আমাকে ভালো মানুষ বলে প্রশংসা করে, তখনও কি আমি ন্যায়ের উপর অটল থাকতে পারি?"
+    ],
+    "lessonEn": "Never let an innocent person carry another's penalty, however moving the plea, and keep your words to what you actually know.",
+    "lessonBn": "আবেদন যত হৃদয়ছোঁয়াই হোক, একজনের শাস্তি কখনো নির্দোষ আরেকজনের ঘাড়ে চাপাবেন না, আর আপনার কথা রাখুন শুধু ততটুকুতে, যা আপনি সত্যিই জানেন।"
   }
 };
 

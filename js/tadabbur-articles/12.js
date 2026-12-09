@@ -5731,6 +5731,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:79": {
+    "sections": [
+      {
+        "h": {
+          "en": "One of Us in His Place",
+          "bn": "তার বদলে আমাদের একজন"
+        },
+        "p": [
+          {
+            "en": "The cup has been drawn out of Binyamin's bag (12:76), and the brothers have said their bitter line about a brother of his who stole before (12:77). Then they plead in 12:78: he has a father, a very old man, so take one of us in his place, for we see you among the muhsinin, the doers of good. Verse 12:79 is the reply, thirteen Arabic words: qala ma'adha llahi an na'khudha illa man wajadna mata'ana 'indahu, inna idhan la-zalimun.",
+            "bn": "বিনইয়ামীনের বস্তা থেকে পানপাত্রটি বের হয়ে এসেছে (১২:৭৬)। ভাইয়েরাও বলে ফেলেছে তাদের সেই তিক্ত কথা, এর আগে তার এক ভাইও চুরি করেছিল (১২:৭৭)। এরপর ১২:৭৮ আয়াতে তারা অনুনয় করে: তার বাবা আছেন, খুবই বৃদ্ধ মানুষ, তাই তার জায়গায় আমাদের একজনকে রেখে দিন। আমরা তো আপনাকে মুহসিনীন, অর্থাৎ সদাচারীদের একজন দেখছি। ১২:৭৯ আয়াত তারই জবাব, আরবিতে তেরোটি শব্দ: কালা মাআযাল্লাহি আন না'খুযা ইল্লা মান ওয়াজাদনা মাতাআনা ইনদাহু, ইন্না ইযাল লাযালিমূন।"
+          },
+          {
+            "en": "In English: he said, Allah's refuge, that we should take anyone but the one with whom we found our goods; we would then be wrongdoers. Ibn Kathir, in the English abridgement that takes 12:78 and 12:79 together, describes the plea as the brothers asking for clemency and trying to raise compassion in his heart. He fills in the father as one who loves the boy very much and is comforted by his presence for the son he lost, and he glosses the muhsinin as the good doers, just and accepting fairness. The next verse opens with the brothers despairing of him (12:80).",
+            "bn": "অর্থ দাঁড়ায়: তিনি বললেন, আল্লাহর আশ্রয় চাই, যার কাছে আমাদের মাল পেয়েছি তাকে ছাড়া অন্য কাউকে ধরা থেকে। তা করলে আমরা জালিম হয়ে যাব। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত তাফসীর ১২:৭৮ আর ১২:৭৯ একসাথে আলোচনা করে। সেখানে তিনি অনুনয়টিকে দেখেন এভাবে: ভাইয়েরা ক্ষমা চাইছিল, তাঁর মনে মমতা জাগাতে চাইছিল। বাবার কথাও তিনি খুলে বলেন। বাবা এমন একজন, যিনি ছেলেটিকে খুব ভালোবাসেন, হারানো ছেলের শোকে তার উপস্থিতিই তাঁর সান্ত্বনা। মুহসিনীন শব্দের ব্যাখ্যায় তিনি লেখেন: ভালো কাজ করেন, ন্যায়পরায়ণ, ইনসাফ মেনে নেন এমন মানুষ। পরের আয়াত শুরু হয় ভাইদের হতাশা দিয়ে, তারা তাঁর কাছ থেকে আশা ছেড়ে দেয় (১২:৮০)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ma'adha Llah, Gloss by Gloss",
+          "bn": "মাআযাল্লাহর ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens plainly: Yusuf said to his brothers ma'adha llah, that is, a'udhu billah, I seek refuge in Allah. He then explains the grammar. The Arabs, he says, take a verbal noun, put it in the place of the verb and give it the accusative, as in hamdan lillah wa-shukran lahu, meaning I praise Allah and thank Him. He also lists the forms the Arabs use, among them ma'adhata llah, 'awdha llah and 'iyadha llah. Al-Qurtubi likewise calls ma'adh a verbal noun, and reads an na'khudha as min an na'khudha: refuge from taking.",
+            "bn": "তাবারী সোজা কথায় শুরু করেন: ইউসুফ (আঃ) ভাইদের বললেন মাআযাল্লাহ, অর্থাৎ আঊযু বিল্লাহ, আমি আল্লাহর আশ্রয় চাই। তারপর তিনি ব্যাকরণটা বুঝিয়ে দেন। আরবরা ক্রিয়ার জায়গায় ক্রিয়াবাচক বিশেষ্য বসিয়ে তাকে যবর দিয়ে পড়ে। যেমন হামদান লিল্লাহি ওয়া শুকরান লাহু, যার মানে আমি আল্লাহর প্রশংসা করি, তাঁর শোকর করি। আরবরা শব্দটি যে কয়েক রূপে বলে, তিনি তাও গুনিয়ে দেন, যেমন মাআযাতাল্লাহ, আওযাল্লাহ আর ইয়াযাল্লাহ। কুরতুবীও মাআয শব্দকে ক্রিয়াবাচক বিশেষ্য বলেন। আন না'খুযা অংশটি তিনি পড়েন মিন আন না'খুযা হিসেবে, মানে ধরে নেওয়া থেকে আশ্রয়।"
+          },
+          {
+            "en": "Al-Baghawi gives the same gloss, a'udhu billah. The Muyassar puts it in the plural: na'tasimu billahi wa-nastajiru bihi, we hold fast to Allah and seek His protection. At-Tabari then joins the refuge to its object in one phrase: astajiru billahi min an na'khudha bari'an bi-saqim, I seek Allah's protection from taking an innocent man for a guilty one. In these glosses the refuge is sought from the very thing the brothers had just proposed. The plea asked for a substitution, and the answer names the substitution as something to be protected from.",
+            "bn": "বাগাভীও একই ব্যাখ্যা দেন: আঊযু বিল্লাহ। মুয়াসসার কথাটা বলে বহুবচনে: না'তাসিমু বিল্লাহি ওয়া নাসতাজীরু বিহী, আমরা আল্লাহকে আঁকড়ে ধরি, তাঁর আশ্রয় চাই। তাবারী এরপর এক বাক্যেই আশ্রয় আর তার বিষয়কে জুড়ে দেন: আসতাজীরু বিল্লাহি মিন আন না'খুযা বারীআন বিসাকীম। অর্থাৎ একজন দোষীর বদলে একজন নির্দোষকে ধরা থেকে আমি আল্লাহর আশ্রয় চাই। এসব ব্যাখ্যায় আশ্রয় চাওয়া হচ্ছে ঠিক সেই কাজ থেকে, যার প্রস্তাব ভাইয়েরা একটু আগেই দিয়েছিল। অনুনয়ে চাওয়া হয়েছিল বদল। জবাবে সেই বদলকেই এমন কাজ বলা হলো, যা থেকে বাঁচতে আল্লাহর আশ্রয় চাইতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found With, Not Stolen By",
+          "bn": "চোর নয়, যার কাছে পাওয়া গেছে"
+        },
+        "p": [
+          {
+            "en": "The reply does not say illa man saraqa, except the one who stole. It says illa man wajadna mata'ana 'indahu, except the one with whom we found our goods. Two commentators stop on this. Al-Baghawi writes: he did not say except the one who stole, taharruzan min al-kadhib, guarding against a lie. As-Sa'di makes the same observation and widens it: wa-lam yaqul man saraqa, kullu hadha taharruzun min al-kadhib, he did not say who stole; all of this is care to avoid falsehood. Both, then, read the choice of words as deliberate precision about what was actually known.",
+            "bn": "জবাবে বলা হয়নি ইল্লা মান সারাকা, অর্থাৎ যে চুরি করেছে সে ছাড়া। বলা হয়েছে ইল্লা মান ওয়াজাদনা মাতাআনা ইনদাহু, যার কাছে আমাদের মাল পেয়েছি সে ছাড়া। দুজন মুফাসসির এখানে থেমেছেন। বাগাভী লেখেন: তিনি 'যে চুরি করেছে' বলেননি, তাহাররুযান মিনাল কাযিব, মিথ্যা থেকে বাঁচতে। সা'দীও একই কথা বলেন, তবে আরেকটু বিস্তৃত করে: ওয়া লাম ইয়াকুল মান সারাকা, কুল্লু হাযা তাহাররুযুন মিনাল কাযিব। অর্থাৎ তিনি 'যে চুরি করেছে' বলেননি, এর সবটাই মিথ্যা এড়ানোর সতর্কতা। দুজনের পাঠেই শব্দ বাছাইটা ইচ্ছাকৃত, যা সত্যিই জানা ছিল তার মধ্যে কথাকে বেঁধে রাখা।"
+          },
+          {
+            "en": "That reading belongs to al-Baghawi and as-Sa'di, and this article goes no further than they do about what Binyamin knew or did; the placing of the cup and the search belong to 12:70 and 12:76. For mata'ana, our goods, the Muyassar writes al-mikyal, the measuring vessel, the same object the earlier verses call the king's measure (12:72). On this reading, every clause of the reply holds as spoken: the measure was found in that bag, and taking anyone else in exchange would have been a wrong. The next section looks at how they name that wrong.",
+            "bn": "এ পাঠ বাগাভী আর সা'দীর। বিনইয়ামীন কী জানতেন বা কী করেছিলেন, সে বিষয়ে এ লেখা তাঁদের চেয়ে এক পা-ও বেশি এগোবে না। পাত্র রাখা আর তল্লাশির আলোচনা ১২:৭০ ও ১২:৭৬ আয়াতের জায়গা। মাতাআনা, অর্থাৎ আমাদের মাল, শব্দের ব্যাখ্যায় মুয়াসসার লেখে আল-মিকইয়াল, মাপার পাত্র। আগের আয়াতে এটিকেই বলা হয়েছে রাজার মাপার পাত্র (১২:৭২)। এ পাঠে জবাবের প্রতিটি অংশ যেমন বলা হয়েছে তেমনই সত্য। পাত্রটি সেই বস্তাতেই পাওয়া গিয়েছিল, আর বদলে অন্য কাউকে ধরলে তা হতো জুলুম। সেই জুলুমকে তাঁরা কীভাবে চিহ্নিত করেন, পরের অংশে তা দেখা যাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Wrong He Refused",
+          "bn": "যে জুলুম তিনি ফিরিয়ে দিলেন"
+        },
+        "p": [
+          {
+            "en": "Inna idhan la-zalimun: we would then be wrongdoers. What exactly would the wrong be? Ibn Kathir, in the Arabic, answers in four words: in akhadhna bari'an bi-saqim, if we took an innocent man for a guilty one. At-Tabari uses the same phrase, bari'an bi-saqim, when he glosses the refuge. Al-Baghawi has bari'an bi-mujrim, an innocent man for a criminal. Al-Qurtubi has al-bari' bil-mujrim and adds a second element: wa-nukhalifa ma ta'aqadna 'alayhi, and go against what we had agreed upon. So for him the wrong has two sides, a person and a pact.",
+            "bn": "ইন্না ইযাল লাযালিমূন: তা করলে আমরা জালিম হয়ে যাব। জুলুমটা ঠিক কী হতো? আরবি তাফসীরে ইবন কাসীর চারটি শব্দে জবাব দেন: ইন আখাযনা বারীআন বিসাকীম, যদি আমরা দোষীর বদলে নির্দোষকে ধরি। আশ্রয় চাওয়ার ব্যাখ্যায় তাবারীও হুবহু এই কথাই ব্যবহার করেন, বারীআন বিসাকীম। বাগাভী বলেন বারীআন বিমুজরিম, অপরাধীর বদলে নির্দোষ। কুরতুবী বলেন আল-বারীউ বিল-মুজরিম, আর সঙ্গে জোড়েন দ্বিতীয় একটি দিক: ওয়া নুখালিফা মা তাআকাদনা আলাইহি, আর আমরা যে বিষয়ে চুক্তি করেছি তার বিরুদ্ধে যাওয়া। তাঁর কাছে তাই জুলুমের দুটি দিক। একটি মানুষের উপর, অন্যটি প্রতিশ্রুতির উপর।"
+          },
+          {
+            "en": "As-Sa'di names the wrong from the side of justice itself: inna idhan la-zalimun, he explains, haythu wada'na al-'uquba fi ghayri mawdi'iha, since we would have put the punishment somewhere other than its place. At-Tabari also relays a report from Ibn Ishaq (no. 19615 in his numbering) that names it from the side of authority. If we took anyone other than the one with whom we found our goods, Ibn Ishaq says, we would be doing what is not ours to do, naf'alu ma laysa lana fi'luhu, and acting unjustly towards people, wa-najuru 'ala n-nas.",
+            "bn": "সা'দী জুলুমকে দেখেন ন্যায়বিচারের দিক থেকে। ইন্না ইযাল লাযালিমূন অংশের ব্যাখ্যায় তিনি বলেন: হাইসু ওয়াদা'নাল উকূবাতা ফী গাইরি মাওযিইহা, কারণ তখন আমরা শাস্তিকে তার জায়গার বাইরে বসিয়ে দেব। তাবারী ইবন ইসহাক থেকে একটি বর্ণনাও আনেন (তাঁর গণনায় ১৯৬১৫ নম্বর), যা জুলুমকে দেখে ক্ষমতার দিক থেকে। ইবন ইসহাক বলেন, যার কাছে আমাদের মাল পেয়েছি তাকে বাদ দিয়ে অন্য কাউকে ধরলে আমরা এমন কাজ করব যা আমাদের করার এখতিয়ার নেই, নাফআলু মা লাইসা লানা ফি'লুহু। আর আমরা মানুষের উপর অবিচার করব, ওয়া নাজূরু আলান নাস।"
+          },
+          {
+            "en": "These glosses do not compete with one another, and none of the commentators disputes another here. They describe one act from several sides: an innocent man made to answer for a deed found with someone else, a term already agreed broken, a penalty set down in the wrong place, an office stepping beyond what was its to do. Taken together they make the verse's last word, zalimun, very concrete. The wrong it refuses is not a general unkindness. It is a transfer of liability from the one found with the goods to someone who was not.",
+            "bn": "এ ব্যাখ্যাগুলো একটি অন্যটির প্রতিদ্বন্দ্বী নয়, এখানে কোনো মুফাসসির অন্যজনের সাথে দ্বিমতও করেননি। একটি কাজকেই তাঁরা দেখছেন কয়েক দিক থেকে। অন্যের কাছে পাওয়া জিনিসের দায়ে একজন নির্দোষকে জবাবদিহি করানো। আগে থেকে ঠিক করা শর্ত ভেঙে ফেলা। শাস্তিকে ভুল জায়গায় বসানো। আর পদের এখতিয়ারের বাইরে পা রাখা। সব মিলিয়ে আয়াতের শেষ শব্দ যালিমূন খুব স্পষ্ট চেহারা পায়। যে জুলুম তিনি ফিরিয়ে দিচ্ছেন, তা সাধারণ কোনো রূঢ়তা নয়। তা হলো দায়কে যার কাছে মাল পাওয়া গেছে তার কাছ থেকে সরিয়ে এমন একজনের ঘাড়ে চাপানো, যার কাছে পাওয়া যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Ruling Bound Him?",
+          "bn": "রায়টা কার ছিল?"
+        },
+        "p": [
+          {
+            "en": "Several commentators tie the refusal to the brothers' own words. Ibn Kathir's Arabic opens his gloss with ay kama qultum wa'taraftum: that is, as you yourselves said and acknowledged. The Muyassar inserts kama hakamtum antum, as you yourselves ruled. The English abridgement of Ibn Kathir has according to the judgement that you gave for his punishment. The ruling they mean is what the brothers themselves laid down in 12:75, when asked what the penalty should be: he in whose bag it is found will himself be its recompense. On this reading the 'Aziz is holding the brothers to the term they named.",
+            "bn": "কয়েকজন মুফাসসির এই অস্বীকৃতিকে ভাইদের নিজেদের কথার সাথে জুড়ে দেন। আরবি তাফসীরে ইবন কাসীর ব্যাখ্যা শুরু করেন আই কামা কুলতুম ওয়া'তারাফতুম দিয়ে, মানে যেমন তোমরা নিজেরাই বলেছ আর মেনে নিয়েছ। মুয়াসসার মাঝখানে বসিয়ে দেয় কামা হাকামতুম আনতুম, যেমন তোমরা নিজেরাই রায় দিয়েছ। ইবন কাসীরের ইংরেজি সংক্ষেপে আছে: তার শাস্তির জন্য তোমরা যে রায় দিয়েছিলে, সেই অনুযায়ী। এখানে ১২:৭৫ আয়াতের রায়ের কথাই বলা হচ্ছে। শাস্তি কী হবে জানতে চাইলে ভাইয়েরা বলেছিল, যার বস্তায় ওটা পাওয়া যাবে, সে নিজেই হবে তার প্রতিদান। এ পাঠে আযীয ভাইদেরকে তাদেরই বলা শর্তে বেঁধে রাখছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an frames the answer in two ways within one paragraph. He gave his reply, it says, according to the regulations followed in his country, telling them they were not authorized to detain anyone they wished. It then adds that if they arrested someone other than the person found with the property, then according to the brothers' own fatwa and ruling they would stand accused of injustice, since the brothers themselves had named the penalty. Whether the rule binding him here was the law of the land, the brothers' own ruling, or both at once, the sources fetched for this verse do not settle.",
+            "bn": "মাআরিফুল কুরআন একই অনুচ্ছেদে জবাবটিকে দুইভাবে দেখে। এক দিকে বলে, তিনি জবাব দিয়েছিলেন তাঁর দেশে প্রচলিত নিয়ম অনুযায়ী, তাদের জানিয়ে দিয়েছিলেন যে যাকে ইচ্ছা তাকে আটকে রাখার অধিকার তাঁদের নেই। অন্য দিকে যোগ করে, যার কাছে মাল পাওয়া গেছে তাকে বাদ দিয়ে অন্য কাউকে ধরলে ভাইদেরই ফতোয়া ও রায় অনুযায়ী তাঁদের উপর জুলুমের অভিযোগ আসত, কারণ শাস্তি তো ভাইয়েরা নিজেরাই ঠিক করেছিল। এখানে তাঁকে কোন বিধান বেঁধে রেখেছিল, দেশের আইন, ভাইদের নিজেদের রায়, নাকি দুটোই, এ আয়াতের জন্য সংগ্রহ করা সূত্রগুলো তার মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Reports Add Here",
+          "bn": "এ আয়াতে বর্ণনাগুলো যা যোগ করে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays one further report at this verse, from as-Suddi (no. 19616), which quotes 12:78 and 12:79 together and then describes a greeting and a message that Yusuf (AS) sent through his brothers to their father. It is as-Suddi's own account of the scene, not a saying of the Prophet ﷺ, and no other commentary fetched for this verse carries it. It is mentioned here so that the reader knows it exists, and nothing in this article is built on it. None of the commentaries fetched for 12:79 attaches a hadith to the verse.",
+            "bn": "এ আয়াতে তাবারী সুদ্দী থেকে আরও একটি বর্ণনা আনেন (১৯৬১৬ নম্বর)। তাতে ১২:৭৮ ও ১২:৭৯ একসাথে উদ্ধৃত করে বলা হয়েছে, ইউসুফ (আঃ) ভাইদের হাতে তাদের বাবার কাছে সালাম ও একটি বার্তা পাঠিয়েছিলেন। এটি দৃশ্যটি নিয়ে সুদ্দীর নিজের বিবরণ, নবী ﷺ-এর কোনো বাণী নয়। এ আয়াতের জন্য সংগ্রহ করা অন্য কোনো তাফসীরে এটি নেই। পাঠক যেন জানেন এমন একটি বর্ণনা আছে, সেজন্যই এর উল্লেখ। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। ১২:৭৯ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এ আয়াতের সাথে কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "A general narration, not attached to this verse by any commentator, shows the weight of the word the verse ends on. In Sahih al-Bukhari 2447 (Dar-us-Salam numbering), quoted whole: Narrated Ibn `Umar: The Prophet (ﷺ) said, \"Oppression will be a darkness on the Day of Resurrection.\" The Arabic word rendered oppression there is az-zulm, from the same root as la-zalimun in 12:79. Al-Bukhari placed the report in his Sahih. It is cited here only for that shared word, and the verse's meaning does not depend on it.",
+            "bn": "একটি সাধারণ হাদীস, যা কোনো মুফাসসির এ আয়াতের সাথে যুক্ত করেননি, আয়াতের শেষ শব্দটির ভার বুঝিয়ে দেয়। সহীহ বুখারীর ২৪৪৭ নম্বর হাদীসে (দারুস সালাম গণনা) ইবন উমর (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"জুলুম কিয়ামতের দিন অন্ধকার হয়ে দেখা দেবে।\" (আমাদের অনুবাদ) সেখানে আরবি শব্দটি আয-যুলম, ১২:৭৯ আয়াতের লাযালিমূন শব্দের একই ধাতু থেকে। বুখারী বর্ণনাটি তাঁর সহীহ গ্রন্থে এনেছেন। এখানে শুধু এই অভিন্ন শব্দের কারণেই এর উল্লেখ। আয়াতের অর্থ এর উপর নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brothers, Not a Template",
+          "bn": "কয়েকজন ভাই, কোনো ছাঁচ নয়"
+        },
+        "p": [
+          {
+            "en": "The brothers in this scene are men whose earlier wrong against Yusuf (AS) the surah has already told, and whose later admission it will tell (12:97). Here, though, their plea is a plea for clemency, and Ibn Kathir describes it as such. The verse describes particular brothers before one ruler in one account, and it licenses nothing against any living person, family or community. It gives no one a pattern for suspecting brothers, or a people, of what these brothers once did, and no reason to read their plea as anything worse than the commentators read it.",
+            "bn": "এ দৃশ্যের ভাইয়েরা এমন মানুষ, ইউসুফ (আঃ)-এর বিরুদ্ধে যাদের আগের অন্যায়ের কথা সূরাটি আগেই বলেছে, আর পরে তাদের স্বীকারোক্তির কথাও বলবে (১২:৯৭)। তবে এখানে তাদের অনুনয় ক্ষমা চাওয়ারই অনুনয়, ইবন কাসীরও তা সেভাবেই দেখেন। আয়াতটি একটি কাহিনিতে একজন শাসকের সামনে নির্দিষ্ট কয়েকজন ভাইয়ের কথা বলে। জীবিত কোনো মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এই ভাইয়েরা একসময় যা করেছিল, সে কারণে অন্য ভাইদের বা কোনো জাতিকে সন্দেহ করার নমুনাও এখানে নেই। মুফাসসিররা তাদের অনুনয়কে যেভাবে দেখেছেন, তার চেয়ে খারাপ অর্থ করারও কোনো কারণ নেই।"
+          },
+          {
+            "en": "The same care applies to Yusuf (AS). The commentators who discuss the wording, al-Baghawi and as-Sa'di, read it as chosen to guard against a false statement, and this article follows them. His refusal is sworn by refuge in Allah and kept to what was found. What it cost him to say it, with his own brother standing there and his father far away, the verse does not tell, and nothing here guesses at it. The account moves on to the brothers' private council in 12:80, where the eldest recalls the oath they gave their father.",
+            "bn": "ইউসুফ (আঃ)-এর বেলায়ও একই সতর্কতা দরকার। যে মুফাসসিররা শব্দচয়ন নিয়ে কথা বলেছেন, বাগাভী আর সা'দী, তাঁরা একে মিথ্যা কথা থেকে বাঁচার জন্য বাছাই করা শব্দ হিসেবে পড়েছেন। এ লেখা তাঁদেরই অনুসরণ করে। তাঁর অস্বীকৃতি আল্লাহর আশ্রয় চেয়ে বলা, আর যা পাওয়া গেছে তার মধ্যেই সীমিত। নিজের ভাই সামনে দাঁড়িয়ে, বাবা বহু দূরে, এ অবস্থায় কথাটা বলতে তাঁর কেমন লেগেছিল, আয়াত তা বলে না। এখানেও সে বিষয়ে কোনো অনুমান করা হচ্ছে না। কাহিনি এরপর চলে যায় ১২:৮০ আয়াতে ভাইদের গোপন পরামর্শে, যেখানে বড় ভাই মনে করিয়ে দেয় বাবাকে দেওয়া তাদের অঙ্গীকারের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness Paid For by Another",
+          "bn": "অন্যের ঘাড়ে চাপানো দয়া"
+        },
+        "p": [
+          {
+            "en": "The plea in 12:78 rests on compassion and on praise: an old father, and a ruler seen as a doer of good. The reply shows that being a doer of good does not mean granting every request made in its name. Taking a willing substitute would have looked merciful to the father and generous to the brothers, and on every gloss above it would still have been zulm. Elsewhere the Qur'an states the general rule in its own words: no bearer of burdens will bear the burden of another (6:164). A kindness whose cost lands on someone not at fault is a wrong with a kind face.",
+            "bn": "১২:৭৮ আয়াতের অনুনয় দাঁড়িয়ে আছে মমতা আর প্রশংসার উপর। এক বৃদ্ধ বাবা, আর এমন এক শাসক যাঁকে সদাচারী বলে দেখা হচ্ছে। জবাব দেখিয়ে দেয়, সদাচারী হওয়া মানে সদাচারের নামে করা প্রতিটি আবদার মেনে নেওয়া নয়। স্বেচ্ছায় এগিয়ে আসা কাউকে বদলি হিসেবে রাখলে বাবার চোখে তা দয়া মনে হতো, ভাইদের চোখে উদারতা। তবু উপরের প্রতিটি ব্যাখ্যায় তা জুলুমই থাকত। কুরআন অন্যত্র সাধারণ নিয়মটি নিজের ভাষায় বলে দিয়েছে: কোনো ভারবহনকারী অন্যের ভার বহন করবে না (৬:১৬৪)। যে দয়ার দাম চুকাতে হয় নির্দোষ কাউকে, তা আসলে দয়ার মুখোশ পরা জুলুম।"
+          },
+          {
+            "en": "The pattern is familiar in ordinary life. Something goes wrong in a family, a classroom or an office, and the easiest course is to let whoever is nearest, or most willing, or least able to object, absorb the blame. The verse gives a plain measure: the one with whom it was found, and no one else. The wording that al-Baghawi and as-Sa'di pointed to gives a second measure, for speech: say what you found, and do not say more than you know. Both are hard to keep when a moving plea is in front of you. That is when they matter most.",
+            "bn": "রোজকার জীবনে এ ছবি খুবই চেনা। পরিবারে, ক্লাসে বা অফিসে কিছু একটা গোলমাল হয়। তখন সবচেয়ে সহজ পথ হলো, যে কাছে আছে, যে রাজি, কিংবা যে আপত্তি তুলতে পারবে না, দোষটা তার ঘাড়েই চাপিয়ে দেওয়া। আয়াত একটা সোজা মাপকাঠি দেয়: যার কাছে পাওয়া গেছে, শুধু সে, আর কেউ নয়। বাগাভী আর সা'দী যে শব্দচয়নের দিকে ইঙ্গিত করেছেন, তা কথার জন্য দ্বিতীয় মাপকাঠি দেয়: যা পেয়েছেন তা-ই বলুন, যা জানেন তার বেশি বলবেন না। হৃদয়ছোঁয়া কোনো অনুনয় সামনে থাকলে দুটোই মেনে চলা কঠিন। আর ঠিক তখনই এগুলোর প্রয়োজন সবচেয়ে বেশি।"
+          }
+        ]
+      }
+    ]
+  },
   "12:81": {
     "sections": [
       {
