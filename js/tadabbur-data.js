@@ -45697,6 +45697,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Promise only what you mean to keep, and do not lean on numbers or strength to silence someone's honest fear; your own words may one day be your measure.",
     "lessonBn": "যা রাখার নিয়ত আছে শুধু সেটুকুই কথা দিন। কারও সৎ ভয়কে দলের সংখ্যা বা শক্তির জোরে চাপা দেবেন না, কারণ একদিন আপনার নিজের কথাতেই আপনাকে মাপা হতে পারে।"
+  },
+  "12:28": {
+    "reflectionEn": "A shirt is torn, and the whole house seems to wait on one question: which side is the tear on? It is on the back. The man who looks says: this is of your guile, and your guile is great. The Qur'an reports what he said; it does not make it a ruling about women. What the verse shows first is a verdict reached by looking. She had spoken first and loudly, and a quiet piece of cloth outweighed her. It also shows how a verdict can grow wider than the case, as one person's scheme becomes, in his mouth, the scheme of every woman. Do I wait for evidence before I decide? And when I name a wrong, do I keep it on the person who did it?",
+    "reflectionBn": "একটা জামা ছেঁড়া। গোটা ঘর যেন একটা প্রশ্নের উত্তরের অপেক্ষায়: ছেঁড়াটা কোন দিকে? পেছন দিকে। যে লোকটি দেখল, সে বলল: এ তোমাদের ছলনা, তোমাদের ছলনা বড় সাংঘাতিক। কুরআন তার কথাটা জানিয়েছে, কিন্তু নারীদের নিয়ে নিজের রায় বানায়নি। আয়াতটি প্রথমে দেখায়, চোখে দেখে রায়ে পৌঁছানো কাকে বলে। মহিলা আগে মুখ খুলেছিল, জোর গলায় বলেছিল। তবু একখণ্ড নীরব কাপড় তার সব কথাকে ছাপিয়ে গেল। আয়াতটি এটাও দেখায়, রায় কীভাবে মামলার চেয়ে বড় হয়ে যায়। একজনের চক্রান্ত লোকটির মুখে হয়ে গেল সব নারীর চক্রান্ত। প্রমাণ আসার আগে কি আমি রায় দিয়ে বসি? আর কারও অন্যায় ধরিয়ে দেওয়ার সময় কি সেটা তার নিজের ঘাড়েই রাখি?",
+    "pointsEn": [
+      "When two accounts of the same event reach me, do I settle on the one I heard first, or wait for something that can be checked?",
+      "Whose word have I set aside because of the group they belong to, rather than because of anything they actually did?",
+      "When someone's fault becomes clear, do I name that fault, or widen it into a charge against everyone like them?",
+      "Have I ever let my own wrong land on someone weaker than me, and have I gone back to clear their name?",
+      "In a dispute near me, what small and plain fact am I ignoring because the louder story is easier to believe?"
+    ],
+    "pointsBn": [
+      "একই ঘটনার দুই রকম বিবরণ কানে এলে আমি কি আগে শোনা কথাটাই মেনে নিই, নাকি যাচাই করা যায় এমন কিছুর জন্য অপেক্ষা করি?",
+      "কার কথা আমি উড়িয়ে দিয়েছি শুধু সে কোন দলের মানুষ সেই কারণে, তার নিজের কোনো কাজের কারণে নয়?",
+      "কারও দোষ স্পষ্ট হয়ে গেলে আমি কি সেই দোষটুকুই বলি, নাকি তার মতো সবার বিরুদ্ধে অভিযোগ বানিয়ে ফেলি?",
+      "আমার নিজের অন্যায় কি কখনো আমার চেয়ে দুর্বল কারও ঘাড়ে গিয়ে পড়েছে? তার সুনাম ফিরিয়ে দিতে আমি কি আবার গিয়েছি?",
+      "আমার আশপাশের কোনো বিবাদে কোন ছোট আর সাদামাটা তথ্যটা আমি এড়িয়ে যাচ্ছি, শুধু এই কারণে যে জোরালো গল্পটা বিশ্বাস করা সহজ?"
+    ],
+    "lessonEn": "Let evidence, not the first or loudest account, decide what you believe, and keep a person's wrong on that person instead of spreading it over everyone like them.",
+    "lessonBn": "প্রথম বা সবচেয়ে জোরালো বিবরণ নয়, প্রমাণ দেখে বিশ্বাস স্থির করুন। আর কারও অন্যায় তার ঘাড়েই রাখুন, তার মতো সবার উপর ছড়িয়ে দেবেন না।"
   }
 };
 

@@ -1659,6 +1659,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Test Comes to Its Answer",
+          "bn": "পরীক্ষার ফল মিলল"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma ra'a qamisahu qudda min duburin: so when he saw his shirt torn from behind. Thirteen Arabic words close the scene at the door. In 12:25 the woman of the house spoke first, before anyone asked, and proposed a punishment for Yusuf (AS). In 12:26 he answered that it was she who had sought to seduce him, and a witness from her own family set out a test: if the shirt was torn at the front, she had told the truth. 12:27 gave the other half: torn at the back, she had lied and he was truthful.",
+            "bn": "ফালাম্মা রাআ কামীসাহু কুদ্দা মিন দুবুর: যখন সে দেখল, তার জামা পেছন থেকে ছেঁড়া। ১৩টি আরবি শব্দে দরজার সামনের দৃশ্যটা শেষ হয়। ১২:২৫ আয়াতে ঘরের কর্ত্রী কেউ কিছু জিজ্ঞেস করার আগেই মুখ খুলেছিল, আর ইউসুফ (আঃ)-এর জন্য একটা শাস্তিও প্রস্তাব করেছিল। ১২:২৬ আয়াতে ইউসুফ (আঃ) জবাব দেন, সে-ই তাঁকে ফুসলাতে চেয়েছিল। তখন মহিলার নিজের পরিবারেরই এক সাক্ষী একটা পরীক্ষার কথা বলল: জামা সামনে ছেঁড়া হলে মহিলা সত্য বলেছে। ১২:২৭ আয়াত দিল বাকি অর্ধেক: পেছনে ছেঁড়া হলে মহিলা মিথ্যা বলেছে, আর তিনি সত্যবাদী।"
+          },
+          {
+            "en": "This verse is the answer the test was waiting for. The shirt is looked at, the tear is at the back, and someone speaks. Who the witness was, and whether the speaker here is the husband or that witness, are questions the commentators answer differently; the first belongs to 12:26, and the second is taken up below. None of the eight commentaries consulted for this article gives an occasion of revelation for the verse. Its setting is the story itself, and its verdict arrives through a torn piece of cloth rather than through anyone's word.",
+            "bn": "পরীক্ষাটা যে উত্তরের অপেক্ষায় ছিল, এ আয়াত সেই উত্তর। জামাটা দেখা হলো, ছেঁড়াটা পেছনে, আর তখন একজন কথা বলল। সাক্ষী কে ছিল, আর এখানে কথাটা স্বামীর না সেই সাক্ষীর, এ দুই প্রশ্নে তাফসীরকারদের উত্তর আলাদা। প্রথম প্রশ্নটা ১২:২৬ আয়াতের, দ্বিতীয়টা নিয়ে কথা হবে একটু পরে। এ লেখার জন্য যে আটটি তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতটির কোনো শানে নুযূল দেয় না। এর প্রেক্ষাপট কাহিনিটাই। আর এর রায় আসে কারও মুখের কথায় নয়, একখণ্ড ছেঁড়া কাপড়ের মধ্য দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeing That Became Certainty",
+          "bn": "দেখা থেকে নিশ্চিত জানা"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries consulted read ra'a, he saw, as more than a glance. Ibn Kathir: when her husband became certain, tahaqqaqa, of Yusuf's truthfulness and of her lying in what she had thrown at him. As-Sa'di: by it he knew Yusuf's truthfulness and his innocence, and that it was she who lied. Al-Baghawi: he knew his wife's betrayal and Yusuf's innocence. The Muyassar: he knew that Yusuf was innocent. At-Tabari: he knew that it came from her kayd. In each of them the verb of sight opens out into a verb of knowing.",
+            "bn": "যে তাফসীরগুলো দেখা হয়েছে, তার বেশিরভাগের কাছেই রাআ, সে দেখল, শুধু এক পলক তাকানো নয়। ইবন কাসীর বলেন, তার স্বামী নিশ্চিত হলো, তাহাক্কাকা: ইউসুফ সত্য বলছেন, আর মহিলা তাঁর উপর যে দোষ চাপিয়েছে তাতে সে মিথ্যাবাদী। সা'দী বলেন, এর মাধ্যমে সে জানল ইউসুফ সত্যবাদী ও নির্দোষ, আর মিথ্যা বলছে মহিলাই। বাগাভী বলেন, সে জানল তার স্ত্রীর খিয়ানত আর ইউসুফের নির্দোষিতা। মুয়াসসার বলে, সে জানল ইউসুফ নির্দোষ। তাবারী বলেন, সে জানল এটা তার কাইদ থেকেই এসেছে। প্রত্যেকের ব্যাখ্যায় দেখার ক্রিয়াটি খুলে গিয়ে হয়ে যায় জানার ক্রিয়া।"
+          },
+          {
+            "en": "At-Tabari records a short report from Qatada, number 19135 in his tafsir, that puts the whole method in a line: the witness from her family said, the shirt judges between them, al-qamisu yaqdi baynahuma. A piece of cloth decides what two voices could not. Ma'arif al-Qur'an adds that the 'Aziz had already sensed something beyond the ordinary in the way the witness spoke, because it takes the witness to have been a child; Ibn Kathir reports that view beside the view that he was a grown man, a dispute that belongs to 12:26. On seeing the shirt itself, Ma'arif says, he became certain.",
+            "bn": "তাবারী কাতাদা থেকে একটা ছোট বর্ণনা এনেছেন, তাঁর তাফসীরে যার নম্বর ১৯১৩৫। এক লাইনে পুরো পদ্ধতিটা ধরা আছে সেখানে: মহিলার পরিবারের সাক্ষী বলেছিল, আল-কামীসু ইয়াকদী বাইনাহুমা, জামাই তাদের দুজনের মধ্যে ফয়সালা করবে। দুই মুখের কথা যা মেটাতে পারেনি, এক টুকরো কাপড় তা মিটিয়ে দিল। মাআরিফুল কুরআন আরেকটু যোগ করে: সাক্ষীর কথা বলার ধরন দেখেই আযীয আগে টের পেয়েছিল, এখানে অস্বাভাবিক কিছু ঘটছে। কারণ মাআরিফের মতে সাক্ষী ছিল একটি শিশু। ইবন কাসীর এই মতের পাশাপাশি সাক্ষী প্রাপ্তবয়স্ক পুরুষ ছিল, সেই মতও উল্লেখ করেন। এ বিতর্ক ১২:২৬ আয়াতের। মাআরিফ বলে, জামাটা নিজের চোখে দেখার পর সে নিশ্চিত হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Husband's Words, or Witness's?",
+          "bn": "কথাটা স্বামীর, না সাক্ষীর?"
+        },
+        "p": [
+          {
+            "en": "Qala, he said: the verb names no subject, and the commentators divide over who it is. At-Tabari states it first as a report about the woman's husband: he is the one who said to her that this deed is from your kayd. Ibn Kathir, the Muyassar, as-Sa'di and Ma'arif al-Qur'an read it the same way, and the Muyassar adds that he said it to his wife. Then at-Tabari records, with qila, it was said, that the report is about the witness, and that the witness was the one who said it.",
+            "bn": "কালা, সে বলল: ক্রিয়াটির কর্তার নাম নেই, আর কে বলল তা নিয়ে তাফসীরকারেরা দুই ভাগ। তাবারী প্রথমে একে মহিলার স্বামীর কথা হিসেবে নেন: সে-ই মহিলাকে বলেছিল, এ কাজ তোমাদের কাইদ থেকে। ইবন কাসীর, মুয়াসসার, সা'দী আর মাআরিফুল কুরআনও একইভাবে পড়ে। মুয়াসসার যোগ করে, সে কথাটা বলেছিল তার স্ত্রীকে। এরপর তাবারী কীলা, বলা হয়েছে, শব্দে আরেকটি মত আনেন: বর্ণনাটা সাক্ষীকে নিয়ে, আর কথাটা বলেছিল সেই সাক্ষীই।"
+          },
+          {
+            "en": "Al-Baghawi keeps the same order. He reads the speaker as the husband, then records the other view with qila: this is from the words of the witness. After it he has the husband turn to Yusuf (AS) with the words of 12:29. Al-Qurtubi gives both readings under qila and chooses neither. In one, the 'Aziz said it to her in reply to her question in 12:25, about the recompense of one who intended evil for his wife; in the other, the witness said it to her. This article keeps both, and settles nothing between them.",
+            "bn": "বাগাভীও একই ক্রম রাখেন। তিনি বক্তাকে স্বামী ধরেন, তারপর কীলা দিয়ে অন্য মতটি আনেন: এটা সাক্ষীর কথা। এর পরেই তাঁর বর্ণনায় স্বামী ইউসুফ (আঃ)-এর দিকে ফিরে ১২:২৯ আয়াতের কথাগুলো বলে। কুরতুবী দুটো মতই কীলা দিয়ে আনেন, কোনোটিকে বেছে নেন না। এক মতে, ১২:২৫ আয়াতে মহিলা যে প্রশ্ন তুলেছিল, তোমার স্ত্রীর অনিষ্ট যে চায় তার শাস্তি কী, তারই জবাবে আযীয তাকে এ কথা বলে। অন্য মতে, কথাটা তাকে বলেছিল সাক্ষী। এ লেখা দুটো মতই রাখছে, কোনোটির পক্ষে রায় দিচ্ছে না।"
+          },
+          {
+            "en": "Two commentators give the husband a name: at-Tabari calls him Itfir and al-Baghawi Qitfir. The verse leaves him unnamed, as the article on 12:25 did, and so does this one. Whichever reading is taken, the sentence is a character's speech inside the story, and the Qur'an reports it as speech. Below, the speaker covers both readings; where a commentator writes of the husband, that is his reading, not this article's choice.",
+            "bn": "দুজন তাফসীরকার স্বামীর একটা নামও দেন: তাবারী বলেন ইতফীর, বাগাভী বলেন কিতফীর। আয়াত তার নাম বলেনি। ১২:২৫ আয়াতের লেখাতেও তাকে নামহীন রাখা হয়েছিল, এখানেও তাই। যে মতই নেওয়া হোক, বাক্যটি কাহিনির ভেতরের এক চরিত্রের কথা, আর কুরআন তা জানিয়েছে কথা হিসেবেই। সামনে 'বক্তা' বললে দুই মতই বোঝানো হবে। কোনো তাফসীরকার যেখানে স্বামীর কথা বলেন, সেখানে তাঁর মতটাই তুলে ধরা হচ্ছে। দুই মতের মধ্যে এ লেখা নিজে কোনো একটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guile, Smear and Lie",
+          "bn": "ছলনা, কলঙ্ক আর মিথ্যা"
+        },
+        "p": [
+          {
+            "en": "What, then, is the kayd the speaker names? Al-Qurtubi defines kayd as makr and hila, scheming and stratagem, and refers back to his earlier discussion of the word in Surah al-Anfal. At-Tabari glosses min kaydikunna as min sani'ikunna, from your doing, and adds: meaning, from the doing of women. Al-Baghawi likewise takes the pronoun to mean this sani', this piece of work. On these readings the kayd is the whole affair that the shirt has just exposed: the pursuit, the torn cloth and the story told at the door.",
+            "bn": "তাহলে বক্তা যে কাইদের কথা বলছে, সেটা কী? কুরতুবীর সংজ্ঞায় কাইদ মানে মাকর আর হীলা: চক্রান্ত আর কৌশল। শব্দটা নিয়ে সূরা আনফালে তিনি আগেই আলোচনা করেছেন, সেদিকে ইঙ্গিত করেন। তাবারী মিন কাইদিকুন্নার ব্যাখ্যা দেন মিন সানীইকুন্না, তোমাদের কাজ থেকে। তারপর যোগ করেন: মানে নারীদের কাজ থেকে। বাগাভীও সর্বনামটিকে ধরেন এই সানী' অর্থে, অর্থাৎ এই কারসাজি। এই ব্যাখ্যাগুলোতে কাইদ হলো গোটা ঘটনাটাই, যা জামাটা এইমাত্র ফাঁস করে দিল: পিছু ধাওয়া, ছেঁড়া কাপড়, আর দরজায় দাঁড়িয়ে বলা গল্প।"
+          },
+          {
+            "en": "Others narrow it to the accusation. Ibn Kathir: this slander, al-baht, and this smear, al-latkh, with which you have stained this young man's honour, is part of the whole of your kayd. The Muyassar: this lie with which you accused this youth is part of your makr, O women. As-Sa'di answers with a question: is there any kayd greater than this one, by which she cleared herself of what she had wanted and done, and threw it on Allah's prophet Yusuf (AS)? Ma'arif al-Qur'an paraphrases it as a guile by which you wish to pass your wrongdoing on to someone else.",
+            "bn": "অন্যরা কাইদকে সীমিত করেন অভিযোগটুকুর মধ্যে। ইবন কাসীর বলেন: এই অপবাদ, আল-বাহত, আর এই কলঙ্ক, আল-লাতখ, যা দিয়ে তুমি এই যুবকের সম্মানে দাগ লাগিয়েছ, তা তোমাদের কাইদের অংশ। মুয়াসসার বলে: যে মিথ্যা দিয়ে তুমি এই যুবককে অভিযুক্ত করেছ, তা তোমাদের মাকরের অংশ, হে নারীরা। সা'দী উত্তর দেন একটা প্রশ্ন দিয়ে: এর চেয়ে বড় কাইদ আর কী হতে পারে? যা সে চেয়েছিল আর করেছিল, তা থেকে নিজেকে সাফ করে সে সব চাপিয়ে দিল আল্লাহর নবী ইউসুফ (আঃ)-এর উপর। মাআরিফুল কুরআনের ভাষায়, এ এমন ছলনা যা দিয়ে তুমি নিজের অন্যায় অন্যের ঘাড়ে চাপাতে চাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plural Aimed at One",
+          "bn": "একজনকে বহুবচনে সম্বোধন"
+        },
+        "p": [
+          {
+            "en": "The pronoun is plural. Kaydikunna is your kayd with the feminine plural -kunna, though one woman stands before the speaker. The commentators spell the plural out: at-Tabari, the doing of women; the Muyassar, addressing them as O women; Ibn Kathir, part of the whole of your kayd. Then the second clause, inna kaydakunna 'azim, your kayd is great. Al-Qurtubi explains the word 'azim: he called it great because of how great their fitna is, and their contriving to get free of their predicament.",
+            "bn": "সর্বনামটি বহুবচন। কাইদিকুন্না মানে তোমাদের কাইদ, স্ত্রীলিঙ্গ বহুবচনের -কুন্না দিয়ে। অথচ বক্তার সামনে দাঁড়িয়ে একজনমাত্র নারী। তাফসীরকারেরা বহুবচনটা খুলে বলেন। তাবারী বলেন, নারীদের কাজ। মুয়াসসার সম্বোধন করে, হে নারীরা। ইবন কাসীর বলেন, তোমাদের কাইদেরই অংশ। এরপর আসে দ্বিতীয় বাক্য, ইন্না কাইদাকুন্না আযীম: তোমাদের কাইদ সাংঘাতিক। আযীম শব্দের ব্যাখ্যায় কুরতুবী বলেন, একে বড় বলা হয়েছে তাদের ফিতনা কত বড় সেই কারণে, আর বিপদ থেকে বেরিয়ে আসতে তারা যে ফন্দি আঁটে সেই কারণে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Mazhari, explains the greatness as being hard to see through and hard to get out of. Outwardly such guile gives an impression of softness and even weakness, so a non-discerning onlooker is likely to believe it; yet, given a lack of wisdom and honesty, it can be a web of deception. Then Ma'arif sets its own limit in plain words: it is obvious that not all women are meant here, but only those of them who are involved in practising guiles and excuses.",
+            "bn": "মাআরিফুল কুরআন মাযহারীর বরাতে এই বড়ত্বের ব্যাখ্যা দেয়: এমন ছলনা ধরা কঠিন, আর এর জাল থেকে বেরোনোও সহজ নয়। বাইরে থেকে তা কোমল, এমনকি দুর্বল বলে মনে হয়, তাই যে খুঁটিয়ে দেখে না সে সহজেই বিশ্বাস করে বসে। অথচ বুদ্ধি আর সততার অভাব থাকলে সেটাই হয়ে উঠতে পারে প্রতারণার জাল। এরপর মাআরিফ নিজেই সোজা কথায় সীমা টেনে দেয়: স্পষ্টই এখানে সব নারীর কথা বলা হচ্ছে না। বলা হচ্ছে কেবল তাদের কথা, যারা ছলচাতুরি আর অজুহাতে জড়িত।"
+          },
+          {
+            "en": "Ibn Kathir, in the English abridgement that runs on to 12:29, adds a note on the man himself: the 'Aziz was an easy man, or he excused his wife because she saw in Yusuf an appeal she could not resist. Having named the scheme, he imposes no punishment; the next verse has him tell Yusuf (AS) to turn away from the matter and tell her to seek forgiveness for her sin. That step belongs to 12:29. Here it is enough to notice that the sentence in this verse describes a deed and passes no sentence on anyone.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষেপ, যা ১২:২৯ পর্যন্ত গড়িয়েছে, লোকটির নিজের সম্পর্কে একটা কথা যোগ করে: আযীয ছিল সহজ-সরল মানুষ, অথবা সে স্ত্রীকে ছাড় দিয়েছিল, কারণ মহিলা ইউসুফের মধ্যে এমন আকর্ষণ দেখেছিল যা সে ঠেকাতে পারেনি। চক্রান্তের নাম বলার পরও সে কোনো শাস্তি দেয় না। পরের আয়াতে সে ইউসুফ (আঃ)-কে ব্যাপারটা এড়িয়ে যেতে বলে, আর স্ত্রীকে বলে নিজের গুনাহর জন্য ক্ষমা চাইতে। সে প্রসঙ্গ ১২:২৯ আয়াতের। এখানে এটুকু লক্ষ করাই যথেষ্ট: এ আয়াতের বাক্যটি একটা কাজের বর্ণনা দেয়, কারও উপর কোনো দণ্ড ঘোষণা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Elsewhere in Yusuf",
+          "bn": "সূরা ইউসুফে শব্দটির পথচলা"
+        },
+        "p": [
+          {
+            "en": "Follow the word across the surah and it will not settle on either sex. The root k-y-d appears in seven verses of Surah Yusuf. In 12:5 Ya'qub (AS) warns his son not to tell his dream to his brothers, or they will contrive a kayd against him: the first scheme the story mentions is aimed at Yusuf (AS) by men of his own family. In 12:52 Allah does not guide the kayd of the betrayers, and no sex is named. In 12:76, when the measure is drawn out of his brother's bag, Allah says: thus did We plan, kidna, for Yusuf.",
+            "bn": "গোটা সূরা জুড়ে শব্দটাকে অনুসরণ করলে দেখা যায়, তা কোনো এক লিঙ্গের সঙ্গে বাঁধা থাকে না। সূরা ইউসুফের সাতটি আয়াতে ক-য়-দ ধাতু এসেছে। ১২:৫ আয়াতে ইয়াকুব (আঃ) ছেলেকে সাবধান করেন, ভাইদের কাছে স্বপ্নের কথা বোলো না, নইলে তারা তোমার বিরুদ্ধে কাইদ করবে। কাহিনিতে প্রথম যে চক্রান্তের কথা আসে, তা ইউসুফ (আঃ)-এর বিরুদ্ধে তাঁর নিজের পরিবারের পুরুষদের। ১২:৫২ আয়াতে আল্লাহ বিশ্বাসঘাতকদের কাইদকে সফল হতে দেন না, সেখানে কোনো লিঙ্গের উল্লেখ নেই। আর ১২:৭৬ আয়াতে, ভাইয়ের বস্তা থেকে পাত্রটি বের হওয়ার পর আল্লাহ বলেন: এভাবেই আমি ইউসুফের জন্য কৌশল করেছিলাম, কিদনা।"
+          },
+          {
+            "en": "The remaining verses keep the word close to this household and the women of the city. In 12:33 Yusuf (AS) asks his Lord to turn their kayd away from him, kaydahunna, and in 12:34 his Lord answers and turns it away. In 12:50, before he will leave prison, he says that his Lord knows their kayd. In this surah kayd is a word for a hidden plan, whoever makes it, and the last time it occurs it is Allah's own plan on Yusuf's behalf. The sentence in this verse is spoken inside that larger pattern, not above it.",
+            "bn": "বাকি আয়াতগুলোতে শব্দটা থাকে এই ঘর আর নগরীর নারীদের আশপাশেই। ১২:৩৩ আয়াতে ইউসুফ (আঃ) রবের কাছে চান, তাদের কাইদ যেন তাঁর থেকে সরিয়ে দেওয়া হয়, কাইদাহুন্না। ১২:৩৪ আয়াতে তাঁর রব সাড়া দেন আর তা সরিয়ে দেন। ১২:৫০ আয়াতে কারাগার থেকে বের হওয়ার আগে তিনি বলেন, তাঁর রব তাদের কাইদ সম্পর্কে ভালো জানেন। এ সূরায় কাইদ মানে গোপন পরিকল্পনা, তা যে-ই করুক। আর শেষবার শব্দটা আসে আল্লাহর নিজের পরিকল্পনা হিসেবে, ইউসুফের পক্ষে। এ আয়াতের বাক্যটি উচ্চারিত হয়েছে সেই বড় নকশার ভেতরে, তার উপরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech Reported, Not Ruled",
+          "bn": "উদ্ধৃত কথা, কুরআনের রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The sentence about kayd in this verse is speech that the Qur'an reports, from the husband or from the witness, about the women in this affair. It is not the Qur'an's verdict on women, and it does not describe what women are; Ma'arif al-Qur'an itself limits it to those who practise guile. The verse gives no licence to distrust women as a class, to set aside a woman's testimony or complaint because she is a woman, or to treat any woman's word as a plot. It licenses nothing against any living person or community.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াতে কাইদ নিয়ে যে বাক্য, তা কুরআনের উদ্ধৃত করা কথা, স্বামীর অথবা সাক্ষীর মুখের, এই ঘটনায় জড়িত নারীদের সম্পর্কে। এটা নারীদের ব্যাপারে কুরআনের রায় নয়, নারীরা কেমন তারও বর্ণনা নয়। মাআরিফুল কুরআন নিজেই একে সীমিত করেছে যারা ছলনা করে কেবল তাদের মধ্যে। নারীদের গোটা জাতকে অবিশ্বাস করার অনুমতি এ আয়াত দেয় না। কোনো নারীর সাক্ষ্য বা অভিযোগ শুধু সে নারী বলে বাতিল করার অনুমতিও দেয় না। কোনো নারীর কথাকে চক্রান্ত ধরে নেওয়ার অনুমতিও না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না।"
+          },
+          {
+            "en": "The surah reports other verdicts that its reader is not asked to adopt. In 12:8 the brothers say that their father is in clear error, and the story proves them wrong. The speaker here at least judged from evidence, and his finding about this one deed was borne out: in 12:51 the wife of al-'Aziz says herself that she sought to seduce Yusuf (AS) and that he is of the truthful. The step from her to all of you women is part of what the speaker said. Whoever turns it into a teaching about women has given one character's words an authority the Qur'an did not give them.",
+            "bn": "এ সূরা আরও কিছু রায় জানায়, যা পাঠককে মেনে নিতে বলা হয়নি। ১২:৮ আয়াতে ভাইয়েরা বলে, তাদের বাবা স্পষ্ট ভুলের মধ্যে আছেন, আর কাহিনি তাদের ভুল প্রমাণ করে। এখানকার বক্তা অন্তত প্রমাণ দেখে রায় দিয়েছিল, আর এই একটি কাজ সম্পর্কে তার সিদ্ধান্ত সত্যও প্রমাণিত হয়েছে। ১২:৫১ আয়াতে আযীযের স্ত্রী নিজেই বলে, সে-ই ইউসুফ (আঃ)-কে ফুসলাতে চেয়েছিল, আর তিনি সত্যবাদী। কিন্তু একজন থেকে 'তোমরা সব নারী' পর্যন্ত যাওয়াটা বক্তার নিজের কথা। কেউ যদি একে নারীদের সম্পর্কে শিক্ষা বানায়, তবে কাহিনির এক চরিত্রের কথাকে সে এমন মর্যাদা দিল, যা কুরআন দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Claims Weighed Against Evidence",
+          "bn": "দাবির পাল্লায় প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "None of the eight commentaries consulted attaches a sound hadith to this verse. A sound narration on judging between claims is brought here as a general principle, not as something any commentator tied to 12:28. Muslim records in his Sahih, number 1711, from Ibn 'Abbas (RA), that the Prophet ﷺ said: \"If the people were given according to their claims, they would claim the lives of persons and their properties, but the oath must be taken by the defendant.\" A claim, however early and however loud, does not settle a matter by being made.",
+            "bn": "এ লেখার জন্য দেখা আটটি তাফসীরের কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয় না। দাবির মীমাংসা নিয়ে একটা সহীহ বর্ণনা এখানে আনা হচ্ছে সাধারণ মূলনীতি হিসেবে, কোনো তাফসীরকার একে ১২:২৮ আয়াতের সঙ্গে যুক্ত করেননি। ইমাম মুসলিম তাঁর সহীহ গ্রন্থে, ১৭১১ নম্বরে, ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"মানুষকে যদি তাদের দাবি অনুযায়ী দেওয়া হতো, তবে তারা মানুষের প্রাণ আর সম্পদ দাবি করে বসত। কিন্তু কসম খেতে হবে বিবাদীকে।\" দাবি যত আগেই আসুক, যত জোরেই উচ্চারিত হোক, শুধু দাবি করলেই কিছু মীমাংসা হয়ে যায় না।"
+          },
+          {
+            "en": "The scene asks something of anyone who hears accounts. The woman's version came first and carried a proposed punishment; the shirt came last and said nothing, and the shirt decided. Before you settle a dispute in a family, a workplace or a crowd of strangers online, look for what can be checked, and give it more weight than the voice that arrived first. When a wrong is found, name it as this verse names it, as a scheme that was done, and keep it on the one who did it rather than spreading it over everyone who shares their sex, family or people.",
+            "bn": "দৃশ্যটি যে-কোনো শ্রোতার কাছে কিছু দাবি করে। মহিলার বিবরণ এসেছিল সবার আগে, সঙ্গে ছিল শাস্তির প্রস্তাবও। জামা এল সবার শেষে, মুখে কিছুই বলল না, তবু ফয়সালা করল জামাই। পরিবারে, কর্মস্থলে বা অনলাইনে অচেনা মানুষের ভিড়ে কোনো বিবাদের মীমাংসা করার আগে যাচাই করা যায় এমন জিনিস খুঁজুন। যে কণ্ঠ আগে পৌঁছেছে, তার চেয়ে সেটাকে বেশি গুরুত্ব দিন। অন্যায় ধরা পড়লে এ আয়াতের মতো করেই তার নাম বলুন: এটা একটা চক্রান্ত, যা করা হয়েছে। আর দায়টা রাখুন যে করেছে তার উপর। তার লিঙ্গ, পরিবার বা জাতির সবার উপর ছড়িয়ে দেবেন না।"
+          },
+          {
+            "en": "And if you are the one a scheme is aimed at, the surah shows the next step. Yusuf (AS) did not answer guile with guile. He said the plain truth when he was accused, in 12:26, and later, in 12:33, he asked his Lord to turn their kayd away from him; in 12:34 his Lord answered. Speak the truth when it is your turn, ask Allah for protection from what you cannot outmanoeuvre, and leave the evidence, and His arranging, to do their work. In this verse a torn shirt was enough.",
+            "bn": "আর চক্রান্ত যদি আপনাকেই লক্ষ্য করে হয়, সূরাটি পরের পদক্ষেপও দেখিয়ে দেয়। ইউসুফ (আঃ) ছলনার জবাব ছলনা দিয়ে দেননি। ১২:২৬ আয়াতে অভিযুক্ত হয়ে তিনি সোজা সত্যটা বলেছেন। পরে ১২:৩৩ আয়াতে রবের কাছে চেয়েছেন, তাদের কাইদ যেন তাঁর থেকে সরিয়ে দেওয়া হয়। ১২:৩৪ আয়াতে তাঁর রব সাড়া দিয়েছেন। নিজের পালা এলে সত্য বলুন। যার সঙ্গে কৌশলে পেরে উঠবেন না, তা থেকে আল্লাহর আশ্রয় চান। তারপর প্রমাণ আর তাঁর ব্যবস্থাপনাকে কাজ করতে দিন। এ আয়াতে একটা ছেঁড়া জামাই যথেষ্ট ছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "12:30": {
     "sections": [
       {
