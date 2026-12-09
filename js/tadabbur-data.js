@@ -49471,6 +49471,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat every believer's honour as untouchable; an unproven charge of indecency is a grave sin, and its weight falls on the one who speaks it, not on the one accused.",
     "lessonBn": "প্রত্যেক মু'মিনের ইজ্জতকে অলঙ্ঘনীয় মনে করুন। প্রমাণহীন অশ্লীলতার অপবাদ গুরুতর গুনাহ, আর তার বোঝা চাপে যে বলে তার ঘাড়ে, যার নামে বলা হয় তার উপর নয়।"
+  },
+  "24:26": {
+    "reflectionEn": "The passage on the slander closes with a verse built on pairs. Evil things go with evil people and good things with good people; those who were spoken against are cleared of what was said, and forgiveness and noble provision wait for them. Many early readers took the evil things to be words: a vile story belongs with the kind of person who tells it, and does not stick to the one it was told about. Others read it as women and men matched in kind. Either way, the verse ends by clearing someone, not by labelling anyone. So the question it leaves me is about my own mouth. What kind of words leave it, and whom do they really describe: the person I talk about, or me?",
+    "reflectionBn": "অপবাদের আলোচনা শেষ হয় জোড়ায় জোড়ায় গাঁথা এক আয়াতে। মন্দ জিনিস মন্দ লোকের জন্য, ভালো জিনিস ভালো লোকের জন্য। যাদের নিয়ে কথা রটানো হয়েছিল, লোকে যা বলে তা থেকে তারা মুক্ত, আর তাদের জন্য অপেক্ষা করছে মাগফিরাত ও সম্মানজনক রিজিক। আগের যুগের অনেকে এখানে মন্দ জিনিস বলতে বুঝেছেন মন্দ কথা। নোংরা গল্প মানায় তাকেই, যে গল্পটা বলে বেড়ায়। যাকে নিয়ে বলা হয়, তার গায়ে তা লেগে থাকে না। কেউ কেউ আবার পড়েছেন স্বভাবে মিল থাকা নারী-পুরুষের কথা হিসেবে। যেভাবেই পড়ি, আয়াতের শেষটা কাউকে নির্দোষ ঘোষণা করে, কারও গায়ে তকমা লাগায় না। তাই প্রশ্নটা ফিরে আসে আমার নিজের মুখের দিকে। আমার মুখ থেকে কেমন কথা বের হয়? আর সেই কথা আসলে কার পরিচয় দেয়: যাকে নিয়ে বলছি তার, নাকি আমার?",
+    "pointsEn": [
+      "When a story about someone reaches me, do I ask what it says about them, or what passing it on would say about me?",
+      "Which of my words this week would I be glad to have speak for me, and which would I rather nobody traced back to me?",
+      "Have I ever judged a person by the faults of a spouse, a relative or a friend, when this verse clears and never labels?",
+      "Is there someone whose name was dirtied in my hearing whom I could help clear, even with one good word?",
+      "If good words belong with good people, what am I doing to become someone good words would fit?"
+    ],
+    "pointsBn": [
+      "কারও সম্পর্কে কোনো গল্প কানে এলে আমি কি ভাবি, এতে তার সম্পর্কে কী বোঝা যায়? নাকি ভাবি, গল্পটা ছড়ালে আমার সম্পর্কে কী বোঝা যাবে?",
+      "এ সপ্তাহে আমার কোন কথাগুলো আমার পরিচয় হয়ে দাঁড়ালে আমি খুশি হতাম, আর কোনগুলো চাইতাম কেউ যেন আমার দিকে ফিরিয়ে না আনে?",
+      "স্বামী-স্ত্রী, আত্মীয় বা বন্ধুর দোষ দিয়ে আমি কি কখনো কাউকে বিচার করেছি? অথচ এ আয়াত নির্দোষ ঘোষণা করে, কারও গায়ে তকমা লাগায় না।",
+      "আমার সামনে কারও সুনামে কাদা ছেটানো হয়েছিল, এমন কেউ কি আছে, যার নাম পরিষ্কার করতে আমি অন্তত একটা ভালো কথা বলতে পারি?",
+      "ভালো কথা যদি ভালো মানুষের সঙ্গেই মানায়, তবে এমন মানুষ হয়ে উঠতে আমি কী করছি, যার সঙ্গে ভালো কথা মানায়?"
+    ],
+    "lessonEn": "Let only good words leave your mouth, for evil talk belongs with those who speak it; and never use this verse to label anyone, since it came down to clear.",
+    "lessonBn": "মুখ থেকে কেবল ভালো কথাই বের হতে দিন, কারণ মন্দ কথা মানায় তাকেই যে তা বলে। আর কাউকে তকমা দিতে এ আয়াত ব্যবহার করবেন না, এটি নাযিল হয়েছে নির্দোষ ঘোষণা করতে।"
   }
 };
 

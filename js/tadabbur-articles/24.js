@@ -1791,6 +1791,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Word on the Slander",
+          "bn": "অপবাদ-পর্বের শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Al-khabithatu li-l-khabithina wa-l-khabithuna li-l-khabithat: the corrupt ones are for the corrupt, and the corrupt for the corrupt ones. The verse is built on four pairings, then a declaration, ula'ika mubarra'una mimma yaqulun, those are cleared of what they say, and a promise, lahum maghfiratun wa rizqun karim, for them is forgiveness and noble provision. The adjectives stand without a noun, and the whole dispute among the commentators turns on which noun to supply: words, or women and men.",
+            "bn": "আল-খাবীসাতু লিল-খাবীসীনা ওয়াল-খাবীসূনা লিল-খাবীসাত: মন্দগুলো মন্দদের জন্য, আর মন্দরা মন্দগুলোর জন্য। আয়াতটি গাঁথা চারটি জোড়ায়। তারপর একটি ঘোষণা, উলাইকা মুবাররাউনা মিম্মা ইয়াকূলূন: লোকে যা বলে তা থেকে তারা মুক্ত। শেষে একটি প্রতিশ্রুতি, লাহুম মাগফিরাতুন ওয়া রিযকুন কারীম: তাদের জন্য আছে মাগফিরাত ও সম্মানজনক রিজিক। বিশেষণগুলোর সঙ্গে কোনো বিশেষ্য নেই। তাফসীরকারদের পুরো মতভেদ এ নিয়েই যে, সেখানে কোন শব্দটা বসবে: কথা, নাকি নারী ও পুরুষ।"
+          },
+          {
+            "en": "It is the closing verse of the passage on the ifk, the slander against 'A'isha (RA), which opens at 24:11. The story itself is told in the articles on 24:12, 24:14 and 24:19 and is not retold here. Just before this verse, 24:23 curses those who accuse chaste, unaware believing women. Ibn Kathir relays from Ibn 'Abbas that this verse came down concerning 'A'isha and the people of the slander, and at-Tabari relays from Ibn Zayd that it came down about her when the hypocrite cast the lie at her.",
+            "bn": "ইফক, অর্থাৎ আয়েশা (রাঃ)-এর বিরুদ্ধে রটানো অপবাদের যে আলোচনা ২৪:১১ আয়াতে শুরু, এটি তার শেষ আয়াত। ঘটনাটি বলা হয়েছে ২৪:১২, ২৪:১৪ ও ২৪:১৯ আয়াতের প্রবন্ধে, এখানে আর তার পুনরাবৃত্তি নেই। ঠিক আগে ২৪:২৩ আয়াত লানত করেছে তাদের, যারা সতী, সরলমনা মুমিন নারীদের উপর অপবাদ দেয়। ইবন কাসীর ইবন আব্বাস থেকে জানান, আয়াতটি নাযিল হয়েছে আয়েশা ও অপবাদ রটনাকারীদের প্রসঙ্গে। তাবারী ইবন যায়দ থেকে বর্ণনা করেন, মুনাফিক যখন তাঁর উপর মিথ্যা অপবাদ চাপাল, তখন তাঁকে নিয়েই এটি নাযিল হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words That Go Home",
+          "bn": "কথা ফেরে নিজের ঠিকানায়"
+        },
+        "p": [
+          {
+            "en": "The first and widest reading supplies words. At-Tabari opens by noting that the people of interpretation differed, then gives this view through chains to Ibn 'Abbas, Mujahid, Sa'id ibn Jubayr, ad-Dahhak and 'Ata': corrupt words are for corrupt men, and corrupt men for corrupt words; good words are for good people, and good people for good words. Ibn Kathir adds ash-Sha'bi, al-Hasan al-Basri and Habib ibn Abi Thabit to those it is narrated from. Qatadah, in at-Tabari, widens it a little: corrupt words and deeds are for corrupt people.",
+            "bn": "প্রথম ও সবচেয়ে প্রচলিত ব্যাখ্যায় বিশেষ্যটা হলো কথা। তাবারী শুরুতেই বলেন, ব্যাখ্যাকারীরা এখানে ভিন্নমত পোষণ করেছেন। তারপর সনদসহ এই মতটি আনেন ইবন আব্বাস, মুজাহিদ, সাঈদ ইবন জুবাইর, দাহহাক ও আতা থেকে: মন্দ কথা মন্দ পুরুষদের জন্য, মন্দ পুরুষেরা মন্দ কথার জন্য। ভালো কথা ভালো মানুষের জন্য, ভালো মানুষ ভালো কথার জন্য। ইবন কাসীর এ মতের বর্ণনাকারীদের তালিকায় যোগ করেন শা'বী, হাসান বসরী ও হাবীব ইবন আবী সাবিতকে। তাবারীর বর্ণনায় কাতাদা পরিধিটা একটু বাড়ান: মন্দ কথা ও মন্দ কাজ মন্দ লোকের জন্য।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both call this the view of most of the commentators, and al-Qurtubi quotes an-Nahhas, in his book on the meanings of the Qur'an, calling it the best that has been said on the verse. Al-Baghawi draws out what it means for 'A'isha (RA). Corrupt speech befits only corrupt people, and good speech only good people. So corrupt words do not befit her, because she is good, and what is fitting to attach to her name is good speech: fine praise.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই একে বলেন অধিকাংশ তাফসীরকারের মত। কুরতুবী আরও উদ্ধৃত করেন নাহহাসকে, যিনি কুরআনের অর্থবিষয়ক তাঁর গ্রন্থে বলেছেন, এ আয়াত নিয়ে যত কথা বলা হয়েছে, এটিই তার মধ্যে সবচেয়ে উত্তম। আয়েশা (রাঃ)-এর বেলায় এর অর্থ কী দাঁড়ায়, বাগাভী তা খুলে বলেন। মন্দ কথা মানায় কেবল মন্দ লোককে, ভালো কথা কেবল ভালো লোককে। তিনি ভালো, তাই মন্দ কথা তাঁর সঙ্গে মানায় না। তাঁর নামের সঙ্গে জোড়া যায় কেবল ভালো কথা, সুন্দর প্রশংসা।"
+          },
+          {
+            "en": "Ad-Dahhak, in at-Tabari, names the parties outright. This is about speech, he says: those who said of 'A'isha what they said are the corrupt, and the good are those cleared of what the corrupt said. On this reading the verse does not first rank people and then hand them words. It traces a word back to its own kind, so a lie about the pure settles on whoever told it.",
+            "bn": "তাবারীর বর্ণনায় দাহহাক পক্ষগুলোর নাম সরাসরি বলে দেন। তাঁর কথা, এখানে আলোচনা কথা নিয়ে। যারা আয়েশা সম্পর্কে যা বলার বলেছে, তারাই মন্দ। আর ভালো তারা, মন্দরা যা বলেছে তা থেকে যাদের মুক্ত ঘোষণা করা হয়েছে। এ পাঠে আয়াতটি আগে মানুষকে শ্রেণিতে ভাগ করে তারপর কথা বণ্টন করে না। কথাকে সে ফিরিয়ে দেয় তার নিজের জাতের কাছে। ফলে পবিত্র মানুষকে নিয়ে বলা মিথ্যা গিয়ে বসে বক্তার ঘাড়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Weighs the Context",
+          "bn": "প্রসঙ্গ দেখে তাবারীর রায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the readings side by side. He judges the reading of words the more fitting one: corrupt words, the ugly and the bad of speech, belong to corrupt men and women, who have the better claim to them because they are their people; good words, the fine and the beautiful of speech, belong to good people for the same reason. His argument is from context. The verses before this one came as Allah's rebuke of those who spoke the lie about 'A'isha and of those who accuse chaste, unaware believing women.",
+            "bn": "তাবারী দুই মতকে পাশাপাশি রেখে চলে যান না। তাঁর বিচারে কথার ব্যাখ্যাটিই বেশি যথাযথ। মন্দ কথা, অর্থাৎ কথার কুৎসিত ও খারাপ দিক, মন্দ নারী-পুরুষেরই প্রাপ্য, কারণ তারাই এর উপযুক্ত লোক। ভালো কথা, অর্থাৎ কথার সুন্দর ও উত্তম দিক, একই কারণে ভালো মানুষের প্রাপ্য। তাঁর যুক্তি আসে প্রসঙ্গ থেকে। এর আগের আয়াতগুলো এসেছে আল্লাহর তিরস্কার হয়ে, তাদের প্রতি যারা আয়েশা সম্পর্কে মিথ্যা রটিয়েছিল, আর যারা সতী, সরলমনা মুমিন নারীদের উপর অপবাদ দেয়।"
+          },
+          {
+            "en": "So, he reasons, to close that account by saying which of the two parties is more fitting for the lie, the thrower or the target, suits the passage better than a statement about anyone else. Ibn Kathir records that at-Tabari chose this reading and gives his reasoning: ugly speech is more fitting for the ugly among people, so what the hypocrites attributed to 'A'isha (RA) is more fitting to them, and she is more fitting for innocence and purity than they are.",
+            "bn": "তাই তাঁর যুক্তি হলো, আলোচনাটা শেষ করা দরকার এই খবর দিয়ে যে, দুই পক্ষের কোনটি মিথ্যার বেশি উপযুক্ত: যে ছুড়েছে, নাকি যার দিকে ছোড়া হয়েছে। অন্য কারও সম্পর্কে খবর দেওয়ার চেয়ে এটাই প্রসঙ্গের সঙ্গে বেশি মেলে। ইবন কাসীর লেখেন, ইবন জারীর তাবারী এ মতটিই বেছে নিয়েছেন, আর তাঁর যুক্তিও তুলে ধরেন। কুৎসিত কথা কুৎসিত লোকেরই বেশি উপযুক্ত। কাজেই মুনাফিকরা আয়েশা (রাঃ)-এর দিকে যা আরোপ করেছিল, তার উপযুক্ত তারা নিজেরাই। আর নির্দোষিতা ও পবিত্রতার উপযুক্ত তিনি, তাদের চেয়ে অনেক বেশি।"
+          },
+          {
+            "en": "Al-Baghawi adds az-Zajjaj, who reads the pairing from the side of the speaker: none speaks corrupt words but the corrupt among men and women, and none speaks good words but the good among them. On this account the verse is blame for those who accused 'A'isha and praise for those who declared her pure. Either way, the pairing describes the speaker before the person spoken of.",
+            "bn": "বাগাভী যোগ করেন যাজ্জাজের মত, যিনি জোড়াটিকে পড়েন বক্তার দিক থেকে। নারী-পুরুষের মধ্যে মন্দ লোক ছাড়া কেউ মন্দ কথা বলে না, আর ভালো লোক ছাড়া কেউ ভালো কথা বলে না। এ হিসাবে আয়াতটি নিন্দা তাদের, যারা আয়েশার উপর অপবাদ দিয়েছিল, আর প্রশংসা তাদের, যারা তাঁকে পবিত্র বলে ঘোষণা করেছিল। যেভাবেই দেখা হোক, জোড়াটি যাকে নিয়ে কথা হচ্ছে তার আগে পরিচয় দেয় বক্তার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wives Fitted to Husbands",
+          "bn": "স্বামীর উপযুক্ত স্ত্রী"
+        },
+        "p": [
+          {
+            "en": "The second reading supplies women and men. At-Tabari gives it from Ibn Zayd, 'Abd ar-Rahman ibn Zayd ibn Aslam: corrupt women are for corrupt men, and corrupt men for corrupt women; good women are for good men, and good men for good women. Ibn Zayd applies it directly. 'Abd Allah ibn Ubayy was corrupt, and the more fitting to have a corrupt woman and be hers; the Messenger of Allah ﷺ was good, and the more fitting to have a good woman; and 'A'isha was the good woman, the more fitting to have a good man.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় বিশেষ্যটা নারী ও পুরুষ। তাবারী এটি আনেন ইবন যায়দ, অর্থাৎ আবদুর রহমান ইবন যায়দ ইবন আসলাম থেকে। মন্দ নারী মন্দ পুরুষের জন্য, মন্দ পুরুষ মন্দ নারীর জন্য। ভালো নারী ভালো পুরুষের জন্য, ভালো পুরুষ ভালো নারীর জন্য। ইবন যায়দ কথাটা সরাসরি ঘটনার উপর বসিয়ে দেন। আবদুল্লাহ ইবন উবাই ছিল মন্দ, মন্দ নারী তারই বেশি উপযুক্ত, সে-ও তারই। রাসূলুল্লাহ ﷺ ছিলেন ভালো, ভালো নারীই তাঁর উপযুক্ত। আর আয়েশা ছিলেন সেই ভালো নারী, ভালো পুরুষই তাঁর উপযুক্ত।"
+          },
+          {
+            "en": "Al-Baghawi gives Ibn Zayd's reading with an addition, likening the corrupt to 'Abd Allah ibn Ubayy and those who doubted in the religion, and explains the good woman as 'A'isha, whom Allah made good for His good Messenger ﷺ. Al-Qurtubi reports a related view: that the verse is built on 24:3, on the fornicator who marries only a fornicatress or an idolatress, so the corrupt women are the unchaste and the good women the chaste. He says this is the meaning of Ibn Zayd's view, and that an-Nahhas chose it as well.",
+            "bn": "বাগাভী ইবন যায়দের মতটি আনেন একটু সংযোজনসহ। মন্দদের উদাহরণে তিনি বলেন আবদুল্লাহ ইবন উবাই ও দ্বীনের ব্যাপারে সন্দেহপোষণকারীদের কথা। আর ভালো নারী বলতে বোঝান আয়েশাকে, যাঁকে আল্লাহ তাঁর পবিত্র রাসূল ﷺ-এর জন্য পবিত্র করে গড়েছেন। কুরতুবী এর কাছাকাছি আরেকটি মত জানান: আয়াতটি দাঁড়িয়ে আছে ২৪:৩ আয়াতের উপর, যেখানে বলা হয়েছে ব্যভিচারী বিয়ে করে কেবল ব্যভিচারিণী বা মুশরিক নারীকে। সে হিসাবে মন্দ নারী মানে অসতী, ভালো নারী মানে সতী। কুরতুবী বলেন, ইবন যায়দের মতের অর্থও এটাই, আর নাহহাসও এ মত গ্রহণ করেছেন।"
+          },
+          {
+            "en": "So al-Qurtubi places an-Nahhas on both sides, and the point is left as he gives it. Ibn Kathir says the reading of women also leads back, by implication, to the reading of words: Allah would not have made 'A'isha the wife of His Messenger ﷺ unless she were good, because he is better than every good human being, and had she been corrupt she would not have been fit for him, neither by His law nor by His decree.",
+            "bn": "অর্থাৎ কুরতুবী নাহহাসকে দুই মতের পক্ষেই উল্লেখ করেছেন। আমরা বিষয়টি তাঁর দেওয়া রূপেই রেখে দিচ্ছি। ইবন কাসীরের মতে নারী-পুরুষের ব্যাখ্যাও অনিবার্য ফল হিসেবে শেষ পর্যন্ত কথার ব্যাখ্যাতেই ফিরে আসে। আয়েশা ভালো না হলে আল্লাহ তাঁকে নিজ রাসূল ﷺ-এর স্ত্রী বানাতেন না। কারণ মানুষের মধ্যে যত ভালো আছে, তিনি সবার চেয়ে ভালো। আয়েশা মন্দ হলে তাঁর উপযুক্ত হতেন না, আল্লাহর বিধানেও নয়, তাকদীরেও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rule Wider Than One Case",
+          "bn": "এক ঘটনার চেয়ে বড় নিয়ম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di and al-Muyassar read the verse as general, holding both readings at once: every corrupt thing among men and women, words and deeds, suits the corrupt and goes with it, and every good thing suits the good. As-Sa'di calls it a general statement from which nothing is left out, and names its greatest instance: the prophets, and above all Muhammad ﷺ, are suited only by good women. So, he says, an attack on 'A'isha (RA) in this matter is an attack on the Prophet ﷺ himself, and that was what the hypocrites intended by the slander.",
+            "bn": "সা'দী ও মুয়াসসার আয়াতটিকে পড়েন সাধারণ অর্থে, যাতে দুটি ব্যাখ্যাই একসঙ্গে ধরা পড়ে। নারী-পুরুষ, কথা ও কাজ, যা কিছু মন্দ, তা মন্দেরই উপযোগী, তারই সঙ্গী। যা কিছু ভালো, তা ভালোর উপযোগী। সা'দী বলেন, এটি এমন এক ব্যাপক কথা, যার বাইরে কিছুই পড়ে না। এর সবচেয়ে বড় দৃষ্টান্তও তিনি দেখান: নবীদের, বিশেষ করে মুহাম্মাদ ﷺ-এর উপযুক্ত কেবল ভালো নারী। তাই তাঁর কথা, এ ব্যাপারে আয়েশা (রাঃ)-এর উপর আঘাত আসলে নবী ﷺ-এর উপরই আঘাত। মুনাফিকরা অপবাদ দিয়ে সেটাই চেয়েছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, quoting Bayan al-Qur'an, frames the verse as a norm of inclination: people of a like nature are drawn to one another, and each seeks a spouse to suit. It then qualifies the norm itself. By the Qur'an's account, it notes, the wives of Nuh and Lut (AS) were disbelievers (see 66:10), yet they were never unchaste, and it cites Ibn 'Abbas, from ad-Durr al-Manthur, that no prophet's wife ever committed adultery. Its reason: a prophet's wife could be a disbeliever, but not unchaste, since people by nature find adultery repugnant in a way they do not find disbelief.",
+            "bn": "মাআরিফুল কুরআন বয়ানুল কুরআন থেকে উদ্ধৃত করে আয়াতটিকে দেখায় স্বভাবের টানের নিয়ম হিসেবে। একই স্বভাবের মানুষ একে অন্যের দিকে ঝোঁকে, প্রত্যেকে নিজের মনের মতো জীবনসঙ্গী খোঁজে। তারপর সে নিজেই নিয়মটির সীমা টেনে দেয়। কুরআনের বর্ণনায় নূহ (আঃ) ও লূত (আঃ)-এর স্ত্রী ছিল কাফির (দেখুন ৬৬:১০), কিন্তু অশ্লীলতায় তারা কখনো জড়ায়নি। এখানে মাআরিফ আদ-দুররুল মানসূর থেকে ইবন আব্বাসের উক্তি আনে: কোনো নবীর স্ত্রী কখনো ব্যভিচার করেনি। কারণ হিসেবে বলে, নবীর স্ত্রী কাফির হতে পারে, অসতী নয়। মানুষ স্বভাবতই ব্যভিচারকে যতটা ঘৃণা করে, কুফরকে ততটা করে না।"
+          },
+          {
+            "en": "That qualification matters. Neither reading, as these commentators give it, makes every marriage a verdict on both partners. Ibn Kathir's reasoning concerns what Allah chose for His Messenger ﷺ, and Ma'arif's norm is a tendency that its own examples show is not a guarantee. Whoever measures someone's chastity by a spouse, or a spouse by a rumour, has made the verse say what none of them said.",
+            "bn": "সীমাটা গুরুত্বপূর্ণ। এই তাফসীরকারদের কারও ব্যাখ্যাতেই প্রতিটি বিয়ে স্বামী-স্ত্রী দুজনের চরিত্রের রায় হয়ে যায় না। ইবন কাসীরের যুক্তি আল্লাহ নিজ রাসূল ﷺ-এর জন্য কী বেছে নিয়েছেন তা নিয়ে। মাআরিফের নিয়মটি একটা প্রবণতা মাত্র, আর তার নিজের দেওয়া উদাহরণই দেখায় যে তা নিশ্চয়তা নয়। কেউ যদি জীবনসঙ্গী দেখে কারও সতীত্ব মাপে, কিংবা গুজব শুনে জীবনসঙ্গীকে, তবে আয়াতের মুখে সে এমন কথা বসাল, যা এঁদের কেউই বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stands Cleared",
+          "bn": "কারা নির্দোষ ঘোষিত"
+        },
+        "p": [
+          {
+            "en": "Ula'ika mubarra'una mimma yaqulun: those are cleared of what they say. Al-Qurtubi and al-Baghawi report that those means 'A'isha and Safwan, a plural used for two, as in 4:11, where brothers covers two brothers; al-Qurtubi credits this to al-Farra', and at-Tabari records it with it has been said. As-Sa'di points the word at 'A'isha first, and at the chaste, unaware believing women by extension.",
+            "bn": "উলাইকা মুবাররাউনা মিম্মা ইয়াকূলূন: লোকে যা বলে তা থেকে তারা মুক্ত। কুরতুবী ও বাগাভী জানান, তারা বলতে বোঝানো হয়েছে আয়েশা ও সাফওয়ানকে। দুজনের জন্য বহুবচন এসেছে, যেমন ৪:১১ আয়াতে ভাইয়েরা শব্দটি দুই ভাইকেও বোঝায়। কুরতুবী মতটি ফাররার বলে উল্লেখ করেন, আর তাবারী আনেন 'বলা হয়েছে' দিয়ে। সা'দী শব্দটির লক্ষ্য দেখেন মূলত আয়েশাকে, আর তাঁর সূত্র ধরে সতী, সরলমনা মুমিন নারীদের।"
+          },
+          {
+            "en": "The other view takes those as good people as a class; al-Qurtubi says it refers to the kind, and at-Tabari makes it his reading. The good are cleared of corrupt words: if they say such a word, Allah pardons it and forgives them, and if such a word is said about them, it harms whoever says it and leaves them unharmed. A corrupt person, he adds, gains nothing from a good word he speaks, because Allah does not accept it from him.",
+            "bn": "অন্য মতে তারা বলতে ভালো মানুষের গোটা শ্রেণি। কুরতুবী বলেন, এখানে জাতি বোঝানো হয়েছে, আর তাবারী এ ব্যাখ্যাই গ্রহণ করেন। ভালো মানুষ মন্দ কথা থেকে মুক্ত। তারা নিজেরা এমন কথা বলে ফেললে আল্লাহ তা মাফ করে দেন। আর তাদের নিয়ে বলা হলে ক্ষতি হয় বক্তার, তাদের কিছু হয় না। তাবারী যোগ করেন, মন্দ লোক ভালো কথা বললেও তাতে তার লাভ হয় না, কারণ আল্লাহ তার কাছ থেকে তা কবুল করেন না।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari, gives the verse an unexpected turn: a good word spoken by a disbeliever belongs to the believer, and a corrupt word spoken by a believer belongs to the disbeliever, each being cleared of what is not true speech. Words, on this view, do not stay with whoever happens to utter them. They travel to the people they truly fit.",
+            "bn": "তাবারীর বর্ণনায় মুজাহিদ আয়াতটিকে এক অপ্রত্যাশিত দিকে ঘুরিয়ে দেন। কাফিরের মুখ থেকে বের হওয়া ভালো কথা মুমিনের প্রাপ্য, আর মুমিনের মুখ থেকে বের হওয়া মন্দ কথা কাফিরের প্রাপ্য। যে কথা সত্য নয়, তা থেকে প্রত্যেকেই মুক্ত। এ মতে কথা তার উচ্চারণকারীর কাছে আটকে থাকে না। সে চলে যায় সেই মানুষের কাছে, যাকে সে সত্যিই মানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cleared by His Own Speech",
+          "bn": "তাঁর নিজের বাণীতে নির্দোষ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays a remark from some of the people of careful verification. When Yusuf (AS) was accused of indecency, Allah cleared him on the tongue of an infant in the cradle; when Maryam (AS) was accused, He cleared her on the tongue of her son 'Isa (AS); and when 'A'isha (RA) was accused, He cleared her with the Qur'an. He was not content for her with the clearing of an infant or a prophet, until He cleared her with His own speech.",
+            "bn": "কুরতুবী কয়েকজন গবেষক আলিমের একটি মন্তব্য উদ্ধৃত করেন। ইউসুফ (আঃ)-এর বিরুদ্ধে অশ্লীলতার অভিযোগ উঠলে আল্লাহ তাঁকে নির্দোষ প্রমাণ করেন দোলনার এক শিশুর মুখে। মারইয়াম (আঃ)-এর বিরুদ্ধে অভিযোগ উঠলে তাঁকে নির্দোষ প্রমাণ করেন তাঁর পুত্র ঈসা (আঃ)-এর মুখে। আর আয়েশা (রাঃ)-এর বিরুদ্ধে অভিযোগ উঠলে তাঁকে নির্দোষ ঘোষণা করেন কুরআন দিয়ে। তাঁর জন্য আল্লাহ শিশুর সাক্ষ্যে সন্তুষ্ট হননি, নবীর সাক্ষ্যেও না। নিজের বাণী দিয়েই তাঁকে নির্দোষ ঘোষণা করেছেন।"
+          },
+          {
+            "en": "Al-Baghawi records that Masruq, whenever he narrated from her, would say: I was told by the truthful woman, daughter of the truthful man, beloved of the Messenger of Allah ﷺ, she who was cleared from heaven. Al-Qurtubi and al-Baghawi also relay a report in which she lists honours given to her alone. Al-Qurtubi's chain runs through 'Ali ibn Zayd ibn Jud'an from his grandmother, al-Baghawi gives it as it is narrated, and neither grades it, so nothing here rests on it.",
+            "bn": "বাগাভী লেখেন, মাসরূক যখনই আয়েশা থেকে কিছু বর্ণনা করতেন, বলতেন: আমাকে বলেছেন সত্যবাদিনী, সত্যবাদীর কন্যা, রাসূলুল্লাহ ﷺ-এর প্রিয়তমা, আসমান থেকে যাঁর নির্দোষিতা ঘোষিত। কুরতুবী ও বাগাভী আরেকটি বর্ণনাও আনেন, যেখানে আয়েশা কেবল তাঁকেই দেওয়া কিছু সম্মানের তালিকা দেন। কুরতুবীর সনদ আলী ইবন যায়দ ইবন জুদআন হয়ে তাঁর দাদির মাধ্যমে, আর বাগাভী আনেন 'বর্ণিত আছে' বলে। কেউই এর মান নির্ণয় করেননি, তাই এখানে এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise, Never a Label",
+          "bn": "প্রতিশ্রুতি, তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "Lahum maghfiratun wa rizqun karim. Qatadah, in at-Tabari, explains it as forgiveness for their sins and noble provision in Paradise; al-Baghawi and as-Sa'di say the same. Ibn Kathir reads the forgiveness as coming because of the lies told about them, and sees in the provision a promise that she will be the wife of the Prophet ﷺ in Paradise.",
+            "bn": "লাহুম মাগফিরাতুন ওয়া রিযকুন কারীম। তাবারীর বর্ণনায় কাতাদা এর ব্যাখ্যা দেন: তাদের গুনাহের মাগফিরাত, আর জান্নাতে সম্মানজনক রিজিক। বাগাভী ও সা'দীও একই কথা বলেন। ইবন কাসীরের মতে মাগফিরাত আসে তাদের নিয়ে রটানো মিথ্যার কারণে। আর রিজিকের মধ্যে তিনি দেখেন এক প্রতিশ্রুতি: জান্নাতেও আয়েশা হবেন নবী ﷺ-এর স্ত্রী।"
+          },
+          {
+            "en": "None of the tafsirs read here attaches a sound hadith to this verse. Ibn Kathir relays, through Ibn Abi Hatim, a saying of Ibn Mas'ud on words and the listeners they settle with, his own words and ungraded there, and, on wisdom, a narration from Ahmad's Musnad and a second report, both without grading. None of these is quoted or built on here.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর ইবন আবী হাতিমের সূত্রে ইবন মাসউদের একটি উক্তি আনেন, কথা কোন শ্রোতার কাছে গিয়ে থিতু হয় সে বিষয়ে। সেটি তাঁর নিজের কথা, সেখানে মান নির্ণয় নেই। প্রজ্ঞা প্রসঙ্গে আহমাদের মুসনাদ থেকে একটি বর্ণনা আর আরেকটি বর্ণনাও আনেন, দুটিই মান উল্লেখ ছাড়া। এখানে এগুলোর কোনোটি উদ্ধৃত করা হয়নি, এর উপর কিছু দাঁড় করানোও হয়নি।"
+          },
+          {
+            "en": "Last, what the verse does not license. It speaks of one slander and the people the text itself describes, and it ends by clearing. It gives no one leave to call any living woman or man corrupt, or to brand any community as the slanderers of that day. Its own pairing turns the question back on the speaker: what do my words say about me?",
+            "bn": "শেষে বলা দরকার, এ আয়াত কিসের অনুমতি দেয় না। আয়াতটি কথা বলে একটি অপবাদ নিয়ে, আর সেই মানুষদের নিয়ে, যাদের কথা পাঠে নিজেই আছে। শেষ হয় নির্দোষ ঘোষণা দিয়ে। আজ বেঁচে থাকা কোনো নারী বা পুরুষকে মন্দ বলার অধিকার এটি কাউকে দেয় না। কোনো সম্প্রদায়কে সেদিনের অপবাদকারী বলে দাগানোরও না। এর নিজের জোড়াগুলোই প্রশ্নটা ফিরিয়ে দেয় বক্তার দিকে: আমার কথা আমার সম্পর্কে কী বলে?"
+          }
+        ]
+      }
+    ]
+  },
   "24:27": {
     "sections": [
       {
