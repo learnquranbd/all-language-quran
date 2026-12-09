@@ -3119,6 +3119,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Sent After Thamud",
+          "bn": "সামূদের পরের জাতিগুলোর কাছে"
+        },
+        "p": [
+          {
+            "en": "Thumma arsalna rusulana tatra: then We sent Our messengers in succession. The verse opens on a word that ties it to what came before. In 23:42 and 23:43 Allah raised other generations after the people seized by the Cry, and no nation could bring its term forward or put it back. Ibn Kathir, in the abridged English that groups 23:42 to 23:44, reads those generations as nations taken at the time Allah had decreed for them: nation after nation, generation after generation, successors after predecessors. Into that long sequence the messengers are now sent.",
+            "bn": "সুম্মা আরসালনা রুসুলানা তাতরা: তারপর আমি একের পর এক আমার রসূলদের পাঠালাম। আয়াতের প্রথম শব্দটাই একে আগের কথার সঙ্গে জুড়ে দেয়। ২৩:৪২ ও ২৩:৪৩ আয়াতে আল্লাহ বলেছেন, মহাগর্জনে ধৃত জাতির পরে তিনি আরও বহু প্রজন্ম সৃষ্টি করেছেন, আর কোনো জাতিই নিজের নির্ধারিত সময় এগিয়ে আনতে বা পিছিয়ে দিতে পারে না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ২৩:৪২ থেকে ২৩:৪৪ পর্যন্ত একসঙ্গে আলোচনা করে। সেখানে ওই প্রজন্মগুলোকে বলা হয়েছে এমন জাতি, যাদের আল্লাহর লিখে রাখা সময়েই তুলে নেওয়া হয়েছে: জাতির পর জাতি, প্রজন্মের পর প্রজন্ম, পূর্বসূরির পর উত্তরসূরি। সেই দীর্ঘ ধারার ভেতরেই এবার রসূলদের পাঠানো হচ্ছে।"
+          },
+          {
+            "en": "At-Tabari names who received them: the nations Allah raised after Thamud. The Muyassar says simply that the messengers went to those nations, one following another. Neither commentary names the peoples or their prophets, and the verse does not either; it gathers many sendings into a single line. Then 23:45 turns to one named sending, Musa (AS) and his brother Harun (AS), which has its own article. Between them stands this summary, the long middle stretch of the story told as one pattern rather than as many separate tales.",
+            "bn": "কাদের কাছে পাঠানো হলো, তাবারী তা বলে দেন: সামূদের পরে আল্লাহ যে জাতিগুলো সৃষ্টি করেছিলেন, তাদের কাছে। মুয়াসসার শুধু এটুকু বলে যে রসূলরা ওই জাতিগুলোর কাছে গিয়েছিলেন, একজনের পরে আরেকজন। কোনো তাফসীরেই সেই জাতিগুলোর বা তাদের নবীদের নাম নেই, আয়াতেও নেই। অনেকগুলো প্রেরণকে আয়াতটি এক লাইনে গুছিয়ে এনেছে। এরপর ২৩:৪৫ আয়াত একটি নির্দিষ্ট প্রেরণের কথা বলে, মূসা (আঃ) ও তাঁর ভাই হারূন (আঃ)-এর কথা, যার আলাদা প্রবন্ধ আছে। মাঝখানে রয়ে গেছে এই সারকথা। কাহিনির দীর্ঘ মধ্যভাগ এখানে আলাদা আলাদা গল্প হয়ে আসেনি, এসেছে একটিমাত্র ছাঁচ হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each on the Last One's Track",
+          "bn": "আগের জনের পদচিহ্ন ধরে"
+        },
+        "p": [
+          {
+            "en": "What does tatra mean? At-Tabari gathers the early answers with their chains. Ibn 'Abbas (RA), through two routes, says the messengers followed one another, one on the track of the other. Mujahid, also through two routes, says the same: their following one another. Ibn Zayd puts both phrasings together, some on the track of others, each following the next. At-Tabari adds that the people of interpretation said as he did, and Ibn Kathir opens his comment on the verse with the same gloss from Ibn 'Abbas (RA): they follow one another.",
+            "bn": "তাতরা শব্দের মানে কী? প্রথম যুগের জবাবগুলো তাবারী সনদসহ এক জায়গায় এনেছেন। ইবন আব্বাস (রাঃ) থেকে দুটি সূত্রে এসেছে: রসূলরা একজনের পর আরেকজন এসেছেন, একজনের পদচিহ্নে আরেকজন। মুজাহিদ থেকেও দুটি সূত্রে একই কথা: তাঁদের একজন আরেকজনের পিছু পিছু আসা। ইবন যায়দ দুটো কথাই একসঙ্গে বলেন: কেউ কারও পদচিহ্নে, প্রত্যেকে পরের জনকে অনুসরণ করে। তাবারী যোগ করেন, তাফসীরের আলিমরা তাঁর মতোই বলেছেন। ইবন কাসীরও আয়াতের আলোচনা শুরু করেন ইবন আব্বাস (রাঃ)-এর সেই একই ব্যাখ্যা দিয়ে: তাঁরা একে অন্যের পরে এসেছেন।"
+          },
+          {
+            "en": "The word comes from muwatara, a following in series. Al-Baghawi and al-Qurtubi give its original form as watra, from the root w-t-r, with the opening waw turned into ta', as in taqwa and tuklan. At-Tabari adds a point of usage: tatra names a group of like things, so no one says 'so-and-so came to me tatra' of a single person. It cannot describe one messenger; it pictures a line of them, each arriving where the last had stood.",
+            "bn": "শব্দটি এসেছে মুওয়াতারা থেকে, যার অর্থ ধারাবাহিকভাবে একের পর এক আসা। বাগাভী ও কুরতুবী বলেন, এর মূল রূপ ছিল ওয়াতরা, ধাতু ও-ত-র। শুরুর ওয়াও বদলে তা হয়ে গেছে, যেমন হয়েছে তাকওয়া আর তুকলান শব্দে। তাবারী ব্যবহারের দিক থেকে একটি কথা যোগ করেন: তাতরা হলো একই ধরনের কয়েকটি জিনিসের সমষ্টির নাম। তাই কোনো একজন মানুষ সম্পর্কে কেউ বলে না, অমুক আমার কাছে তাতরা এসেছে। এক রসূলকে দিয়ে এ শব্দের অর্থ পূর্ণ হয় না। এ শব্দ দেখায় রসূলদের এক সারি, যেখানে আগের জন যেখানে দাঁড়িয়েছিলেন, পরের জন সেখানে এসে পৌঁছান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With a Pause, or Without",
+          "bn": "মাঝে বিরতি ছিল কি না"
+        },
+        "p": [
+          {
+            "en": "Following one another, yes, but how closely? Here the commentators part. Al-Qurtubi cites al-Asma'i: 'I sent my letters to him in series' means one after another, except that between each and the next there is a pause. Al-Baghawi cites al-Asma'i in similar words about news, with a short while between two reports, and then gives his own view: the messengers came successive but not continuous, because between every two prophets lay a long time.",
+            "bn": "একের পর এক, ঠিক আছে, কিন্তু কতটা কাছাকাছি? এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়। কুরতুবী আসমাঈর কথা আনেন: 'আমি তার কাছে আমার চিঠিগুলো ওয়াতারতু করেছি' মানে একটার পর একটা পাঠিয়েছি, তবে প্রতিটির মাঝে কিছুটা বিরতি ছিল। বাগাভীও আসমাঈ থেকে প্রায় একই কথা আনেন খবর প্রসঙ্গে: দুটি খবরের মাঝে অল্প একটু সময়। তারপর তিনি নিজের মত দেন: রসূলরা পরপর এসেছেন, কিন্তু লাগাতার নয়, কেননা প্রতি দুই নবীর মাঝে দীর্ঘ সময় কেটেছে।"
+          },
+          {
+            "en": "Al-Qurtubi then sets the other side beside it: others said that muwatara is following without any pause. And he records a further view, introduced with 'it is said': that the word comes from watr, the single one, so the meaning is that We sent them one by one. The sources leave the three standing side by side. One stresses the intervals, one the unbroken line, one the singleness of each sending. Al-Qurtubi also names a purpose for the series itself: the messengers followed one another to encourage and to warn.",
+            "bn": "এরপর কুরতুবী অন্য পক্ষের কথাও পাশে রাখেন: অন্যরা বলেছেন, মুওয়াতারা মানে কোনো বিরতি ছাড়াই একের পর এক আসা। তিনি আরেকটি মতও উল্লেখ করেন, 'বলা হয়েছে' শব্দ দিয়ে: শব্দটি এসেছে ওয়াতর থেকে, যার অর্থ একক। তাহলে অর্থ দাঁড়ায়, আমি তাঁদের একজন একজন করে পাঠিয়েছি। তিনটি মতই উৎসগুলোতে পাশাপাশি রয়ে গেছে। একটি জোর দেয় মাঝের বিরতির ওপর, একটি অবিচ্ছিন্ন ধারার ওপর, আরেকটি প্রতিটি প্রেরণের এককত্বের ওপর। কুরতুবী ধারাটির একটি উদ্দেশ্যও বলেন: রসূলরা একের পর এক এসেছেন আগ্রহ জাগাতে আর সতর্ক করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tatran and Tatra",
+          "bn": "তাতরান ও তাতরা"
+        },
+        "p": [
+          {
+            "en": "The word is also recited in two ways. Al-Baghawi reports that Abu Ja'far, Ibn Kathir and Abu 'Amr read tatran, with tanwin, pausing on an alif, and that Abu 'Amr does not incline it; the rest read tatra without tanwin, pausing on the ya', with Hamza and al-Kisa'i inclining the vowel (imala). The Ibn Kathir in these lists is one of the readers. Al-Qurtubi names Ibn Kathir and Abu 'Amr for the tanwin and adds that Warsh read between the two sounds. At-Tabari maps the split by city: some readers of Makkah, Madinah and Basra with tanwin; others of Makkah and Madinah, and most of Kufa, without.",
+            "bn": "শব্দটি দুইভাবে তিলাওয়াত করা হয়। বাগাভী জানান, আবু জা'ফর, ইবন কাসীর ও আবু আমর পড়েছেন তাতরান, তানবীনসহ, আর থামেন আলিফে। আবু আমর এতে ইমালা করেন না। বাকিরা পড়েছেন তাতরা, তানবীন ছাড়া, থামেন ইয়া অক্ষরে। হামযা ও কিসাঈ এতে ইমালা করেন, অর্থাৎ স্বরটিকে একটু হেলিয়ে উচ্চারণ করেন। এই তালিকার ইবন কাসীর একজন কারী। কুরতুবী তানবীনের পাঠে ইবন কাসীর ও আবু আমরের নাম নেন, আর যোগ করেন যে ওয়ারশ পড়েছেন দুই উচ্চারণের মাঝামাঝি। তাবারী ভাগটা দেখান শহর ধরে: মক্কা, মদীনা ও বসরার কিছু কারী তানবীনসহ পড়েছেন। মক্কা ও মদীনার অন্য কারীরা আর কুফার অধিকাংশ পড়েছেন তানবীন ছাড়া।"
+          },
+          {
+            "en": "What changes with the tanwin is the grammar of the word. Al-Qurtubi explains the tanwin reading as a verbal noun, like hamdan and shukran, so the pause falls on the alif that takes the place of the tanwin. Without tanwin, al-Baghawi likens it to ghadba and sakra and calls it a collective noun like shatta. On both readings, al-Baghawi says, the first ta' stands in for a waw.",
+            "bn": "তানবীন থাকা না থাকায় বদলায় শব্দটির ব্যাকরণ। কুরতুবী তানবীনের পাঠকে মাসদার বা ক্রিয়াবাচক বিশেষ্য ধরেন, যেমন হামদান, শুকরান। তখন থামতে হয় সেই আলিফে, যা তানবীনের জায়গা নিয়েছে। তানবীন ছাড়া পাঠের বেলায় বাগাভী একে গাদবা ও সাকরার সঙ্গে তুলনা করেন এবং শাত্তার মতো সমষ্টিবাচক বিশেষ্য বলেন। বাগাভীর কথায়, দুই পাঠেই প্রথম তা আসলে একটি ওয়াওয়ের বদলে এসেছে।"
+          },
+          {
+            "en": "At-Tabari settles the practical question without erasing either side. Both, he says, are well-known readings and two recognised dialects of Arabic with one meaning, so whoever recites with either is correct. He then states his own choice, the reading without tanwin, because to him it is the more eloquent and the better known of the two dialects. That is his preference, not a ruling against the other reading, which he has just called correct. Whichever a listener hears in a recitation, the meaning he reports is the same: messengers sent one after another.",
+            "bn": "বাস্তবে কোনটি পড়া হবে, সে প্রশ্নের মীমাংসা তাবারী করেন কোনো পক্ষকে বাদ না দিয়েই। তাঁর কথায় দুটোই প্রসিদ্ধ কিরাআত, আরবদের ভাষায় দুটোই পরিচিত রীতি, অর্থও এক। তাই যে কোনোটি দিয়ে যে পড়বে, সে সঠিক পড়ল। এরপর তিনি নিজের পছন্দ জানান: তানবীন ছাড়া পাঠ, কারণ তাঁর মতে দুই রীতির মধ্যে সেটি বেশি বিশুদ্ধ ও বেশি প্রচলিত। এ তাঁর ব্যক্তিগত পছন্দ, অন্য পাঠের বিরুদ্ধে রায় নয়, কেননা একটু আগেই তিনি সেটিকেও সঠিক বলেছেন। তিলাওয়াতে শ্রোতা যেটিই শুনুন, তাবারীর কথায় অর্থ একটাই: একের পর এক পাঠানো রসূল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Nation, Its Own Messenger",
+          "bn": "প্রত্যেক জাতির কাছে তার রসূল"
+        },
+        "p": [
+          {
+            "en": "Kulla ma ja'a ummatan rasuluha kadhdhabuhu: every time a nation's messenger came to it, they denied him. The verse says rasuluha, its messenger. Each nation had one sent to it, and each nation gave him its answer. At-Tabari reads the nations as those raised after Thamud, each denying the truth its messenger brought them from Allah. Ibn Kathir sets the opening of the verse beside 16:36, on a messenger raised in every nation. The Muyassar frames the scene as a call: whenever a messenger called his nation, they denied him.",
+            "bn": "কুল্লা মা জাআ উম্মাতান রাসূলুহা কাযযাবূহ: যখনই কোনো জাতির কাছে তার রসূল এসেছেন, তারা তাঁকে মিথ্যাবাদী বলেছে। আয়াত বলছে রাসূলুহা, তার রসূল। প্রত্যেক জাতির কাছে আলাদা করে একজন পাঠানো হয়েছিল, আর প্রত্যেক জাতি তাঁকে নিজের জবাব দিয়েছে। তাবারীর ব্যাখ্যায় এরা সামূদের পরে সৃষ্ট সেই জাতিগুলো। আল্লাহর কাছ থেকে রসূল যে সত্য নিয়ে এসেছিলেন, প্রত্যেকেই তা অস্বীকার করেছে। ইবন কাসীর আয়াতের শুরুটাকে মিলিয়ে দেখেন ১৬:৩৬ আয়াতের সঙ্গে, যেখানে আছে প্রতিটি জাতির মধ্যে রসূল পাঠানোর কথা। মুয়াসসার দৃশ্যটি আঁকে দাওয়াতের ছবিতে: যখনই কোনো রসূল নিজের জাতিকে ডেকেছেন, তারা তাঁকে মিথ্যাবাদী বলেছে।"
+          },
+          {
+            "en": "Did every single person deny? Ibn Kathir reads 'they denied him' as meaning the bulk of them, most of them, and supports it with 36:30. As-Sa'di explains the pattern another way: denial remained the habit of the disobedient nations, even though every messenger came with signs of the kind that lead human beings to believe; indeed, he says, the very call of the messengers and the law they brought pointed to the truth of what they came with. On his reading, the denial did not come from any lack of evidence.",
+            "bn": "প্রত্যেকটি মানুষই কি অস্বীকার করেছিল? ইবন কাসীর 'তারা তাঁকে মিথ্যাবাদী বলেছে' কথাটির অর্থ করেন: তাদের বেশির ভাগ, তাদের সংখ্যাগরিষ্ঠ। দলিল হিসেবে আনেন ৩৬:৩০ আয়াত। সা'দী বিষয়টা ব্যাখ্যা করেন অন্যভাবে। নাফরমান জাতিগুলোর চিরাচরিত অভ্যাসই ছিল অস্বীকার করা, অথচ প্রত্যেক রসূল এমন নিদর্শন নিয়ে এসেছিলেন, যা দেখে মানুষ ঈমান আনে। তিনি আরও বলেন, রসূলদের দাওয়াত আর তাঁদের আনা শরীয়তই তাঁদের বার্তার সত্যতার প্রমাণ। তাঁর ব্যাখ্যায় তাই অস্বীকারের কারণ প্রমাণের অভাব ছিল না।"
+          },
+          {
+            "en": "As-Sa'di opens his comment with the purpose of the series: Allah sent messengers to them one after another so that perhaps they would believe and turn back to Him. Read beside the clause on denial, the verse holds two facts at once. The sendings kept coming, and the refusals kept answering them. It does not linger on any single refusal; it records only that the pattern held, nation after nation.",
+            "bn": "সা'দী তাঁর আলোচনা শুরুই করেন ধারাটির উদ্দেশ্য দিয়ে: আল্লাহ তাদের কাছে একের পর এক রসূল পাঠিয়েছেন, যাতে তারা ঈমান আনে আর তাঁর দিকে ফিরে আসে। অস্বীকারের বাক্যটির পাশে রাখলে আয়াতে দুটি সত্য একসঙ্গে ধরা পড়ে। প্রেরণ থামেনি, প্রত্যাখ্যানও থামেনি। আয়াত কোনো একটি প্রত্যাখ্যানে থেমে থাকে না। সে শুধু জানিয়ে দেয়, ছাঁচটা একই থেকেছে, জাতির পর জাতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Following One Another Into Ruin",
+          "bn": "ধ্বংসের পথেও একের পর এক"
+        },
+        "p": [
+          {
+            "en": "Fa-atba'na ba'dahum ba'dan: so We made them follow one another. At-Tabari explains: We made some of those nations follow others in destruction, destroying some in the track of others. Ibn Kathir glosses it as 'We destroyed them' and points to 17:17. Al-Baghawi and al-Qurtubi both supply 'in destruction', and the Muyassar adds ruin beside it. As-Sa'di says not one of them was left, and their dwellings stood empty after them. The verse itself does not name the punishment at this point; the commentators read the following as a following into ruin.",
+            "bn": "ফাআতবা'না বা'দাহুম বা'দা: ফলে আমি তাদের একের পর এক অনুসরণ করালাম। তাবারী ব্যাখ্যা করেন: ওই জাতিগুলোর কাউকে কাউকে আমি ধ্বংসের পথে অন্যদের পিছু পিছু পাঠালাম, একদলকে ধ্বংস করলাম আরেকদলের পদচিহ্নে। ইবন কাসীরের ব্যাখ্যা: 'আমি তাদের ধ্বংস করলাম', আর তিনি ১৭:১৭ আয়াতের দিকে ইঙ্গিত করেন। বাগাভী ও কুরতুবী দুজনেই 'ধ্বংসের মাধ্যমে' কথাটি যোগ করেন, আর মুয়াসসার তার সঙ্গে জোড়ে বিনাশ। সা'দী বলেন, তাদের একজনও অবশিষ্ট রইল না, তাদের পরে তাদের বসতিগুলো খালি পড়ে রইল। আয়াত এখানে শাস্তির নাম নেয়নি। এই অনুসরণকে ধ্বংসের পথে অনুসরণ বলে পড়েছেন তাফসীরকাররাই।"
+          },
+          {
+            "en": "The same pair of words carries both halves of the story. In at-Tabari's report, Ibn 'Abbas (RA) glossed tatra as yatba'u ba'duha ba'dan, each following the other; the verse now says atba'na ba'dahum ba'dan, We made them follow one another. The messengers came in a line, and the deniers went in a line. At-Tabari keeps the two in step: he describes nations destroyed 'in the track of' others, the very phrase his reports had used for the messengers.",
+            "bn": "একই শব্দজোড়া কাহিনির দুই অংশই বহন করে। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) তাতরার অর্থ করেছিলেন ইয়াতবাউ বা'দুহা বা'দা, একজন আরেকজনের পিছু পিছু। এখন আয়াত বলছে আতবা'না বা'দাহুম বা'দা, আমি তাদের একের পর এক অনুসরণ করালাম। রসূলরা এসেছিলেন সারি বেঁধে, অস্বীকারকারীরাও বিদায় নিল সারি বেঁধে। তাবারী দুটিকে পাশাপাশি রাখেন। তিনি বলেন, জাতিগুলো ধ্বংস হয়েছে অন্যদের 'পদচিহ্নে', আর ঠিক এই কথাটাই তাঁর বর্ণনাগুলো রসূলদের বেলায় ব্যবহার করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only Ever a Tale of Evil?",
+          "bn": "কাহিনি কি শুধু মন্দেরই হয়"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alnahum ahadith: and We made them narrations. At-Tabari explains: We made them talk for people, an example spoken of among them. Ahadith here, he says, is the plural of uhdutha, a thing told about, though it may also be the plural of hadith. Al-Qurtubi gives the same plural and compares a'ajib, plural of u'juba, a thing marvelled at. Al-Baghawi calls them evening talk and stories: those after them speak of their affair. Ibn Kathir reads reports and stories for people, and, like al-Qurtubi, points to 34:19, where the same phrase occurs.",
+            "bn": "ওয়া জাআলনাহুম আহাদীস: আর আমি তাদের কাহিনিতে পরিণত করলাম। তাবারীর ব্যাখ্যা: আমি তাদের মানুষের আলোচনার বিষয় বানালাম, এমন দৃষ্টান্ত যা নিয়ে লোকে কথা বলে। তাঁর মতে এখানে আহাদীস হলো উহদূসার বহুবচন, অর্থাৎ যা নিয়ে কথা হয়। তবে হাদীসের বহুবচন হওয়াও সম্ভব। কুরতুবীও একই বহুবচন বলেন এবং তুলনা করেন আআজীবের সঙ্গে, যা উজূবার বহুবচন, মানে বিস্ময়ের বস্তু। বাগাভী এদের বলেন রাতের গল্প আর কাহিনি: পরের লোকেরা তাদের অবস্থা নিয়ে কথা বলে। ইবন কাসীরের ব্যাখ্যা: মানুষের জন্য খবর আর কাহিনি। কুরতুবীর মতো তিনিও ৩৪:১৯ আয়াতের দিকে ইঙ্গিত করেন, যেখানে একই কথা এসেছে।"
+          },
+          {
+            "en": "Is the phrase ever said in praise? At-Tabari says it is used of evil: they were made a tale and an example in evil, and of good one does not say 'I made him a hadith'. Al-Qurtubi and al-Baghawi report the same from al-Akhfash: it is said only of evil, not of good. As-Sa'di gives the tale three faces: a lesson for the God-fearing, an exemplary punishment for those who deny, and a disgrace joined to their punishment. The Muyassar says only the reports of their destruction remained, for those after them to take as a lesson.",
+            "bn": "প্রশংসার অর্থে কি কথাটা কখনো বলা হয়? তাবারী বলেন, এ কথা বলা হয় মন্দের বেলায়: তাদের মন্দের কাহিনি আর দৃষ্টান্ত বানানো হয়েছে। ভালোর বেলায় কেউ বলে না, আমি তাকে হাদীস বানালাম। কুরতুবী ও বাগাভী আখফাশ থেকে একই কথা আনেন: এ কথা কেবল মন্দের বেলায় বলা হয়, ভালোর বেলায় নয়। সা'দী এই কাহিনির তিনটি দিক দেখান: মুত্তাকীদের জন্য শিক্ষা, অস্বীকারকারীদের জন্য দৃষ্টান্তমূলক শাস্তি, আর তাদের আযাবের সঙ্গে জুড়ে থাকা লাঞ্ছনা। মুয়াসসার বলে, তাদের ধ্বংসের খবর ছাড়া আর কিছুই রইল না, যাতে পরের লোকেরা তা থেকে শিক্ষা নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi then adds his own word, and it opens a door for the reader. One can say, he notes, 'so-and-so is a good story', when the phrase is tied to that description. He quotes a line of Ibn Durayd: 'A man is only a story after him, so be a good story for whoever takes heed' (our translation). Every life becomes talk once it is over. The nations of this verse became the other kind. The verse does not say which kind any reader's life will be; that is left for the reader to answer.",
+            "bn": "এরপর কুরতুবী নিজের একটি কথা যোগ করেন, আর সেখানে পাঠকের জন্য একটা দরজা খুলে যায়। তিনি বলেন, 'অমুক এক সুন্দর কাহিনি', এভাবে বলা যায়, যদি কথাটির সঙ্গে সেই বিশেষণ জুড়ে দেওয়া হয়। তিনি ইবন দুরাইদের একটি পঙক্তি উদ্ধৃত করেন: 'মানুষ তো তার পরে শুধু একটি কাহিনি, তাই যে মনে রাখে তার জন্য তুমি সুন্দর কাহিনি হও' (আমাদের অনুবাদ)। প্রত্যেক জীবন শেষ হলে মানুষের মুখের কথা হয়ে যায়। এই আয়াতের জাতিগুলো হয়েছে অন্য রকম কাহিনি। কোনো পাঠকের জীবন কোন রকম কাহিনি হবে, আয়াত তা বলে দেয় না। সে জবাব পাঠককেই দিতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict Kept in Its Place",
+          "bn": "যার রায়, তার জায়গাতেই থাক"
+        },
+        "p": [
+          {
+            "en": "Fa-bu'dan li-qawmin la yu'minun: so away with a people who do not believe. At-Tabari explains: may Allah put far a people who do not believe in Allah and do not affirm His messenger. The Muyassar renders it as destruction and being crushed for a people who do not affirm the messengers or obey them. As-Sa'di exclaims over them: how wretched they are, and how losing their bargain. 23:41 closed on a close twin of this phrase, about the wrongdoing people; here the people are described by one thing only, that they did not believe.",
+            "bn": "ফাবু'দাল লিকাওমিল লা ইউ'মিনূন: কাজেই যে জাতি ঈমান আনে না, তারা দূর হোক। তাবারীর ব্যাখ্যা: যারা আল্লাহর প্রতি ঈমান আনে না আর তাঁর রসূলকে সত্য বলে মানে না, আল্লাহ তাদের দূরে সরিয়ে দিন। মুয়াসসার অর্থ করে: যারা রসূলদের সত্য বলে মানে না, তাঁদের আনুগত্য করে না, তাদের জন্য ধ্বংস আর বিনাশ। সা'দী তাদের নিয়ে আক্ষেপ করে বলেন: কত হতভাগা তারা, কত ক্ষতির তাদের সওদা! ২৩:৪১ আয়াত শেষ হয়েছিল প্রায় একই রকম কথায়, জালিম জাতি সম্পর্কে। এখানে জাতিটির পরিচয় একটিমাত্র কথায়: তারা ঈমান আনেনি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes nations of the past who denied the messengers sent to them, and Allah's verdict on them. It names no living person or community and licenses nothing against anyone today. Fa-bu'dan is Allah's judgment on those peoples, not a curse for anyone to borrow and aim at a neighbour, a rival or another group. None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation; the verse is read through its place in the surah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে অতীতের সেই জাতিগুলোর কথা, যারা তাদের কাছে পাঠানো রসূলদের অস্বীকার করেছিল, আর তাদের সম্পর্কে আল্লাহর রায়ের কথা। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের নাম এতে নেই, আর আজ কারও বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। ফাবু'দা হলো ওই জাতিগুলোর ব্যাপারে আল্লাহর ফয়সালা। প্রতিবেশী, প্রতিদ্বন্দ্বী বা অন্য কোনো দলের দিকে ছুঁড়ে দেওয়ার মতো ধার করা অভিশাপ এটা নয়। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, শানে নুযূলও বলেনি। আয়াতটি বোঝা যায় সূরার ভেতরে তার অবস্থান থেকেই।"
+          },
+          {
+            "en": "What the verse asks of its listener is turned inward. Each of those nations once had its messenger in its midst and its own time to answer, and each became talk for those who came after. The listener now has the Qur'an and whatever time is left. The warning is not that some other people may yet be lost; it is that a life becomes a story either way. Which story is still open while the time to answer lasts.",
+            "bn": "আয়াত তার শ্রোতার কাছে যা চায়, তা ভেতরের দিকে ফেরানো। ওই জাতিগুলোর প্রত্যেকের মাঝে একদিন তাদের রসূল ছিলেন, সাড়া দেওয়ার নিজস্ব সময় ছিল। তারপর প্রত্যেকেই পরের লোকদের আলোচনার বিষয় হয়ে গেছে। আজকের শ্রোতার কাছে আছে কুরআন, আর যতটুকু সময় বাকি। সতর্কবাণীটা এমন নয় যে অন্য কোনো জাতি হয়তো ধ্বংস হবে। সতর্কবাণী হলো, যেভাবেই হোক, একটি জীবন শেষে একটি কাহিনিই হয়ে যায়। সাড়া দেওয়ার সময় যতক্ষণ আছে, কোন কাহিনি হবে সে প্রশ্ন ততক্ষণ খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "23:45": {
     "sections": [
       {

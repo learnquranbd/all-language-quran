@@ -49171,6 +49171,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not reject a truth because of who brings it; a refusal that feels personal follows an old pattern, and the Qur'an has already recorded where it ends.",
     "lessonBn": "কে এনেছে তা দেখে সত্যকে ফিরিয়ে দেবেন না। যে অস্বীকার একান্ত নিজের মনে হয়, তা আসলে পুরোনো এক ছক, আর কুরআন আগেই লিখে রেখেছে সেই ছকের শেষ কোথায়।"
+  },
+  "23:44": {
+    "reflectionEn": "One sentence covers centuries. Messengers came one after another, each to his own people, and each time the people called him a liar. Then the nations followed one another too, this time into ruin, until nothing was left of them but the talk of those who came after. The verse closes with a short verdict: away with a people who do not believe. It is not told so that I can point at others. Each of those nations once had its present, a messenger in its midst, and time to answer. I have mine. Their story is told now as a warning. What story will be told of me, and what am I doing today that is writing it?",
+    "reflectionBn": "এক বাক্যে কয়েক শতাব্দী। একের পর এক রসূল এসেছেন, প্রত্যেকে নিজের জাতির কাছে, আর প্রতিবারই জাতি তাঁকে মিথ্যাবাদী বলেছে। তারপর জাতিগুলোও একের পর এক বিদায় নিয়েছে, এবার ধ্বংসের পথে। শেষে তাদের কিছুই রইল না, রইল শুধু পরের মানুষের মুখে মুখে ফেরা কাহিনি। আয়াত শেষ হয় ছোট্ট এক রায়ে: যারা ঈমান আনে না, তারা দূর হোক। অন্যের দিকে আঙুল তোলার জন্য এ কাহিনি বলা হয়নি। ওই জাতিগুলোরও একদিন একটা বর্তমান ছিল, তাদের মাঝে একজন রসূল ছিলেন, সাড়া দেওয়ার সময় ছিল। আমারও সেই সময় আছে। তাদের কাহিনি আজ সতর্কবাণী হয়ে শোনানো হয়। আমার পরে আমাকে নিয়ে কোন কাহিনি বলা হবে? আর আজ আমি কী করছি, যা সেই কাহিনি লিখে চলেছে?",
+    "pointsEn": [
+      "When a reminder reaches me again and again, do I hear the repetition as mercy or as nagging?",
+      "Do I read the end of past nations as a story about other people, or as news about where my own habits lead?",
+      "If people spoke of me after I am gone, what would the story be, and is it the one I want told?",
+      "Is there a truth I keep turning away simply because the people around me turn it away too?",
+      "When I read of a people condemned, do I look at my own heart first, before I think of anyone else?"
+    ],
+    "pointsBn": [
+      "একই উপদেশ যখন বারবার আমার কাছে ফিরে আসে, আমি কি সেটাকে রহমত হিসেবে শুনি, নাকি বিরক্তিকর খোঁচা মনে করি?",
+      "অতীত জাতিগুলোর পরিণতি পড়ে আমি কি ভাবি এ অন্য লোকের গল্প, নাকি বুঝি আমার নিজের অভ্যাসগুলো আমাকে কোথায় নিয়ে যাচ্ছে?",
+      "আমি চলে যাওয়ার পর মানুষ যদি আমার কথা বলে, সে কাহিনিটা কেমন হবে? আমি কি সেই কাহিনিই রেখে যেতে চাই?",
+      "এমন কোনো সত্য কি আছে, যা আমি বারবার ফিরিয়ে দিই শুধু এ কারণে যে আশপাশের সবাই তা ফিরিয়ে দেয়?",
+      "কোনো জাতির ধ্বংসের কথা পড়লে আমি কি অন্য কারও কথা ভাবার আগে নিজের অন্তরের দিকে তাকাই?"
+    ],
+    "lessonEn": "Messengers came one after another and were denied until their nations became mere stories. Answer the reminder while the time is yours, and live so that your story is a good one.",
+    "lessonBn": "একের পর এক রসূল এসেছেন, প্রত্যাখ্যাত হয়েছেন, আর তাদের জাতিগুলো শুধু কাহিনি হয়ে রয়ে গেছে। সময় থাকতেই উপদেশে সাড়া দিন, আর এমনভাবে বাঁচুন যেন আপনার কাহিনিটা সুন্দর হয়।"
   }
 };
 
