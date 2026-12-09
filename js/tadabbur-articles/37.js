@@ -627,6 +627,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words, One Exception",
+          "bn": "সাত শব্দে একটি ব্যতিক্রম"
+        },
+        "p": [
+          {
+            "en": "Illa man khatifa al-khatfata fa-atba'ahu shihabun thaqib: except whoever snatches a snatch, and a piercing flame follows him. Seven Arabic words, and the first, illa, except, turns back on what came before. In 37:6 and 37:7 Allah adorned the nearest heaven with the stars and made them a guard against every rebellious devil. In 37:8 the devils cannot listen to the exalted assembly and are pelted from every side. Verse 37:9 adds that they are driven off and have a lasting punishment; it is only pointed to here.",
+            "bn": "ইল্লা মান খাতিফাল খাতফাতা ফাআতবাআহু শিহাবুন সাকিব: তবে কেউ ছোঁ মেরে কিছু নিলে এক ভেদকারী শিখা তার পিছু নেয়। আরবিতে সাতটি শব্দ। প্রথম শব্দ ইল্লা, অর্থাৎ তবে, আগের কথার দিকে ফিরে তাকায়। ৩৭:৬ ও ৩৭:৭ আয়াতে আল্লাহ নিকটতম আসমানকে তারকা দিয়ে সাজিয়েছেন, আর সেগুলোকে বানিয়েছেন প্রত্যেক বিদ্রোহী শয়তান থেকে পাহারা। ৩৭:৮ আয়াতে শয়তানরা উচ্চতর সভার কথা শুনতে পারে না, আর চারদিক থেকে তাদের দিকে ছুড়ে মারা হয়। ৩৭:৯ আয়াত যোগ করে, তাদের তাড়িয়ে দেওয়া হয় আর তাদের জন্য আছে স্থায়ী শাস্তি। সে আয়াতের দিকে এখানে শুধু ইঙ্গিত করা হলো।"
+          },
+          {
+            "en": "Much that surrounds this verse is told in this module's article on 37:8: the devils stacked one above another, the word passed down to a soothsayer, Ibn 'Abbas's (RA) report of their old seats in the sky, and Ma'arif al-Qur'an's two aims for the passage. None of it is repeated. This article keeps to what is left: what the exception lets through, what the snatch is, what the flame is and does, and why the devils keep coming back.",
+            "bn": "এ আয়াতের চারপাশের অনেক কথা এই মডিউলে ৩৭:৮ আয়াতের লেখায় আগেই বলা হয়েছে। শয়তানরা কীভাবে একজনের ওপর আরেকজন সারি বাঁধে, কথাটা কীভাবে নিচে নামতে নামতে গণকের কাছে পৌঁছায়, আকাশে তাদের একসময়ের বসার জায়গা নিয়ে ইবন আব্বাস (রাঃ)-এর বর্ণনা, আর পুরো অংশটির জন্য মাআরিফুল কুরআনের দেখানো দুটি উদ্দেশ্য, সবই সেখানে আছে। এখানে তার কিছুই আবার আনা হলো না। এ লেখা থাকবে বাকি কথাগুলোতে: ব্যতিক্রমটা কাকে ছাড় দেয়, ছোঁ মারাটা কী, শিখাটা কী আর তা কী করে, আর শয়তানরা কেন বারবার ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Excepted From What?",
+          "bn": "ব্যতিক্রম কোন কথা থেকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens with the exception itself and gives two views of it. In the first, it is excepted from wa-yuqdhafuna min kulli janib, they are pelted from every side, in 37:8: the devils are driven back on every side, except whoever snatches, and he is followed by a flame. The second he brings with qila, it is said: the exception refers to matters other than revelation, because 26:212 says they are barred from the hearing. On that view, whatever a devil steals, it is never the revelation itself.",
+            "bn": "কুরতুবী শুরুতেই ব্যতিক্রমটা নিয়ে কথা বলেন, আর এর দুটি ব্যাখ্যা দেন। প্রথম ব্যাখ্যায় ব্যতিক্রমটা ৩৭:৮ আয়াতের ওয়া ইউকযাফূনা মিন কুল্লি জানিব থেকে, অর্থাৎ চারদিক থেকে তাদের দিকে ছুড়ে মারা হয়। মানে, শয়তানদের সবদিক থেকে হটিয়ে দেওয়া হয়, শুধু যে ছোঁ মেরে নেয় সে বাদে, আর তার পিছু নেয় শিখা। দ্বিতীয় ব্যাখ্যাটি তিনি আনেন কীলা দিয়ে, অর্থাৎ 'বলা হয়'। এ মতে ব্যতিক্রমটা ওহী ছাড়া অন্য বিষয়ের বেলায়, কারণ ২৬:২১২ আয়াত বলে, তাদের শোনা থেকে সরিয়ে রাখা হয়েছে। তাহলে শয়তান যা-ই চুরি করুক, তা কখনো ওহী নয়।"
+          },
+          {
+            "en": "On that second view, al-Qurtubi goes on, one of them steals something of what the angels discuss among themselves about what will happen in the world, before the people of the earth know it. He puts this down to the lightness of the devils' bodies, and says they are then pelted with flames. As-Sa'di reads the exception from the other side: had Allah not made it, the passage would show that the devils hear nothing at all. Al-Qurtubi gives the first as his gloss and the second with qila; both stand here.",
+            "bn": "কুরতুবী এরপর দ্বিতীয় মতটা খুলে বলেন। দুনিয়াতে কী ঘটবে, তা নিয়ে ফেরেশতারা নিজেদের মধ্যে আলোচনা করেন, জমিনের মানুষ জানার আগেই। শয়তানদের একজন সে আলোচনার কিছু অংশ চুরি করে নেয়। এর কারণ হিসেবে তিনি বলেন শয়তানদের শরীরের হালকা হওয়ার কথা, আর জানান, তখনই তাদের দিকে শিখা ছোড়া হয়। সা'দী ব্যতিক্রমটা পড়েন অন্য দিক থেকে। আল্লাহ এ ব্যতিক্রম না রাখলে পুরো অংশ থেকে বোঝা যেত, শয়তানরা কিছুই শোনে না। কুরতুবী প্রথম মতটিকে নিজের ব্যাখ্যা হিসেবে বলেন, দ্বিতীয়টি আনেন কীলা দিয়ে। এখানে দুটোই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Taken on the Run",
+          "bn": "দৌড়ের মধ্যে কেড়ে নেওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "Khatifa is about speed. Al-Qurtubi defines al-khatf as akhdh ash-shay' bi-sur'a, taking a thing quickly, and notes that the verb has been read with several vowelings. The forms with a doubled ta', he explains, come from ikhtatafa: the ta was merged into the ta', its sister letter, and its vowel passed to the kha; a kasra there comes where two quiet letters meet. The Arabic text in this app reads khatifa. For a reader the point is the haste: this is a grab in passing, not a hearing.",
+            "bn": "খাতিফা শব্দের মূল কথা দ্রুততা। কুরতুবী খাতফ-এর সংজ্ঞা দেন: আখযুশ শাই' বিসুর'আ, কোনো কিছু তাড়াতাড়ি নিয়ে নেওয়া। তিনি জানান, ক্রিয়াটি কয়েক রকম হরকতে পড়া হয়েছে। যেসব রূপে তোয়া অক্ষরে তাশদীদ আছে, সেগুলো এসেছে ইখতাতাফা থেকে। তা অক্ষরটি তার কাছাকাছি অক্ষর তোয়ার ভেতরে মিশে গেছে, আর তার হরকত সরে গেছে খা-এর ওপর। খা-তে যের দিলে তা আসে দুটি সাকিন অক্ষর পাশাপাশি পড়ায়। এই অ্যাপের আরবি পাঠে আছে খাতিফা। পাঠকের জন্য আসল কথা তাড়াহুড়োটা। এ হলো চলতে চলতে ছিনিয়ে নেওয়া, মন দিয়ে শোনা নয়।"
+          },
+          {
+            "en": "The commentators then name what is snatched. At-Tabari glosses the phrase as illa man istaraqa as-sam' minhum, except one of them who steals a hearing. Al-Baghawi says he filched the word from the angels' speech by stealth. Ibn Kathir and al-Muyassar call al-khatfa the word itself, which, al-Muyassar adds, he hears from the sky in haste. As-Sa'di speaks of the single word, taken secretly and by theft. The parallel in 15:18, which Ibn Kathir quotes, uses at-Tabari's very verb: except one who steals a hearing.",
+            "bn": "কী ছিনিয়ে নেওয়া হয়, তাফসীরকারেরা এরপর তার নাম বলেন। তাবারী বাক্যাংশটির ব্যাখ্যা দেন: ইল্লা মানিসতারাকাস সাম'আ মিনহুম, তাদের মধ্যে যে চুরি করে কিছু শুনে নেয়, সে বাদে। বাগাভী বলেন, সে ফেরেশতাদের কথা থেকে গোপনে কথাটি সরিয়ে নিয়েছে। ইবন কাসীর আর মুয়াসসারের কাছে খাতফা মানে কথাটিই। মুয়াসসার যোগ করে, সে কথাটি আকাশ থেকে শোনে তাড়াহুড়ো করে। সা'দী বলেন একটিমাত্র কথার কথা, যা নেওয়া হয় লুকিয়ে, চুরি করে। ইবন কাসীর ১৫:১৮ আয়াতের যে সমান্তরাল উদ্ধৃত করেন, সেখানে তাবারীর ক্রিয়াটিই আছে: তবে যে চুরি করে শোনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bright, Kindled, Piercing",
+          "bn": "উজ্জ্বল, জ্বলন্ত, ভেদকারী"
+        },
+        "p": [
+          {
+            "en": "Fa-atba'ahu: and it followed him. Al-Baghawi glosses it as lahiqahu, it caught up with him. The pursuer is a shihab, a flame, and it is thaqib. At-Tabari's own gloss is mudi' mutawaqqid, shining and blazing, and he says the people of interpretation said the like. Qatada, in his chain, says the flame is of fire and its thuqub is its light. As-Suddi says: a shining flame that burns him when it is thrown. Ibn Kathir gives mustanir, lit up, and al-Baghawi a bright, strong star that does not miss him.",
+            "bn": "ফাআতবাআহু: আর তা তার পিছু নিল। বাগাভী এর ব্যাখ্যা দেন লাহিকাহু, তাকে গিয়ে ধরে ফেলল। যে পিছু নেয়, সে এক শিহাব, অর্থাৎ শিখা, আর তা সাকিব। তাবারীর নিজের ব্যাখ্যা মুদী' মুতাওয়াক্কিদ, উজ্জ্বল ও দাউদাউ জ্বলন্ত। তিনি বলেন, তাফসীরের আলেমরাও এমনই বলেছেন। তাঁর সনদে কাতাদা বলেন, শিখাটি আগুনের, আর তার সুকূব মানে তার আলো। সুদ্দী বলেন: উজ্জ্বল এক শিখা, যা ছোড়া হলে তাকে পুড়িয়ে দেয়। ইবন কাসীর বলেন মুসতানীর, আলোকিত। বাগাভী বলেন, উজ্জ্বল ও শক্তিশালী এক তারকা, যা তাকে ফসকায় না।"
+          },
+          {
+            "en": "Three shades of thaqib run through the sources. Most say bright: al-Qurtubi glosses the phrase as shining from ad-Dahhak, al-Hasan and others, then names al-Hasan, Mujahid and Abu Mijlaz for thaqib alone. Others say kindled: Ibn Zayd, in at-Tabari, calls thaqib the one set alight, as a man says athqib naraka, kindle your fire; al-Qurtubi gives the same from Zayd ibn Aslam, and quotes al-Kisa'i that a fire thaqabat when it caught. The third is 'Ata' in al-Baghawi: the star is called thaqib because it pierces them.",
+            "bn": "উৎসগুলোতে সাকিব শব্দের তিনটি অর্থ পাওয়া যায়। বেশিরভাগের মতে এর অর্থ উজ্জ্বল। কুরতুবী যাহহাক, হাসান ও আরও কয়েকজনের সূত্রে পুরো বাক্যাংশের অর্থ করেন উজ্জ্বল। তারপর শুধু সাকিব শব্দের জন্য আবার নাম নেন হাসান, মুজাহিদ ও আবু মিজলাযের। অন্যদের মতে অর্থ জ্বালানো। তাবারীর বর্ণনায় ইবন যায়দ বলেন, সাকিব মানে যাতে আগুন ধরানো হয়েছে, যেমন মানুষ বলে আসকিব নারাকা, তোমার আগুন জ্বালাও। কুরতুবী যায়দ ইবন আসলাম থেকে একই কথা আনেন, আর কিসাঈ থেকে উদ্ধৃত করেন, আগুন ধরে উঠলে বলা হয় সাকাবাত। তৃতীয় অর্থ বাগাভীর বর্ণনায় আতার কথা: তারকাটিকে সাকিব বলা হয়, কারণ তা তাদের ভেদ করে।"
+          },
+          {
+            "en": "Al-Qurtubi also says which lights these are: the stars that pelt are the ones people see shooting down. An-Naqqash and Makki, he reports, said they are not the stars that run their courses in the sky, whose motion is not seen, while the pelting ones are seen to move because they are near us. Ma'arif al-Qur'an calls the flame a meteor and cites Tantawi's Tafsir al-Jawahir on meteor swarms. Those discussions stay with their authors. This article draws no astronomy from the verse and offers none as its proof.",
+            "bn": "এগুলো কোন আলো, কুরতুবী তাও বলেন। যে তারকা ছুড়ে মারা হয়, তা হলো মানুষ যা খসে পড়তে দেখে। তিনি জানান, নাক্কাশ ও মাক্কী বলেছেন, এগুলো আকাশে নিজ কক্ষপথে চলা তারকা নয়, কারণ সেগুলোর চলা চোখে পড়ে না। আর ছুড়ে মারা তারকার চলা চোখে পড়ে, কারণ সেগুলো আমাদের কাছে। মাআরিফুল কুরআন শিখাটিকে উল্কা বলে, আর উল্কার ঝাঁক নিয়ে তানতাবীর তাফসীর আল-জাওয়াহির থেকে উদ্ধৃতি দেয়। সে আলোচনা যার যার নিজের। এ লেখা আয়াত থেকে কোনো জ্যোতির্বিজ্ঞান বের করে না, আর তাকে আয়াতের প্রমাণ হিসেবেও দাঁড় করায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Burned, Maimed or Killed",
+          "bn": "পোড়ে, পঙ্গু হয়, নাকি মরে"
+        },
+        "p": [
+          {
+            "en": "Does the flame kill the devil it reaches? The sources do not agree. At-Tabari relays from Ibn 'Abbas (RA), through his chain, that they are not killed by the flame and do not die; it burns them without killing, and it deranges and maims them without killing. Al-Qurtubi gives the same from Ibn 'Abbas in brief: it burns them without death. He also records, with qila, a further picture: the fiery stars follow them until they bring them down into the sea.",
+            "bn": "শিখা যে শয়তানকে ধরে, সে কি মারা যায়? উৎসগুলো এ বিষয়ে একমত নয়। তাবারী তাঁর সনদে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, শিখায় তারা নিহত হয় না, মরেও না। শিখা তাদের পোড়ায়, কিন্তু মারে না। তাদের বুদ্ধি বিগড়ে দেয়, অঙ্গহানি ঘটায়, তবু মারে না। কুরতুবী ইবন আব্বাস থেকে একই কথা সংক্ষেপে আনেন: তাদের পোড়ায়, মৃত্যু ঘটায় না। তিনি কীলা দিয়ে আরেকটি ছবিও উল্লেখ করেন। আগুনের তারকাগুলো তাদের পিছু ধাওয়া করে, শেষে সমুদ্রে ফেলে দেয়।"
+          },
+          {
+            "en": "Al-Baghawi's gloss runs another way. The flame is a star that does not miss him, and it kills him, or burns him, or deranges him. He sets the three side by side with or, and does not rank them. So Ibn 'Abbas, as two commentators relay him, says the flame harms but does not kill, while al-Baghawi's list includes killing. What befalls a hidden creation beyond our sight is not something this article can settle, and it leaves the two views as they stand.",
+            "bn": "বাগাভীর ব্যাখ্যা অন্য দিকে যায়। শিখাটি এমন এক তারকা, যা তাকে ফসকায় না। তা তাকে মেরে ফেলে, অথবা পুড়িয়ে দেয়, অথবা তার বুদ্ধি বিগড়ে দেয়। 'অথবা' দিয়ে তিনটিকে তিনি পাশাপাশি রাখেন, কোনোটিকে আগে-পরে করেন না। তাহলে দুজন তাফসীরকারের বর্ণনায় ইবন আব্বাস বলেন, শিখা ক্ষতি করে, কিন্তু মারে না। আর বাগাভীর তালিকায় মেরে ফেলাও আছে। আমাদের চোখের আড়ালের এক সৃষ্টির কী ঘটে, এ লেখা তার মীমাংসা করতে পারে না। দুটি মত যেমন আছে, তেমনই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Caught, or Already Gone",
+          "bn": "ধরা পড়ে, নয়তো আগেই পার"
+        },
+        "p": [
+          {
+            "en": "Fa-atba'ahu does not say when the flame arrives, and the commentators fill the gap with two outcomes. As-Sa'di puts them most sharply. Sometimes the flame overtakes the devil before he can pass the word to his allies, and then the news of the sky is cut off. Sometimes he tells it before the flame reaches him. Ibn Kathir and al-Muyassar give the same two cases, and say that when the word is passed in time, it is passed bi-qadar Allah, by Allah's decree. Even the escape, on their reading, does not lie outside His decree.",
+            "bn": "শিখা কখন পৌঁছায়, ফাআতবাআহু তা বলে না। তাফসীরকারেরা ফাঁকটা ভরেন দুটি পরিণতি দিয়ে। সা'দী কথাটা বলেন সবচেয়ে স্পষ্ট করে। কখনো শয়তান তার দোসরদের কাছে কথাটা পৌঁছানোর আগেই শিখা তাকে ধরে ফেলে, তখন আকাশের খবর সেখানেই কেটে যায়। কখনো শিখা পৌঁছানোর আগেই সে খবরটা বলে দেয়। ইবন কাসীর আর মুয়াসসার একই দুটি অবস্থার কথা বলেন। তাঁরা জানান, কথাটা সময়মতো চালান হয়ে গেলে তা হয় বিকাদরিল্লাহ, আল্লাহর তাকদীরে। তাঁদের ব্যাখ্যায় বেঁচে যাওয়াটাও তাঁর তাকদীরের বাইরে নয়।"
+          },
+          {
+            "en": "What then reaches the soothsayers, as-Sa'di, al-Muyassar and al-Qurtubi agree, is one true word with a hundred lies told alongside it. As-Sa'di says they put the lies about on the strength of the word heard from the sky, and al-Qurtubi that the ignorant then believe the whole. The narration itself is in the article on 37:8. Al-Qurtubi adds that when Allah brought Islam the sky was guarded with severity, so that no listening devil got away at all. Whether the pelting began then or only grew stricter is set out in the article on 72:8.",
+            "bn": "এরপর গণকদের কাছে যা পৌঁছায়, সে বিষয়ে সা'দী, মুয়াসসার ও কুরতুবী একমত: একটি সত্য কথা, আর তার সঙ্গে বলা একশো মিথ্যা। সা'দী বলেন, আকাশ থেকে শোনা ওই কথাটির জোরেই তারা মিথ্যাগুলো চালু করে দেয়। কুরতুবী বলেন, তখন অজ্ঞ লোকেরা সবটাই বিশ্বাস করে বসে। এ ছবির পেছনের বর্ণনাটি আছে ৩৭:৮ আয়াতের লেখায়। কুরতুবী আরও বলেন, আল্লাহ যখন ইসলাম নিয়ে এলেন, আকাশে কড়া পাহারা বসল। কান পাতা কোনো শয়তান আর পালিয়ে বাঁচতে পারল না। শিখা ছোড়া তখনই শুরু হলো, নাকি শুধু আরও কঠোর হলো, সে আলোচনা আছে ৭২:৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Star Thrown Among Companions",
+          "bn": "সাহাবীদের মাঝে খসে পড়া তারা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi says that sound hadiths were narrated on this subject, and points to two he gave under Surat Saba', each graded hasan sahih by at-Tirmidhi. The first, from Abu Hurayra (RA), Jami' at-Tirmidhi 3223, tells of the angels' wings and of the devils one above another; the same account, in al-Bukhari's wording, is in the article on 37:8. The second, Jami' at-Tirmidhi 3224, is from Ibn 'Abbas (RA) and reaches this verse by al-Qurtubi's pointer. It is quoted here whole, in the Dar-us-Salam English, across three paragraphs.",
+            "bn": "কুরতুবী বলেন, এ বিষয়ে সহীহ হাদীস বর্ণিত হয়েছে। তিনি এমন দুটির দিকে ইঙ্গিত করেন, যা তিনি সূরা সাবায় এনেছেন। তিরমিযী দুটিকেই হাসান সহীহ বলেছেন। প্রথমটি আবু হুরাইরা (রাঃ) থেকে, জামে তিরমিযী ৩২২৩। এতে আছে ফেরেশতাদের ডানার কথা, আর শয়তানদের একজনের ওপর আরেকজন থাকার কথা। একই ঘটনা বুখারীর ভাষায় আছে ৩৭:৮ আয়াতের লেখায়। দ্বিতীয়টি জামে তিরমিযী ৩২২৪, ইবন আব্বাস (রাঃ) থেকে। কুরতুবীর ইঙ্গিত ধরে তা এ আয়াতে আসে। নিচের তিনটি অনুচ্ছেদে পুরো হাদীসটি দেওয়া হলো, আরবি থেকে আমাদের নিজেদের অনুবাদে।"
+          },
+          {
+            "en": "\"We were with the Messenger of Allah (ﷺ), while he was sitting with a group of his Companions, when they saw a glowing shooting star. The Messenger of Allah (ﷺ) said: 'When you saw the likes of this during Jahiliyyah, what would you say about it?' They said: 'We would say that a great man died, or that a great man has been born.' The Messenger of Allah (ﷺ) said: 'It is not shot due to the death of anyone, nor his coming into life.",
+            "bn": "\"একদিন আল্লাহর রাসূল ﷺ তাঁর একদল সাহাবীর সঙ্গে বসে ছিলেন। এমন সময় একটি তারা ছোড়া হলো, আর তা জ্বলে উঠে আলো ছড়াল। আল্লাহর রাসূল ﷺ বললেন: জাহেলি যুগে এমন কিছু দেখলে তোমরা কী বলতে? তাঁরা বললেন: আমরা বলতাম, কোনো বড় মানুষ মারা যাবেন, অথবা কোনো বড় মানুষ জন্ম নেবেন। আল্লাহর রাসূল ﷺ বললেন: কারও মৃত্যু বা কারও জীবনের জন্য তা ছোড়া হয় না।"
+          },
+          {
+            "en": "\"Rather when our Lord [Blessed is His Name and Most High] decrees a matter, He is glorified by the bearers of the Throne. Then He is glorified by the inhabitants who are below them, then those below them, until such glorification reaches this Heaven. Then the inhabitants of the sixth Heaven ask the inhabitants of the seventh Heaven: \"What did your Lord say?\" He said: 'So they inform them; then the inhabitants of each Heaven seek the information, until the news is conveyed to the inhabitants of the Heavens of the earth.",
+            "bn": "\"বরং আমাদের মহান রব যখন কোনো বিষয়ের ফয়সালা করেন, আরশ বহনকারী ফেরেশতারা তাঁর তাসবীহ পাঠ করেন। তারপর তাসবীহ পাঠ করেন তাঁদের নিচের আসমানের বাসিন্দারা, তারপর তাঁদের নিচের বাসিন্দারা। এভাবে তাসবীহ এসে পৌঁছায় এই আসমান পর্যন্ত। তারপর ষষ্ঠ আসমানের বাসিন্দারা সপ্তম আসমানের বাসিন্দাদের জিজ্ঞেস করেন: তোমাদের রব কী বললেন? তিনি বললেন: তাঁরা তাঁদের জানিয়ে দেন। এরপর প্রত্যেক আসমানের বাসিন্দারা খবরটা জানতে চান। শেষে খবর পৌঁছায় নিকটতম আসমানের বাসিন্দাদের কাছে।"
+          },
+          {
+            "en": "\"The Shayatin try to overhear so they are shot at, so they cast it down to their friends. Whatever they came with is true, as it is, but they distort it and add to it.'\" At-Tirmidhi says: this hadith is hasan sahih. Its Arabic uses the verse's own root: takhtatifu ash-shayatin as-sam', the devils snatch the hearing. Two things follow. A shooting star, the Prophet ﷺ said, is thrown for no one's death or birth, so it is no omen. And the word as heard is true; the harm lies in the twisting and the adding.",
+            "bn": "\"আর শয়তানরা ছোঁ মেরে শুনে নেয়, তখন তাদের দিকে ছোড়া হয়। তারা সেটা ছুড়ে দেয় তাদের বন্ধুদের কাছে। হুবহু যা নিয়ে আসে, তা সত্য। কিন্তু তারা তা বিকৃত করে, আর তাতে বাড়িয়ে বলে।\" (আমাদের অনুবাদ) তিরমিযী বলেন: হাদীসটি হাসান সহীহ। এর আরবিতে এ আয়াতেরই ধাতু আছে: তাখতাতিফুশ শায়াতীনুস সাম'আ, শয়তানরা শোনা কথা ছোঁ মেরে নেয়। এখান থেকে দুটি কথা পাওয়া যায়। নবী ﷺ বলেছেন, খসে পড়া তারা কারও মৃত্যু বা জন্মের জন্য ছোড়া হয় না, তাই তা কোনো লক্ষণ নয়। আর যে কথাটা শোনা হয়েছে, তা সত্য। ক্ষতিটা হয় বিকৃতি আর বাড়িয়ে বলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like a Rider on the Sea",
+          "bn": "সাগরে পাড়ি দেওয়া যাত্রীর মতো"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi answers a question the verse invites. If the flame does not miss, why do the devils keep trying? They return to stealing a hearing, he says, even though they know they will not reach it, out of greed for safety and for getting what they want, ka-rakib al-bahr, like a rider on the sea. He leaves the likeness unexplained. Its plain sense is that a sea traveller knows ships are lost and sails all the same, each time hoping that this voyage will come home.",
+            "bn": "আয়াতটি যে প্রশ্ন জাগায়, বাগাভী তার জবাব দেন। শিখা যদি ফসকায়ই না, শয়তানরা বারবার চেষ্টা করে কেন? তিনি বলেন, তারা জানে সেখানে পৌঁছাতে পারবে না, তবু চুরি করে শুনতে ফিরে যায়। নিরাপদে বেঁচে যাওয়ার আর মতলব হাসিলের লোভে। কা-রাকিবিল বাহর, সাগরে পাড়ি দেওয়া যাত্রীর মতো। উপমাটা তিনি খুলে বলেন না। সোজা অর্থ এই: সাগরের যাত্রী জানে জাহাজ ডোবে, তবু সে পাড়ি দেয়। প্রতিবার আশা করে, এবারের যাত্রাটা নিরাপদে ঘরে ফিরবে।"
+          },
+          {
+            "en": "A reader may recognise the wager. A person goes back to a sin that has burned him before, or to a shortcut he knows ends badly, and tells himself that this time he will slip through. The verse answers that hope with one small word, fa-atba'ahu: and it followed him. What Allah has guarded does not become unguarded because someone keeps trying. The honest course is to stop reaching, and to turn the same persistence towards what He has opened: His revelation, His command, and the door of repentance.",
+            "bn": "এই বাজির খেলা পাঠকের অচেনা নয়। মানুষ এমন গুনাহর কাছে ফিরে যায়, যা আগেও তাকে পুড়িয়েছে। কিংবা এমন শর্টকাট ধরে, যার শেষ খারাপ বলে সে জানে। আর নিজেকে বোঝায়, এবার ফসকে বেরিয়ে যাবে। আয়াত সে আশার জবাব দেয় ছোট্ট একটি শব্দে, ফাআতবাআহু: আর তা তার পিছু নিল। আল্লাহ যা পাহারায় রেখেছেন, কেউ বারবার চেষ্টা করলেই তা অরক্ষিত হয়ে যায় না। সৎ পথ হলো হাত গুটিয়ে নেওয়া। আর সেই নাছোড় চেষ্টাটা লাগানো তাঁর খুলে দেওয়া পথে: তাঁর ওহী, তাঁর হুকুম, আর তওবার দরজায়।"
+          },
+          {
+            "en": "One plain note belongs here, as it did in the article on 37:8. The verse describes devils, a hidden creation, chased from the sky. It describes no human being, and it licenses no accusation of sorcery or devilry against anyone. What it gives a reader is twofold: no cause to fear omens in the sky, which by the report above fall for no one's death or birth, and every reason to leave the unseen with Allah, who has not left it lying open for any thief to pick up.",
+            "bn": "৩৭:৮ আয়াতের লেখার মতো এখানেও একটা কথা সোজাসুজি বলা দরকার। আয়াতটি শয়তানদের কথা বলছে, যারা চোখের আড়ালের এক সৃষ্টি, আকাশ থেকে যাদের তাড়িয়ে দেওয়া হয়। কোনো মানুষের বর্ণনা এখানে নেই। কারও বিরুদ্ধে জাদু বা শয়তানির অভিযোগ তোলার কোনো অনুমতি আয়াতটি দেয় না। পাঠককে আয়াতটি দেয় দুটি জিনিস। ওপরের বর্ণনা অনুযায়ী খসে পড়া তারা কারও মৃত্যু বা জন্মের জন্য পড়ে না, তাই আকাশের লক্ষণ দেখে ভয় পাওয়ার কারণ নেই। আর গায়েবের বিষয় আল্লাহর হাতে ছেড়ে দেওয়ার পুরো কারণ আছে। তিনি তা খোলা ফেলে রাখেননি যে কোনো চোর কুড়িয়ে নেবে।"
+          }
+        ]
+      }
+    ]
+  },
   "37:11": {
     "sections": [
       {

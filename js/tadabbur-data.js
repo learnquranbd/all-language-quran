@@ -51969,6 +51969,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leading others astray and following them into it are both answered for. Weigh what you invite others to, and test what you are invited to, before a shared sin becomes a shared punishment.",
     "lessonBn": "অন্যকে পথভ্রষ্ট করা আর পথভ্রষ্টকে অনুসরণ করা, দুটোরই জবাব দিতে হবে। শরিকানা গুনাহ শরিকানা শাস্তি হয়ে ওঠার আগেই ভেবে দেখুন অন্যকে কীসের দিকে ডাকছেন, আর আপনাকে যেদিকে ডাকা হচ্ছে তা যাচাই করে নিন।"
+  },
+  "37:10": {
+    "reflectionEn": "A devil climbs towards the talk of the angels, catches one word, and turns to run. The verse allows him that much and no more: he snatches, and a bright flame follows him. Sometimes it reaches him before the word goes anywhere; when it does not, the word arrives below wrapped in lies. And still the devils come back, though they know how it ends, hoping that this time they will slip through. I know that hope. It is the voice that says this sin will be the one without a cost, this shortcut the one that finally works. The verse shows that hope for what it is. What do I keep reaching for, knowing what follows the reach?",
+    "reflectionBn": "এক শয়তান ফেরেশতাদের কথাবার্তার দিকে উঠে যায়, একটা কথা ধরে ফেলে, তারপর পালাতে থাকে। আয়াত তাকে এর বেশি কিছু দেয় না। সে ছোঁ মেরে নেয়, আর এক উজ্জ্বল শিখা তার পিছু নেয়। কখনো কথাটা কোথাও পৌঁছানোর আগেই শিখা তাকে ধরে ফেলে। না ধরলে কথাটা নিচে পৌঁছায় মিথ্যায় মোড়া হয়ে। তবু শয়তানরা বারবার ফিরে আসে। শেষটা কী হবে তারা জানে, তবু আশা করে, এবার হয়তো ফসকে বেরিয়ে যাওয়া যাবে। এই আশাটা আমার চেনা। ভেতরের সেই গলা বলে, এই গুনাহটার কোনো দাম দিতে হবে না, এই শর্টকাটটা এবার ঠিকই কাজে লাগবে। আয়াতটি সেই আশার আসল চেহারা দেখিয়ে দেয়। জেনেশুনেও কোন জিনিসের দিকে আমি বারবার হাত বাড়াই, যদিও জানি হাত বাড়ালে পেছনে কী ধেয়ে আসে?",
+    "pointsEn": [
+      "Which habit do I keep returning to, though I already know how it ended every time before?",
+      "When I tell myself that this time will be different, what am I counting on: Allah's leave, or only my own luck?",
+      "Have I ever let one true detail persuade me to accept a whole story I never checked?",
+      "When I hear a claim about what is hidden, do I ask where it came from before I believe it or pass it on?",
+      "Do I read strange events in the sky or in my life as omens, or leave the unseen to the One who knows it?"
+    ],
+    "pointsBn": [
+      "কোন অভ্যাসের কাছে আমি বারবার ফিরে যাই, যদিও জানি আগের প্রতিবার তার শেষটা কী হয়েছিল?",
+      "নিজেকে যখন বলি এবার অন্যরকম হবে, তখন আমি কিসের ভরসা করি: আল্লাহর অনুমতির, নাকি শুধু নিজের ভাগ্যের?",
+      "একটা সত্য খুঁটিনাটি দেখে কি কখনো এমন পুরো কাহিনি মেনে নিয়েছি, যার বাকিটা আমি কখনো যাচাই করিনি?",
+      "গোপন কোনো বিষয়ে দাবি শুনলে, বিশ্বাস করার বা অন্যকে বলার আগে কি জিজ্ঞেস করি কথাটা এল কোথা থেকে?",
+      "আকাশে বা নিজের জীবনে অদ্ভুত কিছু ঘটলে আমি কি তাকে কুলক্ষণ বা সুলক্ষণ ধরে নিই, নাকি গায়েবের বিষয় ছেড়ে দিই তাঁর হাতে, যিনি তা জানেন?"
+    ],
+    "lessonEn": "What Allah keeps hidden is guarded, and whoever snatches at it is pursued. Do not keep returning to what you know ends in loss, hoping that this time you will escape.",
+    "lessonBn": "আল্লাহ যা গোপন রেখেছেন তা পাহারায় ঘেরা, যে ছোঁ মেরে নিতে চায় তার পিছু ধাওয়া করা হয়। যা ক্ষতিতে শেষ হয় বলে জানেন, এবার বেঁচে যাবেন এই আশায় বারবার তার কাছে ফিরে যাবেন না।"
   }
 };
 
