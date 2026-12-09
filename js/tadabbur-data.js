@@ -43679,6 +43679,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Put first what Allah put first: worship Him alone, honour your parents, trust Him with provision, keep far from indecency, and hold sacred every life He made sacred.",
     "lessonBn": "আল্লাহ যা আগে রেখেছেন, আপনিও তা আগে রাখুন: শুধু তাঁরই ইবাদত করুন, বাবা-মাকে সম্মান করুন, রিযিকের ব্যাপারে তাঁর উপর ভরসা রাখুন, অশ্লীলতা থেকে দূরে থাকুন, আর তিনি যে প্রাণকে পবিত্র করেছেন তাকে পবিত্র জানুন।"
+  },
+  "6:164": {
+    "reflectionEn": "People sometimes offer to carry the consequences for you: do it our way, and if anything goes wrong, it is on us. The verse answers in three steps. First a question: should I seek a lord other than Allah, when He is the Lord of everything? Then a rule: every soul earns only against itself, and no one carrying a load will carry another's. Then a meeting: you will all return to your Lord, and He will tell you about what you used to dispute. No promise from a friend, an employer or a crowd can move a sin from my record to theirs. So whose assurance am I leaning on when I do what I know is wrong, and whose load am I quietly blaming for my own?",
+    "reflectionBn": "মানুষ কখনো কখনো আপনার হয়ে দায় নিতে চায়: আমাদের মতো করে চলো, কিছু হলে সেটা আমাদের ঘাড়ে। আয়াতটি তিন ধাপে এর জবাব দেয়। প্রথমে একটি প্রশ্ন: আল্লাহ যখন সবকিছুর রব, তখন কি আমি তাঁকে ছেড়ে অন্য রব খুঁজব? তারপর একটি নিয়ম: প্রত্যেকে যা কামায়, তার দায় তার নিজের ঘাড়েই পড়ে, আর কোনো ভারবাহী অন্যের ভার বইবে না। শেষে এক সাক্ষাতের কথা: তোমরা সবাই তোমাদের রবের কাছে ফিরবে, আর যে বিষয়ে তোমরা ঝগড়া করতে, তিনি তা জানিয়ে দেবেন। বন্ধু, মালিক বা ভিড়ের কোনো আশ্বাস আমার আমলনামার গুনাহ তাদের খাতায় সরাতে পারে না। তাহলে জেনেশুনে অন্যায় করার সময় আমি কার আশ্বাসে ভর দিই? আর নিজের বোঝার দোষ চুপচাপ কার ঘাড়ে চাপাই?",
+    "pointsEn": [
+      "When someone tells me \"it is on me\", what am I really handing over, and what stays in my own record?",
+      "Is there a person, a group or a habit I trust to manage my affairs in a way only Allah can?",
+      "Have I blamed my parents, my family or my surroundings for a choice that was mine to make?",
+      "Have I led anyone, even in a small way, towards something I would not want to answer for on their behalf?",
+      "Which argument am I feeding now that I could leave for the Day He tells us what we differed over?"
+    ],
+    "pointsBn": [
+      "কেউ যখন বলে \"দায় আমার\", তখন আসলে আমি কী তুলে দিই, আর কী থেকে যায় আমার নিজের আমলনামায়?",
+      "এমন কোনো মানুষ, দল বা অভ্যাস কি আছে, যার হাতে আমি নিজের বিষয় এমনভাবে ছেড়ে দিই, যেভাবে কেবল আল্লাহর হাতে ছাড়া যায়?",
+      "যে সিদ্ধান্ত আমার নিজের ছিল, তার দোষ কি কখনো বাবা-মা, পরিবার বা পরিবেশের ঘাড়ে চাপিয়েছি?",
+      "অল্প হলেও কাউকে কি এমন কিছুর দিকে টেনেছি, যার জবাব তার হয়ে আমি দিতে চাইব না?",
+      "কোন তর্কটা আমি এখন জিইয়ে রাখছি, যা সেই দিনের জন্য রেখে দেওয়া যেত, যেদিন তিনি আমাদের মতভেদের কথা জানিয়ে দেবেন?"
+    ],
+    "lessonEn": "Rely on Allah alone and own your choices; no one's promise to carry your sin can move it, because each soul bears only its own load.",
+    "lessonBn": "কেবল আল্লাহর উপর ভরসা রাখুন আর নিজের সিদ্ধান্তের দায় নিজে নিন। কারও আশ্বাসে আপনার গুনাহ সরে যায় না, কারণ প্রত্যেকে কেবল নিজের বোঝাই বইবে।"
   }
 };
 

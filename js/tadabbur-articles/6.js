@@ -12598,5 +12598,149 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "6:164": {
+    "sections": [
+      {
+        "h": {
+          "en": "Come Back, and We Will Answer",
+          "bn": "ফিরে এসো, দায় আমাদের"
+        },
+        "p": [
+          {
+            "en": "Two declarations have just been made in the Prophet's ﷺ name, in 6:162 and 6:163, and this verse opens with another qul, say. At-Tabari names the audience: those who make idols equal with their Lord and call you to the worship of images and the footsteps of Shaytan. Al-Qurtubi classes the opening as a question carrying both affirmation and rebuke. The answer is already settled, and those who proposed the alternative stand reproached.",
+            "bn": "নবী ﷺ-এর মুখে এইমাত্র দুটি ঘোষণা এসেছে, ৬:১৬২ ও ৬:১৬৩ আয়াতে। এবার এই আয়াত শুরু হচ্ছে আরেকটি কুল দিয়ে: বলো। কাদের বলতে হবে, তাবারী জানিয়ে দেন: যারা মূর্তিকে তাদের রবের সমান বানায়, আর তোমাকে ডাকে প্রতিমাপূজা আর শয়তানের পদাঙ্ক অনুসরণের দিকে। কুরতুবীর মতে শুরুর প্রশ্নটিতে একসঙ্গে আছে স্বীকৃতি আদায় আর তিরস্কার। জবাব আগেই স্থির, আর যারা বিকল্পটা প্রস্তাব করেছিল, তিরস্কার তাদের দিকেই।"
+          },
+          {
+            "en": "Three reports are given for what lay behind it. Al-Qurtubi opens with a report introduced by ruwiya, it is narrated: the disbelievers told the Prophet ﷺ to return to their religion and worship their gods, and they would take on every consequence he feared in this world and the next. Al-Baghawi gives the gist: they used to say to him, return to our religion. Ma'arif al-Qur'an says the Makkans, al-Walid ibn al-Mughira among them, told the Prophet ﷺ and the Muslims to return and they would bear their sins.",
+            "bn": "এর পেছনে কী ছিল, সে বিষয়ে তিনটি বর্ণনা পাওয়া যায়। কুরতুবী প্রথমটি আনেন রুউইয়া, অর্থাৎ বর্ণিত আছে, শব্দ দিয়ে। কাফিররা নবী ﷺ-কে বলেছিল: আমাদের ধর্মে ফিরে এসো, আমাদের উপাস্যদের ইবাদত করো। দুনিয়া ও আখিরাতে তুমি যে পরিণামের ভয় করো, তার সব দায় আমরা নেব। বাগাভী মূল কথাটা দেন: তারা তাঁকে বলত, আমাদের ধর্মে ফিরে এসো। মাআরিফুল কুরআন বলে, মক্কার লোকেরা, তাদের মধ্যে ওয়ালীদ ইবনুল মুগীরাও ছিল, নবী ﷺ ও মুসলিমদের ফিরে আসতে বলত, আর বলত তাদের গুনাহের বোঝা তারাই বইবে।"
+          },
+          {
+            "en": "The second report names one man. Al-Baghawi and al-Qurtubi both relay from Ibn 'Abbas that al-Walid ibn al-Mughira used to say: follow my way and I will carry your burdens. Al-Qurtubi adds a third view under qila, it is said: the verse answered the Jahiliyya custom of seizing a man for the crime of his father, his son or his sworn ally. None of the three comes with a chain in these texts, and none is set above the others here.",
+            "bn": "দ্বিতীয় বর্ণনায় একজন মানুষের নাম আছে। বাগাভী ও কুরতুবী দুজনেই ইবন আব্বাস (রাঃ) থেকে আনেন যে ওয়ালীদ ইবনুল মুগীরা বলত: আমার পথ ধরো, তোমাদের বোঝা আমি বইব। এরপর কুরতুবী কীলা, অর্থাৎ বলা হয়, শব্দ দিয়ে তৃতীয় একটি মত জুড়ে দেন। জাহিলি যুগে বাবা, ছেলে বা মিত্রের অপরাধে একজন মানুষকে পাকড়াও করার রীতি ছিল, আয়াতটি তার জবাব। এই তিনটি বর্ণনার কোনোটিই এসব গ্রন্থে সনদসহ আসেনি, আর এখানে একটিকে অন্যটির উপরে রাখা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Master Who Runs My Affairs",
+          "bn": "যিনি আমার সব সামলান"
+        },
+        "p": [
+          {
+            "en": "Aghayra Allahi abghi rabban: is it other than Allah that I should seek as a lord? Al-Qurtubi parses it: ghayr is the object of abghi, and rabban specifies what is sought. At-Tabari glosses: shall I seek, other than Allah, a master who governs me, when He is the master of everything below Him, who manages it and sets it right? Al-Baghawi brings Ibn 'Abbas on rabb here: a master and a god.",
+            "bn": "আগাইরাল্লাহি আবগী রাব্বা: আল্লাহ ছাড়া অন্য কাউকে কি আমি রব হিসেবে খুঁজব? কুরতুবী বাক্যটির গঠন খুলে দেখান: গাইর শব্দটি আবগী ক্রিয়ার কর্ম, আর রাব্বান বলে দেয় কী খোঁজা হচ্ছে। তাবারীর ব্যাখ্যায় প্রশ্নটি এমন: আল্লাহ ছাড়া কি এমন মনিব খুঁজব, যে আমার উপর কর্তৃত্ব চালাবে? অথচ তিনিই তাঁর নিচের সবকিছুর মনিব, তিনিই সব চালান আর ঠিকঠাক রাখেন। বাগাভী এখানে রব শব্দের ব্যাখ্যায় ইবন আব্বাস (রাঃ)-এর কথা আনেন: মনিব ও ইলাহ।"
+          },
+          {
+            "en": "Al-Qurtubi reads the closing phrase as ownership: He is everything's Malik. Al-Muyassar asks: shall I seek a god other than Allah, when He is the Creator, Owner and Disposer of everything? As-Sa'di asks whether it would be fitting to take any created being as nurturer and disposer, when all creation sits under His lordship. It follows, he says, that I and everyone else must take Allah as Lord, be content with Him, and hang the heart on none of those He nurtures, who are poor and powerless.",
+            "bn": "শেষ অংশটি কুরতুবী পড়েন মালিকানার অর্থে: তিনিই সবকিছুর মালিক। মুয়াসসারের ভাষায়: আল্লাহ যখন সবকিছুর স্রষ্টা, মালিক ও পরিচালক, তখন কি তাঁকে ছেড়ে অন্য ইলাহ খুঁজব? সা'দীর প্রশ্নটা আরও কাছের। সৃষ্টির কাউকে লালনকর্তা আর পরিচালক বানিয়ে নেওয়া কি আমাকে শোভা পায়, যখন গোটা সৃষ্টিই তাঁর রুবুবিয়্যাতের অধীন? তাই তাঁর মতে আমার উপর এবং অন্য সবার উপর জরুরি হলো আল্লাহকেই রব হিসেবে গ্রহণ করা, তাঁকে নিয়েই সন্তুষ্ট থাকা। যারা নিজেরাই তাঁর প্রতিপালিত, অভাবী আর অক্ষম, তাদের কারও সঙ্গে মন বেঁধে রাখা চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reliance Set Beside Worship",
+          "bn": "ইবাদতের পাশে তাওয়াক্কুল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir hears in the question a declaration of reliance. He who is Lord of everything nurtures me, guards me, watches over me and manages my affairs, so I rely on none but Him and turn back to none but Him, because He is the Lord and Sovereign of everything, and His are the creation and the command. He then draws a line to what came just before: this verse commands sincerity in reliance, as the previous verse carried sincerity in worship of Him alone, without partner.",
+            "bn": "ইবন কাসীর প্রশ্নটির ভেতরে শোনেন ভরসার ঘোষণা। যিনি সবকিছুর রব, তিনিই আমাকে লালন করেন, হেফাজত করেন, পাহারা দেন, আমার সব বিষয় সামলান। তাই আমি তাঁকে ছাড়া কারও উপর ভরসা করি না, তাঁকে ছাড়া কারও দিকে ফিরি না। কারণ তিনিই সবকিছুর রব ও অধিপতি, সৃষ্টি আর হুকুম দুটোই তাঁর। এরপর তিনি ঠিক আগের আয়াতের সঙ্গে সুতো বাঁধেন। আগের আয়াতে ছিল একমাত্র তাঁরই জন্য খাঁটি ইবাদত, যাঁর কোনো শরীক নেই। আর এই আয়াতে আদেশ এসেছে খাঁটি তাওয়াক্কুলের।"
+          },
+          {
+            "en": "The two, he says, are often joined in the Quran, and he lists four places: 1:5, You alone we worship and You alone we ask for help; 11:123, so worship Him and rely on Him; 67:29, He is the Most Merciful, we believe in Him and on Him we rely; and 73:9, Lord of the east and the west, so take Him as your Guardian. Read this way, the question asks more than whom a person bows to. It also asks to whom a person hands tomorrow.",
+            "bn": "তাঁর মতে কুরআনে এ দুটি প্রায়ই একসঙ্গে আসে, আর তিনি চারটি জায়গা দেখান। ১:৫ আয়াত: আমরা কেবল তোমারই ইবাদত করি, কেবল তোমারই সাহায্য চাই। ১১:১২৩ আয়াত: তাঁর ইবাদত করো, তাঁর উপর ভরসা রাখো। ৬৭:২৯ আয়াত: তিনি পরম দয়াময়, আমরা তাঁর উপর ঈমান এনেছি, তাঁরই উপর ভরসা করেছি। আর ৭৩:৯ আয়াত: তিনি পূর্ব ও পশ্চিমের রব, তাই তাঁকেই অভিভাবক বানাও। এভাবে পড়লে প্রশ্নটা শুধু এটুকু নয় যে মানুষ কার সামনে মাথা নোয়ায়। প্রশ্নটা এটাও যে আগামীকালের ভার সে কার হাতে তুলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earned Only Against Itself",
+          "bn": "যা কামায়, তা নিজের ঘাড়েই"
+        },
+        "p": [
+          {
+            "en": "Wa la taksibu kullu nafsin illa 'alayha: and no soul earns except against itself. At-Tabari reads kasb here as incurring a sin: no soul commits a wrong except against itself, so no one else is taken for its disobedience, and every sinner is the one punished and seized for his own offence. Al-Baghawi says the same in the language of crime: a soul's guilt falls on the one who committed it. Al-Muyassar: no person does an evil deed without its sin being on him.",
+            "bn": "ওয়া লা তাকসিবু কুল্লু নাফসিন ইল্লা আলাইহা: প্রত্যেকে যা কামায়, তা তার নিজের বিরুদ্ধেই যায়। তাবারী এখানে কাসব মানে করেন গুনাহ কামানো। কোনো প্রাণ যে অন্যায় করে, তা তার নিজের ঘাড়েই পড়ে, তার নাফরমানির জন্য অন্য কাউকে ধরা হবে না। যার গুনাহ, শাস্তিও তার, পাকড়াও হবে সে নিজের অপরাধেই। বাগাভী একই কথা বলেন অপরাধের ভাষায়: দোষ পড়ে কর্তার উপরই। মুয়াসসার বলে: কোনো মানুষ কোনো মন্দ কাজ করলে তার গুনাহ তারই উপর বর্তায়।"
+          },
+          {
+            "en": "Al-Qurtubi ties the clause to the argument at hand. Your being on that way would do me no good if I sought a lord other than Allah, since each soul earns only against itself. As-Sa'di widens kasb to good and evil alike and sets beside it a wording found at 41:46 and at 45:15: whoever does good, it is for himself, and whoever does evil, it is against himself. Having asked whom to take as Lord, he observes, the verse now holds out hope and warning together, by naming what every deed will be repaid with.",
+            "bn": "কুরতুবী অংশটিকে চলমান তর্কের সঙ্গে জুড়ে দেন। তোমরা ওই পথে আছ, এতে আমার কোনো লাভ হবে না যদি আমি আল্লাহ ছাড়া অন্য রব খুঁজি। কারণ প্রত্যেকে যা কামায়, তা তার নিজের বিরুদ্ধেই যায়। সা'দী কাসবকে ভালো-মন্দ দুটোতেই ছড়িয়ে দেন। পাশে রাখেন এমন এক বাক্য, যা ৪১:৪৬ ও ৪৫:১৫ দুই আয়াতেই আছে: যে সৎকাজ করে, তা তার নিজের জন্য, আর যে মন্দ করে, তা তার নিজের বিরুদ্ধে। তাঁর ভাষ্যে, কাকে রব মানব সেই প্রশ্নের পর আয়াতটি এবার প্রতিদানের কথা তুলে একসঙ্গে আশাও জাগায়, ভয়ও দেখায়।"
+          },
+          {
+            "en": "Then wa la taziru waziratun wizra ukhra: no bearer of burdens bears the burden of another. Al-Qurtubi gives the root sense of wizr as weight, as in 94:2, and We removed from you your burden; here it means sin, as in 6:31, where the deniers carry their burdens on their backs. No soul, he says, is taken for another's sin; each is taken for its own offence. At-Tabari: no sinning soul sins by another's sin; it sins by its own, and for that it is punished.",
+            "bn": "তারপর ওয়া লা তাযিরু ওয়াযিরাতুন উইযরা উখরা: কোনো ভারবাহী অন্যের ভার বইবে না। কুরতুবী জানান, উইযর শব্দের মূল অর্থ ভার, যেমন ৯৪:২ আয়াতে: আর আমি তোমার বোঝা নামিয়ে দিয়েছি। এখানে এর অর্থ গুনাহ, যেমন ৬:৩১ আয়াতে অস্বীকারকারীরা নিজেদের বোঝা পিঠে বয়ে বেড়ায়। তাঁর ব্যাখ্যায়, অন্যের গুনাহের জন্য কাউকে ধরা হবে না, প্রত্যেককে ধরা হবে নিজের অপরাধে। তাবারী বলেন: গুনাহগার কেউ অন্যের গুনাহে গুনাহগার হয় না। সে গুনাহগার হয় নিজের গুনাহে, আর শাস্তিও পায় সেজন্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This World, or Only the Next",
+          "bn": "দুনিয়াতেও, না শুধু আখিরাতে"
+        },
+        "p": [
+          {
+            "en": "Where does the rule apply? Ibn Kathir reads both clauses as a report of the Day of Resurrection and of Allah's justice: souls are repaid for their own deeds, good with good and evil with evil, and no one's sin is loaded onto another. He cites 35:18, where a soul weighed down calls for help and none of its load is lifted, even by a relative, and 20:112, explained by the scholars of tafsir as no one wronged by bearing another's evil deeds, nor shortchanged in his own good ones. Ma'arif al-Qur'an also places it on the Day of Qiyamah.",
+            "bn": "নিয়মটা কোথায় খাটে? ইবন কাসীর দুটি বাক্যকেই পড়েন কিয়ামতের দিনের আর আল্লাহর ন্যায়বিচারের খবর হিসেবে। প্রত্যেকে নিজের আমলের প্রতিদান পাবে, ভালোর বদলে ভালো, মন্দের বদলে মন্দ, আর একজনের গুনাহ আরেকজনের ঘাড়ে চাপানো হবে না। তিনি ৩৫:১৮ আয়াত আনেন। সেখানে ভারে নুয়ে পড়া কেউ সাহায্য চাইবে, কিন্তু আত্মীয় হলেও কেউ তার বোঝার এক রত্তিও তুলে নেবে না। আনেন ২০:১১২ আয়াতও। তাফসীরের আলেমদের ব্যাখ্যায় এর মানে: অন্যের মন্দ আমল চাপিয়ে কারও উপর জুলুম হবে না, তার নিজের নেকিও কমানো হবে না। মাআরিফুল কুরআনও বিষয়টিকে কিয়ামতের দিনের সঙ্গে যুক্ত করে।"
+          },
+          {
+            "en": "Al-Qurtubi leaves two possibilities standing. The verse may concern the Hereafter, since in this world some are taken for others' crimes, above all when the obedient do not forbid the disobedient. He points to 8:25, a trial that will not strike the wrongdoers alone, and 13:11, and to the agreed ruling that the 'aqila, the killer's kin, pay the blood-money for an accidental killing, so that no free Muslim's blood goes unpaid. Or it may hold in this world too: Zayd is not taken for what 'Amr did. He does not choose between them, and neither does this article.",
+            "bn": "কুরতুবী দুটি সম্ভাবনাই খোলা রাখেন। এক, আয়াতটি আখিরাতের কথা বলছে। কারণ দুনিয়াতে কখনো কখনো একজনের অপরাধে অন্যরাও ধরা পড়ে, বিশেষ করে যখন অনুগতরা নাফরমানদের বাধা দেয় না। এর পক্ষে তিনি দেখান ৮:২৫ আয়াত, যেখানে এমন ফিতনার কথা আছে যা শুধু জালিমদের উপরই পড়বে না, আর ১৩:১১ আয়াত। সঙ্গে আনেন সর্বসম্মত বিধানটিও: ভুলবশত হত্যার দিয়াত দেবে হত্যাকারীর আত্মীয়গোষ্ঠী, যাদের বলা হয় আকিলা, যাতে কোনো স্বাধীন মুসলিমের রক্ত বৃথা না যায়। দুই, দুনিয়াতেও নিয়মটি খাটে: যায়দকে আমরের কাজের জন্য ধরা হবে না। কুরতুবী কোনোটিকে বেছে নেন না, এ লেখাও নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Father, a Son, a Recitation",
+          "bn": "বাবা, ছেলে আর একটি তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "For the first, al-Qurtubi cites Zaynab bint Jahsh (RA) without naming a collection. Al-Bukhari records it (3346): the Prophet ﷺ came in to her alarmed, saying, There is no god but Allah. Woe to the Arabs from an evil that has drawn near. Today an opening like this has been made in the barrier of Ya'juj and Ma'juj, and he made a ring with his thumb and the finger next to it. She said: O Messenger of Allah, shall we perish while the righteous are among us? He said: Yes, when wickedness abounds (our translation). This one is general, not attached to the verse; the next is.",
+            "bn": "প্রথম সম্ভাবনার পক্ষে কুরতুবী আনেন যায়নাব বিনতে জাহশ (রাঃ)-এর বর্ণনা, কোনো হাদীসগ্রন্থের নাম না করে। বুখারী তা বর্ণনা করেছেন (৩৩৪৬)। নবী ﷺ ভীত অবস্থায় তাঁর কাছে এলেন, বলছিলেন: লা ইলাহা ইল্লাল্লাহ। আরবদের জন্য আফসোস, এক অনিষ্ট ঘনিয়ে এসেছে। আজ ইয়াজুজ-মাজুজের প্রাচীরে এতটুকু ফাটল খুলে গেছে। এই বলে তিনি বুড়ো আঙুল আর তার পাশের আঙুল দিয়ে একটা বৃত্ত বানালেন। যায়নাব (রাঃ) বলেন, আমি বললাম: হে আল্লাহর রাসূল, আমাদের মধ্যে নেককার লোক থাকতেও কি আমরা ধ্বংস হয়ে যাব? তিনি বললেন: হ্যাঁ, যখন পাপাচার বেড়ে যাবে। এ হাদীস সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। পরেরটি যুক্ত।"
+          },
+          {
+            "en": "For the second he brings Abu Dawud (4495), who gives it no grading of his own. Abu Rimtha said: I set out with my father towards the Prophet ﷺ, and the Messenger of Allah ﷺ said to my father, Is this your son? He said, Yes, by the Lord of the Ka'ba. He said, Truly? He said, I bear witness to it. The Messenger of Allah ﷺ smiled, laughing at how firmly I resembled my father and at my father swearing to it. Then he said: He will not bring harm on you, nor you on him. And he recited: No bearer of burdens bears the burden of another.",
+            "bn": "দ্বিতীয় সম্ভাবনার পক্ষে তিনি আনেন আবু দাউদের বর্ণনা (৪৪৯৫), যিনি নিজে এর কোনো মান উল্লেখ করেননি। আবু রিমসা (রাঃ) বলেন: আমি বাবার সঙ্গে নবী ﷺ-এর দিকে রওনা হলাম। আল্লাহর রাসূল ﷺ আমার বাবাকে জিজ্ঞেস করলেন: এ কি তোমার ছেলে? বাবা বললেন: হ্যাঁ, কাবার রবের কসম। তিনি বললেন: সত্যি? বাবা বললেন: আমি এর সাক্ষ্য দিচ্ছি। বাবার সঙ্গে আমার চেহারার স্পষ্ট মিল আর আমার ব্যাপারে বাবার কসম খাওয়া দেখে আল্লাহর রাসূল ﷺ হেসে ফেললেন। তারপর বললেন: শোনো, সে তোমার কারণে দায়ী হবে না, তুমিও তার কারণে দায়ী হবে না। আর তিনি তিলাওয়াত করলেন: কোনো ভারবাহী অন্যের ভার বইবে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds two reports, mentioned here only since neither was confirmed on a collection's page: one relayed from al-Hakim, on a child born outside marriage, and one via ad-Durr al-Manthur, in which 'A'isha (RA) cites this verse when weeping over the dead was discussed. The verse answered the idolaters of Makka, among them, the reports say, al-Walid. It licenses nothing against any living person or community, and al-Qurtubi's remarks on spreading harm give no one a warrant to punish one person for another's deed.",
+            "bn": "মাআরিফুল কুরআন আরও দুটি বর্ণনা আনে, যা এখানে কেবল উল্লেখ করা হলো, কারণ কোনোটিই কোনো হাদীসগ্রন্থের পাতায় যাচাই করা যায়নি। একটি হাকিম থেকে, বিবাহবহির্ভূত সম্পর্কে জন্ম নেওয়া শিশু প্রসঙ্গে। অন্যটি আদ-দুররুল মানসূর হয়ে, যেখানে মৃতের জন্য কান্না নিয়ে আলোচনায় আয়েশা (রাঃ) এ আয়াত উল্লেখ করেন। আয়াতটি জবাব দিয়েছিল মক্কার মুশরিকদের, বর্ণনা অনুযায়ী যাদের মধ্যে ওয়ালীদও ছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। ক্ষতি ছড়িয়ে পড়া নিয়ে কুরতুবীর আলোচনাও কাউকে একজনের অপরাধে আরেকজনকে শাস্তি দেওয়ার অধিকার দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weight Added, Ranks Raised",
+          "bn": "বাড়তি বোঝা, উঁচু মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "If no one carries another's load, does someone who leads others astray walk away lighter? As-Sa'di answers inside the verse: whoever caused another's misguidance carries the burden of causing it, and nothing is taken off the doer's own. Al-Qurtubi reaches the same point from 29:13, they will carry their loads and other loads with them, which 16:25 explains: their own burdens in full on the Day of Resurrection, and some burdens of those they mislead without knowledge. The leader in misguidance carries that weight; the one he misled keeps all of his.",
+            "bn": "কেউ যদি অন্যের ভার না-ই বয়, তাহলে যে অন্যকে বিপথে নেয়, সে কি হালকা হয়ে বেরিয়ে যায়? সা'দী আয়াতের ভেতরেই এর জবাব দেন। যে অন্যের পথভ্রষ্টতার কারণ হয়েছে, কারণ হওয়ার বোঝা তার ঘাড়ে, অথচ যে নিজে কাজটা করেছে, তার বোঝা থেকেও কিছু কমবে না। কুরতুবী একই জায়গায় পৌঁছান ২৯:১৩ আয়াত থেকে: তারা নিজেদের বোঝা বইবে, সঙ্গে আরও বোঝা। তাঁর মতে ১৬:২৫ আয়াত এর ব্যাখ্যা দেয়: কিয়ামতের দিন তারা নিজেদের বোঝা পুরোপুরি বইবে, আর বইবে তাদের বোঝারও কিছু, যাদের তারা না জেনে বিপথে নিয়েছে। গোমরাহির নেতা এই বোঝা বইবে, আর যাকে সে বিপথে নিয়েছে, তার নিজের বোঝা পুরোটাই থেকে যাবে।"
+          },
+          {
+            "en": "Ibn Kathir notes the one direction in which something does travel, and only good travels. He cites 74:38 and 74:39, every soul is held in pledge for what it earned, except the people of the right, whose righteous deeds may bring blessing to their offspring. Then 52:21: believers' offspring who followed them in faith are joined to their rank in Paradise, though their own deeds fell short, with nothing taken from the parents' deeds. He calls it His favour and grace, and reads that verse's closing words, every person is pledged for what he earned, as speaking of evil.",
+            "bn": "ইবন কাসীর দেখান, একটা দিকে কিছু জিনিস সত্যিই পৌঁছায়, আর তা কেবল কল্যাণ। তিনি আনেন ৭৪:৩৮ ও ৭৪:৩৯ আয়াত: প্রত্যেকে নিজের কামাইয়ের কাছে বন্ধক, ডান দিকের লোকেরা ছাড়া। তাঁর ব্যাখ্যায়, তাদের নেক আমলের বরকত তাদের সন্তানদের কাছেও ফিরে আসতে পারে। তারপর ৫২:২১ আয়াত। মুমিনদের যে সন্তানেরা ঈমানে তাদের অনুসরণ করেছে, নিজেদের আমল কম হলেও জান্নাতে তাদের বাবা-মায়ের মর্যাদায় তুলে আনা হবে, আর বাবা-মায়ের আমল থেকেও কিছু কমানো হবে না। তিনি একে বলেন আল্লাহর অনুগ্রহ ও দান। আর ওই আয়াতের শেষ কথা, প্রত্যেকে নিজের কামাইয়ের কাছে বন্ধক, তাঁর মতে মন্দ কামাইয়ের বেলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Every Dispute Ends",
+          "bn": "যেখানে সব বিবাদ থামে"
+        },
+        "p": [
+          {
+            "en": "Thumma ila rabbikum marji'ukum: then to your Lord is your return. At-Tabari has the Prophet ﷺ tell the idolaters, much as 109:6 does, that each side has the reward of its work and carries its own burden. All then return to their Lord, who informs them of what they differed over, Jewish, Christian, Magian and idol worship, and repays each for good or evil; then you will know who did well. Ibn Kathir cites 34:25 and 34:26: you will not be asked about our crimes, nor we about your deeds; our Lord will gather us and judge between us in truth.",
+            "bn": "সুম্মা ইলা রাব্বিকুম মারজিউকুম: তারপর তোমাদের রবের কাছেই তোমাদের ফেরা। তাবারীর পাঠে নবী ﷺ মুশরিকদের বলছেন, অনেকটা ১০৯:৬ আয়াতের মতো: প্রত্যেক পক্ষ নিজের কাজের প্রতিদান পাবে, নিজের বোঝা নিজে বইবে। তারপর সবাই ফিরবে তাদের রবের কাছে। ইহুদি, খ্রিস্টান, অগ্নিপূজারি আর মূর্তিপূজারি, যে বিষয়ে তারা মতভেদ করত, তিনি তা জানিয়ে দেবেন, আর ভালো-মন্দ যার যা, তার প্রতিদান দেবেন। তখন জানা যাবে, কে ঠিক কাজ করেছিল। ইবন কাসীর আনেন ৩৪:২৫ ও ৩৪:২৬ আয়াত: আমাদের অপরাধের কথা তোমাদের জিজ্ঞেস করা হবে না, তোমাদের কাজের কথাও আমাদের নয়। আমাদের রব আমাদের একত্র করবেন, তারপর হক দিয়ে ফয়সালা করবেন।"
+          },
+          {
+            "en": "At-Tabari also records ar-Rabi' saying that in that time the scholars who worshipped had one of two ways out, one better than the other: to command and call to the truth, or to withdraw, sharing nothing of the people of falsehood's deeds, fulfilling what lies between oneself and one's Lord, loving and hating for Allah, and sharing in no one's sin. He called this verse a decisive one revealed on that matter, and set 98:4 beside it. A few verses back, 6:159 left the sects' affair with Allah; 6:165 follows with the ranks by which He tests.",
+            "bn": "তাবারী রাবী'-এর একটি কথাও বর্ণনা করেন। সে যুগে ইবাদতগুজার আলেমদের সামনে বের হওয়ার পথ ছিল দুটির একটি, আর একটি অন্যটির চেয়ে উত্তম। হয় সত্যের আদেশ দেওয়া আর সত্যের দিকে ডাকা, নয়তো সরে থাকা। সরে থাকা মানে বাতিলপন্থীদের কাজে শরীক না হওয়া, নিজের আর রবের মাঝের ফরজগুলো আদায় করা, আল্লাহর জন্য ভালোবাসা আর আল্লাহর জন্য ঘৃণা করা, আর কারও গুনাহে শরীক না হওয়া। তিনি বলেন, এ বিষয়ে একটি সুস্পষ্ট আয়াত নাজিল হয়েছে, এই আয়াতটি, আর পাশে রাখেন ৯৮:৪ আয়াত। কয়েক আয়াত আগে ৬:১৫৯ দলে দলে ভাগ হওয়াদের বিষয় আল্লাহর হাতে ছেড়ে দিয়েছে। পরে আসছে ৬:১৬৫, যেখানে আছে সেই মর্যাদার স্তর, যা দিয়ে তিনি পরীক্ষা করেন।"
+          }
+        ]
+      }
+    ]
   }
 });
