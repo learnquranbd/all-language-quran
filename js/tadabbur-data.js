@@ -49251,6 +49251,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The plea to be brought out and the promise not to return are heard now; make them while your life still holds time to keep them.",
     "lessonBn": "বের করে আনার মিনতি আর না ফেরার ওয়াদা এখনই কাজে আসে। জীবনে তা রাখার সময় থাকতে থাকতেই সেগুলো করুন।"
+  },
+  "23:74": {
+    "reflectionEn": "A man stands at a fork and is shown the road home. The one who shows him asks nothing in return, and the road is straight. Still he turns off it, and keeps turning. This verse names such people: those who do not believe in the Hereafter are swerving from the path. It comes straight after God tells His Messenger that he is calling them to a straight path, so the two verses stand side by side, an invitation and a refusal. The verse does not say they cannot see the road. It says they veer from it, as a wind veers that will not hold its course. So the question is mine. Where does my belief in meeting God stop short of my steps?",
+    "reflectionBn": "এক মোড়ে দাঁড়ানো এক লোককে বাড়ির পথ দেখিয়ে দেওয়া হলো। যিনি দেখালেন, তিনি বিনিময়ে কিছুই চান না, আর পথটাও সোজা। তবু লোকটা পাশ কেটে সরে যায়, বারবার সরে যায়। এ আয়াত এমন মানুষদের কথাই বলছে: যারা আখিরাতে বিশ্বাস করে না, তারা পথ ছেড়ে সরে যাচ্ছে। ঠিক আগের আয়াতে আল্লাহ তাঁর রসূলকে বলেছেন, তুমি তো তাদের সরল পথের দিকে ডাকছ। দুটো আয়াত পাশাপাশি দাঁড়িয়ে: একদিকে ডাক, অন্যদিকে মুখ ফেরানো। আয়াত বলে না যে তারা পথটা দেখতে পায় না। বলে, তারা পথ থেকে হেলে সরে যায়, যেমন বেয়াড়া বাতাস নিজের গতিপথে টিকে থাকে না। তাই প্রশ্নটা আমার নিজের। আল্লাহর সামনে দাঁড়ানোর বিশ্বাস আমার কোন কোন পদক্ষেপ পর্যন্ত গিয়ে পৌঁছায় না?",
+    "pointsEn": [
+      "If I truly expected to stand before God and give an account tomorrow, which one habit would I change first?",
+      "Where in my week do I know the straight way and still take the side road, and what pulls me there?",
+      "Do I think of the path of faith as heavy and hard, or as the easy, straight road it is meant to be?",
+      "When someone calls me to good and wants nothing from me, do I listen, or look for a reason to turn aside?",
+      "Is my belief in the Hereafter something I only state, or something I actually work for?"
+    ],
+    "pointsBn": [
+      "কাল আল্লাহর সামনে দাঁড়িয়ে হিসাব দিতে হবে, এ কথা সত্যিই মানলে কোন অভ্যাসটা আমি সবার আগে বদলাতাম?",
+      "সপ্তাহের কোন জায়গায় আমি সোজা পথটা চিনেও পাশের গলিতে ঢুকে পড়ি? কিসের টানে ঢুকি?",
+      "দ্বীনের পথকে আমি কি ভারী আর কঠিন মনে করি, নাকি যেমন হওয়ার কথা তেমন সহজ ও সোজা রাস্তা ভাবি?",
+      "কেউ যখন নিজের কোনো লাভ না চেয়ে আমাকে ভালোর দিকে ডাকে, আমি কি কান দিই, নাকি পাশ কাটানোর অজুহাত খুঁজি?",
+      "আখিরাতে আমার বিশ্বাস কি শুধু মুখের কথা, নাকি তার জন্য আমি সত্যিই আমল করি?"
+    ],
+    "lessonEn": "Those who deny the Hereafter swerve from the straight path; keep the meeting with God in view, and let it steer your daily steps back onto the road whenever you drift.",
+    "lessonBn": "যারা আখিরাত অস্বীকার করে, তারা সরল পথ ছেড়ে সরে যায়। আল্লাহর সঙ্গে সাক্ষাতের কথা চোখের সামনে রাখুন, আর যখনই পথ থেকে সরে যান, সেই বিশ্বাস দিয়েই প্রতিদিনের পদক্ষেপ আবার পথে ফেরান।"
   }
 };
 

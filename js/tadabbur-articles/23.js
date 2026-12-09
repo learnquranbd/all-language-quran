@@ -5303,6 +5303,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Invitation, Then a Swerve",
+          "bn": "ডাকের পরেই পথ ছাড়া"
+        },
+        "p": [
+          {
+            "en": "The verse is eight words: wa-inna alladhina la yu'minuna bil-akhirati 'ani s-sirati la-nakibun, and indeed those who do not believe in the Hereafter are swerving from the path. It is not meant to be read alone. The verse before it, 23:73, speaks to the Prophet ﷺ: wa-innaka la-tad'uhum ila siratin mustaqim, and indeed you invite them to a straight path. The two are built alike. Each opens with inna, each sets the emphatic la- on its key word (la-tad'uhum, la-nakibun), and each turns on a path. One describes the call; the other describes those who walk away from it.",
+            "bn": "আয়াতটি আটটি শব্দের: ওয়া ইন্নাল্লাযীনা লা ইউ'মিনূনা বিল-আখিরাতি 'আনিস-সিরাতি লানাকিবূন। অর্থ: আর নিশ্চয় যারা আখিরাতে বিশ্বাস করে না, তারা পথ থেকে সরে যাচ্ছে। একে আলাদা করে পড়লে চলবে না। ঠিক আগের আয়াত ২৩:৭৩ নবী ﷺ-কে সম্বোধন করে বলে: ওয়া ইন্নাকা লাতাদ'উহুম ইলা সিরাতিম মুসতাকীম, আর নিশ্চয় তুমি তাদের সরল পথের দিকে ডাকছ। দুটি আয়াতের গড়ন একই রকম। দুটোই শুরু হয় ইন্না দিয়ে, দুটোরই মূল শব্দে জোর দেওয়ার লা যুক্ত (লাতাদ'উহুম, লানাকিবূন), আর দুটোরই কেন্দ্রে একটি পথ। একটিতে ডাকের কথা, অন্যটিতে সেই ডাক থেকে যারা সরে যায় তাদের কথা।"
+          },
+          {
+            "en": "The commentators read them as a pair. As-Sa'di heads his comment 'the explanation of the two verses, 73 and 74' and treats them as one argument. The abridged English Ibn Kathir sets both under a heading of their own, that the Prophet asks no payment and calls to the straight path, then repeats the second under 'The Situation of the Disbelievers' and glosses it: 'meaning, they have gone astray and deviated.' So the verse opens no new topic. It is the far side of the invitation, telling the Messenger what becomes of those who will not take the road he points to.",
+            "bn": "তাফসীরকারেরাও দুটি আয়াতকে জোড়া হিসেবেই পড়েছেন। সাদী তাঁর আলোচনার শিরোনাম দিয়েছেন '৭৩ ও ৭৪ নম্বর আয়াতের তাফসীর', আর দুটোকে একটিই যুক্তি হিসেবে ব্যাখ্যা করেছেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ দুটো আয়াতকে এক শিরোনামের নিচে রাখে: নবী কোনো পারিশ্রমিক চান না, আর তিনি সরল পথের দিকে ডাকেন। এরপর 'কাফিরদের অবস্থা' শিরোনামে দ্বিতীয় আয়াতটি আবার এনে ব্যাখ্যা দেয়: অর্থাৎ তারা পথভ্রষ্ট হয়েছে, বেঁকে গেছে। তাই আয়াতটি নতুন কোনো প্রসঙ্গ খোলে না। এটা সেই ডাকেরই অপর পিঠ। রসূল যে পথ দেখাচ্ছেন, সে পথ যারা নেবে না তাদের পরিণতি কী, আয়াতটি তাঁকে সেটাই জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Leaving the Road",
+          "bn": "রাস্তা ছেড়ে সরে যাওয়ার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Everything hangs on nakibun, the participle of the verb nakaba. Ibn Kathir, in his Arabic commentary, gives three words for it: 'adilun, ja'irun, munharifun, those who turn aside, who stray off the true line, who bend away. Then he gives the Arabs' own usage: they say nakaba so-and-so 'an at-tariq, he veered off the road, when he swerved from it. The image is of a traveller and a road he turns off, not of open country with no road at all. Something lay ahead of him, and he left it sideways.",
+            "bn": "সবকিছু ঝুলে আছে নাকিবূন শব্দের উপর। এটা নাকাবা ক্রিয়ার কর্তৃবাচক রূপ। ইবন কাসীর তাঁর আরবি তাফসীরে এর জন্য তিনটি শব্দ দেন: 'আদিলূন, জা'ইরূন, মুনহারিফূন। অর্থাৎ যারা পাশ কাটিয়ে সরে যায়, সঠিক রেখা থেকে বিচ্যুত হয়, বেঁকে যায়। এরপর তিনি আরবদের নিজস্ব ব্যবহার তুলে ধরেন: কেউ রাস্তা থেকে হেলে সরে গেলে আরবরা বলে, নাকাবা ফুলানুন 'আনিত-তারীক, অমুক রাস্তা ছেড়ে সরে গেছে। ছবিটা তাই এক পথিক আর এক রাস্তার, যে রাস্তা থেকে সে সরে যায়। রাস্তাহীন খোলা প্রান্তরের ছবি এটা নয়। সামনে পথ ছিল, সে পাশ কেটে বেরিয়ে গেছে।"
+          },
+          {
+            "en": "At-Tabari reaches the same sense by the same route. He explains la-nakibun as la-'adilun, turning aside, and adds the usage: it is said nakaba so-and-so 'an such a thing when he turns away from it. He notes that the people of interpretation said the like, and relays two reports from Ibn 'Abbas. In one, through 'Ata' al-Khurasani, Ibn 'Abbas glosses the word with a single term, al-'adilun, those who turn aside. In the other, by a second chain, he says 'an al-haqqi 'adilun: turning aside from the truth.",
+            "bn": "তাবারীও একই পথে একই অর্থে পৌঁছান। তিনি লানাকিবূনের ব্যাখ্যা দেন লা'আদিলূন দিয়ে, অর্থাৎ যারা পাশ কাটিয়ে সরে যায়। সঙ্গে আরবি ব্যবহারও জুড়ে দেন: কেউ কোনো কিছু থেকে মুখ ফিরিয়ে নিলে বলা হয়, নাকাবা ফুলানুন 'আন কাযা। তিনি জানান, তাফসীরবিদেরাও এমনটাই বলেছেন, আর ইবন আব্বাস (রাঃ) থেকে দুটি বর্ণনা আনেন। আতা আল-খুরাসানীর সূত্রে আসা প্রথম বর্ণনায় ইবন আব্বাস (রাঃ) এক শব্দে অর্থ বলেন: আল-'আদিলূন, যারা সরে যায়। দ্বিতীয় আরেক সূত্রের বর্ণনায় তিনি বলেন, 'আনিল হাক্কি 'আদিলূন: সত্য থেকে সরে যাচ্ছে।"
+          },
+          {
+            "en": "Al-Baghawi pairs two words: 'adilun ma'ilun, turning aside and leaning away. Al-Muyassar, written for plain reading, chooses the leaning: they are ma'ilun ila ghayrihi, inclining towards something other than the road of the upright religion. That last phrase carries a plain consequence worth drawing out. Swerving is never into nothing. Whoever leaves one road is already on another. A person who turns from the upright way has not stopped travelling; he has only changed where he is going, and the gloss names it simply as something else.",
+            "bn": "বাগাভী দুটি শব্দ পাশাপাশি রাখেন: 'আদিলূন মা'ইলূন, সরে যাওয়া আর হেলে পড়া। সহজ পাঠের জন্য লেখা মুয়াসসার বেছে নেয় হেলে পড়ার দিকটা: তারা মা'ইলূনা ইলা গাইরিহী, সঠিক দ্বীনের রাস্তা ছেড়ে অন্য কিছুর দিকে ঝুঁকে আছে। শেষ কথাটার ভেতরে একটা সোজা পরিণতি লুকিয়ে আছে। পথ ছেড়ে কেউ শূন্যে গিয়ে পড়ে না। এক রাস্তা ছাড়লে মানুষ আরেক রাস্তায় উঠেই পড়ে। সরল পথ থেকে যে সরে গেল, তার চলা থামেনি, বদলেছে শুধু গন্তব্য। মুয়াসসার সেই গন্তব্যের নাম দেয় না, শুধু বলে: অন্য কিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wind That Veers Off Course",
+          "bn": "যে বাতাস নিজের পথে টেকে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi supplies the most vivid of the word's relatives. He defines the verb first: nakaba 'an at-tariq, yankubu, nukuban, when someone turns from the road and inclines to another. Then he adds that the same root gives nakabat ar-rih, said of the wind when it does not keep straight on its course. And he closes with a saying: sharru r-rihi an-nakba', the worst of winds is the nakba'. The swerving wind, in the Arabs' own speech, is the one that will not blow true.",
+            "bn": "শব্দটির আত্মীয়দের মধ্যে সবচেয়ে জীবন্ত ছবিটা দেন কুরতুবী। প্রথমে তিনি ক্রিয়ার অর্থ বলেন: নাকাবা 'আনিত-তারীক, ইয়ানকুবু, নুকূবান, অর্থাৎ কেউ রাস্তা ছেড়ে অন্য দিকে হেলে গেলে এ কথা বলা হয়। তারপর জানান, একই ধাতু থেকে এসেছে নাকাবাতির-রীহ। বাতাস যখন নিজের গতিপথে সোজা থাকে না, তখন এ কথা বলা হয়। শেষে একটি প্রবাদ আনেন: শাররুর-রীহিন-নাকবা', সবচেয়ে মন্দ বাতাস হলো নাকবা'। আরবদের নিজেদের ভাষায় পথ-ছাড়া বাতাস মানে সেই বাতাস, যা সোজা বয় না।"
+          },
+          {
+            "en": "The picture suits the verse. A wind that keeps its line can be sailed by and reckoned with; one that slants and veers can be neither, and it unsettles whatever it meets. Al-Qurtubi offers only the word and the saying, and draws no lesson from them. But a reader can hold the image beside the verse. The verse also uses a participle, swerving, rather than a past verb, they swerved. It describes them as they are, a movement that keeps running off line, not a single wrong turn taken once.",
+            "bn": "ছবিটা আয়াতের সঙ্গে খাপ খায়। যে বাতাস নিজের রেখা ধরে রাখে, তার ভরসায় পাল তোলা যায়, তার হিসাব কষা যায়। যে বাতাস বেঁকে বেঁকে বয়, তার উপর কোনোটাই চলে না, যা কিছু সামনে পায় তাকেই সে এলোমেলো করে দেয়। কুরতুবী শুধু শব্দ আর প্রবাদটুকু দেন, এ থেকে কোনো শিক্ষা টানেন না। তবে পাঠক ছবিটাকে আয়াতের পাশে রেখে দেখতে পারেন। আয়াতটি অতীত ক্রিয়া 'সরে গেল' ব্যবহার করেনি, ব্যবহার করেছে কর্তৃবাচক রূপ 'সরে যাচ্ছে'। অর্থাৎ তাদের বর্তমান অবস্থাটাই বলা হচ্ছে: একবারের একটি ভুল বাঁক নয়, বরং অবিরাম রেখা থেকে ছিটকে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Path, Now With Its Article",
+          "bn": "এবার পথ এল নির্দিষ্ট হয়ে"
+        },
+        "p": [
+          {
+            "en": "In 23:73 the path came without the article: siratin mustaqim, a straight path. Here it returns with it: 'ani s-sirat, from the path. Which path is meant? Al-Qurtubi records two answers and chooses neither. The first, introduced with 'it is said', is that it is the same as the first, the straight path the Prophet ﷺ calls them to. The second, also introduced with 'it is said', is that they are swerving from the road to Paradise, and keep swerving until they come at last to the Fire.",
+            "bn": "২৩:৭৩ আয়াতে পথ এসেছিল অনির্দিষ্ট রূপে: সিরাতিম মুসতাকীম, এক সরল পথ। এখানে তা ফিরে এসেছে নির্দিষ্ট হয়ে: 'আনিস-সিরাত, সেই পথ থেকে। কোন পথ? কুরতুবী দুটি উত্তর উল্লেখ করেন, কোনোটিকে বেছে নেন না। প্রথম উত্তর, 'বলা হয়' দিয়ে শুরু: এটা আগের পথটাই, যে সরল পথের দিকে নবী ﷺ তাদের ডাকছেন। দ্বিতীয় উত্তরও 'বলা হয়' দিয়ে শুরু: তারা জান্নাতের রাস্তা থেকে সরে যাচ্ছে, আর সরতে সরতে শেষ পর্যন্ত জাহান্নামে গিয়ে পৌঁছায়।"
+          },
+          {
+            "en": "The two readings differ in where they place the swerve. On the first, it happens here and now, in the answer given to a call. On the second, the path is the road whose end is the Garden, and the swerve is measured by where it finally leads. Al-Qurtubi leaves both standing, and so does this article. Neither cancels the other's lesson for a reader. Both speak of a road that has an end, and of a traveller who will not keep to it.",
+            "bn": "দুই ব্যাখ্যার পার্থক্য হলো, পথ ছাড়াটা কোথায় ঘটে। প্রথম ব্যাখ্যায় তা ঘটে এখানেই, এ জীবনে, একটি ডাকের জবাব দেওয়ার মুহূর্তে। দ্বিতীয় ব্যাখ্যায় পথটা সেই রাস্তা যার শেষে জান্নাত, আর পথ ছাড়াটা মাপা হয় শেষ পর্যন্ত সে কোথায় নিয়ে যায় তা দিয়ে। কুরতুবী দুটোকেই রেখে দিয়েছেন, এ লেখাও তাই করছে। পাঠকের জন্য কোনোটাই অন্যটার শিক্ষাকে বাতিল করে না। দুটোতেই আছে এমন এক রাস্তা যার একটা শেষ আছে, আর এমন এক পথিক যে সেই রাস্তায় টিকে থাকে না।"
+          },
+          {
+            "en": "The other commentators describe the path without taking up al-Qurtubi's question. At-Tabari calls it mahajjat al-haqqi wa-qasd as-sabil, the clear highway of truth and the direct way, and says that is the religion of God which He approved for His servants. Al-Baghawi says simply din al-haqq, the religion of truth. Al-Muyassar speaks of the road of the upright religion. As-Sa'di describes the path by where it ends: the road that leads to God and to the abode of His honour.",
+            "bn": "অন্য তাফসীরকারেরা কুরতুবীর প্রশ্নে না গিয়েই পথটার বর্ণনা দেন। তাবারী একে বলেন মাহাজ্জাতুল হাক্কি ওয়া কাসদুস-সাবীল, সত্যের প্রশস্ত রাজপথ আর সোজা রাস্তা। তিনি বলেন, এটাই আল্লাহর দ্বীন, যা তিনি তাঁর বান্দাদের জন্য পছন্দ করেছেন। বাগাভী সংক্ষেপে বলেন দীনুল হাক্ক, সত্য দ্বীন। মুয়াসসার বলে সঠিক দ্বীনের রাস্তা। সাদী পথটার পরিচয় দেন তার গন্তব্য দিয়ে: যে রাস্তা আল্লাহর কাছে আর তাঁর সম্মানের আবাসে পৌঁছে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Hereafter Is Named",
+          "bn": "আখিরাতের নামই কেন এল"
+        },
+        "p": [
+          {
+            "en": "Of all the things these people rejected, the verse picks one to describe them by: they do not believe in the Hereafter. At-Tabari spells out what that denial contains. They do not affirm the raising after death, the coming of the Hour, and God's recompense of His servants in the abode to come. Al-Qurtubi gives it in a word, bil-ba'th, in the resurrection. Al-Muyassar names two things, the resurrection and the reckoning, and then adds a clause the others leave unsaid: wa-la ya'maluna lahuma, and they do not work for them.",
+            "bn": "এই লোকেরা অনেক কিছুই অস্বীকার করেছিল, কিন্তু তাদের পরিচয় দিতে আয়াতটি বেছে নিয়েছে একটিমাত্র বিষয়: তারা আখিরাতে বিশ্বাস করে না। এই অস্বীকারের ভেতরে কী আছে, তাবারী খুলে বলেন। তারা মৃত্যুর পর পুনরুত্থান মানে না, কিয়ামতের আগমন মানে না, আর আখিরাতে আল্লাহ বান্দাদের প্রতিদান দেবেন, তাও মানে না। কুরতুবী এক কথায় বলেন: বিল-বা'স, পুনরুত্থানে। মুয়াসসার দুটি বিষয়ের নাম নেয়, পুনরুত্থান আর হিসাব। তারপর এমন একটা কথা যোগ করে যা অন্যরা বলেননি: ওয়া লা ইয়া'মালূনা লাহুমা, আর এ দুটির জন্য তারা আমলও করে না।"
+          },
+          {
+            "en": "That clause turns a creed into a practice. On al-Muyassar's wording, the failing is not only a sentence denied in the mind but a life not spent preparing. As-Sa'di, for his part, describes the path as the road that leads to God and to the abode of His honour. Set these two beside the verse and a reader can see why the Hereafter is the thing named. A road is valued for where it ends. Someone who does not expect the destination has little reason to keep to the road, and every reason to turn off towards what is near.",
+            "bn": "এই কথাটুকু বিশ্বাসকে আমলের সঙ্গে বেঁধে দেয়। মুয়াসসারের ভাষায় ত্রুটিটা শুধু মনে মনে একটা কথা অস্বীকার করা নয়, বরং প্রস্তুতি ছাড়াই গোটা জীবন কাটিয়ে দেওয়া। অন্যদিকে সাদী পথটার পরিচয় দেন এভাবে: যে রাস্তা আল্লাহর কাছে আর তাঁর সম্মানের আবাসে পৌঁছে দেয়। এ দুটি কথা আয়াতের পাশে রাখলে বোঝা যায়, কেন আখিরাতের নামটাই এল। রাস্তার দাম তার গন্তব্যে। যে গন্তব্যেই বিশ্বাস করে না, রাস্তায় টিকে থাকার তেমন কোনো কারণ তার নেই। হাতের কাছে যা আছে, সেদিকে মোড় নেওয়ার কারণই বরং সব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Easy, Straight and Near",
+          "bn": "সহজ, সোজা, কাছের পথ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the passage as a ledger of reasons. God, he says, has set out in these verses every cause that should bring them to faith, and named the obstacles in turn, showing each to be unsound. Among the obstacles: their hearts are in a flood of heedlessness, they have not pondered the word, they followed their fathers, and they said of their Messenger that madness was in him, the charge 23:70 records. Among the causes: pondering the Qur'an, receiving God's favour with acceptance, and knowing the Messenger's truthfulness and trustworthiness.",
+            "bn": "সাদী পুরো অংশটাকে পড়েন কারণের এক হিসাবখাতা হিসেবে। তাঁর কথায়, এ আয়াতগুলোতে আল্লাহ ঈমান আনার সব কারণ তুলে ধরেছেন, আর বাধাগুলোর নাম একে একে নিয়ে প্রতিটিকে অসার দেখিয়েছেন। বাধাগুলোর মধ্যে আছে: তাদের অন্তর গাফিলতিতে ডুবে আছে, তারা বাণী নিয়ে চিন্তা করেনি, বাপ-দাদার পথ ধরেছে, আর রসূল সম্পর্কে বলেছে তিনি পাগল। শেষ অভিযোগটি ২৩:৭০ আয়াতে বর্ণিত। ঈমানের কারণগুলোর মধ্যে আছে: কুরআন নিয়ে চিন্তা করা, আল্লাহর নিয়ামতকে সাদরে গ্রহণ করা, আর রসূলের সত্যবাদিতা ও আমানতদারি চিনে নেওয়া।"
+          },
+          {
+            "en": "Among those causes he lists the facts of the two verses just before this one: the Messenger asks no wage, his effort is for their benefit and good, and what he calls them to is a straight path. Then he describes that path. It is easy for those who act on it, because it is straight, and it reaches the goal from near. He gives it a name, hanifiyya samha: hanifiyya in tawhid, devoted to God alone, and samha in practice, generous and easy. Minds and natural dispositions, he adds, bear witness to its goodness and to its fit with people's welfare.",
+            "bn": "এই কারণগুলোর মধ্যে তিনি ঠিক আগের দুই আয়াতের কথাও রাখেন: রসূল কোনো পারিশ্রমিক চান না, তাঁর সব চেষ্টা তাদেরই উপকার আর কল্যাণের জন্য, আর তিনি যে দিকে ডাকছেন তা সরল পথ। তারপর সেই পথের বর্ণনা দেন। পথটা সোজা, তাই যারা এর উপর আমল করে তাদের জন্য সহজ। লক্ষ্যে পৌঁছে দেয় কাছ থেকেই। পথটার একটা নামও দেন: হানীফিয়্যা সামহা। তাওহীদে হানীফিয়্যা, অর্থাৎ একমাত্র আল্লাহমুখী। আর আমলে সামহা, অর্থাৎ উদার ও সহজ। তিনি আরও বলেন, মানুষের বুদ্ধি আর স্বভাব এর সৌন্দর্যের সাক্ষী, সাক্ষী মানুষের কল্যাণের সঙ্গে এর মিলেরও।"
+          },
+          {
+            "en": "From this he draws a question: where will they go if they do not follow you? They have nothing that could suffice them in place of following, he answers, because they are swerving from the path, avoiding and bending away from the road that leads to God and to the home of His honour, with nothing in their hands but errors and ignorance. On his reading, this verse closes an argument. When the way offered is straight, easy and near, leaving it is not the discovery of a better road.",
+            "bn": "এ থেকে তিনি একটা প্রশ্ন তোলেন: তোমাকে অনুসরণ না করলে তারা যাবে কোথায়? উত্তরও দেন নিজেই। তোমার অনুসরণের বদলে তাদের কাজে আসবে, তাদের জন্য যথেষ্ট হবে, এমন কিছুই তাদের কাছে নেই। কারণ তারা পথ ছেড়ে সরে যাচ্ছে। যে রাস্তা আল্লাহর কাছে আর তাঁর সম্মানের আবাসে পৌঁছে দেয়, তারা তা এড়িয়ে চলে, তা থেকে বেঁকে যায়। তাদের হাতে আছে শুধু ভ্রান্তি আর অজ্ঞতা। সাদীর পাঠে এ আয়াত তাই একটা যুক্তির উপসংহার। যে পথ সোজা, সহজ আর কাছের, তা ছেড়ে যাওয়া মানে আরও ভালো রাস্তা খুঁজে পাওয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bent in Every Affair",
+          "bn": "সব কাজেই বাঁকা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then widens the point. Wa-hakadha kullu man khalafa al-haqq: and so it is with everyone who opposes the truth; he cannot help being bent in all his affairs. For this he cites 28:50, on those who follow their own desires without guidance from God. He states the rule broadly and does not list the affairs he means, and it is wiser to leave it at the breadth he gave it than to fill it in with examples he did not choose.",
+            "bn": "এরপর সাদী কথাটাকে আরও বিস্তৃত করেন: ওয়া হাকাযা কুল্লু মান খালাফাল হাক্ক। অর্থাৎ যে-ই সত্যের বিরোধিতা করে, তার অবস্থা এমনই, তার সব কাজেই বাঁক ঢুকে পড়বে। এর সমর্থনে তিনি ২৮:৫০ আয়াত উল্লেখ করেন, যেখানে আল্লাহর হিদায়াত ছাড়া নিজের খেয়ালখুশির পেছনে চলা লোকদের কথা আছে। নিয়মটা তিনি বলেন সাধারণভাবে, কোন কোন কাজের কথা বলছেন তার তালিকা দেন না। তিনি নিজে যে উদাহরণ বাছেননি, তা দিয়ে ফাঁক ভরানোর চেয়ে কথাটাকে তাঁর দেওয়া বিস্তারেই রেখে দেওয়া ভালো।"
+          },
+          {
+            "en": "The rule has a quiet logic of its own. A path is one line; leaving it opens every direction at once, and nothing then keeps the next step consistent with the last. That is a reflection on as-Sa'di's sentence, not something he spells out, and the verse itself stays with its own subject: those who do not believe in the Hereafter. None of the commentaries fetched for this verse attaches a hadith to it, and none is brought in here to fill the space.",
+            "bn": "নিয়মটার ভেতরে একটা নিঃশব্দ যুক্তি আছে। পথ মানে একটাই রেখা। সেটা ছেড়ে দিলে একসঙ্গে সব দিক খুলে যায়, তখন আর কিছুই পরের পদক্ষেপটাকে আগেরটার সঙ্গে মিলিয়ে রাখে না। এটা অবশ্য সাদীর বাক্য নিয়ে আমাদের ভাবনা, তিনি নিজে এত দূর খুলে বলেননি। আয়াতটিও নিজের বিষয়েই থেমে থাকে: যারা আখিরাতে বিশ্বাস করে না। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। ফাঁক ভরাতে এখানেও কোনো হাদীস আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stance, Not a Roll Call",
+          "bn": "অবস্থানের বর্ণনা, নামের তালিকা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a stance, not believing in the Hereafter, and the swerve that goes with it, among the people the Prophet ﷺ was calling. It names no one living. It licenses nothing against any person or community today: no verdict on a neighbour, no contempt for a doubter, no harm to anyone. A reader who uses it to sort others into the swerving and the straight has turned it the wrong way round. Its weight falls where 23:73 left it, on the road and on whoever is walking it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি অবস্থানের বর্ণনা দেয়: আখিরাতে বিশ্বাস না করা, আর তার সঙ্গে পথ ছেড়ে সরে যাওয়া। নবী ﷺ যাদের ডাকছিলেন, তাদের মধ্যে এ অবস্থান ছিল। আজকের জীবিত কারও নাম আয়াতে নেই। কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। প্রতিবেশীর বিরুদ্ধে রায় দেওয়া, সন্দেহে পড়া কাউকে তুচ্ছ করা, কারও ক্ষতি করা, এর কোনোটারই নয়। যে এ আয়াত দিয়ে অন্যদের পথচ্যুত আর পথে-থাকা দলে ভাগ করে, সে আয়াতটাকে উল্টো দিকে ঘুরিয়ে ফেলেছে। এর ভার পড়ে সেখানেই, যেখানে ২৩:৭৩ রেখে গেছে: পথটার উপর, আর যে সে পথে হাঁটছে তার উপর।"
+          },
+          {
+            "en": "Turned inward, the verse asks a hard question without accusing. Al-Muyassar describes the deniers as people who do not work for the resurrection and the reckoning. A believer can test himself against that very clause, since belief in the meeting with God can be real and still fail to reach the hands and feet. The path, as as-Sa'di describes it, is easy and near. The swerve is rarely dramatic. It is a slant, like the wind al-Qurtubi names, pulling a little off line until the line is gone. The remedy is to keep the road's end in sight.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি কোনো অভিযোগ ছাড়াই একটা কঠিন প্রশ্ন তোলে। মুয়াসসার অস্বীকারকারীদের বর্ণনা দেয় এমন লোক হিসেবে, যারা পুনরুত্থান আর হিসাবের জন্য আমল করে না। একজন মুমিন ঠিক এই কথাটার সামনেই নিজেকে যাচাই করতে পারেন। কারণ আল্লাহর সঙ্গে সাক্ষাতের বিশ্বাস খাঁটি হয়েও হাত-পা পর্যন্ত না পৌঁছাতে পারে। সাদীর বর্ণনায় পথটা সহজ আর কাছের। পথ ছাড়াও সাধারণত হঠাৎ নাটকীয়ভাবে ঘটে না। কুরতুবী যে বাতাসের কথা বলেছেন, তার মতো একটু একটু করে হেলে যাওয়া, যতক্ষণ না রেখাটাই হারিয়ে যায়। প্রতিকার হলো রাস্তার শেষটা চোখের সামনে রাখা।"
+          }
+        ]
+      }
+    ]
+  },
   "23:75": {
     "sections": [
       {
