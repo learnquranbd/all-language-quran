@@ -8631,6 +8631,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:117": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Dominion Back to Tabuk",
+          "bn": "রাজত্বের ঘোষণা থেকে তাবুকে"
+        },
+        "p": [
+          {
+            "en": "A passage on asking forgiveness for idolaters closes on a plain statement: to Allah belongs the dominion of the heavens and the earth, and besides Him there is no protector and no helper (9:116). Then the surah returns to the campaign it has been tracing. Laqad taba Allahu: Allah has turned to the Prophet ﷺ, the Muhajirun and the Ansar who followed him in the hour of hardship. Ibn Kathir reports from Mujahid and several others that it came down about Tabuk.",
+            "bn": "মুশরিকদের জন্য ক্ষমা চাওয়া নিয়ে যে আলোচনা, তা শেষ হয় এক সাদামাটা ঘোষণায়: আকাশ ও পৃথিবীর রাজত্ব আল্লাহর, আর তিনি ছাড়া কোনো অভিভাবক নেই, কোনো সাহায্যকারী নেই (৯:১১৬)। এরপর সূরা ফিরে যায় সেই অভিযানের কথায়, যা সে আগে থেকে বলে আসছিল। লাকাদ তাবাল্লাহু: আল্লাহ ফিরেছেন। তিনি ফিরেছেন নবী ﷺ-এর দিকে, আর সেই মুহাজির ও আনসারদের দিকে, যারা সংকটের প্রহরে তাঁর অনুসরণ করেছিলেন। ইবন কাসীর মুজাহিদ ও আরও একাধিক জনের বরাতে জানান, আয়াতটি নাযিল হয়েছে তাবুক নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir gives their description: the army went out in a severe state, in a drought year and intense heat, with provisions and water hard to come by. Ma'arif al-Qur'an, drawing on its notes at 9:102, says the call to Tabuk split the people of Madinah into five groups, two of whom stayed behind without excuse. It places two of the sincere groups in this verse: those who answered the call at once, and those who hesitated at first but soon set out with the rest.",
+            "bn": "সেই সময়ের ছবিটা ইবন কাসীর তাদের কথায় তুলে ধরেন: বাহিনী বেরিয়েছিল খুব কঠিন অবস্থায়, খরার বছরে, প্রচণ্ড গরমে, খাবার আর পানির টানাটানির মধ্যে। মাআরিফুল কুরআন ৯:১০২ আয়াতের আলোচনার সূত্র ধরে বলে, তাবুকের ডাক মদীনার মানুষকে পাঁচ দলে ভাগ করে দিয়েছিল। দুই দল কোনো ওজর ছাড়াই পেছনে রয়ে যায়। আন্তরিক দলগুলোর দুটিকে মাআরিফুল কুরআন এ আয়াতে খুঁজে পায়। একদল ডাক শোনামাত্র সাড়া দিয়েছিল। আরেক দল শুরুতে দ্বিধায় পড়লেও অল্পক্ষণেই বাকিদের সঙ্গে রওনা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why He Is Named First",
+          "bn": "প্রথম নামটি কেন তাঁর"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an asks the question a careful reader asks. Is tawba not made because of a sin? The Prophet ﷺ is protected from that, so what would it mean for Allah to turn to him? And the Muhajirun and Ansar who set out from the start had done nothing wrong either. The commentators answer in several ways, and each answer below belongs to whoever gave it. None of them is the article's own verdict, and none needs to be.",
+            "bn": "সতর্ক পাঠকের মনে যে প্রশ্ন জাগে, মাআরিফুল কুরআন নিজেই তা তোলে। তওবা তো করা হয় গুনাহের কারণে। নবী ﷺ গুনাহ থেকে সুরক্ষিত, তাহলে তাঁর দিকে আল্লাহর ফেরার মানে কী? আর যে মুহাজির ও আনসাররা শুরু থেকেই বেরিয়ে পড়েছিলেন, তারাও তো কোনো অন্যায় করেননি। তাফসীরকারেরা এর জবাব দিয়েছেন একাধিকভাবে। নিচের প্রতিটি জবাব যিনি দিয়েছেন, তাঁরই। কোনোটিই এ লেখার নিজস্ব রায় নয়, তার প্রয়োজনও নেই।"
+          },
+          {
+            "en": "Al-Qurtubi says the scholars differed over this tawba, and opens with Ibn 'Abbas: the turning toward the Prophet ﷺ was on account of his giving the hypocrites leave to stay at home, citing 9:43, and toward the believers on account of some hearts leaning toward staying behind. Al-Baghawi gives the same explanation in his own voice. A second view, from the scholars of meaning in al-Qurtubi and under it is said in al-Baghawi: he is named because he was the cause of their turning, as in 8:41, the fifth for Allah and the Messenger.",
+            "bn": "কুরতুবী বলেন, এই তওবা নিয়ে আলেমদের মধ্যে মতভেদ আছে। প্রথমে তিনি আনেন ইবন আব্বাস (রাঃ)-এর মত: নবী ﷺ-এর দিকে ফেরা ছিল মুনাফিকদের ঘরে থেকে যাওয়ার অনুমতি দেওয়ার কারণে, আর এর দলিল ৯:৪৩। মুমিনদের দিকে ফেরা ছিল কারও কারও মন পেছনে থেকে যাওয়ার দিকে ঝুঁকে পড়ার কারণে। বাগাভী নিজের ভাষায় একই ব্যাখ্যা দেন। দ্বিতীয় মতটি কুরতুবী আনেন আহলুল মাআনীর বরাতে, আর বাগাভী আনেন 'বলা হয়' বলে: নবী ﷺ-এর নাম এসেছে কারণ তিনিই ছিলেন তাদের তওবার উপলক্ষ, যেমন ৮:৪১ আয়াতে এক-পঞ্চমাংশ আল্লাহ ও রাসূলের নামে এসেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an answers differently. Allah made all of them safe from sin, and that was expressed as tawba; or He made them tawwab, people who keep turning to Him. Nobody is free of the need for tawba, it says, not the Prophet ﷺ and not his closest Companions, and it cites 24:31, turn to Allah all of you. The ranks of nearness have no end, and each station is a shortfall beside the station above it. At-Tabari and al-Muyassar render the phrase for him as Allah granting him turning back to Him and obedience.",
+            "bn": "মাআরিফুল কুরআনের জবাব আলাদা। আল্লাহ তাদের সবাইকে গুনাহ থেকে নিরাপদ রেখেছিলেন, সেটাকেই তওবা বলা হয়েছে। অথবা তিনি তাদের বানিয়েছিলেন তাওয়াব, অর্থাৎ বারবার তাঁর দিকে ফেরা মানুষ। মাআরিফুল কুরআন বলে, তওবার প্রয়োজন থেকে কেউ মুক্ত নয়, নবী ﷺ নন, তাঁর সবচেয়ে কাছের সাহাবিরাও নন। দলিল হিসেবে আনে ২৪:৩১: তোমরা সবাই আল্লাহর দিকে ফেরো। আল্লাহর নৈকট্যের স্তর অগণিত, প্রতিটি স্তর তার উপরের স্তরের তুলনায় এক ঘাটতি। তাবারী ও মুয়াসসার নবী ﷺ-এর বেলায় কথাটির অর্থ করেন: আল্লাহ তাঁকে নিজের দিকে ফেরার আর আনুগত্যের তাওফীক দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned To Before and After",
+          "bn": "দোষের আগে, দোষের পরে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records two more readings. Under it is said, Allah's turning to them was His rescuing them from the severity of the hardship; under another, it was their deliverance from the harm the enemy could do. This is called tawba, he explains, though it lies outside the word's usual use, because the core of tawba is present in it: a return to the first state. On these readings the verse speaks of relief, and nobody's fault is in view.",
+            "bn": "এই ফেরা আসলে কী ছিল, সে বিষয়ে কুরতুবী আরও দুটি মত লিখে রাখেন। একটি মত 'বলা হয়' বলে এসেছে: তাদের দিকে আল্লাহর ফেরা মানে সংকটের কঠোরতা থেকে তাদের উদ্ধার করা। আরেকটি মতও 'বলা হয়' বলে: শত্রুর আঘাত থেকে তাদের রক্ষা করা। কুরতুবী ব্যাখ্যা করেন, শব্দটির প্রচলিত ব্যবহারের বাইরে হলেও একে তওবা বলা হয়েছে, কারণ তওবার মূল অর্থ এখানেও আছে: আগের অবস্থায় ফিরে যাওয়া। এই দুই পাঠে আয়াতটি স্বস্তির কথা বলে, কারও দোষ সেখানে আলোচনায় নেই।"
+          },
+          {
+            "en": "Al-Baghawi notices that the verse says taba twice and asks why. His answer: the first mention comes before any fault has been named, and it is pure favour from Allah. When the fault is named, after the hearts that nearly swerved, the turning is mentioned again, and what is meant this time is its acceptance. He then relays from Ibn 'Abbas on the closing words, Kind and Merciful to them: whomever Allah turns to, He never punishes.",
+            "bn": "বাগাভী লক্ষ করেন, আয়াতে তাবা শব্দটি দুবার এসেছে, আর প্রশ্ন তোলেন কেন। তাঁর জবাব: প্রথমবার শব্দটি আসে কোনো দোষের উল্লেখের আগেই, সেটা আল্লাহর নিছক অনুগ্রহ। যখন দোষের কথা আসে, প্রায় বেঁকে যাওয়া মনের কথা, তখন তওবার উল্লেখ আবার আসে, আর এবার তার মানে কবুল করা। এরপর শেষ কথাগুলো, তিনি তাদের প্রতি স্নেহশীল ও দয়ালু, এর ব্যাখ্যায় তিনি ইবন আব্বাস (রাঃ)-এর বক্তব্য আনেন: আল্লাহ যার দিকে ফেরেন, তাকে আর কখনো শাস্তি দেন না।"
+          },
+          {
+            "en": "As-Sa'di reads the first turning as gentleness and kindness with three effects: Allah forgave their slips, gave them good deeds in abundance and raised them to the highest ranks. The cause he names is their carrying out difficult and exhausting deeds, which is why the verse goes on at once to those who followed him in the hour of hardship. On the second turning he is brief: it means He accepted their repentance.",
+            "bn": "সা'দী প্রথম ফেরাকে দেখেন আল্লাহর কোমলতা ও অনুগ্রহ হিসেবে, যার ফল তিনটি: তিনি তাদের পদস্খলন মাফ করলেন, তাদের নেকি বাড়িয়ে দিলেন, আর তাদের তুললেন সবচেয়ে উঁচু মর্যাদায়। এর কারণ হিসেবে তিনি বলেন, তারা কঠিন ও ক্লান্তিকর কাজগুলো করে দেখিয়েছিলেন। সে জন্যই আয়াত সঙ্গে সঙ্গে বলে, যারা সংকটের প্রহরে তাঁর অনুসরণ করেছিল। দ্বিতীয় ফেরার ব্যাখ্যায় তিনি সংক্ষিপ্ত: তিনি তাদের তওবা কবুল করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Hour That Held a Campaign",
+          "bn": "এক প্রহরে গোটা অভিযান"
+        },
+        "p": [
+          {
+            "en": "Fi sa'at al-'usra: in the hour of hardship. Al-Qurtubi and al-Baghawi both say that sa'a here means a time, and that no single hour is intended: the whole of that campaign is meant. Al-Baghawi adds that Tabuk was called the campaign of hardship and its army the army of hardship. Al-Qurtubi also records a narrower view under it is said: the hour of hardship was the hardest of the hours that passed over them during that expedition. On either view, the word hour is holding far more than an hour.",
+            "bn": "ফী সা'আতিল উসরাহ: সংকটের প্রহরে। কুরতুবী ও বাগাভী দুজনেই বলেন, এখানে সা'আহ মানে একটা সময়, নির্দিষ্ট কোনো এক ঘণ্টা নয়। উদ্দেশ্য সেই অভিযানের পুরো সময়টা। বাগাভী যোগ করেন, তাবুক অভিযানকে বলা হতো সংকটের অভিযান, আর তার বাহিনীকে সংকটের বাহিনী। কুরতুবী 'বলা হয়' বলে একটি সংকীর্ণ মতও লিখে রাখেন: সংকটের প্রহর মানে সেই অভিযানে তাদের উপর দিয়ে যাওয়া সবচেয়ে কঠিন সময়টুকু। যে মতই নিন, প্রহর শব্দটি এখানে এক ঘণ্টার চেয়ে অনেক বেশি কিছু ধরে রেখেছে।"
+          },
+          {
+            "en": "At-Tabari names the scarcities: hardship in what they had to spend, in mounts, in provisions and in water. Al-Baghawi and al-Qurtubi relay al-Hasan al-Basri's picture of it, and Ma'arif al-Qur'an repeats its first line. In al-Baghawi's wording, ten of them would set out on a single camel and take turns, one riding a while and then dismounting so that his companion could ride. Their provisions were worm-eaten dates and barley that had gone off, and a small group might carry nothing between them but a few dates.",
+            "bn": "অভাবগুলোর নাম বলেন তাবারী: খরচের টানাটানি, বাহনের টানাটানি, খাবারের টানাটানি, পানির টানাটানি। বাগাভী ও কুরতুবী হাসান বসরীর মুখে সেই অভাবের ছবি তুলে আনেন, আর মাআরিফুল কুরআন তার প্রথম কথাটা উদ্ধৃত করে। বাগাভীর ভাষায়, তাদের দশজন একটিমাত্র উটে রওনা হতেন, পালা করে চড়তেন। একজন কিছুক্ষণ চড়ে নেমে যেতেন, তখন তার সঙ্গী উঠতেন। খাবার বলতে পোকা ধরা খেজুর আর নষ্ট হয়ে যাওয়া যব। ছোট একটা দলের সবার মিলিয়ে হয়তো কয়েকটা খেজুরই থাকত।"
+          },
+          {
+            "en": "When hunger reached one of them, al-Hasan continues, he would take a date and chew it until he found its taste, then hand it to his companion, who would suck it and drink a mouthful of water after it, and so on to the last of them, until nothing was left of the date but its stone. The report closes on a verdict: they went on with the Messenger of Allah ﷺ in their truthfulness and their certainty.",
+            "bn": "হাসান বসরী বলে চলেন, ক্ষুধা যখন কাউকে কাবু করত, সে একটা খেজুর নিয়ে চিবোত, যতক্ষণ না তার স্বাদ পায়। তারপর সেটা দিত সঙ্গীর হাতে। সঙ্গী সেটা চুষে নিয়ে এক ঢোক পানি খেত। এভাবে চলত দলের শেষজন পর্যন্ত, শেষে খেজুরের আর কিছু থাকত না, শুধু আঁটিটা ছাড়া। বর্ণনাটা শেষ হয় একটি রায়ে: তারা তাদের সত্যনিষ্ঠা আর দৃঢ় বিশ্বাস নিয়ে আল্লাহর রাসূল ﷺ-এর সঙ্গে এগিয়ে গেলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leftovers on a Leather Mat",
+          "bn": "চামড়ার দস্তরখানে বাকি খাবার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers further reports. Mujahid and Qatada both speak of two men splitting one date; Qatada introduces his with we were told and names no witness, so it is held here as a picture of the hardship, not a fixed event. At-Tabari also relates, with his chain to Ibn 'Abbas, 'Umar's account of a halt where men slaughtered camels to drink what was in the stomach, until Abu Bakr asked the Prophet ﷺ to pray and rain came. The commentators who carry it add no grading of their own, so it is held only as 'Umar's description, and nothing here rests on it.",
+            "bn": "তাবারী আরও কিছু বর্ণনা জড়ো করেন। মুজাহিদ ও কাতাদা দুজনেই বলেন, দুজন মানুষ একটা খেজুর ভাগ করে খেত। কাতাদা শুরু করেন 'আমাদের জানানো হয়েছে' বলে, কোনো সাক্ষীর নাম বলেন না। তাই কথাটিকে এখানে কষ্টের ছবি হিসেবেই নেওয়া হলো, নিশ্চিত ঘটনা হিসেবে নয়। তাবারী নিজের সনদে ইবন আব্বাস (রাঃ)-এর সূত্রে উমর (রাঃ)-এর বিবরণও আনেন: এক যাত্রাবিরতিতে পিপাসায় কাতর লোকেরা উট জবাই করে তার পেটের ভেতরের জিনিস নিংড়ে পান করত। শেষে আবু বকর (রাঃ) নবী ﷺ-কে দোয়া করতে বললেন, আর বৃষ্টি এল। যাঁরা এটি এনেছেন, তাঁরা কেউ নিজের পক্ষ থেকে এর মান নির্ণয় করেননি। তাই একে কেবল উমর (রাঃ)-এর বিবরণ হিসেবে রাখা হলো, এখানকার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Al-Qurtubi also cites a report from the same campaign that is in Sahih Muslim (27), from Abu Hurayra or Abu Sa'id, al-A'mash being unsure which. At Tabuk the people were struck by hunger and asked leave to slaughter their water-camels. 'Umar urged instead that the Prophet ﷺ gather what was left of their provisions and pray for blessing on it. A leather mat was spread. One man brought a handful of millet, another a handful of dates, another a crust of bread, and only a little collected.",
+            "bn": "কুরতুবী একই অভিযানের আরেকটি বর্ণনা আনেন, যা সহীহ মুসলিমে (২৭) আছে। বর্ণনাকারী আবু হুরায়রা (রাঃ) অথবা আবু সাঈদ (রাঃ); কে, তা নিয়ে আ'মাশ নিশ্চিত ছিলেন না। তাবুকে লোকেরা ক্ষুধায় কাতর হয়ে পানি টানার উটগুলো জবাই করার অনুমতি চাইল। উমর (রাঃ) পরামর্শ দিলেন, বরং নবী ﷺ তাদের বেঁচে থাকা খাবার এক জায়গায় জড়ো করে তাতে বরকতের দোয়া করুন। চামড়ার একটা দস্তরখান বিছানো হলো। কেউ আনল এক মুঠো জোয়ার, কেউ এক মুঠো খেজুর, কেউ এক টুকরো রুটি। সব মিলিয়ে জমল সামান্যই।"
+          },
+          {
+            "en": "He prayed for blessing over it and told them to take it into their vessels, and no vessel in the camp was left unfilled; they ate their fill and some was left over. Then the Messenger of Allah ﷺ said: \"I bear testimony that there is no god but Allah and I am the messenger of Allah. The man who meets his Lord without harboring any doubt about these two (truths) would never be kept away from Paradise.\" Muslim does not tie it to this verse; al-Qurtubi places it here.",
+            "bn": "তিনি তাতে বরকতের দোয়া করলেন, তারপর সবাইকে নিজ নিজ পাত্রে তুলে নিতে বললেন। বাহিনীতে একটা পাত্রও খালি রইল না। সবাই পেট ভরে খেল, তবু কিছু বেঁচে গেল। তখন আল্লাহর রাসূল ﷺ বললেন: \"আমি সাক্ষ্য দিচ্ছি যে আল্লাহ ছাড়া কোনো ইলাহ নেই এবং আমি আল্লাহর রাসূল। যে বান্দা এ দুটিতে কোনো সন্দেহ না রেখে এ দুটি নিয়ে আল্লাহর সঙ্গে সাক্ষাৎ করবে, তাকে জান্নাত থেকে আটকে রাখা হবে না।\" (আমাদের অনুবাদ) ইমাম মুসলিম বর্ণনাটিকে এ আয়াতের সঙ্গে যুক্ত করেননি; কুরতুবী একে এখানে এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Swerve That Never Came",
+          "bn": "যে বাঁক শেষ পর্যন্ত আসেনি"
+        },
+        "p": [
+          {
+            "en": "Min ba'di ma kada yazighu qulubu fariqin minhum: after the hearts of a party of them had almost swerved. Zaygh is inclining, al-Baghawi says, and the verb kada, almost, keeps it a nearness. What the hearts nearly inclined toward is where the commentators part. At-Tabari reads it as inclining from the truth: hearts that nearly doubted the religion and wavered, because of the exhaustion and hardship of the journey. Ibn Kathir quotes him to that effect, and al-Qurtubi gives Ibn 'Abbas: turning from the truth in holding back and lending support.",
+            "bn": "মিন বা'দি মা কাদা ইয়াযীগু কুলূবু ফারীকিম মিনহুম: তাদের একদলের মন প্রায় বেঁকে যাওয়ার পর। বাগাভী বলেন, যাইগ মানে ঝুঁকে পড়া। আর কাদা ক্রিয়াটির অর্থ প্রায়, তাই ব্যাপারটা কাছাকাছি পৌঁছানো পর্যন্তই থাকে। মনগুলো প্রায় কোন দিকে ঝুঁকেছিল, সেখানেই তাফসীরকারদের পথ আলাদা হয়। তাবারীর পাঠে এর মানে সত্য থেকে সরে যাওয়া: সফরের ক্লান্তি আর কষ্টের চাপে কিছু মন প্রায় দ্বীন নিয়ে সন্দেহে পড়ে দোদুল্যমান হয়ে উঠছিল। ইবন কাসীর তাঁর এই কথা উদ্ধৃত করেন। কুরতুবী আনেন ইবন আব্বাস (রাঃ)-এর মত: সাহায্য করা ও পাশে দাঁড়ানোর ব্যাপারে সত্য থেকে সরে যাওয়া।"
+          },
+          {
+            "en": "Others read it as a pull toward home. Al-Baghawi says the inclining meant is not away from the religion but toward staying behind and turning back, because of the strain on them, and relays al-Kalbi: some resolved to stay behind, then caught up with him. Al-Qurtubi records, under it is said, that a party resolved to stay behind and then followed, and another view that they resolved to head back. Al-Muyassar and as-Sa'di say the hearts nearly leaned toward ease and rest.",
+            "bn": "অন্যরা একে দেখেন ঘরে ফেরার টান হিসেবে। বাগাভী বলেন, এখানে দ্বীন থেকে সরে যাওয়া উদ্দেশ্য নয়। উদ্দেশ্য হলো তাদের উপর চেপে বসা কষ্টের কারণে পেছনে থেকে যাওয়া আর ফিরে যাওয়ার দিকে ঝোঁক। তিনি কালবীর বক্তব্য আনেন: কিছু লোক পেছনে থেকে যাওয়ার সংকল্প করেছিল, পরে তাঁর সঙ্গে গিয়ে মিলিত হয়। কুরতুবী 'বলা হয়' বলে লেখেন, একদল পেছনে থাকার ইচ্ছা করেছিল, পরে অনুসরণ করে। আরেক মতে তারা ফিরে যাওয়ার ইচ্ছা করেছিল। মুয়াসসার ও সা'দী বলেন, মনগুলো আরাম আর স্বস্তির দিকে প্রায় ঝুঁকে পড়েছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes the same side firmly: the zaygh here does not mean any deviation from faith, but losing heart and wishing to avoid the fighting because of the heat and the lack of supplies. Even at-Tabari keeps the matter at nearness. Then He turned to them, he explains, means Allah granted them a return to firmness in His religion and sight of the truth that had almost become blurred for them. Whichever side one takes, the verse itself says almost, and then He turned.",
+            "bn": "মাআরিফুল কুরআন জোর দিয়ে একই পক্ষে দাঁড়ায়: এখানে যাইগ মানে ঈমান থেকে বিচ্যুতি নয়। মানে হলো গরম আর রসদের অভাবে মনোবল হারিয়ে লড়াই এড়াতে চাওয়া। তাবারীও ব্যাপারটাকে কাছাকাছি পৌঁছানোর মধ্যেই রাখেন। তাঁর ব্যাখ্যায়, তারপর তিনি তাদের দিকে ফিরলেন মানে আল্লাহ তাদের দ্বীনের উপর অটল থাকার দিকে ফিরিয়ে আনলেন, আর যে সত্য তাদের কাছে প্রায় ঝাপসা হয়ে আসছিল, তা আবার দেখার চোখ দিলেন। যে পক্ষই নিন, আয়াত নিজে বলছে প্রায়, তারপর তিনি ফিরলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reached Before the Swerve",
+          "bn": "বেঁকে যাওয়ার আগেই নাগাল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives a scale for zaygh. The swerving of the heart is its turning aside from the straight path. If the turning is in the foundation of the religion, it is unbelief; if it is in the religion's laws, it weighs as much as the law it turned from, whether by falling short of doing it or by doing it in a way the law does not set. On that scale, a heart nearly drawn toward rest is not a heart drawn out of faith.",
+            "bn": "যাইগের একটা মাপকাঠি দেন সা'দী। মন বেঁকে যাওয়া মানে সিরাতুল মুস্তাকীম থেকে সরে যাওয়া। এই সরে যাওয়া যদি দ্বীনের মূলে হয়, তবে তা কুফর। আর যদি হয় দ্বীনের বিধিবিধানে, তবে তার ওজন ততটুকু, যে বিধান থেকে সরেছে তার যতটুকু ওজন। সেটা হতে পারে বিধানটি পালনে কমতি করে, কিংবা শরীয়তের নির্ধারিত পদ্ধতির বাইরে গিয়ে তা পালন করে। এই মাপকাঠিতে আরামের দিকে প্রায় ঝুঁকে পড়া মন আর ঈমান থেকে সরে যাওয়া মন এক জিনিস নয়।"
+          },
+          {
+            "en": "Al-Qurtubi reads then He turned to them as Allah reaching their hearts in time, so that they did not swerve. That, he says, is the way of the Real with His friends: when they come to the edge of ruin and have resigned themselves to it, He rains clouds of generosity on them and brings their hearts back to life. At-Tabari reads the closing pair: Kind to those whose hearts were touched by this, and Merciful in not letting them perish and lose their faith after all they had endured with His Messenger.",
+            "bn": "তারপর তিনি তাদের দিকে ফিরলেন, এ কথার অর্থ কুরতুবীর মতে, আল্লাহ সময়মতো তাদের মনের নাগাল পেলেন, ফলে মন আর বাঁকেনি। তিনি বলেন, নিজের প্রিয় বান্দাদের সঙ্গে আল্লাহর রীতি এমনই। তারা যখন ধ্বংসের কিনারে পৌঁছে যায়, মনে মনে শেষ হয়ে যাওয়ার জন্য তৈরি হয়ে যায়, তখন তিনি তাদের উপর দানের মেঘ বর্ষণ করেন, তাদের মনকে আবার জীবিত করেন। শেষ দুটি নামের ব্যাখ্যা দেন তাবারী: যাদের মন এই দোলাচলে ছুঁয়ে গিয়েছিল, তিনি তাদের প্রতি স্নেহশীল। আর তিনি দয়ালু, রাসূলের সঙ্গে এত কষ্ট সয়ে আসার পর তাদের ধ্বংস হতে দেননি, তাদের ঈমান কেড়ে নেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Walking Beside Him",
+          "bn": "তবু তাঁর পাশে হাঁটা"
+        },
+        "p": [
+          {
+            "en": "The next verse turns to the three who were left behind, whose matter was deferred until the earth closed in on them despite its breadth (9:118). The reflection on 9:119 tells Ka'b ibn Malik's part of that story, and 9:120 goes on to the people of Madinah and the bedouins who stayed at home. This verse belongs to those who went.",
+            "bn": "পরের আয়াত ফিরে যায় পেছনে থেকে যাওয়া সেই তিনজনের দিকে, যাদের বিষয় মুলতবি ছিল, যতক্ষণ না বিশাল পৃথিবীও তাদের জন্য সংকীর্ণ হয়ে আসে (৯:১১৮)। সেই কাহিনিতে কা'ব ইবন মালিক (রাঃ)-এর অংশটুকু আছে ৯:১১৯ আয়াতের আলোচনায়। আর ৯:১২০ আয়াত কথা বলে মদীনাবাসী ও আশপাশের বেদুইনদের নিয়ে, যারা ঘরে রয়ে গিয়েছিল। এ আয়াত তাদের, যারা বেরিয়ে পড়েছিলেন।"
+          },
+          {
+            "en": "Read this way, the verse does not describe people who felt nothing. It names, among the best of the community, hearts that nearly turned toward home, and it says Allah turned to them before and after. Ma'arif al-Qur'an's point holds for every reader: nobody has outgrown the need for that turning. What the verse honours is a person who keeps walking while the pull is still felt.",
+            "bn": "এভাবে পড়লে বোঝা যায়, আয়াত এমন মানুষের কথা বলছে না যাদের মনে কিছুই নাড়া দেয়নি। উম্মতের শ্রেষ্ঠ মানুষদের মধ্যেও এমন মনের কথা আয়াত বলছে, যা প্রায় ঘরের দিকে ফিরে যাচ্ছিল। আর বলছে, আল্লাহ তাদের দিকে ফিরেছেন আগেও, পরেও। মাআরিফুল কুরআনের কথাটা প্রত্যেক পাঠকের জন্যই খাটে: আল্লাহর এই ফিরে তাকানোর প্রয়োজন কেউ পেরিয়ে আসেনি। আয়াত যার সম্মান করে, সে টান টের পেয়েও হাঁটা থামায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "9:119": {
     "sections": [
       {

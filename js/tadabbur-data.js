@@ -44957,6 +44957,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When Allah lifts a hardship, keep the promise you made inside it. Overstepping harms the one who does it and buys only a little of this passing life.",
     "lessonBn": "আল্লাহ যখন বিপদ সরিয়ে দেন, বিপদের মধ্যে দেওয়া কথাটা রাখুন। সীমালঙ্ঘন যে করে, ক্ষতি তারই হয়, আর এর বিনিময়ে মেলে এই নশ্বর জীবনের সামান্য ভোগ মাত্র।"
+  },
+  "9:117": {
+    "reflectionEn": "This verse opens with mercy before it names any fault. Allah turned to the Prophet ﷺ and to the Emigrants and Helpers who followed him in the hour of hardship: a long march in fierce heat, little water, a few dates passed between companions, too few mounts. Only then does it admit that the hearts of some of them had almost swerved. Almost, and then He turned to them again, for He is Kind and Merciful to them. Those praised here are not people who never wavered. They are people who kept walking while part of them wanted to go home. When my own hard season comes, will I mistake the pull to quit for the quitting itself? And will I ask Him to turn to me before I fall?",
+    "reflectionBn": "আয়াতটি কোনো দোষের কথা তোলার আগেই রহমতের কথা দিয়ে শুরু হয়। আল্লাহ অনুগ্রহ নিয়ে ফিরে তাকালেন নবী ﷺ-এর দিকে, আর সেই মুহাজির ও আনসারদের দিকে, যারা সংকটের সময়ে তাঁর পিছু পিছু বেরিয়েছিলেন। লম্বা সফর, আগুনের মতো গরম, পানি সামান্য, সঙ্গীদের হাতে হাতে ঘোরা কয়েকটা খেজুর, বাহন হাতে গোনা। এরপরই আয়াত স্বীকার করে, তাদের কারও কারও মন প্রায় বেঁকে যাচ্ছিল। প্রায়। তারপর তিনি আবার তাদের দিকে ফিরলেন, কারণ তিনি তাদের প্রতি স্নেহশীল, দয়ালু। এখানে যাদের প্রশংসা, তারা কখনো টলেননি এমন নন। তারা হাঁটা থামাননি, যদিও ভেতরের একটা অংশ ঘরে ফিরতে চাইছিল। আমার নিজের কঠিন সময় এলে আমি কি ফিরে যাওয়ার টানকেই ফিরে যাওয়া ভেবে বসব? পড়ে যাওয়ার আগেই কি তাঁর কাছে চাইব, তিনি যেন আমার দিকে ফেরেন?",
+    "pointsEn": [
+      "Where am I walking right now through a hardship I did not choose, and what in me keeps asking to turn back?",
+      "If my heart has nearly swerved this month, have I treated that as the end of me, or as the place where Allah's turning begins?",
+      "The best of this community are named here alongside their need for His turning. Do I act as if I have outgrown asking for it?",
+      "What small thing could I share this week with someone carrying the same hardship beside me?",
+      "When people around me waver but keep going, do I see followers still on the road, or only their wavering?"
+    ],
+    "pointsBn": [
+      "নিজে বেছে নিইনি এমন কোন কষ্টের পথে আমি এখন হাঁটছি? আর আমার ভেতরের কোন অংশটা বারবার ফিরে যেতে বলছে?",
+      "এ মাসে আমার মন যদি প্রায় বেঁকে গিয়ে থাকে, আমি কি সেটাকে নিজের শেষ ধরে নিয়েছি, নাকি সেখান থেকেই আল্লাহর ফিরে তাকানো শুরু হয়?",
+      "এ উম্মতের শ্রেষ্ঠ মানুষদের নাম এখানে এসেছে তাঁর ফিরে তাকানোর প্রয়োজনের সঙ্গে। আমি কি এমনভাবে চলি, যেন আমার আর তা চাওয়ার দরকার নেই?",
+      "একই কষ্ট বয়ে পাশে হাঁটছে এমন কারও সঙ্গে এ সপ্তাহে আমি ছোট কোন জিনিসটা ভাগ করে নিতে পারি?",
+      "আশপাশের মানুষ যখন টলে, তবু চলা থামায় না, আমি কি তাদের পথে থাকা অনুসারী হিসেবে দেখি, নাকি শুধু তাদের টলে যাওয়াটাই চোখে পড়ে?"
+    ],
+    "lessonEn": "Keep walking with the truth when the road turns hard, and ask Allah to turn to you before your heart swerves; even the best of His servants needed that turning.",
+    "lessonBn": "পথ কঠিন হলেও সত্যের সঙ্গে হাঁটা থামাবেন না। মন বেঁকে যাওয়ার আগেই আল্লাহর কাছে চান, তিনি যেন আপনার দিকে ফেরেন; তাঁর শ্রেষ্ঠ বান্দাদেরও সেই ফিরে তাকানোর প্রয়োজন ছিল।"
   }
 };
 
