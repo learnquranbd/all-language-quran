@@ -43439,6 +43439,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember the signs and walk the straight path with them, take Allah as your protector now, and look for full peace only in the home He keeps for you.",
     "lessonBn": "নিদর্শন থেকে উপদেশ নিন আর সেই আলোয় সরল পথে চলুন, এখনই আল্লাহকে অভিভাবক বলে আঁকড়ে ধরুন, আর পূর্ণ শান্তি খুঁজুন কেবল সেই ঘরে, যা তিনি আপনার জন্য রেখে দিয়েছেন।"
+  },
+  "6:132": {
+    "reflectionEn": "Two people can stand in the same line and still not walk away with the same thing. The verse says that for every one there are degrees from what they did, and then adds the sentence that holds the whole account together: your Lord is not unaware of what they do. Nothing here is averaged. A small wrong is not weighed as a large one, the one who followed is not treated as the one who led, and even among the people of good there are ranks that only He knows. So the question is not only which side I end on, but how high or how low within it. He sees and He counts. What am I adding this week, a step up or a step down?",
+    "reflectionBn": "একই সারিতে দাঁড়িয়েও দুজন মানুষ একই জিনিস হাতে নিয়ে ফেরে না। আয়াত বলছে, প্রত্যেকের জন্য তার আমল অনুযায়ী স্তর আছে। তারপর আসে সেই বাক্য, যা পুরো হিসাবটাকে বেঁধে রাখে: তারা যা করে, তোমার রব সে বিষয়ে বেখবর নন। এখানে গড় করে কিছু মেলানো হয় না। ছোট অন্যায় বড় অন্যায়ের ওজনে ওঠে না। যে পেছনে পেছনে চলেছে আর যে সামনে থেকে পথ দেখিয়েছে, দুজনকে এক পাল্লায় মাপা হয় না। ভালো মানুষদের ভেতরেও এমন স্তর আছে, যার খবর কেবল তিনিই রাখেন। তাই প্রশ্নটা শুধু এই নয় যে শেষে আমি কোন দিকে দাঁড়াব। প্রশ্ন হলো, সে দিকের কত উঁচুতে, নাকি কত নিচে। তিনি দেখছেন, গুনে রাখছেন। এ সপ্তাহে আমি কী যোগ করছি, এক ধাপ উপরে, নাকি এক ধাপ নিচে?",
+    "pointsEn": [
+      "When I excuse a wrong because others do far worse, am I forgetting that the small and the large are each counted for exactly what they are?",
+      "Is anyone following my lead into something I would not want weighed against me as well as against them?",
+      "Which good deed have I been calling too small to matter, when the verse says every deed is a degree?",
+      "If my Lord is not unaware of what I do, what am I doing on the quiet assumption that nobody is keeping count?",
+      "Am I content just to scrape onto the right side, or am I asking for its highest rank and working toward it?"
+    ],
+    "pointsBn": [
+      "অন্যরা আরও খারাপ করে বলে যখন নিজের কোনো অন্যায়কে হালকা করে দেখি, তখন কি ভুলে যাই যে ছোট আর বড়, প্রতিটিই ঠিক তার নিজের ওজনে গোনা হয়?",
+      "কেউ কি আমার দেখাদেখি এমন কিছুতে জড়িয়েছে, যার ভার তার সঙ্গে আমার পাল্লাতেও উঠুক, তা আমি চাই না?",
+      "কোন নেক আমলকে আমি এত ছোট ভেবে বাদ দিয়ে রেখেছি, অথচ আয়াত বলছে প্রতিটি আমলই একেকটা ধাপ?",
+      "আমার রব যদি আমার কাজ সম্পর্কে বেখবর না হন, তবে কোন কাজটা আমি এই ভরসায় করছি যে কেউ হিসাব রাখছে না?",
+      "কোনোমতে সঠিক দিকে পৌঁছালেই কি আমি খুশি, নাকি সে দিকের সবচেয়ে উঁচু স্তরটা চাইছি আর তার জন্য খাটছি?"
+    ],
+    "lessonEn": "Every deed moves you a degree up or down and none of it escapes your Lord, so stop measuring yourself against worse people and keep adding to the good.",
+    "lessonBn": "প্রতিটি আমল আপনাকে এক ধাপ উপরে বা নিচে নেয়, আর এর কিছুই আপনার রবের অগোচরে নেই। তাই নিজেকে আরও খারাপ লোকের সঙ্গে মাপা বন্ধ করুন, ভালো কাজ বাড়াতে থাকুন।"
   }
 };
 

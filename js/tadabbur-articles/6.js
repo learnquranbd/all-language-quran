@@ -9615,6 +9615,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:132": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Question to the Outcome",
+          "bn": "প্রশ্নের পরে পরিণতি"
+        },
+        "p": [
+          {
+            "en": "The verse closes a short run that began with a gathering. 6:128 brought the jinn and their human allies together before their Lord. 6:130 put a single question to both companies, whether messengers had come to them from among them, and recorded their testimony against themselves. 6:131 then gave the reason such a question is asked at all: your Lord would not destroy towns for their wrongdoing while their people were unaware. Here the passage turns from the question to what follows it. Wa li-kullin darajatun mimma 'amilu: and for each there are degrees from what they did.",
+            "bn": "একটি জমায়েতের দৃশ্য দিয়ে যে ছোট অংশটি শুরু হয়েছিল, এ আয়াত তার শেষ কথা। ৬:১২৮ আয়াতে জিন আর তাদের মানুষ সঙ্গীদের রবের সামনে একসঙ্গে হাজির করা হয়েছে। ৬:১৩০ আয়াতে দুই দলকে একই প্রশ্ন করা হয়েছে: তোমাদের মধ্য থেকে কি রাসূল আসেননি? তারা নিজেরাই নিজেদের বিরুদ্ধে সাক্ষ্য দিয়েছে। প্রশ্নটা আদৌ কেন করা হয়, ৬:১৩১ আয়াত তার কারণ বলেছে: জনপদের লোকেরা বেখবর থাকা অবস্থায় তোমার রব তাদের জুলুমের দায়ে তা ধ্বংস করেন না। এবার কথা প্রশ্ন ছেড়ে পরিণতির দিকে যায়। ওয়া লিকুল্লিন দারাজাতুম মিম্মা আমিলূ: প্রত্যেকের জন্য রয়েছে স্তর, তাদের আমল থেকে।"
+          },
+          {
+            "en": "The second half speaks to the Prophet ﷺ himself: wa ma rabbuka bi-ghafilin 'amma ya'malun, and your Lord is not unaware of what they do. At-Tabari makes the address explicit by inserting O Muhammad into his paraphrase. None of the commentaries fetched for this verse gives it an occasion of revelation, and none attaches a hadith to it, so it is best read where it stands in the surah. The next verse, 6:133, calls the Lord free of need and possessed of mercy, and one commentator here reaches that thought early.",
+            "bn": "আয়াতের দ্বিতীয় ভাগ সরাসরি নবী ﷺ-কে সম্বোধন করে: ওয়া মা রাব্বুকা বিগাফিলিন আম্মা ইয়ামালূন, তারা যা করে, তোমার রব সে বিষয়ে বেখবর নন। তাবারী নিজের ব্যাখ্যায় 'হে মুহাম্মাদ' কথাটি বসিয়ে সম্বোধনটা খোলাখুলি করে দেন। এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই নাযিলের কোনো উপলক্ষ বলে না, কোনো হাদীসও জুড়ে দেয় না। তাই আয়াতটিকে সূরার ভেতরে তার নিজের জায়গাতেই পড়া ভালো। পরের আয়াত ৬:১৩৩ রবকে বলে অমুখাপেক্ষী ও রহমতের মালিক। এখানকার একজন মুফাসসির সে কথায় আগেভাগেই পৌঁছে যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Darajat, Darakat and Ghaflah",
+          "bn": "দারাজাত, দারাকাত, গাফলাত"
+        },
+        "p": [
+          {
+            "en": "Li-kullin, for each, stands without the noun it belongs to, and the commentators supply that noun differently, which is the subject of the next section. Darajat is the plural of darajah, a step or a rank, and the verse says the steps come mimma 'amilu, from what they did. The rank is drawn out of the deeds themselves rather than handed out apart from them. At-Tabari glosses the word as manazil and maratib, stations and ranks, to which Allah brings every doer and by which He repays him: if good, then good, and if evil, then evil.",
+            "bn": "লিকুল্লিন মানে প্রত্যেকের জন্য। কিন্তু 'প্রত্যেক' কে, শব্দটির পরে সে বিশেষ্যটি নেই। মুফাসসিররা তা ভিন্ন ভিন্নভাবে পূরণ করেন, পরের অংশে সে আলোচনা আসছে। দারাজাত হলো দারাজাহর বহুবচন, অর্থ ধাপ বা স্তর। আয়াত বলছে, এ ধাপ আসে মিম্মা আমিলূ, তাদের আমল থেকে। মানে স্তরটা আমল থেকেই বেরিয়ে আসে, আমলের বাইরে থেকে বেঁটে দেওয়া হয় না। তাবারী শব্দটির ব্যাখ্যা দেন মানাযিল ও মারাতিব দিয়ে, অর্থাৎ অবস্থান ও মর্যাদা। আল্লাহ প্রত্যেক আমলকারীকে সেখানে পৌঁছে দেন আর তা দিয়েই প্রতিদান দেন। ভালো হলে ভালো, মন্দ হলে মন্দ।"
+          },
+          {
+            "en": "Al-Qurtubi adds a pair of words the Arabic makes easy to hear. For each who acts in obedience there are darajat in reward, steps that rise. For each who acts in disobedience there are darakat in punishment, steps that go down. The verse itself uses only the first word, and his reading lets it carry both directions at once. Al-Baghawi says the same thing in plain terms: reward and punishment by the measure of their deeds in this world, so that some are more severely punished and some more amply rewarded.",
+            "bn": "কুরতুবী এখানে এমন একজোড়া শব্দ আনেন, আরবিতে যাদের মিলটা কানে সহজেই ধরা পড়ে। আনুগত্যের আমলকারীর জন্য সওয়াবে আছে দারাজাত, উপরে ওঠার ধাপ। নাফরমানির আমলকারীর জন্য শাস্তিতে আছে দারাকাত, নিচে নামার ধাপ। আয়াতে শুধু প্রথম শব্দটাই আছে। তবে কুরতুবীর ব্যাখ্যায় সে শব্দ দুই দিকই বহন করে। বাগাভী একই কথা বলেন সহজ ভাষায়: দুনিয়ায় তাদের আমলের পরিমাণ অনুযায়ী সওয়াব ও শাস্তি। ফলে কারও শাস্তি বেশি কঠিন হবে, কারও সওয়াব বেশি প্রচুর।"
+          },
+          {
+            "en": "On ghafil al-Qurtubi gives a definition rather than a synonym. Ghaflah is for a thing to slip away from you because you are occupied with something else, and your Lord, he says, is neither distracted nor forgetful. The definition matters, since it denies the very condition under which a deed could be missed: He is never so taken up with a matter that another escapes Him. Al-Qurtubi and al-Baghawi both record that Ibn Amir read the last word as ta'malun, what you do, and the other readers as ya'malun, what they do.",
+            "bn": "গাফিল শব্দের বেলায় কুরতুবী সমার্থক শব্দ না দিয়ে সংজ্ঞা দেন। গাফলাত হলো, অন্য কিছুতে ব্যস্ত থাকার কারণে কোনো জিনিস তোমার নজর থেকে সরে যাওয়া। আর তোমার রব, তিনি বলেন, অন্যমনস্কও নন, ভুলোও নন। সংজ্ঞাটা গুরুত্বপূর্ণ। কোনো আমল নজর এড়িয়ে যাওয়ার জন্য যে অবস্থা দরকার, এ সংজ্ঞা ঠিক সেটাকেই নাকচ করে। তিনি কখনো কোনো বিষয়ে এমন ব্যস্ত হন না যে অন্যটা তাঁর অগোচরে চলে যায়। কুরতুবী ও বাগাভী দুজনেই উল্লেখ করেন, ইবন আমির শেষ শব্দটি পড়েছেন তা'মালূন, তোমরা যা করো। বাকি কারীগণ পড়েছেন ইয়া'মালূন, তারা যা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Doer, or Each Disbeliever",
+          "bn": "সব আমলকারী, নাকি কাফিররা"
+        },
+        "p": [
+          {
+            "en": "Who is meant by each is a genuine difference, and the commentaries fetched for this verse hold three positions. At-Tabari, al-Muyassar and al-Baghawi read it as every doer without exception: whoever acts in obedience to Allah or in disobedience to Him has ranks from his deeds. On this reading the verse lays down a general rule at the close of a scene about jinn and men, covering the people of Paradise and the people of the Fire alike. Ibn Kathir quotes at-Tabari's wording for it in full before adding his own.",
+            "bn": "'প্রত্যেক' বলতে কারা, এ নিয়ে সত্যিকারের মতভেদ আছে। এ আয়াতের জন্য আনা তাফসীরগুলোতে তিনটি মত পাওয়া যায়। তাবারী, মুয়াসসার ও বাগাভী একে নেন ব্যতিক্রমহীনভাবে সব আমলকারী অর্থে। যে আল্লাহর আনুগত্যে আমল করে আর যে তাঁর নাফরমানিতে, প্রত্যেকের জন্য তার আমল থেকে স্তর আছে। এ পাঠে জিন ও মানুষের একটি দৃশ্যের শেষে আয়াতটি একটি সাধারণ নিয়ম বেঁধে দেয়, যা জান্নাতবাসী ও জাহান্নামবাসী দুই দলকেই ঘিরে রাখে। ইবন কাসীর নিজের কথা যোগ করার আগে এ মতের পক্ষে তাবারীর পুরো বক্তব্য উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Ibn Kathir then writes, I say, and offers a possibility rather than a verdict: that each refers back to the disbelievers among the jinn and mankind just addressed, so that every disbeliever has a level in the Fire according to what he did. He supports it with two verses. In 7:38 the followers ask a double punishment for those who led them, and Allah answers that for each there is double, but you do not know. In 16:88 those who disbelieved and turned others from the way of Allah are given punishment added on top of punishment.",
+            "bn": "এরপর ইবন কাসীর লেখেন, 'আমি বলি', আর রায় না দিয়ে একটি সম্ভাবনার কথা বলেন। হতে পারে 'প্রত্যেক' শব্দটি ফিরে যায় একটু আগে সম্বোধিত জিন ও মানুষের কাফিরদের দিকে। তাহলে অর্থ দাঁড়ায়, প্রত্যেক কাফিরের জন্য তার আমল অনুযায়ী জাহান্নামে একটি স্তর আছে। এর সমর্থনে তিনি দুটি আয়াত আনেন। ৭:৩৮ আয়াতে অনুসারীরা তাদের নেতাদের জন্য দ্বিগুণ শাস্তি চায়, আর আল্লাহ জবাব দেন, প্রত্যেকের জন্যই দ্বিগুণ, কিন্তু তোমরা জানো না। ১৬:৮৮ আয়াতে যারা কুফরি করেছে আর অন্যদের আল্লাহর পথ থেকে ফিরিয়েছে, তাদের শাস্তির উপর শাস্তি বাড়ানো হয়।"
+          },
+          {
+            "en": "Al-Qurtubi takes each as jinn and humans together and reads the verse beside 46:18 and 46:19, where nations of jinn and men who passed away before are named as losers and then the same words follow: and for each are degrees from what they did. From this he infers, as the soundest view, that the obedient among the jinn are in Paradise and the disobedient in the Fire, like humans; the question of the jinn is treated under 6:130. Ma'arif al-Qur'an speaks of ranks for classes among humans and jinn. The positions stand side by side, and none is settled here.",
+            "bn": "কুরতুবী 'প্রত্যেক' বলতে জিন ও মানুষ দুই-ই বোঝেন। তিনি আয়াতটি পড়েন ৪৬:১৮ ও ৪৬:১৯ আয়াতের পাশে রেখে। সেখানে আগে গত হয়ে যাওয়া জিন ও মানুষের জাতিগুলোকে ক্ষতিগ্রস্ত বলা হয়েছে, তারপর হুবহু একই কথা এসেছে: প্রত্যেকের জন্য রয়েছে স্তর, তাদের আমল থেকে। এ থেকে তিনি সিদ্ধান্ত টানেন, এবং একে সবচেয়ে বিশুদ্ধ মত বলেন, যে জিনদের মধ্যে অনুগতরা জান্নাতে আর নাফরমানরা জাহান্নামে, ঠিক মানুষের মতো। জিনদের প্রসঙ্গটি ৬:১৩০ আয়াতের আলোচনায় আছে। মাআরিফুল কুরআন মানুষ ও জিনের বিভিন্ন শ্রেণির স্তরের কথা বলে। মতগুলো এখানে পাশাপাশি রইল, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Follower and the Followed",
+          "bn": "অনুসারী আর যার অনুসরণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes the degrees as a matter of proportion within each side. Each has ranks according to his deeds, he writes: the little evil among them is not made like the great, nor the follower like the person he followed, nor the subordinate like the chief. The point is easy to pass over. The verse does not only sort people into two groups; it refuses to flatten either group. Somebody who did wrong because others led him there, and the person who led him, are not given the same place.",
+            "bn": "সা'দী স্তরগুলোকে দেখেন প্রতিটি দলের ভেতরের অনুপাত হিসেবে। তিনি লেখেন, প্রত্যেকের স্তর তার আমল অনুযায়ী। তাদের অল্প মন্দকে বেশি মন্দের সমান করা হয় না। অনুসারীকে তার সমান করা হয় না, যার সে অনুসরণ করেছে। অধীনস্থকে নেতার সমান করা হয় না। কথাটা সহজেই চোখ এড়িয়ে যায়। আয়াত মানুষকে শুধু দুই দলে ভাগ করে থামে না, কোনো দলকেই সমান করে চেপে দেয় না। যে অন্যের টানে অন্যায়ে জড়িয়েছে, আর যে তাকে সেদিকে টেনেছে, দুজনের জায়গা এক নয়।"
+          },
+          {
+            "en": "He carries the same principle to the other side. The people of reward and of Paradise, he writes, share in the gain, the success and the entry into Paradise, yet between them lies a difference that only Allah knows; and all of them are content with what their Master gave them and satisfied with what He granted. Then he turns his commentary into a prayer: that Allah place us among the people of al-Firdaws al-A'la, which He prepared for those brought near among His servants and the chosen of His creation.",
+            "bn": "একই নীতি তিনি অন্য দিকেও টেনে নেন। তিনি লেখেন, সওয়াব ও জান্নাতের অধিবাসীরা লাভে, সাফল্যে আর জান্নাতে প্রবেশে শরিক। তবু তাদের মধ্যে এমন পার্থক্য আছে, যা আল্লাহ ছাড়া কেউ জানে না। আর তাদের সবাই তাদের মাওলা যা দিয়েছেন তাতে রাজি, যা দান করেছেন তাতে তৃপ্ত। এরপর তিনি তাফসীরকে দোয়ায় বদলে দেন: আল্লাহ যেন আমাদের আল-ফিরদাউস আল-আ'লার অধিবাসী করেন, যা তিনি প্রস্তুত করেছেন তাঁর বান্দাদের মধ্যে নৈকট্যপ্রাপ্তদের জন্য আর তাঁর সৃষ্টির মধ্যে বাছাই করা মানুষদের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept With Him Until the Meeting",
+          "bn": "সাক্ষাৎ পর্যন্ত তাঁর কাছে সংরক্ষিত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the closing clause as a statement about a record. All of that from their deeds, O Muhammad, is within the knowledge of your Lord: He counts it and fixes it for them with Him, in order to repay them for it when they meet Him and return to Him. Ibn Kathir quotes this under the name Ibn Jarir. Unawareness is denied, then, not only as a matter of seeing at the moment but as a matter of keeping. What is done is held until the meeting of which 6:130 warned.",
+            "bn": "শেষ বাক্যটিকে তাবারী পড়েন একটি দলিলের কথা হিসেবে। হে মুহাম্মাদ, তাদের এসব আমল তোমার রবের জ্ঞানের মধ্যেই আছে। তিনি তা গুনে রাখেন, নিজের কাছে তাদের নামে লিখে রাখেন, যাতে তাঁর সঙ্গে সাক্ষাতের সময় আর তাঁর কাছে ফেরার সময় এর প্রতিদান দিতে পারেন। ইবন কাসীর এ কথাটি ইবন জারীরের নামে উদ্ধৃত করেন। তাহলে বেখবর হওয়াকে নাকচ করা হচ্ছে শুধু সেই মুহূর্তে দেখার দিক থেকে নয়, সংরক্ষণের দিক থেকেও। যা করা হয়, তা রেখে দেওয়া হয় সেই সাক্ষাৎ পর্যন্ত, যার সতর্কবাণী ৬:১৩০ আয়াতে এসেছে।"
+          },
+          {
+            "en": "As-Sa'di brings intention into the account. He repays each according to His knowledge, he writes, and according to what He knows of the person's purpose. Then he explains why deeds are commanded at all. Allah ordered His servants to do good and forbade them evil out of mercy toward them and for their own benefit; He is in Himself free of need of all His creation, so the obedience of the obedient does not profit Him, just as the disobedience of the disobedient does not harm Him. The next verse, 6:133, opens on that very thought.",
+            "bn": "সা'দী হিসাবের মধ্যে নিয়তকেও আনেন। তিনি লেখেন, আল্লাহ প্রত্যেককে প্রতিদান দেন তাঁর জ্ঞান অনুযায়ী, আর মানুষটির উদ্দেশ্য সম্পর্কে তিনি যা জানেন সে অনুযায়ী। তারপর তিনি বলেন, আমলের হুকুম আদৌ কেন দেওয়া হলো। আল্লাহ বান্দাদের নেক আমলের আদেশ দিয়েছেন আর মন্দ কাজ থেকে নিষেধ করেছেন তাদের প্রতি রহমত হিসেবে, তাদেরই কল্যাণের জন্য। তিনি নিজ সত্তায় সমস্ত সৃষ্টি থেকে অমুখাপেক্ষী। অনুগতদের আনুগত্যে তাঁর কোনো লাভ নেই, যেমন নাফরমানদের নাফরমানিতে তাঁর কোনো ক্ষতি নেই। পরের আয়াত ৬:১৩৩ ঠিক এ কথা দিয়েই শুরু হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Steps in Other Surahs",
+          "bn": "অন্য সূরায় একই ধাপ"
+        },
+        "p": [
+          {
+            "en": "46:19 repeats the opening of this verse word for word and then completes it differently: so that He may pay them in full for their deeds, and they will not be wronged. That completion is a fair companion to the degrees here. The closing phrase recurs as well: 11:123 and 27:93 end with your Lord is not unaware of what you do. And 3:163, after setting those who pursue the pleasure of Allah against those who draw His anger, says they are degrees in the sight of Allah, and Allah sees what they do.",
+            "bn": "৪৬:১৯ আয়াত এ আয়াতের প্রথম অংশ হুবহু পুনরাবৃত্তি করে, তারপর অন্যভাবে শেষ করে: যাতে তিনি তাদের আমলের পুরো প্রতিদান দেন, আর তাদের উপর জুলুম করা হবে না। এখানকার স্তরগুলোর পাশে এ সমাপ্তি মানানসই সঙ্গী। শেষ বাক্যটিও অন্যত্র ফিরে আসে। ১১:১২৩ ও ২৭:৯৩ আয়াত শেষ হয় এ কথায়: তোমরা যা করো, তোমার রব সে বিষয়ে বেখবর নন। আর ৩:১৬৩ আয়াত, আল্লাহর সন্তুষ্টির পেছনে চলা মানুষ আর তাঁর ক্রোধ ডেকে আনা মানুষকে মুখোমুখি রাখার পর বলে: আল্লাহর কাছে তারা বিভিন্ন স্তরে, আর তারা যা করে আল্লাহ তা দেখেন।"
+          },
+          {
+            "en": "Other verses show the steps without using the word. 17:21 says that the Hereafter is greater in degrees and greater in distinction than any preference seen in this world. 4:145 places the hypocrites in the lowest depth of the Fire. 99:7 and 99:8 say that whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it. Read together, these give the verse its texture: ranks that rise and ranks that fall, and nothing so slight that it drops outside the count.",
+            "bn": "আরও কিছু আয়াত শব্দটি ব্যবহার না করেই এ ধাপগুলো দেখায়। ১৭:২১ আয়াত বলে, দুনিয়ায় যে শ্রেষ্ঠত্ব চোখে পড়ে, আখিরাত তার চেয়ে মর্যাদায় অনেক বড়, শ্রেষ্ঠত্বেও অনেক বড়। ৪:১৪৫ আয়াত মুনাফিকদের রাখে জাহান্নামের সবচেয়ে নিচের স্তরে। ৯৯:৭ ও ৯৯:৮ আয়াত বলে, কেউ অণু পরিমাণ ভালো কাজ করলে তা দেখবে, অণু পরিমাণ মন্দ কাজ করলেও তা দেখবে। সব মিলিয়ে পড়লে আয়াতটির চেহারা স্পষ্ট হয়: স্তর উপরে ওঠে, স্তর নিচে নামে, আর এত ছোট কিছু নেই যা হিসাবের বাইরে পড়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Inside a Graded Account",
+          "bn": "স্তরভেদের হিসাব মাথায় রেখে"
+        },
+        "p": [
+          {
+            "en": "The first thing the verse takes away is the comfort of comparison. Somebody who measures himself against people who do worse has quietly assumed that the account is kept in two columns, saved and lost, and that he sits safely in the first. As-Sa'di's reading closes that door: the little is not made like the much. A habit you excuse because it is small is still weighed as exactly what it is, and a good deed you skip because it is small would still have been a step upward.",
+            "bn": "আয়াতটি প্রথমেই কেড়ে নেয় তুলনার সান্ত্বনা। যে নিজেকে আরও খারাপ লোকের সঙ্গে মাপে, সে মনে মনে ধরে নিয়েছে হিসাবের খাতায় ঘর মাত্র দুটি: বাঁচা আর হারানো। আর সে নিশ্চিন্তে প্রথম ঘরে বসে আছে। সা'দীর ব্যাখ্যা সে দরজা বন্ধ করে দেয়: অল্পকে বেশির সমান করা হয় না। যে অভ্যাসটাকে ছোট বলে ছাড় দিচ্ছেন, সেটা ঠিক তার নিজের ওজনেই মাপা হচ্ছে। আর যে নেক আমলটা ছোট বলে বাদ দিচ্ছেন, সেটা করলে উপরে ওঠার একটা ধাপ হতো।"
+          },
+          {
+            "en": "The second is the weight of leading. The follower is not like the person followed, which means that whatever you start, others may carry on, and the account does not stop at your own hands. A parent, a teacher, an older friend, a voice online with listeners: each sets a direction for somebody. Before starting something you would not want repeated, ask how many might follow it. Before holding back a good you could begin, ask the same question the other way round.",
+            "bn": "দ্বিতীয় কথা হলো নেতৃত্বের ভার। অনুসারী আর যার অনুসরণ করা হয়, দুজন সমান নয়। মানে আপনি যা শুরু করেন, অন্যরা তা চালিয়ে যেতে পারে, আর হিসাব শুধু আপনার নিজের হাতে থেমে থাকে না। বাবা-মা, শিক্ষক, বয়সে বড় বন্ধু, অনলাইনে যার কথা লোকে শোনে, প্রত্যেকেই কাউকে না কাউকে একটা দিক দেখান। এমন কিছু শুরু করার আগে, যার পুনরাবৃত্তি আপনি চান না, ভাবুন কতজন এর পেছনে আসতে পারে। আর যে ভালো কাজটা শুরু করতে পারতেন তা আটকে রাখার আগে, একই প্রশ্ন উল্টো দিক থেকে করুন।"
+          },
+          {
+            "en": "A limit needs stating plainly. Ibn Kathir's reading speaks of levels in the Fire for the disbelievers among jinn and mankind, and al-Qurtubi's of darakat for those who disobey. The verse describes how Allah ranks what was done. It gives nobody a licence to assign a rank, in the Fire or in Paradise, to any named person or any living community. Only He knows the deeds and the purposes behind them, as as-Sa'di said. The reader's task is his own next step, not a verdict on anybody else's.",
+            "bn": "একটা সীমা সোজাসুজি বলে রাখা দরকার। ইবন কাসীরের ব্যাখ্যায় জিন ও মানুষের কাফিরদের জন্য জাহান্নামের স্তরের কথা আছে, কুরতুবীর ব্যাখ্যায় নাফরমানদের জন্য দারাকাতের কথা। আয়াতটি বর্ণনা করে, আল্লাহ মানুষের কাজকে কীভাবে স্তরে সাজান। কিন্তু কোনো নির্দিষ্ট মানুষ বা আজকের কোনো জনগোষ্ঠীকে জাহান্নামে বা জান্নাতে কোনো স্তরে বসিয়ে দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। আমল আর তার পেছনের উদ্দেশ্য কেবল তিনিই জানেন, যেমনটা সা'দী বলেছেন। পাঠকের কাজ নিজের পরের ধাপটা নিয়ে ভাবা, অন্য কারও ব্যাপারে রায় দেওয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing My Own Next Step",
+          "bn": "নিজের পরের ধাপের ওজন"
+        },
+        "p": [
+          {
+            "en": "Which of my faults do I keep small by setting it beside somebody else's larger fault, and how would it look weighed by itself? Who is following me into something right now, at home, at work or in what I post, and where am I leading them? Which good deed have I postponed because it seemed too slight to matter, when the verse counts every deed that is done?",
+            "bn": "আমার কোন দোষটাকে আমি অন্যের বড় দোষের পাশে রেখে ছোট করে রাখি? শুধু সেটাকে আলাদা করে মাপলে কেমন দেখাত? এই মুহূর্তে ঘরে, কাজে, কিংবা আমি যা পোস্ট করি তার ভেতর দিয়ে কে আমার পেছনে পেছনে কিছুতে জড়াচ্ছে, আর আমি তাকে কোথায় নিয়ে যাচ্ছি? কোন নেক আমলকে অতি সামান্য ভেবে পিছিয়ে রেখেছি, অথচ আয়াত বলছে করা প্রতিটি আমলই গোনা হয়?"
+          },
+          {
+            "en": "If my Lord is neither distracted nor forgetful, what am I doing on the assumption that something has slipped past Him? Am I content just to end on the right side, or am I asking for its highest rank, the way as-Sa'di closed his own comment with a prayer for al-Firdaws al-A'la? And if each deed is kept until the meeting with Him, what would I want entered for me before this week is over?",
+            "bn": "আমার রব যদি অন্যমনস্কও না হন, ভুলোও না হন, তবে কোন কাজটা আমি এই ধারণায় করছি যে কিছু একটা তাঁর নজর এড়িয়ে গেছে? শেষে শুধু সঠিক দিকে পৌঁছাতে পারলেই কি আমি খুশি, নাকি সে দিকের সবচেয়ে উঁচু স্তরটা চাইছি, যেমন সা'দী নিজের ব্যাখ্যা শেষ করেছেন আল-ফিরদাউস আল-আ'লার জন্য দোয়া করে? আর প্রতিটি আমল যদি তাঁর সঙ্গে সাক্ষাৎ পর্যন্ত রেখে দেওয়া হয়, তবে এ সপ্তাহ শেষ হওয়ার আগে আমার নামে কী লেখা হোক বলে চাই?"
+          }
+        ]
+      }
+    ]
+  },
   "6:135": {
     "sections": [
       {
