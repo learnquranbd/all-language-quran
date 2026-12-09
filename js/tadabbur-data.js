@@ -48173,6 +48173,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Meet the Qur'an with humility: take what it makes plain, and leave to Allah what He has kept, without forcing a meaning on it.",
     "lessonBn": "বিনয় নিয়ে কুরআনের কাছে যান। যা সে স্পষ্ট করেছে তা গ্রহণ করুন, আর যা আল্লাহ নিজের কাছে রেখেছেন তার ওপর জোর করে কোনো অর্থ না চাপিয়ে তা তাঁর ওপরই ছেড়ে দিন।"
+  },
+  "19:93": {
+    "reflectionEn": "Ten words follow the claim that the Most Merciful has taken a son, and they answer it without raising the voice. Everyone in the heavens and the earth, angels, humans and jinn, comes to ar-Rahman as a servant. A son would stand beside his father; a servant stands before his Lord. On the Day of Resurrection no one will be anything else, and nobody will need persuading. The only question the verse leaves me is how I will arrive: as a servant who chose it, yielding now while the choice is still mine, or as one who simply finds out. What in my day already says I am His, and what still behaves as if I belonged to myself?",
+    "reflectionBn": "দয়াময় সন্তান গ্রহণ করেছেন, এই দাবির পর আসে দশটি শব্দ। গলা না চড়িয়েই তারা জবাব দেয়। আসমান আর জমিনে যে-ই আছে, ফেরেশতা, মানুষ, জিন, সবাই দয়াময়ের কাছে আসবে বান্দা হয়ে। সন্তান দাঁড়ায় বাবার পাশে, আর বান্দা দাঁড়ায় রবের সামনে। কিয়ামতের দিন কেউ এর বাইরে কিছু থাকবে না, কাউকে বুঝিয়ে বলারও দরকার হবে না। আয়াত আমার জন্য একটাই প্রশ্ন রেখে যায়: আমি কীভাবে পৌঁছাব? এমন বান্দা হয়ে, যে নিজে বেছে নিয়েছে, বেছে নেওয়ার সুযোগ থাকতেই মাথা নুইয়েছে? নাকি এমন একজন হয়ে, যে সেদিন গিয়ে কেবল টের পায়? আমার দিনের কোন অংশ বলে আমি তাঁর, আর কোন অংশ এখনো এমনভাবে চলে, যেন আমি নিজেই নিজের মালিক?",
+    "pointsEn": [
+      "When I call myself Allah's servant, which part of my week actually bears that out, and which part answers to someone else?",
+      "Have I raised any person, teacher or saint in my heart to a place that belongs to no servant?",
+      "Do I yield to His commands willingly now, or only because I know that in the end I cannot resist?",
+      "If every creature arrives as a servant, how should that change the way I look at people I think are above or below me?",
+      "What would it take for me to come to the Most Merciful as a servant who chose it, rather than one who merely found out?"
+    ],
+    "pointsBn": [
+      "নিজেকে যখন আল্লাহর বান্দা বলি, আমার সপ্তাহের কোন অংশ সত্যিই তার সাক্ষ্য দেয়? আর কোন অংশ চলে অন্য কারও হুকুমে?",
+      "মনের ভেতরে কোনো মানুষ, উস্তাদ বা বুজুর্গকে কি আমি এমন জায়গায় তুলেছি, যে জায়গা কোনো বান্দার নয়?",
+      "তাঁর হুকুম কি আমি এখন খুশিমনে মেনে নিই, নাকি শুধু এ জন্য যে শেষে তো ঠেকানোর উপায় থাকবে না?",
+      "প্রতিটি সৃষ্টিই যদি বান্দা হয়ে হাজির হয়, তাহলে যাদের আমি নিজের চেয়ে বড় বা ছোট ভাবি, তাদের দিকে আমার তাকানো কীভাবে বদলানো উচিত?",
+      "শুধু সেদিন টের পাওয়া কেউ নয়, বরং নিজে বেছে নেওয়া বান্দা হয়ে দয়াময়ের কাছে পৌঁছাতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Everyone in the heavens and the earth will come to the Most Merciful as a servant; choose that servanthood now, willingly, and give no creature a place beside Him.",
+    "lessonBn": "আসমান ও জমিনের সবাই দয়াময়ের কাছে বান্দা হয়েই আসবে। তাঁর বান্দা হওয়াকে এখনই খুশিমনে বেছে নিন, আর কোনো সৃষ্টিকে তাঁর পাশে জায়গা দেবেন না।"
   }
 };
 

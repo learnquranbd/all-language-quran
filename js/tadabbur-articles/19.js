@@ -7011,6 +7011,134 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:93": {
+    "sections": [
+      {
+        "h": {
+          "en": "No One Outside the Rule",
+          "bn": "কেউ বাদ পড়ে না"
+        },
+        "p": [
+          {
+            "en": "In kullu man fi-s-samawati wa-l-ardi illa ati-r-Rahmani 'abda: there is no one in the heavens and the earth but comes to the Most Merciful as a servant. The verse answers the claim of 19:88, that ar-Rahman has taken a son, and it gives the ground for 19:92, that taking a son does not befit Him. Ibn Kathir, in the English abridgement, makes the link explicit: there is no equal to Him among His creation, because all creatures are His slaves, and that is why this verse follows. The article on 19:91 has already set the two verses side by side.",
+            "bn": "ইন কুল্লু মান ফিস সামাওয়াতি ওয়াল আরদি ইল্লা আতির রাহমানি আবদা: আসমান ও জমিনে এমন কেউ নেই, যে দয়াময়ের কাছে বান্দা হয়ে আসবে না। ১৯:৮৮ আয়াতে দাবি ছিল, রহমান সন্তান গ্রহণ করেছেন। এ আয়াত সেই দাবির জবাব। আবার ১৯:৯২ বলেছে, সন্তান গ্রহণ করা তাঁর শান নয়। তার কারণও এখানেই। ইবন কাসীরের ইংরেজি সংক্ষেপ যোগসূত্রটা খোলাখুলি বলে দেয়: সৃষ্টির মধ্যে তাঁর সমকক্ষ কেউ নেই, কারণ সব সৃষ্টিই তাঁর বান্দা, আর সে জন্যই পরে এই আয়াত এসেছে। দুই আয়াতকে পাশাপাশি রাখার কাজটা ১৯:৯১-এর প্রবন্ধে আগেই হয়ে গেছে।"
+          },
+          {
+            "en": "Al-Qurtubi begins with the first word. In here is negative, in the sense of ma, not; so the sentence runs: there is not one in the heavens and the earth except that he comes on the Day of Resurrection acknowledging servitude. At-Tabari and the Muyassar make the same reading plain by opening their paraphrase with ma. A negation followed by illa, except, closes every exit: the verse does not say that most creatures are servants, it says that none is anything else. The form of the participle ati is set out in the article on 19:95 and need not be repeated here.",
+            "bn": "কুরতুবী শুরু করেন প্রথম শব্দ দিয়ে। এখানে ইন না-বোধক, মা অর্থে। ফলে বাক্যটা দাঁড়ায় এমন: আসমান ও জমিনে এমন একজনও নেই, যে কিয়ামতের দিন তাঁর বান্দা হওয়ার স্বীকৃতি নিয়ে আসবে না। তাবারী আর মুয়াসসারও নিজেদের ব্যাখ্যা মা দিয়ে শুরু করে একই পাঠ স্পষ্ট করে দেন। না-বোধক কথার পর ইল্লা, অর্থাৎ ছাড়া, এলে বেরোনোর সব পথ বন্ধ হয়ে যায়। আয়াত বলছে না যে বেশির ভাগ সৃষ্টি বান্দা। বলছে, বান্দা ছাড়া অন্য কিছু কেউ নয়। আতি শব্দের গঠন নিয়ে আলোচনা ১৯:৯৫-এর প্রবন্ধে আছে, এখানে আর তা ফিরিয়ে আনা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels, Humans and Jinn Alike",
+          "bn": "ফেরেশতা, মানুষ আর জিন একই কাতারে"
+        },
+        "p": [
+          {
+            "en": "Who is meant by kullu man, everyone who? At-Tabari answers by place: in the heavens, the angels; on the earth, humankind and the jinn. The Muyassar names the same three in the same order: the angels in the heavens, and humans and jinn on the earth. As-Sa'di lists the angels, humans and jinn and then adds wa ghayruhum, and others besides, leaving the list open. No commentator fetched for this verse leaves anyone out, and none singles out a creature too exalted to be counted among those who come as servants.",
+            "bn": "কুল্লু মান, অর্থাৎ যে-ই আছে, বলতে কাদের বোঝানো হয়েছে? তাবারী জবাব দেন জায়গা ধরে: আসমানে ফেরেশতারা, জমিনে মানুষ আর জিন। মুয়াসসারও একই ক্রমে এই তিনটি নাম নেন: আসমানের ফেরেশতা, আর জমিনের মানুষ ও জিন। সা'দী ফেরেশতা, মানুষ আর জিনের নাম বলে যোগ করেন ওয়া গাইরুহুম, অর্থাৎ আরও অন্যরা। তালিকাটা তিনি খোলা রেখে দেন। এ আয়াতের জন্য আনা কোনো তাফসীর কাউকে বাদ দেয় না। এমন কোনো সৃষ্টিকেও আলাদা করে না, যে এত উঁচু যে বান্দা হয়ে আসাদের দলে তাকে গোনা যায় না।"
+          },
+          {
+            "en": "The list matters for the claim being answered. The angels stand first in at-Tabari's list, and they are no exception: those in the heavens come as servants just as those on the earth do. The surah has already given the same answer in another voice. The first words it reports from 'Isa (AS), spoken in the cradle, are inni 'abdu-llah, I am the servant of Allah (19:30). Ibn Kathir notes that the refutation beginning at 19:88 comes after the surah has shown 'Isa to be a worshipper and servant of Allah. Whoever has been called a son is already inside the word kull.",
+            "bn": "যে দাবির জবাব দেওয়া হচ্ছে, তার বিচারে এই তালিকার গুরুত্ব আছে। তাবারীর তালিকায় সবার আগে ফেরেশতারা, আর তারাও ব্যতিক্রম নয়। জমিনের বাসিন্দারা যেমন বান্দা হয়ে আসবে, আসমানের বাসিন্দারাও তেমনি। সূরাটি একই জবাব আগেও দিয়েছে, অন্য একজনের মুখে। দোলনায় থাকতে ঈসা (আঃ)-এর মুখে প্রথম যে কথা সূরাটি উদ্ধৃত করে, তা হলো ইন্নী আবদুল্লাহ: আমি আল্লাহর বান্দা (১৯:৩০)। ইবন কাসীর বলেন, ঈসা (আঃ) যে আল্লাহর ইবাদতকারী ও বান্দা, সূরাটি তা দেখানোর পরেই ১৯:৮৮ থেকে খণ্ডন শুরু হয়। যাকেই পুত্র বলা হয়েছে, কুল্লু শব্দের ভেতরে সে আগে থেকেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On That Day, or Even Now",
+          "bn": "সেদিন, নাকি এখনই"
+        },
+        "p": [
+          {
+            "en": "When does this coming take place? At-Tabari: every one of them will come to his Lord on the Day of Resurrection as a servant to Him. The Muyassar uses the future, sa-ya'ti, he will come, and names the same Day. Al-Qurtubi: he comes on the Day of Resurrection acknowledging servitude. Al-Baghawi: coming to Him on the Day of Resurrection. On this reading the verse looks ahead to the scene that 19:95 completes, where each of them arrives alone, with 19:94 between them saying that the count is already full.",
+            "bn": "এই আসা ঘটবে কখন? তাবারী বলেন, তাদের প্রত্যেকে কিয়ামতের দিন তার রবের কাছে আসবে তাঁর বান্দা হয়ে। মুয়াসসার ভবিষ্যৎ কাল ব্যবহার করেন, সা-ইয়াতী, সে আসবে, আর দিনটার নামও বলেন একই। কুরতুবীর ভাষায়, কিয়ামতের দিন সে আসবে বান্দা হওয়ার স্বীকৃতি নিয়ে। বাগাভী বলেন, কিয়ামতের দিন তাঁর কাছে আসবে। এই পাঠে আয়াত সামনের দিকে তাকায়, সেই দৃশ্যের দিকে, যা ১৯:৯৫ পূর্ণ করে: সেখানে প্রত্যেকে আসে একা। মাঝখানে ১৯:৯৪ বলে দেয়, গণনা আগেই পূর্ণ হয়ে আছে।"
+          },
+          {
+            "en": "As-Sa'di reads the verse without naming a day. For him it describes what creatures are now: abased and yielding, the angels, humans, jinn and others, all of them owned, mamalik, and disposed of by Him, with no share in dominion and no share in governance. Then he draws the conclusion: so how could He have a son, when this is His state and the greatness of His dominion? The servanthood he describes does not begin at the Resurrection. It is the standing condition of everything that exists.",
+            "bn": "সা'দী আয়াতটি পড়েন কোনো দিনের নাম না নিয়ে। তাঁর কাছে আয়াতটি বলছে সৃষ্টি এখন কী অবস্থায় আছে। ফেরেশতা, মানুষ, জিন আর অন্যরা সবাই অবনত ও অনুগত। সবাই মামালীক, অর্থাৎ মালিকানাধীন। তিনি তাদের যেভাবে ইচ্ছা পরিচালনা করেন। রাজত্বে তাদের কোনো ভাগ নেই, কাজের ব্যবস্থাপনায়ও নেই। এরপর তিনি সিদ্ধান্ত টানেন: যাঁর অবস্থা এই, যাঁর রাজত্ব এত বিশাল, তাঁর সন্তান হবে কীভাবে? তিনি যে বান্দা হওয়ার কথা বলেন, তা কিয়ামতে শুরু হয় না। যা কিছু আছে, সবারই এ চিরস্থায়ী অবস্থা।"
+          },
+          {
+            "en": "The two emphases sit side by side. One puts the verse's weight on the arrival, when no creature will be able to present itself as anything but a servant. The other puts it on the present, where every creature already belongs to Him and runs under His governance. Neither commentator argues against the other, and nothing in the texts fetched sets them against each other. This reading does not choose between them. Each answers the claim of a son: one by what will be seen on that Day, the other by what is already true today.",
+            "bn": "দুই দৃষ্টিভঙ্গি পাশাপাশি থাকে। একটিতে আয়াতের ভার পড়ে হাজির হওয়ার মুহূর্তে, যখন কোনো সৃষ্টিই নিজেকে বান্দা ছাড়া অন্য কিছু হিসেবে দাঁড় করাতে পারবে না। অন্যটিতে ভার পড়ে বর্তমানের উপর, যেখানে প্রতিটি সৃষ্টি এখনই তাঁর মালিকানায়, চলছে তাঁরই পরিচালনায়। কোনো তাফসীরকার অন্যজনের বিরুদ্ধে যুক্তি দেন না, আর আনা লেখাগুলোর কোথাও দুটিকে মুখোমুখি দাঁড় করানো হয়নি। এ প্রবন্ধও কোনোটিকে বেছে নিচ্ছে না। দুটিই সন্তানের দাবির জবাব। একটি জবাব দেয় সেদিন যা দেখা যাবে তা দিয়ে, অন্যটি আজই যা সত্য তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abased, Yielding, Acknowledging",
+          "bn": "অবনত, অনুগত, স্বীকারকারী"
+        },
+        "p": [
+          {
+            "en": "Then the last word, 'abda, as a servant. At-Tabari explains it as dhalil, khadi', muqirr lahu bi-l-'ubudiyya: abased, submissive, acknowledging to Him his servitude. The Muyassar repeats those three words almost exactly, and al-Qurtubi gives the same three in another order. Al-Baghawi has abased and submissive, and draws out the meaning in a short line: that is, all creation are His servants. In these glosses the word is not first of all a legal status. It is a posture, and an admission spoken by the one who stands in it.",
+            "bn": "এরপর শেষ শব্দ, আবদা: বান্দা হয়ে। তাবারী এর ব্যাখ্যা দেন যালীল, খাদি', মুকিররুন লাহু বিল উবূদিয়্যা: অবনত, বিনীত, আর তাঁর কাছে নিজের বান্দা হওয়া স্বীকারকারী। মুয়াসসার প্রায় হুবহু এই তিনটি শব্দই বলেন, আর কুরতুবী একই তিন শব্দ আনেন অন্য ক্রমে। বাগাভী বলেন অবনত ও বিনীত, তারপর ছোট্ট এক বাক্যে অর্থটা খুলে দেন: অর্থাৎ গোটা সৃষ্টিই তাঁর বান্দা। এসব ব্যাখ্যায় শব্দটা আগে কোনো আইনি মর্যাদা নয়। এ এক ভঙ্গি, আর যে সেই ভঙ্গিতে দাঁড়ায়, তার মুখের এক স্বীকারোক্তি।"
+          },
+          {
+            "en": "At-Tabari adds a clause of his own that turns the gloss toward the claim: la nasaba baynahu wa baynahu, there is no lineage between him and Him. That is exactly what a son would have and a servant does not. A son is joined to his father by descent; a servant is joined to his Lord by acknowledgement and obedience. At-Tabari's phrase therefore says in four Arabic words what the whole passage is arguing: whatever bond a creature has with ar-Rahman, it is not the bond of birth.",
+            "bn": "তাবারী নিজের থেকে একটি বাক্যাংশ যোগ করেন, যা ব্যাখ্যাটিকে সরাসরি দাবিটার দিকে ঘুরিয়ে দেয়: লা নাসাবা বাইনাহু ওয়া বাইনাহু, তার আর তাঁর মাঝে কোনো বংশের সম্পর্ক নেই। সন্তানের ঠিক এটাই থাকত, আর বান্দার এটা থাকে না। সন্তান বাবার সঙ্গে জোড়া থাকে জন্মের সূত্রে। বান্দা রবের সঙ্গে জোড়া থাকে স্বীকৃতি আর আনুগত্যের সূত্রে। তাই আরবির চারটি শব্দে তাবারী সেই কথাই বলে দেন, যা গোটা অংশটি প্রমাণ করতে চাইছে। রহমানের সঙ্গে কোনো সৃষ্টির যে সম্পর্কই থাকুক, তা জন্মের সম্পর্ক নয়।"
+          },
+          {
+            "en": "As-Sa'di describes the same servant from the side of the will: dhalilan munqadan, ghayra muta'assin wa la mumtani', abased and led, neither disobeying nor holding back. Where at-Tabari's three words speak of acknowledgement, as-Sa'di's speak of compliance: the servant does not resist what is done with him. Read with his present-tense reading in the previous section, servanthood is not only confessed at the end but lived throughout, by every creature that is moved and governed with no say of its own in the governing.",
+            "bn": "সা'দী একই বান্দাকে দেখেন ইচ্ছার দিক থেকে: যালীলান মুনকাদান, গাইরা মুতাআসসিন ওয়ালা মুমতানি', অর্থাৎ অবনত ও বশীভূত, নাফরমানিও করে না, পিছিয়েও থাকে না। তাবারীর তিনটি শব্দ বলে স্বীকৃতির কথা, আর সা'দীর শব্দ বলে মেনে চলার কথা: তাকে নিয়ে যা করা হয়, বান্দা তাতে বাধা দেয় না। আগের অংশে তাঁর বর্তমানমুখী পাঠের সঙ্গে মিলিয়ে পড়লে বোঝা যায়, বান্দা হওয়া শুধু শেষে গিয়ে স্বীকার করার বিষয় নয়। প্রতিটি সৃষ্টি গোটা জীবন সেভাবেই চলে। তাকে চালানো হয়, পরিচালনা করা হয়, আর সেই পরিচালনায় তার নিজের কোনো কথা থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Son and Servant Cannot Meet",
+          "bn": "সন্তান আর বান্দা এক হয় না"
+        },
+        "p": [
+          {
+            "en": "The argument the verse makes is short. 19:92 denies that a son befits ar-Rahman; 19:93 affirms that every creature comes to Him as a servant. Al-Qurtubi draws the conclusion as a question: all creation are His servants, so how could any one of them be a son to Him? Ibn Kathir's abridgement says the same from the other side: there is no equal to Him among His creation. If everyone in the heavens and the earth is a servant, the place a son would fill is simply not there.",
+            "bn": "আয়াতের যুক্তি ছোট। ১৯:৯২ নাকচ করেছে যে সন্তান রহমানের শান। ১৯:৯৩ সাব্যস্ত করছে, প্রতিটি সৃষ্টি তাঁর কাছে আসে বান্দা হয়ে। কুরতুবী সিদ্ধান্তটা টানেন একটি প্রশ্নে: গোটা সৃষ্টিই যখন তাঁর বান্দা, তাদের কেউ তাঁর সন্তান হবে কীভাবে? ইবন কাসীরের সংক্ষেপ একই কথা বলে অন্য দিক থেকে: সৃষ্টির মধ্যে তাঁর সমকক্ষ কেউ নেই। আসমান ও জমিনের সবাই যদি বান্দা হয়, তাহলে সন্তানের জন্য কোনো জায়গাই খালি থাকে না।"
+          },
+          {
+            "en": "The opposition between the two words, which the article on 19:91 has already noted in al-Qurtubi's own phrasing, weighs so much with him that he also draws legal points about ownership from the word 'abd; those belong to books of law and are left there. What matters for the reader is the logic underneath. Being His son and being His servant are two descriptions that cannot belong to the same creature at once, and the verse gives every creature the second. The claim of 19:88 fails because it has nowhere to stand.",
+            "bn": "দুই শব্দের এই বৈপরীত্য, যা কুরতুবীর নিজের ভাষায় ১৯:৯১-এর প্রবন্ধে আগেই এসেছে, তাঁর কাছে এত ভারী যে আবদ শব্দ থেকে তিনি মালিকানা নিয়ে কিছু ফিকহি বিষয়ও বের করেন। সেগুলো ফিকহের কিতাবের বিষয়, তাই সেখানেই রইল। পাঠকের জন্য আসল কথা ভেতরের যুক্তিটা। তাঁর সন্তান হওয়া আর তাঁর বান্দা হওয়া, এ দুই পরিচয় একই সৃষ্টির একসঙ্গে হতে পারে না। আর আয়াত প্রতিটি সৃষ্টিকে দিয়েছে দ্বিতীয়টি। তাই ১৯:৮৮-এর দাবির দাঁড়ানোর মতো কোনো মাটিই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Brought Under the Verse",
+          "bn": "আয়াতের নিচে আনা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse gives an occasion of revelation for it, and none attaches a hadith to its meaning. The one narration al-Qurtubi brings under it, as his fourth point, is the divine saying in al-Bukhari in which Allah names the claim that He has taken a child a reviling of Him. Al-Qurtubi notes that he has given it before, under al-Baqara and elsewhere, and that repeating it in a place like this is very fitting. The article on 19:68 quotes it in full from Sahih al-Bukhari (4974).",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর নাযিলের প্রেক্ষাপট বলে না, আর কোনোটি এর অর্থের সঙ্গে কোনো হাদীস জুড়ে দেয় না। কুরতুবী চতুর্থ আলোচনায় একটিমাত্র বর্ণনা আনেন: বুখারীর সেই হাদীসে কুদসী, যেখানে আল্লাহ তাঁর সন্তান গ্রহণের দাবিকে বলেছেন তাঁকে গালি দেওয়া। কুরতুবী জানান, সূরা বাকারা ও অন্য জায়গায় তিনি এটা আগেই এনেছেন, আর এমন জায়গায় আবার আনা খুবই মানানসই। ১৯:৬৮-এর প্রবন্ধে সহীহ বুখারী (৪৯৭৪) থেকে হাদীসটি পুরোটাই উদ্ধৃত আছে।"
+          },
+          {
+            "en": "Ibn Kathir's grouped passage carries narrations too, but they belong to 19:90 and 19:91 and are left to those verses. Al-Qurtubi's legal points under this verse are his own inferences, not a report about it. So the verse stands on its own words. That suits a sentence whose force lies in its form: a negation, an exception, and a single last word that leaves no other description open to anyone in the heavens or the earth.",
+            "bn": "ইবন কাসীরের একত্রে আলোচিত অংশেও কিছু বর্ণনা আছে, তবে সেগুলো ১৯:৯০ ও ১৯:৯১ আয়াতের, তাই সেগুলো সেখানেই রইল। এ আয়াতের নিচে কুরতুবীর ফিকহি আলোচনাগুলো তাঁর নিজের অনুমান, আয়াত সম্পর্কে কোনো বর্ণনা নয়। কাজেই আয়াতটি দাঁড়িয়ে আছে নিজের শব্দের উপর। এমন বাক্যের জন্য সেটাই মানায়, যার জোর তার গড়নে: একটি না, একটি ছাড়া, আর শেষে একটিমাত্র শব্দ, যা আসমান বা জমিনের কারও জন্য অন্য কোনো পরিচয়ের সুযোগ রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim Refuted, Not a People",
+          "bn": "খণ্ডন একটি দাবির, কোনো জাতির নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes his explanation with a line of praise: exalted is He far above what the wrongdoers and the deniers say, az-zalimun wa-l-jahidun. Those are his words for those who make the claim. The verse itself answers a claim about Allah. It describes what the text describes, and it licenses nothing against any living person or community: no contempt, no harm, and no presumption about anyone's end. The reply it gives is a statement about every creature, the one who makes the claim and the one who rejects it alike.",
+            "bn": "কুরতুবী তাঁর ব্যাখ্যা শেষ করেন এক প্রশংসাবাক্যে: জালিম আর অস্বীকারকারীরা যা বলে, তিনি তার বহু ঊর্ধ্বে। আয-যালিমূন ওয়াল জাহিদূন, এ শব্দ দুটি দাবিকারীদের সম্পর্কে কুরতুবীর নিজের। আয়াত নিজে জবাব দেয় আল্লাহ সম্পর্কে করা একটি দাবির। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই: না অবজ্ঞার, না ক্ষতির, না কারও পরিণতি নিয়ে আগাম রায় দেওয়ার। এর জবাব প্রতিটি সৃষ্টি সম্পর্কে এক ঘোষণা, দাবিকারী আর দাবি প্রত্যাখ্যানকারী দুজনের বেলাতেই সমান।"
+          },
+          {
+            "en": "For the reader, the verse sets a choice inside a certainty. On the reading of at-Tabari and those with him, every creature will come as a servant on that Day, whether it chose to or not. On as-Sa'di's reading, every creature is a servant already, owned and governed. What remains open is only the manner: acknowledging now and yielding without resistance, in as-Sa'di's words, or acknowledging only when there is nothing else left to say.",
+            "bn": "পাঠকের জন্য আয়াতটি এক নিশ্চিত সত্যের ভেতরে একটি বাছাই রেখে দেয়। তাবারী ও তাঁর সঙ্গীদের পাঠে প্রতিটি সৃষ্টি সেদিন বান্দা হয়েই আসবে, সে চাক বা না চাক। সা'দীর পাঠে প্রতিটি সৃষ্টি এখনই বান্দা, তাঁর মালিকানায় আর তাঁর পরিচালনায়। খোলা থাকে শুধু ধরনটা। এখনই স্বীকার করা আর সা'দীর ভাষায় বাধা না দিয়ে মেনে চলা, নাকি তখন স্বীকার করা, যখন বলার মতো আর কিছুই বাকি থাকে না।"
+          },
+          {
+            "en": "That makes servanthood a dignity to take up rather than a sentence to dread. The surah gave the model early, in the cradle: I am the servant of Allah. Each act of worship and each obedience given without being forced is a creature saying now what all creatures will say then. The next verse says He has counted them, a point taken up in the article on 19:95, where each then arrives alone. This one asks a single thing: whether my servanthood is something I acknowledge, or only something that will be found out.",
+            "bn": "এভাবে দেখলে বান্দা হওয়া ভয় পাওয়ার মতো কোনো সাজা নয়, বরং বরণ করে নেওয়ার মতো মর্যাদা। সূরাটি শুরুতেই নমুনা দেখিয়েছে, দোলনা থেকে: আমি আল্লাহর বান্দা। প্রতিটি ইবাদত, জোর ছাড়া পালন করা প্রতিটি হুকুম, এ যেন এক সৃষ্টির মুখে এখনই সেই কথা, যা সব সৃষ্টি তখন বলবে। পরের আয়াত বলে, তিনি তাদের গুনে রেখেছেন। সে প্রসঙ্গ ১৯:৯৫-এর প্রবন্ধে আছে, যেখানে এরপর প্রত্যেকে আসে একা। এ আয়াত শুধু একটি প্রশ্ন করে: আমার বান্দা হওয়াটা কি আমি নিজে স্বীকার করি, নাকি তা কেবল একদিন ধরা পড়বে?"
+          }
+        ]
+      }
+    ]
+  },
   "19:95": {
     "sections": [
       {
