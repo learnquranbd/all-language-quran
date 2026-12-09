@@ -52529,6 +52529,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your judgment of someone proves wrong, admit it plainly instead of hunting for a way to keep it, and look properly at people your eyes have learned to pass over.",
     "lessonBn": "কারও ব্যাপারে আপনার রায় ভুল প্রমাণ হলে তা টিকিয়ে রাখার পথ না খুঁজে সোজাসুজি ভুল স্বীকার করুন, আর যাদের ওপর দিয়ে চোখ চলে যাওয়ার অভ্যাস হয়ে গেছে, তাদের দিকে ভালো করে তাকান।"
+  },
+  "38:35": {
+    "reflectionEn": "A king who has just come through a trial on his throne prays. He calls Allah my Lord, asks to be forgiven, and then asks for something vast: a kingdom that will belong to no one after him. He does not shrink the request to look modest. He gives one reason for it, a name: You are the Bestower. Asking big is not greed when it is addressed to the One whose treasuries never run low and what is given is spent in His service. Asking small can hide a small idea of Allah. Yet a request for power is where the self hides best. So the verse leaves two questions: how large is my idea of the Giver, and what do I want His gifts for?",
+    "reflectionBn": "সিংহাসনের ওপর এক পরীক্ষা সবে পেরিয়ে এসেছেন এক বাদশাহ। তিনি দোয়া করেন। আল্লাহকে ডাকেন 'হে আমার রব' বলে, মাফ চান, তারপর চেয়ে বসেন বিশাল কিছু: এমন রাজত্ব, যা তাঁর পরে আর কারও হবে না। বিনয় দেখাতে গিয়ে চাওয়াটাকে তিনি ছোট করেননি। কারণ দেখিয়েছেন একটিই, আর সেটা একটা নাম: তুমিই তো মহাদাতা। যাঁর ভান্ডার কখনো ফুরায় না, তাঁর কাছে বড় কিছু চাওয়া লোভ নয়, যদি পাওয়া জিনিস তাঁরই কাজে খরচ হয়। ছোট চাওয়ার আড়ালে বরং আল্লাহ সম্পর্কে ছোট ধারণা লুকিয়ে থাকতে পারে। তবু ক্ষমতা চাওয়ার ভেতরেই নফস সবচেয়ে ভালো করে লুকায়। তাই আয়াতটি দুটি প্রশ্ন রেখে যায়: দাতাকে আমি কত বড় মনে করি? আর তাঁর দান আমি আসলে কিসের জন্য চাই?",
+    "pointsEn": [
+      "When I ask Allah for something, does the size of my request show how small my need is, or how great I believe He is?",
+      "If I were given the position, money or influence I keep wishing for, what exactly would I do with it for Allah?",
+      "Where do I already hold some authority, at home, at work or among friends, and whose rights does it serve?",
+      "Which of Allah's names do I call on when I ask, and does it fit what I am asking for?",
+      "When someone else receives what I asked for and was not given, can I still say 'You are the Bestower' and mean it?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছে কিছু চাইলে আমার চাওয়ার মাপে কী ফুটে ওঠে: আমার প্রয়োজন কত ছোট, নাকি তিনি কত বড় বলে আমি বিশ্বাস করি?",
+      "যে পদ, টাকা বা প্রভাব আমি বারবার কামনা করি, তা হাতে পেলে আল্লাহর জন্য ঠিক কী করতাম?",
+      "ঘরে, কর্মক্ষেত্রে বা বন্ধুদের মাঝে কোথায় আমার হাতে এখনই কিছু কর্তৃত্ব আছে? আর সেটা কার হক আদায়ে কাজে লাগছে?",
+      "চাওয়ার সময় আল্লাহকে আমি কোন নামে ডাকি? যা চাইছি, নামটি কি তার সঙ্গে মানায়?",
+      "আমি যা চেয়ে পাইনি, অন্য কেউ তা পেয়ে গেলে তখনও কি মন থেকে বলতে পারি, তুমিই মহাদাতা?"
+    ],
+    "lessonEn": "Ask Allah generously, for He is the Bestower; but when you ask for power or position, ask for what will serve His rights, and search your heart for the hunger for rank.",
+    "lessonBn": "আল্লাহর কাছে বড় করে চান, কারণ তিনিই মহাদাতা। তবে ক্ষমতা বা পদ চাইলে এমন কিছু চান যা তাঁর হক আদায়ে কাজে লাগবে, আর নিজের মনে খুঁজে দেখুন পদের লোভ লুকিয়ে আছে কি না।"
   }
 };
 

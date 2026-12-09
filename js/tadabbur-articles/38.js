@@ -2387,6 +2387,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Call, Two Requests, a Name",
+          "bn": "এক ডাক, দুই চাওয়া, এক নাম"
+        },
+        "p": [
+          {
+            "en": "Qala rabbi-ghfir li wa-hab li mulkan la yanbaghi li-ahadin min ba'di, innaka anta l-Wahhab: he said, My Lord, forgive me and grant me a kingdom that will not belong to anyone after me; You are the Bestower. The Arabic runs to fifteen words, and all but the first are the words of Sulayman (AS) himself. The prayer has a call, two requests and a closing name: rabbi, my Lord; ighfir li, forgive me; hab li, grant me; and innaka anta l-Wahhab, which gives the ground for asking at all.",
+            "bn": "কালা রব্বিগফির লী ওয়া হাব লী মুলকাল লা ইয়ানবাগী লিআহাদিম মিম বা'দী, ইন্নাকা আনতাল ওয়াহহাব: তিনি বললেন, হে আমার রব, আমাকে ক্ষমা করো, আর আমাকে এমন রাজত্ব দাও যা আমার পরে আর কারও হবে না; তুমিই তো মহাদাতা। আরবিতে আয়াতটি পনেরো শব্দের। প্রথম শব্দটি বাদ দিলে বাকি সবই সুলাইমান (আঃ)-এর নিজের মুখের কথা। দোয়াটির গড়নে আছে একটি ডাক, দুটি চাওয়া, আর শেষে একটি নাম। রব্বি, হে আমার রব; ইগফির লী, আমাকে মাফ করো; হাব লী, আমাকে দান করো; আর ইন্নাকা আনতাল ওয়াহহাব, যা বলে দেয় কেন চাওয়া যায়।"
+          },
+          {
+            "en": "The verse before told of a trial on his throne and closed on thumma anab, then he turned back; that trial, and the order of forgiveness before request, are taken up at 38:34. This verse is the turning in his own voice. What follows is the answer: the wind in 38:36, the devils in 38:37 and 38:38, a gift without account in 38:39. This reflection stays with the prayer itself: what its central clause means, why it was asked, and whether asking for power can be right.",
+            "bn": "আগের আয়াতে ছিল তাঁর সিংহাসনে এক পরীক্ষার কথা, আর তা শেষ হয়েছিল সুম্মা আনাব দিয়ে: তারপর তিনি ফিরে এলেন। সেই পরীক্ষা, আর কিছু চাওয়ার আগে মাফ চাওয়ার ক্রম, ৩৮:৩৪ আয়াতের আলোচনায় এসেছে। এ আয়াত সেই ফিরে আসারই কথা, তাঁর নিজের কণ্ঠে। পরের আয়াতগুলো তার জবাব: ৩৮:৩৬ আয়াতে বাতাস, ৩৮:৩৭ ও ৩৮:৩৮ আয়াতে শয়তানরা, ৩৮:৩৯ আয়াতে হিসাবহীন দান। এখানে আলোচনা থাকবে দোয়াটিকে ঘিরেই। এর মূল বাক্যের অর্থ কী, তিনি কেন এটা চাইলেন, আর ক্ষমতা চাওয়া আদৌ ঠিক কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covered Between Me and You",
+          "bn": "গোপনে ঢেকে রাখার মিনতি"
+        },
+        "p": [
+          {
+            "en": "Rabbi ighfir li. At-Tabari introduces the words by saying that Sulayman spoke raghiban ila rabbihi, turning in longing to his Lord, and he renders the plea: my Lord, cover for me the sin I committed, between me and You, and do not punish me for it. Al-Qurtubi and the Muyassar gloss it more briefly, ighfir li dhanbi, forgive me my sin. These are their glosses of his own prayer. The verse itself names no fault, and this reflection adds no verdict to theirs.",
+            "bn": "রব্বিগফির লী। তাবারী কথাটির শুরুতেই বলেন, সুলাইমান (আঃ) এ কথা বলেছিলেন রাগিবান ইলা রব্বিহী, অর্থাৎ গভীর আকুলতা নিয়ে রবের দিকে মুখ ফিরিয়ে। মিনতিটির অর্থ তিনি করেন এভাবে: হে আমার রব, আমার আর তোমার মাঝে আমি যে গুনাহ করেছি তা ঢেকে দাও, এর জন্য আমাকে শাস্তি দিয়ো না। কুরতুবী ও মুয়াসসার আরও ছোট করে বলেন: ইগফির লী যানবী, আমার গুনাহ মাফ করো। এগুলো তাঁর নিজের দোয়ার ব্যাখ্যা, তাঁদের ভাষায়। আয়াত নিজে কোনো ত্রুটির নাম নেয় না, আর এ আলোচনাও তাঁদের কথার ওপর নিজের কোনো রায় জুড়ে দেয় না।"
+          },
+          {
+            "en": "At-Tabari's word for forgiving here is satr, covering, and his phrase between me and You keeps the matter where the prayer puts it, between a servant and his Lord. He then glosses the request that follows in the same breath: a kingdom that nobody will strip from me, as the devil stripped it from me before this. That gloss carries his view of the trial in 38:34, which is weighed there and not reopened here. It describes a figure in a story and licenses nothing against any living person or community.",
+            "bn": "মাফ চাওয়ার অর্থ করতে গিয়ে তাবারী এখানে যে শব্দ বেছে নেন, তা সাতর, মানে ঢেকে দেওয়া। আর 'আমার আর তোমার মাঝে' কথাটি ব্যাপারটাকে সেখানেই রাখে, দোয়া যেখানে রেখেছে: বান্দা আর তার রবের মাঝখানে। এরপর একই নিঃশ্বাসে আসা চাওয়াটিরও ব্যাখ্যা দেন তিনি: এমন রাজত্ব, যা কেউ আমার কাছ থেকে কেড়ে নেবে না, যেমন এর আগে শয়তান তা কেড়ে নিয়েছিল। এ ব্যাখ্যার পেছনে আছে ৩৮:৩৪ আয়াতের পরীক্ষা নিয়ে তাঁর মত। সেটি সেখানেই যাচাই হয়েছে, এখানে আবার খোলা হচ্ছে না। কথাটি এক কাহিনির এক চরিত্রের বর্ণনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Poet's Line on Yanbaghi",
+          "bn": "ইয়ানবাগী নিয়ে কবির পঙক্তি"
+        },
+        "p": [
+          {
+            "en": "Everything turns on la yanbaghi li-ahadin min ba'di. In ordinary use yanbaghi says that something is fitting or proper; read that way, the clause asks for a kingdom that would not befit anyone after him. At-Tabari reports that some of the scholars of Arabic took the verb otherwise here, as an la yakuna li-ahadin min ba'di, that it should not be anyone's after me. As a witness they cited a verse by the poet Ibn Ahmar, which ends: la yanbaghi duna-ha sahlun wa-la jabal.",
+            "bn": "সব কিছু ঘুরছে লা ইয়ানবাগী লিআহাদিম মিম বা'দী বাক্যটিকে ঘিরে। সাধারণ ব্যবহারে ইয়ানবাগী মানে কোনো কিছু মানানসই বা সংগত হওয়া। সে অর্থে পড়লে চাওয়াটা দাঁড়ায় এমন রাজত্ব, যা তাঁর পরে আর কারও জন্য শোভা পায় না। তাবারী জানান, আরবি ভাষার কিছু পণ্ডিত এখানে ক্রিয়াটিকে অন্যভাবে নিয়েছেন: আল্লা ইয়াকূনা লিআহাদিম মিম বা'দী, অর্থাৎ আমার পরে তা যেন আর কারও না হয়। সাক্ষী হিসেবে তাঁরা কবি ইবন আহমারের একটি পঙক্তি আনেন, যার শেষ অংশ: লা ইয়ানবাগী দূনাহা সাহলুন ওয়া লা জাবাল।"
+          },
+          {
+            "en": "At-Tabari explains the line: there is no plain and no mountain above it more secure than it. In the poem, yanbaghi says that no such thing exists, not that it would be improper. Read the same way, Sulayman asks for a kingdom that will be no one's after him. Al-Baghawi gives the same short gloss from Muqatil and Ibn Kaysan: la yakunu li-ahadin min ba'di, it will not be anyone's after me. This is the first of three readings that the commentators set out.",
+            "bn": "তাবারী পঙক্তিটির ব্যাখ্যা দেন: এর ওপরে এর চেয়ে সুরক্ষিত কোনো সমভূমিও নেই, কোনো পাহাড়ও নেই। কবিতায় ইয়ানবাগী বলছে, তেমন কিছুর অস্তিত্বই নেই; বেমানান হবে, এমন কথা বলছে না। একইভাবে পড়লে সুলাইমান (আঃ) চাইছেন এমন রাজত্ব, যা তাঁর পরে আর কারও হবে না। বাগাভী মুকাতিল ও ইবন কাইসান থেকে ঠিক এই ছোট ব্যাখ্যাটিই আনেন: লা ইয়াকূনু লিআহাদিম মিম বা'দী, আমার পরে তা আর কারও হবে না। তাফসীরকারেরা যে তিনটি পাঠ পাশাপাশি রাখেন, এটি তার প্রথমটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Like for Nobody Again",
+          "bn": "এর জুড়ি আর কারও হবে না"
+        },
+        "p": [
+          {
+            "en": "The Muyassar writes this reading out in full: grant me a great kingdom, special to me, whose like will not be for anyone of humankind after me. Ibn Kathir calls it the sound view. Sulayman, he says, asked Allah for a kingdom whose like no human after him would have; this is the apparent sense of the verse's context; and sound hadiths came with it by several routes from the Messenger of Allah ﷺ. Two of those he quotes are given in these reflections: the 'ifrit report at 34:12 and Abu ad-Darda's report from Sahih Muslim at 38:37.",
+            "bn": "মুয়াসসার এ পাঠটি পুরো খুলে লেখেন: আমাকে এমন বিশাল ও বিশেষ রাজত্ব দাও, যার মতো রাজত্ব আমার পরে মানুষের মধ্যে আর কারও হবে না। ইবন কাসীর একেই সঠিক মত বলেন। তাঁর কথায়, সুলাইমান (আঃ) আল্লাহর কাছে এমন রাজত্ব চেয়েছিলেন, যার জুড়ি তাঁর পরে কোনো মানুষের থাকবে না। আয়াতের প্রসঙ্গের বাহ্যিক অর্থও এটাই, আর রাসূলুল্লাহ ﷺ থেকে একাধিক সূত্রে আসা সহীহ হাদীসও এ অর্থের পক্ষে। তিনি যেসব হাদীস উদ্ধৃত করেন, তার দুটি এ সংকলনেই আছে: ইফরীতের বর্ণনাটি ৩৪:১২ আয়াতের আলোচনায়, আর সহীহ মুসলিম থেকে আবুদ দারদা (রাঃ)-এর বর্ণনাটি ৩৮:৩৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Muqatil ibn Hayyan, in al-Baghawi, adds a point about what was being asked. Sulayman already had kingship, he says; by a kingdom that would be no one's after him he meant the subjection of the winds, the birds and the devils, with what comes after the prayer as the proof. The verses that follow do name the wind, in 38:36, and the builders and divers among the devils, in 38:37.",
+            "bn": "বাগাভীর বর্ণনায় মুকাতিল ইবন হাইয়ান চাওয়ার বিষয়টি নিয়ে আরেকটি কথা যোগ করেন। তাঁর মতে রাজত্ব সুলাইমান (আঃ)-এর হাতে আগে থেকেই ছিল। 'আমার পরে আর কারও হবে না' বলে তিনি বোঝাতে চেয়েছেন বাতাস, পাখি আর শয়তানদের বশ করে দেওয়া। প্রমাণ হিসেবে মুকাতিল দেখান দোয়ার পরে যা এসেছে সেদিকে। পরের আয়াতগুলোতে সত্যিই নাম এসেছে বাতাসের, ৩৮:৩৬ আয়াতে, আর শয়তানদের মধ্যকার নির্মাতা ও ডুবুরিদের, ৩৮:৩৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Stripped From Him Again",
+          "bn": "আর যেন কেড়ে নেওয়া না হয়"
+        },
+        "p": [
+          {
+            "en": "A second reading hears in the clause a plea for security rather than a claim to be unmatched. At-Tabari quotes Qatada: a kingdom of which I will not be stripped as I was stripped of it. This is at-Tabari's own reading too, and he says the people of interpretation said the like. Al-Baghawi gives it from 'Ata' ibn Abi Rabah in fuller form: grant me a kingdom You will not strip from me at the end of my life and give to someone else, as You took it from me in what has passed of my life.",
+            "bn": "দ্বিতীয় পাঠ বাক্যটির মধ্যে অতুলনীয় হওয়ার দাবি নয়, বরং নিরাপত্তার মিনতি শোনে। তাবারী কাতাদার কথা উদ্ধৃত করেন: এমন রাজত্ব, যা আমার কাছ থেকে কেড়ে নেওয়া হবে না, যেমন একবার কেড়ে নেওয়া হয়েছিল। এটি তাবারীর নিজেরও পাঠ, আর তিনি বলেন, তাফসীরের আলেমরাও এমনই বলেছেন। বাগাভী কথাটি আতা ইবন আবী রাবাহ থেকে আরও বিস্তারিত আনেন: আমাকে এমন রাজত্ব দাও, যা জীবনের শেষ ভাগে তুমি আমার কাছ থেকে কেড়ে নিয়ে অন্য কাউকে দেবে না, যেমন জীবনের পেরিয়ে আসা সময়ে তা নিয়ে নিয়েছিলে।"
+          },
+          {
+            "en": "Ibn Kathir records this view under qala ba'duhum, some said: no one is fit to strip it from me, as happened in the matter of the body cast on his throne, and the prayer does not bar the kingdom to people after him. He then calls the first reading the sound view. Here the commentators part ways. At-Tabari, Qatada and 'Ata' hear a prayer against loss; Muqatil, Ibn Kaysan, the Muyassar and Ibn Kathir hear a prayer for a kingdom without equal after him. Both readings stand here as they give them.",
+            "bn": "ইবন কাসীর এ মতটি আনেন কালা বা'দুহুম, অর্থাৎ 'কেউ কেউ বলেছেন' বলে: আমার কাছ থেকে তা কেড়ে নেওয়া কারও জন্য সংগত নয়, যেমনটা ঘটেছিল সিংহাসনে রাখা দেহের ঘটনায়; পরের মানুষদের জন্য রাজত্বটা নিষিদ্ধ করা এ দোয়ার উদ্দেশ্য নয়। এরপর তিনি প্রথম পাঠটিকেই সঠিক বলেন। এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়। তাবারী, কাতাদা ও আতা দোয়াটিতে শোনেন হারানোর ভয় থেকে আশ্রয় চাওয়া। মুকাতিল, ইবন কাইসান, মুয়াসসার ও ইবন কাসীর শোনেন তাঁর পরে তুলনাহীন এক রাজত্বের প্রার্থনা। দুটি পাঠই এখানে থাকছে, তাঁরা যেভাবে বলেছেন সেভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bar on the Asking",
+          "bn": "বাধা চাওয়ায়, দানে নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives a third reading. La yanbaghi li-ahadin min ba'di means, he says, that anyone should ask for it. It is as if Sulayman asked that the asking be barred after him, so that nobody's hope would fasten on such a kingdom; he did not ask that the answering be barred. A further reading, that min ba'di means other than me, in his own time, is noted from Ma'arif al-Qur'an at 38:37.",
+            "bn": "কুরতুবী আনেন তৃতীয় পাঠ। তাঁর মতে লা ইয়ানবাগী লিআহাদিম মিম বা'দী মানে, আমার পরে কেউ যেন এটা না চায়। যেন সুলাইমান (আঃ) চেয়েছিলেন, তাঁর পরে এমন রাজত্ব চাওয়ার পথটাই বন্ধ থাকুক, যাতে কারও আশা এর সঙ্গে জড়িয়ে না যায়। তিনি দোয়া কবুল হওয়ার পথ বন্ধ করতে চাননি। আরেকটি পাঠও আছে, মিম বা'দী মানে আমি ছাড়া অন্য কেউ, তাঁর নিজের সময়ে। মাআরিফুল কুরআন থেকে সেটি ৩৮:৩৭ আয়াতের আলোচনায় এসেছে।"
+          },
+          {
+            "en": "Why ask for such a thing at all? Al-Baghawi relays two answers, each as qila, it is said: that it might be a sign of his prophethood, a proof of his message and a miracle; or that it might mark the acceptance of his repentance, since Allah answered his prayer, returned his kingdom to him and added to it. Al-Qurtubi relays another, also as qila: that Sulayman's standing and honour with Allah might be plain throughout the creation of the heavens and the earth.",
+            "bn": "কিন্তু এমন জিনিস চাওয়াই বা কেন? বাগাভী দুটি উত্তর আনেন, দুটিই কীলা, অর্থাৎ 'বলা হয়' বলে। এক, যাতে তা তাঁর নবুওয়াতের নিদর্শন হয়, রিসালাতের প্রমাণ হয়, মুজিযা হয়। দুই, যাতে তা তাঁর তওবা কবুলের আলামত হয়, কারণ আল্লাহ তাঁর দোয়া কবুল করেছেন, রাজত্ব ফিরিয়ে দিয়েছেন, আরও বাড়িয়েও দিয়েছেন। কুরতুবী আরেকটি কারণ আনেন, সেটিও কীলা বলে: যাতে আল্লাহর কাছে সুলাইমান (আঃ)-এর মর্যাদা ও সম্মান আসমান-জমিনের গোটা সৃষ্টির সামনে স্পষ্ট হয়ে ওঠে।"
+          },
+          {
+            "en": "The prophets, al-Qurtubi explains, vie with each other in their place with Him, and each loves to have some distinction that shows it. He reads the Prophet's restraint in the 'ifrit report in that light: having remembered his brother Sulayman's prayer, he let the jinni go, as though unwilling to share a distinction granted to Sulayman alone. He ends the passage with wa-llahu a'lam, and Allah knows best.",
+            "bn": "কুরতুবী ব্যাখ্যা করেন, আল্লাহর কাছে নিজের অবস্থান নিয়ে নবীদের মধ্যে এক ধরনের প্রতিযোগিতা আছে। প্রত্যেকেই চান এমন কোনো বিশেষত্ব, যা দেখে বোঝা যায় তাঁর কাছে তাঁর স্থান কোথায়। ইফরীতের বর্ণনায় নবী ﷺ-এর সংযমকে তিনি এ আলোয় পড়েন: ভাই সুলাইমান (আঃ)-এর দোয়া মনে পড়তেই তিনি জিনটিকে ছেড়ে দেন, যেন যে বিশেষত্ব কেবল সুলাইমান (আঃ)-কে দেওয়া হয়েছে, তাতে ভাগ বসাতে চাননি। অনুচ্ছেদটি তিনি শেষ করেন ওয়াল্লাহু আ'লাম, আল্লাহই ভালো জানেন, বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dominion Sought for Allah",
+          "bn": "আল্লাহর জন্যই রাজত্ব চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises the obvious objection himself. How could Sulayman bring himself to ask for the world, when Allah dispraises it, dislikes it and holds it of little worth? The scholars, he answers, take the request as being for the discharge of Allah's rights: governing His dominion, ordering the ranks of His creation, upholding His hudud, keeping His ordinances, honouring His rites, making His worship manifest and holding to obedience to Him. Hasha Sulayman, he adds: far be it from Sulayman that his asking was a seeking of the world for itself.",
+            "bn": "আপত্তিটা কুরতুবী নিজেই তোলেন। আল্লাহ দুনিয়ার নিন্দা করেছেন, একে অপছন্দ করেন, তাঁর কাছে এর কোনো মূল্য নেই। তাহলে সুলাইমান (আঃ) দুনিয়া চাইতে গেলেন কীভাবে? তাঁর জবাব, আলেমরা এ চাওয়াকে আল্লাহর হক আদায়ের অর্থে নেন। তাঁর রাজ্য পরিচালনা, তাঁর সৃষ্টির স্তর বিন্যাস, তাঁর হুদূদ কায়েম, তাঁর বিধিবিধান রক্ষা, তাঁর নিদর্শনগুলোর সম্মান, তাঁর ইবাদত প্রকাশ্যে প্রতিষ্ঠা আর তাঁর আনুগত্যে অটল থাকা। তারপর তিনি বলেন, হাশা সুলাইমান: সুলাইমান (আঃ)-এর চাওয়া নিছক দুনিয়ার জন্য দুনিয়া চাওয়া হবে, এমনটা হতেই পারে না।"
+          },
+          {
+            "en": "He and the prophets, al-Qurtubi goes on, are the most abstinent of Allah's creation towards the world. Sulayman asked for its dominion for Allah, as Nuh (AS) asked for its ruin and destruction for Allah; both were praised, and both were answered. Al-Qurtubi then relays, as qila, two further views: that the request came by Allah's command, in a form Allah knew only Sulayman could keep in hand; or that he meant only a great kingdom and said it in these words. He says fihi nazar, it is open to question, and that the first is sounder.",
+            "bn": "কুরতুবী আরও বলেন, তিনি ও অন্য নবীরা দুনিয়ার ব্যাপারে আল্লাহর সৃষ্টির মধ্যে সবচেয়ে নির্লোভ। সুলাইমান (আঃ) দুনিয়ার রাজত্ব চেয়েছিলেন আল্লাহর জন্য, যেমন নূহ (আঃ) দুনিয়ার ধ্বংস চেয়েছিলেন আল্লাহরই জন্য। দুজনেই প্রশংসিত, দুজনের দোয়াই কবুল হয়েছে। এরপর কুরতুবী কীলা বলে আরও দুটি মত আনেন। এক, চাওয়াটা ছিল আল্লাহর আদেশে, এমন রূপে যা আল্লাহ জানতেন কেবল সুলাইমান (আঃ)-ই সামলাতে পারবেন। দুই, তিনি আসলে শুধু একটা বিশাল রাজত্ব বোঝাতে চেয়েছিলেন, বলেছেন এই শব্দে। কুরতুবী বলেন, ফীহি নাযার, এতে আপত্তির জায়গা আছে, আর প্রথমটিই বেশি সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Office May Be Asked",
+          "bn": "পদ চাওয়া কখন জায়েয"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an takes up the same question under its own heading on praying for office and power. No prayer of the prophets, it says, is made without Allah's will and permission, and Sulayman made this one by that permission. His aim was not power as such but the drive to carry out divine law and make the truth prevail, and Allah knew he would use the power for those ends. Common people, Ma'arif adds, are forbidden in hadith from seeking power on their own initiative; it names no collection, and none is quoted here.",
+            "bn": "মাআরিফুল কুরআন একই প্রশ্ন তোলে আলাদা একটি শিরোনামে: পদ ও ক্ষমতার জন্য দোয়া। সেখানে বলা হয়েছে, নবীদের কোনো দোয়াই আল্লাহর ইচ্ছা ও অনুমতি ছাড়া হয় না, আর সুলাইমান (আঃ) এ দোয়াও করেছিলেন সেই অনুমতিতেই। তাঁর লক্ষ্য নিছক ক্ষমতা ছিল না। লক্ষ্য ছিল আল্লাহর বিধান কার্যকর করার তাগিদ আর সত্যকে বিজয়ী দেখার আকাঙ্ক্ষা। আল্লাহ জানতেন, ক্ষমতা পেলে তিনি এসব কাজেই তা লাগাবেন। মাআরিফ আরও বলে, সাধারণ মানুষকে হাদীসে নিজ উদ্যোগে ক্ষমতা চাইতে নিষেধ করা হয়েছে। তবে কোন সংকলনের হাদীস, তা বলা হয়নি, আর এখানেও কোনো হাদীস উদ্ধৃত হচ্ছে না।"
+          },
+          {
+            "en": "The reason Ma'arif gives is that such seeking is usually tainted by the wish for influence, money and property. Where a person is certain of being free of these desires, and wants only to see the truth prevail with no hunger for power hidden in the heart, praying for authority is permissible; Ma'arif cites Ruh al-Ma'ani, among others, for this. The verse and these commentaries speak of a prophet's prayer, made by leave, and are no programme for any present-day party or government. What they hand the reader is a test of motive.",
+            "bn": "মাআরিফের দেওয়া কারণ: এমন চাওয়ায় সাধারণত প্রভাব, টাকা আর সম্পত্তির লোভ মিশে যায়। কেউ যদি নিশ্চিত হন যে এসব কামনা থেকে তিনি মুক্ত, মনের কোনো কোণে ক্ষমতার ক্ষুধা লুকিয়ে নেই, শুধু সত্যকে বিজয়ী দেখতে চান, তাহলে তাঁর জন্য কর্তৃত্ব চেয়ে দোয়া করা জায়েয। এ কথার জন্য মাআরিফ রূহুল মাআনীসহ অন্যান্য গ্রন্থের বরাত দেয়। আয়াত আর এ ব্যাখ্যাগুলো একজন নবীর দোয়ার কথা বলে, যা অনুমতি নিয়ে করা। আজকের কোনো দল বা সরকারের কর্মসূচি এখানে নেই। পাঠকের হাতে এগুলো তুলে দেয় নিয়ত যাচাইয়ের এক কষ্টিপাথর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking the One Who Bestows",
+          "bn": "যিনি দান করেন, তাঁর কাছে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "The commentators also bring a report of what Sulayman asked for. Ibn Majah (1408) records from 'Abdullah ibn 'Amr (RA) that the Prophet ﷺ said: “When Sulaiman bin Dawud finished building Baitil-Maqdis, he asked Allah for three things: judgment that was in harmony with His judgment, a dominion that no one after him would have, and that no one should come to this mosque, intending only to pray there, but he would emerge free of sin as the day his mother bore him.” The Prophet (ﷺ) said: “Two prayers were granted, and I hope that the third was also granted.”",
+            "bn": "সুলাইমান (আঃ) কী কী চেয়েছিলেন, সে বিষয়ে তাফসীরকারেরা একটি বর্ণনাও আনেন। ইবন মাজাহ (১৪০৮) আবদুল্লাহ ইবন আমর (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: “সুলাইমান ইবন দাঊদ বাইতুল মাকদিস নির্মাণ শেষ করে আল্লাহর কাছে তিনটি জিনিস চাইলেন: এমন বিচার, যা তাঁর বিচারের সঙ্গে মিলে যায়; এমন রাজত্ব, যা তাঁর পরে আর কারও হবে না; আর যে কেউ শুধু নামায পড়ার উদ্দেশ্যে এই মসজিদে আসবে, সে যেন গুনাহ থেকে এমনভাবে বেরিয়ে যায়, যেমন ছিল তার মা তাকে জন্ম দেওয়ার দিন।” নবী ﷺ বললেন: “দুটি তো তাঁকে দেওয়া হয়েছে, আর আশা করি তৃতীয়টিও দেওয়া হয়েছে।” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Ibn Majah gives it no grading of his own, and an-Nasa'i (693) has it in close wording, likewise ungraded by him. Ibn Kathir cites it first inside a longer narration from Imam Ahmad and notes that these two carry this part. He also relays a report from Salih ibn Mismar, not traced to the Prophet ﷺ, about what Sulayman asked after Dawud's death, and from Ahmad a report from Salama ibn al-Akwa' on how the Prophet ﷺ opened his supplications. Those are only mentioned here.",
+            "bn": "ইবন মাজাহ নিজে বর্ণনাটির কোনো মান উল্লেখ করেননি। নাসাঈ (৬৯৩)-তেও কাছাকাছি শব্দে এটি আছে, তিনিও কোনো মান বলেননি। ইবন কাসীর প্রথমে এটি আনেন ইমাম আহমাদের একটি দীর্ঘ বর্ণনার ভেতর থেকে, তারপর জানান যে এই অংশটুকু ওই দুজন বর্ণনা করেছেন। তিনি সালিহ ইবন মিসমারের একটি বর্ণনাও আনেন, যা নবী ﷺ পর্যন্ত পৌঁছায় না; বিষয় দাঊদ (আঃ)-এর মৃত্যুর পর সুলাইমান (আঃ) কী চেয়েছিলেন। আর আহমাদ থেকে আনেন সালামা ইবনুল আকওয়া (রাঃ)-এর একটি বর্ণনা, নবী ﷺ কীভাবে দোয়া শুরু করতেন সে বিষয়ে। এগুলোর কেবল উল্লেখই থাকছে এখানে।"
+          },
+          {
+            "en": "The verse itself ends on a name, not a gift. At-Tabari: You bestow what You will on whom You will; in Your hand are the treasuries of all things. The Muyassar: abundant in generosity and giving. Hab li, grant me, and al-Wahhab share the root w-h-b, and so does the passage's opening in 38:30: wa-wahabna li-Dawuda Sulayman, to Dawud We gave Sulayman. The man asking for a gift had himself been given as one. Ask largely, then; and before ending with innaka anta l-Wahhab, put to your own request the question al-Qurtubi put to his, and answer it honestly.",
+            "bn": "আয়াত নিজে শেষ হয় একটি নামে, কোনো দানে নয়। তাবারী: তুমি যা চাও, যাকে চাও, দান করো; সব কিছুর ভান্ডার তোমার হাতে। মুয়াসসার: অফুরন্ত বদান্যতা ও দানের মালিক। হাব লী, আমাকে দাও, আর আল-ওয়াহহাব, দুটিরই মূল ধাতু ও-হ-ব। এ অংশের শুরুতেও ৩৮:৩০ আয়াতে একই ধাতু: ওয়া ওয়াহাবনা লিদাঊদা সুলাইমান, দাঊদকে আমি দান করেছিলাম সুলাইমান। যিনি দান চাইছেন, তিনি নিজেও ছিলেন দাঊদ (আঃ)-এর প্রতি আল্লাহর দান। তাই বড় করে চান। তবে ইন্নাকা আনতাল ওয়াহহাব বলে দোয়া শেষ করার আগে, সুলাইমান (আঃ)-এর চাওয়া নিয়ে কুরতুবী যে প্রশ্ন তুলেছিলেন, সেটি নিজের চাওয়ার সামনে রাখুন, আর সৎভাবে তার উত্তর দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "38:37": {
     "sections": [
       {
