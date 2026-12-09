@@ -487,6 +487,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Sky to the Self",
+          "bn": "আকাশ ছেড়ে নিজের কাছে"
+        },
+        "p": [
+          {
+            "en": "Khalaqakum min nafsin wahidatin: He created you from one soul. The verse before, 39:5, set out the heavens and the earth, night wound over day, and the sun and moon running to a named term. Now the same Creator is seen at closer range. As-Sa'di begins his comment with the words and of His might is that He created you, tying this verse to al-'Aziz, the Mighty, the name on which 39:5 closed. The argument has come down from the sky to the one who hears it.",
+            "bn": "খালাকাকুম মিন নাফসিন ওয়াহিদাহ: তিনি তোমাদের সৃষ্টি করেছেন একটিমাত্র প্রাণ থেকে। আগের আয়াত ৩৯:৫ সামনে এনেছিল আকাশ আর পৃথিবী, দিনের উপর পেঁচিয়ে দেওয়া রাত, আর নির্ধারিত মেয়াদের দিকে ছুটে চলা সূর্য ও চাঁদ। এবার সেই একই স্রষ্টাকে দেখা যায় আরও কাছ থেকে। সা'দী তাঁর ব্যাখ্যা শুরু করেন এ কথায়: তাঁর পরাক্রমেরই অংশ যে তিনি তোমাদের সৃষ্টি করেছেন। এভাবে তিনি আয়াতটিকে জুড়ে দেন আল-আযীয নামের সঙ্গে, যে নামে ৩৯:৫ শেষ হয়েছিল। যুক্তি এবার আকাশ থেকে নেমে এসেছে শ্রোতার নিজের কাছে।"
+          },
+          {
+            "en": "The verse moves in five steps: one soul; its mate made from it; eight mates of livestock sent down for you; your own making in your mothers' wombs, creation after creation, in three darknesses; and the conclusion, that is Allah, your Lord, His is the kingdom, there is no god but He. Then comes a question, fa-anna tusrafun, so how are you turned away? The Muyassar keeps that order and ends on the same question: how do you swerve from His worship to the worship of others from among His creation?",
+            "bn": "আয়াতটি এগোয় পাঁচটি ধাপে। প্রথমে একটিমাত্র প্রাণ। তারপর তার থেকে বানানো তার জোড়া। তারপর তোমাদের জন্য নাযিল করা আটটি গবাদিপশু, জোড়ায় জোড়ায়। তারপর মায়ের পেটে তোমাদের নিজেদের গড়ে ওঠা, সৃষ্টির পর সৃষ্টি, তিনটি অন্ধকারের ভেতরে। শেষে সিদ্ধান্ত: তিনিই আল্লাহ, তোমাদের রব, রাজত্ব তাঁরই, তিনি ছাড়া কোনো ইলাহ নেই। এরপর আসে একটি প্রশ্ন, ফাআন্না তুসরাফূন: তাহলে কোথায় তোমাদের ফিরিয়ে নেওয়া হচ্ছে? মুয়াসসার এই ক্রমই ধরে রাখে, আর শেষ করে সেই প্রশ্নেই: তাঁর ইবাদত ছেড়ে তাঁরই সৃষ্টির অন্য কারও ইবাদতের দিকে তোমরা কীভাবে সরে যাও?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Soul, Every Colour",
+          "bn": "এক প্রাণ, সব রঙের মানুষ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, al-Qurtubi, al-Baghawi, Ibn Kathir and the Muyassar all take the one soul to be Adam (AS); at-Tabari, al-Baghawi and Ibn Kathir name the mate as Hawwa. Ibn Kathir spells out what the phrase gathers in: He created you, with all your different races, kinds, tongues and colours, from one soul. As-Sa'di puts it as number and spread: for all your multitude and your scattering across the earth. Ibn Kathir sets 4:1 beside it, where the same pair is the root of many men and women.",
+            "bn": "তাবারী, কুরতুবী, বাগাভী, ইবন কাসীর ও মুয়াসসার সবাই একটিমাত্র প্রাণ বলতে বোঝেন আদম (আঃ)-কে। তাবারী, বাগাভী ও ইবন কাসীর জোড়াটির নাম বলেন হাওয়া। কথাটা নিজের ভেতরে কত কিছু ধরে রেখেছে, ইবন কাসীর তা খুলে বলেন: জাতি, ধরন, ভাষা আর গায়ের রঙের এত ভিন্নতা সত্ত্বেও তিনি তোমাদের সবাইকে সৃষ্টি করেছেন একটিমাত্র প্রাণ থেকে। সা'দী দেখান সংখ্যা আর বিস্তারের দিকটা: তোমরা এত অসংখ্য, পৃথিবীর নানা প্রান্তে ছড়িয়ে আছ, তবু তোমাদের শুরু এক জায়গা থেকে। ইবন কাসীর পাশে রাখেন ৪:১, যেখানে এই জোড়া থেকেই ছড়িয়ে পড়ে বহু পুরুষ ও নারী।"
+          },
+          {
+            "en": "At-Tabari, citing Qatada, says Hawwa was made from one of Adam's ribs. The notes on 4:1, 7:189 and 30:21 already discuss that report, and this article draws from it no ranking of men and women. On this verse the commentators stress purpose. Al-Qurtubi gives it in a phrase: so that procreation might come about. As-Sa'di gives another: so that he might find rest in her and she in him, and the favour be made complete. One reason looks to the generations to come, the other to the two themselves.",
+            "bn": "কাতাদার বর্ণনা এনে তাবারী বলেন, হাওয়াকে বানানো হয়েছিল আদমের পাঁজরের একটি হাড় থেকে। ৪:১, ৭:১৮৯ ও ৩০:২১-এর আলোচনায় এ বর্ণনার কথা আগেই এসেছে। নারী-পুরুষের মধ্যে কোনো উঁচু-নিচু এ প্রবন্ধ এ থেকে টানে না। এ আয়াতে তাফসীরকারেরা জোর দেন উদ্দেশ্যের উপর। কুরতুবী এক কথায় বলেন: যাতে বংশধারা চলে। সা'দী বলেন আরেক কারণ: যাতে সে তার কাছে প্রশান্তি পায় আর সেও তার কাছে, আর এভাবে নিয়ামত পূর্ণ হয়। প্রথম কারণটির চোখ আগামী প্রজন্মের দিকে, দ্বিতীয়টির চোখ সেই দুজনের দিকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Then That Runs Backward",
+          "bn": "উল্টো দিকে চলা এক 'তারপর'"
+        },
+        "p": [
+          {
+            "en": "At-Tabari raises the obvious objection himself. How can it be said, He created you from one soul, then made from it its mate, when Adam's children were born of Adam and his wife, and parents without doubt come before the child? The word thumma, then, usually marks what comes later, yet here the making of the mate is placed after the making of you. He sets out three answers and says which he holds nearer to the truth.",
+            "bn": "আপত্তিটা তাবারী নিজেই তোলেন। আয়াত বলছে, তিনি তোমাদের সৃষ্টি করেছেন একটিমাত্র প্রাণ থেকে, তারপর তা থেকে বানিয়েছেন তার জোড়া। অথচ আদমের সন্তানেরা জন্মেছে আদম ও তাঁর স্ত্রী থেকে, আর বাবা-মা যে সন্তানের আগে, তাতে কোনো সন্দেহ নেই। তাহলে কথাটা খাটে কীভাবে? সুম্মা, অর্থাৎ তারপর, সাধারণত পরে ঘটা জিনিস বোঝায়। অথচ এখানে জোড়া বানানোর কথা এসেছে তোমাদের সৃষ্টির পরে। তাবারী তিনটি উত্তর সাজান, আর জানিয়ে দেন কোনটিকে তিনি সঠিকের বেশি কাছাকাছি মনে করেন।"
+          },
+          {
+            "en": "The first rests on the drawing-out of Adam's offspring. At-Tabari opens it with a report he relays from the Prophet ﷺ with no chain, collection or grading, so this article names its subject and does not quote it. In his own words, the view of the people of knowledge is that Allah brought Adam's descendants out of his loins before He created Hawwa, a view he says was reported from a group of the Companions. You were brought out first; the mate was made after. The drawing-out itself belongs to 7:172.",
+            "bn": "প্রথম উত্তরের ভিত্তি আদমের বংশধরদের বের করে আনার ঘটনা। তাবারী উত্তরটি শুরু করেন নবী ﷺ থেকে বর্ণিত বলে একটি রিওয়ায়াত দিয়ে, কিন্তু তার সনদ, সংকলন বা মান কিছুই উল্লেখ করেন না। তাই এ প্রবন্ধ শুধু তার বিষয়টুকু জানাচ্ছে, উদ্ধৃতি দিচ্ছে না। তাবারীর নিজের ভাষায়, আহলে ইলমের মত হলো, হাওয়াকে সৃষ্টির আগেই আল্লাহ আদমের বংশধরদের তাঁর পিঠ থেকে বের করে এনেছিলেন। তিনি বলেন, সাহাবিদের একটি দল থেকে এ মর্মে বর্ণনা এসেছে। তাহলে তোমাদের বের করা হয়েছে আগে, জোড়া বানানো হয়েছে পরে। বের করে আনার ঘটনাটির আলোচনা ৭:১৭২-এ।"
+          },
+          {
+            "en": "The other two answers, at-Tabari says, follow the grammarians. In one, thumma orders the speaker's telling, not the events, as one might say: what you did today has reached me, then what you did yesterday is more remarkable. In the other, wahida carries the sense of alone: He created you from a soul on its own, then made from it its mate; a rajaz couplet is his witness. A note in the printed edition finds both in al-Farra's Ma'ani al-Qur'an. At-Tabari prefers the first; this article leaves all three standing.",
+            "bn": "বাকি দুটি উত্তর, তাবারীর ভাষায়, আরবি ব্যাকরণবিদদের পথ ধরে। একটিতে সুম্মা ঘটনার ক্রম বোঝায় না, বোঝায় বক্তার বলার ক্রম। যেমন কেউ বলতে পারে: আজ তুমি যা করেছ তার খবর আমি পেয়েছি, তারপর গতকাল যা করেছ তা আরও আশ্চর্যের। অন্যটিতে ওয়াহিদাহ শব্দে আছে 'একা' অর্থ: তিনি তোমাদের সৃষ্টি করেছেন এমন এক প্রাণ থেকে, যাকে তিনি একা বানিয়েছিলেন, তারপর তা থেকে বানালেন তার জোড়া। এর সাক্ষী হিসেবে তিনি আনেন রাজায ছন্দের দুটি চরণ। ছাপা সংস্করণের একটি টীকা দুটি উত্তরই খুঁজে পায় ফাররার মাআনিল কুরআনে। তাবারী প্রথমটিকেই অগ্রাধিকার দেন। এ প্রবন্ধ তিনটিকেই যার যার জায়গায় রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Herds Sent Down as Provision",
+          "bn": "রিযিক হয়ে নেমে আসা পশুর পাল"
+        },
+        "p": [
+          {
+            "en": "Wa-anzala lakum mina l-an'ami thamaniyata azwaj: and He sent down for you eight mates of the livestock. How sent down is read of clothing and iron is set out at 7:26 and 57:25, both of which cite this verse, and is not repeated here. At-Tabari glosses anzala as ja'ala, He made for you. Al-Baghawi takes it as bringing into being, as in 7:26, and also reports that He made them for you a nuzul and provision, the fare set out for a guest.",
+            "bn": "ওয়া আনযালা লাকুম মিনাল আনআমি সামানিয়াতা আযওয়াজ: আর তিনি তোমাদের জন্য গবাদিপশু থেকে নাযিল করেছেন আটটি, জোড়ায় জোড়ায়। পোশাক আর লোহার বেলায় নাযিল শব্দ কীভাবে পড়া হয়, তা ৭:২৬ ও ৫৭:২৫-এর আলোচনায় এসেছে, আর সেখানে এ আয়াতেরও উল্লেখ আছে। তাই এখানে তার পুনরাবৃত্তি নয়। তাবারী আনযালার অর্থ করেন জাআলা: তিনি তোমাদের জন্য বানিয়েছেন। বাগাভী একে বোঝেন অস্তিত্বে আনা অর্থে, যেমন ৭:২৬-এ। তিনি আরেকটি মতও জানান: তিনি এগুলোকে তোমাদের জন্য করেছেন নুযুল ও রিযিক, অর্থাৎ মেহমানের সামনে সাজিয়ে দেওয়া আপ্যায়ন।"
+          },
+          {
+            "en": "Al-Qurtubi also reports, without names, two readings worth adding. One takes anzala as a'takum, He gave you. The other explains why creating is called sending down at all: creation comes about by a command that descends from the sky. As-Sa'di reads in a similar direction: He created them by a measure sent down from Him, out of mercy to you. Ma'arif al-Qur'an says the wording stresses that these were made by Allah's power and given to people as His blessings.",
+            "bn": "কুরতুবী নাম ছাড়া আরও দুটি মত জানান, যা এখানে যোগ করার মতো। একটি মতে আনযালা মানে আ'তাকুম: তিনি তোমাদের দিয়েছেন। অন্যটি ব্যাখ্যা করে, সৃষ্টি করাকে নাযিল করা বলা হলো কেন। সৃষ্টি তো ঘটে আকাশ থেকে নেমে আসা হুকুমে। সা'দীর পাঠও কাছাকাছি: তিনি এগুলো সৃষ্টি করেছেন তাঁর কাছ থেকে নেমে আসা এক পরিমাপ অনুযায়ী, তোমাদের প্রতি রহমত হিসেবে। মাআরিফুল কুরআন বলে, শব্দটি জোর দিয়ে জানায় যে এগুলো আল্লাহর কুদরতে সৃষ্টি, আর মানুষকে দেওয়া হয়েছে তাঁর নিয়ামত হিসেবে।"
+          },
+          {
+            "en": "The eight are named in 6:143 and 6:144: a male and a female each of sheep, goats, camels and cattle. Mujahid, Qatada and ad-Dahhak give that list in at-Tabari. As-Sa'di asks why these four are named when Allah sent down other beasts for His servants' good. He answers: their great benefit, the breadth of their use, their nobility, and duties no other animal can fill: the udhiya sacrifice, the offering sent to the Sanctuary, the 'aqiqa for a newborn, the zakat due on them, and blood money paid in them.",
+            "bn": "আটটির নাম এসেছে ৬:১৪৩ ও ৬:১৪৪-এ: ভেড়া, ছাগল, উট আর গরু, প্রত্যেকটির একটি নর ও একটি মাদি। তাবারীর বর্ণনায় মুজাহিদ, কাতাদা ও দাহহাক এই তালিকাই দেন। সা'দী প্রশ্ন তোলেন, বান্দাদের কল্যাণে আল্লাহ তো আরও অনেক পশু নাযিল করেছেন, তবু এই চারটির নাম আলাদা করে এল কেন? তাঁর উত্তর: এদের উপকার অনেক, এদের কাজে লাগে সবাই, এদের মর্যাদা আছে, আর কিছু দায়িত্ব আছে যা অন্য কোনো পশু দিয়ে পালন হয় না। যেমন কুরবানি, হারামে পাঠানো হাদী, নবজাতকের আকীকা, এদের উপর যাকাত ফরয হওয়া, আর এদের দিয়ে দিয়াত বা রক্তপণ আদায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Phase After Phase Inside",
+          "bn": "ভেতরে পর্বের পর পর্ব"
+        },
+        "p": [
+          {
+            "en": "Yakhluqukum fi butuni ummahatikum khalqan min ba'di khalq: He creates you in your mothers' wombs, creation after creation. As-Sa'di marks the turn: having mentioned the creation of our father and mother, He mentions the beginning of our own. Most of those at-Tabari cites read stages in the womb. 'Ikrima lists nutfa, 'alaqa and mudgha; Mujahid, a nutfa and what follows until the creation is complete; Qatada adds bones, flesh and the growing of hair, the phases of creation; as-Suddi ends with the breathing in of the spirit.",
+            "bn": "ইয়াখলুকুকুম ফী বুতূনি উম্মাহাতিকুম খালকাম মিম বা'দি খালক: তিনি তোমাদের সৃষ্টি করেন তোমাদের মায়েদের পেটে, সৃষ্টির পর সৃষ্টি। সা'দী মোড়টা চিনিয়ে দেন: আমাদের বাবা-মায়ের সৃষ্টির কথা বলার পর আল্লাহ বলছেন আমাদের নিজেদের সৃষ্টির শুরুর কথা। তাবারী যাঁদের উদ্ধৃত করেন, তাঁদের বেশির ভাগ এখানে গর্ভের ভেতরের ধাপ দেখেন। ইকরিমা বলেন নুতফা, আলাকা, মুদগা। মুজাহিদ বলেন, নুতফা আর তার পরে যা আসে, সৃষ্টি পূর্ণ হওয়া পর্যন্ত। কাতাদা যোগ করেন হাড়, মাংস আর চুল গজানো, এগুলোই সৃষ্টির পর্ব। সুদ্দী শেষ করেন রূহ ফুঁকে দেওয়ায়।"
+          },
+          {
+            "en": "Ibn Zayd read it otherwise: a creation in the wombs after the first creation in Adam's back. Al-Qurtubi reports him, and a view al-Mawardi records: a creation in the father's loins, then in the mother's womb, then after birth. At-Tabari prefers 'Ikrima and Mujahid, because Allah said He creates us creation after creation in our mothers' wombs, in three darknesses, and did not say after creating us in Adam's back. He cites 23:12 to 23:14 as its like; al-Baghawi cites 71:14, while He created you in stages.",
+            "bn": "ইবন যায়দ পড়েছেন অন্যভাবে: আদমের পিঠে প্রথম সৃষ্টির পর গর্ভে আরেক সৃষ্টি। কুরতুবী তাঁর মত আনেন, সঙ্গে আনেন মাওয়ার্দীর উল্লেখ করা আরেকটি মত: প্রথমে বাবার পিঠে এক সৃষ্টি, তারপর মায়ের পেটে, তারপর জন্মের পরে। তাবারী ইকরিমা ও মুজাহিদের মতকেই অগ্রাধিকার দেন। কারণ আল্লাহ বলেছেন, তিনি মায়েদের পেটে তিনটি অন্ধকারে আমাদের সৃষ্টি করেন সৃষ্টির পর সৃষ্টি। আদমের পিঠে সৃষ্টির পরে মায়ের পেটে সৃষ্টির কথা তিনি বলেননি। তাবারী এর সমতুল্য হিসেবে ২৩:১২ থেকে ২৩:১৪ উদ্ধৃত করেন। বাগাভী আনেন ৭১:১৪: অথচ তিনি তোমাদের সৃষ্টি করেছেন স্তরে স্তরে।"
+          },
+          {
+            "en": "The stages themselves are discussed at 23:14, 22:5 and 40:67 and are not retold here. Al-Qurtubi records how the word for mothers is read: Hamza reads immihatikum, with kasra on both the hamza and the mim; al-Kisa'i reads immahatikum, with kasra on the hamza alone; the rest read ummahatikum. Ma'arif al-Qur'an finds two wisdoms in the phrase. Allah could have formed the child whole in a single instant, it says, but chose a gradual course so that the mother would grow used to the burden.",
+            "bn": "ধাপগুলোর বিস্তারিত আলোচনা আছে ২৩:১৪, ২২:৫ ও ৪০:৬৭-এ, তাই এখানে আবার বলা হলো না। মা অর্থের শব্দটি কীভাবে পড়া হয়, কুরতুবী তা জানান। কারী হামযা পড়েন ইম্মিহাতিকুম, শুরুর হামযা আর মীম দুটিতেই যের দিয়ে। কিসাঈ পড়েন ইম্মাহাতিকুম, শুধু হামযায় যের দিয়ে। বাকিরা পড়েন উম্মাহাতিকুম। মাআরিফুল কুরআন এ কথার মধ্যে দুটি হিকমত দেখে। সেখানে বলা হয়েছে, আল্লাহ চাইলে এক নিমেষে শিশুকে পূর্ণাঙ্গ গড়ে দিতে পারতেন। কিন্তু তিনি বেছে নিয়েছেন ধীরে ধীরে গড়ার পথ, যাতে মা অল্প অল্প করে সেই বোঝা বইতে অভ্যস্ত হয়ে ওঠেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belly, Womb and Afterbirth",
+          "bn": "পেট, জরায়ু আর গর্ভফুল"
+        },
+        "p": [
+          {
+            "en": "Fi zulumatin thalath: in three darknesses. The reading most commentators give is the belly, the womb and the placenta. At-Tabari gives it with chains from Ibn 'Abbas, 'Ikrima, Mujahid, Qatada, as-Suddi, Ibn Zayd and ad-Dahhak; Ibn Kathir names the same authorities and adds Abu Malik. Ibn Zayd describes the three as nested: the placenta in the womb, the womb in the belly. Ad-Dahhak explains the placenta as what is on the child when it comes out, called sala in animals, and Ibn Kathir calls it a covering and a guard over the child.",
+            "bn": "ফী যুলুমাতিন সালাস: তিনটি অন্ধকারের ভেতরে। বেশির ভাগ তাফসীরকারের ব্যাখ্যায় এ তিনটি হলো পেট, জরায়ু আর গর্ভফুল। তাবারী এ মত সনদসহ আনেন ইবন আব্বাস, ইকরিমা, মুজাহিদ, কাতাদা, সুদ্দী, ইবন যায়দ ও দাহহাক থেকে। ইবন কাসীর একই নামগুলো বলেন, আর যোগ করেন আবু মালিককে। ইবন যায়দ তিনটিকে দেখান একটির ভেতরে আরেকটি হিসেবে: গর্ভফুল জরায়ুর ভেতরে, জরায়ু পেটের ভেতরে। দাহহাক বলেন, গর্ভফুল হলো জন্মের সময় শিশুর গায়ে যা জড়িয়ে থাকে, পশুর বেলায় যার নাম সালা। ইবন কাসীর একে বলেন শিশুর উপর এক আবরণ ও রক্ষাকবচ।"
+          },
+          {
+            "en": "Two other readings are reported in al-Qurtubi. Sa'id ibn Jubayr counts the placenta, the womb and the night, and al-Qurtubi calls the first view sounder. Abu 'Ubayda counts the man's loins, the woman's belly and the womb. Al-Qurtubi then gives the point in a clause: darkness does not bar Him as it bars His creatures. As-Sa'di gives it from the child's side: you were where no created hand touched you and no eye looked at you, and He nurtured you in that narrow place.",
+            "bn": "কুরতুবীতে আরও দুটি মত বর্ণিত আছে। সাঈদ ইবন জুবাইর গোনেন গর্ভফুল, জরায়ু আর রাত। কুরতুবী বলেন, প্রথম মতটিই বেশি সঠিক। আবু উবাইদা গোনেন পুরুষের পিঠ, নারীর পেট আর জরায়ু। এরপর কুরতুবী এক বাক্যে মর্মটা বলে দেন: অন্ধকার সৃষ্টিকে যেভাবে আটকায়, তাঁকে সেভাবে আটকায় না। সা'দী একই কথা বলেন শিশুর দিক থেকে: তোমরা ছিলে এমন জায়গায়, যেখানে কোনো সৃষ্টির হাত তোমাদের ছোঁয়নি, কোনো চোখ তোমাদের দিকে তাকায়নি। আর সেই সংকীর্ণ জায়গায় তিনিই তোমাদের লালন করেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an's second wisdom concerns the place. This marvel of creation, it says, was not made the way common manufacturers make things, in spacious factories under glowing lights; it reached completion in a place shielded by three layers of darkness. It closes with 23:14: so blessed is Allah, the best of creators. The commentaries consulted describe the darknesses in the terms set out above, and this article adds no claims of its own about the body or its development.",
+            "bn": "মাআরিফুল কুরআনের দ্বিতীয় হিকমতটি জায়গা নিয়ে। সেখানে বলা হয়েছে, এই বিস্ময়কর সৃষ্টি সাধারণ কারখানাদারের পণ্যের মতো আলো-ঝলমলে বিশাল কারখানায় তৈরি হয়নি। এর গড়ন পূর্ণ হয়েছে তিনটি অন্ধকার স্তরে ঘেরা এক জায়গায়। শেষে মাআরিফুল কুরআন আনে ২৩:১৪: অতএব মহিমাময় আল্লাহ, সর্বোত্তম স্রষ্টা। এখানে দেখা তাফসীরগুলো অন্ধকারগুলোর বর্ণনা দেয় উপরের ভাষাতেই। শরীর বা তার বেড়ে ওঠা নিয়ে এ প্রবন্ধ নিজের পক্ষ থেকে কোনো দাবি যোগ করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kings Who Own a Share",
+          "bn": "আংশিক মালিকানার রাজারা"
+        },
+        "p": [
+          {
+            "en": "Dhalikumu llahu rabbukum: that is Allah, your Lord. At-Tabari explains: the one who did these things, O people, is your Lord, not those of your idols and gods who cannot bring themselves benefit or ward off harm, and cannot bring you good or keep evil from you. Ibn Kathir widens the reference to the One who created the heavens, the earth and what lies between, and created you and your forefathers. As-Sa'di glosses Allah here as the One who is worshipped, who nurtured you and ordered your affairs.",
+            "bn": "যালিকুমুল্লাহু রাব্বুকুম: তিনিই আল্লাহ, তোমাদের রব। তাবারী ব্যাখ্যা করেন: হে লোকেরা, যিনি এসব কাজ করেছেন তিনিই তোমাদের রব। তোমাদের সেই মূর্তি আর উপাস্যরা নয়, যারা নিজেদের কোনো উপকার করতে পারে না, নিজেদের থেকে ক্ষতি ঠেকাতে পারে না, তোমাদের কাছে কল্যাণ এনে দিতে পারে না, তোমাদের থেকে অনিষ্টও সরাতে পারে না। ইবন কাসীর ইশারাটিকে আরও বড় করেন: রব তিনিই, সেই একজন, যিনি আকাশ, পৃথিবী আর এ দুয়ের মাঝের সবকিছু সৃষ্টি করেছেন, আর সৃষ্টি করেছেন তোমাদের ও তোমাদের পূর্বপুরুষদের। সা'দী এখানে আল্লাহ নামের ব্যাখ্যা করেন: যাঁর ইবাদত করা হয়, যিনি তোমাদের লালন করেছেন আর তোমাদের সব বিষয় পরিচালনা করেছেন।"
+          },
+          {
+            "en": "Lahu l-mulk: His is the kingdom. At-Tabari draws the contrast. The kingdom meant is that of this world and the next, belonging to no one else. Each king of this world owns one thing and not another, and holds only a particular share; the complete kingship, kingship without qualification, belongs to Allah, the One, the Overpowering. Then la ilaha illa huwa: there is no god but He. As-Sa'di gives the logic: just as He is alone in creating and nurturing, with no partner, He is alone in being worshipped.",
+            "bn": "লাহুল মুলক: রাজত্ব তাঁরই। তাবারী পার্থক্যটা স্পষ্ট করে দেন। এখানে রাজত্ব মানে দুনিয়া ও আখিরাত দুয়েরই রাজত্ব, যা আর কারও নয়। দুনিয়ার প্রত্যেক রাজা একটি জিনিসের মালিক হলে আরেকটির মালিক নয়, রাজত্বের একটা নির্দিষ্ট অংশই কেবল তার হাতে। পূর্ণ রাজত্ব, কোনো শর্ত ছাড়া রাজত্ব, একমাত্র আল্লাহর, যিনি এক, মহাপরাক্রান্ত। তারপর লা ইলাহা ইল্লা হু: তিনি ছাড়া কোনো ইলাহ নেই। সা'দী যুক্তিটা সাজিয়ে দেন: সৃষ্টি আর লালনে তিনি যেমন একা, তাঁর কোনো শরিক নেই, তেমনি ইবাদত পাওয়ার অধিকারেও তিনি একা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Away by What?",
+          "bn": "মুখ ফেরায় কোন জিনিস?"
+        },
+        "p": [
+          {
+            "en": "Fa-anna tusrafun: so how are you turned away? Qatada, in at-Tabari, likens it to tu'fakun, how are you deluded. As-Suddi says it was said to the idolaters: how are your minds turned from this? Ibn Kathir asks how they can worship others with Him, and where their minds are being taken. Al-Baghawi reads it as turning from the path of truth after this clear exposition. As-Sa'di names what they turned to: idols that manage nothing and have no share in the matter.",
+            "bn": "ফাআন্না তুসরাফূন: তাহলে কোথায় তোমাদের ফিরিয়ে নেওয়া হচ্ছে? তাবারীর বর্ণনায় কাতাদা একে তুলনা করেন তু'ফাকূন শব্দের সঙ্গে: কীভাবে তোমাদের বিভ্রান্ত করা হচ্ছে। সুদ্দী বলেন, কথাটা বলা হয়েছে মুশরিকদের: তোমাদের বুদ্ধি এ থেকে কোথায় ফিরিয়ে নেওয়া হচ্ছে? ইবন কাসীরের প্রশ্ন: তাঁর সঙ্গে অন্যের ইবাদত তোমরা কীভাবে করো, তোমাদের বুদ্ধি কোথায় নিয়ে যাওয়া হচ্ছে? বাগাভীর ব্যাখ্যায় এর মানে এত স্পষ্ট বর্ণনার পরও সত্যের পথ থেকে ফিরে যাওয়া। তারা কিসের দিকে ফিরেছিল, সা'দী তা বলে দেন: এমন মূর্তি, যারা কিছুই পরিচালনা করে না, কোনো বিষয়ে যাদের কোনো হাত নেই।"
+          },
+          {
+            "en": "As-Suddi names the audience as the idolaters, and the verse describes them as the text describes them. It licenses nothing against any person or community living now; it hands the question to each reader to ask of himself. None of the commentaries consulted attaches a hadith from a named collection to this verse; the only narration is the report at-Tabari relays in his first answer, mentioned above without quotation. 39:7 follows with what comes if they disbelieve. Made unseen by Him, the reader is left to ask what turns him from Him.",
+            "bn": "সুদ্দী প্রশ্নটির শ্রোতা হিসেবে মুশরিকদের কথা বলেন, আর আয়াত তাদের বর্ণনা দেয় ঠিক ততটুকুই, যতটুকু পাঠে আছে। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রশ্নটা বরং প্রত্যেক পাঠকের হাতে তুলে দেয়, নিজেকে জিজ্ঞেস করার জন্য। এখানে দেখা কোনো তাফসীর কোনো নির্দিষ্ট সংকলনের হাদীস এ আয়াতের সঙ্গে জোড়েনি। একমাত্র বর্ণনা তাবারীর প্রথম উত্তরের সেই রিওয়ায়াত, যার কথা উপরে এসেছে উদ্ধৃতি ছাড়াই। পরের আয়াত ৩৯:৭ বলে, তারা কুফরি করলে কী হয়। যিনি লোকচক্ষুর আড়ালে তাকে গড়েছেন, তাঁর দিক থেকে কোন জিনিস তাকে ফিরিয়ে নেয়, সে প্রশ্ন পাঠকের কাছেই থেকে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "39:9": {
     "sections": [
       {

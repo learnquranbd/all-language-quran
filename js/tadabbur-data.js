@@ -52889,6 +52889,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you truly think of Allah shows in how you live; a hope in His mercy that never turns into repentance and good deeds is a wish, not a good opinion of Him.",
     "lessonBn": "আল্লাহ সম্পর্কে আপনার আসল ধারণা ধরা পড়ে আপনার জীবনযাপনে। তাঁর রহমতের যে আশা কখনো তওবা আর নেক আমলে রূপ নেয় না, তা নিছক কামনা, তাঁর প্রতি ভালো ধারণা নয়।"
+  },
+  "39:6": {
+    "reflectionEn": "Before you were anyone's child, you were hidden. The previous verse showed the sky and the turning of night and day; now the verse turns to the listener. One soul, then its mate, then livestock given in pairs, and then you, shaped stage after stage inside three darknesses, where no hand could reach you and no eye could see. Nobody asked your permission to make you, and none but He watched it. The conclusion follows without a pause: that is Allah, your Lord; the kingdom is His; there is no god but Him. The verse ends not with a threat but with a question: so how are you turned away? What in my own day keeps turning my face from the One who made me in the dark?",
+    "reflectionBn": "কারও সন্তান হওয়ার আগে আপনি ছিলেন লুকানো। আগের আয়াত দেখিয়েছে আকাশ আর রাত-দিনের পালাবদল। এবার আয়াত ফিরে আসে শ্রোতার কাছে। প্রথমে একজন মানুষ, তারপর তার জোড়া, তারপর জোড়ায় জোড়ায় দেওয়া গবাদিপশু, তারপর আপনি নিজে। তিনটি অন্ধকারের ভেতরে ধাপে ধাপে আপনাকে গড়া হয়েছে, যেখানে কোনো হাত আপনাকে ছুঁতে পারত না, কোনো চোখ দেখতে পেত না। আপনাকে বানানোর আগে কেউ আপনার অনুমতি চায়নি, আর তিনি ছাড়া কেউ সে কাজ দেখেওনি। তারপর এক নিঃশ্বাসে সিদ্ধান্ত: তিনিই আল্লাহ, তোমাদের রব, রাজত্ব তাঁরই, তিনি ছাড়া কোনো ইলাহ নেই। আয়াত শেষ হয় হুমকি দিয়ে নয়, একটি প্রশ্ন দিয়ে: তাহলে কোথায় তোমাদের ফিরিয়ে নেওয়া হচ্ছে? যিনি আমাকে অন্ধকারে গড়েছেন, তাঁর দিক থেকে আমার মুখ ফিরিয়ে নেয় আমার দিনের কোন জিনিস?",
+    "pointsEn": [
+      "When did I last think about the months I spent hidden in my mother's womb, cared for before I could ask for anything?",
+      "All of us come from one soul. How should that change the way I look at people of another race, language or colour?",
+      "The livestock are named as something sent down for us. Which everyday provisions do I use without ever seeing them as given?",
+      "The kingdom belongs to Allah alone. Where do I behave as if a person or a position holds what only He holds?",
+      "So how are you turned away? On an ordinary day, what exactly turns my attention away from my Lord?"
+    ],
+    "pointsBn": [
+      "মায়ের গর্ভে লুকিয়ে থাকা সেই মাসগুলোর কথা শেষ কবে ভেবেছি, যখন কিছু চাওয়ার আগেই আমার যত্ন নেওয়া হচ্ছিল?",
+      "আমরা সবাই একই মানুষ থেকে এসেছি। অন্য বর্ণ, অন্য ভাষা, অন্য গায়ের রঙের মানুষকে দেখার চোখ তাতে কীভাবে বদলানো উচিত?",
+      "গবাদিপশুর কথা এসেছে আমাদের জন্য নাযিল করা দান হিসেবে। প্রতিদিনের কোন রিযিক আমি ব্যবহার করি, অথচ একবারও দান বলে চিনি না?",
+      "রাজত্ব একমাত্র আল্লাহর। কোথায় আমি এমন আচরণ করি, যেন কোনো মানুষ বা কোনো পদ সেই জিনিসের মালিক, যার মালিক কেবল তিনি?",
+      "তাহলে কোথায় তোমাদের ফিরিয়ে নেওয়া হচ্ছে? সাধারণ একটা দিনে ঠিক কোন জিনিস আমার মনোযোগ আমার রবের দিক থেকে সরিয়ে নেয়?"
+    ],
+    "lessonEn": "Remember that the One who made you from one soul and shaped you unseen in three darknesses is your only Lord, and let nothing turn your worship away from Him.",
+    "lessonBn": "যিনি আপনাকে একই মানুষ থেকে সৃষ্টি করেছেন আর তিনটি অন্ধকারে লোকচক্ষুর আড়ালে গড়েছেন, তিনিই আপনার একমাত্র রব। কোনো কিছুই যেন আপনার ইবাদতকে তাঁর দিক থেকে ফিরিয়ে নিতে না পারে।"
   }
 };
 
