@@ -11031,6 +11031,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:166": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question's Other Half",
+          "bn": "প্রশ্নের বাকি অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Wa-tadharuna ma khalaqa lakum rabbukum min azwajikum, bal antum qawmun 'adun: and you leave what your Lord created for you of your wives? No, you are a people who transgress. Eleven Arabic words complete the question that Lut (AS) opened in the verse before. There he named what his people went to; here he names what they walked away from. The two halves make one sentence. The rebuke is not finished until the abandoned good has been named beside the wrong, and only then does the speaker turn from asking to judging.",
+            "bn": "ওয়া তাযারূনা মা খালাকা লাকুম রাব্বুকুম মিন আযওয়াজিকুম, বাল আনতুম কাওমুন আদূন: আর তোমাদের রব তোমাদের জন্য তোমাদের স্ত্রীদের মধ্যে যা সৃষ্টি করেছেন, তা তোমরা ছেড়ে দাও? না, তোমরা বরং সীমালঙ্ঘনকারী এক সম্প্রদায়। আগের আয়াতে লূত (আঃ) যে প্রশ্ন শুরু করেছিলেন, আরবির ১১টি শব্দে এখানে তা পূর্ণ হয়। সেখানে তিনি বলেছিলেন তাঁর সম্প্রদায় কিসের দিকে যায়। এখানে বলছেন, তারা কী ফেলে চলে গেছে। দুটি অংশ মিলে একটাই বাক্য। ফেলে আসা নিয়ামতের নাম অন্যায়ের পাশে না বসানো পর্যন্ত তিরস্কার শেষ হয় না। তারপরই বক্তা প্রশ্ন ছেড়ে রায়ের দিকে যান।"
+          },
+          {
+            "en": "At-Tabari glosses the verb tadharuna with tad'una, you leave or abandon, and Mujahid's words, which come below, use a third verb, taraktum, you left. All three name a leaving, not a lack. What they left had not been withheld from them. It stood ready, lawful and close at hand, and they went past it. The man who says this to them has just told them that he asks no wage for his message, that his wage is only from the Lord of the worlds (26:164). He is pointing them to their own good, and wants nothing from them for it.",
+            "bn": "তাবারী তাযারূনা ক্রিয়াটির ব্যাখ্যা দেন তাদঊনা দিয়ে, অর্থাৎ তোমরা ছেড়ে দাও, পরিত্যাগ কর। নিচে মুজাহিদের যে কথা আসছে, তাতে আছে আরও একটা ক্রিয়া, তারাকতুম, তোমরা ছেড়ে দিয়েছ। তিনটি শব্দই ছেড়ে যাওয়ার কথা বলে, অভাবের কথা নয়। যা তারা ছেড়েছিল, তা তাদের কাছ থেকে আটকে রাখা হয়নি। তা হালাল ছিল, হাতের কাছেই তৈরি ছিল, আর তারা তা পাশ কাটিয়ে গেছে। যিনি তাদের এ কথা বলছেন, তিনি একটু আগেই জানিয়েছেন, এ বার্তার জন্য তিনি কোনো পারিশ্রমিক চান না, তাঁর পারিশ্রমিক কেবল জগতসমূহের রবের কাছে (২৬:১৬৪)। তিনি তাদের নিজেদের কল্যাণের দিকে দেখাচ্ছেন, আর বিনিময়ে কিছুই চাইছেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Created, Then Made Lawful",
+          "bn": "সৃষ্টি করলেন, হালালও করলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the clause closely. You leave, he writes, what your Lord created for you of your wives, of their private parts, and made lawful to you. His gloss ties two acts of the Lord together. There is the creating, and there is the permitting: fa-ahallahu lakum, and He made it lawful for you. What the people turned from was not simply a fact of the body. It was a good first made and then granted, and the verse calls its Maker rabbukum, your Lord: not a distant name, but the Lord of the very people being addressed.",
+            "bn": "তাবারী বাক্যাংশটি খুঁটিয়ে পড়েন। তিনি লেখেন: তোমাদের রব তোমাদের জন্য তোমাদের স্ত্রীদের মধ্যে, তাদের লজ্জাস্থানের মধ্যে যা সৃষ্টি করেছেন এবং তোমাদের জন্য হালাল করেছেন, তোমরা তা ছেড়ে দাও। তাঁর ব্যাখ্যায় রবের দুটি কাজ একসঙ্গে বাঁধা। একটি সৃষ্টি করা, অন্যটি অনুমতি দেওয়া: ফা আহাল্লাহু লাকুম, অতঃপর তিনি তা তোমাদের জন্য হালাল করলেন। সম্প্রদায়টি যা থেকে মুখ ফিরিয়েছিল, তা নিছক শরীরের কোনো ব্যাপার ছিল না। তা ছিল এমন নিয়ামত, যা আগে বানানো হয়েছে, তারপর দান করা হয়েছে। আর আয়াত তার স্রষ্টাকে ডাকে রাব্বুকুম নামে, তোমাদের রব। দূরের কোনো নাম নয়, যাদের বলা হচ্ছে, তাদেরই রব।"
+          },
+          {
+            "en": "Al-Qurtubi says the same in a different key. The verse means the private parts of women, he writes, for Allah created them for marriage, li-n-nikah. On his reading the gift is never loose from the bond that receives it. It was made for a union between two people, entered lawfully and kept within limits. That is why the verse can say azwajikum, your wives, rather than speaking of bodies. A wife here is a partner joined by a lawful bond, and the good Allah created is reached only through that bond, and inside it.",
+            "bn": "কুরতুবী একই কথা বলেন অন্য সুরে। তাঁর মতে আয়াতে বোঝানো হয়েছে নারীদের লজ্জাস্থান, কারণ আল্লাহ তা সৃষ্টি করেছেন বিয়ের জন্য, লিন নিকাহ। তাঁর পাঠে উপহারটি কখনো সেই বন্ধন থেকে আলাদা নয়, যে বন্ধনে তা গ্রহণ করা হয়। দুজন মানুষের মিলনের জন্যই তা বানানো, যে মিলন শুরু হয় হালাল পথে আর চলে নির্দিষ্ট সীমার ভেতরে। এ কারণেই আয়াত শরীরের কথা না বলে বলে আযওয়াজিকুম, তোমাদের স্ত্রীগণ। এখানে স্ত্রী মানে হালাল বন্ধনে যুক্ত এক সঙ্গী। আল্লাহর সৃষ্টি করা এ নিয়ামতের কাছে পৌঁছানোর পথ কেবল এই বন্ধন, আর তা পাওয়া যায় এর ভেতরেই।"
+          },
+          {
+            "en": "Put plainly, the verse measures a wrong first by the good it walks past. Before it calls the people transgressors, it names what was permitted to them in words of giving: created, for you, your Lord. Whoever keeps hold of that framing sees the lawful not as a fence built around desire but as a provision made for him, and a provision is met first with thanks. Restraint then grows out of gratitude, and not out of fear alone.",
+            "bn": "সোজা কথায়, আয়াতটি একটা অন্যায়কে প্রথমে মাপে, সে কোন নিয়ামতকে পাশ কাটিয়ে যায় তা দিয়ে। সম্প্রদায়কে সীমালঙ্ঘনকারী বলার আগে আয়াত তাদের জন্য যা হালাল ছিল, তার কথা বলে দানের ভাষায়: সৃষ্টি করেছেন, তোমাদের জন্য, তোমাদের রব। যে এই দৃষ্টি ধরে রাখে, সে হালালকে কামনার চারপাশে তোলা বেড়া মনে করে না। মনে করে তার জন্য রাখা রিজিক, আর রিজিকের প্রথম জবাব শোকর। সংযম তখন জন্মায় কৃতজ্ঞতা থেকে, শুধু ভয় থেকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Abdullah Read There",
+          "bn": "আব্দুল্লাহর পাঠে ভিন্ন শব্দ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and al-Qurtubi both record a different wording from 'Abdullah ibn Mas'ud (RA): wa-tadharuna ma aslaha lakum rabbukum min azwajikum, and you leave what your Lord made right for you of your wives. At-Tabari gives it with a reserved formula, dhukira: it is reported that this is in 'Abdullah's reading. It is not the recited text, which has khalaqa, created, and it is not to be recited as Qur'an. The commentators bring it in as explanation, a window onto how an early reader understood the word that stands in the mushaf.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই আব্দুল্লাহ ইবন মাসঊদ (রাঃ) থেকে ভিন্ন এক শব্দে আয়াতটি উল্লেখ করেছেন: ওয়া তাযারূনা মা আসলাহা লাকুম রাব্বুকুম মিন আযওয়াজিকুম, তোমাদের রব তোমাদের স্ত্রীদের মধ্যে তোমাদের জন্য যা ঠিকঠাক ও উপযোগী করে দিয়েছেন, তা তোমরা ছেড়ে দাও। তাবারী এটি আনেন সতর্ক এক শব্দে, যুকিরা: বলা হয়ে থাকে যে আব্দুল্লাহর কিরাআতে এমন আছে। এটি তিলাওয়াতের পাঠ নয়। তিলাওয়াতে আছে খালাকা, সৃষ্টি করেছেন, আর এ শব্দ কুরআন হিসেবে পড়ার নয়। তাফসীরকারেরা এটি আনেন ব্যাখ্যা হিসেবে। মুসহাফে যে শব্দ আছে, প্রথম যুগের একজন পাঠক তা কীভাবে বুঝেছিলেন, এ যেন সেদিকে খোলা এক জানালা।"
+          },
+          {
+            "en": "Al-Qurtubi preserves the conversation in which the reading came up. Ibrahim ibn Muhajir relates that Mujahid asked him how 'Abdullah read the verse, and he answered: and you leave what your Lord made right for you of your wives. Mujahid said: the private part, as He said, so come to them from where Allah has commanded you (2:222). In Mujahid's answer, 'Abdullah's word shows what the clause refers to. What had been created for them was also what had been made fit and good for them, and it was the place that Allah had commanded.",
+            "bn": "যে আলাপে কিরাআতটির কথা উঠেছিল, কুরতুবী তা ধরে রেখেছেন। ইবরাহীম ইবন মুহাজির বলেন, মুজাহিদ তাঁকে জিজ্ঞেস করলেন, আব্দুল্লাহ আয়াতটি কীভাবে পড়েন। তিনি জবাব দিলেন: তোমাদের রব তোমাদের স্ত্রীদের মধ্যে তোমাদের জন্য যা ঠিকঠাক করে দিয়েছেন, তা তোমরা ছেড়ে দাও। মুজাহিদ বললেন: লজ্জাস্থান, যেমন তিনি বলেছেন, তাদের কাছে যাও সেখান দিয়ে, যেখান দিয়ে যেতে আল্লাহ তোমাদের আদেশ দিয়েছেন (২:২২২)। মুজাহিদের জবাবে আব্দুল্লাহর শব্দটি দেখিয়ে দেয় বাক্যাংশটি কিসের কথা বলছে। যা তাদের জন্য সৃষ্টি করা হয়েছিল, তা-ই তাদের জন্য উপযোগী ও কল্যাণকর করে দেওয়া হয়েছিল, আর তা সেই স্থান, যার আদেশ আল্লাহ দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid, Short and Long",
+          "bn": "মুজাহিদের ছোট ও বড় ভাষ্য"
+        },
+        "p": [
+          {
+            "en": "Mujahid's own explanation of the clause has come down in two wordings, and the difference between them is worth keeping. At-Tabari gives it through Ibn Abi Najih from Mujahid, by two routes, and again through Ibn Jurayj from Mujahid, which he says is of the same sense. The wording is: you left the fronts of women for the backs of men and the backs of women. Al-Baghawi quotes Mujahid more briefly: you left the fronts of women for the backs of men. His version stops there and adds nothing about wives.",
+            "bn": "বাক্যাংশটির যে ব্যাখ্যা মুজাহিদ দিয়েছেন, তা আমাদের কাছে পৌঁছেছে দুই রকম ভাষ্যে, আর দুটোর পার্থক্য খেয়াল রাখার মতো। তাবারী তা আনেন ইবন আবী নাজীহের সূত্রে মুজাহিদ থেকে, দুই পথে। আবার আনেন ইবন জুরাইজের সূত্রে মুজাহিদ থেকে, আর বলেন, এটিও একই অর্থের। সে ভাষ্যে আছে: তোমরা নারীদের সামনের দিক ছেড়ে পুরুষদের পেছনের দিকে আর নারীদের পেছনের দিকে গিয়েছ। বাগাভী মুজাহিদকে উদ্ধৃত করেন আরও সংক্ষেপে: তোমরা নারীদের সামনের দিক ছেড়ে পুরুষদের পেছনের দিকে গিয়েছ। তাঁর ভাষ্য এখানেই থামে, স্ত্রীদের বিষয়ে আর কিছু যোগ করে না।"
+          },
+          {
+            "en": "So the longer wording names two departures from what was lawful, and the shorter names one. In at-Tabari's version the explanation reaches past the turning to men and touches a wrong done inside marriage itself; in al-Baghawi's it speaks only of the turning to men. Neither commentator argues the point at this verse. They transmit different lengths of the same early explanation, and a careful reader should not quote one as though it were the other. The same two horizons return in a later discussion, built on a single small word.",
+            "bn": "তাহলে বড় ভাষ্যে হালাল থেকে সরে যাওয়ার দুটি রূপের কথা আছে, ছোটটিতে একটির। তাবারীর বর্ণনায় ব্যাখ্যাটি পুরুষদের দিকে ঝোঁকার কথা ছাড়িয়ে বিয়ের ভেতরের এক অন্যায়কেও ছুঁয়ে যায়। বাগাভীর বর্ণনায় আছে কেবল পুরুষদের দিকে ঝোঁকার কথা। এ আয়াতে কোনো তাফসীরকারই বিষয়টি নিয়ে তর্কে যাননি। তাঁরা একই প্রাচীন ব্যাখ্যার ভিন্ন দৈর্ঘ্যের রূপ পৌঁছে দিয়েছেন। সতর্ক পাঠকের উচিত একটিকে অন্যটির নামে উদ্ধৃত না করা। এই দুই দিগন্ত পরে আবার ফিরে আসে আরেকটি আলোচনায়, যার ভিত্তি একটিমাত্র ছোট্ট শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Small Min Does",
+          "bn": "ছোট্ট মিন কী বলে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, drawing on Ruh al-Ma'ani, stops at the particle min in min azwajikum, of your wives, and gives it two possible senses. Taken as explanatory, it simply identifies what was created: that is, your wives. The meaning is then that the people went to men to satisfy their desire instead of going to the wives Allah had given them for it. Ma'arif calls this a proof of malignity: a lawful partner was there, and they turned from her to what was forbidden. On this reading the verse speaks of persons left behind.",
+            "bn": "মাআরিফুল কুরআন রূহুল মাআনীর বরাতে মিন আযওয়াজিকুম, তোমাদের স্ত্রীদের মধ্য থেকে, এই বাক্যাংশের ছোট্ট অব্যয় মিন-এ এসে থামে, আর তার দুটি সম্ভাব্য অর্থ দেখায়। ব্যাখ্যামূলক ধরলে মিন শুধু বলে দেয় কী সৃষ্টি করা হয়েছে: অর্থাৎ তোমাদের স্ত্রীগণ। তখন অর্থ দাঁড়ায়, আল্লাহ যে স্ত্রীদের এ প্রয়োজন মেটাতে দিয়েছেন, তাদের কাছে না গিয়ে সম্প্রদায়টি কামনা মেটাতে পুরুষদের কাছে যেত। মাআরিফ একে বলে নীচতার প্রমাণ: হালাল সঙ্গী কাছেই ছিল, আর তারা তাকে ছেড়ে হারামের দিকে গেছে। এ পাঠে আয়াতটি বলছে পেছনে ফেলে আসা মানুষের কথা।"
+          },
+          {
+            "en": "Taken in the sense of from, or a part of, min points to something within the wives: the part of the body created for the satisfaction of natural desire. On this second reading, Ma'arif says, the verse also makes clear that a husband's unnatural intercourse with his own wife is not permitted. The two readings do not cancel each other, and Ma'arif sets them side by side without striking out the first. The second stands close to Mujahid's longer wording in at-Tabari, which named the backs of women alongside the backs of men.",
+            "bn": "আর মিন যদি 'থেকে' বা 'অংশবিশেষ' অর্থে হয়, তবে তা স্ত্রীদের ভেতরের কিছুর দিকে ইঙ্গিত করে: শরীরের সেই অংশ, যা স্বাভাবিক কামনা পূরণের জন্য সৃষ্টি করা হয়েছে। মাআরিফ বলে, এই দ্বিতীয় পাঠে আয়াত এটাও পরিষ্কার করে দেয় যে নিজের স্ত্রীর সঙ্গেও অস্বাভাবিক পন্থায় মিলন বৈধ নয়। দুটি পাঠ একে অন্যকে বাতিল করে না। মাআরিফ দুটিকে পাশাপাশি রাখে, প্রথমটিকে কেটে দেয় না। দ্বিতীয় পাঠটি তাবারীর বর্ণনায় মুজাহিদের বড় ভাষ্যের কাছাকাছি, যেখানে পুরুষদের পেছনের দিকের পাশাপাশি নারীদের পেছনের দিকের কথাও এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Narration Behind the Note",
+          "bn": "টীকার পেছনের হাদীস"
+        },
+        "p": [
+          {
+            "en": "Ma'arif adds that in a hadith the Prophet ﷺ cursed the man who does this, but it names no collection and no number. Sunan Abu Dawud (2162 in the Dar-us-Salam numbering) has a narration from Abu Hurayrah (RA) on this subject; it is mentioned here and not quoted. Abu Dawud records it without giving a grading of his own. None of the commentaries fetched for this verse attaches it to the verse. It is a general narration about conduct within marriage, brought here only because Ma'arif's remark points to its subject.",
+            "bn": "মাআরিফ আরও বলে, এক হাদীসে নবী ﷺ এমন লোককে লানত করেছেন। তবে কোন গ্রন্থে বা কোন নম্বরে, তা বলে না। এ বিষয়ে আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা আছে সুনান আবু দাউদে (দারুস সালামের ক্রমে ২১৬২); এখানে তা শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। আবু দাউদ নিজে এর কোনো মান নির্ধারণ করেননি। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই হাদীসটিকে এ আয়াতের সঙ্গে যুক্ত করেনি। এটি বিয়ের ভেতরের আচরণ বিষয়ে একটি সাধারণ বর্ণনা। এখানে আনা হয়েছে শুধু এ কারণে যে মাআরিফের মন্তব্য এর বিষয়বস্তুর দিকে ইঙ্গিত করে।"
+          },
+          {
+            "en": "How all of this is framed matters. The verse does not speak of wives as objects to be used one way rather than another. It speaks of what your Lord created for you, a gift with a Giver, and al-Qurtubi, as seen above, places that gift inside nikah, the bond Allah made lawful. The same bond that makes intimacy lawful also sets its manner and its limits, and those limits protect the wife as much as they bind the husband. A gift from one's Lord is received with gratitude and care, not taken as a thing to be handled however one wishes.",
+            "bn": "এসব কথা কোন দৃষ্টিতে দেখা হচ্ছে, সেটাই আসল। আয়াত স্ত্রীদের এমন কোনো বস্তু হিসেবে দেখায় না, যাকে এভাবে না ওভাবে ব্যবহার করা যায়। আয়াত বলে, তোমাদের রব তোমাদের জন্য যা সৃষ্টি করেছেন। এ এমন উপহার, যার একজন দাতা আছেন। আর কুরতুবী, আগেই যেমন দেখা গেছে, এ উপহারকে রাখেন নিকাহের ভেতরে, যে বন্ধনকে আল্লাহ হালাল করেছেন। যে বন্ধন ঘনিষ্ঠতাকে হালাল করে, সেই বন্ধনই তার পদ্ধতি আর সীমাও ঠিক করে দেয়। আর সে সীমা স্বামীকে যতটা বাঁধে, স্ত্রীকে ততটাই রক্ষা করে। রবের দেওয়া উপহার নিতে হয় শোকর আর যত্ন নিয়ে, খুশিমতো নাড়াচাড়ার জিনিস হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Question Turns Verdict",
+          "bn": "প্রশ্ন যখন রায় হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Then the sentence turns on one word, bal: no, rather. Up to here Lut (AS) has asked; now he states. Bal antum qawmun 'adun, you are a people who transgress. At-Tabari explains the charge with care. You are a people, he writes, who pass beyond what your Lord permitted you and made lawful to you of the private parts, to what He forbade you of them. On his wording the fault is not that desire exists. It is the crossing, from what was permitted to what was forbidden, within the very same sphere.",
+            "bn": "তারপর বাক্যটি ঘুরে যায় একটি শব্দে: বাল, না, বরং। এ পর্যন্ত লূত (আঃ) প্রশ্ন করছিলেন, এবার ঘোষণা দেন। বাল আনতুম কাওমুন আদূন, তোমরা বরং সীমালঙ্ঘনকারী সম্প্রদায়। অভিযোগটির ব্যাখ্যা তাবারী দেন যত্ন নিয়ে। তিনি লেখেন: তোমরা এমন সম্প্রদায়, যারা লজ্জাস্থানের বিষয়ে তোমাদের রব যা তোমাদের জন্য বৈধ ও হালাল করেছেন, তা পেরিয়ে চলে যাও সেদিকে, যা তিনি এর মধ্যে তোমাদের জন্য হারাম করেছেন। তাঁর ভাষ্যে দোষটা কামনা থাকার মধ্যে নয়। দোষ সীমা পার হওয়ায়, একই ক্ষেত্রের ভেতরে হালাল থেকে হারামের দিকে।"
+          },
+          {
+            "en": "The other commentators give the word in their own terms. At-Tabari reports from Ibn Jurayj that 'adun means qawmun mu'tadun, a people of aggressors. Al-Baghawi gives the same word, mu'tadun, and adds: those who pass from the lawful to the forbidden. Al-Qurtubi makes it a matter of limits: mutajawizun li-hudud Allah, people who overstep the bounds of Allah. Read together, the glosses describe one movement from three sides: an aggression, a crossing from halal to haram, and the breach of a limit that Allah Himself had set.",
+            "bn": "অন্য তাফসীরকারেরা শব্দটির ব্যাখ্যা দেন নিজ নিজ ভাষায়। তাবারী ইবন জুরাইজ থেকে বর্ণনা করেন, আদূন মানে কাওমুন মু'তাদূন, বাড়াবাড়িকারী, আগ্রাসী এক সম্প্রদায়। বাগাভীও একই শব্দ দেন, মু'তাদূন, আর যোগ করেন: যারা হালাল ছাড়িয়ে হারামে চলে যায়। কুরতুবী বিষয়টিকে দেখেন সীমার প্রশ্ন হিসেবে: মুতাজাউইযূন লি হুদূদিল্লাহ, যারা আল্লাহর সীমা লঙ্ঘন করে। সব ব্যাখ্যা পাশাপাশি রাখলে একটি কাজকেই তিনটি দিক থেকে দেখা যায়: বাড়াবাড়ি, হালাল থেকে হারামে পার হওয়া, আর আল্লাহর নিজের বেঁধে দেওয়া সীমা ভাঙা।"
+          },
+          {
+            "en": "The people's answer comes in the very next verse, and it shows how the verdict was received. They said, \"If you do not desist, O Lut, you will surely be of those evicted\" (26:167). A plain naming of the wrong was met not with reflection but with a threat of expulsion. Lut's own reply follows in 26:168. The pattern is familiar: when a truth is spoken without anger and with nothing asked in return, those who will not hear it reach for the door, to put the speaker outside it, rather than for an answer.",
+            "bn": "সম্প্রদায়ের জবাব আসে ঠিক পরের আয়াতে, আর তাতে বোঝা যায় রায়টি তারা কীভাবে নিয়েছিল। তারা বলল, \"হে লূত! তুমি যদি বিরত না হও, তবে অবশ্যই তুমি বহিষ্কৃতদের অন্তর্ভুক্ত হবে\" (২৬:১৬৭)। অন্যায়কে সোজাসুজি অন্যায় বলার জবাবে তারা ভেবে দেখেনি, দিয়েছে দেশছাড়া করার হুমকি। লূত (আঃ)-এর নিজের জবাব আসে ২৬:১৬৮ আয়াতে। চেনা ধারা এটাই: সত্য যখন রাগ ছাড়া, বিনিময়ে কিছু না চেয়ে বলা হয়, যারা শুনতে চায় না তারা যুক্তি খোঁজে না। খোঁজে দরজা, বক্তাকে তার বাইরে বের করে দিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Deed Named, No Licence Given",
+          "bn": "কাজের নিন্দা, অনুমতি নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes the people of Lut, what they did, and the verdict their prophet gave them. It condemns the act as the Qur'an condemns it, and it licenses nothing against any living person or community. It gives no one a warrant to harass, shame, threaten or harm anyone, and it offers no present-day legal or political application. Lut (AS) met his people only with words of warning, and the judgment that came afterwards came from Allah, not from any human hand.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি লূতের সম্প্রদায়ের বর্ণনা দেয়: তারা কী করত, আর তাদের নবী তাদের ব্যাপারে কী রায় দিয়েছিলেন। কুরআন কাজটিকে যেভাবে নিন্দা করে, আয়াত ঠিক সেভাবেই নিন্দা করে। কিন্তু আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। কাউকে হয়রানি, অপমান, হুমকি বা ক্ষতি করার কোনো সনদ এ আয়াত কাউকে দেয় না। আজকের দিনের কোনো আইনি বা রাজনৈতিক প্রয়োগও এতে নেই। লূত (আঃ) তাঁর সম্প্রদায়ের মোকাবিলা করেছিলেন কেবল সতর্কবাণী দিয়ে। পরে যে শাস্তি এসেছিল, তা এসেছিল আল্লাহর কাছ থেকে, কোনো মানুষের হাত থেকে নয়।"
+          },
+          {
+            "en": "What the verse leaves the reader is a way of seeing what one already has. Allah created a lawful good for His servants and placed it within the bond of marriage, and much wrongdoing begins not with what is seized but with what is passed over, a gift left standing as if it were nothing. The believer's task is to value what the Lord made for him, to stay inside the limits He set, and, when a wrong must be named, to name it with the same clarity and care: no softening of the truth, and no contempt for any person.",
+            "bn": "আয়াত পাঠকের হাতে রেখে যায় নিজের যা আছে, তা দেখার এক দৃষ্টি। আল্লাহ বান্দাদের জন্য এক হালাল নিয়ামত সৃষ্টি করেছেন আর তা রেখেছেন বিয়ের বন্ধনের ভেতরে। অনেক অন্যায়ের শুরু কিছু কেড়ে নেওয়া থেকে নয়, বরং কিছু পাশ কাটিয়ে যাওয়া থেকে: এমন এক উপহার, যা পড়ে থাকে যেন তার কোনো দামই নেই। মুমিনের কাজ হলো রবের দেওয়া জিনিসের কদর করা, তাঁর বেঁধে দেওয়া সীমার ভেতরে থাকা। আর অন্যায়কে যখন নাম দিতেই হয়, তখন একই রকম স্পষ্টতা আর যত্ন নিয়ে তা বলা: সত্যকে নরম না করে, আর কোনো মানুষকে ঘৃণা না করে।"
+          }
+        ]
+      }
+    ]
+  },
   "26:170": {
     "sections": [
       {

@@ -50171,6 +50171,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No strength holds out against the Mighty, and His mercy reached the one who warned and the few who believed. Lean on Him, not on your own strength or on the crowd.",
     "lessonBn": "পরাক্রমশালী আল্লাহর সামনে কোনো শক্তিই টেকে না, আর তাঁর রহমত পৌঁছেছিল সেই সতর্ককারী ও অল্প কজন ঈমানদারের কাছে। নিজের শক্তি বা ভিড়ের উপর নয়, ভরসা রাখুন তাঁর উপর।"
+  },
+  "26:166": {
+    "reflectionEn": "The question put to the people of Lut does not stop at what they did. It goes on to what they left: what your Lord created for you of your wives. The lawful bond is described as a gift with a Giver, made on purpose and handed over for you. Their wrong was not only reaching for what was forbidden. It was walking past what had been prepared for them, as if it were nothing. Then the question becomes a verdict: you are a people who cross the line. The verse does not blame desire itself; it blames the step past the bound. So I ask where I leave a lawful good standing unvalued, and what I reach for instead.",
+    "reflectionBn": "লূতের সম্প্রদায়কে করা প্রশ্নটা তাদের কাজের কথায় থেমে যায় না। এগিয়ে যায় তারা কী ছেড়ে দিয়েছে সেদিকে: তোমাদের রব তোমাদের জন্য তোমাদের স্ত্রীদের মধ্যে যা সৃষ্টি করেছেন। হালাল বন্ধনটাকে এখানে দেখানো হয়েছে এক উপহার হিসেবে, যার একজন দাতা আছেন। তিনি তা ভেবেচিন্তে বানিয়েছেন, আর তুলে দিয়েছেন তোমাদেরই জন্য। তাদের অন্যায় শুধু হারামের দিকে হাত বাড়ানো ছিল না। তাদের জন্য যা প্রস্তুত করে রাখা হয়েছিল, তারা তা এমনভাবে পাশ কাটিয়ে গেছে যেন তার কোনো দামই নেই। তারপর প্রশ্নটা রায় হয়ে যায়: তোমরা সীমা ডিঙানো এক সম্প্রদায়। আয়াত খোদ কামনাকে দোষ দেয় না। দোষ দেয় সীমা পেরোনোর পদক্ষেপকে। তাই নিজেকে জিজ্ঞেস করি, কোন হালাল নিয়ামতকে আমি অবহেলায় ফেলে রেখেছি, আর তার বদলে কিসের দিকে হাত বাড়াচ্ছি?",
+    "pointsEn": [
+      "What lawful good has Allah already placed within my reach that I treat as too ordinary to thank Him for?",
+      "Where do I let a desire set the limit, instead of letting the limit Allah drew shape the desire?",
+      "Do I see my spouse, or the spouse I hope for, as a trust from my Lord, or as something owed to me?",
+      "When someone tells me plainly that I have crossed a line, do I answer with reflection, or with a threat as Lut's people did?",
+      "Can I name a wrong as clearly as this verse does without letting my words turn into contempt for a person?"
+    ],
+    "pointsBn": [
+      "আল্লাহ যে হালাল নিয়ামত আগেই আমার হাতের নাগালে রেখেছেন, তার কোনটাকে আমি এত সাধারণ ভাবি যে শোকর করারও দরকার মনে করি না?",
+      "কোথায় আমি কামনাকে সীমা ঠিক করতে দিই, অথচ উচিত ছিল আল্লাহর টানা সীমা দিয়ে কামনাকে গড়ে তোলা?",
+      "আমার স্ত্রী বা স্বামীকে, কিংবা যাকে জীবনসঙ্গী হিসেবে চাই তাকে, আমি কি রবের দেওয়া আমানত মনে করি, নাকি নিজের পাওনা?",
+      "কেউ যখন সোজাসুজি বলে যে আমি সীমা পেরিয়েছি, আমি কি ভেবে দেখি, নাকি লূতের সম্প্রদায়ের মতো হুমকি দিয়ে জবাব দিই?",
+      "এ আয়াতের মতো স্পষ্ট করে অন্যায়কে অন্যায় বলতে পারি কি, নিজের কথাকে কোনো মানুষের প্রতি ঘৃণায় পরিণত হতে না দিয়ে?"
+    ],
+    "lessonEn": "What Allah made lawful is a gift your Lord made for you. Value it, keep within its bounds, and do not walk past it to cross the line He drew.",
+    "lessonBn": "আল্লাহ যা হালাল করেছেন, তা আপনার রবের দেওয়া উপহার, আপনারই জন্য বানানো। তার কদর করুন, তার সীমার ভেতরে থাকুন, আর তা পাশ কাটিয়ে তাঁর টানা সীমা পেরিয়ে যাবেন না।"
   }
 };
 
