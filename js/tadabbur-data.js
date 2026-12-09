@@ -46697,6 +46697,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Work now for the home that lasts: Allah rewards the mindful with gardens they never leave and whatever they wish, so train your wishes toward what pleases Him.",
     "lessonBn": "যে আবাস টিকে থাকে, তার জন্য এখনই কাজ করুন। আল্লাহ মুত্তাকীদের এমন বাগান দেন যা ছেড়ে যেতে হয় না, আর দেন যা তারা চায়। তাই নিজের চাওয়াগুলোকে তাঁর সন্তুষ্টির দিকে গড়ে তুলুন।"
+  },
+  "16:51": {
+    "reflectionEn": "The shadows bow, the creatures bow, and the angels fear their Lord above them and do what they are commanded. Then the passage turns to speech: Allah has said, do not take two gods; He is only one God, so Me, fear Me alone. The verse does not end on a statement about God. It ends on whom I fear. A second god need not be carved from stone. It can be a person whose anger I dread more than His, or a loss I would disobey Him to avoid. Everything in the heavens and the earth is His, the next verse says. So what have I quietly allowed to be feared beside Him this week?",
+    "reflectionBn": "ছায়া সিজদা করে, প্রাণীরা সিজদা করে, আর ফেরেশতারা উপরে থাকা তাদের রবকে ভয় করে, যা আদেশ পায় তা-ই করে। এরপর কথা আসে সরাসরি: আল্লাহ বলেছেন, দুই ইলাহ গ্রহণ করো না; তিনি তো একমাত্র ইলাহ, কাজেই আমাকে, কেবল আমাকেই ভয় করো। আয়াতটা আল্লাহ সম্পর্কে একটা ঘোষণা দিয়ে থেমে যায় না। থামে এই প্রশ্নে: আমি কাকে ভয় করি? দ্বিতীয় ইলাহ পাথর কেটে বানাতে হয় না। সে হতে পারে এমন কোনো মানুষ, যার রাগকে আমি তাঁর অসন্তুষ্টির চেয়ে বেশি ডরাই। কিংবা এমন কোনো ক্ষতি, যা এড়াতে আমি তাঁর নাফরমানি করতেও রাজি। পরের আয়াত বলে, আসমান ও জমিনে যা আছে সব তাঁরই। তাহলে এ সপ্তাহে কোন জিনিসকে আমি চুপচাপ তাঁর পাশে ভয়ের জায়গা দিয়ে রেখেছি?",
+    "pointsEn": [
+      "Whose displeasure do I dread so much that I would disobey Allah to avoid it?",
+      "When I say that Allah is one, does it change whom I obey, or only what I would answer if asked?",
+      "The angels fear their Lord and do what they are commanded. Which command have I been putting off because I fear something else more?",
+      "Is there anything I hold in awe that Allah owns, and have I forgotten that He owns it?",
+      "If I listed what I fear most this month, how high on that list would displeasing Allah stand?"
+    ],
+    "pointsBn": [
+      "কার অসন্তুষ্টিকে আমি এত ভয় পাই যে তা এড়াতে আল্লাহর নাফরমানি করতেও পিছপা হই না?",
+      "আল্লাহ এক, এ কথা বলার পর কি আমার আনুগত্যের দিক বদলায়? নাকি শুধু জিজ্ঞেস করলে কী উত্তর দেব, সেটুকুই ঠিক থাকে?",
+      "ফেরেশতারা তাদের রবকে ভয় করে আর যা আদেশ পায় তা-ই করে। অন্য কিছুর ভয় বেশি বলে কোন হুকুমটা আমি দিনের পর দিন পিছিয়ে রেখেছি?",
+      "এমন কিছু কি আছে যাকে আমি সমীহ করি, অথচ সেটা আল্লাহরই মালিকানায়? সে কথা কি আমি ভুলে বসে আছি?",
+      "এ মাসে যা যা আমাকে সবচেয়ে বেশি ভয় পাইয়েছে, তার তালিকা করলে আল্লাহকে অসন্তুষ্ট করার ভয় সেখানে কোথায় থাকবে?"
+    ],
+    "lessonEn": "Worship Allah alone and fear Him alone: let no person, loss or desire become a second god whose displeasure you dread more than His.",
+    "lessonBn": "ইবাদত করুন কেবল আল্লাহর, ভয়ও করুন কেবল তাঁকে। কোনো মানুষ, ক্ষতি বা কামনাকে এমন দ্বিতীয় ইলাহ বানাবেন না, যার অসন্তুষ্টি আপনি তাঁর অসন্তুষ্টির চেয়ে বেশি ভয় পান।"
   }
 };
 

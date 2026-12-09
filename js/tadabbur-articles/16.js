@@ -2991,6 +2991,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Speech After the Bowing",
+          "bn": "সিজদার দৃশ্যের পরে কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-qala-llahu la tattakhidhu ilahayni-thnayn, innama huwa ilahun wahid, fa-iyyaya fa-rhabun: and Allah has said, do not take two gods; He is only one God, so Me, fear Me. These are twelve Arabic words in three clauses, and they come straight after a scene. In 16:48 and 16:49 shadows fall to the right and the left in prostration, and every creature in the heavens and on earth prostrates, the angels as well, without pride. In 16:50 the angels fear their Lord above them and do what they are commanded.",
+            "bn": "ওয়া কালাল্লাহু লা তাত্তাখিযূ ইলাহাইনিসনাইন, ইন্নামা হুয়া ইলাহুঁও ওয়াহিদ, ফাইয়্যায়া ফারহাবূন: আর আল্লাহ বলেছেন, দুই ইলাহ গ্রহণ করো না; তিনি তো একমাত্র ইলাহ, কাজেই আমাকে, আমাকেই ভয় করো। আরবিতে ১২টি শব্দ, তিনটি বাক্যাংশ। এগুলো আসে একটা দৃশ্যের ঠিক পরে। ১৬:৪৮ ও ১৬:৪৯ আয়াতে ছায়া ডানে-বামে ঢলে পড়ে সিজদায়। আসমান ও জমিনের প্রতিটি প্রাণী সিজদা করে, ফেরেশতারাও করে, কোনো অহংকার ছাড়াই। ১৬:৫০ আয়াতে ফেরেশতারা উপরে থাকা তাদের রবকে ভয় করে, আর যা আদেশ পায় তা-ই করে।"
+          },
+          {
+            "en": "Then the passage stops describing and reports speech: Allah has said. At-Tabari and al-Muyassar both supply the addressee in the same words, li-'ibadihi, to His servants. So the command reaches the listener after a picture of a creation that already bows, and it asks of human beings, in words, what the shadows and the angels have just been shown doing. The verse after this one, 16:52, adds that everything in the heavens and the earth is His; that line is pointed to here, not opened.",
+            "bn": "এরপর বর্ণনা থেমে যায়, আসে কথার উদ্ধৃতি: আল্লাহ বলেছেন। কাকে বলেছেন? তাবারী আর মুয়াসসার দুজনেই একই শব্দে তা জুড়ে দেন: লি-ইবাদিহী, তাঁর বান্দাদের। ফলে হুকুমটা শ্রোতার কাছে পৌঁছায় এমন এক সৃষ্টিজগতের ছবি দেখানোর পর, যা আগে থেকেই মাথা নত করে আছে। ছায়া আর ফেরেশতাদের যা করতে দেখা গেল, মানুষের কাছে ঠিক সেটাই চাওয়া হয় মুখের কথায়। পরের আয়াত ১৬:৫২ যোগ করে, আসমান ও জমিনে যা আছে সবই তাঁর। সে আয়াতের দিকে এখানে শুধু ইশারা থাকল, খুলে বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Dual, Then the Number",
+          "bn": "দ্বিবচনের পরে আবার সংখ্যা"
+        },
+        "p": [
+          {
+            "en": "Ilahayni is already a dual: two gods. Then comes ithnayn, two, as though the number were said twice. Of the commentaries fetched for this verse, only al-Qurtubi stops on the doubling, and he does not settle it. He gives two readings, each introduced with qila, it was said. On the first, the words are understood in another order: la tattakhidhu ithnayni ilahayn, do not take two as gods. The object is then two beings, and the prohibition falls on making them gods.",
+            "bn": "ইলাহাইন শব্দটা নিজেই দ্বিবচন, অর্থাৎ দুই ইলাহ। তারপর আসে ইসনাইন, মানে দুই, যেন সংখ্যাটা দুবার বলা হলো। এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার মধ্যে কেবল কুরতুবীই এই দ্বিরুক্তিতে থামেন, তবে কোনো সিদ্ধান্ত দেন না। তিনি দুটি ব্যাখ্যা আনেন, দুটোই 'কীলা', অর্থাৎ 'বলা হয়েছে' দিয়ে শুরু। প্রথমটিতে শব্দগুলোর ক্রম ভিন্নভাবে বুঝতে হবে: লা তাত্তাখিযূ ইসনাইনি ইলাহাইন, দুইজনকে ইলাহ বানিয়ো না। তখন কর্ম হলো দুই সত্তা, আর নিষেধটা পড়ে তাদের ইলাহ বানানোর উপর।"
+          },
+          {
+            "en": "On the second reading, ithnayn came as emphasis, tawkid: the dual has already said two, and the added word presses it home. Al-Qurtubi then adds a remark on why the verse names two and goes no higher. Since the true God does not multiply, and anything that multiplies is no god, the verse confined itself to mentioning two, because what it aimed at was denying any multiplying at all. Two, on this remark, stands for every number beyond the One.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় ইসনাইন এসেছে তাকিদ হিসেবে, জোর দেওয়ার জন্য। দ্বিবচন আগেই দুই বলে দিয়েছে, বাড়তি শব্দটা কথাটাকে আরও পাকা করে। এরপর কুরতুবী আরেকটা কথা যোগ করেন: আয়াত কেন দুইয়ের উল্লেখেই থেমে গেল, তার উপরে গেল না। সত্য ইলাহ একাধিক হন না, আর যা একাধিক হয় তা ইলাহই নয়। তাই আয়াত দুইয়ের উল্লেখেই ক্ষান্ত থেকেছে, কারণ এর লক্ষ্য ছিল যেকোনো রকম বহুত্বকে নাকচ করা। এই ব্যাখ্যা অনুযায়ী দুই এখানে একমাত্র সত্তার বাইরের প্রতিটি সংখ্যার প্রতিনিধি।"
+          },
+          {
+            "en": "Al-Qurtubi sets the readings side by side and leaves them there, and so does this page. What both share can be seen in the verse itself: the prohibition is framed as a count. The listener is not first given a definition of a god and then told to keep one. He is told that the number of gods he may take is not two, and the very next clause gives the number that remains.",
+            "bn": "কুরতুবী ব্যাখ্যাগুলো পাশাপাশি রেখে দেন, কোনোটির পক্ষ নেন না। এখানেও তা-ই রাখা হলো। তবে দুই ব্যাখ্যাতেই যা এক, তা আয়াতের ভেতরেই দেখা যায়: নিষেধটা এসেছে গণনার আকারে। শ্রোতাকে আগে ইলাহের সংজ্ঞা শিখিয়ে তারপর একটি রাখতে বলা হয়নি। তাকে বলা হয়েছে, যত ইলাহ সে নিতে পারে তার সংখ্যা দুই নয়। আর ঠিক পরের বাক্যাংশই জানিয়ে দেয়, কোন সংখ্যাটা বাকি থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Take Is to Worship",
+          "bn": "গ্রহণ করা মানে ইবাদত করা"
+        },
+        "p": [
+          {
+            "en": "What does it mean to take a god? The commentators answer in terms of worship. At-Tabari's paraphrase runs: do not take a partner for Me, O people, and do not worship two objects of worship, for if you worship another along with Me you have made a partner for Me, and I have no partner. Al-Muyassar says it in one line: do not worship two gods. As-Sa'di glosses the prohibition as making a partner for Him in His ilahiyya, His godhood.",
+            "bn": "ইলাহ গ্রহণ করা মানে কী? তাফসীরকারেরা উত্তর দেন ইবাদতের ভাষায়। তাবারীর ব্যাখ্যা এরকম: হে মানুষ, আমার জন্য কোনো শরীক বানিয়ো না, দুই মাবুদের ইবাদত করো না। কেননা আমার সঙ্গে অন্য কারও ইবাদত করলে তোমরা আমার শরীক বানালে, অথচ আমার কোনো শরীক নেই। মুয়াসসার একটি বাক্যেই সারেন: দুই ইলাহের ইবাদত করো না। সা'দী নিষেধটার ব্যাখ্যা দেন এভাবে: তাঁর উলূহিয়্যাতে, অর্থাৎ তাঁর ইলাহ হওয়ার মর্যাদায়, কাউকে শরীক বানানো।"
+          },
+          {
+            "en": "On these readings a second god does not have to be called a god. At-Tabari's reasoning runs from the act to its name: whoever worships another along with Allah has, by that act, made a partner for Him, whatever he calls it and however he explains it to himself. The verse says take, not believe in. What is forbidden is something done, and the commentators locate it where a servant directs the worship that belongs to Allah.",
+            "bn": "এই ব্যাখ্যাগুলো অনুযায়ী দ্বিতীয় ইলাহকে ইলাহ নামে ডাকতে হয় না। তাবারীর যুক্তি কাজ থেকে নামের দিকে যায়: আল্লাহর সঙ্গে যে অন্য কারও ইবাদত করে, সে ওই কাজের মাধ্যমেই তাঁর শরীক বানিয়ে ফেলল। সে তাকে যে নামেই ডাকুক, নিজেকে যেভাবেই বোঝাক। আয়াত বলছে 'গ্রহণ করো না', 'বিশ্বাস করো না' নয়। নিষেধটা একটা কাজের উপর। তাফসীরকারেরা সেটাকে খুঁজে পান সেখানে, যেখানে বান্দা আল্লাহর প্রাপ্য ইবাদত অন্যদিকে ফিরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Oneness as the Ground",
+          "bn": "একত্বই যেখানে ভিত্তি"
+        },
+        "p": [
+          {
+            "en": "Innama huwa ilahun wahid: He is only one God. Al-Qurtubi says the clause means His holy essence, and that rational and scriptural proof of His oneness has already been set out. He refers the reader back to his comment in Surat al-Baqarah, and to his treatment of the name al-Wahid in his commentary on the divine names. At-Tabari paraphrases the clause as one god and one object of worship, and then lets the speaker name Himself: and I am that One.",
+            "bn": "ইন্নামা হুয়া ইলাহুঁও ওয়াহিদ: তিনি তো একমাত্র ইলাহ। কুরতুবী বলেন, এ বাক্যাংশে বোঝানো হয়েছে তাঁর পবিত্র সত্তাকে। তাঁর একত্বের পক্ষে বুদ্ধিভিত্তিক ও শরীআতভিত্তিক দলিল আগেই দাঁড়িয়ে গেছে। পাঠককে তিনি ফেরত পাঠান সূরা বাকারায় তাঁর আগের আলোচনায়, আর আল্লাহর নামসমূহের ব্যাখ্যায় 'আল-ওয়াহিদ' নাম নিয়ে লেখা অংশে। তাবারী বাক্যাংশটা ব্যাখ্যা করেন: একজন ইলাহ, একজন মাবুদ। তারপর বক্তা নিজেই নিজের পরিচয় দেন: আর আমিই সেই একজন।"
+          },
+          {
+            "en": "As-Sa'di turns the clause into an argument. Allah, he says, commands that He alone be worshipped, without partner, and proves it from His being alone in giving blessings and alone in oneness. He is one in the great attributes and alone in every act. So, as He is one in His essence, His names, His attributes and His acts, make Him one in your worship. In this reading the oneness the verse states is the ground, and the worship it asks for is what stands on it.",
+            "bn": "সা'দী বাক্যাংশটাকে একটা যুক্তিতে রূপ দেন। তিনি বলেন, আল্লাহ আদেশ দিচ্ছেন কেবল তাঁরই ইবাদত করতে, কোনো শরীক ছাড়া। আর এর দলিল দিচ্ছেন এ দিয়ে যে নিয়ামত দেওয়ায় তিনি একা, একত্বেও তিনি একা। মহান গুণাবলিতে তিনি অদ্বিতীয়, সব কাজে তিনি একক। কাজেই সত্তায়, নামে, গুণে ও কাজে তিনি যেমন একমাত্র, তেমনি ইবাদতেও তাঁকে একমাত্র করে নাও। এ পাঠে আয়াতে বলা একত্ব হলো ভিত্তি, আর যে ইবাদত চাওয়া হচ্ছে তা দাঁড়িয়ে আছে সেই ভিত্তির উপর।"
+          },
+          {
+            "en": "Ibn Kathir reaches the same end by a shorter road. Allah tells, he writes, that there is no god but He, and that worship befits none but Him alone, without partner, for He is the owner of everything, its creator and its Lord. The Arabic and the abridged English agree on that summary. The surah has said this once already: 16:22 opens with ilahukum ilahun wahid, your god is one God, and that verse's page sets out what it means. Here the same truth comes back as a command.",
+            "bn": "ইবন কাসীর একই জায়গায় পৌঁছান আরও ছোট পথে। তিনি লেখেন, আল্লাহ জানাচ্ছেন, তিনি ছাড়া কোনো ইলাহ নেই, আর ইবাদত শোভা পায় কেবল তাঁরই, কোনো শরীক ছাড়া। কেননা তিনিই সবকিছুর মালিক, স্রষ্টা ও রব। আরবি মূল আর সংক্ষিপ্ত ইংরেজি অনুবাদ এই সারকথায় একমত। সূরাটি কথাটা আগে একবার বলেছে: ১৬:২২ শুরু হয় ইলাহুকুম ইলাহুঁও ওয়াহিদ দিয়ে, তোমাদের ইলাহ একমাত্র ইলাহ। সে আয়াতের পাতায় এর অর্থ খুলে বলা আছে। এখানে একই সত্য ফিরে আসে হুকুমের রূপে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken Of, Then Speaking",
+          "bn": "যাঁর কথা, তিনিই বক্তা"
+        },
+        "p": [
+          {
+            "en": "Read the clauses in order and the voice changes. The verse opens with a report: Allah has said. The quoted words then speak of Allah as He: innama huwa, He is only one God. And then, with no new introduction, the speaker says Me: fa-iyyaya, so Me. The One who was spoken of in the third person is the One who now speaks in the first. The English translation marks the He with a bracket, so that the reader knows whom it means.",
+            "bn": "বাক্যাংশগুলো ক্রম ধরে পড়লে দেখা যায়, কণ্ঠ বদলে যাচ্ছে। আয়াত শুরু হয় একটা বিবরণে: আল্লাহ বলেছেন। উদ্ধৃত কথায় আল্লাহর কথা আসে 'তিনি' হিসেবে: ইন্নামা হুয়া, তিনি তো একমাত্র ইলাহ। তারপর নতুন কোনো ভূমিকা ছাড়াই বক্তা বলেন 'আমাকে': ফাইয়্যায়া। যাঁর কথা এতক্ষণ বলা হচ্ছিল, এখন তিনিই নিজে কথা বলছেন। ইংরেজি অনুবাদে 'হি' শব্দের পরে বন্ধনী দিয়ে জানিয়ে দেওয়া হয়েছে তিনি কে।"
+          },
+          {
+            "en": "At-Tabari's paraphrase joins the two in a single sentence: He is one god and one worshipped, and I am that One. None of the fetched commentaries names this turn or builds a rule on it, so this page does not either. What the reader can see without a technical term is its effect. A statement about God, which a person might hold at arm's length as an idea, becomes the voice of God Himself, addressing the listener and asking for something.",
+            "bn": "তাবারীর ব্যাখ্যা দুটিকে একটি বাক্যে জুড়ে দেয়: তিনি একজন ইলাহ, একজন মাবুদ, আর আমিই সেই একজন। আনা তাফসীরগুলোর কোনোটিই এই মোড়ের কোনো পারিভাষিক নাম দেয় না, এর উপর কোনো নিয়মও দাঁড় করায় না। তাই এখানেও তা করা হলো না। তবে পরিভাষা ছাড়াই পাঠক এর প্রভাবটা দেখতে পান। আল্লাহ সম্পর্কে একটা কথা মানুষ দূর থেকে একটা ধারণা হিসেবে ধরে রাখতে পারে। সেই কথাই হয়ে ওঠে স্বয়ং আল্লাহর কণ্ঠ, যা শ্রোতাকে সরাসরি সম্বোধন করে কিছু চাইছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Kept for One",
+          "bn": "ভয় শুধু একজনের জন্য"
+        },
+        "p": [
+          {
+            "en": "Fa-iyyaya fa-rhabun: so Me, fear Me. In the Arabic the word Me stands before the verb, and al-Muyassar's paraphrase states the exclusiveness outright: fear Me, duna siwaya, and none besides Me. Al-Qurtubi glosses the verb in one word, khafun, fear Me, and again refers back to what he has already written in al-Baqarah. The translation printed above gives the clause as so fear only Me, and the commentators fetched here read it the same way.",
+            "bn": "ফাইয়্যায়া ফারহাবূন: কাজেই আমাকে, আমাকেই ভয় করো। আরবিতে 'আমাকে' শব্দটি ক্রিয়ার আগে বসেছে। মুয়াসসারের ব্যাখ্যা এর একচেটিয়া ভাবটা সরাসরি বলে দেয়: আমাকে ভয় করো, দূনা সিওয়ায়া, আমি ছাড়া আর কাউকে নয়। কুরতুবী ক্রিয়াটার অর্থ দেন একটি শব্দে: খাফূন, আমাকে ভয় করো। আর এখানেও তিনি পাঠককে বাকারায় তাঁর আগের লেখার দিকে ফেরত পাঠান। উপরের অনুবাদও বাক্যাংশটাকে 'কেবল আমাকেই ভয় করো' অর্থে নিয়েছে, আর এখানে আনা তাফসীরগুলোও একইভাবে পড়ে।"
+          },
+          {
+            "en": "At-Tabari ties the fear to a consequence. Fear Me, he paraphrases, and guard against My punishment for your disobeying Me, if you disobey Me and worship other than Me, or set up a partner in your worship of Me. The fear the verse asks for is not a shapeless dread. In his reading it is the fear of the One who commands and forbids, whose punishment follows disobedience, and above all the disobedience of giving His worship to another.",
+            "bn": "তাবারী ভয়টাকে একটা পরিণামের সঙ্গে বাঁধেন। তাঁর ব্যাখ্যায়: আমাকে ভয় করো, আমার নাফরমানি করলে আমার যে শাস্তি আসবে তা থেকে বাঁচো। অর্থাৎ যদি তোমরা আমার অবাধ্য হও আর আমাকে ছেড়ে অন্যের ইবাদত করো, কিংবা আমার ইবাদতে কাউকে শরীক করো। আয়াত যে ভয় চায় তা আকারহীন কোনো আতঙ্ক নয়। তাবারীর পাঠে এ সেই একমাত্র সত্তার ভয়, যিনি আদেশ দেন, নিষেধ করেন, আর নাফরমানির পরে যাঁর শাস্তি আসে। সবচেয়ে বড় নাফরমানি হলো তাঁর প্রাপ্য ইবাদত অন্যকে দেওয়া।"
+          },
+          {
+            "en": "As-Sa'di widens the fear into a whole life of obedience. Fear Me, he glosses, comply with My command and avoid what I forbid, without associating with Me anything of the created things, for all of them belong to Allah as His possession. That last clause is his reason. Whatever a person might be tempted to fear beside Allah is itself owned by Him. 16:50 has just shown the angels fearing their Lord above them, and here the human listener is asked for the same fear.",
+            "bn": "সা'দী ভয়টাকে ছড়িয়ে দেন গোটা আনুগত্যের জীবনে। তাঁর ব্যাখ্যা: আমাকে ভয় করো, আমার আদেশ মানো, আমার নিষেধ এড়িয়ে চলো, সৃষ্টির কোনো কিছুকে আমার শরীক না করে। কেননা সৃষ্টির সবই আল্লাহর মালিকানাধীন। শেষ কথাটাই তাঁর যুক্তি। আল্লাহর পাশে মানুষ যাকেই ভয় করতে চায়, সে নিজেই তাঁর মালিকানায়। ১৬:৫০ আয়াত এইমাত্র দেখিয়েছে, ফেরেশতারা উপরে থাকা তাদের রবকে ভয় করে। এখানে মানুষ শ্রোতার কাছে সেই একই ভয় চাওয়া হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Commentaries Go Quiet",
+          "bn": "যেখানে তাফসীরগুলো চুপ"
+        },
+        "p": [
+          {
+            "en": "No commentary fetched for this verse attaches a hadith to it, and none gives an occasion of revelation, so this page quotes no narration. Al-Baghawi, in the text fetched, reproduces the verse with no comment of his own. Ma'arif al-Qur'an treats 16:47 to 16:56 as one group, and its remarks there concern the close of 16:47, that your Lord is Kind and Merciful. It says nothing particular about this verse, and nothing from it is used here.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করে না, কোনো শানে নুযূলও দেয় না। তাই এখানে কোনো বর্ণনা উদ্ধৃত করা হলো না। আনা পাঠে বাগাভী আয়াতটি শুধু উল্লেখ করেন, নিজের কোনো মন্তব্য যোগ করেন না। মাআরিফুল কুরআন ১৬:৪৭ থেকে ১৬:৫৬ পর্যন্ত আয়াতগুলোকে একটি দল হিসেবে আলোচনা করে। সেখানে তার কথা ১৬:৪৭ আয়াতের শেষাংশ নিয়ে, তোমাদের রব অতি দয়ার্দ্র, পরম দয়ালু। এ আয়াত নিয়ে আলাদা কিছু সে বলে না, তাই তা থেকে এখানে কিছু নেওয়া হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English groups 16:51 to 16:55, and gives this verse only the summary quoted above before turning to the word wasiban in 16:52. Those readings, and the cry for help in 16:53, are set out on the 16:53 page and are not retold here. The passage then moves, in 16:54 and 16:55, to a party who return to associating partners once harm is lifted from them, and 16:55 has a page of its own.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি অনুবাদ ১৬:৫১ থেকে ১৬:৫৫ পর্যন্ত আয়াত একসঙ্গে আলোচনা করে। এ আয়াতকে সে শুধু উপরে উদ্ধৃত সারকথাটুকু দেয়, তারপর চলে যায় ১৬:৫২ আয়াতের 'ওয়াসিবা' শব্দে। সেই ব্যাখ্যাগুলো আর ১৬:৫৩ আয়াতের সাহায্যের আর্তনাদ ১৬:৫৩ আয়াতের পাতায় খুলে বলা আছে, এখানে আর বলা হলো না। এরপর ১৬:৫৪ ও ১৬:৫৫ আয়াতে প্রসঙ্গ যায় এমন একদল মানুষের দিকে, যারা বিপদ কেটে গেলেই আবার শরীক করতে শুরু করে। ১৬:৫৫ আয়াতের আলাদা পাতা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivals Nearer Than Idols",
+          "bn": "মূর্তির চেয়েও কাছের প্রতিদ্বন্দ্বী"
+        },
+        "p": [
+          {
+            "en": "The commentators read take as worship and the fear as the fear of disobeying, and that pairing is where the verse reaches the reader's own day. What follows is reflection, not a ruling any of them gives. As-Sa'di's gloss, obey My command and avoid what I forbid without associating any created thing with Me, invites an honest look at the moments when a command of Allah was set aside. Whom or what was I afraid of at that moment?",
+            "bn": "তাফসীরকারেরা 'গ্রহণ করা'কে পড়েন ইবাদত হিসেবে, আর ভয়কে পড়েন নাফরমানির ভয় হিসেবে। এই জোড়ার মধ্য দিয়েই আয়াতটি পাঠকের নিজের দিনে এসে পৌঁছায়। এরপর যা আসছে তা চিন্তার কথা, তাঁদের কারও দেওয়া ফতোয়া নয়। সা'দীর ব্যাখ্যা, আমার আদেশ মানো, নিষেধ এড়াও, সৃষ্টির কোনো কিছুকে আমার শরীক না করে, আমাদের একটা সৎ প্রশ্নের সামনে দাঁড় করায়। যখন আল্লাহর কোনো হুকুম আমি পাশে সরিয়ে রেখেছিলাম, সেই মুহূর্তে আমি কাকে বা কীসের ভয় পাচ্ছিলাম?"
+          },
+          {
+            "en": "Sometimes the answer is a person: an employer whose displeasure could cost a living, a relative whose anger would be hard to bear, a circle of friends whose laughter would sting. Sometimes it is a loss of money, standing or comfort. None of these is called a god, and none receives a prostration. This page does not give that fear a legal name, and the commentaries fetched here do not either. Still, the verse's question is worth putting to oneself: whose fear sits nearest to His in my heart?",
+            "bn": "কখনো উত্তর হয় কোনো মানুষ: এমন মালিক, যার অসন্তুষ্টিতে রুজি হারানোর ভয়; এমন আত্মীয়, যার রাগ সহ্য করা কঠিন; এমন বন্ধুমহল, যাদের হাসি গায়ে লাগে। কখনো উত্তর হয় কোনো ক্ষতি, টাকা, মর্যাদা বা আরামের। এদের কাউকে ইলাহ বলা হয় না, কাউকে সিজদাও করা হয় না। এখানে সেই ভয়কে কোনো শরয়ি নাম দেওয়া হচ্ছে না, আনা তাফসীরগুলোও দেয় না। তবু আয়াতের প্রশ্নটা নিজেকে করা যায়: আমার অন্তরে আল্লাহর ভয়ের সবচেয়ে কাছে কার ভয় বসে আছে?"
+          },
+          {
+            "en": "As-Sa'di's reason gives the answer its footing. All created things belong to Allah as His possession. The employer, the relative, the friends and the feared loss are all within what He owns, and 16:52 says that everything in the heavens and the earth is His. To fear Him alone does not mean ceasing to care about people. It means knowing where every power over me finally rests, and letting that knowledge decide what I do.",
+            "bn": "সা'দীর দেওয়া কারণই এ প্রশ্নের উত্তরে পায়ের নিচে মাটি দেয়। সৃষ্টির সবকিছু আল্লাহর মালিকানাধীন। মালিক, আত্মীয়, বন্ধুরা, আর যে ক্ষতির ভয়, সবই তাঁর মালিকানার ভেতরে। ১৬:৫২ আয়াতও বলে, আসমান ও জমিনে যা আছে সবই তাঁর। কেবল তাঁকে ভয় করার মানে মানুষের প্রতি যত্ন ছেড়ে দেওয়া নয়। এর মানে জানা যে আমার উপর যত ক্ষমতা আছে, সবের শেষ ঠিকানা কোথায়। তারপর সেই জানাটাকেই ঠিক করতে দেওয়া, আমি কী করব।"
+          },
+          {
+            "en": "In the paraphrase of at-Tabari and al-Muyassar this verse speaks to all of Allah's servants, and it is no tool for labelling anyone else. It describes what it describes and licenses nothing against any living person or community. Its demand points inward, in three steps: a count, one and not two; a voice, Me; and a fear kept for that One alone. The angels of 16:50 already live it, and the listener is invited to stand with them.",
+            "bn": "তাবারী ও মুয়াসসারের ব্যাখ্যায় এ আয়াত আল্লাহর সব বান্দাকে উদ্দেশ করে বলা। অন্য কারও গায়ে তকমা লাগানোর হাতিয়ার এটা নয়। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর দাবি ভেতরের দিকে, তিনটি ধাপে: একটা গণনা, একমাত্র, দুই নয়; একটা কণ্ঠ, 'আমাকে'; আর সেই একজনের জন্যই রাখা ভয়। ১৬:৫০ আয়াতের ফেরেশতারা আগে থেকেই এভাবে চলে। শ্রোতাকে ডাকা হচ্ছে তাদের পাশে দাঁড়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "16:53": {
     "sections": [
       {
