@@ -323,6 +323,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Past the Useful",
+          "bn": "উপকারের পরে সাত শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-lakum fiha jamalun hina turihuna wa-hina tasrahun: and for you in them is beauty, when you bring them home in the evening and when you send them out in the morning. Seven Arabic words, set inside a roll of gifts. Surah an-Nahl opens with Allah's command and the creation of the heavens and earth (16:1 to 16:3), then man from a drop (16:4), then the grazing livestock (16:5), which give warmth, other benefits and food. This verse adds a gift of another kind, neither worn nor eaten.",
+            "bn": "ওয়া লাকুম ফীহা জামালুন হীনা তুরীহূনা ওয়া হীনা তাসরাহূন: আর তোমাদের জন্য তাতে আছে সৌন্দর্য, যখন সন্ধ্যায় সেগুলোকে ঘরে ফিরিয়ে আনো আর যখন সকালে চরাতে পাঠাও। আরবিতে মাত্র সাতটি শব্দ, নিয়ামতের এক লম্বা তালিকার ভেতরে বসানো। সূরা নাহল শুরু হয় আল্লাহর নির্দেশ আর আসমান-যমীনের সৃষ্টি দিয়ে (১৬:১ থেকে ১৬:৩)। তারপর আসে এক ফোঁটা থেকে মানুষের সৃষ্টি (১৬:৪), তারপর চতুষ্পদ পশু (১৬:৫), যা দেয় উষ্ণতা, নানা উপকার আর খাবার। এ আয়াত যোগ করে ভিন্ন ধরনের এক দান। তা গায়েও দেওয়া যায় না, খাওয়াও যায় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why the list begins with these animals: the Qur'an's first listeners were Arabs whose economic life depended on camels, cows and goats. After warmth and food, it says, the passage names a further benefit, suited to the Arab taste of that time. The verse also keeps the address of 16:5: lakum, for you. The beauty lives in the animals, yet it is named as something given to the people who keep them. Then 16:7 returns to use, the loads they carry; this article only points there.",
+            "bn": "তালিকাটা কেন এই পশুগুলো দিয়ে শুরু, মাআরিফুল কুরআন তার কারণ বলে। কুরআনের প্রথম শ্রোতারা ছিল আরব, আর তাদের জীবিকা চলত উট, গরু আর ছাগলের উপর। উষ্ণতা আর খাবারের পর আয়াতটি আরেকটি উপকারের কথা তোলে, যা সে যুগের আরবদের রুচির সঙ্গে মিলত, এ কথাও মাআরিফুল কুরআনের। সম্বোধনটাও ১৬:৫ আয়াতের মতোই থাকে: লাকুম, তোমাদের জন্য। সৌন্দর্য থাকে পশুর গায়ে, কিন্তু দান হিসেবে তার নাম নেওয়া হয় যারা পশু পালে তাদের জন্য। এরপর ১৬:৭ আয়াত আবার ফিরে যায় কাজের কথায়, পশুরা যে বোঝা বয়ে নেয় সেখানে। এ লেখা সেদিকে শুধু ইঙ্গিত করে রাখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Adornment That Gladdens",
+          "bn": "যে সাজ মন খুশি করে"
+        },
+        "p": [
+          {
+            "en": "What is the jamal the verse speaks of? The commentators answer almost in one voice. Ibn Kathir defines it as zinah, adornment, and the English abridgement of his work puts it the same way: their beauty is a kind of adornment. Al-Baghawi glosses the word with that single term, zinah. The Muyassar adds the feeling that goes with it: an adornment that brings happiness to you when you return the animals to their homes in the evening and when you take them out to pasture in the morning.",
+            "bn": "আয়াতে যে জামালের কথা, সেটা আসলে কী? তাফসীরকারেরা প্রায় এক সুরে উত্তর দেন। ইবন কাসীর এর অর্থ করেন যীনাহ, অর্থাৎ সাজ বা শোভা। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা: পশুগুলোর সৌন্দর্য এক ধরনের সাজ। বাগাভী শব্দটির ব্যাখ্যায় শুধু একটি শব্দই বলেন, যীনাহ। মুয়াসসার এর সঙ্গে যোগ করে অনুভূতিটুকু। তার ভাষায়, এ এমন সাজ যা তোমাদের মনে খুশি এনে দেয়, যখন সন্ধ্যায় পশুগুলোকে তাদের আস্তানায় ফিরিয়ে আনো আর সকালে চরাতে বের করো।"
+          },
+          {
+            "en": "Al-Qurtubi gives two senses: jamal is what a person beautifies and adorns himself with, and jamal is husn, good looks. He records the forms from al-Kisa'i: a man is jamil, a woman jamila or jamla'. He also cites a half-line of Abu Dhu'ayb, jamalaka ayyuha l-qalbu l-qarih, and explains it: hold to your composure and your modesty, O wounded heart, and do not grieve in an ugly way. So the word can name a person's bearing as well as a face. The verse uses it for animals seen with the eye.",
+            "bn": "কুরতুবী শব্দটির দুটি অর্থ দেন। জামাল হলো তা, যা দিয়ে মানুষ নিজেকে সাজায় ও শোভিত করে। আবার জামাল মানে হুসন, দেখতে সুন্দর হওয়া। কিসাঈ থেকে তিনি শব্দের রূপগুলোও তুলে ধরেন: সুন্দর পুরুষ জামীল, সুন্দরী নারী জামীলা বা জামলা। আবু যুআইবের একটি পঙক্তির অংশও তিনি আনেন, জামালাকা আইয়ুহাল কালবুল কারীহ, এবং ব্যাখ্যা করেন: হে আহত হৃদয়, নিজের সংযম আর লজ্জাবোধ ধরে রাখো, কুৎসিতভাবে ভেঙে পড়ো না। অর্থাৎ শব্দটি চেহারার মতো মানুষের আচরণের সৌন্দর্যও বোঝাতে পারে। আয়াতটি অবশ্য তা ব্যবহার করেছে চোখে দেখা পশুর বেলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Form, Character, Then Deeds",
+          "bn": "গড়ন, চরিত্র, তারপর কাজ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then passes on a division from those he calls our scholars. Beauty lies in three places: in form and the make of the body, in inner character, and in deeds. Beauty of form is something the eye perceives and passes to the heart as harmonious, so the soul is drawn to it without knowing why. Beauty of character is having praised qualities: knowledge, wisdom, justice, chastity, holding back anger and wanting good for everyone. Beauty of deeds is that they serve people's welfare, bringing them benefit and turning harm away.",
+            "bn": "এরপর কুরতুবী তুলে ধরেন একটি ভাগ, যা তিনি নেন 'আমাদের আলেমগণ' থেকে। সৌন্দর্য থাকে তিনটি জায়গায়: চেহারা ও দেহের গড়নে, ভেতরের চরিত্রে, আর কাজে। গড়নের সৌন্দর্য চোখে ধরা পড়ে, আর চোখ তা হৃদয়ে পৌঁছে দেয় সুসংগত এক রূপ হিসেবে। মন তখন তার প্রতি টান অনুভব করে, অথচ কেন টানছে তা জানে না। চরিত্রের সৌন্দর্য হলো প্রশংসনীয় গুণ থাকা: ইলম, প্রজ্ঞা, ন্যায়, পবিত্রতা, রাগ সংবরণ আর সবার কল্যাণ চাওয়া। কাজের সৌন্দর্য হলো কাজটা মানুষের কল্যাণে লাগে, তাদের উপকার আনে আর ক্ষতি সরিয়ে দেয়।"
+          },
+          {
+            "en": "Then he places the verse within that scheme. The beauty of livestock and riding animals, he says, is beauty of form: seen by the eyes and agreeing with the inner sight, al-basa'ir. His list does not rank the three, and the verse speaks only of the first. A reader may still take the scheme as a mirror. The sight of a healthy flock at dusk pleases anyone who sees it; the other two kinds of beauty are the ones a person has to build in himself, by what he knows and what he does.",
+            "bn": "তারপর তিনি আয়াতটিকে এই ভাগের মধ্যে বসান। তাঁর কথায়, গবাদিপশু আর বাহনের পশুর সৌন্দর্য গড়নের সৌন্দর্য। চোখ তা দেখে, আর অন্তর্দৃষ্টি, যাকে তিনি বলেন বাসাইর, তাতে সায় দেয়। তিনটির মধ্যে কোনটি বড়, কুরতুবী সে ক্রম দেননি, আর আয়াত কথা বলে শুধু প্রথমটি নিয়ে। তবু পাঠক এই ভাগটিকে আয়না হিসেবে নিতে পারেন। সন্ধ্যায় সুস্থ-সবল পশুর পাল ফিরতে দেখলে যে-কারও চোখ জুড়ায়। বাকি দুই সৌন্দর্য কিন্তু মানুষকে নিজের ভেতরে গড়ে তুলতে হয়, তার জ্ঞান আর তার কাজ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Homecoming and Setting Out",
+          "bn": "ঘরে ফেরা আর চরতে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "The two verbs carry the herder's day. At-Tabari explains turihuna as bringing the animals back in the evening from their grazing grounds to their murah, the shelters where they settle for the night. That, he says, is why the place is called al-murah: they are brought back to it in the evening and stay there. The verb is araha, to bring the flock home at evening. Al-Baghawi says the same and names the place as their mabarik, the spots where they kneel and settle.",
+            "bn": "দুটি ক্রিয়ার মধ্যেই রাখালের গোটা দিনটা ধরা আছে। তাবারী তুরীহূনার ব্যাখ্যা দেন এভাবে: সন্ধ্যায় পশুগুলোকে চারণভূমি থেকে তাদের মুরাহে ফিরিয়ে আনা, অর্থাৎ যেখানে তারা রাতে আশ্রয় নেয়। তিনি বলেন, এ কারণেই জায়গাটির নাম আল-মুরাহ, কেননা সন্ধ্যায় সেখানে তাদের ফিরিয়ে আনা হয় আর তারা সেখানেই থাকে। মূল ক্রিয়া আরাহা, সন্ধ্যাবেলা পাল ঘরে ফেরানো। বাগাভীও একই কথা বলেন। তিনি জায়গাটিকে বলেন মাবারিক, যেখানে পশুরা হাঁটু গেড়ে বসে বিশ্রাম নেয়।"
+          },
+          {
+            "en": "Tasrahun is the morning half. At-Tabari explains it as taking them out at dawn from their shelter to their pastures; the root is s-r-h, and the same root is used when the animals themselves go out to graze. He sums it up: sarh is in the morning, and iraha in the evening. Al-Qurtubi notes the same double use. One says sarahtu l-ibil when one takes the camels to pasture in the morning and lets them loose there, and sarahat when they go by themselves; the transitive and the intransitive have one form.",
+            "bn": "তাসরাহূন দিনের সকালবেলার অংশ। তাবারীর ব্যাখ্যায় এর মানে ভোরে পশুগুলোকে আশ্রয় থেকে বের করে চারণভূমিতে নিয়ে যাওয়া। শব্দটির ধাতু স-র-হ, আর পশুরা নিজেরা চরতে বের হলেও একই ধাতুর ক্রিয়া বলা হয়। তিনি এক কথায় সারাংশ টানেন: সারহ হয় সকালে, ইরাহা সন্ধ্যায়। কুরতুবীও শব্দটির এই দ্বৈত ব্যবহারের কথা বলেন। কেউ ভোরে উট চারণভূমিতে নিয়ে গিয়ে ছেড়ে দিলে বলে সারাহতুল ইবিল। আবার উটগুলো নিজেরা গেলেও বলা হয় সারাহাত। সকর্মক আর অকর্মক, দুই ব্যবহারেরই রূপ এক।"
+          },
+          {
+            "en": "As-Sa'di reads the pair through the animals' state rather than the clock: the time of their rest and stillness, and the time of their movement and going out. Taken together, the commentators show a verse that fixes beauty to the two ordinary hinges of a herding day, coming home and setting out. Nothing rare is named here: no festival, no market, no single striking sight. The gift is placed in the routine the owner sees twice a day, every day.",
+            "bn": "সা'দী জোড়াটিকে পড়েন সময় দিয়ে নয়, পশুদের অবস্থা দিয়ে। একটি তাদের বিশ্রাম আর স্থির থাকার সময়, অন্যটি তাদের চলাফেরা আর বেরিয়ে পড়ার সময়। তাফসীরকারদের কথা মিলিয়ে দেখলে বোঝা যায়, আয়াতটি সৌন্দর্যকে বেঁধে দিয়েছে রাখালের দিনের দুটি সাধারণ মুহূর্তের সঙ্গে: ঘরে ফেরা আর বেরিয়ে পড়া। এখানে কোনো দুর্লভ জিনিসের নাম নেই। কোনো উৎসব নেই, হাট নেই, একবার দেখার মতো চমকপ্রদ কোনো দৃশ্যও নেই। দানটা রাখা আছে সেই রোজকার রুটিনে, যা মালিক প্রতিদিন দুবার দেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Dusk Is Named First",
+          "bn": "সন্ধ্যার কথা কেন আগে"
+        },
+        "p": [
+          {
+            "en": "The day runs from morning to evening, yet the verse names the evening return first. Qatadah's answer comes in two chains in at-Tabari. In one he says: that is the most wonderful it can be, when they come back with great udders and tall humps; and when you send them out, that is when they go out to graze. In the other: when they come back, they are as large in their humps and as fine in their udders as they ever are.",
+            "bn": "দিন শুরু হয় সকালে, শেষ হয় সন্ধ্যায়। অথচ আয়াতটি আগে বলে সন্ধ্যায় ফেরার কথা। তাবারী দুটি সনদে কাতাদার জবাব এনেছেন। একটিতে কাতাদা বলেন, সবচেয়ে মনোহর দৃশ্য তখনই, যখন পশুগুলো বড় বড় ওলান আর উঁচু কুঁজ নিয়ে ফেরে। আর 'যখন চরাতে পাঠাও' মানে যখন তারা চরতে বের হয়। অন্য সনদে তাঁর কথা: ফেরার সময় তাদের কুঁজ থাকে সবচেয়ে বড়, ওলান থাকে সবচেয়ে সুন্দর।"
+          },
+          {
+            "en": "Ibn Kathir describes the hour of return in the same terms: at that time the animals are fullest in the flanks, greatest in the udders and highest in the humps. The English abridgement of his work renders it as flanks grown fat, udders filled with milk and humps grown bigger. Al-Qurtubi relays the reason more fully, naming Qatadah for it: when they come home their beauty is at its fullest, their worth looks greatest and hearts are drawn to them, because they are then at their largest in hump and udder.",
+            "bn": "ফেরার মুহূর্তের ছবি ইবন কাসীরও আঁকেন একইভাবে। তখন পশুগুলোর পেটের দুই পাশ সবচেয়ে ভরা, ওলান সবচেয়ে বড়, কুঁজ সবচেয়ে উঁচু। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে: পেটের দুই পাশ মোটা হয়ে ওঠে, ওলান দুধে ভরে যায়, কুঁজ বড় হয়। কুরতুবী কারণটি আরও খুলে বলেন, আর কথাটি কাতাদার বলে উল্লেখ করেন। পশুগুলো ঘরে ফিরলে তাদের সৌন্দর্য পূর্ণ হয়, তাদের কদর সবচেয়ে বড় দেখায়, আর মন তাদের দিকে টানে। কারণ তখনই তাদের কুঁজ আর ওলান সবচেয়ে বড় থাকে।"
+          },
+          {
+            "en": "From this al-Qurtubi draws the point about order: for this meaning the return was placed before the going out, because their milk is then complete and the soul is glad of them at that hour; and Allah knows best. Al-Baghawi gives a reason close to it: the evening comes first because the benefits are taken from the animals after they return, and the owner is most pleased with them when they come home. The readings do not compete. Each says the hour of return is the hour of fullness.",
+            "bn": "এখান থেকেই কুরতুবী ক্রমের ব্যাপারটি টানেন। এ কারণেই বের হওয়ার আগে ফেরার কথা এসেছে, কেননা তখন তাদের দুধ পূর্ণ থাকে আর সে সময় মন তাদের দেখে খুশি হয়। শেষে তিনি বলেন, আল্লাহই ভালো জানেন। বাগাভীর কারণটিও কাছাকাছি। তাঁর মতে সন্ধ্যার কথা আগে এসেছে, কারণ পশুর কাছ থেকে উপকার নেওয়া হয় ফেরার পরে, আর ফিরে এলেই মালিক তাদের নিয়ে সবচেয়ে খুশি থাকে। এসব ব্যাখ্যার মধ্যে কোনো বিরোধ নেই। সবাই একই কথা বলেন: ফেরার সময়টাই পূর্ণতার সময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Beauty, After All",
+          "bn": "সৌন্দর্যটা আসলে কার"
+        },
+        "p": [
+          {
+            "en": "Some commentators look past the animals to the people around them. Al-Qurtubi relays from as-Suddi that part of their beauty is their number, and people saying when they see them: these are so-and-so's flocks. Ma'arif al-Qur'an makes a similar observation about that society: when the animals went out in the morning and came back at dusk, they became silent spokesmen of the strength and pride of their owners. Both describe how the verse's first listeners felt about their herds.",
+            "bn": "কোনো কোনো তাফসীরকার পশুর বাইরে তাকান, চারপাশের মানুষের দিকে। কুরতুবী সুদ্দী থেকে বর্ণনা করেন, পশুর সৌন্দর্যের একটা অংশ তাদের সংখ্যায়। আরেকটা অংশ লোকের সেই কথায়, যা তারা পাল দেখে বলে: এ তো অমুকের পশু। সে সমাজ নিয়ে মাআরিফুল কুরআনও প্রায় একই কথা বলে। সকালে বের হওয়া আর সন্ধ্যায় ফেরার সময় পশুগুলো হয়ে উঠত মালিকের শক্তি আর গর্বের নীরব মুখপাত্র। দুটি কথাই বর্ণনা করে, আয়াতের প্রথম শ্রোতারা নিজেদের পশুপাল নিয়ে কী অনুভব করত।"
+          },
+          {
+            "en": "As-Sa'di makes a quieter point. None of this beauty returns to the animals themselves, he says; it is you who adorn yourselves with them, as you adorn yourselves with your clothes, your children and your wealth, and you take delight in that. A camel does not know it is handsome. The pleasure lands entirely in the person who owns and watches it, and the verse's opening word, lakum, for you, fits that. The beauty is real, but its benefit is given to the human being.",
+            "bn": "সা'দীর কথাটা আরও শান্ত। তিনি বলেন, এ সৌন্দর্যের কিছুই পশুর নিজের কাছে ফেরে না। তোমরাই তাদের দিয়ে নিজেদের সাজাও, যেমন সাজাও পোশাক, সন্তান আর সম্পদ দিয়ে, আর তাতে মুগ্ধ হও। উট জানে না সে দেখতে সুন্দর। আনন্দটা পুরোটাই পায় সেই মানুষ, যে তার মালিক আর যে তাকে দেখে। আয়াতের শুরুর শব্দ লাকুম, তোমাদের জন্য, এ কথার সঙ্গে মিলে যায়। সৌন্দর্যটা সত্যি, কিন্তু তার লাভ দেওয়া হয়েছে মানুষকে।"
+          },
+          {
+            "en": "Where delight in adornment ends and pride begins is taken up on 16:8, where Ma'arif al-Qur'an, drawing on Bayan al-Qur'an, reads this verse together with that verse; the article there treats it, and this article does not retell it. Here it is enough to see what the verse itself names: a pleasure that Allah placed in His creation and addressed to people as a gift. It does not speak of rank or of looking down on anyone who has less.",
+            "bn": "সাজের আনন্দ কোথায় শেষ আর অহংকার কোথায় শুরু, সে আলোচনা এসেছে ১৬:৮ আয়াতে। সেখানে মাআরিফুল কুরআন, বায়ানুল কুরআনের সূত্র ধরে, এ আয়াত আর ওই আয়াত একসঙ্গে পড়ে। সে আলোচনা ওই প্রবন্ধে আছে, এখানে তার পুনরাবৃত্তি করা হলো না। এখানে এটুকু দেখাই যথেষ্ট যে আয়াত নিজে কী বলছে। আল্লাহ তাঁর সৃষ্টিতে এক আনন্দ রেখে দিয়েছেন, আর মানুষকে তা দান হিসেবে দিয়েছেন। যার কম আছে তাকে ছোট করে দেখা বা মর্যাদার বড়াই, এসবের কোনো কথা আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Herds Elsewhere in the Book",
+          "bn": "কিতাবের অন্য পাতায় পশুপাল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, commenting on 16:5 to 16:7 as a single passage, sets it beside other verses on cattle as a favour: 23:21 and 23:22, 40:79 to 40:81, 36:71 and 36:72, and 43:12 to 43:14. Read in the form he quotes them, those passages speak of milk, riding, food, other benefits and loads, and of remembering the Lord's favour on mounting. None of them names beauty. That gift is named in this verse, and adornment comes again two verses later, in 16:8, for horses, mules and donkeys.",
+            "bn": "ইবন কাসীর ১৬:৫ থেকে ১৬:৭ আয়াতকে এক অংশ ধরে ব্যাখ্যা করেন, আর পাশে রাখেন পশুকে নিয়ামত হিসেবে উল্লেখ করা অন্য আয়াতগুলো: ২৩:২১ ও ২৩:২২, ৪০:৭৯ থেকে ৪০:৮১, ৩৬:৭১ ও ৩৬:৭২, এবং ৪৩:১২ থেকে ৪৩:১৪। তিনি যেভাবে উদ্ধৃত করেছেন, সেভাবে পড়লে দেখা যায়, সেসব আয়াতে আছে দুধ, সওয়ারি, খাবার, নানা উপকার আর বোঝা বহনের কথা। আছে বাহনে চড়ার সময় রবের নিয়ামত মনে করার কথাও। সৌন্দর্যের কথা সেগুলোর কোনোটিতে নেই। সে দানের নাম এসেছে এই আয়াতে, আর দুই আয়াত পরে ১৬:৮ আয়াতে ঘোড়া, খচ্চর ও গাধার বেলায় আবার আসে শোভার কথা।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it or reports an occasion of revelation, so this article quotes none. The verse is read in its place, as one item in a sequence of gifts. That sequence moves on: 16:7 names the loads the animals carry, and 16:10 the rain from which comes the foliage where they graze, the pasture they go out to each morning. Those verses have their own treatment; here they are only pointed to.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও বলেনি। তাই এ লেখায় কোনো হাদীস উদ্ধৃত হয়নি। আয়াতটিকে পড়া হয়েছে তার নিজের জায়গায়, নিয়ামতের এক ধারাবাহিক তালিকার একটি অংশ হিসেবে। তালিকাটা এগিয়ে চলে। ১৬:৭ আয়াতে আসে পশুর বয়ে নেওয়া বোঝার কথা। ১৬:১০ আয়াতে আসে সেই বৃষ্টির কথা, যা থেকে জন্মায় গাছপালা আর যেখানে পশু চরে, অর্থাৎ যে চারণভূমির দিকে তারা রোজ সকালে বের হয়। সেসব আয়াতের আলোচনা আলাদা। এখানে শুধু সেদিকে ইঙ্গিত রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Watching the Flock Come Home",
+          "bn": "পাল ফেরার দিকে চেয়ে থাকা"
+        },
+        "p": [
+          {
+            "en": "The verse names a joy, not a duty. In a list that counts warmth, food and carried loads, Allah also counts the pleasure of looking. The Muyassar's wording makes the point plain: an adornment that brings happiness to you. The gladness is part of the gift, not a distraction from it. A believer who thanks Allah only for what fills the stomach or covers the body has read half the list. This verse asks him to thank Him for what pleases the eye as well.",
+            "bn": "আয়াতটি একটি আনন্দের নাম নেয়, কোনো দায়িত্বের নয়। যে তালিকায় উষ্ণতা, খাবার আর বোঝা বহনের হিসাব, সেখানেই আল্লাহ গুনে দিয়েছেন দেখার আনন্দটুকুও। মুয়াসসারের ভাষায় কথাটা পরিষ্কার: এমন সাজ, যা তোমাদের মনে খুশি আনে। খুশিটা দানেরই অংশ, দান থেকে মন সরানোর কিছু নয়। যে মুমিন শুধু পেট ভরানো আর শরীর ঢাকার জিনিসের জন্য শুকরিয়া আদায় করে, সে তালিকার অর্ধেকটা পড়েছে। এ আয়াত তাকে বলে, যা চোখ জুড়ায় তার জন্যও শুকরিয়া আদায় করো।"
+          },
+          {
+            "en": "The hours the verse chooses matter too. It ties the gift to the most ordinary moments of the day, the going out and the coming back, which the owner saw so often that he could stop seeing them. Most readers today keep no flocks, but every life has its own leaving and returning. What is seen every day grows dull to the eye. The verse sets a gift exactly where the eye grows dull, and so invites the reader to look again at what he passes every morning and every evening.",
+            "bn": "আয়াত কোন সময় বেছে নিয়েছে, সেটাও গুরুত্বপূর্ণ। দানটাকে বেঁধে দেওয়া হয়েছে দিনের সবচেয়ে সাধারণ দুই মুহূর্তের সঙ্গে, বের হওয়া আর ফেরা। মালিক এ দৃশ্য এত বেশি দেখত যে একসময় আর চোখেই পড়ত না। আজকের বেশিরভাগ পাঠকের পশুপাল নেই। তবু প্রত্যেকের জীবনেই আছে রোজকার বেরিয়ে যাওয়া আর ফিরে আসা। যা রোজ দেখা হয়, চোখে তা ফিকে হয়ে যায়। আয়াত দানটা রেখেছে ঠিক সেখানেই, যেখানে চোখ ক্লান্ত হয়ে পড়ে। তাই পাঠককে সে ডাকে, সকাল-সন্ধ্যা যার পাশ দিয়ে যান, তার দিকে আবার তাকাতে।"
+          },
+          {
+            "en": "One small practice follows. At your own door, leaving in the morning or coming back at dusk, name one thing that pleased your eye that day: a face, a tree, the light on a wall. Then name who placed the beauty in it. As-Sa'di's note keeps the reckoning honest: the beauty does not return to the thing; it is given to you. The fitting response is to thank the Giver, and the next verse closes the passage by calling Him Kind and Merciful.",
+            "bn": "এখান থেকে ছোট্ট একটা অভ্যাস নেওয়া যায়। নিজের দরজায়, সকালে বের হওয়ার সময় বা সন্ধ্যায় ফেরার সময়, সেদিন চোখ জুড়ানো একটা জিনিসের নাম নিন। হতে পারে কারও মুখ, একটা গাছ, দেয়ালে পড়া আলো। তারপর মনে করুন, সৌন্দর্যটা তাতে কে রেখেছেন। সা'দীর কথা হিসাবটা ঠিক রাখে: সৌন্দর্য জিনিসটার নিজের কাছে ফেরে না, দেওয়া হয়েছে আপনাকে। তাই যথাযথ জবাব হলো দাতার শুকরিয়া আদায় করা। পরের আয়াতও এ অংশ শেষ করে তাঁকে পরম স্নেহশীল, পরম দয়ালু বলে।"
+          }
+        ]
+      }
+    ]
+  },
   "16:8": {
     "sections": [
       {

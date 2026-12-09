@@ -46617,6 +46617,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count the Qur'an, and the Opening you repeat in every prayer, among the greatest gifts you hold, and recite it as one receiving a gift, not keeping a habit.",
     "lessonBn": "কুরআনকে, আর প্রতিটি নামাজে যে ফাতিহা বারবার পড়েন তাকে, নিজের সবচেয়ে বড় দানগুলোর মধ্যে গুনুন। পড়ুন দান গ্রহণের মন নিয়ে, অভ্যাস রক্ষার মন নিয়ে নয়।"
+  },
+  "16:6": {
+    "reflectionEn": "The verse before this one counts what the flock gives: warmth, food, many other uses. This one adds something that cannot be worn or eaten: beauty. At dusk the animals come home full, heavy with milk; at dawn they go out to graze. Twice a day the owner stands and watches, and the Qur'an calls that pleasure a gift placed there for him. I rarely count delight among Allah's favours. When I thank Him at all, it is for what is useful. Yet the evening light on a familiar road, a child asleep, a field after rain are also given. Which beauty did I walk past today without seeing it? And when something I own pleases me, do I remember who put the beauty in it?",
+    "reflectionBn": "আগের আয়াত গুনে দিয়েছে পশুপাল থেকে কী কী মেলে: শীতের উষ্ণতা, খাবার, আরও নানা উপকার। এ আয়াত যোগ করে এমন কিছু, যা গায়েও দেওয়া যায় না, খাওয়াও যায় না: সৌন্দর্য। সন্ধ্যায় পশুগুলো ভরা পেটে, দুধে ভারী ওলান নিয়ে ঘরে ফেরে। ভোরে আবার চরতে বের হয়। দিনে দুবার মালিক দাঁড়িয়ে দেখে, আর কুরআন সেই আনন্দটুকুকেও দান বলে গণ্য করে, যা তার জন্যই সেখানে রাখা। আনন্দকে আমি খুব কমই আল্লাহর নিয়ামতের তালিকায় তুলি। শুকরিয়া যদি করি, করি কাজে লাগা জিনিসের জন্য। অথচ চেনা পথে বিকেলের আলো, ঘুমন্ত শিশু, বৃষ্টির পরের মাঠ, এগুলোও তো তাঁরই দেওয়া। আজ কোন সৌন্দর্যের পাশ দিয়ে আমি না দেখেই চলে গেছি? আর নিজের কোনো জিনিস যখন মন ভরিয়ে দেয়, তখন কি মনে পড়ে, সৌন্দর্যটা তাতে কে রেখেছেন?",
+    "pointsEn": [
+      "What did I see today that gave me joy, and did I think of the One who made it beautiful?",
+      "Do I thank Allah only for what is useful to me, or also for what simply pleases the eye?",
+      "When something I own pleases me, is my joy in the gift itself, or in what others will think of me for having it?",
+      "Which ordinary sight of my mornings and evenings have I stopped noticing because I see it every day?",
+      "How could leaving home and coming back each day become a moment to remember what Allah has given me?"
+    ],
+    "pointsBn": [
+      "আজ কী দেখে মন খুশি হয়েছে? যিনি তাকে সুন্দর করেছেন, তাঁর কথা কি তখন মনে পড়েছে?",
+      "আমি কি শুধু কাজে লাগা জিনিসের জন্য আল্লাহর শুকরিয়া আদায় করি, নাকি যা কেবল চোখ জুড়ায় তার জন্যও?",
+      "নিজের কোনো জিনিস যখন ভালো লাগে, তখন আমার খুশি কি দানটার জন্য, নাকি সেটা থাকায় লোকে আমাকে কী ভাববে তার জন্য?",
+      "সকাল-সন্ধ্যার কোন সাধারণ দৃশ্য রোজ দেখি বলে আমার চোখে আর পড়ে না?",
+      "রোজ ঘর থেকে বের হওয়া আর ঘরে ফেরা কীভাবে আল্লাহর দেওয়া নিয়ামত মনে করার মুহূর্ত হয়ে উঠতে পারে?"
+    ],
+    "lessonEn": "Count beauty among Allah's gifts: notice the delight He placed in ordinary things, morning and evening, and thank Him for it without turning it into pride.",
+    "lessonBn": "সৌন্দর্যকেও আল্লাহর দানের মধ্যে গুনুন। সকাল-সন্ধ্যার সাধারণ জিনিসে তিনি যে আনন্দ রেখেছেন তা খেয়াল করুন, আর অহংকারে না গিয়ে তার জন্য তাঁর শুকরিয়া আদায় করুন।"
   }
 };
 
