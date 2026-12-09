@@ -1639,6 +1639,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Right After the Number",
+          "bn": "সংখ্যার ঠিক পরেই"
+        },
+        "p": [
+          {
+            "en": "Qul Allahu a'lamu bima labithu: say, Allah knows best how long they stayed. The verse follows 18:25, which gives the figure of 300 years and nine more. In twenty-three Arabic words it makes five moves: a command to say, a statement that the unseen of the heavens and the earth is His, an exclamation at how He sees and hears, a denial that they have any guardian besides Him, and a statement that He shares His rule with no one. Nearly each clause has drawn more than a single reading.",
+            "bn": "কুলিল্লাহু আ'লামু বিমা লাবিসু: বলো, তারা কত কাল ছিল আল্লাহই ভালো জানেন। আয়াতটি আসে ১৮:২৫-এর পরে, যেখানে ৩০০ বছর আর তার সাথে আরও ৯ বছরের হিসাব দেওয়া হয়েছে। আরবিতে মাত্র তেইশটি শব্দ, অথচ তাতে পাঁচটি কথা। প্রথমে বলার আদেশ। তারপর ঘোষণা, আসমান ও যমীনের অদৃশ্য তাঁরই। তারপর তাঁর দেখা ও শোনার উপর বিস্ময়। এরপর বলা হয়, তিনি ছাড়া তাদের কোনো অভিভাবক নেই। শেষে, নিজের কর্তৃত্বে তিনি কাউকে শরীক করেন না। প্রায় প্রতিটি অংশের একাধিক ব্যাখ্যা পাওয়া যায়।"
+          },
+          {
+            "en": "Ibn Kathir reads the first clause as a rule of conduct for the Prophet ﷺ. If you are asked how long they stayed, and you have no knowledge of it and no instruction from Allah, put nothing forward; in such a case say, Allah knows best. Al-Muyassar gives the same gloss in almost the same words. The passage is already crowded with figures. 18:22 called the guesses about how many the youths were a stab at the unseen, and 18:23 and 18:24 told the Prophet ﷺ to tie his plans to Allah's will. Here the count turns from people to years.",
+            "bn": "ইবন কাসীর প্রথম অংশটিকে নবী ﷺ-এর জন্য আচরণের নিয়ম হিসেবে পড়েন। কেউ যদি জিজ্ঞেস করে তারা কত কাল ছিল, আর এ বিষয়ে আপনার কাছে কোনো জ্ঞান বা আল্লাহর পক্ষ থেকে কোনো নির্দেশনা না থাকে, তবে নিজে থেকে কিছু বলবেন না। এমন ক্ষেত্রে বলুন, আল্লাহই ভালো জানেন। মুয়াসসারও প্রায় একই ভাষায় একই ব্যাখ্যা দেয়। এ অংশে সংখ্যার ভিড় আগে থেকেই আছে। ১৮:২২ যুবকদের সংখ্যা নিয়ে লোকের আন্দাজকে বলেছে অদৃশ্যের দিকে ঢিল ছোড়া। ১৮:২৩ ও ১৮:২৪ নবী ﷺ-কে বলেছে, প্রতিটি পরিকল্পনা আল্লাহর ইচ্ছার সাথে জুড়ে দিতে। এবার গণনা মানুষ থেকে সরে আসে বছরের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Statement, or Theirs?",
+          "bn": "আল্লাহর ঘোষণা, নাকি লোকের দাবি?"
+        },
+        "p": [
+          {
+            "en": "What the command answers depends on how 18:25 is read, and here the commentators divide. Ibn Kathir holds that the 309 years are Allah's own statement, and that this verse tells the Prophet ﷺ to leave any further dispute to Him: no one knows the matter except Allah, or whoever among His creatures He informs. He names Mujahid for this view, along with several scholars of the earlier and later generations, and says it is also the choice of Ibn Jarir at-Tabari.",
+            "bn": "আদেশটি কিসের জবাব, তা নির্ভর করে ১৮:২৫ কীভাবে পড়া হচ্ছে তার উপর। এখানে তাফসীরকারেরা দুই ভাগ। ইবন কাসীরের মতে ৩০৯ বছর আল্লাহর নিজের ঘোষণা। আর এ আয়াত নবী ﷺ-কে বলছে, এরপর আর কোনো বিতর্ক থাকলে তা আল্লাহর উপর ছেড়ে দিতে। বিষয়টা আল্লাহ ছাড়া কেউ জানে না, কিংবা জানে তাঁর সৃষ্টির মধ্যে যাকে তিনি জানান। এ মতের পক্ষে তিনি মুজাহিদের নাম নেন, সাথে আগের ও পরের যুগের একাধিক আলিমের কথা বলেন। তিনি আরও বলেন, ইবন জারীর তাবারীরও পছন্দ এটাই।"
+          },
+          {
+            "en": "Qatadah read it the other way. Ibn Kathir relays him saying that the 300 years and nine were the saying of the People of the Book, and that Allah answered it with: say, Allah knows best how long they stayed. Qatadah pointed to the reading of 'Abdullah ibn Mas'ud, which runs 'and they said: and they stayed', so that the figure becomes a quotation of what people said. Ibn Kathir adds that Mutarrif ibn 'Abdullah held the same as Qatadah.",
+            "bn": "কাতাদা পড়েছেন উল্টো দিক থেকে। ইবন কাসীর তাঁর কথা উদ্ধৃত করেন: ৩০০ বছর আর ৯ বছর ছিল আহলে কিতাবের কথা, আর আল্লাহ তার জবাব দিয়েছেন এই বলে, বলো, তারা কত কাল ছিল আল্লাহই ভালো জানেন। কাতাদা প্রমাণ হিসেবে আনেন আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর কিরাআত। সেখানে আছে, 'আর তারা বলল: আর তারা ছিল'। তাতে সংখ্যাটা হয়ে দাঁড়ায় লোকের মুখের কথার উদ্ধৃতি। ইবন কাসীর জানান, মুতাররিফ ইবন আবদুল্লাহর মতও কাতাদার মতোই।"
+          },
+          {
+            "en": "Ibn Kathir then states his objection, and it is his, not the verse's. What the People of the Book hold, he says, is 300 years without the nine, counted in solar years; had Allah been relating their words, He would not have said 'and added nine'. The apparent sense, in his words, is a report from Allah, not a relating of what they said. He also judges Qatadah's transmission of Ibn Mas'ud's reading to be broken in its chain, and irregular beside the reading of the majority, so not a proof. Both positions stand in the sources, and the article leaves them both standing.",
+            "bn": "এরপর ইবন কাসীর নিজের আপত্তি জানান। আপত্তিটা তাঁর, আয়াতের নয়। তিনি বলেন, আহলে কিতাবের কাছে যা আছে তা ৯ বছর বাদে ৩০০ বছর, আর সেটা সৌর বছরের হিসাব। আল্লাহ যদি তাদের কথাই উদ্ধৃত করতেন, তবে 'আরও ৯ বছর বাড়িয়েছিল' বলতেন না। তাঁর ভাষায়, আয়াতের বাহ্যিক অর্থ হলো আল্লাহর দেওয়া সংবাদ, লোকের কথার বর্ণনা নয়। ইবন মাসউদ (রাঃ)-এর কিরাআত কাতাদা যেভাবে বর্ণনা করেছেন, ইবন কাসীরের বিচারে তার সূত্র বিচ্ছিন্ন। তা ছাড়া অধিকাংশের কিরাআতের তুলনায় তা বিরল, তাই প্রমাণ হিসেবে চলে না। দুটি মতই সূত্রে আছে, আর এ লেখা দুটিকেই যার যার জায়গায় রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted From When, To When",
+          "bn": "কবে থেকে কবে পর্যন্ত গোনা"
+        },
+        "p": [
+          {
+            "en": "A second question is what span the verb labithu, they stayed, measures. Al-Qurtubi lists the views. On Mujahid's, it is the time after their death until the Qur'an came down about them; on ad-Dahhak's, the time until they died; on another, the time until their bodies were changed by decay. It is also said to mean their stay in the cave, the period Allah mentioned with reference to the Jews, though they gave figures above and below it. Whichever is meant, he says, no one knows it except Allah or whomever He teaches it.",
+            "bn": "দ্বিতীয় প্রশ্ন, লাবিসু, অর্থাৎ 'তারা ছিল', কোন সময়টাকে মাপছে। কুরতুবী মতগুলো তুলে ধরেন। মুজাহিদের মতে এটা তাদের মৃত্যুর পর থেকে তাদের ব্যাপারে কুরআন নাযিল হওয়া পর্যন্ত সময়। দাহহাকের মতে, তাদের মৃত্যু পর্যন্ত। আরেক মতে, ক্ষয়ে গিয়ে দেহ বদলে যাওয়া পর্যন্ত। এও বলা হয়েছে যে এর মানে গুহায় তাদের অবস্থান, অর্থাৎ ইহুদিদের প্রসঙ্গে আল্লাহ যে সময়ের কথা বলেছেন, যদিও তারা নিজেরা কেউ বেশি কেউ কম বলত। তিনি বলেন, যেটাই উদ্দেশ্য হোক, আল্লাহ বা তিনি যাকে শিখিয়েছেন সে ছাড়া কেউ তা জানে না।"
+          },
+          {
+            "en": "At-Tabari's gloss reaches into the listener's present: submit to Him the knowledge of how long the youths stayed in the cave up to this day of yours, for none knows it but the One who knows the unseen of the heavens and the earth. Al-Baghawi relays, under the word ruwiya, 'it is reported', that 'Ali said the People of the Book counted 300 solar years while Allah gave 300 lunar ones, the gap being 3 years in every 100, hence the added nine. The abridged English Ibn Kathir gives the same arithmetic on 18:25 without naming anyone. It remains a reported explanation.",
+            "bn": "তাবারীর ব্যাখ্যা শ্রোতার বর্তমান পর্যন্ত পৌঁছে যায়। যুবকেরা গুহায় তোমাদের আজকের দিন পর্যন্ত কত কাল কাটাল, সে জ্ঞান তাঁর হাতে সঁপে দাও। কারণ আসমান ও যমীনের অদৃশ্য যিনি জানেন, তিনি ছাড়া কেউ তা জানে না। বাগাভী 'রুউইয়া', অর্থাৎ 'বর্ণিত আছে', শব্দ দিয়ে আলী (রাঃ)-এর একটি কথা আনেন। আহলে কিতাব গুনেছিল ৩০০ সৌর বছর, আর আল্লাহ বলেছেন ৩০০ চান্দ্র বছর। প্রতি ১০০ বছরে দুই হিসাবের ফারাক ৩ বছর, তাই যোগ হয়েছে ৯। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১৮:২৫-এ কারও নাম না নিয়ে একই হিসাব দেয়। এটা একটা বর্ণিত ব্যাখ্যা হিসেবেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hidden Whole Is His",
+          "bn": "গোটা অদৃশ্যই তাঁর"
+        },
+        "p": [
+          {
+            "en": "Lahu ghaybu as-samawati wal-ard: His is the unseen of the heavens and the earth. The clause gives the ground for the first. At-Tabari explains it as the knowledge of that unseen belonging to Allah: knowledge of nothing in it escapes Him, and nothing in it is hidden from Him. Al-Baghawi defines the unseen as whatever is absent from perception, and adds that nothing is absent from Allah's perception. The length of one stay in one cave is a small piece of a hidden whole that He holds entire.",
+            "bn": "লাহু গাইবুস সামাওয়াতি ওয়াল আরদ: আসমান ও যমীনের অদৃশ্য তাঁরই। প্রথম অংশের ভিত্তি এখানেই। তাবারীর ব্যাখ্যায়, সেই অদৃশ্যের জ্ঞান আল্লাহর। তার কোনো কিছুর জ্ঞান তাঁর কাছ থেকে হারিয়ে যায় না, কোনো কিছু তাঁর কাছে গোপন থাকে না। বাগাভী অদৃশ্যের সংজ্ঞা দেন: যা উপলব্ধির আড়ালে থাকে। সাথে যোগ করেন, আল্লাহর উপলব্ধির আড়ালে কিছুই থাকে না। একটি গুহায় একদল যুবকের অবস্থানের মেয়াদ সেই বিশাল অদৃশ্যের ছোট্ট একটা অংশ, আর পুরোটাই তাঁর হাতে।"
+          },
+          {
+            "en": "Ibn Kathir and al-Qurtubi both leave an opening in the clause: no one knows it except Allah, or whomever He informs or teaches. As-Sa'di draws the consequence. Since the unseen of the heavens and the earth is His, no creature has a road to it except the road by which He tells His servants, and the Qur'an, he notes, contains a great many matters of the unseen. The copy of his commentary read for this article breaks off at that point, so where he takes the thought next is not reported here.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এখানে একটা দরজা খোলা রাখেন: আল্লাহ ছাড়া কেউ জানে না, অথবা জানে সে, যাকে তিনি জানান বা শেখান। সা'দী এর ফল টেনে বের করেন। আসমান ও যমীনের অদৃশ্য যেহেতু তাঁর, তাই কোনো সৃষ্টির সেখানে যাওয়ার পথ নেই। পথ একটাই, যে পথে তিনি নিজে বান্দাদের জানান। আর কুরআনে, তিনি বলেন, অদৃশ্যের বহু বিষয় আছে। এ লেখার জন্য তাঁর তাফসীরের যে কপি পড়া হয়েছে, তা ঠিক এখানে এসে থেমে গেছে। তাই চিন্তাটা তিনি এরপর কোথায় নিয়ে গেছেন, তা এখানে বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wonder in Two Imperatives",
+          "bn": "দুই আদেশসূচক শব্দে বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "Absir bihi wa asmi': in form two imperatives, see by Him and hear, which the commentators take as an expression of wonder. At-Tabari explains it as praise carried to its limit, as though it were said: how well He sees, and how well He hears! The meaning, he says, is how Allah sees everything that exists and hears everything that can be heard, with nothing of it hidden from Him. Ibn Kathir quotes him, and al-Baghawi gives the same paraphrase. Al-Muyassar and as-Sa'di call it ta'ajjub, wonder at the perfection of His sight and hearing.",
+            "bn": "আবসির বিহী ওয়া আসমি': গঠনে দুটি আদেশসূচক শব্দ, 'তাঁকে দিয়ে দেখো আর শোনো'। তাফসীরকারেরা এগুলোকে বিস্ময়ের প্রকাশ হিসেবে পড়েন। তাবারী বলেন, এ হলো প্রশংসার চূড়ান্ত রূপ, যেন বলা হচ্ছে: কী দেখেন তিনি, কী শোনেন! তাঁর ব্যাখ্যায় অর্থ দাঁড়ায়, যা কিছু আছে আল্লাহ তার সবই দেখেন, যা কিছু শোনা যায় তার সবই শোনেন। তার কিছুই তাঁর কাছে গোপন নয়। ইবন কাসীর তাঁকেই উদ্ধৃত করেন, বাগাভীও একই ব্যাখ্যা দেন। মুয়াসসার ও সা'দী একে বলেন তাআজ্জুব, তাঁর দেখা ও শোনার পূর্ণতায় বিস্ময়।"
+          },
+          {
+            "en": "Two early comments sharpen it in different directions. Qatadah, in at-Tabari's chain: no one sees more than Allah, and no one hears more. Ibn Zayd ties it to the people of the story: He sees their deeds and hears that from them, hearing and seeing. As-Sa'di notices the order of the verse. It has just said that His knowledge takes in all that can be known; now it says that His hearing and sight take in all that can be heard and seen. Al-Qurtubi calls both words expressions for perception.",
+            "bn": "প্রথম যুগের দুটি মন্তব্য কথাটাকে দুই দিকে ধার দেয়। তাবারীর সনদে কাতাদা বলেন: আল্লাহর চেয়ে বেশি কেউ দেখে না, তাঁর চেয়ে বেশি কেউ শোনে না। ইবন যায়দ কথাটাকে কাহিনির মানুষদের সাথে জুড়ে দেন: তিনি তাদের কাজকর্ম দেখেন, তাদের কাছ থেকে তা শোনেন, তিনি সর্বশ্রোতা, সর্বদ্রষ্টা। সা'দী আয়াতের ক্রমটা লক্ষ করেন। এইমাত্র বলা হয়েছে, জানার মতো সবকিছু তাঁর জ্ঞানের ভেতরে। এবার বলা হচ্ছে, শোনার ও দেখার মতো সবকিছু তাঁর শোনা ও দেখার ভেতরে। কুরতুবী দুটি শব্দকেই বলেন উপলব্ধির প্রকাশ।"
+          },
+          {
+            "en": "Al-Qurtubi also sets out readings that drop the wonder. The words may be two commands to the Prophet ﷺ: by His revelation and guidance, see your own right path, your proofs and the truth of things, and by it make the world hear. Under the words it is said, he gives a third: make them see and hear what Allah has said about them. He offers these as possibilities, while the other commentaries read for this verse keep to the exclamation. The difference stays open here.",
+            "bn": "কুরতুবী এমন ব্যাখ্যাও আনেন, যেখানে বিস্ময়ের অর্থ নেই। শব্দ দুটি হতে পারে নবী ﷺ-এর প্রতি দুটি আদেশ। তাঁর ওহী ও নির্দেশনার আলোয় নিজের সঠিক পথ, নিজের দলিল আর বিষয়ের সত্যটা দেখুন, আর সেই ওহী দিয়ে জগৎকে শোনান। 'বলা হয়েছে' বলে তিনি তৃতীয় একটি অর্থও দেন: আল্লাহ তাদের সম্পর্কে যা বলেছেন, তা তাদের দেখান ও শোনান। এগুলো তিনি সম্ভাবনা হিসেবে রাখেন। এ আয়াতের জন্য পড়া অন্য তাফসীরগুলো বিস্ময়ের অর্থেই থাকে। মতভেদটা এখানে খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Are 'They' Here?",
+          "bn": "এখানে 'তারা' কারা?"
+        },
+        "p": [
+          {
+            "en": "Ma lahum min dunihi min waliyy: they have no guardian apart from Him. The pronoun has been referred to different people. Al-Qurtubi's first reading is the People of the Cave: they had no guardian to take charge of protecting them except Allah. As-Sa'di reads it the same way and fills it out: Allah took charge of the companions of the cave by His kindness and generosity, and left them to none of His creation. Just before, he names two kinds of guardianship: a general one over the whole universe, and a particular one over the believers, whom He brings out of darkness into light.",
+            "bn": "মা লাহুম মিন দূনিহী মিন ওয়ালিয়্যিন: তিনি ছাড়া তাদের কোনো অভিভাবক নেই। এই 'তাদের' কারা, তা নিয়ে ভিন্ন ভিন্ন মত আছে। কুরতুবীর প্রথম ব্যাখ্যায় তারা গুহাবাসী: তাদের হেফাজতের দায়িত্ব নেওয়ার মতো আল্লাহ ছাড়া আর কোনো অভিভাবক ছিল না। সা'দীও তা-ই পড়েন, আরও খুলে বলেন। আল্লাহ নিজের দয়া ও অনুগ্রহে গুহাবাসীদের দায়িত্ব নিয়েছিলেন, তাঁর সৃষ্টির কারও হাতে তাদের ছেড়ে দেননি। এর ঠিক আগে সা'দী আল্লাহর অভিভাবকত্বকে দুই অর্থে বলেন। একটা সাধারণ, যাতে তিনি গোটা সৃষ্টিজগৎ পরিচালনা করেন। আরেকটা বিশেষ, মুমিন বান্দাদের উপর, যাদের তিনি অন্ধকার থেকে আলোর দিকে বের করে আনেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives a second possibility, marked with yahtamil, 'it may be': the disbelievers among the Prophet's ﷺ contemporaries who differed over the length of the stay. They have no guardian besides Allah to manage their affair, so how could they know better than He, or learn anything without His telling them? Al-Baghawi widens it to the people of the heavens and the earth, and glosses waliyy as a helper. At-Tabari speaks of His creation as a whole: they have no guardian apart from the Lord who created them, to manage their affairs and turn them in what they are turned to.",
+            "bn": "কুরতুবী 'ইয়াহতামিল', অর্থাৎ 'হতে পারে', বলে আরেকটি সম্ভাবনা দেন। তারা নবী ﷺ-এর সমকালের সেই কাফিরেরা, যারা অবস্থানের মেয়াদ নিয়ে মতভেদ করছিল। আল্লাহ ছাড়া তাদের কোনো অভিভাবক নেই যে তাদের বিষয় সামলাবে। তাহলে তারা তাঁর চেয়ে বেশি জানবে কীভাবে, আর তিনি না জানালে শিখবেই বা কোথা থেকে? বাগাভী পরিসরটা বাড়িয়ে আসমান ও যমীনের সবাইকে ধরেন, আর ওয়ালীর অর্থ করেন সাহায্যকারী। তাবারী বলেন গোটা সৃষ্টির কথা। যে রব তাদের সৃষ্টি করেছেন, তিনি ছাড়া তাদের কোনো অভিভাবক নেই, যে তাদের বিষয় পরিচালনা করবে আর তাদের যেদিকে ফেরানো হয় সেদিকে ফেরাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report, or a Prohibition",
+          "bn": "খবর দেওয়া, নাকি নিষেধ করা"
+        },
+        "p": [
+          {
+            "en": "Wa la yushriku fi hukmihi ahada: and He shares His rule with no one. All but two readers, al-Baghawi says, have the verb in the third person, a report about Allah. Ibn 'Amir and Ya'qub, he records, read wa la tushrik, an address and a prohibition: do not give anyone a share in His rule. Al-Qurtubi names Ibn 'Amir, al-Hasan, Abu Raja', Qatadah and al-Jahdari for that reading, and says that on it the clause joins the commands absir bihi wa asmi'. He also reports a jussive yushrik from Mujahid, and relays Ya'qub saying he did not know its grounds.",
+            "bn": "ওয়া লা ইউশরিকু ফী হুকমিহী আহাদা: নিজের কর্তৃত্বে তিনি কাউকে শরীক করেন না। বাগাভী বলেন, দুজন ছাড়া বাকি সব কারী এখানে আল্লাহর সম্পর্কে খবর হিসেবে পড়েছেন। তবে ইবন আমির ও ইয়াকুব পড়েছেন 'ওয়া লা তুশরিক', সরাসরি সম্বোধন আর নিষেধ হিসেবে: তাঁর কর্তৃত্বে কাউকে শরীক কোরো না। কুরতুবী এ কিরাআতের জন্য ইবন আমির, হাসান, আবু রাজা, কাতাদা ও জাহদারীর নাম নেন। তিনি বলেন, এ পাঠে বাক্যটি 'আবসির বিহী ওয়া আসমি'-এর আদেশের সাথে যুক্ত হয়। মুজাহিদ থেকে তিনি 'ইউশরিক' সাকিন দিয়ে পড়ার কথাও আনেন, আর ইয়াকুবের মন্তব্য উদ্ধৃত করেন: এর ভিত্তি আমি জানি না।"
+          },
+          {
+            "en": "What hukm covers is read in layers. At-Tabari: Allah makes no one a partner with Him in His decree and His judgement over His creation; He alone judges and decrees among them, manages them and turns them as He wills and loves. Al-Muyassar names three things together: His judgement, His decree and His legislation, tashri'. As-Sa'di says the clause takes in both kinds of judgement: that of creation and decree, and that of law and religion. He rules His creation by decree, creating and managing, and rules them by His command and prohibition, His reward and punishment.",
+            "bn": "হুকম শব্দ কতদূর ছড়ায়, তা পড়া হয় স্তরে স্তরে। তাবারী বলেন, নিজের ফয়সালায় আর সৃষ্টির উপর নিজের বিচারে আল্লাহ কাউকে অংশীদার করেন না। তাদের মধ্যে বিচার ও ফয়সালা একা তিনিই করেন, তিনিই তাদের পরিচালনা করেন, নিজের ইচ্ছা ও পছন্দমতো ফেরান। মুয়াসসার তিনটি জিনিস একসাথে বলে: তাঁর বিচার, তাঁর ফয়সালা আর তাঁর বিধান দেওয়া, তাশরী'। সা'দীর মতে বাক্যটি দুই রকম হুকমকেই ধরে। একটা সৃষ্টি ও তাকদীরের হুকম, আরেকটা শরীয়ত ও দ্বীনের হুকম। তাকদীরে তিনি সৃষ্টির উপর হুকম চালান, সৃষ্টি ও পরিচালনার মাধ্যমে। আর আদেশ-নিষেধ, পুরস্কার ও শাস্তি দিয়েও হুকম তাঁরই।"
+          },
+          {
+            "en": "Ibn Kathir reads it as the creation and the command both belonging to Him: none can overturn His judgement, and He has no minister, helper, partner or counsellor. Al-Baghawi adds, under qila, 'it is said', a narrower reading: hukm here is the knowledge of the unseen, which He shares with no one. That reading ties the end of the verse back to its start. All of these describe Allah's own rule as the commentators explain it, and this article draws from them no verdict on any present-day state, institution or person.",
+            "bn": "ইবন কাসীরের পাঠে সৃষ্টি আর আদেশ দুটিই তাঁর। তাঁর ফয়সালা কেউ উল্টাতে পারে না, তাঁর কোনো মন্ত্রী, সাহায্যকারী, শরীক বা পরামর্শদাতা নেই। বাগাভী 'কীলা', অর্থাৎ 'বলা হয়েছে', বলে আরও সরু একটি অর্থ যোগ করেন: এখানে হুকম মানে অদৃশ্যের জ্ঞান, যাতে তিনি কাউকে শরীক করেন না। এ অর্থ আয়াতের শেষটাকে শুরুর সাথে বেঁধে দেয়। এসব কথা তাফসীরকারদের ব্যাখ্যায় আল্লাহর নিজের কর্তৃত্বের বর্ণনা। বর্তমান যুগের কোনো রাষ্ট্র, প্রতিষ্ঠান বা ব্যক্তির ব্যাপারে এ লেখা এগুলো থেকে কোনো রায় টানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Question Comes to Rest",
+          "bn": "প্রশ্ন যেখানে এসে থামে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read for this verse attaches a graded hadith to its words. Al-Qurtubi closes with a question of his own, whether the youths died or still sleep, and relays reports on both sides without chains or gradings; they are left aside here. Qatadah's view names the People of the Book of that time as the source of a figure. That is a report of what some people then said. It describes no community living now and licenses nothing against anyone.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর এর শব্দের সাথে মান নির্ণীত কোনো হাদীস যুক্ত করেনি। কুরতুবী শেষে নিজের একটি প্রশ্ন তোলেন: যুবকেরা কি মারা গেছে, নাকি এখনো ঘুমিয়ে আছে? দুই পক্ষেই তিনি কিছু বর্ণনা আনেন, কিন্তু সনদ বা মান উল্লেখ নেই। তাই সেগুলো এখানে বাদ রাখা হলো। কাতাদার মতে সংখ্যাটা এসেছিল সেকালের আহলে কিতাবের মুখ থেকে। এটা সেই সময়ের কিছু লোকের কথার বিবরণ মাত্র। আজকের কোনো সম্প্রদায়ের বর্ণনা এতে নেই, আর কারও বিরুদ্ধে কোনো কিছুর অনুমতিও এ থেকে মেলে না।"
+          },
+          {
+            "en": "The verse leaves the reader a habit as much as a doctrine. 18:25 states a figure, however that figure is read, and the arguments around it were still not worth winning. Where knowledge has come from Allah, it is received; where it has not, the honest sentence is the one the Prophet ﷺ was told to say. The next verse, 18:27, turns at once to reciting what has been revealed, and 18:28 to the company of those who call on their Lord. The gaze moves from counting years to using them.",
+            "bn": "আয়াতটি পাঠকের হাতে একটা বিশ্বাসের পাশাপাশি একটা অভ্যাসও তুলে দেয়। ১৮:২৫ একটা সংখ্যা বলেছে, সেটা যেভাবেই পড়া হোক। তবু তাকে ঘিরে তর্কে জেতার কোনো মূল্য ছিল না। যেখানে জ্ঞান আল্লাহর কাছ থেকে এসেছে, তা গ্রহণ করা হয়। যেখানে আসেনি, সেখানে সৎ কথা সেটাই, যা নবী ﷺ-কে বলতে বলা হয়েছিল। পরের আয়াত ১৮:২৭ সাথে সাথে চলে যায় নাযিল হওয়া কিতাব তিলাওয়াতের দিকে, আর ১৮:২৮ যায় তাদের সঙ্গের দিকে, যারা নিজের রবকে ডাকে। মনোযোগ সরে আসে বছর গোনা থেকে, সেই বছরগুলো দিয়ে কী করা যায় তার দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "18:29": {
     "sections": [
       {

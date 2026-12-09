@@ -47513,6 +47513,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Return to Allah the questions that are beyond you and turn to the work in front of you; seek what is lawful and pure, and go about it with care.",
     "lessonBn": "যে প্রশ্নের উত্তর আপনার নাগালের বাইরে, তা আল্লাহর কাছে সোপর্দ করে সামনের কাজে মন দিন। হালাল ও পবিত্র জিনিস খুঁজুন, আর কাজটা করুন সাবধানে।"
+  },
+  "18:26": {
+    "reflectionEn": "The youths slept, woke, and became a story people argued over: how many were they, and how long had they lain there? Right after a number is given, a sentence lifts the whole question out of human hands. Say, Allah knows best how long they stayed. The unseen of the heavens and the earth is His. How He sees, how He hears. They have no guardian apart from Him, and He shares His rule with no one. The verse does not mock curiosity; it shows where curiosity should come to rest. I carry questions whose answers are not mine to hold. Do I wear myself out arguing over them, or hand them back to the One who knows and get on with what He has given me to do?",
+    "reflectionBn": "যুবকেরা ঘুমাল, জাগল, তারপর হয়ে গেল লোকের তর্কের বিষয়। তারা কজন ছিল? কত দিন সেখানে পড়ে ছিল? একটা সংখ্যা বলার ঠিক পরেই এমন এক বাক্য আসে, যা গোটা প্রশ্নটাকে মানুষের হাত থেকে তুলে নেয়। বলো, তারা কত কাল ছিল আল্লাহই ভালো জানেন। আসমান ও যমীনের অদৃশ্য তাঁরই। কী দেখেন তিনি, কী শোনেন! তিনি ছাড়া তাদের কোনো অভিভাবক নেই, আর নিজের কর্তৃত্বে তিনি কাউকে শরীক করেন না। কৌতূহলকে আয়াতটি ঠাট্টা করে না। কৌতূহল কোথায় গিয়ে থামবে, সেটা দেখিয়ে দেয়। আমার কাছেও এমন অনেক প্রশ্ন আছে, যার উত্তর আমার কাছে থাকার কথা নয়। সেগুলো নিয়ে তর্ক করে আমি কি নিজেকে ক্লান্ত করি? নাকি যিনি জানেন তাঁর কাছে সেগুলো ফিরিয়ে দিয়ে তিনি আমাকে যে কাজ দিয়েছেন তাতে মন দিই?",
+    "pointsEn": [
+      "Which question am I still arguing over that I could simply hand back with the words 'Allah knows best'?",
+      "When I do not know something about the religion, do I say so plainly, or fill the gap with a confident guess?",
+      "If He sees and hears everything, what would I change about the hours no one else sees?",
+      "Whom or what have I been leaning on as a guardian, as though it could do what only Allah does?",
+      "Where have I let my own preference stand beside His command as though it had a vote?"
+    ],
+    "pointsBn": [
+      "কোন প্রশ্ন নিয়ে আমি এখনো তর্ক করে যাচ্ছি, অথচ 'আল্লাহই ভালো জানেন' বলে সেটা তাঁর কাছেই ফিরিয়ে দিতে পারতাম?",
+      "দ্বীনের কোনো বিষয় না জানলে আমি কি সোজাসুজি বলি যে জানি না? নাকি জোর গলায় একটা আন্দাজ বসিয়ে ফাঁকটা ভরাই?",
+      "তিনি যদি সবকিছু দেখেন আর শোনেন, তাহলে যে সময়গুলো আর কেউ দেখে না, তার কোনটা আমি বদলাতাম?",
+      "কার বা কিসের উপর আমি অভিভাবকের মতো ভর দিয়ে আছি, যেন আল্লাহ ছাড়া আর কেউ সে কাজ করতে পারে?",
+      "কোথায় আমি নিজের পছন্দকে তাঁর হুকুমের পাশে দাঁড় করিয়েছি, যেন তারও একটা ভোট আছে?"
+    ],
+    "lessonEn": "When an answer belongs to Allah alone, say 'Allah knows best' and leave it with Him. He sees and hears everything, and He is the only guardian you have.",
+    "lessonBn": "যে উত্তর কেবল আল্লাহর কাছে, সেখানে 'আল্লাহই ভালো জানেন' বলে বিষয়টা তাঁর হাতেই ছেড়ে দিন। তিনি সবকিছু দেখেন ও শোনেন, আর তিনিই আপনার একমাত্র অভিভাবক।"
   }
 };
 
