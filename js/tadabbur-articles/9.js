@@ -4347,6 +4347,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Oath Aimed at the Listeners",
+          "bn": "শ্রোতার দিকে তাক করা কসম"
+        },
+        "p": [
+          {
+            "en": "Yahlifuna billahi lakum li-yurdukum: they swear by Allah to you, to please you. In Arabic the verse is twelve words, and it comes straight after 9:61, which described those who harmed the Prophet ﷺ with their talk. At-Tabari reads the address as Allah speaking to the believers: these hypocrites swear to you, O believers, about what has reached you of their harming the Messenger, their attacks and fault-finding against him, and their secret agreement with the people of disbelief against you.",
+            "bn": "ইয়াহলিফূনা বিল্লাহি লাকুম লিইউরদূকুম: তোমাদের খুশি করতে তারা তোমাদের কাছে আল্লাহর কসম খায়। আরবিতে আয়াতটি বারোটি শব্দের। এর ঠিক আগে ৯:৬১, যেখানে বলা হয়েছে কারা কথার আঘাতে নবী ﷺ-কে কষ্ট দিত। তাবারীর মতে এখানে আল্লাহ মু'মিনদের সম্বোধন করছেন। হে মু'মিনরা, এই মুনাফিকরা তোমাদের কাছে কসম খায় সেই সব কথা নিয়ে, যা তাদের সম্পর্কে তোমাদের কানে এসেছে: রসূলকে কষ্ট দেওয়া, তাঁর বিরুদ্ধে খোঁটা আর দোষারোপ, আর তোমাদের বিরুদ্ধে কাফিরদের সঙ্গে গোপন আঁতাত।"
+          },
+          {
+            "en": "What do they swear? At-Tabari says they swear by Allah, with wicked oaths, that they did none of it, that they are of your religion and stand with you against whoever opposes you, seeking your approval by it. Al-Muyassar adds that they bring stitched-together excuses alongside the false oaths. As-Sa'di puts the aim in a single line: they swear in order to clear themselves of the harm and the rest that came from them, and the furthest they look is that you should be pleased with them.",
+            "bn": "কসমটা কী নিয়ে? তাবারী বলেন, তারা আল্লাহর নামে মিথ্যা কসম খেয়ে বলে, এসবের কিছুই তারা করেনি, তারা তোমাদেরই দ্বীনের লোক, যারা তোমাদের বিরোধিতা করে তাদের বিরুদ্ধে তারা তোমাদের সঙ্গেই আছে। এভাবে তারা তোমাদের সন্তুষ্টি খোঁজে। মুয়াসসার যোগ করে, মিথ্যা কসমের সঙ্গে তারা জোড়াতালি দেওয়া অজুহাতও হাজির করে। সা'দী লক্ষ্যটা এক কথায় বলেন: তাদের দিক থেকে যে কষ্ট আর অন্য যা কিছু এসেছে, তা থেকে নিজেদের দায়মুক্ত করতেই এই কসম। তাদের দৌড় এটুকুই, তোমরা যেন তাদের উপর খুশি থাকো।"
+          },
+          {
+            "en": "Then the verse turns: wa-llahu wa-rasuluhu ahaqqu an yurduhu, and Allah and His Messenger are more worthy that they should please Him, in kanu mu'minin, if they are believers. The oath is spoken toward the people present; the verse asks whose pleasure ought to have come first. The rest of this article follows that turn: the report of what was said, the law of accepting an oath, a pronoun that is singular where two are named, and what pleasing Allah would have required of them.",
+            "bn": "তারপর আয়াত মোড় নেয়: ওয়াল্লাহু ওয়া রসূলুহূ আহাক্কু আন ইউরদূহু, আল্লাহ ও তাঁর রসূলই বেশি হকদার যে তারা তাঁকে খুশি করবে, ইন কানূ মু'মিনীন, যদি তারা মু'মিন হয়। কসম খাওয়া হচ্ছে সামনের মানুষদের উদ্দেশে, আর আয়াত জিজ্ঞেস করছে, কার সন্তুষ্টি আগে আসার কথা ছিল। এ লেখার বাকিটা সেই মোড় ধরেই এগোবে: কী বলা হয়েছিল তার বর্ণনা, কসম কবুল করার বিধান, দুজনের কথা বলে একবচন সর্বনাম, আর আল্লাহকে খুশি করতে তাদের কাছে কী চাওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Best, or Worse Than Donkeys",
+          "bn": "সেরা মানুষ, নাকি গাধার অধম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives a report from Qatada, and Ibn Kathir opens his comment with the same report. Qatada introduces it with dhukira lana, it was mentioned to us. A man of the hypocrites said: by Allah, these are our best and our nobles, and if what Muhammad says is true, they are worse than donkeys. A Muslim heard it and answered: by Allah, what Muhammad says is true, and you are worse than a donkey. The Muslim carried the remark to the Prophet ﷺ.",
+            "bn": "তাবারী কাতাদার একটি বর্ণনা আনেন, আর ইবন কাসীরও এই বর্ণনা দিয়েই তাঁর আলোচনা শুরু করেন। কাতাদা কথাটা শুরু করেন 'যুকিরা লানা' বলে, অর্থাৎ আমাদের কাছে বলা হয়েছে। মুনাফিকদের একজন বলল: আল্লাহর কসম, এরাই আমাদের সেরা মানুষ, আমাদের সম্ভ্রান্ত লোক। মুহাম্মাদ যা বলেন তা যদি সত্য হয়, তবে এরা গাধার চেয়েও অধম। এক মুসলিম তা শুনে জবাব দিলেন: আল্লাহর কসম, মুহাম্মাদ যা বলেন তা সত্য, আর তুমিই গাধার চেয়ে অধম। মুসলিম লোকটি কথাটা নবী ﷺ-এর কাছে পৌঁছে দিলেন।"
+          },
+          {
+            "en": "The Prophet ﷺ sent for the man and questioned him about it. In Qatada's words, the man began cursing himself and swearing by Allah that he had not said it, while the Muslim kept saying: Allahumma saddiq as-sadiq wa-kadhdhib al-kadhib, O Allah, confirm the truthful one and show the liar for a liar. Then, Qatada says, Allah sent down this verse. The report reaches us from a Successor and not from a Companion who saw it; it gives the scene, while the verse itself names no one.",
+            "bn": "নবী ﷺ লোকটিকে ডেকে পাঠিয়ে এ বিষয়ে জিজ্ঞেস করলেন। কাতাদার ভাষায়, লোকটি নিজেকে অভিশাপ দিতে লাগল আর আল্লাহর কসম খেয়ে বলতে লাগল, সে এ কথা বলেনি। ওদিকে মুসলিম লোকটি বারবার বলছিলেন: আল্লাহুম্মা সাদ্দিকিস সাদিকা ওয়া কাযযিবিল কাযিবা, হে আল্লাহ, সত্যবাদীকে সত্য প্রমাণ করুন, মিথ্যাবাদীকে মিথ্যাবাদী প্রমাণ করুন। তারপর, কাতাদা বলেন, আল্লাহ এই আয়াত নাযিল করলেন। বর্ণনাটি এসেছে একজন তাবেয়ীর কাছ থেকে, ঘটনা দেখেছেন এমন কোনো সাহাবির কাছ থেকে নয়। দৃশ্যটা এতে পাওয়া যায়, কিন্তু আয়াত নিজে কারও নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Boy Named 'Amir, and Tabuk",
+          "bn": "আমির নামের কিশোর, আর তাবুক"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gives a fuller version from Qatada and as-Suddi. A group of hypocrites gathered, among them al-Julas ibn Suwayd and Wadi'a ibn Thabit, and spoke against the Prophet ﷺ, saying that if what Muhammad says is true, we are worse than donkeys. With them was a young man of the Ansar called 'Amir ibn Qays, whom they looked down on. He grew angry, answered them, and told the Prophet ﷺ. They swore that 'Amir was a liar, and 'Amir swore that they were.",
+            "bn": "বাগাভী কাতাদা ও সুদ্দী থেকে আরও বিস্তারিত একটি ভাষ্য দেন। মুনাফিকদের একদল জড়ো হয়েছিল, তাদের মধ্যে ছিল আল-জুলাস ইবন সুওয়াইদ আর ওয়াদীআ ইবন সাবিত। তারা নবী ﷺ-কে নিয়ে কটু কথা বলে, আর বলে, মুহাম্মাদ যা বলেন তা সত্য হলে আমরা গাধার চেয়েও অধম। তাদের সঙ্গে ছিলেন আমির ইবন কায়স নামে আনসারদের এক কিশোর, যাকে তারা তুচ্ছ মনে করত। তিনি রেগে গিয়ে তাদের জবাব দিলেন, তারপর নবী ﷺ-কে জানালেন। তারা কসম খেল যে আমির মিথ্যাবাদী, আর আমির কসম খেলেন যে মিথ্যাবাদী তারাই।"
+          },
+          {
+            "en": "In al-Baghawi's telling, fa-saddaqahum an-Nabi ﷺ: the Prophet accepted their word, and 'Amir began to pray, O Allah, confirm the truthful one and show the liar for a liar, and the verse came down. Al-Qurtubi brings the same names under ruwiya, it is reported, and gives 'Amir's prayer differently: O Allah, do not part us until the truth of the truthful and the lie of the liar are made clear. 9:74 already carries an oath story about al-Julas, under another verse; it is not retold here.",
+            "bn": "বাগাভীর বর্ণনায় আছে, ফা সাদ্দাকাহুমুন নাবিয়্যু ﷺ: নবী ﷺ তাদের কথা গ্রহণ করলেন। তখন আমির দোয়া করতে লাগলেন, হে আল্লাহ, সত্যবাদীকে সত্য প্রমাণ করুন, মিথ্যাবাদীকে মিথ্যাবাদী প্রমাণ করুন। এরপর আয়াতটি নাযিল হয়। কুরতুবী একই নামগুলো আনেন 'রুউইয়া', অর্থাৎ বর্ণিত আছে, বলে। আমিরের দোয়াটা তাঁর কাছে একটু ভিন্ন: হে আল্লাহ, সত্যবাদীর সত্য আর মিথ্যাবাদীর মিথ্যা স্পষ্ট না হওয়া পর্যন্ত আমাদের আলাদা করবেন না। আল-জুলাসের কসমের একটি কাহিনি অন্য আয়াতের অধীনে ৯:৭৪-এ আগেই এসেছে, এখানে তা আর বলা হচ্ছে না।"
+          },
+          {
+            "en": "Al-Baghawi then mentions a second setting, from Muqatil and al-Kalbi, which he relays without a chain: hypocrites who had stayed behind from the expedition to Tabuk, swearing their excuses after the Messenger of Allah ﷺ returned. It is noted here as a report, and nothing below is built on it. So there are two occasions on record, a remark about donkeys and a set of excuses after Tabuk, and the commentators quoted here do not choose between them. Neither changes what the verse says: an oath sworn to people, and a question about whose pleasure mattered.",
+            "bn": "এরপর বাগাভী সনদ ছাড়া মুকাতিল ও কালবী থেকে আরেকটি প্রেক্ষাপটের উল্লেখ করেন: তাবুক অভিযানে না গিয়ে পেছনে থেকে যাওয়া মুনাফিকরা, আল্লাহর রসূল ﷺ ফিরে আসার পর যারা কসম খেয়ে অজুহাত দিয়েছিল। এখানে শুধু একটি বর্ণনা হিসেবে এর উল্লেখ, এর উপর কিছু দাঁড় করানো হচ্ছে না। তাহলে বর্ণনায় দুটি উপলক্ষ পাওয়া যাচ্ছে: গাধা নিয়ে একটা মন্তব্য, আর তাবুকের পরে একগাদা অজুহাত। এখানে উদ্ধৃত তাফসীরকারেরা এর কোনোটিকে বেছে নেননি। আর কোনোটিই আয়াতের কথা বদলায় না: মানুষের কাছে খাওয়া কসম, আর কার সন্তুষ্টি আসল, সেই প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Receiving an Oath You Doubt",
+          "bn": "সন্দেহের কসমও কবুল"
+        },
+        "p": [
+          {
+            "en": "Why would the Prophet ﷺ accept the word of men the verse then exposes? Al-Qurtubi answers from the law, in the third point he draws from this verse. His scholars said that the verse contains the acceptance of the swearer's oath, even though the one sworn to is not obliged to be pleased. The oath, he adds, is a right owed to the one who makes a claim, and the verse also implies that the oath is to be sworn by Allah, as he had set out earlier in his commentary.",
+            "bn": "যাদের মুখোশ আয়াত পরে খুলে দিল, নবী ﷺ তাদের কথা কেন মেনে নিলেন? কুরতুবী জবাব দেন বিধানের দিক থেকে, এ আয়াত থেকে তিনি যে তিনটি মাসআলা বের করেন তার তৃতীয়টিতে। তাঁর আলিমরা বলেছেন, কসমকারীর কসম কবুল করার কথা এ আয়াতে আছে, যদিও যার কাছে কসম খাওয়া হলো তার খুশি হওয়া জরুরি নয়। তিনি যোগ করেন, কসম দাবিদারের প্রাপ্য একটি হক। আয়াত থেকে এটাও বোঝা যায় যে কসম খেতে হবে আল্লাহর নামে, যেমনটা তিনি তাঁর তাফসীরের আগের অংশে বিস্তারিত বলেছেন।"
+          },
+          {
+            "en": "Read beside that point, al-Baghawi's fa-saddaqahum describes a judge's acceptance: an oath sworn by Allah is received, and what lies behind it is left to Allah, who in this case answered in the verse itself. Ma'arif al-Qur'an, commenting on 9:61 to 9:63 as one group, frames it from his character: the Messenger did not believe what they said and knew the reality as it was, but out of the gentleness of his nature he avoided refuting them to their faces. The two framings differ, and both keep him in the right.",
+            "bn": "কুরতুবীর এই কথার পাশে রাখলে বাগাভীর 'ফা সাদ্দাকাহুম' একজন বিচারকের গ্রহণ করার কথা বলছে: আল্লাহর নামে খাওয়া কসম কবুল করা হয়, আর তার পেছনে কী আছে তা ছেড়ে দেওয়া হয় আল্লাহর হাতে। এ ক্ষেত্রে আল্লাহ জবাব দিয়েছেন আয়াতের মধ্যেই। মাআরিফুল কুরআন ৯:৬১ থেকে ৯:৬৩ একসঙ্গে আলোচনা করতে গিয়ে বিষয়টা দেখে তাঁর চরিত্রের দিক থেকে। তার মতে রসূল ﷺ তাদের কথা বিশ্বাস করেননি, আসল অবস্থা তিনি জানতেন। কিন্তু স্বভাবের কোমলতার কারণে মুখের উপর তাদের খণ্ডন করা এড়িয়ে গেছেন। দুই ব্যাখ্যা দুই রকম, তবে কোনোটিই তাঁকে ভুলের দিকে ঠেলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swear by Allah, or Keep Silent",
+          "bn": "আল্লাহর নামে কসম, নয়তো চুপ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes that point with a saying of the Prophet ﷺ that joins two things: swearing only by Allah, and accepting an oath sworn to you. He names no collection, and in that combined wording it was not found. Its first half is in Sahih al-Bukhari (2679), from 'Abdullah: The Prophet (ﷺ) said, \"Whoever has to take an oath should swear by Allah or remain silent.\" (i.e. He should not swear by other than Allah.) That is a general teaching on oaths, not a report attached to this verse.",
+            "bn": "কুরতুবী এই মাসআলা শেষ করেন নবী ﷺ-এর একটি বাণী দিয়ে, যাতে দুটি কথা একসঙ্গে আছে: শুধু আল্লাহর নামে কসম খাওয়া, আর নিজের কাছে খাওয়া কসম মেনে নেওয়া। তিনি কোনো হাদীসগ্রন্থের নাম বলেননি, আর এই জোড়া শব্দে বাণীটি খুঁজে পাওয়া যায়নি। এর প্রথম অংশ আছে সহীহ বুখারীতে (২৬৭৯), আবদুল্লাহ (রাঃ) থেকে: নবী ﷺ বলেছেন, \"যাকে কসম খেতে হয়, সে যেন আল্লাহর নামে কসম খায়, নয়তো চুপ থাকে।\" (আমাদের অনুবাদ) এটি কসম নিয়ে সাধারণ শিক্ষা, এ আয়াতের সঙ্গে জুড়ে দেওয়া কোনো বর্ণনা নয়।"
+          },
+          {
+            "en": "The second half appears in different words in Sunan Ibn Majah (2101), from Ibn 'Umar; Ibn Majah gives no grading of his own: \"The Messenger of Allah (ﷺ) heard a man taking an oath by his father and said: 'Do not make oaths by your forefathers. Whoever makes an oath by Allah, let him fulfill his oath, and if an oath is sworn for a person by Allah, let him accept it. Whoever is not content with Allah has nothing to do with Allah.'\" It too is a general teaching, not attached to this verse. No sound hadith in the files read here attaches an occasion to this verse.",
+            "bn": "দ্বিতীয় অংশটি ভিন্ন শব্দে আছে সুনান ইবন মাজাহতে (২১০১), ইবন উমার (রাঃ) থেকে। ইবন মাজাহ নিজে এর কোনো মান উল্লেখ করেননি: \"আল্লাহর রসূল ﷺ এক লোককে তার বাবার নামে কসম খেতে শুনে বললেন: তোমরা তোমাদের বাপ-দাদার নামে কসম খেয়ো না। যে আল্লাহর নামে কসম খায়, সে যেন সত্য বলে। আর যার কাছে আল্লাহর নামে কসম খাওয়া হয়, সে যেন তাতে সন্তুষ্ট থাকে। আল্লাহর নামে যে সন্তুষ্ট হয় না, আল্লাহর সঙ্গে তার কোনো সম্পর্ক নেই।\" (আমাদের অনুবাদ) এটিও সাধারণ শিক্ষা, এ আয়াতের সঙ্গে জুড়ে দেওয়া নয়। এখানে পড়া উৎসগুলোর কোনোটিতেই সহীহ কোনো হাদীস এ আয়াতের শানে নুযূল হিসেবে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Named, One Pronoun",
+          "bn": "নাম দুটি, সর্বনাম একটি"
+        },
+        "p": [
+          {
+            "en": "The verse names Allah and His Messenger, then says an yurduhu, that they please him, with a singular pronoun. Al-Qurtubi sets out three grammarians. Sibawayh reads an ellipsis: Allah is more worthy that they please Him, and His Messenger is more worthy that they please him, with the second clause dropped, and al-Qurtubi gives a line of poetry built the same way. Muhammad ibn Yazid, al-Mubarrad, says nothing is dropped: the order is simply fronted and delayed, Allah being more worthy, and His Messenger.",
+            "bn": "আয়াত আল্লাহ ও তাঁর রসূল দুজনের নাম নেয়, তারপর বলে 'আন ইউরদূহু', যেন তারা তাঁকে খুশি করে। সর্বনামটা একবচন। কুরতুবী এখানে তিনজন ব্যাকরণবিদের মত আনেন। সীবাওয়াইহ এখানে একটা অংশ উহ্য ধরেন: আল্লাহ বেশি হকদার যে তারা তাঁকে খুশি করবে, আর তাঁর রসূলও বেশি হকদার যে তারা তাঁকে খুশি করবে। দ্বিতীয় বাক্যটা বাদ পড়েছে। কুরতুবী একই গঠনের একটা কবিতার চরণও দেন। মুহাম্মাদ ইবন ইয়াযীদ আল-মুবাররাদ বলেন, কিছুই বাদ পড়েনি। শুধু শব্দের ক্রম আগে-পিছে হয়েছে: আল্লাহ বেশি হকদার, আর তাঁর রসূলও।"
+          },
+          {
+            "en": "Al-Farra' reads it differently again: the meaning is that His Messenger is more worthy that they please him, and wa-llah is only an opening to the sentence, as people say ma sha'a Allah wa shi'ta, what Allah wills and you will. An-Nahhas, as al-Qurtubi reports him, prefers Sibawayh's view, because, he says, the Prophet ﷺ forbade saying that very phrase, and because Sibawayh's reading needs no fronting or delaying while its meaning is sound. Al-Qurtubi sets the three views and that preference side by side.",
+            "bn": "ফাররা আবার ভিন্নভাবে পড়েন। তাঁর মতে অর্থ হলো, তাঁর রসূল বেশি হকদার যে তারা তাঁকে খুশি করবে। 'ওয়াল্লাহ' শুধু বাক্যের সূচনা, যেমন লোকে বলে 'মা শা-আল্লাহু ওয়া শি'তা', আল্লাহ যা চান আর আপনি যা চান। কুরতুবীর বর্ণনায় নাহহাস সীবাওয়াইহের মতকেই অগ্রাধিকার দেন। কারণ, তাঁর কথায়, নবী ﷺ ঠিক এই কথাটি বলতে নিষেধ করেছেন। তা ছাড়া সীবাওয়াইহের পড়ায় শব্দক্রম আগে-পিছে ধরতে হয় না, আর অর্থও ঠিক থাকে। কুরতুবী তিনটি মত আর এই পছন্দ পাশাপাশি রেখে দেন।"
+          },
+          {
+            "en": "The prohibition an-Nahhas relies on is in Sunan Ibn Majah (2117), from Ibn 'Abbas, with no grading from Ibn Majah: \"When anyone of you swears an oath, let him not say: 'What Allah wills and what you will.' Rather let him say: 'What Allah wills and then what you will.'\" Al-Qurtubi then adds, under it is said, that Allah placed His pleasure in His Messenger's pleasure, and points to 4:80. Ar-Rabi' ibn Khuthaym would stop at this verse and say: a word, and what a word! It was entrusted to him, so he commands us nothing but good.",
+            "bn": "নাহহাস যে নিষেধের উপর ভর করেন, তা আছে সুনান ইবন মাজাহতে (২১১৭), ইবন আব্বাস (রাঃ) থেকে। ইবন মাজাহ এর কোনো মান উল্লেখ করেননি: \"তোমাদের কেউ কসম খেলে যেন না বলে, আল্লাহ যা চান আর আপনি যা চান। বরং যেন বলে, আল্লাহ যা চান, তারপর আপনি যা চান।\" (আমাদের অনুবাদ) এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে যোগ করেন, আল্লাহ তাঁর সন্তুষ্টিকে রসূলের সন্তুষ্টির মধ্যে রেখেছেন, আর ৪:৮০ আয়াতের দিকে ইঙ্গিত করেন। রাবী ইবন খুসাইম এ আয়াতে পৌঁছে থেমে যেতেন আর বলতেন: কী একটি কথা, কী অসাধারণ কথা! বিষয়টা তাঁর হাতে সোপর্দ করা হয়েছে, তাই তিনি আমাদের কল্যাণ ছাড়া আর কিছুর নির্দেশ দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Pleasing Him Would Take",
+          "bn": "তাঁকে খুশি করতে যা লাগত"
+        },
+        "p": [
+          {
+            "en": "How would they have pleased Allah and His Messenger? At-Tabari answers with the case in hand: by repentance, and by turning back from what they had said and uttered. Al-Muyassar answers with the whole of religion: by faith in Allah and His Messenger and obedience to them, if they are truly believers. The two answers work at different scales. One names the way out of this particular offence; the other names the whole life of faith and obedience, which neither commentator here sets against the other.",
+            "bn": "আল্লাহ ও তাঁর রসূলকে তারা খুশি করত কীভাবে? তাবারী জবাব দেন সামনের ঘটনা ধরে: তওবা করে, আর যা বলেছে ও মুখে এনেছে তা থেকে ফিরে এসে। মুয়াসসার জবাব দেয় গোটা দ্বীন ধরে: আল্লাহ ও তাঁর রসূলের প্রতি ঈমান এনে আর তাঁদের আনুগত্য করে, যদি তারা সত্যিকারের মু'মিন হয়। দুই জবাব দুই মাপের। একটি দেখায় এই নির্দিষ্ট অপরাধ থেকে বেরোনোর পথ। অন্যটি দেখায় ঈমান ও আনুগত্যের গোটা জীবন। এখানে কোনো তাফসীরকার একটিকে অন্যটির বিপরীতে দাঁড় করাননি।"
+          },
+          {
+            "en": "The closing condition, in kanu mu'minin, carries the weight. At-Tabari explains it as: if they affirm the oneness of Allah and acknowledge His promise and His threat. As-Sa'di draws the conclusion from the order of their concern. A believer, he says, puts nothing ahead of the pleasure of his Lord and the pleasure of His Messenger; so their putting the pleasure of others first shows that the faith was absent. The verse does not say they lack faith outright. It lets their own priorities say it.",
+            "bn": "শেষের শর্ত, ইন কানূ মু'মিনীন, পুরো ভারটা বহন করে। তাবারী এর ব্যাখ্যা করেন এভাবে: যদি তারা আল্লাহর একত্ব সত্য বলে মানে, আর তাঁর প্রতিশ্রুতি ও হুঁশিয়ারি স্বীকার করে। সা'দী সিদ্ধান্ত টানেন তাদের মনোযোগের ক্রম দেখে। তিনি বলেন, মু'মিন তার রবের সন্তুষ্টি আর তাঁর রসূলের সন্তুষ্টির আগে কোনো কিছুকে রাখে না। তারা অন্যদের সন্তুষ্টি আগে রেখেছে, এতেই বোঝা যায় ঈমান সেখানে ছিল না। আয়াত সরাসরি বলে না যে তাদের ঈমান নেই। তাদের নিজেদের অগ্রাধিকারই কথাটা বলে দেয়।"
+          },
+          {
+            "en": "The same pattern recurs nearby. In 9:56 they swear by Allah that they are of you, though they are not. In 9:96 they swear to you so that you may be pleased with them. 58:14 to 58:18 return to the same reliance on oaths, at greater length. And 9:63, the very next verse, asks whether they do not know what awaits whoever opposes Allah and His Messenger.",
+            "bn": "কাছাকাছি আয়াতগুলোতে একই ধরন বারবার আসে। ৯:৫৬-এ তারা আল্লাহর কসম খেয়ে বলে, তারা তোমাদেরই লোক, অথচ তারা তা নয়। ৯:৯৬-এ তারা তোমাদের কাছে কসম খায়, যাতে তোমরা তাদের উপর খুশি হও। ৫৮:১৪ থেকে ৫৮:১৮ আয়াতে কসমের উপর একই ভরসার কথা আরও বিস্তারে এসেছে। আর ঠিক পরের আয়াত ৯:৬৩ প্রশ্ন করে, তারা কি জানে না, আল্লাহ ও তাঁর রসূলের বিরোধিতাকারীর জন্য কী অপেক্ষা করছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Approval Sought From People",
+          "bn": "মানুষের কাছে খোঁজা সন্তুষ্টি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the hypocrites of Madinah in the Prophet's lifetime, as the text describes them, and the reports above name men of that generation. It licenses nothing against any living person or community, and gives no one the right to call a neighbour a hypocrite because he swears too readily. Al-Qurtubi's own point cuts the other way: an oath sworn by Allah is received, and what lies behind it belongs to Allah. The verse is a mirror held up to the reader.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর জীবদ্দশায় মদীনার মুনাফিকদের বর্ণনা দেয়, ঠিক যেভাবে কুরআন তাদের বর্ণনা দিয়েছে। ওপরের বর্ণনাগুলোও সেই প্রজন্মের মানুষদের নাম নেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কেউ একটু বেশি কসম খায় বলে তাকে মুনাফিক বলার অধিকারও কাউকে দেয় না। কুরতুবীর নিজের মাসআলা বরং উল্টো দিকে টানে: আল্লাহর নামে খাওয়া কসম কবুল করা হয়, আর তার পেছনে কী আছে, তা আল্লাহর ব্যাপার। আয়াতটি পাঠকের সামনে ধরা এক আয়না।"
+          },
+          {
+            "en": "Seen that way, the question is about the reader's own audience. When my word is doubted, whose good opinion am I rushing to restore, and what am I willing to say to restore it? The hypocrites' oath was addressed to the people in front of them; it could not reach Allah, who had heard the original remark. As-Sa'di's measure applies to anyone: the pleasure put first shows what the heart holds. The way back that at-Tabari names, repentance and turning from what was said, is open to whoever needs it.",
+            "bn": "এভাবে দেখলে প্রশ্নটা নিজের শ্রোতাকে নিয়ে। আমার কথায় কেউ সন্দেহ করলে আমি কার ভালো ধারণা ফেরাতে ছুটি, আর তা ফেরাতে কী বলতে রাজি থাকি? মুনাফিকদের কসম ছিল সামনের মানুষদের উদ্দেশে। কিন্তু আসল কথাটা আল্লাহ শুনেছিলেন, তাঁর কাছে সে কসমের কোনো দাম ছিল না। সা'দীর মাপকাঠি সবার জন্যই খাটে: কার সন্তুষ্টি আগে রাখা হচ্ছে, তা-ই বলে দেয় অন্তরে কী আছে। আর তাবারী যে ফেরার পথের কথা বলেন, তওবা আর বলা কথা থেকে ফিরে আসা, সে পথ যার দরকার তার জন্যই খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "9:64": {
     "sections": [
       {

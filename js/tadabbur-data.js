@@ -44717,6 +44717,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read the hypocrites' portrait as four questions put to yourself: what you urge, what you discourage, where your hand stays shut, and how often you remember Allah.",
     "lessonBn": "মুনাফিকদের এই ছবিকে নিজের প্রতি চারটি প্রশ্ন হিসেবে পড়ুন: আপনি কিসের দিকে ডাকেন, কিসে বাধা দেন, কোথায় হাত গুটিয়ে রাখেন, আর আল্লাহকে কতটা স্মরণ করেন।"
+  },
+  "9:62": {
+    "reflectionEn": "A man is overheard saying something ugly, and when he is confronted, he swears it was never said. The oath is aimed at the people in front of him: he wants their goodwill back and the matter closed. The verse does not argue with the oath. It asks a different question: whose approval was he working for? Allah and His Messenger are more worthy to be pleased, it says, if they really believed. The hypocrites of that day are the ones described, and I name no one else by it. But I know the pull. When my word is doubted, how quickly do I reach for a solemn phrase to restore my standing, and how seldom do I stop to ask what Allah saw?",
+    "reflectionBn": "একজন লোক আড়ালে একটা কুৎসিত কথা বলে ফেলেছে, কেউ শুনে ফেলেছে। মুখোমুখি হতেই সে কসম খেয়ে বলে, এমন কথা সে বলেইনি। কসমটা তার সামনের মানুষগুলোর জন্য। সে চায় তাদের মন আবার নরম হোক, ব্যাপারটা চাপা পড়ুক। আয়াত কসমের সঙ্গে তর্কে যায় না। অন্য একটা প্রশ্ন তোলে: সে আসলে কার খুশির জন্য খাটছিল? তারা যদি সত্যিই মু'মিন হতো, তবে আল্লাহ ও তাঁর রসূলকে খুশি করাই ছিল বেশি হক। আয়াতটি সেদিনের মুনাফিকদের কথা বলে, আমি এ দিয়ে আর কারও নাম নিই না। কিন্তু টানটা আমি চিনি। আমার কথায় কেউ সন্দেহ করলে নিজের মান ফেরাতে কত তাড়াতাড়ি ভারী একটা কসমের দিকে হাত বাড়াই, আর কত কম থেমে ভাবি, আল্লাহ কী দেখেছেন?",
+    "pointsEn": [
+      "When I am caught out, is my first move to repair what people think of me, or to repair what I did?",
+      "Have I ever used Allah's name to make a claim sound safer than it really was?",
+      "Whose approval am I picturing when I decide what to say in a hard conversation?",
+      "When someone swears to me, can I accept the oath and leave what I cannot know to Allah?",
+      "What would change this week if pleasing Allah came before pleasing whoever is in the room?"
+    ],
+    "pointsBn": [
+      "ধরা পড়লে আমি প্রথমে কোনটা মেরামত করতে ছুটি: মানুষ আমাকে কী ভাবছে সেটা, নাকি আমি যা করেছি সেটা?",
+      "কোনো দাবিকে আসলের চেয়ে নিরাপদ শোনাতে আমি কি কখনো আল্লাহর নাম টেনে এনেছি?",
+      "কঠিন কোনো আলাপে কী বলব ঠিক করার সময় আমার চোখে কার সন্তুষ্টি ভাসে?",
+      "কেউ আমার কাছে কসম খেলে আমি কি তা মেনে নিয়ে, যা জানার উপায় নেই তা আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "ঘরে যে-ই থাকুক, তাকে খুশি করার আগে যদি আল্লাহকে খুশি করার কথা ভাবতাম, এ সপ্তাহে কী বদলাত?"
+    ],
+    "lessonEn": "When your word is doubted, repair what you did rather than your reputation; Allah and His Messenger are more worthy of being pleased than any audience.",
+    "lessonBn": "আপনার কথায় সন্দেহ উঠলে সুনাম নয়, নিজের কাজটাই শুধরে নিন; যেকোনো শ্রোতার চেয়ে আল্লাহ ও তাঁর রসূলকে খুশি করাই বেশি হক।"
   }
 };
 
