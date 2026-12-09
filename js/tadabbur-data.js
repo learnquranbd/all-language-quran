@@ -44459,6 +44459,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A refusal repeated becomes a custom, and Allah's way with such customs does not change; look at your own habits while they are still habits.",
     "lessonBn": "বারবার করা অস্বীকার একসময় রীতি হয়ে যায়, আর এমন রীতির ব্যাপারে আল্লাহর নিয়ম বদলায় না। তাই নিজের অভ্যাসগুলো অভ্যাস থাকতেই সেগুলোর দিকে তাকান।"
+  },
+  "8:30": {
+    "reflectionEn": "Three options were weighed against one man: hold him fast, kill him, or drive him out of his town. Each was a real plan, made by people with the power to carry it out. The verse names all three, then answers them in one line: they plan, and Allah plans, and Allah is the best of planners. It was recalled after the danger had passed, so that the one who heard it could look back and see how close it had come and how it had been turned. Most of us have known a night when someone else's plan felt final. Whose planning did I count on then? And when I plan against someone, would I be content for Allah to see all of it?",
+    "reflectionBn": "একজন মানুষকে নিয়ে তিনটি পথ ভাবা হচ্ছিল: তাঁকে আটকে রাখা, মেরে ফেলা, নয়তো নিজের শহর থেকে তাড়িয়ে দেওয়া। কোনোটাই কথার কথা ছিল না। যারা ভাবছিল, তাদের হাতে তা করে ফেলার ক্ষমতাও ছিল। আয়াত তিনটি পথই গুনে বলে, তারপর এক লাইনে জবাব দেয়: তারা কৌশল করে, আল্লাহও কৌশল করেন, আর আল্লাহই শ্রেষ্ঠ কৌশলী। কথাটা মনে করিয়ে দেওয়া হয়েছিল বিপদ কেটে যাওয়ার পরে, যাতে শ্রোতা ফিরে তাকিয়ে দেখতে পান, বিপদ কত কাছে এসেছিল আর কীভাবে তা ঘুরে গেল। আমাদের অনেকেরই এমন রাত গেছে, যখন অন্যের পরিকল্পনাকেই শেষ কথা মনে হয়েছে। সে রাতে আমি কার পরিকল্পনার উপর ভরসা করেছিলাম? আর আমি যখন কারও বিরুদ্ধে ছক কষি, আল্লাহ তার পুরোটা দেখছেন জেনে কি আমি স্বস্তিতে থাকতে পারি?",
+    "pointsEn": [
+      "Which plan made against me, or which harm I feared, never happened, and have I ever thanked Allah for that by name?",
+      "When I lie awake over what others might do, whose planning am I really counting on?",
+      "Is there a plan of mine, made quietly against another person, that I would not want Allah to see in full?",
+      "Looking back on a hard season, can I see the turn that came from Allah rather than from my own cleverness?",
+      "Do I treat Allah's planning as a reason to stop taking care, or as the strength to keep doing my part?"
+    ],
+    "pointsBn": [
+      "আমার বিরুদ্ধে করা কোন পরিকল্পনা, কিংবা যে ক্ষতির ভয় পেয়েছিলাম, শেষ পর্যন্ত ঘটেনি? সেটার নাম ধরে আল্লাহর শুকরিয়া কি কখনো আদায় করেছি?",
+      "অন্যরা কী করতে পারে ভেবে যখন রাতে ঘুম আসে না, তখন আসলে আমি কার পরিকল্পনার উপর ভরসা রাখছি?",
+      "চুপিচুপি অন্য কারও বিরুদ্ধে আমার কি এমন কোনো ছক আছে, যার পুরোটা আল্লাহ দেখুন, তা আমি চাই না?",
+      "কঠিন কোনো সময়ের দিকে ফিরে তাকালে কি দেখতে পাই, মোড়টা ঘুরেছিল আল্লাহর পক্ষ থেকে, আমার চালাকিতে নয়?",
+      "আল্লাহর কৌশলের কথা ভেবে আমি কি সাবধানতা ছেড়ে দিই, নাকি সেখান থেকেই নিজের ভাগের কাজ চালিয়ে যাওয়ার শক্তি পাই?"
+    ],
+    "lessonEn": "When others plan against you, do your part and lean on the One whose planning is best; and look back often at the dangers He has already turned away.",
+    "lessonBn": "অন্যরা আপনার বিরুদ্ধে পরিকল্পনা করলে নিজের ভাগের কাজটুকু করুন আর ভরসা রাখুন তাঁর উপর, যাঁর কৌশল সবার সেরা। আর যে বিপদগুলো তিনি আগেই ফিরিয়ে দিয়েছেন, সেগুলোর দিকে বারবার ফিরে তাকান।"
   }
 };
 

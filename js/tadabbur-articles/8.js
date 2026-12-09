@@ -2151,6 +2151,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Makkan Night, Recalled Later",
+          "bn": "মক্কার রাত, মদীনায় স্মরণ"
+        },
+        "p": [
+          {
+            "en": "Wa-idh yamkuru bika alladhina kafaru: and when those who disbelieved plotted against you. Al-Baghawi reads the opening as joined to the command in 8:26, remember when you were few. The plotting, he says, happened in Makkah, but the surah is Madinan, so Allah reminded them of it at Madina, as in 9:40: if you do not help him, Allah has already helped him. At-Tabari hears it as a reminder of favour to the Prophet ﷺ himself: remember, O Muhammad, when the idolaters of your own people plotted against you.",
+            "bn": "ওয়া ইয যামকুরু বিকাল্লাযীনা কাফারূ: আর স্মরণ কর, যখন কাফিররা তোমার বিরুদ্ধে চক্রান্ত করছিল। বাগাভী এ শুরুটাকে জুড়ে দেন ৮:২৬ আয়াতের আদেশের সঙ্গে: স্মরণ কর, যখন তোমরা ছিলে অল্প। তাঁর ব্যাখ্যা হলো, চক্রান্তটা হয়েছিল মক্কায়, অথচ সূরাটি মাদানী। তাই আল্লাহ মদীনায় এসে কথাটা মনে করিয়ে দিলেন, যেমন ৯:৪০ আয়াতে: তোমরা যদি তাঁকে সাহায্য না কর, আল্লাহ তো তাঁকে সাহায্য করেছেনই। তাবারী একে দেখেন নবী ﷺ-কে নিজের প্রতি অনুগ্রহের কথা মনে করিয়ে দেওয়া হিসেবে: হে মুহাম্মাদ, স্মরণ কর, যখন তোমার নিজের কওমের মুশরিকরা তোমার বিরুদ্ধে চক্রান্ত করেছিল।"
+          },
+          {
+            "en": "Ibn Kathir states it outright: this verse is Madinan. The report he quotes from Ibn Ishaq says Allah sent down al-Anfal after the Prophet ﷺ reached Madina, reminding him of His favours and His care for him. Not every early voice agrees. At-Tabari relays through Ibn Jurayj that 'Ikrima called this verse Makkan, and that Mujahid said the same. At-Tabari records the report and moves on without settling it.",
+            "bn": "ইবন কাসীর সোজাসুজি বলেন, আয়াতটি মাদানী। ইবন ইসহাক থেকে তিনি যে বর্ণনা আনেন, তাতে আছে: নবী ﷺ মদীনায় পৌঁছানোর পর আল্লাহ সূরা আনফাল নাযিল করেন, তাঁকে নিজের নিয়ামত আর তাঁর প্রতি নিজের যত্নের কথা মনে করিয়ে দিতে। তবে পূর্বসূরিদের সবাই এ কথায় একমত নন। তাবারী ইবন জুরাইজের সূত্রে জানান, ইকরিমা এ আয়াতকে মাক্কী বলেছেন, মুজাহিদও একই কথা বলেছেন। তাবারী বর্ণনাটি উল্লেখ করে সামনে এগিয়ে যান, কোনো মীমাংসা দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Plans in One Breath",
+          "bn": "এক নিঃশ্বাসে তিন পরিকল্পনা"
+        },
+        "p": [
+          {
+            "en": "The verse lists the aims in a row joined by aw, or: li-yuthbituka aw yaqtuluka aw yukhrijuka, to hold you fast, or kill you, or drive you out. As-Sa'di pictures the idolaters taking counsel in Dar an-Nadwa over the Prophet ﷺ. Either they would keep him among them, imprisoned and bound; or kill him and so, as they claimed, be rid of his harm; or expel him and clear him out of their homes. Each man put forward his view, he says, until they settled on one.",
+            "bn": "আয়াত লক্ষ্যগুলো একটার পর একটা সাজায়, মাঝখানে 'আও', মানে অথবা: লিয়ুসবিতূকা আও ইয়াকতুলূকা আও ইউখরিজূকা, তোমাকে আটকে রাখতে, অথবা হত্যা করতে, অথবা বের করে দিতে। সা'দী ছবিটা আঁকেন দারুন নাদওয়ার পরামর্শসভায়, যেখানে মুশরিকরা নবী ﷺ-কে নিয়ে কী করবে তা ভাবছিল। হয় তাঁকে নিজেদের মধ্যে বন্দি করে, বেঁধে রাখবে। নয়তো মেরে ফেলবে, যাতে তাদের ধারণায় তাঁর অনিষ্ট থেকে রেহাই মেলে। নয়তো ঘরবাড়ি থেকে তাড়িয়ে দেবে। সা'দী বলেন, প্রত্যেকে নিজের মত দিল, শেষে সবাই একটা মতে এসে মিলল।"
+          },
+          {
+            "en": "Al-Qurtubi calls the verse a report of what the idolaters agreed on in Dar an-Nadwa. The Muyassar keeps to the plain sense: the idolaters of your people in Makkah schemed to confine you, kill you or banish you from your land. As-Suddi, in the report at-Tabari carries and Ibn Kathir relays, ties the third aim to 17:76, where they came near to unsettling him in the land so as to drive him out of it.",
+            "bn": "কুরতুবী বলেন, দারুন নাদওয়ায় মুশরিকরা যে চক্রান্তে একমত হয়েছিল, আয়াতটি তারই খবর। মুয়াসসার সোজা অর্থেই থাকে: মক্কায় তোমার কওমের মুশরিকরা ষড়যন্ত্র করছিল তোমাকে আটকে রাখতে, হত্যা করতে, নয়তো দেশ থেকে নির্বাসনে পাঠাতে। সুদ্দীর যে বর্ণনা তাবারী এনেছেন আর ইবন কাসীর উল্লেখ করেছেন, তাতে তৃতীয় লক্ষ্যটি ১৭:৭৬ আয়াতের সঙ্গে জোড়া: তারা তোমাকে দেশ থেকে উৎখাত করে বের করে দেওয়ার উপক্রম করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bound, Jailed, Bewitched or Wounded",
+          "bn": "বাঁধা, বন্দি, জাদু না জখম"
+        },
+        "p": [
+          {
+            "en": "The hardest word comes first. Al-Qurtubi gives li-yuthbituka as to confine you, noting that athbatahu is said of a person locked up. At-Tabari reports that the interpreters differed. One group took it as shackling: Ibn 'Abbas, through 'Ali ibn Abi Talha, and Mujahid both gloss it as to tie you up, and Qatada as to bind you fast. A second group read it as prison: 'Ata' said to jail you, and 'Abdullah ibn Kathir, not the later mufassir, said the same, while Ibn Zayd has them saying, jail him.",
+            "bn": "সবচেয়ে কঠিন শব্দটি আসে শুরুতেই। কুরতুবী লিয়ুসবিতূকা-র অর্থ করেন তোমাকে আটকে রাখতে। তিনি জানান, কাউকে বন্দি করলে আরবিতে বলা হয় 'আসবাতাহু'। তাবারী জানান, এ শব্দ নিয়ে মুফাসসিরদের মধ্যে মতভেদ আছে। একটি দলের মতে এর মানে শিকলে বাঁধা। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) আর মুজাহিদ, দুজনেই বলেছেন: তোমাকে বেঁধে ফেলতে। কাতাদা বলেছেন: তোমাকে কষে বাঁধতে। আরেক দলের মতে এর মানে কারাগার। আতা বলেছেন: তোমাকে জেলে পুরতে। আবদুল্লাহ ইবন কাসীরও তা-ই বলেছেন; ইনি পরের যুগের মুফাসসির ইবন কাসীর নন। আর ইবন যায়দের বর্ণনায় তাদের মুখের কথা: ওকে জেলে ভরো।"
+          },
+          {
+            "en": "A third group, at-Tabari records, read it as to bewitch you. That view rests on a report in which Abu Talib asks his nephew what his people are plotting against him. Ibn Kathir calls the mention of Abu Talib in it very gharib, rather munkar: the verse is Madinan, and the plotting to bind, banish or kill came on the very night of the Hijra, about three years after Abu Talib had died. It is recorded here with that verdict, and nothing is built on it.",
+            "bn": "তাবারী তৃতীয় একটি দলের কথাও লেখেন, যাদের মতে অর্থ: তোমাকে জাদু করতে। এ মতের ভিত্তি একটি বর্ণনা, যেখানে আবু তালিব তাঁর ভাতিজাকে জিজ্ঞেস করেন, কওমের লোকেরা তাঁর বিরুদ্ধে কী ফন্দি আঁটছে। ইবন কাসীর বলেন, এতে আবু তালিবের উল্লেখ খুবই গারীব, বরং মুনকার। কারণ আয়াতটি মাদানী। আর বেঁধে রাখা, নির্বাসন বা হত্যার এই শলাপরামর্শ হয়েছিল ঠিক হিজরতের রাতে, আবু তালিবের মৃত্যুর প্রায় ৩ বছর পরে। মতটি এখানে ওই মন্তব্যসহ শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi adds a fourth sense. He cites Aban ibn Taghlib and Abu Hatim: to weigh you down with wounds and heavy beating, and quotes a line of verse in which a caliph is left muthbat, laid up and in pain. Ibn Kathir closes the question from the other side. As-Suddi's gloss, confinement and binding, takes in what both main groups said; it gathers the views, he says, and it is what usually happens when one person means another harm. Most of the sources fetched here settle on holding him captive.",
+            "bn": "কুরতুবী চতুর্থ একটি অর্থও আনেন। আবান ইবন তাগলিব আর আবু হাতিমের মতে অর্থ হলো: জখম আর কঠিন মারধরে তোমাকে কাবু করে ফেলতে। সাক্ষী হিসেবে তিনি একটি কবিতার লাইন তোলেন, যেখানে এক খলিফা 'মুসবাত', মানে ব্যথায় শয্যাশায়ী। ইবন কাসীর প্রশ্নটার মীমাংসা করেন অন্য দিক থেকে। সুদ্দী বলেছিলেন, ইসবাত মানে আটকে রাখা আর বেঁধে রাখা। ইবন কাসীরের মতে এ কথায় দুই দলের বক্তব্যই ধরা আছে, সব মত এখানে এসে মেলে। আর কেউ কারও অনিষ্ট চাইলে সাধারণত এটাই করে। এখানে আনা উৎসগুলোর বেশিরভাগই শেষ পর্যন্ত বন্দি করে রাখার অর্থে স্থির।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Council at Dar an-Nadwa",
+          "bn": "দারুন নাদওয়ার বৈঠক"
+        },
+        "p": [
+          {
+            "en": "The tafsirs tie the verse to a known night. Ibn Kathir and at-Tabari relay the account from Ibn Ishaq, through Ibn Abi Najih from Mujahid from Ibn 'Abbas, with a second line through al-Kalbi from Badhan; as-Suddi tells it too, and al-Baghawi gives it from Ibn 'Abbas and other interpreters. It is a sira report, and none of the tafsirs here grades it. In outline: once the Ansar had accepted Islam, the chiefs of Quraysh feared his cause would grow, and they met in Dar an-Nadwa to decide what to do with him.",
+            "bn": "তাফসীরগুলো আয়াতটিকে একটি পরিচিত রাতের সঙ্গে যুক্ত করে। ইবন কাসীর ও তাবারী ঘটনাটি আনেন ইবন ইসহাক থেকে, ইবন আবী নাজীহ, মুজাহিদ ও ইবন আব্বাস (রাঃ)-এর সূত্রে, সঙ্গে কালবী ও বাযানের আরেকটি সূত্রে। সুদ্দীও ঘটনাটি বলেছেন, আর বাগাভী তা এনেছেন ইবন আব্বাস (রাঃ) ও অন্য মুফাসসিরদের বরাতে। এটি সীরাতের বর্ণনা, এখানকার কোনো তাফসীর এর মান নির্ণয় করেনি। সংক্ষেপে ঘটনা এই: আনসাররা ইসলাম গ্রহণ করার পর কুরাইশ নেতারা ভয় পেল যে তাঁর দাওয়াত আরও বেড়ে যাবে। তাই তাঁকে নিয়ে কী করা যায়, ঠিক করতে তারা দারুন নাদওয়ায় বসল।"
+          },
+          {
+            "en": "An old man from Najd joined them at the door; the reports say he was Iblis in that shape. One proposal was to chain him in a house until he died, as poets before him had; the old man warned that his companions would free him. Another was to send him away; his speech, the old man answered, would win other Arabs to march back against them. Then Abu Jahl proposed a young man from every clan, all striking at once, so the blood would spread across the tribes and Banu Hashim would have to take blood money.",
+            "bn": "নাজদের এক বৃদ্ধ দরজায় এসে তাদের সঙ্গে যোগ দিল। বর্ণনাগুলো বলে, সে ছিল ওই রূপ ধরা ইবলীস। একজন প্রস্তাব দিল, তাঁকে শিকলে বেঁধে একটা ঘরে আটকে রাখা হোক, যতদিন না আগের কবিদের মতো তিনিও মারা যান। বৃদ্ধ সাবধান করল, তাঁর সঙ্গীরা এসে তাঁকে ছাড়িয়ে নেবে। আরেকজন বলল, তাঁকে দূরে পাঠিয়ে দেওয়া হোক। বৃদ্ধের জবাব: তাঁর কথার টানে অন্য আরবরা তাঁর দলে ভিড়বে, তারপর তোমাদের বিরুদ্ধেই ফিরে আসবে। তখন আবু জাহল প্রস্তাব দিল, প্রত্যেক গোত্র থেকে একজন করে যুবক নেওয়া হোক, সবাই একসঙ্গে আঘাত করবে। তাহলে রক্তের দায় সব গোত্রে ছড়িয়ে যাবে, আর বনু হাশিম রক্তপণ নিয়েই চুপ থাকতে বাধ্য হবে।"
+          },
+          {
+            "en": "The old man approved, and they parted agreed. Jibril came, the report goes on, told him of the plan and that he should not sleep that night in his usual bed, and Allah gave him leave to go. The same report adds that their talk of waiting for the poet to die is answered in 52:30. These details belong to the reporters; the verse itself names only the three aims and Him who undid them.",
+            "bn": "বৃদ্ধ এতে সায় দিল, আর সবাই এ সিদ্ধান্তে একমত হয়ে উঠে গেল। বর্ণনা বলে চলে, জিবরীল (আঃ) এসে তাঁকে পরিকল্পনার খবর দিলেন, আর বললেন সে রাতে নিজের চেনা বিছানায় না ঘুমাতে। আল্লাহ তখন তাঁকে বের হয়ে যাওয়ার অনুমতি দিলেন। একই বর্ণনায় আছে, কবির মৃত্যুর অপেক্ষায় থাকার যে কথা তারা বলেছিল, তার জবাব এসেছে ৫২:৩০ আয়াতে। এসব খুঁটিনাটি বর্ণনাকারীদের। আয়াত নিজে শুধু তিনটি লক্ষ্যের নাম নেয়, আর নাম নেয় তাঁর, যিনি সেগুলো ভেস্তে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Borrowed Bed and a Web",
+          "bn": "ধার করা বিছানা, মাকড়সার জাল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi tells the night briefly and says the account is well known in the sira and elsewhere. They lay in wait at his door all night to kill him when he came out. He told 'Ali ibn Abi Talib to sleep in his bed, asked Allah to blind them to his trail, and went out while sleep had overcome them, putting dust on their heads. In the morning 'Ali came out and told them no one was in the house, and they knew he had slipped past and was safe.",
+            "bn": "কুরতুবী রাতের ঘটনাটি সংক্ষেপে বলেন, আর জানান, সীরাত ও অন্যান্য গ্রন্থে এ বর্ণনা সুপরিচিত। তারা সারা রাত তাঁর দরজায় ওত পেতে ছিল, বের হলেই হত্যা করবে। তিনি আলী ইবন আবী তালিব (রাঃ)-কে নিজের বিছানায় ঘুমাতে বললেন। আল্লাহর কাছে দোয়া করলেন, তারা যেন তাঁর পায়ের চিহ্ন দেখতে না পায়। তারপর যখন তাদের উপর ঘুম চেপে বসেছে, তিনি বেরিয়ে গেলেন, যাওয়ার সময় তাদের মাথায় মাটি ছিটিয়ে দিলেন। সকালে আলী (রাঃ) বেরিয়ে এসে জানালেন, ঘরে কেউ নেই। তখন তারা বুঝল, তিনি হাতছাড়া হয়ে নিরাপদে চলে গেছেন।"
+          },
+          {
+            "en": "Al-Baghawi adds that he scattered the dust while reciting from Ya Sin, 36:8 and 36:9, and went with Abu Bakr to the cave in Thawr. He left 'Ali behind in Makkah to hand back the deposits people had left with him, because they trusted his truthfulness and honesty. The man whose death was being planned was still returning other people's property. In al-Baghawi's telling, the pursuers reached the cave, saw a spider's web across its mouth, and reasoned that no one could have gone in; he stayed there three nights.",
+            "bn": "বাগাভী যোগ করেন, তিনি সূরা ইয়াসীনের ৩৬:৮ ও ৩৬:৯ আয়াত পড়তে পড়তে মাটি ছিটিয়েছিলেন, তারপর আবু বকর (রাঃ)-কে নিয়ে সাওরের গুহায় যান। আলী (রাঃ)-কে তিনি মক্কায় রেখে যান মানুষের আমানত ফেরত দিতে। তাঁর সত্যবাদিতা আর বিশ্বস্ততার জন্যই লোকেরা তাঁর কাছে জিনিস গচ্ছিত রাখত। যাঁকে হত্যার ছক কষা হচ্ছে, তিনি তখনও অন্যের সম্পদ ফিরিয়ে দেওয়ার ব্যবস্থা করছেন। বাগাভীর বর্ণনায়, পিছু ধাওয়াকারীরা গুহার মুখে পৌঁছে দেখল মাকড়সার জাল। তারা ভাবল, কেউ ভেতরে ঢুকলে এ জাল থাকত না। তিনি সেখানে তিনটি রাত কাটালেন।"
+          },
+          {
+            "en": "Imam Ahmad records an account of that night from Ibn 'Abbas through Miqsam, which Ibn Kathir quotes and at-Tabari carries through 'Abd ar-Razzaq; it is cited here as Ahmad's report only, and the tafsirs give it no grading. Qatada and Miqsam, in at-Tabari, close the scene in a phrase: when morning came they saw 'Ali, and Allah turned their plot back. No tafsir consulted here attaches to this verse a hadith from al-Bukhari, Muslim or the Sunan.",
+            "bn": "ইমাম আহমাদ মিকসামের সূত্রে ইবন আব্বাস (রাঃ) থেকে সে রাতের একটি বিবরণ এনেছেন। ইবন কাসীর তা উদ্ধৃত করেছেন, আর তাবারী এনেছেন আবদুর রাযযাকের সূত্রে। এখানে এটি কেবল আহমাদের বর্ণনা হিসেবেই উল্লেখ করা হলো, আর তাফসীরগুলো এর কোনো মান উল্লেখ করেনি। তাবারীতে কাতাদা ও মিকসাম দৃশ্যটা শেষ করেন এক বাক্যে: সকাল হলে তারা আলী (রাঃ)-কে দেখল, আর আল্লাহ তাদের চক্রান্ত ব্যর্থ করে ফিরিয়ে দিলেন। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে বুখারী, মুসলিম বা সুনান গ্রন্থগুলোর কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makr When Said of Allah",
+          "bn": "আল্লাহর বেলায় মাকর"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns: wa-yamkuruna wa-yamkuru Allah, wallahu khayru al-makirin, and they plot, and Allah plots, and Allah is the best of planners. Al-Qurtubi defines makr as arranging a matter in secret, and makr from Allah as His requiting them with punishment for their plotting from where they do not perceive. Al-Baghawi cites ad-Dahhak, they make and Allah makes, then says makr is planning, and from Allah it is planning by the truth; it was also said, he adds, that He repays them with the recompense of plotting.",
+            "bn": "এরপর আয়াত মোড় নেয়: ওয়া ইয়ামকুরূনা ওয়া ইয়ামকুরুল্লাহ, ওয়াল্লাহু খাইরুল মাকিরীন। তারা চক্রান্ত করে, আল্লাহও কৌশল করেন, আর আল্লাহই শ্রেষ্ঠ কৌশলী। কুরতুবীর সংজ্ঞায় মাকর হলো গোপনে কোনো কাজের ব্যবস্থা করা। আর আল্লাহর মাকর মানে তাদের চক্রান্তের প্রতিফল হিসেবে এমন দিক থেকে শাস্তি দেওয়া, যা তারা টেরও পায় না। বাগাভী দাহহাকের কথা আনেন: তারা বানায়, আল্লাহও বানান। তারপর বলেন, মাকর মানে পরিকল্পনা, আর আল্লাহর পরিকল্পনা হয় সত্যের ভিত্তিতে। তিনি আরও জানান, কেউ কেউ বলেছেন: তিনি তাদের চক্রান্তের উপযুক্ত প্রতিদান দেন।"
+          },
+          {
+            "en": "The Muyassar says Allah turned their plot back on them as a recompense. Ma'arif al-Qur'an, citing Mazhari, explains that makr at root means stopping an opponent from carrying out his intent by a stratagem: praiseworthy when the end is good, blameworthy when it is bad. So the word is used of Allah only where the context leaves no room for the blameworthy kind, as here. None of these likens Allah's planning to theirs. Theirs was a secret aimed at a man's life; His, in their words, is truth and requital.",
+            "bn": "মুয়াসসার বলে, আল্লাহ তাদের চক্রান্ত প্রতিফল হিসেবে তাদের উপরেই ফিরিয়ে দিয়েছেন। মাআরিফুল কুরআন মাযহারীর বরাতে ব্যাখ্যা করে, মূলে মাকর মানে কৌশল খাটিয়ে প্রতিপক্ষকে তার উদ্দেশ্য হাসিল করতে না দেওয়া। উদ্দেশ্য ভালো হলে তা প্রশংসার, মন্দ হলে নিন্দার। তাই আল্লাহর ক্ষেত্রে শব্দটা আসে কেবল সেখানে, যেখানে প্রসঙ্গই নিন্দনীয় অর্থের সুযোগ রাখে না, যেমন এখানে। এঁদের কেউই আল্লাহর কৌশলকে তাদের কৌশলের মতো বলেননি। তাদেরটা ছিল একজন মানুষের প্রাণনাশের গোপন ফন্দি। আর আল্লাহরটা, তাঁদের ভাষায়, সত্য আর ন্যায্য প্রতিফল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Plan That Outlasted Theirs",
+          "bn": "যে কৌশল টিকে রইল"
+        },
+        "p": [
+          {
+            "en": "How that planning worked is spelled out. Ibn Kathir gives, through Ibn Ishaq, the gloss of 'Urwa ibn az-Zubayr, which paraphrases the clause in Allah's voice: I plotted against them with My firm plan until I rescued you from them; at-Tabari has the same words from Ibn Ishaq. At-Tabari then draws out the point for the Prophet ﷺ at Madina: remember My favour in planning against those who plotted against you, until I saved you and destroyed them; so go on with My command against those who fight you, and do not be alarmed at their numbers.",
+            "bn": "সেই কৌশল কীভাবে কাজ করেছিল, তাফসীরে তা খুলে বলা আছে। ইবন কাসীর ইবন ইসহাকের সূত্রে উরওয়া ইবন যুবাইরের ব্যাখ্যা আনেন, যেখানে আয়াতের কথাটা আল্লাহর জবানিতে খুলে বলা হয়েছে: আমি আমার মজবুত কৌশলে তাদের বিরুদ্ধে ব্যবস্থা নিলাম, শেষে তোমাকে তাদের হাত থেকে উদ্ধার করলাম। তাবারীও ইবন ইসহাক থেকে একই কথা এনেছেন। তারপর তাবারী মদীনায় নবী ﷺ-এর জন্য শিক্ষাটা খুলে বলেন: যারা তোমার বিরুদ্ধে চক্রান্ত করতে চেয়েছিল, তাদের বিরুদ্ধে আমার কৌশলের অনুগ্রহ মনে রাখো, যা তোমাকে বাঁচিয়েছে আর তাদের ধ্বংস করেছে। তাই যারা তোমার সঙ্গে লড়ে, তাদের বেলায় আমার আদেশ নিয়ে এগিয়ে যাও, তাদের সংখ্যা দেখে ঘাবড়ে যেয়ো না।"
+          },
+          {
+            "en": "As-Sa'di follows the line forward. Allah kept His Messenger from them and gave him leave to emigrate to Madina, strengthened him with the Muhajirun and the Ansar, and his cause kept rising until he entered Makkah by force and its people came under his rule, though he had left it in hiding, afraid for his life. Then as-Sa'di exclaims: glory be to Him who is subtle and kind with His servant, whom no contender can overcome.",
+            "bn": "সা'দী ঘটনাটাকে সামনে টেনে নিয়ে যান। আল্লাহ তাঁর রসূলকে তাদের হাত থেকে রক্ষা করলেন, মদীনায় হিজরতের অনুমতি দিলেন, মুহাজির আর আনসারদের দিয়ে তাঁকে শক্তি জোগালেন। তাঁর দাওয়াত উঁচুতে উঠতেই থাকল, শেষে তিনি শক্তি দিয়ে মক্কায় প্রবেশ করলেন, আর মক্কাবাসী তাঁর শাসনের অধীনে এল। অথচ একদিন তিনি সেখান থেকে বেরিয়েছিলেন লুকিয়ে, প্রাণের ভয় নিয়ে। সা'দী তখন বলে ওঠেন: পবিত্র সেই সত্তা, যিনি নিজের বান্দার প্রতি সূক্ষ্মদর্শী ও দয়ালু, যাঁকে কোনো প্রতিদ্বন্দ্বী হারাতে পারে না।"
+          },
+          {
+            "en": "Read with its neighbours, the recollection has a point. In 8:31 the same people dismiss the recitation as old tales, and 8:33 says Allah would not punish them while the Prophet ﷺ was among them; 8:34 then asks why He should not, once they bar people from al-Masjid al-Haram. Between those verses sits this night: the man they meant to bind, kill or banish walked out alive, and the planning they trusted came to nothing.",
+            "bn": "পাশের আয়াতগুলোর সঙ্গে মিলিয়ে পড়লে স্মরণটার উদ্দেশ্য বোঝা যায়। ৮:৩১ আয়াতে সেই লোকেরাই তিলাওয়াত শুনে বলে, এ তো আগের লোকদের কেচ্ছা। ৮:৩৩ আয়াত বলে, নবী ﷺ তাদের মাঝে থাকা অবস্থায় আল্লাহ তাদের শাস্তি দেবেন না। তারপর ৮:৩৪ আয়াত প্রশ্ন তোলে, তারা যখন মাসজিদুল হারামের পথ আটকায়, তখন কেন শাস্তি দেবেন না? এসব আয়াতের মাঝখানে দাঁড়িয়ে আছে এই রাত। যাঁকে তারা বাঁধতে, মারতে বা তাড়াতে চেয়েছিল, তিনি জীবিত হেঁটে বেরিয়ে গেলেন। আর যে পরিকল্পনার উপর তারা ভরসা করেছিল, তা শূন্যে মিলিয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Others Plan Against You",
+          "bn": "অন্যরা যখন ছক কষে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse recalls what the chiefs of Quraysh, disbelievers in Makkah, planned against the Prophet ﷺ on a single night, and what Allah did with that plan. It describes those men and that night. It licenses nothing against any living person or community, and it hands no one the right to cast a rival, a neighbour or a people as the plotters of Dar an-Nadwa. Allah's planning is said of Allah; it is no warrant for anyone to scheme in His name.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মনে করায়, মক্কার কাফির কুরাইশ নেতারা একটি রাতে নবী ﷺ-এর বিরুদ্ধে কী পরিকল্পনা করেছিল, আর আল্লাহ সেই পরিকল্পনার কী পরিণতি করলেন। আয়াত বর্ণনা করছে সেই লোকদের আর সেই রাতের কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিদ্বন্দ্বী, প্রতিবেশী বা কোনো জাতিকে দারুন নাদওয়ার ষড়যন্ত্রকারী বানানোর অধিকারও কাউকে দেয় না। আল্লাহর কৌশলের কথা আল্লাহরই বেলায় বলা। তাঁর নাম নিয়ে কারও ছক কষার সনদ এটা নয়।"
+          },
+          {
+            "en": "What the verse does give a reader is a way to carry fear. Plans made against us can be real, and the people making them can have power; the verse does not pretend otherwise, and it lists the three aims without softening them. In the accounts, the rescue came through ordinary things as well: a borrowed bed, a companion, a cave, three nights of waiting. Allah's planning did not cancel those means. It was the reason they worked.",
+            "bn": "পাঠককে আয়াতটি যা দেয়, তা হলো ভয়টা বয়ে নেওয়ার একটা উপায়। আমাদের বিরুদ্ধে করা পরিকল্পনা সত্যিও হতে পারে, আর যারা করে, তাদের ক্ষমতাও থাকতে পারে। আয়াত তা অস্বীকার করে না, তিনটি লক্ষ্যই নরম না করে গুনে বলে। বর্ণনাগুলোতে উদ্ধার এসেছিল সাধারণ জিনিসের ভেতর দিয়েও: ধার করা একটা বিছানা, একজন সঙ্গী, একটা গুহা, তিনটি রাতের অপেক্ষা। আল্লাহর কৌশল এসব উপায় বাতিল করেনি। বরং সে কারণেই উপায়গুলো কাজে লেগেছিল।"
+          },
+          {
+            "en": "It also turns a question back on the reader. Makr in al-Qurtubi's sense, arranging a matter in secret, is something people do every day, in offices, families and disputes. When I plan quietly against another person, the verse reminds me who else is planning, and by the truth. When I am the one planned against, it asks me to look back at dangers already turned aside, as it asked the Prophet ﷺ to look back from Madina at a night in Makkah.",
+            "bn": "আয়াতটি একটা প্রশ্ন পাঠকের দিকেও ফিরিয়ে দেয়। কুরতুবীর অর্থে মাকর, মানে গোপনে কোনো কাজের ব্যবস্থা করা, মানুষ প্রতিদিনই করে: অফিসে, পরিবারে, বিবাদে। আমি যখন চুপিচুপি কারও বিরুদ্ধে ছক কষি, আয়াত মনে করিয়ে দেয় আর কে পরিকল্পনা করছেন, আর তা সত্যের ভিত্তিতে। আর আমি যখন নিজেই কারও ছকের শিকার, আয়াত বলে, যে বিপদগুলো আগেই সরে গেছে, সেগুলোর দিকে ফিরে তাকাও। যেমন নবী ﷺ-কে মদীনা থেকে ফিরে তাকাতে বলা হয়েছিল মক্কার এক রাতের দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "8:32": {
     "sections": [
       {
