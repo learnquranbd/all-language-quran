@@ -4291,6 +4291,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Next Example Struck",
+          "bn": "এরপর আরেক দৃষ্টান্ত"
+        },
+        "p": [
+          {
+            "en": "Pharaoh's story in this surah closes at 43:56: We made them a precedent and an example for those who came later. The very next verse sets out another example and records only how it was received: wa-lamma duriba bnu Maryama mathalan idha qawmuka minhu yasiddun, and when the son of Maryam was struck as an example, at once your people raised an outcry at it. Nine Arabic words, and no speech in them. The disputants' words come in 43:58; here there is only the sound they made.",
+            "bn": "এ সূরায় ফেরাউনের কাহিনি শেষ হয় ৪৩:৫৬-এ: আমি তাদের বানালাম অতীতের নজির, আর পরবর্তীদের জন্য দৃষ্টান্ত। ঠিক পরের আয়াত আরেকটি দৃষ্টান্তের কথা তোলে, তবে জানায় কেবল লোকে সেটা কীভাবে নিল: ওয়া লাম্মা দুরিবাবনু মারইয়ামা মাসালান ইযা কাওমুকা মিনহু ইয়াসিদ্দূন, আর যখন মারইয়াম-পুত্রকে দৃষ্টান্ত হিসেবে পেশ করা হলো, অমনি তোমার জাতি তা নিয়ে শোরগোল তুলল। আরবিতে নয়টি শব্দ, তাতে কারও মুখের কোনো কথা নেই। তর্ককারীদের কথা আসে ৪৩:৫৮-এ। এখানে আছে শুধু তাদের তোলা আওয়াজ।"
+          },
+          {
+            "en": "Almost every part of the verse leaves a question that the commentators answer differently. Duriba is passive, so the one who struck the example goes unnamed. Mathalan does not say what the example was. Qawmuka, your people, is said to the Prophet ﷺ; as-Sa'di glosses it as those who deny you, and Ibn 'Abbas (RA), in al-'Awfi's report in at-Tabari, says it means Quraysh. Minhu and yasiddun carry a dispute over a vowel and a preposition. The thread of the word mathal from 43:56 to 43:59 is traced under 43:59.",
+            "bn": "আয়াতের প্রায় প্রতিটি অংশেই একটা করে প্রশ্ন থেকে যায়, আর মুফাসসিররা তার জবাব দেন ভিন্ন ভিন্নভাবে। দুরিবা ক্রিয়ায় কর্তার নাম নেই, তাই দৃষ্টান্তটা কে দিল, আয়াত তা বলে না। মাসালান শব্দও বলে না দৃষ্টান্তটা কী ছিল। কাওমুকা, তোমার জাতি, কথাটা নবী ﷺ-কে বলা। সা'দীর ব্যাখ্যায় এরা হলো যারা তোমাকে মিথ্যাবাদী বলে। আর তাবারীতে আওফীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, এরা কুরাইশ। মিনহু আর ইয়াসিদ্দূন নিয়ে মতভেদ আছে, একটা পেশ-যেরের প্রশ্নে, আরেকটা ছোট্ট একটি শব্দের প্রশ্নে। ৪৩:৫৬ থেকে ৪৩:৫৯ পর্যন্ত মাসাল শব্দের সুতোটা দেখানো হয়েছে ৪৩:৫৯-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Struck, but by Whom?",
+          "bn": "দৃষ্টান্তটা দিল কে?"
+        },
+        "p": [
+          {
+            "en": "The commentators supply the missing subject of duriba in two ways. At-Tabari, in his own voice, makes it Allah: when Allah likened 'Isa (AS), whom He brought into being without a sire, to Adam (AS), whom He created from dust without a sire, at once your people clamoured. Al-Muyassar makes it the idolaters: they struck 'Isa son of Maryam as an example while disputing with Muhammad ﷺ, arguing from the Christians' worship of him. Al-Qurtubi relays from Ibn 'Abbas (RA) that it was struck by 'Abdullah ibn az-Ziba'ra as-Sahmi, while he was still a disbeliever.",
+            "bn": "দুরিবা ক্রিয়ার না-বলা কর্তাকে মুফাসসিররা দুইভাবে পূরণ করেন। তাবারী নিজের ভাষ্যে কর্তা ধরেন আল্লাহকে। ঈসা (আঃ)-কে আল্লাহ বাবা ছাড়া অস্তিত্বে এনেছিলেন, আর আদম (আঃ)-কে মাটি থেকে বাবা ছাড়াই সৃষ্টি করেছিলেন। আল্লাহ যখন এ দিক থেকে ঈসাকে আদমের সঙ্গে তুলনা করলেন, তখনই তোমার জাতি হইচই শুরু করল। মুয়াসসার কর্তা ধরে মুশরিকদের। তারা মুহাম্মাদ ﷺ-এর সঙ্গে ঝগড়ায় নেমে মারইয়াম-পুত্র ঈসাকে দৃষ্টান্ত হিসেবে টেনে আনল, আর খ্রিস্টানরা যে তাঁর ইবাদত করে, সেটাকেই যুক্তি বানাল। কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, দৃষ্টান্তটা দিয়েছিল আবদুল্লাহ ইবনুয যিবা'রা আস-সাহমী, তখনও সে কাফির।"
+          },
+          {
+            "en": "As-Sa'di reads the example another way again: it means that the worship of 'Isa (AS) was forbidden, and his worship put on a level with the worship of idols and of rivals set up beside Allah. On that reading the example is a ruling, not a likeness. Al-Qurtubi opens by linking the verse to 43:45, ask those of Our messengers We sent before you, through Qatadah: once that verse came, the idolaters seized on the matter of 'Isa (AS). The commentators name different strikers and different examples, and this article settles none of them.",
+            "bn": "সা'দী দৃষ্টান্তটা পড়েন আরেকভাবে। তাঁর মতে এর মানে, ঈসা (আঃ)-এর ইবাদত নিষেধ করা হলো, আর তাঁর ইবাদতকে রাখা হলো মূর্তি ও আল্লাহর সমকক্ষদের ইবাদতের কাতারে। এ পাঠে দৃষ্টান্ত কোনো তুলনা নয়, একটা বিধান। কুরতুবী শুরু করেন ৪৩:৪৫-এর সঙ্গে যোগ দেখিয়ে, যেখানে বলা হয়েছে, তোমার আগে আমার যে রাসূলদের পাঠিয়েছি তাদের জিজ্ঞেস করো। কাতাদার বরাতে তিনি বলেন, ওই আয়াত আসার পর মুশরিকরা ঈসা (আঃ)-এর প্রসঙ্গ আঁকড়ে ধরল। দৃষ্টান্ত কে দিল আর দৃষ্টান্তটা কী, দুটো নিয়েই মুফাসসিরদের কথা আলাদা। এ লেখা কোনো পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid of What He Wanted",
+          "bn": "কুরাইশের ভয়টা কী ছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari goes on to say what the outcry meant on his reading. They clamoured and said: Muhammad wants nothing from us but that we take him as a god we worship, as the Christians worshipped the Messiah. He names Mujahid and Qatadah among those who said something close to this. Mujahid, through Ibn Abi Najih: Quraysh said, Muhammad only wants us to worship him as the people of 'Isa worshipped 'Isa. Al-Qurtubi gives Mujahid's report too, and al-Baghawi closes his comment on the verse with almost the same words.",
+            "bn": "নিজের পাঠ অনুযায়ী শোরগোলটার মানে কী, তাবারী তা-ও বলে দেন। তারা হইচই করে বলছিল: মুহাম্মাদ আমাদের কাছে আর কিছু চায় না, শুধু চায় আমরা তাকে ইলাহ বানিয়ে তার ইবাদত করি, যেমন খ্রিস্টানরা মাসীহের ইবাদত করেছে। যাঁরা এর কাছাকাছি কথা বলেছেন, তাঁদের মধ্যে তিনি মুজাহিদ ও কাতাদার নাম আনেন। ইবন আবী নাজীহের সূত্রে মুজাহিদ বলেন: কুরাইশ বলল, মুহাম্মাদ শুধু চায় আমরা তার ইবাদত করি, যেমন ঈসার জাতি ঈসার ইবাদত করেছে। কুরতুবীও মুজাহিদের এ বর্ণনা আনেন, আর বাগাভী আয়াতের ব্যাখ্যা শেষ করেন প্রায় এই কথা দিয়েই।"
+          },
+          {
+            "en": "Qatadah comes through two routes. Through Ma'mar: when 'Isa son of Maryam was mentioned, Quraysh took alarm and said, Muhammad wants only that we do with him what the Christians did with 'Isa son of Maryam. Through Sa'id: when 'Isa was mentioned in the Qur'an, the idolaters of Quraysh asked what he meant by mentioning him, and said, he wants us to love him as the Christians loved 'Isa. Neither report, as at-Tabari gives it, mentions Adam (AS). Ma'arif al-Qur'an lists the charge among its accounts, that he ﷺ wanted to be worshipped as 'Isa (AS) is; its answer is under 43:59.",
+            "bn": "কাতাদার কথা আসে দুই সূত্রে। মা'মারের সূত্রে: মারইয়াম-পুত্র ঈসার কথা উঠতেই কুরাইশ আতঙ্কিত হয়ে পড়ল। তারা বলল, খ্রিস্টানরা মারইয়াম-পুত্র ঈসার সঙ্গে যা করেছে, মুহাম্মাদ চায় আমরা তার সঙ্গে ঠিক তা-ই করি। সাঈদের সূত্রে: কুরআনে ঈসার কথা আসায় কুরাইশের মুশরিকরা জানতে চাইল, ঈসার কথা তুলে সে কী বোঝাতে চায়। তারা বলল, সে চায় আমরা তাকে ভালোবাসি, যেমন খ্রিস্টানরা ঈসাকে ভালোবেসেছে। তাবারী যেভাবে দিয়েছেন, তাতে এ দুই বর্ণনার কোনোটিতেই আদম (আঃ)-এর উল্লেখ নেই। মাআরিফুল কুরআন তার বর্ণনাগুলোর মধ্যে এই অভিযোগও আনে: নবী ﷺ নাকি চান, ঈসা (আঃ)-এর মতো তাঁরও ইবাদত হোক। মাআরিফের জবাবটা আছে ৪৩:৫৯-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Content to Stand Where He Stands",
+          "bn": "ঈসার কাতারে থাকতেই রাজি"
+        },
+        "p": [
+          {
+            "en": "The second reading ties the verse to 21:98, you and what you worship besides Allah are fuel for Hell. At-Tabari records it as the view of others: when that verse came down, the idolaters said, we are content for our gods to be with 'Isa, 'Uzayr and the angels, since all of these are worshipped besides Allah. Al-Baghawi says that Ibn 'Abbas (RA) and most commentators hold the verse came down about Ibn az-Ziba'ra's dispute with the Prophet ﷺ over 'Isa (AS), and notes that he has told it under Surat al-Anbiya'.",
+            "bn": "দ্বিতীয় পাঠ আয়াতটিকে জুড়ে দেয় ২১:৯৮-এর সঙ্গে: তোমরা আর আল্লাহকে ছেড়ে যাদের ইবাদত করো, সবাই জাহান্নামের ইন্ধন। তাবারী একে অন্যদের মত হিসেবে আনেন। ওই আয়াত নাযিল হলে মুশরিকরা বলল, আমাদের উপাস্যরা ঈসা, উযাইর আর ফেরেশতাদের সঙ্গে থাকুক, তাতেই আমরা রাজি, কারণ আল্লাহকে ছেড়ে এদের সবারই তো ইবাদত হয়। বাগাভী বলেন, ইবন আব্বাস (রাঃ) ও অধিকাংশ মুফাসসিরের মতে আয়াতটি নাযিল হয় ঈসা (আঃ)-কে নিয়ে নবী ﷺ-এর সঙ্গে ইবনুয যিবা'রার বিতর্ক উপলক্ষে। ঘটনাটি তিনি সূরা আম্বিয়ার ব্যাখ্যায় আগেই বলেছেন বলে জানান।"
+          },
+          {
+            "en": "Al-Muyassar tells the same scene and names the sound: a din and clamour raised in joy and delight. The idolaters said, we are content that our gods stand where 'Isa stands, and Allah sent down 21:101, those for whom the best has gone before from Us will be kept far from it. Al-Muyassar draws the point: of the idolaters' gods, the one cast into the Fire is whoever was pleased to be worshipped. Al-Qurtubi has Quraysh marvel at Ibn az-Ziba'ra's words and think he had won the argument, and adds: that is the meaning of yasiddun.",
+            "bn": "মুয়াসসার একই দৃশ্যের কথা বলে, আর আওয়াজটারও নাম দেয়: খুশি আর আনন্দে তোলা হট্টগোল ও শোরগোল। মুশরিকরা বলল, আমাদের উপাস্যরা ঈসার জায়গায় থাকুক, আমরা তাতেই রাজি। তখন আল্লাহ নাযিল করলেন ২১:১০১: যাদের জন্য আমার পক্ষ থেকে আগেই কল্যাণ নির্ধারিত হয়ে আছে, তাদের তা থেকে দূরে রাখা হবে। মুয়াসসার এখান থেকে সিদ্ধান্ত টানে: মুশরিকদের উপাস্যদের মধ্যে আগুনে ফেলা হবে তাকেই, যে নিজের ইবাদত হওয়ায় খুশি ছিল। কুরতুবীর বর্ণনায় ইবনুয যিবা'রার কথা শুনে কুরাইশ অবাক হয়ে গেল, ভাবল সে তর্কে জিতে গেছে। কুরতুবী যোগ করেন, ইয়াসিদ্দূনের মানে এটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yasiddun or Yasuddun",
+          "bn": "ইয়াসিদ্দূন না ইয়াসুদ্দূন"
+        },
+        "p": [
+          {
+            "en": "The verb is read two ways. Nafi', Ibn 'Amir and al-Kisa'i read yasuddun, with a damma on the sad, and the rest read yasiddun, with a kasra (al-Qurtubi). Al-Baghawi names the same group as the people of Madinah and Sham, with al-Kisa'i. At-Tabari describes the split by city: most Madinan readers and a group of Kufans read the damma, some readers of Kufah and Basrah the kasra. Al-Qurtubi gives the verb from al-Jawhari: sadda yasiddu sadidan, that is, he clamoured.",
+            "bn": "ক্রিয়াটি দুইভাবে পড়া হয়। কুরতুবী জানান, নাফি', ইবন আমির ও কিসাঈ পড়েন ইয়াসুদ্দূন, স্বাদ হরফে পেশ দিয়ে, আর বাকিরা পড়েন ইয়াসিদ্দূন, যের দিয়ে। বাগাভীও একই দলের নাম বলেন: মদীনা ও শামের কারীরা, সঙ্গে কিসাঈ। তাবারী ভাগটা দেখান শহর ধরে। মদীনার অধিকাংশ কারী আর কূফার একদল পড়েন পেশ দিয়ে, কূফা ও বসরার কিছু কারী যের দিয়ে। ক্রিয়াটির অর্থের জন্য কুরতুবী জাওহারীর কথা আনেন: সাদ্দা ইয়াসিদ্দু সাদীদান, অর্থাৎ সে হইচই করল।"
+          },
+          {
+            "en": "Many hold that the two are one word in two dialects. Al-Kisa'i, as al-Qurtubi and al-Baghawi both report, compares pairs such as ya'rishun and ya'rushun, or yanimmu and yanummu, said of carrying tales. At-Tabari gives the same view from some Basran grammarians, with some Kufans agreeing, and then his own verdict. Both are well-known readings and well-known dialects with one meaning. Had the meaning differed, he argues, the commentators would have differed over it as the readers did; they did not, and all explain it as they clamour and take alarm. Either reading is correct.",
+            "bn": "অনেকের মতে দুটো আসলে একই শব্দ, দুই গোত্রের দুই উচ্চারণ। কুরতুবী ও বাগাভী দুজনেই জানান, কিসাঈ এর তুলনা দেন এমন সব জোড়ার সঙ্গে: ইয়া'রিশূন আর ইয়া'রুশূন, কিংবা চোগলখুরির অর্থে ইয়ানিম্মু আর ইয়ানুম্মু। তাবারী একই মত আনেন বসরার কিছু ব্যাকরণবিদের কাছ থেকে, কূফার কয়েকজনও যাতে সায় দেন। তারপর দেন নিজের রায়। দুটোই সুপরিচিত কিরাআত, সুপরিচিত দুই উচ্চারণ, অর্থ একটাই। তাঁর যুক্তি: অর্থে ফারাক থাকলে কারীদের মতো মুফাসসিররাও ব্যাখ্যায় ভাগ হয়ে যেতেন। তা হননি, সবাই এর ব্যাখ্যা দিয়েছেন হইচই করা আর আতঙ্কিত হওয়া দিয়ে। কাজেই যে কিরাআতেই পড়া হোক, ঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minhu, Not 'Anhu",
+          "bn": "মিনহু, আনহু নয়"
+        },
+        "p": [
+          {
+            "en": "Others split the two meanings. Qutrub, in al-Qurtubi, takes the damma from sudud, turning away, and the kasra from dajij, clamour. Ibrahim an-Nakha'i glosses the damma as they turn away (al-Qurtubi), and Ibn Kathir gives an-Nakha'i the same gloss. Al-Baghawi also reads the damma as turning away, and sets 4:61 beside it, yasudduna 'anka sududa, turning away from you in aversion. At-Tabari reports one scholar for whom the damma means they swerve aside, and some readers of the kasra for whom the damma means turning from the truth.",
+            "bn": "আরেক দল দুই উচ্চারণে দুই অর্থ ধরেন। কুরতুবীতে কুতরুব বলেন, পেশ দিয়ে পড়লে শব্দটা সুদূদ থেকে, মানে মুখ ফিরিয়ে নেওয়া। যের দিয়ে পড়লে দাজীজ থেকে, মানে হইচই। কুরতুবী জানান, ইবরাহীম নাখঈ পেশের পাঠের অর্থ করেন, তারা মুখ ফিরিয়ে নেয়। ইবন কাসীরও নাখঈর নামে এই অর্থই দেন। বাগাভীও পেশকে মুখ ফেরানো অর্থে পড়েন, আর পাশে রাখেন ৪:৬১, ইয়াসুদ্দূনা আনকা সুদূদা, তারা তোমার কাছ থেকে একেবারে মুখ ফিরিয়ে নেয়। তাবারী একজন আলেমের কথা আনেন, যাঁর মতে পেশের অর্থ তারা পাশ কাটিয়ে সরে যায়। যের-পড়া কিছু লোকের মতে আবার পেশের অর্থ সত্য থেকে মুখ ফেরানো।"
+          },
+          {
+            "en": "The small word minhu, from it, carries the rest of the debate. Abu 'Ubayd objects that if the sense were turning away from the truth, the verse would say 'anhu yasuddun, away from it. Al-Farra' replies, as al-Qurtubi cites him, that minhu and 'anhu are the same. Abu 'Ubaydah takes the damma as they swerve, with min giving the cause, since yasuddun is not construed with min; with the kasra, min goes with the verb: they clamour at it. As-Sa'di, glossing yasiddun, and al-Muyassar both take minhu as because of it.",
+            "bn": "বাকি তর্কটা ঘোরে ছোট্ট শব্দ মিনহু, তা থেকে, নিয়ে। আবূ উবাইদের আপত্তি: অর্থ যদি সত্য থেকে মুখ ফেরানো হতো, আয়াতে থাকত আনহু ইয়াসুদ্দূন, তা থেকে সরে যায়। কুরতুবী ফাররার জবাব উদ্ধৃত করেন: মিনহু আর আনহু এখানে একই। আবূ উবাইদা পেশের পাঠে অর্থ করেন, তারা সরে যায়। তখন মিন বোঝায় কারণ, কেননা ইয়াসুদ্দূন ক্রিয়ার সঙ্গে মিন বসে না। আর যেরের পাঠে মিন ক্রিয়ার সঙ্গেই জোড়া: তারা তা নিয়ে হইচই করে। ইয়াসিদ্দূনের ব্যাখ্যায় সা'দী, আর মুয়াসসারও, মিনহুর মানে করেন এর কারণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clamour, Laughter or Alarm",
+          "bn": "হইচই, হাসি, নাকি আতঙ্ক"
+        },
+        "p": [
+          {
+            "en": "The glosses of the word itself are many, and they belong with their names. At-Tabari gives they clamour, yadijjun, from Ibn 'Abbas (RA) by several routes, Abu Razin's among them, and the same from Mujahid, ad-Dahhak and as-Suddi; from Qatadah, they take alarm and clamour. Al-Qurtubi likens the sound to camels clamouring as loads are lifted onto them. Al-Baghawi has Sa'id ibn al-Musayyib say they shout, ad-Dahhak they raise a din, Qatadah they take alarm, and al-Qurazi they grow restless.",
+            "bn": "শব্দটির ব্যাখ্যা অনেক, আর প্রতিটি ব্যাখ্যা থাকা উচিত যাঁর কথা তাঁর নামের সঙ্গে। তাবারী ইবন আব্বাস (রাঃ) থেকে কয়েকটি সূত্রে আনেন ইয়াদিজ্জূন, তারা হইচই করে। আবূ রাযীনের সূত্রও এর মধ্যে আছে। মুজাহিদ, দাহহাক ও সুদ্দী থেকেও একই অর্থ, আর কাতাদা থেকে: তারা আতঙ্কিত হয় ও হইচই করে। কুরতুবী আওয়াজটার তুলনা দেন পিঠে বোঝা চাপানোর সময় উটের চেঁচিয়ে ওঠার সঙ্গে। বাগাভীতে সাঈদ ইবনুল মুসাইয়িব বলেন, তারা চেঁচায়। দাহহাক বলেন, তারা শোর তোলে। কাতাদা বলেন, তারা আতঙ্কিত হয়। আর কুরাযী বলেন, তারা অস্থির হয়ে ওঠে।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic gives a different gloss under several of the same names. From Ibn 'Abbas, Mujahid, 'Ikrimah, ad-Dahhak and as-Suddi: they laugh, that is, they were delighted by it; from Qatadah, they take alarm and laugh. Al-Qurtubi also gives they laugh from Ibn 'Abbas. So the same Companion and Successors stand behind clamour in one tafsir and laughter in another, and each is reported here as it reads. The two translations shown with this verse follow the two strands: the English has laughed aloud, the Bengali an uproar.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরে কয়েকজন একই ব্যক্তির নামে আসে ভিন্ন ব্যাখ্যা। ইবন আব্বাস, মুজাহিদ, ইকরিমা, দাহহাক ও সুদ্দী থেকে: তারা হাসে, অর্থাৎ ব্যাপারটা তাদের খুব মনে ধরল। কাতাদা থেকে: তারা আতঙ্কিত হয় ও হাসে। কুরতুবীও ইবন আব্বাস থেকে 'তারা হাসে' অর্থটি আনেন। তাহলে একই সাহাবী ও তাবেয়ীদের নামে এক তাফসীরে আছে হইচই, আরেকটিতে হাসি। এখানে প্রতিটি তাফসীর যেমন বলে, তেমনই রাখা হলো। এ আয়াতের সঙ্গে দেখানো দুই অনুবাদও দুই ধারা ধরে চলে: ইংরেজিতে জোরে হেসে ওঠা, বাংলায় হট্টগোল।"
+          },
+          {
+            "en": "The glosses differ on mood as well. Al-Muyassar calls it a din of joy and delight, and Ma'arif's translation adds in joy in brackets. As-Sa'di says they pressed on in their quarrel with you, shouted, and claimed they had won the argument and come off best. Qatadah's alarm points the other way. In the reports themselves, delight goes with the 21:98 account, in which Quraysh thought Ibn az-Ziba'ra had won, and alarm with Qatadah's, in which they feared what was wanted of them.",
+            "bn": "মেজাজ নিয়েও ব্যাখ্যাগুলো আলাদা। মুয়াসসার বলে, হট্টগোলটা ছিল খুশি আর আনন্দের। মাআরিফের অনুবাদেও বন্ধনীতে যোগ করা আছে, আনন্দে। সা'দী বলেন, তারা তোমার সঙ্গে ঝগড়ায় গোঁ ধরে রইল, চেঁচাল, আর দাবি করল যুক্তিতে তারাই জিতেছে, বাজিমাত করেছে। কাতাদার আতঙ্ক ইঙ্গিত করে উল্টো দিকে। বর্ণনাগুলোর ভেতরেই দেখা যায়, আনন্দের কথা এসেছে ২১:৯৮-এর ঘটনার সঙ্গে, যেখানে কুরাইশ ভেবেছিল ইবনুয যিবা'রা জিতে গেছে। আর আতঙ্ক এসেছে কাতাদার বর্ণনায়, যেখানে তাদের কাছে কী চাওয়া হচ্ছে ভেবে কুরাইশ ভয় পেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Left Ungraded",
+          "bn": "যে বর্ণনাগুলোর মান বলা নেই"
+        },
+        "p": [
+          {
+            "en": "Some reports on this verse carry words to the Prophet ﷺ, and none comes with a grading in the texts consulted. Ibn Kathir cites a report of Imam Ahmad from Ibn 'Abbas (RA) through Abu Yahya, on Quraysh and the Christians' worship of 'Isa (AS); it is relayed only from Ahmad, with no grading. Ibn Abi Hatim's version is likewise ungraded, and al-Qurtubi gives the exchange from Ibn 'Abbas without a chain. Ibn Ishaq's account, which opens according to what reached me, is retold under 43:59. Nothing here is built on any of them.",
+            "bn": "এ আয়াত নিয়ে কিছু বর্ণনায় নবী ﷺ-এর নামে কথা আছে, কিন্তু হাতের তাফসীরগুলোতে কোনোটিরই মান বলা নেই। ইবন কাসীর আবূ ইয়াহইয়ার সূত্রে ইবন আব্বাস (রাঃ) থেকে ইমাম আহমাদের একটি বর্ণনা আনেন। বিষয়: কুরাইশ, আর খ্রিস্টানরা যে ঈসা (আঃ)-এর ইবাদত করে। বর্ণনাটি এসেছে শুধু আহমাদের সূত্রে, মান উল্লেখ নেই। ইবন আবী হাতিমের রূপটিরও মান বলা নেই, আর কুরতুবী কথোপকথনটি আনেন ইবন আব্বাস থেকে, কোনো সনদ ছাড়া। ইবন ইসহাকের বর্ণনা শুরু হয় 'আমার কাছে যা পৌঁছেছে' বলে, সেটি বলা হয়েছে ৪৩:৫৯-এর আলোচনায়। এখানে এগুলোর কোনোটির উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "At-Tabari also has, through al-Farra' and introduced with I was told, a report that Ibn 'Abbas (RA) faulted a nephew of 'Ubayd ibn 'Umayr over how he read this word; it is mentioned only. No tafsir consulted attaches a sound, graded hadith to this verse; the graded hadith nearby, from Abu Umamah (RA), belongs to 43:58 and is set out under 43:59. The verse describes particular disputants of Quraysh at a particular moment, and licenses nothing against any living person or community. The Christians' worship of 'Isa (AS) enters here only as the argument the tafsirs report Quraysh making.",
+            "bn": "তাবারীতে ফাররার সূত্রে, 'আমাকে জানানো হয়েছে' বলে শুরু হওয়া আরেকটি বর্ণনা আছে: এই শব্দের পাঠ নিয়ে ইবন আব্বাস (রাঃ) উবাইদ ইবন উমাইরের এক ভাতিজার ভুল ধরেছিলেন। এটি শুধু উল্লেখ করা হলো। কোনো তাফসীর এ আয়াতের সঙ্গে মান-নির্ধারিত সহীহ হাদীস জোড়েনি। কাছাকাছি যে হাদীসটির মান জানা, আবূ উমামা (রাঃ) থেকে, সেটি ৪৩:৫৮-এর, আর তা আছে ৪৩:৫৯-এর আলোচনায়। আয়াতটি বলে কুরাইশের নির্দিষ্ট কিছু তর্ককারীর কথা, এক নির্দিষ্ট মুহূর্তে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। খ্রিস্টানদের ঈসা (আঃ)-এর ইবাদতের প্রসঙ্গ এখানে আসে কেবল কুরাইশের সেই যুক্তি হিসেবে, যা তাফসীরগুলো বর্ণনা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had He Weighed the Word",
+          "bn": "শব্দটা ওজন করে দেখলে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a remark that turns the episode towards reading. Had Ibn az-Ziba'ra reflected on the verse, he says, he would not have objected to it, for 21:98 says ma, what, and not man, who; it meant idols and whatever has no reason, not the Messiah or the angels, even though they are worshipped. The objection that won the room rested on a word its author had not weighed. The admiration came at once; the answer came in 21:101 and in the verses after this one.",
+            "bn": "কুরতুবী একটা মন্তব্য যোগ করেন, যা ঘটনাটিকে পড়ার প্রশ্নে নিয়ে আসে। তিনি বলেন, ইবনুয যিবা'রা আয়াতটি নিয়ে একটু ভাবলে আপত্তিই করত না। কারণ ২১:৯৮-এ আছে মা, অর্থাৎ যা, মান অর্থাৎ যে নয়। তাতে উদ্দেশ্য মূর্তি আর বোধহীন জিনিস, মাসীহ বা ফেরেশতারা নন, যদিও তাঁদেরও ইবাদত হয়। যে আপত্তি মজলিস মাতিয়ে দিল, তা দাঁড়িয়ে ছিল এমন এক শব্দের উপর, যা আপত্তিকারী ওজন করে দেখেনি। বাহবা এসেছিল সঙ্গে সঙ্গে। জবাব এল ২১:১০১-এ, আর এ আয়াতের পরের আয়াতগুলোতে।"
+          },
+          {
+            "en": "Read for oneself, the verse asks how quickly I make a noise. The English translation here has immediately, and Ma'arif at once: the din came before any weighing. A point that seems to win an argument can fill a gathering in a moment, at a table, in a meeting, online, and the crowd's delight feels like proof. It is not. Alarm can turn into noise just as fast when a truth cuts against what I hold. Before I applaud, or protest, I can do what al-Qurtubi says Ibn az-Ziba'ra did not: weigh the words.",
+            "bn": "নিজের জন্য পড়লে আয়াতটি জিজ্ঞেস করে, আমি কত তাড়াতাড়ি শোর তুলি। এখানকার ইংরেজি অনুবাদ বলে তৎক্ষণাৎ, মাআরিফ বলে সঙ্গে সঙ্গে। শোরগোল উঠেছিল কিছু মেপে দেখার আগেই। যে কথা তর্কটা জিতিয়ে দিচ্ছে বলে মনে হয়, তা মুহূর্তে মজলিস ভরিয়ে দিতে পারে, খাবারের টেবিলে, অফিসের বৈঠকে, অনলাইনে। ভিড়ের উল্লাসকেই তখন প্রমাণ মনে হয়। প্রমাণ সেটা নয়। কোনো সত্য যখন আমার ধারণার বিরুদ্ধে যায়, আতঙ্কও একই রকম দ্রুত শোরগোলে বদলে যেতে পারে। হাততালি বা প্রতিবাদের আগে আমি সেটাই করতে পারি, যা কুরতুবীর কথায় ইবনুয যিবা'রা করেনি: কথাগুলো ওজন করে দেখা।"
+          }
+        ]
+      }
+    ]
+  },
   "43:59": {
     "sections": [
       {

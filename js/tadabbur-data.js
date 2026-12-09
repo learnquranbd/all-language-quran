@@ -53649,6 +53649,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Receive whatever portion of children Allah has given you with thanks, and never treat childlessness, or a home of daughters, as a mark of anyone's lesser worth.",
     "lessonBn": "আল্লাহ সন্তানের যে ভাগ দিয়েছেন, শুকরিয়ার সঙ্গে তা গ্রহণ করুন। আর নিঃসন্তান হওয়া বা শুধু কন্যাসন্তান থাকাকে কখনো কারও মর্যাদা কম হওয়ার চিহ্ন ভাববেন না।"
+  },
+  "43:57": {
+    "reflectionEn": "Pharaoh's people have just been drowned and made an example for those who come later. Then the son of Maryam is set forth as an example, and at once the Prophet's ﷺ own people raise a din. The verse records no argument here, only the noise, and how fast it came. A crowd can cheer a clever objection, or take fright at a truth, before anyone has stopped to weigh what was actually said. The next verses answer them calmly. Noise settles nothing; it only arrives first. When a point seems to win an argument, do I check it against the words before I applaud? And when a truth unsettles me, do I raise my voice, or lower it and listen?",
+    "reflectionBn": "ফেরাউনের সম্প্রদায় সবে ডুবে গেছে, পরবর্তীদের জন্য তারা হয়ে গেছে দৃষ্টান্ত। এরপর মারইয়াম-পুত্রকে দৃষ্টান্ত হিসেবে সামনে আনা হলো, আর সঙ্গে সঙ্গে নবী ﷺ-এর নিজের জাতি হইচই জুড়ে দিল। এ আয়াতে কোনো যুক্তি নেই। আছে শুধু শোরগোল, আর সেটা কত তাড়াতাড়ি উঠেছিল, সেই খবর। কী বলা হলো, কেউ থেমে তা মেপে দেখার আগেই ভিড় কোনো চতুর আপত্তিতে উল্লাস করে উঠতে পারে, কিংবা কোনো সত্যে আঁতকে উঠতে পারে। পরের আয়াতগুলো শান্ত গলায় তাদের জবাব দেয়। শোরগোল কোনো কিছুর মীমাংসা করে না, সে কেবল আগে এসে পৌঁছায়। কোনো কথা যখন মনে হয় তর্কটা জিতিয়ে দিল, হাততালি দেওয়ার আগে আমি কি মূল কথাটার সঙ্গে মিলিয়ে দেখি? আর কোনো সত্য যখন আমাকে অস্থির করে, আমি কি গলা চড়াই, নাকি গলা নামিয়ে শুনি?",
+    "pointsEn": [
+      "When did I last join in cheering a point before I had checked whether it was true?",
+      "Is there a truth from the Qur'an that I meet with a joke or a quick retort instead of reflection?",
+      "When someone objects to my faith, do I read the objection itself carefully, or answer the mood of the room around it?",
+      "Which examples in the Qur'an have I heard many times without asking what they were set forth to show?",
+      "In a heated gathering, do I add to the noise, or am I the one who asks what was actually said?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো কথা সত্য কি না যাচাই না করেই তার পক্ষে উল্লাসে গলা মিলিয়েছি?",
+      "কুরআনের এমন কোনো সত্য কি আছে, যাকে আমি ভেবে দেখার বদলে ঠাট্টা বা চটজলদি জবাব দিয়ে পাশ কাটাই?",
+      "কেউ যখন আমার দ্বীন নিয়ে আপত্তি তোলে, আমি কি আপত্তিটা মন দিয়ে পড়ি, নাকি চারপাশের লোকের মেজাজ দেখে জবাব দিই?",
+      "কুরআনের কোন দৃষ্টান্তগুলো আমি বহুবার শুনেছি, অথচ কখনো জিজ্ঞেস করিনি সেগুলো কী বোঝাতে দেওয়া হয়েছে?",
+      "উত্তপ্ত কোনো মজলিসে আমি কি শোরগোল আরও বাড়াই, নাকি আমিই সেই লোক যে জানতে চায় আসলে কী বলা হয়েছিল?"
+    ],
+    "lessonEn": "Noise is not an answer: when a point seems to win, or a truth unsettles you, stop and weigh what was actually said before you cheer or protest.",
+    "lessonBn": "শোরগোল কোনো জবাব নয়। কোনো কথা জিতে গেছে মনে হলে, কিংবা কোনো সত্য আপনাকে অস্থির করলে, হাততালি বা প্রতিবাদের আগে থেমে দেখুন আসলে কী বলা হয়েছিল।"
   }
 };
 
