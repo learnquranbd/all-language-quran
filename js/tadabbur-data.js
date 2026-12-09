@@ -43379,6 +43379,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say the truth about worship plainly to those closest to you, and say it with the tenderness of a son who still calls his father O my father.",
     "lessonBn": "ইবাদতের প্রশ্নে সবচেয়ে কাছের মানুষদের কাছে সত্যটা স্পষ্ট করে বলুন, তবে বলুন সেই ছেলের কোমলতা নিয়ে, যে তখনো বাবাকে ডাকে, হে আমার বাবা।"
+  },
+  "6:89": {
+    "reflectionEn": "A long list of prophets ends here, and Allah sums them up: these are the ones given the Book, judgment and prophethood. Then comes a sentence aimed at the present. If these people deny it, We have already entrusted it to a people who will not. The message was never resting on the approval of the crowd that heard it first. It had been carried before them, and it would be carried after them. That frees the one who calls to it from counting heads, and it puts a question to the one who hears it. A trust has been handed on through the best of people. Am I among those who keep it, or among those it simply passes by?",
+    "reflectionBn": "নবীদের দীর্ঘ তালিকা এখানে এসে থামে, আর আল্লাহ এক কথায় তাঁদের পরিচয় দেন: এঁদেরকেই কিতাব, হুকুম ও নবুওয়াত দেওয়া হয়েছিল। তারপর আসে বর্তমানের দিকে তাক করা একটি বাক্য। এরা যদি অস্বীকার করে, তবে আমি তো এর ভার আগেই এমন এক সম্প্রদায়কে দিয়ে রেখেছি, যারা অস্বীকার করবে না। প্রথম যারা শুনেছিল, তাদের সম্মতির উপর এ বাণী কখনো দাঁড়িয়ে ছিল না। তাদের আগেও কেউ একে বহন করেছে, পরেও করবে। এতে যে ডাকে, সে মাথা গোনার দায় থেকে মুক্তি পায়। আর যে শোনে, তার সামনে একটা প্রশ্ন দাঁড়ায়। শ্রেষ্ঠ মানুষদের হাত ঘুরে একটি আমানত এগিয়ে চলেছে। আমি কি তা আগলে রাখা মানুষদের একজন, নাকি আমার পাশ দিয়ে তা কেবল চলে যাচ্ছে?",
+    "pointsEn": [
+      "If everyone around me turned away from the truth tomorrow, would my own hold on it loosen, or stay where it is?",
+      "Which part of what Allah sent down do I keep at arm's length because it does not suit me?",
+      "When I speak about my faith, do I measure success by how many agree, or by whether I delivered it faithfully?",
+      "What have I done this year to deserve being counted among those to whom the message is entrusted?",
+      "Who handed this trust to me, a parent, a teacher, a friend, and have I thanked Allah for them?"
+    ],
+    "pointsBn": [
+      "কাল যদি আশপাশের সবাই সত্য থেকে মুখ ফিরিয়ে নেয়, আমার নিজের আঁকড়ে ধরা কি ঢিলে হয়ে যাবে, নাকি যেমন আছে তেমনই থাকবে?",
+      "আল্লাহর নাযিল করা কোন অংশটা আমি দূরে সরিয়ে রাখি, শুধু এ কারণে যে সেটা আমার মনমতো নয়?",
+      "দ্বীনের কথা বলার সময় আমি সফলতা মাপি কীভাবে: কতজন একমত হল তা দিয়ে, নাকি কথাটা ঠিকঠাক পৌঁছে দিলাম কি না তা দিয়ে?",
+      "যাদের হাতে এ বাণীর ভার তুলে দেওয়া হয়েছে, তাদের মধ্যে গণ্য হওয়ার মতো কী আমি এ বছর করেছি?",
+      "এ আমানত আমার হাতে কে তুলে দিয়েছেন: বাবা-মা, কোনো শিক্ষক, কোনো বন্ধু? তাঁদের জন্য কি আমি আল্লাহর শোকর আদায় করেছি?"
+    ],
+    "lessonEn": "Hold to Allah's message whether or not others accept it, and ask Him to count you among the people to whom He has entrusted it.",
+    "lessonBn": "অন্যরা মানুক বা না মানুক, আল্লাহর বাণী আঁকড়ে ধরে থাকুন, আর তাঁর কাছে চান যেন তিনি আপনাকে সেই সম্প্রদায়ের মধ্যে গণ্য করেন, যাদের হাতে তিনি এর ভার দিয়েছেন।"
   }
 };
 

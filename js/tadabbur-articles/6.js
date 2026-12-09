@@ -6447,6 +6447,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sum of a Long Roll",
+          "bn": "দীর্ঘ তালিকার সারকথা"
+        },
+        "p": [
+          {
+            "en": "From 6:83 the surah has been naming prophets: Ibrahim and the proof given him against his people, then Ishaq and Ya'qub, Nuh before them, and the names that follow. 6:87 adds some of their fathers, descendants and brothers, chosen and guided to a straight path. 6:88 says what all of this is: the guidance of Allah, given to whom He wills, so weighty that had they associated partners with Him, their deeds would have come to nothing.",
+            "bn": "৬:৮৩ থেকে সূরাটি একের পর এক নবীর নাম নিচ্ছে: ইবরাহীম (আঃ) আর তাঁর কওমের বিরুদ্ধে তাঁকে দেওয়া যুক্তি, তারপর ইসহাক (আঃ) ও ইয়াকূব (আঃ), তাঁদেরও আগে নূহ (আঃ), এবং পরের নামগুলো। ৬:৮৭ আয়াত তাঁদের কিছু পিতৃপুরুষ, বংশধর আর ভাইদেরও যোগ করে, যাঁদের বেছে নিয়ে সরল পথে চালানো হয়েছিল। ৬:৮৮ আয়াত জানিয়ে দেয় এসবের পরিচয়: এ আল্লাহর হিদায়াত, যাকে ইচ্ছা তিনি দেন। বিষয়টা এত গুরুতর যে তাঁরাও যদি শিরক করতেন, তাঁদের সব আমল নিষ্ফল হয়ে যেত।"
+          },
+          {
+            "en": "6:89 gathers the whole roll into one word, ula'ika, those, and says what they were given: al-kitab wal-hukm wan-nubuwwa, the Book, judgment and prophethood. Then it turns to the people listening: if these deny it, Allah has already entrusted it to a people who are not deniers of it. Ma'arif al-Qur'an reads this as said to comfort the Prophet ﷺ: if some of those he addressed stayed bent on denial, even after hearing the teachings of all the earlier prophets, he did not have to worry.",
+            "bn": "৬:৮৯ আয়াত গোটা তালিকাটিকে একটি শব্দে গুটিয়ে আনে: উলাইকা, ওঁরা। তারপর বলে ওঁদের কী দেওয়া হয়েছিল: আল-কিতাব ওয়াল-হুকম ওয়ান-নুবুওয়াহ, কিতাব, হুকুম ও নবুওয়াত। এরপর আয়াত ফেরে সামনের শ্রোতাদের দিকে: এরা যদি অস্বীকার করে, তবে আল্লাহ এর ভার আগেই এমন সম্প্রদায়কে দিয়েছেন, যারা এর অস্বীকারকারী নয়। মাআরিফুল কুরআনের মতে কথাটি নবী ﷺ-কে সান্ত্বনা দিতে বলা। আগের সব নবীর শিক্ষা শোনার পরও যারা অস্বীকারেই অনড় থাকে, তাদের নিয়ে তাঁর দুশ্চিন্তার কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Gifts in One Line",
+          "bn": "এক বাক্যে তিন দান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes ula'ika to mean the prophets and messengers just named, Nuh and his descendants whom Allah guided to Islam and chose to carry His message. Al-kitab, for him, is the scrolls of Ibrahim and Musa, the Zabur of Dawud and the Injil of 'Isa; al-Muyassar gives nearly the same list, with the Tawrah of Musa in it. Al-Baghawi keeps it general: the books sent down upon them. Al-Muyassar adds in its own words that Allah chose them to deliver His revelation.",
+            "bn": "তাবারীর মতে উলাইকা মানে সদ্য যাঁদের নাম নেওয়া হল সেই নবী-রাসূলেরা: নূহ (আঃ) ও তাঁর বংশধরেরা, যাঁদের আল্লাহ ইসলামের পথে চালিয়েছেন আর তাঁর বাণী বহনের জন্য বেছে নিয়েছেন। তাঁর কাছে আল-কিতাব হল ইবরাহীম (আঃ) ও মূসা (আঃ)-এর সহীফা, দাঊদ (আঃ)-এর যাবূর আর ঈসা (আঃ)-এর ইনজীল। মুয়াসসার প্রায় একই তালিকা দেয়, সঙ্গে মূসা (আঃ)-এর তাওরাত। বাগাভী কথাটা সাধারণ রাখেন: তাঁদের উপর নাযিল হওয়া কিতাবগুলো। মুয়াসসার নিজের ভাষায় আরও বলে, আল্লাহ তাঁর ওয়াহী পৌঁছে দেওয়ার জন্য তাঁদের বেছে নিয়েছিলেন।"
+          },
+          {
+            "en": "On al-hukm the glosses differ in emphasis. At-Tabari explains it as understanding of the Book and knowing the rulings in it. He records from Mujahid (13518) that al-hukm is al-lubb, the core of the mind, and does not set this against his own view: al-lubb is the intellect, so Mujahid meant, if Allah wills, that Allah gave them intelligence with the Book, which comes to understanding it. Al-Baghawi and al-Qurtubi give al-'ilm wal-fiqh, knowledge and deep understanding; al-Muyassar, the understanding of these books.",
+            "bn": "আল-হুকমের ব্যাখ্যায় জোরের জায়গা একটু আলাদা। তাবারী বলেন, এর মানে কিতাব বোঝা এবং তাতে থাকা বিধানগুলো জানা। তিনি মুজাহিদ থেকে আনেন (১৩৫১৮): আল-হুকম হল আল-লুব্ব, অর্থাৎ বুদ্ধির সারাংশ। নিজের মতের বিপরীতে তিনি একে দাঁড় করান না। তাঁর ব্যাখ্যা, লুব্ব মানে আকল, কাজেই মুজাহিদ ইনশাআল্লাহ বোঝাতে চেয়েছেন যে আল্লাহ তাঁদের কিতাবের সঙ্গে বুদ্ধি দিয়েছেন, আর তার অর্থ দাঁড়ায় কিতাবের বুঝ। বাগাভী ও কুরতুবী বলেন আল-ইলম ওয়াল-ফিকহ, জ্ঞান ও গভীর বুঝ। মুয়াসসারের ভাষায়, এই কিতাবগুলোর বুঝ।"
+          },
+          {
+            "en": "The same three words stand together elsewhere in the Quran. 3:79 says no human being whom Allah gives the Book, judgment and prophethood would then tell people to be his servants instead of Allah's, and 45:16 says the Children of Israel were given the Book, judgment and prophethood. Ibn Kathir names the purpose of the gift in 6:89: Allah bestowed these as a mercy to the servants through them, and as a kindness from Him to creation. A prophet's book and understanding were never his private wealth.",
+            "bn": "এই তিনটি শব্দ কুরআনের অন্য জায়গাতেও একসঙ্গে এসেছে। ৩:৭৯ আয়াত বলে, আল্লাহ যাকে কিতাব, হুকুম ও নবুওয়াত দেন, এমন কোনো মানুষ লোকদের বলবে না যে আল্লাহকে বাদ দিয়ে তোমরা আমার বান্দা হয়ে যাও। ৪৫:১৬ আয়াত জানায়, বনী ইসরাঈলকে কিতাব, হুকুম ও নবুওয়াত দেওয়া হয়েছিল। ৬:৮৯-এর এ দানের উদ্দেশ্য বলে দেন ইবন কাসীর। আল্লাহ এগুলো দিয়েছিলেন তাঁদের মাধ্যমে বান্দাদের প্রতি রহমত হিসেবে, আর সৃষ্টির প্রতি নিজের অনুগ্রহ হিসেবে। নবীর কিতাব আর বুঝ তাই কখনো তাঁর একার সম্পদ ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Biha Holds",
+          "bn": "বিহা শব্দের ভেতরে কী"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse turns on a small word said three times: fa-in yakfur biha, if they disbelieve in it; fa-qad wakkalna biha, We have entrusted it; laysu biha bi-kafirin, they are not disbelievers in it. To what does biha point? Ibn Kathir says prophethood, and adds that the pronoun may also refer to all three things just listed, the Book, judgment and prophethood. On his reading, either way, the denial is aimed at what the prophets were given.",
+            "bn": "আয়াতের দ্বিতীয় ভাগ ঘুরছে ছোট্ট একটি শব্দকে ঘিরে, যা তিনবার এসেছে। ফা-ইন ইয়াকফুর বিহা: যদি তারা এতে কুফরি করে। ফা-কাদ ওয়াক্কালনা বিহা: আমি এর ভার দিয়েছি। লাইসূ বিহা বিকাফিরীন: তারা এতে অবিশ্বাসী নয়। বিহা কীসের দিকে ইঙ্গিত করে? ইবন কাসীর বলেন, নবুওয়াতের দিকে। সঙ্গে যোগ করেন, সর্বনামটি সদ্য বলা তিনটি জিনিসকেও বোঝাতে পারে: কিতাব, হুকুম ও নবুওয়াত। তাঁর ব্যাখ্যায়, যেভাবেই পড়া হোক, অস্বীকারটা নবীদের যা দেওয়া হয়েছিল তার দিকেই।"
+          },
+          {
+            "en": "At-Tabari reads it as the verses of the Book Allah sent down to Muhammad ﷺ: if these idolaters deny them, he paraphrases, addressing the Prophet ﷺ directly. He supports it with a report from Ibn 'Abbas (RA), through 'Ali ibn Abi Talha (13519): if they disbelieve in the Quran. Al-Qurtubi glosses biha as bi-ayatina, in Our verses, and al-Muyassar as the verses of this Quran. The two readings sit close together, since the Book in their hands, as 6:92 says, confirms what came before it.",
+            "bn": "তাবারী একে পড়েন মুহাম্মাদ ﷺ-এর উপর আল্লাহর নাযিল করা কিতাবের আয়াত হিসেবে। নবী ﷺ-কে সরাসরি সম্বোধন করে তিনি অর্থ করেন: এই মুশরিকরা যদি এগুলো অস্বীকার করে। এর সমর্থনে তিনি আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন (১৩৫১৯): যদি তারা কুরআনকে অস্বীকার করে। কুরতুবী বিহার অর্থ করেন বি-আয়াতিনা, আমার আয়াতগুলোতে। মুয়াসসার বলে, এই কুরআনের আয়াতগুলো। দুটি পাঠ একে অপরের খুব কাছাকাছি। কারণ ৬:৯২ আয়াত যেমন বলে, তাদের সামনে থাকা কিতাবটি তার আগে আসা কিতাবগুলোর সত্যতা নিশ্চিত করে।"
+          },
+          {
+            "en": "Al-Qurtubi adds two notes of grammar. Ula'ika alladhina atainahum is a subject with its predicate, a complete statement of who these men were. And the ba' in bi-kafirin is extra, there for emphasis: the added letter presses the negation down, so that they are in no way deniers of it. Fa-qad wakkalna, he says, answers the condition, and its verb is in the past tense: the entrusting is spoken of as already done.",
+            "bn": "কুরতুবী ব্যাকরণের দুটি দিক দেখান। উলাইকাল্লাযীনা আতাইনাহুম উদ্দেশ্য ও বিধেয় মিলে একটি পূর্ণ বাক্য, যা জানায় এঁরা কারা। আর বিকাফিরীন শব্দের বা অক্ষরটি অতিরিক্ত, জোর দেওয়ার জন্য। বাড়তি অক্ষরটি না-বাচক কথাটাকে আরও চেপে বসায়: তারা কোনোভাবেই এর অস্বীকারকারী নয়। তিনি আরও বলেন, ফা-কাদ ওয়াক্কালনা হল শর্তের জবাব। আর এর ক্রিয়াটি অতীতকালের, অর্থাৎ ভার দেওয়ার কাজটিকে বলা হচ্ছে আগেই সম্পন্ন বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Ha'ula'i Were",
+          "bn": "হাউলাই বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Ha'ula'i, these, names the deniers, and here the commentators largely agree. Ibn Kathir says it means the people of Makka, naming Ibn 'Abbas, Sa'id ibn al-Musayyib, ad-Dahhak, Qatada and as-Suddi for it. At-Tabari's reports say the people of Makka, or Quraysh, or, in a report from Qatada (13530), the people of Muhammad ﷺ. Al-Qurtubi has the disbelievers of your own time, O Muhammad; al-Baghawi, the disbelievers, meaning the people of Makka; al-Muyassar, speaking to the Prophet ﷺ, the disbelievers among your people.",
+            "bn": "হাউলাই, এরা: এ শব্দে অস্বীকারকারীদের কথা বলা হয়েছে, আর এ নিয়ে তাফসীরকারেরা মোটামুটি একমত। ইবন কাসীর বলেন, এর মানে মক্কাবাসী, আর এ মতের জন্য ইবন আব্বাস (রাঃ), সাঈদ ইবনুল মুসাইয়িব, দাহহাক, কাতাদা ও সুদ্দীর নাম নেন। তাবারীর বর্ণনাগুলোতে আছে মক্কাবাসী, কিংবা কুরাইশ, আর কাতাদার এক বর্ণনায় (১৩৫৩০) মুহাম্মাদ ﷺ-এর কওম। কুরতুবীর ভাষায়, হে মুহাম্মাদ, আপনার যুগের কাফিররা। বাগাভী বলেন, কাফিররা, অর্থাৎ মক্কাবাসী। মুয়াসসার নবী ﷺ-কে উদ্দেশ করে বলে: আপনার কওমের কাফিররা।"
+          },
+          {
+            "en": "Ibn Kathir then widens the circle of possible deniers. If Quraysh disbelieve in these favours, he says, or anyone else among the people of the earth, Arabs and non-Arabs, those without a scripture and those with one, Allah has entrusted them to another people. The pointing word is local, but on his reading the principle covers every refusal: no audience's denial can stop the message reaching those who will keep it.",
+            "bn": "এরপর ইবন কাসীর সম্ভাব্য অস্বীকারকারীদের পরিধি বাড়িয়ে দেন। তিনি বলেন, কুরাইশ যদি এই নিয়ামতগুলো অস্বীকার করে, কিংবা পৃথিবীর অন্য যে কেউ, আরব হোক বা অনারব, কিতাবহীন হোক বা কিতাবধারী, তবে আল্লাহ এগুলোর ভার অন্য এক সম্প্রদায়কে দিয়ে রেখেছেন। ইঙ্গিতের শব্দটি স্থানীয়, কিন্তু তাঁর ব্যাখ্যায় নীতিটি সব অস্বীকারের বেলায় খাটে। কোনো একটি শ্রোতাগোষ্ঠীর অস্বীকার বাণীটিকে তাদের কাছে পৌঁছাতে আটকাতে পারে না, যারা একে আগলে রাখবে।"
+          },
+          {
+            "en": "It needs saying plainly what this does not permit. The verse describes the Makkan deniers of its own day, as the commentators name them, and it speaks about refusing a message, not about the worth of a people. It licenses no label against any living person, tribe or community, and gives no one the right to decide on Allah's behalf who has been passed over.",
+            "bn": "এ আয়াত কী অনুমতি দেয় না, সেটা সোজাসুজি বলা দরকার। তাফসীরকারেরা যেভাবে নাম নিয়েছেন, আয়াতটি সে যুগের মক্কার অস্বীকারকারীদের কথা বলে। কথাটা একটি বাণী প্রত্যাখ্যান করা নিয়ে, কোনো জাতির মূল্য নিয়ে নয়। কোনো জীবিত মানুষ, গোত্র বা সম্প্রদায়ের গায়ে তকমা লাগানোর অনুমতি এ আয়াত দেয় না। আল্লাহর পক্ষ হয়ে কে বাদ পড়ে গেছে তা ঠিক করার অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Answers, Many Names",
+          "bn": "চার উত্তর, বহু নাম"
+        },
+        "p": [
+          {
+            "en": "On the deniers the reports agree; on the people entrusted they divide, and this is the verse's real question. The first answer is the Ansar, the people of Madina. At-Tabari gives it from Qatada (13520): the people of Makka, then the people of Madina. He gives it from ad-Dahhak in two chains, from as-Suddi, from Ibn Jurayj, and from Ibn 'Abbas (RA) through 'Ali ibn Abi Talha (13526): the people of Madina and the Ansar. Al-Baghawi gives the same answer and names Ibn 'Abbas and Mujahid for it.",
+            "bn": "অস্বীকারকারীদের নিয়ে বর্ণনাগুলো একমত। কিন্তু কাদের হাতে ভার দেওয়া হয়েছে, সে প্রশ্নে মত ভাগ হয়ে যায়, আর আয়াতের আসল প্রশ্ন এটিই। প্রথম উত্তর: আনসার, অর্থাৎ মদীনাবাসী। তাবারী এটি আনেন কাতাদা থেকে (১৩৫২০): মক্কাবাসী, তারপর মদীনাবাসী। দাহহাক থেকে আনেন দুই সনদে, তারপর সুদ্দী, ইবন জুরাইজ, আর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে (১৩৫২৬): মদীনাবাসী ও আনসার। বাগাভীও একই উত্তর দেন, এবং এর জন্য ইবন আব্বাস (রাঃ) ও মুজাহিদের নাম নেন।"
+          },
+          {
+            "en": "At-Tabari also records a fuller account under Ibn 'Abbas's name (13525) about the people of Madina before the Prophet ﷺ came to them. Inside it, the narrator 'Atiyya says he heard it not from Ibn 'Abbas but from someone else, so it is only mentioned here and nothing is built on it. The second answer is the angels: Abu Raja' al-'Utaridi said so, in two chains in at-Tabari. Al-Baghawi gives his wording as a contrast: if the people of the earth disbelieve, We have entrusted it to the people of heaven.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর নামে তাবারী আরও একটি বিস্তারিত বর্ণনা আনেন (১৩৫২৫), যাতে নবী ﷺ আসার আগের মদীনাবাসীর কথা আছে। সেই বর্ণনার ভেতরেই এর বর্ণনাকারী আতিয়্যা বলেন, তিনি এটি ইবন আব্বাস (রাঃ) থেকে শোনেননি, শুনেছেন অন্য কারও কাছে। তাই এখানে কেবল এর উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হল না। দ্বিতীয় উত্তর: ফেরেশতারা। আবু রাজা আল-উতারিদী এ কথা বলেছেন, তাবারী তা দুই সনদে আনেন। বাগাভী তাঁর কথাটা আনেন একটি বৈপরীত্য হিসেবে: পৃথিবীবাসী অস্বীকার করলে আমি এর ভার দিয়েছি আকাশবাসীকে।"
+          },
+          {
+            "en": "The third answer is the prophets themselves, the eighteen named in the passage. At-Tabari gives it from Qatada in two more reports (13529 and 13530), so Qatada is on record for the first answer and for this. In 13529 he ties the eighteen to the next verse, those whom Allah guided. The fourth answer comes in al-Qurtubi as qila, it has been said: the phrase covers every believer among the jinn, mankind and the angels. Some, at-Tabari notes, read wakkalna as razaqnaha, We provided it to a people.",
+            "bn": "তৃতীয় উত্তর: নবীরা নিজেরাই, এই অংশে যাঁদের নাম এসেছে সেই আঠারোজন। তাবারী এটি কাতাদা থেকে আরও দুটি বর্ণনায় আনেন (১৩৫২৯ ও ১৩৫৩০)। ফলে প্রথম উত্তর আর এই উত্তর, দুটির পক্ষেই কাতাদার কথা পাওয়া যায়। ১৩৫২৯ নম্বর বর্ণনায় তিনি আঠারোজনকে পরের আয়াতের সঙ্গে জুড়ে দেন: যাঁদের আল্লাহ হিদায়াত দিয়েছেন। চতুর্থ উত্তর কুরতুবীতে এসেছে কীলা, অর্থাৎ বলা হয়েছে, এই শব্দে: জিন, মানুষ ও ফেরেশতাদের মধ্যে প্রত্যেক মুমিন এর অন্তর্ভুক্ত। তাবারী আরও জানান, কেউ কেউ ওয়াক্কালনার অর্থ করেছেন রাযাকনাহা, অর্থাৎ আমি এক সম্প্রদায়কে এটি দান করেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reasons on Each Side",
+          "bn": "প্রত্যেক পক্ষের যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari judges the most correct view to be that ha'ula'i are the disbelievers of Quraysh and the people entrusted are the eighteen prophets. His reason is the passage itself: the verses before it speak about the prophets and the verse after it speaks about them again, so what lies between is more fittingly about them than about anyone else. His paraphrase runs: if your people of Quraysh deny Our verses, We have given them into the keeping of Our messengers before you, who do not deny their truth.",
+            "bn": "তাবারী বর্ণনাগুলো যাচাই করে বলেন, সবচেয়ে সঠিক মত হল হাউলাই মানে কুরাইশের কাফিররা, আর যাদের হাতে ভার দেওয়া হয়েছে তারা সেই আঠারোজন নবী। তাঁর যুক্তি অংশটির গঠন। এর আগের আয়াতগুলো নবীদের নিয়ে, পরের আয়াতও আবার তাঁদের নিয়ে। কাজেই মাঝখানের কথাটা অন্য কারও চেয়ে তাঁদের সম্পর্কে হওয়াই বেশি মানানসই। তাঁর অর্থ দাঁড়ায় এমন: আপনার কওম কুরাইশ যদি আমার আয়াত অস্বীকার করে, তবে আমি এগুলো সংরক্ষণের ভার দিয়েছি আপনার আগের রাসূলদের, যাঁরা এর সত্যতা অস্বীকার করেন না।"
+          },
+          {
+            "en": "Al-Qurtubi's own gloss goes the other way: the Ansar of Madina and the Muhajirun of Makka. Yet he then reports Qatada's view, the prophets, and quotes an-Nahhas calling it the closest to the meaning, because the next verse says, follow their guidance. Ibn Kathir and al-Muyassar take the first answer and widen it: the Muhajirun, the Ansar and those who follow them until the Day of Resurrection. Ma'arif al-Qur'an likewise includes every Muslim who comes after them until Qiyamah.",
+            "bn": "কুরতুবীর নিজের ব্যাখ্যা অন্য দিকে যায়: মদীনার আনসার ও মক্কার মুহাজির। তবু তিনি এরপর কাতাদার মত, অর্থাৎ নবীগণ, উল্লেখ করেন। সঙ্গে নাহহাসের কথা আনেন যে অর্থের দিক থেকে এ মতই সবচেয়ে কাছাকাছি, কারণ পরের আয়াতে আছে: তাঁদের হিদায়াত অনুসরণ করুন। ইবন কাসীর ও মুয়াসসার প্রথম উত্তরটি নিয়ে তা বাড়িয়ে দেন: মুহাজির, আনসার এবং কিয়ামত পর্যন্ত যারা তাঁদের অনুসরণ করবে। মাআরিফুল কুরআনও তেমনি তাঁদের পরে কিয়ামত পর্যন্ত আসা প্রত্যেক মুসলিমকে এর মধ্যে ধরে।"
+          },
+          {
+            "en": "So the difference stays a difference. Some read the verse from its neighbours, others from who actually received the message, and the angels and the general reading stand beside both. None of the fetched commentaries attaches a hadith to this verse. And the reading that praises the Muhajirun and the Ansar honours the believers of that generation as a whole. It takes no side in any later dispute among Muslims, and neither does this article.",
+            "bn": "মতভেদটা তাই মতভেদ হিসেবেই থাকছে। কেউ আয়াতটি পড়েন আশপাশের আয়াত থেকে, কেউ পড়েন বাস্তবে কারা বাণীটি গ্রহণ করেছিল তা থেকে। ফেরেশতাদের মত আর ব্যাপক অর্থের মতও এগুলোর পাশাপাশি দাঁড়িয়ে আছে। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। আর যে ব্যাখ্যা মুহাজির ও আনসারের প্রশংসা করে, তা সে প্রজন্মের মুমিনদের সামগ্রিকভাবে সম্মান জানায়। মুসলিমদের মধ্যে পরবর্তী কোনো বিবাদে তা কোনো পক্ষ নেয় না, আর এই লেখাও নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keepers, Not Only Receivers",
+          "bn": "শুধু প্রাপক নয়, রক্ষক"
+        },
+        "p": [
+          {
+            "en": "Wakkala is to put something in someone's charge. Al-Qurtubi reads the charge as believing in it. At-Tabari's paraphrase is fuller: istahfaznaha wa-istar'ayna al-qiyama biha, We gave it into their keeping and asked them to tend it and uphold it. Ma'arif al-Qur'an speaks of a people appointed to answer the call, follow the word and make the mission their own. On every reading the entrusted are not spectators of revelation. They hold it, and answer for how they hold it.",
+            "bn": "ওয়াক্কালা মানে কোনো কিছু কারও দায়িত্বে সঁপে দেওয়া। কুরতুবীর মতে এখানে দায়িত্বটা হল এর প্রতি ঈমান রাখা। তাবারীর অর্থ আরও বিস্তারিত: ইসতাহফাযনাহা ওয়াসতারআইনাল কিয়ামা বিহা। অর্থাৎ আমি এটি তাদের হেফাজতে দিয়েছি, আর একে দেখভাল করার ও প্রতিষ্ঠিত রাখার দায়িত্ব দিয়েছি। মাআরিফুল কুরআন এমন সম্প্রদায়ের কথা বলে, যারা ডাকে সাড়া দেবে, কথা মেনে চলবে আর এই মিশনকে নিজের করে নেবে। যে পাঠই ধরা হোক, যাদের হাতে ভার দেওয়া হয়েছে তারা ওয়াহীর দর্শক নয়। তারা একে ধরে রাখে, আর কীভাবে ধরে রাখে, তার জবাবও তাদের দিতে হবে।"
+          },
+          {
+            "en": "What does keeping it look like? Laysu biha bi-kafirin, they are not deniers of it, and Ibn Kathir spells the phrase out. They deny nothing of it and do not reject a single letter of it; rather they believe in all of it, its clear parts and its ambiguous parts alike. Al-Muyassar adds the second half: they believe in it and act on what it points to. Belief that keeps the whole Book, and practice that follows what it shows, are the two marks the commentators give of the people who hold the trust.",
+            "bn": "আগলে রাখার চেহারাটা কেমন? লাইসূ বিহা বিকাফিরীন, তারা এর অস্বীকারকারী নয়। ইবন কাসীর কথাটা খুলে বলেন। তারা এর কিছুই অস্বীকার করে না, একটি হরফও ফিরিয়ে দেয় না। বরং এর পুরোটার উপর ঈমান রাখে, এর মুহকাম অর্থাৎ স্পষ্ট অংশেও, মুতাশাবিহ অর্থাৎ অস্পষ্ট অংশেও। মুয়াসসার বাকি অর্ধেকটা যোগ করে: তারা এতে ঈমান রাখে, আর এটি যা নির্দেশ করে সে অনুযায়ী আমল করে। পুরো কিতাবকে ধরে রাখা ঈমান, আর এর দেখানো পথে চলা আমল: যারা এই আমানত বহন করে, তাফসীরকারেরা তাদের এ দুটি চিহ্নই দেন।"
+          },
+          {
+            "en": "This is a quieter test than open denial. Someone may never say no to the Quran and still keep parts of it at a distance: verses that ask too much, rulings that cost something, passages not understood and so set aside. Ibn Kathir's description closes that gap. Not a letter is refused, and what is not yet understood is still believed. The keepers are measured by whether they hold the whole, not by how loudly they defend a part.",
+            "bn": "প্রকাশ্য অস্বীকারের চেয়ে এ পরীক্ষাটা নিঃশব্দ। কেউ কখনো কুরআনকে মুখে না বলল না, তবু এর কিছু অংশ দূরে সরিয়ে রাখল: যে আয়াত বেশি দাবি করে, যে বিধান মানতে কিছু খোয়াতে হয়, যে অংশ বোঝা যায় না বলে পাশে রেখে দেওয়া হয়। ইবন কাসীরের বর্ণনা এই ফাঁকটুকু বন্ধ করে দেয়। কোনো হরফ ফেরানো হয় না, আর যা এখনো বোঝা হয়নি, তার উপরও ঈমান থাকে। রক্ষকদের মাপা হয় তারা পুরোটা ধরে রাখে কি না তা দিয়ে, কোনো অংশের পক্ষে কত জোরে কথা বলে তা দিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Be Counted With Them",
+          "bn": "তাদের সঙ্গে গণ্য হওয়ার আরজি"
+        },
+        "p": [
+          {
+            "en": "Two of the commentators stop at this verse to pray. Ibn Kathir ends with his own words: may Allah make us among them, by His grace, generosity and kindness. Ma'arif al-Qur'an calls the verse a fond asset for those people, since Allah names them in a setting of praise, and closes with a du'a: O Allah, make us one of them and raise us in their company. Neither is a hadith. They are the commentators' own supplications, which a reader may make their own.",
+            "bn": "দুজন তাফসীরকার এ আয়াতে এসে দু'আ করেন। ইবন কাসীর শেষ করেন নিজের ভাষায়: আল্লাহ তাঁর অনুগ্রহ, দয়া ও ইহসানে আমাদের তাদের অন্তর্ভুক্ত করুন। মাআরিফুল কুরআন বলে, এ আয়াত ওই মানুষদের জন্য পরম প্রিয় এক সম্পদ, কারণ আল্লাহ প্রশংসার প্রসঙ্গে তাদের কথা বলেছেন। এরপর একটি দু'আ দিয়ে শেষ করে: হে আল্লাহ, আমাদের তাদের একজন বানিয়ে দিন, আর তাদের দলেই আমাদের হাশর করুন। এর কোনোটিই হাদীস নয়। দুটিই তাফসীরকারদের নিজেদের দু'আ, পাঠক চাইলে নিজের দু'আ বানিয়ে নিতে পারেন।"
+          },
+          {
+            "en": "So the verse leaves two tasks. One is for whoever calls others to Allah and sees little response: the trust was carried before them and will be carried after them, and their worth lies in delivering it, not in counting who accepts. The other is for every believer: to hold the whole Book, belief joined to practice, and to keep asking, in those commentators' words, to be made one of its people and raised in their company.",
+            "bn": "আয়াতটি তাই দুটি কাজ রেখে যায়। একটি তার জন্য, যে মানুষকে আল্লাহর দিকে ডাকে অথচ সাড়া পায় সামান্য। আমানতটি তার আগেও বহন করা হয়েছে, পরেও হবে। তার মূল্য বাণী পৌঁছে দেওয়ায়, কে মানল তা গোনায় নয়। অন্যটি প্রত্যেক মুমিনের জন্য: ঈমানের সঙ্গে আমল মিলিয়ে পুরো কিতাবকে আঁকড়ে রাখা। আর ওই তাফসীরকারদের ভাষায় বারবার চাইতে থাকা, যেন আল্লাহ তাকে এর ধারকদের একজন বানান এবং তাদের দলেই হাশর করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "6:90": {
     "sections": [
       {
