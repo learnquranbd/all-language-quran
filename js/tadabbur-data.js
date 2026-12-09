@@ -52089,6 +52089,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever you follow in place of Allah is leading you somewhere. Ask now where your road ends, while you can still change your guide and turn to the straight path.",
     "lessonBn": "আল্লাহকে বাদ দিয়ে আপনি যার পেছনে চলেন, সে আপনাকে কোথাও না কোথাও নিয়ে যাচ্ছে। পথপ্রদর্শক বদলে সরল পথে ফেরার সুযোগ থাকতে থাকতেই জেনে নিন, আপনার পথ কোথায় গিয়ে শেষ।"
+  },
+  "37:49": {
+    "reflectionEn": "After the cup and the lowered gaze comes one comparison in three words: ka-annahunna baydun maknun, as if they were eggs well guarded. The image came from the desert the Arabs knew, an ostrich egg tucked under feathers, out of the wind and the dust. Some heard in it the white beneath the shell that no hand has touched, some the fine film inside, some a pearl still in its shell. Every reading returns to the same point: what is precious is kept, and its beauty lasts because it was sheltered. The verse describes the Garden and grades no one here. Still it asks me something. What in me do I keep guarded, and what have I left out for every hand and wind?",
+    "reflectionBn": "পেয়ালা আর সংযত দৃষ্টির পরে আসে তিন শব্দের একটি উপমা: কাআন্নাহুন্না বাইদুম মাকনূন, তারা যেন সযত্নে ঢেকে রাখা ডিম। ছবিটা আরবদের চেনা মরুভূমি থেকে নেওয়া। উটপাখি তার ডিম পালকের নিচে আগলে রাখে, বাতাস আর ধুলো সেখানে পৌঁছায় না। কেউ এ উপমায় দেখেছেন খোসার নিচের সেই শুভ্রতা, যাতে কোনো হাত লাগেনি। কেউ দেখেছেন ভেতরের পাতলা পর্দা, কেউ ঝিনুকের ভেতরে লুকানো মুক্তা। সব ব্যাখ্যা শেষে এক কথায় এসে মেলে: যা মূল্যবান, তা আগলে রাখা হয়, আর আগলে রাখা হয় বলেই তার সৌন্দর্য টিকে থাকে। আয়াতটি জান্নাতের ছবি আঁকছে, এ দুনিয়ার কাউকে মাপছে না। তবু আমাকে একটা প্রশ্ন করে যায়। আমার ভেতরের কোন জিনিসটা আমি আগলে রাখি? আর কোনটা খোলা ফেলে রেখেছি, যেখানে যে-কোনো হাত, যে-কোনো বাতাস পৌঁছে যায়?",
+    "pointsEn": [
+      "What in my life is precious enough that I guard it, and what have I left where any hand can reach it?",
+      "Do I treat my gaze, my speech and my private life as things worth sheltering, or as things to spend in the open?",
+      "When I admire something beautiful, do I notice how much of its beauty lasts only because it was protected?",
+      "Have I ever measured a person's worth by colour or looks, when this verse speaks of the Garden and grades no one here?",
+      "What would it take to keep my heart clean of the dust that settles on whatever is never covered?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কোন জিনিস এত মূল্যবান যে আমি তা আগলে রাখি? আর কোনটা এমন জায়গায় ফেলে রেখেছি, যেখানে যে-কেউ হাত বাড়াতে পারে?",
+      "আমার দৃষ্টি, কথা আর একান্ত জীবনকে কি আমি আগলে রাখার মতো সম্পদ মনে করি, নাকি খোলা জায়গায় খরচ করে ফেলার জিনিস?",
+      "সুন্দর কিছু দেখে মুগ্ধ হলে কি খেয়াল করি, তার সৌন্দর্যের কতটা টিকে আছে শুধু সুরক্ষিত ছিল বলে?",
+      "গায়ের রং বা চেহারা দিয়ে কি কখনো কারও মূল্য মেপেছি? অথচ এ আয়াত জান্নাতের কথা বলে, এ দুনিয়ার কাউকে মাপে না।",
+      "যা কখনো ঢাকা থাকে না, তার ওপর ধুলো জমে। সেই ধুলো থেকে নিজের অন্তর পরিষ্কার রাখতে আমার কী করা দরকার?"
+    ],
+    "lessonEn": "What is precious is kept guarded. Shelter your heart, your gaze and your honour the way anything valuable is sheltered, and hope for what Allah keeps for His sincere servants.",
+    "lessonBn": "যা মূল্যবান, তা আগলে রাখা হয়। দামি জিনিস যেভাবে সযত্নে রাখা হয়, সেভাবে নিজের অন্তর, দৃষ্টি আর সম্মান আগলে রাখুন, আর আল্লাহ তাঁর মুখলিস বান্দাদের জন্য যা রেখে দিয়েছেন তার আশা করুন।"
   }
 };
 

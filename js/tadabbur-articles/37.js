@@ -3235,6 +3235,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Likeness After the Gaze",
+          "bn": "দৃষ্টির পরে এক উপমা"
+        },
+        "p": [
+          {
+            "en": "The verse before this one, 37:48, described the companions waiting in the Garden by their eyes. This verse adds one comparison in three Arabic words: ka-annahunna baydun maknun, as if they were eggs well guarded. As-Sa'di names who is meant at once: the pronoun refers to the hur. Al-Muyassar explains 37:48 and 37:49 together as a single sentence, which ends on eggs kept safe that no hand has touched. The simile completes a portrait already under way; it opens no new subject.",
+            "bn": "আগের আয়াত, ৩৭:৪৮, জান্নাতে অপেক্ষমাণ সঙ্গিনীদের পরিচয় দিয়েছে তাদের চোখের বর্ণনায়। এ আয়াত তার সঙ্গে জুড়ে দেয় একটি উপমা, মাত্র তিনটি আরবি শব্দে: কাআন্নাহুন্না বাইদুম মাকনূন, তারা যেন সযত্নে আগলে রাখা ডিম। সা'দী শুরুতেই বলে দেন কাদের কথা হচ্ছে: সর্বনামটি হূরদের দিকে ফিরেছে। মুয়াসসার ৩৭:৪৮ ও ৩৭:৪৯ একসঙ্গে একটি বাক্যে ব্যাখ্যা করে, আর সে বাক্য শেষ হয় এমন ডিমে, যা সুরক্ষিত, যাতে কোনো হাত লাগেনি। অর্থাৎ উপমাটি নতুন কোনো প্রসঙ্গ খোলে না, আগে থেকে চলা ছবিটাকেই পূর্ণ করে।"
+          },
+          {
+            "en": "Ka-anna means as if. It sets two things side by side without saying where they meet, and at-Tabari begins his comment at exactly that gap: the people of interpretation, he says, differed over what of the egg the women are likened to. Is the likeness in whiteness, in softness, or in being kept from every touch? Which egg did the first listeners picture, and which part of it? The sections below set out the answers in the order at-Tabari arranges them, then the point on which they all meet.",
+            "bn": "কাআন্না মানে 'যেন'। শব্দটি দুটি জিনিসকে পাশাপাশি রাখে, কিন্তু কোন দিক থেকে মিল, তা বলে না। তাবারী তাঁর আলোচনা শুরু করেন ঠিক এই ফাঁক থেকে। তিনি বলেন, ডিমের কোন জিনিসের সঙ্গে তাদের তুলনা করা হয়েছে, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। মিলটা কি শুভ্রতায়, কোমলতায়, নাকি সব স্পর্শ থেকে আড়ালে থাকায়? প্রথম শ্রোতারা কোন ডিমের ছবি দেখেছিলেন, আর তার কোন অংশ? নিচের অংশগুলোতে উত্তরগুলো আসবে তাবারীর সাজানো ক্রমে, তারপর সেই কথা, যেখানে সবগুলো এসে মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Things Shielded",
+          "bn": "আগলে রাখা জিনিসের নাম"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi glosses maknun as masun mastur, guarded and covered; al-Qurtubi gives masun, guarded, and as-Sa'di gives mastur, covered. The word shares its root with the verb the commentators use for the ostrich and its feathers: the bird shelters its egg, takunnuha, from the wind and the dust. At-Tabari widens the word: the Arabs, he says, call anything guarded maknun, whether it is a pearl, an egg or goods. So the word itself names no colour and no shape. It names a thing kept back from reach.",
+            "bn": "বাগাভী মাকনূনের অর্থ করেন মাসূন মাস্তূর, অর্থাৎ সুরক্ষিত ও ঢাকা। কুরতুবী বলেন মাসূন, সুরক্ষিত। সা'দী বলেন মাস্তূর, আবৃত। উটপাখি আর তার পালকের কথা বলতে গিয়ে তাফসীরকারেরা যে ক্রিয়া ব্যবহার করেন, শব্দটি সেই ধাতু থেকেই এসেছে: পাখিটি বাতাস আর ধুলো থেকে ডিম আগলে রাখে, তাকুন্নুহা। তাবারী শব্দটির পরিধি আরও বাড়ান। তাঁর কথায়, আরবরা যে-কোনো সুরক্ষিত জিনিসকে মাকনূন বলে, তা মুক্তা হোক, ডিম হোক বা মালপত্র। কাজেই শব্দটি নিজে কোনো রং বা আকারের নাম নয়। এর অর্থ এমন জিনিস, যা নাগালের বাইরে সরিয়ে রাখা।"
+          },
+          {
+            "en": "At-Tabari then marks a neighbouring use. Of whatever the breast conceals, the Arabs say akanantuhu, I kept it hidden, and the thing is mukann. There is a point of grammar as well. Bayd is a plural, and al-Baghawi notes that its single is bayda, one egg; yet the adjective maknun stands masculine and singular. Al-Baghawi and al-Qurtubi both give the reason: the description is returned to the word's form, its lafz, rather than to its plural sense.",
+            "bn": "তাবারী পাশের আরেকটি ব্যবহারও দেখান। মনের ভেতরে যা লুকিয়ে রাখা হয়, তার বেলায় আরবরা বলে আকনানতুহু, আমি তা গোপন রেখেছি, আর জিনিসটা হয় মুকান্ন। এখানে ব্যাকরণের একটি কথাও আছে। বাইদ বহুবচন, বাগাভী জানান এর একবচন বাইদা, অর্থাৎ একটি ডিম। অথচ বিশেষণ মাকনূন এসেছে পুংলিঙ্গ একবচনে। বাগাভী ও কুরতুবী দুজনেই কারণ বলেন: বিশেষণটিকে মেলানো হয়েছে শব্দের বাহ্যিক গঠন, অর্থাৎ লাফযের সঙ্গে, তার বহুবচনের অর্থের সঙ্গে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whiteness No Hand Has Reached",
+          "bn": "যে শুভ্রতায় হাত পড়েনি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's first group says the women are likened to the inside of the egg in its whiteness, the part within the shell, because nothing has touched it. Sa'id ibn Jubayr says only: as if they were the inside of the egg. As-Suddi pictures the egg as it is being peeled, before hands touch it. Qatada puts all the weight on touch: hands have not passed over it or handled it, and the women are likened to its whiteness.",
+            "bn": "তাবারীর বর্ণনায় প্রথম দলের মত হলো, শুভ্রতার দিক থেকে তাদের তুলনা করা হয়েছে ডিমের ভেতরের অংশের সঙ্গে, অর্থাৎ খোসার ভেতরে যা থাকে। কারণ সেখানে কিছুই স্পর্শ করেনি। সাঈদ ইবন জুবাইর শুধু এটুকু বলেন: তারা যেন ডিমের ভেতরের অংশ। সুদ্দী ছবি আঁকেন খোসা ছাড়ানোর মুহূর্তের, যখন তখনো কোনো হাত তা ছোঁয়নি। কাতাদা পুরো জোর দেন স্পর্শের ওপর: কোনো হাত তার ওপর দিয়ে যায়নি, তাকে ছোঁয়নি, আর তাদের তুলনা তারই শুভ্রতার সঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi lists the same reading under Ibn 'Abbas, Ibn Jubayr and as-Suddi: the inside of the egg before it is peeled and touched by hands. Ibn Kathir carries two remarks from as-Suddi, one that the egg in its nest is maknun, the other that it is the white of the egg once its shell is removed, and from Sa'id ibn Jubayr the inside of the egg. In this reading whiteness matters, but what makes the whiteness worth praising is that no hand has reached it.",
+            "bn": "কুরতুবীও এই মত উল্লেখ করেন ইবন আব্বাস (রাঃ), ইবন জুবাইর ও সুদ্দীর নামে: খোসা ছাড়ানোর আগে, হাতের স্পর্শ লাগার আগে ডিমের ভেতরের অংশ। ইবন কাসীর সুদ্দী থেকে দুটি কথা আনেন। একটি হলো, বাসার ভেতরের ডিমই মাকনূন। অন্যটি হলো, খোসা খুলে নেওয়ার পর ডিমের সাদা অংশ। সাঈদ ইবন জুবাইর থেকে আনেন: ডিমের ভেতরের অংশ। এ ব্যাখ্যায় শুভ্রতার গুরুত্ব আছে, তবে সে শুভ্রতা প্রশংসার যোগ্য হয়েছে এই কারণে যে কোনো হাত তার নাগাল পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Under Feathers, Out of the Wind",
+          "bn": "পালকের নিচে, বাতাসের আড়ালে"
+        },
+        "p": [
+          {
+            "en": "A second group, at-Tabari says, has the egg a bird broods, which runs toward yellow. Ibn Zayd describes it: the egg that feathers shelter, like the ostrich egg the feathers have shielded from the wind, white tending to yellow so that it seems to gleam, and that is the maknun. Al-Qurtubi gives this reading from al-Hasan and Ibn Zayd and adds dust to the wind; al-Baghawi gives it from al-Hasan. Al-Qurtubi also records a phrase the Arabs use to praise a thing for beauty and cleanness: as if it were an ostrich egg covered with feathers.",
+            "bn": "তাবারী জানান, দ্বিতীয় দলের মতে এটা সেই ডিম, যাতে পাখি তা দেয়, আর যার রং হলদের দিকে ঝোঁকা। ইবন যায়দ ছবিটা খুলে বলেন: পালক যে ডিমকে আগলে রাখে, যেমন উটপাখির ডিম, যাকে পালক বাতাস থেকে আড়াল করে রেখেছে। তা সাদা, তবে হলদেটে, যেন ঝিকমিক করছে। এটাই মাকনূন। কুরতুবী এ মত আনেন হাসান ও ইবন যায়দের নামে, আর বাতাসের সঙ্গে ধুলোর কথাও যোগ করেন। বাগাভী এটা আনেন হাসানের নামে। কুরতুবী আরবদের একটি প্রশংসার কথাও তুলে ধরেন, যা তারা কোনো জিনিসের সৌন্দর্য আর পরিচ্ছন্নতা বোঝাতে বলে: যেন পালকে ঢাকা উটপাখির ডিম।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi then add a remark on colour. White touched with yellow, al-Qurtubi says, is the loveliest of colours in women; al-Baghawi reports the same as something said, and adds that the Arabs liken such a woman to an ostrich egg. Al-Qurtubi notes the wider habit, that the Arabs liken a woman to an egg for its clearness and whiteness, and cites a line of Imru' al-Qays for it. This is their report of what Arab taste prized, not a standard the verse sets.",
+            "bn": "এরপর কুরতুবী ও বাগাভী রং নিয়ে একটি মন্তব্য যোগ করেন। কুরতুবীর কথায়, হলদের আভা মেশানো সাদা নারীদের রঙের মধ্যে সবচেয়ে সুন্দর। বাগাভী একই কথা আনেন 'বলা হয়' বলে, আর যোগ করেন যে আরবরা এমন নারীকে উটপাখির ডিমের সঙ্গে তুলনা করে। কুরতুবী বৃহত্তর রীতিটার কথাও বলেন: স্বচ্ছতা আর শুভ্রতার জন্য আরবরা নারীকে ডিমের সঙ্গে তুলনা করে। প্রমাণ হিসেবে তিনি ইমরুল কায়সের একটি পঙক্তি আনেন। এটা তাঁদের জানানো আরবদের রুচির খবর। আয়াতটি নিজে কোনো মানদণ্ড ঠিক করে দেয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an keeps the same picture: the simile was widely known among the Arabs, and an egg hidden under feathers stays safe from soiling, so it is always neat and clean. One name, though, sits on two sides. Al-Qurtubi and al-Baghawi place al-Hasan with the feathered egg, while Ibn Kathir gives al-Hasan a shorter gloss, guarded and untouched by hands, which fits the first reading as well. The two reports need not clash, since both turn on shelter, but they do not give the same words.",
+            "bn": "মাআরিফুল কুরআনও একই ছবি রাখে: উপমাটি আরবদের মধ্যে সুপরিচিত ছিল, আর পালকের নিচে লুকানো ডিম ময়লা থেকে নিরাপদ থাকে, তাই সবসময় ঝকঝকে পরিষ্কার। তবে একজনের নাম এখানে দুই দিকে দেখা যায়। কুরতুবী ও বাগাভী হাসানকে রাখেন পালকে ঢাকা ডিমের মতে। ইবন কাসীর হাসান থেকে আনেন আরও সংক্ষিপ্ত ব্যাখ্যা: সুরক্ষিত, হাতের স্পর্শ লাগেনি। এ কথা প্রথম মতের সঙ্গেও মিলে যায়। দুই বর্ণনায় বিরোধ না-ও থাকতে পারে, কারণ দুটিই আড়ালের কথা বলে। তবে দুটির শব্দ এক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pearl Still in Its Shell",
+          "bn": "ঝিনুকে ঢাকা মুক্তা"
+        },
+        "p": [
+          {
+            "en": "The third group, at-Tabari says, takes bayd here to mean pearls, and the women are likened to them in their whiteness and clarity. He gives it from Ibn 'Abbas through 'Ali ibn Abi Talha: the guarded pearl. Ibn Kathir cites the same transmission with the same words. Al-Qurtubi lists the reading under it is said, sets beside it the verse on the hur who are like guarded pearls (56:22 and 56:23), explains guarded there as in their shells, and adds that Ibn 'Abbas said this too.",
+            "bn": "তাবারী জানান, তৃতীয় দলের মতে এখানে বাইদ মানে মুক্তা, আর শুভ্রতা ও স্বচ্ছতায় তাদের তুলনা মুক্তার সঙ্গে। তিনি এটা আনেন আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে: সুরক্ষিত মুক্তা। ইবন কাসীরও একই সূত্রে একই কথা আনেন। কুরতুবী মতটি আনেন 'বলা হয়েছে' বলে। পাশে রাখেন সেই আয়াত, যেখানে হূরদের তুলনা সুরক্ষিত মুক্তার সঙ্গে (৫৬:২২ ও ৫৬:২৩), আর সেখানে 'সুরক্ষিত' কথাটির ব্যাখ্যা দেন ঝিনুকের খোলের ভেতরে থাকা। সঙ্গে জানান, ইবন আব্বাসও (রাঃ) এ কথা বলেছেন।"
+          },
+          {
+            "en": "That leaves Ibn 'Abbas on two sides in al-Qurtubi, with the inside of the egg earlier and with the pearl here, while at-Tabari and Ibn Kathir give him only the pearl. For the word itself, at-Tabari and Ibn Kathir both cite a line of the poet Abu Dahbal: wa-hiya zahra'u mithlu lu'lu'ati l-ghawwasi, mizat min jawharin maknuni, radiant she is, like the diver's pearl, set apart from a guarded store of gems (our rendering). Al-Qurtubi quotes the line with bayda', white, in place of zahra'.",
+            "bn": "ফলে কুরতুবীর কাছে ইবন আব্বাস (রাঃ) দুই মতেই আছেন: আগে ডিমের ভেতরের অংশের মতে, এখানে মুক্তার মতে। তাবারী ও ইবন কাসীর তাঁকে কেবল মুক্তার মতেই রাখেন। শব্দটির প্রমাণে তাবারী ও ইবন কাসীর দুজনেই কবি আবু দাহবালের একটি পঙক্তি আনেন: ওয়া হিয়া যাহরাউ মিসলু লু'লুআতিল গাওওয়াসি, মীযাত মিন জাওহারিন মাকনূনি। অর্থাৎ সে উজ্জ্বল, ডুবুরির তোলা মুক্তার মতো, সুরক্ষিত রত্নভান্ডার থেকে বেছে নেওয়া (আমাদের অনুবাদ)। কুরতুবী পঙক্তিটি আনেন যাহরার জায়গায় বাইদা, অর্থাৎ সাদা, শব্দ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Film Beneath the Shell",
+          "bn": "খোসার নিচের পাতলা পর্দা"
+        },
+        "p": [
+          {
+            "en": "A fourth answer looks closer still. Ibn Kathir reports from 'Ata' al-Khurasani that the egg meant is its saha', the film between the egg's upper shell and its core; al-Qurtubi gives the same from 'Ata'. Al-Qurtubi explains the word through al-Jawhari: the sahat of anything is its peel, and the plural is saha. He adds that at-Tabari's view is close to this one, describing it as the thin skin on the egg, between shell and core.",
+            "bn": "চতুর্থ উত্তরটি আরও কাছ থেকে দেখে। ইবন কাসীর আতা খুরাসানী থেকে জানান, এখানে ডিম মানে তার সাহা, অর্থাৎ ডিমের ওপরের খোসা আর ভেতরের সারাংশের মাঝখানের পাতলা পর্দা। কুরতুবীও আতা থেকে একই কথা আনেন। শব্দটির ব্যাখ্যায় তিনি জাওহারীর কথা তুলে দেন: যে-কোনো জিনিসের সাহাত হলো তার খোসা, আর বহুবচন সাহা। তিনি আরও বলেন, তাবারীর মতও এর কাছাকাছি। তাঁর ভাষায় সেটা ডিমের গায়ের পাতলা আবরণ, খোসা আর ভেতরের অংশের মাঝখানে।"
+          },
+          {
+            "en": "At-Tabari's own choice is stated outright. The most correct view to him is that, in their whiteness and in that no human or jinn touched them before their husbands, they are likened to the white inside the shell: the skin wrapped around the yolk before any hand or anything else touches it. That, he says, is without doubt the maknun. The upper shell does not qualify, because the bird touches it, hands handle it and the nest meets it.",
+            "bn": "তাবারী নিজের পছন্দ খোলাখুলি বলেন। তাঁর মতে সবচেয়ে সঠিক কথা হলো, শুভ্রতায়, আর স্বামীর আগে কোনো মানুষ বা জিন তাদের স্পর্শ না করায়, তাদের তুলনা খোসার ভেতরের সাদা অংশের সঙ্গে। সেটা হলো কুসুমকে জড়িয়ে রাখা পাতলা চামড়া, কোনো হাত বা অন্য কিছু ছোঁয়ার আগের অবস্থায়। তিনি বলেন, নিঃসন্দেহে এটাই মাকনূন। ওপরের খোসা এ বর্ণনায় খাটে না, কারণ পাখি তা ছোঁয়, মানুষের হাত তা নাড়ে, আর বাসার সঙ্গে তার ঘষা লাগে।"
+          },
+          {
+            "en": "Ibn Kathir reports the choice and its reason briefly: Ibn Jarir preferred it because of the word maknun, since the bird's wing and the nest touch the outer shell and hands reach it, unlike what lies inside; and Allah knows best, he adds. Ma'arif al-Qur'an, citing Ruh al-Ma'ani, records commentators for whom the likeness is not to the egg as such but to the membrane hidden in it, so that the sense is the softness of their skin. At-Tabari ranks the readings; Ibn Kathir reports his ranking without adding one of his own.",
+            "bn": "ইবন কাসীর পছন্দটি আর তার কারণ সংক্ষেপে জানান: ইবন জারীর 'মাকনূন' শব্দের কারণে এ মত বেছে নিয়েছেন, কেননা ওপরের খোসায় পাখির ডানা আর বাসা লাগে, হাতও তার নাগাল পায়, ভেতরের অংশের বেলায় তা হয় না। শেষে তিনি যোগ করেন, আল্লাহই ভালো জানেন। মাআরিফুল কুরআন রূহুল মাআনীর বরাতে এমন তাফসীরকারদের কথা জানায়, যাদের মতে তুলনাটা গোটা ডিমের সঙ্গে নয়, ডিমের ভেতরে লুকানো পর্দার সঙ্গে, আর অর্থ হলো তাদের ত্বকের কোমলতা। তাবারী মতগুলোর মধ্যে একটিকে এগিয়ে রাখেন। ইবন কাসীর সেই বাছাইয়ের খবর দেন, নিজের কোনো বাছাই যোগ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports, Neither Graded",
+          "bn": "দুটি বর্ণনা, মান অজানা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his comment with a report, through his own chain, from Umm Salama, who asked the Prophet ﷺ about this verse. Ibn Kathir relays it from Ibn Jarir with the same chain, and al-Qurtubi notes, without a chain, that a report from the Prophet ﷺ exists on the point. None of the three grades it, and in the texts we read it reaches us only through at-Tabari's chain. We therefore record that it exists and where it is found, and build nothing on its wording.",
+            "bn": "তাবারী তাঁর আলোচনা শেষ করেন নিজের সনদে উম্মে সালামা (রাঃ) থেকে একটি বর্ণনা দিয়ে। তিনি এ আয়াত সম্পর্কে নবী ﷺ-কে জিজ্ঞেস করেছিলেন। ইবন কাসীর বর্ণনাটি আনেন ইবন জারীর থেকে, একই সনদে। কুরতুবী সনদ ছাড়া শুধু জানান যে এ বিষয়ে নবী ﷺ থেকে একটি বর্ণনা আছে। তিনজনের কেউই এর মান বলেননি। আমরা যেসব তাফসীর পড়েছি, তাতে এটি কেবল তাবারীর সনদেই এসেছে। তাই আমরা শুধু জানিয়ে রাখছি যে বর্ণনাটি আছে এবং কোথায় আছে। এর শব্দের ওপর কোনো ব্যাখ্যা দাঁড় করাচ্ছি না।"
+          },
+          {
+            "en": "Ibn Kathir also relays from Ibn Abi Hatim a longer report from Anas, raised to the Prophet ﷺ, about the Day people are raised. It too carries no grading in his text. It uses the image of guarded eggs, or guarded pearls, for servants, not for the women this verse describes, so it cannot decide which part of the egg is meant here. None of the commentaries we read attaches a sound hadith to this verse; the meaning rests on the Arabic and on the early readings above.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিম থেকে আনাস (রাঃ)-এর একটি দীর্ঘ বর্ণনাও আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো এবং পুনরুত্থান দিবস নিয়ে। তাঁর লেখায় এরও কোনো মান উল্লেখ নেই। সেখানে সুরক্ষিত ডিম বা সুরক্ষিত মুক্তার উপমা এসেছে খাদেমদের বেলায়, এ আয়াতের নারীদের বেলায় নয়। তাই ডিমের কোন অংশ এখানে উদ্দেশ্য, তা ঠিক করতে বর্ণনাটি কাজে আসে না। আমরা যেসব তাফসীর পড়েছি, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। অর্থ দাঁড়িয়ে আছে আরবি শব্দ আর ওপরের প্রাথমিক ব্যাখ্যাগুলোর ওপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear Colour, No Blemish",
+          "bn": "নিখুঁত রং, কোনো দাগ নেই"
+        },
+        "p": [
+          {
+            "en": "Some commentators step back from the choice of egg and name what the simile gives. Ibn Kathir opens with it: He described them by the softness of their bodies, with the loveliest of colours. As-Sa'di reads mastur, covered, as part of their beauty and purity, their colours the finest and brightest, with no murkiness in them and no blemish. Al-Qurtubi records one more gloss under it is said: maknun means kept from breaking, that is, they are virgins. Each gloss points back to something kept whole.",
+            "bn": "কোনো কোনো তাফসীরকার কোন ডিম, সে প্রশ্ন ছেড়ে সরাসরি বলেন উপমাটি কী বোঝায়। ইবন কাসীর শুরুতেই বলেন: আল্লাহ তাদের বর্ণনা দিয়েছেন দেহের কোমলতা আর সবচেয়ে সুন্দর রং দিয়ে। সা'দী 'মাস্তূর', অর্থাৎ ঢাকা থাকাকে তাদের সৌন্দর্য ও পবিত্রতার অংশ হিসেবে দেখেন। তাঁর কথায়, তাদের রং সবচেয়ে সুন্দর ও উজ্জ্বল, তাতে কোনো ঘোলাটে ভাব নেই, কোনো খুঁত নেই। কুরতুবী 'বলা হয়েছে' বলে আরও একটি ব্যাখ্যা আনেন: মাকনূন মানে ভাঙন থেকে সুরক্ষিত, অর্থাৎ তারা কুমারী। প্রতিটি ব্যাখ্যা গিয়ে ঠেকে অক্ষত রাখা কোনো কিছুর দিকে।"
+          },
+          {
+            "en": "Set the readings side by side and they differ on which egg and which part of it, but they meet on one thing. Every egg in them is sheltered: by the shell, by feathers, by the film, and in the pearl's case by the shell of the oyster. Every gloss of maknun says guarded, covered or untouched. Even the remark on colour rests on shelter, since the feathered egg stays clean because wind and dust do not reach it. The simile praises what has been kept.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি রাখলে দেখা যায়, কোন ডিম আর তার কোন অংশ, তা নিয়ে মতভেদ আছে, কিন্তু একটি জায়গায় সবাই এক। প্রতিটি ব্যাখ্যার ডিম আড়ালে আছে: কোথাও খোসার নিচে, কোথাও পালকের নিচে, কোথাও পাতলা পর্দার ভেতরে, আর মুক্তার বেলায় ঝিনুকের খোলের ভেতরে। মাকনূনের প্রতিটি অর্থই বলে সুরক্ষিত, ঢাকা বা অস্পৃষ্ট। রঙের মন্তব্যও দাঁড়িয়ে আছে আড়ালের ওপর, কারণ পালকে ঢাকা ডিম পরিষ্কার থাকে বাতাস আর ধুলো তার নাগাল পায় না বলে। উপমাটি প্রশংসা করে সেই জিনিসের, যা আগলে রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Simile Does Not Measure",
+          "bn": "যে মাপকাঠি এ উপমা দেয় না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the companions of the people of the Garden, and it describes only what the text describes. The remark that white touched with yellow is the loveliest colour in women is al-Qurtubi's and al-Baghawi's report of Arab taste. It sets no standard for any woman here, licenses no ranking of anyone by colour or looks, and gives no ground for judging any living person or community. The honour this passage holds out goes to Allah's sincere servants (37:40), not to a complexion.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জান্নাতবাসীদের সঙ্গিনীদের বর্ণনা দেয়, আর বর্ণনা যতটুকু, ততটুকুই। হলদের আভা মেশানো সাদা নারীদের সবচেয়ে সুন্দর রং, এ কথা কুরতুবী ও বাগাভীর জানানো আরবদের রুচির খবর। এ দুনিয়ার কোনো নারীর জন্য তা কোনো মানদণ্ড নয়। গায়ের রং বা চেহারা দিয়ে কাউকে ছোট-বড় করার অনুমতি এ আয়াত দেয় না, জীবিত কোনো মানুষ বা সম্প্রদায়কে বিচার করার ভিত্তিও দেয় না। এ অংশে যে সম্মানের কথা, তা আল্লাহর মুখলিস বান্দাদের জন্য (৩৭:৪০), কোনো গায়ের রঙের জন্য নয়।"
+          },
+          {
+            "en": "The scene does not stop here. In 37:50 the people of the Garden turn to one another and ask each other questions, and in 37:51 one of them recalls a companion he once had. Read in that order, the simile is one stroke in a picture of reward, not a place to linger. What it leaves with the reader is the honour it praises: a thing of worth is kept, not left open to every wind and every hand. That is a question each of us can put to our own heart, gaze and speech today.",
+            "bn": "দৃশ্যটি এখানে থামে না। ৩৭:৫০ আয়াতে জান্নাতবাসীরা একে অপরের দিকে ফিরে পরস্পরকে প্রশ্ন করে, আর ৩৭:৫১ আয়াতে তাদের একজনের মনে পড়ে দুনিয়ার এক সাথীর কথা। এ ক্রমে পড়লে বোঝা যায়, উপমাটি পুরস্কারের ছবির একটি আঁচড় মাত্র, থেমে থাকার জায়গা নয়। পাঠকের জন্য এ আয়াত যা রেখে যায়, তা সেই মর্যাদা, যার প্রশংসা সে করে: মূল্যবান জিনিস আগলে রাখা হয়, সব বাতাস আর সব হাতের সামনে খোলা ফেলে রাখা হয় না। নিজের অন্তর, দৃষ্টি আর কথাকে আজই এ প্রশ্ন করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "37:53": {
     "sections": [
       {
