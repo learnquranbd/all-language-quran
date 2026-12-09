@@ -8247,6 +8247,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:123": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Title Before the Story",
+          "bn": "কাহিনির আগে পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Wa-inna Ilyasa la-mina l-mursalin: and indeed, Ilyas was among the messengers. In Arabic it is four words, built for emphasis, with inna at the head of the sentence and the la- of confirmation on its predicate. Nothing comes before it. The reader is not first told where Ilyas (AS) lived, whom he faced or what he suffered. He is first given his rank, and only then, at 37:124, does the story begin: when he said to his people, will you not fear Allah?",
+            "bn": "ওয়া ইন্না ইলিয়াসা লামিনাল মুরসালীন: আর নিশ্চয়ই ইলিয়াস ছিলেন রাসূলদের একজন। আরবিতে চারটি শব্দ, আর বাক্যটি গড়া হয়েছে জোর দেওয়ার জন্য: শুরুতে ইন্না, বিধেয়ের গায়ে নিশ্চয়তার লাম। এর আগে আর কিছু নেই। ইলিয়াস (আঃ) কোথায় থাকতেন, কার মুখোমুখি হয়েছিলেন, কী কষ্ট সয়েছিলেন, পাঠককে আগে তা জানানো হয় না। আগে জানানো হয় তাঁর মর্যাদা। তারপরই কেবল ৩৭:১২৪ আয়াতে কাহিনি শুরু হয়: যখন তিনি তাঁর জাতিকে বললেন, তোমরা কি আল্লাহকে ভয় করবে না?"
+          },
+          {
+            "en": "Two of the surah's earlier accounts open on an event: Nuh's at 37:75 with his call to Allah, and that of Musa and Harun (AS) at 37:114 with the favour Allah conferred on them. Ilyas's opens with a statement of who he was, as Ibrahim's had at 37:83, and the next two accounts take exactly this form: wa-inna Lutan la-mina l-mursalin at 37:133, and wa-inna Yunusa la-mina l-mursalin at 37:139. Three prophets are introduced by one formula. Al-Muyassar does not stop at the verse's end; it runs on in a single sentence into when he said to his people.",
+            "bn": "সূরার আগের কাহিনিগুলোর দুটি শুরু হয় কোনো ঘটনা দিয়ে: নূহ (আঃ)-এর কাহিনি ৩৭:৭৫ আয়াতে, আল্লাহর কাছে তাঁর ডাক দিয়ে, আর মূসা ও হারূন (আঃ)-এর কাহিনি ৩৭:১১৪ আয়াতে, তাঁদের প্রতি আল্লাহর অনুগ্রহের কথা দিয়ে। ইলিয়াস (আঃ)-এর কাহিনি খোলে তিনি কে ছিলেন সেই ঘোষণায়, যেমন ৩৭:৮৩ আয়াতে খুলেছিল ইবরাহীম (আঃ)-এর কাহিনি। আর পরের দুটি কাহিনি হুবহু এই ছাঁচে গড়া: ৩৭:১৩৩ আয়াতে ওয়া ইন্না লূতান লামিনাল মুরসালীন, আর ৩৭:১৩৯ আয়াতে ওয়া ইন্না ইউনুসা লামিনাল মুরসালীন। তিনজন নবীর পরিচয় একই বাক্যছাঁচে। মুয়াসসার আয়াতের শেষে থামে না, এক বাক্যেই চলে যায় পরের কথায়: যখন তিনি তাঁর জাতিকে বললেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sent One Among the Sent",
+          "bn": "প্রেরিতদের মাঝে এক প্রেরিত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the phrase in the fewest words possible: la-mina l-mursalin means la-mursalun mina l-mursalin, a sent one among the sent. On this verse he adds nothing about what Ilyas was sent with or to whom. Al-Muyassar widens the word into a gift: our servant Ilyas was among those We honoured with prophethood and the message. As-Sa'di reads the verse as praise: Allah praises His servant and messenger Ilyas for prophethood, the message, and calling people to Allah.",
+            "bn": "তাবারী শব্দবন্ধটির ব্যাখ্যা দেন সবচেয়ে কম কথায়: লামিনাল মুরসালীন মানে লামুরসালুন মিনাল মুরসালীন, প্রেরিতদের মধ্যে একজন প্রেরিত। কী নিয়ে বা কার কাছে তাঁকে পাঠানো হয়েছিল, এ আয়াতে তাবারী তা নিয়ে আর কিছু বলেন না। মুয়াসসার শব্দটিকে মেলে ধরে এক দান হিসেবে: আমার বান্দা ইলিয়াস ছিলেন তাঁদের একজন, যাঁদের আমি নবুওয়াত ও রিসালাত দিয়ে সম্মানিত করেছি। সাদী আয়াতটি পড়েন প্রশংসা হিসেবে। তাঁর ভাষায়, আল্লাহ তাঁর বান্দা ও রাসূল ইলিয়াস (আঃ)-এর প্রশংসা করছেন নবুওয়াত, রিসালাত আর আল্লাহর দিকে দাওয়াতের জন্য।"
+          },
+          {
+            "en": "Both later commentators reach for the same word before the mission: servant. The verse has only the name, yet al-Muyassar writes 'abdana Ilyas, our servant Ilyas, and as-Sa'di writes 'abduhu wa-rasuluhu, His servant and His messenger. As-Sa'di then folds the verses that follow into the same praise: Ilyas commanded his people to be mindful of Allah and to worship Him alone, and forbade them the idol they called Ba'l. The title in this verse is filled in by the call that comes after it, at 37:124 to 37:126.",
+            "bn": "পরের দুই তাফসীরকারই দাওয়াতের আগে একই শব্দের কাছে যান: বান্দা। আয়াতে আছে শুধু নামটি, তবু মুয়াসসার লেখে আবদানা ইলিয়াস, আমার বান্দা ইলিয়াস, আর সাদী লেখেন আবদুহু ওয়া রাসূলুহু, তাঁর বান্দা ও তাঁর রাসূল। এরপর সাদী পরের আয়াতগুলোকেও এই প্রশংসার ভেতরে টেনে আনেন। ইলিয়াস (আঃ) তাঁর জাতিকে তাকওয়া অবলম্বন করতে আর কেবল আল্লাহরই ইবাদত করতে আদেশ দিয়েছিলেন, আর বা‘ল নামের মূর্তির পূজা থেকে নিষেধ করেছিলেন। এ আয়াতে যে পরিচয় দেওয়া হলো, তা পূর্ণ হয় পরের দাওয়াতে, ৩৭:১২৪ থেকে ৩৭:১২৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Places, Few Details",
+          "bn": "দুই জায়গা, খুঁটিনাটি সামান্য"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an gathers what the Qur'an itself says of him. Ilyas, it notes, is named in only two places: in Surat al-An'am at 6:85, where his name appears in a list of righteous prophets and no event is told, and here, at 37:123 and 37:130, where an event of his mission and call is described very briefly. Personal details of his life, it adds, are found neither in the Qur'an nor in authentic hadith, so the books of tafsir carry differing reports about him, most of them, in its words, taken from Isra'ili narratives.",
+            "bn": "কুরআন নিজে তাঁর সম্পর্কে কী বলে, মাআরিফুল কুরআন তা এক জায়গায় আনে। তার হিসাবে ইলিয়াস (আঃ)-এর নাম এসেছে মাত্র দুই জায়গায়। একটি সূরা আনআমে, ৬:৮৫ আয়াতে, যেখানে নেককার নবীদের এক তালিকায় তাঁর নাম আছে, কোনো ঘটনার উল্লেখ নেই। আরেকটি এখানে, ৩৭:১২৩ ও ৩৭:১৩০ আয়াতে, যেখানে তাঁর রিসালাত ও দাওয়াতের একটি ঘটনা খুব সংক্ষেপে বলা হয়েছে। মাআরিফ আরও বলে, তাঁর ব্যক্তিজীবনের খুঁটিনাটি কুরআনে নেই, সহীহ হাদীসেও নেই। তাই তাফসীরের কিতাবগুলোতে তাঁকে নিয়ে নানা রকম বর্ণনা মেলে, যার বেশিরভাগ, তার ভাষায়, ইসরাঈলী বর্ণনা থেকে নেওয়া।"
+          },
+          {
+            "en": "The same work keeps what is known apart from what is told. The Qur'an and Hadith, it says, do not tell us when or where Ilyas appeared. Historical and Isra'ili narratives almost agree that he was sent to Bani Isra'il after Hizqil (AS), Ezekiel, and before al-Yasa' (AS). Ma'arif also explains why the Qur'an gives no details of his struggle: it is no book of history, so it says only what is needed for taking a lesson. Here, that begins with a name and a rank, set down before any event.",
+            "bn": "যা জানা আর যা শুধু বর্ণিত, মাআরিফ এ দুটিকে আলাদা রাখে। তার কথায়, ইলিয়াস (আঃ) কখন ও কোথায় এসেছিলেন, কুরআন ও হাদীস তা বলে না। ঐতিহাসিক ও ইসরাঈলী বর্ণনাগুলো প্রায় একমত যে তাঁকে বনী ইসরাঈলের কাছে পাঠানো হয়েছিল হিযকীল (আঃ)-এর পরে, আর আল-ইয়াসাআ (আঃ)-এর আগে। তাঁর সংগ্রামের খুঁটিনাটি কুরআন কেন দেয় না, মাআরিফ তার কারণও বলে: কুরআন ইতিহাসের বই নয়, শিক্ষা নেওয়ার জন্য যতটুকু দরকার ততটুকুই বলে। এখানে তার শুরু একটি নাম আর একটি মর্যাদা দিয়ে, কোনো ঘটনার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ilyas, or Idris by Another Name",
+          "bn": "ইলিয়াস, নাকি অন্য নামে ইদরীস"
+        },
+        "p": [
+          {
+            "en": "The verse's one real dispute is over who Ilyas was. One group holds that he is Idris (AS) under another name. Ibn Kathir gives this from 'Abdullah ibn Mas'ud with a chain through Ibn Abi Hatim: from Abu Ishaq, from 'Ubayda ibn Rabi'a, from Ibn Mas'ud, who said: Ilyas is Idris. Ibn Kathir adds that ad-Dahhak said the same, and reports Qatada and Muhammad ibn Ishaq with the softer word yuqal, it is said. At-Tabari has Qatada's version as kana yuqal, it used to be said.",
+            "bn": "এ আয়াত ঘিরে আসল মতভেদ একটাই: ইলিয়াস (আঃ) কে ছিলেন। একদলের মতে তিনি অন্য নামে ইদরীস (আঃ)। ইবন কাসীর মতটি আনেন আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে, ইবন আবী হাতিমের সনদে: আবু ইসহাক থেকে, তিনি উবাইদা ইবন রাবীআ থেকে, তিনি ইবন মাসঊদ (রাঃ) থেকে, যিনি বলেছেন: ইলিয়াস হলেন ইদরীস। ইবন কাসীর যোগ করেন, দাহহাকও একই কথা বলেছেন। কাতাদা ও মুহাম্মাদ ইবন ইসহাকের কথা তিনি আনেন নরম শব্দে: ইউকালু, বলা হয়। তাবারীর কাছে কাতাদার কথাটি এসেছে কানা ইউকালু রূপে, অর্থাৎ বলা হতো।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi add a claim about the text itself. Both report from Ibn Mas'ud that Ilyas is Idris, and both say that 'Abdullah's own mushaf read wa-inna Idrisa la-mina l-mursalin: and indeed, Idris was among the messengers. Al-Baghawi calls this the view of 'Ikrima. Al-Qurtubi has Ibn Mas'ud reciting it so, gives the mushaf report through 'Ikrima, and closes with infarada bi-hadha l-qawl: he was alone in this view. Ibn Kathir, for his part, sets Ibn Mas'ud's view and Wahb's lineage, given below, one after the other without weighing them.",
+            "bn": "কুরতুবী ও বাগাভী খোদ পাঠ নিয়ে একটি দাবি যোগ করেন। দুজনেই ইবন মাসঊদ (রাঃ) থেকে বর্ণনা করেন যে ইলিয়াস হলেন ইদরীস, আর দুজনেই বলেন, আবদুল্লাহর নিজের মুসহাফে আয়াতটি ছিল ওয়া ইন্না ইদরীসা লামিনাল মুরসালীন: আর নিশ্চয়ই ইদরীস ছিলেন রাসূলদের একজন। বাগাভী একে ইকরিমার মত বলেন। কুরতুবী জানান, ইবন মাসঊদ (রাঃ) এভাবেই পড়তেন। মুসহাফের কথাটি তিনি আনেন ইকরিমার সূত্রে, তারপর শেষ করেন এই বলে: ইনফারাদা বিহাযাল কাওল, এ মতে তিনি একা ছিলেন। ইবন কাসীর অবশ্য ইবন মাসঊদের মত আর ওহাবের দেওয়া বংশধারা, যা নিচে আসছে, পরপর রেখে দেন, কোনোটিকে অন্যটির উপর প্রাধান্য দেন না।"
+          },
+          {
+            "en": "Against this stands the other identification. Al-Qurtubi opens his comment with qala l-mufassirun, the commentators said: Ilyas was a prophet of Bani Isra'il. Al-Baghawi, after the Ibn Mas'ud report, writes wa-qala l-akharun, and the others said: he was one of the prophets of Bani Isra'il. Ma'arif al-Qur'an goes further. It says researchers have refuted the Idris identification and a claim that Ilyas is al-Khidr, that the Qur'an mentions them separately in a way that leaves no room for making them one, and that Ibn Kathir, in al-Bidaya wa-n-Nihaya, judged them separate messengers. This article leaves the two views side by side, as the sources give them.",
+            "bn": "এর বিপরীতে আছে অন্য পরিচয়টি। কুরতুবী এ আয়াতের আলোচনা শুরুই করেন কালাল মুফাসসিরূন দিয়ে, অর্থাৎ মুফাসসিরগণ বলেছেন: ইলিয়াস ছিলেন বনী ইসরাঈলের একজন নবী। বাগাভী ইবন মাসঊদ (রাঃ)-এর বর্ণনার পরে লেখেন ওয়া কালাল আখারূন, অন্যরা বলেছেন: তিনি বনী ইসরাঈলের নবীদের একজন। মাআরিফুল কুরআন আরও এগিয়ে যায়। তার কথায়, ইদরীসের সঙ্গে অভিন্ন বলার মত আর ইলিয়াসকে খিযির বলার দাবি, দুটিই গবেষকরা খণ্ডন করেছেন। কুরআন তাঁদের আলাদাভাবে উল্লেখ করেছে, এমনভাবে যে এক ব্যক্তি বলার সুযোগ থাকে না। আর ইবন কাসীর আল-বিদায়া ওয়ান-নিহায়ায় তাঁদের ভিন্ন ভিন্ন রাসূল বলেই সাব্যস্ত করেছেন। এই লেখা দুটি মতকেই পাশাপাশি রাখছে, উৎসগুলো যেভাবে দিয়েছে সেভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lineages That Do Not Agree",
+          "bn": "যে বংশধারা মেলে না"
+        },
+        "p": [
+          {
+            "en": "The sources that give Ilyas a lineage trace it back to Harun (AS), whose account the surah has just closed at 37:122. At-Tabari, through Ibn Ishaq, names him Ilyas ibn Yasin ibn Finhas ibn al-'Izar ibn Harun ibn 'Imran, and Ibn Kathir gives the same names from Wahb ibn Munabbih. Al-Baghawi, also citing Ibn Ishaq, gives Ilyas ibn Bishr ibn Finhas, with the same line above. Even his tie to al-Yasa' (AS) differs: al-Qurtubi has Ibn 'Abbas call Ilyas his paternal uncle, while al-Baghawi has Ibn 'Abbas call him his paternal cousin.",
+            "bn": "যেসব সূত্র ইলিয়াস (আঃ)-এর বংশধারা দেয়, তারা তা টেনে নেয় হারূন (আঃ) পর্যন্ত, যাঁর কাহিনি সূরাটি এইমাত্র ৩৭:১২২ আয়াতে শেষ করেছে। তাবারী ইবন ইসহাকের সূত্রে নামটি দেন এভাবে: ইলিয়াস ইবন ইয়াসীন ইবন ফিনহাস ইবন আল-ঈযার ইবন হারূন ইবন ইমরান। ইবন কাসীর ওহাব ইবন মুনাব্বিহ থেকে এই নামগুলোই দেন। বাগাভীও ইবন ইসহাকের বরাত দেন, কিন্তু তাঁর কাছে নামটি ইলিয়াস ইবন বিশর ইবন ফিনহাস, উপরের ধারা আগের মতোই। আল-ইয়াসাআ (আঃ)-এর সঙ্গে সম্পর্কেও মিল নেই। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) ইলিয়াসকে বলেন তাঁর চাচা, আর বাগাভীর বর্ণনায় তাঁর চাচাতো ভাই।"
+          },
+          {
+            "en": "On the setting, the reports sit closer together. Ibn Kathir gives Wahb's report that Allah sent Ilyas to Bani Isra'il after Hizqil (AS). Al-Qurtubi, from Ibn Ishaq and others, says that after Hizqil's death events grew grave among them: they forgot Allah's covenant and worshipped idols besides Him, so Allah sent them Ilyas as a prophet. Al-Baghawi's version, from Ibn Ishaq and the scholars of reports, adds why such prophets came at all: the prophets of Bani Isra'il after Musa (AS) were sent to renew what had been forgotten of the Torah.",
+            "bn": "সময়কাল নিয়ে বর্ণনাগুলো তুলনামূলক কাছাকাছি। ইবন কাসীর ওহাবের বর্ণনা আনেন যে আল্লাহ ইলিয়াসকে বনী ইসরাঈলের কাছে পাঠিয়েছিলেন হিযকীল (আঃ)-এর পরে। কুরতুবী ইবন ইসহাক ও অন্যদের থেকে জানান, হিযকীলের ইন্তেকালের পর বনী ইসরাঈলের মধ্যে নানা বিপর্যয় বড় হয়ে ওঠে। তারা আল্লাহর অঙ্গীকার ভুলে যায়, তাঁকে ছেড়ে মূর্তিপূজা শুরু করে, তখন আল্লাহ ইলিয়াসকে তাদের কাছে নবী করে পাঠান। ইবন ইসহাক ও আখবারের আলেমদের থেকে বাগাভীর বর্ণনায় আরেকটি কথা আছে, এমন নবীরা আসতেন কেন: মূসা (আঃ)-এর পর বনী ইসরাঈলের নবীদের পাঠানো হতো তাওরাতের যা তারা ভুলে গিয়েছিল তা নতুন করে জাগিয়ে তুলতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tales Told With a Caution",
+          "bn": "সতর্কবাণীসহ বলা কাহিনি"
+        },
+        "p": [
+          {
+            "en": "The tafsirs carry long stories about Ilyas, and the careful ones label them. Ibn Kathir relays one from Wahb ibn Munabbih: the drought already met at 37:125, then an ending in which a horse of fire comes for Ilyas and he is said to fly among the angels. Ibn Kathir closes it with a remark on its source: hakadha hakahu Wahb 'an ahl al-kitab, wallahu a'lam bi-sihhatih, thus Wahb related it from the People of the Book, and Allah knows best its soundness. He gives it as a report from that source, not as established fact.",
+            "bn": "তাফসীরগুলোতে ইলিয়াস (আঃ)-কে নিয়ে দীর্ঘ কাহিনি আছে, আর সতর্ক তাফসীরকারেরা সেগুলোর গায়ে পরিচয় লিখে দেন। ইবন কাসীর ওহাব ইবন মুনাব্বিহ থেকে একটি কাহিনি আনেন। তাতে আছে সেই খরা, যার কথা ৩৭:১২৫ আয়াতে এসেছে, তারপর এক সমাপ্তি, যেখানে আগুনের এক ঘোড়া ইলিয়াসের কাছে আসে আর বলা হয়, তিনি ফেরেশতাদের সঙ্গে উড়ে বেড়ান। কাহিনিটি ইবন কাসীর শেষ করেন এর উৎস নিয়ে মন্তব্যে: হাকাযা হাকাহু ওহাব আন আহলিল কিতাব, ওয়াল্লাহু আ‘লামু বিসিহহাতিহী। অর্থাৎ ওহাব এটি আহলে কিতাব থেকে বর্ণনা করেছেন, আর এর বিশুদ্ধতা আল্লাহই ভালো জানেন। তিনি এটি দেন ওই উৎসের বর্ণনা হিসেবে, প্রতিষ্ঠিত সত্য হিসেবে নয়।"
+          },
+          {
+            "en": "Al-Baghawi tells the longest version, largely from Ibn Ishaq and the scholars of reports, and he marks two of its turns with yaz'umun, they claim, once adding wallahu a'lam. Al-Qurtubi, from Ibn Ishaq and others, has Ilyas throw his cloak down to al-Yasa' (AS) from the air, as the sign that he left him in charge of Bani Isra'il. Both relay from 'Abd al-'Aziz ibn Abi Rawwad that Ilyas and al-Khidr fast the month of Ramadan every year in Bayt al-Maqdis. These come with their tellers' names, and they are given here only as reports.",
+            "bn": "সবচেয়ে দীর্ঘ রূপটি বলেন বাগাভী, বেশিরভাগই ইবন ইসহাক ও আখবারের আলেমদের থেকে। কাহিনির দুটি মোড়ে তিনি লিখে দেন ইয়াযউমূন, অর্থাৎ তারা এমন দাবি করে, আর একবার সঙ্গে যোগ করেন ওয়াল্লাহু আ‘লাম। কুরতুবী ইবন ইসহাক ও অন্যদের থেকে বর্ণনা করেন, ইলিয়াস (আঃ) উপর থেকে তাঁর চাদর আল-ইয়াসাআ (আঃ)-এর দিকে ছুড়ে দেন, বনী ইসরাঈলের দায়িত্ব তাঁকে বুঝিয়ে দেওয়ার চিহ্ন হিসেবে। দুজনেই আবদুল আযীয ইবন আবী রাওয়াদ থেকে আনেন যে ইলিয়াস ও খিযির প্রতি বছর বায়তুল মাকদিসে রমজানের রোজা রাখেন। এসব কথা বর্ণনাকারীর নামসহ এসেছে, আর এখানে সেগুলো কেবল বর্ণনা হিসেবেই রাখা হলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an traces the ascent story to where it thinks it began. The idea of Ilyas being lifted to the heavens, it says, was taken from Isra'ili narratives, and it quotes the Second Book of Kings on a chariot and horses of fire. That belief, it adds, is why Jews expected his return, citing the question put to Yahya (AS) in the Gospel of John: are you Elijah? It also quotes Ibn Kathir's al-Bidaya on such reports: they are Isra'ili narratives, neither confirmed nor falsified, and what is obvious is that their soundness is remote.",
+            "bn": "আসমানে তুলে নেওয়ার কাহিনিটি কোথা থেকে শুরু হয়েছে বলে মনে হয়, মাআরিফুল কুরআন তা খুঁজে দেখায়। তার কথায়, ইলিয়াস (আঃ)-কে আসমানে তুলে নেওয়ার ধারণা ইসরাঈলী বর্ণনা থেকে নেওয়া। এর নজির হিসেবে মাআরিফ বাইবেলের রাজাবলির দ্বিতীয় খণ্ড থেকে আগুনের রথ ও আগুনের ঘোড়ার বর্ণনা উদ্ধৃত করে। এই বিশ্বাস থেকেই, মাআরিফ বলে, ইহুদিরা তাঁর ফিরে আসার অপেক্ষা করত, আর এর প্রমাণে যোহনের সুসমাচারের সেই প্রশ্নটি আনে, যা ইয়াহইয়া (আঃ)-কে করা হয়েছিল: আপনি কি এলিয়? এমন বর্ণনা নিয়ে ইবন কাসীরের আল-বিদায়া থেকেও মাআরিফ উদ্ধৃত করে: এগুলো ইসরাঈলী বর্ণনা, যা সত্যও বলা হয় না, মিথ্যাও বলা হয় না, তবে স্পষ্টতই এগুলোর বিশুদ্ধ হওয়ার সম্ভাবনা ক্ষীণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Silence Is Safest",
+          "bn": "যেখানে নীরবতাই নিরাপদ"
+        },
+        "p": [
+          {
+            "en": "Whether Ilyas is still alive is, Ma'arif says, debated among historians and commentators. It lists what is claimed: a narrative in Tafsir Mazhari, given with reference to al-Baghawi, that he was raised on a horse of fire and is alive like 'Isa (AS); narrations gathered by as-Suyuti; and a saying of Ka'b al-Ahbar that four prophets still live. Its own conclusion is plain: nothing in the Qur'an or the Hadith proves that he is alive or was raised to the heavens. The idea, it suggests, spread among some Muslims through Ka'b and Wahb, who knew the lore of the People of the Book.",
+            "bn": "ইলিয়াস (আঃ) এখনো জীবিত কি না, মাআরিফের ভাষায় তা নিয়ে ঐতিহাসিক ও মুফাসসিরদের মধ্যে বিতর্ক আছে। পক্ষে কী কী বলা হয়, মাআরিফ তা গুনে দেখায়। তাফসীরে মাযহারীতে বাগাভীর বরাতে একটি বর্ণনা আছে যে তাঁকে আগুনের ঘোড়ায় তুলে নেওয়া হয়েছে আর তিনি ঈসা (আঃ)-এর মতো জীবিত। সুয়ূতী কয়েকটি বর্ণনা জড়ো করেছেন। আর কা‘ব আল-আহবার থেকে কথা আছে যে চারজন নবী এখনো জীবিত। তবে মাআরিফের নিজের সিদ্ধান্ত স্পষ্ট: তিনি জীবিত, বা তাঁকে আসমানে তুলে নেওয়া হয়েছে, কুরআন বা হাদীসের কিছুই তার প্রমাণ দেয় না। তার ধারণা, আহলে কিতাবের ঐতিহ্যে পারদর্শী কা‘ব ও ওহাবের মাধ্যমে কিছু মুসলমানের মধ্যে কথাটি ছড়িয়েছে।"
+          },
+          {
+            "en": "On the hadith side, Ma'arif says, there is only one narration: a report in al-Hakim's Mustadrak describing a meeting with Ilyas. It quotes adh-Dhahabi's verdict on it, as given in ad-Durr al-Manthur: mawdu', fabricated. Al-Qurtubi, for his part, carries a different long report, through Makhul from Anas, also about a meeting with Ilyas; it comes with no grading, and nothing here rests on it. Ma'arif's last word on the question is that no authentic report proves Ilyas is alive, so the safest course is to keep silent.",
+            "bn": "মাআরিফ বলে, হাদীসের দিক থেকে এ বিষয়ে আছে মাত্র একটি বর্ণনা: হাকিমের মুস্তাদরাকে ইলিয়াস (আঃ)-এর সঙ্গে এক সাক্ষাতের বিবরণ। আদ-দুররুল মানসূর থেকে মাআরিফ এ বিষয়ে যাহাবীর রায় উদ্ধৃত করে: মাওযূ, অর্থাৎ বানোয়াট। কুরতুবী অবশ্য ভিন্ন একটি দীর্ঘ বর্ণনা আনেন, মাকহূলের সূত্রে আনাস (রাঃ) থেকে, সেটিও ইলিয়াসের সঙ্গে সাক্ষাৎ নিয়ে। তার সঙ্গে কোনো মান দেওয়া নেই, আর এই লেখার কিছুই এর উপর দাঁড়িয়ে নেই। এ প্রশ্নে মাআরিফের শেষ কথা: কোনো সহীহ বর্ণনা প্রমাণ করে না যে ইলিয়াস জীবিত, তাই সবচেয়ে নিরাপদ পথ হলো চুপ থাকা।"
+          },
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a sound hadith to it. Ma'arif closes by pointing to a teaching of the Prophet ﷺ on such reports, without naming a collection. Al-Bukhari records a narration on that subject in his Sahih (4485), from Abu Huraira: the People of the Scripture used to recite the Torah in Hebrew and explain it in Arabic to the Muslims, and Allah's Messenger ﷺ said, “Do not believe the people of the Scripture or disbelieve them, but say:-- ‘We believe in Allah and what is revealed to us.’ (2.136)” It is a general narration, not attached to this verse.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। মাআরিফ শেষ করে এ ধরনের বর্ণনা নিয়ে নবী ﷺ-এর একটি শিক্ষার দিকে ইঙ্গিত করে, তবে কোনো হাদীসগ্রন্থের নাম বলে না। এ বিষয়ে বুখারী তাঁর সহীহ গ্রন্থে (৪৪৮৫) আবু হুরাইরা (রাঃ) থেকে একটি বর্ণনা এনেছেন। আহলে কিতাব তাওরাত হিব্রু ভাষায় পড়ত আর মুসলমানদের জন্য আরবিতে তার ব্যাখ্যা করত। তখন রাসূলুল্লাহ ﷺ বললেন: “তোমরা আহলে কিতাবের কথা সত্যও বলো না, মিথ্যাও বলো না। বরং বলো, ‘আমরা ঈমান এনেছি আল্লাহর প্রতি আর যা নাযিল করা হয়েছে তার প্রতি’, আয়াতের শেষ পর্যন্ত (২.১৩৬)” (আমাদের অনুবাদ)। এটি একটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Four Words Settle",
+          "bn": "চারটি শব্দে যা স্থির"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verses after this one describe Ilyas's people, in his own time, who denied him, and the reports name a king and a court of that age. The verse describes what the text describes. It licenses nothing against any people, state or community living today, including any who share the name Isra'il or live in the lands the reports mention. Nor does it open any door to speaking of Ilyas (AS) as less than the verse calls him: one of the messengers.",
+            "bn": "একটি কথা সোজাসুজি বলা দরকার। এর পরের আয়াতগুলো ইলিয়াস (আঃ)-এর সেই জাতির কথা বলে, যারা তাঁর নিজের যুগে তাঁকে অস্বীকার করেছিল। বর্ণনাগুলোতে সে যুগের এক রাজা আর তার দরবারের কথাও আসে। আয়াত কেবল সেটুকুই বলে, যা পাঠে আছে। আজকের কোনো জাতি, রাষ্ট্র বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যাদের নামে ইসরাঈল শব্দটি আছে, বা যারা বর্ণনায় উল্লিখিত অঞ্চলে বাস করে, তাদের বিরুদ্ধেও নয়। আর ইলিয়াস (আঃ)-কে আয়াতের দেওয়া মর্যাদার চেয়ে কম করে বলার কোনো পথও এ আয়াত খোলে না: তিনি রাসূলদের একজন।"
+          },
+          {
+            "en": "Set the disputes beside the verse and its shape is clear. Who he was beyond this, the sources do not agree. Whose son he was, they give different names. How his life on earth ended, the long stories cannot settle, and the scholars who relay them say as much. What the four words settle is the one thing every source here accepts: Ilyas was a messenger sent by Allah. The account that runs on from 37:124 builds on that, and 37:129 and 37:130 will crown it with a good name and a greeting of peace.",
+            "bn": "মতভেদগুলো আয়াতের পাশে রাখলে এর গড়ন পরিষ্কার হয়ে যায়। এর বাইরে তিনি কে ছিলেন, সে বিষয়ে উৎসগুলো একমত নয়। তিনি কার ছেলে, তাতেও নাম ভিন্ন ভিন্ন। দুনিয়ায় তাঁর জীবন কীভাবে শেষ হলো, দীর্ঘ কাহিনিগুলো তা মীমাংসা করতে পারে না, আর যাঁরা সেগুলো উদ্ধৃত করেছেন, তাঁরা নিজেরাই সে কথা বলে গেছেন। চারটি শব্দ যা নিশ্চিত করে, তা সেই একটি কথা, যা এখানকার প্রতিটি উৎস মেনে নেয়: ইলিয়াস ছিলেন আল্লাহর পাঠানো একজন রাসূল। ৩৭:১২৪ থেকে যে কাহিনি এগিয়ে চলে, তা এর উপরেই দাঁড়ায়, আর ৩৭:১২৯ ও ৩৭:১৩০ আয়াতে তিনি পাবেন সুনাম আর শান্তির সালাম।"
+          }
+        ]
+      }
+    ]
+  },
   "37:125": {
     "sections": [
       {

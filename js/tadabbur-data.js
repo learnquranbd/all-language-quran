@@ -52349,6 +52349,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A clear Book is a gift, not a guarantee. Its clarity was given; making out what it asks, and acting on it, is the reader's part.",
     "lessonBn": "সুস্পষ্ট কিতাব এক দান, নিশ্চয়তা নয়। স্পষ্টতা আল্লাহ দিয়েছেন; সে কী চায় তা বুঝে নেওয়া আর সে অনুযায়ী চলা পাঠকের দায়িত্ব।"
+  },
+  "37:123": {
+    "reflectionEn": "Four Arabic words, and the story of Ilyas opens with a title before a single event: he was one of the messengers. Only after that does the Qur'an let him speak. Around him, people have argued for a very long time over everything the verse leaves out: which name he truly bore, whose descendant he was, how his life on earth ended, whether he still lives somewhere. Much of that came from old books no one can now check. The verse does not join the argument. It hands you the one thing that is certain and leaves the rest unsaid. So I ask what I do with gaps. Do I hold to what Allah has made plain, or fill His silence with tales and then lean my faith on them?",
+    "reflectionBn": "আরবিতে চারটি শব্দ। ইলিয়াস (আঃ)-এর কাহিনি শুরু হয় কোনো ঘটনা দিয়ে নয়, একটি পরিচয় দিয়ে: তিনি ছিলেন রাসূলদের একজন। এরপরই কেবল কুরআন তাঁর মুখে কথা দেয়। আয়াত যা বলেনি, তা নিয়ে মানুষ বহুকাল ধরে তর্ক করেছে। তাঁর আসল নাম কোনটি, তিনি কার বংশধর, দুনিয়ায় তাঁর জীবন কীভাবে শেষ হলো, তিনি কি আজও কোথাও বেঁচে আছেন। এসব কথার অনেকটাই এসেছে পুরোনো কিতাব থেকে, যা আজ আর যাচাই করার উপায় নেই। আয়াত সে তর্কে নামে না। যে কথাটি নিশ্চিত, শুধু সেটুকু আপনার হাতে তুলে দেয়, বাকিটা না বলেই রেখে দেয়। তাই নিজেকে জিজ্ঞেস করি, ফাঁকা জায়গা পেলে আমি কী করি। আল্লাহ যা স্পষ্ট করেছেন তা আঁকড়ে ধরি, নাকি তাঁর নীরবতাকে কাহিনি দিয়ে ভরে তুলে সেই কাহিনির উপর ঈমানের ভার চাপাই?",
+    "pointsEn": [
+      "When the Qur'an tells me something plainly and leaves the details out, do I accept the plain part as enough, or do I feel cheated of the rest?",
+      "What story about the past, or about some righteous person, have I repeated as fact without ever knowing where it came from?",
+      "Ilyas is called a messenger before anything else is said of him. If someone described me in one line, what would they name first?",
+      "When I hear a report I cannot check, can I leave it neither believed nor denied, instead of keeping whichever version I happen to like?",
+      "Where am I spending my energy on questions Allah left unanswered, while the commands He made clear wait for me?"
+    ],
+    "pointsBn": [
+      "কুরআন যখন কোনো কথা স্পষ্ট করে বলে আর খুঁটিনাটি বাদ রাখে, তখন কি স্পষ্ট অংশটুকুকেই যথেষ্ট মানি, নাকি মনে হয় বাকিটা থেকে আমাকে বঞ্চিত করা হলো?",
+      "অতীতের বা কোনো নেককার মানুষের কোন কাহিনি আমি সত্য বলে বারবার বলেছি, অথচ তার উৎস কোথায় তা কখনো জানিনি?",
+      "ইলিয়াস (আঃ)-এর বিষয়ে আর কিছু বলার আগেই তাঁকে রাসূল বলা হয়েছে। কেউ যদি এক লাইনে আমার পরিচয় দেয়, সবার আগে কোন কথাটি বলবে?",
+      "যে খবর যাচাই করার উপায় নেই, তা কি আমি সত্যও না বলে, মিথ্যাও না বলে রেখে দিতে পারি? নাকি যে ভাষ্যটা ভালো লাগে সেটাই ধরে রাখি?",
+      "আল্লাহ যে প্রশ্নের জবাব দেননি, তার পেছনে আমি কোথায় শক্তি খরচ করছি, অথচ তাঁর স্পষ্ট আদেশগুলো আমার অপেক্ষায় পড়ে আছে?"
+    ],
+    "lessonEn": "Take hold of what Allah has made certain and let it be enough. Where He has left a matter unsaid, do not fill the silence with stories and build your faith on them.",
+    "lessonBn": "আল্লাহ যা নিশ্চিত করে দিয়েছেন তা আঁকড়ে ধরুন, সেটুকুই যথেষ্ট মনে করুন। যে বিষয়ে তিনি নীরব থেকেছেন, সেই নীরবতা কাহিনি দিয়ে ভরে তার উপর ঈমান দাঁড় করাবেন না।"
   }
 };
 
