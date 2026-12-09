@@ -50731,6 +50731,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speak for mercy when someone's life or good is in the balance, even without knowing the outcome; Allah can carry a small kind word into a plan you cannot see.",
     "lessonBn": "কারও জীবন বা কল্যাণ যখন ঝুঁকিতে, ফল না জেনেও দয়ার পক্ষে কথা বলুন; আপনার চোখের আড়ালে থাকা পরিকল্পনায় আল্লাহ ছোট একটি সদয় কথাকেও কাজে লাগাতে পারেন।"
+  },
+  "28:14": {
+    "reflectionEn": "A child pulled from the river, refusing every wet nurse, handed back to the mother who had let him go. Then, in ten Arabic words, the years pass. Musa has reached his full strength and stands complete, and Allah gives him judgement and knowledge. The verse spends nothing on the muscle. It goes straight to what was given, then names the reason in a rule that is not his alone: thus do We reward those who do good. Strength comes with the years whether we earn it or not. Understanding is given, and the verse ties that giving to doing good. What am I doing with the strength I have now, and is mine the kind of life such gifts are given to?",
+    "reflectionBn": "নদী থেকে তুলে আনা এক শিশু। কোনো ধাত্রীর দুধ সে মুখে নেয় না, শেষে ফিরে যায় সেই মায়ের কোলে, যিনি নিজ হাতে তাকে পানিতে ছেড়ে দিয়েছিলেন। তারপর আরবির মাত্র দশটি শব্দে পেরিয়ে যায় অনেকগুলো বছর। মূসা (আঃ) পূর্ণ শক্তিতে পৌঁছেছেন, পরিণত হয়ে উঠেছেন, আর আল্লাহ তাঁকে দিলেন বিচারবোধ ও জ্ঞান। শরীরের জোর নিয়ে আয়াত একটি কথাও খরচ করে না। সোজা চলে যায় দানের কথায়, তারপর কারণটা জানিয়ে দেয় এমন এক নিয়মে, যা কেবল তাঁর একার নয়: সৎকর্মশীলদের আমি এভাবেই প্রতিদান দিই। বয়স বাড়লে শক্তি সবারই আসে, যোগ্য হই বা না হই। কিন্তু বুঝ আসে দান হয়ে, আর আয়াত সেই দানকে বেঁধে দিয়েছে নেক আমলের সঙ্গে। আজ আমার হাতে যে শক্তি আছে, তা দিয়ে আমি কী করছি? আমার জীবন কি এমন, যাকে এ রকম দান দেওয়া হয়?",
+    "pointsEn": [
+      "Which strength of mine, of body, time, money or position, is growing faster than my understanding of what it is for?",
+      "When I ask Allah for knowledge and sound judgement, do I also look at whether I am doing the good that such gifts reward?",
+      "Do I treat what I understand as something I earned on my own, or as something given that I will answer for?",
+      "Who carried me through the years I cannot remember, and when did I last thank them or pray for them?",
+      "If good done is met with more understanding, what small good could I begin this week and keep doing?"
+    ],
+    "pointsBn": [
+      "শরীর, সময়, টাকা বা পদ, আমার কোন শক্তিটা বাড়ছে এর উদ্দেশ্য বোঝার চেয়েও দ্রুত?",
+      "আল্লাহর কাছে জ্ঞান আর সঠিক বিচারবোধ চাওয়ার সময় আমি কি এটাও দেখি যে, যে নেক আমলের প্রতিদানে এ দান মেলে, তা আমি করছি কিনা?",
+      "যা বুঝি, তা কি আমি নিজের কামাই মনে করি, নাকি এমন দান, যার হিসাব আমাকে দিতে হবে?",
+      "যে বছরগুলোর কথা আমার মনে নেই, সেই সময় কারা আমাকে আগলে রেখেছিল? শেষ কবে তাদের শুকরিয়া জানিয়েছি বা তাদের জন্য দোয়া করেছি?",
+      "ভালো কাজের জবাবে যদি বুঝ বাড়ে, তবে এ সপ্তাহে কোন ছোট্ট নেক কাজটা শুরু করে নিয়মিত ধরে রাখতে পারি?"
+    ],
+    "lessonEn": "Strength comes with the years, but judgement and knowledge are Allah's gift to those who do good. Do good, and ask Him for understanding to match your strength.",
+    "lessonBn": "বয়সের সঙ্গে শক্তি আসে, কিন্তু বিচারবোধ আর জ্ঞান আল্লাহর দান, যা তিনি দেন সৎকর্মশীলদের। ভালো কাজ করুন, আর শক্তির সমান বুঝ তাঁর কাছে চেয়ে নিন।"
   }
 };
 

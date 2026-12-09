@@ -879,6 +879,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words for the Years",
+          "bn": "দশ শব্দে পেরোনো বছর"
+        },
+        "p": [
+          {
+            "en": "Wa-lamma balagha ashuddahu wa-stawa, ataynahu hukman wa-'ilman, wa-kadhalika najzi al-muhsinin: and when he reached his full strength and stood complete, We gave him judgement and knowledge, and thus do We reward those who do good. The verses before it are all childhood. Pharaoh's household picks the infant up (28:8), every wet nurse is withheld from him (28:12), and he is returned to his mother so that her eye may be cooled and she may know that Allah's promise is true (28:13). The verse after it has him entering the city as a grown man (28:15).",
+            "bn": "ওয়া লাম্মা বালাগা আশুদ্দাহু ওয়াসতাওয়া, আতাইনাহু হুকমান ওয়া ইলমা, ওয়া কাযালিকা নাজযিল মুহসিনীন: যখন সে পূর্ণ শক্তিতে পৌঁছল ও পরিণত হলো, আমি তাকে দিলাম বিচারবোধ ও জ্ঞান, আর সৎকর্মশীলদের আমি এভাবেই প্রতিদান দিই। এর আগের আয়াতগুলো জুড়ে কেবল শৈশব। ফেরাউনের লোকেরা শিশুটিকে তুলে নেয় (২৮:৮)। সব ধাত্রীর দুধ তার জন্য আগে থেকেই বন্ধ রাখা হয় (২৮:১২)। তারপর তাকে ফিরিয়ে দেওয়া হয় মায়ের কোলে, যাতে মায়ের চোখ জুড়ায় আর তিনি জানতে পারেন, আল্লাহর ওয়াদা সত্য (২৮:১৩)। পরের আয়াতেই তিনি পূর্ণবয়স্ক মানুষ, শহরে ঢুকছেন (২৮:১৫)।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse as exactly this hinge. Having told the beginning of Musa's affair, he says, Allah tells that when he reached his full strength and stood complete, He gave him judgement and knowledge. Then He tells the cause by which Musa (AS) came to what Allah had decreed for him of prophethood and being spoken to: the killing of the Copt, which was the reason he left Egypt for the land of Madyan. Ten Arabic words close one stretch of the story and open a road that runs through Madyan to the call.",
+            "bn": "ইবন কাসীর আয়াতটিকে ঠিক এই সন্ধিক্ষণ হিসেবেই পড়েন। তাঁর ভাষায়, মূসা (আঃ)-এর জীবনের শুরুর কথা বলার পর আল্লাহ জানাচ্ছেন, তিনি যখন পূর্ণ শক্তিতে পৌঁছলেন ও পরিণত হলেন, আল্লাহ তাঁকে হুকম ও ইলম দিলেন। এরপর আল্লাহ বলছেন সেই কারণের কথা, যার পথ ধরে মূসা (আঃ) পৌঁছলেন তাঁর জন্য নির্ধারিত নবুওয়াত আর আল্লাহর সঙ্গে কথা বলার মর্যাদায়। কারণটা সেই কিবতীকে হত্যার ঘটনা, যা ছিল তাঁর মিসর ছেড়ে মাদইয়ানে চলে যাওয়ার কারণ। দশটি আরবি শব্দ এভাবে কাহিনির একটি পর্ব শেষ করে, আর খুলে দেয় সেই পথ, যা মাদইয়ান হয়ে গিয়ে মিলেছে নবুওয়াতের ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sentence, Two Young Men",
+          "bn": "এক বাক্য, দুই তরুণ"
+        },
+        "p": [
+          {
+            "en": "The sentence is not new in the Qur'an. In Surah Yusuf, once Yusuf (AS) has been bought and taken into an Egyptian household, 12:22 reads: wa-lamma balagha ashuddahu ataynahu hukman wa-'ilman, wa-kadhalika najzi al-muhsinin. It is word for word the verse here, with one word fewer: wa-stawa is absent. Even the household scene runs in parallel. The buyer in Egypt tells his wife in 12:21, perhaps he will benefit us, or we will adopt him as a son, and Pharaoh's wife says the same words over the infant Musa (AS) in 28:9.",
+            "bn": "বাক্যটি কুরআনে নতুন নয়। সূরা ইউসুফে ইউসুফ (আঃ)-কে কিনে নিয়ে মিসরের এক ঘরে তোলা হয়েছে। তারপর ১২:২২ আয়াত বলে: ওয়া লাম্মা বালাগা আশুদ্দাহু আতাইনাহু হুকমান ওয়া ইলমা, ওয়া কাযালিকা নাজযিল মুহসিনীন। হুবহু এই আয়াত, কেবল একটা শব্দ কম: সেখানে ওয়াসতাওয়া নেই। ঘরের দৃশ্যটাও মিলে যায়। ১২:২১ আয়াতে মিসরের সেই ক্রেতা স্ত্রীকে বলে, হয়তো সে আমাদের উপকারে আসবে, কিংবা তাকে আমরা ছেলে করে নেব। ২৮:৯ আয়াতে শিশু মূসা (আঃ)-কে দেখে ফেরাউনের স্ত্রীর মুখেও ঠিক এই কথা।"
+          },
+          {
+            "en": "None of the commentaries we read on this verse remarks on the added word or on the parallel, and we will not invent a reason for either. What a reader can see unaided is enough. Two boys are taken into Egyptian households that think of adopting them. Both reach full strength, both are given judgement and knowledge, and both verses close on the same rule. In each story the Qur'an names the gift, and the reason for it, before the hard turn that follows: 12:23 in the one, 28:15 in the other.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো আমরা পড়েছি, তার কোনোটিই বাড়তি শব্দটি বা এই মিল নিয়ে কিছু বলেনি। আমরাও এর কোনো কারণ বানিয়ে বলব না। পাঠক নিজের চোখে যা দেখেন, সেটুকুই যথেষ্ট। দুই বালক, দুজনকেই নেওয়া হয় মিসরের এমন ঘরে, যারা তাকে ছেলে করে নেওয়ার কথা ভাবে। দুজনেই পূর্ণ শক্তিতে পৌঁছান, দুজনকেই দেওয়া হয় বিচারবোধ ও জ্ঞান, আর দুটি আয়াতই শেষ হয় একই নিয়মে। দুই কাহিনিতেই কুরআন আগে দানটির কথা আর তার কারণ জানিয়ে দেয়, তারপর আসে কঠিন মোড়: একটিতে ১২:২৩, অন্যটিতে ২৮:১৫।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength of Body, Frame Complete",
+          "bn": "দেহের জোর, পূর্ণ গড়ন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains balagha ashuddahu as the time when the full strength of Musa's body and powers had come and reached its limit. He reads wa-stawa as his youth reaching its end, his frame complete and firmly set. On this reading both words describe the body, the first strength arriving and the second growth finishing. At-Tabari also preserves a one-word gloss from Ibn Zayd, who reports his father saying that ashudd is jalad: hardiness, the toughness to endure. Here too the stress falls on what the body can bear.",
+            "bn": "তাবারী বালাগা আশুদ্দাহু-র ব্যাখ্যা দেন এভাবে: মূসা (আঃ)-এর দেহ ও সামর্থ্যের পূর্ণ শক্তির সময় এসে গেল, আর তা শেষ সীমায় পৌঁছল। ওয়াসতাওয়া তাঁর কাছে যৌবনের চূড়ান্ত পর্যায়, দেহের গড়ন পূর্ণ ও মজবুত হয়ে ওঠা। এ পাঠে দুটি শব্দই শরীরের কথা বলে। প্রথমটি শক্তি আসার, দ্বিতীয়টি বেড়ে ওঠা শেষ হওয়ার। তাবারী ইবন যায়দের সূত্রে এক শব্দের একটি ব্যাখ্যাও রেখেছেন। ইবন যায়দ তাঁর পিতার কথা বলেন: আশুদ্দ মানে জালাদ, অর্থাৎ সহ্য করার কাঠিন্য, টিকে থাকার শক্তি। এখানেও জোরটা পড়ে শরীর কতটা বইতে পারে, তার ওপর।"
+          },
+          {
+            "en": "Others bring the mind into the pair. The Muyassar reads it as Musa reaching the height of his strength and the completion of his reason. As-Sa'di places reason inside ashudd itself, a maturity of strength, reason and lubb, the kernel of understanding, and makes wa-stawa the point at which those things became complete in him. Ma'arif al-Qur'an gives the literal sense of ashudd as reaching the peak of strength after a gradual climb out of a child's weakness, and adds that the point comes earlier for some and later for others, varying with climate, land and people.",
+            "bn": "অন্যরা এই জোড়ার মধ্যে মনকেও টেনে আনেন। মুয়াসসারের পাঠে মূসা (আঃ) পৌঁছলেন শক্তির চূড়ায়, আর তাঁর আকল পূর্ণ হলো। সা'দী আকলকে আশুদ্দের ভেতরেই রাখেন: শক্তি, আকল আর লুব্ব, অর্থাৎ বোধের শাঁস, এই তিনের পরিপক্বতা। আর ওয়াসতাওয়া তাঁর কাছে সেই মুহূর্ত, যখন এগুলো তাঁর মধ্যে পূর্ণতা পেল। মাআরিফুল কুরআন আশুদ্দের আক্ষরিক অর্থ বলে শক্তির চূড়ায় পৌঁছানো। শিশুকালের দুর্বলতা থেকে মানুষ ধীরে ধীরে ওপরে ওঠে, তারপর একসময় পূর্ণ শক্তি পায়। মাআরিফ যোগ করে, সময়টা কারও আগে আসে, কারও পরে। আবহাওয়া, দেশের প্রকৃতি আর মানুষভেদে তা আলাদা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting the Years of Ashudd",
+          "bn": "আশুদ্দের বছর গোনা"
+        },
+        "p": [
+          {
+            "en": "How many years? The most repeated figures, thirty-three for ashudd and forty for wa-stawa, have already been weighed under 46:15 and need no retelling. At-Tabari frames the disagreement here around istiwa' itself: some said it comes at forty, others at thirty. Al-Baghawi relays al-Kalbi placing ashudd anywhere between eighteen and thirty, and gives a second view of wa-stawa as simply the end of youth. As-Sa'di puts the whole maturity at about forty in most cases. The verse itself names no year.",
+            "bn": "বয়স কত? সবচেয়ে বেশি উদ্ধৃত হিসাব, আশুদ্দ তেত্রিশে আর ওয়াসতাওয়া চল্লিশে, ৪৬:১৫ আয়াতের আলোচনায় আগেই এসেছে, তাই আবার বলছি না। এখানে তাবারী মতভেদটা সাজান ইসতিওয়াকে ঘিরে: কেউ বলেছেন তা আসে চল্লিশে, কেউ ত্রিশে। বাগাভী কালবীর মত আনেন, আশুদ্দ আঠারো থেকে ত্রিশের মাঝে যেকোনো সময়। ওয়াসতাওয়া-র আরেকটি ব্যাখ্যায় তিনি শুধু বলেন, যৌবন শেষ হলো। সা'দীর মতে পুরো পরিপক্বতা আসে সাধারণত চল্লিশের কাছাকাছি। আয়াত নিজে কোনো বছরের নাম বলে না।"
+          },
+          {
+            "en": "Al-Qurtubi starts from a different place. Referring back to his discussion of ashudd under Surah al-An'am, he says the view of Rabi'a and Malik, that ashudd is the age of puberty, is the most fitting thing said about it, because of 4:6: until they reach the age of marriage. That, he says, is the first of ashudd, and its furthest is thirty-four, the view of Sufyan ath-Thawri. On his account ashudd is a span that opens at puberty, and he gives wa-stawa to Ibn 'Abbas as reaching forty.",
+            "bn": "কুরতুবী শুরু করেন অন্য জায়গা থেকে। সূরা আনআমে আশুদ্দ নিয়ে নিজের আলোচনার কথা মনে করিয়ে দিয়ে তিনি বলেন, রাবীআ ও মালিকের মতটিই এ বিষয়ে বলা কথাগুলোর মধ্যে সবচেয়ে উপযুক্ত: আশুদ্দ মানে বালেগ হওয়ার বয়স। দলিল ৪:৬ আয়াত: যতক্ষণ না তারা বিবাহযোগ্য বয়সে পৌঁছে। তাঁর ভাষায়, এটাই আশুদ্দের শুরু, আর এর শেষ সীমা চৌত্রিশ বছর, যা সুফিয়ান সাওরীর মত। তাঁর হিসাবে আশুদ্দ তাই একটা সময়কাল, যা খোলে বালেগ হওয়ার সঙ্গে। আর ওয়াসতাওয়া-কে তিনি ইবন আব্বাসের সূত্রে বলেন চল্লিশে পৌঁছানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read as Prophethood Itself",
+          "bn": "নবুওয়াত অর্থে পাঠ"
+        },
+        "p": [
+          {
+            "en": "Then the gift: hukman wa-'ilman, judgement and knowledge. One line of reading hears prophethood in it. Ibn Kathir, in both the Arabic and the abridged English, cites Mujahid: this means prophethood. Ma'arif al-Qur'an says the same in two parts: hukm is used here for prophethood, and 'ilm means knowledge of the divine injunctions. Al-Qurtubi, among the views he lists on 'ilm, records this one too, introduced with qila, it has been said: prophethood. On this reading, what Musa (AS) is given at full strength is prophethood itself.",
+            "bn": "এরপর দান: হুকমান ওয়া ইলমা, বিচারবোধ ও জ্ঞান। একদল ব্যাখ্যাকার এর মধ্যে নবুওয়াত দেখেন। ইবন কাসীর, আরবি মূল আর সংক্ষিপ্ত ইংরেজি দুটোতেই, মুজাহিদের কথা আনেন: এর মানে নবুওয়াত। মাআরিফুল কুরআন একই কথা বলে দুই ভাগে: হুকম শব্দটি এখানে এসেছে নবুওয়াত অর্থে, আর ইলম মানে আল্লাহর বিধিবিধানের জ্ঞান। কুরতুবী ইলম নিয়ে যে মতগুলো তুলে ধরেন, তার মধ্যে এটিও আছে, 'কীলা', অর্থাৎ 'বলা হয়েছে' দিয়ে শুরু করে: নবুওয়াত। এ পাঠে পূর্ণ শক্তিতে পৌঁছে মূসা (আঃ) যা পেলেন, তা স্বয়ং নবুওয়াত।"
+          },
+          {
+            "en": "Ibn Kathir's next sentence, given above, makes the killing in the city the cause by which Musa came to the prophethood decreed for him. He sets Mujahid's gloss and that sentence side by side without comment, and we do the same. Notice too how much the one word hukm is asked to carry across the commentaries gathered here: prophethood, wisdom, understanding of the religion, and the capacity to judge between people. Each of these meanings appears below with the name of the scholar who gives it.",
+            "bn": "ইবন কাসীরের পরের বাক্যটি, যা ওপরে এসেছে, শহরের সেই হত্যাকাণ্ডকেই দেখায় মূসা (আঃ)-এর নির্ধারিত নবুওয়াতে পৌঁছানোর কারণ হিসেবে। মুজাহিদের ব্যাখ্যা আর নিজের সেই বাক্য তিনি পাশাপাশি রেখে দেন, কোনো মন্তব্য ছাড়া। আমরাও তা-ই করছি। এটাও লক্ষ করার মতো, এখানে জড়ো করা তাফসীরগুলোতে হুকম একটি শব্দকে কত অর্থ বইতে হয়: নবুওয়াত, হিকমত, দ্বীনের বুঝ, আর মানুষের মাঝে বিচার করার যোগ্যতা। প্রতিটি অর্থ নিচে আসছে, যিনি বলেছেন তাঁর নামসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Understanding Before the Mission",
+          "bn": "রিসালাতের আগের বুঝ"
+        },
+        "p": [
+          {
+            "en": "The other line reads the gift as understanding given before prophethood. At-Tabari says that by hukm Allah means understanding of the religion and knowledge of it. He then cites Mujahid through two chains. Through Ibn Abi Najih: fiqh, 'aql and 'amal before prophethood, that is, understanding, reason and practice. Through Ibn Jurayj: fiqh and 'amal before prophethood. He also cites Ibn Ishaq: Allah gave him understanding of his religion and the religion of his fathers, and knowledge of what his religion held, its laws and its limits.",
+            "bn": "অন্য দলটি দানটিকে পড়েন নবুওয়াতের আগে দেওয়া বুঝ হিসেবে। তাবারী বলেন, হুকম দিয়ে আল্লাহ বোঝাচ্ছেন দ্বীনের বুঝ ও তার জ্ঞান। তারপর তিনি দুই সূত্রে মুজাহিদের কথা আনেন। ইবন আবী নাজীহের সূত্রে: নবুওয়াতের আগে ফিকহ, আকল ও আমল, অর্থাৎ বুঝ, বুদ্ধি আর সে অনুযায়ী কাজ। ইবন জুরাইজের সূত্রে: নবুওয়াতের আগে ফিকহ ও আমল। আর আনেন ইবন ইসহাকের কথা: আল্লাহ তাঁকে দিলেন নিজের দ্বীন ও পূর্বপুরুষদের দ্বীনের বুঝ, আর সেই দ্বীনে যা আছে, তার শরীয়ত ও সীমারেখার জ্ঞান।"
+          },
+          {
+            "en": "Al-Qurtubi gives hukm as wisdom before prophethood, and records a second view, introduced with qila, that it is understanding in the religion. 'Ilm he gives as understanding, in the words of as-Suddi, and he cites Mujahid for fiqh. Al-Baghawi glosses the pair as understanding, reason and knowledge in the religion, and states the consequence outright: Musa (AS) knew and judged before he was sent as a prophet. The Muyassar makes judgement and knowledge the means by which he knew the rulings of the Shari'a. As-Sa'di says the same of hukm, adds that he judged between people by it, and calls the knowledge abundant. Neither of them speaks to the timing.",
+            "bn": "কুরতুবীর কাছে হুকম মানে নবুওয়াতের আগের হিকমত। 'কীলা' দিয়ে তিনি আরেকটি মতও আনেন: দ্বীনের ফিকহ। ইলমকে তিনি সুদ্দীর বক্তব্য অনুযায়ী বলেন বুঝ, আর মুজাহিদের সূত্রে বলেন ফিকহ। বাগাভী জোড়াটির ব্যাখ্যা দেন দ্বীনের ফিকহ, আকল ও ইলম বলে, আর ফলটা সরাসরি বলে দেন: নবী হিসেবে প্রেরিত হওয়ার আগেই মূসা (আঃ) জানতেন এবং বিচার করতেন। মুয়াসসারের মতে হুকম ও ইলম দিয়েই তিনি শরীয়তের বিধান জানতেন। সা'দীও হুকম সম্পর্কে একই কথা বলেন, যোগ করেন যে তা দিয়ে তিনি মানুষের মাঝে বিচারও করতেন, আর ইলমকে বলেন প্রচুর। নবুওয়াতের আগে না পরে, এ প্রশ্নে এ দুজন কিছু বলেন না।"
+          },
+          {
+            "en": "So one name, Mujahid, stands on both sides. In Ibn Kathir he says prophethood. In at-Tabari, with the chains given, he says understanding and practice before prophethood. In al-Qurtubi he says fiqh. We report each as its commentator gives it and do not choose between them. The difference is real, and it should stay a difference. Yet both readings agree on what the verse states outright: the gift came when he had reached his full strength, and it came as a reward.",
+            "bn": "ফলে একই নাম, মুজাহিদ, দাঁড়িয়ে আছেন দুই দিকেই। ইবন কাসীরের বর্ণনায় তিনি বলেন নবুওয়াত। তাবারীর সনদসহ বর্ণনায় তিনি বলেন নবুওয়াতের আগের বুঝ ও আমল। কুরতুবীর বর্ণনায় তিনি বলেন ফিকহ। প্রত্যেক তাফসীরকার যেভাবে এনেছেন, আমরা সেভাবেই রাখছি, কোনোটিকে বেছে নিচ্ছি না। মতভেদটা বাস্তব, আর মতভেদ হিসেবেই তা থাকা উচিত। তবে আয়াত সরাসরি যা বলে, তাতে দুই পাঠই একমত: দানটি এসেছিল পূর্ণ শক্তিতে পৌঁছানোর পর, আর এসেছিল প্রতিদান হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nine Men Who Listened",
+          "bn": "যে নয়জন কান পেতে শুনত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi attaches a detail to the reading of understanding before prophethood. Quoting Muhammad ibn Ishaq, he says the knowledge meant was of what lay in Musa's religion and the religion of his fathers, and that Musa (AS) had nine men of the Banu Isra'il who listened to him, followed his lead and gathered around him. And this, the report adds, was before prophethood. Ibn Ishaq's picture is of a young man whose understanding was already drawing people to him before he was sent.",
+            "bn": "নবুওয়াতের আগের বুঝ, এই পাঠের সঙ্গে কুরতুবী একটি তথ্য জুড়ে দেন। মুহাম্মাদ ইবন ইসহাকের কথা উদ্ধৃত করে তিনি বলেন, এখানে জ্ঞান মানে মূসা (আঃ)-এর নিজের দ্বীন ও পূর্বপুরুষদের দ্বীনে যা ছিল, তার জ্ঞান। আর বনী ইসরাঈলের নয়জন মানুষ ছিল, যারা তাঁর কথা শুনত, তাঁকে অনুসরণ করত, তাঁর কাছে এসে জড়ো হতো। বর্ণনাটি যোগ করে, এসব নবুওয়াতের আগের কথা। ইবন ইসহাকের ছবিটা তাই এক তরুণের, যাঁর বুঝ নবী হিসেবে প্রেরিত হওয়ার আগেই মানুষকে তাঁর দিকে টানছিল।"
+          },
+          {
+            "en": "Whether the killing in the next verse came before or after Musa's call is a separate difference, already set out under 28:15, and it is not retold here. What this report adds is quieter: on Ibn Ishaq's account, whatever the gift was, people could see it in him. No commentary we read attaches a hadith to this verse. One thing needs saying plainly. These verses describe the Banu Isra'il and Pharaoh's people in the Egypt of that time, and they license nothing against any people or community living today.",
+            "bn": "পরের আয়াতের হত্যাকাণ্ড নবুওয়াতের আগে ঘটেছিল নাকি পরে, সেটা আলাদা এক মতভেদ, যা ২৮:১৫ আয়াতের আলোচনায় আগেই এসেছে। এখানে আর তা বলা হচ্ছে না। এ বর্ণনা যা যোগ করে, তা আরও নিঃশব্দ: ইবন ইসহাকের ভাষ্যে, দানটি যা-ই হোক, মানুষ তা তাঁর মধ্যে দেখতে পাচ্ছিল। আমাদের পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। একটা কথা সোজাসুজি বলা দরকার। এ আয়াতগুলো সেকালের মিসরে বনী ইসরাঈল আর ফেরাউনের লোকদের কথা বলে। আজকের কোনো জাতি বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repaid for Whose Good?",
+          "bn": "কার ইহসানের প্রতিদান?"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhalika najzi al-muhsinin: and thus do We reward those who do good. Whose good is meant? At-Tabari reads it as Musa's own. As We rewarded Musa for his obedience to Us, and for his ihsan in being patient with Our command, so We reward each of Our messengers and servants who does good, is patient with Our command, obeys Us and refrains from what We have forbidden. The Muyassar stays close to him: as We rewarded Musa for his obedience and his ihsan, so We reward whoever does good among Our servants.",
+            "bn": "ওয়া কাযালিকা নাজযিল মুহসিনীন: আর সৎকর্মশীলদের আমি এভাবেই প্রতিদান দিই। কার সৎকর্মের কথা? তাবারী বলেন, মূসা (আঃ)-এর নিজের। তাঁর ব্যাখ্যায় আল্লাহ যেন বলছেন: মূসাকে যেমন আমি প্রতিদান দিয়েছি আমার আনুগত্যের জন্য, আর আমার হুকুমে সবর করে যে ইহসান সে দেখিয়েছে তার জন্য, তেমনি প্রতিদান দিই আমার প্রত্যেক রাসূল ও বান্দাকে, যে ইহসান করে, আমার হুকুমে সবর করে, আমার আনুগত্য করে, আর যা নিষেধ করেছি তা থেকে বিরত থাকে। মুয়াসসার তাঁর কাছাকাছিই থাকে: মূসাকে যেমন তার আনুগত্য ও ইহসানের প্রতিদান দিয়েছি, তেমনি দিই আমার বান্দাদের মধ্যে যে-ই ইহসান করে, তাকে।"
+          },
+          {
+            "en": "Al-Qurtubi points the phrase somewhere else, to Musa's mother. As We rewarded the mother of Musa, he says, when she surrendered to Allah's command, cast her child into the water and believed Allah's promise, so that We returned her child to her with gifts and rarities while she was safe, and then granted him reason, wisdom and prophethood, so do We reward every doer of good. His reading reaches back to 28:13, where the child is restored to her so that she would know that Allah's promise is true.",
+            "bn": "কুরতুবী বাক্যটিকে নিয়ে যান অন্য দিকে, মূসা (আঃ)-এর মায়ের দিকে। তাঁর ব্যাখ্যায়: মূসার মা যখন আল্লাহর হুকুমের কাছে নিজেকে সঁপে দিলেন, সন্তানকে পানিতে ছেড়ে দিলেন, আর আল্লাহর ওয়াদায় বিশ্বাস রাখলেন, তখন আমি তাঁকে যেমন প্রতিদান দিয়েছি, তেমনি প্রতিদান দিই প্রত্যেক সৎকর্মশীলকে। সেই প্রতিদান হলো, সন্তানকে উপহার আর দুর্লভ জিনিসসহ তাঁর কাছে ফিরিয়ে দিয়েছি, আর তিনি ছিলেন নিরাপদ। তারপর সন্তানকে দিয়েছি আকল, হিকমত ও নবুওয়াত। তাঁর এ পাঠ ফিরে যায় ২৮:১৩ আয়াতে, যেখানে শিশুকে মায়ের কাছে ফেরানো হয়, যাতে তিনি জানেন আল্লাহর ওয়াদা সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Proportion to Their Ihsan",
+          "bn": "ইহসানের মাপে দান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di widens the circle and adds a measure. The muhsinin are those who do good in the worship of Allah and do good to Allah's creation, and to them, he says, We give knowledge and judgement in proportion to their ihsan. He then draws the conclusion for Musa (AS): this shows the completeness of his ihsan. So the commentators divide over whose good the phrase first points to, Musa's or his mother's, and the difference is left as it stands. The four who explain the phrase agree that the rule does not stop with either of them.",
+            "bn": "সা'দী বৃত্তটা বড় করেন, সঙ্গে একটা মাপও যোগ করেন। তাঁর মতে মুহসিন তাঁরা, যাঁরা আল্লাহর ইবাদতে ইহসান করেন, আর আল্লাহর সৃষ্টির প্রতিও ইহসান করেন। তাঁদের আমি জ্ঞান ও বিচারবোধ দিই তাঁদের ইহসানের মাপ অনুযায়ী। তারপর মূসা (আঃ)-এর বেলায় তিনি সিদ্ধান্ত টানেন: এ থেকে বোঝা যায়, তাঁর ইহসান ছিল পূর্ণাঙ্গ। ফলে বাক্যটি প্রথমে কার সৎকর্মের দিকে ইঙ্গিত করে, মূসা (আঃ)-এর নাকি তাঁর মায়ের, এ নিয়ে তাফসীরকারেরা ভিন্ন। মতভেদটা যেমন আছে তেমনই থাকুক। যে চারজন বাক্যটির ব্যাখ্যা দিয়েছেন, তাঁরা একমত যে নিয়মটা এ দুজনের কারও কাছে এসে থেমে যায় না।"
+          },
+          {
+            "en": "That agreement is the verse's offer to the reader. Strength arrives with the years, as it did for Musa (AS) and for Yusuf (AS), whatever a person goes on to do with it. Judgement and knowledge, in this verse, arrive as a reward, and as-Sa'di's word for their measure is bi-hasab, according to the good done. On this reading, asking Allah for understanding goes hand in hand with doing good, in worship and to the people around us. The story moves on to the city, to Madyan and to the call, but here it pauses to name what was given and why.",
+            "bn": "এই ঐকমত্যই পাঠকের জন্য আয়াতের উপহার। বয়সের সঙ্গে শক্তি আসে, যেমন এসেছিল মূসা (আঃ) ও ইউসুফ (আঃ)-এর জীবনে, মানুষ পরে তা দিয়ে যা-ই করুক। কিন্তু এ আয়াতে বিচারবোধ আর জ্ঞান আসে প্রতিদান হয়ে, আর তার মাপ বোঝাতে সা'দী যে শব্দ ব্যবহার করেন তা হলো বিহাসাব, অর্থাৎ নেক কাজের হিসাব অনুযায়ী। এ পাঠ মানলে, আল্লাহর কাছে বুঝ চাওয়া আর ভালো কাজ করা চলে একসঙ্গে, ইবাদতেও, আশপাশের মানুষের প্রতিও। কাহিনি এরপর এগিয়ে যায় শহরে, মাদইয়ানে, নবুওয়াতের ডাকে। কিন্তু এখানে এক মুহূর্ত থেমে জানিয়ে দেয়, কী দেওয়া হলো আর কেন।"
+          }
+        ]
+      }
+    ]
+  },
   "28:15": {
     "sections": [
       {
