@@ -4115,6 +4115,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "When Talking Gives Way",
+          "bn": "কথার পালা যখন ফুরোল"
+        },
+        "p": [
+          {
+            "en": "The verse turns the passage from argument to resolve. Ibrahim (AS) has asked his father and his people what these statues are (21:52), heard that their fathers worshipped them (21:53), told them that they and their fathers were in manifest error (21:54), and met their taunt with the plain statement that their Lord is the Lord of the heavens and the earth (21:56). Now, in seven Arabic words, he swears: wa-ta-llahi la-akidanna asnamakum ba'da an tuwallu mudbirin, and by Allah, I will surely plan against your idols after you have turned and gone away.",
+            "bn": "এ আয়াতে এসে আলোচনার মোড় ঘোরে, যুক্তিতর্ক থেকে সংকল্পের দিকে। ইবরাহীম (আঃ) তাঁর পিতা ও কওমকে জিজ্ঞেস করেছিলেন, এই মূর্তিগুলো কী (২১:৫২)। জবাব পেয়েছিলেন, বাপদাদাদের এদের পূজা করতে দেখেছি (২১:৫৩)। তিনি বলেছিলেন, তোমরা আর তোমাদের বাপদাদারা স্পষ্ট গোমরাহিতে আছ (২১:৫৪)। ওরা ঠাট্টা করলে তিনি সোজা জানিয়েছিলেন, তোমাদের রব আকাশ ও পৃথিবীর রব (২১:৫৬)। এবার সাতটি আরবি শব্দে তিনি কসম খান: ওয়া তাল্লাহি লা-আকীদান্না আসনামাকুম বা'দা আন তুওয়াল্লূ মুদবিরীন। আল্লাহর কসম, তোমরা পিঠ ফিরিয়ে চলে গেলে আমি তোমাদের মূর্তিগুলোর বিরুদ্ধে অবশ্যই একটা কৌশল খাটাব।"
+          },
+          {
+            "en": "Two commentators read the move the same way from different sides. Al-Qurtubi says the verse tells us that Ibrahim did not stop at arguing with the tongue; he broke their idols, the act of a man who trusts in Allah, having readied himself to endure what is hateful in defending the religion. As-Sa'di ties it to what came before: having made clear that their idols have no share in governing anything, he wanted to show them in deed their helplessness and their inability to defend themselves, through a plan that would bring the people to admit it.",
+            "bn": "দুজন মুফাসসির পদক্ষেপটাকে দেখেন একই চোখে, তবে দুই দিক থেকে। কুরতুবী বলেন, আয়াত জানাচ্ছে ইবরাহীম শুধু মুখের তর্কে থেমে থাকেননি, তিনি তাদের মূর্তি ভেঙেছেন। এ কাজ আল্লাহর উপর ভরসাকারী মানুষের কাজ, যিনি দ্বীনের পক্ষে দাঁড়াতে গিয়ে অপ্রিয় কষ্ট সহ্য করার জন্য মন বেঁধে নিয়েছেন। সা'দী একে আগের কথার সঙ্গে জোড়েন। মূর্তিগুলোর যে কোনো কিছু পরিচালনায় এতটুকু হাত নেই, তা কথায় বুঝিয়ে দেওয়ার পর তিনি চাইলেন কাজে দেখাতে, এরা কতটা অসহায়, নিজেদের রক্ষা করতেও অক্ষম। চাইলেন এমন এক কৌশল, যাতে লোকেরা নিজেরাই তা মেনে নিতে বাধ্য হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Letter Kept for Allah",
+          "bn": "আল্লাহর নামের জন্য রাখা হরফ"
+        },
+        "p": [
+          {
+            "en": "The oath is sworn with ta-llahi. Arabic has three particles for swearing, and al-Qurtubi sets out how they divide the work: the ta' of ta-llahi is used in an oath with the name of Allah alone; the waw goes with any noun stated outright; the ba' goes with both a stated noun and a pronoun. He then quotes a line of Hudhali poetry that opens with the same ta-llahi, to show the form in old Arabic use. The particle Ibrahim (AS) uses here is the one the language reserves for the name of Allah.",
+            "bn": "কসমটি খাওয়া হয়েছে 'তাল্লাহি' দিয়ে। আরবিতে কসমের হরফ তিনটি, আর কুরতুবী দেখিয়ে দেন কোনটার কী কাজ। 'তাল্লাহি'-র তা হরফটি কসমে শুধু আল্লাহর নামের সঙ্গেই বসে। ওয়াও বসে যেকোনো প্রকাশ্য বিশেষ্যের সঙ্গে। আর বা বসে প্রকাশ্য বিশেষ্য ও সর্বনাম দুটোর সঙ্গেই। পুরোনো আরবি ব্যবহারে রূপটি যে চালু ছিল, তা দেখাতে তিনি হুযাইল গোত্রের এক কবির একটি পঙক্তি উদ্ধৃত করেন, যার শুরুও এই 'তাল্লাহি' দিয়ে। অর্থাৎ ইবরাহীম (আঃ) এখানে সেই হরফটিই বেছে নিয়েছেন, যা ভাষা রেখে দিয়েছে কেবল আল্লাহর নামের জন্য।"
+          },
+          {
+            "en": "Ibn 'Abbas, as al-Qurtubi reports, glossed the phrase as wa-hurmati llah: by the sanctity of Allah, I will surely plan against your idols. The verb is built to carry a vow. La-akidanna opens with the lam that answers an oath and ends with the heavy nun of emphasis, so the sentence states something settled rather than a passing wish. Spoken by a young man standing alone against his people's custom, it ties the coming deed to the name of Allah before the deed is done, and before anyone can say whether it will succeed.",
+            "bn": "কুরতুবী জানান, ইবন আব্বাস (রাঃ) কথাটির ব্যাখ্যা করেছেন 'ওয়া হুরমাতিল্লাহ' বলে: আল্লাহর মর্যাদার কসম, আমি অবশ্যই তোমাদের মূর্তিগুলোর বিরুদ্ধে কৌশল খাটাব। ক্রিয়াপদটির গড়নেই শপথের ভার। 'লা-আকীদান্না'-র শুরুতে আছে কসমের জবাবের লাম, আর শেষে জোর দেওয়ার ভারী নূন। ফলে বাক্যটা কোনো ক্ষণিকের ইচ্ছা নয়, পাকা সিদ্ধান্তের ঘোষণা। কথাটা বলছেন এক তরুণ, যিনি গোটা কওমের রীতির বিরুদ্ধে একা দাঁড়িয়ে। কাজ ঘটার আগেই, সফল হবে কি না কেউ বলার আগেই, তিনি সে কাজকে আল্লাহর নামের সঙ্গে বেঁধে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kayd, a Move Thought Through",
+          "bn": "কায়দ মানে ভেবেচিন্তে চাল"
+        },
+        "p": [
+          {
+            "en": "What does la-akidanna promise? Al-Qurtubi answers with the dictionary: al-kayd is al-makr, a scheme laid against something. Kada-hu, yakidu-hu, kaydan and makidatan are its forms, and mukayada is the same. War, he adds, is sometimes called kayd, so that the Arabs say of a man who went raiding and met no fighting that he found no kayd. And anything you work at and handle, you are doing kayd to it. Right after Ibn 'Abbas's gloss, al-Qurtubi's text puts the verb as la-amkuranna biha, I will surely scheme against them.",
+            "bn": "'লা-আকীদান্না' কথাটা কিসের অঙ্গীকার? কুরতুবী অভিধান খুলে জবাব দেন: কায়দ মানে মাকর, কোনো কিছুর বিরুদ্ধে ফাঁদা গোপন পরিকল্পনা। কাদাহু, ইয়াকীদুহু, কায়দান, মাকীদাতান, এগুলো এর বিভিন্ন রূপ, মুকায়াদাও একই অর্থে। তিনি যোগ করেন, যুদ্ধকেও কখনো কায়দ বলা হয়। কেউ অভিযানে বেরিয়ে কোনো লড়াইয়ের মুখে না পড়লে আরবরা বলে, সে কোনো কায়দ পায়নি। আর যে জিনিস নিয়ে আপনি খাটছেন, নাড়াচাড়া করছেন, তার সঙ্গেও আপনি কায়দ করছেন। ইবন আব্বাস (রাঃ)-এর ব্যাখ্যার ঠিক পরেই কুরতুবীর লেখায় ক্রিয়াটির অর্থ দাঁড়ায় 'লা-আমকুরান্না বিহা', অর্থাৎ আমি অবশ্যই ওগুলোর বিরুদ্ধে কৌশল আঁটব।"
+          },
+          {
+            "en": "The other commentators agree on the sense and differ only in how much they say. Al-Baghawi glosses it with the same la-amkuranna biha. The Muyassar spells out the scheme and its end in one line: I will surely plot against your idols and break them after you turn away from them and go. As-Sa'di says: I will break them by way of a stratagem. Ibn Kathir reads the oath as a promise of effort: he would set himself eagerly to harming them and breaking them. In every gloss the object stays the same: the idols, never the people.",
+            "bn": "বাকি মুফাসসিররাও অর্থে একমত, পার্থক্য শুধু কে কতটা খুলে বলেন। বাগাভী একই কথা লেখেন: 'লা-আমকুরান্না বিহা'। মুয়াসসার এক লাইনেই কৌশল আর তার পরিণতি দুটো বলে দেয়: তোমরা ওগুলো ছেড়ে চলে গেলে আমি অবশ্যই তোমাদের মূর্তিগুলোর বিরুদ্ধে কৌশল আঁটব আর ওগুলো ভেঙে ফেলব। সা'দী বলেন, আমি কৌশলের পথে ওগুলো ভাঙব। ইবন কাসীর কসমটিকে পড়েন চেষ্টার অঙ্গীকার হিসেবে: ওগুলোর ক্ষতি করা আর ভেঙে ফেলার পেছনে তিনি মন-প্রাণ দিয়ে লাগবেন। প্রতিটি ব্যাখ্যায় লক্ষ্য একই থাকে: মূর্তি, মানুষ কখনো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Backs Turned Toward the Feast",
+          "bn": "উৎসবের পথে ফেরানো পিঠ"
+        },
+        "p": [
+          {
+            "en": "The time of the plan is fixed by the second half: ba'da an tuwallu mudbirin, after you turn away, showing your backs. Al-Qurtubi glosses it as setting off and going. Where they were going, every commentary read here agrees: to their festival. Al-Baghawi has after you turn your backs, setting off to your festival; Ibn Kathir says they had a festival they would go out to; al-Qurtubi says they had a festival every year at which they gathered; as-Sa'di says to one of their festivals.",
+            "bn": "কৌশলের সময়টা ঠিক হয়ে যায় আয়াতের দ্বিতীয় অংশে: বা'দা আন তুওয়াল্লূ মুদবিরীন, তোমরা মুখ ঘুরিয়ে পিঠ দেখিয়ে চলে যাওয়ার পর। কুরতুবী এর মানে করেন, রওনা দিয়ে চলে যাওয়া। কোথায় যাচ্ছিল, সে প্রশ্নে এখানে পড়া সব তাফসীর একমত: তাদের উৎসবে। বাগাভী লেখেন, তোমরা পিঠ ফিরিয়ে তোমাদের উৎসবের দিকে রওনা দেওয়ার পর। ইবন কাসীর বলেন, তাদের একটা উৎসব ছিল, যাতে তারা বেরিয়ে পড়ত। কুরতুবী বলেন, প্রতি বছর তাদের এক উৎসব হতো, সেখানে সবাই জড়ো হতো। সা'দী বলেন, তাদের কোনো এক উৎসবের দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi adds the invitation that came first: the people said to Ibrahim, if you came out with us to our festival, our religion would please you. He relays this from Ibn Mas'ud and says he will explain it under Surat as-Saffat. Ibn Kathir and al-Baghawi, citing as-Suddi, put the same words in the mouth of Ibrahim's father. Ibrahim (AS) stayed behind, and the word he gave when asked to come is recorded in 37:89; the commentators discuss it with 21:63, and this series takes it up there.",
+            "bn": "কুরতুবী তার আগের দাওয়াতের কথাও জুড়ে দেন। লোকেরা ইবরাহীমকে বলেছিল, তুমি আমাদের সঙ্গে আমাদের উৎসবে গেলে আমাদের ধর্ম তোমার ভালো লাগবে। এ বর্ণনা তিনি এনেছেন ইবন মাসঊদ (রাঃ) থেকে, আর বলেছেন সূরা আস-সাফফাতে এর বিস্তারিত আসবে। ইবন কাসীর ও বাগাভী সুদ্দীর বরাতে একই কথা তুলে দেন ইবরাহীমের পিতার মুখে। ইবরাহীম (আঃ) পেছনে থেকে গেলেন। যেতে বলা হলে তিনি যা বলেছিলেন, তা আছে ৩৭:৮৯ আয়াতে। মুফাসসিররা সে কথার আলোচনা করেন ২১:৬৩ আয়াতের সঙ্গে, আর এই সিরিজও সেটা সেখানেই তুলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sworn in Secret, Heard Once",
+          "bn": "গোপনে কসম, শুনল একজন"
+        },
+        "p": [
+          {
+            "en": "Who heard the oath? The verse does not say, and the commentators give three accounts. At-Tabari leads with the first: it is reported that Ibrahim swore this oath in secret from his people, and that none heard it except the man who later gave him away, when they said, we heard a young man mention them, called Ibrahim (21:60). He then cites Mujahid by two chains: these were his words when his people asked him to follow them to a festival and he refused, and a man of them who had lagged behind heard his threat.",
+            "bn": "কসমটা কে শুনেছিল? আয়াত তা বলে না, আর মুফাসসিররা এ নিয়ে তিনটি বর্ণনা দেন। তাবারী শুরু করেন প্রথমটি দিয়ে। বর্ণিত আছে, ইবরাহীম এই কসম খেয়েছিলেন কওমের কাছ থেকে গোপনে। পরে যে লোক তাঁর কথা ফাঁস করে দেয়, সে ছাড়া আর কেউ তা শোনেনি। সেই লোকই বলেছিল, এক যুবককে এদের কথা বলতে শুনেছি, তাকে ইবরাহীম বলা হয় (২১:৬০)। এরপর তাবারী দুটি সূত্রে মুজাহিদের কথা আনেন। কওম যখন তাঁকে নিজেদের এক উৎসবে নিয়ে যেতে চাইল আর তিনি রাজি হলেন না, তখনই তিনি এ কথা বলেন। তাদের একজন পিছিয়ে পড়েছিল, তাঁর হুমকি সে শুনে ফেলে।"
+          },
+          {
+            "en": "Qatada, also in at-Tabari, says: we think he said it where they could not hear him, after they had turned away. Al-Baghawi and al-Qurtubi both report from Mujahid and Qatada that he said it in secret and only one man heard it, who disclosed it; al-Qurtubi places the words fi nafsihi, within himself. He then meets the obvious objection, since 21:60 says they said, we heard. A single speaker, he explains, may be reported in the plural when what he says is something others approve of, and he cites 63:8, they say, if we return to Madina, as the same usage.",
+            "bn": "তাবারীতেই কাতাদা বলেন: আমাদের ধারণা, তিনি কথাটা বলেছিলেন এমন জায়গায়, যেখানে তারা শুনতে পায়নি, তারা চলে যাওয়ার পর। বাগাভী ও কুরতুবী দুজনেই মুজাহিদ ও কাতাদা থেকে বর্ণনা করেন যে তিনি কথাটা গোপনে বলেছিলেন, শুনেছিল মাত্র একজন, আর সে-ই তা ফাঁস করে দেয়। কুরতুবীর বর্ণনায় কথাটা ছিল 'ফী নাফসিহী', মনে মনে। তারপর তিনি স্বাভাবিক আপত্তিটার জবাব দেন, কারণ ২১:৬০ বলে, তারা বলল, আমরা শুনেছি। তাঁর ব্যাখ্যা: একজনের বলা কথা বহুবচনে জানানো যায়, যখন সে কথায় অন্যরাও সায় দেয়। একই ব্যবহারের নজির হিসেবে তিনি ৬৩:৮ আয়াত আনেন: তারা বলে, আমরা মদীনায় ফিরলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Out to the Stragglers",
+          "bn": "পিছিয়ে পড়াদের শুনিয়ে বলা"
+        },
+        "p": [
+          {
+            "en": "The second account comes from as-Suddi, whom both Ibn Kathir and al-Baghawi cite. When the festival drew near, his father urged him to come; Ibrahim set out with them, and partway along the road he lay down on the ground. The people kept passing him as he lay there. Once most of them had gone by and only the weak among them were left, he said: ta-llahi la-akidanna asnamakum, and those who remained heard it. Al-Baghawi has him call it out among the last of them. Al-Qurtubi gives the same picture without a name, introduced with qila, it is said.",
+            "bn": "দ্বিতীয় বর্ণনাটি সুদ্দীর, ইবন কাসীর ও বাগাভী দুজনেই যা উদ্ধৃত করেন। উৎসবের সময় ঘনিয়ে এলে পিতা তাঁকে সঙ্গে যেতে পীড়াপীড়ি করেন। ইবরাহীম তাদের সঙ্গে বের হলেন, কিন্তু পথের মাঝামাঝি গিয়ে মাটিতে শুয়ে পড়লেন। লোকজন তাঁকে পাশ কাটিয়ে যেতে থাকল। বেশির ভাগ চলে যাওয়ার পর যখন শুধু দুর্বলরা বাকি, তখন তিনি বললেন: তাল্লাহি লা-আকীদান্না আসনামাকুম। যারা রয়ে গিয়েছিল, তারা শুনল। বাগাভীর ভাষায়, তিনি কথাটা ডেকে বলেছিলেন দলের শেষ মাথার লোকদের উদ্দেশে। কুরতুবী একই ছবি দেন কারও নাম ছাড়া, 'কীলা', অর্থাৎ 'বলা হয়' কথাটি দিয়ে।"
+          },
+          {
+            "en": "The third account is Ibn Kathir's own lead. He opens by saying that al-Khalil swore an oath which he let some of his people hear, and then cites Abu Ishaq from Abu l-Ahwas from 'Abdullah ibn Mas'ud: when Ibrahim's people went out to their festival they passed by him and asked whether he would come with them. The day before, Ibn Mas'ud says, he had already said, ta-llahi la-akidanna asnamakum ba'da an tuwallu mudbirin, and some of them had heard him.",
+            "bn": "তৃতীয় বর্ণনাটিকে ইবন কাসীর নিজেই সামনে রাখেন। শুরুতেই তিনি বলেন, খলীল এমন এক কসম খেয়েছিলেন, যা তিনি নিজের কওমের কিছু লোককে শুনিয়েছিলেন। এরপর আবু ইসহাক, আবুল আহওয়াস হয়ে আবদুল্লাহ ইবন মাসঊদ (রাঃ)-এর বর্ণনা আনেন: ইবরাহীমের কওম উৎসবে যাওয়ার সময় তাঁর পাশ দিয়ে যাচ্ছিল, আর জিজ্ঞেস করল তিনি সঙ্গে যাবেন কি না। ইবন মাসঊদ (রাঃ) বলেন, আগের দিনই তিনি বলে রেখেছিলেন: তাল্লাহি লা-আকীদান্না আসনামাকুম বা'দা আন তুওয়াল্লূ মুদবিরীন, আর তাদের কিছু লোক তা শুনেছিল।"
+          },
+          {
+            "en": "So the sources give three timings: in secret, with a single hearer; aloud to the stragglers on the festival day; and the day before, in the hearing of some. They are reports from Companions and early commentators, not words of the Prophet ﷺ, and the commentaries read here set them side by side without settling between them. Al-Baghawi lets as-Suddi's account run on past the oath into the house of the gods. That belongs to the breaking in 21:58 and is left there.",
+            "bn": "তাহলে সূত্রগুলো তিনটি সময়ের কথা বলে। গোপনে, শুনেছিল একজন। উৎসবের দিন পিছিয়ে পড়াদের শুনিয়ে জোরে। আর আগের দিন, কয়েকজনের কানে। এগুলো সাহাবি ও প্রথম যুগের মুফাসসিরদের বর্ণনা, নবী ﷺ-এর বাণী নয়। এখানে পড়া তাফসীরগুলো এগুলো পাশাপাশি রাখে, কোনোটির পক্ষে রায় দেয় না। বাগাভী সুদ্দীর বর্ণনা কসম পেরিয়ে আরও টেনে নিয়ে যান দেবালয়ের ভেতর পর্যন্ত। সে অংশ ভাঙার ঘটনার, যা আছে ২১:৫৮ আয়াতে। তাই তা সেখানেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Heard, Why Search?",
+          "bn": "শুনেই থাকলে খোঁজ কেন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an raises the puzzle these accounts leave. The wording of the verse, it says, suggests that Ibrahim (AS) spoke before his community. Yet when they found their idols broken they went looking for the culprit (21:59). If they knew what he had said, and knew he had stayed behind alone, the answer was obvious, so why search? It offers more than one explanation. The first it takes from Bayan ul-Qur'an: since he alone held these views and had no standing among them, people may have ignored his words, or even forgotten them, as of no consequence.",
+            "bn": "এই বর্ণনাগুলো যে ধাঁধা রেখে যায়, মাআরিফুল কুরআন তা তোলে। তার মতে আয়াতের ভাষা ইঙ্গিত দেয়, ইবরাহীম (আঃ) কথাটা কওমের সামনেই বলেছিলেন। অথচ মূর্তি ভাঙা দেখে তারা অপরাধী খুঁজতে নামল (২১:৫৯)। তিনি কী বলেছিলেন তা যদি জানাই থাকে, আর জানা থাকে যে তিনি একাই পেছনে থেকে গিয়েছিলেন, তবে উত্তর তো চোখের সামনে। খোঁজার দরকার কী? মাআরিফুল কুরআন একাধিক ব্যাখ্যা দেয়। প্রথমটি বায়ানুল কুরআন থেকে নেওয়া: এ মতের একমাত্র ধারক ছিলেন তিনি, কওমে তাঁর কোনো প্রভাব-প্রতিপত্তি ছিল না। তাই লোকে তাঁর কথাকে গুরুত্বহীন ভেবে এড়িয়ে গিয়ে থাকতে পারে, এমনকি ভুলেও যেতে পারে।"
+          },
+          {
+            "en": "The second explanation is that those hunting for the culprit were a different group, who had not heard what he said. The third, which Ma'arif takes from al-Qurtubi for Mujahid and Qatada, is that he never spoke the words before the people at all, but only within himself, or before one or two old men after the rest had left, who later revealed it. Each answer fits one of the accounts. The Qur'an itself records the oath here and, three verses on, that someone had heard of him, and it leaves that someone unnamed.",
+            "bn": "দ্বিতীয় ব্যাখ্যা: যারা অপরাধী খুঁজছিল, তারা ছিল অন্য একদল লোক, তাঁর কথা যাদের কানে যায়নি। তৃতীয়টি মাআরিফুল কুরআন নিয়েছে কুরতুবী থেকে, মুজাহিদ ও কাতাদার মত হিসেবে। তিনি কথাটা লোকজনের সামনে আদৌ বলেননি। বলেছিলেন মনে মনে, অথবা সবাই চলে যাওয়ার পর দুজন বা একজন বুড়ো মানুষের সামনে, যারা পরে গোপন কথাটা ফাঁস করে দেয়। প্রতিটি ব্যাখ্যা কোনো না কোনো বর্ণনার সঙ্গে মেলে। কুরআন নিজে এখানে কসমটা জানায়, আর তিনটি আয়াত পরে জানায় যে কেউ একজন তাঁর কথা শুনেছিল। সেই কেউটির নাম কুরআন বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Statues, Never Neighbours",
+          "bn": "নিশানা মূর্তি, প্রতিবেশী নয়"
+        },
+        "p": [
+          {
+            "en": "None of the eight commentaries read for this verse attaches a hadith of the Prophet ﷺ to it, and none gives an occasion of revelation. The well-known narration from Abu Hurayra about Ibrahim's three statements, which Ibn Kathir cites from the two Sahihs, comes in his commentary on 21:63 and belongs to that verse. What stands under 21:57 is the commentators' own explanation and the reports of the early generations: Ibn 'Abbas, Ibn Mas'ud, Mujahid, Qatada and as-Suddi. That record is valuable, but it is commentary, not hadith.",
+            "bn": "এ আয়াতের জন্য পড়া আটটি তাফসীরের কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়ে না, শানে নুযূলও দেয় না। ইবরাহীমের তিনটি কথা নিয়ে আবু হুরায়রা (রাঃ)-এর যে পরিচিত বর্ণনা ইবন কাসীর দুই সহীহ গ্রন্থ থেকে আনেন, তা আসে ২১:৬৩ আয়াতের আলোচনায়, আর সেটা সেই আয়াতেরই প্রাপ্য। ২১:৫৭ আয়াতের নিচে যা আছে, তা মুফাসসিরদের নিজস্ব ব্যাখ্যা আর প্রথম যুগের মানুষদের বর্ণনা: ইবন আব্বাস (রাঃ), ইবন মাসঊদ (রাঃ), মুজাহিদ, কাতাদা ও সুদ্দী। এ ভাণ্ডার মূল্যবান, তবে তা তাফসীর, হাদীস নয়।"
+          },
+          {
+            "en": "This also needs saying plainly. The verse describes what a prophet swore among his own people, against the idols they worshipped, in a story the Qur'an tells about the past. It licenses nothing against any living person or community, and it gives no one today permission to damage other people's places of worship or the things they hold sacred. Al-Qurtubi frames the deed as trust in Allah and a readiness to bear what is hard, and as-Sa'di as a proof aimed at an admission. Both describe a prophet's station, which belongs to no reader of the story.",
+            "bn": "আরেকটা কথাও সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে, একজন নবী নিজের কওমের মাঝে, তাদের পূজার মূর্তিগুলোর বিরুদ্ধে কী কসম খেয়েছিলেন। এটা অতীতের এক কাহিনি, যা কুরআন শোনায়। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। অন্যের উপাসনালয় বা তাদের পবিত্র জিনিসের ক্ষতি করার ছাড়পত্রও কাউকে দেয় না। কুরতুবী কাজটিকে দেখেন আল্লাহর উপর ভরসা আর কষ্ট সইবার প্রস্তুতি হিসেবে, সা'দী দেখেন স্বীকারোক্তি আদায়ের প্রমাণ হিসেবে। দুটিই একজন নবীর মর্যাদার বর্ণনা, যে মর্যাদা কাহিনির কোনো পাঠকের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Conviction Bound to an Oath",
+          "bn": "বিশ্বাস যখন শপথে বাঁধা"
+        },
+        "p": [
+          {
+            "en": "Read with its neighbours, the verse is a hinge. Before it, Ibrahim (AS) argues; after it, something happens that the people must explain to themselves. As-Sa'di's line names the hinge: what he had shown in word, he now meant to show in deed. Al-Qurtubi adds the inner side, that he acted as a man trusting in Allah and ready to endure what he disliked. The oath stands between the two, and it binds the deed to the name of Allah before anyone could see whether it would work.",
+            "bn": "পাশের আয়াতগুলোর সঙ্গে মিলিয়ে পড়লে এ আয়াত যেন দরজার কব্জা। এর আগে ইবরাহীম (আঃ) যুক্তি দেন। এর পরে এমন কিছু ঘটে, যার ব্যাখ্যা কওমকে নিজেদের কাছেই খুঁজতে হয়। সা'দীর কথায় কব্জাটার নাম পাওয়া যায়: যা তিনি কথায় দেখিয়েছিলেন, এবার তা কাজে দেখাতে চাইলেন। কুরতুবী যোগ করেন ভেতরের দিকটা: তিনি কাজ করেছিলেন আল্লাহর উপর ভরসা রেখে, অপছন্দের কষ্ট সইতে প্রস্তুত হয়ে। কসমটা দাঁড়িয়ে আছে এ দুইয়ের মাঝখানে। কাজটা সফল হবে কি না, কেউ দেখার আগেই তা আল্লাহর নামে বাঁধা পড়ে গেল।"
+          },
+          {
+            "en": "For a reader the lesson is not to copy the act, which was a prophet's, but to ask about the resolve behind it. Many of us can state the truth well and leave it there. This verse shows a man who, having said it, bound himself by Allah's name to follow through, whether or not anyone heard him, and who accepted the cost. The question it leaves is whether our own convictions ever pass from the tongue into a settled resolve, aimed at the falsehood and never at the people caught in it.",
+            "bn": "পাঠকের শিক্ষা তাই কাজটার নকল করা নয়, কারণ সেটা ছিল নবীর কাজ। শিক্ষা হলো তার পেছনের সংকল্পটাকে নিয়ে নিজেকে প্রশ্ন করা। আমাদের অনেকেই সত্যটা সুন্দর করে বলতে পারি, তারপর সেখানেই থেমে যাই। এ আয়াত দেখায় এমন এক মানুষকে, যিনি সত্য বলার পর আল্লাহর নামে নিজেকে বেঁধে নিলেন কাজটা শেষ করার জন্য। কেউ শুনুক বা না শুনুক, আর দাম যা-ই হোক। প্রশ্নটা থেকে যায়: আমাদের বিশ্বাস কি কখনো জিভ পেরিয়ে পাকা সংকল্পে পৌঁছায়? আর পৌঁছালে, তার নিশানা কি মিথ্যাটা, মিথ্যায় আটকে পড়া মানুষগুলো নয়?"
+          }
+        ]
+      }
+    ]
+  },
   "21:59": {
     "sections": [
       {

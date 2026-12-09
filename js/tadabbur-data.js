@@ -48633,6 +48633,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guidance comes before the stand. Value the sound judgement Allah has already given you, act on it, and strive to be worthy of it.",
     "lessonBn": "রুখে দাঁড়ানোর আগে আসে হেদায়াত। আল্লাহ আপনাকে যে সঠিক বোধ আগেই দিয়েছেন, তার কদর করুন, সে অনুযায়ী চলুন, আর তার যোগ্য হওয়ার চেষ্টা করুন।"
+  },
+  "21:57": {
+    "reflectionEn": "The argument is over. Ibrahim has told his people plainly that their Lord is the Lord of the heavens and the earth, and they have not moved. So he swears by Allah that once they have turned their backs and gone, he will set a plan against their idols. The plan is aimed at stone, not at people, and its purpose is to let them see with their own eyes what words had not shown them. It is a prophet's act, done at his own risk, and it hands no one a licence today. What it leaves me is a question about resolve. When I know something is true, do I only say it, or do I commit to acting on it and trust Allah with what follows?",
+    "reflectionBn": "তর্ক শেষ। ইবরাহীম (আঃ) পরিষ্কার বলে দিয়েছেন, তোমাদের রব তো আকাশ ও পৃথিবীর রব। তবু তাঁর কওম একচুলও নড়েনি। এবার তিনি আল্লাহর কসম খেলেন: তোমরা পিঠ ফিরিয়ে চলে গেলেই তোমাদের মূর্তিগুলোর বিরুদ্ধে আমি একটা কৌশল খাটাব। কৌশলের নিশানা পাথর, মানুষ নয়। উদ্দেশ্য একটাই, কথায় যা তারা দেখেনি, তা যেন নিজের চোখে দেখে। এটা একজন নবীর কাজ। ঝুঁকিটা তিনি নিজের ঘাড়েই নিয়েছেন। আজকের কারও হাতে এ কাজ কোনো ছাড়পত্র তুলে দেয় না। আমার জন্য যা থেকে যায়, তা সংকল্পের প্রশ্ন। কোনো কিছু সত্য বলে জানলে আমি কি শুধু মুখেই বলি? নাকি সে অনুযায়ী কাজ করার পাকা নিয়ত করি, আর পরিণামের ভার আল্লাহর উপর ছেড়ে দিই?",
+    "pointsEn": [
+      "Is there something I have defended in words for years but never resolved to act on?",
+      "When I make a firm intention for Allah's sake, do I carry it through once the crowd has gone and no one is watching?",
+      "Is my effort aimed at the falsehood itself, or does my zeal spill over onto the people who hold it?",
+      "What cost am I actually willing to bear for a truth I say I believe?",
+      "How careful am I with an oath by Allah's name: do I swear lightly, or only for what I fully mean to do?"
+    ],
+    "pointsBn": [
+      "এমন কিছু কি আছে, যার পক্ষে বছরের পর বছর মুখে কথা বলেছি, অথচ কাজে নামার সংকল্প কখনো করিনি?",
+      "আল্লাহর জন্য পাকা নিয়ত করার পর লোকজন চলে গেলে, কেউ যখন দেখছে না, তখনো কি আমি তা শেষ পর্যন্ত টেনে নিই?",
+      "আমার চেষ্টার নিশানা কি মিথ্যাটা নিজেই, নাকি আমার উৎসাহ উপচে গিয়ে সেই মিথ্যা মানা মানুষগুলোর উপর গিয়ে পড়ে?",
+      "যে সত্যে বিশ্বাস করি বলে দাবি করি, তার জন্য সত্যিই কতটা দাম দিতে আমি রাজি?",
+      "আল্লাহর নামে কসম খাওয়ার বেলায় আমি কতটা সাবধান? হালকাভাবে কসম খাই, নাকি শুধু সেই কাজেই, যা পুরোপুরি করার ইচ্ছা রাখি?"
+    ],
+    "lessonEn": "Let what you say about the truth become a firm resolve, made for Allah and aimed at falsehood, never at people, and be ready to bear its cost.",
+    "lessonBn": "সত্য নিয়ে মুখের কথাকে পাকা সংকল্পে বদলে নিন। সে সংকল্প হোক আল্লাহর জন্য, নিশানা হোক মিথ্যা, কখনো মানুষ নয়। আর তার দাম দিতে প্রস্তুত থাকুন।"
   }
 };
 
