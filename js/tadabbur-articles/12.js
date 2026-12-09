@@ -4999,6 +4999,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "Entering as Their Father Said",
+          "bn": "বাবার কথামতো শহরে প্রবেশ"
+        },
+        "p": [
+          {
+            "en": "Wa-lamma dakhalu min haythu amarahum abuhum: and when they entered from where their father had ordered them. The verse opens with the brothers already inside the city, the pledge of 12:66 and the counsel of 12:67 behind them. At-Tabari names the place and the manner: their entering Egypt by separate gates. Al-Qurtubi glosses the phrase as from various gates, and al-Baghawi as from the separate gates. The Muyassar folds it into a single clause: when they entered from separate gates as their father had ordered them.",
+            "bn": "ওয়া লাম্মা দাখালূ মিন হাইসু আমারাহুম আবূহুম: আর যখন তারা প্রবেশ করল সেখান দিয়ে, যেখান দিয়ে তাদের পিতা তাদের আদেশ করেছিলেন। আয়াত শুরু হয় এমন জায়গা থেকে, যখন ভাইয়েরা শহরে ঢুকে পড়েছে। ১২:৬৬ আয়াতের অঙ্গীকার আর ১২:৬৭ আয়াতের উপদেশ তখন পেছনে। তাবারী জায়গা আর ধরন দুটোই বলে দেন: মিসরে তাদের প্রবেশ, ভিন্ন ভিন্ন দরজা দিয়ে। কুরতুবীর ব্যাখ্যায় কথাটির মানে নানা দরজা দিয়ে, বাগাভীর ব্যাখ্যায় সেই আলাদা আলাদা দরজা দিয়ে। মুয়াসসার পুরোটা এক বাক্যে বলে: পিতার আদেশমতো তারা যখন ভিন্ন ভিন্ন দরজা দিয়ে ঢুকল।"
+          },
+          {
+            "en": "Al-Baghawi then adds a report he introduces only with qila, it is said: that the city was al-Farama', that it had four gates, and that they entered by its gates. He gives it no chain and no name, and it is best left as he left it, a passing remark. What the verse itself puts first is obedience. The sons who had once taken Yusuf (AS) out of their father's sight now follow his instruction to the letter, down to the choice of gate, and the sentence puts this compliance before anything else.",
+            "bn": "এরপর বাগাভী একটি বর্ণনা আনেন, শুধু 'কীলা', অর্থাৎ 'বলা হয়' বলে: শহরটি ছিল ফারামা, তার চারটি দরজা ছিল, আর তারা সেসব দরজা দিয়েই ঢুকেছিল। এর কোনো সনদ বা বক্তার নাম তিনি দেন না। তাই কথাটি যেমন তিনি রেখেছেন, তেমনই থাকুক, চলতি এক মন্তব্য হিসেবে। আয়াত নিজে যা সবার আগে রাখে, তা হলো আনুগত্য। যে ছেলেরা একদিন ইউসুফ (আঃ)-কে বাবার চোখের আড়ালে নিয়ে গিয়েছিল, তারাই এখন তাঁর নির্দেশ হুবহু মানছে, কোন দরজা দিয়ে ঢুকবে সেটা পর্যন্ত। বাক্যের গঠনও এমন যে, অন্য কিছু বলার আগে এই মেনে চলার কথাটাই আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Father's Phrase, Echoed",
+          "bn": "পিতার কথাই ফিরে এল"
+        },
+        "p": [
+          {
+            "en": "Ma kana yughni 'anhum mina-llahi min shay': it did not avail them against Allah in anything. A reader coming from 12:67 hears the father's own words returned. He had said wa ma ughni 'ankum mina-llahi min shay', I cannot avail you against Allah in anything; now the narration says the same of the entry itself, in nearly the same Arabic. Al-Baghawi draws the conclusion directly: Allah confirmed Ya'qub in what he had said. The father's caveat becomes the Qur'an's verdict.",
+            "bn": "মা কানা ইউগনী আনহুম মিনাল্লাহি মিন শাই: আল্লাহর বিপরীতে তা তাদের কোনো কাজে আসেনি। ১২:৬৭ আয়াত পড়ে যিনি এখানে আসেন, তিনি যেন পিতার কথাই আবার শুনতে পান। তিনি বলেছিলেন, ওয়া মা উগনী আনকুম মিনাল্লাহি মিন শাই, আল্লাহর বিপরীতে আমি তোমাদের কোনো কাজে আসতে পারব না। এখন বর্ণনাও প্রায় একই আরবিতে প্রবেশ সম্পর্কে সেই কথাই বলছে। বাগাভী সরাসরি সিদ্ধান্ত টানেন: ইয়াকুব (আঃ) যা বলেছিলেন, আল্লাহ তা সত্য বলে নিশ্চিত করলেন। নিজের উপদেশের উপর পিতা যে শর্ত জুড়ে দিয়েছিলেন, সেটাই হয়ে গেল কুরআনের রায়।"
+          },
+          {
+            "en": "The commentators fill in what against Allah means. At-Tabari: their entering in that way did not avail them against the decree Allah had decreed for them and made binding. Al-Qurtubi adds a condition: it would not avail them in anything if He willed to bring something hateful upon them. The Muyassar says the entry could not repel Allah's decree from them. None of them reads this as a fault in the advice. The previous verse had already stated its limit; this verse records that the limit held.",
+            "bn": "আল্লাহর বিপরীতে কথাটির মানে কী, মুফাসসিররা তা খুলে বলেন। তাবারী বলেন, ওইভাবে প্রবেশ করা তাদের জন্য আল্লাহর সেই ফয়সালার বিপরীতে কোনো কাজে আসেনি, যা তিনি তাদের ব্যাপারে নির্ধারণ করে অবধারিত করে রেখেছিলেন। কুরতুবী একটি শর্ত যোগ করেন: আল্লাহ যদি তাদের উপর অপ্রিয় কিছু ঘটাতে চাইতেন, তবে এতে তাদের কোনো লাভ হতো না। মুয়াসসার বলে, এভাবে ঢোকা তাদের থেকে আল্লাহর ফয়সালা ঠেকাতে পারত না। তাঁদের কেউই একে উপদেশের ত্রুটি হিসেবে পড়েন না। আগের আয়াত উপদেশের সীমা বলে দিয়েছিল। এ আয়াত জানায়, সেই সীমাই বহাল থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Illa Hajatan: Only a Need",
+          "bn": "ইল্লা হাজাতান: শুধু এক চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Then comes the turn: illa hajatan fi nafsi Ya'quba qadaha, except a need in Ya'qub's soul which he fulfilled. Al-Qurtubi classes this illa as an exception not of the same kind as what precedes it, so it works like but: the entry availed nothing, but there was a need he satisfied. Al-Baghawi glosses hajah with muradan, something wished for. At-Tabari uses watar, a need or purpose, and his paraphrase makes the sons the ones who met it: they fulfilled a wish for Ya'qub by not entering along a single road.",
+            "bn": "এরপর বাঁক: ইল্লা হাজাতান ফী নাফসি ইয়াকূবা কাদাহা, তবে ইয়াকুবের মনের একটা চাওয়া, যা তিনি পূরণ করলেন। কুরতুবী এই ইল্লাকে এমন ব্যতিক্রম বলে গণ্য করেন, যা আগের অংশের জাতের নয়। ফলে এর অর্থ দাঁড়ায় 'তবে': প্রবেশ কোনো কাজে আসেনি, তবে একটা চাওয়া ছিল যা তিনি মিটিয়েছেন। বাগাভী হাজাহ শব্দের অর্থ দেন 'মুরাদ', অর্থাৎ কাঙ্ক্ষিত কিছু। তাবারী ব্যবহার করেন 'ওয়াতার', প্রয়োজন বা উদ্দেশ্য। তাঁর ব্যাখ্যায় পূরণ করেছিল ছেলেরাই: এক পথে না ঢুকে তারা ইয়াকুব (আঃ)-এর একটা চাওয়া মিটিয়ে দিল।"
+          },
+          {
+            "en": "That small point of grammar carries a human weight. The verb qadaha, he fulfilled it, has Ya'qub (AS) as its subject, and the need was his, yet it was met through his sons' obedience at the gates. As-Sa'di calls the result qada'un lima fi khatirihi, a fulfilment of what was in his mind. Al-Baghawi closes the phrase with wa jara al-amru 'alayh, and the matter ran accordingly. Ma'arif al-Qur'an says the father's desire stood fulfilled, though his measure could not avert anything already destined by Allah.",
+            "bn": "ব্যাকরণের এই ছোট্ট কথাটির পেছনে আছে মানুষের মনের ভার। কাদাহা, তিনি তা পূরণ করলেন, এই ক্রিয়ার কর্তা ইয়াকুব (আঃ), চাওয়াটাও ছিল তাঁরই। অথচ তা পূরণ হলো দরজায় দরজায় ছেলেদের আনুগত্যের মধ্য দিয়ে। সা'দী এর ফলকে বলেন 'কাদাউন লিমা ফী খাতিরিহি', তাঁর মনে যা ছিল তার পূরণ। বাগাভী কথাটি শেষ করেন 'ওয়া জারাল আমরু আলাইহি' বলে, অর্থাৎ বিষয়টি সেভাবেই চলল। মাআরিফুল কুরআন বলে, পিতার ইচ্ছা পূরণ হলো, যদিও আল্লাহ আগেই যা নির্ধারণ করে রেখেছেন, তাঁর এই ব্যবস্থা তার কিছুই ঠেকাতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Eye, or the King?",
+          "bn": "বদনজর, নাকি রাজা?"
+        },
+        "p": [
+          {
+            "en": "What was the need? Most of the sources fetched give the same answer. At-Tabari carries Mujahid through four chains: khifat al-'ayn 'ala banihi, fear of the eye for his sons, and in another wording khashyat al-'ayn 'alayhim. He adds Ibn Ishaq: what he feared for his sons from people's eyes, because of their appearance and their number. Ibn Kathir's Arabic says only that they said it was warding off the eye from striking them. His abridged English, taking 12:67 and 12:68 together, names Ibn 'Abbas, Muhammad ibn Ka'b, Mujahid, ad-Dahhak, Qatada and as-Suddi.",
+            "bn": "চাওয়াটা কী ছিল? যেসব উৎস দেখা হয়েছে, তার বেশির ভাগ একই উত্তর দেয়। তাবারী মুজাহিদের কথা আনেন চারটি সনদে: 'খীফাতাল আইন আলা বানীহি', ছেলেদের উপর বদনজরের ভয়। আরেক বর্ণনায় শব্দটা 'খাশইয়াতাল আইন আলাইহিম'। সঙ্গে আনেন ইবন ইসহাকের কথা: ছেলেদের চেহারা আর সংখ্যার কারণে মানুষের চোখ নিয়ে তিনি যে ভয় পাচ্ছিলেন। ইবন কাসীরের আরবি তাফসীর শুধু এটুকু বলে: তাঁরা বলেছেন, এটা ছিল তাদের উপর বদনজর লাগা ঠেকানো। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণ ১২:৬৭ ও ১২:৬৮ একসঙ্গে আলোচনা করে নাম দেয় ইবন আব্বাস (রাঃ), মুহাম্মাদ ইবন কা'ব, মুজাহিদ, দাহহাক, কাতাদা ও সুদ্দীর।"
+          },
+          {
+            "en": "Al-Qurtubi gives the eye too, from Mujahid, and then a second reading under qila: lest the king see their number and strength and seize them out of envy or out of caution. He attributes it to some of the later scholars and says an-Nahhas chose it, adding an-Nahhas's own words: the eye has no meaning here. So the record holds two answers. On the first, the fear was of people's eyes; on the second, of a ruler's suspicion. The verse names only a need, and al-Qurtubi sets both readings down without deciding between them.",
+            "bn": "কুরতুবীও মুজাহিদ থেকে বদনজরের কথা আনেন। তারপর 'কীলা' বলে আনেন দ্বিতীয় এক ব্যাখ্যা: রাজা যেন তাদের সংখ্যা আর শক্তি দেখে হিংসায় বা সতর্কতার বশে তাদের উপর চড়াও না হন। এ মত তিনি পরবর্তী কিছু আলেমের বলে উল্লেখ করেন, আর জানান যে নাহহাস এটিই গ্রহণ করেছেন। নাহহাসের নিজের কথাও তিনি তুলে দেন: এখানে বদনজরের কোনো অর্থ নেই। তাই বর্ণনায় দুটি উত্তর পাওয়া যায়। প্রথমটিতে ভয় ছিল মানুষের চোখের, দ্বিতীয়টিতে শাসকের সন্দেহের। আয়াত শুধু একটা চাওয়ার কথা বলে, আর কুরতুবী দুটি ব্যাখ্যাই রেখে দেন, কোনোটির পক্ষে রায় দেন না।"
+          },
+          {
+            "en": "Al-Qurtubi also describes what kind of thing the need was: khatirun khatara bi-qalbih, a thought that passed through his heart, namely his counsel that they separate. On this description it was not an elaborate plan, but the sort of worry that occurs to a father seeing his sons off on a journey. The previous verse treated the eye at length. What 12:68 adds is a name for the worry: hajah, a need, held in a nafs, a soul.",
+            "bn": "চাওয়াটা কেমন ধরনের ছিল, কুরতুবী তাও বলেন: 'খাতিরুন খাতারা বিকালবিহি', মনের মধ্যে উঁকি দেওয়া এক ভাবনা, অর্থাৎ ছেলেদের আলাদা হয়ে ঢোকার উপদেশ। এই বর্ণনা অনুযায়ী এটা কোনো বিস্তারিত পরিকল্পনা ছিল না। সফরে ছেলেদের বিদায় দেওয়ার সময় একজন বাবার মনে যেমন দুশ্চিন্তা জাগে, এটা ছিল সেরকম কিছু। বদনজর নিয়ে বিস্তারিত আলোচনা আগের আয়াতেই হয়ে গেছে। ১২:৬৮ আয়াত এই দুশ্চিন্তার একটা নাম দেয়: হাজাহ, প্রয়োজন, যা ছিল এক নাফস বা হৃদয়ের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Heart Set at Rest",
+          "bn": "দরদ থেকে মনের প্রশান্তি"
+        },
+        "p": [
+          {
+            "en": "Several commentators trace the need to the same source. As-Sa'di: it was what compassion and love for one's children call for, and through it he gained a kind of tranquillity. The Muyassar: it was shafaqa, tender concern, in Ya'qub's soul for them, lest the eye strike them. Al-Baghawi: he felt for them as fathers feel for their sons. Ma'arif al-Qur'an says he showed his paternal love and concern to his heart's content. At-Tabari describes a settling: his soul was put at rest.",
+            "bn": "কয়েকজন মুফাসসির চাওয়াটির উৎস খুঁজে পান একই জায়গায়। সা'দী বলেন, সন্তানের প্রতি দরদ আর ভালোবাসা এটাই দাবি করে, আর এতে তিনি এক ধরনের প্রশান্তি পেলেন। মুয়াসসার বলে, এটা ছিল ইয়াকুব (আঃ)-এর মনে ছেলেদের জন্য 'শাফাকা', কোমল উদ্বেগ, যাতে তাদের বদনজর না লাগে। বাগাভী বলেন, বাবারা ছেলেদের জন্য যেমন উদ্বিগ্ন হন, তিনিও তেমন হয়েছিলেন। মাআরিফুল কুরআন বলে, পিতৃস্নেহ আর উদ্বেগ তিনি মন ভরে প্রকাশ করেছিলেন। তাবারী একে বলেন মনের থিতু হওয়া: তাঁর মন শান্ত হলো।"
+          },
+          {
+            "en": "As-Sa'di at once guards the point from misreading: this was not a shortfall in his knowledge, for he was among the noble messengers and the godly scholars, and that is why the verse goes on to call him a possessor of knowledge. The order of the verse matters. It first says the precaution could not change the decree, and then, with no word of blame in between, praises the man who took it. Nothing in the text treats the counsel as a mistake, and none of the commentators fetched here does either.",
+            "bn": "কথাটা যেন ভুল বোঝা না হয়, সা'দী সঙ্গে সঙ্গে তা আটকে দেন। এটা তাঁর জ্ঞানের কোনো ঘাটতি ছিল না। তিনি তো সম্মানিত রাসূলদের একজন, রব্বানী আলেমদের একজন। এ কারণেই আয়াত এরপর তাঁকে জ্ঞানী বলে উল্লেখ করেছে। আয়াতের ক্রমটা লক্ষ করার মতো। প্রথমে বলা হলো, সাবধানতা ফয়সালা বদলাতে পারেনি। তারপর মাঝে দোষারোপের একটি শব্দও না রেখে, যিনি সাবধানতাটি নিয়েছিলেন তাঁর প্রশংসা করা হলো। আয়াতের কোথাও উপদেশটিকে ভুল বলা হয়নি, আর এখানে দেখা কোনো মুফাসসিরও তা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught, Acting, or Keeping",
+          "bn": "শেখানো, আমল, নাকি সংরক্ষণ"
+        },
+        "p": [
+          {
+            "en": "Wa innahu la-dhu 'ilmin lima 'allamnahu: and he was a possessor of knowledge because of what We had taught him. At-Tabari's own gloss reads it as cause: Ya'qub had knowledge because of Our teaching him. Ibn Kathir reports exactly that as Ibn Jarir's view. As-Sa'di agrees and draws the consequence: he did not reach it by his own might and power, but by Allah's favour and teaching. The Muyassar calls it great knowledge of his religion, taught by revelation, and Ma'arif al-Qur'an says it came not from books but as a direct Divine gift.",
+            "bn": "ওয়া ইন্নাহু লাযূ ইলমিন লিমা আল্লামনাহু: আর নিশ্চয়ই সে ছিল জ্ঞানের অধিকারী, কারণ আমি তাকে শিখিয়েছিলাম। তাবারী নিজের ব্যাখ্যায় এটাকে কারণ হিসেবে পড়েন: আমি শিখিয়েছিলাম বলেই ইয়াকুব (আঃ) জ্ঞানী ছিলেন। ইবন কাসীর হুবহু এটাকেই ইবন জারীরের মত বলে উল্লেখ করেন। সা'দী একমত, আর এর ফলটাও বলেন: নিজের শক্তি-সামর্থ্যে তিনি এ জ্ঞান পাননি, পেয়েছেন আল্লাহর অনুগ্রহ আর শিক্ষায়। মুয়াসসার একে বলে দ্বীনের ব্যাপারে মহান জ্ঞান, যা আল্লাহ ওহীর মাধ্যমে শিখিয়েছেন। মাআরিফুল কুরআন বলে, এ জ্ঞান বই থেকে আসেনি, এসেছে সরাসরি আল্লাহর দান হিসেবে।"
+          },
+          {
+            "en": "A second reading turns 'ilm towards action. At-Tabari reports through Sufyan, from Ibn Abi 'Aruba, that Qatada said: innahu la-'amilun bima 'alim, he acts on what he knew. Ibn Kathir names Qatada and ath-Thawri for dhu 'amalin bi-'ilmih, a man who acts by his knowledge. Al-Baghawi and al-Qurtubi both carry it under qila, and al-Qurtubi gives the logic: knowledge is the first of the causes of action, so action is called by its cause. Sufyan's remark appears in two wordings: at-Tabari has whoever does not act is no scholar; al-Baghawi has whoever does not act on what he knows.",
+            "bn": "দ্বিতীয় এক ব্যাখ্যা ইলমকে আমলের দিকে নিয়ে যায়। তাবারী সুফিয়ানের সূত্রে, ইবন আবী আরূবা থেকে, কাতাদার কথা আনেন: 'ইন্নাহু লাআমিলুন বিমা আলিম', তিনি যা জানতেন তার উপর আমল করতেন। ইবন কাসীর এ মতের জন্য কাতাদা ও সাওরীর নাম দেন: নিজের জ্ঞান অনুযায়ী আমলকারী। বাগাভী ও কুরতুবী দুজনেই একে 'কীলা' বলে আনেন। কুরতুবী যুক্তিটাও দেন: জ্ঞান আমলের প্রথম কারণ, তাই আমলকে তার কারণের নামে ডাকা হয়েছে। সুফিয়ানের মন্তব্যটি আছে দুই ভাষ্যে। তাবারীতে: যে আমল করে না, সে আলেম নয়। বাগাভীতে: যে নিজের জানা অনুযায়ী আমল করে না, সে আলেম নয়।"
+          },
+          {
+            "en": "A third reading appears under qila in both at-Tabari and al-Baghawi: that he was dhu hifz, a keeper of what We had entrusted to his breast of knowledge, in at-Tabari's wording. At-Tabari also notes that the report from Qatada varies: through Yazid from Sa'id it is simply from what We taught him, while the Sufyan chain gives acting on what he knew. Al-Baghawi offers his own gloss as well: he did what he did from knowledge, not from ignorance. At-Tabari leads with the first reading and reports the others; this article takes no side among them.",
+            "bn": "তৃতীয় এক ব্যাখ্যা তাবারী ও বাগাভী দুজনেই 'কীলা' বলে আনেন: তিনি ছিলেন 'যূ হিফয', তাবারীর ভাষায়, আমি তাঁর বুকে যে জ্ঞান আমানত রেখেছিলাম তার সংরক্ষণকারী। তাবারী এটাও জানান যে কাতাদা থেকে বর্ণনা এক রকম নয়। ইয়াযীদের সূত্রে সাঈদ থেকে যা এসেছে, তাতে কথাটা শুধু 'আমি যা শিখিয়েছি তা থেকে'। আর সুফিয়ানের সূত্রে এসেছে জানা অনুযায়ী আমলের কথা। বাগাভী নিজের একটি ব্যাখ্যাও দেন: তিনি যা করতেন, জেনে-বুঝে করতেন, অজ্ঞতা থেকে নয়। তাবারী প্রথম ব্যাখ্যাটি আগে রাখেন, বাকিগুলো বর্ণনা করেন। এ লেখা এদের কোনোটির পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Most People Miss",
+          "bn": "অধিকাংশ মানুষ যা ধরতে পারে না"
+        },
+        "p": [
+          {
+            "en": "Wa lakinna akthara an-nasi la ya'lamun: but most of the people do not know. Know what? The answers differ. At-Tabari: many people other than Ya'qub do not know what he knows, because We withheld it from them. Al-Qurtubi and the Muyassar: they do not know what Ya'qub knew of the matter of his religion. As-Sa'di and the Muyassar add the outcomes of affairs and the fine points of things. Al-Baghawi gives a reason for the gap: they did not take the road by which knowledge is reached.",
+            "bn": "ওয়া লাকিন্না আকসারান নাসি লা ইয়ালামূন: কিন্তু অধিকাংশ মানুষ জানে না। কী জানে না? উত্তর ভিন্ন ভিন্ন। তাবারী বলেন, ইয়াকুব (আঃ) ছাড়া বহু মানুষ জানে না তিনি যা জানতেন, কারণ আমি তাদের তা থেকে বঞ্চিত রেখেছি। কুরতুবী ও মুয়াসসার বলেন, দ্বীনের ব্যাপারে ইয়াকুব (আঃ) যা জানতেন, তারা তা জানে না। সা'দী ও মুয়াসসার যোগ করেন বিষয়ের পরিণতি আর জিনিসের সূক্ষ্ম দিকের কথা। বাগাভী এই ঘাটতির কারণও বলেন: জ্ঞানে পৌঁছানোর পথে তারা হাঁটেনি।"
+          },
+          {
+            "en": "Al-Baghawi also relays from Ibn 'Abbas a narrower reading: the mushrikun do not know what Allah inspires in His friends. As-Sa'di widens the clause the other way, to include the learned: even the people of knowledge among them miss a great deal of knowledge, of its rulings and of what it entails. On his reading the clause is not only about outsiders. It sets a limit on every human knower, and it does so in the same breath as the praise of a man whom Allah had taught.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ) থেকে আরও সংকীর্ণ এক ব্যাখ্যা আনেন: আল্লাহ তাঁর ওলিদের অন্তরে যা ঢেলে দেন, মুশরিকরা তা জানে না। সা'দী কথাটিকে উল্টো দিকে প্রসারিত করেন, আলেমদেরও এর মধ্যে আনেন। তাঁর ভাষায়, মানুষের মধ্যে যারা জ্ঞানী, তাদের কাছেও জ্ঞানের, তার বিধান আর তার আনুষঙ্গিক বিষয়ের অনেক কিছুই অজানা থেকে যায়। তাঁর পাঠে বাক্যটি শুধু বাইরের লোকদের নিয়ে নয়। এটা প্রত্যেক মানুষ-জ্ঞানীর একটা সীমা টেনে দেয়। আর তা দেয় ঠিক সেই নিঃশ্বাসে, যেখানে আল্লাহর শেখানো এক মানুষের প্রশংসা চলছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an applies the clause to the gates themselves. Ya'qub (AS) used physical means, which it calls legally required and commendable, without placing his total trust in them. People unaware of that reality, it says, might fall into doubt about him, thinking that using such means did not suit a prophet's station. Read this way, most people includes anyone who sees a careful step taken by a person of faith and assumes it betrays weak trust in Allah.",
+            "bn": "মাআরিফুল কুরআন বাক্যটিকে দরজার ঘটনাতেই প্রয়োগ করে। ইয়াকুব (আঃ) বাহ্যিক উপায় অবলম্বন করেছিলেন, যাকে মাআরিফ শরিয়তের দিক থেকে কাম্য ও প্রশংসনীয় বলে, অথচ পুরো ভরসা তার উপর রাখেননি। এ বাস্তবতা যারা জানে না, তারা তাঁর ব্যাপারে সন্দেহে পড়তে পারে। ভাবতে পারে, এমন উপায় অবলম্বন একজন নবীর মর্যাদার সঙ্গে মেলে না। এভাবে পড়লে 'অধিকাংশ মানুষ'-এর মধ্যে পড়ে সে-ও, যে কোনো ঈমানদারকে সাবধানী পদক্ষেপ নিতে দেখে ধরে নেয়, আল্লাহর উপর তার ভরসা দুর্বল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counsel Owed to a Brother",
+          "bn": "ভাইয়ের প্রতি নসিহতের দায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a ruling from the verse: it shows that a Muslim is obliged to warn his brother of what he fears for him, and to guide him to the path of safety and rescue. He supports it with two phrases, the religion is sincere counsel, and the Muslim is the Muslim's brother, naming no collection. The first is in Sahih Muslim, in these words: It is narrated on the authority of Tamim ad-Dari that the Prophet (ﷺ) said: \"The Religion is sincerity.\" We said, \"To whom?\" He said \"To Allah, to His Book, To His Messenger, and to the leaders of the Muslims and their masses.\" (Muslim 55).",
+            "bn": "কুরতুবী আয়াত থেকে একটি বিধান বের করেন: একজন মুসলিমের দায়িত্ব, ভাইয়ের ব্যাপারে যে ভয় সে পায় তা থেকে তাকে সতর্ক করা, আর নিরাপত্তা ও মুক্তির পথ দেখিয়ে দেওয়া। এর সমর্থনে তিনি দুটি ছোট বাক্য আনেন, কোনো হাদীসগ্রন্থের নাম না নিয়ে: দ্বীন হলো নসিহত, আর মুসলিম মুসলিমের ভাই। প্রথমটি সহীহ মুসলিমে আছে: \"তামীম আদ-দারী (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: 'দ্বীন হলো নসিহত।' আমরা বললাম, 'কার জন্য?' তিনি বললেন, 'আল্লাহর জন্য, তাঁর কিতাবের জন্য, তাঁর রাসূলের জন্য, আর মুসলিমদের নেতা ও সাধারণ মানুষের জন্য।'\" (আমাদের অনুবাদ) (মুসলিম ৫৫)।"
+          },
+          {
+            "en": "Muslim records it in his Sahih, and it is a general narration, not attached to this verse or its story; al-Qurtubi joins them. No tafsir fetched for 12:68 attaches a sound hadith to the verse itself. His link still fits the scene. Ya'qub (AS) did not keep his fear to himself. He named it to his sons and told them what to do, and in 12:67 he named the limit of his own advice. Counsel of that kind warns, guides and admits where its power ends.",
+            "bn": "মুসলিম এটি তাঁর সহীহ গ্রন্থে এনেছেন। তবে বর্ণনাটি সাধারণ, এ আয়াত বা এ কাহিনির সঙ্গে যুক্ত নয়। দুটিকে জুড়েছেন কুরতুবী নিজে। ১২:৬৮ আয়াতের জন্য দেখা কোনো তাফসীর আয়াতটির সঙ্গে সরাসরি কোনো সহীহ হাদীস যুক্ত করে না। তবু কুরতুবীর এই সংযোগ দৃশ্যটির সঙ্গে মানানসই। ইয়াকুব (আঃ) নিজের ভয় নিজের মধ্যে চেপে রাখেননি। ছেলেদের কাছে তা খুলে বলেছেন, কী করতে হবে তা বলে দিয়েছেন। আর ১২:৬৭ আয়াতে নিজের উপদেশের সীমাও জানিয়ে দিয়েছেন। এমন নসিহত সতর্ক করে, পথ দেখায়, আর নিজের ক্ষমতা কোথায় শেষ তা স্বীকার করে।"
+          },
+          {
+            "en": "The verse closes this stage of the journey, and 12:69 opens the next as the brothers come before Yusuf (AS). What 12:68 leaves with a reader is a balance held without strain. A father's worry was spoken, acted on and allowed to settle his heart, and the Qur'an calls it a need rather than a shield. The man who voiced it is called knowledgeable because Allah taught him, and on one reading his knowledge showed in what he did. Most people, the verse says, do not see that far.",
+            "bn": "এ আয়াতে সফরের এই পর্ব শেষ হয়, আর ১২:৬৯ আয়াতে শুরু হয় পরের পর্ব, যখন ভাইয়েরা ইউসুফ (আঃ)-এর সামনে হাজির হয়। ১২:৬৮ আয়াত পাঠকের হাতে রেখে যায় এক সহজ ভারসাম্য। বাবার দুশ্চিন্তা মুখে এল, সে অনুযায়ী কাজ হলো, আর তাতে তাঁর মন শান্ত হলো। কুরআন একে বলল একটা চাওয়া, ঢাল নয়। যিনি কথাটা বলেছিলেন, তাঁকে বলা হলো জ্ঞানী, কারণ আল্লাহ তাঁকে শিখিয়েছিলেন। এক ব্যাখ্যায় তাঁর জ্ঞান ফুটে উঠেছিল তাঁর কাজে। আয়াত বলে, অধিকাংশ মানুষ এতদূর দেখতে পায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "12:70": {
     "sections": [
       {

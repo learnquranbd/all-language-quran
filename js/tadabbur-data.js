@@ -45837,6 +45837,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are falsely accused, answer with the plain truth and nothing more, and when you judge between people, look honestly at the evidence, even when it goes against your own side.",
     "lessonBn": "মিথ্যা অভিযোগ এলে বাড়তি কিছু না জুড়ে শুধু সত্যটা বলুন। আর মানুষের মাঝে বিচার করতে গেলে প্রমাণের দিকে সৎভাবে তাকান, তা নিজের পক্ষের বিরুদ্ধে গেলেও।"
+  },
+  "12:68": {
+    "reflectionEn": "They did exactly as their father said, each taking a different gate into the city. The Qur'an then says plainly that it did not avail them against Allah at all. Yet it does not call the counsel worthless. It was a need in Ya'qub's soul, and he saw it through: a father's care spoken aloud, which brought his heart some rest. Then comes praise, not reproach. He was a man of knowledge, because Allah had taught him. He took the step a careful parent takes and knew all along where its reach ended. Most people, the verse adds, do not know this. So I ask myself whether I tell the people I love what I fear for them, and whether I know where my care stops and Allah's keeping begins.",
+    "reflectionBn": "বাবা যেভাবে বলেছিলেন, ছেলেরা ঠিক সেভাবেই করল। একেকজন একেক দরজা দিয়ে শহরে ঢুকল। কুরআন এরপর সোজা জানিয়ে দেয়, আল্লাহর ফয়সালার সামনে এতে তাদের কোনো কাজ হয়নি। তবু পরামর্শটাকে কুরআন অর্থহীন বলে না। এটা ছিল ইয়াকুবের মনের এক চাওয়া, যা তিনি পূরণ করলেন। বাবার দরদ মুখে এল, আর তাতে তাঁর মন খানিকটা শান্ত হলো। এরপর আসে প্রশংসা, তিরস্কার নয়। তিনি ছিলেন জ্ঞানী, কারণ আল্লাহ তাঁকে শিখিয়েছিলেন। একজন সাবধানী বাবা যা করেন, তিনি তা-ই করলেন, আর শুরু থেকেই জানতেন এর দৌড় কতদূর। আয়াত বলে, অধিকাংশ মানুষ এটা জানে না। তাই নিজেকে জিজ্ঞেস করি: যাদের ভালোবাসি, তাদের নিয়ে আমার ভয়ের কথা কি তাদের বলি? আর আমি কি জানি, আমার যত্ন কোথায় থামে আর আল্লাহর হেফাজত কোথায় শুরু হয়?",
+    "pointsEn": [
+      "Is there someone I love whom I have not warned about a danger I can see, only because I did not want to sound anxious?",
+      "When a precaution I took did not change the outcome, did I call it wasted, or notice what it gave me along the way?",
+      "Does what I know show up in what I do, or does it stay knowledge only?",
+      "Do I credit my understanding to my own cleverness, or to the One who taught it to me?",
+      "When someone else's careful step looks to me like weak trust, could I be among those who do not know?"
+    ],
+    "pointsBn": [
+      "এমন কেউ কি আছে যাকে আমি ভালোবাসি, অথচ চোখের সামনে দেখা একটা বিপদের কথা তাকে বলিনি, শুধু দুশ্চিন্তাগ্রস্ত শোনাতে চাইনি বলে?",
+      "আমার নেওয়া কোনো সাবধানতা যখন ফল বদলাতে পারেনি, আমি কি সেটাকে বৃথা বলেছি, নাকি দেখেছি পথে সেটা আমাকে কী দিয়েছে?",
+      "আমি যা জানি, তা কি আমার আমলে দেখা যায়, নাকি শুধু জানার মধ্যেই আটকে থাকে?",
+      "নিজের বুঝ-সমঝের কৃতিত্ব আমি কাকে দিই: নিজের চালাকিকে, নাকি যিনি আমাকে শিখিয়েছেন তাঁকে?",
+      "অন্য কারও সাবধানী পদক্ষেপকে যখন দুর্বল তাওয়াক্কুল মনে হয়, তখন কি এমন হতে পারে যে আমিই সেই না-জানা মানুষদের একজন?"
+    ],
+    "lessonEn": "Warn those you love of what you fear for them and take the careful step, remembering that your knowledge is Allah's gift and only His decree prevails.",
+    "lessonBn": "যাদের ভালোবাসেন, তাদের নিয়ে যে ভয় পান তা তাদের জানিয়ে দিন এবং সাবধানী পদক্ষেপ নিন। মনে রাখুন, আপনার জ্ঞান আল্লাহর দান, আর কেবল তাঁর ফয়সালাই কার্যকর হয়।"
   }
 };
 
