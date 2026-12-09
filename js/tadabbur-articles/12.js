@@ -11,6 +11,166 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "12:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Before the Story",
+          "bn": "কাহিনির আগে পাঁচটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Surat Yusuf opens with a verse of five Arabic words: alif lam ra, tilka ayatu l-kitabi l-mubin, Alif, Lam, Ra; these are the verses of the clear Book. The next verse names the language the Book came down in (12:2), 12:3 announces the best of stories, and only at 12:4 does Yusuf (AS) speak to his father about a dream. Before any of that, the listener is told what kind of speech is about to be heard.",
+            "bn": "সূরা ইউসুফ শুরু হয় আরবি পাঁচ শব্দের একটি আয়াত দিয়ে: আলিফ লাম রা, তিলকা আয়াতুল কিতাবিল মুবীন। আলিফ, লাম, রা; এগুলো সুস্পষ্ট কিতাবের আয়াত। পরের আয়াত (১২:২) বলে দেয় কিতাব কোন ভাষায় নাযিল হয়েছে। ১২:৩ আয়াত ঘোষণা করে সর্বোত্তম কাহিনির কথা। আর ১২:৪ আয়াতে এসে তবেই ইউসুফ (আঃ) বাবাকে একটি স্বপ্নের কথা বলেন। এসবের আগে শ্রোতাকে জানিয়ে দেওয়া হয়, সে কেমন কালাম শুনতে যাচ্ছে।"
+          },
+          {
+            "en": "Every commentator fetched here who speaks to it calls the surah Makki. Al-Qurtubi says it is Makki in its entirety, then adds that Ibn 'Abbas and Qatada said: except four verses of it. Ma'arif al-Qur'an gives the same exception. Neither text, as fetched, names the four, and this article does not guess. Al-Baghawi and Ibn Kathir simply head the surah as Makki. On every account, then, the surah belongs to the years in Makkah, all of it or all but four verses.",
+            "bn": "এখানে দেখা যেসব তাফসীর এ বিষয়ে কিছু বলে, সবগুলোই সূরাটিকে মাক্কী বলে। কুরতুবী বলেন, পুরো সূরাই মাক্কী। তারপর যোগ করেন, ইবন আব্বাস (রাঃ) ও কাতাদা বলেছেন: এর চারটি আয়াত বাদে। মাআরিফুল কুরআনও চারটি আয়াতের একই ব্যতিক্রম উল্লেখ করে। দেখা পাঠে কোনোটিই সেই চার আয়াতের নাম বলেনি, আর এই লেখাও আন্দাজ করছে না। বাগাভী ও ইবন কাসীর শুধু সূরার শিরোনামে মাক্কী লিখে দেন। তাই সব বর্ণনা মিলিয়ে সূরাটি মক্কার বছরগুলোর, পুরোটা অথবা চার আয়াত বাদে বাকি সবটা।"
+          },
+          {
+            "en": "The verse also belongs to a family. Surahs 10, 11, 14 and 15 open with the same three letters, and Surah 13 with Alif Lam Mim Ra, and in each the next words speak of the Book or its verses. The sentence after our letters, tilka ayatu l-kitabi l-mubin, recurs word for word at 26:2 and 28:2. At 15:1 it is close: these are the verses of the Book and of a clear Qur'an.",
+            "bn": "আয়াতটি একটি পরিবারেরও সদস্য। সূরা ১০, ১১, ১৪ ও ১৫ শুরু হয়েছে এই তিনটি হরফ দিয়েই, আর সূরা ১৩ আলিফ লাম মীম রা দিয়ে। প্রতিটিতে হরফগুলোর পরের কথা কিতাব বা তার আয়াত নিয়ে। আমাদের হরফগুলোর পরের বাক্য, তিলকা আয়াতুল কিতাবিল মুবীন, হুবহু আবার এসেছে ২৬:২ ও ২৮:২ আয়াতে। ১৫:১ আয়াতে প্রায় একই কথা: এগুলো কিতাবের আয়াত, এবং সুস্পষ্ট কুরআনের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Letters Left Unexplained",
+          "bn": "ব্যাখ্যাহীন তিন হরফ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not discuss Alif Lam Ra at this verse. He says he has already set out the disagreement over these letters, and his preferred view, earlier in his work. Ibn Kathir and the Muyassar say much the same in fewer words: the discussion of the separated letters came at the start of Surat al-Baqara. So three commentators here send the reader back rather than reopen the question.",
+            "bn": "এই আয়াতে এসে তাবারী আলিফ লাম রা নিয়ে আলোচনা করেন না। তিনি বলেন, এই হরফগুলো নিয়ে মুফাসসিরদের মতভেদ আর নিজের পছন্দের মত তিনি আগেই এক জায়গায় বলে এসেছেন, তাই এখানে আর পুনরাবৃত্তির দরকার নেই। ইবন কাসীর ও মুয়াসসারও কম কথায় প্রায় একই কথা বলেন: বিচ্ছিন্ন হরফগুলোর আলোচনা সূরা বাকারার শুরুতে হয়ে গেছে। অর্থাৎ এখানে তিনজন মুফাসসির প্রশ্নটা নতুন করে না খুলে পাঠককে আগের আলোচনায় ফেরত পাঠান।"
+          },
+          {
+            "en": "Al-Qurtubi likewise refers back, then gives the grammar of what follows: tilka ayatu l-kitab is a subject and its predicate, these are the verses of the Book. He also records a view introduced with the words it is said: that Alif Lam Ra is the name of the surah, so that the sense is, this surah that is called Alif Lam Ra. He records the view and does not argue for it.",
+            "bn": "কুরতুবীও জানান, বিষয়টির আলোচনা আগে হয়ে গেছে। তারপর পরের বাক্যের ব্যাকরণ বলেন: তিলকা আয়াতুল কিতাব উদ্দেশ্য ও বিধেয়, মানে এগুলো কিতাবের আয়াত। এরপর 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি মত আনেন। সে মতে আলিফ লাম রা এই সূরার নাম, অর্থাৎ আলিফ লাম রা নামের এই সূরা। কুরতুবী মতটি উল্লেখ করেন, এর পক্ষে যুক্তি দেন না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes another line. It calls these letters al-huruf al-muqatta'at and says that, by the verdict of the majority of the Companions and the generation after them, they are a secret between Allah, the speaker, and the Prophet ﷺ, the addressee, which no one else can understand. Nor, it adds, is it appropriate to strain and insist on finding it out. These positions stand side by side here, unsettled. This article claims no meaning for the three letters.",
+            "bn": "মাআরিফুল কুরআন অন্য পথ ধরে। একে বলে আল-হুরূফুল মুকাত্তাআত, আর জানায়, অধিকাংশ সাহাবী ও তাবেয়ীর রায় হলো: এগুলো আল্লাহ আর নবী ﷺ-এর মধ্যকার এক গোপন কথা। আল্লাহ বক্তা, নবী ﷺ শ্রোতা, অন্য কেউ তা বুঝতে পারে না। সঙ্গে এ কথাও বলে যে, তা খুঁজে বের করতে জোর খাটানো বা জেদ ধরা সমীচীন নয়। এই মতগুলো এখানে পাশাপাশি রাখা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না। তিনটি হরফের কোনো অর্থ এই লেখা দাবি করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "That, Pointing at This",
+          "bn": "দূরের ইশারা, কাছের আয়াত"
+        },
+        "p": [
+          {
+            "en": "Tilka is ordinarily that or those, a word for something at a distance, yet the verses it points to are the very ones about to be recited. Ibn Kathir glosses it plainly: tilka ayat al-kitab means hadhihi, these are the verses of the Book, and the Book is the Qur'an. Al-Qurtubi likewise says that by the clear Book is meant the clear Qur'an. For both, the pointer reaches no further than the Qur'an itself.",
+            "bn": "তিলকা সাধারণত 'ওগুলো', দূরের কিছুর দিকে ইশারার শব্দ। অথচ যে আয়াতগুলোর দিকে ইশারা, সেগুলো এখনই তিলাওয়াত হতে যাচ্ছে। ইবন কাসীর সোজা ব্যাখ্যা দেন: তিলকা আয়াতুল কিতাব মানে হাযিহি, অর্থাৎ এগুলো কিতাবের আয়াত, আর কিতাব হলো কুরআন। কুরতুবীও বলেন, সুস্পষ্ট কিতাব মানে সুস্পষ্ট কুরআন। দুজনের কাছেই ইশারাটা কুরআনের বাইরে যায় না।"
+          },
+          {
+            "en": "Al-Qurtubi records one more view, again with it is said: that the sense is, these are those verses which you were promised in the Torah. On that reading the distant pointer looks back to an earlier promise. Ma'arif al-Qur'an echoes the idea at the end of its gloss, describing the Book as promised in the Torah and as already known to the Jews. Neither text gives a chain or names a passage, so it stays a reported view.",
+            "bn": "কুরতুবী আরও একটি মত আনেন, এবারও 'বলা হয়' দিয়ে: অর্থাৎ এগুলো সেই আয়াত, তাওরাতে যার প্রতিশ্রুতি তোমাদের দেওয়া হয়েছিল। এভাবে পড়লে দূরের ইশারাটা পেছনের এক প্রতিশ্রুতির দিকে ফেরে। মাআরিফুল কুরআনও নিজের ব্যাখ্যার শেষে কথাটির প্রতিধ্বনি তোলে। সেখানে বলা হয়, এই কিতাবের প্রতিশ্রুতি তাওরাতে ছিল, আর ইহুদিরা তা আগে থেকেই জানত। কোনো পাঠেই সনদ নেই, তাওরাতের কোনো অংশের নামও নেই। তাই এটি বর্ণিত একটি মত হিসেবেই থাকছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bana, Then Abana",
+          "bn": "বানা, তারপর আবানা"
+        },
+        "p": [
+          {
+            "en": "Mubin can be heard in two ways, and al-Baghawi names both. He first quotes Qatada: mubin, by Allah, in its blessing, its guidance and its right way, and comments that this is from bana, meaning it appeared. Then he quotes az-Zajjaj: making plain the truth from falsehood and the lawful from the unlawful, and comments that this is from abana, meaning it made appear. The first describes a Book that is clear in itself; the second, a Book that makes other things clear.",
+            "bn": "মুবীন শব্দটি দুইভাবে শোনা যায়, আর বাগাভী দুটোরই নাম বলেন। প্রথমে কাতাদার কথা আনেন: আল্লাহর কসম, এর বরকত, হেদায়েত ও সঠিক পথ সুস্পষ্ট। তারপর বলেন, এটা এসেছে বানা থেকে, যার মানে প্রকাশ পেল। এরপর যাজ্জাজের কথা আনেন: সত্যকে মিথ্যা থেকে আর হালালকে হারাম থেকে আলাদা করে স্পষ্ট করে দেয়। বাগাভী বলেন, এটা আবানা থেকে, যার মানে প্রকাশ করল। প্রথম অর্থে কিতাব নিজেই স্পষ্ট। দ্বিতীয় অর্থে কিতাব অন্য বিষয়কে স্পষ্ট করে।"
+          },
+          {
+            "en": "As-Sa'di gives the first: the Book whose words and meanings are plain and evident. The Muyassar is close to him, the plain, clear Book in its meanings, its lawful and unlawful, and its guidance. Al-Baghawi's own opening gloss is the plain in its lawful and unlawful, its limits and its rulings. Al-Qurtubi's list is nearly the same, and he adds its guidance and its blessing. On all these readings, what is lawful and what is forbidden is not left to guesswork.",
+            "bn": "সা'দী প্রথম অর্থটি নেন: যে কিতাবের শব্দ ও অর্থ দুটোই পরিষ্কার, স্পষ্ট। মুয়াসসার তাঁর কাছাকাছি: অর্থে, হালাল-হারামে আর হেদায়েতে পরিষ্কার, স্পষ্ট কিতাব। বাগাভীর নিজের প্রথম ব্যাখ্যা: যার হালাল ও হারাম, সীমারেখা ও বিধান পরিষ্কার। কুরতুবীর তালিকাও প্রায় একই, সঙ্গে তিনি যোগ করেন এর হেদায়েত ও বরকত। এসব ব্যাখ্যার কোনোটিতেই হালাল আর হারামকে আন্দাজের উপর ছেড়ে দেওয়া হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir does not choose between the two; he holds both in one phrase. Al-mubin, he says, is al-wadih al-jali, the clear and manifest, which also discloses things that are obscure, explains them and makes them plain. The first half of his gloss describes the Book; the second describes what the Book does. A reader can hear both senses at once: the Qur'an is clear, and so it can make plain what was obscure.",
+            "bn": "ইবন কাসীর দুই অর্থের কোনোটি বেছে নেন না, একটি বাক্যে দুটোই ধরে রাখেন। তাঁর ভাষায় আল-মুবীন হলো আল-ওয়াদিহুল জালী, পরিষ্কার ও প্রকাশ্য। আবার তা অস্পষ্ট বিষয়গুলোকে খুলে বলে, ব্যাখ্যা করে, পরিষ্কার করে দেয়। তাঁর ব্যাখ্যার প্রথম অংশ কিতাবের পরিচয়, দ্বিতীয় অংশ কিতাবের কাজ। পাঠক দুটো অর্থ একসঙ্গেই শুনতে পারেন। কুরআন স্পষ্ট, আর স্পষ্ট বলেই অস্পষ্ট বিষয়কে পরিষ্কার করে দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear in All It Holds",
+          "bn": "পুরোটাই স্পষ্ট, আংশিক নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out the disagreement before he chooses. One group took the words to mean that Allah made plain its lawful and its unlawful, its right way and its guidance. He gives Qatada's words by two chains: yes, by Allah, it is mubin; Allah has made plain its guidance and its right way. A second view, from Mu'adh, concerns certain letters of speech; at-Tabari does not adopt it, and its details are left aside here.",
+            "bn": "রায় দেওয়ার আগে তাবারী মতভেদটা সাজিয়ে দেন। একদলের মতে অর্থ হলো: আল্লাহ এর হালাল ও হারাম, সঠিক পথ ও হেদায়েত পরিষ্কার করে দিয়েছেন। কাতাদার কথাটি তিনি দুটি সনদে আনেন: হ্যাঁ, আল্লাহর কসম, এটি মুবীন; আল্লাহ এর হেদায়েত ও সঠিক পথ স্পষ্ট করে দিয়েছেন। এরপর তিনি মুআয থেকে দ্বিতীয় একটি মত আনেন, যার বিষয় কথার কিছু হরফ। তাবারী সে মত গ্রহণ করেননি, আর এই লেখাও এর খুঁটিনাটিতে যাচ্ছে না।"
+          },
+          {
+            "en": "Then he gives his own judgment. The right view, he says, is that the meaning is: these are the verses of the clear Book, clear to whoever recites it and reflects on what is in it, its lawful and unlawful, its prohibitions and every kind of meaning it holds. Allah called it mubin and did not single out one part of it for clarity rather than the whole, so the word applies to all of it, since all of it makes plain what it contains.",
+            "bn": "এরপর তিনি নিজের রায় দেন। তাঁর মতে সঠিক কথা হলো, অর্থ দাঁড়ায়: এগুলো সুস্পষ্ট কিতাবের আয়াত। স্পষ্ট তার কাছে, যে তা তিলাওয়াত করে এবং এর ভেতরের সবকিছু নিয়ে চিন্তা করে: হালাল ও হারাম, নিষেধ, আর এতে থাকা সব রকমের অর্থ। আল্লাহ একে মুবীন বলেছেন, কিন্তু এর স্পষ্টতাকে পুরোটা বাদ দিয়ে কোনো একটি অংশে সীমিত করেননি। তাই শব্দটা গোটা কিতাবের ক্ষেত্রেই খাটে, কারণ এর সবটাই নিজের ভেতরের কথা পরিষ্কার করে দেয়।"
+          },
+          {
+            "en": "Two things in it stand out. Clarity is not confined to the rulings; it reaches every kind of meaning in the Book. And the clarity is for someone: man talahu wa tadabbara ma fihi, whoever recites it and reflects on what is in it. The verb at-Tabari uses for reflecting, tadabbara, comes from the same root as tadabbur. The Book is described as clear, and its reader is described as one who reflects.",
+            "bn": "তাবারীর এই রায়ে দুটি কথা চোখে পড়ে। স্পষ্টতা শুধু বিধানে আটকে নেই, কিতাবের সব রকম অর্থেই তা পৌঁছায়। দ্বিতীয় কথা, এই স্পষ্টতা নির্দিষ্ট কারও জন্য: মান তালাহু ওয়া তাদাব্বারা মা ফীহি, যে তা তিলাওয়াত করে আর এর ভেতরের কথা নিয়ে চিন্তা করে। চিন্তা বোঝাতে তাবারী যে ক্রিয়া ব্যবহার করেছেন, তাদাব্বারা, তা তাদাব্বুর শব্দেরই একই ধাতু থেকে। কিতাবের পরিচয় স্পষ্ট বলে, আর পাঠকের পরিচয় চিন্তাশীল বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports at the Surah's Door",
+          "bn": "সূরার দোরগোড়ার বর্ণনাগুলো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens the surah with reports about it, and weighs them himself. One, relayed by ath-Tha'labi and others, is attributed to the Prophet ﷺ and concerns the merit of teaching and reciting this surah. Ibn Kathir says that by this route it does not hold, because its chain is weak throughout, and that it is munkar, a rejected report, by all of its routes. This article therefore does not quote it, and builds nothing on it.",
+            "bn": "ইবন কাসীর সূরার শুরুতে এর সম্পর্কে কিছু বর্ণনা আনেন, আর নিজেই সেগুলো যাচাই করেন। একটি বর্ণনা সা'লাবী প্রমুখ উদ্ধৃত করেছেন। তা নবী ﷺ-এর নামে বলা, বিষয় এই সূরা শেখানো ও তিলাওয়াতের ফজিলত। ইবন কাসীর বলেন, এই সূত্রে তা টেকে না, কারণ এর সনদ আগাগোড়া দুর্বল। আর সব কয়টি সূত্রেই তা মুনকার, অর্থাৎ প্রত্যাখ্যাত বর্ণনা। তাই এই লেখা বর্ণনাটি উদ্ধৃত করছে না, এর উপর কিছু দাঁড় করাচ্ছেও না।"
+          },
+          {
+            "en": "He also notes a report in al-Bayhaqi's Dala'il about some who heard the Prophet ﷺ recite this surah, and observes that it comes by way of al-Kalbi, from Abu Salih, from Ibn 'Abbas; it is not used here. Ibn Kathir's abridged English, over 12:1 to 12:3, also brings two narrations recorded by Imam Ahmad, about 'Umar and writings taken from the People of the Book. They are relayed from Ahmad alone, with no grading in the text fetched, so only their topic is named here.",
+            "bn": "তিনি বায়হাকীর দালাইল থেকে আরেকটি বর্ণনার কথাও বলেন। বিষয়: নবী ﷺ-এর মুখে এই সূরা শুনেছিলেন এমন কিছু লোক। ইবন কাসীর জানান, বর্ণনাটি এসেছে কালবী থেকে, তিনি আবু সালিহ থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে। এখানে এটি ব্যবহার করা হচ্ছে না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১২:১ থেকে ১২:৩ আয়াতের দলের আলোচনায় ইমাম আহমাদের সংকলিত দুটি বর্ণনাও আনে। বিষয়: উমার (রাঃ) আর আহলে কিতাবের কাছ থেকে নেওয়া কিছু লেখা। বর্ণনা দুটি শুধু আহমাদ থেকে উদ্ধৃত, দেখা পাঠে কোনো মান নির্ণয় নেই। তাই এই লেখা শুধু বিষয়টুকুর নাম নিল।"
+          },
+          {
+            "en": "None of the commentators fetched here attaches a sound hadith to this verse. Sa'd ibn Abi Waqqas's report of listeners asking for stories, in al-Qurtubi's introduction to the surah, is tied there to the words we relate to you (12:3). It is told with 12:2, and it is left there. What this verse itself carries is a description of the Book.",
+            "bn": "এখানে দেখা কোনো তাফসীরই এই আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। কুরতুবীর সূরা-পরিচিতিতে সা'দ ইবন আবী ওয়াক্কাস (রাঃ)-এর একটি বর্ণনা আছে, যেখানে শ্রোতারা কাহিনি শুনতে চেয়েছিল। কুরতুবী তা জুড়েছেন 'আমি তোমার কাছে বর্ণনা করছি' কথাটির সঙ্গে (১২:৩)। বর্ণনাটি ১২:২ আয়াতের আলোচনায় বলা হয়েছে, সেখানেই থাকুক। এই আয়াত নিজে যা বহন করে, তা কিতাবের পরিচয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Story, Told Once",
+          "bn": "একটি কাহিনি, একবারই বলা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi, introducing the surah, reports what the scholars said about its shape. Allah told the stories of the prophets in the Qur'an and repeated them, one meaning in different forms and in differing words, at different degrees of eloquence. The story of Yusuf He told and did not repeat. So no opponent could match what was repeated, nor what was not, and the inimitability, they conclude, is there for whoever reflects on it.",
+            "bn": "সূরার পরিচিতিতে কুরতুবী আলেমদের বক্তব্য আনেন সূরাটির গড়ন নিয়ে। আল্লাহ কুরআনে নবীদের কাহিনি বলেছেন এবং বারবার বলেছেন। অর্থ একটাই, কিন্তু রূপ ভিন্ন, শব্দ ভিন্ন, আর বাগ্মিতার স্তরও ভিন্ন। ইউসুফ (আঃ)-এর কাহিনি তিনি বলেছেন, পুনরাবৃত্তি করেননি। ফলে বিরোধীরা পুনরাবৃত্ত কাহিনির মোকাবিলা করতে পারেনি, যা একবার বলা তারও না। তাঁদের উপসংহার: এই অলৌকিকতা তার জন্য, যে চিন্তা করে দেখে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds detail. The story of Yusuf (AS) is told in this surah alone, with continuity and order; elsewhere only his name is mentioned as a messenger of Allah, at 6:84 and 40:34, in a fitting context. Other prophets' stories, it says, come part by part and repeatedly, each part placed where its lesson is needed. Sequence is not kept, so the reader never feels that he is reading a book of history.",
+            "bn": "মাআরিফুল কুরআন আরও খুঁটিনাটি যোগ করে। ইউসুফ (আঃ)-এর কাহিনি ধারাবাহিকভাবে, গুছিয়ে বলা হয়েছে শুধু এই সূরাতেই। অন্যত্র, ৬:৮৪ ও ৪০:৩৪ আয়াতে, প্রসঙ্গ অনুযায়ী আল্লাহর রাসূল হিসেবে শুধু তাঁর নামটুকু এসেছে। অন্য নবীদের কাহিনি, মাআরিফের ভাষায়, টুকরো টুকরো হয়ে বারবার এসেছে। যেখানে যে অংশের শিক্ষা দরকার, সেখানে সেই অংশ। ঘটনার ক্রম রক্ষা করা হয়নি, যাতে পাঠকের কখনো মনে না হয় যে তিনি ইতিহাসের বই পড়ছেন।"
+          },
+          {
+            "en": "Ma'arif offers a possible reason for the unbroken telling: history-writing is a discipline with rules of its own. An account should be neither so brief that it cannot be understood nor so long that it becomes hard to read and remember, and the Qur'an's handling of this story, it says, shows that balance. It also mentions, as another reason given in some narrations, a question put by some Jews about Yusuf, which is taken up with 12:2.",
+            "bn": "এক টানা বর্ণনার একটি সম্ভাব্য কারণ মাআরিফ দেখায়। ইতিহাস লেখা একটি শাস্ত্র, যার নিজস্ব নিয়ম আছে। বিবরণ এত ছোট হবে না যে বোঝা যায় না, আবার এত লম্বাও হবে না যে পড়া ও মনে রাখা কঠিন হয়ে পড়ে। মাআরিফের মতে এই কাহিনিতে কুরআনের বর্ণনাভঙ্গি সেই ভারসাম্যই দেখায়। কিছু বর্ণনার বরাতে আরেকটি কারণও সেখানে আছে: ইউসুফ (আঃ) সম্পর্কে কিছু ইহুদির করা একটি প্রশ্ন। সে আলোচনা ১২:২ আয়াতে হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading for What It Asks",
+          "bn": "কাহিনিতে আদেশের খোঁজ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif draws a lesson from this way of telling. Speech, it says, is of two kinds, description, khabar, and imperative, insha', and according to knowledgeable scholars the imperative is the essential objective. A wise person ought to learn an imperative from every description and use it to correct and reform himself. Reading or remembering past events is not the goal. The goal is to draw a lesson from every story.",
+            "bn": "কাহিনি বলার এই ধরন থেকে মাআরিফ একটি শিক্ষা বের করে। তার কথায়, বাক্য দুই রকম: খবর, অর্থাৎ বর্ণনা, আর ইনশা, অর্থাৎ আদেশ-নিষেধ। জ্ঞানী আলেমদের মতে আসল লক্ষ্য দ্বিতীয়টি। বুদ্ধিমান মানুষ প্রতিটি বর্ণনা থেকে একটি করণীয় শিখে নেয় এবং তা দিয়ে নিজেকে শুধরায়। অতীতের ঘটনা পড়া বা মনে রাখা উদ্দেশ্য নয়। উদ্দেশ্য হলো প্রতিটি কাহিনি থেকে শিক্ষা বের করে আনা।"
+          },
+          {
+            "en": "Set beside at-Tabari's judgment, this gives the verse a practical edge. The Book is clear to whoever recites and reflects, and a story in it is read well when the reader leaves with something to do. The surah itself points the same way six verses later: in Yusuf and his brothers there were ayat, signs, for those who ask (12:7). There the same word, ayat, names signs in the people of the story rather than verses of the Book.",
+            "bn": "তাবারীর রায়ের পাশে রাখলে কথাটি আয়াতটিকে হাতে-কলমে কাজের দিকে নিয়ে যায়। কিতাব স্পষ্ট তার কাছে, যে তিলাওয়াত করে আর চিন্তা করে। আর এর কোনো কাহিনি ঠিকভাবে পড়া হয় তখনই, যখন পাঠক করণীয় কিছু নিয়ে ওঠেন। ছয়টি আয়াত পরে সূরাটি নিজেই এদিকে ইশারা করে: ইউসুফ ও তাঁর ভাইদের মধ্যে প্রশ্নকারীদের জন্য আয়াত, অর্থাৎ নিদর্শন রয়েছে (১২:৭)। সেখানে একই শব্দ, আয়াত, কিতাবের আয়াত নয়, বোঝায় কাহিনির মানুষগুলোর মধ্যে থাকা নিদর্শন।"
+          },
+          {
+            "en": "There is a lesson, too, in how the commentators treat the three letters. They send the reader elsewhere, record views without forcing any, and Ma'arif warns against insisting on a meaning. Yet none of them says that the Book is unclear because of it. A reader can leave with Allah what has not been explained, and still find the rest plain enough to act on. The surah itself waits: the meaning of the dream told in 12:4 is named only near its close, at 12:100.",
+            "bn": "তিনটি হরফকে মুফাসসিররা যেভাবে সামলেছেন, তাতেও একটা শিক্ষা আছে। তাঁরা পাঠককে অন্য জায়গায় পাঠান, কোনো মত জোর করে চাপান না, আর মাআরিফ তো অর্থ নিয়ে জেদ ধরতেই নিষেধ করে। তবু কেউই বলেননি যে এ কারণে কিতাব অস্পষ্ট। যা ব্যাখ্যা করা হয়নি, পাঠক তা আল্লাহর কাছে ছেড়ে দিতে পারেন, আর বাকিটা আমল করার মতো যথেষ্ট পরিষ্কারই পান। সূরাটিও নিজে অপেক্ষা করায়: ১২:৪ আয়াতে বলা স্বপ্নের ব্যাখ্যার কথা আসে একেবারে শেষের দিকে, ১২:১০০ আয়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "12:2": {
     "sections": [
       {

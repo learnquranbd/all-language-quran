@@ -45757,6 +45757,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh what you inherited against the proof Allah sent down, give worship to Him alone, and when people trust you, use that trust to point them to Him.",
     "lessonBn": "উত্তরাধিকারে যা পেয়েছেন তা আল্লাহর নাযিল করা প্রমাণের সঙ্গে মিলিয়ে দেখুন, ইবাদত কেবল তাঁরই করুন, আর মানুষ আপনার উপর আস্থা রাখলে সেই আস্থা দিয়ে তাদের তাঁর দিকে দেখিয়ে দিন।"
+  },
+  "12:1": {
+    "reflectionEn": "Before a single event of Yusuf's story is told, the surah pauses on three letters, Alif, Lam, Ra, and then makes a claim: these are the verses of the clear Book. The letters are left unexplained, and many have held back from forcing a meaning onto them. The words after them are clear. Some read clear as plain in itself, others as making plain what is lawful and what is not, and the two sit together. Yet that clarity is offered to someone who reads and reflects, not to someone passing by. So before the story begins, I am asked how I will listen. Do I come to the Qur'an for a tale, or for what it asks of me?",
+    "reflectionBn": "ইউসুফ (আঃ)-এর কাহিনির একটি ঘটনাও বলার আগে সূরাটি তিনটি হরফে থামে: আলিফ, লাম, রা। তারপর একটি দাবি: এগুলো সুস্পষ্ট কিতাবের আয়াত। হরফগুলোর ব্যাখ্যা দেওয়া হয়নি, আর অনেকেই জোর করে এর কোনো অর্থ দাঁড় করাতে যাননি। কিন্তু এর পরের কথাগুলো স্পষ্ট। কেউ বলেন, কিতাব নিজেই স্পষ্ট। কেউ বলেন, কী হালাল আর কী হারাম, কিতাব তা খুলে দেখায়। দুটো কথা একসঙ্গেই চলে। তবে এই স্পষ্টতা ধরা দেয় তার কাছে, যে পড়ে আর ভাবে। পাশ দিয়ে চলে যাওয়া লোকের কাছে নয়। তাই কাহিনি শুরুর আগেই আমাকে জিজ্ঞেস করা হচ্ছে, আমি কীভাবে শুনব। আমি কি কুরআনের কাছে আসি শুধু একটা গল্পের জন্য, নাকি কুরআন আমার কাছে কী চায় তা জানতে?",
+    "pointsEn": [
+      "When I open the Qur'an, do I come ready to reflect, or only to get through the page?",
+      "Can I leave what I do not understand, like these three letters, with Allah, without feeling that the whole Book has become unclear to me?",
+      "Which part of the Qur'an have I treated as clear only in part, taking what suits me and leaving the rest?",
+      "After I read a story in the Qur'an, what one thing do I take from it to change in myself?",
+      "Is there a matter of lawful and unlawful in my life that the Qur'an has already made plain, which I still treat as unclear?"
+    ],
+    "pointsBn": [
+      "কুরআন খুললে আমি কি ভাবার জন্য প্রস্তুত হয়ে বসি, নাকি শুধু পাতাটা শেষ করতে চাই?",
+      "এই তিন হরফের মতো যা বুঝি না, তা কি আমি আল্লাহর কাছে ছেড়ে দিতে পারি, পুরো কিতাবটাই অস্পষ্ট মনে না করে?",
+      "কুরআনের কোন অংশকে আমি আংশিক স্পষ্ট বলে ধরে নিয়েছি, যেটুকু মনের মতো সেটুকু নিয়ে বাকিটা ফেলে রেখে?",
+      "কুরআনের কোনো কাহিনি পড়ার পর নিজের মধ্যে বদলানোর মতো অন্তত একটা জিনিস কি আমি সঙ্গে নিয়ে উঠি?",
+      "আমার জীবনে হালাল-হারামের এমন কোনো বিষয় কি আছে, যা কুরআন আগেই পরিষ্কার করে দিয়েছে, অথচ আমি এখনো অস্পষ্ট বলে ধরে রেখেছি?"
+    ],
+    "lessonEn": "The Qur'an is clear to those who read it to reflect. Leave what is hidden with Allah, and take from every story something to act on.",
+    "lessonBn": "যে ভেবে ভেবে পড়ে, কুরআন তার কাছে স্পষ্ট। যা গোপন, তা আল্লাহর কাছে ছেড়ে দিন, আর প্রতিটি কাহিনি থেকে আমল করার মতো কিছু নিয়ে নিন।"
   }
 };
 
