@@ -47733,6 +47733,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Faith in the heart joined to righteous deeds is what Allah welcomes as His guests; live today as one expected at a feast prepared long before you arrive.",
     "lessonBn": "অন্তরের ঈমান আর তার সঙ্গে সৎ আমল, এরাই আল্লাহর মেহমান হয়। আজ এমনভাবে বাঁচুন, যেন আপনার পৌঁছানোর বহু আগে থেকে সাজানো এক ভোজে আপনার অপেক্ষা চলছে।"
+  },
+  "18:97": {
+    "reflectionEn": "Eight Arabic words, and the people who had been ruining the land have run out of ways in. They could not climb the wall, for it stood too high and smooth, and they could not bore through it, for it was too thick and strong. The verse even says it in two shapes, a lighter verb for the climbing and a fuller one for the tunnelling, as if the harder task needed the heavier word. Many hands had carried the iron, worked the bellows and poured the molten metal; now the work simply holds. Yet in the next verse its builder calls it a mercy from his Lord, not a monument to himself. What have I built well, and to whom do I credit it?",
+    "reflectionBn": "আরবিতে মাত্র আটটি শব্দ, আর যারা দেশে অশান্তি ছড়াত, তাদের ঢোকার সব পথ বন্ধ। প্রাচীর বেয়ে উপরে উঠতে পারেনি, কারণ তা ছিল অনেক উঁচু আর মসৃণ। নিচ দিয়ে ফুটো করতেও পারেনি, কারণ তা ছিল পুরু আর মজবুত। আয়াতটি কথাটা বলে দুই চেহারায়: ওঠার বেলায় হালকা ক্রিয়া, খোঁড়ার বেলায় পূর্ণ ক্রিয়া, যেন কঠিন কাজের জন্য ভারী শব্দই মানায়। অনেক হাত লোহা বয়ে এনেছিল, হাপরে দম দিয়েছিল, গলানো ধাতু ঢেলেছিল। এখন সেই কাজ শুধু টিকে আছে। তবু পরের আয়াতেই নির্মাতা একে বলেন তাঁর প্রতিপালকের রহমত, নিজের কীর্তি নয়। আমি কী যত্ন করে গড়েছি, আর তার কৃতিত্ব আমি কাকে দিই?",
+    "pointsEn": [
+      "Which danger to my faith or my family have I left without any barrier, hoping it will simply go away?",
+      "When something I worked hard on holds firm, is my first thought my own skill or Allah's mercy?",
+      "Do I finish my work at the top and at the base alike, or leave a weak spot I hope no one will find?",
+      "Am I willing to build properly even the parts of a task that no one will ever inspect?",
+      "Every wall has an appointed end. What am I leaning on as if it will stand forever?"
+    ],
+    "pointsBn": [
+      "আমার ঈমান বা পরিবারের কোন বিপদের সামনে আমি কোনো দেয়াল তুলিনি, এই আশায় যে তা নিজে থেকেই চলে যাবে?",
+      "অনেক খেটে গড়া কিছু যখন মজবুত হয়ে টিকে থাকে, আমার প্রথম ভাবনা কি নিজের দক্ষতা, নাকি আল্লাহর রহমত?",
+      "কাজের উপরের দিক আর নিচের ভিত, দুটোই কি আমি সমান যত্নে শেষ করি? নাকি এমন দুর্বল জায়গা রেখে দিই, যা কেউ খুঁজে পাবে না বলে আশা করি?",
+      "কাজের যে অংশ কেউ কোনোদিন খুলে দেখবে না, সেটাও কি আমি ঠিকঠাক গড়তে রাজি?",
+      "প্রতিটি দেয়ালের একটা নির্ধারিত শেষ আছে। কোন জিনিসের উপর আমি এমনভাবে ভর দিয়ে আছি, যেন তা চিরকাল দাঁড়িয়ে থাকবে?"
+    ],
+    "lessonEn": "Build your defences with full care and strength, then credit their holding to Allah's mercy, remembering that every wall stands only for the time He has set.",
+    "lessonBn": "নিজের সুরক্ষা পুরো যত্ন আর শক্তি দিয়ে গড়ুন, তারপর তা টিকে থাকার কৃতিত্ব দিন আল্লাহর রহমতকে। মনে রাখুন, প্রতিটি দেয়াল দাঁড়িয়ে থাকে কেবল তাঁর ঠিক করা সময় পর্যন্ত।"
   }
 };
 

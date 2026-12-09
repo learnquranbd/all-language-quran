@@ -7415,6 +7415,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:97": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Things They Could Not Do",
+          "bn": "যে দুটি কাজ তারা পারেনি"
+        },
+        "p": [
+          {
+            "en": "Fa-ma sta'u an yazharuhu wa-ma stata'u lahu naqba: so they were not able to get over it, nor were they able to pierce it. Eight Arabic words close the building scene. In 18:96 Dhul-Qarnayn had the blocks of iron stacked until they levelled the gap between the two mountain sides, had the bellows blown until the iron glowed like fire, and poured molten metal over it. This verse turns from the wall to the people it was raised against.",
+            "bn": "ফামাসত্বাউ আঁই ইয়াযহারূহু ওয়ামাসতাত্বাউ লাহু নাকবা: তারা তা পেরিয়ে উঠতে পারল না, আর তাতে ছিদ্রও করতে পারল না। আরবিতে আটটি শব্দ, আর এখানেই নির্মাণের দৃশ্য শেষ। ১৮:৯৬ আয়াতে যুলকারনাইন লোহার খণ্ড স্তূপ করিয়েছিলেন, যতক্ষণ না দুই পাহাড়ের মাঝের ফাঁক সমান হয়ে যায়। তারপর হাপরে দম দেওয়ালেন, লোহা আগুনের মতো লাল হলো, আর তিনি তার উপর গলানো ধাতু ঢেলে দিলেন। এবার আয়াতের নজর প্রাচীর থেকে সরে যায় তাদের দিকে, যাদের ঠেকাতে তা উঠেছিল।"
+          },
+          {
+            "en": "The subject is Ya'juj and Ma'juj (Gog and Magog), whom the people of the pass had named in 18:94. At-Tabari makes the sense explicit: Ya'juj and Ma'juj were unable to mount the radm that Dhul-Qarnayn had made a barrier between them and the people on the near side, so as to stand on top of it and come down from it upon those people. The words that follow belong to Dhul-Qarnayn himself, in 18:98, and turn the whole achievement towards his Lord; this article leaves them to that verse.",
+            "bn": "এখানে কর্তা ইয়াজুজ ও মাজুজ, ১৮:৯৪ আয়াতে গিরিপথের লোকেরা যাদের নাম নিয়েছিল। তাবারী অর্থটা খুলে বলেন। যুলকারনাইন যে রাদম তাদের আর এপারের মানুষের মাঝে আড়াল করে দিয়েছিলেন, ইয়াজুজ-মাজুজ তার মাথায় চড়তে পারেনি। পারলে তারা উপরে দাঁড়িয়ে সেখান থেকে মানুষের উপর নেমে আসত। এর পরের কথাগুলো যুলকারনাইনের নিজের, ১৮:৯৮ আয়াতে। সেখানে তিনি গোটা কীর্তির কৃতিত্ব দেন তাঁর প্রতিপালককে। সে আলোচনা ওই আয়াতের জন্যই তোলা থাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Over the Top, From Beneath",
+          "bn": "মাথার উপর দিয়ে, নিচ দিয়ে"
+        },
+        "p": [
+          {
+            "en": "The first verb is yazharuhu. At-Tabari explains it from ordinary speech: one says zahara fulan fawqa al-bayt when a man has climbed onto the top of a house, and from the same root people say zahara fulan 'ala fulan when one man has overpowered another and got above him. Qatada and Ibn Jurayj, in the reports at-Tabari gathers, both gloss the words as an yartaquhu, to scale it, and Ibn Jurayj also as ya'luhu, to rise above it.",
+            "bn": "প্রথম ক্রিয়াটি ইয়াযহারূহু। তাবারী এর অর্থ বোঝান মানুষের রোজকার কথা দিয়ে। কেউ ঘরের ছাদে উঠে গেলে আরবরা বলে, যাহারা ফুলান ফাওকাল বাইত। একই ধাতু থেকে বলা হয়, যাহারা ফুলান আলা ফুলান, যখন একজন আরেকজনকে কাবু করে তার উপরে উঠে যায়। তাবারীর সংকলিত বর্ণনায় কাতাদা ও ইবন জুরাইজ দুজনেই শব্দটির ব্যাখ্যা দেন আঁই ইয়ারতাকূহু, অর্থাৎ বেয়ে ওঠা। ইবন জুরাইজ আরেক বর্ণনায় বলেন ইয়া'লূহু, অর্থাৎ তার উপরে উঠে যাওয়া।"
+          },
+          {
+            "en": "One report stands a little apart. In a chain through 'Abd ar-Razzaq from Ma'mar, at-Tabari has Qatada explain the same words as 'they were not able to pull it out', as though the verb meant removing the barrier rather than mounting it; another chain from Ma'mar gives Qatada's 'to scale it'. At-Tabari records both without comment. The second phrase is plainer. Naqb is a hole bored into something, and Qatada and Ibn Jurayj both say where: from below. Ibn Kathir joins the two in one line: they could not climb on top of the barrier, nor pierce it from beneath.",
+            "bn": "একটি বর্ণনা একটু আলাদা। আবদুর রাযযাক থেকে মা'মারের সূত্রে তাবারী কাতাদার ব্যাখ্যা আনেন: তারা তা উপড়ে ফেলতে পারেনি। যেন ক্রিয়াটির মানে প্রাচীরে চড়া নয়, প্রাচীর সরিয়ে ফেলা। মা'মারের আরেক সূত্রে কাতাদার কথা আবার সেই বেয়ে ওঠাই। তাবারী দুটিই রেখেছেন, কোনো মন্তব্য করেননি। দ্বিতীয় অংশটি সহজ। নাকব মানে কোনো কিছুর গায়ে খোঁড়া ছিদ্র। কোথায় ছিদ্র, কাতাদা ও ইবন জুরাইজ দুজনেই তা বলে দেন: নিচ দিয়ে। ইবন কাসীর দুটোকে এক বাক্যে জুড়ে দেন: তারা প্রাচীরের উপরে উঠতে পারেনি, নিচ থেকে ছিদ্রও করতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too High, Too Thick",
+          "bn": "বেশি উঁচু, বেশি পুরু"
+        },
+        "p": [
+          {
+            "en": "Why could they do neither? The commentators answer from the wall itself, and they answer in pairs. The Muyassar: they could not get on top because of its height and smoothness, and could not bore through because of the distance across it and its strength. Al-Baghawi: they could not rise over it for its tallness and smoothness, nor pierce it from below for its hardness and solidity. As-Sa'di: they had no power to climb it because of its height, and none to pierce it because of how firmly and strongly it was made.",
+            "bn": "কোনোটাই তারা পারল না কেন? তাফসীরকারেরা জবাব দেন প্রাচীরের গঠন দেখিয়ে, আর জবাব দেন জোড়ায় জোড়ায়। মুয়াসসার বলে, উঁচু আর মসৃণ বলে তারা উপরে উঠতে পারেনি, আর চওড়ায় বিশাল ও মজবুত বলে ভেদ করতে পারেনি। বাগাভী বলেন, লম্বা আর মসৃণ বলে উপরে উঠতে পারেনি, শক্ত আর কঠিন বলে নিচ দিয়ে ছিদ্র করতে পারেনি। সা'দীর কথায়, উচ্চতার কারণে তাতে চড়ার সাধ্য তাদের ছিল না। আর এত পোক্ত ও মজবুত করে গড়া যে ছিদ্র করার ক্ষমতাও ছিল না।"
+          },
+          {
+            "en": "Al-Qurtubi gives the fullest picture. The wall was smooth and flush with the mountain, and the mountain was too high for anyone to attempt; and it could not be pierced because of its breadth and strength. He adds a figure for its height and, introduced with 'it is reported' and traced to Wahb ibn Munabbih, figures for its length and breadth. Nothing in this article rests on those reports. What the commentators agree on is enough: the wall defeated both approaches, the upward and the inward.",
+            "bn": "সবচেয়ে পূর্ণ ছবি দেন কুরতুবী। প্রাচীরটি ছিল মসৃণ, পাহাড়ের সঙ্গে সমান হয়ে মিশে গিয়েছিল। আর পাহাড় এত উঁচু যে কেউ তাতে ওঠার কথা ভাবতেও পারে না। চওড়া আর মজবুত বলে ছিদ্র করাও সম্ভব ছিল না। তিনি এর উচ্চতার একটি মাপও দেন। দৈর্ঘ্য আর প্রস্থের মাপ আনেন 'বর্ণিত আছে' বলে, ওয়াহব ইবন মুনাব্বিহের সূত্রে। এ লেখার কোনো কথা সেসব বর্ণনার উপর দাঁড়িয়ে নেই। তাফসীরকারেরা যেখানে একমত, সেটুকুই যথেষ্ট: উপর দিক আর ভেতর দিক, দুই পথেই প্রাচীর তাদের হারিয়ে দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Lighter by One Letter",
+          "bn": "এক অক্ষর হালকা একটি ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The verse says 'they were not able' twice, in two shapes. The first is sta'u, without the ta; the second is stata'u, the full form. Ibn Kathir gives the reason briefly: since getting on top of the wall was easier than piercing it, the verse matched each with what suited it. The lighter verb carries the lighter task, and the fuller verb the heavier. The English abridgement of his tafsir puts the point as varying forms of the verb that reflect the difficulty of the action referred to.",
+            "bn": "'তারা পারল না' কথাটা আয়াতে দুবার এসেছে, দুই চেহারায়। প্রথমবার ইসত্বাউ, তা অক্ষরটি ছাড়া। দ্বিতীয়বার ইসতাত্বাউ, পূর্ণ রূপে। ইবন কাসীর কারণটা বলেন সংক্ষেপে। প্রাচীর ভেদ করার চেয়ে তার উপরে ওঠা সহজ ছিল, তাই প্রত্যেক কাজের সঙ্গে আয়াত মিলিয়ে দিয়েছে তার উপযোগী শব্দ। হালকা কাজের ভার বইছে হালকা ক্রিয়া, ভারী কাজের ভার পূর্ণ ক্রিয়া। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ কথাটা বলে এভাবে: ক্রিয়ার ভিন্ন ভিন্ন রূপ কাজটির কাঠিন্য ফুটিয়ে তোলে।"
+          },
+          {
+            "en": "The grammarians asked a different question: where did the letter go? At-Tabari records that they differed. Some Basran grammarians said the Arabs do say isṭā'a, yasṭī'u, meaning istaṭā'a, yastaṭī'u, dropping the ta where it meets the ṭa because the two are pronounced at the same point. Some, they added, drop the ṭa instead and say istā'a. Others take it as asṭā'a, a verb of the same pattern as aṭā'a, with the sin added in compensation. A Kufan grammarian said simply that this was a word used so often that it was shortened.",
+            "bn": "ব্যাকরণবিদেরা প্রশ্ন তুলেছেন অন্যভাবে: অক্ষরটা গেল কোথায়? তাবারী জানান, এ নিয়ে তাঁদের মতভেদ আছে। বসরার কয়েকজন ব্যাকরণবিদ বলেন, আরবরা ইসতাত্বাআ-র জায়গায় ইসত্বাআ বলেই থাকে। তা আর ত্বা একসঙ্গে এলে তা বাদ পড়ে, কারণ দুটির উচ্চারণস্থল এক। তাঁদের মতে কেউ কেউ আবার ত্বা ফেলে দিয়ে বলে ইস্তাআ। অন্যরা একে ধরেন আসত্বাআ হিসেবে, আত্বাআ-র ছাঁচের ক্রিয়া, যেখানে সীন যোগ হয়েছে ক্ষতিপূরণ হিসেবে। কুফার এক ব্যাকরণবিদের কথা আরও সোজা: শব্দটা এত বেশি ব্যবহার হয়েছে যে ছোট হয়ে গেছে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same range of answers without naming the schools. It may be a dialect form with the meaning of istaṭā'u; or istaṭā'u itself became so common in Arab speech that some dropped its ta; and some dropped the ṭa instead, saying istā'a, yastī'u, which he calls a well-known dialect. These explanations do not compete with Ibn Kathir's. The grammarians account for how the shortened form exists in the language at all; Ibn Kathir accounts for why the verse sets the short and the full side by side.",
+            "bn": "কুরতুবী একই রকম ব্যাখ্যাগুলো দেন, কোনো ঘরানার নাম না নিয়ে। হতে পারে এটি একটি আঞ্চলিক রূপ, অর্থ ইসতাত্বাউ-ই। অথবা ইসতাত্বাউ শব্দটাই আরবদের মুখে এত চলেছে যে কেউ কেউ এর তা অক্ষরটি ফেলে দিয়েছে। আবার কেউ ত্বা ফেলে দিয়ে বলেছে ইস্তাআ, ইয়াস্তীউ। এটাকে তিনি প্রসিদ্ধ আঞ্চলিক রূপ বলেন। এসব ব্যাখ্যা ইবন কাসীরের কথার প্রতিদ্বন্দ্বী নয়। ব্যাকরণবিদেরা দেখান, ছোট রূপটি ভাষায় এল কীভাবে। আর ইবন কাসীর দেখান, আয়াত ছোট আর পূর্ণ রূপ পাশাপাশি রাখল কেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Light, Read Doubled",
+          "bn": "হালকা পাঠ, দ্বিত্বের পাঠ"
+        },
+        "p": [
+          {
+            "en": "The reciters differ on the first verb as well. Al-Qurtubi notes that the majority read fa-ma sta'u with a light ṭa. Al-Baghawi reports, without comment, that Hamza read it with a doubled ṭa, merging the ta of the verb pattern into the ṭa. Al-Qurtubi likewise says that Hamza alone read it so, as though he intended istaṭā'u and then assimilated the ta. He then adds a verdict of his own: he calls the reading weak in its grammatical grounds, and quotes Abu 'Ali saying that it is not permissible.",
+            "bn": "প্রথম ক্রিয়াটির পাঠেও কারিদের মধ্যে পার্থক্য আছে। কুরতুবী জানান, অধিকাংশ কারি ফামাসত্বাউ পড়েন হালকা ত্বা দিয়ে। বাগাভী কোনো মন্তব্য ছাড়াই উল্লেখ করেন, হামযা পড়েছেন দ্বিত্বযুক্ত ত্বা দিয়ে, ক্রিয়ার ছাঁচের তা-কে ত্বা-র মধ্যে মিশিয়ে দিয়ে। কুরতুবীও বলেন, একমাত্র হামযাই এভাবে পড়েছেন। যেন তিনি ইসতাত্বাউ বোঝাতে চেয়েছেন, তারপর তা-কে ত্বা-র সঙ্গে মিলিয়ে দিয়েছেন। এরপর কুরতুবী নিজের একটি রায়ও যোগ করেন। তাঁর মতে ব্যাকরণের দিক থেকে এ পাঠের যুক্তি দুর্বল। সঙ্গে আবু আলীর কথাও আনেন: এ পাঠ জায়েয নয়।"
+          },
+          {
+            "en": "Those are al-Qurtubi's and Abu 'Ali's judgements, reported here as theirs; this article passes no judgement of its own on any reading. Al-Qurtubi also records that al-A'mash read istaṭā'u, with the ta, in both places, which removes the contrast between the two verbs altogether. The pairing of light and full is the majority reading, as al-Qurtubi says, and the sense of the verse, two ways in and both of them closed, does not change in any reading reported here.",
+            "bn": "এ রায় কুরতুবী ও আবু আলীর, এখানে তাঁদের কথা হিসেবেই তুলে ধরা হলো। কোনো পাঠ নিয়ে এ লেখা নিজে কোনো রায় দেয় না। কুরতুবী আরও জানান, আ'মাশ দুই জায়গাতেই পড়েছেন তা-সহ ইসতাত্বাউ। তাতে দুই ক্রিয়ার পার্থক্যটাই আর থাকে না। হালকা আর পূর্ণ রূপের এই জোড়া অধিকাংশ কারির পাঠ, কুরতুবী যেমন বলেছেন। আর আয়াতের মর্ম এখানে উল্লেখ করা কোনো পাঠেই বদলায় না: ঢোকার দুটি পথ, দুটিই বন্ধ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Raised in Doubt",
+          "bn": "যে বর্ণনা নিয়ে সংশয়"
+        },
+        "p": [
+          {
+            "en": "The real dispute around this verse concerns a narration. Ibn Kathir reports that Imam Ahmad relays, from Qatada through Abu Rafi' from Abu Hurayra (RA), a report raised to the Prophet ﷺ about Ya'juj and Ma'juj digging at the barrier before their release; Ibn Majah and at-Tirmidhi carry it by the same route through Qatada. On the page of at-Tirmidhi's collection fetched for this article, he calls it hasan gharib and says it is known only from this one route; Ibn Kathir quotes him as saying gharib. Al-Qurtubi relays it through Yahya ibn Sallam.",
+            "bn": "এ আয়াত ঘিরে আসল বিতর্ক একটি বর্ণনা নিয়ে। ইবন কাসীর জানান, ইমাম আহমাদ কাতাদা থেকে, আবু রাফি'র মাধ্যমে আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। বিষয়: মুক্তি পাওয়ার আগে ইয়াজুজ-মাজুজের প্রাচীর খোঁড়া। ইবন মাজাহ ও তিরমিযীও কাতাদার একই সূত্রে তা এনেছেন। এ লেখার জন্য তিরমিযীর সংকলনের যে পাতা দেখা হয়েছে, সেখানে তিনি একে হাসান গরীব বলেন, আর জানান শুধু এই একটি সূত্রেই এটি পরিচিত। ইবন কাসীর অবশ্য তাঁর কথা উদ্ধৃত করেন শুধু 'গরীব' বলে। কুরতুবী বর্ণনাটি আনেন ইয়াহইয়া ইবন সাল্লামের সূত্রে।"
+          },
+          {
+            "en": "Ibn Kathir's own verdict is careful. Its chain, he says, is strong, but there is something objectionable in its being raised to the Prophet ﷺ, because the apparent sense of the verse is that they could neither mount the wall nor pierce it, for the firmness, hardness and strength of its building. He then notes that something similar is reported from Ka'b al-Ahbar, judges that a sound line to take, and suggests that Abu Hurayra, who often sat with Ka'b and talked with him, may have taken it from him, and that a narrator then mistook it for the Prophet's word.",
+            "bn": "ইবন কাসীর নিজে রায় দেন সাবধানে। তাঁর মতে সনদটি মজবুত, কিন্তু একে নবী ﷺ-এর কথা বলে চালানোয় আপত্তির জায়গা আছে। কারণ আয়াতের বাহ্যিক অর্থ হলো, প্রাচীর এত পোক্ত, শক্ত আর মজবুত করে গড়া যে তারা তার উপরেও উঠতে পারেনি, ছিদ্রও করতে পারেনি। এরপর তিনি জানান, কা'ব আল-আহবার থেকেও এমন কিছু বর্ণিত আছে, আর তাঁর মতে এ দিকটাই যুক্তিসঙ্গত। তাঁর অনুমান, আবু হুরায়রা (রাঃ) প্রায়ই কা'বের সঙ্গে বসতেন, কথা বলতেন। হয়তো তাঁর কাছ থেকেই কথাটা নিয়েছিলেন। পরে কোনো বর্ণনাকারী ভুল করে একে নবী ﷺ-এর কথা মনে করেছেন।"
+          },
+          {
+            "en": "This article therefore names the narration and its subject and quotes none of it. Words attributed to the Prophet ﷺ that a leading commentator doubts were his, and that their own collector grades gharib, are not words to build a lesson on, whatever one finally concludes about them. What the verse itself says is not in doubt: they could not climb the barrier, and they could not pierce it.",
+            "bn": "তাই এ লেখা বর্ণনাটির নাম আর বিষয় জানায়, এর কোনো অংশ উদ্ধৃত করে না। যে কথা নবী ﷺ-এর বলে দাবি করা হয়, অথচ একজন বড় তাফসীরকার সন্দেহ করেন তা আদৌ তাঁর কি না, আর সংকলক নিজেই যাকে গরীব বলেন, শেষ পর্যন্ত এ নিয়ে যে সিদ্ধান্তেই পৌঁছানো হোক, তার উপর কোনো শিক্ষা দাঁড় করানো চলে না। আয়াত নিজে যা বলে, তাতে কোনো সংশয় নেই: তারা প্রাচীরে চড়তে পারেনি, ছিদ্রও করতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding Verse and Report Together",
+          "bn": "আয়াত আর বর্ণনা একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Not every scholar shared Ibn Kathir's doubt. Ma'arif al-Qur'an reports that Ibn Hajar, in Fath al-Bari, cites the same narration through 'Abd ibn Humayd and Ibn Hibban as well, notes that all of them run through Qatada and that some of its narrators are among al-Bukhari's authorities, and entertains no doubt that it is the Prophet's ﷺ word. Ma'arif also reports that Ibn Kathir himself, in al-Bidayah wa an-Nihayah, set out how verse and report could stand together if the narration is held to be free of a narrator's error and truly raised.",
+            "bn": "ইবন কাসীরের এ সংশয় সব আলেমের ছিল না। মাআরিফুল কুরআন জানায়, ইবন হাজার ফাতহুল বারীতে একই বর্ণনা আবদ ইবন হুমাইদ ও ইবন হিব্বানের সূত্রেও উল্লেখ করেছেন। তিনি দেখিয়েছেন, সব সূত্রই কাতাদা হয়ে এসেছে, আর এর কয়েকজন বর্ণনাকারী বুখারীর নির্ভরযোগ্য রাবিদের অন্তর্ভুক্ত। বর্ণনাটি যে নবী ﷺ-এর কথা, এ নিয়ে তাঁর কোনো সন্দেহ ছিল না। মাআরিফুল কুরআন আরও জানায়, ইবন কাসীর নিজেও আল-বিদায়া ওয়ান-নিহায়ায় দেখিয়েছেন, বর্ণনাটি যদি বর্ণনাকারীর ভুলমুক্ত হয় এবং সত্যিই নবী ﷺ পর্যন্ত পৌঁছায়, তাহলে আয়াত আর বর্ণনা কীভাবে একসঙ্গে টিকে থাকে।"
+          },
+          {
+            "en": "Two such ways are given. The first separates the times: the verse speaks of the wall as Dhul-Qarnayn left it, and the digging the narration describes would begin only as the hour of their emergence draws near. The second looks at the word naqb: it means a hole that goes right through, and Ma'arif notes that the narration does not have them break right through before their time. On either view, verse and report would be describing different things. This article grades the narration in neither direction.",
+            "bn": "এমন দুটি পথ দেখানো হয়েছে। প্রথমটি সময় আলাদা করে। আয়াত বলছে যুলকারনাইন প্রাচীরটি যে অবস্থায় রেখে গিয়েছিলেন, তার কথা। আর বর্ণনায় যে খোঁড়াখুঁড়ির কথা, তা শুরু হবে তাদের বেরিয়ে আসার সময় কাছে এলে। দ্বিতীয়টি নাকব শব্দের দিকে তাকায়। নাকব মানে এমন ছিদ্র, যা এপার-ওপার চলে যায়। মাআরিফুল কুরআন মনে করিয়ে দেয়, নির্ধারিত সময়ের আগে বর্ণনাটিও তাদের এপার-ওপার ছিদ্র করতে দেয় না। যে মতই ধরা হোক, আয়াত আর বর্ণনা তখন ভিন্ন দুটি বিষয়ের কথা বলে। এ লেখা নিজে বর্ণনাটির কোনো মান নির্ধারণ করে না।"
+          },
+          {
+            "en": "Ibn Kathir supports his own reading with the narration of Zaynab bint Jahsh (RA), which he says al-Bukhari and Muslim both record; this series quotes it at 18:96 and 18:99 and does not repeat it here. He adds a shorter one from Abu Hurayra (RA), which al-Bukhari records: 'Allah has made an opening in the wall of the Gog and Magog (people) like this, and he made with his hand (with the help of his fingers).' (Sahih al-Bukhari 3347). The Arabic says he formed ninety with his hand. Neither narration was said about this verse.",
+            "bn": "ইবন কাসীর নিজের মতের পক্ষে আনেন যায়নাব বিনতে জাহশ (রাঃ)-এর বর্ণনা। তাঁর ভাষ্যে বুখারী ও মুসলিম দুজনেই সেটি এনেছেন। এ সিরিজ ১৮:৯৬ ও ১৮:৯৯ আয়াতে বর্ণনাটি উদ্ধৃত করেছে, এখানে আর তার পুনরাবৃত্তি নেই। এর সঙ্গে তিনি আবু হুরায়রা (রাঃ)-এর একটি ছোট বর্ণনা যোগ করেন, যা বুখারী এনেছেন: নবী ﷺ বলেছেন, 'আল্লাহ ইয়াজুজ-মাজুজের প্রাচীরে এতটুকু ফাঁক খুলে দিয়েছেন', আর তিনি হাতের আঙুল দিয়ে নব্বইয়ের চিহ্ন বানালেন (আমাদের অনুবাদ) (সহীহ বুখারী ৩৩৪৭)। এ দুটির কোনোটিই এ আয়াত প্রসঙ্গে বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Built Well, Held by Mercy",
+          "bn": "মজবুত গাঁথুনি, রহমতে টিকে থাকা"
+        },
+        "p": [
+          {
+            "en": "A plain word on whom this verse describes. Ya'juj and Ma'juj are the people the Qur'an names in this story and again in 21:96. The verse describes what the text describes, a barrier they could neither climb nor pierce, and it licenses nothing against any nation, ethnicity or community living today. The commentators read for this article locate no wall on a map and pin the name on no living people, and this article does neither.",
+            "bn": "এ আয়াত কাদের কথা বলছে, সে বিষয়ে সোজা কথা। ইয়াজুজ-মাজুজ সেই জাতি, যাদের নাম কুরআন এ কাহিনিতে নিয়েছে, আবার নিয়েছে ২১:৯৬ আয়াতে। আয়াতটি কেবল তা-ই বর্ণনা করে, যা পাঠে আছে: এমন এক প্রাচীর, যা তারা বেয়ে উঠতে পারেনি, ছিদ্রও করতে পারেনি। আজকের কোনো জাতি, গোষ্ঠী বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এ লেখার জন্য পড়া তাফসীরগুলো মানচিত্রে কোনো প্রাচীর চিহ্নিত করে না, কোনো জীবিত জাতির গায়ে এ নামও লাগায় না। এ লেখাও তা করে না।"
+          },
+          {
+            "en": "What the verse leaves for reflection is quieter than the debate around it. A wall raised by many hands, from iron, fire and molten metal, did what it was built to do: its height defeated climbing and its depth defeated digging. The work had been done thoroughly, at the top and at the base. Yet in the very next verse its builder does not call it his achievement. He calls it a mercy from his Lord, and he knows it has an appointed end. Strength built with care and credited to Allah is the pairing this passage teaches.",
+            "bn": "এ আয়াত ভাবনার জন্য যা রেখে যায়, তা বিতর্কের চেয়ে অনেক শান্ত। অনেক হাতে লোহা, আগুন আর গলানো ধাতু দিয়ে তোলা প্রাচীর ঠিক সেই কাজটাই করেছে, যার জন্য তাকে গড়া হয়েছিল। উচ্চতা ঠেকিয়েছে বেয়ে ওঠা, পুরুত্ব ঠেকিয়েছে খোঁড়াখুঁড়ি। কাজটা হয়েছিল পুরো যত্নে, মাথায় যেমন, ভিতেও তেমন। তবু ঠিক পরের আয়াতে নির্মাতা একে নিজের কীর্তি বলেন না। বলেন, এ আমার প্রতিপালকের রহমত। আর তিনি জানেন, এর একটা নির্ধারিত শেষ আছে। যত্নে গড়া শক্তি, আর তার কৃতিত্ব আল্লাহকে দেওয়া: এ অংশ এই জোড়াটাই শেখায়।"
+          },
+          {
+            "en": "So a reader can put two questions to the walls in his own life. Was it built properly, with no low top and no thin base left for someone to find? And when it holds, whose mercy does he say it is? The barrier of Dhul-Qarnayn stood because Allah willed it to stand, and it stands only until His promise comes. Every protection a person relies on is like that: a household's habits, a community's safeguards, his own resolve. Each is worth building with full effort, and none is to be trusted as though it were his own.",
+            "bn": "তাই পাঠক নিজের জীবনের দেয়ালগুলোকে দুটি প্রশ্ন করতে পারেন। দেয়ালটা কি ঠিকমতো গড়া হয়েছে? মাথা কি এত নিচু, বা ভিত কি এত পাতলা রয়ে গেছে, যে কেউ খুঁজে পেয়ে যাবে? আর যখন তা টিকে থাকে, তখন তিনি কার রহমতের কথা বলেন? যুলকারনাইনের প্রাচীর দাঁড়িয়ে ছিল কারণ আল্লাহ চেয়েছিলেন, আর তাঁর ওয়াদা আসা পর্যন্তই তা দাঁড়িয়ে থাকবে। মানুষ যে সুরক্ষার উপর ভরসা করে, তার সবই এমন: ঘরের ভালো অভ্যাস, সমাজের রক্ষাকবচ, নিজের দৃঢ় সংকল্প। প্রতিটি পুরো পরিশ্রমে গড়ার যোগ্য। কিন্তু কোনোটাকেই নিজের সম্পদ ভেবে নিশ্চিন্ত হওয়া চলে না।"
+          }
+        ]
+      }
+    ]
+  },
   "18:99": {
     "sections": [
       {
