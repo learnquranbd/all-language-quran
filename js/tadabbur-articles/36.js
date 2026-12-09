@@ -2067,6 +2067,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sun Joins the Signs",
+          "bn": "নিদর্শনের সারিতে সূর্য"
+        },
+        "p": [
+          {
+            "en": "The signs in this passage began with the dead earth brought to life (36:33) and moved to the night, from which the day is stripped away (36:37). Now the sun is named: wa-sh-shamsu tajri li-mustaqarrin laha, and the sun runs toward a resting place of its own. A closing sentence follows: dhalika taqdiru al-'Azizi al-'Alim, that is the measuring of the Mighty, the Knowing. The verse has eight words. The moon's stations come next (36:39), and 36:40 says how the two lights keep apart.",
+            "bn": "এ অংশের নিদর্শনগুলো শুরু হয়েছে মৃত যমীনকে জীবিত করার কথা দিয়ে (৩৬:৩৩), তারপর এসেছে রাত, যা থেকে দিনকে খুলে নেওয়া হয় (৩৬:৩৭)। এবার নাম এল সূর্যের: ওয়াশ শামসু তাজরী লিমুস্তাকাররিল লাহা, আর সূর্য ছুটে চলে তার নিজের এক বিশ্রামস্থলের দিকে। তারপর সমাপ্তির বাক্য: যালিকা তাকদীরুল আযীযিল আলীম, এ হলো মহাপরাক্রমশালী, সর্বজ্ঞের নির্ধারণ। পুরো আয়াতে আটটি শব্দ। এর পরেই আসে চাঁদের মনযিলের কথা (৩৬:৩৯), আর ৩৬:৪০ আয়াত বলে দুই আলো কীভাবে যার যার সীমায় থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi weighs how the sun enters the sentence. It may continue the earlier pattern, meaning: and a sign for them is the sun. It may be governed by an unstated verb that the next clause explains. Or it may open a new sentence, with tajri as its report: the sun is running. The Muyassar takes the first route, beginning its gloss with the words: and a sign for them is the sun, running to a resting place Allah measured for it, neither passing it nor falling short of it. As-Sa'di adds a word: it runs always.",
+            "bn": "সূর্য বাক্যে কীভাবে এসেছে, কুরতুবী তা যাচাই করেন। হতে পারে আগের ধারাটাই চলছে, অর্থাৎ: আর তাদের জন্য এক নিদর্শন হলো সূর্য। হতে পারে এর আগে কোনো অনুক্ত ক্রিয়া আছে, যার ব্যাখ্যা দেয় পরের অংশ। আবার হতে পারে এখান থেকে নতুন বাক্য শুরু, আর তাজরী জানায় তার অবস্থা: সূর্য চলমান। মুয়াসসার প্রথম পথটাই ধরে। তার ব্যাখ্যা শুরু হয় এভাবে: আর তাদের জন্য এক নিদর্শন হলো সূর্য, যা ছুটে চলে আল্লাহর মেপে দেওয়া বিশ্রামস্থলের দিকে, তা ছাড়িয়েও যায় না, তার আগে থেমেও যায় না। সা'দী জুড়ে দেন ছোট্ট একটি শব্দ: সে সবসময় চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Place of Rest, Time of Rest",
+          "bn": "বিশ্রামের স্থান, বিশ্রামের কাল"
+        },
+        "p": [
+          {
+            "en": "Mustaqarr comes from qarar, settling. Al-Qurtubi defines it as the place of settling, and he, at-Tabari and al-Baghawi all read the lam in li-mustaqarrin as ila: the sun runs to, or toward, its resting place. Ma'arif al-Qur'an notes that the word can name a place of rest or a time of rest, and can also mean the end point of a course even when another course begins straight after it, with no stillness between. That breadth is why the verse is read in more than a single way.",
+            "bn": "মুস্তাকার শব্দের মূলে আছে কারার, মানে থিতু হওয়া। কুরতুবী এর সংজ্ঞা দেন থিতু হওয়ার জায়গা। তিনি, তাবারী ও বাগাভী সবাই লিমুস্তাকাররিন-এর লাম পড়েন ইলা অর্থে: সূর্য চলে তার বিশ্রামস্থল পর্যন্ত, বা তার দিকে। মাআরিফুল কুরআন বলে, শব্দটি বিশ্রামের জায়গাও বোঝাতে পারে, বিশ্রামের সময়ও। আবার কোনো পথচলার শেষবিন্দুও বোঝাতে পারে, যদিও তার পরপরই কোনো বিরতি ছাড়া নতুন পথচলা শুরু হয়ে যায়। শব্দের এই প্রশস্ততার কারণেই আয়াতটির পাঠ একাধিক রকম।"
+          },
+          {
+            "en": "Ibn Kathir sets the question out directly: on the meaning of li-mustaqarrin laha there are two views. The first is the sun's resting place in space, which he places beneath the Throne. The second is its resting point in time, the end of its course when this world ends. At-Tabari, al-Baghawi and al-Qurtubi add a third, tied to the sun's yearly path. The commentators lean differently, and Ma'arif leans openly to the second. This article gives each view in its own sources' words and settles nothing between them.",
+            "bn": "ইবন কাসীর প্রশ্নটা সরাসরি সাজিয়ে দেন: লিমুস্তাকাররিল লাহা-র অর্থ নিয়ে দুটি মত। প্রথম মতে এটি স্থানগত বিশ্রামস্থল, আর তিনি তা রাখেন আরশের নিচে। দ্বিতীয় মতে এটি কালগত বিশ্রাম, অর্থাৎ দুনিয়া শেষ হওয়ার সময় তার চলার সমাপ্তি। তাবারী, বাগাভী ও কুরতুবী আরও একটি মত যোগ করেন, যা সূর্যের বছরব্যাপী পথের সঙ্গে জড়ানো। তাফসীরকারদের ঝোঁক ভিন্ন ভিন্ন দিকে, আর মাআরিফুল কুরআন খোলাখুলি দ্বিতীয় মতের দিকে ঝোঁকে। এ লেখা প্রতিটি মত তার নিজের উৎসের ভাষায় তুলে ধরবে, কোনোটির পক্ষে রায় দেবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Resting Place Beneath the Throne",
+          "bn": "আরশের নিচে তার বিশ্রামস্থল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the place sense as his own gloss: the sun runs to the place of its settling, and with that meaning, he says, came the report from the Messenger of Allah ﷺ. He then gives it with his chain from Abu Dharr al-Ghifari (RA), who was sitting with the Prophet ﷺ in the mosque when the sun set. Ibn Kathir's first view is the same. Al-Baghawi, whose own first gloss is the time sense, still writes that it is soundly established from the Prophet ﷺ that he said its resting place is beneath the Throne.",
+            "bn": "স্থানগত অর্থটাই তাবারীর নিজের ব্যাখ্যা: সূর্য চলে তার থিতু হওয়ার জায়গার দিকে। তিনি বলেন, আল্লাহর রাসূল ﷺ থেকে বর্ণনাও এসেছে এই অর্থেই। তারপর তিনি নিজের সনদে তা আনেন আবু যার গিফারী (রাঃ) থেকে, যিনি সূর্য ডোবার সময় মসজিদে নবী ﷺ-এর কাছে বসে ছিলেন। ইবন কাসীরের প্রথম মতও এটাই। বাগাভীর নিজের প্রথম ব্যাখ্যা কালগত অর্থে, তবু তিনি লেখেন, নবী ﷺ থেকে বিশুদ্ধভাবে প্রমাণিত যে তিনি বলেছেন, তার বিশ্রামস্থল আরশের নিচে।"
+          },
+          {
+            "en": "In his Sahih, number 4802, al-Bukhari gives a short wording that ends on the verse itself. Abu Dharr (RA) narrated: \"Once I was with the Prophet (ﷺ) in the mosque at the time of sunset. The Prophet (ﷺ) said, \"O Abu Dharr! Do you know where the sun sets?\" I replied, \"Allah and His Apostle know best.\" He said, \"It goes and prostrates underneath (Allah's) Throne; and that is Allah's Statement:-- 'And the sun runs on its fixed course for a term (decreed). And that is the decree of All-Mighty, the All-Knowing....'\"",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে ৪৮০২ নম্বরে একটি সংক্ষিপ্ত ভাষ্য আনেন, যা শেষ হয় এই আয়াতেই। আবু যার (রাঃ) বর্ণনা করেন: \"একবার সূর্য ডোবার সময় আমি মসজিদে নবী ﷺ-এর সঙ্গে ছিলাম। নবী ﷺ বললেন, 'হে আবু যার! তুমি কি জানো সূর্য কোথায় অস্ত যায়?' আমি বললাম, 'আল্লাহ ও তাঁর রাসূলই ভালো জানেন।' তিনি বললেন, 'সে গিয়ে (আল্লাহর) আরশের নিচে সিজদা করে। আর এটাই আল্লাহর বাণী: আর সূর্য চলে তার নির্দিষ্ট পথে, এক নির্ধারিত মেয়াদ পর্যন্ত। এ হলো মহাপরাক্রমশালী, সর্বজ্ঞের নির্ধারণ।'\""
+          },
+          {
+            "en": "The fuller form, number 3199, adds what follows. The sun prostrates beneath the Throne, asks leave and is given it, until a time comes when its prostration is not accepted and leave is refused; it is told to go back the way it came, and rises in the west. That form too closes with this verse. Muslim records the narration as well, number 159, including Abu Dharr's question about this verse and the answer that its resting place is under the Throne.",
+            "bn": "৩১৯৯ নম্বরের পূর্ণাঙ্গ ভাষ্যে পরের কথাও আছে। সূর্য আরশের নিচে সিজদা করে, অনুমতি চায়, অনুমতি পায়। একসময় এমন দিন আসবে, যখন তার সিজদা কবুল হবে না, অনুমতিও মিলবে না। তাকে বলা হবে, যেদিক থেকে এসেছ সেদিকে ফিরে যাও, আর সে পশ্চিম দিক থেকে উদিত হবে। এই ভাষ্যও শেষ হয় এই আয়াত দিয়ে। মুসলিমও হাদীসটি এনেছেন, ১৫৯ নম্বরে। তাতে আছে এই আয়াত নিয়ে আবু যার (রাঃ)-এর প্রশ্ন, আর জবাব: তার বিশ্রামস্থল আরশের নিচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Chains, Other Reports",
+          "bn": "আরও সূত্র, আরও বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir notes that al-Bukhari gives the narration in several places and that the rest of the six collections carry it, except Ibn Majah, by routes through al-A'mash. At-Tirmidhi records a version, number 3227, in which the sun asks leave to prostrate and is given it, and he grades it himself: hasan sahih. Al-Qurtubi quotes that grading. Muslim's longer version, also in al-Qurtubi, has the sun return again and again to its resting place under the Throne, with people noticing nothing unusual, until it is told to rise from where it set: the time when faith no longer benefits a soul that had not believed before.",
+            "bn": "ইবন কাসীর জানান, বুখারী হাদীসটি একাধিক জায়গায় এনেছেন, আর ইবন মাজাহ ছাড়া ছয়টি সংকলনের বাকিগুলোতেও তা আছে, আ'মাশের মাধ্যমে আসা বিভিন্ন সূত্রে। তিরমিযী ৩২২৭ নম্বরে একটি ভাষ্য আনেন, যেখানে সূর্য সিজদার অনুমতি চায় আর অনুমতি পায়। তিনি নিজেই একে হাসান সহীহ বলেছেন, আর কুরতুবীও এই মান উদ্ধৃত করেন। কুরতুবীতে মুসলিমের দীর্ঘ ভাষ্যও আছে: সূর্য বারবার আরশের নিচে তার বিশ্রামস্থলে ফিরে যায়, মানুষ অস্বাভাবিক কিছু টের পায় না। শেষে তাকে বলা হবে, যেখানে অস্ত গেছ সেখান থেকেই ওঠো। সেটাই সেই সময়, যখন আগে ঈমান না আনা কোনো প্রাণের ঈমান আর কাজে আসবে না।"
+          },
+          {
+            "en": "Two further reports sit beside it, and neither is words of the Prophet ﷺ. Ibn Kathir relays through 'Abd ar-Razzaq a statement of 'Abdullah ibn 'Amr (RA) on the sun's prostration at each setting and the day its leave is withheld; no grading is given for it. Al-Qurtubi relays from 'Ikrima an account of the sun asking to be excused from rising because it is worshipped besides Allah. Both are mentioned here as reports, and nothing is built on them. The sun's rising from the west belongs to 6:158, to which the notes on 36:40 already point.",
+            "bn": "এর পাশে আরও দুটি বর্ণনা আছে, যার কোনোটিই নবী ﷺ-এর বাণী নয়। ইবন কাসীর আবদুর রাযযাকের সূত্রে আবদুল্লাহ ইবন আমর (রাঃ)-এর একটি উক্তি আনেন। তার বিষয় প্রতিবার অস্ত যাওয়ার সময় সূর্যের সিজদা, আর সেই দিন, যেদিন তার অনুমতি আটকে রাখা হবে। এর কোনো মান সেখানে উল্লেখ নেই। কুরতুবী ইকরিমা থেকে এমন এক বর্ণনা আনেন, যাতে সূর্য উদিত হওয়া থেকে অব্যাহতি চায়, কারণ আল্লাহকে ছেড়ে তার পূজা করা হয়। এখানে দুটিকেই কেবল বর্ণনা হিসেবে উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। পশ্চিম দিক থেকে সূর্য ওঠার প্রসঙ্গ ৬:১৫৮ আয়াতের, আর ৩৬:৪০ আয়াতের আলোচনা সেদিকে আগেই ইঙ্গিত করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prostration With No Pause",
+          "bn": "বিরতিহীন সিজদা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an takes up the question a modern reader asks. The sun is always setting somewhere and rising elsewhere, and its motion never visibly halts, so what can it mean that it goes beneath the Throne after setting and prostrates? Ma'arif records answers that tie the hadith to a particular horizon, Madinah's among them, then calls clearest the answer of its author's teacher, Shabbir Ahmad Usmani, given in a treatise on the prostration of the sun.",
+            "bn": "আধুনিক পাঠকের মনে যে প্রশ্ন জাগে, মাআরিফুল কুরআন তা সামনে আনে। সূর্য সবসময় কোথাও না কোথাও অস্ত যাচ্ছে, আবার অন্য কোথাও উঠছে, আর তার চলা কখনো থামতে দেখা যায় না। তাহলে অস্ত যাওয়ার পর আরশের নিচে গিয়ে সিজদা করার মানে কী? মাআরিফ এমন কিছু জবাবের কথা বলে, যা হাদীসটিকে নির্দিষ্ট কোনো দিগন্তের সঙ্গে বাঁধে, মদীনার দিগন্তও তার মধ্যে আছে। তারপর সবচেয়ে পরিষ্কার জবাব বলে গ্রহণ করে লেখকের শিক্ষক শাব্বীর আহমদ উসমানীর জবাব, যা তিনি দিয়েছেন সূর্যের সিজদা নিয়ে লেখা এক পুস্তিকায়।"
+          },
+          {
+            "en": "The argument runs like this in Ma'arif's telling. Everything has its own mode of prayer and glorification (24:41), so a sun's prostration need not mean a forehead on the ground. The Throne encompasses the heavens, so the sun is beneath it at every moment. Its moving under Allah's command is its prostration, and that never stops. At a Madinah sunset, the Prophet ﷺ used a likeness drawn from what people see to teach Abu Dharr (RA) that the sun does not move by its own power. No pause is needed for that prostration, and no special place.",
+            "bn": "মাআরিফের বর্ণনায় যুক্তিটা এমন। প্রত্যেক জিনিসের নিজস্ব নামায ও তাসবীহের ধরন আছে (২৪:৪১), তাই সূর্যের সিজদা মানেই মাটিতে কপাল রাখা নয়। আরশ সব আসমানকে ঘিরে আছে, তাই সূর্য প্রতি মুহূর্তেই তার নিচে। আল্লাহর হুকুমের অধীনে তার চলাটাই তার সিজদা, আর সে চলা কখনো থামে না। মদীনার এক সূর্যাস্তে নবী ﷺ মানুষের চোখে দেখা জিনিস থেকে নেওয়া এক উপমা দিয়ে আবু যার (রাঃ)-কে শেখালেন, সূর্য নিজের শক্তিতে চলে না। এই সিজদার জন্য কোনো বিরতি লাগে না, কোনো বিশেষ জায়গাও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Hour When the Running Ends",
+          "bn": "যেদিন থেমে যাবে চলা"
+        },
+        "p": [
+          {
+            "en": "The second view reads mustaqarr as a time. At-Tabari gives Qatada's words: a single time that it does not pass. Ibn Kathir gives them as: to its time, and a term it does not go beyond. He explains this view as the end of its course on the Day of Resurrection, when its running is cancelled, its motion stilled and it is rolled up, and this world reaches its end. Al-Baghawi's first gloss is close: to the end of its journey when the world passes away and the Hour is established. Al-Qurtubi lists it too, as 'it is said'.",
+            "bn": "দ্বিতীয় মত মুস্তাকারকে পড়ে সময় হিসেবে। তাবারী কাতাদার কথা আনেন: এমন এক সময়, যা সে পেরোয় না। ইবন কাসীরে কথাটি এভাবে: তার সময়ের দিকে, এমন এক মেয়াদের দিকে, যা সে ছাড়িয়ে যায় না। তিনি এই মতের ব্যাখ্যা দেন কিয়ামতের দিনে তার চলার সমাপ্তি হিসেবে। সেদিন তার চলা বাতিল হবে, গতি থেমে যাবে, তাকে গুটিয়ে নেওয়া হবে, আর এই জগৎ পৌঁছবে তার শেষ সীমায়। বাগাভীর প্রথম ব্যাখ্যাও কাছাকাছি: দুনিয়া ফুরিয়ে কিয়ামত কায়েম হওয়ার সময় তার চলার শেষ। কুরতুবীও 'বলা হয়' বলে এটি উল্লেখ করেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an leans this way and draws its reason from another surah. In 39:5 the sun and the moon each run li-ajalin musamma, for an appointed term, and Ma'arif reads mustaqarr here as that same fixed term. On this reading, it says, the sense of the verse presents no difficulty: the sun's course is precise, yet it is not everlasting, and there is a set point at which it stops. At-Tabari, for his part, keeps the place sense as his own gloss and records Qatada's view as the saying of some.",
+            "bn": "মাআরিফুল কুরআন এদিকেই ঝোঁকে, আর তার যুক্তি আনে আরেক সূরা থেকে। ৩৯:৫ আয়াতে সূর্য ও চাঁদ প্রত্যেকে চলে লিআজালিম মুসাম্মা, এক নির্ধারিত মেয়াদ পর্যন্ত। মাআরিফ এখানকার মুস্তাকারকে সেই নির্দিষ্ট মেয়াদ হিসেবেই পড়ে। তার মতে এভাবে পড়লে আয়াতের অর্থে কোনো জটিলতা থাকে না। সূর্যের পথ নিখুঁত, তবু চিরস্থায়ী নয়, একটা নির্দিষ্ট বিন্দুতে গিয়ে তা থামবে। তাবারী অবশ্য নিজের ব্যাখ্যায় স্থানগত অর্থই রাখেন, আর কাতাদার মতটি উল্লেখ করেন 'কেউ কেউ বলেছেন' বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To the Farthest Setting and Back",
+          "bn": "দূরতম অস্তস্থল ছুঁয়ে ফেরা"
+        },
+        "p": [
+          {
+            "en": "A third reading ties the resting point to the sun's yearly path. At-Tabari reports others who say it runs to its farthest setting-point and then turns back without passing it, since it keeps advancing each night until it reaches its farthest setting, then returns. Al-Qurtubi gives this from al-Kalbi and others, with the likeness of a traveller who presses on to the farthest point of his purpose, finishes his business, and goes back to the home he set out from. The resting place, on this view, is a limit reached and turned from, not a stop.",
+            "bn": "তৃতীয় এক পাঠ বিশ্রামস্থলকে জুড়ে দেয় সূর্যের বছরব্যাপী পথের সঙ্গে। তাবারী অন্যদের কথা আনেন: সূর্য চলে তার দূরতম অস্তস্থল পর্যন্ত, তারপর ফিরে আসে, তা পেরিয়ে যায় না। কারণ প্রতি রাতে সে একটু একটু করে এগোয়, দূরতম অস্তস্থলে পৌঁছে তারপর ফেরে। কুরতুবী এ মত আনেন কালবী ও অন্যদের সূত্রে, সঙ্গে এক মুসাফিরের উপমা। সে নিজের উদ্দেশ্যের শেষ বিন্দু পর্যন্ত যায়, কাজ সেরে নেয়, তারপর ফিরে আসে সেই ঘরে, যেখান থেকে যাত্রা শুরু করেছিল। এ মতে বিশ্রামস্থল কোনো থামার জায়গা নয়, বরং এমন এক সীমা, যা ছুঁয়ে সে ফেরে।"
+          },
+          {
+            "en": "Al-Qurtubi adds al-Hasan: the sun has 360 risings in the year, a new one each day, not revisited until the year comes round, which he calls the same meaning. Al-Baghawi and Ibn Kathir record, as 'it is said', its highest point in summer and lowest in winter; Ibn Kathir adds from 'Abdullah ibn 'Amr (RA) that it keeps to its summer risings for a span it does not exceed. Al-Qurtubi then quotes Ibn 'Abbas (RA): when it sets and reaches the place it does not pass, it settles beneath the Throne until it rises. That saying, al-Qurtubi remarks, joins the views.",
+            "bn": "কুরতুবী হাসানের কথাও আনেন: বছরে সূর্যের ৩৬০টি উদয়স্থল। প্রতিদিন সে একটি নতুন উদয়স্থলে নামে, আর বছর ঘুরে না আসা পর্যন্ত সেখানে আর ফেরে না। কুরতুবীর মতে এর অর্থও আগেরটার মতোই। বাগাভী ও ইবন কাসীর 'বলা হয়' বলে উল্লেখ করেন, গ্রীষ্মে আকাশে তার সর্বোচ্চ বিন্দু আর শীতে সর্বনিম্ন বিন্দুই তার বিশ্রামস্থল। ইবন কাসীর আবদুল্লাহ ইবন আমর (রাঃ) থেকে আনেন, সূর্য গ্রীষ্মের উদয়স্থলগুলোতে চলতে থাকে নির্দিষ্ট এক মেয়াদ পর্যন্ত, যা সে ছাড়ায় না। তারপর কুরতুবী ইবন আব্বাস (রাঃ)-এর উক্তি আনেন: অস্ত গিয়ে যখন সে এমন জায়গায় পৌঁছে, যা সে পেরোয় না, তখন উদয় পর্যন্ত আরশের নিচে থিতু থাকে। কুরতুবীর মন্তব্য, এ কথা সব মতকে একসূত্রে গেঁথে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "La Mustaqarra: A Reported Reading",
+          "bn": "লা মুস্তাকাররা: বর্ণিত এক কিরাআত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records the reply to someone who claimed to recite by it against the written Qur'an. Abu Bakr al-Anbari called the claim false: the Qur'an readers Abu 'Amr and Ibn Kathir, a namesake of the commentator, both transmit li-mustaqarrin laha from Mujahid from Ibn 'Abbas himself, by two chains whose soundness the consensus attests, and these overturn what came by a weak chain against the reading of the community. The verse as recited speaks of a resting place; the other wording is part of the record, nothing more.",
+            "bn": "লিখিত মুসহাফের বিপরীতে ওই পাঠে তিলাওয়াতের দাবি যে করেছিল, কুরতুবী তার জবাব উদ্ধৃত করেন। আবু বকর আল-আনবারী দাবিটিকে বাতিল বলেছেন। কারণ কারী আবু আমর আর কারী ইবন কাসীর (তাফসীরকার ইবন কাসীর নন, তাঁর নামের আরেকজন) দুজনেই মুজাহিদের মাধ্যমে ইবন আব্বাস থেকেই লিমুস্তাকাররিল লাহা বর্ণনা করেছেন। এই দুটি সনদের বিশুদ্ধতার সাক্ষী উম্মাহর ইজমা, আর তা বাতিল করে দেয় দুর্বল সনদে আসা সেই বর্ণনা, যা উম্মাহর পাঠের বিরোধী। তিলাওয়াতের আয়াত তাই বিশ্রামস্থলের কথাই বলে, অন্য পাঠটি কেবল ইতিহাসের অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Measure It Did Not Set",
+          "bn": "যে মাপ সে নিজে বাঁধেনি"
+        },
+        "p": [
+          {
+            "en": "Every reading meets in the closing words. At-Tabari: what has been described of the sun's running is the measuring of Him who is mighty in His retribution on His enemies, knowing what is good for His creation and all else, from whom nothing hidden is hidden. As-Sa'di: by His might He managed these vast creations in the most complete way and the finest order, and by His knowledge He made them a benefit to His servants in their religion and their world. The Muyassar: the Mighty who is not overcome, the Knowing from whose knowledge nothing is absent.",
+            "bn": "সব পাঠ এসে মেলে শেষ বাক্যে। তাবারীর ভাষায়: সূর্যের চলার যে বর্ণনা দেওয়া হলো, তা তাঁর নির্ধারণ, যিনি শত্রুদের শাস্তি দিতে পরাক্রমশালী, আর নিজ সৃষ্টির কল্যাণ ও অন্য সব কিছু সম্পর্কে সর্বজ্ঞ, যাঁর কাছে কোনো গোপন বিষয়ই গোপন থাকে না। সা'দীর ভাষায়: নিজের পরাক্রমে তিনি এই বিশাল সৃষ্টিগুলো পরিচালনা করেছেন সবচেয়ে পূর্ণাঙ্গ উপায়ে, সবচেয়ে সুন্দর শৃঙ্খলায়। আর নিজের জ্ঞানে সেগুলোকে বানিয়েছেন বান্দাদের দীন ও দুনিয়ার কল্যাণের উপকরণ। মুয়াসসারের ভাষায়: তিনি এমন পরাক্রমশালী যাঁকে কেউ পরাস্ত করতে পারে না, এমন সর্বজ্ঞ যাঁর জ্ঞান থেকে কিছুই আড়ালে থাকে না।"
+          },
+          {
+            "en": "Ibn Kathir explains al-'Aziz as He whom none opposes or resists, and al-'Alim as knowing every motion and every stillness, having set the sun's course to a pattern without variance or reversal. The same closing phrase ends 6:96 and 41:12. As-Sa'di adds that the sun has no say over itself and no power to resist Allah. Whichever resting place is meant, the sun reaches it by a measure it did not set. Our days, too, run toward a settling, held by a might that nothing escapes and a knowledge that intends good.",
+            "bn": "ইবন কাসীর আল-আযীযের ব্যাখ্যা দেন এভাবে: যাঁর বিরোধিতা করা যায় না, যাঁকে বাধা দেওয়া যায় না। আর আল-আলীম হলেন তিনি, যিনি প্রতিটি গতি আর প্রতিটি স্থিরতা জানেন, আর সূর্যের পথকে বেঁধে দিয়েছেন এমন ছকে, যাতে কোনো হেরফের নেই, উল্টোপাল্টা নেই। একই সমাপ্তিবাক্য আছে ৬:৯৬ ও ৪১:১২ আয়াতের শেষে। সা'দী যোগ করেন, নিজের উপর সূর্যের কোনো এখতিয়ার নেই, আল্লাহর কুদরতের সামনে অবাধ্য হওয়ার ক্ষমতাও নেই। বিশ্রামস্থল যেটাই হোক, সূর্য সেখানে পৌঁছে এমন এক মাপে, যা সে নিজে ঠিক করেনি। আমাদের দিনগুলোও ছুটে চলেছে এক থিতু হওয়ার দিকে, এমন পরাক্রমের হাতে যাঁর থেকে কিছুই ফসকায় না, এমন জ্ঞানের ছায়ায় যা কল্যাণই চায়।"
+          }
+        ]
+      }
+    ]
+  },
   "36:40": {
     "sections": [
       {

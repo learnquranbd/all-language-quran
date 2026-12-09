@@ -52029,6 +52029,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "He who brings fire out of green wood will raise the dead. Let every flame you kindle remind you that you will return to Him, and live ready for that meeting.",
     "lessonBn": "যিনি সবুজ কাঠ থেকে আগুন বের করেন, তিনিই মৃতদের আবার জীবিত করে উঠাবেন। আপনার জ্বালানো প্রতিটি শিখা আপনাকে মনে করিয়ে দিক যে তাঁর কাছেই ফিরতে হবে, আর সেই সাক্ষাতের জন্য প্রস্তুত থেকে জীবন কাটান।"
+  },
+  "36:38": {
+    "reflectionEn": "The night has just been stripped of its day, and now the sun is named: it runs toward a resting place set for it. The commentators differ over that rest. Some see a place beneath the Throne, where it bows and asks leave; some see a fixed hour when its running ends; others see the farthest point of its yearly path, where it turns back. All of them meet in the closing words: this is the measuring of the Mighty, the Knowing. The greatest light anyone sees keeps hours it did not set. My days are running toward a resting place too. Do I move within the measure He set, and when I watch a sunset, do I remember who gives it leave?",
+    "reflectionBn": "এইমাত্র রাত থেকে দিনকে খুলে নেওয়ার কথা বলা হলো, এবার এল সূর্যের পালা: সে ছুটে চলেছে তার জন্য ঠিক করে রাখা এক বিশ্রামস্থলের দিকে। সেই বিশ্রাম কী, তা নিয়ে তাফসীরকারদের মত ভিন্ন। কেউ দেখেন আরশের নিচে এক জায়গা, যেখানে সে সিজদা করে আর অনুমতি চায়। কেউ দেখেন নির্দিষ্ট এক সময়, যখন তার চলা থেমে যাবে। আবার কারও চোখে তা বছরের পথে তার সবচেয়ে দূরের বিন্দু, যেখান থেকে সে ফিরে আসে। তবে শেষ কথাটিতে সবাই একমত: এ হলো মহাপরাক্রমশালী, সর্বজ্ঞের নির্ধারণ। মানুষের দেখা সবচেয়ে বড় আলোটিও এমন সময় মেনে চলে, যা সে নিজে ঠিক করেনি। আমার দিনগুলোও ছুটে চলেছে এক বিশ্রামস্থলের দিকে। তিনি যে মাপ বেঁধে দিয়েছেন, আমি কি তার ভেতরে চলি? সূর্য ডুবতে দেখে কখনো কি মনে পড়ে, কে তাকে অনুমতি দেন?",
+    "pointsEn": [
+      "The sun keeps the course measured for it without protest; which limit my Lord has set for me do I keep pushing against?",
+      "If the greatest light in the sky moves only by His leave, what in my day do I treat as running on my own strength?",
+      "My life is running toward its own resting place; what do I want to have with me when I reach it?",
+      "When I watch the sun set this evening, will I see a sign of His measuring, or only the end of the working day?",
+      "Where sound scholars have differed and left a question open, can I hold the difference with respect instead of forcing a verdict?"
+    ],
+    "pointsBn": [
+      "সূর্য কোনো আপত্তি ছাড়াই তার জন্য মাপা পথে চলে। আমার রব আমার জন্য যে সীমা টেনে দিয়েছেন, তার কোনটিকে আমি বারবার ঠেলে সরাতে চাই?",
+      "আকাশের সবচেয়ে বড় আলোও যদি কেবল তাঁর অনুমতিতে চলে, তাহলে আমার দিনের কোন কাজটাকে আমি নিজের জোরে চলছে বলে ধরে নিই?",
+      "আমার জীবনও ছুটে চলেছে নিজের এক বিশ্রামস্থলের দিকে। সেখানে পৌঁছে আমি সঙ্গে কী পেতে চাই?",
+      "আজ সন্ধ্যায় সূর্য ডুবতে দেখে আমি কি তাঁর নির্ধারণের নিদর্শন দেখব, নাকি শুধু কাজের দিনের শেষটুকু?",
+      "যোগ্য আলেমরা যেখানে ভিন্নমত রেখে প্রশ্নটা খোলা রেখে গেছেন, সেখানে আমি কি জোর করে রায় না দিয়ে মতভেদটাকে সম্মানের সঙ্গে ধরে রাখতে পারি?"
+    ],
+    "lessonEn": "The sun runs only where, and for as long as, Allah has measured for it. Live within His measure, remembering that your own course is also running toward its resting place.",
+    "lessonBn": "আল্লাহ যেখানে যতদিন মেপে দিয়েছেন, সূর্য কেবল ততটুকুই চলে। আপনিও তাঁর বেঁধে দেওয়া মাপের ভেতরে চলুন, আর মনে রাখুন, আপনার পথও ছুটে চলেছে তার বিশ্রামস্থলের দিকে।"
   }
 };
 
