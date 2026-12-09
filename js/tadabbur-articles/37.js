@@ -7367,6 +7367,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Ransom Allah Supplied",
+          "bn": "মুক্তিপণ দিলেন আল্লাহ নিজেই"
+        },
+        "p": [
+          {
+            "en": "Wa-fadaynahu bi-dhibhin 'azim: and We ransomed him with a great dhibh, an animal for slaughter. In the Arabic it is three words, and it follows straight on from the call of 37:104 and 37:105 and the verdict of 37:106, that this was the clear trial. The father has laid his son down, and the voice has told him the vision is fulfilled. The next sentence reports nothing the father does. Its verb is Allah's own, in the plural of majesty: We ransomed. Nobody in the scene finds, buys or bargains for the substitute. Allah supplies it.",
+            "bn": "ওয়া ফাদাইনাহু বিযিবহিন আযীম: আর আমি তাকে ছাড়িয়ে নিলাম এক মহান যিবহের বিনিময়ে, অর্থাৎ যবেহের জন্য রাখা এক পশুর বিনিময়ে। আরবিতে মাত্র তিনটি শব্দ। ঠিক আগেই এসেছে ৩৭:১০৪ ও ৩৭:১০৫ আয়াতের ডাক, আর ৩৭:১০৬ আয়াতের রায়: এ ছিল সুস্পষ্ট পরীক্ষা। বাবা ছেলেকে শুইয়ে দিয়েছেন, আওয়াজ জানিয়ে দিয়েছে স্বপ্ন সত্য হয়েছে। পরের বাক্যে বাবার কোনো কাজের কথা নেই। ক্রিয়াটি আল্লাহর নিজের, সম্মানসূচক বহুবচনে: আমি ছাড়িয়ে নিলাম। দৃশ্যের কেউ বিকল্প খুঁজে আনেনি, কিনে আনেনি, তা নিয়ে দরকষাকষিও করেনি। সেটা দিয়েছেন আল্লাহ।"
+          },
+          {
+            "en": "The short commentaries fill in the exchange. Al-Muyassar reads it: We rescued Isma'il, and made a great ram a substitute for him. As-Sa'di: a great slaughter-animal from the flock became his substitute, and Ibrahim (AS) slaughtered it. At-Tabari: We ransomed Ishaq with a great dhibh, setting the slaughter of a great ram in the place of his. Their names for the son already part company, a question taken up below and set out under 37:102 and 37:112. On the shape of the event they agree: a son spared, and an animal slaughtered in his place.",
+            "bn": "সংক্ষিপ্ত তাফসীরগুলো বিনিময়ের ছবিটা পূর্ণ করে। মুয়াসসার বলে: আমি ইসমাঈলকে উদ্ধার করলাম, আর তার বদলে দিলাম এক মহান দুম্বা। সাদীর ভাষায়: তার বদলি হলো ছাগল-ভেড়ার পাল থেকে এক মহান যবেহের পশু, যা ইবরাহীম (আঃ) যবেহ করলেন। তাবারী বলেন: আমি ইসহাককে ছাড়িয়ে নিলাম এক মহান যিবহের বিনিময়ে, তার যবেহের জায়গায় এক মহান দুম্বার যবেহ রেখে। ছেলের নামে এখানেই তাঁদের পথ আলাদা হয়ে যায়। সে প্রশ্ন সামনে আসছে, আর ৩৭:১০২ ও ৩৭:১১২ আয়াতের আলোচনায় তা আছে। ঘটনার কাঠামোয় অবশ্য সবাই একমত: একটি ছেলে রক্ষা পেল, আর তার জায়গায় যবেহ হলো একটি পশু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Exchange and Rescue in One Word",
+          "bn": "এক শব্দে বিনিময় ও উদ্ধার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari defines the noun behind the verb in one clause: al-fidya is al-jaza', requital. Then he unfolds the verse with it: We made requital for him by setting the slaughter of a great ram in the place of his own slaughter, and We delivered him from being slaughtered. So the one word carries two movements, an exchange and a rescue. Al-Muyassar's verb, istanqadhna, we rescued, puts the weight on the second; as-Sa'di's word badal, substitute, puts it on the first. Both are inside the ransom.",
+            "bn": "ক্রিয়ার পেছনের বিশেষ্যটির মানে তাবারী এক বাক্যে বলে দেন: ফিদইয়া মানে জাযা, অর্থাৎ প্রতিদান। তারপর সেই অর্থে আয়াতটি খোলেন: আমি তার বদলে প্রতিদান দিলাম এভাবে, তার যবেহের জায়গায় রাখলাম এক মহান দুম্বার যবেহ, আর তাকে যবেহ হওয়া থেকে উদ্ধার করলাম। ফলে একটি শব্দে দুটি কাজ ধরা আছে, বিনিময় আর উদ্ধার। মুয়াসসারের ক্রিয়া ইসতানকাযনা, আমি উদ্ধার করলাম, জোর দেয় দ্বিতীয়টির উপর। সাদীর শব্দ বাদাল, বদলি, জোর দেয় প্রথমটির উপর। মুক্তিপণের ভেতরে দুটিই আছে।"
+          },
+          {
+            "en": "The noun in the verse is chosen just as exactly. Al-Qurtubi: dhibh, with an i-vowel, is the name of the thing slaughtered, plural dhubuh, just as tihn is the name of what is ground; dhabh, with an a-vowel, is the verbal noun. At-Tabari, closing a report from Mujahid, says the same: the Arabs call everything made ready for slaughter a dhibh, and dhabh is the act. The verse's word therefore names the animal, not the cutting. In its wording, what ransomed the son was a living creature set in his place.",
+            "bn": "আয়াতের বিশেষ্যটিও একই রকম মেপে বসানো। কুরতুবী বলেন: যাল-এ যের দিয়ে যিবহ মানে যে পশু যবেহ করা হয়, বহুবচনে যুবূহ, ঠিক যেমন তিহন মানে যা পেষা হয়। আর যাল-এ যবর দিয়ে যাবহ হলো মাসদার, মানে কাজটির নাম: যবেহ করা। মুজাহিদের একটি বর্ণনার শেষে তাবারীও একই কথা বলেন: যবেহের জন্য প্রস্তুত যেকোনো কিছুকে আরবরা যিবহ বলে, আর যাবহ হলো কাজটি। তাই আয়াতের শব্দটি পশুটিকে বোঝায়, ছুরি চালানোকে নয়। শব্দের হিসাবে ছেলেকে ছাড়িয়ে নিয়েছিল তার জায়গায় রাখা এক জীবন্ত প্রাণী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ram, by Most Accounts",
+          "bn": "অধিকাংশের মতে দুম্বা"
+        },
+        "p": [
+          {
+            "en": "The verse does not say what animal it was. Ibn Kathir: the sound view, on which most are, is that he was ransomed with a ram. Al-Qurtubi: the people of tafsir hold that he was ransomed with a ram. At-Tabari gathers ram reports from 'Ali, Ibn 'Abbas, Mujahid, as-Suddi, Ibn Zayd and ad-Dahhak, and records Ibn Ishaq's remark that the people of the first Book and many scholars claim Ibrahim's sacrifice was a horned ram, white with black, and wide-eyed. Mujahid, in one report, says the great dhibh was a shah, a head of sheep or goat.",
+            "bn": "পশুটি কী ছিল, আয়াত তা বলে না। ইবন কাসীর বলেন: অধিকাংশ যে মতের উপর, সেই সঠিক মত হলো, তাঁকে একটি দুম্বার বিনিময়ে ছাড়ানো হয়েছিল। কুরতুবী বলেন: তাফসীরবিদদের মতও দুম্বা। তাবারী আলী, ইবন আব্বাস, মুজাহিদ, সুদ্দী, ইবন যায়দ ও দাহহাক থেকে দুম্বার বর্ণনা জড়ো করেন। ইবন ইসহাকের একটি মন্তব্যও তিনি তুলে রাখেন: প্রথম কিতাবের অনুসারীরা আর বহু আলিম দাবি করেন, ইবরাহীমের কুরবানির পশু ছিল শিংওয়ালা, কালো ছোপের সাদা, ডাগর চোখের এক দুম্বা। মুজাহিদের এক বর্ণনায় মহান যিবহ হলো একটি শাত, অর্থাৎ ছাগল বা ভেড়া জাতের একটি পশু।"
+          },
+          {
+            "en": "Others named a wild goat. At-Tabari reports from Ibn 'Abbas, through Abu Salih, that it was a wa'il; in his chain and in Ibn Kathir's alike, an unnamed man stands between Sufyan and Abu Salih. Al-Qurtubi relays az-Zajjaj: it has been said he was ransomed with a wa'il, and the wa'il is the mountain he-goat. Al-Hasan al-Basri said that Isma'il was ransomed with nothing but a he-goat of the arwa, the wild goats, sent down to him from Thabir; al-Qurtubi adds that this is also the view of 'Ali. None of these is raised to the Prophet ﷺ in these files.",
+            "bn": "কেউ কেউ বলেছেন বুনো ছাগল। তাবারী আবূ সালিহের সূত্রে ইবন আব্বাস থেকে বর্ণনা করেন যে পশুটি ছিল ওয়াইল। তাবারীর সনদে যেমন, ইবন কাসীরের সনদেও তেমনি সুফইয়ান আর আবূ সালিহের মাঝখানে আছেন নামহীন এক ব্যক্তি। কুরতুবী যাজ্জাজের কথা আনেন: বলা হয়েছে, তাঁকে একটি ওয়াইলের বিনিময়ে ছাড়ানো হয়েছিল, আর ওয়াইল হলো পাহাড়ি পাঁঠা। হাসান বসরী বলতেন, ইসমাঈলকে ছাড়ানো হয়েছিল আরওয়া জাতের, মানে বুনো ছাগলের, একটি পাঁঠা দিয়েই, যা সাবীর থেকে তাঁর কাছে নামিয়ে দেওয়া হয়েছিল। কুরতুবী যোগ করেন, এটি আলীরও মত। এই তাফসীরগুলোতে এসব মতের কোনোটিই নবী ﷺ পর্যন্ত পৌঁছানো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Details the Verse Leaves Out",
+          "bn": "যে খুঁটিনাটি আয়াত বলেনি"
+        },
+        "p": [
+          {
+            "en": "Reports then furnish the scene; none comes as the Prophet's ﷺ own word in these files. 'Ali (RA), through Jabir al-Ju'fi, describes a white, wide-eyed, horned ram tied to a samura tree on Thabir. Sa'id ibn Jubayr, from Ibn 'Abbas (RA), says it had grazed in Paradise forty autumns, and in at-Tabari Sa'id, speaking for himself, adds that its wool was like red-dyed wool. Ibn 'Abbas is also reported, through Sa'id, to have said it was the ram the son of Adam offered and had accepted. Al-Baghawi names that son Habil, and Ma'arif al-Qur'an, relaying the link, closes it with 'Allah knows best'.",
+            "bn": "এরপর বর্ণনাগুলো দৃশ্যটা সাজিয়ে তোলে, তবে এই তাফসীরগুলোতে কোনোটিই নবী ﷺ-এর নিজের কথা হিসেবে আসেনি। জাবির জুফীর সূত্রে আলী (রাঃ) বর্ণনা দেন: সাদা, ডাগর চোখের, শিংওয়ালা এক দুম্বা, সাবীরে একটি সামুরা গাছের সঙ্গে বাঁধা। সাঈদ ইবন জুবায়র ইবন আব্বাস (রাঃ) থেকে বলেন, দুম্বাটি চল্লিশ শরৎ জান্নাতে চরেছিল। তাবারীর বর্ণনায় সাঈদ নিজের পক্ষ থেকে আরও বলেন, তার পশম ছিল লাল রং করা পশমের মতো। সাঈদের সূত্রে ইবন আব্বাস থেকে এ কথাও বর্ণিত যে, আদমের যে ছেলের কুরবানি কবুল হয়েছিল, এটি সেই দুম্বা। বাগাভী সেই ছেলের নাম বলেন হাবীল। মাআরিফুল কুরআন এই যোগসূত্রের কথা জানিয়ে শেষ করে এভাবে: আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "One report shows how little such details settle. Ibn Kathir quotes Ibn Abi Hatim's wording from Ibn 'Abbas: the ram was kept stored until Ishaq was ransomed with it. Al-Qurtubi's wording of the Habil report from Ibn 'Abbas has it grazing in Paradise until Allah ransomed Isma'il with it. Other details are single voices: the name Jarir, from al-Hasan; the Maqam as the place of slaughter, from 'Ubayd ibn 'Umayr, and the place of sacrifice at Mina, from Mujahid; a chase past the three jamarat, in an Ibn 'Abbas report in at-Tabari; and al-Baghawi's scene of Jibril and the takbir. They are mentioned, and nothing here rests on them.",
+            "bn": "এসব খুঁটিনাটি কতটুকু মীমাংসা করতে পারে, একটি বর্ণনাতেই তা বোঝা যায়। ইবন কাসীর ইবন আবী হাতিমের ভাষায় ইবন আব্বাস থেকে আনেন: দুম্বাটি জমা রাখা ছিল, শেষে তা দিয়ে ইসহাককে ছাড়ানো হয়। কুরতুবীর ভাষায় ইবন আব্বাসের হাবীল-সংক্রান্ত বর্ণনায় দুম্বাটি জান্নাতে চরছিল, শেষে আল্লাহ তা দিয়ে ইসমাঈলকে ছাড়ালেন। বাকি খুঁটিনাটি একেকজনের একক কথা। হাসান বলেন, দুম্বার নাম জারীর। উবায়দ ইবন উমায়রের মতে যবেহ হয়েছিল মাকামে, মুজাহিদের মতে মিনার কুরবানির জায়গায়। তাবারীর এক বর্ণনায় ইবন আব্বাস থেকে আছে তিনটি জামরা পেরিয়ে দুম্বার পিছু নেওয়ার কথা। বাগাভী আনেন জিবরীল আর তাকবীরের দৃশ্য। এগুলোর কেবল উল্লেখ করা হলো, এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Great, With No Measure Given",
+          "bn": "মহান, তবে মাপ বলা নেই"
+        },
+        "p": [
+          {
+            "en": "Why is it called 'azim, great? At-Tabari sets out three answers. Some said it was because it had grazed in Paradise, the report from Ibn 'Abbas. Mujahid said great means accepted. Al-Hasan said Allah did not mean only the one animal Ibrahim (AS) slaughtered, but slaughter on his religion, which is the sunna until the Day of Resurrection. He then urged people to sacrifice, adding a saying of his own about warding off an evil death, which is only mentioned here.",
+            "bn": "একে আযীম, মহান, বলা হলো কেন? তাবারী তিনটি উত্তর সাজিয়ে দেন। কেউ বলেছেন, কারণ দুম্বাটি জান্নাতে চরেছিল। এটি ইবন আব্বাসের বর্ণনা। মুজাহিদ বলেন, মহান মানে কবুল হওয়া। হাসান বলেন, আল্লাহ শুধু ইবরাহীম (আঃ)-এর যবেহ করা ওই একটি পশুর কথা বলেননি, বলেছেন তাঁর দ্বীনের উপর যবেহের কথা, আর এটাই কিয়ামত পর্যন্ত সুন্নত। এরপর হাসান মানুষকে কুরবানি করতে উৎসাহ দেন, সঙ্গে খারাপ মৃত্যু ঠেকানো নিয়ে নিজের একটি কথাও জুড়ে দেন। সে কথার এখানে শুধু উল্লেখই করা হলো।"
+          },
+          {
+            "en": "At-Tabari's own ruling is a refusal to narrow. No view, he says, is sounder than what Allah said: that it be said Allah ransomed him with a great dhibh, because Allah described it as great in general, without specifying, so it stays as general as He made it. Al-Qurtubi does narrow it: great in worth, not great in body, its worth coming from the son it ransomed or from its being accepted. He cites an-Nahhas: in the language the word is said of the big and of the noble, and the commentators take it here as noble or accepted.",
+            "bn": "তাবারীর নিজের রায় হলো অর্থটা সংকুচিত না করা। তিনি বলেন, আল্লাহ যা বলেছেন তার চেয়ে সঠিক কোনো মত নেই: বলা হবে, আল্লাহ তাকে এক মহান যিবহের বিনিময়ে ছাড়িয়ে নিলেন। কারণ আল্লাহ একে মহান বলেছেন ঢালাওভাবে, কোনো দিক নির্দিষ্ট না করে, তাই অর্থও তেমনি ঢালাও থাকবে। কুরতুবী অবশ্য অর্থটা বেঁধে দেন: মর্যাদায় মহান, দেহে নয়। সেই মর্যাদা এসেছে, হয় যে ছেলেকে ছাড়ানো হলো তার কারণে, নয়তো কবুল হওয়ার কারণে। তিনি নাহহাসের কথা আনেন: ভাষায় আযীম বলা হয় বড়কেও, সম্মানিতকেও, আর তাফসীরবিদরা এখানে সম্মানিত বা কবুল হওয়া অর্থ নেন।"
+          },
+          {
+            "en": "Al-Baghawi adds al-Husayn ibn al-Fadl's reason, 'because it was from Allah', and two unnamed views, great in body and great in reward. As-Sa'di counts three aspects at once: great as Isma'il's ransom, great as one of the weighty acts of worship, and great as an offering and a sunna until the Day of Resurrection. Ma'arif al-Qur'an, citing Tafsir Mazhari, gives a reason of mercy: it came by way of mercy from Allah, and no one can doubt that it was accepted.",
+            "bn": "বাগাভী যোগ করেন হুসাইন ইবনুল ফাদলের দেওয়া কারণ: এটি আল্লাহর কাছ থেকে এসেছিল। সঙ্গে নামহীন দুটি মত: দেহে মহান, আর সওয়াবে মহান। সাদী একসঙ্গে তিনটি দিক গোনেন। ইসমাঈলের মুক্তিপণ হিসেবে মহান, বড় ইবাদতগুলোর একটি হিসেবে মহান, আর কিয়ামত পর্যন্ত চলা কুরবানি ও সুন্নত হিসেবে মহান। মাআরিফুল কুরআন তাফসীরে মাযহারীর বরাতে রহমতের দিক থেকে কারণ দেখায়: এটি এসেছিল আল্লাহর রহমত হয়ে, আর এর কবুল হওয়া নিয়ে কারও কোনো সন্দেহ থাকতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worth, Then Size, in One Book",
+          "bn": "এক কিতাবে মর্যাদা, আবার আকার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's own pages hold both readings. Having said the word does not mean great in body, he goes on to report Malik and his companions, who take this verse as evidence that sheep and goats are the best animals for the udhiya, the sacrifice of the Eid, better than camels and cattle. Their proof is the same great dhibh, read as big in body and fat, 'and that is a ram, not a camel or a cow'. Al-Qurtubi does not reconcile the two readings, and this article leaves them side by side.",
+            "bn": "কুরতুবীর নিজের পাতাতেই দুটি পাঠ পাশাপাশি আছে। শব্দটি দেহে মহান বোঝায় না, এ কথা বলার পর তিনি ইমাম মালিক ও তাঁর অনুসারীদের মত তুলে ধরেন। তাঁরা এই আয়াতকেই প্রমাণ ধরেন যে ঈদের কুরবানিতে ছাগল-ভেড়াই শ্রেষ্ঠ, উট আর গরুর চেয়েও। তাঁদের দলিল সেই মহান যিবহ, যার অর্থ তাঁরা নেন বড় দেহের, মোটাতাজা, আর তাঁদের ভাষায়, সে তো দুম্বা, উট বা গরু নয়। কুরতুবী দুই পাঠ মেলানোর চেষ্টা করেন না। এ লেখাও দুটিকে পাশাপাশি রেখে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi cites Sahih Muslim (1967), from 'A'isha (RA): \"Allah's Messenger ﷺ ordered a horned ram with black legs, a black belly and black round its eyes, and it was brought to him to sacrifice. He said to her: 'A'isha, bring the knife. Then he said: Sharpen it on a stone. She did so. Then he took the knife, took the ram, laid it on its side and slaughtered it, then said: In the name of Allah; O Allah, accept from Muhammad, from the family of Muhammad and from the Ummah of Muhammad. Then he made his sacrifice with it.\" (our translation)",
+            "bn": "কুরতুবী সহীহ মুসলিম (১৯৬৭) থেকে আয়েশা (রাঃ)-এর বর্ণনা আনেন: \"রাসূলুল্লাহ ﷺ এমন একটি শিংওয়ালা দুম্বা আনতে বললেন, যার পা কালো, পেট কালো, চোখের চারপাশও কালো। কুরবানির জন্য সেটি আনা হলো। তিনি বললেন: আয়েশা, ছুরিটা দাও। তারপর বললেন: পাথরে ঘষে ধার দাও। তিনি তা করলেন। তারপর তিনি ছুরিটা নিলেন, দুম্বাটা ধরে শুইয়ে দিলেন, তারপর যবেহ করলেন। তারপর বললেন: বিসমিল্লাহ, হে আল্লাহ, মুহাম্মাদের পক্ষ থেকে, মুহাম্মাদের পরিবারের পক্ষ থেকে আর মুহাম্মাদের উম্মতের পক্ষ থেকে কবুল করুন। তারপর তা দিয়ে কুরবানি করলেন।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Son, Left Unsettled",
+          "bn": "কোন ছেলে, প্রশ্ন খোলাই থাকে"
+        },
+        "p": [
+          {
+            "en": "The verse names no son, and the commentaries fetched here divide. At-Tabari glosses 'We ransomed Ishaq' and calls this the sounder view on the apparent text of the revelation: the ransomed son is the forbearing boy announced in 37:101, and wherever the Qur'an gives Ibrahim (AS) tidings of a son, as in 11:71, it means Ishaq. He answers the promise of Ya'qub, the tiding of 37:112, and the ram's horns in the Ka'ba, which could, he says, have been carried there from Sham. Al-Muyassar and as-Sa'di gloss with Isma'il, and Ibn 'Abbas is reported both ways.",
+            "bn": "আয়াতে কোনো ছেলের নাম নেই, আর এখানে আনা তাফসীরগুলো দুই ভাগ। তাবারীর ব্যাখ্যা: আমি ইসহাককে ছাড়িয়ে নিলাম। ওহীর বাহ্যিক পাঠের দিক থেকে তিনি এটিকেই বেশি সঠিক বলেন। যাকে ছাড়ানো হলো, সে ৩৭:১০১ আয়াতে সুসংবাদ দেওয়া সেই সহনশীল ছেলে, আর কুরআনে যেখানেই ইবরাহীম (আঃ)-কে ছেলের সুসংবাদ দেওয়া হয়েছে, যেমন ১১:৭১ আয়াতে, সেখানে ইসহাকই উদ্দেশ্য। ইয়াকুবের প্রতিশ্রুতি, ৩৭:১১২ আয়াতের সুসংবাদ আর কাবায় ঝোলানো দুম্বার শিং, সবগুলোরই তিনি জবাব দেন। শিং সম্পর্কে তাঁর কথা, তা শাম থেকেও আনা হয়ে থাকতে পারে। মুয়াসসার ও সাদী ইসমাঈলের নাম নেন, আর ইবন আব্বাস থেকে দুই মতই বর্ণিত।"
+          },
+          {
+            "en": "Ibn Kathir holds Isma'il (AS) to be the sound view, 'held with certainty', calls at-Tabari's choice 'very far', and finds Muhammad ibn Ka'b al-Qurazi's argument firmer: after the story, 37:112 brings the tiding of Ishaq, and 11:71 promises Ya'qub after him, so the son through whom a grandson was promised would not be the one commanded for slaughter. Ibn Kathir also judges the Ishaq reports 'all, Allah knows best, taken from Ka'b al-Ahbar', adding that this Ummah needs not one letter of what Ka'b had. That verdict is his own, and nothing in this dispute licenses anything against any Jewish or Christian person or community.",
+            "bn": "ইবন কাসীরের মতে ইসমাঈল (আঃ)-ই সঠিক মত, যা নিশ্চিতভাবে প্রতিষ্ঠিত। তাবারীর পছন্দকে তিনি বলেন অনেক দূরের, আর মুহাম্মাদ ইবন কা'ব কুরাযীর যুক্তিকে বেশি মজবুত মনে করেন। যুক্তিটা এই: কাহিনি শেষ হওয়ার পর ৩৭:১১২ আয়াতে আসে ইসহাকের সুসংবাদ, আর ১১:৭১ আয়াতে ইসহাকের পরে ইয়াকুবের প্রতিশ্রুতি। যে ছেলের মাধ্যমে নাতির ওয়াদা দেওয়া আছে, তাকে যবেহের আদেশ দেওয়া হবে না। ইবন কাসীর আরও বলেন, ইসহাকের পক্ষের বর্ণনাগুলো, আল্লাহই ভালো জানেন, সবই কা'ব আহবার থেকে নেওয়া, আর কা'বের কাছে যা ছিল তার একটি হরফেরও প্রয়োজন এই উম্মতের নেই। এ রায় তাঁর নিজের। এই বিতর্ক কোনো ইহুদি বা খ্রিস্টান ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "Each side also has a report raised to the Prophet ﷺ. The one through al-'Abbas has, in Ibn Kathir's words, two weak narrators; the one through Mu'awiya he calls 'very gharib'. Ahmad's horns report he counts as independent evidence for Isma'il. Ishaq-side stories from Ka'b, 'Ubayd ibn 'Umayr and Abu Maysara are only mentioned. Muhammad ibn Ka'b's report of a convert questioned by 'Umar ibn 'Abd al-'Aziz closes with the line this article keeps: Allah knows best which of them it was; each was pure, good and obedient to his Lord.",
+            "bn": "দুই পক্ষেরই নবী ﷺ পর্যন্ত পৌঁছানো একটি করে বর্ণনা আছে। আব্বাস (রাঃ)-এর সূত্রের বর্ণনায়, ইবন কাসীরের ভাষায়, দুজন দুর্বল বর্ণনাকারী আছেন। মুআবিয়া (রাঃ)-এর সূত্রেরটি তাঁর মতে অত্যন্ত গরীব। শিং নিয়ে আহমাদের বর্ণনাকে তিনি ইসমাঈলের পক্ষে স্বতন্ত্র প্রমাণ ধরেন। ইসহাকের পক্ষে কা'ব, উবায়দ ইবন উমায়র ও আবূ মায়সারার কাহিনিগুলোর কেবল উল্লেখ করা হলো। উমর ইবন আবদুল আযীয এক নওমুসলিমকে প্রশ্ন করেছিলেন। সে ঘটনা নিয়ে মুহাম্মাদ ইবন কা'বের বর্ণনাটি শেষ হয় এমন এক কথায়, যা এ লেখারও কথা: আল্লাহই ভালো জানেন দুজনের কে ছিলেন। দুজনেই ছিলেন পবিত্র, উত্তম, রবের অনুগত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Vow Reaches a Child",
+          "bn": "কোনো মানত সন্তানকে ছোঁয় না"
+        },
+        "p": [
+          {
+            "en": "Jurists drew rulings from the ransom. Ibn 'Abbas, through 'Ikrima in at-Tabari and Ibn Kathir, once ruled that a man who had vowed to slaughter himself must sacrifice a hundred camels, then said that had he ruled a ram it would have sufficed, for Allah said: and We ransomed him with a great dhibh. Al-Qurtubi lists views on a vow to slaughter one's son: a ram (Ibn 'Abbas); a hundred camels (another report from him); an oath's expiation (al-Qasim ibn Muhammad, from him); nothing (Masruq); a sin to seek forgiveness for (ash-Shafi'i); and a sheep or goat (Abu Hanifa), which Ibn al-'Arabi follows.",
+            "bn": "ফকীহরা এই মুক্তিপণ থেকে বিধান বের করেছেন। তাবারী ও ইবন কাসীরে ইকরিমার সূত্রে আছে, নিজেকে যবেহ করার মানত করা এক ব্যক্তিকে ইবন আব্বাস একবার একশো উট কুরবানি করতে বলেছিলেন। পরে তিনি বলেন, দুম্বার ফতোয়া দিলেও তা যথেষ্ট হতো, কারণ আল্লাহ বলেছেন: আর আমি তাকে ছাড়িয়ে নিলাম এক মহান যিবহের বিনিময়ে। নিজের ছেলেকে যবেহ করার মানত নিয়ে কুরতুবী মতগুলো সাজান: একটি দুম্বা (ইবন আব্বাস), একশো উট (তাঁরই আরেক বর্ণনা), কসমের কাফফারা (কাসিম ইবন মুহাম্মাদের সূত্রে তাঁর থেকে), কিছুই না (মাসরূক), এমন গুনাহ যার জন্য ইস্তিগফার করতে হবে (শাফেয়ী), আর একটি ছাগল বা ভেড়া (আবূ হানীফা), যে মত ইবনুল আরাবী গ্রহণ করেন।"
+          },
+          {
+            "en": "Ibn al-'Arabi, in al-Qurtubi, also answers those who asked how a prophet could be commanded such a thing. Obedience and sin, he says, are not qualities inside acts themselves: obedience is the act a command attaches to, and sin the act a prohibition attaches to. The command attached to Ibrahim (AS), so for him it was obedience and trial; the prohibition attaches to us, so for us it is sin. None of the views above lets such a vow be carried out as spoken. This verse licenses no harm to any child, and no vow, oath or dream makes it lawful.",
+            "bn": "কুরতুবীর বরাতে ইবনুল আরাবী সেই প্রশ্নেরও জবাব দেন: একজন নবীকে এমন আদেশ কীভাবে দেওয়া হলো? তিনি বলেন, আনুগত্য আর গুনাহ কোনো কাজের ভেতরের গুণ নয়। যে কাজের সঙ্গে আদেশ যুক্ত হয়, তা আনুগত্য, আর যে কাজের সঙ্গে নিষেধ যুক্ত হয়, তা গুনাহ। আদেশ যুক্ত হয়েছিল ইবরাহীম (আঃ)-এর সঙ্গে, তাই তাঁর জন্য তা ছিল আনুগত্য ও পরীক্ষা। নিষেধ যুক্ত হয়েছে আমাদের সঙ্গে, তাই আমাদের জন্য তা গুনাহ। উপরের কোনো মতেই এমন মানত মুখের কথামতো পূরণ করার সুযোগ নেই। এ আয়াত কোনো শিশুর কোনো ক্ষতির অনুমতি দেয় না, আর কোনো মানত, কসম বা স্বপ্ন তা বৈধ করে না।"
+          }
+        ]
+      }
+    ]
+  },
   "37:110": {
     "sections": [
       {

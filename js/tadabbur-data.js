@@ -52369,6 +52369,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take hold of what Allah has made certain and let it be enough. Where He has left a matter unsaid, do not fill the silence with stories and build your faith on them.",
     "lessonBn": "আল্লাহ যা নিশ্চিত করে দিয়েছেন তা আঁকড়ে ধরুন, সেটুকুই যথেষ্ট মনে করুন। যে বিষয়ে তিনি নীরব থেকেছেন, সেই নীরবতা কাহিনি দিয়ে ভরে তার উপর ঈমান দাঁড় করাবেন না।"
+  },
+  "37:107": {
+    "reflectionEn": "The father had laid his son face down, and the call had already come: you have fulfilled the vision. Then three words close the scene: and We ransomed him with a great sacrifice. The father did not go looking for a substitute, and the son did not bargain for one. The ransom is Allah's own act, given after both of them had submitted. An animal for slaughter took the place of a beloved child, and the Qur'an calls it great without saying in what way. Every year, on the days of sacrifice, believers repeat that exchange. Before the knife is lifted again, it is worth asking: what am I still holding back from Allah, and do I recognise relief, when it comes, as something He sent?",
+    "reflectionBn": "বাবা ছেলেকে উপুড় করে শুইয়ে দিয়েছেন, আর ডাকও এসে গেছে: তুমি স্বপ্নকে সত্য করে দেখিয়েছ। তারপর তিন শব্দে দৃশ্যটা শেষ হয়: আর আমি তাকে ছাড়িয়ে নিলাম এক মহান যবেহের পশুর বিনিময়ে। বাবা বিকল্প খুঁজতে বের হননি, ছেলেও কোনো দরকষাকষি করেনি। মুক্তিপণ আল্লাহর নিজের কাজ, এসেছে দুজনেই মাথা নত করার পরে। প্রিয় সন্তানের জায়গা নিল একটি যবেহের পশু, আর কুরআন তাকে মহান বলেছে, কোন দিক থেকে মহান তা না বলেই। প্রতি বছর কুরবানির দিনে মুমিনরা সেই বিনিময়ের স্মৃতি ফিরিয়ে আনে। এবারের ছুরি ওঠার আগে নিজেকে জিজ্ঞেস করা যায়: আল্লাহর কাছ থেকে আমি এখনো কী আগলে রেখেছি? আর মুক্তি যখন আসে, তখন কি চিনতে পারি যে তা তিনিই পাঠিয়েছেন?",
+    "pointsEn": [
+      "Is there something I love that I have quietly decided Allah may never ask of me?",
+      "When relief came after a hard test, did I see it as Allah's doing, or as my own luck or cleverness?",
+      "The ransom came only after father and son had both submitted. Where am I still waiting to see the way out before I agree to obey?",
+      "If I offer a sacrifice this year, will I think of what it once stood in place of, or only of its price and size?",
+      "Is the rite I repeat every year a habit for me, or a memory of obedience that I am meant to share?"
+    ],
+    "pointsBn": [
+      "প্রিয় এমন কিছু কি আছে, যা নিয়ে মনে মনে ঠিক করে রেখেছি যে আল্লাহ তা কখনো চাইবেন না?",
+      "কঠিন পরীক্ষার পর যখন স্বস্তি এসেছিল, তখন কি তাকে আল্লাহর কাজ বলে দেখেছি, নাকি নিজের ভাগ্য বা বুদ্ধির ফল ভেবেছি?",
+      "বাবা ও ছেলে দুজনেই মাথা নত করার পরেই মুক্তিপণ এসেছিল। কোন ব্যাপারে আমি এখনো বলছি, আগে বেরোনোর পথটা দেখি, তারপর মানব?",
+      "এ বছর কুরবানি দিলে কি ভাবব, এই পশু একদিন কার জায়গায় দাঁড়িয়েছিল? নাকি শুধু তার দাম আর আকারের হিসাবই করব?",
+      "প্রতি বছর যে আমল করি, তা কি আমার কাছে নিছক অভ্যাস, নাকি আনুগত্যের এমন এক স্মৃতি, যার ভাগ আমাকেও নিতে হবে?"
+    ],
+    "lessonEn": "Give Allah your full obedience and leave the way out to Him. Relief that comes after submission is His gift, and the sacrifice repeated each year remembers it.",
+    "lessonBn": "পূর্ণ আনুগত্য আল্লাহকে দিন, বেরোনোর পথ তাঁর হাতেই ছেড়ে দিন। আত্মসমর্পণের পর যে মুক্তি আসে, তা তাঁরই দান। প্রতি বছরের কুরবানি সেই দানের কথাই মনে করিয়ে দেয়।"
   }
 };
 
