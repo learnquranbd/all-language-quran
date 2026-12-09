@@ -47893,6 +47893,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask of anything you rely on whether it hears, sees, and can avail you; only Allah does all three, so give your worship and your trust to Him alone.",
     "lessonBn": "যার উপর ভরসা করেন, তাকে জিজ্ঞেস করুন: সে কি শোনে, দেখে, কোনো কাজে আসে? তিনটিই পারেন কেবল আল্লাহ। তাই ইবাদত আর ভরসা শুধু তাঁকেই দিন।"
+  },
+  "19:73": {
+    "reflectionEn": "Clear verses are recited, and the reply is not about the verses at all. It is a glance around the room: whose houses are finer, whose gatherings fuller, whose clothes better kept? The question the deniers put to the believers moved the subject from what was said to who was saying it, and from truth to comfort. It sounded like evidence. It was a way of not listening. The verses that follow answer it, but the habit it names did not end with them. When something true reaches me from a plain or unfashionable source, do I weigh the words, or the people who carry them? And when my own life is comfortable, do I quietly take that comfort as proof that I am right?",
+    "reflectionBn": "স্পষ্ট আয়াত পড়ে শোনানো হলো, আর জবাব এল এমন, যার সঙ্গে আয়াতের কোনো সম্পর্কই নেই। জবাবটা আসলে চারপাশে একবার চোখ বুলিয়ে নেওয়া: কাদের বাড়িঘর বেশি সুন্দর, কাদের মজলিসে লোক বেশি, কাদের পোশাক বেশি পরিপাটি? অবিশ্বাসীরা মুমিনদের যে প্রশ্ন ছুড়ে দিল, তাতে আলোচনা সরে গেল কী বলা হলো থেকে কে বলছে তার দিকে, সত্য থেকে সচ্ছলতার দিকে। শুনতে প্রমাণের মতো লাগে। আসলে এটা না শোনার একটা কৌশল। পরের আয়াতগুলো এর জবাব দিয়েছে, কিন্তু যে অভ্যাসের কথা এখানে উঠে এল, তা তাদের সঙ্গে শেষ হয়ে যায়নি। কোনো সাদামাটা বা অখ্যাত জায়গা থেকে সত্য কথা আমার কাছে পৌঁছালে আমি কি কথাটা মাপি, নাকি যারা বলছে তাদের মাপি? আর আমার নিজের জীবন আরামে কাটলে আমি কি চুপচাপ সেই আরামকেই ধরে নিই যে আমি ঠিক পথে আছি?",
+    "pointsEn": [
+      "The last time I heard a reminder I did not like, did I answer what was said, or turn to who was saying it?",
+      "Which comforts in my life have I quietly begun to treat as a sign that Allah is pleased with me?",
+      "Do I choose my gatherings by how full and polished they look, or by what is said in them?",
+      "Have I ever thought less of someone's faith because their clothes, home or circle seemed plain to me?",
+      "If my wealth and standing were gone tomorrow, what would be left to show that I was on the right path?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন অপছন্দের কোনো নসিহত শুনেছি, আমি কি কথাটার জবাব দিয়েছি, নাকি যে বলছে তার দিকে আঙুল তুলেছি?",
+      "জীবনের কোন কোন আরামকে আমি নিজের অজান্তেই ধরে নিয়েছি যে আল্লাহ আমার উপর খুশি?",
+      "কোন মজলিসে বসব, তা কি ঠিক করি সেখানে কত লোক আর কত জাঁকজমক তা দেখে, নাকি সেখানে কী আলোচনা হয় তা দেখে?",
+      "কারও পোশাক, ঘর বা সঙ্গীসাথি সাধারণ দেখে আমি কি কখনো তার ঈমানকে ছোট করে দেখেছি?",
+      "কাল যদি আমার সম্পদ আর মর্যাদা চলে যায়, তবে আমি যে সঠিক পথে ছিলাম, তার প্রমাণ হিসেবে কী বাকি থাকবে?"
+    ],
+    "lessonEn": "Weigh what is said by its truth, not by the wealth or polish of those who say it, and never take your own comfort as proof that you are right.",
+    "lessonBn": "কথার বিচার করুন তার সত্যতা দিয়ে, যারা বলছে তাদের সম্পদ বা চাকচিক্য দিয়ে নয়। আর নিজের আরাম-আয়েশকে কখনো আপনার ঠিক থাকার প্রমাণ ভাববেন না।"
   }
 };
 

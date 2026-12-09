@@ -4831,6 +4831,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "Verses Recited, a Boast Returned",
+          "bn": "আয়াতের জবাবে অহংকার"
+        },
+        "p": [
+          {
+            "en": "And when Our verses are recited to them as clear proofs. Al-Qurtubi first asks who them refers to, and answers from the passage itself: the disbelievers already named, the one who asked in 19:66 whether, once dead, he would really be brought out alive, and the wrongdoers of 19:72 who are left on their knees. When the Qur'an is read to such people, he says, they take pride in the world and say: what is it with us, if we are on falsehood, that we have more wealth and a mightier band of men?",
+            "bn": "আর যখন তাদের কাছে আমার আয়াতগুলো স্পষ্ট প্রমাণ হিসেবে তিলাওয়াত করা হয়। কুরতুবী প্রথমে জানতে চান, 'তাদের' বলতে কাদের বোঝানো হয়েছে। উত্তরটা তিনি এই অংশ থেকেই দেন। এরা সেই কাফির, যাদের কথা আগেই এসেছে। একজন ১৯:৬৬ আয়াতে প্রশ্ন তুলেছিল, মরে যাওয়ার পর কি সত্যিই আমাকে জীবিত করে বের করা হবে? আর আছে ১৯:৭২ আয়াতের সেই যালিমরা, যাদের নতজানু অবস্থায় রেখে দেওয়া হবে। কুরতুবী বলেন, এদের সামনে কুরআন পড়া হলে এরা দুনিয়া নিয়ে গর্ব করে আর বলে: আমরা যদি বাতিলের উপরই থাকি, তবে আমাদের সম্পদ বেশি আর দলবল শক্তিশালী কেন?"
+          },
+          {
+            "en": "The word bayyinat, clear proofs, is not decoration. At-Tabari glosses it as plain to whoever reflects on the verses and thinks them over: they are proofs of what Allah made them proofs of for His servants. Al-Qurtubi lists the ways they can be clear: set out in wording and distinct in meaning and aim; or openly inimitable, a challenge no one could meet; or arguments and demonstrations. Then he chooses. The word is best read as an emphatic circumstantial clause, like musaddiqan in 2:91, because Allah's verses are never anything but clear.",
+            "bn": "বাইয়িনাত, অর্থাৎ স্পষ্ট প্রমাণ, শব্দটা এখানে নিছক অলংকার নয়। তাবারীর ব্যাখ্যায়, যে আয়াতগুলো নিয়ে ভাবে ও চিন্তা করে, তার কাছে এগুলো পরিষ্কার। আল্লাহ বান্দাদের জন্য যে বিষয়ের প্রমাণ হিসেবে এগুলো দিয়েছেন, এগুলো সেই বিষয়েরই প্রমাণ। আয়াত কোন কোন দিক থেকে স্পষ্ট হতে পারে, কুরতুবী তার একটা তালিকা দেন। শব্দে গোছানো, অর্থে আর উদ্দেশ্যে পরিষ্কার। অথবা খোলাখুলি অলৌকিক, এমন চ্যালেঞ্জ যার মোকাবিলা কেউ করতে পারেনি। অথবা যুক্তি ও প্রমাণ। তারপর তিনি একটি মত বেছে নেন। শব্দটাকে জোর দেওয়ার জন্য আনা অবস্থাবাচক পদ ধরাই উত্তম, ঠিক যেমন ২:৯১ আয়াতে মুসাদ্দিকান। কারণ আল্লাহর আয়াত স্পষ্ট না হয়ে পারে না।"
+          },
+          {
+            "en": "As-Sa'di draws out what such clarity ought to produce. The verses point plainly, he writes, to the oneness of Allah and the truthfulness of His messengers, and they require of whoever hears them sincere faith and firm certainty. These listeners met them with the opposite of what they deserved. They mocked the verses and those who believed in them, and argued from their own good condition in the world that they were better than the believers. The reply in the verse is not an answer to the recitation. It is a way of turning from it.",
+            "bn": "এমন স্পষ্টতার ফল কী হওয়া উচিত, সা'দী তা খুলে বলেন। তাঁর ভাষায়, আয়াতগুলো পরিষ্কারভাবে আল্লাহর একত্ব আর তাঁর রাসূলদের সত্যবাদিতার দিকে ইশারা করে। যে শোনে, তার উপর এগুলো দাবি রাখে খাঁটি ঈমান আর দৃঢ় ইয়াকীনের। কিন্তু এই শ্রোতারা আয়াতের প্রাপ্যের ঠিক উল্টো আচরণ করল। তারা আয়াত নিয়ে ঠাট্টা করল, যারা ঈমান এনেছে তাদের নিয়েও। আর দুনিয়াতে নিজেদের ভালো অবস্থাকে দলিল বানিয়ে দাবি করল, তারা মুমিনদের চেয়ে উত্তম। তাই আয়াতে উদ্ধৃত জবাবটা তিলাওয়াতের জবাব নয়। এটা তিলাওয়াত থেকে মুখ ফিরিয়ে নেওয়ার একটা ধরন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quraysh Facing the Companions",
+          "bn": "সাহাবিদের সামনে কুরাইশ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the two sides without hesitation. Those who disbelieve are Quraysh; those who believe are the Companions of Muhammad ﷺ. He relays the same identification from Mujahid through two chains: it is Quraysh who say this to the Companions, and it is their own gatherings they boast of. Al-Qurtubi and al-Baghawi narrow the first party to an-Nadr ibn al-Harith and his circle of Quraysh, and the second to the poor among the Companions. Al-Muyassar keeps it general: those who disbelieve in Allah, speaking to those who believe in Him.",
+            "bn": "দুই পক্ষের নাম তাবারী দ্বিধা ছাড়াই বলে দেন। যারা কুফরি করেছে, তারা কুরাইশ। আর যারা ঈমান এনেছে, তারা মুহাম্মাদ ﷺ-এর সাহাবিরা। মুজাহিদ থেকেও তিনি দুটি সনদে একই কথা আনেন: কুরাইশরাই সাহাবিদের উদ্দেশে কথাটা বলত, আর গর্ব করত নিজেদের মজলিস নিয়ে। কুরতুবী ও বাগাভী প্রথম পক্ষকে আরও নির্দিষ্ট করেন: কুরাইশের নাদর ইবনুল হারিস ও তার লোকজন। দ্বিতীয় পক্ষ বলতে তাঁরা বোঝান সাহাবিদের মধ্যে যারা গরিব ছিলেন। মুয়াসসার কথাটা সাধারণ রাখে: আল্লাহকে যারা অস্বীকার করে, তারা বলছে আল্লাহর উপর যারা ঈমান এনেছে তাদের।"
+          },
+          {
+            "en": "Why would such a question bite? Qatada, in at-Tabari's report, says the idolaters saw roughness in the Companions' way of living and a hard, unkempt look about them, so they hinted at it in the words you hear. Al-Qurtubi fills in the picture, and al-Baghawi's wording is nearly the same. The believers were rough in living and shabby in dress, while the idolaters combed their hair, oiled their heads and wore their finest clothes. Then they turned to the believers and asked which of the two parties was better in maqam and finer in nadiyy.",
+            "bn": "এমন প্রশ্ন গায়ে লাগত কেন? তাবারীর বর্ণনায় কাতাদা বলেন, মুশরিকরা দেখত সাহাবিদের জীবনযাপনে কষ্ট আর চেহারায় রুক্ষ, অযত্নের ছাপ। তাই তারা এই কথাগুলোর মধ্য দিয়ে খোঁচা দিত। কুরতুবী ছবিটা আরও পূর্ণ করেন, আর বাগাভীর ভাষাও প্রায় একই। মুমিনদের দিন কাটত টানাটানিতে, পরনে থাকত জীর্ণ কাপড়। অন্যদিকে মুশরিকরা চুল আঁচড়াত, মাথায় তেল দিত, সবচেয়ে ভালো পোশাকটা পরত। তারপর মুমিনদের দিকে ফিরে জিজ্ঞেস করত, দুই দলের মধ্যে কারা মাকামে উত্তম, আর নাদিয়্যে কারা বেশি সুন্দর?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Maqam: A House or a Rank",
+          "bn": "মাকাম: ঘর, নাকি প্রতিপত্তি"
+        },
+        "p": [
+          {
+            "en": "The first measure is maqam. At-Tabari reads it as the place where they reside, meaning their homes and dwellings, and supports it from Ibn 'Abbas through several chains. In Abu Zabyan's report, Ibn 'Abbas said: the maqam is the dwelling, and the nadiyy is the sitting. Through al-'Awfi's chain he joins to the dwelling and the sitting the comfort and delight they lived in, and points to Pharaoh's people, who left behind gardens and springs, crops and a maqam karim, a noble place (44:25 and 44:26).",
+            "bn": "প্রথম মাপকাঠি মাকাম। তাবারী এর অর্থ করেন যেখানে তারা বসবাস করে, অর্থাৎ তাদের ঘরবাড়ি ও আবাস। এর পক্ষে তিনি ইবন আব্বাস (রাঃ) থেকে একাধিক সনদে বর্ণনা আনেন। আবু যাবইয়ানের বর্ণনায় ইবন আব্বাস (রাঃ) বলেন: মাকাম মানে বাসস্থান, আর নাদিয়্য মানে মজলিস। আওফীর সনদে তিনি বাসস্থান আর মজলিসের সঙ্গে যোগ করেন সেই আরাম আর আনন্দ, যার মধ্যে তারা ডুবে ছিল। তারপর তিনি ফিরআউনের লোকদের কথা মনে করিয়ে দেন, যারা পেছনে ফেলে গিয়েছিল বাগান, ঝরনা, শস্যক্ষেত আর মাকামিন কারীম, অর্থাৎ সম্মানজনক আবাস (৪৪:২৫ ও ৪৪:২৬)।"
+          },
+          {
+            "en": "Ibn Kathir the commentator stays with houses: finer dwellings and loftier homes. Al-Qurtubi records the same sense and then a second, introduced with it is said: maqam as the place where weighty matters are settled, so that the question becomes which party has more standing and more supporters. As-Sa'di reads it as their position in this world: abundant wealth and children, and desires amply met. The commentators draw the word at different widths: a house, a rank, or a whole condition of life.",
+            "bn": "তাফসীরকার ইবন কাসীর ঘরবাড়ির অর্থেই থাকেন: আরও সুন্দর আবাস, আরও উঁচু বাড়ি। কুরতুবী এই অর্থ উল্লেখ করে 'বলা হয়' কথাটি দিয়ে আরেকটি অর্থ আনেন। মাকাম সেই জায়গা, যেখানে বড় বড় বিষয়ের ফয়সালা হয়। তখন প্রশ্নটা দাঁড়ায়, কোন দলের প্রভাব বেশি, সাহায্যকারী বেশি? সা'দী এর অর্থ করেন দুনিয়াতে তাদের অবস্থান: বিপুল ধনসম্পদ, অনেক সন্তান, আর মনের চাওয়াগুলো ভরপুর মিটে যাওয়া। তাফসীরকারেরা শব্দটাকে ভিন্ন ভিন্ন পরিসরে ধরেছেন। কারও কাছে এটা ঘর, কারও কাছে প্রতিপত্তি, কারও কাছে গোটা জীবনের অবস্থা।"
+          },
+          {
+            "en": "There is a difference in recitation too. Al-Qurtubi reports that Ibn Kathir the Qur'an reciter, a different man from the commentator just quoted, read muqaman with a damma, as did Ibn Muhaysin, Humayd and Shibl ibn 'Abbad. On that reading the word is the place of residing, or a verbal noun meaning the act of residing. Al-Baghawi notes the same reading from Ibn Kathir and glosses it as residence. The rest read maqaman, which both take as home and dwelling. Either way, the boast concerns where and how one lives.",
+            "bn": "কিরাআতেও একটা পার্থক্য আছে। কুরতুবী জানান, কারী ইবন কাসীর পড়েছেন মুকামান, মীমে পেশ দিয়ে। ইনি একটু আগে উদ্ধৃত তাফসীরকার ইবন কাসীর নন, ভিন্ন মানুষ। ইবন মুহাইসিন, হুমাইদ আর শিবল ইবন আব্বাদও এভাবে পড়েছেন। এই কিরাআতে শব্দটার অর্থ বসবাসের জায়গা, অথবা ক্রিয়াবাচক বিশেষ্য হিসেবে বসবাস করাটাই। বাগাভীও ইবন কাসীরের এই কিরাআত উল্লেখ করে অর্থ করেন অবস্থান। বাকিরা পড়েছেন মাকামান, যার অর্থ দুজনের কাছেই ঘর ও আবাস। যেভাবেই পড়া হোক, গর্বের বিষয় একটাই: কোথায় আর কীভাবে থাকা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nadiyy, While the Seats Are Filled",
+          "bn": "নাদিয়্য: যতক্ষণ আসর জমে"
+        },
+        "p": [
+          {
+            "en": "The second measure is nadiyy, and on its core sense the sources agree: the majlis, the sitting where people gather. At-Tabari gives the verb behind it, nadawtu l-qawm, I gathered the people in a sitting, and says that to be in the nadiyy of one's people or in their nadi is the same thing. He cites a line of Hatim, who boasts of being called among the first of the assembly and not looked at with narrowed eyes. His text also recalls Lut's people, who did wrong in your nadi (29:29), and Qatada recites let him call his nadi (96:17).",
+            "bn": "দ্বিতীয় মাপকাঠি নাদিয়্য। এর মূল অর্থে সব সূত্র একমত: মজলিস, যেখানে লোকজন একসঙ্গে বসে। তাবারী এর পেছনের ক্রিয়াটি দেখান: নাদাওতুল কাওম, অর্থাৎ আমি লোকদের এক মজলিসে জড়ো করলাম। তিনি বলেন, কেউ নিজের লোকদের নাদিয়্যে আছে বলা আর তাদের নাদীতে আছে বলা একই কথা। প্রমাণ হিসেবে তিনি হাতিমের একটি পঙক্তি আনেন। সেখানে কবি গর্ব করেন, মজলিসের প্রথম সারির লোকদের মধ্যে তাঁকে ডাকা হয়েছে, কেউ তাঁর দিকে বাঁকা চোখে তাকায়নি। তাবারীর আলোচনায় লূত (আঃ)-এর কওমের কথাও আসে, যারা তোমাদের নাদীতে মন্দ কাজ করত (২৯:২৯)। আর কাতাদা তিলাওয়াত করেন: সে তার নাদীকে ডাকুক (৯৬:১৭)।"
+          },
+          {
+            "en": "Ibn Kathir defines the word as the gathering of men for talk, and draws out the boast inside it: their meeting place was busier, with more people arriving and calling in. Al-Qurtubi gives a second gloss from Ibn 'Abbas, al-manzar, the look or outward show, and links the word to Dar an-Nadwa, the house where the idolaters met to consult on their affairs. He closes with a precise note from the lexicographer al-Jawhari: the nadiyy is a people's sitting and the place of their talk, and once they disperse, it is no longer a nadiyy.",
+            "bn": "ইবন কাসীর শব্দটির সংজ্ঞা দেন: পুরুষদের কথাবার্তার জন্য জমায়েত। তারপর এর ভেতরের গর্বটুকু বের করে আনেন। তাদের বৈঠকখানা ছিল বেশি সরগরম, সেখানে আসা-যাওয়ার লোক বেশি। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আরেকটি অর্থ আনেন: আল-মানযার, অর্থাৎ চেহারা বা বাইরের জৌলুস। শব্দটাকে তিনি দারুন নাদওয়ার সঙ্গেও মেলান, যে ঘরে বসে মুশরিকরা নিজেদের বিষয়ে পরামর্শ করত। শেষে তিনি অভিধানবিদ জাওহারীর একটি সূক্ষ্ম কথা উদ্ধৃত করেন। নাদিয়্য হলো লোকদের বসার আর গল্পের জায়গা। তারা উঠে চলে গেলে সেটা আর নাদিয়্য থাকে না।"
+          },
+          {
+            "en": "As-Sa'di adds the decor: their gatherings and meeting places were adorned and embellished. Al-Jawhari's note shows why the boast was about more than furniture. A nadiyy is not a room but a room in use; it exists only while people fill it. What the deniers held up as proof was a crowd: who sits with whom, how many come, how often. Asking which party has the finer nadiyy is asking whose company is more sought after, and it assumes that the busier table must sit nearer the truth.",
+            "bn": "সা'দী সাজসজ্জার কথাও যোগ করেন: তাদের মজলিস আর বৈঠকখানা ছিল সাজানো-গোছানো, চাকচিক্যে ভরা। জাওহারীর কথা থেকে বোঝা যায়, গর্বটা শুধু আসবাবপত্র নিয়ে ছিল না। নাদিয়্য কোনো খালি ঘর নয়, লোকে ভরা ঘর। মানুষ যতক্ষণ বসে থাকে, ততক্ষণই তার অস্তিত্ব। অবিশ্বাসীরা যাকে প্রমাণ হিসেবে তুলে ধরল, তা আসলে ভিড়: কে কার সঙ্গে বসে, কতজন আসে, কত ঘন ঘন। কাদের নাদিয়্য বেশি সুন্দর, এই প্রশ্নের মানে কাদের সঙ্গ মানুষ বেশি খোঁজে। আর প্রশ্নটা ধরে নেয়, যে আসরে ভিড় বেশি, সত্যও বুঝি সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reasoning From a Full House",
+          "bn": "ভরা ঘর থেকে টানা যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari rewrites the question in full, and the paraphrase shows how much the two short phrases carry. Which of the two parties, we or you, is wider in living, easier of mind, better housed, better seated, and more gathered in number and following at its sitting? Ibn Kathir says what the question was for. They spoke boasting over the believers and arguing from these things that their false religion was sound. They meant: how could we, living like this, be on falsehood, while those hiding in the house of al-Arqam ibn Abi l-Arqam and houses like it are on the truth?",
+            "bn": "তাবারী পুরো প্রশ্নটা নিজের ভাষায় খুলে লেখেন। তাতে বোঝা যায়, ছোট্ট দুটি শব্দগুচ্ছে কতখানি কথা ধরা আছে। দুই দলের মধ্যে, আমরা না তোমরা, কাদের জীবন বেশি সচ্ছল, মন বেশি নিশ্চিন্ত, ঘর বেশি ভালো, মজলিস বেশি সুন্দর? কাদের মজলিসে লোকজন আর অনুসারী বেশি জড়ো হয়? প্রশ্নটা কেন করা হতো, ইবন কাসীর তা বলে দেন। তারা মুমিনদের সামনে গর্ব করত, আর এসব দিয়ে প্রমাণ করতে চাইত যে তাদের বাতিল ধর্মটাই ঠিক। তাদের কথার মানে ছিল: এমন অবস্থায় থেকেও আমরা বাতিলের উপর, আর যারা আরকাম ইবন আবিল আরকামের ঘরে ও তার মতো আরও কিছু ঘরে লুকিয়ে থাকে, তারা হকের উপর, এ কী করে হয়?"
+          },
+          {
+            "en": "Ibn Kathir sets the boast beside three others the Qur'an records. Those who disbelieve said of those who believe: had it been good, they would not have reached it before us (46:11). Nuh's people said: shall we believe in you, when the lowliest follow you (26:111)? And Allah says He tried some by means of others, so that they would say: are these the ones Allah has favoured from among us? Is Allah not most knowing of the grateful (6:53)? Each time, the standing of the followers is offered as the verdict on the message.",
+            "bn": "ইবন কাসীর এই গর্বকে কুরআনে উল্লিখিত আরও তিনটি কথার পাশে রাখেন। কাফিররা মুমিনদের সম্পর্কে বলেছিল: এটা যদি ভালো কিছু হতো, তবে এরা আমাদের আগে সেখানে পৌঁছাতে পারত না (৪৬:১১)। নূহ (আঃ)-এর কওম বলেছিল: আমরা কি তোমার উপর ঈমান আনব, অথচ নিচু শ্রেণির লোকেরা তোমার অনুসরণ করছে (২৬:১১১)? আর আল্লাহ বলেন, তিনি কিছু লোককে অন্যদের দিয়ে পরীক্ষা করেছেন, যাতে তারা বলে: আমাদের মধ্যে এদের উপরই কি আল্লাহ অনুগ্রহ করলেন? আল্লাহ কি কৃতজ্ঞদের সবচেয়ে ভালো জানেন না (৬:৫৩)? প্রতিবারই অনুসারীদের সামাজিক অবস্থানকে বার্তার বিচারের রায় হিসেবে পেশ করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Doubt Aimed at the Weak",
+          "bn": "দুর্বলের মনে সন্দেহের বীজ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi looks past the speakers to the audience they had in mind. Their aim, he writes, was to bring doubt into the hearts of the weak, and to make them imagine that a man's growing wealth shows he is right about his religion. As if, he adds, they had never seen a poor man among the disbelievers or a rich man among the Muslims. And they did not know that Allah had steered His friends away from being deceived by this world and from leaning too far towards it.",
+            "bn": "কুরতুবী বক্তাদের ছাড়িয়ে তাকান সেই শ্রোতাদের দিকে, যাদের লক্ষ্য করে কথাটা বলা। তিনি লেখেন, তাদের উদ্দেশ্য ছিল দুর্বলদের মনে সন্দেহ ঢুকিয়ে দেওয়া। তারা বোঝাতে চাইত, যার সম্পদ বাড়ছে, দ্বীনের ব্যাপারে সেই বুঝি সঠিক। কুরতুবী যোগ করেন, যেন তারা কাফিরদের মধ্যে কোনো গরিব দেখেনি, আর মুসলিমদের মধ্যে কোনো ধনী দেখেনি! তারা এটাও জানত না যে আল্লাহ তাঁর প্রিয় বান্দাদের দুনিয়ার ধোঁকায় পড়া থেকে আর দুনিয়ার দিকে মাত্রাছাড়া ঝুঁকে পড়া থেকে দূরে রেখেছেন।"
+          },
+          {
+            "en": "As-Sa'di sets the argument out as premise and conclusion, then breaks it. Their premise was that they had more wealth and children, had gained most of what they sought from the world, and sat in adorned gatherings, while the believers had none of this; so they concluded that they were better than the believers. This, he says, is a proof in the utmost corruption, a case of turning realities upside down. Abundant wealth and children and a fine appearance are very often the cause of their owner's ruin, his misery and his harm.",
+            "bn": "সা'দী যুক্তিটাকে ভিত্তি আর সিদ্ধান্তে ভাগ করে সাজান, তারপর ভেঙে দেন। তাদের ভিত্তি ছিল এই: আমাদের সম্পদ আর সন্তান বেশি, দুনিয়াতে যা চেয়েছি তার বেশির ভাগই পেয়েছি, আমাদের মজলিস সাজানো-গোছানো। মুমিনদের এসবের কিছুই নেই। অতএব সিদ্ধান্ত: আমরা মুমিনদের চেয়ে উত্তম। সা'দী বলেন, এটা চরম ভ্রান্ত এক দলিল, বাস্তবতাকে উল্টে দেওয়ার নমুনা। কারণ বিপুল সম্পদ, অনেক সন্তান আর সুন্দর চেহারা প্রায়ই তার মালিকের ধ্বংস, দুর্ভাগ্য আর অনিষ্টের কারণ হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim on Trial, Not Wealth",
+          "bn": "বিচার সম্পদের নয়, দাবির"
+        },
+        "p": [
+          {
+            "en": "The verse judges a claim, not wealth itself, and Ma'arif al-Qur'an, on this passage, is careful about the difference. There are good people, it says, who follow the Qur'an's teaching and do not count wealth and worldly honour as the fruit of their own effort and merit, but as Allah's bounty, held as a trust from Him and spent as He commands. They know it will not last, and the prospect of losing it does not trouble them. Among them it names the prophets Sulayman and Dawud (AS), many followers of the Prophet ﷺ and a multitude of pious believers.",
+            "bn": "আয়াতটি বিচার করছে একটা দাবির, সম্পদের নিজের নয়। মাআরিফুল কুরআন এই অংশের আলোচনায় পার্থক্যটা সতর্কভাবে ধরে রাখে। সেখানে বলা হয়েছে, এমন নেক মানুষও আছেন, যারা কুরআনের শিক্ষা মেনে সম্পদ আর দুনিয়ার সম্মানকে নিজের চেষ্টা বা যোগ্যতার ফল মনে করেন না। তাঁরা একে দেখেন আল্লাহর দান হিসেবে, তাঁর পক্ষ থেকে আমানত, যা খরচ হবে তাঁরই হুকুম মতো। তাঁরা জানেন, এসব চিরকাল থাকবে না, আর হারানোর আশঙ্কাও তাঁদের অস্থির করে না। এঁদের মধ্যে মাআরিফ নাম করে সুলাইমান ও দাউদ (আঃ)-এর, নবী ﷺ-এর বহু অনুসারীর আর অসংখ্য মুত্তাকী মুমিনের।"
+          },
+          {
+            "en": "So the error in the question is not owning fine houses or keeping a full gathering. It is reading them as a verdict. Ma'arif puts it plainly: passing prosperity is neither a token of Allah's goodwill nor a mark of personal merit, since it often happens that the foolish and undeserving are laden with wealth while the wise and learned spend their lives in poverty. The next verse, 19:74, answers the boast in its own terms. None of the commentaries fetched for this verse attaches a hadith to it.",
+            "bn": "তাহলে প্রশ্নটার ভুল সুন্দর বাড়ির মালিক হওয়ায় নয়, ভরা মজলিস জমানোতেও নয়। ভুল হলো এগুলোকে রায় হিসেবে পড়া। মাআরিফ সোজা কথায় বলে, ক্ষণস্থায়ী সচ্ছলতা আল্লাহর সন্তুষ্টির নিদর্শনও নয়, নিজের যোগ্যতার প্রমাণও নয়। কারণ প্রায়ই দেখা যায়, নির্বোধ আর অযোগ্য লোকের ঘরে সম্পদের পাহাড়, অথচ জ্ঞানী আর বিদ্বান মানুষ সারা জীবন অভাবে কাটান। পরের আয়াত, ১৯:৭৪, এই গর্বের জবাব দেয় তারই ভাষায়। এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Asked in Silence",
+          "bn": "নীরবে করা সেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "One caution needs saying plainly. The verse describes what particular men of Quraysh said to particular believers, as the commentators report it. It licenses nothing against any living person or community. It is no measure for ranking rich and poor nations, wealthy and struggling families, or any group today, in either direction: it makes neither the prosperous into deniers nor the poor into the faithful. The flaw it exposes is a way of reasoning, and that flaw is open to anyone, believer or not, who reads comfort as approval.",
+            "bn": "একটা সতর্কবাণী সোজাসুজি বলা দরকার। তাফসীরকারদের বর্ণনা অনুযায়ী, আয়াতটি নির্দিষ্ট কিছু কুরাইশ নির্দিষ্ট কিছু মুমিনকে যা বলেছিল, তারই বিবরণ। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। ধনী আর গরিব দেশ, সচ্ছল আর টানাটানির পরিবার, কিংবা আজকের কোনো দলকে মাপার মাপকাঠিও এটা নয়, কোনো দিক থেকেই নয়। এ আয়াত সচ্ছলদের অবিশ্বাসী বানায় না, গরিবদেরও ঈমানদার বানায় না। এটি যে ত্রুটি ধরিয়ে দেয়, তা চিন্তার একটা ধরন। আর সেই ফাঁদে যে কেউ পড়তে পারে, মুমিন হোক বা না হোক, যদি সে আরামকে আল্লাহর সন্তুষ্টি ভেবে বসে।"
+          },
+          {
+            "en": "That is where the verse turns towards the reader. The question which party is better in house and gathering can be asked silently, from inside a comfortable life. It surfaces when a reminder is set aside because the person giving it seems unpolished, when a circle is preferred because it is busy and well dressed, or when personal ease is taken as a sign of being on the right side. The verse records the question so that it can be recognised, including when it is the reader's own.",
+            "bn": "এখানে এসেই আয়াতটি পাঠকের দিকে ফেরে। কোন দলের ঘর আর মজলিস বেশি ভালো, এই প্রশ্ন মুখে না এনেও করা যায়, নিজের আরামের ভেতরে বসেই। প্রশ্নটা মাথা তোলে, যখন নসিহতকারীকে সাদাসিধে দেখে তার কথা সরিয়ে রাখা হয়। যখন কোনো মজলিসকে বেছে নেওয়া হয় শুধু ভিড় আর পরিপাটি পোশাক দেখে। কিংবা যখন নিজের স্বাচ্ছন্দ্যকেই ধরে নেওয়া হয় ঠিক পক্ষে থাকার আলামত। আয়াতটি প্রশ্নটা লিখে রেখেছে, যাতে তাকে চেনা যায়, এমনকি যখন সেটা নিজের মনেরই প্রশ্ন।"
+          }
+        ]
+      }
+    ]
+  },
   "19:75": {
     "sections": [
       {
