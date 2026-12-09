@@ -3683,6 +3683,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "After a Disputed Book",
+          "bn": "মতভেদের কিতাবের পরে"
+        },
+        "p": [
+          {
+            "en": "Man 'amila salihan fa-li-nafsihi, wa man asa'a fa-'alayha, wa ma rabbuka bi-zallamin li-l-'abid: whoever does righteousness, it is for his own soul; whoever does evil, it is against it; and your Lord is not unjust to the servants. The verse stands in a passage about a Book and the people who hear it. In 41:40 those who twist Allah's verses are told they are not hidden from Him: do whatever you will; He sees what you do. 41:44 then calls the Qur'an guidance and healing for those who believe.",
+            "bn": "মান আমিলা সালিহান ফালিনাফসিহি, ওয়া মান আসাআ ফাআলাইহা, ওয়া মা রাব্বুকা বিযাল্লামিল লিল আবীদ। অর্থ: যে সৎকাজ করে, তা তার নিজের জন্য; যে মন্দ করে, তা তার নিজেরই বিপক্ষে; আর তোমার রব বান্দাদের প্রতি যুলমকারী নন। আয়াতটির জায়গা এমন এক অংশে, যার বিষয় আল্লাহর কিতাব আর সেই কিতাবের শ্রোতারা। ৪১:৪০ আয়াতে যারা আল্লাহর আয়াতকে বাঁকা পথে টানে, তাদের জানিয়ে দেওয়া হয়েছে, তারা তাঁর কাছে লুকানো নয়। যা খুশি করো, তোমরা যা করো তিনি তা দেখেন। এরপর ৪১:৪৪ আয়াত কুরআনকে বলেছে মুমিনদের জন্য হিদায়াত ও শিফা।"
+          },
+          {
+            "en": "Then 41:45 turns to Musa (AS). He too was given the Book, and it was disputed; were it not for a word that had gone before from your Lord, the matter between them would already have been decided. Judgement between the disputing parties is held back. This verse then speaks of each person singly: what a deed does to the one who does it, and the Lord who wrongs no one. 'Your Lord' is addressed to the Prophet ﷺ, as in 41:43 and 41:45, and at-Tabari's gloss keeps the address: your Lord, O Muhammad.",
+            "bn": "তারপর ৪১:৪৫ আয়াত ফিরে যায় মূসা (আঃ)-এর দিকে। তাঁকেও কিতাব দেওয়া হয়েছিল, আর তা নিয়ে মতভেদ হয়েছিল। তোমার রবের পক্ষ থেকে আগেই একটি কথা স্থির হয়ে না থাকলে তাদের মধ্যে ফয়সালা এতদিনে হয়েই যেত। বিবদমান পক্ষগুলোর বিচার তাই আপাতত মুলতবি। এরপর এ আয়াত প্রত্যেক মানুষের কথা বলে আলাদা করে: আমল তার কর্তার কী করে, আর সেই রবের কথা, যিনি কারও প্রতি যুলম করেন না। 'তোমার রব' কথাটি নবী ﷺ-কে সম্বোধন করে বলা, যেমন ৪১:৪৩ ও ৪১:৪৫ আয়াতে। তাবারীর ব্যাখ্যাতেও সম্বোধনটি রয়ে গেছে: হে মুহাম্মাদ, তোমার রব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Left Unsaid",
+          "bn": "উহ্য থেকে যাওয়া শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi begins with the grammar: man 'amila salihan fa-li-nafsihi is a condition and its answer, and he runs straight on to wa man asa'a fa-'alayha, which has the same build. Both answers are clipped. Fa-li-nafsihi says only 'then for his soul', and fa-'alayha only 'then upon it'. What is for the soul, and what lies upon it, the verse does not say. Al-Baghawi, in the text fetched for this verse, quotes the verse and adds nothing of his own. The other commentators each supply the missing word, and their choices differ.",
+            "bn": "কুরতুবী শুরু করেন ব্যাকরণ দিয়ে। মান আমিলা সালিহান ফালিনাফসিহি হলো শর্ত আর তার জবাব। এরপরই তিনি আনেন ওয়া মান আসাআ ফাআলাইহা, যার গড়নও একই। দুটো জবাবই ছাঁটা। ফালিনাফসিহি শুধু বলে 'তাহলে তার নফসের জন্য', আর ফাআলাইহা শুধু বলে 'তাহলে তার উপর'। নফসের জন্য কী, আর তার উপর কী চাপে, আয়াত তা খুলে বলে না। এ আয়াতের যে পাঠ আনা হয়েছে, তাতে বাগাভী আয়াতটি উদ্ধৃত করেই থেমে যান, নিজের কোনো কথা যোগ করেন না। বাকি মুফাসসিররা প্রত্যেকে উহ্য শব্দটি বসিয়ে দেন, আর তাঁদের বাছাই এক রকম নয়।"
+          },
+          {
+            "en": "Ibn Kathir supplies benefit and its opposite: the benefit of it returns only to himself, and its wabal, the evil outcome, comes back only on him. The Muyassar supplies reward and burden: the reward of his deed is his, and the wizr, the load of his deed, is on him. As-Sa'di doubles each side: its benefit and its reward; its harm and its punishment. Al-Qurtubi's own wording is the shortest: whoever obeys, the reward is his; whoever does evil, the punishment is on him. At-Tabari alone supplies a verb, and his comes next.",
+            "bn": "ইবন কাসীর বসান লাভ আর তার উল্টোটা: এর লাভ ফিরে আসে কেবল তার নিজের কাছে, আর এর ওয়াবাল, মানে মন্দ পরিণতি, পড়ে কেবল তারই উপর। মুয়াসসার বসায় সওয়াব আর বোঝা: আমলের সওয়াব তার, আর আমলের উইযর, মানে বোঝা, তার নিজের ঘাড়ে। সা'দী প্রতিটি দিক দ্বিগুণ করেন: এর উপকার ও সওয়াব, এর ক্ষতি ও শাস্তি। কুরতুবীর নিজের ভাষা সবচেয়ে ছোট: যে আনুগত্য করে, সওয়াব তার; যে মন্দ করে, শাস্তি তার উপর। কেবল তাবারী বসান একটি ক্রিয়া, আর তাঁর কথা আসছে এর পরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For the Soul, Upon the Soul",
+          "bn": "নফসের পক্ষে, নফসের উপরে"
+        },
+        "p": [
+          {
+            "en": "The two answers turn on two small prepositions. Li, for, marks what is gained; 'ala, upon, marks what weighs down. The reference shifts as well: fa-li-nafsihi is 'for his soul', with the doer still in view, while fa-'alayha is 'upon it', pointing to the soul alone. The pairing is not unique to this verse. 45:15 repeats its first two clauses word for word and then ends differently: then to your Lord you will be returned. 6:104 uses the same pair for sight: whoever will see does so for his soul, and whoever is blind does harm against it.",
+            "bn": "জবাব দুটো দাঁড়িয়ে আছে ছোট দুটি শব্দের উপর। লি মানে জন্য, তাতে বোঝায় যা লাভ হলো। আলা মানে উপর, তাতে বোঝায় যা ভার হয়ে চাপল। কার দিকে ইঙ্গিত, সেটাও বদলে যায়। ফালিনাফসিহি মানে 'তার নফসের জন্য', কর্তা তখনো চোখের সামনে। ফাআলাইহা মানে 'তার উপর', ইঙ্গিত শুধু নফসের দিকে। এ জোড়া কেবল এই আয়াতে নেই। ৪৫:১৫ আয়াত এর প্রথম দুই বাক্য হুবহু বলে, তারপর শেষ করে অন্যভাবে: তারপর তোমাদের রবের কাছেই তোমাদের ফিরিয়ে নেওয়া হবে। ৬:১০৪ আয়াতে একই জোড়া দেখা নিয়ে: যে দেখবে, তা তার নিজের কল্যাণে; যে অন্ধ থাকবে, অকল্যাণ তার নিজেরই উপর।"
+          },
+          {
+            "en": "At-Tabari's gloss on the second answer is the starkest. Whoever acts in disobedience to Allah in this world, fa-'ala nafsihi jana: it is against himself that he committed the offence, because by it he earned for his soul Allah's displeasure and the painful punishment. In that sentence the offender and the injured party are the same person. His gloss on the first answer is its mirror: it was for himself that he did that righteous deed, because he is repaid for it. Neither half of the verse says a deed gains or costs Allah anything; each says where the deed lands.",
+            "bn": "দ্বিতীয় জবাবের ব্যাখ্যায় তাবারী সবচেয়ে কড়া। দুনিয়ায় যে আল্লাহর নাফরমানির কাজ করে, ফাআলা নাফসিহি জানা: অপরাধটা সে করেছে নিজেরই বিরুদ্ধে। কারণ এর বদলে সে নিজের নফসের জন্য কামাই করেছে আল্লাহর অসন্তুষ্টি আর যন্ত্রণাদায়ক শাস্তি। তাঁর এ বাক্যে অপরাধী আর ক্ষতিগ্রস্ত একই মানুষ। প্রথম জবাবের ব্যাখ্যা ঠিক এর উল্টো ছবি: সেই নেক আমল সে করেছে নিজেরই জন্য, কারণ এর প্রতিদান সে পাবে। আয়াতের কোনো অংশই বলে না যে আমলে আল্লাহর কিছু লাভ বা ক্ষতি হয়। দুই অংশই বলে, আমল গিয়ে পড়ে কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This World, or the Return",
+          "bn": "দুনিয়ায়, নাকি ফেরার দিনে"
+        },
+        "p": [
+          {
+            "en": "What counts as a righteous deed? Three of the commentators answer by obedience to a command, not by how the deed feels to the person doing it. At-Tabari: whoever acts in obedience to Allah in this world, following His command and stopping at what He forbade him. The Muyassar: he does a righteous deed, and so obeys Allah and His Messenger; he does evil, and so disobeys Allah and His Messenger. As-Sa'di: it is the deed that Allah and His Messenger commanded. Ibn Kathir gives no definition and moves straight to what the deed brings.",
+            "bn": "সৎকাজ বলতে কী বোঝায়? তিনজন মুফাসসির এর জবাব দেন হুকুম মানা দিয়ে, কর্তার কাছে কাজটা কেমন লাগে তা দিয়ে নয়। তাবারী: দুনিয়ায় যে আল্লাহর আনুগত্যের কাজ করে, তাঁর আদেশ পালন করে, আর যা থেকে তিনি নিষেধ করেছেন তা থেকে বিরত থাকে। মুয়াসসার: সে সৎকাজ করে, মানে আল্লাহ ও তাঁর রাসূলের আনুগত্য করে; মন্দ করে, মানে আল্লাহ ও তাঁর রাসূলের নাফরমানি করে। সা'দী: সৎকাজ সেই আমল, যার হুকুম আল্লাহ ও তাঁর রাসূল দিয়েছেন। ইবন কাসীর কোনো সংজ্ঞা দেন না, সোজা চলে যান আমল কী এনে দেয় সেই কথায়।"
+          },
+          {
+            "en": "They differ on where the return arrives. At-Tabari places it in al-ma'ad, the Return: the doer of good, repaid for his deed, becomes entitled from Allah to the Garden and deliverance from the Fire, while the doer of evil has earned Allah's displeasure and the painful punishment. As-Sa'di widens both sides: the benefit and reward come in this world and the next, and so do the harm and the punishment. Ibn Kathir and the Muyassar name no time at all. The difference is real, and this article leaves it where they leave it.",
+            "bn": "ফল কোথায় মিলবে, এ নিয়ে তাঁদের কথা আলাদা। তাবারী একে রাখেন মাআদে, মানে ফিরে যাওয়ার দিনে। সৎকর্মশীল আমলের প্রতিদান পেয়ে আল্লাহর কাছ থেকে জান্নাত আর জাহান্নাম থেকে মুক্তির হকদার হয়। আর মন্দকারী কামাই করেছে আল্লাহর অসন্তুষ্টি আর যন্ত্রণাদায়ক শাস্তি। সা'দী দুই দিকই প্রশস্ত করেন: উপকার আর সওয়াব মেলে দুনিয়াতেও, আখিরাতেও। ক্ষতি আর শাস্তিও তেমনি দুই জায়গাতেই। ইবন কাসীর ও মুয়াসসার কোনো সময়ের কথাই বলেন না। পার্থক্যটা সত্যিই আছে, আর এ লেখা তাকে সেখানেই রাখছে, যেখানে তাঁরা রেখেছেন।"
+          },
+          {
+            "en": "As-Sa'di then draws three things from the verse: an urging to do good and to leave evil; that those who act benefit from their good deeds and are harmed by their bad ones; and that no bearer of burdens bears the burden of another. That last is the Qur'an's own phrase, found for example in 17:15 and 35:18. He states it here as something the verse carries and does not expand it, and neither does this article.",
+            "bn": "এরপর সা'দী আয়াত থেকে তিনটি কথা বের করেন। এক, ভালো কাজের প্রতি উৎসাহ আর মন্দ ছাড়ার তাগিদ। দুই, আমলকারীরা নিজেদের নেক আমলে উপকৃত হয়, বদ আমলে ক্ষতিগ্রস্ত হয়। তিন, কোনো বোঝা বহনকারী অন্যের বোঝা বহন করবে না। শেষ কথাটি কুরআনেরই ভাষা, যেমন ১৭:১৫ ও ৩৫:১৮ আয়াতে। সা'দী এখানে একে আয়াতের ভেতরের কথা হিসেবে উল্লেখ করেন, বিস্তারে যান না। এ লেখাও যাচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Even a Little Wrong",
+          "bn": "সামান্যতম যুলমও নয়"
+        },
+        "p": [
+          {
+            "en": "Wa ma rabbuka bi-zallamin li-l-'abid. Zallam is an intensive form, which al-Qurtubi calls mubalagha, and a reader might wonder whether denying the intensive leaves room for something smaller. Al-Qurtubi answers on this verse. Allah, he says, has negated injustice from Himself, its little and its much, and once the intensive is negated, everything other than it is negated too. His proof is 10:44: indeed, Allah does not wrong the people at all. He offers no further argument, and the article adds none.",
+            "bn": "ওয়া মা রাব্বুকা বিযাল্লামিল লিল আবীদ। যাল্লাম শব্দে জোর বেশি, অনেকটা 'অতি যুলমকারী' ধাঁচের রূপ। কুরতুবী একে বলেন মুবালাগা। পাঠকের মনে প্রশ্ন জাগতে পারে: বড় যুলম অস্বীকার করলে ছোট যুলমের জায়গা কি থেকে যায়? এ আয়াতেই কুরতুবী এর জবাব দেন। তিনি বলেন, আল্লাহ নিজের থেকে যুলম নাকচ করেছেন, কম হোক বা বেশি। আর জোরালো রূপটি যখন নাকচ হয়, তার বাইরের সবকিছুও নাকচ হয়ে যায়। তাঁর দলিল ১০:৪৪ আয়াত: নিশ্চয়ই আল্লাহ মানুষের প্রতি বিন্দুমাত্র যুলম করেন না। এর বেশি যুক্তি তিনি দেন না, এ লেখাও যোগ করছে না।"
+          },
+          {
+            "en": "The full phrase, bi-zallamin li-l-'abid, occurs in five verses. In 3:182, 8:51 and 22:10 it closes a sentence that begins: that is for what your hands have put forth. In 50:29 Allah says it in the first person: never will I be unjust to the servants. Only here is it said with 'your Lord', addressed to the Prophet ﷺ. In three of the five places it follows what hands have sent ahead; here it follows what a soul has done for itself or against itself.",
+            "bn": "বিযাল্লামিল লিল আবীদ, পুরো কথাটি এসেছে পাঁচটি আয়াতে। ৩:১৮২, ৮:৫১ ও ২২:১০ আয়াতে এটি এমন বাক্যের শেষে বসেছে, যার শুরু: এ তোমাদের হাত যা আগে পাঠিয়েছে তারই ফল। ৫০:২৯ আয়াতে আল্লাহ নিজের মুখে বলেন: আমি বান্দাদের প্রতি যুলমকারী নই। কেবল এখানেই কথাটি এসেছে 'তোমার রব' দিয়ে, নবী ﷺ-কে সম্বোধন করে। পাঁচটির তিনটিতে এর আগে আছে হাত দিয়ে আগে পাঠানো আমলের কথা। এখানে এর আগে আছে নফস নিজের পক্ষে বা নিজের বিপক্ষে যা করেছে, সেই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Denial Shuts Out",
+          "bn": "অস্বীকৃতি যে দরজা বন্ধ করে"
+        },
+        "p": [
+          {
+            "en": "What exactly is denied? The commentators fetched for this verse give four answers, and they are worth keeping apart. Ibn Kathir: He punishes no one except for a sin, and torments no one until the proof has been established against him and a messenger sent to him. At-Tabari: your Lord does not lay the punishment of a sinner's sin on someone who did not earn it; He punishes no one except for the crime that person earned in this world, or for a cause by which he deserved it from Him. He closes: and Allah knows best.",
+            "bn": "ঠিক কোন জিনিসটি অস্বীকার করা হলো? এ আয়াতের জন্য আনা তাফসীরগুলো চারটি জবাব দেয়, আর সেগুলো আলাদা করে রাখাই ভালো। ইবন কাসীর: গুনাহ ছাড়া তিনি কাউকে শাস্তি দেন না। আর কারও বিরুদ্ধে প্রমাণ দাঁড় না করিয়ে, তার কাছে রাসূল না পাঠিয়ে কাউকে আযাব দেন না। তাবারী: তোমার রব এক গুনাহগারের গুনাহের শাস্তি এমন কারও উপর চাপান না, যে তা কামাই করেনি। দুনিয়ায় যে অপরাধ কেউ নিজে কামাই করেছে, কিংবা এমন কোনো কারণ, যার জন্য সে তাঁর কাছে শাস্তির উপযুক্ত হয়েছে, তা ছাড়া তিনি কাউকে শাস্তি দেন না। শেষে তিনি বলেন: আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "The Muyassar places the injustice in the scale: by lessening a good deed or adding a bad one. As-Sa'di puts it as an excess of load: making anyone carry more than their bad deeds. So one gloss speaks of warning before punishment, another of punishment falling on the wrong person, a third of a scale altered, and a fourth of a load heavier than the sins. None of them, in the texts fetched, argues against another, and this article sets them side by side without choosing among them.",
+            "bn": "মুয়াসসার যুলমের জায়গা দেখায় পাল্লায়: কোনো নেকি কমিয়ে দেওয়া, কিংবা কোনো গুনাহ বাড়িয়ে দেওয়া। সা'দী একে দেখেন অতিরিক্ত বোঝা হিসেবে: কাউকে তার গুনাহর চেয়ে বেশি ভার বইতে দেওয়া। তাহলে একটি ব্যাখ্যা বলে শাস্তির আগে সতর্ক করার কথা, আরেকটি বলে ভুল মানুষের উপর শাস্তি পড়ার কথা। তৃতীয়টি পাল্লা বদলে দেওয়ার কথা বলে, চতুর্থটি গুনাহর চেয়ে ভারী বোঝার কথা। আনা পাঠগুলোতে কেউ অন্যের বিরুদ্ধে যুক্তি দেননি। এ লেখাও এগুলো পাশাপাশি রাখছে, কোনোটিকে বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "Two phrases are left as their authors left them. At-Tabari's 'a cause by which he deserved it' comes without an example in the text fetched, and the article does not invent an example for him. Ibn Kathir's condition, the proof established and a messenger sent, comes here without a verse cited for it. The Qur'an does say, in 17:15: and never would We punish until We sent a messenger. That is the Qur'an's own wording, set beside his gloss by this article, not by him.",
+            "bn": "দুটি কথা যেমন ছিল তেমনই রাখা হলো। তাবারীর 'এমন কোনো কারণ, যার জন্য সে শাস্তির উপযুক্ত হয়েছে' কথাটির কোনো উদাহরণ আনা পাঠে নেই, এ লেখাও তাঁর হয়ে উদাহরণ বানাচ্ছে না। ইবন কাসীরের শর্ত, অর্থাৎ প্রমাণ দাঁড় করানো আর রাসূল পাঠানো, এখানে কোনো আয়াতের উল্লেখ ছাড়াই এসেছে। কুরআন অবশ্য ১৭:১৫ আয়াতে বলে: আর রাসূল না পাঠানো পর্যন্ত আমি আযাব দিই না। এটি কুরআনেরই ভাষা। তাঁর ব্যাখ্যার পাশে একে এ লেখা বসিয়েছে, তিনি নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Record, Then Repay",
+          "bn": "আমি গুনে রাখি, তারপর প্রতিদান দিই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi supports the denial with a hadith qudsi. He names no collection; he introduces it through honorific titles for its transmitters, rising to the Lord, and cuts it short with 'the hadith'. The wording is in Sahih Muslim (2577), from Abu Dharr (RA), from the Prophet ﷺ, relating from Allah, and Muslim places it in his Sahih, which is its grading. It is not a report about this verse or its revelation. It opens, in Muslim's wording: 'O My servants, I have forbidden oppression for Myself and have made it forbidden amongst you, so do not oppress one another.'",
+            "bn": "কুরতুবী এ অস্বীকৃতির পক্ষে একটি হাদীসে কুদসী আনেন। কোনো গ্রন্থের নাম তিনি বলেন না। বর্ণনাকারীদের নাম না নিয়ে সম্মানসূচক উপাধিতে তাঁদের উল্লেখ করেন, যা গিয়ে থামে রব পর্যন্ত, তারপর 'আল-হাদীস' বলে বাকিটা ছেড়ে দেন। হাদীসটি সহীহ মুসলিমে আছে (২৫৭৭), আবু যার (রাঃ) থেকে, নবী ﷺ আল্লাহর পক্ষ থেকে বর্ণনা করছেন। মুসলিম একে তাঁর সহীহ গ্রন্থে রেখেছেন, সেটিই এর মান। এটি এ আয়াত বা এর নাযিলের প্রেক্ষাপট নিয়ে কোনো বর্ণনা নয়। এর শুরু: \"হে আমার বান্দারা, আমি নিজের উপর যুলম হারাম করেছি, আর তোমাদের মধ্যেও তা হারাম করেছি। সুতরাং তোমরা একে অপরের প্রতি যুলম করো না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration is long, and two later lines in Muslim's text sit close to this verse. One matches a remark al-Qurtubi makes before his gloss, that Allah has no need of His servants' obedience: 'O My servants, you will not attain harming Me so as to harm Me, and will not attain benefitting Me so as to benefit Me.' The other is its close: 'O My servants, it is but your deeds that I record for you and then recompense you for. So let him who finds good, praise Allah, and let him who finds other than that blame no one but himself.'",
+            "bn": "বর্ণনাটি দীর্ঘ। মুসলিমের পাঠে পরের দিকের দুটি বাক্য এ আয়াতের খুব কাছাকাছি। একটি মিলে যায় কুরতুবীর এক মন্তব্যের সঙ্গে, যা তিনি ব্যাখ্যার আগে বলেছেন: আল্লাহ বান্দাদের আনুগত্যের মুখাপেক্ষী নন। বাক্যটি: \"হে আমার বান্দারা, তোমরা কখনো আমার ক্ষতি করার সাধ্যে পৌঁছাবে না যে আমার ক্ষতি করবে, আর কখনো আমার উপকার করার সাধ্যে পৌঁছাবে না যে আমার উপকার করবে।\" (আমাদের অনুবাদ) অন্যটি হাদীসের শেষ কথা: \"হে আমার বান্দারা, এ তো তোমাদেরই আমল, যা আমি তোমাদের জন্য গুনে রাখি, তারপর তার পুরো প্রতিদান দিই। তাই যে কল্যাণ পায়, সে যেন আল্লাহর প্রশংসা করে। আর যে অন্য কিছু পায়, সে যেন নিজেকে ছাড়া কাউকে দোষ না দেয়।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Qurtubi then adds an argument of a different kind: He is the Wise, the Owner, and what an owner does in his own property is open to no objection, since he may dispose of it as he wills. That reasoning is al-Qurtubi's; none of the other commentators fetched for this verse makes it. This article reports it as his and takes no side on how divine justice is to be grounded. What the verse itself states is plainer: the deed returns to its doer, and the Lord wrongs no one.",
+            "bn": "এরপর কুরতুবী ভিন্ন ধরনের একটি যুক্তি যোগ করেন: তিনি প্রজ্ঞাময়, তিনিই মালিক। মালিক নিজের মালিকানায় যা করেন, তাতে আপত্তি চলে না, কারণ নিজের মালিকানায় যেমন ইচ্ছা ব্যবস্থা নেওয়ার অধিকার তাঁর। এ যুক্তি কুরতুবীর নিজের। এ আয়াতের জন্য আনা অন্য কোনো তাফসীরে এটি নেই। এ লেখা কথাটি তাঁর নামেই জানাচ্ছে, আর আল্লাহর ন্যায়বিচারের ভিত্তি কী, সে প্রশ্নে কোনো পক্ষ নিচ্ছে না। আয়াত নিজে যা বলে তা আরও সোজা: আমল ফিরে যায় তার কর্তার কাছে, আর রব কারও প্রতি যুলম করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Else to Blame",
+          "bn": "দোষ চাপানোর আর কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "The verse is short enough to carry through a day. When I pray, give, hold my tongue or keep a promise, the benefit is mine, and Allah is not in my debt for it. When I lie, cheat, or neglect what was entrusted to me, the harm the verse speaks of falls on my own soul, whoever else is hurt along the way. And whatever I meet at the end, I will not meet another person's sins on my scale, nor find my good quietly struck out. The verse leaves me my own deeds to look at, and little else.",
+            "bn": "আয়াতটি এত ছোট যে সারা দিন সঙ্গে রাখা যায়। নামাজ পড়লে, দান করলে, জিভ সামলালে বা কথা রাখলে লাভটা আমার। আল্লাহ এর জন্য আমার কাছে ঋণী নন। মিথ্যা বললে, ঠকালে, কিংবা আমানতে অবহেলা করলে আয়াত যে ক্ষতির কথা বলে, তা পড়ে আমার নিজের নফসের উপর, পথে আর যে-ই আঘাত পাক না কেন। আর শেষে যা-ই সামনে আসুক, অন্যের গুনাহ আমার পাল্লায় দেখব না, আমার নেকিও চুপচাপ কেটে দেওয়া পাব না। আয়াত আমার সামনে রাখে আমার নিজের আমল, আর প্রায় কিছুই নয়।"
+          },
+          {
+            "en": "That is sobering, and also freeing. The closing line of Muslim's hadith gives the posture: whoever finds good praises Allah, and whoever finds otherwise blames only himself. The habit the verse cuts against is the search for someone else to carry the weight, a parent, a spouse, the times, the people around me. The next verse, 41:47, turns to the Hour, whose knowledge is with Allah alone; a few verses on, 41:51 returns to the human being in ease and in harm. This verse asks only whether I will own what is mine.",
+            "bn": "কথাটা ভাবিয়ে তোলে, আবার ভার থেকে মুক্তিও দেয়। মুসলিমের হাদীসের শেষ বাক্য মনের অবস্থানটা দেখিয়ে দেয়: যে কল্যাণ পায় সে আল্লাহর প্রশংসা করে, আর যে অন্য কিছু পায় সে কেবল নিজেকেই দোষ দেয়। আয়াত যে অভ্যাসের বিরুদ্ধে দাঁড়ায়, তা হলো বোঝাটা অন্য কারও ঘাড়ে তোলার খোঁজ: বাবা-মা, স্বামী বা স্ত্রী, সময়, আশপাশের মানুষ। পরের আয়াত, ৪১:৪৭, চলে যায় কিয়ামতের প্রসঙ্গে, যার জ্ঞান কেবল আল্লাহর কাছে। কয়েক আয়াত পরে ৪১:৫১ আবার ফিরে আসে সুখে ও বিপদে মানুষের কথায়। এ আয়াত শুধু জানতে চায়, যা আমার, তার দায় কি আমি নেব?"
+          }
+        ]
+      }
+    ]
+  },
   "41:47": {
     "sections": [
       {

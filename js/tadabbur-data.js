@@ -53349,6 +53349,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call others to the good and leave their hearts to Allah, ask Him to bring you into His mercy, and seek no protector or helper besides Him.",
     "lessonBn": "মানুষকে ভালোর দিকে ডাকুন, তাদের অন্তর আল্লাহর হাতে ছেড়ে দিন, তাঁর রহমতে প্রবেশের জন্য তাঁর কাছেই চান, আর তিনি ছাড়া অন্য কোনো অভিভাবক বা সাহায্যকারী খুঁজবেন না।"
+  },
+  "41:46": {
+    "reflectionEn": "A short verse, and the whole account is in it. Whoever does good, it is for his own soul. Whoever does evil, it is against that same soul. And your Lord is not unjust to His servants. My prayer adds nothing to Him, and my wrong takes nothing from Him; both come back to me. That is sobering, and it is also a mercy. No one else's sins will be loaded onto my scale, and none of my good will be quietly struck from it. The verse leaves me nothing to point at except my own deeds. When I do good, do I behave as though I were doing Allah a favour? And when I fall, whose name do I reach for first?",
+    "reflectionBn": "ছোট্ট একটি আয়াত, অথচ পুরো হিসাবটাই এর ভেতরে। যে ভালো কাজ করে, তা তার নিজের জন্য। যে মন্দ করে, তার ভার পড়ে তার নিজেরই ঘাড়ে। আর তোমার রব বান্দাদের প্রতি যুলম করেন না। আমার নামাজে তাঁর কিছু বাড়ে না, আমার গুনাহে তাঁর কিছু কমে না। দুটোই ফিরে আসে আমার কাছে। কথাটা ভাবিয়ে তোলে, আবার এর মধ্যে রহমতও আছে। অন্যের গুনাহ আমার পাল্লায় চাপানো হবে না, আমার কোনো নেকিও চুপচাপ কেটে দেওয়া হবে না। নিজের আমল ছাড়া আঙুল তোলার আর কোনো জায়গা এ আয়াত আমার জন্য রাখেনি। ভালো কিছু করলে আমি কি এমন ভাব করি, যেন আল্লাহর উপর অনুগ্রহ করছি? আর পড়ে গেলে সবার আগে কার নাম আমার মুখে আসে?",
+    "pointsEn": [
+      "Which good deed have I been doing as though it were a favour to someone else, when the verse says its benefit is mine?",
+      "When something I did goes wrong, how quickly do I look for someone else to carry the blame?",
+      "Is there a wrong I keep repeating because its harm seems to fall on nobody, when the verse says it falls on my own soul?",
+      "When I feel that life has dealt with me unfairly, what changes if I hold that feeling up against the verse's last line?",
+      "What small good can I do today simply because it is for my own soul's sake?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটা আমি এমনভাবে করে চলেছি, যেন অন্য কারও উপর দয়া করছি? অথচ আয়াত বলছে, এর লাভ আমারই।",
+      "আমার কোনো কাজ ভুল পথে গেলে কত তাড়াতাড়ি আমি দোষটা বইবার জন্য অন্য কাউকে খুঁজি?",
+      "এমন কোনো অন্যায় কি আছে, যা আমি বারবার করি কারণ মনে হয় এর ক্ষতি কারও গায়ে লাগে না? অথচ আয়াত বলছে, তা পড়ে আমার নিজের নফসের উপর।",
+      "জীবন আমার সঙ্গে অবিচার করেছে বলে যখন মনে হয়, সেই অনুভূতিকে আয়াতের শেষ বাক্যের সামনে রাখলে কী বদলায়?",
+      "আজ কোন ছোট ভালো কাজটা আমি শুধু এ জন্যই করতে পারি যে তা আমার নিজের নফসের কল্যাণে?"
+    ],
+    "lessonEn": "Every good you do benefits your own soul and every wrong harms it; your Lord wrongs no one, so own your deeds instead of looking for someone to blame.",
+    "lessonBn": "আপনার প্রতিটি ভালো কাজ আপনার নিজের নফসের উপকারে আসে, প্রতিটি অন্যায় তারই ক্ষতি করে। আপনার রব কারও প্রতি যুলম করেন না, তাই দোষ চাপানোর লোক না খুঁজে নিজের আমলের দায় নিজে নিন।"
   }
 };
 
