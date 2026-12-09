@@ -9539,6 +9539,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:151": {
+    "sections": [
+      {
+        "h": {
+          "en": "Verdict Before the Quotation",
+          "bn": "উদ্ধৃতির আগেই রায়"
+        },
+        "p": [
+          {
+            "en": "Ala innahum min ifkihim la-yaqulun: unquestionably, it is out of their invented falsehood that they say. Five Arabic words, and the sentence does not end with them. What they say arrives only in the next verse, 37:152: walada Allah, Allah has begotten. Six of the eight commentaries consulted here carry their gloss straight on into that verse without a break. The line follows the question of 37:150, did We create the angels female while they were witnesses? That question received no answer, and this verse describes what was said without any witnessing.",
+            "bn": "আলা ইন্নাহুম মিন ইফকিহিম লাইয়াকূলূন: সাবধান, তারা নিজেদের মনগড়া মিথ্যা থেকেই বলে। আরবিতে পাঁচটি শব্দ, অথচ বাক্য এখানে শেষ হয় না। তারা কী বলে, তা আসে পরের আয়াতে, ৩৭:১৫২-এ: ওয়ালাদাল্লাহ, আল্লাহ সন্তান জন্ম দিয়েছেন। এখানে দেখা আটটি তাফসীরের ছয়টিই কোনো বিরতি ছাড়া ব্যাখ্যাটা সোজা ওই আয়াতে টেনে নেয়। আয়াতটি আসে ৩৭:১৫০-এর প্রশ্নের পরে: আমি কি ফেরেশতাদের নারী করে সৃষ্টি করেছি, আর তারা তখন সেখানে হাজির ছিল? সে প্রশ্নের কোনো উত্তর আসেনি। না দেখে যা বলা হয়েছে, তা আসলে কী, এ আয়াত সেটাই জানিয়ে দেয়।"
+          },
+          {
+            "en": "The order is worth noticing. The reader is told what kind of speech this is before being told the speech itself: the verdict comes first and the quotation after it. Even the verb is held back by the words min ifkihim, out of their falsehood, which stand between innahum and la-yaqulun. This is an observation from the wording, not a point any of the commentaries makes. Its effect is that the claim is never heard bare. By the time the words walada Allah are spoken, they have already been named.",
+            "bn": "ক্রমটা খেয়াল করার মতো। কথাটা কী, তা শোনার আগেই পাঠক জেনে যান কথাটা কোন জাতের: রায় আগে, উদ্ধৃতি পরে। এমনকি ক্রিয়াটিও একটু পিছিয়ে যায়। ইন্নাহুম আর লাইয়াকূলূনের মাঝখানে বসে আছে মিন ইফকিহিম, তাদের মনগড়া মিথ্যা থেকে। এটা শব্দবিন্যাস দেখে করা পর্যবেক্ষণ, কোনো তাফসীর এ কথা বলেনি। এর ফল এই যে দাবিটা কখনো খালি অবস্থায় কানে আসে না। ওয়ালাদাল্লাহ কথাটা যখন উচ্চারিত হয়, ততক্ষণে তার নাম দেওয়া হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Marks of Certainty",
+          "bn": "নিশ্চয়তার তিন চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "The sentence is short and heavily marked. It opens with ala, a particle that calls the listener to attention, rendered in the translation as unquestionably. Then comes inna, indeed, joined to the pronoun in innahum. Then the verb takes the prefix la-, in la-yaqulun, a further stress on the statement. Three markers of certainty sit on five words. None of the commentaries consulted remarks on this; it is the article's own reading of the text. The line states its judgement with no softening at all.",
+            "bn": "বাক্যটা ছোট, কিন্তু জোরের চিহ্নে ভরা। শুরু আলা দিয়ে, যে অব্যয় শ্রোতার মনোযোগ টেনে আনে; বাংলা অনুবাদে তা এসেছে 'দেখ' হয়ে। তারপর ইন্না, নিশ্চয়ই, সর্বনামের সঙ্গে জুড়ে হয়েছে ইন্নাহুম। তারপর ক্রিয়ার আগে লাম, লাইয়াকূলূন, বক্তব্যের ওপর আরও এক দফা জোর। পাঁচ শব্দের ওপর নিশ্চয়তার তিনটি চিহ্ন। এখানে দেখা কোনো তাফসীর এ নিয়ে কিছু বলেনি; এটা পাঠ দেখে এ লেখার নিজস্ব পর্যবেক্ষণ। রায়টা আয়াত দিয়েছে কোনো রকম নরম না করে।"
+          },
+          {
+            "en": "Only in 37:152 does the sentence reach its object, walada Allah. Ibn Kathir glosses it in Arabic as sadara minhu al-walad, offspring issued from Him, and the abridged English renders it, that offspring have been born to Him. The claim is no longer about daughters, as in 37:149, or about females, as in 37:150. It is the bare claim of birth. That verse then ends with wa innahum la-kadhibun, and they are liars, which at-Tabari ties to fi qilihim dhalik, that saying of theirs. The rest belongs to 37:152.",
+            "bn": "বাক্যটা তার কর্মে পৌঁছায় কেবল ৩৭:১৫২-এ: ওয়ালাদাল্লাহ। ইবন কাসীর আরবিতে এর ব্যাখ্যা দেন সাদারা মিনহুল ওয়ালাদ, তাঁর থেকে সন্তান এসেছে; সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, তাঁর সন্তান জন্মেছে। দাবিটা এখন আর ৩৭:১৪৯-এর মতো কন্যা নিয়ে নয়, ৩৭:১৫০-এর মতো নারী নিয়েও নয়। এ হলো খোদ জন্মেরই দাবি, কোনো আবরণ ছাড়া। ওই আয়াত শেষ হয় ওয়া ইন্নাহুম লাকাযিবূন দিয়ে, আর নিশ্চয়ই তারা মিথ্যাবাদী। তাবারী এটাকে বেঁধে দেন ফী কীলিহিম যালিক কথাটার সঙ্গে, অর্থাৎ তাদের ওই কথায়। বাকি আলোচনা ৩৭:১৫২-এর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ifk Glossed as Kadhib",
+          "bn": "ইফকের ব্যাখ্যা কাযিব"
+        },
+        "p": [
+          {
+            "en": "What is ifk? Three of the commentators answer with the ordinary Arabic word for a lie. At-Tabari paraphrases: ala inna ha'ula'i al-mushrikina min kadhibihim la-yaquluna, mark that these polytheists, out of their lying, say it. Al-Baghawi writes only min kadhibihim, from their lying. Ibn Kathir, in Arabic, gives the same two words after ay, that is. None of them treats ifk as a term needing a long explanation. Each puts the plain word kadhib in its place and moves on to what was said.",
+            "bn": "ইফক কী? তিনজন তাফসীরকার উত্তর দেন মিথ্যার সাধারণ আরবি শব্দ দিয়েই। তাবারীর ভাষ্য: আলা ইন্না হাউলাইল মুশরিকীনা মিন কাযিবিহিম লাইয়াকূলূনা, সাবধান, এই মুশরিকরা নিজেদের মিথ্যা থেকেই কথাটা বলে। বাগাভী লেখেন শুধু মিন কাযিবিহিম, তাদের মিথ্যা থেকে। ইবন কাসীর আরবিতে আই, অর্থাৎ, বলে ঠিক এই দুটি শব্দই দেন। ইফককে কেউই এমন পরিভাষা মনে করেননি যার লম্বা ব্যাখ্যা লাগে। প্রত্যেকে এর জায়গায় সাদামাটা শব্দ কাযিব বসিয়ে দিয়ে চলে যান মূল কথায়।"
+          },
+          {
+            "en": "At-Tabari supports his gloss with a report. He relates it from Bishr, from Yazid, from Sa'id, from Qatada, who said of ala innahum min ifkihim la-yaqulun: min kadhibihim, from their lying. So the reading reaches back past at-Tabari himself to Qatada, and it is the same reading. There is no second view in these files. The word's fuller definition is given in the article on 37:86, where the surah first uses ifk, in Ibrahim's (AS) question to his people, and it is not repeated here.",
+            "bn": "তাবারী তাঁর ব্যাখ্যার পক্ষে একটি বর্ণনা আনেন। তিনি তা বর্ণনা করেন বিশর থেকে, তিনি ইয়াযীদ থেকে, তিনি সাঈদ থেকে, তিনি কাতাদা থেকে। আলা ইন্নাহুম মিন ইফকিহিম লাইয়াকূলূন সম্পর্কে কাতাদা বলেছেন: মিন কাযিবিহিম, তাদের মিথ্যা থেকে। অর্থাৎ ব্যাখ্যাটা তাবারীকে ছাড়িয়ে কাতাদা পর্যন্ত পৌঁছায়, আর সেখানেও একই কথা। এই তাফসীরগুলোতে দ্বিতীয় কোনো মত নেই। শব্দটির পূর্ণ সংজ্ঞা পাওয়া যাবে ৩৭:৮৬-এর লেখায়। সূরাটি ইফক শব্দ প্রথম ব্যবহার করেছে সেখানেই, নিজের সম্প্রদায়ের প্রতি ইবরাহীম (আঃ)-এর প্রশ্নে। এখানে তা আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Worst Lie, the Plainest",
+          "bn": "নিকৃষ্টতম মিথ্যা, স্পষ্টতম মিথ্যা"
+        },
+        "p": [
+          {
+            "en": "Two commentators add a quality to the lie. Al-Qurtubi's note on these words is one clause: ala innahum min ifkihim, wa huwa aswa' al-kadhib, and it is the worst of lying. On his reading ifk is not just any falsehood but the lowest kind. As-Sa'di glosses the word as kadhibihim al-wadih, their clear lie. The first measures the lie by how bad it is, the second by how visible it is. A lie may be grave and well hidden, or obvious and slight. In these two glosses, this one is both.",
+            "bn": "দুজন তাফসীরকার মিথ্যাটার সঙ্গে একটা গুণ জুড়ে দেন। এই শব্দগুলোর ওপর কুরতুবীর মন্তব্য একটিমাত্র বাক্যাংশ: আলা ইন্নাহুম মিন ইফকিহিম, ওয়া হুয়া আসওয়াউল কাযিব, আর এটা সবচেয়ে নিকৃষ্ট মিথ্যা। তাঁর পাঠে ইফক যেকোনো মিথ্যা নয়, মিথ্যার সবচেয়ে নিচু স্তর। সা'দী শব্দটির ব্যাখ্যা দেন কাযিবিহিমুল ওয়াদিহ, তাদের স্পষ্ট মিথ্যা। প্রথমজন মিথ্যা মাপেন তা কত খারাপ সেই হিসাবে, দ্বিতীয়জন তা কতটা চোখে পড়ে সেই হিসাবে। কোনো মিথ্যা গুরুতর হয়েও লুকানো থাকতে পারে, আবার স্পষ্ট হয়েও হালকা হতে পারে। এই দুই ব্যাখ্যায় এ মিথ্যা একসঙ্গে দুটোই।"
+          },
+          {
+            "en": "Ibn Kathir adds a third measure. The sayings about the angels that Allah reports from them here, he says, are fi ghayat al-kufr wa al-kadhib, at the furthest limit of disbelief and lying. His list of those sayings, and his judgement on them, are set out in the article on 37:150 and are not repeated here. These are not rival opinions. Lie, worst of lies, clear lie, utmost lie: the commentators agree on what the word means, and each adds a shade the others leave unsaid.",
+            "bn": "ইবন কাসীর যোগ করেন তৃতীয় এক মাপ। তাঁর মতে, ফেরেশতাদের নিয়ে তাদের যেসব কথা আল্লাহ এখানে উদ্ধৃত করেছেন, সেগুলো ফী গায়াতিল কুফরি ওয়াল কাযিব, কুফর আর মিথ্যার শেষ সীমায়। সে কথাগুলোর তালিকা আর সেগুলোর ব্যাপারে তাঁর রায় ৩৭:১৫০-এর লেখায় দেওয়া আছে, এখানে আবার বলা হলো না। এগুলো পরস্পরবিরোধী মত নয়। মিথ্যা, নিকৃষ্টতম মিথ্যা, স্পষ্ট মিথ্যা, চরম মিথ্যা: শব্দের অর্থে তাফসীরকারেরা একমত, আর প্রত্যেকে এমন একটি মাত্রা যোগ করেন যা অন্যরা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying What They Do Not Know",
+          "bn": "যা জানে না, তা-ই বলা"
+        },
+        "p": [
+          {
+            "en": "The Muyassar, the plainest of the commentaries consulted, recasts the two verses as one sentence: wa inna min kadhibihim qawlahum walada Allah, wa innahum la-kadhibun, among their lies is their saying that Allah has begotten, and they are liars. Then it gives the reason for the verdict: li-annahum yaquluna ma la ya'lamun, because they say what they do not know. Of the comments on this verse, it is the only one that says why the speakers count as liars, and its answer is not the one a reader might expect.",
+            "bn": "সবচেয়ে সহজ তাফসীর মুয়াসসার দুই আয়াতকে মিলিয়ে একটি বাক্য বানায়: ওয়া ইন্না মিন কাযিবিহিম কাওলাহুম ওয়ালাদাল্লাহ, ওয়া ইন্নাহুম লাকাযিবূন। তাদের মিথ্যাগুলোর একটি হলো এই কথা যে আল্লাহ সন্তান জন্ম দিয়েছেন, আর তারা মিথ্যাবাদী। তারপর রায়ের কারণও বলে দেয়: লি আন্নাহুম ইয়াকূলূনা মা লা ইয়া'লামূন, কারণ তারা এমন কথা বলে যা তারা জানে না। এ আয়াতের ওপর যত মন্তব্য দেখা হয়েছে, তার মধ্যে একমাত্র এটিই বলে বক্তারা কেন মিথ্যাবাদী গণ্য। আর উত্তরটা পাঠক যা আশা করেন, তা নয়।"
+          },
+          {
+            "en": "A lie is usually pictured as saying the opposite of what the speaker knows to be true. The Muyassar's reason is wider. The speakers are not said to have known the truth about the angels and hidden it. They are called liars because they spoke about Allah without knowledge at all. On this reading, a confident claim about the unseen with nothing beneath it already counts as a lie. That joins the verse to 37:150, where the question was whether they had witnessed the angels' creation; the article on that verse sets out the commentators' answer.",
+            "bn": "মিথ্যা বলতে সাধারণত বোঝায়, বক্তা যা সত্য বলে জানে তার উল্টো বলা। মুয়াসসারের দেওয়া কারণ এর চেয়ে বড়। বলা হয়নি যে বক্তারা ফেরেশতাদের ব্যাপারে সত্যটা জানত আর তা চেপে গেছে। তাদের মিথ্যাবাদী বলা হয়েছে, কারণ তারা আল্লাহকে নিয়ে কথা বলেছে কোনো জ্ঞান ছাড়াই। এ পাঠ অনুযায়ী, গায়েব নিয়ে যে জোরালো দাবির নিচে কিছুই নেই, তা এমনিতেই মিথ্যা বলে গণ্য। এখানেই আয়াতটি জুড়ে যায় ৩৭:১৫০-এর সঙ্গে, যেখানে প্রশ্ন ছিল ফেরেশতাদের সৃষ্টি তারা নিজের চোখে দেখেছিল কি না। তাফসীরকারদের উত্তর সে আয়াতের লেখায় দেওয়া আছে।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir joins the same two ideas a few verses later. On 37:158 it says that those who make this claim will be brought forth for punishment on the Day of Reckoning, because of the lies and falsehood that they uttered without knowledge. The Qur'an uses closely similar words elsewhere. At 24:15 it addresses those who spoke with their mouths ma laysa lakum bihi 'ilm, what you had no knowledge of, and counted it slight while with Allah it was tremendous. That verse concerns a different saying, and the comparison is the article's own.",
+            "bn": "সংক্ষিপ্ত ইংরেজি ইবন কাসীর কয়েক আয়াত পরে এই দুটি ভাবনাকে একসঙ্গে বাঁধে। ৩৭:১৫৮-এর আলোচনায় সেখানে বলা হয়েছে, যারা এ দাবি করে তাদের হিসাবের দিনে শাস্তির জন্য হাজির করা হবে, কারণ তারা জ্ঞান ছাড়াই মিথ্যা ও অসত্য কথা বলেছিল। কুরআন অন্য জায়গায়ও খুব কাছাকাছি শব্দ ব্যবহার করেছে। ২৪:১৫ আয়াতে সম্বোধন করা হয়েছে তাদের, যারা মুখে মুখে বলেছিল মা লাইসা লাকুম বিহী ইলম, যে বিষয়ে তোমাদের কোনো জ্ঞান ছিল না, আর বিষয়টিকে হালকা ভেবেছিল, অথচ আল্লাহর কাছে তা ছিল গুরুতর। সে আয়াত ভিন্ন এক কথা নিয়ে; তুলনাটা এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Lie Among Their Lies",
+          "bn": "তাদের মিথ্যাগুলোর একটি"
+        },
+        "p": [
+          {
+            "en": "The small preposition min carries more than it seems to. At-Tabari, al-Baghawi and Ibn Kathir in Arabic leave it as the verse has it, min kadhibihim, which can be heard as out of their lying, the saying springing from it. The Muyassar makes it partitive: inna min kadhibihim qawlahum, among their lies is their saying. The abridged English Ibn Kathir does the same: it is a part of the lies they tell. Ma'arif al-Qur'an's translation gives a third shade, by way of a lie of theirs. None of them argues the point.",
+            "bn": "ছোট্ট অব্যয় মিন যতটা মনে হয়, তার চেয়ে বেশি ভার বহন করে। তাবারী, বাগাভী আর আরবি ইবন কাসীর একে আয়াতের মতোই রেখে দেন, মিন কাযিবিহিম। একে শোনা যায় 'তাদের মিথ্যা থেকে' হিসেবে, অর্থাৎ কথাটা সেই মিথ্যা থেকেই জন্ম নিয়েছে। মুয়াসসার একে অংশবাচক করে নেয়: ইন্না মিন কাযিবিহিম কাওলাহুম, তাদের মিথ্যাগুলোর মধ্যে একটি হলো তাদের এই কথা। সংক্ষিপ্ত ইংরেজি ইবন কাসীরও তা-ই করে: এটা তাদের বলা মিথ্যাগুলোরই অংশ। মাআরিফুল কুরআনের অনুবাদে আসে তৃতীয় এক মাত্রা: তাদের এক মিথ্যার পথ ধরে। এ নিয়ে কেউ তর্ক তোলেননি।"
+          },
+          {
+            "en": "Both readings say something worth noticing, and this observation is the article's own. Heard as a source, the line traces the saying back to the falsehood that produced it. Heard as a part, it makes the claim of offspring one item in a larger stock. Either way the claim does not stand alone. Ibn Kathir's list of their sayings about the angels points the same way, as does Ma'arif al-Qur'an's reading of the passage, in which this verse closes the route of report because the speakers are liars. Both are set out under 37:150.",
+            "bn": "দুটি পাঠেই খেয়াল করার মতো কিছু আছে; এ পর্যবেক্ষণ এ লেখার নিজের। উৎস হিসেবে শুনলে আয়াত কথাটিকে ফিরিয়ে নিয়ে যায় সেই মিথ্যার কাছে, যা থেকে এর জন্ম। অংশ হিসেবে শুনলে সন্তানের দাবিটা হয়ে যায় বড় এক ভান্ডারের একটি জিনিস। যেভাবেই শোনা হোক, দাবিটা একা দাঁড়িয়ে নেই। ফেরেশতাদের নিয়ে তাদের কথাগুলোর যে তালিকা ইবন কাসীর দেন, তা-ও একই দিকে ইঙ্গিত করে। মাআরিফুল কুরআনের পাঠও তাই, যেখানে এ আয়াত খবরের পথ বন্ধ করে দেয়, কারণ বক্তারা মিথ্যাবাদী। দুটোই ৩৭:১৫০-এর লেখায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word, Both Ways",
+          "bn": "একই শব্দ, দুই দিকে"
+        },
+        "p": [
+          {
+            "en": "The noun ifk occurs in nine verses of the Qur'an, and it is used in two directions. In three of them the deniers apply it to the revelation: at 25:4 they call it nothing but ifk he invented, at 34:43 nothing but ifk made up, and at 46:11 an ancient ifk. In Ibrahim's (AS) speech at 29:17 and 37:86, and in the Qur'an's own voice at 46:28, the word is used of the gods they took. Here it is used of what they say about Allah. The count and the pattern are the article's own reading of the text.",
+            "bn": "বিশেষ্য ইফক কুরআনের নয়টি আয়াতে এসেছে, আর এর ব্যবহার চলে দুই দিকে। তিনটি আয়াতে অস্বীকারকারীরা শব্দটি ছুড়ে দেয় ওহীর দিকে: ২৫:৪ আয়াতে তারা বলে এটা তাঁর বানানো ইফক ছাড়া কিছু নয়, ৩৪:৪৩ আয়াতে বলে মনগড়া ইফক ছাড়া কিছু নয়, আর ৪৬:১১ আয়াতে বলে পুরনো ইফক। আবার ২৯:১৭ ও ৩৭:৮৬ আয়াতে ইবরাহীম (আঃ)-এর মুখে, আর ৪৬:২৮ আয়াতে কুরআনের নিজের ভাষায়, শব্দটি এসেছে তাদের গ্রহণ করা উপাস্যদের ব্যাপারে। এখানে তা এসেছে আল্লাহকে নিয়ে তাদের কথার ব্যাপারে। এই গণনা আর এই ধারা পাঠ থেকে এ লেখার নিজের পর্যবেক্ষণ।"
+          },
+          {
+            "en": "The two remaining verses, 24:11 and 24:12, use it of a slander, and 24:12 asks why those who heard it did not at once say hadha ifkun mubin, this is a clear falsehood. The phrase sits close to as-Sa'di's gloss on this verse, their clear lie, though he does not cite it. Read together, these uses show the word the deniers aimed at the revelation coming back as the revelation's word for their own claims, and show the believer expected to recognise ifk when it is heard and to say so.",
+            "bn": "বাকি দুটি আয়াত, ২৪:১১ ও ২৪:১২, শব্দটি ব্যবহার করেছে এক অপবাদের ব্যাপারে। ২৪:১২ প্রশ্ন করে, যারা তা শুনেছিল তারা কেন সঙ্গে সঙ্গে বলেনি: হাযা ইফকুম মুবীন, এ তো স্পষ্ট মিথ্যা। কথাটা এ আয়াতে সা'দীর ব্যাখ্যা, তাদের স্পষ্ট মিথ্যা, তার খুব কাছাকাছি, যদিও তিনি সে আয়াতের উল্লেখ করেননি। সব মিলিয়ে দেখলে, যে শব্দ অস্বীকারকারীরা ওহীর দিকে ছুড়েছিল, সেটাই ফিরে আসে তাদের নিজেদের দাবির নাম হয়ে। আর মুমিনের কাছে আশা করা হয়, ইফক কানে এলে সে তা চিনবে এবং মুখ ফুটে বলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Said It Then",
+          "bn": "সেদিন যারা বলেছিল"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari names them in his paraphrase: ha'ula'i al-mushrikin, these polytheists, the same people questioned from 37:149 onward. Ma'arif al-Qur'an speaks of the disbelievers of Arabia, who held that the angels were Allah's daughters. Its note on which tribes shared the belief is given under 37:150, and the claim about the angels' supposed mothers is taken up under 37:158. The commentaries consulted name no one else. Nothing in them extends the verse to any other community's teaching, and this article does not either.",
+            "bn": "তারা কারা? তাবারী তাঁর ভাষ্যে নাম দেন হাউলাইল মুশরিকীন, এই মুশরিকরা, অর্থাৎ ৩৭:১৪৯ থেকে যাদের প্রশ্ন করা হচ্ছে তারাই। মাআরিফুল কুরআন বলে আরবের কাফিরদের কথা, যারা বিশ্বাস করত ফেরেশতারা আল্লাহর কন্যা। কোন কোন গোত্র এ বিশ্বাসে শরিক ছিল, মাআরিফের সে বিবরণ ৩৭:১৫০-এর লেখায় আছে। আর ফেরেশতাদের তথাকথিত মায়েদের দাবিটা আলোচিত হয়েছে ৩৭:১৫৮-এ। দেখা তাফসীরগুলো আর কারও নাম নেয় না। অন্য কোনো সম্প্রদায়ের শিক্ষার দিকে এগুলো আয়াতটিকে টেনে নেয় না, এ লেখাও নেয় না।"
+          },
+          {
+            "en": "Two absences should be stated. None of the commentaries consulted attaches a hadith to this verse, and none gives an occasion of revelation. Its setting is its place in the questioning that runs from 37:149 to 37:157. The verdict of liars belongs to those who made that claim then. The verse describes what the text describes, a particular claim by particular speakers, and it licenses nothing against any living person or community. It is not a label for anyone today. It is a measure for every person's speech about Allah.",
+            "bn": "দুটি অনুপস্থিতির কথাও বলা দরকার। দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, কোনো শানে নুযূলও দেয়নি। আয়াতের প্রেক্ষাপট হলো ৩৭:১৪৯ থেকে ৩৭:১৫৭ পর্যন্ত চলা প্রশ্নমালায় এর অবস্থান। মিথ্যাবাদীর রায় তাদের জন্য, যারা সেদিন ওই দাবি করেছিল। আয়াত শুধু তা-ই বর্ণনা করে যা পাঠে আছে: নির্দিষ্ট বক্তাদের নির্দিষ্ট এক দাবি। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজকের কারও গায়ে লাগানোর তকমা এটা নয়। এটা বরং আল্লাহকে নিয়ে প্রত্যেক মানুষের কথার মাপকাঠি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing Words About Allah",
+          "bn": "আল্লাহকে নিয়ে কথার ওজন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi calls this lie, told about Allah, the worst of lying. If that is so, the speech that needs the most care is speech about Him. That reverses a common habit. People are often careful about what they say of a neighbour and casual about what they say of Allah: what He wants, what angers Him, why He let something happen. The Muyassar's reason gives the test in a single line. A sentence about Allah needs knowledge beneath it, and confidence, sincerity or repetition by others cannot take its place.",
+            "bn": "কুরতুবী আল্লাহকে নিয়ে বলা এই মিথ্যাকে বলেছেন সবচেয়ে নিকৃষ্ট মিথ্যা। তা-ই যদি হয়, তবে সবচেয়ে বেশি সাবধানতা দরকার আল্লাহকে নিয়ে বলা কথায়। অথচ আমাদের চেনা অভ্যাস উল্টো। প্রতিবেশীকে নিয়ে কিছু বলতে মানুষ প্রায়ই সতর্ক থাকে, কিন্তু আল্লাহকে নিয়ে বলে হালকাভাবে: তিনি কী চান, কিসে তিনি নারাজ হন, কেন তিনি এটা ঘটতে দিলেন। মুয়াসসারের দেওয়া কারণ এক লাইনেই পরীক্ষাটা ধরিয়ে দেয়। আল্লাহকে নিয়ে বলা কথার নিচে জ্ঞান থাকা চাই। আত্মবিশ্বাস, আন্তরিকতা বা অন্যদের মুখে বারবার শোনা, কোনোটাই সে জায়গা নিতে পারে না।"
+          },
+          {
+            "en": "The verse also shows what to do when such a claim is heard. It does not let the claim pass unmarked; it names it before quoting it. At 24:12 the Qur'an asks why those who heard a slander did not say at once, this is a clear falsehood. The same clarity is owed to a falsehood about Allah: to call it what it is, calmly, and to ask for what the passage itself asks for at 37:157, bring your book. A believer's speech about Allah should be quick to name a lie and slow to make one.",
+            "bn": "এমন দাবি কানে এলে কী করতে হবে, আয়াতটি তা-ও দেখিয়ে দেয়। দাবিটাকে সে চিহ্ন ছাড়া পার হতে দেয় না; উদ্ধৃত করার আগেই তার নাম দিয়ে দেয়। ২৪:১২ আয়াতে কুরআন প্রশ্ন করে, যারা এক অপবাদ শুনেছিল তারা কেন সঙ্গে সঙ্গে বলেনি: এ তো স্পষ্ট মিথ্যা। আল্লাহকে নিয়ে মিথ্যার বেলায়ও একই স্পষ্টতা পাওনা। শান্তভাবে মিথ্যাকে মিথ্যা বলা, আর সেটাই চাওয়া যা এই অংশ নিজেই চেয়েছে ৩৭:১৫৭ আয়াতে: তোমাদের কিতাব নিয়ে এসো। আল্লাহকে নিয়ে মুমিনের মুখ মিথ্যাকে চিনিয়ে দিতে তৎপর, আর মিথ্যা বানাতে নারাজ।"
+          }
+        ]
+      }
+    ]
+  },
   "37:153": {
     "sections": [
       {

@@ -52289,6 +52289,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What your own hands have shaped cannot deserve your worship. Keep your devotion for the One who made you and everything you make.",
     "lessonBn": "নিজের হাতে গড়া কোনো কিছুই আপনার ইবাদতের যোগ্য হতে পারে না। আপনার ইবাদত শুধু তাঁরই জন্য রাখুন, যিনি আপনাকে সৃষ্টি করেছেন, আর আপনি যা কিছু বানান তাও।"
+  },
+  "37:151": {
+    "reflectionEn": "Before the claim is even quoted, the verse has already named it: it is out of their invented falsehood that they say it. The saying itself, that Allah has begotten, waits for the next verse, so the reader hears the verdict first and the words second. One explanation of the verse gives the reason the speakers count as liars: they say what they do not know. That net is wider than a deliberate lie. It catches every confident sentence about Allah with nothing beneath it but habit, guesswork, or what everyone around repeats. So the verse is also a question for me. When I speak about Allah, about what He wants, loves or has decreed, do I know it, or am I only saying it?",
+    "reflectionBn": "দাবিটা উদ্ধৃত হওয়ার আগেই আয়াত তার নাম দিয়ে দেয়: তারা যা বলে, নিজেদের মনগড়া মিথ্যা থেকেই বলে। কথাটা আসলে কী, অর্থাৎ আল্লাহ সন্তান জন্ম দিয়েছেন, তা আসে পরের আয়াতে। ফলে পাঠক আগে রায় শোনেন, পরে কথাটা। আয়াতের এক ব্যাখ্যায় বলা হয়েছে কেন তারা মিথ্যাবাদী: তারা এমন কথা বলে যা তারা জানে না। জেনেশুনে মিথ্যা বলার চেয়ে এ জাল অনেক বড়। আল্লাহকে নিয়ে যে জোরালো কথার নিচে অভ্যাস, আন্দাজ কিংবা চারপাশের লোকের মুখে মুখে ফেরা কথা ছাড়া আর কিছু নেই, তা-ও এতে আটকে যায়। তাই আয়াতটা আমার জন্যও এক প্রশ্ন। আল্লাহ কী চান, কী ভালোবাসেন, কী ফয়সালা করেছেন, এসব নিয়ে যখন কথা বলি, আমি কি সত্যিই জানি, নাকি শুধু বলে যাচ্ছি?",
+    "pointsEn": [
+      "When did I last say something about Allah, His will or His religion that I could not trace to anything He has said?",
+      "Do I count only deliberate lies as lies, or also the confident things I say without knowing them?",
+      "Which sayings about the unseen do I repeat simply because the people around me repeat them?",
+      "When I hear a falsehood about Allah, do I name it plainly and calmly, or let it pass to keep the peace?",
+      "If every sentence I speak about Allah will be asked about, which of this week's sentences would I take back?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আল্লাহ, তাঁর ইচ্ছা বা তাঁর দ্বীন নিয়ে এমন কিছু বলেছি, যার পেছনে তাঁর নিজের কোনো কথা দেখাতে পারতাম না?",
+      "আমি কি শুধু জেনেশুনে বলা মিথ্যাকেই মিথ্যা ধরি, নাকি না জেনে জোর দিয়ে বলা কথাকেও?",
+      "গায়েবের কোন কোন কথা আমি শুধু এ জন্য বলে বেড়াই যে আশপাশের সবাই তা বলে?",
+      "আল্লাহকে নিয়ে কোনো মিথ্যা কথা কানে এলে আমি কি শান্তভাবে, স্পষ্ট করে তাকে মিথ্যা বলি, নাকি ঝামেলা এড়াতে চুপ করে থাকি?",
+      "আল্লাহকে নিয়ে বলা প্রতিটি কথার জন্য যদি জিজ্ঞাসা করা হয়, এ সপ্তাহের কোন কথাগুলো আমি ফিরিয়ে নিতে চাইব?"
+    ],
+    "lessonEn": "Saying about Allah what you do not know is itself a kind of lie. Speak of Him only from what He has said, and leave the rest unsaid.",
+    "lessonBn": "আল্লাহর ব্যাপারে না জেনে কিছু বলাও এক ধরনের মিথ্যা। তাঁর সম্পর্কে শুধু ততটুকুই বলুন যা তিনি নিজে বলেছেন, বাকিটা না বলাই থাক।"
   }
 };
 
