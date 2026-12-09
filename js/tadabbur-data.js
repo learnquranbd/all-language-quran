@@ -43599,6 +43599,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The ground you stand on and the means you live by were placed there for you; let your thanks grow toward the size of the gift, and give it to the One who gave.",
     "lessonBn": "যে মাটিতে দাঁড়িয়ে আছেন আর যে উপকরণে জীবন চলে, সবই আপনার জন্য রাখা হয়েছে। শোকরকে নিয়ামতের মাপের দিকে বাড়াতে থাকুন, আর তা দিন সেই একজনকে, যিনি দিয়েছেন।"
+  },
+  "6:143": {
+    "reflectionEn": "Eight animals, counted in pairs: of the sheep two, and of the goats two. The verse names them before it asks anything, the way a giver lists what he gave before asking who decided to take it back. Then comes the question: is it the two males He forbade, or the two females, or what their wombs hold? Whichever they chose would have bound them, because their rules did not hold together. The verse closes on a request rather than a verdict: inform me with knowledge, if you are truthful. It teaches a way of speaking about Allah. Before I say He forbade or required something, can I show where He did? And do I see what He provided as a gift before I see it as a rule?",
+    "reflectionBn": "আটটি পশু, গোনা হয়েছে জোড়ায় জোড়ায়: ভেড়ার দুটি, ছাগলের দুটি। কোনো প্রশ্ন তোলার আগে আয়াত এগুলোর নাম নেয়। দাতা যেমন আগে গুনিয়ে দেন কী কী দিয়েছেন, তারপর জানতে চান কে সেটা ফিরিয়ে নেওয়ার সিদ্ধান্ত নিল। এরপর প্রশ্ন: তিনি কি নর দুটি হারাম করেছেন, না মাদী দুটি, নাকি তাদের গর্ভে যা আছে তা? যে জবাবই দিক, নিজের কথাতেই তারা আটকে যেত, কারণ তাদের নিয়মগুলো একটার সঙ্গে আরেকটা মিলত না। আয়াত শেষ হয় রায় দিয়ে নয়, একটা দাবি দিয়ে: সত্যবাদী হলে জ্ঞানের ভিত্তিতে আমাকে জানাও। এখানে আল্লাহর ব্যাপারে কথা বলার একটা আদব শেখানো হচ্ছে। তিনি কিছু হারাম বা জরুরি করেছেন, এ কথা বলার আগে আমি কি দেখাতে পারি কোথায় করেছেন? আর তাঁর দেওয়া রিযিককে আমি কি নিয়মের আগে উপহার হিসেবে দেখি?",
+    "pointsEn": [
+      "When did I last say that Allah forbids or requires something, and could I have shown where He said it?",
+      "Do the reasons I give for my positions hold in every case they ought to cover, or only where they suit me?",
+      "When I disagree with someone, do I start from what they actually hold and ask questions they can answer honestly?",
+      "Before I think about what is allowed to me, do I stop to thank the One who provided it?",
+      "What do I repeat as religion only because I found it among the people before me?"
+    ],
+    "pointsBn": [
+      "শেষ কবে বলেছি যে আল্লাহ কোনো কিছু হারাম বা জরুরি করেছেন? তখন কি দেখাতে পারতাম, তিনি কোথায় সে কথা বলেছেন?",
+      "নিজের অবস্থানের পক্ষে যে কারণ দেখাই, তা কি যেখানে যেখানে খাটার কথা সব জায়গায় খাটে, নাকি শুধু যেখানে আমার সুবিধা?",
+      "কারও সঙ্গে মতের অমিল হলে আমি কি তার আসল অবস্থান থেকে কথা শুরু করি, আর এমন প্রশ্ন করি যার সৎ জবাব সে দিতে পারে?",
+      "আমার জন্য কী জায়েয, তা ভাবার আগে যিনি রিযিক দিলেন, তাঁর শোকর আদায়ে কি একটু থামি?",
+      "কোন জিনিসকে আমি দ্বীন বলে চালাই শুধু এ কারণে যে আগের লোকদের মধ্যে তা পেয়েছি?"
+    ],
+    "lessonEn": "Receive what Allah provides as His gift, and never say He forbade or required something unless you can bring the knowledge for it.",
+    "lessonBn": "আল্লাহর দেওয়া রিযিককে তাঁর উপহার হিসেবে গ্রহণ করুন, আর জ্ঞানের প্রমাণ হাজির করতে না পারলে কখনো বলবেন না যে তিনি কিছু হারাম বা জরুরি করেছেন।"
   }
 };
 

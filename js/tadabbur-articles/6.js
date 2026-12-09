@@ -10651,6 +10651,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:143": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Carriers Counted by Kind",
+          "bn": "বাহন আর ছোট পশুর গণনা"
+        },
+        "p": [
+          {
+            "en": "Thamaniyata azwaj: eight, in pairs. The verse opens in the middle of a statement that began in 6:142: of the livestock are carriers and small ones, so eat of what Allah has provided and do not follow the footsteps of Satan. At-Tabari reads the eight as an explanation of those two words, hamulah and farsh, set after them in their place. Allah first named the livestock by their use, then counted them out by kind. Al-Baghawi reads it the same way: of the livestock He produced eight pairs, that is, eight kinds.",
+            "bn": "সামানিয়াতা আযওয়াজ: আটটি, জোড়ায় জোড়ায়। আয়াতটি শুরু হয় এমন এক কথার মাঝখান থেকে, যার শুরু ৬:১৪২-এ: গবাদি পশুর কিছু ভারবাহী, কিছু ছোট; আল্লাহর দেওয়া রিযিক থেকে খাও, শয়তানের পদাঙ্ক অনুসরণ করো না। তাবারীর মতে এই আট হলো ওই দুটি শব্দ, হামূলা আর ফারশ, এর ব্যাখ্যা। শব্দ দুটির পরে এসে আট তাদের জায়গা নিয়েছে। আল্লাহ প্রথমে পশুগুলোর নাম নিলেন কাজের পরিচয়ে, তারপর প্রজাতি ধরে গুনে দিলেন। বাগাভীও একইভাবে পড়েন: গবাদি পশু থেকে তিনি সৃষ্টি করেছেন আট জোড়া, অর্থাৎ আট প্রকার।"
+          },
+          {
+            "en": "Al-Qurtubi gathers the other grammatical accounts of why thamaniyata stands in the accusative. Al-Kisa'i supplies an unspoken verb: and He produced eight pairs. Al-Akhfash Sa'id makes it a substitute for hamulah and farsh. Al-Akhfash 'Ali ibn Sulayman takes it as the object of kulu: eat the meat of eight pairs. The grammarians differ over the construction and agree on its direction. Whether the eight are what Allah produced or what He told them to eat, the verse places them under provision before it raises any question about prohibition.",
+            "bn": "সামানিয়াতা শব্দে যবর কেন, এ নিয়ে ব্যাকরণবিদদের অন্য ব্যাখ্যাগুলো কুরতুবী এক জায়গায় এনেছেন। কিসাঈর মতে এখানে একটি অনুচ্চারিত ক্রিয়া আছে: আর তিনি সৃষ্টি করেছেন আট জোড়া। আখফাশ সাঈদ শব্দটিকে হামূলা ও ফারশের বদল ধরেন। আখফাশ আলী ইবন সুলাইমান একে কুলূ ক্রিয়ার কর্ম বানান: আট জোড়ার গোশত খাও। গঠন নিয়ে তাঁদের মতভেদ আছে, কিন্তু অর্থের দিক এক। আটটি পশু আল্লাহর সৃষ্টি হোক বা তাঁর দেওয়া খাবার, হারামের প্রশ্ন ওঠার আগেই আয়াত এগুলোকে রিযিকের তালিকায় রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Before They Were Questioned",
+          "bn": "প্রশ্নের আগে দান"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir lists what the animals are for: eating, riding, carrying, milk and other kinds of benefit, all created for the children of Adam. Allah, he says, forbade none of them and none of their young. He sets 39:6 beside the verse, where the same eight pairs are said to be sent down for you. As-Sa'di calls these the livestock by which Allah showed His favour to His servants, every one of them made lawful and good, and says of the four in this verse that all fall within what Allah permitted, with no difference between any of them.",
+            "bn": "ইবন কাসীর গুনিয়ে দেন পশুগুলো কী কাজে লাগে: খাওয়া, চড়া, বোঝা বওয়া, দুধ আর আরও নানা উপকার। সবই সৃষ্টি হয়েছে আদম সন্তানের জন্য। তাঁর কথায়, আল্লাহ এদের কোনোটিকে হারাম করেননি, এদের বাচ্চাকেও না। আয়াতের পাশে তিনি রাখেন ৩৯:৬, যেখানে বলা হয়েছে, এই আটটি আযওয়াজ তোমাদের জন্য নাযিল করা হয়েছে। সা'দীর ভাষায়, এগুলো সেই গবাদি পশু যা দিয়ে আল্লাহ বান্দাদের প্রতি অনুগ্রহ দেখিয়েছেন, আর প্রত্যেকটিকে করেছেন হালাল ও পবিত্র। এ আয়াতের চারটি সম্পর্কে তিনি বলেন, সবগুলোই আল্লাহর হালাল করা জিনিসের মধ্যে পড়ে, একটির সঙ্গে আরেকটির কোনো পার্থক্য নেই।"
+          },
+          {
+            "en": "At-Tabari describes the verse as two things at once: a rebuke from Allah to those who set up idols as His equals, and a lesson to His Prophet ﷺ and the believers in the argument against them over what they had forbidden. In his paraphrase Allah then says to the believers: eat of what Allah has provided of these fruits and meats, ride these carriers, and do not follow Satan's footsteps in forbidding what these ignorant people forbade without My command. The order matters. The gift is named, the permission is given, and only then is the question asked.",
+            "bn": "তাবারীর চোখে আয়াতটি একসঙ্গে দুটি কাজ করে। যারা মূর্তিকে আল্লাহর সমকক্ষ বানিয়েছে, তাদের প্রতি এটি আল্লাহর ভর্ৎসনা। আর তারা যা হারাম করেছিল, সে বিষয়ে তাদের বিরুদ্ধে কী যুক্তি দিতে হবে, নবী ﷺ ও মুমিনদের জন্য এটি তার শিক্ষা। তাবারীর ব্যাখ্যায় আল্লাহ এরপর মুমিনদের বলছেন: আল্লাহর দেওয়া এই ফল আর গোশত খাও, এই বাহনে চড়ো। আমার নির্দেশ ছাড়া এই অজ্ঞ লোকেরা যা হারাম করেছে, তা হারাম করে শয়তানের পদাঙ্ক অনুসরণ করো না। ক্রমটা লক্ষ করার মতো। আগে দানের কথা, তারপর অনুমতি, তারপরেই কেবল প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each One Half of a Pair",
+          "bn": "প্রত্যেকে জোড়ার একজন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines zawj by its opposite. A zawj is the contrary of a fard, a single: the Arabs pair them as they pair shaf' and witr, even and odd. Every single thing that in their usage needs another is called a zawj, so the male is a zawj and the female is a zawj. Eight azwaj therefore means, in his words, eight individuals. The word can also name the couple together, as when someone says he bought two zawj of pigeons, meaning a male and a female.",
+            "bn": "কুরতুবী যাওজ শব্দের সংজ্ঞা দেন তার বিপরীত দিয়ে। যাওজ হলো ফারদের উল্টো, অর্থাৎ বিজোড়ের উল্টো। আরবরা যেমন বলে জোড় না বিজোড়, তেমনি বলে যাওজ না ফারদ। আরবদের ভাষায় যে একক জিনিসের আরেকজন সঙ্গী লাগে, তাকেই যাওজ বলা হয়। তাই নরও যাওজ, মাদীও যাওজ। ফলে আট আযওয়াজ মানে, তাঁর ভাষায়, আটটি একক পশু। আবার শব্দটি দুজনকে একসঙ্গেও বোঝাতে পারে। যেমন কেউ বলে, আমি দুই যাওজ কবুতর কিনেছি, আর বোঝায় একটি নর ও একটি মাদী।"
+          },
+          {
+            "en": "Al-Baghawi says the same in fewer words: the male is a zawj and the female is a zawj, and the Arabs call a single one a zawj when it is never apart from the other. The count already holds the answer the verse is driving at. Every animal in it is reckoned with its mate, and al-Baghawi observes that the wombs of the two females hold nothing but a male or a female.",
+            "bn": "বাগাভী একই কথা বলেন আরও সংক্ষেপে: নর একটি যাওজ, মাদী একটি যাওজ। যে একটি জিনিস তার সঙ্গী থেকে কখনো আলাদা হয় না, আরবরা তাকে একাই যাওজ বলে। আয়াত যে জবাবের দিকে এগোচ্ছে, তা এই গণনার ভেতরেই আছে। প্রতিটি পশুকে গোনা হয়েছে তার সঙ্গীসহ। আর বাগাভী লক্ষ করেন, মাদী দুটির গর্ভে নর অথবা মাদী ছাড়া আর কিছু থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wool, Hair and a Vowel",
+          "bn": "পশম, লোম আর একটি স্বর"
+        },
+        "p": [
+          {
+            "en": "Ad-da'n and al-ma'z are the two kinds of the flock. Al-Qurtubi and al-Baghawi define ad-da'n as the wool-bearers among the flock, and al-Qurtubi describes al-ma'z as the hair-bearers with short tails. Ibn Kathir tells them apart by colour: the white of the flock is the da'n, the black is the ma'z. At-Tabari calls both words collectives with no singular of their own form.",
+            "bn": "আদ-দা'ন আর আল-মা'য: পালের দুই প্রকার। কুরতুবী ও বাগাভী দা'নের সংজ্ঞা দেন পালের পশমওয়ালা পশু হিসেবে, আর কুরতুবী মা'যকে বর্ণনা করেন লোমওয়ালা, ছোট লেজের পশু বলে। ইবন কাসীর রং দিয়ে দুটোকে আলাদা করেন: পালের সাদাগুলো দা'ন, কালোগুলো মা'য। তাবারী বলেন, দুটি শব্দই সমষ্টিবাচক, নিজের গঠনে এদের কোনো একবচন নেই।"
+          },
+          {
+            "en": "The second word is read two ways. Al-Baghawi reports that Ibn Kathir, here the reader rather than the commentator, Ibn 'Amir and the people of Basra read al-ma'az, with a vowel on the 'ayn, and the rest al-ma'z, with the 'ayn unvoweled. Al-Qurtubi names Ibn 'Amir and Abu 'Amr for the voweled form, and records an-Nahhas saying the unvoweled form is the more common in Arab speech. None of these readings changes which animals are meant.",
+            "bn": "দ্বিতীয় শব্দটি দুইভাবে পড়া হয়। বাগাভী জানান, ইবন কাসীর, এখানে তাফসীরকার নন, কারী, ইবন আমির আর বসরার কারীরা পড়েন আল-মাআয, আইনে যবর দিয়ে। বাকিরা পড়েন আল-মা'য, আইনে সাকিন দিয়ে। কুরতুবী যবরওয়ালা পাঠের জন্য নাম নেন ইবন আমির ও আবূ আমরের। তিনি নাহহাসের মতও আনেন যে আরবদের কথায় সাকিনওয়ালা রূপটিই বেশি চলে। এর কোনো পাঠেই পশুর পরিচয় বদলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Question Was Aimed At",
+          "bn": "প্রশ্নের নিশানা কোথায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens his comment by naming whom the verse confronts: those who make idols equal to Allah, who marked out the bahirahs, set loose the sa'ibahs and joined the wasilahs. Mujahid, in two chains he records, says the eight pairs concern the bahirah and the sa'ibahs, practices Allah had prohibited. Ibn Kathir names all four of the categories, bahirah, sa'ibah, wasilah and ham, among the kinds they invented in livestock, crops and fruit.",
+            "bn": "তাবারী তাঁর আলোচনা শুরু করেন আয়াত কাদের মুখোমুখি, সেটা বলে: যারা মূর্তিকে আল্লাহর সমকক্ষ বানায়, বাহীরা চিহ্নিত করে, সাইবা ছেড়ে দেয়, ওয়াসীলা জুড়ে দেয়। তাবারী দুটি সূত্রে মুজাহিদের কথা আনেন: আটটি আযওয়াজের এ প্রসঙ্গ বাহীরা আর সাইবা নিয়ে, যে প্রথা আল্লাহ নিষেধ করেছেন। ইবন কাসীর চারটি শ্রেণির নামই নেন, বাহীরা, সাইবা, ওয়াসীলা আর হাম। পশু, ফসল আর ফলে তারা যেসব প্রকার উদ্ভাবন করেছিল, এগুলো তারই অংশ।"
+          },
+          {
+            "en": "The third option, what the wombs enclose, has a target of its own. Ibn Zayd, in at-Tabari, says the question answers their saying in 6:139: what is in the bellies of these animals is reserved for our males and forbidden to our wives. Ibn Kathir and al-Qurtubi tie the clause to the same saying. Ibn Zayd states the objection in a line: which of these two did He forbid to these people, so that it would be lawful for some and forbidden to others? The rule they kept divided people, and the question asks where Allah drew that division.",
+            "bn": "তৃতীয় বিকল্প, গর্ভে যা আছে, তার নিশানা আলাদা। তাবারীর তাফসীরে ইবন যায়দ বলেন, প্রশ্নটি তাদের সেই কথার জবাব যা ৬:১৩৯-এ আছে: এসব পশুর পেটে যা আছে তা কেবল আমাদের পুরুষদের জন্য, আর আমাদের স্ত্রীদের জন্য হারাম। ইবন কাসীর ও কুরতুবীও অংশটিকে এ কথার সঙ্গেই জোড়েন। ইবন যায়দ আপত্তিটা এক বাক্যে বলেন: এ দুইয়ের কোনটি তিনি এদের উপর হারাম করেছেন, যাতে তা কারও জন্য হালাল আর কারও জন্য হারাম হয়? তাদের নিয়ম মানুষকে দুই ভাগ করত। প্রশ্নটা জানতে চায়, আল্লাহ সে ভাগ কোথায় করেছেন।"
+          },
+          {
+            "en": "At-Tabari records Ibn 'Abbas (RA) through two chains. Through 'Ali ibn Abi Talhah: does the womb hold anything but a male or a female, so do they forbid some and permit others? Through the chain Ibn Kathir calls al-'Awfi's: Allah is saying, I forbade none of that, and all of it is lawful. Al-Qurtubi adds that the verse came down about Malik ibn 'Awf and his companions. He gives no chain for this, so it is noted here and nothing is built on it.",
+            "bn": "তাবারী দুটি সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন। আলী ইবন আবী তালহার সূত্রে: গর্ভে কি নর বা মাদী ছাড়া আর কিছু থাকে? তাহলে তারা কিছু হারাম আর কিছু হালাল করে কেন? যে সূত্রকে ইবন কাসীর আওফীর সূত্র বলেন, তাতে আছে: আল্লাহ বলছেন, এর কিছুই আমি হারাম করিনি, সবই হালাল। কুরতুবী যোগ করেন, আয়াতটি নাযিল হয়েছিল মালিক ইবন আওফ ও তার সঙ্গীদের ব্যাপারে। এর কোনো সনদ তিনি দেননি। তাই কথাটি এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arguing From Their Own Premise",
+          "bn": "তাদের নিজের ভিত্তি থেকে যুক্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the verse a third issue of its own, on method. The scholars, he says, read it as an argument against the idolaters over the bahirah and what goes with it, and over their saying about the bellies. It establishes, in his words, debate in matters of knowledge, because Allah commanded His Prophet ﷺ to debate them and to make plain how unsound their position was. It also establishes, he says, reasoning by consideration and analogy, nazar and qiyas.",
+            "bn": "কুরতুবী এ আয়াতে একটি তৃতীয় মাসআলা রাখেন, পদ্ধতি নিয়ে। তিনি বলেন, আলেমগণ আয়াতটিকে মুশরিকদের বিরুদ্ধে যুক্তি হিসেবে পড়েছেন: বাহীরা ও তার সঙ্গের প্রথাগুলো নিয়ে, আর পেটের বাচ্চা নিয়ে তাদের কথার ব্যাপারে। তাঁর ভাষায়, এখানে প্রমাণ মেলে যে জ্ঞানের বিষয়ে বিতর্ক করা চলে। কারণ আল্লাহ তাঁর নবী ﷺ-কে হুকুম দিয়েছেন তাদের সঙ্গে বিতর্ক করতে আর তাদের কথা যে অসার, তা খোলাখুলি দেখিয়ে দিতে। তিনি আরও বলেন, এখানে নযর ও কিয়াস, অর্থাৎ চিন্তা ও তুলনাভিত্তিক যুক্তিরও প্রমাণ আছে।"
+          },
+          {
+            "en": "His third point is the sharpest: an analogy falls once a text stands against it, or, in another wording he records, once a counter-case does. The reason he gives is that Allah required them to reason soundly and to carry their own cause through. Applied consistently, their cause would have forbidden the whole flock, so it showed itself broken. These are al-Qurtubi's inferences. How far they reach is a question for works of legal theory, and nothing on it is settled here.",
+            "bn": "তাঁর তৃতীয় কথাটি সবচেয়ে ধারালো: কোনো কিয়াসের বিপরীতে নস, অর্থাৎ স্পষ্ট পাঠ, এসে দাঁড়ালে সে কিয়াস বাতিল। তাঁর উদ্ধৃত আরেক পাঠে নসের জায়গায় আছে নাকদ, অর্থাৎ বিপরীত দৃষ্টান্ত। কারণ হিসেবে তিনি বলেন, আল্লাহ তাদের সঠিকভাবে তুলনা করতে আর নিজেদের দেওয়া কারণটা শেষ পর্যন্ত খাটাতে বাধ্য করেছেন। সেই কারণ সব জায়গায় খাটালে গোটা পালটাই হারাম হয়ে যেত। ফলে কারণটা নিজেই ভেঙে পড়ল। এগুলো কুরতুবীর নিজের সিদ্ধান্ত। এর পরিধি কতদূর, সে আলোচনা উসূলের কিতাবের। এখানে তার কোনো মীমাংসা করা হচ্ছে না।"
+          },
+          {
+            "en": "As-Sa'di describes the question as holding them to the absence of any difference between what they permitted and what they forbade, and calls those it addresses al-mutakallifin, people who impose on themselves what was never asked of them. The Muyassar sets each question out with the reply it would draw: if they say yes, they have lied, for they forbade neither every male nor every female nor every unborn young. The method begins from what the other side holds.",
+            "bn": "সা'দীর বর্ণনায় প্রশ্নটি তাদের বাধ্য করে মেনে নিতে যে, তারা যা হালাল রেখেছে আর যা হারাম করেছে, দুইয়ের মধ্যে কোনো পার্থক্য নেই। যাদের উদ্দেশে প্রশ্ন, তাদের তিনি বলেন আল-মুতাকাল্লিফীন: যারা নিজেদের উপর এমন বোঝা চাপায় যা কখনো চাওয়া হয়নি। মুয়াসসার প্রতিটি প্রশ্নের সঙ্গে সম্ভাব্য জবাবটাও সাজিয়ে দেয়: তারা হ্যাঁ বললে মিথ্যা বলল। কারণ তারা না সব নর হারাম করত, না সব মাদী, না গর্ভের সব বাচ্চা। এ পদ্ধতির শুরু প্রতিপক্ষের নিজের অবস্থান থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge, Not a Claim",
+          "bn": "দাবি নয়, জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Nabbi'uni bi-'ilm: inform me with knowledge. Ibn Kathir glosses it as tell me from certainty. Al-Baghawi quotes az-Zajjaj: explain with knowledge what you have forbidden. At-Tabari asks for knowledge of its soundness: which of these did your Lord forbid you, and how did He forbid it? The demand is not for an opinion or a precedent. It asks for the kind of knowledge a claim about Allah's law requires, and the condition at the end, if you are truthful, leaves the burden with those making the claim.",
+            "bn": "নাব্বিঊনী বি-ইলম: জ্ঞানের ভিত্তিতে আমাকে জানাও। ইবন কাসীর এর অর্থ করেন: নিশ্চিত জ্ঞান থেকে আমাকে বলো। বাগাভী যাজ্জাজের কথা আনেন: যা হারাম করেছ, জ্ঞানের ভিত্তিতে তার ব্যাখ্যা দাও। তাবারী চান তার সঠিকতার জ্ঞান: এর কোনটি তোমাদের রব তোমাদের উপর হারাম করেছেন, আর কীভাবে করেছেন? এখানে কারও মত বা পূর্বনজির চাওয়া হচ্ছে না। চাওয়া হচ্ছে সেই জ্ঞান, আল্লাহর বিধান নিয়ে কোনো দাবি করতে যা লাগে। শেষের শর্তটি, যদি তোমরা সত্যবাদী হও, প্রমাণের দায় রেখে দেয় দাবিদারদের কাঁধেই।"
+          },
+          {
+            "en": "The commentators say plainly why the demand could not be met. Al-Qurtubi asks where this prohibition they had fabricated came from, and adds that they had no knowledge, because they did not read the scriptures. At-Tabari says Allah was informing His Prophet ﷺ that everything they said on the matter and attributed to Him was a lie, that He forbade none of it, and that they had followed the footsteps of Satan, the phrase of 6:142. As-Sa'di traces such rules to compound ignorance and unsound opinion, for which Allah sent down no authority.",
+            "bn": "দাবিটা কেন পূরণ করা যেত না, তাফসীরকারেরা তা সোজাসুজি বলেন। কুরতুবী প্রশ্ন তোলেন, নিজেদের বানানো এই নিষেধ এল কোথা থেকে? তিনি যোগ করেন, তাদের কাছে কোনো জ্ঞান ছিল না, কারণ তারা আসমানী কিতাব পড়ত না। তাবারী বলেন, আল্লাহ তাঁর নবী ﷺ-কে জানিয়ে দিচ্ছিলেন: এ বিষয়ে তারা যা বলেছে আর আল্লাহর নামে চালিয়েছে, সবই মিথ্যা। তিনি এর কিছুই হারাম করেননি। তারা আসলে শয়তানের পদাঙ্ক অনুসরণ করেছে, ৬:১৪২-এর সেই কথাটি। সা'দী এমন নিয়মের উৎস খুঁজে পান যৌগিক অজ্ঞতা আর বিকৃত মতের মধ্যে, যার পক্ষে আল্লাহ কোনো দলিল নাযিল করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First to Set Them Loose",
+          "bn": "যে প্রথম পশু ছেড়ে দিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment with a name. The first to come under this verse, he says, was 'Amr ibn Luhayy ibn Qam'ah, the first to change the religion of the prophets, to set loose the sa'ibahs, join the wasilah and protect the ham, as is established, he says, in the Sahih. He gives no number. Sahih al-Bukhari (3521) records the definitions from Sa'id ibn al-Musayyab: the bahirah was the animal whose milk was withheld for the idols, so that nobody milked it, and the sa'ibah the animal they set loose for their gods, carrying nothing.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন একটি নাম দিয়ে। তাঁর কথায়, এ আয়াতের আওতায় সবার আগে পড়ে আমর ইবন লুহাই ইবন কাম'আ। সে-ই প্রথম নবীদের দ্বীন বদলেছিল, সাইবা ছেড়েছিল, ওয়াসীলা জুড়েছিল আর হামকে সুরক্ষিত করেছিল। তিনি বলেন, এ কথা সহীহতে প্রমাণিত, তবে কোনো নম্বর দেননি। সহীহ বুখারী (৩৫২১) সাঈদ ইবনুল মুসাইয়্যিবের মুখে সংজ্ঞাগুলো এনেছে। বাহীরা সেই পশু, যার দুধ মূর্তিগুলোর জন্য আটকে রাখা হতো, কেউ তা দোহাতে পারত না। আর সাইবা সেই পশু, যা তারা দেবতাদের নামে ছেড়ে দিত, যার পিঠে কিছু বহন করানো হতো না।"
+          },
+          {
+            "en": "In the same entry Abu Hurayrah (RA) reports that the Prophet ﷺ said (our translation): I saw 'Amr ibn 'Amir ibn Luhayy al-Khuza'i dragging his intestines in the Fire, and he was the first to set loose the sa'ibahs. The book is al-Bukhari's Sahih, and he adds no separate grading. The narration confirms the sa'ibah. The wider phrase, changing the religion of the prophets, is Ibn Kathir's. The narration speaks of a man and is not reported as the occasion of this verse.",
+            "bn": "একই বর্ণনায় আবূ হুরায়রা (রাঃ) জানান, নবী ﷺ বলেছেন (আমাদের অনুবাদ): আমি আমর ইবন আমির ইবন লুহাই আল-খুযাঈকে জাহান্নামে তার নাড়িভুঁড়ি টেনে বেড়াতে দেখেছি। সে-ই প্রথম সাইবা ছেড়ে দেওয়ার প্রথা চালু করেছিল। গ্রন্থটি বুখারীর সহীহ, আলাদা কোনো মান তিনি উল্লেখ করেননি। বর্ণনাটি সাইবার কথা নিশ্চিত করে। নবীদের দ্বীন বদলানোর বড় কথাটি ইবন কাসীরের। বর্ণনাটি একজন মানুষের কথা বলে, একে এ আয়াতের শানে নুযূল হিসেবে বর্ণনা করা হয়নি।"
+          },
+          {
+            "en": "The verse describes what the idolaters of its own time did with their flocks and claimed about Allah. It licenses nothing against any living person or community, and it passes no judgement on anyone's food customs today. Its question is put to a claim made in Allah's name: that He had forbidden something He had not. It is that claim, wherever it is made, that the verse asks to see backed with knowledge.",
+            "bn": "আয়াতটি বর্ণনা করে, তার নিজের সময়ের মুশরিকরা নিজেদের পাল নিয়ে কী করত আর আল্লাহর নামে কী দাবি করত। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। আজকের কারও খাদ্যাভ্যাস নিয়েও কোনো রায় দেয় না। এর প্রশ্নের নিশানা আল্লাহর নামে করা একটি দাবি: তিনি যা হারাম করেননি, তা হারাম করেছেন বলে দাবি। এ দাবি যেখানেই করা হোক, আয়াত সেখানে জ্ঞানের প্রমাণ দেখতে চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Receiving Before Ruling",
+          "bn": "বিধান দেওয়ার আগে গ্রহণ"
+        },
+        "p": [
+          {
+            "en": "The verse leaves its reader two habits. The first is to receive before ruling. Eight animals are named as provision before any question is asked, and in at-Tabari's reading the believers are told to eat and to ride before they are told how to answer. Someone who meets what Allah gives first as a gift, and thanks Him for it, is slower to fence it off. He is slower, too, to let anyone else fence it off in Allah's name.",
+            "bn": "আয়াতটি পাঠকের হাতে দুটি অভ্যাস তুলে দেয়। প্রথমটি হলো, বিধান দেওয়ার আগে গ্রহণ করা। কোনো প্রশ্ন ওঠার আগেই আটটি পশুর নাম এসেছে রিযিক হিসেবে। আর তাবারীর পাঠে মুমিনদের আগে বলা হয়েছে খেতে ও চড়তে, জবাব কীভাবে দিতে হবে তা পরে। আল্লাহ যা দেন, তা যে আগে উপহার হিসেবে গ্রহণ করে আর তার শোকর আদায় করে, সে সেটাকে ঘিরে বেড়া দিতে তাড়াহুড়া করে না। আল্লাহর নামে অন্য কেউ বেড়া দিতে চাইলেও সে সহজে মেনে নেয় না।"
+          },
+          {
+            "en": "The second habit is to argue as this verse argues. It asks questions the other side can actually answer, starts from what they themselves hold, and follows it through to the end. Its last word is a request for knowledge. When I say that Allah forbade or required something, the same request stands against me. Where I cannot point to what He revealed, the honest course is to call the view mine, and to keep it from travelling under His name.",
+            "bn": "দ্বিতীয় অভ্যাসটি হলো, এ আয়াত যেভাবে যুক্তি দেয় সেভাবে যুক্তি দেওয়া। এটি এমন প্রশ্ন করে যার জবাব প্রতিপক্ষ সত্যিই দিতে পারে। শুরু করে তাদের নিজেদের অবস্থান থেকে, তারপর সেটাকে শেষ পর্যন্ত টেনে নেয়। এর শেষ কথা জ্ঞানের দাবি। আমি যখন বলি আল্লাহ কিছু হারাম বা জরুরি করেছেন, একই দাবি তখন আমার সামনেও দাঁড়ায়। তাঁর নাযিল করা কিছু দেখাতে না পারলে সৎ পথ হলো মতটিকে নিজের বলে স্বীকার করা, আর তাঁর নামে তাকে চলতে না দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "6:144": {
     "sections": [
       {
