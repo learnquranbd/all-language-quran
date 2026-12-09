@@ -163,6 +163,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Believers, the Others",
+          "bn": "ঈমানদারদের পরে অপর পক্ষ"
+        },
+        "p": [
+          {
+            "en": "Am hasiba lladhina ya'maluna s-sayyi'ati an yasbiquna, sa'a ma yahkumun: or do those who do evil deeds think they can outrun Us? Evil is what they judge. The verse has two halves, a question and a verdict, and it opens on the verb of 29:2, hasiba, to think or reckon. There, people who say they believe were asked whether they expected to be left untried. Here the question turns to a second group and a second miscalculation.",
+            "bn": "আম হাসিবাল্লাযীনা ইয়া‘মালূনাস সাইয়িআতি আন ইয়াসবিকূনা, সা-আ মা ইয়াহকুমূন: যারা মন্দ কাজ করে, তারা কি ভেবেছে আমাকে ছাড়িয়ে যাবে? কত মন্দ তাদের ফয়সালা! আয়াতের দুই অংশ, আগে প্রশ্ন, পরে রায়। শুরুটা সেই ক্রিয়া দিয়ে, যা দিয়ে ২৯:২ শুরু হয়েছিল: হাসিবা, মনে করা বা হিসাব কষে ধরে নেওয়া। সেখানে প্রশ্ন ছিল তাদের কাছে, যারা বলে ‘আমরা ঈমান এনেছি’: তারা কি ভাবে পরীক্ষা ছাড়াই পার পেয়ে যাবে? এখানে প্রশ্ন যায় আরেক দলের কাছে, আর ধরা পড়ে আরেক রকমের ভুল হিসাব।"
+          },
+          {
+            "en": "The particle am marks the turn. Al-Muyassar renders it bal, rather: rather, did those who commit sins suppose that they could frustrate Us? Ibn Kathir does not keep the question form at all. His paraphrase turns it into a prohibition: let those who have not entered faith not suppose that they will get free. Either way the question asks for no information. It corrects a belief held by people who never stated it.",
+            "bn": "মোড় ঘোরার চিহ্ন ছোট্ট শব্দ ‘আম’। মুয়াসসার এর অর্থ করেছে ‘বাল’, অর্থাৎ বরং: বরং যারা গুনাহ করে, তারা কি ধরে নিয়েছে আমাকে অক্ষম করে দেবে? ইবন কাসীর প্রশ্নের রূপটাই রাখেননি। তাঁর ব্যাখ্যায় প্রশ্ন হয়ে যায় নিষেধ: যারা ঈমানে প্রবেশ করেনি, তারা যেন মনে না করে যে ছাড়া পেয়ে যাবে। যেভাবেই পড়া হোক, প্রশ্নটা কিছু জানতে চায় না। এমন এক বিশ্বাসকে শুধরে দেয়, যা তারা কখনো মুখে উচ্চারণ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Deeds Count as Sayyi'at",
+          "bn": "সাইয়িআত বলতে কোন কাজ"
+        },
+        "p": [
+          {
+            "en": "Who are those who do evil deeds? Several of the commentators fetched here give the same answer: as-sayyi'at is shirk. At-Tabari records through a chain to Qatada that the evil deeds are shirk, and his own paraphrase names them as those who associate others with Allah and worship others alongside Him. Al-Qurtubi glosses the phrase ay ash-shirk, meaning shirk, and al-Baghawi ya'ni ash-shirk, by which He means shirk. Ibn Kathir describes the group as those who have not entered faith.",
+            "bn": "মন্দ কাজ যারা করে, তারা কারা? এখানে যেসব তাফসীর দেখা হয়েছে, তার কয়েকটির জবাব এক: সাইয়িআত মানে শিরক। তাবারী সনদসহ কাতাদা থেকে বর্ণনা করেন, মন্দ কাজ বলতে শিরক বোঝানো হয়েছে। তাঁর নিজের ব্যাখ্যাতেও এরা সেই লোক, যারা আল্লাহর সঙ্গে শরিক করে এবং তাঁর সঙ্গে অন্যের ইবাদত করে। কুরতুবী শব্দটির ব্যাখ্যায় লেখেন ‘আই আশ-শিরক’, অর্থাৎ শিরক। বাগাভী লেখেন ‘ইয়া‘নিশ শিরক’, এর দ্বারা আল্লাহ শিরক বুঝিয়েছেন। ইবন কাসীরের ভাষায় এরা তারা, যারা ঈমানে প্রবেশ করেনি।"
+          },
+          {
+            "en": "Two of them draw the circle wider. Al-Muyassar speaks of those who commit acts of disobedience, ma'asi, 'of shirk and other than it', so that the verse reaches past associating partners to sin in general. As-Sa'di describes them by what occupies them: those whose concern, hamm, is doing evil deeds and committing crimes. His wording points to what a person is set on, not to a stumble. The sources simply give both readings, the narrow and the wide, without weighing them against each other.",
+            "bn": "দুজন পরিধিটা আরও বড় করে টানেন। মুয়াসসার বলে তাদের কথা, যারা মা‘আসি করে, অর্থাৎ নাফরমানি, ‘শিরক হোক বা অন্য কিছু’। এতে আয়াতের আওতা শরিক করা ছাড়িয়ে সাধারণ গুনাহ পর্যন্ত পৌঁছে যায়। সা'দী তাদের চিনিয়ে দেন তাদের মনের ব্যস্ততা দিয়ে: যাদের চিন্তা-ভাবনা, হাম্ম, মন্দ কাজ করা আর অপরাধে জড়ানো। তাঁর শব্দ ইঙ্গিত দেয় মানুষটা কিসের পেছনে লেগে আছে, হঠাৎ পা পিছলে পড়ার দিকে নয়। সূত্রগুলো সংকীর্ণ আর প্রশস্ত দুই পাঠই পাশাপাশি রেখেছে, একটিকে অন্যটির উপর প্রাধান্য দেয়নি।"
+          },
+          {
+            "en": "The passage itself shows why the word alone does not sort people. Three verses later, 29:7 uses the same noun of believers: those who believe and do righteous deeds, We will surely remove from them their sayyi'at. Believers have misdeeds too. What the passage separates is not the presence of evil deeds but what surrounds them: faith and righteous deeds in 29:7, and in 29:4 the confident assumption that the doer will get away.",
+            "bn": "শুধু শব্দটা দিয়ে যে মানুষকে ভাগ করা যায় না, আয়াতগুচ্ছ নিজেই তা দেখিয়ে দেয়। তিনটি আয়াত পরে ২৯:৭ একই শব্দ ব্যবহার করে ঈমানদারদের বেলায়: যারা ঈমান আনে ও সৎকাজ করে, আমি অবশ্যই তাদের সাইয়িআত মুছে দেব। অর্থাৎ ঈমানদারেরও মন্দ কাজ থাকে। পার্থক্যটা মন্দ কাজ থাকা না থাকায় নয়, তার চারপাশে কী আছে তাতে। ২৯:৭ আয়াতে তার সঙ্গে আছে ঈমান আর নেক আমল। ২৯:৪ আয়াতে আছে নিশ্চিন্ত এক ধারণা: করে পার পেয়ে যাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Names in a Report",
+          "bn": "এক বর্ণনায় দশটি নাম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a report from Ibn 'Abbas (RA), given without a chain, that the verse means particular men: al-Walid ibn al-Mughira, Abu Jahl, al-Aswad, al-'As ibn Hisham, Shayba, 'Utba, al-Walid ibn 'Utba, 'Uqba ibn Abi Mu'ayt, Hanzala ibn Abi Sufyan and al-'As ibn Wa'il. No other commentator fetched for this verse names them, and al-Qurtubi attaches no occasion of revelation to the list. It is recorded here as his report, and nothing further is built on it.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) থেকে সনদ ছাড়া একটি বক্তব্য আনেন: আয়াতে নির্দিষ্ট কয়েকজন লোককে বোঝানো হয়েছে। তারা হলো ওয়ালীদ ইবন মুগীরা, আবু জাহল, আসওয়াদ, আস ইবন হিশাম, শাইবা, উতবা, ওয়ালীদ ইবন উতবা, উকবা ইবন আবী মু‘আইত, হানযালা ইবন আবী সুফিয়ান এবং আস ইবন ওয়াইল। এ আয়াতের জন্য দেখা অন্য কোনো তাফসীরে এই নামগুলো নেই। কুরতুবীও তালিকার সঙ্গে নাযিলের কোনো প্রেক্ষাপট জুড়ে দেননি। তাই এটি এখানে কেবল তাঁর বর্ণনা হিসেবেই থাকল, এর উপর আর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir opens the surah by noting that it was revealed in Makkah. Within the same passage, 29:10 speaks of someone who says he believes and, when harmed for Allah's sake, takes the trial inflicted by people as if it were the punishment of Allah. The trial here has people inflicting it. So the question of 29:4 turns from those being tried to the other side of the same scene. That is a reading of the passage's order, not a claim about the deeds of any named man, which the sources fetched here do not describe.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ সূরার শুরুতেই জানায়, সূরাটি মক্কায় নাযিল হয়েছে। আর একই আয়াতগুচ্ছে ২৯:১০ বলে এমন লোকের কথা, যে মুখে ঈমানের দাবি করে, অথচ আল্লাহর পথে কষ্ট পেলে মানুষের দেওয়া নির্যাতনকে আল্লাহর আযাবের মতো মনে করে। তাহলে এ পরীক্ষার পেছনে কষ্টদাতা মানুষও আছে। ২৯:৪ আয়াতের প্রশ্ন তাই পরীক্ষিতদের দিক থেকে ঘুরে যায় একই দৃশ্যের অপর পাশে। এটা আয়াতগুলোর বিন্যাস থেকে করা একটা পাঠ মাত্র। তালিকায় নাম আসা কারও কাজ সম্পর্কে এটা কোনো দাবি নয়, আর এখানে দেখা সূত্রগুলো তাদের কাজের বিবরণও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Getting Ahead, Getting Away",
+          "bn": "আগে বাড়া, নাগাল এড়ানো"
+        },
+        "p": [
+          {
+            "en": "An yasbiquna comes from the root s-b-q, to get ahead, to outrun. The commentators turn the image into its consequence. Mujahid, in at-Tabari's chain through Ibn Abi Najih, glosses it an yu'jizuna: that they frustrate Us, leave Us unable. Ibn Kathir gives yafutuna: that they slip past Us, out of reach. At-Tabari joins the two. They suppose they will frustrate Us and slip away by themselves, so that We have no power over them to take vengeance on them for their shirk.",
+            "bn": "আন ইয়াসবিকূনা এসেছে স-ব-ক ধাতু থেকে, যার অর্থ আগে বেড়ে যাওয়া, দৌড়ে ছাড়িয়ে যাওয়া। মুফাসসিরগণ ছবিটা থেকে চলে যান তার পরিণতির দিকে। ইবন আবী নাজীহ হয়ে তাবারীর সনদে মুজাহিদ এর অর্থ করেন ‘আন ইউ‘জিযূনা’: আমাকে অক্ষম করে দেবে, পরাস্ত করবে। ইবন কাসীর বলেন ‘ইয়াফূতূনা’: আমার নাগালের বাইরে সরে যাবে। তাবারী দুটি অর্থকে মিলিয়ে দেন। তারা ভাবে, আমাকে অক্ষম করে নিজেরাই সরে পড়বে, ফলে শিরকের জন্য তাদের ধরে প্রতিশোধ নেওয়ার ক্ষমতা আমার থাকবে না।"
+          },
+          {
+            "en": "Al-Baghawi and al-Muyassar stay close to at-Tabari's line: they frustrate Us and slip away, and We have no power over them, al-Baghawi adding, to take vengeance on them. Al-Qurtubi brings in time. They think they will slip away and frustrate Us before We take them to account for what they do. In his gloss the race is run against a reckoning already on its way, and the hope is to be gone before it arrives.",
+            "bn": "বাগাভী আর মুয়াসসার তাবারীর কথার কাছাকাছিই থাকেন: তারা আমাকে অক্ষম করে সরে পড়বে, আর তাদের উপর আমার ক্ষমতা চলবে না। বাগাভী যোগ করেন, তাদের থেকে প্রতিশোধ নেওয়ার ক্ষমতা। কুরতুবী এতে সময়ের প্রসঙ্গ আনেন। তারা ভাবে, তাদের কৃতকর্মের জন্য আমি পাকড়াও করার আগেই তারা নাগাল এড়িয়ে আমাকে অক্ষম করে দেবে। তাঁর ব্যাখ্যায় দৌড়টা এমন এক হিসাবের সঙ্গে, যা এগিয়ে আসছেই। আর আশাটা হলো, সেটা পৌঁছানোর আগেই সরে পড়া।"
+          },
+          {
+            "en": "The Qur'an sets these words side by side elsewhere, though none of the commentators here cites it. In 8:59: let not those who disbelieve think they have got ahead, sabaqu; they will not frustrate, la yu'jizun. That is the very pair Mujahid's gloss joins. This surah also answers its own question twice. At 29:22: you will not frustrate Him on the earth or in the heaven. At 29:39, of Qarun, Pharaoh and Haman, to whom Musa (AS) came with clear proofs: they were arrogant in the land, wa ma kanu sabiqin, and they did not outrun.",
+            "bn": "কুরআন অন্য জায়গায় এ শব্দ দুটি পাশাপাশি বসিয়েছে, যদিও এখানকার কোনো মুফাসসির সে আয়াত উল্লেখ করেননি। ৮:৫৯ আয়াতে আছে: কাফিররা যেন মনে না করে যে তারা আগে বেড়ে গেছে, সাবাকূ; তারা অক্ষম করতে পারবে না, লা ইউ‘জিযূন। মুজাহিদের ব্যাখ্যা ঠিক এই জোড়াটাকেই মিলিয়েছে। এ সূরাও নিজের প্রশ্নের জবাব দেয় দুইবার। ২৯:২২ আয়াতে: তোমরা না পৃথিবীতে অক্ষম করতে পারবে, না আকাশে। আর ২৯:৩৯ আয়াতে কারূন, ফির‘আউন ও হামানের কথা, যাদের কাছে মূসা (আঃ) সুস্পষ্ট নিদর্শন নিয়ে এসেছিলেন: তারা জমিনে অহংকার করেছিল, ওয়া মা কানূ সাবিকীন, কিন্তু আগে বেড়ে পালাতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Assumptions Behind the Act",
+          "bn": "কাজের পেছনে তিনটি ধারণা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse from inside the wrongdoer. Did those whose concern is evil reckon, he asks, that their deeds would be left unattended, that Allah would be heedless of them, or that they would escape Him? 'And so they ventured on them, and doing them became easy for them.' In his reading the deed rests on an assumption made before it. Whoever expects no record, no watcher and no reckoning finds wrong easy to do. The lightness of the deed comes from the assumption.",
+            "bn": "সা'দী আয়াতটি পড়েন অন্যায়কারীর ভেতর থেকে। তাঁর প্রশ্ন: মন্দ কাজই যাদের চিন্তা, তারা কি ধরে নিয়েছে যে তাদের কাজ অবহেলায় পড়ে থাকবে, আল্লাহ তাদের ব্যাপারে উদাসীন থাকবেন, কিংবা তারা তাঁর নাগাল এড়িয়ে যাবে? ‘সেজন্যই তারা এসব কাজে এগিয়ে গেছে, আর এসব করা তাদের কাছে সহজ হয়ে গেছে।’ তাঁর পাঠে কাজের আগে একটা ধারণা তৈরি হয়, আর কাজটা দাঁড়িয়ে থাকে তার উপর। যে ভাবে কিছু লেখা হচ্ছে না, কেউ দেখছে না, জবাবদিহিও নেই, তার কাছে অন্যায় সহজ হয়ে যায়। কাজের হালকা ভাবটা আসে ওই ধারণা থেকেই।"
+          },
+          {
+            "en": "Each of his three assumptions meets a sentence of the Qur'an. That deeds are kept and returned to their doers runs through this passage: I will inform you about what you used to do (29:8). On heedlessness, 14:42: never think Allah unaware of what the wrongdoers do; He only delays them for a Day when eyes will stare. On escape, this verse answers for itself. As-Sa'di names the inner logic of the wrongdoer, and the Qur'an has already closed each door he hopes to use.",
+            "bn": "তাঁর তিনটি ধারণার প্রত্যেকটির জবাব কুরআনের কোনো না কোনো বাক্যে আছে। আমল সংরক্ষিত থাকে আর আমলকারীর কাছে ফিরে আসে, এ কথা এই আয়াতগুচ্ছ জুড়েই আছে: অতঃপর আমি তোমাদের জানিয়ে দেব যা তোমরা করতে (২৯:৮)। উদাসীনতার ধারণার জবাব ১৪:৪২: জালিমরা যা করে, সে ব্যাপারে আল্লাহকে কখনো উদাসীন মনে কোরো না; তিনি তো তাদের অবকাশ দিচ্ছেন সেই দিন পর্যন্ত, যেদিন চোখ স্থির হয়ে যাবে। আর নাগাল এড়ানোর ধারণার জবাব এ আয়াত নিজেই। সা'দী অন্যায়কারীর ভেতরের যুক্তিটা খুলে দেখান, আর সে যে দরজা দিয়ে বেরোতে চায়, কুরআন তার প্রতিটি আগেই বন্ধ করে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Respite Mistaken for Escape",
+          "bn": "অবকাশকে মুক্তি ভেবে বসা"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith to it. A general narration, which none of them ties to 29:4, speaks to the same mistake. Al-Bukhari relates in his Sahih, number 4686, from Abu Musa (RA): Allah's Messenger (ﷺ) said, 'Allah gives respite to the oppressor, but when He takes him over, He never releases him.' Then he recited 11:102: 'Such is the seizure of your Lord when He seizes (population of) towns in the midst of their wrong: Painful indeed, and severe is His seizure.'",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীরই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। একটি সাধারণ বর্ণনা আছে, যা তাদের কেউ ২৯:৪ আয়াতের সঙ্গে জোড়েননি, তবে কথাটা একই ভুল নিয়ে। বুখারী তাঁর সহীহ গ্রন্থে ৪৬৮৬ নম্বরে আবু মূসা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: ‘আল্লাহ জালিমকে অবকাশ দিতে থাকেন, অবশেষে যখন তাকে পাকড়াও করেন, তখন আর ছাড়েন না।’ (আমাদের অনুবাদ) তারপর তিনি ১১:১০২ তিলাওয়াত করেন: ‘তোমার প্রতিপালকের পাকড়াও এ রকমই হয়ে থাকে যখন তিনি পাকড়াও করেন কোন জনপদকে যখন তারা যুলমে লিপ্ত থাকে। অবশ্যই তাঁর পাকড়াও ভয়াবহ, বড়ই কঠিন।’"
+          },
+          {
+            "en": "The narration points to what feeds the mistake: time. While respite lasts, it can look like escape. Ibn Kathir's gloss on this verse says what lies past it. Those who have not entered faith, he writes, should not think they will get free of this trial and test, for awaiting them is punishment and exemplary penalty harsher than this and graver. His comparison is with 'this', the trial named in 29:2 and 29:3. They are not spared it, and it is the lighter part of what they face.",
+            "bn": "হাদীসটি দেখিয়ে দেয়, ভুলটা কিসে পুষ্ট হয়: সময়ে। অবকাশ যতদিন চলে, ততদিন তাকে মুক্তি বলে মনে হতে পারে। অবকাশের ওপারে কী আছে, ইবন কাসীর এ আয়াতের ব্যাখ্যায় তা বলে দেন। যারা ঈমানে প্রবেশ করেনি, তারা যেন মনে না করে যে এই ফিতনা ও পরীক্ষা থেকে নিস্তার পাবে। কারণ তাদের জন্য অপেক্ষা করছে এর চেয়েও কঠোর ও ভয়াবহ শাস্তি, দৃষ্টান্তমূলক সাজা। তাঁর তুলনাটা ‘এর’ সঙ্গে, অর্থাৎ ২৯:২ ও ২৯:৩ আয়াতে যে পরীক্ষার কথা বলা হলো। সে পরীক্ষা থেকে তারাও রেহাই পায় না, আর তাদের সামনে যা আছে, তার মধ্যে এটাই হালকা অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict on His Power",
+          "bn": "তাঁর কুদরত নিয়ে রায়"
+        },
+        "p": [
+          {
+            "en": "Sa'a ma yahkumun: evil is what they judge. At-Tabari spells it out: evil is their judgement, the ruling that these doers of evil deeds will get ahead of Us by themselves. Al-Muyassar: wretched is the judgement they make. Ibn Kathir glosses the verb by supposing: evil is what they suppose. Al-Baghawi joins the two: evil is what they judged when they supposed that. What began in the question as a reckoning, hasiba, has hardened in the verdict into a ruling, hukm.",
+            "bn": "সা-আ মা ইয়াহকুমূন: কত মন্দ তাদের ফয়সালা! তাবারী খুলে বলেন: মন্দ তাদের সেই রায়, যাতে তারা ঠিক করে নেয় যে এই মন্দকর্মীরা নিজেরাই আমাকে ছাড়িয়ে যাবে। মুয়াসসার বলে: কত নিকৃষ্ট সেই রায়, যা তারা দেয়। ইবন কাসীর ক্রিয়াটির অর্থ করেন ধারণা দিয়ে: কত মন্দ তাদের ধারণা। বাগাভী দুটি অর্থকে মিলিয়ে বলেন: কত মন্দ তাদের রায়, যখন তারা এমন ধারণা করল। প্রশ্নে যা শুরু হয়েছিল মনের হিসাব হিসেবে, হাসিবা, রায়ে এসে তা জমে শক্ত হয়ে গেছে ফয়সালায়, হুকমে।"
+          },
+          {
+            "en": "Al-Qurtubi and as-Sa'di say what the ruling was really about. For al-Qurtubi it is a judgement passed on the attributes of their Lord: that He can be outstripped, masbuq, while Allah is able to do all things. As-Sa'di calls it an unjust judgement, because it carries a denial of Allah's power and His wisdom, and a claim that they hold a power by which they can resist His punishment, 'while they are the weakest and most helpless of things'.",
+            "bn": "রায়টা আসলে কী নিয়ে ছিল, কুরতুবী ও সা'দী তা বলে দেন। কুরতুবীর মতে এ রায় তাদের রবের গুণাবলি নিয়ে: যেন তাঁকে ছাড়িয়ে যাওয়া যায়, তিনি মাসবূক, অথচ আল্লাহ সব কিছুর উপর ক্ষমতাবান। সা'দী একে বলেন অন্যায্য রায়। কারণ এর ভেতরে আছে আল্লাহর কুদরত ও হিকমতকে অস্বীকার করা। আরও আছে এই দাবি যে, তাদের এমন শক্তি আছে যা দিয়ে তারা আল্লাহর শাস্তি ঠেকিয়ে রাখতে পারবে, ‘অথচ তারা সবচেয়ে দুর্বল, সবচেয়ে অসহায়।’"
+          },
+          {
+            "en": "Al-Qurtubi cites no verse here, but the Qur'an uses his very word of Allah, in the negative. In 56:60 and again in 70:41: wa ma nahnu bi-masbuqin, and We are not to be outdone. The private verdict of the evildoers is the exact contrary of a sentence Allah speaks about Himself. Read beside as-Sa'di's three assumptions, the question exposes a belief about Allah hidden inside a habit of wrongdoing. That is why the verdict falls on their judgement and not only on their deeds.",
+            "bn": "কুরতুবী এখানে কোনো আয়াত উল্লেখ করেননি, কিন্তু কুরআন তাঁর এই শব্দটিই আল্লাহর ব্যাপারে ব্যবহার করেছে, না-বাচক বাক্যে। ৫৬:৬০ আয়াতে, আবার ৭০:৪১ আয়াতে: ওয়া মা নাহনু বিমাসবূকীন, আমাকে কেউ ছাড়িয়ে যেতে পারে না। মন্দকর্মীদের মনের গোপন রায় আল্লাহর নিজের সম্পর্কে বলা এক বাক্যের ঠিক উল্টো। সা'দীর তিনটি ধারণার পাশে রেখে পড়লে বোঝা যায়, আয়াতের প্রশ্নটা অন্যায়ের অভ্যাসের ভেতরে লুকিয়ে থাকা আল্লাহ সম্পর্কে এক বিশ্বাসকে টেনে বের করে আনে। সেজন্যই রায়টা পড়ে তাদের ফয়সালার উপর, শুধু কাজের উপর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Small Ma Stands",
+          "bn": "ছোট্ট ‘মা’ কোথায় বসে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a disagreement over the small word ma and leaves it open. Ma may stand in the accusative: evil, as a thing or as a judgement, is what they judge. Or it may stand in the nominative: evil is the thing, or the judgement, that is their judgement. Al-Qurtubi closes these with: this is the view of az-Zajjaj. Ibn Kaysan proposed two further ways. In the first, ma joins its verb to make a verbal noun, as in 'what you made pleased me', meaning your making: their judging is evil.",
+            "bn": "ছোট্ট শব্দ ‘মা’ নিয়ে মতভেদ কুরতুবী তুলে ধরেন, আর কোনো মীমাংসা ছাড়াই রেখে দেন। ‘মা’ নসবের অবস্থানে হতে পারে: জিনিস হিসেবে বা রায় হিসেবে কত মন্দ, যা তারা ফয়সালা করে। আবার রফের অবস্থানেও হতে পারে: কত মন্দ সেই জিনিস বা সেই রায়, অর্থাৎ তাদের রায়। কুরতুবী এ দুটির পরে লেখেন: এটি যাজ্জাজের মত। ইবন কায়সান আরও দুটি পথ দেখান। প্রথমটিতে ‘মা’ তার ক্রিয়ার সঙ্গে মিলে মাসদার তৈরি করে, যেমন বলা হয় ‘আপনি যা বানিয়েছেন তা আমার ভালো লেগেছে’, মানে আপনার বানানোটা। তাহলে অর্থ দাঁড়ায়: তাদের ফয়সালা করাটাই মন্দ।"
+          },
+          {
+            "en": "In the second, ma has no case of its own and stands in place of the noun that sa'a needs, as with ni'ma and bi'sa. Ibn Kaysan then states his own preference: to give ma a position wherever he can, as in fa-bima rahmatin mina llah (3:159) and mathalan ma ba'udatan (2:26). Al-Qurtubi himself does not choose between them. On each of them the verb sa'a falls on their judgement; they differ only in how the sentence carries it.",
+            "bn": "দ্বিতীয়টিতে ‘মা’-এর নিজের কোনো অবস্থান নেই। সে ‘সা-আ’ ক্রিয়ার যে বিশেষ্য দরকার, তার জায়গা নেয়, যেমনটা হয় নি‘মা ও বি’সার বেলায়। এরপর ইবন কায়সান নিজের পছন্দ জানান: যেখানেই সম্ভব, ‘মা’-কে একটা অবস্থান দেওয়া। যেমন ফাবিমা রাহমাতিম মিনাল্লাহ (৩:১৫৯) এবং মাসালাম মা বা‘ঊদাহ (২:২৬)। কুরতুবী নিজে এসব পাঠের কোনোটিকে বেছে নেননি। প্রতিটি পাঠেই ‘সা-আ’ ক্রিয়ার নিন্দা গিয়ে পড়ে তাদের ফয়সালার উপর। পার্থক্য শুধু বাক্যটা সেই নিন্দা কীভাবে বহন করে, তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning, Never a Brand",
+          "bn": "সতর্কবাণী, কারও তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those whom its text describes. So does the list of names al-Qurtubi relays from Ibn 'Abbas (RA), and so does 29:39 of Qarun, Pharaoh and Haman. None of it licenses anything against any living person or community. No reader may take 'those who do evil deeds' as a label to fix on someone today. The verse is Allah's warning, and its question is put to whoever hears it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে কেবল তাদের, যাদের কথা এর শব্দে আছে। কুরতুবীর আনা ইবন আব্বাস (রাঃ)-এর নামের তালিকাও তাই, ২৯:৩৯ আয়াতে কারূন, ফির‘আউন ও হামানের উল্লেখও তাই। এর কোনোটিই আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। ‘যারা মন্দ কাজ করে’ কথাটাকে তকমা বানিয়ে আজ কারও গায়ে সেঁটে দেওয়ার অধিকার কোনো পাঠকের নেই। আয়াতটি আল্লাহর সতর্কবাণী, আর এর প্রশ্ন তার কাছেই, যে তা শুনছে।"
+          },
+          {
+            "en": "Its question can be put first to oneself. Is there a wrong that has grown easy for me, as as-Sa'di says it grew easy for them, and what have I quietly assumed about its record, its witness or its reckoning? The next verse sets the other posture beside it: whoever hopes for the meeting with Allah, the term Allah has set is coming, and He is the Hearing, the Knowing (29:5). The first reckoning hopes to get away; the second expects the meeting and makes ready for it.",
+            "bn": "প্রশ্নটা সবার আগে নিজেকেই করা যায়। এমন কোনো অন্যায় কি আছে, যা আমার কাছে সহজ হয়ে গেছে, যেমন সা'দী বলেন তাদের কাছে সহজ হয়ে গিয়েছিল? তার লেখা থাকা, তার সাক্ষী, তার হিসাব নিয়ে আমি মনে মনে কী ধরে নিয়েছি? পরের আয়াত পাশেই রাখে অন্য মনোভাবটি: যে আল্লাহর সাক্ষাৎ কামনা করে, সে জেনে রাখুক, আল্লাহর নির্ধারিত সময় অবশ্যই আসবে, আর তিনি সব শোনেন, সব জানেন (২৯:৫)। প্রথম হিসাব চায় পালিয়ে বাঁচতে। দ্বিতীয়টি অপেক্ষা করে সাক্ষাতের, আর তার জন্য প্রস্তুত হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "29:6": {
     "sections": [
       {

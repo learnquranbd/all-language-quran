@@ -50911,6 +50911,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No wealth, house or following can shield a person from Allah; lean on Him alone, and never raise yourself over His servants.",
     "lessonBn": "কোনো ধনসম্পদ, ঘরবাড়ি বা দলবল মানুষকে আল্লাহর হাত থেকে রক্ষা করতে পারে না। ভরসা করুন কেবল তাঁর ওপর, আর তাঁর বান্দাদের ওপর কখনো নিজেকে উঁচু করবেন না।"
+  },
+  "29:4": {
+    "reflectionEn": "Two verses earlier, those who say they believe were told not to expect to be left untested. Now the question turns to the other side: do those who do evil deeds think they can outrun Us? Nobody says this aloud. It lives in the way a wrong gets done: the assumption that it will go unrecorded, that nobody is watching, or that the reckoning, if it comes, can be dodged. That assumption is what makes the deed feel light. The verse names the error and passes sentence on it in three words: evil is what they judge. The judgement was never about the deed. It was about Allah, and how far His reach goes. So when a wrong feels easy to me, what am I quietly assuming about Him?",
+    "reflectionBn": "দুই আয়াত আগে যারা নিজেদের ঈমানদার বলে, তাদের জানিয়ে দেওয়া হয়েছিল: পরীক্ষা ছাড়া কাউকে ছেড়ে দেওয়া হবে না। এবার প্রশ্নটা ঘুরে যায় অন্য পক্ষের দিকে। যারা মন্দ কাজ করে, তারা কি ভেবেছে আমাকে ছাড়িয়ে পালিয়ে যাবে? এ কথা কেউ মুখে বলে না। কথাটা লুকিয়ে থাকে অন্যায় করার ধরনে। মনে মনে ধরে নেওয়া হয়, কাজটা কোথাও লেখা থাকবে না, কেউ দেখছে না, আর হিসাব যদি আসেও, পাশ কাটিয়ে যাওয়া যাবে। এই ধারণাই গুনাহকে হালকা করে দেয়। আয়াতটি ভুলটা ধরিয়ে দেয়, তারপর আরবির তিন শব্দে রায় শোনায়: কত মন্দ তাদের ফয়সালা! আসলে রায়টা কাজ নিয়ে ছিল না। ছিল আল্লাহকে নিয়ে, তাঁর হাত কতদূর পৌঁছায় তা নিয়ে। তাই কোনো অন্যায় যখন আমার কাছে সহজ লাগে, তখন তাঁর সম্পর্কে আমি মনে মনে কী ধরে নিয়েছি?",
+    "pointsEn": [
+      "Which wrong have I grown comfortable with, and what have I quietly assumed about whether it is seen?",
+      "Have I mistaken a delay in consequences for the absence of consequences?",
+      "When I hear 'those who do evil deeds', do I think first of other people, or of my own record?",
+      "What would change in my week if I truly believed that nothing I do is left unattended?",
+      "Does my hope of meeting Allah shape what I do in the days before that meeting?"
+    ],
+    "pointsBn": [
+      "কোন অন্যায়ের সঙ্গে আমি অভ্যস্ত হয়ে গেছি? কেউ সেটা দেখছে কি না, এ নিয়ে মনে মনে কী ধরে নিয়েছি?",
+      "পরিণতি দেরিতে আসছে বলে কি ধরে নিয়েছি যে পরিণতি আর আসবেই না?",
+      "‘যারা মন্দ কাজ করে’ কথাটা শুনলে আমার মনে আগে অন্যদের মুখ ভাসে, নাকি নিজের আমলনামার কথা মনে পড়ে?",
+      "আমার কোনো কাজই অবহেলায় পড়ে থাকবে না, এ কথা সত্যিই বিশ্বাস করলে এ সপ্তাহে আমার কী কী বদলে যেত?",
+      "আল্লাহর সাক্ষাতের যে আশা আমি রাখি, সেই সাক্ষাতের আগের দিনগুলোতে তা কি আমার কাজে কোনো ছাপ ফেলে?"
+    ],
+    "lessonEn": "Nothing you do is left unattended and no one outruns Allah; when a wrong starts to feel easy, check what you have quietly assumed about Him.",
+    "lessonBn": "আপনার কোনো কাজই অলক্ষ্যে পড়ে থাকে না, আর আল্লাহকে ছাড়িয়ে কেউ পালাতে পারে না। কোনো অন্যায় সহজ লাগতে শুরু করলে দেখুন, তাঁর সম্পর্কে মনে মনে কী ধরে নিয়েছেন।"
   }
 };
 
