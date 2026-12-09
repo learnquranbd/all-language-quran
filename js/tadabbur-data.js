@@ -50891,6 +50891,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah sent His word part after part, and again and again, so that people might remember. Take each reminder when it reaches you, and pass it on with patience.",
     "lessonBn": "মানুষ যেন উপদেশ নেয়, তাই আল্লাহ তাঁর বাণী পাঠিয়েছেন অংশের পর অংশ, বারবার। প্রতিটি নসিহত যখন আসে, গ্রহণ করুন, আর ধৈর্য নিয়ে অন্যের কাছে পৌঁছে দিন।"
+  },
+  "28:81": {
+    "reflectionEn": "Only yesterday he went out before his people in his finery, and some of them wished they were in his place. Now the earth has closed over him and over his house. The verse spends few words on the scene. It moves at once to what he had counted on: no band of people could help him against Allah, and he could not help himself. The wealth, the house and the people around him either went down with him or could do nothing. So the question comes to me. What am I leaning on that I think would hold me up? If everything were tested in a single moment, which of my supports would still stand, and which would prove to be no help at all?",
+    "reflectionBn": "গতকালই সে জাঁকজমক নিয়ে নিজের সম্প্রদায়ের সামনে বেরিয়েছিল, আর তাদের কেউ কেউ মনে মনে তার জায়গায় থাকতে চেয়েছিল। আজ মাটি তাকে আর তার ঘরকে গ্রাস করে নিয়েছে। দৃশ্যটার বর্ণনায় আয়াত বেশি কথা খরচ করে না। সঙ্গে সঙ্গে চলে যায় সেই জিনিসগুলোর দিকে, যাদের ওপর সে ভরসা করেছিল। আল্লাহর বিরুদ্ধে তাকে সাহায্য করার মতো কোনো দল ছিল না, আর সে নিজেও নিজেকে বাঁচাতে পারেনি। ধনসম্পদ, ঘর, চারপাশের লোকজন, সবই হয় তার সঙ্গে তলিয়ে গেছে, নয়তো কিছুই করতে পারেনি। এবার প্রশ্নটা আমার দিকে ফেরে। কিসের ওপর আমি ভর দিয়ে আছি, যা আমাকে ধরে রাখবে বলে ভাবি? এক মুহূর্তে সবকিছু পরীক্ষায় পড়লে আমার কোন অবলম্বন তখনও পাশে দাঁড়িয়ে থাকবে, আর কোনটা দেখা যাবে কোনো কাজেই আসেনি?",
+    "pointsEn": [
+      "What do I lean on most for my sense of safety: money, position or people? How much of my calm would be left if it were gone tomorrow?",
+      "When I count the people who would stand by me, am I counting on them instead of Allah, or as help that comes from Him?",
+      "Where have I raised myself over others, even in small ways, in how I speak, dress, spend or make people wait on me?",
+      "When I watch someone proud brought low, do I take the warning for myself, or only enjoy seeing it happen to him?",
+      "When a disaster strikes people I do not know, do I stop myself from reading it as Allah's verdict on them?"
+    ],
+    "pointsBn": [
+      "নিজেকে নিরাপদ ভাবার জন্য আমি সবচেয়ে বেশি কিসের ওপর ভর দিই: টাকা, পদ, নাকি মানুষ? কাল সেটা হারিয়ে গেলে আমার মনের কতটুকু স্থিরতা অবশিষ্ট থাকবে?",
+      "বিপদে পাশে দাঁড়াবে এমন লোকদের যখন গুনি, তখন কি আল্লাহর বদলে তাদের ওপর ভরসা করি, নাকি তাদের দেখি তাঁরই পাঠানো সাহায্য হিসেবে?",
+      "ছোটখাটো ব্যাপারে হলেও কোথায় আমি নিজেকে অন্যদের ওপরে তুলেছি: কথায়, পোশাকে, খরচে, কিংবা মানুষকে নিজের জন্য অপেক্ষা করিয়ে?",
+      "কোনো অহংকারীকে নিচে নামতে দেখলে আমি কি সতর্কবার্তাটা নিজের জন্য নিই, নাকি কেবল তার পতন দেখে মজা পাই?",
+      "অচেনা মানুষের ওপর কোনো দুর্যোগ নেমে এলে আমি কি নিজেকে সংযত রাখি, যাতে সেটাকে তাদের ওপর আল্লাহর রায় বলে না ধরে বসি?"
+    ],
+    "lessonEn": "No wealth, house or following can shield a person from Allah; lean on Him alone, and never raise yourself over His servants.",
+    "lessonBn": "কোনো ধনসম্পদ, ঘরবাড়ি বা দলবল মানুষকে আল্লাহর হাত থেকে রক্ষা করতে পারে না। ভরসা করুন কেবল তাঁর ওপর, আর তাঁর বান্দাদের ওপর কখনো নিজেকে উঁচু করবেন না।"
   }
 };
 

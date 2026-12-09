@@ -5635,6 +5635,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:81": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the Pride Peaked",
+          "bn": "অহংকার যখন চূড়ায়"
+        },
+        "p": [
+          {
+            "en": "Fa-khasafna bihi wa-bi-darihi l-ard: so We caused the earth to swallow him and his house. The verse comes straight after Qarun's going out in his finery in 28:79 and the rebuke of the people of knowledge in 28:80, and its opening fa, so, ties it to them. Ibn Kathir reads the link this way: having told of Qarun strutting in his adornment, boasting over his people and wronging them, Allah follows it with the news that He made the earth swallow him and his house. The pride is told first; the ruin answers it.",
+            "bn": "ফাখাসাফনা বিহী ওয়া বিদারিহিল আরদ: অতঃপর আমি তাকে ও তার ঘরকে মাটির ভেতরে ধসিয়ে দিলাম। ২৮:৭৯ আয়াতে কারূনের জাঁকজমক নিয়ে বেরিয়ে আসা আর ২৮:৮০ আয়াতে জ্ঞানীদের ধমকের ঠিক পরেই আয়াতটি আসে। শুরুর 'ফা' (অতঃপর) শব্দটি একে আগের দৃশ্যের সঙ্গে বেঁধে দেয়। ইবন কাসীর যোগসূত্রটা এভাবে পড়েন: কারূন সাজসজ্জায় কীভাবে দম্ভভরে চলত, সম্প্রদায়ের সামনে বড়াই করত আর তাদের ওপর জুলুম করত, তা জানানোর পর আল্লাহ খবর দেন, তিনি তাকে ও তার ঘরকে মাটিতে ধসিয়ে দিয়েছেন। আগে অহংকারের কথা, তারপর তার জবাবে ধ্বংস।"
+          },
+          {
+            "en": "As-Sa'di fixes the moment the blow fell. When Qarun's oppression and boasting had run their full course, when the world had been decked out before his eyes and his delight in it had grown great, the punishment took him suddenly; his verb is baghatahu, it came on him unawares. The Muyassar keeps to the plain line: Allah made the earth swallow Qarun and his house, he had no troops to help him besides Allah, and he could not hold himself back from Allah once He brought His retribution down on him.",
+            "bn": "আঘাতটা ঠিক কখন এল, সা'দী তা চিহ্নিত করেন। কারূনের জুলুম আর বড়াই যখন শেষ সীমায় পৌঁছাল, দুনিয়া তার চোখে সেজেগুজে উঠল আর তা নিয়ে তার মুগ্ধতা বেড়েই চলল, ঠিক তখনই আযাব তাকে আচমকা ধরে ফেলল। তাঁর ব্যবহৃত ক্রিয়াটি 'বাগাতাহু', অর্থাৎ অপ্রস্তুত অবস্থায় এসে পড়ল। মুয়াসসার সাদামাটা কথায় থামে: আল্লাহ কারূন ও তার ঘরকে মাটিতে ধসিয়ে দিলেন। আল্লাহ ছাড়া তাকে সাহায্য করার মতো কোনো বাহিনী ছিল না। আর আল্লাহ যখন তার ওপর শাস্তি নামালেন, তখন সে নিজেকে তাঁর হাত থেকে রক্ষা করতে পারেনি।"
+          },
+          {
+            "en": "Al-Qurtubi shows the range of the word. Khasafa l-makan is said when a place goes down into the earth, and khasafa llahu bihi l-ard means Allah made him vanish into it. The same root names the eclipse of the moon: al-Qurtubi cites Tha'lab that kasafat for the sun and khasafa for the moon is the best usage. Khasf also means diminution; of someone who settles for the lesser portion it is said that he accepted the khasf. One word, then, holds three pictures: a going down, a light put out, and a loss.",
+            "bn": "শব্দটার পরিধি দেখান কুরতুবী। কোনো জায়গা মাটির ভেতরে নেমে গেলে বলা হয় 'খাসাফাল মাকান', আর 'খাসাফাল্লাহু বিহিল আরদ' মানে আল্লাহ তাকে মাটির ভেতরে অদৃশ্য করে দিলেন। একই ধাতু থেকে আসে চন্দ্রগ্রহণের নাম। কুরতুবী সা'লাবের কথা উদ্ধৃত করেন: সূর্যের বেলায় 'কাসাফাত', চাঁদের বেলায় 'খাসাফা', এটাই সবচেয়ে উত্তম প্রয়োগ। আবার 'খাসফ' মানে কমতি বা হীনতাও। কেউ কম ভাগ মেনে নিলে বলা হয়, সে খাসফে রাজি হয়েছে। এক শব্দে তাই তিনটি ছবি: নিচে নেমে যাওয়া, আলো নিভে যাওয়া, আর ক্ষতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Him, and His House",
+          "bn": "সে, আর তার ঘর"
+        },
+        "p": [
+          {
+            "en": "Why and his house? The commentators give readings that can stand side by side. At-Tabari glosses the phrase as Qarun and the people of his house. It was said and his house, he explains, because it is mentioned that when Musa (AS) commanded the earth to take Qarun, he commanded it to take those sitting with him in his house as well. They were a company gathered about him, at-Tabari says, who shared his hypocrisy and backed him in harming Musa (AS).",
+            "bn": "'ওয়া বিদারিহী', আর তার ঘরকেও: কথাটা যোগ হল কেন? তাফসীরকারদের ব্যাখ্যাগুলো একটি অন্যটিকে বাতিল করে না, পাশাপাশি দাঁড়াতে পারে। তাবারী অর্থ করেন: কারূন ও তার ঘরের লোকজন। তিনি বলেন, 'তার ঘরকেও' বলা হয়েছে, কারণ উল্লেখ আছে যে মূসা (আঃ) যখন মাটিকে কারূনকে ধরার আদেশ দেন, তখন তার ঘরে তার সঙ্গে বসে থাকা লোকদেরও ধরার আদেশ দেন। তাবারীর ভাষায়, এরা ছিল তাকে ঘিরে থাকা একদল লোক, যারা তার মতোই মুনাফেকিতে ডুবে ছিল এবং মূসা (আঃ)-কে কষ্ট দেওয়ায় তার সহযোগী ছিল।"
+          },
+          {
+            "en": "As-Sa'di reads the house as the things in it. The earth took Qarun together with what had deceived him: his house, his furnishings and his goods. On this reading the verse buries the very objects that had fed his pride, and nothing he had paraded was left above ground for anyone to envy. What had been built to be seen went where no one could see it.",
+            "bn": "সা'দী ঘর বলতে ঘরের জিনিসপত্রও বোঝেন। যেসব জিনিস কারূনকে ধোঁকায় ফেলেছিল, তার ঘর, আসবাব আর মালপত্র, সব নিয়েই মাটি তাকে গ্রাস করল। এই পাঠে আয়াতটি ঠিক সেই জিনিসগুলোকেই মাটিচাপা দেয়, যেগুলো তার অহংকারের খোরাক জুগিয়েছিল। যা দেখিয়ে সে বেড়াত, তার কিছুই আর মাটির ওপরে রইল না যে কেউ তা দেখে ঈর্ষা করবে। যা বানানো হয়েছিল লোককে দেখানোর জন্য, তা চলে গেল এমন জায়গায়, যেখানে কারও চোখ পৌঁছায় না।"
+          },
+          {
+            "en": "A third line comes from reports. Al-Qurtubi relays from Muqatil that after Musa (AS) commanded the earth and it swallowed Qarun, Bani Isra'il said he had destroyed him only to inherit his wealth; then, after three days, Allah made the earth swallow his house and all his wealth as well. Al-Baghawi, closing what he cites from the people of reports, has Bani Isra'il whispering the same suspicion the next morning, and the house, treasures and wealth going down after. On these reports nothing of his was left for anyone to inherit.",
+            "bn": "তৃতীয় ব্যাখ্যাটি আসে বর্ণনা থেকে। কুরতুবী মুকাতিলের সূত্রে জানান, মূসা (আঃ) মাটিকে আদেশ দিলেন আর মাটি কারূনকে গিলে নিল। তখন বনী ইসরাঈল বলাবলি করল, তার সম্পদের উত্তরাধিকারী হওয়ার জন্যই তিনি তাকে ধ্বংস করেছেন। তিনটি দিন পেরোনোর পর আল্লাহ তার ঘর আর সমস্ত সম্পদও মাটিতে ধসিয়ে দিলেন। খবরের জ্ঞান রাখেন যাঁরা, তাঁদের বর্ণনা বাগাভী শেষ করেন এই দৃশ্যে: পরদিন সকালে বনী ইসরাঈল নিজেদের মধ্যে একই সন্দেহ নিয়ে কানাকানি করছে, আর তারপর ঘর, ধনভান্ডার, সম্পদ সবই তলিয়ে গেল। এসব বর্ণনা অনুযায়ী, উত্তরাধিকারে নেওয়ার মতো তার কিছুই আর অবশিষ্ট রইল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Down to the Lowest",
+          "bn": "সবার নিচে নামিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names the logic of the punishment: jaza'an min jinsi 'amalihi, a requital of the same kind as his deed. Just as Qarun raised himself over the servants of Allah, Allah brought him down asfala safilin, lowest of the low, he and everything that had deceived him. The man who set himself above people was put beneath everyone; his punishment was his sin turned upside down.",
+            "bn": "শাস্তির যুক্তিটা সা'দী নাম ধরে বলেন: 'জাযাআন মিন জিনসি আমালিহী', তার কাজের ধরনেই তার প্রতিফল। কারূন যেমন আল্লাহর বান্দাদের ওপর নিজেকে উঁচু করেছিল, আল্লাহ তেমনি তাকে নামিয়ে দিলেন 'আসফালা সাফিলীন'-এ, নিচের চেয়েও নিচে। সে একা নয়, যেসব জিনিস তাকে ধোঁকায় ফেলেছিল, সেগুলোও। যে মানুষ নিজেকে সবার ওপরে বসিয়েছিল, তার জায়গা হল সবার নিচে। তার শাস্তি যেন তার গুনাহকেই উল্টে দেওয়া।"
+          },
+          {
+            "en": "The surrounding verses carry the same pattern. In 28:76 Qarun bagha 'alayhim, he wronged his people and lorded it over them, and in 28:79 he went out to them in his finery. In 28:83, once the earth has closed, the Hereafter is promised to those who do not want 'uluwwan fi l-ard, height in the land. Read between those verses, the swallowing is no random disaster that happened to fall on a rich man. It is height answered with depth.",
+            "bn": "আশপাশের আয়াতগুলোও একই নকশা ধরে রাখে। ২৮:৭৬ আয়াতে কারূন 'বাগা আলাইহিম', নিজের সম্প্রদায়ের ওপর জুলুম করেছিল, কর্তৃত্ব ফলিয়েছিল। ২৮:৭৯ আয়াতে সে সাজসজ্জা নিয়ে তাদের সামনে বেরিয়েছিল। আর মাটি বন্ধ হয়ে যাওয়ার পর ২৮:৮৩ আয়াতে আখিরাতের প্রতিশ্রুতি দেওয়া হয় তাদের, যারা পৃথিবীতে 'উলুওয়্যান', উঁচু হতে চায় না। এই আয়াতগুলোর মাঝখানে রেখে পড়লে বোঝা যায়, মাটিতে ধসে যাওয়াটা কোনো ধনী মানুষের ঘাড়ে হঠাৎ এসে পড়া এলোমেলো দুর্যোগ নয়। উচ্চতার জবাব এসেছে গভীরতা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Man's Height Each Day",
+          "bn": "প্রতিদিন এক মানুষ সমান"
+        },
+        "p": [
+          {
+            "en": "How far did he go down? The verse gives no measure. The reports do, and none of them is raised to the Prophet ﷺ. At-Tabari carries from Ibn 'Abbas (RA) that he was swallowed down to the seventh earth, and Ibn Kathir repeats the seventh earth from him. Qatada's report, which at-Tabari and Ibn Kathir introduce with it was mentioned to us and al-Baghawi also carries, says he is swallowed a man's height every day and goes on sinking, yatajaljal, until the Day of Resurrection; at-Tabari and al-Baghawi add that he never reaches the bottom.",
+            "bn": "কত গভীরে সে নেমে গেল? আয়াত কোনো মাপ দেয় না। মাপ দেয় বর্ণনাগুলো, আর তার একটিও নবী ﷺ পর্যন্ত পৌঁছানো নয়। তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, তাকে সপ্তম জমিন পর্যন্ত ধসিয়ে দেওয়া হয়েছিল। ইবন কাসীরও ইবন আব্বাস (রাঃ) থেকে সপ্তম জমিনের কথা আনেন। কাতাদার বর্ণনা তাবারী ও ইবন কাসীর শুরু করেন 'আমাদের কাছে উল্লেখ করা হয়েছে' কথাটি দিয়ে, আর বাগাভীও বর্ণনাটি আনেন: প্রতিদিন তাকে এক মানুষ সমান নিচে নামানো হয়, আর কিয়ামত পর্যন্ত সে তলিয়েই যেতে থাকে, 'ইয়াতাজালজাল'। তাবারী ও বাগাভী যোগ করেন, তলায় সে কখনো পৌঁছায় না।"
+          },
+          {
+            "en": "Others give a larger figure. At-Tabari relays from Ibn Jurayj, with it has reached us, that he is swallowed a hundred statures every day and will not reach the lowest part of the earth before the Day of Resurrection, and from Malik ibn Dinar, again as something that reached him, the same hundred statures a day. Al-Qurtubi, with yurwa, it is narrated, has him sinking a man's height daily until, when he reaches the floor of the lowest earth, Israfil blows the Horn. All of these are handed on as things heard, and this article settles none of them.",
+            "bn": "অন্যরা আরও বড় অঙ্ক দেন। তাবারী ইবন জুরাইজ থেকে 'আমাদের কাছে পৌঁছেছে' বলে আনেন, প্রতিদিন তাকে একশো মানুষ সমান নিচে নামানো হয়, আর কিয়ামতের আগে সে মাটির তলদেশে পৌঁছাবে না। মালিক ইবন দীনার থেকেও, তাঁর কাছে পৌঁছানো কথা হিসেবেই, একই অঙ্ক আনেন: দিনে একশো মানুষ সমান। কুরতুবী 'ইউরওয়া', অর্থাৎ বর্ণিত আছে, বলে আনেন: প্রতিদিন এক মানুষ সমান নামতে নামতে সে যখন সর্বনিম্ন জমিনের তলায় পৌঁছাবে, তখন ইসরাফীল (আঃ) শিঙায় ফুঁ দেবেন। সবই শোনা কথা হিসেবে হাতে হাতে এসেছে। এই লেখা এগুলোর কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Who Is Still Sinking",
+          "bn": "যে এখনো তলিয়ে যাচ্ছে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets a hadith beside the verse and says it is established in the Sahih. Al-Bukhari records that Ibn 'Umar (RA) narrated: The Prophet ﷺ said, \"While a man was walking, dragging his dress with pride, he was caused to be swallowed by the earth and will go on sinking in it till the Day of Resurrection.\" It is in Sahih al-Bukhari (3485), and its standing is that of the collection. The Arabic for his sinking is yatajaljal, the word Qatada's report also uses of Qarun.",
+            "bn": "ইবন কাসীর আয়াতের পাশে একটি হাদীস রাখেন এবং বলেন, এটি সহীহ গ্রন্থে প্রমাণিত। বুখারী বর্ণনা করেন, ইবন উমার (রাঃ) বলেছেন, নবী ﷺ বলেছেন: \"এক লোক অহংকারবশে তার ইযার (নিম্নবসন) টেনে নিয়ে যাচ্ছিল, এমন সময় তাকে মাটিতে ধসিয়ে দেওয়া হল। কিয়ামত পর্যন্ত সে মাটির ভেতরে তলিয়েই যেতে থাকবে।\" (আমাদের অনুবাদ) হাদীসটি সহীহ বুখারীতে (৩৪৮৫) আছে, আর এর মান সেই গ্রন্থেরই মান। তার তলিয়ে যাওয়া বোঝাতে আরবি শব্দটি 'ইয়াতাজালজাল', কাতাদার বর্ণনাও কারূনের বেলায় এই শব্দই ব্যবহার করে।"
+          },
+          {
+            "en": "Ibn Kathir adds that al-Bukhari also has it through Jarir ibn Zayd, from Salim, from Abu Hurayra (RA); al-Bukhari gives that route at 5790, right after a version from Ibn 'Umar (RA). The hadith names no one. It speaks of a man, and Ibn Kathir sets it beside the verse without saying that the man is Qarun. He also relays a version from Imam Ahmad through Abu Sa'id (RA), which he says only Ahmad records and whose chain he calls hasan, and one from Abu Ya'la through Anas (RA), to which he attaches no grading. Both tell of a man swallowed in the same way; they are only mentioned here.",
+            "bn": "ইবন কাসীর আরও বলেন, বুখারী এটি জারীর ইবন যায়দ, সালিম ও আবু হুরায়রা (রাঃ)-এর সূত্রেও এনেছেন। বুখারী সেই সূত্রটি দিয়েছেন ৫৭৯০ নম্বরে, ইবন উমার (রাঃ)-এর একটি বর্ণনার ঠিক পরে। হাদীসে কারও নাম নেই। এতে আছে শুধু এক ব্যক্তির কথা, আর ইবন কাসীরও লোকটিকে কারূন না বলেই হাদীসটি আয়াতের পাশে রাখেন। তিনি ইমাম আহমাদ থেকে আবু সাঈদ (রাঃ)-এর সূত্রে একটি বর্ণনা আনেন, যা তাঁর ভাষায় কেবল আহমাদই এনেছেন এবং যার সনদকে তিনি হাসান বলেন। আবু ইয়ালা থেকে আনাস (রাঃ)-এর সূত্রেও একটি বর্ণনা আনেন, যার কোনো মান তিনি উল্লেখ করেননি। দুটিতেই একইভাবে ধসে যাওয়া এক লোকের কথা আছে। এখানে এগুলোর কেবল উল্লেখই করা হল।"
+          },
+          {
+            "en": "Read together, the verse and the hadith show the same fall at two sizes. Qarun's pride had treasure, a house and a following behind it; the man in the hadith had only a garment trailed out of vanity. The warning does not wait for anyone to grow rich: pride can be carried in very little, and be met by the same end.",
+            "bn": "আয়াত আর হাদীস পাশাপাশি পড়লে একই পতন দুই মাপে চোখে পড়ে। কারূনের অহংকারের পেছনে ছিল ধনভান্ডার, ঘর আর দলবল। হাদীসের লোকটির ছিল কেবল অহংকারে মাটিতে টেনে নেওয়া একটা কাপড়। কাজেই সতর্কবাণীটা কারও ধনী হওয়ার অপেক্ষায় বসে থাকে না। অহংকার খুব সামান্য জিনিসেও বয়ে বেড়ানো যায়, আর তার পরিণতিও হতে পারে একই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Reports Divide",
+          "bn": "যেখানে বর্ণনাগুলো ভাগ হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "The Qur'an has already given the causes: Qarun wronged his people (28:76), credited his wealth to a knowledge of his own (28:78) and paraded it before them (28:79). The reports add a scene. Ibn Kathir says it is mentioned that Qarun's ruin came about through a prayer of Allah's prophet Musa (AS), and that its cause is disputed. From Ibn 'Abbas (RA) and as-Suddi he gives a short account in which Qarun paid to have a false charge laid against Musa (AS) before the assembly of Bani Isra'il, and the charge collapsed when the one he had paid, adjured by Allah, took it back.",
+            "bn": "কারণগুলো কুরআন নিজেই আগে বলে দিয়েছে: কারূন নিজের সম্প্রদায়ের ওপর জুলুম করেছিল (২৮:৭৬), নিজের সম্পদকে নিজের জ্ঞানের ফল বলে দাবি করেছিল (২৮:৭৮), আর সেই সম্পদ জাহির করে তাদের সামনে বেরিয়েছিল (২৮:৭৯)। বর্ণনাগুলো এর সঙ্গে একটি দৃশ্য জোড়ে। ইবন কাসীর বলেন, উল্লেখ আছে যে কারূনের ধ্বংস হয়েছিল আল্লাহর নবী মূসা (আঃ)-এর দুআয়, তবে তার কারণ নিয়ে মতভেদ আছে। ইবন আব্বাস (রাঃ) ও সুদ্দী থেকে তিনি একটি সংক্ষিপ্ত বর্ণনা আনেন: কারূন টাকা দিয়ে বনী ইসরাঈলের সমাবেশে মূসা (আঃ)-এর বিরুদ্ধে মিথ্যা অভিযোগ তোলার ব্যবস্থা করেছিল। কিন্তু যাকে টাকা দেওয়া হয়েছিল, আল্লাহর কসম দিয়ে জিজ্ঞেস করা হলে সে অভিযোগ ফিরিয়ে নেয়, আর অভিযোগটি ভেঙে পড়ে।"
+          },
+          {
+            "en": "The second account, introduced with qila, it is said, has the two men pray against each other after Qarun's display: Qarun's prayer goes unanswered, and that of Musa (AS) is answered. At-Tabari carries several chains from Ibn 'Abbas (RA), some tying the quarrel to the command of zakat, and al-Baghawi a long version from the people of reports; their details differ from one telling to the next. Ibn Kathir's own stance takes one sentence: strange Isra'iliyyat are mentioned at this point, and we have turned away from them. This article does the same: it names the accounts and leaves them.",
+            "bn": "দ্বিতীয় বর্ণনাটি আসে 'কীলা', অর্থাৎ 'বলা হয়', শব্দ দিয়ে। এতে কারূনের জাঁকজমক দেখানোর পর দুজন একে অন্যের বিরুদ্ধে দুআ করেন: কারূনের দুআ কবুল হয় না, কবুল হয় মূসা (আঃ)-এর দুআ। তাবারী ইবন আব্বাস (রাঃ) থেকে কয়েকটি সনদে বর্ণনা আনেন, যার কোনো কোনোটি বিবাদের শুরুকে যাকাতের বিধানের সঙ্গে জুড়ে দেয়। বাগাভী আনেন খবরের জ্ঞান রাখেন যাঁরা, তাঁদের দীর্ঘ এক বর্ণনা। খুঁটিনাটি এক বর্ণনা থেকে আরেক বর্ণনায় বদলে যায়। ইবন কাসীর নিজের অবস্থান জানান একটিমাত্র বাক্যে: এখানে অদ্ভুত কিছু ইসরাঈলী বর্ণনা উল্লেখ করা হয়, আমরা সেগুলো থেকে মুখ ফিরিয়ে নিয়েছি। এই লেখাও তা-ই করে: বর্ণনাগুলোর উল্লেখ করে, তারপর সেগুলো ছেড়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Band to Fall Back On",
+          "bn": "ফিরে যাওয়ার মতো দল নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-ma kana lahu min fi'atin yansurunahu min duni llah: and there was for him no fi'a to help him besides Allah. At-Tabari explains the word. A fi'a is a group of people, at root the group a man falls back to, yafi'u ilayhi, when he needs them for help against an enemy; the Arabs then used it of any group that served a man as help and backing, and he cites lines of the poet Khufaf for it. Qarun, he says, had no troops to return to and no band to help him when Allah's displeasure came down; rather, they disowned him.",
+            "bn": "'ফামা কানা লাহূ মিন ফিআতিন ইয়ানসুরূনাহূ মিন দূনিল্লাহ': আল্লাহ ছাড়া তাকে সাহায্য করার মতো কোনো 'ফিআ' তার ছিল না। তাবারী শব্দটা বুঝিয়ে দেন। ফিআ মানে মানুষের একটি দল। মূলে এর অর্থ সেই দল, শত্রুর বিরুদ্ধে সাহায্যের দরকার হলে মানুষ যাদের কাছে ফিরে যায়, 'ইয়াফীউ ইলাইহি'। পরে আরবরা কারও সহায় ও পৃষ্ঠবল হয়ে থাকা যেকোনো দলকেই ফিআ বলতে থাকে। এর সমর্থনে তাবারী কবি খুফাফের কবিতা উদ্ধৃত করেন। তিনি বলেন, আল্লাহর অসন্তোষ যখন নেমে এল, কারূনের এমন কোনো বাহিনী ছিল না যাদের কাছে সে ফিরে যেতে পারে, ছিল না সাহায্য করার মতো কোনো দল। বরং তারা তার সঙ্গে সম্পর্কই অস্বীকার করল।"
+          },
+          {
+            "en": "The other commentators gloss it alike. Qatada, in at-Tabari, says he had no troops to help him and no strength by which he could hold out against Allah. Al-Baghawi and al-Qurtubi give fi'a as a company, al-Qurtubi adding a band; as-Sa'di widens it to company, band, servants and troops. Ibn Kathir names what failed him: his wealth and all he had gathered, his servants and his retinue availed him nothing, and did not push Allah's retribution and punishment away from him.",
+            "bn": "অন্য তাফসীরকারেরাও প্রায় একই অর্থ করেন। তাবারীতে কাতাদা বলেন, তাকে সাহায্য করার মতো কোনো বাহিনী তার ছিল না, ছিল না এমন কোনো শক্তি, যা দিয়ে সে আল্লাহর মোকাবিলায় টিকে থাকতে পারে। বাগাভী ও কুরতুবী ফিআর অর্থ করেন দল, কুরতুবী সঙ্গে যোগ করেন 'উসবা', অর্থাৎ গোষ্ঠী। সা'দী অর্থটা আরও ছড়িয়ে দেন: দল, গোষ্ঠী, খাদেম আর সৈন্য। কী কী তাকে ব্যর্থ করেছিল, ইবন কাসীর তা গুনে বলেন: তার সম্পদ, তার জমানো সবকিছু, তার খাদেম আর লোকলশকর কোনো কাজে আসেনি। আল্লাহর শাস্তি ও প্রতিশোধ তারা তার ওপর থেকে সরাতে পারেনি।"
+          },
+          {
+            "en": "Wa-ma kana mina l-muntasirin: nor was he of those who could defend themselves. At-Tabari: he was not one who could take his own part against Allah once He brought His retribution down, holding it off by his own strength. Al-Baghawi and al-Qurtubi gloss muntasirin as mumtani'in, those able to shield themselves from the swallowing that came down. As-Sa'di puts it in four Arabic words: fa-ma nusira wa-la intasara, he was not helped, and he did not help himself. Ibn Kathir: there was no helper for him, neither from himself nor from anyone else.",
+            "bn": "'ওয়ামা কানা মিনাল মুনতাসিরীন': আর সে নিজেও আত্মরক্ষা করতে পারে এমনদের একজন ছিল না। তাবারীর ব্যাখ্যা: আল্লাহ যখন তার ওপর শাস্তি নামালেন, তখন নিজের শক্তি দিয়ে তা ঠেকিয়ে আল্লাহর বিরুদ্ধে নিজের পক্ষ নিতে পারে, সে এমন লোক ছিল না। বাগাভী ও কুরতুবী 'মুনতাসিরীন'-এর অর্থ করেন 'মুমতানিঈন', অর্থাৎ নেমে আসা ধস থেকে নিজেদের বাঁচাতে পারে যারা। সা'দী কথাটা ধরেন চারটি আরবি শব্দে: 'ফামা নুসিরা ওয়ালা ইনতাসারা', তাকে সাহায্য করা হয়নি, আর সে নিজেও নিজেকে সাহায্য করতে পারেনি। ইবন কাসীর বলেন, তার কোনো সাহায্যকারী ছিল না, না তার নিজের ভেতর থেকে, না অন্য কারও কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict in Today's Rubble",
+          "bn": "আজকের ধ্বংসস্তূপে কোনো রায় নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: one named man, whose wrongs the Qur'an listed before it told his end, and what Allah did with him. It licenses nothing against any wealthy person, or any living person or community. Nor may anyone read an earthquake, a sinkhole or a collapsed building today as Allah's verdict on the people caught in it. Only revelation can say that a particular ruin was a punishment. It said so of Qarun; it says nothing of the ruins in our news.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কেবল সেটুকুই বর্ণনা করে, যা পাঠে আছে: নাম ধরে বলা একজন মানুষ, যার অন্যায়গুলো কুরআন তার পরিণতির আগেই গুনে বলেছে, আর আল্লাহ তার সঙ্গে কী করেছেন। কোনো ধনী মানুষের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধেও না। আজকের কোনো ভূমিকম্প, মাটি ধসে গর্ত হওয়া বা ভবন ধসকেও কেউ সেখানে আটকে পড়া মানুষদের ওপর আল্লাহর রায় বলে পড়তে পারে না। কোনো নির্দিষ্ট ধ্বংস শাস্তি ছিল কি না, তা বলতে পারে কেবল ওহী। কারূনের বেলায় ওহী তা বলেছে। আমাদের খবরের পাতার ধ্বংসস্তূপ নিয়ে কিছুই বলেনি।"
+          },
+          {
+            "en": "The question the verse leaves is for the reader. Those who had wished for his place said the next day: If not that Allah had conferred favour on us, He would have caused it to swallow us (28:82). They looked at the closed ground and saw themselves. The fair reading does the same. It does not count other people's falls. It asks what I lean on besides Allah, whom I have raised myself over, and whether anything I am proud of would stand beside me for a moment on the day it is tested.",
+            "bn": "আয়াতটি শেষ প্রশ্নটা রেখে যায় পাঠকের জন্য। যারা তার জায়গায় থাকতে চেয়েছিল, পরদিন তারাই বলল: আল্লাহ যদি আমাদের প্রতি অনুগ্রহ না করতেন, তবে আমাদেরও মাটিতে ধসিয়ে দিতেন (২৮:৮২)। বন্ধ হয়ে যাওয়া মাটির দিকে তাকিয়ে তারা নিজেদের দেখতে পেয়েছিল। ঠিক পাঠও তা-ই করে। সে অন্যের পতন গোনে না। সে জিজ্ঞেস করে, আল্লাহ ছাড়া আমি কিসের ওপর ভর দিয়ে আছি, কার ওপর নিজেকে উঁচু করেছি, আর যা নিয়ে আমার গর্ব, পরীক্ষার দিনে তার কোনোটা কি এক মুহূর্তের জন্যও আমার পাশে দাঁড়াবে?"
+          }
+        ]
+      }
+    ]
+  },
   "28:83": {
     "sections": [
       {
