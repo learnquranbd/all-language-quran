@@ -315,6 +315,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Call Comes Round Again",
+          "bn": "আবার সবার প্রতি ডাক"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha an-nasu inna wa'da Allahi haqq: O mankind, the promise of Allah is true. The surah has already called all people once, in 35:3, to remember Allah's favour upon them. Between the two calls stands 35:4, addressed to the Prophet ﷺ: and if they deny you, messengers were denied before you, and to Allah all matters are returned. Ibn Kathir's English abridgement gathers 35:4, 35:5 and 35:6 under one heading: consolation in the fact that earlier messengers were denied, and a reminder of the Resurrection.",
+            "bn": "ইয়া আইয়ুহান নাসু ইন্না ওয়া'দাল্লাহি হাক্ক: হে মানুষ, আল্লাহর ওয়াদা সত্য। এর আগে ৩৫:৩ আয়াতেও সূরাটি সব মানুষকে একবার ডেকেছে, নিজেদের উপর আল্লাহর অনুগ্রহের কথা স্মরণ করতে বলেছে। দুই ডাকের মাঝখানে আছে ৩৫:৪, যেখানে কথা হচ্ছে নবী ﷺ-এর সঙ্গে: তারা যদি আপনাকে অস্বীকার করে, তবে আপনার আগেও রাসূলদের অস্বীকার করা হয়েছে, আর সব বিষয় আল্লাহরই কাছে ফিরে যায়। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ ৩৫:৪, ৩৫:৫ ও ৩৫:৬ আয়াতকে একটি শিরোনামের নিচে রাখে। শিরোনামে দুটি কথা: আগের রাসূলদেরও অস্বীকার করা হয়েছিল, এতে আছে সান্ত্বনা, আর আছে পুনরুত্থানের কথা মনে করিয়ে দেওয়া।"
+          },
+          {
+            "en": "The verse is built from one statement and two prohibitions. The statement is that the promise is true. The particle fa, so, hangs both prohibitions on it: because the promise is true, let not the life of this world delude you, and let not al-gharur delude you about Allah. Both prohibitions use the same verb, gharra, to delude, and both give it the doubled nun of emphasis: la taghurrannakum, la yaghurrannakum. The deceiver of the second clause even carries that verb in his name.",
+            "bn": "আয়াতের গঠন সরল: একটি ঘোষণা আর দুটি নিষেধ। ঘোষণাটি হলো, ওয়াদা সত্য। তারপর 'ফা', অর্থাৎ 'কাজেই', নিষেধ দুটিকে সেই ঘোষণার সঙ্গে বেঁধে দেয়। ওয়াদা যেহেতু সত্য, কাজেই দুনিয়ার জীবন যেন তোমাদের ধোঁকায় না ফেলে, আর আল-গারূর যেন আল্লাহর ব্যাপারে তোমাদের ধোঁকা না দেয়। দুই নিষেধেই একই ক্রিয়া, গাররা, মানে ধোঁকা দেওয়া। দুটিতেই ক্রিয়ার সঙ্গে জোর বোঝানোর দ্বিত্ব নূন: লা তাগুররান্নাকুম, লা ইয়াগুররান্নাকুম। দ্বিতীয় অংশের প্রতারকের নামটিও এসেছে এই ক্রিয়া থেকেই।"
+          },
+          {
+            "en": "Who heard it first? At-Tabari reads it as Allah's words to the mushrikun of Quraysh who belied the Messenger ﷺ. Al-Qurtubi calls it an admonition to those who belied the Messenger, given after the proof that his saying was sound had been made clear, his saying being that the raising, the reward and the punishment are true. The wording itself keeps the open address, ya ayyuha an-nas, O mankind. What follows holds on to both: an occasion the commentators name, and a call that leaves no one out.",
+            "bn": "প্রথম কারা শুনেছিল? তাবারী একে পড়েন কুরাইশের সেই মুশরিকদের প্রতি আল্লাহর কথা হিসেবে, যারা রাসূল ﷺ-কে মিথ্যাবাদী বলেছিল। কুরতুবী একে বলেন উপদেশ, রাসূলকে যারা মিথ্যাবাদী বলেছিল তাদের প্রতি। তাঁর কথা যে ঠিক, তার প্রমাণ স্পষ্ট হয়ে যাওয়ার পর এই উপদেশ এসেছে। আর তাঁর কথাটা ছিল এই: পুনরুত্থান, পুরস্কার আর শাস্তি সত্য। অথচ আয়াতের শব্দ ডাক দিয়েছে সবাইকে: ইয়া আইয়ুহান নাস, হে মানুষ। সামনের আলোচনায় দুটিই থাকবে, তাফসীরকারদের বলা উপলক্ষ আর এমন এক ডাক যা কাউকে বাদ রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promise of What, Exactly?",
+          "bn": "ওয়াদাটা আসলে কীসের?"
+        },
+        "p": [
+          {
+            "en": "The whole verse rests on one noun, wa'd, promise, and the commentators do not fill it in the same way. At-Tabari's reading is the sharpest. O people, he paraphrases, Allah's promising you His ba's, His punishing might, for persisting in disbelief in Him and belying His Messenger Muhammad ﷺ, and His warning that His satwa, His onslaught, will come down on you for it, is true. On this reading the promise is a warning, aimed at those who were denying.",
+            "bn": "পুরো আয়াত দাঁড়িয়ে আছে একটি শব্দের উপর: ওয়া'দ, ওয়াদা। তাফসীরকারেরা শব্দটির ভেতরটা একইভাবে ভরেন না। তাবারীর পাঠ সবচেয়ে ধারালো। তাঁর ভাষ্য মোটামুটি এই: হে লোকসকল, তোমরা আল্লাহকে অস্বীকারে আর তাঁর রাসূল মুহাম্মাদ ﷺ-কে মিথ্যাবাদী বলায় অটল আছ। এর জন্য আল্লাহ তোমাদের উপর তাঁর বা'স, অর্থাৎ শাস্তির শক্তি, নামানোর ওয়াদা দিয়েছেন। এর দরুন তাঁর সাতওয়া, অর্থাৎ প্রচণ্ড আঘাত, নেমে আসবে বলে সাবধানও করেছেন। এ সবই সত্য। এই পাঠে ওয়াদাটি আসলে সতর্কবাণী, আর তা তাক করা তাদেরই দিকে, যারা অস্বীকার করছিল।"
+          },
+          {
+            "en": "Others take the promise as the Return itself. Ibn Kathir glosses it in a single clause: al-ma'adu ka'inun la mahala, the Return will come, with no escaping it. His English abridgement puts it as: the Resurrection will undoubtedly come to pass. Al-Baghawi is briefer still: the promise of the Day of Resurrection. Here the promise is not first a threat to a particular group but a fixed day ahead of every person, and the verse before has just said that to Allah all matters are returned.",
+            "bn": "অন্যেরা ওয়াদা বলতে বোঝেন খোদ প্রত্যাবর্তনকে। ইবন কাসীর একটি ছোট বাক্যে এর ব্যাখ্যা দেন: আল-মা'আদু কাইনুন লা মাহালা, প্রত্যাবর্তন ঘটবেই, এড়ানোর উপায় নেই। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণে কথাটা এমন: পুনরুত্থান নিঃসন্দেহে ঘটবে। বাগাভী আরও সংক্ষেপে বলেন: কিয়ামত দিবসের ওয়াদা। এই পাঠে ওয়াদাটি প্রথমেই কোনো বিশেষ দলের প্রতি হুমকি নয়। এ হলো প্রত্যেক মানুষের সামনে ঠিক করে রাখা একটি দিন। আর ঠিক আগের আয়াতই বলেছে, সব বিষয় আল্লাহরই কাছে ফিরে যায়।"
+          },
+          {
+            "en": "A third group spells out what the Return holds. The Muyassar: the promise of the raising, the reward and the punishment is true and firm. Al-Qurtubi names the same three as the content of the Messenger's saying. As-Sa'di: the promise of the raising and of the recompense for deeds. The readings differ in emphasis without contradicting one another: at-Tabari stresses the punishment awaiting deniers, Ibn Kathir and al-Baghawi the Return itself, and the other three what is paid out after it.",
+            "bn": "তৃতীয় একদল খুলে বলেন, সেই প্রত্যাবর্তনে কী আছে। মুয়াসসার বলে: পুনরুত্থান, পুরস্কার আর শাস্তির ওয়াদা সত্য ও সুপ্রতিষ্ঠিত। কুরতুবী একই তিনটি বিষয়কে রাসূলের সেই কথার সারবস্তু বলেন। সা'দী বলেন: পুনরুত্থানের ওয়াদা, আর আমলের প্রতিদানের ওয়াদা। পাঠগুলোর ঝোঁক আলাদা, কিন্তু একটি আরেকটিকে খণ্ডন করে না। তাবারীর জোর অস্বীকারকারীদের জন্য অপেক্ষমাণ শাস্তির উপর, ইবন কাসীর ও বাগাভীর জোর খোদ প্রত্যাবর্তনের উপর, আর বাকি তিনজনের জোর তার পরে যে প্রতিদান মিলবে তার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain Enough to Act On",
+          "bn": "যে নিশ্চয়তা কাজে নামায়"
+        },
+        "p": [
+          {
+            "en": "Then the predicate, haqq: true. The Muyassar reinforces it, haqq thabit, true and firmly fixed. As-Sa'di takes it apart: there is no doubt in it, no wrangling and no hesitation, and the proofs that are heard and the proofs of reason have both shown it. He does not list the proofs here. The surah itself, a few verses on at 35:9, points to rain reviving dead ground and closes that verse with the words: thus is the resurrection.",
+            "bn": "তারপর বিধেয়: হাক্ক, সত্য। মুয়াসসার একে আরও শক্ত করে বলে, হাক্ক সাবিত, সত্য ও অটল। সা'দী শব্দটাকে খুলে দেখান: এতে কোনো সন্দেহ নেই, কোনো বিতর্ক নেই, কোনো দোদুল্যমানতা নেই। শ্রুত দলিল আর বুদ্ধির প্রমাণ, দুটোই এর সাক্ষ্য দিয়েছে। প্রমাণগুলোর তালিকা তিনি এখানে দেন না। সূরাটি নিজেই কয়েক আয়াত পরে, ৩৫:৯ আয়াতে, দেখায় বৃষ্টি কীভাবে মরা মাটিকে জীবিত করে, আর সে আয়াত শেষ হয় এই কথায়: এভাবেই হবে পুনরুত্থান।"
+          },
+          {
+            "en": "What does certainty ask of a person? Two of the commentators answer with the same imperative, badiru, hasten. At-Tabari: so be certain of it, and race the arrival of your punishment with repentance and turning back, at-tawba wa al-inaba, to obedience to Allah and faith in Him and His Messenger. As-Sa'di: if His promise is true, then make ready for it, hasten your precious hours with righteous deeds, and let nothing cut you off from that. One races the punishment; the other races time.",
+            "bn": "নিশ্চয়তা মানুষের কাছে কী দাবি করে? দুজন তাফসীরকার একই আদেশসূচক শব্দে উত্তর দেন: বাদিরূ, তাড়াতাড়ি করো। তাবারী বলেন: এ বিষয়ে নিশ্চিত হও। শাস্তি নেমে আসার আগেই তওবা ও ইনাবা নিয়ে এগিয়ে যাও, ফিরে এসো আল্লাহর আনুগত্যে আর তাঁর ও তাঁর রাসূলের প্রতি ঈমানে। সা'দী বলেন: তাঁর ওয়াদা যখন সত্য, তখন এর জন্য প্রস্তুত হও, তোমাদের মূল্যবান সময়গুলো দ্রুত নেক আমলে কাজে লাগাও, আর কোনো কিছু যেন তোমাদের এ থেকে বিচ্ছিন্ন না করে। একজন পাল্লা দেন শাস্তির সঙ্গে, অন্যজন সময়ের সঙ্গে।"
+          },
+          {
+            "en": "Read this way, the opening clause is not only a creed to affirm but a timetable to keep. A promise that is truly believed changes the order in which things get done. It does not need to be argued afresh each morning; it needs to be acted on before the hours run out. The two prohibitions that follow name two things that can make a person forget the day that has been set.",
+            "bn": "এভাবে পড়লে প্রথম বাক্যটি শুধু মুখে স্বীকার করার আকীদা নয়, সময় মেনে চলারও তাগিদ। যে ওয়াদায় মানুষ সত্যিই বিশ্বাস করে, তা তার কাজের ক্রম বদলে দেয়। প্রতিদিন সকালে নতুন করে সেটা প্রমাণ করার দরকার পড়ে না। দরকার পড়ে সময় ফুরিয়ে যাওয়ার আগে সে অনুযায়ী কাজ করার। পরের দুটি নিষেধ এমন দুটি জিনিসের নাম নেয়, যা মানুষকে ঠিক করে রাখা সেই দিনটির কথা ভুলিয়ে দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Busy Until the Regret",
+          "bn": "ব্যস্ততার শেষে আফসোস"
+        },
+        "p": [
+          {
+            "en": "Fa-la taghurrannakumu al-hayatu ad-dunya: so let not the life of this world delude you. How does a life delude? Al-Qurtubi gives the answer of Sa'id ibn Jubayr: the delusion of the worldly life is that a person is kept busy by its comforts and pleasures from the work of the Hereafter, until he says: would that I had sent ahead for my life. Those closing words are the Qur'an's own, in 89:24. This deception tells no lie. It fills the hours.",
+            "bn": "ফা লা তাগুররান্নাকুমুল হায়াতুদ দুনিয়া: কাজেই দুনিয়ার জীবন যেন তোমাদের ধোঁকায় না ফেলে। জীবন কীভাবে ধোঁকা দেয়? কুরতুবী সাঈদ ইবন জুবাইরের উত্তর তুলে ধরেন: দুনিয়ার জীবনের ধোঁকা হলো, মানুষ এর আরাম-আয়েশ আর ভোগে এমন ব্যস্ত থাকে যে আখিরাতের কাজ পড়ে থাকে। শেষে সে বলে ওঠে: হায়, আমার এই জীবনের জন্য যদি কিছু আগে পাঠাতাম! শেষ কথাটা কুরআনেরই, ৮৯:২৪ আয়াতে। এ ধোঁকা কোনো মিথ্যা কথা বলে না। সে শুধু সময়গুলো ভরে রাখে।"
+          },
+          {
+            "en": "As-Sa'di names the means: the worldly life deludes with its pleasures, its desires and the demands of the self, so that it distracts you from what you were created for. The Muyassar has the same pair, its desires and its demands. In both glosses the harm lies in what the pleasure pushes aside. The question this leaves is less whether a pleasure is allowed than what it crowds out: the work of the Hereafter, in Sa'id's words, or the purpose of a person's creation, in as-Sa'di's.",
+            "bn": "সা'দী মাধ্যমগুলোর নাম বলেন: দুনিয়ার জীবন ধোঁকা দেয় তার ভোগ, তার কামনা আর নফসের চাহিদা দিয়ে, ফলে যে কাজের জন্য তোমাদের সৃষ্টি, তা থেকে ভুলিয়ে রাখে। মুয়াসসারেও আছে সেই জোড়া, কামনা আর চাহিদা। দুই ব্যাখ্যাতেই ক্ষতিটা লুকিয়ে আছে ভোগ কী সরিয়ে দেয় তার মধ্যে। তাই প্রশ্নটা যতটা না এই যে আনন্দটা জায়েয কি না, তার চেয়ে বেশি এই যে তা কী ঠেলে সরায়। সাঈদের ভাষায় আখিরাতের কাজ, আর সা'দীর ভাষায় মানুষকে যে উদ্দেশ্যে সৃষ্টি করা হয়েছে সেই উদ্দেশ্য।"
+          },
+          {
+            "en": "Ibn Kathir adds a comparison. The worldly life here is al-'ishatu ad-dani'a, the lowly living, but lowly in relation to something: the great good Allah has prepared for His friends and for the followers of His messengers. Then the counsel: do not be diverted from what remains by this passing bloom, az-zahra al-fani'a. A bloom is real while it lasts; the loss lies in trading the lasting for it. His English abridgement says the same.",
+            "bn": "ইবন কাসীর একটি তুলনা জুড়ে দেন। তাঁর ভাষায় এখানে দুনিয়ার জীবন হলো আল-ঈশাতুদ দানিয়া, তুচ্ছ জীবনযাপন। তবে তুচ্ছ একটা কিছুর তুলনায়: আল্লাহ তাঁর প্রিয় বান্দাদের আর তাঁর রাসূলদের অনুসারীদের জন্য যে বিরাট কল্যাণ প্রস্তুত রেখেছেন, তার তুলনায়। তারপর তাঁর উপদেশ: আয-যাহরাতুল ফানিয়া, এই ক্ষণস্থায়ী ফুলের জৌলুস যেন যা টিকে থাকবে তা থেকে তোমাদের অন্যমনস্ক না করে। ফুল যতক্ষণ থাকে, সত্যিই থাকে। ক্ষতি হলো তার বিনিময়ে স্থায়ী জিনিসটা হাতছাড়া করা। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণও একই কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leadership Over the Weak",
+          "bn": "দুর্বলদের উপর কর্তৃত্ব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the same clause inside the frame he gave the promise. Let not the living you have in this world delude you, he paraphrases, nor your leadership, riyasa, which you exercise over your weak ones there, away from following Muhammad ﷺ and from faith. The world that deluded here was not pleasure alone but standing: being the ones others followed. In his reading, part of what held them back from the Messenger was the place they already occupied.",
+            "bn": "তাবারী একই বাক্য পড়েন ওয়াদার ব্যাখ্যায় দেওয়া তাঁর সেই প্রেক্ষাপটের ভেতরে। তাঁর ভাষ্যে কথাটা এমন: দুনিয়ায় তোমরা যে জীবন যাপন করছ, আর নিজেদের দুর্বল লোকদের উপর যে রিয়াসা, অর্থাৎ নেতৃত্ব খাটাচ্ছ, তা যেন তোমাদের ধোঁকা দিয়ে মুহাম্মাদ ﷺ-এর অনুসরণ আর ঈমান থেকে দূরে সরিয়ে না রাখে। এখানে দুনিয়ার ধোঁকা শুধু ভোগ নয়, মর্যাদাও: অন্যরা যাদের পেছনে চলে, তাদের আসন। তাঁর পাঠে রাসূলের কাছ থেকে তাদের আটকে রাখার পেছনে ছিল আংশিকভাবে সেই আসনটাই, যা তারা আগে থেকেই দখল করে ছিল।"
+          },
+          {
+            "en": "This needs saying plainly. At-Tabari applies the clause to the mushrikun of Quraysh, a people of the past, and the verse itself names no one: it says O mankind. It marks no living person or community as deluded, and it gives no licence to point at those who hold rank today and call them the people of this verse. What a reader may take from at-Tabari's reading is a question for himself alone: whether any standing he holds has become a reason not to follow what he knows.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারী এ বাক্য প্রয়োগ করেন কুরাইশের মুশরিকদের উপর, যারা অতীতের এক জনগোষ্ঠী। আর আয়াত নিজে কারও নাম নেয় না, বলে শুধু: হে মানুষ। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়কে আয়াতটি প্রতারিত বলে চিহ্নিত করে না। আজ যাদের হাতে পদ বা প্রভাব আছে, তাদের দিকে আঙুল তুলে এ আয়াতের লোক বলে দেওয়ার অনুমতিও দেয় না। তাবারীর পাঠ থেকে পাঠক যা নিতে পারেন, তা কেবল নিজের কাছে করা একটি প্রশ্ন: আমার কোনো পদমর্যাদা কি জানা সত্যকে মেনে চলার পথে বাধা হয়ে দাঁড়িয়েছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deluded About Allah Himself",
+          "bn": "খোদ আল্লাহর ব্যাপারে ধোঁকা"
+        },
+        "p": [
+          {
+            "en": "Wa la yaghurrannakum bi-llahi al-gharur: and let not the Deceiver delude you about Allah. The second prohibition adds what the first lacked: a doer, al-gharur, and a subject, bi-llah, about Allah. Al-Qurtubi states his preference plainly: as for the meaning of the phrase, the best that has been said about it is what Sa'id ibn Jubayr said. Being deluded about Allah, Sa'id said, is that a person does acts of disobedience and then wishes for forgiveness from Allah.",
+            "bn": "ওয়া লা ইয়াগুররান্নাকুম বিল্লাহিল গারূর: আর সেই প্রতারক যেন আল্লাহর ব্যাপারে তোমাদের ধোঁকা না দেয়। প্রথম নিষেধে যা ছিল না, দ্বিতীয়টিতে তা যোগ হয়েছে: একজন কর্তা, আল-গারূর, আর একটি বিষয়, বিল্লাহ, আল্লাহর ব্যাপারে। কোন ব্যাখ্যা তাঁর পছন্দ, কুরতুবী তা খোলাখুলি বলেন: এ বাক্যের অর্থ নিয়ে যত কথা বলা হয়েছে, তার মধ্যে সবচেয়ে সুন্দর কথা সাঈদ ইবন জুবাইরের। সাঈদ বলেছেন, আল্লাহর ব্যাপারে ধোঁকা খাওয়া মানে, মানুষ গুনাহ করে, তারপর আল্লাহর কাছে মাগফিরাতের আকাঙ্ক্ষা করে।"
+          },
+          {
+            "en": "The verb Sa'id uses is yatamanna, to wish: a hope that asks nothing of whoever holds it. Al-Qurtubi's own gloss on the common reading shows whose voice feeds it. Al-gharur is Satan, and the verse means: do not let him delude you with his whisperings that Allah will pass over you because of your merit. At-Tabari describes the same method: let not Satan beguile you about Allah, raising vain hopes in you, promising you lying promises from Allah, and driving you to persist in your disbelief.",
+            "bn": "সাঈদ যে ক্রিয়া ব্যবহার করেছেন তা ইয়াতামান্না, মনে মনে কামনা করা। এমন আশা, যা আশাকারীর কাছে কিছুই দাবি করে না। সাধারণ পাঠ নিয়ে কুরতুবীর নিজের ব্যাখ্যায় বোঝা যায়, এই আশায় হাওয়া দেয় কার কণ্ঠ। আল-গারূর হলো শয়তান, আর আয়াতের অর্থ: সে যেন তার ওয়াসওয়াসা দিয়ে তোমাদের এই বলে ধোঁকা না দেয় যে, তোমাদের মর্যাদার খাতিরে আল্লাহ তোমাদের ছাড় দিয়ে দেবেন। তাবারীও একই কৌশলের কথা বলেন: শয়তান যেন আল্লাহর ব্যাপারে তোমাদের প্রতারিত না করে। সে তোমাদের মনে মিথ্যা আশা জাগায়, আল্লাহর নাম করে মিথ্যা প্রতিশ্রুতি দেয়, আর কুফরিতে অটল থাকতে তোমাদের ঠেলে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir's gloss names the cost: let not Satan tempt you and turn you away from following Allah's messengers and affirming His words, for he is gharrar, kadhdhab, affak: a deceiver, a liar, a fabricator. Set at-Tabari's phrase beside the opening of the verse and the design shows. Allah's promise is haqq, true; Satan's, in at-Tabari's words, are lying promises from Allah. The verse sets a single true promise against counterfeit ones and asks the hearer to tell them apart.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা এই ধোঁকার মাশুল বলে দেয়: শয়তান যেন তোমাদের ফিতনায় না ফেলে, আল্লাহর রাসূলদের অনুসরণ আর তাঁর বাণীকে সত্য বলে মানা থেকে তোমাদের ফিরিয়ে না দেয়। কারণ সে গাররার, কাযযাব, আফফাক: ধোঁকাবাজ, মিথ্যুক, মিথ্যা রচনাকারী। তাবারীর কথাটা আয়াতের শুরুর পাশে রাখলে নকশাটা চোখে পড়ে। আল্লাহর ওয়াদা হাক্ক, সত্য। আর শয়তানের ওয়াদা, তাবারীর ভাষায়, আল্লাহর নাম করে দেওয়া মিথ্যা প্রতিশ্রুতি। আয়াতটি একটিমাত্র সত্য ওয়াদাকে দাঁড় করায় জাল ওয়াদাগুলোর মুখোমুখি, আর শ্রোতাকে বলে দুটোকে আলাদা করে চিনতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gharur With Either Vowel",
+          "bn": "যবরে গারূর, পেশে গুরূর"
+        },
+        "p": [
+          {
+            "en": "Who is al-gharur? Ma'arif al-Qur'an explains the form: an emphatic adjective for someone who deceives a great deal, which it renders big deceiver. That he is Satan is recorded from Ibn 'Abbas (RA), as set out under 35:6. Al-Qurtubi cites the lexicographers Ibn as-Sikkit and Abu Hatim for the same, and Ibn Kathir relates through Malik that Zayd ibn Aslam said: it is Satan. The common reading, al-Qurtubi notes, puts a fatha on the first letter, and with the fatha it is Satan.",
+            "bn": "আল-গারূর কে? মাআরিফুল কুরআন শব্দের গঠন ব্যাখ্যা করে: এটি আতিশয্যবোধক বিশেষণ, যে খুব বেশি ধোঁকা দেয় তার জন্য, তাই অনুবাদে 'বড় প্রতারক'। সে যে শয়তান, তা ইবন আব্বাস (রাঃ) থেকে বর্ণিত, আর ৩৫:৬ আয়াতের আলোচনায় তা এসেছে। কুরতুবী অভিধানবিদ ইবনুস সিক্কীত ও আবু হাতিমের নাম নেন, তাঁরাও একই কথা বলেন। আর ইবন কাসীর মালিকের সূত্রে যায়দ ইবন আসলামের কথা আনেন: সে শয়তান। কুরতুবী জানান, সাধারণ পাঠে প্রথম অক্ষরে যবর, আর যবরসহ এর অর্থ শয়তান।"
+          },
+          {
+            "en": "A few readers vowelled it differently. Al-Qurtubi names Abu Haywa, Abu as-Sammal al-'Adawi and Muhammad ibn as-Samayqa', who read al-ghurur, with a damma, meaning falsehood, al-batil: let not falsehood delude you about Allah. Ibn as-Sikkit defines ghurur with the damma as whatever of the world's goods a person is deluded by. The grammarians al-Qurtubi cites differ over whether that form is a plural or a verbal noun. On the damma reading the second deceiver is a thing rather than a person, and the verse's two cautions draw close together.",
+            "bn": "কয়েকজন কারী শব্দটি ভিন্ন স্বরে পড়েছেন। কুরতুবী নাম নেন আবু হাইওয়া, আবুস সাম্মাল আল-আদাভী আর মুহাম্মাদ ইবনুস সামাইকা'র। তাঁরা পড়েছেন পেশসহ আল-গুরূর, যার অর্থ বাতিল, অর্থাৎ অসত্য: অসত্য যেন আল্লাহর ব্যাপারে তোমাদের ধোঁকা না দেয়। ইবনুস সিক্কীতের সংজ্ঞায় পেশসহ গুরূর হলো দুনিয়ার সেই সব সামগ্রী, যা দেখে মানুষ ধোঁকা খায়। কুরতুবী যে ব্যাকরণবিদদের উদ্ধৃত করেন, তাঁদের মতভেদ এ নিয়ে যে রূপটি বহুবচন, নাকি ক্রিয়াবাচক বিশেষ্য। পেশের পাঠে দ্বিতীয় প্রতারক আর কোনো ব্যক্তি নয়, একটা বস্তু। তখন আয়াতের দুটি সতর্কবাণী একে অপরের খুব কাছে চলে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told Again on the Day",
+          "bn": "সেদিন বলা হবে অতীতকালে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir notes that this verse is like the one at the end of Surah Luqman, 31:33, where the same two prohibitions occur. Beside Zayd ibn Aslam's gloss he sets 57:13 and 57:14, the words the believers will say to the hypocrites on the Day of Resurrection, which end: wa gharrakum bi-llahi al-gharur, and the Deceiver deluded you about Allah. What stands here as a warning is told there as something already done, to people for whom the warning came too late.",
+            "bn": "ইবন কাসীর বলেন, এ আয়াত সূরা লুকমানের শেষ দিকের আয়াতটির মতো, ৩১:৩৩, যেখানে একই দুটি নিষেধ আছে। আর যায়দ ইবন আসলামের ব্যাখ্যার পাশে তিনি রাখেন ৫৭:১৩ ও ৫৭:১৪, কিয়ামতের দিন মুমিনরা মুনাফিকদের যা বলবে। সে কথার শেষ অংশ: ওয়া গাররাকুম বিল্লাহিল গারূর, আর সেই প্রতারক আল্লাহর ব্যাপারে তোমাদের ধোঁকা দিয়েছিল। এখানে যা সতর্কবাণী, সেখানে তা ঘটে যাওয়া ঘটনা। আর তা বলা হবে এমন লোকদের, যাদের কাছে সতর্কবাণীর সময় পেরিয়ে গেছে।"
+          },
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith to it; what they bring are the words of earlier authorities and the verses that echo it. Nor does the surah leave the Deceiver unexplained for long: the next verse, 35:6, says what he is and what to do about him. Read as a whole, 35:5 sets one true promise against two pulls, the world that keeps a person busy and the voice that makes wishing pass for hope. Its remedy is the word at-Tabari and as-Sa'di share: hasten.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না। সেগুলো আনে পূর্বসূরিদের কথা আর এর প্রতিধ্বনি তোলা আয়াতগুলো। প্রতারককে সূরাটি বেশিক্ষণ অব্যাখ্যাত রাখে না: পরের আয়াত, ৩৫:৬, জানিয়ে দেয় সে কে আর তার সঙ্গে কী করতে হবে। পুরোটা মিলিয়ে পড়লে ৩৫:৫ একটি সত্য ওয়াদাকে দাঁড় করায় দুটি টানের মুখোমুখি। একদিকে দুনিয়া, যা মানুষকে ব্যস্ত রাখে, অন্যদিকে সেই কণ্ঠ, যা নিছক কামনাকে আশা বলে চালিয়ে দেয়। প্রতিকার সেই শব্দটিই, যাতে তাবারী আর সা'দী একমত: তাড়াতাড়ি করো।"
+          }
+        ]
+      }
+    ]
+  },
   "35:6": {
     "sections": [
       {

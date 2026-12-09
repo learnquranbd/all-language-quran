@@ -51869,6 +51869,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The verse pictures people walled off from a truth they kept refusing. Turn towards the warning while it still reaches you, and never declare anyone else beyond reach.",
     "lessonBn": "আয়াতটি এমন লোকদের ছবি আঁকে, যারা বারবার যে সত্য ফিরিয়ে দিয়েছে তা থেকেই প্রাচীরে আটকা পড়েছে। সতর্কবাণী যতক্ষণ আপনার কাছে পৌঁছায়, তার দিকে ফিরুন, আর অন্য কাউকে কখনো নাগালের বাইরে ঘোষণা করবেন না।"
+  },
+  "35:5": {
+    "reflectionEn": "The verse states a fact before it gives a warning: the promise of Allah is true. The raising, the reckoning and the reward will come, whatever else in life is uncertain. Two cautions follow from that one fact. The first is the world itself, which seldom argues with anyone; it simply keeps a person busy with its comforts until the work that lasts is pushed to tomorrow. The second is the Deceiver, who rarely tells a believer that Allah does not exist. He whispers instead that Allah will overlook, that there is time, that forgiveness can be wished for while the sin goes on. Which of these two voices is louder in my day? And what am I quietly counting on Allah to pass over?",
+    "reflectionBn": "আয়াতটি সতর্ক করার আগে একটি সত্য জানিয়ে দেয়: আল্লাহর ওয়াদা সত্য। জীবনের আর সবকিছু অনিশ্চিত হলেও পুনরুত্থান, হিসাব আর প্রতিদান আসবেই। এই একটি সত্য থেকেই দুটি সাবধানবাণী আসে। প্রথমটি দুনিয়া নিজে। সে কারও সঙ্গে তর্ক করে না, শুধু আরাম-আয়েশে মানুষকে এমন ব্যস্ত রাখে যে স্থায়ী কাজটা বারবার আগামীকালের দিকে সরে যায়। দ্বিতীয়টি সেই প্রতারক। মুমিনকে সে সাধারণত বলে না যে আল্লাহ নেই। সে বরং কানে কানে বলে, আল্লাহ মাফ করে দেবেন, সময় তো আছে, গুনাহ চলতে থাকুক আর মাগফিরাতের আশাও থাকুক। আমার দিনে এ দুটি কণ্ঠের কোনটা বেশি জোরে বাজে? আর কোন জিনিসটা আল্লাহ এড়িয়ে যাবেন বলে আমি মনে মনে ধরে নিয়ে বসে আছি?",
+    "pointsEn": [
+      "If I lived as though the promise of the raising and the reckoning were certain, what would I start, and what would I stop, this week?",
+      "Which comfort or pastime has kept me busy this month from a deed I had meant to send ahead for my real life?",
+      "Am I keeping up a sin with one hand while holding on to the hope of forgiveness with the other, without ever turning back?",
+      "Is there any standing I hold, or any circle whose approval I want, that makes it harder for me to follow what I know is right?",
+      "When I remind myself that Allah is forgiving, does it move me to repent, or does it give me a reason to delay?"
+    ],
+    "pointsBn": [
+      "পুনরুত্থান আর হিসাবের ওয়াদাকে যদি সত্যিই নিশ্চিত ধরে চলতাম, তাহলে এ সপ্তাহে কোন কাজটা শুরু করতাম, আর কোনটা ছেড়ে দিতাম?",
+      "এ মাসে কোন আরাম বা কোন শখ আমাকে এমন ব্যস্ত রেখেছে যে আসল জীবনের জন্য যে আমলটা আগে পাঠাতে চেয়েছিলাম, তা আর হয়নি?",
+      "এক হাতে কোনো গুনাহ আঁকড়ে রেখে অন্য হাতে কি মাফ পাওয়ার আশা ধরে আছি, অথচ ফিরে আসার নামটি নিচ্ছি না?",
+      "আমার কোনো পদমর্যাদা, বা যাদের বাহবা পেতে চাই এমন কোনো মহল, কি যা সঠিক বলে জানি তা মেনে চলা আমার জন্য কঠিন করে তুলছে?",
+      "আল্লাহ ক্ষমাশীল, এ কথা নিজেকে মনে করালে তা কি আমাকে তওবার দিকে টানে, নাকি দেরি করার একটা অজুহাত জুগিয়ে দেয়?"
+    ],
+    "lessonEn": "Allah's promise of the raising and the reckoning is true: do not let the world's comforts keep you busy, and do not let Satan lull you into sinning while you wish for forgiveness.",
+    "lessonBn": "পুনরুত্থান ও হিসাবের ব্যাপারে আল্লাহর ওয়াদা সত্য। দুনিয়ার আরাম যেন আপনাকে ব্যস্ত করে না রাখে, আর শয়তান যেন আপনাকে গুনাহে ডুবিয়ে রেখে শুধু মাফের আশায় ভুলিয়ে না রাখে।"
   }
 };
 
