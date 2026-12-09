@@ -51789,6 +51789,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not treat the one who reminds you of the truth as the cause of your troubles, and when good counsel leaves you without an answer, never answer it with threats.",
     "lessonBn": "যিনি আপনাকে সত্যের কথা মনে করিয়ে দেন, তাঁকে আপনার বিপদের কারণ ভাববেন না। আর ভালো নসিহতের জবাব খুঁজে না পেলে কখনো হুমকি দিয়ে জবাব দেবেন না।"
+  },
+  "35:41": {
+    "reflectionEn": "Every morning the floor is where you left it, and the sky has not come down. The verse names the reason: Allah holds the heavens and the earth lest they cease, and if they ceased, no one after Him could hold them. It comes straight after a challenge to show what the false gods have created, and they have created nothing. Then it closes, not on power, but on two names: Forbearing, Forgiving. The same ground stays still under the one who obeys and the one who disobeys, and the punishment is not hurried. That patience is not neglect; it is time given. What am I doing with that time, on ground I did not build and could not hold?",
+    "reflectionBn": "প্রতিদিন সকালে মেঝেটা যেখানে ছিল সেখানেই থাকে, আকাশও মাথার ওপর ভেঙে পড়ে না। আয়াতটি কারণটা বলে দেয়: আল্লাহই আসমান ও যমীনকে ধরে রাখেন, যাতে সেগুলো সরে না যায়। আর সরে গেলে তিনি ছাড়া কেউ সেগুলো ধরে রাখতে পারত না। এর ঠিক আগে চ্যালেঞ্জ ছিল: মিথ্যা উপাস্যরা কী সৃষ্টি করেছে, দেখাও। তারা কিছুই সৃষ্টি করেনি। তারপর আয়াতটি শেষ হয় ক্ষমতার কথায় নয়, দুটি নামে: পরম সহনশীল, পরম ক্ষমাশীল। যে আনুগত্য করে আর যে নাফরমানি করে, দুজনের পায়ের নিচেই মাটি স্থির থাকে, শাস্তিও তাড়াহুড়া করে আসে না। এই ধৈর্য উদাসীনতা নয়, এ হলো হাতে দেওয়া সময়। যে মাটি আমি বানাইনি, ধরে রাখার সাধ্যও যার নেই, তার ওপর দাঁড়িয়ে এই সময় দিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "When did I last thank Allah for something so constant that I had stopped noticing it, like the ground holding still under my feet?",
+      "What do I lean on as if it could hold me up, though it cannot even hold itself?",
+      "Have I taken Allah's not hurrying for His not seeing, and grown easy with a sin because nothing has happened yet?",
+      "Which repentance have I been putting off, as if the respite were mine to keep?",
+      "When someone wrongs me, do I want them punished at once, or do I leave room for the forbearance I myself live under?"
+    ],
+    "pointsBn": [
+      "এমন কোনো নিয়ামতের জন্য শেষ কবে আল্লাহর শুকরিয়া আদায় করেছি, যা এত নিয়মিত যে চোখেই পড়ে না, যেমন পায়ের নিচে মাটির স্থির থাকা?",
+      "কোন জিনিসের ওপর আমি এমনভাবে ভর দিই যেন সেটা আমাকে ধরে রাখবে, অথচ সে নিজেকেই ধরে রাখতে পারে না?",
+      "আল্লাহ তাড়াহুড়া করেন না বলে কি ভেবে নিয়েছি তিনি দেখেন না? কিছু হয়নি বলে কোনো গুনাহর সঙ্গে কি সহজ হয়ে গেছি?",
+      "কোন তওবাটা আমি পিছিয়ে রেখেছি, যেন অবকাশটা চিরকাল আমার হাতেই থাকবে?",
+      "কেউ আমার ওপর অন্যায় করলে আমি কি চাই সে এখনই শাস্তি পাক, নাকি সেই সহনশীলতার জন্য জায়গা রাখি, যার ছায়ায় আমি নিজেই বেঁচে আছি?"
+    ],
+    "lessonEn": "The heavens and the earth stand only because Allah holds them; His not hastening punishment is forbearance, so use the respite to turn back while it lasts.",
+    "lessonBn": "আসমান ও যমীন টিকে আছে কেবল আল্লাহ ধরে রেখেছেন বলে। শাস্তি দিতে তাড়াহুড়া না করা তাঁর সহনশীলতা, তাই অবকাশ থাকতেই তাঁর দিকে ফিরে আসুন।"
   }
 };
 

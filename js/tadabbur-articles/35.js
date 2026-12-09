@@ -2235,6 +2235,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Gods Who Create Nothing",
+          "bn": "অক্ষম উপাস্যদের পরের কথা"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha yumsiku s-samawati wa-l-arda an tazula: indeed Allah holds the heavens and the earth, lest they cease. The verse before it, 35:40, tells the Prophet ﷺ to put a question to those who call on partners besides Allah: show me what they have created of the earth, or do they have a share in the heavens? Al-Qurtubi reads the link directly. Having shown that their gods cannot create anything of the heavens and the earth, the verse shows that it is Allah who created them and holds them.",
+            "bn": "ইন্নাল্লাহা ইউমসিকুস সামাওয়াতি ওয়াল আরদা আন তাযূলা: নিশ্চয়ই আল্লাহ আসমান ও যমীনকে ধরে রাখেন, যাতে সেগুলো সরে না যায়। এর আগের আয়াত, ৩৫:৪০, নবী ﷺ-কে বলছে, যারা আল্লাহকে বাদ দিয়ে শরীকদের ডাকে তাদের প্রশ্ন করুন: দেখাও তো, তারা যমীনের কী সৃষ্টি করেছে? নাকি আসমানে তাদের কোনো অংশ আছে? কুরতুবী দুই আয়াতের যোগসূত্র সরাসরি ধরেন। তাদের উপাস্যরা আসমান-যমীনের কিছুই সৃষ্টি করতে পারে না, এটা দেখানোর পর আয়াতটি দেখায়, এ দুটোর স্রষ্টা আর ধারক আল্লাহই।"
+          },
+          {
+            "en": "From this he draws a general rule: no event comes into being except by His bringing it into being, and nothing lasts except by His keeping it. Ibn Kathir, whose abridged English edition treats 35:40 and 35:41 as one passage, begins in the same place, with the mighty power by which the heavens and the earth stand by His command, and the holding force He placed in them. He then sets the verse beside 22:65 and 30:25, a pairing the articles on those two verses already lay out.",
+            "bn": "এখান থেকে তিনি একটি সাধারণ নীতি টানেন: তিনি অস্তিত্বে না আনলে কোনো ঘটনা অস্তিত্বে আসে না, আর তিনি টিকিয়ে না রাখলে কিছুই টিকে থাকে না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৩৫:৪০ ও ৩৫:৪১-কে এক অংশ হিসেবে পড়ে। তিনিও শুরু করেন একই জায়গা থেকে: সেই মহাশক্তি, যার বলে আসমান ও যমীন তাঁর হুকুমে দাঁড়িয়ে আছে, আর ধরে রাখার সেই শক্তি, যা তিনি এ দুটোর মধ্যে রেখেছেন। তারপর তিনি আয়াতটিকে ২২:৬৫ ও ৩০:২৫-এর পাশে রাখেন। সেই দুই আয়াতের লেখায় এই জোড়ার কথা আগেই এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lest They Shake Loose",
+          "bn": "টলে যাওয়ার আশঙ্কা থেকে"
+        },
+        "p": [
+          {
+            "en": "What does an tazula mean here? Qatada, in a report at-Tabari carries, glosses it as from their place, and at-Tabari's own paraphrase is lest they cease from their places; al-Muyassar says the same. Al-Baghawi writes kay-la tazula, so that they do not cease. Ibn Kathir sharpens the picture: an tadtariba 'an amakinihima, lest they shake loose from their places. Across these sources, then, zawal is a leaving of one's place, and the holding is what keeps them where they are.",
+            "bn": "আন তাযূলা কথাটির মানে কী? তাবারীর আনা এক বর্ণনায় কাতাদা এর ব্যাখ্যা দেন: নিজের জায়গা থেকে। তাবারী নিজে লেখেন, যাতে সেগুলো নিজ নিজ স্থান থেকে সরে না যায়। মুয়াসসারও একই কথা বলে। বাগাভী লেখেন কাইলা তাযূলা, যেন সরে না যায়। ইবন কাসীর ছবিটা আরও স্পষ্ট করেন: আন তাদতারিবা আন আমাকিনিহিমা, যেন নিজেদের স্থান থেকে টলে না যায়। অর্থাৎ এসব উৎসে যাওয়াল মানে নিজের জায়গা ছেড়ে যাওয়া, আর ধরে রাখা মানে দুটোকেই যার যার জায়গায় রাখা।"
+          },
+          {
+            "en": "Two points of grammar sit under the clause, and a line each is enough. Al-Qurtubi reads the an as standing for out of aversion that they cease, or lest they cease; or, with az-Zajjaj, as carried on the sense, since holding here means preventing, so no word needs to be supplied. And although the heavens are seven and the earths are seven, al-Qurtubi notes, the verse speaks of them as two things, so the pronoun returns to them in the dual, as it does in 21:30.",
+            "bn": "বাক্যটির নিচে ব্যাকরণের দুটি কথা আছে, প্রতিটির জন্য এক লাইনই যথেষ্ট। কুরতুবী বলেন, এখানে 'আন'-এর অর্থ সরে যাওয়া অপছন্দ করে, বা যাতে সরে না যায়। অথবা যাজ্জাজের মতে কথাটা অর্থের ওপর চলে: ধরে রাখা এখানে বাধা দেওয়ার অর্থে, তাই বাড়তি কোনো শব্দ ধরে নিতে হয় না। আর কুরতুবী লক্ষ করেন, আসমান সাতটি, যমীনও সাতটি, তবু আয়াত এদের কথা বলেছে দুটি জিনিসের মতো করে, তাই সর্বনামটি দ্বিবচনে ফিরেছে। ২১:৩০ আয়াতেও তাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Holder Besides Him",
+          "bn": "তিনি ছাড়া ধরে রাখার কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-la'in zalata in amsakahuma min ahadin min ba'dihi: and if they should cease, no one could hold them after Him. At-Tabari says la'in stands here in the place of law, were it that, because the two take the same answer; the article on 30:51 sets out his parallel. Al-Farra', as al-Qurtubi reports him, reads it the same way and adds that in here means ma, not: were they to cease, none would hold them. Al-Baghawi and at-Tabari both gloss min ba'dihi as anyone other than Him.",
+            "bn": "ওয়া লাইন যালাতা ইন আমসাকাহুমা মিন আহাদিম মিম বা'দিহী: আর যদি সেগুলো সরে যায়, তাঁর পরে কেউ সেগুলোকে ধরে রাখতে পারবে না। তাবারী বলেন, এখানে 'লাইন' বসেছে 'লাও'-এর জায়গায়, কারণ দুটোর জবাব একই ধরনের। ৩০:৫১-এর লেখায় তাঁর দেওয়া দৃষ্টান্তটি আছে। কুরতুবীর বর্ণনায় ফাররাও একইভাবে পড়েন, সঙ্গে যোগ করেন যে এখানে 'ইন' মানে 'মা', অর্থাৎ না: সরে গেলে কেউ ধরে রাখত না। বাগাভী ও তাবারী দুজনেই মিম বা'দিহীর ব্যাখ্যা দেন: তিনি ছাড়া আর কেউ।"
+          },
+          {
+            "en": "Ibn Kathir puts the point in terms of keeping: none is able to make them last and to preserve them except He. As-Sa'di puts it in terms of strength: were they to cease, none of creation could hold them, and every power and strength they have would fail before them. Al-Qurtubi then records a further reading, under qila, it is said, without a name: the ceasing meant is their ceasing on the Day of Resurrection. He sets it after al-Farra' and does not choose between them, and neither does this article.",
+            "bn": "ইবন কাসীর কথাটা দেখেন টিকিয়ে রাখার দিক থেকে: এ দুটোকে স্থায়ী রাখা আর রক্ষা করার সাধ্য তিনি ছাড়া কারও নেই। সা'দী দেখেন শক্তির দিক থেকে: সরে গেলে সৃষ্টির কেউ সেগুলো ধরে রাখতে পারত না, তাদের সব শক্তি আর সামর্থ্য অক্ষম হয়ে পড়ত। কুরতুবী এরপর 'বলা হয়' বলে কারও নাম ছাড়াই আরেকটি মত আনেন: এখানে সরে যাওয়া মানে কিয়ামতের দিন সেগুলোর সরে যাওয়া। মতটি তিনি ফাররার মতের পরে রাখেন, দুটোর কোনোটি বেছে নেন না। এ লেখাও বেছে নেয় না।"
+          },
+          {
+            "en": "Ibn Kathir also flags a report that Ibn Abi Hatim placed at this verse. He calls it gharib, indeed munkar, and judges that it is apparently not the Prophet's ﷺ words but one of the rejected Isra'iliyyat, so its content is left out here. Against it he sets 2:255: 'Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth.' He follows that with a hadith from the Two Sahihs, which the article on 6:103 already quotes in full.",
+            "bn": "ইবন কাসীর আরও একটি বর্ণনার ব্যাপারে সতর্ক করেন, যা ইবন আবী হাতিম এ আয়াতের অধীনে এনেছেন। তিনি একে গরীব, বরং মুনকার বলেন। তাঁর বিচারে এটি বাহ্যত নবী ﷺ-এর কথাই নয়, বরং প্রত্যাখ্যাত ইসরাঈলী বর্ণনার একটি। তাই এর বিষয়বস্তু এখানে আনা হলো না। এর বিপরীতে তিনি রাখেন ২:২৫৫: 'তাঁকে তন্দ্রা ও নিদ্রা স্পর্শ করে না। আকাশমন্ডলে ও ভূমন্ডলে যা কিছু আছে, তাঁরই।' এরপর তিনি দুই সহীহ গ্রন্থ থেকে একটি হাদীস আনেন, ৬:১০৩-এর লেখায় যা পুরোটাই উদ্ধৃত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stability, Benefit and Lessons",
+          "bn": "স্থিরতা, উপকার ও শিক্ষা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens on what the verse reports: the perfection of His power, the completeness of His mercy, and the breadth of His forbearance and forgiveness. He holds the heavens and the earth from ceasing, and had they ceased, no one of creation could have held them. Yet He decreed that they stay as they were brought into being, and as-Sa'di names what creation gains from that: qarar, a settled place to live on; naf', benefit; and i'tibar, lessons to be drawn.",
+            "bn": "সা'দী শুরু করেন আয়াতের খবর দিয়ে: তাঁর ক্ষমতার পূর্ণতা, তাঁর রহমতের পরিপূর্ণতা, আর তাঁর সহনশীলতা ও মাগফিরাতের প্রশস্ততা। তিনি আসমান ও যমীনকে সরে যাওয়া থেকে ধরে রাখেন, সরে গেলে সৃষ্টির কেউ সেগুলো ধরে রাখতে পারত না। তবু তিনি ফয়সালা করেছেন, যেভাবে এদের অস্তিত্বে আনা হয়েছে সেভাবেই থাকবে। এতে সৃষ্টির কী লাভ, সা'দী তা গুনে বলেন: কারার, বসবাসের স্থির জায়গা; নাফ', উপকার; আর ই'তিবার, শিক্ষা নেওয়ার উপকরণ।"
+          },
+          {
+            "en": "Then come two things He wants His servants to know. The first is the greatness of His dominion and the strength of His power, enough to fill their hearts with reverence and glorification, love and honour for Him. The second is the completeness of His forbearance and forgiveness, shown in His giving respite to sinners and not rushing upon the disobedient. In this reading the ground's stillness is something to be read as well as relied on: a daily lesson in the patience of Him who holds it.",
+            "bn": "এরপর আসে দুটি বিষয়, যা তিনি চান তাঁর বান্দারা জানুক। প্রথমটি তাঁর রাজত্বের বিশালতা আর তাঁর ক্ষমতার দৃঢ়তা, যা জানলে তাদের অন্তর তাঁর প্রতি ভয়মিশ্রিত সম্মান, মহিমা, ভালোবাসা আর মর্যাদাবোধে ভরে ওঠে। দ্বিতীয়টি তাঁর সহনশীলতা ও মাগফিরাতের পূর্ণতা। গুনাহগারদের তিনি অবকাশ দেন, নাফরমানদের ওপর দ্রুত শাস্তি নিয়ে আসেন না। এ পাঠে মাটির স্থিরতা শুধু ভরসার জিনিস নয়, পড়ার জিনিসও: যিনি একে ধরে রেখেছেন, তাঁর ধৈর্যের প্রতিদিনের পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Close on Forbearance",
+          "bn": "শেষে কেন সহনশীলতার নাম"
+        },
+        "p": [
+          {
+            "en": "Why does a verse about holding the sky end with innahu kana haliman ghafura, He is Forbearing, Forgiving? The commentators give two kinds of answer. The first reads the names as His dealing with people. At-Tabari: forbearing toward those of His creation who associated partners with Him and disbelieved, in leaving off hastening their punishment, and forgiving of the sins of whoever of them repents and turns to faith and to doing what pleases Him. Al-Muyassar: forbearing in delaying punishment from the disbelievers and the disobedient, forgiving to whoever repents.",
+            "bn": "আকাশ ধরে রাখার আয়াত কেন শেষ হয় ইন্নাহু কানা হালীমান গাফূরা দিয়ে, নিশ্চয়ই তিনি পরম সহনশীল, পরম ক্ষমাশীল? তাফসীরকারদের জবাব দুই ধরনের। প্রথম ধরনটি নাম দুটিকে মানুষের সঙ্গে তাঁর আচরণ হিসেবে পড়ে। তাবারী বলেন, সৃষ্টির মধ্যে যারা শিরক ও কুফরি করেছে, তাদের শাস্তি তাড়াতাড়ি না দিয়ে তিনি সহনশীল। আর তাদের মধ্যে যে তওবা করে, ঈমানের দিকে ফেরে, তাঁর সন্তুষ্টির কাজে লাগে, তার গুনাহ তিনি মাফ করেন। মুয়াসসার বলে: কাফির ও নাফরমানদের শাস্তি পিছিয়ে দিয়ে তিনি সহনশীল, যে তওবা করে তার প্রতি ক্ষমাশীল।"
+          },
+          {
+            "en": "Ibn Kathir draws the picture in full: He sees His servants disbelieving in Him and disobeying Him, and He forbears, delays, gives respite and does not hasten; and He covers others and forgives. As-Sa'di's version is the most vivid: were He to command the sky, it would pelt them, and were He to permit the earth, it would swallow them; but His forgiveness, His forbearance and His generosity encompassed them. The same pair of names closes 17:44 and 42:5, and the articles on those verses take up that echo.",
+            "bn": "ইবন কাসীর ছবিটা পুরো আঁকেন: তিনি দেখেন, তাঁর বান্দারা তাঁকে অস্বীকার করছে, তাঁর নাফরমানি করছে। তবু তিনি সহ্য করেন, পিছিয়ে দেন, অবকাশ দেন, তাড়াহুড়া করেন না। আর অন্যদের দোষ ঢেকে রাখেন, মাফ করে দেন। সা'দীর কথাটি সবচেয়ে জীবন্ত: তিনি আকাশকে হুকুম দিলে আকাশ তাদের ওপর কঙ্কর বর্ষণ করত, যমীনকে অনুমতি দিলে যমীন তাদের গিলে ফেলত। কিন্তু তাঁর মাগফিরাত, সহনশীলতা আর দয়া তাদের ঘিরে রেখেছে। এই দুটি নাম দিয়েই শেষ হয় ১৭:৪৪ ও ৪২:৫, আর সেই আয়াতগুলোর লেখায় এই মিলের কথা এসেছে।"
+          },
+          {
+            "en": "The second kind of answer ties the names to the holding itself. Al-Baghawi raises the question outright: if it is asked what the mention of forbearance means here, it is said that the heavens and the earth had set themselves on punishing the disbelievers, and Allah held them back from ceasing, by His forbearance and forgiveness, rather than hasten the punishment upon them. On this reading the holding is itself the forbearance. The article sets the two answers side by side and leaves them there.",
+            "bn": "দ্বিতীয় ধরনের জবাব নাম দুটিকে ধরে রাখার কাজের সঙ্গেই বেঁধে দেয়। বাগাভী প্রশ্নটা সরাসরি তোলেন: যদি জিজ্ঞেস করা হয়, এখানে সহনশীলতার উল্লেখ কেন? জবাব হলো, আসমান ও যমীন কাফিরদের শাস্তি দিতে উদ্যত হয়েছিল। আল্লাহ নিজের সহনশীলতা ও ক্ষমায় সেগুলোকে সরে যাওয়া থেকে আটকে রেখেছেন, তাদের ওপর তাড়াতাড়ি শাস্তি না এনে। এ পাঠে ধরে রাখাটাই সহনশীলতা। দুটি জবাব এ লেখা পাশাপাশি রেখে দেয়, কোনোটির পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Heaven Nearly Gave Way",
+          "bn": "আসমান যখন প্রায় সরে যাচ্ছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi carries the second answer further. Some people of ta'wil, he reports, take the meaning to be that Allah holds the heavens and the earth from ceasing because of the disbelief of the disbelievers and their saying that Allah has taken a son. Al-Kalbi goes further and makes it a cause of revelation: when the two sayings recorded in 9:30 were spoken, the heavens and the earth nearly left their places, Allah held them, and this verse came down. Al-Qurtubi gives that as al-Kalbi's word alone, and this article does not treat it as an established cause.",
+            "bn": "কুরতুবী দ্বিতীয় জবাবটিকে আরও এগিয়ে নেন। তিনি জানান, তাফসীরকারদের কেউ কেউ অর্থ করেন এভাবে: কাফিরদের কুফর আর 'আল্লাহ সন্তান গ্রহণ করেছেন' তাদের এই কথার কারণে আসমান-যমীন যাতে সরে না যায়, আল্লাহ সেগুলো ধরে রাখেন। কালবী আরও এক ধাপ এগিয়ে একে নাযিলের কারণ বানান: ৯:৩০-এ উল্লিখিত দুটি কথা যখন বলা হলো, আসমান ও যমীন নিজেদের জায়গা ছেড়ে যাওয়ার উপক্রম হলো, আল্লাহ সেগুলো ধরে রাখলেন, আর এ আয়াত নাযিল হলো। কুরতুবী এটা শুধু কালবীর কথা হিসেবেই আনেন, আর এ লেখা একে নাযিলের প্রতিষ্ঠিত কারণ হিসেবে ধরে না।"
+          },
+          {
+            "en": "Al-Qurtubi compares 19:89 and 19:90, where the claim of a son is an atrocious thing from which the heavens almost rupture; the article on 19:90 covers that passage. One thing must be said plainly. The verse speaks of a saying and of Allah's forbearance toward those who said it, and the forbearance is His alone. It addresses, blames and licenses nothing against any Jewish or Christian community of today or any living person, and it gives no one a warrant to read an earthquake or a storm as a verdict on a people.",
+            "bn": "কুরতুবী তুলনা টানেন ১৯:৮৯ ও ১৯:৯০-এর সঙ্গে, যেখানে সন্তানের দাবিকে বলা হয়েছে ভয়ানক বিষয়, যার কারণে আকাশ বিদীর্ণ হওয়ার উপক্রম হয়। ১৯:৯০-এর লেখায় সে অংশের আলোচনা আছে। একটি কথা সোজাসুজি বলা দরকার। আয়াতটি একটি কথা আর যারা তা বলেছিল তাদের প্রতি আল্লাহর সহনশীলতার কথা বলে, আর সহনশীলতা কেবল তাঁরই। আজকের কোনো ইহুদি বা খ্রিস্টান সম্প্রদায়, কিংবা জীবিত কোনো মানুষকে এ আয়াত সম্বোধন করে না, দোষী করে না, তাদের বিরুদ্ধে কিছুর অনুমতিও দেয় না। ভূমিকম্প বা ঝড়কে কোনো জাতির বিরুদ্ধে রায় হিসেবে পড়ার অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the Sky Turn?",
+          "bn": "আকাশ কি ঘুরছে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari brings a report through al-A'mash from Abu Wa'il. A man came to 'Abdullah ibn Mas'ud, who asked where he had come from. From Syria. Whom did you meet? Ka'b. What did Ka'b tell you? That the heavens turn on the shoulder of an angel. Did you believe him or call him a liar? Neither. Ibn Mas'ud said he wished the man had ransomed himself from that journey with his camel and its saddle: Ka'b has lied; Allah says, and he recited this verse. Ibn Kathir calls the chain sound to Ka'b and to Ibn Mas'ud.",
+            "bn": "তাবারী আ'মাশের সূত্রে আবূ ওয়াইল থেকে একটি বর্ণনা আনেন। এক লোক আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর কাছে এল। তিনি জিজ্ঞেস করলেন, কোথা থেকে এলে? শাম থেকে। কার সঙ্গে দেখা হলো? কা'বের সঙ্গে। কা'ব কী বললেন? বললেন, আসমানগুলো এক ফেরেশতার কাঁধের ওপর ঘোরে। তুমি কি তাঁকে সত্য বলে মেনেছ, নাকি মিথ্যা বলেছ? কোনোটাই না। ইবন মাসউদ (রাঃ) বললেন, ভালো হতো যদি তুমি নিজের উট আর তার জিন দিয়ে ওই সফর থেকে নিজেকে ছাড়িয়ে নিতে। কা'ব মিথ্যা বলেছেন, আল্লাহ বলছেন, বলে তিনি এ আয়াত পড়লেন। ইবন কাসীর বলেন, কা'ব ও ইবন মাসউদ (রাঃ) পর্যন্ত সনদটি সহীহ।"
+          },
+          {
+            "en": "A second chain, through Ibrahim, has Jundab al-Bajali make the journey. In at-Tabari's wording Ka'b told him that the sky sits on a pivot like a millstone's pivot, and the pivot is a column on an angel's shoulder. Ibn Mas'ud recited the verse and said: kafa biha zawalan an tadur, it is ceasing enough for them that they turn. Al-Qurtubi's version of the same report ends: the heavens do not turn, and if they turned they would have ceased. He adds that something similar comes from Ibn 'Abbas.",
+            "bn": "ইবরাহীমের সূত্রে আরেকটি বর্ণনায় সফরটি করেন জুনদুব আল-বাজালী। তাবারীর ভাষ্যে কা'ব তাঁকে বলেছিলেন, আকাশ যাঁতার কীলকের মতো এক কীলকের ওপর আছে, আর কীলকটি এক ফেরেশতার কাঁধে রাখা একটি খুঁটি। ইবন মাসউদ (রাঃ) আয়াতটি পড়লেন, তারপর বললেন: কাফা বিহা যাওয়ালান আন তাদূর, ঘুরতে থাকাই তো সরে যাওয়ার জন্য যথেষ্ট। কুরতুবীর বর্ণনায় একই ঘটনার শেষ কথা: আসমান ঘোরে না, ঘুরলে তো সরেই যেত। তিনি যোগ করেন, ইবন আব্বাস (রাঃ) থেকেও এ রকম কথা এসেছে।"
+          },
+          {
+            "en": "Ibn Kathir found the same report in Ibn Muzayn's Siyar al-fuqaha', followed by Malik's statement that the sky does not turn. Malik argued from this verse and from a hadith about a door of repentance in the west, which Ibn Kathir says is in the Sahih, without naming which. Ma'arif al-Qur'an reads the verse differently: the holding does not mean that their movement was stopped, but that they are held from moving askance, as an tazula, leaving their existing state, bears out. So, it concludes, the verse gives no evidence on either side as to whether the skies move or stand still. This article takes neither side.",
+            "bn": "ইবন কাসীর একই বর্ণনা পেয়েছেন ইবন মুযাইনের সিয়ারুল ফুকাহা গ্রন্থে, আর তার পরেই মালিকের এই কথা: আকাশ ঘোরে না। মালিক দলিল দেন এ আয়াত দিয়ে, আর পশ্চিমে তওবার এক দরজা নিয়ে একটি হাদীস দিয়ে। ইবন কাসীর বলেন হাদীসটি সহীহতে আছে, তবে কোন সহীহ, তা বলেন না। মাআরিফুল কুরআন আয়াতটি অন্যভাবে পড়ে: ধরে রাখার মানে এ নয় যে এদের চলা থামিয়ে দেওয়া হয়েছে। মানে হলো, বাঁকা হয়ে সরে যাওয়া থেকে ধরে রাখা, যেমনটা আন তাযূলা, অর্থাৎ বর্তমান অবস্থা ছেড়ে যাওয়া, শব্দটি বোঝায়। তাই আকাশ চলে না স্থির, এ নিয়ে আয়াতে কোনো পক্ষেরই প্রমাণ নেই। এ লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground You Did Not Build",
+          "bn": "যে মাটি আপনি গড়েননি"
+        },
+        "p": [
+          {
+            "en": "What does the verse ask of a reader? First, to notice. The ground that holds still under every step and the sky that stays overhead are held, and held by One alone; set beside the partners of 35:40, who created nothing, that contrast is the argument. Whatever a person leans on in place of Allah cannot hold the heavens, and on al-Qurtubi's rule it does not even last except by His keeping it. The answer to the challenge of the verse before is not a debate. It is a sky that has not fallen.",
+            "bn": "পাঠকের কাছে আয়াতটি কী চায়? প্রথমে, খেয়াল করা। প্রতিটি পদক্ষেপের নিচে যে মাটি স্থির থাকে, মাথার ওপর যে আকাশ টিকে থাকে, সেগুলোকে ধরে রাখা হয়েছে, আর ধরে রেখেছেন একজনই। ৩৫:৪০-এর সেই শরীকদের পাশে এটা রাখুন, যারা কিছুই সৃষ্টি করেনি। এই বৈপরীত্যই যুক্তি। আল্লাহকে ছেড়ে মানুষ যার ওপর ভর দেয়, সে আসমান ধরে রাখতে পারে না। কুরতুবীর নীতিতে সে নিজেও টিকে থাকে কেবল তাঁর টিকিয়ে রাখায়। আগের আয়াতের চ্যালেঞ্জের জবাব কোনো বিতর্ক নয়। জবাব হলো, আকাশ এখনো ভেঙে পড়েনি।"
+          },
+          {
+            "en": "Second, to read the delay rightly. The surah returns to it in 35:45: were Allah to take people to task for what they earned, He would not leave a creature on the earth, 'But He defers them for a specified term.' At-Tabari's forgiveness is for whoever repents and turns back; the respite as-Sa'di names is time given, and 35:45 says it runs to a term. Just before this passage, 35:39 has said what disbelief adds to its people. The holding goes on today. What is done with the time is each reader's to answer.",
+            "bn": "দ্বিতীয়ত, বিলম্বটা ঠিকভাবে বোঝা। সূরাটি ৩৫:৪৫-এ আবার সে কথায় ফেরে: মানুষকে তাদের কৃতকর্মের জন্য আল্লাহ পাকড়াও করলে যমীনের ওপর একটি প্রাণীও রেহাই পেত না, 'কিন্তু তিনি তাদের জন্য একটা নির্ধারিত কাল পর্যন্ত সময় বিলম্বিত করেন।' তাবারীর কথায় মাগফিরাত তার জন্য, যে তওবা করে ফিরে আসে। সা'দী যে অবকাশের কথা বলেন, তা দেওয়া সময়, আর ৩৫:৪৫ বলে সে সময় চলে একটা নির্ধারিত মেয়াদ পর্যন্ত। এ অংশের ঠিক আগে ৩৫:৩৯ বলেছে, কুফর তার লোকদের কী বাড়িয়ে দেয়। ধরে রাখা আজও চলছে। সময়টা দিয়ে কী করা হবে, তার জবাব প্রত্যেক পাঠকের নিজের।"
+          }
+        ]
+      }
+    ]
+  },
   "35:42": {
     "sections": [
       {
