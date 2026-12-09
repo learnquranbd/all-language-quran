@@ -48413,6 +48413,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turning from the Qur'an becomes a load carried on the Last Day; check how far your own face has turned from it, and turn back while turning still helps.",
     "lessonBn": "কুরআন থেকে মুখ ফেরানো কিয়ামতের দিন বোঝা হয়ে দাঁড়ায়। নিজের মুখ এ থেকে কতটা ঘুরে গেছে তা দেখে নিন, আর ফেরার সময় থাকতেই ফিরে আসুন।"
+  },
+  "20:123": {
+    "reflectionEn": "The command to go down comes after the verse that says his Lord chose him, turned to him and guided him. So the descent arrives with a promise packed inside it: guidance will come to you from Me, and whoever follows My guidance will not go astray and will not be wretched. The enmity comes down too, named in the same breath, so no one lands on the earth unwarned. The verse does not promise a life without an enemy. It promises a light to walk by while he is near. I ask myself what I do when that light reaches me. Do I take the report as true without arguing it away, and the command as binding without bargaining with my wants?",
+    "reflectionBn": "নেমে যাওয়ার আদেশ এসেছে সেই আয়াতের পরে, যেখানে বলা হয়েছে তাঁর রব তাঁকে বেছে নিলেন, তাঁর তওবা কবুল করলেন, তাঁকে পথ দেখালেন। তাই এই অবতরণের ভেতরেই একটা প্রতিশ্রুতি বাঁধা আছে: আমার কাছ থেকে তোমাদের কাছে হিদায়াত আসবে, আর যে আমার হিদায়াত মেনে চলবে, সে পথ হারাবে না, দুর্ভাগাও হবে না। শত্রুতাও নেমে এসেছে একই সঙ্গে, একই বাক্যে তার নাম নিয়ে। ফলে কেউ সতর্কবাণী না শুনে জমিনে নামেনি। আয়াতটি শত্রুহীন জীবনের কথা দেয় না। কথা দেয় এমন এক আলোর, যা হাতে নিয়ে শত্রু কাছে থাকতেও পথ চলা যায়। নিজেকে জিজ্ঞেস করি, সেই আলো আমার কাছে পৌঁছালে আমি কী করি? খবরটাকে কি সত্য বলে মেনে নিই, যুক্তি দিয়ে উড়িয়ে না দিয়ে? আর আদেশটাকে কি পালন করি, নিজের চাওয়ার সঙ্গে দরকষাকষি না করে?",
+    "pointsEn": [
+      "What guidance has already reached me this month, from the Qur'an or from a reminder, that I have not yet acted on?",
+      "When a verse tells me something I find hard to accept, do I take it as true, or do I go looking for doubts to set against it?",
+      "Which command do I keep bargaining with because it cuts across something I want?",
+      "The enemy was named before anyone set foot on the earth. Do I treat his whisper as an enemy's voice, or as my own thought?",
+      "Where in my life am I still waiting to feel unlost before I start following what I already know?"
+    ],
+    "pointsBn": [
+      "এ মাসে কুরআন থেকে বা কারও নসিহত থেকে কোন হিদায়াত আমার কাছে পৌঁছেছে, যার ওপর আমি এখনো আমল করিনি?",
+      "কোনো আয়াত যখন এমন কিছু জানায় যা মেনে নিতে কষ্ট হয়, আমি কি তা সত্য বলে গ্রহণ করি, নাকি তার বিপক্ষে দাঁড় করানোর মতো সন্দেহ খুঁজতে বেরোই?",
+      "কোন আদেশের সঙ্গে আমি বারবার দরকষাকষি করি, শুধু এ কারণে যে তা আমার কোনো চাওয়ার পথে বাধা হয়ে দাঁড়ায়?",
+      "জমিনে কারও পা পড়ার আগেই শত্রুর নাম বলে দেওয়া হয়েছিল। তার কুমন্ত্রণাকে কি আমি শত্রুর গলা বলে চিনি, নাকি নিজের ভাবনা বলে ধরে নিই?",
+      "জীবনের কোন জায়গায় আমি এখনো অপেক্ষা করছি যে আগে মনটা স্থির হোক, তারপর যা জানি তা মেনে চলব?"
+    ],
+    "lessonEn": "Guidance came down with us and the enemy came down beside us: believe what Allah reports and obey what He commands, and you will neither stray nor be wretched.",
+    "lessonBn": "হিদায়াত আমাদের সঙ্গে নেমেছে, শত্রুও নেমেছে পাশে। আল্লাহ যা জানান তা বিশ্বাস করুন, যা আদেশ করেন তা পালন করুন, তাহলে পথও হারাবেন না, দুর্ভাগাও হবেন না।"
   }
 };
 

@@ -8427,6 +8427,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:123": {
+    "sections": [
+      {
+        "h": {
+          "en": "Sent Down With a Promise",
+          "bn": "প্রতিশ্রুতি সঙ্গে নিয়ে অবতরণ"
+        },
+        "p": [
+          {
+            "en": "Qala ihbita minha jami'an, ba'dukum li-ba'din 'aduww, fa-imma ya'tiyannakum minni hudan fa-mani ttaba'a hudaya fa-la yadillu wa la yashqa: He said, go down from it, the two of you, all together, some of you enemies to others; then if guidance comes to you from Me, whoever follows My guidance will not go astray and will not be wretched. Eighteen Arabic words hold a command, a description of what waits below, and a conditional promise, and the promise takes up more than half of them.",
+            "bn": "কালাহবিতা মিনহা জামীআন, বা'দুকুম লিবা'দিন আদুউ, ফাইম্মা ইয়া'তিয়ান্নাকুম মিন্নী হুদান ফামানিত্তাবাআ হুদায়া ফালা ইয়াদিল্লু ওয়ালা ইয়াশকা: তিনি বললেন, তোমরা দুজন এখান থেকে একসঙ্গে নেমে যাও, তোমরা একে অপরের শত্রু। এরপর আমার কাছ থেকে তোমাদের কাছে হিদায়াত এলে, যে আমার হিদায়াত মেনে চলবে, সে পথ হারাবে না, দুর্ভাগাও হবে না। আরবিতে আঠারোটি শব্দ। তার ভেতরে আছে একটি আদেশ, নিচে কী অপেক্ষা করছে তার বর্ণনা, আর একটি শর্তযুক্ত প্রতিশ্রুতি। শব্দের অর্ধেকের বেশি জুড়ে আছে এই প্রতিশ্রুতিটাই।"
+          },
+          {
+            "en": "Where the verse stands matters. Just before it, 20:122 says that his Lord chose Adam (AS), turned to him and guided him; this article only points to that verse. So in Ta-Ha the command to go down is spoken after the choosing and the turning, not before them. The verse also gathers words heard earlier in the passage: 'aduww, enemy, recalls the warning of 20:117, and la yashqa answers the fa-tashqa of that same verse, as the article on 20:117 traces. Directly after it, 20:124 gives the other half of the condition, whoever turns away, and its article covers that half.",
+            "bn": "আয়াতটি কোথায় দাঁড়িয়ে, সেটা গুরুত্বপূর্ণ। ঠিক আগের আয়াত ২০:১২২ বলে, আদম (আঃ)-কে তাঁর রব বেছে নিলেন, তাঁর তওবা কবুল করলেন, তাঁকে পথ দেখালেন। এ প্রবন্ধ সে আয়াতের দিকে শুধু ইশারা করে রাখছে। অর্থাৎ সূরা ত্বা-হায় নেমে যাওয়ার আদেশ এসেছে বেছে নেওয়া আর তওবা কবুলের পরে, আগে নয়। এ আয়াত আগের কিছু শব্দও ফিরিয়ে আনে। আদুউ, শত্রু, মনে করিয়ে দেয় ২০:১১৭-এর সতর্কবাণী। আর লা ইয়াশকা জবাব দেয় সেই আয়াতেরই ফাতাশকা শব্দকে, যা ২০:১১৭-এর প্রবন্ধে আলোচিত। ঠিক পরের আয়াত ২০:১২৪ শর্তের অন্য অংশ দেয়, যে মুখ ফিরিয়ে নেয় তার কথা। সে অংশ তার নিজের প্রবন্ধে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pair Told to Descend",
+          "bn": "দ্বিবচনের দুজন কারা"
+        },
+        "p": [
+          {
+            "en": "Ihbita is dual: go down, you two. Al-Baqara has the plural, ihbitu, so the dual raises a question. At-Tabari has Allah say it to Adam and Hawwa', go down from it all together to the earth. The Muyassar also names Adam and Hawwa', and adds that they go down together with Iblis. Ma'arif al-Qur'an gives this as its second option, for the case that Shaytan had already been expelled from Paradise long before these events.",
+            "bn": "ইহবিতা দ্বিবচন: তোমরা দুজন নেমে যাও। সূরা বাকারায় এ জায়গায় আছে বহুবচন ইহবিতূ। তাই দ্বিবচনটা একটা প্রশ্ন তোলে। তাবারীর বর্ণনায় আল্লাহ কথাটা বলছেন আদম ও হাওয়াকে: তোমরা দুজন এখান থেকে একসঙ্গে জমিনে নেমে যাও। মুয়াসসারও আদম ও হাওয়ার নাম নেয়, সঙ্গে যোগ করে যে তাঁরা নামবেন ইবলীসকে সঙ্গে নিয়ে। মাআরিফুল কুরআন এটাকে রাখে দ্বিতীয় সম্ভাবনা হিসেবে, সেই ক্ষেত্রে, যদি এ ঘটনার অনেক আগেই শয়তানকে জান্নাত থেকে বের করে দেওয়া হয়ে থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi takes the other side: the address is to Adam and Iblis. He argues from the enmity that follows. The verse says some of you are enemies to others, and Adam and Hawwa' were never enemies to each other, so ihbita cannot be addressed to the two of them; Hawwa's descent is contained in Adam's. As-Sa'di also reads it as a command to Adam and Iblis to go down to the earth, and Ma'arif al-Qur'an puts this reading first.",
+            "bn": "কুরতুবী অন্য পক্ষে: সম্বোধন আদম ও ইবলীসের প্রতি। তাঁর যুক্তি আসে পরের শত্রুতার কথা থেকে। আয়াত বলছে তোমরা একে অপরের শত্রু, অথচ আদম ও হাওয়া কখনো পরস্পরের শত্রু ছিলেন না। তাই ইহবিতা তাঁদের দুজনকে সম্বোধন হতে পারে না। হাওয়ার অবতরণ আদমের অবতরণের মধ্যেই ধরা আছে। সা'দীও একে পড়েন আদম ও ইবলীসকে জমিনে নামার আদেশ হিসেবে। আর মাআরিফুল কুরআন এই পাঠটাকেই রাখে প্রথমে।"
+          },
+          {
+            "en": "Al-Qurtubi then faces the obvious objection. Iblis had already been told, in 7:18, go out from it, disgraced and expelled. Perhaps, he suggests, Iblis was first put out of the Garden to some place in the heaven and then sent down to the earth. Ibn Kathir includes all three: Allah says to Adam, Hawwa' and Iblis, go down from it, all of you, and he refers the fuller discussion back to al-Baqara. This article leaves the question open.",
+            "bn": "এরপর কুরতুবী স্বাভাবিক আপত্তিটার মুখোমুখি হন। ইবলীসকে তো আগেই বলা হয়েছিল, ৭:১৮ আয়াতে, লাঞ্ছিত ও বিতাড়িত হয়ে এখান থেকে বেরিয়ে যাও। তাঁর ধারণা, হয়তো ইবলীসকে প্রথমে জান্নাত থেকে বের করে আসমানের কোনো এক জায়গায় রাখা হয়েছিল, পরে জমিনে নামানো হয়। ইবন কাসীর তিনজনকেই ধরেন: আল্লাহ আদম, হাওয়া ও ইবলীসকে বলছেন, তোমরা সবাই এখান থেকে নেমে যাও। বিস্তারিত আলোচনার জন্য তিনি পাঠককে ফেরত পাঠান সূরা বাকারায়। এ প্রবন্ধ প্রশ্নটার মীমাংসা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Sides the Enmity Joins",
+          "bn": "শত্রুতা কাদের মাঝে"
+        },
+        "p": [
+          {
+            "en": "Ba'dukum li-ba'din 'aduww, some of you enemies to others, is read along the same lines. Ibn Kathir names the sides as Adam and his offspring on one side and Iblis and his offspring on the other. At-Tabari, though he took the dual as Adam and Hawwa', draws the line the same way: you two are the enemy of Iblis and his offspring, and Iblis is your enemy and the enemy of your offspring. Al-Qurtubi addresses Adam: you are an enemy to the serpent and to Iblis, and they are enemies to you.",
+            "bn": "বা'দুকুম লিবা'দিন আদুউ, তোমরা একে অপরের শত্রু, কথাটার পাঠও একই রেখা ধরে চলে। ইবন কাসীর দুই পক্ষের নাম দেন: এক দিকে আদম ও তাঁর বংশধর, অন্য দিকে ইবলীস ও তার বংশধর। তাবারী দ্বিবচনকে আদম ও হাওয়া ধরলেও রেখাটা টানেন একইভাবে। তাঁর ভাষায়: তোমরা দুজন ইবলীস ও তার বংশধরদের শত্রু, আর ইবলীস তোমাদের ও তোমাদের বংশধরদের শত্রু। কুরতুবী কথাটা আদমকে সম্বোধন করে বলেন: তুমি সাপের ও ইবলীসের শত্রু, আর তারা দুজন তোমার শত্রু।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an keeps two readings, matching its two answers about the dual. If the pair is Adam and Shaytan, the meaning is plain: the two of them will remain enemies in the world as well. If the pair is Adam and Hawwa', the words point to their children, who would hold hostile feelings towards each other, and that hostility among the children embitters the lives of the parents. The article reports both readings without choosing.",
+            "bn": "মাআরিফুল কুরআন দুটি পাঠ রাখে, দ্বিবচন নিয়ে তার দুই উত্তরের সঙ্গে মিলিয়ে। দুজন যদি হন আদম ও শয়তান, তবে অর্থ সোজা: দুনিয়াতেও তারা পরস্পরের শত্রু থাকবে। আর দুজন যদি হন আদম ও হাওয়া, তবে কথাটা ইঙ্গিত করে তাঁদের সন্তানদের দিকে। তারা একে অপরের প্রতি বৈরী মনোভাব পোষণ করবে, আর সন্তানদের এই পারস্পরিক বৈরিতা মা-বাবার জীবনকে তিক্ত করে তোলে। প্রবন্ধটি দুটি পাঠই তুলে ধরছে, কোনোটিকে বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "As-Sa'di draws out what the enmity asks of the people who inherit it. Adam and his children, he says, are to take Shaytan as an enemy, to be on their guard against him, to prepare what is needed against him and to fight him. The same phrase stands in 2:36, where al-Qurtubi says he has treated it. On this reading the enemy is named at the moment of landing, before the first step on the earth.",
+            "bn": "এই শত্রুতা উত্তরাধিকারীদের কাছে কী চায়, সা'দী তা বের করে আনেন। তাঁর কথায়, আদম ও তাঁর সন্তানেরা শয়তানকে শত্রু হিসেবেই গ্রহণ করবে, তার থেকে সাবধান থাকবে, তার মোকাবিলার প্রস্তুতি নেবে এবং তার বিরুদ্ধে লড়বে। একই বাক্যাংশ আছে ২:৩৬ আয়াতে, আর কুরতুবী বলেন সেখানে তিনি এর আলোচনা করে এসেছেন। এই পাঠে শত্রুর নাম বলে দেওয়া হয়েছে নামার মুহূর্তেই, জমিনে প্রথম পা রাখার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance That Comes From Me",
+          "bn": "আমার কাছ থেকে আসা হিদায়াত"
+        },
+        "p": [
+          {
+            "en": "Fa-imma ya'tiyannakum minni hudan: then if guidance comes to you from Me. At-Tabari restates it as fa-in ya'tikum, if there comes to you, and fills in the hearers: O Adam, Hawwa' and Iblis. So even on his reading of the dual, the promise in the plural reaches all three. As-Sa'di reads the condition in terms of time: at whatever moment that guidance came to them. The word minni, from Me, sets its source. The guidance does not rise from the people who go down; it is sent to them.",
+            "bn": "ফাইম্মা ইয়া'তিয়ান্নাকুম মিন্নী হুদান: এরপর আমার কাছ থেকে তোমাদের কাছে হিদায়াত এলে। তাবারী কথাটা নতুন করে বলেন ফাইন ইয়া'তিকুম, যদি তোমাদের কাছে আসে, আর শ্রোতাদের নামও বসিয়ে দেন: হে আদম, হাওয়া ও ইবলীস। অর্থাৎ দ্বিবচন নিয়ে তাঁর পাঠ যা-ই হোক, বহুবচনের এই প্রতিশ্রুতি তিনজনের কাছেই পৌঁছায়। সা'দী শর্তটাকে পড়েন সময়ের দিক থেকে: যখনই সেই হিদায়াত তাদের কাছে আসুক। মিন্নী, আমার কাছ থেকে, শব্দটা উৎস ঠিক করে দেয়। হিদায়াত নেমে আসা মানুষদের ভেতর থেকে জন্মায় না, তাদের কাছে পাঠানো হয়।"
+          },
+          {
+            "en": "What the guidance is, the commentators name in overlapping ways. Ibn Kathir quotes Abu l-'Aliya: the prophets, the messengers and al-bayan, the clear exposition. At-Tabari calls it a clear statement of My way, and of the religion I choose for My creation. Al-Qurtubi glosses the word as right direction and true speech, then says that My guidance in the next clause means the messengers and the books. Al-Baghawi says the Book and the Messenger, and the Muyassar pairs huda with bayan, guidance and clear explanation.",
+            "bn": "হিদায়াত বলতে কী, তাফসীরকারেরা তা বলেন একে অপরের কাছাকাছি নানা ভাষায়। ইবন কাসীর আবুল আলিয়ার কথা আনেন: নবীগণ, রাসূলগণ আর আল-বায়ান, অর্থাৎ সুস্পষ্ট বর্ণনা। তাবারী বলেন, আমার পথের সুস্পষ্ট বর্ণনা, আর আমার সৃষ্টির জন্য আমি যে দীন বেছে নিই তার বর্ণনা। কুরতুবী শব্দটির ব্যাখ্যা দেন সঠিক দিশা ও সত্য কথা বলে। তারপর বলেন, পরের অংশের হুদায়া, আমার হিদায়াত, মানে রাসূলগণ ও কিতাবসমূহ। বাগাভী বলেন কিতাব ও রাসূল। আর মুয়াসসার হিদায়াতের পাশে রাখে বায়ানকে, অর্থাৎ পথনির্দেশ ও সুস্পষ্ট ব্যাখ্যা।"
+          },
+          {
+            "en": "As-Sa'di spells out the content most fully. Allah would send down books and send messengers who make clear the straight path that leads to Him and to His Garden, and who warn against this clear enemy. Read that way, the two halves of the verse belong together. The enmity is announced, and the guidance that comes after it includes a warning about the very enemy just named. Whoever goes down is not left to find the danger alone.",
+            "bn": "বিষয়বস্তুটা সবচেয়ে বিস্তারিত খুলে বলেন সা'দী। আল্লাহ কিতাব নাযিল করবেন, রাসূল পাঠাবেন। তাঁরা সেই সরল পথ স্পষ্ট করে দেখাবেন, যা আল্লাহর কাছে আর তাঁর জান্নাতে পৌঁছে দেয়। আর তাঁরা সতর্ক করবেন এই প্রকাশ্য শত্রু সম্পর্কে। এভাবে পড়লে আয়াতের দুই অংশ একে অপরের সঙ্গে জোড়া লাগে। শত্রুতার ঘোষণা এসেছে, আর তার পরে যে হিদায়াত আসে, তার ভেতরেই আছে ঠিক সেই শত্রু সম্পর্কে সতর্কবাণী, যার নাম এইমাত্র নেওয়া হলো। যে নামছে, তাকে বিপদ একা একা আবিষ্কার করতে ছেড়ে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Following Without Swerving",
+          "bn": "বাঁক না নিয়ে অনুসরণ"
+        },
+        "p": [
+          {
+            "en": "Fa-mani ttaba'a hudaya: whoever follows My guidance. Huda is now a possession, My guidance. At-Tabari describes the follower in three steps: he follows that clear statement of Mine, acts on it and does not swerve from it. The Muyassar also joins following to doing: whoever follows My guidance and My clear explanation and acts on them. As-Sa'di puts it in terms of command and prohibition: whoever follows it follows what he was commanded and avoids what he was forbidden. In all three, following is something done, not merely agreed to.",
+            "bn": "ফামানিত্তাবাআ হুদায়া: যে আমার হিদায়াত মেনে চলে। এবার হিদায়াতের গায়ে লেগেছে মালিকানার চিহ্ন: আমার হিদায়াত। তাবারী অনুসরণকারীকে বর্ণনা করেন তিন ধাপে: সে আমার সেই সুস্পষ্ট বর্ণনা মেনে চলে, তার ওপর আমল করে, আর তা থেকে বাঁক নেয় না। মুয়াসসারও মেনে চলার সঙ্গে কাজকে জুড়ে দেয়: যে আমার হিদায়াত ও আমার বায়ান মেনে চলে এবং দুটোর ওপর আমল করে। সা'দী কথাটা বলেন আদেশ ও নিষেধের ভাষায়: যে তা মেনে চলে, সে আদিষ্ট কাজ করে আর নিষিদ্ধ কাজ থেকে দূরে থাকে। তিনজনের কাছেই অনুসরণ মানে করে দেখানো, শুধু মুখে সায় দেওয়া নয়।"
+          },
+          {
+            "en": "As-Sa'di then defines the following itself. Following guidance, he writes, is affirming the report without countering it with doubts, and obeying the command without countering it with desire. The guidance brings two kinds of thing, reports to believe and commands to carry out, and each has its own counterweight. A report can be met with a doubt raised to cancel it; a command can be met with a want that pulls the other way. To follow is to let neither win.",
+            "bn": "এরপর সা'দী অনুসরণের সংজ্ঞা দেন। তিনি লেখেন, হিদায়াত মেনে চলা মানে খবরকে সত্য বলে মেনে নেওয়া, সন্দেহ দিয়ে তার মোকাবিলা না করে। আর আদেশ পালন করা, প্রবৃত্তির চাওয়া দিয়ে তার মোকাবিলা না করে। হিদায়াত দুই রকম জিনিস নিয়ে আসে: বিশ্বাস করার মতো খবর আর পালন করার মতো আদেশ। দুটোরই আলাদা প্রতিপক্ষ আছে। খবরের সামনে দাঁড়াতে পারে তাকে বাতিল করার জন্য তোলা সন্দেহ। আদেশের সামনে দাঁড়াতে পারে উল্টো দিকে টানা কোনো কামনা। অনুসরণ মানে এদের কোনোটাকেই জিততে না দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Denials, Two Worlds",
+          "bn": "দুই না, দুই জগৎ"
+        },
+        "p": [
+          {
+            "en": "Fa-la yadillu wa la yashqa: he will not go astray and will not be wretched. Several commentators divide the two denials between the two lives. Ibn Kathir quotes Ibn Abbas (RA): he will not go astray in this world and will not be wretched in the Hereafter. At-Tabari explains the first as not slipping from the highway of truth, being rightly directed and guided in this world, and the second as not being wretched in the Hereafter through Allah's punishment, because Allah admits him to the Garden and saves him from His punishment. The Muyassar reads it the same way.",
+            "bn": "ফালা ইয়াদিল্লু ওয়ালা ইয়াশকা: সে পথ হারাবে না, দুর্ভাগাও হবে না। কয়েকজন তাফসীরকার দুটি না-কে দুই জীবনে ভাগ করে দেন। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথা আনেন: সে দুনিয়ায় পথ হারাবে না, আখিরাতে দুর্ভাগা হবে না। তাবারী প্রথমটির ব্যাখ্যা দেন সত্যের রাজপথ থেকে সরে না যাওয়া হিসেবে, অর্থাৎ দুনিয়ায় সে সঠিক দিশা পায়, হিদায়াত পায়। আর দ্বিতীয়টি হলো আখিরাতে আল্লাহর শাস্তিতে দুর্ভাগা না হওয়া, কারণ আল্লাহ তাকে জান্নাতে প্রবেশ করান এবং তাঁর আযাব থেকে বাঁচান। মুয়াসসারও একইভাবে পড়ে।"
+          },
+          {
+            "en": "As-Sa'di does not divide them. Whoever follows the guidance, he says, does not go astray in this world or in the Hereafter, and is not wretched in either; he is guided to a straight path in both, and in the Hereafter he has happiness and safety. He then cites 2:38, where the same condition ends differently: no fear will be on them, nor will they grieve. Set side by side as he sets them, that verse removes fear and grief from the follower, and this one removes straying and wretchedness.",
+            "bn": "সা'দী দুটোকে ভাগ করেন না। তাঁর কথায়, যে হিদায়াত মেনে চলে, সে দুনিয়াতেও পথ হারায় না, আখিরাতেও না। দুর্ভাগাও হয় না কোনোটিতে। বরং দুই জগতেই সে সরল পথের দিশা পায়, আর আখিরাতে তার জন্য আছে সৌভাগ্য ও নিরাপত্তা। এরপর তিনি ২:৩৮ আয়াত উদ্ধৃত করেন, যেখানে একই শর্ত শেষ হয়েছে ভিন্ন কথায়: তাদের কোনো ভয় থাকবে না, তারা দুঃখও পাবে না। তিনি যেভাবে দুটোকে পাশাপাশি রাখেন, তাতে ওই আয়াত অনুসরণকারীর ভয় ও দুঃখ দূর করে, আর এই আয়াত দূর করে পথ হারানো ও দুর্ভাগ্য।"
+          },
+          {
+            "en": "Both readings are kept here. The second verb also closes a circle in the passage. In 20:117 the warning was that the enemy must not drive the two out of the Garden, fa-tashqa, so that you suffer. Here the same root returns in the negative, la yashqa, now tied not to staying in the Garden but to following the guidance on the earth.",
+            "bn": "এখানে দুটো পাঠই রাখা হলো। দ্বিতীয় ক্রিয়াটি এ অংশে একটা বৃত্তও পূর্ণ করে। ২০:১১৭ আয়াতে সতর্কবাণী ছিল, শত্রু যেন তোমাদের দুজনকে জান্নাত থেকে বের করে না দেয়, ফাতাশকা, তাহলে তুমি কষ্টে পড়বে। এখানে একই ধাতু ফিরে এসেছে না-বাচক রূপে, লা ইয়াশকা। তবে এবার তা বাঁধা জান্নাতে থেকে যাওয়ার সঙ্গে নয়, জমিনে হিদায়াত মেনে চলার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Abbas on the Reader",
+          "bn": "পাঠক নিয়ে ইবন আব্বাসের কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries a saying of Ibn Abbas (RA) that ties the verse to the Qur'an. Through 'Amr ibn Qays al-Mula'i from 'Ikrima, Ibn Abbas said: \"Allah has guaranteed to whoever reads the Qur'an and follows what is in it that he will not go astray in this world and will not be wretched in the Hereafter\" (our translation). Then he recited this verse. At-Tabari gives a second route through al-Mula'i with similar wording, and a third through 'Amr ibn Qays from an unnamed man, from Ibn Abbas.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ)-এর একটি উক্তি আনেন, যা আয়াতটিকে কুরআনের সঙ্গে বেঁধে দেয়। আমর ইবন কায়স আল-মুলাঈর সূত্রে ইকরিমা থেকে ইবন আব্বাস বলেন: \"যে কুরআন পড়ে এবং তাতে যা আছে তা মেনে চলে, আল্লাহ তার জন্য দায়িত্ব নিয়েছেন যে সে দুনিয়ায় পথ হারাবে না এবং আখিরাতে দুর্ভাগা হবে না\" (আমাদের অনুবাদ)। তারপর তিনি এই আয়াত তিলাওয়াত করেন। তাবারী আল-মুলাঈর মাধ্যমে আরেকটি সূত্র দেন কাছাকাছি শব্দে। তৃতীয় সূত্রটি আমর ইবন কায়স থেকে, তিনি এক নাম-না-জানা ব্যক্তি থেকে, তিনি ইবন আব্বাস থেকে।"
+          },
+          {
+            "en": "A fourth route, through Sa'id ibn Jubayr, has a different ending: whoever reads the Qur'an and follows what is in it, Allah protects him from straying and shields him, and the narrator adds, I think he said, from the terror of the Day of Resurrection. Al-Baghawi gives Sa'id ibn Jubayr's version as Allah shielding him on that Day from an evil reckoning, and a further version through ash-Sha'bi: Allah has given the follower of the Qur'an protection from straying in this world and being wretched in the Hereafter. Al-Qurtubi relays both wordings without chains.",
+            "bn": "সাঈদ ইবন জুবাইরের মাধ্যমে আসা চতুর্থ সূত্রের শেষটা ভিন্ন: যে কুরআন পড়ে এবং তাতে যা আছে তা মেনে চলে, আল্লাহ তাকে পথভ্রষ্টতা থেকে রক্ষা করেন এবং বাঁচিয়ে রাখেন। বর্ণনাকারী এখানে যোগ করেন, আমার ধারণা তিনি বলেছিলেন, কিয়ামতের দিনের বিভীষিকা থেকে। বাগাভী সাঈদ ইবন জুবাইরের বর্ণনা দেন এভাবে: সেদিন আল্লাহ তাকে মন্দ হিসাব থেকে বাঁচাবেন। শা'বীর মাধ্যমে তিনি আরেকটি দেন: কুরআনের অনুসারীকে আল্লাহ আশ্রয় দিয়েছেন, দুনিয়ায় পথ হারানো আর আখিরাতে দুর্ভাগা হওয়া থেকে। কুরতুবী দুটি ভাষ্যই আনেন, সূত্র ছাড়া।"
+          },
+          {
+            "en": "Two things should be kept clear. This is the saying of a Companion, Ibn Abbas (RA), not words of the Prophet ﷺ. Its point is to name what the guidance in the verse looks like for a later reader: the Qur'an, read and followed. Beyond these reports of Ibn Abbas, none of the tafsirs fetched here attaches a sound hadith of the Prophet ﷺ to this verse, so none is cited.",
+            "bn": "দুটি কথা পরিষ্কার রাখা দরকার। এটি একজন সাহাবি ইবন আব্বাস (রাঃ)-এর উক্তি, নবী ﷺ-এর বাণী নয়। এর কাজ হলো পরবর্তী যুগের পাঠকের জন্য আয়াতের হিদায়াত দেখতে কেমন, তার নাম বলে দেওয়া: কুরআন, যা পড়া হয় এবং মেনে চলা হয়। ইবন আব্বাসের এই বর্ণনাগুলোর বাইরে এখানে সংগ্রহ করা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lamp for the Road Down",
+          "bn": "নিচের পথের প্রদীপ"
+        },
+        "p": [
+          {
+            "en": "Some care is owed in reading this verse. Adam (AS) is spoken of here only as Allah speaks of him, and in Ta-Ha the words about his Lord choosing him come first. The enmity the verse announces is the enmity the text describes, between the line of Adam and Iblis with his line, or as the commentators variously name it. It licenses nothing against any living person or community, and no reader may use it to name a neighbour, a family or a people as the enemy it means.",
+            "bn": "এ আয়াত পড়তে কিছুটা সাবধানতা দরকার। এখানে আদম (আঃ)-এর কথা বলা হয়েছে কেবল সেভাবে, যেভাবে আল্লাহ তাঁর কথা বলেছেন। আর সূরা ত্বা-হায় তাঁর রব তাঁকে বেছে নেওয়ার কথা এসেছে আগে। আয়াত যে শত্রুতার ঘোষণা দেয়, তা সেই শত্রুতা যা আয়াতের ভাষ্যে আছে: আদমের বংশ আর ইবলীস ও তার বংশের মাঝে, কিংবা তাফসীরকারেরা যেভাবে ভিন্ন ভিন্ন নাম দিয়েছেন। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রতিবেশী, পরিবার বা কোনো জাতিকে আয়াতের সেই শত্রু বলে দাগিয়ে দেওয়ার অধিকার কোনো পাঠকের নেই।"
+          },
+          {
+            "en": "What the verse offers is a way of carrying the descent. Everyone who reads it lives on the earth it speaks of, with the enemy it names and the guidance it promises. The promise asks for following, and as-Sa'di's two counterweights make that concrete. When a verse reports something hard to accept, do I take it as true, or reach for a doubt to set against it? When a command cuts across what I want, do I obey, or let the want argue it down? The lamp has already come; the walking is left to us.",
+            "bn": "আয়াতটি দেয় নামার পরের পথটা বয়ে নেওয়ার উপায়। যে-ই এটা পড়ে, সে বাস করে সেই জমিনে, যার কথা আয়াত বলছে, সেই শত্রুর সঙ্গে যার নাম সে নিয়েছে, আর সেই হিদায়াতের প্রতিশ্রুতি নিয়ে যা সে দিয়েছে। প্রতিশ্রুতির শর্ত অনুসরণ, আর সা'দীর দুই প্রতিপক্ষের কথা সেটাকে হাতে-কলমে বুঝিয়ে দেয়। কোনো আয়াত যখন এমন খবর দেয় যা মানতে কষ্ট হয়, আমি কি তা সত্য বলে নিই, নাকি তার বিপক্ষে কোনো সন্দেহ খুঁজে আনি? কোনো আদেশ যখন আমার চাওয়ার পথ আটকায়, আমি কি মেনে নিই, নাকি চাওয়াটাকে দিয়ে আদেশকে হারিয়ে দিই? প্রদীপ তো এসে গেছে। হাঁটার কাজটা আমাদের।"
+          }
+        ]
+      }
+    ]
+  },
   "20:124": {
     "sections": [
       {
