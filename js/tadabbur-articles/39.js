@@ -2587,6 +2587,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Rest of the Sentence",
+          "bn": "বাক্যের বাকি অংশ"
+        },
+        "p": [
+          {
+            "en": "Verse 39:39 ends on a promise that still lacks its object: fa-sawfa ta'lamun, so you will come to know. Verse 39:40 supplies it in eight Arabic words: man ya'tihi 'adhabun yukhzihi wa yahillu 'alayhi 'adhabun muqim: to whom a punishment comes that disgraces him, and on whom a lasting punishment descends. The same eight words close the reply of Nuh (AS) to the mocking chiefs at 11:39. How the commentators divide the two punishments between this world and the next is set out under 39:39; here the reading stays with the words.",
+            "bn": "৩৯:৩৯ আয়াত শেষ হয় এমন এক প্রতিশ্রুতিতে, যার বিষয়টা তখনো বলা হয়নি: ফাসাওফা তা'লামূন, অচিরেই তোমরা জানতে পারবে। কী জানবে, তা বলে দেয় ৩৯:৪০, আটটি আরবি শব্দে: মান ইয়া'তীহি 'আযাবুন ইউখযীহি ওয়া ইয়াহিল্লু 'আলাইহি 'আযাবুন মুকীম। কার কাছে আসে এমন শাস্তি যা তাকে লাঞ্ছিত করে, আর কার উপর নেমে আসে স্থায়ী শাস্তি। নূহ (আঃ) ঠাট্টাকারী সর্দারদের যে জবাব দিয়েছিলেন, ১১:৩৯ আয়াতে সেই জবাবও শেষ হয় হুবহু এই আটটি শব্দে। দুটি শাস্তিকে তাফসীরকারেরা দুনিয়া আর আখিরাতে কীভাবে ভাগ করেছেন, সে আলোচনা ৩৯:৩৯-এর অধীনে আছে। এখানে আমরা থাকব শব্দগুলোর সঙ্গেই।"
+          },
+          {
+            "en": "Read slowly, the verse falls into two matching halves. The noun 'adhab, punishment, comes twice, and both times without the article: a punishment, not the punishment. Each time it takes its own verb and its own description. The first comes, ya'tihi, and is described by what it does to whoever it reaches: yukhzihi, it disgraces him. The second descends, yahillu 'alayhi, and is described by how long it stays: muqim. Nothing in the first half speaks of duration, and nothing in the second speaks of disgrace. The glosses below keep to that division.",
+            "bn": "ধীরে পড়লে আয়াতটি দুটি মেলানো ভাগে ভাগ হয়ে যায়। 'আযাব, অর্থাৎ শাস্তি, শব্দটি এসেছে দুবার, আর দুবারই তার আগে 'আল' নেই: বলা হয়েছে 'এক শাস্তি', 'সেই শাস্তি' নয়। প্রতিবার তার সঙ্গে আছে আলাদা ক্রিয়া, আলাদা পরিচয়। প্রথমটি আসে, ইয়া'তীহি, আর তাকে চেনানো হয়েছে সে যার কাছে পৌঁছায় তার সঙ্গে কী করে তা দিয়ে: ইউখযীহি, তাকে লাঞ্ছিত করে। দ্বিতীয়টি নেমে আসে, ইয়াহিল্লু 'আলাইহি, আর তাকে চেনানো হয়েছে সে কতকাল থাকে তা দিয়ে: মুকীম, স্থায়ী। প্রথম ভাগে সময়ের কোনো কথা নেই, দ্বিতীয় ভাগে নেই লাঞ্ছনার কথা। নিচের ব্যাখ্যাগুলো এই ভাগ মেনেই চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once Already in This Surah",
+          "bn": "এ সূরাতেই আগে একবার"
+        },
+        "p": [
+          {
+            "en": "Az-Zumar has drawn this picture once before, about other people. In 39:25 those before them denied, fa-atahumu l-'adhabu min haythu la yash'urun: and the punishment came to them from where they did not perceive. The verb is the same, ata, to come to. In 39:26 Allah made them taste al-khizy, disgrace, the noun behind yukhzihi, fi l-hayati d-dunya, in the life of this world, and the verse goes on: the punishment of the Hereafter is greater. A disgrace in this world first, then a heavier punishment beyond it: the division most of the commentaries give 39:40 runs in the same order.",
+            "bn": "এই ছবি সূরা যুমার আগেও একবার এঁকেছে, অন্য লোকদের নিয়ে। ৩৯:২৫ আয়াতে আছে, তাদের আগের লোকেরাও অস্বীকার করেছিল, ফাআতাহুমুল 'আযাবু মিন হাইসু লা ইয়াশ'উরূন: ফলে এমন দিক থেকে তাদের কাছে শাস্তি এসেছিল, যা তারা টেরও পায়নি। ক্রিয়াটি একই, আতা, কাছে আসা। ৩৯:২৬ আয়াতে আল্লাহ তাদের আল-খিযই, অর্থাৎ লাঞ্ছনার স্বাদ দিয়েছিলেন, ফিল হায়াতিদ দুনইয়া, দুনিয়ার জীবনে। ইউখযীহি এই শব্দেরই ক্রিয়া। আয়াতটি এরপর বলে: আর আখিরাতের শাস্তি আরও বড়। আগে দুনিয়ার লাঞ্ছনা, তারপর তার চেয়ে ভারী শাস্তি। বেশিরভাগ তাফসীর ৩৯:৪০-কে যেভাবে ভাগ করে, তার ক্রমও এই।"
+          },
+          {
+            "en": "Verse 39:26 ends law kanu ya'lamun, if only they knew. Thirteen verses later the Prophet ﷺ is told to say to his own people fa-sawfa ta'lamun, you will come to know. The earlier peoples are spoken about as absent, their story already finished. The listeners of 39:39 are addressed face to face, and their outcome still lies ahead. What the surah first told as a story about others it now turns into a warning to those present, in nearly the same words: a punishment that comes, a disgrace, and something greater or lasting beyond it.",
+            "bn": "৩৯:২৬ শেষ হয় লাও কানূ ইয়া'লামূন দিয়ে: হায়, তারা যদি জানত! তেরো আয়াত পরে নবী ﷺ-কে বলা হয় নিজের কওমকে বলতে: ফাসাওফা তা'লামূন, অচিরেই তোমরা জানতে পারবে। আগের জাতিগুলোর কথা এসেছে অনুপস্থিত লোকদের কথা হিসেবে, তাদের কাহিনি শেষ হয়ে গেছে। কিন্তু ৩৯:৩৯-এর শ্রোতাদের সঙ্গে কথা হচ্ছে মুখোমুখি, আর তাদের পরিণতি এখনো সামনে। যা প্রথমে অন্যদের কাহিনি হয়ে এসেছিল, সূরাটি এখন তাকেই সামনে থাকা মানুষদের জন্য সতর্কবাণী বানায়, প্রায় একই শব্দে: যে শাস্তি আসে, লাঞ্ছনা, আর তার পরে আরও বড় বা স্থায়ী কিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words for Lowering",
+          "bn": "নিচু করার দুই শব্দ"
+        },
+        "p": [
+          {
+            "en": "Yukhzihi: it disgraces him. At-Tabari restates the clause before glossing it, and his restatement makes clear what does the disgracing: ma atahu min dhalika l-'adhab, whatever of that punishment comes to him. Then he explains the verb with two others, ya'ni yudhilluhu wa yuhinuh: that is, it abases him and humiliates him. Al-Qurtubi gives the same pair in the reverse order, yuhinuhu wa yudhilluh. The Muyassar keeps one of the two, 'adhabun yuhinuh, a punishment that humiliates him, and says where: fi l-hayati d-dunya, in the life of this world.",
+            "bn": "ইউখযীহি: তাকে লাঞ্ছিত করে। তাবারী ব্যাখ্যার আগে বাক্যটি নিজের ভাষায় আবার বলেন, আর তাতে পরিষ্কার হয়ে যায় কোন জিনিসটা তাকে লাঞ্ছিত করে: মা আতাহু মিন যালিকাল 'আযাব, সেই শাস্তির যতটুকু তার কাছে আসে। তারপর ক্রিয়াটির ব্যাখ্যা দেন আরও দুটি ক্রিয়া দিয়ে: ইয়া'নী ইউযিল্লুহু ওয়া ইউহীনুহ, অর্থাৎ তাকে হীন করে, অপদস্থ করে। কুরতুবী একই জোড়া আনেন উল্টো ক্রমে: ইউহীনুহু ওয়া ইউযিল্লুহ। মুয়াসসার দুটির একটি রাখে, 'আযাবুন ইউহীনুহ, এমন শাস্তি যা তাকে অপদস্থ করে, আর জায়গাটাও বলে দেয়: ফিল হায়াতিদ দুনইয়া, দুনিয়ার জীবনে।"
+          },
+          {
+            "en": "Dhull and hawan, the nouns behind those two verbs, both name a fall in standing: being made low, and being held of little worth. Neither is a word for pain as such. That suits the people the verse first addressed. In 39:36 they had tried to frighten the Prophet ﷺ with their gods, sure of where strength lay. The first outcome the verse names for whoever it reaches is not injury but lowering, the loss of exactly the standing that such confidence takes for granted.",
+            "bn": "ওই দুই ক্রিয়ার মূলে আছে যুল্ল আর হাওয়ান। দুটোই মর্যাদা থেকে পড়ে যাওয়ার নাম: নিচু হয়ে যাওয়া, আর তুচ্ছ বলে গণ্য হওয়া। কোনোটাই সরাসরি ব্যথার শব্দ নয়। আয়াতটি প্রথম যাদের শোনানো হয়েছিল, তাদের সঙ্গে এটা খুব মেলে। ৩৯:৩৬ আয়াতে তারা নবী ﷺ-কে নিজেদের দেবতাদের ভয় দেখাতে চেয়েছিল, যেন শক্তি কোথায় আছে তা তারা ভালোই জানে। যার কাছে এ শাস্তি পৌঁছাবে, তার জন্য আয়াতের বলা প্রথম পরিণতি আঘাত নয়, নিচু হওয়া। এমন আত্মবিশ্বাস যে মর্যাদাকে নিশ্চিত ধরে নেয়, কেড়ে নেওয়া হয় ঠিক সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Hunger and the Sword",
+          "bn": "ক্ষুধা আর তলোয়ার দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, as-Sa'di and the Muyassar say where the disgrace falls, in this world, and stop there. At-Tabari, on this verse, does not place it at all. Al-Qurtubi alone says what it consists of. After glossing yukhzihi as yuhinuhu wa yudhilluh, he adds: ay fi d-dunya, wa dhalika bi-l-ju'i wa s-sayf, that is, in this world, and that is by hunger and the sword. The two nouns are his and appear in no other commentary read for this verse, so they stand here under his name.",
+            "bn": "ইবন কাসীর, সা'দী আর মুয়াসসার বলেন লাঞ্ছনা কোথায় নামে, দুনিয়াতে, তারপর থেমে যান। তাবারী এ আয়াতে জায়গাটাই বলেন না। লাঞ্ছনা কী দিয়ে আসে, তা বলেন শুধু কুরতুবী। ইউখযীহি-র ব্যাখ্যা ইউহীনুহু ওয়া ইউযিল্লুহ দেওয়ার পর তিনি যোগ করেন: আই ফিদ দুনইয়া, ওয়া যালিকা বিল জূ'ই ওয়াস সাইফ, অর্থাৎ দুনিয়াতে, আর তা ক্ষুধা ও তলোয়ার দিয়ে। শব্দ দুটি তাঁর নিজের। এ আয়াতের জন্য পড়া অন্য কোনো তাফসীরে এগুলো নেই, তাই এখানে এ দুটি তাঁর নামেই থাকছে।"
+          },
+          {
+            "en": "He names no battle, no year and no famine, and none of the other commentaries read for this verse supplies any, so none is supplied here. What his two words do show is that the disgrace he means is concrete, not a mood. Hunger reaches a people through want, and the sword through defeat, and both come upon them from outside, as the verb ya'tihi, it comes to him, already says. His gloss names kinds of lowering, without recording who suffered them, or when.",
+            "bn": "তিনি কোনো যুদ্ধ, কোনো সাল বা কোনো দুর্ভিক্ষের নাম বলেন না। এ আয়াতের জন্য পড়া অন্য তাফসীরগুলোও কোনো নাম দেয় না, তাই এখানেও কোনো নাম জুড়ে দেওয়া হলো না। তবে তাঁর দুটি শব্দ এটুকু দেখায় যে, তিনি যে লাঞ্ছনার কথা বলছেন তা কেবল মনের অবস্থা নয়, হাতে-কলমে ঘটে যাওয়া কিছু। ক্ষুধা আসে অভাবের পথে, তলোয়ার আসে পরাজয়ের পথে। দুটোই বাইরে থেকে এসে পড়ে, ঠিক যেমন ইয়া'তীহি ক্রিয়াটি বলে: তার কাছে আসে। তাঁর ব্যাখ্যা অপমানের ধরনের নাম দেয়, কিন্তু কারা তা ভোগ করেছিল বা কবে, তা লিখে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Descending, and Never Departing",
+          "bn": "নেমে আসে, আর সরে না"
+        },
+        "p": [
+          {
+            "en": "The second clause changes its verb: wa yahillu 'alayhi, and it descends on him. At-Tabari and al-Baghawi gloss it with the same plainer word, yanzilu 'alayhi, it comes down on him. As-Sa'di and the Muyassar add where: fi l-ukhra, in the other world, and fi l-akhirah, in the Hereafter. Elsewhere the Qur'an uses this verb with 'ala for divine anger. In 20:81 the Children of Israel are told not to transgress, fa-yahilla 'alaykum ghadabi, lest My anger descend on you, and the verse goes on: whoever My anger descends on has fallen.",
+            "bn": "দ্বিতীয় বাক্যাংশে ক্রিয়া বদলে যায়: ওয়া ইয়াহিল্লু 'আলাইহি, আর তার উপর নেমে আসে। তাবারী আর বাগাভী দুজনেই এর ব্যাখ্যায় একই সহজ শব্দ আনেন: ইয়ানযিলু 'আলাইহি, তার উপর অবতীর্ণ হয়। সা'দী আর মুয়াসসার জায়গাটাও বলেন: ফিল উখরা, পরের জগতে, আর ফিল আখিরাহ, আখিরাতে। কুরআনের অন্য জায়গায় 'আলা-সহ এই ক্রিয়া এসেছে আল্লাহর ক্রোধের বেলায়। ২০:৮১ আয়াতে বনী ইসরাঈলকে সীমা ছাড়াতে নিষেধ করা হয়েছে: ফাইয়াহিল্লা 'আলাইকুম গাদাবী, নইলে তোমাদের উপর আমার ক্রোধ নেমে আসবে। আয়াতটি আরও বলে: যার উপর আমার ক্রোধ নেমে আসে, সে তো পড়েই গেল।"
+          },
+          {
+            "en": "Then muqim, lasting, and here the glosses are many and agree. At-Tabari: 'adhabun da'imun la yufariquh, a lasting punishment that does not part from him. Ibn Kathir's Arabic: da'imun mustamirr, la mahida lahu 'anhu, lasting and continuing, with no turning aside from it for him; and he adds, wa dhalika yawma l-qiyamah, and that is on the Day of Resurrection. As-Sa'di and the Muyassar share a pair of verbs: la yahulu 'anhu wa la yazul, it does not shift away from him and does not cease. Al-Baghawi has the single word da'im.",
+            "bn": "এরপর মুকীম, স্থায়ী। এখানে ব্যাখ্যা অনেক, আর সবগুলো একমত। তাবারী: 'আযাবুন দাইমুন লা ইউফারিকুহ, এমন স্থায়ী শাস্তি যা তার থেকে আলাদা হয় না। ইবন কাসীরের আরবি তাফসীর: দাইমুন মুসতামির, লা মাহীদা লাহু 'আনহু, স্থায়ী, চলতেই থাকে, তা থেকে সরে যাওয়ার কোনো পথ তার নেই। তিনি যোগ করেন: ওয়া যালিকা ইয়াওমাল কিয়ামাহ, আর তা কিয়ামতের দিন। সা'দী আর মুয়াসসার একই জোড়া ক্রিয়া আনেন: লা ইয়াহূলু 'আনহু ওয়া লা ইয়াযূল, তার থেকে সরে না, ফুরিয়েও যায় না। বাগাভী বলেন শুধু একটি শব্দ: দাইম।"
+          },
+          {
+            "en": "The glosses look at the word from two sides. At-Tabari, as-Sa'di and the Muyassar describe the punishment: it does not leave him, shift or end. Ibn Kathir describes the person: he has no way of turning aside from it, which the abridged English renders as with no escape. Between them the way out is closed from both directions. The verse's own shape agrees. The first punishment comes and does its work of lowering, and nothing is said of its staying. The second settles, and its one word is about time.",
+            "bn": "ব্যাখ্যাগুলো শব্দটিকে দুই দিক থেকে দেখে। তাবারী, সা'দী আর মুয়াসসার বলেন শাস্তির কথা: তা তাকে ছাড়ে না, সরে না, শেষ হয় না। ইবন কাসীর বলেন মানুষটির কথা: তা থেকে সরে যাওয়ার কোনো পথ তার নেই। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা এসেছে 'পালানোর কোনো উপায় নেই' হিসেবে। দুই দিক থেকেই তাই বেরোনোর পথ বন্ধ। আয়াতের নিজের গঠনও তা-ই বলে। প্রথম শাস্তি আসে, নিচু করার কাজটা করে, আর তার থেকে যাওয়ার কোনো কথা বলা হয় না। দ্বিতীয়টি এসে বসে যায়, আর তাকে দেওয়া একটিমাত্র শব্দই সময় নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Roots, in the Garden",
+          "bn": "জান্নাতেও সেই দুই ধাতু"
+        },
+        "p": [
+          {
+            "en": "The two key words of the second clause meet again elsewhere in the Qur'an, on the other side. In 35:35 the people of the Garden say: al-ladhi ahallana dara l-muqamati min fadlih, who has settled us in the home of lasting stay, out of His bounty. Ahallana comes from the root of yahillu, and al-muqamah from the root of muqim. In 9:21 believers are given good news of gardens, lahum fiha na'imun muqim, in which there is lasting bliss for them: the same word, attached to bliss instead of punishment.",
+            "bn": "দ্বিতীয় বাক্যাংশের মূল দুটি শব্দ কুরআনের অন্য জায়গায় আবার দেখা দেয়, তবে উল্টো দিকে। ৩৫:৩৫ আয়াতে জান্নাতবাসীরা বলেন: আল্লাযী আহাল্লানা দারাল মুকামাতি মিন ফাদলিহ, যিনি নিজ অনুগ্রহে আমাদের স্থায়ী আবাসে এনে নামিয়েছেন। আহাল্লানা এসেছে ইয়াহিল্লু-র ধাতু থেকে, আর আল-মুকামাহ এসেছে মুকীম-এর ধাতু থেকে। ৯:২১ আয়াতে মুমিনদের এমন জান্নাতের সুসংবাদ দেওয়া হয়েছে, লাহুম ফীহা না'ঈমুন মুকীম, যেখানে তাদের জন্য আছে স্থায়ী সুখ। শব্দটি একই, শুধু তা শাস্তির বদলে জুড়েছে সুখের সঙ্গে।"
+          },
+          {
+            "en": "No commentary read for this verse draws this connection, so it is offered as the Qur'an's own wording and nothing more. Still, it sharpens what muqim means. Lasting is not a punishment in itself; the Garden is described with the same word. What makes the end of 39:40 so heavy is the thing that lasts. The same permanence is the joy of one dwelling and the weight of the other. And the people of the Garden credit their settling there to Him: min fadlih, out of His bounty.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর এই যোগসূত্র টানেনি। তাই এটুকু কেবল কুরআনের নিজের শব্দ হিসেবেই রাখা হলো, এর বেশি কিছু নয়। তবু এতে মুকীম শব্দের অর্থ আরও স্পষ্ট হয়। স্থায়িত্ব নিজে কোনো শাস্তি নয়, জান্নাতের বর্ণনাতেও একই শব্দ। ৩৯:৪০-এর শেষটা এত ভারী, কারণ সেখানে যা স্থায়ী তা শাস্তি। একই স্থায়িত্ব একটি ঠিকানার আনন্দ, আরেকটির বোঝা। আর জান্নাতবাসীরা সেখানে থাকতে পারাকে তাঁরই দান বলে মানেন: মিন ফাদলিহ, তাঁর অনুগ্রহে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing, Yet Held Back",
+          "bn": "জেনেও আটকে থাকা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his comment with a sentence about the listeners: wa hadha tahdidun 'azimun lahum, this is a great threat to them, wa hum ya'lamuna annahum al-mustahiqquna li-l-'adhabi l-muqim, and they know that they are the ones who deserve the lasting punishment, wa lakinna z-zulma wa l-'inada hala baynahum wa bayna l-iman, but wrongdoing and obstinacy stood between them and faith. The Muyassar, reading 39:39 and 39:40 as one passage, describes the addressees in the same terms: li-qawmika l-mu'anidin, to your obstinate people.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন শ্রোতাদের নিয়ে একটি বাক্যে: ওয়া হাযা তাহদীদুন 'আযীমুন লাহুম, এটি তাদের জন্য কঠিন হুঁশিয়ারি; ওয়া হুম ইয়া'লামূনা আন্নাহুমুল মুসতাহিক্কূনা লিল 'আযাবিল মুকীম, আর তারা জানে যে স্থায়ী শাস্তির উপযুক্ত তারাই; ওয়া লাকিন্নায যুলমা ওয়াল 'ইনাদা হালা বাইনাহুম ওয়া বাইনাল ঈমান, কিন্তু যুলুম আর জেদ তাদের ও ঈমানের মাঝখানে আড়াল হয়ে দাঁড়িয়েছে। মুয়াসসার ৩৯:৩৯ আর ৩৯:৪০-কে একটি অংশ হিসেবে পড়ে, আর শ্রোতাদের পরিচয়ও দেয় একই সুরে: লিকাওমিকাল মু'আনিদীন, তোমার জেদি কওমকে।"
+          },
+          {
+            "en": "Set beside the verse, as-Sa'di's sentence is pointed. Verse 39:39 promises that they will come to know; as-Sa'di says they already know that they deserve what it names. What is missing in his account is not information. It is yielding to what is known, and two things block it: zulm, wrongdoing, and 'inad, stubborn refusal. That is why the verse is a threat and not a further proof. Argument can meet ignorance. Against refusal that knows what it refuses, the verse sets the outcome itself, and an outcome needs no debate.",
+            "bn": "আয়াতের পাশে রাখলে সা'দীর কথাটা তীক্ষ্ণ হয়ে ওঠে। ৩৯:৩৯ আয়াত বলে, তারা জানতে পারবে। আর সা'দী বলেন, আয়াত যার কথা বলছে, তার উপযুক্ত যে তারাই, তা তারা আগে থেকেই জানে। তাঁর কথায় ঘাটতিটা তথ্যের নয়, যা জানা আছে তা মেনে নেওয়ার। সেই মেনে নেওয়ায় বাধা দুটি জিনিস: যুলুম, অর্থাৎ অন্যায়, আর 'ইনাদ, অর্থাৎ গোঁ ধরে অস্বীকার। এ কারণেই আয়াতটি হুঁশিয়ারি, নতুন কোনো প্রমাণ নয়। অজ্ঞতার জবাব যুক্তি দিয়ে দেওয়া যায়। কিন্তু যে অস্বীকার জেনেশুনেই অস্বীকার করে, তার সামনে আয়াতটি রাখে পরিণতিকেই, আর পরিণতির জন্য তর্কের দরকার হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Left Unwritten",
+          "bn": "যে নাম লেখা হয়নি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names no one. Its man, whoever, is never filled in inside the verse, and none of the commentaries read for it puts a person's name there. It records what the Prophet ﷺ was told to say to the idolaters of his own people, and it describes what the text describes. It licenses nothing against any living person or community. It gives no reader the right to point at any person, group or event of today and say: this is that disgrace, or that is who the lasting punishment will descend on.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কারও নাম নেয় না। এর 'মান', অর্থাৎ 'যে', আয়াতের ভেতরে কোথাও পূরণ করা হয়নি, আর এ আয়াতের জন্য পড়া কোনো তাফসীরও সেখানে কোনো মানুষের নাম বসায়নি। নবী ﷺ-কে তাঁর নিজের কওমের মুশরিকদের যা বলতে বলা হয়েছিল, আয়াতটি তা-ই জানায়, আর পাঠ্য যতটুকু বর্ণনা করে, ততটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো মানুষ, দল বা ঘটনার দিকে আঙুল তুলে কোনো পাঠক বলতে পারে না: এই সেই লাঞ্ছনা, কিংবা ওর উপরই নামবে স্থায়ী শাস্তি।"
+          },
+          {
+            "en": "The next verse makes the same point from the other side. In 39:41 the Prophet ﷺ is told that the Book was sent down to him li-n-nas, for the people, in truth, and that he is not a wakil over them, not their guardian. If the Messenger ﷺ is not made guardian over where people end, no reader is made judge of it. None of the commentaries read for 39:40 attaches a hadith to it, and none reports an occasion of revelation for it or speaks of its abrogation.",
+            "bn": "পরের আয়াত একই কথা বলে অন্য দিক থেকে। ৩৯:৪১ আয়াতে নবী ﷺ-কে বলা হয়েছে, কিতাবটি তাঁর উপর নাযিল হয়েছে লিন নাস, মানুষের জন্য, সত্যসহ, আর তিনি তাদের উপর ওয়াকীল নন, অর্থাৎ তাদের দায়িত্ব তাঁর হাতে দেওয়া হয়নি। মানুষ শেষে কোথায় গিয়ে পৌঁছাবে, তার দায়িত্ব যখন রসূল ﷺ-কেই দেওয়া হয়নি, তখন কোনো পাঠককেও তার বিচারক বানানো হয়নি। ৩৯:৪০-এর জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। কোনোটিতে এর নাযিলের প্রেক্ষাপটের কথা নেই, মানসূখ হওয়ার কথাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refuge Asked Ahead of Time",
+          "bn": "আগেভাগেই আশ্রয় চাওয়া"
+        },
+        "p": [
+          {
+            "en": "The abridged English of Ibn Kathir closes its comment on this verse with a sentence of its own: We seek refuge with Allah from that. The warning ends in a request, and the Qur'an teaches the same request in its own words. In 3:192 the believers pray: Our Lord, whoever You admit to the Fire, faqad akhzaytah, You have disgraced him, from the root of yukhzihi. Two verses later, in 3:194, they ask: wa la tukhzina yawma l-qiyamah, and do not disgrace us on the Day of Resurrection. Ibrahim (AS) asks the same for himself in 26:87.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ আয়াতের আলোচনা শেষ করে নিজের একটি বাক্যে: আমরা এ থেকে আল্লাহর আশ্রয় চাই। সতর্কবাণী এভাবে শেষ হয় এক প্রার্থনায়, আর সেই প্রার্থনা কুরআন নিজের ভাষাতেই শেখায়। ৩:১৯২ আয়াতে মুমিনদের দোয়া: হে আমাদের রব, যাকে তুমি আগুনে প্রবেশ করাবে, ফাকাদ আখযাইতাহ, তাকে তো তুমি লাঞ্ছিত করলে। শব্দটি ইউখযীহি-র ধাতু থেকেই। দুই আয়াত পরে, ৩:১৯৪ আয়াতে, তারা চায়: ওয়া লা তুখযিনা ইয়াওমাল কিয়ামাহ, কিয়ামতের দিন আমাদের লাঞ্ছিত করো না। ইবরাহীম (আঃ) ২৬:৮৭ আয়াতে নিজের জন্য একই কথা চেয়েছেন।"
+          },
+          {
+            "en": "The Prophet ﷺ made such a request a habit. Sahih al-Bukhari (1377) records from Abu Hurayra that Allah's Messenger ﷺ used to invoke Allah: \"O Allah! I seek refuge with you from the punishment in the grave and from the punishment in the Hell fire and from the afflictions of life and death, and the afflictions of Al-Masih Ad-Dajjal.\" The narration is general, and no commentary read for this verse ties it here. But it shows the stance the verse asks of its hearer: not curiosity about who will be disgraced, but asking, for oneself first, to be kept from what it names.",
+            "bn": "নবী ﷺ নিজেও এমন আশ্রয় চাওয়াকে অভ্যাসে পরিণত করেছিলেন। সহীহ বুখারীতে (১৩৭৭) আবু হুরায়রা (রাঃ) বর্ণনা করেন, রসূলুল্লাহ ﷺ দোয়া করতেন: 'হে আল্লাহ, আমি তোমার কাছে আশ্রয় চাই কবরের শাস্তি থেকে, জাহান্নামের শাস্তি থেকে, জীবন ও মৃত্যুর ফিতনা থেকে, আর মাসীহ দাজ্জালের ফিতনা থেকে।' (আমাদের অনুবাদ) বর্ণনাটি সাধারণ, এ আয়াতের জন্য পড়া কোনো তাফসীর একে এখানে যুক্ত করেনি। তবু আয়াতটি শ্রোতার কাছে যে মনোভাব চায়, এতে তা দেখা যায়। কে লাঞ্ছিত হবে, সে নিয়ে কৌতূহল নয়। বরং আগে নিজের জন্যই চাওয়া, আয়াতটি যা থেকে সাবধান করে তা থেকে যেন রক্ষা পাই।"
+          }
+        ]
+      }
+    ]
+  },
   "39:42": {
     "sections": [
       {

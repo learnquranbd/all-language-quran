@@ -52749,6 +52749,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live now in the praise that closes the Day of Judgement: begin and end your affairs with Allah's praise, and praise Him for His justice as well as His favour.",
     "lessonBn": "বিচারদিবস যে প্রশংসায় শেষ হয়, আজই তার মধ্যে বাঁচুন: নিজের কাজ আল্লাহর প্রশংসা দিয়ে শুরু করুন ও শেষ করুন, আর তাঁর অনুগ্রহের মতো তাঁর ন্যায়বিচারের জন্যও তাঁর প্রশংসা করুন।"
+  },
+  "39:40": {
+    "reflectionEn": "The sentence that opened with 'you will come to know' closes here, on two punishments. One comes to a person and brings him low. The other comes down on him and stays, and never leaves. The verse names no one. It does not say who will be disgraced, only that someone will be, and that the knowing will come. So it reads less like a verdict on other people than like a question put to whoever hears it. A disgrace in this world, however heavy, comes to an end. A punishment that stays has no end. Which do I fear more: being lowered before people, or what does not end? And do I live as though neither could reach me?",
+    "reflectionBn": "'তোমরা জানতে পারবে' বলে যে বাক্যের শুরু, তা এখানে এসে থামে দুটি শাস্তির কথায়। একটি মানুষের কাছে আসে আর তাকে নিচু করে দেয়। অন্যটি তার উপর নেমে আসে, তারপর থেকে যায়, আর কখনো সরে না। আয়াতটি কারও নাম নেয় না। কে লাঞ্ছিত হবে, তা বলে না। শুধু বলে, কেউ হবে, আর জানার সময় আসবে। তাই অন্যদের বিরুদ্ধে রায়ের মতো এটা শোনায় না, বরং যে শুনছে তার দিকেই ফেরানো এক প্রশ্নের মতো শোনায়। দুনিয়ার অপমান যত ভারীই হোক, একদিন তা শেষ হয়। কিন্তু যে শাস্তি থেকে যায়, তার কোনো শেষ নেই। আমি কোনটাকে বেশি ভয় পাই: মানুষের সামনে ছোট হওয়া, নাকি যা কখনো ফুরায় না? আর আমি কি এমনভাবে চলছি, যেন এ দুটোর কোনোটাই আমাকে ছুঁতে পারবে না?",
+    "pointsEn": [
+      "When I hear a warning in the Qur'an, does my mind go first to other people, or to myself?",
+      "Which do I dread more: being shamed in front of people, or a punishment that does not end?",
+      "Is there something I already know to be true, while pride or stubbornness keeps standing between me and it?",
+      "When did I last ask Allah to keep me from disgrace and from the Fire, instead of taking my safety for granted?",
+      "If where my choices lead were shown to everyone tomorrow, which choice would I change today?"
+    ],
+    "pointsBn": [
+      "কুরআনে কোনো সতর্কবাণী শুনলে আমার মন আগে কার দিকে যায়: অন্য মানুষের দিকে, নাকি নিজের দিকে?",
+      "কোনটাকে আমি বেশি ভয় পাই: মানুষের সামনে অপমানিত হওয়া, নাকি এমন শাস্তি যা কখনো শেষ হয় না?",
+      "এমন কোনো সত্য কি আছে যা আমি আগে থেকেই জানি, অথচ অহংকার বা জেদ আমার আর সেই সত্যের মাঝখানে দাঁড়িয়ে আছে?",
+      "শেষ কবে আমি আল্লাহর কাছে লাঞ্ছনা আর জাহান্নাম থেকে আশ্রয় চেয়েছি? নাকি নিজের নিরাপত্তাকে আমি ধরেই নিয়েছি?",
+      "আমার সিদ্ধান্তগুলো শেষে কোথায় গিয়ে পৌঁছায়, তা যদি কাল সবার সামনে খুলে যায়, তবে আজ কোন সিদ্ধান্তটা বদলাতাম?"
+    ],
+    "lessonEn": "Hear the Qur'an's warnings as addressed to yourself: fear the lasting punishment more than any disgrace before people, and ask Allah's protection from both.",
+    "lessonBn": "কুরআনের সতর্কবাণী নিজের দিকে ফিরিয়ে শুনুন: মানুষের সামনে যেকোনো অপমানের চেয়ে স্থায়ী শাস্তিকে বেশি ভয় করুন, আর দুটো থেকেই আল্লাহর আশ্রয় চান।"
   }
 };
 
