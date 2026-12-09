@@ -44199,6 +44199,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Follow the unlettered Prophet ﷺ in what he commands and forbids, honour and support him, and live by the light sent down with him; the written mercy lies there.",
     "lessonBn": "উম্মী নবী ﷺ যা আদেশ করেন আর যা নিষেধ করেন তাতে তাঁর অনুসরণ করুন, তাঁকে সম্মান ও সাহায্য করুন, আর তাঁর সঙ্গে নাযিল হওয়া নূর অনুযায়ী জীবন চালান। লিখে রাখা রহমত সেখানেই।"
+  },
+  "7:161": {
+    "reflectionEn": "They had been shaded, fed and watered in the desert, and now a town lay open before them. The command asked very little: live in it, eat from it wherever you like, and as you pass through the gate, lower your head and ask for your sins to be put down. Forgiveness was promised for that, and more for those who did well. Arrival is when humility is easiest to forget. Success feels earned, and the gate looks like a doorway rather than a threshold. This verse asks me what I say, and how I carry myself, when something I prayed for finally opens. Do I walk in upright and pleased with myself, or bowed, thankful and asking pardon?",
+    "reflectionBn": "মরুভূমিতে তারা মেঘের ছায়া পেয়েছিল, খাবার আর পানি পেয়েছিল। এখন সামনে খোলা একটা জনপদ। আদেশটা খুব বেশি কিছু চায়নি: এখানে বাস কর, যেখানে খুশি খাও, আর দরজা পার হওয়ার সময় মাথা নুইয়ে বল, আমাদের গুনাহ ঝরিয়ে দাও। এর বিনিময়ে ক্ষমার ওয়াদা, আর যারা ভালো কাজ করে তাদের জন্য আরও বেশি। বিনয় সবচেয়ে সহজে হারিয়ে যায় পৌঁছানোর মুহূর্তে। সাফল্যকে তখন নিজের অর্জন মনে হয়, আর দরজাটাকে মনে হয় নিছক ঢোকার পথ, কোনো চৌকাঠ নয়। আয়াতটি আমাকে জিজ্ঞেস করে: যে জিনিসের জন্য এতদিন দোয়া করেছি, তা যখন খুলে যায়, তখন আমার মুখে কী কথা থাকে, আর আমি কীভাবে হাঁটি? মাথা উঁচু করে, নিজের উপর খুশি হয়ে ঢুকি, নাকি মাথা নুইয়ে, শুকরিয়া জানিয়ে, ক্ষমা চাইতে চাইতে?",
+    "pointsEn": [
+      "What door opened for me recently, and did I thank Allah before I told anyone how I managed it?",
+      "When I finally reach something I long asked for, does my asking for forgiveness grow, or fall silent?",
+      "Which simple word of repentance have I been asked for and still not said?",
+      "Where am I eating freely from a provision while forgetting the condition that came with it?",
+      "Do I treat my good deeds as a reason to stop, or as the door through which more is given?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি আমার জন্য কোন দরজা খুলেছে? কীভাবে পেলাম তা কাউকে বলার আগে আমি কি আল্লাহর শুকরিয়া আদায় করেছি?",
+      "বহুদিন ধরে চাওয়া জিনিসটা যখন অবশেষে হাতে আসে, তখন আমার ইস্তিগফার কি বাড়ে, নাকি চুপ হয়ে যায়?",
+      "তওবার কোন সহজ কথাটা বলতে আমাকে বলা হয়েছে, অথচ আমি এখনো মুখে আনিনি?",
+      "কোন রিজিক থেকে আমি মন খুলে খাচ্ছি, অথচ তার সঙ্গে যে শর্ত এসেছিল তা ভুলে বসে আছি?",
+      "নিজের নেক আমলকে আমি কি থেমে যাওয়ার কারণ বানাই, নাকি সেটাকেই দেখি আরও পাওয়ার দরজা হিসেবে?"
+    ],
+    "lessonEn": "When a door opens for you, go through it humbly: thank Allah, admit your sins and ask Him to put them down, for He forgives and gives the doers of good more.",
+    "lessonBn": "আপনার সামনে কোনো দরজা খুললে বিনয়ের সঙ্গে ঢুকুন: আল্লাহর শুকরিয়া আদায় করুন, গুনাহ স্বীকার করুন আর তা ঝরিয়ে দিতে তাঁর কাছে চান। তিনি ক্ষমা করেন, আর সৎকর্মশীলদের আরও বেশি দেন।"
   }
 };
 

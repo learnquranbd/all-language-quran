@@ -12663,6 +12663,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:161": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Favours and the Change",
+          "bn": "অনুগ্রহ আর অবাধ্যতার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Al-A'raf has finished its account of Musa (AS) and turned to his people. 7:159 speaks of a community among them that guides by the truth; 7:160 counts what the rest were given: twelve tribes, twelve springs, cloud, manna and quails. This verse continues the list, a town to live in and food to eat, but adds two conditions, a word and a posture. How the wrongdoers among them changed the word is told in 7:162, not here.",
+            "bn": "মূসা (আঃ)-এর কাহিনি শেষ করে সূরা আ'রাফ এবার তাঁর জাতির দিকে ফিরেছে। ৭:১৫৯ আয়াত বলে, তাদের মধ্যে একদল আছে যারা সত্য দিয়ে পথ দেখায়। ৭:১৬০ আয়াত গুনে দেখায় বাকিরা কী পেয়েছিল: বারোটি গোত্র, বারোটি ঝর্ণা, মেঘের ছায়া, মান্না আর সালওয়া। আমাদের আয়াত সেই তালিকাকেই এগিয়ে নেয়, থাকার জন্য একটা জনপদ আর খাওয়ার জন্য তার ফসল। তবে যোগ করে দুটি শর্ত: একটা কথা আর একটা ভঙ্গি। তাদের যালিমরা সে কথা কীভাবে বদলে ফেলল, তা আছে ৭:১৬২ আয়াতে, এখানে নয়।"
+          },
+          {
+            "en": "At-Tabari reads the verse as part of that record. He takes wa-idh as an instruction to the Prophet ﷺ: remember also, O Muhammad, the error in what these people did, their opposition to their Lord, their disobedience to their prophet Musa (AS), and their changing of the word they were commanded to say. Al-Muyassar opens the same way. So the reader knows the ending before the command is spoken, and can listen to the command for what it asked.",
+            "bn": "তাবারী আয়াতটিকে সেই বিবরণেরই অংশ হিসেবে পড়েন। শুরুর ওয়া ইয শব্দকে তিনি নবী ﷺ-এর প্রতি নির্দেশ ধরেন: হে মুহাম্মাদ, এ লোকদের ভুলের কথাও স্মরণ কর। তারা রবের বিরোধিতা করেছে, নিজেদের নবী মূসা (আঃ)-এর নাফরমানি করেছে, আর যে কথা বলতে আদেশ পেয়েছিল তা পাল্টে দিয়েছে। মুয়াসসারও শুরু করেন একইভাবে। ফলে আদেশটা শোনার আগেই পাঠক পরিণতি জেনে যান, আর আদেশটা আসলে কী চেয়েছিল সেদিকে মন দিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Wordings of One Command",
+          "bn": "এক আদেশের দুই বয়ান"
+        },
+        "p": [
+          {
+            "en": "Al-Baqarah gives the same command at 2:58, in slightly different words. There Allah speaks in the first person, qulna, We said; here the verb is passive, qila lahum, it was said to them. There the command is udkhulu, enter; here it is uskunu, dwell. There they eat raghadan, in abundance; here that word is absent. There the gate precedes the word hitta; here it follows it. There the sins are khatayakum; here they are khati'atikum.",
+            "bn": "সূরা বাকারার ২:৫৮ আয়াতেও একই আদেশ আছে, শব্দে সামান্য তফাত নিয়ে। সেখানে আল্লাহ বলছেন নিজের মুখে, কুলনা, আমি বললাম। এখানে ক্রিয়াটি কর্মবাচ্যে, কীলা লাহুম, তাদের বলা হল। সেখানে আদেশ উদখুলূ, প্রবেশ কর। এখানে উসকুনূ, বাস কর। সেখানে খাওয়ার সঙ্গে আছে রাগাদান, প্রাচুর্যের সঙ্গে। এখানে শব্দটি নেই। সেখানে দরজার কথা আগে, হিত্তা পরে। এখানে উল্টো। সেখানে গুনাহর শব্দ খাতায়াকুম, এখানে খাতীআতিকুম।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse pause on these differences. Al-Qurtubi writes only that the verse was treated in full in al-Baqarah. At-Tabari says he has already given the reports, with the disagreements and the view he holds correct. Ma'arif al-Qur'an points back to its commentary on 2:57 to 2:59. The two wordings can be held side by side; what follows stays with what is said on this verse.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এই পার্থক্য নিয়ে থামেনি। কুরতুবী শুধু লিখেছেন, বাকারায় এর পূর্ণ আলোচনা হয়ে গেছে। তাবারী বলেন, বর্ণনাগুলো তিনি আগেই দিয়েছেন, মতভেদসহ, আর তাঁর কাছে যে মত সঠিক সেটিসহ। মাআরিফুল কুরআনও ২:৫৭ থেকে ২:৫৯ আয়াতের আলোচনার দিকে ফিরিয়ে দেয়। দুটি বয়ান পাশাপাশি রেখে পড়া যায়। সামনের আলোচনা থাকবে এ আয়াতের উপর যা বলা হয়েছে তার মধ্যেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jerusalem, Jericho or Egypt",
+          "bn": "বাইতুল মাকদিস, আরিহা না মিসর"
+        },
+        "p": [
+          {
+            "en": "Which town is hadhihi al-qarya, this town? At-Tabari answers in a short aside: the town of Bayt al-Maqdis. Al-Muyassar says the same, and as-Sa'di names it Iliya', a name Ibn Kathir's reports also attach to Bayt al-Maqdis. Ibn Kathir calls this the sounder of the two views and names those who stated it: as-Suddi, ar-Rabi' ibn Anas, Qatada, Abu Muslim al-Isfahani and others. He sets it beside the command of Musa (AS) in 5:21, to enter the holy land Allah had written for them and not to turn back.",
+            "bn": "হাযিহিল কারইয়া, এই জনপদ, কোনটি? তাবারী ছোট্ট এক বাক্যে বলে দেন: বাইতুল মাকদিসের জনপদ। মুয়াসসারও তাই বলেন, আর সা'দী নাম দেন ইলিয়া। ইবন কাসীরের বর্ণনাতেও ইলিয়া নামটি বাইতুল মাকদিসের সঙ্গে জুড়ে আছে। ইবন কাসীর এ মতকেই দুই মতের মধ্যে বেশি সঠিক বলেন এবং যাঁরা এ কথা বলেছেন তাঁদের নাম দেন: সুদ্দী, রাবী ইবন আনাস, কাতাদা, আবু মুসলিম ইস্পাহানী এবং আরও অনেকে। তিনি এর পাশে রাখেন ৫:২১ আয়াতে মূসা (আঃ)-এর আদেশ: আল্লাহ তোমাদের জন্য যে পবিত্র ভূমি লিখে রেখেছেন, তাতে প্রবেশ কর, পিছু হটো না।"
+          },
+          {
+            "en": "Others, Ibn Kathir reports, said it was Ariha, Jericho, and this is related from Ibn 'Abbas and 'Abd ar-Rahman ibn Zayd. He calls it far-fetched: Jericho was not on their road, since they were making for Bayt al-Maqdis, not Jericho. Further still, in his judgement, is the view that the town was Egypt, which he says ar-Razi relates in his commentary. The disagreement is real, and the preference is Ibn Kathir's own, reached by the route of the journey and by the background in al-Ma'ida.",
+            "bn": "ইবন কাসীর জানান, অন্যরা বলেছেন জনপদটি আরিহা, অর্থাৎ জেরিকো। এ মত ইবন আব্বাস (রাঃ) ও আবদুর রহমান ইবন যায়দ থেকে বর্ণিত। ইবন কাসীর একে দূরবর্তী মত বলেন। কারণ আরিহা তাদের পথে পড়ে না, তারা যাচ্ছিল বাইতুল মাকদিসের দিকে, আরিহার দিকে নয়। তাঁর বিচারে আরও দূরের মত হল, জনপদটি ছিল মিসর। এ মত রাযী তাঁর তাফসীরে উল্লেখ করেছেন বলে তিনি জানান। মতভেদটা সত্যিকারের। কোন মত অগ্রাধিকার পাবে, সে সিদ্ধান্ত ইবন কাসীরের নিজের, যাত্রাপথ আর সূরা মায়িদার পটভূমি দেখে।"
+          },
+          {
+            "en": "He also gives the setting. Coming out of Egypt with Musa (AS), they were commanded to enter the holy land, their inheritance from their father Isra'il, and to fight the disbelieving 'Amaliq who held it. They shrank back, and Allah cast them into the wilderness as a punishment, as al-Ma'ida tells; 5:26 names forty years. In Ibn Kathir's account the town was opened after those years, under Yusha' ibn Nun (AS), on a Friday evening, and he adds, citing no report here, that the sun was held back a little that day.",
+            "bn": "পটভূমিও ইবন কাসীর বলে দেন। মূসা (আঃ)-এর সঙ্গে মিসর থেকে বেরিয়ে আসার পর তাদের আদেশ দেওয়া হয়েছিল পবিত্র ভূমিতে প্রবেশ করতে, যা তাদের পিতা ইসরাঈলের কাছ থেকে পাওয়া উত্তরাধিকার, আর সেখানকার কাফির আমালিকাদের সঙ্গে লড়তে। তারা পিছিয়ে গেল। শাস্তি হিসেবে আল্লাহ তাদের ফেলে দিলেন উদ্ভ্রান্ত ঘোরাঘুরির মরুপ্রান্তরে, যেমন সূরা মায়িদা বলে। ৫:২৬ আয়াতে আছে চল্লিশ বছরের কথা। ইবন কাসীরের বিবরণে সেই বছরগুলো পেরোনোর পর ইউশা ইবন নূন (আঃ)-এর হাতে, এক শুক্রবার বিকেলে, জনপদটি জয় হয়। তিনি এও বলেন যে সেদিন সূর্যকে কিছুক্ষণ থামিয়ে রাখা হয়েছিল, তবে এখানে এর পক্ষে কোনো বর্ণনা উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dwell, and Eat Where You Will",
+          "bn": "বাস কর, যেখানে খুশি খাও"
+        },
+        "p": [
+          {
+            "en": "Uskunu asks for more than entry. As-Sa'di glosses it: enter it so that it becomes a homeland and a dwelling for you. He explains why the permission to eat is so wide: this was a town of many trees and plentiful fruit, where living was easy, and so Allah told them to eat from it wherever they wished. At-Tabari names the food, its fruits, its grains and its plants, and reads haythu shi'tum as anywhere in it you like. Al-Muyassar widens it once more: wherever you wish and whenever you wish.",
+            "bn": "উসকুনূ শুধু ঢোকার আদেশ নয়। সা'দী ব্যাখ্যা করেন: এতে প্রবেশ কর, যাতে এটা তোমাদের দেশ আর বসতি হয়ে যায়। খাওয়ার অনুমতি এত খোলা কেন, তাও তিনি বলেন। জনপদটিতে গাছপালা ছিল অনেক, ফলের প্রাচুর্য ছিল, জীবন ছিল স্বচ্ছন্দ। তাই আল্লাহ বললেন, যেখান থেকে খুশি খাও। তাবারী খাবারের নাম দেন: তার ফল, শস্য আর উদ্ভিদ। হাইসু শি'তুম তাঁর কাছে মানে, এর যে জায়গা থেকে চাও। মুয়াসসার আরও এক ধাপ খুলে দেন: যেখানে খুশি, যখন খুশি।"
+          },
+          {
+            "en": "The order matters. A home is given and its produce opened before anything is asked. Only then come the two requirements, a word to say and a way of walking through the gate. As-Sa'di sums up the exchange: He commanded them to be humble and to ask forgiveness, and promised them for it the forgiving of their sins and reward both now and later.",
+            "bn": "ক্রমটা গুরুত্বপূর্ণ। কিছু চাওয়ার আগেই ঘর দেওয়া হয়েছে, সব ফসল খুলে দেওয়া হয়েছে। তারপরই আসে দুটি শর্ত: একটা কথা বলা, আর দরজা দিয়ে একভাবে হেঁটে যাওয়া। সা'দী এই লেনদেনকে এক কথায় বলেন: আল্লাহ তাদের বিনয়ী হতে আর মাগফিরাত চাইতে আদেশ দিলেন, আর বিনিময়ে ওয়াদা দিলেন গুনাহ মাফের, আর এখনকার ও পরের প্রতিদানের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bowing Through the Gate",
+          "bn": "মাথা নুইয়ে দরজা পেরোনো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains why they were to enter sujjadan: in thanks to Allah for the conquest and help, for their land restored to them and their rescue from the wilderness. The posture itself is disputed. Al-'Awfi relates from Ibn 'Abbas that it meant ruku'an, bowing. Ibn Kathir quotes Ibn Jarir's chain through Sa'id ibn Jubayr to Ibn 'Abbas: bowing, through a small gate. Al-Hakim narrates it through Sufyan, he notes, and so does Ibn Abi Hatim, adding that they went in on their backsides.",
+            "bn": "সুজ্জাদান, অর্থাৎ নত হয়ে প্রবেশ কেন, ইবন কাসীর তার কারণ বলেন: বিজয় ও সাহায্যের জন্য, দেশ ফিরে পাওয়ার জন্য, মরুপ্রান্তরের উদ্ভ্রান্তি থেকে উদ্ধারের জন্য আল্লাহর শুকরিয়া। ভঙ্গিটা ঠিক কী ছিল, তা নিয়ে মতভেদ আছে। আওফী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এর মানে রুকূআন, রুকুর মতো ঝুঁকে। ইবন কাসীর ইবন জারীরের সনদ উদ্ধৃত করেন, সাঈদ ইবন জুবাইরের মাধ্যমে ইবন আব্বাস (রাঃ) পর্যন্ত: ছোট এক দরজা দিয়ে ঝুঁকে ঢোকা। তিনি জানান, হাকিম সুফিয়ানের সূত্রে এটি বর্ণনা করেছেন, ইবন আবী হাতিমও। ইবন আবী হাতিমের বর্ণনায় বাড়তি আছে: তারা ঢুকেছিল নিতম্বের উপর ভর দিয়ে।"
+          },
+          {
+            "en": "Al-Hasan al-Basri took the word literally: they were told to prostrate on their faces as they entered. Ibn Kathir reports that ar-Razi thought this unlikely, and that ar-Razi relates from some that the prostration here means humble submission, since the literal sense cannot be carried out. Al-Muyassar glosses sujjadan as khadi'in, lowly before Allah, and as-Sa'di adds: humbled before His might, thankful for His blessing. Bowing, prostration or humility itself: the commentators set these side by side, and they are left there.",
+            "bn": "হাসান বাসরী শব্দটিকে আক্ষরিক অর্থে নিয়েছেন: ঢোকার সময় তাদের মুখ মাটিতে রেখে সিজদা করতে বলা হয়েছিল। ইবন কাসীর জানান, রাযী একে অসম্ভাব্য মনে করেছেন। রাযী কারও কারও মতও উল্লেখ করেছেন যে, এখানে সিজদা মানে বিনীত আনুগত্য, কারণ আক্ষরিক অর্থ এখানে পালন করা সম্ভব নয়। মুয়াসসার সুজ্জাদানের অর্থ করেন খাদিঈন, আল্লাহর সামনে বিনীত। সা'দী যোগ করেন: তাঁর ইজ্জতের সামনে নত, তাঁর নিয়ামতের জন্য কৃতজ্ঞ। রুকু, সিজদা, নাকি অন্তরের বিনয়? তাফসীরকারেরা এগুলো পাশাপাশি রেখেছেন, আমরাও সেভাবেই রাখছি।"
+          },
+          {
+            "en": "The gate has its reports too. Ibn 'Abbas, Mujahid, as-Suddi, Qatada and ad-Dahhak said it was Bab al-Hitta, of the gates of Iliya' in Bayt al-Maqdis; through 'Ikrima, Ibn 'Abbas said it faced the qibla. What they actually did belongs to 7:162, and Ibn Kathir's reports only touch it: through 'Ikrima, Ibn 'Abbas says they went in sideways, and as-Suddi's chain to Ibn Mas'ud says they entered with heads raised, against what they had been commanded.",
+            "bn": "দরজাটি নিয়েও বর্ণনা আছে। ইবন আব্বাস (রাঃ), মুজাহিদ, সুদ্দী, কাতাদা ও দাহহাক বলেছেন, এটি বাবুল হিত্তা, বাইতুল মাকদিসে ইলিয়ার দরজাগুলোর একটি। ইকরিমার মাধ্যমে ইবন আব্বাস (রাঃ) বলেছেন, দরজাটি ছিল কিবলার দিকে। তারা আসলে কী করেছিল, সে কথা ৭:১৬২ আয়াতের, ইবন কাসীরের বর্ণনাগুলো তা শুধু ছুঁয়ে যায়। ইকরিমার মাধ্যমে ইবন আব্বাস (রাঃ) বলেন, তারা ঢুকেছিল কাত হয়ে। আর সুদ্দীর সনদে ইবন মাসউদ (রাঃ) বলেন, তারা মাথা উঁচু করে ঢুকেছিল, যা আদেশের উল্টো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word Called Hitta",
+          "bn": "হিত্তা নামের একটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Hitta shares its root with hatta, to put down, and the glosses below lean on that verb. What were they to say? Through Sa'id ibn Jubayr, Ibn 'Abbas said: forgiveness; ask forgiveness. Ibn Kathir notes that the like is narrated from 'Ata', al-Hasan, Qatada and ar-Rabi' ibn Anas. Ad-Dahhak relates from Ibn 'Abbas another sense: say, this matter is true, as you were told. 'Ikrima said it meant la ilaha illa Allah. And al-Awza'i reports that a man wrote to Ibn 'Abbas about it, and he wrote back: acknowledge the sin.",
+            "bn": "হিত্তা শব্দের মূল আর হাত্তা ক্রিয়ার মূল একই, যার অর্থ নামিয়ে দেওয়া, ঝরিয়ে দেওয়া। নিচের ব্যাখ্যাগুলো এই ক্রিয়ার উপরই দাঁড়িয়ে। তাদের কী বলতে বলা হয়েছিল? সাঈদ ইবন জুবাইরের মাধ্যমে ইবন আব্বাস (রাঃ) বলেছেন: মাগফিরাত, ক্ষমা চাও। ইবন কাসীর জানান, আতা, হাসান, কাতাদা ও রাবী ইবন আনাস থেকেও এমনটা বর্ণিত। দাহহাক ইবন আব্বাস (রাঃ) থেকে ভিন্ন এক অর্থ বর্ণনা করেন: বল, তোমাদের যেমন বলা হয়েছে, এ বিষয়টি সত্য। ইকরিমা বলেছেন, এর মানে লা ইলাহা ইল্লাল্লাহ। আর আওযাঈ জানান, এক ব্যক্তি চিঠি লিখে ইবন আব্বাস (রাঃ)-কে এ সম্পর্কে জিজ্ঞেস করলে তিনি লিখে পাঠান: গুনাহ স্বীকার কর।"
+          },
+          {
+            "en": "Al-Hasan and Qatada gave it as a petition: uhtut 'anna khatayana, put down our sins from us. Al-Muyassar and as-Sa'di take it the same way, and as-Sa'di adds, and pardon us. At-Tabari supplies the words the verse leaves unsaid: say, this deed is a hitta that puts down our sins. Ibn Kathir then gathers it up. The sum of the matter, he writes, is that they were commanded to humble themselves before Allah at the conquest in deed and in word, to confess their sins and seek forgiveness for them, and to give thanks for the blessing at that moment.",
+            "bn": "হাসান ও কাতাদা একে দোয়া হিসেবে পড়েছেন: উহতুত আন্না খাতায়ানা, আমাদের গুনাহগুলো আমাদের থেকে ঝরিয়ে দাও। মুয়াসসার ও সা'দীও একইভাবে নেন, সা'দী যোগ করেন: আর আমাদের মাফ কর। আয়াত যে কথা উহ্য রেখেছে, তাবারী তা পূরণ করে দেন: বল, এই কাজটি হিত্তা, যা আমাদের গুনাহ ঝরিয়ে দেয়। তারপর ইবন কাসীর সব একসঙ্গে বাঁধেন। তিনি লেখেন, মূল কথা হল: বিজয়ের সময় তাদের আদেশ দেওয়া হয়েছিল কাজে ও কথায় আল্লাহর সামনে বিনীত হতে, নিজেদের গুনাহ স্বীকার করে তার জন্য ক্ষমা চাইতে, আর সেই মুহূর্তে নিয়ামতের শুকরিয়া আদায় করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiven, and Then Given More",
+          "bn": "ক্ষমার পরেও বাড়তি দান"
+        },
+        "p": [
+          {
+            "en": "Naghfir lakum khati'atikum: We will forgive you your sins. Al-Baghawi records the readings. The people of Madina, Ibn 'Amir and Ya'qub read tughfar, your sins will be forgiven; the rest read naghfir, We will forgive. For the noun, Ibn 'Amir reads the singular; Abu 'Amr reads khatayakum, al-Baqarah's form; the people of Madina and Ya'qub read the plural with a final u; and the others read khati'atikum, as printed here.",
+            "bn": "নাগফির লাকুম খাতীআতিকুম: আমি তোমাদের গুনাহগুলো মাফ করে দেব। বাগাভী এর কিরাআতগুলো লিখে রেখেছেন। মদীনার কারীগণ, ইবন আমির ও ইয়াকূব পড়েছেন তুগফার, অর্থাৎ তোমাদের গুনাহ মাফ করা হবে। বাকিরা পড়েছেন নাগফির, আমি মাফ করব। বিশেষ্যটি ইবন আমির পড়েছেন একবচনে। আবু আমর পড়েছেন খাতায়াকুম, বাকারার রূপে। মদীনার কারীগণ ও ইয়াকূব পড়েছেন বহুবচনে, শেষে পেশ দিয়ে। আর বাকিরা খাতীআতিকুম, যেমনটা এখানে ছাপা আছে।"
+          },
+          {
+            "en": "Then sanazidu al-muhsinin: We will increase the doers of good. Ibn Kathir calls the clause the answer to the command: if you do what We commanded you, We forgive you your sins and double your good deeds. At-Tabari identifies the muhsinin as those of them who obey Allah, given more on top of the forgiveness already promised. As-Sa'di and al-Muyassar both say the increase is from the good of this world and the next. Forgiveness clears what is owed; the increase is what is added after it, and it goes to those who did well.",
+            "bn": "তারপর সানাযীদুল মুহসিনীন: সৎকর্মশীলদের আমি আরও বাড়িয়ে দেব। ইবন কাসীর এ অংশকে আদেশের জবাব বলেন: আমি যা আদেশ করেছি তা যদি তোমরা কর, তবে তোমাদের গুনাহ মাফ করব, আর তোমাদের নেকি দ্বিগুণ করে দেব। তাবারীর কাছে মুহসিনীন হল তাদের মধ্যে যারা আল্লাহর আনুগত্য করে। ক্ষমার যে ওয়াদা আগে দেওয়া হয়েছে, তার উপর তাদের দেওয়া হবে বাড়তি। সা'দী ও মুয়াসসার দুজনেই বলেন, এই বাড়তি আসবে দুনিয়া ও আখিরাতের কল্যাণ থেকে। ক্ষমা পুরনো দেনা মিটিয়ে দেয়। বাড়তি দান আসে তার পরে, আর তা পায় যারা ভালো কাজ করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Humility in the Hour of Victory",
+          "bn": "বিজয়ের মুহূর্তে বিনয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not leave the lesson with the Children of Israel. Hastening to humility, confession and thanks at a victory, he writes, is among what Allah loves, and he cites Surat an-Nasr: when the help of Allah comes and the conquest, and you see people entering His religion in crowds, then glorify the praise of your Lord and ask His forgiveness; He is ever accepting of repentance (110:1 to 110:3). Some of the Companions, he says, explained it as much remembrance and asking forgiveness at victory and help.",
+            "bn": "ইবন কাসীর শিক্ষাটিকে বনী ইসরাঈলের মধ্যেই আটকে রাখেন না। তিনি লেখেন, বিজয়ের সময় দ্রুত বিনয়, গুনাহের স্বীকৃতি আর শুকরিয়ার দিকে ছুটে যাওয়া আল্লাহর পছন্দের কাজ। প্রমাণ হিসেবে তিনি আনেন সূরা নাসর: যখন আল্লাহর সাহায্য ও বিজয় আসবে, আর তুমি দেখবে মানুষ দলে দলে আল্লাহর দীনে প্রবেশ করছে, তখন তোমার রবের প্রশংসাসহ তাঁর পবিত্রতা ঘোষণা কর আর তাঁর কাছে ক্ষমা চাও। তিনি বড়ই তওবা কবুলকারী (১১০:১ থেকে ১১০:৩)। তিনি জানান, কয়েকজন সাহাবী এর ব্যাখ্যা করেছেন এভাবে: বিজয় ও সাহায্যের সময় বেশি বেশি জিকির আর ইস্তিগফার।"
+          },
+          {
+            "en": "He then records Ibn 'Abbas's reading, that the surah told the Messenger of Allah ﷺ his term was near, and that 'Umar affirmed it; the article on 110:3 tells that exchange. Ibn Kathir sees no conflict: the Prophet ﷺ could be commanded this at the victory and also be told of his death. He adds a report, introduced only with as it is narrated and no collection named, on the Prophet's ﷺ humility entering Makka at the Conquest, and mentions a prayer after that entry, over whose name scholars differed.",
+            "bn": "এরপর তিনি ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা উল্লেখ করেন: এ সূরা রাসূলুল্লাহ ﷺ-কে জানিয়ে দিয়েছিল যে তাঁর বিদায়ের সময় ঘনিয়ে এসেছে, আর উমর (রাঃ) তা সমর্থন করেছিলেন। সে ঘটনার বিবরণ আছে ১১০:৩ আয়াতের প্রবন্ধে। ইবন কাসীর দুই ব্যাখ্যার মধ্যে বিরোধ দেখেন না। বিজয়ের সময় নবী ﷺ-কে এ আদেশ দেওয়া হতে পারে, আবার তাঁর মৃত্যুর খবরও দেওয়া হতে পারে। তিনি একটি বর্ণনাও আনেন, শুধু 'বর্ণিত আছে' বলে, কোনো হাদীসগ্রন্থের নাম ছাড়া: মক্কা বিজয়ের দিন নগরে প্রবেশের সময় নবী ﷺ-এর বিনয় নিয়ে। আরও উল্লেখ করেন প্রবেশের পর আদায় করা একটি নামাযের কথা, যার নাম নিয়ে আলেমদের মতভেদ আছে।"
+          },
+          {
+            "en": "Since both come here without a collection, they are noted and nothing is built on them. No tafsir fetched for this verse attaches a hadith from a named collection to it. Ibn Kathir's lesson stands on the verse and on Surat an-Nasr. The moment a door opens is when a person most needs to lower the head. The forgiveness and the increase were promised to the bowed entry and the spoken word, not to the victory itself.",
+            "bn": "এ দুটি কথা এখানে কোনো হাদীসগ্রন্থের নাম ছাড়া এসেছে, তাই শুধু উল্লেখ করে রাখা হল, এর উপর কিছু দাঁড় করানো হয়নি। এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই কোনো নির্দিষ্ট হাদীসগ্রন্থের হাদীস এ আয়াতের সঙ্গে যুক্ত করেনি। ইবন কাসীরের শিক্ষা দাঁড়িয়ে আছে এ আয়াত আর সূরা নাসরের উপর। দরজা যখন খোলে, মাথা নোয়ানোর দরকার তখনই সবচেয়ে বেশি। ক্ষমা আর বাড়তি দানের ওয়াদা ছিল নত হয়ে ঢোকা আর মুখের ওই কথাটির জন্য, বিজয়ের জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mirror, Not a Charter",
+          "bn": "আয়না, কোনো সনদ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of the Children of Israel after the time of Musa (AS), a people of history, and reports a command given to them and what came of it. It gives no present-day ruling about Jerusalem or about who may hold or enter it, and it licenses nothing against any living person or community. The commentators' disagreements over the town and the gate concern the past they describe. None of them makes the verse a charter for any claim today, for or against anyone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মূসা (আঃ)-এর পরবর্তী সময়ের বনী ইসরাঈলের কথা বলে, যারা ইতিহাসের একটি জাতি। তাদের দেওয়া একটি আদেশ আর তার পরিণতির বিবরণ দেয়। বাইতুল মাকদিস নিয়ে, কে তা দখলে রাখবে বা কে সেখানে ঢুকবে, সে বিষয়ে আজকের দিনের কোনো বিধান এ আয়াত দেয় না। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। জনপদ আর দরজা নিয়ে তাফসীরকারদের মতভেদ অতীতের সেই ঘটনা নিয়েই। তাঁদের কেউই আয়াতটিকে আজকের কোনো দাবির সনদ বানাননি, কারও পক্ষে বা বিপক্ষে।"
+          },
+          {
+            "en": "What it offers the reader is a mirror. Every life has its gates: work finally given, a recovery, a home, a prayer answered after years. The verse asks what we say as we pass through. Hitta can be said in a breath, and a lowered head costs nothing, yet both are easy to forget at the very moment they matter most. Whoever enters bowed and asking pardon has the promise of this verse, forgiveness for the sins behind him and more besides for those who do good.",
+            "bn": "পাঠকের জন্য আয়াতটি বরং এক আয়না। প্রত্যেক জীবনেই এমন দরজা আসে: অনেক দিন পর পাওয়া কাজ, রোগ থেকে সেরে ওঠা, একটা ঘর, বছরের পর বছর ধরে করা দোয়ার জবাব। আয়াতটি জানতে চায়, সে দরজা পার হওয়ার সময় আমাদের মুখে কী থাকে। হিত্তা বলতে এক নিঃশ্বাসই যথেষ্ট, মাথা নোয়াতে কোনো খরচ নেই। তবু ঠিক যে মুহূর্তে এ দুটোর দরকার সবচেয়ে বেশি, তখনই এগুলো ভুলে যাওয়া সবচেয়ে সহজ। যে নত হয়ে, ক্ষমা চাইতে চাইতে ঢোকে, তার জন্য এ আয়াতের ওয়াদা আছে: পেছনের গুনাহের ক্ষমা, আর সৎকর্মশীলদের জন্য তার চেয়েও বেশি।"
+          }
+        ]
+      }
+    ]
+  },
   "7:163": {
     "sections": [
       {
