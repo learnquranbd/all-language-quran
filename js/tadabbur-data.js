@@ -47115,6 +47115,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who made you the first time will bring you back; instead of asking when, spend your days getting ready for a return that may be nearer than you think.",
     "lessonBn": "যিনি প্রথমবার আপনাকে সৃষ্টি করেছেন, তিনিই আপনাকে ফিরিয়ে আনবেন। কবে, সে প্রশ্ন না করে দিনগুলো কাজে লাগান সেই ফেরার প্রস্তুতিতে, যা হয়তো ভাবনার চেয়েও কাছে।"
+  },
+  "16:86": {
+    "reflectionEn": "The scene is brief. Those who set up partners beside Allah finally see them, and they point: Our Lord, these are the ones we used to call on instead of You. Then the partners answer, and the answer is no loyalty at all. You are liars, they say. What was served for a lifetime turns away at the one moment it was needed. The verse does not ask me to judge anyone else; it asks what I lean on. Money, a name, a person, a habit I trust to rescue me. Would any of them stand with me on that Day, or would it too say it never asked for my devotion?",
+    "reflectionBn": "দৃশ্যটা ছোট। যারা আল্লাহর সঙ্গে শরিক দাঁড় করিয়েছিল, অবশেষে তারা সেই শরিকদের নিজের চোখে দেখে। আঙুল তুলে বলে: হে আমাদের রব, এরাই তারা, তোমাকে ছেড়ে যাদের আমরা ডাকতাম। তারপর শরিকেরা মুখ খোলে, কিন্তু সে কথায় কোনো আনুগত্য নেই। তারা বলে: তোমরা মিথ্যাবাদী। সারা জীবন যার পূজা হলো, ঠিক যে মুহূর্তে তাকে সবচেয়ে বেশি দরকার, সে-ই মুখ ফিরিয়ে নিল। আয়াতটি আমাকে অন্য কারও বিচার করতে বলে না। প্রশ্নটা আমার নিজের: আমি কীসের উপর ভর করে আছি? টাকা, নাম-ডাক, কোনো মানুষ, কিংবা এমন কোনো অভ্যাস, যা আমাকে বাঁচাবে বলে ভরসা রাখি। সেদিন এদের কেউ কি আমার পাশে দাঁড়াবে? নাকি সে-ও বলবে, এমন ভক্তি তো আমি কখনো চাইনি?",
+    "pointsEn": [
+      "When I am afraid or in need, what do I turn to first, and does that turning bring me closer to Allah or carry me away from Him?",
+      "Which of the things I rely on most could not say a single word for me on the Day I need it most?",
+      "Do I give anything a share of what belongs to Allah alone, by obeying it against His command, fearing it more than Him, or hoping in it more?",
+      "When my choices go wrong, do I own them, or do I look for someone or something to point at?",
+      "On that Day, would I rather stand pointing at what failed me, or with nothing to point at but my Lord's mercy?"
+    ],
+    "pointsBn": [
+      "ভয় পেলে বা ঠেকায় পড়লে আমি প্রথমে কার দিকে ছুটি? সেই ছোটা কি আমাকে আল্লাহর কাছে নিয়ে যায়, নাকি তাঁর থেকে দূরে সরায়?",
+      "যেসব জিনিসের উপর আমি সবচেয়ে বেশি ভরসা করি, তার কোনটি সেই দিনে আমার পক্ষে একটা কথাও বলতে পারবে না, যেদিন তাকে সবচেয়ে বেশি দরকার?",
+      "যা কেবল আল্লাহর হক, তার কোনো ভাগ কি আমি অন্য কাউকে দিই? তাঁর হুকুমের বিরুদ্ধে কারও কথা মেনে, তাঁর চেয়ে কাউকে বেশি ভয় করে, বা কারও উপর বেশি আশা রেখে?",
+      "আমার সিদ্ধান্ত ভুল হলে আমি কি দায় নিজের কাঁধে নিই, নাকি আঙুল তোলার মতো কাউকে বা কিছু খুঁজি?",
+      "সেদিন আমি কীভাবে দাঁড়াতে চাই: যা আমাকে ঠকিয়েছে তার দিকে আঙুল তুলে, নাকি রবের রহমত ছাড়া আর কিছুর দিকে না তাকিয়ে?"
+    ],
+    "lessonEn": "Lean on Allah alone. Whatever you serve or trust in His place will disown you on the Day you need it most.",
+    "lessonBn": "ভরসা করুন কেবল আল্লাহর উপর। তাঁর জায়গায় যার পূজা বা যার উপর ভরসা করবেন, সবচেয়ে প্রয়োজনের দিনে সে-ই আপনাকে অস্বীকার করবে।"
   }
 };
 

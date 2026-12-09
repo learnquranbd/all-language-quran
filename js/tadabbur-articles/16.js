@@ -6423,6 +6423,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the Gods Come Into View",
+          "bn": "যখন উপাস্যরা চোখের সামনে"
+        },
+        "p": [
+          {
+            "en": "The preceding verses move steadily towards the Day. In 16:83 people recognise the favour of Allah and then deny it; 16:84 and 16:85 open the scene of judgement and a punishment that is neither lightened nor delayed. Then 16:86 turns to a further meeting: wa-idha ra'a lladhina ashraku shuraka'ahum, and when those who associated partners see their partners. Ibn Kathir introduces it with a single framing line: Allah now tells of their gods disowning them at the very moment they are most in need of them.",
+            "bn": "এর আগের আয়াতগুলো ধাপে ধাপে সেই দিনের দিকে এগোয়। ১৬:৮৩ আয়াতে মানুষ আল্লাহর নিয়ামত চেনে, তারপর অস্বীকার করে। ১৬:৮৪ ও ১৬:৮৫ আয়াতে বিচারের দৃশ্য খোলে, আর এমন শাস্তির কথা আসে যা হালকাও হয় না, পিছিয়েও যায় না। তারপর ১৬:৮৬ আরেকটি সাক্ষাতের দিকে ফেরে: ওয়া ইযা রাআল্লাযীনা আশরাকূ শুরাকাআহুম, আর যারা শিরক করেছিল তারা যখন তাদের শরিকদের দেখবে। ইবন কাসীর আয়াতটির শুরুতে এক লাইনে পুরো ছবিটা ধরিয়ে দেন: এখন আল্লাহ জানাচ্ছেন, তাদের উপাস্যরা তাদের থেকে কীভাবে দায় ঝেড়ে ফেলবে, আর তা ঠিক তখন, যখন তাদের সবচেয়ে বেশি দরকার।"
+          },
+          {
+            "en": "The verse has three movements: a seeing, a speech, and a reply. At-Tabari, al-Baghawi and as-Sa'di all place the seeing on the Day of Resurrection, and the Muyassar uses absara, to see with the eyes. The worshippers speak first: Our Lord, these are our partners whom we used to call upon besides You. The reply is short and doubly stressed, with inna and the lam of emphasis: innakum la-kadhibun, you are surely liars. Nothing in the verse tells us what happens next; the following verse takes up that thread.",
+            "bn": "আয়াতে তিনটি ধাপ: দেখা, কথা আর জবাব। তাবারী, বাগাভী ও সা'দী তিনজনই দেখার এই মুহূর্তকে কিয়ামতের দিনে রাখেন। মুয়াসসার শব্দ বেছেছে আবসারা, অর্থাৎ নিজের চোখে দেখা। প্রথমে মুখ খোলে উপাসকেরা: হে আমাদের রব, এরাই আমাদের শরিক, তোমাকে ছেড়ে যাদের আমরা ডাকতাম। জবাবটা ছোট, আর তাতে জোর দুবার: ইন্না দিয়ে একবার, জোর বোঝানো লাম দিয়ে আরেকবার। ইন্নাকুম লাকাযিবূন, তোমরা অবশ্যই মিথ্যাবাদী। এরপর কী ঘটে, এ আয়াত তা বলে না। সে সুতো ধরে পরের আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Idols, Statues, or Angels",
+          "bn": "মূর্তি, প্রতিমা, নাকি ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "Who are the partners they see? Al-Baghawi answers in a single word: awthanuhum, their idols. Al-Qurtubi pairs two words, asnamuhum wa-awthanuhum, the idols and statues they worshipped. At-Tabari draws the circle wider: whatever they used to worship besides Allah, of gods and idols, and he adds wa-ghayru dhalik, and other than that, leaving the list open. Ibn Kathir describes them as those whom they used to worship in this world, and the Muyassar as their gods which they worshipped alongside Allah.",
+            "bn": "যে শরিকদের তারা দেখবে, তারা কারা? বাগাভী এক শব্দে উত্তর দেন: আওসানুহুম, তাদের মূর্তি। কুরতুবী দুটি শব্দ পাশাপাশি রাখেন, আসনামুহুম ওয়া আওসানুহুম: যেসব মূর্তি আর প্রতিমার তারা উপাসনা করত। তাবারী বৃত্তটা আরও বড় করেন। তাঁর কথায়, আল্লাহকে ছেড়ে তারা যা কিছুর উপাসনা করত, উপাস্য হোক বা মূর্তি। সঙ্গে তিনি জুড়ে দেন ওয়া গাইরু যালিক, আর এ ছাড়া অন্য কিছুও, ফলে তালিকাটা খোলাই থাকে। ইবন কাসীরের ভাষায় তারা সেই সব, দুনিয়ায় যাদের উপাসনা করা হতো। মুয়াসসার বলে, সেই উপাস্যরা, আল্লাহর সঙ্গে যাদের পূজা করা হতো।"
+          },
+          {
+            "en": "Al-Qurtubi then records a second view, introduced with qila, it was said: that the angels whom they worshipped are meant. The other commentators fetched for this verse speak of idols, gods and whatever was worshipped, and none of them mentions the angels here. So the article keeps both: the reading of idols and gods, which al-Qurtubi gives first, and the reported view of the angels, which he records without comment. The verse itself does not name either.",
+            "bn": "এরপর কুরতুবী কীলা, অর্থাৎ 'বলা হয়েছে' দিয়ে আরেকটি মত তুলে রাখেন: এখানে উদ্দেশ্য সেই ফেরেশতারা, যাদের তারা উপাসনা করত। এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার বাকিগুলো মূর্তি, উপাস্য আর যা কিছুর পূজা হতো সেগুলোর কথা বলে। এখানে ফেরেশতাদের কথা তাদের কেউ তোলে না। তাই এ লেখায় দুটোই থাকছে: মূর্তি ও উপাস্যের ব্যাখ্যা, যা কুরতুবী আগে দেন, আর ফেরেশতাদের সেই বর্ণিত মত, যা তিনি মন্তব্য ছাড়াই লিখে রাখেন। আয়াত নিজে কোনোটির নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Partners, Read Two Ways",
+          "bn": "'আমাদের শরিক', দুই অর্থে"
+        },
+        "p": [
+          {
+            "en": "The same word appears twice. The verse itself calls them shuraka'ahum, their partners, and the worshippers call them shuraka'una, our partners. At-Tabari glosses the worshippers' phrase in two ways side by side: our partners in disbelief in You, and the partners whom we used to call upon as gods besides You. The first makes the partners sharers in the disbelief; the second ties the word to what the worshippers did. He gives both in one sentence and does not choose between them.",
+            "bn": "একই শব্দ দুবার আসে। আয়াত নিজে তাদের বলে শুরাকাআহুম, তাদের শরিক। আর উপাসকেরা নিজেরা বলে শুরাকাউনা, আমাদের শরিক। উপাসকদের এই কথার ব্যাখ্যায় তাবারী দুটি অর্থ পাশাপাশি রাখেন। এক, তোমাকে অস্বীকার করায় আমাদের শরিক। দুই, সেই শরিকেরা, তোমাকে ছেড়ে যাদের আমরা উপাস্য বলে ডাকতাম। প্রথম অর্থে শরিকেরা উপাসকদের কুফরির অংশীদার। দ্বিতীয় অর্থে শব্দটা বাঁধা পড়ে উপাসকদের নিজেদের কাজের সঙ্গে: তারা এদের উপাস্য বলে ডাকত। তাবারী দুটোই এক বাক্যে বলেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss points the same way as at-Tabari's second reading: those whom we made partners to You. Al-Baghawi explains the calling as calling them lords and worshipping them. On these readings the partnership was never something the partners possessed; it was a title the worshippers conferred. And the worshippers' own words carry an admission: min dunika, besides You. Even as they point, they say that the calling went somewhere other than to the Lord they are now addressing.",
+            "bn": "কুরতুবীর ব্যাখ্যা তাবারীর দ্বিতীয় অর্থের দিকেই যায়: যাদের আমরা তোমার শরিক বানিয়েছিলাম। বাগাভী ডাকার অর্থ খুলে বলেন: তাদের রব বলে ডাকা আর তাদের উপাসনা করা। এই ব্যাখ্যাগুলো ধরলে শরিক হওয়াটা কখনো ওদের নিজেদের গুণ ছিল না। উপাধিটা দিয়েছিল উপাসকেরাই। উপাসকদের নিজেদের কথাতেই একটা স্বীকারোক্তি লুকিয়ে আছে: মিন দূনিকা, তোমাকে ছেড়ে। আঙুল তুলে দেখানোর মুহূর্তেও তারা মেনে নিচ্ছে, তাদের ডাক গিয়েছিল অন্য কোথাও, যে রবকে এখন সম্বোধন করছে তাঁর কাছে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Admission Made Too Late",
+          "bn": "সময় পেরিয়ে স্বীকারোক্তি"
+        },
+        "p": [
+          {
+            "en": "Why do the worshippers point at all? As-Sa'di reads their words as an admission forced by sight. When they see their partners on the Day of Resurrection, he says, they know them to be false and can no longer deny it. The partners have no power to benefit them and no power to intercede, naf' wa-la shaf' in his rhyming phrase. So the worshippers themselves announce the falseness of what they served, and they disbelieve in it.",
+            "bn": "উপাসকেরা আঙুল তোলে কেন? সা'দীর পাঠে তাদের কথাগুলো চোখে দেখার পর বাধ্য হয়ে করা স্বীকারোক্তি। তিনি বলেন, কিয়ামতের দিন শরিকদের দেখে তারা বুঝে যায় এরা মিথ্যা, আর তখন অস্বীকার করার কোনো উপায় তাদের থাকে না। এই শরিকদের হাতে কোনো উপকার নেই, কোনো সুপারিশও নেই। সা'দী কথাটা বলেন ছন্দ মিলিয়ে: নাফ' ওয়া লা শাফ'। ফলে উপাসকেরা নিজেরাই ঘোষণা করে, যার উপাসনা তারা করত তা অসার, আর তারা তাকে অস্বীকার করে বসে।"
+          },
+          {
+            "en": "As-Sa'di adds one more line: hatred and enmity appear between the worshippers and their partners. What had been a bond of devotion in this world becomes, in his reading, open hostility. The admission is true in what it says. But read beside 16:85, where the punishment is not lightened and no respite is given, it comes when no admission can change the outcome. Recognition that arrives only when the thing is seen is not the same as the faith that was asked for earlier.",
+            "bn": "সা'দী আরও একটি কথা যোগ করেন: উপাসক আর শরিকদের মধ্যে ঘৃণা ও শত্রুতা প্রকাশ হয়ে পড়ে। দুনিয়ায় যা ছিল ভক্তির বাঁধন, তাঁর পাঠে তা খোলাখুলি শত্রুতায় বদলে যায়। স্বীকারোক্তির কথাটা নিজে সত্য। কিন্তু ১৬:৮৫ আয়াতের পাশে রেখে পড়লে, যেখানে শাস্তি হালকা হয় না আর অবকাশও মেলে না, বোঝা যায় এ স্বীকারোক্তি এমন সময়ে আসছে, যখন তা আর কিছুই বদলাতে পারে না। চোখে দেখার পর যে চেনা আসে, আর আগে না দেখে যে ঈমান চাওয়া হয়েছিল, দুটো এক জিনিস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Flung Back",
+          "bn": "কথাটা ফিরে আসে তাদেরই দিকে"
+        },
+        "p": [
+          {
+            "en": "Fa-alqaw ilayhimu l-qawl: and they cast the word to them. Alqa is to throw or to cast, and the commentators fetched here agree that the partners do the casting. At-Tabari names them as their partners whom they used to worship besides Allah. Al-Baghawi says the idols. Ibn Kathir has the gods themselves say to them: you have lied. As-Sa'di uses a verb of return: the partners turned their own words back upon them, raddat 'alayhim shuraka'uhum qawlahum.",
+            "bn": "ফাআলকাও ইলাইহিমুল কাওল: আর তারা কথাটা তাদের দিকে ছুড়ে দিল। আলকা মানে ছোড়া বা নিক্ষেপ করা। কে ছুড়ল, এ ব্যাপারে এখানে আনা তাফসীরগুলো একমত: শরিকেরাই। তাবারীর কথায় তারা সেই শরিকেরা, আল্লাহকে ছেড়ে যাদের উপাসনা হতো। বাগাভী বলেন মূর্তিগুলো। ইবন কাসীরের বর্ণনায় উপাস্যরা নিজেরাই বলে: তোমরা মিথ্যা বলেছ। সা'দী এমন এক ক্রিয়া বেছে নেন, যাতে ফিরিয়ে দেওয়ার অর্থ আছে: রাদ্দাত আলাইহিম শুরাকাউহুম কাওলাহুম, শরিকেরা তাদের কথা তাদের দিকেই ফিরিয়ে দিল।"
+          },
+          {
+            "en": "Al-Qurtubi and the Muyassar both use the verb nataqa, to speak aloud. In al-Qurtubi the gods cast the word, meaning they spoke, giving the lie to those who worshipped them, and he adds the reason: Allah makes the idols speak so that the disgrace of the disbelievers becomes plain at that moment. The Muyassar says the gods spoke out, declaring false those who had worshipped them. Things that had never answered a single prayer in this world speak once, and what they say is a denial.",
+            "bn": "কুরতুবী আর মুয়াসসার দুজনেই নাতাকা ক্রিয়া ব্যবহার করেন, যার অর্থ মুখ খুলে কথা বলা। কুরতুবীর ব্যাখ্যায় উপাস্যরা কথা ছুড়ে দিল, মানে কথা বলে উঠল, আর যারা তাদের উপাসনা করত তাদের মিথ্যাবাদী সাব্যস্ত করল। কারণটাও তিনি বলেন: আল্লাহ মূর্তিগুলোকে কথা বলান, যাতে সেই মুহূর্তে কাফিরদের লাঞ্ছনা প্রকাশ্য হয়ে পড়ে। মুয়াসসারের কথায়, উপাস্যরা মুখ খুলে তাদের উপাসকদের মিথ্যাবাদী ঘোষণা করল। দুনিয়ায় যারা একটি দোয়ারও জবাব দেয়নি, তারা এই একবার কথা বলে, আর সে কথা অস্বীকারের।"
+          },
+          {
+            "en": "At-Tabari closes his comment with a report from Mujahid. Through Ibn Abi Najih, by three chains, and separately through Ibn Jurayj, Mujahid explains fa-alqaw ilayhimu l-qawl with a single word: haddathuhum, they spoke to them. At-Tabari says the people of interpretation said the same as his own reading. Mujahid's gloss keeps the image plain. The casting is not a gesture or a sign; it is speech, addressed directly to the worshippers, and the verse gives its content in three words.",
+            "bn": "তাবারী তাঁর আলোচনা শেষ করেন মুজাহিদের একটি বর্ণনা দিয়ে। ইবন আবী নাজীহের মাধ্যমে তিনটি সূত্রে, আর আলাদাভাবে ইবন জুরাইজের মাধ্যমে, মুজাহিদ ফাআলকাও ইলাইহিমুল কাওল-এর ব্যাখ্যা দেন এক শব্দে: হাদ্দাসূহুম, তারা তাদের সঙ্গে কথা বলল। তাবারী জানান, তাফসীরের আলেমরাও তাঁর ব্যাখ্যার মতোই বলেছেন। মুজাহিদের ব্যাখ্যা ছবিটাকে সাদামাটা রাখে। এই ছোড়া কোনো ইশারা বা চিহ্ন নয়, সরাসরি উপাসকদের উদ্দেশে বলা কথা। আর সে কথার বিষয়বস্তু আয়াত দিয়ে দেয় মাত্র তিন শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Exactly the Lie Lay",
+          "bn": "মিথ্যার আসল জায়গা"
+        },
+        "p": [
+          {
+            "en": "A question sits inside the reply. The worshippers said they used to call upon these partners, and they did. So what is the lie? The commentators give two answers, which overlap. The first is a denial of instruction. At-Tabari has the partners say: you are liars, O polytheists; we never called you to worship us. Al-Baghawi has the same clause, ma da'awnakum ila 'ibadatina, we did not invite you to our worship. Ibn Kathir: you have lied; it was not we who ordered you to worship us.",
+            "bn": "জবাবের ভেতরেই একটা প্রশ্ন লুকিয়ে আছে। উপাসকেরা বলেছিল, তারা এই শরিকদের ডাকত, আর সত্যিই ডাকত। তাহলে মিথ্যাটা কোথায়? তাফসীরকারেরা দুটি উত্তর দেন, যার একটা আরেকটার উপর খানিকটা গিয়ে পড়ে। প্রথম উত্তর: আমরা তোমাদের এমন কিছু করতে বলিনি। তাবারীর বর্ণনায় শরিকেরা বলে, হে মুশরিকরা, তোমরা মিথ্যাবাদী, আমরা কখনো তোমাদের আমাদের উপাসনার দিকে ডাকিনি। বাগাভীর কাছেও একই বাক্য: মা দাআওনাকুম ইলা ইবাদাতিনা, আমরা তোমাদের আমাদের ইবাদতের দিকে ডাকিনি। ইবন কাসীরের ভাষায়: তোমরা মিথ্যা বলেছ, আমাদের ইবাদত করতে আমরা তোমাদের হুকুম দিইনি।"
+          },
+          {
+            "en": "The second answer places the lie in the title itself. Al-Baghawi says they are liars fi tasmiyatina aliha, in naming us gods. Al-Qurtubi says the gods gave the lie to their worshippers by declaring that they had never been gods. The Muyassar and as-Sa'di spell it out in almost the same words: you are liars in making us partners of Allah and worshipping us alongside Him; we did not order you to it, nor did we ever claim to deserve divinity, so the blame is on you.",
+            "bn": "দ্বিতীয় উত্তর মিথ্যাটা খুঁজে পায় উপাধির মধ্যেই। বাগাভী বলেন, তারা মিথ্যাবাদী ফী তাসমিয়াতিনা আলিহা, আমাদের উপাস্য নাম দেওয়ায়। কুরতুবীর ব্যাখ্যায় উপাস্যরা ঘোষণা করে যে তারা কখনো উপাস্য ছিল না, আর এভাবেই উপাসকদের মিথ্যা ধরিয়ে দেয়। মুয়াসসার আর সা'দী প্রায় একই শব্দে কথাটা খুলে বলেন: তোমরা মিথ্যাবাদী, কারণ আমাদের আল্লাহর শরিক বানিয়েছ আর তাঁর সঙ্গে আমাদের ইবাদত করেছ। আমরা তোমাদের তা করতে বলিনি, নিজেদের উপাস্য হওয়ার যোগ্য বলেও কখনো দাবি করিনি। দোষ তাই তোমাদেরই।"
+          },
+          {
+            "en": "The two answers are not rivals. Al-Baghawi holds both in a single line, and al-Qurtubi pairs them too: the gods had never been gods, and had never ordered anyone to worship them. The worshippers' sentence looked like a plain report, but it carried a hidden claim, that these things were partners in any real sense. The reply refuses the title and refuses the responsibility together. The closing words in the Muyassar and as-Sa'di, fa-l-lawmu 'alaykum, the blame is on you, return the burden to the place where the choice was made.",
+            "bn": "দুটি উত্তর পরস্পরের প্রতিদ্বন্দ্বী নয়। বাগাভী একই বাক্যে দুটোই রাখেন। কুরতুবীও দুটোকে জোড়া বাঁধেন: উপাস্যরা কখনো উপাস্য ছিল না, আর কাউকে নিজেদের ইবাদতের হুকুমও দেয়নি। উপাসকদের কথাটা দেখতে নিছক তথ্য, কিন্তু তার ভেতরে একটা দাবি গোঁজা ছিল: এরা সত্যিকার অর্থেই শরিক। জবাবটা উপাধিও ফিরিয়ে দেয়, দায়ও ফিরিয়ে দেয়, একসঙ্গে। মুয়াসসার ও সা'দীর শেষ কথা, ফাল-লাওমু আলাইকুম, দোষ তোমাদেরই, বোঝাটা ফিরিয়ে দেয় ঠিক সেখানে, যেখানে বেছে নেওয়ার কাজটা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Worshipper Follows",
+          "bn": "যে যার উপাস্যের পেছনে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi places the seeing in a larger picture: Allah raises up the things they worshipped, and they follow them until those things lead them into the Fire. For this he cites Sahih Muslim. Muslim 182 on quranx is a long account of the Day, and in it the Prophet ﷺ says: \"God will gather people on the Day of Resurrection and say: Let every people follow what they worshipped. Those who worshipped the sun would follow the sun, and those who worshipped the moon would follow the moon, and those who worshipped the devils would follow the devils.\"",
+            "bn": "দেখার এই দৃশ্যকে কুরতুবী একটা বড় ছবির ভেতরে রাখেন: আল্লাহ তাদের উপাস্যদের উঠিয়ে আনবেন, আর তারা সেগুলোর পিছু নেবে, যতক্ষণ না সেগুলো তাদের জাহান্নামে নিয়ে যায়। এর সমর্থনে তিনি সহীহ মুসলিমের উল্লেখ করেন। কুরআনএক্স-এ মুসলিমের ১৮২ নম্বর হাদীসটি কিয়ামতের দিনের দীর্ঘ এক বিবরণ। তার ভেতরে নবী ﷺ বলেন: \"আল্লাহ কিয়ামতের দিন মানুষকে একত্র করবেন আর বলবেন: যে যার ইবাদত করত, সে তার অনুসরণ করুক। যারা সূর্যের ইবাদত করত তারা সূর্যের পিছু নেবে, যারা চাঁদের ইবাদত করত তারা চাঁদের পিছু নেবে, আর যারা তাগূতের ইবাদত করত তারা তাগূতের পিছু নেবে।\""
+          },
+          {
+            "en": "The word the translator renders as devils is tawaghit, the plural of taghut. Al-Qurtubi says Muslim narrates it from Anas; the page fetched for Muslim 182, in his Sahih, carries it from Abu Hurayra. Al-Qurtubi adds that at-Tirmidhi narrates it from Abu Hurayra. At-Tirmidhi's version, number 2557, which he grades hasan sahih, adds: \"So to the worshipper of the cross, his cross shall be symbolized to him, and to the worshipper of images his images, and to the worshipper of fire his fire.\"",
+            "bn": "অনুবাদক যে শব্দটিকে ইংরেজিতে 'শয়তান' করেছেন, মূল আরবিতে তা তাওয়াগীত, তাগূতের বহুবচন। কুরতুবী বলেন, মুসলিম হাদীসটি আনাস (রাঃ)-এর সূত্রে এনেছেন। কিন্তু সহীহ মুসলিমের ১৮২ নম্বরের যে পাতা দেখা হয়েছে, তাতে বর্ণনাকারী আবু হুরায়রা (রাঃ)। কুরতুবী আরও বলেন, তিরমিযী এটি আবু হুরায়রা (রাঃ)-এর সূত্রে এনেছেন। তিরমিযীর ২৫৫৭ নম্বর বর্ণনা, যাকে তিনি হাসান সহীহ বলেছেন, তাতে আরও আছে: \"ক্রুশের উপাসকের সামনে তার ক্রুশকে মূর্ত করে আনা হবে, ছবির উপাসকের সামনে তার ছবিগুলো, আর আগুনের উপাসকের সামনে তার আগুন।\""
+          },
+          {
+            "en": "Neither narration names this verse. They describe the Day in general terms, and al-Qurtubi brings them as an illustration, not as the occasion of the verse's revelation. Read beside 16:86, they fill in only one thing: the seeing is not a chance encounter. Each worshipper is brought face to face with what he served, and the hadith adds that he follows it. Nothing more should be built on the pairing. The verse supplies the dialogue; the narrations supply the procession.",
+            "bn": "দুটি বর্ণনার কোনোটিই এ আয়াতের নাম নেয় না। এগুলো সাধারণভাবে কিয়ামতের দিনের বিবরণ। কুরতুবী এগুলো এনেছেন দৃষ্টান্ত হিসেবে, আয়াত নাযিলের উপলক্ষ হিসেবে নয়। ১৬:৮৬-এর পাশে রেখে পড়লে এগুলো কেবল একটা জিনিস পরিষ্কার করে: এই দেখা হঠাৎ কোনো সাক্ষাৎ নয়। প্রত্যেক উপাসককে তার উপাস্যের মুখোমুখি করা হয়, আর হাদীস যোগ করে, সে তার পিছু নেয়। এর বাইরে এই জোড়ার উপর আর কিছু দাঁড় করানো ঠিক নয়। আয়াত দেয় কথোপকথন, বর্ণনাগুলো দেয় মিছিলের ছবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enemies on the Day of Need",
+          "bn": "প্রয়োজনের দিনে শত্রু"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse alongside others that tell the same turn, and quotes four. In 46:5 and 46:6, those called upon besides Allah do not answer until the Day of Resurrection and are unaware of the calling; when people are gathered they become enemies to their worshippers and deny their worship. In 19:81 and 19:82, people took gods for themselves so that these might be a source of strength, and the gods will deny their worship and turn against them.",
+            "bn": "ইবন কাসীর আয়াতটিকে আরও কিছু আয়াতের পাশে রেখে পড়েন, যেগুলো একই উল্টো মোড়ের কথা বলে, আর চারটি উদ্ধৃত করেন। ৪৬:৫ ও ৪৬:৬ আয়াতে, আল্লাহকে ছেড়ে যাদের ডাকা হয়, তারা কিয়ামত পর্যন্ত সাড়া দেয় না, ডাকের খবরও রাখে না। মানুষকে যখন একত্র করা হবে, তারা হয়ে যাবে উপাসকদের শত্রু, আর তাদের ইবাদতকে অস্বীকার করবে। ১৯:৮১ ও ১৯:৮২ আয়াতে মানুষ নিজেদের জন্য উপাস্য বানিয়েছিল, যাতে তারা শক্তির উৎস হয়। অথচ সেই উপাস্যরাই তাদের ইবাদত অস্বীকার করবে আর তাদের বিরুদ্ধে দাঁড়াবে।"
+          },
+          {
+            "en": "He then cites the words of Ibrahim (AS), al-Khalil, in 29:25: on the Day of Resurrection you will deny each other and curse each other, and your shelter is the Fire. And 18:52: the Day He says, call My partners whom you claimed, and they call them and receive no answer. Ibn Kathir closes with wal-ayatu fi hadha kathira, and the verses on this are many. The next verse, 16:87, carries the scene on: the worshippers offer submission to Allah that Day, and what they used to invent abandons them.",
+            "bn": "এরপর তিনি আনেন ২৯:২৫ আয়াতে ইবরাহীম খলীল (আঃ)-এর কথা: কিয়ামতের দিন তোমরা একে অপরকে অস্বীকার করবে, একে অপরকে অভিশাপ দেবে, আর তোমাদের ঠিকানা জাহান্নাম। আর আনেন ১৮:৫২: যেদিন তিনি বলবেন, যাদের তোমরা আমার শরিক মনে করতে তাদের ডাকো, তারা ডাকবে, কিন্তু কোনো সাড়া পাবে না। ইবন কাসীর শেষ করেন এ কথায়: ওয়াল আয়াতু ফী হাযা কাসীরা, এ বিষয়ে আয়াত অনেক। পরের আয়াত ১৬:৮৭ দৃশ্যটাকে আরও এগিয়ে নেয়: সেদিন তারা আল্লাহর কাছে আত্মসমর্পণ করবে, আর যা কিছু তারা বানিয়ে বলত তা তাদের ছেড়ে হারিয়ে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Addressed to the Reader",
+          "bn": "পাঠকের উদ্দেশে সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: those who associated partners with Allah, on the Day of Resurrection, meeting what they served. It licenses nothing against any living person or community. No reader is shown who will stand where on that Day, and the narrations about the sun, the moon, the cross and fire describe the Day itself, not a warrant for anyone to pass sentence on a neighbour. The verse is a warning, and a warning is addressed to whoever reads it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, ঠিক সেটুকুই বর্ণনা করে: কিয়ামতের দিন যারা আল্লাহর সঙ্গে শরিক করেছিল, তারা তাদের উপাস্যদের মুখোমুখি হচ্ছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। সেদিন কে কোথায় দাঁড়াবে, তা কোনো পাঠককে দেখানো হয়নি। সূর্য, চাঁদ, ক্রুশ আর আগুনের কথা যেসব বর্ণনায় আছে, সেগুলো কিয়ামতের দিনেরই বিবরণ, প্রতিবেশীর উপর রায় দেওয়ার ছাড়পত্র নয়। আয়াতটি সতর্কবাণী, আর সতর্কবাণী যে পড়ে, তাকেই উদ্দেশ করে বলা।"
+          },
+          {
+            "en": "Read that way, the verse asks what receives my trust and devotion now. Ibn Kathir's frame is the sharpest line: disowned when most needed. Anything a person leans on in place of Allah, whether a power, a patron, or a thing hoped in, has nothing to give on that Day and, as the verse shows, nothing to say in its worshipper's favour. The worshippers' own words hold the remedy: min dunika, besides You. The address to the Lord was always open; the verse asks that it be made now, while the choice is still a choice.",
+            "bn": "এভাবে পড়লে আয়াতের প্রশ্নটা দাঁড়ায়: এখন আমার ভরসা আর ভক্তি পাচ্ছে কে? ইবন কাসীরের কাঠামোটাই সবচেয়ে ধারালো: সবচেয়ে প্রয়োজনের মুহূর্তে অস্বীকার। আল্লাহর জায়গায় মানুষ যার উপরই ভর করুক, কোনো ক্ষমতা, কোনো পৃষ্ঠপোষক, বা এমন কিছু যার উপর আশা রাখে, সেদিন তার দেওয়ার কিছু নেই। আর আয়াত দেখায়, উপাসকের পক্ষে বলারও তার কিছু নেই। উপাসকদের নিজেদের কথাতেই প্রতিকারের ইঙ্গিত: মিন দূনিকা, তোমাকে ছেড়ে। রবকে সরাসরি ডাকার পথ সবসময় খোলা ছিল। আয়াত চায়, সেই ডাক এখনই হোক, যখন বেছে নেওয়ার সুযোগ এখনো হাতে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "16:88": {
     "sections": [
       {
