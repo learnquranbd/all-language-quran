@@ -1175,6 +1175,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Names, Then One",
+          "bn": "দুই নামের পর এক নাম"
+        },
+        "p": [
+          {
+            "en": "Wa-waritha Sulaymanu Dawud: and Sulayman inherited Dawud. The verse before gave knowledge to both and let both praise Allah; now a single name holds the sentence. What follows has four parts: an inheritance stated in three words, an address to the people, two gifts announced in the plural, and a verdict on all of it, inna hadha la-huwa al-fadl al-mubin, this indeed is the evident bounty. Then 27:17 shows the result: and gathered for Sulayman were his hosts of jinn and men and birds.",
+            "bn": "ওয়া ওয়ারিসা সুলাইমানু দাঊদ: আর সুলাইমান দাঊদের উত্তরাধিকারী হলেন। আগের আয়াতে জ্ঞানও ছিল দুজনের, প্রশংসাও দুজনের। এবার বাক্যে একটিই নাম। এরপর আয়াতের চারটি ভাগ। প্রথমে তিনটি শব্দে উত্তরাধিকারের খবর, তারপর মানুষের প্রতি সম্বোধন। এরপর বহুবচনে দুটি নিয়ামতের ঘোষণা, আর শেষে সব কিছুর উপর এক রায়: ইন্না হাযা লাহুয়াল ফাদলুল মুবীন, নিশ্চয়ই এ হলো সুস্পষ্ট অনুগ্রহ। পরের আয়াত ২৭:১৭ দেখায় এর ফল: আর সুলাইমানের জন্য সমবেত করা হলো তাঁর বাহিনী, জিন, মানুষ ও পাখিদের থেকে।"
+          },
+          {
+            "en": "The verse names no object for the inheritance: not a house, a treasury or a throne. 27:15 has just named knowledge as the gift the two shared, and the verses after it show a kingdom, an army and a bird sent on errands. The commentators ask what passed from father to son that the rest of the family did not receive, and they do not all answer alike.",
+            "bn": "উত্তরাধিকারে ঠিক কী এল, আয়াত তার নাম বলে না। ঘর, কোষাগার বা সিংহাসন, কোনোটারই উল্লেখ নেই। ইঙ্গিত মেলে আশপাশের আয়াতে। ২৭:১৫ সবে জানিয়েছে, দুজনের মিলিত নিয়ামত ছিল জ্ঞান। আর এর পরের আয়াতগুলোতে দেখা যায় রাজ্য, সেনাবাহিনী, আর খবর আনতে পাঠানো এক পাখি। ব্যাখ্যাকারেরা খোঁজেন, পরিবারের বাকিরা যা পায়নি, পিতা থেকে পুত্রের হাতে এমন কী গেল। আর তাঁদের উত্তর সবখানে এক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Passed to the Son",
+          "bn": "পুত্রের হাতে যা এল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir answers in a phrase: in kingship and prophethood, fi al-mulk wa-n-nubuwwa. At-Tabari answers with knowledge and kingship. Sulayman inherited from his father, he writes, the knowledge Allah had given Dawud in his lifetime and the kingship He had singled him out with over the rest of his people, and Allah made it his after his father, duna sa'iri waladi abihi, to the exclusion of his father's other children. The Muyassar names three: prophethood, knowledge and kingship.",
+            "bn": "ইবন কাসীরের উত্তর ছোট একটি বাক্যাংশে: রাজত্বে ও নবুওয়াতে, ফিল মুলকি ওয়ান নুবুওয়াহ। তাবারীর উত্তর জ্ঞান আর রাজত্ব। তিনি লেখেন, আল্লাহ দাঊদ (আঃ)-কে জীবদ্দশায় যে জ্ঞান দিয়েছিলেন, আর কওমের সবার মধ্যে কেবল তাঁকে যে রাজত্ব দিয়েছিলেন, সুলাইমান (আঃ) পিতার কাছ থেকে তা-ই পেলেন। পিতার পরে আল্লাহ তা তাঁকেই দিলেন, দূনা সাইরি ওয়ালাদি আবীহি, অর্থাৎ পিতার অন্য সন্তানদের বাদ দিয়ে। মুয়াসসার তিনটির নাম নেয়: নবুওয়াত, জ্ঞান ও রাজত্ব।"
+          },
+          {
+            "en": "Al-Baghawi gives the same three, to the exclusion of Dawud's other children, and adds that Sulayman was given the kingship Dawud had been given, with more besides: the wind and the devils made subject to him. As-Sa'di names knowledge and prophethood, so that his father's knowledge was joined to his own. Perhaps, he says, Sulayman learned his father's knowledge on top of what he already had in Dawud's day, as shown earlier in fa-fahhamnaha Sulayman (21:79).",
+            "bn": "বাগাভীও এই তিনটির কথা বলেন, দাঊদ (আঃ)-এর অন্য সন্তানদের বাদ দিয়ে। তিনি যোগ করেন, দাঊদ (আঃ)-কে যে রাজত্ব দেওয়া হয়েছিল সুলাইমান (আঃ) তা পেলেন, সঙ্গে আরও কিছু: বাতাস আর শয়তানদের তাঁর অধীন করে দেওয়া হলো। সা'দী বলেন জ্ঞান আর নবুওয়াতের কথা। এতে পিতার জ্ঞান এসে মিশল পুত্রের নিজের জ্ঞানের সঙ্গে। তাঁর ধারণা, পিতার জীবদ্দশাতেই সুলাইমান (আঃ)-এর নিজের যে জ্ঞান ছিল, তার উপর হয়তো তিনি পিতার জ্ঞানও শিখে নিয়েছিলেন। সেই আগের জ্ঞানের কথা এসেছে ফাফাহহামনাহা সুলাইমান (২১:৭৯) আয়াতে।"
+          },
+          {
+            "en": "Ibn al-'Arabi, cited by al-Qurtubi, names wisdom and prophethood: Allah singled Sulayman out with the wisdom and prophethood that had been Dawud's, and added from His bounty a kingdom befitting no one after him (38:35). The lists overlap without matching. In their glosses on this word, Ibn Kathir does not name knowledge and as-Sa'di does not name kingship. What every list holds is something a father cannot divide among his sons.",
+            "bn": "কুরতুবী ইবনুল আরাবীর যে কথা আনেন, তাতে নিয়ামতটি হিকমাহ ও নবুওয়াত। দাঊদ (আঃ)-এর হিকমাহ ও নবুওয়াত দিয়ে আল্লাহ সুলাইমান (আঃ)-কে বিশেষিত করলেন, আর নিজ অনুগ্রহে বাড়িয়ে দিলেন এমন রাজত্ব, যা তাঁর পরে আর কারও জন্য শোভা পায় না (৩৮:৩৫)। তালিকাগুলো একটা আরেকটার সঙ্গে মেলে, তবে হুবহু নয়। এই শব্দের ব্যাখ্যায় ইবন কাসীর জ্ঞানের নাম নেন না, সা'দী নেন না রাজত্বের নাম। তবু প্রতিটি তালিকায় যা আছে, পিতা তা ছেলেদের মধ্যে ভাগ করে দিতে পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nineteen Sons, a Hundred Wives",
+          "bn": "উনিশ সন্তান, এক শ স্ত্রী"
+        },
+        "p": [
+          {
+            "en": "Why not property? The commentators argue from the size of the family. Al-Kalbi, in al-Qurtubi, says Dawud had nineteen children, and from among them Sulayman inherited his prophethood and his kingship; had it been an inheritance of wealth, all his children would have shared in it equally. Ibn al-'Arabi says the same: an inheritance of wealth would have been divided by their number. Al-Baghawi and Ma'arif al-Qur'an give the figure as nineteen sons.",
+            "bn": "সম্পদ নয় কেন? ব্যাখ্যাকারেরা যুক্তি টানেন পরিবারের আকার থেকে। কুরতুবীতে কালবী বলেন, দাঊদ (আঃ)-এর উনিশটি সন্তান ছিল, আর তাদের মধ্য থেকে সুলাইমান (আঃ) পেলেন তাঁর নবুওয়াত ও রাজত্ব। সম্পদের উত্তরাধিকার হলে সব সন্তান তাতে সমান অংশ পেত। ইবনুল আরাবীও একই কথা বলেন: সম্পদ হলে তা মাথাপিছু ভাগ হয়ে যেত। বাগাভী আর মাআরিফুল কুরআনে সংখ্যাটা উনিশ ছেলে।"
+          },
+          {
+            "en": "Ibn Kathir reaches the same point from another figure. Dawud had a hundred wives, he says, so had wealth been meant, Sulayman would not have been singled out from among Dawud's children. Ibn Kathir then gives the reason property was not meant at all: the wealth of prophets is not inherited, as the Messenger of Allah ﷺ said. He and al-Qurtubi both cite the saying in a wording that speaks of the prophets as a body, and neither names a collection.",
+            "bn": "ইবন কাসীর একই জায়গায় পৌঁছান আরেকটি সংখ্যা ধরে। তিনি বলেন, দাঊদ (আঃ)-এর এক শ স্ত্রী ছিলেন। তাই সম্পদ বোঝানো হলে তাঁর সন্তানদের মধ্যে কেবল সুলাইমান (আঃ)-কে আলাদা করা হতো না। এরপর ইবন কাসীর মূল কারণটা দেন: নবীদের সম্পদের উত্তরাধিকার হয় না, যেমনটা রাসূলুল্লাহ ﷺ বলেছেন। তিনি ও কুরতুবী দুজনেই কথাটি আনেন এমন শব্দে, যেখানে নবীদের এক দল হিসেবে উল্লেখ করা হয়েছে। কেউই কোনো হাদীসগ্রন্থের নাম দেন না।"
+          },
+          {
+            "en": "The form confirmed here is al-Bukhari's. He records (6727) from 'A'isha that the Prophet ﷺ said: \"Our (Apostles') property should not be inherited, and whatever we leave, is to be spent in charity.\" It stands in his Sahih. Ma'arif adds the narration that calls scholars the heirs of the prophets; 27:15 treats it, with at-Tirmidhi's caution about its chain. Ibn Kathir also relays from Ahmad, through Abu Hurayra, a report raised to the Prophet ﷺ on Dawud's death and the birds; the text gives no grading, and nothing here rests on it.",
+            "bn": "এখানে যাচাই করা রূপটি বুখারীর। তিনি (৬৭২৭) আয়িশা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"লা নূরাসু, মা তারাকনা সাদাকাহ: আমাদের উত্তরাধিকার হয় না, আমরা যা রেখে যাই তা সাদাকা।\" (আমাদের অনুবাদ) হাদীসটি তাঁর সহীহ গ্রন্থে আছে। মাআরিফুল কুরআন সেই বর্ণনাটিও আনে, যাতে আলেমদের নবীদের ওয়ারিস বলা হয়েছে। ২৭:১৫ আয়াতের আলোচনায় তা এসেছে, সনদ নিয়ে তিরমিযীর সতর্কতাসহ। ইবন কাসীর ইমাম আহমাদ থেকে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনাও আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো, দাঊদ (আঃ)-এর মৃত্যু আর পাখিদের প্রসঙ্গে। যে পাঠ দেখা হয়েছে তাতে এর কোনো মান বলা নেই, আর এখানে এর উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inheritance in a Loose Sense",
+          "bn": "রূপক অর্থে মীরাস"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records a looser reading. Ibn 'Atiyya writes that Dawud was a king, and Sulayman inherited his kingship and his rank in prophethood: it came to him after his father's death, and so it was called inheritance tajawwuzan, by extension of the word. He then suggests that the saying about prophets not being inherited from may describe their usual way, even though one of them, Zakariyya (AS) on the best-known view, had his property inherited.",
+            "bn": "কুরতুবী আরেকটি ঢিলেঢালা পাঠও তুলে ধরেন। ইবন আতিয়্যা লেখেন, দাঊদ (আঃ) ছিলেন বাদশাহ, আর সুলাইমান (আঃ) পেলেন তাঁর রাজত্ব আর নবুওয়াতে তাঁর মর্যাদা। পিতার মৃত্যুর পর এসব তাঁর হাতে এসেছে, তাই একে উত্তরাধিকার বলা হয়েছে তাজাওউযান, শব্দের প্রসারিত অর্থে। এরপর তিনি একটি সম্ভাবনার কথা বলেন। নবীদের উত্তরাধিকার না হওয়ার কথাটি হয়তো তাঁদের সাধারণ রীতির বর্ণনা। যদিও সবচেয়ে প্রসিদ্ধ মত অনুযায়ী তাঁদের একজন, যাকারিয়া (আঃ), এমন ছিলেন যাঁর সম্পদের উত্তরাধিকার হয়েছিল।"
+          },
+          {
+            "en": "He illustrates from ordinary speech. A man may say: we Muslims, worship keeps us busy, meaning that is true of most of us; and Sibawayh relates: we Arabs are the most hospitable of people. Al-Qurtubi answers him directly. He has dealt with this in Surah Maryam, he says, and the sound view is the first, because the hadith is general and nothing is taken out of it without evidence. Both positions are left here as they stand.",
+            "bn": "তিনি উদাহরণ দেন সাধারণ কথাবার্তা থেকে। কেউ বলতে পারে: আমরা মুসলিমরা, ইবাদতই আমাদের ব্যস্ত রাখে। উদ্দেশ্য, আমাদের বেশির ভাগের অবস্থা এমন। সিবাওয়াইহও একটি বাক্য বর্ণনা করেছেন: আমরা আরবরা মেহমানদারিতে সবার সেরা। কুরতুবী সরাসরি এর জবাব দেন। তিনি বলেন, সূরা মারইয়ামে বিষয়টি আগেই এসেছে, আর সঠিক মত প্রথমটিই। কারণ হাদীসটি সাধারণ, দলিল ছাড়া এর আওতা থেকে কিছুই বাদ যায় না। দুটি মতই এখানে যেমন আছে তেমন রাখা হলো।"
+          },
+          {
+            "en": "Muqatil, cited by al-Qurtubi and al-Baghawi, weighed the two: Sulayman greater in kingship and sounder in judgement, Dawud more devoted in worship; al-Baghawi's text goes on to call Sulayman thankful for Allah's favours. That weighing is Muqatil's. The verse before gives knowledge and the same praise to both, and this page ranks neither prophet above the other.",
+            "bn": "কুরতুবী ও বাগাভী মুকাতিলের একটি তুলনা আনেন: রাজত্বে সুলাইমান (আঃ) দাঊদ (আঃ)-এর চেয়ে বড় ছিলেন, বিচার-ফয়সালাতেও বেশি পারদর্শী। আর ইবাদতে দাঊদ (আঃ) ছিলেন বেশি নিমগ্ন। বাগাভীর পাঠে এরপর আছে, সুলাইমান (আঃ) আল্লাহর নিয়ামতের শোকরগুজার ছিলেন। এ মাপজোখ মুকাতিলের। ঠিক আগের আয়াতেই কুরআন দুজনকেই জ্ঞান দিয়েছে, দুজনের মুখেই একই প্রশংসা। এ লেখা কোনো নবীকে অন্যজনের উপরে স্থান দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sounds That Carry Meaning",
+          "bn": "যে আওয়াজে অর্থ থাকে"
+        },
+        "p": [
+          {
+            "en": "'Ullimna mantiq at-tayr: we have been taught the speech of birds. At-Tabari glosses it as fuhhimna kalamaha, we were made to understand their speech, and explains the word: the birds' sound became for him like a man's speech, since he understood it. Al-Baghawi says their sound is called mantiq because understanding comes from it, as it comes from people's talk. Al-Qurtubi says Allah favoured them by letting them grasp, from the birds' sounds, the meanings in their souls.",
+            "bn": "উল্লিমনা মানতিকাত তাইর: আমাদের পাখির ভাষা শেখানো হয়েছে। তাবারী এর ব্যাখ্যা দেন ফুহহিমনা কালামাহা, আমাদের তাদের কথা বুঝিয়ে দেওয়া হয়েছে। শব্দটির কারণও তিনি বলেন: তিনি বুঝতেন বলে পাখির আওয়াজ তাঁর কাছে মানুষের কথার মতোই হয়ে গিয়েছিল। বাগাভী বলেন, পাখির আওয়াজকে মানতিক বলা হয়েছে, কারণ মানুষের কথা থেকে যেমন বোঝা যায়, এ থেকেও তেমনি বোঝা যায়। কুরতুবীর ভাষায়, আল্লাহ তাঁদের উপর অনুগ্রহ করেছেন এভাবে: পাখির আওয়াজ শুনে তাঁরা পাখির মনের ভেতরের অর্থ ধরতে পারতেন।"
+          },
+          {
+            "en": "As-Sa'di points to the scenes that show it: Sulayman understood what the birds said, as when he and the hoopoe spoke back and forth, and as he understood the ant's words to the ants, both still to come in the surah. Ibn Kathir says Allah made him understand what birds say to each other as they fly, and what animals of every kind utter. In each gloss the wonder sits on the hearer's side. The birds kept their own sounds; Sulayman was given to understand them.",
+            "bn": "সা'দী সেই দৃশ্যগুলোর দিকে ইঙ্গিত করেন, যেখানে এর প্রমাণ মেলে। পাখিরা যা বলত সুলাইমান (আঃ) তা বুঝতেন। হুদহুদের সঙ্গে তাঁর কথা চালাচালি হয়েছে, পিঁপড়াদের উদ্দেশে এক পিঁপড়ার কথাও তিনি বুঝেছেন। দুটি ঘটনাই সূরার সামনের অংশে আসছে। ইবন কাসীর বলেন, উড়তে উড়তে পাখিরা পরস্পর কী বলে, আর নানা জাতের প্রাণী কী বলে, আল্লাহ সুলাইমান (আঃ)-কে তা বুঝিয়ে দিয়েছিলেন। প্রতিটি ব্যাখ্যায় বিস্ময়টা শ্রোতার দিকে। পাখিরা ডেকেছে নিজেদের আওয়াজেই, আর সুলাইমান (আঃ)-কে দেওয়া হয়েছিল তা বোঝার ক্ষমতা।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both list what each bird was heard saying, through Ka'b, Makhul and Farqad as-Sabakhi; in Ka'b's report the peacock says: as you treat others, so you will be treated. Al-Qurtubi also carries lines on birds raised to the Prophet ﷺ, one from al-Hasan with no Companion named, one from al-Hasan ibn 'Ali with no chain, and ties two birds to a prohibition he attributes to the Prophet ﷺ, naming no collection. Nothing here is built on any of it.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই তালিকা দেন, কোন পাখি কী বলত, কা'ব, মাকহুল আর ফারকাদ সাবাখীর সূত্রে। কা'বের বর্ণনায় যেমন ময়ূর বলে: যেমন আচরণ করবে, তেমন আচরণ পাবে। কুরতুবী পাখি নিয়ে এমন কিছু কথাও আনেন যা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। একটি হাসান থেকে, মাঝে কোনো সাহাবীর নাম নেই। আরেকটি হাসান ইবন আলী থেকে, কোনো সনদ ছাড়া। দুটি পাখির সঙ্গে তিনি নবী ﷺ-এর নামে একটি নিষেধাজ্ঞাও জুড়ে দেন, কোনো হাদীসগ্রন্থের নাম না বলে। এখানে এসবের কোনোটির উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Birds Only, or All That Lives",
+          "bn": "শুধু পাখি, নাকি সব প্রাণী"
+        },
+        "p": [
+          {
+            "en": "Did the gift cover birds alone? Al-Qurtubi sets out the sides. Qatada and ash-Sha'bi held that it concerned birds only, because the verse says birds, and they counted the ant as a bird, since ants can have wings; ash-Sha'bi said this ant had two. Another party said it covered all animals. Birds are named, on their reading, because they served among Sulayman's troops, shading him from the sun and carrying his errands, so they came up often, while his dealings with other animals were rare.",
+            "bn": "নিয়ামতটি কি শুধু পাখির বেলায়? কুরতুবী পক্ষগুলো সাজিয়ে দেন। কাতাদা ও শা'বীর মতে এটা কেবল পাখির ব্যাপার, কারণ আয়াতে পাখির কথাই আছে। পিঁপড়াকেও তাঁরা পাখির মধ্যে ধরেছেন, কেননা পিঁপড়ার ডানা হতে পারে। শা'বী বলেন, এই পিঁপড়াটির দুটি ডানা ছিল। আরেক দলের মতে এ ক্ষমতা ছিল সব প্রাণীর বেলায়। তাঁদের ব্যাখ্যায় পাখির নাম এসেছে, কারণ পাখিরা সুলাইমান (আঃ)-এর বাহিনীতে কাজ করত। রোদে ছায়া দিত, নানা কাজে তাদের পাঠানো হতো, তাই তাদের প্রসঙ্গ বারবার আসত। অন্য প্রাণীর সঙ্গে তাঁর কাজ পড়ত কালেভদ্রে।"
+          },
+          {
+            "en": "Others widen the word itself. Abu Ja'far an-Nahhas says mantiq can apply to what is understood without words, and Allah knows best what He meant. Ibn al-'Arabi is sharper: to say Sulayman knew only the speech of birds is a great shortfall, since people agree he understood even plants, each telling him its name, its use and its harm; so what of animals? Ma'arif al-Qur'an says birds are named because of the hoopoe's story, and the ant shows he understood the rest.",
+            "bn": "কেউ কেউ শব্দটিকেই প্রশস্ত করে পড়েন। আবু জা'ফর নাহহাস বলেন, কথা ছাড়াও যা বোঝা যায় তাকেও মানতিক বলা চলে, আর আল্লাহ কী বুঝিয়েছেন তা তিনিই ভালো জানেন। ইবনুল আরাবী আরও কড়া। তাঁর মতে, সুলাইমান (আঃ) কেবল পাখির ভাষা জানতেন বলা মানে বড় এক ঘাটতি। কারণ সবাই একমত, তিনি গাছপালার কথাও বুঝতেন। প্রতিটি গাছ তাঁকে নিজের নাম বলত, আর বলত কিসে তার উপকার, কিসে ক্ষতি। তাহলে প্রাণীর কথা আর কী বলা! মাআরিফুল কুরআন বলে, পাখির নাম এসেছে হুদহুদের ঘটনার কারণে, আর পিঁপড়ার ঘটনা দেখায় তিনি বাকিদের ভাষাও বুঝতেন।"
+          },
+          {
+            "en": "Whether anyone shared the gift, two commentators answer firmly. Ibn Kathir says no other human was given it, as far as we know from what Allah and His Messenger have told. The claim of 'the ignorant and the rabble' that animals spoke like humans before Sulayman he calls speech without knowledge: if everyone heard and understood birds and beasts, naming Sulayman for it would serve no purpose. As-Sa'di says simply that it belonged to no one but Sulayman.",
+            "bn": "এ নিয়ামতে আর কেউ শরিক ছিল কি না, এর জবাবে দুজন ব্যাখ্যাকার দৃঢ়। ইবন কাসীর বলেন, আল্লাহ ও তাঁর রাসূলের জানানো খবর থেকে আমরা যতটুকু জানি, আর কোনো মানুষকে এটা দেওয়া হয়নি। কিছু লোক দাবি করে, সুলাইমান (আঃ)-এর আগে প্রাণীরা মানুষের মতোই কথা বলত। তিনি একে বলেন অজ্ঞ ও আমজনতার কথা, জ্ঞানহীন বক্তব্য। সবাই যদি পাখি আর পশুর কথা শুনে বুঝত, তবে এ জন্য সুলাইমান (আঃ)-কে আলাদা করে উল্লেখের কোনো মানে থাকত না। সা'দী সোজা বলেন, এ ক্ষমতা সুলাইমান (আঃ) ছাড়া আর কারও ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Say It Aloud",
+          "bn": "সবাইকে শুনিয়ে বলা কেন"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha an-nas, O people: Sulayman does not keep the gift to himself. At-Tabari says he spoke to his people, and al-Qurtubi names them as the Children of Israel, adding that he spoke by way of thanks for Allah's favours. As-Sa'di gives the motive in three phrases: shukran lillah, in thanks to Allah; tabajjuhan bi-ihsanihi, rejoicing in His kindness; and tahadduthan bi-ni'matihi, speaking of His favour. At the verse's end he says Sulayman acknowledged Allah's favour in the most complete way.",
+            "bn": "ইয়া আইয়ুহান নাস, হে মানুষেরা: সুলাইমান (আঃ) নিয়ামতের কথা নিজের মধ্যে চেপে রাখেননি। তাবারী বলেন, তিনি কথাটা বলেছিলেন নিজের কওমকে। কুরতুবী তাদের পরিচয় দেন বনী ইসরাঈল বলে, আর যোগ করেন, তিনি বলেছিলেন আল্লাহর নিয়ামতের শোকর হিসেবে। সা'দী উদ্দেশ্যটা বলেন তিনটি শব্দবন্ধে: শুকরান লিল্লাহ, আল্লাহর শোকর হিসেবে; তাবাজ্জুহান বিইহসানিহি, তাঁর অনুগ্রহে আনন্দিত হয়ে; আর তাহাদ্দুসান বিনি'মাতিহি, তাঁর নিয়ামতের কথা বলে। আয়াতের শেষে গিয়ে তিনি বলেন, সুলাইমান (আঃ) আল্লাহর নিয়ামত স্বীকার করেছিলেন সবচেয়ে পূর্ণাঙ্গভাবে।"
+          },
+          {
+            "en": "Speaking of a favour is the language of 93:11: and as for the favour of your Lord, speak of it. What separates it from a boast is where the sentence points. Sulayman's gifts come in passive verbs, 'ullimna and utina, we were taught and we were given, so the Giver is present before His name is spoken, and the last word is fadl, bounty, something given rather than earned. Ibn Kathir's gloss keeps the same direction: this is the plain favour of Allah upon us.",
+            "bn": "নিয়ামতের কথা বলা ৯৩:১১ আয়াতের ভাষা: আর তোমার রবের নিয়ামতের কথা বলো। বড়াই থেকে একে আলাদা করে বাক্যটা কোন দিকে ইশারা করে, সেটা। সুলাইমান (আঃ)-এর ক্রিয়াগুলোতে দাতার নাম নেই: উল্লিমনা আর উতীনা, আমাদের শেখানো হয়েছে, আমাদের দেওয়া হয়েছে। নাম মুখে আসার আগেই তাই দাতা উপস্থিত। আর শেষ শব্দটি ফাদল, অনুগ্রহ, যা অর্জন নয়, দান। ইবন কাসীরের ব্যাখ্যাও একই দিকে যায়: এ আমাদের উপর আল্লাহর সুস্পষ্ট অনুগ্রহ।"
+          },
+          {
+            "en": "Why 'we', when he was one man? Ma'arif al-Qur'an calls it a regal idiom, used to impress his subjects so that they would not grow slack in obeying Allah and in following him. Ma'arif draws a ruling from it: rulers and officials may speak of themselves in the plural among those they govern, for the dignity of the office, provided it is not from arrogance. The 'we' upheld the office; the verbs still gave the credit away.",
+            "bn": "তিনি একা মানুষ, তবু 'আমরা' কেন? মাআরিফুল কুরআন বলে, এটা রাজকীয় বাকরীতি। উদ্দেশ্য ছিল প্রজাদের মনে প্রভাব ফেলা, যাতে আল্লাহর আনুগত্যে আর তাঁর অনুসরণে তারা ঢিলেমি না করে। মাআরিফুল কুরআন এ থেকে একটি বিধানও বের করে: শাসক ও দায়িত্বশীলেরা অধীনদের মাঝে পদের মর্যাদার খাতিরে নিজেদের বেলায় বহুবচন ব্যবহার করতে পারেন, শর্ত হলো তা অহংকার থেকে হবে না। 'আমরা' তুলে ধরেছে পদের মর্যাদা, আর ক্রিয়াগুলো কৃতিত্ব দিয়ে দিয়েছে দাতাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everything a Kingdom Needs",
+          "bn": "রাজ্য চালাতে যা লাগে"
+        },
+        "p": [
+          {
+            "en": "Wa-utina min kulli shay': and we have been given from everything. Ibn Kathir reads it as all that a king needs, and the Muyassar as all that need calls for. Ma'arif al-Qur'an says kull here is not universal but tied to a purpose, the things a government needs. At-Tabari reads it as every kind of good thing. Al-Baghawi says it means what is given to prophets and kings, and reports Ibn 'Abbas: the affairs of this world and the next.",
+            "bn": "ওয়া উতীনা মিন কুল্লি শাইয়িন: আর আমাদের সব কিছু থেকে দেওয়া হয়েছে। ইবন কাসীর পড়েন, একজন বাদশাহর যা কিছু লাগে। মুয়াসসার বলে, প্রয়োজন যা কিছু দাবি করে। মাআরিফুল কুরআন বলে, এখানে কুল্ল শব্দটি সর্বব্যাপী নয়, একটি উদ্দেশ্যে সীমিত: রাষ্ট্র চালাতে যা দরকার। তাবারীর পাঠে এর অর্থ সব রকমের কল্যাণ। বাগাভী বলেন, নবী ও বাদশাহদের যা দেওয়া হয় তা-ই, আর ইবন আব্বাস (রাঃ)-এর কথা আনেন: দুনিয়া ও আখিরাতের বিষয়াদি।"
+          },
+          {
+            "en": "Muqatil, in al-Baghawi, lists prophethood, kingship and the subjection of jinn, devils and winds. As-Sa'di says Allah gave him favours, means of rule and power such as He gave no other human, which is why he prayed as he did in 38:35. Then the verdict, al-fadl al-mubin. At-Tabari reads it as favour over all the people of their age, mubin because it is plain to whoever reflects on it. Al-Baghawi calls it the evident increase over what others were given.",
+            "bn": "বাগাভীতে মুকাতিল গুনে দেন নবুওয়াত, রাজত্ব, আর জিন, শয়তান ও বাতাসকে অধীন করে দেওয়া। সা'দী বলেন, আল্লাহ তাঁকে নিয়ামত, শাসনের উপকরণ আর ক্ষমতা এমনভাবে দিয়েছিলেন, যেমন আর কোনো মানুষকে দেননি। এ কারণেই ৩৮:৩৫ আয়াতে তাঁর সেই দোয়া। এরপর রায়: আল-ফাদলুল মুবীন। তাবারীর পাঠে এ হলো সমকালের সব মানুষের উপর শ্রেষ্ঠত্ব, আর মুবীন কারণ যে ভেবে দেখে তার কাছে তা স্পষ্ট। বাগাভী একে বলেন, অন্যদের যা দেওয়া হয়েছে তার উপর প্রকাশ্য বাড়তি।"
+          },
+          {
+            "en": "The verse begins with an inheritance no brother could share and ends with a bounty no one could claim to have earned. Its question for the reader touches both ends: what we will leave that heirs cannot divide, and whether, when we speak of our gifts, the sentence ends on ourselves or on the Giver.",
+            "bn": "আয়াত শুরু হয় এমন উত্তরাধিকার দিয়ে, যা কোনো ভাই ভাগ করে নিতে পারেনি। আর শেষ হয় এমন অনুগ্রহে, যা কেউ নিজের অর্জন বলে দাবি করতে পারে না। পাঠকের সামনে আয়াতের প্রশ্ন দুই প্রান্ত ছুঁয়ে যায়। আমরা কী রেখে যাব, যা ওয়ারিসেরা ভাগ করতে পারবে না? আর নিজের নিয়ামতের কথা বলার সময় বাক্যটা কি শেষ হয় আমাদের নিজেদের উপর, নাকি দাতার উপর?"
+          }
+        ]
+      }
+    ]
+  },
   "27:18": {
     "sections": [
       {

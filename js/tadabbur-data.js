@@ -50571,6 +50571,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stop hurrying toward what harms you while the good waits untouched; seek Allah's forgiveness now, while the door is open, that you may receive mercy.",
     "lessonBn": "কল্যাণ হাতের কাছে পড়ে থাকতে ক্ষতির দিকে ছোটা বন্ধ করুন; দরজা খোলা থাকতেই এখনই আল্লাহর কাছে ক্ষমা চান, যাতে রহমত পান।"
+  },
+  "27:16": {
+    "reflectionEn": "A king dies and his son stands up to speak. The verse does not list an estate. It says the son inherited his father, and the commentators ask what passed to him that his brothers could not share: knowledge, prophethood, the charge of rule. Then Sulayman turns to the people and names his gifts aloud: we were taught the speech of birds, we were given from everything. It could sound like a boast. He closes it with a verdict that points away from himself: this is the evident bounty. The gifts are announced so that the Giver is seen. I ask what will pass from me that no heir can divide, and whether, when I speak of what I have, the listener hears about me or about Him.",
+    "reflectionBn": "এক বাদশাহ চলে গেলেন, তাঁর ছেলে উঠে দাঁড়ালেন কথা বলতে। আয়াতে কোনো সম্পত্তির ফিরিস্তি নেই। শুধু বলা আছে, ছেলে পিতার উত্তরাধিকারী হলেন। ব্যাখ্যাকারেরা তাই খোঁজেন, এমন কী তাঁর হাতে এল যা ভাইদের মধ্যে ভাগ হয় না: জ্ঞান, নবুওয়াত, শাসনের দায়িত্ব। তারপর সুলাইমান (আঃ) মানুষের দিকে ফিরে নিজের পাওয়া নিয়ামতগুলোর নাম মুখে আনলেন: আমাদের পাখির ভাষা শেখানো হয়েছে, আমাদের সব কিছু থেকে দেওয়া হয়েছে। শুনতে বড়াইয়ের মতো লাগতে পারত। কিন্তু শেষ কথাটা তিনি নিজের দিক থেকে সরিয়ে দিলেন: এ তো সুস্পষ্ট অনুগ্রহ। নিয়ামতের ঘোষণা হলো, যাতে দাতাকে দেখা যায়। আমি তাই নিজেকে জিজ্ঞেস করি, আমার পরে এমন কী থেকে যাবে যা কোনো ওয়ারিস ভাগ করে নিতে পারে না? আর নিজের পাওয়া জিনিসের কথা যখন বলি, শ্রোতা কি আমার কথা শোনে, নাকি তাঁর কথা?",
+    "pointsEn": [
+      "What am I handing on to those after me that no will can divide: a skill, a habit of prayer, a way of keeping my word?",
+      "When I tell people about something good in my life, who is the hero of the story by the time I finish?",
+      "Is there a gift I never mention, not from humility, but because I have never noticed that it was given?",
+      "Which of my abilities do I quietly count as my own achievement rather than as bounty from Allah?",
+      "If I were given far more than I have now, what would keep my words about it pointed at the Giver?"
+    ],
+    "pointsBn": [
+      "আমার পরে যারা থাকবে, তাদের হাতে আমি এমন কী তুলে দিচ্ছি যা কোনো অসিয়ত ভাগ করতে পারে না: কোনো দক্ষতা, নামাজের অভ্যাস, নাকি কথা রাখার স্বভাব?",
+      "জীবনের কোনো ভালো ঘটনার কথা যখন মানুষকে শোনাই, গল্প শেষ হতে হতে তার নায়ক কে হয়ে দাঁড়ায়?",
+      "এমন কোনো নিয়ামত কি আছে যার কথা আমি কখনো মুখে আনি না? বিনয়ের কারণে নয়, বরং কখনো খেয়ালই করিনি যে এটা দেওয়া হয়েছে বলে?",
+      "আমার কোন যোগ্যতাকে আমি মনে মনে নিজের কৃতিত্ব বলে ধরে রেখেছি, আল্লাহর অনুগ্রহ বলে নয়?",
+      "আজ যা আছে তার চেয়ে অনেক বেশি পেলে কোন জিনিসটা আমার কথাকে দাতার দিকে ফিরিয়ে রাখবে?"
+    ],
+    "lessonEn": "Speak of what you have been given as Allah's evident bounty, not your own achievement, and care most for the inheritance no will can divide: faith, knowledge and good conduct.",
+    "lessonBn": "যা পেয়েছেন তার কথা বলুন আল্লাহর সুস্পষ্ট অনুগ্রহ হিসেবে, নিজের কৃতিত্ব হিসেবে নয়। আর সবচেয়ে বেশি যত্ন নিন সেই উত্তরাধিকারের, যা কোনো অসিয়ত ভাগ করতে পারে না: ঈমান, জ্ঞান আর সুন্দর আচরণ।"
   }
 };
 
