@@ -1839,6 +1839,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Man Without a Guide",
+          "bn": "পথপ্রদর্শকহীন মানুষটির পরে"
+        },
+        "p": [
+          {
+            "en": "Afa-man yattaqi bi-wajhihi su'a l-'adhabi yawma l-qiyamah: is he, then, who shields himself with his face from the worst of the punishment on the Day of Resurrection? Wa-qila li-z-zalimina dhuqu ma kuntum taksibun: and it will be said to the wrongdoers, taste what you used to earn. In Arabic the verse is thirteen words, and it does not stand alone. The verse just before it, 39:23, closed on a hard sentence: whoever Allah sends astray has no guide.",
+            "bn": "আফামান ইয়াত্তাকী বিওয়াজহিহী সূআল আযাবি ইয়াওমাল কিয়ামাহ: কিয়ামতের দিন যে লোক নিজের মুখ দিয়ে ভয়াবহ শাস্তি ঠেকাতে চাইবে, সে কি...? ওয়া কীলা লিয-যালিমীনা যূকূ মা কুনতুম তাকসিবূন: আর যালিমদের বলা হবে, তোমরা যা উপার্জন করতে, এবার তার স্বাদ নাও। আরবিতে আয়াতটি মাত্র তেরো শব্দের, কিন্তু আলাদা হয়ে দাঁড়িয়ে নেই। ঠিক আগের আয়াত ৩৯:২৩ শেষ হয়েছে কঠিন এক বাক্যে: আল্লাহ যাকে পথভ্রষ্ট করেন, তার কোনো পথপ্রদর্শক নেই।"
+          },
+          {
+            "en": "Opening the dispute over how the shielding happens, at-Tabari calls the man of the verse hadha d-dall, this man gone astray. The word comes from the root of the closing clause of 39:23, wa man yudlili llah, whoever Allah sends astray, and his wording keeps the two verses joined. Before that, 39:22 set two kinds of people side by side: the man whose breast Allah opened to Islam, and those whose hearts are hardened against His remembrance. This verse follows the second kind to the Day of Resurrection.",
+            "bn": "মুখ দিয়ে ঠেকানোটা কীভাবে ঘটে, এ নিয়ে মতভেদের আলোচনা শুরু করতে গিয়ে তাবারী আয়াতের মানুষটিকে ডাকেন 'হাযাদ-দাল্ল' বলে, মানে এই পথভ্রষ্ট লোকটি। শব্দটি সেই ধাতুরই, যা থেকে এসেছে ৩৯:২৩-এর শেষ বাক্য 'ওয়া মান ইউদলিলিল্লাহ', আল্লাহ যাকে পথভ্রষ্ট করেন। তাঁর শব্দচয়নেই দুই আয়াত জোড়া লেগে থাকে। তারও আগে ৩৯:২২ দুই ধরনের মানুষকে পাশাপাশি দাঁড় করিয়েছে। একদিকে সে, ইসলামের জন্য আল্লাহ যার বুক খুলে দিয়েছেন। অন্যদিকে তারা, আল্লাহর জিকির থেকে যাদের অন্তর শক্ত হয়ে গেছে। এ আয়াত দ্বিতীয় দলের পিছু নিয়ে কিয়ামতের দিন পর্যন্ত পৌঁছে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question With No Second Half",
+          "bn": "যে প্রশ্নের অর্ধেক উহ্য"
+        },
+        "p": [
+          {
+            "en": "The verse opens with afa-man, is he then who, and the passage has already opened two questions this way in the five verses before it: afa-man haqqa 'alayhi kalimatu l-'adhab at 39:19, and afa-man sharaha llahu sadrahu lil-islam at 39:22. Here the second term of the comparison never arrives. Al-Qurtubi names this in two words, wa-l-khabaru mahdhuf: the predicate has been dropped. At-Tabari counts the verse among the sentences whose answer is left unspoken, because what is said already points to it.",
+            "bn": "আয়াতটি শুরু হয়েছে 'আফামান' দিয়ে, মানে 'তবে কি সে, যে...'। আগের পাঁচ আয়াতের ভেতরেই এ অংশ দুটি প্রশ্ন এভাবে শুরু করেছে: ৩৯:১৯-এ 'আফামান হাক্কা আলাইহি কালিমাতুল আযাব', আর ৩৯:২২-এ 'আফামান শারাহাল্লাহু সাদরাহু লিল-ইসলাম'। এখানে তুলনার দ্বিতীয় পক্ষ আর আসেই না। কুরতুবী ব্যাপারটা দুই শব্দে সেরে ফেলেন: 'ওয়াল-খাবারু মাহযূফ', অর্থাৎ বিধেয় অংশটি উহ্য। তাবারী আয়াতটিকে সেই বাক্যগুলোর দলে রাখেন, যাদের জবাব মুখে আনা হয়নি, কারণ যা বলা হয়েছে তা-ই জবাবের দিকে ইশারা করে।"
+          },
+          {
+            "en": "The commentators fill the gap differently. At-Tabari supplies a contest of outcomes: is he better, or he who enjoys the Gardens? Al-Qurtubi records al-Akhfash supplying a near twin, afdal am man sa'ida, is he better, or he who found happiness, and in his text the gloss is followed by 41:40, where both halves are spoken: is he who is cast into the Fire better, or he who comes safe on the Day of Resurrection? Al-Baghawi supplies a likeness instead of a ranking: is he like the man who is safe from the punishment?",
+            "bn": "তাফসীরকারেরা ফাঁকটা ভরেন ভিন্ন ভিন্নভাবে। তাবারী ভরেন পরিণতির তুলনা দিয়ে: সে কি উত্তম, নাকি সে, যে জান্নাতে নিয়ামত ভোগ করে? কুরতুবী আখফাশের মত উদ্ধৃত করেন, যা প্রায় একই রকম: 'আফদালু আম মান সাইদা', সে কি উত্তম, নাকি যে সৌভাগ্য পেল? কুরতুবীর লেখায় এর পরেই আসে ৪১:৪০ আয়াত, যেখানে দুই পক্ষই উচ্চারিত: যাকে আগুনে নিক্ষেপ করা হবে সে উত্তম, নাকি যে কিয়ামতের দিন নিরাপদে আসবে? বাগাভী শ্রেষ্ঠত্বের বদলে সাদৃশ্যের প্রশ্ন বসান: সে কি তার মতো, যে আযাব থেকে নিরাপদ?"
+          },
+          {
+            "en": "Ibn Kathir fills it the same way: like the man who comes safe on the Day of Resurrection. The Muyassar writes the whole comparison out, with a reason on each side. Is he who is cast into the Fire shackled, unable to guard against it except with his face, because of his disbelief and his straying, better, or he who enjoys the Garden because Allah guided him? Its two causes, straying and Allah's guidance, are the two outcomes 39:23 has just named.",
+            "bn": "ইবন কাসীরও একইভাবে ভরেন: সে কি তার মতো, যে কিয়ামতের দিন নিরাপদে আসে? মুয়াসসার পুরো তুলনাটাই লিখে ফেলে, আর দুই দিকেই একটা করে কারণ জুড়ে দেয়। যাকে শিকলে বেঁধে আগুনে ফেলা হয়, মুখ ছাড়া আর কিছু দিয়ে যে আগুন ঠেকাতে পারে না, তার কুফর আর পথভ্রষ্টতার কারণে, সে কি উত্তম? নাকি সে, আল্লাহ হিদায়াত দিয়েছেন বলে যে জান্নাতে নিয়ামত ভোগ করে? মুয়াসসারের দুই কারণ, পথভ্রষ্টতা আর আল্লাহর হিদায়াত, ঠিক সেই দুই পরিণতি, যা ৩৯:২৩ এইমাত্র উল্লেখ করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Half Named for Both",
+          "bn": "এক পক্ষের নামেই দুই পক্ষ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names the device. In this verse, he says, one of the two parts was made to suffice for the other, citing a line of poetry: fa-ma adri idha yammamtu ardan, uridu l-khayra, ayyuhuma yalini. I do not know, when I set out for a land seeking good, which of the two will fall to me (our translation). The poet names only the good, yet asks about both, and Ibn Kathir glosses the pair: the good or the evil. The hearer supplies the missing half, as the hearer of the verse does.",
+            "bn": "ইবন কাসীর কৌশলটির নাম বলে দেন। তাঁর ভাষায়, এ আয়াতে দুই অংশের একটিকেই অন্যটির জন্য যথেষ্ট ধরা হয়েছে। প্রমাণ হিসেবে তিনি কবিতার একটি চরণ আনেন: 'ফামা আদরী ইযা ইয়াম্মামতু আরদান, উরীদুল খাইরা, আইয়ুহুমা ইয়ালীনী'। অর্থাৎ, কল্যাণের খোঁজে কোনো দেশের দিকে রওনা হলে আমি জানি না, দুইয়ের কোনটি আমার ভাগে পড়বে (আমাদের অনুবাদ)। কবি নাম নিয়েছেন শুধু কল্যাণের, অথচ প্রশ্ন করছেন দুটিকে নিয়েই। ইবন কাসীর জোড়াটা খুলে বলেন: কল্যাণ, নাকি অকল্যাণ। বাকি অর্ধেকটা শ্রোতা নিজেই বসিয়ে নেয়, আয়াতের শ্রোতাও তা-ই করে।"
+          },
+          {
+            "en": "He sets the verse beside others that centre on the face. Verse 67:22 asks whether he who walks fallen on his face is better guided than he who walks upright on a straight path, and 54:48 speaks of the Day they are dragged into the Fire on their faces. Verse 17:97, which he does not cite here, says they will be gathered on their faces. In each, the face is where the end of a life shows.",
+            "bn": "আয়াতটিকে তিনি রাখেন সেইসব আয়াতের পাশে, যার কেন্দ্রে আছে মুখ। ৬৭:২২ প্রশ্ন করে, যে উপুড় হয়ে মুখের ভরে চলে সে বেশি সঠিক পথে, নাকি যে সোজা হয়ে সরল পথে চলে? ৫৪:৪৮ বলে সেই দিনের কথা, যেদিন তাদের মুখের ভরে আগুনে টেনে নেওয়া হবে। ইবন কাসীর এখানে ১৭:৯৭ আনেননি, তবে সেখানে আছে, তাদের মুখের ভরে একত্র করা হবে। প্রতিটি জায়গায় জীবনের পরিণতি ফুটে ওঠে মুখেই।"
+          },
+          {
+            "en": "As-Sa'di fills the comparison from the other end. He opens with the absent man: is he whom Allah guided, and enabled to walk the road that leads to the abode of His honour, equal to him who stayed in misguidance and held to his stubbornness until he came to the Resurrection? On his reading the missing half is a man guided along the road, not merely safe at its end; that guidance is what 39:23 names as Allah's, discussed under that verse. The punishment is the end of a road kept to.",
+            "bn": "সা'দী তুলনাটা ভরেন উল্টো দিক থেকে। তিনি শুরু করেন অনুপস্থিত মানুষটিকে দিয়ে: আল্লাহ যাকে হিদায়াত দিয়েছেন আর তাঁর সম্মানের আবাসে পৌঁছানোর পথে চলার তাওফীক দিয়েছেন, সে কি তার সমান, যে গোমরাহিতে রয়ে গেছে আর কিয়ামত এসে পড়া পর্যন্ত জেদ আঁকড়ে থেকেছে? তাঁর পাঠে উহ্য অংশটি এমন মানুষ, যে পথ চলতে চলতে হিদায়াত পেয়েছে, শুধু শেষ মাথায় নিরাপদ নয়। এ সেই হিদায়াত, যাকে ৩৯:২৩ আল্লাহর হিদায়াত বলেছে। ওই আয়াতের আলোচনায় এ নিয়ে কথা হয়েছে। শাস্তিটা আসলে আঁকড়ে রাখা এক পথের শেষ মাথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falling, Dragged or Thrown Bound",
+          "bn": "পড়া, টানা, নাকি বেঁধে ছোড়া"
+        },
+        "p": [
+          {
+            "en": "How does a man shield himself with his face? At-Tabari says plainly that the people of interpretation differed. The first group says he is thrown into Jahannam face down, mukbuban 'ala wajhihi, and that is his shielding. Under it he gives Mujahid, through Ibn Abi Najih: yakhirru 'ala wajhihi fi n-nar, he falls on his face in the Fire. In the same report the verse is likened to 41:40.",
+            "bn": "মুখ দিয়ে কেউ নিজেকে বাঁচায় কীভাবে? তাবারী সোজাসুজি জানান, তাফসীরবিদদের মধ্যে এ নিয়ে মতভেদ আছে। একদল বলেন, তাকে উপুড় করে জাহান্নামে ছুড়ে ফেলা হবে, 'মাকবূবান আলা ওয়াজহিহী', আর এটাই তার ঠেকানো। এ মতের পক্ষে তিনি ইবন আবী নাজীহের সূত্রে মুজাহিদের কথা আনেন: 'ইয়াখিররু আলা ওয়াজহিহী ফিন-নার', সে আগুনের মধ্যে মুখ থুবড়ে পড়বে। একই বর্ণনায় আয়াতটিকে মেলানো হয়েছে ৪১:৪০-এর সঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi report Mujahid with a different verb, yujarru 'ala wajhihi, he is dragged on his face in the Fire. The second view at-Tabari records is that he is led to the Fire with his arms bound, maktufan, then thrown in, so that the first thing of him the Fire touches is his face. He adds that this view is mentioned from Ibn 'Abbas by a route he disliked to mention because its chain is weak. Al-Qurtubi gives the same bound-and-thrown reading from 'Ata' and Ibn Zayd.",
+            "bn": "কুরতুবী ও বাগাভী মুজাহিদের কথা আনেন ভিন্ন ক্রিয়ায়: 'ইউজাররু আলা ওয়াজহিহী', তাকে মুখের ভরে আগুনের মধ্যে টেনে নেওয়া হবে। তাবারীর লেখা দ্বিতীয় মতটি হল, হাত বাঁধা অবস্থায়, 'মাকতূফান', তাকে আগুনের দিকে নিয়ে গিয়ে ছুড়ে ফেলা হবে, ফলে আগুন সবার আগে ছোঁবে তার মুখ। তিনি এটাও জানান, মতটি ইবন আব্বাস (রাঃ) থেকে এমন এক সূত্রে উল্লেখ করা হয়, যার সনদ দুর্বল বলে তিনি তা উল্লেখ করা পছন্দ করেননি। বাঁধা অবস্থায় ছুড়ে ফেলার এই ব্যাখ্যাই কুরতুবী আনেন আতা ও ইবন যায়দ থেকে।"
+          },
+          {
+            "en": "Al-Baghawi's report from 'Ata' has another posture: he is thrown into the Fire upside down, mankusan, and the first part of him it touches is his face. Al-Qurtubi and al-Baghawi also record a longer picture from Muqatil, of hands chained to the neck and a burning rock hung there whose heat he cannot push from his face; it is Muqatil's alone, given without a chain. For all their differences the readings meet at a single point: the face, which a person protects before anything else, takes the blow.",
+            "bn": "বাগাভীর বর্ণনায় আতার কথায় ভঙ্গিটা আবার আলাদা: তাকে মাথা নিচে দিয়ে উল্টো করে, 'মানকূসান', আগুনে ফেলা হবে, আর আগুন প্রথম ছোঁবে তার মুখ। কুরতুবী ও বাগাভী মুকাতিল থেকে আরও দীর্ঘ এক ছবিও উদ্ধৃত করেন। সেখানে হাত গলার সঙ্গে শিকলে বাঁধা, গলায় ঝুলছে জ্বলন্ত এক পাথর, যার তাপ সে মুখ থেকে সরাতে পারে না। কথাটা কেবল মুকাতিলের, কোনো সনদ ছাড়া আনা। এত পার্থক্য সত্ত্বেও ব্যাখ্যাগুলো এক জায়গায় এসে মেলে: মানুষ সবার আগে যে মুখকে আগলে রাখে, আঘাতটা পড়ে সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Hands Cannot Help",
+          "bn": "হাত যখন কাজে আসে না"
+        },
+        "p": [
+          {
+            "en": "Several commentators explain why it is the face, of all things. The Muyassar says he is cast in shackled, so he can guard against the Fire only with his face. As-Sa'di gives the same reason in his own words: he shields himself with his face because his hands and his feet have been shackled. Ma'arif al-Qur'an makes the contrast with this life explicit. Here, when something harmful comes, a person fends it off with hands and feet to protect the face; there, with hands and feet tied, the face itself becomes the shield.",
+            "bn": "এত কিছু থাকতে মুখই কেন, তার ব্যাখ্যা কয়েকজন তাফসীরকার দিয়েছেন। মুয়াসসার বলে, তাকে শিকলে বেঁধে ফেলা হবে, তাই মুখ ছাড়া আর কিছু দিয়ে সে আগুন ঠেকাতে পারবে না। সা'দীও নিজের ভাষায় একই কারণ বলেন: তার হাত-পা শিকলে বাঁধা, তাই সে মুখ দিয়ে ঠেকায়। মাআরিফুল কুরআন এ জীবনের সঙ্গে তুলনাটা খুলে দেখায়। এখানে ক্ষতিকর কিছু এলে মানুষ হাত-পা দিয়ে তা সরিয়ে মুখ বাঁচায়। সেখানে হাত-পা বাঁধা, তাই মুখটাই হয়ে ওঠে ঢাল।"
+          },
+          {
+            "en": "As-Sa'di adds what makes this so severe: the face is the noblest of the limbs, and the least of the punishment leaves its mark on it. The same remark of his is discussed under 54:48, where the faces are dragged. Al-Baghawi glosses su' al-'adhab, the worst of the punishment, with a single word, shiddatuhu, its severity. So the verse does not picture a man escaping by some cleverness. It pictures him meeting the hardest part of the punishment with the part of himself he would most want to spare.",
+            "bn": "ব্যাপারটা এত কঠিন কেন, সা'দী তাও বলেন: অঙ্গগুলোর মধ্যে মুখ সবচেয়ে সম্মানিত, আর শাস্তির সামান্যতম অংশও তাতে দাগ ফেলে। তাঁর এই কথা ৫৪:৪৮-এর আলোচনায়ও এসেছে, যেখানে মুখের ভরে টেনে নেওয়ার কথা। বাগাভী 'সূউল আযাব', মানে ভয়াবহ শাস্তি, কথাটার ব্যাখ্যা দেন মাত্র এক শব্দে: 'শিদ্দাতুহূ', তার তীব্রতা। তাই আয়াতটি এমন কারও ছবি আঁকে না, যে কোনো কৌশলে পার পেয়ে যায়। ছবিটা বরং এমন মানুষের, যে শাস্তির সবচেয়ে কঠিন অংশের মুখোমুখি হয় নিজের সেই অঙ্গ দিয়ে, যাকে সে সবচেয়ে বেশি বাঁচিয়ে রাখতে চাইত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taqwa's Verb in Two Places",
+          "bn": "দুই জায়গায় তাকওয়ার ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The wording itself shows something that none of the commentaries read for this verse remarks on. Yattaqi, he shields himself, is the verb of taqwa. Shortly before, 39:20 used it for the other party: lakini lladhina ttaqaw rabbahum, but those who feared their Lord have chambers built above chambers. And 39:28 says the Qur'an came la'allahum yattaqun, so that they may be mindful. The passage uses the same verb for the believer's choice in this life and for the condemned man's reflex on that Day.",
+            "bn": "শব্দচয়নের একটা দিক আয়াতের ভাষাতেই চোখে পড়ে, যদিও এ আয়াতের জন্য পড়া কোনো তাফসীর তা নিয়ে কিছু বলেনি। 'ইয়াত্তাকী', সে নিজেকে বাঁচায়, এটি তাকওয়ারই ক্রিয়া। একটু আগেই ৩৯:২০ ক্রিয়াটি এনেছে অন্য দলের জন্য: 'লাকিনিল্লাযীনাত্তাকাও রাব্বাহুম', কিন্তু যারা তাদের রবকে ভয় করেছে, তাদের জন্য প্রাসাদের উপর প্রাসাদ। আর ৩৯:২৮ বলে, কুরআন এসেছে 'লাআল্লাহুম ইয়াত্তাকূন', যাতে তারা সাবধান হয়। দুনিয়াতে মুমিনের বেছে নেওয়া পথ, আর সেদিন দণ্ডিত মানুষের আত্মরক্ষার মরিয়া চেষ্টা, দুটোর জন্যই এখানে একই ক্রিয়া।"
+          },
+          {
+            "en": "Read together, the verses set out a choice about timing. Taqwa in this world is a guarding done with the whole of a life: with hands that give and hold back, feet that walk towards some places and away from others, a heart that fears its Lord. On as-Sa'di's and Ma'arif al-Qur'an's reading, this verse shows what is left when it was never done: bound hands and feet, and a face lifted against the worst of the punishment. Everyone guards himself with something. The question is when.",
+            "bn": "পাশাপাশি পড়লে আয়াতগুলো সময় বেছে নেওয়ার প্রশ্ন সামনে আনে। দুনিয়ার তাকওয়া মানে গোটা জীবন দিয়ে নিজেকে বাঁচানো। হাত দান করে, আবার দরকারে থেমেও যায়। পা কোনো জায়গার দিকে যায়, কোনো জায়গা এড়িয়ে চলে। অন্তর তার রবকে ভয় করে। সা'দী ও মাআরিফুল কুরআনের ব্যাখ্যায় এ আয়াত দেখায়, সেই বাঁচানো কখনো না ঘটলে শেষে কী পড়ে থাকে: বাঁধা হাত-পা, আর ভয়াবহ শাস্তির সামনে তুলে ধরা একটা মুখ। প্রত্যেকেই কিছু না কিছু দিয়ে নিজেকে বাঁচায়। প্রশ্ন শুধু কখন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Taste Their Earnings",
+          "bn": "নিজের উপার্জনের স্বাদ"
+        },
+        "p": [
+          {
+            "en": "Wa-qila li-z-zalimin: and it will be said to the wrongdoers. The verb names no speaker, and at-Tabari keeps it that way: it will be said on that Day. Al-Qurtubi and al-Baghawi name the speakers as the keepers of the Fire, al-khazana. Ibn Kathir and as-Sa'di describe the tone instead. He is rebuked, says Ibn Kathir, and as-Sa'di calls the words tawbikh and taqri', reproach and rebuke. Ibn Kathir also accounts for the turn from the single man to the plural: it is said to him and to those like him among the wrongdoers.",
+            "bn": "ওয়া কীলা লিয-যালিমীন: আর যালিমদের বলা হবে। ক্রিয়াটিতে বক্তার নাম নেই, তাবারীও নাম আনেন না: সেদিন বলা হবে। কুরতুবী ও বাগাভী বক্তার নাম বলে দেন: জাহান্নামের প্রহরীরা, 'আল-খাযানা'। ইবন কাসীর ও সা'দী বক্তার বদলে কথার সুরটা ধরিয়ে দেন। ইবন কাসীর বলেন, তাকে ধমক দেওয়া হবে, আর সা'দী কথাগুলোকে বলেন 'তাওবীখ' ও 'তাকরী', ভর্ৎসনা আর তিরস্কার। শুরুতে একজন মানুষের কথা, শেষে অনেকের উদ্দেশে কথা। এই বদলের ব্যাখ্যাও ইবন কাসীর দেন: কথাটা বলা হবে তাকে, আর যালিমদের মধ্যে তার মতো সবাইকে।"
+          },
+          {
+            "en": "Who are the wrongdoers? For at-Tabari they are those who wronged themselves by earning Allah's displeasure for themselves; for as-Sa'di, those who wronged themselves through disbelief and sins. Al-Qurtubi has the keepers speak simply to the disbelievers. Then dhuqu ma kuntum taksibun, taste what you used to earn. At-Tabari, the Muyassar and al-Baghawi read it as tasting the wabal, the evil consequence, of what was earned, and at-Tabari and the Muyassar specify the sins against Allah earned in the world. Al-Qurtubi reads it as the recompense of what they earned of sins.",
+            "bn": "যালিম কারা? তাবারীর মতে তারা, যারা নিজেদের জন্য আল্লাহর অসন্তুষ্টি কামাই করে নিজেদের উপর যুলুম করেছে। সা'দীর মতে তারা, যারা কুফর ও গুনাহ দিয়ে নিজেদের উপর যুলুম করেছে। কুরতুবীর বর্ণনায় প্রহরীরা কথাটা বলে সরাসরি কাফিরদের। তারপর 'যূকূ মা কুনতুম তাকসিবূন', তোমরা যা উপার্জন করতে, তার স্বাদ নাও। তাবারী, মুয়াসসার ও বাগাভী এর অর্থ করেন উপার্জনের 'ওয়াবাল', মানে মন্দ পরিণাম চেখে দেখা। তাবারী ও মুয়াসসার আরও খুলে বলেন, দুনিয়াতে আল্লাহর নাফরমানি করে যা কামানো হয়েছে। কুরতুবীর মতে এ হল গুনাহ থেকে কামানো জিনিসের প্রতিফল।"
+          },
+          {
+            "en": "Al-Qurtubi sets a verse beside it without giving its place: hadha ma kanaztum li-anfusikum fa-dhuqu ma kuntum taknizun. It is 9:35, said over those who hoarded: this is what you hoarded for yourselves, so taste what you used to hoard. Both endings share a shape: taste, then what you used to do, in the form Arabic uses for a settled habit, so what is tasted is named by what was gathered. None of the commentaries read for this verse attaches a hadith to it, and none gives an occasion of revelation.",
+            "bn": "কুরতুবী এর পাশে আরেকটি আয়াত রাখেন, কোথাকার আয়াত তা না বলেই: 'হাযা মা কানাযতুম লিআনফুসিকুম ফাযূকূ মা কুনতুম তাকনিযূন'। এটি ৯:৩৫, যারা সম্পদ জমিয়ে রাখত তাদের বলা হবে: এ হল তা, যা তোমরা নিজেদের জন্য জমিয়েছিলে, কাজেই যা জমাতে তার স্বাদ নাও। দুই সমাপ্তির গড়ন একই: স্বাদ নাও, তারপর তোমরা যা করতে, আরবির সেই গঠনে, যা লেগে থাকা অভ্যাস বোঝায়। ফলে যা চাখতে হয়, তার নাম রাখা হয়েছে জমানো জিনিসেরই নামে। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Living Face Is Meant",
+          "bn": "জীবিত কারও মুখ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the wrongdoers it names, on the Day of Resurrection, under Allah's judgement. It licenses nothing against any living person or community. No reader may picture a neighbour, a relative or an opponent with his face lifted against the Fire. As-Sa'di identifies the man of the verse by his end, someone who held to misguidance until he came to the Resurrection, and no one alive has reached that end. The verses that follow, 39:25 and 39:26, turn to earlier peoples who denied.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: কিয়ামতের দিন আল্লাহর বিচারের সামনে সেই যালিমদের কথা, যাদের কথা সে বলেছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা প্রতিপক্ষ কাউকে আগুনের সামনে মুখ তুলে ধরা অবস্থায় কল্পনা করার অধিকার কোনো পাঠকের নেই। সা'দী আয়াতের মানুষটিকে চিনিয়েছেন তার পরিণতি দিয়ে: কিয়ামত আসা পর্যন্ত যে গোমরাহিতে লেগে ছিল। জীবিত কেউ সেই পরিণতিতে পৌঁছায়নি। পরের দুই আয়াত, ৩৯:২৫ ও ৩৯:২৬, ফিরে যায় আগের সেই জাতিগুলোর দিকে, যারা অস্বীকার করেছিল।"
+          },
+          {
+            "en": "What the verse hands the reader is a mirror, and the mirror shows a reflex. When something comes at the face in this life, the hands go up before thought. Ma'arif al-Qur'an, describing its loss on that Day, stops to seek refuge with Allah from such a fate, the right response here too. The hands that can still rise today can be raised in du'a, opened in charity and held back from harm. The face that would have to shield its owner then can be lowered in sajdah now.",
+            "bn": "আয়াতটি পাঠকের হাতে তুলে দেয় একটা আয়না, আর আয়নায় দেখা যায় এক সহজাত ভঙ্গি। এ জীবনে মুখের দিকে কিছু ছুটে এলে ভাবার আগেই হাত উঠে যায়। মাআরিফুল কুরআন সেদিন সেই ভঙ্গি হারিয়ে যাওয়ার বর্ণনা দিয়ে থেমে যায়, আর এমন পরিণতি থেকে আল্লাহর কাছে আশ্রয় চায়। এখানেও সেটাই সঠিক জবাব। যে হাত আজও উঠতে পারে, তা দোয়ায় তোলা যায়, দানে খোলা যায়, অন্যায় থেকে গুটিয়ে রাখা যায়। যে মুখকে সেদিন মালিককে বাঁচানোর ঢাল হতে হবে, আজ তা সিজদায় নামিয়ে রাখা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "39:27": {
     "sections": [
       {

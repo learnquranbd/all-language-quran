@@ -52929,6 +52929,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call others to the good with care and leave their guidance to Allah; never pronounce anyone alive lost, and fear persisting in your own errors.",
     "lessonBn": "যত্ন নিয়ে মানুষকে ভালোর দিকে ডাকুন, তাদের হিদায়াত আল্লাহর হাতে ছেড়ে দিন। কোনো জীবিত মানুষকে ধ্বংসপ্রাপ্ত বলে রায় দেবেন না, আর নিজের ভুলে অটল থাকাকে ভয় করুন।"
+  },
+  "39:24": {
+    "reflectionEn": "When something flies at your face, your hands go up before you think. Several commentators picture, in this verse, a Day when the hands are bound, and a man must shield himself from the worst of the punishment with his face alone. The verse asks its question and leaves half of it unsaid: is he like the man who arrives safe? The answer is too plain to need saying. Its verb for shielding is the verb of taqwa, of guarding oneself, the same verb the passage uses for those who fear their Lord. Everyone guards himself with something. The question is when: now, while the hands are free to do good, or then, when only the face is left. And what he tastes is named his own earning.",
+    "reflectionBn": "কিছু একটা মুখের দিকে ছুটে এলে ভাবার আগেই হাত উঠে যায়। কয়েকজন তাফসীরকার এ আয়াতে এমন এক দিনের ছবি দেখেন, যেদিন হাত বাঁধা থাকবে, আর ভয়ংকর শাস্তি ঠেকাতে মানুষের কাছে ঢাল বলতে থাকবে শুধু তার মুখ। আয়াতটি প্রশ্ন তোলে, কিন্তু প্রশ্নের অর্ধেকটা মুখে আনে না: সে কি তার মতো, যে নিরাপদে এসে পৌঁছায়? উত্তর এত স্পষ্ট যে বলার দরকার পড়ে না। ঠেকানোর জন্য এখানে যে ক্রিয়া, সেটি তাকওয়ারই ক্রিয়া, অর্থাৎ নিজেকে বাঁচিয়ে চলা। রবকে যারা ভয় করে, একটু আগে তাদের কথা বলতেও এই আয়াতগুচ্ছ একই ক্রিয়া এনেছে। প্রত্যেকেই কিছু না কিছু দিয়ে নিজেকে বাঁচায়। প্রশ্ন শুধু কখন। এখন, যখন হাত খোলা আর নেক আমলের সুযোগ আছে? নাকি তখন, যখন মুখ ছাড়া আর কিছু বাকি থাকে না? আর যা তাকে চাখতে বলা হয়, তার নাম দেওয়া হয়েছে তার নিজেরই উপার্জন।",
+    "pointsEn": [
+      "When trouble comes at me, what do I reach to protect first, and what does that tell me about what I value most?",
+      "Which of my present habits would I least want handed back to me as what I used to earn?",
+      "Am I quietly counting on being among those who arrive safe without walking the road that leads there?",
+      "If guarding myself is a choice made now, what will I guard against this week for the sake of my Lord?",
+      "The verse leaves half its question unsaid because the answer is plain; what plain answer in my own life am I pretending not to see?"
+    ],
+    "pointsBn": [
+      "বিপদ ধেয়ে এলে আমি সবার আগে কী বাঁচাতে হাত বাড়াই? তা থেকে বোঝা যায়, আমার কাছে সবচেয়ে দামি কী?",
+      "আমার এখনকার কোন অভ্যাসটি 'তোমার উপার্জন' বলে আমার হাতে ফিরিয়ে দেওয়া হোক, তা আমি সবচেয়ে কম চাইব?",
+      "নিরাপদে পৌঁছানোর পথে না হেঁটেই আমি কি মনে মনে ধরে নিয়েছি যে নিরাপদ লোকদের মধ্যে আমিও থাকব?",
+      "নিজেকে বাঁচানোর সিদ্ধান্ত যদি এখনই নিতে হয়, তবে রবের খাতিরে এ সপ্তাহে আমি কোন জিনিস থেকে নিজেকে বাঁচিয়ে চলব?",
+      "উত্তর স্পষ্ট বলেই আয়াতটি প্রশ্নের অর্ধেক অনুচ্চারিত রেখেছে। আমার নিজের জীবনে কোন স্পষ্ট উত্তর আমি না দেখার ভান করছি?"
+    ],
+    "lessonEn": "Guard yourself now by fearing Allah, while your hands are still free to do good, so that you are not left on that Day shielding yourself with your face.",
+    "lessonBn": "হাত খোলা থাকতেই আল্লাহকে ভয় করে এখনই নিজেকে বাঁচিয়ে চলুন, যাতে সেদিন মুখ দিয়ে শাস্তি ঠেকানোর দশায় পড়তে না হয়।"
   }
 };
 
