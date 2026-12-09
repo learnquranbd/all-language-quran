@@ -2507,6 +2507,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Seasons, Two Reflexes",
+          "bn": "দুই মৌসুম, দুই প্রতিক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-idha adhaqna an-nasa rahmatan farihu biha: and when We let the people taste mercy, they rejoice in it. Wa-in tusibhum sayyi'atun bima qaddamat aydihim idha hum yaqnatun: and if an evil befalls them for what their hands have put forth, at once they despair. The verse follows 30:35, which asked whether Allah had sent down to the associators an authority that speaks of what they associate with Him; Ibn Kathir's abridged English calls that a rhetorical question meant to denounce them, since they have no such thing. Now the passage returns to an-nas, the people, already named in 30:33.",
+            "bn": "ওয়া ইযা আযাকনান নাসা রাহমাতান ফারিহূ বিহা: আর আমি যখন মানুষকে রহমতের স্বাদ দিই, তারা তাতে উল্লসিত হয়। ওয়া ইন তুসিবহুম সাইয়িআতুন বিমা কাদ্দামাত আইদীহিম ইযা হুম ইয়াকনাতূন: আর তাদের হাত যা আগে পাঠিয়েছে তার কারণে কোনো মন্দ যদি তাদের পেয়ে বসে, সঙ্গে সঙ্গে তারা হতাশ হয়ে পড়ে। আয়াতটি এসেছে ৩০:৩৫-এর পরে। সেখানে প্রশ্ন ছিল, আল্লাহ কি মুশরিকদের কাছে এমন কোনো দলীল নাযিল করেছেন, যা তাদের শিরকের পক্ষে কথা বলে? ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, প্রশ্নটি তাদের ভর্ৎসনা করার জন্য, কারণ এমন কিছু তাদের কাছে নেই। এবার আলোচনা ফিরে আসে আন-নাস, অর্থাৎ মানুষের কথায়, যাদের নাম ৩০:৩৩-এ আগেই এসেছে।"
+          },
+          {
+            "en": "Set the two verses about hardship side by side. In 30:33, when harm touches the people, they call upon their Lord, munibina ilayhi, turning to Him; then when He lets them taste mercy, at once a party of them associate others with their Lord. Here, when they taste mercy they rejoice, and when an evil befalls them, at once they despair. The same particle, idha, stands before both turns; the English rendering used here gives it as at once in the first verse and immediately in this one.",
+            "bn": "বিপদের কথা আছে এমন দুটি আয়াত পাশাপাশি রাখুন। ৩০:৩৩-এ মানুষকে যখন কষ্ট স্পর্শ করে, তারা তাদের রবকে ডাকে, মুনীবীনা ইলাইহি, তাঁর দিকে ফিরে। তারপর তিনি যখন তাদের রহমতের স্বাদ দেন, তখনই তাদের একদল রবের সঙ্গে শরীক করে বসে। আর এখানে রহমতের স্বাদ পেলে তারা উল্লসিত হয়, মন্দ কিছু পেয়ে বসলে সঙ্গে সঙ্গে হতাশ হয়ে পড়ে। দুই জায়গাতেই মোড় ঘোরার আগে বসেছে একই শব্দ, ইযা। এখানে ব্যবহৃত ইংরেজি অনুবাদ দুই জায়গাতেই একে 'সঙ্গে সঙ্গে' অর্থে নিয়েছে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse explains how people can call on their Lord in hardship in 30:33 and despair in hardship here, and this article supplies no explanation of its own. Ibn Kathir's abridged English heads 30:33 to 30:37 as a single passage: how man sways between tawhid and shirk, and between joy and despair, according to his circumstances. Both pictures stand under that heading, and they are left standing there together.",
+            "bn": "৩০:৩৩-এ বিপদে পড়ে মানুষ রবকে ডাকে, আর এখানে বিপদে পড়ে হতাশ হয়। দুটো কীভাবে মেলে, এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর তা ব্যাখ্যা করেনি। এই লেখাও নিজের পক্ষ থেকে কোনো ব্যাখ্যা জুড়ে দিচ্ছে না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৩০:৩৩ থেকে ৩০:৩৭ পর্যন্ত অংশটিকে একই শিরোনামের নিচে রেখেছে: অবস্থা বুঝে মানুষ কীভাবে তাওহীদ আর শিরকের মাঝে, আনন্দ আর হতাশার মাঝে দোল খায়। দুটো ছবিই সেই শিরোনামের নিচে আছে, আর এখানেও সেভাবেই পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain, Plenty, Security",
+          "bn": "বৃষ্টি, প্রাচুর্য, নিরাপত্তা"
+        },
+        "p": [
+          {
+            "en": "What is the mercy they are made to taste? Al-Qurtubi gives three answers and names who gave two of them. Yahya ibn Sallam: al-khisb, as-sa'a and al-'afiya, fertility, plenty and wellbeing. An-Naqqash: blessing and rain. The third comes under the words it is said: security and ease. Then al-Qurtubi closes the list in his own words: wa-l-ma'na mutaqarib, the meaning is close. He does not choose among them; for him they are near enough to count as a single answer in different words.",
+            "bn": "যে রহমতের স্বাদ তাদের দেওয়া হয়, তা কী? কুরতুবী তিনটি উত্তর দেন, তার দুটির সঙ্গে বক্তার নামও বলেন। ইয়াহইয়া ইবন সাল্লাম: আল-খিসব, আস-সাআ, আল-আফিয়া, অর্থাৎ ফসলের প্রাচুর্য, সচ্ছলতা আর সুস্থতা। নাক্কাশ: নিয়ামত আর বৃষ্টি। তৃতীয়টি আসে 'বলা হয়' কথাটি দিয়ে: নিরাপত্তা আর স্বস্তি। তারপর কুরতুবী নিজেই তালিকাটা শেষ করেন: ওয়াল মা'না মুতাকারিব, অর্থগুলো কাছাকাছি। তিনি কোনোটিকে বেছে নেন না। তাঁর কাছে এগুলো একই উত্তরের ভিন্ন ভিন্ন ভাষা।"
+          },
+          {
+            "en": "The other commentators draw from the same store. At-Tabari: fertility, ease and wellbeing in bodies and in wealth. Al-Baghawi: fertility and abundant rain. As-Sa'di: health, wealth, victory and the like. Al-Muyassar: health, wellbeing and ease. Rain and harvest stand beside health and safety. The glosses stay with the goods of this life; none of them reads the mercy here as guidance or revelation. The verb of tasting is taken up under 30:46, and the joy, farah, which al-Muyassar and as-Sa'di call a joy of insolence and not of thanks, under 42:48.",
+            "bn": "অন্য তাফসীরকারেরাও একই ভাণ্ডার থেকে নেন। তাবারী: ফসলের প্রাচুর্য, সচ্ছলতা, আর শরীর ও সম্পদে সুস্থতা। বাগাভী: ফসলের প্রাচুর্য আর প্রচুর বৃষ্টি। সা'দী: সুস্থতা, ধনসম্পদ, বিজয় ও এ জাতীয় কিছু। মুয়াসসার: সুস্থতা, ভালো থাকা আর সচ্ছলতা। বৃষ্টি আর ফসলের পাশেই আছে স্বাস্থ্য আর নিরাপত্তা। ব্যাখ্যাগুলো দুনিয়ার কল্যাণের মধ্যেই থাকে। এখানকার রহমতকে কেউ হেদায়াত বা ওহী অর্থে নেননি। স্বাদ দেওয়ার ক্রিয়াটি নিয়ে আলোচনা আছে ৩০:৪৬-এ। আর আনন্দ, অর্থাৎ ফারাহ, যাকে মুয়াসসার ও সা'দী বলেন অহংকারের আনন্দ, শুকরিয়ার নয়, তার আলোচনা আছে ৪২:৪৮-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Grieves Them",
+          "bn": "যা তাদের কষ্ট দেয়"
+        },
+        "p": [
+          {
+            "en": "Then the second half: wa-in tusibhum sayyi'atun, and if an evil befalls them. Al-Qurtubi again names his sources. Mujahid: bala' wa-'uquba, affliction and punishment. As-Suddi: qaht al-matar, the rain held back. At-Tabari holds both together: a hardship of drought and famine, and affliction in wealth and in bodies. Al-Baghawi has drought and little rain, and adds, with the words it is said, fear and affliction. Al-Muyassar lists sickness, poverty, fear and constriction.",
+            "bn": "তারপর দ্বিতীয় অংশ: ওয়া ইন তুসিবহুম সাইয়িআতুন, আর কোনো মন্দ যদি তাদের পেয়ে বসে। কুরতুবী এখানেও সূত্রের নাম বলেন। মুজাহিদ: বালা ওয়া উকূবা, বিপদ আর শাস্তি। সুদ্দী: কাহতুল মাতার, বৃষ্টি বন্ধ হয়ে যাওয়া। তাবারী দুটোকেই একসঙ্গে ধরেন: খরা আর দুর্ভিক্ষের কষ্ট, সেই সঙ্গে সম্পদ ও শরীরের উপর বিপদ। বাগাভী বলেন খরা আর অল্প বৃষ্টি, তারপর 'বলা হয়' কথাটি দিয়ে যোগ করেন ভয় আর বিপদ। মুয়াসসারের তালিকায় আছে অসুখ, দারিদ্র্য, ভয় আর জীবনের সংকীর্ণতা।"
+          },
+          {
+            "en": "As-Sa'di's gloss is the shortest and stays closest to the word: halun tasu'uhum, a state that grieves them, with the verb drawn from the same root as sayyi'a. Laid beside the mercy glosses, the lists answer each other almost item for item: fertility against drought, rain given against rain withheld, health against sickness, plenty against poverty, security against fear. The evil of this half is not first a wrong that someone commits. It is the bad season itself.",
+            "bn": "সা'দীর ব্যাখ্যা সবচেয়ে ছোট, আর শব্দটির সবচেয়ে কাছাকাছি: হালুন তাসূউহুম, এমন অবস্থা যা তাদের কষ্ট দেয়। এ ক্রিয়াটি এসেছে সাইয়িআ শব্দের ধাতু থেকেই। রহমতের ব্যাখ্যাগুলোর পাশে রাখলে দুই তালিকা প্রায় জিনিসে জিনিসে মিলে যায়: ফসলের প্রাচুর্যের বিপরীতে খরা, বৃষ্টির বিপরীতে বৃষ্টি বন্ধ, সুস্থতার বিপরীতে অসুখ, সচ্ছলতার বিপরীতে দারিদ্র্য, নিরাপত্তার বিপরীতে ভয়। তাই এই অংশের মন্দ প্রথমত কারও করা অন্যায় নয়। এ হলো খারাপ সময়টাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Us, Sent Ahead by Them",
+          "bn": "আল্লাহর পক্ষ থেকে, তাদের হাতের কারণে"
+        },
+        "p": [
+          {
+            "en": "The verse names an agent for the mercy, We, and none for the evil, which simply befalls them. Unlike 30:33, it does not add from Him after the mercy. At-Tabari's paraphrase supplies the phrase in both halves: when fertility and ease reach people minna, from Us, they rejoice in that, and when a hardship reaches them minna, from Us, of drought and famine. Al-Muyassar supplies it for the mercy alone. In at-Tabari's reading the lean season and the green come from the same Lord.",
+            "bn": "রহমতের বেলায় আয়াতটি কর্তার নাম বলে: 'আমি'। মন্দের বেলায় কোনো কর্তা নেই, মন্দ শুধু তাদের পেয়ে বসে। ৩০:৩৩-এর মতো এখানে রহমতের পরে 'তাঁর পক্ষ থেকে' কথাটিও নেই। তাবারী তাঁর ব্যাখ্যায় কথাটি দুই অংশেই বসিয়ে দেন। ফসলের প্রাচুর্য আর সচ্ছলতা যখন মিন্না, আমার পক্ষ থেকে, মানুষের কাছে পৌঁছে, তারা খুশি হয়। আর খরা ও দুর্ভিক্ষের কষ্ট যখন মিন্না, আমার পক্ষ থেকে, তাদের পেয়ে বসে। মুয়াসসার কথাটি বসান কেবল রহমতের বেলায়। তাবারীর পাঠে অভাবের মৌসুম আর সবুজ মৌসুম আসে একই রবের কাছ থেকে।"
+          },
+          {
+            "en": "Then at-Tabari gives the cause in the verse's own words. Bima qaddamat aydihim: for the evil deeds they had sent ahead, between themselves and Allah, and the sins they committed. Al-Qurtubi: for what they did of sins. Al-Baghawi writes min as-sayyi'at, of evil deeds, so that in his gloss a sayyi'a that befalls comes for sayyi'at that were done. Al-Muyassar and as-Sa'di say the same in other words. The hands return in 30:41, and the article there takes the phrase up.",
+            "bn": "তারপর তাবারী কারণটি বলেন আয়াতের নিজের ভাষায়। বিমা কাদ্দামাত আইদীহিম: নিজেদের আর আল্লাহর মাঝে তারা যেসব মন্দ আমল আগে পাঠিয়েছে, আর যেসব গুনাহে জড়িয়েছে, তার কারণে। কুরতুবী: তারা যে গুনাহ করেছে, তার কারণে। বাগাভী লেখেন মিনাস সাইয়িআত, মন্দ কাজ থেকে। ফলে তাঁর ব্যাখ্যায় যে সাইয়িআ এসে পড়ে, তা আসে আগে করা সাইয়িআতের কারণে। মুয়াসসার আর সা'দীও অন্য ভাষায় একই কথা বলেন। হাতের কথা আবার এসেছে ৩০:৪১-এ, সেখানকার লেখায় কথাটির আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Despair Gives Up",
+          "bn": "হতাশা কিসের আশা ছাড়ে"
+        },
+        "p": [
+          {
+            "en": "Idha hum yaqnatun: at once they despair. At-Tabari defines the word plainly: al-qunut is al-iyas, giving up hope. For the usage he cites a half-line of Humayd al-Arqat: qad wajadu al-Hajjaja ghayra qanit, they have found al-Hajjaj not despairing. Ibn Kathir sets the verb beside a near synonym, qanata wa-ayisa: he despairs and loses hope. Al-Qurtubi records the readings of the verb, which differ in its vowels; the article on 15:56 sets them out, and they are not repeated here.",
+            "bn": "ইযা হুম ইয়াকনাতূন: সঙ্গে সঙ্গে তারা হতাশ হয়ে পড়ে। তাবারী শব্দটির সংজ্ঞা দেন সোজা কথায়: আল-কুনূত মানে আল-ইয়াস, আশা ছেড়ে দেওয়া। শব্দটির ব্যবহার দেখাতে তিনি হুমাইদ আল-আরকাতের একটি চরণের অর্ধেক উদ্ধৃত করেন: কাদ ওয়াজাদুল হাজ্জাজা গাইরা কানিত, তারা হাজ্জাজকে পেয়েছে হতাশাহীন। ইবন কাসীর ক্রিয়াটির পাশে রাখেন কাছাকাছি অর্থের আরেকটি শব্দ: কানাতা ওয়া আইসা, সে হতাশ হয়, আশা হারায়। কুরতুবী ক্রিয়াটির বিভিন্ন কিরাআত উল্লেখ করেন, যেগুলোর পার্থক্য স্বরচিহ্নে। ১৫:৫৬-এর লেখায় সেগুলোর বিবরণ আছে, এখানে আর দোহরানো হলো না।"
+          },
+          {
+            "en": "The commentators agree on giving up hope, but not on what the hope was for. At-Tabari: they despair of al-faraj, relief. Al-Qurtubi, as the view of al-jumhur, the majority: of mercy and relief. Al-Baghawi: of Allah's mercy. As-Sa'di and al-Muyassar narrow it to the hardship itself: they despair of that poverty or sickness ever lifting. Ibn Kathir stretches it across time: the man despairs that any good will come to him after that, bil-kulliyya, at all. The range runs from a trouble that will not end to a mercy that will not come.",
+            "bn": "আশা ছেড়ে দেওয়ার কথায় সবাই একমত। কিন্তু কিসের আশা, সেখানে মত আলাদা। তাবারী: তারা আল-ফারাজ, অর্থাৎ মুক্তির আশা ছেড়ে দেয়। কুরতুবী, জুমহুর বা অধিকাংশের মত হিসেবে: রহমত আর মুক্তির আশা। বাগাভী: আল্লাহর রহমতের আশা। সা'দী আর মুয়াসসার একে কষ্টটার মধ্যেই সীমিত রাখেন: সেই দারিদ্র্য বা অসুখ কোনোদিন দূর হবে, এ আশা তারা ছেড়ে দেয়। ইবন কাসীর একে সময়ের দিকে ছড়িয়ে দেন: এরপর আর কোনো কল্যাণ তার কাছে আসবে, এ আশা সে বিল-কুল্লিয়্যা, একেবারেই হারায়। পরিসরটা তাই এক কষ্ট না কাটার হতাশা থেকে রহমত না আসার হতাশা পর্যন্ত।"
+          },
+          {
+            "en": "Al-Qurtubi then records a gloss that stands apart from all of these. Al-Hasan said: al-qunut is tark fara'id Allah fi as-sirr, abandoning Allah's obligations in secret. On this reading the word names less a feeling than a practice: what a person quietly stops doing where no one sees. Al-Qurtubi places it after the majority's view and adds nothing to it. It is reported here as he reports it, a lone name set beside the majority.",
+            "bn": "তারপর কুরতুবী এমন একটি ব্যাখ্যা উল্লেখ করেন, যা এদের সবার থেকে আলাদা। হাসান বলেছেন: আল-কুনূত হলো তারকু ফারাইদিল্লাহি ফিস সির, গোপনে আল্লাহর ফরজগুলো ছেড়ে দেওয়া। এ ব্যাখ্যায় শব্দটি মনের অবস্থার চেয়ে বেশি একটা আচরণের নাম: কেউ দেখছে না এমন জায়গায় মানুষ চুপচাপ যা করা বন্ধ করে দেয়। কুরতুবী এটিকে অধিকাংশের মতের পরে রাখেন, নিজে কিছু যোগ করেন না। এখানেও এটি সেভাবেই রইল, অধিকাংশের পাশে একক একটি নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Find Them Despairing",
+          "bn": "দেখবেন, তারা হতাশ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari also stops on the grammar of the last clause. The sentence opens with in, if, and its answer is a nominal clause, hum yaqnatun, they are despairing, brought in by idha. He calls it jawab al-jaza', the answer of the condition, because idha stands in for a verb it points to. The sentence works as if it said: and if an evil befalls them, wajadtahum yaqnatun, you found them despairing; or you find them, or you saw them, or you see them.",
+            "bn": "শেষ বাক্যাংশের ব্যাকরণেও তাবারী থামেন। বাক্যটি শুরু হয় ইন, অর্থাৎ 'যদি' দিয়ে। তার জবাব হুম ইয়াকনাতূন, তারা হতাশ, আর এ জবাব আসে ইযা শব্দটির পরে। তাবারী একে বলেন জাওয়াবুল জাযা, শর্তের জবাব। কারণ ইযা এখানে এমন এক ক্রিয়ার জায়গা নিয়েছে, যার দিকে সে ইঙ্গিত করে। বাক্যটি যেন বলছে: কোনো মন্দ যদি তাদের পেয়ে বসে, ওয়াজাদতাহুম ইয়াকনাতূন, আপনি তাদের পেলেন হতাশ অবস্থায়। কিংবা পাবেন, কিংবা দেখলেন, কিংবা দেখবেন।"
+          },
+          {
+            "en": "He then records a second account. A Basran grammarian used to say that idha could serve as the answer because it is tied to the first statement, bi-manzilat al-fa', standing where the fa' would stand. At-Tabari reports this without arguing. What his own paraphrase adds is an onlooker: you look, and you find them despairing. The same particle stood before the turn to shirk in 30:33.",
+            "bn": "তারপর তিনি আরেকটি ব্যাখ্যা উল্লেখ করেন। বসরার এক ব্যাকরণবিদ বলতেন, ইযা জবাবের কাজ করতে পারে, কারণ তা আগের কথার সঙ্গে জোড়া লাগানো, বিমানযিলাতিল ফা, অর্থাৎ ফা যেখানে বসত, সেখানে বসেছে। তাবারী মতটি উল্লেখ করেন, খণ্ডন করেন না। তাঁর নিজের ব্যাখ্যা যা যোগ করে, তা একজন দর্শক: আপনি তাকান, আর দেখেন তারা হতাশ। ৩০:৩৩-এ শিরকের দিকে মোড় ঘোরার আগেও এই একই শব্দ ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fed, It Kicks; Hungry, It Brays",
+          "bn": "পেট ভরলে লাথি, খালি পেটে চিৎকার"
+        },
+        "p": [
+          {
+            "en": "Who is being described? The commentators divide here as they do on 11:10 and 42:48, and the division is named without being settled. Al-Qurtubi: the verse is a description of al-kafir, the disbeliever, who despairs at hardship and grows insolent at blessing. Al-Baghawi: this is contrary to the description of the believer. Against them, Ibn Kathir calls it a censure of man as he is, except whom Allah protects and grants success, and as-Sa'di and al-Muyassar call it the nature of most people in ease and hardship.",
+            "bn": "এখানে কাদের কথা বলা হচ্ছে? ১১:১০ আর ৪২:৪৮-এর মতো এখানেও তাফসীরকারেরা দুই ভাগে বিভক্ত। এখানে শুধু ভাগ দুটির নাম বলা হলো, কোনোটির পক্ষে রায় নয়। কুরতুবী: আয়াতটি আল-কাফির, অর্থাৎ অবিশ্বাসীর বর্ণনা, যে কষ্টে হতাশ হয় আর নিয়ামতে অহংকারী হয়ে ওঠে। বাগাভী: এটি মুমিনের বর্ণনার বিপরীত। অন্যদিকে ইবন কাসীর বলেন, এটি মানুষ হিসেবে মানুষের প্রতি ভর্ৎসনা, তবে আল্লাহ যাকে রক্ষা করেন ও তাওফীক দেন, সে ছাড়া। আর সা'দী ও মুয়াসসার বলেন, সুখে-দুঃখে এটাই অধিকাংশ মানুষের স্বভাব।"
+          },
+          {
+            "en": "Al-Qurtubi gives his reading a proverb, introduced with as it was said: ka-himari as-su', like the bad donkey; if you feed it, it kicks people, and if it goes hungry, it brays. Then he widens his own reading: and many in whose hearts faith has not taken firm root are in this position. So the commentator who names the disbeliever still allows that a faith without roots can wear the same two faces, kicking when fed and braying when hungry.",
+            "bn": "কুরতুবী তাঁর পাঠের সঙ্গে একটি প্রবাদ জুড়ে দেন, 'যেমন বলা হয়েছে' কথাটি দিয়ে: কা-হিমারিস সূ, মন্দ গাধার মতো। খেতে দিলে মানুষকে লাথি মারে, ক্ষুধা পেলে চেঁচায়। তারপর তিনি নিজের পাঠকেই প্রশস্ত করেন: যাদের অন্তরে ঈমান দৃঢ়ভাবে শিকড় গাড়েনি, তাদের অনেকেই এই অবস্থায়। অর্থাৎ যে তাফসীরকার কাফিরের নাম নেন, তিনিও মানেন যে শিকড়হীন ঈমানেরও এই দুই চেহারা হতে পারে: পেট ভরলে লাথি, খালি পেটে চিৎকার।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi then end on nearly the same sentence: the believer thanks his Lord at blessing and hopes in Him at hardship. It answers the verse half for half, thanks in place of insolence and hope in place of despair. Ibn Kathir closes with the narration of the believer whose every affair is good, which he cites from the Sahih; it is quoted under 30:51 and not repeated here. No other narration is attached to this verse in the commentaries fetched.",
+            "bn": "কুরতুবী আর বাগাভী তারপর প্রায় একই বাক্যে শেষ করেন: মুমিন নিয়ামতের সময় রবের শুকরিয়া আদায় করে, আর কষ্টের সময় তাঁর কাছে আশা রাখে। বাক্যটি আয়াতের দুই অংশের জবাব দেয় অংশে অংশে: অহংকারের জায়গায় শুকরিয়া, হতাশার জায়গায় আশা। ইবন কাসীর শেষ করেন সেই বর্ণনা দিয়ে, যাতে মুমিনের সব অবস্থাই কল্যাণের। তিনি এটি সহীহ থেকে উদ্ধৃত করেন। ৩০:৫১-এর লেখায় হাদীসটি উদ্ধৃত আছে, এখানে আর দোহরানো হলো না। সংগৃহীত তাফসীরগুলোতে এ আয়াতের সঙ্গে অন্য কোনো বর্ণনা যুক্ত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ignorance, Then a Question",
+          "bn": "অজ্ঞতার জবাবে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his short comment with a judgement on the despair itself: wa-hadha jahlun minhum wa-'adamu ma'rifa, and this is ignorance on their part and a lack of knowledge. He does not say which knowledge is lacking. The next verse, 30:37, asks: do they not see that Allah extends provision for whom He wills and restricts it? Indeed in that are signs for a people who believe. It does not argue with the despair; it asks them to look.",
+            "bn": "সা'দী তাঁর সংক্ষিপ্ত ব্যাখ্যা শেষ করেন হতাশা নিয়েই একটি রায় দিয়ে: ওয়া হাযা জাহলুন মিনহুম ওয়া আদামু মা'রিফা, এটা তাদের অজ্ঞতা আর জ্ঞানের অভাব। কোন জ্ঞানের অভাব, তা তিনি বলেন না। পরের আয়াত, ৩০:৩৭, প্রশ্ন করে: তারা কি দেখে না, আল্লাহ যার জন্য ইচ্ছা রিযক প্রশস্ত করেন আর সীমিত করেন? নিশ্চয়ই এতে বিশ্বাসী লোকদের জন্য নিদর্শন আছে। আয়াতটি হতাশার সঙ্গে তর্ক করে না, শুধু তাকিয়ে দেখতে বলে।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English glosses 30:37 briefly: it is He who controls and does that, by His wisdom and justice, expanding the provision for some and restricting it for others. Read straight after this verse, the widening and the narrowing are the two seasons again, now named as His doing. The despair treated a hard season as final; the next verse calls both seasons signs.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৩০:৩৭-এর ব্যাখ্যা দেয় অল্প কথায়: এটা তিনিই নিয়ন্ত্রণ করেন, তিনিই করেন, নিজের প্রজ্ঞা ও ন্যায় অনুযায়ী। কারও জন্য রিযক প্রশস্ত করেন, কারও জন্য সংকুচিত। এ আয়াতের ঠিক পরে পড়লে প্রশস্ত আর সংকুচিত হওয়া সেই দুই মৌসুমই, এবার তাঁর কাজ হিসেবে নাম পেয়েছে। হতাশা একটি কঠিন মৌসুমকে শেষ কথা ধরে নিয়েছিল। পরের আয়াত দুই মৌসুমকেই বলে নিদর্শন।"
+          },
+          {
+            "en": "A plain word is needed here. The verse describes what it describes: people who rejoice in plenty and give up in want. Even on al-Qurtubi's reading it licenses no one to call a living person who is grieving, or who has lost hope in a hard season, a disbeliever, or to brand any community with it. Nor does its phrase about hands let anyone tell a sufferer that his hardship is the price of his sins. It is a portrait held up for the reader to look into.",
+            "bn": "এখানে একটা কথা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: যারা প্রাচুর্যে উল্লসিত হয় আর অভাবে হাল ছেড়ে দেয়। কুরতুবীর পাঠ ধরলেও আয়াতটি কাউকে এ অনুমতি দেয় না যে শোকে থাকা কোনো জীবিত মানুষকে, বা কঠিন সময়ে আশা হারিয়ে ফেলা কাউকে কাফির বলবে, কিংবা কোনো সম্প্রদায়ের গায়ে এ ছাপ লাগাবে। হাতের কথা আছে বলে কোনো বিপদগ্রস্তকে এ কথাও বলা যায় না যে তার কষ্ট তার গুনাহের দাম। এ এক ছবি, যা পাঠক তুলে ধরবেন নিজের দিকে তাকানোর জন্য।"
+          },
+          {
+            "en": "What the verse leaves with the reader is two questions, one for each season. When ease comes, does my gladness still know who let me taste it? When hardship comes, have I already decided, without any knowledge, that it will never lift? The commentators' believer answers both with two habits, thanks at blessing and hope at hardship, and the verse teaches them by drawing people who have neither.",
+            "bn": "আয়াতটি পাঠকের হাতে দুটি প্রশ্ন রেখে যায়, প্রতিটি মৌসুমের জন্য একটি। সুখ এলে আমার আনন্দ কি এখনো জানে, এ স্বাদ কে দিলেন? কষ্ট এলে আমি কি কোনো জ্ঞান ছাড়াই ঠিক করে ফেলেছি যে এটা আর কখনো কাটবে না? তাফসীরকারদের মুমিন দুটির জবাব দেয় দুটি অভ্যাসে: নিয়ামতে শুকরিয়া, কষ্টে আশা। আর আয়াতটি সেই অভ্যাস শেখায় এমন মানুষের ছবি এঁকে, যাদের মধ্যে দুটোর কোনোটিই নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "30:38": {
     "sections": [
       {

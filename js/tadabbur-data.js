@@ -51311,6 +51311,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your strength is lent for a season between two weaknesses; spend it in obedience and in serving the weak, and let it remind you that He can raise the dead.",
     "lessonBn": "আপনার শক্তি দুই দুর্বলতার মাঝখানে কিছুদিনের জন্য ধার দেওয়া। আল্লাহর আনুগত্যে আর দুর্বলের সেবায় তা খরচ করুন, আর মনে রাখুন, যিনি এভাবে গড়েন, তিনি মৃতকেও জীবিত করতে পারেন।"
+  },
+  "30:36": {
+    "reflectionEn": "A good season arrives and the heart lifts, which is no fault. Then a bad season comes, and in the verse's word the heart drops at once into despair. The verse binds both moves into a single sentence, as if they were a single movement, and in a way they are: the mood follows the weather. Each half forgets something. The gladness forgets who let us taste the mercy. The despair forgets that the hardship has a Lord who can lift it, and decides, without knowing, that it never will. A few verses earlier, people in harm call on their Lord. Here, in harm, they give up. On my hard days, which of the two am I?",
+    "reflectionBn": "সুসময় এলে মন হালকা হয়, তাতে দোষের কিছু নেই। তারপর দুঃসময় আসে, আর আয়াতের ভাষায় মন সঙ্গে সঙ্গে হতাশায় ডুবে যায়। আয়াতটি দুটো আচরণকে এক বাক্যে বেঁধে দিয়েছে, যেন একই চলনের দুই ধাপ। কথাটা মিথ্যাও নয়: মেজাজ চলে আবহাওয়ার পিছু পিছু। দুই অংশেই কিছু একটা ভুলে যাওয়া আছে। আনন্দ ভুলে যায়, রহমতের স্বাদ কে দিলেন। হতাশা ভুলে যায় যে এই কষ্টেরও একজন রব আছেন, যিনি চাইলে তা সরিয়ে দেন। না জেনেই সে ধরে নেয়, কষ্ট আর কখনো যাবে না। কয়েক আয়াত আগে দেখা গেছে, বিপদে পড়ে মানুষ তার রবকে ডাকে। এখানে বিপদে পড়ে সে হাল ছেড়ে দেয়। আমার কঠিন দিনগুলোতে আমি এ দুয়ের কোনটি?",
+    "pointsEn": [
+      "When something good arrives, how long before my gladness is about the gift and no longer about the Giver?",
+      "On my last hard day, did I turn to my Lord, or did I quietly decide that nothing good would come again?",
+      "Which hardship am I treating as permanent, though I have no knowledge that it is?",
+      "When trouble comes, do I look honestly at what my own hands have sent ahead, without turning that into a stick to beat others who suffer?",
+      "What would it take for my thanks in ease and my hope in hardship to come from my faith, and not from the weather?"
+    ],
+    "pointsBn": [
+      "ভালো কিছু এলে কতক্ষণ পর আমার আনন্দ শুধু দানটা নিয়ে থাকে, দাতাকে নিয়ে আর থাকে না?",
+      "শেষ যে দিনটা কঠিন গেছে, সেদিন কি আমি রবের দিকে ফিরেছিলাম, নাকি চুপচাপ ধরে নিয়েছিলাম যে ভালো আর কিছু আসবে না?",
+      "কোন কষ্টটাকে আমি চিরস্থায়ী ধরে বসে আছি, অথচ তা যে চিরস্থায়ী, সে জ্ঞান আমার নেই?",
+      "বিপদ এলে আমি কি সৎভাবে দেখি, আমার নিজের হাত আগে কী পাঠিয়েছে? আর তা করতে গিয়ে কথাটাকে কি অন্য বিপদগ্রস্তদের মারার লাঠি বানিয়ে ফেলি?",
+      "সুখের দিনে শুকরিয়া আর কষ্টের দিনে আশা, দুটোই যেন আবহাওয়া থেকে নয়, ঈমান থেকে আসে। তার জন্য আমার কী বদলানো দরকার?"
+    ],
+    "lessonEn": "Let ease bring thanks rather than insolence, and let hardship bring hope rather than despair, since both seasons come from the same Lord.",
+    "lessonBn": "সুখের দিন যেন অহংকার নয়, শুকরিয়া আনে। কষ্টের দিন যেন হতাশা নয়, আশা আনে। দুই মৌসুমই আসে একই রবের কাছ থেকে।"
   }
 };
 
