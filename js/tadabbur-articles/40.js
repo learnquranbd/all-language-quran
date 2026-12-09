@@ -6171,6 +6171,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Uses, Then Three More",
+          "bn": "দুই কাজের পর আরও তিন"
+        },
+        "p": [
+          {
+            "en": "The preceding verse named two uses of the an'am: li-tarkabu minha wa-minha ta'kulun, that you may ride some of them, and of some of them you eat. Which animals those are, and how the commentators divide riding from eating, was set out in the reflection on 40:79 and is not repeated here. This verse adds three things in twelve Arabic words: and for you in them are benefits; and that on them you may reach a need in your breasts; and on them and on ships you are carried.",
+            "bn": "আগের আয়াত আনআমের দুটি কাজের কথা বলেছে: লিতারকাবূ মিনহা ওয়া মিনহা তাকুলূন, যাতে তোমরা কিছুতে চড়ো, আর কিছু থেকে খাও। কোন কোন পশুর কথা বলা হচ্ছে, আর তাফসীরকারেরা চড়া ও খাওয়াকে কীভাবে ভাগ করেন, সে আলোচনা ৪০:৭৯-এর লেখায় হয়ে গেছে, এখানে আর তা ফিরিয়ে আনা হলো না। এ আয়াত বারোটি আরবি শব্দে তিনটি জিনিস যোগ করে। এক, এগুলোতে তোমাদের জন্য আছে নানা উপকার। দুই, যাতে এদের পিঠে চড়ে তোমরা বুকের ভেতরের প্রয়োজনে পৌঁছাতে পারো। তিন, এদের উপর আর নৌযানে তোমাদের বহন করা হয়।"
+          },
+          {
+            "en": "The small particle li-, so that, carries over from one verse to the next: in 40:79 it introduced riding, and here it introduces reaching. Ibn Kathir reads the two verses as one statement. Having noted the uses of the animals, he says they were set out in detail in Surat al-An'am and Surat an-Nahl, and that this is why Allah said here what He said, quoting from that you may ride to the end of this verse. Al-Muyassar likewise joins them in one sentence: Allah made the an'am for you so that you might benefit from them, by riding, by eating and by other kinds of benefit.",
+            "bn": "লি অব্যয়টির অর্থ যাতে। এক আয়াত থেকে পরের আয়াতে এটি চলে এসেছে। ৪০:৭৯-এ এটি এনেছিল চড়ার কথা, আর এখানে আনছে পৌঁছানোর কথা। ইবন কাসীর দুটি আয়াতকে একটি বক্তব্য হিসেবে পড়েন। পশুগুলোর কাজের কথা বলে তিনি জানান, এসবের বিস্তারিত সূরা আনআম ও সূরা নাহলে এসে গেছে, আর এ কারণেই আল্লাহ এখানে যা বলার বলেছেন। তারপর তিনি লিতারকাবূ থেকে এ আয়াতের শেষ পর্যন্ত উদ্ধৃত করেন। মুয়াসসারও দুটিকে এক বাক্যে জুড়ে দেয়: আল্লাহ তোমাদের জন্য আনআম বানিয়েছেন, যাতে তোমরা এগুলো থেকে উপকার নাও। চড়ে, খেয়ে, আর আরও নানা রকম উপকারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hides That Travel Light",
+          "bn": "হালকা চামড়ার ঘর"
+        },
+        "p": [
+          {
+            "en": "The first addition is one word, manafi', benefits, in the plural and with no number or list attached. The verse leaves it open, and the commentators fill it. At-Tabari's gloss is the longest. The benefits, he says, are that Allah made for you from their hides houses that you find light on the day you travel and on the day you settle, and from their wool, fur and hair furnishings and goods for a time. It is the picture of a people whose homes are folded up and carried.",
+            "bn": "প্রথম সংযোজন একটি শব্দ: মানাফি', উপকারসমূহ। শব্দটা বহুবচন, সঙ্গে কোনো সংখ্যা বা তালিকা নেই। আয়াত এটিকে খোলা রেখে দেয়, আর তাফসীরকারেরা তা ভরাট করেন। তাবারীর ব্যাখ্যাই সবচেয়ে দীর্ঘ। তিনি বলেন, উপকার হলো এই যে আল্লাহ এদের চামড়া থেকে তোমাদের জন্য এমন ঘর বানিয়েছেন, যা সফরের দিনে আর অবস্থানের দিনে তোমাদের কাছে হালকা লাগে। আর এদের পশম, লোম ও চুল থেকে দিয়েছেন আসবাব ও ব্যবহারের জিনিস, একটা সময় পর্যন্ত। ছবিটা এমন এক জনগোষ্ঠীর, যাদের ঘর ভাঁজ করে সঙ্গে নিয়ে চলা যায়।"
+          },
+          {
+            "en": "His wording is not new. It follows 16:80 almost clause for clause: and made for you from the hides of the animals tents which you find light on your day of travel and your day of encampment, and from their wool, fur and hair is furnishing and enjoyment for a time. At-Tabari does not name that verse here, but he explains this verse's open word with that verse's list. What this verse leaves unnamed, Surat an-Nahl had already spelled out.",
+            "bn": "তাঁর ভাষা নতুন কিছু নয়। প্রায় প্রতিটি অংশে তা ১৬:৮০ আয়াতের অনুসরণ করে। সেখানে বলা হয়েছে, আল্লাহ পশুর চামড়া থেকে তোমাদের জন্য এমন ঘরের ব্যবস্থা করেছেন, যা সফরের দিনে আর অবস্থানের দিনে তোমাদের কাছে হালকা লাগে। আর এদের পশম, লোম ও চুল থেকে দিয়েছেন আসবাব ও একটা সময় পর্যন্ত কাজে লাগার সামগ্রী। তাবারী এখানে সে আয়াতের নাম নেন না। কিন্তু এ আয়াতের খোলা শব্দটি তিনি ব্যাখ্যা করেন সে আয়াতের তালিকা দিয়ে। এ আয়াত যা নাম ধরে বলে না, সূরা নাহল তা আগেই খুলে বলেছে।"
+          },
+          {
+            "en": "The phrase for a time, ila hin, belongs to that list as well. Tents wear thin and furnishings are replaced, so the benefit is real and it also has an end. Al-Baghawi's list is shorter and differs in one item: the benefits are in their wool, their fur, their hair and their milk. At-Tabari, here, speaks only of what is made from the animal; al-Baghawi adds something that comes out of it, and the next commentator takes that further.",
+            "bn": "ইলা হীন, একটা সময় পর্যন্ত, কথাটাও ওই তালিকারই অংশ। তাঁবু জীর্ণ হয়, আসবাব বদলাতে হয়। তাই উপকারটা সত্যি, আবার তার একটা শেষও আছে। বাগাভীর তালিকা ছোট, আর একটি জিনিসে আলাদা। তাঁর মতে উপকার আছে এদের পশমে, লোমে, চুলে আর দুধে। তাবারী এখানে শুধু পশু থেকে যা বানানো হয় তার কথা বলেন। বাগাভী যোগ করেন পশুর ভেতর থেকে যা বেরিয়ে আসে, এমন একটি জিনিস। পরের তাফসীরকার কথাটাকে আরও এগিয়ে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Milk to Cheese",
+          "bn": "দুধ থেকে পনির"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the fullest household list: benefits in the fur, the wool and the hair, and in milk, butter, ghee and cheese, and other than that. Then he stops himself. All of this, he says, was explained under Surat an-Nahl, so there is no point in repeating it. Ibn Kathir makes the same move, pointing back to al-An'am and an-Nahl for the detail. Two of the commentators, at this verse, send the reader elsewhere.",
+            "bn": "ঘরের কাজে লাগা জিনিসের সবচেয়ে পূর্ণ তালিকা দেন কুরতুবী: লোম, পশম আর চুলে উপকার, আর দুধ, মাখন, ঘি ও পনিরে, আর এ ছাড়া আরও। তারপর তিনি নিজেকে থামিয়ে দেন। বলেন, এসবের ব্যাখ্যা সূরা নাহলে হয়ে গেছে, আবার বলার কোনো মানে নেই। ইবন কাসীরও একই কাজ করেন। বিস্তারিতের জন্য তিনি সূরা আনআম আর সূরা নাহলের দিকে পাঠান। দুজন তাফসীরকারই এ আয়াতে পাঠককে অন্য জায়গায় পাঠিয়ে দেন।"
+          },
+          {
+            "en": "As-Sa'di's list, already given in full under 40:79, has one item the others here lack: warmth, ad-dif'. The word sits in the Qur'an's own list in 16:5, where warmth and benefits stand side by side: in them is warmth and benefits, and from them you eat. Each list also ends without closing. Al-Qurtubi says and other than that; as-Sa'di says and other benefits besides; al-Muyassar says and other kinds of benefit. None of them treats the word manafi' as a finished count.",
+            "bn": "সা'দীর তালিকা ৪০:৭৯-এর আলোচনায় পুরোটাই এসে গেছে। এখানকার অন্যদের তালিকায় যা নেই, তাতে আছে এমন একটি জিনিস: উষ্ণতা, আদ-দিফ'। কুরআনের নিজের তালিকায় শব্দটি আছে ১৬:৫ আয়াতে, যেখানে উষ্ণতা আর উপকার পাশাপাশি এসেছে: এগুলোতে আছে উষ্ণতা ও নানা উপকার, আর এগুলো থেকে তোমরা খাও। প্রতিটি তালিকা আবার শেষও হয় খোলা রেখে। কুরতুবী বলেন, এ ছাড়া আরও। সা'দী বলেন, এর বাইরে আরও উপকার। মুয়াসসার বলে, আরও নানা রকম উপকার। মানাফি' শব্দটিকে কেউই শেষ হয়ে যাওয়া গণনা ধরেন না।"
+          },
+          {
+            "en": "Read together, the lists are made of everyday things: milk at the table, a fleece against the cold, a tent that goes up and comes down with the camp. That is part of the verse's force. Benefits that arrive every day stop looking like gifts, and the single word manafi', left without a number, asks the reader to start counting them again.",
+            "bn": "তালিকাগুলো একসঙ্গে পড়লে দেখা যায়, সবই রোজকার জিনিস। খাবারের সঙ্গে দুধ, শীতের রাতে পশমের আবরণ, কাফেলার সঙ্গে ওঠানো আর নামানো তাঁবু। আয়াতের জোরের একটা অংশ এখানেই। যে উপকার রোজ আসে, তাকে আর উপহার মনে হয় না। সংখ্যা ছাড়া রেখে দেওয়া একটিমাত্র শব্দ, মানাফি', পাঠককে আবার নতুন করে গুনতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Need Kept in the Chest",
+          "bn": "বুকে রাখা প্রয়োজন"
+        },
+        "p": [
+          {
+            "en": "The second addition changes direction. The first spoke of what the animals give; this clause speaks of what a person wants. Wa-li-tablughu 'alayha hajatan fi sudurikum: and that on them you may reach a need in your breasts. At-Tabari explains it as reaching, by loading some of them, and those are the camels, a need in your breasts that you would not have reached without them, except with hardship to yourselves.",
+            "bn": "দ্বিতীয় সংযোজন দিক বদলায়। প্রথমটি বলেছিল পশু কী দেয়, এটি বলে মানুষ কী চায়। ওয়ালিতাবলুগূ আলাইহা হাজাতান ফী সুদূরিকুম: যাতে এদের পিঠে চড়ে তোমরা বুকের ভেতরের প্রয়োজনে পৌঁছাতে পারো। তাবারীর ব্যাখ্যা এরকম: এদের কিছু, অর্থাৎ উটের পিঠে বোঝা চাপিয়ে তোমরা বুকের ভেতরের এমন প্রয়োজনে পৌঁছাও, এরা না থাকলে যেখানে পৌঁছাতে পারতে না। পারলেও পারতে কেবল নিজেদের প্রাণান্তকর কষ্টে।"
+          },
+          {
+            "en": "He then quotes 16:7 as the parallel: and they carry your loads to a land you could not have reached except with difficulty to yourselves. The people of interpretation, he adds, said something like this, and he gives two of them. From Qatada, by his chain: it means the camels, which carry your loads to a land. From Mujahid: for your need, whatever it was. Qatada names the use; Mujahid leaves it as wide as the word itself.",
+            "bn": "এরপর তিনি সমান্তরাল আয়াত হিসেবে ১৬:৭ উদ্ধৃত করেন: আর এগুলো তোমাদের বোঝা বয়ে নিয়ে যায় এমন দেশে, নিজেদের কঠিন কষ্ট ছাড়া যেখানে তোমরা পৌঁছাতে পারতে না। তিনি যোগ করেন, ব্যাখ্যাকারেরাও এরকমই বলেছেন, আর তাঁদের দুজনের কথা আনেন। নিজের সনদে কাতাদা থেকে: এখানে উদ্দেশ্য উট, যা তোমাদের বোঝা বয়ে নিয়ে যায় কোনো দেশে। মুজাহিদ থেকে: তোমাদের প্রয়োজনের জন্য, তা যা-ই হোক। কাতাদা কাজটির নাম বলে দেন। মুজাহিদ সেটাকে শব্দটার মতোই খোলা রেখে দেন।"
+          },
+          {
+            "en": "One detail in at-Tabari's gloss matters. He says on some of them, not on all, and names the camels; al-Muyassar keeps the same phrase, by loading some of them. The abridged English of Ibn Kathir renders the phrase as a desire that is in your breasts, which keeps the need on the inside, where the verse puts it.",
+            "bn": "তাবারীর ব্যাখ্যার একটি খুঁটিনাটি গুরুত্বপূর্ণ। তিনি বলেন এদের কিছুর পিঠে, সবগুলোর নয়, আর নাম নেন উটের। মুয়াসসারও একই কথা রাখে: এদের কিছুর পিঠে বোঝা চাপিয়ে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ কথাটির অনুবাদ করে বুকের ভেতরের এক আকাঙ্ক্ষা বলে। তাতে প্রয়োজনটা ভেতরেই থাকে, আয়াত যেখানে তাকে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loads, Journeys and Homecoming",
+          "bn": "বোঝা, সফর আর ঘরে ফেরা"
+        },
+        "p": [
+          {
+            "en": "The other commentators give the clause briefly, and mostly in Qatada's direction. Al-Qurtubi: the carrying of loads, and journeys. Al-Baghawi: they carry your loads from land to land, and on them you reach your needs. Al-Muyassar: reaching distant regions. Ibn Kathir has the camels carrying loads on journeys to far-off lands and wide regions. In all of these the need is a destination, and the animal is the way there.",
+            "bn": "বাকি তাফসীরকারেরা অংশটি সংক্ষেপে বলেন, আর বেশির ভাগই কাতাদার দিকে। কুরতুবী: বোঝা বহন আর সফর। বাগাভী: এরা তোমাদের বোঝা এক দেশ থেকে আরেক দেশে বয়ে নিয়ে যায়, আর এদের পিঠে তোমরা নিজেদের প্রয়োজনে পৌঁছাও। মুয়াসসার: দূর দূর অঞ্চলে পৌঁছানো। ইবন কাসীরের কথায় উট বোঝা নিয়ে সফর করে দূরের দেশে, বিস্তীর্ণ অঞ্চলে। এদের সবার কাছে প্রয়োজনটা এক গন্তব্য, আর পশু হলো সেখানে যাওয়ার পথ।"
+          },
+          {
+            "en": "As-Sa'di reads a step further. The need in your breasts, he says, is reaching distant homelands, the gladness that comes with it, and the joy of being among their people. In his reading the need is more than freight delivered or a market reached. It is a longing for a place and for the people in it. A load rides on the animal's back; a longing to get home rides in the chest, which is where the verse places the need.",
+            "bn": "সা'দী আরেক ধাপ এগিয়ে পড়েন। তিনি বলেন, বুকের ভেতরের প্রয়োজন হলো দূরের দেশে, নিজের ভিটায় পৌঁছানো, তা থেকে আসা আনন্দ, আর সেখানকার মানুষের মাঝে খুশি। তাঁর পাঠে প্রয়োজনটা শুধু মাল পৌঁছে দেওয়া বা বাজারে যাওয়া নয়। এটা কোনো জায়গার জন্য, সেখানকার মানুষের জন্য টান। বোঝা থাকে পশুর পিঠে। কিন্তু ঘরে ফেরার টান থাকে বুকের ভেতরে, আর আয়াত প্রয়োজনটাকে ঠিক সেখানেই রাখে।"
+          },
+          {
+            "en": "These glosses do not really pull against one another. Qatada and al-Baghawi name the freight, Mujahid leaves the need open, and as-Sa'di names the heart's errand. None of the commentators consulted pauses on the words fi sudurikum to explain why the need is placed in the breasts. A reader may still notice it: before an animal carries anyone anywhere, the purpose is already inside the traveller, and the verse names the place where it lives.",
+            "bn": "এ ব্যাখ্যাগুলো আসলে একটি আরেকটির বিপরীতে যায় না। কাতাদা আর বাগাভী মালের কথা বলেন, মুজাহিদ প্রয়োজনটা খোলা রাখেন, আর সা'দী বলেন মনের তাগিদের কথা। এখানে দেখা কোনো তাফসীরকার ফী সুদূরিকুম কথাটায় থেমে ব্যাখ্যা করেন না, প্রয়োজনটা কেন বুকে রাখা হলো। তবু পাঠক বিষয়টা খেয়াল করতে পারেন। কোনো পশু কাউকে কোথাও বয়ে নেওয়ার আগেই উদ্দেশ্যটা মুসাফিরের ভেতরে থাকে। আয়াত সেই জায়গাটার নামই বলে দেয়, যেখানে তা বাস করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Camels on Land, Ships at Sea",
+          "bn": "ডাঙায় উট, সাগরে নৌযান"
+        },
+        "p": [
+          {
+            "en": "The third addition: wa-'alayha wa-'ala l-fulki tuhmalun, and on them and on ships you are carried. At-Tabari says that on them means on these camels and the riding an'am of their kind, that al-fulk means the ships, and that the whole clause means We carry you on these by land and on those by sea. Al-Baghawi narrows it to the camels by land and the ships by sea. Al-Qurtubi and al-Muyassar keep the general word: the an'am on land, the ships at sea.",
+            "bn": "তৃতীয় সংযোজন: ওয়া আলাইহা ওয়া আলাল ফুলকি তুহমালূন, আর এদের উপর ও নৌযানে তোমাদের বহন করা হয়। তাবারী বলেন, এদের উপর মানে এই উটগুলোর উপর, আর চড়ার কাজে লাগে এমন তাদের মতো আনআমের উপর। আল-ফুলক মানে জাহাজ। পুরো অংশের অর্থ: আমি তোমাদের ডাঙায় বহন করি এগুলোর পিঠে, আর সাগরে ওগুলোর উপর। বাগাভী অর্থটা সংকীর্ণ করে বলেন, ডাঙায় উট, সাগরে জাহাজ। কুরতুবী আর মুয়াসসার সাধারণ শব্দটাই রাখেন: ডাঙায় আনআম, সাগরে জাহাজ।"
+          },
+          {
+            "en": "So there is a small difference over 'alayha, on them. Al-Baghawi reads it as the camels; at-Tabari as the camels and the riding animals like them; al-Qurtubi and al-Muyassar as the an'am without narrowing them. The difference is kept as it is. All of them agree on the pairing itself: one kind of carrier for land and another for water, and between the two, every road a traveller of that time could take.",
+            "bn": "তাহলে আলাইহা, এদের উপর, কথাটা নিয়ে ছোট একটা মতভেদ আছে। বাগাভী এটাকে পড়েন উট হিসেবে। তাবারী পড়েন উট আর তার মতো বাহন পশু হিসেবে। কুরতুবী আর মুয়াসসার পড়েন আনআম হিসেবে, সংকীর্ণ না করে। মতভেদটা যেমন আছে তেমনই রাখা হলো। তবে জোড়াটা নিয়ে সবাই একমত: ডাঙার জন্য এক রকম বাহন, পানির জন্য আরেক রকম। আর এ দুইয়ের মধ্যেই সেকালের মুসাফিরের সামনে থাকা সব পথ।"
+          },
+          {
+            "en": "Al-Baghawi gives a counterpart verse, 17:70: and We carried them on land and sea. The clause itself also appears word for word in 23:22, right after 23:21 speaks of numerous benefits in the livestock and of eating from them. The same four Arabic words close both passages, and in both places the list of favours ends on the moment of being carried.",
+            "bn": "বাগাভী এর সমার্থক একটি আয়াত দেন, ১৭:৭০: আর আমি তাদের বহন করেছি স্থলে ও সাগরে। এ অংশটা হুবহু আবার এসেছে ২৩:২২ আয়াতে, ঠিক যেখানে ২৩:২১ আয়াত গবাদি পশুর বহুবিধ উপকার আর তা থেকে খাওয়ার কথা বলেছে। একই চারটি আরবি শব্দে দুটি অংশই শেষ হয়। দুই জায়গাতেই নিয়ামতের তালিকা থামে বহন করার মুহূর্তে এসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Carries the Traveller",
+          "bn": "মুসাফিরকে বয় কে"
+        },
+        "p": [
+          {
+            "en": "Tuhmalun is passive: you are carried. The verse does not name the carrier, and two commentators supply Him. At-Tabari, paraphrasing, turns the passive into Allah's own voice: We carry you on these by land and on those by sea. As-Sa'di names Him outright: Allah carries you, He who subjected these mounts and prepared for them the means without which the carrying would not be complete. The camel and the ship are the carriers in sight; in both readings they are not the last word.",
+            "bn": "তুহমালূন কর্মবাচ্য: তোমাদের বহন করা হয়। কে বহন করেন, আয়াত তা বলে না। দুজন তাফসীরকার সে নাম জুড়ে দেন। তাবারী ব্যাখ্যা করতে গিয়ে কর্মবাচ্যকে আল্লাহর নিজের কথায় বদলে দেন: আমি তোমাদের ডাঙায় এগুলোর পিঠে আর সাগরে ওগুলোর উপর বহন করি। সা'দী সরাসরি নাম বলেন: আল্লাহ তোমাদের বহন করেন। তিনিই এ বাহনগুলোকে বশ করে দিয়েছেন, আর সেসব উপায়ের ব্যবস্থা করেছেন, যা ছাড়া বহন করা পূর্ণ হতো না। উট আর জাহাজ চোখে দেখা বাহন। দুই ব্যাখ্যাতেই শেষ কথা তারা নয়।"
+          },
+          {
+            "en": "As-Sa'di's verb, sakhkharaha, He subjected them, has an echo elsewhere in the Qur'an. In 43:12 and 43:13 ships and livestock are named as what people ride, and the rider is given words to say once settled on the animal's back: Exalted is He who has subjected this to us, and we could not otherwise have subdued it. No commentator on this verse cites that passage; it is quoted here only for the shared word, because it says the same thing from the rider's side.",
+            "bn": "সা'দীর ক্রিয়াপদ সাখখারাহা, তিনি এগুলোকে বশ করে দিয়েছেন, কুরআনের আরেক জায়গায় প্রতিধ্বনিত হয়। ৪৩:১২ ও ৪৩:১৩ আয়াতে নৌযান আর গবাদি পশুকে বলা হয়েছে মানুষের বাহন। আর আরোহীকে শিখিয়ে দেওয়া হয়েছে, পশুর পিঠে স্থির হয়ে বসার পর কী বলবে: পবিত্র ও মহান তিনি, যিনি একে আমাদের বশ করে দিয়েছেন, নইলে আমরা একে বশে আনতে পারতাম না। এ আয়াতের কোনো তাফসীরকার ওই অংশ উদ্ধৃত করেননি। এখানে তা আনা হলো শুধু শব্দটির মিলের কারণে, কারণ সেটি একই কথা বলে আরোহীর দিক থেকে।"
+          },
+          {
+            "en": "A passenger rarely thinks of himself as carried. He chooses the road, names the time and speaks of my journey. The passive verb quietly corrects that habit of thought. Whatever a reader travels on today, he arrives only because the ground holds, the means work, the weather allows and his body lasts the trip, and none of these is his to give. As-Sa'di's phrase, the means without which it would not be complete, fits all of it.",
+            "bn": "যাত্রী সাধারণত নিজেকে বয়ে নেওয়া মানুষ ভাবে না। সে পথ বাছাই করে, সময় ঠিক করে, আর বলে আমার সফর। কর্মবাচ্য ক্রিয়াটা নিঃশব্দে এই ভাবনাটাকে শুধরে দেয়। আজ পাঠক যে বাহনেই চলুন, পৌঁছান কেবল এ জন্য যে মাটি তাঁকে ধরে রাখে, উপায়গুলো কাজ করে, আবহাওয়া সায় দেয়, আর শরীর পুরো পথটা টিকে থাকে। এর কোনোটাই তাঁর নিজের দেওয়া নয়। সা'দীর কথাটা, সেসব উপায় যা ছাড়া বহন পূর্ণ হয় না, এর সবকিছুর বেলাতেই খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Ridden Every Day",
+          "bn": "রোজকার বাহনে নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "No tafsir consulted for this verse attaches a hadith to it or gives an occasion of revelation, so none is offered here. The verse does not stand alone, though. The very next one, 40:81, closes the passage with a question: and He shows you His signs, so which of the signs of Allah do you deny? Ibn Kathir explains the signs as His proofs and evidences in the horizons and in yourselves, and the question as meaning that you cannot deny any of them except out of stubbornness and arrogance.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো প্রেক্ষাপটও দেয়নি। তাই এখানে তেমন কিছু আনা হলো না। তবে আয়াতটি একা দাঁড়িয়ে নেই। ঠিক পরের আয়াত, ৪০:৮১, অংশটি শেষ করে একটি প্রশ্ন দিয়ে: তিনি তোমাদের তাঁর নিদর্শন দেখান, তাহলে আল্লাহর কোন নিদর্শন তোমরা অস্বীকার করবে? ইবন কাসীর ব্যাখ্যা করেন, নিদর্শন মানে দিগন্তে আর তোমাদের নিজেদের মধ্যে ছড়ানো তাঁর প্রমাণ ও দলিল। আর প্রশ্নটির অর্থ, জেদ আর অহংকার ছাড়া এর কোনোটাই তোমরা অস্বীকার করতে পারো না।"
+          },
+          {
+            "en": "Read with that question in view, the three additions of this verse are signs and not only conveniences. The benefits left without a number, the need carried in the chest and reached on a camel's back, the passage by land and by sea: each points past itself to Him who made the animal, prepared the way and carried the traveller. The verse asks for no ritual here. It asks the reader to look at what carries him, and to see by whom he is carried.",
+            "bn": "সেই প্রশ্ন মাথায় রেখে পড়লে এ আয়াতের তিনটি সংযোজন শুধু সুবিধা নয়, নিদর্শনও। সংখ্যা ছাড়া রেখে দেওয়া উপকার, বুকে বয়ে বেড়ানো আর উটের পিঠে চড়ে পৌঁছানো প্রয়োজন, ডাঙায় আর সাগরে যাত্রা, প্রতিটিই নিজেকে ছাড়িয়ে ইশারা করে তাঁর দিকে, যিনি পশুটা বানিয়েছেন, পথটা তৈরি করেছেন আর মুসাফিরকে বয়ে নিয়েছেন। আয়াত এখানে কোনো বিশেষ আমলের কথা বলে না। সে শুধু চায়, পাঠক দেখুন কী তাঁকে বয়ে নিচ্ছে, আর বুঝুন কে তাঁকে বয়ে নিচ্ছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "40:85": {
     "sections": [
       {

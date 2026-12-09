@@ -53149,6 +53149,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hear the Qur'an's picture of the Fire as a warning given in time: accept the truth while your steps are still your own, and never assign that fate to anyone else.",
     "lessonBn": "কুরআনের এই জাহান্নামের ছবিকে সময় থাকতে দেওয়া সতর্কবাণী হিসেবে শুনুন: পা যতক্ষণ নিজের বশে, সত্য মেনে নিন, আর ওই পরিণতি কখনো অন্য কারও ঘাড়ে চাপাবেন না।"
+  },
+  "40:80": {
+    "reflectionEn": "Just before, two uses were named: some of these animals you ride, and some you eat. Then the list widens. There are benefits in them, left without a number. There is a need you carry in your chest, and on their backs you reach it. And on them, and on ships, you are carried. That last word is passive. I think of myself as the traveller, but the verse makes me the one being carried, and leaves me to ask by whom. Every journey I have finished began as a wish inside me and ended through means I did not make. Do I notice the carrying, or only the arriving? And when I reach what my heart wanted, whom do I thank first?",
+    "reflectionBn": "ঠিক আগের আয়াতে দুটি কাজের কথা এসেছে: এসব পশুর কিছুতে আপনি চড়েন, কিছু খান। এবার তালিকাটা বড় হয়। এগুলোতে আছে নানা উপকার, যার কোনো সংখ্যা বলা হয়নি। আছে এমন এক প্রয়োজন, যা আপনি বুকের ভেতরে বয়ে বেড়ান, আর এদের পিঠে চড়ে সেখানে পৌঁছান। আর এদের উপর ও নৌযানে আপনাকে বহন করা হয়। শেষ শব্দটা কর্মবাচ্য। আমি নিজেকে ভাবি মুসাফির, অথচ আয়াত আমাকে বানায় যাকে বয়ে নেওয়া হচ্ছে সেই লোক, আর প্রশ্নটা আমার জন্য রেখে দেয়: কে বইছেন? যত সফর আমি শেষ করেছি, প্রতিটির শুরু ছিল মনের ভেতরের এক ইচ্ছা, আর শেষ হয়েছে এমন সব উপায়ে, যা আমি বানাইনি। আমি কি বয়ে নেওয়াটা খেয়াল করি, নাকি শুধু পৌঁছানোটা? আর মন যা চেয়েছিল সেখানে পৌঁছে আমি প্রথম শুকরিয়া জানাই কাকে?",
+    "pointsEn": [
+      "What need is sitting in my chest right now, and what am I relying on to reach it?",
+      "On my last journey, how much of the way depended on things I neither made nor controlled?",
+      "Which ordinary benefits in my day have I stopped counting because they never stop arriving?",
+      "When I arrive somewhere I longed to be, do I credit my own effort, or the One who carried me there?",
+      "Is the need I am hurrying towards one I would be glad to say I was carried to?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমার বুকের ভেতরে কোন প্রয়োজনটা বসে আছে, আর সেখানে পৌঁছাতে আমি ভরসা করছি কিসের উপর?",
+      "শেষ যে সফর করেছি, তার কতটা পথ এমন জিনিসের উপর নির্ভর করেছিল, যা আমি বানাইনি, যার নিয়ন্ত্রণও আমার হাতে ছিল না?",
+      "রোজকার কোন কোন উপকার আমি গোনা ছেড়ে দিয়েছি, শুধু এ কারণে যে সেগুলো আসা কখনো থামে না?",
+      "যেখানে যেতে মন চাইছিল সেখানে পৌঁছে আমি কৃতিত্ব দিই কাকে: নিজের চেষ্টাকে, নাকি যিনি আমাকে বয়ে নিয়ে গেলেন তাঁকে?",
+      "যে প্রয়োজনের দিকে আমি ছুটছি, সেখানে আমাকে বয়ে নেওয়া হয়েছে, এ কথা কি আমি খুশি মনে বলতে পারব?"
+    ],
+    "lessonEn": "Count the benefits you were given, and remember that every need you reach, you reach because Allah carried you there; thank Him for the journey as well as the arrival.",
+    "lessonBn": "যত উপকার পেয়েছেন তা গুনে দেখুন, আর মনে রাখুন, যে প্রয়োজনেই পৌঁছান, পৌঁছান আল্লাহ আপনাকে বয়ে নিয়ে গেছেন বলে। তাই শুধু পৌঁছানোর জন্য নয়, পুরো সফরের জন্যই তাঁর শুকরিয়া আদায় করুন।"
   }
 };
 
