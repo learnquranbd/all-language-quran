@@ -52069,6 +52069,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "One cry will bring every human being before Allah, and none will be missing. Prepare now for the one meeting that no one can skip.",
     "lessonBn": "একটিমাত্র ডাকে প্রত্যেক মানুষকে আল্লাহর সামনে হাজির করা হবে, একজনও বাদ পড়বে না। যে সাক্ষাৎ কেউ এড়াতে পারবে না, তার জন্য এখনই প্রস্তুত হোন।"
+  },
+  "37:23": {
+    "reflectionEn": "The crowd has been gathered, and with it everything it worshipped in place of Allah. Now a second order comes: fa-hduhum, guide them, to the path of Hellfire. It is the same verb a believer says in al-Fatiha when asking to be guided to the straight path. Here it points the other way, and those it is spoken about can no longer refuse it. Whatever they followed in the world brought them as far as this, and the angels take them the rest of the way. The verse does not ask me to picture anyone else on that road. It asks where the road I am on now is heading, and whom I have let point the way.",
+    "reflectionBn": "মানুষগুলোকে জড়ো করা হয়েছে। সঙ্গে আছে তারাও, আল্লাহকে বাদ দিয়ে যাদের ইবাদত তারা করত। এবার আসে দ্বিতীয় আদেশ: ফাহদূহুম, ওদের পথ দেখাও, জাহান্নামের পথে। এ সেই ক্রিয়া, সূরা ফাতিহায় সরল পথের হেদায়েত চাইতে গিয়ে মুমিন যা মুখে আনে। এখানে তা দেখাচ্ছে উল্টো দিক, আর যাদের নিয়ে কথা, তাদের আর না বলার উপায় নেই। দুনিয়ায় তারা যার পেছনে চলেছে, সে-ই তাদের এতদূর এনেছে। বাকি পথটুকু ফেরেশতারা নিয়ে যাবেন। আয়াতটি আমাকে ওই পথে অন্য কাউকে কল্পনা করতে বলে না। প্রশ্নটা আমার নিজের দিকে: আজ আমি যে পথে হাঁটছি, তা কোথায় গিয়ে থামছে? আর পথ দেখানোর ভার আমি কার হাতে তুলে দিয়েছি?",
+    "pointsEn": [
+      "In the choices that shape my week, who or what do I let point the way, and where has that way led me so far?",
+      "When I ask Allah for the straight path in al-Fatiha, do I mean a road I am ready to walk, or only words I repeat?",
+      "What do I obey before Allah in practice, even though I would never call it something I worship?",
+      "If the road I am on today were named after the place it ends, what would its name be?",
+      "Whose company am I keeping on the road, and would I want to arrive where they are heading?"
+    ],
+    "pointsBn": [
+      "আমার সপ্তাহের সিদ্ধান্তগুলোতে পথ দেখানোর ভার আমি কাকে বা কীসের হাতে দিই? সে পথ এ পর্যন্ত আমাকে কোথায় নিয়ে এসেছে?",
+      "সূরা ফাতিহায় আল্লাহর কাছে যখন সরল পথ চাই, তখন কি সত্যিই এমন পথের কথা বলি যাতে হাঁটতে আমি তৈরি? নাকি শুধু মুখস্থ কথাগুলো আওড়াই?",
+      "কাজের বেলায় আমি আল্লাহর আগে কার কথা মানি, যদিও তাকে কখনো উপাস্য বলে ডাকব না?",
+      "আজ যে পথে চলছি, তার নাম যদি রাখা হতো সে যেখানে গিয়ে শেষ হয় সেই জায়গার নামে, তবে নামটা কী হতো?",
+      "পথে আমি কাদের সঙ্গ ধরে আছি? তারা যেখানে যাচ্ছে, সেখানে পৌঁছাতে কি আমি চাই?"
+    ],
+    "lessonEn": "Whatever you follow in place of Allah is leading you somewhere. Ask now where your road ends, while you can still change your guide and turn to the straight path.",
+    "lessonBn": "আল্লাহকে বাদ দিয়ে আপনি যার পেছনে চলেন, সে আপনাকে কোথাও না কোথাও নিয়ে যাচ্ছে। পথপ্রদর্শক বদলে সরল পথে ফেরার সুযোগ থাকতে থাকতেই জেনে নিন, আপনার পথ কোথায় গিয়ে শেষ।"
   }
 };
 

@@ -1647,6 +1647,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words, Two Orders",
+          "bn": "সাত শব্দে দুই আদেশ"
+        },
+        "p": [
+          {
+            "en": "The verse is seven Arabic words, and it does two jobs. Its first three words, min duni-llah, besides Allah, complete the sentence that 37:22 began: gather those who did wrong, their kind, and what they used to worship besides Allah. Its last four words give a new order: fa-hduhum ila sirati l-jahim, and guide them to the path of Hellfire. The small fa at the head of that order joins it to the gathering. The crowd is first assembled, and then it is set moving along a road.",
+            "bn": "আয়াতটি মাত্র সাতটি আরবি শব্দের, অথচ কাজ করে দুটি। প্রথম তিনটি শব্দ, মিন দূনিল্লাহ, আল্লাহকে বাদ দিয়ে, ৩৭:২২ আয়াতে শুরু হওয়া বাক্যটা শেষ করে: জড়ো করো জালিমদের, তাদের সমগোত্রীয়দের, আর আল্লাহকে বাদ দিয়ে যাদের তারা ইবাদত করত তাদেরও। শেষ চারটি শব্দে আসে নতুন আদেশ: ফাহদূহুম ইলা সিরাতিল জাহীম, ওদের জাহান্নামের পথ দেখাও। আদেশের মাথায় বসা ছোট্ট 'ফা' একে জুড়ে দেয় জড়ো করার সঙ্গে। আগে দলটাকে এক জায়গায় আনা হয়, তারপর একটা পথ ধরে তাকে চালিয়ে দেওয়া হয়।"
+          },
+          {
+            "en": "Who receives the order? Al-Muyassar begins his explanation with the words it is said to the angels, and Ma'arif al-Qur'an, commenting on this verse together with the four after it, speaks of a command going forth to the angels. The scene around it moves in steps. In 37:21 the deniers hear that this is the Day of Judgement they used to deny. Then come the order to gather in 37:22, the order to lead in this verse, the order to halt in 37:24, and in 37:25 the first question.",
+            "bn": "আদেশটা কার প্রতি? মুয়াসসার তাঁর ব্যাখ্যা শুরু করেন এ কথায়: ফেরেশতাদের বলা হয়। মাআরিফুল কুরআন এ আয়াত আর এর পরের চারটি আয়াত একসঙ্গে আলোচনা করে, সেখানেও আছে ফেরেশতাদের প্রতি এক আদেশ জারি হওয়ার কথা। চারপাশের দৃশ্যটা এগোয় ধাপে ধাপে। ৩৭:২১ আয়াতে অস্বীকারকারীরা শোনে, এটাই সেই ফয়সালার দিন, যাকে তারা মিথ্যা বলত। তারপর ৩৭:২২ আয়াতে জড়ো করার আদেশ, এ আয়াতে নিয়ে যাওয়ার আদেশ, ৩৭:২৪ আয়াতে থামানোর আদেশ, আর ৩৭:২৫ আয়াতে প্রথম প্রশ্ন।"
+          },
+          {
+            "en": "The first three words have been explained already. The article on 37:22 sets out how Ibn Kathir, al-Qurtubi, al-Muyassar, Ma'arif al-Qur'an and Maududi read what they used to worship, so it is not repeated here. Al-Baghawi adds a detail those pages lack: he places the worship fi d-dunya, in the world, names its objects as the idols and the tawaghit, and then reports that Muqatil took it to mean Iblis and his troops, citing do not worship Satan from 36:60. Whichever is meant, what they served now stands beside them.",
+            "bn": "প্রথম তিনটি শব্দের ব্যাখ্যা আগেই হয়ে গেছে। 'তারা যার ইবাদত করত' কথাটা ইবন কাসীর, কুরতুবী, মুয়াসসার, মাআরিফুল কুরআন আর মওদূদী কীভাবে বোঝেন, তা আছে ৩৭:২২ আয়াতের প্রবন্ধে। এ লেখায় তা আর দোহরানো হবে না। বাগাভী এমন একটা খুঁটিনাটি যোগ করেন, যা সেখানে নেই। তিনি ইবাদতটাকে বসান 'ফিদ দুনইয়া', অর্থাৎ দুনিয়ার জীবনে। উপাস্যদের বলেন মূর্তি আর তাগূত। তারপর জানান, মুকাতিলের মতে এর অর্থ ইবলীস ও তার বাহিনী, আর প্রমাণ হিসেবে তিনি এনেছেন ৩৬:৬০ আয়াতের 'শয়তানের ইবাদত করো না'। যেটাই উদ্দেশ্য হোক, যাদের তারা সেবা করেছে, তারা এখন তাদের পাশেই দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Driven With Force",
+          "bn": "কঠোরভাবে হাঁকিয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-hduhum is where the commentaries part ways, and the first reading is the bluntest. Al-Qurtubi's first gloss is suquhum ila n-nar: drive them to the Fire. As-Sa'di and al-Muyassar both say suquhum sawqan 'anifan ila jahannam: drive them to Jahannam, a violent driving. On this reading, the word the translation renders guide is explained by the act of driving, and two of the three glosses name the violence outright.",
+            "bn": "ফাহদূহুম শব্দে এসে তাফসীরগুলো আলাদা পথ ধরে, আর প্রথম ব্যাখ্যাটাই সবচেয়ে কড়া। কুরতুবীর প্রথম ব্যাখ্যা: সূকূহুম ইলান নার, ওদের আগুনের দিকে হাঁকিয়ে নাও। সা'দী আর মুয়াসসার দুজনেই বলেন: সূকূহুম সাওকান 'আনীফান ইলা জাহান্নাম, ওদের জাহান্নামের দিকে কঠোরভাবে হাঁকিয়ে নাও। এ ব্যাখ্যায় অনুবাদের 'পথ দেখাও' শব্দটার মানে দাঁড়ায় তাড়িয়ে নেওয়া। তিনটি ব্যাখ্যার দুটিতে কঠোরতার কথা সরাসরিই বলা আছে।"
+          },
+          {
+            "en": "The Qur'an speaks of this driving in other places too, though none of the commentaries fetched for this verse cites them here. In 19:86 Allah says: and We will drive the criminals to Hell in thirst, with the same verb of driving. In 39:71: and those who disbelieved will be driven to Hell in groups. And 52:13 describes a Day on which they are thrust toward the fire of Hell with a violent thrust. Read beside these, the first reading pictures a crowd that has lost every say over where it goes.",
+            "bn": "কুরআন অন্য জায়গাতেও এ তাড়িয়ে নেওয়ার কথা বলে, যদিও এ আয়াতের জন্য আনা কোনো তাফসীর এখানে সেগুলোর উল্লেখ করেনি। ১৯:৮৬ আয়াতে আল্লাহ বলেন: আর আমি অপরাধীদের তৃষ্ণার্ত অবস্থায় জাহান্নামের দিকে হাঁকিয়ে নেব। ক্রিয়াটা এখানেও হাঁকিয়ে নেওয়ার। ৩৯:৭১ আয়াতে আছে: কাফিরদের দলে দলে জাহান্নামের দিকে হাঁকিয়ে নেওয়া হবে। আর ৫২:১৩ আয়াত এমন এক দিনের কথা বলে, যেদিন ধাক্কাতে ধাক্কাতে তাদের জাহান্নামের আগুনের দিকে ঠেলে দেওয়া হবে। এগুলোর পাশে রাখলে প্রথম ব্যাখ্যার ছবিটা দাঁড়ায় এমন এক দলের, কোথায় যাবে সে ব্যাপারে যাদের আর কোনো কথাই চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pointed Along the Road",
+          "bn": "রাস্তাটা দেখিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The second reading stays closer to the word the translation uses, guide. Al-Baghawi reports that Ibn 'Abbas said dalluhum ila tariqi n-nar: direct them to the road of the Fire. Al-Qurtubi gives the same gloss, dalluhum, after the word qila, it has been said, which sets it after his own first gloss as a second view. Ibn Kathir explains the phrase as arshiduhum ila tariqi jahannam, guide them to the road to Jahannam, and Ma'arif al-Qur'an renders it show them the way to Jahannam. Here the angels point out a road.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটা অনুবাদের শব্দটার, অর্থাৎ পথ দেখানোর, কাছাকাছি থাকে। বাগাভী জানান, ইবন আব্বাস (রাঃ) বলেছেন: দুল্লূহুম ইলা তারীকিন নার, ওদের আগুনের রাস্তাটা দেখিয়ে দাও। কুরতুবীও একই ব্যাখ্যা দেন, দুল্লূহুম, তবে আগে 'কীলা' অর্থাৎ 'বলা হয়েছে' কথাটা বসিয়ে। তাতে বোঝা যায়, তাঁর নিজের প্রথম ব্যাখ্যার পরে এটা দ্বিতীয় মত। ইবন কাসীরের ব্যাখ্যা: আরশিদূহুম ইলা তারীকি জাহান্নাম, ওদের জাহান্নামের রাস্তার দিশা দাও। মাআরিফুল কুরআনের ভাষায়: ওদের জাহান্নামের পথ দেখাও। এ ব্যাখ্যায় ফেরেশতারা একটা রাস্তা দেখিয়ে দেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on how the verb takes its object. One can say hadaytuhu ila t-tariq, with the preposition ila, or hadaytuhu t-tariq, without it, and both mean I directed him to the road. The Qur'an uses both shapes. Al-Fatiha's request in 1:6 and the report in 37:118 that Musa (AS) and Harun (AS) were guided to the straight path put the road straight after the verb, while 38:22, guide us to the sound path, and this verse put ila in between. That comparison of four verses is this page's own, not al-Qurtubi's.",
+            "bn": "ক্রিয়াটা কীভাবে তার লক্ষ্যকে ধরে, সে বিষয়ে কুরতুবী একটা টীকাও দেন। বলা যায় হাদাইতুহু ইলাত তারীক, মাঝে 'ইলা' রেখে, আবার বলা যায় হাদাইতুহুত তারীক, 'ইলা' ছাড়া। দুই রূপেরই অর্থ: আমি তাকে রাস্তাটা দেখিয়ে দিলাম। কুরআনে দুই রূপই আছে। ১:৬ আয়াতে সূরা ফাতিহার প্রার্থনায় আর ৩৭:১১৮ আয়াতে, যেখানে বলা হয়েছে মূসা (আঃ) ও হারূন (আঃ)-কে সরল পথে পরিচালিত করা হয়েছিল, পথ শব্দটা বসেছে ক্রিয়ার ঠিক পরেই। অন্যদিকে ৩৮:২২ আয়াতের 'আমাদের সঠিক পথ দেখান' আর এ আয়াত মাঝখানে 'ইলা' বসায়। চারটি আয়াতের এ তুলনা এ লেখার নিজের, কুরতুবীর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent On to the Front",
+          "bn": "সামনে এগিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records a third reading. Ibn Kaysan said: qaddimuhum, put them forward, send them on ahead. Al-Baghawi then gives the linguistic ground for it: the Arabs call the sabiq, whoever goes ahead, a hadi. On this reading the word draws on the sense of going in front, and not on showing a road or driving from behind. Al-Baghawi does not say who walks ahead of whom on that road, and this page does not supply it.",
+            "bn": "বাগাভী তৃতীয় আরেকটি ব্যাখ্যাও লিখে রাখেন। ইবন কাইসান বলেছেন: কাদ্দিমূহুম, ওদের সামনে এগিয়ে দাও। এর ভাষাগত ভিত্তিও বাগাভী জানিয়ে দেন: আরবরা আগে আগে চলা লোককে, অর্থাৎ সাবিককে, 'হাদী' বলে। এ ব্যাখ্যায় শব্দটার অর্থ আসে সামনে থাকার ধারণা থেকে, পথ দেখানো বা পেছন থেকে তাড়ানো থেকে নয়। ওই পথে কে কার আগে হাঁটবে, বাগাভী তা বলেননি। এ লেখাও নিজে থেকে তা জুড়ে দিচ্ছে না।"
+          },
+          {
+            "en": "Put side by side, the three readings draw three pictures, and the pictures are this page's, not the commentators'. In the first, the crowd is pushed along from behind. In the second, a road is pointed out and they are made to take it. In the third, they are sent to the front, and the road opens ahead of them. Each picture keeps the same end in view, the path of Hellfire, and each takes away the last thing the crowd might have kept, its own choice of direction.",
+            "bn": "তিনটি ব্যাখ্যা পাশাপাশি রাখলে তিনটি ছবি ফুটে ওঠে। ছবিগুলো অবশ্য এ লেখার, তাফসীরকারদের নয়। প্রথম ছবিতে দলটাকে পেছন থেকে ঠেলে নেওয়া হচ্ছে। দ্বিতীয়টিতে একটা রাস্তা দেখিয়ে সেদিকে চলতে বাধ্য করা হচ্ছে। তৃতীয়টিতে তাদের সামনে এগিয়ে দেওয়া হচ্ছে, আর রাস্তা খুলে যাচ্ছে তাদের চোখের সামনেই। প্রতিটি ছবিতে গন্তব্য একই, জাহান্নামের পথ। আর প্রতিটি ছবিই দলটার কাছ থেকে কেড়ে নেয় শেষ সেই জিনিস, যা তাদের হাতে থেকে যেতে পারত: নিজের দিক নিজে বেছে নেওয়ার সুযোগ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Readings, None Chosen",
+          "bn": "তিন ব্যাখ্যা, কোনোটাই বাছাই নয়"
+        },
+        "p": [
+          {
+            "en": "It helps to see who holds which reading, because the lines do not divide the books neatly. As-Sa'di, al-Muyassar and al-Qurtubi's first gloss say drive. Ibn 'Abbas as al-Baghawi reports him, al-Qurtubi's second gloss, Ibn Kathir and Ma'arif al-Qur'an say direct, or show the way. Ibn Kaysan, again through al-Baghawi, says send forward. So al-Qurtubi carries two readings and al-Baghawi two. None of the commentaries fetched for this verse argues that the other readings are wrong.",
+            "bn": "কে কোন ব্যাখ্যার পক্ষে, সেটা দেখে নেওয়া ভালো, কারণ ভাগটা বই ধরে ধরে পরিষ্কারভাবে হয়নি। সা'দী, মুয়াসসার আর কুরতুবীর প্রথম ব্যাখ্যা বলে: হাঁকিয়ে নাও। বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ), কুরতুবীর দ্বিতীয় ব্যাখ্যা, ইবন কাসীর আর মাআরিফুল কুরআন বলে: রাস্তা দেখাও। বাগাভীর সূত্রেই ইবন কাইসান বলেন: সামনে এগিয়ে দাও। তাহলে কুরতুবীর কাছে দুই ব্যাখ্যা, বাগাভীর কাছেও দুই। এ আয়াতের জন্য আনা কোনো তাফসীর বলে না যে বাকি ব্যাখ্যাগুলো ভুল।"
+          },
+          {
+            "en": "Al-Jalalayn, in the English rendering on quranx, even holds two together: lead them, direct them and drive them, to the path of Hell, the way to the Fire. So at least that commentary did not treat the readings as rivals. This page does not choose among them. The text says fa-hduhum; the commentaries fetched for it explain the word as driving, as directing and as sending forward; and the reader may keep all three in view.",
+            "bn": "জালালাইন, কুরআনএক্সে তার ইংরেজি রূপে, দুটি ব্যাখ্যাকে একসঙ্গেই ধরে রাখে: ওদের নিয়ে যাও, পথ দেখাও আর হাঁকিয়ে নাও, জাহান্নামের পথে, আগুনের রাস্তায়। অন্তত এ তাফসীর ব্যাখ্যাগুলোকে পরস্পরের প্রতিদ্বন্দ্বী ভাবেনি। এ লেখাও এদের মধ্যে কোনোটাকে বেছে নিচ্ছে না। আয়াত বলে ফাহদূহুম। এ আয়াতের জন্য আনা তাফসীরগুলো শব্দটাকে বোঝায় তিনটি ভাবে: তাড়িয়ে নেওয়া, পথ দেখানো আর সামনে এগিয়ে দেওয়া। পাঠক তিনটিকেই সামনে রাখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Road Joined to Jahim",
+          "bn": "জাহীমের সঙ্গে জোড়া পথ"
+        },
+        "p": [
+          {
+            "en": "The second half of the order names where the road ends. Ibn Kathir explains sirat al-jahim as tariq jahannam, the road to Jahannam, and says this is like 17:97, which he quotes. Al-Qurtubi's drive them to the Fire, and the Jahannam of as-Sa'di and al-Muyassar, name the same end in their own words. None of the commentaries fetched for this verse pauses to define the word al-jahim itself, so this page keeps to the translation it quotes, Hellfire, and offers no account of the word's root.",
+            "bn": "আদেশের দ্বিতীয় ভাগ বলে দেয় পথটা কোথায় গিয়ে শেষ। ইবন কাসীর সিরাতুল জাহীমের ব্যাখ্যা দেন তারীকু জাহান্নাম, জাহান্নামের রাস্তা বলে। তিনি বলেন, এটা ১৭:৯৭ আয়াতের মতো, আর আয়াতটি উদ্ধৃতও করেন। কুরতুবীর 'আগুনের দিকে হাঁকিয়ে নাও', সা'দী ও মুয়াসসারের 'জাহান্নাম', সবাই নিজের ভাষায় একই গন্তব্যের নাম বলেন। এ আয়াতের জন্য আনা কোনো তাফসীর আল-জাহীম শব্দটার আলাদা সংজ্ঞা দিতে থামেনি। তাই এ লেখা উদ্ধৃত অনুবাদের 'জাহান্নাম' শব্দেই থাকছে, শব্দটার ধাতু নিয়ে নিজে থেকে কিছু বলছে না।"
+          },
+          {
+            "en": "The noun sirat deserves a second look. Counting its forms across the Qur'an's text gives forty-five occurrences, and thirty-three of them join it to mustaqim, straight. Most of the rest call it the path of Allah, of the Mighty and Praised, or a level path. Only here is it joined to al-jahim. The count is this page's own, made from the Arabic text, and no commentary fetched for this verse makes the point. It shows how unusual the phrase is: a word the Qur'an nearly always gives to the road to Allah is given here to the other road.",
+            "bn": "সিরাত শব্দটার দিকেও আরেকবার তাকানো দরকার। কুরআনের পাঠে এর বিভিন্ন রূপ গুনলে পাওয়া যায় পঁয়তাল্লিশ বার, যার তেত্রিশ বারই শব্দটা মুসতাকীম, অর্থাৎ সরল, এর সঙ্গে জোড়া। বাকিগুলোর বেশিরভাগে এটা আল্লাহর পথ, মহাপরাক্রমশালী প্রশংসিতের পথ, কিংবা সমতল পথ। শুধু এখানেই শব্দটা জোড়া লেগেছে আল-জাহীমের সঙ্গে। গণনাটা এ লেখার নিজের, আরবি পাঠ থেকে করা। এ আয়াতের জন্য আনা কোনো তাফসীর কথাটা তোলেনি। এতে বোঝা যায় শব্দজোড়াটা কত অস্বাভাবিক: যে শব্দ কুরআন প্রায় সবসময় আল্লাহর দিকে যাওয়া পথকে দেয়, এখানে তা দেওয়া হয়েছে অন্য পথটাকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, reading this verse with the next, has the angels take them away until they come close to the Bridge of Sirat, where the order of 37:24 to halt them is given. The page for 37:25 already takes up that halt, so it is only noted here. As for hadith, none of the commentaries fetched for this verse attaches a narration to it, and this page quotes none. What remains is the verse itself: an order, a road and an end, set down in seven Arabic words.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতকে পরের আয়াতের সঙ্গে মিলিয়ে পড়ে। সেখানে ফেরেশতারা তাদের নিয়ে চলেন, যতক্ষণ না পুলসিরাতের কাছাকাছি পৌঁছান। সেখানেই আসে ৩৭:২৪ আয়াতের আদেশ: ওদের থামাও। সেই থামার কথা ৩৭:২৫ আয়াতের প্রবন্ধে আলোচিত হয়েছে, তাই এখানে শুধু উল্লেখ রইল। হাদীসের বেলায়, এ আয়াতের জন্য আনা কোনো তাফসীর আয়াতটির সঙ্গে কোনো বর্ণনা জুড়ে দেয়নি, এ লেখাও কোনো হাদীস উদ্ধৃত করছে না। বাকি থাকে আয়াতটি নিজে: সাতটি আরবি শব্দে একটি আদেশ, একটি পথ আর একটি গন্তব্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Verb, Other Road",
+          "bn": "এক ক্রিয়া, ভিন্ন গন্তব্য"
+        },
+        "p": [
+          {
+            "en": "What follows is this page's own reflection, drawn from the Qur'an's wording and not from any commentary fetched for this verse. The order ihdu, guide, comes from the same verb as the request in 1:6: ihdina s-sirata l-mustaqim, guide us to the straight path. The noun is the same as well. In al-Fatiha a servant asks Allah to guide him along the straight path. Here angels are told to guide a crowd along the path of Hellfire. The vocabulary is shared, and the two roads lead to opposite ends.",
+            "bn": "এরপর যা বলা হচ্ছে, তা এ লেখার নিজের ভাবনা, কুরআনের শব্দ থেকে নেওয়া। এ আয়াতের জন্য আনা কোনো তাফসীর থেকে নয়। ইহদূ, পথ দেখাও, এ আদেশ এসেছে সেই একই ক্রিয়া থেকে, যা আছে ১:৬ আয়াতের প্রার্থনায়: ইহদিনাস সিরাতাল মুসতাকীম, আমাদের সরল পথ দেখাও। বিশেষ্যটাও এক, সিরাত। সূরা ফাতিহায় বান্দা আল্লাহর কাছে সরল পথের দিশা চায়। আর এখানে ফেরেশতাদের বলা হচ্ছে, একটা দলকে জাহান্নামের পথ দেখাও। শব্দভান্ডার এক, অথচ দুই পথ গিয়ে থামে দুই বিপরীত প্রান্তে।"
+          },
+          {
+            "en": "The Qur'an pairs guidance with the road to Hell in other places as well. In 4:168 and 4:169 it says of those who disbelieve and do wrong that Allah will not forgive them, nor guide them to a path, except the path of Hell, where they will abide forever. And 22:4 says of the rebellious devil named in 22:3 that whoever turns to him, he will misguide him and lead him, yahdihi, to the punishment of the Blaze. The word that names the gift of guidance can also name where a chosen leader takes those who follow him.",
+            "bn": "কুরআন অন্য জায়গাতেও হেদায়েতের শব্দকে জাহান্নামের পথের সঙ্গে জুড়েছে। ৪:১৬৮ ও ৪:১৬৯ আয়াতে বলা হয়েছে, যারা কুফরি করে ও জুলুম করে, আল্লাহ তাদের ক্ষমা করবেন না, কোনো পথও দেখাবেন না, জাহান্নামের পথ ছাড়া, যেখানে তারা চিরকাল থাকবে। আর ২২:৩ আয়াতে যে উদ্ধত শয়তানের কথা আছে, তার সম্পর্কে ২২:৪ আয়াত বলে: যে তার সঙ্গে বন্ধুত্ব করবে, সে তাকে বিপথে নেবে আর তাকে পথ দেখিয়ে নিয়ে যাবে, ইয়াহদীহি, জ্বলন্ত আগুনের শাস্তির দিকে। যে শব্দে হেদায়েতের নিয়ামতের নাম, সেই শব্দেই নাম পায় বেছে নেওয়া নেতা তার অনুসারীদের কোথায় নিয়ে যায়।"
+          },
+          {
+            "en": "In this world, guidance comes as a road shown, with the walking left to whoever sees it. 76:3 says that Allah guided man to the way, be he grateful or ungrateful, and 90:10 that He showed him the two ways. On the Day this verse describes, the road shown to those it speaks of is no longer offered as a choice. That is the weight of the verse for a living reader: the choosing of roads belongs to this life, and this life is where it can still be done.",
+            "bn": "দুনিয়ায় হেদায়েত আসে দেখিয়ে দেওয়া পথ হয়ে, হাঁটার ভার থাকে যে দেখল তার উপর। ৭৬:৩ আয়াত বলে, আল্লাহ মানুষকে পথ দেখিয়েছেন, সে কৃতজ্ঞ হোক বা অকৃতজ্ঞ। ৯০:১০ আয়াত বলে, তিনি তাকে দুটি পথ দেখিয়েছেন। কিন্তু এ আয়াত যে দিনের কথা বলে, সেদিন যাদের কথা বলা হচ্ছে, তাদের সামনে দেখানো পথটা আর বেছে নেওয়ার জন্য রাখা হয় না। জীবিত পাঠকের জন্য আয়াতের ভারটা এখানেই। পথ বেছে নেওয়ার কাজ এ জীবনের, আর এ জীবনেই তা এখনো করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Choosing the Guide Today",
+          "bn": "পথপ্রদর্শক বাছাইয়ের দিন আজ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: those who did wrong, gathered with the false gods they served besides Allah, and led toward the Fire on the Day of Judgement. Al-Muyassar names those gathered as those who disbelieved in Allah, and the page for 37:22 explains which of the worshipped are not counted among them. The verse names no living person, group or community, and it licenses nothing against anyone alive. No reader is given a right to place a neighbour, a rival or another people on that road.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু পাঠে আছে: যারা জুলুম করেছে, আল্লাহকে বাদ দিয়ে যে মিথ্যা উপাস্যদের তারা সেবা করেছে তাদের সঙ্গে তাদের জড়ো করা, আর বিচার দিবসে আগুনের দিকে নিয়ে যাওয়া। মুয়াসসার এদের পরিচয় দেন আল্লাহকে অস্বীকারকারী বলে। উপাস্যদের মধ্যে কারা এদের দলে গণ্য নয়, তা ৩৭:২২ আয়াতের প্রবন্ধে আছে। আয়াতটি কোনো জীবিত মানুষ, দল বা সম্প্রদায়ের নাম নেয় না, আর কোনো জীবিত মানুষের বিরুদ্ধে কিছুরই অনুমতি দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা অন্য কোনো জাতিকে ওই পথে বসিয়ে দেওয়ার অধিকার কোনো পাঠকের নেই।"
+          },
+          {
+            "en": "What the verse does give its reader is a question about the present. Al-Baghawi's short phrase fi d-dunya, in the world, marks where the worship happened: in an ordinary life, among ordinary choices. In that life, whatever a person obeys in place of Allah becomes, in practice, the guide of his steps, whether or not he would ever call it a god. The order fa-hduhum comes at the end of that road. The road itself is laid down earlier, one choice at a time.",
+            "bn": "আয়াতটি পাঠকের হাতে যা দেয়, তা বর্তমান নিয়ে একটা প্রশ্ন। বাগাভীর ছোট্ট কথা 'ফিদ দুনইয়া', দুনিয়ায়, মনে করিয়ে দেয় ইবাদতটা কোথায় ঘটেছিল: সাধারণ এক জীবনে, রোজকার সিদ্ধান্তের ভিড়ে। সেই জীবনে আল্লাহকে বাদ দিয়ে মানুষ যার কথা মানে, কাজের বেলায় সে-ই হয়ে ওঠে তার পায়ের পথপ্রদর্শক, তাকে কখনো উপাস্য বলে ডাকুক বা না ডাকুক। ফাহদূহুম আদেশটা আসে সেই পথের শেষ মাথায়। পথটা তৈরি হয় তার অনেক আগে, একটা একটা সিদ্ধান্তে।"
+          },
+          {
+            "en": "The believer already has the right words. Every recitation of al-Fatiha asks for the straight path by name, and this same surah reports in 37:118 that Musa (AS) and Harun (AS) were guided to it. The road is being chosen every day, in what a person worships, whom he follows and whose company he keeps. The verse leaves its reader with a single task: to ask Allah for guidance now, and to walk where it points, while the asking and the walking can still choose the road.",
+            "bn": "মুমিনের মুখে সঠিক কথাগুলো আগে থেকেই আছে। সূরা ফাতিহা যতবার পড়া হয়, ততবারই নাম ধরে সরল পথ চাওয়া হয়। আর এই সূরাই ৩৭:১১৮ আয়াতে জানায়, মূসা (আঃ) ও হারূন (আঃ)-কে সেই পথে পরিচালিত করা হয়েছিল। পথ বাছাই চলছে প্রতিদিন: মানুষ কার ইবাদত করে, কার পেছনে চলে, কার সঙ্গ ধরে, তার ভেতর দিয়ে। আয়াতটি পাঠকের জন্য রেখে যায় একটাই কাজ। এখনই আল্লাহর কাছে হেদায়েত চান, আর তা যেদিকে দেখায় সেদিকে হাঁটুন, যতক্ষণ চাওয়া আর হাঁটা দিয়ে পথ বেছে নেওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "37:25": {
     "sections": [
       {
