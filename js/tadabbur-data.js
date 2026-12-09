@@ -44617,6 +44617,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even a severance can be done honestly: openly, with notice, sparing those who kept faith; and a promise made in your name by those you follow is yours to keep.",
     "lessonBn": "সম্পর্কচ্ছেদও সৎভাবে করা যায়: প্রকাশ্যে, আগাম জানিয়ে, যারা কথা রেখেছে তাদের বাদ দিয়ে। আর যাদের আপনি মেনে চলেন, তারা আপনার নামে যে কথা দেয়, তা রক্ষার দায় আপনারও।"
+  },
+  "9:23": {
+    "reflectionEn": "The verse names the two closest bonds a man has, his father and his brother, and still sets a limit on them. It does not tell anyone to stop loving them, feeding them or visiting them. Its word is awliya': the people you confide in, take counsel from and stand behind. And it hangs on a condition, if they have chosen disbelief over faith, a choice made with contentment. Kindness to a parent who does not share my faith was never what it barred; a daughter once asked about exactly that and was told to keep the tie. The question it leaves is quieter and harder: when family and faith pull apart, whose voice decides what I do next?",
+    "reflectionBn": "আয়াতটি মানুষের সবচেয়ে কাছের দুটি সম্পর্কের নাম নেয়, বাবা আর ভাই, তারপরও তাদের একটা সীমা টেনে দেয়। তাদের ভালোবাসা বন্ধ করতে, খাওয়ানো বা দেখতে যাওয়া ছেড়ে দিতে বলে না। আয়াতের শব্দ আউলিয়া: যাদের কাছে মনের কথা খুলে বলি, যাদের পরামর্শে চলি, যাদের পক্ষে দাঁড়াই। আর নিষেধটা একটা শর্তে বাঁধা: যদি তারা ঈমানের বদলে কুফরকে খুশিমনে বেছে নেয়। যে বাবা-মা আমার ঈমানের শরিক নন, তাদের সঙ্গে সদ্ব্যবহার এ আয়াত কখনো নিষেধ করেনি। এক মেয়ে ঠিক এই প্রশ্নই করেছিলেন, আর তাঁকে সম্পর্ক রাখতে বলা হয়েছিল। আয়াত যে প্রশ্ন রেখে যায় তা আরও নীরব, আরও কঠিন: পরিবার আর দ্বীন যখন দুই দিকে টানে, তখন আমার পরের কাজটা কার কথায় ঠিক হয়?",
+    "pointsEn": [
+      "When my faith and my family pull in different directions, whose counsel actually settles what I do?",
+      "Have I ever kept quiet about something right, or gone along with something wrong, only to keep the peace at home?",
+      "Can I hold firm in my faith without becoming harsh toward a relative who does not share it?",
+      "Is there a parent or sibling I could honour this week in a matter where I cannot follow their wishes?",
+      "Which of my loyalties did I simply inherit, and have I ever weighed it against what Allah asks of me?"
+    ],
+    "pointsBn": [
+      "দ্বীন আর পরিবার যখন দুই দিকে টানে, তখন আমার সিদ্ধান্ত আসলে কার পরামর্শে পাকা হয়?",
+      "শুধু ঘরের শান্তি রাখতে গিয়ে কখনো কি ঠিক কথাটা চেপে গেছি, কিংবা ভুল কাজে সায় দিয়েছি?",
+      "যে আত্মীয় আমার ঈমানের শরিক নন, তার প্রতি কঠোর না হয়েও কি নিজের দ্বীনে অটল থাকতে পারি?",
+      "যে বিষয়ে বাবা-মা বা ভাইবোনের ইচ্ছা মানতে পারছি না, সেখানেও এ সপ্তাহে তাদের সম্মান দেখানোর কোনো উপায় কি আছে?",
+      "আমার কোন আনুগত্যগুলো শুধু উত্তরাধিকারে পাওয়া? আল্লাহ যা চান তার পাশে রেখে সেগুলো কখনো মেপে দেখেছি কি?"
+    ],
+    "lessonEn": "Keep kindness and ties with every relative, but let no bond, however close, become the voice that decides your obedience to Allah.",
+    "lessonBn": "প্রত্যেক আত্মীয়ের সঙ্গে সদ্ব্যবহার আর সম্পর্ক বজায় রাখুন, তবে কোনো বন্ধন, যত কাছেরই হোক, আল্লাহর আনুগত্যের সিদ্ধান্ত নেওয়ার কণ্ঠ হয়ে উঠতে দেবেন না।"
   }
 };
 

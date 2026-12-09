@@ -1503,6 +1503,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Promise Turns Costly",
+          "bn": "প্রতিশ্রুতির পর দামের কথা"
+        },
+        "p": [
+          {
+            "en": "The preceding verses end on a promise. 9:20 sets those who believed, emigrated and strove with their wealth and lives above those who boasted of watering the pilgrims and tending the Sacred Mosque, and 9:21 and 9:22 give them mercy, approval and gardens for ever. Then the address turns to the cost. Emigration meant leaving a town, a house and, for many, a father or brother who would not come. This verse speaks into that moment, opening with the nearest names a person has.",
+            "bn": "আগের আয়াতগুলো শেষ হয়েছে একটা প্রতিশ্রুতিতে। ৯:২০ বলে, যারা ঈমান এনেছে, হিজরত করেছে আর জান-মাল দিয়ে জিহাদ করেছে, তারা হাজীদের পানি খাওয়ানো আর মাসজিদুল হারামের দেখাশোনা নিয়ে গর্ব করা লোকদের চেয়ে মর্যাদায় বড়। ৯:২১ ও ৯:২২ তাদের দেয় রহমত, সন্তুষ্টি আর চিরকালের জান্নাতের সুসংবাদ। এরপর কথা ঘুরে যায় দামের দিকে। হিজরত মানে শহর ছাড়া, ঘর ছাড়া, আর অনেকের বেলায় এমন বাবা বা ভাইকে পেছনে ফেলে আসা, যারা সঙ্গে আসবে না। এ আয়াত ঠিক সেই মুহূর্তে কথা বলে, আর শুরু করে মানুষের সবচেয়ে কাছের নামগুলো দিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the placement in exactly this way. Hijra and jihad, it says, require leaving homeland, relatives, friends, wealth and property all at once, which is most difficult and painful; so this verse disapproves of limitless attachment to them and prepares believers to welcome the call. Al-Baghawi records from Mujahid that the verse is joined to the verse before it. 9:24 then widens the scale to eight things; this verse stays with fathers and brothers.",
+            "bn": "মাআরিফুল কুরআন আয়াতের অবস্থানটা এভাবেই পড়ে। তার কথায়, হিজরত আর জিহাদের দাবি হলো দেশ, আত্মীয়, বন্ধু, ধন-সম্পদ সব একসঙ্গে ছেড়ে আসা, আর সেটা ভীষণ কঠিন ও কষ্টের। তাই এ আয়াত এসব জিনিসের প্রতি সীমাহীন টানকে অপছন্দ করে, আর মুমিনদের মনকে ডাকে সাড়া দেওয়ার জন্য তৈরি করে। বাগাভী মুজাহিদ থেকে উল্লেখ করেন, আয়াতটি আগের আয়াতের সঙ্গে জোড়া। এরপর ৯:২৪ পাল্লাটা বড় করে আটটি জিনিসে। এ আয়াত থেমে থাকে বাবা আর ভাইয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Secrets, Counsel and Love",
+          "bn": "গোপন কথা, পরামর্শ, ভালোবাসা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives awliya' a concrete picture. Do not take your fathers and brothers as bitana, intimates, and as friends to whom you disclose your secrets and whom you let see the weak points of Islam and its people, and do not prefer remaining among them over emigrating to the abode of Islam. His gloss of whoever takes them as allies repeats both elements: taking them as intimates instead of the believers, and preferring to stay with them over emigrating to the Messenger ﷺ.",
+            "bn": "তাবারী আউলিয়া শব্দের একটা স্পষ্ট ছবি আঁকেন। নিজের বাবা আর ভাইদের বিতানা, অর্থাৎ অন্তরঙ্গ সহচর বানিয়ো না। এমন বন্ধু বানিয়ো না যাদের কাছে নিজেদের গোপন কথা ফাঁস করো, আর ইসলাম ও মুসলিমদের দুর্বল দিকগুলো দেখিয়ে দাও। আর দারুল ইসলামে হিজরতের চেয়ে তাদের মাঝে থেকে যাওয়াকে বড় করে দেখো না। যে তাদের আপন করে নেয়, তার ব্যাখ্যাতেও তিনি দুটো কথাই ফিরিয়ে আনেন: মুমিনদের বাদ দিয়ে তাদের অন্তরঙ্গ বানানো, আর রাসূল ﷺ-এর কাছে হিজরতের চেয়ে তাদের সঙ্গে থাকাকে প্রাধান্য দেওয়া।"
+          },
+          {
+            "en": "Al-Muyassar keeps the same picture in a plainer register. Do not take your relatives, fathers, brothers and others, as allies to whom you disclose the Muslims' secrets and whom you consult in your affairs, as long as they remain upon disbelief, hostile to Islam. Al-Qurtubi compresses the meaning into two verbs: do not obey them, and do not single them out. On these readings the verse governs confidence, counsel and obedience.",
+            "bn": "মুয়াসসার একই ছবি আঁকে আরও সহজ ভাষায়। বাবা, ভাই বা অন্য আত্মীয়দের এমন বন্ধু বানিয়ো না, যাদের কাছে মুসলিমদের গোপন কথা ফাঁস করো আর নিজেদের বিষয়ে পরামর্শ চাও, যতদিন তারা কুফরের উপর থেকে ইসলামের সঙ্গে শত্রুতা করে। কুরতুবী পুরো অর্থটা দুটি ক্রিয়ায় গুটিয়ে আনেন: তাদের আনুগত্য কোরো না, আর তাদের বিশেষ আপন করে নিয়ো না। এসব ব্যাখ্যা অনুযায়ী আয়াতের বিষয় হলো আস্থা, পরামর্শ আর আনুগত্য।"
+          },
+          {
+            "en": "As-Sa'di goes to the root of the word. The basis of wilaya, he says, is love and support, and taking them as allies necessitates putting obedience to them before obedience to Allah, and love of them before the love of Allah and His Messenger. He frames the whole verse as a demand to act on what faith requires: to ally with whoever upholds it and to stand apart from whoever does not. At-Tabari points at secrets and staying behind; as-Sa'di at the order in which loves and obediences stand.",
+            "bn": "সা'দী যান শব্দটির শিকড়ে। তাঁর কথায়, বেলায়াতের মূল হলো ভালোবাসা আর সাহায্য। তাদের আউলিয়া বানানোর মানেই দাঁড়ায় আল্লাহর আনুগত্যের আগে তাদের আনুগত্যকে রাখা, আর আল্লাহ ও তাঁর রাসূলের ভালোবাসার আগে তাদের ভালোবাসাকে রাখা। পুরো আয়াতটিকে তিনি দেখেন ঈমানের দাবি মেনে চলার নির্দেশ হিসেবে: যে ঈমানের উপর দাঁড়িয়ে আছে তার সঙ্গে বন্ধুত্ব, আর যে দাঁড়ায়নি তার থেকে আলাদা থাকা। তাবারী আঙুল তোলেন গোপন কথা আর পেছনে থেকে যাওয়ার দিকে। সা'দী আঙুল তোলেন ভালোবাসা আর আনুগত্যের ক্রমের দিকে: কোনটা কার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition Hung on Choice",
+          "bn": "বেছে নেওয়ার শর্তে বাঁধা"
+        },
+        "p": [
+          {
+            "en": "The prohibition is conditional: in istahabbu l-kufra 'ala l-iman, if they have preferred disbelief over faith. Al-Qurtubi explains istahabbu as ahabbu, they loved, in the way istajaba is used to mean ajaba, he answered. Ibn Kathir glosses it as ikhtaru, they chose. As-Sa'di joins both glosses: they chose it by way of contentment and love. At-Tabari spells out what was chosen: disbelief in Allah over affirming Him and acknowledging His oneness. Each gloss describes a settled preference.",
+            "bn": "নিষেধটা শর্তযুক্ত: ইনিস্তাহাব্বুল কুফরা আলাল ঈমান, যদি তারা ঈমানের চেয়ে কুফরকে বেশি পছন্দ করে। কুরতুবী বলেন, ইস্তাহাব্বু মানে আহাব্বু, অর্থাৎ তারা ভালোবেসেছে, যেমন ইস্তাজাবা শব্দ আজাবা, অর্থাৎ সাড়া দিয়েছে, অর্থে ব্যবহৃত হয়। ইবন কাসীর এর অর্থ করেন ইখতারু, তারা বেছে নিয়েছে। সা'দী দুটি ব্যাখ্যাকে মিলিয়ে দেন: তারা সন্তুষ্টি আর ভালোবাসার সঙ্গে তা বেছে নিয়েছে। তাবারী খুলে বলেন কী বেছে নেওয়া হয়েছিল: আল্লাহকে সত্য বলে মানা আর তাঁর একত্ব স্বীকার করার বদলে আল্লাহর সঙ্গে কুফর। প্রতিটি ব্যাখ্যায় ছবিটা পাকাপোক্ত পছন্দের।"
+          },
+          {
+            "en": "Ibn Kathir opens with the command behind the condition: Allah ordered separation from those who disbelieve in Him, even if they were fathers or sons, and forbade allying with them if they chose disbelief over faith. None of the commentators fetched here reads the verse as cutting the tie of kinship itself. What it rules on is the place such a relative holds in a believer's confidence and obedience, and al-Qurtubi will say plainly, a few lines later, that kindness and gifts lie outside it.",
+            "bn": "ইবন কাসীর শুরু করেন শর্তের পেছনের নির্দেশ দিয়ে: যারা আল্লাহর সঙ্গে কুফর করে, তারা বাবা বা ছেলে হলেও আল্লাহ তাদের থেকে আলাদা থাকার আদেশ দিয়েছেন। আর তারা ঈমানের বদলে কুফর বেছে নিলে তাদের সঙ্গে বন্ধুত্ব নিষেধ করেছেন। এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতটিকে আত্মীয়তার বন্ধন ছিন্ন করার নির্দেশ হিসেবে পড়ে না। আয়াতের রায় হলো, এমন আত্মীয় একজন মুমিনের আস্থা আর আনুগত্যে কোন জায়গা পাবে। কয়েক লাইন পরেই কুরতুবী স্পষ্ট বলবেন, সদ্ব্যবহার আর উপহার এর বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Believer, or Makka's?",
+          "bn": "সব মুমিন, নাকি মক্কার মুমিন?"
+        },
+        "p": [
+          {
+            "en": "On whom the verse addresses, al-Qurtubi records two readings. The plain sense, he writes, is that it is spoken to all believers without exception, and its ruling, the cutting of wilaya between believers and disbelievers, remains until the Day of Resurrection. Then he reports that a group narrated it was revealed only as an urging to emigrate and to abandon the lands of disbelief. On that reading the address is to the believers who were in Makka and other Arab lands, told not to ally with fathers and brothers and so follow them in living there.",
+            "bn": "আয়াতটি কাদের উদ্দেশে, এ নিয়ে কুরতুবী দুটি মত উল্লেখ করেন। তাঁর ভাষায়, আয়াতের বাহ্যিক অর্থ হলো এটা সব মুমিনকে সম্বোধন করে। আর মুমিন ও কাফিরের মধ্যে বেলায়াত ছিন্ন করার এর বিধান কিয়ামত পর্যন্ত বহাল। এরপর তিনি জানান, একদল বর্ণনা করেছে যে আয়াতটি নাযিল হয়েছিল কেবল হিজরতে উৎসাহ দিতে আর কুফরের দেশ ছেড়ে আসার তাগিদে। সে মতে সম্বোধন ছিল মক্কা আর আরবের অন্যান্য অঞ্চলের মুমিনদের প্রতি। তাদের বলা হয়েছিল, বাবা-ভাইদের আপন করে নিয়ে তাদের পিছু পিছু সেই দেশে থেকে যেয়ো না।"
+          },
+          {
+            "en": "At-Tabari carries the second reading as well. After his own gloss he adds, under it was said, that the verse came down as a prohibition on allying with relatives who had not emigrated from the land of shirk to the abode of Islam, and al-Baghawi folds emigration into his gloss throughout. Ibn Kathir and as-Sa'di state the prohibition without tying it to emigration. The difference is real, a standing rule or a rule for the hour of the hijra, and the sources leave it open; so does this article.",
+            "bn": "দ্বিতীয় মতটি তাবারীতেও আছে। নিজের ব্যাখ্যার পর তিনি 'বলা হয়েছে' কথাটি দিয়ে যোগ করেন, আয়াতটি নাযিল হয়েছিল সেই আত্মীয়দের সঙ্গে বন্ধুত্ব নিষেধ করে, যারা শিরকের দেশ থেকে দারুল ইসলামে হিজরত করেনি। বাগাভীও তাঁর পুরো ব্যাখ্যায় হিজরতের কথা জুড়ে রাখেন। অন্যদিকে ইবন কাসীর আর সা'দী নিষেধটা বলেন হিজরতের সঙ্গে না বেঁধে। মতভেদটা সত্যিকারের: একটি চিরস্থায়ী বিধান, নাকি হিজরতের সময়ের জন্য দেওয়া বিধান। উৎসগুলো প্রশ্নটা খোলা রেখেছে, এই লেখাও খোলা রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Reports, Three Groups",
+          "bn": "তিন বর্ণনা, তিন দল"
+        },
+        "p": [
+          {
+            "en": "Three occasions are reported, and they do not agree. At-Tabari carries from Mujahid, through Ibn Abi Najih, that when the believers were ordered to emigrate, al-'Abbas ibn 'Abd al-Muttalib said: I give water to the pilgrims; and Talha of Banu 'Abd ad-Dar said: I am the keeper of the Ka'ba; so we will not emigrate. Then this verse came down, through to until Allah brings His command, meaning the conquest. Mujahid adds that all of this was before the conquest of Makka. The article on 9:20 carries the other reports naming these men.",
+            "bn": "নাযিলের তিনটি উপলক্ষ বর্ণিত হয়েছে, আর সেগুলো এক কথা বলে না। তাবারী ইবন আবী নাজীহের সূত্রে মুজাহিদ থেকে বর্ণনা করেন: মুমিনদের যখন হিজরতের আদেশ দেওয়া হলো, আব্বাস ইবন আবদুল মুত্তালিব বললেন, আমি হাজীদের পানি পান করাই। আর বনু আবদুদ দারের তালহা বললেন, আমি কাবার রক্ষক। কাজেই আমরা হিজরত করব না। তখন এ আয়াত নাযিল হলো, 'আল্লাহ তাঁর আদেশ নিয়ে আসা পর্যন্ত' কথাটি পর্যন্ত, আর সেই আদেশ মানে বিজয়। মুজাহিদ যোগ করেন, এসবই মক্কা বিজয়ের আগের ঘটনা। এই দুজনের নাম নেওয়া অন্য বর্ণনাগুলো আছে ৯:২০-এর লেখায়।"
+          },
+          {
+            "en": "Al-Baghawi gives Mujahid's report in brief and then two more. One comes from al-Kalbi from Abu Salih from Ibn 'Abbas (RA) and concerns families pressing men to stay behind when emigration was commanded. The other is from Muqatil, who connects the verse with nine men who left Islam and joined Makka. Neither carries a grading in the text, and both are mentioned here and nothing more. None of the commentators fetched here settles which, if any, is the occasion.",
+            "bn": "বাগাভী মুজাহিদের বর্ণনা সংক্ষেপে উল্লেখ করে আরও দুটি আনেন। একটি কালবী থেকে, তিনি আবু সালিহ থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে। এর বিষয়: হিজরতের আদেশ আসার পর পরিবারের লোকেরা পুরুষদের পেছনে থেকে যেতে চাপ দিচ্ছিল। অন্যটি মুকাতিলের, যিনি আয়াতটিকে যুক্ত করেন সেই নয়জনের সঙ্গে, যারা ইসলাম ছেড়ে মক্কায় চলে গিয়েছিল। তাফসীরের পাঠে দুটির কোনোটির মান উল্লেখ নেই, তাই এখানে শুধু নামোল্লেখ করা হলো। দেখা তাফসীরগুলোর কোনোটিই ঠিক করে দেয় না, কোনটি আসল উপলক্ষ, বা আদৌ কোনোটি কি না।"
+          },
+          {
+            "en": "Al-Baghawi then adds his own remark on the verdict: at that time, he says, faith was accepted only from an emigrant, and that is the sense of they are the wrongdoers. It is his explanation, tied by him to a particular time. Ibn Kathir also relays from al-Bayhaqi a report about Abu 'Ubayda ibn al-Jarrah (RA) and his father at Badr, but gives it as the occasion of 58:22, not of this verse, with no grading.",
+            "bn": "এরপর বাগাভী আয়াতের রায় বোঝাতে নিজের একটি মন্তব্য যোগ করেন। তাঁর কথায়, সে সময় হিজরতকারী ছাড়া আর কারও ঈমান গ্রহণ করা হতো না, আর 'তারাই যালিম' কথার অর্থ এটাই। এটা বাগাভীর ব্যাখ্যা, আর তিনি নিজেই একে নির্দিষ্ট একটা সময়ের সঙ্গে বেঁধেছেন। ইবন কাসীরও বায়হাকী থেকে আবু উবাইদা ইবনুল জাররাহ (রাঃ) আর বদরের দিন তাঁর বাবাকে নিয়ে একটি বর্ণনা আনেন। তবে সেটাকে তিনি ৫৮:২২ আয়াতের উপলক্ষ বলেন, এ আয়াতের নয়, আর কোনো মান উল্লেখ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wilaya Put Out of Place",
+          "bn": "অস্থানে রাখা বেলায়াত"
+        },
+        "p": [
+          {
+            "en": "The verse closes: whoever among you takes them as allies, those are the wrongdoers. At-Tabari's gloss draws on the root sense of zulm, putting a thing where it does not belong. Those who do this, he says, have opposed Allah's command, placed wilaya somewhere other than its place, and disobeyed Allah in what He ordered. As-Sa'di gives the reason in two parts: they dared to disobey Allah, and they took the enemies of Allah as allies.",
+            "bn": "আয়াতের শেষ কথা: তোমাদের মধ্যে যে তাদের আপন করে নেয়, তারাই যালিম। তাবারীর ব্যাখ্যা যুলম শব্দের মূল অর্থ থেকে আসে: কোনো কিছুকে তার জায়গার বাইরে রাখা। তাঁর কথায়, যারা এমন করে তারা আল্লাহর আদেশের বিরোধিতা করেছে, বেলায়াতকে তার যথাস্থানে না রেখে অন্যখানে রেখেছে, আর আল্লাহর হুকুম অমান্য করেছে। সা'দী কারণটা বলেন দুই ভাগে: তারা আল্লাহর নাফরমানি করার দুঃসাহস দেখিয়েছে, আর আল্লাহর শত্রুদের বন্ধু বানিয়েছে।"
+          },
+          {
+            "en": "Al-Muyassar adds the inward side: whoever takes them as allies and extends affection to them has disobeyed Allah and wronged himself greatly. Al-Qurtubi closes his comment with a harsher verdict that he relays from Ibn 'Abbas (RA), without a chain, on the person who is pleased with shirk; it is noted here as his relay and nothing more. None of these readings makes kindness to a parent a wrong, and nothing in them is a verdict on anyone who keeps family ties.",
+            "bn": "মুয়াসসার যোগ করে ভেতরের দিকটা: যে তাদের বন্ধু বানায় আর তাদের প্রতি ভালোবাসা ঢেলে দেয়, সে আল্লাহর নাফরমানি করেছে আর নিজের উপর বড় যুলম করেছে। কুরতুবী তাঁর আলোচনা শেষ করেন ইবন আব্বাস (রাঃ) থেকে সনদ ছাড়া উদ্ধৃত আরও কঠোর একটি রায় দিয়ে, যার বিষয় শিরকে সন্তুষ্ট ব্যক্তি। এখানে এটুকুই জানানো হলো যে কুরতুবী এটা উদ্ধৃত করেছেন, এর বেশি কিছু নয়। এসব ব্যাখ্যার কোনোটিই বাবা-মায়ের সঙ্গে সদ্ব্যবহারকে অন্যায় বলে না। আর আত্মীয়তার সম্পর্ক রক্ষাকারী কারও ব্যাপারে এগুলোর কোনোটিই কোনো রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearness of Religions, Not Bodies",
+          "bn": "দ্বীনের নৈকট্য, দেহের নয়"
+        },
+        "p": [
+          {
+            "en": "Why fathers and brothers, and not sons? Al-Qurtubi gives two reasons. Allah singled out fathers and brothers because there is no kinship nearer than these, and He left out sons because, among people generally, sons are the ones who follow their fathers. He then sets the verse beside 5:51, which forbids taking the Jews and the Christians as allies, and draws one point from the pair: the nearness that counts is the nearness of religions, not the nearness of bodies.",
+            "bn": "বাবা আর ভাই কেন, ছেলে কেন নয়? কুরতুবী দুটি কারণ দেখান। আল্লাহ বাবা আর ভাইকে আলাদা করে উল্লেখ করেছেন, কারণ এদের চেয়ে কাছের আত্মীয়তা আর নেই। আর ছেলেদের কথা বাদ রেখেছেন, কারণ সাধারণত ছেলেরাই বাবার পথে চলে। এরপর তিনি আয়াতটিকে রাখেন ৫:৫১-এর পাশে, যেখানে ইহুদি আর খ্রিস্টানদের বন্ধু বানাতে নিষেধ করা হয়েছে। দুই আয়াত থেকে তিনি একটাই কথা বের করেন: আসল নৈকট্য দ্বীনের নৈকট্য, দেহের নৈকট্য নয়।"
+          },
+          {
+            "en": "As-Sa'di reads the choice of names as an argument from the stronger case. Fathers and brothers are the closest people to you, he says, and everyone else falls under the rule all the more. Ibn Kathir sets 58:22 beside the verse, which names fathers, sons, brothers and kindred among those for whom true believers are not found holding affection when they oppose Allah and His Messenger. Between the two verses the whole family is named, and the line runs through loyalty, not blood.",
+            "bn": "সা'দী নামগুলোর বাছাইকে দেখেন জোরালো দৃষ্টান্ত থেকে যুক্তি হিসেবে। তাঁর কথায়, বাবা আর ভাই মানুষের সবচেয়ে কাছের লোক। তাদের বেলায় যদি এ বিধান হয়, তবে অন্যদের বেলায় তো আরও বেশি। ইবন কাসীর আয়াতটির পাশে আনেন ৫৮:২২। সেখানে বাবা, ছেলে, ভাই আর গোষ্ঠীর লোকের নাম আছে: তারা আল্লাহ ও তাঁর রাসূলের বিরোধিতা করলে খাঁটি মুমিনদের তাদের প্রতি ভালোবাসা পোষণ করতে দেখা যায় না। দুই আয়াত মিলে গোটা পরিবারের নাম এসে যায়। আর রেখাটা টানা হয়েছে আনুগত্যের উপর দিয়ে, রক্তের উপর দিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keep Ties With Your Mother",
+          "bn": "মায়ের সঙ্গে সম্পর্ক রাখো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not leave the prohibition without its boundary. Ihsan, kindness, and hiba, gifts, he writes, are excepted from the wilaya, and he gives the hadith of Asma' (RA) as the proof. Sahih al-Bukhari 2620 has it in these words: \"Narrated Asma' bint Abu Bakr: My mother came to me during the lifetime of Allah's Messenger (ﷺ) and she was a pagan. I said to Allah's Apostle (seeking his verdict), \"My mother has come to me and she desires to receive a reward from me, shall I keep good relations with her?\" The Prophet (ﷺ) said, \"Yes, keep good relation with her.\"\"",
+            "bn": "কুরতুবী নিষেধটাকে তার সীমা না দেখিয়ে ছেড়ে দেন না। তিনি লেখেন, ইহসান অর্থাৎ সদ্ব্যবহার, আর হিবা অর্থাৎ উপহার, বেলায়াতের আওতার বাইরে। প্রমাণ হিসেবে তিনি আনেন আসমা (রাঃ)-এর হাদীস। সহীহ বুখারী ২৬২০-এ আছে, আসমা বিনত আবী বকর (রাঃ) বলেন: রাসূলুল্লাহ ﷺ-এর যুগে আমার মা আমার কাছে এলেন, তখনো তিনি মুশরিক। আমি রাসূলুল্লাহ ﷺ-এর কাছে ফতোয়া চাইলাম। বললাম, আমার মা এসেছেন, তিনি আমার কাছে কিছু পাওয়ার আশা রাখেন। আমি কি আমার মায়ের সঙ্গে সম্পর্ক রাখব? তিনি বললেন, হ্যাঁ, তোমার মায়ের সঙ্গে সম্পর্ক রাখো। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The one asking was a daughter, the relative was her mother, and the mother was a mushrika by the hadith's own words; the answer was yes. Ma'arif al-Qur'an makes the same point from the Qur'an as a whole. On the need to keep strong bonds with parents, brothers, sisters and other kin and to treat all of them generously, it says, the Qur'an is full of instructions. What this verse adds is that each relationship has a limit, reached only when it stands in competition with one's relationship with Allah and His Messenger.",
+            "bn": "প্রশ্নকারী ছিলেন একজন মেয়ে, আত্মীয়টি তাঁর মা, আর হাদীসের নিজের ভাষাতেই সেই মা ছিলেন মুশরিক। জবাব ছিল: হ্যাঁ। মাআরিফুল কুরআন একই কথা বলে গোটা কুরআনের দিক থেকে। তার ভাষায়, বাবা-মা, ভাইবোন আর অন্য আত্মীয়দের সঙ্গে মজবুত বন্ধন রাখা আর সবার সঙ্গে উদার আচরণ করার নির্দেশে কুরআন ভরপুর। এ আয়াত শুধু এটুকু যোগ করে যে প্রতিটি সম্পর্কের একটা সীমা আছে। সেই সীমায় পৌঁছানো হয় কেবল তখনই, যখন সম্পর্কটা আল্লাহ ও তাঁর রাসূলের সঙ্গে সম্পর্কের প্রতিদ্বন্দ্বী হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "The Qur'an holds both sides in a single verse elsewhere. 31:15 tells a believer whose parents press him to associate with Allah what he has no knowledge of not to obey them in that, and in the same breath to accompany them in this world with appropriate kindness. 60:8 says Allah does not forbid righteousness and justice toward those who have not fought the believers over religion or driven them from their homes. Refusal in one matter and kindness in the rest sit together, as al-Qurtubi's exception and Ma'arif's limit both say.",
+            "bn": "কুরআন অন্য জায়গায় একই আয়াতে দুই দিকই ধরে রাখে। ৩১:১৫ বলে, বাবা-মা যদি এমন কিছুকে আল্লাহর শরিক করতে পীড়াপীড়ি করে যার জ্ঞান সন্তানের নেই, তবে সে বিষয়ে তাদের কথা মানা যাবে না। আর একই নিঃশ্বাসে বলে, দুনিয়াতে তাদের সঙ্গে সদ্ভাবে থাকো। ৬০:৮ বলে, যারা দ্বীনের কারণে মুমিনদের সঙ্গে যুদ্ধ করেনি আর ঘর থেকে বের করে দেয়নি, তাদের প্রতি সদয় ও ন্যায়নিষ্ঠ হতে আল্লাহ নিষেধ করেন না। এক বিষয়ে অস্বীকৃতি আর বাকি সবকিছুতে সদ্ব্যবহার, দুটো পাশাপাশি থাকার কথা। কুরতুবীর ব্যতিক্রম আর মাআরিফের সীমা দুটোই এখানে এসে মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Licence Against Family",
+          "bn": "পরিবারের বিরুদ্ধে ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "The setting the commentators give is an hour when emigration divided households and, on the reports above, some relatives stood with a side opposed to the believers. The verse describes what it describes, and it licenses nothing against any living person or family. It is never permission to cut off a parent, to withhold kindness or support from a relative of another faith, or to speak to them harshly; the hadith of Asma' (RA) answers that directly, and 31:15 commands the kindness outright.",
+            "bn": "তাফসীরকারেরা যে প্রেক্ষাপট দেন, তা এমন এক সময়ের, যখন হিজরত ঘরের মানুষদের দুই ভাগ করে দিয়েছিল। ওপরের বর্ণনাগুলো অনুযায়ী কিছু আত্মীয় তখন মুমিনদের বিরোধী পক্ষে দাঁড়িয়েছিল। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে, আর আজকের কোনো জীবিত মানুষ বা পরিবারের বিরুদ্ধে কিছুরই অনুমতি দেয় না। বাবা-মায়ের সঙ্গে সম্পর্ক ছিন্ন করা, ভিন্ন বিশ্বাসের আত্মীয়কে সদ্ব্যবহার বা সাহায্য থেকে বঞ্চিত করা, কিংবা তাদের সঙ্গে রূঢ় ভাষায় কথা বলার কোনো অনুমতি এতে নেই। আসমা (রাঃ)-এর হাদীস সরাসরি এর জবাব দেয়, আর ৩১:১৫ সদ্ব্যবহারের সোজা আদেশ দেয়।"
+          },
+          {
+            "en": "What the verse asks of a reader now is narrower and harder than anger. On every reading fetched here it rules on confidence, counsel and obedience. Al-Muyassar's word was consulting: the person you take your decisions to. A believer can sit at a family table with love, serve a parent with patience, and still keep the final word for Allah and His Messenger ﷺ. Where that word has quietly passed to someone else, however dear, the verse has something to say. Where only kindness has passed, it has nothing against it.",
+            "bn": "আজকের পাঠকের কাছে আয়াতের দাবি রাগের চেয়ে সরু, আবার কঠিনও। এখানে দেখা প্রতিটি ব্যাখ্যায় এর বিষয় আস্থা, পরামর্শ আর আনুগত্য। মুয়াসসারের শব্দটা ছিল পরামর্শ চাওয়া: যার কাছে আপনি নিজের সিদ্ধান্ত নিয়ে যান। একজন মুমিন ভালোবাসা নিয়ে পরিবারের সঙ্গে বসতে পারেন, ধৈর্য নিয়ে বাবা-মায়ের সেবা করতে পারেন, আর তবু শেষ কথাটা রাখতে পারেন আল্লাহ ও তাঁর রাসূল ﷺ-এর জন্য। সেই শেষ কথা যদি চুপিসারে অন্য কারও হাতে চলে যায়, সে যত প্রিয়ই হোক, তখন আয়াতের কিছু বলার আছে। আর যদি শুধু সদ্ব্যবহারটুকুই যায়, তাতে আয়াতের কোনো আপত্তি নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "9:24": {
     "sections": [
       {
