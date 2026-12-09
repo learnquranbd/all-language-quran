@@ -155,6 +155,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Doors He Opens",
+          "bn": "তিনি যা খুলে দেন, তারপর"
+        },
+        "p": [
+          {
+            "en": "The sura opens with praise of Allah as Fatir, the Originator of the heavens and the earth, a word read in its own place at 35:1. The next verse lays down the rule of mercy: whatever Allah opens to people of mercy, none can hold back, and whatever He holds back, none can release after Him (35:2). Then the speech turns to face its listeners: ya ayyuha n-nas, udhkuru ni'mata llahi 'alaykum. O people, remember the blessing of Allah upon you.",
+            "bn": "সূরাটির শুরু আল্লাহর প্রশংসা দিয়ে, যিনি ফাতির, আসমান ও জমিনের সূচনাকারী। শব্দটির আলোচনা আছে তার নিজের জায়গায়, ৩৫:১ আয়াতে। পরের আয়াত রহমতের নিয়মটা জানিয়ে দেয়: আল্লাহ মানুষের জন্য রহমতের যা খুলে দেন, কেউ তা আটকাতে পারে না। আর তিনি যা আটকে রাখেন, তাঁর পরে কেউ তা ছাড়াতে পারে না (৩৫:২)। এরপর কথা ঘুরে যায় সরাসরি শ্রোতাদের দিকে: ইয়া আইয়ুহান নাস, উযকুরূ নি'মাতাল্লাহি আলাইকুম। হে মানুষ, তোমাদের উপর আল্লাহর নিয়ামত স্মরণ করো।"
+          },
+          {
+            "en": "The verse moves in four steps: a command, a question, a declaration and a second question. Remember the blessing; is there any creator other than Allah who provides for you from the sky and the earth; there is no god but He; so how are you turned away? At-Tabari's gloss keeps the verse before in view. The blessing, he says, is Allah's opening for you of His good things, and the Provider is He in whose hand are the keys of your provisions and their locks, mafatih and maghaliq.",
+            "bn": "আয়াতটি এগোয় চারটি ধাপে। প্রথমে হুকুম, তারপর প্রশ্ন, তারপর ঘোষণা, শেষে আবার প্রশ্ন। নিয়ামত স্মরণ করো; আল্লাহ ছাড়া এমন কোনো স্রষ্টা আছে কি, যে আকাশ ও জমিন থেকে তোমাদের রিযিক দেয়; তিনি ছাড়া কোনো ইলাহ নেই; তাহলে কীভাবে তোমাদের ফিরিয়ে নেওয়া হচ্ছে? তাবারীর ব্যাখ্যায় আগের আয়াতটি চোখের সামনেই থাকে। তাঁর ভাষায় নিয়ামত হলো আল্লাহ তোমাদের জন্য তাঁর কল্যাণের দরজা খুলে দিয়েছেন। আর রিযিকদাতা তিনিই, যাঁর হাতে তোমাদের রিযিকের চাবি আর তালা, মাফাতিহ ও মাগালিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The People This Call Reaches",
+          "bn": "এ ডাক কাদের কাছে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "The commentators do not draw the circle of ya ayyuha n-nas in the same place. At-Tabari says Allah speaks here to those who associated partners with Him from the Messenger's ﷺ own people, Quraysh. As-Sa'di says Allah commands all people, jami' an-nas, to remember His blessing upon them. Ibn Kathir describes Allah alerting His servants, 'ibadahu, and guiding them to reason their way to His oneness in worship: as He alone creates and provides, so He alone is to be worshipped.",
+            "bn": "ইয়া আইয়ুহান নাস ডাকের পরিধি তাফসীরকারেরা এক জায়গায় টানেন না। তাবারী বলেন, আল্লাহ এখানে কথা বলছেন রাসূলুল্লাহ ﷺ-এর নিজের কওম কুরাইশের সেই লোকদের সঙ্গে, যারা তাঁর সঙ্গে শরিক করত। সা'দী বলেন, আল্লাহ সব মানুষকে, জামী'আন নাসকে, তাদের উপর তাঁর নিয়ামত স্মরণ করতে হুকুম দিচ্ছেন। ইবন কাসীরের বর্ণনায় আল্লাহ তাঁর বান্দাদের, ইবাদাহুকে, সজাগ করছেন। তিনি তাদের যুক্তির পথ দেখাচ্ছেন ইবাদতে তাঁর একত্বের দিকে: সৃষ্টি আর রিযিকে তিনি যেমন একা, ইবাদতও তেমনি একা তাঁরই প্রাপ্য।"
+          },
+          {
+            "en": "Three circles, then: one people in one time, all of humankind, and Allah's servants. Each commentator simply states his own reading; none argues against the others, and this article does not choose between them. The same call comes back two verses later at 35:5, and again at 35:15, where it is read in its own place. Here it follows straight on from a verse about mercy opened li-n-nas, to people, so the noun of the address is already in the listener's ear.",
+            "bn": "তাহলে পরিধি তিনটি: নির্দিষ্ট সময়ের নির্দিষ্ট এক কওম, গোটা মানবজাতি, আর আল্লাহর বান্দারা। প্রত্যেক তাফসীরকার নিজের পাঠটুকু বলেন। কেউ অন্যের বিরুদ্ধে যুক্তি দাঁড় করান না, এ লেখাও কোনোটিকে বেছে নেয় না। একই ডাক দুই আয়াত পরে ৩৫:৫ আয়াতে ফিরে আসে, আবার আসে ৩৫:১৫ আয়াতে, সেখানে তার আলোচনা আছে। এখানে ডাকটি আসে ঠিক সেই আয়াতের পরে, যেখানে রহমত খোলা হয় লিন নাস, মানুষের জন্য। ফলে সম্বোধনের শব্দটি শ্রোতার কানে আগে থেকেই বাজছে।"
+          },
+          {
+            "en": "At-Tabari's reading names a particular audience: the mushrikun of Quraysh, the Prophet's ﷺ own people in his lifetime. The verse describes what it describes about those first hearers and what they worshipped. It licenses nothing against any living person or community, and it hands no reader a verdict on anyone else. Its question is put to whoever hears it, and it points inward before it points anywhere else.",
+            "bn": "তাবারীর পাঠে শ্রোতা নির্দিষ্ট: কুরাইশের মুশরিকরা, নবী ﷺ-এর জীবদ্দশায় তাঁর নিজের কওম। আয়াতটি সেই প্রথম শ্রোতাদের আর তাদের উপাস্যদের সম্পর্কে যা বলে, শুধু সেটুকুই বলে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কোনো পাঠকের হাতে অন্য কারও ব্যাপারে রায় দেওয়ার ক্ষমতাও তুলে দেয় না। যে শোনে, প্রশ্নটা তাকেই করা হয়। অন্য কোথাও যাওয়ার আগে তা ফেরে নিজের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Blessing Spelled Out",
+          "bn": "কোন নিয়ামতের কথা"
+        },
+        "p": [
+          {
+            "en": "Which blessing? The verse says ni'mata llah, singular in form, and leaves it open. At-Tabari fills it in: the blessing He bestowed on you by opening for you of His good things whatever He opened, and spreading out for you of living, al-'aysh, whatever He spread. In his paraphrase the command to remember runs straight on into a command to think: fakkiru fa-nzuru, think, then look. Is there any creator besides the Originator of the heavens and the earth?",
+            "bn": "কোন নিয়ামত? আয়াতে আছে নি'মাতাল্লাহ, শব্দটি রূপে একবচন, আর তা খোলা রাখা হয়েছে। তাবারী সেটা ভরে দেন। নিয়ামত হলো আল্লাহ তাঁর কল্যাণের যা কিছু তোমাদের জন্য খুলে দিয়েছেন, আর জীবনের উপকরণ, আল-আইশ, যা কিছু তোমাদের সামনে বিছিয়ে দিয়েছেন। তাঁর ব্যাখ্যায় স্মরণের হুকুম থামে না, সোজা গিয়ে মেশে চিন্তার হুকুমে: ফাক্কিরূ ফানযুরূ, ভাবো, তারপর দেখো। আসমান ও জমিনের সূচনাকারী ছাড়া আর কোনো স্রষ্টা আছে কি?"
+          },
+          {
+            "en": "As-Sa'di names the blessing by its roots. After the command, he says, Allah alerted people to usul an-ni'am, the roots of the blessings, which are creation and provision, and only then asked the question. His own wording moves from the verse's singular to the plural, ni'am. Ibn Kathir works with the same pair: Allah is the one who stands alone, al-mustaqill, in creating and in providing. Before any particular gift, then, there is the fact of having been made and the fact of being fed.",
+            "bn": "সা'দী নিয়ামতকে চেনান তার শিকড় দিয়ে। তিনি বলেন, হুকুমের পর আল্লাহ মানুষকে সজাগ করেছেন উসূলুন নিয়াম, অর্থাৎ নিয়ামতগুলোর মূলের দিকে। সেই মূল হলো সৃষ্টি আর রিযিক। তারপরই এসেছে প্রশ্নটি। আয়াতের একবচন থেকে তাঁর নিজের ভাষা চলে যায় বহুবচনে, নিয়াম। ইবন কাসীরও একই জোড়া নিয়ে কথা বলেন: সৃষ্টি ও রিযিকে আল্লাহ একাই স্বাধীন, আল-মুসতাকিল। তাহলে আলাদা কোনো দানের আগেই আছে দুটি সত্য: আপনাকে বানানো হয়েছে, আর আপনাকে খাওয়ানো হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remembered With the Whole Person",
+          "bn": "পুরো মানুষটি দিয়ে স্মরণ"
+        },
+        "p": [
+          {
+            "en": "How is a blessing remembered? Al-Qurtubi answers in a single line: the meaning of this dhikr is shukr, thanks. Al-Muyassar spreads the remembering across the whole person: remember Allah's blessing upon you with your hearts, your tongues and your limbs. As-Sa'di gives each of these its own work. The command, he says, takes in remembering the blessing with the heart as acknowledgement, i'tirafan, with the tongue as praise, thana'an, and with the limbs as compliance, inqiyadan.",
+            "bn": "নিয়ামত স্মরণ করা হয় কীভাবে? কুরতুবী এক লাইনে উত্তর দেন: এখানে এই জিকিরের অর্থ শোকর। মুয়াসসার স্মরণকে ছড়িয়ে দেন পুরো মানুষটার উপর: তোমাদের অন্তর দিয়ে, জিহ্বা দিয়ে, অঙ্গপ্রত্যঙ্গ দিয়ে তোমাদের উপর আল্লাহর নিয়ামত স্মরণ করো। সা'দী প্রত্যেকটিকে আলাদা কাজ বুঝিয়ে দেন। তাঁর মতে হুকুমটির ভেতরে আছে অন্তর দিয়ে স্মরণ, স্বীকার করে নেওয়া অর্থে, ই'তিরাফান। আছে জিহ্বা দিয়ে স্মরণ, প্রশংসা অর্থে, সানাআন। আর আছে অঙ্গপ্রত্যঙ্গ দিয়ে স্মরণ, মেনে চলা অর্থে, ইনকিয়াদান।"
+          },
+          {
+            "en": "The two answers join remembering and thanks in slightly different ways. For al-Qurtubi the remembering here simply is the thanks. As-Sa'di keeps them as two steps and gives the reason one leads to the other: remembering His blessings calls one to thank Him. The reader can hold both: thanks that begins as remembering, and remembering that is not finished until it reaches the limbs. The same command, udhkuru ni'mata llahi 'alaykum, opens 33:9, where it is read in its own setting.",
+            "bn": "দুটি উত্তরেই স্মরণ আর শোকর জুড়ে আছে, তবে একটু আলাদাভাবে। কুরতুবীর কাছে এখানকার স্মরণই শোকর। সা'দী দুটিকে দুই ধাপে রাখেন, আর একটি থেকে অন্যটিতে যাওয়ার কারণও বলেন: তাঁর নিয়ামতের স্মরণ মানুষকে তাঁর শোকরের দিকে ডাকে। পাঠক দুটোই ধরে রাখতে পারেন। শোকর শুরু হয় স্মরণ দিয়ে, আর স্মরণ শেষ হয় না যতক্ষণ না তা হাত-পায়ে পৌঁছায়। একই হুকুম, উযকুরূ নি'মাতাল্লাহি আলাইকুম, দিয়ে ৩৩:৯ আয়াত শুরু হয়েছে, তার নিজের প্রেক্ষাপটে সেখানে আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Asked to Confirm",
+          "bn": "স্বীকৃতি আদায়ের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Hal min khaliqin ghayru llah: is there any creator other than Allah? Al-Baghawi names the kind of question it is: istifham 'ala tariq at-taqrir, a question asked by way of affirmation, as if Allah had said, there is no creator other than Allah. No one is meant to go looking for a candidate. At-Tabari builds the question out in full: is there a creator besides the Originator of the heavens and the earth, who provides for you from the sky and the earth, so that you would worship that other instead of Him?",
+            "bn": "হাল মিন খালিকিন গাইরুল্লাহ: আল্লাহ ছাড়া কোনো স্রষ্টা আছে কি? প্রশ্নটি কোন ধরনের, বাগাভী তা বলে দেন: ইসতিফহাম আলা তারীকিত তাকরীর, স্বীকৃতি আদায়ের জন্য করা প্রশ্ন। যেন আল্লাহ বলছেন, আল্লাহ ছাড়া কোনো স্রষ্টা নেই। কাউকে প্রার্থী খুঁজতে পাঠানো হচ্ছে না। তাবারী প্রশ্নটিকে পুরো খুলে বলেন: আসমান ও জমিনের সূচনাকারী ছাড়া এমন কোনো স্রষ্টা আছে কি, যে আকাশ ও জমিন থেকে তোমাদের রিযিক দেয়, যাতে তোমরা তাঁকে বাদ দিয়ে তার ইবাদত করতে পারো?"
+          },
+          {
+            "en": "At-Tabari's word for the Creator in that paraphrase is Fatir, the name the sura opened with, and he uses the same root again, alladhi fatara, when he comes to la ilaha illa huwa. As-Sa'di turns the question into a step of reasoning. Since it is known, he says, that no one creates and provides except Allah, it follows, nataja, that this is a proof of His divinity and of His right to be worshipped. The premise is offered as something already known; the conclusion is what the verse asks its hearers to draw.",
+            "bn": "ঐ ব্যাখ্যায় স্রষ্টার জন্য তাবারী যে শব্দ বেছে নেন তা ফাতির, যে নাম দিয়ে সূরাটি শুরু হয়েছিল। লা ইলাহা ইল্লা হুয়ার ব্যাখ্যায় পৌঁছেও তিনি একই ধাতু আবার ব্যবহার করেন: আল্লাযী ফাতারা। সা'দী প্রশ্নটিকে যুক্তির এক ধাপে পরিণত করেন। তিনি বলেন, এ কথা তো জানা যে আল্লাহ ছাড়া কেউ সৃষ্টি করে না, রিযিকও দেয় না। তা থেকে ফল দাঁড়ায়, নাতাজা, যে এটাই তাঁর ইলাহ হওয়ার আর ইবাদত পাওয়ার হকদার হওয়ার প্রমাণ। ভিত্তিটা আগে থেকেই জানা বলে ধরা হয়েছে। সিদ্ধান্তটা টানার দায় শ্রোতার, আয়াত সেটাই চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ghayru or Ghayri",
+          "bn": "গাইরু, নাকি গাইরি"
+        },
+        "p": [
+          {
+            "en": "The word ghayr, other than, carries a known difference in its final vowel. Hamza and al-Kisa'i read ghayri, with a kasra, and the rest of the readers ghayru, with a damma; al-Baghawi and al-Qurtubi both report it. Al-Baghawi explains the damma by the sense: the phrase means hal khaliqun ghayru llah, is there a creator other than Allah, because the min before khaliq is extra, ziyada. Al-Qurtubi gives the kasra its reason in a phrase: it follows the word itself, 'ala l-lafz.",
+            "bn": "গাইর শব্দটির, অর্থাৎ ছাড়া, শেষ স্বরে একটি পরিচিত পাঠভেদ আছে। হামযা ও কিসাঈ পড়েছেন গাইরি, যের দিয়ে, আর বাকিরা গাইরু, পেশ দিয়ে। বাগাভী ও কুরতুবী দুজনেই তা উল্লেখ করেন। পেশের কারণ বাগাভী ব্যাখ্যা করেন অর্থ দিয়ে। বাক্যটির মানে হাল খালিকুন গাইরুল্লাহ, আল্লাহ ছাড়া কোনো স্রষ্টা আছে কি, কারণ খালিকের আগের মিন অতিরিক্ত, যিয়াদা। যেরের কারণ কুরতুবী দেন ছোট্ট কথায়: তা শব্দের অনুসরণে, আলাল লাফয।"
+          },
+          {
+            "en": "Al-Qurtubi also sets out what the grammar allows, which is all three cases. The nominative, he says, can be taken two ways: in the sense of illa, is there any creator except Allah, meaning there is no creator but Allah; or as a description resting on the position of khaliq, since the min is extra. The accusative would make it an exception, istithna', though he names no reader for that. Neither commentator presents the difference as a change in what the question asks.",
+            "bn": "ব্যাকরণ যা যা অনুমতি দেয়, কুরতুবী তাও সাজিয়ে দেন: তিনটি কারকই চলে। পেশ দুইভাবে বোঝা যায়। প্রথমত ইল্লা অর্থে: আল্লাহ ছাড়া কোনো স্রষ্টা আছে কি, মানে আল্লাহ ছাড়া কোনো স্রষ্টা নেই। দ্বিতীয়ত খালিক শব্দের অবস্থানের উপর বসা বিশেষণ হিসেবে, যেহেতু মিন অতিরিক্ত। যবর দিলে তা হবে ইসতিসনা, ব্যতিক্রম। তবে এ পাঠ কে পড়েছেন, তার নাম তিনি দেন না। পাঠভেদের কারণে প্রশ্নটার বক্তব্য বদলে যায়, এমন কথা দুজনের কেউই বলেন না।"
+          },
+          {
+            "en": "Between his grammar and his list of readers, al-Qurtubi places a short report. Humayd at-Tawil, he relays, put a question to al-Hasan about who created evil, and al-Hasan answered by citing the words of this verse. It stands in the record as al-Hasan's answer to the question he was asked, and this article builds no argument on it. The verse itself moves on from creating to providing.",
+            "bn": "ব্যাকরণের আলোচনা আর কারীদের তালিকার মাঝখানে কুরতুবী ছোট্ট একটি বর্ণনা রাখেন। তিনি জানান, হুমাইদ আত-তাবীল হাসানকে প্রশ্ন করেছিলেন মন্দ কে সৃষ্টি করেছেন, আর হাসান উত্তরে এ আয়াতের শব্দগুলো উল্লেখ করেছিলেন। বর্ণনাটি থাকছে হাসানের উত্তর হিসেবেই, তাঁকে করা প্রশ্নের জবাব হিসেবে। এ লেখা এর উপর কোনো যুক্তি দাঁড় করায় না। আয়াত নিজে সৃষ্টির কথা থেকে এগিয়ে যায় রিযিকের কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provided From Sky and Soil",
+          "bn": "আকাশ ও মাটি থেকে রিযিক"
+        },
+        "p": [
+          {
+            "en": "Yarzuqukum mina s-sama'i wa-l-ard: who provides for you from the sky and the earth. Al-Qurtubi and al-Baghawi give the plainest gloss: from the sky, the rain; from the earth, the plants. Al-Muyassar widens the earth's share. Allah provides for you from the sky with rain, he says, and from the earth with water, minerals and more besides. On his reading the ground gives not only what grows on it but also what is drawn out of it.",
+            "bn": "ইয়ারযুকুকুম মিনাস সামাই ওয়াল আরদ: যে আকাশ ও জমিন থেকে তোমাদের রিযিক দেয়। কুরতুবী ও বাগাভীর ব্যাখ্যা সবচেয়ে সরল: আকাশ থেকে বৃষ্টি, জমিন থেকে উদ্ভিদ। মুয়াসসার জমিনের ভাগটা আরও বড় করে দেখান। তাঁর ভাষায়, আল্লাহ আকাশ থেকে তোমাদের রিযিক দেন বৃষ্টি দিয়ে, আর জমিন থেকে দেন পানি, খনিজ আর আরও অনেক কিছু দিয়ে। তাঁর পাঠে মাটি শুধু তার উপরে যা জন্মায় তা-ই দেয় না, তার ভেতর থেকে যা তুলে আনা হয় তাও দেয়।"
+          },
+          {
+            "en": "At-Tabari speaks of provision in the language of keys. The Provider is He in whose hand are mafatih arzaqikum wa-maghaliquha, the keys of your provisions and their locks. Opening and locking recall the opening and holding back of the verse before, and that echo is noted here without anything being built on it. The pairing of rain from above with growth from below is worked through at 27:64 and at 2:22, each in its own place, and is not retold here.",
+            "bn": "তাবারী রিযিকের কথা বলেন চাবির ভাষায়। রিযিকদাতা তিনিই, যাঁর হাতে মাফাতিহু আরযাকিকুম ওয়া মাগালিকুহা, তোমাদের রিযিকের চাবিগুলো আর তালাগুলো। খোলা আর বন্ধ করার এ জোড়া আগের আয়াতের খুলে দেওয়া আর আটকে রাখার কথা মনে করিয়ে দেয়। মিলটুকু এখানে শুধু দেখিয়ে রাখা হলো, এর উপর কিছু গড়া হচ্ছে না। উপরের বৃষ্টি আর নিচের ফসলের জোড়া নিয়ে বিস্তারিত আলোচনা আছে ২৭:৬৪ ও ২:২২ আয়াতে, যার যার জায়গায়। এখানে তার পুনরাবৃত্তি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Provider to Worshipped",
+          "bn": "রিযিকদাতা থেকে মাবুদ"
+        },
+        "p": [
+          {
+            "en": "La ilaha illa huwa: there is no god but He. At-Tabari glosses it as no object of worship, ma'bud, to whom worship is fitting except Him who originated the heavens and the earth, able over everything, in whose hand are the keys of things, their treasuries and the locks of it all. Then he draws the instruction: do not worship, O people, anything besides Him, for none but He can benefit or harm you. So make worship sincere for Him, and single Him out in divinity.",
+            "bn": "লা ইলাহা ইল্লা হুয়া: তিনি ছাড়া কোনো ইলাহ নেই। তাবারীর ব্যাখ্যায়, এমন কোনো মাবুদ নেই যার ইবাদত করা সংগত, শুধু তিনি ছাড়া, যিনি আসমান ও জমিনের সূচনা করেছেন। তিনি সবকিছুর উপর ক্ষমতাবান। তাঁর হাতে সব জিনিসের চাবি, তার ভাণ্ডার, আর সবকিছুর তালা। এরপর তিনি নির্দেশটা টেনে আনেন: হে মানুষ, তাঁকে ছাড়া আর কিছুর ইবাদত কোরো না, কারণ তিনি ছাড়া কেউ তোমাদের উপকার বা ক্ষতি করতে পারে না। তাই ইবাদত খাঁটি করো শুধু তাঁর জন্য, আর ইলাহ হিসেবে একা তাঁকেই মানো।"
+          },
+          {
+            "en": "Ibn Kathir states the argument as a parallel. Just as Allah is alone in creating and providing, so He alone is to be worshipped, and nothing else is to be joined with Him, whether idols, rivals or images: al-asnam, al-andad, al-awthan. That, he says, is why the verse goes on to la ilaha illa huwa. Al-Muyassar completes the declaration with wahdahu la sharika lah, He alone, without partner. Read together, they make the verse a short argument that states its own conclusion.",
+            "bn": "ইবন কাসীর যুক্তিটা সাজান সমান্তরাল করে। সৃষ্টি ও রিযিকে আল্লাহ যেমন একা, ইবাদতেও তেমনি একা তাঁরই প্রাপ্য। তাঁর সঙ্গে আর কিছুকে শরিক করা যাবে না, না মূর্তি, না সমকক্ষ, না প্রতিমা: আল-আসনাম, আল-আনদাদ, আল-আওসান। তিনি বলেন, এ কারণেই আয়াত এরপর বলে লা ইলাহা ইল্লা হুয়া। মুয়াসসার ঘোষণাটি পূর্ণ করেন এই কথায়: ওয়াহদাহু লা শারীকা লাহ, তিনি একা, তাঁর কোনো শরিক নেই। একসঙ্গে পড়লে আয়াতটি হয়ে ওঠে ছোট্ট এক যুক্তি, যার সিদ্ধান্ত আয়াত নিজেই বলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Aside, From Where?",
+          "bn": "ফিরিয়ে নেওয়া, কোথা থেকে?"
+        },
+        "p": [
+          {
+            "en": "Fa-anna tu'fakun closes the verse. Al-Qurtubi gives two derivations. It comes from afk, with a fatha, which is turning away, sarf: one says ma afakaka 'an kadha, what turned you away from it? It is also said to come from ifk, with a kasra, which is lying, and this too, he adds, returns to the first, since a lie is speech turned away from truth and rightness. On that account the clause asks: from where does denial of Allah's oneness come upon you?",
+            "bn": "ফাআন্না তু'ফাকূন দিয়ে আয়াত শেষ হয়। কুরতুবী শব্দটির দুটি উৎস দেখান। একটি হলো আফক, যবর দিয়ে, যার অর্থ ফিরিয়ে দেওয়া, সারফ। আরবিতে বলা হয়, মা আফাকাকা আন কাযা, কীসে তোমাকে এ থেকে ফিরিয়ে দিল? আবার বলা হয়েছে, এটি এসেছে ইফক থেকে, যের দিয়ে, যার অর্থ মিথ্যা। কুরতুবী যোগ করেন, এ অর্থও শেষে প্রথমটিতেই ফেরে, কারণ মিথ্যা হলো সত্য ও সঠিকতা থেকে ফিরিয়ে নেওয়া কথা। সে হিসেবে বাক্যটি জিজ্ঞেস করে: আল্লাহর একত্বকে অস্বীকার করার ব্যাপারটা তোমাদের উপর আসে কোথা থেকে?"
+          },
+          {
+            "en": "Qatada, cited by at-Tabari, points to ordinary speech: a man says, such-and-such is turned away from me, yu'faku 'anni. The particle anna is then heard in different ways. At-Tabari: to which direction are you turned from your Creator and Provider, in whose hand is your benefit and your harm? Al-Muyassar: how, kayfa, are you turned from His oneness and His worship? Ibn Kathir adds when: after this clarification and this plain proof, while you still worship rivals and idols.",
+            "bn": "তাবারী কাতাদার বরাতে দৈনন্দিন কথার একটি নমুনা আনেন: লোকে বলে, অমুক জিনিস আমার কাছ থেকে ফিরিয়ে নেওয়া হয়, ইউ'ফাকু আন্নী। এরপর আন্না শব্দটি শোনা হয় নানাভাবে। তাবারী: কোন দিকে তোমাদের ফিরিয়ে নেওয়া হচ্ছে তোমাদের স্রষ্টা ও রিযিকদাতা থেকে, যাঁর হাতে তোমাদের উপকার আর ক্ষতি? মুয়াসসার: কীভাবে, কাইফা, তোমাদের তাঁর একত্ব আর তাঁর ইবাদত থেকে ফিরিয়ে নেওয়া হচ্ছে? ইবন কাসীর সময়টাও জুড়ে দেন: এই স্পষ্ট বর্ণনা আর এই খোলা প্রমাণের পরেও, যখন তোমরা এখনো সমকক্ষ আর প্রতিমার উপাসনা করছ।"
+          },
+          {
+            "en": "As-Sa'di says where to: you are turned from the worship of the Creator, the Provider, to the worship of the created, the provided. The verb itself is glossed at 40:62, 43:87 and 6:95 and is not explained again here. None of the commentaries fetched for this verse attaches a hadith to it; the narrations Ma'arif al-Qur'an gathers in this passage belong to 35:2. The next verse turns to the Prophet ﷺ: if they deny you, messengers before you were denied, and to Allah all matters are returned (35:4).",
+            "bn": "সা'দী বলেন কোন দিকে: তোমাদের ফিরিয়ে নেওয়া হচ্ছে স্রষ্টা ও রিযিকদাতার ইবাদত থেকে সৃষ্ট ও রিযিকপ্রাপ্তের ইবাদতের দিকে। ক্রিয়াটির ব্যাখ্যা আছে ৪০:৬২, ৪৩:৮৭ ও ৬:৯৫ আয়াতে, এখানে আবার তা খোলা হলো না। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটি এর সঙ্গে কোনো হাদীস যুক্ত করে না। মাআরিফুল কুরআন এ অংশে যে বর্ণনাগুলো আনে, সেগুলো ৩৫:২ আয়াতের। পরের আয়াত ফেরে নবী ﷺ-এর দিকে: তারা যদি তোমাকে অস্বীকার করে, তোমার আগেও রাসূলদের অস্বীকার করা হয়েছে, আর সব বিষয় আল্লাহর কাছেই ফিরে যায় (৩৫:৪)।"
+          }
+        ]
+      }
+    ]
+  },
   "35:6": {
     "sections": [
       {

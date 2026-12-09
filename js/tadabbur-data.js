@@ -51669,6 +51669,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do good for Allah's reward rather than for what people give, and never refuse a truth by guessing at the speaker's gain; Allah witnesses what each side is upon.",
     "lessonBn": "ভালো কাজ করুন আল্লাহর প্রতিদানের আশায়, মানুষ কী দেবে সে আশায় নয়। আর বক্তার লাভ আন্দাজ করে কোনো সত্য ফিরিয়ে দেবেন না; কে কোন অবস্থায় আছে, আল্লাহ তার সাক্ষী।"
+  },
+  "35:3": {
+    "reflectionEn": "Before the verse asks anything, it gives an order: remember. Not some blessing still to come, but the ones already resting on you: the rain that came down, the ground that answered it, the living laid out wide around you. Then comes a question that answers itself. Is there any creator besides Allah who provides for you from the sky and the earth? No one needs to argue it. The verse sets the answer down plainly: there is no god but He. If the One who made me is also the One who feeds me, why does my heart keep drifting towards other doors, other hopes and other fears? The verse does not name who turns people aside. It only asks how, and from where.",
+    "reflectionBn": "কিছু জিজ্ঞেস করার আগে আয়াতটি একটা হুকুম দেয়: স্মরণ করো। ভবিষ্যতের কোনো নিয়ামত নয়, যা ইতিমধ্যে আপনার উপর ছড়িয়ে আছে সেগুলোই। আকাশ থেকে নামা বৃষ্টি, তার জবাবে মাটির ফসল, চারপাশে বিছিয়ে রাখা জীবনের উপকরণ। তারপর আসে এমন এক প্রশ্ন, যার উত্তর প্রশ্নের ভেতরেই রাখা। আল্লাহ ছাড়া এমন কোনো স্রষ্টা আছে কি, যে আকাশ ও জমিন থেকে তোমাদের রিযিক দেয়? এ নিয়ে তর্কের দরকার পড়ে না। আয়াত নিজেই উত্তরটা সামনে রাখে: তিনি ছাড়া কোনো ইলাহ নেই। যিনি আমাকে বানিয়েছেন, তিনিই যদি আমাকে খাওয়ান, তাহলে আমার মন বারবার অন্য দরজায়, অন্য আশায়, অন্য ভয়ে ছুটে যায় কেন? কে মানুষকে সরিয়ে নেয়, আয়াত তার নাম বলে না। শুধু জিজ্ঞেস করে: কীভাবে, আর কোথা থেকে?",
+    "pointsEn": [
+      "Which blessing on me today have I grown so used to that I no longer count it as a blessing at all?",
+      "When I remember a gift from Allah, does it stay in my head, or does it reach my tongue as praise and my limbs as obedience?",
+      "Whom or what do I quietly treat as the source of my provision: an employer, a client, a skill, a run of luck?",
+      "What hope or fear pulled me away from Allah this week, and from which direction did it come?",
+      "If someone asked me why there is no god but He, could I answer from what I see in my own life?"
+    ],
+    "pointsBn": [
+      "আজ আমার উপর এমন কোন নিয়ামত আছে, যাতে আমি এতটাই অভ্যস্ত হয়ে গেছি যে সেটাকে আর নিয়ামত বলেই গুনি না?",
+      "আল্লাহর কোনো দান মনে পড়লে তা কি মাথাতেই আটকে থাকে, নাকি মুখে প্রশংসা হয়ে আর হাত-পায়ে আনুগত্য হয়ে নেমে আসে?",
+      "মনে মনে আমি কাকে বা কীসকে আমার রিযিকের উৎস ধরে বসে আছি: মালিক, খদ্দের, নিজের দক্ষতা, নাকি ভাগ্যের জোর?",
+      "এ সপ্তাহে কোন আশা বা কোন ভয় আমাকে আল্লাহর কাছ থেকে সরিয়ে নিয়েছে, আর সেটা এসেছে কোন দিক থেকে?",
+      "কেউ যদি জিজ্ঞেস করে, তিনি ছাড়া কোনো ইলাহ নেই কেন, আমি কি নিজের জীবনে যা দেখি তা দিয়েই উত্তর দিতে পারব?"
+    ],
+    "lessonEn": "Remember the blessings Allah has already given you; since He alone creates and provides, worship Him alone, and ask what keeps turning your heart elsewhere.",
+    "lessonBn": "আল্লাহ যে নিয়ামত ইতিমধ্যে দিয়েছেন তা স্মরণ করুন। সৃষ্টি ও রিযিক যেহেতু একা তাঁরই হাতে, ইবাদতও একা তাঁরই করুন, আর নিজেকে জিজ্ঞেস করুন, কী আপনার মনকে বারবার অন্যদিকে ফিরিয়ে নেয়।"
   }
 };
 
