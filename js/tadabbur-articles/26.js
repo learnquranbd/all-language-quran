@@ -6959,6 +6959,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:98": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Error Given Its Name",
+          "bn": "গোমরাহির নাম এবার মুখে"
+        },
+        "p": [
+          {
+            "en": "The verse is four words in Arabic: idh nusawwikum bi-rabbi l-'alamin, when we made you equal to the Lord of the worlds. It finishes a sentence begun in 26:97. There the deviators swear by Allah that they were in manifest error; here, with idh, when, they say what the error was. The fall into the Fire, the quarrel of 26:96 and the oath itself are told in the articles on 26:95, 26:97 and 26:100, and are not retold here. This article stays with the charge they bring against themselves.",
+            "bn": "আরবিতে আয়াতটি মাত্র চারটি শব্দের: ইয নুসাওয়ীকুম বিরাব্বিল আলামীন, যখন আমরা তোমাদের বিশ্বজগতের রবের সমান করতাম। বাক্যটার শুরু ২৬:৯৭ আয়াতে। সেখানে পথভ্রষ্টরা আল্লাহর কসম খেয়ে বলে, তারা স্পষ্ট গোমরাহিতে ছিল। এখানে ইয, মানে যখন, শব্দটি দিয়ে তারা জানায় গোমরাহিটা আসলে কী ছিল। আগুনে নিক্ষেপ, ২৬:৯৬ আয়াতের ঝগড়া আর ওই কসমের কথা ২৬:৯৫, ২৬:৯৭ ও ২৬:১০০ আয়াতের প্রবন্ধে বলা হয়েছে, এখানে সেসব আর দোহরানো হবে না। এ প্রবন্ধ থাকবে সেই অভিযোগ নিয়ে, যা তারা নিজেরাই নিজেদের বিরুদ্ধে তোলে।"
+          },
+          {
+            "en": "Whom they are addressing is read two ways: as the gods they worshipped (at-Tabari, citing Ibn Zayd, and as-Sa'di), or as those who misled them (Ibn Kathir's abridged English and the Muyassar); the article on 26:100 sets that question out. On either reading the act confessed is the same. Something created was given a place beside the Lord of the worlds, and the Muyassar fixes where it happened: fi d-dunya, in the world. The confession is made in the Fire; the act it confesses was done in the life before it.",
+            "bn": "তারা কাকে উদ্দেশ করে বলছে, তা দুইভাবে পড়া হয়েছে: নিজেদের উপাস্যদের (তাবারী, ইবন যায়দের বরাতে, এবং সা'দী), অথবা যারা তাদের পথভ্রষ্ট করেছিল তাদের (ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর এবং মুয়াসসার)। প্রশ্নটা ২৬:১০০ আয়াতের প্রবন্ধে খুলে বলা আছে। যে পাঠই ধরা হোক, স্বীকার করা কাজটা একই। সৃষ্ট কিছুকে বিশ্বজগতের রবের পাশে জায়গা দেওয়া হয়েছিল। কাজটা কোথায় ঘটেছিল, মুয়াসসার তা-ও বলে দেয়: ফিদ দুনইয়া, দুনিয়াতে। স্বীকারোক্তি হচ্ছে আগুনের ভেতরে, কিন্তু যে কাজের স্বীকারোক্তি, তা করা হয়েছিল আগের জীবনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb of Levelling",
+          "bn": "সমান করার ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Nusawwi comes from the root s-w-y, the root of being level and equal. At-Tabari and al-Baghawi both explain it with another verb: na'dilukum, we make you equal. At-Tabari's paraphrase runs: hina na'dilukum bi-rabbi l-'alamin fa-na'budukum min dunihi, when we made you equal to the Lord of the worlds and so worshipped you besides Him. Al-Baghawi gives the same in two strokes: nusawwikum is na'dilukum, and bi-rabbi l-'alamin is followed by fa-na'budukum, so we worshipped you. In both, fa, so, makes worship the outcome of the equating.",
+            "bn": "নুসাওয়ী এসেছে সীন-ওয়াও-ইয়া ধাতু থেকে, যার মূল অর্থ সমান হওয়া, এক সমতলে আসা। তাবারী ও বাগাভী দুজনেই শব্দটা ব্যাখ্যা করেন আরেকটি ক্রিয়া দিয়ে: না'দিলুকুম, আমরা তোমাদের সমান গণ্য করি। তাবারীর ব্যাখ্যা এরকম: হীনা না'দিলুকুম বিরাব্বিল আলামীন ফানা'বুদুকুম মিন দূনিহী, যখন আমরা তোমাদের বিশ্বজগতের রবের সমান করতাম, আর তাই তাঁকে ছাড়া তোমাদের ইবাদত করতাম। বাগাভী একই কথা বলেন দুটি টুকরোয়: নুসাওয়ীকুম মানে না'দিলুকুম, আর বিরাব্বিল আলামীনের পরে আসে ফানা'বুদুকুম, তাই আমরা তোমাদের ইবাদত করতাম। দুই ব্যাখ্যাতেই ফা, অর্থাৎ তাই, ইবাদতকে বানিয়ে দেয় সমান করার ফল।"
+          },
+          {
+            "en": "That gloss carries the reader to two other verses. 'Adala bi, to make something equal with, is the verb the Qur'an uses for this act in 6:1: then those who disbelieve equate others with their Lord, bi-rabbihim ya'dilun. It returns in 27:60: rather, they are a people who ascribe equals. Neither commentator cites them here; the link is this article's. In those verses the Qur'an names the act from outside. In 26:98 those who did it name it themselves, and what was a charge becomes a plea of guilty.",
+            "bn": "এই ব্যাখ্যা পাঠককে আরও দুটি আয়াতের কাছে নিয়ে যায়। আদালা বি, অর্থাৎ কোনো কিছুকে কারও সমান করা, ঠিক এই ক্রিয়াই কুরআন এ কাজের জন্য ব্যবহার করেছে ৬:১ আয়াতে: তবু যারা কুফরী করে, তারা অন্যকে নিজেদের রবের সমকক্ষ দাঁড় করায়, বিরাব্বিহিম ইয়া'দিলূন। ২৭:৬০ আয়াতে শব্দটা আবার আসে: বরং তারা এমন সম্প্রদায়, যারা সমকক্ষ দাঁড় করায়। ওই দুই তাফসীরকার এখানে আয়াত দুটির উল্লেখ করেননি, যোগসূত্রটা এই প্রবন্ধের। সেখানে কুরআন কাজটার নাম বলে বাইরে থেকে। ২৬:৯৮ আয়াতে যারা কাজটা করেছিল, নাম বলছে তারা নিজেরাই। যা ছিল অভিযোগ, তা হয়ে যায় দোষের স্বীকারোক্তি।"
+          },
+          {
+            "en": "The verb's form adds something. Idh, when, points to the past, but nusawwi has the form of the present: we equate. The Qur'an uses the same pairing in 34:33, where the weak tell the arrogant, idh ta'murunana, when you were ordering us to disbelieve in Allah and set up equals to Him; the translation used here gives it as a continuing act. The form fits a practice kept up over time rather than a single lapse, so ordinary that it was never called by its name until now.",
+            "bn": "ক্রিয়ার রূপটাও কিছু বলে। ইয, মানে যখন, ইঙ্গিত করে অতীতের দিকে, অথচ পরের ক্রিয়া নুসাওয়ী বর্তমানের রূপে: আমরা সমান করি। একই জোড় কুরআনে আছে ৩৪:৩৩ আয়াতে, যেখানে দুর্বলরা দাম্ভিকদের বলে: ইয তা'মুরূনানা, যখন তোমরা আমাদের নির্দেশ দিতে আল্লাহকে অস্বীকার করতে আর তাঁর সমকক্ষ স্থির করতে। এখানে ব্যবহৃত অনুবাদেও কাজটা চলমান: নির্দেশ দিতে। এমন রূপ একবারের পদস্খলনের চেয়ে দিনের পর দিন চালিয়ে যাওয়া অভ্যাসের সঙ্গেই বেশি মেলে। অভ্যাসটা এতই সাধারণ হয়ে গিয়েছিল যে এতদিন কেউ তাকে আসল নামে ডাকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lord of All, Idols Included",
+          "bn": "সবার রব, মূর্তিরাও যাঁর সৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a conclusion from the verse's last two words. They did not equate them with the Lord of the worlds, he says, except in worship, not in creation: illa fi l-'ibada, la fi l-khalq. His evidence is their own phrase, bi-rabbi l-'alamin. In saying it, they admit that Allah is Lord of all the worlds, and among those worlds, he adds, are their idols and images. The title by which they name their Lord also counts their gods among His creatures.",
+            "bn": "আয়াতের শেষ দুটি শব্দ থেকে সা'দী একটা সিদ্ধান্ত টানেন। তাঁর ভাষায়, তারা ওদের বিশ্বজগতের রবের সমান করেছিল কেবল ইবাদতে, সৃষ্টিতে নয়: ইল্লা ফিল ইবাদাহ, লা ফিল খালক। প্রমাণ তাদের নিজেদের কথা, বিরাব্বিল আলামীন। এ কথা বলেই তারা মেনে নিচ্ছে যে আল্লাহ সব জগতের রব। সা'দী যোগ করেন, সেই জগতের মধ্যে তাদের মূর্তি আর প্রতিমাও পড়ে। যে উপাধিতে তারা নিজেদের রবকে ডাকে, সেই উপাধিই তাদের উপাস্যদের দাঁড় করিয়ে দেয় তাঁর সৃষ্টির কাতারে।"
+          },
+          {
+            "en": "The Qur'an records that admission from such people in this life. If you asked them who created the heavens and the earth, they would surely say: Allah (31:25, 39:38). If you asked them who created them, the answer is the same (43:87). As-Sa'di does not cite these verses on 26:98; they are set beside his point here. On his reading, then, the fault was never ignorance of who made the world. It was giving to things He made what belongs only to their Maker. The surah's thread of this title is traced in the article on 26:48.",
+            "bn": "দুনিয়ার জীবনেও এমন লোকদের মুখে এই স্বীকৃতির কথা কুরআন জানিয়েছে। তুমি যদি তাদের জিজ্ঞেস করো আসমান ও যমীন কে সৃষ্টি করেছেন, তারা অবশ্যই বলবে: আল্লাহ (৩১:২৫, ৩৯:৩৮)। যদি জিজ্ঞেস করো তাদের কে সৃষ্টি করেছেন, উত্তর সেই একই (৪৩:৮৭)। সা'দী ২৬:৯৮ আয়াতের আলোচনায় এ আয়াতগুলো আনেননি, তাঁর কথার পাশে এগুলো এখানে রাখা হলো। তাঁর পাঠে তাহলে দোষটা কখনো এ ছিল না যে দুনিয়া কে বানিয়েছেন তা তারা জানত না। দোষ ছিল এই যে, কেবল স্রষ্টার যা প্রাপ্য, তা তারা দিয়ে দিয়েছিল তাঁর বানানো জিনিসকে। সূরাজুড়ে এই উপাধির যে সুতো, তা দেখানো হয়েছে ২৬:৪৮ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obeyed as He Is Obeyed",
+          "bn": "রবের হুকুমের মতো মানা হুকুম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's gloss gives the equating two layers. In his Arabic: naj'alu amrakum muta'an kama yuta'u amru rabbi l-'alamin, wa 'abadnakum ma'a rabbi l-'alamin. We made your command obeyed as the command of the Lord of the worlds is obeyed, and we worshipped you along with the Lord of the worlds. His abridged English keeps the same pair in the same order: obedience first, worship second. The gloss reaches past the idol and the rite to the word that is obeyed.",
+            "bn": "ইবন কাসীরের ব্যাখ্যায় এই সমান করার দুটি স্তর। তাঁর আরবি: নাজআলু আমরাকুম মুতাআন কামা ইউতাউ আমরু রাব্বিল আলামীন, ওয়া আবাদনাকুম মাআ রাব্বিল আলামীন। অর্থাৎ বিশ্বজগতের রবের হুকুম যেভাবে মানা হয়, আমরা তোমাদের হুকুমও সেভাবে মেনেছি, আর বিশ্বজগতের রবের সঙ্গে তোমাদেরও ইবাদত করেছি। তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরেও জোড়াটা একই ক্রমে আছে: আগে আনুগত্য, পরে ইবাদত। ব্যাখ্যাটা মূর্তি আর আচার-অনুষ্ঠান ছাড়িয়ে পৌঁছে যায় সেই কথা পর্যন্ত, যা মেনে চলা হয়।"
+          },
+          {
+            "en": "In the abridged English the speakers here are the weak, turning to the arrogant leaders they had followed, and the next verse names who led them there. The Muyassar's paraphrase of 26:99 reads: none brought us to this evil end but the criminals alladhina da'awna ila 'ibadati ghayri llah, who called us to worship other than Allah, fa-ttaba'nahum, and we followed them. Ibn Kathir's line on 26:99 is close: nobody called us to that except the evildoers. The call came from others; the following was their own.",
+            "bn": "সংক্ষিপ্ত ইংরেজি তাফসীরে এখানে কথা বলছে দুর্বলরা। তারা ফিরছে সেই দাম্ভিক নেতাদের দিকে, যাদের তারা অনুসরণ করত। কে তাদের এ পর্যন্ত এনেছে, পরের আয়াত তা জানায়। ২৬:৯৯ আয়াতের ব্যাখ্যায় মুয়াসসার লেখে: এই মন্দ পরিণতিতে আমাদের ফেলেছে কেবল সেই অপরাধীরা, আল্লাযীনা দাআওনা ইলা ইবাদাতি গাইরিল্লাহ, যারা আমাদের ডেকেছিল আল্লাহ ছাড়া অন্যের ইবাদতের দিকে, ফাত্তাবা'নাহুম, আর আমরা তাদের পিছু নিয়েছি। ২৬:৯৯ আয়াতে ইবন কাসীরের কথাও কাছাকাছি: অপরাধীরা ছাড়া আর কেউ আমাদের ওদিকে ডাকেনি। ডাক এসেছিল অন্যদের কাছ থেকে, কিন্তু পিছু নেওয়াটা ছিল তাদের নিজেদের।"
+          },
+          {
+            "en": "The Qur'an records the same confession in other scenes of that Day. In 33:67 they say: our Lord, we obeyed our masters and our dignitaries, and they led us astray from the way. In 34:33, met above for its grammar, the weak tell the arrogant: when you were ordering us to disbelieve in Allah and set up equals to Him. The first joins obedience to being led astray; the second joins a command to the setting up of equals. Ibn Kathir cites neither here; they are set beside his gloss by this article.",
+            "bn": "সেই দিনের অন্য দৃশ্যেও কুরআন একই স্বীকারোক্তি তুলে ধরেছে। ৩৩:৬৭ আয়াতে তারা বলে: হে আমাদের রব, আমরা আমাদের নেতা আর বড়দের আনুগত্য করেছিলাম, তারাই আমাদের পথভ্রষ্ট করেছে। ৩৪:৩৩ আয়াতের গঠন আগেই দেখা গেছে। সেখানে দুর্বলরা দাম্ভিকদের বলে: তোমরা তো আমাদের নির্দেশ দিতে আল্লাহকে অস্বীকার করতে আর তাঁর সমকক্ষ স্থির করতে। প্রথম আয়াত আনুগত্যকে জুড়েছে পথভ্রষ্ট হওয়ার সঙ্গে, দ্বিতীয়টি নির্দেশকে জুড়েছে সমকক্ষ দাঁড় করানোর সঙ্গে। ইবন কাসীর এখানে কোনোটিরই উল্লেখ করেননি, তাঁর ব্যাখ্যার পাশে এগুলো রেখেছে এই প্রবন্ধ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Love, Fear and Hope Shared",
+          "bn": "ভালোবাসা, ভয় ও আশার ভাগ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di fills the equating out with the heart: fi l-'ibada wa l-mahabba wa l-khawf wa r-raja', in worship, love, fear and hope, wa nad'ukum kama nad'uhu, and we called on you as we call on Him. Al-Qurtubi keeps to a single word, fi l-'ibada, in worship. The two glosses need not be set against each other. As-Sa'di's list opens what worship holds: love, fear and hope are given before any act is done, and the call, du'a, is where they come out in words.",
+            "bn": "সা'দী এই সমান করাকে খুলে দেখান অন্তরের দিক থেকে: ফিল ইবাদাতি ওয়াল মাহাব্বাতি ওয়াল খাওফি ওয়ার রাজা, ইবাদতে, ভালোবাসায়, ভয়ে আর আশায়। ওয়া নাদঊকুম কামা নাদঊহু, আর তাঁকে যেভাবে ডাকতাম, তোমাদেরও সেভাবে ডাকতাম। কুরতুবী থামেন এক শব্দে: ফিল ইবাদাহ, ইবাদতে। দুটি ব্যাখ্যাকে পরস্পরের বিপরীতে দাঁড় করানোর দরকার নেই। ইবাদতের ভেতরে কী থাকে, সা'দীর তালিকা তা খুলে দেখায়। ভালোবাসা, ভয় আর আশা জমা পড়ে কোনো আমলের আগেই, আর দোয়ায় এসে সেগুলো মুখের কথা হয়ে বের হয়।"
+          },
+          {
+            "en": "The Qur'an names one of the four in 2:165: among people are those who take others besides Allah as equals, loving them as Allah is loved, and those who believe are stronger in love for Allah. That verse sets the equal and the love side by side, as as-Sa'di's list does, and it measures the believers by a love for Allah that is stronger. As-Sa'di does not cite 2:165 here; the pairing is this article's.",
+            "bn": "চারটির একটি কুরআন নিজেই নাম ধরে বলেছে ২:১৬৫ আয়াতে: মানুষের মধ্যে কেউ কেউ আল্লাহ ছাড়া অন্যদের সমকক্ষ বানিয়ে নেয়, আল্লাহকে যেমন ভালোবাসা উচিত তেমন করে তাদের ভালোবাসে। আর যারা ঈমান এনেছে, আল্লাহর প্রতি তাদের ভালোবাসা আরও প্রবল। সা'দীর তালিকার মতো এ আয়াতও সমকক্ষ আর ভালোবাসাকে পাশাপাশি রাখে, আর মুমিনদের মাপে আল্লাহর প্রতি আরও প্রবল ভালোবাসা দিয়ে। সা'দী এখানে ২:১৬৫ আয়াতের উল্লেখ করেননি, জোড়াটা এই প্রবন্ধের।"
+          },
+          {
+            "en": "Notice the small words that join them to Him. Ibn Kathir says ma'a, along with the Lord of the worlds; as-Sa'di says kama, as we call on Him; the verse says bi, equal with. None of them pictures people who had stopped calling on Allah; theirs was a share carved out beside Him. At-Tabari's paraphrase says min dunihi, besides Him, of the same worship: given alongside Him, it still went to something other than Him. The Muyassar names why no share could stand: He is al-mustahiqq lil-'ibada wahdah, who alone deserves worship.",
+            "bn": "যে ছোট শব্দগুলো তাদের তাঁর সঙ্গে জুড়ে দেয়, সেগুলো খেয়াল করুন। ইবন কাসীর বলেন মাআ, বিশ্বজগতের রবের সঙ্গে। সা'দী বলেন কামা, তাঁকে যেভাবে ডাকতাম। আয়াত নিজে বলে বি, তাঁর সমান। কোনোটিতেই এমন মানুষের ছবি নেই, যারা আল্লাহকে ডাকা ছেড়ে দিয়েছিল। তারা বরং তাঁর পাশে আরেকটা ভাগ কেটে বের করেছিল। একই ইবাদতের বেলায় তাবারীর ব্যাখ্যায় আছে মিন দূনিহী, তাঁকে ছাড়া। তাঁর পাশাপাশি দেওয়া হলেও তা গিয়েছিল তিনি ছাড়া অন্য কারও কাছে। কোনো ভাগই কেন টিকতে পারে না, মুয়াসসার তা বলে দেয়: তিনিই আল-মুসতাহিক্কু লিল ইবাদাতি ওয়াহদাহ, একমাত্র তিনিই ইবাদতের হকদার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Answered Too Late",
+          "bn": "প্রশ্নের জবাব, বড় দেরিতে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's gloss carries a second clause after in worship: wa antum la tastati'una l-ana nasrana wa la nasra anfusikum, and you cannot now help us, nor help yourselves. Those are the terms of the question put to them in 26:93: can they help you, or help themselves? There the question met silence, as the article on 26:92 shows. On al-Qurtubi's reading the worshippers now answer it themselves, with words from the same root, n-s-r, and the answer is no on both counts.",
+            "bn": "কুরতুবীর ব্যাখ্যায় 'ইবাদতে' কথাটার পরে আরেকটি বাক্যাংশ আছে: ওয়া আনতুম লা তাসতাতীঊনাল আনা নাসরানা ওয়া লা নাসরা আনফুসিকুম, এখন তোমরা আমাদের সাহায্য করতে পারো না, নিজেদেরও না। এ তো সেই প্রশ্নেরই কথা, যা ২৬:৯৩ আয়াতে তাদের করা হয়েছিল: তারা কি তোমাদের সাহায্য করতে পারে, নাকি নিজেদের? সেখানে প্রশ্নের জবাবে নেমে এসেছিল নীরবতা, ২৬:৯২ আয়াতের প্রবন্ধে তা দেখানো হয়েছে। কুরতুবীর পাঠে এবার উপাসকেরা নিজেরাই জবাব দেয়, একই ধাতু নূন-সাদ-রা থেকে আসা শব্দে। আর জবাবটা দুই দিক থেকেই না।"
+          },
+          {
+            "en": "So the equation is undone by the scene itself, not by argument. What was set level with the Lord of the worlds can rescue neither its worshippers nor itself. Ibn Kathir, on 26:92 and 26:93 in the same passage, says of the gods and idols: you and they are fuel for Hell today; the article on 26:92 traces that line to 21:98. In the world the equality was a claim made on their behalf. At the end it is tested once, and it cannot carry even itself.",
+            "bn": "সমান করার দাবিটা তাই ভেঙে পড়ে দৃশ্যটা দিয়েই, কোনো যুক্তিতর্ক লাগে না। যাকে বিশ্বজগতের রবের সমান করা হয়েছিল, সে না পারে উপাসকদের বাঁচাতে, না নিজেকে। একই অংশে ২৬:৯২ ও ২৬:৯৩ আয়াতের আলোচনায় ইবন কাসীর উপাস্য দেবতা আর মূর্তিদের সম্পর্কে বলেন: তোমরা আর তারা আজ জাহান্নামের জ্বালানি। ২৬:৯২ আয়াতের প্রবন্ধ এ কথাকে ২১:৯৮ আয়াতের সঙ্গে মিলিয়ে দেখিয়েছে। দুনিয়াতে সমতাটা ছিল তাদের পক্ষে তোলা এক দাবি মাত্র। শেষে তার পরীক্ষা হয় একবারই, আর দেখা যায় সে নিজের ভারও বইতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While He Created You",
+          "bn": "অথচ তিনিই সৃষ্টি করেছেন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. A sound narration on the same act, not attached to 26:98, is in Sahih al-Bukhari (4477): Narrated `Abdullah: I asked the Prophet, \"What is the greatest sin in the Sight of Allah?\" He said, \"That you set up a rival unto Allah though He Alone created you.\" I said, \"That is indeed a great sin.\" Then asked, \"What is next?\" He said, \"To kill your son lest he should share your food with you.\" I asked, \"What is next?\" He said, \"To commit illegal sexual intercourse with the wife of your neighbor.\"",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। একই কাজ নিয়ে একটি সহীহ বর্ণনা আছে সহীহ বুখারীতে (৪৪৭৭), তবে তা ২৬:৯৮ আয়াতের সঙ্গে যুক্ত নয়। আবদুল্লাহ বলেন: আমি নবী ﷺ-কে জিজ্ঞেস করলাম, আল্লাহর কাছে সবচেয়ে বড় গুনাহ কোনটি? তিনি বললেন: আল্লাহর জন্য সমকক্ষ দাঁড় করানো, অথচ তিনিই তোমাকে সৃষ্টি করেছেন। আমি বললাম: এ তো সত্যিই বড় গুনাহ। তারপর জিজ্ঞেস করলাম: এরপর কোনটি? তিনি বললেন: তোমার সঙ্গে খাবে এই ভয়ে নিজের সন্তানকে হত্যা করা। আমি জিজ্ঞেস করলাম: এরপর কোনটি? তিনি বললেন: প্রতিবেশীর স্ত্রীর সঙ্গে ব্যভিচার করা।"
+          },
+          {
+            "en": "The answer names the act of the verse in another word, nidd, a rival, and gives the reason in a short clause: wa huwa khalaqak, while He created you. It meets as-Sa'di's point from the other side. Those who equated did not deny that He created; the clause makes that very fact the measure of the wrong. Al-Bukhari placed the report in his Sahih, and it is cited here for its theme, not as a comment any mufassir attaches to 26:98.",
+            "bn": "উত্তরে আয়াতের কাজটাকে বলা হয়েছে অন্য শব্দে, নিদ্দ, অর্থাৎ সমকক্ষ। আর কারণটা এসেছে ছোট্ট এক বাক্যাংশে: ওয়া হুয়া খালাকাক, অথচ তিনিই তোমাকে সৃষ্টি করেছেন। সা'দীর কথার সঙ্গে এর দেখা হয় উল্টো দিক থেকে। যারা সমান করেছিল, তারা অস্বীকার করেনি যে তিনিই স্রষ্টা। হাদীসের এই বাক্যাংশ সেই সত্যটাকেই অপরাধের মাপকাঠি বানিয়ে দেয়। বুখারী বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন। এখানে এটি আনা হয়েছে বিষয়ের মিলের জন্য, কোনো মুফাসসির ২৬:৯৮ আয়াতের ব্যাখ্যায় একে জুড়েছেন বলে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Charge on an Act",
+          "bn": "দোষ কাজের, কোনো দলের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: those who were misled, in the Fire, confessing what they did. It names no present-day group and licenses nothing against any living person or community. No one may point at a neighbour, a relative or a people and say, these are the speakers of 26:98. The charge falls on an act, the end of every living person is Allah's alone to decide, and the living hear this confession while turning back is still open to them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত বর্ণনা করে কেবল সেটুকুই, যা আয়াতে আছে: পথভ্রষ্ট লোকেরা আগুনের ভেতরে নিজেদের কাজের স্বীকারোক্তি দিচ্ছে। আজকের কোনো দলের নাম এতে নেই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। প্রতিবেশী, আত্মীয় বা কোনো জাতির দিকে আঙুল তুলে কেউ বলতে পারে না, এরাই ২৬:৯৮ আয়াতের বক্তা। অভিযোগটা একটা কাজের বিরুদ্ধে। জীবিত প্রত্যেক মানুষের পরিণতি ঠিক করার এখতিয়ার কেবল আল্লাহর। আর জীবিতরা স্বীকারোক্তিটা শুনছে এমন সময়ে, যখন ফিরে আসার পথ এখনো খোলা।"
+          },
+          {
+            "en": "What the verse asks is turned inward, and the commentators' glosses supply the questions. As-Sa'di's: is there anything I love, fear or hope in as I should love, fear and hope in Allah, or call on as I call on Him? Ibn Kathir's: whose command do I treat as final when it runs against His? The Muyassar's, on the next verse: whom am I following, and where does the road end? Each can be asked of a career, a person or a group, and only the person asking can answer it honestly.",
+            "bn": "আয়াত যা চায়, তা নিজের দিকে ফেরানো, আর প্রশ্নগুলো জুগিয়ে দেয় তাফসীরকারদের ব্যাখ্যা। সা'দীর প্রশ্ন: আল্লাহকে যেভাবে ভালোবাসা, ভয় করা আর তাঁর কাছে আশা রাখা উচিত, সেভাবে কি আমি আর কিছুকে ভালোবাসি, ভয় করি বা তার কাছে আশা রাখি? তাঁকে যেভাবে ডাকি, সেভাবে কি আর কাউকে ডাকি? ইবন কাসীরের প্রশ্ন: আল্লাহর হুকুমের বিরুদ্ধে গেলেও কার হুকুমকে আমি শেষ কথা ধরি? পরের আয়াত ধরে মুয়াসসারের প্রশ্ন: আমি কার পিছু নিচ্ছি, আর সে পথ গিয়ে শেষ হচ্ছে কোথায়? পেশা, মানুষ বা দল, সবার বেলাতেই প্রশ্নগুলো করা যায়। সৎভাবে উত্তর দিতে পারে কেবল যে প্রশ্ন করছে সে নিজে।"
+          },
+          {
+            "en": "The reader says the title in this confession every day. Al-hamdu lillahi rabbi l-'alamin, all praise is due to Allah, Lord of the worlds (1:2), is recited in every prayer. The speakers of 26:98 knew that title too, on as-Sa'di's reading, and still gave its due to others. The verse lets the reader hear, ahead of time, what the words sound like when they can only be confessed. In the prayer they can still be meant, while there is time to give Him what is His.",
+            "bn": "এই স্বীকারোক্তির উপাধিটা পাঠক প্রতিদিনই উচ্চারণ করেন। আলহামদু লিল্লাহি রাব্বিল আলামীন, সমস্ত প্রশংসা আল্লাহর, যিনি বিশ্বজগতের রব (১:২), প্রতিটি নামাযেই পড়া হয়। সা'দীর পাঠ অনুযায়ী ২৬:৯৮ আয়াতের বক্তারাও উপাধিটা জানত, তবু তার প্রাপ্য দিয়ে দিয়েছিল অন্যদের। কথাগুলো যখন কেবল স্বীকারোক্তি হয়ে থাকে, তখন কেমন শোনায়, আয়াতটি পাঠককে তা আগেভাগেই শুনিয়ে দেয়। নামাযে এখনো কথাগুলো মন থেকে বলা যায়, যতক্ষণ তাঁর প্রাপ্য তাঁকে ফিরিয়ে দেওয়ার সময় হাতে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "26:100": {
     "sections": [
       {

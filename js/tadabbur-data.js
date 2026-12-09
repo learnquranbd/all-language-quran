@@ -50131,6 +50131,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave other people's reckoning with Allah. Welcome those who answer the truth without auditing their pasts, and keep your attention on the account you yourself will give.",
     "lessonBn": "অন্যের হিসাবের ভার আল্লাহর হাতে ছেড়ে দিন। যারা সত্যের ডাকে সাড়া দেয়, তাদের অতীত ঘাঁটাঘাঁটি না করে কাছে টেনে নিন, আর মনোযোগ রাখুন সেই হিসাবে, যা আপনাকে নিজেকে দিতে হবে।"
+  },
+  "26:98": {
+    "reflectionEn": "At the end the misled find the words for their error, and there are only four of them: when we made you equal to the Lord of the worlds. They do not say they never knew Him. They call Him by the very title that makes Him Lord of everything, the things they served included. Their wrong was not ignorance of who made the world. It was giving to what He made the love, the fear, the hope and the obedience that belong to Him, as a habit kept up for a lifetime. The confession is true and comes too late to help them. Heard now, it is a scale I can still hold up to myself. What have I set level with Him?",
+    "reflectionBn": "শেষ পর্যন্ত পথভ্রষ্টরা নিজেদের ভুলের নাম খুঁজে পায়, আর তা মাত্র চার শব্দের কথা: যখন আমরা তোমাদের বিশ্বজগতের রবের সমান করতাম। তারা বলে না যে তাঁকে চিনত না। বরং তাঁকে ডাকে এমন উপাধিতে, যা তাঁকে সবকিছুর রব বলে ঘোষণা করে, তাদের উপাস্যরাও যার বাইরে নয়। দুনিয়া কে বানিয়েছেন, সেটা না জানা তাদের অপরাধ ছিল না। অপরাধ ছিল এই যে, তাঁর বানানো জিনিসকে তারা দিয়েছিল সেই ভালোবাসা, ভয়, আশা আর আনুগত্য, যা কেবল তাঁরই প্রাপ্য। আর এটা ছিল সারা জীবনের অভ্যাস। স্বীকারোক্তিটা সত্য, কিন্তু তাদের কাজে আসার সময় পেরিয়ে গেছে। আজ শুনলে এটা এমন এক দাঁড়িপাল্লা, যা আমি এখনো নিজের সামনে ধরতে পারি। কাকে আমি তাঁর সমান জায়গায় বসিয়েছি?",
+    "pointsEn": [
+      "Whose displeasure do I fear more than I fear displeasing Allah, and what have I done to avoid it?",
+      "Whose instructions do I follow without asking whether they agree with what He has commanded?",
+      "When trouble comes, whom or what do I turn to first, and is Allah my first call or my last resort?",
+      "What am I quietly hoping will save me, apart from Him: money, a person, a name I have built?",
+      "If I had to name my own error in a few words today, while naming it can still change something, what would I say?"
+    ],
+    "pointsBn": [
+      "কার অসন্তুষ্টিকে আমি আল্লাহর অসন্তুষ্টির চেয়ে বেশি ভয় পাই? আর তা এড়াতে আমি কী কী করেছি?",
+      "কার নির্দেশ আমি মেনে চলি, অথচ একবারও যাচাই করি না তা আল্লাহর হুকুমের সঙ্গে মেলে কি না?",
+      "বিপদ এলে আমি সবার আগে কার কাছে ছুটি? আল্লাহ কি আমার প্রথম ডাক, নাকি সব পথ বন্ধ হলে শেষ ভরসা?",
+      "তাঁকে বাদ দিয়ে মনে মনে আমি কিসের উপর আশা রাখি যে তা আমাকে বাঁচাবে: টাকা, কোনো মানুষ, নাকি নিজের গড়া সুনাম?",
+      "আজ যদি অল্প কথায় নিজের ভুলের নাম বলতে হয়, যখন বলাটা এখনো কিছু বদলাতে পারে, তাহলে আমি কী বলব?"
+    ],
+    "lessonEn": "Keep your worship, love, fear, hope and obedience for Allah alone; name and undo whatever you have set level with Him while doing so can still change your end.",
+    "lessonBn": "ইবাদত, ভালোবাসা, ভয়, আশা আর আনুগত্য শুধু আল্লাহর জন্য রাখুন। আর যা কিছুকে তাঁর সমান জায়গায় বসিয়েছেন, এখনই তা চিনে নিয়ে সরিয়ে দিন, যতক্ষণ তাতে আপনার পরিণাম বদলানোর সুযোগ আছে।"
   }
 };
 
