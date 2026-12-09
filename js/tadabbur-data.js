@@ -53609,6 +53609,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Lean on no helper in place of Allah, and ask Him for guidance while the way is still open, leaving to Him the judgement of who else has lost it.",
     "lessonBn": "আল্লাহর জায়গায় অন্য কোনো সাহায্যকারীর উপর ভর দেবেন না। পথ খোলা থাকতেই তাঁর কাছে হিদায়াত চান, আর কে পথ হারিয়েছে সেই বিচার তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "42:34": {
+    "reflectionEn": "Ships the size of mountains cross the sea on a wind none of their passengers made. The verse before this one imagines that wind stilled. This one imagines worse: He could wreck them for what their people earned. Then a short clause changes the whole picture: and He pardons much. Every crossing that ends at a harbour was made with an account on board that was never settled against us. Arrival is no certificate of innocence; it is pardon, given quietly. And when another vessel does not come home, the verse gives no one the right to name its sin. It turns me back to my own account. Which of my journeys reached the shore only because so much was let go?",
+    "reflectionBn": "পাহাড়ের মতো বিশাল জাহাজ সাগর পাড়ি দেয় এমন বাতাসে, যা যাত্রীদের কেউ বানায়নি। আগের আয়াত কল্পনা করতে বলেছিল, সেই বাতাস থেমে গেলে কী হয়। এ আয়াত আরও কঠিন এক সম্ভাবনার কথা বলে: আরোহীরা যা কামাই করেছে, তার কারণে তিনি চাইলে জাহাজগুলো ডুবিয়ে দিতে পারেন। তারপরই ছোট্ট একটি কথা পুরো ছবিটা বদলে দেয়: আর তিনি অনেক কিছুই মাফ করে দেন। যে সফর ঘাটে এসে শেষ হয়েছে, তাতে আমাদের আমলনামাও সঙ্গে ছিল, শুধু তার দাবি আমাদের বিরুদ্ধে তোলা হয়নি। নিরাপদে পৌঁছানো তাই নির্দোষ হওয়ার সনদ নয়, নীরবে পাওয়া মাফ। আর অন্য কোনো জাহাজ ঘরে না ফিরলে তার গুনাহের নাম ধরে বলার অধিকার এ আয়াত কাউকে দেয় না। আয়াতটি আমাকে ফিরিয়ে আনে আমার নিজের হিসাবের কাছে। আমার কোন সফরটা কূলে ভিড়েছে শুধু এজন্য যে অনেক কিছু ছেড়ে দেওয়া হয়েছিল?",
+    "pointsEn": [
+      "Which safe arrival in my life have I taken as proof that I was in the right, when it may simply have been pardon?",
+      "What am I carrying in my record that I would not want weighed if the wind turned against me today?",
+      "When I hear of a wreck, a flood or a disaster, do I reach for prayer and help, or for a verdict on the people lost in it?",
+      "Do I treat the sins left unpunished as a debt of gratitude and a call to repent, or as a sign that they never mattered?",
+      "Whom have I refused to pardon, though so much of mine has been passed over?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন নিরাপদ পৌঁছানোকে আমি নিজের সঠিক থাকার প্রমাণ ধরে নিয়েছি, অথচ হয়তো সেটা নিছক মাফ ছিল?",
+      "আমার আমলনামায় এমন কী বয়ে বেড়াচ্ছি, যা আজ বাতাস উল্টো দিকে বইলে ওজন করা হোক, তা আমি চাইব না?",
+      "জাহাজডুবি, বন্যা বা কোনো দুর্যোগের খবর শুনলে আমি কি দোয়া আর সাহায্যের দিকে হাত বাড়াই, নাকি যারা হারিয়ে গেল তাদের বিরুদ্ধে রায় দিতে বসি?",
+      "যে গুনাহের শাস্তি আসেনি, তাকে কি আমি শুকরিয়ার ঋণ আর তওবার ডাক হিসেবে দেখি, নাকি ভাবি সেগুলোর কোনো গুরুত্বই ছিল না?",
+      "আমার এত কিছু ছেড়ে দেওয়া হয়েছে, তবু কাকে আমি মাফ করতে রাজি হইনি?"
+    ],
+    "lessonEn": "Count each safe arrival as His pardon over much you were not taken for, answer it with repentance and thanks, and never read another's disaster as their punishment.",
+    "lessonBn": "প্রতিটি নিরাপদ পৌঁছানোকে গণ্য করুন তাঁর মাফ হিসেবে, যিনি অনেক কিছুর জন্য আপনাকে পাকড়াও করেননি। এর জবাব দিন তওবা আর শুকরিয়া দিয়ে, আর অন্যের বিপর্যয়কে কখনো তাদের শাস্তি বলে পড়বেন না।"
   }
 };
 

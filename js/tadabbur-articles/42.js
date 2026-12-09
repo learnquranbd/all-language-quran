@@ -2535,6 +2535,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Other Branch of 'If'",
+          "bn": "'যদি'-র অন্য শাখা"
+        },
+        "p": [
+          {
+            "en": "Aw yubiqhunna bima kasabu wa ya'fu 'an kathir: or He could wreck them for what they earned, and He pardons much. The verse does not stand on its own feet. It opens with aw, or, and leans on the sentence before it, in which Allah, if He wills, stills the wind so that the ships stay motionless on the back of the sea (42:33). That verse, with its sign for the patient and the grateful, has its own article. Here the stilled wind is only the doorway; the subject is the wreck, and the pardon that follows it.",
+            "bn": "আও ইউবিকহুন্না বিমা কাসাবু ওয়া ইয়া'ফু আন কাসীর: অথবা তারা যা কামাই করেছে তার কারণে তিনি ওগুলোকে ধ্বংস করে দিতে পারেন, আর তিনি অনেক কিছুই মাফ করে দেন। আয়াতটি একা দাঁড়ায় না। শুরুই হয় 'আও', অর্থাৎ 'অথবা' দিয়ে, আর ভর দেয় আগের বাক্যের উপর। সেখানে বলা হয়েছে, আল্লাহ চাইলে বাতাস থামিয়ে দেন, তখন জাহাজগুলো সাগরের পিঠে স্থির দাঁড়িয়ে থাকে (৪২:৩৩)। ধৈর্যশীল ও কৃতজ্ঞের জন্য নিদর্শনের সেই আয়াত নিয়ে আলাদা প্রবন্ধ আছে। এখানে থেমে যাওয়া বাতাস কেবল প্রবেশপথ। আসল বিষয় জাহাজডুবি, আর তার পরে আসা মাফ।"
+          },
+          {
+            "en": "At-Tabari makes the link explicit in the grammar. Yubiqhunna carries the jussive, he says, because it is joined to yuskin, the verb of stilling, so that the sentence runs: if He wills, He stills the wind and they stay motionless on its back, or He wrecks them. As-Sa'di reads the two verses in one breath; his comment on this verse sits inside his gloss on 42:33. If Allah willed, he writes, He would wreck the ships for what their people earned, drowning them in the sea and ruining them, but He is forbearing and pardons much.",
+            "bn": "তাবারী সংযোগটা ব্যাকরণ দিয়েই দেখিয়ে দেন। তাঁর কথায়, ইউবিকহুন্না জযমযুক্ত, কারণ একে জোড়া হয়েছে থামিয়ে দেওয়ার ক্রিয়া ইউসকিন-এর সঙ্গে। তাই পুরো বাক্যের মানে দাঁড়ায়: তিনি চাইলে বাতাস থামিয়ে দেন আর জাহাজগুলো সাগরের পিঠে স্থির হয়ে থাকে, অথবা সেগুলো ধ্বংস করে দেন। সা'দী দুই আয়াতকে একই নিঃশ্বাসে পড়েন। এ আয়াতের উপর তাঁর মন্তব্য বসে আছে ৪২:৩৩ আয়াতের ব্যাখ্যার ভেতরেই। তিনি লেখেন, আল্লাহ চাইলে জাহাজগুলোর লোকদের কামাইয়ের কারণে সেগুলো ধ্বংস করে দিতেন, সাগরে ডুবিয়ে বরবাদ করে দিতেন। কিন্তু তিনি সহনশীল, অনেক কিছুই মাফ করে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruin That Comes by Water",
+          "bn": "পানির পথে আসা ধ্বংস"
+        },
+        "p": [
+          {
+            "en": "The verb comes from the root w-b-q, and the early glosses on it are short. In at-Tabari's chains, Ibn 'Abbas, reported through Mu'awiya from 'Ali, says yubiqhunna means He destroys them, and Mujahid, through Ibn Abi Najih, says the same: or He destroys them. As-Suddi names the manner: He drowns them, for what they earned. At-Tabari's own gloss joins the two, He destroys them by drowning, and he adds that the people of interpretation said the like. Al-Baghawi simply sets both verbs side by side: He destroys them and drowns them.",
+            "bn": "ক্রিয়াটি এসেছে ওয়াও-বা-কাফ ধাতু থেকে, আর প্রথম যুগের ব্যাখ্যাগুলো খুবই সংক্ষিপ্ত। তাবারীর সনদে ইবন আব্বাস (রাঃ), মুআবিয়া ও আলীর সূত্রে, বলেন: ইউবিকহুন্না মানে তিনি ওগুলোকে ধ্বংস করেন। ইবন আবী নাজীহের সূত্রে মুজাহিদও একই কথা বলেন: অথবা তিনি ওগুলোকে ধ্বংস করেন। সুদ্দী ধ্বংসের ধরনটা বলে দেন: তাদের কামাইয়ের কারণে তিনি ওগুলোকে ডুবিয়ে দেন। তাবারীর নিজের ব্যাখ্যা দুটোকে মিলিয়ে দেয়: ডুবিয়ে ধ্বংস করেন। সঙ্গে তিনি জানান, ব্যাখ্যাকারেরা এমনটাই বলেছেন। বাগাভী শুধু দুটি ক্রিয়া পাশাপাশি রাখেন: ওগুলোকে ধ্বংস করেন এবং ডুবিয়ে দেন।"
+          },
+          {
+            "en": "The Muyassar keeps the same pair, destroying the ships by drowning, and so does Ibn Kathir: He would destroy the ships and drown them. As-Sa'di adds a third verb, atlafaha, He would ruin them. Within the Qur'an the root appears only once more, as the noun mawbiq in 18:52. There, on the Day when the idolaters are told to call the partners they claimed, a mawbiq is set between them, and the translation used here renders it destruction. In our verse the ruin is pictured at sea, and it comes by water.",
+            "bn": "মুয়াসসারও একই জোড়া ধরে রাখে: ডুবিয়ে জাহাজগুলো ধ্বংস করা। ইবন কাসীরও তাই বলেন: তিনি জাহাজগুলো ধ্বংস করতেন, ডুবিয়ে দিতেন। সা'দী এর সঙ্গে তৃতীয় একটি ক্রিয়া যোগ করেন, আতলাফাহা: তিনি ওগুলো বরবাদ করে দিতেন। কুরআনে এই ধাতু আর মাত্র একবার এসেছে, ১৮:৫২ আয়াতে, 'মাওবিক' বিশেষ্য হিসেবে। সেদিন মুশরিকদের বলা হবে, যাদের তোমরা শরীক মনে করতে তাদের ডাকো। তখন তাদের মাঝে রেখে দেওয়া হবে এক মাওবিক, আর এখানে ব্যবহৃত অনুবাদ তাকে বলে ধ্বংস-গহ্বর। আমাদের আয়াতে সেই ধ্বংসের ছবি সাগরের বুকে, আর তা আসে পানির পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Runaways With No Road",
+          "bn": "পথহারা পলাতক জাহাজ"
+        },
+        "p": [
+          {
+            "en": "How would the wreck come? Al-Qurtubi supplies the means: if He wills, He makes the winds into tempests and wrecks the ships, drowning them for the sins of their people. The wind that 42:33 pictured withheld becomes, on this reading, the wind sent in excess. Al-Qurtubi then records, under the words it is said, that the object of the verb may be the people rather than the vessels: He wrecks the people of the ships. At-Tabari had named the pronoun's referent outright, these ships running in the sea; this second view reads through the ships to those on board.",
+            "bn": "জাহাজডুবি আসবে কীভাবে? কুরতুবী উপায়টা বলে দেন: তিনি চাইলে বাতাসকে ঝড়ে পরিণত করেন, আর এর লোকদের গুনাহের কারণে জাহাজগুলো ডুবিয়ে ধ্বংস করেন। ৪২:৩৩ আয়াতে যে বাতাস থামিয়ে রাখার ছবি ছিল, এই ব্যাখ্যায় তা-ই হয়ে ওঠে মাত্রা ছাড়ানো বাতাস। এরপর কুরতুবী 'বলা হয়' বলে আরেকটি মত আনেন: ধ্বংসের লক্ষ্য জাহাজ নয়, মানুষ। তিনি জাহাজের লোকদের ধ্বংস করেন। তাবারী সর্বনামটা কাকে বোঝায় তা সরাসরি বলে দিয়েছিলেন: সাগরে চলমান এই জাহাজগুলো। দ্বিতীয় মতটি জাহাজ পেরিয়ে তাকায় তার ভেতরের মানুষগুলোর দিকে।"
+          },
+          {
+            "en": "Ibn Kathir reports a different picture from some scholars of tafsir. If He willed, He would send the wind strong and violent; it would seize the ships and turn them from their straight course, driving them to the right or to the left, abiqa, runaways, travelling on no road and towards no destination. He says this reading includes their destruction and suits the first part of the sentence, namely that if Allah willed He would still the wind and the ships would stop, or strengthen it and they would stray, run off and perish.",
+            "bn": "ইবন কাসীর কিছু তাফসীরবিদের কাছ থেকে ভিন্ন এক ছবি তুলে আনেন। আল্লাহ চাইলে প্রচণ্ড, উদ্দাম বাতাস পাঠাতেন। সেই বাতাস জাহাজগুলোকে ধরে সোজা পথ থেকে সরিয়ে দিত, কখনো ডানে, কখনো বাঁয়ে ঠেলে নিত। জাহাজগুলো হয়ে যেত আবিকা, পলাতক: কোনো পথে চলছে না, কোনো গন্তব্যের দিকেও না। ইবন কাসীর বলেন, এই ব্যাখ্যার ভেতরেই ধ্বংস আছে, আর এটি বাক্যের প্রথম অংশের সঙ্গেও মানানসই। সেই অংশ হলো: আল্লাহ চাইলে বাতাস থামিয়ে দিতেন, তখন জাহাজ থেমে যেত। অথবা বাতাসকে প্রবল করতেন, তখন জাহাজ পথ হারাত, পালিয়ে যেত, ধ্বংস হতো।"
+          },
+          {
+            "en": "The two pictures differ in the manner, not in the end. Al-Qurtubi's tempest sinks the ship; the reading Ibn Kathir reports drives it off its course until it is lost. Ibn Kathir does not set them against each other, and neither does this article. Both keep the frame of 42:33: the wind that carries a ship is not the sailor's to command, whether it fails, rages or blows true. What Ibn Kathir goes on to say about the wind sent in measure was taken up with that verse and is not repeated here.",
+            "bn": "দুই ছবির পার্থক্য ধরনে, পরিণতিতে নয়। কুরতুবীর ঝড় জাহাজকে ডুবিয়ে দেয়। ইবন কাসীরের উদ্ধৃত ব্যাখ্যায় জাহাজ পথ থেকে ছিটকে যায়, শেষে হারিয়ে যায়। ইবন কাসীর এ দুটিকে পরস্পরের বিপক্ষে দাঁড় করান না, এই প্রবন্ধও করবে না। দুটিই ৪২:৩৩ আয়াতের কাঠামো ধরে রাখে: যে বাতাস জাহাজ বয়ে নেয়, তা নাবিকের হুকুমে চলে না। থেমে যাক, ক্ষেপে উঠুক বা ঠিকঠাক বইতে থাকুক, কোনোটাই নাবিকের ইচ্ছায় হয় না। প্রয়োজনমাফিক মেপে বাতাস পাঠানো নিয়ে ইবন কাসীরের পরের কথাগুলো সেই আয়াতের আলোচনায় এসেছে, এখানে আর ফিরিয়ে আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earned by Those Aboard",
+          "bn": "আরোহীদের হাতের কামাই"
+        },
+        "p": [
+          {
+            "en": "Bima kasabu: for what they earned. Here the verb turns. The pronoun in yubiqhunna was feminine, the ships; kasabu is masculine plural, and every gloss consulted supplies the people. Qatada, in two chains in at-Tabari, says: by the sins of its people. Ibn Zayd says: He wrecks them for what their ashab, their owners, earned. At-Tabari and al-Baghawi say: for what their riders earned of sins, and at-Tabari adds, and the crimes they committed. He notes that the people of interpretation said the like here too.",
+            "bn": "বিমা কাসাবু: তারা যা কামাই করেছে তার কারণে। এখানে এসে ক্রিয়ার রূপ বদলে যায়। ইউবিকহুন্না-র সর্বনাম ছিল স্ত্রীবাচক, অর্থাৎ জাহাজগুলো। কিন্তু কাসাবু পুরুষবাচক বহুবচন, আর যত ব্যাখ্যা দেখা হয়েছে, সবগুলোই এখানে মানুষকে বসিয়ে দেয়। তাবারীতে দুটি সনদে কাতাদা বলেন: এর লোকদের গুনাহের কারণে। ইবন যায়দ বলেন: এগুলোর আসহাব, অর্থাৎ মালিকেরা, যা কামাই করেছে তার কারণে তিনি এগুলো ধ্বংস করেন। তাবারী ও বাগাভী বলেন: আরোহীরা যে গুনাহ কামাই করেছে তার কারণে। তাবারী যোগ করেন, এবং যে অপরাধ তারা করেছে তার কারণে। তিনি জানান, ব্যাখ্যাকারেরা এখানেও এমনটাই বলেছেন।"
+          },
+          {
+            "en": "Ibn Kathir gives the fullest form: by the sins of their people who are riding on them. The Muyassar and al-Qurtubi say the sins of their people; as-Sa'di, what their people earned. None of the texts consulted stops to explain the shift in grammar, and none proposes any earning here but sin. As they read it, the verse ties the vessel to the record of those it carries, while the power to act on that record stays with Him alone, under the same if He wills that governs the whole sentence.",
+            "bn": "সবচেয়ে পূর্ণ রূপটি ইবন কাসীরের: জাহাজে চড়ে থাকা লোকদের গুনাহের কারণে। মুয়াসসার ও কুরতুবী বলেন, এর লোকদের গুনাহের কারণে। সা'দী বলেন, এর লোকেরা যা কামাই করেছে। ব্যাকরণের এই বাঁকবদল নিয়ে আলাদা করে কিছু বলতে কোনো ব্যাখ্যাই থামেনি। আর গুনাহ ছাড়া অন্য কোনো কামাইয়ের কথাও কেউ তোলেনি। তাঁদের পাঠে আয়াতটি জাহাজকে বেঁধে দেয় তার আরোহীদের আমলনামার সঙ্গে। তবে সেই আমলনামা ধরে কিছু করার ক্ষমতা একমাত্র তাঁরই, আর পুরো বাক্যের উপর ছায়া ফেলে আছে সেই একই শর্ত: তিনি যদি চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Sins or Many Passengers",
+          "bn": "অনেক গুনাহ, নাকি অনেক মানুষ"
+        },
+        "p": [
+          {
+            "en": "Wa ya'fu 'an kathir: and He pardons much. Much of what? Here the commentators genuinely part ways. Most of the texts consulted read it as sins. At-Tabari: He overlooks many of your sins and does not punish for them, turning, notably, to address the listener directly. Al-Baghawi says many of their sins, and the Muyassar many sins, for which He does not punish. Ibn Kathir gives the reason the clause carries such weight: had He taken them to account for all their sins, He would destroy everyone who rides the sea.",
+            "bn": "ওয়া ইয়া'ফু আন কাসীর: আর তিনি অনেক কিছুই মাফ করে দেন। অনেক কিছু মানে কী? এখানে তাফসীরকারদের পথ সত্যিই আলাদা হয়ে যায়। যত তাফসীর দেখা হয়েছে, তার বেশিরভাগ একে গুনাহ হিসেবে পড়ে। তাবারীর ভাষায়: তিনি তোমাদের অনেক গুনাহ উপেক্ষা করেন, সেগুলোর জন্য শাস্তি দেন না। লক্ষণীয়, এখানে তিনি সরাসরি পাঠককে সম্বোধন করেন। বাগাভী বলেন, তাদের অনেক গুনাহ। মুয়াসসার বলে, অনেক গুনাহ, যেগুলোর জন্য তিনি শাস্তি দেন না। ইবন কাসীর বলে দেন কথাটার ওজন কেন এত বেশি: তিনি যদি তাদের সব গুনাহের জন্য পাকড়াও করতেন, তবে সাগরে চড়া প্রত্যেককেই ধ্বংস করে দিতেন।"
+          },
+          {
+            "en": "Al-Qurtubi records a second reading, which he cites from al-Mawardi: many of its people, whom He does not drown along with it. On this view the pardon falls on persons rather than on deeds; the ship may go down, yet many aboard are spared. He then gives a third view, under it is said: He passes over many sins, and so Allah saves them from destruction. This third view speaks of sins, as the first does, and of rescue, as the second does. Al-Qurtubi does not say which of the three he prefers.",
+            "bn": "কুরতুবী দ্বিতীয় একটি ব্যাখ্যা উল্লেখ করেন, যা তিনি মাওয়ার্দী থেকে উদ্ধৃত করেন: জাহাজের অনেক লোক, যাদের তিনি জাহাজের সঙ্গে ডুবিয়ে দেন না। এই মতে মাফটা পড়ে মানুষের উপর, আমলের উপর নয়। জাহাজ ডুবে যেতে পারে, তবু আরোহীদের অনেকেই বেঁচে যায়। এরপর 'বলা হয়' বলে তিনি তৃতীয় একটি মত আনেন: তিনি অনেক গুনাহ ছেড়ে দেন, ফলে আল্লাহ তাদের ধ্বংস থেকে বাঁচিয়ে দেন। এই তৃতীয় মত প্রথমটির মতো গুনাহের কথা বলে, আবার দ্বিতীয়টির মতো উদ্ধারের কথাও বলে। তিনটির কোনটি তাঁর পছন্দ, কুরতুবী তা বলেন না।"
+          },
+          {
+            "en": "None of the commentators consulted settles the matter, and this article will not either. Sins left unpunished, passengers left alive, or sins passed over so that passengers live: each is a pardon, and each leaves whoever is pardoned in debt. The same phrase closed 42:30, whatever affliction strikes you is for what your hands have earned, and He pardons much. The readings gathered on that verse have their own article and are not repeated here. In this verse the pardon stands beside a wreck that did not happen.",
+            "bn": "যত তাফসীর দেখা হয়েছে, কোনোটিই বিষয়টির মীমাংসা করেনি, এই প্রবন্ধও করবে না। শাস্তি ছাড়াই ছেড়ে দেওয়া গুনাহ, বাঁচিয়ে রাখা যাত্রী, কিংবা গুনাহ ছেড়ে দেওয়ার ফলে বেঁচে যাওয়া মানুষ, প্রতিটিই মাফ। আর প্রতিটিই মাফ-পাওয়া মানুষকে ঋণী করে রাখে। ঠিক এই কথাটি দিয়েই ৪২:৩০ আয়াত শেষ হয়েছিল: তোমাদের উপর যে বিপদই আসে, তা তোমাদের হাতের কামাইয়ের কারণে, আর তিনি অনেক কিছুই মাফ করে দেন। সেই আয়াতের ব্যাখ্যাগুলো তার নিজস্ব প্রবন্ধে আছে, এখানে আর পুনরাবৃত্তি হলো না। এই আয়াতে মাফ দাঁড়িয়ে আছে এমন এক জাহাজডুবির পাশে, যা ঘটেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pardon Outside the Condition",
+          "bn": "শর্তের বাইরে থাকা মাফ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays a problem of grammar raised by al-Qushayri. The widespread reading has wa ya'fu in the jussive, and that, al-Qushayri says, holds a difficulty. The sentence means: if He wills, He stills the wind so that the ships stay motionless, and destroys them for the sins of their people. To join ya'fu to this would make the meaning if He wills, He pardons, and that is not the meaning. The pardon is reported without the condition of His willing, so the verb is joined to the jussive in form only, not in meaning.",
+            "bn": "কুরতুবী কুশাইরীর তোলা ব্যাকরণের একটি জটিলতা উদ্ধৃত করেন। প্রচলিত পাঠে 'ওয়া ইয়া'ফু' জযমযুক্ত, আর কুশাইরীর মতে এখানেই একটা সমস্যা। বাক্যের অর্থ হলো: তিনি চাইলে বাতাস থামিয়ে দেন, জাহাজগুলো স্থির হয়ে থাকে, আর লোকদের গুনাহের কারণে তিনি সেগুলো ধ্বংস করেন। এর সঙ্গে ইয়া'ফু জুড়ে দিলে মানে দাঁড়াবে: তিনি চাইলে মাফ করেন। অথচ অর্থ তা নয়। মাফের কথাটা এসেছে আল্লাহর ইচ্ছার শর্ত ছাড়াই, সরাসরি সংবাদ হিসেবে। তাই ক্রিয়াটি জযমযুক্ত ক্রিয়ার সঙ্গে জুড়েছে কেবল শব্দের রূপে, অর্থে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing There Is No Refuge",
+          "bn": "পালানোর জায়গা নেই, এই জানা"
+        },
+        "p": [
+          {
+            "en": "The next verse carries the sentence on: and that those who dispute concerning Our signs may know that they have no place of escape (42:35). Al-Qurtubi, on that verse, gives the scene from the deck. When the deniers reach the middle of the sea and the winds close on them from every side, or the ships stand motionless, they know there is no refuge for them but Allah and no one to ward Him off if He means to destroy them, and so they make their worship sincere to Him. As-Suddi, in at-Tabari, glosses mahis as refuge.",
+            "bn": "পরের আয়াত বাক্যটিকে আরও এগিয়ে নেয়: আর যাতে যারা আমার আয়াত নিয়ে বিতর্ক করে, তারা জেনে নেয় যে তাদের পালানোর কোনো জায়গা নেই (৪২:৩৫)। কুরতুবী সেই আয়াতের আলোচনায় জাহাজের পাটাতন থেকে দেখা দৃশ্যটা আঁকেন। অস্বীকারকারীরা যখন মাঝসাগরে পৌঁছায়, চারদিক থেকে বাতাস তাদের ঘিরে ধরে, কিংবা জাহাজ স্থির হয়ে দাঁড়িয়ে যায়, তখন তারা বুঝে যায়: আল্লাহ ছাড়া তাদের কোনো আশ্রয় নেই। তিনি ধ্বংস করতে চাইলে তাঁকে ঠেকানোর কেউ নেই। তখন তারা ইবাদতকে একান্ত তাঁরই জন্য খাঁটি করে নেয়। তাবারীতে সুদ্দী 'মাহীস' শব্দের অর্থ বলেন আশ্রয়।"
+          },
+          {
+            "en": "The grammar runs on as well. At-Tabari reports that most readers of Medina recite wa ya'lamu, in the indicative, as a fresh start, and those of Kufa and Basra wa ya'lama, the form shown here; he judges both well known and close in meaning, so that whoever recites either is right. Al-Qurtubi names Nafi' and Ibn 'Amir for the first, and relays from Abu 'Ali and al-Mubarrad an analysis that ties this knowing to our pardon: there will be pardon from Him, and that they may know. The surah says plainly in 42:31, and again in 42:46, that besides Allah there is no protector to help.",
+            "bn": "ব্যাকরণের ধারাও এখানে থামে না। তাবারী জানান, মদীনার অধিকাংশ কারী 'ওয়া ইয়া'লামু' পড়েন রফা দিয়ে, নতুন বাক্যের শুরু হিসেবে। কূফা ও বসরার কারীরা পড়েন 'ওয়া ইয়া'লামা', যা এখানে দেখানো রূপ। তাঁর রায়: দুটিই প্রসিদ্ধ পাঠ, অর্থও কাছাকাছি, যিনি যেটিই পড়ুন, ঠিক পড়েছেন। কুরতুবী প্রথম পাঠের পাঠক হিসেবে নাফি' ও ইবন আমিরের নাম বলেন। তিনি আবু আলী ও মুবাররাদের এক বিশ্লেষণও উদ্ধৃত করেন, যা এই জানাকে আমাদের আয়াতের মাফের সঙ্গে জুড়ে দেয়: তাঁর পক্ষ থেকে মাফ থাকবে, আর থাকবে এই যে তারা জেনে নেবে। সূরাটি ৪২:৩১ আয়াতে স্পষ্ট বলেছে, আবার ৪২:৪৬ আয়াতেও বলেছে: আল্লাহ ছাড়া সাহায্য করার মতো কোনো অভিভাবক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Verdict on the Drowned",
+          "bn": "ডুবে যাওয়াদের উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said firmly. The verse states what Allah could do to ships, by His will, for what their people earned, and that He pardons much. It does not say which wreck was a punishment. It gives no licence to read any shipwreck, flood or disaster today as the punishment of those lost in it, to name the sins of the drowned, or to call any people punished. It licenses nothing against any living person or community. Those who perish are owed prayer, and those they leave behind are owed help, not a verdict.",
+            "bn": "কথাটা দৃঢ়ভাবে বলা দরকার। আয়াতটি জানায়, আল্লাহ চাইলে জাহাজের লোকদের কামাইয়ের কারণে জাহাজগুলো নিয়ে কী করতে পারেন, আর জানায় যে তিনি অনেক কিছুই মাফ করে দেন। কোন জাহাজডুবি শাস্তি ছিল, তা আয়াত বলে না। আজকের কোনো জাহাজডুবি, বন্যা বা দুর্যোগকে তাতে প্রাণ হারানো মানুষদের শাস্তি বলে পড়ার, ডুবে যাওয়াদের গুনাহের নাম ধরে বলার, কিংবা কোনো জনগোষ্ঠীকে শাস্তিপ্রাপ্ত বলার অনুমতি এ আয়াত দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। যারা মারা যায়, তাদের প্রাপ্য দোয়া। যাদের তারা রেখে যায়, তাদের প্রাপ্য সাহায্য, রায় নয়।"
+          },
+          {
+            "en": "None of the commentators consulted applies the verse to a known event, and none attaches a hadith to it, so no narration is quoted here. What they do attach is a reckoning. Had He taken people for all their sins, in Ibn Kathir's words, He would destroy everyone who rides the sea. If that is so, no one who comes safely to shore can claim to have earned it, and the verse's reckoning belongs to the reader's own account, not to anyone else's.",
+            "bn": "যত তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতটিকে কোনো নির্দিষ্ট ঘটনার উপর প্রয়োগ করেনি। কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো বর্ণনা উদ্ধৃত হয়নি। তারা যা যুক্ত করেছে, তা একটা হিসাব। ইবন কাসীরের ভাষায়, তিনি যদি মানুষকে তাদের সব গুনাহের জন্য পাকড়াও করতেন, তবে সাগরে চড়া প্রত্যেককেই ধ্বংস করে দিতেন। তা-ই যদি হয়, নিরাপদে কূলে পৌঁছানো কেউ দাবি করতে পারে না যে সে এটা অর্জন করেছে। আয়াতের এই হিসাব পাঠকের নিজের খাতার, অন্য কারও নয়।"
+          },
+          {
+            "en": "Read inward, the verse is sobering and consoling at once. Every journey that ends safely was made with a record on board that was not settled against the traveller. Arrival is not proof of being in the right; it may be pardon, unannounced. As-Sa'di's word for Him in this place is forbearing. The fitting answer is the pair that 42:33 named, patience and gratitude, together with a return in repentance, before the pardon begins to feel like something owed.",
+            "bn": "ভেতরের দিকে তাকিয়ে পড়লে আয়াতটি একই সঙ্গে ভাবায় আর সান্ত্বনা দেয়। যে সফর নিরাপদে শেষ হয়েছে, তাতে আমলনামাও সঙ্গে ছিল, শুধু তার দাবি মুসাফিরের বিরুদ্ধে তোলা হয়নি। পৌঁছে যাওয়া তাই নিজের সঠিক থাকার প্রমাণ নয়। হতে পারে তা ঘোষণা ছাড়াই পাওয়া মাফ। সা'দী এখানে আল্লাহর গুণ হিসেবে বলেছেন সহনশীলতার কথা। এর যোগ্য জবাব সেই জোড়া, যার কথা ৪২:৩৩ আয়াতে এসেছে: সবর আর শুকর। সঙ্গে চাই তওবা করে ফিরে আসা, মাফটাকে প্রাপ্য বলে মনে হতে শুরু করার আগেই।"
+          }
+        ]
+      }
+    ]
+  },
   "42:36-38": {
     "sections": [
       {
