@@ -44479,6 +44479,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When others plan against you, do your part and lean on the One whose planning is best; and look back often at the dangers He has already turned away.",
     "lessonBn": "অন্যরা আপনার বিরুদ্ধে পরিকল্পনা করলে নিজের ভাগের কাজটুকু করুন আর ভরসা রাখুন তাঁর উপর, যাঁর কৌশল সবার সেরা। আর যে বিপদগুলো তিনি আগেই ফিরিয়ে দিয়েছেন, সেগুলোর দিকে বারবার ফিরে তাকান।"
+  },
+  "8:57": {
+    "reflectionEn": "The verse before names people who break their pledge every time one is made. This one gives an order for the hour of war with them: if you overcome them, make of them a lesson that scatters those behind them, so that perhaps they will take heed. The order was given to the Prophet ﷺ, for a war he fought, and it is bounded by the words in war. It is no licence for anyone today. But the closing words reach further. Those behind are the ones meant to learn, and every reader of the Qur'an stands behind someone. Have I watched where broken promises led others and still kept a few of my own? Must I become the lesson before I take it?",
+    "reflectionBn": "আগের আয়াতে এমন লোকদের কথা এসেছে, যারা প্রতিবার অঙ্গীকার ভাঙে। এ আয়াত তাদের সঙ্গে যুদ্ধের মুহূর্তের জন্য একটি নির্দেশ দেয়: যুদ্ধে তাদের কাবু করতে পারলে এমন শিক্ষা দাও, যাতে তাদের পেছনের লোকেরা ছত্রভঙ্গ হয়ে যায়, হয়তো তারা সতর্ক হবে। নির্দেশটি নবী ﷺ-এর প্রতি, তাঁর নিজের লড়া যুদ্ধের জন্য, আর 'যুদ্ধে' শব্দটি দিয়েই তার সীমা টানা। আজকের কারও জন্য এতে কোনো অনুমতি নেই। তবে শেষ কথাটা আরও দূরে পৌঁছায়। শেখার কথা পেছনের লোকদের, আর কুরআনের প্রত্যেক পাঠকই কারও না কারও পেছনে দাঁড়িয়ে। ভাঙা ওয়াদা অন্যদের কোথায় নিয়ে গেছে, তা দেখেও কি আমি নিজের কিছু ওয়াদা ভাঙা অবস্থায় রেখে দিয়েছি? শিক্ষা নেওয়ার আগে কি নিজেকেই শিক্ষার নমুনা হতে হবে?",
+    "pointsEn": [
+      "Whose broken promise have I watched end badly, and what did I actually change in myself afterwards?",
+      "Is there a pledge I have now broken more than once with the same person, each time telling myself it was the last?",
+      "When I read a verse about punishment, do I look for someone else it fits, or for the warning it holds for me?",
+      "What lesson am I waiting to learn only by paying for it myself?",
+      "Who stands behind me, children, colleagues, friends, and what are they learning from how I keep my word?"
+    ],
+    "pointsBn": [
+      "কার ভাঙা ওয়াদার পরিণাম আমি খারাপভাবে শেষ হতে দেখেছি, আর তারপর নিজের মধ্যে আসলে কী বদলেছি?",
+      "এমন কোনো অঙ্গীকার কি আছে, যা একই মানুষের সঙ্গে একাধিকবার ভেঙেছি, আর প্রতিবার নিজেকে বলেছি এই শেষ?",
+      "শাস্তির কোনো আয়াত পড়লে আমি কি অন্য কাউকে খুঁজি যার সঙ্গে তা মেলে, নাকি খুঁজি তাতে আমার জন্য কী সতর্কবার্তা আছে?",
+      "কোন শিক্ষাটা আমি শুধু নিজে দাম দিয়েই শিখব বলে অপেক্ষা করছি?",
+      "আমার পেছনে কারা আছে, সন্তান, সহকর্মী, বন্ধু? আমি কীভাবে কথা রাখি, তা দেখে তারা কী শিখছে?"
+    ],
+    "lessonEn": "Take heed from where broken faith has led others before it leads you there; the verse names those behind as the ones meant to learn.",
+    "lessonBn": "ভাঙা অঙ্গীকার অন্যদের যেখানে নিয়ে গেছে, আপনাকে সেখানে নেওয়ার আগেই সতর্ক হোন; আয়াতটি পেছনের লোকদেরই শিক্ষা নেওয়ার কথা বলে।"
   }
 };
 

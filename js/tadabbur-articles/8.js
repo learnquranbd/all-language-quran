@@ -4419,6 +4419,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Pledge Broken Every Time",
+          "bn": "বারবার ভাঙা অঙ্গীকারের পরে"
+        },
+        "p": [
+          {
+            "en": "Fa-imma tathqafannahum fi al-harbi fa-sharrid bihim man khalfahum la'allahum yadhdhakkarun: so if you gain mastery over them in war, scatter by them those behind them, that perhaps they will take heed. Ten Arabic words, and they come straight after a description. 8:55 ranks those who disbelieve and will not believe, and 8:56 identifies them by conduct: the ones with whom you made a covenant, who then break it every time and do not fear Allah. Our verse is the order that follows for the hour when war with them has come.",
+            "bn": "ফা ইম্মা তাসকাফান্নাহুম ফিল হারবি ফা শাররিদ বিহিম মান খালফাহুম লাআল্লাহুম ইয়াযযাক্কারূন: যুদ্ধে যদি তাদের উপর তুমি কর্তৃত্ব পাও, তবে তাদের দিয়ে তাদের পেছনের লোকদের ছত্রভঙ্গ করে দাও, হয়তো তারা সতর্ক হবে। আরবিতে দশটি শব্দ, আর আসে ঠিক একটি বর্ণনার পরেই। ৮:৫৫ আয়াত তাদের স্থান নির্ধারণ করে, যারা কুফরী করেছে আর ঈমান আনবে না। ৮:৫৬ তাদের চেনায় আচরণ দিয়ে: যাদের সঙ্গে তুমি চুক্তি করেছ, তারপর তারা প্রতিবার তা ভাঙে, আর আল্লাহকে ভয় করে না। তাদের সঙ্গে যুদ্ধ যখন সত্যিই বেধে যায়, সেই সময়ের নির্দেশ আমাদের আয়াত।"
+          },
+          {
+            "en": "Who are they? At-Tabari names them: those you made a covenant with who broke it time after time, of Qurayza, and he reads the whole verse as said to the Prophet ﷺ about them. Al-Baghawi describes rather than names: those who broke your covenant and came to fight you. The Muyassar calls them these breakers of covenants and pledges, and the abridged Ibn Kathir reads 8:55 to 8:57 as one passage about those who disbelieve and break their covenants. The naming is at-Tabari's alone; the rest identify by what was done.",
+            "bn": "এরা কারা? তাবারী নাম বলেন: যাদের সঙ্গে তুমি চুক্তি করেছিলে আর যারা বারবার তা ভেঙেছে, তারা কুরাইযার লোক। গোটা আয়াতটিকে তিনি পড়েন তাদের ব্যাপারে নবী ﷺ-কে দেওয়া কথা হিসেবে। বাগাভী নাম না বলে বর্ণনা দেন: যারা তোমার চুক্তি ভেঙেছে আর তোমার বিরুদ্ধে লড়তে এসেছে। মুয়াসসার বলে, এরা চুক্তি ও অঙ্গীকার ভঙ্গকারী। আর ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৮:৫৫ থেকে ৮:৫৭ পর্যন্ত একটানা পড়ে, কুফরী করা ও চুক্তি ভাঙা লোকদের এক বিবরণ হিসেবে। নামটা কেবল তাবারীর দেওয়া; বাকিরা চেনান কাজ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Imma, With the Added Nun",
+          "bn": "ইম্মা আর বাড়তি নূন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi begins with the grammar: a condition and its answer. The condition is fa-imma tathqafannahum, and the verb carries the doubled nun of emphasis. The Basran grammarians, he reports, say the nun came in as emphasis because ma had come in, joined to in to make imma. The Kufans say the nun, heavy or light, enters with imma in a condition to tell the conditional apart from the imma of choice, the either-or. The answer is fa-sharrid bihim, a command, and the closing clause gives its purpose.",
+            "bn": "কুরতুবী শুরু করেন ব্যাকরণ দিয়ে: এটি শর্ত আর তার জবাব। শর্তটি ফা ইম্মা তাসকাফান্নাহুম, আর ক্রিয়ার শেষে জোর বোঝানোর দ্বিত্ব নূন। তিনি জানান, বসরার ব্যাকরণবিদদের মতে মা যুক্ত হয়েছে বলেই জোরের জন্য নূন এসেছে; ইন আর মা মিলে হয়েছে ইম্মা। কূফার ব্যাকরণবিদেরা বলেন, শর্তের ইম্মার সঙ্গে ভারী বা হালকা নূন আসে, যাতে শর্ত আর 'হয় এটা, নয় ওটা' অর্থের ইম্মা আলাদা করে চেনা যায়। জবাব হলো ফা শাররিদ বিহিম, একটি আদেশ। আর শেষ বাক্যাংশটি বলে দেয় আদেশের উদ্দেশ্য।"
+          },
+          {
+            "en": "The next verse opens on the same frame: wa-imma takhafanna, with the same imma and the same emphatic nun. Two conditions stand side by side, two different cases, and 8:58 has its own page. Two smaller notes from al-Qurtubi complete the wording. Al-Kisa'i takes man in man khalfahum to mean alladhi, those who: not a question but the people standing behind. And a reading min khalfihim, with kasra on the mim and the fa', is also reported, which reads the word as the preposition min, from, rather than man; al-Qurtubi relays it without naming a reader.",
+            "bn": "পরের আয়াত খোলে একই কাঠামোয়: ওয়া ইম্মা তাখাফান্না। সেই একই ইম্মা, একই জোরের নূন। দুটি শর্ত পাশাপাশি দাঁড়িয়ে, দুটি আলাদা পরিস্থিতি নিয়ে। ৮:৫৮ আয়াতের আলোচনা তার নিজের পাতায় আছে। কুরতুবী শব্দগুলো নিয়ে আরও দুটি ছোট কথা যোগ করেন। কিসাঈ মান খালফাহুম-এর মান শব্দকে আল্লাযী অর্থে নেন, অর্থাৎ যারা। এটা প্রশ্নবোধক নয়, বোঝায় পেছনে দাঁড়ানো লোকদের। আর মিন খালফিহিম নামে একটি কিরাআতের কথাও তিনি জানান, মীম ও ফা-তে যের দিয়ে। তাতে শব্দটি মান না হয়ে হয় অব্যয় মিন, অর্থাৎ থেকে। কারী কে, কুরতুবী তা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Come Upon, or to Master",
+          "bn": "নাগাল পাওয়া, না কাবু করা"
+        },
+        "p": [
+          {
+            "en": "Tathqafannahum carries two senses, and al-Qurtubi sets them out. The first: you take them captive and put them in a thiqaf, a binding, or you meet them in a state of weakness in which you have power over them and overcome them. This, he says, is entailed by the wording itself, because of the words in war. Then he reports that some people read it more lightly: you come upon them and meet them. Thaqiftuhu means I found him, and a man called thaqif laqif is quick to find whatever he goes after.",
+            "bn": "তাসকাফান্নাহুম শব্দে দুটি অর্থ আছে, কুরতুবী দুটোই সাজিয়ে দেন। প্রথম অর্থ: তুমি তাদের বন্দি করে সিকাফে, অর্থাৎ বাঁধনে আটকাও। অথবা তাদের এমন দুর্বল অবস্থায় পাও, যখন তাদের উপর তোমার ক্ষমতা চলে আর তুমি তাদের কাবু করো। তাঁর মতে শব্দের গঠন থেকেই এ অর্থ আসে, কারণ সঙ্গে আছে 'যুদ্ধে' কথাটি। তারপর তিনি জানান, কিছু লোক অর্থটা হালকা করে পড়েছেন: তুমি তাদের সামনে পড়ে যাও, নাগাল পাও। সাকিফতুহু মানে আমি তাকে পেয়ে গেলাম। আর যে লোক যা খোঁজে তা দ্রুত পেয়ে যায়, তাকে বলা হয় সাকিফ লাকিফ।"
+          },
+          {
+            "en": "He prefers the first reading, and his reason is tied to the verse: the one who merely comes upon an enemy may overcome him, so that scattering by him becomes possible, and may not. An order to scatter by them assumes they are already in hand. He adds the word's root picture. A thiqaf is the tool that holds a spear-shaft firm while it is straightened, and he cites a line of an-Nabigha in which iron bites into a tribe as the thiqaf bites into hard canes.",
+            "bn": "কুরতুবী প্রথম অর্থটাকেই অগ্রাধিকার দেন, আর তাঁর যুক্তি আয়াতের সঙ্গেই বাঁধা। শুধু সামনে পড়ে গেলেই শত্রুকে কাবু করা যায় না। কখনো যায়, তখন তাকে দিয়ে অন্যদের ছত্রভঙ্গ করা সম্ভব হয়; কখনো যায় না। 'তাদের দিয়ে ছত্রভঙ্গ করো' আদেশটা ধরে নেয় যে তারা আগেই হাতের মুঠোয়। শব্দের মূল ছবিটাও তিনি দেন। সিকাফ সেই যন্ত্র, যা বর্শার ডাণ্ডা সোজা করার সময় শক্ত করে চেপে ধরে রাখে। এ প্রসঙ্গে তিনি নাবিগার একটি পঙক্তি আনেন, যেখানে লোহা এক গোত্রকে কামড়ে ধরেছে ঠিক যেমন সিকাফ কামড়ে ধরে শক্ত নলখাগড়া।"
+          },
+          {
+            "en": "The others line up behind the first sense or the second. Ibn Kathir: you overcome them and triumph over them in war. At-Tabari: you meet them in war and take them captive. Al-Baghawi's own gloss is the lighter sense, you find them, but he then brings Muqatil: if you overtake them in war and capture them. As-Sa'di keeps find, and makes the war the condition: you find them in a state of fighting, such that they have no covenant or pledge. Ma'arif al-Qur'an renders it to get the upper hand.",
+            "bn": "বাকি তাফসীরকারেরা কেউ এক অর্থের দিকে, কেউ অন্যটির দিকে। ইবন কাসীর বলেন: যুদ্ধে তুমি তাদের উপর জয়ী হও, তাদের পরাস্ত করো। তাবারী বলেন: যুদ্ধে তাদের মুখোমুখি হয়ে বন্দি করো। বাগাভীর নিজের ব্যাখ্যা হালকা অর্থটাই, তুমি তাদের পাও। তবে এরপর তিনি মুকাতিলের কথা আনেন: যুদ্ধে যদি তাদের ধরে ফেলো আর বন্দি করো। সা'দী 'পাওয়া' অর্থটা রাখেন, আর যুদ্ধকে বানান শর্ত: তুমি তাদের পাও লড়াইরত অবস্থায়, যখন তাদের সঙ্গে কোনো চুক্তি বা অঙ্গীকার নেই। মাআরিফুল কুরআনের ভাষায় অর্থ হলো তাদের উপর প্রাধান্য পাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scatter, Warn, Make Them Heard",
+          "bn": "ছত্রভঙ্গ, সতর্ক, নাকি জানিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Sharrid is the command, and at-Tabari gives its root first: tashrid is driving away, dispersing and scattering. His gloss follows from it: do to them a deed that scatters those behind them, their like, who have a covenant with you. Al-Qurtubi fills in the usage. Sharradtu Bani Fulan means I uprooted them from their places and drove them until they left; a man left sharid is driven from his homeland and people; and a camel that bolts from its owner is said to sharada. Az-Zajjaj, through al-Qurtubi, reads it as an act of killing by which those behind them are scattered.",
+            "bn": "শাররিদ হলো আদেশ, আর তাবারী আগে দেন তার মূল অর্থ: তাশরীদ মানে তাড়িয়ে দেওয়া, ছড়িয়ে দেওয়া, ছিন্নভিন্ন করা। এখান থেকেই তাঁর ব্যাখ্যা: তাদের সঙ্গে এমন আচরণ করো, যা তাদের পেছনের লোকদের ছত্রভঙ্গ করে দেয়, অর্থাৎ তাদেরই মতো যাদের সঙ্গে তোমার চুক্তি আছে। কুরতুবী শব্দের ব্যবহার দেখান। শাররাদতু বানী ফুলান মানে আমি অমুক গোত্রকে তাদের ভিটে থেকে উপড়ে তাড়িয়ে দিয়েছি, যতক্ষণ না তারা জায়গা ছেড়ে চলে গেছে। শারীদ সেই লোক, যাকে দেশ আর পরিবার থেকে তাড়িয়ে দেওয়া হয়েছে। আর উট মালিকের কাছ থেকে ছুটে পালালে বলা হয় শারাদা। কুরতুবীর সূত্রে যাজ্জাজ বলেন: তাদের এমনভাবে হত্যা করো, যাতে পেছনের লোকেরা ছত্রভঙ্গ হয়ে যায়।"
+          },
+          {
+            "en": "The early commentators mostly gloss it with one word, nakkil bihim: make an example of them. At-Tabari carries it from Ibn 'Abbas (RA) by two chains and a third through 'Ata' al-Khurasani, from ad-Dahhak, from as-Suddi and from Ibn Ishaq, and Ibn Jurayj relays the same from 'Abdullah ibn Kathir. Ibn Kathir adds al-Hasan al-Basri and Ibn 'Uyayna to the list and spells out the sense: make their punishment severe and kill them in great numbers, so that other enemies, Arabs and others, fear and take them as a lesson.",
+            "bn": "প্রথম যুগের মুফাসসিররা বেশিরভাগ একটি কথায় এর ব্যাখ্যা দেন: নাক্কিল বিহিম, তাদের দৃষ্টান্তমূলক শাস্তি দাও। তাবারী এ কথা আনেন ইবন আব্বাস (রাঃ) থেকে দুটি সনদে, আর তৃতীয় সনদে আতা আল-খুরাসানীর মাধ্যমে। দাহহাক, সুদ্দী আর ইবন ইসহাক থেকেও তিনি একই কথা আনেন। ইবন জুরাইজ একই কথা বর্ণনা করেন আবদুল্লাহ ইবন কাসীর থেকে। ইবন কাসীর এ তালিকায় যোগ করেন হাসান বসরী আর ইবন উয়াইনাকে, আর অর্থটা খুলে বলেন: তাদের কঠোর শাস্তি দাও, আর ব্যাপক হারে হত্যা করো, যাতে আরব হোক বা অনারব, অন্য শত্রুরা ভয় পায় আর তাদের পরিণাম থেকে শিক্ষা নেয়।"
+          },
+          {
+            "en": "Other glosses lean toward the word rather than the blow. Sa'id ibn Jubayr, in at-Tabari, al-Qurtubi and al-Baghawi: warn by them those behind them. Abu 'Ubayd, through al-Qurtubi, says that in the usage of Quraysh sharrid bihim means sammi' bihim, make them heard of. Qatada: admonish by them the people other than them. Ibn Zayd: frighten them by what you do to these. Al-Qurtubi also relays from Ibn Mas'ud (RA) a reading fa-sharridh, with dhal; al-Mahdawi answers that the dhal has no basis unless it stands in for the dal, and that the word is not known in the language.",
+            "bn": "অন্য কিছু ব্যাখ্যা আঘাতের চেয়ে বার্তার দিকে বেশি ঝোঁকে। তাবারী, কুরতুবী আর বাগাভীর বর্ণনায় সাঈদ ইবন জুবাইর বলেন: তাদের দিয়ে পেছনের লোকদের সতর্ক করো। কুরতুবীর সূত্রে আবু উবাইদ বলেন, কুরাইশের ভাষায় শাররিদ বিহিম মানে সাম্মি' বিহিম, তাদের কথা সবার কানে পৌঁছে দাও। কাতাদা বলেন: তাদের দিয়ে অন্য মানুষদের উপদেশ দাও। ইবন যায়দ বলেন: এদের সঙ্গে যা করবে, তা দিয়ে ওদের ভয় দেখাও। কুরতুবী ইবন মাসউদ (রাঃ) থেকে যাল দিয়ে ফা শাররিয একটি কিরাআতের কথাও জানান। মাহদাভী এর জবাবে বলেন, দালের বদলি না ধরলে যালের কোনো ভিত্তি নেই, আর ভাষায় এমন শব্দ পরিচিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Meant to Take Heed",
+          "bn": "সতর্ক হওয়ার কথা কার"
+        },
+        "p": [
+          {
+            "en": "La'allahum yadhdhakkarun: that perhaps they will take heed. The pronoun has two possible owners, and al-Qurtubi records both. His first gloss is that they take heed by your word to them. Then, under it is said, he gives the other: the clause goes back to those behind them, because the one who has been killed does not take heed. On that reading the verse means: scatter by them those behind them who act as they acted. As-Sa'di settles the pronoun the same way, writing that they means those behind them.",
+            "bn": "লাআল্লাহুম ইয়াযযাক্কারূন: হয়তো তারা সতর্ক হবে। সর্বনামটা দুই দলের যে কারও দিকে ফিরতে পারে, আর কুরতুবী দুটো মতই লিখে রাখেন। তাঁর প্রথম ব্যাখ্যা: তাদের উদ্দেশে তোমার দেওয়া কথা থেকে তারা সতর্ক হবে। তারপর 'বলা হয়' বলে তিনি আনেন অন্য মতটি: কথাটা ফেরে পেছনের লোকদের দিকে, কারণ যে নিহত হয়েছে সে আর সতর্ক হয় না। এ পাঠে আয়াতের অর্থ: তাদের দিয়ে পেছনের সেই লোকদের ছত্রভঙ্গ করো, যারা তাদের মতোই কাজ করে। সা'দীও সর্বনামটা একই দিকে ফেরান, স্পষ্ট লিখে দেন যে 'তারা' মানে পেছনের লোকেরা।"
+          },
+          {
+            "en": "What they are to take heed of is a treaty. At-Tabari: so that they are admonished by what you did to these, and beware of breaking the covenant between you and them, fearing that what came down on these would come down on them if they broke it. As-Suddi, in at-Tabari and Ibn Kathir: perhaps they will beware of breaking faith and so have the same done to them. Al-Baghawi: they take heed and learn, and do not break the covenant. Ibn Ishaq has a different verb in his gloss: that they may understand.",
+            "bn": "কী থেকে তারা সতর্ক হবে? চুক্তি ভাঙা থেকে। তাবারী বলেন: এদের সঙ্গে তুমি যা করলে তা থেকে যেন তারা উপদেশ নেয়, আর তোমার সঙ্গে তাদের যে চুক্তি আছে তা ভাঙতে ভয় পায়। ভাঙলে এদের উপর যা নেমেছে, তা তাদের উপরও নামবে, এই আশঙ্কায়। তাবারী ও ইবন কাসীরের বর্ণনায় সুদ্দী বলেন: হয়তো তারা চুক্তি ভাঙতে সাবধান হবে, নইলে তাদের সঙ্গেও একই আচরণ হবে। বাগাভী বলেন: তারা সতর্ক হবে, শিক্ষা নেবে, আর চুক্তি ভাঙবে না। ইবন ইসহাকের ব্যাখ্যায় ক্রিয়াটা ভিন্ন: যাতে তারা বুঝতে পারে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the closing words as a door rather than a threat. By ending on that perhaps they will take heed, it says, a hint is given toward the universal mercy of the Lord of the worlds. The real purpose of the exemplary punishment was not to take revenge or to release personal anger. It was given in their own interest, so that they might review the conditions before them, regain their sense, feel ashamed of what they did and correct themselves. The verse ends on a hope, la'alla, and not on a sentence.",
+            "bn": "মাআরিফুল কুরআন শেষ কথাগুলোকে হুমকির চেয়ে খোলা দরজা হিসেবেই বেশি পড়ে। এর ভাষ্য, 'হয়তো তারা সতর্ক হবে' দিয়ে শেষ করে আয়াতটি রাব্বুল আলামীনের সর্বব্যাপী রহমতের দিকে ইঙ্গিত দিয়েছে। দৃষ্টান্তমূলক শাস্তির আসল উদ্দেশ্য প্রতিশোধ নেওয়া বা ব্যক্তিগত রাগ মেটানো ছিল না। ছিল তাদেরই কল্যাণে, যাতে তারা সামনের অবস্থাটা আবার ভেবে দেখে, হুঁশ ফিরে পায়, নিজেদের কাজে লজ্জিত হয় আর নিজেদের শুধরে নেয়। আয়াত শেষ হয় লাআল্লা দিয়ে, একটি আশায়, কোনো রায়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bounded by the Words In War",
+          "bn": "'যুদ্ধে' শব্দের বাঁধন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens by tying the verse to the one before it. Removing such people and putting an end to them is what is required, he writes, so that their disease does not spread to others, and that is why the verse says if you find them in war. He then draws a general benefit from it. Punishments and the prescribed penalties attached to sins are a cause of restraint for those who have not committed them, and a check on the one who did, so that he does not return to it.",
+            "bn": "সা'দী শুরুতেই আয়াতটিকে আগের আয়াতের সঙ্গে বাঁধেন। তাঁর ভাষায়, এমন লোকদের সরিয়ে দেওয়া আর নিশ্চিহ্ন করাই তখন অনিবার্য, যাতে তাদের রোগ অন্যদের মধ্যে ছড়িয়ে না পড়ে। এ কারণেই আয়াত বলে, যুদ্ধে যদি তাদের পাও। এরপর তিনি এখান থেকে একটি সাধারণ উপকারের কথা বের করেন। গুনাহের জন্য নির্ধারিত শাস্তি ও হদ, যারা সে গুনাহ করেনি তাদের জন্য বিরত থাকার কারণ হয়। আর যে করেছে, তার জন্যও তা বাধা, যাতে সে আবার সেদিকে না ফেরে।"
+          },
+          {
+            "en": "His second point is a limit, drawn from two words of the verse. The restriction of this punishment to war, he says, shows that a disbeliever, even one much given to treachery and quick to betray, may not be betrayed or punished if he has been given a covenant. The verse does not open the way to striking anyone whose pledge still stands; it assumes the pledge is already gone and the war has come. No tafsir consulted for this verse attaches a hadith to it.",
+            "bn": "তাঁর দ্বিতীয় কথাটি একটি সীমা, যা তিনি টানেন আয়াতের দুটি শব্দ থেকে। তিনি বলেন, শাস্তিটাকে যুদ্ধের সঙ্গে বেঁধে দেওয়া থেকে বোঝা যায়: কোনো কাফির যত বড় বিশ্বাসঘাতকই হোক, যত দ্রুতই প্রতারণা করুক, তাকে একবার চুক্তি দেওয়া হলে তার সঙ্গে বিশ্বাসঘাতকতা করা বা তাকে শাস্তি দেওয়া জায়েজ নয়। যার অঙ্গীকার এখনো বহাল, তাকে আঘাত করার কোনো পথ এ আয়াত খোলে না। আয়াত ধরে নেয়, অঙ্গীকার আগেই শেষ হয়ে গেছে আর যুদ্ধ শুরু হয়ে গেছে। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: an order given to the Prophet ﷺ for his wars with people who had made covenants with him and broken them, as the commentators frame it, and at-Tabari names the people he understood it to mean. It licenses nothing against any living person or community, and it hands no reader a warrant to punish anyone. This article makes no present-day political or military application of it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: তাফসীরকারদের ব্যাখ্যায়, নবী ﷺ-কে দেওয়া একটি নির্দেশ, সেসব লোকের সঙ্গে তাঁর যুদ্ধের জন্য যারা তাঁর সঙ্গে চুক্তি করে তা ভেঙেছিল। তাবারী তাদের নামও বলেছেন, যাদের তিনি এখানে উদ্দেশ্য মনে করেছেন। আজকের কোনো ব্যক্তি বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কাউকে শাস্তি দেওয়ার অধিকারও কোনো পাঠকের হাতে তুলে দেয় না। এ লেখা আয়াতটির কোনো সমকালীন রাজনৈতিক বা সামরিক প্রয়োগ করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Others Besides Them, and Peace",
+          "bn": "তারা ছাড়া অন্যরা, আর সন্ধি"
+        },
+        "p": [
+          {
+            "en": "The verse reaches forward into its passage. When Ibn Zayd glosses it as frighten them by what you do to these, at-Tabari reports that he recited, alongside it, the words of 8:60: and others besides them whom you do not know, whom Allah knows. So for Ibn Zayd the people behind are not only the ones already visible. That verse has its own place in this series, and only the link is noted here. In between, 8:59 tells those who disbelieve not to think they have escaped.",
+            "bn": "আয়াতটি সামনের আয়াতগুলোর দিকেও হাত বাড়ায়। ইবন যায়দ যখন এর ব্যাখ্যা দেন, এদের সঙ্গে যা করবে তা দিয়ে ওদের ভয় দেখাও, তাবারী জানান, তিনি এর সঙ্গে ৮:৬০ আয়াতের কথাগুলো তিলাওয়াত করেছিলেন: আর তারা ছাড়া অন্যদেরও, যাদের তোমরা জানো না, আল্লাহ তাদের জানেন। অর্থাৎ ইবন যায়দের কাছে পেছনের লোকেরা শুধু চোখের সামনে থাকা লোকেরাই নয়। সে আয়াতের আলোচনা এ ধারাবাহিকে আলাদা জায়গায় আসবে, এখানে শুধু সংযোগটুকু দেখানো হলো। মাঝখানে ৮:৫৯ কাফিরদের বলে, তারা যেন না ভাবে যে তারা নাগালের বাইরে চলে গেছে।"
+          },
+          {
+            "en": "The same passage does not leave the subject at force. 8:58 turns to a pact still standing and how it may be ended, and 8:61 follows with the other half: if they incline to peace, then incline to it, and rely upon Allah. Read in order, the verses set a war order for a covenant already broken, a rule for a covenant in doubt, and a command to accept peace when it is offered. A reader who quotes this verse alone has quoted a third of the passage.",
+            "bn": "একই অংশ বিষয়টাকে শক্তি প্রয়োগে থামিয়ে রাখে না। ৮:৫৮ আয়াত আসে এমন চুক্তির কথায়, যা এখনো বহাল, আর কীভাবে তা শেষ করা যায়। তারপর ৮:৬১ আনে বাকি অর্ধেক: তারা যদি সন্ধির দিকে ঝোঁকে, তুমিও তার দিকে ঝোঁকো, আর আল্লাহর উপর ভরসা রাখো। পরপর পড়লে দেখা যায়: যে চুক্তি ভেঙে গেছে তার জন্য যুদ্ধের নির্দেশ, যে চুক্তি নিয়ে সন্দেহ তার জন্য একটি বিধান, আর সন্ধির প্রস্তাব এলে তা গ্রহণের আদেশ। যে শুধু এ আয়াতটুকু উদ্ধৃত করে, সে গোটা অংশের তিন ভাগের এক ভাগ উদ্ধৃত করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing Among Those Behind",
+          "bn": "পেছনের সারিতে দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "The order was not given to the reader; it was given to the Prophet ﷺ. What does reach the reader is the purpose clause. The ones meant to take heed were those behind, who watched and had not yet acted. Every reader of this surah stands there, after 8:52 and 8:54 have shown where denial led Pharaoh's people. As-Sa'di's general point applies: a consequence is meant first for those who have not yet earned it.",
+            "bn": "নির্দেশটি পাঠককে দেওয়া হয়নি, দেওয়া হয়েছিল নবী ﷺ-কে। পাঠকের কাছে যা পৌঁছায়, তা উদ্দেশ্যের বাক্যটুকু। সতর্ক হওয়ার কথা ছিল পেছনের লোকদের, যারা দেখছিল আর তখনো কিছু করে বসেনি। এ সূরার প্রত্যেক পাঠক সেখানেই দাঁড়িয়ে, ৮:৫২ আর ৮:৫৪ দেখিয়ে দেওয়ার পর যে অস্বীকার ফিরআউনের লোকজনকে কোথায় নিয়ে গেছে। সা'দীর সাধারণ কথাটি এখানে খাটে: পরিণাম সবার আগে তাদের জন্য শিক্ষা, যারা এখনো তা অর্জন করেনি।"
+          },
+          {
+            "en": "So the honest use of this verse is inward. Which promise have I broken more than once, telling myself each time it was the last? Whose end have I watched and still not changed? Ma'arif's reading points the same way: the closing words are mercy, a chance to reconsider before reconsidering is too late. The lesson is cheapest when someone else has paid for it.",
+            "bn": "তাই এ আয়াতের সৎ ব্যবহার নিজের ভেতরের দিকে। কোন ওয়াদা আমি একাধিকবার ভেঙেছি, আর প্রতিবার নিজেকে বলেছি এই শেষ? কার পরিণাম দেখেও আমি বদলাইনি? মাআরিফুল কুরআনের পাঠও একই দিকে ইঙ্গিত করে: শেষ কথাগুলো রহমত, ভেবে দেখার সুযোগ, সময় ফুরিয়ে যাওয়ার আগেই। শিক্ষা সবচেয়ে সস্তায় মেলে, যখন তার দাম অন্য কেউ দিয়ে গেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "8:58": {
     "sections": [
       {
