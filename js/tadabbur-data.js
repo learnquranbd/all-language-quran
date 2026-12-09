@@ -44519,6 +44519,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Death is not the same doorway for everyone; what meets a person there follows what he carried to it, so attend now to what you are sending ahead.",
     "lessonBn": "মৃত্যুর দরজা সবার জন্য এক রকম নয়। সেখানে যা অপেক্ষা করে, তা নির্ভর করে মানুষ সঙ্গে কী নিয়ে যায় তার উপর। তাই এখনই খেয়াল করুন, আগে আপনি কী পাঠাচ্ছেন।"
+  },
+  "8:70": {
+    "reflectionEn": "The men addressed here have just lost a battle, then their freedom, then the ransom that bought it back. Allah tells His Prophet to speak to them, and the words are not a taunt. If Allah knows any good in your hearts, He will give you better than what was taken from you, and He will forgive you. Nothing is promised for a speech or a show of regret; the promise rests on what Allah knows inside. And it is offered to people who had come out to fight. When I lose something, do I count only the loss, or do I ask what my heart holds that Allah could answer with better? And do I leave the way back as open to others as He left it?",
+    "reflectionBn": "এখানে যাদের সম্বোধন করা হচ্ছে, তারা সবে একটা যুদ্ধে হেরেছে। তারপর হারিয়েছে স্বাধীনতা, তারপর সেই স্বাধীনতা ফিরে পেতে দিয়েছে মুক্তিপণ। আল্লাহ তাঁর নবীকে বলছেন তাদের সঙ্গে কথা বলতে, আর সে কথায় কোনো খোঁটা নেই। আল্লাহ যদি তোমাদের অন্তরে ভালো কিছু জানেন, তবে তোমাদের কাছ থেকে যা নেওয়া হয়েছে তার চেয়ে উত্তম কিছু দেবেন, আর তোমাদের ক্ষমা করবেন। মুখের বুলি বা অনুতাপের ভান দেখে কিছু দেওয়ার কথা নেই। ওয়াদাটা দাঁড়িয়ে আছে ভেতরে আল্লাহ যা জানেন তার উপর। আর তা দেওয়া হচ্ছে এমন লোকদের, যারা লড়তে বেরিয়েছিল। কিছু হারালে আমি কি শুধু ক্ষতির হিসাবই কষি, নাকি নিজেকে জিজ্ঞেস করি, আমার অন্তরে এমন কী আছে যার জবাবে আল্লাহ উত্তম কিছু দিতে পারেন? আর ফেরার পথ তিনি যেমন খোলা রেখেছেন, অন্যদের জন্য আমিও কি তেমন খোলা রাখি?",
+    "pointsEn": [
+      "What have I lost lately that I still count as pure loss, without asking what Allah might give in its place?",
+      "If Allah looked into my heart today, what good would He find there that is more than words?",
+      "Do I treat people who once opposed me as closed cases, when this verse offers hope to men taken captive in battle?",
+      "When I say I have changed, is it a settled resolve, or a way of keeping a foot on both sides?",
+      "Which half of the promise do I chase harder: the better thing in this world, or the forgiveness?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কী হারিয়েছি, যা এখনো নিছক ক্ষতি বলেই গুনছি, অথচ জিজ্ঞেস করিনি আল্লাহ এর বদলে কী দিতে পারেন?",
+      "আজ আল্লাহ যদি আমার অন্তরে তাকান, মুখের কথার বাইরে সেখানে কোন ভালো জিনিসটা পাবেন?",
+      "একসময় যারা আমার বিরোধিতা করেছে, তাদের কি আমি চিরকালের মতো বাতিলের খাতায় তুলে রাখি? অথচ এ আয়াত আশার কথা শোনাচ্ছে যুদ্ধে বন্দী মানুষদের।",
+      "আমি যখন বলি আমি বদলে গেছি, সেটা কি পাকা সংকল্প, নাকি দুই নৌকায় পা রাখার কৌশল?",
+      "ওয়াদার কোন অংশের পেছনে আমি বেশি ছুটি: দুনিয়ায় উত্তম কিছু পাওয়া, নাকি মাগফিরাত?"
+    ],
+    "lessonEn": "Count no loss as final while Allah can see good in your heart; He can replace what was taken with something better, and forgive besides.",
+    "lessonBn": "আপনার অন্তরে আল্লাহ যতক্ষণ ভালো কিছু দেখতে পান, কোনো ক্ষতিকে শেষ কথা ভাববেন না। যা নেওয়া হয়েছে, তিনি তার চেয়ে উত্তম কিছু দিতে পারেন, সঙ্গে ক্ষমাও।"
   }
 };
 

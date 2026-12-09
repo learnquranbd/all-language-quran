@@ -5451,6 +5451,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:70": {
+    "sections": [
+      {
+        "h": {
+          "en": "Words for the Men in Bonds",
+          "bn": "বাঁধা মানুষদের জন্য বাণী"
+        },
+        "p": [
+          {
+            "en": "The verse opens with the call ya ayyuha an-nabiyy, O Prophet, and then hands him words to pass on: qul li-man fi aydikum mina al-asra, say to those of the captives who are in your hands. The one told to speak is singular, but the hands are plural, aydikum. Al-Qurtubi records two views on who is being addressed: some said the Prophet ﷺ and his Companions together, and some said him alone. At-Tabari folds both into his gloss: those in your hand and in the hands of your Companions.",
+            "bn": "আয়াতের শুরু ইয়া আইয়ুহান নাবিয়্যু ডাক দিয়ে, হে নবী। তারপর তাঁর হাতে কিছু কথা তুলে দেওয়া হয়, যা তিনি পৌঁছে দেবেন: কুল লিমান ফী আইদীকুম মিনাল আসরা, তোমাদের হাতে যে বন্দীরা আছে তাদের বলো। যাঁকে বলতে বলা হচ্ছে তিনি একজন, অথচ হাত বহুবচনে, আইদীকুম। সম্বোধন কাকে, এ নিয়ে কুরতুবী দুটি মত লিখে রাখেন। কেউ বলেছেন নবী ﷺ ও তাঁর সাহাবীদের একসঙ্গে, কেউ বলেছেন কেবল তাঁকে। তাবারী নিজের ব্যাখ্যায় দুটোকেই জুড়ে নেন: যারা তোমার হাতে এবং তোমার সাহাবীদের হাতে আছে।"
+          },
+          {
+            "en": "At-Tabari also says exactly which captives: the polytheists from whom ransom had been taken, whatever was taken. So the verse speaks after the matter of ransom was settled. The verses just before it, 8:67 to 8:69, dealt with the taking of captives and then permitted what had been taken; they are not retold here. Here the speech turns away from the captors and toward the men who paid. Al-Muyassar opens its gloss with the sense of the message: do not grieve over the ransom taken from you.",
+            "bn": "কোন বন্দীদের কথা, তাবারী তা-ও নির্দিষ্ট করে দেন: মুশরিকদের সেই বন্দীরা, যাদের কাছ থেকে যা নেওয়ার ছিল সেই মুক্তিপণ নেওয়া হয়ে গেছে। অর্থাৎ মুক্তিপণের ব্যাপার মিটে যাওয়ার পর আয়াতটি কথা বলছে। ঠিক আগের আয়াতগুলো, ৮:৬৭ থেকে ৮:৬৯, বন্দী ধরার প্রসঙ্গ তুলেছিল, তারপর যা নেওয়া হয়েছে তা হালাল করেছিল। এ লেখায় সেগুলো আবার বলা হবে না। এখানে কথার মুখ ঘুরে যায় বন্দীকারীদের দিক থেকে, যারা দাম দিয়েছে তাদের দিকে। মুয়াসসার তার ব্যাখ্যা শুরু করে বার্তার মর্ম দিয়ে: তোমাদের কাছ থেকে যে মুক্তিপণ নেওয়া হয়েছে, তার জন্য দুঃখ কোরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Known, Good Returned",
+          "bn": "জানা কল্যাণ, ফেরত কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "The word khayr, good, appears twice in the sentence, and the commentators give the two different content. The first is what Allah may know in the captives' hearts. At-Tabari reads it as Islam: if Allah knows Islam in your hearts. Al-Qurtubi uses the same word, islam, and al-Baghawi says iman, faith. In a report at-Tabari carries from 'Ata' al-Khurasani, from Ibn 'Abbas (RA), it is faith and assent. Ma'arif al-Qur'an says the good meant is faith and sincerity, and reads the sentence as an invitation to captives about to go free.",
+            "bn": "খাইর, অর্থাৎ কল্যাণ, শব্দটি বাক্যে দুবার এসেছে, আর তাফসীরকারেরা দুই জায়গায় দুই রকম অর্থ দেন। প্রথমটি হলো বন্দীদের অন্তরে আল্লাহ যা জানতে পারেন। তাবারী একে পড়েন ইসলাম হিসেবে: আল্লাহ যদি তোমাদের অন্তরে ইসলাম জানেন। কুরতুবীও একই শব্দ ব্যবহার করেন, ইসলাম। বাগাভী বলেন ঈমান। ইবন আব্বাস (রাঃ) থেকে আতা আল-খুরাসানীর যে বর্ণনা তাবারী আনেন, তাতে এর অর্থ ঈমান ও সত্যায়ন। মাআরিফুল কুরআনের মতে এখানে কল্যাণ মানে ঈমান ও ইখলাস। বাক্যটিকে সে দেখে মুক্তির মুখে দাঁড়ানো বন্দীদের প্রতি এক আমন্ত্রণ হিসেবে।"
+          },
+          {
+            "en": "The second khayr is what Allah will give, and it is measured against a definite loss: mimma ukhidha minkum, than what was taken from you. At-Tabari, al-Qurtubi and al-Baghawi all name that loss as the ransom, al-fida'. As-Sa'di takes it as wealth, explaining that Allah would ease for them, out of His bounty, more and better than what was taken. Al-Qurtubi records a difference over where the better thing is given: some said in this world, and some said in the Hereafter.",
+            "bn": "দ্বিতীয় খাইর হলো যা আল্লাহ দেবেন। আর তা মাপা হচ্ছে একটি নির্দিষ্ট ক্ষতির সঙ্গে তুলনা করে: মিম্মা উখিযা মিনকুম, তোমাদের কাছ থেকে যা নেওয়া হয়েছে তার চেয়ে। তাবারী, কুরতুবী ও বাগাভী তিনজনই সেই ক্ষতির নাম বলেন মুক্তিপণ, আল-ফিদা। সা'দী একে ধরেন সম্পদ হিসেবে। তাঁর ব্যাখ্যায়, আল্লাহ নিজের অনুগ্রহ থেকে তাদের জন্য সহজ করে দেবেন, যা নেওয়া হয়েছে তার চেয়ে বেশি ও উত্তম। উত্তম জিনিসটা কোথায় মিলবে, এ নিয়ে কুরতুবী মতভেদ লিখে রাখেন। কেউ বলেছেন দুনিয়ায়, কেউ বলেছেন আখিরাতে।"
+          },
+          {
+            "en": "The sentence is conditional, and its condition is Allah's knowledge, not the captives' declaration: in ya'lami Allahu, if Allah knows. What decides the gift is what is actually in the heart, which only He sees. Al-Baghawi notes a variant reading in the word for captives: Abu 'Amr and Abu Ja'far read min al-asara, with an alif, where the other readers have min al-asra. He does not draw any further meaning from the difference.",
+            "bn": "বাক্যটি শর্তযুক্ত, আর শর্তটা আল্লাহর জানা, বন্দীদের ঘোষণা নয়: ইন ইয়া'লামিল্লাহু, আল্লাহ যদি জানেন। দান নির্ভর করছে অন্তরে আসলে কী আছে তার উপর, আর তা কেবল তিনিই দেখেন। বন্দী শব্দটির একটি ভিন্ন পাঠের কথা বাগাভী জানান। আবু আমর ও আবু জা'ফর পড়েছেন মিনাল আসারা, আলিফসহ, আর বাকি কারীরা পড়েছেন মিনাল আসরা। এই পার্থক্য থেকে তিনি আর কোনো অর্থ বের করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Pardon Reaches",
+          "bn": "ক্ষমা কতদূর পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Wa-yaghfir lakum, and He will forgive you. At-Tabari spells out what is forgiven: He will pardon you the punishment for the crime you committed by fighting the Prophet of Allah and his Companions, and for your disbelief in Allah. The report from 'Ata' al-Khurasani names it more briefly as the shirk you were upon. Al-Baghawi and as-Sa'di say your sins, and as-Sa'di adds that He will admit you to Paradise. The gift and the pardon cover different things, then: a loss counted in wealth, and a record of hostility.",
+            "bn": "ওয়া ইয়াগফির লাকুম, আর তিনি তোমাদের ক্ষমা করবেন। কী ক্ষমা হবে, তাবারী তা খুলে বলেন। আল্লাহর নবী ও তাঁর সাহাবীদের বিরুদ্ধে লড়াই করে তোমরা যে অপরাধ করেছ, আর আল্লাহর সঙ্গে যে কুফরি করেছ, তার শাস্তি তিনি মাফ করে দেবেন। আতা আল-খুরাসানীর বর্ণনা কথাটা আরও ছোট করে বলে: যে শিরকের উপর তোমরা ছিলে। বাগাভী ও সা'দী বলেন, তোমাদের গুনাহ। সা'দী আরও যোগ করেন, তিনি তোমাদের জান্নাতে প্রবেশ করাবেন। তাহলে দান আর ক্ষমা দুটো আলাদা জিনিস ঢাকছে। একটা সম্পদের হিসাবে মাপা ক্ষতি, অন্যটা শত্রুতার খাতা।"
+          },
+          {
+            "en": "The verse closes with wa-Allahu ghafurun rahim, and Allah is Forgiving, Merciful. At-Tabari ties both names to repentance: Forgiving of His servants' sins when they repent, Merciful to them in not punishing them for those sins after the repentance. Al-Muyassar gives nearly the same gloss. For the men addressed, that matters. They had fought, and at-Tabari names the crime. What it offers is that a past spent in hostility does not close the account, if what Allah finds in the heart has changed.",
+            "bn": "আয়াত শেষ হয় ওয়াল্লাহু গাফূরুর রাহীম দিয়ে, আর আল্লাহ ক্ষমাশীল, দয়ালু। তাবারী দুটি নামকেই তওবার সঙ্গে বাঁধেন। বান্দারা তওবা করলে তিনি তাদের গুনাহ ক্ষমা করেন, আর তওবার পর সেই গুনাহর জন্য শাস্তি না দিয়ে তাদের প্রতি রহম করেন। মুয়াসসারের ব্যাখ্যাও প্রায় হুবহু এক। যাদের সম্বোধন করা হচ্ছে, তাদের জন্য কথাটার ওজন আছে। তারা লড়াই করেছিল, তাবারী অপরাধটার নামও বলেন। আয়াত যা দেয় তা হলো এই আশা: শত্রুতায় কাটানো অতীত হিসাবের খাতা বন্ধ করে দেয় না, যদি অন্তরে আল্লাহ যা পান তা বদলে গিয়ে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Uncle Among the Captives",
+          "bn": "বন্দীদের মাঝে এক চাচা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an says most commentators hold that the verse came down concerning al-'Abbas ibn 'Abd al-Muttalib (RA), the Prophet's uncle, a captive of Badr who paid ransom like the rest. Al-Baghawi says the same in so many words, and as-Sa'di says it came down about the captives of Badr, among whom was al-'Abbas. In a report at-Tabari carries from 'Ata' al-Khurasani, from Ibn 'Abbas, the captives meant are al-'Abbas and those with him, who told the Prophet ﷺ: we believe in what you brought, we bear witness that you are the Messenger of Allah, and we will be true to you against our people.",
+            "bn": "মাআরিফুল কুরআন বলে, অধিকাংশ তাফসীরকারের মতে আয়াতটি নাযিল হয়েছে আব্বাস ইবন আবদুল মুত্তালিব (রাঃ)-এর ব্যাপারে। তিনি নবীজির চাচা, বদরের এক বন্দী, যিনি অন্যদের মতোই মুক্তিপণ দিয়েছিলেন। বাগাভীও সরাসরি একই কথা বলেন। সা'দী বলেন, আয়াতটি বদরের বন্দীদের ব্যাপারে নাযিল হয়েছে, যাদের মধ্যে আব্বাসও ছিলেন। তাবারী আতা আল-খুরাসানীর সূত্রে ইবন আব্বাস থেকে একটি বর্ণনা আনেন। তাতে বন্দী বলতে বোঝানো হয়েছে আব্বাস ও তাঁর সঙ্গীদের। তাঁরা নবী ﷺ-কে বলেছিলেন: আপনি যা এনেছেন তাতে আমরা ঈমান এনেছি, সাক্ষ্য দিচ্ছি আপনি আল্লাহর রাসূল, আর আমাদের কওমের বিরুদ্ধে আমরা আপনার কল্যাণকামী থাকব।"
+          },
+          {
+            "en": "At-Tabari also gives al-'Abbas's own claim. Through Ibn Ishaq, from Ibn Abi Najih, from Mujahid, from Ibn 'Abbas, al-'Abbas is reported saying: it was revealed about me. In that report the words he quotes are ma kana li-nabiyyin, the opening of 8:67, and he goes on to say that he told the Prophet ﷺ of his Islam and asked to have the twenty uqiya taken from him counted, and was refused. A second chain at-Tabari gives for the same saying runs through al-Kalbi; it is only mentioned here.",
+            "bn": "তাবারী আব্বাসের নিজের দাবিটিও আনেন। ইবন ইসহাক, ইবন আবী নাজীহ, মুজাহিদ ও ইবন আব্বাসের সূত্রে বর্ণিত, আব্বাস বলতেন: আয়াতটি আমার ব্যাপারে নাযিল হয়েছে। সেই বর্ণনায় তিনি যে শব্দগুলো উদ্ধৃত করেন তা হলো মা কানা লিনাবিয়্যিন, অর্থাৎ ৮:৬৭ আয়াতের শুরু। তিনি আরও বলেন, নবী ﷺ-কে নিজের ইসলামের কথা জানিয়েছিলেন, আর অনুরোধ করেছিলেন তাঁর কাছ থেকে নেওয়া বিশ উকিয়া যেন হিসাবে ধরা হয়, কিন্তু তা নাকচ হয়। একই কথার জন্য তাবারী আরেকটি সনদ দেন, যা কালবীর মধ্য দিয়ে গেছে। সেটির কেবল উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi relays the Ibn 'Abbas report about the captives' declaration and then adds a single line: the invalidity of this was set out earlier, from a statement of Malik. He does not repeat the argument here, and this article does not reconstruct it. So the files hold the occasion in two shapes: a group of captives who announced faith, and al-'Abbas's personal saying that the words were about him.",
+            "bn": "কুরতুবী বন্দীদের ঘোষণা নিয়ে ইবন আব্বাসের বর্ণনাটি আনেন, তারপর একটিমাত্র বাক্য জুড়ে দেন: এর অসারতা আগেই মালিকের এক উক্তি থেকে দেখানো হয়েছে। এ আয়াতের আলোচনায় তিনি যুক্তিটা আর বলেন না, আর এ লেখাও তা নতুন করে দাঁড় করানোর চেষ্টা করে না। তাহলে উৎসগুলোতে শানে নুযূল দুই চেহারায় আছে। একদিকে একদল বন্দী, যারা ঈমানের ঘোষণা দিয়েছিল। অন্যদিকে আব্বাসের ব্যক্তিগত কথা, আয়াতটি তাঁকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One Dirham Waived",
+          "bn": "এক দিরহামও মাফ নয়"
+        },
+        "p": [
+          {
+            "en": "The ransom itself was not lifted, even for the Prophet's own uncle. Ibn Kathir and al-Qurtubi both point to al-Bukhari, through Musa ibn 'Uqba from Ibn Shihab, and the wording here is al-Bukhari's (Sahih al-Bukhari 4018): \"Narrated Anas bin Malik: Some men of the Ansar requested Allah's Messenger (ﷺ) to allow them to see him, they said, \"Allow us to forgive the ransom of our sister's son, `Abbas.\" The Prophet (ﷺ) said, \"By Allah, you will not leave a single Dirham of it!\"\" They asked as kin, and the answer came with an oath.",
+            "bn": "মুক্তিপণ মাফ হয়নি, নবীজির নিজের চাচার বেলাতেও না। ইবন কাসীর ও কুরতুবী দুজনই বুখারীর দিকে ইঙ্গিত করেন, মূসা ইবন উকবার সূত্রে ইবন শিহাব থেকে। এখানে ভাষা বুখারীর (সহীহ বুখারী ৪০১৮): \"আনাস ইবন মালিক (রাঃ) বর্ণনা করেন: আনসারদের কয়েকজন আল্লাহর রাসূল ﷺ-এর কাছে সাক্ষাতের অনুমতি চাইলেন। তাঁরা বললেন, 'আমাদের বোনের ছেলে আব্বাসের মুক্তিপণ মাফ করে দেওয়ার অনুমতি দিন।' নবী ﷺ বললেন, 'আল্লাহর কসম, তোমরা এর একটি দিরহামও ছাড়বে না!'\" তাঁরা আত্মীয় হিসেবে অনুরোধ করেছিলেন, আর জবাব এসেছিল কসম খেয়ে।"
+          },
+          {
+            "en": "Ibn Ishaq, relayed by both Ibn Kathir and al-Qurtubi, says al-'Abbas paid the largest ransom of any captive at Badr, because he was a man of means: a hundred uqiya of gold. Ibn Kathir also carries, through Ibn Ishaq's chains, an exchange in which al-'Abbas told the Prophet ﷺ he had been a Muslim, and a reply concerning his ransom; it comes without a grading and is only mentioned here. Al-Baghawi tells a longer story, without a chain, about gold al-'Abbas had brought to feed the army; it too is only mentioned.",
+            "bn": "ইবন ইসহাক, যাঁর কথা ইবন কাসীর ও কুরতুবী দুজনই আনেন, বলেন: বদরের বন্দীদের মধ্যে সবচেয়ে বেশি মুক্তিপণ দিয়েছিলেন আব্বাস, কারণ তিনি ছিলেন সচ্ছল মানুষ। তিনি দিয়েছিলেন একশো উকিয়া সোনা। ইবন ইসহাকের সনদে ইবন কাসীর আরেকটি কথোপকথন আনেন, যেখানে আব্বাস নবী ﷺ-কে বলেন তিনি আগে থেকেই মুসলিম ছিলেন, আর তাঁর মুক্তিপণ নিয়ে একটি জবাব আসে। এর কোনো মান নির্ণয় দেওয়া হয়নি, তাই এখানে কেবল উল্লেখ করা হলো। বাগাভী সনদ ছাড়া একটি দীর্ঘ কাহিনি বলেন, সেনাদলকে খাওয়ানোর জন্য আব্বাসের আনা সোনা নিয়ে। সেটিরও কেবল উল্লেখ করা হলো।"
+          },
+          {
+            "en": "As-Sa'di gives the occasion in a sentence: when ransom was demanded of al-'Abbas, he claimed he had been a Muslim before, the ransom was not dropped, and Allah sent the verse down to mend his heart and the hearts of any in his position. Ma'arif al-Qur'an tells it differently, holding that al-'Abbas had esteemed the Prophet ﷺ with some doubts, that the doubts ended in that episode, and that he did not make it public then. This article does not settle when al-'Abbas accepted Islam; the reports agree only that the ransom was paid in full.",
+            "bn": "সা'দী শানে নুযূলটা এক বাক্যে বলেন। আব্বাসের কাছে মুক্তিপণ চাওয়া হলে তিনি দাবি করলেন, তিনি আগে থেকেই মুসলিম। মুক্তিপণ তবু মাফ হলো না। তখন তাঁর মন ভালো করতে, আর তাঁর মতো অবস্থায় যারা ছিল তাদের মন ভালো করতে, আল্লাহ এ আয়াত নাযিল করেন। মাআরিফুল কুরআন ঘটনাটা অন্যভাবে বলে। তার মতে আব্বাস নবী ﷺ-কে আগে থেকেই সম্মান করতেন, তবে মনে কিছু সংশয় ছিল। সেই ঘটনায় সংশয় কেটে যায়, কিন্তু তখন তিনি তা প্রকাশ করেননি। আব্বাস ঠিক কখন ইসলাম গ্রহণ করেন, এ লেখা তার মীমাংসা করে না। বর্ণনাগুলো কেবল এটুকুতে একমত যে মুক্তিপণ পুরোটাই আদায় হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Came Back to Him",
+          "bn": "যা তাঁর কাছে ফিরে এল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di and al-Muyassar both say plainly that Allah kept this promise to al-'Abbas and to others. At-Tabari collects reports in which al-'Abbas looks back on it, and they do not give the same figures. In the Mujahid report, from Ibn 'Abbas, the twenty uqiya taken from him were replaced with twenty slaves, each a merchant trading with his wealth. In the report of 'Ali ibn Abi Talha, from Ibn 'Abbas, he ransomed himself with forty uqiya of gold and was given forty slaves. In ad-Dahhak's report the gift is twenty slaves.",
+            "bn": "সা'দী ও মুয়াসসার দুটিই স্পষ্ট বলে, আল্লাহ আব্বাস ও অন্যদের কাছে এ ওয়াদা পূরণ করেছেন। তাবারী এমন কয়েকটি বর্ণনা জড়ো করেন, যেখানে আব্বাস পেছন ফিরে ওয়াদাটির দিকে তাকান। সংখ্যাগুলো সব বর্ণনায় এক নয়। মুজাহিদের বর্ণনায়, ইবন আব্বাস থেকে, তাঁর কাছ থেকে নেওয়া বিশ উকিয়ার বদলে তিনি পান বিশজন দাস, যাদের প্রত্যেকে তাঁর সম্পদ নিয়ে ব্যবসা করত। আলী ইবন আবী তালহার বর্ণনায়, ইবন আব্বাস থেকে, তিনি চল্লিশ উকিয়া সোনা দিয়ে নিজেকে মুক্ত করেন, আর পান চল্লিশজন দাস। দাহহাকের বর্ণনায় দান বিশজন দাস।"
+          },
+          {
+            "en": "The same reports give his view of the promise's second half. In the 'Ata' report he says he would not wish this verse had not come down about them, even for the whole world; he had been given better than what was taken a hundredfold, and of the forgiveness he says, I hope that I have been forgiven. In the 'Ali ibn Abi Talha report he names two things he would not trade for the world: the slaves, and the forgiveness Allah promised, which he still hopes for. Al-Qurtubi adds, from a report he places outside the Sahih, that al-'Abbas named Zamzam among what he had been given.",
+            "bn": "ওয়াদার দ্বিতীয় অংশ নিয়ে তাঁর মনোভাবও এই বর্ণনাগুলোতে আছে। আতার বর্ণনায় তিনি বলেন, গোটা দুনিয়ার বদলেও তিনি চাইতেন না যে এ আয়াত তাঁদের ব্যাপারে নাযিল না হোক। যা নেওয়া হয়েছিল তার চেয়ে একশো গুণ উত্তম তিনি পেয়েছেন। আর ক্ষমা নিয়ে বলেন, আশা করি আমাকে ক্ষমা করা হয়েছে। আলী ইবন আবী তালহার বর্ণনায় তিনি দুটি জিনিসের কথা বলেন, যার বদলে দুনিয়া নিতেও রাজি নন: দাসেরা, আর আল্লাহর ওয়াদা করা মাগফিরাত, যার আশায় তিনি তখনো আছেন। কুরতুবী আরও যোগ করেন, এমন এক বর্ণনা থেকে যাকে তিনি নিজেই সহীহের বাইরের বলেন, যে আব্বাস নিজের প্রাপ্তির মধ্যে যমযমের নামও করতেন।"
+          },
+          {
+            "en": "Al-Bukhari has the scene the commentators point to, though without a connected chain, opening with Ibrahim said, as Ibn Kathir notes: \"(In another narration) Anas said: \"Some wealth was brought to the Prophet (ﷺ) from Bahrain. Al `Abbas came to him and said, 'O Allah's Messenger (ﷺ)! Give me (some of it), as I have paid my and `Aqil's ransom.' The Prophet (ﷺ) said, 'Take,' and gave him in his garment.\"\" (Sahih al-Bukhari 3049). It does not mention this verse. At-Tabari's report from Qatada on the Bahrain wealth, introduced as hearsay, is only mentioned here.",
+            "bn": "তাফসীরকারেরা যে দৃশ্যের দিকে ইঙ্গিত করেন, বুখারী তা এনেছেন, তবে যুক্ত সনদ ছাড়া। ইবন কাসীর যেমন বলেন, তিনি শুরু করেন 'ইবরাহীম বলেছেন' দিয়ে: \"(আরেক বর্ণনায়) আনাস (রাঃ) বলেন: 'বাহরাইন থেকে নবী ﷺ-এর কাছে কিছু সম্পদ এল। আব্বাস এসে বললেন, হে আল্লাহর রাসূল ﷺ! আমাকে (এখান থেকে) দিন, কারণ আমি আমার নিজের ও আকীলের মুক্তিপণ দিয়েছি। নবী ﷺ বললেন, নাও। আর তাঁর কাপড়ে তাঁকে দিলেন।'\" (সহীহ বুখারী ৩০৪৯)। এতে এ আয়াতের উল্লেখ নেই। বাহরাইনের সম্পদ নিয়ে তাবারী কাতাদার যে বর্ণনা আনেন, তা শোনা কথা হিসেবে দেওয়া। সেটির কেবল উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech Without Resolve",
+          "bn": "সংকল্পহীন মুখের কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's third point turns to a harder question, in Ibn al-'Arabi's words. When the polytheists were taken captive, Ibn al-'Arabi says, some of them spoke of Islam without carrying it through with resolve or acknowledging it firmly. It seems, he adds, that they wanted to come close to the Muslims without moving far from the polytheists. He names no one, and nothing in the passage fastens the description on al-'Abbas or on any particular captive.",
+            "bn": "কুরতুবীর তৃতীয় আলোচনা একটি কঠিন প্রশ্নে যায়, আর তা তিনি তুলে ধরেন ইবনুল আরাবীর ভাষায়। ইবনুল আরাবী বলেন, মুশরিকদের যখন বন্দী করা হলো, তাদের কেউ কেউ ইসলামের কথা মুখে আনল। কিন্তু দৃঢ় সংকল্প নিয়ে তা এগিয়ে নিল না, পাকাপোক্তভাবে স্বীকারও করল না। তিনি আরও বলেন, মনে হয় তারা চেয়েছিল মুসলিমদের কাছাকাছি আসতে, আবার মুশরিকদের থেকেও দূরে না সরতে। তিনি কারও নাম নেন না। এ বর্ণনা আব্বাসের উপর বা নির্দিষ্ট কোনো বন্দীর উপর চাপানোর মতো কিছু লেখাটিতে নেই।"
+          },
+          {
+            "en": "Al-Qurtubi then gives the ruling of his scholars: a disbeliever who speaks of faith in heart and on tongue, without carrying it through with resolve, is not a believer. Its condition was never what the captives said; it was what Allah knows. The very next verse, 8:71, takes up the other possibility, that some of them intend betrayal, and this article only points to it. Between the two verses, the captives are told that their hearts, not their words, decide which of the two sentences is about them.",
+            "bn": "এরপর কুরতুবী তাঁর আলেমদের সিদ্ধান্ত জানান। কোনো কাফির যদি অন্তরে ও মুখে ঈমানের কথা বলে, কিন্তু সংকল্প নিয়ে তা এগিয়ে না নেয়, সে মুমিন নয়। এর শর্ত কখনো বন্দীদের মুখের কথা ছিল না, ছিল আল্লাহর জানা। ঠিক পরের আয়াত, ৮:৭১, অন্য সম্ভাবনাটি তোলে: তাদের কেউ কেউ খিয়ানতের ইচ্ছা রাখতে পারে। এ লেখা সেদিকে কেবল ইঙ্গিত করে। দুই আয়াতের মাঝখানে বন্দীদের জানিয়ে দেওয়া হয়, দুটি বাক্যের কোনটি তাদের কথা বলছে, তা ঠিক করবে তাদের অন্তর, মুখের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Captives Then, Readers Now",
+          "bn": "সেদিনের বন্দী, আজকের পাঠক"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks to particular men, captives taken at Badr after they had marched out against the Prophet ﷺ and fought him. It describes what the text describes: their ransom, their hearts, and the offer made to them. It licenses nothing against any living person or community, gives no one today the status of captive or enemy, and is no ground for taking anyone's wealth. What remains for a reader is the manner of the address.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নির্দিষ্ট কিছু মানুষের সঙ্গে কথা বলছে। তারা বদরে বন্দী হয়েছিল, নবী ﷺ-এর বিরুদ্ধে বেরিয়ে এসে লড়াই করার পর। লেখায় যা আছে, আয়াত সেটুকুই বর্ণনা করে: তাদের মুক্তিপণ, তাদের অন্তর, আর তাদের সামনে রাখা প্রস্তাব। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজ কাউকে বন্দী বা শত্রুর মর্যাদায় বসায় না, কারও সম্পদ নেওয়ার ভিত্তিও হয় না। পাঠকের জন্য যা থেকে যায়, তা হলো সম্বোধনের ধরনটি।"
+          },
+          {
+            "en": "The men had lost their battle, their liberty and their gold, and the words sent to them begin with the possibility of good in them. Al-'Abbas, in at-Tabari's reports, kept the two halves of the promise apart: the wealth he could count, and the forgiveness he said he was still waiting for. A reader who has lost something can keep that order. Allah looks at the heart before He replaces what was taken, and the better part of His promise is the part that is not counted in coins.",
+            "bn": "মানুষগুলো যুদ্ধ হেরেছে, স্বাধীনতা হারিয়েছে, সোনা হারিয়েছে। অথচ তাদের কাছে পাঠানো কথা শুরু হয় তাদের ভেতরে কল্যাণ থাকার সম্ভাবনা দিয়ে। তাবারীর বর্ণনাগুলোতে আব্বাস ওয়াদার দুই অংশ আলাদা করে রাখতেন। একদিকে সম্পদ, যা তিনি গুনে দেখতে পারতেন। অন্যদিকে মাগফিরাত, যার অপেক্ষায় তিনি তখনো আছেন বলে জানাতেন। কিছু হারিয়েছেন এমন পাঠকও এই ক্রম ধরে রাখতে পারেন। যা নেওয়া হয়েছে তা ফিরিয়ে দেওয়ার আগে আল্লাহ অন্তরের দিকে তাকান। আর তাঁর ওয়াদার উত্তম অংশটি সেটাই, যা মুদ্রায় গোনা যায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "8:72": {
     "sections": [
       {
