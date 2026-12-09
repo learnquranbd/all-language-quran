@@ -43739,6 +43739,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Numbers, wealth and standing will not avail you on that Day, nor will pride against the truth and its people, so stay humble and gather what lasts.",
     "lessonBn": "দলবল, সম্পদ আর পদমর্যাদা সেদিন কোনো কাজে আসবে না, সত্য ও সত্যের লোকদের প্রতি অহংকারও নয়। তাই বিনয়ী থাকুন, আর এমন কিছু জমান যা টিকে থাকে।"
+  },
+  "7:51": {
+    "reflectionEn": "The people of the Fire have asked for water, and the reply runs on into who they had been. They took their religion as distraction and play, and the near life fooled them. Then comes the sentence that settles it: today We forget them, as they forgot the meeting of this Day. The forgetting is read as leaving. They left the work that meeting asked of them, so now they are left. Religion had not vanished from their lives; it had been turned into a pastime, something to enjoy or to mock, while the world's glitter took the serious hours. That loss is quiet and easy to miss. So I ask what in my own practice still costs me effort, and what has become only a habit I like.",
+    "reflectionBn": "জাহান্নামের লোকেরা পানি চেয়েছে। জবাবটা থামে না, গড়িয়ে যায় তারা কেমন মানুষ ছিল সেই বর্ণনায়। নিজেদের দ্বীনকে তারা বানিয়েছিল খেলা আর তামাশা, আর হাতের কাছের দুনিয়া তাদের ধোঁকায় ফেলেছিল। তারপর আসে সেই বাক্য, যা সব মীমাংসা করে দেয়: আজ আমি তাদের ভুলে যাব, যেমন তারা এ দিনের সাক্ষাৎ ভুলে গিয়েছিল। এই ভুলে যাওয়াকে পড়া হয় ছেড়ে দেওয়া অর্থে। সেই সাক্ষাৎ যে আমল চাইত, তারা তা ছেড়ে দিয়েছিল, তাই আজ তাদেরও ছেড়ে রাখা হলো। তাদের জীবন থেকে দ্বীন উধাও হয়নি। দ্বীন হয়ে গিয়েছিল সময় কাটানোর জিনিস, উপভোগ বা ঠাট্টার বিষয়। আর জরুরি সময়গুলো নিয়ে নিয়েছিল দুনিয়ার চাকচিক্য। এমন ক্ষতি নিঃশব্দে ঘটে, চোখে পড়ে না। তাই নিজেকে জিজ্ঞেস করি: আমার দ্বীনদারির কোন অংশে এখনো কষ্ট করতে হয়, আর কোনটা নিছক এক পছন্দের অভ্যাসে পরিণত হয়েছে?",
+    "pointsEn": [
+      "Which part of my religion do I still carry as a duty, and which part has slipped into a pastime I keep for comfort or for show?",
+      "What did I last tire my body for in obedience to Allah, and what did I put off this week because it was tiring?",
+      "When the world's glitter and its many voices call, whose call do I answer first, and how quickly?",
+      "Is there a sign or a proof I already know to be true that I still keep at arm's length?",
+      "If I prepared this week for the meeting with Allah, what would change in tomorrow's plan?"
+    ],
+    "pointsBn": [
+      "আমার দ্বীনের কোন অংশ এখনো দায়িত্ব হিসেবে বহন করি, আর কোন অংশ আরাম বা লোক দেখানোর জন্য রেখে দেওয়া এক অবসর-বিনোদনে নেমে এসেছে?",
+      "শেষ কবে আল্লাহর আনুগত্যে শরীরকে ক্লান্ত করেছি? এ সপ্তাহে কোন কাজটা শুধু কষ্টের বলে পিছিয়ে দিয়েছি?",
+      "দুনিয়ার চাকচিক্য আর তার অসংখ্য ডাক যখন আসে, কার ডাকে আমি আগে সাড়া দিই, আর কত তাড়াতাড়ি?",
+      "এমন কোনো নিদর্শন বা প্রমাণ কি আছে, যাকে সত্য বলে জানি, তবু দূরে সরিয়ে রেখেছি?",
+      "এ সপ্তাহে আল্লাহর সঙ্গে সাক্ষাতের প্রস্তুতি নিলে আগামীকালের পরিকল্পনায় কী বদলাত?"
+    ],
+    "lessonEn": "Hold your religion as a command to act on, not a pastime, and do not let the near life's glitter make you leave the work its meeting asks of you.",
+    "lessonBn": "দ্বীনকে অবসরের বিনোদন নয়, আমল করার হুকুম হিসেবে ধরে রাখুন। হাতের কাছের দুনিয়ার চাকচিক্য যেন আপনাকে সেই সাক্ষাতের জন্য প্রয়োজনীয় আমল থেকে সরিয়ে না দেয়।"
   }
 };
 

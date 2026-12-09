@@ -3867,6 +3867,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Voice Changes",
+          "bn": "যেখানে কণ্ঠ বদলে যায়"
+        },
+        "p": [
+          {
+            "en": "Alladhina ittakhadhu dinahum lahwan wa la'iban wa gharrat-humu al-hayatu ad-dunya: those who took their religion as distraction and play, and whom the worldly life deceived. The verse opens on a relative pronoun, so it leans back on 7:50, where the people of the Fire beg for water and the people of Paradise answer that Allah has forbidden both to the disbelievers. Al-Qurtubi gives the grammar: alladhina stands in the genitive as a description of al-kafirin, though it may also be read nominative or accusative with a word understood. The verse names who the prohibition reaches.",
+            "bn": "আল্লাযীনাত্তাখাযূ দীনাহুম লাহওয়াঁও ওয়া লা'ইবাঁও ওয়া গাররাতহুমুল হায়াতুদ দুনইয়া: যারা নিজেদের দ্বীনকে খেলা আর তামাশা বানিয়ে নিয়েছিল, আর দুনিয়ার জীবন যাদের ধোঁকায় ফেলেছিল। আয়াতের শুরু একটি সম্বন্ধবাচক সর্বনামে, তাই এর ভর পেছনের ৭:৫০ আয়াতের উপর। সেখানে জাহান্নামিরা পানি ভিক্ষা চায়, আর জান্নাতিরা জবাব দেয়: আল্লাহ এ দুটো কাফিরদের জন্য হারাম করেছেন। কুরতুবী ব্যাকরণটা বুঝিয়ে দেন। তাঁর মতে আল্লাযীনা শব্দটি আল-কাফিরীনের বিশেষণ হিসেবে জের অবস্থায় আছে, তবে উহ্য কোনো শব্দ ধরে একে পেশ বা যবর অবস্থাতেও পড়া যায়। হারামের ঘোষণা কাদের উপর পড়ে, আয়াতটি তাদেরই পরিচয় দেয়।"
+          },
+          {
+            "en": "At-Tabari marks the point where the speaker changes. He reads the opening, up to the worldly life deceived them, as the people of Paradise still answering. At fa-al-yawma he writes: Allah, exalted be His praise, says. So two voices share one verse: the people of Paradise describe whom the prohibition reaches, and Allah states what He does with them on that Day. Ibn Kathir frames the first half differently, as Allah Himself describing the disbelievers by what they relied on in the world. The article on 7:50 already sets out the early glosses on this verse, and they are not repeated here.",
+            "bn": "বক্তা কোথায় বদলায়, তাবারী তা চিহ্নিত করে দেন। তাঁর পাঠে আয়াতের শুরু থেকে দুনিয়ার জীবন তাদের ধোঁকায় ফেলেছিল পর্যন্ত জান্নাতিদেরই জবাব চলছে। ফাল-ইয়াওমা শব্দে এসে তিনি লেখেন: আল্লাহ, যাঁর প্রশংসা মহান, বলছেন। ফলে একটি আয়াতে দুটি কণ্ঠ। জান্নাতিরা বলে হারামের ঘোষণা কাদের উপর পড়ে, আর আল্লাহ জানান সেদিন তিনি তাদের সঙ্গে কী করবেন। ইবন কাসীর প্রথম অংশটিকে দেখেন অন্যভাবে: আল্লাহ নিজেই কাফিরদের বর্ণনা দিচ্ছেন, দুনিয়ায় তারা যার উপর ভরসা করত তা দিয়ে। এ আয়াতের প্রাচীন ব্যাখ্যাগুলো ৭:৫০ আয়াতের প্রবন্ধে আগেই এসেছে, এখানে আর পুনরাবৃত্তি করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Religion, or Their Feast",
+          "bn": "তাদের দ্বীন, নাকি তাদের উৎসব"
+        },
+        "p": [
+          {
+            "en": "Dinahum, their religion, is a possessive the commentators fill with a command. At-Tabari calls it the religion that Allah commanded them to follow. As-Sa'di calls it the religion they were commanded to stand straight upon and for which they were promised an abundant reward. Al-Muyassar says they made the religion Allah commanded them to follow into falsehood and amusement. On all three readings the religion was theirs because it had been given to them and asked of them, not because they had made it up. What they made of it is the charge.",
+            "bn": "দীনাহুম, তাদের দ্বীন। এই সম্বন্ধপদের ভেতরে তাফসীরকারেরা একটি হুকুম দেখতে পান। তাবারীর ভাষায় এটি সেই দ্বীন, যা মানার হুকুম আল্লাহ তাদের দিয়েছিলেন। সা'দী বলেন, এ সেই দ্বীন যার উপর অবিচল থাকতে তাদের বলা হয়েছিল, আর যার বিনিময়ে তাদের বিপুল প্রতিদানের ওয়াদা দেওয়া হয়েছিল। মুয়াসসার বলে, আল্লাহ যে দ্বীন মানতে বলেছিলেন, তারা তাকে বানিয়েছিল বাতিল আর তামাশা। তিনটি পাঠেই দ্বীন তাদের, কারণ তা তাদের দেওয়া হয়েছিল এবং তাদের কাছে চাওয়া হয়েছিল। তারা নিজেরা বানিয়েছিল বলে নয়। অভিযোগ হলো, সেই দ্বীনকে তারা কী বানিয়েছিল।"
+          },
+          {
+            "en": "Al-Baghawi records one more reading, under the words it is said, with no name attached: dinahum here means their 'id, their festival. On that reading the verse says they made their feast day a time of distraction and play. Al-Baghawi gives it after his main explanation and does not weigh one against the other, and none of the other commentators fetched for this verse mentions it. It is reported here as his alternative and left unsettled. His main explanation, about the customs of the days before Islam, is set out under 7:50.",
+            "bn": "বাগাভী আরও একটি পাঠ উল্লেখ করেন, কারও নাম ছাড়াই, 'বলা হয়' কথাটি দিয়ে: এখানে দীনাহুম মানে তাদের ঈদ, তাদের উৎসব। এ পাঠে আয়াতের অর্থ দাঁড়ায়, তারা তাদের উৎসবের দিনকে খেলা আর তামাশার সময় বানিয়েছিল। বাগাভী কথাটি আনেন তাঁর মূল ব্যাখ্যার পরে, দুটোর মধ্যে কোনোটিকে প্রাধান্য দেন না। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার আর কোনোটিতে এ পাঠের উল্লেখ নেই। তাই এটিকে তাঁর বিকল্প পাঠ হিসেবেই রাখা হলো, মীমাংসা ছাড়া। জাহিলি যুগের রীতিনীতি নিয়ে তাঁর মূল ব্যাখ্যা ৭:৫০ আয়াতের প্রবন্ধে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Quran Calls Play",
+          "bn": "কুরআন যাকে খেলা বলে"
+        },
+        "p": [
+          {
+            "en": "Elsewhere in the Qur'an the pair lahw and la'ib mostly describes the worldly life itself. In 6:32 the worldly life is nothing but play and distraction, and the home of the Hereafter is better for those who are mindful. In 29:64 it is nothing but distraction and play, and the home of the Hereafter is the true life. 47:36 says the same, and 57:20 adds adornment, boasting among yourselves and competing in wealth and children. Read beside those verses, 7:51 describes people who treated their religion the way the Qur'an describes the world. That is a side-by-side reading, not a claim of the commentators fetched here.",
+            "bn": "কুরআনের অন্য জায়গায় লাহও আর লা'ইব শব্দজোড়া সাধারণত দুনিয়ার জীবনেরই বর্ণনা দেয়। ৬:৩২ আয়াতে দুনিয়ার জীবন খেলা আর তামাশা ছাড়া কিছু নয়, আর যারা তাকওয়া অবলম্বন করে তাদের জন্য আখিরাতের ঘরই উত্তম। ২৯:৬৪ আয়াতে দুনিয়া তামাশা আর খেলা ছাড়া কিছু নয়, আর আখিরাতের ঘরই আসল জীবন। ৪৭:৩৬ আয়াতেও একই কথা। ৫৭:২০ আয়াত এর সঙ্গে যোগ করে সাজসজ্জা, পরস্পর গর্ব আর ধনসম্পদ ও সন্তানে পাল্লা দেওয়া। এ আয়াতগুলোর পাশে রাখলে দেখা যায়, ৭:৫১ এমন মানুষের কথা বলছে, যারা দ্বীনের সঙ্গে সেই আচরণ করেছে, কুরআন যে চেহারায় দুনিয়াকে দেখায়। এটা আয়াতগুলো পাশাপাশি রেখে পড়া। এখানে দেখা তাফসীরকারদের কেউ এ দাবি করেননি।"
+          },
+          {
+            "en": "The closest wording is in 6:70: leave those who take their religion as play and distraction and whom the worldly life has deceived, and remind with it, lest a soul be given up to destruction for what it earned. The two verses share almost every word, with the pair in the opposite order. In 6:70 the command is to leave such people, while still reminding. In 7:51 the leaving belongs to the Day itself, and the commentators read nansahum as Allah leaving them. The reminder of 6:70 is the time in between, and it is the only part of either verse that is still open.",
+            "bn": "সবচেয়ে কাছের শব্দচয়ন ৬:৭০ আয়াতে: যারা নিজেদের দ্বীনকে খেলা আর তামাশা বানিয়েছে এবং দুনিয়ার জীবন যাদের ধোঁকায় ফেলেছে, তাদের ছেড়ে দিন। আর এর মাধ্যমে উপদেশ দিন, যাতে কোনো প্রাণ নিজের কামাইয়ের কারণে ধ্বংসের হাতে সঁপে না যায়। দুই আয়াতের প্রায় সব শব্দ এক, শুধু শব্দজোড়ার ক্রম উল্টো। ৬:৭০ আয়াতের হুকুম হলো এদের ছেড়ে দেওয়া, তবে উপদেশ চালিয়ে যাওয়া। ৭:৫১ আয়াতে ছেড়ে দেওয়ার কাজটি সেই দিনের, আর তাফসীরকারেরা নানসাহুম-কে পড়েন আল্লাহর ছেড়ে রাখা অর্থে। ৬:৭০ আয়াতের উপদেশ মাঝখানের সময়টুকুর জন্য। দুই আয়াতের মধ্যে কেবল সেই অংশটুকুই এখনো খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glitter and Many Callers",
+          "bn": "চাকচিক্য আর অসংখ্য ডাক"
+        },
+        "p": [
+          {
+            "en": "Wa gharrat-humu al-hayatu ad-dunya: and the worldly life deceived them. As-Sa'di names three means of the deceit: its adornment, its finery, and the great number of those who call to it. Then he traces what followed in them: they felt secure in it, were content with it and rejoiced in it, turned away from the Hereafter and forgot it. Ibn Kathir says they were deceived by the world, its adornment and its finery, away from what they had been commanded, namely working for the abode of the Hereafter. Al-Muyassar puts it as being busied by its finery from working for the Hereafter.",
+            "bn": "ওয়া গাররাতহুমুল হায়াতুদ দুনইয়া: আর দুনিয়ার জীবন তাদের ধোঁকায় ফেলেছিল। সা'দী ধোঁকার তিনটি উপায় চিহ্নিত করেন: দুনিয়ার সাজ, তার চাকচিক্য, আর তার দিকে ডাকার লোকের আধিক্য। তারপর দেখান মনের ভেতর কী ঘটল। তারা দুনিয়া নিয়ে নিশ্চিন্ত হলো, তাতেই সন্তুষ্ট রইল, তা নিয়ে আনন্দে মাতল, আর আখিরাত থেকে মুখ ফিরিয়ে তা ভুলে গেল। ইবন কাসীর বলেন, দুনিয়া, তার সাজ আর চাকচিক্য তাদের ধোঁকা দিয়ে সরিয়ে নিয়েছিল সেই কাজ থেকে, যার হুকুম তাদের দেওয়া হয়েছিল: আখিরাতের ঘরের জন্য আমল। মুয়াসসারের ভাষায়, দুনিয়ার চাকচিক্যে মেতে তারা আখিরাতের আমল থেকে বিমুখ ছিল।"
+          },
+          {
+            "en": "The Qur'an warns against exactly this deceit in plain words. 31:33 and 35:5 both begin with the promise of Allah being true, and both continue: so let not the worldly life deceive you, and let not the Deceiver deceive you about Allah. In 6:130 jinn and men are asked whether messengers did not warn them of the meeting of this Day of yours, the same phrase as here, and the verse adds that the worldly life deceived them. In 45:35 the people of the Fire are told it is because they took Allah's signs in mockery and the worldly life deceived them. The deceit and the forgotten meeting keep company.",
+            "bn": "ঠিক এই ধোঁকা সম্পর্কে কুরআন সোজা ভাষায় সতর্ক করে। ৩১:৩৩ ও ৩৫:৫ দুটি আয়াতই শুরু হয় এ কথায় যে আল্লাহর ওয়াদা সত্য। তারপর বলে: কাজেই দুনিয়ার জীবন যেন তোমাদের ধোঁকায় না ফেলে, আর সেই প্রতারক যেন আল্লাহর ব্যাপারে তোমাদের ধোঁকা না দেয়। ৬:১৩০ আয়াতে জিন ও মানুষকে জিজ্ঞেস করা হয়, রাসূলরা কি তোমাদের এ দিনের সাক্ষাৎ সম্পর্কে সতর্ক করেনি? শব্দগুচ্ছটি হুবহু এ আয়াতের, আর সেখানেও বলা হয়েছে দুনিয়ার জীবন তাদের ধোঁকায় ফেলেছিল। ৪৫:৩৫ আয়াতে জাহান্নামিদের বলা হয়, কারণ তোমরা আল্লাহর আয়াতকে ঠাট্টার বস্তু বানিয়েছিলে, আর দুনিয়ার জীবন তোমাদের ধোঁকায় ফেলেছিল। ধোঁকা আর ভুলে যাওয়া সাক্ষাৎ বারবার একসঙ্গে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As They Forgot, As They Denied",
+          "bn": "যেমন ভুলেছিল, যেমন অস্বীকার করেছিল"
+        },
+        "p": [
+          {
+            "en": "The verse closes on two clauses: kama nasu liqa'a yawmihim hadha, as they forgot the meeting of this Day of theirs, and wa ma kanu bi-ayatina yajhadun, and as they used to deny Our signs. Al-Qurtubi says the ma in kama is a verbal-noun ma, so that the sense is like their forgetting, and that the second clause is joined to it, so that it means and their denying. At-Tabari says the same: the ma of wa ma kanu is coordinated with the ma of kama nasu. Both clauses therefore hang on the same kama.",
+            "bn": "আয়াত শেষ হয় দুটি অংশে: কামা নাসূ লিকা'আ ইয়াওমিহিম হাযা, যেমন তারা এ দিনের সাক্ষাৎ ভুলে গিয়েছিল; আর ওয়া মা কানূ বিআয়াতিনা ইয়াজহাদূন, আর যেমন তারা আমার আয়াতগুলো অস্বীকার করত। কুরতুবী বলেন, কামা-র মা এখানে ক্রিয়াবাচক বিশেষ্য তৈরির মা। ফলে অর্থ হয় তাদের ভুলে যাওয়ার মতো। দ্বিতীয় অংশটি এর সঙ্গে যুক্ত, অর্থাৎ আর তাদের অস্বীকারের মতো। তাবারীও একই কথা বলেন: ওয়া মা কানূ-র মা যুক্ত হয়েছে কামা নাসূ-র মা-র সঙ্গে। তাই দুটো অংশই ঝুলে আছে একই কামা-র উপর।"
+          },
+          {
+            "en": "At-Tabari then gives the whole sentence in one paraphrase: today We leave them in the punishment, as they left working in the world for the meeting with Allah on the Day of Resurrection, and as they used to deny Allah's signs. One recompense is matched to two causes, a meeting neglected and signs denied. He defines the signs as His proofs by which He argued against them: the prophets, the messengers, the Books and the like. Yajhadun, he says, means they called them lies and believed nothing of them. As-Sa'di frames it likewise: recompense for disbelieving Allah's signs and for what they made of their religion.",
+            "bn": "তারপর তাবারী পুরো বাক্যটি এক ব্যাখ্যায় বলে দেন: আজ আমি তাদের শাস্তির মধ্যে ছেড়ে রাখব, যেমন তারা দুনিয়ায় কিয়ামতের দিন আল্লাহর সঙ্গে সাক্ষাতের জন্য আমল ছেড়ে দিয়েছিল, আর যেমন তারা আল্লাহর আয়াত অস্বীকার করত। একটিই প্রতিফল, কারণ দুটি: অবহেলিত সাক্ষাৎ আর অস্বীকৃত আয়াত। আয়াত বলতে তাবারী বোঝান আল্লাহর সেইসব প্রমাণ, যা দিয়ে তিনি তাদের সামনে যুক্তি দাঁড় করিয়েছিলেন: নবী, রাসূল, কিতাব ইত্যাদি। ইয়াজহাদূন মানে, তাঁর ভাষায়, তারা এগুলোকে মিথ্যা বলত, কোনোটাই বিশ্বাস করত না। সা'দীও আয়াতটিকে এভাবেই দেখেন: আল্লাহর আয়াতে তাদের কুফরি আর নিজেদের দ্বীনকে তারা যা বানিয়েছিল, তারই প্রতিফল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Back in the Fire",
+          "bn": "আগুনে আটকে রাখা"
+        },
+        "p": [
+          {
+            "en": "Fa-al-yawma nansahum: so today We forget them. Ibn Kathir explains it as treating them as one who is forgotten, since nothing escapes Allah's knowledge and He forgets nothing, and the 7:50 article gives his verses for it. The early glosses read the verb as leaving, and those too are given there. At-Tabari carries two further wordings from Mujahid that sharpen the picture. In one chain (14755) Mujahid says: they are forgotten in the punishment. In another (14760) he says: nu'akhkhiruhum fi an-nar, We hold them back in the Fire. Al-Muyassar adds that Allah leaves them in a painful punishment.",
+            "bn": "ফাল-ইয়াওমা নানসাহুম: কাজেই আজ আমি তাদের ভুলে যাব। ইবন কাসীর এর ব্যাখ্যা করেন এভাবে: তাদের সঙ্গে আচরণ করা হবে ভুলে যাওয়া লোকের মতো, কেননা আল্লাহর জ্ঞান থেকে কিছুই ফসকায় না, তিনি কিছুই ভোলেন না। এর পক্ষে তাঁর আনা আয়াতগুলো ৭:৫০ আয়াতের প্রবন্ধে আছে। প্রাচীন ব্যাখ্যাকারেরা ক্রিয়াটিকে ছেড়ে দেওয়া অর্থে পড়েন, সেগুলোও সেখানে এসেছে। তাবারী মুজাহিদ থেকে আরও দুটি ভাষ্য আনেন, যা ছবিটাকে আরও স্পষ্ট করে। একটি সূত্রে (১৪৭৫৫) মুজাহিদ বলেন: শাস্তির মধ্যে তাদের ভুলে থাকা হবে। আরেক সূত্রে (১৪৭৬০) বলেন: নু'আখখিরুহুম ফিন-নার, আমি তাদের আগুনে আটকে রাখব। মুয়াসসার যোগ করে, আল্লাহ তাদের ছেড়ে রাখবেন যন্ত্রণাদায়ক শাস্তিতে।"
+          },
+          {
+            "en": "What, then, had they forgotten? Al-Qurtubi says they left acting for the meeting and called it a lie. At-Tabari gives a bodily picture: they left working for the meeting of this Day and refused to prepare for it by tiring their bodies in obedience to Allah. The meeting asked for effort, and the ease close at hand was preferred. 32:14 has the same shape in the second person: taste it, because you forgot the meeting of this Day of yours; We have forgotten you. In at-Tabari's wording the forgetting that is punished was a refusal, not a lapse of memory.",
+            "bn": "তাহলে তারা কী ভুলেছিল? কুরতুবী বলেন, তারা সাক্ষাতের জন্য আমল ছেড়ে দিয়েছিল এবং তাকে মিথ্যা বলেছিল। তাবারী দেন শরীরের ছবি: তারা এ দিনের সাক্ষাতের জন্য আমল ছেড়ে দিয়েছিল, আর আল্লাহর আনুগত্যে শরীরকে ক্লান্ত করে তার প্রস্তুতি নিতে অস্বীকার করেছিল। সাক্ষাৎ চাইত পরিশ্রম, আর তারা বেছে নিয়েছিল হাতের কাছের আরাম। ৩২:১৪ আয়াতে একই গড়ন, সরাসরি সম্বোধনে: স্বাদ নাও, কারণ তোমরা তোমাদের এ দিনের সাক্ষাৎ ভুলে গিয়েছিলে; আমিও তোমাদের ভুলে গেছি। তাবারীর শব্দচয়নে যে ভুলে যাওয়ার শাস্তি হচ্ছে, তা স্মৃতিভ্রম নয়, প্রত্যাখ্যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Shortage of Proof",
+          "bn": "দলিলের কমতি ছিল না"
+        },
+        "p": [
+          {
+            "en": "Two commentators close the verse by saying what the denial was not. As-Sa'di writes that their denial did not come from any shortfall in Allah's signs and clear proofs. Al-Muyassar says they rejected Allah's proofs and demonstrations while knowing that they were true. Neither treats the problem as missing information. The Qur'an uses the same verb for the same state in 27:14, of those who saw Musa's signs: they rejected them, jahadu biha, while their own selves were certain of them, out of wrongdoing and arrogance. Juhud, in both places, is a refusal that knowledge did not prevent.",
+            "bn": "দুজন তাফসীরকার আয়াতের শেষ অংশে বলে দেন, এই অস্বীকার কী ছিল না। সা'দী লেখেন, তাদের অস্বীকার আল্লাহর আয়াত ও সুস্পষ্ট প্রমাণে কোনো ঘাটতির কারণে ছিল না। মুয়াসসার বলে, তারা আল্লাহর দলিল-প্রমাণ অস্বীকার করত, অথচ জানত সেগুলো সত্য। কেউই সমস্যাটিকে তথ্যের অভাব হিসেবে দেখেননি। একই অবস্থার জন্য কুরআন একই ক্রিয়া ব্যবহার করেছে ২৭:১৪ আয়াতে, যারা মূসা (আঃ)-এর নিদর্শন দেখেছিল তাদের সম্পর্কে: তারা জুলুম আর অহংকারবশে সেগুলো অস্বীকার করল, অথচ তাদের অন্তর সেগুলোর ব্যাপারে নিশ্চিত ছিল। দুই জায়গাতেই জুহুদ এমন এক প্রত্যাখ্যান, জ্ঞান যাকে ঠেকাতে পারেনি।"
+          },
+          {
+            "en": "As-Sa'di also describes the life behind the forgetting. On kama nasu he writes that it was as if they had been created only for this world, with no review and no recompense ahead of them. That is the posture the verse condemns: not a single act, but a whole life arranged as though nothing came after it. On hadith, the only one any fetched commentary attaches here is the narration in Sahih Muslim (2968) that Ibn Kathir cites, about Allah questioning a servant on the Day of Resurrection. It is quoted under 7:50 and is not repeated here.",
+            "bn": "ভুলে যাওয়ার পেছনের জীবনটাও সা'দী বর্ণনা করেন। কামা নাসূ প্রসঙ্গে তিনি লেখেন, তারা যেন শুধু দুনিয়ার জন্যই সৃষ্টি হয়েছিল, সামনে কোনো হিসাব-নিকাশ নেই, কোনো প্রতিদান নেই। আয়াত এই ভঙ্গিরই নিন্দা করে। এটা একটা কাজ নয়, পুরো একটা জীবন, যা সাজানো হয়েছে এমনভাবে যেন এরপর আর কিছু নেই। হাদীসের ক্ষেত্রে, এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কেবল একটি বর্ণনাই যুক্ত করেছে: সহীহ মুসলিমের (২৯৬৮) সেই হাদীস, যা ইবন কাসীর উল্লেখ করেন। হাদীসটি কিয়ামতের দিন এক বান্দাকে আল্লাহর জিজ্ঞাসাবাদ নিয়ে। ৭:৫০ আয়াতের প্রবন্ধে এটি উদ্ধৃত হয়েছে, এখানে পুনরাবৃত্তি করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Meeting Comes",
+          "bn": "সাক্ষাৎ আসার আগে"
+        },
+        "p": [
+          {
+            "en": "The verse describes people of the Fire as the text describes them, in the words spoken on that Day. It names no living person and no community, and it licenses nothing against anyone: no one may call another a person of the Fire because his practice looks light to them, or treat a neighbour's festival as proof of anything. Al-Baghawi's examples are customs of the days before Islam, reported here as his examples, not as a list to apply to anyone now. The verse is for the reader to hold up to himself.",
+            "bn": "আয়াতটি জাহান্নামিদের বর্ণনা দেয় ঠিক ততটুকুই, যতটুকু সেদিনের উচ্চারিত কথায় আছে। এতে কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের নাম নেই, আর কারও বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। কারও দ্বীনদারি হালকা মনে হলে তাকে জাহান্নামি বলার অধিকার কারও নেই। প্রতিবেশীর উৎসবকেও কোনো কিছুর প্রমাণ বানানো যায় না। বাগাভীর উদাহরণগুলো জাহিলি যুগের রীতিনীতি। এখানে সেগুলো তাঁর উদাহরণ হিসেবেই এসেছে, আজকের কারও উপর চাপানোর তালিকা হিসেবে নয়। আয়াতটি পাঠকের নিজের সামনে ধরার আয়না।"
+          },
+          {
+            "en": "Held that way, it asks what religion is in our own week: something that asks for effort, or something kept for comfort and occasion. At-Tabari's phrase about bodies tired in obedience gives one measure, in the prayer that breaks sleep, the fast that costs, the hand held back from what is not ours. As-Sa'di's phrase about the world's many callers gives another. Count the voices that reach us in a day, and then count how many of them speak of the meeting.",
+            "bn": "এভাবে ধরলে আয়াতটি জিজ্ঞেস করে, আমাদের সপ্তাহে দ্বীন আসলে কী: এমন কিছু যা পরিশ্রম চায়, নাকি আরাম আর উপলক্ষের জন্য তুলে রাখা কিছু। আনুগত্যে শরীর ক্লান্ত করা নিয়ে তাবারীর কথাটি একটি মাপকাঠি দেয়। ঘুম ভাঙানো নামাজ, কষ্টের রোজা, যা নিজের নয় তা থেকে হাত গুটিয়ে রাখা। দুনিয়ার অসংখ্য ডাক নিয়ে সা'দীর কথাটি দেয় আরেকটি মাপকাঠি। দিনে কত কণ্ঠ আমাদের কানে পৌঁছায়, গুনে দেখুন। তারপর গুনুন, তার কয়টি সেই সাক্ষাতের কথা বলে।"
+          },
+          {
+            "en": "The meeting of that Day has not yet come for anyone reading this, and the verse speaks of it in the past tense only for those already standing in it. Kama nasu is still, for us, a description and not a sentence. The reminder that 6:70 attaches to the same words is still being given, and 7:52 turns straight to the Book that was brought to them. What is left is to treat the religion as a command and the meeting as near.",
+            "bn": "যারা এ লেখা পড়ছেন, তাদের কারও জন্য সেদিনের সাক্ষাৎ এখনো আসেনি। আয়াত অতীত কালে কথা বলে কেবল তাদের সম্পর্কে, যারা ইতিমধ্যে সেখানে দাঁড়িয়ে। আমাদের জন্য কামা নাসূ এখনো একটি বর্ণনা, রায় নয়। একই শব্দের সঙ্গে ৬:৭০ আয়াত যে উপদেশ জুড়ে দিয়েছে, তা এখনো দেওয়া হচ্ছে। আর ৭:৫২ আয়াত সঙ্গে সঙ্গে ফিরে যায় সেই কিতাবের দিকে, যা তাদের কাছে আনা হয়েছিল। বাকি থাকে দ্বীনকে হুকুম হিসেবে নেওয়া আর সাক্ষাৎকে কাছে মনে করা।"
+          }
+        ]
+      }
+    ]
+  },
   "7:53": {
     "sections": [
       {
