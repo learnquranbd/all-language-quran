@@ -2247,6 +2247,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Believer Inside the Palace",
+          "bn": "প্রাসাদের ভেতরে এক মু'মিন"
+        },
+        "p": [
+          {
+            "en": "Fir'awn has said leave me to kill Musa (40:26), and Musa (AS) has answered by taking refuge in his Lord and theirs (40:27). Wa qala rajulun mu'minun min ali Fir'awna yaktumu imanahu: and a believing man from the family of Fir'awn, who was concealing his faith, said. In thirty-nine Arabic words the verse opens a speech that runs, with Fir'awn's interruptions, as far as 40:44, where the same man hands his affair over to Allah.",
+            "bn": "ফিরআউন বলেছে, আমাকে ছেড়ে দাও, আমি মূসাকে হত্যা করব (৪০:২৬)। মূসা (আঃ) জবাবে নিজের ও তাদের রবের আশ্রয় নিয়েছেন (৪০:২৭)। ওয়া কালা রাজুলুম মু'মিনুম মিন আলি ফিরআউনা ইয়াকতুমু ঈমানাহু: ফিরআউনের পরিবারের এক মু'মিন লোক, যে নিজের ঈমান গোপন রাখছিল, বলল। আরবিতে ৩৯টি শব্দের এই আয়াত দিয়ে একটি ভাষণ শুরু হয়। মাঝে মাঝে ফিরআউন বাধা দেয়, তবু ভাষণটি চলে ৪০:৪৪ পর্যন্ত, যেখানে এই লোকটিই নিজের বিষয় আল্লাহর হাতে সঁপে দেয়।"
+          },
+          {
+            "en": "Al-Muyassar catches the tone in a phrase: he spoke munkiran 'ala qawmihi, objecting to his own people. As-Sa'di describes him as a believer granted success, intelligent and resolute, who showed up the ugliness of what his people had resolved to do. Who he was is set out in the article on 40:30: whether a Copt or an Israelite, the names reported for him, and whether he is the man of 28:20. None of that is retold here, and no name is given.",
+            "bn": "মুয়াসসার এক কথায় তার সুরটা ধরেন: সে কথা বলেছিল মুনকিরান আলা কাওমিহি, নিজের জাতির কাজে আপত্তি জানিয়ে। সা'দী তাকে বর্ণনা করেন এমন মু'মিন হিসেবে, যাকে তাওফীক দেওয়া হয়েছিল, যে ছিল বুদ্ধিমান ও দৃঢ়চিত্ত। তার জাতি যা করার সংকল্প করেছিল, সে তার কদর্যতা খুলে দেখিয়েছিল। লোকটি কে ছিল, সে আলোচনা ৪০:৩০ আয়াতের প্রবন্ধে আছে: সে কিবতী ছিল নাকি ইসরাঈলী, তার কী কী নাম বর্ণিত হয়েছে, আর ২৮:২০ আয়াতের লোকটিই সে কি না। এখানে সেগুলো আবার বলা হচ্ছে না, কোনো নামও দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Places to Pause",
+          "bn": "কোথায় থামবেন, দুই মত"
+        },
+        "p": [
+          {
+            "en": "The verse's first puzzle is where the words min ali Fir'awn belong. At-Tabari ties the answer to recitation. On as-Suddi's view, that the man was of Fir'awn's own people, a reciter who wants to pause may rightly stop after min ali Fir'awn, because the statement is complete there. On the other view, that he was an Israelite hiding his faith from Fir'awn's family, the pause belongs after yaktumu imanahu, since min ali Fir'awn is then joined to the verb of hiding.",
+            "bn": "প্রথম প্রশ্ন: মিন আলি ফিরআউন কথাটা কোন শব্দের সঙ্গে যুক্ত? তাবারী এর উত্তর জুড়ে দেন তিলাওয়াতের সঙ্গে। সুদ্দীর মত হলো, লোকটি ফিরআউনের নিজের জাতিরই একজন। এই মত মানলে তিলাওয়াতকারী থামতে চাইলে মিন আলি ফিরআউন-এর পরে থামাই ঠিক, কারণ বক্তব্যটা সেখানে পূর্ণ হয়ে যায়। অন্য মত হলো, সে ছিল বনী ইসরাঈলের লোক, ঈমান লুকিয়ে রাখত ফিরআউনের পরিবারের কাছ থেকে। এই মতে থামতে হবে ইয়াকতুমু ঈমানাহু-র পরে, কারণ তখন মিন আলি ফিরআউন লুকানোর ক্রিয়াটির সঙ্গে জুড়ে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi gives the grammar behind the two pauses. For those who make the man a Copt, min hangs on an unstated description of him: a believing man belonging to the family of Fir'awn, that is, to his household and kin. For those who make him an Israelite, min hangs on the verb yaktumu, as its second object, and the words are read as if reordered: a believing man, concealing his faith from Fir'awn's family.",
+            "bn": "দুই জায়গায় থামার পেছনের ব্যাকরণটা দেন কুরতুবী। যাঁরা লোকটিকে কিবতী মনে করেন, তাঁদের মতে মিন যুক্ত হয়েছে লোকটির এক অনুক্ত বিশেষণের সঙ্গে। অর্থাৎ ফিরআউনের পরিবারের সঙ্গে সম্পর্কিত এক মু'মিন লোক, তার ঘরের ও আত্মীয়দের একজন। যাঁরা তাকে ইসরাঈলী মনে করেন, তাঁদের মতে মিন যুক্ত ইয়াকতুমু ক্রিয়ার সঙ্গে, তার দ্বিতীয় কর্ম হিসেবে। তখন শব্দগুলো আগে-পিছে করে পড়তে হয়: এক মু'মিন লোক, যে ফিরআউনের পরিবারের কাছ থেকে নিজের ঈমান লুকিয়ে রাখছিল।"
+          },
+          {
+            "en": "Al-Qurtubi then records al-Qushayri's objection to the Israelite reading. It is far-fetched, al-Qushayri says, because Arabic says katamahu amra kadha, he hid such a matter from him, and does not say katama minhu. He cites wa la yaktumuna Allaha hadithan (4:42), where the verb takes Allah directly, with no min. The passage adds that Fir'awn would not have put up with such words from an Israelite.",
+            "bn": "এরপর কুরতুবী ইসরাঈলী মতের বিরুদ্ধে কুশাইরীর আপত্তি উল্লেখ করেন। কুশাইরী বলেন, এ মত দূরবর্তী। কারণ আরবিতে বলা হয় কাতামাহু আমরা কাযা, অর্থাৎ অমুক বিষয় তার কাছ থেকে গোপন রাখল। কাতামা মিনহু বলা হয় না। প্রমাণ হিসেবে তিনি আনেন ওয়া লা ইয়াকতুমূনাল্লাহা হাদীসা (৪:৪২)। সেখানে ক্রিয়াটি মিন ছাড়াই সরাসরি আল্লাহকে কর্ম হিসেবে নিয়েছে। একই আলোচনায় আরও বলা হয়েছে, বনী ইসরাঈলের কারও মুখে এমন কথা ফিরআউন সহ্য করত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Allah, Kept From Them",
+          "bn": "আল্লাহকে বলা, মানুষের কাছে গোপন"
+        },
+        "p": [
+          {
+            "en": "Yaktumu imanahu: concealing his faith. On these words al-Qurtubi quotes the qadi Abu Bakr ibn al-'Arabi. Ibn al-'Arabi recalls that Malik held a man bound by a divorce he intends in his heart, just as a person can be a believer or a disbeliever in the heart, so that the heart becomes the axis of faith. That is so, Ibn al-'Arabi says, but not without qualification. Intending disbelief in the heart makes a person a disbeliever even unspoken; intending faith makes no one a believer until the tongue says it.",
+            "bn": "ইয়াকতুমু ঈমানাহু: নিজের ঈমান গোপন রাখছিল। এ কথার আলোচনায় কুরতুবী কাজী আবু বকর ইবনুল আরাবীর বক্তব্য উদ্ধৃত করেন। ইবনুল আরাবী মনে করিয়ে দেন, ইমাম মালিকের মত ছিল: কেউ মনে মনে স্ত্রীকে তালাক দেওয়ার নিয়ত করলে সে তালাক তার উপর বর্তায়, যেমন মানুষ অন্তরে মু'মিন হয়, অন্তরে কাফিরও হয়। এভাবে অন্তরই হয়ে দাঁড়ায় ঈমানের কেন্দ্র। ইবনুল আরাবী বলেন, কথাটা ঠিক, তবে শর্তহীনভাবে নয়। অন্তরে কুফরের নিয়ত করলে মুখে না বললেও মানুষ কাফির হয়ে যায়। কিন্তু অন্তরে ঈমানের নিয়ত করলেই কেউ মু'মিন হয় না, যতক্ষণ না জিহ্বা তা উচ্চারণ করে।"
+          },
+          {
+            "en": "Caution and fear, Ibn al-'Arabi says, do not stop a person from saying his faith with his tongue between himself and Allah; they stop only others from hearing it. Others' hearing is no condition for the faith itself to be valid; it is required so that people keep their hands off his life and property. Ma'arif al-Qur'an follows him and names al-Qurtubi: the verbal declaration is a condition, but not before the public, whose knowing serves only so that others can deal with the person as a Muslim.",
+            "bn": "ইবনুল আরাবী বলেন, সতর্কতা আর ভয় মানুষকে নিজের ও আল্লাহর মাঝে মুখে ঈমানের কথা বলা থেকে আটকায় না। আটকায় কেবল অন্যকে তা শোনানো থেকে। ঈমান সহীহ হওয়ার জন্য অন্যের শোনা শর্ত নয়। অন্যের শোনা দরকার এজন্য, যাতে লোকে তার জান-মালে হাত না দেয়। মাআরিফুল কুরআন কুরতুবীর নাম নিয়ে এই মতই অনুসরণ করে। মুখে ঘোষণা দেওয়া শর্ত, তবে মানুষের সামনে নয়। মানুষ জানলে লাভ শুধু এটুকু যে, অন্যরা তার সঙ্গে মুসলিমের মতো আচরণ করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Condemned for Naming His Lord",
+          "bn": "রবের নাম নেওয়াই অপরাধ"
+        },
+        "p": [
+          {
+            "en": "A-taqtuluna rajulan an yaqula rabbiya-llah: will you kill a man because he says, my Lord is Allah? At-Tabari and al-Qurtubi both read an as li-an, for his saying, and place it in the accusative; al-Qurtubi gives the reason, that the preposition has been dropped. As-Sa'di draws it out: how can you count his killing lawful, when this is his whole offence and crime, that he says my Lord is Allah? Al-Muyassar asks the same about a man who has no crime in your eyes but these words.",
+            "bn": "আ তাকতুলূনা রাজুলান আন ইয়াকূলা রাব্বিয়াল্লাহ: তোমরা কি একজন মানুষকে এজন্য হত্যা করবে যে, সে বলে, আমার রব আল্লাহ? তাবারী ও কুরতুবী দুজনেই আন শব্দটিকে পড়েন লি-আন অর্থে, অর্থাৎ তার এ কথা বলার কারণে। দুজনেই একে যবরযুক্ত অবস্থানে রাখেন, আর কুরতুবী কারণটাও বলেন: মাঝখানের অব্যয়টি বাদ পড়েছে। সা'দী কথাটা খুলে বলেন: তার গোটা দোষ আর অপরাধ তো এটুকুই যে, সে বলে আমার রব আল্লাহ। তাহলে তাকে হত্যা করা তোমরা কীভাবে বৈধ মনে করো? মুয়াসসারও একই প্রশ্ন তোলেন এমন মানুষ সম্পর্কে, তোমাদের চোখে এই কথাটুকু ছাড়া যার আর কোনো অপরাধ নেই।"
+          },
+          {
+            "en": "Wa qad ja'akum bil-bayyinati min rabbikum: when he has brought you clear proofs from your Lord. At-Tabari, through Ibn Ishaq, names them as his staff and his hand; al-Qurtubi takes them as the nine signs. For as-Sa'di, Musa's claim was not bare words; his proof had become so well known among them that young and old knew it. You should first have met his proof with a proof, he says, before asking whether killing him was lawful. With his proof standing, between you and that question lie wastes that would break the necks of the riding camels.",
+            "bn": "ওয়া কাদ জাআকুম বিল বাইয়িনাতি মির রাব্বিকুম: অথচ সে তোমাদের রবের কাছ থেকে তোমাদের কাছে স্পষ্ট প্রমাণ নিয়ে এসেছে। তাবারী ইবন ইসহাকের সূত্রে এগুলোকে চিহ্নিত করেন তাঁর লাঠি আর হাত হিসেবে। কুরতুবীর মতে এগুলো নয়টি নিদর্শন। সা'দী বলেন, মূসা (আঃ)-এর দাবি নিছক মুখের কথা ছিল না। তাঁর প্রমাণ তাদের মধ্যে এত প্রসিদ্ধ হয়ে গিয়েছিল যে, ছোট-বড় সবাই তা জানত। তাঁর কথায়, তাঁকে হত্যা বৈধ কি না, সে প্রশ্ন তোলার আগে তোমাদের উচিত ছিল প্রমাণের জবাব প্রমাণ দিয়ে দেওয়া। তাঁর প্রমাণ যখন অটুট দাঁড়িয়ে আছে, তখন তোমাদের আর সেই প্রশ্নের মাঝে এমন মরুপ্রান্তর, যা পার হতে গিয়ে বাহনের উটের ঘাড় ভেঙে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Meeting Them on Their Ground",
+          "bn": "তাদের জায়গায় নেমে এসে যুক্তি"
+        },
+        "p": [
+          {
+            "en": "Wa in yaku kadhiban fa-'alayhi kadhibuhu: and if he is lying, his lie is upon him. Al-Qurtubi shuts the door on reading doubt into it. The words did not come from any doubt in the man about Musa's mission and truthfulness, he says, but from gentleness, to make them hold back and to bring them down from harming him. As-Sa'di calls it an argument from reason that convinces on either assumption: whichever way it falls, killing Musa is folly. The Qur'an itself has called what Musa (AS) brought the truth from Us (40:25).",
+            "bn": "ওয়া ইন ইয়াকু কাযিবান ফাআলাইহি কাযিবুহু: সে যদি মিথ্যাবাদী হয়, তবে তার মিথ্যার দায় তার উপর। এখানে সংশয় খোঁজার পথ কুরতুবী বন্ধ করে দেন। তিনি বলেন, মূসা (আঃ)-এর রিসালাত বা সত্যবাদিতা নিয়ে লোকটির মনে কোনো সন্দেহ থেকে কথাটা আসেনি। এসেছে কোমলতা থেকে, যাতে তারা হাত গুটিয়ে নেয় আর তাঁকে কষ্ট দেওয়া থেকে নেমে আসে। সা'দী একে বলেন বুদ্ধির এমন যুক্তি, যা যেকোনো অনুমানেই মানুষকে মানিয়ে নেয়। যেদিকেই গড়াক, মূসাকে হত্যা করা নির্বুদ্ধিতা। কুরআন নিজেই মূসা (আঃ)-এর আনা বার্তাকে বলেছে আমার কাছ থেকে আসা সত্য (৪০:২৫)।"
+          },
+          {
+            "en": "Ibn Kathir says the man came down to their level in the address. If his message has not become clear to you, he paraphrases, good sense says leave him alone; if he lies, Allah will repay him, and if he is truthful and you harm him, some of what he warns of will strike you. Ibn Kathir sets beside it Musa's own request to be left alone (44:17 to 44:21), and the Prophet's ﷺ request that Quraysh not harm him, reading 42:23 so; on this, he says, the truce of al-Hudaybiya was made.",
+            "bn": "ইবন কাসীর বলেন, লোকটি কথা বলার সময় তাদের স্তরে নেমে এসেছিল। তাঁর ব্যাখ্যায় কথাটা এমন: তাঁর আনা বার্তা যদি তোমাদের কাছে স্পষ্ট না-ও হয়ে থাকে, তবু বুদ্ধি বলে তাঁকে তাঁর মতো থাকতে দাও। তিনি মিথ্যা বললে আল্লাহ তার প্রতিফল দেবেন। আর সত্য বললে, অথচ তোমরা তাঁকে কষ্ট দিলে, তিনি যে বিপদের কথা বলছেন তার কিছু তোমাদের উপর আসবে। পাশে ইবন কাসীর রাখেন মূসা (আঃ)-এর নিজের অনুরোধ, তাঁকে যেন ছেড়ে দেওয়া হয় (৪৪:১৭ থেকে ৪৪:২১)। আর রাখেন নবী ﷺ-এর অনুরোধ, কুরাইশ যেন তাঁকে কষ্ট না দেয়। ৪২:২৩ আয়াতকে তিনি এ অর্থেই পড়েন, আর বলেন, এর উপরই হুদায়বিয়ার সন্ধি হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some, or All, of It",
+          "bn": "কিছু, নাকি পুরোটাই"
+        },
+        "p": [
+          {
+            "en": "Yusibkum ba'du-lladhi ya'idukum: some of what he promises you will strike you. Why only some, when a prophet's warning is meant whole? Al-Qurtubi's first answer is plain: if no more than some of what he promises struck you, you would still perish. Abu 'Ubayda, as al-Qurtubi gives him, held that ba'd here means kull, all, and cited a line of Labid for the usage. Al-Baghawi gives the same view under the name Abu 'Ubayd: if you kill him while he is truthful, what he threatens will strike you.",
+            "bn": "ইউসিবকুম বা'দুল্লাযী ইয়াইদুকুম: সে তোমাদের যার প্রতিশ্রুতি দিচ্ছে, তার কিছু তোমাদের উপর আসবে। নবীর সতর্কবাণী তো পুরোটাই সত্য, তাহলে শুধু কিছু কেন? কুরতুবীর প্রথম উত্তর সোজা: তার প্রতিশ্রুতির কিছু অংশও যদি তোমাদের উপর আসে, তাতেই তোমরা ধ্বংস হয়ে যাবে। কুরতুবীর বর্ণনায় আবু উবাইদার মত হলো, এখানে বা'দ মানে কুল্ল, অর্থাৎ সবটা। এ ব্যবহারের পক্ষে তিনি লাবীদের একটি পঙক্তি উদ্ধৃত করেন। বাগাভী একই মত আনেন আবু উবাইদের নামে: সে সত্যবাদী হওয়া অবস্থায় যদি তোমরা তাকে হত্যা করো, তাহলে সে যে শাস্তির ভয় দেখাচ্ছে, তা তোমাদের উপর আসবে।"
+          },
+          {
+            "en": "Al-Baghawi records two more views. Al-Layth held that ba'd is a connective, sila: what he promises you will strike you. The scholars of meaning, ahl al-ma'ani, kept the word and read it as debate: the least that follows from his being truthful is that some of what he promises strikes you, and some of it is enough to ruin you, so the part is named to require the whole. Al-Qurtubi adds al-Mawardi: ba'd can stand for kull out of gentleness in address, and he cites a line of verse.",
+            "bn": "বাগাভী আরও দুটি মত উল্লেখ করেন। লাইসের মতে বা'দ এখানে সিলা, অর্থাৎ বাড়তি সংযোগ-শব্দ: সে যার প্রতিশ্রুতি দিচ্ছে, তা-ই তোমাদের উপর আসবে। আহলুল মাআনী, অর্থবিদ আলেমরা শব্দটিকে রেখে দেন, আর একে পড়েন বিতর্কের ভঙ্গি হিসেবে। সে সত্যবাদী হলে অন্তত এটুকু তো হবেই যে, তার প্রতিশ্রুতির কিছু তোমাদের উপর আসবে, আর সেই কিছুতেই তোমাদের সর্বনাশ। তাই অংশের কথা বলে পুরোটাকে অবধারিত করা হয়েছে। কুরতুবী যোগ করেন মাওয়ারদীর মত: সম্বোধনে কোমলতার জন্য বা'দ কখনো কুল্ল-এর জায়গায় বসে। এর পক্ষে তিনি একটি কবিতার পঙক্তি আনেন।"
+          },
+          {
+            "en": "Others in al-Qurtubi keep ba'd as a part. The warning named several kinds of punishment, each fatal, so one kind would be enough; or Musa (AS) had promised them punishment in this world or the next, so one of the two is meant; or the worldly punishment is part of the threat, with the next world's to follow; or he had promised punishment for disbelief and reward for faith, so deniers meet only the first. As-Sa'di names the part outright: it is the punishment of this world. None is settled here.",
+            "bn": "কুরতুবীর উদ্ধৃত আরও কিছু মতে বা'দ অংশ অর্থেই থাকে। কারও মতে, সতর্কবাণীতে কয়েক রকম শাস্তির কথা ছিল, প্রতিটিই ধ্বংসাত্মক, তাই একটি রকমই যথেষ্ট। কারও মতে, মূসা (আঃ) তাদের দুনিয়ার শাস্তি অথবা আখিরাতের শাস্তির কথা বলেছিলেন, তাই দুটির একটি বোঝানো হয়েছে। কারও মতে, দুনিয়ার শাস্তি হুমকির একটি অংশ, আখিরাতের শাস্তি তার পরে আসবে। আবার কারও মতে, তিনি কুফরের জন্য শাস্তি আর ঈমানের জন্য পুরস্কারের প্রতিশ্রুতি দিয়েছিলেন, তাই অস্বীকারকারীরা পাবে কেবল প্রথমটি। সা'দী অংশটির নাম সরাসরি বলেন: তা দুনিয়ার শাস্তি। এখানে কোনোটিকেই চূড়ান্ত করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Excess, Whose Lie",
+          "bn": "সীমালঙ্ঘন আর মিথ্যা কার"
+        },
+        "p": [
+          {
+            "en": "Inna-llaha la yahdi man huwa musrifun kadhdhab: Allah does not guide whoever transgresses and lies. Al-Qurtubi gives two readings. On the first it points to Musa (AS) and is the believer's argument: a man who wronged himself by excess and lied against his Lord would not be guided. On the second it points to Fir'awn, excessive in obstinacy and lying in his claim, and the words are Allah's. Ibn Kathir takes the first way: a liar's affairs would be in disarray, yet Musa's way is straight, so Allah has guided him.",
+            "bn": "ইন্নাল্লাহা লা ইয়াহদী মান হুয়া মুসরিফুন কাযযাব: যে সীমালঙ্ঘন করে আর মিথ্যা বলে, আল্লাহ তাকে হিদায়াত দেন না। কুরতুবী দুটি ব্যাখ্যা দেন। প্রথম ব্যাখ্যায় ইঙ্গিত মূসা (আঃ)-এর দিকে, আর কথাটা মু'মিন লোকটির যুক্তি: যে বাড়াবাড়ি করে নিজের উপর জুলুম করে আর রবের নামে মিথ্যা বলে, সে হিদায়াত পেত না। দ্বিতীয় ব্যাখ্যায় ইঙ্গিত ফিরআউনের দিকে, যে জেদে সীমা ছাড়িয়েছে আর দাবিতে মিথ্যা বলেছে। তখন কথাটা আল্লাহর নিজের। ইবন কাসীর প্রথম পথ ধরেন: মিথ্যাবাদীর কাজকর্ম এলোমেলো হয়ে পড়ত, অথচ মূসার পথ সোজা, অর্থাৎ আল্লাহই তাঁকে পথ দেখিয়েছেন।"
+          },
+          {
+            "en": "What is the excess? At-Tabari reports a difference. Qatada said an idolater, who went beyond bounds against himself by shirk, and al-Baghawi glosses musrif the same way. As-Suddi said the man of blood. At-Tabari will not choose between them: the believer spoke in general terms, shirk is excess and shedding blood without right is excess, and both were joined in Fir'awn, so the word covers both. Read that way, the sentence that defends Musa (AS) also fits the king who wanted him dead.",
+            "bn": "বাড়াবাড়িটা কী? তাবারী মতভেদ উল্লেখ করেন। কাতাদা বলেছেন, মুশরিক, যে শিরক করে নিজের উপর সীমা ছাড়িয়েছে। বাগাভীও মুসরিফের অর্থ করেন মুশরিক। সুদ্দী বলেছেন, রক্তপাতকারী। তাবারী এর কোনো একটিকে বেছে নেন না। তাঁর কথা: মু'মিন লোকটি কথাটা বলেছিল ব্যাপক অর্থে। শিরকও বাড়াবাড়ি, অন্যায়ভাবে রক্ত ঝরানোও বাড়াবাড়ি, আর ফিরআউনের মধ্যে দুটোই একসঙ্গে ছিল। তাই শব্দটি দুটোকেই শামিল করে। এভাবে পড়লে যে বাক্য মূসা (আঃ)-এর পক্ষে যুক্তি দেয়, সেটাই আবার খাপ খায় সেই রাজার উপর, যে তাঁর মৃত্যু চেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Bakr at the Ka'ba",
+          "bn": "কাবার আঙিনায় আবু বকর (রাঃ)"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari's Sahih (4815) reads: 'Narrated `Urwa bin Az-Zubair: I asked `Abdullah bin `Amr bin Al-`As to inform me of the worst thing the pagans had done to Allah's Apostle. He said: \"While Allah's Messenger (ﷺ) was praying in the courtyard of the Ka`ba, `Uqba bin Abi Mu'ait came and seized Allah's Messenger (ﷺ) by the shoulder and twisted his garment round his neck and throttled him severely. Abu Bakr came and seized `Uqba's shoulder and threw him away from Allah's Apostle and said, \"Would you kill a man because he says: 'My Lord is Allah,' and has come to you with clear Signs from your Lord?\" (40.28)'",
+            "bn": "সহীহ বুখারীতে (৪৮১৫) আছে: উরওয়া ইবনুয যুবাইর বলেন, আমি আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ)-কে বললাম, মুশরিকরা আল্লাহর রাসূল ﷺ-এর সঙ্গে সবচেয়ে কঠোর যে আচরণ করেছিল, তা আমাকে বলুন। তিনি বললেন, রাসূলুল্লাহ ﷺ কাবার আঙিনায় সালাত আদায় করছিলেন। এমন সময় উকবা ইবন আবী মুআইত এগিয়ে এসে রাসূলুল্লাহ ﷺ-এর কাঁধ ধরল, তাঁর কাপড় তাঁর গলায় পেঁচিয়ে খুব জোরে শ্বাসরোধ করল। তখন আবু বকর (রাঃ) এগিয়ে এসে তার কাঁধ ধরে তাকে রাসূলুল্লাহ ﷺ-এর কাছ থেকে সরিয়ে দিলেন এবং বললেন: তোমরা কি একজন মানুষকে এজন্য হত্যা করবে যে, সে বলে আমার রব আল্লাহ, অথচ সে তোমাদের রবের কাছ থেকে তোমাদের কাছে স্পষ্ট প্রমাণ নিয়ে এসেছে? (৪০.২৮) (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "So the verse was heard again, on another man's lips. Al-Baghawi brings the report with his own chain through al-Bukhari, and Ibn Kathir notes that al-Bukhari alone has it from al-Awza'i. Ibn Kathir adds a version through Ibn Abi Hatim, which he says an-Nasa'i also has, told from 'Amr ibn al-'As, and he cites, naming no collection, a hadith on speaking out before a tyrant. Neither was confirmed on a page fetched for this article, so both are mentioned only.",
+            "bn": "এভাবে আয়াতটি আবার শোনা গেল আরেকজনের মুখে। বাগাভী বর্ণনাটি আনেন বুখারী পর্যন্ত পৌঁছানো নিজের সনদে। ইবন কাসীর জানান, আওযায়ীর সূত্রে এটি শুধু বুখারীই এনেছেন। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আরেকটি ভাষ্যও আনেন, যা তাঁর কথায় নাসাঈতেও আছে, আর সেখানে ঘটনাটি বর্ণিত আমর ইবনুল আস (রাঃ)-এর মুখে। জালিম শাসকের সামনে মুখ খোলা নিয়ে একটি হাদীসও তিনি উল্লেখ করেন, কোনো গ্রন্থের নাম না নিয়ে। এ প্রবন্ধের জন্য সংগ্রহ করা কোনো পাতায় এ দুটির কোনোটি যাচাই করা যায়নি। তাই শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi relays more, also mentioned only: a saying attributed to the Prophet ﷺ, with no chain, about the siddiqun, which touches this man and the man of 36:20; and reports from al-Hakim at-Tirmidhi's Nawadir al-Usul, from 'Ali and Asma' (RA), about Abu Bakr's stand. On 'Ali's report al-Qurtubi makes his own point. The concealing belongs to the man's beginning, he says, for the Qur'an states plainly that he showed his faith when they set out to kill Musa (AS).",
+            "bn": "কুরতুবী আরও কিছু বর্ণনা আনেন, সেগুলোও শুধু উল্লেখ করা হলো। একটি হলো নবী ﷺ-এর নামে বর্ণিত, সনদহীন একটি কথা, সিদ্দীকদের নিয়ে, যা এই লোকটি আর ৩৬:২০ আয়াতের লোকটিকে ছুঁয়ে যায়। আর আছে হাকীম তিরমিযীর নাওয়াদিরুল উসূল থেকে আলী (রাঃ) ও আসমা (রাঃ)-এর বর্ণনা, আবু বকর (রাঃ)-এর সেই অবস্থান নিয়ে। আলী (রাঃ)-এর বর্ণনা প্রসঙ্গে কুরতুবী নিজের একটি কথা বলেন। তাঁর মতে গোপন রাখার ব্যাপারটি লোকটির শুরুর দিকের। কারণ কুরআন স্পষ্ট জানায়, তারা যখন মূসা (আঃ)-কে হত্যা করতে উদ্যত হলো, তখন সে নিজের ঈমান প্রকাশ করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plea, Not a Pretext",
+          "bn": "এক আবেদন, কোনো ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: Fir'awn, his family and his court weighing whether to kill a prophet, and one man of their own objecting. It licenses nothing against any living person or community, and it casts no one today as Fir'awn or as his court. Whoever reads it as a verdict on others has taken from it something it does not contain.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা পাঠ বর্ণনা করে: ফিরআউন, তার পরিবার আর তার দরবার একজন নবীকে হত্যা করবে কি না ভাবছে, আর তাদেরই একজন আপত্তি তুলছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কাউকে ফিরআউন বা তার দরবারের ভূমিকায় বসানোর অধিকারও দেয় না। যে একে অন্যদের উপর রায় হিসেবে পড়ে, সে এ থেকে এমন কিছু নিয়েছে, যা এতে নেই।"
+          },
+          {
+            "en": "What the man offers the reader is a manner of speaking. He spoke where speaking was dangerous, and he spoke with a question, an appeal to reason and a way back for his hearers, not with a curse. The question for us is whether our words for the truth are brave enough to be said and gentle enough to be heard.",
+            "bn": "লোকটি পাঠকের সামনে রেখে যায় কথা বলার একটা ধরন। যেখানে মুখ খোলা বিপজ্জনক, সেখানেই সে মুখ খুলেছে। আর খুলেছে প্রশ্ন দিয়ে, বুদ্ধির কাছে আবেদন দিয়ে, শ্রোতাদের ফিরে আসার পথ খোলা রেখে, অভিশাপ দিয়ে নয়। আমাদের প্রশ্ন হলো, সত্যের পক্ষে আমাদের কথা কি এতটা সাহসী যে তা বলা হয়, আর এতটা কোমল যে তা শোনা হয়?"
+          }
+        ]
+      }
+    ]
+  },
   "40:30": {
     "sections": [
       {

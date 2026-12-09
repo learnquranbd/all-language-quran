@@ -53089,6 +53089,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Test every call by asking whether it could answer you in this world or the next. Your return, like everyone's, is to Allah, so stay within His limits.",
     "lessonBn": "প্রতিটি ডাককে এই প্রশ্নে যাচাই করুন: দুনিয়ায় বা আখিরাতে সে কি আপনার ডাকে সাড়া দিতে পারবে? সবার মতো আপনার ফেরাও আল্লাহর কাছে, তাই তাঁর সীমার ভেতরে থাকুন।"
+  },
+  "40:28": {
+    "reflectionEn": "The king has asked to be left to kill Musa, and the court is silent. Then a man of Fir'awn's own family, who had kept his faith hidden, speaks up. He does not shout or threaten. He asks: will you kill a man for saying, my Lord is Allah, when he has brought you clear proofs from your Lord? Then he gives them a way to step back without losing face: if he lies, the lie is his to carry; if he is truthful, some of what he warns of will reach you. He was not in doubt; he met them where they stood. When a truth is in danger in the room I am in, do I find words for it, and are they words people can hear?",
+    "reflectionBn": "রাজা চেয়েছে, তাকে যেন মূসাকে হত্যা করতে দেওয়া হয়। দরবারে কেউ টুঁ শব্দ করে না। তখন মুখ খোলে ফিরআউনের নিজের পরিবারের এক লোক, যে এতদিন ঈমান লুকিয়ে রেখেছিল। সে চিৎকার করে না, হুমকিও দেয় না। সে শুধু প্রশ্ন করে: একজন মানুষ বলছে আমার রব আল্লাহ, আর তোমাদের রবের কাছ থেকে স্পষ্ট প্রমাণও এনেছে, এজন্যই কি তোমরা তাকে মেরে ফেলবে? তারপর সে তাদের সামনে সম্মান বাঁচিয়ে পিছিয়ে আসার একটা পথ খুলে দেয়। সে মিথ্যা বললে সে মিথ্যার বোঝা তার নিজের। আর সত্য বললে সে যে বিপদের কথা বলছে, তার কিছু না কিছু তোমাদের উপর আসবেই। লোকটির মনে কোনো সংশয় ছিল না। সে তাদের অবস্থানে দাঁড়িয়ে কথা বলেছে। যে ঘরে আমি আছি, সেখানে কোনো সত্য বিপদে পড়লে আমি কি তার পক্ষে কথা খুঁজে পাই? আর সে কথা কি এমন, যা মানুষ কান পেতে শুনতে পারে?",
+    "pointsEn": [
+      "When something true is mocked or threatened in a room I am in, do I stay silent because it is easier, or do I find a word for it?",
+      "When I argue, am I trying to win, or to give the other side a way to step back from a wrong?",
+      "Has someone near me been treated unjustly for their faith or their honesty while I said nothing, because speaking seemed too costly?",
+      "Is my faith only a private conviction, or have I said it plainly, at least between myself and Allah?",
+      "When I warn someone, do I choose words they can still hear, or words that only prove me right?"
+    ],
+    "pointsBn": [
+      "যে ঘরে আমি আছি, সেখানে কোনো সত্যকে উপহাস করা হলে বা হুমকি দেওয়া হলে আমি কি সহজ বলে চুপ থাকি, নাকি তার পক্ষে একটা কথা খুঁজে বের করি?",
+      "তর্কের সময় আমি কি জিততে চাই, নাকি অন্য পক্ষকে অন্যায় থেকে সরে আসার একটা পথ দিতে চাই?",
+      "আমার আশপাশে কেউ কি তার ঈমান বা সততার কারণে অন্যায়ের শিকার হয়েছে, আর মুখ খোলার দাম বেশি মনে হওয়ায় আমি চুপ করে ছিলাম?",
+      "আমার ঈমান কি কেবল মনের ভেতরের বিশ্বাস, নাকি অন্তত আমার আর আল্লাহর মাঝে আমি তা মুখে স্পষ্ট করে বলেছি?",
+      "কাউকে সতর্ক করার সময় আমি কি এমন কথা বাছি যা সে শুনতে পারে, নাকি এমন কথা যা শুধু আমাকেই সঠিক প্রমাণ করে?"
+    ],
+    "lessonEn": "When the truth is threatened where you stand, speak for it, and argue with reason and gentleness so that others are given a way to step back from wrong.",
+    "lessonBn": "আপনি যেখানে আছেন সেখানে সত্য হুমকির মুখে পড়লে তার পক্ষে কথা বলুন, আর যুক্তি ও কোমলতা দিয়ে বলুন, যাতে অন্যরা অন্যায় থেকে সরে আসার পথ পায়।"
   }
 };
 
