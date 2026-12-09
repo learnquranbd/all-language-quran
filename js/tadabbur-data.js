@@ -51449,6 +51449,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Refuse the pull away from Allah's command, follow His revelation, and lean the outcome on Him: He is enough as the One your affairs are entrusted to.",
     "lessonBn": "আল্লাহর আদেশ থেকে যা দূরে টানে তা প্রত্যাখ্যান করুন, তাঁর ওহি মেনে চলুন, আর ফলাফলের ভার তাঁর উপর ছেড়ে দিন। কাজের ভার নেওয়ার জন্য তিনিই যথেষ্ট।"
+  },
+  "33:15-16": {
+    "reflectionEn": "The siege has pressed in, and a party asks leave to go home. The verse reaches back past the fear to something they said in an easier season: they had promised Allah never to turn their backs. Then comes a sentence that outlives that hour: a promise made to Allah will be asked about. The next verse speaks to the fear underneath. Running does not move an appointed end, and whatever the run seems to win is only a little. I make promises to Allah too, mostly in calm, when the test feels far away. Which of them would still stand if the test came tonight? And what am I trying to outrun that was written long before I began to run?",
+    "reflectionBn": "অবরোধ চেপে বসেছে, আর একদল লোক বাড়ি ফেরার অনুমতি চাইছে। আয়াতটি তখন ভয় পেরিয়ে পিছিয়ে যায় আগের এক সহজ সময়ে। তারা আল্লাহকে কথা দিয়েছিল, কখনো পিঠ দেখাবে না। তারপর আসে এমন এক বাক্য, যা সেই মুহূর্ত পার হয়েও টিকে থাকে: আল্লাহকে দেওয়া কথার জবাবদিহি করতে হবে। পরের আয়াত হাত দেয় ভয়ের গোড়ায়। দৌড়ে পালালে নির্ধারিত সময় এক চুলও সরে না। আর পালিয়ে যা হাতে আসে বলে মনে হয়, তা সামান্যই। আমিও আল্লাহকে কথা দিই, বেশির ভাগই শান্ত সময়ে, যখন পরীক্ষাকে অনেক দূরের মনে হয়। আজ রাতেই পরীক্ষা এলে তার কোনটা টিকে থাকত? আর কোন জিনিস থেকে আমি পালাতে চাইছি, যা আমার দৌড় শুরুর অনেক আগেই লেখা হয়ে গেছে?",
+    "pointsEn": [
+      "Which promise did I make to Allah in an easy season that I have quietly let slip since the hard one arrived?",
+      "When I give Allah my word, do I remember that it will be asked about, or only that I meant it when I said it?",
+      "What am I trying to outrun, an illness, an age, a loss, that no amount of running can move?",
+      "If breaking my word bought me a little more time or comfort, what would that little actually be worth?",
+      "Before I promise Allah anything, do I ask myself whether I could keep it once it starts to cost me?"
+    ],
+    "pointsBn": [
+      "সহজ সময়ে আল্লাহকে দেওয়া কোন কথাটা কঠিন সময় আসার পর আমি চুপচাপ ছেড়ে দিয়েছি?",
+      "আল্লাহকে কথা দেওয়ার সময় আমি কি মনে রাখি যে এর হিসাব চাওয়া হবে, নাকি শুধু এটুকু মনে রাখি যে বলার সময় মন থেকেই বলেছিলাম?",
+      "অসুখ, বয়স, কোনো ক্ষতি: এমন কী থেকে আমি পালাতে চাইছি, যা কোনো দৌড়েই সরে না?",
+      "কথা ভেঙে যদি আরেকটু সময় বা আরাম মিলত, সেই সামান্যটুকুর আসল দাম কত হত?",
+      "আল্লাহকে কিছু কথা দেওয়ার আগে কি নিজেকে জিজ্ঞেস করি, দাম দিতে হলেও তা রাখতে পারব কি না?"
+    ],
+    "lessonEn": "Keep the promises you made to Allah in calm when fear arrives; each will be asked about, and no flight moves the appointed end or buys more than a little.",
+    "lessonBn": "শান্ত সময়ে আল্লাহকে যে কথা দিয়েছেন, ভয় এলেও তা রাখুন। প্রতিটি কথার হিসাব চাওয়া হবে। আর পালিয়ে নির্ধারিত সময় সরানো যায় না, সামান্যর বেশি কিছু কেনাও যায় না।"
   }
 };
 

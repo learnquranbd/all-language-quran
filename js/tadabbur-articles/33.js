@@ -1055,6 +1055,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:15-16": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Promise Older Than the Fear",
+          "bn": "ভয়ের চেয়ে পুরোনো অঙ্গীকার"
+        },
+        "p": [
+          {
+            "en": "These two verses sit inside the account of the Trench. In 33:13 a party had asked the Prophet ﷺ for leave, saying our houses lie exposed, and the Qur'an answered that they did not; that request has its own article. Then 33:14 presses further: had the city been entered upon them from all its sides and fitnah been demanded of them, they would have given it and lingered only briefly. The next sentence turns to their past.",
+            "bn": "আয়াত দুটি খন্দকের ঘটনার বর্ণনার ভেতরেই আছে। ৩৩:১৩ আয়াতে একদল লোক নবী ﷺ-এর কাছে অনুমতি চেয়েছিল, বলেছিল আমাদের ঘরগুলো অরক্ষিত। কুরআন জবাব দিয়েছিল, সেগুলো অরক্ষিত নয়। সেই অনুমতি চাওয়ার কাহিনি আলাদা প্রবন্ধে আছে। ৩৩:১৪ আয়াত আরও এক ধাপ এগোয়। শহরের চারদিক থেকে শত্রু ঢুকে পড়ে যদি তাদের কাছে ফিতনা দাবি করত, তারা তা দিয়েই দিত, দেরি করত সামান্যই। এরপরের বাক্য ফিরে তাকায় তাদের অতীতের দিকে।"
+          },
+          {
+            "en": "Wa-laqad kanu 'ahadu llaha min qablu: and they had already pledged to Allah before. Ibn Kathir reads the verse as a reminder: Allah reminds them of what they had pledged to Him before this fear. At-Tabari names the subject plainly. Those who were asking the Messenger ﷺ for leave to depart, saying our houses lie exposed, had pledged to Allah before that not to turn their backs to their enemy, and they did not keep their pledge. The verse sets a promise made in safety beside a request made in fear.",
+            "bn": "ওয়া লাকাদ কানূ আহাদুল্লাহা মিন কাবলু: অথচ তারা আগেই আল্লাহর সঙ্গে অঙ্গীকার করেছিল। ইবন কাসীর আয়াতটিকে পড়েন স্মরণ করিয়ে দেওয়া হিসেবে। এই ভয় আসার আগে তারা আল্লাহকে যে কথা দিয়েছিল, আল্লাহ তা তাদের মনে করিয়ে দিচ্ছেন। তাবারী কারা, সেটা সরাসরি বলে দেন। যারা রাসূল ﷺ-এর কাছে চলে যাওয়ার অনুমতি চাইছিল আর বলছিল আমাদের ঘর অরক্ষিত, তারাই এর আগে আল্লাহর কাছে অঙ্গীকার করেছিল যে শত্রুকে পিঠ দেখাবে না। সে অঙ্গীকার তারা রাখেনি। নিরাপদ সময়ের এক প্রতিশ্রুতিকে আয়াতটি দাঁড় করায় ভয়ের সময়ের এক আবদারের পাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Pledge Contained",
+          "bn": "অঙ্গীকারে কী ছিল"
+        },
+        "p": [
+          {
+            "en": "La yuwalluna l-adbar: they would not turn their backs. Al-Baghawi glosses it as not turning their backs on their enemy, that is, not breaking in rout. Ibn Kathir hears two promises in it: that they would not turn their backs, and would not flee from the advancing line. Al-Muyassar widens it: these men, he says, had pledged to Allah, at the hand of His Messenger, that they would not flee if they were present at war, and would not hang back when called to jihad. Then they betrayed their pledge.",
+            "bn": "লা ইউওয়াল্লূনাল আদবার: তারা পিঠ ফেরাবে না। বাগাভীর ব্যাখ্যায় এর মানে শত্রুর সামনে পিঠ না দেখানো, অর্থাৎ হেরে গিয়ে ছত্রভঙ্গ না হওয়া। ইবন কাসীর এর ভেতরে দুটি প্রতিশ্রুতি শোনেন: পিঠ ফেরাবে না, আর এগিয়ে আসা শত্রুসারি থেকে পালাবে না। মুয়াসসার পরিসরটা বড় করেন। তাঁর ভাষায় এরা আল্লাহর রাসূলের হাতে আল্লাহর কাছে অঙ্গীকার করেছিল: যুদ্ধে উপস্থিত থাকলে পালাবে না, জিহাদের ডাক এলে পিছিয়ে থাকবে না। তারপর তারা নিজেদের অঙ্গীকারের খেয়ানত করে।"
+          },
+          {
+            "en": "Min qablu, before, leaves the time open, and the commentators fill it in differently. Al-Baghawi and al-Muyassar say before the expedition of the Trench. Al-Qurtubi narrows the window: before the Trench and after Badr. Ibn Kathir measures it by a feeling rather than a date: before this fear. At-Tabari says only before that, meaning before they asked leave. Which window is right depends on who the pledgers were, and that is exactly where the reports part company.",
+            "bn": "মিন কাবলু, অর্থাৎ আগে। কতটা আগে, শব্দটি তা খোলা রাখে, আর তাফসীরকারেরা ফাঁকটা ভরেন নানাভাবে। বাগাভী ও মুয়াসসার বলেন, খন্দক অভিযানের আগে। কুরতুবী সময়টা আরও সরু করেন: খন্দকের আগে, বদরের পরে। ইবন কাসীর মাপেন তারিখ দিয়ে নয়, অনুভূতি দিয়ে: এই ভয়ের আগে। তাবারী শুধু বলেন, তার আগে, মানে অনুমতি চাওয়ার আগে। কোন সময়টা ঠিক, তা নির্ভর করে অঙ্গীকারকারীরা কারা ছিল তার উপর। আর ঠিক সেখানেই বর্ণনাগুলো আলাদা পথে চলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers to Who Pledged",
+          "bn": "কারা কথা দিয়েছিল, তিন জবাব"
+        },
+        "p": [
+          {
+            "en": "The first answer comes from Yazid ibn Ruman. At-Tabari relays it through Ibn Ishaq, and al-Qurtubi and al-Baghawi carry it as well: they were Banu Harithah, the clan who, together with Banu Salamah, had been on the point of losing heart on the day of Uhud. Al-Qurtubi and al-Baghawi add that when what came down about them came down, they pledged to Allah never to return to the like. At-Tabari's and al-Qurtubi's wording closes: so Allah reminded them of what they had given of themselves.",
+            "bn": "প্রথম জবাব ইয়াযীদ ইবন রূমানের। তাবারী তা আনেন ইবন ইসহাকের সূত্রে, কুরতুবী ও বাগাভীতেও তা আছে। এরা ছিল বনু হারিসা, যে গোত্র উহুদের দিন বনু সালামার সঙ্গে মিলে প্রায় সাহস হারিয়ে ফেলেছিল। কুরতুবী ও বাগাভী যোগ করেন, তাদের ব্যাপারে যা নাযিল হওয়ার তা যখন নাযিল হল, তারা আল্লাহর কাছে অঙ্গীকার করল, আর কখনো এমনটি করবে না। তাবারী ও কুরতুবীর পাঠ শেষ হয় এভাবে: তারা নিজেদের পক্ষ থেকে যে কথা দিয়েছিল, আল্লাহ তা তাদের মনে করিয়ে দিলেন।"
+          },
+          {
+            "en": "The second is Qatada's, found in at-Tabari, al-Qurtubi and al-Baghawi. There were people who had been absent from the battle of Badr. They saw the honour Allah had given the people of Badr and said: if Allah lets us witness a fight, we will surely fight. In at-Tabari's and al-Baghawi's wording, Allah then drove that fight to them, and at-Tabari adds: until it stood at the edge of Madinah.",
+            "bn": "দ্বিতীয় জবাব কাতাদার। তাবারী, কুরতুবী ও বাগাভী তিনজনই তা আনেন। কিছু লোক বদর যুদ্ধে অনুপস্থিত ছিল। বদরের লোকদের আল্লাহ যে সম্মান দিয়েছিলেন, তা দেখে তারা বলেছিল: আল্লাহ যদি আমাদের কোনো লড়াইয়ে হাজির করেন, আমরা অবশ্যই লড়ব। তাবারী ও বাগাভীর পাঠে আছে, আল্লাহ তখন সেই লড়াই তাদের কাছে টেনে আনলেন। তাবারী যোগ করেন, শেষে তা এসে দাঁড়াল মদীনার এক প্রান্তে।"
+          },
+          {
+            "en": "The third is from Muqatil and al-Kalbi, relayed by al-Qurtubi and al-Baghawi: they were the seventy men who pledged allegiance to the Prophet ﷺ on the night of al-'Aqabah. Both books carry with it, without a chain, an account of the terms he set that night; it is ungraded and is not quoted here. Al-Baghawi rejects the identification outright: this view is not acceptable, for the seventy at al-'Aqabah had no doubter among them, and no one who would say such words. The verse, he says, concerns people who pledged to fight and not flee, then broke it.",
+            "bn": "তৃতীয় জবাব মুকাতিল ও কালবীর, কুরতুবী ও বাগাভী তা উদ্ধৃত করেন। এরা ছিল সেই সত্তরজন, যারা আকাবার রাতে নবী ﷺ-এর হাতে বাইআত করেছিল। দুই গ্রন্থেই এর সঙ্গে সেই রাতে তাঁর দেওয়া শর্তের একটি বিবরণ আছে, কোনো সনদ ছাড়া। বিবরণটির কোনো মান নির্ণয় করা নেই, তাই এখানে উদ্ধৃত করা হল না। বাগাভী এই মত সরাসরি নাকচ করেন: এ মত গ্রহণযোগ্য নয়, কারণ আকাবার সত্তরজনের মধ্যে কোনো সন্দেহকারী ছিল না, এমন কথা বলার মতো কেউও ছিল না। তাঁর মতে আয়াতটি তাদের নিয়ে, যারা লড়াই করার আর না পালানোর অঙ্গীকার করে পরে তা ভেঙেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Label Kept in Its Book",
+          "bn": "প্রতিটি নাম তার নিজের গ্রন্থে"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs read for these two verses attaches a sound hadith to them, so who the pledgers were rests on these reports alone. Each label stays with its author. Al-Muyassar calls them these hypocrites, who had pledged at the hand of His Messenger before the Trench. At-Tabari keeps to the verse's own frame, those who asked leave saying our houses lie exposed, and adds, under the words it is mentioned, that the verse came down about Banu Harithah, for what they did at the Trench after what had come from them at Uhud.",
+            "bn": "এই দুই আয়াতের জন্য পড়া কোনো তাফসীরই আয়াত দুটির সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। তাই অঙ্গীকারকারীরা কারা ছিল, সে প্রশ্ন দাঁড়িয়ে আছে কেবল এই বর্ণনাগুলোর উপর। প্রতিটি বিশেষণ থাকে তার বক্তার নামে। মুয়াসসার তাদের বলেন 'এই মুনাফিকরা', যারা খন্দকের আগে আল্লাহর রাসূলের হাতে অঙ্গীকার করেছিল। তাবারী আয়াতের নিজের কাঠামোর ভেতরেই থাকেন: যারা আমাদের ঘর অরক্ষিত বলে অনুমতি চাইছিল। তারপর 'উল্লেখ করা হয়' বলে তিনি যোগ করেন, আয়াতটি নাযিল হয়েছিল বনু হারিসা সম্পর্কে, উহুদে তাদের যা ঘটেছিল তার পর খন্দকে তারা যা করেছিল সে কারণে।"
+          },
+          {
+            "en": "This article calls no named clan and no Companion a hypocrite. Yazid ibn Ruman's report itself points back to Uhud, and there the Qur'an, in 3:122, speaks of two parties among you who nearly lost heart, and closes the clause: and Allah was their protector. The article on 33:13 has already set the guard: a clan named in a report is not a verdict on every member of it. These two verses describe what a party did in one hour of one siege, and they license nothing against any living person or community, or against anyone's descendants.",
+            "bn": "এই প্রবন্ধ কোনো নাম নেওয়া গোত্রকে বা কোনো সাহাবীকে মুনাফিক বলে না। ইয়াযীদ ইবন রূমানের বর্ণনা নিজেই উহুদের দিকে ইঙ্গিত করে। আর সেখানে কুরআন, ৩:১২২ আয়াতে, তোমাদের মধ্যকার দুটি দলের কথা বলে, যারা প্রায় সাহস হারিয়ে ফেলেছিল, আর বাক্যটি শেষ করে এভাবে: আল্লাহ ছিলেন তাদের অভিভাবক। ৩৩:১৩ আয়াতের প্রবন্ধ আগেই এই সীমা টেনে দিয়েছে: কোনো বর্ণনায় একটি গোত্রের নাম এলে তা সেই গোত্রের প্রত্যেকের বিরুদ্ধে রায় নয়। এই দুই আয়াত একটি অবরোধের এক মুহূর্তে একটি দলের কাজের বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়, কিংবা কারও বংশধরের বিরুদ্ধে কিছু করার অনুমতি এগুলো দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pledge That Is Questioned",
+          "bn": "যে অঙ্গীকারের জবাব দিতে হবে"
+        },
+        "p": [
+          {
+            "en": "Wa-kana 'ahdu llahi mas'ula: and a pledge to Allah is ever asked about. Al-Qurtubi and al-Baghawi both supply the unspoken word, mas'ulan 'anhu, asked about: the pledge is what is questioned, and the one who gave it answers. At-Tabari says it in a clause: Allah asks it of whoever gave it from himself. Al-Muyassar joins the asking to the reckoning: Allah will hold them to account and ask them about that pledge, for a pledge to Allah is asked about and reckoned.",
+            "bn": "ওয়া কানা আহদুল্লাহি মাসঊলা: আর আল্লাহর সঙ্গে করা অঙ্গীকার সম্পর্কে জিজ্ঞাসা হবেই। কুরতুবী ও বাগাভী দুজনেই উহ্য শব্দটা জুড়ে দেন: মাসঊলান আনহু, যার সম্পর্কে জিজ্ঞেস করা হবে। প্রশ্ন হবে অঙ্গীকার নিয়ে, আর জবাব দেবে সে, যে তা দিয়েছিল। তাবারী একই কথা বলেন এক বাক্যে: যে নিজের পক্ষ থেকে এই কথা দিয়েছে, আল্লাহ তার কাছে তা চেয়ে নেবেন। মুয়াসসার জিজ্ঞাসার সঙ্গে হিসাবকে মিলিয়ে দেন। আল্লাহ তাদের হিসাব নেবেন, সেই অঙ্গীকার সম্পর্কে জিজ্ঞেস করবেন, কারণ আল্লাহর অঙ্গীকার নিয়ে প্রশ্ন হবে, হিসাবও হবে।"
+          },
+          {
+            "en": "Ibn Kathir adds certainty: Allah will ask them about that pledge, and it cannot be otherwise. Al-Qurtubi, in the line he relays from Muqatil and al-Kalbi, sets the asking on the Day of Resurrection. As-Sa'di carries it to the moment of the question itself: He will ask them about that pledge and find they have broken it, so what then do they think of their Lord? 17:34 closes on nearly the same words about every pledge. The reply to 33:15 comes in 33:23, with those who kept theirs.",
+            "bn": "ইবন কাসীর যোগ করেন নিশ্চয়তা: আল্লাহ তাদের সেই অঙ্গীকার সম্পর্কে জিজ্ঞেস করবেনই, অন্যথা হওয়ার নয়। কুরতুবী মুকাতিল ও কালবীর সূত্রে যে বর্ণনা আনেন, তাতে এই জিজ্ঞাসা কিয়ামতের দিন। সা'দী কথাটাকে নিয়ে যান ঠিক প্রশ্নের মুহূর্তে। তিনি তাদের সেই অঙ্গীকার সম্পর্কে জিজ্ঞেস করবেন, আর দেখবেন তারা তা ভেঙে ফেলেছে। তাহলে নিজেদের রব সম্পর্কে তাদের ধারণা কী? ১৭:৩৪ আয়াত প্রায় একই শব্দে শেষ হয়, সেখানে কথা সব অঙ্গীকার নিয়ে। ৩৩:১৫ আয়াতের জবাব আসে ৩৩:২৩ আয়াতে, যারা নিজেদের অঙ্গীকার রেখেছিল তাদের কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Flight That Profits Nothing",
+          "bn": "যে পালানো কোনো কাজে আসে না"
+        },
+        "p": [
+          {
+            "en": "Then the Prophet ﷺ is told what to say. At-Tabari names the audience: say, O Muhammad, to those who ask your leave to depart and say our houses lie exposed. Fleeing will not profit you if you flee from death or killing, he explains, because that, or whichever of the two Allah has written, will reach you in every case, whether you dislike it or love it. Al-Qurtubi and al-Baghawi give the reason in a line: whoever's term has come dies or is killed, so fleeing is of no use.",
+            "bn": "এরপর নবী ﷺ-কে বলে দেওয়া হয় কী বলতে হবে। তাবারী শ্রোতাদের চিনিয়ে দেন: হে মুহাম্মাদ, তাদের বলুন, যারা আপনার কাছ থেকে চলে যাওয়ার অনুমতি চায় আর বলে আমাদের ঘর অরক্ষিত। তাঁর ব্যাখ্যায়, মৃত্যু বা নিহত হওয়া থেকে পালালে পালানো কোনো কাজে আসবে না। কারণ এ দুটির যেটা আল্লাহ লিখে রেখেছেন, তা সব অবস্থায় তোমাদের কাছে পৌঁছাবে, তোমরা তা অপছন্দ কর বা পছন্দ কর। কুরতুবী ও বাগাভী কারণটা দেন এক কথায়: যার নির্ধারিত সময় এসে গেছে, সে হয় মারা যায়, নয় নিহত হয়। তাই পালিয়ে লাভ নেই।"
+          },
+          {
+            "en": "Ibn Kathir carries it further. Their flight, he says, neither delays their appointed terms nor lengthens their lives; it may even be the cause of their being taken sooner, and suddenly. Al-Muyassar addresses them directly, inside the verse's own setting: fleeing from the battle for fear of death or killing will not profit you, for it does not put off your terms. The same truth about appointed terms is drawn out under 4:78, 62:8 and 2:243, and is not repeated here.",
+            "bn": "ইবন কাসীর কথাটা আরও এগিয়ে নেন। তাঁর মতে এই পালানো তাদের নির্ধারিত সময় পিছিয়ে দেয় না, আয়ুও বাড়ায় না। বরং হয়তো সেটাই হয়ে দাঁড়ায় আগেভাগে, অতর্কিতে পাকড়াও হওয়ার কারণ। মুয়াসসার আয়াতের নিজের প্রেক্ষাপটেই তাদের সরাসরি সম্বোধন করেন: মৃত্যু বা নিহত হওয়ার ভয়ে রণক্ষেত্র থেকে পালানো তোমাদের কোনো উপকার করবে না, কারণ তা তোমাদের নির্ধারিত সময় পিছিয়ে দেয় না। নির্ধারিত সময়ের এই সত্য ৪:৭৮, ৬২:৮ ও ২:২৪৩ আয়াতের আলোচনায় বিস্তারিত এসেছে। এখানে তা আর দোহরানো হল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Every Means Gives Way",
+          "bn": "যখন সব উপায় ফুরিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the command as a reproach: say it to them, blaming their flight and telling them it gains them nothing. He then brings in the words of 3:154, that had they stayed in their houses, those for whom killing was written would have gone out to where they would lie; that verse has its own article. His freshest line follows. Means are of benefit when decree and qadar do not oppose them; when decree and qadar come, every means vanishes, and every device a person thought would save him comes to nothing.",
+            "bn": "সা'দী এই আদেশে তিরস্কার দেখেন: পালানোর জন্য দোষ ধরে তাদের বলুন, আর জানিয়ে দিন যে এতে তাদের কোনো লাভ নেই। তারপর তিনি ৩:১৫৪ আয়াতের কথাগুলো টেনে আনেন: তারা ঘরে থেকে গেলেও যাদের জন্য নিহত হওয়া লেখা ছিল, তারা নিজেরাই বেরিয়ে যেত সেই জায়গায়, যেখানে তারা লুটিয়ে পড়বে। সে আয়াতের আলাদা প্রবন্ধ আছে। এরপর আসে তাঁর সবচেয়ে তাজা কথা। উপায়-উপকরণ কাজে আসে, যতক্ষণ কাযা ও কদর তার বিপরীতে না দাঁড়ায়। কাযা ও কদর এসে গেলে সব উপায় মিলিয়ে যায়, আর মানুষ যে কৌশলকে বাঁচার পথ ভেবেছিল, তা অকেজো হয়ে পড়ে।"
+          },
+          {
+            "en": "The verse that follows, 33:17, closes the same door from the other side: say, who is it that can protect you from Allah if He intends for you an ill, or intends for you a mercy? And they will not find for themselves besides Allah any protector or any helper. Ibn Kathir's gloss is brief: they have no one but Allah to answer their cry. Those who ran imagined a shelter elsewhere; 33:17 says there is none.",
+            "bn": "পরের আয়াত ৩৩:১৭ অন্য দিক থেকে একই দরজা বন্ধ করে দেয়: বলুন, আল্লাহ যদি তোমাদের অকল্যাণ চান, কিংবা তোমাদের প্রতি রহমত চান, তবে তাঁর হাত থেকে কে তোমাদের রক্ষা করবে? আর তারা আল্লাহ ছাড়া নিজেদের জন্য কোনো অভিভাবক বা সাহায্যকারী পাবে না। ইবন কাসীরের ব্যাখ্যা ছোট: তাদের ডাকে সাড়া দেওয়ার মতো আল্লাহ ছাড়া আর কেউ নেই। যারা পালাচ্ছিল, তারা ভেবেছিল আশ্রয় অন্য কোথাও মিলবে। ৩৩:১৭ জানিয়ে দেয়, তেমন আশ্রয় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Long Is a Little",
+          "bn": "সামান্য মানে কতটুকু"
+        },
+        "p": [
+          {
+            "en": "Wa-idhan la tumatta'una illa qalila: and then you would be given enjoyment only a little. How little? At-Tabari relays ar-Rabi' ibn Khuthaym through several chains, all by way of Abu Razin: until their terms, in one wording; what lies between them and their terms, in another. Qatada, in at-Tabari, widens it: the whole of this world is little. Al-Baghawi joins the two: after the flight you enjoy only the span of your terms, and that is little. Al-Qurtubi adds a line: and all that is coming is near.",
+            "bn": "ওয়া ইযান লা তুমাত্তাঊনা ইল্লা কালীলা: আর তখন তোমাদের ভোগ করতে দেওয়া হবে সামান্যই। সামান্য মানে কতটুকু? তাবারী একাধিক সূত্রে, সবগুলোই আবু রাযীনের মাধ্যমে, রাবী' ইবন খুসাইমের কথা আনেন। এক পাঠে: তাদের নির্ধারিত সময় পর্যন্ত। আরেক পাঠে: তাদের আর তাদের নির্ধারিত সময়ের মাঝখানে যেটুকু। তাবারীতে কাতাদা পরিসরটা বড় করেন: গোটা দুনিয়াটাই সামান্য। বাগাভী দুই কথাকে মেলান: পালানোর পর তোমরা ভোগ করবে শুধু তোমাদের আয়ুর মেয়াদটুকু, আর তা সামান্য। কুরতুবী একটি বাক্য যোগ করেন: যা কিছু আসছে, তা কাছেই।"
+          },
+          {
+            "en": "Others measure the little against the Hereafter. Al-Muyassar: if you flee, you will enjoy this world only to the measure of your limited lives, a very short time beside the Hereafter. Ibn Kathir reads the little as the time after the flight and cites 4:77: the enjoyment of this world is little, and the Hereafter is better for whoever fears Allah. As-Sa'di weighs what the runner gains: an enjoyment not worth your flight, your leaving Allah's command, and your losing the everlasting enjoyment of unending bliss.",
+            "bn": "অন্যরা এই সামান্যকে মাপেন আখিরাতের পাশে রেখে। মুয়াসসার বলেন, পালালে তোমরা দুনিয়া ভোগ করবে শুধু তোমাদের সীমিত আয়ুর মাপে, আর আখিরাতের তুলনায় তা খুবই অল্প সময়। ইবন কাসীর সামান্যকে পড়েন পালানোর পরের সময় হিসেবে, আর উদ্ধৃত করেন ৪:৭৭: দুনিয়ার ভোগ সামান্য, আর যে তাকওয়া অবলম্বন করে তার জন্য আখিরাতই উত্তম। সা'দী ওজন করে দেখেন পলাতকের হাতে আসলে কী আসে। এমন এক ভোগ, যা তোমাদের পালানো, আল্লাহর আদেশ ছেড়ে দেওয়া আর অফুরন্ত নিয়ামতের চিরস্থায়ী ভোগ হাতছাড়া করার যোগ্য নয়।"
+          },
+          {
+            "en": "The small word idhan carries a point of grammar. Al-Qurtubi gives the rule: at the head of a sentence idhan puts the verb in the subjunctive, as in idhan ukrimaka; after waw or fa it may be left idle or made to govern. Here tumatta'una stays raised, and at-Tabari explains why: with the waw, idhan counts as if placed after the verb, as though it said, and if they fled they would enjoy only a little, then. Al-Qurtubi also records la yumatta'una, with ya, from Ya'qub al-Hadrami via as-Saji, and la tumatta'u in the subjunctive in some narrations.",
+            "bn": "ছোট্ট শব্দ ইযান এখানে ব্যাকরণের একটি প্রশ্ন তোলে। কুরতুবী নিয়মটা বলেন: বাক্যের শুরুতে বসলে ইযান পরের ক্রিয়াকে নসব দেয়, যেমন ইযান উকরিমাকা। আগে ওয়াও বা ফা থাকলে তাকে অকার্যকর রাখা যায়, আবার কার্যকরও করা যায়। এখানে তুমাত্তাঊনা রফা অবস্থায় আছে, আর তাবারী কারণ বলেন। ওয়াও থাকায় ইযান যেন ক্রিয়ার পরে বসেছে, যেন বলা হচ্ছে: আর পালালে তারা সামান্যই ভোগ করবে, তখন। কুরতুবী দুটি পাঠও জানান। সাজীর সূত্রে ইয়াকুব আল-হাদরামী থেকে ইয়া দিয়ে লা ইউমাত্তাঊনা, আর কিছু বর্ণনায় নসব অবস্থায় লা তুমাত্তাঊ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promises Made Far From Danger",
+          "bn": "বিপদ থেকে দূরে দেওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "The reader of these verses stands at no trench, and they give no ruling on battle for anyone today. What carries across is the shape of the moment. A promise is easy to make while the test is far off: a wish spoken after someone else's victory, in one report, or a resolve taken after one's own near failure, in another. The verse does not weigh how sincere the promise felt when it was made. It says only that the promise will be asked about.",
+            "bn": "এই আয়াতগুলোর পাঠক আজ কোনো পরিখার পাশে দাঁড়িয়ে নেই, আর আজকের কারও জন্য যুদ্ধ নিয়ে কোনো বিধান এগুলো দেয় না। যা পার হয়ে আসে, তা সেই মুহূর্তটার গড়ন। পরীক্ষা দূরে থাকলে কথা দেওয়া সহজ। একটি বর্ণনায় তা অন্যের বিজয় দেখে মুখে আসা এক আকাঙ্ক্ষা, আরেকটি বর্ণনায় নিজের প্রায়-ব্যর্থতার পর নেওয়া এক সংকল্প। দেওয়ার সময় কথাটা কতটা আন্তরিক মনে হয়েছিল, আয়াত তা মাপে না। আয়াত শুধু বলে, এর জবাব দিতে হবে।"
+          },
+          {
+            "en": "The second verse speaks to the fear that breaks such promises. Running from what is written, at-Tabari says, adds nothing to a life or its term; the runner enjoys this world only until the time already written for him. As-Sa'di's question stays with the reader after the siege lifts: what do they think of their Lord? Whatever a person has pledged to Allah, in hard years or easy ones, these verses ask that it be kept even when keeping it begins to cost.",
+            "bn": "দ্বিতীয় আয়াত কথা বলে সেই ভয়ের সঙ্গে, যা এমন প্রতিশ্রুতি ভাঙিয়ে দেয়। তাবারী বলেন, লেখা জিনিস থেকে পালালে আয়ু বা নির্ধারিত সময়ে কিছুই যোগ হয় না। পলাতক দুনিয়া ভোগ করে কেবল সেই সময় পর্যন্ত, যা তার জন্য আগেই লেখা হয়ে আছে। অবরোধ উঠে যাওয়ার পরও সা'দীর প্রশ্নটা পাঠকের সঙ্গে থেকে যায়: নিজেদের রব সম্পর্কে তাদের ধারণা কী? কঠিন বছরে হোক বা সহজ বছরে, আল্লাহকে যে কথাই দেওয়া হোক, এই আয়াতগুলো চায় তা রাখা হোক, রাখতে গিয়ে দাম দিতে হলেও।"
+          }
+        ]
+      }
+    ]
+  },
   "33:18": {
     "sections": [
       {
