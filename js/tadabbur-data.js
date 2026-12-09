@@ -48113,6 +48113,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Care for those in your charge and promise them only what you can; go out for the small need, and stay open to the greater guidance Allah may place on your road.",
     "lessonBn": "যারা আপনার দায়িত্বে, তাদের যত্ন নিন, আর যা দিতে পারবেন শুধু ততটুকুরই কথা দিন। ছোট প্রয়োজনে বের হোন, কিন্তু আল্লাহ পথে যে বড় হেদায়াত রেখে দিতে পারেন, তার জন্য মন খোলা রাখুন।"
+  },
+  "19:97": {
+    "reflectionEn": "The verse before this one promised that the Most Merciful will place love for those who believe and do good. Now, in ten Arabic words, the surah says what the Qur'an is for. It was made easy on the tongue of the Prophet ﷺ for two tasks: to give good news to those who guard themselves, and to warn a people who are ludd, hard in argument and bent away from the truth. One book does both. Which of the two it does to me depends less on the book than on how I hear it. Do I come to it ready to be taught, or ready to argue? When a verse corrects me, do I look for its meaning, or for a way round it?",
+    "reflectionBn": "এর আগের আয়াতে প্রতিশ্রুতি ছিল: যারা ঈমান আনে আর নেক আমল করে, দয়াময় তাদের জন্য ভালোবাসা তৈরি করে দেবেন। এবার দশটি আরবি শব্দে সূরাটি জানিয়ে দেয়, কুরআন আসলে কিসের জন্য। নবী ﷺ-এর মুখে একে সহজ করা হয়েছে দুটি কাজের জন্য। এক, যারা আল্লাহকে ভয় করে চলে তাদের সুসংবাদ শোনানো। দুই, লুদ্দ সম্প্রদায়কে সতর্ক করা, যারা তর্কে কঠোর আর সত্য থেকে বাঁকা। একই কিতাব দুটো কাজই করে। আমার বেলায় কোনটা করবে, তা কিতাবের চেয়ে বেশি নির্ভর করে আমি কীভাবে শুনি তার উপর। আমি কি শেখার মন নিয়ে কুরআনের কাছে যাই, নাকি তর্ক করার মন নিয়ে? কোনো আয়াত আমাকে শুধরে দিলে আমি কি তার অর্থ খুঁজি, নাকি পাশ কাটানোর রাস্তা?",
+    "pointsEn": [
+      "The Qur'an was made easy to recite and to understand. What have I let make it hard for me, and what would open it again this week?",
+      "When I read a verse that warns, do I quietly assume it is about someone else?",
+      "In my last real disagreement, was I trying to find what is true, or only trying to win?",
+      "Which piece of good news in the Qur'an do I most need to hear, and do I know the deeds it is tied to?",
+      "When I pass a verse on to someone, do I carry both its hope and its warning, or only the half that suits me?"
+    ],
+    "pointsBn": [
+      "কুরআনকে পড়া আর বোঝা দুটোই সহজ করা হয়েছে। তাহলে কোন জিনিস আমার জন্য একে কঠিন করে রেখেছে? এ সপ্তাহে কী করলে আবার পথ খুলবে?",
+      "সতর্কবাণীর কোনো আয়াত পড়লে আমি কি মনে মনে ধরে নিই, এটা অন্য কারও কথা?",
+      "শেষবার যখন সত্যিকারের মতভেদে জড়িয়েছি, আমি কি সত্যটা খুঁজছিলাম, নাকি শুধু জিততে চাইছিলাম?",
+      "কুরআনের কোন সুসংবাদটা শোনা আমার সবচেয়ে দরকার? আর সেটা কোন আমলের সঙ্গে বাঁধা, তা কি আমি জানি?",
+      "কাউকে কোনো আয়াত শোনালে আমি কি তার আশা আর সতর্কতা দুটোই পৌঁছে দিই, নাকি শুধু নিজের পছন্দের অংশটুকু?"
+    ],
+    "lessonEn": "The Qur'an was made easy so it could reach you; meet it ready to be guided, not ready to argue, and let it bring you both its good news and its warning.",
+    "lessonBn": "কুরআনকে সহজ করা হয়েছে যাতে তা আপনার কাছে পৌঁছায়। তর্কের মন নিয়ে নয়, হিদায়াত পাওয়ার মন নিয়ে এর কাছে যান, আর এর সুসংবাদ ও সতর্কবাণী দুটোই গ্রহণ করুন।"
   }
 };
 

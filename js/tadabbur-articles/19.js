@@ -7310,5 +7310,149 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "19:97": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words, Two Errands",
+          "bn": "দশ শব্দে দুই দায়িত্ব"
+        },
+        "p": [
+          {
+            "en": "The surah is two verses from its end. 19:96 has just promised that ar-Rahman will place love for those who believe and do righteous deeds, and 19:98, the last verse, will ask whether any trace is left of the generations destroyed before. Between them stand ten Arabic words: fa-innama yassarnahu bi-lisanika li-tubashshira bihi l-muttaqina wa-tundhira bihi qawman ludda. So We have only made it easy on your tongue, that you may give glad tidings with it to the God-fearing, and warn with it a people who are ludd.",
+            "bn": "সূরা শেষ হতে আর দুটি আয়াত বাকি। ১৯:৯৬ সবেমাত্র প্রতিশ্রুতি দিয়েছে, যারা ঈমান আনে আর নেক আমল করে, আর-রাহমান তাদের জন্য ভালোবাসা তৈরি করে দেবেন। ১৯:৯৮, সূরার শেষ আয়াত, জানতে চাইবে আগের ধ্বংস হওয়া প্রজন্মগুলোর কোনো চিহ্ন কি আর আছে। এ দুইয়ের মাঝে দশটি আরবি শব্দ: ফাইন্নামা ইয়াসসারনাহু বিলিসানিকা লিতুবাশশিরা বিহিল মুত্তাকীনা ওয়া তুনযিরা বিহী কাওমান লুদ্দা। আমি একে তোমার মুখে সহজ করে দিয়েছি, যাতে তুমি এর দ্বারা মুত্তাকীদের সুসংবাদ দাও, আর এর দ্বারা লুদ্দ সম্প্রদায়কে সতর্ক করো।"
+          },
+          {
+            "en": "The pronoun in yassarnahu is the Qur'an. At-Tabari, Ibn Kathir, al-Qurtubi and al-Baghawi all say so, and the Muyassar writes the word out: this Qur'an. The verse then gives one means and two ends. The means is ease on the tongue of the Prophet ﷺ. The ends are joined by and, each carrying its own bihi, with it: glad tidings to one group, a warning to another. The same text serves both, and nothing in the wording points to two different messages for two different audiences.",
+            "bn": "ইয়াসসারনাহু শব্দের সর্বনামটি কুরআনকে বোঝায়। তাবারী, ইবন কাসীর, কুরতুবী ও বাগাভী সবাই তা-ই বলেন, আর মুয়াসসার শব্দটি খুলেই লেখে: এই কুরআন। এরপর আয়াতে আসে একটি মাধ্যম আর দুটি লক্ষ্য। মাধ্যম হলো নবী ﷺ-এর মুখে সহজ করে দেওয়া। লক্ষ্য দুটি 'ওয়া' দিয়ে জোড়া, আর প্রত্যেকটির সঙ্গে আলাদা করে আছে 'বিহী', এর দ্বারা। এক দলের জন্য সুসংবাদ, আরেক দলের জন্য সতর্কবাণী। একই বাণী দুটো কাজই করে। শব্দগুলোর কোথাও এমন ইঙ্গিত নেই যে দুই শ্রোতার জন্য দুই রকম বার্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Easy on Which Side?",
+          "bn": "সহজ কোন দিক থেকে?"
+        },
+        "p": [
+          {
+            "en": "Yassara, from the root y-s-r, is to make a thing easy. Al-Baghawi glosses it with a near-synonym: sahhalna, We made the Qur'an smooth on your tongue, O Muhammad. At-Tabari's paraphrase adds one verb that shows where he places the ease: We made this Qur'an easy on your tongue, O Muhammad, tuqra'uhu, you recite it, so that you may give glad tidings with it. For him the ease sits first in the act of delivery. The Prophet ﷺ reads it out, and the reading is how the good news and the warning reach people.",
+            "bn": "ইয়াসসারা এসেছে ই-স-র ধাতু থেকে, অর্থ কোনো কিছু সহজ করে দেওয়া। বাগাভী এর কাছাকাছি একটি শব্দ দিয়ে ব্যাখ্যা করেন: সাহহালনা, হে মুহাম্মাদ, আমি কুরআনকে তোমার মুখে সহজ ও সাবলীল করেছি। তাবারীর ব্যাখ্যায় একটি বাড়তি ক্রিয়া আছে, যা দেখিয়ে দেয় তিনি সহজতাকে কোথায় রাখছেন। হে মুহাম্মাদ, এই কুরআনকে আমি তোমার মুখে সহজ করেছি, তুকরাউহু, তুমি তা তিলাওয়াত করো, যাতে এর দ্বারা সুসংবাদ দিতে পারো। তাঁর কাছে সহজতা প্রথমত পৌঁছে দেওয়ার কাজে। নবী ﷺ পড়ে শোনান, আর সেই পড়ার পথ ধরেই সুসংবাদ ও সতর্কবাণী মানুষের কাছে পৌঁছায়।"
+          },
+          {
+            "en": "Al-Qurtubi gives two explanations. His own: bayyannahu bi-lisanika l-'arabi, We made it clear in your Arabic tongue, wa-ja'alnahu sahlan 'ala man tadabbarahu wa-ta'ammalahu, and made it easy for whoever ponders it and reflects on it. The second he introduces with qila, it is said, without naming who said it: We sent it down to you in the tongue of the Arabs so that understanding it would be easy for them. The first places the ease with anyone who ponders. The second places it with the first hearers, whose own language it was.",
+            "bn": "কুরতুবী দুটি ব্যাখ্যা দেন। তাঁর নিজের ব্যাখ্যা: বাইয়ান্নাহু বিলিসানিকাল আরাবী, আমি একে তোমার আরবি ভাষায় স্পষ্ট করেছি, আর যে এ নিয়ে তাদাব্বুর করে, গভীরভাবে ভাবে, তার জন্য একে সহজ করেছি। দ্বিতীয়টি তিনি আনেন 'কীলা', বলা হয়েছে, শব্দ দিয়ে, কে বলেছেন তা উল্লেখ না করে। সেটি হলো: আমি তোমার উপর আরবদের ভাষায় নাযিল করেছি, যাতে তাদের পক্ষে বোঝা সহজ হয়। প্রথম ব্যাখ্যায় সহজতা সেই মানুষের জন্য, যে চিন্তা করে পড়ে। দ্বিতীয়টিতে সহজতা প্রথম শ্রোতাদের জন্য, কারণ ভাষাটা তাদের নিজেদেরই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Words and Its Meanings",
+          "bn": "শব্দও সহজ, অর্থও সহজ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir dwells on the language itself. Bi-lisanika, he says, is addressed to Muhammad ﷺ, and the tongue meant is al-lisan al-'arabi al-mubin al-fasih al-kamil: the clear, eloquent and complete Arabic tongue. The Muyassar is briefer still: by your Arabic tongue, O Messenger. On this reading the ease lies in the medium chosen for the message, a language clear to those who first heard it and complete in what it could carry. Neither commentator presses the point further here, and it is best left where they leave it.",
+            "bn": "ইবন কাসীর নজর দেন ভাষাটার উপর। তিনি বলেন, বিলিসানিকা কথাটি মুহাম্মাদ ﷺ-কে সম্বোধন করে বলা, আর এখানে ভাষা মানে আল-লিসানুল আরাবিয়্যুল মুবীনুল ফাসীহুল কামিল: স্পষ্ট, প্রাঞ্জল ও পূর্ণাঙ্গ আরবি ভাষা। মুয়াসসার আরও সংক্ষেপে বলে: হে রাসূল, তোমার আরবি ভাষায়। এ পাঠে সহজতার জায়গা হলো বাণীর বাহন। যারা প্রথম শুনেছিল তাদের কাছে ভাষাটি ছিল স্পষ্ট, আর যা বহন করার কথা তা বহনে ছিল পরিপূর্ণ। এখানে এ দুজন কথাটা আর বাড়াননি, তাই আমরাও সেখানেই থামছি।"
+          },
+          {
+            "en": "As-Sa'di frames the verse as a report of Allah's ni'ma, His favour: He made this noble Qur'an easy on the tongue of the Messenger ﷺ, yassara alfazahu wa-ma'aniyahu, easing its words and its meanings, so that its purpose would be reached and benefit drawn from it. Side by side, the readings carry different weights: recitation for at-Tabari, ease for whoever ponders in al-Qurtubi, the Arabic itself in Ibn Kathir, words and meanings together in as-Sa'di. None sets his reading against another's. The same opening returns at 44:58, and 54:17 says the Qur'an was made easy for remembrance.",
+            "bn": "সা'দী আয়াতটিকে দেখেন আল্লাহর নিয়ামতের খবর হিসেবে। এই মহান কুরআনকে তিনি রাসূল ﷺ-এর মুখে সহজ করেছেন, ইয়াসসারা আলফাযাহু ওয়া মাআনিয়াহু, এর শব্দও সহজ করেছেন, অর্থও সহজ করেছেন, যাতে এর উদ্দেশ্য পূরণ হয় আর মানুষ এ থেকে উপকৃত হয়। পাশাপাশি রাখলে প্রত্যেকের জোর আলাদা জায়গায়। তাবারীর কাছে তিলাওয়াত, কুরতুবীর কাছে চিন্তাশীল পাঠকের সহজতা, ইবন কাসীরের কাছে আরবি ভাষাটি নিজেই, আর সা'দীর কাছে শব্দ ও অর্থ দুটোই। কেউ অন্যের ব্যাখ্যা খণ্ডন করেননি। আয়াতের শুরুর কথাগুলো ৪৪:৫৮-এ আবার আসে, আর ৫৪:১৭ বলে, কুরআনকে উপদেশ গ্রহণের জন্য সহজ করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good News With a Path",
+          "bn": "পথসহ সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "Li-tubashshira bihi l-muttaqin: that you may give glad tidings with it to those who have taqwa. The commentators define the muttaqin by what they do. At-Tabari: those who guarded against Allah's punishment by performing what He made obligatory and avoiding disobedience to Him, and he names the content of the good news: Paradise. Ibn Kathir: al-mustajibina li-llahi al-musaddiqina li-rasulihi, those who respond to Allah and believe His Messenger. Al-Baghawi is shortest: the believers. The Muyassar: the God-fearing among your followers, O Messenger.",
+            "bn": "লিতুবাশশিরা বিহিল মুত্তাকীন: যাতে তুমি এর দ্বারা মুত্তাকীদের সুসংবাদ দাও। মুফাসসিরগণ মুত্তাকীদের চেনান তাদের কাজ দিয়ে। তাবারী বলেন, তারা সেই লোক যারা আল্লাহর ফরযগুলো আদায় করে আর তাঁর নাফরমানি থেকে দূরে থেকে তাঁর শাস্তি থেকে নিজেদের বাঁচিয়েছে। সুসংবাদটা কী, তাও তিনি বলে দেন: জান্নাত। ইবন কাসীর বলেন, আল-মুসতাজীবীনা লিল্লাহি আল-মুসাদ্দিকীনা লিরাসূলিহী, যারা আল্লাহর ডাকে সাড়া দেয় আর তাঁর রাসূলকে সত্য বলে মানে। বাগাভীর কথা সবচেয়ে ছোট: মুমিনগণ। মুয়াসসার বলে: হে রাসূল, তোমার অনুসারীদের মধ্যে যারা মুত্তাকী।"
+          },
+          {
+            "en": "As-Sa'di explains how the good news is given, not only to whom. It comes bi-t-targhib, by stirring desire for what is promised, min ath-thawab al-'ajil wa-l-ajil, reward now and reward later, and by naming al-asbab al-mujiba li-l-bishara, the causes that bring the good news about. In his reading the glad tidings are not a bare promise; they come with a path. That matches at-Tabari's definition, built on duties done and sins avoided, and the verse just before, where love was promised to those who believe and do righteous deeds.",
+            "bn": "সা'দী শুধু কাদের সুসংবাদ দেওয়া হবে তা বলেন না, কীভাবে দেওয়া হবে তাও বলেন। সুসংবাদ আসে তারগীবের পথে, অর্থাৎ প্রতিশ্রুত প্রতিদানের প্রতি আগ্রহ জাগিয়ে, যে প্রতিদান দুনিয়াতেও আছে, আখিরাতেও আছে। সঙ্গে থাকে সেই কারণগুলোর বর্ণনা, যেগুলো সুসংবাদের হকদার বানায়। তাঁর পাঠে সুসংবাদ কোনো শূন্য প্রতিশ্রুতি নয়, তার সঙ্গে পথটাও দেখানো থাকে। তাবারীর সংজ্ঞাও একই ছাঁচের: ফরয আদায় আর গুনাহ বর্জন। আগের আয়াতও তাই বলেছে, ভালোবাসার প্রতিশ্রুতি তাদের জন্য যারা ঈমান আনে আর নেক আমল করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ludd, the Plural of Aladd",
+          "bn": "লুদ্দ: আলাদ্দের বহুবচন"
+        },
+        "p": [
+          {
+            "en": "Wa-tundhira bihi qawman ludda: and warn with it a people who are ludd. Al-Qurtubi and al-Baghawi both note that ludd is the plural of aladd. Al-Qurtubi defines the aladd as ash-shadid al-khusuma, whoever is severe in disputation, and links it to the phrase aladdu l-khisam at 2:204. Al-Baghawi's gloss is shidadan fi l-khusuma, hard in disputing. At-Tabari defines the root noun in two words, shiddat al-khusuma, intensity in quarrelling, and adds that he has explained aladd with its supporting evidence earlier, so he does not repeat it here.",
+            "bn": "ওয়া তুনযিরা বিহী কাওমান লুদ্দা: আর এর দ্বারা লুদ্দ সম্প্রদায়কে সতর্ক করো। কুরতুবী ও বাগাভী দুজনেই বলেন, লুদ্দ হলো আলাদ্দ শব্দের বহুবচন। কুরতুবীর সংজ্ঞায় আলাদ্দ মানে আশ-শাদীদুল খুসূমা, ঝগড়া-বিবাদে যে প্রচণ্ড কঠোর। তিনি এর সঙ্গে ২:২০৪ আয়াতের 'আলাদ্দুল খিসাম' কথাটি মিলিয়ে দেখান। বাগাভীর ব্যাখ্যা: শিদাদান ফিল খুসূমা, তর্কে কঠোর। তাবারী মূল শব্দের অর্থ দেন দুই শব্দে, শিদ্দাতুল খুসূমা, বিবাদের তীব্রতা। তিনি এটাও বলেন যে আলাদ্দের অর্থ প্রমাণসহ আগেই ব্যাখ্যা করেছেন, তাই এখানে আর পুনরাবৃত্তি করছেন না।"
+          },
+          {
+            "en": "Al-Qurtubi adds a line of poetry to show the word at work: abitu najiyyan li-l-humumi ka-annani ukhasimu aqwaman dhawi jadalin ludda. I spend the night confiding in my cares, as if I were disputing with peoples given to argument, ludd. The poet's sleepless night is pictured as a quarrel with people who will not let a point go. Al-Qurtubi then quotes Abu 'Ubayda, whom al-Baghawi also relays: the aladd is alladhi la yaqbalu l-haqqa wa-yadda'i l-batil, the one who does not accept the truth and lays claim to what is false.",
+            "bn": "শব্দটির ব্যবহার দেখাতে কুরতুবী একটি কবিতার চরণ আনেন: আবীতু নাজিয়্যান লিলহুমূমি কাআন্নানী উখাসিমু আকওয়ামান যাবী জাদালিন লুদ্দা। দুশ্চিন্তার সঙ্গে কানাকানি করে আমার রাত কাটে, যেন আমি তর্কবাজ লুদ্দ লোকদের সঙ্গে ঝগড়া করছি। কবির নির্ঘুম রাতটা যেন এমন লোকদের সঙ্গে বিবাদ, যারা কোনো কথাই ছাড়ে না। এরপর কুরতুবী আবু উবাইদার কথা উদ্ধৃত করেন, বাগাভীও যা এনেছেন। আলাদ্দ সে, যে সত্য গ্রহণ করে না আর মিথ্যাকে নিজের বলে দাবি করে।"
+          },
+          {
+            "en": "Two commentaries fill in what the dispute is about. The Muyassar renders the phrase as al-mukadhdhibin shadidi l-khusumati bi-l-batil, the deniers who dispute hard on behalf of falsehood. As-Sa'di has shadidina fi batilihim, aqwiya'a fi kufrihim, severe in their falsehood, strong in their disbelief. Both supply the object that the bare word leaves open. What makes a people ludd in their reading is not argument as such, but argument spent on behalf of what is false.",
+            "bn": "বিবাদটা কী নিয়ে, দুটি তাফসীর তা খুলে বলে। মুয়াসসার বলে, তারা মিথ্যারোপকারী, যারা বাতিলের পক্ষে কঠোরভাবে তর্ক করে। সা'দী বলেন, শাদীদীনা ফী বাতিলিহিম, আকবিয়াআ ফী কুফরিহিম, নিজেদের বাতিলে অনড়, কুফরিতে শক্ত। শব্দটি একা যে জায়গা ফাঁকা রাখে, দুজনেই তা পূরণ করেন। তাঁদের পাঠে কাউকে লুদ্দ বানায় নিছক তর্ক নয়। বানায় সেই তর্ক, যা খরচ হয় মিথ্যার পক্ষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deaf, Crooked, Lying, Unjust",
+          "bn": "বধির, বাঁকা, মিথ্যুক, জালিম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and Ibn Kathir gather what the early teachers said, and the list is long. Mujahid, through Ibn Abi Najih and again through Ibn Jurayj, says la yastaqimun, they do not go straight. Through Layth, Mujahid says fujjar, the openly sinful. Abu Salih, through as-Suddi in Ibn Kathir, says 'ujan 'an al-haqq, bent away from the truth, which is Ibn Kathir's own wording too. Al-Hasan al-Basri says summan, deaf; at-Tabari and al-Baghawi give it as deaf to the truth. Al-Qurtubi adds ar-Rabi': deaf in the ears of the heart. Ibn Kathir has the same words from 'another', unnamed.",
+            "bn": "প্রথম যুগের আলেমরা কী বলেছেন, তাবারী ও ইবন কাসীর তা জড়ো করেছেন, আর তালিকাটা দীর্ঘ। ইবন আবী নাজীহের সূত্রে, আবার ইবন জুরাইজের সূত্রেও, মুজাহিদ বলেন: লা ইয়াসতাকীমূন, তারা সোজা পথে চলে না। লাইসের সূত্রে মুজাহিদ বলেন: ফুজ্জার, প্রকাশ্য পাপাচারী। ইবন কাসীরে সুদ্দীর সূত্রে আবু সালিহ বলেন: উজান আনিল হাক্ক, সত্য থেকে বাঁকা। ইবন কাসীরের নিজের ভাষাও এটাই। হাসান বসরী বলেন: সুম্মান, বধির। তাবারী ও বাগাভী তাঁর কথা আনেন এভাবে: সত্যের ব্যাপারে বধির। কুরতুবী যোগ করেন রবীর কথা: অন্তরের কানে বধির। ইবন কাসীর একই কথা আনেন নাম না বলে, 'অন্য একজন' থেকে।"
+          },
+          {
+            "en": "Ibn 'Abbas is reported with more than one word. Through a family chain running from Muhammad ibn Sa'd back to him, at-Tabari has him say: to warn with it a people who are zalama, wrongdoers. Ibn Kathir, citing al-'Awfi from Ibn 'Abbas, gives fujjar instead, and says Layth reported the same from Mujahid. Al-Qurtubi has Ibn 'Abbas say shadidan fi l-khusuma, severe in disputation. Ibn Zayd says the aladd is az-zalum, the habitual wrongdoer, and recites 2:204. Al-Qurazi says: the liar. Ad-Dahhak, in Ibn Kathir, says: the adversary; in al-Qurtubi, those who argue for falsehood.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে একাধিক শব্দ বর্ণিত। মুহাম্মাদ ইবন সা'দ থেকে শুরু হয়ে তাঁর পূর্বপুরুষদের হয়ে ইবন আব্বাস পর্যন্ত পৌঁছানো এক পারিবারিক সূত্রে তাবারী তাঁর কথা আনেন: যাতে তুমি এর দ্বারা জালিম সম্প্রদায়কে সতর্ক করো। ইবন কাসীর আওফীর সূত্রে ইবন আব্বাস থেকে আনেন ভিন্ন শব্দ, ফুজ্জার, আর বলেন লাইসও মুজাহিদ থেকে একই কথা বর্ণনা করেছেন। কুরতুবীতে ইবন আব্বাসের কথা: বিবাদে কঠোর। ইবন যায়দ বলেন, আলাদ্দ মানে আয-যালূম, যে বারবার জুলুম করে, আর তিনি ২:২০৪ তিলাওয়াত করেন। কুরাযী বলেন: মিথ্যুক। ইবন কাসীরে দাহহাক বলেন: প্রতিপক্ষ। কুরতুবীতে তাঁর কথা: যারা বাতিলের পক্ষে তর্ক করে।"
+          },
+          {
+            "en": "Al-Baghawi attributes to Mujahid a combined gloss: the aladd is the wrongdoer who does not go straight. Al-Qurtubi gives that same combination without a name, under qila, and then closes his list with a judgement of his own: wa-l-ma'na wahid, and the meaning is one. On that view, deafness, crookedness, wrongdoing, lying and quarrelling are not rival definitions but one meaning put in different words. That is why the list can stand as it is, each name kept with its word, without any of them being chosen over the rest.",
+            "bn": "বাগাভী মুজাহিদের নামে একটি মিলিত ব্যাখ্যা আনেন: আলাদ্দ সেই জালিম, যে সোজা পথে চলে না। কুরতুবী একই কথা আনেন 'কীলা' দিয়ে, কারও নাম না বলে। তারপর নিজের রায় দিয়ে তালিকা শেষ করেন: ওয়াল মা'না ওয়াহিদ, অর্থ একটাই। তাঁর দৃষ্টিতে বধিরতা, বক্রতা, জুলুম, মিথ্যা আর ঝগড়া পরস্পরবিরোধী সংজ্ঞা নয়। একই অর্থ, ভিন্ন ভিন্ন শব্দে বলা। তাই তালিকাটা যেমন আছে তেমনই থাকতে পারে। প্রত্যেক নামের সঙ্গে তাঁর শব্দটি থাকে, কোনোটিকে অন্যগুলোর উপর বেছে নিতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Hardest Hearers",
+          "bn": "কঠিনতম শ্রোতারা কেন"
+        },
+        "p": [
+          {
+            "en": "Who are the ludd here? At-Tabari answers directly: qawmaka min Quraysh, your own people of Quraysh, for they are people of quarrel and of argument for falsehood, who do not accept the truth. Ibn Kathir quotes Qatada saying the same: ludda means Quraysh. At-Tabari's two chains from Qatada give the quality rather than the name: jidalan bi-l-batil, arguing for falsehood, people of quarrel and dispute. The Muyassar and as-Sa'di name no tribe; they describe the deniers by what they do. Both readings are attributed here, and neither is set against the other.",
+            "bn": "এখানে লুদ্দ কারা? তাবারী সরাসরি উত্তর দেন: কাওমাকা মিন কুরাইশ, তোমার নিজের কুরাইশ গোত্র। কারণ তারা ঝগড়াটে, বাতিলের পক্ষে তর্ক করে, সত্য গ্রহণ করে না। ইবন কাসীর কাতাদার কথা আনেন একই অর্থে: লুদ্দা মানে কুরাইশ। কাতাদা থেকে তাবারীর দুটি সূত্র অবশ্য নামের বদলে স্বভাবটা বলে: জিদালান বিল বাতিল, বাতিলের পক্ষে তর্ককারী, ঝগড়া আর বিবাদের লোক। মুয়াসসার ও সা'দী কোনো গোত্রের নাম নেন না। তাঁরা মিথ্যারোপকারীদের চেনান তাদের কাজ দিয়ে। দুটি পাঠই এখানে যার যার নামে রাখা হলো, কোনোটিকে অন্যটির বিপক্ষে দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "Why does the warning go out to the hardest hearers by name? Al-Qurtubi gives a reason in a single clause: they were singled out for the warning because alladhi la 'inada 'indahu yashulu inqiyaduhu, whoever has no obstinacy in him is easily led. As-Sa'di gives another. The warning is given fa-taqumu 'alayhim al-hujja, so that the proof stands against them and the way becomes clear to them, and then whoever perishes perishes after clear evidence, and whoever lives lives after clear evidence. That last pair is in the wording of 8:42.",
+            "bn": "সতর্কবাণী কেন বিশেষ করে সবচেয়ে কঠিন শ্রোতাদের নাম ধরে পাঠানো হলো? কুরতুবী এক বাক্যে কারণ দেন। তাদের আলাদা করে সতর্ক করার জন্য বেছে নেওয়া হয়েছে, কারণ যার মধ্যে জেদ নেই, তাকে সহজেই পথে আনা যায়। সা'দী দেন আরেক কারণ। সতর্ক করা হয় যাতে তাদের বিরুদ্ধে প্রমাণ প্রতিষ্ঠিত হয়, আর পথ তাদের কাছে স্পষ্ট হয়ে যায়। তারপর যে ধ্বংস হবে সে স্পষ্ট প্রমাণ দেখেই ধ্বংস হবে, আর যে বাঁচবে সে স্পষ্ট প্রমাণ দেখেই বাঁচবে। শেষের এই জোড়া কথাটি ৮:৪২ আয়াতের ভাষায় বলা।"
+          },
+          {
+            "en": "The verse speaks of the Prophet's ﷺ first audience and of a stance any hearer can take. It describes what it describes, a people who met revelation with argument for falsehood, and it licenses nothing against any living person or community. No one is handed the word ludd to throw at a group today. Its working use is inward. The reader asks whether they hear the Qur'an as the muttaqin hear it, ready to act on its good news, or as the ludd heard it, ready with an answer before the verse has finished.",
+            "bn": "আয়াতটি নবী ﷺ-এর প্রথম শ্রোতাদের কথা বলে, আর এমন এক মনোভাবের কথা বলে যা যেকোনো শ্রোতার মধ্যে আসতে পারে। আয়াতটি যা বর্ণনা করে শুধু তা-ই বর্ণনা করে: এমন এক সম্প্রদায়, যারা ওহীর জবাব দিয়েছিল বাতিলের পক্ষে তর্ক দিয়ে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজকের কোনো দলের গায়ে 'লুদ্দ' শব্দটি ছুড়ে মারার হাতিয়ার কাউকে দেওয়া হয়নি। এর আসল কাজ ভেতরে। পাঠক নিজেকে জিজ্ঞেস করেন, আমি কি মুত্তাকীদের মতো শুনি, সুসংবাদ পেয়ে আমল করতে প্রস্তুত? নাকি লুদ্দদের মতো, আয়াত শেষ হওয়ার আগেই জবাব তৈরি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing Before Answering Back",
+          "bn": "জবাবের আগে শোনা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it, and none reports an occasion of revelation; the narrations quoted near it belong to 19:96. The verse stands on its words. What it asks of a reader follows from two of them. Yassarnahu says the Qur'an was made easy, in sound and in sense, on the commentators' accounts. Then what makes it hard is usually on the hearer's side: reading it seldom, or reading only to confirm what the reader already holds. Ludd names the other obstacle, the habit of answering back.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনোটি নাযিলের প্রেক্ষাপটও বর্ণনা করেনি। আশপাশে যে বর্ণনাগুলো আছে, সেগুলো ১৯:৯৬ আয়াতের। আয়াতটি দাঁড়িয়ে আছে নিজের শব্দের উপর। পাঠকের কাছে এর দাবি বোঝা যায় দুটি শব্দ থেকে। মুফাসসিরদের ব্যাখ্যায় ইয়াসসারনাহু বলে, কুরআনকে উচ্চারণে আর অর্থে সহজ করা হয়েছে। তাহলে কঠিন করে তোলে সাধারণত শ্রোতার দিকের কিছু: কম পড়া, কিংবা শুধু নিজের আগের ধারণা পাকা করতে পড়া। আরেক বাধার নাম লুদ্দ, মুখে মুখে জবাব দেওয়ার অভ্যাস।"
+          },
+          {
+            "en": "Al-Hasan called it deafness to the truth; Mujahid called it not going straight. Neither needs a crowd. It can live in one person's private argument with a single verse. So the verse tests posture as much as it describes others. The same book came with good news for those who guard themselves by doing what Allah commands and leaving what He forbids, and with a warning for those who argue the truth away. A reader who meets a correcting verse and looks first for its meaning is on the first road. The surah's last verse, 19:98, follows.",
+            "bn": "হাসান বসরী একে বলেছেন সত্যের ব্যাপারে বধিরতা, মুজাহিদ বলেছেন সোজা পথে না চলা। এর জন্য ভিড়ের দরকার হয় না। একজন মানুষ একা একটি আয়াতের সঙ্গে মনে মনে তর্ক করলেও এ রোগ বাসা বাঁধতে পারে। তাই আয়াতটি অন্যদের বর্ণনার পাশাপাশি পাঠকের মনোভাবও যাচাই করে। একই কিতাব এসেছে সুসংবাদ নিয়ে তাদের জন্য, যারা আল্লাহর আদেশ মেনে আর নিষেধ ছেড়ে নিজেদের বাঁচিয়ে চলে। আবার সতর্কবাণী নিয়ে তাদের জন্য, যারা তর্ক দিয়ে সত্যকে সরিয়ে দেয়। শুধরে দেওয়া আয়াত সামনে এলে যে আগে তার অর্থ খোঁজে, সে প্রথম পথে আছে। এরপর আসে সূরার শেষ আয়াত, ১৯:৯৮।"
+          }
+        ]
+      }
+    ]
   }
 });
