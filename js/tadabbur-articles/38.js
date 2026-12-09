@@ -303,6 +303,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Twelve Words, Then a Walkout",
+          "bn": "বারোটি শব্দ, তারপর প্রস্থান"
+        },
+        "p": [
+          {
+            "en": "Wa-ntalaqa al-mala'u minhum ani mshu wa-sbiru 'ala alihatikum, inna hadha la-shay'un yurad: and the chiefs among them went off: walk on, and be patient over your gods; this is indeed something intended. The verse is twelve Arabic words long and has three parts: a departure, an instruction passed between the departing men, and a verdict on the call they were leaving behind. It follows straight on from the question in 38:5, has he made the gods one God? Indeed this is a strange thing, and their speech runs on into 38:7.",
+            "bn": "ওয়ানতালাকাল মালাউ মিনহুম আনিমশূ ওয়াসবিরূ আলা আলিহাতিকুম, ইন্না হাযা লাশাইউন ইউরাদ: তাদের প্রধানেরা চলে গেল এই বলে, চলতে থাকো, আর তোমাদের উপাস্যদের নিয়ে অটল থাকো, নিশ্চয় এর পেছনে কোনো উদ্দেশ্য আছে। আয়াতটি আরবিতে বারোটি শব্দের, আর তাতে তিনটি অংশ। প্রথমে প্রস্থান, তারপর চলে যাওয়া লোকদের নিজেদের মধ্যে একটি নির্দেশ, শেষে যে দাওয়াত পেছনে ফেলে যাচ্ছে তার সম্পর্কে একটি রায়। ঠিক আগের আয়াত ৩৮:৫-এ তাদের প্রশ্ন ছিল: সে কি সব উপাস্যকে এক ইলাহ বানিয়ে ফেলেছে? এ তো ভারি আশ্চর্য ব্যাপার! তাদের এই কথা গড়িয়ে চলে ৩৮:৭ পর্যন্ত।"
+          },
+          {
+            "en": "The surah has been building towards this moment. In 38:4 they wondered that a warner had come from among themselves and called him a magician and a liar; in 38:5 they were astonished that the gods should be made one. Here they stop speaking about him and start speaking to each other. The method changes with the audience. Name-calling gives way to a plan for holding the line and to a claim about what lies behind the message. The reply follows from 38:8, and 38:9 asks whether they hold the treasuries of your Lord's mercy.",
+            "bn": "সূরাটি ধাপে ধাপে এই মুহূর্তের দিকে এগিয়েছে। ৩৮:৪-এ তারা অবাক হয়েছিল যে তাদেরই মধ্য থেকে একজন সতর্ককারী এসেছেন, আর তাঁকে বলেছিল যাদুকর, মিথ্যুক। ৩৮:৫-এ তারা বিস্মিত হয়েছিল সব উপাস্যকে এক করে দেওয়ার কথা শুনে। এখানে তারা তাঁকে নিয়ে কথা থামিয়ে নিজেরা নিজেদের সঙ্গে কথা বলছে। শ্রোতা বদলেছে, তাই কৌশলও বদলেছে। গালমন্দের জায়গা নিয়েছে টিকে থাকার একটা পরিকল্পনা, আর বার্তার পেছনে কী আছে তা নিয়ে একটা দাবি। জবাব আসে ৩৮:৮ থেকে, আর ৩৮:৯ প্রশ্ন তোলে, তোমার রবের রহমতের ভান্ডার কি তাদের হাতে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chiefs Whose Word Was Taken",
+          "bn": "যাদের কথা লোকে মানত"
+        },
+        "p": [
+          {
+            "en": "Who are al-mala'? The commentators agree on the class and differ only in how they draw it. Al-Qurtubi gives a single word, al-ashraf, the nobles. At-Tabari makes it particular: the nobles of these disbelievers of Quraysh, the ones who had said, has he made the gods one God? Ibn Kathir lists four terms: their masters, their leaders, their heads and their great ones. The Muyassar pairs two of them, the heads of the people and its elders, and says they went off inciting their people to stay in shirk and to be patient over the many gods.",
+            "bn": "আল-মালা কারা? শ্রেণিটা নিয়ে তাফসীরকারেরা একমত, তফাত শুধু বর্ণনার ধরনে। কুরতুবী একটি শব্দেই বলেন: আল-আশরাফ, অভিজাতেরা। তাবারী নির্দিষ্ট করে দেন: কুরাইশের এই কাফিরদের অভিজাতেরা, যারা বলেছিল, সে কি সব উপাস্যকে এক ইলাহ বানিয়ে ফেলেছে? ইবন কাসীর চারটি শব্দ পরপর সাজান: তাদের নেতা, পরিচালক, প্রধান আর বড়রা। মুয়াসসার এর দুটি নেয়, সম্প্রদায়ের প্রধান ও মুরুব্বিরা। তার ভাষায় এরা চলে গেল নিজেদের লোকদের উসকে দিতে দিতে, যেন তারা শিরকে টিকে থাকে আর বহু উপাস্যের পূজায় অটল থাকে।"
+          },
+          {
+            "en": "As-Sa'di defines them by influence rather than birth: they are those whose word is accepted, and he has them go off urging their people to hold fast to the shirk they were on. That is the weight of the verse: those who walked away were not ordinary listeners, and others took their lead. At-Tabari adds that one man is said, dhukira, to have spoken the words: 'Uqba ibn Abi Mu'ayt. His one report for it comes from Mujahid through Ibn Bashshar; Mujahid names 'Uqba on the words and the chiefs among them went off.",
+            "bn": "সা'দী এদের চিনিয়ে দেন বংশ দিয়ে নয়, প্রভাব দিয়ে: এরা সেই লোক, যাদের কথা মানা হয়। তাঁর বর্ণনায় এরা চলে যায় নিজেদের লোকদের তাগাদা দিতে দিতে, যেন তারা যে শিরকে আছে তা শক্ত করে ধরে রাখে। আয়াতের ভার এখানেই। যারা উঠে গেল, তারা সাধারণ শ্রোতা ছিল না, অন্যরা তাদের দেখেই পথ চলত। তাবারী যোগ করেন, 'যুকিরা', অর্থাৎ বলা হয়ে থাকে, কথাটি বলেছিল একজন লোক: উকবা ইবন আবী মুআইত। এর পক্ষে তিনি একটিমাত্র বর্ণনা আনেন, ইবন বাশশারের সূত্রে মুজাহিদ থেকে। তাতে 'আর তাদের প্রধানেরা চলে গেল' কথাটির ব্যাখ্যায় মুজাহিদ উকবার নাম বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving Abu Talib's Gathering",
+          "bn": "আবু তালিবের মজলিস ছেড়ে"
+        },
+        "p": [
+          {
+            "en": "Intalaqa, al-Qurtubi explains, is going off quickly. He has these disbelievers leave the Messenger's presence saying to each other, walk on: keep to what you were on, do not enter his religion, and be patient over your gods. Al-Baghawi places the departure: they went off from the gathering in which they had been sitting at Abu Talib's. Ma'arif al-Qur'an reads the verse as pointing to the event it has just described: once they heard the call to pure monotheism, tawhid, they left the meeting. Al-Qurtubi also records, under it is said, that the walking refers to their going to Abu Talib in his illness.",
+            "bn": "কুরতুবী বলেন, ইনতালাকা মানে দ্রুত চলে যাওয়া। তাঁর বর্ণনায় এই কাফিরেরা রাসূলের কাছ থেকে উঠে যায় আর একে অন্যকে বলে, চলতে থাকো। অর্থাৎ যার উপর ছিলে তাতেই থাকো, তার দীনে ঢুকো না, আর নিজেদের উপাস্যদের নিয়ে অটল থাকো। বাগাভী জায়গাটা বলে দেন: আবু তালিবের কাছে যে মজলিসে তারা বসে ছিল, সেখান থেকে তারা উঠে গেল। মাআরিফুল কুরআনের মতে আয়াতটি সেই ঘটনার দিকে ইঙ্গিত করে, যা সে আগেই বলেছে: খাঁটি তাওহীদের ডাক শোনামাত্র তারা মজলিস ছেড়ে চলে গেল। কুরতুবী 'বলা হয়' বলে আরেকটি মতও আনেন: হাঁটার কথাটা দিয়ে বোঝানো হয়েছে অসুস্থ আবু তালিবের কাছে তাদের যাওয়া।"
+          },
+          {
+            "en": "The occasion itself, the visit to the ailing Abu Talib and the one word the Prophet ﷺ asked of them, is set out at 38:4 with at-Tirmidhi's narration, number 3232, which he grades hasan sahih; there the revelation runs from 38:1 to 38:7, this verse included. It is not retold here, and two other tellings are only noted. Ibn Kathir gives one from as-Suddi, related, he says, by Ibn Abi Hatim and Ibn Jarir. It names Abu Jahl, al-'As ibn Wa'il, al-Aswad ibn al-Muttalib and al-Aswad ibn 'Abd Yaghuth among the elders of Quraysh, and ends with the men leaving in anger.",
+            "bn": "ঘটনাটি নিজে, অর্থাৎ অসুস্থ আবু তালিবের কাছে যাওয়া আর নবী ﷺ তাদের কাছে যে একটি কথা চেয়েছিলেন, তার বিবরণ আছে ৩৮:৪-এ, তিরমিযীর ৩২৩২ নম্বর বর্ণনাসহ। তিরমিযী একে হাসান সহীহ বলেছেন। সেখানে নাযিলের অংশটা ৩৮:১ থেকে ৩৮:৭ পর্যন্ত, কাজেই এ আয়াতও তার ভেতরে। এখানে কাহিনিটা আবার বলা হচ্ছে না, আর তাফসীরকারদের আনা অন্য দুটি বিবরণের শুধু উল্লেখ থাকছে। ইবন কাসীর সুদ্দী থেকে একটি বিবরণ দেন, তাঁর কথায় যা ইবন আবী হাতিম ও ইবন জারীর বর্ণনা করেছেন। তাতে কুরাইশের মুরুব্বিদের মধ্যে আবু জাহল, আস ইবন ওয়াইল, আসওয়াদ ইবন মুত্তালিব ও আসওয়াদ ইবন আবদ ইয়াগূসের নাম আছে। শেষে লোকগুলো রেগে উঠে চলে যায়।"
+          },
+          {
+            "en": "As-Suddi was not a Companion, and no grading accompanies his account in the text consulted here, so the words it gives to the Prophet ﷺ are not quoted. Ibn Kathir notes that Ibn Jarir's version adds a closing scene between the Prophet ﷺ and his uncle and links 28:56 with it; that belongs to 28:56 and is not taken further here. Al-Qurtubi gives a list from Muhammad ibn Ishaq's account: Abu Jahl ibn Hisham, Shayba and 'Utba the sons of Rabi'a, Umayya ibn Khalaf, al-'As ibn Wa'il and Abu Mu'ayt. The two lists differ, and neither is weighed here.",
+            "bn": "সুদ্দী সাহাবী ছিলেন না, আর এখানে যে পাঠ দেখা হয়েছে তাতে তাঁর বিবরণের সঙ্গে কোনো মান-নির্ণয় নেই। তাই সে বিবরণে নবী ﷺ-এর মুখে যে কথা দেওয়া হয়েছে, তা এখানে উদ্ধৃত হচ্ছে না। ইবন কাসীর জানান, ইবন জারীরের পাঠে নবী ﷺ ও তাঁর চাচার মধ্যে শেষ একটি দৃশ্য যোগ হয়েছে, আর তার সঙ্গে ২৮:৫৬ আয়াতকে জোড়া হয়েছে। সে আলোচনা ২৮:৫৬-এর, এখানে তা আর টানা হচ্ছে না। কুরতুবী আবার মুহাম্মাদ ইবন ইসহাকের বিবরণ থেকে একটি নামের তালিকা দেন: আবু জাহল ইবন হিশাম, রাবীআর দুই ছেলে শাইবা ও উতবা, উমাইয়া ইবন খালাফ, আস ইবন ওয়াইল আর আবু মুআইত। দুই তালিকায় নাম মেলে না, আর কোনোটিকেই এখানে প্রাধান্য দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Particle, Three Readings",
+          "bn": "এক 'আন', তিন ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The small word an, before imshu, draws grammatical comment, and the readings change who is speaking to whom. At-Tabari takes an as standing in the accusative, attached to the verb they went off, as though it were said: they went off walking, and carrying on in your religion. His paraphrase has the nobles go off with the words go on, and be patient over your religion and the worship of your gods. He adds, under the reserved formula dhukira, it is reported, that 'Abdullah's reading has: and the chiefs among them went off walking, be patient over your gods.",
+            "bn": "ইমশূর আগের ছোট্ট শব্দ 'আন' নিয়ে ব্যাকরণের আলোচনা আছে, আর ব্যাখ্যাভেদে বদলে যায় কে কাকে কথাটা বলছে। তাবারীর মতে 'আন' এখানে নসবের অবস্থানে, 'তারা চলে গেল' ক্রিয়াটির সঙ্গে যুক্ত। যেন বলা হয়েছে: তারা চলে গেল হেঁটে হেঁটে, তোমাদের ধর্মে চলতে চলতে। তাঁর ভাষ্যে অভিজাতেরা চলে যায় এই কথা বলে: এগিয়ে চলো, নিজেদের ধর্ম আর উপাস্যদের ইবাদতে অটল থাকো। তিনি সতর্ক শব্দ 'যুকিরা', অর্থাৎ বলা হয়ে থাকে, দিয়ে আরও জানান যে আবদুল্লাহর পাঠে আছে: আর তাদের প্রধানেরা চলে গেল হাঁটতে হাঁটতে, তোমাদের উপাস্যদের নিয়ে অটল থাকো।"
+          },
+          {
+            "en": "That wording is not the recited text; at-Tabari sets it beside his gloss, where its yamshuna, walking, matches his they went off walking. Al-Qurtubi gives three views. In the first, an is accusative and the sense is bi-an imshu, with the words walk on. In the second, an means ay, that is, so walk on explains their going off; this, he says, describes their departure, not words they actually spoke. In the third, the nobles told the common people: walk on, and be patient over your gods, meaning over worshipping them. The sources leave all three standing.",
+            "bn": "এই শব্দগুচ্ছ তিলাওয়াতের পাঠ নয়। তাবারী একে রাখেন নিজের ব্যাখ্যার পাশে, কারণ এর 'ইয়ামশূন', হাঁটতে হাঁটতে, তাঁর 'তারা হেঁটে চলে গেল' কথাটির সঙ্গে মেলে। কুরতুবী তিনটি মত সাজান। প্রথম মতে 'আন' নসবের অবস্থানে, অর্থ 'বিআনিমশূ', অর্থাৎ চলতে থাকো এই কথা বলে। দ্বিতীয় মতে 'আন' এখানে 'আই'-এর অর্থে, যার মানে 'অর্থাৎ'। তখন 'চলতে থাকো' তাদের চলে যাওয়ারই ব্যাখ্যা। কুরতুবী বলেন, এ ব্যাখ্যা তাদের প্রস্থানের বর্ণনা, তারা হুবহু এ কথা উচ্চারণ করেছিল এমন দাবি নয়। তৃতীয় মতে অভিজাতেরা চলে গিয়ে সাধারণ লোকদের বলল: চলতে থাকো, তোমাদের উপাস্যদের ইবাদতে অটল থাকো। তাফসীরগুলো তিনটিকেই পাশাপাশি রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience Pointed the Wrong Way",
+          "bn": "উল্টো দিকে তাক করা ধৈর্য"
+        },
+        "p": [
+          {
+            "en": "Wa-sbiru 'ala alihatikum: be patient over your gods. Ibn Kathir explains imshu as persist in your religion, and the patience as do not respond to what Muhammad ﷺ calls you to of tawhid. As-Sa'di draws the command out further: continue on them, and struggle with yourselves to stay patient over them and their worship; let no one turn you back from them, and let no one bar you from worshipping them. Al-Baghawi's gloss is shorter: stand firm on the worship of your gods. In all three the patience is turned towards holding on, not towards bearing a hardship.",
+            "bn": "ওয়াসবিরূ আলা আলিহাতিকুম: তোমাদের উপাস্যদের নিয়ে অটল থাকো। ইবন কাসীর ইমশূর অর্থ করেন, নিজেদের ধর্মে লেগে থাকো। আর ধৈর্যের অর্থ করেন, মুহাম্মাদ ﷺ যে তাওহীদের দিকে ডাকছেন তাতে সাড়া দিয়ো না। সা'দী আদেশটা আরও খুলে বলেন: এগুলোর উপরই থেকে যাও, এগুলো আর এগুলোর ইবাদতে টিকে থাকতে নিজের মনের সঙ্গে লড়াই করো। কেউ যেন তোমাদের সেখান থেকে ফেরাতে না পারে, কেউ যেন ইবাদতে বাধা দিতে না পারে। বাগাভীর ব্যাখ্যা ছোট: উপাস্যদের ইবাদতে দৃঢ় থাকো। তিনজনের কথাতেই এ ধৈর্য কষ্ট সহ্য করার জন্য নয়, আঁকড়ে থাকার জন্য।"
+          },
+          {
+            "en": "That is worth a pause. Sabr is among the qualities the Qur'an praises most, and here the word is in the mouths of men urging one another to hold out against a call to worship Allah alone. As-Sa'di's phrase, struggle with yourselves, pictures the holding out as an effort. Patience is not suspect; it takes its worth from what it holds on to. Steadfastness in what is false is still steadfastness, and those who share it may admire it. The verse leaves the question of what one's own patience is being spent on.",
+            "bn": "এখানে একটু থামা দরকার। কুরআন যেসব গুণের সবচেয়ে বেশি প্রশংসা করে, সবর তার একটি। অথচ এখানে একই শব্দ এমন লোকদের মুখে, যারা এক আল্লাহর ইবাদতের ডাকের বিরুদ্ধে টিকে থাকতে একে অন্যকে তাগাদা দিচ্ছে। সা'দীর 'নিজের মনের সঙ্গে লড়াই করো' কথাটি দেখায়, এই টিকে থাকাও ছিল খাটুনির কাজ। শিক্ষাটা এই নয় যে ধৈর্য সন্দেহের জিনিস। শিক্ষা হলো, ধৈর্যের দাম ঠিক হয় সে কী আঁকড়ে আছে তা দিয়ে। মিথ্যার উপর অবিচল থাকাও অবিচলতা, আর যারা সে মিথ্যায় শরিক, তারা তার তারিফও করতে পারে। আয়াতটি প্রশ্ন রেখে যায়: আমার নিজের ধৈর্য কিসের পেছনে খরচ হচ্ছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Intended by Whom, Against Whom",
+          "bn": "কার উদ্দেশ্য, কার বিরুদ্ধে"
+        },
+        "p": [
+          {
+            "en": "Inna hadha la-shay'un yurad: indeed, this is something intended. The phrase is open, and the commentators fill it in four ways. The reading given most often takes it as a charge against the caller. At-Tabari: this saying that Muhammad says and calls us to, there is no god but Allah, is something Muhammad wants from us, seeking by it to rise above us and to have us as his followers in it, and we will not answer him. Ibn Kathir quotes Ibn Jarir to the same effect. The Muyassar calls it a contrived thing, shay' mudabbar, aimed at leadership and mastery.",
+            "bn": "ইন্না হাযা লাশাইউন ইউরাদ: নিশ্চয় এর পেছনে কোনো উদ্দেশ্য আছে। কথাটা খোলা, আর তাফসীরকারেরা চারটি ভিন্ন উপায়ে এর শূন্যস্থান পূরণ করেন। সবচেয়ে বেশি যে ব্যাখ্যা আসে, তাতে এটি দাওয়াতদাতার বিরুদ্ধে একটি অভিযোগ। তাবারীর ভাষায়: লা ইলাহা ইল্লাল্লাহর যে কথা মুহাম্মাদ বলেন আর আমাদের সেদিকে ডাকেন, তা দিয়ে তিনি আমাদের কাছে কিছু চান। তিনি চান আমাদের উপরে উঠতে, আমাদের তাঁর অনুসারী বানাতে, আর আমরা তাঁর ডাকে সাড়া দেব না। ইবন কাসীর ইবন জারীরকে উদ্ধৃত করে একই কথা বলেন। মুয়াসসার একে বলে 'শাইউন মুদাব্বার', আগে থেকে সাজানো ব্যাপার, যার লক্ষ্য নেতৃত্ব আর কর্তৃত্ব।"
+          },
+          {
+            "en": "As-Sa'di reads yurad as yuqsad, aimed at: in their claim the call carried an intention that was not good, namely that Muhammad called you only so that he might be head among you, revered and followed. Al-Qurtubi gives this view too, under it is said, and calls the phrase a word of warning: Muhammad wants submission to himself so that he may rise over us and rule us as he pleases, so beware of obeying him. Al-Baghawi has a close variant, also under it is said: something intended through Muhammad, that he should become king over us.",
+            "bn": "সা'দী ইউরাদের অর্থ করেন ইউকসাদ, অর্থাৎ যার পেছনে লক্ষ্য আছে। তাদের দাবি ছিল, এ দাওয়াতের পেছনে আছে এমন নিয়ত ও উদ্দেশ্য, যা ভালো নয়। মুহাম্মাদ তোমাদের যেদিকে ডাকছেন, তা শুধু এজন্য যে তিনি তোমাদের সরদার হবেন, তোমাদের কাছে সম্মান পাবেন, তোমরা তাঁর পেছনে চলবে। কুরতুবীও 'বলা হয়' বলে এ মত আনেন, আর কথাটাকে বলেন সতর্কবার্তা: মুহাম্মাদ চান লোকে তাঁর বশ মানুক, যাতে তিনি আমাদের উপরে উঠে ইচ্ছেমতো আমাদের উপর হুকুম চালাতে পারেন, কাজেই তাঁর কথা মানা থেকে সাবধান। বাগাভীর কাছে এর কাছাকাছি একটি মত আছে, সেটিও 'বলা হয়' দিয়ে: মুহাম্মাদকে ঘিরে একটা উদ্দেশ্য আছে, তিনি আমাদের উপর রাজা হবেন।"
+          },
+          {
+            "en": "Two other readings move the phrase away from a motive pinned on the Prophet ﷺ. Al-Qurtubi's first explanation: something intended for the people of the earth, the passing of some people's blessings and reversals coming down on them; al-Baghawi has it under it is said. Al-Qurtubi also cites Muqatil: when 'Umar (RA) accepted Islam and Islam grew strong through him, that weighed on Quraysh, and they said 'Umar's Islam, adding to Islam's strength, was something intended. Al-Baghawi gives this unnamed, as an intent against us. It sets the words after 'Umar's Islam, the Abu Talib reports at the sickbed; both commentators carry both settings unreconciled.",
+            "bn": "বাকি দুটি ব্যাখ্যা কথাটাকে নবী ﷺ-এর উপর চাপানো কোনো মতলব থেকে সরিয়ে নেয়। কুরতুবীর প্রথম ব্যাখ্যা: এ এমন কিছু, যা পৃথিবীর মানুষের জন্য নির্ধারিত, কিছু মানুষের নিয়ামত চলে যাবে, তাদের উপর অবস্থার পালাবদল নেমে আসবে। বাগাভীও 'বলা হয়' বলে একই কথা আনেন। কুরতুবী মুকাতিলের কথাও আনেন: উমর (রাঃ) যখন ইসলাম গ্রহণ করলেন আর তাঁর কারণে ইসলাম শক্তিশালী হলো, কুরাইশের কাছে তা অসহ্য ঠেকল। তারা বলল, ইসলামের শক্তি বাড়ানো উমরের এই ইসলাম গ্রহণের পেছনে কোনো উদ্দেশ্য আছে। বাগাভী এটি কারও নাম ছাড়াই আনেন, আমাদের বিরুদ্ধে একটা উদ্দেশ্য হিসেবে। এ বর্ণনা কথাটিকে রাখে উমরের ইসলাম গ্রহণের পরে, আর আবু তালিবের বর্ণনাগুলো রাখে তাঁর রোগশয্যার পাশে। দুই তাফসীরকারই দুটি প্রেক্ষাপট পাশাপাশি রাখেন, মিলিয়ে দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answer the Saying, Not the Heart",
+          "bn": "জবাব কথার, নিয়তের নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not leave the charge as a mere report. He calls it a shubha, a specious doubt, that passes only with the foolish, and he gives the reason. Whoever calls to a saying, whether true or not, does not have his saying answered by attacking his intention; his intention and his deed belong to him. A saying is answered only by meeting it with what refutes and undoes it: arguments and proofs. In this verse the chiefs offer no such proof against the word they had been asked to say. They speak instead about the man who brought it.",
+            "bn": "সা'দী অভিযোগটাকে শুধু বিবরণ হিসেবে রেখে দেন না। তিনি একে বলেন শুবহা, ঠুনকো সংশয়, যা কেবল নির্বোধদের কাছেই চলে। কারণটাও তিনি বলেন। কেউ যদি কোনো কথার দিকে ডাকে, কথাটা সত্য হোক বা না হোক, তার নিয়তে খোঁচা দিয়ে সে কথার জবাব হয় না। তার নিয়ত আর তার আমল তার নিজের। কথার জবাব হয় কেবল এমন দলিল-প্রমাণ সামনে এনে, যা কথাটাকে বাতিল করে, অসার প্রমাণ করে। এ আয়াতে প্রধানেরা যে কথাটা বলতে বলা হয়েছিল তার বিরুদ্ধে এমন কোনো প্রমাণ আনে না। তারা কথা বলে কথাটার বাহককে নিয়ে।"
+          },
+          {
+            "en": "This is a different move from the ones in the neighbouring verses. At 38:4 the answer was a label, magician and liar. At 38:8 it will be rank: has the reminder been sent down to him, out of all of us? Here it is suspicion of motive, and as-Sa'di's point is that a guess about motive decides nothing about whether a call is right. A sound argument does not become unsound because the one making it might be suspected of wanting something, and a weak one is not rescued by the speaker's good name. Each is tested on its own ground.",
+            "bn": "পাশের আয়াতগুলোর কৌশল থেকে এ কৌশল আলাদা। ৩৮:৪-এ জবাব ছিল একটা তকমা: যাদুকর, মিথ্যুক। ৩৮:৮-এ জবাব হবে মর্যাদা নিয়ে: আমাদের সবার মধ্যে কি তার উপরই উপদেশবাণী নাযিল হলো? আর এখানে জবাব হলো নিয়ত নিয়ে সন্দেহ। সা'দীর কথা হলো, নিয়ত নিয়ে আন্দাজ দিয়ে ঠিক হয় না দাওয়াতটা সঠিক কি না। মজবুত যুক্তি দুর্বল হয়ে যায় না এজন্য যে বক্তার কোনো স্বার্থ আছে বলে সন্দেহ করা যায়। আবার দুর্বল যুক্তি বক্তার সুনামের জোরে বেঁচে যায় না। প্রতিটি কথা যাচাই হয় তার নিজের জমিনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chiefs Then, a Mirror Now",
+          "bn": "সেদিনের সরদার, আজকের আয়না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes particular men, the chiefs of Quraysh in the Prophet's ﷺ own time, and what they said as they left. It licenses nothing against any person or community living now, nor against the descendants of those men. Nor should its words be turned into a weapon: branding present-day opponents as people who impute motives, as these chiefs did, would itself be a judgement about hearts, the very move the verse exposes. Ibn Kathir's English text includes words of censure against those deniers; as at 38:4, they are not repeated here.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নির্দিষ্ট কিছু মানুষের কথা বলে: নবী ﷺ-এর নিজের যুগের কুরাইশ সরদারেরা, আর চলে যাওয়ার সময় তারা যা বলেছিল। আজ বেঁচে থাকা কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, ওই লোকদের বংশধরদের বিরুদ্ধেও না। এর কথাগুলোকে অস্ত্র বানানোও ঠিক নয়। আজকের প্রতিপক্ষের গায়ে 'এরাও ওই সরদারদের মতো নিয়ত নিয়ে খোঁটা দেয়' বলে তকমা লাগানো নিজেই হবে মানুষের মনের বিচার, ঠিক সেই চাল যা আয়াতটি ধরিয়ে দেয়। ইবন কাসীরের ইংরেজি পাঠে ওই অস্বীকারকারীদের প্রতি নিন্দার কিছু শব্দ আছে। ৩৮:৪-এর মতো এখানেও সেগুলো উদ্ধৃত হচ্ছে না।"
+          },
+          {
+            "en": "What the verse offers the reader is a mirror. When a reminder unsettles something I inherited or enjoy, the quickest defence is to ask what the person reminding me is after, and to stop there. The chiefs needed one sentence to do it, and they had an audience that took their word. The harder course is the one as-Sa'di names: set the saying beside the evidence and see whether it stands. The instruction they gave one another, walk on and be patient, can be checked the same way. Patience is worth exactly what it is holding on to.",
+            "bn": "পাঠকের জন্য আয়াতটি একটি আয়না। কোনো উপদেশ যখন আমার উত্তরাধিকারে পাওয়া বা ভালো লাগার কোনো কিছুতে নাড়া দেয়, সবচেয়ে সহজ আত্মরক্ষা হলো জিজ্ঞেস করা, যে মনে করিয়ে দিচ্ছে সে আসলে কী চায়, আর সেখানেই থেমে যাওয়া। সরদারদের এর জন্য এক বাক্যই যথেষ্ট ছিল, আর তাদের কথা মেনে নেওয়ার মতো শ্রোতাও ছিল। কঠিন পথটা সেটাই, যার কথা সা'দী বলেন: কথাটাকে প্রমাণের পাশে রেখে দেখা, সেটা টেকে কি না। তারা একে অন্যকে যে নির্দেশ দিয়েছিল, চলতে থাকো আর অটল থাকো, সেটাকেও একইভাবে যাচাই করা যায়। ধৈর্যের দাম ঠিক ততটুকু, যতটুকু দাম তার আঁকড়ে থাকা জিনিসের।"
+          }
+        ]
+      }
+    ]
+  },
   "38:8": {
     "sections": [
       {

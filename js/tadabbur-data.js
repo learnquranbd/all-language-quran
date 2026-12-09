@@ -52389,6 +52389,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give Allah your full obedience and leave the way out to Him. Relief that comes after submission is His gift, and the sacrifice repeated each year remembers it.",
     "lessonBn": "পূর্ণ আনুগত্য আল্লাহকে দিন, বেরোনোর পথ তাঁর হাতেই ছেড়ে দিন। আত্মসমর্পণের পর যে মুক্তি আসে, তা তাঁরই দান। প্রতি বছরের কুরবানি সেই দানের কথাই মনে করিয়ে দেয়।"
+  },
+  "38:6": {
+    "reflectionEn": "The leading men get up and go, and as they go they steady one another: walk on, and be patient over your gods. Then they close the matter with a single line: this is something intended. They do not say what in the call is false. They say what the caller must be after. It is a quick move, and it spares them the work of weighing what they heard. Their patience, which could have been a virtue, is spent on holding fast to what cannot help them. I know that move. When a reminder corners me, I sometimes reach for the speaker's motives instead of the reminder's point. What is my patience holding on to, and do I answer what was said, or who said it?",
+    "reflectionBn": "নেতৃস্থানীয় লোকেরা উঠে চলে যায়। যেতে যেতে একে অন্যকে সামলায়: চলতে থাকো, তোমাদের উপাস্যদের নিয়ে অটল থাকো। তারপর এক বাক্যে ব্যাপারটা চুকিয়ে দেয়: এর পেছনে নিশ্চয় কোনো মতলব আছে। দাওয়াতের কোন কথাটা ভুল, তা তারা বলে না। বলে, যে ডাকছে সে আসলে কী চায়। চালটা সহজ, শোনা কথাটা মেপে দেখার খাটুনি থেকে বাঁচিয়ে দেয়। যে ধৈর্য গুণ হতে পারত, তা খরচ হয় এমন কিছু আঁকড়ে থাকতে, যা তাদের কোনো কাজে আসে না। চালটা আমার চেনা। কোনো উপদেশ যখন আমাকে কোণঠাসা করে, আমিও কখনো কখনো কথার বদলে বক্তার নিয়ত খুঁজতে বসি। আমার ধৈর্য কী আঁকড়ে আছে? আর আমি জবাব দিই কী বলা হলো তার, নাকি কে বলল তার?",
+    "pointsEn": [
+      "When someone last told me something I did not want to hear, did I answer the point, or guess at their motive?",
+      "What habit or loyalty am I holding on to with real patience, and would it survive an honest look?",
+      "Do the people around me help me examine what I believe, or only tell me to keep walking?",
+      "Is there a call to good I have set aside by deciding that the person behind it must have an agenda?",
+      "If I suspect someone's intention, what evidence would I still need to answer what they actually said?"
+    ],
+    "pointsBn": [
+      "শেষবার কেউ যখন আমাকে অপছন্দের কোনো কথা বলেছে, আমি কি কথাটার জবাব দিয়েছি, নাকি তার মতলব আন্দাজ করেছি?",
+      "কোন অভ্যাস বা কোন টানকে আমি সত্যিকারের ধৈর্য নিয়ে আঁকড়ে আছি? খোলা চোখে দেখলে সেটা কি টিকবে?",
+      "আমার চারপাশের মানুষেরা কি আমাকে নিজের বিশ্বাস যাচাই করতে সাহায্য করে, নাকি শুধু বলে, চলতে থাকো?",
+      "ভালোর দিকে এমন কোনো ডাক কি আছে, যা আমি এই ভেবে সরিয়ে রেখেছি যে এর পেছনের মানুষটার নিশ্চয় কোনো স্বার্থ আছে?",
+      "কারও নিয়ত নিয়ে সন্দেহ হলেও, সে আসলে যা বলেছে তার জবাব দিতে আমার কোন প্রমাণ লাগবে?"
+    ],
+    "lessonEn": "Answer a call by weighing what it says against the evidence, not by guessing at the caller's motive, and make sure your patience is spent on what is true.",
+    "lessonBn": "কোনো দাওয়াতের জবাব দিন তার কথাকে প্রমাণের সঙ্গে মিলিয়ে, ডাকদাতার নিয়ত আন্দাজ করে নয়। আর খেয়াল রাখুন, আপনার ধৈর্য যেন সত্যের পেছনে খরচ হয়।"
   }
 };
 
