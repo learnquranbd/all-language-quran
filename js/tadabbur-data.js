@@ -51889,6 +51889,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's promise of the raising and the reckoning is true: do not let the world's comforts keep you busy, and do not let Satan lull you into sinning while you wish for forgiveness.",
     "lessonBn": "পুনরুত্থান ও হিসাবের ব্যাপারে আল্লাহর ওয়াদা সত্য। দুনিয়ার আরাম যেন আপনাকে ব্যস্ত করে না রাখে, আর শয়তান যেন আপনাকে গুনাহে ডুবিয়ে রেখে শুধু মাফের আশায় ভুলিয়ে না রাখে।"
+  },
+  "36:44": {
+    "reflectionEn": "The sentence before this one ends with no one to answer the cry and no rescue. Then six words turn it around: except as a mercy from Us, and an enjoyment for a time. Every crossing that ended at home, every ordinary day that did not end in loss, sits inside that exception. Nothing in me earned it. It is mercy, and it is lent. The enjoyment has an end, a time already known to Him, whether my own death or the Hour. And the respite has a purpose: that people may turn back and make up what they let slip. So the question is not only whether I am safe today. It is what I am doing with the time that safety gives me.",
+    "reflectionBn": "এর আগের বাক্যটি শেষ হয়েছে এভাবে: ডাকে সাড়া দেওয়ার কেউ নেই, উদ্ধারও নেই। তারপর ছয়টি শব্দ পুরো কথাটা ঘুরিয়ে দেয়: তবে আমার পক্ষ থেকে রহমত হিসেবে, আর কিছু কালের জন্য ভোগের সুযোগ হিসেবে। যে সফর নিরাপদে ঘরে এসে শেষ হয়েছে, যে সাধারণ দিন কোনো ক্ষতি ছাড়াই কেটে গেছে, সবই এই ব্যতিক্রমের ভেতরে। এর কিছুই আমার উপার্জন নয়। এ রহমত, আর এ ধার দেওয়া সময়। ভোগের সুযোগটারও শেষ আছে, তাঁর জানা একটি সময়ে, সেটা আমার মৃত্যু হোক বা কিয়ামত। আর এই অবকাশের একটা উদ্দেশ্যও আছে: মানুষ যেন ফিরে আসে, যা হেলায় হারিয়েছে তা পুষিয়ে নেয়। তাই প্রশ্ন শুধু এটা নয় যে আজ আমি নিরাপদ কি না। প্রশ্ন হলো, এই নিরাপত্তা আমাকে যে সময় দিচ্ছে, তা দিয়ে আমি কী করছি।",
+    "pointsEn": [
+      "Which ordinary safety in my life, a journey, a recovery, a narrow escape, have I treated as my own doing rather than His mercy?",
+      "If the time I have been given ends at my death, what have I let slip that I still need to make up before then?",
+      "When the consequences of my faults are delayed, do I read the delay as approval, or as a door held open for me to return?",
+      "When I am reminded of what lies ahead of me and what I have left behind, do I listen, or do I turn away?",
+      "How would today change if I lived it as enjoyment lent for a time rather than something owed to me?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন সাধারণ নিরাপত্তাকে, কোনো সফর, কোনো রোগ থেকে সেরে ওঠা, কোনো অল্পের জন্য বেঁচে যাওয়াকে, আমি তাঁর রহমত না ভেবে নিজের কৃতিত্ব ভেবেছি?",
+      "আমাকে দেওয়া সময় যদি আমার মৃত্যুতেই শেষ হয়, তবে কী কী আমি হেলায় হারিয়েছি, যা তার আগেই পুষিয়ে নেওয়া দরকার?",
+      "আমার ভুলের পরিণাম যখন দেরিতে আসে, আমি কি সেই দেরিকে সম্মতি ভাবি, নাকি ভাবি ফিরে আসার জন্য খোলা রাখা দরজা?",
+      "সামনে কী আসছে আর পেছনে কী রেখে এসেছি, এ কথা যখন কেউ মনে করিয়ে দেয়, আমি কি শুনি, নাকি মুখ ফিরিয়ে নিই?",
+      "আজকের দিনটাকে যদি আমার পাওনা না ভেবে কিছু কালের জন্য ধার দেওয়া ভোগ ভাবি, তবে দিনটা কেমন বদলে যাবে?"
+    ],
+    "lessonEn": "Every safe day is a mercy from Allah and a respite with an end. Use the time you are given to turn back to Him and make up what you let slip.",
+    "lessonBn": "প্রতিটি নিরাপদ দিন আল্লাহর রহমত, আর এমন এক অবকাশ যার শেষ আছে। যে সময় পেয়েছেন, তা কাজে লাগান তাঁর দিকে ফিরে আসতে আর যা হেলায় হারিয়েছেন তা পুষিয়ে নিতে।"
   }
 };
 

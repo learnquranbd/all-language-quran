@@ -2371,6 +2371,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Threat Turns",
+          "bn": "যেখানে হুমকির মোড় ঘোরে"
+        },
+        "p": [
+          {
+            "en": "Illa rahmatan minna wa-mata'an ila hin: except as a mercy from Us and an enjoyment for a time. In Arabic it is six words, and it cannot stand alone. It finishes the sentence that 36:43 began, where Allah says that if He willed He would drown them, with no one to answer their cry and no rescue. The ships, the camels and that threat are treated under 36:42. What follows here concerns the six words themselves: what kind of exception they make, how long the time is, and why it is given.",
+            "bn": "ইল্লা রাহমাতাম মিন্না ওয়া মাতাআন ইলা হীন: তবে আমার পক্ষ থেকে রহমত হিসেবে, আর কিছু কালের জন্য ভোগের সুযোগ হিসেবে। আরবিতে মাত্র ছয়টি শব্দ, আর এগুলো একা দাঁড়াতে পারে না। ৩৬:৪৩ আয়াতে যে বাক্য শুরু হয়েছিল, এখানে তা শেষ হচ্ছে। সেখানে আল্লাহ বলেছেন, তিনি চাইলে তাদের ডুবিয়ে দিতেন, তখন তাদের ডাকে সাড়া দেওয়ার কেউ থাকত না, উদ্ধারও পেত না। নৌকা, উট আর সেই হুমকির আলোচনা আছে ৩৬:৪২ আয়াতের প্রবন্ধে। এখানে কথা শুধু এই ছয়টি শব্দ নিয়ে: এগুলো কেমন ব্যতিক্রম তৈরি করে, সময়টা কত দীর্ঘ, আর সময়টা কেন দেওয়া হয়।"
+          },
+          {
+            "en": "At-Tabari shows how the two verses join. Explaining wa-mata'an ila hin, he writes: and that We give them enjoyment until a term that they will reach. Then he sets the two verses into one sentence, as if Allah had said: nor are they rescued, except that We have mercy on them and so give them enjoyment until a term. Al-Baghawi reads it the same way: except that He has mercy on them and grants them enjoyment until their terms. On that reading, once every helper is ruled out, His mercy is the rescue that remains.",
+            "bn": "দুই আয়াত কীভাবে জোড়া লাগে, তাবারী তা দেখিয়ে দেন। ওয়া মাতাআন ইলা হীন-এর ব্যাখ্যায় তিনি লেখেন: আর যেন আমি তাদের ভোগের সুযোগ দিই এমন এক মেয়াদ পর্যন্ত, যেখানে তারা পৌঁছবে। তারপর দুই আয়াতকে তিনি এক বাক্যে বসান, যেন আল্লাহ বলেছেন: তারা উদ্ধারও পাবে না, তবে আমি যদি তাদের উপর রহম করি আর এক মেয়াদ পর্যন্ত তাদের ভোগের সুযোগ দিই। বাগাভীও একইভাবে পড়েন: তবে তিনি যদি তাদের উপর রহম করেন আর তাদের মেয়াদ পর্যন্ত ভোগের সুযোগ দেন। এভাবে পড়লে সব সাহায্যকারী বাদ পড়ার পর বাকি থাকে শুধু তাঁর রহমত।"
+          },
+          {
+            "en": "The verse also closes a passage. Wa-ayatun lahum, and a sign for them, opens 36:33 on the dead earth brought to life, 36:37 on the night stripped of the day, and 36:41 on the laden ship. The run of signs that began with grain to eat ends here, on mercy and a limited time. The next verse turns from the signs to the people they were shown to: when it is said to them, beware of what is before you and what is behind you, perhaps you will receive mercy (36:45).",
+            "bn": "আয়াতটি একটি অংশের সমাপ্তিও টানে। ওয়া আয়াতুল লাহুম, তাদের জন্য একটি নিদর্শন: এই কথা দিয়ে শুরু হয়েছে ৩৬:৩৩, যেখানে মৃত জমিনকে জীবিত করার কথা; ৩৬:৩৭, যেখানে রাত থেকে দিনকে খসিয়ে নেওয়ার কথা; আর ৩৬:৪১, যেখানে বোঝাই নৌকার কথা। খাওয়ার শস্য দিয়ে যে নিদর্শনের ধারা শুরু হয়েছিল, তা শেষ হলো রহমত আর সীমিত সময়ের কথায়। পরের আয়াত নিদর্শন থেকে চোখ ফেরায় সেই মানুষদের দিকে, যাদের সেগুলো দেখানো হয়েছিল: যখন তাদের বলা হয়, তোমাদের সামনে যা আছে আর পেছনে যা আছে তা থেকে সাবধান হও, যাতে তোমরা রহমত পাও (৩৬:৪৫)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Accusative Read Three Ways",
+          "bn": "এক যবরের তিন পাঠ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, in the Arabic, names the grammar before anything else: this is an istithna' munqati', a disconnected exception. In such an exception, what follows illa is not one more member of the group named before it. What 36:43 denies the travellers is a helper to answer their cry and a rescue, and a mercy from Allah is not one of those means; it stands outside the list. So his restatement opens with wa-lakin, but, rather than with except. The rest of his gloss, on travel by land and sea, is quoted under 36:42.",
+            "bn": "আরবি তাফসীরে ইবন কাসীর সবার আগে ব্যাকরণের কথা বলেন: এটি ইসতিসনা মুনকাতি, বিচ্ছিন্ন ব্যতিক্রম। এমন ব্যতিক্রমে ইল্লা-র পরে যা আসে, তা আগে উল্লেখ করা দলের আরেকজন সদস্য নয়। ৩৬:৪৩ আয়াত মুসাফিরদের কাছ থেকে কেড়ে নিয়েছে দুটি জিনিস: ডাকে সাড়া দেওয়ার মতো সাহায্যকারী, আর উদ্ধার। আল্লাহর রহমত সেই উপায়গুলোর একটি নয়, তা ওই তালিকার বাইরে। তাই তাঁর ব্যাখ্যা শুরু হয় ওয়া লাকিন দিয়ে, যার অর্থ বরং, ইল্লা অর্থাৎ ছাড়া দিয়ে নয়। স্থলে ও সাগরে সফর নিয়ে তাঁর বাকি ব্যাখ্যা ৩৬:৪২ আয়াতের প্রবন্ধে উদ্ধৃত হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi records two grammarians on why rahmatan is in the accusative. Al-Kisa'i says it is accusative as the thing excepted. Az-Zajjaj says it is accusative as a maf'ul min ajlihi, an object of purpose, so that the sense is for mercy, with mata'an joined to it. On al-Kisa'i's account the words name what is excepted from the denial of rescue. On az-Zajjaj's they name a purpose: for mercy, and for an enjoyment until a time. Al-Qurtubi gives both views and does not choose between them.",
+            "bn": "রাহমাতান শব্দটি কেন যবরযুক্ত, এ নিয়ে কুরতুবী দুজন ব্যাকরণবিদের মত উল্লেখ করেন। কিসাঈ বলেন, ব্যতিক্রমের কারণে এটি যবরযুক্ত, অর্থাৎ এটিই সেই জিনিস যাকে বাদ রাখা হয়েছে। যাজ্জাজ বলেন, এটি মাফউল মিন আজলিহী, উদ্দেশ্য বোঝানো কর্ম। তখন অর্থ দাঁড়ায় রহমতের জন্য, আর মাতাআন শব্দটি তার সঙ্গে যুক্ত। কিসাঈর ব্যাখ্যায় শব্দগুলো বলে দেয়, উদ্ধার না পাওয়ার কথা থেকে কী বাদ রাখা হলো। যাজ্জাজের ব্যাখ্যায় শব্দগুলো উদ্দেশ্য জানায়: রহমতের জন্য, আর কিছু কাল ভোগের সুযোগ দেওয়ার জন্য। কুরতুবী দুটি মতই উল্লেখ করেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "With Ibn Kathir's label there are three descriptions of one short phrase, and they are kept here side by side, as the sources leave them. One word sits the same in all three: minna, from Us. Whatever the grammar of the exception, the mercy is not described as luck, or the calm of the sea, or the skill of the sailors. It is named by its source, and the source speaks in the first person, as the One who could have willed the drowning.",
+            "bn": "ইবন কাসীরের নামকরণ ধরলে একটি ছোট বাক্যাংশের তিনটি বিবরণ পাওয়া গেল। উৎসগুলো যেভাবে রেখেছে, এখানেও সেভাবেই পাশাপাশি রাখা হলো। তিন ব্যাখ্যাতেই একটি শব্দ একই জায়গায় থাকে: মিন্না, আমার পক্ষ থেকে। ব্যতিক্রমের ব্যাকরণ যা-ই হোক, রহমতকে এখানে ভাগ্য বলা হয়নি, সাগরের শান্ত থাকা বলা হয়নি, মাঝিদের দক্ষতাও বলা হয়নি। রহমতের পরিচয় দেওয়া হয়েছে তার উৎস দিয়ে। আর সেই উৎস নিজেই বলছেন, আমার পক্ষ থেকে। তিনিই সেই সত্তা, যিনি চাইলে ডুবিয়েও দিতে পারতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Long a Hin Runs",
+          "bn": "হীন কত দূর গড়ায়"
+        },
+        "p": [
+          {
+            "en": "Hin names a stretch of time without fixing its length, and the commentators give it an end in different ways. Qatada says: to death. At-Tabari gives this by his own chain, from Bishr, from Yazid, from Sa'id, from Qatada, after noting that the people of interpretation said what he had said; al-Qurtubi relays it from Qatada as well. Yahya ibn Sallam, in al-Qurtubi, says instead: to the Resurrection. One gloss measures the time by each person's life, the other by the life of the world itself.",
+            "bn": "হীন শব্দটি একটি সময়কালের নাম, কিন্তু তার দৈর্ঘ্য বেঁধে দেয় না। তাফসীরকারেরা এর শেষ সীমা টানেন ভিন্ন ভিন্নভাবে। কাতাদা বলেন: মৃত্যু পর্যন্ত। তাবারী কথাটি আনেন নিজের সনদে, বিশর থেকে, ইয়াযীদ থেকে, সাঈদ থেকে, কাতাদা থেকে। তার আগে তিনি জানিয়ে দেন, তাফসীরের আলেমরাও তাঁর মতোই বলেছেন। কুরতুবীও কাতাদা থেকে কথাটি উদ্ধৃত করেন। আর কুরতুবীর বর্ণনায় ইয়াহইয়া ইবন সাল্লাম বলেন ভিন্ন কথা: কিয়ামত পর্যন্ত। একটি ব্যাখ্যা সময় মাপে প্রত্যেক মানুষের জীবন দিয়ে, অন্যটি মাপে গোটা দুনিয়ার আয়ু দিয়ে।"
+          },
+          {
+            "en": "The other commentaries describe the end without choosing between those two names. Al-Baghawi says: to the running out of their terms, ila inqida'i ajalihim. At-Tabari supports his own paraphrase, a term that they will reach, with Qatada's report. Ibn Kathir, in both the Arabic and the abridged English, says: until a time known to Allah. His wording does not name the end at all. It leaves the date with Him who set it, and says only that He knows it.",
+            "bn": "বাকি তাফসীরগুলো শেষ সীমার বর্ণনা দেয়, কিন্তু ওই দুই নামের কোনোটি বেছে নেয় না। বাগাভী বলেন: তাদের মেয়াদ ফুরিয়ে যাওয়া পর্যন্ত, ইলা ইনকিদাই আজালিহিম। তাবারীর নিজের ব্যাখ্যা হলো, এমন এক মেয়াদ যেখানে তারা পৌঁছবে, আর এ ব্যাখ্যার সমর্থনেই তিনি কাতাদার বর্ণনা আনেন। ইবন কাসীর আরবি তাফসীরে এবং সংক্ষিপ্ত ইংরেজি সংস্করণে, দুই জায়গাতেই বলেন: আল্লাহর জানা এক সময় পর্যন্ত। তাঁর কথায় শেষ সীমার কোনো নামই নেই। তারিখটা তিনি ছেড়ে দেন যিনি তা ঠিক করেছেন তাঁর হাতে, শুধু এটুকু বলেন যে তারিখটা তাঁর জানা।"
+          },
+          {
+            "en": "Al-Qurtubi's closing words on the verse mention both ends together, death and the Resurrection, without ranking them, and the two glosses are left side by side here as Qatada and Yahya ibn Sallam gave them. What they share is plain enough to state without settling anything. Whichever end is meant, the respite in this verse is bounded. On neither reading is the enjoyment open-ended, and on neither do those enjoying it know the date.",
+            "bn": "আয়াতের আলোচনার শেষ কথায় কুরতুবী দুটি সীমাই একসঙ্গে বলেন, মৃত্যু আর কিয়ামত, কোনোটিকে আগে-পিছে না রেখে। কাতাদা আর ইয়াহইয়া ইবন সাল্লাম যেভাবে বলেছেন, দুটি ব্যাখ্যা এখানে সেভাবেই পাশাপাশি থাকল। তবে দুই ব্যাখ্যায় যে মিল, তা কোনো মীমাংসা ছাড়াই বলা যায়। যে সীমাই বোঝানো হোক, এ আয়াতের অবকাশ সীমিত। কোনো পাঠেই ভোগের সুযোগ অফুরন্ত নয়, আর কোনো পাঠেই যে ভোগ করছে সে তারিখটা জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Allowance With an End",
+          "bn": "যে ভাতার শেষ আছে"
+        },
+        "p": [
+          {
+            "en": "Mata' is what is used and enjoyed for a while. At-Tabari turns the noun into a verb with Allah as its subject, li-numatti'ahum, that We give them enjoyment, and as-Sa'di writes tamti'an lahum, granting them enjoyment. In both, the time is something given, as the mercy is given, not something the travellers hold of themselves. The verse pairs the two nouns, and the pairing carries the point: what keeps them from drowning is mercy, and what they live on afterwards is an allowance with an end.",
+            "bn": "মাতা মানে এমন জিনিস, যা কিছুদিন ব্যবহার করা যায়, ভোগ করা যায়। তাবারী বিশেষ্যটিকে ক্রিয়া বানিয়ে দেন, যার কর্তা আল্লাহ: লিনুমাত্তিআহুম, যেন আমি তাদের ভোগের সুযোগ দিই। সা'দী লেখেন তামতীআন লাহুম, তাদের ভোগের সুযোগ দিয়ে। দুজনের কথাতেই সময়টা দান, ঠিক যেমন রহমতও দান। মুসাফিরেরা নিজের জোরে তা ধরে রাখে না। আয়াতটি দুটি বিশেষ্যকে জোড়া বেঁধেছে, আর সেই জোড়াতেই আসল কথা: ডুবে যাওয়া থেকে যা তাদের বাঁচিয়ে রাখে তা রহমত, আর এরপর যার উপর তারা বাঁচে তা এমন এক ভাতা, যার শেষ আছে।"
+          },
+          {
+            "en": "The Qur'an uses the same phrase of human life elsewhere. When Adam (AS) and his wife were sent down, Allah said: for you on the earth is a place of settlement and enjoyment for a time (2:36, and again 7:24). Tents of hide and furnishings of wool and hair are enjoyment for a time in 16:80. And in 35:45, the closing verse of the surah before Ya-Sin, Allah says that if He took people to task for what they earned He would leave no creature on the earth's back, but He defers them for a specified term.",
+            "bn": "মানুষের জীবন নিয়ে কুরআন অন্যত্রও একই কথা ব্যবহার করেছে। আদম (আঃ) ও তাঁর স্ত্রীকে যখন নামিয়ে দেওয়া হলো, আল্লাহ বললেন: দুনিয়াতে তোমাদের জন্য আছে থাকার জায়গা আর কিছু কালের জন্য ভোগের সুযোগ (২:৩৬, আবার ৭:২৪)। পশুর চামড়ার তাঁবু আর পশম ও লোমের আসবাব ১৬:৮০ আয়াতে কিছু কালের ভোগের সামগ্রী। আর ৩৫:৪৫ আয়াতে, ইয়াসীনের আগের সূরার শেষ আয়াতে, আল্লাহ বলেন: মানুষ যা কামাই করেছে তার জন্য তিনি যদি তাদের পাকড়াও করতেন, তবে পৃথিবীর পিঠে কোনো প্রাণী রাখতেন না। কিন্তু তিনি তাদের অবকাশ দেন একটি নির্দিষ্ট মেয়াদ পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spared So They Might Return",
+          "bn": "ফিরে আসার জন্য রেহাই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains the sparing and its purpose in one line: in that We did not drown them, lutfan bihim, out of gentleness toward them, and granting them enjoyment until a time, la'allahum yarji'un, that perhaps they may return, or make up what fell short from them. Al-Muyassar says nearly the same: except that We have mercy on them, so We rescue them and give them enjoyment until a term, that perhaps they may return and make up what they neglected. On both readings the time is not idle. It is given for something.",
+            "bn": "রেহাই আর তার উদ্দেশ্য, দুটোই সা'দী এক বাক্যে বলে দেন: আমি তাদের ডুবিয়ে দিইনি, লুতফান বিহিম, তাদের প্রতি কোমলতা দেখিয়ে, আর কিছু কাল পর্যন্ত তাদের ভোগের সুযোগ দিয়ে, লাআল্লাহুম ইয়ারজিঊন, যাতে তারা ফিরে আসে, অথবা তাদের যে ত্রুটি হয়েছে তা পুষিয়ে নেয়। মুয়াসসারের কথাও প্রায় একই: তবে আমি যদি তাদের উপর রহম করি, তাই তাদের উদ্ধার করি আর এক মেয়াদ পর্যন্ত ভোগের সুযোগ দিই, যাতে তারা ফিরে আসে আর যা অবহেলায় ছেড়েছে তা পুষিয়ে নেয়। দুই পাঠেই সময়টা অলস পড়ে থাকার জন্য নয়। একটা কিছুর জন্যই তা দেওয়া।"
+          },
+          {
+            "en": "The two join the hopes with different words, as-Sa'di with aw, or, and al-Muyassar with wa, and, but both name the same two things: a return to Allah, and the repair of what was let slip. The verb they share, istadraka, is to catch up with something before it is lost, and it suits a respite with an end. A few verses later, 36:50 shows the moment when the time is over: they will not be able to leave a bequest, nor return to their families.",
+            "bn": "দুই আশাকে তাঁরা জুড়েছেন আলাদা শব্দে। সা'দী লেখেন আও, অথবা; মুয়াসসার লেখে ওয়া, এবং। কিন্তু দুজনেই একই দুটি জিনিসের নাম নেন: আল্লাহর দিকে ফিরে আসা, আর যা হেলায় হারিয়েছে তা মেরামত করা। দুজনের ব্যবহার করা ক্রিয়া ইসতাদরাকা, মানে কোনো কিছু হাতছাড়া হওয়ার আগেই তা ধরে ফেলা। যে অবকাশের শেষ আছে, তার সঙ্গে এ শব্দ খুব মানায়। কয়েক আয়াত পরেই ৩৬:৫০ দেখায় সময় ফুরিয়ে যাওয়ার মুহূর্তটা: তারা না পারবে কোনো ওসিয়ত করতে, না পারবে পরিবারের কাছে ফিরে যেতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hastened Then, Deferred Now",
+          "bn": "তখন ত্বরিত, এখন স্থগিত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi, after Yahya ibn Sallam's gloss, draws a contrast across history. Allah hastened the punishment of the earlier nations, and deferred the punishment of the Ummah of Muhammad ﷺ, even if they denied him, until death and the Resurrection. On this reading the respite in 36:44 belongs to a larger pattern. Those of this Ummah who denied him are not swept away at once, as earlier peoples were; their account is left to death and to the Day of Rising.",
+            "bn": "ইয়াহইয়া ইবন সাল্লামের ব্যাখ্যার পর কুরতুবী ইতিহাসজুড়ে একটা তুলনা টানেন। আল্লাহ আগের জাতিগুলোর শাস্তি ত্বরান্বিত করেছিলেন। আর মুহাম্মাদ ﷺ-এর উম্মতের শাস্তি পিছিয়ে দিয়েছেন মৃত্যু ও কিয়ামত পর্যন্ত, যদিও তারা তাঁকে অস্বীকার করে। এভাবে পড়লে ৩৬:৪৪ আয়াতের অবকাশ আরও বড় এক ধারার অংশ। এই উম্মতের যারা তাঁকে অস্বীকার করেছে, আগের জাতিগুলোর মতো তাদের এক ধাক্কায় মুছে ফেলা হয় না। তাদের হিসাব রেখে দেওয়া হয় মৃত্যু আর কিয়ামতের দিনের জন্য।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it or reports an occasion of its revelation. A general narration, not attached to this verse, speaks to what a deferral is. Al-Bukhari includes it in his Sahih (4686): \"Narrated Abu Musa: Allah's Messenger (ﷺ) said, 'Allah gives respite to the oppressor, but when He takes him over, He never releases him.' Then he recited:-- 'Such is the seizure of your Lord when He seizes (population of) towns in the midst of their wrong: Painful indeed, and severe is His seizure.' (11:102)\" On its words, a respite is not a release.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাজিলের কোনো প্রেক্ষাপটও বলেনি। একটি সাধারণ হাদীস আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়, তবে অবকাশ কী জিনিস তা বলে দেয়। বুখারী তাঁর সহীহ গ্রন্থে তা এনেছেন (৪৬৮৬): \"আবূ মূসা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: আল্লাহ জালিমকে অবকাশ দেন, কিন্তু যখন তাকে পাকড়াও করেন, তখন আর ছাড়েন না। তারপর তিনি তিলাওয়াত করলেন: এরকমই তোমার রবের পাকড়াও, যখন তিনি জনপদগুলোকে পাকড়াও করেন তাদের জুলুমে লিপ্ত অবস্থায়। নিশ্চয়ই তাঁর পাকড়াও যন্ত্রণাদায়ক, কঠিন। (১১:১০২)\" (আমাদের অনুবাদ) এর কথা অনুযায়ী অবকাশ মানে মুক্তি নয়।"
+          },
+          {
+            "en": "The 'them' of these verses are the deniers addressed in the passage, the people of 36:45 to 36:47 who turned from every sign and mocked the command to spend. The verse describes what the text describes about them, and it licenses nothing against any living person or community. It gives no one the right to point at another and call his safety a mere deferral, or to read a neighbour's quiet life as a sign of punishment to come. The respite is His to give, and the reckoning is His alone.",
+            "bn": "এ আয়াতগুলোতে 'তারা' বলতে এই অংশে সম্বোধিত অস্বীকারকারীদের বোঝানো হয়েছে, ৩৬:৪৫ থেকে ৩৬:৪৭ আয়াতের সেই লোকেরা, যারা প্রতিটি নিদর্শন থেকে মুখ ফিরিয়েছে আর দান করার আদেশ নিয়ে ঠাট্টা করেছে। আয়াতটি তাদের সম্পর্কে শুধু ততটুকুই বলে, যতটুকু পাঠে আছে। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। কেউ অন্যের দিকে আঙুল তুলে বলতে পারে না যে তার নিরাপত্তা নিছক অবকাশ। প্রতিবেশীর শান্ত জীবনকে আসন্ন শাস্তির আলামত ভাবারও অধিকার কারও নেই। অবকাশ দেওয়া তাঁর কাজ, আর হিসাব নেওয়াও কেবল তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Offered, Then Refused",
+          "bn": "রহমতের ডাক, তারপর মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "The root of the verse's first noun returns in the verse after it. In 36:44 the mercy is already given: the sea is held back. In 36:45 it is held out as a hope, when it is said to them, beware of what is before you and what is behind you, la'allakum turhamun, perhaps you will receive mercy. And 36:46 gives their answer: no sign comes to them from the signs of their Lord but they turn away from it. The time that as-Sa'di and al-Muyassar read as room to return is met with turning aside.",
+            "bn": "আয়াতের প্রথম বিশেষ্যটির মূল ধাতু পরের আয়াতে আবার ফিরে আসে। ৩৬:৪৪ আয়াতে রহমত আগেই দেওয়া হয়ে গেছে: সাগরকে থামিয়ে রাখা হয়েছে। ৩৬:৪৫ আয়াতে সেই রহমত সামনে রাখা হয় আশা হিসেবে। তাদের বলা হয়, তোমাদের সামনে যা আছে আর পেছনে যা আছে তা থেকে সাবধান হও, লাআল্লাকুম তুরহামূন, যাতে তোমরা রহমত পাও। আর ৩৬:৪৬ আয়াতে তাদের জবাব: তাদের রবের নিদর্শনগুলোর কোনো নিদর্শন তাদের কাছে এলেই তারা তা থেকে মুখ ফিরিয়ে নেয়। সা'দী আর মুয়াসসার যে সময়কে ফিরে আসার সুযোগ হিসেবে পড়েছেন, সেই সময়ের জবাব এল মুখ ফেরানো দিয়ে।"
+          },
+          {
+            "en": "The Qur'an shows the other way the same gift can be met. Of the people of Yunus (AS) it says: when they believed, We removed from them the punishment of disgrace in the life of this world and gave them enjoyment for a time (10:98; 37:148 says the same). The words are those of 36:44, enjoyment until a hin, but there they follow belief. And in 21:111 the Prophet ﷺ is told to say of what was promised: I do not know; perhaps it is a trial for you and an enjoyment for a time.",
+            "bn": "একই দান কীভাবে অন্যভাবে গ্রহণ করা যায়, কুরআন তাও দেখায়। ইউনুস (আঃ)-এর কওম সম্পর্কে বলা হয়েছে: তারা যখন ঈমান আনল, আমি দুনিয়ার জীবনে তাদের থেকে লাঞ্ছনার শাস্তি সরিয়ে দিলাম আর কিছু কালের জন্য তাদের ভোগের সুযোগ দিলাম (১০:৯৮; ৩৭:১৪৮ আয়াতেও একই কথা)। শব্দগুলো ৩৬:৪৪ আয়াতেরই, এক হীন পর্যন্ত ভোগের সুযোগ, কিন্তু সেখানে তা এসেছে ঈমানের পরে। আর ২১:১১১ আয়াতে নবী ﷺ-কে প্রতিশ্রুত বিষয় সম্পর্কে বলতে বলা হয়েছে: আমি জানি না, হয়তো এটা তোমাদের জন্য পরীক্ষা আর কিছু কালের ভোগের সুযোগ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Inside the Exception",
+          "bn": "ব্যতিক্রমের ভেতরে বেঁচে থাকা"
+        },
+        "p": [
+          {
+            "en": "Read for oneself, the verse asks that ordinary safety be seen as the exception it is. A crossing that ends at home, an illness that passes, a day that closes as quietly as it began: each falls under illa rahmatan minna, not owed, not earned, held back from loss by His mercy. And each is mata' ila hin, a real enjoyment with a measured end, an end that Qatada calls death, Yahya ibn Sallam the Resurrection, and Ibn Kathir a time known to Allah.",
+            "bn": "নিজের জীবনের দিকে তাকিয়ে পড়লে আয়াতটি বলে, সাধারণ নিরাপত্তাকে তার আসল চেহারায় দেখুন: এটা ব্যতিক্রম। যে সফর ঘরে এসে শেষ হলো, যে অসুখ সেরে গেল, যে দিন যেমন শান্তভাবে শুরু হয়েছিল তেমনি শেষ হলো, সবই ইল্লা রাহমাতাম মিন্না-র ভেতরে। এগুলো আপনার পাওনা নয়, আপনার উপার্জনও নয়। তাঁর রহমতই এগুলোকে ক্ষতি থেকে আগলে রেখেছে। আবার প্রতিটিই মাতাআন ইলা হীন, সত্যিকারের ভোগ, কিন্তু মাপা শেষসহ। সেই শেষকে কাতাদা বলেন মৃত্যু, ইয়াহইয়া ইবন সাল্লাম বলেন কিয়ামত, আর ইবন কাসীর বলেন আল্লাহর জানা এক সময়।"
+          },
+          {
+            "en": "So the fitting answer is the one as-Sa'di and al-Muyassar name: to return, and to make up what was let slip, while the time lasts. A believer reads the delay of consequences for his own faults not as approval but as room to repent, and does not wait to be reminded twice. The mercy that kept the boat afloat is the same mercy that keeps the door open today. The single blast of 36:49, which seizes them while they are still disputing, shows how suddenly such a time can close.",
+            "bn": "তাই সঠিক জবাব সেটাই, যার কথা সা'দী আর মুয়াসসার বলেছেন: সময় থাকতে থাকতে ফিরে আসা, আর যা হেলায় হারিয়েছেন তা পুষিয়ে নেওয়া। মুমিন নিজের ভুলের পরিণাম দেরিতে এলে সেটাকে সম্মতি ভাবেন না। তিনি ভাবেন, এ তওবার সুযোগ। দ্বিতীয়বার মনে করিয়ে দেওয়ার অপেক্ষাও তিনি করেন না। যে রহমত নৌকাকে ভাসিয়ে রেখেছিল, সেই রহমতই আজ দরজা খোলা রেখেছে। ৩৬:৪৯ আয়াতের একটিমাত্র বিকট আওয়াজ, যা তাদের পাকড়াও করবে তারা বিবাদে লিপ্ত থাকা অবস্থায়, দেখিয়ে দেয় এমন সময় কত হঠাৎ শেষ হয়ে যেতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "36:47": {
     "sections": [
       {
