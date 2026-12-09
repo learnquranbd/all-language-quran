@@ -6087,6 +6087,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:85": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply to Musa's Command",
+          "bn": "মূসার (আঃ) নির্দেশের জবাব"
+        },
+        "p": [
+          {
+            "en": "Musa (AS) has just spoken to the believers among his people in 10:84: if you have believed in Allah, then rely on Him, if you are Muslims. This verse is their reply, and it opens with fa-qalu, so they said, the fa joining the answer directly to the command. At-Tabari names the speakers plainly: Musa's people said to Musa. As-Sa'di adds a single word, mumtathilin, complying with what he told them, and Ibn Kathir says the same: the Children of Israel complied with this command.",
+            "bn": "১০:৮৪ আয়াতে মূসা (আঃ) তাঁর জাতির মু'মিনদের উদ্দেশে বলেছেন: তোমরা যদি আল্লাহর উপর ঈমান এনে থাক, তবে তাঁরই উপর ভরসা কর, যদি তোমরা মুসলিম হও। এই আয়াত তাদের জবাব। শুরু হয়েছে ফাকালূ দিয়ে, অর্থাৎ তখন তারা বলল। শুরুর 'ফা' জবাবটিকে নির্দেশের সঙ্গে সরাসরি জুড়ে দিয়েছে। কারা বলল, তাবারী তা সোজা ভাষায় জানান: মূসার জাতি মূসাকে বলল। আস-সা'দী একটিমাত্র শব্দ যোগ করেন, মুমতাসিলীন, অর্থাৎ তাঁর কথা মেনে নিয়ে। ইবন কাসীরও একই কথা বলেন: বানী ইসরাঈল এই নির্দেশ পালন করল।"
+          },
+          {
+            "en": "Who these believers were, and how few, is the question of 10:83 and is not reopened here. This verse is about what they said. It has ten Arabic words in two parts. The first is a statement, 'ala Allahi tawakkalna, upon Allah we rely. The second is a prayer, rabbana la taj'alna fitnatan li-l-qawmi z-zalimin, our Lord, do not make us a trial for the wrongdoing people. The prayer runs on into the next verse, and save us by Your mercy from the disbelieving people (10:86).",
+            "bn": "এই মু'মিনরা কারা ছিল, আর সংখ্যায় কত কম, সে প্রশ্ন ১০:৮৩ আয়াতের, এখানে আবার তোলা হচ্ছে না। এ আয়াতের বিষয় তারা কী বলেছিল। আরবিতে এর ১০টি শব্দ, দুই ভাগে সাজানো। প্রথম ভাগ একটি ঘোষণা: 'আলাল্লাহি তাওয়াক্কালনা, আল্লাহর উপরই আমরা ভরসা করলাম। দ্বিতীয় ভাগ দু'আ: রব্বানা লা তাজ'আলনা ফিতনাতান লিল-কাওমিয যালিমীন, হে আমাদের রব, আমাদেরকে যালিম সম্প্রদায়ের জন্য ফিতনা বানিও না। দু'আটি এখানে শেষ হয়নি, পরের আয়াতেও চলেছে: আর তোমার রহমতে আমাদেরকে কাফির সম্প্রদায় থেকে রক্ষা কর (১০:৮৬)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Glosses of Tawakkalna",
+          "bn": "তাওয়াক্কালনার চার ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The phrase 'ala Allahi comes before the verb. Al-Muyassar glosses it: upon Allah alone, who has no partner, we have depended, and to Him we have handed our affair. At-Tabari glosses it in two verbs: bihi wathiqna, in Him we trusted, wa ilayhi fawwadna amrana, and to Him we handed over our affair. Al-Qurtubi goes further: we surrendered our affairs to Him, we were content with His decree and His measuring out, and we stopped at His command. Al-Baghawi says simply: i'tamadna, we leaned on Him.",
+            "bn": "'আলাল্লাহি কথাটি ক্রিয়ার আগে এসেছে। মুয়াসসার এর ব্যাখ্যা দেয় এভাবে: শরীকহীন একক আল্লাহর উপরই আমরা নির্ভর করেছি, আর আমাদের সব বিষয় তাঁরই হাতে সঁপে দিয়েছি। তাবারী দুটি ক্রিয়া দিয়ে ব্যাখ্যা করেন: বিহী ওয়াসিকনা, তাঁর উপর আস্থা রেখেছি, ওয়া ইলাইহি ফাওওয়াদনা আমরানা, আর আমাদের ব্যাপার তাঁকে সোপর্দ করেছি। কুরতুবী আরও এগিয়ে যান: আমরা আমাদের সব কাজ তাঁর হাতে তুলে দিলাম, তাঁর ফয়সালা ও তাকদীরে সন্তুষ্ট হলাম, আর তাঁর হুকুমের কাছে এসে থামলাম। বাগাভী ছোট করে বলেন: ই'তামাদনা, আমরা তাঁর উপর ভর দিলাম।"
+          },
+          {
+            "en": "Every one of these glosses keeps the past form of the verb: wathiqna, fawwadna, aslamna, i'tamadna. The reliance is reported as something already handed over, not promised for later. That fits what Musa (AS) had asked of them. In 10:84 he made reliance the proof of faith and of being Muslims, and their answer meets the condition in its own words. They did not reply that they would try, or that they would rely once the danger eased. They said that it was done, while Pharaoh was still in power over them.",
+            "bn": "লক্ষ করার মতো, এই সব ব্যাখ্যাই ক্রিয়াকে অতীত কালে রেখেছে: ওয়াসিকনা, ফাওওয়াদনা, আসলামনা, ই'তামাদনা। ভরসা এখানে পরে করার প্রতিশ্রুতি নয়, ইতিমধ্যে সঁপে দেওয়া একটি বিষয়। মূসা (আঃ) তাদের কাছে যা চেয়েছিলেন, তার সঙ্গে এ মিলে যায়। ১০:৮৪ আয়াতে তিনি ভরসাকেই ঈমানের ও মুসলিম হওয়ার প্রমাণ বানিয়েছিলেন। তাদের জবাব সেই শর্ত পূরণ করেছে শর্তের ভাষাতেই। তারা বলেনি যে চেষ্টা করব, কিংবা বিপদ কমলে ভরসা করব। বলেছে, কাজটা হয়ে গেছে। আর তখনো ফির'আওন তাদের উপর ক্ষমতায় বসে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reliance, Then the Request",
+          "bn": "আগে ভরসা, তারপর চাওয়া"
+        },
+        "p": [
+          {
+            "en": "The abridged English Ibn Kathir, treating Musa's command and this reply together, observes that Allah joins worship and reliance in many places, and among them he cites so worship Him and rely upon Him (11:123). On this reading, reliance is not a separate topic added after faith but the other half of a pair the Qur'an keeps together. The people's reply is that pairing put into speech. They had believed, as 10:84 assumes, and now they declared where their reliance lay, while living under a ruler who could punish them for it.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ মূসার (আঃ) নির্দেশ আর এই জবাবকে একসঙ্গে আলোচনা করে। সেখানে বলা হয়েছে, আল্লাহ বহু জায়গায় ইবাদত আর ভরসাকে পাশাপাশি রেখেছেন। উদাহরণগুলোর একটি: অতএব তাঁর ইবাদত কর এবং তাঁর উপর ভরসা রাখ (১১:১২৩)। এ পাঠ অনুযায়ী ভরসা ঈমানের পরে জুড়ে দেওয়া আলাদা কোনো বিষয় নয়। কুরআন যে জোড়াকে বারবার একসঙ্গে রাখে, ভরসা তারই অন্য অর্ধেক। এই লোকদের জবাব সেই জোড়াটিকেই মুখের কথায় এনেছে। ১০:৮৪ ধরে নিয়েছে তারা ঈমান এনেছে। এখন তারা ঘোষণা করল ভরসা কোথায় রেখেছে, অথচ তারা থাকত এমন এক শাসকের অধীনে, যে এর জন্য তাদের শাস্তি দিতে পারত।"
+          },
+          {
+            "en": "Al-Baghawi marks the order in one word. They said, we leaned on Allah, thumma da'aw, then they prayed. The reliance did not replace the asking; it came first and the asking followed. Al-Qurtubi's gloss makes the same point from the other side. People who have just said that they are content with Allah's decree still go on, in the same breath, to ask Him for something specific. Contentment with what He decides and a precise request to Him sit together in one verse here, and neither cancels the other.",
+            "bn": "বাগাভী একটি শব্দে ক্রমটা দেখিয়ে দেন। তারা বলল, আমরা আল্লাহর উপর ভর দিলাম, সুম্মা দা'আও, তারপর তারা দু'আ করল। ভরসা চাওয়াকে বাতিল করেনি। ভরসা এসেছে আগে, চাওয়া এসেছে পরে। কুরতুবীর ব্যাখ্যা একই কথা অন্য দিক থেকে বলে। যারা এইমাত্র বলল যে আল্লাহর ফয়সালায় তারা সন্তুষ্ট, তারাই একই নিঃশ্বাসে তাঁর কাছে সুনির্দিষ্ট কিছু চাইছে। তাঁর ফয়সালায় সন্তুষ্টি আর তাঁর কাছে স্পষ্ট আবেদন এখানে একই আয়াতে পাশাপাশি বসেছে। একটি অন্যটিকে নাকচ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fitna for the Wrongdoers",
+          "bn": "যালিমদের জন্য ফিতনা"
+        },
+        "p": [
+          {
+            "en": "The request is phrased strangely at first hearing. The believers do not ask, do not put us to trial; they ask, do not make us a fitna for the wrongdoing people. At-Tabari's first gloss keeps that direction: our Lord, do not test these disbelieving people, and do not try them, by means of us. He adds that by the wrongdoing people they meant Pharaoh's people. On this wording the ones being tested are the oppressors, and the believers are asking not to become the instrument of that test.",
+            "bn": "প্রথম শুনলে চাওয়ার ধরনটা একটু অদ্ভুত লাগে। মু'মিনরা বলছে না যে আমাদের পরীক্ষায় ফেলো না। তারা বলছে, আমাদেরকে যালিম সম্প্রদায়ের জন্য ফিতনা বানিও না। তাবারীর প্রথম ব্যাখ্যা এই দিকটাই ধরে রাখে: হে আমাদের রব, আমাদের দিয়ে এই কাফির লোকদের যাচাই কোরো না, আমাদের মাধ্যমে তাদের পরীক্ষা নিও না। তিনি জানান, যালিম সম্প্রদায় বলতে তারা ফির'আওনের লোকদের বুঝিয়েছে। এ ভাষ্যে পরীক্ষা হচ্ছে অত্যাচারীদের। মু'মিনরা চাইছে, সেই পরীক্ষার উপকরণ যেন তারা না হয়।"
+          },
+          {
+            "en": "Then at-Tabari says it outright: the people of interpretation differed over the meaning in which they asked their Lord to shield them from becoming a trial for Pharaoh's people. His commentary gathers four lines of explanation. Two concern what the oppressors would conclude if they defeated or punished the believers. One concerns the believers' own religion under the oppressors' rule. The fourth, from Ibn Zayd, joins the believers' suffering to the oppressors' trial. The next three sections take them in turn, before at-Tabari's own conclusion.",
+            "bn": "এরপর তাবারী স্পষ্ট করে বলেন: ফির'আওনের লোকদের জন্য পরীক্ষা হওয়া থেকে বাঁচতে তারা রবের কাছে যে আশ্রয় চেয়েছিল, তার অর্থ নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। তাঁর তাফসীরে চারটি ব্যাখ্যার ধারা পাওয়া যায়। দুটি ধারা বলে, অত্যাচারীরা মু'মিনদের হারালে বা শাস্তি দিলে তা থেকে কী সিদ্ধান্ত টানত। একটি ধারা মু'মিনদের নিজেদের দ্বীন নিয়ে, অত্যাচারীদের শাসনের নিচে যা বিপদে পড়ত। চতুর্থটি ইবন যাইদের, যা মু'মিনদের কষ্টকে অত্যাচারীদের পরীক্ষার সঙ্গে জুড়ে দেয়। পরের তিনটি অংশে এগুলো একে একে আসবে, তারপর তাবারীর নিজের সিদ্ধান্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Victory Read as Vindication",
+          "bn": "বিজয়কে হকের সনদ ভাবা"
+        },
+        "p": [
+          {
+            "en": "The first group, in at-Tabari's summary, held that they asked Allah not to let Pharaoh's people prevail over them, lest they think themselves better and believe they had been given power because they were honoured by Allah and the believers were not. He relays it from Abu Mijlaz by two chains through 'Imran ibn Hudayr, in nearly the same words: do not let them prevail over us, so that they see that they are better than us. From Abu d-Duha he relays: do not give them power over us, so that they increase in fitna.",
+            "bn": "তাবারীর সারসংক্ষেপে প্রথম দলের মত এই: তারা আল্লাহর কাছে চেয়েছিল, ফির'আওনের লোকেরা যেন তাদের উপর জয়ী না হয়। জয়ী হলে তারা নিজেদের শ্রেষ্ঠ ভাবত। ভাবত, আল্লাহর কাছে তাদের মর্যাদা আছে আর মু'মিনদের নেই, তাই ক্ষমতা তাদের হাতে এসেছে। তিনি এ মত আবূ মিজলায থেকে আনেন দুটি সনদে, দুটোই ইমরান ইবন হুদাইরের মাধ্যমে, প্রায় একই শব্দে: তাদেরকে আমাদের উপর জয়ী কোরো না, তাহলে তারা দেখবে যে তারা আমাদের চেয়ে ভালো। আবুদ দুহা থেকে আনেন: তাদেরকে আমাদের উপর চাপিয়ে দিও না, তাহলে তারা ফিতনায় আরও বাড়বে।"
+          },
+          {
+            "en": "The other commentators carry the same reading. Ibn Kathir gives it from Abu Mijlaz and Abu d-Duha: do not give them victory and power over us, so they think they were given power only because they are on the truth and we on falsehood, and are tempted by that. Al-Qurtubi and al-Baghawi end it with fa-yazdadu tughyanan, so they increase in tyranny. Al-Baghawi widens it in his own words: do not let them prevail over us and do not destroy us at their hands, so they think we were not on the truth.",
+            "bn": "অন্য তাফসীরকারেরাও এ পাঠ রেখেছেন। ইবন কাসীর আবূ মিজলায ও আবুদ দুহা থেকে আনেন: তাদেরকে আমাদের উপর বিজয় ও ক্ষমতা দিও না। দিলে তারা ভাববে, তারা হকের উপর আর আমরা বাতিলের উপর বলেই ক্ষমতা পেয়েছে, আর এতে তারা ফিতনায় পড়বে। কুরতুবী ও বাগাভী কথাটা শেষ করেন ফাইয়াযদাদূ তুগইয়ানান দিয়ে, অর্থাৎ তাদের সীমালঙ্ঘন আরও বাড়বে। বাগাভী নিজের ভাষায় পরিসরটা আরেকটু বাড়ান: তাদেরকে আমাদের উপর জয়ী কোরো না, তাদের হাতে আমাদের ধ্বংস কোরো না, তাহলে তারা ভাববে আমরা হকের উপর ছিলাম না।"
+          },
+          {
+            "en": "The error this reading fears is taking power as proof: the winner assumes that winning showed he was right. The believers ask Allah not to hand Pharaoh that argument. Their concern is not only their safety but what their defeat would be taken to mean. Musa's own later prayer in 10:88, about the splendour and wealth given to Pharaoh and his chiefs, raises a related question, and belongs to that verse.",
+            "bn": "এ পাঠ যে ভুলের আশঙ্কা করে, তা হলো ক্ষমতাকে প্রমাণ মনে করা: যে জেতে, সে ধরে নেয় জেতাই দেখিয়ে দিল সে ঠিক ছিল। মু'মিনরা আল্লাহর কাছে চাইছে, ফির'আওনের হাতে যেন এই যুক্তি তুলে দেওয়া না হয়। তাদের চিন্তা শুধু নিজেদের নিরাপত্তা নয়। তাদের পরাজয়কে লোকে কী অর্থে পড়বে, সেটাও। ফির'আওন ও তার প্রধানদের দেওয়া জাঁকজমক ও ধনসম্পদ নিয়ে মূসার (আঃ) পরের দু'আ ১০:৮৮ আয়াতে এর কাছাকাছি একটি প্রশ্ন তোলে। সে আলোচনা ওই আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid by Different Chains",
+          "bn": "ভিন্ন সনদে মুজাহিদের দুই কথা"
+        },
+        "p": [
+          {
+            "en": "A second group, at-Tabari says, read it: do not give them power over us, so that they turn us from our religion. He relays it from Mujahid through Ibn 'Uyayna from Ibn Abi Najih, with fa-yaftinuna, so they put us to trial; one chain has fa-yudilluna, so they lead us astray; and 'Abd ar-Razzaq's chain gives both. Ibn Kathir cites the same through 'Abd ar-Razzaq. Here the danger runs to the believers' own faith. Al-Muyassar and al-Qurtubi word it as do not grant them victory over us, so that it becomes a fitna for us away from the religion.",
+            "bn": "তাবারী বলেন, দ্বিতীয় দল পড়েছে এভাবে: তাদেরকে আমাদের উপর ক্ষমতা দিও না, তাহলে তারা আমাদেরকে দ্বীন থেকে সরিয়ে দেবে। এ মত তিনি মুজাহিদ থেকে আনেন ইবন উয়াইনার মাধ্যমে, ইবন আবী নাজীহ থেকে। শব্দ ফাইয়াফতিনূনা, তারা আমাদের ফিতনায় ফেলবে। এক সনদে আছে ফাইউদিল্লূনা, তারা আমাদের পথভ্রষ্ট করবে। আবদুর রায্যাকের সনদে দুটোই আছে। ইবন কাসীরও আবদুর রায্যাকের সূত্রে একই কথা আনেন। এখানে বিপদটা মু'মিনদের নিজেদের ঈমানের। মুয়াসসার ও কুরতুবী একে বলেন এভাবে: তাদেরকে আমাদের উপর জয়ী কোরো না, তাহলে তা আমাদের জন্য দ্বীন থেকে সরে যাওয়ার ফিতনা হবে।"
+          },
+          {
+            "en": "A third explanation also comes from Mujahid, through Shibl from Ibn Abi Najih, through Ibn Jurayj, and through al-Qasim ibn Abi Bazza: do not punish us at the hands of Pharaoh's people, nor with a punishment from You, so that Pharaoh's people say, had they been in the right, we would not have been given power over them and they would not have been punished, and so are tempted by us. Al-Qurtubi and al-Baghawi report it from Mujahid, and Ibn Kathir gives it through Ibn Abi Najih and others besides. Here even a trial from Allah, not only defeat, could be misread by the enemy as proof against the believers.",
+            "bn": "তৃতীয় ব্যাখ্যাও মুজাহিদেরই। এটি এসেছে শিবলের মাধ্যমে ইবন আবী নাজীহ থেকে, ইবন জুরাইজের মাধ্যমে, আর কাসিম ইবন আবী বায্যার মাধ্যমে: ফির'আওনের লোকদের হাতে আমাদের শাস্তি দিও না, তোমার পক্ষ থেকেও কোনো শাস্তি দিও না। নইলে ফির'আওনের লোকেরা বলবে, এরা হকের উপর থাকলে আমরা এদের উপর ক্ষমতা পেতাম না, এদের শাস্তিও হতো না। আর এভাবে তারা আমাদের কারণে ফিতনায় পড়বে। কুরতুবী ও বাগাভী এটি মুজাহিদ থেকে আনেন। ইবন কাসীর আনেন ইবন আবী নাজীহ ও আরও কয়েকজনের সূত্রে। এখানে শুধু পরাজয় নয়, আল্লাহর পাঠানো বিপদও শত্রুর চোখে মু'মিনদের বিরুদ্ধে প্রমাণ হয়ে দাঁড়াতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Event, Two Names",
+          "bn": "এক ঘটনা, দুই নাম"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd's explanation, relayed by at-Tabari through Ibn Wahb, is the most personal of the four: do not try us, our Lord, and so wear us out, and make it a fitna for them; this is the fitna. To show what he meant, he recited the words fitnatan li-z-zalimin, a trial for the wrongdoers, from 37:63, and asked: when the idolaters were harming the Prophet ﷺ and the believers and assailing them, was that not a fitna for them and an evil for them, while for the believers it was an affliction?",
+            "bn": "ইবন যাইদের ব্যাখ্যা, যা তাবারী ইবন ওয়াহবের মাধ্যমে আনেন, চারটির মধ্যে সবচেয়ে ব্যক্তিগত। তিনি বলেন: হে আমাদের রব, আমাদের পরীক্ষায় ফেলে ক্লান্ত-বিধ্বস্ত কোরো না, আর তা তাদের জন্য ফিতনা বানিও না। এটাই সেই ফিতনা। কী বোঝাতে চাইছেন তা দেখাতে তিনি ৩৭:৬৩ থেকে ফিতনাতান লিয-যালিমীন, যালিমদের জন্য পরীক্ষা, কথাটি পড়েন। তারপর প্রশ্ন করেন: মুশরিকরা যখন নবী ﷺ ও মু'মিনদের কষ্ট দিত, তাঁদের উপর আঘাত হানত, তা কি তাদের জন্য ফিতনা আর অমঙ্গল ছিল না, আর মু'মিনদের জন্য বিপদ?"
+          },
+          {
+            "en": "On this reading a single event carries two names. Seen from the believers' side it is bala', an affliction that tires them; seen from the persecutors' side it is fitna, a trial for them and, in Ibn Zayd's word, an evil for them. The prayer asks Allah to spare the believers the exhausting affliction, and in the same request not to become the occasion of the oppressors' fitna. Ibn Zayd's example from Makkah is his own, offered as an illustration of the word, not a claim that this verse was about Makkah.",
+            "bn": "এ পাঠে একটি ঘটনার দুটি নাম। মু'মিনদের দিক থেকে তা বালা, এমন বিপদ যা তাদের ক্লান্ত করে দেয়। অত্যাচারীদের দিক থেকে তা ফিতনা: তাদের জন্য পরীক্ষা, আর ইবন যাইদের ভাষায়, তাদের জন্য অমঙ্গল। দু'আটি আল্লাহর কাছে চায়, মু'মিনরা যেন এই ক্লান্তিকর বিপদ থেকে রেহাই পায়। আর একই চাওয়ায় মু'মিনরা যেন অত্যাচারীদের ফিতনার উপলক্ষ না হয়। মক্কার উদাহরণটি ইবন যাইদের নিজের। শব্দটি বোঝাতে তিনি তা এনেছেন, এ আয়াত মক্কা নিয়ে নাযিল হয়েছে এমন দাবি তাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Facing Two Ways",
+          "bn": "দুই দিকে মুখ ফেরানো দু'আ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives his own judgement. The people asked Allah to shield them from being a trial and an affliction for Pharaoh's people. Whatever would turn Pharaoh's people from following Musa (AS) and accepting what he brought was, beyond doubt, a fitna for them, and among the things that most distanced them from faith. That included the believers being struck by a sudden trial from Allah in themselves. So, he concludes, they sought refuge in Allah from every meaning by which they might become a cause barring Pharaoh's people from faith.",
+            "bn": "এরপর তাবারী নিজের মত দেন। লোকেরা আল্লাহর কাছে চেয়েছিল, তারা যেন ফির'আওনের লোকদের জন্য পরীক্ষা ও বিপদের কারণ না হয়। যা কিছু ফির'আওনের লোকদের মূসার (আঃ) অনুসরণ থেকে আর তাঁর আনা বাণী মেনে নেওয়া থেকে ফিরিয়ে রাখত, নিঃসন্দেহে তা ছিল তাদের জন্য ফিতনা। ঈমান থেকে তাদের দূরে সরিয়ে দেওয়ার সবচেয়ে বড় কারণগুলোর একটি। মু'মিনদের উপর আল্লাহর পক্ষ থেকে হঠাৎ কোনো বিপদ নেমে আসাও এর মধ্যে পড়ে। তাই তাঁর সিদ্ধান্ত: যে কোনো অর্থে তারা ফির'আওনের লোকদের ঈমানের পথে বাধা হয়ে দাঁড়াতে পারত, তার সবকিছু থেকে তারা আল্লাহর আশ্রয় চেয়েছিল।"
+          },
+          {
+            "en": "Not every commentator settles it this way. As-Sa'di and al-Muyassar hold two senses side by side, joined by or: do not set them over us so that they turn us from our religion, or do not let them overcome us so that they are tempted and say, had they been in the right, they would not have been defeated. Al-Qurtubi also joins two senses with or, the first being a fitna for us away from the religion. At-Tabari's conclusion centres on Pharaoh's people; these three keep the believers' own religion in the request too. The sources leave the difference standing.",
+            "bn": "সব তাফসীরকার বিষয়টা এভাবে মীমাংসা করেননি। আস-সা'দী ও মুয়াসসার দুটি অর্থ পাশাপাশি রাখেন, 'অথবা' দিয়ে জুড়ে: তাদেরকে আমাদের উপর চাপিয়ে দিও না, তাহলে তারা আমাদের দ্বীন থেকে সরিয়ে দেবে। অথবা তাদেরকে আমাদের উপর জয়ী কোরো না, তাহলে তারা ফিতনায় পড়বে আর বলবে, এরা হকের উপর থাকলে হারত না। কুরতুবীও 'অথবা' দিয়ে দুটি অর্থ জোড়েন, যার প্রথমটি হলো আমাদের জন্য দ্বীন থেকে সরে যাওয়ার ফিতনা। তাবারীর সিদ্ধান্তের কেন্দ্রে ফির'আওনের লোকেরা। এই তিনজন মু'মিনদের নিজেদের দ্বীনকেও চাওয়ার ভেতরে রেখেছেন। মতভেদটা উৎসগুলো মীমাংসা না করেই রেখে দিয়েছে।"
+          },
+          {
+            "en": "Taken together, the readings show a prayer that looks two ways. One way is inward: keep us firm, and do not let the pressure pull us from our religion. The other way, which at-Tabari's judgement brings to the front, is outward: do not let us become the reason our persecutors stay far from You. Frightened people under a tyrant asked, among their first requests, that their suffering not close the door of faith on the very people causing it. That concern for the oppressor's guidance is the verse's quietest and most demanding line.",
+            "bn": "সব পাঠ একসঙ্গে রাখলে দেখা যায়, দু'আটি দুই দিকে তাকায়। একটি দিক ভেতরের: আমাদের অটল রাখো, চাপ যেন আমাদের দ্বীন থেকে টেনে সরাতে না পারে। অন্য দিক বাইরের, তাবারীর সিদ্ধান্ত যাকে সামনে নিয়ে আসে: আমরা যেন আমাদের নির্যাতনকারীদের তোমার থেকে দূরে থাকার কারণ না হই। এক অত্যাচারী শাসকের নিচে ভীত মানুষগুলো প্রথম দিকের চাওয়াতেই চেয়েছিল, তাদের কষ্ট যেন সেই লোকদের জন্যই ঈমানের দরজা বন্ধ না করে, যারা কষ্টটা দিচ্ছে। অত্যাচারীর হেদায়েতের এই ভাবনাই আয়াতের সবচেয়ে নীরব, আবার সবচেয়ে কঠিন দাবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking It Under Pressure",
+          "bn": "চাপের মধ্যে এ দু'আ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it or reports an occasion of revelation, and none has been brought in from elsewhere. The verse describes what it describes: believers under Pharaoh, and Pharaoh's people named the wrongdoing people within a prayer. It licenses nothing against any living person or community, and points at no ruler or group of today. What it hands the reader is a way of praying.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও জানায়নি। বাইরে থেকেও কিছু এনে জোড়া হয়নি। আয়াত যা বর্ণনা করে, শুধু তাই বর্ণনা করে: ফির'আওনের অধীনে থাকা মু'মিনরা, আর একটি দু'আর ভেতরে ফির'আওনের লোকদের নাম যালিম সম্প্রদায়। এ আয়াত কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না, আজকের কোনো শাসক বা দলের দিকেও আঙুল তোলে না। পাঠকের হাতে এটি তুলে দেয় দু'আ করার একটি ধরন।"
+          },
+          {
+            "en": "Under pressure the usual request is that the pressure stop. This verse puts two other requests first. Ask that the hardship not loosen your hold on your religion. And ask that the way you carry it, how you speak and how you treat those who wrong you, not become anyone's reason to think the truth weak. Before both, say where your reliance lies, plainly, as they did.",
+            "bn": "চাপে পড়লে মানুষ সাধারণত চায়, চাপটা সরে যাক। এ আয়াত তার আগে আরও দুটি চাওয়া রাখে। চান, কষ্ট যেন দ্বীনের উপর আপনার আঁকড়ে ধরা আলগা না করে। আর চান, কষ্ট আপনি যেভাবে বহন করেন, যেভাবে কথা বলেন, যারা অন্যায় করছে তাদের সঙ্গে যেমন আচরণ করেন, তা যেন কারও কাছে সত্যকে দুর্বল ভাবার কারণ না হয়। আর এ দুটির আগে, তাদের মতোই, সোজা ভাষায় বলুন আপনার ভরসা কোথায়।"
+          }
+        ]
+      }
+    ]
+  },
   "10:87": {
     "sections": [
       {

@@ -45197,6 +45197,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing you do or recite escapes Allah's witness, down to an atom's weight. Begin each deed as one who is seen, and take comfort that nothing done to you goes unseen.",
     "lessonBn": "আপনি যা করেন বা তিলাওয়াত করেন, অণু পরিমাণ হলেও তার কিছুই আল্লাহর সাক্ষ্যের বাইরে নয়। প্রতিটি আমল শুরু করুন এমনভাবে যেন আপনাকে দেখা হচ্ছে, আর সান্ত্বনা নিন যে আপনার সঙ্গে যা করা হয় তাও অদেখা থাকে না।"
+  },
+  "10:85": {
+    "reflectionEn": "Musa told his frightened people: if you have believed in Allah, then rely on Him. They gave the words straight back: upon Allah we rely. Only then did they ask for something, and the first request was not rescue. It was this: our Lord, do not make us a trial for the wrongdoing people. Do not let our defeat convince the oppressor that he is in the right, and do not let his grip on us pull us away from our faith. The prayer looks two ways, at their own firmness and at the enemy who is watching. When I am pressed, what do I ask for first? Only that the pressure stop, or also that my weakness never become anyone's reason to turn from the truth?",
+    "reflectionBn": "ভয়ে থাকা লোকদের মূসা (আঃ) বললেন: তোমরা যদি আল্লাহর উপর ঈমান এনে থাক, তবে তাঁরই উপর ভরসা কর। কথাটা সরাসরি ফিরিয়ে দিয়েছে: আল্লাহর উপরই আমরা ভরসা করলাম। এরপর তারা চাইল, আর প্রথম চাওয়াটা মুক্তি ছিল না। চাওয়াটা ছিল এই: হে আমাদের রব, আমাদেরকে যালিমদের জন্য পরীক্ষার বস্তু বানিও না। আমাদের পরাজয় দেখে অত্যাচারী যেন না ভাবে সে-ই হকের উপর আছে। আবার তার চাপে আমরা যেন দ্বীন থেকে সরে না যাই। এক দু'আ দুই দিকে তাকায়: নিজেদের অটল থাকার দিকে, আর তাকিয়ে থাকা শত্রুর দিকেও। চাপে পড়লে আমি প্রথমে কী চাই? শুধু চাপটা সরে যাক, নাকি এটাও যে আমার দুর্বলতা যেন কারও সত্য থেকে মুখ ফেরানোর কারণ না হয়?",
+    "pointsEn": [
+      "When I say that I rely on Allah, does what I do next look like reliance, or like keeping a way out open?",
+      "In my last real hardship, did I ask only to be relieved of it, or also to stay firm in my religion through it?",
+      "Could the way I behave when I am losing lead someone to think that the truth I follow is weak?",
+      "Do I ever treat a person's power over others as proof that they must be in the right?",
+      "Have I ever prayed for the guidance of someone who was making my life hard?"
+    ],
+    "pointsBn": [
+      "আল্লাহর উপর ভরসা করি বলার পর আমার পরের কাজটা কি ভরসার মতো দেখায়, নাকি পালানোর একটা পথ খোলা রাখার মতো?",
+      "শেষ যে বড় বিপদে পড়েছিলাম, তখন কি শুধু তা থেকে ছাড়া পেতে চেয়েছি, নাকি এটাও চেয়েছি যে এর ভেতর দিয়ে যেন দ্বীনের উপর অটল থাকি?",
+      "হেরে যাওয়ার সময় আমার আচরণ দেখে কেউ কি ভাবতে পারে যে আমি যে সত্য মানি, তা দুর্বল?",
+      "কারও হাতে অন্যদের উপর ক্ষমতা আছে বলেই কি আমি কখনো ধরে নিই যে সে হকের উপর আছে?",
+      "যে মানুষ আমার জীবন কঠিন করে তুলছে, তার হেদায়েতের জন্য কি কখনো দু'আ করেছি?"
+    ],
+    "lessonEn": "Say your reliance on Allah plainly, then ask Him that your trial never become anyone's reason to doubt the truth, nor your own reason to leave it.",
+    "lessonBn": "আল্লাহর উপর ভরসার কথা স্পষ্ট করে বলুন, তারপর তাঁর কাছে চান: আপনার পরীক্ষা যেন কারও কাছে সত্যকে সন্দেহ করার কারণ না হয়, আর আপনার নিজের কাছে তা ছেড়ে দেওয়ার কারণও না হয়।"
   }
 };
 
