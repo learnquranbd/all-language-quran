@@ -4491,6 +4491,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "Drawn After the Excuses",
+          "bn": "অজুহাতের পরে আঁকা ছবি"
+        },
+        "p": [
+          {
+            "en": "Al-munafiquna wa-l-munafiqatu ba'duhum min ba'd: the hypocrite men and the hypocrite women are of one another. The verse comes straight after a scene of mockery and excuse. In 9:64 the hypocrites fear a surah that would tell what is in their hearts, in 9:65 they claim they were only chatting and playing, and in 9:66 they are told to offer no excuse. Then the passage stops recounting incidents and draws the whole group at once, in four strokes, closing with a verdict.",
+            "bn": "আল-মুনাফিকূনা ওয়াল-মুনাফিকাতু বা‘দুহুম মিম বা‘দ: মুনাফিক পুরুষ আর মুনাফিক নারী একে অপরের অংশ। আয়াতটি আসে ঠাট্টা আর অজুহাতের এক দৃশ্যের ঠিক পরে। ৯:৬৪ আয়াতে মুনাফিকরা ভয় পায়, এমন কোনো সূরা না নাযিল হয় যা তাদের মনের কথা ফাঁস করে দেবে। ৯:৬৫ আয়াতে তারা দাবি করে, তারা তো শুধু গল্পগুজব আর খেলাধুলা করছিল। ৯:৬৬ আয়াতে তাদের বলা হয়, কোনো অজুহাত দেখিয়ো না। এরপর আলোচনা আর একটা একটা ঘটনা গোনে না। গোটা দলের ছবি একবারে আঁকে, চারটি রেখায়, আর শেষে দেয় একটি রায়।"
+          },
+          {
+            "en": "At-Tabari first defines the people named: those who show the believers faith with their tongues while concealing disbelief in Allah and His Messenger ﷺ. That definition sets the key for every clause after it, since each deed in the verse is the outward face of what they conceal. Ibn Kathir opens with the contrast that frames the whole verse. Allah, he says, is censuring the hypocrites, who stand on the opposite of the believers' qualities. Those qualities are listed in 9:71, which is cited here only as the other half of the picture.",
+            "bn": "তাবারী প্রথমে বলে দেন এরা কারা: যারা মুখে মু’মিনদের সামনে ঈমান প্রকাশ করে, অথচ ভেতরে আল্লাহ ও তাঁর রসূল ﷺ-এর প্রতি কুফর লুকিয়ে রাখে। এই সংজ্ঞাই পরের প্রতিটি বাক্যের সুর বেঁধে দেয়। আয়াতে তাদের যত কাজের কথা এসেছে, সবই সেই লুকানো জিনিসের বাইরের চেহারা। ইবন কাসীর শুরু করেন সেই বৈপরীত্য দিয়ে, যা পুরো আয়াতের কাঠামো। তাঁর ভাষায়, আল্লাহ এখানে মুনাফিকদের তিরস্কার করছেন, যারা মু’মিনদের গুণের ঠিক উল্টো অবস্থানে। সেই গুণগুলোর তালিকা আছে ৯:৭১ আয়াতে। ছবির অপর অর্ধেক হিসেবেই এখানে তার উল্লেখ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Of One Another, Not of You",
+          "bn": "তোমাদের নয়, একে অপরের"
+        },
+        "p": [
+          {
+            "en": "What does min ba'd, of one another, add? At-Tabari reads it as: they are one kind, and their affair is one, in proclaiming faith and harbouring disbelief. Al-Muyassar keeps almost the same words: one kind in proclaiming the one and hiding the other. Al-Baghawi's first gloss is different, that they are on one religion, and he adds a second under the words it is said: their affair is one in gathering on hypocrisy. Al-Qurtubi has a fourth phrasing: they are like a single thing in leaving the religion.",
+            "bn": "মিম বা‘দ, একে অপরের অংশ, কথাটা বাড়তি কী বলে? তাবারীর ব্যাখ্যায়: তারা একই জাতের, তাদের ব্যাপারও এক, ঈমান প্রকাশ করা আর কুফর ভেতরে পুষে রাখার বেলায়। মুয়াসসার প্রায় একই কথা বলে: একটা প্রকাশ আর অন্যটা গোপন করায় তারা এক জাত। বাগাভীর প্রথম ব্যাখ্যা আলাদা: তারা একই দ্বীনের উপর আছে। এরপর তিনি ‘বলা হয়’ বলে দ্বিতীয় একটি মত আনেন: নিফাকের উপর জোট বাঁধায় তাদের ব্যাপার এক। কুরতুবীর ভাষা চতুর্থ রকম: দ্বীন থেকে বেরিয়ে যাওয়ায় তারা যেন একটাই জিনিস।"
+          },
+          {
+            "en": "Al-Qurtubi also relays az-Zajjaj, who ties the phrase back to 9:56, where the hypocrites swear by Allah that they are of you while they are not of you. On this reading 9:67 finishes the thought: they are not of the believers, but they are of one another, alike in enjoining wrong and forbidding right. The oath in 9:56 claimed a belonging; this verse names the belonging they actually have. Al-Qurtubi's grammar note lets ba'duhum be a second subject or a substitute for the first, with min ba'd as the predicate.",
+            "bn": "কুরতুবী যাজ্জাজের মতও তুলে ধরেন। যাজ্জাজ কথাটিকে জুড়ে দেন ৯:৫৬ আয়াতের সঙ্গে, যেখানে মুনাফিকরা আল্লাহর নামে কসম খেয়ে বলে তারা তোমাদেরই লোক, অথচ তারা তোমাদের লোক নয়। এই পাঠে ৯:৬৭ সেই কথাটা শেষ করে দেয়। তারা মু’মিনদের অংশ নয়, তারা একে অপরের অংশ, অন্যায়ের আদেশ আর ন্যায়ের নিষেধে সবাই একই রকম। ৯:৫৬ আয়াতের কসমে তারা এক জায়গায় নিজেদের দাবি করেছিল, এ আয়াত জানিয়ে দেয় তারা আসলে কোথাকার। কুরতুবীর ব্যাকরণগত টীকায় বা‘দুহুম হতে পারে দ্বিতীয় উদ্দেশ্য, আবার প্রথমটির বদলও, আর মিম বা‘দ তার বিধেয়।"
+          },
+          {
+            "en": "As-Sa'di draws a practical consequence. Because they share in hypocrisy, he says, they share in taking one another as allies, and in this the believers are cut off from allying with them. Set beside 9:71 the wording shifts: there the believing men and women are awliya', allies, of one another, while here the hypocrites are only min, of, one another. None of the commentaries fetched for this verse remarks on that difference, so it is noted here as a feature of the wording, not as anyone's reading.",
+            "bn": "সা'দী এখান থেকে একটি বাস্তব ফল টানেন। তাঁর কথায়, নিফাকে তারা শরিক, তাই একে অপরকে বন্ধু ও অভিভাবক বানানোতেও তারা শরিক। আর এতে মু’মিনদের জন্য তাদের সঙ্গে বন্ধুত্বের পথ কেটে দেওয়া হয়েছে। ৯:৭১ আয়াতের পাশে রাখলে শব্দের একটা পার্থক্য চোখে পড়ে। সেখানে মু’মিন পুরুষ ও নারী একে অপরের আওলিয়া, মানে বন্ধু ও অভিভাবক। এখানে মুনাফিকদের বেলায় শুধু ‘মিন’, একে অপরের অংশ। এই আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ পার্থক্য নিয়ে কিছু বলেনি। তাই এটা কেবল শব্দের বৈশিষ্ট্য হিসেবেই উল্লেখ করা হলো, কারও ব্যাখ্যা হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Command Turned Inside Out",
+          "bn": "উল্টে যাওয়া আদেশ-নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Ya'muruna bi-l-munkari wa-yanhawna 'ani l-ma'ruf: they enjoin what is wrong and forbid what is right. At-Tabari names the audience first: they enjoin it on whoever accepts it from them. Then he names the content. The wrong is disbelief in Allah and in Muhammad ﷺ and in what he brought, and denying him; the right they forbid is faith in Allah and His Messenger and in what he brought from Allah. On his reading the clause is about what they press on people concerning belief itself.",
+            "bn": "ইয়া’মুরূনা বিল-মুনকারি ওয়া ইয়ানহাওনা ‘আনিল মা‘রূফ: তারা অন্যায়ের আদেশ দেয় আর ন্যায় থেকে নিষেধ করে। তাবারী আগে বলেন কাদের তারা আদেশ দেয়: তাদের কথা যে মেনে নেয়, তাকে। তারপর বলেন কী আদেশ দেয়। অন্যায় মানে আল্লাহর প্রতি, মুহাম্মাদ ﷺ-এর প্রতি আর তিনি যা নিয়ে এসেছেন তার প্রতি কুফর, এবং তাঁকে মিথ্যা বলা। আর যে ন্যায় থেকে তারা বাধা দেয়, তা হলো আল্লাহ, তাঁর রসূল এবং আল্লাহর কাছ থেকে তিনি যা এনেছেন তার প্রতি ঈমান। তাবারীর পাঠে বাক্যটি খোদ বিশ্বাসের ব্যাপারে মানুষের উপর তারা কী চাপায়, সেই কথা বলে।"
+          },
+          {
+            "en": "Al-Baghawi's glosses are broader: the wrong is shirk and disobedience, the right is faith and obedience. Al-Muyassar pairs disbelief in Allah with disobedience to His Messenger, and sets faith beside obedience. As-Sa'di widens the right furthest of all. The wrong for him is disbelief, iniquity and disobedience; the right is faith, virtuous character, righteous deeds and good manners. He also calls this the general description of the hypocrites, a description from which neither the small nor the great among them is exempt.",
+            "bn": "বাগাভীর ব্যাখ্যা আরেকটু চওড়া: অন্যায় মানে শিরক আর নাফরমানি, ন্যায় মানে ঈমান আর আনুগত্য। মুয়াসসার আল্লাহর প্রতি কুফরের সঙ্গে জোড়ে তাঁর রসূলের নাফরমানি, আর ঈমানের পাশে রাখে আনুগত্য। ন্যায়ের পরিধি সবচেয়ে বড় করেন সা'দী। তাঁর কাছে অন্যায় হলো কুফর, ফিসক আর নাফরমানি। ন্যায় হলো ঈমান, উত্তম চরিত্র, নেক আমল আর সুন্দর আদব। তিনি এটাকে মুনাফিকদের সাধারণ পরিচয়ও বলেন, যার বাইরে তাদের ছোট-বড় কেউ নেই।"
+          },
+          {
+            "en": "Ibn Kathir reads the clause as a mirror image. Because the believers enjoin what is right and forbid what is wrong, these people do the reverse, and 9:71 gives the believers' side in the same words with the objects swapped. The verse does not picture people who keep silent about right and wrong. It pictures people who do enjoin and forbid, with the direction reversed. Read with as-Sa'di's wider definition, the clause reaches past belief into conduct: what one urges on friends, and what one talks them out of.",
+            "bn": "ইবন কাসীর বাক্যটিকে দেখেন আয়নার উল্টো ছবি হিসেবে। মু’মিনরা ন্যায়ের আদেশ দেয় আর অন্যায় থেকে নিষেধ করে, এরা করে ঠিক তার উল্টো। ৯:৭১ আয়াত মু’মিনদের দিকটা বলেছে একই শব্দে, শুধু কর্ম দুটো জায়গা বদল করেছে। আয়াতের মানুষগুলো ভালো-মন্দ নিয়ে চুপ থাকে না। তারাও আদেশ দেয়, নিষেধ করে। শুধু দিকটা উল্টো। সা'দীর চওড়া সংজ্ঞা ধরে পড়লে বাক্যটি বিশ্বাস ছাড়িয়ে আচরণেও পৌঁছে যায়। বন্ধুদের আমি কিসে উৎসাহ দিই, আর কিসে নিরুৎসাহ করি, দুটোই এর আওতায় আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hands Kept Closed",
+          "bn": "গুটিয়ে রাখা হাত"
+        },
+        "p": [
+          {
+            "en": "Wa-yaqbiduna aydiyahum: and they close their hands. At-Tabari explains that they hold their hands back from spending in Allah's way and keep them from charity, and so withhold from those for whom Allah made zakah due in their wealth the rights He made due. He supports this from Mujahid, through four chains: they do not open them with spending in a right. And from Qatada, in two wordings: they do not open them with good, and they close their hands from every good.",
+            "bn": "ওয়া ইয়াকবিদূনা আইদিয়াহুম: আর তারা হাত গুটিয়ে রাখে। তাবারীর ব্যাখ্যা: আল্লাহর পথে খরচ থেকে তারা হাত টেনে রাখে, সদকা থেকেও হাত সরিয়ে রাখে। ফলে আল্লাহ তাদের সম্পদে যাদের জন্য যাকাত ফরজ করেছেন, তাদের সেই হক তারা আটকে রাখে। এর পক্ষে তিনি চারটি সনদে মুজাহিদের কথা আনেন: কোনো হকের পথে খরচ করতে তারা হাত খোলে না। আর কাতাদার কথা আনেন দুই ভাষায়: ভালো কিছুর জন্য তারা হাত খোলে না, এবং সব রকম কল্যাণ থেকে তারা হাত গুটিয়ে রাখে।"
+          },
+          {
+            "en": "Ibn Kathir's gloss is a single phrase: from spending in Allah's way. Al-Muyassar says the same. Al-Baghawi joins the two strands together: they hold their hands back from charity and from spending in Allah's way, and do not open them with good. As-Sa'di speaks of charity and the ways of doing good, then names the trait behind it in one word: their description is stinginess. On this side of the reading, the closed hand is a hand on wealth.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা এক কথায়: আল্লাহর পথে খরচ থেকে। মুয়াসসারও তাই বলে। বাগাভী দুটি দিক একসঙ্গে ধরেন: সদকা আর আল্লাহর পথে খরচ, দুটো থেকেই তারা হাত গুটিয়ে রাখে, কোনো ভালো কাজে হাত খোলে না। সা'দী বলেন সদকা আর ইহসানের নানা পথের কথা। তারপর এর পেছনের স্বভাবটার নাম দেন একটি শব্দে: কৃপণতাই তাদের পরিচয়। ব্যাখ্যার এই দিকে গুটানো হাতটা সম্পদের উপর রাখা হাত।"
+          },
+          {
+            "en": "Al-Qurtubi reads the phrase differently. For him the closed hand is an expression for leaving jihad, and for leaving whatever right is due from them. Ma'arif al-Qur'an follows him by name, explaining it as abandoning jihad and failing to meet obligatory rights and duties. So the commentators divide: most make it a hand held back from spending and charity, while al-Qurtubi makes it a hand held back from striving and from duty. The texts fetched for this verse do not weigh one against the other, and neither is settled here.",
+            "bn": "কুরতুবী শব্দগুচ্ছটা পড়েন অন্যভাবে। তাঁর কাছে হাত গুটানো মানে জিহাদ ছেড়ে দেওয়া, আর নিজেদের উপর যে হক বর্তায় তা আদায় না করা। মাআরিফুল কুরআন নাম ধরে তাঁকেই অনুসরণ করে। সেখানে এর অর্থ জিহাদ পরিত্যাগ এবং ফরজ হক ও দায়িত্ব পালন না করা। তাহলে তাফসীরকারেরা দুই ভাগে: বেশিরভাগের কাছে এ হাত খরচ আর সদকা থেকে গুটানো, কুরতুবীর কাছে তা চেষ্টা-সংগ্রাম আর দায়িত্ব থেকে গুটানো। এই আয়াতের জন্য দেখা তাফসীরগুলো একটাকে অন্যটার উপর প্রাধান্য দেয়নি, এখানেও কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgetting That Means Leaving",
+          "bn": "ভুলে যাওয়া মানে ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Nasu Allaha fa-nasiyahum: they forgot Allah, so He forgot them. The commentators agree that this forgetting is not a lapse of memory. At-Tabari says nisyan means leaving, a point he has already shown with its evidence earlier in his work, and reads the clause this way: they left Allah, not obeying Him or following His command, so Allah left them without His enabling grace, His guidance and His mercy. Al-Qurtubi says the same in a few words: forgetting here means leaving.",
+            "bn": "নাসুল্লাহা ফা-নাসিয়াহুম: তারা আল্লাহকে ভুলে গেছে, তাই তিনিও তাদের ভুলে গেছেন। তাফসীরকারেরা একমত, এই ভুলে যাওয়া স্মৃতি থেকে কিছু হারিয়ে যাওয়া নয়। তাবারী বলেন, নিসইয়ান মানে ছেড়ে দেওয়া। কথাটা তিনি নিজের তাফসীরে আগেই প্রমাণসহ দেখিয়েছেন। তাঁর পাঠে বাক্যটির মানে: তারা আল্লাহকে ছেড়ে দিয়েছে, তাঁর আনুগত্য করেনি, তাঁর আদেশ মানেনি। তাই আল্লাহও তাদের ছেড়ে দিয়েছেন তাঁর তাওফীক, হিদায়াত আর রহমত থেকে। কুরতুবীও অল্প কথায় একই কথা বলেন: এখানে ভুলে যাওয়ার অর্থ ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "Each commentator then says what the leaving consists of. Al-Baghawi divides it across two worlds: Allah left them without His enabling grace and guidance in this world and without His mercy in the Next, and left them in His punishment. Al-Muyassar puts the first half in terms of remembrance: they forgot Allah, so they do not remember Him, and He forgot them from His mercy and did not grant them success in any good. Ibn Kathir likewise reads their forgetting as forgetting the remembrance of Allah.",
+            "bn": "এরপর প্রত্যেকে বলেন, এই ছেড়ে দেওয়ার ভেতরে কী আছে। বাগাভী একে ভাগ করেন দুই জগতে। দুনিয়াতে আল্লাহ তাদের তাওফীক আর হিদায়াত থেকে বঞ্চিত রেখেছেন, আখিরাতে রহমত থেকে, আর ফেলে রেখেছেন তাঁর আযাবের মধ্যে। মুয়াসসার প্রথম অংশটা বলে জিকিরের ভাষায়। তারা আল্লাহকে ভুলে গেছে, তাই তাঁকে স্মরণ করে না। তিনিও তাদের ভুলে গেছেন তাঁর রহমত থেকে, কোনো ভালো কাজের তাওফীক তাদের দেননি। ইবন কাসীরও তাদের ভুলে যাওয়াকে পড়েন আল্লাহর জিকির ভুলে যাওয়া হিসেবে।"
+          },
+          {
+            "en": "As-Sa'di is exact: they do not remember Him except a little, a phrase that recalls the Qur'an's own picture of the hypocrites at prayer in 4:142, though he does not cite it. He forgot them from His mercy, so He does not grant them success in good, does not admit them to Paradise, and leaves them in the lowest depth of the Fire. Al-Qurtubi offers two forms of the second half: He left them in doubt; or, it is said, they left His command until it was like a thing forgotten, so He put them in the place of the forgotten, cut off from His reward.",
+            "bn": "সা'দী কথাটা মেপে বলেন: তারা তাঁকে স্মরণ করে খুব অল্পই। কথাটা মনে করিয়ে দেয় ৪:১৪২ আয়াতে নামাযে দাঁড়ানো মুনাফিকদের যে ছবি কুরআন এঁকেছে, যদিও সা'দী সেই আয়াতের উল্লেখ করেননি। আর আল্লাহ তাদের ভুলে গেছেন তাঁর রহমত থেকে। তাই তিনি তাদের ভালো কাজের তাওফীক দেন না, জান্নাতে প্রবেশ করান না, বরং জাহান্নামের সর্বনিম্ন স্তরে ফেলে রাখেন। দ্বিতীয় অংশের দুটো রূপ দেন কুরতুবী। এক, আল্লাহ তাদের সন্দেহের মধ্যে ফেলে রেখেছেন। দুই, ‘বলা হয়’ বলে আনা মত: তারা তাঁর আদেশ এমনভাবে ছেড়েছে যে তা ভুলে যাওয়া জিনিসের মতো হয়ে গেছে, তাই তিনিও তাদের নিজের সওয়াব থেকে ভুলে যাওয়া লোকের জায়গায় রেখেছেন।"
+          },
+          {
+            "en": "Qatada's line, relayed by both at-Tabari and al-Qurtubi, puts the result as a stark contrast: they were forgotten from good, and not forgotten from evil. Ibn Kathir explains the second half as Allah dealing with them as one deals with someone forgotten, and cites 45:34. Ma'arif al-Qur'an states the principle outright: Allah is free of forgetfulness, so the sense is that they abandoned His commands as if they had forgotten them, and He abandoned their prospects of good in the Hereafter. None of these texts ascribes a lapse of knowledge to Allah.",
+            "bn": "কাতাদার একটি কথা তাবারী ও কুরতুবী দুজনেই এনেছেন। তাতে ফলটা ধরা পড়ে তীক্ষ্ণ বৈপরীত্যে: কল্যাণের বেলায় তাদের ভুলে যাওয়া হয়েছে, অকল্যাণের বেলায় ভুলে যাওয়া হয়নি। ইবন কাসীর দ্বিতীয় অংশের ব্যাখ্যা দেন এভাবে: ভুলে যাওয়া কারও সঙ্গে যেমন আচরণ করা হয়, আল্লাহ তাদের সঙ্গে তেমন আচরণ করেন। সঙ্গে তিনি ৪৫:৩৪ আয়াতের উল্লেখ করেন। মাআরিফুল কুরআন মূল কথাটা সরাসরি বলে দেয়। আল্লাহ ভুলে যাওয়া থেকে পবিত্র। অর্থ হলো, তারা তাঁর হুকুম এমনভাবে ছেড়েছে যেন ভুলেই গেছে, আর তিনিও আখিরাতে তাদের কল্যাণের সম্ভাবনা ছেড়ে দিয়েছেন। এই তাফসীরগুলোর কোনোটিই আল্লাহর জ্ঞানে কোনো বিচ্যুতির কথা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fisq Confined to Them",
+          "bn": "ফিসক কেবল তাদের মধ্যে"
+        },
+        "p": [
+          {
+            "en": "Inna l-munafiqina humu l-fasiqun: indeed the hypocrites, it is they who are the defiantly disobedient. At-Tabari restates who they are, those who deceive the believers by showing faith with their tongues while concealing disbelief, and then defines the word: they have parted from obedience to Allah and gone out of faith in Him and His Messenger. Al-Muyassar's wording is close. Al-Qurtubi defines fisq as going out from obedience and from the religion, and Ibn Kathir as leaving the path of truth and entering the path of misguidance.",
+            "bn": "ইন্নাল মুনাফিকীনা হুমুল ফাসিকূন: নিশ্চয়ই মুনাফিকরাই ফাসিক। তাবারী আবার মনে করিয়ে দেন এরা কারা: যারা মুখে ঈমান দেখিয়ে মু’মিনদের ধোঁকা দেয়, অথচ ভেতরে কুফর লুকিয়ে রাখে। তারপর শব্দটার সংজ্ঞা দেন: তারা আল্লাহর আনুগত্য থেকে আলাদা হয়ে গেছে, আল্লাহ ও তাঁর রসূলের প্রতি ঈমান থেকে বেরিয়ে গেছে। মুয়াসসারের ভাষাও কাছাকাছি। কুরতুবীর সংজ্ঞায় ফিসক মানে আনুগত্য আর দ্বীন থেকে বেরিয়ে যাওয়া। ইবন কাসীরের সংজ্ঞায় সত্যের পথ ছেড়ে গোমরাহির পথে ঢুকে পড়া।"
+          },
+          {
+            "en": "The sentence is built as a restriction, they and no one else, and as-Sa'di takes it up: Allah confined fisq to them because their fisq is greater than that of others. He gives two signs. Their punishment is more severe than anyone else's, and the believers were tried by them, since they lived in the believers' midst and guarding against them was hard. The same word closes 59:19, which tells the believers not to be like those who forgot Allah; it is cited here only for the pairing of forgetting and fisq.",
+            "bn": "বাক্যটির গঠনেই সীমা টানা আছে: তারাই, অন্য কেউ নয়। সা'দী এই দিকটা ধরেন। তাঁর ব্যাখ্যায়, আল্লাহ ফিসককে তাদের মধ্যেই সীমাবদ্ধ করেছেন, কারণ তাদের ফিসক অন্যদের ফিসকের চেয়ে বড়। এর দুটি প্রমাণ তিনি দেন। এক, তাদের আযাব অন্য সবার চেয়ে কঠিন। দুই, মু’মিনরা তাদের দিয়ে পরীক্ষায় পড়েছিল, কারণ তারা মু’মিনদের মাঝেই থাকত, আর তাদের থেকে আত্মরক্ষা ছিল কঠিন। একই শব্দ দিয়ে শেষ হয়েছে ৫৯:১৯ আয়াত, যেখানে মু’মিনদের বলা হয়েছে, যারা আল্লাহকে ভুলে গেছে তোমরা তাদের মতো হয়ো না। ভুলে যাওয়া আর ফিসক পাশাপাশি আসায় শুধু সেটুকুর জন্যই আয়াতটির উল্লেখ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Traits Here, Not Targets",
+          "bn": "বৈশিষ্ট্যের বর্ণনা, নিশানা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the hypocrites of its own setting, men and women, as the text describes them, and it licenses nothing against any living person or community. It names traits, not people. At-Tabari's definition turns on disbelief that is concealed, and what is concealed is not open to any reader. The verse hands no one a label to fix on anyone today.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তার নিজের প্রেক্ষাপটের মুনাফিক পুরুষ ও নারীদের সেভাবেই বর্ণনা করে, যেভাবে পাঠ তাদের বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটা কোনো কিছুর অনুমতি দেয় না। আয়াতে আছে কিছু বৈশিষ্ট্যের নাম, কোনো মানুষের নাম নেই। তাবারীর সংজ্ঞার মূল কথা লুকানো কুফর, আর যা লুকানো তা কোনো পাঠকের চোখে খোলা নয়। আজ কারও গায়ে লাগিয়ে দেওয়ার মতো কোনো তকমা আয়াতটি কাউকে দেয়নি।"
+          },
+          {
+            "en": "The verse names the hypocrite women beside the men, as 9:71 names the believing women beside the men. The fetched commentaries do not stop on the pairing, so nothing is built on it beyond the plain fact that each is named on their own account. As-Sa'di's remark that guarding against them was hard describes the believers' situation then; it is no instruction to suspect a neighbour now.",
+            "bn": "আয়াতে মুনাফিক পুরুষদের পাশে আলাদা করে মুনাফিক নারীদের নাম এসেছে, যেমন ৯:৭১ আয়াতে মু’মিন পুরুষদের পাশে মু’মিন নারীদের নাম। যে তাফসীরগুলো দেখা হয়েছে, সেগুলো এই জোড়ার উপর থামেনি। তাই এখানেও এর উপর কিছু দাঁড় করানো হচ্ছে না, শুধু এটুকু ছাড়া যে প্রত্যেকের নাম এসেছে নিজ নিজ দায়ে। আর তাদের থেকে আত্মরক্ষা কঠিন ছিল, সা'দীর এই কথা সেই সময়ের মু’মিনদের অবস্থার বর্ণনা। আজ প্রতিবেশীকে সন্দেহ করার কোনো নির্দেশ এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Questions From a Portrait",
+          "bn": "এক ছবির চার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The four strokes turn readily into four questions. What do I urge on those who listen to me, in jokes, in advice, in what I make sound normal? What do I talk them out of: a fast, a gift, a prayer on time, an apology owed? Where does my hand stay shut, whether on wealth, as most of the commentators read it, or on effort and duty, as al-Qurtubi reads it?",
+            "bn": "ছবির চারটি রেখা সহজেই চারটি প্রশ্ন হয়ে যায়। যারা আমার কথা শোনে, তাদের আমি কিসের দিকে ঠেলি, ঠাট্টায়, পরামর্শে, কোনো কিছুকে স্বাভাবিক বানিয়ে দেখানোয়? কিসে তাদের নিরুৎসাহ করি: একটা রোজা, একটা দান, সময়মতো নামায, পাওনা একটা ক্ষমা চাওয়া? আমার হাত কোথায় গুটানো থাকে? বেশিরভাগ তাফসীরকারের পাঠ অনুযায়ী সম্পদের বেলায়, নাকি কুরতুবীর পাঠ অনুযায়ী চেষ্টা আর দায়িত্বের বেলায়?"
+          },
+          {
+            "en": "The fourth question is the one the other three rest on. Al-Muyassar and Ibn Kathir read the forgetting as not remembering Allah, and as-Sa'di as remembering Him only a little. A day can be full of talk about religion and still hold very little remembrance. The portrait is there to be asked of oneself first, long before anyone thinks of applying it to someone else.",
+            "bn": "চতুর্থ প্রশ্নের উপরই বাকি তিনটি দাঁড়িয়ে। মুয়াসসার আর ইবন কাসীর এই ভুলে যাওয়াকে পড়েন আল্লাহর জিকির না করা হিসেবে, সা'দী পড়েন খুব অল্প জিকির করা হিসেবে। একটা দিন দ্বীনের আলোচনায় ভরা থাকতে পারে, অথচ তাতে আল্লাহর স্মরণ থাকতে পারে সামান্যই। এই ছবি আগে নিজেকে জিজ্ঞেস করার জন্য, অন্য কারও উপর খাটানোর কথা ভাবার অনেক আগে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:68": {
     "sections": [
       {

@@ -44697,6 +44697,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allow yourself only the excuses that would survive a test, and when you must correct someone, begin with kindness before the question.",
     "lessonBn": "নিজেকে শুধু সেই অজুহাতগুলোই দিন যা যাচাইয়ে টিকবে, আর কাউকে শুধরে দিতে হলে প্রশ্নের আগে কোমলতা দিয়ে শুরু করুন।"
+  },
+  "9:67": {
+    "reflectionEn": "The verse draws the hypocrites by what they do, not by what they say. They urge one another toward what is wrong and away from what is right, they keep their hands closed, and they have forgotten Allah, so He has left them. Four verses later the believers are drawn in the same lines, turned the other way round. No name appears in the portrait, and it is not a list for sorting the people around me. It is a mirror holding four questions. What do I encourage when I talk with my friends? What do I talk them out of? Where does my hand stay shut? And when did I last remember Allah for longer than a passing moment?",
+    "reflectionBn": "আয়াতটি মুনাফিকদের চেনায় তাদের কাজ দিয়ে, মুখের কথা দিয়ে নয়। তারা একে অন্যকে মন্দের দিকে ঠেলে দেয়, ভালো থেকে ফিরিয়ে রাখে, হাত গুটিয়ে রাখে। তারা আল্লাহকে ভুলে গেছে, তাই তিনিও তাদের ছেড়ে দিয়েছেন। চার আয়াত পরে মু’মিনদের ছবিও আঁকা হয়েছে এই একই রেখায়, শুধু উল্টো দিক থেকে। ছবিতে কারও নাম নেই। আশপাশের লোকদের ভাগ করে চিহ্নিত করার তালিকাও এটা নয়। এটা এক আয়না, যার ভেতরে চারটি প্রশ্ন। বন্ধুদের সঙ্গে কথায় আমি কোন দিকে উৎসাহ দিই? কোন ভালো কাজ থেকে তাদের ফিরিয়ে আনি? কোথায় আমার হাত গুটানো থাকে? আর শেষ কবে আমি আল্লাহকে এক মুহূর্তের বেশি সময় ধরে স্মরণ করেছি?",
+    "pointsEn": [
+      "In the past week, what did my words make easier for the people around me: something good, or something I would not want to defend before Allah?",
+      "Is there a good deed I have talked someone out of, perhaps by calling it excessive or naive?",
+      "Where does my hand stay shut: a due I keep delaying, a need I look away from, a cause I leave for others to carry?",
+      "How many hours of my day pass without any remembrance of Allah, and what could bring Him back into them?",
+      "When I read this verse, did someone I know come to mind before I thought of myself?"
+    ],
+    "pointsBn": [
+      "গত এক সপ্তাহে আমার কথা আশপাশের মানুষের জন্য কোন কাজ সহজ করেছে? কোনো ভালো কাজ, নাকি এমন কিছু যার পক্ষে আল্লাহর সামনে দাঁড়িয়ে বলার সাহস আমার নেই?",
+      "কোনো ভালো কাজকে বাড়াবাড়ি বা বোকামি বলে কাউকে কি আমি তা থেকে সরিয়ে এনেছি?",
+      "কোথায় আমার হাত গুটানো থাকে? কোনো হক, যা দিতে দেরি করেই যাচ্ছি? কারও প্রয়োজন, যা দেখেও না দেখার ভান করি? কোনো দায়িত্ব, যা অন্যের কাঁধে ফেলে রাখি?",
+      "দিনের কত ঘণ্টা আল্লাহর জিকির ছাড়াই কেটে যায়? সেই সময়গুলোতে তাঁর স্মরণ ফিরিয়ে আনতে কী করা যায়?",
+      "আয়াতটি পড়ার সময় কি নিজের কথা ভাবার আগে পরিচিত কারও মুখ মনে পড়েছিল?"
+    ],
+    "lessonEn": "Read the hypocrites' portrait as four questions put to yourself: what you urge, what you discourage, where your hand stays shut, and how often you remember Allah.",
+    "lessonBn": "মুনাফিকদের এই ছবিকে নিজের প্রতি চারটি প্রশ্ন হিসেবে পড়ুন: আপনি কিসের দিকে ডাকেন, কিসে বাধা দেন, কোথায় হাত গুটিয়ে রাখেন, আর আল্লাহকে কতটা স্মরণ করেন।"
   }
 };
 
