@@ -52229,6 +52229,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's word for His messengers was settled before their struggle began. Be His servant first, stay steady in what He asks, and do not judge His promise by one hard day.",
     "lessonBn": "রাসূলদের জন্য আল্লাহর কথা তাঁদের সংগ্রাম শুরুর আগেই স্থির হয়ে আছে। আগে তাঁর বান্দা হোন, তিনি যা চান তাতে অবিচল থাকুন, আর একটা কঠিন দিন দেখে তাঁর প্রতিশ্রুতির বিচার করবেন না।"
+  },
+  "37:155": {
+    "reflectionEn": "Two words in the middle of a run of questions, put to people who had said that Allah has daughters: will you not remember? Nothing new is offered to them here. They are asked to look again at what they had said, and at what they already knew of Him. Readers of the verse differ over what is to be remembered: the fault inside their own claim, the truth that a child does not befit Him, or the admonition already set before them. Each answer turns the speakers back on themselves. Much careless speech about Allah, and about people, comes less from lacking knowledge than from not stopping to recall it. Before I speak of what I have not seen, do I pause long enough to remember?",
+    "reflectionBn": "মাত্র দুটি শব্দ: তোমরা কি স্মরণ করবে না? প্রশ্নটা তাদের কাছে, যারা বলেছিল আল্লাহর কন্যাসন্তান আছে। প্রশ্নের ধারার মাঝখানে এসে তাদের সামনে নতুন কোনো তথ্য রাখা হয়নি। বলা হয়েছে, নিজেরা যা বলেছ তা আরেকবার দেখো, আর আল্লাহ সম্পর্কে যা আগে থেকেই জানো তা মনে করো। কী মনে করতে বলা হচ্ছে, তা নিয়ে ব্যাখ্যাকারদের কথা এক নয়। কারও মতে নিজেদের দাবির ভেতরের ভুলটা, কারও মতে এই সত্য যে সন্তান তাঁর শানে মানায় না, কারও মতে সামনে রাখা উপদেশটা। প্রতিটি উত্তরই বক্তাকে ফিরিয়ে দেয় নিজের দিকে। আল্লাহকে নিয়ে, মানুষকে নিয়ে অসাবধান কথার বড় অংশ আসে না-জানা থেকে নয়, থেমে মনে করার অভাব থেকে। যা দেখিনি তা নিয়ে মুখ খোলার আগে আমি কি একটু থেমে মনে করে নিই?",
+    "pointsEn": [
+      "When did I last say something about Allah that I had not first checked against what He says about Himself?",
+      "Is there a claim I repeat that would fall apart if I gave it one honest minute of reflection?",
+      "When a reminder reaches me, do I take it as counsel to act on, or file it away as something I already know?",
+      "Do I examine my own words with the same care I bring to examining other people's claims?",
+      "What do I already know that I keep forgetting at exactly the moment it should stop me?"
+    ],
+    "pointsBn": [
+      "আল্লাহ নিজের সম্পর্কে যা বলেছেন তার সঙ্গে না মিলিয়েই তাঁকে নিয়ে শেষ কবে কিছু বলেছি?",
+      "এমন কোনো দাবি কি আমি বারবার বলি, যা এক মিনিট সৎভাবে ভাবলেই ভেঙে পড়ত?",
+      "কোনো নসিহত কানে এলে আমি কি তা আমলের জন্য গ্রহণ করি, নাকি 'এটা তো জানি' বলে সরিয়ে রাখি?",
+      "অন্যের দাবি যতটা খুঁটিয়ে দেখি, নিজের কথা কি ততটা যত্নে যাচাই করি?",
+      "কোন কথা আমি জানি, অথচ ঠিক যে মুহূর্তে তা আমাকে থামানোর কথা, তখনই ভুলে যাই?"
+    ],
+    "lessonEn": "Before you speak about Allah, stop and remember what you already know of Him. An honest look at your own words is often enough to show their error.",
+    "lessonBn": "আল্লাহকে নিয়ে কিছু বলার আগে থামুন, তাঁর সম্পর্কে যা জানেন তা মনে করুন। নিজের কথার দিকে সৎভাবে একবার তাকালেই অনেক সময় ভুলটা ধরা পড়ে।"
   }
 };
 

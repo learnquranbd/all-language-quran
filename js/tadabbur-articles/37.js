@@ -9395,6 +9395,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:155": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words Put Face to Face",
+          "bn": "মুখোমুখি রাখা দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Afala tadhakkarun: then will you not remember? In Arabic the verse is two words, the shortest in the passage that runs from 37:149 to 37:161. The questioning began at 37:149, where the Prophet ﷺ is told to ask them whether his Lord has daughters while they have sons. 37:151 and 37:152 report what they say out of their falsehood, that Allah has begotten, and call them liars. 37:153 asks whether He has chosen daughters over sons. Then 37:154 asks two questions at once: what is the matter with you, how do you judge? This verse adds a third.",
+            "bn": "আফালা তাযাক্কারূন: তবে কি তোমরা স্মরণ করবে না? আরবিতে আয়াতটি মাত্র দুটি শব্দ। ৩৭:১৪৯ থেকে ৩৭:১৬১ পর্যন্ত অংশে এর চেয়ে ছোট আয়াত নেই। প্রশ্নের শুরু ৩৭:১৪৯-এ, যেখানে নবী ﷺ-কে বলা হয় তাদের জিজ্ঞেস করতে: আপনার রবের ভাগে কন্যা, আর তাদের ভাগে পুত্র? ৩৭:১৫১ ও ৩৭:১৫২ জানায়, তারা নিজেদের বানানো মিথ্যা থেকে বলে যে আল্লাহ সন্তান জন্ম দিয়েছেন, আর তাদের মিথ্যাবাদী ঘোষণা করে। ৩৭:১৫৩ জানতে চায়, তিনি কি পুত্রের বদলে কন্যা বেছে নিয়েছেন? এরপর ৩৭:১৫৪ একসঙ্গে দুটি প্রশ্ন রাখে: তোমাদের কী হলো, তোমরা কেমন বিচার করো? এ আয়াত যোগ করে তৃতীয় প্রশ্ন।"
+          },
+          {
+            "en": "Who is being addressed matters here. Up to 37:153 the deniers are spoken of from outside: ask them, they say, they are liars. At 37:154 the speech turns to them directly, ma lakum, what is the matter with you, and it keeps speaking to them through 37:157, before 37:158 goes back to speaking about them: and they have made. This verse sits inside that direct stretch. The question is not reported about the deniers; it is put to them face to face. At-Tabari's gloss, as the next section shows, keeps the same address: what you say.",
+            "bn": "কাকে উদ্দেশ করে কথা হচ্ছে, সেটা এখানে গুরুত্বপূর্ণ। ৩৭:১৫৩ পর্যন্ত অস্বীকারকারীদের কথা বলা হয়েছে বাইরে থেকে: তাদের জিজ্ঞেস করুন, তারা বলে, তারা মিথ্যাবাদী। ৩৭:১৫৪-এ এসে কথা সোজা তাদের দিকে ফেরে: মা লাকুম, তোমাদের কী হলো? এই সরাসরি সম্বোধন চলে ৩৭:১৫৭ পর্যন্ত। তারপর ৩৭:১৫৮ আবার তাদের সম্পর্কে বলতে শুরু করে: আর তারা সাব্যস্ত করেছে। এ আয়াত সেই সরাসরি অংশের ভেতরে পড়ে। প্রশ্নটা তাদের সম্পর্কে খবর হয়ে আসেনি, এসেছে তাদের মুখের ওপর। পরের অংশে দেখা যাবে, তাবারীর ব্যাখ্যাও একই সম্বোধন ধরে রাখে: তোমরা যা বলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reflecting on One's Own Words",
+          "bn": "নিজের কথার দিকে ফিরে দেখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens the two words into a full sentence: afala tatadabbaruna ma taqulun, fa-ta'rifu khata'ahu fa-tantahu 'an qilihi. Will you not reflect on what you say, and so recognise its error, and so desist from saying it? The verb he chooses to explain tadhakkur is tatadabbarun, from tadabbur, the word this module is named after. And what he asks them to reflect on is not a fact outside them but their own speech, ma taqulun, what you say. The object of remembering, for him, is the claim they have already made.",
+            "bn": "তাবারী দুটি শব্দকে খুলে পুরো বাক্য বানান: আফালা তাতাদাব্বারূনা মা তাকূলূন, ফা-তা'রিফূ খাতাআহু ফা-তানতাহূ 'আন কীলিহি। তোমরা যা বলছ, তা নিয়ে কি একটু ভাববে না, যাতে তার ভুলটা চিনতে পারো আর সে কথা বলা থেকে বিরত হও? তাযাক্কুরের ব্যাখ্যায় তিনি যে ক্রিয়াটি বেছে নেন, তা তাতাদাব্বারূন, তাদাব্বুর থেকে। এই মডিউলের নামও ওই শব্দ থেকেই। আর ভাবতে বলেন তিনি বাইরের কোনো তথ্য নিয়ে নয়, তাদের নিজেদের কথা নিয়ে: মা তাকূলূন, তোমরা যা বলো। তাঁর কাছে স্মরণের বিষয় হলো তাদের আগেই করে ফেলা দাবিটা।"
+          },
+          {
+            "en": "His sentence moves in three steps, each joined to the last by fa: reflect, then recognise the error, then stop. The first is something the hearers do; the second is something they find in the saying itself; the third is what the finding should lead to. The saying in question is what 37:151 and 37:152 report: out of their falsehood they say, Allah has begotten. In the article's reading, at-Tabari's gloss asks them for no new evidence. The claim, looked at honestly by the people who made it, is expected to show its own fault.",
+            "bn": "তাঁর বাক্য এগোয় তিনটি ধাপে, প্রতিটি আগেরটির সঙ্গে 'ফা' দিয়ে জোড়া: ভাবো, তারপর ভুলটা চেনো, তারপর থামো। প্রথম ধাপটা শ্রোতার নিজের কাজ। দ্বিতীয়টা মেলে কথাটার ভেতরেই। তৃতীয়টা সেই চেনার কাছ থেকে প্রত্যাশিত ফল। কোন কথা, তা জানিয়েছে ৩৭:১৫১ ও ৩৭:১৫২: নিজেদের বানানো মিথ্যা থেকে তারা বলে, আল্লাহ সন্তান জন্ম দিয়েছেন। আমাদের পাঠে, তাবারীর ব্যাখ্যা তাদের কাছে নতুন কোনো প্রমাণ চায় না। যারা দাবিটা করেছে, তারাই যদি সৎভাবে তার দিকে তাকায়, দাবিটাই নিজের দোষ দেখিয়ে দেবে, এমনটাই আশা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had They Remembered, Never Said",
+          "bn": "মনে থাকলে মুখে আসত না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di also fixes on the saying. His gloss: wa-tumayyizuna hadha l-qawla l-batila l-ja'ir, fa-innakum law tadhakkartum lam taqulu hadha l-qawl. Will you not remember, and tell apart this false and unjust saying? For had you remembered, you would not have said this saying. The word qawl, saying, comes twice in a single short sentence. He also pairs a second verb with the first. Tumayyizun means to tell things apart, so remembering, in his gloss, is joined to sorting: setting the false claim apart from what is true and seeing it for what it is.",
+            "bn": "সা'দীর নজরও ওই কথাটার ওপর। তাঁর ব্যাখ্যা: ওয়া তুমাইয়িযূনা হাযাল কাওলাল বাতিলাল জাইর, ফা-ইন্নাকুম লাও তাযাক্কারতুম লাম তাকূলূ হাযাল কাওল। তোমরা কি স্মরণ করবে না, আর এই মিথ্যা ও অন্যায় কথাটাকে আলাদা করে চিনবে না? কারণ স্মরণ করলে তোমরা এ কথা বলতেই না। ছোট্ট বাক্যটিতে কাওল, অর্থাৎ কথা, শব্দটি এসেছে দুবার। প্রথম ক্রিয়ার সঙ্গে তিনি জুড়ে দেন আরেকটি ক্রিয়া। তুমাইয়িযূন মানে জিনিসকে জিনিস থেকে আলাদা করে চেনা। তাই তাঁর ব্যাখ্যায় স্মরণের সঙ্গে আছে বাছাই: মিথ্যা দাবিটাকে সত্য থেকে আলাদা করে তার আসল চেহারা দেখা।"
+          },
+          {
+            "en": "He gives the saying two descriptions. Batil, false, says it has no truth in it. Ja'ir, unjust, says it leans away from what is fair, and the article notes how well that word sits beside the question just before it, how do you judge? The conditional that follows is where he and at-Tabari part. At-Tabari looks at a saying already spoken and asks its speakers to stop. As-Sa'di looks back to the moment before it was spoken: had you remembered, you would never have said it. In his reading, the claim itself is a sign that remembering did not take place.",
+            "bn": "কথাটাকে তিনি দুটি বিশেষণ দেন। বাতিল, অর্থাৎ মিথ্যা: এতে সত্যের কিছু নেই। জাইর, অর্থাৎ অন্যায়: ন্যায় থেকে সরে যাওয়া কথা। আমাদের চোখে দ্বিতীয় শব্দটি ঠিক আগের প্রশ্নের পাশে বেশ মানায়: তোমরা কেমন বিচার করো? এরপরের শর্তবাক্যেই তাবারী আর সা'দীর পথ আলাদা হয়। তাবারী তাকান বলে ফেলা কথার দিকে, আর বক্তাদের থামতে বলেন। সা'দী ফিরে যান বলার আগের মুহূর্তে: মনে থাকলে তোমরা এ কথা কখনো বলতে না। তাঁর পাঠে দাবিটাই প্রমাণ যে স্মরণ ঘটেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Possible Nor Fitting",
+          "bn": "সম্ভবও নয়, শোভনও নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar gives the remembering a different object. Afala tadhakkaruna annahu la yajuzu wa-la yanbaghi an yakuna lahu walad: will you not remember that it is not admissible, nor fitting, that He should have a child? Ta'ala Allahu 'an dhalika 'uluwwan kabira: exalted is Allah above that, greatly exalted. Al-Qurtubi is close to him: afala tadhakkaruna fi annahu la yajuzu an yakuna lahu walad, will you not reflect on this, that it cannot be that He has a child. Here what is to be remembered is a truth about Allah, not the words of the speakers.",
+            "bn": "মুয়াসসার স্মরণের বিষয় হিসেবে আনেন অন্য কিছু। আফালা তাযাক্কারূনা আন্নাহু লা ইয়াজূযু ওয়া লা ইয়ামবাগী আন ইয়াকূনা লাহু ওয়ালাদ: তোমরা কি মনে করবে না যে তাঁর সন্তান থাকা সম্ভবও নয়, শোভনও নয়? তা'আলাল্লাহু 'আন যালিকা 'উলুওয়ান কাবীরা: আল্লাহ এর বহু ঊর্ধ্বে, অনেক অনেক ঊর্ধ্বে। কুরতুবীর ব্যাখ্যা এর কাছাকাছি: আফালা তাযাক্কারূনা ফী আন্নাহু লা ইয়াজূযু আন ইয়াকূনা লাহু ওয়ালাদ। অর্থাৎ তোমরা কি এ কথা ভেবে দেখবে না যে তাঁর সন্তান থাকতে পারে না? এখানে মনে করার বিষয় আল্লাহ সম্পর্কে এক সত্য, বক্তাদের কথা নয়।"
+          },
+          {
+            "en": "The two glosses are not identical. Al-Qurtubi has only la yajuzu, it cannot be. Al-Muyassar adds la yanbaghi, it is not fitting, so that his sentence denies the claim twice, once as something that cannot be and once as something unworthy of Him. He then closes with words of exaltation that the Qur'an itself uses at 17:43: subhanahu wa-ta'ala 'amma yaquluna 'uluwwan kabira, exalted is He and high above what they say, by great sublimity. That verse, too, answers what people say about Allah. The passage here reaches its own exaltation at 37:159: exalted is Allah above what they describe.",
+            "bn": "দুটি ব্যাখ্যা হুবহু এক নয়। কুরতুবীর কাছে আছে শুধু লা ইয়াজূযু, হতে পারে না। মুয়াসসার যোগ করেন লা ইয়ামবাগী, শোভা পায় না। ফলে তাঁর বাক্য দাবিটাকে নাকচ করে দুবার: একবার অসম্ভব বলে, আরেকবার তাঁর মর্যাদার অযোগ্য বলে। তারপর তিনি শেষ করেন পবিত্রতা ঘোষণার এমন শব্দে, যা কুরআন নিজেই ব্যবহার করেছে ১৭:৪৩-এ: সুবহানাহু ওয়া তা'আলা 'আম্মা ইয়াকূলূনা 'উলুওয়ান কাবীরা, তারা যা বলে তা থেকে তিনি পবিত্র, অনেক অনেক ঊর্ধ্বে। সে আয়াতও আল্লাহ সম্পর্কে মানুষের কথার জবাব দেয়। আমাদের এই অংশ নিজের পবিত্রতা-ঘোষণায় পৌঁছায় ৩৭:১৫৯-এ: তারা যা বর্ণনা করে, আল্লাহ তা থেকে পবিত্র।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, closing its comment on the whole passage, keeps to the same ground. The real answer to such beliefs, it says, is the one the Qur'an itself gives: Allah is independent and need-free, He needs no children, and having them does not befit His most exalted state of being. The article on 37:150 sets that comment out, with the method it names. Here it is enough to see that al-Muyassar's la yanbaghi and Ma'arif's does not befit say the same thing. The verse, in this reading, asks the hearers to remember what is worthy of Allah.",
+            "bn": "পুরো অংশের আলোচনা শেষ করতে গিয়ে মাআরিফুল কুরআনও একই জমিনে দাঁড়ায়। তার মতে এ ধরনের বিশ্বাসের আসল জবাব সেটাই, যা কুরআন নিজে দিয়েছে: আল্লাহ অমুখাপেক্ষী, কোনো কিছুর প্রয়োজন তাঁর নেই। সন্তানের দরকার তাঁর নেই, আর সন্তান থাকা তাঁর মহিমান্বিত সত্তার উপযুক্তও নয়। ৩৭:১৫০-এর প্রবন্ধে এই আলোচনা আর মাআরিফের দেওয়া পদ্ধতির নাম বিস্তারিত আছে। এখানে শুধু এটুকু দেখার: মুয়াসসারের লা ইয়ামবাগী আর মাআরিফের 'উপযুক্ত নয়' একই কথা বলে। এই পাঠে আয়াতটি শ্রোতাদের মনে করতে বলে, আল্লাহর শানে কী মানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counsel Set Before Them",
+          "bn": "সামনে রাখা নসিহত"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi's gloss is the shortest of all: afala tatta'azun, will you not take admonition? The verb is from wa'z, admonition. He names no object. He does not say what they should remember, whether their own saying or a truth about Allah. He turns the question to the hearers' response: something has been set before them, and the verse asks whether they will be moved by it. What has been set before them, in the run of verses, is the questioning itself, under way since 37:149, with each of their claims answered in turn.",
+            "bn": "বাগাভীর ব্যাখ্যা সবচেয়ে ছোট: আফালা তাত্তা'ইযূন, তোমরা কি উপদেশ গ্রহণ করবে না? ক্রিয়াটি এসেছে ওয়া'য থেকে, যার অর্থ উপদেশ। তিনি কোনো বিষয়ের নাম করেন না। কী মনে করতে হবে, নিজেদের কথা নাকি আল্লাহ সম্পর্কে কোনো সত্য, তা বলেন না। প্রশ্নটাকে তিনি নিয়ে যান শ্রোতার সাড়ার দিকে। তাদের সামনে কিছু রাখা হয়েছে, আয়াত জানতে চায় তা তাদের নাড়া দেবে কি না। আয়াতের ধারায় সামনে রাখা জিনিসটা এই প্রশ্নমালাই, যা চলছে ৩৭:১৪৯ থেকে, আর যেখানে তাদের প্রতিটি দাবির জবাব একে একে এসেছে।"
+          },
+          {
+            "en": "The Bengali translation in this app takes the same line as al-Baghawi: will you not accept counsel? The English translation's be reminded also places the reminder outside the hearers, as something brought to them. Ibn Kathir's abridged English, will you not then remember, places it inside them, as something they already hold. The translators, like the commentators, had to choose. Between them, the Arabic glosses show the verb read both ways: as recalling what is already known, with al-Muyassar and al-Qurtubi, and as heeding what is brought, with al-Baghawi.",
+            "bn": "এই অ্যাপের বাংলা অনুবাদ বাগাভীর পথেই হেঁটেছে: তাহলে কি তোমরা উপদেশ গ্রহণ করবে না? ইংরেজি অনুবাদের ভাষায় প্রশ্নটা দাঁড়ায় এমন: তোমাদের কি মনে করিয়ে দেওয়া হবে না? তাতেও স্মরণ আসে শ্রোতার বাইরে থেকে, কেউ যেন তা এনে দিচ্ছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীরে আছে, তবে কি তোমরা মনে করবে না? সেখানে স্মরণ শ্রোতার ভেতরের জিনিস, আগে থেকেই তার কাছে আছে। তাফসীরকারদের মতো অনুবাদকদেরও বেছে নিতে হয়েছে। আরবি ব্যাখ্যাগুলো মিলিয়ে দেখলে ক্রিয়াটির দুই রকম পাঠই মেলে: জানা কথা মনে করা, মুয়াসসার ও কুরতুবীর মতো, আর বাইরে থেকে আসা কথায় কান দেওয়া, বাগাভীর মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Glosses, Three Objects",
+          "bn": "পাঁচ ব্যাখ্যা, তিন লক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the five Arabic commentaries that gloss the verb answer the question of what is to be remembered in three ways. For at-Tabari and as-Sa'di, it is the speakers' own saying, to be examined until its error shows and then dropped. For al-Muyassar and al-Qurtubi, it is the truth that Allah cannot have a child and that a child does not befit Him. For al-Baghawi, it is the admonition itself, taken or refused. The verb in the verse has no stated object, and each commentator supplied what he saw. None of them, in the text fetched, argues against another's gloss.",
+            "bn": "ক্রিয়াটির ব্যাখ্যা দেওয়া পাঁচটি আরবি তাফসীর পাশাপাশি রাখলে, কী মনে করতে হবে, এ প্রশ্নের তিনটি উত্তর মেলে। তাবারী ও সা'দীর কাছে তা বক্তাদের নিজেদের কথা। ভুল বেরিয়ে না আসা পর্যন্ত তা যাচাই করতে হবে, তারপর ছেড়ে দিতে হবে। মুয়াসসার ও কুরতুবীর কাছে তা এই সত্য যে আল্লাহর সন্তান থাকতে পারে না, আর সন্তান তাঁর শানে মানায় না। বাগাভীর কাছে তা খোদ উপদেশ, যা কেউ গ্রহণ করে, কেউ ফিরিয়ে দেয়। আয়াতে ক্রিয়াটির সঙ্গে কোনো বিষয়ের উল্লেখ নেই। প্রত্যেক মুফাসসির নিজে যা দেখেছেন, সেটাই বসিয়েছেন। যে লেখাগুলো সংগ্রহ করা হয়েছে, তাতে কেউই অন্যের ব্যাখ্যার বিরোধিতা করেননি।"
+          },
+          {
+            "en": "The three do not contradict each other, and they can be heard together. A claim measured against the truth about Allah is a claim whose error has been seen, and to see it is to be admonished. But that joining is the article's, not theirs: each commentator gives his gloss and stops. The article does not rank them or choose among them. What they share is the direction of the question. In every reading, the hearers are sent back to something already within their reach: their own words, their knowledge of what befits Allah, or the counsel in front of them.",
+            "bn": "তিনটি উত্তর পরস্পরবিরোধী নয়, একসঙ্গেও শোনা যায়। আল্লাহ সম্পর্কে সত্যের পাশে রেখে যে দাবি মেপে দেখা হলো, তার ভুল তো ধরা পড়েই গেল। আর ভুল দেখতে পাওয়াই উপদেশ গ্রহণ। তবে এভাবে জোড়া লাগানোটা আমাদের কাজ, তাঁদের নয়। প্রত্যেক মুফাসসির নিজের ব্যাখ্যা দিয়ে থেমে গেছেন। এ প্রবন্ধ তাঁদের কাউকে এগিয়ে রাখে না, কাউকে বেছেও নেয় না। তাঁদের মিল প্রশ্নের অভিমুখে। যে পাঠই ধরা হোক, শ্রোতাকে ফেরত পাঠানো হয় এমন কিছুর কাছে, যা আগে থেকেই তার নাগালে: নিজের কথা, আল্লাহর শানে কী মানায় সেই জ্ঞান, অথবা সামনে রাখা নসিহত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between the Verdict and the Book",
+          "bn": "রায় আর কিতাবের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "The questions of the direct stretch come in order. 37:154 asks what is the matter with them and how they judge. This verse asks whether they will not remember. 37:156 asks whether they have a clear authority, and 37:157 tells them to bring their book if they are truthful. Ibn Kathir, in his Arabic and in the abridged English, quotes this verse joined to 37:156 and explains only the word after it, sultan, as a proof for what they say. That gloss belongs to 37:156. The line in the abridged English, what kind of reasoning makes you say that, explains 37:154.",
+            "bn": "সরাসরি সম্বোধনের অংশে প্রশ্নগুলো আসে পরপর। ৩৭:১৫৪ জানতে চায়, তোমাদের কী হলো, কেমন বিচার করো। এ আয়াত জিজ্ঞেস করে, তোমরা কি স্মরণ করবে না। ৩৭:১৫৬ জানতে চায়, তোমাদের কাছে কি সুস্পষ্ট কোনো দলিল আছে, আর ৩৭:১৫৭ বলে, সত্যবাদী হলে নিজেদের কিতাব নিয়ে এসো। ইবন কাসীর তাঁর আরবি তাফসীরে এবং সংক্ষিপ্ত ইংরেজি সংস্করণে, দুই জায়গাতেই এ আয়াতকে ৩৭:১৫৬-এর সঙ্গে জুড়ে উদ্ধৃত করেন। ব্যাখ্যা দেন কেবল পরের শব্দ সুলতানের: তোমরা যা বলো তার পক্ষে প্রমাণ। সে ব্যাখ্যা ৩৭:১৫৬-এর প্রাপ্য। সংক্ষিপ্ত ইংরেজিতে 'কোন যুক্তিতে তোমরা এ কথা বলো' বাক্যটি ৩৭:১৫৪-এর ব্যাখ্যা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads 37:149 to 37:157 as a single argument, testing the claim by observation, report, reason and scripture; the article on 37:150 lays that reading out. Its outline quotes no words of this verse, moving from 37:153 straight to 37:156. In the order of the text, remembering comes after the question about how they judge and before the demand for an outside authority. The article notes that order without building on it.",
+            "bn": "মাআরিফুল কুরআন ৩৭:১৪৯ থেকে ৩৭:১৫৭ পর্যন্ত পুরোটাকে একটি যুক্তি হিসেবে পড়ে, যেখানে দাবিটা যাচাই হয় দেখা, বর্ণনা, বুদ্ধি আর কিতাবের মাপে। ৩৭:১৫০-এর প্রবন্ধে সেই পাঠ খুলে বলা আছে। তার ছকে এ আয়াতের কোনো শব্দ উদ্ধৃত হয়নি, ছকটি ৩৭:১৫৩ থেকে সোজা চলে যায় ৩৭:১৫৬-এ। পাঠের ক্রমে স্মরণের প্রশ্ন আসে বিচারের প্রশ্নের পরে, আর বাইরের কোনো দলিল চাওয়ার আগে। প্রবন্ধ এই ক্রমটুকু শুধু লক্ষ করে, এর ওপর কিছু দাঁড় করায় না।"
+          },
+          {
+            "en": "One small feature of the wording stands out. 37:154 opens with ma lakum, what is the matter with you, and 37:156 with am lakum, or do you have; 37:157 speaks of your book. Those questions ask about what they hold. This verse, set between them, has no lakum: it asks about something they would do. Earlier in the surah, 37:138 ended with afala ta'qilun, will you not use reason, after ruins passed on the road; here the question follows words spoken.",
+            "bn": "শব্দচয়নের একটি ছোট দিকও চোখে পড়ে। ৩৭:১৫৪ শুরু হয় মা লাকুম দিয়ে, তোমাদের কী হলো, আর ৩৭:১৫৬ আম লাকুম দিয়ে, নাকি তোমাদের কাছে আছে। ৩৭:১৫৭ বলে তোমাদের কিতাবের কথা। এসব প্রশ্ন জানতে চায়, তাদের হাতে কী আছে। মাঝখানের এ আয়াতে লাকুম নেই, এর প্রশ্ন তারা কী করবে তা নিয়ে। সূরার আগের দিকে ৩৭:১৩৮ শেষ হয়েছিল আফালা তা'কিলূন দিয়ে, তোমরা কি বুঝবে না, পথের ধারে ধ্বংসাবশেষ পেরোনোর কথার পরে। এখানে প্রশ্নটা আসে মুখের কথার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Put to Them, Read by Us",
+          "bn": "প্রশ্ন তাদের, পাঠ আমাদের"
+        },
+        "p": [
+          {
+            "en": "Two absences should be stated. None of the eight commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation, so no narration is quoted here. The verse also needs to be read for what it is. It questions the polytheists of that time who made the angels Allah's daughters, and it describes what they said. Ma'arif identifies the belief as held among the disbelievers of Arabia. The verse names their claim and asks them to remember; it licenses nothing against any living person or community.",
+            "bn": "দুটি অনুপস্থিতির কথা বলে রাখা দরকার। এ আয়াতের জন্য সংগ্রহ করা আটটি তাফসীরের কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনোটিই নাযিলের প্রেক্ষাপট বলেনি। তাই এখানে কোনো বর্ণনা উদ্ধৃত হয়নি। আয়াতটিকে তার নিজের পরিসরেও পড়তে হবে। প্রশ্নটা সেই সময়ের মুশরিকদের, যারা ফেরেশতাদের আল্লাহর কন্যা বানিয়েছিল, আর আয়াত তাদের কথাই বর্ণনা করে। মাআরিফুল কুরআনের ভাষায় এ বিশ্বাস ছিল আরবের কাফিরদের। আয়াতটি তাদের দাবির নাম করে, আর তাদের স্মরণ করতে বলে। বর্তমানের কোনো ব্যক্তি বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          },
+          {
+            "en": "What a reader can carry from the verse is the shape of the question. It does not ask the speakers for something they lack; it asks them to use what they have. At-Tabari's three steps, reflect, recognise, desist, can be followed by anyone whose words about Allah have run ahead of their knowledge. As-Sa'di's conditional points the other way: remembering is meant to come before speech, not after it. In the article's reading, the two words ask every hearer to stop before speaking of the unseen, and to recall first what is already known of Him.",
+            "bn": "পাঠক এ আয়াত থেকে নিয়ে যেতে পারেন প্রশ্নটার ধরন। বক্তাদের কাছে এমন কিছু চাওয়া হয়নি, যা তাদের নেই। বলা হয়েছে, যা আছে তা কাজে লাগাও। তাবারীর তিনটি ধাপ, ভাবা, চেনা, থামা, সবার জন্য খোলা, বিশেষ করে তার জন্য, আল্লাহকে নিয়ে যার কথা জ্ঞানকে ছাড়িয়ে আগে চলে গেছে। সা'দীর শর্তবাক্য দেখায় উল্টো দিক: স্মরণের জায়গা কথার আগে, পরে নয়। আমাদের পাঠে দুটি শব্দ প্রত্যেক শ্রোতাকে বলে, অদেখা জগৎ নিয়ে মুখ খোলার আগে থামুন, আর আগে মনে করুন তাঁর সম্পর্কে যা জানা আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "37:158": {
     "sections": [
       {
