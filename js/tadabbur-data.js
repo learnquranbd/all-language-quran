@@ -43979,6 +43979,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ease after hardship is not just the weather turning; thank the One who changed it, and never let it has always been like this stand in for listening.",
     "lessonBn": "কষ্টের পর স্বস্তি নিছক সময়ের পালাবদল নয়। যিনি অবস্থা বদলে দিলেন তাঁর শোকর করুন, আর 'এমন তো সবসময়ই হয়' বলে শোনার দায় এড়িয়ে যাবেন না।"
+  },
+  "7:87": {
+    "reflectionEn": "Shu'ayb's town has split down the middle. Some have believed what he brought, most have not, and both halves still wake in the same streets, trade in the same market, and see no sign that anything has been decided. His word to them is short: then be patient, until Allah judges between us, and He is the best of judges. He does not crown one side or pronounce sentence on the other. He puts himself inside the \"us\" that will be judged and leaves the verdict with the One who leans towards no one. That is hard to do when you are sure you are right. In a dispute I cannot settle, can I say what is true and then wait, without making myself the judge?",
+    "reflectionBn": "শু'আয়ব (আঃ)-এর জনপদ মাঝখান থেকে দুই ভাগ হয়ে গেছে। কেউ কেউ তাঁর আনা বাণীতে ঈমান এনেছে, বেশির ভাগই আনেনি। তবু দুই দলই একই গলিতে ঘুম থেকে ওঠে, একই বাজারে কেনাবেচা করে। কোনো কিছুর ফায়সালা হয়েছে, এমন কোনো আলামত কেউ দেখে না। তাদের প্রতি তাঁর কথা ছোট: তাহলে ধৈর্য ধরো, যতক্ষণ না আল্লাহ আমাদের মাঝে ফায়সালা করেন, আর তিনিই সর্বোত্তম ফায়সালাকারী। তিনি এক দলকে জয়ী ঘোষণা করেন না, অন্য দলের উপর রায়ও শোনান না। যে 'আমাদের' বিচার হবে, নিজেকে তিনি তার ভেতরেই রাখেন। আর রায় ছেড়ে দেন তাঁর হাতে, যিনি কারও দিকে ঝোঁকেন না। নিজেকে সঠিক জানলে এ কাজ কঠিন। যে বিরোধ আমি মেটাতে পারছি না, সেখানে কি আমি সত্য কথাটা বলে, নিজে বিচারক না সেজে অপেক্ষা করতে পারি?",
+    "pointsEn": [
+      "Which disagreement am I still trying to win by repetition, when the truth in it has already been said plainly enough?",
+      "When I say that Allah will judge between me and someone else, do I mean it as trust, or as a threat I hope lands only on them?",
+      "Have I taken the comfort of people who disagree with me as proof that the truth does not matter, or my own comfort as proof that I am right?",
+      "Do I count myself among those whose case is still to be judged, or do I stand above the verdict as if it were already mine to give?",
+      "What would patience look like this week in one argument I keep reopening?"
+    ],
+    "pointsBn": [
+      "কোন বিরোধে আমি এখনো বারবার একই কথা বলে জিততে চাইছি, অথচ এর ভেতরের সত্যটা যথেষ্ট পরিষ্কার করে বলা হয়ে গেছে?",
+      "যখন বলি, আল্লাহই আমার আর অমুকের মাঝে ফায়সালা করবেন, তখন কি কথাটা ভরসা থেকে বলি, নাকি এমন হুমকি হিসেবে, যা শুধু ওর ঘাড়ে পড়ুক বলে আশা করি?",
+      "যারা আমার সঙ্গে একমত নয়, তাদের সুখে থাকাকে কি আমি ধরে নিয়েছি সত্যের কোনো দাম নেই বলে? কিংবা নিজের সুখকে ধরে নিয়েছি আমি সঠিক বলে?",
+      "আমি কি নিজেকে তাদের মধ্যে গুনি, যাদের বিচার এখনো বাকি? নাকি রায়ের উপরে দাঁড়িয়ে আছি, যেন রায় দেওয়ার ভার আমারই?",
+      "যে তর্কটা আমি বারবার নতুন করে খুলি, এ সপ্তাহে সেখানে ধৈর্য দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "When a dispute will not settle, say what is true and then wait for Allah's verdict, counting yourself among those He will judge rather than acting as the judge.",
+    "lessonBn": "বিরোধ যখন মেটে না, সত্য কথাটা বলে আল্লাহর ফায়সালার অপেক্ষা করুন। নিজেকে বিচারক না বানিয়ে তাদের মধ্যেই গুনুন, যাদের বিচার তিনি করবেন।"
   }
 };
 

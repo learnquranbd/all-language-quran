@@ -7147,6 +7147,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:87": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Words Before the Ultimatum",
+          "bn": "চরমপত্রের আগের শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "This is the last sentence of Shu'ayb's (AS) address to Madyan before the chiefs answer him. In 7:85 he called them to worship Allah alone and to give full measure and weight. In 7:86 he told them not to sit on every path threatening believers; the readings of those roads belong to that verse. Now he names what his preaching has done to the town: it has divided. The very next verse is the reply of the arrogant chiefs, a threat to drive him and the believers out or force them back into the old religion.",
+            "bn": "মাদইয়ানবাসীর উদ্দেশে শু'আয়ব (আঃ)-এর ভাষণের এটাই শেষ বাক্য, এরপরই সর্দারেরা জবাব দেয়। ৭:৮৫ আয়াতে তিনি তাদের ডেকেছিলেন এক আল্লাহর ইবাদতের দিকে, মাপ আর ওজন পুরো দেওয়ার দিকে। ৭:৮৬ আয়াতে বলেছিলেন, প্রতিটি পথে বসে ঈমানদারদের হুমকি দিয়ো না। সেই পথগুলোর ব্যাখ্যা ওই আয়াতেরই আলোচ্য। এবার তিনি জানাচ্ছেন, তাঁর দাওয়াতের পর জনপদের কী দশা হয়েছে: লোকেরা দুই ভাগ হয়ে গেছে। ঠিক পরের আয়াতেই দাম্ভিক সর্দারদের উত্তর। হয় তাঁকে আর ঈমানদারদের জনপদ থেকে বের করে দেবে, নয়তো পুরোনো ধর্মে ফিরতে বাধ্য করবে।"
+          },
+          {
+            "en": "That order matters for reading the verse. Shu'ayb (AS) speaks while the question is still open: before the threat of 7:88, before his refusal and his prayer for a decision in 7:89, and well before the quake of 7:91. He is not describing a verdict already given. He is telling a divided town what to do while it waits for one, and his instruction is neither to fight the matter out nor to keep arguing. It is to be patient until Allah judges.",
+            "bn": "আয়াতটি বুঝতে এই ক্রমটা মনে রাখা দরকার। শু'আয়ব (আঃ) কথা বলছেন যখন প্রশ্নটা তখনো খোলা। ৭:৮৮ আয়াতের হুমকি তখনো আসেনি। ৭:৮৯ আয়াতে তাঁর অস্বীকৃতি আর ফায়সালার দোয়াও আসেনি। ৭:৯১ আয়াতের ভূমিকম্প তো আরও অনেক পরে। কাজেই তিনি কোনো দেওয়া রায়ের বিবরণ দিচ্ছেন না। দুই ভাগ হয়ে যাওয়া এক জনপদকে বলছেন, রায় আসা পর্যন্ত কী করতে হবে। লড়াই করে মীমাংসা নয়, তর্ক চালিয়ে যাওয়াও নয়। তাঁর নির্দেশ একটাই: আল্লাহ ফায়সালা না করা পর্যন্ত ধৈর্য ধরো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Town Split Over",
+          "bn": "জনপদ যে প্রশ্নে ভাগ হলো"
+        },
+        "p": [
+          {
+            "en": "Wa in kana ta'ifatun minkum amanu bi-lladhi ursiltu bihi: and if a party of you has believed in what I was sent with. At-Tabari glosses ta'ifa as a group and a faction, and amanu as they affirmed it as true. He then spells out what Shu'ayb (AS) was sent with: making worship sincerely Allah's, leaving acts of disobedience to Him, leaving the wronging of people, and leaving the short-changing of them in measures and weights. Those who believed, he says, followed Shu'ayb in that. On his gloss, the split runs through the scales of 7:85 as well as through belief.",
+            "bn": "ওয়া ইন কানা তাইফাতুম মিনকুম আমানূ বিল্লাযী উরসিলতু বিহী: আর তোমাদের একদল যদি ঈমান আনে, যা নিয়ে আমি প্রেরিত হয়েছি তাতে। তাবারী তাইফা মানে বলেন একটি জামাত, একটি দল। আমানূ মানে, তারা সত্য বলে মেনে নিয়েছে। এরপর তিনি খুলে বলেন শু'আয়ব (আঃ) কী নিয়ে প্রেরিত হয়েছিলেন: খাঁটিভাবে আল্লাহর ইবাদত, তাঁর নাফরমানি ছেড়ে দেওয়া, মানুষের উপর জুলুম ছেড়ে দেওয়া, আর মাপে ও ওজনে মানুষকে ঠকানো ছেড়ে দেওয়া। তাবারী বলেন, যারা ঈমান এনেছিল তারা এ সবকিছুতে শু'আয়বকে অনুসরণ করেছিল। তাঁর ব্যাখ্যায় তাই বিভাজনের রেখা শুধু আকিদার ভেতর দিয়ে যায়নি, গেছে ৭:৮৫ আয়াতের দাঁড়িপাল্লার ভেতর দিয়েও।"
+          },
+          {
+            "en": "Ibn Kathir reduces the clause to three words: qad ikhtalaftum 'alayya, you have differed over me. Al-Baghawi is close to him: if you have differed over my message and become two factions, deniers and affirmers. As-Sa'di adds a note on proportion. After the words and a party who have not believed, he writes wa hum al-jumhur minhum, and they were the bulk of them. On his reading the believers were the smaller of the two parties, and the deniers were most of Madyan.",
+            "bn": "ইবন কাসীর পুরো অংশটাকে তিনটি শব্দে বলে দেন: কাদ ইখতালাফতুম আলাইয়্যা, আমাকে নিয়ে তোমরা মতভেদে পড়েছ। বাগাভীর কথাও কাছাকাছি: আমার রিসালাত নিয়ে তোমরা যদি মতভেদ করে দুই দলে ভাগ হয়ে যাও, একদল মিথ্যা বলে, একদল সত্য বলে মানে। সা'দী যোগ করেন সংখ্যার একটা হিসাব। 'আর একদল ঈমান আনেনি' কথাটার পর তিনি লেখেন, ওয়া হুমুল জুমহূরু মিনহুম, আর তারাই ছিল তাদের বেশির ভাগ। তাঁর পাঠে ঈমানদারেরা ছিল ছোট দলটি, আর মাদইয়ানের বেশির ভাগ লোকই ছিল অস্বীকারকারী।"
+          },
+          {
+            "en": "Al-Qurtubi adds one point of grammar. The verb is kana, masculine, although ta'ifa is grammatically feminine. He explains that the verse follows the meaning, a party made up of people, and that had it followed the outward form of the word it would have read kanat. It is a small note, and it is all he says on this clause, but it is a reminder that the party in question is people, neighbours in one town, before it is a category.",
+            "bn": "কুরতুবী ব্যাকরণের একটি কথা যোগ করেন। ক্রিয়াটি কানা, পুংলিঙ্গে, অথচ তাইফা শব্দটি ব্যাকরণে স্ত্রীলিঙ্গ। তাঁর ব্যাখ্যা, আয়াত এখানে শব্দের অর্থ অনুসরণ করেছে, অর্থাৎ মানুষ নিয়ে গড়া একটি দল। শব্দের বাহ্যিক রূপ মানলে বলা হতো কানাত। ছোট্ট একটি টীকা, এ অংশে তাঁর কথা এটুকুই। তবু এটি মনে করিয়ে দেয়, দলটা কোনো শ্রেণির নাম হওয়ার আগে কিছু মানুষ, এক জনপদের প্রতিবেশী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command, or a Warning?",
+          "bn": "আদেশ, নাকি সতর্কবাণী?"
+        },
+        "p": [
+          {
+            "en": "Fa-sbiru: so be patient. Who is being told this, and what kind of command is it? The commentators fetched here do not answer in one voice. Al-Muyassar addresses it to one side by name: then wait, you who deny, for Allah's decision that separates us and you, when His punishment, of which I warned you, falls on you. Al-Qurtubi makes the same turn in the language of grammar and law. This is not, he says, a command to remain in disbelief; it is wa'id wa tahdid, a warning of what is coming, and a threat.",
+            "bn": "ফাসবিরূ: তাহলে ধৈর্য ধরো। কথাটা কাকে বলা হচ্ছে, আর এটা কেমন আদেশ? এখানে যেসব তাফসীর দেখা হয়েছে, সেগুলো এক সুরে উত্তর দেয় না। মুয়াসসার কথাটা নাম ধরে এক পক্ষকে বলেন: তাহলে হে মিথ্যারোপকারীরা, অপেক্ষা করো আল্লাহর সেই ফায়সালার, যা আমাদের আর তোমাদের মাঝে পার্থক্য করে দেবে, যখন তাঁর সেই আজাব তোমাদের উপর নামবে, যার ভয় আমি তোমাদের দেখিয়েছি। কুরতুবীও একই দিকে যান। তিনি বলেন, এটা কুফরিতে টিকে থাকার আদেশ নয়। এটা ওয়াঈদ ওয়া তাহদীদ, সামনে যা আসছে তার সতর্কবাণী, আর হুমকি।"
+          },
+          {
+            "en": "Ibn Kathir glosses fa-sbiru with a single word, intazhiru, wait, and his English abridgement renders it wait and see. At-Tabari's word is different again: ihtabisu, hold yourselves still, for Allah's decree that separates between us and you. His gloss names no addressee, and the decree he speaks of concerns both sides of the split, us and you. As-Sa'di and al-Baghawi do not pause on the verb; they move straight to what the judgement will be.",
+            "bn": "ইবন কাসীর ফাসবিরূ বোঝাতে একটি শব্দই ব্যবহার করেন: ইনতাযিরূ, অপেক্ষা করো। তাঁর ইংরেজি সংক্ষেপে এর অনুবাদ, অপেক্ষা করো আর দেখো। তাবারীর শব্দ আবার আলাদা: ইহতাবিসূ, নিজেদের ধরে রাখো, আল্লাহর সেই ফায়সালা পর্যন্ত, যা আমাদের আর তোমাদের মাঝে পার্থক্য করে দেবে। তাঁর ব্যাখ্যায় কাউকে আলাদা করে সম্বোধন করা হয়নি। যে ফায়সালার কথা তিনি বলছেন, তা বিভাজনের দুই পাশকেই ছুঁয়ে যায়: আমাদের আর তোমাদের। সা'দী আর বাগাভী ক্রিয়াটির উপর থামেন না। তাঁরা সরাসরি চলে যান ফায়সালাটা কেমন হবে সেই কথায়।"
+          },
+          {
+            "en": "These readings are not set against each other in the texts, and there is no need to choose between them here. Al-Muyassar and al-Qurtubi hear in fa-sbiru a warning to the deniers; Ibn Kathir and at-Tabari give a plainer instruction to wait, and at-Tabari's names no one. What they share is the shape of the sentence: the waiting runs until a judgement, and the judgement is Allah's, not the town's and not the messenger's.",
+            "bn": "তাফসীরগুলোতে এই পাঠগুলো একটি আরেকটির বিপক্ষে দাঁড় করানো হয়নি, এখানেও কোনো একটিকে বেছে নেওয়ার দরকার নেই। মুয়াসসার আর কুরতুবী ফাসবিরূ শব্দে শোনেন মিথ্যারোপকারীদের প্রতি সতর্কবাণী। ইবন কাসীর আর তাবারী দেন অপেক্ষার সাদামাটা নির্দেশ, আর তাবারীর নির্দেশে কারও নাম নেই। সবার মিল বাক্যের গড়নে। অপেক্ষা চলবে একটি ফায়সালা পর্যন্ত, আর সেই ফায়সালা আল্লাহর। জনপদের নয়, রাসূলেরও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Leaning, No Favour",
+          "bn": "ঝোঁক নেই, পক্ষপাতও নেই"
+        },
+        "p": [
+          {
+            "en": "Wa huwa khayru al-hakimin: and He is the best of judges. At-Tabari gives the superlative a reason. Allah is the best of those who decide and the most just of those who rule, because in His judgement there is no leaning towards anyone and no favouritism for anyone. The reason fits the scene. As-Sa'di has just said that the deniers were the bulk of the town, and a town's own verdicts tend to follow its majority. The verdict Shu'ayb (AS) points to is not weighted by which side is larger.",
+            "bn": "ওয়া হুয়া খাইরুল হাকিমীন: আর তিনিই সর্বোত্তম ফায়সালাকারী। তাবারী এই 'সর্বোত্তম' কথাটার কারণও বলে দেন। যারা ফায়সালা করে, আল্লাহ তাদের মধ্যে সেরা। যারা বিচার করে, তিনি তাদের মধ্যে সবচেয়ে ন্যায়পরায়ণ। কারণ তাঁর বিচারে কারও দিকে কোনো ঝোঁক নেই, কারও প্রতি কোনো পক্ষপাতও নেই। কারণটা দৃশ্যের সঙ্গে মিলে যায়। সা'দী একটু আগেই বলেছেন, অস্বীকারকারীরাই ছিল জনপদের বেশির ভাগ। আর কোনো জনপদের নিজের রায় সাধারণত সংখ্যাগরিষ্ঠের দিকেই হেলে থাকে। শু'আয়ব (আঃ) যে রায়ের দিকে ইশারা করছেন, কোন দল বড় তা দিয়ে সেটা ভারী হয় না।"
+          },
+          {
+            "en": "The others describe what that verdict does. Al-Baghawi: Allah judges by punishing those who denied and rescuing those who affirmed. As-Sa'di: He helps whoever is in the right and brings the penalty down on whoever is in the wrong. Ibn Kathir: He will make the outcome belong to those who are mindful of Him, and ruin fall on the disbelievers. His phrase, al-'aqibatu lil-muttaqin, is itself Quranic; a little later in this surah, in 7:128, Musa (AS) says it to his own people while they are under pressure.",
+            "bn": "অন্যরা বলেন, সেই ফায়সালা কী করে। বাগাভী: যারা মিথ্যা বলেছে তাদের শাস্তি দিয়ে, আর যারা সত্য বলে মেনেছে তাদের রক্ষা করে আল্লাহ ফায়সালা করেন। সা'দী: যে হকের উপর আছে, তিনি তাকে সাহায্য করেন, আর যে বাতিলের উপর আছে, তার উপর শাস্তি নামান। ইবন কাসীর: শুভ পরিণাম তিনি মুত্তাকীদের দেবেন, আর ধ্বংস নামবে কাফিরদের উপর। তাঁর কথাটা, আল-আকিবাতু লিল-মুত্তাকীন, কুরআনেরই ভাষা। এ সূরাতেই কিছু পরে, ৭:১২৮ আয়াতে, মূসা (আঃ) চাপের মুখে থাকা নিজের কওমকে এ কথা বলেন।"
+          },
+          {
+            "en": "Two verses on, Shu'ayb (AS) turns the same thought into a prayer, asking his Lord to decide between him and his people in truth and calling Him the best of those who give decision. The article on 7:89 takes up that pairing of phrases. Here it is enough to see that what he tells the town to wait for in 7:87, he asks for himself in 7:89.",
+            "bn": "দুই আয়াত পরেই শু'আয়ব (আঃ) একই ভাবনাকে দোয়ায় রূপ দেন। রবের কাছে চান, তাঁর আর তাঁর কওমের মাঝে যেন তিনি হক অনুযায়ী ফায়সালা করে দেন, আর তাঁকে ডাকেন সর্বোত্তম মীমাংসাকারী বলে। দুই শব্দের এই জোড় নিয়ে আলোচনা আছে ৭:৮৯ আয়াতের প্রবন্ধে। এখানে এটুকু দেখাই যথেষ্ট: ৭:৮৭ আয়াতে যার জন্য তিনি জনপদকে অপেক্ষা করতে বলেন, ৭:৮৯ আয়াতে তা-ই তিনি নিজে চেয়ে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Both Sides Live Well",
+          "bn": "যখন দুই দলই ভালো আছে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as an answer to a doubt. Some of Shu'ayb's (AS) people had believed and others kept rejecting him, yet outwardly nothing set the two groups apart: both were living comfortably. If denial were a crime, the doubt ran, the criminal would already have been punished. The reply, in Ma'arif's paraphrase of fa-sbiru, is: do not make haste. Allah is Forbearing and Merciful and gives wrongdoers respite, and His decree comes into action only when they become utterly wicked and high-handed. Madyan's state, Ma'arif adds, was similar, and the decisive punishment was not far off.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে পড়ে একটি সংশয়ের জবাব হিসেবে। শু'আয়ব (আঃ)-এর কওমের কেউ ঈমান এনেছিল, কেউ তাঁকে প্রত্যাখ্যান করেই চলছিল। অথচ বাইরে থেকে দুই দলের মধ্যে কোনো তফাত দেখা যেত না, দুই দলই আরামে দিন কাটাচ্ছিল। সংশয়টা ছিল এই: অস্বীকার করা যদি অপরাধ হতো, অপরাধীর শাস্তি তো এতদিনে হয়ে যেত। মাআরিফের ব্যাখ্যায় ফাসবিরূ-র জবাব হলো, তাড়াহুড়া করো না। আল্লাহ সহনশীল, দয়াময়। তিনি জালিমদের অবকাশ দেন। তারা যখন একেবারে সীমাছাড়া দুষ্ট আর উদ্ধত হয়ে যায়, তখনই তাঁর ফায়সালা কার্যকর হয়। মাআরিফ যোগ করে, মাদইয়ানের অবস্থাও ছিল তেমনই, আর চূড়ান্ত শাস্তি বেশি দূরে ছিল না।"
+          },
+          {
+            "en": "The article on 7:91 reads the quiet before the quake as an interval rather than an acquittal, and that reading belongs there. What Ma'arif adds at this verse comes earlier, while the town is still arguing: the comfort of the deniers is being offered as evidence, and the reply refuses to let the timing of a verdict stand in for the verdict. Ma'arif's reading sits beside the two that hear a warning in fa-sbiru; what it adds is the doubt to which the warning was spoken.",
+            "bn": "ভূমিকম্পের আগের নীরবতা যে অবকাশ ছিল, খালাস ছিল না, এ পাঠ ৭:৯১ আয়াতের প্রবন্ধের, সেখানেই তা থাকুক। এই আয়াতে মাআরিফ যা যোগ করে, তা আরও আগের কথা, জনপদে যখন তর্ক চলছে। অস্বীকারকারীদের আরামকে তখন প্রমাণ হিসেবে পেশ করা হচ্ছিল। জবাবটা রায়ের সময়কে রায়ের জায়গা নিতে দেয় না। যে দুই তাফসীর ফাসবিরূ শব্দে সতর্কবাণী শোনে, মাআরিফের পাঠ তাদের পাশেই থাকে। এটি যা যোগ করে তা হলো সেই সংশয়, যার জবাবে সতর্কবাণীটা উচ্চারিত হয়েছিল।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation; each reads the verse from its place in the story. Nothing is brought in from elsewhere to fill that space. The verse is read here, as they read it, from its own wording and from where it stands, between the call of 7:85 and the threat of 7:88.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, শানে নুযূলও উল্লেখ করেনি। প্রত্যেকে আয়াতটি পড়েছেন কাহিনির ভেতরে এর অবস্থান থেকে। সেই ফাঁক ভরাতে অন্য কোথাও থেকে কিছু এনে বসানো হয়নি। তাঁদের মতো এখানেও আয়াতটি পড়া হচ্ছে এর নিজের শব্দ আর অবস্থান থেকে: ৭:৮৫ আয়াতের দাওয়াত আর ৭:৮৮ আয়াতের হুমকির মাঝখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Closing Phrase Returns",
+          "bn": "সমাপ্তির বাক্য আবার ফেরে"
+        },
+        "p": [
+          {
+            "en": "The closing words recur. In 10:109 Allah tells the Prophet ﷺ to follow what is revealed to him and to be patient until Allah judges, and He is the best of judges: the same command to be patient, the same hatta yahkuma Allahu, the same wa huwa khayru al-hakimin. What Shu'ayb (AS) says to a divided town is said to the final Messenger about his own.",
+            "bn": "সমাপ্তির কথাগুলো কুরআনে আবার ফিরে আসে। ১০:১০৯ আয়াতে আল্লাহ নবী ﷺ-কে বলেন, আপনার প্রতি যা ওহি করা হয় তা অনুসরণ করুন, আর ধৈর্য ধরুন যতক্ষণ না আল্লাহ ফায়সালা করেন, আর তিনিই সর্বোত্তম ফায়সালাকারী। সেই একই ধৈর্যের আদেশ, সেই হাত্তা ইয়াহকুমাল্লাহ, সেই ওয়া হুয়া খাইরুল হাকিমীন। দ্বিধাবিভক্ত এক জনপদকে শু'আয়ব (আঃ) যা বলেছিলেন, শেষ রাসূলকে তাঁর নিজের কওম প্রসঙ্গে তা-ই বলা হচ্ছে।"
+          },
+          {
+            "en": "Shu'ayb (AS) puts the waiting another way in Surah Hud. In 11:93 he tells his people to work according to their position while he works according to his, and ends: so watch, I am watching with you. The Prophet ﷺ is told to say nearly the same in 11:121 and 11:122: work, we are working; wait, we are waiting. In each case the one who warns waits alongside the people he has warned, not above them.",
+            "bn": "সূরা হূদে শু'আয়ব (আঃ) এই অপেক্ষার কথা বলেন অন্যভাবে। ১১:৯৩ আয়াতে তিনি কওমকে বলেন, তোমরা নিজেদের অবস্থানে থেকে কাজ করে যাও, আমিও কাজ করছি। শেষে বলেন, তোমরা অপেক্ষায় থাকো, আমিও তোমাদের সঙ্গে অপেক্ষায় আছি। ১১:১২১ ও ১১:১২২ আয়াতে নবী ﷺ-কেও প্রায় একই কথা বলতে বলা হয়েছে: কাজ করে যাও, আমরাও কাজ করছি; অপেক্ষা করো, আমরাও অপেক্ষা করছি। প্রতিটি জায়গায় যিনি সতর্ক করছেন, তিনি সতর্ক করা লোকদের পাশে দাঁড়িয়েই অপেক্ষা করছেন, তাদের মাথার উপরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Us, Not Between You",
+          "bn": "তোমাদের মাঝে নয়, আমাদের মাঝে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse records a prophet's words to the people of Madyan, a town in which some believed in him and most did not, and the Quran goes on to tell what became of those who denied him. It describes what it describes. It licenses nothing against any living person or community, and it maps onto no present-day quarrel: no group alive today is Madyan's believing party, and none is its deniers. Whoever draws that line has taken up a verdict that Shu'ayb (AS) himself left to Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মাদইয়ানবাসীর উদ্দেশে একজন নবীর কথা তুলে ধরে। সে জনপদে কেউ কেউ তাঁর উপর ঈমান এনেছিল, বেশির ভাগই আনেনি। যারা তাঁকে অস্বীকার করেছিল, তাদের কী পরিণতি হলো, কুরআন পরে তা জানায়। আয়াতটি যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, আজকের কোনো বিবাদের উপরও একে বসানো যায় না। আজ বেঁচে থাকা কোনো দল মাদইয়ানের ঈমানদার দল নয়, কোনো দল তার অস্বীকারকারীও নয়। যে এমন রেখা টানে, সে এমন এক রায় নিজের হাতে তুলে নেয়, যা শু'আয়ব (আঃ) নিজে আল্লাহর হাতে ছেড়ে দিয়েছিলেন।"
+          },
+          {
+            "en": "The wording itself points to that restraint. Shu'ayb (AS) does not say until Allah judges between you, as if he stood outside the dispute. He says baynana, between us, and at-Tabari and al-Muyassar both unfold it as between us and you. The messenger, who knew what he had been sent with, still places himself inside the matter to be judged and leaves the verdict to the One who leans towards no one. Whoever has less than a messenger's knowledge has less licence, not more, to pronounce it on others.",
+            "bn": "আয়াতের শব্দেই এই সংযমের ইঙ্গিত আছে। শু'আয়ব (আঃ) বলেননি, আল্লাহ তোমাদের মাঝে ফায়সালা না করা পর্যন্ত, যেন তিনি বিবাদের বাইরে দাঁড়িয়ে আছেন। তিনি বলেছেন বাইনানা, আমাদের মাঝে। তাবারী আর মুয়াসসার দুজনেই একে খুলে বলেন: আমাদের আর তোমাদের মাঝে। যিনি জানতেন কী নিয়ে তিনি প্রেরিত, সেই রাসূলও নিজেকে বিচারাধীন বিষয়ের ভেতরেই রাখেন, আর রায় ছেড়ে দেন তাঁর হাতে, যিনি কারও দিকে ঝোঁকেন না। যার জ্ঞান একজন রাসূলের চেয়ে কম, অন্যদের উপর রায় ঘোষণার অধিকারও তার কম, বেশি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting Without Taking the Bench",
+          "bn": "বিচারকের আসন না নিয়ে অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "For a reader the verse is most useful in an ordinary dispute that will not close: a family divided over a matter of right and wrong, a workplace where you said what was honest and were outvoted, a friendship split over something that matters. Say what is true, plainly, as Shu'ayb (AS) did in 7:85 and 7:86. Then notice his next step. He did not keep reopening the argument, and he did not appoint himself judge. He named the division, and he named who would end it.",
+            "bn": "সাধারণ জীবনে যে বিরোধ কিছুতেই মেটে না, সেখানেই আয়াতটি সবচেয়ে কাজে লাগে। হয়তো হক-নাহকের কোনো প্রশ্নে পরিবার দুই ভাগ, হয়তো কর্মস্থলে আপনি সৎ কথাটা বলেছেন আর ভোটে হেরে গেছেন, হয়তো জরুরি কোনো বিষয়ে বন্ধুত্বে ফাটল ধরেছে। শু'আয়ব (আঃ) ৭:৮৫ ও ৭:৮৬ আয়াতে যেমন বলেছিলেন, সত্য কথাটা তেমনি পরিষ্কার করে বলুন। তারপর তাঁর পরের ধাপটা খেয়াল করুন। তিনি বারবার তর্ক নতুন করে খোলেননি, নিজেকে বিচারকও বানাননি। তিনি বিভাজনটার নাম বলেছেন, আর বলেছেন কে এর ইতি টানবেন।"
+          },
+          {
+            "en": "Patience here is not silence and not surrender. Two verses on, Shu'ayb (AS) refuses outright to return to his people's religion under threat. The patience of 7:87 sits beside that firmness: firm about what is true, patient about when and how the matter is settled. If the other side seems to be doing well, Ma'arif's answer applies, and that is not yet the verdict. If your own side seems to be doing well, that is not the verdict either.",
+            "bn": "এখানে ধৈর্য মানে চুপ থাকা নয়, হার মেনে নেওয়াও নয়। দুই আয়াত পরেই শু'আয়ব (আঃ) হুমকির মুখে কওমের ধর্মে ফিরে যেতে সাফ অস্বীকার করেন। ৭:৮৭ আয়াতের ধৈর্য সেই দৃঢ়তার পাশাপাশি চলে। কী সত্য, সে বিষয়ে অটল। কখন আর কীভাবে মীমাংসা হবে, সে বিষয়ে ধৈর্যশীল। অন্য পক্ষ ভালো আছে মনে হলে মাআরিফের জবাবটা এখানেও খাটে: সেটা এখনো রায় নয়। আর নিজের পক্ষ ভালো আছে মনে হলে, সেটাও রায় নয়।"
+          },
+          {
+            "en": "A useful test is the phrase itself. When you say of someone you disagree with that Allah will judge between you, listen to how you mean it. Al-Qurtubi and al-Muyassar hear a warning in fa-sbiru, and the warning in the verse is real. But Shu'ayb (AS) placed himself inside the us. If the sentence leaves your mouth aimed only outward, half of it has gone missing. Said with yourself inside it, it is trust and fear together.",
+            "bn": "একটা কাজের পরীক্ষা হলো বাক্যটা নিজেই। যার সঙ্গে আপনার মতভেদ, তার সম্পর্কে যখন বলেন যে আল্লাহই আমাদের মাঝে ফায়সালা করবেন, খেয়াল করুন কথাটা কোন অর্থে বলছেন। কুরতুবী আর মুয়াসসার ফাসবিরূ শব্দে সতর্কবাণী শোনেন, আর আয়াতের সেই সতর্কবাণী সত্যিই আছে। কিন্তু শু'আয়ব (আঃ) নিজেকে 'আমাদের' ভেতরেই রেখেছিলেন। কথাটা যদি শুধু বাইরের দিকে তাক করে মুখ থেকে বের হয়, তবে এর অর্ধেকটাই হারিয়ে গেছে। নিজেকে ভেতরে রেখে বললে কথাটা হয়ে ওঠে ভরসা আর ভয়, দুটোই একসঙ্গে।"
+          }
+        ]
+      }
+    ]
+  },
   "7:89": {
     "sections": [
       {
