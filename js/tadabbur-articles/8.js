@@ -1855,6 +1855,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Shields, Then a Question",
+          "bn": "দুটি ঢালের পর একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa ma lahum alla yu'adhdhibahumu Allah: and what do they have, that Allah should not punish them? The verse follows 8:33 directly, which named two things holding punishment back from Makka: the Prophet ﷺ being among them, and forgiveness being sought. Al-Qurtubi and al-Baghawi both gloss the opening as \"what prevents them from being punished?\" As-Sa'di calls 8:33 a barrier standing in front of a punishment whose causes were already in place. This verse then asks what else could keep it from them, when they had done what makes it due.",
+            "bn": "ওয়া মা লাহুম আল্লা ইউআযযিবাহুমুল্লাহ: আল্লাহ তাদের শাস্তি দেবেন না, এর পক্ষে তাদের কাছে কী আছে? আয়াতটি এসেছে ৮:৩৩-এর ঠিক পরে। সেখানে দুটি জিনিসের কথা ছিল, যা মক্কার উপর থেকে শাস্তি ঠেকিয়ে রেখেছিল: তাদের মাঝে নবী ﷺ-এর থাকা, আর ইস্তিগফার। কুরতুবী ও বাগাভী দুজনেই শুরুর অংশের ব্যাখ্যা দেন এভাবে: শাস্তি পাওয়া থেকে তাদের কী আটকাবে? সা'দীর ভাষায় ৮:৩৩ ছিল একটা বাধা, আর শাস্তির কারণগুলো তখন আগেই জমে গিয়েছিল। এবার এ আয়াত জানতে চায়, শাস্তি পাওনা হওয়ার মতো কাজ যখন তারা করেই ফেলেছে, তখন আর কী তাদের বাঁচাবে।"
+          },
+          {
+            "en": "The small word alla drew a grammarians' dispute. Al-Qurtubi names al-Akhfash, who took an, \"that\", as redundant, and gives an-Nahhas's reply that the verb would then not be in the subjunctive; at-Tabari reports both positions without names. The Muyassar puts the whole as a plain question: how would they not deserve Allah's punishment? The verse answers with what they did, not with who they were.",
+            "bn": "ছোট্ট শব্দ আল্লা নিয়ে ব্যাকরণবিদদের মধ্যে মতভেদ হয়েছে। কুরতুবী জানান, আখফাশ আন (অর্থাৎ 'যে') শব্দটিকে অতিরিক্ত ধরেছেন। সঙ্গে আনেন নাহহাসের জবাব: তা-ই হলে ক্রিয়াটি এই রূপে আসত না। তাবারী নাম ছাড়াই দুই পক্ষের মত উল্লেখ করেন। মুয়াসসার পুরো কথাটাকে সহজ প্রশ্নে বলে: তারা আল্লাহর শাস্তির যোগ্য হবে না কেন? আয়াত জবাব দেয় তাদের কাজ দিয়ে, তাদের পরিচয় দিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Back From the House",
+          "bn": "ঘরের পথ থেকে ফিরিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa hum yasudduna 'an al-masjid al-haram: while they bar people from the Sacred Mosque. The commentators say who was barred. Al-Baghawi: they kept the believers from circling the House. The Muyassar: they kept Allah's friends, the believers, from tawaf at the Ka'ba and from prayer in the Sacred Mosque. Ibn Kathir: the mosque at Bakka, from which they barred the believers, its own people, from praying and circling. As-Sa'di singles out their barring of the Prophet ﷺ and his Companions, who had more right to it than they did.",
+            "bn": "ওয়া হুম ইয়াসুদ্দূনা আনিল মাসজিদিল হারাম: অথচ তারা মানুষকে মাসজিদুল হারাম থেকে আটকাচ্ছে। কাকে আটকানো হয়েছিল, তাফসীরকারেরা তা বলে দেন। বাগাভী বলেন, তারা মুমিনদের বাইতুল্লাহর তাওয়াফ করতে দিত না। মুয়াসসারের ভাষায়, আল্লাহর বন্ধু মুমিনদের তারা কাবার তাওয়াফ আর মাসজিদুল হারামে নামায থেকে বাধা দিত। ইবন কাসীর বলেন, এ সেই মসজিদ যা বাক্কায়। এর আসল লোক মুমিনরা, অথচ তাদেরই সেখানে নামায আর তাওয়াফ থেকে আটকানো হতো। সা'দী বিশেষ করে উল্লেখ করেন নবী ﷺ ও তাঁর সাহাবীদের আটকানোর কথা। মসজিদের উপর তাঁদের হক ছিল এদের চেয়ে বেশি।"
+          },
+          {
+            "en": "When did the barring happen? Al-Baghawi reads the verse as meaning after the Prophet ﷺ had left them. Ma'arif al-Qur'an sees a reference to al-Hudaybiyya in the sixth year of the Hijra, when the Prophet ﷺ came with his Companions to perform 'umra and was made to turn back. Ibn Kathir, explaining how 8:33 held punishment back, cites the Hudaybiyya verse itself, 48:25, for the hidden believers in Makka on whose account a punishment was held off. The verse names the act and leaves the dates to its readers.",
+            "bn": "আটকানোর ঘটনাটা কখন? বাগাভী আয়াতটিকে পড়েন এভাবে: নবী ﷺ তাদের ছেড়ে চলে যাওয়ার পরের কথা। মাআরিফুল কুরআন এখানে দেখে হুদায়বিয়ার ইঙ্গিত। হিজরতের ষষ্ঠ বছরে নবী ﷺ সাহাবীদের নিয়ে উমরা করতে এসেছিলেন, আর তাঁকে ফিরে যেতে বাধ্য করা হয়েছিল। ৮:৩৩ কীভাবে শাস্তি ঠেকিয়ে রেখেছিল, তা বোঝাতে ইবন কাসীর হুদায়বিয়ার আয়াতটিই উদ্ধৃত করেন, ৪৮:২৫। সেখানে মক্কায় লুকিয়ে থাকা মুমিনদের কথা আছে, যাদের খাতিরে শাস্তি ঠেকিয়ে রাখা হয়েছিল। আয়াত কাজটার নাম বলে দেয়, তারিখের প্রশ্ন পাঠকের হাতে ছেড়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Pleas Held It Off",
+          "bn": "কার ইস্তিগফারে শাস্তি থেমে ছিল"
+        },
+        "p": [
+          {
+            "en": "If 8:33 says Allah would not punish them while they seek forgiveness, how can 8:34 ask why He should not? Ibn Kathir's own account: they deserved punishment, but it was not sent while the Prophet ﷺ lived among them, for the blessing of his presence; once he left, Allah brought His force upon them at Badr, where their chiefs were killed and their nobles taken captive. On the forgiveness clause he reports Qatada, as-Suddi and others: they were not seeking it, and had they been, they would not have been punished; at-Tabari, he adds, chose this.",
+            "bn": "৮:৩৩ বলছে, তারা ক্ষমা চাইতে থাকলে আল্লাহ তাদের শাস্তি দেবেন না। তাহলে ৮:৩৪ কীভাবে প্রশ্ন তোলে, কেন তিনি শাস্তি দেবেন না? ইবন কাসীরের নিজের ব্যাখ্যা এই: তারা শাস্তির যোগ্য ছিল, কিন্তু নবী ﷺ যতদিন তাদের মাঝে ছিলেন, তাঁর উপস্থিতির বরকতে শাস্তি আসেনি। তিনি চলে যাওয়ার পর আল্লাহ বদরের দিন তাদের উপর আঘাত হানলেন। তাদের নেতারা নিহত হলো, সম্ভ্রান্তরা বন্দী হলো। ক্ষমা চাওয়ার অংশটি নিয়ে তিনি কাতাদা, সুদ্দী ও অন্যদের মত আনেন: এরা ক্ষমা চাইত না, চাইলে শাস্তি পেত না। তিনি যোগ করেন, তাবারী এই মতটিই বেছে নিয়েছেন।"
+          },
+          {
+            "en": "So whose seeking held it off? Ibn Kathir: the weak believers still among them, who did seek it. But for them, he says, a blow that cannot be turned back would have fallen, and he cites 48:25. He then gives, through at-Tabari's chain, a report from Ibn Abza: 8:33's first clause came down while the Prophet ﷺ was in Makka; its second after he left for Madina, when the believers who remained were seeking forgiveness; and when they too had left, 8:34 came down. Allah then permitted the conquest of Makka, and that, Ibn Abza says, was the punishment He had promised them.",
+            "bn": "তাহলে কার ক্ষমা প্রার্থনা শাস্তি ঠেকিয়ে রেখেছিল? ইবন কাসীরের জবাব: তাদের মাঝে তখনো থেকে যাওয়া দুর্বল মুমিনরা, যারা সত্যিই ইস্তিগফার করতেন। তিনি বলেন, তারা না থাকলে এমন আঘাত নেমে আসত যা ফেরানো যায় না। এখানে তিনি ৪৮:২৫ উদ্ধৃত করেন। এরপর তাবারীর সনদে ইবন আবযার একটি বর্ণনা আনেন। নবী ﷺ মক্কায় থাকতে ৮:৩৩-এর প্রথম অংশ নাযিল হয়। তিনি মদীনায় চলে গেলে নাযিল হয় দ্বিতীয় অংশ, কারণ মক্কায় থেকে যাওয়া মুমিনরা তখন ক্ষমা চাইতেন। তারাও যখন বেরিয়ে গেলেন, তখন নাযিল হলো ৮:৩৪। এরপর আল্লাহ মক্কা বিজয়ের অনুমতি দিলেন। ইবন আবযা বলেন, এটাই সেই শাস্তি যার ওয়াদা তাদের দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir adds that something similar is narrated from Ibn 'Abbas, Abu Malik, ad-Dahhak and others. Ma'arif al-Qur'an agrees: it was put off first for the Prophet's sake and then for the weaker Muslims in Makka who kept asking forgiveness, and the delay was no proof that it was undeserved. The two accounts place the promised blow at different moments, Badr in Ibn Kathir's own words and the conquest of Makka in Ibn Abza's report, and the sources leave both standing.",
+            "bn": "ইবন কাসীর যোগ করেন, ইবন আব্বাস (রাঃ), আবু মালিক, দাহহাক এবং আরও অনেকের কাছ থেকে এ ধরনের কথা বর্ণিত আছে। মাআরিফুল কুরআনও একই পথে চলে। প্রথমে নবী ﷺ-এর খাতিরে, পরে মক্কার দুর্বল মুসলিমদের খাতিরে শাস্তি পিছিয়ে দেওয়া হয়েছিল, যারা ক্ষমা চেয়ে যাচ্ছিলেন। তবে দেরি দেখে কেউ যেন না ভাবে যে তারা আর শাস্তির যোগ্য নয়। লক্ষ করার বিষয়, প্রতিশ্রুত আঘাত দুই বর্ণনায় দুই সময়ে পড়ে। ইবন কাসীরের নিজের কথায় তা বদর, আর ইবন আবযার বর্ণনায় মক্কা বিজয়। উৎসগুলো দুটোকেই রেখে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repealed, Excepted, or Another Kind",
+          "bn": "রহিত, ব্যতিক্রম, নাকি ভিন্ন শাস্তি"
+        },
+        "p": [
+          {
+            "en": "A second answer says the later verse replaced the earlier. Ibn Kathir reports that some held 8:34 abrogates the forgiveness clause of 8:33, on the reading that the seeking was the idolaters' own. Through at-Tabari's chain he cites 'Ikrima and al-Hasan al-Basri: the two clauses of 8:33 were abrogated by the verse after them, up to \"so taste the punishment\" in 8:35, and the Makkans were then fought in Makka, where hunger and hardship struck them. Al-Baghawi also gives al-Hasan's statement that the first verse is abrogated by this verse.",
+            "bn": "দ্বিতীয় জবাব বলে, পরের আয়াত আগেরটির জায়গা নিয়েছে। ইবন কাসীর জানান, কারও কারও মতে ৮:৩৪ আয়াত ৮:৩৩-এর ক্ষমা চাওয়ার অংশটিকে রহিত করেছে। এ মত দাঁড়ায় এই পাঠের উপর যে ক্ষমা চাইত মুশরিকরা নিজেরাই। তাবারীর সনদে তিনি ইকরিমা ও হাসান বসরীর কথা আনেন: ৮:৩৩-এর দুটি অংশই রহিত হয়েছে পরের আয়াত দিয়ে, ৮:৩৫-এর 'অতএব শাস্তির স্বাদ নাও' পর্যন্ত। এরপর মক্কাতেই তাদের সঙ্গে লড়াই হয়, আর ক্ষুধা ও কষ্ট তাদের পেয়ে বসে। বাগাভীও হাসানের এই কথা উদ্ধৃত করেন যে প্রথম আয়াতটি এ আয়াত দিয়ে রহিত।"
+          },
+          {
+            "en": "A third reading makes 8:34 an exception rather than a repeal. Ibn Kathir relays from Ibn Abi Hatim a report from Ibn 'Abbas: after saying Allah would not punish them while they seek forgiveness, He excepted the people of shirk with this verse. A fourth separates two kinds of punishment. Al-Baghawi gives two forms of it, each under \"it was said\": the first verse meant punishment that uproots a people, and this one the sword; or the first meant punishment in this world, and this one in the Hereafter.",
+            "bn": "তৃতীয় পাঠে ৮:৩৪ রহিতকারী নয়, ব্যতিক্রম। ইবন কাসীর ইবন আবী হাতিমের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন। ক্ষমা চাইলে শাস্তি না দেওয়ার কথা বলার পর আল্লাহ এ আয়াতে মুশরিকদের আলাদা করে বাদ দিলেন। চতুর্থ পাঠ দুই ধরনের শাস্তিকে আলাদা করে। বাগাভী এর দুটি রূপ আনেন, দুটোই 'বলা হয়েছে' বলে। একটি হলো, প্রথম আয়াতে বোঝানো হয়েছে গোটা জাতিকে নির্মূল করার শাস্তি, আর এ আয়াতে তলোয়ারের শাস্তি। অন্যটি হলো, প্রথমটি দুনিয়ার শাস্তি, আর এটি আখিরাতের।"
+          },
+          {
+            "en": "Al-Qurtubi does not take up the dispute. He says they deserved punishment for the foul things they had done, but every term has its decree, and Allah punished them with the sword after the Prophet ﷺ had left; about that, he adds, 70:1 was revealed. Beyond at-Tabari's choice, which Ibn Kathir reports, none of the fetched texts closes the question, and the readings are left here side by side: the believers' seeking, the idolaters' failure to seek, repeal, exception, and two kinds of punishment.",
+            "bn": "কুরতুবী এ বিতর্কে যান না। তিনি বলেন, যেসব জঘন্য কাজ তারা করেছিল, তার জন্য তারা শাস্তির যোগ্য ছিল। কিন্তু প্রতিটি মেয়াদের জন্য নির্ধারিত সময় লেখা আছে। নবী ﷺ চলে যাওয়ার পর আল্লাহ তলোয়ার দিয়ে তাদের শাস্তি দেন। তিনি যোগ করেন, এ নিয়েই ৭০:১ নাযিল হয়েছে। ইবন কাসীর তাবারীর পছন্দের কথা জানান, কিন্তু এর বাইরে আমাদের দেখা কোনো তাফসীর প্রশ্নটার চূড়ান্ত মীমাংসা করে না। তাই সবগুলো পাঠ এখানে পাশাপাশি রইল: মুমিনদের ইস্তিগফার, মুশরিকদের ইস্তিগফার না করা, রহিত হওয়া, ব্যতিক্রম, আর দুই ধরনের শাস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Guardians, or the House's",
+          "bn": "আল্লাহর অভিভাবক, নাকি ঘরের"
+        },
+        "p": [
+          {
+            "en": "Wa ma kanu awliya'ahu: and they were not its guardians, or His. The Arabic pronoun can point either way. At-Tabari takes it to Allah: they were not the awliya' of Allah. The Muyassar reads it the same. Al-Baghawi reports al-Hasan: the idolaters used to say, \"We are the guardians of the Sacred Mosque,\" and Allah answered them with these words, meaning the guardians of the House. Ibn Kathir reads it of the Mosque too: they are not its people; its people are the Prophet ﷺ and his Companions.",
+            "bn": "ওয়া মা কানূ আওলিয়াআহু: আর তারা তার অভিভাবক ছিল না। আরবি সর্বনামটি দুই দিকেই যেতে পারে: মসজিদের দিকে, অথবা আল্লাহর দিকে। তাবারী একে আল্লাহর দিকে ফেরান: তারা আল্লাহর আওলিয়া ছিল না। মুয়াসসারও তা-ই পড়ে। বাগাভী হাসানের কথা আনেন: মুশরিকরা বলত, 'আমরাই মাসজিদুল হারামের অভিভাবক।' আল্লাহ এ কথা দিয়ে তাদের জবাব দিলেন, অর্থাৎ তারা বাইতুল্লাহর অভিভাবক নয়। ইবন কাসীরও একে মসজিদের কথা হিসেবে পড়েন: তারা এর লোক নয়, এর লোক হলেন নবী ﷺ ও তাঁর সাহাবীরা।"
+          },
+          {
+            "en": "As-Sa'di keeps both open: the pronoun may return to Allah, so that they were not His friends, or to the Sacred Mosque, so that they had no better right to it than others. Ma'arif al-Qur'an takes the Mosque, notes that some refer it to Allah, and draws a lesson from each. On the first, a custodian should be a practising Muslim and has no right to keep a Muslim out, outside particular cases of harm or desecration. On the second, whoever claims Allah's friendship while acting against the Shari'a and Sunnah is lying, and those who believe him are deceived.",
+            "bn": "সা'দী দুটো পথই খোলা রাখেন। সর্বনামটি আল্লাহর দিকে ফিরতে পারে, তখন অর্থ দাঁড়ায় তারা আল্লাহর বন্ধু ছিল না। আবার মাসজিদুল হারামের দিকেও ফিরতে পারে, তখন অর্থ হবে অন্যদের চেয়ে এর উপর তাদের বেশি হক ছিল না। মাআরিফুল কুরআন মসজিদের দিকটা নেয়, তবে উল্লেখ করে যে কোনো কোনো মুফাসসির একে আল্লাহর দিকে ফেরান। দুই পাঠ থেকেই সে শিক্ষা টানে। প্রথম পাঠে, মসজিদের মুতাওয়াল্লী হবেন আমলদার মুসলিম, আর ক্ষতি বা অসম্মানের বিশেষ আশঙ্কা ছাড়া কোনো মুসলিমকে মসজিদে ঢুকতে বাধা দেওয়ার অধিকার তার নেই। দ্বিতীয় পাঠে, শরীয়ত ও সুন্নাহর বিপরীতে চলেও যে নিজেকে আল্লাহর ওলি দাবি করে, সে মিথ্যাবাদী, আর যারা তাকে ওলি মানে তারা প্রতারিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the God-Fearing",
+          "bn": "মুত্তাকী কারা, নাম ধরে"
+        },
+        "p": [
+          {
+            "en": "In awliya'uhu illa al-muttaqun: its guardians are none but the God-fearing. At-Tabari defines them as those who fear Allah by carrying out His obligations and keeping away from disobeying Him, and the Muyassar uses the same words. Al-Baghawi: the believers who guard against shirk. As-Sa'di: those who believed in Allah and His Messenger, singled Allah out in tawhid and worship, and made their religion sincerely His. Each is a matter of belief and conduct; none mentions descent, residence or office.",
+            "bn": "ইন আওলিয়াউহু ইল্লাল মুত্তাকূন: মুত্তাকীরা ছাড়া কেউ তার অভিভাবক নয়। তাবারী মুত্তাকীদের পরিচয় দেন এভাবে: যারা আল্লাহর ফরয আদায় করে আর তাঁর নাফরমানি থেকে দূরে থেকে তাঁকে ভয় করে। মুয়াসসারও হুবহু এ কথাই বলে। বাগাভীর ভাষায়, তারা সেই মুমিন যারা শিরক থেকে বেঁচে থাকে। সা'দী বলেন, যারা আল্লাহ ও তাঁর রাসূলের উপর ঈমান এনেছে, তাওহীদ ও ইবাদতে আল্লাহকে একক মেনেছে, আর দ্বীনকে খাঁটিভাবে তাঁর জন্য করেছে। প্রতিটি সংজ্ঞাই আমল আর আকীদার কথা বলে। বংশ, বসবাস বা পদের কথা কোনোটিতে নেই।"
+          },
+          {
+            "en": "Who is meant is read narrowly and widely. Ibn Kathir reports 'Urwa, as-Suddi and Ibn Ishaq: Muhammad ﷺ and his Companions. At-Tabari's chains give as-Suddi as \"the Companions of the Messenger of Allah ﷺ\", and Ibn Ishaq as those who honour its sanctity and establish prayer at it, \"you\", meaning the Prophet ﷺ, \"and whoever believed in you\". Mujahid, in at-Tabari's two chains, says only: whoever they are, and wherever they are. Ibn Kathir's wording of Mujahid opens with \"they are the mujahidun\" before the same phrase. The first reading names the people at Makka; the second states a rule for every age.",
+            "bn": "কাদের বোঝানো হয়েছে, এ নিয়ে সংকীর্ণ ও প্রশস্ত দুই পাঠ আছে। ইবন কাসীর উরওয়া, সুদ্দী ও ইবন ইসহাকের মত আনেন: মুহাম্মাদ ﷺ ও তাঁর সাহাবীরা। তাবারীর সনদে সুদ্দীর কথা হলো, 'রাসূলুল্লাহ ﷺ-এর সাহাবীরা'। ইবন ইসহাকের কথা হলো, যারা এর মর্যাদা রক্ষা করে আর এর কাছে নামায কায়েম করে, অর্থাৎ 'তুমি', মানে নবী ﷺ, 'আর যারা তোমার উপর ঈমান এনেছে'। তাবারীর দুই সনদে মুজাহিদ শুধু বলেন: তারা যে-ই হোক, যেখানেই থাকুক। ইবন কাসীর মুজাহিদের কথা উদ্ধৃত করেন 'তারা মুজাহিদরা' দিয়ে শুরু করে, তারপর একই কথা। প্রথম পাঠে আয়াতটি মক্কার সেই মানুষদের নাম বলে। দ্বিতীয় পাঠে এটি সব যুগের জন্য একটি নীতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Claiming What Others Deserved",
+          "bn": "অন্যের প্রাপ্য নিজের বলে দাবি"
+        },
+        "p": [
+          {
+            "en": "Wa lakinna aktharahum la ya'lamun: but most of them do not know. Know what? At-Tabari: most of the idolaters did not know that Allah's friends are the God-fearing; rather, they reckoned that they themselves were. Al-Qurtubi gives the same object: that the God-fearing are His friends. The Muyassar and as-Sa'di draw the consequence in identical words: for that reason they claimed for themselves a matter to which others had the better right. Their ignorance did not excuse the claim; the verse puts it last, after the barring and the denial.",
+            "bn": "ওয়া লাকিন্না আকসারাহুম লা ইয়া'লামূন: কিন্তু তাদের বেশির ভাগই জানে না। কী জানে না? তাবারী বলেন, বেশির ভাগ মুশরিক জানত না যে আল্লাহর বন্ধু হলো মুত্তাকীরা। উল্টো তারা ভাবত, আল্লাহর বন্ধু তারাই। কুরতুবীও একই কথা বলেন: মুত্তাকীরাই তাঁর বন্ধু। মুয়াসসার ও সা'দী একই ভাষায় এর ফল টানেন: এ কারণেই তারা এমন জিনিস নিজেদের বলে দাবি করেছিল, যার বেশি হকদার ছিল অন্যরা। না জানা তাদের দাবিকে বৈধ করেনি। আয়াত এ কথাটা রেখেছে সবার শেষে, বাধা দেওয়া আর অভিভাবকত্ব নাকচ করার পরে।"
+          },
+          {
+            "en": "No fetched tafsir attaches a sound hadith with confirmed wording to this verse. Ibn Kathir relays from al-Hakim's Mustadrak a report through Rifa'a on the Prophet ﷺ gathering Quraysh and speaking of who his awliya' among them were; al-Hakim calls it sahih, and it is mentioned here only, since its wording was not confirmed on a page we fetched. A general narration, not attached to this verse by any of the commentators, speaks to the same measure. Muslim records it in his Sahih (215):",
+            "bn": "আমাদের দেখা কোনো তাফসীর এ আয়াতের সঙ্গে যাচাই করা ভাষ্যের কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর হাকিমের মুসতাদরাক থেকে রিফাআর সূত্রে একটি বর্ণনা আনেন। বিষয়: নবী ﷺ কুরাইশকে একত্র করে বলেছিলেন তাদের মধ্যে তাঁর আওলিয়া কারা। হাকিম একে সহীহ বলেছেন। কিন্তু আমাদের দেখা কোনো পৃষ্ঠায় এর ভাষ্য যাচাই করা যায়নি, তাই এখানে শুধু উল্লেখ করা হলো। একটি সাধারণ বর্ণনা একই মাপকাঠির কথা বলে, যদিও কোনো মুফাসসির একে এ আয়াতের সঙ্গে যুক্ত করেননি। ইমাম মুসলিম তাঁর সহীহ-তে (২১৫) এটি সংকলন করেছেন:"
+          },
+          {
+            "en": "\"'Amr b. 'As reported: I heard it from the Messenger of Allah (ﷺ) quite audibly and not secretly: Behold! the posterity of my fathers, that is, so and so, are not my friends. Verily Allah and the pious believers are my friends.\" Friendship with the Prophet ﷺ is not inherited with a family name, and the verse says the same of the Sacred Mosque. Being near the House, like belonging to his own clan, does not by itself make anyone a guardian of what belongs to Allah.",
+            "bn": "\"আমর ইবনুল আস (রাঃ) বলেন, আমি রাসূলুল্লাহ ﷺ-কে গোপনে নয়, প্রকাশ্যে বলতে শুনেছি: শোনো! আমার পিতৃপুরুষদের অমুক বংশ আমার বন্ধু নয়। আমার বন্ধু তো আল্লাহ এবং নেককার মুমিনরা।\" (আমাদের অনুবাদ) নবী ﷺ-এর বন্ধুত্ব বংশের নামের সঙ্গে উত্তরাধিকারে মেলে না। মাসজিদুল হারাম নিয়ে আয়াতটিও একই কথা বলে। নবী ﷺ-এর নিজের গোত্রের লোক হওয়ার মতোই, বাইতুল্লাহর কাছে থাকাও কাউকে আপনা থেকে আল্লাহর জিনিসের অভিভাবক বানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept to the People Named",
+          "bn": "যাদের কথা, তাদের মধ্যেই সীমিত"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the idolaters of Quraysh did in their time: they barred the believers from the Sacred Mosque and claimed a guardianship the verse denies them. It licenses nothing against any living person or community, and the commentators fetched here read nothing in it about who keeps or administers the Haram today. Its measure, that guardianship belongs to the God-fearing, is a standard each reader applies to himself, not a verdict to pass on others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে কুরাইশের মুশরিকরা তাদের সময়ে কী করেছিল: তারা মুমিনদের মাসজিদুল হারাম থেকে আটকেছিল, আর এমন অভিভাবকত্ব দাবি করেছিল যা আয়াত তাদের জন্য নাকচ করে দেয়। আজকের কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ হারাম শরীফের দেখাশোনা বা পরিচালনা কার হাতে, সে বিষয়ে এখানে উদ্ধৃত মুফাসসিররা এ আয়াতে কিছুই পড়েননি। অভিভাবকত্ব মুত্তাকীদের, এই মাপকাঠি প্রত্যেক পাঠক নিজের উপর প্রয়োগ করবেন। অন্যের উপর রায় দেওয়ার জন্য এটা নয়।"
+          },
+          {
+            "en": "Ibn Kathir sets other verses beside it. 9:17 and 9:18: it is not for the idolaters to maintain Allah's mosques while bearing witness against themselves of disbelief; they are maintained only by those who believe in Allah and the Last Day, establish prayer, give zakat and fear none but Allah. And 2:217 counts barring from Allah's path and the Sacred Mosque, and driving its people out, as graver with Allah. The next verse, 8:35, turns to how they prayed at the House.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে আরও আয়াত রাখেন। ৯:১৭ ও ৯:১৮: নিজেদের কুফরীর সাক্ষ্য নিজেরাই দিতে থাকা অবস্থায় আল্লাহর মসজিদ আবাদ করা মুশরিকদের কাজ নয়। মসজিদ আবাদ করে কেবল তারাই, যারা আল্লাহ ও আখিরাতে ঈমান রাখে, নামায কায়েম করে, যাকাত দেয় আর আল্লাহ ছাড়া কাউকে ভয় করে না। আর ২:২১৭ আল্লাহর পথে ও মাসজিদুল হারামে বাধা দেওয়া এবং তার লোকদের সেখান থেকে বের করে দেওয়াকে আল্লাহর কাছে আরও গুরুতর বলে। পরের আয়াত ৮:৩৫ জানায়, তারা বাইতুল্লাহর কাছে কেমন নামায পড়ত।"
+          },
+          {
+            "en": "What, then, does the verse ask of a reader? Most of us keep something that belongs to Allah: a mosque committee, a study circle, a family's prayer, a door others pass through to reach the good. The verse moves the right to that keeping from presence to taqwa. A keeper who turns worshippers away, or treats the place as his by birth or seniority, has already stepped outside the description. And the closing words warn that a person can hold such a place for years without knowing this.",
+            "bn": "তাহলে পাঠকের কাছে আয়াতটি কী চায়? আমাদের বেশির ভাগের হাতেই আল্লাহর কোনো না কোনো জিনিসের দায়িত্ব আছে। হতে পারে মসজিদ কমিটি, কোনো দ্বীনি আলোচনার মজলিস, পরিবারের নামায, কিংবা এমন কোনো দরজা যা দিয়ে অন্যরা ভালো কিছুর কাছে পৌঁছায়। আয়াতটি সে দায়িত্বের অধিকারকে উপস্থিতি থেকে সরিয়ে তাকওয়ার উপর বসায়। যে রক্ষক ইবাদতকারীদের ফিরিয়ে দেয়, কিংবা জায়গাটাকে জন্মসূত্রে বা জ্যেষ্ঠতার জোরে নিজের ভাবে, সে আয়াতের বর্ণনার বাইরে চলে গেছে। আর শেষ কথাগুলো সতর্ক করে, বছরের পর বছর এমন জায়গা আঁকড়ে থেকেও মানুষ তা টের না পেতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "8:36": {
     "sections": [
       {

@@ -44339,6 +44339,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask while a matter is still unclear; once the right course is plain, stop arguing with it and go forward, even with a heavy heart.",
     "lessonBn": "বিষয় অস্পষ্ট থাকতে প্রশ্ন করুন। সঠিক পথ স্পষ্ট হয়ে গেলে তা নিয়ে তর্ক থামান, মন ভারী থাকলেও এগিয়ে যান।"
+  },
+  "8:34": {
+    "reflectionEn": "The verse before this one named two things holding punishment back from Makka: the Prophet's presence among them, and forgiveness being sought. This one asks the opposite question. What entitles them to be spared, when they turn worshippers away from the Sacred Mosque and call themselves its keepers? The reply is short: its true guardians are none but the God-fearing. Living beside the House did not make them its people, and holding the gate did not make the gate theirs. Most of them, the verse adds, did not know this. That is the unsettling part. A person can keep a place for years, sincerely sure it is his, while the right to it was never in his name. What am I holding as if it were mine by right?",
+    "reflectionBn": "এর আগের আয়াতে দুটি কারণের কথা এসেছে, যা মক্কাবাসীর উপর থেকে শাস্তি ঠেকিয়ে রেখেছিল: তাদের মাঝে নবী ﷺ-এর উপস্থিতি, আর ইস্তিগফার। এ আয়াত প্রশ্নটা উল্টো দিক থেকে তোলে। যারা ইবাদতকারীদের মাসজিদুল হারাম থেকে ফিরিয়ে দেয়, আবার নিজেদের তার রক্ষক বলে দাবি করে, শাস্তি থেকে রেহাই পাওয়ার কী অধিকার তাদের আছে? জবাব ছোট: তার প্রকৃত অভিভাবক কেবল মুত্তাকীরা। ঘরের পাশে বাস করলেই কেউ ঘরের লোক হয়ে যায় না। দরজা আগলে রাখলেই দরজাটা নিজের হয়ে যায় না। আয়াত আরও বলে, তাদের বেশির ভাগ এটা জানত না। অস্বস্তিটা এখানেই। মানুষ বছরের পর বছর কোনো জায়গা আঁকড়ে থাকতে পারে, মনেপ্রাণে বিশ্বাস করে যে এটা তার, অথচ সে অধিকার কখনো তার নামে লেখাই হয়নি। আমি কোন জিনিস এমনভাবে ধরে আছি, যেন সেটা আমার প্রাপ্য অধিকার?",
+    "pointsEn": [
+      "Is there a place, a role or a circle I treat as mine by right, when this verse ties the right to taqwa and not to presence?",
+      "Have I ever made it harder for someone to reach something good, a prayer, a lesson, a gathering, because I was the one holding the door?",
+      "Which of my claims would still stand if they were measured by my conduct rather than by my name, family or seniority?",
+      "What do I take for granted about my standing with Allah that the verse warns most people do not actually know?",
+      "When I am given charge of something that belongs to Allah, do I serve the people who come to it, or manage them?"
+    ],
+    "pointsBn": [
+      "এমন কোনো জায়গা, দায়িত্ব বা মহল কি আছে, যাকে আমি নিজের অধিকার ভাবি? অথচ এ আয়াত অধিকারের শর্ত করেছে তাকওয়াকে, উপস্থিতিকে নয়।",
+      "দরজাটা আমার হাতে ছিল বলে কখনো কি কারও জন্য ভালো কিছুর কাছে পৌঁছানো কঠিন করে দিয়েছি, হোক তা নামায, দ্বীনি আলোচনা বা কোনো মজলিস?",
+      "নাম, বংশ বা জ্যেষ্ঠতা নয়, শুধু আমল দিয়ে মাপলে আমার কোন কোন দাবি টিকে থাকবে?",
+      "আল্লাহর কাছে আমার অবস্থান নিয়ে কোন ধারণাটা আমি নিশ্চিত ধরে নিয়েছি, অথচ আয়াত সতর্ক করছে যে বেশির ভাগ মানুষ আসলে তা জানে না?",
+      "আল্লাহর জিনিসের দায়িত্ব যখন আমার হাতে আসে, যারা সেখানে আসে আমি কি তাদের খেদমত করি, নাকি তাদের উপর খবরদারি করি?"
+    ],
+    "lessonEn": "Living near a holy place is not owning it: its rightful keepers are the God-fearing, and no keeper may turn worshippers away from Allah's House.",
+    "lessonBn": "পবিত্র স্থানের কাছে থাকা মানেই তার মালিক হওয়া নয়। তার প্রকৃত অভিভাবক মুত্তাকীরা, আর কোনো রক্ষকেরই আল্লাহর ঘর থেকে ইবাদতকারীদের ফিরিয়ে দেওয়ার অধিকার নেই।"
   }
 };
 
