@@ -52169,6 +52169,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The pull away from faith can whisper from within or speak from beside you. Seek refuge from both, and judge every voice you keep close by where it leads.",
     "lessonBn": "ঈমান থেকে সরিয়ে নেওয়ার টান ভেতর থেকে ফিসফিস করে আসতে পারে, পাশের মানুষের মুখ থেকেও আসতে পারে। দুটো থেকেই আশ্রয় চান, আর কাছে রাখা প্রতিটি কণ্ঠকে বিচার করুন সে আপনাকে কোথায় নিয়ে যায় তা দেখে।"
+  },
+  "37:62": {
+    "reflectionEn": "The believer's story ends on a call to work: for the like of this, let the workers work. Then Allah asks a question in six words. Is that better as nuzul, the portion set out for a guest when he arrives, or the tree of zaqqum? The word for a host's welcome is laid beside a tree whose very name means gulping food down against one's will. No one needs the answer explained, and that is the point. The question is not asked to inform. It is asked of people who can still act on their answer, before the table is set and the guest has arrived. What I do today is my reply.",
+    "reflectionBn": "মুমিনের কাহিনি শেষ হয় আমলের ডাক দিয়ে: এমন সাফল্যের জন্যই আমলকারীরা আমল করুক। তারপর আল্লাহ ছয় শব্দে একটি প্রশ্ন রাখেন। নুযুল হিসেবে কোনটা উত্তম, মেহমান এসে পৌঁছালে তার সামনে যে আপ্যায়ন সাজানো হয় সেটা, নাকি যাক্কুম গাছ? মেজবানের আপ্যায়নের শব্দটা বসানো হয়েছে এমন এক গাছের পাশে, যার নামের মানেই অরুচি নিয়ে জোর করে খাবার গেলা। উত্তরটা কাউকে বুঝিয়ে বলতে হয় না, আসল কথা সেখানেই। প্রশ্নটা খবর জানানোর জন্য নয়। প্রশ্নটা তাদের কাছে, যারা এখনো নিজের উত্তর মেনে চলতে পারে। দস্তরখান বিছানোর আগে, মেহমান পৌঁছানোর আগে। আজ আমি যা করি, সেটাই আমার জবাব।",
+    "pointsEn": [
+      "When I weigh a pleasure I can have now against a welcome I cannot yet see, which one do I treat as more real?",
+      "The answer to this question is obvious. Where in my week do I still live as though I had never heard it?",
+      "If what I did this week were the portion set before me on arrival, what would I find on the table?",
+      "What do I keep swallowing against my own better judgement, only because it is in front of me?",
+      "How could I put this comparison to someone I love without frightening them or looking down on them?"
+    ],
+    "pointsBn": [
+      "এখনই হাতে পাওয়া যায় এমন কোনো আনন্দকে যখন না-দেখা আপ্যায়নের সঙ্গে মাপি, তখন কোনটাকে আমি বেশি সত্য বলে ধরি?",
+      "প্রশ্নটার উত্তর তো স্পষ্ট। তবু আমার সপ্তাহের কোন জায়গায় আমি এমনভাবে চলি, যেন প্রশ্নটা কখনো শুনিইনি?",
+      "এ সপ্তাহে যা করেছি, তা-ই যদি পৌঁছানোর পর আমার সামনে সাজানো আপ্যায়ন হয়, দস্তরখানে আমি কী পাব?",
+      "কোন জিনিস আমি নিজের বিবেকের বিরুদ্ধে গিয়েও গিলে চলেছি, শুধু সামনে আছে বলে?",
+      "প্রিয় কারও সামনে এই তুলনাটা কীভাবে রাখতে পারি, তাকে ভয়ে কাবু না করে, তাকে ছোট না ভেবে?"
+    ],
+    "lessonEn": "Answer the obvious question with your choices now: work for the welcome Allah prepares for His guests, not for a meal forced down against the will.",
+    "lessonBn": "স্পষ্ট প্রশ্নটার জবাব দিন এখনকার সিদ্ধান্ত দিয়ে। আল্লাহ তাঁর মেহমানদের জন্য যে আপ্যায়ন প্রস্তুত রাখেন, সেদিকে আমল করুন, জোর করে গেলানো খাবারের দিকে নয়।"
   }
 };
 

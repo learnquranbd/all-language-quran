@@ -4267,6 +4267,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "Allah Asks the Question",
+          "bn": "প্রশ্নটা আল্লাহর"
+        },
+        "p": [
+          {
+            "en": "The scene that began at 37:51 has run its course. A man in Paradise remembered the companion who mocked the resurrection, looked, and saw him in the middle of the Fire; he thanked his Lord's favour for keeping him out, and the passage closed on a call: for the like of this let the workers work. Then come six Arabic words, a-dhalika khayrun nuzulan am shajaratu z-zaqqum: is that better as a welcome, or the tree of zaqqum? No he will say introduces them.",
+            "bn": "৩৭:৫১ থেকে যে দৃশ্যের শুরু, এখানে এসে তা শেষ হয়েছে। জান্নাতের এক মানুষ মনে করেছিল সেই সঙ্গীকে, যে পুনরুত্থান নিয়ে ঠাট্টা করত। সে উঁকি দিয়ে তাকে দেখেছিল জাহান্নামের মাঝখানে। নিজে যে বাইরে রয়ে গেছে, তার জন্য রবের অনুগ্রহের শুকরিয়া করেছিল। অংশটি থেমেছিল এক ডাকে: এমন সাফল্যের জন্যই আমলকারীরা আমল করুক। এবার আসে আরবি ছয়টি শব্দ, আযালিকা খাইরুন নুযুলান আম শাজারাতুয যাক্কূম: আপ্যায়ন হিসেবে ওটা কি উত্তম, নাকি যাক্কুম গাছ? এর আগে 'সে বলবে' জাতীয় কোনো কথা নেই।"
+          },
+          {
+            "en": "Al-Qurtubi names the speaker: a-dhalika khayr is a subject with its predicate, he says, and it is from the speech of Allah, Mighty and Majestic. At-Tabari opens with Allah says and then renders the verse in the first person: is this which I gave these believers whose qualities I have described, of My honour in Paradise and the bliss I provided them there, better, or what I have prepared for the people of the Fire, the zaqqum? Ibn Kathir also opens with Allah says, and none of the other files reads the line as the believer's.",
+            "bn": "বক্তা কে, কুরতুবী তা বলে দেন। তাঁর ভাষায় আযালিকা খাইর অংশটি মুবতাদা ও খবর মিলে পূর্ণ বাক্য, আর কথাটি মহান আল্লাহর। তাবারী শুরু করেন 'আল্লাহ বলেন' দিয়ে, তারপর আয়াতটিকে আল্লাহর নিজের জবানিতে খুলে বলেন: এই মুমিনদের, যাদের গুণ আমি বর্ণনা করেছি, জান্নাতে আমার যে সম্মান দিয়েছি আর সেখানে যে নিয়ামতের রিজিক দিয়েছি, তা কি উত্তম, নাকি জাহান্নামিদের জন্য আমি যে যাক্কুম প্রস্তুত রেখেছি? ইবন কাসীরও শুরু করেন 'আল্লাহ বলেন' দিয়ে। বাকি কোনো তাফসীর লাইনটিকে মুমিনের কথা বলে পড়েনি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the turn as an invitation. Having briefly described the conditions of Jahannam and Jannah, it says, Allah invites every human being to compare the two and decide which is better. On that reading the question looks past the two men of the scene, one rescued and one lost, to whoever is hearing the surah now. The believer has already seen both sides with his own eyes. The listener has only been told about them, and is asked to weigh them anyway.",
+            "bn": "মাআরিফুল কুরআন এই মোড়কে দেখে একটি আমন্ত্রণ হিসেবে। জাহান্নাম আর জান্নাতের অবস্থা সংক্ষেপে বর্ণনা করার পর, তার ভাষায়, আল্লাহ প্রত্যেক মানুষকে ডাকছেন দুটোকে মিলিয়ে দেখতে আর ঠিক করতে কোনটা উত্তম। এভাবে পড়লে প্রশ্নটা দৃশ্যের দুই মানুষকে ছাড়িয়ে যায়, যাদের একজন রক্ষা পেয়েছে, অন্যজন হারিয়ে গেছে। প্রশ্ন পৌঁছায় এখন যে সূরাটি শুনছে তার কাছে। মুমিন দুই দিকই নিজের চোখে দেখে ফেলেছে। শ্রোতা কেবল শুনেছে, তবু তাকেও মেপে দেখতে বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pointing Back to the Garden",
+          "bn": "‘ওটা’ বলতে কী বোঝায়"
+        },
+        "p": [
+          {
+            "en": "Dhalika, that, points back, and the commentators differ only in how much they load onto it. Ibn Kathir lists the contents: what He mentioned of the bliss of Paradise, its food and drink, its marriages and its other delights. At-Tabari keeps to the honour and bliss given to the believers. Al-Muyassar says the bliss of Paradise whose description came before, and al-Baghawi what was mentioned for the people of Paradise. At-Tabari and Ibn Kathir both gloss the far word dhalika with the nearer a-hadha, is this.",
+            "bn": "যালিকা, অর্থাৎ ‘ওটা’, পেছনের দিকে ইশারা করে। তাফসীরকারদের পার্থক্য শুধু এতে কতটা ভরে দেন, সেখানে। ইবন কাসীর তালিকা দেন: জান্নাতের নিয়ামতের যা কিছু তিনি উল্লেখ করেছেন, তার খাবার, পানীয়, বিয়ে আর অন্যান্য আনন্দ। তাবারী থাকেন মুমিনদের দেওয়া সম্মান ও নিয়ামতের মধ্যে। মুয়াসসার বলে, জান্নাতের যে নিয়ামতের বর্ণনা আগে এসেছে। বাগাভী বলেন, জান্নাতবাসীদের জন্য যা উল্লেখ করা হয়েছে। তাবারী আর ইবন কাসীর দুজনেই দূরের শব্দ যালিকাকে ব্যাখ্যা করেন কাছের শব্দ দিয়ে: আহাযা, এটা কি।"
+          },
+          {
+            "en": "As-Sa'di widens the other side before he narrows it. His first gloss sets the bliss described for the people of Paradise against the punishment in Hell, in all its kinds. Then he asks the sharper question: which of the two foods is more fitting, the one described in Paradise or the food of the people of the Fire, which is the tree of zaqqum? The comparison begins as Paradise against Hell and ends as one meal against another, and it is the verse's own word, nuzul, that brings it to the table.",
+            "bn": "সা'দী অন্য দিকটাকে প্রথমে চওড়া করেন, তারপর সরু। তাঁর প্রথম ব্যাখ্যায় জান্নাতবাসীদের জন্য বর্ণিত নিয়ামতের মুখোমুখি দাঁড়ায় জাহান্নামের সব রকমের শাস্তি। তারপর তিনি প্রশ্নটা আরও ধারালো করেন: দুই খাবারের কোনটা বেশি যোগ্য, জান্নাতে যার বর্ণনা এসেছে সেটা, নাকি জাহান্নামিদের খাবার, অর্থাৎ যাক্কুম গাছ? তুলনার শুরু জান্নাত বনাম জাহান্নাম দিয়ে, শেষ একটা খাবার বনাম আরেকটা খাবারে। আর তুলনাটাকে দস্তরখানে এনে বসায় আয়াতেরই শব্দ, নুযুল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Guest's Portion on Arrival",
+          "bn": "পৌঁছানো মেহমানের ভাগ"
+        },
+        "p": [
+          {
+            "en": "Nuzul is the word that turns the question into a question about hosting. Ibn Kathir and al-Muyassar render it with the same pair, diyafa wa-'ata', hospitality and gift: is the bliss of Paradise better as hospitality and a gift from Allah, as al-Muyassar puts it, or the tree? The English translation shown with this verse has accommodation, and the Bengali has apyayan, the welcome given to a guest. Both reach for the same idea: provision laid out for someone who has just arrived.",
+            "bn": "নুযুল শব্দটাই প্রশ্নটাকে মেহমানদারির প্রশ্ন বানিয়ে দেয়। ইবন কাসীর আর মুয়াসসার দুজনেই এর অর্থ দেন একই জোড়া শব্দে: দিয়াফা ওয়া আতা, আতিথেয়তা ও দান। মুয়াসসারের ভাষায়, আল্লাহর পক্ষ থেকে আতিথেয়তা ও দান হিসেবে জান্নাতের নিয়ামত কি উত্তম, নাকি সেই গাছ? এ আয়াতের সঙ্গে দেওয়া ইংরেজি অনুবাদে আছে accommodation, আর বাংলায় আপ্যায়ন। দুটোই একই ভাব ধরতে চায়: সদ্য এসে পৌঁছানো মানুষের জন্য যা সাজিয়ে রাখা হয়।"
+          },
+          {
+            "en": "Al-Qurtubi goes to the lexicon. Citing an-Nahhas, he defines nuzul in the language as provision that has plenty in it, and nuzl, with the zay unvowelled, the same: it may be a dialect form, or nuzul may be the original. From it comes the phrase aqim li-l-qawm nuzulahum, set out for the people their nuzul. Its derivation, he says, is that it is food fit for people to alight with and settle in with. He notes the word was treated at the end of Al 'Imran, where 3:198 calls the gardens nuzulan min 'indi Allah, a welcome from Allah.",
+            "bn": "কুরতুবী যান অভিধানের কাছে। নাহহাসের বরাতে তিনি বলেন, ভাষায় নুযুল মানে এমন রিজিক যাতে প্রাচুর্য আছে। যা-য়ে সাকিন দিয়ে নুযল শব্দেরও একই অর্থ। এটা হয়তো আঞ্চলিক রূপ, আবার হতে পারে নুযুলই মূল রূপ। এখান থেকেই কথাটা আসে: আকিম লিল-কাওমি নুযুলাহুম, লোকজনের জন্য তাদের নুযুল সাজিয়ে দাও। তাঁর মতে শব্দটির উৎস এই যে, এটি এমন খাবার যা সঙ্গে নিয়ে মানুষ কোথাও নামতে আর থেকে যেতে পারে। তিনি জানান, আলে ইমরানের শেষ দিকে এ শব্দের আলোচনা আগেই হয়েছে। সেখানে ৩:১৯৮ আয়াত জান্নাতকে বলে নুযুলান মিন ইনদিল্লাহ, আল্লাহর পক্ষ থেকে আপ্যায়ন।"
+          },
+          {
+            "en": "At-Tabari takes another angle. By nuzul, he says, is meant al-fadl, the surplus, and the word has two forms, nuzl and nuzul. Of food that has ray', yield or increase, it is said that it is food with nuzl and nuzul. On his account the welcome in this word is not a token offering but a portion with more in it than its size, plenty set out for the guest. Set that beside the second table in the verse and the question already leans towards its answer.",
+            "bn": "তাবারী দেখেন অন্য দিক থেকে। তাঁর মতে নুযুল দিয়ে বোঝানো হয়েছে আল-ফাদল, অর্থাৎ বাড়তি। শব্দটির দুটি রূপ আছে, নুযল ও নুযুল। যে খাবারে রাই, মানে বাড়তি ফলন আছে, তার সম্পর্কে বলা হয়: এ খাবারের নুযল আছে, নুযুল আছে। তাঁর ব্যাখ্যায় এ শব্দের আপ্যায়ন নামমাত্র কিছু নয়। এমন ভাগ, যাতে আকারের চেয়ে বেশি কিছু থাকে, মেহমানের সামনে প্রাচুর্য সাজানো। এবার আয়াতের দ্বিতীয় দস্তরখানটা পাশে রাখুন, প্রশ্নটা নিজেই উত্তরের দিকে ঝুঁকে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Tables, One Measure",
+          "bn": "দুই দস্তরখান, এক মাপ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi parses the sentence. Nuzulan stands in the accusative 'ala l-bayan, as a specification: it says in what respect one is better than the other. So he spells the question out in full, twice over: is the bliss of Paradise better as nuzul, or is the tree of zaqqum better as nuzul? In grammar at least, the tree is set on the table as a guest's welcome, and the listener feels how badly the word fits it.",
+            "bn": "কুরতুবী বাক্যটার গঠন খুলে দেখান। নুযুলান শব্দটি মানসুব, বয়ান হিসেবে, মানে কোন দিক থেকে একটা অন্যটার চেয়ে উত্তম তা জানাতে। তাই তিনি প্রশ্নটা পুরোটা দুবার লেখেন: নুযুল হিসেবে কি জান্নাতের নিয়ামত উত্তম, নাকি নুযুল হিসেবে যাক্কুম গাছ উত্তম? অন্তত বাক্যের হিসাবে গাছটাকে মেহমানের আপ্যায়ন হিসেবে দস্তরখানে রাখা হয়। শ্রোতা টের পায়, শব্দটা তার গায়ে কতটা বেমানান।"
+          },
+          {
+            "en": "Al-Baghawi says it outright: the tree of zaqqum, which is the nuzul of the people of the Fire. The Qur'an uses the word the same way in Surah al-Waqi'a, a parallel none of the fetched commentaries draws here. After the erring deniers are told they will eat from trees of zaqqum and drink scalding water on top of it, 56:56 says hadha nuzuluhum yawma d-din, this is their welcome on the Day of Recompense, and 56:93 has fa-nuzulun min hamim, a welcome of scalding water. The word that 3:198 gives to gardens is given here to a meal its eaters are forced to take.",
+            "bn": "বাগাভী কথাটা সরাসরি বলেন: যাক্কুম গাছ, যা জাহান্নামিদের নুযুল। কুরআনও সূরা ওয়াকিয়ায় শব্দটি এভাবেই ব্যবহার করেছে, যদিও এখানে সংগৃহীত কোনো তাফসীর এ মিলটি টানেনি। পথভ্রষ্ট অস্বীকারকারীদের বলা হয়েছে, তারা যাক্কুম গাছ থেকে খাবে আর তার উপর পান করবে ফুটন্ত পানি। তারপর ৫৬:৫৬ আয়াত বলে, হাযা নুযুলুহুম ইয়াওমাদ্দীন, প্রতিফল দিবসে এ-ই তাদের আপ্যায়ন। ৫৬:৯৩ আয়াতে আছে ফানুযুলুম মিন হামীম, ফুটন্ত পানির আপ্যায়ন। যে শব্দ ৩:১৯৮ আয়াত জান্নাতের বাগানের জন্য ব্যবহার করেছে, সেটাই এখানে এমন খাবারের নাম, যা খেতে তাদের বাধ্য করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swallowed With Loathing",
+          "bn": "ঘৃণা নিয়ে গেলা"
+        },
+        "p": [
+          {
+            "en": "The name itself describes the eating. Al-Qurtubi derives shajarat az-zaqqum from tazaqqum, which he defines as swallowing with effort, because the food is so loathsome and so foul-smelling. Al-Baghawi opens the same root further. Zaqqum is the fruit of a malignant tree, bitter and foul-tasting, which the people of the Fire are forced to take, so that they yatazaqqamunahu, gulp it down with the deepest loathing. From it, he says, comes the Arabic saying tazaqqama t-ta'am, used when someone takes food unwillingly and with hardship.",
+            "bn": "নামটিই খাওয়ার ধরন বলে দেয়। কুরতুবী শাজারাতুয যাক্কূমকে তাযাক্কুম থেকে উৎপন্ন বলেন। তাঁর সংজ্ঞায় তাযাক্কুম মানে কষ্ট করে গেলা, কারণ খাবারটা ভীষণ ঘৃণ্য আর দুর্গন্ধময়। বাগাভী একই উৎস আরও খুলে বলেন। যাক্কুম হলো এক জঘন্য গাছের ফল, তেতো, স্বাদে বিকট। জাহান্নামিদের তা খেতে বাধ্য করা হবে, ফলে তারা চরম ঘৃণা নিয়ে তা গিলবে, আরবিতে ইয়াতাযাক্কামূনাহু। তিনি বলেন, এখান থেকেই আরবদের কথা তাযাক্কামাত তাআম, যখন কেউ অনিচ্ছায় আর কষ্ট করে খাবার খায়।"
+          },
+          {
+            "en": "There is one small difference between them. For al-Baghawi, zaqqum is first the name of the fruit, and the tree of zaqqum is the tree that bears it; al-Qurtubi speaks of the tree itself as taking its name from the swallowing. Al-Muyassar adds two adjectives and a function: the malignant, accursed tree, the food of the people of the Fire. Between them, a word for a host's welcome in the first half of the verse meets, in the second, a name that already holds the struggle to get it down.",
+            "bn": "দুজনের মধ্যে ছোট একটা পার্থক্যও আছে। বাগাভীর কাছে যাক্কুম আগে ফলের নাম, আর যাক্কুম গাছ মানে যে গাছে সেই ফল ধরে। কুরতুবীর কথায় গাছটিই নাম পেয়েছে গেলার কষ্ট থেকে। মুয়াসসার যোগ করে দুটি বিশেষণ আর একটি কাজ: জঘন্য, অভিশপ্ত গাছ, জাহান্নামিদের খাবার। সব মিলিয়ে আয়াতের প্রথম অর্ধেকে আছে মেজবানের আপ্যায়নের শব্দ, আর দ্বিতীয় অর্ধেকে এমন এক নাম, যার ভেতরেই গলা দিয়ে নামানোর লড়াই লুকিয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Single Tree or a Kind",
+          "bn": "একটি গাছ, নাকি গাছের জাত"
+        },
+        "p": [
+          {
+            "en": "Is the tree of zaqqum one tree? Ibn Kathir, in the Arabic, leaves two possibilities open. It may mean one particular tree, as some have said: a tree whose branches stretch out to every place in Hell, just as there is no house in Paradise without a branch of the tree of Tuba in it. Or it may mean a genus of tree called zaqqum, the way 23:20 speaks of a tree issuing from Mount Sinai and means the olive, one tree standing for its whole kind.",
+            "bn": "যাক্কুম গাছ কি একটিমাত্র গাছ? ইবন কাসীর তাঁর আরবি তাফসীরে দুটি সম্ভাবনাই খোলা রাখেন। হতে পারে এটি নির্দিষ্ট একটি গাছ, যেমন কেউ কেউ বলেছেন: এমন গাছ, যার ডালপালা জাহান্নামের প্রতিটি জায়গায় ছড়িয়ে আছে। ঠিক যেমন জান্নাতে এমন কোনো ঘর নেই, যেখানে তূবা গাছের একটা ডাল নেই। আবার হতে পারে যাক্কুম নামে এক জাতের গাছ। যেমন ২৩:২০ আয়াত সিনাই পাহাড় থেকে বের হওয়া এক গাছের কথা বলে, আর বোঝায় জলপাই, একটি গাছ দিয়ে গোটা জাতকে।"
+          },
+          {
+            "en": "He then supports the second reading from 56:51 and 56:52, where the erring deniers will eat min shajarin min zaqqum, from trees of zaqqum: shajar, the collective, where this verse has shajara, a single tree. He does not strike the first reading out; both are introduced with the same words, it may be meant. The abridged English Ibn Kathir keeps only one side. The meaning here, it says, is a specific kind of tree which is called Zaqqum, and it cites the same two verses. A reader of the English alone would never meet the single tree.",
+            "bn": "তারপর দ্বিতীয় অর্থের পক্ষে তিনি সমর্থন আনেন ৫৬:৫১ ও ৫৬:৫২ আয়াত থেকে। সেখানে পথভ্রষ্ট অস্বীকারকারীরা খাবে মিন শাজারিম মিন যাক্কূম, যাক্কুমের গাছগুলো থেকে। সেখানে শব্দটা শাজার, সমষ্টিবাচক, আর এ আয়াতে শাজারা, একটি গাছ। প্রথম অর্থটা তিনি বাদ দেন না। দুটোই তিনি শুরু করেন একই কথায়: এমন অর্থ হতে পারে। সংক্ষিপ্ত ইংরেজি ইবন কাসীর রাখে কেবল একটা দিক। তার ভাষায় এখানে অর্থ যাক্কুম নামের এক নির্দিষ্ট জাতের গাছ, আর সঙ্গে সেই দুটি আয়াতই উদ্ধৃত। শুধু ইংরেজিটা পড়লে পাঠক একক গাছের কথাটা কখনো জানতেই পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known on Earth, or Not",
+          "bn": "দুনিয়ায় চেনা, নাকি অচেনা"
+        },
+        "p": [
+          {
+            "en": "A second question runs beside the first: is zaqqum a tree of this world at all? Al-Qurtubi reports two views. The first holds that it is known among the trees of this world, and those who say so differ over which: Qutrub says it is a bitter tree found in Tihama, among the most malignant of trees, while another says it is any plant that kills. The second holds that it is not known among the trees of this world. To that view he attaches a report about Quraysh and a man from Ifriqiya, left here to 37:63.",
+            "bn": "প্রথম প্রশ্নের পাশাপাশি আরেকটা প্রশ্ন চলে: যাক্কুম কি আদৌ এ দুনিয়ার কোনো গাছ? কুরতুবী দুটি মত জানান। প্রথম মতে এটি দুনিয়ার চেনা গাছগুলোর একটি। এ মতের লোকেরা আবার একমত নন কোন গাছ। কুতরুব বলেন, তিহামায় জন্মানো এক তেতো গাছ, সবচেয়ে জঘন্য গাছগুলোর একটি। আরেকজন বলেন, যেকোনো প্রাণঘাতী উদ্ভিদ। দ্বিতীয় মতে দুনিয়ার গাছের মধ্যে এটি অচেনা। এ মতের সঙ্গে তিনি কুরাইশ আর ইফরিকিয়ার এক লোককে নিয়ে একটি বর্ণনা জুড়ে দেন। সেটি এখানে নয়, ৩৭:৬৩-এর আলোচনায় থাকুক।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reports that a tree called zaqqum grows in Tihamah, and that al-Alusi wrote it is found in other barren deserts too; some, it adds, identify it with the plant known in Urdu and Hindi as thohar. It then names the same split as al-Qurtubi and gives its own inclination tentatively: as there are snakes and scorpions here and, it seems, far fiercer ones in Jahannam, so Jahannam's zaqqum may share this world's genus while being far more gruesome to see and unpalatable to eat. It ends, Allah knows best.",
+            "bn": "মাআরিফুল কুরআন জানায়, যাক্কুম নামের একটি গাছ তিহামা অঞ্চলে জন্মায়। আল্লামা আলূসী লিখেছেন, অন্যান্য অনুর্বর মরুভূমিতেও তা পাওয়া যায়। কেউ কেউ একে উর্দু ও হিন্দিতে থোহর নামে পরিচিত গাছ বলে মনে করেন। তারপর কুরতুবীর মতো একই দুই মতের কথা বলে, আর নিজের ঝোঁক জানায় সাবধানে। এখানে যেমন সাপ-বিচ্ছু আছে, মনে হয় জাহান্নামেও আছে, তবে অনেক বেশি ভয়ংকর। তেমনি জাহান্নামের যাক্কুম জাতে হয়তো এ দুনিয়ারটার মতোই, কিন্তু দেখতে অনেক বেশি বীভৎস, খেতে অনেক বেশি অখাদ্য। শেষ কথা: আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sixth Gate, As Reported",
+          "bn": "ষষ্ঠ দরজার বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also relays, under the words the exegetes say, a picture of where the tree stands: in the sixth gate, living by the flame of the Fire as a tree here lives by cool water, so that those of the Fire above it must come down to eat from it and those below must climb up. He names no source beyond that phrase and gives no chain. It is reported here as his report, and nothing in this article is built on it.",
+            "bn": "কুরতুবী 'মুফাসসিরগণ বলেন' কথাটি দিয়ে গাছটির অবস্থানের একটা ছবিও তুলে ধরেন। গাছটি ষষ্ঠ দরজায়। দুনিয়ার গাছ যেমন ঠান্ডা পানিতে বাঁচে, তেমনি সেটি বাঁচে আগুনের শিখায়। ফলে জাহান্নামিদের মধ্যে যারা তার উপরে, তাদের নেমে এসে খেতে হয়, আর যারা নিচে, তাদের উঠে আসতে হয়। ওই কথাটুকুর বাইরে তিনি কোনো সূত্রের নাম বলেন না, কোনো সনদও দেন না। তাই এখানে এটি কেবল তাঁর বর্ণনা হিসেবেই রাখা হলো, এর উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "What the Qur'an itself says about the tree's place comes two verses on, in 37:64, where it issues from the root of the Hellfire, and that verse is left to its own commentary. At-Tabari also reaches ahead: he notes a report that when this verse came down, the idolaters raised an objection about fire and trees, which belongs with 37:63. As for hadith, none of the commentaries fetched for this verse attaches a narration from the Prophet ﷺ to it, and none is brought in here.",
+            "bn": "গাছটির জায়গা নিয়ে কুরআন নিজে যা বলে, তা আসে দুই আয়াত পরে, ৩৭:৬৪ আয়াতে: সেটি জাহান্নামের তলদেশ থেকে বের হয়। সে আয়াতের আলোচনা তার নিজের জায়গায়। তাবারীও সামনের দিকে হাত বাড়ান। তিনি একটি বর্ণনা উল্লেখ করেন যে, এ আয়াত নাজিল হলে মুশরিকরা আগুন আর গাছ নিয়ে একটা আপত্তি তুলেছিল। সে কথা ৩৭:৬৩-এর। আর হাদীসের কথা: এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর নবী ﷺ থেকে কোনো বর্ণনা এর সঙ্গে জোড়েনি, তাই এখানেও কিছু আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered While There Is Time",
+          "bn": "সুযোগ থাকতেই উত্তর"
+        },
+        "p": [
+          {
+            "en": "Return to where the question stands. 37:61 has just said that for the like of this the workers should work, and 37:62 follows with a question whose answer nobody doubts. It is not asked to inform. Its force is that whoever hears it can still act on the answer, which the companion in the middle of the Fire no longer can. A welcome is prepared before the guest arrives, and the question comes while there is still time to arrive differently.",
+            "bn": "ফিরে আসা যাক প্রশ্নটা যেখানে দাঁড়িয়ে। ৩৭:৬১ এইমাত্র বলেছে, এমন সাফল্যের জন্যই আমলকারীরা আমল করুক। তার পরই ৩৭:৬২ রাখে এমন এক প্রশ্ন, যার উত্তর নিয়ে কারও সন্দেহ নেই। প্রশ্নটা খবর দেওয়ার জন্য নয়। এর জোর এখানে যে, যে শুনছে সে এখনো উত্তর অনুযায়ী চলতে পারে। জাহান্নামের মাঝখানের সেই সঙ্গী তা আর পারে না। মেহমান পৌঁছানোর আগেই আপ্যায়ন সাজানো হয়। প্রশ্নটা আসে এমন সময়ে, যখন অন্যভাবে পৌঁছানোর সুযোগ এখনো আছে।"
+          },
+          {
+            "en": "One thing the verse does not do. It describes what the text describes, the meal of the people of the Fire, and it names no one living. It licenses nothing against any person or community today, and gives no one the right to tell another which table is laid for him. Ma'arif puts the comparison to every human being, and that includes the reader. The honest use of the question is to ask it of oneself, and to answer it in deeds rather than in words.",
+            "bn": "একটা কাজ আয়াতটি করে না। আয়াতটি কেবল তা-ই বর্ণনা করে, যা তার শব্দে আছে: জাহান্নামিদের খাবার। জীবিত কারও নাম এতে নেই। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কার জন্য কোন দস্তরখান বিছানো, তা অন্যকে বলে দেওয়ার অধিকারও কাউকে দেয় না। মাআরিফ তুলনাটা রাখে প্রত্যেক মানুষের সামনে, পাঠকও তার মধ্যে আছেন। প্রশ্নটার সৎ ব্যবহার হলো নিজেকে জিজ্ঞেস করা, আর জবাবটা কথায় নয়, আমলে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "37:63": {
     "sections": [
       {
