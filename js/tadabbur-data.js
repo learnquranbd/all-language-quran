@@ -44139,6 +44139,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guidance is Allah's to give: ask Him for it daily, answer the signs you are shown, and leave every other person's end to Allah alone.",
     "lessonBn": "হিদায়াত দেওয়ার মালিক আল্লাহ। প্রতিদিন তাঁর কাছে তা চেয়ে নিন, যে নিদর্শন আপনাকে দেখানো হয় তাতে সাড়া দিন, আর অন্য প্রত্যেকের শেষ পরিণতি কেবল আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "7:181": {
+    "reflectionEn": "Two verses earlier come the many with hearts that do not understand and eyes that do not see. Then, in seven words, the other kind: among those Allah created is a community that guides by the truth and does justice by it. The verse gives no names, no city and no century. It gives two acts. One is where you point people; the other is how you treat them when the scale is in your hand. The same truth governs both, so a person can be right in what he preaches and still fail this verse in how he judges. The question, then, is not which group I belong to. It is whether, this week, the truth steered my words, and my verdicts too.",
+    "reflectionBn": "দুই আয়াত আগে এসেছে সেই বহু মানুষের কথা, যাদের হৃদয় আছে অথচ বোঝে না, চোখ আছে অথচ দেখে না। তারপর মাত্র সাতটি শব্দে আসে অন্য ধরনের মানুষ: আল্লাহর সৃষ্টির মধ্যে একদল আছে, যারা সত্য দিয়ে পথ দেখায় আর সত্য দিয়েই ইনসাফ করে। আয়াতে কোনো নাম নেই, কোনো শহর বা যুগের উল্লেখও নেই। আছে শুধু দুটো কাজ। একটা হলো মানুষকে কোন দিকে দেখাচ্ছি। অন্যটা হলো দাঁড়িপাল্লা হাতে এলে তাদের সঙ্গে কেমন আচরণ করছি। দুটোকেই চালায় একই সত্য। তাই কেউ মুখে ঠিক কথা প্রচার করেও বিচারের বেলায় এ আয়াতের মাপে পিছিয়ে পড়তে পারে। আসল প্রশ্ন তাই এ নয় যে আমি কোন দলের লোক। প্রশ্ন হলো, এ সপ্তাহে সত্য কি আমার কথাকে চালিয়েছে, আর আমার রায়কেও?",
+    "pointsEn": [
+      "When I last advised someone, was I pointing them to the truth, or to my own preference dressed up as the truth?",
+      "In a dispute I had the power to settle, at home or at work, did the truth decide, or my liking for one side?",
+      "Do I read this verse as a description of my own group, or as a standard I have to meet myself?",
+      "Is there someone I have not been fair to, in what I said about them, because they stand outside my circle?",
+      "What do I already know to be true that I have not yet acted on, even as I tell others about it?"
+    ],
+    "pointsBn": [
+      "শেষবার কাউকে পরামর্শ দেওয়ার সময় আমি কি তাকে সত্যের দিকে দেখিয়েছি, নাকি নিজের পছন্দকেই সত্যের পোশাক পরিয়ে হাজির করেছি?",
+      "ঘরে বা কর্মস্থলে যে বিবাদ মেটানোর ক্ষমতা আমার হাতে ছিল, সেখানে কি সত্য ফয়সালা করেছে, নাকি এক পক্ষের প্রতি আমার টান?",
+      "এ আয়াতকে আমি কি নিজের দলের পরিচয়পত্র হিসেবে পড়ি, নাকি এমন এক মাপকাঠি হিসেবে, যা আমাকে নিজেকেই পূরণ করতে হবে?",
+      "আমার গণ্ডির বাইরে বলে কারও সম্পর্কে কথা বলতে গিয়ে কি তার প্রতি ইনসাফ করিনি?",
+      "এমন কোন কথা আমি সত্য বলে জানি, অন্যদের শোনাই, অথচ নিজে এখনো তার উপর আমল করিনি?"
+    ],
+    "lessonEn": "Let the truth you know steer both what you tell others and how you judge between them; the verse describes a quality to be lived, not a label any group owns.",
+    "lessonBn": "যে সত্য আপনি জানেন, তা দিয়েই অন্যকে পথ দেখান আর মানুষের মধ্যে ফয়সালা করুন। আয়াতটি এমন এক গুণের বর্ণনা, যা জীবনে ধারণ করতে হয়; কোনো দলের নিজস্ব তকমা নয়।"
   }
 };
 

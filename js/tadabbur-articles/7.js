@@ -13863,6 +13863,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:181": {
+    "sections": [
+      {
+        "h": {
+          "en": "Set Beside the Heedless",
+          "bn": "উদাসীনদের ঠিক পাশেই"
+        },
+        "p": [
+          {
+            "en": "Wa-mimman khalaqna: and of those We have created. Two verses back, 7:179 spoke of many of the jinn and mankind made for Hell, with hearts that do not understand, eyes that do not see and ears that do not hear, and it closed on a single word: heedless. Verse 7:180 then turned to Allah's most beautiful names and to those who deviate in them. Now, in seven Arabic words, comes the other kind of people: a community that guides by the truth and by it does justice.",
+            "bn": "ওয়া মিম্মান খালাকনা: আর যাদের আমি সৃষ্টি করেছি, তাদের মধ্যে। দুই আয়াত আগে ৭:১৭৯ বলেছে জিন ও মানুষের মধ্যে এমন বহুজনের কথা, যাদের জাহান্নামের জন্য সৃষ্টি করা হয়েছে। তাদের হৃদয় আছে, কিন্তু বোঝে না। চোখ আছে, দেখে না। কান আছে, শোনে না। আয়াতটি শেষ হয়েছে একটি শব্দে: উদাসীন। এরপর ৭:১৮০ ফিরেছে আল্লাহর সুন্দরতম নামগুলোর দিকে, আর সেই নামে যারা বিকৃতি ঘটায় তাদের দিকে। এবার আরবিতে মাত্র সাতটি শব্দে আসে অন্য ধরনের মানুষ: একদল, যারা সত্য দিয়ে পথ দেখায় আর সত্য দিয়েই ইনসাফ করে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the sequence the same way: the earlier verses addressed those who were neglecting their faculties, and verse 181 now speaks of those who followed the right path. The very next verse, 7:182, swings back to those who deny Allah's signs and are drawn on step by step from where they do not know, and 7:183 adds the respite given to them. So this praise sits between two warnings, and it is brief. It names no people, no place and no time. It names two actions and one standard.",
+            "bn": "মাআরিফুল কুরআনও ধারাটা এভাবেই পড়ে। আগের আয়াতগুলো ছিল তাদের নিয়ে, যারা নিজেদের বোধশক্তি কাজে লাগাচ্ছিল না। ১৮১ নম্বর আয়াত এবার বলছে তাদের কথা, যারা সঠিক পথ ধরেছে। ঠিক পরের আয়াত ৭:১৮২ আবার ফিরে যায় তাদের দিকে, যারা আল্লাহর আয়াত অস্বীকার করে আর যাদের এমনভাবে ধাপে ধাপে টেনে নেওয়া হয় যে তারা টেরও পায় না। ৭:১৮৩ যোগ করে, তাদের অবকাশ দেওয়া হয়। এভাবে প্রশংসাটুকু বসে আছে দুটি সতর্কবাণীর মাঝখানে, আর তা ছোট। এতে কোনো জাতি, জায়গা বা যুগের নাম নেই। আছে দুটি কাজ আর একটি মাপকাঠি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Umma, Jama'a, 'Isaba",
+          "bn": "উম্মাহ, জামাআহ, ইসাবাহ"
+        },
+        "p": [
+          {
+            "en": "The key noun is ummatun, left indefinite: a community, not the community. At-Tabari glosses it simply as jama'a, a group, from among the creatures Allah created. Al-Baghawi gives 'isaba, a band of people. Al-Muyassar adds a quality to the same gloss: jama'a fadila, a group of merit. Ibn Kathir reads the opening phrase as of the nations there is a community, and describes it in one clause: standing by the truth, in word and in deed. That pair, word and deed, maps neatly onto the two verbs that follow.",
+            "bn": "মূল শব্দটি উম্মাতুন, অনির্দিষ্ট রূপে: একটি দল, নির্দিষ্ট কোনো দল নয়। তাবারী সহজভাবে এর অর্থ করেন জামাআহ, অর্থাৎ আল্লাহর সৃষ্ট মাখলুকের মধ্যে একটি দল। বাগাভী বলেন ইসাবাহ, মানুষের একটি দল। মুয়াসসার একই অর্থের সঙ্গে একটি গুণ জুড়ে দেয়: জামাআহ ফাদিলাহ, মর্যাদাবান একদল। ইবন কাসীর শুরুর অংশটি পড়েন এভাবে: জাতিগুলোর মধ্যে একটি উম্মাহ আছে। তারপর এক বাক্যে তার পরিচয় দেন: কথায় ও কাজে সত্যের উপর দাঁড়িয়ে থাকা দল। কথা আর কাজের এই জোড়া পরের দুটি ক্রিয়ার সঙ্গে সুন্দরভাবে মিলে যায়।"
+          },
+          {
+            "en": "As-Sa'di widens the description. For him this is a community kamila fi nafsiha, mukammila li-ghayriha: complete in itself, and completing others. The phrase mimman khalaqna, of those We created, also deserves a pause. The community is not a separate kind of being. It is drawn from the same creation that, two verses earlier, contained the heedless, and the verse marks the difference between them by what each does with the truth.",
+            "bn": "সা'দী বর্ণনাটা আরও বিস্তৃত করেন। তাঁর ভাষায় এরা কামিলাহ ফী নাফসিহা, মুকাম্মিলাহ লি-গাইরিহা: নিজেরা পূর্ণ, আর অন্যকেও পূর্ণ করে তোলে। মিম্মান খালাকনা, যাদের আমি সৃষ্টি করেছি, এ কথাটুকুতেও একটু থামা দরকার। এই দলটি আলাদা কোনো জাতের সৃষ্টি নয়। দুই আয়াত আগে যে সৃষ্টির মধ্যে উদাসীনদের কথা এসেছে, এরাও সেই সৃষ্টিরই অংশ। দুই দলের পার্থক্য আয়াতটি চিহ্নিত করে সত্যকে নিয়ে কে কী করে, তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided, or Guiding Others",
+          "bn": "নিজে পথ পাওয়া, না পথ দেখানো"
+        },
+        "p": [
+          {
+            "en": "Yahduna bil-haqq: the verb can face inward or outward, and the commentators do not all face the same way. At-Tabari reads it inward: yahtaduna bil-haqq, they are guided by the truth. Ibn Kathir reads it outward: yaquluna-hu wa yad'una ilayh, they say the truth and call to it. Al-Muyassar holds both in one sentence: they are guided by the truth and they call to it.",
+            "bn": "ইয়াহদূনা বিল-হাক্ক: ক্রিয়াটি ভেতরের দিকেও মুখ করতে পারে, বাইরের দিকেও। তাফসীরকারেরা সবাই একই দিকে তাকান না। তাবারী একে ভেতরের দিকে পড়েন: ইয়াহতাদূনা বিল-হাক্ক, তারা সত্যের মাধ্যমে নিজেরা হিদায়াত পায়। ইবন কাসীর পড়েন বাইরের দিকে: ইয়াকূলূনাহু ওয়া ইয়াদঊনা ইলাইহি, তারা সত্য বলে আর সেদিকে ডাকে। মুয়াসসার এক বাক্যে দুটোকেই ধরে রাখে: তারা সত্যের মাধ্যমে হিদায়াত পায় এবং সেদিকে আহ্বান করে।"
+          },
+          {
+            "en": "As-Sa'di makes the doubling explicit: yahduna anfusahum wa ghayrahum, they guide themselves and others by the truth. He then breaks it into steps. They know the truth, they act on it, they teach it, and they call people to it and to acting on it. The order is worth noticing. Knowledge comes first, but the second step is the person's own practice, and only after that come teaching and calling. On his reading the calling rests on the acting, and a call that skips the second step is missing part of what the verse praises.",
+            "bn": "সা'দী দুই দিকটাই স্পষ্ট করে বলেন: ইয়াহদূনা আনফুসাহুম ওয়া গাইরাহুম, তারা সত্য দিয়ে নিজেদেরও পথ দেখায়, অন্যদেরও। তারপর তিনি একে কয়েকটি ধাপে ভাগ করেন। তারা সত্য জানে, তার উপর আমল করে, তা শেখায়, আর মানুষকে সত্যের দিকে ও সত্য অনুযায়ী আমলের দিকে ডাকে। ক্রমটা লক্ষ করার মতো। প্রথমে জ্ঞান, কিন্তু দ্বিতীয় ধাপটি মানুষের নিজের আমল। শেখানো আর ডাকা আসে তার পরে। তাঁর পাঠে ডাকার ভিত্তি হলো নিজের আমল। যে দাওয়াত দ্বিতীয় ধাপটি টপকে যায়, তাতে আয়াতের প্রশংসিত গুণের একটা অংশ অনুপস্থিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Truth as Measure",
+          "bn": "একই সত্য, একই মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "Wa-bihi ya'dilun: and by it they act justly. The pronoun in bihi points back to al-haqq, the truth, and at-Tabari spells that out: wa bil-haqqi yaqduna wa yunsifuna n-nas, by the truth they judge and give people their due. Al-Muyassar uses the same two verbs, judging and giving people their due. Ibn Kathir's gloss is slightly wider: ya'maluna wa yaqduna, they act and they judge. On his reading ya'dilun covers a person's own conduct as well as the verdicts he gives over others.",
+            "bn": "ওয়া বিহী ইয়া'দিলূন: আর তা দিয়েই তারা ইনসাফ করে। বিহী শব্দের সর্বনাম ফিরে গেছে আল-হাক্ক, অর্থাৎ সত্যের দিকে। তাবারী কথাটা খোলাসা করে বলেন: ওয়া বিল-হাক্কি ইয়াকদূনা ওয়া ইউনসিফূনান নাস, সত্য দিয়েই তারা বিচার করে আর মানুষকে তার প্রাপ্য বুঝিয়ে দেয়। মুয়াসসারও একই দুটি ক্রিয়া ব্যবহার করে: বিচার করা আর মানুষের হক আদায় করা। ইবন কাসীরের ব্যাখ্যা একটু বেশি বিস্তৃত: ইয়া'মালূনা ওয়া ইয়াকদূন, তারা আমল করে আর ফয়সালা দেয়। তাঁর পাঠে ইয়া'দিলূন শব্দে মানুষের নিজের আচরণও আছে, অন্যের উপর দেওয়া রায়ও আছে।"
+          },
+          {
+            "en": "As-Sa'di gives ya'dilun its fullest reach. They do justice between people in their rulings when they judge, he says, in wealth and in blood, in rights and in maqalat, and in other matters besides. The last item is easy to pass over. Maqalat are the positions and sayings people hold, so for him fairness extends to weighing people's views, not only their property and their lives.",
+            "bn": "সা'দী ইয়া'দিলূন শব্দকে সবচেয়ে বিস্তৃত অর্থ দেন। তিনি বলেন, তারা যখন ফয়সালা করে, মানুষের মধ্যে ইনসাফ করে: সম্পদে, রক্তে, অধিকারে, মাকালাতে, আর আরও নানা বিষয়ে। শেষ শব্দটি সহজেই চোখ এড়িয়ে যায়। মাকালাত মানে মানুষের মত ও বক্তব্য। অর্থাৎ তাঁর মতে ইনসাফ শুধু সম্পদ আর প্রাণের বেলায় নয়, মানুষের মতামত মাপার বেলাতেও।"
+          },
+          {
+            "en": "At-Tabari supports his gloss with a report from Ibn Jurayj, who says only that it was mentioned to us that the Prophet ﷺ said something about this verse and his community. Ibn Jurayj does not name who mentioned it, so the report reaches the Prophet ﷺ with a gap, and no grading of it appears in the texts read for this verse. It is noted here as at-Tabari's supporting report, and nothing is built on it. The meaning does not need it: the verse's own words already bind justice to the same truth that guides.",
+            "bn": "তাবারী তাঁর ব্যাখ্যার সমর্থনে ইবন জুরাইজের একটি বর্ণনা আনেন। ইবন জুরাইজ শুধু বলেন, আমাদের কাছে উল্লেখ করা হয়েছে যে নবী ﷺ এ আয়াত ও তাঁর উম্মাহ সম্পর্কে কিছু বলেছিলেন। কে উল্লেখ করেছে, তিনি তার নাম বলেন না। ফলে নবী ﷺ পর্যন্ত পৌঁছাতে বর্ণনাটির মাঝে ফাঁক রয়ে গেছে, আর এ আয়াতের জন্য পড়া কোনো লেখায় এর মান নির্ণয় নেই। তাই এখানে একে তাবারীর সমর্থক বর্ণনা হিসেবেই উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। অর্থের জন্য এর প্রয়োজনও নেই। আয়াতের নিজের শব্দই ইনসাফকে বেঁধে দিয়েছে সেই একই সত্যের সঙ্গে, যা পথ দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Community Is Meant",
+          "bn": "কোন দলের কথা বলা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "The commentators give more than one answer to who this community is. Ibn Kathir says it has come in the athar, the transmitted reports, that the community meant here is this community of Muhammad ﷺ. Al-Baghawi relays from 'Ata' that Ibn 'Abbas said: he means the community of Muhammad ﷺ, and they are the Muhajirun and those who followed them in excellence. Al-Qurtubi also mentions, under the words fi l-khabar, in the report, a saying of the Prophet ﷺ identifying it; he gives no chain, so it is mentioned here and not quoted.",
+            "bn": "এই দলটি কারা, সে প্রশ্নে তাফসীরকারদের উত্তর একাধিক। ইবন কাসীর বলেন, আসার অর্থাৎ বর্ণিত রিওয়ায়াতগুলোতে এসেছে যে এখানে উদ্দেশ্য মুহাম্মাদ ﷺ-এর এই উম্মাহ। বাগাভী আতার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা উদ্ধৃত করেন: এর দ্বারা মুহাম্মাদ ﷺ-এর উম্মাহকে বোঝানো হয়েছে, আর তারা হলেন মুহাজিরগণ এবং যারা নিষ্ঠার সঙ্গে তাঁদের অনুসরণ করেছেন। কুরতুবীও ফিল খাবার, অর্থাৎ বর্ণনায় আছে, এই শব্দে নবী ﷺ-এর এমন একটি কথার উল্লেখ করেন, যাতে দলটিকে চিহ্নিত করা হয়েছে। তিনি কোনো সনদ দেন না, তাই এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "In the same passage al-Baghawi gives a second view, from al-Kalbi: they are from all of creation. On that reading the verse is not about a single community's membership but about a kind of people Allah has placed among His creatures at large. Al-Muyassar and as-Sa'di also read the verse as a description rather than a name. Al-Muyassar calls them a group of merit, the imams of guidance, among those Allah favoured with faith and righteous deeds.",
+            "bn": "একই আলোচনায় বাগাভী কালবীর সূত্রে দ্বিতীয় একটি মত আনেন: তারা গোটা সৃষ্টির মধ্য থেকে। এই পাঠে আয়াতটি কোনো এক উম্মাহর সদস্যতালিকা নিয়ে নয়। বরং আল্লাহ তাঁর সমস্ত সৃষ্টির মধ্যে যে ধরনের মানুষ রেখেছেন, তাদের কথা। মুয়াসসার আর সা'দীও আয়াতটিকে কোনো নাম হিসেবে নয়, বর্ণনা হিসেবে পড়েন। মুয়াসসার তাদের বলে মর্যাদাবান একদল, হিদায়াতের ইমাম, যাদের আল্লাহ ঈমান ও নেক আমলের নিয়ামত দিয়েছেন।"
+          },
+          {
+            "en": "As-Sa'di goes furthest. These, he says, are the imams of guidance and the lamps in the dark, those Allah favoured with faith and righteous deeds and with urging one another to truth and to patience, the wording of 103:3. They are the siddiqun, the truthful ones, whose rank follows the rank of messengership, and they differ among themselves in rank, each according to his state. So a first reading names a community, and a second describes a quality found wherever it is lived. The commentators set both side by side, and so does this article.",
+            "bn": "সা'দী সবচেয়ে দূর পর্যন্ত যান। তিনি বলেন, এরাই হিদায়াতের ইমাম, অন্ধকারের প্রদীপ। আল্লাহ এদের ঈমান ও নেক আমল দান করেছেন, আর দিয়েছেন পরস্পরকে সত্য ও সবরের উপদেশ দেওয়ার তাওফীক, যা ১০৩:৩ আয়াতের ভাষা। এরাই সিদ্দীকীন, সত্যনিষ্ঠ মানুষ, যাদের মর্যাদা রিসালাতের মর্যাদার ঠিক পরেই। নিজেদের মধ্যেও তাদের স্তর ভিন্ন, প্রত্যেকে নিজ অবস্থা অনুযায়ী। এভাবে এক পাঠ একটি উম্মাহর নাম বলে, আরেক পাঠ এমন এক গুণের বর্ণনা দেয়, যা যেখানেই জীবনে ধারণ করা হয় সেখানেই পাওয়া যায়। তাফসীরকারেরা দুটোকে পাশাপাশি রেখেছেন, এ লেখাও তা-ই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Twin in Verse 159",
+          "bn": "১৫৯ আয়াতে এর জোড়া"
+        },
+        "p": [
+          {
+            "en": "The same surah has already used almost the same words. Verse 7:159 reads: wa min qawmi Musa ummatun yahduna bil-haqqi wa bihi ya'dilun, and among the people of Musa (AS) is a community which guides by the truth and by it does justice. Only the opening differs. There it is of the people of Musa; here it is of those We created. The praise given earlier to a part of the Children of Israel is given again, word for word in its second half, under a wider opening.",
+            "bn": "একই সূরায় প্রায় হুবহু এই কথাগুলো আগেই এসেছে। ৭:১৫৯ আয়াতে আছে: ওয়া মিন কাওমি মূসা উম্মাতুন ইয়াহদূনা বিল-হাক্কি ওয়া বিহী ইয়া'দিলূন, আর মূসা (আঃ)-এর কওমের মধ্যে একদল আছে, যারা সত্য দিয়ে পথ দেখায় আর সত্য দিয়েই ইনসাফ করে। পার্থক্য শুধু শুরুতে। সেখানে বলা হয়েছে মূসার কওমের মধ্যে, আর এখানে যাদের আমি সৃষ্টি করেছি তাদের মধ্যে। বনী ইসরাঈলের এক অংশকে আগে যে প্রশংসা দেওয়া হয়েছিল, তার দ্বিতীয় অংশ হুবহু আবার এসেছে, তবে আরও প্রশস্ত এক সূচনার অধীনে।"
+          },
+          {
+            "en": "Qatada reports that word had reached him, balaghana, of something the Prophet ﷺ used to say on reciting this verse, about its relation to 7:159. At-Tabari, Ibn Kathir and al-Baghawi all carry it in his name, and Ma'arif al-Qur'an relays a similar report through 'Abd ibn Humayd. Qatada does not say from whom he heard it, so the report has no connected chain, and it is mentioned here, not quoted. The Qur'an's own text is enough: the two verses share their wording, and Ma'arif explains the earlier one as a group among the Israelites who guided others to the truth and decided matters by the Torah.",
+            "bn": "কাতাদা বলেন, তাঁর কাছে খবর পৌঁছেছে, বালাগানা, যে নবী ﷺ এ আয়াত তিলাওয়াত করে ৭:১৫৯ আয়াতের সঙ্গে এর সম্পর্ক নিয়ে কিছু বলতেন। তাবারী, ইবন কাসীর ও বাগাভী তিনজনই বর্ণনাটি তাঁর নামে এনেছেন, আর মাআরিফুল কুরআন আবদ ইবন হুমাইদের সূত্রে এমনই একটি বর্ণনা উল্লেখ করে। কাতাদা কার কাছ থেকে শুনেছেন তা বলেন না, তাই বর্ণনাটির সনদ মুত্তাসিল নয়। এখানে তা শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। কুরআনের নিজের ভাষাই যথেষ্ট: দুই আয়াতের শব্দ এক। মাআরিফুল কুরআন আগের আয়াতের ব্যাখ্যায় বলে, বনী ইসরাঈলের মধ্যে এমন একদল ছিল, যারা মানুষকে সত্যের পথ দেখাত আর তাওরাত অনুযায়ী বিষয়ের মীমাংসা করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Left Without a Caller",
+          "bn": "সত্যের আহ্বানকারী থাকেনই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws one conclusion from the verse in his own voice: it shows that Allah, Mighty and Majestic, does not leave the world at any time without someone who calls to the truth. The verbs yahduna and ya'dilun are in the present tense, which suits that reading of a standing presence rather than a memory. Ibn Kathir also relays, through Abu Ja'far ar-Razi from ar-Rabi' ibn Anas, a saying raised to the Prophet ﷺ on people of the truth in his community; al-Qurtubi gives it with no chain. It lacks a full chain and any grading in these texts, so it is only mentioned.",
+            "bn": "কুরতুবী নিজের ভাষায় আয়াত থেকে একটি সিদ্ধান্ত টানেন: আয়াতটি প্রমাণ করে, মহান ও পরাক্রমশালী আল্লাহ কোনো সময়েই দুনিয়াকে সত্যের দিকে আহ্বানকারী থেকে শূন্য রাখেন না। ইয়াহদূনা আর ইয়া'দিলূন দুটি ক্রিয়াই বর্তমান কালের, যা এই পাঠের সঙ্গে মানায়: এরা অতীতের স্মৃতি নয়, সবসময়ের উপস্থিতি। ইবন কাসীর আবু জা'ফর আর-রাযীর মাধ্যমে রাবী ইবন আনাস থেকে নবী ﷺ-এর নামে একটি কথাও আনেন, তাঁর উম্মাহর মধ্যে সত্যপন্থী মানুষ সম্পর্কে। কুরতুবী কথাটি আনেন কোনো সনদ ছাড়াই। এর পূর্ণ সনদ নেই, আর এসব লেখায় এর কোনো মান নির্ণয়ও নেই। তাই কেবল উল্লেখ করা হলো।"
+          },
+          {
+            "en": "A sound hadith stands close by, though no tafsir read here has the Prophet ﷺ reciting this verse with it; the commentators place it beside the verse. Ibn Kathir says it is in the two Sahihs, and al-Baghawi gives it through al-Bukhari's own chain. In Sahih al-Bukhari 3641, Mu'awiya said he heard the Prophet ﷺ saying: \"A group of people amongst my followers will remain obedient to Allah's orders and they will not be harmed by anyone who will not help them or who will oppose them, till Allah's Order (the Last Day) comes upon them while they are still on the right path.\"",
+            "bn": "কাছাকাছি একটি সহীহ হাদীস আছে, তবে এখানে পড়া কোনো তাফসীরে নেই যে নবী ﷺ এ আয়াত তিলাওয়াত করে হাদীসটি বলেছেন। তাফসীরকারেরা একে আয়াতের পাশে রেখেছেন। ইবন কাসীর বলেন এটি দুই সহীহ গ্রন্থে আছে, আর বাগাভী একে এনেছেন বুখারীর নিজস্ব সনদে। সহীহ বুখারী ৩৬৪১-এ মুআবিয়া (রাঃ) বলেন, তিনি নবী ﷺ-কে বলতে শুনেছেন: \"আমার উম্মাহর মধ্যে একদল মানুষ সবসময় আল্লাহর হুকুমের উপর অটল থাকবে। যারা তাদের সাহায্য করবে না কিংবা তাদের বিরোধিতা করবে, তারা তাদের কোনো ক্ষতি করতে পারবে না, যতক্ষণ না আল্লাহর হুকুম (কিয়ামত) এসে পড়ে আর তারা তখনও সঠিক পথে থাকে।\""
+          },
+          {
+            "en": "In al-Bukhari's report, after the Prophet's words, the narrator 'Umayr adds that Malik ibn Yukhamir said that Mu'adh said: and they are in Sham. Ibn Kathir lists that as another narration. It is a narrator's remark about a place, and this article builds nothing on it: no map, and no claim about any present-day people. Notice also what the hadith says: min ummati, from my community. Like the verse, it describes people by their conduct, and hands no group a certificate.",
+            "bn": "বুখারীর বর্ণনায় নবী ﷺ-এর কথার পর বর্ণনাকারী উমাইর যোগ করেন, মালিক ইবন ইউখামির বলেছেন যে মুআয (রাঃ) বলেছেন: আর তারা শামে থাকবে। ইবন কাসীর একে আরেকটি রিওয়ায়াত হিসেবে উল্লেখ করেন। এটি জায়গা নিয়ে এক বর্ণনাকারীর মন্তব্য। এ লেখা এর উপর কিছুই দাঁড় করায় না, কোনো মানচিত্র নয়, বর্তমানের কোনো জনগোষ্ঠী সম্পর্কে কোনো দাবিও নয়। হাদীসের শব্দও খেয়াল করার মতো: মিন উম্মাতী, আমার উম্মাহর মধ্য থেকে। আয়াতের মতোই হাদীসটিও মানুষকে চেনায় তাদের আচরণ দিয়ে। কোনো দলকে সনদপত্র দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Description, Not a Roster",
+          "bn": "তালিকা নয়, গুণের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse praises a type of people and describes them by two acts; it does not hand over a list of names. Even the reading that identifies the community as that of Muhammad ﷺ, through Ibn 'Abbas, defines it by the Muhajirun and those who followed them in excellence, and excellence is a matter of conduct, not of enrolment. The verse licenses no one to claim it for his own group, school or movement, and no one to deny it to others. Whoever wears it as a badge has stepped outside the justice it praises.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এক ধরনের মানুষের প্রশংসা করে আর দুটি কাজ দিয়ে তাদের পরিচয় দেয়। কোনো নামের তালিকা দেয় না। ইবন আব্বাস (রাঃ)-এর সূত্রে যে পাঠ দলটিকে মুহাম্মাদ ﷺ-এর উম্মাহ বলে চিহ্নিত করে, সেটিও তার সংজ্ঞা দেয় মুহাজিরগণ আর নিষ্ঠার সঙ্গে তাঁদের অনুসারীদের দিয়ে। নিষ্ঠা আচরণের ব্যাপার, নাম লেখানোর নয়। নিজের দল, মত বা আন্দোলনের জন্য এ আয়াত দাবি করার অনুমতি এটি কাউকে দেয় না। অন্যদের এ থেকে বাদ দেওয়ার অনুমতিও দেয় না। যে একে তকমা বানিয়ে গায়ে লাগায়, সে আয়াতের প্রশংসিত ইনসাফ থেকেই বেরিয়ে যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, after a long reflection on its own times, gives the verse's test in a single sentence. Any group or individuals, it says, who follow truth and justice in every part of life, and do not let personal prejudice shape their judgments even about their enemies, are the people of truth this verse refers to. Put that way, the verse becomes a measure each reader holds up to himself first: in the advice he gives, in the disputes he settles, and in how he reports the words of someone he dislikes.",
+            "bn": "মাআরিফুল কুরআন নিজের সময় নিয়ে দীর্ঘ আক্ষেপের পর এক বাক্যে আয়াতের পরীক্ষাটি তুলে ধরে। সেখানে বলা হয়েছে, যে দল বা যে ব্যক্তি জীবনের সব ক্ষেত্রে সত্য ও ইনসাফ মেনে চলে, আর শত্রুর ব্যাপারে রায় দিতে গিয়েও ব্যক্তিগত পক্ষপাতকে জায়গা দেয় না, তারাই এ আয়াতের সত্যপন্থী মানুষ। এভাবে দেখলে আয়াতটি এমন এক মাপকাঠি, যা প্রত্যেক পাঠক আগে নিজের সামনে ধরবেন। কাউকে পরামর্শ দেওয়ার সময়, কোনো বিবাদ মেটানোর সময়, আর অপছন্দের কোনো মানুষের কথা অন্যকে শোনানোর সময়।"
+          },
+          {
+            "en": "The next two verses turn to the deniers whom Allah draws on step by step and gives respite in 7:182 and 7:183. Here the verse leaves the reader with something smaller and harder. Al-Qurtubi says the world is never without someone calling to the truth. The verse does not ask the reader to find that person in a far place or a past age. It asks whether, in the small courts of a household, a workplace or a conversation, the truth is doing the guiding and the judging through him.",
+            "bn": "পরের দুটি আয়াত ফিরে যায় অস্বীকারকারীদের দিকে, যাদের আল্লাহ ধাপে ধাপে টেনে নেন আর অবকাশ দেন। সে কথা আছে ৭:১৮২ ও ৭:১৮৩ আয়াতে। এ আয়াত পাঠকের হাতে তুলে দেয় ছোট কিন্তু কঠিন একটি প্রশ্ন। কুরতুবী বলেন, দুনিয়া কখনো সত্যের আহ্বানকারী থেকে শূন্য থাকে না। সেই মানুষকে দূরের কোনো দেশে বা অতীতের কোনো যুগে খুঁজতে আয়াতটি বলে না। প্রশ্নটা হলো, ঘরের ভেতরে, কর্মস্থলে কিংবা সাধারণ আলাপে যে ছোট ছোট বিচারসভা বসে, সেখানে কি সত্যই আমার মাধ্যমে পথ দেখাচ্ছে আর ফয়সালা করছে?"
+          }
+        ]
+      }
+    ]
+  },
   "7:184": {
     "sections": [
       {
