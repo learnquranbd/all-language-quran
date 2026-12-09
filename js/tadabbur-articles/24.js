@@ -163,6 +163,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Deed to the Charge",
+          "bn": "কাজ থেকে অভিযোগের দিকে"
+        },
+        "p": [
+          {
+            "en": "The surah's rulings open with the penalty for zina in 24:2. This verse turns from those who commit indecency to those who speak of it. As-Sa'di draws the line between them: having made the matter of the fornicator grave, Allah then made grave the act of assaulting people's honour by accusing them of zina. The order says something. The same law that punishes the deed punishes the unproven charge, and its penalty falls on the owner of the tongue, not on the person he named.",
+            "bn": "সূরার বিধানগুলোর শুরু ২৪:২ আয়াতে, ব্যভিচারের শাস্তি দিয়ে। এ আয়াত চোখ ফেরায় যারা অশ্লীল কাজ করে তাদের দিক থেকে যারা তা নিয়ে কথা বলে তাদের দিকে। সা'দী দুটোর মধ্যে যোগসূত্রটা দেখান। ব্যভিচারীর বিষয়টি গুরুতর করে দেখানোর পর আল্লাহ গুরুতর করে দেখালেন ব্যভিচারের অপবাদ দিয়ে মানুষের সম্মানে হাত দেওয়াকে। এই ক্রমের মধ্যেই একটা কথা আছে। যে আইন কাজের শাস্তি দেয়, সেই আইনই প্রমাণহীন অভিযোগেরও শাস্তি দেয়। আর সেই শাস্তি পড়ে জিভের মালিকের উপর, যার নাম সে নিয়েছে তার উপর নয়।"
+          },
+          {
+            "en": "On what occasioned the verse, the reports differ. At-Tabari relates that Khusayf asked Sa'id ibn Jubayr which was worse, zina or accusing a chaste woman. Sa'id said zina; when Khusayf recited this verse, he replied that it concerned the affair of 'A'isha (RA) specifically. At-Tabari also relates that ad-Dahhak said it concerns the women of the Muslims. Al-Qurtubi records Sa'id's view, then adds under 'it is said' that it came down about slanderers in general, not about that one event. That story has its own verses; this one states the law.",
+            "bn": "আয়াতটি কোন উপলক্ষে নাযিল হয়েছিল, সে বিষয়ে বর্ণনা এক রকম নয়। তাবারী বর্ণনা করেন, খুসাইফ সাঈদ ইবন জুবাইরকে জিজ্ঞেস করেছিলেন, কোনটা বেশি গুরুতর, ব্যভিচার নাকি সতী নারীকে অপবাদ দেওয়া? সাঈদ বললেন, ব্যভিচার। খুসাইফ তখন এ আয়াত পড়ে শোনালে তিনি বললেন, এটা বিশেষভাবে আয়েশা (রাঃ)-এর ঘটনা নিয়ে। তাবারী আরও বর্ণনা করেন, দাহহাকের মতে আয়াতটি মুসলিম নারীদের সবার ব্যাপারে। কুরতুবী সাঈদের মত উল্লেখ করে 'বলা হয়' কথাটি দিয়ে আনেন যে, আয়াতটি ওই একটি ঘটনা নয়, বরং সাধারণভাবে অপবাদদাতাদের নিয়েই নাযিল হয়েছে। সেই ঘটনার জন্য আলাদা আয়াত আছে। এ আয়াত শুধু বিধানটা জানিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wound Dealt by the Tongue",
+          "bn": "জিভের দেওয়া ক্ষত"
+        },
+        "p": [
+          {
+            "en": "Yarmuna means, literally, they throw. At-Tabari glosses the phrase as those who revile chaste women and cast zina at them. Al-Qurtubi explains why a word for throwing was borrowed here: an accusation is harm done by speech, and he cites the poet an-Nabigha, 'the wound of the tongue is like the wound of the hand.' The same act, he notes, is called qadhf, another word for hurling. A stone and a sentence travel alike: once thrown, neither comes back to the hand that let it go.",
+            "bn": "ইয়ারমূনা শব্দের আক্ষরিক অর্থ, তারা ছুড়ে মারে। তাবারী এর ব্যাখ্যা দেন এভাবে: যারা সতী নারীদের গালমন্দ করে আর তাদের দিকে ব্যভিচারের অভিযোগ ছুড়ে দেয়। ছুড়ে মারার শব্দটা এখানে কেন ধার নেওয়া হলো, কুরতুবী তা বুঝিয়ে বলেন। অপবাদ হলো কথা দিয়ে দেওয়া কষ্ট। সঙ্গে তিনি কবি নাবিগার পঙক্তি আনেন: 'জিভের ক্ষত হাতের ক্ষতের মতোই।' তিনি জানান, একই কাজকে কাযফও বলা হয়, সেটাও ছুড়ে ফেলারই আরেক শব্দ। পাথর আর কথা একইভাবে ছোটে। একবার ছুড়ে দিলে কোনোটাই আর ছুড়ে দেওয়া হাতে ফেরে না।"
+          },
+          {
+            "en": "What is thrown? The verse does not name it, but as-Sa'di says the context shows it is the charge of zina, and al-Baghawi gives its plain form: to say to someone 'you committed zina' or 'O zani'. Ma'arif al-Qur'an, drawing on al-Jassas and al-Hidayah, reads the four witnesses as the proof of this: four are required only for zina, so the eighty lashes belong to that charge alone. A false accusation of any other crime is still punishable, it adds, but by a discretionary penalty (ta'zir), not by this fixed penalty.",
+            "bn": "ছুড়ে দেওয়া হয় কী? আয়াত তা নাম ধরে বলেনি। সা'দী বলেন, প্রসঙ্গ থেকেই বোঝা যায় এটা ব্যভিচারের অভিযোগ। বাগাভী তার সাদামাটা রূপটা দেখান: কাউকে বলা, 'তুমি ব্যভিচার করেছ' কিংবা 'হে ব্যভিচারী'। মাআরিফুল কুরআন জাসসাস ও হিদায়ার সূত্রে চার সাক্ষীর শর্তকেই এর প্রমাণ ধরে। চারজন সাক্ষী লাগে কেবল ব্যভিচারের বেলায়, তাই আশি বেত্রাঘাত শুধু এই অভিযোগের জন্য। অন্য কোনো অপরাধের মিথ্যা অভিযোগেও শাস্তি আছে, তবে তা বিচারকের বিবেচনার শাস্তি, তা'যীর। এই নির্ধারিত শাস্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chaste Women, and Men Too",
+          "bn": "সতী নারী, পুরুষও"
+        },
+        "p": [
+          {
+            "en": "Al-muhsanat are the chaste. Ibn Kathir defines them here as women who are free, adult and chaste; at-Tabari as the chaste among the free Muslim women. Al-Baghawi lists five conditions for this protection: Islam, sanity, adulthood, freedom, and chastity from zina. Al-Qurtubi counts nine conditions for the penalty in all: two in the accuser, two in the charge and five in the accused. Where the accused lacks them, the slanderer is still not let off; as-Sa'di and al-Baghawi both say he receives a discretionary punishment instead.",
+            "bn": "মুহসানাত মানে সচ্চরিত্রা নারী। ইবন কাসীর এখানে তাদের সংজ্ঞা দেন স্বাধীন, প্রাপ্তবয়স্ক ও সতী নারী হিসেবে। তাবারীর ভাষায়, স্বাধীন মুসলিম নারীদের মধ্যে যারা সতী। বাগাভী এই সুরক্ষার পাঁচটি শর্ত গুনিয়ে দেন: ইসলাম, সুস্থ বুদ্ধি, প্রাপ্তবয়স, স্বাধীনতা আর ব্যভিচার থেকে পবিত্রতা। কুরতুবী শাস্তির জন্য মোট নয়টি শর্ত গোনেন। দুটি অপবাদদাতার মধ্যে, দুটি অভিযোগের বিষয়ে, আর পাঁচটি যাকে অপবাদ দেওয়া হলো তার মধ্যে। এসব শর্ত পূরণ না হলেও অপবাদদাতা ছাড় পায় না। সা'দী ও বাগাভী দুজনেই বলেন, তখন তাকে তা'যীর দেওয়া হবে।"
+          },
+          {
+            "en": "The verse names women, yet men are covered. Ibn Kathir says that if the accused is a man, his accuser is flogged likewise, and 'there is no dispute among the scholars about this'. As-Sa'di: men likewise, with no difference. Al-Muyassar renders the word as 'chaste souls, of women and men'. Al-Qurtubi gives the reason for the wording: women are named because the matter weighs more on them, and casting indecency at them is uglier and more wounding; men are included by meaning and by the consensus of the Ummah.",
+            "bn": "আয়াতে নাম এসেছে নারীদের, তবু পুরুষেরাও এর আওতায়। ইবন কাসীর বলেন, অভিযুক্ত পুরুষ হলে তার অপবাদদাতাকেও একইভাবে বেত্রাঘাত করা হবে, আর 'এ নিয়ে আলেমদের মধ্যে কোনো বিরোধ নেই'। সা'দীর কথাও তাই: পুরুষেরাও, কোনো পার্থক্য নেই। মুয়াসসার শব্দটির অর্থ করে 'নারী ও পুরুষের মধ্যে যারা সচ্চরিত্র'। নারীদের নাম কেন এল, কুরতুবী তার কারণ বলেন। বিষয়টা তাদের বেলায় বেশি গুরুতর, আর তাদের দিকে অশ্লীলতার অপবাদ ছোড়া বেশি জঘন্য, মনে বেশি আঘাত দেয়। পুরুষেরা ঢুকে পড়েন অর্থের দিক থেকে, আর উম্মাহর ইজমা দিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing al-Jassas, adds that the verse pictures male accusers and a female accused only because of common practice or its occasion: a woman who accuses, or a man accused by a man, falls under the same eighty lashes. Al-Qurtubi also records other readings of the word. Az-Zahrawi took it as 'the chaste souls', which covers both sexes; a group took it as the chaste private parts, as in 'she who guarded her chastity' (21:91); and it is said the outside woman is named first so that a husband's accusation of his wife in 24:6 can follow it.",
+            "bn": "মাআরিফুল কুরআন জাসসাসের সূত্রে আরও বলে, আয়াতে অভিযোগকারীকে পুরুষ আর অভিযুক্তকে নারী হিসেবে দেখানো হয়েছে কেবল সচরাচর যা ঘটে সে কারণে, কিংবা নাযিলের উপলক্ষের কারণে। নারী অভিযোগ তুললে, বা পুরুষ পুরুষকে অপবাদ দিলেও একই আশি বেত্রাঘাত। কুরতুবী শব্দটির আরও কয়েকটি ব্যাখ্যা উল্লেখ করেন। যাহরাভীর মতে এর অর্থ 'সচ্চরিত্র প্রাণগুলো', যা শব্দের দিক থেকেই নারী-পুরুষ দুজনকে ধরে। একদলের মতে এর অর্থ লজ্জাস্থানের পবিত্রতা, যেমন ২১:৯১ আয়াতে 'যে নিজের সতীত্ব রক্ষা করেছিল'। আবার বলা হয়, বাইরের নারীর কথা আগে এসেছে যাতে ২৪:৬ আয়াতে স্ত্রীর বিরুদ্ধে স্বামীর অভিযোগের বিধান তার পরে আসতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Witnesses or Silence",
+          "bn": "চার সাক্ষী, নয়তো নীরবতা"
+        },
+        "p": [
+          {
+            "en": "Then the condition: thumma lam ya'tu bi-arba'ati shuhada', and then they do not bring four witnesses. At-Tabari describes them as four upright witnesses who testify that they saw the act; as-Sa'di as upright men who testify to it explicitly. Ibn Kathir notes the other side: if the accuser does bring proof, the penalty is turned away from him. Al-Baghawi adds that if the accused admits it, or four witnesses testify, the accuser's penalty falls away, because it is the penalty for a lie, and his truthfulness has now been established.",
+            "bn": "এরপর শর্ত: সুম্মা লাম ইয়া'তূ বিআরবাআতি শুহাদা, তারপর তারা চারজন সাক্ষী আনতে পারে না। তাবারীর বর্ণনায়, চারজন ন্যায়পরায়ণ সাক্ষী, যারা সাক্ষ্য দেবে যে কাজটা তারা নিজের চোখে দেখেছে। সা'দীর ভাষায়, ন্যায়পরায়ণ পুরুষ, যারা স্পষ্ট ভাষায় সাক্ষ্য দেবে। ইবন কাসীর উল্টো দিকটাও বলেন। অভিযোগকারী প্রমাণ হাজির করতে পারলে শাস্তি তার উপর থেকে সরে যায়। বাগাভী যোগ করেন, অভিযুক্ত নিজে স্বীকার করলে বা চারজন সাক্ষ্য দিলে অভিযোগকারীর শাস্তি বাতিল হয়ে যায়। কারণ শাস্তিটা ছিল মিথ্যা অপবাদের, আর এখন তার সত্যবাদিতা প্রমাণিত।"
+          },
+          {
+            "en": "Why four, when two witnesses settle most claims? Al-Qurtubi answers in one line: of all rights, zina alone requires four witnesses, out of mercy to His servants and as a covering for them. Ma'arif al-Qur'an draws out the practical effect. A man will risk this charge only when he has seen the act himself and is sure that three other honest men saw it too and will testify, since otherwise he alone faces eighty lashes. Al-Qurtubi also relays a case in which 'Umar (RA) flogged three witnesses when the fourth held back.",
+            "bn": "বেশিরভাগ দাবি মীমাংসায় দুজন সাক্ষীই যথেষ্ট, তাহলে এখানে চারজন কেন? কুরতুবী এক বাক্যে উত্তর দেন। সব হকের মধ্যে কেবল ব্যভিচারেই চারজন সাক্ষী লাগে, বান্দাদের প্রতি রহমত হিসেবে, আর তাদের দোষ ঢেকে রাখার জন্য। মাআরিফুল কুরআন এর বাস্তব ফলটা দেখায়। কেউ এ অভিযোগের ঝুঁকি নেবে কেবল তখনই, যখন সে নিজে কাজটা দেখেছে এবং নিশ্চিত যে আরও তিনজন সৎ মানুষও দেখেছে আর সাক্ষ্য দেবে। নইলে আশি বেত্রাঘাত তাকে একাই খেতে হবে। কুরতুবী উমর (রাঃ)-এর একটি ঘটনাও উল্লেখ করেন, যেখানে চতুর্থজন পিছিয়ে যাওয়ায় তিনি বাকি তিন সাক্ষীকে বেত্রাঘাত করেছিলেন।"
+          },
+          {
+            "en": "Does this leave wrongdoing unpunished? Ma'arif al-Qur'an raises the objection and answers it. The four-witness condition belongs only to the fixed penalty for zina. Conduct short of it, such as an unrelated man and woman seen together in a compromising state, can be testified to without that condition, and the judge may punish it at his discretion. A lone eyewitness, it says, need not testify to zina itself, but may testify to what he saw of that conduct, and the judge can act once it is established.",
+            "bn": "তাহলে কি অন্যায়কারীরা পার পেয়ে যাবে? মাআরিফুল কুরআন প্রশ্নটা তুলে নিজেই জবাব দেয়। চার সাক্ষীর শর্ত শুধু ব্যভিচারের নির্ধারিত শাস্তির জন্য। এর চেয়ে নিচের আচরণ, যেমন দুজন গাইরে মাহরাম নারী-পুরুষকে আপত্তিকর অবস্থায় দেখা গেলে, সে বিষয়ে সাক্ষ্য দিতে এই শর্ত নেই। বিচারক নিজের বিবেচনায় তার শাস্তি দিতে পারেন। একা কোনো প্রত্যক্ষদর্শী, মাআরিফের ভাষায়, ব্যভিচারের সাক্ষ্য দিতে বাধ্য নয়। তবে ওই আচরণের যা সে দেখেছে, সেটুকুর সাক্ষ্য দিতে পারে, আর তা প্রমাণিত হলে বিচারক ব্যবস্থা নিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Rulings on the Accuser",
+          "bn": "অপবাদদাতার উপর তিন বিধান"
+        },
+        "p": [
+          {
+            "en": "Fa-jliduhum thamanina jaldatan: lash them eighty lashes. Ibn Kathir counts three rulings that fall on an accuser who brings no proof. He is lashed eighty times; his testimony is rejected for good; and he becomes a fasiq, not upright, 'neither with Allah nor with people'. Al-Qurtubi defines jald as striking, a word tied to the skin, jild. As-Sa'di describes the whip: a middling whip, which hurts but is not pushed to the point of ruin, 'because the aim is discipline, not destruction'.",
+            "bn": "ফাজলিদূহুম সামানীনা জালদাতান: তাদের আশিটি বেত্রাঘাত কর। প্রমাণ আনতে না পারা অভিযোগকারীর উপর ইবন কাসীর তিনটি বিধান গোনেন। তাকে আশিটি বেত্রাঘাত করা হবে। তার সাক্ষ্য চিরকালের জন্য প্রত্যাখ্যাত হবে। আর সে হয়ে যাবে ফাসিক, ন্যায়পরায়ণ নয়, 'না আল্লাহর কাছে, না মানুষের কাছে'। কুরতুবী জালদের অর্থ বলেন আঘাত করা, শব্দটা জড়িয়ে আছে চামড়ার সঙ্গে, যার আরবি জিল্দ। চাবুকটা কেমন হবে, সা'দী তা বলেন: মাঝারি ধরনের, যাতে ব্যথা লাগে, কিন্তু এত বাড়াবাড়ি নয় যে মানুষটা শেষ হয়ে যায়। কারণ 'উদ্দেশ্য শিক্ষা দেওয়া, ধ্বংস করা নয়'।"
+          },
+          {
+            "en": "The lashes end, but the second ruling outlasts them. Wa la taqbalu lahum shahadatan abada: and do not accept from them any testimony, ever. Al-Qurtubi says 'ever' spans the length of their lives. As-Sa'di calls it a further punishment: the accuser's testimony is not accepted even after he has been flogged, 'until he repents, as will come'. A man who spent his word on an unproven charge has lost what made his word worth hearing.",
+            "bn": "বেত্রাঘাত একসময় শেষ হয়, কিন্তু দ্বিতীয় বিধানটা তার চেয়ে বেশি দিন টিকে থাকে। ওয়া লা তাকবালূ লাহুম শাহাদাতান আবাদা: আর তাদের কোনো সাক্ষ্য কখনো গ্রহণ কর না। কুরতুবী বলেন, 'কখনো' মানে তাদের গোটা জীবনকাল। সা'দী একে বলেন আরেকটি শাস্তি। বেত্রাঘাত খাওয়ার পরও অপবাদদাতার সাক্ষ্য গ্রহণ করা হবে না, 'যতক্ষণ না সে তওবা করে, যেমনটা সামনে আসছে'। যে মানুষ প্রমাণহীন অভিযোগে নিজের কথার দাম খরচ করে ফেলেছে, তার কথা শোনার কারণটাই সে হারিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Repentance Restores",
+          "bn": "তওবা যা ফিরিয়ে দেয়"
+        },
+        "p": [
+          {
+            "en": "The next verse carries the exception: 'Except for those who repent thereafter and reform, for indeed, Allah is Forgiving and Merciful' (24:5). Ibn Kathir, in the abridged English, says it bears on the second and third rulings, not the first. The flogging has been carried out whether he repents or persists, and scholars agree no further punishment follows. Ma'arif al-Qur'an adds a point it calls the consensus of the Ummah: his testimony stays closed until he repents sincerely and the person he accused forgives him.",
+            "bn": "ব্যতিক্রমটা এসেছে পরের আয়াতে: 'অবশ্য এরপর যদি তারা তাওবাহ করে ও সংশোধিত হয়, কেননা আল্লাহ বড়ই ক্ষমাশীল, অতি দয়ালু' (২৪:৫)। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, এ ব্যতিক্রম দ্বিতীয় ও তৃতীয় বিধানের বেলায়, প্রথমটির বেলায় নয়। সে তওবা করুক বা গোঁ ধরে থাকুক, বেত্রাঘাত তো হয়েই গেছে। এরপর আর কোনো শাস্তি নেই, এ নিয়ে আলেমরা একমত। মাআরিফুল কুরআন আরেকটি কথা যোগ করে, যাকে সে উম্মাহর ইজমা বলে। খাঁটি তওবা না করা পর্যন্ত, আর যাকে অপবাদ দিয়েছে সে মাফ না করা পর্যন্ত, তার সাক্ষ্য বন্ধই থাকবে।"
+          },
+          {
+            "en": "Beyond that, the scholars part ways, and the difference should be left standing. Ibn Kathir reports that Sa'id ibn al-Musayyib, the leader of the Tabi'in, and a group of the Salaf held that his testimony is accepted once he repents, and he is no longer called a fasiq. Ash-Sha'bi and ad-Dahhak held that it is not accepted even after repentance unless he admits that what he said was false. Ma'arif al-Qur'an reports that for the Hanafis his testimony is never accepted, even after he seeks pardon; only his sin is forgiven.",
+            "bn": "এর পরে আলেমদের পথ আলাদা হয়ে গেছে, আর মতভেদটা মতভেদ হিসেবেই থাকা উচিত। ইবন কাসীর জানান, তাবিঈদের নেতা সাঈদ ইবনুল মুসাইয়িব এবং সালাফের একদলের মতে তওবা করলে তার সাক্ষ্য গ্রহণযোগ্য, তাকে আর ফাসিক বলা হবে না। শা'বী ও দাহহাকের মতে তওবার পরও তার সাক্ষ্য গ্রহণ করা হবে না, যতক্ষণ না সে নিজে স্বীকার করে যে তার কথা মিথ্যা ছিল। মাআরিফুল কুরআন জানায়, হানাফীদের মতে মাফ চাওয়ার পরও তার সাক্ষ্য কখনো গ্রহণ করা হবে না। শুধু তার গুনাহ মাফ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah's Right or the Accused's",
+          "bn": "আল্লাহর হক, নাকি অভিযুক্তের"
+        },
+        "p": [
+          {
+            "en": "A second question runs beneath the verse: is the penalty for slander the right of Allah, or the right of the person accused? Al-Qurtubi sets out the positions. Abu Hanifa held it is Allah's right; Malik and ash-Shafi'i, the right of the person accused; some later scholars, that it carries something of both. The difference, he explains, is practical. If it is Allah's right, the ruler applies it once the case reaches him, even if the accused does not ask, and the slanderer's repentance avails him between himself and Allah.",
+            "bn": "আয়াতের নিচে আরেকটি প্রশ্ন চলে: অপবাদের শাস্তি কি আল্লাহর হক, নাকি যাকে অপবাদ দেওয়া হলো তার হক? কুরতুবী মতগুলো সাজিয়ে দেন। আবু হানীফার মতে এটা আল্লাহর হক। মালিক ও শাফিঈর মতে অভিযুক্ত মানুষটির হক। পরবর্তী যুগের কিছু আলেমের মতে এতে দুটোরই অংশ আছে। কুরতুবী বুঝিয়ে দেন, মতভেদটা নিছক তাত্ত্বিক নয়। যদি এটা আল্লাহর হক হয়, তবে বিষয়টা শাসকের কাছে পৌঁছালে তিনি শাস্তি কার্যকর করবেন, অভিযুক্ত দাবি না করলেও। আর অপবাদদাতার তওবা তার ও আল্লাহর মাঝে কাজে আসবে।"
+          },
+          {
+            "en": "If it is a human right, the ruler applies it only when the accused demands it, it lapses if the accused forgives, and the slanderer's repentance does not avail him until the person he wronged releases him. Ma'arif al-Qur'an states the ruling as the accused's right, carried out only on that person's demand, and sets it against the penalty for zina, which it calls purely a right of Allah. We leave the positions as the sources give them, without choosing between them.",
+            "bn": "আর যদি এটা মানুষের হক হয়, তবে অভিযুক্ত দাবি করলেই কেবল শাসক তা কার্যকর করবেন, অভিযুক্ত মাফ করে দিলে শাস্তি বাতিল হবে, আর যার উপর জুলুম করেছে সে দায়মুক্ত না করা পর্যন্ত অপবাদদাতার তওবা কাজে আসবে না। মাআরিফুল কুরআন বিধানটি বলে অভিযুক্তের হক হিসেবে, যা কার্যকর হয় কেবল তার দাবিতে। আর একে আলাদা করে ব্যভিচারের শাস্তি থেকে, যাকে সে বলে খাঁটি আল্লাহর হক। আমরা মতগুলো সূত্রে যেভাবে আছে সেভাবেই রেখে দিচ্ছি, কোনোটি বেছে নিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Flogged on the Last Day",
+          "bn": "কিয়ামতের দিনের বেত্রাঘাত"
+        },
+        "p": [
+          {
+            "en": "One hadith comes with the verse in al-Qurtubi, though not as its occasion. He notes the scholars' agreement that a free man is not flogged in this world for slandering his slave, because of the gap in their standing, and cites the Prophet ﷺ through al-Bukhari and Muslim. Al-Bukhari's wording reads: \"Narrated Abu Huraira: I heard Abu-l-Qasim (the Prophet) saying, 'If somebody slanders his slave and the slave is free from what he says, he will be flogged on the Day of Resurrection unless the slave is really as he has described him.'\" (Sahih al-Bukhari 6858).",
+            "bn": "কুরতুবীর আলোচনায় এ আয়াতের সঙ্গে একটি হাদীস এসেছে, তবে নাযিলের উপলক্ষ হিসেবে নয়। তিনি জানান, আলেমরা একমত যে নিজের দাসকে অপবাদ দেওয়ার জন্য স্বাধীন মানুষকে দুনিয়াতে বেত্রাঘাত করা হয় না, কারণ দুজনের মর্যাদায় ফারাক আছে। এরপর তিনি বুখারী ও মুসলিমের সূত্রে নবী ﷺ-এর কথা আনেন। বুখারীর ভাষ্য: আবু হুরায়রা (রাঃ) বলেন, আমি আবুল কাসিম (নবী ﷺ)-কে বলতে শুনেছি, 'কেউ যদি তার দাসকে অপবাদ দেয়, অথচ দাস তার কথা থেকে নির্দোষ, তবে কিয়ামতের দিন তাকে বেত্রাঘাত করা হবে, যদি না দাসটি সত্যিই তেমন হয় যেমন সে বলেছে।' (সহীহ বুখারী ৬৮৫৮; আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The scholars al-Qurtubi quotes explain why the penalty waits for the Hereafter. There, ownership ends; the noble and the lowly, the free and the slave, stand equal, and no one has merit except by taqwa. So people are made equal in penalties and in sanctity, and each is given his due from the other, unless the wronged person forgives. The honour of the weakest person in a household is not cheaper than anyone else's. If no court in this world reaches the slanderer, the account is only postponed.",
+            "bn": "শাস্তিটা কেন আখিরাতের জন্য তোলা থাকে, কুরতুবীর উদ্ধৃত আলেমরা তা ব্যাখ্যা করেন। সেখানে মালিকানা আর থাকে না। সম্মানী আর সাধারণ, স্বাধীন আর দাস সবাই সমান, তাকওয়া ছাড়া কারও কোনো শ্রেষ্ঠত্ব নেই। তাই সেদিন শাস্তি আর মর্যাদায় সবাই সমান হয়ে যায়। প্রত্যেকে অন্যের কাছ থেকে নিজের পাওনা বুঝে পায়, যদি না মজলুম জালিমকে মাফ করে দেয়। ঘরের সবচেয়ে দুর্বল মানুষটির সম্মানও কারও চেয়ে সস্তা নয়। দুনিয়ার কোনো আদালত যদি অপবাদদাতাকে নাগাল না-ও পায়, হিসাবটা শুধু পিছিয়ে যায়, মুছে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fasiq, and Never a Weapon",
+          "bn": "ফাসিক, তবু হাতিয়ার নয়"
+        },
+        "p": [
+          {
+            "en": "Wa ula'ika humu l-fasiqun: and those are the defiantly disobedient. At-Tabari explains them as those who opposed Allah's command and left His obedience, and reports Ibn Zayd's gloss, 'the liars'. As-Sa'di says why the word fits: their harm has grown great, for they violated what Allah made sacred, violated a brother's honour, set people talking about what they said, broke the brotherhood Allah tied among the believers, and showed love for indecency spreading among them. This, he says, proves that slander is among the major sins.",
+            "bn": "ওয়া উলাইকা হুমুল ফাসিকূন: আর এরাই নাফরমান। তাবারীর ব্যাখ্যায়, যারা আল্লাহর আদেশের বিরুদ্ধে গেছে আর তাঁর আনুগত্য থেকে বেরিয়ে গেছে। তিনি ইবন যায়দের ব্যাখ্যাও আনেন: 'মিথ্যাবাদীরা'। শব্দটা কেন খাটে, সা'দী তা বলেন। এদের অনিষ্ট অনেক বেড়ে গেছে। এরা আল্লাহর হারাম করা সীমা লঙ্ঘন করেছে, ভাইয়ের সম্মান লুট করেছে, নিজের বলা কথা নিয়ে মানুষকে মুখ খোলার সুযোগ করে দিয়েছে, ঈমানদারদের মধ্যে আল্লাহর বাঁধা ভ্রাতৃত্ব ভেঙেছে, আর ঈমানদারদের মধ্যে অশ্লীলতা ছড়িয়ে পড়ুক, এমন চাওয়া দেখিয়েছে। তাঁর মতে এটাই প্রমাণ যে অপবাদ কবিরা গুনাহ।"
+          },
+          {
+            "en": "Two things need saying plainly. The verse is about the slanderer. The person accused is its victim, not its subject, and nothing in it casts the least doubt on those it protects. Nor does it hand anyone a private warrant: the lashes are a court's penalty, which the sources place with the ruler and with lawful proof, never with a crowd or an angry relative. It licenses nothing against any living person. It asks each reader to guard others' honour as Allah has guarded it. The surah returns to the slanderers in 24:23.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। আয়াতটি অপবাদদাতাকে নিয়ে। যাকে অপবাদ দেওয়া হলো সে এর শিকার, এর আলোচ্য বিষয় নয়। আয়াত যাদের রক্ষা করে, তাদের উপর বিন্দুমাত্র সন্দেহও এটা ফেলে না। আবার কারও হাতে ব্যক্তিগত শাস্তির অনুমতিও এটা তুলে দেয় না। বেত্রাঘাত আদালতের শাস্তি। সূত্রগুলো তা রেখেছে শাসক আর বৈধ প্রমাণের হাতে, কোনো জনতা বা রাগী আত্মীয়ের হাতে নয়। জীবিত কোনো মানুষের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এটা বরং প্রত্যেক পাঠককে বলে, আল্লাহ যেভাবে মানুষের সম্মান পাহারা দিয়েছেন, আপনিও সেভাবে পাহারা দিন। সূরাটি অপবাদদাতাদের প্রসঙ্গে আবার ফিরবে ২৪:২৩ আয়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "24:6": {
     "sections": [
       {

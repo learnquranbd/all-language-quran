@@ -49371,6 +49371,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wait for a crisis to cry out to God; turn to Him earnestly while life is easy, because a plea held back until the blow falls may come too late.",
     "lessonBn": "আল্লাহকে ডাকতে সংকটের অপেক্ষা করবেন না। জীবন যখন সহজ, তখনই আন্তরিকভাবে তাঁর দিকে ফিরুন, কারণ আঘাত আসা পর্যন্ত জমিয়ে রাখা ফরিয়াদ হয়তো বড্ড দেরিতে পৌঁছাবে।"
+  },
+  "24:4": {
+    "reflectionEn": "A word takes a second to say, and it can follow a person for the rest of their life. This verse answers that by placing the weight on the speaker, not on the one spoken about. Whoever accuses a chaste person of indecency and cannot bring four witnesses is to be lashed eighty times, his testimony is never again to be accepted, and Allah names such people the defiantly disobedient. The accused is not asked to prove anything. So before I pass on a charge, even as a rumour or a knowing smile, do I hold what Allah demands of it? Or am I borrowing someone's ruin to fill a conversation?",
+    "reflectionBn": "একটা কথা বলতে এক মুহূর্ত লাগে, অথচ সেই কথা একজন মানুষের পিছু নিতে পারে সারা জীবন। এ আয়াত তার জবাব দেয় বোঝাটা বক্তার কাঁধে চাপিয়ে, যার সম্পর্কে বলা হলো তার কাঁধে নয়। কেউ যদি কোনো সচ্চরিত্র মানুষের বিরুদ্ধে অশ্লীলতার অভিযোগ তোলে আর চারজন সাক্ষী আনতে না পারে, তাকে আশিটি বেত্রাঘাত করতে হবে, তার সাক্ষ্য আর কখনো গ্রহণ করা যাবে না, আর আল্লাহ এমন লোকদের নাম দিয়েছেন নাফরমান। অভিযুক্তকে কিছুই প্রমাণ করতে বলা হয়নি। তাহলে কোনো অভিযোগ আরেকজনের কানে তোলার আগে, হোক তা গুজব কিংবা অর্থপূর্ণ একটা হাসি, আমার হাতে কি সেই প্রমাণ আছে যা আল্লাহ চেয়েছেন? নাকি আড্ডা জমাতে আমি অন্য কারও সর্বনাশ ধার করে আনছি?",
+    "pointsEn": [
+      "Is there anything I have said or repeated about someone's private life that I could not prove if I were asked to?",
+      "When I hear a charge against someone, do I first ask the one making it for proof, or do I expect the accused to clear themselves?",
+      "Do I treat a joke or a hint about a person's chastity as lighter than a plain accusation, when it can wound them just the same?",
+      "What is my word worth to the people around me, and have I spent any of it on talk I could not stand behind?",
+      "Whose name have I harmed, and what would it take to put right what I said, with them and with Allah?"
+    ],
+    "pointsBn": [
+      "কারও ব্যক্তিগত জীবন নিয়ে আমি কি এমন কিছু বলেছি বা ছড়িয়েছি, যা কেউ প্রমাণ চাইলে আমি দেখাতে পারতাম না?",
+      "কারও বিরুদ্ধে অভিযোগ শুনলে আমি কি আগে অভিযোগকারীর কাছে প্রমাণ চাই, নাকি অভিযুক্তের কাছেই আশা করি সে নিজেকে নির্দোষ প্রমাণ করুক?",
+      "কারও চরিত্র নিয়ে ঠাট্টা বা ইঙ্গিতকে কি আমি সরাসরি অভিযোগের চেয়ে হালকা ভাবি, অথচ তাতেও তো মানুষটা একইভাবে আঘাত পেতে পারে?",
+      "আমার চারপাশের মানুষের কাছে আমার কথার দাম কতটুকু? যে কথার দায় আমি নিতে পারি না, তার পেছনে কি সেই দামের কিছুটা খরচ করে ফেলেছি?",
+      "আমি কার সুনামে আঘাত করেছি? যা বলেছি তা শুধরে নিতে তার কাছে আর আল্লাহর কাছে আমাকে কী করতে হবে?"
+    ],
+    "lessonEn": "Never voice a charge against anyone's chastity that you cannot prove; the burden lies on the one who speaks, and an unproven accusation is itself a grave sin.",
+    "lessonBn": "কারও চরিত্রের বিরুদ্ধে এমন অভিযোগ কখনো মুখে আনবেন না যা প্রমাণ করতে পারবেন না। প্রমাণের দায় যে বলে তার, আর প্রমাণহীন অভিযোগ নিজেই এক কবিরা গুনাহ।"
   }
 };
 
