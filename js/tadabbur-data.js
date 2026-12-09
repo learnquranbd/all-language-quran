@@ -50251,6 +50251,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When pressure asks you to fall silent about a wrong, say plainly where you stand, aim your words at the deed, and leave the outcome to Allah.",
     "lessonBn": "চাপ যখন কোনো অন্যায় নিয়ে আপনাকে চুপ করিয়ে দিতে চায়, নিজের অবস্থান সোজাসুজি জানিয়ে দিন, কথার লক্ষ্য রাখুন কাজটার দিকে, আর ফলাফল ছেড়ে দিন আল্লাহর হাতে।"
+  },
+  "26:158": {
+    "reflectionEn": "Two verses earlier Salih warned his people: do not touch her with harm, lest the punishment of a terrible day seize you. Now the warning's own words come back as news: so the punishment seized them. The ruin takes two Arabic words. The rest of the verse turns to the listener: in that is a sign, yet most of them were not believers. Most, not all. A few believed and were saved, and the story was kept for whoever would take heed. A warning is the same event seen before it happens, while there is still time to change how it ends. Which warnings am I treating as mere words, and which of the two groups is my life leading me toward?",
+    "reflectionBn": "দুই আয়াত আগে সালিহ (আঃ) তাঁর কওমকে সাবধান করেছিলেন: অনিষ্টের উদ্দেশ্যে উটনিটিকে ছুঁয়ো না, নইলে মহা দিবসের আযাব তোমাদের পাকড়াও করবে। এবার সাবধানবাণীর সেই শব্দগুলোই ফিরে এল খবর হয়ে: অতঃপর আযাব তাদের পাকড়াও করল। গোটা ধ্বংসের কথা আরবিতে মাত্র দুটি শব্দে। আয়াতের বাকিটা তাকায় শ্রোতার দিকে: এতে অবশ্যই নিদর্শন আছে, তবু তাদের অধিকাংশই ঈমান আনেনি। অধিকাংশ, সবাই নয়। অল্প কিছু মানুষ ঈমান এনে বেঁচে গিয়েছিল, আর কাহিনিটা রেখে দেওয়া হল তাদের জন্য, যারা শিক্ষা নিতে চায়। সতর্কবাণী মানে ঘটনাটাকেই ঘটার আগে দেখে ফেলা, যখন শেষটা বদলানোর সময় তখনো হাতে আছে। কোন সতর্কবাণীকে আমি নিছক কথা ভেবে পাশ কাটাচ্ছি? আর আমার জীবন আমাকে কোন দলের দিকে নিয়ে চলেছে?",
+    "pointsEn": [
+      "Which warning have I heard so often that it now sounds like words rather than news of something coming?",
+      "When I read of a people destroyed, do I look for the lesson meant for me, or only at how their story ended?",
+      "Most did not believe, yet some did. Am I letting what most people around me do decide which group I belong to?",
+      "When disaster strikes others today, do I answer with help and prayer, or do I catch myself passing a verdict that belongs to Allah alone?",
+      "What one concrete change would show that I have taken heed this week, rather than only agreeing that the story is a sign?"
+    ],
+    "pointsBn": [
+      "কোন সতর্কবাণী এত বার শুনেছি যে এখন তা আর আসন্ন কিছুর খবর মনে হয় না, শুধু কথা মনে হয়?",
+      "কোনো ধ্বংস হয়ে যাওয়া জাতির কথা পড়লে আমি কি নিজের জন্য শিক্ষাটা খুঁজি, নাকি শুধু দেখি তাদের কাহিনি কীভাবে শেষ হল?",
+      "অধিকাংশ ঈমান আনেনি, তবু কেউ কেউ এনেছিল। আমি কোন দলে থাকব, তা কি আশপাশের বেশির ভাগ মানুষের চালচলনকে ঠিক করে দিতে দিচ্ছি?",
+      "আজ অন্যের উপর বিপদ নেমে এলে আমি কি সাহায্য আর দোয়া নিয়ে এগিয়ে যাই, নাকি মনের অজান্তে এমন রায় দিয়ে বসি, যা দেওয়ার অধিকার কেবল আল্লাহর?",
+      "এ সপ্তাহে কোন একটা বাস্তব পরিবর্তন প্রমাণ করবে যে আমি সত্যিই শিক্ষা নিয়েছি, শুধু মেনে নিইনি যে কাহিনিটা একটা নিদর্শন?"
+    ],
+    "lessonEn": "A warning is the punishment's own words spoken in advance. Take heed while it is still a warning, and do not let what most people do decide whether you believe.",
+    "lessonBn": "সতর্কবাণী মানে আযাবেরই কথা, আগেভাগে বলে রাখা। সতর্কবাণী থাকতে থাকতেই শিক্ষা নিন, আর বেশির ভাগ মানুষ কী করছে, তা দিয়ে নিজের ঈমানের ফয়সালা করবেন না।"
   }
 };
 

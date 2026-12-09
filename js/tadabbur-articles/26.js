@@ -10891,6 +10891,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:158": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Ruin Takes Two Words",
+          "bn": "ধ্বংসের খবর দুই শব্দে"
+        },
+        "p": [
+          {
+            "en": "Fa-akhadhahum al-'adhab, inna fi dhalika la-ayatan, wa-ma kana aktharuhum mu'minin: so the punishment seized them; indeed in that is a sign, yet most of them were not believers. The verse is ten Arabic words long. The end of Thamud, a people whose story has run since 26:141, takes the first two of them. The other eight turn away from the empty houses and toward whoever is listening: there is a sign here, and most of those who were shown it did not believe.",
+            "bn": "ফাআখাযাহুমুল আযাব, ইন্না ফী যালিকা লাআয়াহ, ওয়ামা কানা আকসারুহুম মুমিনীন: অতঃপর আযাব তাদের পাকড়াও করল; এতে অবশ্যই নিদর্শন আছে, তবু তাদের অধিকাংশই ঈমান আনেনি। পুরো আয়াতটি আরবিতে দশটি শব্দের। সামূদের কাহিনি চলছে ২৬:১৪১ থেকে, আর সেই জাতির পরিণতি বলা হল প্রথম দুটি শব্দেই। বাকি আটটি শব্দ শূন্য ঘরবাড়ি থেকে চোখ ফিরিয়ে তাকায় শ্রোতার দিকে। এখানে নিদর্শন আছে, আর যাদের তা দেখানো হয়েছিল, তাদের বেশির ভাগই ঈমান আনেনি।"
+          },
+          {
+            "en": "That proportion deserves a moment before anything else. The verse does not linger on how the end came, what it sounded like or how long it took; the commentators below supply that, and they do not agree. It spends almost nothing on the event and nearly all of its length on what the event means. A reader who comes away remembering only the catastrophe has kept the smaller part of the verse. The larger part is addressed to that reader, and it is about belief, not about ruin.",
+            "bn": "অনুপাতটা খেয়াল করার মতো। শেষটা কীভাবে এল, শুনতে কেমন ছিল, কতক্ষণ লাগল, এসব নিয়ে আয়াত থামে না। সে বিবরণ দেন পরের তাফসীরকারেরা, আর তাঁদের মধ্যেও মিল নেই। আয়াত ঘটনার পেছনে খরচ করে প্রায় কিছুই না, প্রায় পুরোটাই দেয় ঘটনার অর্থকে। যে পাঠক শুধু বিপর্যয়টুকু মনে রেখে উঠে যান, তিনি আয়াতের ছোট অংশটাই নিয়ে গেলেন। বড় অংশটা তাঁকেই উদ্দেশ করে বলা, আর তা ধ্বংস নিয়ে নয়, ঈমান নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Warning Returns as News",
+          "bn": "সাবধানবাণী ফিরল খবর হয়ে"
+        },
+        "p": [
+          {
+            "en": "Two verses earlier Salih (AS) had warned his people: wa-la tamassuha bi-su'in fa-ya'khudhakum 'adhabu yawmin 'azim, and do not touch her with harm, lest the punishment of a terrible day seize you (26:156). The verse just before this reports that they hamstrung her (26:157). Now the warning's own verb and noun come back as a report. Ya'khudhakum, it will seize you, has become akhadhahum, it seized them. The punishment of a terrible day, without the article, has become al-'adhab, the punishment, with it.",
+            "bn": "দুই আয়াত আগে সালিহ (আঃ) তাঁর কওমকে সাবধান করেছিলেন: ওয়ালা তামাসসূহা বিসূইন ফাইয়াখুযাকুম আযাবু ইয়াওমিন আযীম, অনিষ্টের উদ্দেশ্যে তাকে ছুঁয়ো না, নইলে মহা দিবসের আযাব তোমাদের পাকড়াও করবে (২৬:১৫৬)। ঠিক আগের আয়াত জানায়, তারা উটনিটিকে বধ করেছিল (২৬:১৫৭)। এবার সতর্কবাণীর সেই ক্রিয়া আর সেই বিশেষ্যই ফিরে আসে খবর হয়ে। ইয়াখুযাকুম, তোমাদের পাকড়াও করবে, হয়ে গেল আখাযাহুম, তাদের পাকড়াও করল। আর আরবিতে নির্দিষ্টতাসূচক আল ছাড়া বলা মহা দিবসের আযাব এখন হয়ে গেল আল-আযাব, সেই আযাব।"
+          },
+          {
+            "en": "At-Tabari reads the word that way. He glosses it as the punishment of Allah which Salih had threatened them with, and adds that it destroyed them. The Muyassar says nearly the same: the punishment of Allah which Salih (AS) had threatened them with came down on them and destroyed them. Neither, in the text fetched for this verse, says what form it took. For both, what matters first is that it was the punishment already named. Nothing fell on Thamud that they had not been told of in words, while there was still time to heed them.",
+            "bn": "তাবারী শব্দটি এভাবেই পড়েন। তাঁর ব্যাখ্যায় এ হল আল্লাহর সেই আযাব, যার ভয় সালিহ তাদের দেখিয়েছিলেন, আর সে আযাব তাদের ধ্বংস করে দিল। মুয়াসসারের কথাও প্রায় এক: সালিহ (আঃ) যে আযাবের হুমকি দিয়েছিলেন, আল্লাহর সেই আযাব তাদের উপর নেমে এল এবং তাদের ধ্বংস করল। এ আয়াতের জন্য সংগৃহীত পাঠে তাঁদের কেউই বলেন না আযাবের রূপ কী ছিল। দুজনের কাছেই প্রথম কথা হল, এ সেই আযাব, যার নাম আগেই নেওয়া হয়েছিল। সামূদের উপর এমন কিছু নামেনি, যার কথা তাদের আগেই স্পষ্ট ভাষায় জানিয়ে দেওয়া হয়নি। আর জানানো হয়েছিল এমন সময়ে, যখন মেনে নেওয়ার সুযোগ তখনো ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground Shaken, Hearts Dislodged",
+          "bn": "কাঁপল মাটি, উপড়ে গেল হৃদয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does describe it. In his Arabic commentary their land was shaken with a violent quake, and a mighty sayha, a shout or cry, came on them and tore the hearts from their places. There came on them what they had never reckoned with, and they lay fallen, jathimin, in their dwellings. His abridged English commentary on the passage has the same: their land was shaken by a strong earthquake, and there came to them \"an overwhelming Sayhah (shout) which took their hearts from their places,\" and they were left lying prostrate in their homes.",
+            "bn": "ইবন কাসীর অবশ্য বিবরণ দেন। তাঁর আরবি তাফসীরে আছে, তাদের ভূমি প্রচণ্ড ভূমিকম্পে কেঁপে উঠল, আর এক বিকট সাইহা, মানে চিৎকার বা গর্জন, তাদের উপর এসে হৃদয়গুলোকে নিজের জায়গা থেকে উপড়ে ফেলল। তাদের উপর এমন কিছু এল, যা তারা কখনো হিসাবেই ধরেনি, আর তারা নিজেদের ঘরে জাসিমীন হয়ে, মুখ থুবড়ে পড়ে রইল। পুরো অংশের উপর তাঁর সংক্ষিপ্ত ইংরেজি তাফসীরেও একই কথা: তাদের ভূমি তীব্র ভূমিকম্পে কেঁপে উঠল, এল এক প্রবল সাইহা, যা তাদের হৃদয়কে স্থানচ্যুত করল, আর তারা নিজেদের ঘরে উপুড় হয়ে পড়ে রইল।"
+          },
+          {
+            "en": "As-Sa'di names one thing only. The punishment, he says, was a sayha that came down on them and destroyed them, ajma'in, every one of them. He mentions no quake. The two accounts are kept apart here: Ibn Kathir has the earth shaken and a cry that tore out hearts; as-Sa'di has the cry alone. Neither, in the text fetched for this verse, argues against the other, and this article does not fit them into one sequence. It reports each as its author gave it.",
+            "bn": "সা'দী একটিমাত্র জিনিসের নাম নেন। তাঁর ভাষায় আযাবটি ছিল এক সাইহা, যা তাদের উপর নেমে এসে আজমাঈন, অর্থাৎ সবাইকে, ধ্বংস করে দিল। ভূমিকম্পের কথা তিনি বলেন না। দুটি বিবরণ এখানে আলাদা রাখা হল। ইবন কাসীরের কাছে মাটি কেঁপেছিল, আর এক গর্জন হৃদয় উপড়ে নিয়েছিল; সা'দীর কাছে শুধু গর্জন। এ আয়াতের জন্য সংগৃহীত পাঠে তাঁদের কেউ অন্যজনের বিরুদ্ধে যুক্তি দেন না। এ লেখাও দুটিকে জোড়া লাগিয়ে একটি ধারাবাহিক ঘটনা বানায় না। যিনি যেভাবে বলেছেন, সেভাবেই তুলে ধরে।"
+          },
+          {
+            "en": "The other sources say nothing on the form. At-Tabari and the Muyassar, as above, call it the punishment Salih had threatened and leave it there. Al-Baghawi, under this verse, quotes it and adds no comment. Al-Qurtubi's note here passes over the punishment and goes straight to the refrain and to the count of believers, taken up below. The Ma'arif's commentary filed under this verse covers only 26:149, about the houses carved from the hills, and says nothing on 26:158.",
+            "bn": "বাকি সূত্রগুলো আযাবের রূপ নিয়ে কিছু বলে না। তাবারী আর মুয়াসসার, আগেই যেমন বলা হল, একে সালিহের দেওয়া হুমকির আযাব বলেই থেমে যান। বাগাভী এ আয়াতের নিচে শুধু আয়াতটি উদ্ধৃত করেন, কোনো মন্তব্য যোগ করেন না। কুরতুবীর টীকা এখানে আযাবের প্রসঙ্গ পার হয়ে সরাসরি চলে যায় ধুয়াটিতে আর ঈমানদারদের সংখ্যায়, যা নিচে আসছে। এ আয়াতের অধীনে রাখা মাআরিফুল কুরআনের আলোচনা কেবল ২৬:১৪৯ নিয়ে, পাহাড় কেটে বানানো ঘরের কথা; ২৬:১৫৮ নিয়ে তাতে কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thamud's End in Other Surahs",
+          "bn": "অন্য সূরায় সামূদের পরিণতি"
+        },
+        "p": [
+          {
+            "en": "The Qur'an tells this end in other surahs, with other nouns. In al-A'raf the rajfa, the quake, seized them, and they lay fallen in their home (7:78). In Hud the sayha seized those who did wrong, and they lay fallen in their homes (11:67). In al-Hijr the sayha seized them at daybreak (15:83). Fussilat names a sa'iqa, a thunderbolt of humiliating punishment (41:17), and adh-Dhariyat has the sa'iqa seize them while they looked on (51:44).",
+            "bn": "কুরআন অন্য সূরাগুলোতেও এই পরিণতির কথা বলে, ভিন্ন ভিন্ন শব্দে। সূরা আ'রাফে রাজফা, অর্থাৎ ভূমিকম্প, তাদের পাকড়াও করল, আর তারা নিজেদের ঘরে মুখ থুবড়ে পড়ে রইল (৭:৭৮)। সূরা হুদে যারা যুলম করেছিল, সাইহা তাদের পাকড়াও করল, আর তারা নিজ নিজ ঘরে মুখ থুবড়ে পড়ে রইল (১১:৬৭)। সূরা হিজরে ভোর হতেই সাইহা তাদের ধরে ফেলল (১৫:৮৩)। সূরা ফুসসিলাত বলে সাইকার কথা, লাঞ্ছনাকর আযাবের বজ্র (৪১:১৭)। আর সূরা যারিয়াতে বজ্র তাদের পাকড়াও করে তাদেরই চোখের সামনে (৫১:৪৪)।"
+          },
+          {
+            "en": "Al-Qamar says that one sayha was sent on them (54:31). Al-Haqqa says they were destroyed bi-t-taghiya, rendered in the translation used here as the overpowering blast (69:5). Ibn Kathir's closing words, fa-asbahu fi diyarihim jathimin, are the wording of Hud at 11:67, letter for letter; al-A'raf has the singular, fi darihim (7:78). His account names both things that those two surahs name, the quake and the cry; as-Sa'di names only the cry.",
+            "bn": "সূরা আল-কামার বলে, তাদের উপর একটিমাত্র সাইহা পাঠানো হয়েছিল (৫৪:৩১)। সূরা আল-হাক্কাহ বলে, তাদের ধ্বংস করা হয়েছিল বিত-তাগিয়া দিয়ে, যে শব্দকে এখানে ব্যবহৃত অনুবাদে বলা হয়েছে প্রবল বিস্ফোরণ (৬৯:৫)। ইবন কাসীরের শেষ কথাগুলো, ফাআসবাহূ ফী দিয়ারিহিম জাসিমীন, হুবহু সূরা হুদের ১১:৬৭ আয়াতের ভাষা। সূরা আ'রাফে আছে একবচনে, ফী দারিহিম (৭:৭৮)। ওই দুই সূরা যে দুটি জিনিসের নাম নেয়, ভূমিকম্প আর গর্জন, ইবন কাসীরের বিবরণে দুটিই আছে। সা'দী বলেন কেবল গর্জনের কথা।"
+          },
+          {
+            "en": "Here in ash-Shu'ara' the verse names none of them. It says al-'adhab and stops, and leaves the reader to meet the quake, the cry and the thunderbolt in their own surahs. Neither Ibn Kathir nor as-Sa'di explains, in the text fetched for this verse, how the thunderbolt or the single cry of those other surahs fits his account. This article sets the surahs and the commentators side by side and does not supply the join that none of them supplies here.",
+            "bn": "এখানে সূরা শুআরায় আয়াত এগুলোর কোনোটিরই নাম নেয় না। শুধু আল-আযাব বলে থেমে যায়, আর ভূমিকম্প, গর্জন ও বজ্রের সঙ্গে পাঠকের দেখা হওয়ার জন্য রেখে দেয় তাদের নিজ নিজ সূরা। এ আয়াতের জন্য সংগৃহীত পাঠে ইবন কাসীর বা সা'দী কেউই ব্যাখ্যা করেন না, অন্য সূরার বজ্র বা একটিমাত্র সাইহা তাঁর বিবরণের সঙ্গে কীভাবে মেলে। এ লেখা সূরাগুলো আর তাফসীরকারদের পাশাপাশি রাখে। তাঁদের কেউ এখানে যে জোড় দেননি, সেটা নিজে থেকে বসিয়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Sign Is For",
+          "bn": "নিদর্শনটি কার জন্য"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayatan: indeed in that is a sign. At-Tabari makes that the destruction of Thamud for what they did: hamstringing the she-camel of Allah and going against the command of Allah's prophet Salih. In it, he says, is an 'ibra, a lesson, for whoever takes heed of it, and he turns the sentence to the Prophet ﷺ: ya Muhammad, min qawmika, O Muhammad, of your people. On his reading the sign is pointed first at the Prophet's own people.",
+            "bn": "ইন্না ফী যালিকা লাআয়াহ: এতে অবশ্যই নিদর্শন আছে। তাবারীর মতে এখানে 'এতে' মানে সামূদের ধ্বংস, তাদের কৃতকর্মের কারণে: আল্লাহর উটনিকে বধ করা আর আল্লাহর নবী সালিহের আদেশের বিরোধিতা। তিনি বলেন, এতে আছে ইবরা, অর্থাৎ শিক্ষা, তার জন্য যে এ থেকে শিক্ষা নেয়। তারপর বাক্যটিকে তিনি ঘুরিয়ে দেন নবী ﷺ-এর দিকে: ইয়া মুহাম্মাদ, মিন কাওমিকা, হে মুহাম্মাদ, তোমার কওমের মধ্যে। তাঁর পাঠে নিদর্শনটি প্রথমে তাক করা নবীর নিজের কওমের দিকে।"
+          },
+          {
+            "en": "The Muyassar widens it: in the destruction of Thamud is a lesson for whoever takes heed of this end, al-masir. As-Sa'di makes the sign an argument. It is a sign, he says, of the truth of what Our messengers brought and the falsehood of what their opponents said. Each reading keeps in view something the others leave quieter. At-Tabari keeps the first hearers, the Muyassar the outcome itself, and as-Sa'di the dispute between a messenger and those who denied him. Al-Qurtubi, on the sign itself, only refers back to where he explained it earlier.",
+            "bn": "মুয়াসসার পরিসর বাড়িয়ে দেন: সামূদের ধ্বংসে শিক্ষা আছে তার জন্য, যে এই পরিণতি, আল-মাসীর, থেকে শিক্ষা নেয়। সা'দী নিদর্শনকে দেখেন যুক্তি হিসেবে। তাঁর ভাষায় এ নিদর্শন আমার রাসূলগণ যা এনেছেন তার সত্যতার, আর তাঁদের বিরোধীদের কথার অসারতার। প্রত্যেক পাঠ এমন কিছু সামনে রাখে, যা অন্যগুলোতে চাপা পড়ে থাকে। তাবারী চোখ রাখেন প্রথম শ্রোতাদের উপর, মুয়াসসার পরিণতির উপর, আর সা'দী একজন রাসূল ও তাঁকে অস্বীকারকারীদের বিরোধের উপর। কুরতুবী নিদর্শনের প্রসঙ্গে শুধু আগের ব্যাখ্যার দিকে ইঙ্গিত করেন।"
+          },
+          {
+            "en": "At-Tabari and the Muyassar share a condition: li-man i'tabara, for whoever takes heed. The ruin of Thamud is not a lesson on its own. It becomes one in a hearer who takes it as one. The same story, heard by someone who files it away as old history, teaches nothing at all. The verse calls it an aya, a sign, and a sign is only a sign to the one who reads what it points to and turns in that direction.",
+            "bn": "তাবারী আর মুয়াসসার একটি শর্তে এক: লিমান ই'তাবারা, যে শিক্ষা নেয় তার জন্য। সামূদের ধ্বংস আপনা থেকে শিক্ষা হয়ে যায় না। শিক্ষা হয় সেই শ্রোতার ভেতরে, যে একে শিক্ষা হিসেবে নেয়। একই কাহিনি যে শোনে পুরোনো ইতিহাস ভেবে তুলে রাখার জন্য, তাকে সে কিছুই শেখায় না। আয়াত একে বলে আয়াহ, নিদর্শন। আর নিদর্শন কেবল তার কাছেই নিদর্শন, যে দেখে সেটা কোন দিকে ইশারা করছে, আর সেদিকে ফেরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most of Them, Never All",
+          "bn": "অধিকাংশ, কখনো সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-ma kana aktharuhum mu'minin: and most of them were not believers. At-Tabari, who has just turned to the Prophet ﷺ and his people, writes the clause in another tense: wa-lan yu'mina aktharuhum fi sabiqi 'ilmi llah, and most of them will not believe, in Allah's prior knowledge. The verse's past, ma kana, becomes in his gloss a future, lan yu'mina, and the people last named in his sentence are the Prophet's own. He says no more than that under this verse, and this article adds nothing to it.",
+            "bn": "ওয়ামা কানা আকসারুহুম মুমিনীন: আর তাদের অধিকাংশই ঈমানদার ছিল না। তাবারী ঠিক আগেই নবী ﷺ ও তাঁর কওমের দিকে ফিরেছেন। এবার তিনি বাক্যটি লেখেন অন্য কালে: ওয়ালান ইউমিনা আকসারুহুম ফী সাবিকি ইলমিল্লাহ, আল্লাহর পূর্বজ্ঞানে তাদের অধিকাংশ ঈমান আনবে না। আয়াতের অতীত কাল, মা কানা, তাঁর ব্যাখ্যায় হয়ে যায় ভবিষ্যৎ, লান ইউমিনা। আর তাঁর বাক্যে সবশেষে যাদের কথা এসেছে, তারা নবীরই কওম। এ আয়াতের নিচে তিনি এর বেশি কিছু বলেন না, এ লেখাও এর সঙ্গে কিছু যোগ করে না।"
+          },
+          {
+            "en": "Other sources read most of them as Thamud. Ibn Kathir's abridged English, telling how the she-camel came, says: \"So some of them believed, but most of them disbelieved.\" He writes that while telling the story, not as a gloss on this clause, but it applies the same words to Thamud themselves. The Qur'an says the same elsewhere: when Our command came, We saved Salih and those who believed with him, by mercy from Us (11:66). Aktharuhum, most of them, is not kulluhum, all of them. The refrain counts a majority and leaves room for the few.",
+            "bn": "অন্য সূত্রগুলো 'তাদের অধিকাংশ' বলতে সামূদকেই বোঝে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর উটনির আগমনের কাহিনি বলতে গিয়ে লেখে: তাদের কেউ কেউ ঈমান আনল, কিন্তু অধিকাংশই কুফরি করল। কথাটা তিনি বলেছেন কাহিনি বর্ণনার মধ্যে, এ বাক্যের ব্যাখ্যা হিসেবে নয়। তবু একই কথা তিনি খাটিয়েছেন সামূদের উপরেই। কুরআনও অন্যত্র তা-ই বলে: যখন আমার হুকুম এল, আমি সালিহ আর তাঁর সঙ্গে যারা ঈমান এনেছিল তাদের আমার রহমতে বাঁচিয়ে দিলাম (১১:৬৬)। আকসারুহুম, তাদের অধিকাংশ, মানে কুল্লুহুম, তাদের সবাই, নয়। ধুয়াটি বেশির ভাগের হিসাব দেয়, আর অল্প কয়েকজনের জন্য জায়গা রেখে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi relays figures for that few, with no chain. It is said, he writes, that none believed in him from those nations except 2,800 men and women; it was also said they were 4,000. He then gives a report from Ka'b that Salih's people were 12,000 tribes of about 12,000 each, not counting women and children, with a larger figure still for 'Ad. He names no source beyond Ka'b and grades nothing. The figures are recorded here as his unsourced reports, and nothing in this article rests on them.",
+            "bn": "সেই অল্প কয়েকজনের সংখ্যা নিয়ে কুরতুবী কিছু বর্ণনা আনেন, কোনো সনদ ছাড়া। তিনি লেখেন, বলা হয়, ওই জাতিগুলোর মধ্যে কেবল ২,৮০০ নারী-পুরুষ তাঁর উপর ঈমান এনেছিল; আরও বলা হয়েছে, তারা ছিল ৪,০০০ জন। তারপর তিনি কা'ব থেকে একটি বর্ণনা দেন: সালিহের কওম ছিল ১২,০০০ গোত্র, প্রতিটি গোত্রে প্রায় ১২,০০০ জন, নারী ও শিশুদের বাদ দিয়ে। আদ জাতির জন্য তিনি দেন আরও বড় সংখ্যা। কা'বের নামের বাইরে তিনি কোনো সূত্র বলেন না, কোনো মানও নির্ধারণ করেন না। সংখ্যাগুলো এখানে রাখা হল তাঁর সূত্রহীন বর্ণনা হিসেবেই। এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tremor Passes No Sentence",
+          "bn": "ভূকম্পন কোনো রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes what the text describes: one people, Thamud, warned by a prophet who lived among them, given the sign they had asked for, who destroyed it and were destroyed. It licenses nothing against any living person or community. Because Ibn Kathir's account includes a quake, the point needs saying with more care, not less. No earthquake, storm or disaster of our own time may be read from this verse as Allah's verdict on the people it strikes.",
+            "bn": "কথাটা স্পষ্ট করে বলা দরকার। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: একটি জাতি, সামূদ, যাদের সাবধান করেছিলেন তাদেরই মধ্যে বাস করা একজন নবী। তারা নিজেরাই যে নিদর্শন চেয়েছিল, তা তাদের দেওয়া হয়েছিল। তারা সেটি ধ্বংস করল, আর নিজেরাও ধ্বংস হল। এ আয়াত কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। ইবন কাসীরের বিবরণে ভূমিকম্প আছে বলেই কথাটা আরও যত্ন করে বলতে হয়। আমাদের কালের কোনো ভূমিকম্প, ঝড় বা দুর্যোগকে এ আয়াত দিয়ে আক্রান্ত মানুষদের উপর আল্লাহর রায় বলে পড়া চলবে না।"
+          },
+          {
+            "en": "No one who dies under fallen walls today may be counted among those the punishment seized. What set Thamud's end apart was revelation: a messenger named the punishment in advance (26:156), and the Qur'an reports that it came. No reader holds that knowledge about the people of a shaken town now. With the survivors, a believer's work is digging, sheltering, giving and prayer, and judgment belongs to Allah alone. None of the commentaries fetched for this verse attaches a hadith to it, and none is used here.",
+            "bn": "আজ যে মানুষ ধসে পড়া দেয়ালের নিচে মারা যায়, তাকে কিছুতেই সেই লোকদের মধ্যে গোনা যাবে না, যাদের আযাব পাকড়াও করেছিল। সামূদের পরিণতিকে আলাদা করেছিল ওহী। একজন রাসূল আগেভাগেই আযাবের নাম বলে দিয়েছিলেন (২৬:১৫৬), আর কুরআন জানায় তা এসেছিল। কেঁপে ওঠা কোনো জনপদের মানুষদের সম্পর্কে আজ কোনো পাঠকের কাছে সেই জ্ঞান নেই। বেঁচে যাওয়া মানুষদের পাশে একজন মুমিনের কাজ হল ধ্বংসস্তূপ সরানো, আশ্রয় দেওয়া, দান করা আর দোয়া করা। বিচার কেবল আল্লাহর। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard as News, or as Words",
+          "bn": "খবর হিসেবে, নাকি নিছক কথা"
+        },
+        "p": [
+          {
+            "en": "The next verse closes the account as the surah closes each of its stories: wa-inna rabbaka la-huwa l-'azizu r-rahim, and indeed your Lord, He is the Exalted in Might, the Merciful (26:159). The refrain that ends this verse also ended the story of 'Ad at 26:139, and will end the story of Lut's people at 26:174. Each time a people is gone, and each time the word the hearer is given is most, not all.",
+            "bn": "পরের আয়াত বিবরণটি শেষ করে সেভাবেই, যেভাবে এ সূরা তার প্রতিটি কাহিনি শেষ করে: ওয়া ইন্না রাব্বাকা লাহুয়াল আযীযুর রাহীম, আর তোমার প্রতিপালক, তিনিই মহাপরাক্রমশালী, পরম দয়ালু (২৬:১৫৯)। এ আয়াত যে ধুয়ায় শেষ হয়, সেটি দিয়েই শেষ হয়েছিল আদ জাতির কাহিনি ২৬:১৩৯ আয়াতে, আর সেটি দিয়েই শেষ হবে লূতের কওমের কাহিনি ২৬:১৭৪ আয়াতে। প্রতিবার একটি জাতি বিদায় নেয়, আর প্রতিবার শ্রোতা যে শব্দটি শোনে তা হল 'অধিকাংশ', 'সবাই' নয়।"
+          },
+          {
+            "en": "Read that way, the refrain is less a verdict on Thamud than a mirror. The difference between the many and the few was not that one group heard the warning and the other did not. Both heard it. One took it as news of something that would happen; the other took it as words. Ibn Kathir's phrase fits the second exactly: what came on them was what they had never reckoned with. The verse leaves a reader asking which of those two ways of hearing he is practising now.",
+            "bn": "এভাবে পড়লে ধুয়াটি সামূদের উপর রায়ের চেয়ে বেশি একটা আয়না। বেশির ভাগ আর অল্প কয়েকজনের পার্থক্য এই ছিল না যে একদল সতর্কবাণী শুনেছিল, অন্যদল শোনেনি। দুই দলই শুনেছিল। একদল একে নিয়েছিল আসন্ন ঘটনার খবর হিসেবে, অন্যদল নিছক কথা হিসেবে। দ্বিতীয় দলের সঙ্গে ইবন কাসীরের কথাটা হুবহু মিলে যায়: তাদের উপর এল এমন কিছু, যা তারা কখনো হিসাবেই ধরেনি। আয়াত পাঠকের সামনে প্রশ্নটা রেখে যায়: শোনার এই দুই ধরনের কোনটা আমি এখন চর্চা করছি?"
+          }
+        ]
+      }
+    ]
+  },
   "26:161": {
     "sections": [
       {
