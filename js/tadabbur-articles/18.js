@@ -2691,6 +2691,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "No Band Came Running",
+          "bn": "কোনো দল ছুটে এল না"
+        },
+        "p": [
+          {
+            "en": "Wa lam takun lahu fi'atun yansurunahu min duni Llahi wa ma kana muntasira: and there was for him no party to help him besides Allah, nor could he help himself. Eleven Arabic words, and they come straight after the ruin of the garden and the owner's wish in 18:42, which this article does not retell. The parable, struck in 18:32, has moved from the vines to the man, and now from the man to the people around him. The verse records what they did when the blow fell, which was nothing.",
+            "bn": "ওয়া লাম তাকুন লাহু ফিআতুন ইয়ানসুরূনাহু মিন দূনিল্লাহি ওয়া মা কানা মুনতাসিরা: আল্লাহ ছাড়া তাকে সাহায্য করার কোনো দল ছিল না, আর সে নিজেও নিজেকে রক্ষা করতে পারল না। আরবিতে মোট ১১টি শব্দ। এগুলো আসে বাগান ধ্বংস হওয়া আর ১৮:৪২ আয়াতে মালিকের আফসোসের ঠিক পরে। সে কাহিনি এখানে আর বলা হবে না। ১৮:৩২ আয়াতে যে দৃষ্টান্তের শুরু, তার নজর আঙুরলতা থেকে সরে এসেছিল মানুষটির দিকে। এখন সরে যায় তার চারপাশের লোকজনের দিকে। আঘাত যখন এল, তারা কী করল, আয়াত তা লিখে রাখে। উত্তর হল, কিছুই না।"
+          },
+          {
+            "en": "The sentence has two halves, and each closes a door. The first says that no group came to his aid from outside. The second says that he had no strength of his own to fall back on. Between them they cover every helper a person might picture, and the phrase min duni Llah, besides Allah, marks the one it sets apart. The commentators spend their words on three questions: who the fi'ah was, what help against Allah could mean, and what the word muntasir describes.",
+            "bn": "বাক্যটির দুটি ভাগ, আর প্রতিটি ভাগ একটি করে দরজা বন্ধ করে। প্রথম ভাগ বলে, বাইরে থেকে কোনো দল তার সাহায্যে আসেনি। দ্বিতীয় ভাগ বলে, ভর দেওয়ার মতো নিজের কোনো শক্তিও তার ছিল না। মানুষ যত রকম সাহায্যকারীর কথা ভাবতে পারে, দুই ভাগ মিলে সবগুলোকেই ঢেকে ফেলে। আর মিন দূনিল্লাহ, আল্লাহ ছাড়া, কথাটি আলাদা করে রাখে একজনকে। তাফসীরকারদের আলোচনা ঘোরে তিনটি প্রশ্ন ঘিরে: ফিআহ কারা ছিল, আল্লাহর বিরুদ্ধে সাহায্য বলতে কী বোঝায়, আর মুনতাসির শব্দটি কোন অবস্থার নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Men He Had Counted",
+          "bn": "যাদের সে গুনে রেখেছিল"
+        },
+        "p": [
+          {
+            "en": "The verse looks back to a boast. In 18:34 the owner told his companion, ana aktharu minka malan wa a'azzu nafara, I have more wealth than you and am mightier in men. In 18:39 the companion granted that the owner saw him as less in wealth and children. The commentators read 18:43 as the answer to that boast. Ibn Kathir explains the fi'ah as a clan or children, as he had boasted of them and sought might through them. The Muyassar says: no group of those he had boasted of, to shield him from Allah's punishment that came down on him.",
+            "bn": "আয়াতটি পেছনে ফিরে তাকায় একটি অহংকারের দিকে। ১৮:৩৪ আয়াতে মালিক তার সাথীকে বলেছিল, আনা আকসারু মিনকা মালাও ওয়া আআয্যু নাফারা: ধনে আমি তোমার চেয়ে বেশি, লোকবলেও বেশি শক্তিশালী। ১৮:৩৯ আয়াতে সাথী মেনে নেন, মালিক তাঁকে ধনে আর সন্তানে নিজের চেয়ে কম দেখে। তাফসীরকারেরা ১৮:৪৩ আয়াতকে পড়েন সেই অহংকারের জবাব হিসেবে। ইবন কাসীরের ব্যাখ্যায় ফিআহ মানে গোষ্ঠী বা সন্তান, যাদের নিয়ে সে গর্ব করত আর যাদের দিয়ে নিজের দাপট খুঁজত। মুয়াসসার বলে: যাদের নিয়ে সে গর্ব করত, তাদের এমন কোনো দল ছিল না যারা তার উপর নেমে আসা আল্লাহর শাস্তি ঠেকাবে।"
+          },
+          {
+            "en": "As-Sa'di quotes the boast itself. When the punishment came down on his garden, he writes, all that he used to boast of went from him, in his words to his companion, I have more wealth than you and am mightier in men. They repelled nothing of the punishment from him, at the very time he needed them most. Al-Qurtubi names who they were. There was no clan to shield him from Allah's punishment, he says, and those he had boasted of, the servants and the children, strayed from him.",
+            "bn": "সা'দী সরাসরি সেই অহংকারের কথাটাই উদ্ধৃত করেন। তিনি লেখেন, বাগানে শাস্তি নেমে আসতেই সে যা নিয়ে গর্ব করত, সব তার কাছ থেকে চলে গেল। সাথীকে বলা তার সেই কথা: ধনে আমি তোমার চেয়ে বেশি, লোকবলেও বেশি শক্তিশালী। যখন তাদের সবচেয়ে বেশি দরকার, ঠিক তখনই তারা শাস্তির কিছুই তার উপর থেকে সরাতে পারেনি। কুরতুবী জানিয়ে দেন তারা কারা। তাঁর কথায়, আল্লাহর শাস্তি থেকে তাকে বাঁচানোর মতো কোনো গোষ্ঠী ছিল না। আর যে চাকর-বাকর আর সন্তানদের নিয়ে সে গর্ব করত, তারা তার কাছ থেকে হারিয়ে গেল।"
+          },
+          {
+            "en": "The two halves of the boast fall in turn. The wealth was struck in 18:42; here the men drop out of the account. The verse does not say they died, only that none of them came. Al-Qurtubi's verb dalla, strayed or went missing, and as-Sa'di's dhahaba, went, describe their absence at the hour of need. They say nothing about what became of them afterwards, and neither does the Qur'an.",
+            "bn": "অহংকারের দুই অংশ একে একে ভেঙে পড়ে। ধন ধ্বংস হয়েছিল ১৮:৪২ আয়াতে, আর এখানে লোকবল হিসাব থেকে বাদ পড়ে যায়। আয়াত বলে না যে তারা মারা গিয়েছিল। শুধু বলে, তাদের কেউ আসেনি। কুরতুবীর ক্রিয়াপদ দাল্লা, অর্থাৎ হারিয়ে যাওয়া বা পথ ভুলে সরে পড়া, আর সা'দীর যাহাবা, অর্থাৎ চলে যাওয়া, দুটোই দরকারের মুহূর্তে তাদের না-থাকার বর্ণনা। পরে তাদের কী হল, এ দুই শব্দ সে কথা বলে না। কুরআনও বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fi'ah and Its Plural Verb",
+          "bn": "ফিআহ আর তার বহুবচন ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses fi'ah as jama'ah, a group, and supports it with a half-line of the poet al-'Ajjaj. He then gives those who read it more narrowly. Mujahid, by two chains, one through Ibn Abi Najih and one through Ibn Jurayj, said: his clan. Qatada said: troops who would help him. At-Tabari adds that the people of interpretation say what he says, and where some of them word it differently, their meaning matches his. Al-Baghawi's gloss is the same single word, jama'ah.",
+            "bn": "তাবারী ফিআহ শব্দের অর্থ করেন জামাআহ, অর্থাৎ দল। সমর্থনে আনেন কবি আজ্জাজের একটি পঙ্‌ক্তির অর্ধেক। এরপর উল্লেখ করেন তাঁদের কথা, যাঁরা শব্দটিকে আরও সরু অর্থে পড়েছেন। মুজাহিদ দুটি সনদে, একটি ইবন আবী নাজীহের মাধ্যমে আর একটি ইবন জুরাইজের মাধ্যমে, বলেছেন: তার গোষ্ঠী। কাতাদা বলেছেন: সৈন্যদল, যারা তাকে সাহায্য করত। তাবারী যোগ করেন, তাফসীরবিদেরা তাঁর মতোই বলেন। কেউ কেউ ভিন্ন ভাষায় বললেও তাঁদের অর্থ তাঁর অর্থেরই মতো। বাগাভীর ব্যাখ্যাও সেই একই শব্দ: জামাআহ।"
+          },
+          {
+            "en": "Al-Qurtubi describes the fi'ah as a party and a group that a man takes refuge with. He derives the word from the verb fa'a, its final ha' standing in for a letter lost from the middle, and gives its plurals as fi'un and fi'at, on the pattern of shiyat, lidat and mi'at. He also notes that the verb is plural, yansurunahu, they help him, where a singular tansuruhu would have followed the word; it follows the meaning, since a fi'ah is a number of people. He records, too, Sibawayh's preferred parsing of the clause, which Abu l-'Abbas disputed, citing 112:4.",
+            "bn": "কুরতুবীর বর্ণনায় ফিআহ হল এমন দল ও জামাআত, মানুষ যাদের কাছে আশ্রয় নেয়। তিনি শব্দটিকে ফা-আ ক্রিয়া থেকে উদ্ভূত বলেন। শেষের হা এসেছে মাঝখান থেকে ঝরে পড়া একটি হরফের বদলে। বহুবচন হিসেবে দেন ফিউন আর ফিআত, শিয়াত, লিদাত ও মিআতের ধাঁচে। তিনি আরও দেখান, ক্রিয়াটি বহুবচন: ইয়ানসুরূনাহু, তারা তাকে সাহায্য করে। শব্দের রূপ ধরলে একবচন তানসুরুহু হত। কিন্তু ক্রিয়াটি অর্থ ধরে চলেছে, কারণ ফিআহ মানে কয়েকজন মানুষ। বাক্যটির গঠন নিয়ে সীবাওয়াইহের পছন্দের বিশ্লেষণও তিনি উল্লেখ করেন, যার সঙ্গে আবুল আব্বাস দ্বিমত করেছেন ১১২:৪ আয়াতের দলিলে।"
+          },
+          {
+            "en": "For the reader the plural is the part that stays. A fi'ah is not an abstraction but a number of people, each of whom might have stepped forward. The verb counts them as many, and the sentence still says that none of them helped. A boast built on numbers is answered by a verb that keeps the numbers in view while it records that they came to nothing.",
+            "bn": "পাঠকের মনে যেটা থেকে যায়, তা এই বহুবচন। ফিআহ কোনো বিমূর্ত ধারণা নয়। কয়েকজন রক্তমাংসের মানুষ, যাদের প্রত্যেকেই এগিয়ে আসতে পারত। ক্রিয়াপদ তাদের গোনে অনেক বলে, তবু বাক্য জানায়, তাদের কেউ সাহায্য করেনি। সংখ্যার উপর দাঁড়ানো অহংকারের জবাব দেয় এমন এক ক্রিয়া, যা সংখ্যাটাকে চোখের সামনে রেখেই লিখে দেয় যে সে সংখ্যা কোনো কাজে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shielded From Whose Punishment?",
+          "bn": "কার শাস্তি থেকে আড়াল?"
+        },
+        "p": [
+          {
+            "en": "What kind of help did he lack? At-Tabari explains yansurunahu min duni Llah as: they would hold him safe from Allah's penalty and Allah's punishment, when He penalised and punished him. Al-Baghawi says the same in fewer words: they would hold him safe from Allah's punishment. The Muyassar speaks of Allah's punishment that came down on him. In all three, the help in question is not help in some quarrel with neighbours. It is protection against what Allah Himself had sent.",
+            "bn": "কোন ধরনের সাহায্য তার ছিল না? তাবারী ইয়ানসুরূনাহু মিন দূনিল্লাহ কথাটির ব্যাখ্যা দেন এভাবে: আল্লাহ যখন তাকে শাস্তি দেবেন, তখন তারা তাকে আল্লাহর দণ্ড আর আযাব থেকে আগলে রাখবে। বাগাভী একই কথা বলেন আরও কম শব্দে: তারা তাকে আল্লাহর আযাব থেকে আগলে রাখবে। মুয়াসসার বলে, তার উপর নেমে আসা আল্লাহর শাস্তির কথা। তিনজনের কারও ব্যাখ্যাতেই এটা প্রতিবেশীর সঙ্গে কোনো ঝগড়ায় সাহায্যের প্রসঙ্গ নয়। প্রসঙ্গ হল, আল্লাহ নিজে যা পাঠিয়েছেন, তার হাত থেকে রক্ষা।"
+          },
+          {
+            "en": "Nothing in the verse blames the clan or the servants for staying away. Its point is not that his people were disloyal. It is that the help he needed was help against Allah's punishment, and no clan, troop or household can give that, however loyal it is. The phrase min duni Llah, besides Allah, measures every helper the commentators name against Him. Placed beside His decree they did not stand, and the boast of 18:34 had assumed that they would.",
+            "bn": "গোষ্ঠী বা চাকর-বাকর দূরে সরে ছিল বলে আয়াত তাদের দোষ দেয় না। তার লোকজন বিশ্বাসঘাতকতা করেছিল, এটা আয়াতের কথা নয়। কথা হল, তার দরকার ছিল আল্লাহর শাস্তির বিরুদ্ধে সাহায্য। আর সে সাহায্য কোনো গোষ্ঠী, সৈন্যদল বা পরিবার দিতে পারে না, তারা যত অনুগতই হোক। মিন দূনিল্লাহ, আল্লাহ ছাড়া, কথাটি তাফসীরকারদের নাম নেওয়া প্রত্যেক সাহায্যকারীকে মাপে তাঁর পাশে রেখে। তাঁর ফয়সালার সামনে তারা টিকল না। অথচ ১৮:৩৪ আয়াতের অহংকার ধরে নিয়েছিল, তারা টিকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muntasir: Holding Off or Winning Back",
+          "bn": "মুনতাসির: ঠেকানো, না ফিরে পাওয়া"
+        },
+        "p": [
+          {
+            "en": "The second half, wa ma kana muntasira, turns from the others to the man himself. Qatada, by at-Tabari's chain and again in al-Qurtubi, glosses muntasir in one word: mumtani', able to hold himself safe. At-Tabari spells it out: he was not able to hold himself safe from Allah's punishment when Allah punished him. The Muyassar adds the means he might have used: he could not hold himself safe by himself and his own strength.",
+            "bn": "দ্বিতীয় ভাগ, ওয়া মা কানা মুনতাসিরা, অন্যদের ছেড়ে এবার মানুষটির নিজের দিকে ফেরে। তাবারীর সনদে কাতাদা, আর কুরতুবীতেও কাতাদা, মুনতাসির শব্দের অর্থ দেন একটিমাত্র শব্দে: মুমতানি, অর্থাৎ নিজেকে নিরাপদে আগলে রাখতে সক্ষম। তাবারী খুলে বলেন: আল্লাহ যখন তাকে শাস্তি দিলেন, তখন সে নিজেকে আল্লাহর আযাব থেকে বাঁচিয়ে রাখতে পারেনি। মুয়াসসার জুড়ে দেয়, কী দিয়ে সে চেষ্টা করতে পারত: নিজের সত্তা আর নিজের শক্তি দিয়েও সে নিজেকে রক্ষা করতে পারেনি।"
+          },
+          {
+            "en": "Al-Baghawi gives two words, mumtani'an muntaqiman, holding himself safe and taking redress, and explains: he was not able to help himself. Then he records, under qila, it is said, a second reading: he was not able to bring back what had gone from him. Al-Qurtubi records the same second view, also as qila: retrieving a replacement for what had gone. So two senses travel side by side, holding off the blow and winning back what it took, and neither commentator strikes either out.",
+            "bn": "বাগাভী দুটি শব্দ দেন, মুমতানিআন মুনতাকিমান: নিজেকে রক্ষা করতে পারা আর প্রতিশোধ নিতে পারা। ব্যাখ্যায় বলেন, সে নিজের পক্ষে দাঁড়াতে পারেনি। তারপর কীলা, অর্থাৎ বলা হয়, শব্দ দিয়ে দ্বিতীয় একটি মত আনেন: যা তার হাত থেকে চলে গেছে, তা ফিরিয়ে আনার সামর্থ্য তার ছিল না। কুরতুবীও এই দ্বিতীয় মত আনেন, তিনিও কীলা দিয়ে: যা গেছে, তার বদলে কিছু ফিরিয়ে নেওয়া। ফলে দুটি অর্থ পাশাপাশি চলে। একটি হল আঘাত ঠেকানো, অন্যটি আঘাতে যা গেছে তা ফেরত পাওয়া। দুই তাফসীরকারের কেউই কোনোটি বাতিল করেন না।"
+          },
+          {
+            "en": "As-Sa'di reads the phrase as a question that answers itself. Nor could he help himself, he writes, and how could he, that is, have helpers against Allah's decree and measure, which, once He carries it out and ordains it, the people of heaven and earth could not remove any part of, were they all to gather for it? On his reading there is nothing to add. What Allah has decreed, no gathering of creatures undoes.",
+            "bn": "সা'দী কথাটিকে এমন এক প্রশ্ন হিসেবে পড়েন, যার উত্তর প্রশ্নের ভেতরেই। তিনি লেখেন, সে নিজেকেও রক্ষা করতে পারেনি। পারবেই বা কী করে? অর্থাৎ আল্লাহর ফয়সালা আর তাকদীরের বিরুদ্ধে সাহায্যকারী সে পাবে কোথায়? আল্লাহ যখন তা কার্যকর করেন আর নির্ধারণ করেন, তখন আসমান আর যমীনের সবাই মিলে একজোট হলেও তার এতটুকু সরাতে পারে না। তাঁর পাঠে এরপর আর কিছু বলার থাকে না। আল্লাহ যা ফয়সালা করেছেন, সৃষ্টির কোনো জমায়েত তা উল্টাতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Reciter Pauses",
+          "bn": "কারী কোথায় থামবেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir records that the reciters differ over where to stop. Some pause on wa ma kana muntasira and begin the next verse with hunalika, there. Others carry hunalika back into this verse and pause after it: nor could he help himself there, that is, at the time when Allah sends the punishment upon him, there was no one to save him. The second pause gives 18:43 a moment. The help failed not in general but at one hour, the hour it was needed.",
+            "bn": "ইবন কাসীর জানান, কোথায় থামতে হবে তা নিয়ে কারীদের মধ্যে মতভেদ আছে। কেউ থামেন ওয়া মা কানা মুনতাসিরা-য়, আর পরের আয়াত শুরু করেন হুনালিকা, সেখানে, শব্দ দিয়ে। আবার কেউ হুনালিকা-কে টেনে আনেন এ আয়াতের ভেতরে, থামেন তার পরে। তখন অর্থ দাঁড়ায়: সেখানে সে নিজেকে রক্ষা করতে পারল না। অর্থাৎ আল্লাহ যখন তার উপর শাস্তি পাঠালেন, সেই সময় তাকে বাঁচানোর কেউ ছিল না। এই দ্বিতীয় থামা ১৮:৪৩ আয়াতকে একটি নির্দিষ্ট মুহূর্তে বেঁধে দেয়। সাহায্য ব্যর্থ হয়েছিল সাধারণভাবে নয়, এক বিশেষ সময়ে, যখন তার দরকার ছিল।"
+          },
+          {
+            "en": "Ibn Kathir goes on to the readings of al-walayah and al-haqq in 18:44, with the verses he sets beside them. Those belong to the next verse and are not taken up here. What matters for 18:43 is that both pauses keep its sense. On either reading, when the punishment came, no clan, no troops and no strength of his own stood between the owner of the garden and what had been sent.",
+            "bn": "এরপর ইবন কাসীর ১৮:৪৪ আয়াতের আল-ওয়ালায়াহ আর আল-হাক্ক শব্দের বিভিন্ন কিরাআত নিয়ে আলোচনা করেন, পাশে রাখেন আরও কয়েকটি আয়াত। সেগুলো পরের আয়াতের প্রসঙ্গ, এখানে তোলা হচ্ছে না। ১৮:৪৩ আয়াতের জন্য জরুরি কথা হল, দুই রকম থামাতেই অর্থ অটুট থাকে। যেভাবেই পড়া হোক, শাস্তি যখন এল, বাগানের মালিক আর যা পাঠানো হয়েছিল তার মাঝখানে কোনো গোষ্ঠী, কোনো সৈন্যদল, নিজের কোনো শক্তি দাঁড়ায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Door As-Sa'di Leaves Open",
+          "bn": "সা'দী যে দরজা খোলা রাখেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment on this verse with a hope rather than a verdict. It is not far from Allah's mercy and kindness, he writes, that the owner of this ruined garden found his state improved: that Allah granted him a turning back to Him, that he recovered his right mind, and that his rebellion and transgression left him. His evidence is that the man showed regret over his shirk against his Lord. Allah, as-Sa'di reasons, took away what had made him transgress and punished him in this world.",
+            "bn": "এ আয়াতের আলোচনা সা'দী শেষ করেন রায় দিয়ে নয়, আশা দিয়ে। তিনি লেখেন, আল্লাহর রহমত আর দয়ার কাছে এটা দূরের কিছু নয় যে ধ্বংস হওয়া এই বাগানের মালিকের অবস্থা ভালো হয়েছিল। আল্লাহ হয়তো তাকে তাঁর দিকে ফেরার তাওফীক দিয়েছিলেন, সে সঠিক বুঝ ফিরে পেয়েছিল, আর তার অবাধ্যতা ও সীমালঙ্ঘন দূর হয়ে গিয়েছিল। এর দলিল হিসেবে তিনি দেখান, লোকটি তার রবের সঙ্গে শিরক করার জন্য অনুতাপ প্রকাশ করেছিল। সা'দীর যুক্তিতে, আল্লাহ তার কাছ থেকে সরিয়ে নিয়েছিলেন সেই জিনিস, যা তাকে সীমালঙ্ঘনে ঠেলে দিত, আর শাস্তি দিয়েছিলেন এই দুনিয়াতেই।"
+          },
+          {
+            "en": "He follows this with a line on the topic of Allah hastening a servant's punishment in this world, and gives no source for it. A narration on that topic from Anas is in at-Tirmidhi (2396), who himself grades it hasan gharib from this route; its words are therefore not quoted here, and nothing is built on it. As-Sa'di's own closing words stand by themselves: Allah's favour is beyond what imaginings and minds can take in, and only a wrongdoer, an ignorant one, denies it.",
+            "bn": "এরপর তিনি একটি বাক্য আনেন, যার বিষয় দুনিয়াতেই বান্দার শাস্তি আল্লাহর এগিয়ে আনা। এর কোনো সূত্র তিনি উল্লেখ করেননি। এ বিষয়ে আনাস (রাঃ)-এর একটি বর্ণনা তিরমিযীতে আছে (২৩৯৬), আর তিরমিযী নিজেই এই সূত্রে তাকে হাসান গরীব বলেছেন। তাই এখানে তার শব্দ উদ্ধৃত করা হয়নি, তার উপর কিছু দাঁড় করানোও হয়নি। সা'দীর নিজের শেষ কথাগুলো আলাদাভাবেই দাঁড়িয়ে থাকে: আল্লাহর অনুগ্রহ কল্পনা আর বুদ্ধির নাগালের বাইরে, আর তা অস্বীকার করে কেবল জালিম, অজ্ঞ মানুষ।"
+          },
+          {
+            "en": "This is as-Sa'di's view, and it sits beside others. The reflection on 18:42, published separately, gathers commentators who say the owner's regret came when regret no longer helped him; as-Sa'di, on this verse, leaves room for mercy. The verses themselves do not say what became of the man. This article does not settle which reading is right. Both agree that the garden and the men were gone.",
+            "bn": "এটা সা'দীর মত, আর এর পাশে অন্য মতও আছে। আলাদাভাবে প্রকাশিত ১৮:৪২ আয়াতের আলোচনায় এমন তাফসীরকারদের কথা আছে, যাঁরা বলেন, মালিকের অনুতাপ এসেছিল এমন সময়ে, যখন অনুতাপে আর লাভ ছিল না। আর সা'দী এ আয়াতে রহমতের জন্য জায়গা খোলা রাখেন। লোকটির শেষ পর্যন্ত কী হয়েছিল, আয়াতগুলো তা বলে না। কোন পাঠ ঠিক, এই লেখা তার মীমাংসা করে না। তবে দুই পক্ষই একমত যে বাগানও গেছে, লোকবলও গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The List Each Reader Keeps",
+          "bn": "প্রত্যেক পাঠকের নিজের তালিকা"
+        },
+        "p": [
+          {
+            "en": "None of the tafsir texts fetched for this verse attaches a hadith to it, and none is imported here. This also needs saying plainly. The owner of the two gardens is a figure in a parable struck in 18:32, and this verse describes what befell him within it. It names no one living and licenses nothing against any present person, family or community. Nor does it let anyone look at a neighbour whose relatives failed him, or whose business collapsed, and call that a judgement; why a loss comes is known to Allah.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, এখানেও বাইরে থেকে কিছু আনা হয়নি। আরেকটি কথা সোজাসুজি বলা দরকার। দুই বাগানের মালিক ১৮:৩২ আয়াতে বলা এক দৃষ্টান্তের চরিত্র। এ আয়াত বর্ণনা করে, সেই দৃষ্টান্তের ভেতরে তার কী হয়েছিল, এর বেশি কিছু নয়। আজকের কোনো জীবিত মানুষের নাম এতে নেই। বর্তমানের কোনো ব্যক্তি, পরিবার বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এটি দেয় না। আত্মীয়রা যাকে ফেলে গেছে বা যার ব্যবসা ডুবে গেছে, এমন প্রতিবেশীর দিকে আঙুল তুলে একে শাস্তি বলার অধিকারও কারও নেই। ক্ষতি কেন আসে, তা আল্লাহই জানেন।"
+          },
+          {
+            "en": "What the verse offers instead is a mirror. Most people keep a private list of what would hold them up if things went wrong: family, colleagues, savings, a name that opens doors. The verse does not ask anyone to tear up that list. It asks what the list is for. The man in the parable had used his as a boast against someone poorer, and as a guarantee against what Allah might decree. It failed him as a guarantee, and the boast left him with nothing to say.",
+            "bn": "এর বদলে আয়াতটি সামনে ধরে একটি আয়না। বিপদ এলে কারা আর কী কী তাকে সামলে রাখবে, এমন একটা গোপন তালিকা বেশির ভাগ মানুষের মনে থাকে: পরিবার, সহকর্মী, জমানো টাকা, এমন পরিচিতি যা দরজা খুলে দেয়। আয়াত সে তালিকা ছিঁড়ে ফেলতে বলে না। জানতে চায়, তালিকাটা কীসের জন্য। দৃষ্টান্তের লোকটি নিজের তালিকা দিয়ে এক গরিব মানুষের সামনে গর্ব করেছিল, আর ধরে নিয়েছিল আল্লাহর ফয়সালার বিরুদ্ধে এটাই তার রক্ষাকবচ। রক্ষাকবচ হিসেবে তালিকা ব্যর্থ হল, আর অহংকারের পর তার মুখে বলার মতো কিছুই রইল না।"
+          },
+          {
+            "en": "The companion in 18:39 had already given the corrective, in words anyone can say: ma sha' Allah, la quwwata illa billah, what Allah wills; there is no power except in Allah. Said while the garden stood, it puts every helper in its place, beneath Allah and dependent on Him. It stays true after a ruin, but by then it is learned the hard way. A reader whose people are still around them can say it today.",
+            "bn": "১৮:৩৯ আয়াতে সাথী আগেই প্রতিকার বলে দিয়েছিলেন, এমন কথায় যা যে কেউ বলতে পারে: মা শাআল্লাহ, লা কুওয়াতা ইল্লা বিল্লাহ, আল্লাহ যা চান তা-ই হয়, আল্লাহ ছাড়া কারও কোনো শক্তি নেই। বাগান দাঁড়িয়ে থাকতে কথাটি বললে প্রত্যেক সাহায্যকারী নিজের জায়গায় থাকে, আল্লাহর নিচে, তাঁর উপর নির্ভরশীল হয়ে। ধ্বংসের পরেও কথাটি সত্য থাকে, তবে তখন তা শিখতে হয় কঠিন পথে। যাঁর লোকজন এখনো পাশে আছে, সেই পাঠক কথাটি আজই বলতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "18:45": {
     "sections": [
       {

@@ -47473,6 +47473,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy what you have been given, but never tell yourself it will last forever. The belief that a blessing cannot end is where forgetting the return to Allah begins.",
     "lessonBn": "যা পেয়েছেন তা উপভোগ করুন, কিন্তু নিজেকে কখনো বোঝাবেন না যে এটা চিরকাল থাকবে। নিয়ামত কখনো ফুরাবে না, এই বিশ্বাস থেকেই আল্লাহর কাছে ফিরে যাওয়ার কথা ভুলে যাওয়া শুরু হয়।"
+  },
+  "18:43": {
+    "reflectionEn": "He had said it to his friend's face: I have more wealth than you, and I am mightier in men. Then the garden fell, and the verse turns to those men. Not one of them came. No band stood between him and what Allah had sent, and he could not hold it off by himself. The people he had counted and the strength he had trusted went quiet at the very hour he needed them most. I keep my own list of what I lean on: savings, family, a name, people who owe me favours. None of it is wrong to have. The question is what I expect it to do when Allah's decree arrives, and to whom I will turn then.",
+    "reflectionBn": "বন্ধুর মুখের উপরেই সে বলেছিল: ধনে আমি তোমার চেয়ে বেশি, লোকবলেও বেশি শক্তিশালী। তারপর বাগান ধসে পড়ল, আর আয়াত এবার চোখ ফেরায় সেই লোকবলের দিকে। একজনও আসেনি। আল্লাহ যা পাঠিয়েছিলেন, তার আর লোকটির মাঝখানে কোনো দল দাঁড়ায়নি, আর সে নিজেও তা ঠেকাতে পারেনি। যাদের সে গুনে রেখেছিল, যে শক্তির উপর ভরসা করেছিল, ঠিক যখন সবচেয়ে বেশি দরকার, তখনই সব চুপ। আমারও ভরসার একটা তালিকা আছে: জমানো টাকা, পরিবার, পরিচিতি, যারা আমার কাছে ঋণী। এসব থাকা দোষের কিছু নয়। প্রশ্ন হল, আল্লাহর ফয়সালা যেদিন আসবে, সেদিন এদের কাছে আমি কী আশা করি, আর তখন আমি কার দিকে ফিরব?",
+    "pointsEn": [
+      "If I wrote down what I count on in a crisis, how much of the list would be people and things, and where would Allah come on it?",
+      "Have I ever used my family, my contacts or my savings as a boast, even silently, against someone who had less?",
+      "When help from people failed me before, did it turn me back to Allah, or only send me looking for better people?",
+      "What do I hold that a single night of loss could not take away?",
+      "Can I look at someone else's loss without calling it their punishment?"
+    ],
+    "pointsBn": [
+      "বিপদে যার যার উপর ভরসা করি, তার একটা তালিকা লিখলে কতটা জুড়ে থাকবে মানুষ আর জিনিসপত্র, আর আল্লাহ থাকবেন কোথায়?",
+      "পরিবার, চেনাজানা বা জমানো টাকা নিয়ে আমি কি কখনো কম-থাকা কারও সামনে গর্ব করেছি, মুখে না বললেও মনে মনে?",
+      "আগে যখন মানুষের সাহায্য আমাকে ব্যর্থ করেছে, তখন কি আমি আল্লাহর দিকে ফিরেছি, নাকি শুধু আরও ভালো লোক খুঁজতে বেরিয়েছি?",
+      "আমার কাছে এমন কী আছে, এক রাতের ক্ষতিও যা কেড়ে নিতে পারবে না?",
+      "অন্যের ক্ষতি দেখে তাকে তার শাস্তি না বলে কি আমি তাকাতে পারি?"
+    ],
+    "lessonEn": "Your people and your means cannot shield you from what Allah decrees. Enjoy them without boasting, and make Him the one you turn to before the day you need defending.",
+    "lessonBn": "আপনার লোকজন আর আপনার সামর্থ্য আল্লাহর ফয়সালা থেকে আপনাকে আড়াল করতে পারবে না। গর্ব না করে এগুলো ভোগ করুন, আর রক্ষার দরকার পড়ার আগেই তাঁকে বানান আপনার ফিরে যাওয়ার ঠিকানা।"
   }
 };
 
