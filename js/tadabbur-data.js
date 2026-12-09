@@ -44897,6 +44897,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Book is firm, judging and wise. Let it settle your disputes and steady your moods, and receive what it asks with acceptance, not with a search for a way around it.",
     "lessonBn": "এ কিতাব সুদৃঢ়, বিচারক ও প্রজ্ঞাময়। আপনার বিবাদের মীমাংসা আর মনের অস্থিরতার ভার এর হাতে দিন, আর এর দাবি গ্রহণ করুন সন্তুষ্ট মনে, পাশ কাটানোর পথ না খুঁজে।"
+  },
+  "9:120": {
+    "reflectionEn": "A call went out in the heat, for a long march with little water, and some who believed stayed at home in the shade. The verse does not curse them. It tells them what did not befit them: to keep their own lives at ease while the Messenger ﷺ carried the hardship. Then it counts what they missed. Thirst, weariness, hunger, a step on hard ground: none of it touches the one who goes out for Allah without being written down as a righteous deed. Even what he never chose, and met only because he set out, goes into his record. Allah does not let the reward of those who do good go to waste. Where am I holding my comfort above what he asked of me?",
+    "reflectionBn": "প্রচণ্ড গরমে ডাক এল। পথ লম্বা, পানি কম। ঈমানদারদের কেউ কেউ তবু ঘরের ছায়ায় রয়ে গেল। আয়াত তাদের অভিশাপ দেয় না। শুধু জানিয়ে দেয়, কোন কাজটা তাদের মানায়নি: রাসূল ﷺ যখন কষ্ট বইছেন, তখন নিজেদের জীবনটা আরামে রেখে দেওয়া। তারপর আয়াত গুনে দেখায় তারা কী হারাল। পিপাসা, ক্লান্তি, ক্ষুধা, শক্ত মাটিতে ফেলা একেকটা পা, আল্লাহর জন্য যে বের হয় তার এসবের কোনোটাই নেক আমল হিসেবে লেখা না হয়ে যায় না। যা সে বেছে নেয়নি, শুধু বের হয়েছিল বলেই সামনে এসেছে, তাও তার আমলনামায় ওঠে। যারা ভালো কাজ করে, আল্লাহ তাদের প্রতিদান নষ্ট হতে দেন না। নিজেকে জিজ্ঞেস করি: তিনি যা চেয়েছেন, তার চেয়ে নিজের আরামকে আমি কোথায় বড় করে রেখেছি?",
+    "pointsEn": [
+      "When following the Prophet ﷺ costs me comfort, time or sleep, which of them do I usually keep back for myself?",
+      "What tiredness did I meet this month only because I set out to do something for Allah, and did I count it as wasted?",
+      "When I am reproached for a failing, do I hear it as a door back to Allah or as a verdict that ends the matter?",
+      "Whose burden am I letting someone else carry alone while I stay comfortable?",
+      "Which small good have I stopped doing only because I could not see what it was worth?"
+    ],
+    "pointsBn": [
+      "নবী ﷺ-কে অনুসরণ করতে গিয়ে যখন আরাম, সময় বা ঘুম ছাড়তে হয়, এর কোনটা আমি সাধারণত নিজের জন্য আটকে রাখি?",
+      "আল্লাহর জন্য কিছু করতে বেরিয়েছিলাম বলেই এ মাসে কোন ক্লান্তি আমার ঘাড়ে এসেছে? সেটাকে কি আমি বৃথা গেছে বলে ধরে নিয়েছি?",
+      "কোনো ত্রুটির জন্য তিরস্কার শুনলে আমি কি তাকে আল্লাহর দিকে ফেরার দরজা মনে করি, নাকি এমন রায় যার পরে আর কিছু নেই?",
+      "কার বোঝা আমি অন্য কাউকে একা বইতে দিচ্ছি, আর নিজে আরামে বসে আছি?",
+      "কোন ছোট ভালো কাজটা আমি ছেড়ে দিয়েছি শুধু এ কারণে যে তার দাম চোখে দেখতে পাইনি?"
+    ],
+    "lessonEn": "Do not hold your own ease above following the Messenger ﷺ. Every thirst, weariness and step taken for Allah is written, and He lets no doer of good lose his reward.",
+    "lessonBn": "রাসূল ﷺ-কে অনুসরণের চেয়ে নিজের আরামকে বড় করে দেখবেন না। আল্লাহর জন্য সওয়া প্রতিটি পিপাসা, ক্লান্তি আর প্রতিটি পদক্ষেপ লেখা হয়, আর তিনি কোনো সৎকর্মশীলের প্রতিদান নষ্ট করেন না।"
   }
 };
 

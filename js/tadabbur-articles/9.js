@@ -8775,6 +8775,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:120": {
+    "sections": [
+      {
+        "h": {
+          "en": "Back to Those Who Stayed",
+          "bn": "যারা রয়ে গিয়েছিল, তাদের কথায় ফেরা"
+        },
+        "p": [
+          {
+            "en": "The verses just before it tell of Allah turning to the Prophet ﷺ and the Emigrants and Helpers who followed him in the hour of hardship (9:117), and to the three left behind (9:118); 9:119 calls the believers to be with the truthful. Now the surah looks again at those who stayed home. Ibn Kathir opens plainly: Allah is reproaching those who stayed back from the Messenger ﷺ at Tabuk, of the people of Madinah and the Arab clans around it.",
+            "bn": "এর ঠিক আগের আয়াতগুলোতে আছে আল্লাহর রহমতের কথা। সংকটের সময়ে যে মুহাজির ও আনসাররা নবী ﷺ-এর সঙ্গে ছিলেন, আল্লাহ তাঁদের ও নবী ﷺ-এর প্রতি ফিরে তাকিয়েছেন (৯:১১৭)। পেছনে পড়ে থাকা তিনজনের প্রতিও (৯:১১৮)। এরপর ৯:১১৯ ঈমানদারদের ডাকে সত্যবাদীদের সঙ্গী হতে। এবার সূরা আবার তাকায় তাদের দিকে, যারা ঘরে রয়ে গিয়েছিল। ইবন কাসীর সোজা কথায় শুরু করেন: তাবুক অভিযানে মদীনাবাসী ও তার আশপাশের আরব গোত্রগুলোর যারা রাসূল ﷺ-এর সঙ্গে না গিয়ে পেছনে রয়ে গিয়েছিল, আল্লাহ এখানে তাদের তিরস্কার করছেন।"
+          },
+          {
+            "en": "The opening words, ma kana, it was not for them, carry the weight. Al-Qurtubi says the phrase is outwardly a statement but means a command, and al-Baghawi says it is outwardly a statement but means a prohibition; both set it beside wa ma kana lakum an tu'dhu rasula llah, it is not for you to harm the Messenger of Allah (33:53). As-Sa'di explains it as: this does not befit them and does not suit their state. The reproach comes in the language of what was fitting, not of a curse.",
+            "bn": "শুরুর শব্দ মা কানা, অর্থাৎ তাদের জন্য এটা ছিল না, এখানেই আসল ভার। কুরতুবী বলেন, বাক্যটি বাইরে থেকে সংবাদ, কিন্তু অর্থে আদেশ। বাগাভী বলেন, বাইরে সংবাদ, অর্থে নিষেধ। দুজনেই এর পাশে রাখেন ওয়া মা কানা লাকুম আন তু'যূ রাসূলাল্লাহ, আল্লাহর রাসূলকে কষ্ট দেওয়া তোমাদের কাজ নয় (৩৩:৫৩)। সা'দী এর ব্যাখ্যা দেন এভাবে: এটা তাদের মানায় না, তাদের অবস্থার সঙ্গে খাপ খায় না। তিরস্কারটা তাই এসেছে কী মানানসই তার ভাষায়, অভিশাপের ভাষায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neighbours Called by Name",
+          "bn": "কাছের প্রতিবেশীদের নাম ধরে ডাক"
+        },
+        "p": [
+          {
+            "en": "Who were those around them of the bedouins? Al-Baghawi names the dwellers of the open country: Muzaynah, Juhaynah, Ashja', Aslam and Ghifar. Al-Qurtubi calls the verse a reproach to the believers of Yathrib and the neighbouring Arab tribes, and lists the same five. At-Tabari adds: those who stayed back are of the people of faith in him. As-Sa'di reads the verse as urging the Emigrants and Helpers and the bedouins around them who accepted Islam and did well in it. Aslam, Ghifar and Muzaynah also stand behind 9:99.",
+            "bn": "আশপাশের বেদুঈন কারা? বাগাভী খোলা প্রান্তরের বাসিন্দাদের নাম দেন: মুযাইনা, জুহাইনা, আশজা', আসলাম ও গিফার। কুরতুবী আয়াতটিকে বলেন ইয়াসরিবের ঈমানদার আর আশপাশের আরব গোত্রগুলোর প্রতি তিরস্কার, আর একই পাঁচটি নাম দেন। তাবারী যোগ করেন: যারা পেছনে ছিল তারা তাঁর প্রতি ঈমানদারদেরই অংশ। সা'দী আয়াতটিকে পড়েন মুহাজির, আনসার আর তাঁদের আশপাশের সেই বেদুঈনদের প্রতি তাগিদ হিসেবে, যারা ইসলাম গ্রহণ করে তাতে ভালোভাবে টিকে ছিল। ৯:৯৯ আয়াতের পেছনেও আছে আসলাম, গিফার ও মুযাইনার নাম।"
+          },
+          {
+            "en": "Why these people and not others? Al-Qurtubi gives two answers. According to some, the call to march had been laid on them, while others were never summoned. It is also possible, he says, that the call went to every Muslim, and these were singled out for reproach because they lived nearest and were most entitled to answer. At-Tabari says Allah meant those described in 9:90, the bedouins who came with excuses: the Prophet ﷺ had summoned to that campaign everyone able to march, except whom he excused or told to stay, so no one able to go had the right to stay.",
+            "bn": "অন্যদের বাদ দিয়ে এদেরই কেন? কুরতুবী দুটি উত্তর দেন। কারও কারও মতে অভিযানে বের হওয়ার ডাক এসেছিল তাদের উপরেই, অন্যদের ডাকা হয়নি। আবার এমনও হতে পারে, তিনি বলেন, ডাক ছিল প্রত্যেক মুসলিমের উপর। তবু এরা সবচেয়ে কাছে থাকত, তাই সাড়া দেওয়ার দায়ও তাদেরই বেশি, আর সে কারণেই তিরস্কারে তাদের নাম এসেছে। তাবারী বলেন, আল্লাহ এখানে বুঝিয়েছেন ৯:৯০ আয়াতে বর্ণিত অজুহাত নিয়ে আসা বেদুঈনদের। ওই অভিযানে নবী ﷺ যার সামর্থ্য ছিল তাকেই বের হতে ডেকেছিলেন, শুধু যাকে তিনি অনুমতি দিয়েছেন বা থাকতে বলেছেন সে বাদে। তাই যার যাওয়ার ক্ষমতা ছিল, তার পেছনে থাকার অধিকার ছিল না।"
+          },
+          {
+            "en": "At-Tabari then sorts those who stayed. Allah, he says, counted them and exposed the hypocrisy of those whose staying was hypocrisy, excused those who stayed for a real reason, and turned in mercy to those whose staying was negligence, without doubt or wavering about Allah's command, once they repented of what they had done. So the verse is no single verdict on one group; it speaks to believers who fell short.",
+            "bn": "এরপর তাবারী পেছনে থাকা লোকদের ভাগ করে দেখান। তাঁর ভাষায়, আল্লাহ তাদের একে একে গুনেছেন। যাদের পেছনে থাকা ছিল মুনাফেকি, তাদের মুনাফেকি প্রকাশ করে দিয়েছেন। যারা সত্যিকারের ওজরে থেকেছিল, তাদের ওজর মেনে নিয়েছেন। আর যারা আল্লাহর আদেশে কোনো সন্দেহ বা দোটানা ছাড়াই শুধু গাফিলতিতে থেকে গিয়েছিল, তারা নিজেদের কাজ থেকে তওবা করলে আল্লাহ তাদের তওবা কবুল করেছেন। তাই আয়াতটি কোনো একটি দলের উপর একক রায় নয়। এ কথা ত্রুটি করে ফেলা ঈমানদারদের উদ্দেশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Ease, His Hardship",
+          "bn": "তাদের আরাম, তাঁর কষ্ট"
+        },
+        "p": [
+          {
+            "en": "Wa la yarghabu bi-anfusihim 'an nafsih: nor prefer their own selves to his self. Al-Qurtubi explains the idiom: to say raghibtu 'an kadha is to say I held myself above it. The meaning, he says, is that they should not be content to give themselves ease and comfort while the Messenger ﷺ is in hardship. Al-Baghawi relays the same from al-Hasan: they should not shrink from the hardships that would reach them and choose ease and comfort, while the Messenger ﷺ bears the strain of the journey and its toil.",
+            "bn": "ওয়া লা ইয়ারগাবূ বিআনফুসিহিম আন নাফসিহ: আর তাঁর জীবনের চেয়ে নিজেদের জীবনকে বেশি আগলে রাখাও তাদের কাজ নয়। কুরতুবী বাগধারাটা খুলে বলেন: রাগিবতু আন কাযা মানে, আমি নিজেকে ওই জিনিসের ঊর্ধ্বে রাখলাম। অর্থ দাঁড়ায়, রাসূল ﷺ যখন কষ্টে, তখন নিজেদের জন্য আরাম-আয়েশে তারা যেন সন্তুষ্ট না থাকে। বাগাভী হাসান থেকে একই কথা বর্ণনা করেন: যে কষ্ট তাদের উপর আসত, তা থেকে নিজেদের বাঁচিয়ে আরাম বেছে নেওয়া তাদের সাজে না, যখন রাসূল ﷺ সফরের ধকল আর ক্লান্তি বয়ে বেড়াচ্ছেন।"
+          },
+          {
+            "en": "As-Sa'di takes the line further. They should not prefer their own selves, their staying on, their rest and their stillness, to his noble and pure self. The Prophet ﷺ, he reminds the reader, is nearer to the believers than their own selves (33:6), so every Muslim should ransom him with his own self and put him before it. Then he names the test: the sign of honouring the Messenger ﷺ, of loving him and of complete faith in him, is that they do not stay behind from him. Ibn Kathir puts it as a failure to share his hardship with him.",
+            "bn": "সা'দী কথাটাকে আরও এগিয়ে নেন। নিজেদের জীবন, তার টিকে থাকা, আরাম আর স্থিরতাকে তাঁর মহান ও পবিত্র জীবনের চেয়ে বড় করে দেখা তাদের উচিত নয়। তিনি মনে করিয়ে দেন, নবী ﷺ ঈমানদারদের কাছে তাদের নিজেদের চেয়েও আপন (৩৩:৬)। তাই প্রত্যেক মুসলিমের কর্তব্য নিজের জীবনের বিনিময়ে হলেও তাঁকে রক্ষা করা আর নিজের আগে তাঁকে রাখা। তারপর তিনি পরীক্ষাটার নাম বলেন: রাসূল ﷺ-কে সম্মান করা, ভালোবাসা আর তাঁর প্রতি পূর্ণ ঈমানের আলামত হলো তাঁকে ফেলে পেছনে না থাকা। ইবন কাসীর একে বলেন তাঁর কষ্টে শরিক না হওয়া।"
+          },
+          {
+            "en": "The verse uses one word, nafs, for both sides: their selves and his self. For a reader long after the march, the question rarely concerns a campaign. It sits in smaller places: the sunnah kept only while it is convenient, the hour of sleep not given up, the cost of following him that one quietly leaves for others to pay. Love, as as-Sa'di describes it, shows in not staying behind when following him costs something.",
+            "bn": "আয়াতটি দুই দিকের জন্যই একটি শব্দ ব্যবহার করে, নাফস: তাদের জীবন আর তাঁর জীবন। সেই অভিযানের বহু পরের পাঠকের জন্য প্রশ্নটা সাধারণত যুদ্ধযাত্রা নিয়ে নয়। প্রশ্নটা থাকে ছোট ছোট জায়গায়। সুন্নাহ মানা হয় যতক্ষণ সুবিধা হয়। ঘুমের এক ঘণ্টাও ছাড়া হয় না। তাঁকে অনুসরণের খরচটা চুপচাপ অন্যের ঘাড়ে রেখে দেওয়া হয়। সা'দী যে ভালোবাসার কথা বলেন, তা ধরা পড়ে এখানেই: অনুসরণে দাম দিতে হলেও তাঁকে ফেলে পেছনে না থাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Disliked Leaving Them Behind",
+          "bn": "সঙ্গীদের পেছনে ফেলা তাঁর কাছে ভারী"
+        },
+        "p": [
+          {
+            "en": "Qatada, in the report at-Tabari carries, ties the verse to the times when the Prophet ﷺ went out in person. He then adds a saying of the Prophet ﷺ about staying behind small expeditions, introduced only with it was mentioned to us, with no Companion named. Al-Bukhari records a saying close to it in his Sahih, with a full chain from Abu Hurayra, and that is the wording given below, whole.",
+            "bn": "তাবারীর আনা বর্ণনায় কাতাদা আয়াতটিকে যুক্ত করেন সেই সময়গুলোর সঙ্গে, যখন নবী ﷺ নিজে অভিযানে বের হতেন। এরপর তিনি ছোট সেনাদল থেকে পেছনে থাকা নিয়ে নবী ﷺ-এর একটি বাণী যোগ করেন। শুরু করেন শুধু 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে, কোনো সাহাবির নাম নেন না। এর কাছাকাছি একটি বাণী বুখারী তাঁর সহীহ গ্রন্থে আবু হুরায়রা (রাঃ) থেকে পূর্ণ সনদসহ এনেছেন। নিচে পুরোটা সেই ভাষ্যেই দেওয়া হলো।"
+          },
+          {
+            "en": "Abu Hurayra narrated that the Messenger of Allah ﷺ said, \"Were it not for the fear that it would be difficult for my followers, I would not have remained behind any Sariya, (army-unit) but I don't have riding camels and have no other means of conveyance to carry them on, and it is hard for me that my companions should remain behind me. No doubt I wish I could fight in Allah's Cause and be martyred and come to life again to be martyred and come to life once more.\"",
+            "bn": "আবু হুরায়রা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"আমার উম্মতের জন্য কষ্টকর হবে, এই ভয় না থাকলে আমি কোনো সারিয়্যা (ছোট সেনাদল) থেকেই পেছনে থাকতাম না। কিন্তু আমার কাছে সওয়ারির উট নেই, তাদের বহন করার অন্য কোনো বাহনও নেই। আর আমার সঙ্গীরা আমাকে ছেড়ে পেছনে থাকবে, এটা আমার কাছে কষ্টের। আমার একান্ত ইচ্ছা, আল্লাহর পথে লড়াই করে শহীদ হই, তারপর আবার জীবিত হয়ে শহীদ হই, তারপর আবার জীবিত হই।\""
+          },
+          {
+            "en": "Read beside the verse, the two make a pair. The verse asks the believers not to hold their lives above his. The hadith shows him staying behind some expeditions himself, because he could not mount everyone who wished to go and could not bear to see them left behind him. The care asked of them was already being given to them, and it did not wait for them to deserve it.",
+            "bn": "আয়াতের পাশে রেখে পড়লে দুটি মিলে একটি জোড়া হয়। আয়াত ঈমানদারদের বলে, তাঁর জীবনের চেয়ে নিজেদের জীবনকে বড় করে দেখো না। আর হাদীস দেখায়, তিনি নিজেই কিছু অভিযানে না গিয়ে থেকে যেতেন। যারা যেতে চাইত তাদের সবাইকে বাহন দিতে পারতেন না, আর তারা তাঁকে ছেড়ে পেছনে পড়ে থাকবে, এটা তিনি সইতে পারতেন না। তাদের কাছে যে মমতা চাওয়া হয়েছিল, তা আগে থেকেই তারা পাচ্ছিল, যোগ্য হয়ে ওঠার অপেক্ষা না করেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thirst, Toil and a Lean Belly",
+          "bn": "পিপাসা, ক্লান্তি, শুকনো পেট"
+        },
+        "p": [
+          {
+            "en": "Dhalika bi-annahum: that is because they. At-Tabari glosses it as for the reason that. Zama' is thirst, nasab is weariness, makhmasah is hunger. Al-Qurtubi gives the root of makhmasah as the leanness of the belly, the sense behind calling a man khamis. Fi sabili llah, in the way of Allah, at-Tabari reads here as in establishing Allah's religion and supporting it; al-Qurtubi reads it as in obedience to Him. None of the three hardships is sought for itself. Each is what the journey brings.",
+            "bn": "যালিকা বিআন্নাহুম: এটা এ কারণে যে তারা। তাবারী এর ব্যাখ্যা দেন 'যে কারণে'। যামা' মানে পিপাসা, নাসাব মানে ক্লান্তি, মাখমাসা মানে ক্ষুধা। কুরতুবী মাখমাসার মূল বলেন পেটের শুকিয়ে যাওয়া, যে অর্থে কোনো লোককে খামীস বলা হয়। ফী সাবীলিল্লাহ, আল্লাহর পথে: তাবারী এখানে এর অর্থ করেন আল্লাহর দ্বীন প্রতিষ্ঠা ও তার সাহায্যে। কুরতুবী অর্থ করেন তাঁর আনুগত্যে। এই তিনটি কষ্টের কোনোটাই কেউ নিজে খুঁজে নেয় না। সফরই এগুলো নিয়ে আসে।"
+          },
+          {
+            "en": "They tread ground that angers the disbelievers: at-Tabari says it is their treading it that angers them, Ibn Kathir says they halt at a place that alarms their enemy, and as-Sa'di speaks of entering their lands. And they gain something from an enemy: al-Qurtubi says killing and defeat, al-Baghawi adds captives and spoils, as-Sa'di gives victory over an army or a detachment. Al-Qurtubi also draws from the verse a question of when a fighter earns a share of spoils, on which the jurists differed; that belongs to the books of law.",
+            "bn": "তারা এমন মাটিতে পা ফেলে, যা কাফিরদের ক্রুদ্ধ করে। তাবারী বলেন, তাদের পা ফেলাটাই কাফিরদের রাগিয়ে দেয়। ইবন কাসীর বলেন, তারা এমন জায়গায় তাঁবু ফেলে যা শত্রুকে ভীত করে। সা'দী বলেন তাদের এলাকায় ঢুকে পড়ার কথা। আর তারা শত্রুর কাছ থেকে কিছু অর্জন করে। কুরতুবী বলেন হত্যা ও পরাজয়, বাগাভী তার সঙ্গে যোগ করেন বন্দি ও গনীমত, সা'দী বলেন কোনো বাহিনী বা ছোট দলের উপর জয়। কুরতুবী আয়াত থেকে আরও একটি প্রশ্ন টানেন, যোদ্ধা কখন গনীমতের অংশ পায়, যাতে ফকীহরা ভিন্ন মত দিয়েছেন। সে আলোচনা ফিকহের কিতাবের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written Though Never Chosen",
+          "bn": "বেছে না নিলেও লেখা হয়"
+        },
+        "p": [
+          {
+            "en": "Illa kutiba lahum bihi 'amalun salih: but a righteous deed is written for them by it. Ibn Kathir says these things are not within their power but arise from their actions, and Allah writes them as righteous deeds and abundant reward; he sets beside it 18:30, We do not let the reward of one who did good work be lost. As-Sa'di gives the same reason: these are effects that grow out of their deeds. The thirst was not chosen. The setting out was, and the thirst is counted with it.",
+            "bn": "ইল্লা কুতিবা লাহুম বিহী আমালুন সালিহ: বরং এর বিনিময়ে তাদের জন্য একটি নেক আমল লেখা হয়। ইবন কাসীর বলেন, এসব তাদের ক্ষমতার ভেতরের জিনিস নয়, বরং তাদের কাজ থেকে জন্ম নেয়, আর আল্লাহ এগুলোকেই নেক আমল ও বিপুল সওয়াব হিসেবে লিখে দেন। পাশে রাখেন ১৮:৩০: যে ভালো কাজ করে, আমি তার প্রতিদান নষ্ট করি না। সা'দীও একই কারণ দেন: এগুলো তাদের আমল থেকে বেড়ে ওঠা ফল। পিপাসাটা কেউ বেছে নেয়নি। বেছে নিয়েছিল বের হওয়াটা, আর পিপাসা গোনা হয় তার সঙ্গেই।"
+          },
+          {
+            "en": "Al-Baghawi brings a hadith under the verse by his own chain, running through al-Bukhari, and al-Bukhari records it in his Sahih (907). Abu 'Abs said, I heard the Prophet ﷺ saying, \"Anyone whose feet are covered with dust in Allah's cause, shall be saved by Allah from the Hell-Fire.\" Al-Qurtubi points to the hadith of the three kinds of horse, which al-Bukhari also records (2860): what a horse kept for Allah's cause eats in its meadow is written as good deeds for its owner, even water it drinks that he never meant to give it.",
+            "bn": "বাগাভী আয়াতের নিচে নিজের সনদে একটি হাদীস আনেন, যে সনদ বুখারীর মধ্য দিয়ে গেছে। বুখারী তাঁর সহীহ গ্রন্থে এটি এনেছেন (৯০৭)। আবু আবস (রাঃ) বলেন, আমি নবী ﷺ-কে বলতে শুনেছি: \"আল্লাহর পথে যার দুই পা ধুলোয় ঢেকে যায়, আল্লাহ তাকে জাহান্নামের আগুন থেকে রক্ষা করবেন।\" কুরতুবী ইঙ্গিত করেন সেই হাদীসের দিকে, যেখানে ঘোড়া রাখার তিনটি ধরনের কথা আছে। বুখারীও এটি এনেছেন (২৮৬০)। আল্লাহর পথে রাখা ঘোড়া চারণভূমিতে যা খায়, তা মালিকের জন্য নেকি হিসেবে লেখা হয়। এমনকি মালিক যে পানি খাওয়াতে চায়নি, ঘোড়া তা পান করলেও।"
+          },
+          {
+            "en": "Al-Qurtubi also relays a saying from Ibn 'Abbas on the reward for every fright suffered in Allah's way, with no chain and no grading, so it is only noted here. The verse itself is enough. The dust, the dry mouth and the sore feet are not overlooked; they go into the record. What a sincere undertaking costs along the way is not wasted on the One who writes it down.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) থেকে আরও একটি কথা আনেন, আল্লাহর পথে পাওয়া প্রতিটি ভয়ের প্রতিদান নিয়ে। তিনি এর কোনো সনদ বা মান উল্লেখ করেন না, তাই এখানে শুধু উল্লেখটুকুই রইল। আয়াত নিজে যা বলে, সেটাই যথেষ্ট। ধুলো, শুকনো গলা, ব্যথাভরা পা, কিছুই উপেক্ষিত থাকে না। সবই আমলনামায় ওঠে। আন্তরিকভাবে শুরু করা কোনো কাজ পথে যে দাম আদায় করে নেয়, যিনি লিখে রাখেন তাঁর কাছে তা বৃথা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lifted, Limited or Standing",
+          "bn": "রহিত, সীমিত, না বহাল"
+        },
+        "p": [
+          {
+            "en": "The scholars differed over the ruling. Qatada, in at-Tabari, al-Baghawi and al-Qurtubi, held that it applied to the Messenger ﷺ himself: when he went out in person, no one could stay behind without an excuse; with the leaders and governors after him, any Muslim who wished could stay when there was no necessity for him. Al-Qurtubi gives his own judgement: Qatada's view is good, by the evidence of Tabuk.",
+            "bn": "এ আয়াতের বিধান নিয়ে আলেমদের মতভেদ আছে। তাবারী, বাগাভী ও কুরতুবী কাতাদার মত আনেন: বিধানটি রাসূল ﷺ-এর নিজের সঙ্গে যুক্ত। তিনি নিজে বের হলে ওজর ছাড়া কারও পেছনে থাকার সুযোগ ছিল না। তাঁর পরের নেতা ও শাসকদের বেলায়, মুসলিমদের যদি কারও প্রয়োজন না থাকে, তবে যে চায় সে থেকে যেতে পারে। কুরতুবী নিজের রায় দেন: তাবুকের ঘটনার প্রমাণে কাতাদার মতটি উত্তম।"
+          },
+          {
+            "en": "Al-Walid ibn Muslim heard al-Awza'i, Ibn al-Mubarak, al-Fazari, as-Sabi'i, Ibn Jabir and Sa'id ibn 'Abd al-'Aziz say the verse is for the first of this ummah and its last; that is at-Tabari's list, and al-Baghawi's names 'Umar ibn 'Abd al-'Aziz among them. Ibn Zayd said it came when the Muslims were few, and once they were many Allah abrogated it with 9:122. Al-Qurtubi relays from Mujahid that teachers sent out to the bedouins came back in fear when this verse came, and 9:122 was then revealed.",
+            "bn": "ওয়ালীদ ইবন মুসলিম শুনেছেন, আওযাঈ, ইবনুল মুবারক, ফাযারী, সাবীঈ, ইবন জাবির ও সাঈদ ইবন আব্দুল আযীয বলতেন, আয়াতটি এই উম্মতের প্রথম ও শেষ সবার জন্য। এ তালিকা তাবারীর। বাগাভীর তালিকায় তাঁদের মধ্যে উমর ইবন আব্দুল আযীযের নামও আছে। ইবন যায়দ বলেন, আয়াতটি এসেছিল যখন মুসলিমরা সংখ্যায় কম। পরে তারা বেড়ে গেলে আল্লাহ ৯:১২২ দিয়ে এটি রহিত করেন। কুরতুবী মুজাহিদ থেকে বর্ণনা করেন, বেদুঈনদের শেখাতে যাদের পাঠানো হয়েছিল, এ আয়াত নামার পর তারা ভয়ে ফিরে আসে। তখন নাযিল হয় ৯:১২২।"
+          },
+          {
+            "en": "At-Tabari judges differently. The verse, he says, concerns those who stayed when the Prophet ﷺ had summoned everyone able. Staying when he had no need of them was not forbidden, unless he disliked it, and so it is with the Muslims and their imam: rising with him is not a duty on all except when he needs them. Neither verse, then, abrogates the other. The article on 9:122 sets out how the two are joined; the positions are reported here, not decided.",
+            "bn": "তাবারীর রায় ভিন্ন। তাঁর মতে আয়াতটি তাদের নিয়ে, যারা নবী ﷺ সামর্থ্যবান সবাইকে ডাকার পরও রয়ে গিয়েছিল। তাঁর যখন প্রয়োজন ছিল না, তখন থেকে যাওয়া নিষিদ্ধ ছিল না, যদি না তিনি তা অপছন্দ করতেন। মুসলিমদের আর তাদের ইমামের ব্যাপারও তেমনই: ইমামের প্রয়োজন না হলে সবার উপর তাঁর সঙ্গে বের হওয়া ফরজ নয়। তাই কোনো আয়াতই অন্যটিকে রহিত করেনি। দুই আয়াত কীভাবে মেলে, তা ৯:১২২-এর প্রবন্ধে আছে। এখানে মতগুলো শুধু জানানো হলো, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reproach That Leaves Room",
+          "bn": "তিরস্কার, তবু ফেরার পথ খোলা"
+        },
+        "p": [
+          {
+            "en": "The verse reproaches believers who stayed behind from one campaign; at-Tabari counts them among the people of faith, and the surrounding verses speak of Allah turning to those who repented. The disbelievers it mentions are the enemy of that campaign. It describes what happened then and licenses nothing against any living person or community. The question of who must go out, and when, is the one the scholars above discussed.",
+            "bn": "আয়াত তিরস্কার করে সেই ঈমানদারদের, যারা একটি অভিযান থেকে পেছনে রয়ে গিয়েছিল। তাবারী তাদের ঈমানদারদেরই অংশ গণ্য করেন, আর আশপাশের আয়াতগুলো তওবাকারীদের প্রতি আল্লাহর ফিরে তাকানোর কথা বলে। এখানে যে কাফিরদের কথা, তারা সেই অভিযানের শত্রু। আয়াত তখনকার ঘটনা বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কাকে, কখন বের হতে হবে, সে প্রশ্ন ওপরে আলেমদের আলোচনারই বিষয়।"
+          },
+          {
+            "en": "The verse closes, Allah does not let the reward of the doers of good be lost. At-Tabari: He leaves no one who did good and obeyed Him without repaying it. As-Sa'di and the Muyassar define the doers of good as those who hastened to Allah's command and gave His right and the right of His creatures. 9:121 continues the count with spending and valleys crossed. What a sincere effort costs is written; the reproach was meant to bring them back to it.",
+            "bn": "আয়াত শেষ হয় এ কথায়: আল্লাহ সৎকর্মশীলদের প্রতিদান নষ্ট করেন না। তাবারী বলেন, যে ভালো কাজ করে তাঁর আনুগত্য করেছে, তিনি তাকে প্রতিদান না দিয়ে ছাড়েন না। সা'দী ও মুয়াসসার সৎকর্মশীলদের সংজ্ঞা দেন এভাবে: যারা আল্লাহর আদেশে দ্রুত সাড়া দিয়েছে, আর তাঁর হক ও তাঁর সৃষ্টির হক আদায় করেছে। ৯:১২১ হিসাবটা চালিয়ে যায় খরচ আর পার হওয়া উপত্যকার কথায়। আন্তরিক চেষ্টা যা কিছু খরচ করায়, সবই লেখা হয়। তিরস্কারের উদ্দেশ্য ছিল তাদের সেখানে ফিরিয়ে আনা।"
+          }
+        ]
+      }
+    ]
+  },
   "9:122": {
     "sections": [
       {
