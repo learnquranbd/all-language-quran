@@ -7099,6 +7099,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:87": {
+    "sections": [
+      {
+        "h": {
+          "en": "Madyan Answers Back",
+          "bn": "মাদইয়ানের পাল্টা জবাব"
+        },
+        "p": [
+          {
+            "en": "This is the first reply Madyan gives in Surah Hud. In 11:84 and 11:85, which have their own articles, Shu'ayb (AS) calls his people to worship Allah alone, to give full measure and weight with justice, and not to deprive people of what is theirs. The answer comes in twenty Arabic words and three parts: a question about his prayer, a clause about their wealth, and a closing compliment that the commentators do not take at face value.",
+            "bn": "সূরা হূদে মাদইয়ানবাসীর মুখে এটাই প্রথম জবাব। ১১:৮৪ ও ১১:৮৫ আয়াতে, যেগুলোর আলাদা প্রবন্ধ আছে, শুআইব (আঃ) তাঁর কওমকে ডাকেন এক আল্লাহর ইবাদতের দিকে। বলেন, ইনসাফের সঙ্গে মাপ আর ওজন পুরো দাও, মানুষকে তার প্রাপ্য থেকে কম দিও না। জবাব আসে আরবি বিশ শব্দে, তিনটি ভাগে: তাঁর নামায নিয়ে একটি প্রশ্ন, তাদের সম্পদ নিয়ে একটি বাক্যাংশ, আর শেষে এক প্রশংসা, যাকে তাফসীরকারেরা সরল অর্থে নেননি।"
+          },
+          {
+            "en": "Notice what the reply leaves out. It offers no argument for the idols and no defence of the short measure. It asks instead what has put him up to this, and the only cause it can find is his worship. At-Tabari paraphrases the opening: does your prayer command you that we leave the worship of the idols and statues our fathers worshipped? His answer follows in 11:88, which has its own article; the harder words of 11:91 and 11:92 come later.",
+            "bn": "জবাবে কী নেই, সেটা খেয়াল করার মতো। মূর্তির পক্ষে কোনো যুক্তি নেই, কম মাপের পক্ষেও কোনো সাফাই নেই। তারা বরং জানতে চায়, কে তাঁকে এসব বলতে উসকে দিল। আর কারণ হিসেবে খুঁজে পায় শুধু তাঁর ইবাদতকে। তাবারী শুরুর অংশটা নিজের ভাষায় বলেন: তোমার নামায কি তোমাকে হুকুম দেয় যে আমাদের বাপদাদারা যেসব মূর্তি আর প্রতিমার পূজা করত, আমরা তা ছেড়ে দিই? তাঁর জবাব আসে ১১:৮৮ আয়াতে, যার আলাদা প্রবন্ধ আছে। ১১:৯১ ও ১১:৯২ আয়াতের কঠিন কথাগুলো আসে আরও পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prayers, or a Recitation",
+          "bn": "নামায, নাকি তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "The first word is a question: asalawatuka, do your prayers. Al-Qurtubi records that it was also read without the plural, asalatuka, your prayer. Either way, its meaning here is disputed. Most take it as his actual prayer. Al-Baghawi reports from Ibn 'Abbas that Shu'ayb (AS) prayed a great deal, and that this is why they said it. Al-Muyassar glosses it as this prayer you keep up, and Ma'arif al-Qur'an says his prayer was well known among his people because he was constantly devoted to it.",
+            "bn": "প্রথম শব্দটাই প্রশ্ন: আসালাওয়াতুকা, তোমার নামাযগুলো কি। কুরতুবী জানান, বহুবচন ছাড়াও এটি পড়া হয়েছে, আসালাতুকা, তোমার নামায। যেভাবেই পড়া হোক, এখানে শব্দটির অর্থ নিয়ে তাফসীরকারেরা দুই ভাগ। বেশিরভাগের মতে এটি তাঁর আসল নামায। বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, শুআইব (আঃ) অনেক বেশি নামায পড়তেন, সে কারণেই তারা এ কথা বলেছিল। মুয়াসসার অর্থ করে: এই যে নামায তুমি নিয়মিত পড়ে চলেছ। মাআরিফুল কুরআন বলে, তাঁর নামায কওমের সবার জানা ছিল, কারণ তিনি সবসময় তাতে লেগে থাকতেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same picture under the words it is narrated: Shu'ayb was much in prayer, constant in worship both obligatory and voluntary, and he used to say that prayer forbids indecency and wrong. So when he commanded and forbade them, they taunted him with the abundant prayer they saw him keep, and mocked him. Ma'arif al-Qur'an reads it the same way: they threw his prayer back at him, as if it were what taught him to say such wild things.",
+            "bn": "কুরতুবী 'বর্ণিত আছে' বলে একই ছবি আঁকেন। শুআইব (আঃ) খুব বেশি নামায পড়তেন, ফরয-নফল সব ইবাদতে লেগে থাকতেন, আর বলতেন, নামায অশ্লীলতা ও মন্দ কাজ থেকে বিরত রাখে। তাই তিনি যখন তাদের আদেশ-নিষেধ করলেন, তারা তাঁকে খোঁটা দিল সেই নামায নিয়েই, যা তাঁকে অবিরাম পড়তে দেখত, আর তাঁকে নিয়ে ঠাট্টা করল। মাআরিফুল কুরআনও একইভাবে পড়ে: তারা তাঁর নামাযকেই তাঁর দিকে ছুড়ে মারল, যেন এই নামাযই তাঁকে এমন আজগুবি কথা শিখিয়েছে।"
+          },
+          {
+            "en": "A second view takes salat here as reading or recitation. Al-Qurtubi gives it from Sufyan on the authority of al-A'mash: your recitation commands you. At-Tabari carries the same from al-A'mash, through ath-Thawri, and Ibn Kathir and al-Baghawi both relay al-A'mash as well. Al-Qurtubi also brings a wider statement from al-Hasan: Allah sent no prophet without prescribing prayer and zakat upon him. This article does not choose between the two.",
+            "bn": "দ্বিতীয় মতে এখানে সালাত মানে পাঠ বা তিলাওয়াত। কুরতুবী মতটি আনেন সুফয়ানের সূত্রে আ'মাশ থেকে: তোমার তিলাওয়াত কি তোমাকে হুকুম দেয়। তাবারীও সাওরীর মাধ্যমে আ'মাশ থেকে একই কথা আনেন। ইবন কাসীর ও বাগাভীও আ'মাশের মতটি উল্লেখ করেন। কুরতুবী হাসান থেকে আরও ব্যাপক একটি কথা আনেন: আল্লাহ এমন কোনো নবী পাঠাননি, যাঁর উপর নামায ও যাকাত ফরয করেননি। এ প্রবন্ধ দুটির মধ্যে কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Taunt That Spoke True",
+          "bn": "ঠাট্টার মুখে সত্য কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir frames the whole line as sarcasm, and then relays a remark from al-Hasan on its first half that turns the sarcasm around: yes, by Allah, his prayer did command them to leave what their fathers used to worship. The same words can therefore be heard twice. From Madyan they were a sneer at a man who prayed too much for their liking. From al-Hasan they are a plain statement of fact.",
+            "bn": "ইবন কাসীর পুরো বাক্যটিকে বিদ্রূপ হিসেবেই পড়েন। তারপর এর প্রথম অংশ নিয়ে হাসানের একটি মন্তব্য আনেন, যা বিদ্রূপটাকেই উল্টে দেয়: হ্যাঁ, আল্লাহর কসম, তাঁর নামায সত্যিই তাদের হুকুম দিত, বাপদাদারা যার পূজা করত, তা ছেড়ে দিতে। ফলে একই কথা দুইভাবে শোনা যায়। মাদইয়ানবাসীর মুখে এটা ছিল এমন এক মানুষকে খোঁচা, যিনি তাদের রুচির চেয়ে বেশি নামায পড়েন। হাসানের মুখে এটা নিছক এক সত্য বিবরণ।"
+          },
+          {
+            "en": "As-Sa'di gives their meaning as: there is no ground for your prohibition except that you pray to Allah and worship Him; must we then leave what our fathers worshipped, ancients of sense, for a word with no proof except that it suits you? Then he turns it. What they put out as mockery is not as they supposed but as they said: his prayer did command him to forbid them, for prayer forbids indecency and wrong, a point that rests on 29:45. And what indecency is greater, he asks, than worshipping other than Allah and withholding or stealing people's rights through the measure and the scale?",
+            "bn": "সাদীর ভাষায় তাদের কথার মর্ম ছিল এই: তুমি আল্লাহর নামায পড়ো, তাঁর ইবাদত করো, এ ছাড়া আমাদের নিষেধ করার আর কোনো কারণ তোমার নেই। তাহলে কি আমরা আমাদের বুদ্ধিমান পূর্বপুরুষদের উপাস্য ছেড়ে দেব এমন এক কথার জন্য, যার পক্ষে প্রমাণ বলতে শুধু এটুকু যে তা তোমার মনমতো? এরপর তিনি কথাটা ঘুরিয়ে দেন। ঠাট্টা করে তারা যা বলেছে, ব্যাপারটা তাদের ধারণামতো নয়, তাদের কথামতোই। তাঁর নামায সত্যিই তাঁকে হুকুম দিত তাদের নিষেধ করতে, কারণ নামায অশ্লীলতা ও মন্দ কাজ থেকে বিরত রাখে, যে কথার ভিত্তি ২৯:৪৫। তিনি প্রশ্ন রাখেন, আল্লাহ ছাড়া অন্যের ইবাদত, আর মাপ ও ওজনে মানুষের হক আটকে রাখা বা চুরি করার চেয়ে বড় অশ্লীলতা আর কী?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clipped Coins and Short Weight",
+          "bn": "কাটা মুদ্রা, কম ওজন"
+        },
+        "p": [
+          {
+            "en": "The second clause, aw an naf'ala fi amwalina ma nasha', or that we do with our wealth what we will, is explained several ways. At-Tabari names two together: breaking and cutting the dirhams, and shortchanging people in measure and weight. He relays from Zayd ibn Aslam that among the things Shu'ayb forbade them was clipping the dirhams, the narrator being unsure whether the word was clipping or cutting. From Muhammad ibn Ka'b al-Qurazi he records: it reached me that the people of Shu'ayb were punished over cutting the dirhams, and I found that in the Qur'an, and then recites this verse.",
+            "bn": "দ্বিতীয় বাক্যাংশ, আও আন নাফআলা ফী আমওয়ালিনা মা নাশা: কিংবা আমাদের সম্পদে আমরা যা খুশি তা করি। এর ব্যাখ্যা কয়েক রকম। তাবারী দুটি কথা একসঙ্গে বলেন: দিরহাম ভাঙা ও কেটে নেওয়া, আর মাপে ও ওজনে মানুষকে ঠকানো। তিনি যায়দ ইবন আসলাম থেকে বর্ণনা করেন, শুআইব (আঃ) যেসব কাজে নিষেধ করতেন, তার একটি ছিল দিরহামের কিনারা ছেঁটে নেওয়া। বর্ণনাকারী নিশ্চিত ছিলেন না, শব্দটা ছাঁটা ছিল নাকি কাটা। মুহাম্মাদ ইবন কা'ব আল-কুরাযী থেকে তিনি আনেন: আমার কাছে খবর পৌঁছেছে, শুআইবের কওমকে দিরহাম কাটার কারণে শাস্তি দেওয়া হয়েছিল, আর আমি তা কুরআনে পেয়েছি। এরপর তিনি এই আয়াতটি পড়েন।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, gives their retort at length: he forbade them to cut dinars and dirhams, and they said these are only our wealth, we do with it what we will; if we wish we cut it, if we wish we spend it, if we wish we throw it away. Al-Qurtubi describes the practice: they clipped the edges of whole coins to keep the clippings, took whole coins by count and clipped ones by weight, and cheated in the weighing. He relays from Malik, through Ibn Wahb, that they used to break dinars and dirhams, and says Sa'id ibn al-Musayyib, Zayd ibn Aslam and others said the same.",
+            "bn": "তাবারীতে ইবন যায়দ তাদের জবাবটা খোলাসা করে বলেন। শুআইব (আঃ) তাদের দীনার আর দিরহাম কাটতে নিষেধ করলেন। তারা বলল, এ তো আমাদেরই সম্পদ, যা খুশি করব। চাইলে কাটব, চাইলে খরচ করব, চাইলে ফেলে দেব। কুরতুবী কাজটার বিবরণ দেন। তারা আস্ত মুদ্রার কিনারা ছেঁটে কুচিগুলো নিজেদের জন্য রেখে দিত। আস্ত মুদ্রা নিত গুনে, ছাঁটা মুদ্রা দিত ওজনে, আর ওজনেও ঠকাত। তিনি ইবন ওয়াহবের মাধ্যমে মালিক থেকে আনেন, তারা দীনার-দিরহাম ভেঙে ফেলত। তিনি আরও জানান, সাঈদ ইবনুল মুসাইয়িব, যায়দ ইবন আসলাম ও অন্যরাও একই কথা বলেছেন।"
+          },
+          {
+            "en": "Others read the clause more broadly. Ibn Kathir gives it as their refusal to abandon lightening the scale on his word, since this is our wealth and we do with it as we please. Ath-Thawri, in Ibn Kathir, says they meant zakat. Al-Qurtubi records, under it is said, that they meant shortchanging by mutual consent: if we agree on it among ourselves, why do you stop us? Al-Muyassar has them refuse to stop handling their earnings by whatever trickery they could, and as-Sa'di names the full measure and the rights due in wealth.",
+            "bn": "অন্যরা বাক্যাংশটিকে আরও বড় পরিসরে পড়েন। ইবন কাসীরের ব্যাখ্যায় তারা বলছে, তোমার কথায় আমরা ওজনে কম দেওয়া ছাড়ব না, এ আমাদের সম্পদ, যা খুশি করব। ইবন কাসীর সাওরী থেকে আনেন, তারা যাকাতের কথা বোঝাচ্ছিল। কুরতুবী 'বলা হয়েছে' বলে আরেকটি মত আনেন: পরস্পর রাজি হয়ে কম দেওয়ার কথা। আমরা নিজেরা মিলেমিশে রাজি হলে তুমি বাধা দাও কেন? মুয়াসসারে তারা বলছে, যত কৌশল আর ফন্দি পারি, তা দিয়ে রোজগার করা আমরা থামাব না। সাদী উল্লেখ করেন পুরো মাপ আর সম্পদে যেসব হক আদায় করা ফরয, সেগুলোর কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commanded to Leave Off",
+          "bn": "ছেড়ে দেওয়ার হুকুম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari raises an objection himself. How can his prayer be said to command them to do with their wealth what they will, when that is the very thing he forbade? The meaning, he answers, is not what the objector imagines, and the scholars of Arabic differ over it. Some Basran grammarians took it as: does your prayer command you that we leave what our fathers worship, or that we leave doing with our wealth what we will? Some Kufan grammarians said much the same.",
+            "bn": "তাবারী নিজেই একটি আপত্তি তোলেন। শুআইব (আঃ) তো সম্পদে যা খুশি করতে নিষেধ করছিলেন। তাহলে তাঁর নামায তাদের যা খুশি করার হুকুম দেয়, এ কথা কীভাবে হয়? তাঁর জবাব, আপত্তিকারী যা ভাবছে, অর্থটা তা নয়। আরবি ভাষাবিদেরা এ নিয়ে ভিন্নমত পোষণ করেছেন। বসরার কিছু ব্যাকরণবিদ অর্থ করেছেন: তোমার নামায কি তোমাকে হুকুম দেয় যে আমাদের বাপদাদারা যার পূজা করে তা আমরা ছেড়ে দিই, অথবা সম্পদে যা খুশি করা ছেড়ে দিই? কুফার কিছু ব্যাকরণবিদও প্রায় একই কথা বলেছেন।"
+          },
+          {
+            "en": "The Kufan account at-Tabari reports allows a second route, in which the command works like a prohibition: does your prayer command you this and forbid us that? Al-Qurtubi names al-Farra' for that sense: or it forbids us to do with our wealth what we will. A different reading removes the difficulty. Al-Qurtubi records that as-Sulami and ad-Dahhak ibn Qays read it as that you do with our wealth what you will, meaning what you, Shu'ayb, will. At-Tabari notes this reading from some readers he does not name, and says it raises no difficulty, since the second that then joins the first.",
+            "bn": "তাবারী কুফার যে মত উল্লেখ করেন, তাতে আরেকটি পথও খোলা আছে। সেখানে হুকুম কাজ করে নিষেধের মতো: তোমার নামায কি তোমাকে এটা করতে বলে, আর আমাদের ওটা করতে নিষেধ করে? কুরতুবী এ অর্থের জন্য ফাররার নাম নেন: অথবা আমাদের নিষেধ করে, যেন সম্পদে যা খুশি তা না করি। ভিন্ন এক কিরাআত জটিলতাটাই দূর করে দেয়। কুরতুবী জানান, সুলামী ও দাহহাক ইবন কায়স পড়েছেন এভাবে: তুমি আমাদের সম্পদে যা খুশি করবে, অর্থাৎ হে শুআইব, তোমার যা খুশি। তাবারী নাম না নিয়ে কিছু কারীর এই পাঠ উল্লেখ করেন। তিনি বলেন, এভাবে পড়লে কোনো জটিলতা থাকে না, কারণ তখন দ্বিতীয় 'আন' প্রথমটির সঙ্গে যুক্ত হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise Worn Inside Out",
+          "bn": "উল্টো করে পরা প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "The verse closes: innaka la-anta l-halimu r-rashid, you are indeed the forbearing, the right-minded. At-Tabari defines them first. The halim is the one whom anger does not drive to do what he would not do when content; the rashid here is one sound in his command that they leave the idols. Then he says what the people meant: they were enemies of Allah who said it in mockery, and by these words they called him foolish and ignorant. He relays they are mocking from Ibn Jurayj, and the same from Ibn Zayd.",
+            "bn": "আয়াতটি শেষ হয়: ইন্নাকা লা আনতাল হালীমুর রাশীদ, তুমি তো বড়ই সহনশীল, সুবুদ্ধিসম্পন্ন। তাবারী আগে শব্দ দুটোর অর্থ বলেন। হালীম সেই মানুষ, রাগ যাকে এমন কিছু করতে বাধ্য করে না, যা খুশি থাকলে সে করত না। আর এখানে রাশীদ মানে মূর্তি ছাড়ার যে হুকুম তিনি দিচ্ছেন, তাতে যিনি সঠিক। তারপর তিনি বলেন লোকগুলো আসলে কী বোঝাতে চেয়েছিল। তারা আল্লাহর দুশমন, কথাটা বলেছে বিদ্রূপ করে, আর এই কথা দিয়ে তাঁকে বোকা ও অজ্ঞ সাব্যস্ত করেছে। ইবন জুরাইজ থেকে তিনি আনেন, তারা ঠাট্টা করছিল। ইবন যায়দ থেকেও একই কথা আনেন।"
+          },
+          {
+            "en": "Ibn Kathir names Ibn 'Abbas, Maymun ibn Mihran, Ibn Jurayj, Ibn Aslam and Ibn Jarir as saying it was mockery, and al-Qurtubi gives the same from Qatada. Al-Muyassar glosses it as you are the sensible one, good at managing wealth, said in mockery. Al-Baghawi reports from Ibn 'Abbas that they meant the foolish, the errant, since the Arabs describe a thing by its opposite, calling a man who has been stung salim, sound, and a waterless desert mafaza, a place of safety. Al-Qurtubi has the same examples from Sufyan ibn 'Uyayna, and as-Sa'di reads it the same way.",
+            "bn": "ইবন কাসীর ইবন আব্বাস (রাঃ), মায়মূন ইবন মিহরান, ইবন জুরাইজ, ইবন আসলাম ও ইবন জারীরের নাম নেন, যাঁদের মতে এটা ছিল বিদ্রূপ। কুরতুবী একই কথা কাতাদা থেকে আনেন। মুয়াসসার অর্থ করে: তুমিই তো বুদ্ধিমান, সম্পদ সামলাতে ওস্তাদ, আর বলে, কথাটা ঠাট্টা করে বলা। বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন, তারা আসলে বোঝাতে চেয়েছিল বোকা, পথভ্রষ্ট। আরবরা কোনো জিনিসকে তার উল্টো নামে ডাকে। দংশনে আহত মানুষকে বলে সালীম, অর্থাৎ নিরাপদ। পানিহীন মরুভূমিকে বলে মাফাযা, অর্থাৎ রক্ষা পাওয়ার জায়গা। কুরতুবী একই উদাহরণ আনেন সুফয়ান ইবন উয়াইনা থেকে। সাদীও কথাটা এভাবেই পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Said in Earnest",
+          "bn": "নাকি মন থেকেই বলা"
+        },
+        "p": [
+          {
+            "en": "Two more readings stand apart from sarcasm. Al-Qurtubi gives, first in his list, the sense in your own estimation, by your claim, and compares 44:49; al-Baghawi lists it too, under it is said. Then al-Qurtubi gives the view he calls better than all of these, which he says what comes before and after supports: you truly are forbearing and right-minded, so how can you command us to leave what our fathers worshipped? They found it strange, he explains, given his much prayer and his evident good sense, and the reply in 11:88 shows they said it as their real belief about him.",
+            "bn": "নিছক বিদ্রূপের বাইরেও দুটি ব্যাখ্যা আছে। কুরতুবী তাঁর তালিকায় প্রথমেই আনেন এই অর্থ: তোমার নিজের ধারণায়, তোমার দাবিমতে। এর সঙ্গে তিনি ৪৪:৪৯ মিলিয়ে দেখান। বাগাভীও 'বলা হয়েছে' বলে এ অর্থটি উল্লেখ করেন। এরপর কুরতুবী সেই মত আনেন, যাকে তিনি এ সবের চেয়ে উত্তম বলেন, আর বলেন আগের ও পরের কথা তার পক্ষে সাক্ষ্য দেয়: তুমি সত্যিই সহনশীল, সুবুদ্ধিসম্পন্ন, তাহলে বাপদাদার উপাস্য ছাড়তে বলো কী করে? তাঁর ব্যাখ্যায়, এত নামায আর এত স্পষ্ট বিচারবুদ্ধি দেখে তারা অবাক হয়েছিল। ১১:৮৮ আয়াতের জবাব দেখায়, তারা কথাটা বলেছিল তাঁর সম্পর্কে নিজেদের আসল ধারণা থেকেই।"
+          },
+          {
+            "en": "Al-Baghawi records the same sense under it is said: you are among us forbearing and right-minded, and it does not suit you to split your people's unity and oppose their religion. He compares what Salih's people said to their prophet in 11:62. So the closing words are read as open mockery, as naming by the opposite, as by your own claim, and as sincere regard turned into reproach. The commentators hold all four, al-Qurtubi with a stated preference, and this article settles none of them.",
+            "bn": "বাগাভীও 'বলা হয়েছে' বলে একই অর্থ আনেন: তুমি আমাদের মধ্যে সহনশীল, সুবুদ্ধিসম্পন্ন মানুষ। নিজের কওমের ঐক্য ভেঙে তাদের ধর্মের বিরোধিতা করা তোমাকে মানায় না। এর সঙ্গে তিনি তুলনা করেন ১১:৬২ আয়াতে সালিহ (আঃ)-কে তাঁর কওমের বলা কথার। তাহলে শেষ কথাটির চার রকম পাঠ দাঁড়াল: খোলাখুলি বিদ্রূপ, উল্টো নামে ডাকা, তোমার নিজের দাবিমতে, আর আন্তরিক সম্মান, যা ভর্ৎসনায় রূপ নিয়েছে। তাফসীরকারেরা চারটিই ধরে রেখেছেন, কুরতুবী নিজের পছন্দ জানিয়েছেন, আর এ প্রবন্ধ কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Narration About Coinage",
+          "bn": "মুদ্রা নিয়ে একটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Under the reading about coins, al-Qurtubi cites the book of Abu Dawud. The entry, Sunan Abu Dawud 3449, reads in full: \"Narrated 'Alqamah b. 'Abdullah: On the authority of his father, who said: The Messenger of Allah (ﷺ) forbade to break the coins of the Muslims current among them except for some defect.\" Abu Dawud gives no grading of his own for it. It is a general ruling about coinage and is not narrated about this verse; it is al-Qurtubi who sets it beside the verse.",
+            "bn": "মুদ্রা-সংক্রান্ত ব্যাখ্যার আলোচনায় কুরতুবী আবু দাউদের কিতাব থেকে একটি বর্ণনা আনেন। সুনান আবু দাউদের ৩৪৪৯ নম্বর বর্ণনাটি পুরোটা এরকম: \"আলকামা ইবন আবদুল্লাহ তাঁর পিতা থেকে বর্ণনা করেন, তিনি বলেন: রাসূলুল্লাহ ﷺ মুসলিমদের মধ্যে প্রচলিত মুদ্রা ভাঙতে নিষেধ করেছেন, তবে কোনো ত্রুটি থাকলে ভিন্ন কথা।\" (আমাদের অনুবাদ) আবু দাউদ নিজে এর কোনো মান নির্ধারণ করেননি। এটি মুদ্রা নিয়ে সাধারণ একটি বিধান, এই আয়াত প্রসঙ্গে বর্ণিত হয়নি। আয়াতের পাশে একে রেখেছেন কুরতুবী নিজে।"
+          },
+          {
+            "en": "Al-Qurtubi explains the reason he sees in it: whole coins do the work they exist for, but once broken they become mere goods and lose that use, which harms people. None of the fetched commentaries attaches a sound hadith to the verse itself. Ma'arif al-Qur'an relays, without a source, a saying about Shu'ayb's eloquence ascribed to the Prophet ﷺ; it is ungraded there, and it is only mentioned.",
+            "bn": "কুরতুবী এর পেছনের কারণ ব্যাখ্যা করেন। আস্ত মুদ্রা তার আসল কাজটা করে। ভেঙে গেলে তা নিছক পণ্যে পরিণত হয়, সেই উপকারিতা আর থাকে না, ফলে মানুষের ক্ষতি হয়। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এই আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। মাআরিফুল কুরআন শুআইব (আঃ)-এর বাগ্মিতা নিয়ে নবী ﷺ-এর প্রতি আরোপিত একটি কথা কোনো সূত্র ছাড়া উল্লেখ করে। সেখানে এর কোনো মান বলা নেই, তাই এখানে শুধু উল্লেখটুকুই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Worship Meets the Market",
+          "bn": "ইবাদত যেখানে বাজারে নামে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws the lesson it finds in the reply: the people of Madyan too thought religion was confined to acts of worship and had nothing to do with dealings, so that everyone could earn and spend at will, and any restriction on that was no business of religion. The wording itself carries the pairing, since a single question joins what our fathers worship with our wealth. Madyan refused the two together because Shu'ayb (AS) had brought them together.",
+            "bn": "মাআরিফুল কুরআন এ জবাব থেকে একটি শিক্ষা টানে। মাদইয়ানবাসীও ভাবত, ধর্ম শুধু ইবাদতের আনুষ্ঠানিকতায় সীমাবদ্ধ, লেনদেনের সঙ্গে তার কোনো সম্পর্ক নেই। যার যেমন খুশি আয় করবে, খরচ করবে। এতে বাধা দেওয়া ধর্মের কাজ নয়। আয়াতের শব্দেও এই জোড়টা আছে। একটিমাত্র প্রশ্নে তারা বাপদাদার উপাস্য আর নিজেদের সম্পদকে একত্রে গেঁথেছে। শুআইব (আঃ) দুটি বিষয়কে একত্র করেছিলেন বলেই মাদইয়ান দুটিকেই একসঙ্গে প্রত্যাখ্যান করল।"
+          },
+          {
+            "en": "The verse reports what one people said to their prophet. It describes Madyan as the text describes them and licenses nothing against any living person or community; no reader is entitled to cast a neighbour, a trade or a town as Shu'ayb's people. What it leaves with the reader is a question about himself: whether his prayer has anything to say to his own scale, and whether he would join the laughter when someone's devotion asks something of him.",
+            "bn": "আয়াতটি একটি কওম তাদের নবীকে কী বলেছিল, তার বিবরণ দেয়। আয়াত মাদইয়ানের কথা ততটুকুই বলে, যতটুকু কুরআন বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কোনো প্রতিবেশী, কোনো পেশা বা কোনো জনপদকে শুআইবের কওম বলে দাগিয়ে দেওয়ার অধিকার কোনো পাঠকের নেই। আয়াত পাঠকের হাতে যা রেখে যায়, তা তার নিজের সম্পর্কে প্রশ্ন। তার নামাযের কি তার নিজের দাঁড়িপাল্লাকে কিছু বলার আছে? আর কারও ইবাদত যখন তার কাছে কিছু দাবি করে, সে কি তখন হাসির দলে যোগ দেবে?"
+          }
+        ]
+      }
+    ]
+  },
   "11:88": {
     "sections": [
       {

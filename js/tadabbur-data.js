@@ -45617,6 +45617,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the truth you carry is explained away as madness, you need not argue for your sanity. Say plainly where you stand, with Allah as your witness.",
     "lessonBn": "আপনার বহন করা সত্যকে কেউ পাগলামি বলে উড়িয়ে দিলে নিজের সুস্থতা নিয়ে তর্কের দরকার নেই। আল্লাহকে সাক্ষী রেখে সোজাসুজি বলে দিন, আপনি কোথায় দাঁড়িয়ে আছেন।"
+  },
+  "11:87": {
+    "reflectionEn": "Shu'ayb asked Madyan for two things: worship Allah alone, and give the full measure. They argued with neither. They laughed at the man asking. Is it your prayer that tells you this? As if prayer belonged at the prayer mat and the scale belonged to them. Then they called him the forbearing, the right-minded, and meant the opposite. Yet the taunt says more than they knew. His prayer did reach into their market, because worship that stays on the mat has not finished its work. The question now turns to me. Does my prayer have anything to say about how I earn, weigh and spend? And when a sincere person is mocked for his devotion, which side of the laughter am I standing on?",
+    "reflectionBn": "শুআইব (আঃ) মাদইয়ানবাসীর কাছে দুটো জিনিস চেয়েছিলেন: শুধু আল্লাহর ইবাদত, আর মাপে পুরো দেওয়া। তারা কোনোটার বিরুদ্ধেই যুক্তি দাঁড় করায়নি। হেসেছে যিনি চাইছেন, তাঁকে নিয়ে। তোমার নামাযই কি তোমাকে এসব শেখায়? যেন নামাযের জায়গা জায়নামায, আর দাঁড়িপাল্লা একান্তই তাদের ব্যাপার। তারপর তাঁকে ডেকেছে বড় সহনশীল, বড় সুবুদ্ধির মানুষ বলে, অথচ বোঝাতে চেয়েছে উল্টোটা। কিন্তু ঠাট্টার ভেতর দিয়েই এমন সত্য বেরিয়ে এসেছে, যা তারা নিজেরাও টের পায়নি। তাঁর নামায সত্যিই তাদের বাজার পর্যন্ত পৌঁছেছিল। যে ইবাদত জায়নামাযেই থেমে যায়, তার কাজ তখনো বাকি। প্রশ্নটা এবার আমার দিকে ফেরে। আমি কীভাবে আয় করি, মাপি আর খরচ করি, সে ব্যাপারে আমার নামাযের কি কিছু বলার আছে? আর কোনো আন্তরিক মানুষকে তার ইবাদতের জন্য যখন ঠাট্টা করা হয়, তখন আমি হাসির কোন পাশে দাঁড়িয়ে থাকি?",
+    "pointsEn": [
+      "Where in my week does my prayer stop at the door, while my earning carries on as if I had never prayed?",
+      "Is there anything I own that I treat as mine to do with as I please, even where someone else has a right in it?",
+      "Which habit do I keep only because those before me kept it, and have I ever asked what it rests on?",
+      "Have I ever praised someone with words I meant as an insult, or laughed along when others did?",
+      "When someone's devotion makes me uncomfortable, do I look at my own conduct or make fun of theirs?"
+    ],
+    "pointsBn": [
+      "সপ্তাহের কোথায় আমার নামায দরজায় এসে থেমে যায়, আর আমার রোজগার এমনভাবে চলতে থাকে যেন আমি নামাযই পড়িনি?",
+      "আমার এমন কোনো সম্পদ কি আছে, যাকে আমি ভাবি পুরোপুরি আমার, যা খুশি করব, অথচ তাতে অন্যেরও হক আছে?",
+      "কোন অভ্যাসটা আমি শুধু এ কারণে ধরে রেখেছি যে আগের লোকেরা তা করত? কখনো কি খুঁজে দেখেছি, তার ভিত্তি কী?",
+      "প্রশংসার শব্দে কাউকে খোঁচা দিয়েছি কখনো? কিংবা অন্যেরা যখন দিয়েছে, তাদের সঙ্গে হেসেছি?",
+      "কারও ইবাদত দেখে যখন অস্বস্তি লাগে, আমি কি নিজের আমলের দিকে তাকাই, নাকি তাকে নিয়েই ঠাট্টা করি?"
+    ],
+    "lessonEn": "Let your prayer reach your dealings: what you earn, weigh and spend is not outside your worship, and a sincere person's devotion is never something to mock.",
+    "lessonBn": "নামাযকে লেনদেন পর্যন্ত পৌঁছাতে দিন। কী আয় করেন, কীভাবে মাপেন, কোথায় খরচ করেন, এর কোনোটাই ইবাদতের বাইরে নয়। আর কারও আন্তরিক ইবাদত কখনো ঠাট্টার বিষয় নয়।"
   }
 };
 
