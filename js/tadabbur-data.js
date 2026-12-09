@@ -45597,6 +45597,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let your own relief end your concern for others. His fear had barely left him before he was pleading for a sentenced people, and the next verse praises his forbearance.",
     "lessonBn": "নিজের স্বস্তি যেন অন্যের জন্য দুশ্চিন্তা শেষ করে না দেয়। ভয় কাটতে না কাটতেই তিনি দণ্ডিত এক জাতির হয়ে আবেদন করছিলেন, আর পরের আয়াতই তাঁর সহিষ্ণুতার প্রশংসা করে।"
+  },
+  "11:54": {
+    "reflectionEn": "They had run out of answers, so they reached for a diagnosis. You only talk like this, they told Hud, because one of our gods has struck you mad. It is an old move: when a message cannot be answered, the messenger is called unwell. He does not stop to defend his sanity. He calls Allah to witness against himself, then calls them to witness too, and says plainly that he is clear of everything they set up beside Him. Nothing in his reply is louder than what they said; it is simply settled. When my conviction is explained away as a sickness, do I start arguing about myself, or do I say again, calmly, where I stand and Who is watching?",
+    "reflectionBn": "জবাব ফুরিয়ে গেলে তারা একটা রোগের নাম খুঁজে নিল। হূদ (আঃ)-কে বলল, তুমি এসব বলছ কারণ আমাদের কোনো দেবতা তোমাকে পাগল করে দিয়েছে। কৌশলটা পুরোনো। বার্তার জবাব দেওয়া না গেলে বার্তাবাহককেই অসুস্থ বলে দেওয়া হয়। তিনি নিজের সুস্থতা প্রমাণ করতে থামেন না। প্রথমে আল্লাহকে নিজের উপর সাক্ষী রাখেন, তারপর তাদেরও সাক্ষী হতে বলেন, আর পরিষ্কার জানিয়ে দেন: আল্লাহর সঙ্গে তারা যা কিছু শরীক করে, তার সব থেকে তিনি মুক্ত। তাঁর জবাবে চিৎকার নেই, আছে স্থির এক ঘোষণা। কেউ যখন আমার বিশ্বাসকে রোগ বলে উড়িয়ে দেয়, আমি কি নিজেকে নিয়ে তর্কে নেমে পড়ি? নাকি শান্ত গলায় আবার বলি, আমি কোথায় দাঁড়িয়ে আছি, আর কে সব দেখছেন?",
+    "pointsEn": [
+      "When someone dismisses what I believe as foolishness or a phase, where does my energy go: into defending myself, or into saying the truth plainly once more?",
+      "Have I ever waved away a sincere warning by questioning the speaker's state of mind instead of weighing what was actually said?",
+      "What do I still half fear, as if it could harm me, that I ought to be able to say I am clear of?",
+      "If I called Allah to witness over my position today, is there any part of it I would want to soften first?",
+      "Whose good opinion am I afraid to lose if I say plainly what I will not worship or obey?"
+    ],
+    "pointsBn": [
+      "কেউ যখন আমার বিশ্বাসকে বোকামি বা সাময়িক ঝোঁক বলে উড়িয়ে দেয়, আমার শক্তি কোথায় খরচ হয়: নিজের পক্ষে সাফাই গাইতে, নাকি সত্য কথাটা আরেকবার সোজাসুজি বলতে?",
+      "আন্তরিক কোনো সতর্কবাণীকে কি কখনো বক্তার মাথা ঠিক আছে কি না সেই প্রশ্ন তুলে উড়িয়ে দিয়েছি, অথচ তিনি কী বলেছিলেন তা ভেবে দেখিনি?",
+      "এখনো কোন জিনিসকে আমি মনে মনে একটু ভয় পাই, যেন তা আমার ক্ষতি করতে পারে, অথচ যার সঙ্গে আমার কোনো সম্পর্ক নেই বলে ঘোষণা দিতে পারা উচিত?",
+      "আজ যদি নিজের অবস্থানের উপর আল্লাহকে সাক্ষী রাখি, তার কোনো অংশ কি আগে একটু নরম করে নিতে ইচ্ছা হবে?",
+      "কী ইবাদত করব না, কার হুকুম মানব না, তা সোজাসুজি বললে কার সুধারণা হারানোর ভয় আমাকে চুপ করিয়ে রাখে?"
+    ],
+    "lessonEn": "When the truth you carry is explained away as madness, you need not argue for your sanity. Say plainly where you stand, with Allah as your witness.",
+    "lessonBn": "আপনার বহন করা সত্যকে কেউ পাগলামি বলে উড়িয়ে দিলে নিজের সুস্থতা নিয়ে তর্কের দরকার নেই। আল্লাহকে সাক্ষী রেখে সোজাসুজি বলে দিন, আপনি কোথায় দাঁড়িয়ে আছেন।"
   }
 };
 

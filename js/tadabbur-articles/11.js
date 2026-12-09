@@ -4603,6 +4603,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "Explained Away, Not Answered",
+          "bn": "জবাবের বদলে রোগের নাম"
+        },
+        "p": [
+          {
+            "en": "The account of Aad in Surah Hud runs from 11:50 to 11:60. Hud (AS) has called his people to worship Allah alone (11:50), asked them for no wage (11:51), and promised rain and added strength if they sought forgiveness (11:52). In 11:53 they answer with three refusals: you have brought us no clear proof, we will not leave our gods on your say-so, and we do not believe in you. Our verse opens with the fourth thing they say, and it is no refusal. It is an explanation of him.",
+            "bn": "সূরা হূদে আদ জাতির বিবরণ চলেছে ১১:৫০ থেকে ১১:৬০ পর্যন্ত। হূদ (আঃ) তাদের ডেকেছেন একমাত্র আল্লাহর ইবাদতের দিকে (১১:৫০), এর বিনিময়ে কোনো পারিশ্রমিক চাননি (১১:৫১), আর বলেছেন, ইস্তিগফার করলে আকাশ থেকে অঝোরে বৃষ্টি নামবে, শক্তির উপর শক্তি বাড়বে (১১:৫২)। ১১:৫৩ আয়াতে তারা তিনবার না বলে দেয়: তুমি কোনো স্পষ্ট প্রমাণ আনোনি, তোমার কথায় আমরা আমাদের উপাস্য ছাড়ব না, আর তোমাকে আমরা বিশ্বাস করি না। আমাদের আয়াত খোলে তাদের চতুর্থ কথায়। এবার আর প্রত্যাখ্যান নয়। এবার তাঁকে নিয়েই একটা ব্যাখ্যা।"
+          },
+          {
+            "en": "At-Tabari reads the reply as a single stance. In his paraphrase they say: we will not leave the worship of our gods, and all we say is that what drove you to censure them and forbid their worship is a touch of madness from them. No occasion of revelation is reported. None of the commentaries fetched for this verse mentions one, and the tafsir page for 11:54 at quranx carries Tanwir al-Miqbas, al-Jalalayn, Ibn Kathir and Maududi without a line from al-Wahidi.",
+            "bn": "তাবারী পুরো জবাবটাকে একটি অবস্থান হিসেবে পড়েন। তাঁর ভাষ্যে তারা বলছে: আমরা আমাদের উপাস্যদের ইবাদত ছাড়ব না। আমরা শুধু এটুকুই বলি, তুমি যে ওদের নিন্দা কর আর ওদের ইবাদত করতে নিষেধ কর, তার পেছনে আছে ওদেরই দেওয়া পাগলামির ছোঁয়া। এ আয়াতের কোনো শানে নুযূল বর্ণিত হয়নি। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীরে তার উল্লেখ নেই। কুরআনএক্স-এর ১১:৫৪ পাতায় তানবীরুল মিকবাস, জালালাইন, ইবন কাসীর ও মওদূদী আছেন, কিন্তু ওয়াহিদীর একটি লাইনও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Seven Words, His Nine",
+          "bn": "সাত শব্দ তাদের, নয় শব্দ তাঁর"
+        },
+        "p": [
+          {
+            "en": "The verse runs to sixteen Arabic words, and two parties speak in it. The first seven are theirs: in naqulu illa i'taraka ba'du alihatina bi-su'in. The in at the start is a negative, and illa closes it, so the sentence restricts itself: we say nothing except this. Ibn Kathir gives their words as we think nothing but that, and al-Baghawi has them add that they can read his affair no other way. Notice what the restriction does. It does not open a question about him; it shuts the question down.",
+            "bn": "আয়াতটি ষোলোটি আরবি শব্দের, আর তাতে কথা বলে দুই পক্ষ। প্রথম সাতটি শব্দ তাদের: ইন নাকূলু ইল্লা ই'তারাকা বা'দু আলিহাতিনা বিসূ'। শুরুর ইন এখানে না-বোধক, আর ইল্লা এসে বাক্যটাকে বেঁধে দেয়: আমরা এ ছাড়া আর কিছুই বলি না। ইবন কাসীর তাদের কথা দেন এভাবে, আমরা এ ছাড়া আর কিছু মনে করি না। বাগাভীর ভাষ্যে তারা আরও বলে, তোমার ব্যাপারটাকে আমরা অন্য কোনোভাবে বুঝতেই পারি না। এই বাঁধা বাক্যের কাজটা লক্ষ করুন। তাঁকে নিয়ে কোনো প্রশ্ন এটা খোলে না। প্রশ্নটা বরং বন্ধ করে দেয়।"
+          },
+          {
+            "en": "The remaining nine words begin with qala, he said, and belong to Hud (AS): inni ushhidu Allaha wa-shhadu anni bari'un mimma tushrikun. His sentence runs past the verse. 11:55 opens with min dunihi, other than Him, completing what you associate, and then comes the dare: so plot against me all together. Ibn Kathir reads 11:54 and 11:55 as a single statement, and al-Muyassar runs straight from the witnessing into the dare. This page stays with the witnessing and the disavowal.",
+            "bn": "বাকি নয়টি শব্দ শুরু হয় কালা দিয়ে, মানে সে বলল, আর সেগুলো হূদ (আঃ)-এর: ইন্নী উশহিদুল্লাহা ওয়াশহাদূ আন্নী বারীউম মিম্মা তুশরিকূন। আয়াত যেখানে থামে, তাঁর বাক্য সেখানে থামে না। ১১:৫৫ শুরু হয় মিন দূনিহী দিয়ে, অর্থাৎ তাঁকে ছাড়া। এতে 'তোমরা যা শরীক কর' কথাটা পূর্ণ হয়। তারপর আসে চ্যালেঞ্জ: তোমরা সবাই মিলে আমার বিরুদ্ধে চক্রান্ত কর। ইবন কাসীর ১১:৫৪ ও ১১:৫৫ পড়েন একটিমাত্র বক্তব্য হিসেবে। মুয়াসসারও সাক্ষী রাখার কথা থেকে সোজা চলে যায় সেই চ্যালেঞ্জে। এই লেখা থাকবে সাক্ষ্য আর সম্পর্কচ্ছেদের ঘোষণাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I'tara, What Comes Upon You",
+          "bn": "ই'তারা: যা এসে ভর করে"
+        },
+        "p": [
+          {
+            "en": "I'taraka is the verb they choose. Al-Qurtubi glosses it as asabaka, it has struck you, and al-Baghawi gives the same. Al-Qurtubi then shows the usage: one says 'arahu al-amr and i'tarahu when a matter comes down upon someone. He links it to a word in 22:36, where those who sacrifice are told to feed al-qani' and al-mu'tarr, the second rendered in the translation used here as the beggar. Al-Qurtubi says only that the word comes from this usage, and this article leaves it there.",
+            "bn": "ই'তারাকা: এই ক্রিয়াটাই তারা বেছে নেয়। কুরতুবী এর অর্থ করেন আসাবাকা, অর্থাৎ তোমাকে পেয়ে বসেছে। বাগাভীও একই অর্থ দেন। তারপর কুরতুবী শব্দটির ব্যবহার দেখান: কোনো ব্যাপার কারও উপর এসে পড়লে আরবরা বলে, 'আরাহুল আমরু, ই'তারাহু। এর সঙ্গে তিনি জুড়ে দেন ২২:৩৬ আয়াতের একটি শব্দ। সেখানে কুরবানির পশু থেকে খাওয়াতে বলা হয়েছে আল-কানি' ও আল-মু'তার্রকে, আর এখানে ব্যবহৃত অনুবাদে দ্বিতীয়টির অর্থ যাচ্ঞাকারী। কুরতুবী শুধু এটুকু বলেন যে শব্দটি এই ব্যবহার থেকেই এসেছে। এ লেখাও এর বেশি কিছু দাবি করবে না।"
+          },
+          {
+            "en": "Ba'du alihatina, some of our gods: al-Qurtubi glosses it as our idols. Bi-su'in, with evil, is left open in the Arabic, and every commentator fetched fills it with the same thing. Al-Qurtubi, reporting from Ibn Abbas and others, gives it as madness for your reviling them. At-Tabari has khabal min junun, a derangement that is madness. Ibn Kathir has madness and derangement in your intellect. The evil they mean is a mind struck loose.",
+            "bn": "বা'দু আলিহাতিনা, আমাদের কোনো কোনো উপাস্য: কুরতুবী এর ব্যাখ্যা দেন, আমাদের মূর্তিগুলো। বিসূ', মন্দ কিছু দিয়ে: আরবিতে কথাটা খোলা রাখা হয়েছে, কিন্তু সংগৃহীত প্রত্যেক তাফসীরকার তা ভরাট করেন একই জিনিস দিয়ে। কুরতুবী ইবন আব্বাস ও অন্যদের সূত্রে বলেন, এর মানে পাগলামি, কারণ তুমি ওদের গালি দিয়েছ। তাবারীর শব্দ খাবালুম মিন জুনূন, পাগলামির মতো মস্তিষ্কবিকৃতি। ইবন কাসীর বলেন, তোমার বুদ্ধিতে পাগলামি আর বিকার। তারা যে মন্দের কথা বলছে, তা হল বিগড়ে দেওয়া মাথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Charge, Several Wordings",
+          "bn": "এক অভিযোগ, নানা ভাষ্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives their meaning in full: we think nothing except that some god among them has struck you with madness and derangement in your mind, because you forbid their worship and find fault with them. Al-Muyassar is shorter: some of our gods struck you with madness because you forbid their worship. Both name a cause as well as an illness. In the people's own account their gods did not strike first. Hud (AS) spoke against them, and the madness was their answer.",
+            "bn": "ইবন কাসীর তাদের কথার পুরো অর্থ দেন: আমাদের ধারণা এ ছাড়া আর কিছু নয় যে দেবতাদের কোনো একজন তোমাকে পাগলামি আর বুদ্ধির বিকারে ফেলেছে, কারণ তুমি ওদের ইবাদত করতে নিষেধ কর আর ওদের দোষ ধর। মুয়াসসার বলে আরও সংক্ষেপে: তুমি ওদের ইবাদতে বাধা দাও, তাই আমাদের কোনো উপাস্য তোমাকে পাগল করে দিয়েছে। দুজনেই রোগের সঙ্গে কারণটাও বলেন। লোকদের নিজেদের হিসাবে দেবতারা আগে আঘাত করেনি। হূদ (আঃ) আগে ওদের বিরুদ্ধে কথা বলেছেন, আর পাগলামি ছিল তার জবাব।"
+          },
+          {
+            "en": "Al-Baghawi spells that answer out as revenge. In his paraphrase: your opposing us and reviling our gods has only one explanation, that one of our gods has struck you with derangement and madness. You reviled our gods, so they took revenge on you by deranging you, and we can take your affair as nothing but this. Tanwir al-Miqbas, on the quranx page, gives the same cause: madness because you vilified them. The charge is a closed circle. His preaching proves the madness, and the madness explains the preaching.",
+            "bn": "বাগাভী সেই জবাবকে খোলাখুলি প্রতিশোধ বলেন। তাঁর ভাষ্যে তাদের যুক্তি এরকম: তুমি যে আমাদের বিরোধিতা কর আর আমাদের উপাস্যদের গালি দাও, তার একটাই ব্যাখ্যা। আমাদের কোনো উপাস্য তোমাকে বিকার আর পাগলামিতে ফেলেছে। তুমি আমাদের দেবতাদের গালি দিয়েছ, তাই ওরা তোমার মাথা বিগড়ে দিয়ে প্রতিশোধ নিয়েছে। তোমার ব্যাপারটাকে আমরা এ ছাড়া আর কিছু ধরতে পারি না। কুরআনএক্স-এর পাতায় তানবীরুল মিকবাসও একই কারণ দেয়: ওদের নিন্দা করার কারণে পাগলামি। অভিযোগটা যেন এক বন্ধ বৃত্ত। তাঁর দাওয়াত পাগলামির প্রমাণ, আবার পাগলামি দিয়েই দাওয়াতের ব্যাখ্যা।"
+          },
+          {
+            "en": "Two commentators add how the madness was supposed to show. As-Sa'di: it struck you with derangement and madness, so you now rave about what makes no sense. Al-Jalalayn, in the English on the quranx page: rendering you insane for your having cursed them, and so you are raving. On the sense, the sources fetched do not disagree. Each says madness, and all but as-Sa'di name the reviling or forbidding of the gods as its cause. They differ only in how much of the people's reasoning they write out.",
+            "bn": "দুজন তাফসীরকার যোগ করেন, বাইরে থেকে সেই পাগলামি কেমন দেখানোর কথা। সা'দী বলেন: তোমাকে বিকার আর পাগলামিতে পেয়েছে, তাই তুমি এখন এমন সব প্রলাপ বকছ যার কোনো মানে হয় না। কুরআনএক্স-এর পাতায় জালালাইনের ইংরেজি অনুবাদেও একই ছবি: ওদের গালি দেওয়ার কারণে তোমাকে পাগল করে দেওয়া হয়েছে, তাই তুমি প্রলাপ বকছ। সংগৃহীত উৎসগুলোর মধ্যে অর্থ নিয়ে কোনো মতভেদ নেই। সবাই বলেন পাগলামি। সা'দী ছাড়া বাকি সবাই এর কারণ হিসেবে দেবতাদের নিন্দা বা তাদের ইবাদতে বাধা দেওয়ার কথা বলেন। পার্থক্য শুধু এতটুকু, লোকদের যুক্তির কতখানি কে লিখে দেখান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where As-Sa'di Pauses",
+          "bn": "সা'দী যেখানে থমকে দাঁড়ান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not move on at once. He stops on what they have done: glory be to Him who sealed the hearts of the wrongdoers. How did they put the most truthful of creation, who brought the truest of truths, at this rank, which a man of sense would be ashamed to repeat about them had Allah not repeated it about them? His remark is about reporting. The words survive only because Allah relates them, and relating a charge is not agreeing with it.",
+            "bn": "সা'দী সঙ্গে সঙ্গে সামনে এগোন না। তারা যা করল, তার উপর থেমে তিনি বলেন: পবিত্র সেই সত্তা, যিনি জালিমদের অন্তরে মোহর মেরে দিয়েছেন। সৃষ্টির মধ্যে সবচেয়ে সত্যবাদী মানুষটি, যিনি নিয়ে এসেছিলেন সবচেয়ে খাঁটি সত্য, তাঁকে তারা কীভাবে এই স্তরে নামিয়ে আনল? আল্লাহ নিজে তাদের এ কথা বর্ণনা না করলে কোনো বিবেকবান মানুষ তা মুখে আনতেও লজ্জা পেত। তাঁর মন্তব্যটা আসলে বর্ণনা নিয়ে। কথাগুলো টিকে আছে শুধু এজন্য যে আল্লাহ সেগুলো উদ্ধৃত করেছেন। আর কোনো অভিযোগ উদ্ধৃত করা মানে তা মেনে নেওয়া নয়।"
+          },
+          {
+            "en": "That is the stance this page keeps. Madness is the people's word, carried in their mouths and nowhere endorsed. The same people bring a related charge in Surah al-A'raf: in 7:66 their leaders say, we see you in foolishness, and we think you are of the liars. There, in 7:67, Hud (AS) answers it head on: there is not foolishness in me, but I am a messenger from the Lord of the worlds. In Surah Hud he does not take the charge up on its own terms at all.",
+            "bn": "এই লেখাও সেই অবস্থানেই থাকবে। পাগলামি শব্দটা ওই লোকদের। তাদের মুখেই তা উদ্ধৃত, কোথাও তার সমর্থন নেই। একই জাতি কাছাকাছি একটি অভিযোগ তোলে সূরা আ'রাফে। ৭:৬৬ আয়াতে তাদের সর্দাররা বলে, আমরা তোমাকে নির্বুদ্ধিতায় ডুবে থাকতে দেখছি, আর আমাদের ধারণা তুমি মিথ্যাবাদীদের একজন। ৭:৬৭ আয়াতে হূদ (আঃ) সরাসরি তার জবাব দেন: আমার মধ্যে কোনো নির্বুদ্ধিতা নেই, বরং আমি বিশ্বজগতের রবের পাঠানো রাসূল। সূরা হূদে কিন্তু তিনি অভিযোগটাকে তার নিজের শর্তে হাতেই নেন না।"
+          },
+          {
+            "en": "The charge is not his alone. The people of Nuh (AS) say in 23:25 that he is not but a man possessed with madness. 51:52 makes it general: there came not to those before them any messenger except that they said, a magician or a madman. The Prophet ﷺ heard it too, in 15:6 and 68:51. Set beside these, the line in 11:54 is no stray remark of a single people but part of a pattern the Qur'an itself names.",
+            "bn": "অভিযোগটা শুধু তাঁর ভাগেই পড়েনি। ২৩:২৫ আয়াতে নূহ (আঃ)-এর জাতি বলে, এ তো এমন এক লোক যাকে পাগলামিতে পেয়েছে। ৫১:৫২ আয়াত কথাটাকে সাধারণ নিয়ম করে দেয়: তাদের আগের লোকদের কাছেও এমন কোনো রাসূল আসেননি, যাঁকে তারা জাদুকর বা পাগল বলেনি। নবী ﷺ-কেও এ কথা শুনতে হয়েছে, ১৫:৬ আয়াতে, আবার ৬৮:৫১ আয়াতে। পাশাপাশি রাখলে বোঝা যায়, ১১:৫৪-এর কথাটা কোনো এক জাতির খেয়ালি মন্তব্য নয়। এটা এমন এক ধারার অংশ, যার কথা কুরআন নিজেই স্পষ্ট করে বলে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Witnesses, Two Verbs",
+          "bn": "দুই সাক্ষী, দুই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "His reply opens inni ushhidu Allaha, indeed I call Allah to witness. At-Tabari, al-Baghawi and al-Qurtubi all supply 'ala nafsi, against myself. At-Tabari goes on: and I make you witnesses too, O people, that I am free of what you associate. Ibn Kathir adds the same note in brackets, you as well. Al-Muyassar gives each call its object: I call Allah to witness over what I say, and I call you to witness that I am free.",
+            "bn": "তাঁর জবাব শুরু হয় ইন্নী উশহিদুল্লাহা দিয়ে, নিশ্চয়ই আমি আল্লাহকে সাক্ষী রাখছি। তাবারী, বাগাভী ও কুরতুবী তিনজনই যোগ করেন 'আলা নাফসী, আমার নিজের উপর। তাবারী আরও বলেন: হে আমার জাতি, আমি তোমাদেরও সাক্ষী বানাচ্ছি যে, তোমরা যা শরীক কর তা থেকে আমি মুক্ত। ইবন কাসীর বন্ধনীর ভেতরে একই কথা জুড়ে দেন, তোমরাও। মুয়াসসার দুটি ডাকের আলাদা বিষয় বলে দেয়: আমি যা বলছি তার উপর আল্লাহকে সাক্ষী রাখছি, আর তোমাদের সাক্ষী রাখছি যে আমি মুক্ত।"
+          },
+          {
+            "en": "The two calls use different verbs. Ushhidu is I make a witness, said of Allah; wa-shhadu is a command, bear witness, said to them. Al-Qurtubi meets the question this raises, since these were idolaters who had just called him mad. His answer: not that they were people fit to testify, but as the utmost of affirmation, so that you know. Their witness is not called to give his words weight. It is called so that they know, from his own mouth, exactly where he stands.",
+            "bn": "দুটি ডাকে ক্রিয়া আলাদা। উশহিদু মানে আমি সাক্ষী বানাচ্ছি, এটা আল্লাহর বেলায়। ওয়াশহাদূ এক আদেশ, তোমরা সাক্ষী থাক, এটা তাদের প্রতি। এখানে একটা প্রশ্ন ওঠে, কারণ এরা মূর্তিপূজারী, এইমাত্র তাঁকে পাগল বলেছে। কুরতুবী তার জবাব দেন: তারা সাক্ষ্য দেওয়ার যোগ্য ছিল বলে নয়, বরং কথাটাকে চূড়ান্তভাবে পাকা করার জন্য, যাতে তোমরা জেনে নাও। তাঁর কথার ওজন বাড়াতে তাদের সাক্ষ্য চাওয়া হয়নি। চাওয়া হয়েছে যাতে তারা নিজেরাই জেনে যায়, তাঁর নিজের মুখ থেকে, তিনি ঠিক কোথায় দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Free of What They Join",
+          "bn": "শরীক থেকে দায়মুক্তি"
+        },
+        "p": [
+          {
+            "en": "Anni bari'un mimma tushrikun: that I am free of what you associate. At-Tabari: free of the gods and idols you associate in the worship of Allah besides Him. Al-Qurtubi: free of the worship of the idols you worship. Ibn Kathir: innocent of all the rivals and idols. Al-Muyassar: the andad and asnam, rivals and idols, besides Allah. Every gloss places the disavowal on what is worshipped and on its worship. Min dunihi, opening 11:55, completes the clause: besides Him.",
+            "bn": "আন্নী বারীউম মিম্মা তুশরিকূন: তোমরা যা শরীক কর, তা থেকে আমি মুক্ত। তাবারী খুলে বলেন: আল্লাহকে ছেড়ে তাঁর ইবাদতে তোমরা যেসব দেবতা ও মূর্তিকে শরীক কর, তা থেকে আমি মুক্ত। কুরতুবী বলেন: তোমরা যেসব মূর্তির পূজা কর, সেই পূজা থেকে। ইবন কাসীর বলেন: সব প্রতিদ্বন্দ্বী আর মূর্তি থেকে আমি দায়মুক্ত। মুয়াসসার নাম দেয় আন্দাদ আর আসনাম, অর্থাৎ আল্লাহ ছাড়া বানানো সমকক্ষ আর মূর্তি। প্রতিটি ব্যাখ্যায় দায়মুক্তির ঘোষণা পড়ে উপাস্যগুলোর উপর, আর সেগুলোর পূজার উপর। ১১:৫৫-এর শুরুতে মিন দূনিহী বাক্যটাকে শেষ করে: তাঁকে ছাড়া।"
+          },
+          {
+            "en": "The disavowal answers the threat they have just made. They said their gods had struck him; he replies, before the people who serve those gods, that he has nothing to do with them. Al-Muyassar, reading on into 11:55, gives the reason: Hud (AS) was entirely confident that no harm would reach him from them or from their gods. The verse does not stop to prove the idols powerless. It shows a man saying before witnesses what only someone unafraid of them could say.",
+            "bn": "এই দায়মুক্তি তাদের সদ্য দেওয়া হুমকির জবাব। তারা বলেছিল, তাদের দেবতারা তাঁকে আঘাত করেছে। তিনি সেই দেবতাদের পূজারিদের সামনেই জানিয়ে দেন, ওদের সঙ্গে তাঁর কোনো সম্পর্ক নেই। মুয়াসসার ১১:৫৫ পর্যন্ত পড়ে কারণটা সোজা কথায় বলে: হূদ (আঃ) পুরোপুরি নিশ্চিত ছিলেন, তাদের কাছ থেকে বা তাদের দেবতাদের কাছ থেকে কোনো ক্ষতি তাঁর গায়ে লাগবে না। মূর্তিগুলো যে অক্ষম, আয়াত তা প্রমাণ করতে থামে না। আয়াত দেখায় এমন একজন মানুষকে, যিনি সাক্ষীদের সামনে এমন কথা বলছেন, যা ওদের ভয় না পাওয়া মানুষই শুধু বলতে পারে।"
+          },
+          {
+            "en": "The same words return elsewhere. Ibrahim (AS) says them in 6:78, when the sun sets: O my people, indeed I am free from what you associate with Allah. In 6:19 the Prophet ﷺ is told to say that Allah is witness between me and you, and then: indeed, I am free of what you associate. In 6:80 Ibrahim (AS) says, I fear not what you associate with Him, and 39:36 tells of those who threaten the Prophet ﷺ with those other than Him. 3:64 ends on Hud's command: bear witness.",
+            "bn": "একই কথা কুরআনে আরও ফিরে আসে। ৬:৭৮ আয়াতে সূর্য অস্ত গেলে ইবরাহীম (আঃ) বলেন: হে আমার সম্প্রদায়, তোমরা যা কিছু আল্লাহর শরীক কর, তার সঙ্গে আমার কোনো সম্পর্ক নেই। ৬:১৯ আয়াতে নবী ﷺ-কে বলতে বলা হয়, আল্লাহই আমার ও তোমাদের মধ্যে সাক্ষী, আর শেষে বলতে বলা হয়, তোমরা যা শরীক কর তা থেকে আমি সম্পূর্ণ মুক্ত। ৬:৮০ আয়াতে ইবরাহীম (আঃ) বলেন, তোমরা যাদের তাঁর শরীক কর আমি তাদের ভয় করি না। আর ৩৯:৩৬ আয়াত বলে, ওরা নবী ﷺ-কে আল্লাহ ছাড়া অন্যদের ভয় দেখায়। ৩:৬৪ আয়াত শেষ হয় সেই আদেশেই, যা হূদ (আঃ) এখানে দেন: তোমরা সাক্ষী থাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Limits on Reading This",
+          "bn": "এ আয়াত পড়ার সীমা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so none is brought here. The verse tells of Aad, an idol-worshipping people whose end the following verses record (11:58 to 11:60). It describes what they said to their prophet and what he said back. It licenses nothing against any living person or community, and gives no one a warrant to call another person mad or possessed. Its disavowal is from what they associated with Allah, as every commentator fetched explains it.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হয়নি। আয়াতটি আদ জাতির কথা বলে। তারা মূর্তিপূজা করত, আর তাদের পরিণতির কথা আছে পরের আয়াতগুলোতে (১১:৫৮ থেকে ১১:৬০)। আয়াত শুধু বর্ণনা করে, তারা তাদের নবীকে কী বলেছিল আর তিনি কী জবাব দিয়েছিলেন। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাউকে পাগল বা অশুভ কিছুর কবলে পড়া বলে দাগ দেওয়ার অধিকারও কাউকে দেয় না। আয়াতে যে দায়মুক্তির ঘোষণা, তা আল্লাহর সঙ্গে তারা যা শরীক করত তা থেকে। সংগৃহীত প্রত্যেক তাফসীরকার এভাবেই ব্যাখ্যা করেছেন।"
+          },
+          {
+            "en": "There is a second limit. The belief inside the verse, that an offended god strikes a man's mind, is the belief of idolaters, reported and then answered. It is not a teaching about illness. Nothing here supports treating anyone's mental illness as the mark of an offended power, or using the word mad to end an argument. In 11:54 that word is what a people reaches for after refusing to listen, and the Qur'an leaves it in their mouths.",
+            "bn": "আরেকটা সীমাও আছে। আয়াতের ভেতরের বিশ্বাসটা হল, অপমানিত দেবতা মানুষের মাথা বিগড়ে দেয়। এটা মূর্তিপূজারিদের বিশ্বাস। আয়াত তা উদ্ধৃত করে, তারপর তার জবাব দেয়। এটা মানসিক অসুস্থতা নিয়ে কোনো শিক্ষা নয়। কারও মানসিক অসুখকে কোনো অসন্তুষ্ট শক্তির চিহ্ন মনে করার পক্ষে এখানে কিছুই নেই। তর্ক থামিয়ে দিতে কাউকে পাগল বলারও কোনো সমর্থন নেই। ১১:৫৪ আয়াতে শব্দটা এমন এক জাতির মুখের, যারা শুনতে অস্বীকার করার পর এটাকেই আঁকড়ে ধরে। কুরআন শব্দটাকে তাদের মুখেই রেখে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When You Are Called Unwell",
+          "bn": "যখন আপনাকে অসুস্থ বলা হয়"
+        },
+        "p": [
+          {
+            "en": "The exchange has a shape worth carrying away. They meet a call with a diagnosis; he meets the diagnosis with a declaration. He does not ask them to examine him or list proofs of his good sense. He names his witness, names theirs, and says where he stands. Anyone who holds to something true may one day be told it is only a symptom, of upbringing, of a phase, of a narrow mind. The verse shows an answer other than arguing about yourself.",
+            "bn": "এই কথোপকথনের একটা গড়ন আছে, যা মনে রাখার মতো। দাওয়াতের জবাবে তারা দেয় একটা রোগের নাম, আর সেই রোগের নামের জবাবে তিনি দেন একটা ঘোষণা। তিনি বলেন না, আমাকে পরীক্ষা করে দেখ। নিজের বুদ্ধির প্রমাণও গুনিয়ে দেন না। তিনি নিজের সাক্ষীর নাম বলেন, তাদের সাক্ষী হতে বলেন, আর জানিয়ে দেন তিনি কোথায় দাঁড়িয়ে। সত্য আঁকড়ে থাকা যে কাউকে কোনো একদিন শুনতে হতে পারে, এটা নিছক এক উপসর্গ: পারিবারিক শিক্ষার, বয়সের ঝোঁকের, বা সংকীর্ণ মনের। নিজেকে নিয়ে তর্ক করা ছাড়াও যে আরেকটা জবাব আছে, আয়াত তা দেখিয়ে দেয়।"
+          },
+          {
+            "en": "The verse also asks something of the listener. Before calling someone's conviction a sickness, ask whether you have actually answered it. And before saying where you stand, ask whether you would say it with Allah called as witness over your own words, as Hud (AS) did. A statement made that way does not need to be loud. It needs to be true and plain, and the same before the people who mock it as before the people who share it.",
+            "bn": "আয়াত শ্রোতার কাছেও কিছু চায়। কারও বিশ্বাসকে অসুখ বলার আগে নিজেকে জিজ্ঞেস করুন, তার কথার আসল জবাব কি আপনি দিয়েছেন? আর নিজের অবস্থান ঘোষণার আগে ভেবে দেখুন, হূদ (আঃ)-এর মতো নিজের কথার উপর আল্লাহকে সাক্ষী রেখে কি তা বলতে পারবেন? এভাবে বলা কথার জন্য চেঁচাতে হয় না। তাকে হতে হয় সত্য আর সোজা। যারা তা নিয়ে ঠাট্টা করে আর যারা তাতে বিশ্বাস রাখে, দুই দলের সামনেই তা হতে হয় একই রকম।"
+          }
+        ]
+      }
+    ]
+  },
   "11:56": {
     "sections": [
       {
