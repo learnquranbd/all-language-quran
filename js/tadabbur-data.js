@@ -50711,6 +50711,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the step away from harm that is open to you, name your fear honestly, and carry it to Allah in prayer while you are still on the road.",
     "lessonBn": "ক্ষতি থেকে সরে যাওয়ার যে পথ খোলা আছে, সে পথে পা বাড়ান। নিজের ভয় সৎভাবে স্বীকার করুন, আর পথে থাকতেই দোয়ায় তা আল্লাহর কাছে তুলে দিন।"
+  },
+  "28:9": {
+    "reflectionEn": "A chest is opened in a tyrant's house, and the man who has been killing boys like this one is looking at a living infant. One voice in the room speaks against the knife: a comfort of the eye for me and for you; do not kill him. She cannot know who he is. She hopes only that he may be of use to them, or that she may raise him as a son. Then the verse closes on three words: and they did not perceive. A sentence of mercy, spoken without knowing the end, carried the plan of Allah forward. When a word from me could soften a hard decision, do I say it, or wait until I am sure how it will end?",
+    "reflectionBn": "এক জালিমের ঘরে একটি সিন্দুক খোলা হলো। যে লোক এমন শিশুদের একের পর এক মারার হুকুম দিয়ে আসছে, তার সামনে এখন জীবন্ত এক শিশু। গোটা ঘরে একটি কণ্ঠই ছুরির বিরুদ্ধে মুখ খোলে: এ আমার আর তোমার চোখ জুড়ানো ধন, তাকে মেরো না। শিশুটি কে, তিনি জানেন না। তাঁর আশা কেবল এটুকু: হয়তো সে কোনো কাজে আসবে, কিংবা তাকে ছেলে করে নেওয়া যাবে। তারপর আয়াতটি থামে তিনটি শব্দে: আর তারা টের পায়নি। শেষটা না জেনেই বলা দয়ার একটি কথা আল্লাহর পরিকল্পনাকে সামনে এগিয়ে দিল। আমার একটি কথায় যখন কোনো কঠিন সিদ্ধান্ত নরম হতে পারে, তখন কি আমি কথাটা বলি, নাকি ফল কী হবে তা নিশ্চিত না হওয়া পর্যন্ত চুপ করে থাকি?",
+    "pointsEn": [
+      "In which room this month does my voice count when someone's life, job or good name is being decided, and what would a word of mercy sound like there?",
+      "Have I kept quiet on someone's behalf only because I could not see how speaking up would turn out?",
+      "When I take someone in, a child, a newcomer, a colleague, am I weighing what they can do for me, or am I ready to care for them as my own?",
+      "What in my own life can I not perceive right now, and will I trust Allah with the part that is hidden from me?",
+      "Who once spoke up for me when I could not speak for myself, and have I thanked them or prayed for them?"
+    ],
+    "pointsBn": [
+      "এ মাসে কোন জায়গায় আমার কথার দাম আছে, যেখানে কারও জীবন, চাকরি বা সুনাম নিয়ে সিদ্ধান্ত হচ্ছে? সেখানে দয়ার একটি কথা কেমন শোনাত?",
+      "ফল কী হবে বুঝতে পারিনি বলেই কি কখনো কারও পক্ষে কথা না বলে চুপ থেকেছি?",
+      "কোনো শিশু, নতুন কেউ বা সহকর্মীকে যখন কাছে টেনে নিই, তখন কি হিসাব করি সে আমার কী কাজে লাগবে, নাকি তাকে আপন করে দেখাশোনা করতে আমি প্রস্তুত?",
+      "আমার নিজের জীবনে এখন কোন জিনিস আমি টের পাচ্ছি না? যে অংশটা আমার চোখের আড়ালে, তা কি আমি আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "যখন নিজের হয়ে কথা বলার সাধ্য ছিল না, তখন কে আমার পক্ষে মুখ খুলেছিল? তার শুকরিয়া কি আদায় করেছি, তার জন্য দোয়া কি করেছি?"
+    ],
+    "lessonEn": "Speak for mercy when someone's life or good is in the balance, even without knowing the outcome; Allah can carry a small kind word into a plan you cannot see.",
+    "lessonBn": "কারও জীবন বা কল্যাণ যখন ঝুঁকিতে, ফল না জেনেও দয়ার পক্ষে কথা বলুন; আপনার চোখের আড়ালে থাকা পরিকল্পনায় আল্লাহ ছোট একটি সদয় কথাকেও কাজে লাগাতে পারেন।"
   }
 };
 

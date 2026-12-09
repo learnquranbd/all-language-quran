@@ -591,6 +591,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Voice Against the Knife",
+          "bn": "ছুরির বিরুদ্ধে একটি কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "The previous verse left the infant inside Pharaoh's house, lifted from the water by his household. This verse gives the first words spoken over him there. Ibn Kathir sets the scene: when Pharaoh saw the child he meant to kill him, fearing he was one of the Children of Israel, and his wife Asiya bint Muzahim began to argue for the boy, to shield him, and to make him dear to Pharaoh. Al-Qurtubi opens with a report that when Asiya had the chest opened and found a small boy inside, she pitied him and loved him.",
+            "bn": "আগের আয়াতে শিশুটি ফিরআউনের ঘরে পৌঁছে গেছে, তার লোকজন তাকে পানি থেকে তুলে এনেছে। এ আয়াতে শোনা যায় সেখানে শিশুটিকে ঘিরে বলা প্রথম কথা। ইবন কাসীর দৃশ্যটা এভাবে সাজান: শিশুটিকে দেখে ফিরআউন তাকে মেরে ফেলতে চাইল, কারণ তার ভয় ছিল এ বনী ইসরাঈলেরই ছেলে। তখন তার স্ত্রী আসিয়া বিনতে মুযাহিম শিশুটির পক্ষে যুক্তি দিতে লাগলেন, তাকে আগলে দাঁড়ালেন, আর ফিরআউনের মনে তার জন্য মায়া জাগাতে চাইলেন। কুরতুবী শুরু করেন একটি বর্ণনা দিয়ে: আসিয়া সিন্দুকটি খুলিয়ে ভেতরে ছোট্ট এক শিশু দেখলেন, তাঁর দয়া হলো, মনে ভালোবাসা জাগল।"
+          },
+          {
+            "en": "Several commentators say that something reached her heart before she spoke. As-Sa'di says Allah made Pharaoh's wife tender towards the child, and he calls her the virtuous, noble, believing Asiya. Al-Muyassar says that when she saw him, Allah cast love of him into her heart. At-Tabari carries Qatada's short line on the same moment: her mercy was cast upon him when she saw him. Ibn Kathir's English abridgement cites 20:39 for these verses: and I endued you with love from Me. The plea that follows is a heart's first movement, put into words.",
+            "bn": "কথা বলার আগেই তাঁর মনে কিছু একটা পৌঁছেছিল, কয়েকজন তাফসীরকার তা বলেন। সা'দী বলেন, আল্লাহ ফিরআউনের স্ত্রীর মন শিশুটির প্রতি কোমল করে দিলেন। তিনি আসিয়াকে বলেন গুণবতী, মর্যাদাবান, মুমিন নারী। মুয়াসসারের ভাষায়, শিশুটিকে দেখামাত্র আল্লাহ তাঁর অন্তরে তার ভালোবাসা ঢেলে দিলেন। তাবারী একই মুহূর্ত নিয়ে কাতাদার ছোট্ট একটি কথা এনেছেন: তাকে দেখামাত্র তার উপর আসিয়ার মমতা ঢেলে দেওয়া হলো। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ আয়াতগুলোর আলোচনায় ২০:৩৯ উল্লেখ করে: আর আমি তোমার উপর আমার পক্ষ থেকে ভালোবাসা ঢেলে দিয়েছিলাম। এরপর যে আরজি আসে, তা আসলে অন্তরের প্রথম সাড়া, যা মুখের কথায় রূপ পেয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parsing a Comfort of the Eye",
+          "bn": "চোখ জুড়ানো কথার ব্যাকরণ"
+        },
+        "p": [
+          {
+            "en": "Qurratu 'aynin li wa-lak: a comfort of the eye for me and for you. As-Sa'di unpacks the phrase as her request, keep him for us, so that our eyes may be cooled by him. Al-Muyassar renders it, this child will be a source of joy for me and for you. The grammarians then ask why qurratu stands in the nominative. At-Tabari answers that an unspoken subject carries it, this or he: this is a comfort of the eye. Al-Qurtubi gives the same analysis from al-Kisa'i, a predicate whose subject is left implied.",
+            "bn": "কুররাতু আইনিল লী ওয়া লাক: আমার আর তোমার চোখের শীতলতা। সা'দী কথাটাকে আসিয়ার আবদার হিসেবে খুলে বলেন: তাকে আমাদের জন্য রেখে দাও, যাতে তাকে দেখে আমাদের চোখ জুড়ায়। মুয়াসসারের ভাষায়, এ শিশু হবে আমার আর তোমার আনন্দের উৎস। এরপর ব্যাকরণবিদদের প্রশ্ন: কুররাতু শব্দে পেশ কেন? তাবারীর জবাব, এর আগে একটি শব্দ উহ্য আছে, 'এ' কিংবা 'সে'। পুরো কথাটা তাই দাঁড়ায়: এ আমার আর তোমার চোখের শীতলতা। কুরতুবী কিসাঈ থেকে একই বিশ্লেষণ আনেন: শব্দটি বিধেয়, আর যার সম্পর্কে বলা হচ্ছে সেই অংশটি উহ্য।"
+          },
+          {
+            "en": "An-Nahhas, quoted by al-Qurtubi, records a second analysis from Abu Ishaq and calls it far-fetched: qurratu is itself the subject, and its predicate is la taqtuluhu, do not kill him. It is far, an-Nahhas explains, because the meaning would then be that the child was already known as a comfort of the eye. What makes it possible at all is to take the sense as a condition: if he is a comfort of the eye for me and for you, then do not kill him.",
+            "bn": "কুরতুবী নাহহাসের উদ্ধৃতিতে আবু ইসহাকের আরেকটি বিশ্লেষণ আনেন, আর নাহহাস নিজেই সেটাকে দূরবর্তী বলেন। এ মতে কুররাতু শব্দটিই বাক্যের শুরু, আর তার বিধেয় হলো লা তাকতুলূহু, তাকে মেরো না। নাহহাস কারণ দেখান: তাহলে অর্থ দাঁড়ায়, শিশুটি যেন আগে থেকেই চোখের শীতলতা বলে পরিচিত। তবু একভাবে এটা চলতে পারে, যদি কথাটাকে শর্ত হিসেবে ধরা হয়: সে যদি আমার আর তোমার চোখের শীতলতা হয়, তবে তাকে মেরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Her First Sentence Stops",
+          "bn": "আসিয়ার প্রথম বাক্যের সীমা"
+        },
+        "p": [
+          {
+            "en": "A third view, which al-Qurtubi gives without a name, holds that her first sentence is complete at wa-lak, and for you, and that do not kill him begins a new one. An-Nahhas supports it with the reading reported from 'Abd Allah ibn Mas'ud, in which her words run: do not kill him, a comfort of the eye for me and for you. That wording is a non-canonical reading, transmitted as commentary. It is not recited as the Qur'an, and it is cited here only to show where her sentence ends.",
+            "bn": "তৃতীয় একটি মত কুরতুবী আনেন কারও নাম ছাড়াই। এ মতে আসিয়ার প্রথম বাক্য শেষ হয়েছে ওয়া লাক, অর্থাৎ 'আর তোমার' কথায় গিয়ে। 'তাকে মেরো না' থেকে শুরু নতুন বাক্য। নাহহাস এর পক্ষে দলিল দেন আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে বর্ণিত একটি পাঠ দিয়ে, যেখানে কথার ক্রম এমন: তাকে মেরো না, সে আমার আর তোমার চোখের শীতলতা। এ পাঠ প্রচলিত কিরাআতের বাইরের, তাফসীর হিসেবে বর্ণিত। কুরআন হিসেবে তা তিলাওয়াত করা হয় না। এখানে তা আনা হলো কেবল এটুকু দেখাতে যে আসিয়ার বাক্য কোথায় থেমেছে।"
+          },
+          {
+            "en": "Al-Farra' reports a different split. He heard Muhammad ibn Marwan, known as as-Suddi, relate from al-Kalbi, from Abu Salih, from Ibn 'Abbas, that she said only qurratu 'aynin li wa-laka la, a comfort of the eye for me and for you, no, and then, separately, taqtuluhu. Al-Farra' himself judges this a grammatical error, lahn. Ibn al-Anbari gives the reason: if la closed the earlier phrase, the verb left standing would have to be taqtulunahu, with the nun that marks it as indicative.",
+            "bn": "ফাররা ভিন্ন রকম এক বিভাজনের বর্ণনা দেন। তিনি শুনেছেন সুদ্দী নামে পরিচিত মুহাম্মাদ ইবন মারওয়ানকে, যিনি কালবী থেকে, তিনি আবু সালিহ থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন যে আসিয়া শুধু বলেছিলেন: কুররাতু আইনিল লী ওয়া লাকা লা, আমার আর তোমার চোখের শীতলতা, না। তারপর আলাদা করে বলেছিলেন তাকতুলূহু। ফাররা নিজেই এটাকে ভাষার ভুল, লাহন, বলে রায় দেন। ইবনুল আনবারী কারণ ব্যাখ্যা করেন: 'লা' যদি আগের কথার শেষে বসত, তাহলে বাকি ক্রিয়াটিকে হতে হতো তাকতুলূনাহু, শেষে সেই নূন নিয়ে যা সাধারণ বর্তমান-ভবিষ্যৎ রূপের চিহ্ন।"
+          },
+          {
+            "en": "One more detail of form. She says la taqtuluhu, do not kill him, in the plural, not la taqtulhu in the singular, though it is Pharaoh she is speaking to. Al-Qurtubi explains that she addressed him as tyrants are addressed, and as they speak of themselves. The plural is the speech of a court. A woman pleading for a foundling before a king speaks to him in the form his throne expects, and inside that form she asks for one thing only: that the child be allowed to live.",
+            "bn": "রূপের আরেকটি খুঁটিনাটি। আসিয়া বলেছেন লা তাকতুলূহু, বহুবচনে, একবচনের লা তাকতুলহু নয়, অথচ তিনি কথা বলছেন ফিরআউনের সঙ্গে। কুরতুবী ব্যাখ্যা দেন: জালিম শাসকদের যেভাবে সম্বোধন করা হয়, তিনি ফিরআউনকে সেভাবেই সম্বোধন করেছেন। তারা নিজেদের কথাও বলে এভাবে বহুবচনে। বহুবচনটা তাই রাজদরবারের ভাষা। কুড়িয়ে পাওয়া এক শিশুর জন্য রাজার সামনে আরজি জানাতে গিয়ে এক নারী কথা বলেন সেই ভঙ্গিতেই, যা রাজার সিংহাসন আশা করে। আর সেই ভঙ্গির ভেতরে তিনি চান কেবল একটি জিনিস: শিশুটি যেন বেঁচে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yes for Her, No for Him",
+          "bn": "তাঁর জন্য হ্যাঁ, নিজের জন্য না"
+        },
+        "p": [
+          {
+            "en": "The verse records her words and stops; it does not quote his answer. The commentators supply one. In Ibn Kathir, Pharaoh replies: as for you, yes; as for me, no. And so it was, Ibn Kathir adds: Allah guided her through the child and destroyed Pharaoh at his hands. At-Tabari introduces the same reply with dhukira, it is mentioned, and gives it through Muhammad ibn Qays and through as-Suddi. Al-Baghawi's account has Pharaoh spare the boy and tell his wife: perhaps he will benefit you; as for me, I want no benefit from him.",
+            "bn": "আয়াতটি আসিয়ার কথা তুলে ধরে থেমে যায়, ফিরআউনের জবাব উদ্ধৃত করে না। জবাবটা জানান তাফসীরকারেরা। ইবন কাসীরের বর্ণনায় ফিরআউন বলল: তোমার জন্য, হ্যাঁ; আমার জন্য, না। ইবন কাসীর যোগ করেন, হয়েছেও ঠিক তাই। আল্লাহ শিশুটির মাধ্যমে আসিয়াকে হিদায়াত দিলেন, আর তারই হাতে ফিরআউনকে ধ্বংস করলেন। তাবারী একই জবাব আনেন 'উল্লেখ আছে' বলে, মুহাম্মাদ ইবন কায়স ও সুদ্দীর সূত্রে। বাগাভীর বর্ণনায় ফিরআউন শিশুটিকে বাঁচিয়ে রাখল আর স্ত্রীকে বলল: হয়তো সে তোমার উপকারে আসবে; আমি তার কাছ থেকে কোনো উপকার চাই না।"
+          },
+          {
+            "en": "Several reports gather around this reply and what turned on it. At-Tabari carries two that raise a saying to the Prophet ﷺ: one from Muhammad ibn Qays, with no Companion named between him and the Prophet ﷺ, and one through Sa'id ibn Jubayr from Ibn 'Abbas. Al-Qurtubi gives a version with no chain at all. Ibn 'Abbas is also reported on the same point in his own words, through as-Suddi in at-Tabari and through Wahb in al-Baghawi. None is graded by a collector in what was fetched; they are mentioned, not quoted, and no tafsir here attaches a sound hadith to this verse.",
+            "bn": "এ জবাবকে ঘিরে আরও কয়েকটি বর্ণনা আছে, ফিরআউনের উত্তর আর তার উপর কী নির্ভর করছিল সে বিষয়ে। তাবারী এমন দুটি বর্ণনা আনেন, যেখানে একটি কথা নবী ﷺ-এর দিকে সম্পৃক্ত করা হয়েছে। একটি মুহাম্মাদ ইবন কায়স থেকে, যেখানে তাঁর আর নবী ﷺ-এর মাঝে কোনো সাহাবীর নাম নেই। অন্যটি সাঈদ ইবন জুবায়রের সূত্রে ইবন আব্বাস (রাঃ) থেকে। কুরতুবী একটি রূপ আনেন কোনো সনদ ছাড়াই। একই বিষয়ে ইবন আব্বাস (রাঃ)-এর নিজের কথাও বর্ণিত আছে, তাবারীতে সুদ্দীর সূত্রে আর বাগাভীতে ওয়াহবের সূত্রে। যা সংগ্রহ করা হয়েছে তাতে কোনো সংকলক এগুলোর মান নির্ণয় করেননি। তাই এখানে এগুলোর কেবল উল্লেখ, উদ্ধৃতি নয়। এ আয়াতের সঙ্গে কোনো সহীহ হাদীস এখানকার কোনো তাফসীর জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Day She Spoke",
+          "bn": "কোন দিন তিনি বলেছিলেন"
+        },
+        "p": [
+          {
+            "en": "When did she say it? At-Tabari reports that she spoke when Pharaoh was set on killing the child, and that the commentators differ over which day that was. Some said it was the day he was brought in, picked from the water. Al-Qurtubi gives this view to a group: when she told Pharaoh of the find, he took the child at once for an Israelite, set adrift to escape the slaughter, and called for the slaughterers; then she said what the verse records. Al-Baghawi's account from Wahb is also set on the day the chest was opened before Pharaoh.",
+            "bn": "কথাটা তিনি বলেছিলেন কবে? তাবারী জানান, ফিরআউন যখন শিশুটিকে মারতে উদ্যত, তখনই আসিয়া এ কথা বলেন। তবে সেটা কোন দিন, তা নিয়ে তাফসীরকারদের মতভেদ আছে। কেউ বলেছেন, যেদিন তাকে পানি থেকে তুলে আনা হলো সেদিনই। কুরতুবী এ মত একদল আলিমের বলে উল্লেখ করেন। তাঁদের বর্ণনায়, আসিয়া ফিরআউনকে খবরটা জানাতেই সে বুঝে নিল শিশুটি বনী ইসরাঈলের, জবাই থেকে বাঁচাতে তাকে ভাসিয়ে দেওয়া হয়েছে। সে জবাইকারীদের ডেকে পাঠাল, আর তখন আসিয়া আয়াতে বর্ণিত কথাটি বললেন। বাগাভী ওয়াহব থেকে যে বর্ণনা আনেন, তার ঘটনাও সেদিনের, যেদিন ফিরআউনের সামনে সিন্দুকটি খোলা হয়।"
+          },
+          {
+            "en": "Others tie it to a later scene. As-Suddi, in at-Tabari and in al-Qurtubi, links it to the day the small child seized Pharaoh's beard and Pharaoh called for the slaughterers; in al-Qurtubi's wording she had raised him until he could walk, and at-Tabari's summary of this view adds, or struck him with a stick. In at-Tabari's version Asiya pleaded that he was only a child who did not understand what he did. The article on 20:40 has already weighed the beard and the tests told after it as Israelite lore, so that thread is not retold here.",
+            "bn": "অন্যরা কথাটিকে পরের এক দৃশ্যের সঙ্গে জোড়েন। তাবারী ও কুরতুবীতে সুদ্দী একে সেই দিনের সঙ্গে মেলান, যেদিন ছোট্ট শিশুটি ফিরআউনের দাড়ি টেনে ধরে আর ফিরআউন জবাইকারীদের ডেকে পাঠায়। কুরতুবীর ভাষায়, আসিয়া ততদিনে তাকে লালন করে বড় করেছেন, সে হাঁটতে শিখেছে। তাবারী এ মতের সারকথায় আরও বলেন, কিংবা লাঠি দিয়ে আঘাত করেছিল। তাবারীর বর্ণনায় আসিয়া তখন আরজি জানান: সে তো নিছক শিশু, কী করছে তা বোঝে না। দাড়ির ঘটনা আর তার পরের পরীক্ষার কাহিনিকে ২০:৪০ আয়াতের আলোচনা আগেই ইসরাঈলী বর্ণনা হিসেবে যাচাই করেছে। তাই সে সুতো এখানে আবার খোলা হলো না।"
+          },
+          {
+            "en": "Al-Baghawi's account from Wahb also says things about Asiya herself: that she was an Israelite woman Pharaoh had married, of the best of women and of the daughters of the prophets, a mother to the poor; and that she argued the child was older than a year. Another report, in al-Baghawi and under 'it is said' in al-Qurtubi, has her tell Pharaoh the child came from another land. These remain reports, attributed to those who carry them; nothing in this article rests on them.",
+            "bn": "বাগাভী ওয়াহব থেকে আসিয়া সম্পর্কেও কিছু কথা আনেন। তাঁর বর্ণনায় আসিয়া ছিলেন বনী ইসরাঈলের এক নারী, যাঁকে ফিরআউন বিয়ে করেছিল। তিনি ছিলেন শ্রেষ্ঠ নারীদের একজন, নবীদের বংশের কন্যা, গরিবদের মায়ের মতো। আর তিনি নাকি যুক্তি দিয়েছিলেন, শিশুটির বয়স এক বছরের বেশি। আরেকটি বর্ণনা বাগাভীতে আছে, আর কুরতুবীতে আছে 'বলা হয়' কথাটির সঙ্গে: আসিয়া ফিরআউনকে বলেছিলেন, শিশুটি এসেছে অন্য দেশ থেকে। এগুলো বর্ণনাই থাকে, যাঁরা বহন করেছেন তাঁদের নামে। এ আলোচনার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servant or Son",
+          "bn": "খাদেম, নাকি ছেলে"
+        },
+        "p": [
+          {
+            "en": "'Asa an yanfa'ana aw nattakhidhahu waladan: perhaps he will benefit us, or we will take him as a son. As-Sa'di reads two possibilities in her words. Either the child will stand among the servants who work for the household's good, or they will raise him above that, make him their son, and honour and esteem him. Ibn Kathir explains the second hope: she wanted to adopt him because she had no child by Pharaoh. Al-Qurtubi says she bore no children, and that she asked Pharaoh for the boy and he gave him to her.",
+            "bn": "আসা আঁই ইয়ানফাআনা আও নাত্তাখিযাহু ওয়ালাদা: হয়তো সে আমাদের উপকারে আসবে, অথবা আমরা তাকে ছেলে করে নেব। সা'দী আসিয়ার কথায় দুটি সম্ভাবনা দেখেন। হয় শিশুটি খাদেমদের মতো থাকবে, যারা পরিবারের ভালোর জন্য খাটে। নয়তো তাকে তার চেয়েও উঁচু মর্যাদা দেওয়া হবে, ছেলে বানিয়ে সম্মান ও কদর করা হবে। দ্বিতীয় আশাটির কারণ ইবন কাসীর বলে দেন: ফিরআউনের ঘরে আসিয়ার কোনো সন্তান ছিল না, তাই তিনি তাকে পালক ছেলে করে নিতে চেয়েছিলেন। কুরতুবী বলেন, আসিয়ার সন্তান হতো না। তিনি ফিরআউনের কাছে শিশুটিকে চেয়ে নিলেন, আর ফিরআউন তাকে দিয়ে দিল।"
+          },
+          {
+            "en": "Her perhaps came true, and the commentators trace how. As-Sa'di says Allah decreed that the child did benefit the woman who spoke these words. He became the comfort of her eye, she loved him intensely, and he remained to her like a tender son until he grew and Allah made him a prophet and sent him; then she hastened to Islam and to faith in him, may Allah be pleased with her. Ibn Kathir says the same of her hope: Allah guided her through him and made her dwell in Paradise because of him.",
+            "bn": "আসিয়ার 'হয়তো' সত্যি হয়েছিল, আর কীভাবে হয়েছিল তাফসীরকারেরা তা দেখান। সা'দী বলেন, আল্লাহ ফয়সালা করে রেখেছিলেন যে যিনি এ কথা বলেছেন, শিশুটি তাঁর উপকারেই আসবে। সে তাঁর চোখের শীতলতা হলো, তিনি তাকে গভীরভাবে ভালোবাসলেন। বড় হওয়া পর্যন্ত সে তাঁর কাছে স্নেহের ছেলের মতোই রইল। তারপর আল্লাহ তাঁকে নবুওয়াত দিয়ে পাঠালেন, আর আসিয়া দেরি না করে ইসলাম গ্রহণ করলেন, তাঁর উপর ঈমান আনলেন। সা'দী তাঁর জন্য দোয়া করেন, আল্লাহ তাঁর উপর সন্তুষ্ট হোন। ইবন কাসীরও তাঁর আশার কথা বলেন: আল্লাহ মূসা (আঃ)-এর মাধ্যমে তাঁকে হিদায়াত দিলেন, তাঁর কারণে তাঁকে জান্নাতে ঠাঁই দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Words, Four Readings",
+          "bn": "তিন শব্দ, চার ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Wa-hum la yash'urun: and they did not perceive. At-Tabari sets out a disagreement over what they missed, and who they were. Qatada, through two chains, says they did not perceive that their ruin would come at his hands, one wording adding, and in his time. Al-Muyassar says the same of Pharaoh and his people, and al-Baghawi joins the clause to that sense. Al-Qurtubi takes it as the start of Allah's own speech: they did not perceive that their destruction would be because of him.",
+            "bn": "ওয়া হুম লা ইয়াশউরূন: আর তারা টের পায়নি। কী তারা টের পায়নি, আর তারা কারা, তা নিয়ে তাবারী মতভেদ তুলে ধরেন। কাতাদা দুটি সনদে বলেন, তারা বুঝতে পারেনি যে তাদের ধ্বংস আসবে এ শিশুর হাতে। একটি বর্ণনায় এর সঙ্গে আছে, আর তারই যুগে। মুয়াসসার ফিরআউন ও তার লোকজন সম্পর্কে একই কথা বলে, আর বাগাভীও বাক্যাংশটিকে এ অর্থের সঙ্গেই জোড়েন। কুরতুবীর মতে এখান থেকে শুরু আল্লাহর নিজের কথা: তারা টের পায়নি যে তাদের ধ্বংস হবে তারই কারণে।"
+          },
+          {
+            "en": "Mujahid narrows the point: the family of Pharaoh did not perceive that he was an enemy to them. Ibn Ishaq widens it: they did not perceive what would come to be, by what Allah willed through him. Muhammad ibn Qays reads it of a different people altogether: the Children of Israel did not know that we picked him up. Al-Qurtubi records the same line under 'it is said': the clause is still the woman's speech, and the Israelites do not know the household took him in, and think only that he is our son.",
+            "bn": "মুজাহিদ কথাটিকে সরু করে আনেন: ফিরআউনের পরিবার টের পায়নি যে সে তাদের শত্রু। ইবন ইসহাক তা প্রশস্ত করেন: আল্লাহ তাকে দিয়ে যা চেয়েছেন, তাতে কী ঘটতে যাচ্ছে, তারা তা টের পায়নি। মুহাম্মাদ ইবন কায়স এটিকে পড়েন সম্পূর্ণ আরেক দলের কথা হিসেবে: বনী ইসরাঈল জানত না যে আমরা তাকে কুড়িয়ে এনেছি। কুরতুবী 'বলা হয়' কথাটির সঙ্গে একই ধারার মত আনেন: বাক্যাংশটি তখনো আসিয়ারই কথা। বনী ইসরাঈল জানে না যে এ ঘর তাকে তুলে এনেছে, তারা ভাবে সে আমাদেরই ছেলে।"
+          },
+          {
+            "en": "At-Tabari prefers the first reading: Pharaoh and his household did not perceive their coming ruin at his hands. He reasons from placement: the clause follows her words directly, so it better explains what it follows than anything else. As-Sa'di adds a note of grace: they did not perceive what the Pen had written and the decree had settled, and this was of Allah's subtle kindness, for had they perceived it, there would have been another matter for them and for him. The same three words close 28:11, where they are read of the sister.",
+            "bn": "তাবারী প্রথম ব্যাখ্যাটিকে অগ্রাধিকার দেন: ফিরআউন ও তার লোকজন টের পায়নি যে তাদের সামনে ধ্বংস, আর তা এ শিশুর হাতে। তাঁর যুক্তি বাক্যের অবস্থান। কথাটি এসেছে আসিয়ার কথার ঠিক পরে, তাই অন্য কিছুর চেয়ে আগের কথারই ব্যাখ্যা হওয়া তার বেশি মানানসই। সা'দী যোগ করেন অনুগ্রহের একটি দিক। কলম যা লিখে ফেলেছে আর তাকদীর যা স্থির করে রেখেছে, তারা তা টের পায়নি। এটা আল্লাহর সূক্ষ্ম দয়া, কেননা টের পেলে তাদের জন্য আর শিশুটির জন্য ব্যাপারটা দাঁড়াত অন্য রকম। একই তিনটি শব্দে ২৮:১১ আয়াতও শেষ হয়েছে, সেখানে কথাটা মূসা (আঃ)-এর বোনকে ঘিরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honouring Her Without a Verdict",
+          "bn": "রায় নয়, শুধু সম্মান"
+        },
+        "p": [
+          {
+            "en": "A word of care belongs here. The verse speaks of Pharaoh's household and, in some readings, of the Children of Israel in Musa's day: a ruling house and an oppressed people in a story the Qur'an tells. It describes what the text describes and licenses nothing against any living person or community. Asiya is honoured here as the commentators honour her, as-Sa'di calling her virtuous and believing and Ibn Kathir saying Allah guided her through the child. She is not made a type for women or for any group, and no present-day application is drawn.",
+            "bn": "এখানে একটি সতর্ক কথা বলা দরকার। আয়াতটি ফিরআউনের পরিবারের কথা বলে, আর কোনো কোনো ব্যাখ্যায় মূসা (আঃ)-এর যুগের বনী ইসরাঈলের কথাও। এরা কুরআনে বর্ণিত এক কাহিনির এক শাসক পরিবার আর এক নিপীড়িত জাতি। আয়াতটি কেবল ততটুকুই বর্ণনা করে যতটুকু তার ভাষায় আছে। বর্তমানের কোনো মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে সে কোনো অনুমতি দেয় না। আসিয়াকে এখানে সম্মান করা হয়েছে তাফসীরকারেরা যেভাবে করেছেন। সা'দী তাঁকে গুণবতী ও মুমিন বলেন, আর ইবন কাসীর বলেন, আল্লাহ শিশুটির মাধ্যমে তাঁকে হিদায়াত দিয়েছেন। তাঁকে নারীদের বা কোনো দলের প্রতীক বানানো হয়নি, আজকের কোনো প্রেক্ষাপটে প্রয়োগও টানা হয়নি।"
+          },
+          {
+            "en": "What remains for the reader is narrower and nearer. In a hostile court a woman said one sentence for a life she could not read, and on the commentators' account she was guided through the child she spoke for. The root of her phrase returns in 28:13, when Allah returns the boy to his mother so that her eye might be cooled; 28:14 then carries him to his full strength. The verse shows a word of mercy, spoken without sight of the end, carried by Allah further than its speaker knew.",
+            "bn": "পাঠকের জন্য যা থাকে, তা আরও ছোট, আরও কাছের। এক বৈরী দরবারে এক নারী এমন এক জীবনের পক্ষে একটি বাক্য বললেন, যে জীবনের ভবিষ্যৎ তিনি পড়তে পারেননি। আর তাফসীরকারদের বর্ণনায়, যে শিশুর পক্ষে তিনি কথা বলেছিলেন, তারই মাধ্যমে তিনি হিদায়াত পেলেন। তাঁর কথার শব্দমূল আবার ফিরে আসে ২৮:১৩ আয়াতে, যখন আল্লাহ শিশুটিকে তার মায়ের কাছে ফিরিয়ে দেন, যাতে তাঁর চোখ জুড়ায়। এরপর ২৮:১৪ আয়াত তাকে পৌঁছে দেয় পূর্ণ যৌবনে। আয়াতটি দেখায়, শেষটা না দেখে বলা দয়ার একটি কথা আল্লাহ বক্তার জানার চেয়েও অনেক দূর পর্যন্ত বয়ে নিয়ে যান।"
+          }
+        ]
+      }
+    ]
+  },
   "28:11": {
     "sections": [
       {
