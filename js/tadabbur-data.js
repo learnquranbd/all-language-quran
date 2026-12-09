@@ -43999,6 +43999,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a dispute will not settle, say what is true and then wait for Allah's verdict, counting yourself among those He will judge rather than acting as the judge.",
     "lessonBn": "বিরোধ যখন মেটে না, সত্য কথাটা বলে আল্লাহর ফায়সালার অপেক্ষা করুন। নিজেকে বিচারক না বানিয়ে তাদের মধ্যেই গুনুন, যাদের বিচার তিনি করবেন।"
+  },
+  "7:117": {
+    "reflectionEn": "The square is full of ropes that seem to crawl and of frightened faces. The man who told them to throw first stands holding nothing but a staff he once leaned on and used to beat down leaves for his sheep. Then the word comes: throw your staff. He does not answer rope with rope. He waits for the command, and when it comes he lets go of the one ordinary thing in his hand. The verse does not even stop to say that he threw it; it goes straight to the result, the staff swallowing what they were faking. What frightens me usually arrives in numbers. Do I wait for Allah's word before I answer it, and do I trust what He has already placed in my hand?",
+    "reflectionBn": "চত্বর ভরা রশি আর লাঠিতে, সেগুলো যেন বুকে হেঁটে চলছে। চারদিকে ভয়ার্ত মুখ। যিনি তাদের আগে ছুঁড়তে বলেছিলেন, তাঁর হাতে শুধু একটা লাঠি। একসময় এতে তিনি ভর দিতেন, এ দিয়ে ছাগল-ভেড়ার জন্য গাছের পাতা ঝাড়তেন। তারপর ওহী আসে: তোমার লাঠি ছুঁড়ে দাও। রশির জবাবে তিনি রশি আনেননি। হুকুমের অপেক্ষা করেছেন, আর হুকুম আসতেই হাতের সাধারণ জিনিসটা ছেড়ে দিয়েছেন। তিনি যে ছুঁড়লেন, আয়াত সে কথা বলতেও থামে না। সোজা চলে যায় ফলাফলে: লাঠি তাদের সব জালিয়াতি গিলে খাচ্ছে। যা আমাকে ভয় দেখায়, তা সাধারণত দল বেঁধে আসে। জবাব দেওয়ার আগে আমি কি আল্লাহর হুকুমের অপেক্ষা করি? আর তিনি আমার হাতে যা আগেই দিয়ে রেখেছেন, তার উপর কি ভরসা রাখি?",
+    "pointsEn": [
+      "Where am I trying to answer a loud falsehood by matching its volume, when one true thing would be enough?",
+      "What is already in my right hand, a skill, a verse I know, a habit of prayer, that I treat as too ordinary to be Allah's means?",
+      "When Allah's command on a matter is clear, do I act on it, or keep watching the ropes move and call that caution?",
+      "When a falsehood collapses in front of me, is my first feeling contempt for the people who built it, or hope that they turn as the magicians did?",
+      "Which lie have I watched for so long that I have begun to treat it as something alive?"
+    ],
+    "pointsBn": [
+      "কোথায় আমি উচ্চকণ্ঠ মিথ্যার জবাব দিতে চাইছি তার সমান আওয়াজ তুলে, অথচ একটা সত্য কথাই যথেষ্ট ছিল?",
+      "আমার ডান হাতে আগে থেকেই কী আছে? কোনো দক্ষতা, জানা কোনো আয়াত, নামাজের অভ্যাস? এগুলোকে কি এত সাধারণ ভাবি যে আল্লাহর উসিলা বলে মনেই হয় না?",
+      "কোনো বিষয়ে আল্লাহর হুকুম স্পষ্ট হলে আমি কি তা মেনে কাজে নামি? নাকি রশিগুলোর নড়াচড়া দেখতেই থাকি, আর তার নাম দিই সাবধানতা?",
+      "চোখের সামনে কোনো মিথ্যা ভেঙে পড়লে আমার মনে প্রথম কী জাগে? যারা তা বানিয়েছিল তাদের প্রতি তাচ্ছিল্য, নাকি এই আশা যে তারাও যাদুকরদের মতো ফিরে আসবে?",
+      "কোন মিথ্যার দিকে এতদিন তাকিয়ে আছি যে সেটাকে জ্যান্ত কিছু বলে ভাবতে শুরু করেছি?"
+    ],
+    "lessonEn": "Answer falsehood when Allah's command comes, and with what He has already put in your hand; the truth does not need to match the lie rope for rope.",
+    "lessonBn": "আল্লাহর হুকুম এলে মিথ্যার জবাব দিন, আর দিন তা দিয়ে যা তিনি আগেই আপনার হাতে দিয়ে রেখেছেন। মিথ্যার সঙ্গে রশি গুনে গুনে পাল্লা দেওয়ার দরকার সত্যের পড়ে না।"
   }
 };
 

@@ -9379,6 +9379,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:117": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eleven Words at the Turn",
+          "bn": "মোড় ঘোরানো এগারো শব্দ"
+        },
+        "p": [
+          {
+            "en": "The magicians have thrown, and the eyes of the crowd are held by what only seems to move (7:116); the first throw is explained in its own article. 7:117 is the turn, eleven Arabic words in three movements: wa-awhayna ila Musa, and We revealed to Musa; an alqi asaka, throw your staff; fa-idha hiya talqafu ma ya'fikun, and at once it was swallowing what they were falsifying. The verdict follows in 7:118, and the article on 7:119 already sets out the commentators' glosses on the swallowing itself.",
+            "bn": "যাদুকররা ছুঁড়ে ফেলেছে। যা আসলে নড়ছে না, শুধু নড়ছে বলে মনে হচ্ছে, তাতেই আটকে আছে জনতার চোখ (৭:১১৬)। প্রথম নিক্ষেপের ব্যাখ্যা ওই আয়াতের প্রবন্ধে আছে। ৭:১১৭ হলো মোড়, আরবিতে ১১টি শব্দ, ৩ ধাপে সাজানো। ওয়া আওহাইনা ইলা মূসা: আর আমি মূসার কাছে ওহী পাঠালাম। আন আলকি আসাকা: তোমার লাঠি ছুঁড়ে দাও। ফাইযা হিয়া তালকাফু মা ইয়া'ফিকূন: আর সঙ্গে সঙ্গে তা গিলতে লাগল তাদের সব জালিয়াতি। রায় আসে ৭:১১৮ আয়াতে। গিলে ফেলার ব্যাপারে তাফসীরকারদের ব্যাখ্যা ৭:১১৯ আয়াতের প্রবন্ধে আগেই সাজানো আছে।"
+          },
+          {
+            "en": "So they are not retold here. This article looks at what the verse itself leaves room for: a throw that came as revelation at a chosen moment, an act ordered and then left unsaid, and a swallowed thing named by the lie rather than by the ropes. Beside these come the commentators' word-lists for talqaf, and the reports about the serpent, kept as reports.",
+            "bn": "তাই সেগুলো এখানে আর বলা হবে না। এখানে দেখা হবে আয়াতটি নিজে যে জায়গা খোলা রেখেছে, সেটুকু। নিক্ষেপটা এসেছিল ওহী হয়ে, বাছাই করা এক মুহূর্তে। আয়াত কাজটির হুকুম দেয়, কিন্তু কাজটা ঘটার কথা আর বলে না। আর যা গিলে ফেলা হলো, তার পরিচয় দেয় রশি দিয়ে নয়, মিথ্যা দিয়ে। পাশাপাশি থাকবে তালকাফ শব্দের জন্য তাফসীরকারদের দেওয়া সমার্থক শব্দগুলো। আর সাপটি নিয়ে যেসব বর্ণনা আছে, সেগুলো রাখা হবে নিছক বর্ণনা হিসেবেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command at the Decisive Stand",
+          "bn": "চূড়ান্ত মুহূর্তে এল হুকুম"
+        },
+        "p": [
+          {
+            "en": "In Ibn Kathir's words, Allah tells that He revealed to His servant and messenger Musa (AS) in that great stand, al-mawqif al-azim, in which Allah separated truth from falsehood, commanding him to throw what was in his right hand, which was his staff. The Muyassar gives the same frame almost word for word. In both, the throw is an order received at the decisive moment, and the separating of truth from falsehood is Allah's act.",
+            "bn": "ইবন কাসীরের ভাষায়, আল্লাহ জানাচ্ছেন, তিনি তাঁর বান্দা ও রাসূল মূসা (আঃ)-এর কাছে ওহী পাঠালেন সেই মহা অবস্থানে, আল-মাওকিফ আল-আযীম, যেখানে আল্লাহ হক আর বাতিলকে আলাদা করে দিলেন। হুকুম ছিল, ডান হাতে যা আছে তা ছুঁড়ে দাও, আর সেটি ছিল তাঁর লাঠি। মুয়াসসার প্রায় হুবহু একই কাঠামো দেয়। দুজনের কাছেই নিক্ষেপটা চূড়ান্ত মুহূর্তে পাওয়া এক হুকুম। হক আর বাতিল আলাদা করার কাজটা আল্লাহর।"
+          },
+          {
+            "en": "At-Tabari's reports give the wording of the order. As-Suddi has it as: do not fear, and throw what is in your right hand, it will swallow what they are falsifying, which joins the words of 20:68 and 20:69 to the words of this verse. Ibn Ishaq, also in at-Tabari, gives it as: throw what is in your right hand. Musa (AS) had told the magicians to throw. In the order the verses give, he threw when he was told.",
+            "bn": "হুকুমের ভাষা কী ছিল, তাবারীর বর্ণনাগুলোতে তা পাওয়া যায়। সুদ্দীর ভাষ্যে: ভয় পেও না, তোমার ডান হাতে যা আছে তা ছুঁড়ে দাও, তা গিলে ফেলবে তারা যে জালিয়াতি করছে। এখানে ২০:৬৮ ও ২০:৬৯ আয়াতের শব্দ এ আয়াতের শব্দের সঙ্গে জুড়ে গেছে। তাবারীতেই ইবন ইসহাকের ভাষ্য: তোমার ডান হাতে যা আছে তা ছুঁড়ে দাও। যাদুকরদের আগে ছুঁড়তে বলেছিলেন মূসা (আঃ) নিজেই। আর আয়াতগুলোর ক্রম বলছে, তিনি নিজে ছুঁড়েছেন হুকুম আসার পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Throw Left Unsaid",
+          "bn": "যে নিক্ষেপের কথা বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Read the verse slowly and the act of throwing is missing. The command is an alqi asaka, throw your staff, and the next words are fa-idha hiya talqafu, and at once it was swallowing. Nothing in between says that he threw it. Four of the commentators read for this verse supply the clause: at-Tabari, al-Baghawi, as-Sa'di and the Muyassar each write fa-alqaha, so he threw it, before the result. 26:45, telling the same moment, states it outright: then Musa threw his staff.",
+            "bn": "আয়াতটি ধীরে পড়লে দেখা যায়, ছুঁড়ে দেওয়ার কাজটাই নেই। হুকুম হলো আন আলকি আসাকা, তোমার লাঠি ছুঁড়ে দাও। তার ঠিক পরের শব্দ ফাইযা হিয়া তালকাফু, আর সঙ্গে সঙ্গে তা গিলতে লাগল। মাঝখানে কোথাও বলা নেই যে তিনি ছুঁড়লেন। এ আয়াতের জন্য পড়া তাফসীরকারদের চারজন সেই বাক্যটা বসিয়ে দেন। তাবারী, বাগাভী, সা'দী আর মুয়াসসার, প্রত্যেকে ফলাফলের আগে লেখেন ফাআলকাহা, তখন তিনি তা ছুঁড়লেন। একই মুহূর্তের অন্য বর্ণনায়, ২৬:৪৫ আয়াতে, কথাটা সরাসরি আছে: তখন মূসা তার লাঠি ছুঁড়ল।"
+          },
+          {
+            "en": "One way to hear the gap is as speed: command and result sit side by side, as if the obeying took no time worth recording. The word that carries the result, fa-idha, which the translations render at once or suddenly, has already appeared on the other side of this contest. In 20:66 it opens the magicians' moment: and suddenly their ropes and staffs seemed to him, from their magic, to be moving. The same sudden word opens both scenes. What follows it does not match. There, something seemed; here, something swallowed.",
+            "bn": "এই ফাঁকটুকু দ্রুততার ইঙ্গিত হিসেবে শোনা যায়। হুকুম আর ফলাফল পাশাপাশি বসে আছে, যেন আনুগত্যে এতটুকু সময়ও লাগেনি যা লিখে রাখার মতো। ফলাফল যে শব্দে আসে, সেই ফাইযা, অনুবাদে যার মানে করা হয় সঙ্গে সঙ্গে বা হঠাৎ, এই প্রতিযোগিতার অপর পক্ষের বেলাতেও এসেছে। ২০:৬৬ আয়াতে এ শব্দেই যাদুকরদের মুহূর্তটা শুরু হয়: আর হঠাৎ তাদের যাদুর কারণে মূসার মনে হলো, তাদের রশি আর লাঠিগুলো ছুটোছুটি করছে। দুই দৃশ্যের শুরু একই শব্দে। কিন্তু পরের কথা মেলে না। সেখানে কিছু একটা মনে হয়েছিল। এখানে কিছু একটা সত্যিই গিলে ফেলল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Staff, Several Sudden Turns",
+          "bn": "এক লাঠি, বারবার আচমকা বদল"
+        },
+        "p": [
+          {
+            "en": "The staff has a history in the Quran before this square. At the first meeting Allah asks, what is that in your right hand, O Musa (20:17), and Musa (AS) describes it plainly: it is my staff, I lean on it, I beat down leaves with it for my sheep (20:18). He is told to throw it, and fa-idha hiya hayyatun tas'a, at once it was a snake, moving (20:20). The ma fi yaminika of 20:69 repeats the wording of that first question.",
+            "bn": "এই চত্বরের আগেও কুরআনে লাঠিটার একটা ইতিহাস আছে। প্রথম সাক্ষাতে আল্লাহ জিজ্ঞেস করেন, হে মূসা, তোমার ডান হাতে ওটা কী (২০:১৭)? মূসা (আঃ) সাদামাটা উত্তর দেন: এটা আমার লাঠি। এতে আমি ভর দিই, এ দিয়ে আমার ছাগল-ভেড়ার জন্য পাতা ঝেড়ে দিই (২০:১৮)। তাঁকে বলা হয় সেটা ছুঁড়ে দিতে। ফাইযা হিয়া হাইয়াতুন তাসআ: আর সঙ্গে সঙ্গে তা হয়ে গেল ছুটন্ত সাপ (২০:২০)। ২০:৬৯ আয়াতের মা ফী ইয়ামীনিকা কথাটায় সেই প্রথম প্রশ্নের শব্দই ফিরে এসেছে।"
+          },
+          {
+            "en": "Before Pharaoh it happens in public: he threw his staff, fa-idha hiya thu'banun mubin, and at once it was a serpent, manifest (7:107); he drew out his hand, fa-idha hiya bayda'u, and it was white for the onlookers (7:108). Each time, the same fa-idha hiya announces what the thing has become. Here, and in 26:45, it is followed not by a noun but by a verb: not what the staff became, but what it did. The reports supply the noun. Qatada says it turned into a snake; al-Qasim ibn Abi Bazza calls it a thu'ban with its jaws open wide.",
+            "bn": "ফিরআউনের সামনে একই ঘটনা ঘটে সবার চোখের সামনে। তিনি লাঠি ছুঁড়লেন, ফাইযা হিয়া সু'বানুন মুবীন, আর সঙ্গে সঙ্গে তা হয়ে গেল স্পষ্ট অজগর (৭:১০৭)। হাত বের করলেন, ফাইযা হিয়া বাইদা, আর দর্শকদের চোখে তা ঝকঝকে সাদা (৭:১০৮)। প্রতিবারই ওই একই ফাইযা হিয়া জানিয়ে দেয় জিনিসটা কী হয়ে গেল। কিন্তু এখানে আর ২৬:৪৫ আয়াতে তার পরে কোনো বিশেষ্য নেই, আছে ক্রিয়া। লাঠি কী হলো তা নয়, লাঠি কী করল তা। বিশেষ্যটা আসে বর্ণনা থেকে। কাতাদা বলেন, তা সাপ হয়ে গেল। কাসিম ইবন আবী বাযযা বলেন, হাঁ করা মুখের এক সু'বান, অজগর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Talqaf, Talqam, Talham",
+          "bn": "তালকাফ, তালকাম, তালহাম"
+        },
+        "p": [
+          {
+            "en": "The verb comes from the root l-q-f. At-Tabari gives its forms, laqiftu ash-shay'a, alqafuhu, laqfan and laqafanan, and his own gloss pairs two verbs: talqamu wa tabtali'u, it takes it in by mouthfuls and swallows it. The two readings, Hafs's light talqaf and the others' doubled form, are set out in the article on 7:119. Al-Baghawi adds one fact about them: Hafs reads the light form wherever the word occurs, and the Hafs text of 20:69 and 26:45 shows the same light form.",
+            "bn": "ক্রিয়াটির মূল ল-ক-ফ। তাবারী এর রূপগুলো দেন: লাকিফতুশ শাই'আ, আলকাফুহু, লাকফান ও লাকাফানান। তাঁর নিজের ব্যাখ্যায় দুটি ক্রিয়া পাশাপাশি: তালকামু ওয়া তাবতালিউ, গ্রাসে গ্রাসে মুখে নেয় আর গিলে ফেলে। দুই কিরাআত, হাফসের হালকা তালকাফ আর অন্যদের তাশদীদওয়ালা রূপ, ৭:১১৯ আয়াতের প্রবন্ধে বলা আছে। বাগাভী এর সঙ্গে একটা তথ্য যোগ করেন: শব্দটা যেখানেই এসেছে, হাফস সেখানেই হালকা রূপে পড়েন। হাফসের পাঠে ২০:৬৯ ও ২৬:৪৫ আয়াতেও সেই হালকা রূপই দেখা যায়।"
+          },
+          {
+            "en": "Al-Qurtubi widens the word-list. Talqaf, talqam and talham, he says, carry one meaning. Abu Hatim said that it reached him that some readings have talaqqam, with a mim and the doubling, and al-Qurtubi quotes a poet: anta asa Musa allati lam tazal / talqamu ma ya'fikuhu as-sahir, you are the staff of Musa that never ceases swallowing whatever the sorcerer forges (our translation). He adds that the line is also narrated with talqaf.",
+            "bn": "কুরতুবী সমার্থক শব্দের তালিকা আরও বাড়ান। তাঁর মতে তালকাফ, তালকাম আর তালহাম একই অর্থ বহন করে। আবু হাতিম বলেছেন, তাঁর কাছে খবর পৌঁছেছে যে কোনো কোনো কিরাআতে আছে তালাক্কাম, মীম আর তাশদীদসহ। কুরতুবী এক কবির পঙ্‌ক্তিও আনেন: আনতা আসা মূসাল্লাতী লাম তাযাল / তালকামু মা ইয়া'ফিকুহুস সাহির। অর্থাৎ তুমি মূসার সেই লাঠি, যাদুকর যা-ই বানায়, তুমি তা গিলতেই থাকো (আমাদের অনুবাদ)। তিনি জানান, পঙ্‌ক্তিটি তালকাফ শব্দেও বর্ণিত।"
+          },
+          {
+            "en": "Neither settles anything here. Abu Hatim's reading reached him as a report, and al-Qurtubi does not weigh it against the received readings. In either received reading the text says one thing: the staff took in what had been thrown, and kept on taking it in. The verb is imperfect, an action under way, and Ma'arif al-Qur'an keeps that in its rendering: it began to swallow.",
+            "bn": "এর কোনোটি দিয়ে এখানে কিছু মীমাংসা করা হচ্ছে না। আবু হাতিমের কিরাআতটা এসেছে শোনা খবর হিসেবে, আর কুরতুবী প্রচলিত কিরাআতগুলোর সঙ্গে সেটিকে মেপে দেখেননি। প্রচলিত পাঠ, দুই কিরাআতের যেটাই হোক, একটা কথাই বলে: যা ছোঁড়া হয়েছিল, লাঠি তা মুখে নিল, আর নিতেই থাকল। ক্রিয়াটি চলমান কাজের রূপে এসেছে। মাআরিফুল কুরআনের অনুবাদেও তা রয়ে গেছে: গিলতে শুরু করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named by the Lie",
+          "bn": "মিথ্যার নামেই পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Ma ya'fikun is the object of the swallowing. The verse could have said their ropes and their staffs; 20:66 names them. Instead the thing swallowed is named by what was being done with it: ma ya'fikun, what they were falsifying, from the root of ifk, a lie. In 20:69, before the throw, Allah calls it ma sana'u, what they have crafted, and the trick of a magician. Here and in 26:45, at the moment it is swallowed, it carries only the name of the lie.",
+            "bn": "মা ইয়া'ফিকূন, গিলে ফেলার কর্ম এটাই। আয়াত বলতে পারত, তাদের রশি আর লাঠিগুলো। ২০:৬৬ আয়াতে সে নামই আছে। কিন্তু এখানে গিলে ফেলা জিনিসটার পরিচয় দেওয়া হয়েছে তা দিয়ে যা করা হচ্ছিল, সেই কাজ দিয়ে: মা ইয়া'ফিকূন, তারা যে জালিয়াতি করছিল। শব্দটা এসেছে ইফক থেকে, যার মানে মিথ্যা। নিক্ষেপের আগে ২০:৬৯ আয়াতে আল্লাহ একে বলেন মা সানাউ, তারা যা বানিয়েছে, আর বলেন যাদুকরের কৌশল। এখানে আর ২৬:৪৫ আয়াতে, গিলে ফেলার মুহূর্তে, তার গায়ে শুধু মিথ্যার নাম।"
+          },
+          {
+            "en": "The commentators gloss the phrase with different weight. Mujahid's they lie and as-Sa'di's gloss are given in the article on 7:119. Al-Baghawi adds two of his own: they lie by means of illusions, min at-takhayil, and, under it is said, yuzawwiruna ala an-nas, they pass a forgery off on the people. Ibn Kathir and the Muyassar describe the object rather than the act: what they were throwing and making people imagine was truth, when it was falsehood.",
+            "bn": "শব্দটির ব্যাখ্যায় তাফসীরকারদের জোর পড়ে ভিন্ন ভিন্ন জায়গায়। মুজাহিদের ব্যাখ্যা, তারা মিথ্যা বলে, আর সা'দীর ব্যাখ্যা ৭:১১৯ আয়াতের প্রবন্ধে আছে। বাগাভী নিজের দিক থেকে দুটি যোগ করেন। এক, তারা মিথ্যা বলে দৃষ্টিভ্রমের মাধ্যমে, মিনাত তাখায়ীল। দুই, 'বলা হয়' কথাটি জুড়ে: ইউযাওয়িরূনা আলান নাস, তারা মানুষের কাছে জাল জিনিস খাঁটি বলে চালায়। ইবন কাসীর ও মুয়াসসার কাজের বদলে জিনিসটার কথা বলেন: যা তারা ছুঁড়ছিল, আর মানুষকে বোঝাচ্ছিল তা সত্য, অথচ তা ছিল বাতিল।"
+          },
+          {
+            "en": "What, then, was eaten? Qatada, in at-Tabari: it ate their magic, all of it. As-Suddi: it ate every snake of theirs. Al-Hasan and al-Qasim ibn Abi Bazza: their ropes and their staffs. Ibn Ishaq holds both together: it went across what they had thrown of ropes and staffs, which were snakes in the eye of Pharaoh and in the eyes of the people, moving. The ropes were real and the snakes were in the eyes. What the staff swallowed, in the verse's own word, was the lie.",
+            "bn": "তাহলে খাওয়া হলো কী? তাবারীতে কাতাদা: তা তাদের যাদু খেয়ে ফেলল, পুরোটাই। সুদ্দী: তাদের প্রতিটি সাপ খেয়ে ফেলল। হাসান আর কাসিম ইবন আবী বাযযা: তাদের রশি আর লাঠিগুলো। ইবন ইসহাক দুটোকে একসঙ্গে ধরেন। তারা রশি আর লাঠি যা ছুঁড়েছিল, লাঠি সেগুলোর দিকে এগিয়ে গেল। অথচ ফিরআউনের চোখে আর মানুষের চোখে সেগুলো ছিল ছুটন্ত সাপ। রশিগুলো ছিল সত্যিকারের, সাপগুলো ছিল চোখে। আর লাঠি যা গিলল, আয়াতের নিজের শব্দে তা হলো মিথ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Reporters Add",
+          "bn": "বর্ণনাকারীরা যা যোগ করেন"
+        },
+        "p": [
+          {
+            "en": "Some of what the commentators carry about the serpent is description that no source read here raises to the Prophet ﷺ. Al-Baghawi says it became a great snake that blocked the horizon, and reports from Ibn Zayd that the gathering took place at Alexandria. Under it is said, he gives a length for its tail and a width for its open jaws, and says that after swallowing everything it went for the crowd and many died in the crush, giving a number. Ma'arif al-Qur'an introduces its own account with: we find it reported in history.",
+            "bn": "সাপটি নিয়ে তাফসীরকারেরা যা বহন করেন, তার কিছু অংশ এমন বর্ণনা, যা পড়া কোনো উৎস নবী ﷺ পর্যন্ত পৌঁছায় না। বাগাভী বলেন, তা এক বিশাল সাপ হয়ে গেল, দিগন্ত ঢেকে দিল। ইবন যায়দ থেকে তিনি বর্ণনা করেন, সমাবেশ হয়েছিল আলেকজান্দ্রিয়ায়। 'বলা হয়' কথাটি জুড়ে তিনি সাপের লেজের দৈর্ঘ্য আর হাঁ করা মুখের মাপও দেন। আরও বলেন, সব গিলে ফেলার পর সাপটি জনতার দিকে ছুটে যায়, আর ভিড়ের চাপে অনেকে মারা যায়, তার একটা সংখ্যাও তিনি দেন। মাআরিফুল কুরআন নিজের বর্ণনা শুরু করে এ কথা দিয়ে: ইতিহাসে বর্ণিত আছে।"
+          },
+          {
+            "en": "These are kept as what they are: reports, with their tellers named, and no figures given in this article's own voice. No commentator read for this verse attaches a hadith of the Prophet ﷺ to it, and no occasion of revelation is recorded for it; it is part of a narrative. And a plain limit: the magicians in this scene are the men who fall in prostration three verses later (7:120). The verse describes what the text describes, on one day, and licenses no contempt for them and nothing against any living person or community.",
+            "bn": "এগুলো এখানে যেমন, তেমনই রাখা হলো: বর্ণনা, বর্ণনাকারীর নামসহ। এ প্রবন্ধ নিজের ভাষায় কোনো সংখ্যা দিচ্ছে না। এ আয়াতের জন্য পড়া কোনো তাফসীরকার এর সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েননি, শানে নুযূলও কোথাও লেখা নেই। এটি একটি কাহিনির অংশ। আর একটা সীমা সোজাসুজি বলা দরকার। এই দৃশ্যের যাদুকররাই ৩ আয়াত পরে সাজদায় লুটিয়ে পড়ে (৭:১২০)। আয়াত শুধু তা-ই বর্ণনা করে যা পাঠে আছে, একটি দিনের ঘটনা। তাদের প্রতি কোনো তাচ্ছিল্যের অনুমতি এতে নেই। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধেও এটি কোনো অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Already in Hand",
+          "bn": "হাতে যা আগে থেকেই আছে"
+        },
+        "p": [
+          {
+            "en": "The first thing the verse teaches is order. Musa (AS) let falsehood go first (7:116), and he did not then improvise an answer of his own. The answer came as wa-awhayna, a revelation. For a believer facing something loud and false, the first question is not what can I throw back, but what has Allah said about this. The Quran and the sound Sunnah are where that word is found, and acting on it is the throw.",
+            "bn": "আয়াতের প্রথম শিক্ষা হলো ক্রম। মূসা (আঃ) মিথ্যাকে আগে সুযোগ দিলেন (৭:১১৬), তারপর নিজে থেকে কোনো জবাব বানিয়ে নেননি। জবাব এল ওয়া আওহাইনা হয়ে, ওহী হিসেবে। কোলাহলপূর্ণ কোনো মিথ্যার মুখোমুখি হলে মুমিনের প্রথম প্রশ্ন তাই এটা নয় যে আমি পাল্টা কী ছুঁড়ব। প্রশ্ন হলো, এ বিষয়ে আল্লাহ কী বলেছেন। সে কথা পাওয়া যায় কুরআনে আর সহীহ সুন্নাহয়। সেই কথা মেনে কাজ করাটাই হলো লাঠি ছুঁড়ে দেওয়া।"
+          },
+          {
+            "en": "The second is the instrument. What Musa (AS) threw was the staff he leaned on and beat leaves with (20:18), and 20:69 does not even name it: what is in your right hand. Most of what Allah uses through a person is ordinary: a verse they know, a skill, a habit of prayer, a truthful sentence. In front of a field of moving ropes the temptation is to look for something equally spectacular. The verse answers with the thing that was already in his hand.",
+            "bn": "দ্বিতীয় শিক্ষা হাতিয়ার নিয়ে। মূসা (আঃ) যা ছুঁড়েছিলেন, তা সেই লাঠি, যাতে তিনি ভর দিতেন, যা দিয়ে পাতা ঝাড়তেন (২০:১৮)। ২০:৬৯ আয়াত তার নামও নেয় না, শুধু বলে তোমার ডান হাতে যা আছে। আল্লাহ কোনো মানুষকে দিয়ে যা করান, তার বেশিরভাগ খুব সাধারণ জিনিস দিয়ে। জানা একটা আয়াত, কোনো দক্ষতা, নামাজের অভ্যাস, একটা সত্য কথা। মাঠভর্তি নড়তে থাকা রশির সামনে মন চায় সমান চমকপ্রদ কিছু খুঁজতে। আয়াতের জবাব: যা তাঁর হাতে আগে থেকেই ছিল, সেটাই।"
+          },
+          {
+            "en": "The third is proportion. One staff stood against many ropes and staffs, and the verse does not count them. As-Sa'di says it swallowed all that they falsified, and Qatada says all of their magic. The truth did not have to match the lie rope for rope. And notice what was swallowed: ma ya'fikun, the lie, and not the men who told it. Within three verses those men are on their faces in prostration (7:120). Aim at the falsehood, and leave room for the people who made it to turn.",
+            "bn": "তৃতীয় শিক্ষা অনুপাত নিয়ে। একটি লাঠি দাঁড়াল অনেক রশি আর লাঠির বিরুদ্ধে, আর আয়াত সেগুলো গোনেও না। সা'দী বলেন, তারা যত জালিয়াতি করেছিল, লাঠি তার সবটা গিলে ফেলল। কাতাদা বলেন, তাদের যাদুর পুরোটা। মিথ্যার সঙ্গে রশি গুনে গুনে পাল্লা দিতে হয়নি সত্যকে। আর খেয়াল করুন, কী গিলে ফেলা হলো: মা ইয়া'ফিকূন, মিথ্যাটা। যারা মিথ্যা বানিয়েছিল, তাদের নয়। ৩ আয়াতের মধ্যেই সেই মানুষগুলো সাজদায় মাথা রাখে (৭:১২০)। নিশানা করুন মিথ্যাকে, আর যারা তা বানিয়েছে তাদের ফিরে আসার পথ খোলা রাখুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for the Answer",
+          "bn": "জবাবের জন্য প্রার্থনা"
+        },
+        "p": [
+          {
+            "en": "The verse is narration and carries no supplication. The Quran does give the sentence to say when the answer has come: wa qul ja'a al-haqqu wa zahaqa al-batil, and say, the truth has come and falsehood has departed; falsehood is ever bound to depart (17:81). A short supplication may be offered, as a composition and nothing more. O Allah, when falsehood is thrown in front of me, do not let me answer it with falsehood. Let me wait for Your word, act when it comes, and trust what You have put in my hand.",
+            "bn": "আয়াতটি কাহিনি, এতে কোনো দোয়া নেই। তবে জবাব এসে গেলে কী বলতে হবে, কুরআন সে বাক্য দিয়েছে: ওয়া কুল জাআল হাক্কু ওয়া যাহাকাল বাতিল। বলো, সত্য এসে গেছে আর মিথ্যা বিলুপ্ত হয়েছে, মিথ্যা তো বিলুপ্ত হওয়ারই (১৭:৮১)। ছোট একটা দোয়া করা যায়, তবে তা নিছক নিজের রচনা। হে আল্লাহ, আমার সামনে মিথ্যা ছুঁড়ে দেওয়া হলে মিথ্যা দিয়ে তার জবাব দিতে দিয়ো না। তোমার কথার অপেক্ষা করতে দাও, কথা এলে তা মেনে চলতে দাও, আর তুমি আমার হাতে যা দিয়েছ তার উপর ভরসা রাখতে দাও।"
+          },
+          {
+            "en": "Then some questions to carry. When did I last answer something false with my own noise rather than with what Allah has said? What is in my right hand, ordinary and overlooked, that He may want me to use? Am I aiming at the lie, or at the people who told it, when those people may yet turn? And when the answer does come and the lie is swallowed, will I give the credit where this verse gives it, in its first word: wa-awhayna, and We revealed?",
+            "bn": "এরপর কয়েকটি প্রশ্ন সঙ্গে রাখুন। শেষবার কবে কোনো মিথ্যার জবাব দিয়েছি আল্লাহর কথা দিয়ে নয়, নিজের হইচই দিয়ে? আমার ডান হাতে কী আছে, সাধারণ বলে যা চোখ এড়িয়ে যায়, অথচ আল্লাহ হয়তো চান আমি সেটাই কাজে লাগাই? আমার নিশানা কি মিথ্যাটা, নাকি যারা তা বলেছে সেই মানুষগুলো, যারা হয়তো এখনো ফিরে আসবে? আর জবাব যখন সত্যিই আসে, মিথ্যা গিলে ফেলা হয়, তখন কি কৃতিত্বটা সেখানে দিই যেখানে আয়াত তার প্রথম শব্দেই দিয়েছে: ওয়া আওহাইনা, আর আমি ওহী পাঠালাম?"
+          }
+        ]
+      }
+    ]
+  },
   "7:119": {
     "sections": [
       {
