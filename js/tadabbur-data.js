@@ -44877,6 +44877,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Test your sense of fairness by asking whether it would survive getting what you wanted; contentment that depends on your own share was never about justice.",
     "lessonBn": "নিজের ইনসাফবোধকে যাচাই করুন এই প্রশ্নে: যা চেয়েছিলেন তা পেয়ে গেলেও কি অভিযোগটা থাকত? যে সন্তুষ্টি কেবল নিজের ভাগের উপর ঝোলে, তা কখনো ইনসাফের প্রশ্ন ছিল না।"
+  },
+  "10:1": {
+    "reflectionEn": "Five words open the sura, and the first three are letters no one is asked to decode. Then comes a pointing word, these, and a description: the verses of the Book that is hakim. Firm, so nothing false gets into it. Judging, so it settles what people argue over. Wise, so its commands carry their reasons. Each meaning asks something different of me. A firm Book asks me to trust it over my moods. A judging Book asks me to bring my disputes to it rather than to my preferences. A wise Book asks me to look for the wisdom before I look for the exit. The very next verse shows people amazed that such a Book came at all. What is my own answer to it?",
+    "reflectionBn": "পাঁচটি শব্দে সূরার শুরু। প্রথম তিনটি হরফ, যার অর্থ উদ্ধারের দায় কারও কাঁধে চাপানো হয়নি। তারপর একটি ইশারা, এগুলো, আর একটি পরিচয়: হাকীম কিতাবের আয়াত। সুদৃঢ়, তাই এতে মিথ্যা ঢোকে না। বিচারক, তাই মানুষের বিবাদের মীমাংসা এখানে। প্রজ্ঞাময়, তাই এর প্রতিটি হুকুমের পেছনে কারণ আছে। প্রতিটি অর্থ আমার কাছে আলাদা কিছু চায়। সুদৃঢ় কিতাব চায়, আমি আমার মেজাজের চেয়ে একে বেশি ভরসা করি। বিচারক কিতাব চায়, বিবাদ নিয়ে আমি নিজের পছন্দের কাছে না গিয়ে এর কাছে আসি। প্রজ্ঞাময় কিতাব চায়, পালানোর পথ খোঁজার আগে আমি এর হিকমত খুঁজি। ঠিক পরের আয়াতেই দেখা যায়, এমন কিতাব আসায় মানুষ অবাক হয়েছিল। এর জবাবে আমার নিজের উত্তর কী?",
+    "pointsEn": [
+      "When a verse asks something of me that I do not yet understand, do I wait for its wisdom, or decide it has none?",
+      "Which disagreement in my life have I settled by my own preference, though the Book had a word on it?",
+      "Do I read these verses as close at hand and meant for me, or as a distant book about other people?",
+      "Do I receive its commands with contentment, or only with compliance when they cost me nothing?",
+      "Three letters open this sura without explanation. Can I leave some things in the Book beyond me and still act on what is clear?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত যখন আমার কাছে এমন কিছু চায় যা এখনো বুঝে উঠিনি, তখন আমি কি এর হিকমতের অপেক্ষা করি, নাকি ধরে নিই এতে কোনো হিকমত নেই?",
+      "জীবনের কোন বিবাদটা আমি নিজের পছন্দমতো মিটিয়ে ফেলেছি, অথচ সে বিষয়ে কিতাবের নিজস্ব কথা ছিল?",
+      "এ আয়াতগুলোকে কি আমি কাছের, আমার জন্যই পাঠানো কথা বলে পড়ি, নাকি অন্য মানুষদের নিয়ে লেখা দূরের কোনো বই বলে?",
+      "এর হুকুমগুলো কি আমি সন্তুষ্ট মনে গ্রহণ করি, নাকি কেবল তখনই মানি যখন আমার কিছু খরচ হয় না?",
+      "তিনটি হরফ দিয়ে এ সূরা শুরু হয়েছে, কোনো ব্যাখ্যা ছাড়া। কিতাবের কিছু বিষয় আমার বোঝার বাইরে থাকলেও যা স্পষ্ট, তার উপর কি আমি আমল করতে পারি?"
+    ],
+    "lessonEn": "The Book is firm, judging and wise. Let it settle your disputes and steady your moods, and receive what it asks with acceptance, not with a search for a way around it.",
+    "lessonBn": "এ কিতাব সুদৃঢ়, বিচারক ও প্রজ্ঞাময়। আপনার বিবাদের মীমাংসা আর মনের অস্থিরতার ভার এর হাতে দিন, আর এর দাবি গ্রহণ করুন সন্তুষ্ট মনে, পাশ কাটানোর পথ না খুঁজে।"
   }
 };
 

@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "10:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Opening Yunus",
+          "bn": "পাঁচ শব্দে ইউনুসের সূচনা"
+        },
+        "p": [
+          {
+            "en": "Surat Yunus opens with five words: Alif Lam Ra, then tilka ayatu l-kitabi l-hakim, these are the verses of the wise Book. Al-Qurtubi records that the sura is Makki in the view of al-Hasan, 'Ikrima, 'Ata' and Jabir. Ibn 'Abbas, he adds, excepted three verses beginning at 10:94; Muqatil excepted two; al-Kalbi excepted only 10:40, saying it came down at Madina about the Jews; and a group held that about forty verses from its start were revealed at Makka and the rest at Madina.",
+            "bn": "সূরা ইউনুস শুরু হয় পাঁচটি শব্দে: আলিফ লাম রা, তারপর তিলকা আয়াতুল কিতাবিল হাকীম, এগুলো হাকীম কিতাবের আয়াত। কুরতুবী জানান, হাসান, ইকরিমা, আতা ও জাবিরের মতে সূরাটি মাক্কী। তিনি যোগ করেন, ইবন আব্বাস (রাঃ) ১০:৯৪ থেকে শুরু হওয়া তিনটি আয়াতকে এর বাইরে রেখেছেন। মুকাতিল বাদ দিয়েছেন দুটি আয়াত। কালবী বাদ দিয়েছেন শুধু ১০:৪০, তাঁর মতে সেটি মদীনায় ইহুদিদের প্রসঙ্গে নাযিল হয়। আর একদলের মত, শুরুর দিকের প্রায় চল্লিশটি আয়াত মক্কায় আর বাকিগুলো মদীনায় নাযিল হয়েছে।"
+          },
+          {
+            "en": "Al-Baghawi states the first exception without naming anyone: Makki, except three verses from 'if you are in doubt' to the end. Ma'arif al-Qur'an likewise counts it Makki, with three verses revealed after the Hijra. It sums up the sura's subject as the proof of Allah's Oneness, the Messenger's mission and the certainty of the Hereafter, drawn from the universe we observe, with stories that warn those who ignore the open signs. It places Yunus after at-Tawba as a Makkan sura that argues by proofs, revealed before jihad was ordained.",
+            "bn": "বাগাভী প্রথম ব্যতিক্রমটি কারও নাম না নিয়েই বলেন: সূরাটি মাক্কী, তবে 'যদি তুমি সন্দেহে থাকো' থেকে শেষ পর্যন্ত তিনটি আয়াত বাদে। মাআরিফুল কুরআনও একে মাক্কী ধরে, সঙ্গে হিজরতের পর নাযিল হওয়া তিনটি আয়াত। সূরার মূল বিষয় সেখানে এভাবে বলা হয়েছে: আল্লাহর একত্ব, রাসূলের রিসালাত আর আখিরাত যে অবধারিত, তার প্রমাণ। প্রমাণগুলো আসে চোখের সামনের এই জগৎ থেকে, সঙ্গে কিছু কাহিনি, যা আল্লাহর খোলা নিদর্শন উপেক্ষাকারীদের সতর্ক করে। তাওবার পর ইউনুসকে সেখানে দেখা হয় এমন এক মাক্কী সূরা হিসেবে, যা জিহাদের হুকুম আসার আগে নাযিল হয়েছে এবং কেবল যুক্তি-প্রমাণ দিয়ে কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alif Lam Ra, Briefly",
+          "bn": "আলিফ লাম রা, সংক্ষেপে"
+        },
+        "p": [
+          {
+            "en": "Of Alif Lam Ra the early authorities gave several accounts, and none is settled here. Ibn 'Abbas, through Abu d-Duha, and ad-Dahhak read it as ana Allahu ara, I am Allah, I see; at-Tabari, al-Baghawi and Ibn Kathir relay it. Through 'Ikrima, Ibn 'Abbas called Alif Lam Ra, Ha Mim and Nun the letters of ar-Rahman spread apart, and Salim ibn 'Abdullah and Sa'id ibn Jubayr said the same. Qatada called it a name of the Qur'an, or of the sura; al-Hasan and 'Ikrima an oath; Mujahid the openings of suras; Muhammad ibn Yazid a call to attention.",
+            "bn": "আলিফ লাম রা নিয়ে পূর্বসূরিরা কয়েক রকম ব্যাখ্যা দিয়েছেন, এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না। আবুদ দুহার সূত্রে ইবন আব্বাস (রাঃ) এবং দাহহাক এর অর্থ করেছেন আনাল্লাহু আরা, আমি আল্লাহ, আমি দেখি। তাবারী, বাগাভী ও ইবন কাসীর এ বর্ণনা এনেছেন। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) বলেছেন, আলিফ লাম রা, হা মীম আর নূন হলো আর-রাহমান নামের ছড়িয়ে থাকা হরফ। সালিম ইবন আবদুল্লাহ ও সাঈদ ইবন জুবাইরও একই কথা বলেছেন। কাতাদার মতে এটি কুরআনের একটি নাম, অন্য বর্ণনায় সূরার নাম। হাসান ও ইকরিমার মতে এটি শপথ, মুজাহিদের মতে সূরার সূচনা, আর মুহাম্মাদ ইবন ইয়াযীদের মতে মনোযোগ আকর্ষণের ডাক।"
+          },
+          {
+            "en": "At-Tabari explains why he lists these views at all: the same authorities said something different here from what they said on Alif Lam Mim, and for his own verdict he refers the reader back to the opening of al-Baqara. Ibn Kathir and al-Muyassar point back there too, and al-Baghawi notes that the spelled letters were discussed earlier. Ma'arif al-Qur'an reports that the Companions, the Successors and the salaf treated such letters as secret signs, and adds that nothing a Muslim must do depends on knowing them. 14:1 and 15:1 open with the same three letters.",
+            "bn": "এত মত তাবারী কেন উল্লেখ করলেন, তার কারণ তিনি নিজেই বলেন: আলিফ লাম মীম নিয়ে এই বর্ণনাকারীরা যা বলেছিলেন, এখানে বলেছেন তার থেকে ভিন্ন কথা। আর নিজের রায়ের জন্য তিনি পাঠককে ফিরিয়ে দেন সূরা বাকারার শুরুতে। ইবন কাসীর ও মুয়াসসারও সেখানেই ফিরিয়ে দেন, আর বাগাভী মনে করিয়ে দেন, এই হরফগুলোর আলোচনা আগেই হয়ে গেছে। মাআরিফুল কুরআন জানায়, সাহাবা, তাবেঈন ও সালাফ এ হরফগুলোকে গোপন সংকেত বলে গণ্য করতেন। সঙ্গে যোগ করে, একজন মুসলিমের কোনো করণীয় এগুলোর অর্থ জানার উপর নির্ভর করে না। ১৪:১ ও ১৫:১ আয়াতও এই তিনটি হরফ দিয়েই শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pointing Near or Far",
+          "bn": "ইশারা কাছের, না দূরের"
+        },
+        "p": [
+          {
+            "en": "Tilka is a pointing word for something distant or absent, and that grammar drives the first reading. Mujahid said the verses meant are those of the Tawrat and the Injil; Qatada said the books that came before the Qur'an; al-Hasan, in Ibn Kathir's report, the Tawrat and the Zabur. Al-Qurtubi gives the reason in a clause: tilka points to an absent feminine thing. Al-Baghawi keeps the view as a 'some said': the verses He revealed before this, which is why He said tilka.",
+            "bn": "তিলকা এমন ইশারাবাচক শব্দ, যা দূরের বা অনুপস্থিত কিছুর দিকে ইঙ্গিত করে। প্রথম ব্যাখ্যাটি দাঁড়িয়ে আছে এই ব্যাকরণের উপর। মুজাহিদ বলেছেন, এখানে উদ্দেশ্য তাওরাত ও ইঞ্জিলের আয়াত। কাতাদা বলেছেন, কুরআনের আগের কিতাবসমূহ। ইবন কাসীরের বর্ণনায় হাসানের মত, তাওরাত ও যাবুর। কুরতুবী কারণটা এক কথায় বলেন: তিলকা অনুপস্থিত স্ত্রীলিঙ্গবাচক কিছুর দিকে ইশারা করে। বাগাভী মতটি রাখেন 'কেউ কেউ বলেছেন' বলে: আল্লাহ এর আগে যে আয়াতগুলো নাযিল করেছিলেন, সেগুলো, আর সে কারণেই তিলকা বলা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari takes the other side and gives his reason. The better of the two readings, he says, is 'these are the verses of the Qur'an', with tilka in the sense of hadhihi, these here, because the Tawrat and the Injil have neither been mentioned before this point nor recited after it, so the statement has nothing to refer to. Al-Qurtubi calls the same reading the more correct, for that reason and one more: hakim is a description of the Qur'an, as 11:1 shows. He cites al-A'sha using tilka for what is at hand: tilka khayli, these are my horses.",
+            "bn": "তাবারী অন্য পক্ষ নেন এবং কারণও জানান। তাঁর মতে দুই ব্যাখ্যার মধ্যে সঠিকতর হলো: এগুলো কুরআনের আয়াত, এখানে তিলকা মানে হাযিহি, অর্থাৎ এই যে এগুলো। কারণ এর আগে তাওরাত বা ইঞ্জিলের কোনো উল্লেখ আসেনি, পরেও তা পাঠ করা হয়নি, তাই কথাটা সেদিকে ফেরানোর কিছু নেই। কুরতুবীও এ ব্যাখ্যাকে বেশি সঠিক বলেন, একই কারণে, সঙ্গে আরেকটি কারণ যোগ করে: হাকীম কুরআনেরই গুণ, যার প্রমাণ ১১:১। হাতের কাছের জিনিসের জন্যও যে তিলকা বলা হয়, তার নজির হিসেবে তিনি আ'শার কবিতার চরণ আনেন: তিলকা খাইলী, এই যে আমার ঘোড়াগুলো।"
+          },
+          {
+            "en": "Ibn Kathir's own gloss is plain: these are the verses of the Qur'an, firm and clear. After relaying Qatada's view that the earlier books are meant, he adds a pointed sentence: this is a view whose sense and meaning I do not know. Al-Baghawi, before his 'some said', opens with the same reading: tilka means these, and by the wise Book He meant the Qur'an. Ma'arif al-Qur'an narrows the pointing further, to the verses of this sura that follow.",
+            "bn": "ইবন কাসীরের নিজের ব্যাখ্যা সরল: এগুলো সুদৃঢ় ও সুস্পষ্ট কুরআনের আয়াত। আগের কিতাবগুলোই উদ্দেশ্য, কাতাদার এই মত উল্লেখ করার পর তিনি একটি তীক্ষ্ণ বাক্য জুড়ে দেন: এ মতের দিক বা অর্থ কোনোটাই আমি বুঝি না। বাগাভীও 'কেউ কেউ বলেছেন' আনার আগে এই ব্যাখ্যা দিয়েই শুরু করেন: তিলকা মানে এগুলো, আর হাকীম কিতাব বলতে আল্লাহ কুরআনকেই বুঝিয়েছেন। মাআরিফুল কুরআন ইশারাটাকে আরও নির্দিষ্ট করে: এই সূরার পরের আয়াতগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Verses as Waymarks",
+          "bn": "আয়াত মানে পথের নিশানা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari pauses on the two nouns. Al-ayat, he says, are al-a'lam, the markers, and al-kitab is one of the names of the Qur'an. A marker is something set up to be seen and followed. As-Sa'di describes the same verses by what they indicate: the truths of faith on one side, and the commands and prohibitions of the law on the other. On both accounts a verse is more than a unit of text. It is a sign that shows the reader where to look and which way to go.",
+            "bn": "তাবারী দুটি বিশেষ্যের উপর একটু থামেন। তাঁর ভাষায় আল-আয়াত মানে আল-আলাম, নিশানা। আর আল-কিতাব কুরআনের নামগুলোর একটি। নিশানা খাড়া করা হয় যাতে লোকে দেখে, দেখে পথ চলে। সা'দী একই আয়াতগুলোর পরিচয় দেন সেগুলো কী দেখিয়ে দেয় তা দিয়ে: একদিকে ঈমানের সত্যগুলো, অন্যদিকে শরীয়তের আদেশ ও নিষেধ। দুই ব্যাখ্যাতেই আয়াত নিছক লেখার একটি টুকরো নয়। আয়াত এমন নিশানা, যা পাঠককে দেখিয়ে দেয় কোথায় তাকাতে হবে, কোন দিকে চলতে হবে।"
+          },
+          {
+            "en": "The sura soon uses the same word for things outside the written page. In 10:5, after naming the sun and the moon, Allah says He details the ayat for a people who know; in 10:6 the alternation of night and day, and all He created in the heavens and the earth, hold ayat for a people who are mindful of Him. The recited verses and the visible signs share one name. That link is our own observation from the wording; none of the commentators fetched for this verse draws it here.",
+            "bn": "লেখা পাতার বাইরের জিনিসের জন্যও সূরাটি অল্প পরেই একই শব্দ ব্যবহার করে। ১০:৫ আয়াতে সূর্য ও চাঁদের কথা বলার পর আল্লাহ বলেন, জ্ঞানী সম্প্রদায়ের জন্য তিনি আয়াতগুলো বিশদ করেন। ১০:৬ আয়াতে রাত-দিনের পালাবদল আর আসমান-জমিনে তাঁর সব সৃষ্টির মধ্যে আছে মুত্তাকী সম্প্রদায়ের জন্য আয়াত। তিলাওয়াতের আয়াত আর চোখে দেখা নিদর্শন, দুটোর নাম একই। এই যোগসূত্র শব্দচয়ন থেকে আমাদের নিজেদের পর্যবেক্ষণ। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটি এখানে এ কথা বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Firm by Its Sender",
+          "bn": "যিনি পাঠালেন, তিনিই সুদৃঢ় করলেন"
+        },
+        "p": [
+          {
+            "en": "The last word, al-hakim, carries most of the commentary. At-Tabari reads it here as al-muhkam, the made-firm, with the pattern fa'il standing in for muf'al, just as 'adhabun alim, a painful punishment, means one that causes pain. He supports the usage with a line of old poetry and with 11:1, Alif Lam Ra, a Book whose verses have been made firm. So the meaning, in his words, is the firm Book that Allah made firm and made clear to His servants. Al-Muyassar uses almost the same words.",
+            "bn": "শেষ শব্দ আল-হাকীমকে ঘিরেই তাফসীরের বেশির ভাগ আলোচনা। তাবারী এখানে এর অর্থ করেন আল-মুহকাম, যাকে সুদৃঢ় করা হয়েছে। তাঁর ব্যাখ্যায় ফাঈল ওজনের শব্দটি এখানে মুফআলের জায়গায় বসেছে, যেমন আযাবুন আলীম মানে যে শাস্তি যন্ত্রণা দেয়। এ ব্যবহারের সমর্থনে তিনি প্রাচীন কবিতার একটি চরণ আনেন, সঙ্গে ১১:১ আয়াত: আলিফ লাম রা, এমন কিতাব যার আয়াতগুলো সুদৃঢ় করা হয়েছে। তাঁর ভাষায় তাই অর্থ দাঁড়ায়: সেই সুদৃঢ় কিতাব, যাকে আল্লাহ সুদৃঢ় করেছেন এবং বান্দাদের জন্য স্পষ্ট করেছেন। মুয়াসসারের ভাষাও প্রায় হুবহু এক।"
+          },
+          {
+            "en": "Others say what the firmness consists in. Al-Qurtubi quotes Abu 'Ubayda: made firm with the lawful and the unlawful, the limits and the rulings, and al-Baghawi uses the same phrase. Muqatil, also in al-Qurtubi, names a different content: made firm against falsehood, with no lie in it and no discrepancy. He too reads fa'il for muf'al, and the support al-Qurtubi gives is a line in which al-A'sha calls a poem of his own, one that travels to the courts of kings, hakima, in the sense of finely made.",
+            "bn": "সুদৃঢ়তা আসলে কিসে, তা অন্যরা বলে দেন। কুরতুবী আবু উবাইদার কথা উদ্ধৃত করেন: হালাল-হারাম, সীমারেখা ও বিধানের দিক থেকে সুদৃঢ়। বাগাভীও একই কথা বলেন। কুরতুবীর বর্ণনায় মুকাতিল আবার সুদৃঢ়তার অন্য বিষয় দেখান: বাতিল থেকে সুরক্ষিত, এতে কোনো মিথ্যা নেই, কোনো অসংগতিও নেই। তিনিও ফাঈলকে মুফআল অর্থে নেন। কুরতুবী এর সমর্থনে আ'শার একটি চরণ আনেন। সেখানে কবি রাজদরবারে পৌঁছে যাওয়া নিজের এক কবিতাকে বলেছেন হাকীমা, অর্থাৎ নিপুণভাবে গাঁথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Judge, Judged In, or Wise",
+          "bn": "বিচারক, বিচারের আধার, না প্রজ্ঞাময়"
+        },
+        "p": [
+          {
+            "en": "A second reading takes hakim in the active sense, as al-hakim, that which judges, with fa'il in its own meaning. Al-Baghawi and al-Qurtubi both report it with 'it is said', and both support it with 2:213, where Allah sent down the Book with the truth to judge between people in what they differed over. Al-Qurtubi spells it out: the Book rules by the lawful and the unlawful, and judges between people with the truth.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় হাকীম কর্তৃবাচক অর্থে, আল-হাকিম, অর্থাৎ যে বিচার করে। ফাঈল এখানে নিজের অর্থেই। বাগাভী ও কুরতুবী দুজনেই মতটি এনেছেন 'বলা হয়েছে' বলে, আর দুজনেই এর পক্ষে ২:২১৩ আয়াত উল্লেখ করেছেন। সেখানে আল্লাহ সত্যসহ কিতাব নাযিল করেছেন, যাতে মানুষ যে বিষয়ে মতভেদ করেছে, তাতে সেটি তাদের মধ্যে ফয়সালা করে। কুরতুবী কথাটা খুলে বলেন: এ কিতাব হালাল-হারামের হুকুম দেয়, আর মানুষের মাঝে হক অনুযায়ী বিচার করে।"
+          },
+          {
+            "en": "A third reading turns the pattern round: hakim as mahkum fihi, that in which judgement has been given. Al-Hasan, reported by both al-Baghawi and al-Qurtubi, explains it in words that echo 16:90. Allah judged in it with justice, excellence and giving to kin, and with the forbidding of indecency, wrongdoing and transgression; and He judged in it the Garden for whoever obeys Him and the Fire for whoever disobeys Him. On this reading the Book is where the verdicts are already written.",
+            "bn": "তৃতীয় ব্যাখ্যা ওজনটাকে উল্টো দিক থেকে পড়ে: হাকীম মানে মাহকূম ফীহ, যার ভেতরে ফয়সালা দেওয়া হয়েছে। বাগাভী ও কুরতুবী দুজনেই হাসানের ব্যাখ্যা এনেছেন, যার ভাষায় ১৬:৯০ আয়াতের প্রতিধ্বনি। আল্লাহ এতে ফয়সালা দিয়েছেন ন্যায়, ইহসান ও আত্মীয়দের দানের পক্ষে, আর অশ্লীলতা, অন্যায় ও সীমালঙ্ঘন নিষেধ করে। তিনি এতে আরও ফয়সালা দিয়েছেন, যে তাঁর আনুগত্য করে তার জন্য জান্নাত, আর যে নাফরমানি করে তার জন্য জাহান্নাম। এ ব্যাখ্যায় কিতাবটি সেই জায়গা, যেখানে রায়গুলো আগেই লেখা।"
+          },
+          {
+            "en": "A fourth sense keeps the plain meaning of wisdom. As-Sa'di describes the Qur'an as containing al-hikma wa-l-ahkam, wisdom and rulings, and Ma'arif al-Qur'an renders the phrase 'the Book of Wisdom'. Ibn Kathir's English abridgement speaks of verses in which the wisdom of judgement is clear. At-Tabari alone states a verdict, for muhkam 'in this place'; al-Baghawi and al-Qurtubi set the other meanings after it with 'it is said', and none of them strikes the others out.",
+            "bn": "চতুর্থ অর্থ হিকমতের সাধারণ অর্থটাই ধরে রাখে। সা'দী কুরআনের পরিচয় দেন আল-হিকমা ওয়াল আহকাম, প্রজ্ঞা ও বিধানে পূর্ণ কিতাব হিসেবে। মাআরিফুল কুরআন শব্দবন্ধটির অনুবাদ করে 'প্রজ্ঞার কিতাব'। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ বলে, এগুলো এমন আয়াত যাতে ফয়সালার হিকমত স্পষ্ট। স্পষ্ট রায় দেন কেবল তাবারী, 'এই জায়গায়' মুহকাম অর্থের পক্ষে। বাগাভী ও কুরতুবী অন্য অর্থগুলো এর পরে রাখেন 'বলা হয়েছে' বলে, আর কেউই অন্যগুলোকে বাতিল করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Contentment, Acceptance, Submission",
+          "bn": "সন্তুষ্টি, কবুল, আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his short note with a duty rather than a definition. This Qur'an, he says, is one the whole umma must receive bi-r-rida wa-l-qabul wa-l-inqiyad: with contentment, acceptance and submission. The three words do different work. Acceptance takes the verse as true. Submission does what it says. Contentment does it without resentment, and without the quiet search for a reading that would excuse. A person can have the first two and still lack the third.",
+            "bn": "সা'দী তাঁর ছোট্ট ব্যাখ্যা শেষ করেন সংজ্ঞা দিয়ে নয়, একটি দায়িত্বের কথা বলে। তাঁর ভাষায় এ সেই কুরআন, যা গোটা উম্মাহকে গ্রহণ করতে হবে বির-রিদা ওয়াল কাবূল ওয়াল ইনকিয়াদ দিয়ে: সন্তুষ্টি, কবুল ও আনুগত্যের সঙ্গে। তিনটি শব্দের কাজ আলাদা। কবুল মানে আয়াতকে সত্য বলে মেনে নেওয়া। আনুগত্য মানে আয়াত যা বলে তা করা। আর সন্তুষ্টি মানে সেটা করা মনে কোনো ক্ষোভ না রেখে, ছাড় পাওয়ার মতো কোনো ব্যাখ্যা চুপিচুপি না খুঁজে। কারও মধ্যে প্রথম দুটি থাকতে পারে, অথচ তৃতীয়টা না-ও থাকতে পারে।"
+          },
+          {
+            "en": "Each meaning of hakim gives that receiving a reason. If the Book is firm, guarded from falsehood and discrepancy, there is nothing in it to hold at arm's length. If it judges, a dispute brought to it is settled rather than merely discussed. If judgement was given in it, the Garden and the Fire are already written there for those who obey and those who refuse. And if it is wise, its commands carry reasons even where the reader has not yet seen them.",
+            "bn": "হাকীমের প্রতিটি অর্থ এভাবে গ্রহণ করার একটা করে কারণ দেয়। কিতাবটি যদি সুদৃঢ় হয়, বাতিল ও অসংগতি থেকে সুরক্ষিত, তবে একে দূরে সরিয়ে রাখার কিছু এতে নেই। যদি এটি বিচারক হয়, তবে এর কাছে আনা বিবাদ কেবল আলোচনায় আটকে থাকে না, মীমাংসা পায়। যদি এর ভেতরে ফয়সালা লেখা থাকে, তবে অনুগত আর অবাধ্য দুই দলের জন্য জান্নাত ও জাহান্নাম সেখানে আগেই লেখা। আর যদি এটি প্রজ্ঞাময় হয়, তবে পাঠক এখনো দেখতে না পেলেও এর প্রতিটি হুকুমের পেছনে কারণ আছে।"
+          },
+          {
+            "en": "The verse that follows, 10:2, turns to people who met this Book with amazement that it came as revelation to a man from among them. That reaction belongs to its own verse. Here the opening only sets out what kind of Book is about to speak, before the sura's argument from creation begins in 10:3 with the One who created the heavens and the earth and arranges every matter.",
+            "bn": "পরের আয়াত, ১০:২, সেই মানুষদের কথা বলে, যারা অবাক হয়েছিল যে এ কিতাব তাদেরই মধ্যকার একজন মানুষের কাছে ওয়াহী হয়ে এসেছে। সে প্রতিক্রিয়ার আলোচনা ওই আয়াতের। এখানে সূচনাটি শুধু জানিয়ে দেয়, কেমন কিতাব কথা বলতে যাচ্ছে। এরপর ১০:৩ আয়াতে শুরু হয় সৃষ্টিজগৎ থেকে সূরার যুক্তি, সেই সত্তাকে দিয়ে, যিনি আসমান ও জমিন সৃষ্টি করেছেন এবং সব বিষয় পরিচালনা করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding What Is Clear",
+          "bn": "যা স্পষ্ট, তা আঁকড়ে ধরা"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it, and none is brought in here. The weight rests on the five words and on what the commentators drew from them. The letters remain an open question. The pointing word points either to this Qur'an or, for some early authorities, to the books before it. The closing word holds at least four meanings, which the commentators list side by side.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হয়নি। সব ভার এই পাঁচটি শব্দের উপর, আর তাফসীরকারেরা এগুলো থেকে যা বের করেছেন তার উপর। হরফগুলো খোলা প্রশ্ন হয়েই থাকে। ইশারার শব্দটি হয় এই কুরআনের দিকে, নয়তো পূর্বসূরিদের কারও কারও মতে আগের কিতাবগুলোর দিকে। আর শেষ শব্দটির অন্তত চারটি অর্থ, যেগুলো তাফসীরকারেরা পাশাপাশি সাজিয়ে রেখেছেন।"
+          },
+          {
+            "en": "That shape is itself instructive. The verse begins with something the reader may never fully grasp, three letters recited with care although, as Ma'arif al-Qur'an puts it, nothing a Muslim must do depends on decoding them. It ends with something the reader cannot avoid: a claim about the Book in his hands. The first asks for humility. The second asks for an answer in conduct, and is not answered by admiration alone.",
+            "bn": "এই গড়নটাই একটা শিক্ষা। আয়াতের শুরু এমন কিছু দিয়ে, যা পাঠক হয়তো কখনো পুরোপুরি বুঝবেন না: তিনটি হরফ, যত্ন করে তিলাওয়াত করা হয়, অথচ মাআরিফুল কুরআনের ভাষায় এর অর্থ উদ্ধারের উপর একজন মুসলিমের কোনো করণীয় নির্ভর করে না। আর শেষ এমন কিছু দিয়ে, যা এড়ানোর উপায় নেই: পাঠকের হাতের কিতাবটি সম্পর্কে একটি দাবি। প্রথমটি চায় বিনয়। দ্বিতীয়টি চায় আচরণে উত্তর, শুধু মুগ্ধতা দিয়ে সে উত্তর দেওয়া হয় না।"
+          },
+          {
+            "en": "So the questions the verse leaves are practical ones. Do I open this Book expecting to be judged by it, or only to be reassured? When a ruling in it costs me something, do I look first for its wisdom, or first for a way around it? And when I disagree with someone, do I bring the matter to the Book I call hakim, or to my own preference dressed in its words?",
+            "bn": "তাই আয়াতটি যে প্রশ্নগুলো রেখে যায়, সেগুলো হাতে-কলমের প্রশ্ন। আমি কি এ কিতাব খুলি এর কাছে বিচারিত হওয়ার প্রস্তুতি নিয়ে, নাকি শুধু সান্ত্বনা পেতে? এর কোনো হুকুম যখন আমার কাছে কিছু দাবি করে, আমি কি আগে এর হিকমত খুঁজি, নাকি আগে পাশ কাটানোর পথ? আর কারও সঙ্গে মতভেদ হলে আমি কি বিষয়টা নিয়ে যাই সেই কিতাবের কাছে, যাকে হাকীম বলে জানি, নাকি কিতাবের শব্দে মোড়া নিজের পছন্দের কাছে?"
+          }
+        ]
+      }
+    ]
+  },
   "10:3": {
     "sections": [
       {
