@@ -4918,5 +4918,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "33:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sentence That Ends al-Ahzab",
+          "bn": "যে বাক্যে আহযাব শেষ হয়"
+        },
+        "p": [
+          {
+            "en": "This is the last verse of Surat al-Ahzab, and it does not stand alone. It opens with li-, so that, and the sentence it completes is the verse before it, 33:72: \"Indeed, We offered the Trust to the heavens and the earth and the mountains, and they declined to bear it and feared it; but man [undertook to] bear it. Indeed, he was unjust and ignorant.\" Then, with no break, comes this verse: so that Allah may punish the hypocrites and the associators, men and women, and accept repentance from the believers, men and women.",
+            "bn": "এটি সূরা আহযাবের শেষ আয়াত, তবে একা দাঁড়ানো কোনো বাক্য নয়। শুরু হয়েছে লি- দিয়ে, যার অর্থ 'যাতে'। এই 'যাতে' গিয়ে জোড়া লাগে আগের আয়াতের সঙ্গে, ৩৩:৭২: \"আমি আসমান, যমীন ও পাহাড়ের সামনে আমানত পেশ করেছিলাম। তারা তা বহন করতে অস্বীকার করল, তাতে ভয় পেল, আর মানুষ তা বহন করল। নিশ্চয়ই সে বড় জালিম, বড় অজ্ঞ।\" এরপর কোনো বিরতি ছাড়াই আসে এ আয়াত: যাতে আল্লাহ মুনাফিক ও মুশরিক নারী-পুরুষকে শাস্তি দেন, আর মু'মিন নারী-পুরুষের তওবা কবুল করেন।"
+          },
+          {
+            "en": "The commentators mark the place. At-Tabari closes his comment with the words \"the end of Surat al-Ahzab, and to Allah belong praise and favour\"; Ibn Kathir, as-Sa'di and Ma'arif al-Qur'an each end their commentary on the surah here. Just before the trust stand the commands of 33:70 and 33:71, to fear Allah and speak straight words, and the article on 33:70 already reads them as the daily shape of carrying what was accepted. This verse finishes the thought by saying what becomes of those who took it up.",
+            "bn": "তাফসীরকারেরা জায়গাটা চিহ্নিত করে দেন। তাবারী তাঁর আলোচনা শেষ করেন এই কথায়: \"সূরা আহযাব শেষ, সমস্ত প্রশংসা ও অনুগ্রহ আল্লাহর।\" ইবন কাসীর, সা'দী আর মাআরিফুল কুরআনও এখানেই সূরার তাফসীর শেষ করেছেন। আমানতের ঠিক আগে আছে ৩৩:৭০ ও ৩৩:৭১ আয়াতের আদেশ: আল্লাহকে ভয় করো, সঠিক কথা বলো। ৩৩:৭০-এর প্রবন্ধে সেগুলোকে পড়া হয়েছে মেনে নেওয়া বোঝা প্রতিদিন বয়ে চলার রূপ হিসেবে। এ আয়াত কথাটা পূর্ণ করে: যারা সেই বোঝা কাঁধে নিল, তাদের শেষটা কী হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedience, Duties, or Religion",
+          "bn": "আনুগত্য, ফরজ, নাকি দ্বীন"
+        },
+        "p": [
+          {
+            "en": "Since this verse is what follows from the trust, it helps to know what the trust was. Ibn Kathir, on 33:72 and 33:73 together, gathers the early answers. Al-'Awfi reports from Ibn 'Abbas that it is obedience, offered to the heavens, the earth and the mountains before Adam (AS); they could not bear it, and Adam took it and bore it. 'Ali ibn Abi Talha reports from him that it is the obligatory duties, which they declined and feared, \"not because their intention was sinful, but because of their respect for the religion of Allah.\"",
+            "bn": "এ আয়াত যেহেতু আমানতেরই পরিণতি, তাই আমানতটা আসলে কী, তা জানা দরকার। ইবন কাসীর ৩৩:৭২ ও ৩৩:৭৩ আয়াত একসঙ্গে ব্যাখ্যা করতে গিয়ে পূর্বসূরিদের উত্তরগুলো এক জায়গায় এনেছেন। আওফী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আমানত মানে আনুগত্য। আদম (আঃ)-এর আগে তা আসমান, যমীন ও পাহাড়ের সামনে রাখা হয়েছিল, তারা তা বইতে পারেনি। আদম (আঃ) তা নিলেন এবং বহন করলেন। আলী ইবন আবী তালহা তাঁর থেকেই বর্ণনা করেন, আমানত মানে ফরজ দায়িত্বগুলো। আসমান, যমীন ও পাহাড় তা নিতে চায়নি, ভয় পেয়েছিল, \"তাদের নিয়ত গুনাহের ছিল বলে নয়, বরং আল্লাহর দ্বীনের প্রতি সম্মানের কারণে।\""
+          },
+          {
+            "en": "Ibn Kathir names Mujahid, Sa'id ibn Jubayr, ad-Dahhak and al-Hasan al-Basri among those who said obligatory duties. Ubayy ibn Ka'b said that part of the trust is that a woman was entrusted with her own chastity; Qatada, that it is the religion, the duties and the prescribed punishments; Zayd ibn Aslam, as Malik narrates, that it is prayer, fasting and the ghusl after major impurity. Then Ibn Kathir: \"There is no contradiction between all of these views\"; each means taking on commands and prohibitions, rewarded if fulfilled and punished if neglected. The articles on 8:27 and 23:8 carry the word into daily dealings.",
+            "bn": "ইবন কাসীর জানান, আমানতকে যাঁরা ফরজ দায়িত্ব বলেছেন, তাঁদের মধ্যে আছেন মুজাহিদ, সাঈদ ইবন জুবাইর, দাহহাক ও হাসান বসরী। উবাই ইবন কা'ব (রাঃ) বলেন, নারীকে তার নিজের সতীত্বের আমানতদার করাও আমানতের অংশ। কাতাদার মতে আমানত হল দ্বীন, ফরজ দায়িত্ব আর হুদুদ বা নির্ধারিত শাস্তিগুলো। ইমাম মালিকের বর্ণনায় যায়দ ইবন আসলামের মতে তা নামাজ, রোজা আর জানাবাতের গোসল। তারপর ইবন কাসীর বলেন: \"এসব মতের মধ্যে কোনো বিরোধ নেই।\" সবগুলোর মূল কথা আদেশ-নিষেধের দায় কাঁধে নেওয়া: পালন করলে পুরস্কার, অবহেলা করলে শাস্তি। শব্দটিকে দৈনন্দিন লেনদেনের দিকে আরও টেনে নিয়েছে ৮:২৭ ও ২৩:৮ আয়াতের প্রবন্ধ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hung on Which Verb?",
+          "bn": "লাম কোন ক্রিয়ায় বাঁধা?"
+        },
+        "p": [
+          {
+            "en": "Much turns on the first letter. What does the li- of li-yu'adhdhiba, so that He may punish, hang on? Al-Qurtubi's first answer attaches it to hamala, he bore: man bore the trust so that Allah would punish the disobedient and reward the obedient. He calls it the lam of cause, lam at-ta'lil, \"because the punishment is the result of bearing the trust.\" At-Tabari reads it the same way: man bore the trust kayma, in order that, Allah punish the hypocrites in it. Ibn Kathir has the son of Adam bearing the trust, which is the duties, so that Allah punish.",
+            "bn": "অনেক কিছু নির্ভর করে প্রথম হরফটির উপর। লি-ইউআযযিবা, 'যাতে তিনি শাস্তি দেন', এর লি- কোন শব্দের সঙ্গে যুক্ত? কুরতুবীর প্রথম জবাব: এটি যুক্ত হামালা, অর্থাৎ 'সে বহন করল'-এর সঙ্গে। মানুষ আমানত বহন করল, যাতে আল্লাহ নাফরমানকে শাস্তি দেন আর অনুগতকে পুরস্কার দেন। তিনি একে বলেন কারণ বোঝানোর লাম, লামুত তা'লীল, \"কেননা শাস্তি আমানত বহনেরই ফল।\" তাবারীও একইভাবে পড়েন: মানুষ আমানত বহন করল কাইমা, অর্থাৎ যাতে আল্লাহ আমানতের ক্ষেত্রে মুনাফিকদের শাস্তি দেন। ইবন কাসীরের ভাষায়, আদমসন্তান আমানত বহন করল, আর আমানত মানে শরীয়তের দায়িত্বগুলো, যাতে আল্লাহ শাস্তি দেন।"
+          },
+          {
+            "en": "Al-Qurtubi then gives a second view, introduced with \"it is said\": the letter hangs on 'aradna, We offered. We offered the trust to all, then laid it on man, so that the associator's shirk and the hypocrites' hypocrisy would show and Allah punish them, and the believer's faith would show and Allah reward him. Al-Baghawi reports the same from Ibn Qutayba: We offered the trust so that the hypocrite's hypocrisy and the associator's shirk would appear and Allah punish them both. On this reading the purpose sits in the offer itself: the offer is what brings each person's shirk, hypocrisy or faith into the open.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে দ্বিতীয় মত আনেন: হরফটি যুক্ত আরাদনা, অর্থাৎ 'আমি পেশ করলাম'-এর সঙ্গে। আমি সবার সামনে আমানত পেশ করলাম, তারপর তা মানুষের উপর অর্পণ করলাম, যাতে মুশরিকের শিরক আর মুনাফিকদের নিফাক প্রকাশ পায় এবং আল্লাহ তাদের শাস্তি দেন, আর মু'মিনের ঈমান প্রকাশ পায় এবং আল্লাহ তাকে পুরস্কার দেন। বাগাভী ইবন কুতাইবা থেকে একই কথা আনেন: আমি আমানত পেশ করলাম, যাতে মুনাফিকের নিফাক আর মুশরিকের শিরক প্রকাশ পায়, আর আল্লাহ দুজনকেই শাস্তি দেন। এ পাঠে উদ্দেশ্যটা পেশ করার মধ্যেই। পেশ করাটাই প্রত্যেকের শিরক, নিফাক বা ঈমানকে সামনে নিয়ে আসে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes a third road. The lam here, it says, is not for mentioning cause or aim but is the lam of 'aqiba, of outcome, and it cites a line of Arabic verse: \"Be born only to be dead and build only to be ruined.\" Nobody is born in order to die and no house is raised in order to fall, yet that is where each ends. Al-Muyassar's wording leans the same way: so that the outcome, the 'aqiba, of man's bearing the trust is that Allah punish. The articles on 28:8, 30:34 and 14:30 explain this letter; here the three readings stand side by side, unsettled.",
+            "bn": "মাআরিফুল কুরআন ধরে তৃতীয় পথ। তার মতে এ লাম কারণ বা উদ্দেশ্য বোঝাতে আসেনি, এটি লামুল আকিবা, অর্থাৎ পরিণতির লাম। সেখানে আরবি কবিতার একটি চরণও উদ্ধৃত আছে: \"জন্ম নাও শুধু মরার জন্য, গড়ো শুধু ধ্বংস হওয়ার জন্য।\" কেউ মরার উদ্দেশ্যে জন্মায় না, কোনো ঘর ভেঙে পড়ার উদ্দেশ্যে কেউ তোলে না, তবু শেষটা গিয়ে দাঁড়ায় সেখানেই। মুয়াসসারের ভাষাও সেদিকে ঝুঁকে আছে: যাতে মানুষের আমানত বহনের আকিবা, অর্থাৎ পরিণতি হয় এই যে আল্লাহ শাস্তি দেন। এই হরফের ব্যাখ্যা আছে ২৮:৮, ৩০:৩৪ ও ১৪:৩০ আয়াতের প্রবন্ধে। এখানে তিনটি ব্যাখ্যা পাশাপাশি থাকছে, কোনোটিকে চূড়ান্ত না করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Two Who Betrayed It",
+          "bn": "যে দুজন খেয়ানত করল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the people of interpretation read the verse as he did, and gives two of them with their chains. Al-Hasan used to recite from \"Indeed, We offered the trust\" through to this verse and then say: \"The two who betrayed it, the two who wronged it: the hypocrite and the associator.\" Qatada divided the verse down the middle. Of the hypocrites and associators he said, \"these two are the ones who betrayed it\"; of the believing men and women, \"these two are the ones who fulfilled it.\" Al-Baghawi brings Muqatil: they are punished for betraying the trust and breaking the covenant.",
+            "bn": "তাবারী বলেন, তাফসীরের আলেমরাও আয়াতটি এভাবেই বুঝেছেন, আর তাঁদের দুজনের কথা সনদসহ আনেন। হাসান 'নিশ্চয়ই আমি আমানত পেশ করেছিলাম' থেকে এ আয়াত পর্যন্ত পড়তেন, তারপর বলতেন: \"যে দুজন এর খেয়ানত করেছে, যে দুজন এর উপর জুলুম করেছে: মুনাফিক আর মুশরিক।\" কাতাদা আয়াতটিকে মাঝখান থেকে দুই ভাগ করেন। মুনাফিক আর মুশরিকদের সম্পর্কে বলেন, \"এরাই সেই দুই দল, যারা এর খেয়ানত করেছে।\" আর মু'মিন নারী-পুরুষ সম্পর্কে, \"এরাই সেই দুই দল, যারা তা আদায় করেছে।\" বাগাভী আনেন মুকাতিলের কথা: আমানতের খেয়ানত আর অঙ্গীকার ভাঙার কারণেই তাদের শাস্তি।"
+          },
+          {
+            "en": "Muqatil completes the other half: Allah guides the believers and has mercy on them for what they fulfilled of the trust. As-Sa'di introduces the verse as Allah's mention of the deeds of \"these three categories\" and of what reward or punishment is theirs; the verse names them as hypocrites, associators and believers. Ma'arif al-Qur'an finds in this split added support for reading zalum and jahul, unjust and ignorant, in 33:72 as said not of all mankind but of those who wasted the trust. Ibn Kathir puts it from the other side: man accepted it though weak, ignorant and unjust, except for those whom Allah helps.",
+            "bn": "বাকি অর্ধেকটা মুকাতিলই পূর্ণ করেন: মু'মিনরা আমানতের যতটুকু আদায় করেছে, তার কারণে আল্লাহ তাদের হেদায়েত দেন, তাদের উপর রহম করেন। সা'দী আয়াতটির পরিচয় দেন এভাবে: আল্লাহ এখানে \"এই তিনটি শ্রেণির\" আমল আর তাদের প্রাপ্য পুরস্কার বা শাস্তির কথা বলেছেন। আয়াত নিজেই তাদের নাম বলে দেয়: মুনাফিক, মুশরিক আর মু'মিন। মাআরিফুল কুরআন এই ভাগের মধ্যে ৩৩:৭২ আয়াতের জালূম ও জাহূল, অর্থাৎ 'বড় জালিম, বড় অজ্ঞ' শব্দ দুটি বোঝার বাড়তি সমর্থন পায়। তার মতে শব্দ দুটি গোটা মানবজাতির কথা নয়, যারা আমানত নষ্ট করেছে, তাদের কথা। ইবন কাসীর বলেন উল্টো দিক থেকে: মানুষ দুর্বল, অজ্ঞ ও জালিম হয়েও তা গ্রহণ করেছে, তবে আল্লাহ যাদের সাহায্য করেন, তারা এর বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Shown, Unbelief Hidden",
+          "bn": "বাইরে ঈমান, ভেতরে কুফর"
+        },
+        "p": [
+          {
+            "en": "The commentators define the two punished groups by the gap between outside and inside, or by its absence. Ibn Kathir: the hypocrites show faith out of fear of the believers and hide unbelief, following the disbelievers; the associators are those whose outward and inward are both on shirk with Allah and on opposing His messengers. At-Tabari ties the hypocrisy to the trust itself: they show that they perform Allah's obligations, believing in them, while concealing unbelief in them. Al-Muyassar has the hypocrites showing Islam and hiding unbelief, and the associators worshipping others besides Allah.",
+            "bn": "শাস্তির কথা যাদের নিয়ে, সেই দুই দলকে তাফসীরকারেরা চেনান বাইরে আর ভেতরের ফারাক দিয়ে, কিংবা সেই ফারাক না থাকা দিয়ে। ইবন কাসীরের ভাষায়, মুনাফিকরা মু'মিনদের ভয়ে ঈমান দেখায়, আর কাফিরদের অনুসরণে কুফর লুকিয়ে রাখে। মুশরিকদের বাইরে-ভেতরে সবটাই দাঁড়িয়ে আছে আল্লাহর সঙ্গে শিরক আর তাঁর রসূলদের বিরোধিতার উপর। তাবারী নিফাককে আমানতের সঙ্গেই বেঁধে দেন: তারা দেখায় যে আল্লাহর ফরজগুলো বিশ্বাস নিয়ে আদায় করছে, অথচ ভেতরে সেগুলোর প্রতি কুফর গোপন রাখে। মুয়াসসারের ব্যাখ্যায় মুনাফিকরা ইসলাম দেখায়, কুফর লুকায়, আর মুশরিকরা আল্লাহর ইবাদতে অন্যকে শরিক করে।"
+          },
+          {
+            "en": "None of the commentaries fetched here says why the hypocrites are named before the associators, or why each group is named as men and women, so nothing is built on either; the article on 9:68 looks at a similar order. And this needs saying plainly. The verse describes what the text describes: the end Allah assigns to these groups. It sets no worldly penalty, licenses nothing against any living person or community, and gives no reader leave to call a living Muslim a hypocrite. The article on 9:67 draws the same line for the traits named there.",
+            "bn": "মুনাফিকদের নাম মুশরিকদের আগে কেন, কিংবা প্রতিটি দলকে পুরুষ ও নারী আলাদা করে কেন বলা হল, এখানে পড়া কোনো তাফসীর তার ব্যাখ্যা দেয় না। তাই এর কোনোটির উপর কিছু দাঁড় করানো হচ্ছে না। এমন ক্রমের আলোচনা আছে ৯:৬৮ আয়াতের প্রবন্ধে। আর কথাটা সোজাসুজি বলা দরকার। আয়াতটি শুধু তা-ই বলে, যা এর শব্দে আছে: এই দলগুলোর জন্য আল্লাহর নির্ধারিত পরিণতি। এ আয়াত দুনিয়ার কোনো শাস্তি ঠিক করে না, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না, কোনো পাঠককে অধিকার দেয় না কোনো জীবিত মুসলিমকে মুনাফিক বলার। ৯:৬৭ আয়াতের প্রবন্ধও সেখানে বলা স্বভাবগুলোর ব্যাপারে একই সীমা টেনেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Back Until It Is Paid",
+          "bn": "আদায় না হওয়া পর্যন্ত ফিরিয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns: wa-yatuba Allahu 'ala l-mu'minina wa-l-mu'minat. At-Tabari explains the turning as Allah returning the believing men and women to His obedience and to fulfilling the trusts He bound them to, until they fulfil them. Al-Baghawi gives Ibn Qutayba's sense: He comes back to the believer with mercy and forgiveness if some shortfall occurred in some acts of obedience. Ibn Kathir glosses it as His mercy on the believers who believe in Allah, His angels, Books and messengers, and act in obedience to Him. Al-Muyassar: by covering their sins and leaving their punishment.",
+            "bn": "এরপর আয়াতের মোড় ঘোরে: ওয়া ইয়াতূবাল্লাহু আলাল মু'মিনীনা ওয়াল মু'মিনাত। তাবারী এই ফিরে আসার ব্যাখ্যা দেন এভাবে: আল্লাহ মু'মিন নারী-পুরুষকে তাঁর আনুগত্যের দিকে ফিরিয়ে আনেন, তাদের উপর যে আমানতগুলো তিনি অপরিহার্য করেছেন সেগুলো আদায়ের দিকে, যতক্ষণ না তারা তা আদায় করে। বাগাভী আনেন ইবন কুতাইবার অর্থ: কোনো কোনো ইবাদতে ঘাটতি হয়ে থাকলে আল্লাহ রহমত আর মাগফিরাত নিয়ে মু'মিনের দিকে ফিরে আসেন। ইবন কাসীরের ব্যাখ্যায় এ হল সেই মু'মিনদের উপর তাঁর রহমত, যারা আল্লাহ, তাঁর ফেরেশতা, কিতাব ও রসূলদের উপর ঈমান আনে এবং তাঁর আনুগত্যে আমল করে। মুয়াসসার বলে: তাদের গুনাহ ঢেকে দিয়ে আর শাস্তি মাফ করে।"
+          },
+          {
+            "en": "So the believers here are not drawn as people who never fall short. Ibn Qutayba's gloss allows for the shortfall, and at-Tabari's has Allah bringing them back until the trust is paid. The verb's ending carries something too. As the verse is written, wa-yatuba shares the ending of li-yu'adhdhiba and falls under the same so that. Al-Qurtubi reports that al-Hasan read it wa-yatubu, in the nominative, cutting it off from what comes before, with the sense that Allah turns to them in every state.",
+            "bn": "তাহলে এখানে মু'মিনদের ছবি এমন মানুষের নয়, যাদের কখনো ঘাটতি হয় না। ইবন কুতাইবার ব্যাখ্যায় ঘাটতির জায়গা রাখা আছে, আর তাবারীর ব্যাখ্যায় আমানত আদায় না হওয়া পর্যন্ত আল্লাহ তাদের ফিরিয়ে আনেন। ক্রিয়াটির শেষ স্বরেও একটা কথা আছে। মুসহাফে যেভাবে লেখা, তাতে ওয়া ইয়াতূবা আর লি-ইউআযযিবার শেষ স্বর একই, ফলে দুটিই একই 'যাতে'-র অধীনে। কুরতুবী জানান, হাসান একে পড়তেন ওয়া ইয়াতূবু, পেশ দিয়ে, আগের অংশ থেকে আলাদা করে। তখন অর্থ দাঁড়ায়: আল্লাহ সর্বাবস্থায় তাদের দিকে ফিরে আসেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Trace Like a Blister",
+          "bn": "ফোসকার মতো একটি দাগ"
+        },
+        "p": [
+          {
+            "en": "No fetched commentary attaches a hadith to 33:73 itself. Under 33:72 Ibn Kathir relays from Ahmad a narration of 'Abdullah ibn 'Amr about keeping trusts, ungraded there, so it is only mentioned, and Hudhayfa's narration, which he says the Two Sahihs also record. Al-Bukhari's wording (6497) renders al-amana as honesty: \"Allah's Messenger (ﷺ) narrated to us two narrations, one of which I have seen (happening) and I am waiting for the other. He narrated that honesty was preserved in the roots of the hearts of men (in the beginning) and then they learnt it (honesty) from the Qur'an, and then they learnt it from the (Prophet's) Sunna (tradition).\"",
+            "bn": "এখানে পড়া কোনো তাফসীর ৩৩:৭৩ আয়াতের সঙ্গে সরাসরি কোনো হাদীস যুক্ত করেনি। ৩৩:৭২ আয়াতের আলোচনায় ইবন কাসীর ইমাম আহমদ থেকে আবদুল্লাহ ইবন আমর (রাঃ)-এর একটি বর্ণনা আনেন আমানত রক্ষা নিয়ে। সেখানে এর কোনো মান বলা নেই, তাই এখানে শুধু উল্লেখ। তিনি হুযাইফা (রাঃ)-এর বর্ণনাও আনেন এবং বলেন, দুই সহীহ গ্রন্থেও এটি আছে। বুখারীর (৬৪৯৭) ভাষ্যে হুযাইফা (রাঃ) বলেন: \"আল্লাহর রসূল ﷺ আমাদের দুটি কথা বলেছিলেন। তার একটি আমি ঘটতে দেখেছি, অন্যটির অপেক্ষায় আছি। তিনি বলেছিলেন, আমানত নেমে এসেছিল মানুষের হৃদয়ের গভীর মূলে। তারপর তারা তা শিখল কুরআন থেকে, তারপর সুন্নাহ থেকে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Hudhayfa goes on: \"He also told us about its disappearance, saying, 'A man will go to sleep whereupon honesty will be taken away from his heart, and only its trace will remain, resembling the traces of fire. He then will sleep whereupon the remainder of the honesty will also be taken away (from his heart) and its trace will resemble a blister which is raised over the surface of skin, when an ember touches one's foot; and in fact, this blister does not contain anything.'\"",
+            "bn": "তারপর তিনি আমানত উঠে যাওয়ার কথা বললেন: \"একজন মানুষ এক ঘুম ঘুমাবে, আর তার হৃদয় থেকে আমানত তুলে নেওয়া হবে। শুধু তার চিহ্ন থেকে যাবে, হালকা দাগের মতো। তারপর সে আবার ঘুমাবে, আমানতের বাকিটুকুও তুলে নেওয়া হবে। এবার তার চিহ্ন হবে ফোসকার মতো, যেমন পায়ে জ্বলন্ত অঙ্গার গড়িয়ে দিলে চামড়া ফুলে ওঠে। দেখতে উঁচু, অথচ ভেতরে কিছুই নেই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "And the words continue: \"So there will come a day when people will deal in business with each other but there will hardly be any trustworthy persons among them. Then it will be said that in such-and-such a tribe there is such-and-such person who is honest, and a man will be admired for his intelligence, good manners and strength, though indeed he will not have belief equal to a mustard seed in his heart.\" Hudhayfa then adds a remark of his own about whom he could still trade with. The narration is not about this verse, but it shows what losing the trust can look like.",
+            "bn": "\"তখন মানুষ পরস্পর বেচাকেনা করবে, কিন্তু আমানত আদায় করার মতো লোক প্রায় থাকবে না। শেষে বলা হবে, অমুক গোত্রে একজন আমানতদার লোক আছে। কোনো লোক সম্পর্কে বলা হবে, কী বুদ্ধিমান, কী রুচিশীল, কী শক্তিশালী! অথচ তার হৃদয়ে সরিষার দানা পরিমাণ ঈমানও নেই।\" (আমাদের অনুবাদ) এরপর হুযাইফা (রাঃ) নিজের একটা মন্তব্য যোগ করেন, এখন তিনি কার সঙ্গে লেনদেন করতে পারেন, সে বিষয়ে। বর্ণনাটি এ আয়াত নিয়ে নয়, তবে আমানত হারানোর চেহারা কেমন হতে পারে, তা দেখিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ending on Two Names",
+          "bn": "দুটি নামে সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Wa-kana Allahu ghafuran rahima: and ever is Allah Forgiving and Merciful. At-Tabari reads both names toward the believers: Forgiving of their sins by covering them and leaving their punishment, Merciful in not punishing them for those sins after their repentance. Al-Muyassar has Him forgiving to those of His servants who repent, and merciful to them. Al-Qurtubi adds the grammar: rahim may be a second predicate of kana, a description of ghafur, or a circumstantial word.",
+            "bn": "ওয়া কানাল্লাহু গাফূরার রাহীমা: আর আল্লাহ সর্বদা ক্ষমাশীল, পরম দয়ালু। তাবারী দুটি নামই মু'মিনদের দিকে ফিরিয়ে পড়েন। গাফূর, কারণ তিনি তাদের গুনাহ ঢেকে রাখেন, তার শাস্তি ছেড়ে দেন। রাহীম, কারণ তওবার পর সেই গুনাহের জন্য তাদের শাস্তি দেন না। মুয়াসসারের ভাষায়, বান্দাদের মধ্যে যারা তওবা করে, তিনি তাদের প্রতি ক্ষমাশীল, তাদের প্রতি দয়ালু। কুরতুবী ব্যাকরণের দিকটা যোগ করেন: রাহীম শব্দটি কানা-র দ্বিতীয় খবর হতে পারে, গাফূরের বিশেষণ হতে পারে, কিংবা হাল হতে পারে।"
+          },
+          {
+            "en": "As-Sa'di closes his commentary on the surah with praise: to Him belongs the praise, \"in that He sealed this verse with these two noble names, which point to the completeness of Allah's forgiveness, the breadth of His mercy and the reach of His generosity, although of those judged, many did not merit forgiveness and mercy, because of their hypocrisy and shirk.\" No ruling about anyone's end is drawn from that here. What a reader can take is the shape of the close: a surah whose last verse names the punished still ends on the two names a returning servant most needs.",
+            "bn": "সা'দী সূরার তাফসীর শেষ করেন প্রশংসা দিয়ে: সমস্ত প্রশংসা তাঁরই, \"কারণ তিনি এ আয়াত শেষ করেছেন এই দুটি সম্মানিত নামে, যা আল্লাহর মাগফিরাতের পূর্ণতা, তাঁর রহমতের প্রশস্ততা আর তাঁর দানের ব্যাপকতা বুঝিয়ে দেয়। অথচ যাদের সম্পর্কে ফয়সালা এসেছে, তাদের অনেকেই নিফাক ও শিরকের কারণে মাগফিরাত ও রহমতের যোগ্য ছিল না।\" এ থেকে কারও শেষ পরিণতি নিয়ে এখানে কোনো ফয়সালা টানা হচ্ছে না। পাঠক যা নিতে পারেন, তা হল সমাপ্তির গড়ন। যে সূরার শেষ আয়াতে শাস্তিপ্রাপ্তদের নাম আসে, সে সূরাও শেষ হয় এমন দুটি নামে, ফিরে আসা বান্দার যা সবচেয়ে বেশি দরকার।"
+          }
+        ]
+      }
+    ]
   }
 });

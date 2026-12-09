@@ -51709,6 +51709,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything in the heavens and the earth belongs to Allah; praise Him now for His bounty and His justice alike, as the praise that will be His in the Hereafter.",
     "lessonBn": "আকাশ ও পৃথিবীর সবকিছু আল্লাহর; তাই তাঁর দান আর তাঁর ইনসাফ, দুয়ের জন্যই এখন থেকে তাঁর প্রশংসা করুন, যে প্রশংসা আখিরাতেও তাঁরই।"
+  },
+  "33:73": {
+    "reflectionEn": "The surah ends on a sentence that only makes sense with the one before it. The heavens, the earth and the mountains were offered the trust and shrank from it; the human being carried it. Then this: so that Allah punishes the hypocrite men and women and the men and women who associate partners with Him, and turns in mercy to the believing men and women. One burden, and people part ways over it. Some wear it on the outside and leave it hollow within. Some reject it inwardly and outwardly. Some carry it, stumble, and are turned back to it. The final words are not about punishment at all: Forgiving, Merciful. So which way am I carrying what I accepted?",
+    "reflectionBn": "সূরাটি শেষ হয় এমন এক বাক্যে, যা আগের আয়াতটি ছাড়া বোঝা যায় না। আল্লাহ আসমান, যমীন আর পাহাড়ের সামনে আমানত পেশ করলেন। তারা ভয়ে পিছিয়ে গেল, আর মানুষ তা কাঁধে তুলে নিল। তারপর এই আয়াত: যাতে আল্লাহ মুনাফিক পুরুষ ও নারী এবং মুশরিক পুরুষ ও নারীকে শাস্তি দেন, আর মু'মিন পুরুষ ও নারীর দিকে রহমত নিয়ে ফিরে আসেন। বোঝা একটাই, অথচ তা নিয়েই মানুষ আলাদা হয়ে যায়। কেউ বাইরে তা বয়ে বেড়ায়, ভেতরটা রাখে ফাঁপা। কেউ ভেতরে-বাইরে দুদিকেই তা অস্বীকার করে। কেউ বয়ে চলে, হোঁচট খায়, আর আল্লাহ তাকে আবার সেই বোঝার কাছে ফিরিয়ে আনেন। শেষ কথাগুলো শাস্তির নয়: তিনি ক্ষমাশীল, পরম দয়ালু। তাহলে যা আমি মেনে নিয়েছি, তা আমি কীভাবে বয়ে নিয়ে চলেছি?",
+    "pointsEn": [
+      "What has been entrusted to me that I keep well in front of people but let go hollow when no one is looking?",
+      "When I fall short in some act of obedience, do I let Allah turn me back to it, or do I quietly set the burden down?",
+      "Which duty have I been treating as lighter than it is, because nobody can see whether I keep it?",
+      "Do I read the groups named in this verse as a mirror held up to me, or as labels for other people?",
+      "The surah closes on forgiveness and mercy. Which return have I been putting off as if it were already too late?"
+    ],
+    "pointsBn": [
+      "আমার কাছে রাখা কোন আমানত আমি মানুষের সামনে যত্নে রাখি, অথচ কেউ না দেখলে ভেতরে ভেতরে ফাঁপা হতে দিই?",
+      "কোনো ইবাদতে ঘাটতি হলে আমি কি আল্লাহকে সুযোগ দিই আমাকে আবার সেখানে ফিরিয়ে আনতে, নাকি চুপচাপ বোঝাটা নামিয়ে রাখি?",
+      "কোন দায়িত্বকে আমি এর আসল ওজনের চেয়ে হালকা ধরে নিয়েছি, শুধু এই কারণে যে আমি তা পালন করি কি না, কেউ দেখতে পায় না?",
+      "এ আয়াতে যাদের নাম এসেছে, তাদের কথা কি আমি নিজের দিকে ধরা আয়না হিসেবে পড়ি, নাকি অন্যদের গায়ে লাগানোর তকমা হিসেবে?",
+      "সূরাটি শেষ হয়েছে মাগফিরাত আর রহমতের কথায়। কোন তওবা আমি এমনভাবে পিছিয়ে রেখেছি, যেন সময় আগেই ফুরিয়ে গেছে?"
+    ],
+    "lessonEn": "You carry a trust that greater things declined; keep it the same inside as outside, and when you fall short, turn back, for the One who entrusted it ends on forgiveness and mercy.",
+    "lessonBn": "যে আমানত আসমান-যমীন বইতে ভয় পেয়েছিল, আপনি তা বয়ে চলেছেন। ভেতরে-বাইরে তা একই রকম রাখুন, আর ঘাটতি হলে ফিরে আসুন, কারণ যিনি আমানত দিয়েছেন, তাঁর শেষ কথা মাগফিরাত আর রহমত।"
   }
 };
 
