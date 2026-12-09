@@ -51211,6 +51211,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer Allah's favours with thanks and His signs with belief, and live expecting the meeting; the verse describes denial so that you avoid it, not so that you name others.",
     "lessonBn": "আল্লাহর নিয়ামতের জবাব দিন শুকরিয়া দিয়ে, তাঁর নিদর্শনের জবাব দিন ঈমান দিয়ে, আর সাক্ষাতের প্রত্যাশা নিয়ে বাঁচুন। আয়াতটি অস্বীকারের ছবি আঁকে যাতে আপনি তা থেকে বাঁচেন, অন্যের নাম বসানোর জন্য নয়।"
+  },
+  "30:50": {
+    "reflectionEn": "Before the rain, the people had given up; the verse before this one calls them despairing. Then the rain came, and now the verse turns to you with one word: look. Look at what mercy has left on the ground, grass on soil that was dust, green where nothing grew. Then the verse draws a line from what you can see to what you cannot: the One who did this will surely give life to the dead. The command is not only to notice the field. It is to let the field teach you. When did I last look at a living thing and let it point me past itself? And which dryness in my life have I despaired of, that He could end whenever He wills?",
+    "reflectionBn": "বৃষ্টির আগে মানুষগুলো আশা ছেড়ে দিয়েছিল। আগের আয়াত তাদের বলেছে একেবারে হতাশ। তারপর বৃষ্টি এল, আর এবার আয়াত আপনার দিকে ফিরে একটি কথাই বলে: দেখুন। দেখুন রহমত মাটির উপর কী রেখে গেছে। যে মাটি ধুলো হয়ে পড়ে ছিল তাতে ঘাস, যেখানে কিছুই জন্মাত না সেখানে সবুজ। এরপর আয়াত চোখে দেখা জিনিস থেকে না-দেখা জিনিসের দিকে রেখা টানে: যিনি এটা করেছেন, তিনিই নিশ্চয় মৃতদের জীবন দেবেন। হুকুমটা শুধু মাঠের দিকে তাকানোর নয়, মাঠ থেকে শিক্ষা নেওয়ার। শেষ কবে আমি কোনো জীবন্ত জিনিসের দিকে তাকিয়ে তাকে আরও দূরের কিছুর দিকে ইশারা করতে দিয়েছি? আর আমার জীবনের কোন শুকনো জায়গা নিয়ে আমি হাল ছেড়ে বসে আছি, যা তিনি চাইলেই সবুজ করে দিতে পারেন?",
+    "pointsEn": [
+      "When I see rain do its work on dry ground, do I stop at the sight, or let it carry me to the One who will raise the dead?",
+      "Which dry stretch of my life have I already written off, the way the people in the verse before this one had given up on rain?",
+      "Do I thank the rain, or the One whose mercy the rain is only a trace of?",
+      "What would change in how I spend this week if I were as sure of being raised as I am that green returns after rain?",
+      "Have I decided that something is beyond Allah's power only because it is beyond mine, or beyond what I can picture?"
+    ],
+    "pointsBn": [
+      "শুকনো মাটিতে বৃষ্টির কাজ দেখে আমি কি দেখাতেই থেমে যাই, নাকি সে দৃশ্য আমাকে নিয়ে যায় তাঁর কাছে, যিনি মৃতদের ওঠাবেন?",
+      "আগের আয়াতের মানুষগুলো যেমন বৃষ্টির আশা ছেড়ে দিয়েছিল, তেমনি আমার জীবনের কোন শুকনো অংশকে আমি আগেই বাতিল ধরে নিয়েছি?",
+      "আমি কি বৃষ্টির শুকরিয়া করি, নাকি তাঁর, যাঁর রহমতের একটা চিহ্নমাত্র এই বৃষ্টি?",
+      "বৃষ্টির পর সবুজ ফেরে, এ ব্যাপারে আমি যতটা নিশ্চিত, আবার ওঠানো হবে এ ব্যাপারেও যদি ততটা নিশ্চিত হতাম, তাহলে এ সপ্তাহটা আমি কীভাবে কাটাতাম?",
+      "কোনো কিছু আমার সাধ্যের বাইরে, কিংবা আমার কল্পনার বাইরে বলেই কি আমি ধরে নিয়েছি যে তা আল্লাহর ক্ষমতারও বাইরে?"
+    ],
+    "lessonEn": "Look at what rain does to dead ground and read it as evidence: the One who brings green out of dust will raise the dead, and nothing is beyond His power.",
+    "lessonBn": "মরা মাটিতে বৃষ্টি কী করে তা দেখুন, আর একে প্রমাণ হিসেবে পড়ুন: যিনি ধুলো থেকে সবুজ বের করেন, তিনিই মৃতদের ওঠাবেন, আর কোনো কিছুই তাঁর ক্ষমতার বাইরে নয়।"
   }
 };
 

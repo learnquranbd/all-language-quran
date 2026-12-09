@@ -3127,6 +3127,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told to Look, After Despair",
+          "bn": "হতাশার পরে দেখার হুকুম"
+        },
+        "p": [
+          {
+            "en": "The verses before this one tell a short story of weather. Allah sends the winds, they stir the clouds, the rain falls on whom He wills, and the people rejoice (30:48), though just before it came they had been in despair (30:49). Ibn Kathir, reading 30:48 to 30:51 together, says the rain was late and a long time passed, and then it came suddenly, at the time of greatest need. Now 30:50 opens with fa, so: fa-nzur ila āthāri rahmati llah, so look at the traces of Allah's mercy.",
+            "bn": "এর আগের আয়াতগুলো আবহাওয়ার একটা ছোট গল্প বলে। আল্লাহ বাতাস পাঠান, বাতাস মেঘ জাগায়, যাদের উপর তিনি চান তাদের উপর বৃষ্টি নামে, আর মানুষগুলো খুশি হয়ে ওঠে (৩০:৪৮)। অথচ বৃষ্টি আসার ঠিক আগেও তারা ছিল হতাশ (৩০:৪৯)। ইবন কাসীর ৩০:৪৮ থেকে ৩০:৫১ একসঙ্গে ব্যাখ্যা করতে গিয়ে বলেন, বৃষ্টি দেরি করেছিল, অনেক দিন কেটে গিয়েছিল। তারপর হঠাৎ এল, ঠিক যখন প্রয়োজন সবচেয়ে বেশি। এবার ৩০:৫০ শুরু হয় 'ফা' দিয়ে, অর্থাৎ সুতরাং: ফানযুর ইলা আসারি রাহমাতিল্লাহ, সুতরাং আল্লাহর রহমতের চিহ্নগুলোর দিকে তাকাও।"
+          },
+          {
+            "en": "The verse stops describing those people and speaks to someone directly. Who is told to look? The commentaries read for this verse answer in three ways. At-Tabari has the command addressed to the Prophet ﷺ: look, O Muhammad, at the traces of the rain. The Muyassar widens it to anyone watching: look, O onlooker. Al-Qurtubi glosses it in the plural, look, all of you, and at once turns the look into a task: infer from this. The imperative itself is singular. None of the three argues against the others, and nothing here chooses among them.",
+            "bn": "আয়াতটি এখানে ওই মানুষদের বর্ণনা থামিয়ে সরাসরি কাউকে সম্বোধন করে। তাকাতে বলা হচ্ছে কাকে? এ আয়াতের যেসব তাফসীর পড়া হয়েছে, তাতে তিন রকম উত্তর পাওয়া যায়। তাবারীর মতে হুকুমটা নবী ﷺ-কে করা: হে মুহাম্মাদ, বৃষ্টির চিহ্নগুলোর দিকে তাকাও। মুয়াসসার একে ছড়িয়ে দেয় যে-ই দেখছে তার দিকে: হে দর্শক, তাকাও। কুরতুবী ব্যাখ্যা করেন বহুবচনে, তোমরা সবাই তাকাও, আর সঙ্গে সঙ্গে তাকানোটাকে একটা কাজে পরিণত করেন: এ থেকে দলিল নাও। আয়াতের আদেশসূচক ক্রিয়াটি নিজে একবচন। তিনজনের কেউ অন্যদের খণ্ডন করেননি, আর এখানেও তাঁদের মধ্যে কাউকে বেছে নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Trace or Many",
+          "bn": "এক চিহ্ন, নাকি অনেক"
+        },
+        "p": [
+          {
+            "en": "The readers differed over the word for traces. At-Tabari reports that most readers of Madinah and Basra, with some Kufans, read the singular, trace of Allah's mercy, meaning the trace of the rain Allah brought down on whichever of His servants it reached; most readers of Kufa read the plural, traces. Al-Baghawi gives the singular to the people of the Hijaz and Basra and to Abu Bakr, and the plural to the rest. Al-Qurtubi names the readers of the plural: Ibn 'Amir, Hafs, Hamza and al-Kisa'i. The plural, āthār, is the Hafs text printed with this verse.",
+            "bn": "চিহ্ন শব্দটি নিয়ে কারীদের পাঠে ভিন্নতা আছে। তাবারী জানান, মদীনা ও বসরার অধিকাংশ কারী এবং কূফার কয়েকজন পড়েছেন একবচনে: আল্লাহর রহমতের চিহ্ন। অর্থাৎ আল্লাহ তাঁর বান্দাদের মধ্যে যাদের উপর বৃষ্টি নামিয়েছেন, সেই বৃষ্টির চিহ্ন। আর কূফার অধিকাংশ কারী পড়েছেন বহুবচনে: চিহ্নগুলো। বাগাভীর হিসাবে একবচন হিজায ও বসরার লোকদের এবং আবু বকরের পাঠ, বহুবচন বাকিদের। কুরতুবী বহুবচনের কারীদের নাম বলেন: ইবন আমির, হাফস, হামযা ও কিসাঈ। এ আয়াতের সঙ্গে যে হাফসের পাঠ ছাপা আছে, তাতে শব্দটি বহুবচন।"
+          },
+          {
+            "en": "At-Tabari will not choose between them. Both, he says, are well-known readings in the cities, close in meaning, and whoever reads either reads correctly. Al-Qurtubi gives each a reason. The singular, because the word is joined to a singular, rahmah, mercy. The plural, because Allah's mercy may be meant as something abundant, and he cites the words of 14:34 and 16:18: if you count the blessing of Allah, you could not number it. On that reasoning, the single word mercy already holds more than anyone can count.",
+            "bn": "তাবারী দুটির মধ্যে কোনোটিকে বাছাই করেন না। তাঁর কথা, দুটিই বিভিন্ন শহরে প্রসিদ্ধ পাঠ, অর্থে কাছাকাছি, আর যে যেটাই পড়ুক, ঠিক পড়েছে। কুরতুবী দুটির পক্ষেই কারণ দেখান। একবচন, কারণ শব্দটি যুক্ত হয়েছে একবচন 'রাহমাহ' অর্থাৎ রহমতের সঙ্গে। বহুবচন, কারণ আল্লাহর রহমত বলতে প্রাচুর্য বোঝানো যেতে পারে। এর সমর্থনে তিনি আনেন ১৪:৩৪ ও ১৬:১৮-এর কথা: তোমরা আল্লাহর নিয়ামত গুনতে চাইলে গুনে শেষ করতে পারবে না। এ যুক্তিতে রহমত শব্দটি একা থেকেও এত কিছু ধারণ করে, যা কেউ গুনে শেষ করতে পারে না।"
+          },
+          {
+            "en": "Al-Qurtubi records one more reading, which is not the Hafs text: al-Jahdari, Abu Haywa and others read tuhyi, with the feminine prefix. He explains that the feminine goes back to the word mercy, because the trace of mercy stands in its place and is as though it were the mercy itself; the sense becomes how the mercy, or the traces, give life to the earth. That raises a question the commentators take up directly: who, in this verse, is the subject of the verb that gives life?",
+            "bn": "কুরতুবী আরও একটি পাঠ উল্লেখ করেন, যা হাফসের পাঠ নয়। জাহদারী, আবু হাইওয়া ও আরও কয়েকজন পড়েছেন 'তুহয়ি', স্ত্রীলিঙ্গের উপসর্গ দিয়ে। কুরতুবী বুঝিয়ে দেন, এই স্ত্রীলিঙ্গ ফিরে যায় 'রহমত' শব্দের দিকে। কারণ রহমতের চিহ্ন রহমতের জায়গাই নেয়, যেন সেটাই রহমত। তখন অর্থ দাঁড়ায়: রহমত, কিংবা তার চিহ্নগুলো, কীভাবে মাটিকে জীবন দেয়। এখান থেকেই একটা প্রশ্ন ওঠে, যা তাফসীরকারেরা সরাসরি আলোচনা করেছেন: এ আয়াতে জীবন দেওয়ার ক্রিয়াটির কর্তা আসলে কে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain, or What It Leaves",
+          "bn": "বৃষ্টি, নাকি তার ছাপ"
+        },
+        "p": [
+          {
+            "en": "First, what are the traces? Ibn Kathir and al-Qurtubi gloss the phrase traces of Allah's mercy with a single word: the rain. For them the rain itself is what mercy leaves behind. Al-Baghawi agrees that by Allah's mercy the rain is meant, then moves the eye a step further: look at the fine effect it has on the earth. He also relays Muqatil, for whom the trace of Allah's mercy is His blessing, and that blessing is the plants. The trace, then, may be the water as it falls, or what the water leaves standing in the soil.",
+            "bn": "আগে দেখা যাক, চিহ্নগুলো কী। ইবন কাসীর ও কুরতুবী আল্লাহর রহমতের চিহ্ন কথাটির ব্যাখ্যা দেন এক শব্দে: বৃষ্টি। তাঁদের কাছে বৃষ্টিই সেই জিনিস, যা রহমত রেখে যায়। বাগাভীও মানেন যে আল্লাহর রহমত বলতে বৃষ্টি বোঝানো হয়েছে। তবে তিনি চোখকে আরেক ধাপ এগিয়ে নেন: মাটিতে বৃষ্টির সুন্দর প্রভাবের দিকে তাকাও। তিনি মুকাতিলের মতও আনেন। মুকাতিলের কাছে আল্লাহর রহমতের চিহ্ন হলো তাঁর নিয়ামত, আর সেই নিয়ামত হলো গাছপালা। তাহলে চিহ্ন হতে পারে ঝরে পড়া পানি, কিংবা সেই পানি মাটিতে যা দাঁড় করিয়ে রেখে যায়।"
+          },
+          {
+            "en": "The Muyassar and at-Tabari take the second line. The Muyassar's traces are those of the rain in the plants, the crops and the trees. At-Tabari's are the traces of the rain Allah sends down from the clouds, by which He revives the dead earth, so that it sprouts and grows grass after its death and its wearing away. As-Sa'di pictures the same ground in words the Qur'an uses elsewhere: it stirred, it swelled, and it brought forth every noble kind. The texts give both answers, and this article takes neither side.",
+            "bn": "মুয়াসসার ও তাবারী দ্বিতীয় পথটি ধরেন। মুয়াসসারের কাছে চিহ্নগুলো হলো গাছপালা, ফসল আর বৃক্ষে বৃষ্টির ছাপ। তাবারীর কাছে চিহ্নগুলো সেই বৃষ্টির, যা আল্লাহ মেঘ থেকে নামান। এর দ্বারাই তিনি মরা মাটিকে জীবন দেন, ফলে মৃত্যু আর ক্ষয়ে যাওয়ার পর মাটিতে চারা গজায়, ঘাস জন্মায়। সা'দী একই মাটির ছবি আঁকেন এমন শব্দে, যা কুরআনের অন্য জায়গায় আছে: মাটি নড়ে ওঠে, ফুলে ওঠে, আর সব রকম উৎকৃষ্ট জোড়া উদ্গত করে। তাফসীরগুলো দুটি উত্তরই দেয়, আর এ লেখা কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Look That Draws Conclusions",
+          "bn": "যে দেখা সিদ্ধান্তে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "The verb is unzur, look, but the commentators do not mean a glance. The Muyassar specifies a look of reflection and tadabbur at the traces of the rain in the plants, the crops and the trees. Al-Qurtubi calls it a look of insight and inference, nazar istibsar wa-stidlal, and then states the inference: draw from this the conclusion that whoever is able to do it is able to give life to the dead. In both, the eye is where a thought begins, not where it ends.",
+            "bn": "ক্রিয়াটি 'উনযুর', তাকাও। কিন্তু তাফসীরকারেরা এখানে এক ঝলক দেখা বোঝান না। মুয়াসসার স্পষ্ট করে দেয়, এ হলো চিন্তা ও তাদাব্বুরের দৃষ্টি, গাছপালা, ফসল আর বৃক্ষে বৃষ্টির ছাপের দিকে। কুরতুবী একে বলেন অন্তর্দৃষ্টি ও দলিল গ্রহণের দৃষ্টি, নাযারু ইসতিবসারিন ওয়াসতিদলাল। তারপর দলিলটাও বলে দেন: এ থেকে এই সিদ্ধান্ত টানো যে, যিনি এটা করতে পারেন, তিনি মৃতকে জীবন দিতেও সক্ষম। দুজনের কাছেই চোখ হলো চিন্তার শুরু, শেষ নয়।"
+          },
+          {
+            "en": "Al-Qurtubi closes his comment on the verse with a phrase that names the whole method: istidlal bi-sh-shahid 'ala l-gha'ib, reasoning from the seen to the unseen. The seen is the field after rain. The unseen is the dead in their graves and the day they are raised. The verse does not ask anyone to picture the resurrection out of nothing. It hands over a working sample, one that every farmer and traveller has watched, and asks that the conclusion be drawn from it.",
+            "bn": "কুরতুবী আয়াতের আলোচনা শেষ করেন এমন একটি কথায়, যাতে পুরো পদ্ধতিটার নাম এসে যায়: ইসতিদলালুন বিশ-শাহিদি আলাল গাইব, অর্থাৎ দৃশ্যমান থেকে অদৃশ্যের দলিল নেওয়া। দৃশ্যমান হলো বৃষ্টির পরের মাঠ। অদৃশ্য হলো কবরের মৃতরা, আর যেদিন তাদের ওঠানো হবে সেই দিন। আয়াত কাউকে শূন্য থেকে পুনরুত্থান কল্পনা করতে বলে না। বরং হাতে তুলে দেয় একটা চালু নমুনা, যা প্রত্যেক কৃষক আর পথিক নিজের চোখে দেখেছে। তারপর বলে, এখান থেকেই সিদ্ধান্তটা টানো।"
+          },
+          {
+            "en": "The Muyassar's word for this look, tadabbur, is the name of what this module tries to do with verses. To read a verse slowly is to treat words the way this verse asks a field to be treated: to stay at the surface long enough to see what it points to. Grass after rain is ordinary. The verse does not make it less ordinary; it asks that the ordinary be read as a sign.",
+            "bn": "এই দেখার জন্য মুয়াসসার যে শব্দ ব্যবহার করেছে, তাদাব্বুর, আয়াত নিয়ে এই বিভাগটি ঠিক সেই কাজটাই করতে চায়। ধীরে আয়াত পড়া মানে শব্দের সঙ্গে তেমন আচরণ করা, যেমনটা এ আয়াত মাঠের সঙ্গে করতে বলে। উপরিভাগে ততক্ষণ থেমে থাকা, যতক্ষণ না চোখে পড়ে সেটা কীসের দিকে ইশারা করছে। বৃষ্টির পর ঘাস গজানো খুব সাধারণ ঘটনা। আয়াত একে অসাধারণ বানায় না। শুধু বলে, এই সাধারণকেই নিদর্শন হিসেবে পড়ো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Through the Rain, by Him",
+          "bn": "বৃষ্টির মাধ্যমে, তাঁরই হাতে"
+        },
+        "p": [
+          {
+            "en": "Kayfa yuhyi l-arda: how he, or it, gives life to the earth. The Arabic verb carries its subject inside it, and al-Qurtubi lists the candidates. First he makes the trace the subject of yuhyi, adding that the subject may also be the name of Allah; further on he gives three: Allah, Mighty and Majestic, or the rain, or the trace, for those who read with the masculine prefix. He also reads kayfa yuhyi as a circumstantial phrase, though its form is a question: look at the trace of Allah's mercy, giving life to the earth after its death.",
+            "bn": "কাইফা ইউহয়িল আরদ: কীভাবে তিনি, কিংবা সেটি, মাটিকে জীবন দেয়। আরবি ক্রিয়ার কর্তা ক্রিয়ার ভেতরেই লুকানো থাকে, আর কুরতুবী সম্ভাব্য কর্তাদের তালিকা দেন। প্রথমে তিনি চিহ্নকে 'ইউহয়ি'-র কর্তা বলেন, সঙ্গে যোগ করেন যে কর্তা আল্লাহর নামও হতে পারে। একটু পরে তিনটি সম্ভাবনা দেন: মহান আল্লাহ, কিংবা বৃষ্টি, কিংবা চিহ্ন, যাঁরা পুংলিঙ্গের উপসর্গ দিয়ে পড়েন তাঁদের পাঠে। তিনি 'কাইফা ইউহয়ি'-কে অবস্থাবাচক বাক্যাংশ হিসেবেও পড়েন, যদিও এর গঠন প্রশ্নের। তখন অর্থ দাঁড়ায়: আল্লাহর রহমতের চিহ্নের দিকে তাকাও, যা মৃত্যুর পর মাটিকে জীবন দিচ্ছে।"
+          },
+          {
+            "en": "At-Tabari settles the matter his own way, inside his discussion of the two readings. When Allah revives the earth by a rain He sends down on it, he says, the rain revived it by Allah's reviving it with the rain; and if the rain revived it, it is Allah who revives by it. The sentence lets the rain be the means without letting it be the source. A few verses earlier, 30:24 names the instrument outright, fa-yuhyi bihi, and by it He gives life to the earth. Here there is no bihi, and the verb stands on its own.",
+            "bn": "তাবারী দুই পাঠের আলোচনার ভেতরেই বিষয়টার নিজস্ব মীমাংসা দেন। তাঁর কথা, আল্লাহ যখন মাটির উপর বৃষ্টি নামিয়ে তাকে জীবিত করেন, তখন বৃষ্টি মাটিকে জীবিত করেছে আল্লাহরই জীবিত করার মাধ্যমে। আর বৃষ্টি যদি মাটিকে জীবিত করে থাকে, তবে আল্লাহই তার দ্বারা জীবন দানকারী। এ কথায় বৃষ্টি মাধ্যম থাকে, উৎস হয়ে ওঠে না। কয়েক আয়াত আগে ৩০:২৪ মাধ্যমটা সরাসরি বলে দিয়েছে: ফাইউহয়ি বিহি, আর এর দ্বারা তিনি মাটিকে জীবন দেন। এখানে 'বিহি' নেই, ক্রিয়াটি একা দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Times in Ar-Rum",
+          "bn": "আর-রূমে তিনবার"
+        },
+        "p": [
+          {
+            "en": "The words yuhyi l-arda ba'da mawtiha, He gives life to the earth after its death, occur three times in this surah. In 30:19 they follow His bringing the living out of the dead and the dead out of the living, and end: and thus you will be brought out. In 30:24 they follow the lightning and the rain, and end: in that are signs for a people who reason. In 30:50 they come after a whole scene of wind, cloud, rain, despair and rejoicing, and they open with a command: look.",
+            "bn": "ইউহয়িল আরদা বা'দা মাওতিহা, তিনি মাটিকে তার মৃত্যুর পর জীবন দেন, এই কথাগুলো এ সূরায় তিনবার এসেছে। ৩০:১৯ আয়াতে এগুলো আসে মৃত থেকে জীবিত আর জীবিত থেকে মৃত বের করার কথার পরে, আর শেষ হয় এভাবে: এভাবেই তোমাদের বের করা হবে। ৩০:২৪ আয়াতে আসে বিদ্যুৎ চমক আর বৃষ্টির পরে, আর শেষ হয়: এতে নিদর্শন আছে সেই লোকদের জন্য, যারা বুদ্ধি খাটায়। ৩০:৫০ আয়াতে আসে বাতাস, মেঘ, বৃষ্টি, হতাশা আর আনন্দের পুরো একটা দৃশ্যের পরে, আর শুরু হয় একটি হুকুম দিয়ে: তাকাও।"
+          },
+          {
+            "en": "Read side by side, the three endings differ. The first states the conclusion as a fact about the listeners: thus you will be brought out. The second names the faculty that grasps it: reason. The third makes the sign an act the reader must perform, and then states the outcome as a description of Him: inna dhalika la-muhyi l-mawta, that One is surely the Giver of life to the dead. The verb yuhyi, He gives life, seen every rainy season, is answered by the participle muhyi, the One who gives life.",
+            "bn": "তিনটি পাশাপাশি রাখলে সমাপ্তিগুলো আলাদা দেখায়। প্রথমটি সিদ্ধান্তটা শ্রোতাদের সম্পর্কে একটা তথ্য হিসেবে জানায়: এভাবেই তোমাদের বের করা হবে। দ্বিতীয়টি বলে দেয়, কোন শক্তি দিয়ে এটা বোঝা যায়: বুদ্ধি। তৃতীয়টি নিদর্শনকে এমন একটা কাজ বানায়, যা পাঠককে নিজে করতে হবে। তারপর ফলাফলটা জানায় তাঁর পরিচয় হিসেবে: ইন্না যালিকা লামুহয়িল মাওতা, নিশ্চয় তিনিই মৃতদের জীবনদাতা। 'ইউহয়ি', তিনি জীবন দেন, যা প্রতি বর্ষায় চোখে পড়ে, তার জবাবে আসে 'মুহয়ি', জীবনদাতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Did This",
+          "bn": "যিনি এ কাজটি করেছেন"
+        },
+        "p": [
+          {
+            "en": "Inna dhalika la-muhyi l-mawta: indeed, that One will surely give life to the dead. The commentators agree on who that One is. Ibn Kathir: the One who did this is able to give life to the dead. At-Tabari: the One who revives this earth after its death with this rain will give life to the dead after their death. Al-Baghawi and as-Sa'di gloss dhalika the same way, as the One who gave life to the earth. The pointer reaches back past the rain and past the field.",
+            "bn": "ইন্না যালিকা লামুহয়িল মাওতা: নিশ্চয় তিনিই মৃতদের জীবন দেবেন। 'তিনি' বলতে কে, এ নিয়ে তাফসীরকারেরা একমত। ইবন কাসীর বলেন, যিনি এটা করেছেন, তিনি মৃতদের জীবন দিতে সক্ষম। তাবারী বলেন, যিনি এই বৃষ্টি দিয়ে এই মাটিকে তার মৃত্যুর পর জীবিত করেন, তিনিই মৃতদের মৃত্যুর পর জীবন দেবেন। বাগাভী ও সা'দীও 'যালিকা'-র একই ব্যাখ্যা দেন: যিনি মাটিকে জীবিত করেছেন। ইশারাটা বৃষ্টি পেরিয়ে, মাঠ পেরিয়ে, পৌঁছে যায় তাঁর কাছে।"
+          },
+          {
+            "en": "Ibn Kathir is plain about what is being revived. By the earth, he says, Allah drew attention to the reviving of bodies after their death, their scattering and their being torn apart. A field after drought still has its soil, while a body in the grave does not keep even its shape. The argument does not hide that difference; it places both under one power. The same line of reasoning runs through 7:57, 35:9, 41:39 and 22:5, and each of those verses carries its own discussion.",
+            "bn": "কাকে জীবিত করা হবে, ইবন কাসীর তা খোলাখুলি বলেন। তাঁর কথা, মাটির উদাহরণ দিয়ে আল্লাহ দেহগুলোকে আবার জীবিত করার দিকে মনোযোগ টেনেছেন, মৃত্যুর পর, ছড়িয়ে-ছিটিয়ে আর ছিন্নভিন্ন হয়ে যাওয়ার পর। খরার পরের মাঠে অন্তত মাটিটা থাকে। কবরের দেহ তার আকারটুকুও ধরে রাখে না। যুক্তিটা এই পার্থক্য লুকায় না, বরং দুটিকেই একই ক্ষমতার অধীনে রাখে। একই যুক্তি এসেছে ৭:৫৭, ৩৫:৯, ৪১:৩৯ ও ২২:৫ আয়াতে, আর প্রতিটির আলোচনা সেখানেই আছে।"
+          },
+          {
+            "en": "None of the tafsirs read for this verse attaches a hadith to it, and none gives an occasion of revelation; the verse is read in its place, at the close of the scene of rain and just before the withering wind of 30:51. What it asks is not that the raising be believed on report alone. It asks for a look at something already seen many times, and for that sight to be allowed to testify.",
+            "bn": "এ আয়াতের যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও বলেনি। তাই আয়াতটি পড়া হয় তার নিজের জায়গায়: বৃষ্টির দৃশ্যের শেষে, আর ৩০:৫১-এর শস্য শুকিয়ে দেওয়া বাতাসের ঠিক আগে। আয়াত চায় না যে পুনরুত্থানে কেউ শুধু শোনা কথার ভিত্তিতে বিশ্বাস করুক। সে চায়, বহুবার দেখা একটা জিনিসের দিকে আবার তাকানো হোক, আর সেই দেখাকে সাক্ষ্য দিতে দেওয়া হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Past What Minds Can Hold",
+          "bn": "বুদ্ধি যেখানে থই পায় না"
+        },
+        "p": [
+          {
+            "en": "Wa huwa 'ala kulli shay'in qadir: and He has power over all things. At-Tabari reads the clause as widening the one before it: along with His power to give life to the dead, He is able to do everything; nothing He wants is hard for Him, and nothing He wills to do is withheld from Him. The Muyassar puts it briefly: nothing renders Him incapable. Giving life to the dead is not an exception carved out of His power. It is one instance of it.",
+            "bn": "ওয়া হুয়া আলা কুল্লি শাইয়িন কাদীর: আর তিনি সব কিছুর উপর ক্ষমতাবান। তাবারী এ অংশটিকে আগের কথার বিস্তার হিসেবে পড়েন: মৃতকে জীবন দেওয়ার ক্ষমতার পাশাপাশি তিনি সব কিছু করতে সক্ষম। তিনি যা চান তার কিছুই তাঁর জন্য কঠিন নয়, আর যা করতে চান তা থেকে তাঁকে কিছুই আটকাতে পারে না। মুয়াসসার কথাটা বলে অল্প কথায়: কোনো কিছুই তাঁকে অক্ষম করতে পারে না। মৃতকে জীবন দেওয়া তাঁর ক্ষমতার বাইরের কোনো ব্যতিক্রম নয়। এটা সেই ক্ষমতারই একটা দৃষ্টান্ত।"
+          },
+          {
+            "en": "As-Sa'di adds the sentence most worth carrying away. His power, he says, is not resisted by anything, even when that thing resists the power of His creatures, is too fine for their understanding, and leaves their minds bewildered. For a person, the raising of the dead may be all three at once: beyond what anyone can do, beyond what anyone can picture, and beyond what reason alone can work out. None of that is a limit on Him.",
+            "bn": "সা'দী এমন একটি কথা যোগ করেন, যা মনে রাখার মতো। তাঁর কথা, তাঁর ক্ষমতার সামনে কোনো কিছুই অবাধ্য হয়ে দাঁড়াতে পারে না। যদিও সেটা তাঁর সৃষ্টির ক্ষমতাকে হার মানায়, তাদের বোঝার পক্ষে অতি সূক্ষ্ম হয়, আর তাদের বুদ্ধিকে দিশেহারা করে দেয়। একজন মানুষের কাছে মৃতদের আবার ওঠানো একসঙ্গে এই তিনটিই হতে পারে: কারও সাধ্যের বাইরে, কারও কল্পনার বাইরে, আর শুধু বুদ্ধি খাটিয়ে বের করারও বাইরে। এর কোনোটিই তাঁর জন্য সীমা নয়।"
+          },
+          {
+            "en": "The people of 30:49 were in despair just before the rain, and the verse that follows does not scold them; it tells someone to look. A reader may carry the same look to dry ground of another kind, a stalled hope or a hardened habit, though the verse's own subject is the earth and the raising of the dead. The evidence that Allah gives life to what has died is not hidden. It grows by the roadside after every rain, waiting for a look that slows down and draws its conclusion.",
+            "bn": "৩০:৪৯-এর মানুষগুলো বৃষ্টির ঠিক আগে হতাশ ছিল। পরের আয়াত তাদের ধমক দেয় না, বরং কাউকে তাকাতে বলে। পাঠক এই দেখাকে অন্য রকম শুকনো জমির দিকেও নিয়ে যেতে পারেন: থেমে যাওয়া কোনো আশা, শক্ত হয়ে যাওয়া কোনো অভ্যাস। তবে আয়াতের নিজের বিষয় মাটি আর মৃতদের পুনরুত্থান। আল্লাহ যে মরা জিনিসকে জীবন দেন, তার প্রমাণ লুকানো নেই। প্রতিটি বৃষ্টির পর পথের ধারেই তা গজিয়ে ওঠে, আর অপেক্ষা করে এমন এক দৃষ্টির জন্য, যা থামে, ভাবে, তারপর সিদ্ধান্তে পৌঁছায়।"
+          }
+        ]
+      }
+    ]
+  },
   "30:51": {
     "sections": [
       {
