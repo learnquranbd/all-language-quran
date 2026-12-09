@@ -46975,6 +46975,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep the Hereafter above this world in your choices, and when guidance reaches you, take it rather than hand it back.",
     "lessonBn": "নিজের সিদ্ধান্তে আখিরাতকে দুনিয়ার উপরে রাখুন, আর হিদায়াত যখন আপনার কাছে আসে, তা ফিরিয়ে না দিয়ে গ্রহণ করুন।"
+  },
+  "16:122": {
+    "reflectionEn": "Two verses describe Ibrahim (AS): obedient to Allah, turned wholly to Him, grateful for His favours. Then Allah says what He gave in return. In this world, hasana, a good the verse leaves unnamed, wide enough to hold a truthful name that outlived him, righteous children, provision, and a place in the prayers of people born long after him. In the Hereafter, a place among the righteous. He did not chase the good name; it followed the obedience and the thanks. I tend to measure my life by what I can show for it this year. This verse measures a life by what is truthfully said of it afterwards, and by the company it keeps on the other side.",
+    "reflectionBn": "আগের দুই আয়াতে ইবরাহীম (আঃ)-এর পরিচয়: আল্লাহর অনুগত, পুরোপুরি তাঁর দিকে ফেরা, তাঁর নিয়ামতের শোকরগুজার। তারপর আল্লাহ জানাচ্ছেন, বিনিময়ে তিনি কী দিলেন। দুনিয়ায় দিলেন হাসানা, এমন এক কল্যাণ যার নাম আয়াত বলে দেয়নি। তার ভেতরে জায়গা হয় অনেক কিছুর: মৃত্যুর পরও টিকে থাকা সত্য সুনাম, নেক সন্তান, রিজিক, আর বহু যুগ পরে জন্মানো মানুষের দোয়ায় তাঁর নাম। আর আখেরাতে নেককারদের মাঝে তাঁর আসন। সুনামের পেছনে তিনি ছোটেননি। আনুগত্য আর শোকরের পরে সুনাম নিজেই এসেছে। আমি সাধারণত নিজের জীবন মাপি এ বছর কী দেখাতে পারলাম তা দিয়ে। এ আয়াত জীবন মাপে অন্যভাবে: চলে যাওয়ার পর তার সম্পর্কে সত্য করে কী বলা হয়, আর ওপারে সে কাদের সঙ্গী হয়।",
+    "pointsEn": [
+      "What good has Allah already given me in this world that I have never properly thanked Him for?",
+      "If people spoke of me truthfully after I am gone, what would they say, and is that what I would want said?",
+      "Am I working for a good name, or for the obedience and gratitude that came before it in Ibrahim's life?",
+      "Whose company do I keep now, and does it resemble the company I hope to be raised with?",
+      "When I ask Allah for good, do I ask only for this world, or for the Hereafter as well?"
+    ],
+    "pointsBn": [
+      "দুনিয়ায় আল্লাহ আমাকে এমন কোন কল্যাণ দিয়েছেন, যার জন্য ঠিকমতো শোকর আমি কখনো আদায় করিনি?",
+      "আমি চলে যাওয়ার পর লোকে যদি আমার সম্পর্কে সত্য কথাই বলে, তারা কী বলবে? আর আমি কি সেটাই শুনতে চাইতাম?",
+      "আমি কি সুনামের জন্য খাটছি, নাকি সেই আনুগত্য আর শোকরের জন্য, যা ইবরাহীম (আঃ)-এর জীবনে সুনামের আগে এসেছিল?",
+      "এখন আমি কাদের সঙ্গে চলি? যাদের সঙ্গে উঠতে চাই, তাদের সঙ্গে কি এদের কোনো মিল আছে?",
+      "আল্লাহর কাছে কল্যাণ চাওয়ার সময় আমি কি কেবল দুনিয়ারটাই চাই, নাকি আখেরাতেরটাও?"
+    ],
+    "lessonEn": "Serve Allah with obedience and gratitude and leave the reward to Him: He gives good in this world and a place among the righteous in the next.",
+    "lessonBn": "আনুগত্য আর শোকর নিয়ে আল্লাহর বান্দেগি করুন, প্রতিদানের ভার তাঁর হাতে ছেড়ে দিন। তিনি দুনিয়ায় কল্যাণ দেন, আর আখেরাতে নেককারদের মাঝে জায়গা।"
   }
 };
 

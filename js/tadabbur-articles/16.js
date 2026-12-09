@@ -8791,6 +8791,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:122": {
+    "sections": [
+      {
+        "h": {
+          "en": "Gifts Spoken After the Praise",
+          "bn": "প্রশংসার পরে দানের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-ataynahu fi al-dunya hasanatan, wa-innahu fi al-akhirati la-mina al-salihin: and We gave him good in this world, and in the Hereafter he is among the righteous. The verse closes a short portrait of Ibrahim (AS). Verse 16:120 calls him an umma, devoutly obedient and hanif, and 16:121 adds that he was grateful for Allah's favours, chosen and guided. Only then does the speaker turn from what Ibrahim was to what he was given.",
+            "bn": "ওয়া আতাইনাহু ফিদ দুনইয়া হাসানাতান, ওয়া ইন্নাহু ফিল আখিরাতি লামিনাস সালিহীন: আমি তাকে দুনিয়ায় কল্যাণ দিয়েছি, আর আখেরাতে সে নেককারদের অন্তর্ভুক্ত। ইবরাহীম (আঃ)-এর ছোট্ট এক পরিচয়-চিত্র এখানে এসে শেষ হয়। ১৬:১২০ আয়াত তাঁকে বলেছে উম্মাহ, একান্ত অনুগত আর হানীফ। ১৬:১২১ যোগ করেছে, তিনি আল্লাহর নিয়ামতের শোকরগুজার ছিলেন, আল্লাহ তাঁকে বেছে নিয়েছেন, পথ দেখিয়েছেন। এরপরই কথার মোড় ঘোরে। ইবরাহীম কেমন ছিলেন, সে কথা থেকে আয়াত চলে আসে তিনি কী পেলেন সেই কথায়।"
+          },
+          {
+            "en": "At-Tabari reads the gift as an answer to a life. His paraphrase opens: Allah gave Ibrahim, 'ala qunutihi lillah, on account of his devotion to Allah, his thanks to Him for His favours and his sincerity in worshipping Him, a good mention and fine praise in this world. Two of the three causes he names are the very qualities the passage has just listed, devotion and thanks. In his reading the hasana is not a gift dropped at random. It follows a way of living.",
+            "bn": "তাবারী এই দানকে দেখেন একটি জীবনের জবাব হিসেবে। তাঁর ব্যাখ্যা শুরু হয় এভাবে: আল্লাহর প্রতি ইবরাহীমের কুনূত বা একনিষ্ঠ আনুগত্য, নিয়ামতের জন্য তাঁর শোকর, আর খাঁটিভাবে কেবল আল্লাহর ইবাদত, এসবের কারণে আল্লাহ তাঁকে দুনিয়ায় দিয়েছেন সুন্দর স্মরণ আর উত্তম প্রশংসা। তাবারী যে তিনটি কারণ বলেন, তার দুটি হুবহু সেই গুণ, যা আগের আয়াতগুলোতে এইমাত্র এসেছে: আনুগত্য আর শোকর। তাঁর পাঠে এই হাসানা এলোমেলো কোনো দান নয়। এটি আসে একটি জীবনধারার পেছনে পেছনে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an places the verse in the surah's argument with the Makkan idolaters, who claimed to be adherents of Ibrahim's community while worshipping idols. In its sequence, this third verse states that Ibrahim was successful in this world and the Hereafter, and the next, 16:123, turns to the mission of the Prophet ﷺ as true to Ibrahim's authentic way. The verse is the hinge between the portrait of the man and the command to follow him.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে রাখে মক্কার মূর্তিপূজকদের সঙ্গে সূরার যুক্তিতর্কের ভেতরে। তারা মূর্তি পূজা করত, আবার দাবি করত তারা ইবরাহীমের দলের লোক। তার বিন্যাসে এই তৃতীয় আয়াত জানায়, ইবরাহীম দুনিয়া ও আখেরাত দুই জায়গাতেই সফল। আর পরের আয়াত, ১৬:১২৩, চলে যায় নবী ﷺ-এর মিশনের কথায়, যিনি ইবরাহীমের খাঁটি পথের সত্যিকার অনুসারী। মানুষটির পরিচয় আর তাঁকে অনুসরণের আদেশ, এ দুয়ের মাঝখানের জোড়া এই আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Good Left Indefinite",
+          "bn": "নাম-না-বলা এক কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "Hasana is indefinite: a good, and the verse does not say which. Al-Qurtubi sets the readings side by side, each opened with qila, it is said: a good child; good praise; prophethood; the prayer of blessing on him, joined to the prayer on Muhammad ﷺ in the tashahhud; and that there is no people of a religion who do not take him as their own. Al-Baghawi gives a list of his own, beginning with the message and khulla, the intimate friendship, and adding righteous children in old age and general acceptance among all nations.",
+            "bn": "হাসানা শব্দটি অনির্দিষ্ট: একটি কল্যাণ। কোন কল্যাণ, আয়াত তা বলেনি। কুরতুবী মতগুলো পাশাপাশি সাজান, প্রতিটির শুরুতে কীলা, অর্থাৎ বলা হয়েছে। কেউ বলেন উত্তম সন্তান। কেউ বলেন সুন্দর প্রশংসা। কেউ বলেন নবুওয়াত। কেউ বলেন তাশাহহুদে মুহাম্মাদ ﷺ-এর উপর দরুদের সঙ্গে জুড়ে থাকা তাঁর উপর দরুদ। আবার কেউ বলেন, এমন কোনো ধর্মের লোক নেই যারা তাঁকে আপন বলে না মানে। বাগাভীরও নিজস্ব তালিকা আছে। তার শুরুতে রিসালাত আর খুল্লাহ, অর্থাৎ অন্তরঙ্গ বন্ধুত্ব। সঙ্গে আছে বার্ধক্যে নেক সন্তান, আর সব জাতির কাছে সাধারণ গ্রহণযোগ্যতা।"
+          },
+          {
+            "en": "Two commentators decline to pick one. Al-Qurtubi closes his list: all of that Allah gave him, and gave him more. Ibn Kathir does not list at all. He reads the clause as a gathering: We gathered for him the good of this world, everything a believer needs to complete his good life, hayatihi al-tayyiba. The phrase recalls the promise earlier in this surah, at 16:97, of a good life to whoever does righteous deeds as a believer, though Ibn Kathir does not cite that verse here.",
+            "bn": "দুজন তাফসীরকার কোনো একটিকে বেছে নেন না। কুরতুবী তালিকা শেষ করেন এই বলে: এর সবই আল্লাহ তাঁকে দিয়েছেন, আরও বাড়িয়ে দিয়েছেন। ইবন কাসীর তালিকাই করেন না। তিনি বাক্যটিকে পড়েন সব কিছু এক জায়গায় জড়ো করার অর্থে: দুনিয়ার কল্যাণ আমি তাঁর জন্য একত্র করেছি, তাঁর উত্তম জীবন, হায়াতুহুত তাইয়িবা, পূর্ণ করতে একজন মুমিনের যা কিছু দরকার সব। শব্দবন্ধটি মনে করিয়ে দেয় এই সূরারই আগের এক প্রতিশ্রুতি, ১৬:৯৭ আয়াতে: ঈমান নিয়ে যে নেক আমল করে, তাকে উত্তম জীবন দেওয়া হবে। অবশ্য ইবন কাসীর এখানে সে আয়াতের উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Truthful Tongue Left Behind",
+          "bn": "রেখে যাওয়া সত্য সুনাম"
+        },
+        "p": [
+          {
+            "en": "Mujahid's reading is two words: lisan sidq, a truthful tongue. At-Tabari carries it from him by two routes, through Ibn Abi Najih and through Ibn Jurayj, and Ibn Kathir repeats it. A tongue here is what people's tongues say about a man after he has gone: his name in their mouths. Sidq, truthfulness, qualifies it. This is not flattery and not mere fame, which can rest on a lie. It is a reputation that matches the man.",
+            "bn": "মুজাহিদের ব্যাখ্যা মাত্র দুই শব্দের: লিসানু সিদক, সত্যের জবান। তাবারী এটি তাঁর কাছ থেকে দুই সূত্রে এনেছেন, ইবন আবী নাজীহের মাধ্যমে এবং ইবন জুরাইজের মাধ্যমে। ইবন কাসীরও কথাটি উদ্ধৃত করেছেন। জবান বলতে এখানে বোঝায়, মানুষ চলে যাওয়ার পর লোকের মুখে তার সম্পর্কে যা ফেরে, অর্থাৎ মুখে মুখে তাঁর নাম। সিদক বা সত্য শব্দটি সেই নামের গুণ বলে দেয়। এটা তোষামোদ নয়। নিছক খ্যাতিও নয়, কারণ খ্যাতি মিথ্যার উপরও দাঁড়াতে পারে। এ এমন সুনাম, যা মানুষটির সঙ্গে মেলে।"
+          },
+          {
+            "en": "At-Tabari's own wording shows how he takes it: dhikran hasanan wa-thana'an jamilan baqiyan 'ala al-ayyam, a good mention and fine praise, lasting through the days. He adds that the people of interpretation said the like. Al-Muyassar puts it in its own words: a good favour of praise upon him among the later generations, fi al-akhirin, and al-qudwa bihi, that he is taken as a model. In both, the praise outlasts the man, and in al-Muyassar it is more than spoken: later people shape their lives on his.",
+            "bn": "তাবারী নিজে কীভাবে বোঝেন, তাঁর শব্দেই তা স্পষ্ট: যিকরান হাসানান ওয়া সানাআন জামীলান বাকিয়ান আলাল আইয়াম, সুন্দর স্মরণ আর উত্তম প্রশংসা, যা দিনের পর দিন টিকে থাকে। তিনি যোগ করেন, তাফসীরবিদরাও এমনটাই বলেছেন। মুয়াসসার কথাটা বলে নিজের ভাষায়: পরবর্তী প্রজন্মের মধ্যে, ফিল আখিরীন, তাঁর প্রশংসার উত্তম নিয়ামত, আর আল-কুদওয়াতু বিহি, অর্থাৎ তাঁকে আদর্শ হিসেবে গ্রহণ। দুই ব্যাখ্যাতেই প্রশংসা মানুষটির চেয়ে বেশি দিন বাঁচে। মুয়াসসারে তা কেবল মুখের কথাও নয়। পরের মানুষেরা তাঁর জীবনের ছাঁচে নিজেদের জীবন গড়ে।"
+          },
+          {
+            "en": "The Qur'an uses this language of Ibrahim elsewhere. In 26:84 he asks: wa-j'al li lisana sidqin fi al-akhirin, and grant me a truthful tongue among those who come later. In 19:50, of him and his sons, Allah says He made for them a lofty truthful tongue. And 37:108 says Allah left for him a mention among later generations. Set beside these, Mujahid's hasana reads as the answer to Ibrahim's own prayer. That link is this article's observation; none of the fetched commentators draws it here.",
+            "bn": "ইবরাহীম (আঃ) প্রসঙ্গে কুরআন অন্য জায়গাতেও এই ভাষা ব্যবহার করেছে। ২৬:৮৪ আয়াতে তিনি দোয়া করেন: ওয়াজআল লী লিসানা সিদকিন ফিল আখিরীন, পরে যারা আসবে তাদের মধ্যে আমার জন্য সত্যের জবান রাখো। ১৯:৫০ আয়াতে তাঁর ও তাঁর সন্তানদের সম্পর্কে আল্লাহ বলেন, তিনি তাদের জন্য উঁচু মর্যাদার সত্য সুনাম রেখেছেন। আর ৩৭:১০৮ আয়াত জানায়, পরবর্তীদের মধ্যে আল্লাহ তাঁর স্মরণ রেখে দিয়েছেন। এগুলো পাশে রাখলে মুজাহিদের হাসানা যেন ইবরাহীমের নিজের দোয়ারই জবাব। এই যোগসূত্র এ লেখার নিজের পর্যবেক্ষণ। যেসব তাফসীর দেখা হয়েছে, তার কোনোটি এখানে এ সংযোগ টানেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Dear by Every People",
+          "bn": "সব জাতির কাছে প্রিয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays a third reading from Qatadah, through Bishr, Yazid and Sa'id: fa-laysa min ahli dinin illa yatawallahu wa-yardahu, there is no people of a religion but takes him as its own and is pleased with him. Al-Qurtubi lists the same reading in nearly the same words, and al-Baghawi's general acceptance among all nations is the idea at its widest. On this reading the hasana is a regard that crosses the lines dividing people from one another: communities that agree on little else agree in honouring his name.",
+            "bn": "তাবারী কাতাদা থেকে তৃতীয় একটি ব্যাখ্যা আনেন, বিশর, ইয়াযীদ ও সাঈদের সূত্রে: ফালাইসা মিন আহলি দীনিন ইল্লা ইয়াতাওয়াল্লাহু ওয়া ইয়ারদাহু, এমন কোনো ধর্মের লোক নেই, যারা তাঁকে আপন বলে মানে না এবং তাঁর প্রতি সন্তুষ্ট নয়। কুরতুবী প্রায় একই শব্দে মতটি উল্লেখ করেছেন। আর বাগাভী যে বলেন সব জাতির কাছে সাধারণ গ্রহণযোগ্যতা, সেটি একই ভাবনার সবচেয়ে বিস্তৃত রূপ। এ পাঠে হাসানা মানে এমন এক সম্মান, যা মানুষে মানুষে ভাগ করা সীমারেখা পেরিয়ে যায়। যেসব জনগোষ্ঠী আর প্রায় কিছুতেই একমত নয়, তারাও তাঁর নামকে সম্মান করায় একমত।"
+          },
+          {
+            "en": "Two cautions keep the report in its place. Qatadah describes how widely Ibrahim (AS) is honoured; he does not say that everyone who honours him follows him, and he names no group. Ma'arif al-Qur'an shows the same gap in Makkah itself, where idolaters claimed Ibrahim while worshipping idols, and the passage answered them from what they believed about him. Neither the report nor the verse is offered here as a ruling on any community living today, and neither is a basis for any position in present-day disputes between peoples or faiths.",
+            "bn": "দুটি সতর্কতা বর্ণনাটিকে তার সীমার ভেতরে রাখে। কাতাদা বলছেন ইবরাহীম (আঃ)-এর সম্মান কত ব্যাপক, শুধু এটুকু। যারা তাঁকে সম্মান করে তারা সবাই তাঁর অনুসারী, এমন কথা তিনি বলেননি, কোনো দলের নামও নেননি। মাআরিফুল কুরআন এই ফাঁকটা দেখায় মক্কাতেই। সেখানে মূর্তিপূজকেরা মূর্তি পূজা করেও ইবরাহীমকে নিজেদের বলে দাবি করত, আর এই অংশ তাদের জবাব দিয়েছে তাঁর সম্পর্কে তাদের নিজেদের বিশ্বাস থেকেই। বর্ণনাটি বা আয়াতটি এখানে আজকের কোনো জনগোষ্ঠী সম্পর্কে রায় হিসেবে আনা হয়নি। আজকের দিনে জাতি বা ধর্মের মধ্যকার কোনো বিরোধে অবস্থান নেওয়ার ভিত্তিও এগুলো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Message, Friendship, and Household",
+          "bn": "রিসালাত, বন্ধুত্ব ও পরিবার"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi puts first al-risala wa-al-khulla: the message, and khulla, the closest friendship. Al-Qurtubi lists al-nubuwwa, prophethood. These readings take hasana at its highest: the good Ibrahim received in this world was being chosen to carry Allah's word. The Qur'an names the friendship in 4:125: wa-ittakhadha Allahu Ibrahima khalila, and Allah took Ibrahim as an intimate friend. On this reading the gift is the office and the nearness his life was spent in.",
+            "bn": "বাগাভী সবার আগে রাখেন আর-রিসালা ওয়াল খুল্লা: রিসালাত, আর খুল্লাহ, অর্থাৎ সবচেয়ে ঘনিষ্ঠ বন্ধুত্ব। কুরতুবী তালিকায় রাখেন আন-নুবুওয়াহ, নবুওয়াত। এ ব্যাখ্যাগুলো হাসানাকে নেয় তার সর্বোচ্চ অর্থে। দুনিয়ায় ইবরাহীম (আঃ) যে কল্যাণ পেয়েছিলেন, তা হলো আল্লাহর বাণী বহনের জন্য বাছাই হওয়া। বন্ধুত্বের কথা কুরআন নিজেই বলেছে ৪:১২৫ আয়াতে: ওয়াত্তাখাযাল্লাহু ইবরাহীমা খলীলা, আর আল্লাহ ইবরাহীমকে অন্তরঙ্গ বন্ধু হিসেবে গ্রহণ করেছেন। এ পাঠে দানটি সেই দায়িত্ব আর নৈকট্য, যার ভেতরে তাঁর গোটা জীবন কেটেছে।"
+          },
+          {
+            "en": "Other readings come down to the household. Al-Qurtubi has al-walad al-tayyib, a good child; al-Muyassar, al-walad al-salih, a righteous child; al-Baghawi, awladan abraran 'ala al-kibar, dutiful children in old age. That last phrase meets Ibrahim's own thanks in 14:39: praise be to Allah, who granted me in old age Isma'il and Ishaq. Al-Baghawi does not cite the verse, but the words 'ala al-kibar are the same. Children who carry a father's faith forward are, on this reading, part of the good he was given here.",
+            "bn": "অন্য কিছু ব্যাখ্যা নেমে আসে ঘরের ভেতরে। কুরতুবীতে আছে আল-ওয়ালাদুত তাইয়িব, উত্তম সন্তান। মুয়াসসারে আল-ওয়ালাদুস সালিহ, নেক সন্তান। বাগাভীতে আওলাদান আবরারান আলাল কিবার, বার্ধক্যে পাওয়া সৎ সন্তানেরা। শেষ কথাটি গিয়ে মেলে ১৪:৩৯ আয়াতে ইবরাহীম (আঃ)-এর নিজের শোকরের সঙ্গে: সব প্রশংসা আল্লাহর, যিনি বার্ধক্যে আমাকে ইসমাঈল ও ইসহাক দান করেছেন। বাগাভী আয়াতটির উল্লেখ করেননি, তবে আলাল কিবার শব্দ দুটি হুবহু এক। এ পাঠে, বাবার ঈমান যে সন্তানেরা সামনে বয়ে নিয়ে যায়, তারাও দুনিয়ায় পাওয়া সেই কল্যাণের অংশ।"
+          },
+          {
+            "en": "As-Sa'di gives the most domestic list: rizqan wasi'an, wide provision; zawjatan hasna', a beautiful wife; dhurriyyatan salihin, righteous offspring; and akhlaqan mardiyya, pleasing character. Taken together, the readings run from the highest office a human being can hold to the daily life of a man with a household. None excludes the others, and al-Qurtubi's closing line, that Allah gave him all of it and more, lets them stand together.",
+            "bn": "সবচেয়ে ঘরোয়া তালিকা দেন সা'দী: রিযকান ওয়াসিআন, প্রশস্ত রিজিক; যাওজাতান হাসনা, সুন্দরী স্ত্রী; যুররিয়্যাতান সালিহীন, নেক বংশধর; আর আখলাকান মারদিয়্যা, পছন্দনীয় চরিত্র। সব ব্যাখ্যা একসঙ্গে দেখলে তার বিস্তার মানুষের পক্ষে সম্ভব সর্বোচ্চ দায়িত্ব থেকে শুরু করে সংসারী এক মানুষের প্রতিদিনের জীবন পর্যন্ত। কোনোটি অন্যটিকে বাদ দেয় না। আর কুরতুবীর শেষ কথা, আল্লাহ তাঁকে এর সবই দিয়েছেন, আরও বেশি দিয়েছেন, সবগুলোকে একসঙ্গে দাঁড়ানোর জায়গা করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named in Every Tashahhud",
+          "bn": "প্রতিটি তাশাহহুদে তাঁর নাম"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi reports from Muqatil ibn Hayyan that the hasana is al-salawat, the prayers of blessing, in this umma's words: Allahumma salli 'ala Muhammadin wa-'ala ali Muhammadin kama sallayta 'ala Ibrahim, O Allah, bless Muhammad and the family of Muhammad as You blessed Ibrahim. Al-Qurtubi lists the same reading: the prayer on him, joined to the prayer on Muhammad ﷺ in the tashahhud. On this reading the good given to Ibrahim (AS) is that his name is spoken, with a request for blessing, inside the prayer of a community that came long after him.",
+            "bn": "বাগাভী মুকাতিল ইবন হাইয়ান থেকে বর্ণনা করেন, হাসানা মানে আস-সালাওয়াত, অর্থাৎ দরুদ, এই উম্মতের মুখে যেভাবে উচ্চারিত হয়: আল্লাহুম্মা সাল্লি আলা মুহাম্মাদিন ওয়া আলা আলি মুহাম্মাদিন কামা সাল্লাইতা আলা ইবরাহীম, হে আল্লাহ, মুহাম্মাদ ও মুহাম্মাদের পরিবারের উপর রহমত নাযিল করুন, যেমন ইবরাহীমের উপর করেছেন। কুরতুবীও এ মত উল্লেখ করেছেন: তাশাহহুদে মুহাম্মাদ ﷺ-এর উপর দরুদের সঙ্গে জুড়ে থাকা তাঁর উপর দরুদ। এ পাঠে ইবরাহীম (আঃ)-কে দেওয়া কল্যাণ হলো, তাঁর বহু পরে আসা এক উম্মতের নামাজের ভেতরে বরকতের দোয়াসহ তাঁর নাম উচ্চারিত হয়।"
+          },
+          {
+            "en": "The wording comes from a hadith al-Bukhari includes in his Sahih (3370), from Ka'b bin Ujrah, who said the Companions asked how to send blessings on the Prophet's household. He said: \"Say: O Allah! Send Your Mercy on Muhammad and on the family of Muhammad, as You sent Your Mercy on Abraham and on the family of Abraham, for You are the Most Praise-worthy, the Most Glorious. O Allah! Send Your Blessings on Muhammad and the family of Muhammad, as You sent your Blessings on Abraham and on the family of Abraham, for You are the Most Praise-worthy, the Most Glorious.\"",
+            "bn": "শব্দগুলো এসেছে একটি হাদীস থেকে, যা বুখারী তাঁর সহীহ গ্রন্থে (৩৩৭০) এনেছেন, কাব ইবন উজরা (রাঃ) থেকে। তিনি বলেন, সাহাবিরা জানতে চেয়েছিলেন নবী ﷺ-এর পরিবারের উপর দরুদ কীভাবে পাঠাতে হবে। তিনি বললেন: “বলো: হে আল্লাহ, মুহাম্মাদ ও মুহাম্মাদের পরিবারের উপর রহমত নাযিল করো, যেমন তুমি ইবরাহীম ও ইবরাহীমের পরিবারের উপর রহমত নাযিল করেছ; নিশ্চয়ই তুমি প্রশংসিত, মহিমান্বিত। হে আল্লাহ, মুহাম্মাদ ও মুহাম্মাদের পরিবারের উপর বরকত দাও, যেমন তুমি ইবরাহীম ও ইবরাহীমের পরিবারের উপর বরকত দিয়েছ; নিশ্চয়ই তুমি প্রশংসিত, মহিমান্বিত।” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "One limit has to be stated. The hadith does not mention 16:122. It teaches a form of blessing and says nothing about this verse; the link between them is Muqatil's reading, relayed by al-Baghawi. None of the tafsir fetched for this verse attaches a hadith to it directly. What the reading offers is a way of seeing: a prayer easily recited without a thought of Ibrahim becomes, on Muqatil's view, part of the good name promised to him.",
+            "bn": "একটি সীমা স্পষ্ট করে বলা দরকার। হাদীসটিতে ১৬:১২২ আয়াতের কোনো উল্লেখ নেই। এটি দরুদ পড়ার একটি পদ্ধতি শেখায়, এই আয়াত নিয়ে কিছু বলে না। দুয়ের মধ্যে সংযোগটা মুকাতিলের ব্যাখ্যা। বাগাভী তা বর্ণনা করেছেন। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই সরাসরি কোনো হাদীস এ আয়াতের সঙ্গে যুক্ত করেনি। তবু এ ব্যাখ্যা দেখার একটা চোখ খুলে দেয়। ইবরাহীমের কথা একবারও না ভেবে যে দরুদ সহজেই পড়ে ফেলা যায়, মুকাতিলের পাঠে সেটিই তাঁকে দেওয়া সুনামের অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among the Righteous, or With Them",
+          "bn": "নেককারদের মধ্যে, না সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "The second clause turns to the Hereafter. At-Tabari explains la-mina al-salihin as among those whose affair and state are set right with Allah on the Day of Resurrection, and whose rank and honour there are fine. As-Sa'di says the righteous here are those who have the lofty stations and great nearness to Allah, and al-Muyassar likewise speaks of the people of the lofty stations. In all three, salih is not a modest word. It names a rank, and the verse places Ibrahim (AS) within it.",
+            "bn": "দ্বিতীয় বাক্য চলে যায় আখেরাতের দিকে। লামিনাস সালিহীনের ব্যাখ্যায় তাবারী বলেন: কিয়ামতের দিন যাদের অবস্থা ও ব্যাপার আল্লাহর কাছে ঠিকঠাক, সেখানে যাদের মর্যাদা ও সম্মান সুন্দর, তিনি তাদেরই একজন। সা'দী বলেন, এখানে নেককার মানে যাদের জন্য আছে উঁচু মর্যাদা আর আল্লাহর গভীর নৈকট্য। মুয়াসসারও একইভাবে উঁচু মর্যাদার অধিকারীদের কথা বলে। তিনটি ব্যাখ্যাতেই সালিহ সাদামাটা কোনো শব্দ নয়। শব্দটি একটি মর্যাদার নাম, আর আয়াত ইবরাহীম (আঃ)-কে সেই মর্যাদার ভেতরে রাখে।"
+          },
+          {
+            "en": "Al-Qurtubi reads the preposition min as ma'a, with: he will be with the righteous, because he was with the righteous in this world as well. He notes that the point was treated under al-Baqarah, where the same closing clause stands in 2:130, after Allah says He chose Ibrahim in this world. The clause comes a third time in 29:27, after Ishaq, Ya'qub and the prophethood placed in his line: We gave him his reward in this world, and in the Hereafter he is among the righteous.",
+            "bn": "কুরতুবী মিন অব্যয়টিকে পড়েন মাআ অর্থে, অর্থাৎ সঙ্গে: তিনি নেককারদের সঙ্গে থাকবেন, কারণ দুনিয়াতেও তিনি নেককারদের সঙ্গেই ছিলেন। তিনি জানান, সূরা বাকারায় এ নিয়ে আলোচনা আগেই হয়েছে। সেখানে ২:১৩০ আয়াতে, আল্লাহ দুনিয়ায় ইবরাহীমকে বেছে নিয়েছেন বলার পর, হুবহু এই শেষ বাক্যটি আছে। তৃতীয়বার বাক্যটি আসে ২৯:২৭ আয়াতে, ইসহাক, ইয়াকুব আর তাঁর বংশে নবুওয়াত রাখার কথার পর: আমি দুনিয়ায় তাকে তার প্রতিদান দিয়েছি, আর আখেরাতে সে নেককারদের অন্তর্ভুক্ত।"
+          },
+          {
+            "en": "Al-Baghawi gives two readings. In the first, Ibrahim is with his righteous forefathers in Paradise. In the second, he says the verse contains taqdim and ta'khir, a phrase placed after where its sense belongs, so that the meaning runs: We gave him good in this world and in the Hereafter, and he is among the righteous. On that reading, hasana covers both worlds, and being among the righteous describes what he already is rather than where he will be.",
+            "bn": "বাগাভী দুটি ব্যাখ্যা দেন। প্রথমটিতে ইবরাহীম (আঃ) জান্নাতে থাকবেন তাঁর নেক পূর্বপুরুষদের সঙ্গে। দ্বিতীয়টিতে তিনি বলেন, আয়াতে তাকদীম ও তাখীর আছে, অর্থাৎ একটি অংশ অর্থের স্বাভাবিক জায়গা থেকে সরে পরে বসেছে। তখন অর্থ দাঁড়ায়: আমি তাকে দুনিয়া ও আখেরাতে কল্যাণ দিয়েছি, আর সে নেককারদের অন্তর্ভুক্ত। এ পাঠে হাসানা দুই জগৎ জুড়েই। আর নেককার হওয়া তখন বলে তিনি এখনই কী, কোথায় যাবেন সে কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Here and Good There",
+          "bn": "এখানেও কল্যাণ, ওখানেও"
+        },
+        "p": [
+          {
+            "en": "The verse pairs this world and the next the way the believer's prayer does in 2:201: Our Lord, give us in this world good and in the Hereafter good. The same word, hasana, sits in both. What that prayer asks for, 16:122 shows given to one man, in the same order. None of the commentators fetched here draws this link; it is the article's own, offered as a way of reading the two verses together.",
+            "bn": "আয়াতটি দুনিয়া আর আখেরাতকে জোড়া বাঁধে ঠিক সেভাবে, যেভাবে ২:২০১ আয়াতে মুমিনের দোয়া বাঁধে: হে আমাদের রব, আমাদের দুনিয়াতেও কল্যাণ দাও, আখেরাতেও কল্যাণ দাও। দুই জায়গাতেই একই শব্দ, হাসানা। ওই দোয়ায় যা চাওয়া হয়, ১৬:১২২ আয়াত দেখায় তা একজন মানুষকে দেওয়া হয়েছে, একই ক্রমে। যেসব তাফসীর এখানে দেখা হয়েছে, তার কোনোটি এ যোগসূত্র টানেনি। এটি এ লেখার নিজের পাঠ, দুটি আয়াত একসঙ্গে পড়ার একটি উপায় হিসেবে।"
+          },
+          {
+            "en": "What remains for the reader is the order at-Tabari's opening sentence keeps: the good mention came on account of devotion, thanks and sincere worship. Ibrahim (AS) is not shown chasing praise; praise was given to him. A believer may ask for a truthful name, as he did, and still keep the effort where he kept it. And the verse does not end with the name. It ends with company in the Hereafter, which is where the account of any life, however well remembered, is finally settled.",
+            "bn": "পাঠকের জন্য যা থাকে, তা হলো তাবারীর প্রথম বাক্যের ক্রমটি: আনুগত্য, শোকর আর খাঁটি ইবাদতের কারণে এসেছে সুন্দর স্মরণ। ইবরাহীম (আঃ)-কে এখানে প্রশংসার পেছনে ছুটতে দেখা যায় না। প্রশংসা তাঁকে দেওয়া হয়েছে। একজন মুমিন তাঁর মতো সত্য সুনাম চাইতে পারেন, তবু মেহনতটা রাখবেন সেখানেই, যেখানে তিনি রেখেছিলেন। আর আয়াত সুনামের কথায় শেষ হয়নি। শেষ হয়েছে আখেরাতের সঙ্গীদের কথায়। যত সুনামই থাকুক, যেকোনো জীবনের শেষ হিসাব মেটে সেখানেই।"
+          }
+        ]
+      }
+    ]
+  },
   "16:124": {
     "sections": [
       {
