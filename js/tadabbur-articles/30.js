@@ -3279,6 +3279,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Name Before the Wind",
+          "bn": "বাতাসের আগে তাঁর নাম"
+        },
+        "p": [
+          {
+            "en": "Allahu alladhi yursilu ar-riyaha fa-tuthiru sahaban: it is Allah who sends the winds, and they stir up cloud. At twenty-eight Arabic words this is the longest verse from 30:42 to 30:54, and it moves link by link: wind, cloud, a cloud spread out, a cloud broken up, rain coming out of it, rain reaching people, people glad. Before any link, the verse names Him who is behind all of them. Two verses back, 30:46 began wa-min ayatihi, and of His signs; this verse begins with the Name itself.",
+            "bn": "আল্লাহুল্লাযী ইউরসিলুর রিয়াহা ফাতুসীরু সাহাবা: আল্লাহ, যিনি বাতাস পাঠান, আর সে বাতাস মেঘ তুলে আনে। আরবিতে আয়াতটি ২৮টি শব্দের, ৩০:৪২ থেকে ৩০:৫৪ পর্যন্ত আয়াতগুলোর মধ্যে সবচেয়ে দীর্ঘ। এগোয় শিকলের মতো, কড়ার পর কড়া: বাতাস, মেঘ, ছড়িয়ে দেওয়া মেঘ, টুকরো হওয়া মেঘ, তার ভেতর থেকে বেরিয়ে আসা বৃষ্টি, মানুষের কাছে পৌঁছানো বৃষ্টি, আর খুশি মানুষ। কোনো কড়া শুরু হওয়ার আগেই আয়াত তাঁর নাম নেয়, যিনি সবগুলোর পেছনে আছেন। দুই আয়াত আগে ৩০:৪৬ শুরু হয়েছিল ওয়া মিন আয়াতিহী দিয়ে, অর্থাৎ তাঁর নিদর্শনের মধ্যে। এ আয়াত শুরু হয় সরাসরি তাঁর নাম দিয়ে।"
+          },
+          {
+            "en": "The same opening, Allahu alladhi, comes at 30:40, over creating, providing, causing death and giving life, and again at 30:54, over creating people from weakness. The rain is set among those acts, under the same Name. Ibn Kathir opens by saying that here Allah explains how He creates the cloud from which the water comes down. As-Sa'di opens on a pair: the verse tells of the perfection of His power and the completeness of His favour. Read along the verse, the power is in the making of the cloud, and the favour in where its water lands.",
+            "bn": "একই সূচনা, আল্লাহুল্লাযী, আরও আসে ৩০:৪০ আয়াতে, যেখানে কথা সৃষ্টি, রিজিক, মৃত্যু ও জীবনদান নিয়ে। আবার আসে ৩০:৫৪ আয়াতে, যেখানে কথা মানুষকে দুর্বলতা থেকে সৃষ্টি করা নিয়ে। বৃষ্টিকেও সূরা রেখেছে এই কাজগুলোর সারিতে, একই নামের অধীনে। ইবন কাসীর শুরুতেই বলেন, এখানে আল্লাহ জানাচ্ছেন কীভাবে তিনি সেই মেঘ সৃষ্টি করেন, যা থেকে পানি নামে। সা'দী শুরু করেন জোড়া কথায়: আয়াতটি জানায় তাঁর কুদরতের পূর্ণতা আর তাঁর নিয়ামতের পরিপূর্ণতার কথা। আয়াত ধরে পড়লে কুদরত দেখা যায় মেঘ বানানোয়, আর নিয়ামত দেখা যায় সেই মেঘের পানি কোথায় গিয়ে পড়ে তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sea, Earth, or His Will",
+          "bn": "সাগর, মাটি, নাকি তাঁর ইচ্ছা"
+        },
+        "p": [
+          {
+            "en": "Fa-tuthiru sahaban: and they stir up cloud. The verb belongs to the winds; they are what raises it. At-Tabari glosses it as the winds bringing cloud into being, fa-tunshi'u ar-riyahu sahaban, and notes that sahab is the plural of sahaba, a single cloud. Al-Baghawi glosses the clause with one word, yanshuruhu, spreading it out. The Muyassar describes what rises as cloud weighed down with water. None of these three says where the cloud is drawn from, and the verse does not say either.",
+            "bn": "ফাতুসীরু সাহাবা: আর বাতাস মেঘ তুলে আনে। ক্রিয়াটি বাতাসের, মেঘ তোলার কাজটা বাতাসই করে। তাবারী এর ব্যাখ্যা দেন এভাবে: বাতাস মেঘের সূচনা ঘটায়, ফাতুনশিউর রিয়াহু সাহাবা। তিনি আরও জানান, সাহাব শব্দটি সাহাবার বহুবচন, আর সাহাবা মানে একটি মেঘ। বাগাভী পুরো বাক্যাংশের ব্যাখ্যা দেন একটি শব্দে: ইয়ানশুরুহু, তা ছড়িয়ে দেওয়া। মুয়াসসার বলে, যে মেঘ ওঠে তা পানির ভারে ভারী। মেঘ কোথা থেকে টেনে আনা হয়, এই তিনজনের কেউ তা বলেন না। আয়াতও বলে না।"
+          },
+          {
+            "en": "Two others do say, and they answer differently. Ibn Kathir: either from the sea, as more than one scholar has mentioned, or from whatever Allah wills. He adds that at times the cloud comes from the direction of the sea, heavy and full of water, and cites 7:57, where the winds carry heavy cloud and He drives it to a dead land. As-Sa'di says in passing that the winds raise the cloud min al-ard, from the earth. Neither writer argues against the other, and this page does not choose between them. Ibn Kathir's own sentence ends on His will: the sea, or whatever He wills.",
+            "bn": "অন্য দুজন বলেন, তবে দুরকম উত্তর দেন। ইবন কাসীর বলেন: হয় সাগর থেকে, যেমনটা একজন নয়, একাধিক আলেম উল্লেখ করেছেন, নয়তো আল্লাহ যেখান থেকে চান সেখান থেকে। তিনি আরও বলেন, কখনো কখনো মেঘ আসে সাগরের দিক থেকে, পানিতে ভরা, ভারী হয়ে। এ প্রসঙ্গে তিনি ৭:৫৭ আয়াত উদ্ধৃত করেন, যেখানে বাতাস ভারী মেঘ বয়ে আনে আর আল্লাহ তা হাঁকিয়ে নেন মৃত ভূমির দিকে। সা'দী প্রসঙ্গক্রমে বলেন, বাতাস মেঘ তোলে মিনাল আরদ, মাটি থেকে। দুজনের কেউ অন্যজনের বিরুদ্ধে যুক্তি দেননি, এ লেখাও তাঁদের মধ্যে কোনো পক্ষ বেছে নেয় না। ইবন কাসীরের নিজের বাক্যটিই শেষ হয় তাঁর ইচ্ছায়: সাগর, নয়তো তিনি যেখান থেকে চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wind Raises, He Spreads",
+          "bn": "বাতাস তোলে, তিনি ছড়ান"
+        },
+        "p": [
+          {
+            "en": "Then the subject changes. Fa-yabsutuhu fi s-sama'i kayfa yasha'u: and He spreads it in the sky however He wills. Tuthiru, stir up, is the winds' verb; yabsutuhu, He spreads it, is His. At-Tabari makes the change plain in his paraphrase, fa-yanshuruhu Allahu: Allah spreads it out, and gathers it in the sky however He wills. Qatada, in a chain at-Tabari gives, glosses the phrase with wa-yajma'uhu, and gathers it. Spreading and gathering pull in opposite directions, and both are done by the same Hand.",
+            "bn": "এরপর কর্তা বদলে যায়। ফাইয়াবসুতুহু ফিস সামায়ি কাইফা ইয়াশা: আর তিনি তা আকাশে ছড়িয়ে দেন, যেভাবে চান। তুসীরু, তুলে আনা, এ ক্রিয়া বাতাসের। ইয়াবসুতুহু, তিনি তা ছড়িয়ে দেন, এ ক্রিয়া আল্লাহর। তাবারীর ব্যাখ্যায় বদলটা স্পষ্ট: ফাইয়ানশুরুহুল্লাহ, আল্লাহ তা বিছিয়ে দেন, আর আকাশে যেভাবে চান সেভাবে তা জড়ো করেন। তাবারীর দেওয়া এক সনদে কাতাদা এর অর্থ বলেন ওয়া ইয়াজমাউহু, আর তিনি তা জড়ো করেন। ছড়ানো আর জড়ো করা, দুটো কাজ টানে দুই উল্টো দিকে। অথচ দুটোই করেন একই সত্তা।"
+          },
+          {
+            "en": "Ibn Kathir describes the spreading as it looks from below. Yamudduhu fa-yukaththiruhu wa-yunammihi: He stretches it, increases it and makes it grow, making much out of little. He brings a cloud into being that looks to the eye like a shield, then spreads it until it fills the reaches of the horizon. Al-Baghawi gives the scale in travel: a day's journey, or two, or more, over whom He wills. As-Sa'di glosses it as He extends and widens it, and reads kayfa yasha'u as in whatever state He wants it. The size and shape the cloud takes are His to decide.",
+            "bn": "নিচ থেকে দেখলে ছড়ানোটা কেমন দেখায়, ইবন কাসীর তা বর্ণনা করেন। ইয়ামুদ্দুহু ফাইউকাসসিরুহু ওয়া ইউনাম্মীহি: তিনি তা টেনে লম্বা করেন, বাড়িয়ে দেন, বড় করে তোলেন। অল্পকে বানান অনেক। তিনি এমন মেঘের সূচনা করেন, চোখের দেখায় যা ঢালের মতো। তারপর সেটাকে এমনভাবে ছড়িয়ে দেন যে দিগন্তের সব প্রান্ত ভরে যায়। বাগাভী মাপ দেন পথের হিসাবে: এক দিনের বা দুই দিনের পথ, কিংবা আরও বেশি, যাদের উপর তিনি চান। সা'দীর ব্যাখ্যা: তিনি তা টেনে বিস্তৃত ও প্রশস্ত করেন। তাঁর মতে কাইফা ইয়াশা মানে, তিনি যে অবস্থায় চান সে অবস্থায়। মেঘ কত বড় হবে, কী আকার নেবে, তা ঠিক করার এখতিয়ার তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plural Cloud, a Singular It",
+          "bn": "বহু মেঘ, এক সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "A small point of grammar sits inside fa-yabsutuhu. At-Tabari has already said that sahab is a plural. Yet the pronoun hu, it, attached to the verb is singular and masculine. He explains that the pronoun follows the form of the word sahab, not its plural sense, just as one says hadha tamrun jayyid, this is good dates, with a singular for a word that names many. The cloud is many clouds, and the verse speaks of it as one.",
+            "bn": "ফাইয়াবসুতুহু শব্দের ভেতরে ব্যাকরণের ছোট্ট একটা কথা আছে। তাবারী আগেই বলেছেন, সাহাব বহুবচন। অথচ ক্রিয়ার সঙ্গে জোড়া সর্বনাম হু, অর্থাৎ 'তা', একবচন ও পুংলিঙ্গ। তাবারী ব্যাখ্যা করেন, সর্বনামটি সাহাব শব্দের বাহ্যিক রূপ ধরে চলেছে, তার বহুবচন অর্থ ধরে নয়। ঠিক যেমন আরবরা বলে হাযা তামরুন জায়্যিদ, এ খেজুর ভালো। শব্দটা অনেক খেজুর বোঝায়, অথচ কথা হয় একবচনে। মেঘ আসলে অনেক মেঘ, আর আয়াত তাকে ধরে একটা হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi carries the same question to the next clause. He records that al-Hasan, Abu Ja'far, 'Abd ar-Rahman al-A'raj and Ibn 'Amir read kisfan, with the middle letter unvoiced, also a plural of kisfa, a piece, as sidr is of sidra. On that reading the pronoun in min khilalihi, from within it, refers to the pieces, since a plural that differs from its singular only by the final ha may well take a masculine pronoun. Whoever reads kisafan has it refer to the cloud.",
+            "bn": "কুরতুবী একই প্রশ্ন নিয়ে যান পরের বাক্যাংশে। তিনি জানান, হাসান, আবু জা'ফর, আবদুর রহমান আল-আ'রাজ ও ইবন আমির পড়েছেন কিসফান, মাঝের অক্ষরে সাকিন দিয়ে। এটিও কিসফার বহুবচন, আর কিসফা মানে টুকরো, যেমন সিদরার বহুবচন সিদর। এই কিরাআতে মিন খিলালিহী, তার ভেতর থেকে, কথাটির সর্বনাম ফেরে টুকরোগুলোর দিকে। কারণ যে বহুবচন তার একবচন থেকে কেবল শেষের হা অক্ষরে আলাদা, তার জন্য পুংলিঙ্গ সর্বনাম ভালোভাবেই চলে। আর যাঁরা কিসাফান পড়েন, তাঁদের পাঠে সর্বনাম ফেরে মেঘের দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi also notes that Ibn Muhaysin, Ibn Kathir the Qur'an reader, Hamza and al-Kisa'i read ar-rih, the wind, in the singular here, a split the article on 35:9 records for that verse, and relays Abu 'Amr's rule that wind meaning mercy comes plural and wind meaning punishment singular. None of this alters who sends the rain or where it falls, but it shows how closely the commentators listened to the verse's smallest words.",
+            "bn": "কুরতুবী আরও জানান, ইবন মুহাইসিন, কারী ইবন কাসীর, হামযা ও কিসাঈ এখানে পড়েছেন আর-রীহ, অর্থাৎ বাতাস, একবচনে। ৩৫:৯ আয়াতের লেখায় সে আয়াতের বেলায় একই রকম ভিন্নতার কথা আছে। সঙ্গে তিনি আবু আমরের একটি নিয়ম জানান: রহমতের অর্থে বাতাস এলে বহুবচন, আজাবের অর্থে এলে একবচন। বৃষ্টি কে পাঠান বা কোথায় পড়ে, এসব কথায় তার কিছুই বদলায় না। তবে বোঝা যায়, তাফসীরকারেরা আয়াতের ছোট ছোট শব্দও কত মনোযোগ দিয়ে শুনতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pieces, or Layer on Layer",
+          "bn": "টুকরো, নাকি থরে থরে"
+        },
+        "p": [
+          {
+            "en": "Wa-yaj'aluhu kisafan: and He makes it kisaf. What shape is meant? Ibn Kathir gathers the answers. Mujahid, Abu 'Amr ibn al-'Ala', Matar al-Warraq and Qatada said it means pieces. Ad-Dahhak said piled up. A third view, left unnamed, is black from the abundance of water: you see it dark and heavy, close to the earth. At-Tabari's own gloss is scattered pieces, qita'an mutafarriqa, and he backs it with Qatada's pieces; al-Baghawi and the Muyassar use the same two words.",
+            "bn": "ওয়া ইয়াজআলুহু কিসাফা: আর তিনি তাকে কিসাফ বানান। কী আকারের কথা বলা হচ্ছে? ইবন কাসীর মতগুলো এক জায়গায় জড়ো করেন। মুজাহিদ, আবু আমর ইবনুল আলা, মাতার আল-ওয়াররাক ও কাতাদা বলেছেন, এর অর্থ টুকরো। দাহহাক বলেছেন, স্তূপ হয়ে জমা। তৃতীয় এক মত, যার বক্তার নাম তিনি দেননি: পানির আধিক্যে কালো, দেখতে গাঢ় অন্ধকার, ভারী, মাটির কাছাকাছি নেমে আসা। তাবারীর নিজের ব্যাখ্যা: কিতাআন মুতাফাররিকা, ছড়ানো-ছিটানো টুকরো। সমর্থনে তিনি কাতাদার 'টুকরো' ব্যাখ্যাটি সনদসহ আনেন। বাগাভী ও মুয়াসসারও ঠিক এই দুটি শব্দই ব্যবহার করেন।"
+          },
+          {
+            "en": "As-Sa'di reads it the other way. For him kisaf is that wide cloud made sahaban thakhinan qad tubbiqa ba'duhu fawqa ba'd, a thick cloud, part of it laid in layers over part. So the commentators divide between broken, scattered pieces and a mass stacked and heavy. Ibn Kathir sets pieces and piled up side by side without ruling, and this page keeps the difference as he leaves it. What both pictures share is a cloud changed from what the wind first raised.",
+            "bn": "সা'দী পড়েন উল্টো দিক থেকে। তাঁর মতে কিসাফ মানে সেই বিস্তৃত মেঘকে বানানো সাহাবান সাখীনান কাদ তুব্বিকা বা'দুহু ফাওকা বা'দ: পুরু মেঘ, যার এক অংশ আরেক অংশের উপর থরে থরে সাজানো। তাফসীরকারেরা তাই দুই ভাগে: একদিকে ভাঙা, ছড়ানো টুকরো, অন্যদিকে ভারী, স্তূপ করা মেঘের রাশি। ইবন কাসীর 'টুকরো' আর 'স্তূপ' পাশাপাশি রাখেন, কোনোটির পক্ষে রায় দেন না। এ লেখাও মতভেদটা সেভাবেই রেখে দেয়। দুই ছবিতেই মিল একটা জায়গায়: বাতাস প্রথমে যে মেঘ তুলেছিল, তা এখন বদলে গেছে।"
+          },
+          {
+            "en": "The next words show it ready to give: fa-tara al-wadqa yakhruju min khilalihi, and you see the rain coming out from within it. Mujahid, in at-Tabari, glosses al-wadq with one word, al-qatr, the drops. Other details of this clause are told elsewhere: at-Tabari brings again 'Ubayd ibn 'Umayr's report of four winds, given on 24:43, which also treats the gaps the drops fall through and the singular reading min khalalihi; 52:44 treats kisaf as a word.",
+            "bn": "আয়াতের পরের কথাই দেখায়, মেঘ এবার দেওয়ার জন্য তৈরি: ফাতারাল ওয়াদকা ইয়াখরুজু মিন খিলালিহী, আর আপনি দেখতে পান তার ভেতর থেকে বৃষ্টি বেরিয়ে আসছে। তাবারীর বর্ণনায় মুজাহিদ আল-ওয়াদকের অর্থ বলেন একটি শব্দে: আল-কাতর, ফোঁটা। এই বাক্যাংশের আরও কিছু দিক অন্য জায়গায় বলা হয়েছে, এখানে আবার বলা হলো না। চারটি বাতাস নিয়ে উবায়দ ইবন উমায়রের যে বর্ণনা, তাবারী এখানে তা আবার আনেন। সেটি আছে ২৪:৪৩ আয়াতের লেখায়। মেঘের যে ফাঁক দিয়ে ফোঁটা ঝরে, আর একবচনের কিরাআত মিন খালালিহী, সেগুলোও সেখানে আছে। কিসাফ শব্দটির আলোচনা আছে ৫২:৪৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom He Wills, and Where",
+          "bn": "কার ভাগে, কোন মাটিতে"
+        },
+        "p": [
+          {
+            "en": "Fa-idha asaba bihi man yasha'u min 'ibadihi: and when He makes it fall on whom He wills of His servants. Yasha'u has now come twice in the verse: first kayfa yasha'u, however He wills, about the cloud's shape, and now man yasha'u, whom He wills, about where its water lands. At-Tabari's paraphrase turns on a verb of direction: when He turns, sarafa, that rain to the land of whomever He wills to turn it to, and where the verse says His servants he writes khalqihi, His creation. The Muyassar uses another verb: when Allah drives it, saqahu, to His servants.",
+            "bn": "ফাইযা আসাবা বিহী মান ইয়াশাউ মিন ইবাদিহী: আর যখন তিনি তা পৌঁছে দেন তাঁর বান্দাদের মধ্যে যাদের কাছে চান। এক আয়াতে ইয়াশা এল দুবার। প্রথমবার কাইফা ইয়াশা, যেভাবে চান: মেঘের আকার নিয়ে। এবার মান ইয়াশা, যাকে চান: পানি কোথায় নামবে তা নিয়ে। তাবারীর ব্যাখ্যা দাঁড়িয়ে আছে দিক ফেরানোর একটি ক্রিয়ার উপর: যখন তিনি সেই বৃষ্টিকে ফিরিয়ে দেন, সারাফা, যার ভূমির দিকে ফেরাতে চান সেদিকে। আয়াত যেখানে বলে তাঁর বান্দারা, তাবারী সেখানে লেখেন খালকিহী, তাঁর সৃষ্টি। মুয়াসসার আনে আরেকটি ক্রিয়া: আল্লাহ যখন তা হাঁকিয়ে নেন, সাকাহু, তাঁর বান্দাদের দিকে।"
+          },
+          {
+            "en": "Al-Baghawi had already put the same choice into the spreading: a cloud stretched over whom He wills. The verse comes back to it at the end. Rain does not fall on every field a cloud passes over. One valley is soaked while the next one waits, and the verse gives the difference to His will without stating a reason; the commentators fetched here do not supply one either. It would go beyond them, and beyond the verse, to read a dry season as a verdict on the people who live through it.",
+            "bn": "বাগাভী এই বাছাইয়ের কথা আগেই এনেছিলেন ছড়িয়ে দেওয়ার প্রসঙ্গে: মেঘ বিছানো হয় তাদের উপর, যাদের উপর তিনি চান। আয়াত শেষের দিকে আবার সেখানে ফেরে। মেঘ যে মাঠের উপর দিয়েই যাক, সব মাঠে বৃষ্টি পড়ে না। একটি উপত্যকা ভিজে যায়, পাশেরটা তখনো অপেক্ষায়। এই তফাতকে আয়াত তাঁর ইচ্ছার উপর ছেড়ে দেয়, কারণ বলে না। এখানে পড়া তাফসীরগুলোও কোনো কারণ দেয় না। তাই খরার কোনো মৌসুমকে সেখানকার মানুষের বিরুদ্ধে রায় বলে পড়লে তাফসীরকারদের ছাড়িয়ে যাওয়া হবে, আয়াতকেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good News as It Lands",
+          "bn": "নামতেই সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "Idha hum yastabshirun: there they are, rejoicing. The verse leaves no gap between the rain's arrival and the gladness; the English rendering of the verse marks it with immediately, and the English abridgement of Ibn Kathir with lo. Yastabshirun shares its root, b-sh-r, with mubashshirat in 30:46, where the winds are sent bringing glad tidings. There the news travels ahead of the rain; here people take it in as the rain lands. As-Sa'di reads the verb as news passed between people: yubashshiru ba'duhum ba'dan bi-nuzulihi, they give one another the good news of its coming down.",
+            "bn": "ইযা হুম ইয়াসতাবশিরূন: অমনি তারা আনন্দে ভরে ওঠে। বৃষ্টি পৌঁছানো আর খুশি হওয়ার মাঝে আয়াত কোনো ফাঁক রাখে না। আয়াতের ইংরেজি অনুবাদে এখানে 'তৎক্ষণাৎ' অর্থের শব্দ বসেছে, ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে বসেছে বিস্ময়ের 'দেখো'। ইয়াসতাবশিরূন আর ৩০:৪৬ আয়াতের মুবাশশিরাত এসেছে একই ধাতু ব-শ-র থেকে। সেখানে বাতাস পাঠানো হয় সুসংবাদ নিয়ে, খবর ছোটে বৃষ্টির আগে আগে। এখানে বৃষ্টি নামার সঙ্গে সঙ্গে মানুষ সে খবর বুকে টেনে নেয়। সা'দী ক্রিয়াটিকে পড়েন মানুষের মুখে মুখে ছড়ানো খবর হিসেবে: ইউবাশশিরু বা'দুহুম বা'দান বিনুযূলিহী, বৃষ্টি নামার সুসংবাদ একজন আরেকজনকে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di both give the gladness a cause, and it is the same cause: need. Ibn Kathir: li-hajatihim ilayhi, because of their need for it, they rejoice at its coming down on them and its reaching them. As-Sa'di: because of the severity of their need and their necessity, darura, for it. At-Tabari and the Muyassar name what they are glad of: that it was turned to them, bi-annahu surifa dhalika ilayhim. None of them faults the joy; they record it as the natural answer of people in need.",
+            "bn": "ইবন কাসীর ও সা'দী দুজনেই এই খুশির একটা কারণ দেখান, আর কারণটা একই: প্রয়োজন। ইবন কাসীর বলেন, লিহাজাতিহিম ইলাইহি: বৃষ্টির প্রতি প্রয়োজনের কারণেই বৃষ্টি তাদের উপর নামায় আর তাদের কাছে পৌঁছানোয় তারা খুশি হয়। সা'দী বলেন, বৃষ্টির প্রতি তাদের তীব্র প্রয়োজন আর ঠেকা, দারূরা, থেকেই এই খুশি। তাবারী আর মুয়াসসার বলে দেন খুশিটা কী নিয়ে: বৃষ্টি যে তাদের দিকেই ফেরানো হয়েছে, বিআন্নাহু সুরিফা যালিকা ইলাইহিম। তাঁদের কেউ এই আনন্দকে দোষ দেন না। প্রয়োজনে থাকা মানুষের স্বাভাবিক সাড়া হিসেবেই তাঁরা একে তুলে ধরেন।"
+          },
+          {
+            "en": "The next verse gives the measure: though before it was sent down on them, before that, they had been in despair (30:49). Ibn Kathir, commenting on the group from 30:48 to 30:51, says the rain came at the time of their greatest need, after they had begun to despair. The gladness is as deep as the despair was long. Then 30:50 turns the eye to the traces of that mercy, and 30:51 asks whether the joy will last; those belong to their own verses.",
+            "bn": "পরের আয়াতই মাপকাঠি দেয়: যদিও এর আগে, তাদের উপর বৃষ্টি নামার আগে, তারা ছিল একেবারে হতাশ (৩০:৪৯)। ৩০:৪৮ থেকে ৩০:৫১ আয়াতের দলটির আলোচনায় ইবন কাসীর বলেন, বৃষ্টি এসেছিল তাদের সবচেয়ে বড় প্রয়োজনের সময়ে, যখন তারা আশা ছাড়তে শুরু করেছিল। হতাশা যত দীর্ঘ ছিল, খুশিও তত গভীর। এরপর ৩০:৫০ চোখ ফেরায় সেই রহমতের চিহ্নের দিকে, আর ৩০:৫১ প্রশ্ন তোলে এই আনন্দ টিকবে কি না। সে কথা যার যার আয়াতের জন্য তোলা থাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Causes Kept, Credit Given",
+          "bn": "কারণ থাকে, কৃতিত্ব তাঁর"
+        },
+        "p": [
+          {
+            "en": "What does this verse ask of someone who reads weather maps? It does not take the winds' work from them: tuthiru is their verb. Ibn Kathir does not take the sea out of the picture; he names it, then adds, or whatever Allah wills. The causes stay in place. But the sentence begins with Allahu, and every verb that settles the outcome, the spreading, the breaking, the sending to whom, is His. A forecast can say where the cloud is likely to go. The verse says who sends it there.",
+            "bn": "যিনি আবহাওয়ার মানচিত্র পড়েন, তাঁর কাছে এ আয়াত কী চায়? বাতাসের কাজ আয়াত বাতাসের কাছ থেকে কেড়ে নেয় না: তুসীরু বাতাসেরই ক্রিয়া। ইবন কাসীরও ছবি থেকে সাগরকে সরিয়ে দেন না। তিনি সাগরের নাম নেন, তারপর যোগ করেন: নয়তো আল্লাহ যেখান থেকে চান। কারণগুলো নিজ জায়গায় থাকে। কিন্তু বাক্য শুরু হয় আল্লাহু দিয়ে। আর ফল যে ক্রিয়াগুলো ঠিক করে দেয়, ছড়ানো, টুকরো করা, কার কাছে পাঠানো হবে, সবই তাঁর। পূর্বাভাস বলতে পারে মেঘ সম্ভবত কোন দিকে যাবে। আয়াত বলে, কে তাকে সেদিকে পাঠান।"
+          },
+          {
+            "en": "Then the joy. The verse records the gladness of those who receive the rain without a word of blame, and the commentators read it as the answer of need. What the verse leaves open is where that gladness points: at the cloud, at the season, or at the One the verse named first. Being glad of rain is no fault. The verses that follow test whether the gladness reaches the Giver; this verse sets the scene in which it can.",
+            "bn": "তারপর আনন্দের কথা। বৃষ্টি যারা পায়, তাদের খুশির কথা আয়াত বলে দোষের একটি শব্দও উচ্চারণ না করে। তাফসীরকারেরাও একে প্রয়োজনের সাড়া হিসেবেই পড়েন। আয়াত যে প্রশ্নটা খোলা রাখে তা হলো, খুশিটা কোন দিকে মুখ করে আছে: মেঘের দিকে, মৌসুমের দিকে, নাকি তাঁর দিকে, যাঁর নাম আয়াত সবার আগে নিয়েছে। বৃষ্টিতে খুশি হওয়া দোষের কিছু নয়। খুশিটা দাতার কাছে পৌঁছায় কি না, পরের আয়াতগুলো তা যাচাই করে। এ আয়াত কেবল সেই মঞ্চটা সাজিয়ে দেয়।"
+          },
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith to it, so this page quotes none. What is left is a habit anyone can keep. When rain comes after a long dry spell, or any relief after a long wait, trace back along the chain the verse lays out: wind, cloud, spreading, breaking, falling, reaching. At its head stands the Name with which the verse began, Allahu alladhi yursilu ar-riyah, and the thanks belongs there.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এ লেখাতেও কোনো হাদীস উদ্ধৃত হলো না। যা থাকে তা একটা অভ্যাস, যে কেউ যা ধরে রাখতে পারেন। দীর্ঘ খরার পর বৃষ্টি এলে, কিংবা দীর্ঘ অপেক্ষার পর যেকোনো স্বস্তি এলে, আয়াতের সাজানো শিকল ধরে পেছনে হাঁটুন: বাতাস, মেঘ, ছড়িয়ে পড়া, টুকরো হওয়া, ঝরে পড়া, পৌঁছে যাওয়া। শিকলের মাথায় সেই নাম, যা দিয়ে আয়াত শুরু হয়েছিল, আল্লাহুল্লাযী ইউরসিলুর রিয়াহ। শোকরটা সেখানেই প্রাপ্য।"
+          }
+        ]
+      }
+    ]
+  },
   "30:50": {
     "sections": [
       {

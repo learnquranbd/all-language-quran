@@ -51331,6 +51331,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let ease bring thanks rather than insolence, and let hardship bring hope rather than despair, since both seasons come from the same Lord.",
     "lessonBn": "সুখের দিন যেন অহংকার নয়, শুকরিয়া আনে। কষ্টের দিন যেন হতাশা নয়, আশা আনে। দুই মৌসুমই আসে একই রবের কাছ থেকে।"
+  },
+  "30:48": {
+    "reflectionEn": "Watch the sky over a dry country. Wind comes first, then cloud you never saw forming, then a grey sheet stretched across the horizon, then the first drops. The verse walks through every step and names, before any of them, the One who does each. It adds that the rain falls on whom He wills: one town is soaked while the next still waits. When it reaches people they are glad at once, as glad as they were in need. The verse does not fault that joy. It leaves a question about where the joy points. When what I have waited for finally arrives, do I see only the cloud, or the One who spread it across the sky?",
+    "reflectionBn": "খরার দেশে আকাশের দিকে একবার তাকিয়ে দেখুন। প্রথমে আসে বাতাস। তারপর মেঘ, কখন জমল টেরও পাননি। তারপর দিগন্তজুড়ে ছাই রঙের চাদর, তারপর প্রথম ফোঁটা। আয়াতটি প্রতিটি ধাপ এক এক করে দেখায়, আর সবকিছুর আগে তাঁর নাম নেয়, যিনি প্রতিটি ধাপ ঘটান। সঙ্গে জানিয়ে দেয়, বৃষ্টি পড়ে তাঁর ইচ্ছামতো বান্দাদের উপর। এক গ্রাম ভিজে যায়, পাশের গ্রাম তখনো অপেক্ষায়। বৃষ্টি যাদের কাছে পৌঁছায়, তারা সঙ্গে সঙ্গে খুশি হয়ে ওঠে। যত বেশি দরকার ছিল, খুশিও তত বেশি। আয়াত এই খুশিকে দোষ দেয় না। শুধু একটা প্রশ্ন রেখে যায়: খুশিটা কোন দিকে মুখ করে আছে? যার জন্য এত দিন অপেক্ষা করেছি, তা যখন অবশেষে আসে, আমি কি শুধু মেঘটাই দেখি, নাকি তাঁকেও দেখি, যিনি মেঘটাকে আকাশে বিছিয়ে দিলেন?",
+    "pointsEn": [
+      "The last time something I had long waited for finally came, whom did I thank first, and how soon?",
+      "When a good thing reaches my neighbour and not yet me, can I be glad for them while I keep waiting?",
+      "Which part of my life do I explain fully by its causes, without ever naming the One who sends them?",
+      "Was my gladness at my last relief as large as my need had been, and do I still remember that need now?"
+    ],
+    "pointsBn": [
+      "অনেক দিনের অপেক্ষার জিনিসটা শেষবার যখন হাতে এল, সবার আগে কাকে ধন্যবাদ দিয়েছিলাম, আর কত তাড়াতাড়ি?",
+      "কোনো কল্যাণ যখন প্রতিবেশীর ঘরে পৌঁছায় অথচ আমার ঘরে এখনো পৌঁছায়নি, তখন নিজে অপেক্ষায় থেকেও কি তার জন্য খুশি হতে পারি?",
+      "জীবনের কোন ব্যাপারটা আমি শুধু কার্যকারণ দিয়েই পুরোপুরি ব্যাখ্যা করে ফেলি, অথচ কারণগুলো যিনি পাঠান তাঁর নাম একবারও নিই না?",
+      "শেষবার যে স্বস্তি পেলাম, তাতে আমার খুশি কি প্রয়োজনের সমান বড় ছিল? আর সেই প্রয়োজনের কথা কি এখনো মনে রেখেছি?"
+    ],
+    "lessonEn": "Every step from wind to rain is His work, and He chooses where it falls; when relief reaches you, let your gladness turn to the One who sent it.",
+    "lessonBn": "বাতাস থেকে বৃষ্টি পর্যন্ত প্রতিটি ধাপ তাঁরই কাজ, কোথায় পড়বে তা-ও তিনিই ঠিক করেন। স্বস্তি যখন আপনার কাছে পৌঁছায়, আপনার খুশিকে ফিরিয়ে দিন তাঁর দিকে, যিনি তা পাঠিয়েছেন।"
   }
 };
 
