@@ -6659,6 +6659,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:88": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nineteen Words, One Dare",
+          "bn": "উনিশ শব্দের এক আহ্বান"
+        },
+        "p": [
+          {
+            "en": "Qul la-in ijtama'ati al-insu wa al-jinnu: say, if mankind and the jinn gathered to bring the like of this Qur'an, they would not bring its like, even if they were helpers to each other. Nineteen Arabic words carry the whole of it. The Muyassar restates it in a single line: if men and jinn agreed on trying to bring the like of this Qur'an, which it calls al-mu'jiz, the Book that defeats imitation, they would not be able to, even if they cooperated and backed each other.",
+            "bn": "কুল লাইনিজতামাআতিল ইনসু ওয়াল জিন্নু: বলুন, এ কুরআনের মতো কিছু আনতে যদি মানুষ আর জিন একত্র হয়, তবু তারা এর মতো আনতে পারবে না, পরস্পর পরস্পরের সাহায্যকারী হলেও। পুরো কথাটা ধরা আছে আরবি উনিশটি শব্দে। মুয়াসসার একে এক বাক্যে খুলে বলে: এ কুরআনের মতো কিছু আনার চেষ্টায় মানুষ ও জিন একমত হলেও তারা পারবে না, পরস্পরকে সহযোগিতা আর মদদ দিলেও না। কুরআনকে সেখানে বলা হয়েছে আল-মু'জিয, অর্থাৎ যার অনুকরণে সবাই অক্ষম।"
+          },
+          {
+            "en": "The verse sits in a tight run. In 17:85 the Prophet ﷺ is asked about the ruh and told to say that it belongs to his Lord's command. 17:86 and 17:87 follow: had Allah willed, He could take away what He revealed, and it stays only as a mercy from his Lord. Then comes this challenge, and after it 17:89, on every kind of example set out in this Qur'an, while most people refused. From 17:90 the deniers list their demands for springs, gardens and a book from the sky.",
+            "bn": "আয়াতটি একটি ঘন ধারাবাহিকতার মধ্যে বসানো। ১৭:৮৫ আয়াতে নবী ﷺ-কে রূহ সম্পর্কে প্রশ্ন করা হয়, আর তাঁকে বলতে বলা হয় যে রূহ তাঁর রবের আদেশের অন্তর্ভুক্ত। এরপর ১৭:৮৬ ও ১৭:৮৭: আল্লাহ চাইলে যা ওহি করেছেন তা তুলে নিতে পারতেন, তাঁর রবের রহমত বলেই তা রয়ে গেছে। তারপর এই চ্যালেঞ্জ। এর পরে ১৭:৮৯, যেখানে বলা হয়েছে এ কুরআনে সব ধরনের দৃষ্টান্ত নানাভাবে তুলে ধরা হয়েছে, তবু অধিকাংশ মানুষ অস্বীকারই করেছে। ১৭:৯০ থেকে আসে অস্বীকারকারীদের দাবির তালিকা: ঝর্ণা, বাগান, আকাশ থেকে নামানো কিতাব।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the placement as pointed. The deniers, it says, were trying to test whether a prophet was true by asking all sorts of questions, the one about the ruh among them. That was digging into needless issues. Why would they not look into the Qur'an as it is? It notes that the subject of this verse appears in some other verses too, and suggests the repetition here shows how futile their method was: the proof they wanted was already in front of them.",
+            "bn": "মাআরিফুল কুরআন এই বিন্যাসে একটি ইঙ্গিত দেখে। তার ভাষ্যে, অস্বীকারকারীরা নানা রকম প্রশ্ন করে যাচাই করতে চাইছিল নবী সত্য কি না, রূহের প্রশ্ন তারই একটি। এ ছিল অপ্রয়োজনীয় বিষয় খুঁড়ে বেড়ানো। কুরআন যেমন আছে, তেমনভাবে তারা সেটির দিকে তাকাল না কেন? মাআরিফ জানায়, এ বিষয়টি কুরআনের আরও কিছু আয়াতে এসেছে। তার ধারণা, এখানে কথাটির পুনরাবৃত্তি তাদের পদ্ধতির অসারতা দেখানোর জন্য। যে প্রমাণ তারা খুঁজছিল, তা আগে থেকেই তাদের সামনে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Claimed They Could Match It?",
+          "bn": "কারা বলেছিল, আমরাও পারি?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by naming who is being answered: say, O Muhammad, to those who said to you, we will bring the like of this Qur'an. They will never bring its like, he adds, even with each other's help. Al-Qurtubi and al-Baghawi give an occasion in almost the same words: the verse came down when the disbelievers said, if we wished we could say the like of this, and Allah gave them the lie. Neither of them names the speakers beyond al-kuffar, the disbelievers.",
+            "bn": "তাবারী শুরুতেই জানিয়ে দেন জবাবটা কাদের উদ্দেশে: হে মুহাম্মাদ, যারা আপনাকে বলেছে আমরাও এ কুরআনের মতো কিছু এনে দেব, তাদের বলুন। তিনি যোগ করেন, পরস্পরের সাহায্য নিলেও তারা কখনোই এর মতো আনতে পারবে না। কুরতুবী ও বাগাভী প্রায় একই ভাষায় নাযিলের প্রেক্ষাপট দেন। কাফিররা বলেছিল, আমরা চাইলে এমন কথা আমরাও বলতে পারতাম। তখন আয়াতটি নাযিল হয়, আর আল্লাহ তাদের মিথ্যাবাদী সাব্যস্ত করেন। আল-কুফফার, অর্থাৎ কাফিররা, এর বেশি পরিচয় দুজনের কেউই দেন না।"
+          },
+          {
+            "en": "At-Tabari then adds a second account, introduced with dhukira, it is mentioned: that the verse came down because of some Jews who argued with the Prophet ﷺ about the Qur'an and asked him for another sign. He gives it with a chain through Muhammad ibn Ishaq, then Muhammad ibn Abi Muhammad, then Sa'id ibn Jubayr or 'Ikrimah, the narrator unsure which, from Ibn 'Abbas. Its gist is their complaint that the Qur'an was not ordered as the Torah is, and their threat to bring its like. No tafsir here grades the report.",
+            "bn": "এরপর তাবারী আরেকটি বর্ণনা আনেন, শুরু করেন যুকিরা শব্দ দিয়ে, অর্থাৎ উল্লেখ করা হয়ে থাকে। সে বর্ণনায় আছে, কয়েকজন ইহুদি কুরআন নিয়ে নবী ﷺ-এর সঙ্গে বিতর্ক করে আর ভিন্ন কোনো নিদর্শন দাবি করে, তখন আয়াতটি নাযিল হয়। তিনি এটি সনদসহ আনেন মুহাম্মাদ ইবন ইসহাক, তারপর মুহাম্মাদ ইবন আবী মুহাম্মাদ, তারপর সাঈদ ইবন জুবাইর অথবা ইকরিমা হয়ে ইবন আব্বাস (রাঃ) থেকে। দুজনের কে, বর্ণনাকারী নিজেই নিশ্চিত নন। মূল কথা হলো তাদের আপত্তি যে কুরআন তাওরাতের মতো সুবিন্যস্ত নয়, আর এর মতো কিছু এনে দেওয়ার হুমকি। এখানকার কোনো তাফসীর বর্ণনাটির মান নির্ধারণ করে না।"
+          },
+          {
+            "en": "Ibn Kathir relays the same report from Ibn Ishaq in a shorter form, then objects: fi hadha nazar, this is open to question. The surah is Makkan, he says, its whole context is with Quraysh, and the Jews met the Prophet ﷺ only in Madina. He closes with Allah knows best. So the commentaries hold two accounts: the boast of the disbelievers in al-Qurtubi and al-Baghawi, and the Jewish party in the report at-Tabari carries, which Ibn Kathir doubts. The tafsirs leave it there, and so does this article.",
+            "bn": "ইবন কাসীর ইবন ইসহাক থেকে একই বর্ণনা সংক্ষেপে আনেন, তারপর আপত্তি তোলেন: ফী হাযা নাযার, এ কথায় প্রশ্ন আছে। তাঁর যুক্তি, সূরাটি মাক্কী, এর পুরো প্রসঙ্গ কুরাইশকে ঘিরে, আর ইহুদিদের সঙ্গে নবী ﷺ-এর দেখা হয়েছে কেবল মদীনায়। শেষে বলেন, আল্লাহই ভালো জানেন। তাহলে তাফসীরগুলোতে দুটি বিবরণ পাওয়া গেল। কুরতুবী ও বাগাভীর বিবরণে কাফিরদের দম্ভোক্তি। তাবারীর আনা বর্ণনায় ইহুদিদের একটি দল, যে বর্ণনায় ইবন কাসীর সন্দেহ পোষণ করেন। তাফসীরকারেরা বিষয়টি এখানেই রেখে দিয়েছেন, এ লেখাও তাই করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Helpers Line Up",
+          "bn": "সাহায্যকারীরা যখন সারি বাঁধে"
+        },
+        "p": [
+          {
+            "en": "The last word of the verse is zahir, a backer. Ibn Jurayj, in at-Tabari, glosses it as mu'in, a helper, and restates the verse: even if the jinn came forth and men helped them, so that they banded together, they would not bring the like of this Qur'an. Al-Baghawi gives 'awn and muzahir, aid and backer. Al-Qurtubi gives 'awn and nasir, aid and supporter, and adds a picture from Arab life: the way poets help each other over a line of verse until they set it right.",
+            "bn": "আয়াতের শেষ শব্দ যাহীর, অর্থাৎ পৃষ্ঠপোষক। তাবারীর তাফসীরে ইবন জুরাইজ এর অর্থ করেন মুঈন, সাহায্যকারী। আয়াতটি তিনি নিজের ভাষায় বলেন এভাবে: জিনেরা যদি ময়দানে নামে আর মানুষ তাদের সাহায্য করে, সবাই মিলে জোট বাঁধে, তবু এ কুরআনের মতো কিছু আনতে পারবে না। বাগাভীর ব্যাখ্যায় শব্দটির মানে আওন ও মুযাহির, সহায়তা ও পৃষ্ঠবল। কুরতুবী বলেন আওন ও নাসীর, সহায়তা ও সমর্থক। সঙ্গে আরব জীবনের একটা ছবিও দেন: কবিরা যেমন কবিতার কোনো চরণ নিয়ে একে অপরকে সাহায্য করে সেটাকে দাঁড় করায়।"
+          },
+          {
+            "en": "Ibn Kathir dwells on the totality. Were mankind and the jinn all of them to gather and agree to bring the like of what Allah sent down to His Messenger, they could neither bear it nor manage it, even if they cooperated, assisted and joined forces. He piles the three verbs ta'awanu, tasa'adu and tazafaru on top of each other, then states the conclusion flatly: this is a matter that cannot be done. The abridged English Ibn Kathir keeps the same sentence: something which is impossible.",
+            "bn": "ইবন কাসীর জোর দেন সমগ্রতার উপর। সব মানুষ আর সব জিন যদি জড়ো হয়ে একমত হয় যে আল্লাহ তাঁর রাসূলের উপর যা নাযিল করেছেন তার মতো কিছু আনবে, তবু তারা তা বইতে পারবে না, পারার সামর্থ্যও পাবে না। পরস্পর সহযোগিতা করলেও না, সাহায্য করলেও না, জোট বাঁধলেও না। তাআওয়ানূ, তাসাআদূ, তাযাফারূ, তিনটি ক্রিয়া তিনি পাশাপাশি সাজান। তারপর সোজা রায় দেন: এ এমন কাজ, যা কারও সাধ্যে নেই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা আছে: এটি অসম্ভব।"
+          },
+          {
+            "en": "A note on grammar, since both at-Tabari and al-Qurtubi stop on it. La ya'tuna, they will not bring, is in the raised form because it answers the la-in at the start of the verse; la-in works like an oath, and an oath answered with la takes the raised verb. At-Tabari adds that the Arabs sometimes put such an answer in the jussive, and cites a verse of al-A'sha. Al-Qurtubi says the same, that it may be jussive if read as a condition, and quotes a line of another poet.",
+            "bn": "ব্যাকরণের একটি কথা, কারণ তাবারী ও কুরতুবী দুজনেই এখানে থেমেছেন। লা ইয়া'তূনা, অর্থাৎ তারা আনতে পারবে না, ক্রিয়াটি মারফূ রূপে এসেছে, কারণ এটি আয়াতের শুরুর লাইন-এর জবাব। লাইন কসমের মতো কাজ করে, আর লা দিয়ে কসমের জবাব দিলে ক্রিয়া মারফূ হয়। তাবারী জানান, আরবরা কখনো কখনো এমন জবাবকে মাজযূম রূপেও আনে, আর প্রমাণ হিসেবে আ'শার একটি কবিতা উদ্ধৃত করেন। কুরতুবীও একই কথা বলেন, শর্ত অর্থে ধরলে মাজযূম হতে পারে। তিনি অন্য এক কবির একটি চরণ উদ্ধৃত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes It Unmatched",
+          "bn": "কিসে এ কিতাব অতুলনীয়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi names where the inimitability lies. The Qur'an, he writes, is mu'jiz in its nazm and ta'lif, its arrangement and composition, and in its telling of the unseen, and it is speech at the highest rank of eloquence. The Muyassar, as seen, simply calls it al-mu'jiz. Al-Qurtubi does not reopen the subject under this verse at all. He notes that the discussion of the Qur'an's inimitability has already been given at the beginning of his book, and moves on to the grammar.",
+            "bn": "অক্ষমতাটা ঠিক কোথায়, বাগাভী তা চিহ্নিত করেন। তাঁর ভাষায়, কুরআন অনন্য তার নাযম ও তা'লীফে, অর্থাৎ বিন্যাসে আর গাঁথুনিতে। অনন্য গায়বের সংবাদ দেওয়ায়ও। আর এর কথা অলংকারের সর্বোচ্চ স্তরের। মুয়াসসার, আগেই দেখা গেছে, একে শুধু বলে আল-মু'জিয। কুরতুবী এ আয়াতের অধীনে বিষয়টি নতুন করে খোলেন না। তিনি জানিয়ে দেন, কুরআনের ই'জায নিয়ে আলোচনা তাঁর গ্রন্থের শুরুতেই হয়ে গেছে, তারপর চলে যান ব্যাকরণে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the verse beside the challenge as it appears elsewhere. There, it says, the argument runs: if you take the Qur'an to be the word of a man, then you too are human, so why not come up with its like? This verse, in its reading, widens the field: not humankind alone, but jinn joined with them, and in Ma'arif's words, all combined together will still be unable to produce one surah, or even one verse, like the Qur'an.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে পাশাপাশি রাখে অন্য জায়গায় আসা একই চ্যালেঞ্জের সঙ্গে। তার ভাষ্যে, সেখানে যুক্তিটা এমন: কুরআনকে যদি কোনো মানুষের কথা মনে করো, তবে তোমরাও তো মানুষ, এর মতো কিছু আনছ না কেন? মাআরিফের পাঠে এ আয়াত মাঠটা আরও বড় করে দেয়। শুধু মানুষ নয়, জিনদেরও সঙ্গে নাও। মাআরিফের ভাষায়, সবাই মিলেও কুরআনের মতো একটি সূরা, এমনকি একটি আয়াতও আনতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Masters of Speech Who Stayed Silent",
+          "bn": "ভাষার ওস্তাদদের নীরবতা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di calls the verse dalil qati' and burhan sati', a decisive proof and a shining evidence, for the truth of what the Messenger brought. Allah challenged mankind and the jinn to bring its like, foretold that they would not, and said that even all of them cooperating could not. Then, he writes, it happened just as Allah had foretold. The foretelling is part of his proof: the outcome was named in the challenge itself, before the deniers had answered.",
+            "bn": "সা'দী আয়াতটিকে বলেন দালীলুন কাতি' ও বুরহানুন সাতি', অকাট্য দলিল আর উজ্জ্বল প্রমাণ। রাসূল যা নিয়ে এসেছেন, তা যে সত্য, এ তারই প্রমাণ। আল্লাহ মানুষ ও জিনকে এর মতো কিছু আনার চ্যালেঞ্জ দিলেন। আগেই জানিয়ে দিলেন যে তারা পারবে না, সবাই মিলে সহযোগিতা করলেও না। সা'দী লেখেন, তারপর ঠিক তা-ই ঘটল, যেমনটি আল্লাহ বলেছিলেন। তাঁর প্রমাণে আগাম এই সংবাদটাও একটা অংশ। অস্বীকারকারীরা জবাব দেওয়ার আগেই চ্যালেঞ্জের ভেতরে ফলাফল জানিয়ে দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "His reasoning turns on motive and means. The enemies who denied the Prophet ﷺ had every reason to refute what he brought, by any route at all, and they were ahl al-lisan wa al-fasaha, the masters of the language and its eloquence. Had they had the slightest capacity for it, he says, they would have done it. So it became known that they yielded completely, willingly and unwillingly, and were unable to answer it. Their silence, given their skill and their hostility, is itself the evidence.",
+            "bn": "তাঁর যুক্তি দাঁড়িয়ে আছে দুটি জিনিসের উপর: তাগিদ আর সামর্থ্য। নবী ﷺ-কে যারা অস্বীকার করত, যেকোনো উপায়ে তাঁর আনা বাণী খণ্ডন করার সব কারণই তাদের ছিল। আবার তারাই ছিল আহলুল লিসান ওয়াল ফাসাহা, ভাষা আর বাগ্মিতার আসল কারিগর। সা'দী বলেন, সামান্যতম যোগ্যতাও থাকলে তারা কাজটা করে দেখাত। এ থেকেই বোঝা গেল, ইচ্ছায় হোক বা অনিচ্ছায়, তারা পুরোপুরি হার মেনেছে, এর মোকাবিলায় অক্ষম থেকেছে। এত দক্ষতা আর এত শত্রুতার পরেও তাদের এই নীরবতাই প্রমাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Creature's Words, Creator's Speech",
+          "bn": "সৃষ্টির কথা, স্রষ্টার কালাম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the reason in a question: how could the speech of created beings resemble the speech of the Creator, Who has no peer, no likeness and no equal? As-Sa'di asks the same and fills it out. How could a creature made from dust, deficient in every respect, with no knowledge, power, will or speech except what his Lord gave him, contend with the speech of the Lord of the earth and the heavens, Who knows every hidden thing?",
+            "bn": "ইবন কাসীর কারণটা দেন একটি প্রশ্নের আকারে: সৃষ্টির কথা কীভাবে স্রষ্টার কালামের মতো হবে, যাঁর কোনো সমকক্ষ নেই, কোনো উপমা নেই, কোনো সমতুল্য নেই? সা'দীও একই প্রশ্ন করেন, তবে আরও খুলে। মাটি থেকে বানানো সৃষ্টি, সব দিক থেকে যে অপূর্ণ, যার জ্ঞান, শক্তি, ইচ্ছা বা কথা বলার ক্ষমতা কিছুই নেই তার রবের দান ছাড়া, সে কীভাবে আসমান-জমিনের রবের কালামের মোকাবিলা করবে? তিনি তো সব গোপন বিষয় জানেন।"
+          },
+          {
+            "en": "As-Sa'di then borrows the image of the sea as ink. If the sea were ink, with seven more seas behind it, and every tree were a pen, the ink would run dry and the pens wear out before the words of Allah ran out. His conclusion: no creature is like Allah in His attributes, and His speech is among His attributes, so none is like Him in it either. Laysa ka-mithlihi shay', there is nothing like Him, in His essence, names, attributes and acts.",
+            "bn": "এরপর সা'দী সাগরকে কালি বানানোর উপমা টানেন। সাগর যদি কালি হয়, তার পেছনে আরও সাতটি সাগর, আর সব গাছ যদি কলম হয়, তবু কালি ফুরিয়ে যাবে, কলম ক্ষয়ে যাবে, আল্লাহর কালিমাত ফুরাবে না। তাঁর সিদ্ধান্ত: আল্লাহর গুণাবলিতে কোনো সৃষ্টি তাঁর মতো নয়। আর কালাম তাঁর গুণাবলিরই অন্তর্ভুক্ত, তাই এতেও কেউ তাঁর মতো নয়। লাইসা কামিসলিহী শাই', তাঁর মতো কিছুই নেই, না সত্তায়, না নামে, না গুণে, না কাজে।"
+          },
+          {
+            "en": "Al-Baghawi carries the point into a statement of creed. The Qur'an does not resemble the speech of creatures, he writes, because it is ghayr makhluq, not created; had it been created, they would have brought its like. That is his own step, stated in his terms. Ibn Kathir and as-Sa'di reach the same gap between the two kinds of speech through the matchlessness of the Speaker. As-Sa'di ends by censuring whoever confuses the Creator's speech with a creature's and claims the Prophet ﷺ invented it.",
+            "bn": "বাগাভী কথাটিকে আকীদার একটি বক্তব্যে নিয়ে যান। তাঁর ভাষায়, কুরআন সৃষ্টির কথার মতো নয়, কারণ তা গাইরু মাখলূক, সৃষ্ট নয়। সৃষ্ট হলে তারা এর মতো এনে দিত। এ পদক্ষেপ বাগাভীর নিজের, তাঁর নিজের ভাষায় বলা। ইবন কাসীর ও সা'দী দুই কালামের এই ব্যবধানে পৌঁছান বক্তার অতুলনীয়তা থেকে। সা'দী শেষ করেন কঠোর ভাষায়। যে স্রষ্টার কালামকে সৃষ্টির কথার সঙ্গে গুলিয়ে ফেলে আর দাবি করে যে নবী ﷺ এটি নিজে বানিয়েছেন, তার প্রতি তিনি নিন্দা জানান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Sources Leave Open",
+          "bn": "উৎস যা খোলা রাখে"
+        },
+        "p": [
+          {
+            "en": "No hadith with a collector's grading is attached to this verse in the tafsirs read for it. The only narration in them is the Ibn Ishaq report above, which also carries words attributed to the Prophet ﷺ in his exchange with the Jewish party. It comes with no grading, and Ibn Kathir doubts that it fits a Makkan surah, so it is mentioned here and not quoted. Ma'arif says the same challenge appears in other verses without naming them, and they stay unnamed here too.",
+            "bn": "এ আয়াতের জন্য পড়া তাফসীরগুলোতে সংকলকের মান নির্ধারণসহ কোনো হাদীস এর সঙ্গে যুক্ত নেই। সেখানে বর্ণনা বলতে কেবল ইবন ইসহাকের ওই রিওয়ায়াত, যাতে ইহুদি দলটির সঙ্গে কথোপকথনে নবী ﷺ-এর নামে কিছু কথাও আছে। বর্ণনাটির কোনো মান নির্ধারণ নেই, আর মাক্কী সূরার সঙ্গে তা খাপ খায় কি না, ইবন কাসীর সে নিয়ে সন্দিহান। তাই এখানে শুধু এর উল্লেখ রইল, উদ্ধৃতি নয়। মাআরিফ বলে, একই চ্যালেঞ্জ আরও কিছু আয়াতে এসেছে, তবে আয়াতগুলোর নাম দেয় না। এখানেও সেগুলোর নাম দেওয়া হলো না।"
+          },
+          {
+            "en": "The verse answers a stance the text describes: a boast that the Qur'an could be matched, made by Makkan deniers in one account and, in the disputed report, by a party of Jews. It describes what those men said at that time. It licenses nothing against any Jewish person or community living now, nor against any people today, nor against anyone who honestly doubts. What it offers is an argument to be weighed and a challenge left open, not a verdict to be carried against anyone.",
+            "bn": "আয়াতটি জবাব দেয় এমন এক অবস্থানের, যার বর্ণনা পাঠেই আছে। দাবিটা ছিল, কুরআনের সমান কিছু বানানো যায়। একটি বিবরণে দাবিদার মক্কার অস্বীকারকারীরা, আর বিতর্কিত বর্ণনাটিতে ইহুদিদের একটি দল। আয়াত বলে সে সময়ের সেই লোকদের কথা। বর্তমানের কোনো ইহুদি ব্যক্তি বা সম্প্রদায়, আজকের কোনো জাতি, কিংবা সৎ মনে সন্দেহ করা কোনো মানুষের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এ আয়াত দেয় ভেবে দেখার মতো একটি যুক্তি, খোলা রাখা একটি চ্যালেঞ্জ। কারও বিরুদ্ধে বয়ে বেড়ানোর রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Before Testing",
+          "bn": "যাচাইয়ের আগে পাঠ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif draws the conclusion in two steps. When the humans and jinn of the whole world cannot produce the least like of it, what doubt could remain that it is the Divine Word? And once that is plain, hardly any doubt remains that the Prophet ﷺ was a true messenger of Allah. The order fits its reading of the placement. The deniers kept testing the messenger with questions, while the message already in their hands settled the question of the messenger.",
+            "bn": "মাআরিফ সিদ্ধান্তে পৌঁছায় দুই ধাপে। গোটা দুনিয়ার মানুষ আর জিন যখন এর সামান্যতম সমতুল্যও আনতে পারে না, তখন এটি যে আল্লাহর কালাম, তাতে আর কী সন্দেহ থাকে? আর তা স্পষ্ট হয়ে গেলে নবী ﷺ যে আল্লাহর সত্য রাসূল, সে বিষয়েও সন্দেহের জায়গা প্রায় থাকে না। এই ক্রম আয়াতের অবস্থান নিয়ে মাআরিফের ব্যাখ্যার সঙ্গে মেলে। অস্বীকারকারীরা প্রশ্নের পর প্রশ্ন দিয়ে রাসূলকে যাচাই করছিল। অথচ যে বাণী আগে থেকেই তাদের হাতে, সেটিই রাসূলের সত্যতার ফয়সালা করে দিচ্ছিল।"
+          },
+          {
+            "en": "17:89 follows with a sober note: every kind of example has been set out in this Qur'an, and most people still refused. For a reader who already believes, the verse becomes a question about use. A Book that mankind and the jinn together could not match is easy to own and easy to leave closed. The believer's side of the challenge is to read it slowly, and let its arrangement, its reports of the unseen and the force of its speech, the very things al-Baghawi names, work on the heart.",
+            "bn": "এরপর ১৭:৮৯ আসে গম্ভীর এক কথা নিয়ে: এ কুরআনে সব রকমের দৃষ্টান্ত তুলে ধরা হয়েছে, তবু অধিকাংশ মানুষ অস্বীকারই করেছে। যে পাঠক আগে থেকেই ঈমান এনেছেন, তাঁর কাছে আয়াতটি হয়ে দাঁড়ায় ব্যবহারের প্রশ্ন। মানুষ আর জিন মিলেও যে কিতাবের সমান কিছু আনতে পারেনি, তা ঘরে রাখা সহজ, বন্ধ করে রাখাও সহজ। মুমিনের দিক থেকে এ চ্যালেঞ্জের জবাব হলো ধীরে ধীরে পড়া। বাগাভী যেসব দিকের কথা বলেছেন, এর বিন্যাস, গায়বের সংবাদ আর কালামের শক্তি, সেগুলোকে অন্তরে কাজ করতে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "17:90": {
     "sections": [
       {

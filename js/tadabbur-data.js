@@ -47295,6 +47295,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you believe and say about the return shapes the end you reach. Take Allah's signs seriously, and live each day as one who expects to be raised and asked.",
     "lessonBn": "ফিরে যাওয়ার ব্যাপারে আপনি যা বিশ্বাস করেন ও বলেন, তা-ই ঠিক করে দেয় আপনার পরিণতি। আল্লাহর নিদর্শনকে গুরুত্ব দিন, আর প্রতিটি দিন এমনভাবে কাটান যেন আপনি আবার উঠবেন এবং জিজ্ঞাসিত হবেন।"
+  },
+  "17:88": {
+    "reflectionEn": "The deniers had been testing him with questions, the soul among them. This verse answers with one challenge instead. Let mankind and the jinn gather, every one of them, and work as helpers to one another: they will still not bring the like of this Qur'an. It was said to people who lived by eloquence and had every reason to answer, and no answer came. The verse asks less about their silence than about my attention. I hold this Book in my hands and may know it least of all. Do I spend more effort on side questions about it than on reading it? And when did a passage last stop me because I sensed no creature could have spoken it?",
+    "reflectionBn": "অস্বীকারকারীরা নানা প্রশ্ন দিয়ে তাঁকে যাচাই করছিল, রূহের প্রশ্নও ছিল তার একটি। এ আয়াত সে সবের জবাব দেয় একটিমাত্র চ্যালেঞ্জ দিয়ে। সব মানুষ আর সব জিন একজোট হোক, একে অপরের সাহায্যকারী হয়ে কাজ করুক, তবু এ কুরআনের মতো কিছু তারা আনতে পারবে না। কথাটা বলা হয়েছিল এমন লোকদের, ভাষার জোরই ছিল যাদের গর্ব, আর জবাব দেওয়ার তাগিদও ছিল ষোলো আনা। তবু জবাব আসেনি। তাদের নীরবতার চেয়ে আয়াতটি বেশি প্রশ্ন তোলে আমার মনোযোগ নিয়ে। এ কিতাব আমার হাতেই আছে, অথচ হয়তো আমিই একে সবচেয়ে কম চিনি। এর আশপাশের প্রশ্ন নিয়ে আমি কি এর পাঠের চেয়ে বেশি খাটি? আর শেষ কবে এর কোনো অংশ পড়ে থমকে গিয়েছি, মনে হয়েছে কোনো সৃষ্টির মুখে এ কথা আসা সম্ভব নয়?",
+    "pointsEn": [
+      "Have I ever read the Qur'an with the close attention I would give a text I meant to answer or match?",
+      "When doubts come, do I chase side questions, or go back to the Book itself and read it?",
+      "Which verse last stopped me because I felt no human being could have said it that way?",
+      "How much of my week goes to hearing the Qur'an itself, and how much to hearing people talk about it?",
+      "If I am sure this is the speech of Allah, which of its commands am I still treating as optional?"
+    ],
+    "pointsBn": [
+      "যে লেখার জবাব দিতে বা যার সমান কিছু লিখতে চাই, তা যেভাবে খুঁটিয়ে পড়ি, কুরআন কি কখনো সেভাবে পড়েছি?",
+      "মনে সন্দেহ জাগলে আমি কি আশপাশের প্রশ্নের পেছনে ছুটি, নাকি কিতাবের কাছেই ফিরে গিয়ে তা পড়ি?",
+      "শেষ কোন আয়াতে থমকে গিয়েছিলাম এই ভেবে যে কোনো মানুষ এভাবে বলতে পারত না?",
+      "সপ্তাহের কতটা সময় যায় কুরআন নিজে শুনতে, আর কতটা যায় এ নিয়ে অন্যদের কথা শুনতে?",
+      "এ যে আল্লাহর কালাম, তা নিয়ে যদি আমি নিশ্চিত হই, তবে এর কোন হুকুমগুলো এখনো ইচ্ছেমতো পালনের জিনিস মনে করছি?"
+    ],
+    "lessonEn": "No gathering of humans and jinn can produce the like of the Qur'an. Give it the attention its Speaker deserves, and let the Book itself, not side questions, settle your certainty.",
+    "lessonBn": "সব মানুষ আর জিন মিলেও কুরআনের মতো কিছু আনতে পারে না। যিনি এ কথা বলেছেন, তাঁর মর্যাদা অনুযায়ী এতে মন দিন, আর আশপাশের প্রশ্ন নয়, কিতাবটিকেই আপনার বিশ্বাসের ভিত হতে দিন।"
   }
 };
 
