@@ -49033,6 +49033,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah chooses His messengers, from the angels and from people, hearing and seeing all. Meet His choice without envy or objection, and follow the one He chose.",
     "lessonBn": "আল্লাহ ফেরেশতা ও মানুষের মধ্য থেকে রাসূল বেছে নেন, সব শুনে, সব দেখে। তাঁর বাছাইয়ের সামনে হিংসা বা আপত্তি নয়, যাঁকে তিনি বেছেছেন তাঁকে অনুসরণ করুন।"
+  },
+  "23:21": {
+    "reflectionEn": "Rain, then gardens, then the olive tree, and now the animals that live beside us. The verse points at the herd and says there is a lesson in it. Milk comes from inside them, and Allah says He is the one who gives you to drink. Wool, hide, loads carried, meat on the plate: numerous benefits, so ordinary that most of us never think of them as gifts. A cup of milk at breakfast does not feel like a sign. That is the very blindness the verse addresses. The lesson is not hidden in something rare. It sits in the most familiar things, waiting for a second look. What have I eaten, worn or been carried by today without once thinking of the One who provided it?",
+    "reflectionBn": "বৃষ্টি, তারপর বাগান, তারপর জলপাই গাছ। এবার আসে সেই পশুরা, যারা আমাদের পাশেই থাকে। আয়াত পালের দিকে ইশারা করে বলে, এতে তোমাদের জন্য শিক্ষা আছে। দুধ বেরোয় ওদের ভেতর থেকে, অথচ আল্লাহ বলেন, পান করাই আমি। পশম, চামড়া, পিঠে বয়ে নেওয়া বোঝা, থালায় গোশত: বহু উপকার, এত সাধারণ যে বেশিরভাগ মানুষ এগুলোকে দান বলে ভাবেই না। সকালের এক কাপ দুধকে নিদর্শন মনে হয় না। আয়াত ঠিক এই অন্ধত্বের কথাই বলছে। শিক্ষাটা কোনো দুর্লভ জিনিসে লুকানো নেই। তা পড়ে আছে সবচেয়ে চেনা জিনিসগুলোর ভেতরে, দ্বিতীয়বার তাকানোর অপেক্ষায়। আজ কী খেয়েছি, কী পরেছি, কিসে চড়ে কোথায় গেছি, অথচ যিনি এসব দিলেন তাঁর কথা একবারও মনে আসেনি?",
+    "pointsEn": [
+      "When did I last drink a glass of milk and remember that the verse calls it Allah's giving, not the farmer's or the shop's?",
+      "Which everyday provision in my home, food, clothing or leather, have I stopped noticing simply because it never runs out?",
+      "If a blessing has to be rare before I thank Allah for it, how much of my life am I leaving unthanked?",
+      "How could I turn one ordinary meal this week into a moment of looking for the lesson the verse promises?",
+      "Who provides for me so quietly that I have never thanked them, and what does that say about how I thank Allah?"
+    ],
+    "pointsBn": [
+      "শেষ কবে এক গ্লাস দুধ খেতে খেতে মনে পড়েছে যে আয়াত একে আল্লাহর দান বলছে, খামারির বা দোকানের নয়?",
+      "ঘরের কোন দৈনন্দিন রিজিক, খাবার, কাপড় বা চামড়ার জিনিস, শুধু কখনো ফুরায় না বলে আমার চোখেই পড়ে না?",
+      "কোনো নিয়ামত দুর্লভ হলে তবেই যদি আল্লাহর শোকর করি, তাহলে জীবনের কতখানি শোকর ছাড়াই পার করে দিচ্ছি?",
+      "এ সপ্তাহের একটা সাধারণ খাবারকে কীভাবে আয়াতের প্রতিশ্রুত শিক্ষা খোঁজার মুহূর্ত বানাতে পারি?",
+      "কে আমার জন্য এত নিঃশব্দে জোগান দেয় যে তাকে কখনো ধন্যবাদই দিইনি? আল্লাহর শোকর আদায়ের ব্যাপারে এ থেকে আমার সম্পর্কে কী বোঝা যায়?"
+    ],
+    "lessonEn": "The most ordinary provisions, a cup of milk, a woollen coat, a meal of meat, are signs. Look at them again and let the familiar turn you to gratitude.",
+    "lessonBn": "সবচেয়ে সাধারণ রিজিক, এক কাপ দুধ, পশমের একটা জামা, এক বেলার গোশত, এগুলোও নিদর্শন। আবার তাকান, আর চেনা জিনিসগুলোই আপনাকে শোকরের দিকে ফিরিয়ে আনুক।"
   }
 };
 

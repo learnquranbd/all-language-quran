@@ -1207,6 +1207,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Orchard to the Herd",
+          "bn": "বাগান থেকে পশুর পালে"
+        },
+        "p": [
+          {
+            "en": "Surat al-Mu'minun turns, after its portrait of the believers and its account of how a human being is formed, to the provisions spread around that human being. Rain is sent down in measure in 23:18; gardens of palm and vine follow in 23:19; a single tree from Mount Sinai in 23:20. Then the list moves from what grows to what walks: wa-inna lakum fi l-an'ami la-'ibra, and indeed for you in livestock is a lesson. The next verse adds the ships, and then the sura opens the story of Nuh (AS).",
+            "bn": "সূরা আল-মুমিনূন প্রথমে মুমিনদের ছবি আঁকে, তারপর জানায় মানুষ কীভাবে গড়ে ওঠে। এরপর দৃষ্টি ফেরে সেই মানুষের চারপাশে ছড়িয়ে রাখা রিজিকের দিকে। ২৩:১৮ আয়াতে পরিমিত বৃষ্টি নামে, ২৩:১৯ আয়াতে আসে খেজুর আর আঙুরের বাগান, ২৩:২০ আয়াতে সিনাই পাহাড়ের একটি গাছ। তারপর তালিকা মাটিতে যা গজায় তা ছেড়ে আসে মাটির উপর যা হাঁটে তার কাছে: ওয়া ইন্না লাকুম ফিল আনআমি লাইবরা, আর গবাদি পশুর মধ্যে তোমাদের জন্য অবশ্যই শিক্ষা আছে। পরের আয়াতে যোগ হয় নৌযান, আর তার পরেই শুরু হয় নূহ (আঃ)-এর কাহিনি।"
+          },
+          {
+            "en": "Ibn Kathir reads 23:18 to 23:22 together, and the abridged English edition heads it with Allah's signs and blessings in the rain, vegetation, trees and cattle. Ma'arif al-Qur'an, whose comment on this verse opens with the olive tree of the previous verse, describes the move to livestock as a mention of the blessings and numerous gifts Allah has provided for mankind, so that they may ponder and worship Him. The pairing matters. The gifts are listed in order to be thought about, and the thinking is meant to end in worship.",
+            "bn": "ইবন কাসীর ২৩:১৮ থেকে ২৩:২২ পর্যন্ত আয়াতগুলোকে এক টানা আলোচনা হিসেবে পড়েন। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই অংশের শিরোনাম দিয়েছে বৃষ্টি, উদ্ভিদ, গাছ আর গবাদি পশুতে আল্লাহর নিদর্শন ও নিয়ামত। মাআরিফুল কুরআন এ আয়াতের আলোচনা শুরু করে আগের আয়াতের জলপাই গাছ দিয়ে। তারপর গবাদি পশুর প্রসঙ্গে এসে বলে, এখানে সেই নিয়ামত আর অসংখ্য দানের কথা, যা আল্লাহ মানুষের জন্য রেখেছেন, যাতে তারা ভাবে আর তাঁর ইবাদত করে। এই জোড়াটা গুরুত্বপূর্ণ। দানগুলোর তালিকা দেওয়া হয়েছে ভেবে দেখার জন্য, আর সেই ভাবনার শেষ ঠিকানা ইবাদত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes the Herd a Lesson",
+          "bn": "পশুর পাল কীভাবে শিক্ষা হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses la-'ibra as a lesson you take, ta'tabiruna biha, through which you come to know the favours of Allah upon you, His ayadi, and His power over whatever He wills. He presses the point further: Allah is He from whom nothing He wants is withheld, and whom nothing He wills can defeat. On this reading the herd teaches two things together. It shows what Allah has given, and it shows what kind of Giver He is, generous in the gift and unhindered in the giving.",
+            "bn": "তাবারী লাইবরার ব্যাখ্যা দেন এভাবে: এমন শিক্ষা যা তোমরা গ্রহণ করো, তাতাবিরূনা বিহা। এর মাধ্যমে তোমরা চিনতে পারো তোমাদের উপর আল্লাহর অনুগ্রহ, তাঁর আয়াদী, আর যা ইচ্ছা তা করার তাঁর ক্ষমতা। তিনি কথাটা আরও জোর দিয়ে বলেন: তিনি সেই সত্তা, যিনি কিছু চাইলে তা তাঁর কাছ থেকে আটকে থাকে না, আর কিছু ইচ্ছা করলে কোনো কিছু তাঁকে অক্ষম করতে পারে না। এ ব্যাখ্যায় পশুর পাল একসঙ্গে দুটি জিনিস শেখায়। আল্লাহ কী দিয়েছেন, তা দেখায়। আর দাতা হিসেবে তিনি কেমন, তাও দেখায়: দানে উদার, দেওয়ায় কোনো বাধা নেই।"
+          },
+          {
+            "en": "Al-Baghawi says it more briefly: an ayah, a sign by which you take a lesson. Al-Muyassar addresses the words to people in general, ayyuha n-nas, as at-Tabari also does, and places the lesson in the animals' creation itself, bi-khalqiha. The milk, the wool and the meat come next in the verse, but the first thing to look at is that such creatures exist at all, made the way they are.",
+            "bn": "বাগাভী আরও সংক্ষেপে বলেন: আয়াত, অর্থাৎ এমন নিদর্শন যা থেকে তোমরা শিক্ষা নাও। মুয়াসসার কথাটা সব মানুষের উদ্দেশে বলে, আইয়ুহান নাস, তাবারীও তাই বলেন। আর শিক্ষার জায়গা হিসেবে মুয়াসসার দেখায় পশুগুলোর সৃষ্টিকেই, বিখালকিহা। দুধ, পশম আর গোশতের কথা আয়াতে পরে আসে। তার আগে দেখার বিষয় হলো, এমন প্রাণী যে আদৌ আছে, আর এভাবেই যে তাদের গড়া হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di starts from another place. For him the verse is first a list of favours, min ni'amihi 'alaykum: Allah has made the livestock subservient to you, sakhkhara lakum. He then names two audiences. In them is a lesson for those who take lessons, and benefits for those who seek benefit. The division leaves room for a sobering possibility, that a person may take every benefit the animal offers and never take the lesson. The herd serves everyone who keeps it; it teaches only the one who looks.",
+            "bn": "সা'দী শুরু করেন অন্য জায়গা থেকে। তাঁর কাছে আয়াতটি প্রথমত নিয়ামতের তালিকা, মিন নিআমিহি আলাইকুম: আল্লাহ গবাদি পশুকে তোমাদের অধীন করে দিয়েছেন, সাখখারা লাকুম। এরপর তিনি দুই দল শ্রোতার কথা বলেন। এতে শিক্ষা আছে শিক্ষা গ্রহণকারীদের জন্য, আর উপকার আছে উপকার সন্ধানীদের জন্য। এই ভাগ একটা ভাবনার কথা মনে করিয়ে দেয়। কেউ পশুর কাছ থেকে সব উপকার নিয়েও শিক্ষাটা না নিয়ে থেকে যেতে পারে। পাল সবারই সেবা করে, কিন্তু শেখায় কেবল তাকে, যে চোখ মেলে দেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Camels, Cattle and Sheep",
+          "bn": "উট, গরু আর ভেড়া"
+        },
+        "p": [
+          {
+            "en": "The verse says al-an'am and names no species. Al-Muyassar and as-Sa'di fill in the word in the same way: camels, cattle and sheep, al-ibil wa-l-baqar wa-l-ghanam. Ibn Kathir keeps the general word throughout and draws out the same uses without naming the animals one by one. None of the fetched commentators turns the list into a ranking or a rule. They simply identify the familiar herds that the first listeners kept, milked, sheared and drove.",
+            "bn": "আয়াতে বলা হয়েছে আল-আনআম, কোনো নির্দিষ্ট প্রাণীর নাম নেই। মুয়াসসার আর সা'দী শব্দটির ব্যাখ্যা দেন একইভাবে: উট, গরু আর ভেড়া, আল-ইবিল ওয়াল বাকার ওয়াল গানাম। ইবন কাসীর পুরো আলোচনায় সাধারণ শব্দটিই রাখেন, প্রাণীগুলোর নাম আলাদা করে না বলেও একই উপকারগুলো তুলে ধরেন। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এই তালিকা থেকে কোনো ক্রম বা বিধান বের করে না। তাঁরা শুধু চেনা পালগুলো চিনিয়ে দেন, প্রথম শ্রোতারা যেগুলো পালত, দোহাত, যার পশম কাটত আর যেগুলোকে হাঁকিয়ে নিয়ে যেত।"
+          },
+          {
+            "en": "At-Tabari, when he reaches the numerous benefits, chooses one animal as his example: the camel, which is loaded, whose back is ridden, and whose milk, darr, is drunk. A single camel already carries most of the verse. It gives drink, it bears burdens, it is ridden, and at the end it is eaten. The example lets a reader see that the many benefits are not scattered across many creatures. One animal holds most of them.",
+            "bn": "অনেক উপকারের প্রসঙ্গে এসে তাবারী উদাহরণ হিসেবে একটি প্রাণীই বেছে নেন: উট। তার পিঠে বোঝা চাপানো হয়, তার পিঠে চড়া হয়, আর তার দুধ, দার্র, পান করা হয়। একটা উটই আয়াতের প্রায় পুরোটা বহন করে। সে পান করায়, বোঝা বয়, তাতে চড়া হয়, আর শেষে তাকে খাওয়া হয়। উদাহরণটা থেকে পাঠক বুঝতে পারে, অনেক উপকার বহু প্রাণীর মধ্যে ছড়িয়ে নেই। একটি প্রাণীর মধ্যেই তার বেশিরভাগ জমা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drink Drawn From Within",
+          "bn": "ভেতর থেকে তোলা পানীয়"
+        },
+        "p": [
+          {
+            "en": "Nusqikum mimma fi butuniha: We give you drink from what is in their bellies. The verb is in the first person, Allah speaking of Himself as We, and its object is you. The herder tends the animal and someone milks it, yet the verse names only one giver of the drink. The fetched commentaries all identify what is in the bellies as milk: at-Tabari, al-Muyassar and as-Sa'di say so in a word, Ibn Kathir speaks of people drinking their milk, and Ma'arif al-Qur'an calls milk a very clear and nourishing food.",
+            "bn": "নুসকীকুম মিম্মা ফী বুতূনিহা: ওদের পেটে যা আছে তা থেকে আমি তোমাদের পান করাই। ক্রিয়াটিতে আল্লাহ নিজের কথা বলছেন 'আমি' বলে, আর পান করানো হচ্ছে তোমাদের। রাখাল পশুর যত্ন নেয়, কেউ দুধ দোয়ায়, তবু আয়াত পানীয়ের দাতা হিসেবে একজনেরই নাম নেয়। যে তাফসীরগুলো দেখা হয়েছে, সবগুলোই বলে পেটে যা আছে তা দুধ। তাবারী, মুয়াসসার আর সা'দী এক শব্দে তা বলে দেন। ইবন কাসীর বলেন মানুষ ওদের দুধ পান করে। মাআরিফুল কুরআন দুধকে বলে খুবই পরিষ্কার ও পুষ্টিকর খাবার।"
+          },
+          {
+            "en": "At-Tabari, Ibn Kathir and as-Sa'di all add a phrase that is not in this verse: the milk comes out from between dung and blood, min bayni farthin wa-dam. The words belong to 16:66, where the same sign is set out more fully, and the commentators bring them here because the two verses describe one thing. As-Sa'di carries over more of that verse, calling the milk pure and pleasant to those who drink it. This article leaves 16:66 to its own place and notes only that the tafsirs read the two together.",
+            "bn": "তাবারী, ইবন কাসীর আর সা'দী তিনজনই এমন একটি কথা যোগ করেন যা এ আয়াতে নেই: দুধ বের হয় গোবর আর রক্তের মাঝখান থেকে, মিন বাইনি ফারসিন ওয়া দাম। কথাটি ১৬:৬৬ আয়াতের, সেখানে একই নিদর্শন আরও বিস্তারিত বলা হয়েছে। দুই আয়াত একই জিনিসের বর্ণনা দেয় বলে তাফসীরকারেরা কথাটি এখানে টেনে আনেন। সা'দী সে আয়াত থেকে আরও খানিকটা নেন, দুধকে বলেন খাঁটি আর পানকারীদের জন্য সুস্বাদু। এ লেখা ১৬:৬৬ আয়াতকে তার নিজের জায়গায় রেখে দেয়। শুধু এটুকু বলে রাখে যে তাফসীরকারেরা দুটি আয়াত একসঙ্গে পড়েন।"
+          },
+          {
+            "en": "Al-Qurtubi does not comment here at all. He says only that the discussion of these words has already been given in an-Nahl, praise be to Allah, that the story of the ship and Nuh is in Hud, and that riding the sea is treated in more than one place. His brevity is itself a pointer. For him this verse is a shorter echo of a fuller passage, and his account of the milk waits in the sura of the bees.",
+            "bn": "কুরতুবী এখানে কোনো আলোচনাই করেন না। তিনি শুধু বলেন, এ কথাগুলোর আলোচনা সূরা আন-নাহলে আগেই হয়ে গেছে, আলহামদুলিল্লাহ। নৌকা আর নূহ (আঃ)-এর কাহিনি আছে সূরা হূদে, আর সমুদ্রে চড়ার কথা এসেছে একাধিক জায়গায়। তাঁর এই সংক্ষেপও একটা ইঙ্গিত। তাঁর কাছে এ আয়াত আরও বিস্তারিত এক আলোচনার সংক্ষিপ্ত প্রতিধ্বনি। দুধ নিয়ে তাঁর আলোচনা রয়ে গেছে মৌমাছির সূরায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nun or Ta' at the Start",
+          "bn": "শুরুতে নূন, নাকি তা"
+        },
+        "p": [
+          {
+            "en": "The printed text most readers hold has nusqikum, with a damma on the nun. Al-Baghawi records two other readings of the word. Nafi' read it with the nun but with a fatha, nasqikum. Abu Ja'far read it, here in this verse, with a ta' and a fatha, tasqikum. Al-Baghawi's word hahuna, here, signals that this is Abu Ja'far's reading in this place, not necessarily his reading of the same word elsewhere. The comment gives no other readers' readings, and this article does not supply them.",
+            "bn": "বেশিরভাগ পাঠকের হাতে যে ছাপা মুসহাফ, তাতে আছে নুসকীকুম, নূনে পেশ। বাগাভী শব্দটির আরও দুটি কিরাআত উল্লেখ করেন। নাফি' পড়েছেন নূন দিয়েই, তবে যবর দিয়ে: নাসকীকুম। আবু জা'ফর এই আয়াতে পড়েছেন তা দিয়ে, যবরসহ: তাসকীকুম। বাগাভী এখানে 'হাহুনা', মানে এখানে, শব্দটি ব্যবহার করেন। এতে বোঝা যায়, এটা এই জায়গায় আবু জা'ফরের কিরাআত। অন্য জায়গাতেও তিনি একই শব্দ এভাবে পড়েছেন, এমন ধরে নেওয়া যায় না। বাকি কারীদের কিরাআত এই আলোচনায় নেই, আর এ লেখাও তা নিজের থেকে যোগ করছে না।"
+          },
+          {
+            "en": "The difference in sense is small but worth noticing. With the nun, whether nusqikum or nasqikum, Allah is the speaker: We give you drink. With the ta', the verb takes a feminine subject, and the subject in view is the livestock themselves: they give you drink. Al-Baghawi says nothing about the meaning and prefers neither reading, and this article does not choose between them either. Held side by side, they show the two sides of the one gift: the animal yields the milk, and the One who made the animal is its giver.",
+            "bn": "অর্থের পার্থক্য সামান্য, তবে খেয়াল করার মতো। নূন দিয়ে পড়লে, নুসকীকুম হোক বা নাসকীকুম, বক্তা আল্লাহ: আমি তোমাদের পান করাই। তা দিয়ে পড়লে ক্রিয়ার কর্তা হয় স্ত্রীলিঙ্গ, আর এখানে সে কর্তা গবাদি পশুরাই: ওরা তোমাদের পান করায়। অর্থ নিয়ে বাগাভী কিছু বলেন না, কোনো কিরাআতকে প্রাধান্যও দেন না। এ লেখাও দুটির মধ্যে একটাকে বেছে নিচ্ছে না। পাশাপাশি রাখলে দুটি কিরাআত একই দানের দুই দিক দেখায়। দুধ দেয় পশু, আর সেই পশুর স্রষ্টাই আসল দাতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wool, Hides and Distant Loads",
+          "bn": "পশম, চামড়া আর দূরের বোঝা"
+        },
+        "p": [
+          {
+            "en": "Wa-lakum fiha manafi'u kathira: and for you in them are numerous benefits. Ibn Kathir names them. People clothe themselves from their wool, fur and hair, aswafiha wa-awbariha wa-ash'ariha; they ride on their backs; and they load them with heavy burdens to lands far from them. For the loads he cites 16:7, on animals that carry burdens to a land people could not reach except with great hardship, a verse that closes by calling the Lord kind and merciful.",
+            "bn": "ওয়া লাকুম ফীহা মানাফিউ কাসীরা: আর ওদের মধ্যে তোমাদের জন্য আছে বহু উপকার। ইবন কাসীর সেগুলোর নাম বলেন। মানুষ ওদের পশম, লোম আর চুল থেকে পোশাক বানায়, আসওয়াফিহা ওয়া আওবারিহা ওয়া আশআরিহা। ওদের পিঠে চড়ে। ভারী বোঝা চাপিয়ে নিয়ে যায় দূর দূর দেশে। বোঝা বহনের কথায় তিনি ১৬:৭ আয়াত উদ্ধৃত করেন। সেখানে আছে এমন পশুর কথা, যারা বোঝা বয়ে নিয়ে যায় এমন দেশে, যেখানে মানুষ প্রাণান্ত কষ্ট ছাড়া পৌঁছাতে পারত না। আয়াতটি শেষ হয় রবকে স্নেহশীল ও দয়াময় বলে।"
+          },
+          {
+            "en": "As-Sa'di gives the same three, wool, fur and hair, and adds that Allah has made for you, from the hides of livestock, houses you find light to carry on the day you travel and the day you camp, words taken from 16:80. Al-Muyassar names wool and hides, then adds 'and the like', leaving the list open. Its wording is also careful in another way: it calls these other benefits, manafi' ukhra, so that the milk just mentioned is counted as one benefit among many rather than set apart from them.",
+            "bn": "সা'দীও একই তিনটি জিনিসের কথা বলেন, পশম, লোম আর চুল। সঙ্গে যোগ করেন, আল্লাহ গবাদি পশুর চামড়া দিয়ে তোমাদের জন্য ঘর বানিয়ে দিয়েছেন, সফরের দিনে আর অবস্থানের দিনে যা বহন করা হালকা লাগে। কথাগুলো ১৬:৮০ আয়াত থেকে নেওয়া। মুয়াসসার নাম নেয় পশম আর চামড়ার, তারপর বলে 'এবং এ রকম আরও', তালিকাটা খোলা রেখে দেয়। তার শব্দচয়নে আরেকটা সতর্কতাও আছে। সে এগুলোকে বলে অন্যান্য উপকার, মানাফি উখরা। ফলে একটু আগে বলা দুধও বহু উপকারের একটি হিসেবেই গোনা হয়, আলাদা কিছু হিসেবে নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes the list furthest. Every part of the animal's body is put to some use, it says; wool, hides, intestines and the rest are used in industries that support a country's economy. It is the one commentary here to read numerous benefits in the terms of a modern economy, and the reading sits easily with the word kathira. The benefits were never exhausted by the tent and the saddle, and nothing in the verse closes the list at the uses its first hearers knew.",
+            "bn": "মাআরিফুল কুরআন তালিকাটা সবচেয়ে দূর পর্যন্ত নিয়ে যায়। তার ভাষায়, পশুর শরীরের প্রতিটি অংশ কোনো না কোনো কাজে লাগে। পশম, চামড়া, নাড়িভুঁড়ি ইত্যাদি এমন সব শিল্পে ব্যবহার হয়, যা একটা দেশের অর্থনীতিকে টিকিয়ে রাখে। এখানে দেখা তাফসীরগুলোর মধ্যে কেবল এটিই 'বহু উপকার' কথাটিকে আধুনিক অর্থনীতির ভাষায় পড়ে। কাসীরা শব্দের সঙ্গে এই পাঠ সহজেই মিলে যায়। উপকারগুলো তাঁবু আর জিনেই শেষ হয়ে যায়নি। প্রথম শ্রোতারা যেসব ব্যবহার জানত, সেখানেই তালিকা থামিয়ে দেওয়ার কিছু আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Meat and Fat Come Last",
+          "bn": "গোশত আর চর্বি সবার শেষে"
+        },
+        "p": [
+          {
+            "en": "Wa-minha ta'kulun: and from them you eat. At-Tabari reads it plainly: from their meat you eat. As-Sa'di calls it the best of foods, afdal al-ma'akil, meat and fat. Ibn Kathir lists eating among the uses alongside drinking, clothing, riding and carrying, and Ma'arif al-Qur'an remarks that the meat of the permissible animals is a favourite food for all people. None of the fetched commentaries draws a ruling from these words here; they treat the clause as another provision in the list.",
+            "bn": "ওয়া মিনহা তাকুলূন: আর ওদের থেকে তোমরা খাও। তাবারী সোজাসুজি পড়েন: ওদের গোশত তোমরা খাও। সা'দী একে বলেন সবচেয়ে উত্তম খাবার, আফদালুল মাআকিল: গোশত আর চর্বি। ইবন কাসীর পান করা, পোশাক বানানো, চড়া আর বোঝা বওয়ার পাশাপাশি খাওয়াকেও উপকারের তালিকায় রাখেন। মাআরিফুল কুরআন বলে, হালাল পশুর গোশত সব মানুষেরই প্রিয় খাবার। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এখানে এ কথা থেকে কোনো বিধান বের করে না। সবাই এটাকে তালিকার আরেকটি রিজিক হিসেবেই দেখেন।"
+          },
+          {
+            "en": "The order of the verse is worth a moment. Drink comes first, then the many benefits, and food comes last. Most of what the herd gives, it gives while it lives: milk morning and evening, wool shorn season after season, a back that carries a rider and a load for years. The meal is the final gift, not the first. Read this way, the verse invites a person to see the animal as a long companion in provision before it is anything on a plate.",
+            "bn": "আয়াতের ক্রমটা একটু ভেবে দেখার মতো। আগে পানীয়, তারপর বহু উপকার, আর খাবার সবার শেষে। পশুর পাল যা দেয় তার বেশিরভাগই দেয় বেঁচে থাকা অবস্থায়। সকাল-সন্ধ্যার দুধ, মৌসুমে মৌসুমে কাটা পশম, বছরের পর বছর সওয়ারি আর বোঝা বয়ে চলা পিঠ। খাবারটা শেষ দান, প্রথম নয়। এভাবে পড়লে আয়াত মানুষকে ডাকে পশুটাকে আগে দেখতে রিজিকের দীর্ঘ সঙ্গী হিসেবে, থালার খাবার হিসেবে নয়।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and this article quotes none. The verse stands here on its own words and on the Qur'an's other descriptions of the same animals, which the commentators bring to it: 16:66 for the milk, 16:7 for the loads, 16:80 for the tents of hide, and 36:71 to 36:73, to which the closing section returns.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না, আর এ লেখাও কোনো হাদীস উদ্ধৃত করছে না। আয়াতটি এখানে দাঁড়িয়ে আছে নিজের শব্দের উপর, আর একই পশু নিয়ে কুরআনের অন্য বর্ণনাগুলোর উপর, যেগুলো তাফসীরকারেরা এর পাশে এনে রাখেন। দুধের জন্য ১৬:৬৬, বোঝার জন্য ১৬:৭, চামড়ার তাঁবুর জন্য ১৬:৮০, আর ৩৬:৭১ থেকে ৩৬:৭৩, শেষ অংশে যেখানে আবার ফেরা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried, Then Asked for Thanks",
+          "bn": "পিঠে বয়ে নেওয়া, তারপর শোকরের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not stop at this verse. He reads it with the words that follow, wa-'alayha wa-'ala l-fulki tuhmalun, and on them and on ships you are carried, and Ma'arif al-Qur'an likewise closes its comment with the livestock used, together with ships, as mounts and as a means of moving goods from place to place. The animals of the land and the ships of the sea are set side by side as carriers. Al-Qurtubi points from the ships to the story of Nuh (AS) in Hud, and 23:23 opens that story here.",
+            "bn": "ইবন কাসীর এ আয়াতে থেমে যান না। পরের শব্দগুলোসহ একসঙ্গে পড়েন: ওয়া আলাইহা ওয়া আলাল ফুলকি তুহমালূন, আর ওদের উপর এবং নৌযানে তোমাদের বহন করা হয়। মাআরিফুল কুরআনও আলোচনা শেষ করে এ কথা বলে যে নৌযানের পাশাপাশি এই পশুগুলোও সওয়ারি হিসেবে আর এক জায়গা থেকে আরেক জায়গায় মাল নেওয়ার কাজে লাগে। স্থলের পশু আর সাগরের নৌযান পাশাপাশি দাঁড়ায় বাহন হিসেবে। কুরতুবী নৌযান থেকে ইঙ্গিত করেন সূরা হূদে নূহ (আঃ)-এর কাহিনির দিকে, আর এখানে ২৩:২৩ আয়াতে সেই কাহিনি শুরু হয়।"
+          },
+          {
+            "en": "Ibn Kathir's second witness is 36:71 to 36:73, on the same animals, which ends with a question: afala yashkurun, will they not then be grateful? That question is the hinge of the whole passage. At-Tabari said the lesson in the herd is to know Allah's favours and His power. As-Sa'di said the lesson is for those who take lessons. The verse in Ya Sin names what that knowing is meant to produce. A favour recognised and left unthanked has been seen, but the lesson has not yet been taken.",
+            "bn": "ইবন কাসীরের দ্বিতীয় সাক্ষী ৩৬:৭১ থেকে ৩৬:৭৩, একই পশুদের নিয়ে, যার শেষে একটি প্রশ্ন: আফালা ইয়াশকুরূন, তবু কি তারা শোকর করবে না? পুরো অংশটা এই প্রশ্নের উপরই ঘোরে। তাবারী বলেছেন, পশুর পালের শিক্ষা হলো আল্লাহর অনুগ্রহ আর তাঁর ক্ষমতা চেনা। সা'দী বলেছেন, শিক্ষা তাদের জন্য যারা শিক্ষা নেয়। সূরা ইয়াসীনের আয়াতটি বলে দেয়, এই চেনার ফল কী হওয়া উচিত। যে অনুগ্রহ চেনা হলো অথচ তার শোকর হলো না, তা দেখা হয়েছে ঠিকই, কিন্তু শিক্ষাটা এখনো নেওয়া হয়নি।"
+          },
+          {
+            "en": "The verse asks for nothing difficult. It asks a person to look at a familiar animal, at a cup of milk, a wool coat, a leather strap, a plate of meat, and to see behind each a Giver who is generous and whose power nothing resists. Most of what sustains a life arrives this quietly. The 'ibra is learned at the moment the ordinary is seen as given, and it is completed when that sight turns into thanks.",
+            "bn": "আয়াত কঠিন কিছু চায় না। চায় শুধু একটা চেনা পশুর দিকে তাকাতে, এক কাপ দুধ, পশমের একটা জামা, চামড়ার একটা ফিতা, এক থালা গোশতের দিকে। আর প্রতিটির পেছনে এমন এক দাতাকে দেখতে, যিনি উদার আর যাঁর ক্ষমতাকে কিছুই ঠেকাতে পারে না। জীবন যা দিয়ে টিকে থাকে, তার বেশিরভাগই আসে এমন নিঃশব্দে। চেনা জিনিসকে যখন দান হিসেবে দেখা যায়, তখনই ইবরা শেখা হয়। আর সেই দেখা যখন শোকরে বদলে যায়, তখন তা পূর্ণ হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "23:23": {
     "sections": [
       {
