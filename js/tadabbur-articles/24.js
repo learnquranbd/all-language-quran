@@ -595,6 +595,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Word Is Hers",
+          "bn": "শেষ কথাটি স্ত্রীর"
+        },
+        "p": [
+          {
+            "en": "The verse before sets out her answer: 'But it will prevent punishment from her if she gives four testimonies [swearing] by Allah that indeed, he is of the liars' (24:8). Then this verse: wal-khamisata anna ghadaba Allahi 'alayha in kana mina as-sadiqin, and the fifth, that the wrath of Allah be upon her if he was of the truthful. Nine words close the procedure that 24:6 opened. The husband's four oaths and his fifth (24:7) are behind us; in the whole exchange, the last sentence spoken belongs to the wife.",
+            "bn": "আগের আয়াতে স্ত্রীর জবাবের কথা এসেছে: 'আর স্ত্রীর শাস্তি রহিত হবে যদি সে আল্লাহর নামে চারবার শপথ ক’রে বলে যে, সে (তার স্বামী) অবশ্যই মিথ্যেবাদী' (২৪:৮)। তারপর এই আয়াত: ওয়াল খামিসাতা আন্না গাদাবাল্লাহি আলাইহা ইন কানা মিনাস সাদিকীন। অর্থাৎ পঞ্চমবারে বলবে, স্বামী সত্যবাদী হলে তার নিজের উপর আল্লাহর গযব পড়ুক। মাত্র নয়টি শব্দ। ২৪:৬ যে প্রক্রিয়া শুরু করেছিল, এখানে তা শেষ হয়। স্বামীর চারটি কসম আর তার পঞ্চম বাক্য (২৪:৭) পেছনে পড়ে গেছে। গোটা পর্বে সবশেষ বাক্যটি উচ্চারণ করে স্ত্রী।"
+          },
+          {
+            "en": "At-Tabari's gloss is plain: the fifth testimony is that the wrath of Allah be upon her if her husband was truthful in the charge of zina he made against her. As-Sa'di says she adds the fifth to confirm what she has sworn, by calling wrath down on herself. Al-Muyassar puts it almost the same way: in the fifth she adds a prayer against her own soul, that she deserves the wrath of Allah if her husband is truthful in accusing her. Her four oaths speak about him. The fifth speaks about her.",
+            "bn": "তাবারীর ব্যাখ্যা সোজা: পঞ্চম সাক্ষ্য হলো, স্বামী যদি তার বিরুদ্ধে আনা যিনার অভিযোগে সত্যবাদী হয়, তবে তার উপর আল্লাহর গযব। সা'দী বলেন, যা সে কসম করে বলেছে, তা পাকা করতেই পঞ্চম বাক্যটি যোগ করে, নিজের উপর গযবের বদদোয়া করে। মুয়াসসারও প্রায় একই কথা বলে: পঞ্চমবারে সে নিজের বিরুদ্ধে দোয়া করে যে, স্বামী অভিযোগে সত্যবাদী হলে সে আল্লাহর গযবের যোগ্য। তার চারটি কসম স্বামীকে নিয়ে। পঞ্চমটি তার নিজেকে নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the words she says in court. After the husband finishes, she rises and swears four times: I testify by Allah that he is a liar, or that he is among the liars, in what he claimed against me and said of me. If she is pregnant, she adds that this pregnancy of hers is from him. Then at the fifth: and upon me be the wrath of Allah if he is truthful, or among the truthful, in what he said. The verse's 'upon her' becomes, on her tongue, 'upon me'.",
+            "bn": "আদালতে স্ত্রী কী কী শব্দ বলবে, কুরতুবী তা লিখে দেন। স্বামীর পালা শেষ হলে সে উঠে দাঁড়ায় এবং চারটি কসম করে: আমি আল্লাহর নামে সাক্ষ্য দিচ্ছি, সে মিথ্যাবাদী, অথবা আমার বিরুদ্ধে যা দাবি করেছে ও আমার সম্পর্কে যা বলেছে, তাতে সে মিথ্যাবাদীদের একজন। গর্ভবতী হলে সে আরও বলে, আমার এই গর্ভ তারই। তারপর পঞ্চমবারে: সে যদি নিজের কথায় সত্যবাদী হয়, বা সত্যবাদীদের একজন হয়, তবে আমার উপর আল্লাহর গযব। আয়াতে যা 'তার উপর', তার মুখে সেটাই হয়ে যায় 'আমার উপর'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrath Where He Said Curse",
+          "bn": "লা'নতের জায়গায় গযব"
+        },
+        "p": [
+          {
+            "en": "His fifth named la'na, the curse. Hers names ghadab, wrath. Ibn Kathir explains the change. Allah singled her out for wrath, he says, because in the usual case (al-ghalib) a man does not take on the disgrace of his own household and charge his wife with zina unless he is truthful and has cause, and she knows that what he charged her with is true. That is why, he says, her fifth is that the wrath of Allah be upon her. Then he defines the word: al-maghdub 'alayh is the one who knows the truth and then turns away from it.",
+            "bn": "স্বামীর পঞ্চম বাক্যে ছিল লা'নত, অভিশাপ। স্ত্রীর পঞ্চমে আছে গযব, ক্রোধ। শব্দ কেন বদলাল, ইবন কাসীর তার ব্যাখ্যা দেন। তিনি বলেন, সাধারণত (আল-গালিব) একজন পুরুষ নিজের ঘরের লজ্জা মাথা পেতে নিয়ে স্ত্রীর বিরুদ্ধে যিনার অভিযোগ তোলে না, যদি না সে সত্যবাদী হয় এবং তার সংগত কারণ থাকে। আর সে ক্ষেত্রে স্ত্রী জানে, অভিযোগটি সত্য। এ কারণেই, তাঁর মতে, স্ত্রীর পঞ্চম বাক্যে আল্লাহর গযবের কথা। তারপর তিনি শব্দটির সংজ্ঞা দেন: মাগদূব আলাইহি সে, যে সত্য জেনেও তা থেকে সরে যায়।"
+          },
+          {
+            "en": "This is Ibn Kathir's reasoning about why the word fits, drawn from what usually happens. It is not a ruling on any woman, and the verse does not turn it into a presumption of her guilt. The wrath is hung on a condition: in kana mina as-sadiqin, if he was of the truthful. If he lied, the condition fails and the wrath she named falls on no one. Her oath is then the truthful oath. Read that way, the word measures a possibility only she can know, and it fixes the penalty on exactly that.",
+            "bn": "এ হলো ইবন কাসীরের যুক্তি: সাধারণত যা ঘটে, তা থেকে তিনি দেখাচ্ছেন শব্দটি কেন মানানসই। কোনো নারীর বিরুদ্ধে এ কোনো রায় নয়। আয়াতও একে স্ত্রীর দোষী হওয়ার অনুমানে পরিণত করেনি। গযব ঝুলে আছে এক শর্তে: ইন কানা মিনাস সাদিকীন, যদি স্বামী সত্যবাদী হয়। স্বামী মিথ্যা বলে থাকলে শর্ত পূরণ হয় না। তখন স্ত্রী যে গযবের কথা বলেছে, তা কারও উপরই পড়ে না, আর তার কসমটিই সত্য। এভাবে পড়লে শব্দটি এমন এক সম্ভাবনা মাপে, যা কেবল সে-ই জানে। শাস্তির কথাও বাঁধা পড়ে ঠিক সেখানেই।"
+          },
+          {
+            "en": "The phrase Ibn Kathir defines is the one the Fatiha asks to be kept from, ghayri al-maghdubi 'alayhim (1:7). His gloss puts the weight on knowing and turning away, not on being accused. The court cannot see that knowledge; two oaths meet and the judge has nothing to weigh between them. So in al-Bukhari's report, as Hilal ibn Umayya (RA) swore and before his wife rose, the Prophet ﷺ was saying: 'Allah knows that one of you is a liar, so will any of you repent?'",
+            "bn": "ইবন কাসীর যে শব্দের সংজ্ঞা দিলেন, সূরা ফাতিহায় সেই দলের পথ থেকেই বাঁচার দোয়া করা হয়: গাইরিল মাগদূবি আলাইহিম (১:৭)। তাঁর ব্যাখ্যায় ভার পড়ে জেনেও মুখ ফিরিয়ে নেওয়ার উপর, অভিযুক্ত হওয়ার উপর নয়। আদালত সেই জানাটা দেখতে পায় না। দুটি কসম মুখোমুখি দাঁড়ায়, বিচারকের হাতে মাপার মতো কিছু থাকে না। তাই বুখারীর বর্ণনায় হিলাল ইবন উমাইয়া (রাঃ) যখন কসম করছিলেন, তাঁর স্ত্রী উঠে দাঁড়ানোর আগে, নবী ﷺ বলছিলেন: 'আল্লাহ জানেন, তোমাদের দুজনের একজন মিথ্যাবাদী। তোমাদের কেউ কি তওবা করবে?'"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "She Faltered, Then Went On",
+          "bn": "থমকে গিয়েও এগিয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari records Hilal's case from Ibn 'Abbas in his commentary on this surah (Sahih al-Bukhari 4747). Of her fifth it says: 'Then the woman got up and took the oaths and when she was going to take the fifth one, the people stopped her and said, \"It (the fifth oath) will definitely bring Allah's curse on you (if you are guilty).\" So she hesitated and recoiled (from taking the oath) so much that we thought that she would withdraw her denial. But then she said, \"I will not dishonor my family all through these days,\" and carried on (the process of taking oaths).'",
+            "bn": "হিলালের ঘটনা বুখারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেছেন এই সূরার তাফসীর অধ্যায়ের একটি হাদীসে (সহীহ বুখারী ৪৭৪৭)। স্ত্রীর পঞ্চম কসম নিয়ে সেখানে আছে: 'তারপর মহিলাটি উঠে কসম করল। যখন সে পঞ্চমটি করতে যাচ্ছিল, লোকেরা তাকে থামিয়ে বলল, এটি অবধারিতভাবে তোমার উপর আল্লাহর অভিশাপ ডেকে আনবে (যদি তুমি দোষী হও)। তখন সে এমনভাবে থমকে গেল ও পিছিয়ে এল যে, আমরা ভাবলাম সে তার অস্বীকার ফিরিয়ে নেবে। কিন্তু তারপর সে বলল, আমি আমার গোত্রকে চিরদিনের জন্য লজ্জায় ফেলব না। এরপর সে কসম শেষ করল।'"
+          },
+          {
+            "en": "The Arabic of what the people told her is shorter than the English: innaha mujiba, it makes it binding, the same word that marks the husband's fifth in the report quoted under 24:7. Her hesitation is two verbs, tala'ka'at wa-nakasat: she faltered and drew back. Her stated reason for going on is about her people's name, la afdahu qawmi sa'ira al-yawm. The report does not say what she knew. It records that the fifth was a point where a person could still stop, and that she was given that moment.",
+            "bn": "লোকেরা তাকে যা বলেছিল, আরবিতে তা ইংরেজি অনুবাদের চেয়ে ছোট: ইন্নাহা মূজিবা, এটাই চূড়ান্ত করে দেয়। ২৪:৭ আয়াতের আলোচনায় উদ্ধৃত বর্ণনায় স্বামীর পঞ্চম কথার বেলাতেও এই শব্দ এসেছে। তার দ্বিধা ধরা আছে দুটি ক্রিয়ায়: তালাক্কাআত ওয়া নাকাসাত, সে থমকে গেল আর পিছিয়ে এল। এগিয়ে যাওয়ার যে কারণ সে মুখে বলল, তা তার গোত্রের সম্মান নিয়ে: লা আফদাহু কাওমী সাইরাল ইয়াওম। সে আসলে কী জানত, বর্ণনা তা বলে না। শুধু জানায়, পঞ্চম কসমের আগে থামার সুযোগ ছিল, আর সেই মুহূর্তটি তাকে দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Other versions are only named here. Ibn Kathir relays from Imam Ahmad a longer account of Hilal's case through 'Ikrima, and Ma'arif al-Qur'an retells one that Tafsir Mazhari takes from the Musnad. Neither carries a grading in the texts read for this verse, so nothing here is built on them. Ibn Kathir also relays Sa'id ibn Jubayr's report from Ibn 'Umar, which 24:7 has already drawn on.",
+            "bn": "ঘটনাটির আরও কিছু বর্ণনা আছে, এখানে শুধু সেগুলোর নাম নেওয়া হলো। ইবন কাসীর ইমাম আহমাদ থেকে ইকরিমার সূত্রে হিলালের ঘটনার একটি দীর্ঘ বর্ণনা উদ্ধৃত করেন। মাআরিফুল কুরআনও এমন একটি বর্ণনা দেয়, যা তাফসীরে মাযহারী মুসনাদ থেকে নিয়েছে। এ আয়াতের জন্য পড়া লেখাগুলোতে এর কোনোটির মান নির্ণয় নেই, তাই এখানে এগুলোর উপর কিছু দাঁড় করানো হয়নি। সাঈদ ইবন জুবায়রের সূত্রে ইবন উমরের (রাঃ) বর্ণনাও ইবন কাসীর এনেছেন, ২৪:৭ যা আগেই ব্যবহার করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Likeness That Changed Nothing",
+          "bn": "চেহারার মিলেও রায় বদলায়নি"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari's report does not end with her oath. The Prophet ﷺ told those present to watch her, and described how a child of the other man would look. She later gave birth to a child of that description. 'So the Prophet (ﷺ) said, \"If the case was not settled by Allah's Law, I would punish her severely.\"' The Arabic has lawla ma mada min kitabi Allah: were it not for what has already passed of the Book of Allah. The verse she had sworn under stood, and no worldly penalty followed.",
+            "bn": "স্ত্রীর কসমেই বুখারীর বর্ণনা থামে না। নবী ﷺ উপস্থিত লোকদের বললেন তার দিকে খেয়াল রাখতে, আর অন্য লোকটির সন্তান হলে দেখতে কেমন হবে, তা বর্ণনা করলেন। পরে সে ঠিক সেই বর্ণনার একটি সন্তান জন্ম দিল। 'তখন নবী ﷺ বললেন, আল্লাহর বিধান দিয়ে বিষয়টি মীমাংসা না হয়ে থাকলে আমি তাকে কঠিন শাস্তি দিতাম।' আরবিতে আছে: লাওলা মা মাদা মিন কিতাবিল্লাহ, আল্লাহর কিতাবের যা আগেই সম্পন্ন হয়ে গেছে, তা না থাকলে। যে আয়াতের অধীনে সে কসম করেছিল, সেটাই বহাল থাকল। দুনিয়ার কোনো শাস্তি তার উপর আসেনি।"
+          },
+          {
+            "en": "As-Sa'di states the rule in general terms. Once li'an has taken place, resemblance in the child carries no weight, just as it carries none against the marriage bed (al-firash); resemblance counts only where nothing else decides the matter. The report shows that order at work. A likeness the Prophet ﷺ himself had described did not reopen what the oaths had closed. If even that sign could not overturn the procedure, a neighbour's guess, a rumour, or a face in a family photograph has far less right to.",
+            "bn": "সা'দী নিয়মটি সাধারণভাবে বলে দেন। লি'আন হয়ে যাওয়ার পর সন্তানের চেহারার মিলের কোনো দাম নেই, ঠিক যেমন বৈধ বিবাহশয্যার (আল-ফিরাশ) বিপরীতে তার দাম নেই। চেহারার মিল তখনই বিবেচনায় আসে, যখন মীমাংসার আর কোনো উপায় থাকে না। বর্ণনাটিতে এই ক্রম কাজ করতে দেখা যায়। নবী ﷺ নিজে যে চেহারার কথা বলেছিলেন, সেই মিলও কসমে বন্ধ হওয়া বিষয়টি আবার খুলতে পারেনি। এত বড় আলামতও যদি প্রক্রিয়াটিকে উল্টে দিতে না পারে, তবে প্রতিবেশীর অনুমান, কানাকানি বা পারিবারিক ছবিতে কারও মুখের আদল দিয়ে কিছু বলার অধিকার তো আরও কম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Her Oath Turns Aside",
+          "bn": "তার কসম কী ঠেকায়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi reads the 'punishment' of 24:8 as the prescribed penalty, the hadd, just as the surah's opening says, 'let a group of the believers witness their punishment' (24:2), meaning their hadd. The sense of the two verses, he says, is this: once the husband has sworn his li'an, the hadd for zina becomes due on her. If she wants it lifted from herself, she swears in turn. She stands and, after the judge prompts her with the words, testifies four times that he is among the liars, then says the fifth.",
+            "bn": "বাগাভী ২৪:৮ আয়াতের 'শাস্তি'কে নির্ধারিত দণ্ড, অর্থাৎ হদ্দ হিসেবে পড়েন, যেমন সূরার শুরুতে বলা হয়েছে, 'মু’মিনদের একটি দল যেন তাদের শাস্তি প্রত্যক্ষ করে' (২৪:২), মানে তাদের হদ্দ। তাঁর মতে দুই আয়াতের অর্থ দাঁড়ায় এই: স্বামী লি'আনের কসম শেষ করলে স্ত্রীর উপর যিনার হদ্দ সাব্যস্ত হয়ে যায়। সে যদি তা নিজের উপর থেকে সরাতে চায়, তবে পাল্টা কসম করে। সে দাঁড়ায়, বিচারক শব্দগুলো বলে দেন, আর সে চারটি সাক্ষ্য দেয় যে স্বামী মিথ্যাবাদীদের একজন। তারপর বলে পঞ্চম বাক্য।"
+          },
+          {
+            "en": "Then al-Baghawi draws the limit. Her li'an carries one ruling only: the hadd falls away from her. And if the husband establishes proof of her zina, her li'an does not lift it. Al-Muyassar names the penalty at stake for a married woman, stoning to death, and adds that in this case the two are separated. So her oath does not establish what happened in the house. It stops a penalty because the proof the law demands was never brought, and it leaves the rest with Allah.",
+            "bn": "এরপর বাগাভী সীমাটা টেনে দেন। স্ত্রীর লি'আনের সঙ্গে একটিমাত্র বিধান জড়িত: তার উপর থেকে হদ্দ উঠে যায়। আর স্বামী যদি যিনার পক্ষে প্রমাণ হাজির করে, তবে লি'আন সেই হদ্দ সরাতে পারে না। মুয়াসসার বলে দেয়, বিবাহিত নারীর বেলায় এখানে কোন শাস্তির প্রশ্ন: মৃত্যু পর্যন্ত রজম। সে আরও বলে, এ অবস্থায় দুজনকে আলাদা করে দেওয়া হয়। কাজেই ঘরের ভেতরে কী ঘটেছিল, স্ত্রীর কসম তা প্রতিষ্ঠা করে না। আইন যে প্রমাণ চায়, তা আসেনি বলে শাস্তিটা থেমে যায়। বাকিটা থাকে আল্লাহর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Annulment or Divorce",
+          "bn": "বিবাহ বাতিল, নাকি তালাক"
+        },
+        "p": [
+          {
+            "en": "On the nature of the separation, al-Baghawi lays out a disagreement. For many scholars, and ash-Shafi'i among them, separation by li'an is an annulment (faskh), and it is permanent. Even if the husband later declares himself a liar, his retraction is accepted against him but not in his favour: the hadd for false accusation falls on him and the child is attached to him, yet the permanent prohibition is not lifted. For Abu Hanifa, the separation is a divorce (talaq), so that if the husband retracts, he may marry her again.",
+            "bn": "বিচ্ছেদের প্রকৃতি নিয়ে বাগাভী একটি মতভেদ তুলে ধরেন। শাফেয়ীসহ অনেক আলেমের মতে লি'আনের বিচ্ছেদ হলো বিবাহ বাতিল (ফাসখ), আর তা চিরস্থায়ী। পরে স্বামী নিজেকে মিথ্যাবাদী বললেও তার এ স্বীকারোক্তি গ্রহণ করা হয় তার বিপক্ষে, পক্ষে নয়। মিথ্যা অপবাদের হদ্দ তার উপর পড়ে, সন্তানও তার বলে সাব্যস্ত হয়, কিন্তু চিরস্থায়ী নিষেধাজ্ঞা ওঠে না। আবু হানীফার মতে এই বিচ্ছেদ হলো তালাক। তাই স্বামী নিজের কথা ফিরিয়ে নিলে তাকে আবার বিয়ে করতে পারে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an states that after li'an before a judge the woman is forbidden to that man for good, as foster relatives are forbidden to each other. It relays a prophetic saying to that effect without a grading, so it is only mentioned here. It gives, as Abu Hanifa's ruling, that she may marry another man once her 'idda ends. It does not take up a husband who retracts. Each source is reported as it stands, and no position is taken here.",
+            "bn": "মাআরিফুল কুরআন বলে, বিচারকের সামনে লি'আন হয়ে গেলে ওই নারী সেই পুরুষের জন্য চিরতরে হারাম হয়ে যায়, যেমন দুধ-সম্পর্কের আত্মীয়রা একে অপরের জন্য হারাম। এ প্রসঙ্গে সে নবী ﷺ-এর নামে একটি বাণী উল্লেখ করে, তবে কোনো মান নির্ণয় দেয় না, তাই এখানে শুধু তার উল্লেখটুকু রইল। আবু হানীফার ফয়সালা হিসেবে সে জানায়, ইদ্দত শেষ হলে নারীটি অন্য পুরুষকে বিয়ে করতে পারে। যে স্বামী পরে কথা ফিরিয়ে নেয়, তার প্রসঙ্গ মাআরিফ তোলে না। প্রতিটি উৎস যেমন বলেছে, তেমনই রাখা হলো, কোনো পক্ষ নেওয়া হয়নি।"
+          },
+          {
+            "en": "Who may swear these oaths at all? Al-Baghawi reports that anyone whose oath is valid may make li'an, free or slave, Muslim or dhimmi: the view of Sa'id ibn al-Musayyib, Sulayman ibn Yasar and al-Hasan, held too by Rabi'a, Malik, ath-Thawri, ash-Shafi'i and most scholars. Az-Zuhri, al-Awza'i and the jurists he calls ashab ar-ra'y say li'an runs only between two free Muslims, neither previously punished for false accusation. Al-Baghawi himself argues that the verse's 'those who accuse their wives' draws no such line, as with zihar in 58:2. The article leaves both views standing.",
+            "bn": "এ কসম আদৌ কে করতে পারে? বাগাভী জানান, যার কসম বৈধ, সে-ই লি'আন করতে পারে: স্বাধীন হোক বা দাস, মুসলিম হোক বা যিম্মী। এ মত সাঈদ ইবনুল মুসাইয়্যিব, সুলাইমান ইবন ইয়াসার ও হাসানের। রাবীআ, মালিক, সাওরী, শাফেয়ী এবং অধিকাংশ আলেমও তা-ই বলেন। অন্যদিকে যুহরী, আওযাঈ এবং যাঁদের তিনি আসহাবুর রায় বলেন, তাঁদের মতে লি'আন চলে কেবল দুজন স্বাধীন মুসলিমের মধ্যে, যাদের কেউ আগে মিথ্যা অপবাদের দণ্ড পায়নি। বাগাভী নিজে যুক্তি দেন, 'যারা নিজেদের স্ত্রীদের উপর অপবাদ দেয়' কথাটিতে এমন কোনো ভেদরেখা নেই, যেমন ৫৮:২ আয়াতে যিহারের বেলায়ও নেই। এখানে দুটি মতই পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Sentences, Word for Word",
+          "bn": "পাঁচ বাক্য, হুবহু"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the apparent sense of the verses as making these exact words a condition of li'an, from him and from her, and their order too: nothing may be left out and nothing swapped for something else. Li'an, he adds, belongs to a husband who accuses his wife, not the reverse. Al-Baghawi agrees on the words: if someone says only some of them, no ruling attaches. Abu Hanifa, he reports, held that saying most of the words stands in for all of them.",
+            "bn": "সা'দী আয়াতগুলোর বাহ্যিক অর্থ থেকে বলেন, লি'আনে এই শব্দগুলোই শর্ত, স্বামীর দিক থেকেও, স্ত্রীর দিক থেকেও। তাদের ক্রমও শর্ত। কিছুই বাদ দেওয়া যাবে না, কোনো শব্দের জায়গায় অন্য শব্দ বসানো যাবে না। তিনি আরও বলেন, লি'আন কেবল স্বামীর জন্য, যখন সে স্ত্রীর উপর অপবাদ দেয়। উল্টোটা নয়। শব্দের বেলায় বাগাভীও একমত: কেউ যদি পাঁচটি বাক্যের কিছু অংশ বলে, তাতে কোনো বিধান জড়ায় না। তবে তিনি জানান, আবু হানীফার মতে অধিকাংশ শব্দ বলে ফেললে তা পুরোটার জায়গা নেয়।"
+          },
+          {
+            "en": "Al-Baghawi lists four ways the oath is made weightier. The first is the set number of words, which may not be cut. The second is the place, the noblest at hand: between the Corner and the Station in Makka, at the minbar in Madina, at the minbar of the main mosque elsewhere. The third is the time, after 'Asr. The fourth is a gathering of at least four people, which is recommended. On whether place and time are required or only recommended, he gives two views. Li'an is valid only before the judge or his deputy.",
+            "bn": "বাগাভী চারটি বিষয়ের কথা বলেন, যা দিয়ে কসমকে আরও ভারী করা হয়। প্রথমত, নির্ধারিত সংখ্যার শব্দ, যা কমানো চলে না। দ্বিতীয়ত, স্থান, হাতের কাছে সবচেয়ে মর্যাদার জায়গা: মক্কায় রুকন ও মাকামের মাঝখানে, মদীনায় মিম্বারের কাছে, অন্য শহরে জামে মসজিদের মিম্বারের কাছে। তৃতীয়ত, সময়: আসরের পরে। চতুর্থত, অন্তত চারজন মানুষের উপস্থিতি, যা মুস্তাহাব। স্থান ও সময় বাধ্যতামূলক, নাকি শুধু মুস্তাহাব, এ নিয়ে তিনি দুটি মত উল্লেখ করেন। বিচারক বা তাঁর প্রতিনিধির সামনে ছাড়া লি'আন শুদ্ধ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict for Onlookers",
+          "bn": "দর্শকের হাতে কোনো রায় নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse sets a procedure between a wife and a husband, under oath, before a judge. It does not presume which spouse is lying: 'Allah knows that one of you is a liar.' Ibn Kathir's remark about the usual case explains a word; it licenses no one to treat an accused woman as guilty. The verse licenses nothing against any living person or community: no private accusation, no shaming of a woman or her child, no harm, and no reopening of what the court has closed.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি স্বামী ও স্ত্রীর মধ্যে, কসমের মাধ্যমে, বিচারকের সামনে একটি প্রক্রিয়া ঠিক করে দেয়। কে মিথ্যা বলছে, তা আগে থেকে ধরে নেয় না: 'আল্লাহ জানেন, তোমাদের দুজনের একজন মিথ্যাবাদী।' সাধারণত কী ঘটে, ইবন কাসীরের সে কথা একটি শব্দের ব্যাখ্যা মাত্র। কোনো অভিযুক্ত নারীকে দোষী ধরে নেওয়ার অনুমতি তা কাউকে দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: না গোপনে অভিযোগ, না কোনো নারী বা তার সন্তানকে লজ্জা দেওয়া, না কোনো ক্ষতি, না আদালতের বন্ধ করা বিষয় আবার খুঁচিয়ে তোলা।"
+          },
+          {
+            "en": "For the rest of us, the verse ends on a sentence spoken by someone who alone knew, before the One who knows. Every onlooker that day knew nothing, and so do we. The wrath it names belongs, on Ibn Kathir's definition, to whoever knows the truth and turns from it. That is a test each of us can run only on ourselves. And the very next verse (24:10) speaks of Allah's favour and mercy, and of Him as the One who accepts repentance.",
+            "bn": "আমাদের বাকিদের জন্য আয়াতটি শেষ হয় এমন এক বাক্যে, যা বলেছে এমন একজন, যে একাই জানত, আর বলেছে সেই সত্তার সামনে, যিনি জানেন। সেদিন যারা দেখছিল, তারা কিছুই জানত না। আমরাও জানি না। ইবন কাসীরের সংজ্ঞায় এখানে যে গযবের কথা, তা তার জন্য, যে সত্য জেনেও মুখ ফিরিয়ে নেয়। এ পরীক্ষা প্রত্যেকে কেবল নিজের উপরই চালাতে পারে। আর ঠিক পরের আয়াত (২৪:১০) কথা বলে আল্লাহর অনুগ্রহ ও রহমতের, আর তাঁর তওবা কবুলকারী হওয়ার।"
+          }
+        ]
+      }
+    ]
+  },
   "24:12": {
     "sections": [
       {

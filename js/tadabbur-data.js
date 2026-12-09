@@ -49411,6 +49411,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The dying man begs for one more chance to do good; you still have that chance, so do today what he would ask to go back for.",
     "lessonBn": "মৃত্যুপথযাত্রী মানুষটি নেক কাজের জন্য আর একটা সুযোগ ভিক্ষা চায়। সেই সুযোগ এখনো আপনার হাতে, তাই সে যার জন্য ফিরে আসতে চাইবে, তা আজই করুন।"
+  },
+  "24:9": {
+    "reflectionEn": "Four times she has sworn that her husband is lying. Then comes a fifth sentence, and in it she calls the wrath of Allah down on herself if he is the one telling the truth. No witness saw what happened, and the court does not pretend to know. Only the two of them know, and Allah. The verse never says which of them lied; it leaves one of them to answer before the One who knows, and hands no one else a verdict. So when I hear a charge against someone and saw nothing, do I wait, or rush to fill the silence? And is there anything I know to be true that I keep turning away from?",
+    "reflectionBn": "চারবার সে কসম খেয়ে বলেছে, তার স্বামী মিথ্যা বলছে। তারপর আসে পঞ্চম বাক্য। এবার সে নিজের উপরই আল্লাহর গযব ডেকে আনে, যদি স্বামীই সত্য বলে থাকে। কী ঘটেছিল, কোনো সাক্ষী দেখেনি। আদালতও জানার ভান করে না। জানে শুধু ওরা দুজন, আর জানেন আল্লাহ। কে মিথ্যা বলেছে, আয়াত তা বলে দেয় না। দুজনের একজন জবাব দেবে সেই সত্তার সামনে, যিনি সব জানেন। বাইরের কারও হাতে রায় তুলে দেওয়া হয়নি। তাহলে আমি যখন কারও বিরুদ্ধে অভিযোগ শুনি, অথচ নিজে কিছুই দেখিনি, তখন কি অপেক্ষা করি, নাকি নীরবতাটুকু নিজের অনুমান দিয়ে ভরে ফেলি? আর এমন কোনো সত্য কি আছে, যা আমি জানি, তবু বারবার মুখ ফিরিয়ে নিই?",
+    "pointsEn": [
+      "When two people's accounts clash and I saw nothing, do I quietly take a side anyway?",
+      "Is there a word I have said about someone that I would not dare to stake myself on before Allah?",
+      "What do I know about my own conduct that no one else knows, and am I facing it or turning from it?",
+      "When a matter has been closed by those with the right to close it, do I keep reopening it with my tongue?",
+      "Which hidden matter do I need to leave with Allah instead of carrying it as a suspicion?"
+    ],
+    "pointsBn": [
+      "দুজনের কথা যখন মেলে না, আর আমি নিজে কিছুই দেখিনি, তখনো কি মনে মনে একজনের পক্ষ নিয়ে ফেলি?",
+      "কারও সম্পর্কে এমন কোনো কথা কি বলেছি, যার দায় আল্লাহর সামনে নিজের ঘাড়ে নেওয়ার সাহস আমার হতো না?",
+      "নিজের আমল সম্পর্কে আমি এমন কী জানি, যা আর কেউ জানে না? সে সত্যের মুখোমুখি হচ্ছি, নাকি তা থেকে সরে যাচ্ছি?",
+      "যাদের হাতে মীমাংসার অধিকার, তারা যে বিষয় মিটিয়ে দিয়েছে, আমি কি মুখের কথায় তা বারবার খুঁচিয়ে তুলি?",
+      "কোন গোপন বিষয়টি সন্দেহ হয়ে মনে পুষে না রেখে আল্লাহর হাতে ছেড়ে দেওয়া দরকার?"
+    ],
+    "lessonEn": "Where no witness saw, leave the verdict to Allah who knows, and never turn away from a truth you know about yourself.",
+    "lessonBn": "যেখানে কোনো সাক্ষী দেখেনি, সেখানে রায় ছেড়ে দিন আল্লাহর হাতে, যিনি জানেন। আর নিজের সম্পর্কে যে সত্য আপনি জানেন, তা থেকে কখনো মুখ ফিরিয়ে নেবেন না।"
   }
 };
 
