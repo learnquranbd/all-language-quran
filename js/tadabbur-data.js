@@ -43939,6 +43939,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not decide in advance what a sign will turn out to be; a verdict reached before the evidence locks the door from inside, and no sign can open it.",
     "lessonBn": "নিদর্শন আসার আগেই ঠিক করে রাখবেন না সেটা কী হবে। প্রমাণের আগে দেওয়া রায় দরজাটা ভেতর থেকে বন্ধ করে দেয়, আর কোনো নিদর্শন তখন আর তা খুলতে পারে না।"
+  },
+  "7:107": {
+    "reflectionEn": "Pharaoh asked for a sign and set the terms himself: bring it, if you are truthful. The answer takes six words in Arabic. The staff is thrown, and there before everyone is a serpent, plain to see. No hidden room, no delay, no speech. Proof has arrived on Pharaoh's own conditions. What he does with it fills the rest of the story. His court gives it a name, and later, under pressure, his people promise to believe and to let the Children of Israel go, then break the promise once the pressure lifts. The verse turns the question back on me. When I ask for proof, am I ready to be moved by it? And the promises I make when cornered, do I keep them when I am free?",
+    "reflectionBn": "ফেরাউন নিদর্শন চেয়েছিল, শর্তও দিয়েছিল নিজেই: সত্যবাদী হলে নিয়ে এসো। জবাব এল আরবিতে মাত্র ছয় শব্দে। লাঠি ফেলা হলো, আর সবার চোখের সামনে তা হয়ে গেল স্পষ্ট এক অজগর। কোনো গোপন কামরা নেই, দেরি নেই, বক্তৃতাও নেই। ফেরাউনের নিজের শর্তেই প্রমাণ হাজির। এরপর সে প্রমাণ নিয়ে সে কী করল, সেটাই বাকি কাহিনি। তার সভাসদেরা একে একটা নাম দিয়ে দিল। পরে বিপদে পড়ে তার লোকেরা কথা দিল, ঈমান আনবে আর বনী ইসরাঈলকে ছেড়ে দেবে। বিপদ কাটতেই সে কথা ভেঙে ফেলল। আয়াতটা প্রশ্নটা ফিরিয়ে দেয় আমার দিকে। আমি যখন প্রমাণ চাই, প্রমাণ এলে বদলাতে কি আমি তৈরি? আর কোণঠাসা অবস্থায় যে কথা দিই, মুক্ত হলে কি তা রাখি?",
+    "pointsEn": [
+      "What am I waiting to see proved before I change, and if it came tomorrow, would I actually change?",
+      "Which promise did I make to Allah in a hard hour that I quietly dropped once the hour had passed?",
+      "When proof meets the very terms I set for it, do I accept it, or do I move the terms?",
+      "Is the truth I hold something I could show in the open, or does it only survive where nobody checks?",
+      "What am I holding on to that I already know I should let go?"
+    ],
+    "pointsBn": [
+      "বদলানোর আগে আমি কোন জিনিসের প্রমাণ দেখার অপেক্ষায় আছি? কাল যদি সে প্রমাণ আসে, আমি কি সত্যিই বদলাব?",
+      "কঠিন সময়ে আল্লাহকে কোন কথা দিয়েছিলাম, যা সময়টা পার হতেই চুপচাপ ভুলে গেছি?",
+      "আমার নিজের বেঁধে দেওয়া শর্তেই যখন প্রমাণ আসে, আমি কি তা মেনে নিই, নাকি শর্তটাই সরিয়ে দিই?",
+      "যে সত্য আমি ধরে আছি, তা কি প্রকাশ্যে দেখানো যায়? নাকি তা টিকে থাকে শুধু সেখানে, যেখানে কেউ যাচাই করে না?",
+      "কোন জিনিস আমি আঁকড়ে আছি, যা ছেড়ে দেওয়া উচিত বলে আমি নিজেই জানি?"
+    ],
+    "lessonEn": "Ask for proof only if you are ready to follow it, and keep the promises you make when cornered after the pressure has lifted.",
+    "lessonBn": "প্রমাণ চাইবেন তখনই, যখন তা মেনে চলতে আপনি প্রস্তুত। আর কোণঠাসা অবস্থায় যে কথা দেন, বিপদ কেটে গেলেও তা রাখুন।"
   }
 };
 

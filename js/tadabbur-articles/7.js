@@ -8331,6 +8331,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answered in Six Words",
+          "bn": "চ্যালেঞ্জের জবাবে ছয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "From 7:103 Surah al-A'raf follows Musa (AS) into Pharaoh's court without a break. Musa names the Lord who sent him (7:104), binds himself to say nothing about Allah but the truth, and asks that the Children of Israel be sent with him (7:105). Pharaoh does not refuse outright. He sets a test: if you have come with a sign, bring it, if you are of the truthful (7:106). The reply in 7:107 is not a sentence from Musa at all. It is an act, told in six Arabic words.",
+            "bn": "৭:১০৩ থেকে সূরা আল-আ'রাফ কোনো বিরতি ছাড়াই মূসা (আঃ)-এর সঙ্গে ফেরাউনের দরবারে ঢুকে পড়ে। মূসা জানিয়ে দেন কোন রব তাঁকে পাঠিয়েছেন (৭:১০৪)। নিজের ওপর শর্ত চাপান, আল্লাহর ব্যাপারে সত্য ছাড়া কিছু বলবেন না। তারপর দাবি জানান, বনী ইসরাঈলকে তাঁর সঙ্গে ছেড়ে দেওয়া হোক (৭:১০৫)। ফেরাউন সরাসরি না বলে না। সে পরীক্ষা ঠিক করে দেয়: নিদর্শন নিয়ে এসে থাকলে দেখাও, যদি সত্যবাদী হও (৭:১০৬)। ৭:১০৭ আয়াতে যে জবাব আসে, তা মূসার মুখের কোনো বাক্য নয়। জবাবটা একটা কাজ, আর আরবিতে তা বলা হয়েছে মাত্র ছয়টি শব্দে।"
+          },
+          {
+            "en": "Fa-alqa 'asahu fa-idha hiya thu'banun mubin: so he threw his staff, and suddenly it was a serpent, manifest. The commentators' notes on the word thu'ban, the reports of the serpent's size, and the account of Pharaoh leaving his throne are gathered in the article on 7:109, and they are not repeated here. This article stays with what is left: how the sign was given, what the word mubin adds, and what Pharaoh is reported to have cried out while the serpent faced him.",
+            "bn": "ফাআলকা আসাহু ফাইযা হিয়া সু'বানুম মুবীন: তখন সে তার লাঠি ফেলল, আর সঙ্গে সঙ্গে তা হয়ে গেল প্রকাশ্য এক অজগর। সু'বান শব্দ নিয়ে তাফসীরকারদের ব্যাখ্যা, সাপটার আকার নিয়ে নানা বর্ণনা, আর ফেরাউনের সিংহাসন ছেড়ে লাফিয়ে নামার ঘটনা ৭:১০৯ আয়াতের প্রবন্ধে একসঙ্গে আছে। এখানে সেগুলো আর বলা হবে না। এ প্রবন্ধ থাকবে বাকি বিষয়গুলো নিয়ে: নিদর্শনটা কীভাবে দেখানো হলো, মুবীন শব্দটা কী যোগ করে, আর সাপটা সামনে দাঁড়িয়ে থাকার সময় ফেরাউন চিৎকার করে কী বলেছিল বলে বর্ণনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Throw for an Answer",
+          "bn": "কথার জবাবে নিক্ষেপ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his short note with the verb: alqa, to throw or cast, is used both of bodies and of meanings. In Arabic a person can cast a stone, and a person can cast a word. Here the verb takes a body, the staff. Read beside 7:106 the choice is telling, because Pharaoh's demand was made entirely in words, and the reply is made with a thing that can be seen. The verse records no sentence from Musa (AS) between the demand and the throw.",
+            "bn": "কুরতুবী তাঁর ছোট্ট টীকা শুরু করেন ক্রিয়াটি দিয়ে। আলকা, মানে ছুড়ে ফেলা, শব্দটা দেহের বেলায়ও ব্যবহার হয়, অর্থের বেলায়ও। আরবিতে মানুষ পাথর ছোড়ে, কথাও ছোড়ে। এখানে ক্রিয়ার কর্ম একটা দেহ, লাঠি। ৭:১০৬-এর পাশে রেখে পড়লে বিষয়টা চোখে পড়ে। ফেরাউনের দাবি ছিল পুরোটাই কথায়, আর জবাব এল এমন জিনিস দিয়ে, যা চোখে দেখা যায়। দাবি আর নিক্ষেপের মাঝখানে আয়াতটি মূসা (আঃ)-এর মুখে কোনো বাক্য রাখেনি।"
+          },
+          {
+            "en": "Pharaoh's demand closed with a condition: in kunta mina as-sadiqin, if you are of the truthful. A claim to be truthful can be met with more claims, or with something that can be checked, and Musa gives the second. As-Sa'di keeps the scene on the floor of the hall: Musa threw his staff on the ground. Al-Muyassar's whole note is the plain sequence, that he threw it and it turned into a great snake, apparent to every eye. Neither adds speech, ceremony or delay to the six words.",
+            "bn": "ফেরাউনের দাবির শেষে একটা শর্ত ছিল: ইন কুনতা মিনাস সাদিকীন, যদি তুমি সত্যবাদী হও। সত্যবাদিতার দাবির জবাবে আরও দাবি দেওয়া যায়, আবার যাচাই করা যায় এমন কিছুও হাজির করা যায়। মূসা দ্বিতীয় পথটা নেন। সা'দী দৃশ্যটা রাখেন দরবারের মেঝেতেই: মূসা লাঠিটা মাটিতে ফেললেন। মুয়াসসারের পুরো টীকা কেবল ঘটনার ক্রম: তিনি লাঠি ফেললেন, আর তা হয়ে গেল বিশাল এক সাপ, সবার চোখে স্পষ্ট। ছয়টি শব্দের সঙ্গে কেউই কোনো বক্তৃতা, আনুষ্ঠানিকতা বা দেরি জুড়ে দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Hidden in the Hall",
+          "bn": "দরবারে কিছুই আড়ালে নয়"
+        },
+        "p": [
+          {
+            "en": "The last word, mubin, carries the most weight. At-Tabari reads it as a snake that shows itself to whoever sees it to be a snake, and al-Qurtubi as a snake with no ambiguity in it, la labsa fiha. Ma'arif al-Qur'an draws out what the word says about the setting: the miracle took place openly before the eyes of Pharaoh's people, and was not performed secretly in a hidden or secluded place, as magicians usually do. The sign asked for no dim room and no trust.",
+            "bn": "শেষ শব্দ মুবীনের ওপরই সবচেয়ে বেশি ভার। তাবারীর ব্যাখ্যায় এমন সাপ, যে দেখবে তার কাছেই স্পষ্ট যে এটা সাপ। কুরতুবী বলেন, এমন সাপ যাতে কোনো অস্পষ্টতা নেই, লা লাবসা ফীহা। শব্দটা ঘটনার পরিবেশ সম্পর্কে কী বলে, মাআরিফুল কুরআন তা খুলে দেখায়। মুজিযাটা ঘটেছিল ফেরাউনের লোকদের চোখের সামনে, প্রকাশ্যে। জাদুকরেরা সাধারণত যেমন গোপন কোনো কোণে বা নির্জন জায়গায় খেলা দেখায়, তেমন কিছু এখানে ছিল না। এ নিদর্শনের জন্য আধো-অন্ধকার ঘর লাগেনি, কারও বিশ্বাসের ওপর ভরসাও লাগেনি।"
+          },
+          {
+            "en": "Surah ash-Shu'ara tells the same moment and shows why the word fits. There Musa asks, awa-law ji'tuka bi-shay'in mubin: even if I brought you something manifest (26:30)? Pharaoh replies, then bring it, if you are of the truthful (26:31). Then 26:32 repeats 7:107 word for word: fa-alqa 'asahu fa-idha hiya thu'banun mubin. The thing promised as mubin arrives as mubin. The adjective is the fulfilment of a stated offer, and in both surahs it answers the same condition about truthfulness.",
+            "bn": "সূরা আশ-শুআরা একই মুহূর্তের বর্ণনা দেয়, আর সেখান থেকে বোঝা যায় শব্দটা কেন এত মানানসই। সেখানে মূসা জিজ্ঞেস করেন, আওয়া লাও জি'তুকা বিশাইয়িম মুবীন: আমি যদি তোমার কাছে স্পষ্ট কিছু নিয়ে আসি, তবুও (২৬:৩০)? ফেরাউন বলে, তাহলে আনো, যদি সত্যবাদী হও (২৬:৩১)। তারপর ২৬:৩২ আয়াত হুবহু ৭:১০৭-এর শব্দগুলোই আবার বলে: ফাআলকা আসাহু ফাইযা হিয়া সু'বানুম মুবীন। যা 'মুবীন' হবে বলে কথা দেওয়া হয়েছিল, তা এল 'মুবীন' হয়েই। বিশেষণটা আগে দেওয়া এক প্রস্তাবের পূরণ। আর দুই সূরাতেই তা জবাব দেয় সত্যবাদিতার সেই একই শর্তের।"
+          },
+          {
+            "en": "The next verse keeps the same eye on the audience. The hand drawn out in 7:108 is white lin-nazirin, for those looking. Both signs are described by what the onlookers could see, not by anything Musa claimed about them. As-Sa'di says the same of the serpent, that they were watching it. A proof of this kind invites inspection. It does not need the viewer's goodwill to work, and it leaves the viewer with only one question still open: what he will do now that he has seen.",
+            "bn": "পরের আয়াতও দর্শকদের দিকেই নজর রাখে। ৭:১০৮ আয়াতে বের করে আনা হাতটা সাদা, লিন্নাযিরীন, যারা তাকিয়ে ছিল তাদের চোখে। দুটি নিদর্শনেরই বর্ণনা দেওয়া হয়েছে দর্শকেরা যা দেখতে পাচ্ছিল তা দিয়ে, মূসা সেগুলো নিয়ে কী দাবি করলেন তা দিয়ে নয়। সা'দীও সাপ সম্পর্কে একই কথা বলেন: তারা তা দেখছিল। এমন প্রমাণ যাচাইয়ের ডাক দেয়। কাজ করার জন্য দর্শকের সদিচ্ছার দরকার পড়ে না। দর্শকের সামনে খোলা থাকে শুধু একটা প্রশ্ন: দেখার পর এখন সে কী করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unusual, Not Impossible",
+          "bn": "অস্বাভাবিক, তবে অসম্ভব নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an pauses on the event itself. The staff's change into a real serpent, it says, is not in fact as totally impossible as it seems; it is surprising because it is unusual. A miracle has to be an unusual act, beyond the power of a common individual. On this account the point of the sign is not spectacle. Allah shows miracles through His prophets, Ma'arif says, so that people understand that they are true prophets of Allah.",
+            "bn": "মাআরিফুল কুরআন ঘটনাটার ওপর একটু থামে। তার মতে, লাঠির সত্যিকারের সাপে পরিণত হওয়া আপাতদৃষ্টিতে যতটা অসম্ভব মনে হয়, আসলে ততটা নয়। বিস্ময় জাগায় কারণ তা অস্বাভাবিক। মুজিযাকে হতে হয় অস্বাভাবিক কাজ, সাধারণ মানুষের সাধ্যের বাইরে। এ ব্যাখ্যায় নিদর্শনের উদ্দেশ্য চমক দেখানো নয়। মাআরিফুল কুরআন বলে, আল্লাহ তাঁর নবীদের মাধ্যমে মুজিযা দেখান, যাতে মানুষ বুঝতে পারে যে তাঁরা আল্লাহর সত্য নবী।"
+          },
+          {
+            "en": "That purpose fits the exchange exactly. Musa had said in 7:105, qad ji'tukum bi-bayyinatin min rabbikum, I have come to you with clear evidence from your Lord. Pharaoh's reply questioned his truthfulness, not his sanity or his skill. The sign therefore answers the question that was asked. It does not prove that Musa is powerful; it shows that He who sent him is, and that the man who said he would speak only the truth about Allah had in fact spoken it.",
+            "bn": "উদ্দেশ্যটা কথোপকথনের সঙ্গে হুবহু মিলে যায়। ৭:১০৫ আয়াতে মূসা বলেছিলেন, কাদ জি'তুকুম বিবাইয়িনাতিম মির রাব্বিকুম: তোমাদের রবের কাছ থেকে আমি স্পষ্ট প্রমাণ নিয়ে এসেছি। ফেরাউনের জবাবে প্রশ্ন উঠেছিল তাঁর সত্যবাদিতা নিয়ে, তাঁর বুদ্ধি বা দক্ষতা নিয়ে নয়। নিদর্শন তাই ঠিক সেই প্রশ্নেরই জবাব দেয়, যা করা হয়েছিল। এতে মূসার ক্ষমতা প্রমাণ হয় না। প্রমাণ হয় যিনি তাঁকে পাঠিয়েছেন তাঁর ক্ষমতা। আর যে মানুষ বলেছিলেন আল্লাহর ব্যাপারে শুধু সত্যই বলবেন, তিনি যে সত্যই বলেছিলেন, তাও স্পষ্ট হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Staff Fell",
+          "bn": "লাঠি পড়ার আগের মুহূর্ত"
+        },
+        "p": [
+          {
+            "en": "Wahb ibn Munabbih gives a lead-in, recorded by at-Tabari and by Ibn Kathir. When Musa entered, Pharaoh asked, do I know you? Musa said yes. Pharaoh said, did we not raise you among us as a child? These are the words of 26:18. Musa gave the answer he gave, and Pharaoh said, seize him. Musa got in first, fa-badarahu, and threw his staff. Ibn Kathir notes that Ibn Jarir, Ahmad in his Zuhd and Ibn Abi Hatim carry this account, and closes: there is strangeness in the way it is told.",
+            "bn": "ওয়াহব ইবন মুনাব্বিহ ঘটনার শুরুটা বর্ণনা করেন, আর তাবারী ও ইবন কাসীর দুজনেই তা এনেছেন। মূসা দরবারে ঢুকলে ফেরাউন জিজ্ঞেস করল, আমি কি তোমাকে চিনি? মূসা বললেন, হ্যাঁ। ফেরাউন বলল, শৈশবে আমরা কি তোমাকে আমাদের মধ্যে লালন-পালন করিনি? এগুলো ২৬:১৮ আয়াতের শব্দ। মূসা যা জবাব দেওয়ার দিলেন। ফেরাউন বলল, ওকে ধরো। মূসা তার আগেই, ফাবাদারাহু, লাঠি ফেলে দিলেন। ইবন কাসীর জানান, ইবন জারীর, আহমাদ তাঁর যুহদ গ্রন্থে এবং ইবন আবী হাতিম এটি বর্ণনা করেছেন। শেষে বলেন: এর বর্ণনাধারায় অস্বাভাবিকতা আছে।"
+          },
+          {
+            "en": "Two shorter reports in at-Tabari describe the serpent's approach. Qatada says it was a snake that almost leapt upon him, kada yatasawwaruhu, which the text explains as kada yathibu 'alayhi. Ikrima reports from Ibn Abbas (RA), through Sufyan ibn 'Uyaynah, that it set one jaw at the foot of the dome and the other at its top; Sufyan showed the shape with his thumb and forefinger, like an arch. When it was about to take him, Pharaoh said, Musa, take it, and Musa took it in his hand.",
+            "bn": "তাবারীতে আরও দুটি ছোট বর্ণনা আছে সাপটার এগিয়ে আসা নিয়ে। কাতাদা বলেন, সাপটা প্রায় তার ওপর লাফিয়ে পড়ছিল, কাদা ইয়াতাসাওয়ারুহু। তাবারীর পাঠেই এর ব্যাখ্যা দেওয়া আছে: কাদা ইয়াসিবু আলাইহি, প্রায় তার ওপর ঝাঁপ দিচ্ছিল। ইকরিমা ইবন আব্বাস (রাঃ) থেকে, সুফিয়ান ইবন উয়াইনার সূত্রে বর্ণনা করেন: সাপটা একটা চোয়াল রাখল গম্বুজের গোড়ায়, অন্যটা তার চূড়ায়। সুফিয়ান বুড়ো আঙুল আর তর্জনী দিয়ে খিলানের মতো আকারটা দেখিয়েছিলেন। সাপটা যখন তাকে ধরতে যাচ্ছে, ফেরাউন বলল, মূসা, এটাকে ধরো। মূসা হাত দিয়ে সেটা ধরলেন।"
+          },
+          {
+            "en": "In Ikrima's report the serpent then returned to a staff, as it had been the first time. Each of these accounts comes with a name attached, Wahb, Qatada, Ikrima from Ibn Abbas, and none of them is a word of the Prophet ﷺ. They are kept here as what their narrators said about the scene. The verse itself commits to none of these details. What it states is the throw, the sudden serpent, and its plainness to every eye in the hall.",
+            "bn": "ইকরিমার বর্ণনায় এরপর সাপটা আবার লাঠি হয়ে যায়, প্রথমবার যেমন ছিল তেমনই। প্রতিটি বর্ণনার গায়ে একজন বর্ণনাকারীর নাম আছে: ওয়াহব, কাতাদা, ইবন আব্বাস থেকে ইকরিমা। এর কোনোটিই নবী ﷺ-এর বাণী নয়। এখানে সেগুলো রাখা হয়েছে কেবল দৃশ্যটা নিয়ে তাঁদের বক্তব্য হিসেবে। আয়াত নিজে এসব খুঁটিনাটির কোনোটির দায় নেয় না। আয়াত যা বলে তা হলো নিক্ষেপ, হঠাৎ অজগর হয়ে যাওয়া, আর দরবারের প্রতিটি চোখে তার স্পষ্ট হয়ে ওঠা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Take It, and I Will Believe",
+          "bn": "সরাও, আমি ঈমান আনব"
+        },
+        "p": [
+          {
+            "en": "As-Suddi's report, recorded by at-Tabari and Ibn Kathir, adds what Pharaoh said. The serpent turned towards him to take him; he was terrified, leapt up and cried: O Musa, take it, and I believe in you, and I will send the Children of Israel with you. Musa took it, and it became a staff again. Al-Baghawi gives the same cry with an oath in front of it, I adjure you by the One who sent you, and adds that Pharaoh then asked, have you another sign? Musa said yes.",
+            "bn": "সুদ্দীর বর্ণনা তাবারী ও ইবন কাসীর দুজনেই এনেছেন, আর তাতে ফেরাউনের মুখের কথাও আছে। সাপটা তাকে ধরতে তার দিকে ফিরল। সে আতঙ্কে লাফিয়ে উঠে চিৎকার করল: হে মূসা, এটাকে ধরো, আমি তোমার প্রতি ঈমান আনছি, আর বনী ইসরাঈলকে তোমার সঙ্গে পাঠিয়ে দেব। মূসা সেটা ধরলেন, আর তা আবার লাঠি হয়ে গেল। বাগাভী একই আর্তনাদ আনেন, তবে তার আগে একটা কসম জুড়ে: যিনি তোমাকে পাঠিয়েছেন তাঁর দোহাই দিয়ে বলছি। বাগাভী আরও বলেন, এরপর ফেরাউন জিজ্ঞেস করল, তোমার কাছে কি আর কোনো নিদর্শন আছে? মূসা বললেন, হ্যাঁ।"
+          },
+          {
+            "en": "The second half of that cry is Musa's own request handed back to him. In 7:105 he had said fa-arsil ma'iya bani Isra'il, send the Children of Israel with me. In the report Pharaoh offers exactly that, together with belief, the moment he is cornered. The surah itself, apart from any report, later records a promise of the same shape from Pharaoh's people: we will surely believe you, and we will send the Children of Israel with you (7:134). The verse after it records what became of that promise (7:135).",
+            "bn": "ওই আর্তনাদের দ্বিতীয় অংশটা মূসার নিজেরই দাবি, তাঁকেই ফিরিয়ে দেওয়া। ৭:১০৫ আয়াতে তিনি বলেছিলেন, ফাআরসিল মাইয়া বানী ইসরাঈল: বনী ইসরাঈলকে আমার সঙ্গে পাঠিয়ে দাও। বর্ণনায় কোণঠাসা হওয়ামাত্র ফেরাউন ঠিক সেটাই দিতে চায়, সঙ্গে ঈমানও। কোনো বর্ণনার ওপর নির্ভর না করেই সূরাটি পরে ফেরাউনের লোকদের মুখে একই ধাঁচের এক প্রতিশ্রুতি তুলে ধরে: আমরা অবশ্যই তোমার প্রতি ঈমান আনব, আর বনী ইসরাঈলকে অবশ্যই তোমার সঙ্গে পাঠিয়ে দেব (৭:১৩৪)। সেই প্রতিশ্রুতির কী হলো, তা বলে ঠিক পরের আয়াত (৭:১৩৫)।"
+          },
+          {
+            "en": "There the Arabic reads idha hum yankuthun, and at once they broke their word. The same small word idha that brings the serpent so suddenly in 7:107 brings the breaking just as suddenly in 7:135. That passage has its own place later in the surah, and it is only pointed to here. If as-Suddi's report is right, the pattern began in this hall: a promise made while the jaws were open, and, in al-Baghawi's version, the very next words already asking for another sign.",
+            "bn": "সেখানে আরবিতে আছে ইযা হুম ইয়ানকুসূন: আর সঙ্গে সঙ্গেই তারা কথা ভেঙে ফেলল। ৭:১০৭ আয়াতে যে ছোট্ট শব্দ 'ইযা' সাপটাকে হঠাৎ হাজির করে, ৭:১৩৫ আয়াতে সেই শব্দই প্রতিশ্রুতি ভাঙাকেও ঠিক তেমন হঠাৎ করে আনে। সে অংশের আলোচনা সূরার পরের দিকে নিজের জায়গায় হবে, এখানে শুধু ইঙ্গিত দেওয়া হলো। সুদ্দীর বর্ণনা ঠিক হলে ধারাটা শুরু হয়েছিল এই দরবারেই। সাপের চোয়াল খোলা থাকতেই প্রতিশ্রুতি দেওয়া হলো। আর বাগাভীর বর্ণনায়, ঠিক পরের কথাতেই আরেকটা নিদর্শন চাওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports With Names Attached",
+          "bn": "নামসহ বর্ণনা, হাদীস নয়"
+        },
+        "p": [
+          {
+            "en": "No tafsir read for 7:107 attaches a narration from the Prophet ﷺ to this verse, and none records an occasion of revelation for it. The long account that Ibn Kathir calls the hadith al-futun reaches at-Tabari and Ibn Kathir through Sa'id ibn Jubayr from Ibn Abbas (RA). It is a Companion's report about the story, not a saying of the Prophet ﷺ, and it is mentioned here only as such. Everything else quoted above is likewise a report, held under the name of the one who gave it.",
+            "bn": "৭:১০৭ আয়াতের জন্য পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বর্ণনা জুড়ে দেয়নি, আর অবতীর্ণ হওয়ার কোনো প্রেক্ষাপটও উল্লেখ করেনি। ইবন কাসীর যে দীর্ঘ বিবরণকে হাদীসুল ফুতূন বলেন, তা তাবারী ও ইবন কাসীরের কাছে পৌঁছেছে সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) থেকে। এটি কাহিনি নিয়ে একজন সাহাবীর বর্ণনা, নবী ﷺ-এর বাণী নয়। এখানে এর উল্লেখ শুধু সে হিসেবেই। ওপরে উদ্ধৃত বাকি সব কিছুও বর্ণনা, যিনি বলেছেন তাঁর নামেই রাখা।"
+          },
+          {
+            "en": "The verse describes what the text describes: one king, one court, one sign given at one hour to one prophet who had been asked for it. Musa (AS) did in it exactly what he was sent to do, and nothing in it reflects on him but obedience. Pharaoh's demand and his court's answer belong to them. The verse licenses nothing against any living person or community, whether a nation, a ruler's descendants, or a reader's opponents, and it gives no one a right to call another person Pharaoh.",
+            "bn": "আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: একজন রাজা, একটি দরবার, এক মুহূর্তে একজন নবীর দেখানো একটি নিদর্শন, যা তাঁর কাছে চাওয়া হয়েছিল। মূসা (আঃ) এখানে ঠিক তাই করেছেন, যা করার জন্য তাঁকে পাঠানো হয়েছিল। এতে তাঁর সম্পর্কে আনুগত্য ছাড়া আর কিছুই প্রকাশ পায় না। ফেরাউনের দাবি আর তার দরবারের জবাব তাদেরই। কোনো জাতি, কোনো শাসকের বংশধর বা পাঠকের প্রতিপক্ষ, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো কিছুর অনুমতি দেয় না। কাউকে ফেরাউন বলে ডাকার অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof on Your Own Terms",
+          "bn": "নিজের শর্তে আসা প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Pharaoh's if you are truthful sounded like an open mind. The proof then met his terms exactly, in the open, before his own court. Yet the verses that follow show the chiefs renaming it (7:109) and the court sending for magicians (7:111). Some of our own requests for proof are like his. They sound like a wish to be convinced and work as a way to postpone. The test is simple and uncomfortable: if what I am asking for came tomorrow, what would I actually do?",
+            "bn": "'যদি সত্যবাদী হও', ফেরাউনের এ কথা শুনতে খোলা মনের মতো লাগে। তারপর প্রমাণ এল ঠিক তার শর্তে, প্রকাশ্যে, তার নিজের দরবারের সামনে। তবু পরের আয়াতগুলোতে দেখা যায়, প্রধানেরা সেটাকে অন্য নাম দিল (৭:১০৯), আর দরবার জাদুকর ডেকে পাঠাল (৭:১১১)। আমাদের নিজেদের প্রমাণ চাওয়ার মধ্যেও কিছু থাকে এমনই। শুনতে লাগে বোঝার আগ্রহ, কাজ করে পিছিয়ে দেওয়ার কৌশল হিসেবে। পরীক্ষাটা সহজ, কিন্তু অস্বস্তিকর: যা চাইছি তা যদি কালই এসে যায়, আমি আসলে কী করব?"
+          },
+          {
+            "en": "The second habit is the promise made in a corner. As the reports tell it, and as the surah itself records in 7:134 and 7:135, words of belief offered under pressure can dissolve as soon as the pressure is gone. Most people know this from the inside: the vow made in illness, in debt, in a frightening night, that quietly lapses once the morning comes. It is worth writing such promises down when they are made, and reading them again when the danger has passed.",
+            "bn": "দ্বিতীয় অভ্যাসটা কোণঠাসা অবস্থায় কথা দেওয়া। বর্ণনাগুলো যেমন বলে, আর সূরা নিজে ৭:১৩৪ ও ৭:১৩৫ আয়াতে যেমন জানায়, চাপের মুখে দেওয়া ঈমানের কথা চাপ সরতেই মিলিয়ে যেতে পারে। অনেকেই এটা নিজের ভেতর থেকে চেনেন। অসুখে, ঋণের বোঝায়, ভয়ের কোনো রাতে করা মানত, যা সকাল হতেই চুপচাপ ফিকে হয়ে যায়। এমন প্রতিশ্রুতি দেওয়ার সময়ই লিখে রাখা ভালো, আর বিপদ কেটে যাওয়ার পর আবার পড়ে দেখা ভালো।"
+          },
+          {
+            "en": "The third is the plainness the word mubin describes. The sign needed no hidden room and no trust from its watchers; it was meant to be inspected. A believer's own claims, of honesty, of faith, of fair dealing, are best held the same way, so that they still stand when someone looks closely. Ask which of your convictions would survive being seen in full daylight, and which you keep only in places where no one checks. The staff was thrown on an open floor.",
+            "bn": "তৃতীয় বিষয়টা সেই স্পষ্টতা, মুবীন শব্দ যার বর্ণনা দেয়। নিদর্শনটার জন্য কোনো লুকানো ঘর লাগেনি, দর্শকদের অন্ধ বিশ্বাসও লাগেনি। সেটা ছিল যাচাই করে দেখার জন্যই। একজন মুমিনের নিজের দাবিগুলোও, সততার, ঈমানের, ন্যায্য লেনদেনের, এভাবেই রাখা ভালো, যাতে কেউ খুঁটিয়ে দেখলেও টিকে থাকে। নিজেকে জিজ্ঞেস করুন, আপনার কোন বিশ্বাস দিনের আলোয় পুরোপুরি দেখালেও টিকে থাকবে, আর কোনটা রাখেন শুধু সেখানে, যেখানে কেউ যাচাই করে না। লাঠিটা তো ফেলা হয়েছিল খোলা মেঝেতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "7:109": {
     "sections": [
       {
