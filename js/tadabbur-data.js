@@ -50051,6 +50051,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pray for the guidance of those you love who have strayed, keep the promises you make them, and let loyalty to Allah come first when the two cannot meet.",
     "lessonBn": "প্রিয় মানুষদের মধ্যে যারা পথ হারিয়েছে, তাদের হিদায়াতের জন্য দোয়া করুন, তাদের দেওয়া কথা রাখুন। আর দুটো যখন এক সঙ্গে চলে না, তখন আল্লাহর প্রতি আনুগত্যকে আগে রাখুন।"
+  },
+  "26:90": {
+    "reflectionEn": "Three Arabic words, and the only thing that moves in them is the Garden. Wa-uzlifati l-jannatu lil-muttaqin: and the Garden is brought near for the God-fearing. No one is said to walk towards it on that Day. It is brought to them, and the verse does not even say who brings it. The walking was done earlier, in the world, by people who wanted the Garden more than anything the world held and worked for it there. On the Day, the distance they spent their lives closing is closed from the other side. So the question is not how far away the Garden seems now. It is which way I am walking, and whether today's steps go towards it or away.",
+    "reflectionBn": "আরবিতে তিনটি শব্দ, আর তার মধ্যে নড়ে শুধু জান্নাত। ওয়া উযলিফাতিল জান্নাতু লিল মুত্তাকীন: আর মুত্তাকীদের জন্য জান্নাতকে কাছে আনা হবে। সেদিন কেউ জান্নাতের দিকে হেঁটে যাচ্ছে, এমন কথা আয়াতে নেই। জান্নাতকেই তাদের কাছে আনা হয়, আর কে আনে, আয়াত তাও বলে না। হাঁটার কাজটা হয়ে গেছে আগেই, দুনিয়াতে। দুনিয়ার সবকিছুর চেয়ে যারা জান্নাতকে বেশি চেয়েছে আর সেখানেই তার জন্য খেটেছে, হেঁটেছে তারাই। সারা জীবন ধরে যে দূরত্ব তারা একটু একটু করে কমিয়েছে, সেদিন তা মিটিয়ে দেওয়া হয় ওপাশ থেকে। তাই প্রশ্নটা এ নয় যে জান্নাত আজ কত দূরে মনে হয়। প্রশ্ন হলো, আমি কোন দিকে হাঁটছি। আজকের পা ফেলাগুলো কি তার দিকে যাচ্ছে, নাকি উল্টো দিকে?",
+    "pointsEn": [
+      "If the Garden were brought near me today, would I know it as what I had been working for, or only as something I had heard about?",
+      "Judged by where my time and effort actually go, what in this world do I in practice prefer to the Garden?",
+      "Which of my habits is a step towards it, and which one keeps turning me the other way?",
+      "Do I think of being God-fearing as a feeling, or as the plain work of doing what Allah commands and leaving what He forbids?",
+      "When the Garden seems far off, what would change in me if I remembered that, for its people, it is the Garden that is brought near?"
+    ],
+    "pointsBn": [
+      "জান্নাতকে যদি আজই আমার সামনে এনে রাখা হতো, আমি কি তাকে চিনতাম এতদিন যার জন্য খেটেছি বলে, নাকি শুধু যার কথা শুনেছি বলে?",
+      "আমার সময় আর শ্রম আসলে কোথায় যায়, সেই হিসাবে দেখলে দুনিয়ার কোন জিনিসকে আমি কাজে-কর্মে জান্নাতের চেয়ে বেশি চাই?",
+      "আমার কোন অভ্যাস আমাকে জান্নাতের দিকে এক পা এগিয়ে দেয়, আর কোনটা বারবার উল্টো দিকে ঘুরিয়ে দেয়?",
+      "তাকওয়া কি আমার কাছে শুধু মনের একটা অনুভূতি, নাকি আল্লাহর হুকুম মানা আর তাঁর নিষেধ থেকে দূরে থাকার সোজা কাজ?",
+      "জান্নাতকে যখন অনেক দূরের মনে হয়, তখন যদি মনে রাখি যে তার লোকদের কাছে জান্নাতকেই এনে দেওয়া হবে, আমার ভেতরে কী বদলাবে?"
+    ],
+    "lessonEn": "Want the Garden more than what this world holds and work for it now, obeying Allah and leaving what He forbids; on that Day it is brought near to those who did.",
+    "lessonBn": "দুনিয়ার সবকিছুর চেয়ে জান্নাতকে বেশি চান, আর আজই তার জন্য কাজ করুন: আল্লাহর হুকুম মানুন, তাঁর নিষেধ ছাড়ুন। সেদিন জান্নাতকে কাছে আনা হবে তাদেরই জন্য, যারা তা করেছে।"
   }
 };
 

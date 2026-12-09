@@ -6243,6 +6243,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Garden Set in Motion",
+          "bn": "জান্নাত যখন এগিয়ে আসে"
+        },
+        "p": [
+          {
+            "en": "Wa-uzlifati al-jannatu lil-muttaqin: and the Garden is brought near for the God-fearing. In Arabic the verse is three words: a verb, the Garden, and a phrase saying for whom. It follows directly on the Day when wealth and sons are of no use, except to one who comes to Allah with a sound heart (26:88 and 26:89). That verse ends on the heart a person brings with him; this one opens on what is brought to him. Its counterpart, the Blaze set out for the deviators, follows at 26:91 and is left to its own reading.",
+            "bn": "ওয়া উযলিফাতিল জান্নাতু লিল মুত্তাকীন: আর মুত্তাকীদের জন্য জান্নাতকে কাছে আনা হবে। আরবিতে আয়াতটি তিনটি শব্দের: একটি ক্রিয়া, জান্নাত, আর কাদের জন্য তা বলে দেওয়া ছোট্ট একটি পদ। ঠিক আগে সেই দিনের কথা, যেদিন ধন-সম্পদ আর সন্তান কোনো কাজে আসবে না, কেবল সেই একজন ছাড়া, যে আল্লাহর কাছে সুস্থ অন্তর নিয়ে আসবে (২৬:৮৮ ও ২৬:৮৯)। সে আয়াত শেষ হয় মানুষ নিজে কোন অন্তর নিয়ে আসে, সেখানে। এ আয়াত শুরু হয় তার কাছে কী এনে দেওয়া হয়, সেখান থেকে। এর জোড়া আয়াত, যেখানে পথভ্রষ্টদের সামনে জাহান্নাম উন্মোচিত করা হয়, আসছে ২৬:৯১-এ। তার আলোচনা তার নিজের জায়গায়।"
+          },
+          {
+            "en": "Two features of that verb carry most of what follows. In it something is done, but no doer is named: the Garden is brought near, and the verse does not say who brings it. And it is in the past form, uzlifat, literally was brought near, though translations read will be brought near, since the scene belongs to the Day ahead. The verse tells it as something already done. Both features are this article's own observation from the wording; none of the commentators read for this verse makes either point. What they do say comes first.",
+            "bn": "ক্রিয়াটির দুটি বৈশিষ্ট্যের ওপর পরের প্রায় সব কথা দাঁড়িয়ে। প্রথমত, এতে কাজটা ঘটে, কিন্তু কে ঘটায় তা বলা হয় না: জান্নাতকে কাছে আনা হয়, আনে কে, আয়াত সে নাম নেয় না। দ্বিতীয়ত, ক্রিয়াটি অতীতের রূপে, উযলিফাত, শব্দে শব্দে 'কাছে আনা হয়েছে'। তবু অনুবাদে লেখা হয় 'কাছে আনা হবে', কারণ দৃশ্যটি সামনের সেই দিনের। আয়াত ঘটনাটা বলে যেন তা ঘটে গেছে। এ দুটি লক্ষ করা এই লেখার নিজের পর্যবেক্ষণ, শব্দগুলো থেকেই। এ আয়াতের যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এ কথা বলেনি। তাঁরা কী বলেন, আগে সেটা দেখা যাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Commentators, One Gloss",
+          "bn": "ছয় তাফসীর, এক অর্থ"
+        },
+        "p": [
+          {
+            "en": "On the meaning of the verb, the commentators read for this verse speak with one voice. Al-Baghawi puts a single word in its place, qurribat, it was brought near, and moves on. The Muyassar does the same. As-Sa'di's gloss is qurribat as well. At-Tabari pairs two near-synonyms, udniyat wa-qurribat, it was brought close and made near; Ibn Kathir and al-Qurtubi use the same pair in the other order. None of them offers a second sense of the word, and none reports a disagreement about it.",
+            "bn": "ক্রিয়াটির অর্থ নিয়ে এ আয়াতের মুফাসসিরদের কথা একই সুরে বাঁধা। বাগাভী এর জায়গায় একটিমাত্র শব্দ বসিয়ে এগিয়ে যান: কুররিবাত, কাছে আনা হয়েছে। মুয়াসসারও তা-ই করে। সা'দীর ব্যাখ্যাও কুররিবাত। তাবারী পাশাপাশি রাখেন কাছাকাছি অর্থের দুটি শব্দ: উদনিয়াত ওয়া কুররিবাত, নিকটে আনা হয়েছে, কাছে করা হয়েছে। ইবন কাসীর আর কুরতুবী একই জোড়া ব্যবহার করেন, উল্টো ক্রমে। শব্দটির আর কোনো অর্থ তাঁদের কেউ দেননি, এ নিয়ে কোনো মতভেদের কথাও কেউ জানাননি।"
+          },
+          {
+            "en": "The same root, z-l-f, has already appeared in this sura. At 26:64, in the account of Musa (AS) at the sea, the text reads wa-azlafna thamma al-akharin, and We advanced the others there, meaning the pursuers. What the root means there, and how the commentators explain it, belongs to that verse's own reading and is not taken up here. For this verse it is enough that every commentator agrees on the gloss, and that the gloss is plain: the Garden is brought close to them.",
+            "bn": "একই ধাতু, য-ল-ফ, এ সূরায় আগেও এসেছে। ২৬:৬৪ আয়াতে, সাগরতীরে মূসা (আঃ)-এর ঘটনায়: ওয়া আযলাফনা সাম্মাল আখারীন, আর আমি অপর দলটিকে সেখানে এগিয়ে আনলাম, অর্থাৎ পিছু ধাওয়াকারীদের। সেখানে ধাতুটির অর্থ কী, আর মুফাসসিররা তা কীভাবে খোলেন, সে আলোচনা ওই আয়াতের নিজের। এখানে তা তোলা হচ্ছে না। এ আয়াতের জন্য এটুকুই যথেষ্ট যে ব্যাখ্যা নিয়ে সব মুফাসসির একমত, আর ব্যাখ্যাটি সরল: জান্নাতকে তাদের কাছে নিয়ে আসা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near to Sight, Near in Time",
+          "bn": "চোখের কাছে, সময়ের কাছে"
+        },
+        "p": [
+          {
+            "en": "Where they differ is in what the nearness is for. Ibn Kathir: the Garden is brought close and made near to its people, muzakhrafatan muzayyanatan li-naziriha, adorned and embellished for those who look at it. The abridged English edition of his commentary puts it the same way: brought close to its people, adorned and decorated for them to behold it. His weight falls on sight. The Garden is not only moved but dressed, and those it is moved towards are already called ahluha, its people, before they have set foot inside.",
+            "bn": "তফাত দেখা দেয় নৈকট্যের উদ্দেশ্য নিয়ে। ইবন কাসীর বলেন, জান্নাতকে তার লোকদের কাছে আনা হবে, নিকটে করা হবে, মুযাখরাফাতান মুযাইয়্যানাতান লি-নাযিরীহা: যারা তাকিয়ে দেখবে, তাদের জন্য সাজানো, সুসজ্জিত। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একই কথা বলে: তার লোকদের কাছে আনা হবে, সাজিয়ে-গুছিয়ে, যেন তারা দেখতে পায়। তাঁর জোর দেখার ওপর। জান্নাতকে শুধু সরিয়ে আনা হয় না, সাজিয়েও আনা হয়। আর যাদের দিকে আনা হয়, ভেতরে পা রাখার আগেই তাদের বলা হয় আহলুহা, জান্নাতের নিজের লোক।"
+          },
+          {
+            "en": "Al-Qurtubi gives the purpose instead: qurribat wa-udniyat li-yadkhuluha, brought close and made near so that they may enter it. He then relays az-Zajjaj, who moves the nearness somewhere else: qaruba dukhuluhum iyyaha, their entering it drew near. On that reading what comes close is not a place but a moment. The Garden need not travel at all; it is the hour of going in that arrives. Al-Qurtubi places his own gloss and az-Zajjaj's side by side and does not weigh one against the other.",
+            "bn": "কুরতুবী বলেন উদ্দেশ্যের কথা: কুররিবাত ওয়া উদনিয়াত লি-ইয়াদখুলূহা, কাছে আনা হয়েছে, নিকটে করা হয়েছে, যেন তারা তাতে প্রবেশ করে। তারপর তিনি যাজ্জাজের কথা আনেন, যিনি নৈকট্যটাকে সরিয়ে নেন অন্য জায়গায়: কারুবা দুখূলুহুম ইয়্যাহা, তাদের প্রবেশ কাছে এসে গেছে। এ পাঠে কাছে আসে কোনো স্থান নয়, একটি মুহূর্ত। জান্নাতকে আদৌ সরতে হয় না। এগিয়ে আসে ভেতরে ঢোকার সময়টা। কুরতুবী নিজের ব্যাখ্যা আর যাজ্জাজের কথা পাশাপাশি রাখেন, একটিকে অন্যটির ওপর প্রাধান্য দেন না।"
+          },
+          {
+            "en": "These are emphases, not a dispute. Brought near to the eye, brought near for entry, the entry itself brought near: each commentator holds the same gloss and turns it a different way, and none of them argues against another. Read together they make a fuller picture than any of them alone. The God-fearing see the Garden adorned before them, know it is meant for them, and know that the going in is close. Nothing in the verse forces a choice among the three.",
+            "bn": "এগুলো জোরের তফাত, মতভেদ নয়। চোখের সামনে কাছে আনা, প্রবেশের জন্য কাছে আনা, কিংবা প্রবেশটাই কাছে এসে যাওয়া: প্রত্যেকে একই ব্যাখ্যা ধরে রেখে তাকে একটু ভিন্ন দিকে ঘুরিয়েছেন, কেউ কারও বিরুদ্ধে যুক্তি দেননি। একসঙ্গে পড়লে ছবিটা যেকোনো একজনের ছবির চেয়ে পূর্ণ হয়। মুত্তাকীরা জান্নাতকে দেখে সাজানো অবস্থায় সামনে, জানে যে তা তাদেরই জন্য, আর জানে যে ভেতরে যাওয়ার সময় কাছে। আয়াতের কিছুই এ তিনটির মধ্যে একটিকে বেছে নিতে বাধ্য করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Four Portraits",
+          "bn": "মুত্তাকীর চারটি ছবি"
+        },
+        "p": [
+          {
+            "en": "The verse names those it is brought near for in one word, al-muttaqin, and each commentator fills the word in. At-Tabari: those who guarded against Allah's punishment in the Hereafter by their obedience to Him in the world. The Muyassar: those who kept away from disbelief and sins, and turned towards Allah in obedience. As-Sa'di supplies whom they feared, lil-muttaqina rabbahum, those mindful of their Lord, and then describes them: they carried out His commands, kept away from what He forbade, and guarded against His displeasure and His punishment.",
+            "bn": "আয়াত যাদের জন্য জান্নাত কাছে আনা হয়, তাদের নাম দেয় একটি শব্দে, আল মুত্তাকীন। প্রত্যেক মুফাসসির শব্দটির ভেতরটা ভরিয়ে দেন। তাবারী বলেন: যারা দুনিয়াতে আল্লাহর আনুগত্য করে আখিরাতে তাঁর শাস্তি থেকে নিজেদের বাঁচিয়েছে। মুয়াসসার বলে: যারা কুফর আর গুনাহ থেকে দূরে থেকেছে, আর আনুগত্য নিয়ে আল্লাহর দিকে এগিয়ে গেছে। সা'দী শব্দটির পরে যোগ করেন তারা কাকে ভয় করেছে: লিল মুত্তাকীনা রাব্বাহুম, যারা নিজেদের রবকে ভয় করে চলেছে। তারপর তাদের বর্ণনা দেন: তারা তাঁর হুকুম পালন করেছে, তাঁর নিষেধ থেকে দূরে থেকেছে, আর তাঁর অসন্তোষ ও শাস্তি থেকে বেঁচে চলেছে।"
+          },
+          {
+            "en": "Ibn Kathir draws the portrait from another side. The muttaqun, he says, are those who raghibu fiha 'ala ma fi ad-dunya, who desired the Garden over what is in the world, wa-'amilu laha fi ad-dunya, and worked for it in the world. Where the other three describe what the God-fearing did and what they avoided, he begins with what they wanted. His is a definition by preference: set beside everything the world held, the Garden was what they wanted, and their work followed the wanting.",
+            "bn": "ইবন কাসীর ছবিটা আঁকেন অন্য দিক থেকে। তাঁর ভাষায় মুত্তাকী তারা, যারা রাগিবূ ফীহা আলা মা ফিদ দুনইয়া, দুনিয়ায় যা আছে তার চেয়ে জান্নাতকে বেশি চেয়েছে, ওয়া আমিলূ লাহা ফিদ দুনইয়া, আর দুনিয়াতেই তার জন্য কাজ করেছে। বাকি তিনজন বলেন মুত্তাকীরা কী করেছে আর কী এড়িয়ে চলেছে। ইবন কাসীর শুরু করেন তারা কী চেয়েছে তা দিয়ে। তাঁর সংজ্ঞা পছন্দ দিয়ে গড়া: দুনিয়ার সবকিছু পাশে রেখেও তারা চেয়েছে জান্নাত, আর তাদের কাজ এসেছে সেই চাওয়ার পেছনে পেছনে।"
+          },
+          {
+            "en": "Notice a phrase that two of them share. At-Tabari places the obedience fi ad-dunya, in the world, against the punishment in the Hereafter. Ibn Kathir names the world twice, once as what the God-fearing passed over and once as where they worked. The Garden is brought near on the Day, but the people it comes to are defined by what they did before that Day arrived. The verse speaks of the Hereafter, and its commentators keep pointing the reader back to this life.",
+            "bn": "খেয়াল করুন, দুজনের কথায় একটি শব্দবন্ধ মিলে যায়। তাবারী আনুগত্যকে রাখেন ফিদ দুনইয়া, দুনিয়াতে, আর শাস্তিকে আখিরাতে। ইবন কাসীর দুনিয়ার নাম নেন দুবার: একবার মুত্তাকীরা যা পেছনে ফেলে এসেছে সেই হিসেবে, আরেকবার যেখানে তারা কাজ করেছে সেই হিসেবে। জান্নাতকে কাছে আনা হয় সেই দিনে, কিন্তু যাদের কাছে আনা হয়, তাদের পরিচয় ঠিক হয় সে দিন আসার আগে তারা কী করেছে তা দিয়ে। আয়াতের কথা আখিরাত নিয়ে, অথচ মুফাসসিররা পাঠককে বারবার ফিরিয়ে আনেন এই জীবনের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Without a Doer",
+          "bn": "যে ক্রিয়ায় কর্তার নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Return to the form of the verb. In uzlifat the act is done and the doer goes unnamed: the verse does not say who brings the Garden near. The commentators read for this verse do not name one either; they gloss it in the same shape, qurribat, udniyat. What the reader is left with is a Garden that moves and a people who are not said to move at all. On this Day the God-fearing are not described as travelling, climbing or searching. The Garden is brought to them.",
+            "bn": "ক্রিয়াটির গড়নে ফিরে আসা যাক। উযলিফাত এমন ক্রিয়া, যাতে কাজ ঘটে কিন্তু কর্তার নাম থাকে না: জান্নাতকে কে কাছে আনে, আয়াত বলে না। এ আয়াতের যে তাফসীরগুলো পড়া হয়েছে, সেগুলোও কারও নাম নেয় না। সেগুলোও একই ধাঁচে ব্যাখ্যা করে: কুররিবাত, উদনিয়াত। পাঠকের সামনে থাকে এমন এক জান্নাত যা নড়ে, আর এমন একদল মানুষ যাদের নড়ার কথা বলাই হয়নি। সেদিন মুত্তাকীদের পথ চলতে, ওপরে উঠতে বা খুঁজে বেড়াতে দেখানো হয় না। জান্নাতকেই তাদের কাছে আনা হয়।"
+          },
+          {
+            "en": "Set that beside the definitions of the God-fearing and a reversal comes into view; this is the article's own reading, not something a commentator says. In the world, the God-fearing were the ones moving. They wanted the Garden and worked for it, in Ibn Kathir's words; they obeyed, in at-Tabari's; they carried out commands and kept away from prohibitions, in as-Sa'di's. On the Day the direction turns. The distance they spent their lives walking is closed from the other side, and the Garden comes towards those who went towards it.",
+            "bn": "মুত্তাকীদের সংজ্ঞাগুলোর পাশে এটা রাখলে একটা উল্টো চিত্র চোখে পড়ে। এটা এই লেখার নিজের পাঠ, কোনো মুফাসসিরের কথা নয়। দুনিয়াতে চলছিল মুত্তাকীরাই। ইবন কাসীরের ভাষায় তারা জান্নাত চেয়েছে আর তার জন্য কাজ করেছে। তাবারীর ভাষায় তারা আনুগত্য করেছে। সা'দীর ভাষায় তারা হুকুম পালন করেছে আর নিষেধ থেকে দূরে থেকেছে। সেদিন দিক বদলে যায়। সারা জীবন হেঁটে যে দূরত্ব তারা পার হচ্ছিল, তা মিটিয়ে দেওয়া হয় ওপাশ থেকে। যারা জান্নাতের দিকে গেছে, জান্নাত আসে তাদের দিকে।"
+          },
+          {
+            "en": "None of this makes the walking optional. The verse does not say the Garden is brought near for anyone at all. It is brought near lil-muttaqin, for a named kind of person, and the four portraits above describe that kind by what they did and wanted in the world. The bringing near is a gift given on the Day. Being among those it is brought near for is the work of the life that comes before it.",
+            "bn": "এর মানে এই নয় যে হাঁটার আর দরকার নেই। জান্নাত যে-কারও জন্য কাছে আনা হয়, আয়াত তা বলে না। আনা হয় লিল মুত্তাকীন, নির্দিষ্ট এক ধরনের মানুষের জন্য। ওপরের চারটি ছবি সেই মানুষদের চেনায় দুনিয়াতে তারা কী করেছে আর কী চেয়েছে তা দিয়ে। কাছে আনাটা সেদিনের দান। কিন্তু যাদের জন্য আনা হয়, তাদের দলে থাকতে পারা তার আগের জীবনের কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen Before It Is Entered",
+          "bn": "ঢোকার আগে চোখের দেখা"
+        },
+        "p": [
+          {
+            "en": "The verse stops at nearness. It does not say that the God-fearing go in, and it does not describe what is inside; it holds the scene at the moment the Garden is close and in view. Ibn Kathir's adorned for those who look at it and az-Zajjaj's their entering it drew near both belong to that moment. Something long hoped for is now seen, and the going in is about to happen. The verse keeps the reader standing there for the length of three words.",
+            "bn": "আয়াত থেমে যায় নৈকট্যে এসে। মুত্তাকীরা ভেতরে ঢোকে, এ কথা আয়াত বলে না। ভেতরে কী আছে, তার বর্ণনাও দেয় না। দৃশ্যটা আটকে থাকে সেই মুহূর্তে, যখন জান্নাত কাছে আর চোখের সামনে। ইবন কাসীরের 'যারা দেখবে তাদের জন্য সাজানো' আর যাজ্জাজের 'তাদের প্রবেশ কাছে এসে গেছে', দুটোই সেই মুহূর্তের কথা। বহুদিনের আশার জিনিস এখন চোখে দেখা যাচ্ছে, আর ভেতরে যাওয়া আসন্ন। তিনটি শব্দের দৈর্ঘ্য জুড়ে আয়াত পাঠককে সেখানেই দাঁড় করিয়ে রাখে।"
+          },
+          {
+            "en": "That pause speaks to a reader who has not yet arrived. A hope that cannot be seen is hard to hold on to; on that Day, for the God-fearing, it is suddenly visible, set out and adorned. The past form of the verb adds its own weight, on this article's reading: the verse reports the bringing near as though it had already happened, so that what the reader still waits for is told to him as settled. The waiting is real, but for those the verse names the outcome is not left in doubt.",
+            "bn": "এই থেমে থাকা কথা বলে সেই পাঠকের সঙ্গে, যে এখনো পৌঁছায়নি। যে আশা চোখে দেখা যায় না, তাকে ধরে রাখা কঠিন। সেদিন মুত্তাকীদের জন্য সেই আশা হঠাৎ চোখের সামনে হাজির, সাজানো অবস্থায়। এই লেখার পাঠে ক্রিয়াটির অতীত রূপ এতে আরও ভার যোগ করে। কাছে আনার ঘটনাটা আয়াত বলে যেন তা ঘটেই গেছে। ফলে পাঠক এখনো যার অপেক্ষায়, তা তাকে জানানো হয় মীমাংসিত বিষয় হিসেবে। অপেক্ষাটা সত্যি, কিন্তু আয়াত যাদের নাম নেয়, তাদের পরিণাম নিয়ে সংশয়ের জায়গা রাখা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Words Heard Again",
+          "bn": "যে তিন শব্দ আবার ফেরে"
+        },
+        "p": [
+          {
+            "en": "All three words of the verse recur, in the same order, at the start of 50:31: wa-uzlifati al-jannatu lil-muttaqina ghayra ba'id, and Paradise will be brought near to the righteous, not far. There the sentence runs on by two more words, not far, pressing the nearness one step further. At 81:13 the same verb returns in a different frame, wa-idha al-jannatu uzlifat, and when Paradise is brought near, one of the when-clauses that open Surat at-Takwir. Both are cited here from the Qur'an's own text; the commentary read for this verse does not draw on them.",
+            "bn": "আয়াতের তিনটি শব্দই হুবহু একই ক্রমে ফিরে আসে ৫০:৩১-এর শুরুতে: ওয়া উযলিফাতিল জান্নাতু লিল মুত্তাকীনা গাইরা বাঈদ, আর মুত্তাকীদের জন্য জান্নাতকে নিকটে আনা হবে, মোটেই দূরে নয়। সেখানে বাক্যটি আরও দুটি শব্দ এগোয়, গাইরা বাঈদ, দূরে নয়, আর নৈকট্যের কথাটাকে আরেক ধাপ এগিয়ে নেয়। ৮১:১৩-এ একই ক্রিয়া ফেরে অন্য কাঠামোয়: ওয়া ইযাল জান্নাতু উযলিফাত, আর যখন জান্নাতকে কাছে আনা হবে। সূরা তাকভীরের শুরুতে 'যখন' দিয়ে শুরু হওয়া বাক্যগুলোর এটি একটি। দুটো আয়াতই এখানে আনা হলো কুরআনের পাঠ থেকে। এ আয়াতের যে তাফসীরগুলো পড়া হয়েছে, সেগুলো এ দুটোর কথা তোলে না।"
+          },
+          {
+            "en": "A closer echo sits inside this sura. A few verses earlier, Ibrahim (AS) asks: waj'alni min warathati jannati an-na'im, and place me among the inheritors of the Garden of Pleasure (26:85). Five verses later the Garden is brought near for the God-fearing. What is asked for by name in a prayer is shown, soon after, being brought towards those who feared Allah. The sequence is in the text; the link between the two is the reader's to draw, and no commentator read for this verse draws it.",
+            "bn": "এর চেয়েও কাছের প্রতিধ্বনি আছে এই সূরার ভেতরেই। কয়েক আয়াত আগে ইবরাহীম (আঃ) দুআ করেন: ওয়াজআলনী মিন ওয়ারাসাতি জান্নাতিন নাঈম, আর আমাকে নিয়ামতে ভরা জান্নাতের উত্তরাধিকারীদের অন্তর্ভুক্ত করো (২৬:৮৫)। পাঁচ আয়াত পরে মুত্তাকীদের জন্য জান্নাতকে কাছে আনা হয়। দুআয় যে জান্নাত নাম ধরে চাওয়া হয়েছিল, অল্প পরেই দেখা যায় তাকে আল্লাহভীরুদের দিকে এগিয়ে আনা হচ্ছে। এই ক্রম পাঠেই আছে। দুটির মধ্যে যোগসূত্র টানা পাঠকের কাজ। এ আয়াতের পড়া কোনো তাফসীর তা টানেনি।"
+          },
+          {
+            "en": "No commentator read for this verse attaches a hadith to it, and this article quotes none. What the sources give is narrower, and enough: one gloss on the verb, held by all of them, and four portraits of the people it names. Everything else this article has said about the verse comes from its wording and its place in the sura, and where it goes beyond the sources it has been marked as the article's own reading.",
+            "bn": "এ আয়াতের পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, এই লেখাও কোনো হাদীস উদ্ধৃত করছে না। উৎসগুলো যা দেয় তা সীমিত, তবে যথেষ্ট: ক্রিয়াটির একটি ব্যাখ্যা, যাতে সবাই একমত, আর আয়াত যাদের নাম নেয় তাদের চারটি ছবি। এর বাইরে এই লেখা যা বলেছে, তা এসেছে আয়াতের শব্দ আর সূরায় তার অবস্থান থেকে। যেখানে কথা উৎসের সীমা ছাড়িয়েছে, সেখানে তাকে এই লেখার নিজের পাঠ বলে চিহ্নিত করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Way Am I Walking",
+          "bn": "আমি কোন দিকে হাঁটছি"
+        },
+        "p": [
+          {
+            "en": "The verse names a quality, not a list of people. It says the Garden is brought near for al-muttaqin; it does not say who among the living they are, and it gives no one a licence to sort neighbours into the God-fearing and the rest. The four portraits above are mirrors to look into, not measures to hold against others. Ibn Kathir describes the God-fearing by what they wanted, as-Sa'di by what they guarded against, and the wanting and the fearing, at least, are things only a person can see in himself.",
+            "bn": "আয়াত একটি গুণের নাম নেয়, মানুষের তালিকা দেয় না। বলে, জান্নাতকে কাছে আনা হবে মুত্তাকীদের জন্য। জীবিতদের মধ্যে কারা মুত্তাকী, তা বলে না। প্রতিবেশীদের মুত্তাকী আর বাকিদের দলে ভাগ করার অনুমতিও কাউকে দেয় না। ওপরের চারটি ছবি নিজেকে দেখার আয়না, অন্যকে মাপার ফিতা নয়। ইবন কাসীর মুত্তাকীদের চেনান তারা কী চেয়েছে তা দিয়ে, সা'দী চেনান তারা কী থেকে বেঁচে চলেছে তা দিয়ে। অন্তত এই চাওয়া আর এই ভয় মানুষ কেবল নিজের ভেতরেই দেখতে পায়।"
+          },
+          {
+            "en": "So the verse turns the question back to the reader. If the Garden is brought near on that Day to those who wanted it more than the world and worked for it, the useful question now is not how far away it seems. It is which way I am walking. What do I in fact prefer, judged by where my hours go? Which command am I carrying out, and which prohibition am I keeping away from? The distance is closed on the Day. The direction is chosen today.",
+            "bn": "তাই আয়াত প্রশ্নটা ফিরিয়ে দেয় পাঠকের হাতে। দুনিয়ার চেয়ে যারা জান্নাতকে বেশি চেয়েছে আর তার জন্য খেটেছে, সেদিন যদি তাদের কাছেই জান্নাত আনা হয়, তবে আজকের কাজের প্রশ্ন এ নয় যে জান্নাত কত দূরে মনে হয়। প্রশ্ন হলো, আমি কোন দিকে হাঁটছি। আমার সময় কোথায় যায়, সেই হিসাবে আমি আসলে কী বেশি চাই? কোন হুকুম আমি পালন করছি, আর কোন নিষেধ থেকে দূরে থাকছি? দূরত্ব মেটানো হবে সেদিন। দিকটা বেছে নিতে হয় আজই।"
+          }
+        ]
+      }
+    ]
+  },
   "26:92": {
     "sections": [
       {
