@@ -51071,6 +51071,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not stop at admiring the Qur'an's parables; ponder them, apply them to your own life, and let what you learn of Allah reach your heart.",
     "lessonBn": "কুরআনের উপমার শুধু তারিফ করে থেমে যাবেন না; সেগুলো নিয়ে ভাবুন, নিজের জীবনে মিলিয়ে নিন, আর আল্লাহ সম্পর্কে যা শেখেন তা অন্তরে পৌঁছাতে দিন।"
+  },
+  "29:33-34": {
+    "reflectionEn": "Visitors arrive at a man's door in a town he knows too well. He cannot turn guests away, and he cannot keep them safe from his own neighbours. The verse names his state without softening it: he was troubled on their account, and the load was more than his reach could carry. Then the guests speak to the very thing he feels. Do not fear, and do not grieve; you and your household will be saved, except your wife, and this town will meet a punishment from the sky. The host who feared for his guests learns that they were sent for his sake. When I answer for people I cannot shield, do I carry that fear to Allah, or carry it alone?",
+    "reflectionBn": "যে জনপদকে তিনি হাড়ে হাড়ে চেনেন, সেখানে তাঁর দরজায় মেহমান এসে দাঁড়ান। মেহমান ফিরিয়ে দেওয়া তাঁর পক্ষে অসম্ভব, আবার নিজের প্রতিবেশীদের হাত থেকে তাঁদের বাঁচানোও তাঁর সাধ্যের বাইরে। আয়াত তাঁর অবস্থা একটুও নরম করে বলে না: তাঁদের নিয়ে তিনি দুশ্চিন্তায় পড়লেন, বোঝাটা তাঁর সাধ্যে কুলাল না। তখন মেহমানরাই কথা বলেন, ঠিক তাঁর মনের ভারটার জবাবে। ভয় কোরো না, দুঃখ কোরো না। তুমি আর তোমার পরিবার রক্ষা পাবে, শুধু তোমার স্ত্রী ছাড়া, আর এ জনপদের উপর আসমান থেকে শাস্তি নামবে। যে মেজবান মেহমানদের নিয়ে ভয় পাচ্ছিলেন, তিনি জানলেন, তাঁদের পাঠানো হয়েছে তাঁরই জন্য। যাদের আগলে রাখার সাধ্য আমার নেই অথচ দায় আমার, তাদের নিয়ে ভয়টা কি আমি আল্লাহর কাছে নিয়ে যাই, নাকি একা বয়ে বেড়াই?",
+    "pointsEn": [
+      "Who is relying on me right now for a protection I am not sure I can give, and have I placed them before Allah in prayer?",
+      "When a duty is heavier than my strength, do I abandon it, or keep my door open and ask for help?",
+      "Do I protect the people who come under my roof even when it costs me standing with those around me?",
+      "Can I still feel sorrow when ruin reaches people who mocked or wronged me, or has their wrong hardened my heart?",
+      "When relief comes from where I least expected it, do I recognise it as an answer to a fear I had been carrying?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে কে আমার কাছে এমন নিরাপত্তা আশা করছে, যা দিতে পারব কি না আমি নিজেই নিশ্চিত নই? দোয়ায় কি তাদের আল্লাহর হাতে সঁপে দিয়েছি?",
+      "কোনো দায়িত্ব যখন আমার শক্তির চেয়ে ভারী হয়ে ওঠে, আমি কি তা ফেলে সরে যাই, নাকি দরজা খোলা রেখে সাহায্য চাই?",
+      "আশেপাশের লোকদের কাছে নিজের মর্যাদা খোয়াতে হলেও, যারা আমার ছাদের নিচে আশ্রয় নেয় তাদের কি আমি আগলে রাখি?",
+      "যারা আমাকে বিদ্রূপ করেছে বা আমার উপর অন্যায় করেছে, তাদের উপর বিপদ এলে আমি কি এখনো দুঃখ পাই, নাকি তাদের অন্যায় আমার মন শক্ত করে দিয়েছে?",
+      "যেখান থেকে একেবারেই আশা করিনি, সেখান থেকে স্বস্তি এলে আমি কি চিনতে পারি যে এটা আমার বয়ে বেড়ানো এক ভয়ের জবাব?"
+    ],
+    "lessonEn": "Protect those who come under your roof as far as your strength reaches, hand the rest to Allah, and never let others' wrongs harden your heart against them.",
+    "lessonBn": "সাধ্য যতদূর যায়, ততদূর আপনার ছাদের নিচে আসা মানুষদের আগলে রাখুন, বাকিটা আল্লাহর হাতে ছেড়ে দিন, আর অন্যের অন্যায় যেন কখনো তাদের প্রতি আপনার মন কঠিন করে না দেয়।"
   }
 };
 

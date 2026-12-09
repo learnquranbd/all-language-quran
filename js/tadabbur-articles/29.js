@@ -2087,6 +2087,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:33-34": {
+    "sections": [
+      {
+        "h": {
+          "en": "Said of Him, Then to Him",
+          "bn": "আগে তাঁর কথা, পরে তাঁকেই"
+        },
+        "p": [
+          {
+            "en": "Two verses earlier the same messengers stood before Ibrahim (AS). In 29:32 they told him, about Lut, la-nunajjiyannahu wa-ahlahu illa imra'atahu kanat mina l-ghabirin: we will surely save him and his family, except his wife; she is of those who remain behind. In 29:33 they reach Lut himself and say it again, now to his face: inna munajjuka wa-ahlaka illa imra'ataka kanat mina l-ghabirin. The pronoun turns from him to you. The closing clause, kanat mina l-ghabirin, is word for word the same.",
+            "bn": "দুই আয়াত আগে এই দূতেরাই দাঁড়িয়ে ছিলেন ইবরাহীম (আঃ)-এর সামনে। ২৯:৩২ আয়াতে লূতের ব্যাপারে তাঁরা তাঁকে বলেছিলেন: লানুনাজ্জিয়ান্নাহু ওয়া আহলাহু ইল্লাম রাআতাহু কানাত মিনাল গাবিরীন, আমরা অবশ্যই তাঁকে ও তাঁর পরিবারকে রক্ষা করব, তাঁর স্ত্রী ছাড়া, সে পেছনে থেকে যাওয়াদের দলে। ২৯:৩৩ আয়াতে দূতেরা পৌঁছান লূতের কাছে, আর সেই কথাটাই এবার বলেন সরাসরি তাঁকে: ইন্না মুনাজ্জূকা ওয়া আহলাকা ইল্লাম রাআতাকা কানাত মিনাল গাবিরীন। সর্বনামটা 'সে' থেকে বদলে হয়েছে 'তুমি'। কিন্তু শেষের অংশ, কানাত মিনাল গাবিরীন, হুবহু আগের মতোই।"
+          },
+          {
+            "en": "Between the promise made about him and the promise made to him, the verse places Lut's own state: si'a bihim wa daqa bihim dhar'an. Then, in 29:34, the messengers add the other half of their errand, a punishment from the sky on the people of this town. Rescue and ruin come in the same speech. How this arrival is told in Hud and al-Hijr is laid out in the article on 15:61, and the night at the door in the article on 11:81. This page stays with what al-'Ankabut's own wording adds.",
+            "bn": "তাঁর সম্পর্কে দেওয়া প্রতিশ্রুতি আর তাঁকে দেওয়া প্রতিশ্রুতির মাঝখানে আয়াতটি রেখেছে লূতের নিজের অবস্থা: সী-আ বিহিম ওয়া দাকা বিহিম যারআন। এরপর ২৯:৩৪ আয়াতে দূতেরা জুড়ে দেন তাঁদের কাজের বাকি অর্ধেক: এ জনপদের বাসিন্দাদের উপর আসমান থেকে শাস্তি। রক্ষা আর ধ্বংস, দুটোই আসে একই কথার ভেতরে। সূরা হূদ ও সূরা হিজরে এই আগমনের বর্ণনা কেমন, তা খুলে বলা আছে ১৫:৬১ আয়াতের প্রবন্ধে। দরজার সেই রাতের কথা আছে ১১:৮১ আয়াতের প্রবন্ধে। এ পাতা থাকবে শুধু আনকাবূতের নিজস্ব শব্দচয়ন যা যোগ করে, তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid for Them Either Way",
+          "bn": "দুদিকেই মেহমানদের জন্য ভয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir glosses the phrase as ihtamma bi-amrihim, their situation weighed on him, and then shows why there was no way out. If Lut (AS) took them in as guests, he feared his people for them; if he did not take them in, he still feared for them. And, Ibn Kathir adds, at that hour he did not know who they were. The bind is the point: a host in that town could neither take strangers in safely nor turn them away with any ease of mind.",
+            "bn": "ইবন কাসীর কথাটার অর্থ করেন ইহতাম্মা বিআমরিহিম: তাঁদের ব্যাপারটা তাঁকে ভাবিয়ে তুলল। তারপর দেখান, কেন বেরোনোর কোনো পথ ছিল না। লূত (আঃ) যদি তাঁদের মেহমান করে ঘরে তোলেন, সম্প্রদায়ের লোকদের থেকে তাঁদের নিয়ে ভয়। আর যদি না তোলেন, তবু তাঁদের নিয়েই ভয়। ইবন কাসীর আরও বলেন, সেই মুহূর্তে তিনি জানতেন না তাঁরা কারা। আসল কথা এই উভয়সংকট। ওই জনপদে কোনো মেজবান না পারতেন নিরাপদে অচেনা লোককে ঘরে তুলতে, না পারতেন নিশ্চিন্ত মনে তাঁদের ফিরিয়ে দিতে।"
+          },
+          {
+            "en": "At-Tabari starts from the form of the verb. Si'a is passive, on the pattern fu'ila, from sa'ahu, it troubled him. The messengers troubled Lut by their coming, he explains, because they came to him seeking hospitality: tadayyafuhu. Nothing in at-Tabari's wording faults the guests; it was their wish to stay that set the trouble going. What made that wish so heavy, as the reports he cites next make clear, was the town outside the door.",
+            "bn": "তাবারী শুরু করেন ক্রিয়াটির গঠন থেকে। সী-আ কর্মবাচ্যের রূপ, ফু'ইলা ছাঁচে, এসেছে সা-আহু থেকে, যার মানে তাকে কষ্ট দিল। তাবারীর ব্যাখ্যায় দূতেরা এসে লূতকে কষ্টে ফেলেছিলেন, কারণ তাঁরা এসেছিলেন তাঁর মেহমান হতে: তাদাইয়াফূহু। তাবারীর ভাষায় মেহমানদের কোনো দোষ ধরা হয়নি। কষ্টের শুরু তাঁদের থাকতে চাওয়া থেকে। আর সেই চাওয়াটা কেন এত ভারী হয়ে উঠল, তা স্পষ্ট হয় তাঁর পরের বর্ণনাগুলোতে: কারণ দরজার বাইরের জনপদ।"
+          },
+          {
+            "en": "At-Tabari then gives Qatada by two routes. Through Ma'mar, Qatada said that Lut's opinion of his people turned bad, and that he was straitened at hosting the visitors because of what he knew of the vileness of his people's deeds. Through Sa'id, he said: straitened at the hospitality, out of fear for them, from what he knew of his people's evil. In both reports the bad opinion lands on the town, and the fear is for the guests.",
+            "bn": "এরপর তাবারী কাতাদার কথা আনেন দুটি সূত্রে। মা'মারের সূত্রে কাতাদা বলেন, নিজের সম্প্রদায় সম্পর্কে লূতের ধারণা খারাপ হয়ে গেল, আর মেহমানদের আতিথ্য দিতে গিয়ে তাঁর মন সংকুচিত হলো, কারণ সম্প্রদায়ের জঘন্য কাজকর্ম তাঁর জানা ছিল। সা'ঈদের সূত্রে তিনি বলেন: আতিথ্যের ব্যাপারে মন সংকুচিত হলো তাঁদের নিয়ে ভয়ে, সম্প্রদায়ের যে খারাপি তিনি জানতেন সে কারণে। দুই বর্ণনাতেই খারাপ ধারণাটা জনপদের প্রতি, আর ভয়টা মেহমানদের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken for Wayfarers",
+          "bn": "পথিক ভেবে নেওয়া মেহমান"
+        },
+        "p": [
+          {
+            "en": "Whom did Lut think had come? Al-Baghawi says he took them for human beings. The Muyassar says the same, guests from among people, and adds that he grieved at their presence because he knew the vileness of his people's deeds. As-Sa'di is the most specific: Lut did not recognise them and supposed them to be among the abna' as-sabil, travellers on the road stopping as guests, and so he feared for them from his people. None of these glosses has Lut suspect the visitors themselves.",
+            "bn": "লূত (আঃ) কাদের আসতে দেখেছিলেন বলে ভেবেছিলেন? বাগাভী বলেন, তিনি তাঁদের মানুষ মনে করেছিলেন। মুয়াসসারও তা-ই বলে: মানুষের মধ্য থেকে আসা মেহমান। সঙ্গে যোগ করে, তাঁদের উপস্থিতিতে তিনি দুঃখ পেলেন, কারণ সম্প্রদায়ের জঘন্য কাজ তাঁর জানা ছিল। সবচেয়ে নির্দিষ্ট করে বলেন সা'দী। লূত তাঁদের চিনতে পারেননি, ভেবেছিলেন তাঁরা আবনাউস সাবীল, পথচলতি মুসাফির, মেহমান হয়ে উঠেছেন। তাই সম্প্রদায়ের হাত থেকে তাঁদের নিয়ে তিনি ভয় পেলেন। এর কোনো ব্যাখ্যাতেই লূত আগন্তুকদের নিজেদের সন্দেহ করেননি।"
+          },
+          {
+            "en": "Al-Qurtubi names a second cause beside the town's ways. Lut's capacity gave out, he says, because of the beauty he saw in them and what he knew of his people's corruption, their fisq. The guests' looks were what the town would notice, and the town's habits were what Lut feared. The weight the verse describes in two short clauses rests on a host's duty to those under his roof, not on any fault in the strangers.",
+            "bn": "জনপদের স্বভাবের পাশাপাশি কুরতুবী আরেকটি কারণ বলেন। তাঁর মতে লূতের সাধ্য ফুরিয়ে এসেছিল তাঁদের মধ্যে যে সৌন্দর্য তিনি দেখেছিলেন সে কারণে, আর সম্প্রদায়ের ফিসক, অর্থাৎ পাপাচার, তাঁর জানা ছিল বলে। মেহমানদের চেহারাই জনপদের চোখে পড়ার কথা, আর জনপদের অভ্যাসই ছিল লূতের ভয়ের কারণ। আয়াত দুটি ছোট বাক্যাংশে যে ভারের কথা বলে, তার উৎস ঘরে আশ্রয় নেওয়া মানুষদের প্রতি মেজবানের দায়িত্ব, অচেনা মেহমানদের কোনো দোষ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Camel Loaded Past Its Stride",
+          "bn": "সাধ্যের বেশি বোঝা পিঠে উট"
+        },
+        "p": [
+          {
+            "en": "Dhar'an is the harder word, and al-Qurtubi gives it three senses. First, his chest was straitened at their coming and he disliked it. Second, it is said, his capacity and strength were straitened, and here he gives the picture behind the idiom. A camel strides with its forelegs, yadhra'u, to the full reach of its step; loaded beyond its strength, its stride falls short, it weakens and stretches out its neck. Narrowness of dhar', then, is narrowness of capacity: a stride cut short by a load too heavy.",
+            "bn": "কঠিন শব্দটি যারআন। কুরতুবী এর তিনটি অর্থ দেন। প্রথমত, তাঁদের আগমনে তাঁর বুক সংকুচিত হলো, ব্যাপারটা তাঁর ভালো লাগল না। দ্বিতীয়ত, বলা হয়, তাঁর সাধ্য আর শক্তি কুলাল না। এখানে তিনি বাগধারাটির পেছনের ছবিটাও দেখান। উট সামনের পা ফেলে চলে, ইয়াযরাউ, যতটা তার কদমের নাগাল। সাধ্যের বেশি বোঝা চাপালে কদম ছোট হয়ে আসে, উট দুর্বল হয়ে পড়ে, গলা সামনে বাড়িয়ে দেয়। তাই যার'-এর সংকীর্ণতা মানে সাধ্যের সংকীর্ণতা: ভারী বোঝায় ছোট হয়ে আসা কদম।"
+          },
+          {
+            "en": "His third explanation takes the word from dhara'ahu l-qay', vomiting overcame him: Lut could not hold down, within himself, the thing he dreaded. Each sense describes a man pressed past what he can contain. Al-Qurtubi also pauses on the verb's form. The first letter of si'a may be given the vowel u, he says, since its base is su'i'a, from su', ill. The grammar need not detain a reader for long; the overloaded camel is the picture worth keeping.",
+            "bn": "তৃতীয় ব্যাখ্যায় তিনি শব্দটিকে নেন যারাআহুল কাই থেকে, অর্থাৎ বমি তাকে কাবু করল। মানে, মনের ভেতরের অপছন্দের জিনিসটা লূত (আঃ) চেপে রাখতে পারছিলেন না। প্রতিটি অর্থেই ছবিটা এমন মানুষের, যার ধারণক্ষমতা ছাপিয়ে চাপ এসে পড়েছে। কুরতুবী ক্রিয়াটির গঠন নিয়েও একটু থামেন। তাঁর মতে সী-আ শব্দের প্রথম অক্ষরে উ-কার দিয়েও পড়া যায়, কারণ এর মূল রূপ সূয়িআ, এসেছে সূ' থেকে, যার অর্থ মন্দ। ব্যাকরণে পাঠকের বেশিক্ষণ আটকে থাকার দরকার নেই। মনে রাখার মতো ছবি ওই ভারাক্রান্ত উটটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear and a Grief, Answered",
+          "bn": "ভয় আর দুঃখ, দুটোরই জবাব"
+        },
+        "p": [
+          {
+            "en": "La takhaf wa-la tahzan: do not fear, and do not grieve. At-Tabari gives each command its own object: do not fear for us, that your people will reach us; and do not grieve at what we have told you, that we are going to destroy them. He ties the first to the messengers' words in 11:81, O Lut, indeed we are messengers of your Lord; they will never reach you. Al-Baghawi divides the pair the same way, and so does the Muyassar. As-Sa'di adds that with these words they told him they were Allah's messengers.",
+            "bn": "লা তাখাফ ওয়ালা তাহযান: ভয় কোরো না, দুঃখ কোরো না। তাবারী দুটি নির্দেশের প্রতিটিকে আলাদা বিষয়ের সঙ্গে জোড়েন। ভয় কোরো না আমাদের নিয়ে, এই ভেবে যে তোমার সম্প্রদায় আমাদের নাগাল পাবে। আর দুঃখ কোরো না আমাদের দেওয়া খবরে, যে আমরা তাদের ধ্বংস করতে যাচ্ছি। প্রথমটিকে তিনি মেলান ১১:৮১ আয়াতে দূতদের কথার সঙ্গে: হে লূত, আমরা তোমার রবের প্রেরিত দূত, তারা কখনো তোমার কাছে পৌঁছাতে পারবে না। বাগাভী জোড়াটিকে একইভাবে ভাগ করেন, মুয়াসসারও তা-ই করে। সা'দী যোগ করেন, এ কথার সঙ্গে তাঁরা লূতকে জানিয়ে দিলেন যে তাঁরা আল্লাহর প্রেরিত।"
+          },
+          {
+            "en": "The second command says something about Lut (AS). The people the messengers had come to destroy were the same people who, in 29:29, had dared him to bring Allah's punishment if he was truthful. On these glosses he still had to be told not to grieve over their end. The verse itself does not describe his grief; the commentators read it from the command addressed to him.",
+            "bn": "দ্বিতীয় নির্দেশটি লূত (আঃ) সম্পর্কে কিছু বলে। দূতেরা যাদের ধ্বংস করতে এসেছিলেন, এরা সেই লোক, যারা ২৯:২৯ আয়াতে তাঁকে চ্যালেঞ্জ করেছিল: সত্যবাদী হলে আল্লাহর আযাব নিয়ে এসো। এসব ব্যাখ্যা অনুযায়ী, তাদের পরিণতি নিয়ে দুঃখ না করতে তবুও তাঁকে বলে দিতে হয়েছিল। আয়াত নিজে তাঁর দুঃখের বিবরণ দেয় না। মুফাসসিররা তা পড়েছেন তাঁকে দেওয়া নির্দেশটি থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi tells the meeting at greater length: Lut's daughters, drawing water, see the visitors first, and the messengers make themselves known once they see his distress and his efforts to keep his people from them. He gives it without a chain, so it is mentioned here and nothing is built on it. What then happened to the crowd at the door is the subject of the article on 54:37.",
+            "bn": "কুরতুবী সাক্ষাতের ঘটনা আরও বিস্তারে বলেন। লূতের মেয়েরা পানি তুলছিল, তারাই প্রথম আগন্তুকদের দেখে। আর লূতের দুঃখ এবং সম্প্রদায়কে তাঁদের কাছ থেকে ঠেকিয়ে রাখার চেষ্টা দেখে দূতেরা নিজেদের পরিচয় দেন। কুরতুবী এর কোনো সনদ দেন না, তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। দরজার ভিড়ের তারপর কী হয়েছিল, তা ৫৪:৩৭ আয়াতের প্রবন্ধের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lighter and Heavier Readings",
+          "bn": "হালকা আর ভারী উচ্চারণে পাঠ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records two ways of reading munajjuka. Ibn Kathir, here the reciter of that name and not the commentator, read it light, munjuka, and so did Hamza, al-Kisa'i, Abu Bakr and Ya'qub; the others read it with a doubled jim, munajjuka. The article on 15:59 meets the same split in another verse and sets out the verbs behind it. What this verse adds is a fuller list of readers, and al-Baghawi states no preference between them.",
+            "bn": "মুনাজ্জূকা শব্দের দুই রকম পাঠ লিখে রেখেছেন বাগাভী। ইবন কাসীর, এখানে যিনি ওই নামের কারী, তাফসীরকার নন, পড়েছেন হালকা করে: মুনজূকা। একইভাবে পড়েছেন হামযা, কিসাঈ, আবু বকর ও ইয়াকূব। বাকিরা পড়েছেন জীমে তাশদীদ দিয়ে: মুনাজ্জূকা। অন্য এক আয়াতে একই ভিন্নতা এসেছে, আর ১৫:৫৯ আয়াতের প্রবন্ধে এর পেছনের ক্রিয়াপদগুলো খুলে বলা আছে। এ আয়াত যোগ করে কারীদের আরও পূর্ণ তালিকা। কোন পাঠ উত্তম, বাগাভী তা বলেন না।"
+          },
+          {
+            "en": "Munziluna in 29:34 has its own pair. Ibn 'Amir read it doubled, munazziluna, al-Baghawi says, and the rest read it light. Al-Qurtubi adds that the doubled form is also the reading of Ibn 'Abbas. Neither commentator ranks the readings here, and this page does not either. Whichever form is read in either verse, the promise still names who is saved, and the warning still names what will come down and on whom.",
+            "bn": "২৯:৩৪ আয়াতের মুনযিলূনা শব্দেরও দুই পাঠ। বাগাভী বলেন, ইবন আমির পড়েছেন তাশদীদ দিয়ে, মুনাযযিলূনা, আর বাকিরা হালকা করে। কুরতুবী যোগ করেন, তাশদীদের পাঠটি ইবন আব্বাসেরও পাঠ। এখানে কোনো মুফাসসিরই পাঠগুলোকে আগে-পরে সাজাননি, এ পাতাও সাজাবে না। দুই আয়াতের যেকোনোটিতে যে পাঠই নেওয়া হোক, প্রতিশ্রুতিতে কারা রক্ষা পাবে তা স্পষ্ট থাকে। সতর্কবাণীতেও স্পষ্ট থাকে কী নেমে আসবে, আর কাদের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passed, or Stayed Behind",
+          "bn": "চলে যাওয়া, না রয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Kanat mina l-ghabirin closes the promise. At-Tabari reads it as one picture: she will perish among those of her people who perish, for she was of those who remained, whose lives had grown long. Al-Qurtubi gives remaining in Allah's punishment, from Ibn 'Abbas and Qatada, and then opens the word. Ghabara, he says, is one of the addad, words that hold a meaning and its opposite: it can mean passed, and it can mean remained. Ibn Faris, in al-Mujmal, reports some who keep the two apart: the one who passes is 'abir, with an undotted 'ayn, and the one who remains is ghabir.",
+            "bn": "প্রতিশ্রুতি শেষ হয় কানাত মিনাল গাবিরীন দিয়ে। তাবারী একে একটি ছবিতে পড়েন: সম্প্রদায়ের যারা ধ্বংস হবে, সে-ও তাদের সঙ্গে ধ্বংস হবে, কারণ সে ছিল রয়ে যাওয়াদের একজন, যাদের আয়ু দীর্ঘ হয়েছিল। কুরতুবী অর্থ দেন আল্লাহর আযাবে রয়ে যাওয়া, ইবন আব্বাস ও কাতাদা থেকে। তারপর শব্দটি খুলে দেখান। তাঁর মতে গাবারা আদদাদের একটি, অর্থাৎ এমন শব্দ যা একটি অর্থ আর তার বিপরীত, দুটোই বহন করে: চলে যাওয়াও বোঝায়, রয়ে যাওয়াও। ইবন ফারিস তাঁর মুজমাল গ্রন্থে কারও কারও মত উল্লেখ করেন, যাঁরা দুটিকে আলাদা রাখেন: যে চলে যায় সে আবির, নুকতাহীন আইন দিয়ে, আর যে রয়ে যায় সে গাবির।"
+          },
+          {
+            "en": "Further senses follow. Az-Zajjaj said: of those absent from the rescue. Another view, al-Qurtubi notes, ties the word to her long life, and an-Nahhas reports that Abu 'Ubayda took it to mean of those given long life, that is, she had grown old. Al-Qurtubi's own judgement is that the commoner sense in the language is the one who remains, and he cites a line of rajaz that pairs ma mada wa-ma ghabar, what has passed and what remains. Ibn Kathir's English abridgement, on the same clause in 29:32, says she would be destroyed because she used to support her people in their disbelief and wrongdoing.",
+            "bn": "এরপর আরও কিছু অর্থ। যাজ্জাজ বলেন: মুক্তি থেকে যারা বাদ পড়েছে, তাদের একজন। কুরতুবী আরেকটি মত উল্লেখ করেন, যা শব্দটিকে তার দীর্ঘ আয়ুর সঙ্গে যুক্ত করে। নাহহাস জানান, আবু উবাইদার মতে অর্থ দীর্ঘায়ু পাওয়া লোকদের একজন, অর্থাৎ সে বুড়িয়ে গিয়েছিল। কুরতুবীর নিজের বিচারে ভাষায় বেশি প্রচলিত অর্থ হলো যে রয়ে যায়। তিনি রাজায ছন্দের একটি পঙক্তি উদ্ধৃত করেন, যেখানে মা মাদা ওয়ামা গাবার, যা চলে গেছে আর যা রয়ে গেছে, পাশাপাশি এসেছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ২৯:৩২ আয়াতের একই বাক্যাংশে বলে, সে ধ্বংস হবে, কারণ কুফর ও যুলমে সে নিজের সম্প্রদায়ের পক্ষ নিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tale Told by Night",
+          "bn": "রাতের আসরের গল্প"
+        },
+        "p": [
+          {
+            "en": "29:34 completes the speech: inna munziluna 'ala ahli hadhihi l-qaryati rijzan mina s-sama'i bima kanu yafsuqun. Rijz is punishment: Qatada says so through at-Tabari, and al-Baghawi, as-Sa'di and the Muyassar gloss it the same way. At-Tabari names this town as Sadum, as the article on 29:31 has already noted. Al-Baghawi relays from Muqatil that the punishment was the ground giving way and the stoning, a pair the article on 26:172 discusses. For the cause, at-Tabari explains bima kanu yafsuqun as the disobedience to Allah they used to commit and the indecency they used to perpetrate, and the Muyassar agrees.",
+            "bn": "২৯:৩৪ আয়াতে কথাটা শেষ হয়: ইন্না মুনযিলূনা আলা আহলি হাযিহিল কারয়াতি রিজযাম মিনাস সামায়ি বিমা কানূ ইয়াফসুকূন। রিজয মানে আযাব। তাবারীর সূত্রে কাতাদা তা-ই বলেন, আর বাগাভী, সা'দী ও মুয়াসসারও একই অর্থ করেন। তাবারী এ জনপদের নাম বলেন সাদূম, যা ২৯:৩১ আয়াতের প্রবন্ধে আগেই এসেছে। বাগাভী মুকাতিল থেকে বর্ণনা করেন, শাস্তি ছিল মাটি ধসে যাওয়া আর পাথর বর্ষণ, যার আলোচনা আছে ২৬:১৭২ আয়াতের প্রবন্ধে। আর কারণ, বিমা কানূ ইয়াফসুকূন, তাবারী ব্যাখ্যা করেন এভাবে: আল্লাহর যে নাফরমানি তারা করত, আর যে অশ্লীল কাজে তারা লিপ্ত থাকত। মুয়াসসারও তা-ই বলে।"
+          },
+          {
+            "en": "A difference in wording sits beside 29:31. There, speaking to Ibrahim (AS), the messengers gave the reason as inna ahlaha kanu zalimin, its people have been wrongdoers. Here, speaking to Lut, they give it as bima kanu yafsuqun. The town is named the same way both times, ahli hadhihi l-qaryah, the people of this town. As-Sa'di closes the account: Allah overturned their homes and rained stones on them in succession until they were wiped out, and they became samaran min al-asmar, a tale for night-time telling, and a lesson among lessons.",
+            "bn": "২৯:৩১ আয়াতের পাশে রাখলে শব্দচয়নে একটা পার্থক্য চোখে পড়ে। সেখানে ইবরাহীম (আঃ)-কে বলতে গিয়ে দূতেরা কারণ বলেছিলেন ইন্না আহলাহা কানূ যালিমীন, এর বাসিন্দারা যালিম। এখানে লূতকে বলছেন বিমা কানূ ইয়াফসুকূন। দুই জায়গাতেই জনপদকে ডাকা হয়েছে একই নামে, আহলি হাযিহিল কারয়াহ, এ জনপদের বাসিন্দারা। সা'দী ঘটনার উপসংহার টানেন এভাবে: আল্লাহ তাদের ঘরবাড়ি উল্টে দিলেন, একের পর এক পাথর বর্ষণ করলেন, শেষে তারা নিশ্চিহ্ন হয়ে গেল। তারা হয়ে গেল সামারাম মিনাল আসমার, রাতের আসরে বলা গল্পের একটি, আর শিক্ষার মধ্যে একটি শিক্ষা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief, Not a Warrant",
+          "bn": "দুঃখ আছে, ছাড়পত্র নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. These verses describe what happened to the people of Lut and to his wife: a decree carried out in the past, by Allah's command, through His messengers. They license nothing against any living person or community, and they hand no reader the role the messengers played. 29:35 calls what was left behind a sign for people who use reason. None of the tafsirs fetched for these verses attaches a hadith to them, and none is added here.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াতগুলো লূতের সম্প্রদায় আর তাঁর স্ত্রীর সঙ্গে যা ঘটেছিল, তার বর্ণনা দেয়: অতীতে আল্লাহর হুকুমে, তাঁর দূতদের হাতে কার্যকর হওয়া এক ফয়সালা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। দূতেরা যে ভূমিকা পালন করেছিলেন, তা কোনো পাঠকের হাতেও তুলে দেয় না। ২৯:৩৫ আয়াত বলে, যা রেখে যাওয়া হয়েছে তা বুদ্ধিমান সম্প্রদায়ের জন্য নিদর্শন। এ আয়াতগুলোর জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই এগুলোর সঙ্গে কোনো হাদীস জোড়েনি, এখানেও জোড়া হয়নি।"
+          },
+          {
+            "en": "What the passage holds up instead is a host and a prophet. Lut (AS) feared for strangers whose errand he did not yet know, and, on the glosses fetched here, he had to be told not to grieve over the end of people who had dared him to bring their punishment. A reader who guards whoever is under their roof, and who keeps a heart that can still feel sorrow for wrongdoers, has taken what these verses offer. Nothing in them asks anyone to wish ruin on another.",
+            "bn": "এর বদলে এ অংশ পাঠকের সামনে তুলে ধরে একজন মেজবান আর একজন নবীকে। যে আগন্তুকদের আসল কাজ তখনো তাঁর অজানা, লূত (আঃ) তাঁদের জন্য ভয় পেয়েছিলেন। আর এখানে আনা ব্যাখ্যাগুলো অনুযায়ী, যারা তাঁকে নিজেদের উপর আযাব নিয়ে আসার চ্যালেঞ্জ দিয়েছিল, তাদের পরিণতি নিয়ে দুঃখ না করতে তাঁকে বলে দিতে হয়েছিল। যিনি নিজের ছাদের নিচে আশ্রয় নেওয়া প্রত্যেককে আগলে রাখেন, আর অন্যায়কারীর জন্যও দুঃখ পেতে পারে এমন হৃদয় ধরে রাখেন, তিনি এ আয়াতগুলোর দান গ্রহণ করেছেন। কারও ধ্বংস কামনা করতে এ আয়াত কাউকে বলে না।"
+          }
+        ]
+      }
+    ]
+  },
   "29:36": {
     "sections": [
       {
