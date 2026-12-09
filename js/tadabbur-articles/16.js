@@ -5519,6 +5519,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "Gifts Listed, Then a Turning",
+          "bn": "নিয়ামতের তালিকা, তারপর মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Wa-ya'buduna min duni Allah: and they worship, besides Allah. The verse opens with a plain and, so it reads as the next clause of the reproach that closed 16:72. Before that, the passage from 16:65 onward has set out what Allah gives: water from the sky that revives dead land, milk, fruit, honey, life and its term, provision and family. Now fifteen Arabic words set out the other side: what the people under reproach turn to instead, and what those things can actually give them.",
+            "bn": "ওয়া ইয়া'বুদূনা মিন দূনিল্লাহ: আর তারা আল্লাহকে বাদ দিয়ে ইবাদত করে। আয়াতের শুরু সাধারণ একটা 'ওয়া' দিয়ে, অর্থাৎ 'আর'। তাই এটি ১৬:৭২-এর শেষে যে তিরস্কার এসেছে, তারই পরের অংশ হয়ে পড়ে। তার আগে ১৬:৬৫ থেকে একের পর এক এসেছে আল্লাহর দান: আকাশের পানি, যা মরা মাটিকে জীবিত করে, দুধ, ফল, মধু, জীবন ও তার মেয়াদ, রিযক আর পরিবার। এবার ১৫টি আরবি শব্দে আসে উল্টো দিকের ছবি। তিরস্কৃত লোকেরা এসব ছেড়ে কার দিকে ফেরে, আর সেগুলো আসলে তাদের কী দিতে পারে।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse as Allah telling about the idolaters who worshipped others alongside Him, even though He alone is the Bestower, the Giver of favour, the Creator and the Provider, without partner. And despite this, he says, they worship besides Him idols, rivals and images. As-Sa'di frames the same report as a statement of their ignorance and their wrongdoing: they worship, besides Allah, gods they have taken as partners with Him. At-Tabari names the objects of worship simply as awthan, idols, and al-Muyassar as asnam, carved idols.",
+            "bn": "ইবন কাসীরের পাঠে আল্লাহ এখানে সেই মুশরিকদের কথা জানাচ্ছেন, যারা তাঁর সঙ্গে অন্যদের ইবাদত করত। অথচ নিয়ামতদাতা, অনুগ্রহকারী, স্রষ্টা ও রিযকদাতা একমাত্র তিনিই, তাঁর কোনো শরিক নেই। তিনি বলেন, এরপরও তারা তাঁকে ছেড়ে মূর্তি, প্রতিদ্বন্দ্বী আর প্রতিমার ইবাদত করে। সা'দী একই খবরকে দেখেন তাদের অজ্ঞতা আর জুলুমের বিবরণ হিসেবে: আল্লাহকে বাদ দিয়ে তারা এমন সব উপাস্যের ইবাদত করে, যাদের তারা আল্লাহর শরিক বানিয়ে নিয়েছে। তাবারী উপাস্যগুলোর নাম দেন সোজা 'আওসান', অর্থাৎ প্রতিমা। মুয়াসসার বলে 'আসনাম', গড়া মূর্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Store, No Strength",
+          "bn": "ভাণ্ডারও নেই, শক্তিও নেই"
+        },
+        "p": [
+          {
+            "en": "Ma la yamliku lahum rizqan: that which does not own, for them, any provision. The verb is from the root m-l-k, to own or to hold power over a thing. The verse does not only say that these objects of worship fail to provide; it says provision is not theirs to dispose of. Al-Muyassar puts it in those terms: the idols do not own the power to give them anything of provision, so they own nothing, and owning it is not even within their reach, because they are not able.",
+            "bn": "মা লা ইয়ামলিকু লাহুম রিযকান: যা তাদের জন্য কোনো রিযকের মালিক নয়। ক্রিয়াটি এসেছে ম-ল-ক ধাতু থেকে, যার মানে কোনো কিছুর মালিক হওয়া বা তার উপর ক্ষমতা রাখা। আয়াত শুধু এটুকু বলে না যে এসব উপাস্য রিযক দিতে ব্যর্থ। বলে, রিযক তাদের হাতেই নেই, তা দেওয়া-না-দেওয়ার এখতিয়ার তাদের নয়। মুয়াসসার কথাটা এভাবেই বলে: মূর্তিগুলো তাদের কোনো রিযক দেওয়ার মালিক নয়। তারা কিছুরই মালিক নয়, মালিক হওয়াও তাদের পক্ষে সম্ভব নয়, কারণ তাদের সেই সামর্থ্যই নেই।"
+          },
+          {
+            "en": "As-Sa'di draws the sharpest line here, in two steps. Someone who does not own a thing, he observes, may still have strength and capacity to do what benefits whoever is attached to him. These, he says, neither own nor are able. A plain example, our own and not his, shows the gap he means: a hired hand owns no field, yet he can still plough his employer's land and bring in its harvest. Lacking ownership is not the end of usefulness. Lacking both is.",
+            "bn": "সা'দী এখানে সবচেয়ে স্পষ্ট রেখাটা টানেন, দুই ধাপে। তিনি বলেন, কোনো জিনিসের মালিক নয় এমন কারও হয়তো এতটুকু শক্তি ও সামর্থ্য থাকে যে, তার সঙ্গে যুক্ত মানুষের উপকার সে করতে পারে। আর এরা মালিকও নয়, সক্ষমও নয়। তিনি কোন ফাঁকের কথা বলছেন, একটা সাধারণ উদাহরণে তা বোঝা যায়। উদাহরণটা আমাদের, তাঁর নয়। মজুরের নিজের কোনো জমি নেই, তবু সে মনিবের জমি চাষ করে ফসল ঘরে তুলে দিতে পারে। মালিকানা না থাকলেই কেউ অকেজো হয়ে যায় না। দুটোই না থাকলে হয়।"
+          },
+          {
+            "en": "The two steps close both doors through which a worshipper might hope. Ownership is the first: whoever holds the store can give from it. Ability is the second: even someone who holds nothing may still fetch, carry or work on your behalf. The verse, as as-Sa'di reads it, denies the idols both at once. He adds that they do not own so much as an atom's weight in the heavens or the earth. The denial leaves no corner in which a hope could settle.",
+            "bn": "এই দুই ধাপে বন্ধ হয়ে যায় সেই দুটি দরজাই, যেখান দিয়ে উপাসক কিছু আশা করতে পারত। প্রথম দরজা মালিকানা: যার হাতে ভাণ্ডার, সে তা থেকে দিতে পারে। দ্বিতীয় দরজা সামর্থ্য: যার হাতে কিছু নেই, সে-ও হয়তো আপনার জন্য কিছু এনে দিতে, বয়ে দিতে বা খেটে দিতে পারে। সা'দীর পাঠে আয়াত মূর্তিগুলোর কাছ থেকে দুটোই একসঙ্গে কেড়ে নেয়। তিনি আরও বলেন, আকাশ ও পৃথিবীতে এক অণু পরিমাণ জিনিসেরও তারা মালিক নয়। আশা বাসা বাঁধতে পারে, এমন কোনো কোণ আর বাকি থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drops From Above, Shoots Below",
+          "bn": "উপরে বৃষ্টির ফোঁটা, নিচে অঙ্কুর"
+        },
+        "p": [
+          {
+            "en": "Min as-samawati wa-l-ard: from the heavens and the earth. Al-Qurtubi and al-Baghawi gloss the pair in the fewest possible words: from the heavens means the rain, and the earth means the plants. Ibn Kathir says the same in a sentence: what they worship cannot send down rain, nor make crops or trees grow. Al-Muyassar gives rain as its example of provision from the sky and crops as its example from the ground. On this point every commentary fetched for the verse speaks with a single voice.",
+            "bn": "মিনাস সামাওয়াতি ওয়াল আরদ: আকাশমণ্ডলী ও পৃথিবী থেকে। কুরতুবী আর বাগাভী জোড়াটার ব্যাখ্যা দেন যত কম কথায় সম্ভব: আকাশ থেকে মানে বৃষ্টি, আর পৃথিবী মানে উদ্ভিদ। ইবন কাসীর একই কথা এক বাক্যে বলেন: তারা যার ইবাদত করে, সে বৃষ্টি নামাতে পারে না, ফসল বা গাছও গজাতে পারে না। মুয়াসসার আকাশের রিযকের উদাহরণ দেয় বৃষ্টি, আর মাটির রিযকের উদাহরণ ফসল। এ জায়গায় এই আয়াতের জন্য আনা সব তাফসীর একই সুরে কথা বলে।"
+          },
+          {
+            "en": "At-Tabari takes each half in turn. They do not own provision from the heavens for them, because they cannot bring down drops from it to revive the dead stretches of the lands. Nor do they own provision from the earth, because they cannot bring out any of its plants and fruits for them. His wording, reviving dead land, echoes the opening of the passage, where 16:65 says Allah sent down water from the sky and revived the earth after its death. The rivals cannot do the first thing the passage credited to Him.",
+            "bn": "তাবারী দুই অংশ আলাদা করে ধরেন। আকাশ থেকে তাদের জন্য কোনো রিযকের মালিক তারা নয়, কারণ আকাশ থেকে ফোঁটা নামিয়ে মরা জমিনগুলোকে জীবিত করার ক্ষমতা তাদের নেই। পৃথিবী থেকেও তাদের জন্য কোনো রিযকের মালিক তারা নয়, কারণ মাটি থেকে উদ্ভিদ আর ফল বের করে আনার ক্ষমতা তাদের নেই। মরা জমিন জীবিত করার এই কথায় এই অংশের শুরুর প্রতিধ্বনি শোনা যায়। ১৬:৬৫ আয়াতে আল্লাহ বলেছেন, তিনি আকাশ থেকে পানি নামিয়ে মৃত পৃথিবীকে জীবিত করেছেন। আল্লাহর নামে এই অংশে প্রথম যে কাজের কথা এসেছিল, প্রতিদ্বন্দ্বীরা সেটাই পারে না।"
+          },
+          {
+            "en": "At-Tabari then widens the denial: nor anything at all of what Allah has counted out here as favours He gave them. Al-Baghawi closes his note by naming what the verse is doing: it mentions the idols' inability to bring any benefit or to ward off any harm. Rain and plants are the concrete case; benefit and harm are the general rule behind them. The listener is asked to set the record of what Allah gives beside what the rivals have to show, and the commentators find nothing on that side.",
+            "bn": "এরপর তাবারী অস্বীকারের পরিধি বাড়িয়ে দেন: আল্লাহ এখানে তাঁর যেসব নিয়ামত গুনে গুনে বলেছেন, তার কোনোটিরও তারা মালিক নয়। বাগাভী তাঁর আলোচনা শেষ করেন আয়াতের কাজটা চিনিয়ে দিয়ে: আয়াতটি মূর্তিগুলোর অক্ষমতার কথা বলছে, তারা কোনো উপকার পৌঁছাতে পারে না, কোনো ক্ষতিও ঠেকাতে পারে না। বৃষ্টি আর উদ্ভিদ হলো চোখে দেখা উদাহরণ। উপকার আর ক্ষতি হলো তার পেছনের সাধারণ নিয়ম। শ্রোতাকে বলা হচ্ছে, আল্লাহ যা দেন তার হিসাব পাশে রাখুন, তারপর দেখুন প্রতিদ্বন্দ্বীদের কী আছে। তাফসীরকারেরা সে পাশে কিছুই খুঁজে পান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shay'an Between Two Grammarians",
+          "bn": "শাইআন নিয়ে দুই ব্যাকরণবিদ"
+        },
+        "p": [
+          {
+            "en": "Then comes shay'an, anything, placed after the heavens and the earth, and its grammar divides two early authorities. Al-Qurtubi and al-Baghawi both report the pair. Al-Akhfash takes shay'an as a badal, a word standing in apposition to rizq, provision, and restating it. Al-Baghawi's text gives the sense that follows: they do not own any part of the matter of provision, neither little nor much. On this reading the word presses on the noun. It is not only that they hold no provision, but that they hold no share of it at all.",
+            "bn": "এরপর আসে 'শাইআন', অর্থাৎ কিছুই। শব্দটা বসেছে আকাশ ও পৃথিবীর পরে, আর এর ব্যাকরণ নিয়ে দুই প্রাচীন আলেমের মত আলাদা। কুরতুবী ও বাগাভী দুজনেই মত দুটি উল্লেখ করেন। আখফাশের মতে 'শাইআন' হলো 'বদল', অর্থাৎ 'রিযক' শব্দের জায়গায় বসা এমন শব্দ, যা রিযককেই আবার বলে দেয়। এর অর্থ কী দাঁড়ায়, বাগাভীর লেখায় তা আছে: রিযকের ব্যাপারে তারা কম-বেশি কোনো কিছুরই মালিক নয়। এই পাঠে শব্দটা রিযকের উপর জোর দেয়। তাদের হাতে রিযক নেই শুধু তা নয়, রিযকের কোনো ভাগও নেই।"
+          },
+          {
+            "en": "Al-Farra' reads it differently. For him rizq here works as a verbal noun, the act of providing, and shay'an falls on it as its object. Al-Qurtubi gives the sense: they worship what does not have it in its power to provide them with anything. Al-Baghawi puts the same sense in a short phrase: it does not provide a thing. Neither commentator chooses between the readings, and nothing in the fetched texts settles the question. Both roads end in the same place: whatever the grammar, the denial leaves nothing over.",
+            "bn": "ফাররা শব্দটাকে পড়েন অন্যভাবে। তাঁর মতে এখানে 'রিযক' ক্রিয়াবাচক বিশেষ্য, মানে রিযক দেওয়ার কাজ, আর 'শাইআন' তার কর্ম। কুরতুবী অর্থটা এভাবে দেন: তারা এমন কিছুর ইবাদত করে, যার তাদেরকে কোনো কিছু রিযক হিসেবে দেওয়ার ক্ষমতা নেই। বাগাভী একই অর্থ ছোট্ট কথায় বলেন: সে কিছুই রিযক দেয় না। দুই তাফসীরকারের কেউই কোনো মতকে প্রাধান্য দেননি। এখানে আনা লেখাগুলোতেও প্রশ্নটার মীমাংসা নেই। তবে দুই পথই এক জায়গায় গিয়ে মেলে। ব্যাকরণ যেভাবেই পড়া হোক, অস্বীকারের পর আর কিছু বাকি থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unable Even Had They Wished",
+          "bn": "চাইলেও যাদের সাধ্য নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-la yastati'un: and they are not able. The verse began with a singular verb after ma, that which does not own, and it closes on a plural, they are not able. The commentaries fetched for this verse do not stop to explain the change. They gloss the closing words directly. Al-Qurtubi: they are not able to do anything, meaning the idols. Al-Baghawi: they have no power over anything. At-Tabari: they cannot do a thing. Whatever the turn of the grammar, the subject stays the same objects of worship.",
+            "bn": "ওয়া লা ইয়াসতাতী'ঊন: আর তারা সক্ষমও নয়। আয়াতের শুরুতে 'মা'-এর পরে ক্রিয়া ছিল একবচনে, 'যা মালিক নয়'। শেষে এসে ক্রিয়া বহুবচন, 'তারা সক্ষম নয়'। এই আয়াতের জন্য আনা তাফসীরগুলো এই বদলের ব্যাখ্যায় থামে না। শেষ শব্দগুলোর অর্থ সরাসরি বলে দেয়। কুরতুবী বলেন, তারা কোনো কিছুই করতে পারে না, অর্থাৎ মূর্তিগুলো। বাগাভী বলেন, কোনো কিছুর উপর তাদের ক্ষমতা নেই। তাবারী বলেন, তারা কিছুই করতে পারে না। ব্যাকরণের মোড় যেমনই হোক, কথা সেই একই উপাস্যদের নিয়ে।"
+          },
+          {
+            "en": "At-Tabari sets a sentence about ownership before the final verb. Their idols own nothing of the heavens and the earth, he says; rather they, together with everything in the heavens and the earth, belong to Allah as His possession. The rivals are not merely empty-handed. They are themselves among the things owned. Whatever people set up beside the Owner turns out to sit inside His dominion, alongside the rain and the soil that they could not command.",
+            "bn": "শেষ ক্রিয়ায় পৌঁছানোর আগে তাবারী মালিকানা নিয়ে একটা বাক্য বসান। তিনি বলেন, আকাশ ও পৃথিবীর কোনো কিছুরই মালিক তাদের মূর্তিগুলো নয়। বরং মূর্তিগুলো নিজেরাও, আকাশ ও পৃথিবীর সবকিছুর সঙ্গে, আল্লাহর মালিকানাধীন। তাহলে প্রতিদ্বন্দ্বীদের হাত শুধু খালি নয়। তারা নিজেরাই মালিকানাধীন জিনিসের একটা। মানুষ মালিকের পাশে যাকেই দাঁড় করাক, দেখা যায় সে তাঁরই রাজত্বের ভেতরে আছে। আছে সেই বৃষ্টি আর মাটির পাশেই, যার উপর তার কোনো হুকুম চলে না।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di both add a condition that the verse leaves unspoken: they could not do it even if they wanted to. Ibn Kathir says these things have none of it, and would have no power over it were they to will it. As-Sa'di says they are not able, if they wished. The condition is hypothetical. It removes the last excuse a worshipper could make for them, that they might help but choose not to. Put that way, the lack is not of will but of power.",
+            "bn": "ইবন কাসীর ও সা'দী দুজনেই একটা শর্ত যোগ করেন, যা আয়াতে মুখে বলা হয়নি: তারা চাইলেও পারত না। ইবন কাসীর বলেন, এর কিছুই তাদের নেই, আর তারা চাইলেও এর উপর তাদের ক্ষমতা থাকত না। সা'দী বলেন, চাইলেও তারা সক্ষম নয়। শর্তটা কাল্পনিক। এতে উপাসকের শেষ অজুহাতটাও কেটে যায়, যে তারা চাইলে সাহায্য করতে পারত, শুধু করছে না। এভাবে দেখলে ঘাটতিটা ইচ্ছার নয়, ক্ষমতার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Likened to the Owner of All",
+          "bn": "সবকিছুর মালিকের সঙ্গে তুলনা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his note with a question rather than a ruling. This, he says, is the description of their gods: how then did they place them alongside Allah, and liken them to the Owner of the earth and the heavens, to whom belongs all dominion, all praise and all strength? The charge sits in the word liken. To worship something is to give it the place that belongs to the Owner alone, and the verse has just shown that these things have no place to stand.",
+            "bn": "সা'দী তাঁর আলোচনা শেষ করেন কোনো রায় দিয়ে নয়, একটা প্রশ্ন দিয়ে। তিনি বলেন, এই হলো তাদের উপাস্যদের অবস্থা। তাহলে এদের তারা আল্লাহর পাশে বসাল কীভাবে? কীভাবে এদের তুলনা করল আসমান-জমিনের সেই মালিকের সঙ্গে, যাঁর জন্যই সব রাজত্ব, সব প্রশংসা আর সব শক্তি? অভিযোগের মূল কথাটা এই তুলনায়। কারও ইবাদত করা মানে তাকে সেই জায়গা দেওয়া, যা কেবল মালিকের। অথচ আয়াত এইমাত্র দেখিয়ে দিল, এদের দাঁড়ানোর মতো কোনো জায়গাই নেই।"
+          },
+          {
+            "en": "His closing words answer the verse point by point. The rivals own nothing; to Allah belongs all dominion. They are able for nothing; to Him belongs all strength. They provide nothing; to Him belongs all praise. The pairing is our observation, but every half of it is in his text. The verse that follows, 16:74, turns the matter into a command not to strike likenesses for Allah, which Ibn Kathir's abridged English explains as setting up no rivals to Him and describing nothing as being like Him.",
+            "bn": "তাঁর শেষ কথাগুলো আয়াতের প্রতিটি অংশের জবাব দেয়। প্রতিদ্বন্দ্বীরা কিছুরই মালিক নয়, আর সব রাজত্ব আল্লাহর। তারা কিছুই করতে পারে না, আর সব শক্তি তাঁর। তারা কোনো রিযক দেয় না, আর সব প্রশংসা তাঁর। জোড়াগুলো মিলিয়েছি আমরা, তবে প্রতিটি অংশ তাঁর লেখাতেই আছে। পরের আয়াত ১৬:৭৪ বিষয়টাকে আদেশে পরিণত করে: আল্লাহর জন্য দৃষ্টান্ত গড়ো না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর এর ব্যাখ্যা দেয় এভাবে: তাঁর কোনো প্রতিদ্বন্দ্বী দাঁড় করিয়ো না, আর কোনো কিছুকে তাঁর মতো বলে বর্ণনা কোরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Words Alone, No Target",
+          "bn": "শুধু আয়াতের শব্দ, কোনো নিশানা নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none reports an occasion of revelation. The verse is read here from its own words and from its place in the passage. That is worth saying plainly, because the subject, provision and who controls it, draws popular sayings to itself. Everything in this article rests on the Qur'anic text and on the commentators named, and nothing has been added from elsewhere to fill the gap.",
+            "bn": "এই আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদিস যুক্ত করেনি, নাজিলের কোনো প্রেক্ষাপটও বর্ণনা করেনি। তাই আয়াতটি এখানে পড়া হয়েছে তার নিজের শব্দ আর এই অংশে তার অবস্থান থেকে। কথাটা খোলাখুলি বলা দরকার। রিযক আর তার নিয়ন্ত্রণ কার হাতে, এ বিষয়ে লোকমুখে নানা কথা ঘোরে। এই লেখার প্রতিটি কথা দাঁড়িয়ে আছে কুরআনের পাঠ আর নাম উল্লেখ করা তাফসীরকারদের উপর। ফাঁক ভরাতে বাইরে থেকে কিছু যোগ করা হয়নি।"
+          },
+          {
+            "en": "The verse describes, in the commentators' words, idolaters who worshipped besides Allah while living on what He provided. It describes what the text describes, in its own setting. It licenses nothing against any living person or community, and it gives no reader leave to point at a neighbour and apply its words to him. Its edge is turned the other way. It asks each listener where their own hope for provision goes when the cupboard runs low.",
+            "bn": "তাফসীরকারদের ভাষায় আয়াতটি সেই মুশরিকদের কথা বলে, যারা আল্লাহর দেওয়া রিযকে বেঁচে থেকেও তাঁকে ছেড়ে অন্যের ইবাদত করত। পাঠে যা আছে, আয়াত নিজের প্রেক্ষাপটে ঠিক সেটুকুরই বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। প্রতিবেশীর দিকে আঙুল তুলে তার গায়ে এর কথা লাগানোর অধিকারও কোনো পাঠককে দেয় না। এর ধার বরং উল্টো দিকে। ঘরের ভাঁড়ার ফুরিয়ে এলে প্রত্যেক শ্রোতার নিজের আশা কোন দিকে ছোটে, আয়াত সেটাই জিজ্ঞেস করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking the Hand That Holds",
+          "bn": "যাঁর হাতে ভাণ্ডার, তাঁর কাছেই চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Elsewhere the Qur'an pairs the same denial with its remedy. In 29:17, continuing the words of Ibrahim (AS) to his people, those worshipped besides Allah are said not to own provision for them, and the instruction follows at once: so seek provision with Allah, worship Him and be grateful to Him. The verb is the same, la yamlikun, and the objects of worship are again described as besides Allah. Our verse states the denial; that verse names where the seeking should go.",
+            "bn": "কুরআনের আরেক জায়গায় একই অস্বীকারের পাশে তার প্রতিকারও এসেছে। ২৯:১৭ আয়াতে ইবরাহীম (আঃ) তাঁর কওমকে বলছেন, আল্লাহকে বাদ দিয়ে তোমরা যাদের ইবাদত করো, তারা তোমাদের রিযকের মালিক নয়। সঙ্গে সঙ্গে নির্দেশ: কাজেই আল্লাহর কাছে রিযক তালাশ করো, তাঁরই ইবাদত করো, তাঁর শোকর করো। ক্রিয়াটা সেই একই, 'লা ইয়ামলিকূন', আর উপাস্যদের পরিচয়ও আবার 'আল্লাহকে বাদ দিয়ে'। আমাদের আয়াত অস্বীকারটুকু জানায়। ওই আয়াত বলে দেয়, চাইতে হবে কার কাছে।"
+          },
+          {
+            "en": "For most readers the temptation is not a carved idol. It is quieter: a salary treated as though it were the source, an employer whose displeasure is dreaded more than Allah's, a contact who seems to hold the key to every opening. These are means, and nothing in the verse asks anyone to abandon means. It asks that they be seen for what they are. At-Tabari's sentence reaches them too: they, with all that is in the heavens and the earth, belong to Allah.",
+            "bn": "আজকের বেশিরভাগ পাঠকের পরীক্ষা কোনো গড়া মূর্তি নয়। পরীক্ষাটা আরও নিঃশব্দ। বেতনকেই রিযকের উৎস মনে করা, আল্লাহর অসন্তুষ্টির চেয়ে বসের অসন্তুষ্টিকে বেশি ভয় পাওয়া, কোনো চেনা লোককে মনে করা যেন সব সুযোগের চাবি তার হাতে। এগুলো উপায়-উপকরণ। আয়াতের কোথাও উপকরণ ছেড়ে দিতে বলা হয়নি। বলা হচ্ছে, এগুলোকে চিনতে হবে আসল পরিচয়ে। তাবারীর সেই বাক্য এদের বেলাতেও খাটে: এরা এবং আকাশ ও পৃথিবীর সবকিছু আল্লাহরই মালিকানায়।"
+          },
+          {
+            "en": "The practical answer is small and can be repeated daily. Ask Allah for provision by name, before the interview and after it. Work as hard as the means require, and thank the people through whom provision comes, while remembering who sent it through them. When the fear of going without rises, let it send you first to the Owner of the sky's rain and the earth's growth, and only then to the people He has placed along the way.",
+            "bn": "কাজের জবাবটা ছোট, প্রতিদিন করা যায়। আল্লাহর কাছে রিযক চান, কী দরকার তা নাম ধরে বলে। ইন্টারভিউয়ের আগে চান, পরেও চান। উপকরণ যতটা খাটুনি চায়, ততটাই খাটুন। যাদের হাত দিয়ে রিযক আসে, তাদের ধন্যবাদ দিন, তবে মনে রাখুন তাদের হাত দিয়ে কে পাঠালেন। অভাবের ভয় যখন মাথা চাড়া দেয়, তখন সেই ভয় আপনাকে প্রথমে নিয়ে যাক আকাশের বৃষ্টি আর মাটির ফসলের মালিকের কাছে। তারপর যাক সেই মানুষদের কাছে, যাদের তিনি পথে পথে বসিয়ে রেখেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "16:75": {
     "sections": [
       {

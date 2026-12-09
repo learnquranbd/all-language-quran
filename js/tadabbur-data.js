@@ -46897,6 +46897,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When loss follows heedlessness, turn back to Allah; and if He restores what was taken, treat it as a trust for obedience, not a road back to old ways.",
     "lessonBn": "গাফিলতির পরে ক্ষতি এলে আল্লাহর দিকে ফিরে আসুন। আর তিনি হারানো জিনিস ফিরিয়ে দিলে তাকে আমানত মনে করে আনুগত্যে লাগান, পুরনো পথে ফেরার সিঁড়ি বানাবেন না।"
+  },
+  "16:73": {
+    "reflectionEn": "When the rent is due or the job looks shaky, my mind runs to whoever seems to hold the purse: a manager, a client, a contact, a bank balance. This verse names the mistake at its root. People turned in worship to things that could not send down a drop of rain or push up a blade of grass, and could not have done it had they wanted to. Most of us bow to no idol. Yet the heart can still lean, in hope and in fear, on what owns nothing of the sky or the soil. The means are real, and I should use them. The provision itself has a single Owner. Whom do I really ask when I am afraid of going without?",
+    "reflectionBn": "ভাড়া দেওয়ার দিন ঘনিয়ে এলে বা চাকরি টলমল করলে মন ছুটে যায় তার দিকে, যার হাতে টাকার থলি আছে বলে মনে হয়: বস, খদ্দের, চেনাজানা কোনো লোক, কিংবা ব্যাংকের হিসাব। এ আয়াত ভুলটা একেবারে গোড়া থেকে ধরিয়ে দেয়। মানুষ ইবাদত করেছে এমন জিনিসের, যারা আকাশ থেকে এক ফোঁটা বৃষ্টি নামাতে পারে না, মাটি থেকে একটা ঘাসও গজাতে পারে না, চাইলেও পারত না। আমাদের বেশিরভাগই কোনো মূর্তির সামনে মাথা নোয়াই না। তবু আশা আর ভয় নিয়ে মন ঝুঁকে পড়তে পারে এমন কিছুর দিকে, আকাশ বা মাটির কিছুই যার মালিকানায় নেই। উপায়-উপকরণ সত্যি, সেগুলো কাজে লাগানোও দরকার। কিন্তু রিযকের মালিক একজনই। অভাবের ভয় যখন চেপে ধরে, তখন আমি আসলে কার কাছে চাই?",
+    "pointsEn": [
+      "When I worry about money, whose face comes to mind first, and how long is it before I turn to Allah?",
+      "Which person, job or savings account have I begun to treat as the source of my provision instead of a means to it?",
+      "The verse says these could not provide even if they wanted to. What am I hoping for from someone whose power is only lent?",
+      "When did I last ask Allah plainly for my provision, naming what I need?",
+      "How can I use the means in front of me fully while keeping my hope fixed beyond them?"
+    ],
+    "pointsBn": [
+      "টাকার চিন্তা মাথায় এলে প্রথমে কার মুখ মনে পড়ে? আর আল্লাহর দিকে ফিরতে আমার কতক্ষণ লাগে?",
+      "কোন মানুষ, কোন চাকরি বা কোন সঞ্চয়কে আমি রিযকের উপায় না ভেবে রিযকের উৎস ভাবতে শুরু করেছি?",
+      "আয়াত বলছে, তারা চাইলেও রিযক দিতে পারত না। যার ক্ষমতা ধার করা, তার কাছে আমি কী আশা করে বসে আছি?",
+      "শেষ কবে আল্লাহর কাছে সোজাসুজি রিযক চেয়েছি, কী দরকার তা নাম ধরে বলে?",
+      "সামনের উপায়-উপকরণ পুরোপুরি কাজে লাগিয়েও আশাটা কীভাবে সেগুলোর ঊর্ধ্বে আল্লাহর দিকে স্থির রাখব?"
+    ],
+    "lessonEn": "Use the means of earning, but never treat a person, a job or wealth as the owner of your provision; ask Allah, who alone sends rain from the sky and growth from the earth.",
+    "lessonBn": "রোজগারের উপায় কাজে লাগান, কিন্তু কোনো মানুষ, চাকরি বা সম্পদকে রিযকের মালিক ভাববেন না। চান আল্লাহর কাছে, আকাশ থেকে বৃষ্টি আর মাটি থেকে ফসল একমাত্র তিনিই দেন।"
   }
 };
 
