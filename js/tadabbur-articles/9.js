@@ -5807,6 +5807,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:81": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Acts, Then a Reply",
+          "bn": "তিনটি কাজ, তারপর জবাব"
+        },
+        "p": [
+          {
+            "en": "Fariha al-mukhallafuna bi-maq'adihim khilafa rasulillah: those left behind rejoiced in their sitting, against the Messenger of Allah. In Arabic the verse runs to twenty-seven words, and it reports three things about one group before it answers them. They rejoiced at staying home; they disliked striving with their wealth and their lives in the path of Allah; and they said, do not march out in the heat. Then comes a command to the Prophet ﷺ, say, and the reply: the fire of Jahannam is fiercer in heat, if only they understood.",
+            "bn": "ফারিহাল মুখাল্লাফূনা বিমাক'আদিহিম খিলাফা রাসূলিল্লাহ: পেছনে পড়ে থাকা লোকেরা আল্লাহর রসূলের বিরুদ্ধে বসে থাকতে পেরে খুশি হলো। আরবিতে আয়াতটি সাতাশ শব্দের। জবাব দেওয়ার আগে এটি একটি দলের তিনটি কাজের কথা জানায়। তারা ঘরে বসে থাকায় আনন্দ পেল। সম্পদ ও জান দিয়ে আল্লাহর পথে জিহাদ করা তাদের অপছন্দ হলো। আর তারা বলল, গরমের মধ্যে অভিযানে বেরিও না। এরপর নবী ﷺ-এর প্রতি আদেশ: বলুন। তারপর জবাব: জাহান্নামের আগুন তাপে আরও প্রচণ্ড, যদি তারা বুঝত!"
+          },
+          {
+            "en": "The verse follows 9:80, where the Prophet ﷺ is told that even seventy requests for forgiveness on these people's behalf would not bring them forgiveness. Qatada, in a report at-Tabari carries, names the occasion plainly: it is the campaign of Tabuk. Ibn Kathir opens by calling the verse Allah's censure of the hypocrites who stayed behind from the Companions of the Messenger ﷺ on that campaign, and who were glad of their sitting once he had gone out.",
+            "bn": "আয়াতটি এসেছে ৯:৮০-র পরে। সেখানে নবী ﷺ-কে জানানো হয়েছে, এদের জন্য সত্তর বার ক্ষমা চাইলেও এদের ক্ষমা করা হবে না। তাবারী কাতাদার যে বর্ণনা এনেছেন, তাতে উপলক্ষটা সোজাসুজি বলা আছে: এটা তাবুক অভিযান। ইবন কাসীর শুরুতেই বলেন, এ আয়াতে আল্লাহ সেই মুনাফিকদের নিন্দা করছেন, যারা ওই অভিযানে রসূল ﷺ-এর সাহাবিদের সঙ্গ ছেড়ে পেছনে রয়ে গিয়েছিল। তিনি বেরিয়ে যাওয়ার পর ঘরে বসে থাকতে পেরে তারা খুশিই হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Left Whom Behind",
+          "bn": "কে কাকে পেছনে ফেলে গেল"
+        },
+        "p": [
+          {
+            "en": "Al-mukhallafun is a passive participle: the ones who were left behind, not simply the ones who stayed. Al-Baghawi and al-Qurtubi both gloss al-mukhallaf as al-matruk, the one left. Who did the leaving? At-Tabari answers in his first sentence: they are those whom Allah held back from campaigning with His Messenger and the believers. Al-Qurtubi records two sayings and keeps both. On one, Allah left them behind and made them sluggish; on the other, the Messenger of Allah and the believers left them behind once they knew how reluctant they were to strive.",
+            "bn": "আল-মুখাল্লাফূন কর্মবাচ্য শব্দ। অর্থ যাদের পেছনে রেখে যাওয়া হয়েছে, শুধু যারা থেকে গেছে তারা নয়। বাগাভী ও কুরতুবী দুজনেই মুখাল্লাফ শব্দের ব্যাখ্যা দেন আল-মাতরূক দিয়ে, অর্থাৎ যাকে ছেড়ে যাওয়া হয়েছে। তাহলে ছেড়ে গেল কে? তাবারী প্রথম বাক্যেই উত্তর দেন: আল্লাহ যাদের তাঁর রসূল ও মুমিনদের সঙ্গে অভিযানে যাওয়া থেকে আটকে রেখেছেন, তারাই এরা। কুরতুবী দুটি মত উল্লেখ করেন এবং দুটিই রাখেন। একটি মত অনুযায়ী আল্লাহ তাদের পেছনে রেখেছেন এবং তাদের মনে জড়তা দিয়েছেন। আরেকটি মত অনুযায়ী জিহাদে তাদের অনীহা টের পেয়ে আল্লাহর রসূল ও মুমিনরাই তাদের রেখে গেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a lesson from the passive form. These people were pleased to have kept their lives out of danger, it says, but in truth Allah did not consider them worthy of that honour; so it is not they who abandoned jihad, it is jihad that abandoned them. The word maq'ad is read the same way by al-Qurtubi, al-Baghawi and Ma'arif: a verbal noun meaning their sitting, qu'ud, and al-Qurtubi cites the lexicographer al-Jawhari for it.",
+            "bn": "মাআরিফুল কুরআন এই কর্মবাচ্য রূপ থেকে একটা শিক্ষা বের করে। জান বিপদের বাইরে রাখতে পেরে এরা খুশি ছিল। কিন্তু আসল কথা হলো, আল্লাহ তাদের এই মহান সম্মানের যোগ্যই মনে করেননি। তাই তারা জিহাদ ছেড়ে যায়নি, জিহাদই তাদের ছেড়ে গেছে। মাক'আদ শব্দটি কুরতুবী, বাগাভী ও মাআরিফুল কুরআন একইভাবে বোঝেন: এটি ক্রিয়াবাচক বিশেষ্য, অর্থ তাদের বসে থাকা, কু'ঊদ। কুরতুবী এর পক্ষে অভিধানকার জাওহারীর উদ্ধৃতি দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Against Him, or After Him",
+          "bn": "বিরোধিতায়, নাকি পেছনে"
+        },
+        "p": [
+          {
+            "en": "Khilafa rasulillah has two senses, and the commentators name both. At-Tabari takes khilaf as the verbal noun of khaalafa, to oppose, formed the way qital is formed from qaatala. Had it come from the plain verb khalafa, to come behind, he argues, the reading would have been khalfa rasulillah, since that verb's verbal noun is khalf, not khilaf. Khilaf is the reading of the readers of the cities, he says, and it is correct in his view. The sense: they sat at home in opposition to the Messenger ﷺ, who had ordered them out.",
+            "bn": "খিলাফা রাসূলিল্লাহ কথাটির দুটি অর্থ হয়, আর তাফসীরকারেরা দুটোই উল্লেখ করেছেন। তাবারী খিলাফকে ধরেন খা-লাফা ক্রিয়ার মাসদার হিসেবে, যার অর্থ বিরোধিতা করা। যেমন কা-তালা থেকে কিতাল। তাঁর যুক্তি: শব্দটি যদি সাধারণ ক্রিয়া খালাফা থেকে আসত, যার অর্থ পেছনে আসা, তাহলে পাঠ হতো খালফা রাসূলিল্লাহ। কারণ ওই ক্রিয়ার মাসদার খালফ, খিলাফ নয়। তিনি বলেন, খিলাফ বিভিন্ন নগরের কারীদের পাঠ, আর তাঁর মতে এটাই সঠিক। অর্থ দাঁড়ায়: রসূল ﷺ তাদের বেরোতে আদেশ দিয়েছিলেন, আর তারা তাঁর বিরোধিতা করে ঘরে বসে রইল।"
+          },
+          {
+            "en": "Others read khilaf as after. At-Tabari reports that some interpreted it as after the Messenger of Allah ﷺ, and cited a line of poetry in which the spring rain came khilafahum, after them. Al-Baghawi names the source of that reading: Abu 'Ubayda said it means after the Messenger of Allah. Ma'arif al-Qur'an gives the same meaning in Abu 'Ubayd's name, then allows the other, in contravention of the Prophet's ﷺ command. Al-Baghawi lists opposition second, introduced with it was said: opposing the Messenger when he set out and they stayed.",
+            "bn": "কেউ কেউ খিলাফের অর্থ করেছেন পরে। তাবারী জানান, একদল এর ব্যাখ্যা করেছেন আল্লাহর রসূল ﷺ-এর পরে, আর প্রমাণ হিসেবে এমন এক কবিতার চরণ এনেছেন যেখানে বসন্তের বৃষ্টি এসেছে খিলাফাহুম, তাদের পরে। এই ব্যাখ্যা কার, বাগাভী তা বলে দেন: আবু উবাইদা বলেছেন, এর অর্থ আল্লাহর রসূলের পরে। মাআরিফুল কুরআন আবু উবাইদের নামে একই অর্থ দেয়, তারপর অন্য অর্থটিও মেনে নেয়: নবী ﷺ-এর আদেশ অমান্য করে। বাগাভী বিরোধিতার অর্থটি রাখেন দ্বিতীয় স্থানে, 'বলা হয়েছে' বলে: তিনি রওনা হলেন আর তারা রয়ে গেল, এভাবে রসূলের বিরোধিতা করে।"
+          },
+          {
+            "en": "At-Tabari does not treat the second reading as a rival so much as a neighbour. That, he says, is close to the meaning we gave, because they sat after him in opposition to him. Al-Qurtubi adds the grammar: khilaf is an object of purpose, they sat in order to oppose, or, if you prefer, a verbal noun; and al-khilaf is al-mukhalafa, opposing. He also records that whoever read khalfa rasulillah meant falling behind from jihad. The Muyassar folds both into a single phrase: they sat in Medina, opposing the Messenger ﷺ.",
+            "bn": "তাবারী দ্বিতীয় ব্যাখ্যাকে প্রতিদ্বন্দ্বী মনে করেন না, বরং কাছাকাছি অর্থ মনে করেন। তিনি বলেন, আমরা যা বলেছি এটা তার কাছাকাছি, কারণ তারা তাঁর পরে বসে ছিল তাঁরই বিরোধিতা করে। কুরতুবী ব্যাকরণের দিকটা যোগ করেন: খিলাফ হলো মাফ'ঊল লিআজলিহ, অর্থাৎ বিরোধিতার উদ্দেশ্যেই বসে থাকা। চাইলে একে মাসদারও ধরা যায়। আর আল-খিলাফ মানে আল-মুখালাফা, বিরোধিতা। তিনি আরও জানান, যারা খালফা রাসূলিল্লাহ পড়েছেন, তাঁরা বুঝিয়েছেন জিহাদ থেকে পিছিয়ে থাকা। মুয়াসসার দুটোকে এক কথায় মিলিয়ে দেয়: তারা রসূল ﷺ-এর বিরোধিতা করে মদীনায় বসে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glad at the Sin Itself",
+          "bn": "গুনাহ নিয়েই খুশি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the first word as the heart of the verse. Allah is showing, he says, the hypocrites' boasting about their staying back and their indifference to it, which points to an absence of faith and a choice of disbelief over faith. Their rejoicing is a measure added on top of mere staying back: the staying back was forbidden, and to it they added contentment with the act of disobedience and a swagger about it. Staying behind was one wrong; being glad of it was another.",
+            "bn": "সা'দীর মতে আয়াতের প্রথম শব্দটিতেই আসল কথা। তিনি বলেন, আল্লাহ এখানে দেখাচ্ছেন মুনাফিকরা পিছিয়ে থাকা নিয়ে কেমন বড়াই করত, আর এ নিয়ে তাদের কোনো পরোয়াই ছিল না। এটা ঈমান না থাকার আলামত, ঈমানের বদলে কুফর বেছে নেওয়ার আলামত। তাদের খুশি হওয়াটা নিছক পিছিয়ে থাকার চেয়ে এক ধাপ বেশি। পিছিয়ে থাকা এমনিতেই হারাম ছিল। তার সঙ্গে তারা যোগ করল নাফরমানির কাজে সন্তুষ্টি, আর তা নিয়ে দম্ভ। পেছনে থাকা একটা অন্যায়, তাতে খুশি হওয়া আরেকটা।"
+          },
+          {
+            "en": "He sets the believers beside them. When believers stay behind, he writes, even for a valid excuse, they grieve over it and regret it to the utmost, and they love to strive with their wealth and their lives in the path of Allah, because of the faith in their hearts and their hope of Allah's favour. The surah gives such people verses of their own: 9:91 lifts blame from the weak, the sick and those who have nothing to spend, and 9:92 shows the grief as-Sa'di is describing.",
+            "bn": "এদের পাশে তিনি মুমিনদের দাঁড় করান। মুমিনরা পিছিয়ে পড়লে, ওজরের কারণে হলেও, তারা দুঃখ পায়, চরম আফসোস করে। সম্পদ ও জান দিয়ে আল্লাহর পথে জিহাদ করতে তারা ভালোবাসে। কারণ তাদের অন্তরে ঈমান আছে, আর তারা আল্লাহর অনুগ্রহের আশা রাখে। এমন মানুষদের জন্য সূরাটি আলাদা আয়াতই রেখেছে। ৯:৯১ দুর্বল, অসুস্থ আর খরচ করার মতো কিছু নেই এমন লোকদের দোষমুক্ত করে। আর সা'দী যে দুঃখের কথা বলছেন, ৯:৯২ তারই ছবি।"
+          },
+          {
+            "en": "At-Tabari explains the second clause by what they wanted instead. They disliked campaigning against the disbelievers with their wealth and their lives in Allah's path, out of an inclination to ease and comfort, preferring rest to toil and hardship, and out of stinginess with their wealth, unwilling to spend it in obedience to Allah. Ibn Kathir adds a single word, ma'ahu: they disliked striving with him. The two things asked of them, wealth and self, are the two they kept back.",
+            "bn": "দ্বিতীয় অংশটি তাবারী ব্যাখ্যা করেন তারা এর বদলে কী চাইছিল তা দিয়ে। আল্লাহর পথে সম্পদ ও জান নিয়ে কাফিরদের বিরুদ্ধে অভিযানে যাওয়া তাদের অপছন্দ ছিল। কারণ তাদের ঝোঁক ছিল আরাম-আয়েশের দিকে। কষ্ট আর পরিশ্রমের চেয়ে তারা বিশ্রামকে বেশি পছন্দ করত। আর সম্পদের ব্যাপারে তারা ছিল কৃপণ, আল্লাহর আনুগত্যে তা খরচ করতে রাজি ছিল না। ইবন কাসীর একটিমাত্র শব্দ যোগ করেন, মা'আহু: তাঁর সঙ্গে জিহাদ করা তাদের অপছন্দ ছিল। তাদের কাছে চাওয়া হয়েছিল দুটি জিনিস, সম্পদ আর জান। ঠিক এ দুটিই তারা আটকে রাখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Words About the Heat",
+          "bn": "গরমের কথাটা কার মুখে"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu la tanfiru fi l-harr: and they said, do not march out in the heat. Most commentators make these the hypocrites' words to each other. At-Tabari says the Prophet ﷺ called them out to this campaign, Tabuk, in severe heat, and the hypocrites said to each other, do not march in the heat. Ibn Kathir, al-Qurtubi and the Muyassar all gloss the words as said by some of them to others, and as-Sa'di makes the hypocrites the speakers: they said that going out would be a hardship for them because of the heat.",
+            "bn": "ওয়া কালূ লা তানফিরূ ফিল হাররি: আর তারা বলল, গরমের মধ্যে অভিযানে বেরিও না। বেশির ভাগ তাফসীরকারের মতে এটা মুনাফিকদের নিজেদের মধ্যকার কথা। তাবারী বলেন, নবী ﷺ প্রচণ্ড গরমের মধ্যে তাদের এই অভিযানে, অর্থাৎ তাবুকে বেরোনোর ডাক দিয়েছিলেন। তখন মুনাফিকরা একে অপরকে বলল, গরমে বেরিও না। ইবন কাসীর, কুরতুবী ও মুয়াসসার সবাই বলেন, তাদের কেউ কেউ অন্যদের এ কথা বলেছিল। সা'দীও বক্তা হিসেবে মুনাফিকদের কথাই বলেন: তাদের বক্তব্য ছিল, গরমের কারণে অভিযানে বেরোনো তাদের জন্য কষ্টকর।"
+          },
+          {
+            "en": "At-Tabari's chains add two other pictures. In a report through Muhammad ibn Sa'd and his forebears from Ibn 'Abbas, the Messenger ﷺ ordered the people to set out with him in the summer, and some men told him the heat was severe, they could not go out, and he should not march in it; Allah sent down the reply and ordered him to go out. In a report through Abu Ma'shar from Muhammad ibn Ka'b al-Qurazi and others, the Messenger ﷺ set out for Tabuk in severe heat, and a man of Banu Salima said, do not march in the heat.",
+            "bn": "তাবারীর সনদগুলো আরও দুটি চিত্র যোগ করে। মুহাম্মাদ ইবন সা'দ ও তাঁর পূর্বপুরুষদের সূত্রে ইবন আব্বাস (রাঃ) থেকে এক বর্ণনায় আছে: রসূল ﷺ গ্রীষ্মকালে লোকদের তাঁর সঙ্গে বেরোতে আদেশ দিলেন। কিছু লোক তাঁকে বলল, গরম খুব বেশি, তারা বেরোতে পারবে না, তিনিও যেন এ গরমে অভিযানে না যান। তখন আল্লাহ জবাব নাযিল করলেন এবং তাঁকে বেরোতে আদেশ দিলেন। আবু মা'শারের সূত্রে মুহাম্মাদ ইবন কা'ব আল-কুরাযী ও অন্যদের এক বর্ণনায় আছে: রসূল ﷺ প্রচণ্ড গরমে তাবুকের দিকে রওনা হলেন, আর বনু সালিমার এক লোক বলল, গরমে বেরিও না।"
+          },
+          {
+            "en": "Ibn Ishaq, in at-Tabari, places the words among them when the Messenger ﷺ resolved to march to Tabuk, in fierce heat and a drought across the land. Ibn Kathir supplies the season: intense heat, when the shade and the fruit were at their most pleasant, which is why they said it. The reports differ over who spoke, a circle of hypocrites, men addressing the Prophet ﷺ, or one man of Banu Salima, and the texts read here do not settle it.",
+            "bn": "তাবারীতে ইবন ইসহাক বলেন, রসূল ﷺ যখন প্রচণ্ড গরম আর দেশজোড়া খরার মধ্যে তাবুকের দিকে রওনা হওয়ার সিদ্ধান্ত নিলেন, তখন তাদের কেউ কেউ অন্যদের এ কথা বলেছিল। ইবন কাসীর মৌসুমটা জানিয়ে দেন: অভিযানটা পড়েছিল ভীষণ গরমের সময়, যখন ছায়া সবচেয়ে আরামের আর ফল সবচেয়ে সুস্বাদু। এ কারণেই তারা কথাটা বলেছিল। বক্তা কে ছিল, বর্ণনাগুলোতে তা নিয়ে মতভেদ আছে। মুনাফিকদের একটা চক্র, নবী ﷺ-কে সম্বোধন করা একদল লোক, নাকি বনু সালিমার একজন? এখানে পড়া তাফসীরগুলো এর মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fleeing the Lesser Heat",
+          "bn": "ছোট তাপ থেকে পালানো"
+        },
+        "p": [
+          {
+            "en": "Qul naru jahannama ashaddu harra: say, the fire of Jahannam is fiercer in heat. At-Tabari describes it as the Fire Allah prepared for whoever opposes His command and disobeys His Messenger, hotter than the heat in which you advise each other not to march. Then he states the reasoning: what is hotter has the better claim to be feared and guarded against than the lesser of the two harms. Al-Qurtubi parses harran as an accusative of specification and draws the warning from it: whoever leaves Allah's command exposes himself to that Fire.",
+            "bn": "কুল নারু জাহান্নামা আশাদ্দু হাররা: বলুন, জাহান্নামের আগুন তাপে আরও প্রচণ্ড। তাবারী বলেন, এ সেই আগুন যা আল্লাহ তৈরি করে রেখেছেন তাঁর আদেশের বিরোধী আর তাঁর রসূলের নাফরমানদের জন্য। যে গরমে বেরোতে তোমরা একে অন্যকে নিষেধ করছ, তার চেয়ে এ আগুন অনেক গরম। তারপর তিনি যুক্তিটা খুলে বলেন: দুই কষ্টের মধ্যে যেটা বেশি গরম, ভয় করার আর বাঁচার চেষ্টা করার বেশি হকদার সেটাই, কম কষ্টেরটা নয়। কুরতুবী বলেন, হাররান শব্দটি ব্যাখ্যাসূচক হিসেবে মানসূব। এখান থেকে তিনি সতর্কবাণী টানেন: যে আল্লাহর আদেশ ছেড়ে দেয়, সে নিজেকে ওই আগুনের মুখে ঠেলে দেয়।"
+          },
+          {
+            "en": "The closing words, law kanu yafqahun, if only they understood, carry the charge. At-Tabari: if they understood Allah's admonition and pondered His verses; but they do not, so they guard against the heat that is lightest in harm and fall into the heat gravest for whoever enters it. Ibn Kathir: had they understood, they would have marched with the Messenger ﷺ in the heat, to shield themselves from the heat of Jahannam, many times greater. In a line of verse he likens them to a man who flees scorching sand into fire.",
+            "bn": "শেষ কথাটি, লাও কানূ ইয়াফকাহূন, যদি তারা বুঝত, অভিযোগের ভার এখানেই। তাবারীর ব্যাখ্যা: যদি তারা আল্লাহর উপদেশ বুঝত আর তাঁর আয়াত নিয়ে চিন্তা করত! কিন্তু তারা বোঝে না। তাই সবচেয়ে হালকা কষ্টের গরম থেকে তারা বাঁচতে চায়, আর গিয়ে পড়ে এমন তাপে, যে তাতে প্রবেশ করে তার জন্য যা সবচেয়ে ভয়াবহ। ইবন কাসীর বলেন, বুঝলে তারা গরমের মধ্যেই রসূল ﷺ-এর সঙ্গে বেরিয়ে পড়ত, যাতে এর মাধ্যমে জাহান্নামের তাপ থেকে বাঁচতে পারে, যা এর বহু বহু গুণ। এক কবিতার চরণে তিনি তাদের তুলনা করেন এমন লোকের সঙ্গে, যে তপ্ত বালু থেকে পালিয়ে আগুনে গিয়ে পড়ে।"
+          },
+          {
+            "en": "As-Sa'di draws the contrast out. They put a short, passing rest before the complete rest that lasts. They were wary of a heat that shade protects you from and that the mornings and evenings carry away, and walked into a heat whose measure cannot be reckoned, the blazing Fire. They preferred what perishes to what remains, and fled from a light, passing hardship into a severe, lasting hardship. Al-Baghawi glosses yafqahun as ya'lamun, they know, and notes that ya'lamun is the word in the mushaf of 'Abd Allah ibn Mas'ud.",
+            "bn": "সা'দী তুলনাটা আরও স্পষ্ট করেন। তারা পরিপূর্ণ ও চিরস্থায়ী আরামের আগে বসিয়েছে ক্ষণিকের, ফুরিয়ে যাওয়া আরামকে। যে গরম থেকে ছায়া বাঁচায়, সকাল-সন্ধ্যা এলেই যা কমে যায়, তাকে তারা ভয় পেয়েছে। অথচ গিয়ে পড়েছে এমন তাপে যার মাত্রা মাপা যায় না, সেই জ্বলন্ত আগুনে। যা থাকবে তার চেয়ে যা ফুরিয়ে যাবে তাকেই তারা বেছে নিয়েছে। হালকা, ক্ষণস্থায়ী কষ্ট থেকে পালিয়ে ঢুকে পড়েছে কঠিন ও স্থায়ী কষ্টে। বাগাভী ইয়াফকাহূন-এর অর্থ করেন ইয়া'লামূন, অর্থাৎ তারা জানে। তিনি জানান, আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর মুসহাফে শব্দটি ইয়া'লামূন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Part in Seventy",
+          "bn": "দুনিয়ার আগুন, সত্তর ভাগের এক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings a hadith to show how much fiercer. Imam Malik relates it from Abu z-Zinad, from al-A'raj, from Abu Hurayrah, and Ibn Kathir says both Sahihs carry it through Malik. Al-Bukhari (3265) gives it through that chain: Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Your (ordinary) fire is one of 70 parts of the (Hell) Fire.\" Someone asked, \"O Allah's Messenger (ﷺ) This (ordinary) fire would have been sufficient (to torture the unbelievers),\" Allah's Apostle said, \"The (Hell) Fire has 69 parts more than the ordinary (worldly) fire, each part is as hot as this (worldly) fire.\"",
+            "bn": "আগুন কতটা বেশি প্রচণ্ড, তা বোঝাতে ইবন কাসীর একটি হাদীস আনেন। ইমাম মালিক এটি বর্ণনা করেন আবুয যিনাদ থেকে, তিনি আল-আ'রাজ থেকে, তিনি আবু হুরায়রা (রাঃ) থেকে। ইবন কাসীর বলেন, দুই সহীহ গ্রন্থেই মালিকের সূত্রে হাদীসটি আছে। বুখারী (৩২৬৫) একই সনদে বর্ণনা করেছেন: আল্লাহর রসূল ﷺ বলেছেন, \"তোমাদের এই আগুন জাহান্নামের আগুনের ৭০ ভাগের এক ভাগ।\" বলা হলো, \"হে আল্লাহর রসূল, এটুকুই তো যথেষ্ট ছিল।\" তিনি বললেন, \"জাহান্নামের আগুনকে এর চেয়ে ৬৯ ভাগ বাড়িয়ে দেওয়া হয়েছে, প্রতিটি ভাগ এর মতোই গরম।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "It is in al-Bukhari's Sahih, and Muslim records it too (2843). It is a general narration about the Fire, not reported in any tafsir read here as the occasion of this verse; it only sets a measure beside the words fiercer in heat. Ibn Kathir gathers more: a wording from Ahmad; a report in at-Tirmidhi and Ibn Majah on the Fire's kindling, which at-Tirmidhi says he knows of no one but Yahya raising to the Prophet ﷺ; an-Nu'man ibn Bashir's report on the least punished; and one from Abu Ya'la that he calls gharib. They are named, not quoted.",
+            "bn": "হাদীসটি বুখারীর সহীহ গ্রন্থে আছে, মুসলিমও (২৮৪৩) এটি বর্ণনা করেছেন। তবে এটি জাহান্নাম সম্পর্কে সাধারণ একটি বর্ণনা। এখানে পড়া কোনো তাফসীর একে এ আয়াতের শানে নুযূল বলে না। 'তাপে আরও প্রচণ্ড' কথাটির পাশে এটি শুধু একটা মাপ রেখে দেয়। ইবন কাসীর আরও কিছু বর্ণনা জড়ো করেছেন: আহমাদের একটি বর্ণনা; তিরমিযী ও ইবন মাজাহর একটি বর্ণনা, জাহান্নামের আগুন জ্বালানো নিয়ে, যার ব্যাপারে তিরমিযী বলেন, ইয়াহইয়া ছাড়া আর কেউ একে নবী ﷺ পর্যন্ত পৌঁছিয়েছেন বলে তিনি জানেন না; সবচেয়ে কম শাস্তি পাওয়া ব্যক্তি নিয়ে নু'মান ইবন বাশীর (রাঃ)-এর বর্ণনা; আর আবু ইয়া'লার একটি বর্ণনা, যাকে তিনি গরীব বলেছেন। এগুলোর শুধু উল্লেখ করা হলো, উদ্ধৃতি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing Shade Against Fire",
+          "bn": "ছায়া আর আগুন এক পাল্লায়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what its text describes: hypocrites who stayed behind from the Tabuk campaign, were glad of it and told others not to march. It licenses nothing against any living person or community. No one alive may be named among those left behind, and the call to march in its background belonged to that campaign under the Messenger ﷺ; it is no summons for anyone to issue today on this verse's authority.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা এর ভাষ্যে আছে: কিছু মুনাফিক তাবুক অভিযান থেকে পিছিয়ে রইল, তাতে খুশি হলো, আর অন্যদেরও বেরোতে নিষেধ করল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। জীবিত কাউকে ওই পিছিয়ে পড়াদের দলে গণ্য করা যাবে না। আর এর পটভূমিতে অভিযানের যে ডাক, তা ছিল রসূল ﷺ-এর নেতৃত্বে সেই অভিযানেরই ডাক। এ আয়াতের দোহাই দিয়ে আজ কেউ কাউকে সে ডাক দিতে পারে না।"
+          },
+          {
+            "en": "What it leaves a reader is a habit of weighing. Those men set a hot road against shade and ripe fruit, and the road lost. Any duty that costs comfort invites the same sum, and as-Sa'di supplies the scale: a heat that shade and evening take away, against a heat beyond measure. His contrast adds a test as well. A believer who misses a good deed grieves; these men were pleased. How a person feels afterwards is itself a sign.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় ওজন করার অভ্যাস। ওই লোকেরা তপ্ত পথকে মেপেছিল ছায়া আর পাকা ফলের সঙ্গে, আর পথটা হেরে গিয়েছিল। আরাম কেড়ে নেয় এমন যেকোনো দায়িত্বের সামনে এই একই হিসাব আসে। পাল্লাটা সা'দীই দিয়ে দেন: এক দিকে সেই তাপ, ছায়া আর সন্ধ্যা যাকে সরিয়ে দেয়; অন্য দিকে মাপের বাইরের তাপ। তাঁর তুলনা থেকে আরেকটা পরীক্ষাও বেরিয়ে আসে। মুমিন কোনো নেক কাজ ফসকালে দুঃখ পায়, আর এরা খুশি হয়েছিল। পরে মনে কী জাগে, সেটাও তাই একটা আলামত।"
+          }
+        ]
+      }
+    ]
+  },
   "9:82": {
     "sections": [
       {

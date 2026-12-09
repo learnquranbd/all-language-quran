@@ -44797,6 +44797,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah has given some times more weight than others; guard yourself most carefully in them, without ever treating wrong as allowed at other times.",
     "lessonBn": "আল্লাহ কিছু সময়কে অন্য সময়ের চেয়ে বেশি ওজন দিয়েছেন। সেসব সময়ে নিজেকে সবচেয়ে বেশি সামলে রাখুন, তবে অন্য সময়ে অন্যায়কে কখনো জায়েয ভাববেন না।"
+  },
+  "9:81": {
+    "reflectionEn": "The call to march came at the height of the summer, when the shade was pleasant and the fruit was ripe. Some stayed at home and were glad of it. They disliked giving their wealth and themselves, and they told one another: do not go out in this heat. The verse does not argue about the weather. It sets one heat beside another: the fire of Hell is fiercer, if only they understood. Staying back was one failing; being pleased about it was a second, a gladness at the very thing that should have grieved them. So I ask which discomfort I am dodging now, and what the dodging is costing me. And when I slip out of something Allah asked of me, do I feel relief, or regret?",
+    "reflectionBn": "অভিযানের ডাক এসেছিল ভরা গ্রীষ্মে, যখন ছায়া আরামের আর গাছে ফল পেকেছে। কিছু লোক ঘরে বসে রইল, আর তাতেই তারা খুশি। নিজেদের সম্পদ আর জান দিতে তাদের মন চায়নি। একে অন্যকে তারা বলল: এই গরমে বেরিও না। আয়াতটি আবহাওয়া নিয়ে তর্কে যায় না। এক তাপের পাশে আরেক তাপ রেখে দেয়: জাহান্নামের আগুন এর চেয়ে ঢের বেশি গরম, যদি তারা বুঝত! পিছিয়ে থাকা ছিল এক দোষ। তা নিয়ে খুশি হওয়া আরেক দোষ, কারণ যে জিনিসে দুঃখ পাওয়ার কথা, তাতেই তারা আনন্দ পেয়েছে। তাই নিজেকে জিজ্ঞেস করি, কোন কষ্ট থেকে আমি এখন গা বাঁচাচ্ছি, আর এই গা বাঁচানোর দাম কত পড়ছে? আল্লাহ যা চেয়েছেন, তা থেকে ফসকে গেলে আমার মনে কী জাগে, স্বস্তি না আফসোস?",
+    "pointsEn": [
+      "Which good deed have I put off this week only because it was uncomfortable, and what reason did I give myself for it?",
+      "The last time I got out of a duty, was my first feeling relief or regret?",
+      "Have I ever talked someone else out of a hard good deed so that my own staying back would feel normal?",
+      "What short, passing discomfort am I weighing more heavily than something that lasts?",
+      "Do I give my wealth and my effort to what Allah asks as readily as I give them to my own ease?"
+    ],
+    "pointsBn": [
+      "শুধু কষ্টের কারণে এ সপ্তাহে কোন নেক কাজটা পিছিয়ে দিয়েছি? নিজেকে কী অজুহাত দেখিয়েছি?",
+      "শেষবার যখন কোনো দায়িত্ব এড়িয়ে গেছি, মনে প্রথম কী এসেছিল, স্বস্তি না আফসোস?",
+      "নিজের পিছিয়ে থাকাটা স্বাভাবিক দেখাতে কখনো কি অন্য কাউকে কঠিন কোনো নেক কাজ থেকে ফিরিয়ে দিয়েছি?",
+      "কোন ক্ষণিকের কষ্টকে আমি স্থায়ী কিছুর চেয়ে বেশি ভারী মনে করছি?",
+      "নিজের আরামের জন্য যত সহজে সম্পদ আর শ্রম খরচ করি, আল্লাহ যা চান তার জন্যও কি তত সহজে করি?"
+    ],
+    "lessonEn": "Never be glad to have escaped a duty; weigh the passing discomfort you avoid against the lasting heat it may cost, and grieve, not celebrate, when you fall short.",
+    "lessonBn": "কোনো দায়িত্ব এড়াতে পেরে খুশি হবেন না। যে ক্ষণিকের কষ্ট এড়াচ্ছেন, তার পাশে রাখুন সেই স্থায়ী তাপ যা এর বিনিময়ে জুটতে পারে। আর ঘাটতি হলে উৎসব নয়, আফসোস করুন।"
   }
 };
 
