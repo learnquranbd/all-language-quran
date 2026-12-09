@@ -4027,6 +4027,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pride Answered by the Sky",
+          "bn": "অহংকারের জবাবে আকাশ"
+        },
+        "p": [
+          {
+            "en": "La-khalqu s-samawati wa-l-ardi akbaru min khalqi n-nas: the creation of the heavens and the earth is greater than the creation of people. The verse arrives straight after 40:56, which describes those who dispute about Allah's signs with no authority that has come to them, with nothing in their breasts but a pride they will never attain. Ma'arif al-Qur'an, commenting on 40:56 to 40:59 together, reads that pride as a wish for standing and power, which, it says, they will never reach. Then comes a sentence about scale.",
+            "bn": "লাখালকুস সামাওয়াতি ওয়াল আরদি আকবারু মিন খালকিন নাস: আসমান ও যমীনের সৃষ্টি মানুষ সৃষ্টির চেয়ে বড়। আয়াতটি আসে ৪০:৫৬ আয়াতের ঠিক পরে। সেখানে বলা হয়েছে তাদের কথা, যারা কোনো প্রমাণ হাতে না পেয়েই আল্লাহর আয়াত নিয়ে তর্ক করে। তাদের বুকে অহংকার ছাড়া কিছু নেই, আর সেই অহংকারের লক্ষ্যে তারা কখনো পৌঁছাবে না। মাআরিফুল কুরআন ৪০:৫৬ থেকে ৪০:৫৯ পর্যন্ত আয়াত একসঙ্গে আলোচনা করেছে। তার ব্যাখ্যায় এই অহংকার হলো মর্যাদা আর ক্ষমতা ধরে রাখার বাসনা, যা তারা কোনোদিন পাবে না। এরপরই আসে মাপজোখের এক বাক্য।"
+          },
+          {
+            "en": "Al-Qurtubi's first remark is grammatical: the sentence is a subject and its predicate, a plain statement, not a question or a command. Notice too a root the two verses share. Verse 56 speaks of kibr, pride, in the breasts of the disputers; verse 57 answers with akbar, greater, from the same letters k-b-r. Al-Baghawi even glosses akbar as greater in the breasts, using the same word, sudur. He does not draw the link himself, nor does any commentator fetched here, but the reader can hear it: what swells in a proud chest is set beside what is truly great.",
+            "bn": "কুরতুবীর প্রথম মন্তব্য ব্যাকরণের: বাক্যটি উদ্দেশ্য আর বিধেয় নিয়ে গড়া, সরল এক ঘোষণা। এতে প্রশ্নও নেই, আদেশও নেই। আরেকটি জিনিস খেয়াল করার মতো। দুই আয়াতে একই ধাতু আছে। ৫৬ নম্বর আয়াতে তর্ককারীদের বুকে আছে কিবর, অর্থাৎ অহংকার। ৫৭ নম্বর আয়াত জবাব দেয় আকবার শব্দে, মানে বড়, আর দুটোই ক-ব-র অক্ষর থেকে। বাগাভী আকবারের ব্যাখ্যা দেন বুকের ভেতর বেশি বড়, আর এখানেও আরবি শব্দটা সেই একই, সুদুর, অর্থাৎ বুক। তবে সংযোগটা তিনি নিজে টানেননি, এখানে আনা অন্য কোনো তাফসীরও টানেনি। পাঠক তবু তা শুনতে পান: অহংকারী বুকে যা ফুলে ওঠে, তাকে রাখা হলো সত্যিকারের বড় জিনিসের পাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greater Than Which Making?",
+          "bn": "কোন সৃষ্টির চেয়ে বড়?"
+        },
+        "p": [
+          {
+            "en": "The verse names the comparison but leaves one side open. Is it the first creation of people, or their creation a second time? The commentaries fetched for this verse give three answers. Most take it as an argument for the resurrection, setting the heavens and the earth against the remaking of people after death. Ibn Kathir, as-Sa'di and the Muyassar read it so. Al-Qurtubi quotes Yahya ibn Sallam to the same effect, and it is al-Baghawi's first explanation, where he glosses the creation of people as their return after death.",
+            "bn": "আয়াতটি তুলনার কথা বলে, কিন্তু এক দিক খোলা রাখে। মানুষের সৃষ্টি বলতে কি প্রথমবারের সৃষ্টি, নাকি দ্বিতীয়বার? এই আয়াতের জন্য আনা তাফসীরগুলো থেকে তিনটি উত্তর পাওয়া যায়। অধিকাংশের মতে এটি পুনরুত্থানের পক্ষে যুক্তি। এক পাশে আসমান ও যমীন, অন্য পাশে মৃত্যুর পর মানুষকে আবার গড়া। ইবন কাসীর, সা'দী ও মুয়াসসার আয়াতটি এভাবেই পড়েন। কুরতুবী একই অর্থে ইয়াহইয়া ইবন সাল্লামের কথা উদ্ধৃত করেন। বাগাভীর প্রথম ব্যাখ্যাও এটাই। সেখানে তিনি মানুষ সৃষ্টির মানে করেন মৃত্যুর পর তাদের ফিরিয়ে আনা।"
+          },
+          {
+            "en": "At-Tabari takes a different line. In his gloss the comparison is between two beginnings: originating the heavens and the earth from nothing is greater, O people, in your own estimation, if you regard the origination of people from nothing as something great. A third answer looks away from both. Al-Qurtubi reports from Abu l-'Aliya that it means greater than the creation of the Dajjal, and al-Baghawi gives the same view from a group he does not name. The sections below take each answer in turn and settle none of them.",
+            "bn": "তাবারী অন্য পথে যান। তাঁর ব্যাখ্যায় তুলনা দুই সূচনার মধ্যে। হে মানুষ, তোমরা যদি শূন্য থেকে মানুষ গড়াকে বড় কাজ মনে করো, তবে তোমাদেরই হিসাবে শূন্য থেকে আসমান ও যমীন গড়া তার চেয়েও বড়। তৃতীয় উত্তরটি এ দুটোর কোনোটার দিকেই তাকায় না। কুরতুবী আবুল আলিয়া থেকে বর্ণনা করেন, এর মানে দাজ্জালের সৃষ্টির চেয়ে বড়। বাগাভীও একই মত আনেন এক দলের নামে, যাদের নাম তিনি বলেননি। নিচের অংশগুলো একে একে প্রতিটি উত্তর দেখবে, কোনোটির পক্ষে রায় দেবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Greater, Then the Lesser",
+          "bn": "বড়টা পারলে ছোটটা তো পারবেনই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens by saying that Allah is drawing attention to His bringing the creatures back on the Day of Resurrection, and that this is easy for Him and light in His sight. The proof is that He created the heavens and the earth, and creating them is greater than creating people, whether at their beginning or at their return. Whoever has power over that, he reasons, has power over whatever lies below it, and all the more so. He sets beside it 46:33, where the same reasoning is made openly about giving life to the dead.",
+            "bn": "ইবন কাসীর শুরুতেই বলেন, আল্লাহ এখানে মনোযোগ টানছেন এক কথায়: ক্বিয়ামতের দিন তিনি সৃষ্টিকে আবার ফিরিয়ে আনবেন, আর কাজটা তাঁর জন্য সহজ, তাঁর কাছে হালকা। প্রমাণ হলো, তিনি আসমান ও যমীন সৃষ্টি করেছেন। আর মানুষকে প্রথমবার গড়া হোক বা আবার গড়া, আসমান-যমীনের সৃষ্টি তার চেয়ে বড়। ইবন কাসীরের যুক্তি, যিনি এটা পারেন, তার চেয়ে নিচের যেকোনো কাজ তিনি আরও বেশি করেই পারেন। পাশে তিনি রাখেন ৪৬:৩৩ আয়াত, যেখানে মৃতকে জীবিত করার প্রসঙ্গে একই যুক্তি খোলাখুলি এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi quotes Yahya ibn Sallam in almost the same terms, and his gloss puts the argument in the divine voice. It is, he says, a proof against those who deny the raising: the heavens and the earth are greater than re-creating people, so why have they believed Me unable to do it? The question is the sharp edge of the verse. The deniers did not doubt that the sky was there above them. What they doubted was only that the smaller work would ever be done a second time.",
+            "bn": "কুরতুবী ইয়াহইয়া ইবন সাল্লামের কথা আনেন প্রায় একই ভাষায়, আর তাঁর ব্যাখ্যায় যুক্তিটা আসে আল্লাহর নিজের জবানিতে। তিনি বলেন, এটা পুনরুত্থান অস্বীকারকারীদের বিরুদ্ধে দলিল। আসমান আর যমীন মানুষকে আবার গড়ার চেয়ে বড়, তবু কেন তারা ভাবল আমি তা পারব না? এই প্রশ্নেই আয়াতের ধার। অস্বীকারকারীরা মাথার ওপরের আকাশ নিয়ে সন্দেহ করত না। তাদের সন্দেহ শুধু এতটুকু: ছোট কাজটা কি আবার কখনো হবে?"
+          },
+          {
+            "en": "The Muyassar keeps both halves in one line: Allah's creating the heavens and the earth is greater than creating people and returning them after their death. Al-Baghawi, in his first view, glosses the creation of people simply as bringing them back after death. Neither adds a further proof; both let the comparison carry the weight. Four of the six Arabic commentaries fetched here, with Yahya ibn Sallam inside a fifth, thus read the verse as the Qur'an's answer to doubt about the return.",
+            "bn": "মুয়াসসার দুই দিকই একটি বাক্যেই রাখে: আল্লাহর আসমান ও যমীন সৃষ্টি মানুষকে সৃষ্টি করা আর মৃত্যুর পর তাদের ফিরিয়ে আনার চেয়ে বড়। বাগাভী তাঁর প্রথম ব্যাখ্যায় মানুষ সৃষ্টির মানে করেন সোজাসুজি মৃত্যুর পর তাদের ফিরিয়ে আনা। কেউ আলাদা কোনো দলিল যোগ করেননি। তুলনাটাই পুরো ভার বহন করে। এখানে আনা আরবি তাফসীরের ছয়টির মধ্যে চারটি, আর পঞ্চমটির ভেতরে ইয়াহইয়া ইবন সাল্লাম, এভাবে আয়াতটিকে পড়েন আখিরাতে ফেরা নিয়ে সন্দেহের কুরআনি জবাব হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof Any Mind Can Weigh",
+          "bn": "যে দলিল সব বিবেকই মাপতে পারে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di frames the verse as Allah telling us something already settled in human minds. The heavens and the earth, for all their vastness and breadth, are greater than the creation of people, and set beside them people are among the smallest of things. The One who created those vast bodies and made them firm and exact is able to bring people back after their death, all the more so. He calls this one of the rational proofs of the resurrection, and a decisive one.",
+            "bn": "সা'দীর ভাষায় আল্লাহ এখানে এমন এক কথা জানাচ্ছেন, যা মানুষের বিবেকে আগে থেকেই বসে আছে। আসমান আর যমীন, তাদের বিশালতা আর বিস্তার নিয়ে, মানুষ সৃষ্টির চেয়ে বড়। ওদের পাশে রাখলে মানুষ খুবই ছোট জিনিস। যিনি ওই বিশাল বস্তুগুলো সৃষ্টি করে নিখুঁতভাবে গড়েছেন, মৃত্যুর পর মানুষকে ফিরিয়ে আনা তাঁর পক্ষে আরও সহজে সম্ভব। সা'দী একে বলেন পুনরুত্থানের পক্ষে বিবেকের দলিলগুলোর একটি, আর তা অকাট্য দলিল।"
+          },
+          {
+            "en": "What makes it decisive, in his account, is how little it asks. A thinking person needs only to look, and the inference follows with no room for doubt or confusion: what the messengers reported about the raising will come to pass. The proof does not depend on rare learning or a long chain of steps. Its difficulty lies somewhere else, and as-Sa'di names it when he reaches the verse's last clause: not everyone gives his thought to it, or turns to ponder it.",
+            "bn": "তাঁর বর্ণনায় দলিলটা অকাট্য এ কারণে যে এটা খুব কম কিছু চায়। চিন্তাশীল মানুষকে শুধু তাকাতে হয়, তারপর সিদ্ধান্ত আপনা থেকেই আসে, সন্দেহ বা দ্বিধার কোনো জায়গা থাকে না। রসূলরা পুনরুত্থানের যে খবর দিয়েছেন, তা ঘটবেই। এ দলিল বোঝার জন্য দুর্লভ বিদ্যা বা লম্বা যুক্তির শিকল লাগে না। তবু এখানে একটা কঠিন জায়গা আছে। আয়াতের শেষ অংশে এসে সা'দী সেটা চিনিয়ে দেন: সবাই এর পেছনে নিজের চিন্তা খরচ করে না, ভেবে দেখার দিকে মনও ফেরায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greater in Whose Estimation?",
+          "bn": "বড়, তবে কার হিসাবে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss turns on a small word, 'indakum, in your estimation. Originating the heavens and the earth and bringing them into being from nothing is greater, O people, by your own reckoning, if you regard as great the creation of people and their origination from nothing. The comparison speaks to the listener's sense of size. People who are impressed by the making of a human being are asked to weigh, by their own measure, the making of the sky and the ground beneath it.",
+            "bn": "তাবারীর ব্যাখ্যা ঘুরে একটি ছোট শব্দকে ঘিরে: ইনদাকুম, তোমাদের হিসাবে। হে মানুষ, শূন্য থেকে মানুষ সৃষ্টি আর তাদের অস্তিত্বে আনাকে যদি তোমরা বড় ব্যাপার মনে করো, তবে তোমাদের নিজেদের মাপেই শূন্য থেকে আসমান ও যমীন উদ্ভাবন করা আর অস্তিত্বে আনা তার চেয়ে বড়। তুলনাটা কথা বলে শ্রোতার মাপের বোধের সঙ্গে। মানুষ গড়ার কাজ দেখে যারা অবাক হয়, তাদের বলা হচ্ছে নিজেদের মাপকাঠিতেই আকাশ আর তার নিচের মাটি গড়ার কাজটা মেপে দেখতে।"
+          },
+          {
+            "en": "Then he closes the verse in a way that keeps the reader from a wrong conclusion: most people do not know that the creation of all of it is easy for Allah. The Muyassar ends with the same words. Greater, then, describes the work as people measure it, not a strain on its Maker. Sky and people alike, the creation of all of it is easy for Him. The verse uses our own scale to move us, and at-Tabari's last clause reminds us that the scale is ours, not His.",
+            "bn": "তারপর তিনি আয়াতের শেষ অংশ এমনভাবে ব্যাখ্যা করেন, যাতে পাঠক ভুল সিদ্ধান্তে না পৌঁছায়। অধিকাংশ মানুষ জানে না যে এ সবকিছু সৃষ্টি করা আল্লাহর জন্য সহজ। মুয়াসসারও একই কথায় শেষ করে। তাহলে বড় শব্দটা কাজটাকে মাপছে মানুষের মাপে, স্রষ্টার ওপর কোনো চাপ বোঝাচ্ছে না। আকাশ হোক বা মানুষ, সবকিছুর সৃষ্টিই তাঁর কাছে সহজ। আয়াত আমাদের নাড়া দিতে আমাদেরই মাপকাঠি ব্যবহার করে। আর তাবারীর শেষ কথাটা মনে করিয়ে দেয়, মাপকাঠিটা আমাদের, তাঁর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Granting the Sky, Denying the Return",
+          "bn": "আকাশ মানে, ফেরা মানে না"
+        },
+        "p": [
+          {
+            "en": "The verse ends: wa-lakinna akthara n-nasi la ya'lamun, but most people do not know. Al-Baghawi says the people meant are the disbelievers, and the knowing they lack is an inference: they do not reason from the heavens and the earth to the oneness of the One who made them. His verb is yastadillun, to draw an inference, so on his reading the failure is not ignorance of a fact but a piece of reasoning left undone. They see the same sky as everyone else, and stop short of what it points to.",
+            "bn": "আয়াত শেষ হয় এভাবে: ওয়ালাকিন্না আকসারান নাসি লা ইয়া'লামূন, কিন্তু অধিকাংশ মানুষ জানে না। বাগাভী বলেন, এখানে মানুষ বলতে কাফিরদের বোঝানো হয়েছে। তারা যে জ্ঞান থেকে বঞ্চিত, তা এক সিদ্ধান্তে পৌঁছানোর জ্ঞান। আসমান ও যমীন দেখে তারা তার স্রষ্টার একত্বের দিকে যুক্তি টানে না। তাঁর ব্যবহৃত ক্রিয়া ইয়াসতাদিল্লূন, মানে দলিল থেকে সিদ্ধান্ত টানা। তাই তাঁর ব্যাখ্যায় ঘাটতিটা কোনো তথ্য না জানার নয়, বরং যে যুক্তিটা টানার কথা ছিল, তা না টানার। সবার মতো তারাও একই আকাশ দেখে, কিন্তু আকাশ যেদিকে ইশারা করে, সেখানে পৌঁছানোর আগেই থেমে যায়।"
+          },
+          {
+            "en": "Ibn Kathir reads the clause as the reason they do not ponder this proof or reflect on it, and he gives a case from history. Many of the Arabs acknowledged that Allah had created the heavens and the earth, yet denied the return, out of thinking it far-fetched, out of disbelief and out of stubbornness. They had already conceded something weightier than what they refused. The argument needed no new premise from them. It asked them only to follow what they already believed one step further.",
+            "bn": "ইবন কাসীরের মতে এ অংশটাই কারণ, কেন তারা এই দলিল নিয়ে ভাবে না, চিন্তাও করে না। তিনি ইতিহাস থেকে একটা উদাহরণ দেন। আরবদের অনেকেই মানত যে আসমান ও যমীন আল্লাহ সৃষ্টি করেছেন। তবু তারা আখিরাতে ফেরা অস্বীকার করত। কারণ কথাটা তাদের কাছে অবিশ্বাস্য ঠেকত, তার ওপর ছিল কুফরি আর জেদ। যা তারা অস্বীকার করছিল, তার চেয়ে ভারী কথা তারা আগেই মেনে নিয়েছিল। এ যুক্তির জন্য তাদের কাছে নতুন কোনো ভিত্তি চাওয়া হয়নি। চাওয়া হয়েছিল কেবল এতটুকু: যা তারা আগে থেকেই বিশ্বাস করে, তা থেকে আর এক কদম এগোক।"
+          },
+          {
+            "en": "As-Sa'di places the gap in attention: not everyone devotes his thought to the proof, and so they take no lesson from it and do not keep it in mind. At-Tabari and the Muyassar, as seen above, make the missing knowledge the ease of all creation for Allah. The phrase most people comes back two verses later in 40:59, and again in 40:61, each time closing on a different verb. Here the verb is knowing.",
+            "bn": "সা'দী ঘাটতিটা দেখেন মনোযোগে। সবাই দলিলটার পেছনে নিজের চিন্তা খরচ করে না, তাই তা থেকে শিক্ষা নেয় না, মনেও রাখে না। তাবারী আর মুয়াসসার, আগেই যেমন দেখা গেছে, না-জানা বিষয়টাকে বলেন এই যে সব সৃষ্টিই আল্লাহর জন্য সহজ। অধিকাংশ মানুষ কথাটা দুই আয়াত পরে ৪০:৫৯ আয়াতে আবার আসে, আবার আসে ৪০:৬১ আয়াতেও। প্রতিবার শেষ হয় আলাদা এক ক্রিয়ায়। এখানে ক্রিয়াটি হলো জানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greater Than the Dajjal",
+          "bn": "দাজ্জালের চেয়েও বড়"
+        },
+        "p": [
+          {
+            "en": "The third answer comes from another direction. Al-Qurtubi reports from Abu l-'Aliya that the verse means greater than the creation of the Dajjal, at the time when the Jews made much of him. Al-Baghawi gives the same view from a group and carries it into the closing clause: on this reading, most people are the Jews who were disputing about the Dajjal. Al-Qurtubi gives it first, before Yahya ibn Sallam's, though he states no preference. Neither commentator weighs this view against the resurrection reading. Each simply reports it alongside the other.",
+            "bn": "তৃতীয় উত্তরটি আসে ভিন্ন দিক থেকে। কুরতুবী আবুল আলিয়া থেকে বর্ণনা করেন, আয়াতের মানে দাজ্জালের সৃষ্টির চেয়ে বড়, সেই সময়ের প্রসঙ্গে যখন ইহুদিরা দাজ্জালকে খুব বড় করে দেখাত। বাগাভী একই মত আনেন এক দলের নামে, আর তা আয়াতের শেষ অংশ পর্যন্ত টেনে নেন। এ ব্যাখ্যায় অধিকাংশ মানুষ হলো সেই ইহুদিরা, যারা দাজ্জালের ব্যাপারে তর্ক করছিল। কুরতুবী এটি আনেন ইয়াহইয়া ইবন সাল্লামের কথার আগে, তবে কোনোটিকে প্রাধান্য দেন না। এই মতকে পুনরুত্থানের ব্যাখ্যার সঙ্গে দুই তাফসীরকারের কেউই পাল্লায় তোলেননি। দুজনেই কেবল অন্য মতের পাশে এটাও উল্লেখ করেছেন।"
+          },
+          {
+            "en": "Under this view al-Baghawi adds, with the words it is reported, a saying from Hisham ibn 'Amir (RA). Muslim includes it in his Sahih (2946), where Hisham says he heard the Messenger of Allah ﷺ say: \"Between the creation of Adam and the coming of the Hour there is no creation greater than the Dajjal\" (our translation). Al-Baghawi's wording differs slightly; the words quoted are Muslim's. The hadith is about the Dajjal. Muslim does not connect it with this verse, and its link to 40:57 is only the word akbar, made by those who hold this reading.",
+            "bn": "এই মতের নিচে বাগাভী 'বর্ণিত আছে' বলে হিশাম ইবন আমির (রাঃ)-এর একটি বর্ণনা যোগ করেন। মুসলিম তা তাঁর সহীহ গ্রন্থে এনেছেন (২৯৪৬)। সেখানে হিশাম বলেন, তিনি আল্লাহর রসূল ﷺ-কে বলতে শুনেছেন: \"আদমের সৃষ্টি থেকে ক্বিয়ামত কায়েম হওয়া পর্যন্ত দাজ্জালের চেয়ে বড় কোনো সৃষ্টি নেই\" (আমাদের অনুবাদ)। বাগাভীর শব্দ একটু আলাদা। উদ্ধৃত শব্দগুলো মুসলিমের। হাদীসটি দাজ্জাল নিয়ে। মুসলিম একে এই আয়াতের সঙ্গে জোড়েননি। ৪০:৫৭ আয়াতের সঙ্গে এর যোগ কেবল আকবার শব্দে, আর সে যোগ টেনেছেন এই ব্যাখ্যার অনুসারীরা।"
+          },
+          {
+            "en": "Al-Baghawi then gathers a long run of further reports about the Dajjal. They belong to that subject rather than to this verse, and they are not taken up here. Two limits need saying plainly. The Dajjal reading is one attributed side view, about a dispute the commentators place in its own time; it licenses nothing against any Jewish person or community living today. The main reading speaks of those who denied the return. Both describe what the text describes, and license nothing against any living person or community.",
+            "bn": "এরপর বাগাভী দাজ্জাল নিয়ে আরও অনেক বর্ণনা একের পর এক জড়ো করেন। সেগুলো দাজ্জাল প্রসঙ্গের, এই আয়াতের নয়, তাই এখানে আনা হলো না। দুটি সীমা সোজাসুজি বলে রাখা দরকার। দাজ্জালের ব্যাখ্যাটি নির্দিষ্ট তাফসীরকারদের নামে আসা একটি পার্শ্বমত। তা এমন এক বিতর্কের কথা বলে, যাকে তাফসীরকারেরা তার নিজের সময়ে রাখেন। আজকের কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ মত কোনো কিছুর অনুমতি দেয় না। মূল ব্যাখ্যাটি বলে আখিরাতে ফেরা অস্বীকারকারীদের কথা। দুটোই কেবল ততটুকু বলে, যতটুকু আয়াতের ভাষা বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Up to Look Ahead",
+          "bn": "ওপরে তাকিয়ে সামনের দিকে"
+        },
+        "p": [
+          {
+            "en": "What does the verse ask of a reader who already believes? Perhaps the same step it asked of the Arabs whom Ibn Kathir describes. Belief in the return can be held as a sentence we agree with, and still leave our days untouched. The verse offers a way to make it vivid: look at what is plainly greater, and let the smaller promise take its true weight. As-Sa'di's point holds for believers too. The proof works only for the one who gives it thought.",
+            "bn": "যে পাঠক আগে থেকেই ঈমান রাখেন, আয়াতটি তাঁর কাছে কী চায়? হয়তো সেই একই কদম, যা চাওয়া হয়েছিল ইবন কাসীরের বর্ণিত আরবদের কাছে। আখিরাতে ফেরার বিশ্বাস এমন এক বাক্য হয়ে থাকতে পারে, যাতে আমরা সায় দিই, অথচ আমাদের দিনগুলো তাতে একটুও বদলায় না। আয়াত কথাটাকে জীবন্ত করার পথ দেখায়। যা স্পষ্টতই বড়, তার দিকে তাকান, তারপর ছোট প্রতিশ্রুতিটা তার আসল ওজন পাক। সা'দীর কথা মু'মিনের বেলাতেও খাটে। দলিল কাজ করে কেবল তার জন্য, যে এর পেছনে চিন্তা খরচ করে।"
+          },
+          {
+            "en": "The verse also cuts at pride, the subject of the verse before it. Whatever swells in a human breast, a grievance, a status, an argument won, is small beside the sky. Seen against the heavens and the earth, the self that disputes Allah's signs shrinks to its real size, and the return to Him stops looking far away. This last thought comes from reading the two verses side by side. It is a reflection, not a claim made by any of the commentators.",
+            "bn": "আয়াতটি অহংকারেও আঘাত করে, যা ছিল আগের আয়াতের বিষয়। মানুষের বুকে যা-ই ফুলে উঠুক, কোনো ক্ষোভ, কোনো পদমর্যাদা, জিতে যাওয়া কোনো তর্ক, আকাশের পাশে সবই ছোট। আসমান ও যমীনের সামনে রাখলে আল্লাহর আয়াত নিয়ে তর্ক করা মনটা নিজের আসল মাপে নেমে আসে। তখন তাঁর কাছে ফিরে যাওয়াটাও আর দূরের কথা মনে হয় না। এই শেষ ভাবনাটা এসেছে দুই আয়াত পাশাপাশি পড়ে। এটা একটা উপলব্ধি, কোনো তাফসীরকারের দাবি নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "40:59": {
     "sections": [
       {

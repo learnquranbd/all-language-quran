@@ -53029,6 +53029,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Hour is certain, even when most people live as if it were not. Let your belief in it show in how you act and how soon you repent.",
     "lessonBn": "কিয়ামত নিশ্চিত, যদিও অধিকাংশ মানুষ এমনভাবে চলে যেন তা আসবে না। আপনার কাজে আর দ্রুত তওবায় সেই বিশ্বাসের ছাপ পড়ুক।"
+  },
+  "40:57": {
+    "reflectionEn": "On a clear night, look up and try to take in the size of what you see. The verse sets that sky, and the earth beneath it, beside the making of people and calls the first greater. The words land on anyone who finds the return after death hard to believe. If the heavens and the earth were made, then a person, so much smaller, can surely be made again. The verse then closes: most people do not know. They live under that sky every day and take nothing from it. Am I one of them? When a doubt stirs that Allah will raise me and call me to account, when did I last look up and think it through?",
+    "reflectionBn": "পরিষ্কার কোনো রাতে একবার আকাশের দিকে তাকান, আর যা দেখছেন তার বিশালতা মনে ধরার চেষ্টা করুন। আয়াতটি সেই আকাশ আর তার নিচের যমীনকে মানুষ সৃষ্টির পাশে রেখে বলে, আগেরটাই বড়। কথাটা গিয়ে লাগে তার গায়ে, মৃত্যুর পর ফিরে আসার কথা যার কাছে অবিশ্বাস্য ঠেকে। আসমান-যমীন যদি বানানো হয়ে থাকে, তবে তার তুলনায় এত ছোট মানুষকে আবার বানানো তো আরও সহজ। আয়াতের শেষ কথা: অধিকাংশ মানুষ জানে না। রোজ ওই আকাশের নিচে থেকেও তারা সেখান থেকে কিছুই নেয় না। আমি কি তাদেরই একজন? আল্লাহ আমাকে আবার উঠিয়ে হিসাব নেবেন, এ কথায় মনে যখন সন্দেহ নড়ে ওঠে, শেষ কবে আমি ওপরে তাকিয়ে কথাটা ভেবে দেখেছি?",
+    "pointsEn": [
+      "When did I last look at the sky long enough to feel how small I am beside it?",
+      "Do I believe in the return the way I believe tomorrow will come, or only as a sentence I agree with?",
+      "What large truth do I grant without hesitation, while refusing the smaller thing that follows from it because it asks something of me?",
+      "Where has pride made something swell in my chest until it looks bigger than it really is?",
+      "If most people do not know, am I content to think as most people think, or will I take the time to reflect for myself?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি এতক্ষণ ধরে আকাশের দিকে তাকিয়েছি যে তার পাশে নিজেকে কত ছোট, তা টের পেয়েছি?",
+      "আখিরাতে ফিরে যাওয়ার কথা কি আমি ততটাই বিশ্বাস করি, যতটা বিশ্বাস করি যে কাল সকাল হবে? নাকি এটা শুধু এমন এক বাক্য, যাতে আমি সায় দিই?",
+      "কোন বড় সত্য আমি এক কথায় মেনে নিই, অথচ তা থেকে যে ছোট কথাটা আপনা থেকে আসে, তা ফিরিয়ে দিই শুধু এ জন্য যে সেটা আমার কাছে কিছু দাবি করে?",
+      "অহংকার আমার বুকের ভেতর কোন জিনিসকে এত ফুলিয়ে তুলেছে যে সেটাকে আসলের চেয়ে বড় দেখায়?",
+      "অধিকাংশ মানুষ যদি না-ই জানে, আমি কি অধিকাংশের মতো ভেবেই সন্তুষ্ট থাকব, নাকি সময় নিয়ে নিজে ভেবে দেখব?"
+    ],
+    "lessonEn": "Whenever the return to Allah seems hard to believe, remember the heavens and the earth: the One who made what is greater will bring you back, so live ready to meet Him.",
+    "lessonBn": "আল্লাহর কাছে ফিরে যাওয়ার কথা যখন অবিশ্বাস্য মনে হয়, আসমান ও যমীনের কথা ভাবুন। যিনি এর চেয়ে বড় জিনিস বানিয়েছেন, তিনি আপনাকে আবার ফিরিয়ে আনবেনই। তাই তাঁর সাক্ষাতের জন্য তৈরি হয়ে জীবন কাটান।"
   }
 };
 
