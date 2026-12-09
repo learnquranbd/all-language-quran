@@ -50151,6 +50151,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your worship, love, fear, hope and obedience for Allah alone; name and undo whatever you have set level with Him while doing so can still change your end.",
     "lessonBn": "ইবাদত, ভালোবাসা, ভয়, আশা আর আনুগত্য শুধু আল্লাহর জন্য রাখুন। আর যা কিছুকে তাঁর সমান জায়গায় বসিয়েছেন, এখনই তা চিনে নিয়ে সরিয়ে দিন, যতক্ষণ তাতে আপনার পরিণাম বদলানোর সুযোগ আছে।"
+  },
+  "26:140": {
+    "reflectionEn": "'Ad were the strongest people of their time. They raised towers on the heights, built strongholds as if they would never die, and when they struck, they struck like tyrants. Their prophet Hud warned them, and they told him his warning changed nothing: they would not be punished. One verse then says they were destroyed, and the next names their Lord: the Mighty, the Merciful. Mighty, because all their strength could not hold Him off. Merciful, because He brought out the one man who had warned them, and those who believed with him. Strength that forgets whose it is turns into a boast, and the boast does not survive the One who gave it. The mercy reached the few who listened, not the many who were sure.",
+    "reflectionBn": "‘আদ ছিল তাদের যুগের সবচেয়ে শক্তিধর জাতি। উঁচু জায়গায় তারা মিনার তুলত, দুর্গ বানাত এমনভাবে যেন কোনোদিন মরবে না। আর কাউকে ধরলে ধরত জালিমের মতো। তাদের নবী হূদ (আঃ) সাবধান করলেন। তারা জানিয়ে দিল, তাঁর সতর্কবাণীতে কিছুই বদলায় না, তাদের কোনো শাস্তি হবে না। তারপর এক আয়াতে খবর আসে, তারা ধ্বংস হয়ে গেল। পরের আয়াতেই তাদের রবের পরিচয়: তিনি পরাক্রমশালী, পরম দয়ালু। পরাক্রমশালী, কারণ তাদের সব শক্তি মিলেও তাঁকে ঠেকাতে পারেনি। দয়ালু, কারণ যে মানুষটি তাদের সাবধান করেছিলেন, তাঁকে আর তাঁর সঙ্গে যারা ঈমান এনেছিল তাদের তিনি বাঁচিয়ে নিলেন। শক্তি যখন ভুলে যায় সে কার দেওয়া, তখন তা অহংকারে পরিণত হয়। আর দাতার সামনে সেই অহংকার টেকে না। রহমত পৌঁছেছিল অল্প কজনের কাছে, যারা কথা শুনেছিল। নিজেদের নিয়ে নিশ্চিন্ত সেই বহুজনের কাছে নয়।",
+    "pointsEn": [
+      "Which strength of mine, health, money, skill or standing, do I lean on as if it could never fail?",
+      "When I am warned about something, do I weigh the warning, or first check whether I am strong enough to ignore it?",
+      "Have I ever judged a cause to be wrong simply because few people stood with it?",
+      "When I have power over someone, do I remember that a greater power is watching how I use it?",
+      "If I give sincere counsel and no one listens, do I trust that my Lord sees the one who warned?"
+    ],
+    "pointsBn": [
+      "স্বাস্থ্য, টাকা, দক্ষতা বা সম্মান, আমার কোন শক্তির উপর আমি এমনভাবে ভর দিই, যেন তা কখনো ফুরোবে না?",
+      "কেউ আমাকে কোনো বিষয়ে সাবধান করলে আমি কি সতর্কবাণীটা যাচাই করি, নাকি আগে দেখি সেটা উপেক্ষা করার মতো জোর আমার আছে কি না?",
+      "কোনো কাজের পক্ষে অল্প লোক আছে বলেই কি কখনো সেটাকে ভুল ধরে নিয়েছি?",
+      "কারও উপর আমার ক্ষমতা থাকলে আমি কি মনে রাখি যে, আমি তা কীভাবে খাটাচ্ছি, তা এক মহাশক্তি দেখছেন?",
+      "আন্তরিক উপদেশ দেওয়ার পরও কেউ কান না দিলে আমি কি ভরসা রাখি যে, যিনি সাবধান করেছেন তাকে আমার রব দেখছেন?"
+    ],
+    "lessonEn": "No strength holds out against the Mighty, and His mercy reached the one who warned and the few who believed. Lean on Him, not on your own strength or on the crowd.",
+    "lessonBn": "পরাক্রমশালী আল্লাহর সামনে কোনো শক্তিই টেকে না, আর তাঁর রহমত পৌঁছেছিল সেই সতর্ককারী ও অল্প কজন ঈমানদারের কাছে। নিজের শক্তি বা ভিড়ের উপর নয়, ভরসা রাখুন তাঁর উপর।"
   }
 };
 

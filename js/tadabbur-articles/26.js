@@ -9591,6 +9591,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:140": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Story of 'Ad Closes",
+          "bn": "‘আদের কাহিনির শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-inna rabbaka la-huwa al-'azizu ar-rahim: and indeed your Lord, He is the Exalted in Might, the Merciful. These five Arabic words close the story of 'Ad, which opened at 26:123 with 'Ad denying the messengers. Hud (AS) called them to fear Allah, warned them of the punishment of a terrible day (26:135), and was told that his advice and his silence were all the same to them (26:136). The verse just before gives the outcome in two verbs: they denied him, so We destroyed them (26:139). Then come the names.",
+            "bn": "ওয়া ইন্না রাব্বাকা লাহুয়াল আযীযুর রাহীম: আর নিশ্চয় তোমার রব, তিনিই পরাক্রমশালী, পরম দয়ালু। আরবিতে পাঁচ শব্দের এই আয়াতেই ‘আদের কাহিনি শেষ হয়। কাহিনির শুরু ২৬:১২৩ আয়াতে, যেখানে ‘আদ রসূলদের মিথ্যা বলে। হূদ (আঃ) তাদের আল্লাহকে ভয় করতে ডাকলেন, এক ভয়াবহ দিনের শাস্তির কথা বলে সাবধান করলেন (২৬:১৩৫)। জবাবে শুনলেন, তিনি উপদেশ দিন বা চুপ থাকুন, তাদের কাছে দুই-ই সমান (২৬:১৩৬)। এর আগের আয়াতে পরিণতি এসেছে দুটি ক্রিয়ায়: তারা তাঁকে মিথ্যাবাদী বলল, তাই আমি তাদের ধ্বংস করলাম (২৬:১৩৯)। তারপরই আসে নাম দুটি।"
+          },
+          {
+            "en": "The same five words sound eight times in ash-Shu'ara', and this is the fifth. Their general sense, and the commentators' wider discussion of the pair, belong to 26:9, where the refrain is first heard before any story has been told. This article asks a narrower question. What do the two names mean when they are spoken over this people in particular, a people whose whole story turns on strength? The commentators who wrote on this verse answer in different degrees, and one of them answers by name.",
+            "bn": "পাঁচ শব্দের এই বাক্যটি সূরা শুআরায় আটটি জায়গায় এসেছে, এটি পঞ্চমবার। বাক্যটির সাধারণ অর্থ আর নাম দুটি নিয়ে তাফসীরকারদের বিস্তারিত আলোচনার জায়গা ২৬:৯, যেখানে কোনো কাহিনি শুরুর আগেই এটি প্রথম শোনা যায়। এখানে প্রশ্নটা আরও নির্দিষ্ট। যে জাতির গোটা কাহিনি শক্তিকে ঘিরে, ঠিক তাদের উপর উচ্চারিত হলে এই দুই নামের মানে কী দাঁড়ায়? এ আয়াতে যাঁরা তাফসীর লিখেছেন, তাঁরা নানা মাত্রায় এর জবাব দেন। তাঁদের মধ্যে একজন জবাব দেন নাম ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Glosses, Two Silences",
+          "bn": "চারটি ব্যাখ্যা, দুটি নীরবতা"
+        },
+        "p": [
+          {
+            "en": "Six Arabic commentaries were fetched for this verse, and four of them explain the names. On al-'Aziz, at-Tabari writes: Mighty in His vengeance on His enemies. Al-Qurtubi: He means al-mani', the Unassailable, who takes vengeance on His enemies. Al-Muyassar, which reads 26:139 and 26:140 together, ties the might to His will: He who prevails over what He wills, in destroying those who deny. As-Sa'di alone names the people: the Mighty, who destroyed the people of Hud by His strength, for all their strength and their batsh.",
+            "bn": "এ আয়াতের জন্য ছয়টি আরবি তাফসীর সংগ্রহ করা হয়েছে। নাম দুটির ব্যাখ্যা আছে তার চারটিতে। আল-আযীয প্রসঙ্গে তাবারী লেখেন: শত্রুদের থেকে প্রতিশোধ নেওয়ায় তিনি পরাক্রমশালী। কুরতুবী বলেন, এর অর্থ আল-মানী, অর্থাৎ যাঁর নাগাল কেউ পায় না, যিনি শত্রুদের থেকে প্রতিশোধ নেন। মুয়াসসার ২৬:১৩৯ ও ২৬:১৪০ একসঙ্গে পড়ে পরাক্রমকে জুড়ে দেয় তাঁর ইচ্ছার সঙ্গে: যিনি যা চান, অর্থাৎ মিথ্যারোপকারীদের ধ্বংস, তাতে তিনি প্রবল। জাতির নাম নেন কেবল সা'দী: সেই পরাক্রমশালী, যিনি নিজের শক্তিতে হূদের কওমকে ধ্বংস করেছেন, তাদের সব শক্তি আর বাতশ থাকা সত্ত্বেও।"
+          },
+          {
+            "en": "On ar-Rahim the four differ again in how close they come to the story. At-Tabari: Merciful to those who believe in Him. Al-Muyassar: Merciful to the believers. Al-Qurtubi: Merciful to His awliya', those who are His own. As-Sa'di again names names: Merciful to His prophet Hud, in that He saved him and the believers who were with him. The first three describe whom the mercy reaches in general terms; as-Sa'di finds its first recipient inside this very story, in the man who had warned 'Ad.",
+            "bn": "আর-রাহীমের বেলাতেও চারজন কাহিনির কতটা কাছে আসেন, তাতে পার্থক্য আছে। তাবারী বলেন: যারা তাঁর উপর ঈমান আনে, তাদের প্রতি দয়ালু। মুয়াসসার বলে: মুমিনদের প্রতি দয়ালু। কুরতুবী বলেন: তাঁর আউলিয়া, অর্থাৎ তাঁর আপনজনদের প্রতি দয়ালু। সা'দী এখানেও নাম ধরে বলেন: নিজের নবী হূদের প্রতি দয়ালু, কারণ তিনি তাঁকে আর তাঁর সঙ্গের মুমিনদের বাঁচিয়েছেন। প্রথম তিনজন রহমত কার কাছে পৌঁছায় তা বলেন সাধারণভাবে। সা'দী তার প্রথম প্রাপককে খুঁজে পান এই কাহিনির ভেতরেই, সেই মানুষটির মধ্যে, যিনি ‘আদকে সাবধান করেছিলেন।"
+          },
+          {
+            "en": "The other two set down the verse and say nothing more. Ibn Kathir's Arabic tafsir quotes it whole, and so does al-Baghawi. That silence is not a gap to fill from elsewhere; it is simply what their text has at this place, and this article does not put words in their mouths. What the four who do speak share is that neither name is left without an object: a might aimed at someone, a mercy that reaches someone. They differ only over how precisely to name them.",
+            "bn": "বাকি দুজন শুধু আয়াতটি লিখে রেখেছেন, আর কিছু বলেননি। ইবন কাসীরের আরবি তাফসীরে আয়াতটি পুরো উদ্ধৃত আছে, বাগাভীতেও তাই। এই নীরবতা এমন কোনো ফাঁক নয় যা অন্য জায়গা থেকে এনে ভরাতে হবে। এ জায়গায় তাঁদের লেখায় এটুকুই আছে, আর এ প্রবন্ধ তাঁদের মুখে নিজের কথা বসাবে না। যে চারজন কথা বলেছেন, তাঁদের মিল এখানে: কোনো নামই লক্ষ্যহীন নয়। পরাক্রমের নিশানা কেউ, রহমতের প্রাপকও কেউ। পার্থক্য শুধু তাদের কতটা নির্দিষ্ট করে চেনানো হবে, তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stronger Than the Strongest",
+          "bn": "শক্তিধরের চেয়েও শক্তিমান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's line on al-'Aziz turns on one small word: ahlaka bi-quwwatihi qawma Hud 'ala quwwatihim wa-batshihim. He destroyed Hud's people by His strength, 'ala their strength and their batsh: that is, in spite of it. The might is not described in the abstract. It is measured against a particular strength that was real, that 'Ad had and used, and that the story has already put on display. On this reading, al-'Aziz means that the strongest thing in their world was not strong enough.",
+            "bn": "আল-আযীয নিয়ে সা'দীর বাক্যের ভার একটি ছোট্ট শব্দের উপর: আহলাকা বিকুওয়াতিহি কাওমা হূদিন আলা কুওয়াতিহিম ওয়া বাতশিহিম। তিনি নিজের শক্তিতে হূদের কওমকে ধ্বংস করেছেন, ‘আলা’ তাদের শক্তি আর বাতশ। এখানে ‘আলা’ মানে, তা সত্ত্বেও। পরাক্রমের কথা এখানে বিমূর্তভাবে আসেনি। তাকে মাপা হয়েছে এক নির্দিষ্ট শক্তির পাশে রেখে। সে শক্তি সত্যিই ছিল, ‘আদের হাতে ছিল, তারা তা খাটিয়েছেও, আর কাহিনি আগেই তা দেখিয়ে দিয়েছে। এই পাঠে আল-আযীয মানে, তাদের দুনিয়ার সবচেয়ে বড় শক্তিও যথেষ্ট ছিল না।"
+          },
+          {
+            "en": "The word batsh comes straight from Hud's charge in 26:130: when you strike, you strike as tyrants. The article on that verse sets out what the commentators found in it, a seizing with violence, the sword and the whip. Beside it stand the towers on every height in 26:128 and the strongholds of 26:129, built as though their owners would live forever. Read against those verses, as-Sa'di's two nouns stand for what the story has shown of 'Ad, and the divine name is set over both of them.",
+            "bn": "বাতশ শব্দটি সরাসরি এসেছে ২৬:১৩০ আয়াতে হূদ (আঃ)-এর অভিযোগ থেকে: তোমরা যখন আঘাত কর, আঘাত কর জালিমের মতো। সে আয়াতের প্রবন্ধে আছে, তাফসীরকারেরা শব্দটিতে কী পেয়েছেন: জোর খাটিয়ে পাকড়াও, তলোয়ার আর চাবুক। তার পাশেই ২৬:১২৮ আয়াতে প্রতিটি উঁচু জায়গায় তোলা মিনার, আর ২৬:১২৯ আয়াতে এমন দুর্গ, যেন মালিকেরা চিরকাল বাঁচবে। এসব আয়াতের পাশে রাখলে সা'দীর দুটি শব্দ, শক্তি আর বাতশ, কাহিনিতে দেখা ‘আদের পুরো চেহারাটাই ধরে। আর দুটির উপরেই বসানো হয়েছে আল্লাহর নাম।"
+          },
+          {
+            "en": "Ibn Kathir, in the English abridgement that takes 26:136 to 26:140 together, cites 41:15 for 'Ad, a verse that holds a boast and its answer. 'Ad said: who is mightier than us in strength? The verse replies: did they not see that Allah, who created them, was mightier than them in strength? That question puts in a sentence what al-'Aziz puts in a word. A strength that was created cannot outrank the One who created it, however high it builds and however hard it strikes.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষেপ ২৬:১৩৬ থেকে ২৬:১৪০ একসঙ্গে ধরে, আর ‘আদের প্রসঙ্গে উদ্ধৃত করে ৪১:১৫। সে আয়াতে একটা দম্ভ আছে, তার জবাবও আছে। ‘আদ বলেছিল: শক্তিতে আমাদের চেয়ে প্রবল কে? আয়াত জবাব দেয়: তারা কি দেখেনি, যে আল্লাহ তাদের সৃষ্টি করেছেন, তিনি শক্তিতে তাদের চেয়ে প্রবল? আল-আযীয এক শব্দে যা বলে, এই প্রশ্ন তা-ই বলে এক বাক্যে। যে শক্তিকে সৃষ্টি করা হয়েছে, তা স্রষ্টাকে ছাড়িয়ে যেতে পারে না। যত উঁচুতেই গড়ুক, যত জোরেই আঘাত করুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wind Fiercer Than They",
+          "bn": "তাদের চেয়েও প্রচণ্ড বাতাস"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar names the means in a phrase: God destroyed them with a cold, severe wind. Ibn Kathir's abridgement, in the same group, says why that means fit the people. They were the strongest and fiercest of people, it says, so Allah overpowered them with something even stronger and fiercer than they were; the means of their destruction was suited to their nature. Read beside this verse, the point is plain enough. The might named here did not merely win. It met 'Ad on the very ground they trusted.",
+            "bn": "মুয়াসসার উপায়টির নাম দেয় এক কথায়: আল্লাহ তাদের ধ্বংস করেছেন এক ঠান্ডা, প্রবল বাতাস দিয়ে। একই অংশে ইবন কাসীরের সংক্ষেপ জানায়, এই উপায় এই জাতির জন্য কেন মানানসই ছিল। তারা ছিল মানুষের মধ্যে সবচেয়ে শক্তিশালী আর সবচেয়ে উগ্র। তাই আল্লাহ তাদের কাবু করেছেন এমন কিছু দিয়ে, যা তাদের চেয়েও শক্তিশালী, তাদের চেয়েও উগ্র। তাদের ধ্বংসের উপায় তাদের স্বভাবের সঙ্গেই মিলিয়ে রাখা। এ আয়াতের পাশে রাখলে কথাটা পরিষ্কার। এখানে যে পরাক্রমের নাম, তা শুধু জেতেনি। ‘আদ যে শক্তির উপর সবচেয়ে বেশি ভরসা করত, তাদের হারিয়েছে সেই শক্তি দিয়েই, আরও বড় শক্তিতে।"
+          },
+          {
+            "en": "He adds that they built fortresses in the mountains and caves, and dug ditches half a man's height deep, and that none of it helped them against the command of Allah at all. He cites 71:4: the term set by Allah, when it comes, is not delayed. For the wind itself he points to 69:6 and 69:7. This verse does not describe the wind, and this article will not linger on it. What 26:140 adds to the account of the wind is the name of the Lord who sent it.",
+            "bn": "তিনি আরও বলেন, তারা পাহাড়ে আর গুহায় দুর্গ বানিয়েছিল, মানুষের অর্ধেক উচ্চতার সমান গভীর পরিখা খুঁড়েছিল। কিন্তু আল্লাহর হুকুমের সামনে এর কিছুই তাদের কাজে আসেনি। তিনি উদ্ধৃত করেন ৭১:৪: আল্লাহর নির্ধারিত সময় যখন আসে, তা আর পেছানো হয় না। বাতাসের বিবরণের জন্য তিনি দেখান ৬৯:৬ ও ৬৯:৭। এ আয়াত বাতাসের বর্ণনা দেয় না, এ প্রবন্ধও তাতে থামবে না। বাতাসের খবরের সঙ্গে ২৬:১৪০ যা যোগ করে, তা হলো যিনি সেই বাতাস পাঠিয়েছেন, তাঁর নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rescue Held in a Name",
+          "bn": "নামের ভেতরে উদ্ধারের খবর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's reading of ar-Rahim begins with a person: ar-rahimu bi-nabiyyihi Hud, haythu najjahu wa-man ma'ahu min al-mu'minin. Merciful to His prophet Hud, in that He saved him and those of the believers who were with him. On this reading the mercy has a face before it has a category. The first one it reaches is the man who stood before the strongest people of his time, warned them, and heard them answer that his warning made no difference to them.",
+            "bn": "আর-রাহীমের ব্যাখ্যা সা'দী শুরু করেন একজন মানুষকে দিয়ে: আর-রাহীমু বিনাবিয়্যিহি হূদ, হাইসু নাজ্জাহু ওয়া মান মাআহু মিনাল মুমিনীন। নিজের নবী হূদের প্রতি দয়ালু, কারণ তিনি তাঁকে আর তাঁর সঙ্গের মুমিনদের বাঁচিয়েছেন। এই পাঠে রহমত কোনো শ্রেণির নাম হওয়ার আগে একটি চেনা মুখ। প্রথমে তা পৌঁছায় সেই মানুষটির কাছে, যিনি তাঁর যুগের সবচেয়ে শক্তিধর জাতির সামনে দাঁড়িয়ে তাদের সাবধান করেছিলেন। আর জবাবে শুনেছিলেন, তাঁর সতর্কবাণীতে তাদের কিছু যায় আসে না।"
+          },
+          {
+            "en": "This matters because the surah's own account of 'Ad never narrates the rescue. In Nuh's story the saving is told first, in 26:119, and the drowning after it, in 26:120. In Musa's story the saving comes in 26:65. Here, 26:139 passes from denial straight to destruction, and says nothing of what became of Hud. On as-Sa'di's reading, then, the rescue enters this passage only through the second name, and the closing verse is where the warner's safety is spoken of.",
+            "bn": "কথাটার গুরুত্ব এখানে: এই সূরায় ‘আদের যে বিবরণ, তাতে উদ্ধারের কথা কোথাও বলা হয়নি। নূহ (আঃ)-এর কাহিনিতে আগে আসে বাঁচিয়ে নেওয়ার কথা, ২৬:১১৯ আয়াতে, তারপর ডুবিয়ে দেওয়া, ২৬:১২০ আয়াতে। মূসা (আঃ)-এর কাহিনিতে বাঁচানোর কথা এসেছে ২৬:৬৫ আয়াতে। আর এখানে ২৬:১৩৯ অস্বীকার থেকে সোজা চলে যায় ধ্বংসে। হূদ (আঃ)-এর কী হলো, সে বিষয়ে কিছুই বলে না। তাই সা'দীর পাঠে উদ্ধারের খবর এই অংশে ঢোকে কেবল দ্বিতীয় নামটির পথ ধরে। সতর্ককারীর নিরাপত্তার কথা বলা হয় এই শেষ আয়াতেই।"
+          },
+          {
+            "en": "The Qur'an's other tellings of 'Ad make the link between rescue and mercy in so many words. In 7:72: so We saved him and those with him by mercy from Us. In 11:58: and when Our command came, We saved Hud and those who believed with him, by mercy from Us. As-Sa'di does not cite these verses here. They show only that his reading is no stretch, since the Qur'an itself, in two places, calls the rescue of Hud a mercy.",
+            "bn": "কুরআনের অন্য জায়গায় ‘আদের যে বিবরণ, সেখানে উদ্ধার আর রহমতের যোগটা সরাসরি বলা আছে। ৭:৭২ আয়াতে: আমি তাকে আর তার সঙ্গীদের আমার রহমতে রক্ষা করলাম। ১১:৫৮ আয়াতে: আমার হুকুম যখন এল, তখন আমি হূদ আর তাঁর সঙ্গে যারা ঈমান এনেছিল তাদের আমার রহমতে রক্ষা করলাম। সা'দী এখানে এই আয়াতগুলো উদ্ধৃত করেননি। আয়াতগুলো শুধু এটুকু দেখায় যে তাঁর পাঠ টেনে আনা নয়। কারণ কুরআন নিজেই দুটি জায়গায় হূদ (আঃ)-এর উদ্ধারকে রহমত বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Another Warner",
+          "bn": "আরেক সতর্ককারীকে শোনানো কাহিনি"
+        },
+        "p": [
+          {
+            "en": "The verse speaks to one listener: rabbuka, your Lord. Al-Muyassar makes that listener explicit in its reading of 26:139. In the destruction, it says, there is a lesson for those who came after them, and most of those who heard their story were not believers in you. On this reading, the 'most of them' of 26:139 are the Prophet's ﷺ own hearers, not 'Ad. The story of one warner is being told to another, whose hearers, like Hud's, are mostly refusing.",
+            "bn": "আয়াতের সম্বোধন একজনকে: রাব্বুকা, তোমার রব। মুয়াসসার ২৬:১৩৯-এর ব্যাখ্যায় এই শ্রোতাকে স্পষ্ট করে দেয়। তার ভাষায়, এই ধ্বংসে পরবর্তীদের জন্য শিক্ষা আছে, আর যারা তাদের কাহিনি শুনেছে, তাদের বেশির ভাগ তোমার উপর ঈমান আনেনি। এই পাঠে ২৬:১৩৯-এর ‘তাদের অধিকাংশ’ ‘আদ নয়, নবী ﷺ-এর নিজের শ্রোতারা। একজন সতর্ককারীর কাহিনি শোনানো হচ্ছে আরেকজনকে। আর হূদ (আঃ)-এর মতো তাঁর শ্রোতারাও বেশির ভাগ মুখ ফিরিয়ে আছে।"
+          },
+          {
+            "en": "Read with as-Sa'di, the mercy to Hud becomes something that listener can hold. The Prophet ﷺ hears of a messenger whose people said his advice and his silence were the same (26:136) and insisted they would not be punished (26:138), and whose Lord nonetheless saved him and those who believed with him. Then the names are given as your Lord's names. The might that answered 'Ad and the mercy that reached Hud belong to the same Lord who is speaking to him now.",
+            "bn": "সা'দীর পাঠের সঙ্গে মিলিয়ে পড়লে হূদের প্রতি রহমত এই শ্রোতার কাছে ভরসার জিনিস হয়ে ওঠে। নবী ﷺ শুনছেন এমন এক রসূলের কথা, যাঁর কওম বলেছিল তাঁর উপদেশ আর নীরবতা দুই-ই সমান (২৬:১৩৬), আর জোর দিয়ে বলেছিল তাদের শাস্তি হবে না (২৬:১৩৮)। তবু তাঁর রব তাঁকে আর তাঁর সঙ্গের ঈমানদারদের বাঁচিয়ে নিয়েছেন। তারপর নাম দুটি আসে ‘তোমার রবের’ নাম হিসেবে। যে পরাক্রম ‘আদকে জবাব দিয়েছে আর যে রহমত হূদ (আঃ)-এর কাছে পৌঁছেছে, দুটিই সেই একই রবের, যিনি এখন তাঁর সঙ্গে কথা বলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lore the Verse Does Without",
+          "bn": "যে গল্পের দরকার আয়াতের নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's abridgement, in this same group, guards the story of 'Ad against one piece of lore. On Iram dhat al-'imad, in 89:6 to 89:8, it reads 'Ad as a tribe descended from Iram ibn Sam ibn Nuh, a people who lived among pillars. Those who claim that Iram was a city, it says, take the idea from Isra'iliyyat, from the words of Ka'b and Wahb, and there is no real basis for that. This verse needs none of that lore. Its whole content is two names and the Lord who bears them.",
+            "bn": "ইবন কাসীরের সংক্ষেপ এই একই অংশে ‘আদের কাহিনিকে একটি বাড়তি গল্প থেকে আগলে রাখে। ৮৯:৬ থেকে ৮৯:৮ আয়াতের ‘ইরামা যাতিল ইমাদ’ প্রসঙ্গে সংক্ষেপটি ‘আদকে ধরে ইরাম ইবন সাম ইবন নূহের বংশধর একটি গোত্র হিসেবে, যারা স্তম্ভের মাঝে বাস করত। আর যারা দাবি করে ইরাম একটি শহর, তারা ধারণাটা নিয়েছে ইসরাঈলী বর্ণনা থেকে, কা'ব ও ওয়াহবের কথা থেকে। সংক্ষেপটির ভাষায়, এর বাস্তব কোনো ভিত্তি নেই। এ আয়াতের এমন গল্পের কোনো দরকার নেই। এর পুরো বিষয় দুটি নাম, আর সেই রব, নাম দুটি যাঁর।"
+          },
+          {
+            "en": "The same restraint applies to narrations. None of the commentaries fetched for this verse attaches a hadith to it, and none of them reports an occasion of revelation for it. The verse is a refrain within a long passage, and the commentators treat it as one. So the weight here rests on the words themselves, on the verses around them, and on the four readings set out above, with nothing borrowed from elsewhere to fill the space.",
+            "bn": "হাদীসের বেলাতেও একই সংযম। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো প্রেক্ষাপটও উল্লেখ করেনি। আয়াতটি দীর্ঘ এক অংশের ভেতরে ফিরে ফিরে আসা একটি বাক্য, তাফসীরকারেরাও একে সেভাবেই দেখেন। তাই এখানে ভার রাখা হয়েছে আয়াতের শব্দের উপর, আশপাশের আয়াতের উপর, আর উপরে বলা চারটি ব্যাখ্যার উপর। ফাঁক ভরাতে বাইরে থেকে কিছু ধার করা হয়নি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a people of the past, 'Ad, who denied their prophet and were destroyed, and the names of the Lord who destroyed them. It licenses nothing against any living person or community. No storm, wind or disaster in our time is a verdict on the people it strikes, and no one may read it as such. The commentators' words, enemies and awliya', name kinds of people, not our neighbours; who belongs where is His alone to judge.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা পাঠে আছে: অতীতের এক জাতি, ‘আদ, যারা তাদের নবীকে মিথ্যাবাদী বলেছিল আর ধ্বংস হয়েছিল, আর সেই রবের নাম, যিনি তাদের ধ্বংস করেছেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আমাদের সময়ের কোনো ঝড়, বাতাস বা দুর্যোগ যাদের উপর আসে, তাদের ব্যাপারে আল্লাহর রায় নয়। কেউ তা এভাবে পড়তে পারে না। তাফসীরকারদের শত্রু আর আউলিয়া শব্দ মানুষের ধরন বোঝায়, আমাদের প্রতিবেশীদের নয়। কে কোন দলে, তার বিচার কেবল তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength Held on Loan",
+          "bn": "ধার করা শক্তি"
+        },
+        "p": [
+          {
+            "en": "What undid 'Ad was not that they were strong. It was what they took their strength to mean: that they would live on in what they built (26:129), and that no punishment would ever reach them (26:138). Al-'Aziz answers that conclusion, not the strength itself. Whatever strength a person has, of body, wealth, numbers or rank, is real, and it is also lent. The question this verse leaves with the reader is not whether he is strong, but whether he has mistaken his strength for the last word.",
+            "bn": "‘আদের সর্বনাশ এজন্য হয়নি যে তারা শক্তিশালী ছিল। সর্বনাশ হয়েছে শক্তি থেকে তারা যে সিদ্ধান্ত টেনেছিল, তার জন্য। তারা ভেবেছিল, নিজেদের গড়া দুর্গে তারা টিকে থাকবে চিরকাল (২৬:১২৯), আর কোনো শাস্তি তাদের ছুঁতে পারবে না (২৬:১৩৮)। আল-আযীয জবাব দেয় সেই সিদ্ধান্তকে, শক্তিকে নয়। শরীর, টাকা, লোকবল বা পদ, মানুষের যে শক্তিই থাকুক, তা সত্যি, আবার ধার করাও। এ আয়াত পাঠকের সামনে প্রশ্ন রেখে যায়: আমি শক্তিশালী কি না, সেটা আসল কথা নয়। আসল কথা, নিজের শক্তিকেই আমি শেষ কথা ভেবে বসেছি কি না।"
+          },
+          {
+            "en": "The other name speaks to anyone who has warned and not been heeded. Hud's people told him his counsel made no difference, and the passage moves on to their end without another word about him. Yet on as-Sa'di's reading the closing verse turns back to him: the Merciful saved His prophet and the believers who were with him. A true word spoken to people who refuse it is not wasted. The one who warned is seen, and the few who listened are not lost among the many.",
+            "bn": "অন্য নামটি কথা বলে তাদের সঙ্গে, যারা সাবধান করেছে কিন্তু কেউ কানে তোলেনি। হূদ (আঃ)-এর কওম তাঁকে বলেছিল, তাঁর উপদেশে কিছু বদলায় না। তারপর বিবরণ তাঁর সম্পর্কে আর একটি কথাও না বলে সোজা চলে যায় তাদের পরিণতিতে। অথচ সা'দীর পাঠে শেষ আয়াতটি আবার তাঁর দিকে ফেরে: পরম দয়ালু তাঁর নবীকে আর তাঁর সঙ্গের মুমিনদের বাঁচিয়ে নিয়েছেন। যারা মানতে চায় না, তাদের কাছে বলা সত্য কথা বৃথা যায় না। যিনি সাবধান করেছিলেন, তিনি আল্লাহর চোখের আড়ালে নন। আর যে অল্প কজন কথা শুনেছিল, তারা বহুজনের ভিড়ে হারিয়ে যায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "26:142": {
     "sections": [
       {
