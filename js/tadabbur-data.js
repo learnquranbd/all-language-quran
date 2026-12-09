@@ -51749,6 +51749,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Settle your doubts and turn to Allah while the way is open; once the barrier falls, faith, repentance and everything you desired are put out of reach.",
     "lessonBn": "পথ খোলা থাকতেই সন্দেহ মিটিয়ে আল্লাহর দিকে ফিরে আসুন। আড়াল একবার নেমে এলে ঈমান, তওবা আর মনের সব চাওয়াই নাগালের বাইরে চলে যায়।"
+  },
+  "34:20": {
+    "reflectionEn": "Iblis once made a guess about the children of Adam: most of them would not be grateful, and they would follow him. He had no knowledge of the unseen, only a guess. Then a people blessed with gardens and safe roads turned away from their Lord, and the guess came true about them. They followed him, all but a party of believers. The guess was not a decree. It needed people to make it true, and they supplied it. The same guess hangs over me. Each time I take a blessing and give back forgetfulness, I hand him a little proof. Each time I give thanks, obey, and come back after a slip, I stand with the party he could not count on.",
+    "reflectionBn": "আদমসন্তান সম্পর্কে ইবলীস একবার অনুমান করেছিল: এদের বেশির ভাগ কৃতজ্ঞ হবে না, আর এরা তার পিছু নেবে। গায়েবের জ্ঞান তার ছিল না, ছিল শুধু আন্দাজ। তারপর বাগান আর নিরাপদ পথের নিয়ামত পাওয়া এক জাতি তাদের রবের দিক থেকে মুখ ফিরিয়ে নিল, আর তাদের ব্যাপারে আন্দাজটা সত্যি হয়ে গেল। মুমিনদের একটি দল ছাড়া বাকিরা তার পেছনে চলল। ওই আন্দাজ কোনো ফয়সালা ছিল না। সত্যি হতে তার মানুষ দরকার ছিল, আর মানুষই সেটা জুগিয়ে দিল। সেই আন্দাজ আমার মাথার উপরেও ঝুলে আছে। নিয়ামত হাতে পেয়ে যখনই আমি তা ভুলে যাই, তার হাতে একটু প্রমাণ তুলে দিই। আর যখনই শোকর করি, আনুগত্য করি, পা পিছলে গেলে আবার ফিরে আসি, তখন আমি দাঁড়াই সেই দলে, যাদের উপর সে ভরসা করতে পারেনি।",
+    "pointsEn": [
+      "Where in my life am I quietly proving his guess right, taking a blessing and giving back only forgetfulness?",
+      "Which gifts have grown so ordinary to me that, like the safe roads of Saba, I no longer see them as gifts at all?",
+      "After I follow a whisper, do I tell myself I was forced, or do I admit that I followed?",
+      "What would it look like this week to be among those his guess did not cover?",
+      "Do I look at other people and decide which side of this verse they stand on, instead of asking where I stand myself?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গায় আমি চুপচাপ তার আন্দাজটাকে সত্যি প্রমাণ করে চলেছি, নিয়ামত নিয়ে বিনিময়ে দিচ্ছি শুধু গাফিলতি?",
+      "কোন কোন নিয়ামত আমার কাছে এত মামুলি হয়ে গেছে যে, সাবার নিরাপদ পথের মতো, সেগুলো যে দান তা আর চোখেই পড়ে না?",
+      "কোনো কুমন্ত্রণার পিছু নেওয়ার পর আমি কি নিজেকে বোঝাই যে আমাকে বাধ্য করা হয়েছিল? নাকি স্বীকার করি, পিছু আমি নিজেই নিয়েছি?",
+      "এ সপ্তাহে কী করলে আমি তাদের মধ্যে থাকতে পারি, যাদের বেলায় তার আন্দাজ খাটেনি?",
+      "অন্যদের দিকে তাকিয়ে আমি কি ঠিক করে ফেলি কে এ আয়াতের কোন পাশে দাঁড়িয়ে, অথচ নিজে কোথায় দাঁড়িয়ে আছি সে প্রশ্ন নিজেকে করি না?"
+    ],
+    "lessonEn": "Iblis only guessed that people would follow him; the guess comes true only through those who do. Disprove it in yourself with gratitude and obedience, and leave others' sides to Allah.",
+    "lessonBn": "মানুষ তার পিছু নেবে, এ ছিল ইবলীসের নিছক আন্দাজ। যারা পিছু নেয়, কেবল তাদের মাধ্যমেই তা সত্যি হয়। শোকর আর আনুগত্য দিয়ে নিজের বেলায় তা ভুল প্রমাণ করুন, আর কে কোন পাশে, সে বিচার আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 

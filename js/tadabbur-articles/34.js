@@ -1343,6 +1343,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Guess Behind Saba's Fall",
+          "bn": "সাবার পতনের পেছনে এক আন্দাজ"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad saddaqa 'alayhim Iblisu zannahu fa-ttaba'uhu illa fariqan mina l-mu'minin: and Iblis indeed proved his assumption true about them, so they followed him, except a party of the believers. In Arabic it is ten words, placed straight after 34:19, where Saba' asked for longer journeys, wronged themselves, and were turned into tales and scattered. The story has told what befell them. This verse turns to the one who had guessed that it would, and to what exactly he had guessed.",
+            "bn": "ওয়া লাকাদ সাদ্দাকা আলাইহিম ইবলীসু যান্নাহু ফাত্তাবাউহু ইল্লা ফারীকাম মিনাল মুমিনীন: তাদের ব্যাপারে ইবলীস তার ধারণা সত্য প্রমাণ করল, ফলে মুমিনদের একটি দল ছাড়া তারা সবাই তার অনুসরণ করল। আরবিতে মোট দশটি শব্দ। আয়াতটি বসেছে ৩৪:১৯-এর ঠিক পরে। সেখানে সাবার লোকেরা সফরের দূরত্ব বাড়িয়ে দেওয়ার দোয়া করেছিল, নিজেদের উপর জুলুম করেছিল, তারপর তারা হয়ে গেল লোকমুখের কাহিনি, ছড়িয়ে-ছিটিয়ে গেল চারদিকে। তাদের কী হয়েছিল, কাহিনি তা বলে দিয়েছে। এবার নজর সেই সত্তার দিকে, যে আগেই আন্দাজ করেছিল এমনটা ঘটবে। আর ঠিক কী আন্দাজ সে করেছিল, সেদিকেও।"
+          },
+          {
+            "en": "Ibn Kathir frames the turn: having told the story of Saba' and how they followed desire and Shaytan, Allah tells of them and their likes who follow Iblis and desire and go against right guidance. Al-Muyassar gives the verse in a sentence: Iblis guessed, without certainty, that he would lead the children of Adam astray and that they would obey him in disobeying Allah; it came true, and they obeyed him and disobeyed their Lord, except a party of believers in Allah who held firm in obeying Him.",
+            "bn": "ইবন কাসীর মোড়টা এভাবে ধরেন। সাবার কাহিনি, আর তারা কীভাবে প্রবৃত্তি ও শয়তানের পিছু নিয়েছিল, তা বলার পর আল্লাহ জানাচ্ছেন তাদের কথা। সঙ্গে তাদের মতো আর সবার কথাও, যারা ইবলীস আর প্রবৃত্তির অনুসরণ করে, সঠিক পথ ও হিদায়াতের উল্টো দিকে হাঁটে। মুয়াসসার পুরো আয়াতটা এক বাক্যে বলে দেয়। ইবলীস নিশ্চিত না হয়েই আন্দাজ করেছিল, সে আদমসন্তানদের পথভ্রষ্ট করবে, আর আল্লাহর নাফরমানিতে তারা তার কথা মানবে। তাদের ব্যাপারে আন্দাজটা সত্য হলো। তারা তাকে মানল, নিজেদের রবের নাফরমানি করল। ব্যতিক্রম শুধু আল্লাহর প্রতি ঈমান আনা একটি দল, যারা তাঁর আনুগত্যে অটল থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saddaqa, or Simply Sadaqa",
+          "bn": "সাদ্দাকা, নাকি শুধু সাদাকা"
+        },
+        "p": [
+          {
+            "en": "The verb is read two ways, and at-Tabari sets them side by side. The Kufan readers in general read saddaqa, with the dal doubled: Iblis spoke from a guess, then made it true in them, through their following him. The readers of Madina, Sham and Basra read sadaqa, with a single dal: his guess proved true about them. Al-Qurtubi names readers for each, among them 'Asim, Hamza, al-Kisa'i and Ibn 'Abbas for the doubled form, and Nafi', Abu 'Amr, Ibn Kathir the reader and Ibn 'Amir for the single.",
+            "bn": "ক্রিয়াটি দুইভাবে পড়া হয়, আর তাবারী দুটো রূপ পাশাপাশি রাখেন। কুফার কারীরা সাধারণভাবে পড়েন সাদ্দাকা, দালে তাশদীদ দিয়ে। অর্থ দাঁড়ায়: ইবলীস কথাটা বলেছিল আন্দাজ থেকে, তারপর তাদের অনুসরণের ভেতর দিয়ে তাদের মধ্যেই সেটা সত্য করে তুলল। মদীনা, শাম ও বসরার কারীরা পড়েন সাদাকা, তাশদীদ ছাড়া: তাদের ব্যাপারে তার আন্দাজ সত্য হলো। কুরতুবী দুই দিকেরই কয়েকজন কারীর নাম দেন। তাশদীদের দিকে আছেন আসিম, হামযা, কিসাঈ আর ইবন আব্বাস (রাঃ)। তাশদীদ ছাড়া রূপের দিকে নাফি, আবু আমর, কারী ইবন কাসীর ও ইবন আমির।"
+          },
+          {
+            "en": "At-Tabari does not choose. Both, he says, are known readings close in meaning, since Iblis's guess about the disbelievers among the children of Adam proved true: the guess he voiced in 7:17, that Allah would not find most of them grateful, and in 4:119, that he would lead them astray and fill them with false hopes. The enemy of Allah said it, at-Tabari adds, as a guess and not from knowledge, and it became true by their following him. Whichever the reciter reads, he is right.",
+            "bn": "তাবারী কোনোটাকেই বাদ দেন না। তাঁর মতে দুটোই পরিচিত কিরাআত, অর্থও কাছাকাছি। কারণ আদমসন্তানদের মধ্যে যারা কাফির, তাদের ব্যাপারে ইবলীসের আন্দাজ সত্য হয়েছে। এ সেই আন্দাজ, যা সে মুখে এনেছিল ৭:১৭ আয়াতে: তাদের বেশির ভাগকে আপনি কৃতজ্ঞ পাবেন না। আর ৪:১১৯ আয়াতে: আমি তাদের পথভ্রষ্ট করবই, মিথ্যা আশায় ভরিয়ে দেব। তাবারী যোগ করেন, আল্লাহর এই দুশমন কথাটা বলেছিল আন্দাজে, জেনে নয়। তাদের অনুসরণের ফলেই তা সত্যে পরিণত হলো। তাই কারী দুই কিরাআতের যেটাতেই পড়ুন, ঠিকই পড়েছেন।"
+          },
+          {
+            "en": "The early glosses lean on the doubled form. Ibn 'Abbas, through Abu l-Jawza', read it with the shadda and said: he guessed a guess, and made his guess come true. Mujahid, in at-Tabari's chain, said: he guessed a guess, and they followed his guess; al-Qurtubi's version of Mujahid has: it turned out as he guessed. The two lines put the weight in different places. In the first, Iblis makes the guess good; in the second, the people do, by following. At-Tabari's phrase above holds both at once.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো তাশদীদের রূপটির দিকেই ঝোঁকে। আবুল জাওযার সূত্রে ইবন আব্বাস (রাঃ) তাশদীদ দিয়ে পড়েছেন এবং বলেছেন: সে একটা আন্দাজ করল, তারপর নিজের আন্দাজ সত্য করে ছাড়ল। তাবারীর সনদে মুজাহিদ বলেন: সে আন্দাজ করল, আর তারা তার আন্দাজের পিছু নিল। কুরতুবীর বর্ণনায় মুজাহিদের কথাটা এরকম: যেমন আন্দাজ করেছিল, তেমনই হলো। দুই বক্তব্যের জোর দুই জায়গায়। প্রথমটিতে আন্দাজ সত্য করে ইবলীস নিজে। দ্বিতীয়টিতে করে মানুষ, তার পিছু নিয়ে। তাবারীর উপরের কথাটা দুটোকেই একসঙ্গে ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Readings in al-Qurtubi",
+          "bn": "কুরতুবীর তালিকায় চারটি কিরাআত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi counts four readings. The first is the single dal with zannahu accusative, and he gives two accounts of the case. Az-Zajjaj takes it as a verbal noun or an adverb: Iblis was true in his guess. Abu 'Ali takes it as a direct object: Iblis made good the guess he voiced in 7:16, that he would lie in wait for them on the straight path, and in saying he would lead them all astray; the verb, he notes, can take an object, as in sadaqa l-hadith. The second, the doubled dal, makes the guess its object.",
+            "bn": "কুরতুবী চারটি কিরাআত গুনিয়ে দেন। প্রথমটি তাশদীদ ছাড়া সাদাকা, আর যান্নাহু শব্দে যবর। এই যবর কেন, তা নিয়ে তিনি দুটি ব্যাখ্যা আনেন। যাজ্জাজের মতে শব্দটি মাসদার বা যরফ হিসেবে এসেছে: ইবলীস তার আন্দাজে সত্য প্রমাণিত হলো। আবু আলীর মতে আন্দাজটাই ক্রিয়ার সরাসরি কর্ম। অর্থাৎ ইবলীস সেই আন্দাজ সত্য করল, যা সে বলেছিল ৭:১৬ আয়াতে: আমি তাদের জন্য আপনার সরল পথে ওত পেতে বসে থাকব। আর বলেছিল: তাদের সবাইকে পথভ্রষ্ট করব। আবু আলী জানান, এ ক্রিয়া সরাসরি কর্ম নিতে পারে, যেমন বলা হয় সাদাকাল হাদীস। দ্বিতীয়টি তাশদীদসহ সাদ্দাকা, সেখানে আন্দাজটাই সোজাসুজি কর্ম।"
+          },
+          {
+            "en": "The other two are rare. A third, reported from Ja'far ibn Muhammad, makes Iblis the object and the guess the subject: Iblis's guess about them proved true. Abu Hatim said he saw no sense in it; al-Farra' allowed it, and az-Zajjaj recorded it. A fourth makes both nouns nominative, with zannuhu standing in for Iblis as a badal al-ishtimal. None of the four changes the event. They differ only over the sentence: whether it is Iblis who proves true, or his guess.",
+            "bn": "বাকি দুটি বিরল। তৃতীয়টি জা'ফর ইবন মুহাম্মাদ থেকে বর্ণিত। এতে ইবলীস হয়ে যায় কর্ম, আর আন্দাজ হয় কর্তা: তাদের ব্যাপারে ইবলীসের আন্দাজ সত্য হলো। আবু হাতিম বলেছেন, তাঁর দৃষ্টিতে এ কিরাআতের কোনো যুক্তি নেই। তবে ফাররা একে বৈধ ধরেছেন, যাজ্জাজও এর উল্লেখ করেছেন। চতুর্থটিতে দুটি শব্দেই পেশ, আর যান্নুহু ইবলীসের জায়গায় বসেছে বদলুল ইশতিমাল হিসেবে। চারটির কোনোটিই ঘটনাটা বদলায় না। তফাত কেবল বাক্যের গড়নে: সত্য প্রমাণিত হলো ইবলীস নিজে, নাকি তার আন্দাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Words Behind the Guess",
+          "bn": "আন্দাজের পেছনের কথাগুলো"
+        },
+        "p": [
+          {
+            "en": "Which guess? The commentators point to words of Iblis recorded elsewhere in the Qur'an. Al-Baghawi cites 38:82, by Your might I will lead them all astray, and 7:17, You will not find most of them grateful. As-Sa'di cites 38:82 and 38:83 and calls it a guess, not certainty: Iblis does not know the unseen, and no word had reached him from Allah that he would mislead them all except those excepted. Ibn Qutayba, in al-Baghawi, says that when Iblis spoke, after being granted respite, he was not certain it would come to pass.",
+            "bn": "কোন আন্দাজ? তাফসীরকারেরা দেখিয়ে দেন ইবলীসের সেই কথাগুলো, যা কুরআন অন্য জায়গায় তুলে রেখেছে। বাগাভী উদ্ধৃত করেন ৩৮:৮২, আপনার ইজ্জতের কসম, আমি তাদের সবাইকে পথভ্রষ্ট করব, আর ৭:১৭, তাদের বেশির ভাগকে আপনি কৃতজ্ঞ পাবেন না। সা'দী উদ্ধৃত করেন ৩৮:৮২ ও ৩৮:৮৩। তাঁর কথায়, এটা ছিল আন্দাজ, নিশ্চিত জ্ঞান নয়। কারণ ইবলীস গায়েব জানে না, আর আল্লাহর কাছ থেকে তার কাছে এমন কোনো খবরও আসেনি যে, যাদের বাদ রাখা হয়েছে তারা ছাড়া সবাইকে সে বিপথে নেবে। বাগাভীতে ইবন কুতাইবা বলেন, অবকাশ পাওয়ার পর ইবলীস যখন কথাটা বলেছিল, তখন সে নিশ্চিত ছিল না যে তা ঘটবেই।"
+          },
+          {
+            "en": "Others report what he is said to have said, a clause each. Ibn 'Abbas, in al-Qurtubi: Iblis said he was created from fire and Adam (AS) from clay, and fire burns everything, so he would seize Adam's offspring, all but a few. Zayd ibn Aslam, in al-Qurtubi, and Ibn Zayd, in at-Tabari: Iblis asked his Lord to consider these whom He had honoured over him, most of whom would not be grateful; Ibn Zayd adds that it was a guess without knowledge. Al-Kalbi, in al-Qurtubi: he guessed that if he led them astray, they would obey him.",
+            "bn": "কেউ কেউ বর্ণনা করেন, ইবলীস কী বলেছিল। প্রত্যেকটার জন্য এক বাক্যই যথেষ্ট। কুরতুবীতে ইবন আব্বাস (রাঃ): ইবলীস বলেছিল, আমাকে আগুন থেকে আর আদম (আঃ)-কে মাটি থেকে সৃষ্টি করা হয়েছে, আর আগুন সবকিছু পুড়িয়ে দেয়, তাই অল্প কিছু ছাড়া তার বংশধরদের আমি কবজা করে ফেলব। কুরতুবীতে যায়দ ইবন আসলাম, আর তাবারীতে ইবন যায়দ: ইবলীস তার রবকে বলেছিল, এদের দেখুন, যাদের আপনি আমার উপর মর্যাদা দিয়েছেন, এদের বেশির ভাগকে আপনি কৃতজ্ঞ পাবেন না। ইবন যায়দের বর্ণনায় যোগ আছে, এটা ছিল না-জেনে করা আন্দাজ। কুরতুবীতে কালবী: সে আন্দাজ করেছিল, পথভ্রষ্ট করলে তারা তার কথা মানবে।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, holds both facts in a line: it was only a guess he guessed, and Allah does not confirm a liar nor belie a truthful one. How Iblis could guess so well is answered under 7:17 and 17:62, and is not retold here. Of al-Qurtubi's answers a clause will do: given power in 17:64 to stir up whom he could, he first thought he would own them all; told in 15:42 that some were beyond him, he judged that his followers would outnumber those of Adam (AS), because of the desires placed inside human beings.",
+            "bn": "তাবারীতে কাতাদা দুটো কথা এক লাইনে ধরে রাখেন: এ ছিল নিছক এক আন্দাজ, যা সে করেছিল; আর আল্লাহ মিথ্যাবাদীকে সত্যবাদী বলেন না, সত্যবাদীকেও মিথ্যাবাদী বলেন না। ইবলীস এত মিলিয়ে আন্দাজ করল কী করে, তার জবাব আছে ৭:১৭ ও ১৭:৬২ আয়াতের আলোচনায়, এখানে আবার বলা হচ্ছে না। কুরতুবীর জবাবগুলোর একটির জন্য এক বাক্যই যথেষ্ট। ১৭:৬৪ আয়াতে যাকে পারে তাকে উসকে দেওয়ার শক্তি পেয়ে সে প্রথমে ভেবেছিল সবাইকেই দখলে নেবে। পরে ১৫:৪২ আয়াতে যখন জানল কিছু বান্দা তার নাগালের বাইরে, তখন আন্দাজ করল, তার অনুসারীরা আদম (আঃ)-এর অনুসারীদের চেয়ে বেশি হবে, কারণ মানুষের ভেতরে কামনা-বাসনা রেখে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Boast After the Descent",
+          "bn": "নেমে আসার পর এক দম্ভ"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan al-Basri gives the guess a moment. Ibn Kathir relays his account, saying Ibn Abi Hatim narrated it, and al-Qurtubi has a shorter form: when Adam (AS) was sent down from the Garden with Hawwa, Iblis came down glad at what he had got from the two of them, and said that if he had got from the parents what he had, the offspring would be weaker and weaker. That, al-Hasan says, was a guess from Iblis, and in his telling the verse was revealed about it. Neither commentator gives the report a grading.",
+            "bn": "হাসান বসরী এই আন্দাজকে একটা মুহূর্তের সঙ্গে জুড়ে দেন। ইবন কাসীর তাঁর বর্ণনাটি আনেন এবং বলেন, ইবন আবী হাতিম এটি বর্ণনা করেছেন; কুরতুবীতেও এর সংক্ষিপ্ত রূপ আছে। আদম (আঃ)-কে যখন হাওয়ার সঙ্গে জান্নাত থেকে নামিয়ে দেওয়া হলো, তখন ইবলীসও নামল, তাঁদের দুজনের কাছ থেকে যা পেয়েছে তাতে খুশি হয়ে। সে বলল, বাবা-মায়ের কাছ থেকেই যদি এতটা পেয়ে থাকি, সন্তানেরা তো আরও দুর্বল, আরও দুর্বল। হাসান বলেন, এ ছিল ইবলীসের আন্দাজ, আর তাঁর বর্ণনামতে আয়াতটি নাযিল হয়েছিল এ নিয়েই। দুই তাফসীরকারের কেউই বর্ণনাটির মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "The words about Adam (AS) are Iblis's boast as al-Hasan reports it; this article adds nothing about him. Ibn Kathir's version runs on: Iblis vows not to leave the son of Adam while there is life in him, and the report closes with a reply attributed to Allah about repentance and answered prayer. Since that reply comes as divine speech only through Ibn Abi Hatim, ungraded, this article names its subject and does not quote it. Al-Hasan's line on repentance before the death rattle is discussed under 4:17.",
+            "bn": "আদম (আঃ) সম্পর্কে কথাগুলো হাসান বসরীর বর্ণনায় ইবলীসের দম্ভ। এ লেখা তাঁর সম্পর্কে কিছুই যোগ করে না। ইবন কাসীরের বর্ণনা আরও এগোয়। ইবলীস কসম খায়, আদমসন্তানের দেহে যতক্ষণ প্রাণ আছে, ততক্ষণ সে তার পিছু ছাড়বে না। তারপর বর্ণনাটি শেষ হয় তওবা আর দোয়া কবুল হওয়া নিয়ে আল্লাহর প্রতি আরোপিত একটি জবাবে। জবাবটি আল্লাহর বাণী হিসেবে এসেছে কেবল ইবন আবী হাতিমের সূত্রে, কোনো মান উল্লেখ ছাড়া। তাই এ লেখা শুধু তার বিষয়টুকু জানায়, উদ্ধৃতি দেয় না। মৃত্যুর গড়গড়ানির আগে তওবা নিয়ে হাসানের কথা আলোচিত হয়েছে ৪:১৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "About Whom: Saba or All",
+          "bn": "কাদের ব্যাপারে: সাবা, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "'Alayhim, about them: about whom? The first answer keeps to the story. At-Tabari, explaining the doubled reading, names them as those whose two gardens Allah replaced with gardens of bitter fruit, as a punishment. Al-Baghawi, on the single reading, says: about the people of Saba'. Al-Qurtubi gives the same under it is said, describing them as people who disbelieved and changed after they had been Muslims, except some of them who believed their messengers. Ibn Kathir keeps Saba' and widens it a little: them, and their likes who follow Iblis and desire.",
+            "bn": "আলাইহিম, তাদের ব্যাপারে। কাদের ব্যাপারে? প্রথম জবাব কাহিনির ভেতরেই থাকে। তাশদীদওয়ালা কিরাআতের ব্যাখ্যায় তাবারী তাদের চিনিয়ে দেন: শাস্তি হিসেবে যাদের দুই বাগান বদলে আল্লাহ দিয়েছিলেন তেতো ফলের বাগান। তাশদীদ ছাড়া কিরাআতের আলোচনায় বাগাভী বলেন: সাবার লোকদের ব্যাপারে। কুরতুবীও 'বলা হয়' বলে একই কথা আনেন, আর তাদের পরিচয় দেন এভাবে: মুসলিম থাকার পর যারা কুফরি করেছিল, বদলে গিয়েছিল; শুধু তাদের কিছু লোক নিজেদের রাসূলদের উপর ঈমান এনেছিল। ইবন কাসীর সাবাকে রেখেই পরিধি একটু বাড়ান: তারা, আর তাদের মতো যারা ইবলীস ও প্রবৃত্তির পিছু নেয়।"
+          },
+          {
+            "en": "The second answer is general. Mujahid, in al-Qurtubi and al-Baghawi, says it is about all people, except those who obeyed Allah. As-Sa'di holds both in view. He first counts Saba' among those about whom Iblis proved his guess true, they and their likes. Then he allows another reading: the story of Saba' may end with 34:19, signs for everyone patient and grateful, and the verse begin afresh, with 'alayhim meaning humankind at large, so that it is general for everyone who follows Iblis.",
+            "bn": "দ্বিতীয় জবাব সর্বজনীন। কুরতুবী ও বাগাভীতে মুজাহিদ বলেন, আয়াতটি সব মানুষের ব্যাপারে, শুধু তারা বাদে যারা আল্লাহর আনুগত্য করেছে। সা'দী দুটো দিকই সামনে রাখেন। প্রথমে তিনি সাবাকে গণ্য করেন তাদের মধ্যে, যাদের ব্যাপারে ইবলীস তার আন্দাজ সত্য করেছে: তারা আর তাদের মতো লোকেরা। তারপর আরেকটি সম্ভাবনাও খোলা রাখেন। হয়তো সাবার কাহিনি শেষ হয়েছে ৩৪:১৯ আয়াতে, প্রত্যেক ধৈর্যশীল কৃতজ্ঞের জন্য নিদর্শনের কথায়। এরপর নতুন করে শুরু, আর আলাইহিম মানে গোটা মানবজাতি। তাহলে আয়াতটি ইবলীসের প্রত্যেক অনুসারীর বেলায় খাটে।"
+          },
+          {
+            "en": "The commentators leave both open, and so does this article. Read either way, the verse describes the people it describes: Saba', or those across time who follow Iblis. It hands the reader no list. It gives no licence to place any living person, family, nation or community among them, and it supports no ruling or penalty against anyone today. Its use for the reader is a question asked of oneself.",
+            "bn": "তাফসীরকারেরা দুটো পথই খোলা রেখেছেন, এ লেখাও তাই রাখছে। যেভাবেই পড়া হোক, আয়াতটি বর্ণনা করে কেবল তাদের কথা, যাদের কথা এতে আছে: সাবার লোকেরা, কিংবা যুগে যুগে ইবলীসের অনুসারীরা। পাঠকের হাতে এটি কোনো তালিকা তুলে দেয় না। জীবিত কোনো মানুষ, পরিবার, জাতি বা সম্প্রদায়কে তাদের দলে ফেলার অনুমতি এতে নেই। আজ কারও বিরুদ্ধে কোনো বিধান বা শাস্তির ভিত্তিও এ আয়াত নয়। পাঠকের জন্য এর কাজ একটাই: নিজেকে প্রশ্ন করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some Believers, or All of Them",
+          "bn": "কিছু মুমিন, নাকি সব মুমিন"
+        },
+        "p": [
+          {
+            "en": "Illa fariqan mina l-mu'minin, except a party of the believers. Al-Qurtubi records two views on what min does here. On the first it divides: only some believers are meant, because many believers commit sins and give way to Iblis in some acts of disobedience, so that of the believers too only a party stayed safe. They, he says, are those meant in 15:42, where Allah tells Iblis he has no authority over His servants. Al-Baghawi has a similar view under it is said: the believers who obey Allah and do not disobey Him.",
+            "bn": "ইল্লা ফারীকাম মিনাল মুমিনীন, মুমিনদের একটি দল ছাড়া। এখানে 'মিন' কী কাজ করছে, তা নিয়ে কুরতুবী দুটি মত আনেন। প্রথম মতে 'মিন' ভাগ করে: মুমিনদের একাংশই উদ্দেশ্য। কারণ অনেক মুমিনও গুনাহ করে, কোনো কোনো নাফরমানিতে ইবলীসের কথা মেনে নেয়। ফলে মুমিনদের মধ্যেও কেবল একটি দলই নিরাপদ থেকেছে। কুরতুবীর মতে এরাই ১৫:৪২ আয়াতের উদ্দিষ্ট, যেখানে আল্লাহ ইবলীসকে বলেন, আমার বান্দাদের উপর তোমার কোনো আধিপত্য নেই। বাগাভী 'বলা হয়' বলে কাছাকাছি একটি মত আনেন: যে মুমিনরা আল্লাহর আনুগত্য করে, তাঁর নাফরমানি করে না।"
+          },
+          {
+            "en": "On the second view, min explains rather than divides. Al-Qurtubi gives it from Ibn 'Abbas: they are the believers, all of them. Al-Baghawi gives the reason, as as-Suddi reports it from Ibn 'Abbas: the believers did not follow Iblis in the root of the religion. He too cites 15:42, My servants, over them you have no authority, and reads My servants as the believers. So the two views quote the same verse and draw different scopes from it. One measures the exception by sins; the other by the root of faith.",
+            "bn": "দ্বিতীয় মতে 'মিন' ভাগ করে না, ব্যাখ্যা করে। কুরতুবী এটি আনেন ইবন আব্বাস (রাঃ) থেকে: এরা মুমিনরা, সবাই। বাগাভী কারণটাও দেন, সুদ্দী ইবন আব্বাস (রাঃ) থেকে যেভাবে বর্ণনা করেছেন: দ্বীনের মূল বিষয়ে মুমিনরা ইবলীসের অনুসরণ করেনি। তিনিও উদ্ধৃত করেন ১৫:৪২, আমার বান্দাদের উপর তোমার কোনো আধিপত্য নেই, আর 'আমার বান্দা' বলতে বোঝেন মুমিনদের। দুই মতই তাহলে একই আয়াত টানে, অথচ পরিধি টানে ভিন্ন। একটি ব্যতিক্রম মাপে গুনাহ দিয়ে, অন্যটি ঈমানের মূল দিয়ে।"
+          },
+          {
+            "en": "Three commentators describe the party without taking either side. At-Tabari: believers in Allah who stood firm in obeying Him and in disobeying Iblis. Al-Muyassar: those who stood firm in obeying Allah. As-Sa'di ties it to the story: those who did not repay Allah's blessing with ingratitude, for they never came under Iblis's guess. This article leaves the two views where al-Qurtubi and al-Baghawi leave them, and uses neither to sort any living believer into the party or out of it.",
+            "bn": "তিনজন তাফসীরকার কোনো পক্ষ না নিয়ে দলটির বর্ণনা দেন। তাবারী: আল্লাহর প্রতি ঈমান আনা সেই লোকেরা, যারা তাঁর আনুগত্যে আর ইবলীসকে অমান্য করায় অটল ছিল। মুয়াসসার: যারা আল্লাহর আনুগত্যে অটল ছিল। সা'দী দলটিকে কাহিনির সঙ্গে জুড়ে দেন: যারা আল্লাহর নিয়ামতের জবাবে নাশোকরি করেনি, ইবলীসের আন্দাজের আওতায় তারা কখনো পড়েনি। এ লেখা দুই মতকে সেখানেই রাখছে, যেখানে কুরতুবী আর বাগাভী রেখেছেন। জীবিত কোনো মুমিনকে দলের ভেতরে বা বাইরে ফেলতে এর কোনোটাই কাজে লাগানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving His Guess Unproven",
+          "bn": "তার আন্দাজ মিথ্যা করে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it, so none is cited here. What stays is the verse's own shape. Iblis spoke without knowledge; at-Tabari, as-Sa'di and al-Muyassar all say so. His guess needed something outside him to come true, and Saba' supplied it by following. The next verse, 34:21, denies him any authority over them, and its article takes that up. Between the guess and the following stood the people's own choice.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি, তাই এখানে কোনো হাদীস আনা হচ্ছে না। বাকি থাকে আয়াতের নিজের গড়ন। ইবলীস কথা বলেছিল না জেনে; তাবারী, সা'দী আর মুয়াসসার সবাই সে কথা বলেন। তার আন্দাজ সত্য হতে বাইরের কিছু দরকার ছিল, আর সাবার লোকেরা পিছু নিয়ে সেটা জুগিয়ে দিল। পরের আয়াত, ৩৪:২১, তাদের উপর তার কোনো আধিপত্য থাকার কথা নাকচ করে দেয়; সে আলোচনা সেই আয়াতের লেখায়। আন্দাজ আর অনুসরণের মাঝখানে দাঁড়িয়ে ছিল মানুষের নিজের বাছাই।"
+          },
+          {
+            "en": "That leaves a question for each reader, asked of himself and of no one else. Saba' had two gardens, safe roads and a forgiving Lord, and turned away. As-Sa'di's picture of the excepted party, those who did not meet Allah's blessing with ingratitude, ties the exception to the gratitude the surah has been asking for since 34:13. The guess is still standing. Each act of thanks, each obedience, each return after a slip, is a small answer to it, given by a person about himself.",
+            "bn": "তাহলে আপনার সামনে একটা প্রশ্ন থাকে, যা করতে হবে নিজেকেই, অন্য কাউকে নয়। সাবার ছিল দুই বাগান, নিরাপদ পথ আর ক্ষমাশীল রব, তবু তারা মুখ ফিরিয়ে নিল। ব্যতিক্রমী দলের যে ছবি সা'দী আঁকেন, অর্থাৎ যারা আল্লাহর নিয়ামতের জবাবে নাশোকরি করেনি, তা এই ব্যতিক্রমকে বেঁধে দেয় সেই শোকরের সঙ্গে, যা সূরাটি ৩৪:১৩ থেকে চেয়ে আসছে। আন্দাজটা এখনো দাঁড়িয়ে আছে। প্রতিটি শোকর, প্রতিটি আনুগত্য, পা পিছলানোর পর প্রতিটি ফিরে আসা তার একেকটা ছোট্ট জবাব, যা মানুষ দেয় নিজের ব্যাপারে।"
+          }
+        ]
+      }
+    ]
+  },
   "34:21": {
     "sections": [
       {
