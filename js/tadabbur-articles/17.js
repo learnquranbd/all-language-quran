@@ -2199,6 +2199,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "The List Given a Name",
+          "bn": "তালিকাটির নাম দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Dhalika mimma awha ilayka rabbuka mina'l-hikmah: that is from what your Lord has revealed to you of wisdom. The verse comes straight after 17:38, which passes one verdict on everything listed before it: all of that, its evil is hateful in the sight of your Lord. Now the list itself is called wisdom, and its source is named: revelation from your Lord.",
+            "bn": "যালিকা মিম্মা আওহা ইলাইকা রব্বুকা মিনাল হিকমাহ: এসব সেই হিকমাতের অন্তর্ভুক্ত, যা আপনার রব আপনার প্রতি ওয়াহী করেছেন। আয়াতটি এসেছে ঠিক ১৭:৩৮-এর পরে। সেখানে আগের পুরো তালিকার উপর একটি রায় দেওয়া হয়েছিল: এর সবকিছুর মন্দ দিকটি আপনার রবের কাছে ঘৃণিত। এবার গোটা তালিকাকেই বলা হলো হিকমাহ, আর এর উৎসও জানিয়ে দেওয়া হলো: আপনার রবের ওয়াহী।"
+          },
+          {
+            "en": "As-Sa'di notices the shape of the passage. Having called the rulings wisdom, he says, Allah closed them with the prohibition of worshipping anyone other than Him, just as He had opened them with it. The opening is 17:22, which carries the same words: do not set up another god with Allah. So the second half of this verse repeats the first command of the series, and everything between the two sits inside that frame. The commands within it have articles of their own.",
+            "bn": "সা'দী অংশটির গড়ন লক্ষ করেন। তিনি বলেন, বিধানগুলোকে হিকমাহ বলার পর আল্লাহ এগুলো শেষ করেছেন তিনি ছাড়া অন্য কারও ইবাদতের নিষেধ দিয়ে, ঠিক যেভাবে শুরুও করেছিলেন এই নিষেধ দিয়েই। শুরুটা ১৭:২২-এ, সেখানেও একই শব্দ: আল্লাহর সঙ্গে অন্য কোনো ইলাহ স্থির করো না। ফলে এ আয়াতের দ্বিতীয় অর্ধেক ধারাবাহিকতার প্রথম হুকুমটিকেই আবার শোনায়, আর দুই প্রান্তের মাঝখানের সবকিছু এই কাঠামোর ভেতরে পড়ে। ভেতরের হুকুমগুলোর প্রতিটি নিয়ে আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds two remarks on the passage as a whole. It reads the commands as a description of the effort that counts with Allah, the effort as due named at 17:19, and notes that they take up the rights of Allah first and then the rights of His servants. It also relays, citing Tafsir Mazhari and giving no chain, a saying of Ibn 'Abbas (RA) that the commandments of the whole Torah are gathered in fifteen verses of this surah.",
+            "bn": "মাআরিফুল কুরআন পুরো অংশটি নিয়ে দুটি কথা যোগ করে। এক, হুকুমগুলো সেই চেষ্টারই বিবরণ যা আল্লাহর কাছে গ্রহণযোগ্য, ১৭:১৯-এ যাকে বলা হয়েছে যথাযথ চেষ্টা। আর এগুলোতে আগে এসেছে আল্লাহর হক, তারপর তাঁর বান্দাদের হক। দুই, তাফসীরে মাযহারীর বরাতে, কোনো সনদ ছাড়া, ইবন আব্বাস (রাঃ)-এর একটি কথা উদ্ধৃত করে: পুরো তাওরাতের বিধানগুলো এই সূরার পনেরোটি আয়াতে এসে জমা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Pointer Gathers",
+          "bn": "ইঙ্গিতটি যা কুড়িয়ে আনে"
+        },
+        "p": [
+          {
+            "en": "Dhalika, that, is a pointer, and the commentators say what it points back to. At-Tabari paraphrases: this that We have made clear to you, O Muhammad, of the fine traits of character, commanding you what is fine in them and forbidding you what is ugly. Ibn Kathir's wording is close: what We commanded you of beautiful character and forbade you of base qualities, revealed to you, O Muhammad, so that you may command the people with it. On his reading the wisdom reaches the Prophet ﷺ in order to be passed on.",
+            "bn": "যালিকা, অর্থাৎ ওটা, একটি ইঙ্গিতবাচক শব্দ। তাফসীরকারেরা বলে দেন এটি পেছনের কোন দিকে ইশারা করছে। তাবারীর ভাষ্য: হে মুহাম্মাদ, সুন্দর চরিত্রের যে গুণগুলো আমি আপনার কাছে স্পষ্ট করেছি, তার সুন্দর দিকের আদেশ দিয়েছি আর কুৎসিত দিক থেকে নিষেধ করেছি, এ হলো সেগুলোই। ইবন কাসীরের কথাও কাছাকাছি: সুন্দর আখলাকের যা আমি আদেশ করেছি আর নিকৃষ্ট স্বভাবের যা নিষেধ করেছি, হে মুহাম্মাদ, তা আপনার প্রতি ওয়াহী করেছি, যাতে আপনি মানুষকে এর আদেশ দেন। তাঁর পাঠে হিকমাহ নবী ﷺ-এর কাছে আসে অন্যদের কাছে পৌঁছে দেওয়ার জন্য।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di both describe the referent as these weighty rulings that We have explained and made plain, and al-Muyassar adds what they consist of: the command to fine deeds and the prohibition of base traits of character. Al-Baghawi is the briefest: that which We have mentioned. Al-Qurtubi gives the widest account. The pointer, he says, refers to the manners, the narratives and the rulings contained in the preceding verses, which Jibril (AS) brought down.",
+            "bn": "মুয়াসসার আর সা'দী দুজনেই বলেন, ইশারাটি সেই মহান বিধানগুলোর দিকে, যা আমি ব্যাখ্যা করেছি ও স্পষ্ট করে দিয়েছি। মুয়াসসার এর ভেতরের কথাটাও বলে দেয়: ভালো কাজের আদেশ আর নীচ স্বভাবের নিষেধ। বাগাভী সবচেয়ে সংক্ষেপে বলেন: যা আমি উল্লেখ করেছি। কুরতুবীর বিবরণ সবচেয়ে বিস্তৃত। তাঁর মতে ইশারাটি আগের আয়াতগুলোর আদব, ঘটনা ও বিধানের দিকে, যা নিয়ে জিবরীল (আঃ) অবতীর্ণ হয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wisdom in Five Wordings",
+          "bn": "হিকমাহ, পাঁচ রকম ভাষায়"
+        },
+        "p": [
+          {
+            "en": "What is the hikmah, the wisdom, of this verse? At-Tabari answers in his paraphrase: the wisdom that We revealed to you in this Book of Ours. He supports it with Ibn Zayd, through Yunus from Ibn Wahb, who said of the phrase: the Qur'an. At-Tabari adds that he has explained the meaning of hikmah earlier in his commentary and will not repeat it here. That discussion is not among the texts fetched here, so it is left aside.",
+            "bn": "এ আয়াতের হিকমাহ বা প্রজ্ঞা আসলে কী? তাবারী তাঁর ভাষ্যেই উত্তর দেন: সেই হিকমাহ, যা আমি আমার এই কিতাবে আপনার প্রতি ওয়াহী করেছি। এর সমর্থনে তিনি আনেন ইবন যায়দের কথা, ইউনুস থেকে ইবন ওয়াহবের সূত্রে। ইবন যায়দ এই অংশ সম্পর্কে বলেছেন: কুরআন। তাবারী আরও জানান, হিকমাহর অর্থ তিনি তাঁর তাফসীরের আগের অংশে ব্যাখ্যা করেছেন, তাই এখানে আর দোহরাবেন না। সেই আলোচনা এখানে সংগ্রহ করা লেখাগুলোর মধ্যে নেই, তাই তা বাদ রাখা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi describes the contents as among the muhkam acts, the firmly made ones, that Allah's wisdom requires among His servants, created for them from the finest traits of character, from wisdom, from the firm rules of meaning and from virtuous deeds. He sets muhkam and hikmah side by side, two words from the same root. Al-Baghawi puts it in one line: everything Allah commanded or forbade is wisdom. On his wording wisdom is not a rare extra beyond the commands; the commands themselves are it.",
+            "bn": "কুরতুবী এগুলোকে বলেন সেই মুহকাম, অর্থাৎ সুদৃঢ় কাজগুলোর অন্তর্ভুক্ত, যা বান্দাদের মধ্যে আল্লাহর হিকমাহরই দাবি। এগুলো তাদের জন্য তৈরি করা হয়েছে উত্তম আখলাক, হিকমাহ, অর্থের সুদৃঢ় নিয়ম আর মর্যাদাপূর্ণ কাজ দিয়ে। মুহকাম আর হিকমাহ, একই ধাতুর দুটি শব্দ, তিনি পাশাপাশি রেখেছেন। বাগাভী কথাটা এক লাইনে বলেন: আল্লাহ যা কিছু আদেশ করেছেন বা নিষেধ করেছেন, সবই হিকমাহ। তাঁর কথায় হিকমাহ হুকুমের বাইরে আলাদা কোনো দুর্লভ জিনিস নয়। হুকুমগুলোই হিকমাহ।"
+          },
+          {
+            "en": "As-Sa'di defines it outright: wisdom is commanding the best deeds and the noblest character, and forbidding the vilest character and the worst deeds. These commands, he says, are of the high wisdom that the Lord of the worlds revealed to the master of the messengers in the noblest of books, to command the best of nations. He ends with the words of 2:269: whoever is given it has been given much good. The five accounts differ in emphasis and agree in substance. The article does not choose between them.",
+            "bn": "সা'দী সরাসরি সংজ্ঞা দেন: হিকমাহ মানে সবচেয়ে ভালো আমল আর সবচেয়ে মহৎ চরিত্রের আদেশ, এবং সবচেয়ে নীচ স্বভাব আর সবচেয়ে মন্দ আমলের নিষেধ। তিনি বলেন, এই হুকুমগুলো সেই উঁচু স্তরের হিকমাহ, যা রাব্বুল আলামীন শ্রেষ্ঠ কিতাবে রাসূলদের সর্দারের প্রতি ওয়াহী করেছেন, যাতে তিনি শ্রেষ্ঠ উম্মতকে এর আদেশ দেন। শেষ করেন ২:২৬৯-এর শব্দে: যাকে তা দেওয়া হয়েছে, তাকে অনেক কল্যাণ দেওয়া হয়েছে। পাঁচটি বিবরণের জোর ভিন্ন জায়গায়, কিন্তু সারকথায় তারা এক। এ লেখা তাদের মধ্যে কোনো একটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verse, Two Addressees",
+          "bn": "এক আয়াতে দুই সম্বোধন"
+        },
+        "p": [
+          {
+            "en": "The first half of the verse speaks of what your Lord revealed to you, and that you is the Prophet ﷺ, who received the revelation. The second half, wa la taj'al, do not set up, also uses a singular you, and the commentators explain whom it means. Ibn Kathir: the intended addressee of this speech is the Ummah, through the Messenger ﷺ, for he, blessings and peace be upon him, is ma'sum, protected. Al-Baghawi says Allah addressed the Prophet ﷺ in these verses and meant his community by it.",
+            "bn": "আয়াতের প্রথম অর্ধেকে আছে আপনার রব আপনার প্রতি যা ওয়াহী করেছেন। এখানে আপনি মানে নবী ﷺ, যিনি ওয়াহী পেয়েছেন। দ্বিতীয় অর্ধেকে, ওয়ালা তাজআল, স্থির করো না, এখানেও একবচনের সম্বোধন। কাকে বলা হচ্ছে, তাফসীরকারেরা তা খুলে বলেন। ইবন কাসীর বলেন: এই সম্বোধনের উদ্দেশ্য উম্মত, রাসূল ﷺ-এর মাধ্যমে, কেননা তিনি মাসূম, সুরক্ষিত। বাগাভী বলেন, এই আয়াতগুলোতে আল্লাহ সম্বোধন করেছেন নবী ﷺ-কে, আর উদ্দেশ্য তাঁর উম্মত।"
+          },
+          {
+            "en": "Al-Qurtubi frames it the same way and widens the circle: the address is to the Prophet ﷺ, and what is meant is every human being who hears the verse. Al-Muyassar makes the shift visible inside its own paraphrase. For the revelation it says, O Prophet; for the prohibition it says, O human. On every one of these readings, the warning travels through the one who brought the message to everyone who hears it.",
+            "bn": "কুরতুবীও একইভাবে বলেন, তবে বৃত্তটা আরও বড় করেন: সম্বোধন নবী ﷺ-এর প্রতি, আর উদ্দেশ্য সেই প্রত্যেক মানুষ, যে আয়াতটি শোনে। মুয়াসসার নিজের ভাষ্যের ভেতরেই এই বদলটা দেখিয়ে দেয়। ওয়াহীর কথায় বলে, হে নবী। নিষেধের কথায় বলে, হে মানুষ। এর প্রতিটি পাঠেই সতর্কবাণীটি বার্তাবাহকের হাত দিয়ে পৌঁছে যায় প্রত্যেক শ্রোতার কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Partner Set Beside Him",
+          "bn": "তাঁর পাশে দাঁড় করানো শরীক"
+        },
+        "p": [
+          {
+            "en": "La taj'al ma'a'llahi ilahan akhar: do not set up with Allah another god. At-Tabari explains it as: do not make a partner with Allah in your worship. Al-Muyassar uses almost the same words, a partner to Him in His worship, and as-Sa'di calls it the worship of other than Allah. None of them frames the sin as denying Allah outright. The word ma'a, with, places the second god beside Him, and the commentators locate the fault in worship that is shared.",
+            "bn": "লা তাজআল মাআল্লাহি ইলাহান আখার: আল্লাহর সঙ্গে অন্য কোনো ইলাহ স্থির করো না। তাবারীর ব্যাখ্যা: তোমার ইবাদতে আল্লাহর সঙ্গে কোনো শরীক বানিয়ো না। মুয়াসসার প্রায় একই শব্দ ব্যবহার করে: তাঁর ইবাদতে তাঁর কোনো শরীক। সা'দী একে বলেন আল্লাহ ছাড়া অন্যের ইবাদত। তাঁদের কেউই গুনাহটিকে আল্লাহকে সরাসরি অস্বীকার করা হিসেবে দেখান না। মাআ, অর্থাৎ সঙ্গে, শব্দটি দ্বিতীয় ইলাহকে তাঁর পাশে বসায়। তাফসীরকারেরা দোষটা খুঁজে পান ভাগ করে দেওয়া ইবাদতে।"
+          },
+          {
+            "en": "At-Tabari then states the positive side of the prohibition in his own words: rather, make your worship sincerely for Allah, the One, the Overpowering, and you will be saved from His punishment. Al-Qurtubi adds a grammatical point. The wa of wa la taj'al, he says, joins this prohibition to the prohibitions that came before it. Shirk is not set apart from the list as a separate subject. It is the last item in it, and as-Sa'di's remark about the frame makes it the first as well.",
+            "bn": "এরপর তাবারী নিজের ভাষায় নিষেধটির ইতিবাচক দিকটি বলেন: বরং এক ও পরাক্রমশালী আল্লাহর জন্য ইবাদতকে খাঁটি করো, তাহলে তাঁর আযাব থেকে বেঁচে যাবে। কুরতুবী একটি ব্যাকরণগত কথা যোগ করেন। ওয়ালা তাজআলের ওয়াও, তাঁর মতে, এই নিষেধকে আগের নিষেধগুলোর সঙ্গে জুড়ে দেয়। শিরককে তালিকা থেকে আলাদা কোনো বিষয় হিসেবে সরিয়ে রাখা হয়নি। এটি তালিকারই শেষ দফা। আর কাঠামো নিয়ে সা'দীর কথা মানলে এটিই তালিকার প্রথম দফাও।"
+          },
+          {
+            "en": "Set beside each other, the two ends of the frame differ in their closing words. 17:22 says fa-taq'uda madhmuman makhdhula: so that you sit, condemned and forsaken. 17:39 says fa-tulqa fi jahannama maluman madhura: so that you are thrown into Hell, blamed and banished. Sitting becomes being thrown, and the place is named only here. This article notes the wording and leaves 17:22 itself aside.",
+            "bn": "কাঠামোর দুই প্রান্ত পাশাপাশি রাখলে শেষ শব্দগুলোতে পার্থক্য চোখে পড়ে। ১৭:২২ বলে, ফাতাকউদা মাযমূমান মাখযূলা: ফলে তুমি নিন্দিত ও সহায়হীন হয়ে বসে থাকবে। ১৭:৩৯ বলে, ফাতুলকা ফী জাহান্নামা মালূমান মাদহূরা: ফলে তুমি নিন্দিত ও বিতাড়িত হয়ে জাহান্নামে নিক্ষিপ্ত হবে। বসে থাকা বদলে হয়েছে নিক্ষিপ্ত হওয়া, আর জায়গার নাম এসেছে কেবল এখানে। এ লেখা শুধু শব্দের পার্থক্যটুকু লক্ষ করছে, ১৭:২২ নিয়ে আলোচনায় যাচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Does the Blaming",
+          "bn": "নিন্দাটা করে কারা"
+        },
+        "p": [
+          {
+            "en": "Maluman: blamed. The word is a passive participle and leaves the blamer unnamed, so the commentators supply the blamer. At-Tabari: your own self blames you, and so do the people who know you. Al-Muyassar: your self and the people blame you. Ibn Kathir widens it: your self blames you, and Allah, and creation. As-Sa'di goes furthest: blame, curse and censure have overtaken you from Allah, His angels and all people, in a phrase that echoes the wording of 2:161.",
+            "bn": "মালূমান: নিন্দিত। শব্দটি কর্মবাচ্য, নিন্দাকারীর নাম এতে নেই। তাই তাফসীরকারেরা নিজেরাই তা বসিয়ে দেন। তাবারী বলেন, তোমার নিজের মন তোমাকে দোষ দেবে, আর দেবে মানুষের মধ্যে যারা তোমাকে চেনে। মুয়াসসার বলে, তোমার মন আর মানুষ তোমাকে দোষ দেবে। ইবন কাসীর পরিধি বাড়ান: তোমার মন তোমাকে দোষ দেবে, আল্লাহও দেবেন, সৃষ্টিও দেবে। সা'দী সবচেয়ে দূর পর্যন্ত যান: আল্লাহ, তাঁর ফেরেশতারা আর সব মানুষের পক্ষ থেকে নিন্দা, লানত আর ভর্ৎসনা তোমাকে ঘিরে ধরেছে। তাঁর এই কথাটিতে ২:১৬১-এর শব্দের প্রতিধ্বনি শোনা যায়।"
+          },
+          {
+            "en": "At-Tabari also brings Qatadah, through Ma'mar: blamed regarding the worship of Allah, banished in the Fire. On that reading the blame attaches to the very thing the person got wrong, his worship. The accounts can be held together, since none of them rules out the others. What stands out is that at-Tabari, Ibn Kathir and al-Muyassar all name the self first.",
+            "bn": "তাবারী মা'মারের সূত্রে কাতাদার কথাও আনেন: আল্লাহর ইবাদতের ব্যাপারে নিন্দিত, আগুনে বিতাড়িত। এই পাঠে নিন্দাটা গিয়ে পড়ে ঠিক সেই জিনিসের উপর, যেখানে মানুষটি ভুল করেছে: তার ইবাদত। বিবরণগুলো একসঙ্গে রাখা যায়, কারণ কোনোটিই অন্যটিকে বাতিল করে না। লক্ষ করার মতো ব্যাপার হলো, তাবারী, ইবন কাসীর আর মুয়াসসার তিনজনই সবার আগে নিজের মনের কথা বলেন।"
+          },
+          {
+            "en": "The same word appeared ten verses earlier. In 17:29, the hand chained to the neck, or spread all the way open, leaves a person sitting maluman mahsura, blamed and worn out. There the blame falls on someone sitting with an emptied hand; here it follows a person into Jahannam. The surah uses one word for the one who mismanages his wealth and the one who misplaces his worship, and changes the place where the blame is felt.",
+            "bn": "শব্দটি দশটি আয়াত আগেও এসেছিল। ১৭:২৯-এ ঘাড়ের সঙ্গে বাঁধা হাত, কিংবা পুরোপুরি খুলে দেওয়া হাত মানুষকে বসিয়ে দেয় মালূমান মাহসূরা অবস্থায়, নিন্দিত ও নিঃস্ব। সেখানে নিন্দা পড়ে খালি হাতে বসে থাকা মানুষের উপর। এখানে নিন্দা মানুষটির পিছু নিয়ে জাহান্নাম পর্যন্ত যায়। সম্পদ ভুলভাবে সামলানো মানুষ আর ইবাদত ভুল জায়গায় রাখা মানুষ, দুজনের জন্যই সূরাটি একই শব্দ ব্যবহার করে। বদলে যায় শুধু নিন্দা টের পাওয়ার জায়গা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pushed Away and Kept Far",
+          "bn": "ঠেলে সরানো, দূরে রাখা"
+        },
+        "p": [
+          {
+            "en": "Madhura: driven off. At-Tabari explains it as mub'ad, put far away, and muqsa, removed to the furthest edge, in the Fire. Through a chain that runs from Mu'awiyah through 'Ali to Ibn 'Abbas (RA): matrud, cast out. Qatadah, in the report already quoted, places it: banished in the Fire. Ibn Kathir names Ibn 'Abbas and Qatadah together for the meaning matrud. Al-Baghawi and al-Muyassar give it a reach beyond place: driven out and kept far from every good.",
+            "bn": "মাদহূরা: তাড়িয়ে দেওয়া। তাবারী এর ব্যাখ্যা দেন মুবআদ, দূরে সরানো, আর মুকসা, একেবারে শেষ প্রান্তে ঠেলে দেওয়া, আগুনের ভেতরে। মুআবিয়া থেকে আলী হয়ে ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছানো এক সনদে: মাতরূদ, বিতাড়িত। কাতাদা, আগে উদ্ধৃত বর্ণনায়, জায়গাটাও বলে দেন: আগুনে বিতাড়িত। ইবন কাসীর মাতরূদ অর্থের জন্য ইবন আব্বাস ও কাতাদা দুজনের নামই নেন। বাগাভী আর মুয়াসসার অর্থটিকে জায়গার বাইরেও নিয়ে যান: বিতাড়িত, সব কল্যাণ থেকে দূরে রাখা।"
+          },
+          {
+            "en": "Al-Qurtubi defines al-madhur as the one humiliated, put far away and removed, and notes that the word has already come in this surah. It came at 17:18, of the one who wants only the fleeting world: he will burn in Hell, condemned and madhur. Al-Qurtubi then gives a usage from supplication: Allahumma-dhur 'anna'sh-shaytan, O Allah, drive Shaytan far from us. The Qur'an also uses the word at 7:18, where Iblis is ordered out, madh'uman madhura. The word for the end of shirk is the word for his expulsion.",
+            "bn": "কুরতুবী আল-মাদহূরের সংজ্ঞা দেন: অপমানিত, দূরে সরানো, সরিয়ে দেওয়া। তিনি জানান, শব্দটি এই সূরায় আগেও এসেছে। এসেছে ১৭:১৮-এ, যে শুধু নগদ দুনিয়া চায় তার প্রসঙ্গে: সে নিন্দিত ও মাদহূর হয়ে জাহান্নামে প্রবেশ করবে। এরপর কুরতুবী দোয়ার একটি ব্যবহার দেখান: আল্লাহুম্মাদহুর আন্নাশ শাইতান, হে আল্লাহ, শয়তানকে আমাদের থেকে দূরে সরিয়ে দিন। কুরআনে শব্দটি ৭:১৮-তেও আছে, যেখানে ইবলীসকে বের হয়ে যেতে বলা হয়: মাযঊমান মাদহূরা। শিরকের পরিণতির জন্য যে শব্দ, ইবলীসের বিতাড়নের জন্যও সেই শব্দ।"
+          },
+          {
+            "en": "As-Sa'di reads fa-tulqa fi jahannam, thrown into Hell, as khalidan mukhalladan, abiding there for ever, and gives the reason in the words of 5:72: whoever associates others with Allah, Allah has forbidden Paradise to him, and his refuge is the Fire. The commentaries fetched for this verse attach no hadith to it, and the article adds none. Its whole weight rests on the Qur'an's own words and the commentators' reading of them.",
+            "bn": "সা'দী ফাতুলকা ফী জাহান্নাম, অর্থাৎ জাহান্নামে নিক্ষিপ্ত হবে, কথাটির ব্যাখ্যা দেন খালিদান মুখাল্লাদান, সেখানে চিরকাল থাকবে। কারণ হিসেবে আনেন ৫:৭২-এর শব্দ: যে আল্লাহর সঙ্গে শরীক করে, আল্লাহ তার জন্য জান্নাত হারাম করে দিয়েছেন, আর তার ঠিকানা আগুন। এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, সেগুলো এর সঙ্গে কোনো হাদীস যুক্ত করে না, এ লেখাও কোনো হাদীস যোগ করছে না। এর পুরো ভার কুরআনের নিজের শব্দ আর সেগুলোর উপর তাফসীরকারদের পাঠের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard From the Inside",
+          "bn": "ভেতর থেকে শোনা সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the end of whoever sets up another god beside Allah, as the text describes it, and the commentators explain it as a warning addressed to each hearer. It gives no licence to name any living person or community as thrown into Hell, blamed and banished, or to treat anyone with contempt on its strength. Al-Qurtubi's phrase, every human being who hears the verse, puts the reader inside the address, not above it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যে আল্লাহর পাশে অন্য ইলাহ দাঁড় করায়, তার পরিণতি আয়াতটি বর্ণনা করে, ঠিক যতটুকু কুরআন বলেছে ততটুকুই। তাফসীরকারেরা একে প্রত্যেক শ্রোতার প্রতি সতর্কবাণী হিসেবে ব্যাখ্যা করেন। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়কে নাম ধরে জাহান্নামে নিক্ষিপ্ত, নিন্দিত ও বিতাড়িত বলে ঘোষণা করার অনুমতি এ আয়াত দেয় না। এর জোরে কাউকে অবজ্ঞা করার অনুমতিও দেয় না। কুরতুবীর কথাটি মনে রাখুন: উদ্দেশ্য সেই প্রত্যেক মানুষ, যে আয়াতটি শোনে। এ কথা পাঠককে সম্বোধনের ভেতরে দাঁড় করায়, উপরে নয়।"
+          },
+          {
+            "en": "The passage that ends here moved from worship to parents, kin, the poor and the traveller, children, chastity, life, the orphan, promises, honest measure, knowledge and the way a person walks, and then back to worship. At-Tabari and Ibn Kathir call its contents character, commanded and forbidden; al-Qurtubi calls them the firm acts that wisdom requires. On their accounts good conduct is not a field separate from tawhid. It is part of what the verse calls wisdom, and it stands between two reminders of the One for whom it is done.",
+            "bn": "যে অংশটি এখানে শেষ হলো, তা ইবাদত থেকে শুরু করে এগিয়েছে বাবা-মা, আত্মীয়, গরীব ও মুসাফির, সন্তান, সতীত্ব, প্রাণ, ইয়াতীম, অঙ্গীকার, সঠিক মাপ, জ্ঞান আর মানুষের হাঁটার ধরনের দিকে। তারপর আবার ফিরে এসেছে ইবাদতে। তাবারী ও ইবন কাসীর এর বিষয়বস্তুকে বলেন আদেশ ও নিষেধ করা আখলাক। কুরতুবী বলেন হিকমাহর দাবি করা সুদৃঢ় কাজ। তাঁদের বিবরণে ভালো আচরণ তাওহীদ থেকে আলাদা কোনো ক্ষেত্র নয়। আয়াত যাকে হিকমাহ বলে, এটি তারই অংশ। আর যাঁর জন্য এই আচরণ, সেই একজনের কথা মনে করানো দুটি স্মরণের মাঝখানে এর জায়গা।"
+          },
+          {
+            "en": "The verse also leaves a question for a reader who has never thought of setting up an idol. At-Tabari and Qatadah both speak of worship, and at-Tabari's remedy is ikhlas: make the worship purely for Allah. A person can keep every command in this list and still need to ask whom he keeps it for. The blame this verse names begins, in more than one commentary, with the self. Better to hear that voice now, while it can still change something.",
+            "bn": "যে পাঠক কখনো মূর্তি দাঁড় করানোর কথা ভাবেননি, তাঁর জন্যও আয়াতটি একটা প্রশ্ন রেখে যায়। তাবারী ও কাতাদা দুজনেই ইবাদতের কথা বলেন, আর তাবারীর প্রতিকার ইখলাস: ইবাদতকে শুধু আল্লাহর জন্য খাঁটি করুন। একজন মানুষ এই তালিকার প্রতিটি হুকুম মেনে চলতে পারেন, তবু তাঁকে জিজ্ঞেস করতে হয়, কার জন্য মানছেন। একাধিক তাফসীরে এ আয়াতের নিন্দা শুরু হয় নিজের মন থেকে। সেই কণ্ঠ এখনই শোনা ভালো, যখন শুনে কিছু বদলানো এখনো সম্ভব।"
+          }
+        ]
+      }
+    ]
+  },
   "17:41": {
     "sections": [
       {

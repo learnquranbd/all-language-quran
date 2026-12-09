@@ -46995,6 +46995,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Serve Allah with obedience and gratitude and leave the reward to Him: He gives good in this world and a place among the righteous in the next.",
     "lessonBn": "আনুগত্য আর শোকর নিয়ে আল্লাহর বান্দেগি করুন, প্রতিদানের ভার তাঁর হাতে ছেড়ে দিন। তিনি দুনিয়ায় কল্যাণ দেন, আর আখেরাতে নেককারদের মাঝে জায়গা।"
+  },
+  "17:39": {
+    "reflectionEn": "Verse after verse, the surah has laid out a way of living: honour your parents, give the relative his due, do not kill, do not touch the orphan's wealth unfairly, measure honestly, do not chase what you do not know, do not strut. Then it names the whole of it: this is from the wisdom your Lord has revealed. And it closes on the command that stands beneath all the others: do not set up another god beside Allah. Good conduct is not left floating on its own; it is tied back to the One it is done for. The verse also says who will blame the person who cuts that tie, and among the first voices is his own. Where does my goodness answer to someone other than Allah?",
+    "reflectionBn": "আয়াতের পর আয়াতে সূরাটি একটা জীবনধারা সাজিয়ে দিয়েছে। বাবা-মাকে সম্মান করুন, আত্মীয়কে তার হক দিন, অন্যায়ভাবে প্রাণ নেবেন না, ইয়াতীমের সম্পদে অন্যায়ভাবে হাত দেবেন না, মাপে পুরো দিন, যা জানেন না তার পেছনে ছুটবেন না, দম্ভ করে হাঁটবেন না। তারপর পুরোটার একটা নাম দেওয়া হলো: এসব আপনার রবের ওয়াহী করা হিকমাতের অংশ। আর শেষ হলো সেই হুকুমে, যা বাকি সব হুকুমের নিচে ভিত হয়ে আছে: আল্লাহর সঙ্গে অন্য কোনো ইলাহ দাঁড় করাবেন না। ভালো আচরণকে এখানে আলগা ছেড়ে রাখা হয়নি। যাঁর জন্য তা করা, তাঁর সঙ্গেই তাকে বেঁধে দেওয়া হয়েছে। যে এই বাঁধন কেটে ফেলে, তাকে কারা দোষ দেবে, আয়াত তাও বলে দেয়, আর প্রথম কণ্ঠগুলোর একটি তার নিজেরই। আমার ভালো কাজগুলো আসলে কার কাছে জবাবদিহি করে, আল্লাহর কাছে, নাকি অন্য কারও কাছে?",
+    "pointsEn": [
+      "Do I treat honesty, kindness to my parents and fair dealing as part of my worship, or as a separate department of my life?",
+      "Which of my good habits would I keep if no one ever saw them, and which do I keep for the people watching?",
+      "What sits beside Allah in my heart in practice: a person I fear, wealth I lean on, or an approval I cannot bear to lose?",
+      "If my own self were the first to blame me on the Day, what would it say?",
+      "When I hear this warning, do I hear it as spoken to me, or do I spend it on other people?"
+    ],
+    "pointsBn": [
+      "সততা, বাবা-মায়ের প্রতি সদাচার আর ন্যায্য লেনদেনকে আমি কি ইবাদতের অংশ মনে করি, নাকি জীবনের আলাদা কোনো খোপ?",
+      "কেউ কখনো না দেখলেও আমার কোন ভালো অভ্যাসগুলো টিকে থাকত? আর কোনগুলো আমি ধরে রাখি শুধু লোকে দেখছে বলে?",
+      "বাস্তবে আমার অন্তরে আল্লাহর পাশে কী বসে আছে: এমন কোনো মানুষ যাকে ভয় পাই, এমন সম্পদ যার উপর ভর দিই, নাকি এমন কারও সন্তুষ্টি যা হারানো সইতে পারি না?",
+      "সেদিন যদি আমার নিজের মনই আমাকে প্রথম দোষ দেয়, সে কী বলবে?",
+      "এই সতর্কবাণী শুনে আমি কি একে নিজের প্রতি বলা কথা হিসেবে শুনি, নাকি অন্যদের দিকে ঠেলে দিই?"
+    ],
+    "lessonEn": "Treat every good command as part of one wisdom revealed by Allah, keep your worship for Him alone, and let nothing stand beside Him in your heart.",
+    "lessonBn": "প্রতিটি ভালো হুকুমকে আল্লাহর ওয়াহী করা একই হিকমাতের অংশ হিসেবে নিন, ইবাদত শুধু তাঁর জন্য রাখুন, আর অন্তরে তাঁর পাশে কিছুকেই দাঁড়াতে দেবেন না।"
   }
 };
 
