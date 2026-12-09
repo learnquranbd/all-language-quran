@@ -5319,6 +5319,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Taunt and the Knowing",
+          "bn": "ঠাট্টা আর জানার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "The verse arrives in the middle of an argument. The deniers have asked when the promised punishment will come, if the warners are truthful (27:71), and have been told that some of what they want hurried may already be close behind them (27:72). Before anything falls, this sentence: and indeed, your Lord is full of bounty to people, but most of them do not give thanks. The next verse opens the same way, and indeed your Lord, then turns from His bounty to His knowledge of what their breasts conceal and declare (27:74).",
+            "bn": "আয়াতটি আসে এক তর্কের মাঝখানে। অস্বীকারকারীরা জানতে চেয়েছে, সত্যবাদী হলে বলো, ওয়াদা করা শাস্তি কবে আসবে (২৭:৭১)। জবাব এসেছে, যা তারা তাড়াতাড়ি চাইছে তার কিছু হয়তো তাদের পিঠের কাছেই এসে গেছে (২৭:৭২)। কিছু নেমে আসার আগেই তারপর এই বাক্য: আর নিশ্চয়ই তোমার রব মানুষের প্রতি অনুগ্রহশীল, কিন্তু তাদের অধিকাংশই শোকর করে না। পরের আয়াতও খোলে একই কথায়, আর নিশ্চয়ই তোমার রব। তবে সেখানে কথা অনুগ্রহ থেকে সরে যায় তাঁর জ্ঞানের দিকে। তাদের অন্তর যা লুকায় আর যা প্রকাশ করে, তিনি সবই জানেন (২৭:৭৪)।"
+          },
+          {
+            "en": "At-Tabari glosses your Lord with a vocative, O Muhammad: the sentence is spoken to the Prophet ﷺ about his own Lord, three verses after he was told not to grieve over his people or be distressed by their scheming (27:70). Its ten Arabic words fall into two halves hinged on lakinna, but. The first half carries two marks of stress, inna and the la- prefixed to dhu, possessor; the second is a plain report. Wa-inna rabbaka la-dhu fadlin 'ala n-nas, then wa-lakinna aktharahum la yashkurun.",
+            "bn": "তাবারী 'তোমার রব' কথাটির সঙ্গে একটি সম্বোধন জুড়ে দেন: হে মুহাম্মাদ। অর্থাৎ বাক্যটি নবী ﷺ-কে বলা হচ্ছে, তাঁর নিজের রব সম্পর্কে। মাত্র তিনটি আয়াত আগে তাঁকে বলা হয়েছিল, নিজের লোকদের জন্য দুঃখ না করতে, তাদের চক্রান্তে মনে কষ্ট না নিতে (২৭:৭০)। আরবিতে আয়াতটি দশটি শব্দের। মাঝখানে 'লাকিন্না', মানে কিন্তু, দুই ভাগকে জুড়ে রেখেছে। প্রথম ভাগে জোর দুবার: একবার ইন্না দিয়ে, আরেকবার 'যু' শব্দের আগে লা দিয়ে, যার মানে অধিকারী। দ্বিতীয় ভাগ নিছক খবর। ওয়া ইন্না রাব্বাকা লাযু ফাদলিন আলান্নাস, তারপর ওয়া লাকিন্না আকসারাহুম লা ইয়াশকুরূন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bounty in a Punishment Withheld",
+          "bn": "শাস্তি ঠেকিয়ে রাখার অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "What is the bounty? At-Tabari's first answer is tied to the scene: your Lord is full of bounty to people bi-tarkihi mu'ajalatahum bi-l-'uquba, by His leaving off hastening the punishment on them for their disobedience to Him and their disbelief in Him. He adds at once that He is also the possessor of kindness, ihsan, toward them in that and in His other favours they enjoy. Al-Muyassar repeats the first clause almost word for word: bounty on people in His not rushing the punishment on them for their disobedience and disbelief.",
+            "bn": "অনুগ্রহটা কী? তাবারীর প্রথম জবাব এই দৃশ্যের সঙ্গেই বাঁধা। তোমার রব মানুষের প্রতি অনুগ্রহশীল, বিতারকিহী মুআজালাতাহুম বিল-উকূবা: তাঁর নাফরমানি আর তাঁর সঙ্গে কুফরির শাস্তি তিনি তাড়াতাড়ি তাদের উপর নামিয়ে দেননি। সঙ্গে সঙ্গে তিনি যোগ করেন, এতে এবং তাদের কাছে থাকা তাঁর অন্য সব নিয়ামতেও তিনি তাদের প্রতি ইহসানের অধিকারী, মানে দয়া ও সদাচরণের। মুয়াসসার প্রথম কথাটা প্রায় হুবহু বলে: নাফরমানি আর কুফরির শাস্তি দিতে তাড়াহুড়া না করাতেই মানুষের প্রতি তাঁর অনুগ্রহ।"
+          },
+          {
+            "en": "Al-Baghawi relays a narrower reading from Muqatil: the bounty is on the people of Makka, since He did not hasten the punishment upon them; and most of them, al-Baghawi goes on, do not give thanks for that. Muqatil names a town. At-Tabari and al-Muyassar keep the verse's own word, an-nas, people, without narrowing it to anyone. Both readings name the same favour, a punishment not yet sent down, and differ only on how far the word people is meant to reach.",
+            "bn": "বাগাভী মুকাতিলের একটি সংকীর্ণ ব্যাখ্যা উদ্ধৃত করেন। তাঁর মতে অনুগ্রহটা মক্কাবাসীর প্রতি, কারণ আল্লাহ তাদের উপর তাড়াতাড়ি আজাব নামাননি। আর তাদের অধিকাংশ, বাগাভী বলে চলেন, এর জন্য শোকর করে না। মুকাতিল একটি শহরের নাম নিয়েছেন। তাবারী আর মুয়াসসার আয়াতের নিজের শব্দটাই রেখে দেন, আন-নাস, মানুষ, কাউকে আলাদা করে চিহ্নিত করেন না। দুই ব্যাখ্যাই একই অনুগ্রহের কথা বলে: যে শাস্তি এখনো নামেনি। পার্থক্য কেবল 'মানুষ' শব্দটি কত দূর পর্যন্ত গড়ায়, সেখানে।"
+          },
+          {
+            "en": "Read this way, the verse names what the deniers had in fact received while they mocked. They wanted the punishment hurried; their verb in 27:72 is tasta'jilun, you seek to hasten. At-Tabari's word for what was withheld, mu'ajala, hastening, comes from the same root. What they asked for was speed, and what they got was its holding back, and the verse calls that holding back fadl, a bounty. Their taunt took the delay as proof that the warning was empty. The verse sets the same delay down as a gift they never thanked.",
+            "bn": "এভাবে পড়লে আয়াতটি জানিয়ে দেয়, ঠাট্টা করার সময়টাতেও অস্বীকারকারীরা আসলে কী পাচ্ছিল। তারা চেয়েছিল শাস্তি তাড়াতাড়ি আসুক। ২৭:৭২ আয়াতে তাদের ক্রিয়া তাসতা'জিলূন, তোমরা তাড়াহুড়া করছ। যা ঠেকিয়ে রাখা হয়েছে, তার জন্য তাবারীর শব্দ মুআজালা, তাড়াতাড়ি করা। দুটোর ধাতু একই। তারা চেয়েছিল দ্রুততা, পেয়েছে তার উল্টো, শাস্তি আটকে থাকা। আর আয়াত এই আটকে থাকাকেই বলছে ফাদল, অনুগ্রহ। তাদের ঠাট্টা দেরিটাকে ধরে নিয়েছিল সতর্কবাণী ফাঁপা হওয়ার প্রমাণ। আয়াত সেই দেরিকেই রাখছে এক দান হিসেবে, যার শোকর তারা কখনো করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favours Poured on Self-Wrongers",
+          "bn": "নিজের উপর জুলুমকারীর ঘরেও নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi widens the bounty to two things side by side: ta'khir al-'uquba, the delaying of punishment, and idrar ar-rizq, keeping provision flowing. The second matters. The people who mocked were not merely spared; they went on eating and drinking, fed by the very Lord they denied. And the missing thanks, in his gloss, is not thanks for the delay alone. Most of them, he says, do not thank fadlahu wa-ni'amahu, His bounty and His favours, which reaches past the respite to everything else they were given.",
+            "bn": "কুরতুবী অনুগ্রহের পরিধি বাড়িয়ে পাশাপাশি দুটি জিনিস রাখেন: তা'খীরুল উকূবা, শাস্তি পিছিয়ে দেওয়া, আর ইদরারুর রিযক, রিযিকের ধারা চালু রাখা। দ্বিতীয়টা গুরুত্বপূর্ণ। যারা ঠাট্টা করছিল, তারা শুধু রেহাই পায়নি। যাঁকে অস্বীকার করছিল, তাঁরই দেওয়া খাবার খেয়েছে, তাঁরই দেওয়া পানি পান করেছে। তাঁর ব্যাখ্যায় হারানো শোকরও কেবল অবকাশের জন্য নয়। তিনি বলেন, তাদের অধিকাংশ শোকর করে না ফাদলাহু ওয়া নিআমাহু, তাঁর অনুগ্রহ আর তাঁর নিয়ামতের। কথাটা অবকাশ ছাড়িয়ে তাদের পাওয়া বাকি সব কিছুতে গিয়ে পৌঁছায়।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic puts the weight on the giving rather than the waiting. The bounty lies in His isbagh of His favours on them, His making them ample, ma'a zulmihim li-anfusihim, even while they wrong themselves. The English abridgement renders it: He abundantly bestows His blessings on them even though they wrong themselves. His verb is the Qur'an's own in 31:20, wa-asbagha 'alaykum ni'amahu zahiratan wa-batina: He has amply bestowed on you His favours, outward and inward.",
+            "bn": "ইবন কাসীরের আরবি ভাষ্যে ভার পড়ে অপেক্ষার চেয়ে দানের উপর। অনুগ্রহ হলো তাদের উপর তাঁর নিয়ামতের ইসবাগ, মানে প্রাচুর্য দিয়ে ঢেলে দেওয়া, মাআ যুলমিহিম লি-আনফুসিহিম, অথচ তারা নিজেরাই নিজেদের উপর জুলুম করছে। ইংরেজি সংক্ষিপ্ত সংস্করণে কথাটা এসেছে এভাবে: তারা নিজেদের উপর জুলুম করলেও তিনি তাদের উপর অঢেল নিয়ামত দেন। তাঁর ক্রিয়াপদটি কুরআনেরই, ৩১:২০ আয়াতে: ওয়া আসবাগা আলাইকুম নিআমাহু যাহিরাতাওঁ ওয়া বাতিনাহ, তিনি তোমাদের উপর তাঁর প্রকাশ্য ও গোপন নিয়ামত পূর্ণ করে দিয়েছেন।"
+          },
+          {
+            "en": "As-Sa'di reads widest of all. In this verse, he says, Allah alerts His servants to sa'at judihi, the breadth of His generosity, and the abundance of His favours, and urges them to thank Him for them. So the commentators fetched here stand at different points: the respite alone (al-Muyassar, and Muqatil in al-Baghawi); the respite with His other favours (at-Tabari); respite and provision (al-Qurtubi); favours lavished on those wronging themselves (Ibn Kathir); generosity as a whole (as-Sa'di). The verse names no single favour.",
+            "bn": "সা'দী পড়েন সবচেয়ে প্রশস্ত করে। তাঁর মতে এ আয়াতে আল্লাহ বান্দাদের সজাগ করছেন সাআতু জূদিহী, মানে তাঁর দানশীলতার বিস্তার, আর তাঁর নিয়ামতের প্রাচুর্য সম্পর্কে, আর সেগুলোর শোকর করতে উৎসাহ দিচ্ছেন। তাহলে এখানে দেখা তাফসীরগুলো দাঁড়িয়ে আছে ভিন্ন ভিন্ন জায়গায়। কেবল অবকাশ: মুয়াসসার, আর বাগাভীর উদ্ধৃতিতে মুকাতিল। অবকাশের সঙ্গে অন্য নিয়ামতও: তাবারী। অবকাশ আর রিযিক: কুরতুবী। নিজের উপর জুলুমকারীদের উপর ঢেলে দেওয়া নিয়ামত: ইবন কাসীর। সামগ্রিক দানশীলতা: সা'দী। আয়াত নিজে কোনো একটি নিয়ামতের নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Refrain in Five Surahs",
+          "bn": "পাঁচ সূরায় একই বাক্য"
+        },
+        "p": [
+          {
+            "en": "This pair of clauses is not unique to this verse. With small changes it closes four other verses. In 2:243 it follows those who left their homes in thousands fearing death, whom Allah told to die and then brought back to life. In 10:60 it follows a question: what will those who invent lies about Allah suppose on the Day of Resurrection? In 12:38 Yusuf (AS), speaking in prison, calls not associating anything with Allah a favour on us and on the people. In 40:61 it follows the night made for rest and the day for sight.",
+            "bn": "দুই অংশের এই বাক্যটি কেবল এ আয়াতেই নেই। সামান্য হেরফেরে আরও চারটি আয়াত এভাবেই শেষ হয়। ২:২৪৩ আয়াতে এটি আসে সেই হাজার হাজার লোকের কথার পরে, যারা মৃত্যুর ভয়ে ঘর ছেড়েছিল। আল্লাহ তাদের বললেন, মরে যাও, তারপর আবার জীবিত করলেন। ১০:৬০ আয়াতে এর আগে একটি প্রশ্ন: যারা আল্লাহর নামে মিথ্যা রটায়, কিয়ামতের দিন সম্পর্কে তাদের ধারণা কী? ১২:৩৮ আয়াতে কারাগারে বসে ইউসুফ (আঃ) বলেন, আল্লাহর সঙ্গে কিছুকে শরীক না করা আমাদের উপর আর মানুষের উপর আল্লাহর অনুগ্রহ। ৪০:৬১ আয়াতে এর আগে আছে বিশ্রামের জন্য রাত আর দেখার জন্য দিনের কথা।"
+          },
+          {
+            "en": "The commentators fetched for this verse do not set these side by side, so take what follows as the Qur'an's own arrangement, not their reading. What comes just before differs each time: a people revived, a question about the Day of Resurrection, a prophet refusing partners to Allah, night and day, and here a mocked warning. The other four say Allah; only this verse says your Lord, matching the address of 27:74 and 27:78. Here and in 10:60 the last clause says most of them; in the other three, most of the people.",
+            "bn": "এ আয়াতের জন্য দেখা তাফসীরগুলো এই আয়াতগুলোকে পাশাপাশি রাখেনি। তাই নিচের কথাগুলো কুরআনের নিজের বিন্যাস থেকে নেওয়া, তাঁদের ব্যাখ্যা নয়। প্রতিবার আগের প্রসঙ্গ আলাদা: এক জনগোষ্ঠীকে আবার জীবন দেওয়া, কিয়ামতের দিন নিয়ে প্রশ্ন, আল্লাহর সঙ্গে শরীক করতে এক নবীর অস্বীকৃতি, রাত আর দিন, আর এখানে ঠাট্টার শিকার এক সতর্কবাণী। বাকি চারটিতে আছে 'আল্লাহ'। কেবল এখানেই আছে 'তোমার রব', যা ২৭:৭৪ ও ২৭:৭৮ আয়াতের সম্বোধনের সঙ্গে মেলে। এখানে আর ১০:৬০ আয়াতে শেষ অংশে আছে 'তাদের অধিকাংশ'। বাকি তিনটিতে 'অধিকাংশ মানুষ'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks Measured in Worship",
+          "bn": "ইবাদতেই শোকরের মাপ"
+        },
+        "p": [
+          {
+            "en": "What would the missing thanks have looked like? At-Tabari answers concretely. They do not thank Him for His kindness and bounty to them, fa-yukhlisu lahu al-'ibada, so as to make their worship sincerely His. Instead they associate with Him in worship what harms them and does not benefit them, and someone with no bounty or kindness toward them at all. The argument has an edge. Every gift came from a single source, and the worship went to beings who had given nothing.",
+            "bn": "যে শোকর হয়নি, তা হলে দেখতে কেমন হতো? তাবারী জবাব দেন একেবারে স্পষ্ট করে। তাদের প্রতি তাঁর দয়া আর অনুগ্রহের জন্য তারা তাঁর শোকর করে না, ফা-ইউখলিসূ লাহুল ইবাদাহ, অর্থাৎ ইবাদত কেবল তাঁর জন্য খাঁটি করে না। বরং ইবাদতে তাঁর সঙ্গে শরীক করে এমন কিছুকে, যা তাদের ক্ষতি করে, উপকার করে না। এমন কাউকে, যার তাদের প্রতি কোনো অনুগ্রহ নেই, কোনো দয়াও নেই। যুক্তিটা ধারালো। সব দান এসেছে এক উৎস থেকে, আর ইবাদত গেছে তাদের কাছে, যারা কিছুই দেয়নি।"
+          },
+          {
+            "en": "Al-Muyassar draws the same line in fewer words: most of them do not thank Him for the respite, so as to believe in Him and make their worship sincerely His. In both, gratitude is not a feeling or a form of words; its measure is where worship goes. Al-Qurtubi keeps the object general, His bounty and His favours, and Ibn Kathir adds a count: they do not thank Him for that, illa al-qalil minhum, except a few of them. Nobody here defines thanks as a mood.",
+            "bn": "মুয়াসসার একই কথা বলে আরও কম শব্দে: অবকাশের জন্য তাদের অধিকাংশ তাঁর শোকর করে না, যাতে তাঁর উপর ঈমান আনত আর ইবাদত কেবল তাঁর জন্য খাঁটি করত। দুই ব্যাখ্যাতেই শোকর কোনো অনুভূতি বা মুখের বুলি নয়। ইবাদত কোন দিকে যাচ্ছে, সেটাই তার মাপকাঠি। কুরতুবী শোকরের বিষয়টা সাধারণ রাখেন: তাঁর অনুগ্রহ আর তাঁর নিয়ামত। ইবন কাসীর যোগ করেন একটি হিসাব: তারা এর জন্য তাঁর শোকর করে না, ইল্লাল কালীলা মিনহুম, তাদের অল্প কয়েকজন ছাড়া। এখানে কেউই শোকরকে নিছক মনের অবস্থা বলে সংজ্ঞায়িত করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Busied With the Gift Itself",
+          "bn": "দানে মগ্ন, দাতা আড়ালে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's second sentence is the one to carry home. Most people, he says, turned away from thanks, wa-shtaghalu bi-n-ni'am 'an al-mun'im: they were busied with the favours, away from the One who gave them. This is a different failure from the one at-Tabari describes. There, worship is handed to another. Here no rival is needed at all. The gift itself fills the field of vision until the Giver has no room left in it. Nothing is denied; something is simply forgotten.",
+            "bn": "সা'দীর দ্বিতীয় বাক্যটিই সঙ্গে করে নিয়ে যাওয়ার মতো। তিনি বলেন, অধিকাংশ মানুষ শোকর থেকে মুখ ফিরিয়ে নিয়েছে, ওয়াশতাগালূ বিন-নিআমি আনিল মুনইম: নিয়ামতে এমন ব্যস্ত হয়েছে যে নিয়ামতদাতার কথা আর মনে নেই। তাবারী যে ব্যর্থতার কথা বলেন, এটা তা থেকে আলাদা। সেখানে ইবাদত তুলে দেওয়া হয় অন্য কারও হাতে। এখানে কোনো প্রতিদ্বন্দ্বীরই দরকার পড়ে না। দানটাই চোখ জুড়ে বসে থাকে, দাতার জন্য আর জায়গা থাকে না। কিছুই অস্বীকার করা হয়নি, শুধু একজনকে ভুলে যাওয়া হয়েছে।"
+          },
+          {
+            "en": "It is the more ordinary of the two failures, and the easier to miss in oneself. A meal is eaten, a fever breaks, a child comes home safe, a debt is cleared, and the mind moves straight to the next thing. Each gift was real and fully enjoyed. What did not happen was the turn from the thing to the One behind it. On as-Sa'di's reading, that turn is what the verse was spoken to provoke, since he sees in it a call to thank Him for His favours.",
+            "bn": "দুই ব্যর্থতার মধ্যে এটাই বেশি সাধারণ, আর নিজের মধ্যে চোখ এড়িয়ে যাওয়াও এটারই বেশি সহজ। খাওয়া শেষ হয়, জ্বর ছেড়ে যায়, সন্তান নিরাপদে ঘরে ফেরে, ঋণ শোধ হয়ে যায়, আর মন সোজা চলে যায় পরের কাজে। প্রতিটি দানই সত্যি ছিল, পুরোপুরি উপভোগও করা হয়েছে। শুধু একটা জিনিস ঘটেনি: জিনিসটা থেকে তার পেছনের দাতার দিকে ফিরে তাকানো। সা'দীর ব্যাখ্যায় আয়াতটি ঠিক এই ফিরে তাকানোটাই জাগাতে চায়, কারণ তিনি এতে নিয়ামতের শোকরের ডাক দেখেন।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a saying of the Prophet ﷺ to it. One sound narration shows thanks carried into worship, and is cited here as general principle, not as comment on this verse. In Sahih al-Bukhari 1130, al-Mughira (RA) reports: The Prophet (ﷺ) used to stand (in the prayer) or pray till both his feet or legs swelled. He was asked why (he offered such an unbearable prayer) and he said, \"should I not be a thankful slave.\" Al-Bukhari gives it no separate grading.",
+            "bn": "এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই নবী ﷺ-এর কোনো বাণী এর সঙ্গে যুক্ত করেনি। তবে একটি সহীহ বর্ণনায় দেখা যায়, শোকর কীভাবে ইবাদতে রূপ নেয়। এখানে তা আনা হলো সাধারণ নীতি হিসেবে, এ আয়াতের ব্যাখ্যা হিসেবে নয়। সহীহ বুখারী ১১৩০-এ মুগীরা (রাঃ) বর্ণনা করেন: নবী ﷺ নামাযে এত দীর্ঘ সময় দাঁড়িয়ে থাকতেন যে তাঁর দুই পা, কিংবা দুই পায়ের গোছা, ফুলে যেত। তাঁকে এ নিয়ে বলা হলে তিনি বলতেন: আমি কি কৃতজ্ঞ বান্দা হব না? (আমাদের অনুবাদ) বুখারী এর আলাদা কোনো মান উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Remainder Who Give Thanks",
+          "bn": "শোকরগুজার অল্প কজন"
+        },
+        "p": [
+          {
+            "en": "Most, then, and not all. Ibn Kathir's except a few of them keeps open what the verse leaves open: the sentence counts a majority and leaves a remainder who do give thanks. The Qur'an says something close in 34:13, where the family of Dawud (AS) are told to work in gratitude, and then: and few of My servants are grateful. Being among the few is not a rank anyone can claim for himself. It is a direction a person can take, and keep taking, day by day and favour by favour.",
+            "bn": "তাহলে কথাটা অধিকাংশের, সবার নয়। ইবন কাসীরের 'অল্প কয়েকজন ছাড়া' কথাটি আয়াতের খোলা রাখা পথটা খোলাই রাখে। বাক্যটি এক সংখ্যাগরিষ্ঠের হিসাব দেয়, আর বাকি রাখে এমন কিছু মানুষ, যারা শোকর করে। কুরআন এর কাছাকাছি কথা বলে ৩৪:১৩ আয়াতে। দাঊদ (আঃ)-এর পরিবারকে কৃতজ্ঞচিত্তে কাজ করতে বলা হয়, তারপর আসে: আমার বান্দাদের মধ্যে অল্পই কৃতজ্ঞ। এই অল্পের দলে থাকা এমন কোনো পদমর্যাদা নয়, যা কেউ নিজের জন্য দাবি করতে পারে। এ এক পথ, যা মানুষ বেছে নিতে পারে, আর রোজ রোজ, প্রতিটি নিয়ামতে, আবার বেছে নিতে পারে।"
+          },
+          {
+            "en": "This needs saying plainly. In its setting, most of them are the deniers this passage addresses, who mocked a warning while living on the favours of Him who sent it; al-Baghawi's report from Muqatil names them as the people of Makka. The verse describes what the text describes. It licenses nothing against any living person or community, and gives no one leave to call a person, a group or a nation today the ungrateful. Its count is a mirror held up to the reader, not a finger pointed at others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। প্রসঙ্গ অনুযায়ী 'তাদের অধিকাংশ' হলো সেই অস্বীকারকারীরা, যাদের উদ্দেশে এই অংশ নাযিল হয়েছে। যিনি সতর্কবাণী পাঠিয়েছেন, তাঁরই নিয়ামতে বেঁচে থেকে তারা সেই সতর্কবাণী নিয়ে ঠাট্টা করেছে। বাগাভীর উদ্ধৃতিতে মুকাতিল তাদের চিহ্নিত করেন মক্কাবাসী হিসেবে। আয়াত যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কোনো ব্যক্তি, দল বা জাতিকে আজ 'অকৃতজ্ঞ' বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। এর হিসাব পাঠকের সামনে ধরা আয়না, অন্যের দিকে তোলা আঙুল নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Respite Counted as Gift",
+          "bn": "অবকাশকেও দান বলে গোনা"
+        },
+        "p": [
+          {
+            "en": "The respite reading turns easily on its reader. Everyone lives in some stretch of time between a wrong done and whatever answer it may bring. At-Tabari and al-Muyassar call the deniers' stretch a bounty; read the same way, the reader's own is one too. The deniers spent theirs demanding the end. A believer can spend his differently: by noticing that the time was given at all, and by giving thanks in the form these commentators name, worship made sincerely His, with nothing and no one set beside Him.",
+            "bn": "অবকাশের ব্যাখ্যাটা সহজেই পাঠকের দিকে ঘুরে আসে। প্রত্যেকেই কোনো এক ভুল আর তার সম্ভাব্য পরিণামের মাঝখানের এক সময়ের মধ্যে বাস করে। তাবারী আর মুয়াসসার অস্বীকারকারীদের এই মাঝখানের সময়টাকে অনুগ্রহ বলেছেন। একইভাবে পড়লে পাঠকের নিজের সময়টুকুও অনুগ্রহ। অস্বীকারকারীরা তাদের সময়টা খরচ করেছে শেষটা দাবি করে। একজন মুমিন তা খরচ করতে পারেন অন্যভাবে। প্রথমে খেয়াল করবেন, সময়টা আদৌ দেওয়া হয়েছে। তারপর শোকর আদায় করবেন সেই রূপে, যা এই তাফসীরকারেরা বলেছেন: ইবাদত কেবল তাঁর জন্য খাঁটি করা, তাঁর পাশে কাউকে বা কিছুকে না বসিয়ে।"
+          },
+          {
+            "en": "The next verse adds a quiet check: your Lord knows what their breasts conceal and what they declare (27:74). Thanks spoken while the heart is elsewhere is not hidden from Him, and neither is gratitude that no one else ever sees. So the verse leaves two questions with every reader. Which of His favours, the time included, have I received today without a thought for their Giver? And where has some part of my worship gone, in at-Tabari's phrase, to what harms and does not benefit?",
+            "bn": "পরের আয়াত একটি নীরব পাহারা বসিয়ে দেয়: তোমার রব জানেন তাদের অন্তর যা লুকায় আর যা প্রকাশ করে (২৭:৭৪)। মন অন্য কোথাও রেখে মুখে বলা শোকর তাঁর কাছে গোপন নয়। আবার যে কৃতজ্ঞতা আর কেউ কখনো দেখে না, তাও তাঁর অজানা নয়। তাই আয়াতটি প্রত্যেক পাঠকের কাছে দুটি প্রশ্ন রেখে যায়। আজ তাঁর কোন কোন নিয়ামত, হাতে পাওয়া সময়টুকু সহ, দাতার কথা একবারও না ভেবে আমি গ্রহণ করেছি? আর আমার ইবাদতের কোন অংশ, তাবারীর ভাষায়, চলে গেছে এমন কিছুর দিকে, যা ক্ষতি করে কিন্তু উপকার করে না?"
+          }
+        ]
+      }
+    ]
+  },
   "27:75-76": {
     "sections": [
       {

@@ -50631,6 +50631,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "On the Day each person is repaid only with what he brought. Look at what you are carrying now, and set down the evil deed through repentance while the choice is still yours.",
     "lessonBn": "সেদিন প্রত্যেকে কেবল সেটারই প্রতিদান পাবে, যা সে সঙ্গে করে এনেছে। আজ আপনি কী বয়ে বেড়াচ্ছেন, দেখে নিন। সিদ্ধান্ত এখনো আপনার হাতে, তাই তওবা করে মন্দ আমলের বোঝা এখনই নামিয়ে রাখুন।"
+  },
+  "27:73": {
+    "reflectionEn": "The deniers have just asked, in mockery, when the promised punishment will come, and been told that some of it may already be close behind them. Then, before anything falls, this verse: your Lord is full of bounty to people, but most of them do not give thanks. On one reading, part of that bounty is the delay itself. They still eat, breathe and walk free, with time left to turn back, while they mock the warning. It is easy to read this about others. But there is a quieter way to miss the thanks: being so taken up with the gifts that the Giver drops out of sight. How many of my days pass like that, full of His favours and empty of His remembrance?",
+    "reflectionBn": "অস্বীকারকারীরা এইমাত্র ঠাট্টা করে জানতে চেয়েছে, ওয়াদা করা শাস্তি কবে আসবে। জবাব এসেছে, তার কিছু হয়তো তাদের পিঠের কাছেই এসে গেছে। তারপর কিছু নেমে আসার আগেই এ আয়াত: তোমার রব মানুষের প্রতি অনুগ্রহশীল, কিন্তু তাদের অধিকাংশই শোকর করে না। এক ব্যাখ্যা অনুযায়ী এই অবকাশটুকুও সেই অনুগ্রহের অংশ। তারা এখনো খায়, শ্বাস নেয়, স্বাধীনভাবে চলাফেরা করে, ফিরে আসার সময়ও হাতে আছে, অথচ সতর্কবাণী নিয়ে তামাশা করে। কথাটা অন্যদের বেলায় পড়ে ফেলা সহজ। কিন্তু শোকর হারানোর একটা নিঃশব্দ পথও আছে: দানের মধ্যে এতটা ডুবে থাকা যে দাতাই চোখের আড়ালে চলে যান। আমার কত দিন এভাবে কাটে, তাঁর নিয়ামতে ভরা, অথচ তাঁর জিকির থেকে খালি?",
+    "pointsEn": [
+      "Which favour in my life have I grown so used to that I no longer see it as a gift?",
+      "When something good reaches me, does my first thought go to the gift, or to the Giver?",
+      "If thanks means making my worship sincerely His, where is my gratitude still only on my tongue?",
+      "Have I ever taken a delay in consequences as proof that I was right, rather than as time I was given?",
+      "Whose ingratitude am I quick to notice, while my own goes unexamined?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন নিয়ামতে আমি এতটা অভ্যস্ত হয়ে গেছি যে সেটাকে আর দান বলেই মনে হয় না?",
+      "ভালো কিছু হাতে এলে আমার প্রথম ভাবনা কোথায় যায়, দানের দিকে, নাকি দাতার দিকে?",
+      "শোকর যদি হয় ইবাদত কেবল তাঁর জন্য খাঁটি করা, তাহলে আমার কৃতজ্ঞতা কোথায় এখনো শুধু মুখের কথা হয়ে আছে?",
+      "কোনো ভুলের ফল দেরিতে আসায় আমি কি কখনো ধরে নিয়েছি যে আমিই ঠিক ছিলাম, অথচ ওটা ছিল আমাকে দেওয়া সময়?",
+      "অন্যের অকৃতজ্ঞতা আমার চোখে সহজেই পড়ে, অথচ নিজেরটা কি কখনো খুঁটিয়ে দেখি?"
+    ],
+    "lessonEn": "Your Lord's bounty reaches you even in the time He grants. Do not grow so busy with His gifts that you forget the Giver; thank Him by worshipping Him alone.",
+    "lessonBn": "আপনার রবের অনুগ্রহ আপনাকে দেওয়া সময়টুকুতেও পৌঁছায়। তাঁর দানে এতটা ব্যস্ত হবেন না যে দাতাকেই ভুলে যান। শুধু তাঁরই ইবাদত করে তাঁর শোকর আদায় করুন।"
   }
 };
 
