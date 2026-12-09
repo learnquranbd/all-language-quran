@@ -6447,6 +6447,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:95": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Lonely Arrival",
+          "bn": "নিঃসঙ্গ হাজিরার পরে"
+        },
+        "p": [
+          {
+            "en": "The verses just before it stand at the edge of death. In 6:93 the wrongdoers are in the floods of death while the angels stretch out their hands. In 6:94 they come before Allah alone, as they were created the first time, with what they were given left behind them. Then, with no bridge, the passage turns from the deathbed to the field: inna llaha faliqu l-habbi wa-n-nawa, indeed Allah is the splitter of the grain and the date stone.",
+            "bn": "ঠিক আগের আয়াতগুলো দাঁড়িয়ে আছে মৃত্যুর কিনারায়। ৬:৯৩ আয়াতে যালিমরা মৃত্যুযন্ত্রণার ঢেউয়ে হাবুডুবু খাচ্ছে, আর ফেরেশতারা হাত বাড়িয়ে আছেন। ৬:৯৪ আয়াতে তারা আল্লাহর সামনে হাজির হচ্ছে একা, ঠিক যেমন প্রথমবার তাদের সৃষ্টি করা হয়েছিল। যা কিছু দেওয়া হয়েছিল সব পেছনে পড়ে আছে। তারপর কোনো সেতু ছাড়াই আলোচনা মৃত্যুশয্যা থেকে চলে আসে ফসলের মাঠে: ইন্নাল্লাহা ফালিকুল হাব্বি ওয়ান নাওয়া, নিশ্চয়ই আল্লাহ দানা ও খেজুরের আঁটি বিদীর্ণকারী।"
+          },
+          {
+            "en": "At-Tabari reads the turn as an alert aimed at those who set up gods and idols as equals with Allah. It shows them where His proof against them lies. The One to whom worship belongs, he paraphrases, rather than all the gods you worship, is Allah who split the grain and the stone. Ma'arif al-Qur'an gives a similar reason: the stubbornness just described grows where people are unaware of Allah's knowledge and power, so these verses set out samples of both as its remedy.",
+            "bn": "তাবারী এই মোড়টাকে পড়েন একটা সতর্ক-সংকেত হিসেবে, যা তাদের উদ্দেশে, যারা দেবদেবী আর মূর্তিকে আল্লাহর সমকক্ষ বানায়। আয়াতটি তাদের দেখিয়ে দেয় তাদের বিরুদ্ধে আল্লাহর প্রমাণ কোথায়। তাবারীর ভাষ্যে কথাটা এমন: তোমরা যত উপাস্যের পূজা কর, তাদের কেউ নয়, ইবাদতের হকদার সেই আল্লাহ, যিনি দানা আর আঁটি বিদীর্ণ করেছেন। মাআরিফুল কুরআনও প্রায় একই কারণ দেখায়। আগে যে একগুঁয়েমির কথা এসেছে, তা জন্মায় আল্লাহর জ্ঞান ও ক্ষমতা সম্পর্কে বেখবর থাকলে। তাই এ আয়াতগুলো প্রতিষেধক হিসেবে দুটোরই কিছু নমুনা সামনে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grain, Stone, and the Split",
+          "bn": "দানা, আঁটি আর ফাটল"
+        },
+        "p": [
+          {
+            "en": "Falq, al-Qurtubi and al-Baghawi both say, is shaqq: splitting, cleaving open. At-Tabari gives the two objects their grammar: habb is the plural of habbah, a single grain, and nawa is the plural of nawah, a single stone. Al-Baghawi then draws the line between them. Habb names all seeds and grains, such as wheat, barley and sorghum, and everything that has no stone. Nawa is everything that is not habb, such as the date, the apricot and the peach. Al-Qurtubi likewise extends nawa to every fruit with a hard kernel, naming the apricot and the peach.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই বলেন, ফালক মানে শাক্ক: চিরে ফেলা, ফাটিয়ে খুলে দেওয়া। শব্দ দুটোর ব্যাকরণ জানান তাবারী। হাব্ব হলো হাব্বাহর বহুবচন, অর্থাৎ একটি দানা। আর নাওয়া হলো নাওয়াহর বহুবচন, অর্থাৎ একটি আঁটি। দুটোর সীমারেখা টানেন বাগাভী। হাব্ব বলতে বোঝায় সব ধরনের বীজ আর শস্যদানা, যেমন গম, যব, জোয়ার, আর এমন সবকিছু যার আঁটি নেই। নাওয়া হলো যা হাব্ব নয়, যেমন খেজুর, খুবানি আর পীচ ফল। কুরতুবীও নাওয়াকে শক্ত বিচিওয়ালা সব ফলে ছড়িয়ে দেন, আর নাম করেন খুবানি ও পীচের।"
+          },
+          {
+            "en": "As-Sa'di widens the grain in another direction. Faliq al-habb, he says, covers every kind of grain: those that people sow with their own hands and those they never touch, the grains Allah scatters across open country and desert. He splits the grains into crops and plants of every kind, shape and use, and the stones into trees, palms and fruit. People, cattle and beasts graze on what He has split, live on it and draw every kind of benefit from it.",
+            "bn": "সা'দী দানার পরিসরটা বাড়ান আরেক দিকে। তাঁর মতে ফালিকুল হাব্ব সব রকম দানাকে শামিল করে। মানুষ নিজের হাতে যা বোনে তাও, আর যা তারা ছুঁয়েও দেখে না তাও। খোলা প্রান্তরে আর মরুভূমিতে আল্লাহ যে দানা ছড়িয়ে দেন, সেগুলোও এর ভেতরে। তিনি দানা ফাটিয়ে বের করেন নানা জাতের, নানা আকারের, নানা কাজের শস্য আর উদ্ভিদ। আঁটি ফাটিয়ে বের করেন গাছ, খেজুর গাছ আর ফলমূল। মানুষ, গবাদি পশু আর অন্য জীবজন্তু তাঁর বিদীর্ণ করা জিনিস থেকেই চরে খায়, বেঁচে থাকে, সব রকম উপকার নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways to Read Faliq",
+          "bn": "ফালিক পড়ার তিন পথ"
+        },
+        "p": [
+          {
+            "en": "What exactly does Allah split? At-Tabari lays out three answers, each with its chains. The first is that He splits the grain open to release the ear, and the stone to release the palm. As-Suddi says it in nearly those words. Qatada says He splits grain and stone to release the plant. Ibn Zayd says Allah split them and made grow from them what He made grow, the stone opening into a palm and the grain into its crop. Al-Baghawi gives the same reading from al-Hasan, Qatada and as-Suddi.",
+            "bn": "আল্লাহ ঠিক কী বিদীর্ণ করেন? তাবারী তিনটি জবাব সাজান, প্রতিটির সঙ্গে বর্ণনার সূত্র। প্রথম জবাব: তিনি দানা ফাটিয়ে শিষ বের করেন, আর আঁটি ফাটিয়ে খেজুর গাছ। সুদ্দী প্রায় এই কথাগুলোই বলেছেন। কাতাদা বলেন, তিনি দানা আর আঁটি ফাটিয়ে চারাগাছ বের করেন। ইবন যায়দের ভাষায়, আল্লাহ এগুলো ফাটিয়েছেন আর তা থেকে যা গজানোর গজিয়েছেন। আঁটি খুলে গিয়ে হয়েছে খেজুর গাছ, দানা খুলে গিয়ে হয়েছে তার ফসল। বাগাভী একই ব্যাখ্যা এনেছেন হাসান, কাতাদা ও সুদ্দীর নামে।"
+          },
+          {
+            "en": "The second answer reads faliq as khaliq, Creator: the Creator of the grain and the stone. At-Tabari records it from ad-Dahhak by more than one route, adding in one of them, meaning every grain, and from Ibn 'Abbas through a chain that runs from father to son. Al-Qurtubi names Ibn 'Abbas and ad-Dahhak for this reading, and al-Baghawi names ad-Dahhak.",
+            "bn": "দ্বিতীয় জবাবে ফালিক মানে খালিক, অর্থাৎ স্রষ্টা: দানা ও আঁটির স্রষ্টা। তাবারী কথাটি এনেছেন দাহহাক থেকে একাধিক সূত্রে, তার একটিতে যোগ আছে: অর্থাৎ প্রতিটি দানা। আর এনেছেন ইবন আব্বাস (রাঃ) থেকে, এমন এক সূত্রে যা বাবা থেকে ছেলের হাত ধরে নেমে এসেছে। কুরতুবী এই ব্যাখ্যার জন্য ইবন আব্বাস (রাঃ) ও দাহহাকের নাম নেন, বাগাভী নেন দাহহাকের নাম।"
+          },
+          {
+            "en": "The third answer is the most literal: the split is the cleft already in them. Mujahid, by three routes in at-Tabari, says it is the two halves that are in them, ash-shiqqan alladhani fihima. Abu Malik says it is the split that is in the date stone and in the wheat grain. Al-Qurtubi gives Mujahid's reading too. Al-Baghawi joins it to the first: He splits the grain to bring out the plant and the stone to bring out the palm. He also cites az-Zajjaj: Allah splits the dry grain and the dry stone and brings green leaves out of them.",
+            "bn": "তৃতীয় জবাবটি সবচেয়ে আক্ষরিক: ফাটল বলতে বোঝানো হয়েছে দানা ও আঁটির গায়ে আগে থেকেই থাকা চেরা দাগটা। তাবারীতে তিনটি সূত্রে মুজাহিদ বলেন, এ হলো তাদের ভেতরের দুই ভাগ, আশ-শিক্কানিল্লাযানি ফীহিমা। আবু মালিক বলেন, খেজুরের আঁটিতে আর গমের দানায় যে চেরা থাকে, সেটাই। কুরতুবীও মুজাহিদের মতটি উল্লেখ করেন। বাগাভী এটাকে প্রথম মতের সঙ্গে জুড়ে দেন: তিনি দানা চিরে চারা বের করেন, আঁটি চিরে খেজুর গাছ। তিনি যাজ্জাজের কথাও আনেন: আল্লাহ শুকনো দানা আর শুকনো আঁটি চিরে তা থেকে সবুজ পাতা বের করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Clause That Explains It",
+          "bn": "যে বাক্য অর্থ খুলে দেয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the three side by side. The soundest of them in his view is the first, and his reason is the verse itself. Allah follows faliq with the report that He brings the living out of the dead and the dead out of the living. That makes it plain, he argues, that the splitting meant is the splitting of grain to release plants and of stones to release trees, just as He brings the living out of the dead. A reading of the first phrase has to fit the clause that comes straight after it.",
+            "bn": "তাবারী তিনটি মতকে পাশাপাশি রেখে চলে যান না। তাঁর বিচারে সবচেয়ে সঠিক প্রথমটি, আর যুক্তিটা তিনি নেন আয়াতের ভেতর থেকেই। ফালিক বলার পরপরই আল্লাহ জানিয়েছেন, তিনি মৃত থেকে জীবিতকে বের করেন, জীবিত থেকে মৃতকে। তাবারীর যুক্তি হলো, এতেই বোঝা যায় এখানে কোন বিদীর্ণ করার কথা। দানা চিরে চারা বের করা, আঁটি চিরে গাছ বের করা, ঠিক যেমন তিনি মৃত থেকে জীবিতকে বের করেন। প্রথম অংশের ব্যাখ্যা তাই এমন হতে হবে, যা ঠিক পরের বাক্যের সঙ্গে খাপ খায়।"
+          },
+          {
+            "en": "On the Creator reading he is blunter. In the saying reported from ad-Dahhak, he writes, he can find no sense, unless ad-Dahhak meant that Allah creates the plants and saplings from the grain by splitting it. His reason is usage: in the speech of the Arabs, falaqa llahu sh-shay'a is not known in the meaning of khalaqa, He created it. That is at-Tabari's own judgement on the language. Al-Qurtubi and al-Baghawi record the Creator reading beside the others without weighing it, so the disagreement stands as a disagreement.",
+            "bn": "স্রষ্টা অর্থের ব্যাপারে তাঁর কথা আরও সোজাসাপটা। দাহহাক থেকে বর্ণিত কথাটির কোনো যুক্তিসংগত দিক তিনি খুঁজে পান না, যদি না দাহহাক বোঝাতে চেয়ে থাকেন যে আল্লাহ দানা চিরে তা থেকে চারা আর গাছ সৃষ্টি করেন। কারণটা ভাষার ব্যবহার। আরবদের কথায় ফালাকাল্লাহুশ শাইআ কখনো খালাকা, অর্থাৎ সৃষ্টি করলেন, অর্থে পাওয়া যায় না। এটা ভাষা নিয়ে তাবারীর নিজস্ব রায়। কুরতুবী আর বাগাভী স্রষ্টা অর্থটি অন্য মতগুলোর পাশে উল্লেখ করেছেন, কোনোটাকে ভারী করেননি। ফলে মতভেদটা মতভেদ হিসেবেই থেকে যায়।"
+          },
+          {
+            "en": "Ibn Kathir reaches the link between the two phrases by another road. He reads yukhriju l-hayya mina l-mayyit as the explanation of faliq al-habbi wa-n-nawa: the living plant comes out of grain and stone, which are like lifeless matter. Then he notes the grammar of the next phrase. Wa-mukhriju l-mayyiti mina l-hayy, a noun form like faliq, is joined back to faliq itself.",
+            "bn": "দুই অংশের যোগসূত্রে ইবন কাসীর পৌঁছান আরেক পথে। তিনি ইউখরিজুল হাইয়া মিনাল মাইয়িতকে পড়েন ফালিকুল হাব্বি ওয়ান নাওয়ার ব্যাখ্যা হিসেবে: দানা আর আঁটি যেন প্রাণহীন জড় বস্তু, তা থেকেই বের হয় জীবন্ত চারা। তারপর তিনি পরের অংশের ব্যাকরণ দেখান। ওয়া মুখরিজুল মাইয়িতি মিনাল হাইয়ি শব্দটি ফালিকের মতোই বিশেষ্যরূপ, আর এর সংযোগ ফিরে গেছে ফালিকের সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Life Drawn From the Lifeless",
+          "bn": "প্রাণহীন থেকে প্রাণ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own answer on the living and the dead stays in the field: the living ear out of the dead grain and the dead grain out of the living ear, the living tree out of the dead stone and the dead stone out of the living tree. As-Suddi says exactly this. Abu Malik puts it in short pairs: the palm from the stone and the stone from the palm, the grain from the ear and the ear from the grain. At-Tabari adds a note on usage: the Arabs call a tree alive while it stands unwithered on its roots, and dead once it dries or is cut.",
+            "bn": "জীবিত আর মৃত কে, এ প্রশ্নে তাবারীর নিজের জবাব খেতের ভেতরেই থাকে: মৃত দানা থেকে জীবন্ত শিষ, জীবন্ত শিষ থেকে মৃত দানা। মৃত আঁটি থেকে জীবন্ত গাছ, জীবন্ত গাছ থেকে মৃত আঁটি। সুদ্দী হুবহু এ কথাই বলেন। আবু মালিক বলেন ছোট ছোট জোড়ায়: আঁটি থেকে খেজুর গাছ, খেজুর গাছ থেকে আঁটি। শিষ থেকে দানা, দানা থেকে শিষ। তাবারী ভাষার একটা ব্যবহারও মনে করিয়ে দেন। গাছ যতক্ষণ শিকড়ের উপর না শুকিয়ে দাঁড়িয়ে থাকে, আরবরা তাকে জীবিত বলে। শুকিয়ে গেলে বা গোড়া থেকে কাটা পড়লে বলে মৃত।"
+          },
+          {
+            "en": "Al-Qurtubi relays from al-Hasan and Qatada a version kept to plants: He splits the dead stone and brings out green leaves, and from the green leaves He brings out a dead stone and grain. Ibn 'Abbas, through 'Ali ibn Abi Talha in at-Tabari, turns to human life: He brings the dead sperm-drop out of the living, then a living human out of the drop. Al-Qurtubi gives the same from Ibn 'Abbas, and al-Muyassar speaks of humans and animals from the drop. At-Tabari keeps it: the clause, he says, includes every dead thing Allah brings out of a living body and every living thing out of a dead one.",
+            "bn": "কুরতুবী হাসান ও কাতাদা থেকে এমন এক ব্যাখ্যা আনেন যা উদ্ভিদের মধ্যেই থাকে: তিনি মৃত আঁটি চিরে সবুজ পাতা বের করেন, আবার সবুজ পাতা থেকে বের করেন মৃত আঁটি আর দানা। তাবারীতে আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) চলে যান মানুষের জীবনের দিকে: জীবিত থেকে তিনি মৃত শুক্রবিন্দু বের করেন, তারপর সেই বিন্দু থেকে বের করেন জীবন্ত মানুষ। কুরতুবীও ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন, আর মুয়াসসার বলে শুক্রবিন্দু থেকে মানুষ ও প্রাণীর কথা। তাবারী এ মত খারিজ করেন না। তাঁর ভাষায়, আল্লাহ জীবন্ত দেহ থেকে যত মৃত জিনিস বের করেন, আর মৃত দেহ থেকে যত জীবিত, সবই এ বাক্যের ব্যাপক অর্থের ভেতরে পড়ে।"
+          },
+          {
+            "en": "As-Sa'di gathers several at once: an animal from the drop, a chick from the egg, crops and trees from grain and stone, and in reverse grain and stones from crops and trees, an egg from the bird. The dead, he says, is what has no growth or no spirit. Ibn Kathir names the hen from the egg and the egg from the hen, then a reading some gave: a righteous child from a disbeliever, and a disbeliever from the righteous. All of these, he says, are close in meaning and the verse holds them all. That reading speaks of Allah's power and passes no verdict on any family or child.",
+            "bn": "সা'দী একসঙ্গে কয়েকটি উদাহরণ জড়ো করেন: শুক্রবিন্দু থেকে প্রাণী, ডিম থেকে ছানা, দানা আর আঁটি থেকে শস্য আর গাছ। উল্টো দিকে, শস্য আর গাছ থেকে দানা আর আঁটি, পাখি থেকে ডিম। তাঁর মতে মৃত হলো যার মধ্যে বৃদ্ধি নেই, বা প্রাণ নেই। ইবন কাসীর বলেন ডিম থেকে মুরগি আর মুরগি থেকে ডিমের কথা। তারপর আনেন কারও কারও আরেকটি ব্যাখ্যা: কাফির থেকে নেককার সন্তান, আর নেককার থেকে কাফির। তাঁর মতে এসব কথার অর্থ কাছাকাছি, আর আয়াতটি সবগুলোকেই ধারণ করে। এই শেষ ব্যাখ্যা আল্লাহর ক্ষমতার কথা বলে। কোনো পরিবার বা কোনো সন্তান সম্পর্কে এটা কোনো রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Doer of All of It",
+          "bn": "এসবের কর্তা কে"
+        },
+        "p": [
+          {
+            "en": "Dhalikumu llah: that is Allah. At-Tabari glosses it as the Doer of all of that is Allah, and Ibn Kathir adds, alone, with no partner. As-Sa'di widens it: He who did what He did, and alone created and governs these things, is Allah your Lord, to whom divinity and worship over all creation belong, who has nurtured all the worlds with His favours. Then comes fa-anna tu'fakun, which al-Baghawi glosses in a phrase: you are turned away from the truth.",
+            "bn": "যালিকুমুল্লাহ: ইনিই আল্লাহ। তাবারী এর ব্যাখ্যা দেন এভাবে: এসব কিছুর কর্তা আল্লাহ। ইবন কাসীর যোগ করেন, তিনি একাই, তাঁর কোনো শরীক নেই। সা'দী কথাটা আরও খুলে বলেন। যিনি এসব করেছেন, একাই এগুলো সৃষ্টি করেছেন আর পরিচালনা করেন, তিনিই আল্লাহ, তোমাদের রব। সমস্ত সৃষ্টির উপর ইলাহ হওয়ার আর ইবাদত পাওয়ার হক শুধু তাঁর, তিনিই তাঁর নিয়ামত দিয়ে সারা জগৎকে লালন করেছেন। তারপর আসে ফাআন্না তু'ফাকূন, যার অর্থ বাগাভী এক কথায় বলেন: তোমাদের সত্য থেকে ফিরিয়ে নেওয়া হচ্ছে।"
+          },
+          {
+            "en": "At-Tabari turns it into a pointed question to those he addresses as you ignorant ones: by which way of turning from the truth are you turned from what is right? Do you not reflect, and come to know that He who blessed you by splitting grain and stone, bringing out of dry seed the crops and fruit you live on and enjoy, should not be given a partner in His worship that neither harms nor benefits, neither hears nor sees? Al-Qurtubi gives the reason for the list itself: it counts wonders of His making, the least of which their gods cannot do.",
+            "bn": "তাবারী এটাকে বানান এক তীক্ষ্ণ প্রশ্ন, আর যাদের উদ্দেশে বলছেন তাদের ডাকেন হে অজ্ঞরা বলে। সত্য থেকে সরে যাওয়ার কোন পথ ধরে তোমরা সঠিক পথ থেকে ফিরে যাচ্ছ? তোমরা কি ভেবে দেখো না? দানা আর আঁটি বিদীর্ণ করে যিনি তোমাদের অনুগ্রহ করেছেন, শুকনো বীজ থেকে এমন ফসল আর ফল বের করেছেন যা খেয়ে তোমরা বাঁচো আর তৃপ্তি পাও, তাঁর ইবাদতে এমন কাউকে শরীক করা চলে না, যে ক্ষতিও করতে পারে না, উপকারও না, শোনেও না, দেখেও না। তালিকাটা কেন এখানে, কুরতুবী তার কারণ বলেন। আয়াতটি তাঁর সৃষ্টির এমন সব বিস্ময় গুনে দেখায়, যার সামান্যতম অংশও তাদের উপাস্যরা করতে অক্ষম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Farmer Cannot Do",
+          "bn": "কৃষক যা পারে না"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws the human lesson. Splitting a dry seed or stone and bringing a living green plant out of it, it says, is the act of the Creator, and human input has nothing to do with it. Ploughing, levelling, fertilizing and watering only clear the way, so that the tender shoot meets no obstacle as it rises. The real work, the split, the sprout, the leaves, the flowers and the fruit, is done by Someone else. Beside this it sets 56:63 and 56:64: do you make what you sow grow, or are We the grower?",
+            "bn": "মাআরিফুল কুরআন এখান থেকে মানুষের জন্য শিক্ষাটা বের করে। শুকনো বীজ বা আঁটি চিরে তা থেকে জীবন্ত সবুজ চারা বের করা স্রষ্টার কাজ, এতে মানুষের হাত নেই। চাষ দেওয়া, জমি সমান করা, সার দেওয়া, পানি দেওয়া, এসব শুধু পথটা পরিষ্কার করে, যাতে কচি অঙ্কুর মাথা তোলার সময় কোনো বাধায় না পড়ে। আসল কাজ, অর্থাৎ ফাটল, অঙ্কুর, পাতা, ফুল আর ফল, করেন অন্য কেউ। এর পাশে সে রাখে ৫৬:৬৩ ও ৫৬:৬৪: তোমরা যা বোনো, তা কি তোমরা উৎপন্ন কর, নাকি আমিই উৎপন্নকারী?"
+          },
+          {
+            "en": "The commentators point to other places where the same truth is spoken. Ibn Kathir sets beside this verse 36:33 to 36:36, where the dead earth is given life and grain is brought out of it to eat. Al-Qurtubi sends the reader back to his comment on Al 'Imran, where the same words about bringing the living out of the dead come in 3:27.",
+            "bn": "একই সত্য আর কোথায় বলা হয়েছে, তাফসীরকারেরা তা দেখিয়ে দেন। ইবন কাসীর এ আয়াতের পাশে রাখেন ৩৬:৩৩ থেকে ৩৬:৩৬, যেখানে মৃত জমিকে জীবন দেওয়া হয় আর তা থেকে খাওয়ার দানা বের করা হয়। কুরতুবী পাঠককে ফিরিয়ে নেন আলে ইমরানে তাঁর আলোচনার দিকে, যেখানে ৩:২৭ আয়াতে মৃত থেকে জীবিতকে বের করার একই কথা এসেছে।"
+          },
+          {
+            "en": "One narration in al-Qurtubi echoes the verse's own word. Muslim records in his Sahih (no. 78) an oath sworn by 'Ali (RA): wa-lladhi falaqa l-habbata wa bara'a n-nasamah, by Him who split the seed and created the living soul. The rest of that narration concerns another subject and does not explain this verse; what it shows is a Companion naming Allah by the split seed. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ that explains it.",
+            "bn": "কুরতুবীর আনা একটি বর্ণনায় আয়াতের শব্দটিরই প্রতিধ্বনি আছে। মুসলিম তাঁর সহীহ গ্রন্থে (নং ৭৮) আলী (রাঃ)-এর একটি কসম বর্ণনা করেছেন: ওয়াল্লাযী ফালাকাল হাব্বাতা ওয়া বারাআন নাসামাহ, তাঁর কসম, যিনি বীজ বিদীর্ণ করেছেন আর প্রাণ সৃষ্টি করেছেন। বর্ণনার বাকি অংশ ভিন্ন বিষয়ের, এ আয়াতের ব্যাখ্যা নয়। এখান থেকে শুধু এটুকু দেখা যায় যে একজন সাহাবী আল্লাহকে ডেকেছেন বিদীর্ণ বীজের পরিচয়ে। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই নবী ﷺ-এর এমন কোনো হাদীস জুড়ে দেয়নি, যা আয়াতটির ব্যাখ্যা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question Brought Home",
+          "bn": "প্রশ্ন যখন নিজের দিকে"
+        },
+        "p": [
+          {
+            "en": "In at-Tabari's reading, fa-anna tu'fakun was put to the idolaters who set gods beside Allah, and he calls them ignorant for it. The verse describes what it describes. It licenses nothing against any living person or community, and the reading of a disbeliever born to the righteous licenses no one to say it of any family. The question is better taken home. The turning away it names needs no idol of stone; it can be whatever quietly pulls my trust from the One who splits the seed.",
+            "bn": "তাবারীর পাঠে ফাআন্না তু'ফাকূন প্রশ্নটি করা হয়েছিল সেই মূর্তিপূজারিদের, যারা আল্লাহর পাশে অন্য উপাস্য দাঁড় করাত, আর এ জন্য তিনি তাদের অজ্ঞ বলেছেন। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটা কিছুরই অনুমতি দেয় না। নেককার থেকে কাফির জন্মানোর ব্যাখ্যাটিও কাউকে কোনো পরিবার সম্পর্কে এমন কথা বলার অনুমতি দেয় না। প্রশ্নটা বরং নিজের ঘরে নিয়ে যাওয়াই ভালো। সরে যাওয়ার জন্য পাথরের মূর্তি লাগে না। যা কিছু চুপিসারে আমার ভরসাকে সেই একমাত্র সত্তা থেকে সরিয়ে নেয়, যিনি বীজ বিদীর্ণ করেন, সেটাই যথেষ্ট।"
+          },
+          {
+            "en": "The verse can be read at every meal. Bread was a grain and a date was a stone, and both passed through a split that no farmer made. Ma'arif's point guards against a quiet pride: I plough, water and work, then forget whose act the growth was. The commentators' pairs give a way to watch the year turn: grain into ear and ear into grain, stone into palm and palm into stone. At no point in that circle does anyone but Allah do the bringing out.",
+            "bn": "প্রতিবার খেতে বসলেই আয়াতটি পড়া যায়। রুটি একসময় ছিল দানা, খেজুর ছিল আঁটি, আর দুটোই এমন এক ফাটল পেরিয়ে এসেছে যা কোনো কৃষক তৈরি করেনি। মাআরিফের কথাটা এক নিঃশব্দ অহংকার থেকে বাঁচায়। আমি চাষ করি, পানি দিই, খাটি, তারপর ভুলে যাই বেড়ে ওঠাটা কার কাজ ছিল। তাফসীরকারদের জোড়াগুলো বছরের ঘোরাটা দেখার একটা চোখ দেয়: দানা থেকে শিষ, শিষ থেকে দানা, আঁটি থেকে খেজুর গাছ, গাছ থেকে আঁটি। এই চক্রের কোনো জায়গাতেই আল্লাহ ছাড়া আর কেউ বের করে আনেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "6:96": {
     "sections": [
       {

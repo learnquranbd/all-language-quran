@@ -43281,6 +43281,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat each night's sleep as a small taking and each morning as a term handed back, and spend the returned day as one who will be told all he did.",
     "lessonBn": "প্রতি রাতের ঘুমকে ছোট্ট এক নিয়ে নেওয়া আর প্রতি সকালকে ফেরত পাওয়া মেয়াদ হিসেবে দেখুন, আর ফেরত পাওয়া দিনটা এমনভাবে কাটান, যেন একদিন সব আমলের খবর আপনাকে শোনানো হবে।"
+  },
+  "6:95": {
+    "reflectionEn": "A grain of wheat can sit in a jar for a year and nothing happens. Put it in damp earth and it splits, and something green rises out of what looked dead. A date stone does the same, and a palm stands where it fell. The verse names Allah by this act: the One who splits the grain and the stone, who brings the living out of the dead and the dead out of the living. Then it asks a short question: that is Allah, so how are you turned away? The farmer ploughs and waters, but no farmer has ever split a seed. Every loaf and every date on my table came through that split. What, then, is still turning my heart elsewhere?",
+    "reflectionBn": "এক মুঠো গমের দানা বয়ামে সারা বছর পড়ে থাকলেও কিছুই হয় না। ভেজা মাটিতে রাখলেই দানাটা ফেটে যায়, আর যা মরা মনে হচ্ছিল তার ভেতর থেকে সবুজ কিছু মাথা তোলে। খেজুরের আঁটিও তাই করে, যেখানে পড়েছিল সেখানে একদিন খেজুর গাছ দাঁড়িয়ে যায়। আয়াতটি আল্লাহকে চেনায় এই কাজ দিয়েই: তিনি দানা আর আঁটি বিদীর্ণ করেন, মৃত থেকে জীবিতকে বের করেন, জীবিত থেকে মৃতকে। তারপর ছোট্ট একটা প্রশ্ন: ইনিই আল্লাহ, তবু তোমাদের কোথায় ফিরিয়ে নেওয়া হচ্ছে? কৃষক চাষ দেয়, পানি দেয়, কিন্তু কোনো কৃষক আজ পর্যন্ত একটা বীজও ফাটাতে পারেনি। আমার দস্তরখানের প্রতিটি রুটি, প্রতিটি খেজুর ওই ফাটল পেরিয়েই এসেছে। তাহলে আমার মনকে এখনো অন্য দিকে টানছে কী?",
+    "pointsEn": [
+      "Which food on my table today began as a dry grain or stone that only Allah could split open?",
+      "Where do I take credit for growth that I only cleared the way for?",
+      "What in my life looks dead to me now that I have stopped bringing to the One who brings the living out of the dead?",
+      "When the verse asks how I am turned away, what is the first thing that comes to mind?",
+      "Do I hear this question as one put to idolaters long ago, or as one put to me?"
+    ],
+    "pointsBn": [
+      "আজ আমার দস্তরখানের কোন খাবারটা শুরু হয়েছিল এমন এক শুকনো দানা বা আঁটি থেকে, যা আল্লাহ ছাড়া কেউ ফাটাতে পারত না?",
+      "কোথায় আমি এমন বেড়ে ওঠার কৃতিত্ব নিজের ঘরে তুলি, যেখানে আমি শুধু পথটা পরিষ্কার করেছিলাম?",
+      "আমার জীবনের কোন জিনিসটা এখন মরা মনে হয়, যা নিয়ে আমি আর তাঁর কাছে যাই না, যিনি মৃত থেকে জীবিতকে বের করেন?",
+      "আয়াতটি যখন জিজ্ঞেস করে, তোমাদের কোথায় ফিরিয়ে নেওয়া হচ্ছে, তখন সবার আগে আমার মনে কোন জিনিসটার কথা আসে?",
+      "এ প্রশ্নটা কি আমি শুনি বহু আগের মূর্তিপূজারিদের উদ্দেশে করা প্রশ্ন হিসেবে, নাকি আমাকেই করা প্রশ্ন হিসেবে?"
+    ],
+    "lessonEn": "Credit every seed that sprouts to the One who split it, and let that sight turn you toward Him rather than away from Him.",
+    "lessonBn": "যে বীজ অঙ্কুরিত হয়, তার কৃতিত্ব দিন তাঁকে, যিনি বীজটা বিদীর্ণ করেছেন। আর সেই দৃশ্য যেন আপনাকে তাঁর থেকে দূরে নয়, তাঁর দিকেই ফেরায়।"
   }
 };
 
