@@ -50991,6 +50991,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Prophet ﷺ told what he never witnessed because Allah revealed it, and sending him was a mercy. Let the warning that has reached you do its work: remember, and act.",
     "lessonBn": "নবী ﷺ যা কখনো চোখে দেখেননি তা বলেছেন, কারণ আল্লাহ তা ওহী করেছেন, আর তাঁকে পাঠানোই ছিল রহমত। যে সতর্কবাণী আপনার কাছে পৌঁছেছে, তাকে কাজ করতে দিন: মনে রাখুন, আর সে অনুযায়ী আমল করুন।"
+  },
+  "28:85": {
+    "reflectionEn": "The surah has told how Musa left a city in fear and came back to it with a message. Now it turns to the Prophet ﷺ who recites it: He who laid the Qur'an on you will surely bring you back to a place of return. The verse does not name the place. Readers have heard in it his own town, his death, the Day he will be asked about what he carried, and the Garden. Each reading keeps two things fixed. The One who gives the burden is the One who brings the bearer back, and the quarrel over who is guided is not settled by the louder voice. My Lord knows best. What has been laid on me, and do I trust the One who laid it?",
+    "reflectionBn": "এই সূরা শুনিয়েছে, মূসা (আঃ) ভয় নিয়ে এক শহর ছেড়ে গিয়েছিলেন, পরে বার্তা নিয়ে সেখানেই ফিরে এসেছিলেন। এবার কথা ঘুরে যায় নবী ﷺ-এর দিকে, যিনি সূরাটি তিলাওয়াত করছেন: যিনি তোমার উপর কুরআনের দায়িত্ব দিয়েছেন, তিনি অবশ্যই তোমাকে ফিরিয়ে নেবেন এক ফেরার ঠিকানায়। ঠিকানাটা আয়াত খুলে বলে না। কেউ এতে শুনেছেন তাঁর নিজের শহরের কথা, কেউ তাঁর মৃত্যুর, কেউ সেই দিনের, যেদিন জিজ্ঞেস করা হবে কী বয়ে এনেছিলেন, আর কেউ জান্নাতের। প্রতিটি পাঠেই দুটি কথা অটল থাকে। যিনি বোঝা দেন, বাহককে ফিরিয়ে নেন তিনিই। আর কে হিদায়াতের উপর আছে, সে বিবাদ গলার জোরে মেটে না। আমার রব ভালো জানেন। আমার কাঁধে কী রাখা হয়েছে? আর যিনি রেখেছেন, তাঁর উপর কি আমার ভরসা আছে?",
+    "pointsEn": [
+      "What part of the Qur'an has been laid on me to carry, in reading it, living by it or passing it on, and which part have I quietly set down?",
+      "When I am pulled away from a place or a person I love, do I remember that the One who sends out is also the One who brings back?",
+      "If I were asked tomorrow about what I was given to carry, what would my honest answer be?",
+      "In my last argument about religion, was I trying to win, or could I have said, my Lord knows best, and meant it?",
+      "Of the returns this verse may mean, the town, death, the Day or the Garden, which do I think about least, and why?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন অংশ বয়ে নেওয়ার দায়িত্ব আমার উপর, পড়ায়, আমলে না অন্যের কাছে পৌঁছে দেওয়ায়? আর কোন অংশটা আমি চুপচাপ নামিয়ে রেখেছি?",
+      "প্রিয় কোনো জায়গা বা প্রিয় কোনো মানুষ থেকে যখন আমাকে দূরে সরে যেতে হয়, তখন কি মনে রাখি, যিনি বের করে দেন, ফিরিয়ে আনেন তিনিই?",
+      "আমাকে যা বহন করতে দেওয়া হয়েছে, কাল যদি সে বিষয়ে জিজ্ঞেস করা হয়, আমার সৎ উত্তরটা কী হবে?",
+      "দীন নিয়ে শেষ যে তর্কটা করেছি, তাতে কি আমি জিততে চাইছিলাম? নাকি মন থেকে বলতে পারতাম, আমার রব ভালো জানেন?",
+      "এ আয়াতের ফেরা বলতে শহর, মৃত্যু, কিয়ামতের দিন বা জান্নাত, যা-ই বোঝানো হোক, এর কোনটা নিয়ে আমি সবচেয়ে কম ভাবি, আর কেন?"
+    ],
+    "lessonEn": "The One who laid the Qur'an on you will bring you back to your return, so carry it faithfully and leave the verdict on who is guided to Allah.",
+    "lessonBn": "যিনি আপনার উপর কুরআনের দায়িত্ব দিয়েছেন, তিনিই আপনাকে ফেরার ঠিকানায় ফিরিয়ে নেবেন। তাই বিশ্বস্ততার সঙ্গে তা বয়ে নিন, আর কে হিদায়াতের উপর, সে রায় আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

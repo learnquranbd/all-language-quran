@@ -6243,6 +6243,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:85": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Surah Turns to Him",
+          "bn": "এবার সম্বোধন নবীকে"
+        },
+        "p": [
+          {
+            "en": "Inna alladhi farada 'alayka l-Qur'ana la-radduka ila ma'ad: He who laid the Qur'an on you will surely bring you back to a place of return. After 28:83 and 28:84 set out the home of the Hereafter and the recompense of deeds, the surah turns to the Prophet ﷺ himself, and four verses close it. Al-Qurtubi says Allah ends the surah with glad tidings for His Prophet: his return to Makka, overcoming his enemies.",
+            "bn": "ইন্নাল্লাযী ফারাদা আলাইকাল কুরআনা লারাদ্দুকা ইলা মাআদ: যিনি তোমার উপর কুরআনের দায়িত্ব দিয়েছেন, তিনি অবশ্যই তোমাকে ফিরিয়ে নেবেন এক ফেরার ঠিকানায়। ২৮:৮৩ ও ২৮:৮৪ আয়াত জানিয়ে দিয়েছে আখিরাতের ঘর কাদের জন্য, আর আমলের প্রতিদান কেমন হবে। এরপর সূরা সরাসরি নবী ﷺ-কে সম্বোধন করে, আর চারটি আয়াতে শেষ হয়। কুরতুবী বলেন, আল্লাহ সূরাটি শেষ করেছেন তাঁর নবীকে এক সুসংবাদ দিয়ে: শত্রুদের পরাভূত করে তিনি মক্কায় ফিরবেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an ties this close to the story that fills the surah: Musa (AS) and Pharaoh, Pharaoh's enmity towards the Children of Israel, and Musa prevailing over Pharaoh's people. The Prophet ﷺ, it says, faced something similar: he was harassed, plans were made to kill him, and the Muslims' lives in Makka were made miserable. Yet Allah, following His old way, gave them victory, and in the end gave the Muslims Makka, the city they had been made to leave.",
+            "bn": "মাআরিফুল কুরআন এ সমাপ্তিকে জুড়ে দেয় সূরাজুড়ে বলা কাহিনির সঙ্গে। আল্লাহ বিস্তারিত শুনিয়েছেন মূসা (আঃ) ও ফিরআউনের কথা। বনী ইসরাঈলের প্রতি ফিরআউনের শত্রুতা ছিল, আর শেষে ফিরআউনের লোকদের উপর বিজয়ী হয়েছিলেন মূসা (আঃ)। মাআরিফ বলে, নবী ﷺ-ও পড়েছিলেন প্রায় একই অবস্থায়। তাঁকে হয়রানি করা হয়েছে, হত্যার ষড়যন্ত্র হয়েছে, মক্কায় মুসলিমদের জীবন দুর্বিষহ করে তোলা হয়েছে। তবু আল্লাহ তাঁর পুরোনো রীতি অনুযায়ী তাঁদের বিজয় দিয়েছেন। শেষ পর্যন্ত সেই মক্কাই মুসলিমদের হাতে তুলে দিয়েছেন, যেখান থেকে তাঁদের বের করে দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Who Laid It on You",
+          "bn": "যিনি এ ভার চাপিয়েছেন"
+        },
+        "p": [
+          {
+            "en": "Allah is named here by a single act: alladhi farada 'alayka l-Qur'an. At-Tabari glosses it as He who sent the Qur'an down to you, and relays Mujahid through two chains: who gave it to you. Al-Qurtubi also says farada means sent down, and al-Baghawi calls that the view of most commentators. He then gives 'Ata' a different sense: He made acting on the Qur'an binding on you. Ibn Kathir reads it as a duty owed to others: He made conveying it to people binding on you.",
+            "bn": "এখানে আল্লাহ নিজের পরিচয় দিচ্ছেন একটি কাজ দিয়ে: আল্লাযী ফারাদা আলাইকাল কুরআন। তাবারী এর ব্যাখ্যা করেন, যিনি তোমার প্রতি কুরআন নাযিল করেছেন। দুটি সনদে তিনি মুজাহিদের কথাও আনেন: যিনি তোমাকে তা দিয়েছেন। কুরতুবীও বলেন, ফারাদা মানে নাযিল করেছেন, আর বাগাভী একে অধিকাংশ মুফাসসিরের মত বলেন। তারপর বাগাভী আতার কাছ থেকে ভিন্ন এক অর্থ আনেন: আল্লাহ কুরআনের উপর আমল তোমার জন্য ওয়াজিব করেছেন। ইবন কাসীর একে দেখেন অন্যদের প্রতি দায় হিসেবে: মানুষের কাছে তা পৌঁছে দেওয়া তিনি তোমার উপর ফরয করেছেন।"
+          },
+          {
+            "en": "Al-Muyassar holds both senses: He sent it down and made its conveying, and holding fast to it, binding on you. As-Sa'di widens the duty: He sent it down, set rulings in it, made plain the lawful and the unlawful, and commanded you to convey it to the worlds. Ma'arif al-Qur'an says He made it obligatory to recite, teach and act on, and reads a hint in the name: by calling Himself the One who enjoined the Qur'an while promising the return, Allah signals that reciting it and acting on its commands bring His help and victory.",
+            "bn": "মুয়াসসার দুটো অর্থই একসঙ্গে ধরে রাখে: তিনি কুরআন নাযিল করেছেন, আর তা পৌঁছে দেওয়া ও আঁকড়ে থাকা তোমার উপর ফরয করেছেন। সা'দী দায়িত্বের পরিধি আরও বাড়িয়ে দেন। তিনি তা নাযিল করেছেন, তাতে বিধান দিয়েছেন, হালাল-হারাম স্পষ্ট করেছেন, আর বিশ্ববাসীর কাছে তা পৌঁছে দিতে তোমাকে আদেশ করেছেন। মাআরিফুল কুরআন বলে, কুরআন তিলাওয়াত করা, শেখানো ও তার উপর আমল করা তাঁর জন্য বাধ্যতামূলক করা হয়েছে। নামটি বাছাইয়ের মধ্যে মাআরিফ একটি ইঙ্গিতও দেখে। ফেরার প্রতিশ্রুতি দিতে গিয়ে আল্লাহ নিজেকে চিনিয়েছেন কুরআনের দায়িত্বদাতা হিসেবে। এর অর্থ, কুরআন তিলাওয়াত আর তার বিধান মেনে চলাই আল্লাহর সাহায্য ও বিজয় এনে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Return Left Unnamed",
+          "bn": "নাম না বলা ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Then the promise: la-radduka ila ma'ad, He will surely bring you back to a ma'ad. Ma'arif al-Qur'an gives the word's plain sense, a place of return, and the verse itself does not name the place. Al-Qurtubi and al-Baghawi both relay al-Qutabi (al-Qutaybi in al-Baghawi) on its everyday use: a man's ma'ad is his town, because he goes away and then comes back. Al-Qurtubi, recording the Resurrection reading as az-Zajjaj's choice, adds the saying, between me and you is the ma'ad, meaning the Day of Resurrection, because on it people return alive.",
+            "bn": "এরপর প্রতিশ্রুতি: লারাদ্দুকা ইলা মাআদ, তিনি অবশ্যই তোমাকে ফিরিয়ে নেবেন এক মাআদে। মাআরিফুল কুরআন শব্দটির সরল অর্থ দেয়: ফেরার জায়গা। জায়গাটা কোথায়, আয়াত নিজে তা বলে না। কুরতুবী ও বাগাভী দুজনেই শব্দটির প্রচলিত ব্যবহার নিয়ে কুতাবীর কথা আনেন (বাগাভীর বানানে কুতাইবী): মানুষের মাআদ তার নিজের শহর, কারণ সে বাইরে যায়, আবার ফিরে আসে। কুরতুবী কিয়ামতের অর্থটিকে যাজ্জাজের পছন্দ বলে উল্লেখ করেন। সঙ্গে একটি প্রচলিত কথাও আনেন: তোমার আর আমার মাঝে মাআদ। অর্থাৎ কিয়ামতের দিন, কারণ সেদিন মানুষ জীবিত হয়ে ফিরে আসবে।"
+          },
+          {
+            "en": "Here the commentators part ways; this is the verse's great dispute. At-Tabari sorts the early reports under three headings: your going on to Paradise, with the reports about the Day of Resurrection and the Hereafter placed under it; death; and the place you left, which is Makka. Ibn Kathir leads with the Day of Resurrection and then sets out the others. Al-Qurtubi leads with Makka, calls it the more widely held view, and gives Paradise as something said. What follows takes the readings in turn and leaves the dispute standing.",
+            "bn": "এখান থেকেই মুফাসসিরদের পথ আলাদা হয়ে যায়। এ আয়াতের বড় মতভেদ এটাই। তাবারী পূর্বসূরিদের বর্ণনাগুলো সাজান তিনটি শিরোনামে। প্রথমটি জান্নাতে তোমার পৌঁছানো, আর কিয়ামত ও আখিরাত নিয়ে বর্ণনাগুলোও তিনি রাখেন এর নিচে। দ্বিতীয়টি মৃত্যু। তৃতীয়টি যেখান থেকে তুমি বেরিয়ে এসেছ সেই জায়গা, অর্থাৎ মক্কা। ইবন কাসীর শুরু করেন কিয়ামতের দিন দিয়ে, তারপর বাকিগুলো আনেন। কুরতুবী শুরু করেন মক্কা দিয়ে, একে বলেন অধিক প্রচলিত মত, আর জান্নাতের কথা আনেন 'বলা হয়' দিয়ে। পরের অংশগুলো একে একে প্রতিটি পাঠ দেখবে, মতভেদটা যেমন আছে তেমনই রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back to the Town He Left",
+          "bn": "ছেড়ে আসা শহরে ফেরা"
+        },
+        "p": [
+          {
+            "en": "The Makka reading carries the firmest chain. Al-Bukhari records it in his book of tafsir: \"Narrated Ibn `Abbas: Qur'an 28.85'...will bring you home' means to Mecca.\" (Sahih al-Bukhari 4773). Ibn Kathir notes that an-Nasa'i records it in the tafsir of his Sunan, and Ibn Jarir by the same route. Al-'Awfi's report from Ibn 'Abbas adds a clause: He will bring you back to Makka as He brought you out of it. Mujahid, in several chains in at-Tabari, said: to your birthplace in Makka.",
+            "bn": "মক্কার পাঠটির সনদ সবচেয়ে মজবুত। বুখারী তাঁর সহীহের তাফসীর অধ্যায়ে এনেছেন: \"ইবন আব্বাস (রাঃ) থেকে বর্ণিত: কুরআন ২৮.৮৫-এর '...তোমাকে ফিরিয়ে নেবেন' মানে মক্কায়।\" (আমাদের অনুবাদ) (সহীহ বুখারী ৪৭৭৩)। ইবন কাসীর জানান, নাসাঈ তাঁর সুনানের তাফসীর অংশে এটি এনেছেন, আর ইবন জারীরও একই সূত্রে। আওফীর সূত্রে ইবন আব্বাসের বর্ণনায় একটি কথা যোগ হয়েছে: তিনি তোমাকে মক্কায় ফিরিয়ে আনবেন, যেমন সেখান থেকে বের করে এনেছেন। তাবারীতে কয়েকটি সনদে মুজাহিদের কথা আছে: তোমার জন্মস্থান মক্কায়।"
+          },
+          {
+            "en": "Ibn Kathir adds that Ibn Abi Hatim reports the like from Ibn 'Abbas, Yahya ibn al-Jazzar, Sa'id ibn Jubayr, 'Atiyya and ad-Dahhak. Al-Muyassar adopts it outright: He will return you to the place you left, Makka. Al-Qurtubi calls it the more widely held view, that of Jabir ibn 'Abd Allah, Ibn 'Abbas, Mujahid and others. Ma'arif al-Qur'an reads it the same way: the separation from Makka would be brief, and the verse was advance news of its conquest.",
+            "bn": "ইবন কাসীর আরও জানান, ইবন আবী হাতিম একই রকম কথা বর্ণনা করেছেন ইবন আব্বাস, ইয়াহইয়া ইবনুল জাযযার, সাঈদ ইবন জুবাইর, আতিয়্যা ও দাহহাক থেকে। মুয়াসসার সরাসরি এ মত গ্রহণ করে: যে জায়গা থেকে তুমি বেরিয়ে এসেছ, সেই মক্কায় তিনি তোমাকে ফিরিয়ে নেবেন। কুরতুবী একে অধিক প্রচলিত মত বলেন, যা জাবির ইবন আবদুল্লাহ, ইবন আব্বাস, মুজাহিদ ও অন্যদের মত। মাআরিফুল কুরআনও একই কথা বলে: মক্কা থেকে বিচ্ছেদ হবে অল্প দিনের, আর আয়াতটি ছিল মক্কা বিজয়ের আগাম খবর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Longing at al-Juhfa",
+          "bn": "জুহফায় এক ব্যাকুলতা"
+        },
+        "p": [
+          {
+            "en": "Some commentators attach an occasion to this reading. Al-Qurtubi relays Muqatil: the Prophet ﷺ left the cave by night, emigrating to Madina off the usual road for fear of pursuit; when he rejoined the road and stopped at al-Juhfa, he knew the way to Makka and longed for it, and Jibril (AS) brought the verse. Ma'arif al-Qur'an tells it from Muqatil too. Al-Baghawi tells it without naming a source. Al-Qurtubi also relays Ibn 'Abbas: the verse came down at al-Juhfa, and is neither Makkan nor Madinan.",
+            "bn": "কোনো কোনো মুফাসসির এ পাঠের সঙ্গে একটি প্রেক্ষাপট জুড়ে দেন। কুরতুবী মুকাতিলের বর্ণনা আনেন: নবী ﷺ রাতে গুহা থেকে বেরিয়ে মদীনার দিকে হিজরত করছিলেন, পিছু ধাওয়ার ভয়ে চেনা রাস্তা এড়িয়ে। পরে আবার রাস্তায় উঠে জুহফায় থামলেন, মক্কার পথ চিনতে পারলেন, আর মক্কার জন্য তাঁর মন ব্যাকুল হয়ে উঠল। তখন জিবরীল (আঃ) আয়াতটি নিয়ে এলেন। মাআরিফুল কুরআনও কাহিনিটি মুকাতিল থেকে বলে। বাগাভী এটি বলেন কোনো সূত্রের নাম না নিয়ে। কুরতুবী ইবন আব্বাসের কথাও আনেন: আয়াতটি নাযিল হয়েছে জুহফায়, তা মাক্কীও নয়, মাদানীও নয়।"
+          },
+          {
+            "en": "Ibn Kathir gives a second route, from ad-Dahhak through Ibn Abi Hatim, where Sufyan remarks that they heard it from Muqatil seventy years before: when the Prophet ﷺ left Makka and reached al-Juhfa he longed for it, and the verse came down. Ibn Kathir observes that ad-Dahhak's words imply this verse is Madinan, though the surah as a whole is Makkan. None of the tafsirs read here gives the occasion a graded chain or a sound hadith, so it stands as their report, and nothing is built on it.",
+            "bn": "ইবন কাসীর আরেকটি সূত্র দেন, ইবন আবী হাতিমের মাধ্যমে দাহহাক থেকে। সেখানে সুফিয়ান বলেন, সত্তর বছর আগে তাঁরা এটি মুকাতিলের কাছে শুনেছিলেন। বর্ণনাটি হল, নবী ﷺ মক্কা ছেড়ে জুহফায় পৌঁছে মক্কার জন্য ব্যাকুল হলেন, তখন আয়াতটি নাযিল হল। ইবন কাসীর মন্তব্য করেন, দাহহাকের এ কথা থেকে বোঝা যায় আয়াতটি মাদানী, যদিও পুরো সূরাটি মাক্কী। এখানে পড়া তাফসীরগুলোর কোনোটিই প্রেক্ষাপটটির পক্ষে মান যাচাই করা সনদ বা সহীহ হাদীস দেয় না। তাই এটি তাঁদের বর্ণনা হিসেবেই রইল, এর উপর কিছু দাঁড় করানো হল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked About What He Carried",
+          "bn": "বয়ে আনা ভারের জবাবদিহি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens with a different return. Allah, he says, is commanding His Messenger to convey the message and recite the Qur'an to people, and telling him he will be brought back to a ma'ad, the Day of Resurrection, where he will be asked about the burdens of prophethood entrusted to him. He cites 7:6, 5:109 and 39:69, where the messengers are questioned and the prophets brought forward.",
+            "bn": "ইবন কাসীর শুরু করেন অন্য এক ফেরা দিয়ে। তাঁর মতে আল্লাহ এখানে রাসূলকে আদেশ দিচ্ছেন বার্তা পৌঁছে দিতে ও মানুষকে কুরআন পড়ে শোনাতে। সঙ্গে জানিয়ে দিচ্ছেন, তাঁকে ফিরিয়ে নেওয়া হবে এক মাআদে, অর্থাৎ কিয়ামতের দিনে। সেখানে নবুওয়াতের যে ভার তাঁকে দেওয়া হয়েছিল, সে বিষয়ে তাঁকে জিজ্ঞেস করা হবে। প্রমাণ হিসেবে তিনি আনেন ৭:৬, ৫:১০৯ ও ৩৯:৬৯ আয়াত, যেখানে রাসূলদের প্রশ্ন করা হবে আর নবীদের হাজির করা হবে।"
+          },
+          {
+            "en": "As-Sa'di reaches the Hereafter through an argument from wisdom. It does not befit Allah's wisdom, he says, that life should be this worldly life alone, with His servants neither rewarded nor punished. He must bring you back to a ma'ad, where those who did good are repaid for their good and those who did evil for their disobedience.",
+            "bn": "সা'দী আখিরাতে পৌঁছান হিকমতের যুক্তি দিয়ে। তিনি বলেন, জীবন বলতে শুধু এই দুনিয়ার জীবনই থাকবে, বান্দারা কোনো পুরস্কার বা শাস্তি পাবে না, এটা আল্লাহর হিকমতের সঙ্গে মানায় না। তাই তিনি অবশ্যই তোমাকে এক মাআদে ফিরিয়ে নেবেন, যেখানে সৎকর্মশীলরা তাদের সৎকর্মের প্রতিদান পাবে, আর মন্দকর্মীরা পাবে তাদের নাফরমানির প্রতিফল।"
+          },
+          {
+            "en": "For this reading Ibn Kathir names Ibn 'Abbas through 'Ikrima, and Malik from az-Zuhri. In his wording Mujahid said: He will bring you to life on the Day of Resurrection, and he reports the like from 'Ikrima, 'Ata', Sa'id ibn Jubayr, Abu Qaz'a, Abu Malik and Abu Salih. Al-Hasan al-Basri swore to it: yes, by Allah, he has a ma'ad; Allah will raise him on the Day of Resurrection, then admit him to Paradise. Nu'aym al-Qari said Bayt al-Maqdis, which Ibn Kathir folds into this reading as the land of the Gathering.",
+            "bn": "এ পাঠের পক্ষে ইবন কাসীর ইকরিমার সূত্রে ইবন আব্বাসের নাম আনেন, আর মালিকের সূত্রে যুহরীর। তাঁর ভাষ্যে মুজাহিদ বলেছেন: কিয়ামতের দিন তিনি তোমাকে জীবিত করবেন। একই রকম কথা তিনি আনেন ইকরিমা, আতা, সাঈদ ইবন জুবাইর, আবু কাযআ, আবু মালিক ও আবু সালিহ থেকে। হাসান বসরী কসম খেয়ে এ কথা বলেছেন: হ্যাঁ, আল্লাহর কসম, তাঁর একটি মাআদ আছে। আল্লাহ কিয়ামতের দিন তাঁকে উঠাবেন, তারপর জান্নাতে প্রবেশ করাবেন। নুআইম আল-কারী বলেছেন বাইতুল মাকদিস। ইবন কাসীর এটিকেও এ পাঠের ভেতরে ধরেন, কারণ সেটিই হাশরের ভূমি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Death, and a Garden Regained",
+          "bn": "মৃত্যু, আর ফিরে পাওয়া জান্নাত"
+        },
+        "p": [
+          {
+            "en": "A third reading is death. Sa'id ibn Jubayr reports it from Ibn 'Abbas, and all four commentaries here that list the readings carry it: at-Tabari, Ibn Kathir, al-Qurtubi and al-Baghawi. At-Tabari also gives it as Sa'id's own word, and in one of his chains Sa'id and Ibn 'Abbas together say: to death, or to Makka. The two readings that look furthest apart, the home town and the end of life, sit side by side in that single report.",
+            "bn": "তৃতীয় পাঠ মৃত্যু। সাঈদ ইবন জুবাইর এটি বর্ণনা করেন ইবন আব্বাস থেকে। পাঠগুলোর তালিকা দেয় এমন চারটি তাফসীরেই তা আছে: তাবারী, ইবন কাসীর, কুরতুবী ও বাগাভী। তাবারী এটিকে সাঈদের নিজের কথা হিসেবেও আনেন। তাঁর একটি সনদে সাঈদ ও ইবন আব্বাস দুজনে একসঙ্গে বলেন: মৃত্যুর দিকে, অথবা মক্কার দিকে। যে দুটি পাঠকে সবচেয়ে দূরের মনে হয়, নিজের শহর আর জীবনের শেষ, সে দুটি এখানে পাশাপাশি বসে আছে একই বর্ণনায়।"
+          },
+          {
+            "en": "A fourth reading is Paradise. At-Tabari relays Ibn 'Abbas through 'Ikrima: to your source in Paradise; and Abu Sa'id al-Khudri: his ma'ad is his Hereafter, Paradise. Abu Malik said: He will return you to Paradise, then ask you about the Qur'an, and Ibn Kathir has nearly the same words from Abu Salih from Ibn 'Abbas. At-Tabari also gives it from Abu Salih, and from 'Ikrima and Mujahid together. Al-Qurtubi lists Mujahid, Abu Malik, Abu Salih, Abu Sa'id al-Khudri and Ibn 'Abbas for it.",
+            "bn": "চতুর্থ পাঠ জান্নাত। তাবারী ইকরিমার সূত্রে ইবন আব্বাসের কথা আনেন: জান্নাতে তোমার আসল উৎসের দিকে। আবু সাঈদ খুদরী (রাঃ) বলেছেন: তাঁর মাআদ তাঁর আখিরাত, অর্থাৎ জান্নাত। আবু মালিক বলেছেন: তিনি তোমাকে জান্নাতে ফিরিয়ে নেবেন, তারপর কুরআন সম্পর্কে তোমাকে জিজ্ঞেস করবেন। ইবন কাসীর প্রায় একই কথা আনেন আবু সালিহের সূত্রে ইবন আব্বাস থেকে। তাবারী এটি আবু সালিহ থেকেও আনেন, আর ইকরিমা ও মুজাহিদ থেকে একসঙ্গে। কুরতুবী এ মতের পক্ষে নাম নেন মুজাহিদ, আবু মালিক, আবু সালিহ, আবু সাঈদ খুদরী ও ইবন আব্বাসের।"
+          },
+          {
+            "en": "How is someone returned to a place he has not yet lived in? At-Tabari raises the question and answers it two ways, and al-Qurtubi gives the same pair. His father Adam (AS) was sent out of the Garden, so his children are as if sent out with him, and whoever enters it is as one brought back. Or the Prophet ﷺ entered it on the night of the Isra', as at-Tabari says reports relate, and was then returned to earth, so he will go back to the place he came out from.",
+            "bn": "যে জায়গায় কেউ এখনো বাস করেনি, সেখানে তাকে ফিরিয়ে নেওয়ার কথা আসে কীভাবে? তাবারী নিজেই প্রশ্নটা তোলেন, আর দুটি উত্তর দেন। কুরতুবীও একই দুটি কারণ বলেন। প্রথম কারণ, তাঁর পিতা আদম (আঃ)-কে জান্নাত থেকে বের করা হয়েছিল, ফলে তাঁর সন্তানেরাও যেন বেরিয়ে এসেছে। তাদের যে-ই সেখানে প্রবেশ করে, সে যেন ফিরে যায়। দ্বিতীয় কারণ, নবী ﷺ ইসরার রাতে জান্নাতে প্রবেশ করেছিলেন, তাবারী বলেন তাঁর থেকে এমন বর্ণনা এসেছে। তারপর তাঁকে পৃথিবীতে ফিরিয়ে আনা হয়। তাই যেখান থেকে তিনি বেরিয়ে এসেছিলেন, সেখানেই আবার যাবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joining the Readings Together",
+          "bn": "পাঠগুলোর মেলবন্ধন"
+        },
+        "p": [
+          {
+            "en": "Look at the names and the camps blur. Ibn 'Abbas is reported for Makka, for death, for the Resurrection and for Paradise. Mujahid is cited for his birthplace, for the Day of Resurrection and for Paradise. Abu Malik and Abu Salih stand on Ibn Kathir's Resurrection list and on at-Tabari's Paradise list. The same people heard more than one destination in the word. Qatada, in Ibn Kathir, remarks that this verse was among what Ibn 'Abbas used to keep to himself.",
+            "bn": "নামগুলোর দিকে তাকালে দলের সীমারেখা ঝাপসা হয়ে যায়। ইবন আব্বাসের নামে বর্ণনা আছে মক্কার, মৃত্যুর, কিয়ামতের, জান্নাতেরও। মুজাহিদের নাম আসে জন্মস্থানের পক্ষে, কিয়ামতের পক্ষে, জান্নাতের পক্ষেও। আবু মালিক ও আবু সালিহ ইবন কাসীরের কিয়ামতের তালিকাতেও আছেন, তাবারীর জান্নাতের তালিকাতেও। একই মানুষেরা শব্দটির মধ্যে একটির বেশি গন্তব্য শুনেছেন। ইবন কাসীরের বর্ণনায় কাতাদা মন্তব্য করেন, এ আয়াত ছিল সেসব বিষয়ের একটি, যা ইবন আব্বাস নিজের কাছে চেপে রাখতেন।"
+          },
+          {
+            "en": "Ibn Kathir joins the readings through Ibn 'Abbas himself, who at times explained the return as Makka, meaning the Conquest, which for him signalled that the Prophet's ﷺ end was near. Al-Bukhari records the scene: 'Umar asked the elders of Badr about Surat an-Nasr, 110:1 to 110:3, and Ibn 'Abbas said it was the sign of the death of Allah's Messenger ﷺ, of which Allah had informed him. 'Umar said: \"I do not know anything about it other than what you have said.\" (Sahih al-Bukhari 4970).",
+            "bn": "ইবন কাসীর পাঠগুলো মেলান ইবন আব্বাসের মাধ্যমেই। ইবন আব্বাস কখনো ফেরাকে ব্যাখ্যা করতেন মক্কা দিয়ে, অর্থাৎ মক্কা বিজয়। আর তাঁর কাছে সে বিজয় ছিল এই ইঙ্গিত যে নবী ﷺ-এর বিদায় ঘনিয়ে এসেছে। বুখারী দৃশ্যটি বর্ণনা করেছেন। উমর (রাঃ) বদরী প্রবীণদের কাছে সূরা নাসর (১১০:১ থেকে ১১০:৩) সম্পর্কে জানতে চাইলেন। ইবন আব্বাস বললেন, এ হল আল্লাহর রাসূল ﷺ-এর মৃত্যুর আলামত, যা আল্লাহ তাঁকে জানিয়ে দিয়েছেন। উমর (রাঃ) বললেন: \"তুমি যা বললে, এর বাইরে আমি এ সম্পর্কে কিছু জানি না।\" (আমাদের অনুবাদ) (সহীহ বুখারী ৪৯৭০)।"
+          },
+          {
+            "en": "Hence, Ibn Kathir says, Ibn 'Abbas read it at other times as death, as the Day of Resurrection after death, and as Paradise, his reward and destination for conveying Allah's message to jinn and humankind. At-Tabari takes another road. He prefers: He will return you to your 'ada, your accustomed lot, whether death or where you were born, taking ma'ad here from 'ada, custom, not from 'awd, coming back. Only if radd is read as your destination does it mean return, and then it is Makka opened to you, or Paradise. Neither reconciliation cancels the other.",
+            "bn": "তাই ইবন কাসীর বলেন, ইবন আব্বাস অন্য সময়ে একে পড়েছেন মৃত্যু হিসেবে, মৃত্যুর পরের কিয়ামত হিসেবে, আর জান্নাত হিসেবে। জিন ও মানুষের কাছে আল্লাহর বার্তা পৌঁছে দেওয়ার পুরস্কার ও শেষ ঠিকানা সেই জান্নাত। তাবারী হাঁটেন অন্য পথে। তাঁর পছন্দের ব্যাখ্যা: তিনি তোমাকে ফিরিয়ে নেবেন তোমার 'আদা'-র দিকে, অর্থাৎ তোমার জন্য যা চিরাচরিত নিয়ম। সেটা মৃত্যু, অথবা যেখানে জন্মেছ সেই জায়গা। এখানে মাআদ এসেছে আদা (অভ্যাস) থেকে, আওদ (ফিরে আসা) থেকে নয়। শুধু 'রাদ্দ'-কে যদি গন্তব্য অর্থে পড়া হয়, তবেই শব্দটি ফেরা বোঝায়। তখন তা হবে তোমার জন্য বিজিত মক্কা, অথবা জান্নাত। এ দুটি সমন্বয়ের কোনোটিই অন্যটিকে বাতিল করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Musa Had Spoken",
+          "bn": "মূসা (আঃ)-এর মুখে আগেই শোনা কথা"
+        },
+        "p": [
+          {
+            "en": "The second half turns from promise to dispute: qul rabbi a'lamu man ja'a bil-huda wa man huwa fi dalalin mubin. Al-Qurtubi and al-Baghawi make it the reply to the disbelievers of Makka, who had called him astray; al-Baghawi names the parties, the Prophet ﷺ and the idolaters, and says Allah knows both. At-Tabari adds: of us and of you, and reads mubin as plain to the thinker who reflects. As-Sa'di: once guidance is made clear, no room is left for argument, only requital from the Knower of the unseen and the seen.",
+            "bn": "আয়াতের দ্বিতীয় ভাগ প্রতিশ্রুতি থেকে বিবাদের দিকে মোড় নেয়: কুল রাব্বী আ'লামু মান জাআ বিলহুদা ওয়া মান হুয়া ফী দালালিম মুবীন। কুরতুবী ও বাগাভী একে মক্কার কাফিরদের জবাব হিসেবে দেখেন, যারা তাঁকে পথভ্রষ্ট বলেছিল। বাগাভী দুই পক্ষের নামও বলেন, নবী ﷺ আর মুশরিকরা, আর বলেন, আল্লাহ দুই দলকেই জানেন। তাবারী যোগ করেন: আমাদের মধ্যে ও তোমাদের মধ্যে। তাঁর মতে মুবীন মানে, যে চিন্তাশীল ভেবে দেখে, তার কাছে তা স্পষ্ট। সা'দী বলেন, হিদায়াত স্পষ্ট করে দেওয়ার পর তর্কের আর জায়গা থাকে না। বাকি থাকে শুধু প্রতিদান, যা দেবেন গায়েব ও প্রকাশ্য সব কিছুর জ্ঞানী।"
+          },
+          {
+            "en": "Ibn Kathir's gloss uses words the surah has already used: you will come to know whose the final home will be. In 28:37 Musa (AS) says: My Lord knows best who has come with guidance from Him and whose will be the final home. The surah that told his story ends with the Prophet ﷺ told to say nearly the same, and neither sentence names a party. The verse answered the Makkan deniers of its time. It licenses no one to brand any living person or community as those in clear error.",
+            "bn": "ইবন কাসীরের ব্যাখ্যায় এমন কথা আসে, যা এ সূরা আগেই বলেছে: তোমরা জানতে পারবে শেষ ঘর কার হবে। ২৮:৩৭ আয়াতে মূসা (আঃ) বলেন: আমার রব ভালো জানেন কে তাঁর কাছ থেকে হিদায়াত নিয়ে এসেছে, আর শেষ ঘর কার হবে। যে সূরা তাঁর কাহিনি শুনিয়েছে, তার শেষে নবী ﷺ-কে প্রায় একই কথা বলতে বলা হয়েছে। কোনো বাক্যেই কোনো পক্ষের নাম নেওয়া হয়নি। আয়াতটি জবাব দিয়েছিল সে সময়ের মক্কার অস্বীকারকারীদের। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়কে সুস্পষ্ট গোমরাহিতে আছে বলে দাগিয়ে দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "28:88": {
     "sections": [
       {
