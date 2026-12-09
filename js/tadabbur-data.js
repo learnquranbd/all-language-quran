@@ -47993,6 +47993,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you carry a trust from Allah that people may misjudge, carry it with dignity and patience, and leave its vindication to Him in His own time.",
     "lessonBn": "আল্লাহর দেওয়া এমন আমানত যদি বইতে হয় যা নিয়ে লোকে ভুল বুঝতে পারে, তবে মর্যাদা আর সবরের সঙ্গে তা বয়ে নিন, আর তার সাফাইয়ের ভার তাঁর নির্ধারিত সময়ে তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "19:83": {
+    "reflectionEn": "Azz comes from a root Arabic uses for a pot coming to the boil: a steady rumble from below that keeps everything inside it moving. The verse uses it for what the devils do to those who disbelieve. They push, and push again, and never let the heart settle. No chains are needed. They keep showing the gain and hiding the cost, until the wrong thing feels urgent and fair, and the right thing looks ugly. Elsewhere the Qur'an says such a voice has no authority over those who believe and rely on their Lord. So the question turns inward. What keeps hurrying me lately, and toward what? Is the pressure I feel coming from my Lord's call, or from something simmering underneath?",
+    "reflectionBn": "আয্য শব্দের মূল জড়িয়ে আছে হাঁড়ি ফুটে ওঠার সঙ্গে। নিচ থেকে একটানা গুমগুম শব্দ ওঠে, ভেতরের সবকিছু নড়তে থাকে। কাফিরদের সঙ্গে শয়তানরা কী করে, আয়াতটি সেটা বোঝাতে এই শব্দই বেছে নিয়েছে। তারা ঠেলে, আবার ঠেলে, অন্তরকে একটু থিতু হতে দেয় না। শিকল লাগে না। লাভটা বারবার চোখের সামনে তুলে ধরে, ক্ষতিটা আড়ালে রাখে। শেষে অন্যায় কাজটা মনে হয় জরুরি আর সুন্দর, আর সঠিক কাজটা দেখায় কুৎসিত। কুরআন অন্য জায়গায় বলে দিয়েছে, যারা ঈমান আনে আর রবের উপর ভরসা করে, তাদের উপর এই কণ্ঠের কোনো ক্ষমতা নেই। তাই প্রশ্নটা ফিরে আসে নিজের দিকে। ইদানীং কোন জিনিস আমাকে তাড়া দিচ্ছে, আর কোন দিকে? ভেতরে যে চাপ টের পাই, তা কি রবের ডাক, নাকি নিচে ফুটতে থাকা অন্য কিছু?",
+    "pointsEn": [
+      "Which pressure in my life feels urgent every time, yet never leaves me better when I give in to it?",
+      "When something wrong starts to look attractive, do I stop and ask what it is hiding from me?",
+      "Whom or what have I been leaning on for strength, and does that allegiance leave me guarded or exposed?",
+      "When did I last turn to Allah for refuge from the voice that hurries me, instead of arguing with it alone?",
+      "Do I spend more time deciding who else is being driven than noticing what is driving me?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কোন চাপটা প্রতিবারই জরুরি মনে হয়, অথচ তার কাছে হার মানার পর কখনো ভালো থাকি না?",
+      "অন্যায় কোনো কিছু যখন আকর্ষণীয় লাগতে শুরু করে, আমি কি থেমে জিজ্ঞেস করি, এটা আমার কাছ থেকে কী লুকাচ্ছে?",
+      "শক্তির জন্য আমি কার উপর বা কিসের উপর ভর দিয়ে চলেছি? সেই সম্পর্ক আমাকে সুরক্ষিত রাখে, নাকি খোলা ফেলে রাখে?",
+      "যে কণ্ঠ আমাকে তাড়া দেয়, তার সঙ্গে একা তর্ক না করে শেষ কবে আল্লাহর কাছে আশ্রয় চেয়েছি?",
+      "অন্য কাকে কিসে চালাচ্ছে, তা নিয়ে ভাবতে যত সময় দিই, আমাকে কিসে চালাচ্ছে তা খেয়াল করতে কি তার চেয়ে বেশি সময় দিই?"
+    ],
+    "lessonEn": "Notice the pressure that hurries you toward wrong by showing its gain and hiding its cost, and hold fast to Allah, relying on Him, where that voice has no authority.",
+    "lessonBn": "যে চাপ লাভ দেখিয়ে আর ক্ষতি লুকিয়ে আপনাকে অন্যায়ের দিকে তাড়া দেয়, তাকে চিনে রাখুন। আল্লাহকে আঁকড়ে ধরুন, তাঁর উপর ভরসা রাখুন। সেখানে ওই কণ্ঠের কোনো ক্ষমতা নেই।"
   }
 };
 

@@ -6003,6 +6003,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Put to the Prophet",
+          "bn": "নবী ﷺ-কে করা এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verses before this verse deal with gods taken besides Allah for the sake of honour, and 19:82 has already said those gods will deny the worship and stand against their worshippers. Then come nine Arabic words: a-lam tara anna arsalna sh-shayatina 'ala l-kafirina ta'uzzuhum azza. Have you not seen that We sent the devils upon the disbelievers, pushing them on with a push? Straight after it, 19:84 tells the Prophet not to hasten against them, since Allah only counts out a count for them. That verse is for its own place.",
+            "bn": "এর আগের আয়াতগুলোতে কথা চলছিল সেই উপাস্যদের নিয়ে, যাদের লোকেরা সম্মান পাওয়ার আশায় আল্লাহকে বাদ দিয়ে গ্রহণ করেছিল। ১৯:৮২ জানিয়ে দিয়েছে, ওরা সেই ইবাদত অস্বীকার করবে আর উপাসকদের বিরুদ্ধেই দাঁড়াবে। তারপর আসে আরবি নয়টি শব্দ: আলাম তারা আন্না আরসালনাশ শায়াতীনা আলাল কাফিরীনা তাউযযুহুম আয্যা। তুমি কি দেখোনি, আমি কাফিরদের উপর শয়তানদের পাঠিয়েছি, তারা ওদের ঠেলে নিয়ে চলে প্রবল ঠেলায়? ঠিক পরেই ১৯:৮৪ নবী ﷺ-কে বলে, ওদের ব্যাপারে তাড়াহুড়ো কোরো না, আমি তো ওদের জন্য গুনে গুনে হিসাব রাখছি। সে আয়াতের আলোচনা তার নিজের জায়গায়।"
+          },
+          {
+            "en": "At-Tabari opens by naming who is spoken to: Allah says to His Prophet Muhammad ﷺ, have you not seen, O Muhammad, that We sent the devils upon the people of disbelief in Allah. Al-Muyassar keeps the same address, O Messenger, and the same question form. The grammar of the verse is worth a glance. The verb ta'uzzu is followed by its own verbal noun, azza, and almost every gloss reported below repeats that doubling: ighra'an, iz'ajan, ishla'an, ighwa'an. The commentators echo the shape of the verse even while explaining it.",
+            "bn": "তাবারী শুরুতেই বলে দেন কাকে সম্বোধন করা হচ্ছে। আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন: হে মুহাম্মাদ, তুমি কি দেখোনি, আমি আল্লাহর প্রতি কুফরকারীদের উপর শয়তানদের পাঠিয়েছি? মুয়াসসারও একই সম্বোধন রাখে, হে রাসূল, আর প্রশ্নের ধাঁচটাও রাখে। আয়াতের ব্যাকরণে একবার চোখ রাখা ভালো। তাউযযু ক্রিয়ার পরেই এসেছে তার নিজের মাসদার, আয্যা। নিচে যত ব্যাখ্যা আসবে, প্রায় সবগুলো এই দ্বিত্ব ধরে রেখেছে: ইগরাআন, ইযআজান, ইশলাআন, ইগওয়াআন। ব্যাখ্যা দিতে গিয়েও তাফসীরকারেরা আয়াতের গড়নটা ফিরিয়ে আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent, Loosed, or Assigned",
+          "bn": "পাঠানো, ছেড়ে দেওয়া, না জুড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What does arsalna, We sent, mean when the devils are what is sent? The commentators give three answers. Al-Qurtubi's own gloss is sallatnahum 'alayhim bi-l-ighwa': We gave them power over them through temptation. He ties it to the moment Allah said to Iblis, incite whomever of them you can with your voice (17:64). Al-Baghawi gives the same gloss and the same verse. Al-Muyassar also says sallatna, We gave power, and states the purpose: to lead them astray and push them from obedience to disobedience.",
+            "bn": "শয়তানদের পাঠানো হয়েছে, আরসালনা, এর মানে কী? তাফসীরকারেরা তিনটি উত্তর দেন। কুরতুবীর নিজের ব্যাখ্যা: সাল্লাতনাহুম আলাইহিম বিল ইগওয়া, অর্থাৎ বিপথে টানার মাধ্যমে আমি ওদের উপর তাদের ক্ষমতা দিয়েছি। তিনি একে জুড়ে দেন সেই মুহূর্তের সঙ্গে, যখন আল্লাহ ইবলীসকে বলেছিলেন, ওদের মধ্যে যাকে পারো তোমার আওয়াজ দিয়ে উসকে দাও (১৭:৬৪)। বাগাভীও একই ব্যাখ্যা দেন, একই আয়াত টানেন। মুয়াসসারও বলে সাল্লাতনা, ক্ষমতা দিয়েছি, আর উদ্দেশ্যটাও জানায়: ওদের বিপথে নেওয়া, আনুগত্য থেকে নাফরমানির দিকে ঠেলে দেওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi then reports a second reading under the words it is said: arsalna means khallayna, We let them be, as one says arsaltu l-ba'ir, I let the camel go loose. On this reading, he explains, We left the devils and the disbelievers together and did not guard the disbelievers from accepting what the devils offered. The weight moves from a commission to a withdrawal. On this reading nothing new is unleashed. A protection is simply not given, and the two parties are left to each other.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে দ্বিতীয় একটি পাঠ আনেন। আরসালনা মানে খাল্লাইনা, আমি ছেড়ে দিয়েছি, যেমন আরবরা বলে আরসালতুল বাঈর, উটটা ছেড়ে দিলাম। তাঁর ব্যাখ্যায় এর অর্থ দাঁড়ায়: আমি শয়তানদের আর কাফিরদের একসঙ্গে ছেড়ে রেখেছি, আর শয়তানদের কথা মেনে নেওয়া থেকে কাফিরদের রক্ষা করিনি। এখানে জোরটা সরে যায় দায়িত্ব দিয়ে পাঠানো থেকে হাত গুটিয়ে নেওয়ার দিকে। এ পাঠে নতুন কিছু লেলিয়ে দেওয়া হয়নি। সুরক্ষাটা শুধু দেওয়া হয়নি, আর দুই পক্ষকে একে অপরের হাতে ছেড়ে রাখা হয়েছে।"
+          },
+          {
+            "en": "The third word is az-Zajjaj's, which al-Qurtubi records in one line: qayyadna, We assigned. Ibn Zayd, as both at-Tabari and Ibn Kathir report, met this verse by reciting another: whoever turns blind from the remembrance of the Most Merciful, We assign to him a devil, and he becomes his companion (43:36). As-Sa'di uses two of the words together, sallatahum and qayyadahum, He gave them power and assigned them. Al-Qurtubi sets the three readings side by side without arguing between them.",
+            "bn": "তৃতীয় শব্দটি যাজ্জাজের, কুরতুবী এক লাইনে তা উল্লেখ করেন: কাইয়াদনা, আমি নির্ধারণ করে জুড়ে দিয়েছি। তাবারী ও ইবন কাসীর দুজনেই জানান, ইবন যায়দ এ আয়াতের জবাবে আরেকটি আয়াত পড়েছিলেন: যে দয়াময়ের যিকির থেকে চোখ ফিরিয়ে নেয়, আমি তার জন্য একটা শয়তান জুড়ে দিই, তারপর সে-ই হয় তার সঙ্গী (৪৩:৩৬)। সা'দী দুটো শব্দ একসঙ্গে ব্যবহার করেন: সাল্লাতাহুম আর কাইয়াদাহুম, ক্ষমতা দিয়েছেন আর জুড়ে দিয়েছেন। কুরতুবী তিনটি পাঠ পাশাপাশি রাখেন, কোনোটির পক্ষে যুক্তি দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Authority Won Through Allegiance",
+          "bn": "বন্ধুত্বের পথে আসা কর্তৃত্ব"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as a punishment, and he names its cause. The disbelievers did not seek protection in Allah or hold fast to His rope; they associated partners with Him and took His enemies, the devils, as allies. So He gave the devils power over them and assigned them to them. The devils then push them toward sins and drive them toward disbelief. They whisper to them and suggest to them, make falsehood look fair to them, and make the truth look ugly.",
+            "bn": "সা'দী আয়াতটিকে পড়েন শাস্তি হিসেবে, আর কারণটাও বলে দেন। কাফিররা আল্লাহর কাছে আশ্রয় চায়নি, তাঁর রশি আঁকড়ে ধরেনি। উল্টো তাঁর সঙ্গে শরীক করেছে, আর তাঁর শত্রু শয়তানদের বন্ধু বানিয়েছে। তাই তিনি শয়তানদের ওদের উপর ক্ষমতা দিয়েছেন, ওদের পেছনে জুড়ে দিয়েছেন। এরপর শয়তানরা ওদের গুনাহের দিকে ঠেলে, কুফরের দিকে তাড়া দেয়। কানে কানে ওয়াসওয়াসা দেয়, মনে কথা ঢেলে দেয়। বাতিলকে সাজিয়ে সুন্দর করে দেখায়, আর হককে দেখায় কুৎসিত করে।"
+          },
+          {
+            "en": "Then, as-Sa'di continues, love of falsehood enters the heart and soaks into it. The man strives for falsehood the way someone in the right strives for his right: he backs it with all his effort, fights for it, and contends with the people of truth on falsehood's behalf. All this is a recompense for the allegiance he chose, taking his enemy for an ally. Had he believed in Allah and relied on Him, it would have had no authority over him, and as-Sa'di closes with 16:99 and 16:100.",
+            "bn": "সা'দী আরও বলেন, এরপর বাতিলের ভালোবাসা অন্তরে ঢোকে, ভিজিয়ে দেয় পুরোটা। লোকটি তখন বাতিলের জন্য খাটে ঠিক সেভাবে, যেভাবে হকদার খাটে নিজের হকের জন্য। সর্বশক্তি দিয়ে তার পক্ষ নেয়, তার হয়ে লড়ে, বাতিলের পথে হকপন্থীদের সঙ্গে বিবাদে নামে। এ সবই তার বেছে নেওয়া বন্ধুত্বের প্রতিদান: সে নিজের শত্রুকে বন্ধু বানিয়েছে। সে যদি আল্লাহর উপর ঈমান আনত, তাঁর উপর ভরসা করত, তবে তার উপর শয়তানের কোনো কর্তৃত্ব থাকত না। সা'দী শেষ করেন ১৬:৯৯ ও ১৬:১০০ দিয়ে।"
+          },
+          {
+            "en": "Those two verses draw the line he means: it has no authority over those who believe and rely on their Lord; its authority is only over those who take it as an ally and those who associate partners with Him. In as-Sa'di's reading, then, the grip the devils have comes after a choice and answers it. That is as far as the commentators take it here. They do not use this verse to open the wider question of decree, and this article does not open it either.",
+            "bn": "এই দুই আয়াত সেই সীমারেখা টেনে দেয়, যার কথা তিনি বলছেন: যারা ঈমান আনে আর নিজেদের রবের উপর ভরসা রাখে, তাদের উপর তার কোনো কর্তৃত্ব নেই। তার কর্তৃত্ব কেবল তাদের উপর, যারা তাকে বন্ধু বানায়, আর যারা আল্লাহর সঙ্গে শরীক করে। সা'দীর পাঠে তাই শয়তানের এই দখল আসে একটা বাছাইয়ের পরে, সেই বাছাইয়ের জবাব হয়ে। এখানে তাফসীরকারেরা এর বেশি এগোন না। তাকদীরের বড় প্রশ্নটা খোলার জন্য তাঁরা এ আয়াত ব্যবহার করেন না, এ লেখাও সেটা খুলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sound of a Boiling Pot",
+          "bn": "ফুটন্ত হাঁড়ির শব্দ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari stops on the word itself. The Arabs say azaztu fulanan bi-kadha, he writes, when you have urged someone on to a thing: a'uzzuhu azzan wa azizan. They also say, I heard the aziz of the pot, which is the sound of its boiling over the fire. Al-Qurtubi gives the root in a phrase: its origin is movement and boiling. He adds the verb i'tazzat al-qidr, the pot's boiling grew fierce, and defines al-azz as stirring up and spurring on, tahyij and ighra'.",
+            "bn": "তাবারী শব্দটার কাছে এসে থামেন। তিনি লেখেন, কাউকে কোনো কিছুর দিকে উসকে দিলে আরবরা বলে আযাযতু ফুলানান বিকাযা: আউযযুহু আয্যান ওয়া আযীযান। আবার বলে, হাঁড়ির আযীয শুনলাম, মানে আগুনের উপর হাঁড়ি ফোটার শব্দ। কুরতুবী শব্দমূলটা এক কথায় বলে দেন: এর মূলে আছে নড়াচড়া আর ফুটে ওঠা। সঙ্গে যোগ করেন ক্রিয়াটি, ইতাযযাতিল কিদর, হাঁড়ির ফোটা তীব্র হয়ে উঠল। আর আল-আয্য-এর সংজ্ঞা দেন তাহয়ীজ ও ইগরা দিয়ে, অর্থাৎ উত্তেজিত করা আর উসকে দেওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi also quotes al-Jawhari for a further sense: al-azz is mixing, and azaztu sh-shay' means I pressed its parts together. Al-Baghawi pairs the word with its near twin. Al-azz and al-hazz, he says, both mean tahrik, setting in motion, so the devils move the disbelievers and urge them on toward sins. The commentators leave the image there, and it is enough. Behind the verb stands a pot over a flame, its contents never allowed to rest, its sound heard from outside.",
+            "bn": "কুরতুবী জাওহারী থেকে আরেকটা অর্থও উদ্ধৃত করেন: আল-আয্য মানে মিশিয়ে ফেলা। আযাযতুশ শাই মানে জিনিসটার এক অংশকে আরেক অংশের সঙ্গে চেপে জুড়ে দিলাম। বাগাভী শব্দটার কাছাকাছি এক জোড়া শব্দ পাশে রাখেন। তিনি বলেন, আল-আয্য আর আল-হায্য দুটোরই মানে তাহরীক, নাড়িয়ে দেওয়া। অর্থাৎ শয়তানরা কাফিরদের নাড়া দেয়, গুনাহের দিকে তাড়া দেয়। তাফসীরকারেরা ছবিটা এখানেই রেখে দেন, আর এটুকুই যথেষ্ট। ক্রিয়াটির পেছনে দাঁড়িয়ে আছে আগুনের উপর বসানো এক হাঁড়ি। ভেতরের কিছু থিতু হতে পারে না, আর বাইরে থেকে তার শব্দ শোনা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Glosses, One Push",
+          "bn": "অনেক ব্যাখ্যা, একই ঠেলা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss comes first: the devils move them by tempting and misleading, drive them to acts of disobedience to Allah, and spur them toward those acts until they commit them. The people of interpretation, he says, said the same. His first witness is Ibn 'Abbas through 'Ali ibn Abi Talha: tughrihim ighra'an, they spur them on. Ibn Kathir gives that same chain as tughwihim ighwa'an, they lead them astray, and the abridged English follows him. One chain, two wordings; each belongs to the book that carries it.",
+            "bn": "প্রথমে তাবারীর নিজের ব্যাখ্যা: শয়তানরা বিপথে টেনে আর পথ ভুলিয়ে ওদের নাড়া দেয়, আল্লাহর নাফরমানির দিকে তাড়িয়ে নেয়, আর সেসব কাজে উসকাতে থাকে যতক্ষণ না ওরা তা করে ফেলে। তিনি বলেন, ব্যাখ্যাকারেরাও এ কথাই বলেছেন। তাঁর প্রথম সাক্ষী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ): তুগরীহিম ইগরাআন, ওদের উসকে দেয়। ইবন কাসীর ঠিক এই সূত্রেই শব্দটা আনেন তুগওয়ীহিম ইগওয়াআন, ওদের বিপথে নেয়, আর সংক্ষিপ্ত ইংরেজি সংস্করণ তাঁকেই অনুসরণ করে। সূত্র একটিই, শব্দ দুটি আলাদা। যে কিতাবে যেটা আছে, সেটা সেই কিতাবের নামেই থাকবে।"
+          },
+          {
+            "en": "Ibn Jurayj's report from Ibn 'Abbas, in at-Tabari, is the most vivid: a spurring into shirk, go on, go on in this matter, until they land them in the Fire; go on in error, go on. Al-Qurtubi carries two glosses from Ibn 'Abbas, one through ath-Tha'labi, they rattle them out of obedience into disobedience, and one through al-Mawardi with the same go on, go on, and remarks that the meaning is one. Ibn Kathir adds al-'Awfi's report from him: they incite them against Muhammad and his Companions.",
+            "bn": "তাবারীতে ইবন জুরাইজ ইবন আব্বাস (রাঃ) থেকে যে বর্ণনা আনেন, সেটাই সবচেয়ে জীবন্ত: শিরকের দিকে উসকানি। চলো, চলো এই কাজে, যতক্ষণ না ওদের আগুনে ফেলে দেয়। গোমরাহিতে চলো, চলতে থাকো। কুরতুবী ইবন আব্বাস (রাঃ) থেকে দুটি ব্যাখ্যা আনেন। একটি সা'লাবীর সূত্রে: ওদের ঝাঁকিয়ে আনুগত্য থেকে নাফরমানিতে নিয়ে যায়। আরেকটি মাওয়ারদীর সূত্রে, সেই একই 'চলো, চলো' কথাসহ। তারপর তিনি মন্তব্য করেন, অর্থ একটাই। ইবন কাসীর যোগ করেন আওফীর সূত্রে তাঁর আরেকটি কথা: ওরা তাদের মুহাম্মাদ ﷺ ও তাঁর সাহাবীদের বিরুদ্ধে উসকে দেয়।"
+          },
+          {
+            "en": "The Successors vary the verb. Mujahid, in Ibn Kathir and al-Qurtubi: tushlihim ishla'an, they set them on. Ibn Zayd, in at-Tabari, uses the same verb, they set them on toward acts of disobedience and spur them to it, and the text runs on: as one man eggs another on to something. Qatada, by three chains in at-Tabari: they rattle them into disobedience. In Ibn Kathir, ath-Thawri: they spur them and hurry them along; as-Suddi: they drive them to transgress. Ad-Dahhak appears twice: spurring in at-Tabari, misleading in al-Qurtubi.",
+            "bn": "তাবিঈরা ক্রিয়াটা নানাভাবে বলেছেন। ইবন কাসীর ও কুরতুবীতে মুজাহিদ: তুশলীহিম ইশলাআন, ওদের লেলিয়ে দেয়। তাবারীতে ইবন যায়দও একই ক্রিয়া ব্যবহার করেন: নাফরমানির দিকে ওদের লেলিয়ে দেয়, সেদিকে উসকায়। তারপর লেখাটা এগিয়ে যায়: যেমন একজন মানুষ আরেকজনকে কোনো কাজে উসকে দেয়। তাবারীতে তিনটি সূত্রে কাতাদা: ওদের ঝাঁকিয়ে নাফরমানিতে ঠেলে দেয়। ইবন কাসীরে সাওরী: উসকায় আর তাড়াহুড়ো করায়। সুদ্দী: সীমা ছাড়িয়ে যেতে ঠেলে দেয়। দাহহাকের কথা এসেছে দুভাবে: তাবারীতে উসকানি, কুরতুবীতে বিপথে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gain Shown, Harm Hidden",
+          "bn": "লাভ সামনে, ক্ষতি আড়ালে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sets the word among its neighbours. Hadd, fazz, azz and hazz, it says, are synonyms in Arabic, differing only in shade or degree, and all mean to urge or incite. Azz is the word that means applying strong pressure, pressing someone to do a thing. Then it gives the sense of the verse: the devils instigate the unbelievers to persist in their evil ways by presenting before their eyes the benefits, and hiding from them the wickedness, of what they do.",
+            "bn": "মাআরিফুল কুরআন শব্দটাকে তার আত্মীয় শব্দগুলোর পাশে বসায়। তার মতে আরবিতে হাদ্দ, ফায্য, আয্য আর হায্য সমার্থক, তফাত শুধু মাত্রায় আর সূক্ষ্মতায়। সবগুলোর মানে কাউকে কোনো কাজে উসকে দেওয়া, তাড়া দেওয়া। এর মধ্যে আয্য মানে জোরালো চাপ দেওয়া, কাউকে দিয়ে কিছু করিয়ে নিতে চেপে ধরা। তারপর সে আয়াতের অর্থ বলে: শয়তানরা কাফিরদের মন্দ পথে টিকে থাকতে উসকায়। কাজগুলোর লাভ ওদের চোখের সামনে তুলে ধরে, আর মন্দটা ওদের কাছ থেকে লুকিয়ে রাখে।"
+          },
+          {
+            "en": "This meets as-Sa'di's description, where the devils make falsehood look fair and truth look ugly, and al-Muyassar's, where they push from obedience to disobedience. In all three accounts the method is a matter of what is held up and what is kept out of view. So the useful question for a reader is less whether he feels pushed than what is being shown to him, and what he is not being allowed to see. A push that hides its cost does not announce itself as a push.",
+            "bn": "সা'দীর বর্ণনার সঙ্গে এটা মিলে যায়, যেখানে শয়তানরা বাতিলকে সুন্দর আর হককে কুৎসিত করে দেখায়। মুয়াসসারের সঙ্গেও মেলে, যেখানে তারা আনুগত্য থেকে নাফরমানির দিকে ঠেলে দেয়। তিনটি বর্ণনাতেই কৌশলটা হলো কী সামনে তুলে ধরা হচ্ছে আর কী আড়ালে রাখা হচ্ছে। তাই পাঠকের কাজের প্রশ্নটা এই নয় যে সে ঠেলা টের পাচ্ছে কি না। প্রশ্ন হলো, তাকে কী দেখানো হচ্ছে, আর কী দেখতে দেওয়া হচ্ছে না। যে ঠেলা নিজের দাম লুকায়, সে নিজেকে ঠেলা বলে পরিচয় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Chest Simmering in Prayer",
+          "bn": "নামাযে ফুটে ওঠা বুক"
+        },
+        "p": [
+          {
+            "en": "Right after the boiling pot, at-Tabari adds: and from this is the hadith of Mutarrif from his father, that he came to the Prophet ﷺ while he was praying, and his chest had an aziz like the aziz of a cauldron. Al-Qurtubi gives the same picture as a reported narration and adds that it was from weeping. Neither names a collection. Both bring it in for the word, to show what azz sounds like in use, and not as an explanation of the verse.",
+            "bn": "ফুটন্ত হাঁড়ির কথার ঠিক পরেই তাবারী যোগ করেন, মুতাররিফ তাঁর পিতা থেকে যে হাদীস বর্ণনা করেন, সেটাও এখান থেকে। তিনি নবী ﷺ-এর কাছে এলেন, তখন তিনি নামায পড়ছিলেন, আর তাঁর বুকের ভেতর থেকে আসছিল ডেকচির আযীযের মতো আযীয। কুরতুবীও একই ছবি আনেন বর্ণিত খবর হিসেবে, আর যোগ করেন যে তা ছিল কান্নার কারণে। দুজনের কেউই কোনো সংকলনের নাম বলেন না। দুজনেই এটা আনেন শব্দটার জন্য, ব্যবহারে আয্য কেমন শোনায় তা দেখাতে, আয়াতের ব্যাখ্যা হিসেবে নয়।"
+          },
+          {
+            "en": "The report is in an-Nasa'i's Sunan, number 1214: \"It was narrated from Mutarrif that his father said: \"I came to the Prophet (ﷺ) when he was praying, and there was a sound coming from his chest like the sound of water boiling,\" meaning, he was weeping.\" An-Nasa'i gives no grading of it. Abu Dawud (904) has it through the same narrators with a different likeness, a mill's rumbling. It is not attached to this verse, and no tafsir fetched here attaches a sound hadith to the verse's meaning.",
+            "bn": "বর্ণনাটি আছে নাসাঈর সুনানে, ১২১৪ নম্বরে: \"মুতাররিফ থেকে বর্ণিত, তাঁর পিতা বলেছেন: আমি নবী ﷺ-এর কাছে এলাম, তিনি তখন নামায পড়ছিলেন। তাঁর বুকের ভেতর থেকে ফুটন্ত পানির শব্দের মতো একটা শব্দ আসছিল,\" অর্থাৎ তিনি কাঁদছিলেন (আমাদের অনুবাদ)। নাসাঈ এর কোনো মান উল্লেখ করেননি। আবু দাউদ (৯০৪) একই বর্ণনাকারীদের সূত্রে এটা এনেছেন, তবে সেখানে উপমাটা ভিন্ন: যাঁতার ঘর্ঘর শব্দ। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। আর এখানে দেখা কোনো তাফসীর এ আয়াতের অর্থের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি।"
+          },
+          {
+            "en": "Still, the pairing the commentators make is worth holding for a moment. One root names two kinds of inner boiling. In the verse it is the devils' push on those who turned from Allah, driving them toward what harms them. In the narration it is the Prophet's chest in prayer, stirred by weeping before his Lord. The word does not decide which of the two a heart will know. What is heating it does. That question is worth carrying into one's own prayer.",
+            "bn": "তবু তাফসীরকারেরা যে জোড়াটা বেঁধে দিয়েছেন, তার সামনে একটু দাঁড়ানো যায়। একই শব্দমূল দুই রকম ভেতরের ফুটে ওঠার নাম। আয়াতে সেটা শয়তানের ঠেলা, যারা আল্লাহ থেকে মুখ ফিরিয়েছে তাদের উপর, যা ওদের ক্ষতির দিকে তাড়িয়ে নেয়। বর্ণনায় সেটা নামাযে নবী ﷺ-এর বুক, রবের সামনে কান্নায় আলোড়িত। কোন অন্তর কোনটা চিনবে, শব্দ তা ঠিক করে না। ঠিক করে, নিচে কোন আগুন জ্বলছে। প্রশ্নটা নিজের নামাযে নিয়ে যাওয়ার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Named, Nothing Licensed",
+          "bn": "কারও নাম নেই, কোনো ছাড়পত্রও নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the devils' push on the disbelievers of the Prophet's own setting, who in al-'Awfi's report were incited against him and his Companions. It names no one living, and it licenses nothing against any person or community today. No reader is entitled to point at a neighbour, a rival or a people and declare them driven by devils. The very next verse, 19:84, tells the Prophet himself not to hasten against them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু তার শব্দে আছে: নবী ﷺ-এর নিজের সময়ের কাফিরদের উপর শয়তানের ঠেলা। আওফীর বর্ণনায় সেই লোকদেরই তাঁর ও তাঁর সাহাবীদের বিরুদ্ধে উসকে দেওয়া হচ্ছিল। আয়াতে কোনো জীবিত মানুষের নাম নেই। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার ছাড়পত্রও এটা দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো জাতির দিকে আঙুল তুলে 'এদের শয়তানে চালাচ্ছে' বলার অধিকার কোনো পাঠকের নেই। ঠিক পরের আয়াত, ১৯:৮৪, স্বয়ং নবী ﷺ-কে বলে, ওদের ব্যাপারে তাড়াহুড়ো কোরো না।"
+          },
+          {
+            "en": "What the verse does hand the reader is a mirror. As-Sa'di's line runs in both directions: the devils' authority comes through the allegiance a person gives them, and it has no hold over whoever believes and relies on his Lord. Ibn Zayd's companion verse, 43:36, places the opening in turning blind from the remembrance of the Most Merciful. So the practical reading is about my own remembrance and reliance: what keeps hurrying me, what is being shown and what hidden, and to whom I turn for refuge.",
+            "bn": "আয়াতটি পাঠকের হাতে যা দেয়, তা এক আয়না। সা'দীর কথা দুদিকেই খাটে। মানুষ যে বন্ধুত্ব শয়তানকে দেয়, সেই পথেই আসে তার কর্তৃত্ব। আর যে ঈমান আনে, নিজের রবের উপর ভরসা রাখে, তার উপর সে কর্তৃত্বের কোনো জোর নেই। ইবন যায়দ যে আয়াত পাশে রেখেছেন, সেই ৪৩:৩৬ দরজা খোলার জায়গাটা দেখিয়ে দেয়: দয়াময়ের যিকির থেকে চোখ ফিরিয়ে নেওয়া। তাই কাজের পাঠটা আমার নিজের যিকির আর ভরসা নিয়ে। কোন জিনিস আমাকে তাড়া দিচ্ছে? কী দেখানো হচ্ছে, কী লুকানো হচ্ছে? আর আশ্রয়ের জন্য আমি কার কাছে ফিরি?"
+          }
+        ]
+      }
+    ]
+  },
   "19:85-86": {
     "sections": [
       {
