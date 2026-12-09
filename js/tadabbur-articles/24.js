@@ -1647,6 +1647,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "No Exception This Time",
+          "bn": "এবার কোনো ব্যতিক্রম নেই"
+        },
+        "p": [
+          {
+            "en": "After the call to pardon in 24:22, the passage turns back to those who spread the charge, and its tone hardens. Inna alladhina yarmuna: those who throw, the same verb that 24:4 used for accusers who bring no four witnesses. Ma'arif al-Qur'an, drawing on Bayan al-Qur'an, grants that on the face of it the subject seems repeated, then says there is a big difference. At the end of 24:4 and 24:5, those who repent are exempted and promised forgiveness. Here the curse is announced, in this world and the next, without any exception.",
+            "bn": "২৪:২২ আয়াতে ক্ষমার আহ্বানের পর আলোচনা আবার ফিরে আসে অপবাদ ছড়ানো লোকদের দিকে, আর সুর এবার কঠোর। ইন্নাল্লাযীনা ইয়ারমূনা: যারা ছুড়ে মারে। চারজন সাক্ষী হাজির করতে না পারা অভিযোগকারীদের বেলায় ২৪:৪ আয়াতও এই ক্রিয়াই ব্যবহার করেছে। মাআরিফুল কুরআন বায়ানুল কুরআনের সূত্রে মেনে নেয় যে বাহ্যত বিষয়টা পুনরাবৃত্তি মনে হয়। তারপর বলে, দুটোর মধ্যে বড় পার্থক্য আছে। ২৪:৪ ও ২৪:৫ আয়াতের শেষে তওবাকারীদের আলাদা করে মাগফিরাতের আশ্বাস দেওয়া হয়েছে। এখানে দুনিয়া ও আখিরাতে লানতের ঘোষণা এসেছে, কোনো ব্যতিক্রম ছাড়াই।"
+          },
+          {
+            "en": "That missing exception drives most of what the commentators say here: whom the verse means, whether repentance reaches its subjects, and what kind of curse it pronounces. The rebukes, warnings and the call to pardon around it, from 24:12 to 24:22, are treated on their own pages. This article stays with the thirteen Arabic words of 24:23. It only points ahead to 24:24, where the slanderers' own tongues, hands and feet will bear witness, and to 24:26, which declares the accused innocent of what is said.",
+            "bn": "এই না-থাকা ব্যতিক্রমটাই তাফসীরকারদের আলোচনার বেশির ভাগ চালিয়ে নেয়। আয়াত কাদের কথা বলছে, তওবা তাদের পর্যন্ত পৌঁছায় কি না, আর লানতটা কোন ধরনের, সব প্রশ্ন এখান থেকেই। আশপাশের তিরস্কার, সতর্কবাণী আর ক্ষমার আহ্বান, ২৪:১২ থেকে ২৪:২২ পর্যন্ত, আলাদা পাতায় আলোচিত হয়েছে। এ লেখা থাকবে ২৪:২৩ আয়াতের তেরোটি আরবি শব্দের সঙ্গেই। সামনের দিকে শুধু ইশারা থাকবে ২৪:২৪ আয়াতের, যেখানে অপবাদদাতাদের জিহ্বা, হাত ও পা তাদেরই বিরুদ্ধে সাক্ষ্য দেবে, আর ২৪:২৬ আয়াতের, যা অভিযুক্তদের লোকের কথা থেকে নির্দোষ ঘোষণা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chaste, Unaware, Believing",
+          "bn": "সতী, বেখবর, ঈমানদার"
+        },
+        "p": [
+          {
+            "en": "Al-muhsanat: at-Tabari glosses it as al-'afifat, the chaste, and as-Sa'di as women who keep themselves from immorality. The second word is the verse's most striking. Al-ghafilat means unaware, and at-Tabari says unaware of indecencies. Al-Baghawi explains that the doing of indecency does not enter such a woman's heart, and adds: and 'A'isha was like that. As-Sa'di and al-Muyassar say the same in their own words: these are women in whose hearts the thing has never even occurred.",
+            "bn": "আল-মুহসানাত শব্দের অর্থ তাবারী করেন আল-আফীফাত, মানে সতী নারী। সা'দী বলেন, যারা নিজেদের অশ্লীলতা থেকে দূরে রাখে। দ্বিতীয় শব্দটিই আয়াতের সবচেয়ে চোখে পড়ার মতো। আল-গাফিলাত মানে বেখবর। তাবারীর ভাষায়, অশ্লীল কাজ সম্পর্কে বেখবর। বাগাভী খুলে বলেন, এমন নারীর মনে অশ্লীল কাজ করার কথা জাগেই না। তারপর যোগ করেন: আয়েশা (রাঃ) ছিলেন এমনই। সা'দী ও মুয়াসসার নিজেদের ভাষায় একই কথা বলেন: এরা সেই নারী, যাদের মনে এমন চিন্তা কখনো উঁকিও দেয়নি।"
+          },
+          {
+            "en": "The third word, al-mu'minat, at-Tabari spells out as believing in Allah and His Messenger and in what he brought from Allah. Together the three describe someone with no guard up, because she has nothing to guard. That is what makes the charge so cruel: she is hurt by talk she does not know exists. Ibn Kathir slips a short aside in after al-ghafilat: it came out in the manner of the usual case. The phrase marks a description as reflecting how things normally are, not as a condition that would leave other women outside the verse.",
+            "bn": "তৃতীয় শব্দ আল-মু'মিনাত। তাবারী এর ব্যাখ্যা দেন: আল্লাহ, তাঁর রাসূল এবং রাসূল আল্লাহর কাছ থেকে যা এনেছেন তার প্রতি ঈমান রাখে এমন নারী। তিনটি শব্দ মিলে এমন একজনের ছবি আঁকে, যার কোনো পাহারা নেই, কারণ পাহারা দেওয়ার মতো কিছু তার নেই। অপবাদটা এ কারণেই এত নিষ্ঠুর। যে কথার অস্তিত্বই সে জানে না, তা-ই তাকে আঘাত করে। ইবন কাসীর আল-গাফিলাত শব্দের পরে ছোট একটি মন্তব্য জুড়ে দেন: কথাটি এসেছে সাধারণ অবস্থার ধরনে। এ কথার মানে, বিশেষণটি সাধারণত যা হয় তার বিবরণ, কোনো শর্ত নয় যে এর বাইরের নারীরা আয়াতের আওতা থেকে বাদ পড়বে।"
+          },
+          {
+            "en": "Al-Qurtubi widens the protection in the other direction. The verse names women, but he records that the scholars agree the ruling for chaste men in a charge of slander is the same as for chaste women, by analogy and inference. An-Nahhas, whom he quotes, reads the grammar itself as covering both: the implied phrase is the chaste souls, so male and female enter it, and the masculine of those who throw likewise takes in accusers of either sex.",
+            "bn": "কুরতুবী সুরক্ষাটাকে অন্য দিকেও ছড়িয়ে দেন। আয়াতে নারীদের কথা এসেছে, কিন্তু তিনি লেখেন, আলেমগণ একমত যে অপবাদের বিধানে সতী পুরুষদের হুকুমও সতী নারীদের মতোই। এটা কিয়াস ও দলিল থেকে নেওয়া। তিনি নাহহাসের মতও উদ্ধৃত করেন, যিনি ব্যাকরণের ভেতরেই দুই লিঙ্গকে খুঁজে পান। তাঁর মতে এখানে উহ্য শব্দটি হলো 'সতী প্রাণসমূহ', ফলে নারী-পুরুষ দুজনই এর ভেতরে পড়ে। 'যারা ছুড়ে মারে' কথাটির পুংলিঙ্গও একইভাবে দুই লিঙ্গের অভিযোগকারীকেই ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Far in Both Worlds",
+          "bn": "দুই জগতেই দূরে ঠেলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Lu'inu: they are cursed. At-Tabari explains it as being put far from the mercy of Allah in this world and the Hereafter, and he places the great punishment in the Hereafter: the punishment of Jahannam. Al-Baghawi divides the two halves by time: in this world they are punished with the prescribed penalties, and in the Hereafter with the Fire. As-Sa'di notes that a curse falls only for a major sin, and that the verse stresses its continuing upon them in both abodes. The great punishment comes on top of the curse: He has put them far from His mercy and brought His severe retribution down on them.",
+            "bn": "লুইনূ: তারা অভিশপ্ত। তাবারী এর ব্যাখ্যা দেন, দুনিয়া ও আখিরাতে আল্লাহর রহমত থেকে দূরে সরিয়ে দেওয়া। আর গুরুতর শাস্তিকে তিনি রাখেন আখিরাতে: জাহান্নামের আযাব। বাগাভী দুই অংশকে সময় দিয়ে ভাগ করেন। দুনিয়াতে তাদের শাস্তি নির্ধারিত দণ্ডে, আখিরাতে আগুনে। সা'দী লক্ষ করেন, লানত কেবল কবীরা গুনাহর উপরেই আসে, আর আয়াতটি জোর দিয়ে বলছে যে দুই জগতেই তা তাদের উপর লেগে থাকবে। গুরুতর শাস্তি আসে লানতের উপর বাড়তি হিসেবে। তিনি তাদের রহমত থেকে দূরে সরিয়েছেন, তারপর তাদের উপর নামিয়েছেন তাঁর কঠিন প্রতিশোধ।"
+          },
+          {
+            "en": "Al-Qurtubi asks what a curse can mean for a believer who slanders. If the verse means believing accusers, he reports the scholars as saying, the curse is a distancing: the prescribed penalty, the believers' wariness of them and their keeping away, the loss of standing as upright witnesses, and the loss of good mention on believers' tongues. On the view that the verse concerns 'A'isha alone, he adds, these hardships fall on 'Abd Allah ibn Ubayy and those like him. Ibn Kathir sets the phrase beside 33:57, where those who harm Allah and His Messenger are cursed in this world and the Hereafter.",
+            "bn": "কুরতুবী প্রশ্ন তোলেন, অপবাদ দেওয়া কোনো মু'মিনের বেলায় লানতের অর্থ কী হতে পারে। তিনি আলেমদের কথা উদ্ধৃত করেন: আয়াত যদি মু'মিন অভিযোগকারীদের বোঝায়, তবে লানত মানে দূরে ঠেলে দেওয়া। তাতে আছে নির্ধারিত দণ্ড, মু'মিনদের তাদের থেকে সতর্ক থাকা ও এড়িয়ে চলা, ন্যায়নিষ্ঠ সাক্ষীর মর্যাদা হারানো, আর মু'মিনদের মুখে সুনাম হারানো। তিনি আরও বলেন, যারা মনে করেন আয়াতটি কেবল আয়েশা (রাঃ)-র ব্যাপারে, তাদের মতে এই কষ্টগুলো পড়বে আবদুল্লাহ ইবন উবাই ও তার মতো লোকদের উপর। ইবন কাসীর এ বাক্যাংশকে পাশে রাখেন ৩৩:৫৭ আয়াতের, যেখানে আল্লাহ ও তাঁর রাসূলকে যারা কষ্ট দেয় তারা দুনিয়া ও আখিরাতে অভিশপ্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Woman or a Household",
+          "bn": "একজন নারী, নাকি পুরো পরিবার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens the question plainly: the people of interpretation differed over which chaste women carry this ruling. Some said it was for 'A'isha specifically. He gives Khasif's exchange with Sa'id ibn Jubayr: which is worse, fornication or slandering a chaste woman? Fornication, said Sa'id. Khasif cited this verse, and Sa'id answered that it was for 'A'isha specifically. Ibn Kathir adds that Ibn Abi Hatim relays the same words, revealed about 'A'isha specifically, from Ibn 'Abbas, and that Muqatil ibn Hayyan said so too.",
+            "bn": "তাবারী প্রশ্নটা সোজাসুজি তোলেন: কোন সতী নারীদের বেলায় এ বিধান, তা নিয়ে তাফসীরবিদদের মধ্যে মতভেদ আছে। কেউ বলেছেন, এটা বিশেষভাবে আয়েশা (রাঃ)-র জন্য। তিনি খাসীফ ও সাঈদ ইবন জুবাইরের কথোপকথন আনেন। খাসীফ জিজ্ঞেস করলেন, কোনটা বেশি গুরুতর, যিনা নাকি সতী নারীকে অপবাদ দেওয়া? সাঈদ বললেন, যিনা। খাসীফ এ আয়াত পেশ করলেন। সাঈদ জবাব দিলেন, এটা বিশেষভাবে আয়েশা (রাঃ)-র জন্য ছিল। ইবন কাসীর যোগ করেন, ইবন আবী হাতিম ইবন আব্বাস (রাঃ) থেকে একই কথা বর্ণনা করেছেন, বিশেষভাবে আয়েশা (রাঃ)-র ব্যাপারে নাযিল হয়েছে। মুকাতিল ইবন হাইয়ানও তা-ই বলেছেন।"
+          },
+          {
+            "en": "Others said it was for the wives of the Prophet ﷺ specifically. At-Tabari gives this from ad-Dahhak, and Ibn Kathir adds Abu l-Jawza' and Salama ibn Nubayt. A report from Ibn 'Abbas through al-'Awfi says the verse means the Prophet's wives, whom the people of hypocrisy accused, so Allah made the curse and anger binding on them. Then 24:4 came down, bringing flogging and repentance: the repentance is accepted, and the testimony is rejected.",
+            "bn": "অন্যরা বলেছেন, এটা বিশেষভাবে নবী ﷺ-এর স্ত্রীদের জন্য। তাবারী এ মত আনেন দাহহাক থেকে, আর ইবন কাসীর সঙ্গে যোগ করেন আবুল জাওযা ও সালামা ইবন নুবাইতকে। আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা বলে, আয়াতের উদ্দেশ্য নবী ﷺ-এর স্ত্রীগণ, যাদের উপর মুনাফিকরা অপবাদ দিয়েছিল। তাই আল্লাহ তাদের জন্য লানত ও গযব অবধারিত করলেন। এরপর নাযিল হলো ২৪:৪ আয়াত, সঙ্গে নিয়ে এল বেত্রাঘাত ও তওবা। তওবা কবুল হয়, তবে সাক্ষ্য গ্রহণ করা হয় না।"
+          },
+          {
+            "en": "A third report from Ibn 'Abbas comes through an unnamed shaykh, of Banu Asad in at-Tabari and of Banu Kahil in al-Baghawi. He was explaining Surat an-Nur, and at this verse he said it concerned 'A'isha and the Prophet's wives, that it was mubhama, and that there was no repentance for those slanderers. He then recited 24:4 and 24:5 and said Allah gave those a repentance and gave none to whoever slandered these. One of those present, the report says, almost rose to kiss his head. Ibn Kathir reads mubhama as general: forbidding the slander of every chaste woman.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর তৃতীয় বর্ণনাটি এসেছে এক অনামা শায়খের মাধ্যমে। তাবারীর বর্ণনায় তিনি বনু আসাদের লোক, বাগাভীর বর্ণনায় বনু কাহিলের। ইবন আব্বাস (রাঃ) সূরা নূরের তাফসীর করছিলেন। এ আয়াতে এসে বললেন, এটা আয়েশা (রাঃ) ও নবী ﷺ-এর স্ত্রীদের ব্যাপারে, এটা মুবহামা, আর ওই অপবাদদাতাদের জন্য তওবা নেই। তারপর ২৪:৪ ও ২৪:৫ আয়াত তিলাওয়াত করে বললেন, আল্লাহ ওদের জন্য তওবা রেখেছেন, কিন্তু এঁদের যে অপবাদ দেয় তার জন্য রাখেননি। বর্ণনা বলে, উপস্থিতদের একজন উঠে গিয়ে তাঁর মাথায় চুমু খেতে চেয়েছিলেন। ইবন কাসীর মুবহামা শব্দের অর্থ করেন ব্যাপক: প্রত্যেক সতী নারীকে অপবাদ দেওয়া হারাম করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Revealed for One, Meant for All",
+          "bn": "নাযিল একজনকে ঘিরে, বিধান সবার"
+        },
+        "p": [
+          {
+            "en": "A fourth group joins the occasion to a general rule. Ibn Zayd said: this is about 'A'isha, and whoever does the like today to Muslim women has what Allah said, but 'A'isha was its imam, the first and leading case. In the same group at-Tabari places Maymun, asked by Ja'far ibn Burqan why 24:4 to 24:5 holds out repentance and this verse does not. Maymun answered that the woman of the first verse may perhaps have done something; the woman of this one has done nothing of the kind.",
+            "bn": "চতুর্থ দল নাযিলের উপলক্ষকে জুড়ে দেন একটি ব্যাপক বিধানের সঙ্গে। ইবন যায়দ বলেন, এটা আয়েশা (রাঃ)-র ব্যাপারে। তবে আজও যে মুসলিম নারীদের সঙ্গে এমন করবে, আল্লাহ যা বলেছেন তা তার জন্যও। কিন্তু আয়েশা (রাঃ) ছিলেন এর ইমাম, মানে প্রথম ও প্রধান দৃষ্টান্ত। একই দলে তাবারী রাখেন মাইমুনকে। জাফর ইবন বুরকান তাঁকে জিজ্ঞেস করেছিলেন, ২৪:৪ ও ২৪:৫ আয়াতে তওবার সুযোগ আছে, এখানে নেই কেন? মাইমুন জবাব দেন, প্রথম আয়াতের নারী হয়তো কিছু একটা করে থাকতে পারে। আর এ আয়াতের নারী তেমন কিছুই করেনি।"
+          },
+          {
+            "en": "At-Tabari then gives his own choice: the most correct view is that the verse came down about 'A'isha and that its ruling is general for every woman with the description, because Allah made the words general without singling some women out. So every accuser of such a woman is cursed in both worlds unless he repents of that sin before he dies. The exception in 24:5, he argues, shows this is the ruling for whoever accuses any chaste believing woman, and that the curse here belongs to those who perish unrepentant. Ibn Kathir: at-Tabari chose its generality, and it is the correct view.",
+            "bn": "এরপর তাবারী নিজের মত জানান। তাঁর কাছে সবচেয়ে সঠিক কথা হলো, আয়াত নাযিল হয়েছে আয়েশা (রাঃ)-র ব্যাপারে, তবে এর বিধান এ গুণের অধিকারী প্রত্যেক নারীর বেলায় ব্যাপক। কারণ আল্লাহ শব্দগুলোকে ব্যাপক রেখেছেন, কাউকে আলাদা করে বেছে নেননি। তাই এমন নারীকে যে-ই অপবাদ দেবে, সে দুই জগতে অভিশপ্ত, যদি না মৃত্যুর আগে সে গুনাহ থেকে তওবা করে। তাঁর যুক্তি, ২৪:৫ আয়াতের ব্যতিক্রম দেখিয়ে দেয় যে যেকোনো সতী মু'মিন নারীকে অপবাদদাতার বিধান এটাই। আর এখানকার লানত তাদের জন্য, যারা তওবা ছাড়াই মারা যায়। ইবন কাসীর বলেন, তাবারী ব্যাপকতার মত বেছে নিয়েছেন, আর সেটাই সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is the Way Back Closed",
+          "bn": "ফেরার পথ কি বন্ধ"
+        },
+        "p": [
+          {
+            "en": "So the commentators divide over repentance as well as over whom. One side holds that there is no repentance for those who slandered the Prophet's wives. The Banu Asad report from Ibn 'Abbas says so, and al-Qurtubi records the same from ad-Dahhak, setting it against the accusers of other chaste women, for whom Allah made a repentance in 24:5. The other side keeps the door open. At-Tabari reads the curse as the fate of those who die unrepentant, and al-Qurtubi records a view, introduced with it is said, that this threat is for whoever persists in the slander and does not repent.",
+            "bn": "তাই তাফসীরকারেরা কাদের কথা, শুধু সে প্রশ্নেই নয়, তওবার প্রশ্নেও দুই ভাগ। এক পক্ষের মতে, যারা নবী ﷺ-এর স্ত্রীদের অপবাদ দিয়েছে তাদের তওবা নেই। ইবন আব্বাস (রাঃ)-এর বনু আসাদ সূত্রের বর্ণনা এ কথাই বলে। কুরতুবীও দাহহাক থেকে একই মত আনেন এবং একে দাঁড় করান অন্য সতী নারীদের অভিযোগকারীদের বিপরীতে, যাদের জন্য আল্লাহ ২৪:৫ আয়াতে তওবা রেখেছেন। অন্য পক্ষ দরজা খোলা রাখেন। তাবারীর কাছে লানত তাদের পরিণতি, যারা তওবা ছাড়া মারা যায়। কুরতুবী 'বলা হয়' বলে একটি মতও আনেন: এ হুমকি তার জন্য, যে অপবাদে অটল থাকে আর তওবা করে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, following Bayan al-Qur'an, takes the persisting reading furthest. It holds that the verse is aimed at those who kept up the slander against 'A'isha even after her exoneration was revealed, and identifies them as the hypocrites; those who felt remorse, it says, were pardoned. Al-Baghawi records Muqatil naming 'Abd Allah ibn Ubayy the hypocrite. Al-Qurtubi also records, again with it is said, that the verse came down about the idolaters of Makka, who would say of a woman who emigrated that she had left only to be immoral.",
+            "bn": "মাআরিফুল কুরআন বায়ানুল কুরআনের অনুসরণে অটল থাকার ব্যাখ্যাকে সবচেয়ে দূর পর্যন্ত নিয়ে যায়। তার মতে আয়াতের লক্ষ্য তারা, যারা আয়েশা (রাঃ)-র নির্দোষিতার আয়াত নাযিল হওয়ার পরও অপবাদ চালিয়ে গেছে। তাদের সে মুনাফিক বলে চিহ্নিত করে। আর যারা অনুতপ্ত হয়েছিল, তাদের ক্ষমা করা হয়েছে। বাগাভী মুকাতিলের কথা আনেন, যিনি নাম নেন মুনাফিক আবদুল্লাহ ইবন উবাইয়ের। কুরতুবী আবারও 'বলা হয়' বলে আরেকটি মত আনেন: আয়াত নাযিল হয়েছে মক্কার মুশরিকদের ব্যাপারে। কোনো নারী হিজরত করলে তারা বলত, সে বেরিয়েছে কেবল অশ্লীলতার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among the Seven That Ruin",
+          "bn": "ধ্বংসকারী সাতের তালিকায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir supports the general reading with a hadith that ends on the verse's three descriptions. He gives it through Ibn Abi Hatim and notes that both Sahihs recorded it. He cites it because it bears out the general sense: it names no particular women, and it counts the slander of any woman so described among a handful of sins that ruin the one who commits them.",
+            "bn": "ব্যাপক অর্থের পক্ষে ইবন কাসীর একটি হাদীস আনেন, যার শেষে আয়াতের তিনটি বিশেষণই ফিরে এসেছে। তিনি ইবন আবী হাতিমের সূত্রে হাদীসটি উল্লেখ করে বলেন, দুই সহীহ গ্রন্থেই এটি আছে। হাদীসটি তিনি আনেন কারণ এতে ব্যাপক অর্থের সমর্থন আছে। এতে নির্দিষ্ট কোনো নারীর নাম নেই। এমন গুণের যেকোনো নারীকে অপবাদ দেওয়াকে হাদীসটি গণ্য করে হাতে-গোনা কয়েকটি গুনাহর মধ্যে, যা গুনাহকারীকে ধ্বংস করে দেয়।"
+          },
+          {
+            "en": "Al-Bukhari's wording, from Abu Hurayra: The Prophet (ﷺ) said, \"Avoid the seven great destructive sins.\" They (the people!) asked, \"O Allah's Apostle! What are they?\" He said, \"To join partners in worship with Allah; to practice sorcery; to kill the life which Allah has forbidden except for a just cause (according to Islamic law); to eat up usury (Riba), to eat up the property of an orphan; to give one's back to the enemy and fleeing from the battle-field at the time of fighting and to accuse chaste women who never even think of anything touching chastity and are good believers.\" (Sahih al-Bukhari 6857)",
+            "bn": "আবু হুরায়রা (রাঃ) থেকে বুখারীর একটি বর্ণনার ভাষ্য: নবী ﷺ বললেন, \"সাতটি ধ্বংসকারী গুনাহ থেকে বেঁচে থাকো।\" লোকেরা জিজ্ঞেস করল, \"হে আল্লাহর রাসূল, সেগুলো কী?\" তিনি বললেন, \"আল্লাহর সঙ্গে শিরক করা, জাদু, আল্লাহ যে প্রাণ হত্যা হারাম করেছেন ন্যায্য কারণ ছাড়া তা হত্যা করা, সুদ খাওয়া, ইয়াতীমের সম্পদ খাওয়া, যুদ্ধের দিন পিঠ দেখিয়ে পালানো, আর সতী, বেখবর, ঈমানদার নারীদের অপবাদ দেওয়া।\" (আমাদের অনুবাদ) (সহীহ বুখারী 6857)"
+          },
+          {
+            "en": "The list sets the slander of such women beside associating partners with Allah and killing a soul, and the company it keeps says enough about its weight. Two further reports in the fetched commentaries are only mentioned here. At-Tabari relays, through his own chain, a report from 'A'isha about the moment this passage was revealed, with no grading; Ibn Kathir remarks that it shows her as the occasion of the verse, not that its ruling is hers alone. Ibn Kathir also relays from at-Tabarani a report through Hudhayfa on the weight of this sin, likewise ungraded, and nothing is built on it here.",
+            "bn": "তালিকাটি এমন নারীদের অপবাদ দেওয়াকে রেখেছে শিরক ও প্রাণহত্যার পাশে। কোন গুনাহর সঙ্গে তার জায়গা হয়েছে, তাতেই তার ভার বোঝা যায়। এখানে পাওয়া তাফসীরগুলোতে আরও দুটি বর্ণনা আছে, যাদের শুধু উল্লেখ করা হচ্ছে। তাবারী নিজের সনদে আয়েশা (রাঃ) থেকে একটি বর্ণনা আনেন, এ অংশ নাযিলের মুহূর্ত নিয়ে, কোনো মান নির্ণয় ছাড়া। ইবন কাসীর মন্তব্য করেন, এতে দেখা যায় তিনি আয়াত নাযিলের উপলক্ষ, বিধানটি কেবল তাঁর জন্য সীমিত নয়। ইবন কাসীর তাবারানী থেকে হুযাইফা (রাঃ)-র সূত্রে এ গুনাহর ভার নিয়ে আরেকটি বর্ণনাও আনেন। সেটিরও মান নির্ণয় নেই, আর এখানে তার উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Acquittal Was Revealed",
+          "bn": "নির্দোষিতা নাযিলের পরে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens his comment by saying the Mothers of the Believers are more entitled than any other chaste woman to be included in this verse, above all 'A'isha, the occasion of its revelation. He then states that the scholars are agreed that whoever reviles her after this, and accuses her of what she was accused of, is an unbeliever, because he sets himself against the Qur'an. On the other Mothers of the Believers he reports two views, the sounder being that they are like her. Al-Muyassar says the verse is evidence of the unbelief of whoever reviles or accuses any of the Prophet's wives.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শুরু করেন এ কথা দিয়ে যে, এ আয়াতের আওতায় পড়ার অধিকার অন্য যেকোনো সতী নারীর চেয়ে উম্মাহাতুল মু'মিনীনের বেশি। বিশেষ করে তাঁর, যিনি এ আয়াত নাযিলের উপলক্ষ, আয়েশা (রাঃ)। তারপর তিনি বলেন, আলেমগণ একমত যে এরপর যে তাঁকে গালি দেয় এবং তাঁর উপর আরোপিত সেই অপবাদ আবার আরোপ করে, সে কাফির, কারণ সে কুরআনের বিরুদ্ধে হঠকারিতা করছে। অন্য উম্মাহাতুল মু'মিনীন সম্পর্কে তিনি দুটি মত উল্লেখ করেন, যার বিশুদ্ধতরটি হলো তাঁরাও তাঁর মতো। মুয়াসসার বলে, নবী ﷺ-এর কোনো স্ত্রীকে যে গালি দেয় বা অপবাদ দেয়, তার কুফরের দলিল এ আয়াত।"
+          },
+          {
+            "en": "These are the commentators' statements and are given here as theirs: a judgement on a stance taken against the Qur'an's own verdict, not a sentence any reader is invited to pass on a person. The verse itself condemns those who throw the charge. The accused women are the wronged party from first to last, and the verse licenses nothing against any living person or community. Its demand on the reader runs the other way: to treat every chaste believer's name, man's or woman's, as something the Qur'an has placed under guard, and a person's own tongue as the place where that guard begins.",
+            "bn": "এগুলো তাফসীরকারদের বক্তব্য, আর এখানে তাদের কথা হিসেবেই আনা হলো। এ হলো কুরআনের নিজের রায়ের বিরুদ্ধে নেওয়া এক অবস্থান সম্পর্কে তাঁদের রায়। কোনো পাঠককে কারও ব্যাপারে ফয়সালা দেওয়ার আমন্ত্রণ এতে নেই। আয়াতটি নিন্দা করে অপবাদদাতাদের। অভিযুক্ত নারীরা শুরু থেকে শেষ পর্যন্ত মজলুম। আর আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। পাঠকের কাছে এর দাবি বরং উল্টো দিকে। প্রত্যেক সতী মু'মিনের সুনাম, নারী হোক বা পুরুষ, কুরআন পাহারায় রেখেছে। আর সেই পাহারা শুরু হয় নিজের জিহ্বা থেকে।"
+          }
+        ]
+      }
+    ]
+  },
   "24:27": {
     "sections": [
       {

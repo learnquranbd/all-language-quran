@@ -49451,6 +49451,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you pass on what you heard about someone, ask whether you actually know it, for a word you count as light may be immense with Allah.",
     "lessonBn": "কারও সম্পর্কে শোনা কথা অন্যকে বলার আগে নিজেকে জিজ্ঞেস করুন, সত্যিই কি তা জানেন? যে কথা আপনার কাছে হালকা, আল্লাহর কাছে তা হতে পারে গুরুতর।"
+  },
+  "24:23": {
+    "reflectionEn": "Three words describe the women in this verse. They are chaste. They are believers. And they are ghafil, unaware: the thing they are accused of never crossed their minds, so they have no defence ready, no story prepared, no idea the talk is moving. Against such people a rumour travels freely, because nothing in their lives invites it and nothing in their habits watches for it. The verse turns its weight on the one who throws the charge, and it does not soften: cursed in this world and the next, with a great punishment besides. A name can be wounded by someone its owner has never met. Whose name have I handled lately as if it were mine to spend?",
+    "reflectionBn": "এ আয়াতে নারীদের পরিচয় তিনটি শব্দে। তারা সতী। তারা ঈমানদার। আর তারা গাফিল, মানে বেখবর। যে অপবাদ তাদের ঘাড়ে চাপানো হচ্ছে, সে কথা কখনো তাদের মনেই আসেনি। তাই আত্মপক্ষের কোনো জবাব তাদের তৈরি নেই, কোনো ব্যাখ্যা গোছানো নেই, কানাকানি যে চলছে তাও তারা জানে না। এমন মানুষের বিরুদ্ধে গুজব ছোটে অবাধে। তাদের জীবনে গুজবকে ডেকে আনার কিছু নেই, আবার পাহারা দেওয়ার অভ্যাসও নেই। আয়াতটি তাই পুরো ভার চাপায় অপবাদদাতার উপর, একটুও নরম না করে: দুনিয়া ও আখিরাতে অভিশপ্ত, সঙ্গে গুরুতর শাস্তি। যাকে কোনোদিন দেখেনি, এমন লোকও কারও সুনামে আঘাত হানতে পারে। ইদানীং কার সুনাম আমি এমনভাবে নাড়াচাড়া করেছি, যেন তা খরচ করার অধিকার আমার?",
+    "pointsEn": [
+      "When I pass on something about another person's private life, do I know it, or did I only hear it?",
+      "Whose good name could be hurt by a sentence I am about to say or send?",
+      "The women in this verse did not know they were being talked about. Who might be in that place because of me?",
+      "If I have already repeated something I cannot prove, what would it take to go back and undo it?",
+      "Do I guard the honour of people I dislike as carefully as the honour of people I love?"
+    ],
+    "pointsBn": [
+      "অন্যের ব্যক্তিগত জীবন নিয়ে কোনো কথা যখন আরেকজনকে বলি, আমি কি তা জানি, নাকি শুধু শুনেছি?",
+      "এই যে কথাটা বলতে বা পাঠাতে যাচ্ছি, এতে কার সুনামে দাগ লাগতে পারে?",
+      "এ আয়াতের নারীরা জানতেনও না যে তাদের নিয়ে কথা হচ্ছে। আমার কারণে কে আজ সেই জায়গায় দাঁড়িয়ে আছে?",
+      "প্রমাণ করতে পারি না এমন কথা যদি আগেই ছড়িয়ে থাকি, তা ফিরিয়ে নিতে আমাকে কী করতে হবে?",
+      "যাদের পছন্দ করি না, তাদের ইজ্জতও কি ততটা যত্নে আগলে রাখি, যতটা রাখি প্রিয়জনদের?"
+    ],
+    "lessonEn": "Treat every believer's honour as untouchable; an unproven charge of indecency is a grave sin, and its weight falls on the one who speaks it, not on the one accused.",
+    "lessonBn": "প্রত্যেক মু'মিনের ইজ্জতকে অলঙ্ঘনীয় মনে করুন। প্রমাণহীন অশ্লীলতার অপবাদ গুরুতর গুনাহ, আর তার বোঝা চাপে যে বলে তার ঘাড়ে, যার নামে বলা হয় তার উপর নয়।"
   }
 };
 
