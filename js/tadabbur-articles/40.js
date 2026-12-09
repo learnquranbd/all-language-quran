@@ -6327,6 +6327,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason Their Strength Failed",
+          "bn": "শক্তি কেন কাজে এল না"
+        },
+        "p": [
+          {
+            "en": "Surah Ghafir is close to its end. Verse 40:82 has just asked whether the listeners have travelled in the land and seen how those before them ended: more numerous, stronger, leaving deeper marks on the earth, and yet what they earned did not avail them. Verse 40:83 opens with fa-lamma, so when, and Ibn Kathir reads it as the reason behind that loss. That was because, he writes, when the messengers came to them with clear signs, they paid them no attention and did not turn towards them.",
+            "bn": "সূরা গাফির শেষ প্রান্তে এসে পৌঁছেছে। ঠিক আগের আয়াত ৪০:৮২ শ্রোতাদের জিজ্ঞেস করেছে, তারা কি পৃথিবীতে ঘুরে দেখেনি, আগের লোকদের পরিণতি কী হয়েছিল? সংখ্যায় তারা বেশি ছিল, শক্তিতে প্রবল ছিল, মাটিতে তাদের কীর্তির ছাপও ছিল গভীর। তবু যা তারা উপার্জন করেছিল, কোনো কাজে আসেনি। ৪০:৮৩ শুরু হয় ফালাম্মা দিয়ে, মানে অতঃপর যখন। ইবন কাসীর একে পড়েন সেই ব্যর্থতার কারণ হিসেবে। তিনি লেখেন, কারণ হলো, রাসূলগণ যখন স্পষ্ট নিদর্শন নিয়ে তাদের কাছে এলেন, তারা তাঁদের দিকে ফিরেও তাকাল না, তাঁদের দিকে এগিয়েও এল না।"
+          },
+          {
+            "en": "At-Tabari names who is meant: the nations before Quraysh that denied their messengers. Al-Muyassar keeps the same wording, these denying nations. So the verse is history told to a present audience, and Quraysh, hearing it, are shown what became of people who had more than they had. The sentence is short, fifteen Arabic words, and it moves in three steps. Messengers arrive with proofs. The people are glad in what they already have. Then what they used to mock closes in around them.",
+            "bn": "কারা উদ্দেশ্য, তাবারী তা বলে দেন: কুরাইশের আগের সেই জাতিগুলো, যারা নিজেদের রাসূলদের মিথ্যা বলেছিল। মুয়াসসারও প্রায় একই শব্দে বলে: এই অস্বীকারকারী জাতিগুলো। অর্থাৎ ঘটনা অতীতের, কিন্তু শোনানো হচ্ছে সামনে বসা শ্রোতাদের। কুরাইশ শুনছে এমন লোকদের কথা, যাদের হাতে তাদের চেয়েও বেশি ছিল। আয়াতটি ছোট, আরবিতে মাত্র ১৫টি শব্দ, আর তা এগোয় তিনটি ধাপে। রাসূলগণ প্রমাণ নিয়ে আসেন। লোকেরা নিজেদের কাছে যা আছে তাতেই মেতে থাকে। তারপর যা নিয়ে তারা বিদ্রূপ করত, সেটাই তাদের ঘিরে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Messengers Carried",
+          "bn": "রাসূলদের হাতে কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Bil-bayyinat, with clear proofs. The commentators gloss the word in close terms. At-Tabari has the plain ones among Allah's arguments. Al-Qurtubi has the clear signs, and al-Muyassar the clear indications. Ibn Kathir stacks three phrases together: clear signs, decisive arguments and overwhelming proofs. None of them makes the proofs obscure or hard to reach. The word itself closes off the excuse that the evidence was unclear, before the verse says a word about how it was received.",
+            "bn": "বিল-বাইয়্যিনাত, স্পষ্ট প্রমাণসহ। শব্দটির ব্যাখ্যায় তাফসীরকারদের ভাষা কাছাকাছি। তাবারীর কথায়, আল্লাহর যুক্তিগুলোর মধ্যে যেগুলো পরিষ্কার। কুরতুবীর কথায়, সুস্পষ্ট নিদর্শন। মুয়াসসারের কথায়, পরিষ্কার দলিল। ইবন কাসীর পরপর তিনটি শব্দ জুড়ে দেন: স্পষ্ট নিদর্শন, অকাট্য যুক্তি আর এমন প্রমাণ যা আপত্তিকে চূর্ণ করে দেয়। তাঁদের কেউই প্রমাণগুলোকে ঘোলাটে বা নাগালের বাইরে বলেননি। প্রমাণ অস্পষ্ট ছিল, এই অজুহাতের পথ শব্দটি নিজেই বন্ধ করে দেয়। লোকেরা তা কীভাবে নিল, সে কথা আয়াত বলার আগেই।"
+          },
+          {
+            "en": "As-Sa'di widens the gloss. The clear proofs, he says, were the divine scriptures, the great miracles, and beneficial, plain knowledge that separates guidance from error and truth from falsehood. Read that way, the verse sets knowledge against knowledge. The messengers came carrying knowledge, and the people answered with knowledge of their own. Ma'arif al-Qur'an describes the same contest from the other side: the deniers took their own knowledge to be better and truer than the knowledge the prophets brought, and so began rejecting what they said.",
+            "bn": "সা'দী ব্যাখ্যাটা আরও বিস্তৃত করেন। তাঁর মতে স্পষ্ট প্রমাণ মানে আসমানী কিতাব, বড় বড় মুজিযা, আর এমন উপকারী ও পরিষ্কার জ্ঞান, যা হিদায়াতকে গোমরাহি থেকে আর হককে বাতিল থেকে আলাদা করে দেয়। এভাবে পড়লে আয়াতে মুখোমুখি দাঁড়ায় জ্ঞান আর জ্ঞান। রাসূলগণ জ্ঞান নিয়ে এসেছিলেন, লোকেরা জবাব দিল নিজেদের জ্ঞান দিয়ে। মাআরিফুল কুরআন একই লড়াই দেখে উল্টো দিক থেকে। অস্বীকারকারীরা নিজেদের জ্ঞানকে নবীদের আনা জ্ঞানের চেয়ে ভালো ও বেশি সত্য মনে করত, আর সে কারণেই তাঁদের কথা প্রত্যাখ্যান করতে শুরু করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Joy, and Which Knowledge",
+          "bn": "কার খুশি, কোন জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi states that the phrase fariḥu bima ʿindahum mina al-ʿilm, they rejoiced in what they had of knowledge, carries three sayings. The first is Mujahid's: the disbelievers who rejoiced said, we know better than them; we will not be punished and we will not be raised. At-Tabari gives the same report from Mujahid with its chain, and Ibn Kathir and al-Baghawi quote it too. On this reading the knowledge was a creed about the end, a confident denial of resurrection and judgement, held up against what the messengers said.",
+            "bn": "কুরতুবী জানান, ফারিহূ বিমা ইনদাহুম মিনাল ইলম, অর্থাৎ নিজেদের কাছে যে জ্ঞান ছিল তাতে তারা উৎফুল্ল হলো, এই বাক্যের অর্থে তিনটি মত আছে। প্রথমটি মুজাহিদের। উৎফুল্ল কাফিররা বলেছিল, আমরা তাদের চেয়ে বেশি জানি, আমাদের শাস্তিও হবে না, আমাদের আবার ওঠানোও হবে না। তাবারী মুজাহিদের এ কথা সনদসহ এনেছেন, ইবন কাসীর ও বাগাভীও তা উদ্ধৃত করেছেন। এ পাঠে তাদের জ্ঞান ছিল শেষ পরিণতি নিয়ে একটা বিশ্বাস। পুনরুত্থান আর বিচারকে তারা দৃঢ়ভাবে অস্বীকার করত, আর সেটাকেই তুলে ধরত রাসূলদের কথার বিপরীতে।"
+          },
+          {
+            "en": "The second saying, introduced only with it has been said, takes the knowledge to be worldly: the disbelievers were glad of what they knew of this world. Al-Qurtubi points for this to the words they know an outward part of the life of this world, from 30:7, and Ma'arif al-Qur'an cites the same verse for the same purpose. On this reading the knowledge was real enough, but it reached only the surface of things, and the people treated that surface as the whole.",
+            "bn": "দ্বিতীয় মতটি কুরতুবী আনেন শুধু 'বলা হয়েছে' বলে, কারও নাম ছাড়া। এ মতে জ্ঞানটা ছিল দুনিয়াবি। দুনিয়া সম্পর্কে যা জানত, তা নিয়েই কাফিররা খুশি ছিল। এর সমর্থনে কুরতুবী ৩০:৭ আয়াতের দিকে ইঙ্গিত করেন: তারা দুনিয়ার জীবনের বাইরের দিকটা জানে। মাআরিফুল কুরআনও একই উদ্দেশ্যে ওই আয়াতটি উদ্ধৃত করে। এ পাঠে জ্ঞানটা সত্যিই ছিল, তবে তা পৌঁছাত কেবল জিনিসের উপরিভাগ পর্যন্ত। আর লোকেরা সেই উপরিভাগকেই পুরোটা ধরে নিয়েছিল।"
+          },
+          {
+            "en": "The third saying, also unnamed, turns the verse around: the ones who rejoiced were the messengers. When their peoples denied them, Allah told them He would destroy the disbelievers and save them and the believers, and they rejoiced in that knowledge. On this reading those who rejoice and those who are enveloped are two different groups, which is why al-Qurtubi glosses bihim, in the second half, as the disbelievers. He lists the three without choosing. At-Tabari, Ibn Kathir, al-Baghawi, as-Sa'di and al-Muyassar all take the deniers as the ones rejoicing.",
+            "bn": "তৃতীয় মতটিও নামহীন, আর তা আয়াতটিকে উল্টো দিক থেকে পড়ে। এ মতে খুশি হয়েছিলেন রাসূলগণ। তাঁদের কওম যখন তাঁদের মিথ্যা বলল, আল্লাহ তাঁদের জানালেন যে তিনি কাফিরদের ধ্বংস করবেন, আর তাঁদের ও মুমিনদের বাঁচাবেন। সেই জ্ঞান পেয়ে তাঁরা খুশি হলেন। এ পাঠে যারা খুশি হলো আর যাদের ঘিরে ফেলা হলো, তারা দুটি আলাদা দল। সে কারণেই কুরতুবী দ্বিতীয় অংশের বিহিম শব্দের ব্যাখ্যায় বলে দেন, এখানে কাফিররা উদ্দেশ্য। তিনি তিনটি মতই উল্লেখ করেন, কোনোটিকে বেছে নেন না। তাবারী, ইবন কাসীর, বাগাভী, সা'দী ও মুয়াসসার সবাই উৎফুল্ল লোকদের অস্বীকারকারী হিসেবেই পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Knowledge, Yet Ignorance",
+          "bn": "নামে জ্ঞান, আসলে অজ্ঞতা"
+        },
+        "p": [
+          {
+            "en": "Several commentators refuse to take the word knowledge at face value. As-Suddi, quoted by at-Tabari and by Ibn Kathir, says they rejoiced in what they had of knowledge in their ignorance. At-Tabari builds the same note into his own paraphrase: they rejoiced, out of ignorance on their part, in what they had of knowledge, and said, we will not be raised and Allah will not punish us. Al-Muyassar repeats the words out of ignorance on their part exactly as at-Tabari has them.",
+            "bn": "জ্ঞান শব্দটিকে কয়েকজন তাফসীরকার বাহ্যিক অর্থে নিতে রাজি নন। সুদ্দী বলেন, নিজেদের অজ্ঞতার কারণে তারা নিজেদের জ্ঞান নিয়ে উৎফুল্ল ছিল। তাঁর এ কথা তাবারী ও ইবন কাসীর দুজনেই উদ্ধৃত করেছেন। তাবারী নিজের ব্যাখ্যাতেই কথাটা গেঁথে দেন: অজ্ঞতাবশত তারা নিজেদের জ্ঞান নিয়ে উৎফুল্ল হলো, আর বলল, আমাদের আবার ওঠানো হবে না, আল্লাহ আমাদের শাস্তিও দেবেন না। মুয়াসসার তাবারীর সেই শব্দগুলোই হুবহু ব্যবহার করে: অজ্ঞতাবশত।"
+          },
+          {
+            "en": "Al-Baghawi explains the naming outright. After Mujahid's report he says it was called knowledge on account of what they claimed and asserted, while in reality it is ignorance. He also glosses fariḥu as raḍu, they were content with it. Ibn Kathir carries the same caution in two words, fi zaʿmihim, by their own claim. In his account they made themselves independent, by the knowledge they had as they claimed it, of what the messengers brought them, and saw no need of it.",
+            "bn": "নামকরণের কারণ বাগাভী সরাসরি বলে দেন। মুজাহিদের বর্ণনার পর তিনি লেখেন, তারা যা দাবি করত সেই হিসেবে একে জ্ঞান বলা হয়েছে, আসলে তা অজ্ঞতা। ফারিহূ শব্দের ব্যাখ্যায় তিনি বলেন রাদূ, অর্থাৎ তারা তাতেই সন্তুষ্ট ছিল। ইবন কাসীর একই সতর্কতা রাখেন মাত্র দুই শব্দে: ফী যা'মিহিম, অর্থাৎ তাদের নিজেদের দাবি অনুযায়ী। তাঁর বর্ণনায়, দাবি করা সেই জ্ঞানের জোরে তারা রাসূলদের আনা বার্তা থেকে নিজেদের অমুখাপেক্ষী মনে করল। ওসবের কোনো দরকারই তারা দেখল না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which closes its discussion by citing Tafsir Mazhari, offers two ways to understand this knowledge. It may have been compound ignorance, al-jahl al-murakkab, in which an ignorant person, despite his sheer ignorance, believes himself knowledgeable; that, it says, does not qualify as knowledge at all. Or it may have been real expertise in trade, industry and the like, which they truly had by the standards of their time. Even then, it says, they saw nothing beyond the outward, were pleased with it, and paid no heed to what the prophets brought.",
+            "bn": "মাআরিফুল কুরআন এ আলোচনা শেষ করে তাফসীরে মাযহারীর বরাত দিয়ে। সেখানে এই জ্ঞান বোঝার দুটি পথ দেখানো হয়েছে। হতে পারে তা ছিল যৌগিক অজ্ঞতা, আল-জাহলুল মুরাক্কাব। অর্থাৎ পুরোপুরি অজ্ঞ একজন মানুষ নিজেকে জ্ঞানী ভাবে। মাআরিফের মতে এটাকে জ্ঞান বলাই চলে না। আবার হতে পারে তা ছিল ব্যবসা, শিল্প ও এ ধরনের বিষয়ে সত্যিকারের দক্ষতা, যা তাদের যুগের মাপে তাদের সত্যিই ছিল। তবু, মাআরিফ বলে, বাইরের দিকের ওপারে তারা কিছুই দেখত না, তাতেই খুশি থাকত, আর নবীদের আনা জ্ঞানের দিকে কান দিত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Learning Raised Against the Message",
+          "bn": "বার্তার বিপরীতে দাঁড় করানো বিদ্যা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di qualifies the knowledge at once: it is the knowledge that contradicts the religion of the messengers. Their gladness in it, he says, shows how fully they approved of it and clung to it, how they opposed the truth the messengers brought, and how they made their falsehood into truth. He then calls the verse general to every kind of knowledge used to oppose what the messengers brought, and names the sciences of philosophy and Greek logic as among the most deserving of inclusion, since in his account many verses of the Qur'an were rejected by them.",
+            "bn": "সা'দী জ্ঞানটাকে সঙ্গে সঙ্গে শর্তযুক্ত করেন: সেটা ছিল এমন জ্ঞান, যা রাসূলদের দ্বীনের বিপরীত। তাঁর মতে এতে তাদের খুশি হওয়াই দেখিয়ে দেয়, তারা কতটা তাতে সন্তুষ্ট ছিল ও কতটা আঁকড়ে ধরেছিল। দেখিয়ে দেয়, রাসূলদের আনা হকের সঙ্গে তারা শত্রুতা করেছিল আর নিজেদের বাতিলকে হক বানিয়ে নিয়েছিল। তারপর তিনি বলেন, রাসূলদের আনা বার্তার বিরুদ্ধে যত রকম জ্ঞান দাঁড় করানো হয়েছে, এ আয়াত সবার বেলায় খাটে। এর মধ্যে সবচেয়ে বেশি পড়ে দর্শন আর গ্রিক মানতিকের বিদ্যা, কারণ তাঁর বর্ণনায় এগুলো দিয়ে কুরআনের বহু আয়াত প্রত্যাখ্যান করা হয়েছে।"
+          },
+          {
+            "en": "Al-Muyassar draws a rule from the verse: any knowledge that contradicts Islam, attacks it or casts doubt on its soundness is blameworthy and detested, and whoever holds it as belief is not among the followers of Muhammad ﷺ. These are the two commentators' own applications, and they are reported here as theirs. This article does not carry them further, takes no position on philosophy, and applies the verse to no present field of study, no institution and no person.",
+            "bn": "মুয়াসসার আয়াত থেকে একটি নিয়ম বের করে। যে জ্ঞান ইসলামের বিপরীত, ইসলামের উপর আঘাত করে বা এর সত্যতা নিয়ে সন্দেহ জাগায়, তা নিন্দনীয় ও ঘৃণ্য। আর যে তাতে বিশ্বাস রাখে, সে মুহাম্মাদ ﷺ-এর অনুসারীদের অন্তর্ভুক্ত নয়। এগুলো দুই তাফসীরকারের নিজস্ব প্রয়োগ, আর এখানে তাঁদের কথা হিসেবেই উল্লেখ করা হলো। এই প্রবন্ধ সেগুলোকে আর সামনে টেনে নেয় না, দর্শন নিয়ে কোনো পক্ষ নেয় না। আজকের কোনো বিদ্যাশাখা, কোনো প্রতিষ্ঠান বা কোনো মানুষের উপর আয়াতটি প্রয়োগও করে না।"
+          },
+          {
+            "en": "What the two share comes from their own wording. Both attach the blame to a qualifier, knowledge that contradicts what the messengers brought, rather than to knowing as such. Ma'arif al-Qur'an, as seen above, even grants that the skill in trade and industry was real. Across these commentators the fault lies in what the knowledge was made to do: stand as a sufficient answer to clear proofs. Ibn Kathir's word for it is that they made themselves independent of what the messengers brought, so that listening no longer seemed necessary.",
+            "bn": "দুজনের মধ্যে যে মিল, তা তাঁদের নিজেদের ভাষা থেকেই বেরিয়ে আসে। দুজনেই দোষটা জুড়ে দেন একটি শর্তের সঙ্গে: এমন জ্ঞান, যা রাসূলদের আনা বার্তার বিপরীত। জানাকে তাঁরা সরাসরি দোষ দেন না। মাআরিফুল কুরআন তো আগেই মেনে নিয়েছে, ব্যবসা আর শিল্পে তাদের দক্ষতা সত্যিই ছিল। এই তাফসীরকারদের সবার কথায় দোষটা হলো জ্ঞানকে দিয়ে কী করানো হয়েছিল: স্পষ্ট প্রমাণের জবাবে তাকে যথেষ্ট বলে দাঁড় করানো। ইবন কাসীরের ভাষায়, রাসূলদের আনা বার্তা থেকে তারা নিজেদের অমুখাপেক্ষী করে নিয়েছিল। ফলে শোনার আর কোনো প্রয়োজনই তারা বোধ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Mocked Closed In",
+          "bn": "যা নিয়ে হাসত, তা-ই ঘিরল"
+        },
+        "p": [
+          {
+            "en": "Wa ḥaqa bihim ma kanu bihi yastahziʾun: and there enveloped them what they used to mock. The commentators gloss the verb with different images. Ibn Kathir says aḥaṭa, it surrounded them. As-Sa'di says nazala, it came down upon them. Al-Muyassar says ḥalla, it alighted on them. At-Tabari keeps the verb itself and names what came: of the punishment of Allah. The pictures differ, a ring closing, a blow coming down, a visitor alighting, but they describe one arrival.",
+            "bn": "ওয়া হাকা বিহিম মা কানূ বিহী ইয়াসতাহযিঊন: আর যা নিয়ে তারা বিদ্রূপ করত, তা-ই তাদের ঘিরে ফেলল। ক্রিয়াটির ব্যাখ্যায় তাফসীরকারেরা ভিন্ন ভিন্ন ছবি আঁকেন। ইবন কাসীর বলেন আহাতা, তাদের চারদিক থেকে বেষ্টন করল। সা'দী বলেন নাযালা, তাদের উপর নেমে এল। মুয়াসসার বলে হাল্লা, তাদের উপর এসে নামল। তাবারী ক্রিয়াটি যেমন আছে তেমন রেখে বলে দেন কী এসেছিল: আল্লাহর শাস্তি। ছবিগুলো আলাদা। কোথাও চারপাশে বৃত্ত বন্ধ হয়ে আসছে, কোথাও উপর থেকে আঘাত নামছে, কোথাও কেউ এসে নামছে। কিন্তু সবগুলোই একই আগমনের বর্ণনা।"
+          },
+          {
+            "en": "What had they mocked? At-Tabari answers: the punishment of Allah, which they used to urge their messengers to hurry on, in mockery and ridicule. Al-Muyassar says the same, and as-Sa'di also makes it the punishment. Al-Qurtubi has the penalty for their mockery of what the messengers brought. Ibn Kathir puts it as what they used to deny and think too remote ever to happen. Then at-Tabari reports Mujahid with a different gloss: what their messengers brought them of the truth.",
+            "bn": "তারা কী নিয়ে বিদ্রূপ করত? তাবারীর উত্তর: আল্লাহর সেই শাস্তি, যা জলদি এনে দেখানোর জন্য তারা ঠাট্টা-মশকরা করে রাসূলদের তাগাদা দিত। মুয়াসসারও তা-ই বলে, আর সা'দীও একে শাস্তি হিসেবেই পড়েন। কুরতুবীর কথায়, রাসূলদের আনা বার্তা নিয়ে বিদ্রূপ করার শাস্তি। ইবন কাসীর বলেন, যা তারা মিথ্যা বলত আর কোনোদিন ঘটবে বলে ভাবতেই পারত না। তারপর তাবারী মুজাহিদের ভিন্ন একটি ব্যাখ্যা আনেন: রাসূলগণ তাদের কাছে যে হক নিয়ে এসেছিলেন, সেটাই।"
+          },
+          {
+            "en": "At-Tabari introduces Mujahid's line as agreeing with his own, yet its wording is wider. On the first reading the thing mocked is the threatened punishment; on the second it is the whole truth the messengers carried. Both are set down here as the commentators set them down. Put at-Tabari's gloss beside Mujahid's first report and the verse turns back on itself. The knowledge they were glad of was the claim that they would not be punished, and what surrounded them was exactly that punishment.",
+            "bn": "তাবারী মুজাহিদের কথাটি আনেন নিজের মতের সমর্থন হিসেবে, তবু এর শব্দগুলো আরও প্রশস্ত। প্রথম পাঠে বিদ্রূপের বিষয় ছিল সতর্ক করে দেওয়া শাস্তি। দ্বিতীয় পাঠে তা রাসূলদের আনা পুরো হক। তাফসীরকারেরা যেভাবে রেখেছেন, দুটি পাঠই এখানে সেভাবে রাখা হলো। তাবারীর ব্যাখ্যাকে মুজাহিদের প্রথম বর্ণনার পাশে রাখলে আয়াতটি যেন নিজের দিকেই ঘুরে আসে। যে জ্ঞান নিয়ে তারা খুশি ছিল, তা ছিল এই দাবি যে তাদের শাস্তি হবে না। আর যা তাদের ঘিরে ফেলল, তা ঠিক সেই শাস্তিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Passage, Not a Verdict",
+          "bn": "একটি অংশ, কোনো রায় নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith to it or reports an occasion of its revelation. Its setting is its placement in the closing passage of Surah Ghafir, which Ibn Kathir treats as a single account running from 40:82 to 40:85: the strength of the earlier nations, the reason it failed them, their belief at the sight of the punishment, and the verdict on that belief. Verse 40:83 is the hinge of that passage, the point at which the proofs arrive and are turned away.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করে না, নাযিলের কোনো উপলক্ষও বর্ণনা করে না। আয়াতটির প্রেক্ষাপট হলো সূরা গাফিরের সমাপনী অংশে তার অবস্থান। ইবন কাসীর ৪০:৮২ থেকে ৪০:৮৫ পর্যন্ত আয়াতগুলোকে একটানা একটিমাত্র বর্ণনা হিসেবে পড়েন। আগের জাতিগুলোর শক্তি, সে শক্তি কেন কাজে এল না, শাস্তি দেখে তাদের ঈমান আনা, আর সেই ঈমানের পরিণতি। ৪০:৮৩ সেই অংশের কবজা। এখানেই প্রমাণ এসে পৌঁছায়, আর এখানেই তা ফিরিয়ে দেওয়া হয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: nations that denied their messengers, and what came upon them. It licenses nothing against any living person or community, and it gives no reader a verdict on anyone else's learning or anyone else's end. The applications that as-Sa'di and al-Muyassar make remain their words, reported under their names. The verse was told to listeners about people before them, and the listener it addresses most directly is whoever is reading it now.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা তার শব্দে আছে: কিছু জাতি নিজেদের রাসূলদের মিথ্যা বলেছিল, আর তাদের উপর যা নেমে এসেছিল। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অন্য কারও বিদ্যা বা অন্য কারও পরিণতি নিয়ে রায় দেওয়ার অধিকারও কোনো পাঠককে দেয় না। সা'দী ও মুয়াসসারের প্রয়োগ তাঁদেরই কথা, এখানে তাঁদের নামেই উল্লেখ করা হয়েছে। আয়াতটি শ্রোতাদের শোনানো হয়েছিল তাদের আগের লোকদের কাহিনি হিসেবে। আর আজ এর সবচেয়ে সরাসরি সম্বোধন তার প্রতি, যে এখন এটি পড়ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answers Settled Before the Proof",
+          "bn": "প্রমাণের আগেই তৈরি উত্তর"
+        },
+        "p": [
+          {
+            "en": "Verse 40:75 has already looked at gladness itself, the joy that has no right behind it. This verse asks something narrower: what becomes of people who hold their answer before the proof arrives. In Mujahid's report the answer came first, we know better than them, and everything the messengers said then had to pass a test the hearers had already set. The next verse, 40:84, shows that certainty breaking only when they saw the punishment. Then they said, we believe in Allah alone.",
+            "bn": "খুশি হওয়ার বিষয়টি, অর্থাৎ যে খুশির পেছনে কোনো হক নেই, ৪০:৭৫ আয়াতে আগেই আলোচিত হয়েছে। এ আয়াত তার চেয়ে সরু একটা প্রশ্ন তোলে: প্রমাণ আসার আগেই যাদের হাতে উত্তর তৈরি, তাদের কী হয়? মুজাহিদের বর্ণনায় উত্তরটা এসেছিল আগে: আমরা তাদের চেয়ে বেশি জানি। এরপর রাসূলগণ যা-ই বলুন, তাকে পার হতে হতো শ্রোতাদের আগে থেকে ঠিক করে রাখা এক পরীক্ষা। পরের আয়াত ৪০:৮৪ দেখায়, সেই নিশ্চয়তা ভাঙল কেবল শাস্তি চোখে দেখার পর। তখন তারা বলল, আমরা এক আল্লাহর উপর ঈমান আনলাম।"
+          },
+          {
+            "en": "So the verse comes back as a question. What do I hold so comfortably that a clear proof against it would feel like an insult rather than a gift? Do I understand the outward working of my life, my trade, my skills, my plans, far better than I understand where it is heading? Is there anything about the unseen I have treated lightly that I would never treat lightly if I could see its end? The people in this verse learned the answer only when the thing they mocked was already around them.",
+            "bn": "তাই আয়াতটি প্রশ্ন হয়ে আমার কাছেই ফিরে আসে। কোন ধারণা আমি এত আরামে আঁকড়ে আছি যে তার বিপক্ষে স্পষ্ট প্রমাণ এলে সেটাকে উপহার না ভেবে অপমান মনে হবে? জীবনের বাইরের কলকবজা, আমার ব্যবসা, দক্ষতা আর পরিকল্পনা আমি যতটা বুঝি, জীবনটা কোথায় গিয়ে থামছে, তা কি তার চেয়ে অনেক কম বুঝি? গায়েবের এমন কিছু কি আছে যাকে আমি হালকাভাবে নিয়েছি, অথচ তার পরিণতি চোখে দেখতে পেলে কখনোই হালকাভাবে নিতাম না? এ আয়াতের লোকেরা উত্তরটা জেনেছিল তখন, যখন যা নিয়ে তারা বিদ্রূপ করত তা ইতিমধ্যেই তাদের চারপাশ ঘিরে দাঁড়িয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "40:85": {
     "sections": [
       {

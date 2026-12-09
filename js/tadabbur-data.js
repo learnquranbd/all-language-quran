@@ -53169,6 +53169,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count the benefits you were given, and remember that every need you reach, you reach because Allah carried you there; thank Him for the journey as well as the arrival.",
     "lessonBn": "যত উপকার পেয়েছেন তা গুনে দেখুন, আর মনে রাখুন, যে প্রয়োজনেই পৌঁছান, পৌঁছান আল্লাহ আপনাকে বয়ে নিয়ে গেছেন বলে। তাই শুধু পৌঁছানোর জন্য নয়, পুরো সফরের জন্যই তাঁর শুকরিয়া আদায় করুন।"
+  },
+  "40:83": {
+    "reflectionEn": "Messengers came with proofs plain enough to see, and the people who heard them were not short of learning. They had numbers, strength and works left on the land, and a settled view of how things end: no rising and no reckoning. So they were pleased with what they already held, and turned away. The verse does not blame them for knowing. It says they rested content in their own store while the very thing they used to laugh at closed in around them. Knowledge becomes a wall when it is held as the last word. I can read widely and still never ask whether what I know leaves room for what Allah has sent. What am I so pleased with that I have stopped listening?",
+    "reflectionBn": "রাসূলগণ এলেন এমন প্রমাণ নিয়ে, যা চোখ মেললেই দেখা যায়। যারা শুনল, বিদ্যার অভাব তাদের ছিল না। লোকবল ছিল, শক্তি ছিল, মাটিতে রেখে যাওয়া কীর্তিও ছিল। শেষ পরিণতি নিয়েও তাদের একটা পাকা ধারণা ছিল: আবার ওঠানো হবে না, কোনো হিসাবও হবে না। তাই নিজেদের ঝুলিতে যা ছিল তাতেই তারা খুশি থাকল, আর মুখ ফিরিয়ে নিল। জানার জন্য আয়াত তাদের দোষ দেয় না। দোষ দেয় এ জন্য যে নিজেদের পুঁজি নিয়েই তারা তৃপ্ত হয়ে বসে রইল, আর যা নিয়ে তারা হাসাহাসি করত, সেটাই চারদিক থেকে তাদের ঘিরে ধরল। জ্ঞানকে শেষ কথা বানিয়ে ফেললে সেটাই দেয়াল হয়ে দাঁড়ায়। অনেক পড়াশোনা করেও আমি হয়তো কখনো নিজেকে জিজ্ঞেস করিনি, আমার জানার ভেতরে আল্লাহর পাঠানো কথার জায়গা আছে কি না। কোন জিনিস নিয়ে আমি এতটা খুশি যে শোনাই বন্ধ করে দিয়েছি?",
+    "pointsEn": [
+      "What do I treat as already settled, so that I no longer weigh it against what Allah has sent?",
+      "When a clear proof unsettles a view I hold, is my first move to examine the proof or to defend the view?",
+      "Which of my skills or qualifications makes me feel I no longer need reminding?",
+      "Is there anything about the Hereafter I have joked about that I would not joke about if I could see how it ends?",
+      "Do I understand the outward side of my life far better than I understand where it is heading?"
+    ],
+    "pointsBn": [
+      "কোন বিষয়কে আমি আগেই মীমাংসিত ধরে নিয়েছি, ফলে আল্লাহর পাঠানো কথার সঙ্গে সেটাকে আর মিলিয়ে দেখি না?",
+      "স্পষ্ট কোনো প্রমাণ যখন আমার কোনো ধারণাকে নাড়িয়ে দেয়, তখন আমি প্রথমে প্রমাণটা খতিয়ে দেখি, নাকি ধারণাটা বাঁচাতে নেমে পড়ি?",
+      "আমার কোন দক্ষতা বা কোন ডিগ্রি আমাকে এমন ভাবায় যে আমার আর নসিহতের দরকার নেই?",
+      "আখিরাতের এমন কিছু নিয়ে কি কখনো ঠাট্টা করেছি, যার পরিণতি চোখে দেখতে পেলে আর ঠাট্টা করতাম না?",
+      "জীবনের বাইরের দিকটা আমি যতটা বুঝি, জীবন কোথায় গিয়ে থামবে সেটা কি তার চেয়ে অনেক কম বুঝি?"
+    ],
+    "lessonEn": "Hold what you know with humility and let the clear proofs Allah sends correct it, instead of resting content with your own learning and mocking what you have not yet seen.",
+    "lessonBn": "যা জানেন তা বিনয়ের সঙ্গে ধরে রাখুন, আর আল্লাহর পাঠানো স্পষ্ট প্রমাণকে তা শুধরে দেওয়ার সুযোগ দিন। নিজের বিদ্যায় তৃপ্ত হয়ে যা এখনো দেখেননি তা নিয়ে বিদ্রূপ করবেন না।"
   }
 };
 
