@@ -47693,6 +47693,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When one task is done, take up the next with the means Allah gave you; the untold road between milestones is part of the work, not a gap in it.",
     "lessonBn": "একটা কাজ শেষ হলে আল্লাহর দেওয়া উপায় হাতে নিয়ে পরের কাজ ধরুন। দুই মাইলফলকের মাঝের না-বলা পথটাও কাজেরই অংশ, ফাঁকা সময় নয়।"
+  },
+  "18:101": {
+    "reflectionEn": "On that Day Hell is set out before the disbelievers, and the verse says who they were: people whose eyes, in this world, sat under a cover from Allah's Reminder, and who could not bear to hear. Their sight was not gone and their ears were not stopped. The signs were before them and the Qur'an was recited to them, yet nothing went in. Some explain it as aversion, since a person who resents a speaker cannot lend him an ear. Others say they did not understand. Either way, the cover grew in this life and is only seen for what it was in the next. So the question turns to me: when the Reminder reaches me, do my eyes stay open, and can I still bear to listen?",
+    "reflectionBn": "সেদিন জাহান্নামকে কাফিরদের সামনে মেলে ধরা হবে। তারপর আয়াতটি জানিয়ে দেয় তারা কারা ছিল। দুনিয়াতে তাদের চোখ আল্লাহর জিকির থেকে আবরণে ঢাকা ছিল, আর তারা শুনতেও পারত না। অথচ চোখের দৃষ্টি হারায়নি, কানও বন্ধ হয়নি। নিদর্শন চোখের সামনেই ছিল, কুরআন তাদের পড়ে শোনানো হয়েছে, তবু ভেতরে কিছুই ঢোকেনি। কেউ এর কারণ বলেন বিদ্বেষ: যাকে মানুষ অপছন্দ করে, তার কথায় কান দিতে পারে না। কেউ বলেন, তারা আসলে কিছু বুঝতই না। যেভাবেই বুঝি, আবরণটা জমেছিল এই জীবনে, আর তার আসল চেহারা ধরা পড়বে পরের জীবনে। তাই প্রশ্নটা এখন আমার দিকে ফেরে। জিকির যখন আমার কাছে পৌঁছায়, আমার চোখ কি খোলা থাকে? আর শোনার সহ্যটুকু কি আমার এখনো আছে?",
+    "pointsEn": [
+      "Which verse or reminder do I usually skim past without letting it reach me, and what keeps it out?",
+      "Is there a true word I find hard to hear only because I dislike the person saying it?",
+      "When did I last look at something in the world around me and let it remind me of Allah?",
+      "Do I read this verse to measure my own attention, or to put a label on people I disagree with?",
+      "What one small habit could keep my eyes and ears open to the Qur'an this week?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত বা কোন উপদেশ আমি সাধারণত চোখ বুলিয়েই পার হয়ে যাই, মনে পৌঁছাতে দিই না? কী সেটাকে আটকে রাখে?",
+      "এমন কোনো সত্য কথা কি আছে, যা শুনতে আমার কষ্ট হয় শুধু এ কারণে যে বক্তাকে আমি পছন্দ করি না?",
+      "চারপাশের কোনো কিছুর দিকে তাকিয়ে শেষ কবে আল্লাহর কথা মনে পড়েছিল?",
+      "এ আয়াত আমি কি নিজের মনোযোগ মাপতে পড়ি, নাকি যাদের সঙ্গে আমার মতের মিল নেই তাদের গায়ে তকমা লাগাতে?",
+      "এ সপ্তাহে কোন ছোট্ট অভ্যাসটা কুরআনের দিকে আমার চোখ-কান খোলা রাখতে পারে?"
+    ],
+    "lessonEn": "Keep your eyes and ears open to Allah's Reminder now; a cover can grow unnoticed in this life and is only seen for what it was on the Day.",
+    "lessonBn": "আল্লাহর জিকিরের দিকে এখনই চোখ-কান খোলা রাখুন। আবরণ এই জীবনে নিঃশব্দে জমে ওঠে, আর তার আসল চেহারা দেখা যায় কেবল সেই দিনে।"
   }
 };
 

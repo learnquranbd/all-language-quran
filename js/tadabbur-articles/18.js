@@ -7555,6 +7555,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:101": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Disbelievers, Defined",
+          "bn": "সেই কাফির কারা"
+        },
+        "p": [
+          {
+            "en": "Alladhina kanat a'yunuhum: those whose eyes had been. The verse has no main verb of its own and leans back on 18:100, where Hell is set out on that Day for the disbelievers, lil-kafirin. Al-Qurtubi gives the grammar in one phrase: alladhina is in the genitive, as a description of al-kafirin. At-Tabari reads the two verses as a single sentence in the same way: We presented Hell that day to the disbelievers who would not look into Allah's signs. Verse 101, then, defines the word that closed the verse before it.",
+            "bn": "আল্লাযীনা কানাত আ'য়ুনুহুম: যাদের চোখ ছিল। আয়াতটির শুরু একটি সম্বন্ধসূচক শব্দ দিয়ে, নিজস্ব কোনো মূল ক্রিয়া এতে নেই। তাই এটি ভর দেয় আগের আয়াত ১৮:১০০-এর উপর, যেখানে বলা হয়েছে সেদিন জাহান্নাম কাফিরদের সামনে মেলে ধরা হবে। কুরতুবী ব্যাকরণটা এক কথায় বলে দেন: আল্লাযীনা শব্দটি যেরযুক্ত, আল-কাফিরীন শব্দের বিশেষণ হিসেবে। তাবারীও দুই আয়াতকে একটানা এক বাক্য হিসেবে পড়েন: আমি সেদিন জাহান্নাম পেশ করলাম সেই কাফিরদের সামনে, যারা আল্লাহর নিদর্শনের দিকে তাকাত না। অর্থাৎ আগের আয়াত যে শব্দে শেষ হয়েছে, ১০১ নম্বর আয়াত সেই শব্দেরই পরিচয় দিচ্ছে।"
+          },
+          {
+            "en": "The definition looks backwards. The verb is kanat, had been, and from the vantage of that Day it points to a life already finished. Al-Muyassar makes this explicit by adding fi d-dunya, in the world, and as-Sa'di opens the same way: in the world their eyes were in a covering. At-Tabari also relays Ibn Zayd's short gloss on the phrase: these are the people of disbelief. The verse describes how these people used their eyes and ears long before the fire was ever shown to them.",
+            "bn": "পরিচয়টা দেওয়া হচ্ছে পেছন ফিরে তাকিয়ে। ক্রিয়াটি কানাত, অর্থাৎ ছিল। সেদিনের জায়গা থেকে তা ইঙ্গিত করে এমন এক জীবনের দিকে, যা আগেই ফুরিয়ে গেছে। মুয়াসসার কথাটা খোলাসা করে দেয় 'ফিদ দুনয়া', দুনিয়াতে, শব্দটি যোগ করে। সা'দীও একইভাবে শুরু করেন: দুনিয়াতে তাদের চোখ ছিল আবরণে ঢাকা। তাবারী ইবন যায়দের ছোট্ট একটি ব্যাখ্যাও উদ্ধৃত করেন: এরা কুফরের লোক। আয়াতে আছে এই মানুষগুলো নিজেদের চোখ-কান কীভাবে ব্যবহার করেছিল তার কথা, আগুন তাদের দেখানোর অনেক আগে।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English of his tafsir on 18:100, says Hell is brought forth for them to see before they enter it, which deepens their grief, and he cites a report that Muslim includes in his Sahih (2842), from Abdullah ibn Mas'ud: \"Hell would be brought on that day (the Day of Judgment) with seventy thousand bridles, and seventy thousand angels dragging each bridle.\" That narration belongs to the verse before this one. None of the commentaries fetched for 18:101 itself attaches a hadith to it.",
+            "bn": "ইবন কাসীরের তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ১৮:১০০ আয়াতের আলোচনায় আছে: প্রবেশের আগেই জাহান্নাম তাদের সামনে আনা হবে যাতে তারা তার আযাব দেখে নেয়, আর এতে তাদের দুঃখ আরও বাড়বে। সেখানে তিনি আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা উদ্ধৃত করেন, যা ইমাম মুসলিম তাঁর সহীহ গ্রন্থে (২৮৪২) এনেছেন: \"সেদিন জাহান্নামকে আনা হবে, তার থাকবে সত্তর হাজার লাগাম, প্রতিটি লাগামের সঙ্গে থাকবে সত্তর হাজার ফেরেশতা, যারা তা টেনে আনবে।\" (আমাদের অনুবাদ) এ বর্ণনা আগের আয়াতের সঙ্গে যুক্ত। ১৮:১০১ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Veil Where Sight Should Be",
+          "bn": "দৃষ্টির উপর পর্দা"
+        },
+        "p": [
+          {
+            "en": "Fi ghita'in: in a covering. Al-Baghawi defines the word twice over: it means a ghisha', a wrapping, and a ghita' is whatever a thing is covered and screened with. The verse does not call these eyes blind or missing. It places them inside something. Al-Qurtubi draws the picture: they are like someone whose eye is covered, so he does not look at the proofs of Allah. Al-Muyassar says the same in its plain way: so their eyes did not see My signs. The organ is intact; the seeing has stopped.",
+            "bn": "ফী গিতা': আবরণের ভেতরে। বাগাভী শব্দটির অর্থ দুইভাবে বলেন: এর মানে গিশা', মোড়ক; আর গিতা' হলো এমন জিনিস, যা দিয়ে কোনো কিছু ঢেকে আড়াল করা হয়। আয়াত এই চোখগুলোকে অন্ধ বলেনি, নষ্ট হয়ে গেছে তাও বলেনি। বলেছে, সেগুলো কিছু একটার ভেতরে ঢাকা পড়ে আছে। কুরতুবী ছবিটা এঁকে দেন: তারা যেন এমন লোক, যার চোখ ঢেকে রাখা, তাই আল্লাহর দলীল-প্রমাণের দিকে সে তাকায় না। মুয়াসসার সহজ ভাষায় একই কথা বলে: ফলে তাদের চোখ আমার নিদর্শন দেখত না। চোখ ঠিকই আছে, দেখাটা থেমে গেছে।"
+          },
+          {
+            "en": "The phrase that follows is odd on a first reading: a covering 'an dhikri, from My remembrance. Dhikr is usually something said or heard, not something looked at. The glosses show how an eye can be shut to it. At-Tabari explains that they would not look into Allah's signs and think about them, nor ponder His proofs and take a lesson from them, so as to be reminded and turn back to His oneness. On this reading the signs are themselves a reminder, and what the covered eye misses is the reminding in them.",
+            "bn": "এর পরের শব্দগুলো প্রথম পড়ায় একটু অদ্ভুত লাগে: আবরণ 'আন যিকরী', আমার জিকির থেকে। জিকির তো সাধারণত মুখে বলার বা কানে শোনার জিনিস, চোখে দেখার নয়। তাহলে চোখ কীভাবে জিকির থেকে ঢাকা পড়ে? তাফসীরগুলো এর জবাব দেয়। তাবারী বলেন, তারা আল্লাহর নিদর্শনের দিকে তাকিয়ে চিন্তা করত না, তাঁর প্রমাণগুলো ভেবে দেখে শিক্ষা নিত না। নিলে তাদের মনে পড়ত, আর তারা আল্লাহর তাওহীদের দিকে ফিরে আসত। এই পাঠে নিদর্শনগুলো নিজেরাই এক একটা স্মরণ। ঢাকা চোখ যা হারায়, তা হলো সেগুলোর ভেতরের মনে করিয়ে দেওয়াটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What My Remembrance Covers",
+          "bn": "জিকির বলতে কী বোঝায়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi lists what My remembrance stands for here: faith and the Qur'an, guidance and clear explanation. He then adds a second view, introduced as it is said: from seeing the proofs. As-Sa'di takes the first line and names it directly: they turned away from the Wise Reminder, the Noble Qur'an. So the commentators fetched here point two ways, to the revealed Reminder that is recited and to the signs and proofs that are seen.",
+            "bn": "এখানে 'আমার জিকির' বলতে কী বোঝায়, বাগাভী তার একটা তালিকা দেন: ঈমান ও কুরআন, হিদায়াত ও স্পষ্ট বর্ণনা। তারপর 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: দলীল-প্রমাণ দেখা থেকে। সা'দী প্রথম পথটাই ধরেন এবং সরাসরি নাম বলেন: তারা মুখ ফিরিয়ে নিয়েছিল প্রজ্ঞাময় উপদেশ, সম্মানিত কুরআন থেকে। ফলে এখানে দেখা তাফসীরগুলো দুই দিকে ইশারা করে। একদিকে নাযিল হওয়া জিকির, যা তিলাওয়াত করে শোনানো হয়। অন্যদিকে নিদর্শন ও প্রমাণ, যা চোখে দেখা যায়।"
+          },
+          {
+            "en": "As-Sa'di then joins the verse to two others. He recalls the disbelievers' own words, Our hearts are within coverings from that to which you invite us (41:5), and adds that in their eyes are coverings which keep them from seeing Allah's beneficial signs, as Allah says, and over their vision is a veil (2:7). The word he uses for the signs is worth noticing: nafi'a, the ones that would have done them good. The cover did not hide something neutral. It hid the very thing that could have helped them.",
+            "bn": "এরপর সা'দী আয়াতটিকে আরও দুটি আয়াতের সঙ্গে জুড়ে দেন। তিনি কাফিরদের নিজেদের কথা মনে করিয়ে দেন: তুমি আমাদের যেদিকে ডাকছ, সে বিষয়ে আমাদের অন্তর আবরণে ঢাকা (৪১:৫)। সঙ্গে বলেন, তাদের চোখেও এমন আবরণ আছে, যা আল্লাহর উপকারী নিদর্শন দেখতে দেয় না, যেমন আল্লাহ বলেছেন: আর তাদের দৃষ্টির উপর আছে পর্দা (২:৭)। নিদর্শনগুলোর জন্য তিনি যে শব্দ বেছেছেন, তা খেয়াল করার মতো: নাফি'আ, যা তাদের উপকারে আসত। আবরণটা কোনো মামুলি জিনিস ঢেকে রাখেনি। ঢেকে রেখেছিল ঠিক সেটাই, যা তাদের বাঁচাতে পারত।"
+          },
+          {
+            "en": "Ibn Kathir explains the covering with three verbs of the same shape: ta'amaw, taghafalu, tasammu. They made themselves blind, made themselves heedless and made themselves deaf to accepting guidance and following the truth. Each verb describes something the people did, not something that merely happened to them. He then cites 43:36: whoever turns away from the remembrance of the Most Merciful, We assign to him a devil, and he becomes his companion. In that verse the turning away comes first, and the companion follows it.",
+            "bn": "ইবন কাসীর আবরণের ব্যাখ্যা দেন একই গড়নের তিনটি ক্রিয়া দিয়ে: তা'আমাও, তাগাফালু, তাসাম্মু। অর্থাৎ হিদায়াত গ্রহণ আর সত্যের অনুসরণের ব্যাপারে তারা নিজেরাই অন্ধ সেজেছিল, নিজেরাই উদাসীন হয়েছিল, নিজেরাই কানে তালা দিয়েছিল। প্রতিটি ক্রিয়া বলছে তারা নিজেরা কী করেছিল, কেবল তাদের সঙ্গে কী ঘটেছিল তা নয়। এরপর তিনি ৪৩:৩৬ উদ্ধৃত করেন: যে দয়াময়ের জিকির থেকে মুখ ফিরিয়ে নেয়, আমি তার জন্য এক শয়তান নিয়োজিত করি, সে হয় তার সঙ্গী। সে আয়াতে আগে আসে মুখ ফেরানো, তারপর আসে সঙ্গী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ears That Could Not Bear It",
+          "bn": "যে কান সইতে পারত না"
+        },
+        "p": [
+          {
+            "en": "Wa kanu la yastati'una sam'an: and they were not able to hear. The verb comes from istita'a, capacity. At-Tabari glosses it with la yutiquna, they could not bear: they could not bear to hear the remembrance with which Allah reminded them, and the explanation He made plain to them in the verses of His Book. Al-Qurtubi uses the same verb: they could not bear to hear the speech of Allah, so they are like the deaf. Al-Muyassar has it as being unable to bear hearing My proofs that lead to faith in Me and in My Messenger.",
+            "bn": "ওয়া কানূ লা ইয়াসতাতী'ঊনা সাম'আ: আর তারা শুনতেও সক্ষম ছিল না। ক্রিয়াটি এসেছে ইসতিতা'আ থেকে, যার অর্থ সামর্থ্য। তাবারী এর ব্যাখ্যা করেন 'লা ইউতীকূন' দিয়ে, অর্থাৎ তারা সইতে পারত না। আল্লাহ যে জিকির দিয়ে তাদের উপদেশ দিয়েছিলেন, আর নিজের কিতাবের আয়াতে যে বর্ণনা স্পষ্ট করে দিয়েছিলেন, তা শোনা তাদের সহ্য হতো না। কুরতুবীও একই ক্রিয়া ব্যবহার করেন: তারা আল্লাহর কালাম শুনতে পারত না, তাই তারা বধিরের মতো। মুয়াসসারের ভাষায়, যে প্রমাণগুলো আমার উপর আর আমার রাসূলের উপর ঈমানের দিকে পৌঁছে দেয়, সেগুলো শোনা তাদের সহ্য হতো না।"
+          },
+          {
+            "en": "The two halves of the verse make a pair. The first concerns the eye and the signs that are seen; the second concerns the ear and the words that are recited. Al-Muyassar keeps the pairing visible: their eyes did not see My signs, and they could not bear to hear My proofs. The verse does not say these people were deaf. Sound reached them. What failed was hearing of the kind that counts, which al-Baghawi names exactly: sam' al-qabul wa l-iman, the hearing that accepts and believes. Why that hearing failed is where the commentators part ways.",
+            "bn": "আয়াতের দুই অংশ মিলে একটা জোড়া তৈরি করে। প্রথম অংশ চোখ নিয়ে, যা দেখা যায় সেই নিদর্শন নিয়ে। দ্বিতীয় অংশ কান নিয়ে, যা তিলাওয়াত করা হয় সেই কথা নিয়ে। মুয়াসসার জোড়াটা চোখের সামনে রাখে: তাদের চোখ আমার নিদর্শন দেখত না, আর আমার প্রমাণ শোনা তাদের সহ্য হতো না। আয়াত বলেনি এরা কানে কালা ছিল। আওয়াজ তাদের কানে পৌঁছাত। ব্যর্থ হয়েছিল আসল শোনাটা। বাগাভী তার নাম দেন একেবারে নির্দিষ্ট করে: সাম'উল কাবূলি ওয়াল ঈমান, এমন শোনা যা গ্রহণ করে আর ঈমান আনে। সেই শোনা কেন ব্যর্থ হলো, এখানেই তাফসীরকারদের পথ আলাদা হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Accounts of the Deafness",
+          "bn": "না শোনার তিন ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The first account is at-Tabari's. They could not bear to hear, he says, because Allah forsook them, because wretchedness, shaqa', overcame them, and because they were taken up with disbelief in Allah and obedience to Satan. Had it been otherwise, he adds, they would have taken heed, reflected, and come to know guidance from misguidance and disbelief from faith. Al-Baghawi's first explanation has the same core in fewer words: they could not hear with the hearing of acceptance, because wretchedness had overcome them.",
+            "bn": "প্রথম ব্যাখ্যা তাবারীর। তিনি বলেন, তারা শুনতে সইতে পারত না, কারণ আল্লাহ তাদের সাহায্য থেকে বঞ্চিত করে ছেড়ে দিয়েছিলেন, দুর্ভাগ্য বা শাকা' তাদের উপর চেপে বসেছিল, আর তারা আল্লাহর সঙ্গে কুফরি ও শয়তানের আনুগত্যে ডুবে ছিল। তা না হলে, তিনি যোগ করেন, তারা উপদেশ নিত, ভেবে দেখত। হিদায়াত আর গোমরাহি, কুফর আর ঈমানের তফাত চিনে নিত। বাগাভীর প্রথম ব্যাখ্যার মূল কথাও তাই, শুধু কম কথায়: গ্রহণ করার মতো করে তারা শুনতে পারত না, কারণ দুর্ভাগ্য তাদের কাবু করে ফেলেছিল।"
+          },
+          {
+            "en": "The second account is aversion. As-Sa'di says they could not hear the signs that lead to faith because they hated the Qur'an and the Messenger, for the one who hates cannot lend his hearing to the speech of the one he hates. Al-Baghawi records a view close to this, introduced with it is said: they were unable to hear from the Messenger of Allah ﷺ what he recited to them, so fierce was the enmity, just as a man says, I cannot hear anything from so-and-so, because of enmity. Here the ear is held shut from inside.",
+            "bn": "দ্বিতীয় ব্যাখ্যা বিদ্বেষ। সা'দী বলেন, ঈমানের দিকে পৌঁছে দেয় এমন আয়াত তারা শুনতে পারত না, কারণ কুরআন আর রাসূলের প্রতি তাদের ছিল ঘৃণা। আর যে ঘৃণা করে, সে যাকে ঘৃণা করে তার কথায় কান পাততে পারে না। বাগাভী 'বলা হয়' দিয়ে এর কাছাকাছি একটি মত আনেন: রাসূলুল্লাহ ﷺ তাদের যা তিলাওয়াত করে শোনাতেন, শত্রুতা এত তীব্র ছিল যে তারা তা শুনতে পারত না। যেমন কেউ বলে, শত্রুতার কারণে অমুকের কাছ থেকে আমি কিছুই শুনতে পারি না। এই পাঠে কানটা বন্ধ হয়ে আছে ভেতর থেকে।"
+          },
+          {
+            "en": "The third account places the failure in understanding. At-Tabari relays from Mujahid, through Ibn Abi Najih by two chains, la ya'qilun, they did not understand, and through Ibn Jurayj, la ya'lamun, they did not know. Al-Baghawi lists they did not understand as a further view. Ibn Kathir says they did not grasp from Allah His command and His prohibition. The sources set these three side by side. Nothing fetched for this verse ranks them, and this article does not choose.",
+            "bn": "তৃতীয় ব্যাখ্যা ব্যর্থতাকে রাখে বোঝার জায়গায়। তাবারী মুজাহিদ থেকে উদ্ধৃত করেন। ইবন আবী নাজীহের দুটি সূত্রে তাঁর কথা: লা ইয়া'কিলূন, তারা বুঝত না। আর ইবন জুরাইজের সূত্রে: লা ইয়া'লামূন, তারা জানত না। বাগাভী 'তারা বুঝত না' কথাটিকে আরেকটি মত হিসেবে উল্লেখ করেন। ইবন কাসীর বলেন, আল্লাহর আদেশ-নিষেধ তারা বুঝে নিত না। উৎসগুলো এই তিনটি ব্যাখ্যা পাশাপাশি রেখেছে। এ আয়াতের জন্য দেখা কোনো লেখা এদের মধ্যে ক্রম ঠিক করেনি, এ লেখাও কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Able, Yet Not Excused",
+          "bn": "অক্ষম, তবু অজুহাতহীন"
+        },
+        "p": [
+          {
+            "en": "A reader may ask how people can be faulted for what they were not able to do. The commentators fetched here do not treat the inability as an excuse. At-Tabari names, in one sentence, Allah's forsaking of them and their own absorption in disbelief and in obeying Satan, and lets both causes stand together. Ibn Kathir's verbs place the act with the people themselves. Theologians have long debated how such statements fit together. The commentaries on this verse do not take that debate up, and this article does not try to settle it either.",
+            "bn": "পাঠকের মনে প্রশ্ন জাগতে পারে: যা করার সামর্থ্যই ছিল না, তার জন্য মানুষকে দোষ দেওয়া হয় কীভাবে? এখানে দেখা তাফসীরগুলো এই অক্ষমতাকে অজুহাত হিসেবে গণ্য করে না। তাবারী একই বাক্যে দুটো কারণ বলেন। একদিকে আল্লাহ তাদের ছেড়ে দিয়েছিলেন, অন্যদিকে তারা নিজেরাই কুফরি আর শয়তানের আনুগত্যে মগ্ন ছিল। দুটোকেই তিনি পাশাপাশি থাকতে দেন। ইবন কাসীরের ক্রিয়াগুলো কাজের দায় রাখে মানুষগুলোর নিজেদের কাঁধে। এমন কথাগুলো কীভাবে একসঙ্গে মেলে, তা নিয়ে কালামবিদদের মধ্যে দীর্ঘ বিতর্ক আছে। এ আয়াতের তাফসীরগুলো সে বিতর্কে ঢোকেনি, এ লেখাও তার মীমাংসা করতে চাইছে না।"
+          },
+          {
+            "en": "As-Sa'di frames the whole verse before he explains a word of it: this is the trace of their deeds and the recompense of their actions. He ends on the same note. Once the paths of knowledge and good were screened from them, they had no hearing, no sight and no beneficial intellect; they disbelieved in Allah, rejected His signs and denied His messengers, and so they earned Hell, an evil destination. On his telling, the covering on the eye and the failure of the ear grew out of what these people did, and that Day only shows the harvest.",
+            "bn": "কোনো শব্দের ব্যাখ্যায় যাওয়ার আগেই সা'দী পুরো আয়াতের একটা কাঠামো দাঁড় করান: এ হলো তাদের আমলের চিহ্ন, তাদের কাজের প্রতিফল। শেষও করেন একই সুরে। জ্ঞান আর কল্যাণের পথ যখন তাদের সামনে থেকে আড়াল হয়ে গেল, তখন তাদের না রইল শোনার কান, না দেখার চোখ, না উপকারী বুদ্ধি। তারা আল্লাহর সঙ্গে কুফরি করল, তাঁর আয়াত অস্বীকার করল, তাঁর রাসূলদের মিথ্যাবাদী বলল। ফলে জাহান্নাম তাদের প্রাপ্য হলো, আর তা কত নিকৃষ্ট ঠিকানা। তাঁর বর্ণনায়, চোখের আবরণ আর কানের অক্ষমতা জন্মেছিল এদের নিজেদের কাজ থেকেই। সেদিন কেবল সেই ফসলটা সামনে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Heart to the Eye",
+          "bn": "অন্তর থেকে চোখে"
+        },
+        "p": [
+          {
+            "en": "This is not the first time the surah has spoken of coverings. In 18:57 it describes people reminded of their Lord's signs who turn away, with coverings over their hearts and heaviness in their ears; the article on that verse deals with those words. Verse 101 does not repeat them. It speaks of eyes rather than hearts, and of a hearing that could not be borne rather than a weight in the ear.",
+            "bn": "কাহাফ সূরায় আবরণের কথা এই প্রথম আসেনি। ১৮:৫৭ আয়াতে বলা হয়েছে এমন লোকদের কথা, যাদের রবের আয়াত দিয়ে উপদেশ দেওয়া হলে তারা মুখ ফিরিয়ে নেয়, আর তাদের অন্তরে আছে আবরণ, কানে আছে ভার। সেই শব্দগুলো নিয়ে সে আয়াতের লেখায় আলোচনা হয়েছে। ১০১ নম্বর আয়াত সেগুলো আবার বলে না। এখানে কথা অন্তরের নয়, চোখের। কানের ভারের নয়, এমন শোনার যা তারা সইতে পারত না।"
+          },
+          {
+            "en": "The verses around it complete the scene. Verse 18:102 asks whether those who disbelieve think they can take My servants as allies instead of Me, and says Hell has been prepared for them as a lodging, nuzul; Ibn Kathir, on that verse, points to 19:82. Verses 18:103 to 18:106 then describe those whose effort was lost while they thought they were doing well. And 18:107 answers with the believers who did righteous deeds, for whom the Gardens of Firdaws are a lodging, using the same word nuzul.",
+            "bn": "আশপাশের আয়াতগুলো দৃশ্যটা পূর্ণ করে। ১৮:১০২ আয়াত প্রশ্ন করে, কাফিররা কি মনে করে আমাকে ছেড়ে আমার বান্দাদের তারা অভিভাবক বানাতে পারবে? আর জানায়, তাদের মেহমানদারির জন্য জাহান্নাম প্রস্তুত, শব্দটি নুযুল। ইবন কাসীর সে আয়াতের আলোচনায় ১৯:৮২ আয়াতের দিকে ইশারা করেন। এরপর ১৮:১০৩ থেকে ১৮:১০৬ পর্যন্ত আয়াতগুলো এমন লোকদের কথা বলে, যাদের সব চেষ্টা বৃথা গেছে অথচ তারা ভেবেছে ভালো কাজই করছে। তারপর ১৮:১০৭ জবাব দেয় সেই মুমিনদের দিয়ে, যারা সৎকাজ করেছে। তাদের মেহমানদারির জন্য আছে ফিরদাউসের বাগান, আর সেখানেও শব্দটি একই, নুযুল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes Open, Ears Willing",
+          "bn": "খোলা চোখ, তৈরি কান"
+        },
+        "p": [
+          {
+            "en": "One thing should be said plainly. This verse describes the disbelievers named in 18:100, as the text describes them, on that Day. It is not a label to pin on any living person or community, and it gives no one the right to announce that a neighbour's eyes are covered or that a colleague cannot hear. What the reader can carry away is a question about his own eyes and ears.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এ আয়াত বর্ণনা করছে ১৮:১০০ আয়াতে উল্লিখিত কাফিরদের, ঠিক যেভাবে আয়াতে তাদের বর্ণনা এসেছে, সেই দিনের প্রেক্ষাপটে। এটা কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের গায়ে লাগানোর তকমা নয়। প্রতিবেশীর চোখ ঢাকা পড়ে গেছে বা সহকর্মী আর শুনতে পায় না, এমন ঘোষণা দেওয়ার অধিকারও এ আয়াত কাউকে দেয় না। পাঠক এখান থেকে নিয়ে যেতে পারেন নিজের চোখ-কান নিয়ে একটা প্রশ্ন।"
+          },
+          {
+            "en": "At-Tabari's gloss describes, by its absence, what an open eye does: it looks into Allah's signs, thinks about them, weighs His proofs, takes a lesson, is reminded, and turns back to Him. That is a practice anyone can begin, with the sky, a meal, an illness, a verse. Al-Baghawi's phrase supplies the other half: the hearing of acceptance and faith. It is possible to let the Qur'an pass through the ear every day without that kind of hearing, and possible to listen to a single verse with it.",
+            "bn": "তাবারীর ব্যাখ্যা উল্টো দিক থেকে দেখিয়ে দেয় খোলা চোখ কী করে। সে আল্লাহর নিদর্শনের দিকে তাকায়, তা নিয়ে ভাবে, তাঁর প্রমাণগুলো ওজন করে দেখে, শিক্ষা নেয়, তার মনে পড়ে, আর সে তাঁর দিকে ফিরে আসে। এ অভ্যাস যে কেউ শুরু করতে পারেন। আকাশ দেখে, খাবারের প্লেট দেখে, অসুখের দিনে, কিংবা একটা আয়াত পড়ে। বাগাভীর শব্দবন্ধ বাকি অর্ধেকটা জুগিয়ে দেয়: গ্রহণ আর ঈমানের শোনা। প্রতিদিন কুরআন কানের পাশ দিয়ে চলে যেতে পারে, অথচ এমন শোনা একবারও হয় না। আবার এমনও হয় যে একটিমাত্র আয়াত মানুষ পুরো মন দিয়ে শোনে।"
+          },
+          {
+            "en": "As-Sa'di's line about hatred works as a mirror. If dislike of a speaker can close the ear, a believer can ask whether some resentment, of a person, of a reminder, or of something the faith asks of him, is keeping a true word out. Ibn Kathir's citation of 43:36 shows that turning away comes before the companion who makes it worse. The verse speaks of a cover that grew while its owners lived, and was only seen for what it was on the Day. The time to lift it is now.",
+            "bn": "ঘৃণা নিয়ে সা'দীর কথাটা আয়নার মতো কাজ করে। বক্তার প্রতি অপছন্দ যদি কান বন্ধ করে দিতে পারে, তাহলে একজন মুমিন নিজেকে প্রশ্ন করতে পারেন: কোনো মানুষের প্রতি, কোনো উপদেশের প্রতি, কিংবা দ্বীন আমার কাছে যা চায় তার প্রতি জমে থাকা কোনো বিরক্তি কি একটা সত্য কথাকে ভেতরে ঢুকতে দিচ্ছে না? ইবন কাসীর যে ৪৩:৩৬ আয়াত এনেছেন, তা দেখায় আগে আসে মুখ ফেরানো, তারপর আসে সেই সঙ্গী, যে অবস্থা আরও খারাপ করে। আয়াতের আবরণ জমেছিল মানুষগুলো বেঁচে থাকতেই, আর তার আসল চেহারা দেখা গেল সেই দিনে। আবরণ সরানোর সময় তাই এখনই।"
+          }
+        ]
+      }
+    ]
+  },
   "18:103": {
     "sections": [
       {
