@@ -1803,6 +1803,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Many Messengers to One",
+          "bn": "বহু রাসূল থেকে একজনে"
+        },
+        "p": [
+          {
+            "en": "Verses 40:21 and 40:22 speak of messengers in the plural. Peoples stronger than the listeners left great marks on the land; their messengers kept coming to them with clear proofs, they disbelieved, and Allah seized them. Then the surah leaves the general account and gives a name: wa-laqad arsalna Musa bi-ayatina wa-sultanin mubin, and We did certainly send Musa (AS) with Our signs and a clear authority. Six Arabic words name the sender, the messenger sent and what he carried. Where he was sent, and how he was answered, waits for 40:24, which has its own entry.",
+            "bn": "৪০:২১ ও ৪০:২২ আয়াতে রাসূলদের কথা এসেছে বহুবচনে। শ্রোতাদের চেয়ে শক্তিশালী জাতিরা জমিনে বড় বড় চিহ্ন রেখে গিয়েছিল। তাদের রাসূলগণ বারবার স্পষ্ট প্রমাণ নিয়ে আসতেন, তারা কুফরি করত, শেষে আল্লাহ তাদের পাকড়াও করলেন। এরপর সূরাটি সাধারণ বিবরণ ছেড়ে একজনের নাম নেয়: ওয়া লাকাদ আরসালনা মূসা বিআয়াতিনা ওয়া সুলতানিম মুবীন, আর আমি অবশ্যই মূসা (আঃ)-কে পাঠিয়েছিলাম আমার নিদর্শনাবলি ও সুস্পষ্ট কর্তৃত্ব দিয়ে। আরবিতে মাত্র ছয়টি শব্দ। তাতেই আছেন প্রেরণকারী, প্রেরিত রাসূল, আর তাঁর সঙ্গে যা ছিল। কার কাছে পাঠানো হলো আর জবাব কী এল, সেটা ৪০:২৪ আয়াতের বিষয়, যার আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "The rule comes first and the example after it. 40:22 says the messengers came bil-bayyinat, with clear proofs; 40:23 shows what such a sending looked like in a named case. The same six words, letter for letter, open the account of Musa (AS) in 11:96, and 23:45 carries the phrase again with his brother Harun (AS) beside him. Both verses have their own entries. This article stays with what the commentaries say on 40:23 itself.",
+            "bn": "আগে আসে নিয়ম, তারপর দৃষ্টান্ত। ৪০:২২ আয়াত বলে, রাসূলগণ এসেছিলেন বিল-বাইয়্যিনাত, স্পষ্ট প্রমাণ নিয়ে। ৪০:২৩ আয়াত দেখায়, নাম ধরে বললে এমন প্রেরণ কেমন দেখায়। হুবহু এই ছয়টি শব্দ দিয়েই ১১:৯৬ আয়াতে মূসা (আঃ)-এর বিবরণ শুরু হয়েছে। ২৩:৪৫ আয়াতে একই বাক্যাংশ আবার এসেছে, সেখানে তাঁর পাশে আছেন ভাই হারূন (আঃ)। ওই দুই আয়াতের আলাদা আলোচনা আছে। এ লেখা থাকবে শুধু ৪০:২৩ আয়াতের তাফসীর নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As He Dealt With Musa",
+          "bn": "মূসার বেলায় তাঁর যে রীতি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying why the story is told at this point. Allah, he writes, is consoling His Prophet Muhammad ﷺ over what he was meeting from the idolaters of his own people, Quraysh, by telling him of the denial Musa met from those he was sent to. The comfort is not only that someone else suffered the same. At-Tabari adds a promise in the same sentence: that Allah would raise His Prophet above them, and bring the evil turn of fortune, da'irat as-saw', down on whoever set himself in opposition and hostility.",
+            "bn": "কাহিনিটি ঠিক এ জায়গায় কেন, তাবারী শুরুতেই তা বলে দেন। তাঁর ভাষায়, আল্লাহ এখানে তাঁর নবী মুহাম্মাদ ﷺ-কে সান্ত্বনা দিচ্ছেন। নিজের কওম কুরাইশের মুশরিকদের কাছ থেকে তিনি যা পাচ্ছিলেন, তার মোকাবিলায় আল্লাহ তাঁকে জানাচ্ছেন, মূসাকেও যাদের কাছে পাঠানো হয়েছিল, তারা তাঁকে মিথ্যাবাদী বলেছিল। সান্ত্বনা শুধু এটুকু নয় যে অন্য কেউও একই কষ্ট পেয়েছেন। একই বাক্যে তাবারী একটা প্রতিশ্রুতিও জুড়ে দেন: আল্লাহ তাঁর নবীকে তাদের উপর বিজয়ী করবেন, আর যে বিরোধিতা ও শত্রুতায় নামবে, দুর্দিনের চাকা, দাইরাতুস সাও, ঘুরিয়ে দেবেন তারই উপর।"
+          },
+          {
+            "en": "Then comes the phrase that gives the verse its weight in his reading: ka-sunnatihi fi Musa, as was His way with Musa, salawatu-llahi 'alayh, when He raised him high and destroyed his enemy, Fir'awn. A sunna is a way or a practice. The word frames Musa's victory less as a precedent than as a practice of Allah's, and a practice is the kind of thing that recurs. That, on at-Tabari's wording, is where the comfort lies: the Prophet ﷺ is shown a pattern, not a coincidence.",
+            "bn": "এরপর আসে সেই কথা, যা তাবারীর পাঠে আয়াতটিকে ভার দেয়: কা-সুন্নাতিহী ফী মূসা, মূসার বেলায় তাঁর যে রীতি ছিল, সালাওয়াতুল্লাহি আলাইহি, যখন তিনি তাঁকে উঁচু করলেন আর তাঁর শত্রু ফিরআউনকে ধ্বংস করলেন। সুন্নাত মানে পথ বা রীতি। শব্দটি মূসার বিজয়কে নিছক পুরোনো নজির হিসেবে দেখায় না, দেখায় আল্লাহর রীতি হিসেবে। আর রীতি এমন জিনিস, যা বারবার ফিরে আসে। তাবারীর শব্দচয়ন অনুযায়ী সান্ত্বনার জায়গাটা এখানেই: নবী ﷺ-কে দেখানো হচ্ছে একটা ধারা, কোনো কাকতালীয় ঘটনা নয়।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic reads the verse the same way. Allah consoles His Prophet ﷺ over those of his people who denied him, and gives him glad news that the outcome and the victory will be his in this world and the Hereafter, as happened to Musa son of 'Imran. The abridged English version of that reading already opens the entry on 40:24 and is not repeated here. The two commentators share the frame. What at-Tabari adds is the word sunna; what Ibn Kathir adds is that the outcome reaches into the Hereafter.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরও আয়াতটি একইভাবে পড়ে। আল্লাহ তাঁর নবী ﷺ-কে সান্ত্বনা দিচ্ছেন তাঁর কওমের সেই লোকদের ব্যাপারে, যারা তাঁকে মিথ্যাবাদী বলেছিল। সঙ্গে সুসংবাদ দিচ্ছেন যে দুনিয়া ও আখিরাতে শেষ পরিণাম আর বিজয় তাঁরই হবে, যেমন হয়েছিল মূসা ইবন ইমরানের বেলায়। এ পাঠের সংক্ষিপ্ত ইংরেজি রূপ দিয়ে ৪০:২৪ আয়াতের আলোচনা শুরু হয়েছে, তাই এখানে আর বলা হলো না। দুজন তাফসীরকারের কাঠামো একই। তাবারীর বাড়তি কথা সুন্নাত শব্দটি, আর ইবন কাসীরের বাড়তি কথা হলো, এ পরিণাম আখিরাত পর্যন্ত গড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent to Their Very Kind",
+          "bn": "একই ধাঁচের লোকদের কাছে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di supplies something the verse leaves unsaid. We sent, he glosses, ila jinsi ha'ula'i l-mukadhdhibin: to the kind of these deniers, people of the same sort as the deniers the passage has in view. In his reading Musa (AS) was not sent to a gentler audience in an easier age. The people he faced were of a piece with them. That short phrase ties the story of Musa to the passage around it, without the verse having to say so.",
+            "bn": "আয়াত যা মুখে আনেনি, সা'দী তা জুড়ে দেন। আমি পাঠিয়েছিলাম, তাঁর ব্যাখ্যায়, ইলা জিনসি হাউলাইল মুকাযযিবীন: এই মিথ্যারোপকারীদের জাতের কাছে, অর্থাৎ এ অংশে যে অস্বীকারকারীদের কথা চলছে, তাদেরই মতো লোকদের কাছে। তাঁর পাঠে মূসা (আঃ)-কে কোনো নরম শ্রোতার কাছে, কোনো সহজ যুগে পাঠানো হয়নি। যাদের মুখোমুখি তিনি হয়েছিলেন, তারা এদেরই সমগোত্রীয়। ছোট্ট এই বাক্যাংশটুকুই মূসার কাহিনিকে চারপাশের আয়াতগুলোর সঙ্গে বেঁধে দেয়, আয়াতকে আলাদা করে তা বলতে হয় না।"
+          },
+          {
+            "en": "He then says what the signs were meant to show. They pointed dalalatan qat'iyya, decisively, to the truth of what Musa was sent with, and to the falsity of what those he was sent to were upon: shirk, and what follows from it. Al-Muyassar divides the same double point between the verse's two words. The great signs point to the reality of what he was sent with; the clear proof establishes his truthfulness in his call, and the falsity of what his hearers held. Either way, the signs carry a judgement, not merely a display.",
+            "bn": "এরপর তিনি বলেন, নিদর্শনগুলো কী দেখানোর জন্য ছিল। সেগুলো দালালাতান কাত'ইয়্যা, অকাট্যভাবে, দেখিয়ে দিত যে মূসা যা নিয়ে প্রেরিত, তা সত্য। আর দেখিয়ে দিত, যাদের কাছে তিনি প্রেরিত, তারা যার উপর ছিল তা বাতিল: শিরক, আর শিরকের পেছনে যা যা আসে। মুয়াসসার একই কথা আয়াতের দুটি শব্দের মধ্যে ভাগ করে দেয়। মহান নিদর্শনগুলো দেখায়, তাঁর বার্তা বাস্তব সত্য। আর সুস্পষ্ট প্রমাণ প্রতিষ্ঠা করে যে তিনি তাঁর দাওয়াতে সত্যবাদী, আর শ্রোতারা যার উপর ছিল তা বাতিল। যেভাবেই পড়ি, নিদর্শনগুলো শুধু প্রদর্শনী নয়, তাতে একটা রায়ও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proofs, or the Nine",
+          "bn": "প্রমাণ, নাকি সেই নয়টি"
+        },
+        "p": [
+          {
+            "en": "What were Our signs? The commentaries on this verse answer at different levels. At-Tabari gives a single word, bi-adillatihi, with His proofs, defining the signs by their work as evidence. As-Sa'di and al-Muyassar both call them al-'azima, great, and describe them by what they point to. Al-Qurtubi alone names them as a set: they are the nine signs mentioned in 17:101, and indeed We gave Musa nine clear signs. He adds wa-qad mada ta'yinuha, their identification has already been given, and does not list them again here.",
+            "bn": "আমার নিদর্শন বলতে কী? এ আয়াতের তাফসীরগুলো উত্তর দেয় ভিন্ন ভিন্ন স্তরে। তাবারী দেন মাত্র এক শব্দ: বিআদিল্লাতিহী, তাঁর প্রমাণাদি দিয়ে। নিদর্শনকে তিনি চেনান তার কাজ দিয়ে, অর্থাৎ প্রমাণ হিসেবে। সা'দী ও মুয়াসসার দুটিই এগুলোকে বলে আল-আযীমা, মহান, আর এগুলো কী নির্দেশ করে তা দিয়ে বর্ণনা করে। শুধু কুরতুবী এগুলোকে নির্দিষ্ট একটা গুচ্ছ হিসেবে চিহ্নিত করেন: এগুলো সেই নয়টি নিদর্শন, যার উল্লেখ আছে ১৭:১০১ আয়াতে, আর আমি মূসাকে নয়টি সুস্পষ্ট নিদর্শন দিয়েছিলাম। তিনি যোগ করেন, ওয়া কাদ মাদা তা'য়ীনুহা, সেগুলোর বিবরণ আগেই গেছে। তাই এখানে আর তালিকা দেন না।"
+          },
+          {
+            "en": "This article follows him in that: the nine signs belong to 17:101, which has its own entry. At-Tabari's word makes the signs arguments; al-Qurtubi's makes them a known, countable set of events. As-Sa'di's example, the serpent and the staff, comes under the second word, the authority, and that placement matters below. All of them keep the possessive the verse puts on the word: ayatuna, Our signs, Allah's and not the messenger's.",
+            "bn": "এ লেখাও তাঁর পথে চলবে। নয়টি নিদর্শনের আলোচনা ১৭:১০১ আয়াতের, যার আলাদা আলোচনা আছে। তাবারীর শব্দ নিদর্শনগুলোকে বানায় যুক্তি ও দলিল। কুরতুবীর কথা সেগুলোকে বানায় জানা, গোনা যায় এমন কিছু ঘটনা। সা'দীর দৃষ্টান্ত, সাপ আর লাঠি, এসেছে দ্বিতীয় শব্দ কর্তৃত্বের ব্যাখ্যায়। এই অবস্থানটা পরে কাজে লাগবে। তবে আয়াত শব্দটির সঙ্গে যে 'আমার' জুড়ে দিয়েছে, সবাই তা ধরে রাখেন: আয়াতুনা, আমার নিদর্শন। নিদর্শন আল্লাহর, যে রাসূল তা বহন করেছেন তাঁর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Excuse Made Plain",
+          "bn": "স্পষ্ট এক ওজর"
+        },
+        "p": [
+          {
+            "en": "For the second phrase, wa-sultanin mubin, at-Tabari turns to a report with its chain: Bishr, from Yazid, from Sa'id, from Qatada, who said it means 'udhrin mubin, a clear excuse. In ordinary Arabic an 'udhr is an excuse or a plea, so the gloss is unexpected beside a word for authority. At-Tabari does not leave it bare. He follows it with a paraphrase introduced by yaqul, he says: wa-hujajuhu al-mubayyina li-man yaraha, and His proofs that make plain, to whoever sees them, that they are a proof confirming what Musa calls to.",
+            "bn": "দ্বিতীয় অংশ, ওয়া সুলতানিম মুবীন, এর ব্যাখ্যায় তাবারী সনদসহ একটা বর্ণনা আনেন: বিশর, ইয়াযীদ থেকে, তিনি সাঈদ থেকে, তিনি কাতাদা থেকে। কাতাদা বলেছেন, এর মানে উযরুম মুবীন, স্পষ্ট ওজর। সাধারণ আরবিতে উযর মানে অজুহাত বা ওজর, তাই কর্তৃত্ব বোঝানো শব্দের পাশে এ ব্যাখ্যা একটু অপ্রত্যাশিত। তাবারী কথাটা খালি রেখে দেন না। ইয়াকূল, অর্থাৎ তিনি বলছেন, এই বলে তিনি এর ব্যাখ্যা জুড়ে দেন: ওয়া হুজাজুহুল মুবাইয়িনা লিমান ইয়ারাহা, আর তাঁর সেই প্রমাণাদি, যা দেখে যে কেউ পরিষ্কার বুঝে যায়, এগুলো মূসার দাওয়াতকে সত্য প্রমাণকারী দলিল।"
+          },
+          {
+            "en": "Neither the report nor the paraphrase says how an excuse and an authority are related, and this article will not invent the link. What at-Tabari's own words do make clear is where the clarity lands. He describes the proof from the side of the person looking at it, as something that shows that person plainly that Musa's call is true. The clarity is in the proof; the seeing belongs to the witness.",
+            "bn": "ওজর আর কর্তৃত্বের মধ্যে সম্পর্কটা কী, বর্ণনাটিও বলে না, তাবারীর ব্যাখ্যাও বলে না। এ লেখাও নিজে থেকে কোনো যোগসূত্র বানাবে না। তবে তাবারীর নিজের কথায় একটা জিনিস পরিষ্কার: স্পষ্টতা গিয়ে পড়ে কোথায়। প্রমাণটিকে তিনি দেখেন দর্শকের দিক থেকে, এমন কিছু হিসেবে, যা তাকে সোজাসুজি দেখিয়ে দেয় যে মূসার দাওয়াত সত্য। স্পষ্টতা থাকে প্রমাণের ভেতরে, আর দেখার কাজটা সাক্ষীর।"
+          },
+          {
+            "en": "The other commentators keep to the word proof. Ibn Kathir's Arabic says it outright: as-sultan huwa al-hujja wa-l-burhan, the authority is the proof and the demonstration. Al-Qurtubi glosses it as hujja wadiha bayyina, a proof clear and evident, and adds a note on the word itself: sultan is treated as both masculine and feminine. Al-Muyassar uses the same three words as al-Qurtubi. So every commentary here that glosses the word puts proof at its centre, and only the early report that at-Tabari preserves calls it an excuse.",
+            "bn": "বাকি তাফসীরকারেরা প্রমাণ শব্দটিই ধরে থাকেন। ইবন কাসীরের আরবি তাফসীর সোজা বলে: আস-সুলতানু হুওয়াল হুজ্জাতু ওয়াল বুরহান, সুলতান মানে দলিল ও প্রমাণ। কুরতুবী এর ব্যাখ্যা দেন হুজ্জাতুন ওয়াদিহাতুন বাইয়িনা, স্পষ্ট ও প্রকাশ্য দলিল। সঙ্গে শব্দটি নিয়ে একটা টীকাও দেন: সুলতান শব্দটি পুংলিঙ্গ ও স্ত্রীলিঙ্গ দুভাবেই ব্যবহৃত হয়। মুয়াসসারও কুরতুবীর সেই তিনটি শব্দই ব্যবহার করে। তাই এখানে যে তাফসীরগুলো শব্দটির ব্যাখ্যা দেয়, সবগুলোই সুলতানের কেন্দ্রে রাখে প্রমাণকে। শুধু তাবারীর সংরক্ষিত প্রাচীন বর্ণনাটি একে বলে ওজর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Authority Over the Heart",
+          "bn": "অন্তরের উপর যার শাসন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's gloss on the phrase is the most vivid. The clear authority, he says, is hujja bayyina tatasallat 'ala l-qulub fa-tudh'in laha: a clear proof that takes authority over hearts, so that they yield to it. His verb, tatasallat, comes from the same root as sultan. The proof is called an authority, on this reading, because it rules, and the realm it rules is the heart. He draws the meaning out of the word itself rather than bringing it in from outside.",
+            "bn": "এ অংশের ব্যাখ্যায় সা'দীর কথাই সবচেয়ে জীবন্ত। তিনি বলেন, সুস্পষ্ট কর্তৃত্ব মানে হুজ্জাতুন বাইয়িনা তাতাসাল্লাতু আলাল কুলূব ফাতুয'ইনু লাহা: এমন স্পষ্ট দলিল, যা অন্তরগুলোর উপর আধিপত্য বিস্তার করে, ফলে অন্তর তার কাছে মাথা নত করে। তাঁর ব্যবহৃত শব্দ তাতাসাল্লাত এসেছে সুলতানের ধাতু থেকেই। এ পাঠে দলিলকে কর্তৃত্ব বলা হয়েছে কারণ সে শাসন করে, আর তার শাসনের এলাকা মানুষের অন্তর। অর্থটা তিনি বাইরে থেকে আনেননি, শব্দের ভেতর থেকেই বের করেছেন।"
+          },
+          {
+            "en": "He then gives examples: ka-l-hayya wa-l-'asa, like the serpent and the staff, and other clear signs of that kind with which Allah supported Musa and empowered him in the truth he called to. In his reading the authority is no throne or royal warrant but the hold a proof takes on whoever meets it. The surah sharpens the word itself. In 40:35 and 40:56 it speaks of people who dispute about Allah's signs bi-ghayri sultanin atahum, without any authority having come to them. Musa (AS) comes with a sultan; those disputers argue with none.",
+            "bn": "এরপর তিনি দৃষ্টান্ত দেন: কাল-হাইয়্যাতি ওয়াল আসা, যেমন সাপ আর লাঠি, আর এ ধরনের অন্যান্য স্পষ্ট নিদর্শন। এগুলো দিয়ে আল্লাহ মূসাকে সাহায্য করেছিলেন, আর যে সত্যের দিকে তিনি ডাকতেন, তাতে তাঁকে শক্তি দিয়েছিলেন। তাঁর পাঠে এ কর্তৃত্ব কোনো সিংহাসন বা রাজকীয় ফরমান নয়। দলিল তার সামনে আসা মানুষকে যেভাবে আঁকড়ে ধরে, সেটাই এ কর্তৃত্ব। সূরাটি নিজেই শব্দটিকে আরও ধারালো করে। ৪০:৩৫ ও ৪০:৫৬ আয়াতে এমন লোকদের কথা এসেছে, যারা আল্লাহর আয়াত নিয়ে বিতর্ক করে বিগাইরি সুলতানিন আতাহুম, তাদের কাছে কোনো সুলতান না আসা সত্ত্বেও। মূসা (আঃ) আসেন সুলতান নিয়ে, আর ওই বিতর্ককারীদের হাতে কিছুই নেই।"
+          },
+          {
+            "en": "That contrast is this article's own; no commentary on 40:23 draws it. It also raises a question the commentaries here leave aside. If the proof rules hearts until they yield, why does the next verse report a reply of denial? 27:14, speaking of Musa's signs, answers in general terms: wa-jahadu biha wa-stayqanatha anfusuhum zulman wa-'uluwwa, they rejected them though their own selves were certain of them, out of wrongdoing and haughtiness. A heart can concede inwardly what the tongue denies. The reply itself belongs to 40:24, and 40:28 turns to a believing man of Fir'awn's household.",
+            "bn": "এই তুলনাটা এ লেখার নিজের। ৪০:২৩ আয়াতের কোনো তাফসীর তা টানেনি। তুলনাটা থেকে এমন একটা প্রশ্নও ওঠে, যা এখানকার তাফসীরগুলো ধরেনি। দলিল যদি অন্তরের উপর শাসন চালিয়ে তাকে নত করে, তবে পরের আয়াতেই অস্বীকারের জবাব কেন? মূসার নিদর্শন প্রসঙ্গে ২৭:১৪ আয়াত সাধারণভাবে এর উত্তর দেয়: ওয়া জাহাদূ বিহা ওয়াসতাইকানাতহা আনফুসুহুম যুলমান ওয়া উলুওয়্যা, তারা সেগুলো অস্বীকার করল, অথচ তাদের অন্তর সেগুলোর ব্যাপারে নিশ্চিত ছিল, জুলুম আর অহংকারের কারণে। অন্তর ভেতরে যা মেনে নেয়, জিহ্বা তা অস্বীকার করতে পারে। জবাবটা ৪০:২৪ আয়াতের বিষয়, আর ৪০:২৮ আয়াত ফিরআউনের পরিবারের এক মুমিন ব্যক্তির দিকে মোড় নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Force of Signs, or a Book",
+          "bn": "নিদর্শনের শক্তি, নাকি কিতাব"
+        },
+        "p": [
+          {
+            "en": "What, then, is the authority? Here the texts on this verse part ways, and the difference should be kept as it stands. As-Sa'di's examples, the serpent and the staff, place the sultan among the signs themselves: it is their compelling force, the way they take hold of whoever sees them. At-Tabari and Ibn Kathir name no object; for them the sultan is proof as such. Al-Qurtubi, after his own gloss of a clear proof, records another view under qila, it was said: arada bi-s-sultan at-Tawrat, by the authority He meant the Torah.",
+            "bn": "তাহলে কর্তৃত্বটা আসলে কী? এখানে এ আয়াতের তাফসীরগুলো আলাদা পথ ধরে, আর মতভেদটা যেমন আছে তেমনই রাখা দরকার। সা'দীর দৃষ্টান্ত, সাপ আর লাঠি, সুলতানকে নিদর্শনগুলোর ভেতরেই রাখে। তাঁর পাঠে সুলতান হলো নিদর্শনের সেই অপ্রতিরোধ্য শক্তি, যা দর্শককে আঁকড়ে ধরে। তাবারী ও ইবন কাসীর কোনো নির্দিষ্ট বস্তুর নাম নেন না। তাঁদের কাছে সুলতান মানে প্রমাণ, সাধারণভাবে। কুরতুবী নিজের ব্যাখ্যা, স্পষ্ট দলিল, দেওয়ার পর কীলা, বলা হয়েছে, বলে আরেকটা মত উল্লেখ করেন: আরাদা বিস-সুলতানিত তাওরাত, সুলতান বলতে তাওরাত বোঝানো হয়েছে।"
+          },
+          {
+            "en": "On that view the verse names two distinct gifts: the signs, which al-Qurtubi has just identified with the nine, and the sultan, which is the revealed book. On as-Sa'di's, the second word names the force of things counted among the signs. Al-Qurtubi does not say who held the Torah reading, nor weigh it against his own gloss; he records it and stops. None of the texts consulted settles the question, and neither does this article. Whether the wa joining the two words adds a second thing or describes the first is taken up under 11:96.",
+            "bn": "এ মত অনুযায়ী আয়াত দুটি আলাদা দানের কথা বলে: নিদর্শন, যাকে কুরতুবী একটু আগেই সেই নয়টি নিদর্শন বলে চিহ্নিত করেছেন, আর সুলতান, অর্থাৎ অবতীর্ণ কিতাব। সা'দীর মতে দ্বিতীয় শব্দটি নিদর্শনের মধ্যে গণ্য জিনিসগুলোরই শক্তির নাম। তাওরাতের মতটি কার, কুরতুবী তা বলেন না, নিজের ব্যাখ্যার সঙ্গে এর তুলনাও করেন না। শুধু উল্লেখ করে থেমে যান। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই প্রশ্নটির মীমাংসা করে না, এ লেখাও করবে না। দুই শব্দের মাঝের ওয়া নতুন কিছু যোগ করে, নাকি আগেরটিরই বর্ণনা দেয়, সে আলোচনা আছে ১১:৯৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Letting the Proof Rule",
+          "bn": "দলিলকে শাসন করতে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "This verse describes what the text describes: a messenger sent with proof to deniers of a past age, and, in the commentators' reading, comfort for the Prophet ﷺ against the deniers among Quraysh. It passes no verdict on anyone living today, and it licenses no one to cast a present-day opponent, person or community, in Fir'awn's part. Musa (AS) stands in it as a noble messenger whom Allah honoured with His signs and raised above his enemy. No commentary consulted on this verse attaches a hadith or an occasion of revelation to it, so none is offered here.",
+            "bn": "এ আয়াত শুধু তা-ই বর্ণনা করে, যা তার শব্দে আছে: অতীত যুগের অস্বীকারকারীদের কাছে প্রমাণসহ পাঠানো এক রাসূল। আর তাফসীরকারদের পাঠে, কুরাইশের অস্বীকারকারীদের সামনে নবী ﷺ-এর জন্য সান্ত্বনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো রায় দেয় না। আজকের কোনো প্রতিপক্ষকে, ব্যক্তি হোক বা সম্প্রদায়, ফিরআউনের ভূমিকায় বসানোর অনুমতিও কাউকে দেয় না। মূসা (আঃ) এখানে একজন মহান রাসূল, যাঁকে আল্লাহ তাঁর নিদর্শন দিয়ে সম্মানিত করেছেন আর শত্রুর উপর উঁচু করেছেন। এ আয়াতের ব্যাপারে দেখা কোনো তাফসীর কোনো হাদীস বা শানে নুযূল যুক্ত করে না, তাই এখানেও কিছু দেওয়া হলো না।"
+          },
+          {
+            "en": "For a reader today the consolation still reaches, in a smaller measure. Whoever speaks up for what is true and meets scorn can take from at-Tabari's word sunna that Allah's dealing with truth and its opponents follows a way, and that the first reply does not decide the end. The comfort was given first to the Prophet ﷺ, and the promise of the outcome was made to him. Carried home, it is not a promise that every argument will be won. It is a reminder of whose hands the outcome rests in.",
+            "bn": "আজকের পাঠকের কাছেও এ সান্ত্বনা পৌঁছায়, ছোট পরিসরে হলেও। সত্যের পক্ষে কথা বলে যে তাচ্ছিল্য পায়, সে তাবারীর সুন্নাত শব্দ থেকে এটুকু নিতে পারে: সত্য আর তার বিরোধীদের সঙ্গে আল্লাহর আচরণ নির্দিষ্ট পথ ধরে চলে, আর প্রথম জবাবেই শেষটা ঠিক হয়ে যায় না। সান্ত্বনা প্রথমে দেওয়া হয়েছিল নবী ﷺ-কে, পরিণামের প্রতিশ্রুতিও ছিল তাঁরই জন্য। নিজের জীবনে নিয়ে এলে এ কোনো প্রতিশ্রুতি নয় যে প্রতিটি তর্কে জেতা যাবে। এ শুধু মনে করিয়ে দেয়, পরিণাম কার হাতে।"
+          },
+          {
+            "en": "The verse also turns back on its reader. As-Sa'di describes hearts yielding to a proof, and the yielding is the part left in our hands. A proof can be clear and a heart still hold out, from pride, habit or fear of what others will say. To read this verse well is to ask, of whatever truth has already become plain to us, whether we have let it rule over what we do, or only admired it from a distance and gone on as before.",
+            "bn": "আয়াতটি পাঠকের দিকেও ফিরে তাকায়। সা'দী বলেন, অন্তর দলিলের কাছে মাথা নোয়ায়। এই মাথা নোয়ানোর অংশটুকুই আমাদের হাতে। দলিল স্পষ্ট হলেও অন্তর আটকে থাকতে পারে অহংকারে, অভ্যাসে, কিংবা লোকে কী বলবে সেই ভয়ে। এ আয়াত ঠিকভাবে পড়া মানে নিজেকে জিজ্ঞেস করা: যে সত্য আমার কাছে ইতিমধ্যে পরিষ্কার হয়ে গেছে, তাকে কি আমার কাজের উপর শাসন করতে দিয়েছি? নাকি দূর থেকে শুধু তারিফ করে আগের মতোই চলছি?"
+          }
+        ]
+      }
+    ]
+  },
   "40:24": {
     "sections": [
       {

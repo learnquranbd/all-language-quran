@@ -52989,6 +52989,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat this world as an enjoyment lent for a term, not as a home, and work now for the Hereafter, where what you reach does not pass from you.",
     "lessonBn": "দুনিয়াকে নির্দিষ্ট মেয়াদের জন্য পাওয়া ভোগের সামগ্রী ভাবুন, স্থায়ী ঘর নয়। আর এখনই আখিরাতের জন্য আমল করুন, সেখানে যা পাবেন তা আর হাতছাড়া হবে না।"
+  },
+  "40:23": {
+    "reflectionEn": "The verses before this one speak of messengers in general: they came with clear proofs, their peoples disbelieved, and Allah seized them. Then the passage gives a name. We sent Musa (AS) with Our signs and a clear authority. The signs are called Allah's, not his. The commentators read the verse as comfort for the Prophet ﷺ in Makkah, facing his own people's denial: what you meet, Musa met before you, and the outcome was his. The authority is described as a proof that takes hold of hearts until they give way. Two questions follow. When I stand for something true and meet only scorn, do I remember who decides the outcome? And when a clear proof reaches me, do I let it rule my heart?",
+    "reflectionBn": "এর আগের আয়াতগুলোতে রাসূলদের কথা এসেছে সাধারণভাবে: তাঁরা স্পষ্ট প্রমাণ নিয়ে এসেছিলেন, তাঁদের জাতি কুফরি করেছিল, আর আল্লাহ তাদের পাকড়াও করেছিলেন। এবার একটা নাম আসে। আমি মূসা (আঃ)-কে পাঠিয়েছিলাম আমার নিদর্শনাবলি আর সুস্পষ্ট কর্তৃত্ব দিয়ে। আয়াত নিদর্শনগুলোকে আল্লাহর বলে, মূসার নিজের বলে না। তাফসীরকারেরা আয়াতটিকে পড়েন মক্কায় নবী ﷺ-এর জন্য সান্ত্বনা হিসেবে, যখন তাঁর নিজের কওম তাঁকে মিথ্যা বলছিল: তুমি আজ যা দেখছ, তোমার আগে মূসাও তা দেখেছেন, আর শেষ ফল গিয়েছিল তাঁরই পক্ষে। আর সেই কর্তৃত্ব এমন প্রমাণ, যা অন্তরের উপর আধিপত্য নেয়, শেষে অন্তর তার কাছে মাথা নোয়ায়। দুটো প্রশ্ন থেকে যায়। সত্যের পক্ষে দাঁড়িয়ে যখন শুধু তাচ্ছিল্য জোটে, তখন কি মনে রাখি, পরিণাম কে ঠিক করেন? আর কোনো স্পষ্ট প্রমাণ যখন আমার কাছে পৌঁছায়, আমি কি তাকে আমার অন্তরের উপর রাজত্ব করতে দিই?",
+    "pointsEn": [
+      "When I speak up for something true and meet scorn, do I remember that the messengers met it before me, and bore far more?",
+      "When I try to bring someone to what is good, do I lean on the clarity of the truth itself, or on winning the exchange?",
+      "Is there a truth I already see clearly but still keep from ruling over my heart and my habits?",
+      "Do I judge my effort by whether people agree with me today, or leave the outcome with the One who decides it?",
+      "Whose story do I turn to when I feel alone in doing what is right?"
+    ],
+    "pointsBn": [
+      "সত্যের পক্ষে কথা বলে যখন তাচ্ছিল্য পাই, তখন কি মনে রাখি যে রাসূলগণ আমার আগেই এর মুখোমুখি হয়েছেন, আর সয়েছেন এর চেয়ে অনেক বেশি?",
+      "কাউকে ভালোর দিকে ডাকতে গিয়ে আমি কি সত্যের নিজের স্পষ্টতার উপর ভরসা করি, নাকি তর্কে জেতার উপর?",
+      "এমন কোনো সত্য কি আছে, যা আমি পরিষ্কার দেখি, অথচ আমার অন্তর আর অভ্যাসের উপর তাকে রাজত্ব করতে দিই না?",
+      "আমার চেষ্টার মূল্য কি মাপি আজ মানুষ আমার সঙ্গে একমত হলো কি না তা দিয়ে, নাকি পরিণাম ছেড়ে দিই তাঁর হাতে, যিনি তা ঠিক করেন?",
+      "সঠিক কাজ করতে গিয়ে যখন নিজেকে একা লাগে, তখন আমি কার কাহিনির কাছে ফিরে যাই?"
+    ],
+    "lessonEn": "When standing for the truth brings denial, remember Musa (AS): Allah sent him with clear proof and made the outcome his. And let a clear proof rule your heart.",
+    "lessonBn": "সত্যের পক্ষে দাঁড়িয়ে প্রত্যাখ্যান জুটলে মূসা (আঃ)-কে মনে করুন: আল্লাহ তাঁকে সুস্পষ্ট প্রমাণ দিয়ে পাঠিয়েছিলেন, আর শেষ ফল দিয়েছিলেন তাঁরই পক্ষে। আর স্পষ্ট প্রমাণকে আপনার অন্তরের উপর রাজত্ব করতে দিন।"
   }
 };
 
