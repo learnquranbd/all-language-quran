@@ -49331,6 +49331,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When wrongdoing and its consequences spread around you, ask Allah not to let you watch others fall, but to keep you out of the wrong and out of what it brings.",
     "lessonBn": "চারপাশে অন্যায় আর তার পরিণাম ছড়িয়ে পড়লে অন্যের পতন দেখার জন্য নয়, বরং সেই অন্যায় ও তার ডেকে আনা বিপদ থেকে নিজেকে দূরে রাখার জন্য আল্লাহর কাছে চান।"
+  },
+  "23:113": {
+    "reflectionEn": "Asked for their years, they answer in hours: we stayed a day, or part of a day. Then they add a request: ask those who keep count. A whole life has been spent, and the people who spent it cannot name its length. They do not argue over the figure. They hand it to someone else, because what they knew of it is gone. The span that felt endless while they lived it now fits inside a morning. I hear this while I am still inside my own count, and someone is keeping it whether I keep it or not. Do I know what my days have held? Or would I, too, have to say: ask the ones who were counting?",
+    "reflectionBn": "বছরের হিসাব চাওয়া হলে তারা জবাব দেয় ঘণ্টার মাপে: আমরা ছিলাম একদিন, কিংবা দিনের কিছু অংশ। তারপর একটা অনুরোধ জুড়ে দেয়: যারা গুনে রাখে, তাদের জিজ্ঞেস কর। গোটা একটা জীবন খরচ হয়ে গেছে, অথচ যারা খরচ করেছে তারা তার দৈর্ঘ্যটুকুও বলতে পারে না। সংখ্যা নিয়ে তারা তর্কও করে না। হিসাবটা অন্যের হাতে তুলে দেয়, কারণ নিজেদের জানাটুকু হারিয়ে গেছে। বেঁচে থাকার সময় যে সময়কে অফুরান মনে হতো, এখন তা এক সকালের ভেতরে এঁটে যায়। কথাটা আমি শুনছি এমন সময়ে, যখন আমার নিজের গোনা এখনো চলছে। আমি রাখি বা না রাখি, কেউ একজন হিসাবটা রাখছে। আমার দিনগুলোতে কী জমা হলো, আমি কি তা জানি? নাকি আমাকেও বলতে হবে: যারা গুনছিল, তাদের জিজ্ঞেস করুন?",
+    "pointsEn": [
+      "If I were asked tonight how I spent this past year, could I answer from my own memory, or would I have to point to someone else's record?",
+      "Which of this week's days would I be glad to have read back to me, and which would I rather were never counted?",
+      "What have I been putting off until later, as though the years ahead were longer than a day or part of one?",
+      "What would change in today's choices if I believed my whole life will one day feel like a single afternoon?",
+      "Do I keep any honest account of my own time, or do I leave the counting entirely to others?"
+    ],
+    "pointsBn": [
+      "আজ রাতে যদি জিজ্ঞেস করা হয়, গত এক বছর কীভাবে কাটালাম, আমি কি নিজের স্মৃতি থেকে জবাব দিতে পারব? নাকি অন্য কারও খাতার দিকে আঙুল তুলতে হবে?",
+      "এ সপ্তাহের কোন দিনগুলো আমাকে পড়ে শোনানো হলে আমি খুশি হব? আর কোন দিনগুলো গোনা না হলেই বাঁচি?",
+      "কোন কাজটা আমি 'পরে করব' বলে ফেলে রাখছি, যেন সামনের বছরগুলো একদিন বা তার কিছু অংশের চেয়ে লম্বা?",
+      "একদিন গোটা জীবনটাকেই একটা বিকেলের মতো মনে হবে, এ কথা সত্যিই বিশ্বাস করলে আজকের কোন সিদ্ধান্তটা বদলে যেত?",
+      "নিজের সময়ের কোনো সৎ হিসাব কি আমি রাখি? নাকি গোনার কাজটা পুরোপুরি অন্যদের হাতে ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "One day your whole life will feel like a day or less; keep an honest account of it now, while each day can still be filled with what lasts.",
+    "lessonBn": "একদিন গোটা জীবনটাকে মনে হবে একটা দিন বা তারও কম। তাই এখনই এর সৎ হিসাব রাখুন, যতক্ষণ প্রতিটি দিনকে স্থায়ী কিছু দিয়ে ভরে তোলা যায়।"
   }
 };
 

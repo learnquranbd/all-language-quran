@@ -8383,6 +8383,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:113": {
+    "sections": [
+      {
+        "h": {
+          "en": "Years Asked, a Day Given",
+          "bn": "প্রশ্ন বছরের, উত্তর এক দিনের"
+        },
+        "p": [
+          {
+            "en": "The question in 23:112 asked for years: how long did you remain on the earth, in number of years? The reply in 23:113 runs to eight Arabic words: qalu labithna yawman aw ba'da yawmin fa-s'ali al-'addin, they will say: we remained a day or part of a day, so ask those who count. The speakers are the people of the Fire, who have been addressed since 23:108, after judgement has already fallen.",
+            "bn": "২৩:১১২ আয়াতের প্রশ্ন চেয়েছিল বছরের হিসাব: পৃথিবীতে তোমরা কত বছর ছিলে? ২৩:১১৩ আয়াতে জবাব আসে আরবির আটটি শব্দে: কালূ লাবিসনা ইয়াওমান আও বা'দা ইয়াওমিন ফাস'আলিল 'আদ্দীন। তারা বলবে, আমরা ছিলাম একদিন বা দিনের কিছু অংশ, তাই গণনাকারীদের জিজ্ঞেস কর। যারা কথা বলছে তারা জাহান্নামবাসী। ২৩:১০৮ আয়াত থেকেই তাদের সম্বোধন চলছে, আর রায় তখন হয়ে গেছে।"
+          },
+          {
+            "en": "The reply falls short of the question twice. Asked for a count of years, they give one day, the smallest unit of a lived life. Then, with aw, or, they pull back even from that and offer part of a day. Nothing in the reply is a number they stand behind. The second half of the verse admits as much. Fa-s'al is a singular command, ask, turned back to the questioner, and it hands the counting to others: al-'addun, those who count, from the root '-d-d, the same root as 'adada sinin, a count of years, in 23:112.",
+            "bn": "প্রশ্নের তুলনায় জবাবটা দুবার পিছিয়ে পড়ে। চাওয়া হয়েছিল বছরের সংখ্যা, তারা দেয় একটা দিন, মানুষের জীবনযাপনের সবচেয়ে ছোট একক। তারপর আও, মানে অথবা, বলে সেখান থেকেও সরে আসে, বলে দিনের কিছু অংশ। জবাবে এমন কোনো সংখ্যা নেই, যার দায় তারা নিতে রাজি। আয়াতের দ্বিতীয় অর্ধেক সেটা নিজেই মেনে নেয়। ফাস'আল একবচনের আদেশ, জিজ্ঞেস কর, যা ফিরে যায় প্রশ্নকারীর দিকে। গোনার কাজটা এতে চলে যায় অন্যদের হাতে: আল-'আদ্দূন, যারা গোনে। শব্দটি এসেছে আইন-দাল-দাল ধাতু থেকে। ২৩:১১২ আয়াতের 'আদাদা সিনীন, বছরের সংখ্যা, কথাটিও এই একই ধাতুর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Terror That Erased the Span",
+          "bn": "আতঙ্কে মুছে যাওয়া সময়"
+        },
+        "p": [
+          {
+            "en": "Why would people who lived for decades answer with a day? The commentators give two kinds of reason. The first is forgetting. Al-Baghawi says they forgot how long they had stayed in the world because of the greatness of the punishment they now faced. The Muyassar says they spoke out of the terror of the standing and the severity of the punishment. Al-Qurtubi's first line says that the severity of the punishment made them forget how long they had stayed in the graves.",
+            "bn": "যারা কয়েক দশক বেঁচে ছিল, তারা কেন একদিনের কথা বলবে? তাফসীরগুলো দুই ধরনের কারণ দেখায়। প্রথমটি ভুলে যাওয়া। বাগাভী বলেন, সামনে যে বিশাল শাস্তি, তার কারণে দুনিয়ায় কত দিন ছিল তা তারা ভুলে গেছে। মুয়াসসার বলে, হাশরের ময়দানের বিভীষিকা আর শাস্তির কঠোরতা থেকেই তাদের মুখে এ কথা এসেছে। কুরতুবীর প্রথম কথাটি হলো, শাস্তির কঠোরতা তাদের ভুলিয়ে দিয়েছে কবরে তারা কত দিন ছিল।"
+          },
+          {
+            "en": "The second kind of reason is comparison. Al-Qurtubi introduces it with wa qila, it is said: they reckoned their stay in the world and in the graves short, and saw it as slight beside what they were now facing. As-Sa'di builds the whole reply on this. Their words, he says, rest on their counting their stay in the world as very short indeed. The reply conveyed that sense of shortness, but it did not convey the amount or fix it, and that is why they went on to say: ask those who count.",
+            "bn": "দ্বিতীয় ধরনের কারণ তুলনা। কুরতুবী একে আনেন ওয়া কীলা, অর্থাৎ 'বলা হয়' দিয়ে: দুনিয়া আর কবরের অবস্থানকে তারা ছোট ভেবেছে। সামনে যা অপেক্ষা করছে, তার পাশে সেটা তাদের কাছে সামান্য ঠেকেছে। সা'দী পুরো জবাবটাই এর ওপর দাঁড় করান। তাঁর মতে, দুনিয়ার অবস্থানকে তারা খুবই ছোট মনে করেছিল, আর তাদের কথা সেখান থেকেই। জবাব থেকে স্বল্পতার আভাস মেলে ঠিকই, কিন্তু তার পরিমাণ মেলে না, নির্দিষ্ট কোনো মাপও মেলে না। তাই তারা পরে যোগ করেছে: গণনাকারীদের জিজ্ঞেস কর।"
+          },
+          {
+            "en": "The two readings are not far apart. On the first, terror has wiped the length from their memory. On the second, the memory survives but has lost its scale, the way a long road looks short from the end of a far longer one. Both set the reply in the same place: a life looked back on from inside the punishment. None of the texts fetched here calls the reply a lie or a bargaining move. In them it is a report, made in good faith, by people whose memory no longer holds their years.",
+            "bn": "দুটি ব্যাখ্যার দূরত্ব বেশি নয়। প্রথমটিতে আতঙ্ক তাদের স্মৃতি থেকে সময়ের দৈর্ঘ্য মুছে দিয়েছে। দ্বিতীয়টিতে স্মৃতি আছে, কিন্তু মাপ হারিয়ে গেছে। অনেক লম্বা পথের শেষ মাথায় দাঁড়ালে পেছনের লম্বা পথটাকেও ছোট লাগে, ব্যাপারটা তেমন। দুই ব্যাখ্যাই জবাবটাকে রাখে একই জায়গায়: শাস্তির ভেতর থেকে পেছনে ফেলে আসা জীবনের দিকে তাকানো। এখানে আনা কোনো তাফসীর জবাবটাকে মিথ্যা বা দর-কষাকষির কৌশল বলে না। তাদের কাছে এটা সরল মনে দেওয়া এক বিবরণ, এমন লোকদের মুখে, যাদের স্মৃতিতে নিজেদের বছরগুলো আর ধরা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Stay They Measured",
+          "bn": "কোন অবস্থানের মাপ"
+        },
+        "p": [
+          {
+            "en": "The stay being measured is placed in two settings. Al-Baghawi and as-Sa'di speak of their stay in the world, al-dunya, and Ibn Kathir's abridged English glosses the question before it the same way: how long did you stay in this world. Al-Qurtubi's first line points instead to the graves: the severity of the punishment made them forget the length of their stay in the graves. His later line, under it is said, joins the two, the world and the graves together.",
+            "bn": "যে অবস্থানের মাপ নেওয়া হচ্ছে, তাফসীরে তার দুটি জায়গা পাওয়া যায়। বাগাভী আর সা'দী বলেন দুনিয়ার অবস্থানের কথা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও আগের আয়াতের প্রশ্নটা একইভাবে ব্যাখ্যা করে: এই দুনিয়ায় তোমরা কত দিন ছিলে। কুরতুবীর প্রথম কথা অবশ্য কবরের দিকে ইঙ্গিত করে: শাস্তির কঠোরতা তাদের ভুলিয়ে দিয়েছে কবরে কত দিন ছিল। 'বলা হয়' দিয়ে আনা তাঁর পরের কথাটি দুটোকে এক করে, দুনিয়া আর কবর দুটোই।"
+          },
+          {
+            "en": "Al-Qurtubi also gives a reason that rests on the interval between the two blasts of the Horn: the punishment, it is said, was lifted from them between the blasts, so they forgot what they had suffered in their graves. He then relays an explanation from Ibn 'Abbas (RA) tied to the same interval, with no chain given in the text. It is mentioned here only, and nothing in this article is built on it. Whichever stay is meant, the speakers cannot put a number to it, and the rest of the verse turns on that.",
+            "bn": "কুরতুবী আরেকটি কারণও দেন, যা শিঙ্গার দুই ফুঁকের মাঝের সময়ের সঙ্গে যুক্ত। বলা হয়, দুই ফুঁকের মাঝে তাদের থেকে শাস্তি তুলে নেওয়া হয়েছিল, ফলে কবরে যা ভোগ করেছিল তা তারা ভুলে গেছে। এরপর তিনি ইবন আব্বাস (রাঃ)-এর একটি ব্যাখ্যা আনেন, এই একই সময় নিয়ে। লেখায় তার কোনো সনদ দেওয়া নেই। তাই এখানে কেবল উল্লেখটুকু থাকল, এ প্রবন্ধের কোনো কথা এর ওপর দাঁড়িয়ে নেই। যে অবস্থানই বোঝানো হোক, বক্তারা তার কোনো সংখ্যা বলতে পারে না। আয়াতের বাকি অংশ ঘোরে এই কথাটিকে ঘিরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Holds the Tally",
+          "bn": "হিসাবের খাতা কার হাতে"
+        },
+        "p": [
+          {
+            "en": "Then the request: fa-s'al al-'addin. Who are those who count? At-Tabari gives the two answers of the early generation, each with its chains. Mujahid, through Ibn Abi Najih in two lines of transmission and through Ibn Jurayj in a third, said: the angels. Others, at-Tabari continues, said they are al-hussab, the reckoners. Qatada, through Ma'mar in two reports, said in one: ask the reckoners; and in the other: ask the people of reckoning, ahl al-hisab. At-Tabari sets the two views side by side before he gives his own.",
+            "bn": "এরপর অনুরোধ: ফাস'আলিল 'আদ্দীন। এই গণনাকারী কারা? তাবারী প্রথম যুগের দুটি জবাব আনেন, প্রতিটির সঙ্গে সনদসহ। মুজাহিদ বলেছেন: ফেরেশতারা। তাঁর এ কথা এসেছে ইবন আবী নাজীহের মাধ্যমে দুটি সূত্রে, আর ইবন জুরাইজের মাধ্যমে তৃতীয় একটি সূত্রে। তাবারী লেখেন, অন্যরা বলেছেন, তারা আল-হুসসাব, হিসাবরক্ষকেরা। মা'মারের মাধ্যমে কাতাদার দুটি বর্ণনা আছে। একটিতে তিনি বলেন: হিসাবরক্ষকদের জিজ্ঞেস কর। অন্যটিতে: হিসাবের লোকদের, আহলুল হিসাবকে জিজ্ঞেস কর। নিজের মত দেওয়ার আগে তাবারী দুটি মত পাশাপাশি সাজিয়ে রাখেন।"
+          },
+          {
+            "en": "The later commentators take one side or report both. Al-Baghawi takes the angels and describes them: the angels who preserve the deeds of the children of Adam and tally them against them. Al-Qurtubi gives both: the reckoners who know such things, for we have forgotten it, or the angels who were with us in the world, and he names Qatada for the first and Mujahid for the second. Ibn Kathir's Arabic gives a single word, al-hasibin, those who reckon; his abridged English has those who keep the records. The Muyassar has the reckoners who count the months and the days.",
+            "bn": "পরের তাফসীরকারেরা হয় একটি পক্ষ নেন, নয়তো দুটোই উল্লেখ করেন। বাগাভী ফেরেশতাদের পক্ষে, আর তাঁদের পরিচয়ও দেন: যে ফেরেশতারা আদম সন্তানের আমল সংরক্ষণ করেন আর তাদের বিপক্ষে তা গুনে রাখেন। কুরতুবী দুটোই আনেন। এক, হিসাবরক্ষকেরা, যারা এসব জানে, কারণ আমরা তো ভুলে গেছি। দুই, সেই ফেরেশতারা, যারা দুনিয়ায় আমাদের সঙ্গে ছিল। প্রথমটি তিনি কাতাদার, দ্বিতীয়টি মুজাহিদের বলে উল্লেখ করেন। ইবন কাসীরের আরবি তাফসীরে একটিই শব্দ: আল-হাসিবীন, যারা হিসাব করে। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, যারা নথি রাখে। মুয়াসসারে আছে, সেই হিসাবরক্ষকেরা, যারা মাস আর দিন গোনে।"
+          },
+          {
+            "en": "As-Sa'di gives a description that does not choose between the two: al-dabitin li-'adadihi, those who kept its number exactly. On Mujahid's reading the request goes to beings who were present for every day of the life in question. On Qatada's it goes to those whose work is counting time, the keepers of months and sums. Either way the speakers make the same admission: the count exists, and it is not in their hands.",
+            "bn": "সা'দী এমন এক বর্ণনা দেন, যা দুই পক্ষের কোনোটিকে বেছে নেয় না: আদ-দাবিতীন লি-'আদাদিহি, যারা এর সংখ্যা নিখুঁতভাবে ধরে রেখেছে। মুজাহিদের ব্যাখ্যায় অনুরোধটা যায় এমন সত্তাদের কাছে, যারা সেই জীবনের প্রতিটি দিনে উপস্থিত ছিল। কাতাদার ব্যাখ্যায় তা যায় তাদের কাছে, সময় গোনাই যাদের কাজ, মাস আর হিসাবের রক্ষক। যেভাবেই ধরা হোক, বক্তারা একই কথা স্বীকার করে: হিসাব একটা আছে, কিন্তু তা তাদের হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All Who Count, Not Some",
+          "bn": "সব গণনাকারী, কয়েকজন নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives his own judgement. The soundest thing to say, he writes, is what Allah Himself said: ask those who count, and they are the ones who count the number of months and years and the like. It is possible that they are the angels, and possible that they are the children of Adam or others. There is no proof establishing either, so it is not permissible to direct the meaning to some of those who count rather than others.",
+            "bn": "এরপর তাবারী নিজের মত দেন। তিনি লেখেন, সবচেয়ে সঠিক কথা সেটাই, যা আল্লাহ নিজে বলেছেন: গণনাকারীদের জিজ্ঞেস কর। তারা সেই লোক, যারা মাস, বছর ও এ জাতীয় জিনিসের সংখ্যা গোনে। হতে পারে তারা ফেরেশতা। হতে পারে তারা আদম সন্তান, কিংবা অন্য কেউ। কোনটি ঠিক, তা প্রমাণ করার মতো কোনো দলিল নেই। তাই গণনাকারীদের কারও কারও দিকে অর্থটা সীমিত করে অন্যদের বাদ দেওয়া জায়েয নয়।"
+          },
+          {
+            "en": "Here he declines to narrow a general word when no proof narrows it, and he states this as his preference, with Mujahid and Qatada left on the record beside it. On his reading the people of the Fire are not pointing to one named witness. They are pointing away from themselves, to anyone at all who kept track of the months and years, because the one group that did not keep track is their own.",
+            "bn": "সাধারণ অর্থের একটি শব্দকে কোনো দলিল ছাড়া সংকীর্ণ করতে তিনি এখানে রাজি নন। এটা তিনি দেন নিজের পছন্দের মত হিসেবে, আর তার পাশেই মুজাহিদ ও কাতাদার মত লিপিবদ্ধ থেকে যায়। তাঁর ব্যাখ্যায় জাহান্নামবাসীরা নির্দিষ্ট কোনো সাক্ষীর দিকে আঙুল তুলছে না। তারা আঙুল তুলছে নিজেদের থেকে দূরে, মাস আর বছরের হিসাব যে-ই রেখেছে তার দিকে। কারণ হিসাব রাখেনি কেবল একটি দল, তারা নিজেরাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Request That Confesses",
+          "bn": "অনুরোধের ভেতরে স্বীকারোক্তি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why they could not count for themselves: as for them, they are in an all-absorbing occupation and a stupefying punishment that keeps them from knowing its number. Al-Qurtubi puts a clause in their mouths: ask those who know it, for we have forgotten it. Read together, the request is a confession. People asked about their own lives cannot answer from their own memory, and they ask that the answer be fetched from someone else's record.",
+            "bn": "নিজেরা কেন গুনতে পারল না, সা'দী তার কারণ বলেন: তারা তো এমন ব্যস্ততায় ডুবে আছে যা সবকিছু ভুলিয়ে দেয়, এমন শাস্তিতে আছে যা হুঁশ কেড়ে নেয়। সংখ্যা জানার অবস্থা তাদের নেই। কুরতুবী তাদের মুখে একটা বাক্য বসান: যারা জানে তাদের জিজ্ঞেস কর, আমরা তো ভুলে গেছি। দুটো একসঙ্গে পড়লে অনুরোধটা আসলে স্বীকারোক্তি। নিজের জীবন নিয়ে প্রশ্ন করা হলো, অথচ নিজের স্মৃতি থেকে তারা জবাব দিতে পারছে না। তাই তারা চাইছে, জবাবটা আনা হোক অন্য কারও খাতা থেকে।"
+          },
+          {
+            "en": "On al-Baghawi's reading the request gains an edge he does not spell out. The counters are the angels who preserve the deeds of the children of Adam and tally them against them. The Qur'an names such keepers in 82:10 to 82:12, noble and recording, who know whatever you do, though al-Baghawi does not cite that passage here. So on his reading the people who cannot number their years ask to have them numbered by the very ones who wrote down what filled them. A day or part of a day was all they could offer; the full account was always held elsewhere.",
+            "bn": "বাগাভীর ব্যাখ্যায় অনুরোধটা আরও ধারালো হয়ে ওঠে, যদিও তিনি নিজে তা খুলে বলেন না। গণনাকারীরা সেই ফেরেশতা, যারা আদম সন্তানের আমল সংরক্ষণ করেন আর তাদের বিপক্ষে গুনে রাখেন। কুরআন ৮২:১০ থেকে ৮২:১২ আয়াতে এমন রক্ষকদের কথা বলেছে: সম্মানিত লেখক, তোমরা যা কর তা তারা জানে। তবে বাগাভী এখানে আয়াতগুলো উল্লেখ করেননি। তাঁর ব্যাখ্যা ধরলে, যারা নিজেদের বছর গুনতে পারে না, তারা গোনার ভার দিচ্ছে ঠিক তাদেরই হাতে, যারা সেই বছরগুলোর প্রতিটি কাজ লিখে রেখেছে। তাদের দেওয়ার মতো ছিল কেবল একদিন বা তার কিছু অংশ। পুরো হিসাবটা বরাবরই ছিল অন্যের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Reply Elsewhere",
+          "bn": "অন্য মুখে একই জবাব"
+        },
+        "p": [
+          {
+            "en": "The words a day or part of a day occur in the Qur'an twice more, and none of the tafsirs fetched for this verse draws the comparison. In 18:19 the young men of the cave are woken, one of them asks how long they have remained, and they answer: labithna yawman aw ba'da yawmin, we remained a day or part of a day. In 2:259 a man whom Allah caused to die for a hundred years and then raised is asked the same question. He gives the same reply in the singular, and is told: rather, you remained a hundred years.",
+            "bn": "একদিন বা দিনের কিছু অংশ, কথাটা কুরআনে আরও দুবার এসেছে। এ আয়াতের জন্য আনা কোনো তাফসীর অবশ্য এই তুলনা টানে না। ১৮:১৯ আয়াতে গুহার যুবকদের জাগানো হয়। তাদের একজন জিজ্ঞেস করে, তোমরা কত দিন ছিলে। তারা জবাব দেয়: লাবিসনা ইয়াওমান আও বা'দা ইয়াওম, আমরা ছিলাম একদিন বা দিনের কিছু অংশ। ২:২৫৯ আয়াতে এক ব্যক্তিকে আল্লাহ একশো বছর মৃত রেখে আবার জীবিত করেন। তাকেও একই প্রশ্ন করা হয়। সে একবচনে একই জবাব দেয়, আর তাকে বলা হয়: বরং তুমি ছিলে একশো বছর।"
+          },
+          {
+            "en": "The three scenes share a reply and differ in what follows it. In the cave the sleepers correct themselves at once: your Lord knows best how long you remained, and they turn to the practical matter of food. In 2:259 the correction comes from the questioner, and the man ends by saying that he knows Allah has power over all things. In 23:113 the speakers also send the count elsewhere, but to those who count, and the reply they receive in 23:114 gives them no figure at all.",
+            "bn": "তিনটি দৃশ্যে জবাব এক, কিন্তু তার পরে যা ঘটে তা আলাদা। গুহায় ঘুমন্তরা সঙ্গে সঙ্গে নিজেদের শুধরে নেয়: তোমাদের রবই ভালো জানেন তোমরা কত দিন ছিলে। তারপর তারা মন দেয় খাবারের মতো দরকারি কাজে। ২:২৫৯ আয়াতে সংশোধনটা আসে প্রশ্নকারীর কাছ থেকে। শেষে লোকটি বলে, সে জানে আল্লাহ সবকিছুর ওপর ক্ষমতাবান। ২৩:১১৩ আয়াতের বক্তারাও হিসাবটা অন্যের দিকে পাঠায়, তবে গণনাকারীদের দিকে। আর ২৩:১১৪ আয়াতে তারা যে জবাব পায়, তাতে কোনো সংখ্যাই নেই।"
+          },
+          {
+            "en": "Woken from sleep, raised from death, or brought from the world and the grave into the Fire, each speaker answers with a day or part of a day. It is the measure given to a span seen from its far side. What differs is the state in which each speaker looks back. The sleepers wake to a task and to the hope of hiding; the man of 2:259 wakes to a sign. These speakers look back from inside the punishment, and for them the small figure is not a wonder but a loss.",
+            "bn": "কেউ জেগেছে ঘুম থেকে, কেউ ফিরেছে মৃত্যু থেকে, কেউ দুনিয়া আর কবর পেরিয়ে পৌঁছেছে জাহান্নামে। প্রত্যেকেই বলে একদিন বা দিনের কিছু অংশ। কোনো সময়কে তার অপর প্রান্ত থেকে দেখলে এই মাপটাই মুখে আসে। পার্থক্য হলো, কে কোন অবস্থায় পেছনে তাকাচ্ছে। ঘুমন্তরা জেগে ওঠে একটা কাজ নিয়ে, লুকিয়ে থাকার আশা নিয়ে। ২:২৫৯ আয়াতের লোকটি জেগে ওঠে একটি নিদর্শনের সামনে। আর এ আয়াতের বক্তারা পেছনে তাকায় শাস্তির ভেতর থেকে। তাদের কাছে ছোট সংখ্যাটা কোনো বিস্ময় নয়, নিছক ক্ষতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Little, If Only You Knew",
+          "bn": "অল্প, যদি জানতে"
+        },
+        "p": [
+          {
+            "en": "The answer comes in 23:114: qala in labithtum illa qalilan law annakum kuntum ta'lamun, He will say: you stayed not but a little, if only you had known. The questioner does not dispute their figure. He confirms the shortness and adds one clause. Ibn Kathir's abridged English glosses the first part as only a short time, no matter how you look at it, and reads the second as what they missed: had they known, they would not have preferred the transient to the eternal.",
+            "bn": "জবাব আসে ২৩:১১৪ আয়াতে: কালা ইন লাবিসতুম ইল্লা কালীলান লাও আন্নাকুম কুনতুম তা'লামূন। তিনি বলবেন, তোমরা তো অল্প সময়ই ছিলে, যদি তোমরা জানতে! প্রশ্নকারী তাদের সংখ্যা নিয়ে আপত্তি তোলেন না। স্বল্পতাটা মেনে নিয়ে একটি বাক্যাংশ যোগ করেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ প্রথম অংশের ব্যাখ্যা দেয়: যেভাবেই দেখা হোক, সময়টা ছিল অল্প। দ্বিতীয় অংশে সে দেখায়, তারা কী হারিয়েছে। জানলে তারা ক্ষণস্থায়ীকে চিরস্থায়ীর ওপর প্রাধান্য দিত না।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it, and none of the reports above is raised to the Prophet ﷺ. Ma'arif al-Qur'an's passage on this group of verses concerns 23:108 and says nothing about 23:113. The verse describes what the text describes: people of the Fire, after judgement, unable to count their own years. It names no one, and it licenses nothing against any living person or community. Their plea in 23:107, our Lord, bring us out, has already met its answer in 23:108.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করে না। ওপরের কোনো বর্ণনাও নবী ﷺ পর্যন্ত পৌঁছানো নয়। এই আয়াতগুচ্ছ নিয়ে মাআরিফুল কুরআনের আলোচনা ২৩:১০৮ আয়াত নিয়ে, ২৩:১১৩ নিয়ে সেখানে কিছু নেই। আয়াতটি ঠিক ততটুকুই বলে, যতটুকু তার ভাষায় আছে: রায়ের পর জাহান্নামবাসীরা নিজেদের বছর গুনতে পারছে না। এটি কারও নাম নেয় না। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতিও দেয় না। ২৩:১০৭ আয়াতে তাদের আবেদন ছিল, হে রব, আমাদের বের করে দাও। ২৩:১০৮ আয়াতে তার জবাব আগেই এসে গেছে।"
+          },
+          {
+            "en": "For the reader the verse turns on the request at its end. A day or part of a day is how a whole life will look from there. Ask those who count is the admission that someone else held the record all along. The reader is still inside the count, and the one count that cannot be handed to others is the one being kept now. A life that will one day seem like a single day is still lived one day at a time, and each can be filled while there is still time to know.",
+            "bn": "পাঠকের জন্য আয়াতের মূল কথা শেষের অনুরোধটাতেই। সেখান থেকে তাকালে গোটা জীবনকে মনে হবে একদিন বা তার কিছু অংশ। আর 'গণনাকারীদের জিজ্ঞেস কর' মানে এই স্বীকৃতি যে, হিসাবের খাতা বরাবরই ছিল অন্য কারও হাতে। পাঠক এখনো সেই গোনার ভেতরে আছেন। যে হিসাব অন্যের হাতে তুলে দেওয়া যায় না, তা হলো এখন যেটা লেখা হচ্ছে। যে জীবন একদিন একটা দিনের মতো মনে হবে, তা এখনো কাটছে দিনে দিনে। জানার সময় থাকতে থাকতেই প্রতিটি দিন ভরে তোলা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "23:115-116": {
     "sections": [
       {
