@@ -47773,6 +47773,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Asking Allah to settle your heart is not doubting Him. When good news comes, give the waiting to remembrance: speak less to people and more to your Lord.",
     "lessonBn": "হৃদয়ের প্রশান্তির জন্য আল্লাহর কাছে চাওয়া তাঁকে সন্দেহ করা নয়। সুসংবাদ এলে অপেক্ষার সময়টা জিকিরে দিন: মানুষের সঙ্গে কথা কমান, রবের সঙ্গে বাড়ান।"
+  },
+  "19:13": {
+    "reflectionEn": "After the gift of understanding comes a word that is hard to pin down: hanan, a tenderness given from Allah's own presence. In Arabic it carries the yearning of a she-camel for her calf and the pull of a traveller toward home. Purity comes with it, and then the verse turns from what was given to what he was: mindful of his Lord. The order is worth noticing. The softness was placed in him before anything was asked of him, and his fear of Allah grew in ground those gifts had prepared. Tenderness here is not weakness. It is something a person can ask for. Is my heart soft toward the people around me, or only toward myself? And whose tenderness am I really relying on?",
+    "reflectionBn": "বুঝ দানের পরেই আসে এমন এক শব্দ, যাকে এক কথায় ধরা কঠিন: হানান। আল্লাহর নিজের কাছ থেকে দেওয়া কোমলতা। আরবিতে শব্দটির ভেতরে আছে বাচ্চার জন্য উটনীর ব্যাকুল টান, আছে ঘরের দিকে মুসাফিরের মনের টান। তার সঙ্গে এসেছে পবিত্রতা। তারপর আয়াত দেওয়া জিনিসের কথা থেকে সরে আসে তিনি কেমন ছিলেন সেই কথায়: তিনি ছিলেন রবকে ভয় করা মানুষ। ক্রমটা খেয়াল করার মতো। কিছু চাওয়ার আগেই কোমলতা তাঁর ভেতরে রাখা হয়েছিল, আর আল্লাহভীতি বেড়ে উঠেছে সেই দানের তৈরি করা জমিতে। এখানে কোমলতা দুর্বলতা নয়। এটা এমন জিনিস, যা আল্লাহর কাছে চাওয়া যায়। আমার মন কি আশপাশের মানুষের প্রতি নরম, নাকি শুধু নিজের প্রতি? আর আসলে আমি কার কোমলতার উপর ভরসা করে আছি?",
+    "pointsEn": [
+      "When did I last ask Allah for a softer heart, and not only for things to go my way?",
+      "Who around me needs a tenderness I have been holding back, as if gentleness were a weakness?",
+      "Is my purity only the absence of certain sins, or is something good also growing in their place?",
+      "Do I count the good in my character as my own achievement, or as something given to me from His presence?",
+      "Where this week do I usually forget my Lord, and what would mindfulness of Him look like in that very place?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আল্লাহর কাছে নরম একটা মন চেয়েছি, শুধু নিজের কাজ ঠিকঠাক হওয়ার দোয়া ছাড়া?",
+      "আশপাশে কে আছে, যার আমার কাছ থেকে কোমলতা দরকার, অথচ নরম হওয়াকে দুর্বলতা ভেবে আমি তা আটকে রেখেছি?",
+      "আমার পবিত্রতা কি শুধু কয়েকটা গুনাহ থেকে দূরে থাকা, নাকি সেই খালি জায়গায় ভালো কিছুও বেড়ে উঠছে?",
+      "নিজের স্বভাবের ভালো দিকগুলো কি আমি নিজের কামাই মনে করি, নাকি তাঁর কাছ থেকে পাওয়া দান?",
+      "এ সপ্তাহে কোন জায়গায় আমি সাধারণত রবকে ভুলে যাই? ঠিক সেখানে তাঁকে ভয় করে চলা দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Tenderness and purity are gifts from Allah before they are achievements. Ask Him for a soft heart, and let your fear of Him show in how gently you treat people.",
+    "lessonBn": "কোমলতা আর পবিত্রতা আগে আল্লাহর দান, তারপর মানুষের অর্জন। তাঁর কাছে নরম একটা মন চান, আর মানুষের সঙ্গে কোমল আচরণেই আপনার আল্লাহভীতি ফুটে উঠুক।"
   }
 };
 

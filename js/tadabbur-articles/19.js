@@ -935,6 +935,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words, Three Gifts",
+          "bn": "ছয় শব্দে তিনটি দান"
+        },
+        "p": [
+          {
+            "en": "The verse is six Arabic words with no main verb of its own: wa-hananan min ladunna wa-zakatan, wa-kana taqiyya. And tenderness from Us, and purity, and he was God-fearing. The two nouns lean on the verse before, where Allah gave Yahya (AS) judgement while he was still a boy (19:12), and the verses after keep adding to the portrait (19:14, 19:15). This verse is the hinge between them: two more gifts, and then one sentence about the boy himself.",
+            "bn": "আয়াতটি মাত্র ছয়টি আরবি শব্দ, নিজের কোনো মূল ক্রিয়া নেই: ওয়া হানানাম মিল লাদুন্না ওয়া যাকাতান, ওয়া কানা তাকিয়্যা। আর আমার পক্ষ থেকে কোমলতা, আর পবিত্রতা, আর তিনি ছিলেন আল্লাহভীরু। প্রথম দুটি শব্দ ভর দিয়ে আছে আগের আয়াতের উপর। সেখানে আল্লাহ ইয়াহইয়া (আঃ)-কে শৈশবেই হুকম দান করেছেন (১৯:১২)। পরের আয়াতগুলো ছবিটা আরও পূর্ণ করে (১৯:১৪, ১৯:১৫)। এ আয়াত দুইয়ের মাঝের কবজা। আরও দুটি দান, তারপর ছেলেটির নিজের সম্পর্কে একটি বাক্য।"
+          },
+          {
+            "en": "The commentators read the link in two ways. Ibn Kathir calls it the apparent sense of the context that hanan is joined to al-hukm: We gave him judgement and tenderness, and made him one who has tenderness and purity. Al-Qurtubi says the same in three words, and as-Sa'di supplies the verb: and We also gave him tenderness from Us. At-Tabari's paraphrase puts it differently: and as mercy from Us and love for him, We gave him judgement as a boy. The tenderness then reads as the reason behind the earlier gift. On zakatan, though, he too joins it to al-hukm.",
+            "bn": "এই যোগসূত্র তাফসীরকারেরা দুইভাবে পড়েন। ইবন কাসীর বলেন, প্রসঙ্গের বাহ্যিক অর্থ হলো হানান শব্দটি আল-হুকমের সঙ্গে যুক্ত। অর্থাৎ আমি তাকে হুকম দিয়েছি, কোমলতাও দিয়েছি, তাকে বানিয়েছি কোমলতা ও পবিত্রতার অধিকারী। কুরতুবী একই কথা বলেন তিনটি শব্দে। সা'দী ক্রিয়াটা নিজেই বসিয়ে দেন: আর তাকে আমার পক্ষ থেকে কোমলতাও দিয়েছি। তাবারীর ব্যাখ্যার ধরন আলাদা: আমার রহমত আর তার প্রতি ভালোবাসা থেকেই তাকে শৈশবে হুকম দিয়েছি। তখন কোমলতা হয়ে দাঁড়ায় আগের দানের কারণ। তবে যাকাত শব্দটিকে তিনিও আল-হুকমের সঙ্গেই যুক্ত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Ibn Abbas Paused",
+          "bn": "যেখানে ইবন আব্বাস থেমে গেলেন"
+        },
+        "p": [
+          {
+            "en": "Before the meanings, an admission. Ikrimah reports that Ibn Abbas said: By Allah, I do not know what hananan is. At-Tabari gives it with its chain, through Ibn Jurayj and Amr ibn Dinar, and Ibn Kathir and al-Qurtubi both relay it. Ibn Kathir adds a second report from at-Tabari's book: Mansur asked Sa'id ibn Jubayr about the phrase, and Sa'id said he had asked about it himself and been given nothing in reply. The word that opens this verse is one the early scholars handled with care.",
+            "bn": "অর্থের আলোচনার আগে একটি স্বীকারোক্তি। ইকরিমা বর্ণনা করেন, ইবন আব্বাস (রাঃ) বলেছেন: আল্লাহর কসম, হানানা কী, আমি জানি না। তাবারী কথাটি সনদসহ আনেন, ইবন জুরাইজ ও আমর ইবন দীনারের সূত্রে। ইবন কাসীর ও কুরতুবীও তা উল্লেখ করেন। ইবন কাসীর তাবারীর গ্রন্থ থেকে আরেকটি বর্ণনা যোগ করেন। মানসূর এ শব্দ নিয়ে সাঈদ ইবন জুবাইরকে জিজ্ঞেস করেছিলেন। সাঈদ বললেন, তিনি নিজেও এ নিয়ে প্রশ্ন করেছিলেন, কিন্তু কোনো উত্তর পাননি। আয়াতের প্রথম শব্দটিকে পূর্বসূরিরা খুব সাবধানে ধরেছেন।"
+          },
+          {
+            "en": "The admission stands beside Ibn Abbas's own glosses. Through Ali ibn Abi Talha he explains the word as mercy from Us, in both at-Tabari and Ibn Kathir, and an-Nahhas, quoted by al-Qurtubi, reports two views from him on its meaning. The commentators set these side by side without reconciling them, and so does this article. What the reports preserve is a habit worth keeping: a man whose glosses fill these commentaries could say of one Qur'anic word that he did not know, and his students thought the sentence worth passing on.",
+            "bn": "স্বীকারোক্তিটি ইবন আব্বাস (রাঃ)-এর নিজের ব্যাখ্যার পাশেই রয়ে গেছে। আলী ইবন আবী তালহার সূত্রে তিনি শব্দটির অর্থ বলেন, আমার পক্ষ থেকে রহমত। তাবারী ও ইবন কাসীর দুজনেই তা এনেছেন। আর কুরতুবী নাহহাসের বরাতে জানান, এর অর্থ নিয়ে তাঁর কাছ থেকে দুটি মত পাওয়া যায়। তাফসীরকারেরা এগুলো মেলানোর চেষ্টা না করে পাশাপাশি রেখে দিয়েছেন। এ লেখাও তাই করছে। বর্ণনাগুলো যে অভ্যাসটা ধরে রেখেছে, সেটাই আসল শিক্ষা। যাঁর ব্যাখ্যায় এসব তাফসীর ভরা, তিনি কুরআনের একটি শব্দ সম্পর্কে বলতে পেরেছেন, আমি জানি না। আর তাঁর ছাত্ররা কথাটিকে পরের প্রজন্মের কাছে পৌঁছে দেওয়ার মতো মনে করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mercy Only He Gives",
+          "bn": "যে রহমত শুধু তিনিই দেন"
+        },
+        "p": [
+          {
+            "en": "The word has a picture behind it. At-Tabari roots it in hanna ila, said of someone drawn toward a thing and longing for it; from it comes tahannana 'ala, to soften toward a person, and a man's wife was called his hanna for his tenderness toward her. Ibn Kathir adds the she-camel yearning over her calf and a man longing for his homeland. In al-Qurtubi, Abu Ubayda says the Arabs said hananaka, Lord, meaning Your mercy, and Ibn al-A'rabi notes that al-Hannan, with a doubled n, is said of Allah as the Merciful, while the light hanan means tenderness, mercy, provision and blessing.",
+            "bn": "শব্দটির পেছনে একটা ছবি আছে। তাবারী এর মূল খোঁজেন হান্না ইলা কথায়। কেউ কোনো কিছুর দিকে টান অনুভব করলে, তার জন্য ব্যাকুল হলে এ কথা বলা হয়। সেখান থেকে তাহান্নানা আলা, অর্থাৎ কারও প্রতি নরম হওয়া। স্ত্রীর প্রতি স্বামীর মমতার কারণে স্ত্রীকে বলা হতো তার হান্না। ইবন কাসীর যোগ করেন বাচ্চার জন্য উটনীর ব্যাকুলতা আর জন্মভূমির জন্য মানুষের টান। কুরতুবীতে আবূ উবাইদা বলেন, আরবরা বলত হানানাকা ইয়া রব্ব, মানে আপনার রহমত। ইবন আরাবী জানান, দুই নূনে আল-হান্নান আল্লাহর জন্য ব্যবহৃত হয় পরম দয়ালু অর্থে। হালকা উচ্চারণের হানান মানে কোমলতা, রহমত, রিযক ও বরকত।"
+          },
+          {
+            "en": "Most of the early glosses settle on mercy, and they stress where it comes from. Ibn Abbas, through Ali ibn Abi Talha: mercy from Us. Ikrimah and Qatadah say the same in at-Tabari, and ad-Dahhak adds, in two chains there, that it is a mercy from Us whose giving no one but We controls. Ibn Kathir gives his addition as a mercy no one else is able to give. Al-Baghawi's gloss is the plain one, mercy from Us, and al-Qurtubi reports the majority of commentators as saying hanan is compassion, mercy and love, which he calls an act of the soul.",
+            "bn": "প্রথম যুগের বেশির ভাগ ব্যাখ্যা রহমত অর্থে এসে থামে, আর জোর দেয় রহমতটা কোথা থেকে আসছে তার উপর। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ): আমার পক্ষ থেকে রহমত। তাবারীতে ইকরিমা ও কাতাদা একই কথা বলেন। দাহহাক সেখানে দুটি সনদে আরও যোগ করেন: আমার পক্ষ থেকে এমন রহমত, যা দেওয়ার ক্ষমতা আমি ছাড়া কারও নেই। ইবন কাসীর তাঁর সংযোজনটা আনেন এভাবে: এমন রহমত, যা আর কেউ দিতে পারে না। বাগাভীর ব্যাখ্যা সাদামাটা, আমার পক্ষ থেকে রহমত। কুরতুবী জানান, অধিকাংশ তাফসীরকারের মতে হানান হলো মমতা, রহমত ও ভালোবাসা। তাঁর ভাষায়, এটা অন্তরের এক ক্রিয়া।"
+          },
+          {
+            "en": "Min ladunna, from Our very presence, is what ad-Dahhak's addition draws out. The verse does not present the tenderness as a temperament Yahya (AS) happened to have. It says it came from Allah, of a kind only He gives. As-Sa'di shows what it did in his life: a mercy and gentleness by which his affairs were made easy, his states set right and his actions kept straight. Al-Muyassar folds two of the senses together in one phrase: We gave him mercy and love from Us.",
+            "bn": "মিল লাদুন্না, অর্থাৎ একেবারে আমার কাছ থেকে। দাহহাকের সংযোজন এই দিকটাই খুলে দেখায়। আয়াত কোমলতাকে ইয়াহইয়া (আঃ)-এর জন্মগত মেজাজ হিসেবে পেশ করেনি। বলেছে, এটা এসেছে আল্লাহর কাছ থেকে, আর এমন ধরনের, যা কেবল তিনিই দেন। তাঁর জীবনে এর ফল কী হয়েছিল, সা'দী তা দেখান। এ রহমত ও নম্রতার ফলে তাঁর কাজগুলো সহজ হয়েছিল, অবস্থা শুধরে গিয়েছিল, আমল সোজা পথে চলেছিল। মুয়াসসার দুটি অর্থ একটি বাক্যে মিলিয়ে দেয়: আমি তাকে আমার পক্ষ থেকে রহমত ও ভালোবাসা দিয়েছি।"
+          },
+          {
+            "en": "At this point Ibn Kathir relays, from Imam Ahmad's Musnad, a narration from Anas attributed to the Prophet ﷺ in which this word appears in a call to Allah. He gives it no grading, and nothing in this article is built on it. Beyond that, none of the commentaries fetched for this verse attaches a sound hadith to it, and none gives an occasion of revelation; the verse is read in its place in the story of Zakariyya (AS) and his son.",
+            "bn": "এ জায়গায় ইবন কাসীর ইমাম আহমাদের মুসনাদ থেকে আনাস (রাঃ)-এর একটি বর্ণনা আনেন। বর্ণনাটি নবী ﷺ-এর দিকে সম্পৃক্ত, আর তাতে আল্লাহকে ডাকার সময় এ শব্দটি এসেছে। তিনি এর কোনো মান উল্লেখ করেননি, আর এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। এর বাইরে এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। নাযিলের কোনো উপলক্ষও কেউ উল্লেখ করেনি। আয়াতটি তাই পড়া হয় যাকারিয়া (আঃ) ও তাঁর পুত্রের কাহিনির ভেতরে তার নিজের জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy on Father or Son",
+          "bn": "পিতার প্রতি, না পুত্রের প্রতি"
+        },
+        "p": [
+          {
+            "en": "Whose tenderness, and toward whom? Here the early readings part ways, and at-Tabari lays them out one after another. One line reads it as mercy shown to Zakariyya (AS), which at-Tabari words as: mercy from Us to Zakariyya; We gave his son judgement as a boy and did for him what We did. He files a second report from Qatadah under this view, and Ibn Kathir records the same addition from Qatadah: by it He had mercy on Zakariyya. On this reading the gifts given to the son are themselves a mercy to the aged father who had asked for an heir.",
+            "bn": "কোমলতা কার, আর কার প্রতি? এখানে প্রথম যুগের ব্যাখ্যাগুলো আলাদা হয়ে যায়। তাবারী একটার পর একটা মত সাজিয়ে দেন। এক মতে এটা যাকারিয়া (আঃ)-এর প্রতি রহমত। তাবারী মতটা এভাবে বলেন: যাকারিয়ার প্রতি আমার পক্ষ থেকে রহমত। তাই তাঁর পুত্রকে শৈশবেই হুকম দিয়েছি, তার সঙ্গে যা করার করেছি। এ মতের অধীনে তিনি কাতাদার আরেকটি বর্ণনা আনেন। ইবন কাসীরও কাতাদার এ সংযোজন উল্লেখ করেন: এর মাধ্যমে আল্লাহ যাকারিয়ার প্রতি রহম করেছেন। এ পাঠে পুত্রকে দেওয়া দানগুলোই বৃদ্ধ পিতার প্রতি রহমত। সেই পিতা, যিনি উত্তরসূরির জন্য দোয়া করেছিলেন।"
+          },
+          {
+            "en": "Others turn it toward Yahya (AS). Mujahid, by two chains in at-Tabari: tenderness from his Lord upon him. Ikrimah, in another report: love for him. Ibn Zayd: as for hanan, it is love. Ata ibn Abi Rabah, in a report through Jabir, gives a different word altogether: veneration from Us. Ibn Atiyya, quoted by al-Qurtubi, records that the Arabs also used hanan for what is held great for Allah's sake, which sits close to Ata's gloss. At-Tabari's own opening joins two of the senses: mercy from Us and love for him.",
+            "bn": "অন্যরা এটাকে ইয়াহইয়া (আঃ)-এর দিকে ফেরান। তাবারীতে দুটি সনদে মুজাহিদ বলেন: তার প্রতি তার রবের মমতা। আরেক বর্ণনায় ইকরিমা: তার প্রতি ভালোবাসা। ইবন যায়দ: হানান মানে ভালোবাসা। জাবিরের সূত্রে আতা ইবন আবী রাবাহ সম্পূর্ণ আলাদা একটি শব্দ দেন: আমার পক্ষ থেকে সম্মান ও মর্যাদা। কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা জানান, আল্লাহর জন্য যা বড় করে দেখা হয়, আরবরা তাকেও হানান বলত। আতার ব্যাখ্যার সঙ্গে এর মিল আছে। তাবারী নিজে শুরুতেই দুটি অর্থ জুড়ে দেন: আমার পক্ষ থেকে রহমত আর তার প্রতি ভালোবাসা।"
+          },
+          {
+            "en": "Ibn Kathir explains the word as love joined with compassion and inclination, and the abridged English of his tafsir calls Yahya a compassionate man. Ma'arif al-Qur'an reads it the same way: softheartedness, compassion and mercy, qualities specially granted to Yahya (AS). None of the commentators fetched here rules between the father and the son as the one first meant, and the two readings are left side by side. Both keep the tenderness as Allah's, given min ladunna.",
+            "bn": "ইবন কাসীর শব্দটির ব্যাখ্যা দেন এভাবে: মমতা ও টান মেশানো ভালোবাসা। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ইয়াহইয়াকে বলে দয়ালু মানুষ। মাআরিফুল কুরআনও একইভাবে পড়ে: নরম মন, মমতা ও দয়া, যা বিশেষভাবে ইয়াহইয়া (আঃ)-কে দেওয়া হয়েছিল। এখানে সংগ্রহ করা কোনো তাফসীর পিতা ও পুত্রের মধ্যে কে মূল উদ্দেশ্য, তা নিয়ে রায় দেয়নি। দুটি পাঠই পাশাপাশি রয়ে গেছে। দুটিতেই কোমলতা আল্লাহর, দেওয়া হয়েছে মিল লাদুন্না, তাঁর একান্ত কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tenderness Turned Outward",
+          "bn": "মানুষের দিকে ফেরানো মমতা"
+        },
+        "p": [
+          {
+            "en": "A third reading moves the tenderness again, from Allah's mercy on Yahya (AS) to Yahya's mercy on others. Al-Qurtubi quotes an-Nahhas: there are two views from Ibn Abbas on hanan, one that it is Allah's tenderness toward him with mercy, the other the mercy toward people he was given, so that he might save them from disbelief and shirk. Az-Zamakhshari, also in al-Qurtubi, reads it as mercy to his parents and others, with tenderness and compassion. Al-Qurtubi then puts both directions in one line: tenderness from Us upon him, or from him upon creation.",
+            "bn": "তৃতীয় এক পাঠ কোমলতাকে আরেক দিকে সরিয়ে নেয়। ইয়াহইয়া (আঃ)-এর প্রতি আল্লাহর রহমত থেকে অন্যদের প্রতি ইয়াহইয়ার রহমতের দিকে। কুরতুবী নাহহাসকে উদ্ধৃত করেন: হানান নিয়ে ইবন আব্বাস (রাঃ)-এর দুটি মত আছে। এক, রহমত নিয়ে তাঁর প্রতি আল্লাহর মমতা। দুই, মানুষের প্রতি যে দয়া তাঁকে দেওয়া হয়েছিল, যাতে তিনি তাদের কুফর ও শিরক থেকে উদ্ধার করতে পারেন। কুরতুবীর উদ্ধৃতিতে যামাখশারীর ব্যাখ্যা: পিতা-মাতা ও অন্যদের প্রতি দয়া, মমতা ও স্নেহ। তারপর কুরতুবী দুই দিককেই একটি বাক্যে রাখেন: আমার পক্ষ থেকে তার প্রতি মমতা, অথবা তার পক্ষ থেকে সৃষ্টির প্রতি।"
+          },
+          {
+            "en": "Al-Baghawi builds his meaning of the whole verse on this outward line: We gave him mercy from Us and tenderness toward the servants, so that he would call them to the obedience of their Lord, and do righteous work with sincerity. On this reading the gift was given in order to be passed on, carried to people through his call. Whichever reading is followed, a reader can take something from each: tenderness begins with Allah, and it shows in how a person treats others.",
+            "bn": "বাগাভী গোটা আয়াতের অর্থ দাঁড় করান এই বাইরের দিকের পাঠের উপর: আমি তাকে আমার পক্ষ থেকে রহমত দিয়েছি, আর বান্দাদের প্রতি মমতা দিয়েছি। যাতে সে তাদের রবের আনুগত্যের দিকে ডাকে, আর ইখলাসের সঙ্গে নেক আমল করে। এ পাঠে দানটা দেওয়া হয়েছিল অন্যের কাছে পৌঁছে দেওয়ার জন্য, আর তা মানুষের কাছে পৌঁছাত তাঁর দাওয়াতের মাধ্যমে। যে পাঠই গ্রহণ করুন, প্রতিটি থেকে পাঠকের নেওয়ার কিছু আছে। কোমলতার শুরু আল্লাহর কাছ থেকে, আর তার প্রকাশ মানুষের সঙ্গে আচরণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Purity That Also Grows",
+          "bn": "যে পবিত্রতা বাড়তেও থাকে"
+        },
+        "p": [
+          {
+            "en": "Then zakatan. At-Tabari defines it as purity from sins and the use of his body in his Lord's obedience, and joins it to al-hukm. He reports that the people of interpretation said much the same: Qatadah, the righteous deed; Ibn Jurayj, the pure righteous deed; ad-Dahhak, the righteous deed that is pure. Ibn Kathir's purity from filth, wickedness and sins was noted under 19:12, and he adds from Ibn Abbas, through al-Awfi, a different gloss: blessing.",
+            "bn": "তারপর যাকাতান। তাবারী এর সংজ্ঞা দেন: গুনাহ থেকে পবিত্রতা, আর নিজের দেহকে রবের আনুগত্যে লাগানো। শব্দটিকে তিনি আল-হুকমের সঙ্গে যুক্ত করেন। তিনি জানান, তাফসীরের আলেমরা প্রায় একই কথা বলেছেন। কাতাদা: নেক আমল। ইবন জুরাইজ: পবিত্র নেক আমল। দাহহাক: যে নেক আমল খাঁটি। ময়লা, অন্যায় ও গুনাহ থেকে পবিত্রতা, ইবন কাসীরের এ ব্যাখ্যা ১৯:১২-এর আলোচনায় এসেছে। তিনি আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে আরেকটি ভিন্ন অর্থও আনেন: বরকত।"
+          },
+          {
+            "en": "Al-Baghawi has Ibn Abbas say something else again: by zakah he meant obedience and sincerity. Al-Qurtubi gathers the root's senses, purification, blessing and growth in every kind of good, and offers three readings. We made him blessed for people, guiding them. Or, We purified him by praising him well, as witnesses vouch for a man. Or, as Ibn Qutayba said, a charity bestowed through him on his parents. Al-Baghawi gives that last view from al-Kalbi: a charity Allah gave to his parents.",
+            "bn": "বাগাভীতে ইবন আব্বাস (রাঃ)-এর আরেক ব্যাখ্যা: যাকাত বলতে তিনি বুঝিয়েছেন আনুগত্য ও ইখলাস। কুরতুবী ধাতুটির অর্থগুলো একত্র করেন: পবিত্র করা, বরকত, আর সব রকম ভালো কাজে বৃদ্ধি। তারপর তিনটি পাঠ দেন। এক, আমি তাকে মানুষের জন্য বরকতময় করেছি, সে তাদের পথ দেখায়। দুই, তার সুনাম করে আমি তাকে পবিত্র ঘোষণা করেছি, যেমন সাক্ষীরা কোনো মানুষের সততার পক্ষে সাক্ষ্য দেয়। তিন, ইবন কুতাইবার মতে, তার মাধ্যমে তার পিতা-মাতাকে দেওয়া এক সাদাকা। বাগাভী শেষ মতটি আনেন কালবী থেকে: আল্লাহ তার পিতা-মাতাকে যে সাদাকা দিয়েছিলেন।"
+          },
+          {
+            "en": "As-Sa'di explains purity as two movements at once. His heart was purified and his mind cleansed, which includes the removal of blameworthy traits and bad character, and an increase in good character and praiseworthy qualities. The word holds both: cleansing away, and growing. And Ibn Zayd's whole comment on zakah and taqwa here is a single line: as for zakah and taqwa, people already know them both. A reader may hear in it a quiet challenge: the meanings are known, and what remains is to live them.",
+            "bn": "সা'দী পবিত্রতাকে দেখান একসঙ্গে দুই দিকের চলা হিসেবে। তাঁর অন্তর পবিত্র হয়েছিল, বুদ্ধি পরিশুদ্ধ হয়েছিল। এর ভেতরে আছে নিন্দনীয় স্বভাব ও খারাপ চরিত্র দূর হওয়া, আবার ভালো চরিত্র ও প্রশংসনীয় গুণ বেড়ে ওঠা। শব্দটা দুটোই ধরে রাখে: ধুয়ে ফেলা, আর বেড়ে ওঠা। আর যাকাত ও তাকওয়া নিয়ে ইবন যায়দের পুরো মন্তব্য মাত্র এক লাইনের: যাকাত আর তাকওয়া, দুটোই মানুষ চেনে। পাঠক এতে এক নিঃশব্দ তাগিদ শুনতে পারেন। অর্থ তো জানা, বাকি থাকে জীবনে তা পালন করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Gift to Character",
+          "bn": "দান থেকে চরিত্রে"
+        },
+        "p": [
+          {
+            "en": "Wa-kana taqiyya: and he was God-fearing. The grammar changes here. Until now Allah has listed what He gave; now the verse says what Yahya (AS) was. At-Tabari spells taqwa out as four things: he feared Allah, performed what He made obligatory, avoided what He made forbidden, and hastened to obey Him. Al-Muyassar repeats the first three almost word for word. As-Sa'di gives the core in two, doing what is commanded and leaving what is forbidden, and draws a consequence for every believer: whoever is a believer and God-fearing is a friend of Allah, and of the people of the Garden prepared for the God-fearing.",
+            "bn": "ওয়া কানা তাকিয়্যা: আর তিনি ছিলেন আল্লাহভীরু। এখানে বাক্যের ধরন বদলে যায়। এতক্ষণ আল্লাহ বলছিলেন তিনি কী দিয়েছেন। এবার আয়াত বলছে ইয়াহইয়া (আঃ) নিজে কেমন ছিলেন। তাবারী তাকওয়াকে চারটি কাজে ভাগ করে দেখান: তিনি আল্লাহকে ভয় করতেন, ফরজ আদায় করতেন, হারাম থেকে দূরে থাকতেন, আর আনুগত্যে তাড়াহুড়া করে এগিয়ে যেতেন। মুয়াসসার প্রথম তিনটি প্রায় হুবহু বলে। সা'দী মূল কথাটা দুই কথায় বলেন: আদেশ পালন, নিষেধ বর্জন। তারপর প্রত্যেক মুমিনের জন্য একটি ফল টানেন: যে মুমিন ও মুত্তাকী, সে আল্লাহর ওলী, আর মুত্তাকীদের জন্য তৈরি জান্নাতের বাসিন্দা।"
+          },
+          {
+            "en": "Several commentators say more about him. Ibn Abbas, through al-Awfi in at-Tabari, says of zakatan wa-kana taqiyya that he was pure and did no sin, and Ibn Kathir carries the same words. Al-Baghawi says that of his taqwa was that he never committed a wrong nor even intended one. Al-Qurtubi reads taqiyy as obedient to Allah, and says that for this reason he never committed a wrong nor came near one. These are the commentators' statements about Yahya (AS), and they are reported here as theirs.",
+            "bn": "কয়েকজন তাফসীরকার তাঁর সম্পর্কে আরও বলেন। তাবারীতে আওফীর সূত্রে ইবন আব্বাস (রাঃ) যাকাতান ওয়া কানা তাকিয়্যা সম্পর্কে বলেন: তিনি পবিত্র ছিলেন, কোনো গুনাহ করেননি। ইবন কাসীরও একই কথা এনেছেন। বাগাভী বলেন, তাঁর তাকওয়ার একটি দিক ছিল এই যে, তিনি কখনো কোনো ভুল কাজ করেননি, এমনকি তার ইচ্ছাও করেননি। কুরতুবী তাকিয়্যা মানে বলেন আল্লাহর অনুগত। তাঁর মতে এ কারণেই তিনি কোনো ভুল কাজ করেননি, তার ধারেকাছেও যাননি। এগুলো ইয়াহইয়া (আঃ) সম্পর্কে তাফসীরকারদের বক্তব্য, আর এখানে সেগুলো তাঁদের কথা হিসেবেই উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for a Softer Heart",
+          "bn": "নরম মনের জন্য দোয়া"
+        },
+        "p": [
+          {
+            "en": "Read together, the verse shows an order in how good character is described. Understanding came first (19:12), then tenderness from Allah's presence, then purity, and only then the sentence about Yahya's own conduct. The next verse goes on to his dutifulness to his parents and his freedom from tyranny (19:14), and the passage closes with peace on him at birth, at death and at resurrection (19:15). Those verses have their own study; here it is enough to see the order.",
+            "bn": "একসঙ্গে পড়লে দেখা যায়, আয়াত ভালো চরিত্রের বর্ণনা দেয় একটা ক্রম মেনে। প্রথমে বুঝ (১৯:১২), তারপর আল্লাহর কাছ থেকে কোমলতা, তারপর পবিত্রতা। সবশেষে ইয়াহইয়া (আঃ)-এর নিজের আচরণের কথা। পরের আয়াতে আসে পিতা-মাতার প্রতি তাঁর সদাচরণ, আর তিনি যে দাম্ভিক ছিলেন না সে কথা (১৯:১৪)। অংশটি শেষ হয় জন্ম, মৃত্যু ও পুনরুত্থানের দিনে তাঁর উপর শান্তির ঘোষণায় (১৯:১৫)। সেসব আয়াতের আলাদা আলোচনা আছে। এখানে ক্রমটা চোখে পড়াই যথেষ্ট।"
+          },
+          {
+            "en": "For a reader, the order is both a comfort and a direction. It is a comfort because the verse names softness of heart as something given from Allah, not only a temperament one is born with or without, and what He gives can be asked of Him. It is a direction because the gift did not stay a private possession. In Yahya (AS) it sat beside mindfulness of his Lord and, on al-Baghawi's reading, became tenderness toward people that he might call them to their Lord. Ask for the softness, then let others feel it.",
+            "bn": "পাঠকের জন্য এই ক্রম একই সঙ্গে সান্ত্বনা আর পথনির্দেশ। সান্ত্বনা, কারণ আয়াত মনের কোমলতাকে আল্লাহর দান বলে উল্লেখ করেছে। এটা শুধু জন্মগত মেজাজ নয় যে কারও থাকে, কারও থাকে না। আর যা তিনি দেন, তা তাঁর কাছে চাওয়াও যায়। পথনির্দেশ, কারণ দানটা ব্যক্তিগত সম্পদ হয়ে পড়ে থাকেনি। ইয়াহইয়া (আঃ)-এর মধ্যে তা ছিল রবের ভয়ের পাশাপাশি। আর বাগাভীর পাঠে তা হয়ে উঠেছিল মানুষের প্রতি মমতা, যাতে তিনি তাদের রবের দিকে ডাকতে পারেন। নরম মন চেয়ে নিন, তারপর মানুষকে তার স্পর্শ পেতে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "19:16": {
     "sections": [
       {
