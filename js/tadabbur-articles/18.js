@@ -147,6 +147,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Verb Carried Over",
+          "bn": "আগের আয়াতের ক্রিয়া ফিরে এল"
+        },
+        "p": [
+          {
+            "en": "Six words make up this verse: wa-yundhira lladhina qalu ttakhadha llahu waladan, and to warn those who said, Allah has taken a son. It does not stand alone, and is not meant to. The and at its head reaches back to 18:2, where the same verb first appeared: li-yundhira ba'san shadidan min ladunhu, to warn of a severe punishment from Him. Between the two come the good news for believers who do righteous deeds and the promise of 18:3 that they will remain in their reward forever. Then the sentence returns to warning, and narrows it.",
+            "bn": "আয়াতটি মাত্র ছয়টি শব্দের: ওয়া ইউনযিরাল্লাযীনা কালুত্তাখাযাল্লাহু ওয়ালাদা, আর তাদের সতর্ক করার জন্য যারা বলেছে, আল্লাহ সন্তান গ্রহণ করেছেন। আয়াতটি একা দাঁড়ায় না, দাঁড়ানোর কথাও নয়। শুরুর 'ওয়া', অর্থাৎ 'আর', পাঠককে ফিরিয়ে নেয় ১৮:২ আয়াতে। সেখানেই এই ক্রিয়া প্রথম এসেছিল: লি-ইউনযিরা বা'সান শাদীদাম মিল্লাদুনহু, তাঁর পক্ষ থেকে কঠিন শাস্তি সম্পর্কে সতর্ক করার জন্য। দুই আয়াতের মাঝখানে আছে সৎকর্মশীল মু'মিনদের জন্য সুসংবাদ, আর ১৮:৩ আয়াতের প্রতিশ্রুতি যে তারা সে প্রতিদানে চিরকাল থাকবে। তারপর বাক্যটি আবার সতর্কবাণীতে ফেরে, এবার পরিসর ছোট করে।"
+          },
+          {
+            "en": "Set the two warnings side by side and each supplies what the other leaves out. The first names what is coming, a severe punishment from Allah, but does not say whom it is meant for. The second names the people, those who said Allah has taken a son, but does not name the punishment a second time. A reader who has followed from the surah's first verse already holds both halves. The warning of 18:4 is the warning of 18:2, now given an address.",
+            "bn": "দুটি সতর্কবাণী পাশাপাশি রাখলে দেখা যায়, একটিতে যা বাদ আছে, অন্যটি তা পূরণ করে দেয়। প্রথমটি বলে কী আসছে: আল্লাহর পক্ষ থেকে কঠিন শাস্তি। কিন্তু কার জন্য, তা বলে না। দ্বিতীয়টি মানুষগুলোর পরিচয় দেয়, যারা বলেছে আল্লাহ সন্তান গ্রহণ করেছেন। কিন্তু শাস্তির কথা আর দ্বিতীয়বার তোলে না। সূরার প্রথম আয়াত থেকে যিনি মন দিয়ে পড়ে এসেছেন, দুটো অংশই তাঁর হাতে আছে। ১৮:৪ আয়াতের সতর্কবাণী আসলে ১৮:২ আয়াতেরই সতর্কবাণী, এবার তাতে ঠিকানা লেখা হলো।"
+          },
+          {
+            "en": "The claim had been answered just before. Surat al-Isra' closes at 17:111 with the command to praise Allah, who has not taken a son, in the same verb and the same noun: lam yattakhidh waladan. Al-Kahf then opens with praise as well, and within four verses names those who said the opposite. None of the commentaries fetched for this verse draws that link. It is simply the order of the mushaf, offered here as an aid to reading, not as any commentator's claim.",
+            "bn": "এই দাবির জবাব এসেছিল ঠিক আগেই। সূরা ইসরা শেষ হয় ১৭:১১১ আয়াতে, যেখানে আদেশ আছে সেই আল্লাহর প্রশংসা করার, যিনি সন্তান গ্রহণ করেননি। সেখানে একই ক্রিয়া, একই বিশেষ্য: লাম ইয়াত্তাখিয ওয়ালাদা। তারপর সূরা কাহফও শুরু হয় প্রশংসা দিয়ে, আর চারটি আয়াতের মধ্যেই সে লোকদের কথা তোলে, যারা উল্টোটা বলেছে। এই আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এ সংযোগ দেখায়নি। এটা কেবল মুসহাফের বিন্যাস। পড়ার সুবিধার জন্য এখানে উল্লেখ করা হলো, কোনো মুফাসসিরের মত হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Open to the Named",
+          "bn": "খোলা সতর্কবাণী থেকে নাম ধরে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi names the move in one sentence. After listing those who made the claim, he writes: fa-l-indharu fi awwali s-surati 'amm, wa hadha khass fi man qala li-llahi walad. The warning at the opening of the surah is general, and this one is specific to whoever said that Allah has a child. The warning of 18:2 sets no limit on who is meant to hear it. This one lifts a single group out of that open field and identifies it by what it said.",
+            "bn": "কুরতুবী এক বাক্যেই ব্যাপারটা ধরিয়ে দেন। দাবিটি কারা করেছিল তা গুনে বলার পর তিনি লেখেন: ফাল-ইনযারু ফী আওয়ালিস সূরাতি 'আম্ম, ওয়া হাযা খাস ফী মান কালা লিল্লাহি ওয়ালাদ। অর্থাৎ সূরার শুরুর সতর্কবাণী সবার জন্য, আর এটি নির্দিষ্ট তাদের জন্য, যারা বলেছে আল্লাহর সন্তান আছে। ১৮:২ আয়াতের সতর্কবাণী কারা শুনবে তার কোনো সীমা টানেনি। এই আয়াত সেই খোলা মাঠ থেকে একটি দলকে আলাদা করে তুলে আনে, আর তাদের চেনায় তাদেরই বলা কথা দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi says no more than that, and what follows is a reader's reflection, not his. A general warning is easy to hear as meant for somebody else; a named one is not. Those who said Allah has a child were already inside the first warning, since it left no one out. Now they are addressed a second time, singled out by the very words they used. Of all the matters the surah could have raised at its threshold, the one it chose to name is a sentence about Allah.",
+            "bn": "কুরতুবী এর বেশি কিছু বলেন না। এরপর যা বলা হচ্ছে, তা পাঠকের ভাবনা, তাঁর কথা নয়। সবার জন্য দেওয়া সতর্কবাণী শুনে সহজেই মনে হয়, এটা অন্য কারও জন্য। নাম ধরে দেওয়া সতর্কবাণীতে সে সুযোগ থাকে না। যারা বলেছে আল্লাহর সন্তান আছে, তারা প্রথম সতর্কবাণীর ভেতরেই ছিল, কারণ সেটা কাউকে বাদ দেয়নি। এখন তাদের দ্বিতীয়বার ডাকা হলো, আর আলাদা করা হলো তাদের নিজেদের মুখের কথা দিয়েই। সূরার দোরগোড়ায় কত বিষয়ই তোলা যেত। কিন্তু নাম ধরে যেটা তোলা হলো, সেটা আল্লাহ সম্পর্কে একটা বাক্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Sounds the Alarm",
+          "bn": "সতর্ক করার দায়িত্ব কার"
+        },
+        "p": [
+          {
+            "en": "The verse leaves the one who warns unstated, and two commentators fill the gap in different ways. At-Tabari reads: yuhadhdhiru aydan Muhammadun al-qawma, Muhammad also warns the people who said Allah has taken a child. The word also ties this verse to the warning before it, and the warner is the Messenger ﷺ. Al-Muyassar instead writes wa-yundhira bihi l-mushrikin, and to warn by means of it the polytheists, where it points back to the Book of 18:1. One names the Messenger who speaks; the other, the Book through which the warning comes.",
+            "bn": "কে সতর্ক করছেন, আয়াত তা বলে না। দুজন মুফাসসির এই ফাঁকটা দুইভাবে পূরণ করেন। তাবারী পড়েন: ইউহাযযিরু আইদান মুহাম্মাদুনিল কাওমা, অর্থাৎ যারা বলেছে আল্লাহ সন্তান গ্রহণ করেছেন, মুহাম্মাদ ﷺ সেই লোকদেরও সতর্ক করেন। 'আইদান', মানে 'এদেরও', শব্দটি আয়াতটিকে আগের সতর্কবাণীর সঙ্গে বেঁধে দেয়। তাঁর পাঠে সতর্ককারী স্বয়ং রাসূল ﷺ। মুয়াসসার লেখেন অন্যভাবে: ওয়া ইউনযিরা বিহিল মুশরিকীন, আর এর মাধ্যমে মুশরিকদের সতর্ক করার জন্য। এখানে 'এর' বলতে ১৮:১ আয়াতের কিতাব। একজন নাম নেন সেই রাসূলের, যিনি কথা বলেন। অন্যজন নাম নেন সেই কিতাবের, যার মধ্য দিয়ে সতর্কবাণী আসে।"
+          },
+          {
+            "en": "The two readings do not compete. The Book is what is delivered and the Messenger delivers it, and neither commentator denies the other. At-Tabari then supplies what the warning is of, since 18:4 does not repeat it: ba'sa llahi wa 'ajila niqmatihi wa ajila 'adhabihi, Allah's might, His vengeance that comes soon and His punishment that is deferred. His first word, ba's, is the very noun of 18:2, ba'san shadidan. His also and his ba's both bind this verse to the verse that opened the warning.",
+            "bn": "দুটি পাঠ পরস্পরের প্রতিদ্বন্দ্বী নয়। কিতাব হলো যা পৌঁছানো হয়, আর রাসূল ﷺ তিনি, যিনি তা পৌঁছে দেন। কোনো মুফাসসির অন্যজনের কথা নাকচ করেননি। এরপর তাবারী জানিয়ে দেন সতর্কবাণীটা কিসের, কারণ ১৮:৪ আয়াত তা আর বলেনি: বা'সাল্লাহি ওয়া 'আজিলা নিকমাতিহী ওয়া আজিলা 'আযাবিহী। অর্থাৎ আল্লাহর পাকড়াও, তাঁর শিগগির আসা প্রতিশোধ, আর পরে আসা শাস্তি। তাঁর প্রথম শব্দ 'বা'স' হুবহু ১৮:২ আয়াতের 'বা'সান শাদীদা'-র বিশেষ্য। 'আইদান' আর 'বা'স', দুটো শব্দই এ আয়াতকে বেঁধে দেয় সেই আয়াতের সঙ্গে, যেখান থেকে সতর্কবাণীর শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warned for a Sentence",
+          "bn": "একটি বাক্যের জন্য সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "What is the warning for? At-Tabari's answer is three words long: 'ala qilihim dhalik, for their saying that. The punishment he has just described is tied not to a ritual, nor to some act done against another person, but to a sentence. The verse itself is built the same way. Those warned are identified by a relative clause, alladhina qalu, those who said, and not by a name, a tribe or a place. The only mark the text puts on them is a thing they said.",
+            "bn": "সতর্কবাণীটা কিসের জন্য? তাবারীর জবাব তিনটি শব্দের: 'আলা কীলিহিম যালিক, তাদের সেই কথার কারণে। যে শাস্তির বর্ণনা তিনি এইমাত্র দিলেন, তা কোনো আচার-অনুষ্ঠানের সঙ্গে বাঁধা নয়। কারও বিরুদ্ধে করা কোনো কাজের সঙ্গেও নয়। বাঁধা একটা বাক্যের সঙ্গে। আয়াতের গঠনও ঠিক তেমন। যাদের সতর্ক করা হচ্ছে, তাদের চেনানো হয়েছে একটা সম্বন্ধসূচক বাক্যাংশ দিয়ে: আল্লাযীনা কালূ, যারা বলেছে। কোনো নাম, গোত্র বা জায়গা দিয়ে নয়। আয়াত তাদের গায়ে একটাই চিহ্ন দিয়েছে, আর তা হলো তাদের মুখের একটা কথা।"
+          },
+          {
+            "en": "As-Sa'di gives the saying a verdict before he moves on: hadhihi l-maqala sh-shani'a, this hideous saying. He then names what is wrong at its root: lam yaquluha 'an 'ilmin wa la yaqin, they did not say it from knowledge, nor from certainty. That clause leads straight into 18:5, which makes the same charge in the Qur'an's own words and is treated in its own place. Here it is enough to see that as-Sa'di, like at-Tabari, places the offence in what was said, and in its having been said without any ground beneath it.",
+            "bn": "সা'দী সামনে এগোনোর আগে কথাটার উপর রায় দিয়ে দেন: হাযিহিল মাকালাতুশ শানী'আহ, এই জঘন্য কথা। তারপর জানান গোড়ায় গলদটা কোথায়: লাম ইয়াকূলূহা 'আন 'ইলমিন ওয়ালা ইয়াকীন, তারা এ কথা বলেনি জ্ঞান থেকে, বলেনি দৃঢ় বিশ্বাস থেকেও। এই বাক্যাংশ সরাসরি নিয়ে যায় ১৮:৫ আয়াতে। সেখানে কুরআন নিজের ভাষায় একই অভিযোগ তোলে, আর তার আলোচনা সেখানেই। এখানে এটুকু দেখাই যথেষ্ট যে, তাবারীর মতো সা'দীও দোষটা খুঁজে পান বলা কথার মধ্যে। আর খুঁজে পান এই ব্যাপারে যে, কথাটার নিচে কোনো ভিত্তিই ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Ishaq Points to Quraysh",
+          "bn": "ইবন ইসহাকের ইঙ্গিত কুরাইশের দিকে"
+        },
+        "p": [
+          {
+            "en": "Who said it? The earliest answer in these files comes from Ibn Ishaq. At-Tabari carries it with his chain, from Ibn Humayd, from Salamah, from Ibn Ishaq: ya'ni Qurayshan fi qawlihim, innama na'budu l-mala'ikata, wa hunna banatu llah. He means Quraysh, in their saying: we worship only the angels, and they are the daughters of Allah. Ibn Kathir cites Ibn Ishaq for the same point in slightly different words: they are the polytheists of the Arabs, in their saying, we worship the angels, and they are the daughters of Allah.",
+            "bn": "কথাটা কারা বলেছিল? এই ফাইলগুলোতে সবচেয়ে পুরোনো জবাব আসে ইবন ইসহাকের কাছ থেকে। তাবারী তা আনেন নিজের সনদে: ইবন হুমাইদ, তিনি সালামা থেকে, তিনি ইবন ইসহাক থেকে। ইবন ইসহাক বলেন: ইয়া'নী কুরাইশান ফী কাওলিহিম, ইন্নামা না'বুদুল মালাইকাতা ওয়া হুন্না বানাতুল্লাহ। অর্থাৎ এখানে কুরাইশের কথা বলা হচ্ছে, তাদের এই উক্তির কারণে: আমরা তো কেবল ফেরেশতাদের ইবাদত করি, আর তারা আল্লাহর কন্যা। ইবন কাসীরও একই কথা ইবন ইসহাকের সূত্রে আনেন, শব্দ একটু আলাদা: এরা আরবের মুশরিকরা, যারা বলত, আমরা ফেরেশতাদের ইবাদত করি, আর তারা আল্লাহর কন্যা।"
+          },
+          {
+            "en": "Two things stand out in this report. The first is the shift between its two wordings: at-Tabari's line from Ibn Ishaq says Quraysh, while Ibn Kathir's says the polytheists of the Arabs, a wider name. The second is what the claim stood beside. In both wordings the saying about daughters comes in one breath with an act of worship: we worship the angels. On this report the claim was not idle talk about God; it was spoken together with the worship it accompanied. 17:40 rebukes the same assigning of daughters among the angels and calls it a grave saying.",
+            "bn": "এই বর্ণনায় দুটি বিষয় চোখে পড়ে। প্রথমটি দুই ভাষ্যের পার্থক্য। তাবারীর সনদে ইবন ইসহাকের কথায় আছে কুরাইশ। ইবন কাসীরের ভাষ্যে আছে আরবের মুশরিকরা, যা আরও বড় পরিসরের নাম। দ্বিতীয়টি হলো, দাবিটা কিসের পাশে দাঁড়িয়ে ছিল। দুই ভাষ্যেই কন্যার কথাটা এসেছে ইবাদতের কথার সঙ্গে এক নিঃশ্বাসে: আমরা ফেরেশতাদের ইবাদত করি। এই বর্ণনা অনুযায়ী দাবিটা আল্লাহকে নিয়ে নিছক অলস কথা ছিল না। যে ইবাদত তারা করত, তার সঙ্গেই কথাটা উচ্চারিত হতো। ১৭:৪০ আয়াত ফেরেশতাদের মধ্যে কন্যা সাব্যস্ত করার এই একই দাবির নিন্দা করে, আর একে বলে ভয়ানক কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Claims, One Clause",
+          "bn": "তিন দাবি, এক বাক্যাংশ"
+        },
+        "p": [
+          {
+            "en": "Other commentators draw the circle wider. At-Tabari's own gloss, before he quotes Ibn Ishaq, already reaches past Quraysh: min mushriki qawmihi wa ghayrihim, from the polytheists of his people and others, without naming the others. Al-Muyassar keeps to one word, al-mushrikin, the polytheists. Al-Qurtubi names three groups: the Jews, who said 'Uzayr is the son of Allah; the Christians, who said the Messiah is the son of Allah; and Quraysh, who said the angels are the daughters of Allah. As-Sa'di likewise names the Jews, the Christians and the polytheists.",
+            "bn": "অন্য মুফাসসিররা পরিসরটা আরও বড় করে আঁকেন। ইবন ইসহাকের কথা আনার আগে তাবারীর নিজের ব্যাখ্যাই কুরাইশ ছাড়িয়ে যায়: মিন মুশরিকী কাওমিহী ওয়া গাইরিহিম, তাঁর কওমের মুশরিকরা এবং অন্যরা। এই অন্যরা কারা, তা তিনি বলেন না। মুয়াসসার একটি শব্দেই থামেন: আল-মুশরিকীন, মুশরিকরা। কুরতুবী তিনটি দলের নাম নেন। ইহুদিরা, যারা বলেছিল উযাইর আল্লাহর পুত্র। খ্রিস্টানরা, যারা বলেছিল মাসীহ আল্লাহর পুত্র। আর কুরাইশ, যারা বলেছিল ফেরেশতারা আল্লাহর কন্যা। সা'দীও একইভাবে ইহুদি, খ্রিস্টান ও মুশরিকদের নাম নেন।"
+          },
+          {
+            "en": "So the sources hold two lines. Ibn Ishaq's report, as at-Tabari and Ibn Kathir carry it, points to the Arab polytheists, Quraysh in at-Tabari's line, and to their claim about the angels. Al-Qurtubi and as-Sa'di read the verse as reaching three communities and three claims. Neither side argues against the other in these files, and nothing here settles between them. The verse's wording allows both, because it defines the people warned by a saying, and a saying can be found on more than one tongue.",
+            "bn": "তাহলে উৎসগুলোতে দুটি ধারা পাওয়া যায়। তাবারী ও ইবন কাসীর যেভাবে ইবন ইসহাকের বর্ণনা আনেন, তা ইঙ্গিত করে আরবের মুশরিকদের দিকে, তাবারীর ভাষ্যে কুরাইশের দিকে, আর ফেরেশতাদের নিয়ে তাদের দাবির দিকে। কুরতুবী ও সা'দী আয়াতটিকে পড়েন তিনটি সম্প্রদায় আর তিনটি দাবি পর্যন্ত বিস্তৃত করে। এই ফাইলগুলোতে কোনো পক্ষই অন্য পক্ষের বিরুদ্ধে যুক্তি দেয়নি। এখানেও কোনো মীমাংসা টানা হচ্ছে না। আয়াতের শব্দচয়ন দুটোরই সুযোগ রাখে। কারণ আয়াত সতর্ক করা মানুষদের চেনায় একটা কথা দিয়ে, আর একই কথা একাধিক মুখে পাওয়া যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Son or Daughter, One Noun",
+          "bn": "পুত্র হোক বা কন্যা, শব্দ একটাই"
+        },
+        "p": [
+          {
+            "en": "The noun in the verse is walad. The translation printed with this verse renders it a son, and Ibn Kathir's English abridgement renders it a child. The commentators' own usage shows why the second rendering also fits. Ibn Ishaq applies the verse to people who spoke of daughters. Al-Qurtubi, in a single sentence, applies it both to those who spoke of a son, 'Uzayr or the Messiah, and to those who spoke of daughters. Whatever the offspring claimed, son or daughter, the commentators place it under the single word walad.",
+            "bn": "আয়াতের বিশেষ্যটি হলো ওয়ালাদ। এ আয়াতের সঙ্গে ছাপা ইংরেজি অনুবাদে এর অর্থ পুত্র, আর ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে সন্তান। দ্বিতীয় অর্থটাও যে খাটে, তা মুফাসসিরদের নিজেদের প্রয়োগেই দেখা যায়। ইবন ইসহাক আয়াতটিকে প্রয়োগ করেন তাদের উপর, যারা কন্যার কথা বলত। কুরতুবী এক বাক্যেই একে প্রয়োগ করেন দুই পক্ষের উপর: যারা পুত্রের কথা বলেছিল, উযাইর বা মাসীহ, আর যারা কন্যার কথা বলেছিল। দাবি করা সন্তান পুত্র হোক বা কন্যা, মুফাসসিররা সবটাই রাখেন ওয়ালাদ শব্দটির নিচে।"
+          },
+          {
+            "en": "The same claim is answered elsewhere at greater length. In 19:88 to 19:92, those who say the Most Merciful has taken a son are told they have brought forth an atrocious thing, one at which the heavens almost rupture, and that it is not fitting for the Most Merciful to take a son. Those verses are cited here only for their parallel wording; their own commentary belongs to them. Al-Kahf, by contrast, gives the claim six words and a warning, and then lets 18:5 answer it.",
+            "bn": "অন্য জায়গায় একই দাবির জবাব এসেছে আরও বিস্তারে। ১৯:৮৮ থেকে ১৯:৯২ আয়াতে যারা বলে দয়াময় সন্তান গ্রহণ করেছেন, তাদের বলা হয়েছে, তোমরা এক ভয়ানক বিষয়ের অবতারণা করেছ, যাতে আকাশ ফেটে পড়ার উপক্রম হয়। সেখানে এ কথাও আছে যে, সন্তান গ্রহণ করা দয়াময়ের মর্যাদার সঙ্গে মানায় না। আয়াতগুলো এখানে আনা হলো শুধু শব্দের মিলের জন্য। ওগুলোর ব্যাখ্যা ওগুলোর নিজের জায়গায়। সূরা কাহফ, তার বিপরীতে, দাবিটাকে দেয় ছয়টি শব্দ আর একটি সতর্কবাণী। জবাবের ভার ছেড়ে দেয় ১৮:৫ আয়াতের হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hadith Here, No Licence",
+          "bn": "কোনো বর্ণনা নেই, অনুমতিও নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. The reports in the grouped English files, on the virtues of the surah's opening and on the questions Quraysh put to the Prophet ﷺ before it came down, concern the surah as a whole and are taken up at 18:5 and at 18:23 and 18:24. Al-Baghawi's entry here gives the words of the verse and nothing more. This verse is read from its wording, from its neighbours, and from the brief glosses gathered above.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। দলবদ্ধ ইংরেজি ফাইলগুলোতে যেসব বর্ণনা আছে, তা সূরার শুরুর অংশের ফযীলত নিয়ে, আর সূরাটি নাযিলের আগে কুরাইশ নবী ﷺ-কে যেসব প্রশ্ন করেছিল তা নিয়ে। সেগুলো পুরো সূরা সম্পর্কে, আর তার আলোচনা আছে ১৮:৫ আয়াতে এবং ১৮:২৩ ও ১৮:২৪ আয়াতে। বাগাভী এখানে আয়াতের শব্দগুলো উল্লেখ করেই থেমে গেছেন। তাই এ আয়াত পড়তে হয় তার শব্দ দিয়ে, তার পাশের আয়াতগুলো দিয়ে, আর ওপরে জড়ো করা সংক্ষিপ্ত ব্যাখ্যাগুলো দিয়ে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse warns those who said that Allah has taken a son, and the commentators name the speakers: Quraysh, and in al-Qurtubi and as-Sa'di also Jews and Christians. The verse condemns a saying. It labels no living person or community, and gives no licence to insult, harm or wrong anyone, Jewish, Christian or of any other faith, on its basis. What it carries is a warning, delivered by the Messenger ﷺ in at-Tabari's reading and by means of the Book in al-Muyassar's. A warning is speech addressed to someone, not a hand raised against him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সতর্ক করে তাদের, যারা বলেছে আল্লাহ সন্তান গ্রহণ করেছেন। মুফাসসিররা বক্তাদের নামও নেন: কুরাইশ, আর কুরতুবী ও সা'দীর কাছে ইহুদি ও খ্রিস্টানরাও। আয়াতটি নিন্দা করে একটি কথার। আজকের কোনো মানুষ বা সম্প্রদায়ের গায়ে এটি কোনো তকমা লাগায় না। ইহুদি, খ্রিস্টান বা অন্য যেকোনো ধর্মের কাউকে এর ভিত্তিতে অপমান করা, ক্ষতি করা বা তার প্রতি অন্যায় করার কোনো অনুমতি এ আয়াত দেয় না। এর ভেতরে আছে শুধু সতর্কবাণী। তাবারীর পাঠে তা পৌঁছে দেন রাসূল ﷺ, মুয়াসসারের পাঠে তা আসে কিতাবের মাধ্যমে। সতর্কবাণী হলো কাউকে উদ্দেশ করে বলা কথা, কারও দিকে তোলা হাত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Speaking of Him",
+          "bn": "তাঁর সম্পর্কে বলার আগে"
+        },
+        "p": [
+          {
+            "en": "The surah could have opened its particular warnings with a crime of the hand. It opens instead with a sentence. Those warned in 18:4 are known only by what they said about Allah, and the commentators, whatever else they differ on, all identify them by that saying. At-Tabari ties the punishment to it; as-Sa'di calls it hideous and groundless; al-Qurtubi calls this warning the particular one after the general. Words about God are not small talk. They are the first thing this surah names and holds to account.",
+            "bn": "সূরাটি চাইলে তার নির্দিষ্ট সতর্কবাণী শুরু করতে পারত হাতের কোনো অপরাধ দিয়ে। শুরু করল একটা বাক্য দিয়ে। ১৮:৪ আয়াতে যাদের সতর্ক করা হলো, তাদের চেনা যায় শুধু আল্লাহ সম্পর্কে তাদের কথা দিয়ে। মুফাসসিররা অন্য বিষয়ে যত মতভেদই করুন, তাদের সবাই এদের চেনান ওই কথা দিয়েই। তাবারী শাস্তিকে বাঁধেন সেই কথার সঙ্গে। সা'দী একে বলেন জঘন্য আর ভিত্তিহীন। কুরতুবী বলেন, সাধারণ সতর্কবাণীর পর এটিই নির্দিষ্টটি। আল্লাহ সম্পর্কে কথা হালকা আলাপ নয়। এ সূরা সবার আগে নাম ধরে যার হিসাব নেয়, তা এই কথাই।"
+          },
+          {
+            "en": "The lesson for a believer does not stop at other people's claims. Every believer speaks about Allah: about what He wants, what He would never do, whom He favours. A warning that singles out one false sentence about Him should make every sentence about Him slower and more careful, checked against what He has said of Himself. And a warning, by its nature, comes first. It reaches the speaker while the words can still be taken back, and that timing is part of its mercy.",
+            "bn": "মু'মিনের শিক্ষা অন্যদের দাবিতে গিয়েই থেমে যায় না। প্রত্যেক মু'মিনই আল্লাহকে নিয়ে কথা বলেন। তিনি কী চান, কী কখনো করবেন না, কাকে বেশি ভালোবাসেন। যে সতর্কবাণী তাঁর সম্পর্কে একটি মিথ্যা বাক্যকে আলাদা করে ধরে, তা আমাদের প্রতিটি বাক্যকেই ধীর আর সাবধানী করে দেওয়ার কথা। প্রতিটি কথা মিলিয়ে নেওয়ার কথা তিনি নিজের সম্পর্কে যা বলেছেন তার সঙ্গে। আর সতর্কবাণীর স্বভাবই হলো আগে আসা। কথা ফিরিয়ে নেওয়ার সময় থাকতেই তা বক্তার কাছে পৌঁছে যায়। সময়ের এই হিসাবটুকুও তার রহমতের অংশ।"
+          }
+        ]
+      }
+    ]
+  },
   "18:5": {
     "sections": [
       {

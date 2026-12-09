@@ -47433,6 +47433,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you have fallen short more than once, own it honestly and set yourself a clear limit, and leave others free to part from you without blame.",
     "lessonBn": "একাধিকবার ঘাটতি হলে সৎভাবে তা স্বীকার করুন, নিজের জন্য স্পষ্ট সীমা বেঁধে দিন, আর অন্যকে বিনা দোষে আপনার কাছ থেকে আলাদা হওয়ার সুযোগ দিন।"
+  },
+  "18:4": {
+    "reflectionEn": "Surah al-Kahf opens by saying the Book was sent down to warn and to give good news. Two verses later the warning is sounded again, and this time it has an address: those who said, Allah has taken a son. Of everything people do, the first thing the surah singles out is not a deed of the hand but a sentence of the tongue, a claim made about Allah. The verse names no tribe and no nation. It names a saying, and whoever says it stands inside the warning. That should slow me down. I talk about Allah easily: what He wants, what He would never do, whom He favours. How much of that have I ever checked against what He has actually said?",
+    "reflectionBn": "সূরা কাহফ শুরু হয় এই কথা দিয়ে যে, কিতাব নাযিল হয়েছে সতর্ক করতে আর সুসংবাদ দিতে। দুই আয়াত পরে সতর্কবাণীটা আবার আসে, এবার একটা নির্দিষ্ট ঠিকানা নিয়ে: যারা বলেছে, আল্লাহ সন্তান গ্রহণ করেছেন। মানুষের এত কাজের মধ্যে সূরাটি প্রথম যেটাকে আলাদা করে ধরল, সেটা হাতের কোনো কাজ নয়। সেটা মুখের একটা বাক্য, আল্লাহ সম্পর্কে করা একটা দাবি। আয়াতে কোনো গোত্রের নাম নেই, কোনো জাতির নামও নেই। আছে শুধু একটা কথার উল্লেখ। যে-ই সে কথা বলে, সে এই সতর্কবাণীর আওতায় পড়ে। এখানে আমার একটু থামা দরকার। আল্লাহকে নিয়ে আমি কত সহজে কথা বলি। তিনি কী চান, কী কখনো করবেন না, কাকে বেশি ভালোবাসেন। এর কতটুকু আমি কখনো মিলিয়ে দেখেছি তাঁর নিজের বলা কথার সঙ্গে?",
+    "pointsEn": [
+      "What have I said about Allah recently that I could not point to a source for if someone asked me?",
+      "Why might a single sentence about God weigh more than many things done with the hands?",
+      "When I hear a warning in the Qur'an, do I take it as an attack, or as being told in time?",
+      "Which of the things I learned about God as a child have I never once asked the source of?",
+      "Can I reject a claim about Allah firmly without letting the rejection turn into contempt for the people who hold it?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি আল্লাহ সম্পর্কে এমন কী বলেছি, যার উৎস কেউ জানতে চাইলে আমি দেখাতে পারতাম না?",
+      "হাতের অনেক কাজের চেয়ে আল্লাহ সম্পর্কে মুখের একটা বাক্য কেন বেশি ভারী হতে পারে?",
+      "কুরআনের কোনো সতর্কবাণী শুনলে আমি কি একে আক্রমণ ভাবি, নাকি ভাবি সময় থাকতে আমাকে জানিয়ে দেওয়া হলো?",
+      "ছোটবেলায় আল্লাহ সম্পর্কে যা শিখেছি, তার কোনগুলোর উৎস আমি একবারও খুঁজে দেখিনি?",
+      "আল্লাহ সম্পর্কে কোনো দাবি দৃঢ়ভাবে প্রত্যাখ্যান করেও কি আমি সেই দাবির মানুষগুলোর প্রতি তাচ্ছিল্য থেকে নিজেকে বাঁচিয়ে রাখতে পারি?"
+    ],
+    "lessonEn": "Weigh every sentence you say about Allah: the first warning this surah addresses by name is aimed at a claim made about Him, not at a deed.",
+    "lessonBn": "আল্লাহ সম্পর্কে বলা প্রতিটি বাক্য ওজন করে বলুন। এ সূরার প্রথম যে সতর্কবাণী নির্দিষ্ট করে কাউকে ধরে, তা কোনো কাজের বিরুদ্ধে নয়, তাঁর সম্পর্কে করা একটি দাবির বিরুদ্ধে।"
   }
 };
 
