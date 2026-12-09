@@ -14011,6 +14011,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:186": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer After Two Questions",
+          "bn": "দুই প্রশ্নের পরের উত্তর"
+        },
+        "p": [
+          {
+            "en": "This verse closes a short run in al-A'raf that begins at 7:182. Those who deny Allah's signs are led on by degrees from where they do not know, and given respite, for His plan is firm (7:182 and 7:183). Then come two questions. Do they not reflect, when their companion is no madman but a clear warner (7:184)? Do they not look into the dominion of the heavens and the earth, and consider that their term may have drawn near? The second question ends sharply: in what speech after it will they believe (7:185)?",
+            "bn": "আল-আরাফের যে ছোট্ট ধারা ৭:১৮২ থেকে শুরু, এ আয়াতে এসে তা শেষ হয়। যারা আল্লাহর আয়াত অস্বীকার করে, তাদের ধাপে ধাপে এমন দিক থেকে টেনে নেওয়া হয় যা তারা টেরও পায় না। তাদের অবকাশও দেওয়া হয়, কারণ তাঁর কৌশল মজবুত (৭:১৮২ ও ৭:১৮৩)। এরপর আসে দুটি প্রশ্ন। তারা কি ভেবে দেখে না যে তাদের সঙ্গী পাগল নন, তিনি তো স্পষ্ট সতর্ককারী মাত্র (৭:১৮৪)? তারা কি আসমান ও জমিনের রাজত্বের দিকে তাকায় না, ভাবে না যে তাদের মেয়াদ হয়তো কাছে এসে গেছে? দ্বিতীয় প্রশ্নটা শেষ হয় তীক্ষ্ণ সুরে: এরপর আর কোন বাণীতে তারা ঈমান আনবে (৭:১৮৫)?"
+          },
+          {
+            "en": "Verse 186 answers that question, and it does not argue any further. Whomever Allah sends astray has no guide, and He leaves them in their transgression, wandering blindly. As-Sa'di's comment opens with the word but, as though carrying on from the verse before: but the person gone astray has no device that works on him, and there is no way to guiding him. The evidence has already been laid out; this verse explains why it was not taken. The next verse, 7:187, opens a new question, about the Hour.",
+            "bn": "১৮৬ নম্বর আয়াত সেই প্রশ্নের জবাব দেয়, আর কোনো যুক্তিতর্কে যায় না। আল্লাহ যাকে পথভ্রষ্ট করেন, তার কোনো পথপ্রদর্শক নেই। তিনি তাদের ছেড়ে দেন তাদের সীমালঙ্ঘনের ভেতর, দিশাহারা হয়ে ঘুরতে। সা'দীর ব্যাখ্যা শুরু হয় 'কিন্তু' শব্দ দিয়ে, যেন আগের আয়াতের কথারই জের টানছেন: কিন্তু পথভ্রষ্টের বেলায় কোনো কৌশল কাজে আসে না, তাকে হিদায়াতে আনার কোনো রাস্তা নেই। প্রমাণ তো আগেই সামনে রাখা হয়েছে। কেন তা গ্রহণ করা হলো না, এ আয়াত সেটাই বলে। পরের আয়াত, ৭:১৮৭, নতুন এক প্রশ্ন তোলে, কিয়ামত নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Whoever to Them",
+          "bn": "'যাকে' থেকে 'তাদের'"
+        },
+        "p": [
+          {
+            "en": "The verse has ten Arabic words in two halves. Man yudlili-llahu fa-la hadiya lahu: whoever Allah sends astray, there is no guide for him. Wa yadharuhum fi tughyanihim ya'mahun: and He leaves them in their transgression, wandering blindly. The first half is a general statement, in the singular, about whoever this happens to. The second half turns to the plural and to particular people, and at-Tabari names them: those who denied Our signs. Al-Muyassar adds what the straying is from: whoever Allah sends astray from the path of sound direction has no guide.",
+            "bn": "আয়াতে আরবি শব্দ দশটি, ভাগ দুটি। মান ইউদলিলিল্লাহু ফালা হাদিয়া লাহু: আল্লাহ যাকে পথভ্রষ্ট করেন, তার কোনো পথপ্রদর্শক নেই। ওয়া ইয়াযারুহুম ফী তুগইয়ানিহিম ইয়া'মাহূন: আর তিনি তাদের ছেড়ে দেন তাদের সীমালঙ্ঘনে, দিশাহারা ঘুরে বেড়াতে। প্রথম ভাগ সাধারণ কথা, একবচনে বলা, যার বেলায়ই এটা ঘটুক। দ্বিতীয় ভাগে এসে কথা বহুবচনে যায়, নির্দিষ্ট মানুষের দিকে। তাবারী তাদের চিনিয়ে দেন: যারা আমার আয়াতকে মিথ্যা বলেছে। মুয়াসসার যোগ করে, বিপথে যাওয়াটা কিসের থেকে: আল্লাহ যাকে সঠিক পথের রাস্তা থেকে সরিয়ে দেন, তার কোনো পথপ্রদর্শক নেই।"
+          },
+          {
+            "en": "At-Tabari's paraphrase of the first half is close to al-Muyassar's: whoever He sends astray from right guidance has no guide to bring him to it. Ma'arif al-Qur'an renders the whole verse more freely, in English: whomsoever Allah leaves wandering in his ignorance and lets him go on with his evil deeds can never be guided by anyone, and Allah leaves him at the mercy of his abject desires. Each of these keeps the verse's order. The straying is named first, and the leaving follows it as what becomes of those who stray.",
+            "bn": "প্রথম ভাগের যে ব্যাখ্যা তাবারী দেন, তা মুয়াসসারের কাছাকাছি: যাকে তিনি সঠিক পথ থেকে সরিয়ে দেন, তাকে সেই পথে ফিরিয়ে আনার কেউ নেই। মাআরিফুল কুরআন পুরো আয়াতটা আরও খোলামেলা ইংরেজিতে বলে: আল্লাহ যাকে তার অজ্ঞতায় ঘুরতে দেন, মন্দ কাজে চলতে দেন, কেউ কখনো তাকে পথ দেখাতে পারে না, আর আল্লাহ তাকে তার হীন কামনার হাতে ছেড়ে দেন। প্রত্যেকেই আয়াতের ক্রম বজায় রেখেছেন। আগে পথভ্রষ্টতার কথা, তারপর ছেড়ে দেওয়ার কথা, যা পথভ্রষ্টদের পরিণতি।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi record that the second verb was read in more than a single way. The readers of Basra and 'Asim read wa yadharuhum, He leaves them, as a plain statement. Hamza and al-Kisa'i read it in the jussive, joined, al-Baghawi says, to yudlil; al-Qurtubi explains it as following the place of the clause with fa'. The rest read wa nadharuhum, We leave them, as a fresh sentence. In every reading the leaving is Allah's.",
+            "bn": "বাগাভী ও কুরতুবী জানান, দ্বিতীয় ক্রিয়াটি একাধিকভাবে পড়া হয়েছে। বসরার কারীগণ ও আসিম পড়েছেন ওয়া ইয়াযারুহুম, তিনি তাদের ছেড়ে দেন, সাধারণ বিবৃতি হিসেবে। হামযা ও কিসাঈ একই ক্রিয়া পড়েছেন জযম দিয়ে। বাগাভী বলেন, এটা ইউদলিল ক্রিয়ার সঙ্গে যুক্ত। কুরতুবীর ব্যাখ্যায়, এটা ফা-যুক্ত বাক্যাংশের অবস্থানের অনুসরণ। বাকিরা পড়েছেন ওয়া নাযারুহুম, আমি তাদের ছেড়ে দিই, নতুন বাক্য হিসেবে। প্রতিটি পাঠেই ছেড়ে দেওয়ার কাজটি আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overstepping, Then Circling",
+          "bn": "সীমা ছাড়ানো, তারপর ঘুরপাক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains fi tughyanihim with two phrases: in their tamadi in their disbelief, their carrying on and going ever further in it, and in their tamarrud in their shirk, their rebellion in associating partners with Allah. Al-Muyassar is briefer and says only that He leaves them in their disbelief. Both glosses name a disbelief that already belongs to them. The verse does not say Allah drove them into it at that moment; it says He leaves them in it, and the transgression carries their own possessive: tughyanihim, their transgression, an excess they were practising before the verse speaks of them.",
+            "bn": "ফী তুগইয়ানিহিম কথাটি তাবারী দুটি শব্দবন্ধে খুলে বলেন। একটি হলো কুফরিতে তাদের তামাদী, অর্থাৎ থামার বদলে আরও আরও এগিয়ে যাওয়া। অন্যটি শিরকে তাদের তামাররুদ, অর্থাৎ আল্লাহর সঙ্গে শরিক করার ব্যাপারে বিদ্রোহী জেদ। মুয়াসসার আরও সংক্ষেপে বলে, তিনি তাদের তাদের কুফরির মধ্যে ছেড়ে দেন। দুজনের ব্যাখ্যাতেই কুফরিটা আগে থেকেই তাদের নিজের। আয়াত বলছে না যে আল্লাহ সেই মুহূর্তে তাদের এতে ঠেলে দিলেন। বলছে, তিনি তাদের এর ভেতরে ছেড়ে দেন। আর সীমালঙ্ঘন শব্দের সঙ্গে জুড়ে আছে তাদেরই নাম: তুগইয়ানিহিম, তাদের সীমালঙ্ঘন। আয়াত তাদের কথা বলার আগেই এই বাড়াবাড়ি তারা করে আসছিল।"
+          },
+          {
+            "en": "Ya'mahun is the word for their state inside it. Al-Muyassar gives a pair of verbs, yatahayyarun wa yataraddadun: they are bewildered and they go back and forth. As-Sa'di uses the same pair and finishes the picture: they neither come out of it nor are guided to any truth. Al-Baghawi has they go back and forth, bewildered. Al-Qurtubi gives yatahayyarun first and then, as a second view, yataraddadun, and at-Tabari glosses the word with yataraddadun as well. All of them describe movement that goes nowhere.",
+            "bn": "ইয়া'মাহূন শব্দে বলা হয়েছে সেই বাড়াবাড়ির ভেতরে তাদের অবস্থা। মুয়াসসার দুটি ক্রিয়া পাশাপাশি দেয়: ইয়াতাহাইয়ারূন ওয়া ইয়াতারাদ্দাদূন, তারা দিশাহারা, আর আসা-যাওয়া করে। সা'দী একই জোড়া ব্যবহার করে ছবিটা পূর্ণ করেন: তারা তা থেকে বেরও হয় না, কোনো সত্যের দিকে পথও পায় না। বাগাভীর ভাষায়, তারা দিশাহারা হয়ে আসা-যাওয়া করে। কুরতুবী আগে বলেন ইয়াতাহাইয়ারূন, তারপর দ্বিতীয় মত হিসেবে ইয়াতারাদ্দাদূন। তাবারীও শব্দটির ব্যাখ্যায় ইয়াতারাদ্দাদূন বলেন। সবার কথায় একই ছবি: চলা আছে, পৌঁছানো নেই।"
+          },
+          {
+            "en": "The same closing words, fi tughyanihim ya'mahun, end 2:15 in al-Baqara, and al-Qurtubi sends his reader back there, saying the word was treated in full at the opening of that surah. In both places the phrase follows a statement about what Allah does, and in both it ends on the people's own state. The image these commentators share is of someone walking without arriving: moving all the time, yet staying in the same place, never coming out of it, in as-Sa'di's words.",
+            "bn": "ঠিক এই শেষ শব্দগুলো, ফী তুগইয়ানিহিম ইয়া'মাহূন, আল-বাকারার ২:১৫ আয়াতেরও শেষে এসেছে। কুরতুবী পাঠককে সেখানেই ফেরত পাঠান, বলেন যে ওই সূরার শুরুতে শব্দটির পূর্ণ আলোচনা হয়ে গেছে। দুই জায়গাতেই কথাটা আসে আল্লাহ কী করেন সেই বিবরণের পরে, আর দুই জায়গাতেই শেষ হয় মানুষগুলোর নিজেদের অবস্থায়। তাফসীরকারদের সবার ছবিটা এমন মানুষের, যে হাঁটছে কিন্তু পৌঁছাচ্ছে না। সারাক্ষণ চলছে, তবু একই জায়গায় আটকে আছে। সা'দীর ভাষায়, সেখান থেকে বেরই হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Looking Never Came",
+          "bn": "দেখার কাজটা কেন হলো না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse as giving the cause of what the verses before it described. The turning away of those who denied Our signs, he says, who abandoned looking into Allah's proofs and thinking about them, was due to Allah's sending them astray. Had Allah guided them, they would have taken heed and pondered, and seen their right course; but Allah sent them astray, so they see no right course and find no way. His pair of words for what they abandoned, looking and thinking, matches the verbs of 7:184 and 7:185.",
+            "bn": "তাবারী আয়াতটিকে পড়েন আগের আয়াতগুলোতে যা বলা হয়েছে, তার কারণ হিসেবে। তিনি বলেন, যারা আমার আয়াতকে মিথ্যা বলেছে, আল্লাহর প্রমাণগুলোর দিকে তাকানো আর সেগুলো নিয়ে ভাবা ছেড়ে দিয়েছে, তাদের এই মুখ ফিরিয়ে নেওয়ার কারণ আল্লাহ তাদের পথভ্রষ্ট করেছেন। আল্লাহ তাদের হিদায়াত দিলে তারা শিক্ষা নিত, গভীরভাবে ভাবত, নিজেদের সঠিক পথ দেখতে পেত। কিন্তু আল্লাহ তাদের পথভ্রষ্ট করেছেন, তাই তারা সঠিক পথ দেখে না, কোনো রাস্তাও খুঁজে পায় না। তারা যা ছেড়ে দিয়েছে, তার জন্য তাবারীর দুটি শব্দ, তাকানো আর ভাবা, ৭:১৮৪ ও ৭:১৮৫ আয়াতের ক্রিয়ার সঙ্গেই মিলে যায়।"
+          },
+          {
+            "en": "He then explains the second half. Allah leaves them in their persisting in disbelief and their rebellion in shirk, going back and forth, so that they come to merit the end Allah wrote for them of His punishment and His painful, exemplary penalty. Al-Qurtubi says the same in a single line: the verse makes clear that their turning away was because Allah sent them astray. He adds that this answers a group of theologians who held otherwise. These are the tafsirs' own words, given here as they stand.",
+            "bn": "এরপর তিনি দ্বিতীয় ভাগের ব্যাখ্যা দেন। আল্লাহ তাদের ছেড়ে দেন কুফরিতে তাদের জেদ ধরে এগিয়ে যাওয়া আর শিরকে তাদের বিদ্রোহের ভেতর, আসা-যাওয়া করতে। উদ্দেশ্য, আল্লাহ তাদের জন্য যে পরিণতি লিখে রেখেছেন, তাঁর শাস্তি আর যন্ত্রণাদায়ক দৃষ্টান্তমূলক সাজা, তারা যেন তার যোগ্য হয়ে ওঠে। কুরতুবী একই কথা বলেন একটিমাত্র বাক্যে: আয়াতটি স্পষ্ট করে যে তাদের মুখ ফিরিয়ে নেওয়ার কারণ, আল্লাহ তাদের পথভ্রষ্ট করেছেন। তিনি আরও বলেন, এতে একদল ধর্মতাত্ত্বিকের জবাব রয়েছে, যারা ভিন্নমত পোষণ করত। এগুলো তাফসীরগুলোর নিজের কথা, যেমন আছে তেমনই তুলে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "However Much He Looks",
+          "bn": "যত খুঁজেই দেখুক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir puts the verse in terms of what is written. Allah is saying, he explains, that whoever has misguidance written for him, nobody guides him, even if he looks for himself at whatever he looks at; it avails him nothing. He then cites two verses. From 5:41: and whomsoever Allah wants to put in fitnah, you can do nothing for him against Allah. And 10:101: say, observe what is in the heavens and the earth; but of no avail will be signs or warners to a people who do not believe.",
+            "bn": "ইবন কাসীর আয়াতটিকে বোঝান লিখিত তাকদিরের ভাষায়। তাঁর ব্যাখ্যায় আল্লাহ বলছেন, যার জন্য পথভ্রষ্টতা লিখে রাখা হয়েছে, কেউ তাকে পথ দেখাতে পারে না। সে নিজের জন্য যত কিছুর দিকেই তাকাক, তাতে তার কোনো উপকার হয় না। এরপর তিনি দুটি আয়াত উদ্ধৃত করেন। ৫:৪১ থেকে: আল্লাহ যাকে ফিতনায় ফেলতে চান, আল্লাহর বিরুদ্ধে তার জন্য তুমি কিছুই করতে পারবে না। আর ১০:১০১: বলো, আসমান ও জমিনে যা কিছু আছে, তা চেয়ে দেখো। কিন্তু যারা ঈমান আনে না, তাদের কাজে আসে না নিদর্শন, কাজে আসে না সতর্ককারীরাও।"
+          },
+          {
+            "en": "Placed beside the verses before 7:186, the second citation is apt. 10:101 names the very things that 7:184 and 7:185 had just offered: warners, and a look at the heavens and the earth. Ibn Kathir's phrase about looking answers the question of 7:185 directly. And 10:101 itself says where the failure lies. It does not call the looking worthless, since the Qur'an has just commanded it; it says signs and warners do not avail a people who do not believe.",
+            "bn": "৭:১৮৬-এর আগের আয়াতগুলোর পাশে রাখলে দ্বিতীয় উদ্ধৃতিটা খুবই মানানসই। ৭:১৮৪ আর ৭:১৮৫ আয়াত সবে যা সামনে এনেছিল, ১০:১০১ ঠিক সেগুলোরই নাম নেয়: সতর্ককারী, আর আসমান-জমিনের দিকে তাকানো। তাকানো নিয়ে ইবন কাসীরের কথাটি সরাসরি ৭:১৮৫-এর প্রশ্নের জবাব। আর ব্যর্থতাটা কোথায়, ১০:১০১ নিজেই বলে দেয়। তাকানোকে সে অর্থহীন বলে না, কারণ কুরআন তো এইমাত্র তাকাতে বলেছে। সে বলে, যারা ঈমান আনে না, নিদর্শন আর সতর্ককারী তাদের কাজে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Sides in Ten Words",
+          "bn": "দশ শব্দে দুই দিক"
+        },
+        "p": [
+          {
+            "en": "Read quickly, the first half can sound as though these people are only acted upon. The verse does not leave it there. The tafsirs say the misguidance is from Allah and that its end is written, and the verse says so too. The same verse calls the transgression theirs, and the verses before it show them shown signs and a warner first, then denying, not reflecting and not looking. At-Tabari's own gloss keeps both: Allah sends them astray, and they persist in their disbelief and rebel in their shirk.",
+            "bn": "তাড়াহুড়ো করে পড়লে প্রথম ভাগ শুনে মনে হতে পারে, এরা কেবল অন্যের কাজের শিকার। আয়াত কিন্তু সেখানে থেমে যায় না। তাফসীরগুলো বলে, পথভ্রষ্টতা আল্লাহর পক্ষ থেকে, আর এর পরিণতি লেখা আছে। আয়াতও তা-ই বলে। আবার একই আয়াত সীমালঙ্ঘনকে বলে তাদের নিজেদের। আগের আয়াতগুলো দেখায়, আগে তাদের সামনে নিদর্শন আর সতর্ককারী এসেছে, তারপর তারা অস্বীকার করেছে, ভাবেনি, তাকায়নি। তাবারীর নিজের ব্যাখ্যাও দুটোকে একসঙ্গে রাখে: আল্লাহ তাদের পথভ্রষ্ট করেন, আর তারা কুফরিতে জেদ ধরে থাকে, শিরকে বিদ্রোহ করে।"
+          },
+          {
+            "en": "There is no need to settle more than the verse settles. Al-A'raf has already set the two halves of the matter side by side, eight verses earlier: whoever Allah guides is the guided, and whoever He sends astray, it is they who are the losers (7:178). Guidance there is in Allah's hand, and loss is named as the end of those He sends astray. Verse 186 adds a picture of where that leaves them: people circling inside their own excess, with no guide to lead them out.",
+            "bn": "আয়াত যতটুকু মীমাংসা করে, তার বেশি মীমাংসা করার দরকার নেই। আল-আরাফ আটটি আয়াত আগেই বিষয়টির দুই দিক পাশাপাশি রেখেছে: আল্লাহ যাকে হিদায়াত দেন, সে-ই হিদায়াতপ্রাপ্ত, আর যাকে তিনি পথভ্রষ্ট করেন, তারাই ক্ষতিগ্রস্ত (৭:১৭৮)। সেখানে হিদায়াত আল্লাহর হাতে, আর তিনি যাদের পথভ্রষ্ট করেন, তাদের পরিণতির নাম ক্ষতি। ১৮৬ নম্বর আয়াত যোগ করে, সেই অবস্থা তাদের কোথায় রেখে যায় তার ছবি: মানুষগুলো নিজেদের বাড়াবাড়ির ভেতরে ঘুরপাক খাচ্ছে, বের করে আনার কোনো পথপ্রদর্শক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Comfort for a Grieving Warner",
+          "bn": "ব্যথিত সতর্ককারীর সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads the verse with the Prophet ﷺ in view. The preceding verses, it says, spoke of the obstinate ignorance of those who rejected the faith despite all the clear signs Allah gave them, and this could grieve him, since he was highly considerate and the greatest well-wisher of mankind. The verse consoles him. In Ma'arif's words, he had done his duty by conveying the message of Allah as explicitly as was possible, and their rejection of the true faith was not for any of his faults.",
+            "bn": "মাআরিফুল কুরআন আয়াতটি পড়ে নবী ﷺ-কে সামনে রেখে। তার ভাষ্যে, আগের আয়াতগুলোতে এসেছে সেই লোকদের একগুঁয়ে অজ্ঞতার কথা, যারা আল্লাহর দেওয়া সব স্পষ্ট নিদর্শন সত্ত্বেও সত্য দীন প্রত্যাখ্যান করেছিল। এতে তাঁর মন খারাপ হওয়ারই কথা, কারণ তিনি ছিলেন অত্যন্ত সহমর্মী, মানবজাতির সবচেয়ে বড় কল্যাণকামী। আয়াতটি তাঁকে সান্ত্বনা দেয়। মাআরিফের কথায়, যতটা স্পষ্ট করে সম্ভব, আল্লাহর বাণী পৌঁছে দিয়ে তিনি নিজের দায়িত্ব পালন করেছেন। সত্য দীন তারা যে প্রত্যাখ্যান করেছে, তাতে তাঁর কোনো দোষ নেই।"
+          },
+          {
+            "en": "That reading sits well with the first of Ibn Kathir's citations, since 5:41 opens with O Messenger, let them not grieve you. It also sits well with 7:184, where the Prophet ﷺ is called a clear warner and nothing more, and a warner's task is finished when the warning is clear. No hadith is attached to this verse in the tafsirs fetched for it, so none is brought here. What the verse gives anyone who calls others to good is the same relief: delivering is his task, and hearts belong to Allah.",
+            "bn": "ইবন কাসীরের প্রথম উদ্ধৃতির সঙ্গে এ ব্যাখ্যা ভালোভাবেই মেলে, কারণ ৫:৪১ আয়াতের শুরুই হলো: হে রাসূল, তারা যেন তোমাকে দুঃখ না দেয়। ৭:১৮৪-এর সঙ্গেও মেলে, যেখানে নবী ﷺ-কে বলা হয়েছে স্পষ্ট সতর্ককারী মাত্র। সতর্ককারীর কাজ শেষ হয় সতর্কবাণী স্পষ্ট করে পৌঁছে দিলেই। এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিতেই এর সঙ্গে যুক্ত কোনো হাদিস নেই, তাই এখানে কোনো হাদিস আনা হয়নি। যিনি মানুষকে ভালোর দিকে ডাকেন, এ আয়াত তাঁকেও একই স্বস্তি দেয়: পৌঁছে দেওয়া তাঁর কাজ, অন্তর আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict Kept for Allah",
+          "bn": "রায়টা আল্লাহরই হাতে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the end of a path taken by people who denied the signs, and it speaks in Allah's voice about what Allah does. It licenses nothing against any living person or community: nobody may point at someone and declare him sent astray by Allah, or beyond guidance. That knowledge is Allah's alone, and the people of this very passage were still being addressed with questions, do they not reflect, do they not look. Every end is left to Allah; the believer's part is to call, to pray and to wait.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে সেই পথের শেষ, যে পথে হেঁটেছে নিদর্শন অস্বীকারকারী লোকেরা। আর কথা বলছেন আল্লাহ নিজে, নিজের কাজ সম্পর্কে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কারও দিকে আঙুল তুলে কেউ বলতে পারে না যে আল্লাহ একে পথভ্রষ্ট করেছেন, বা এর আর হিদায়াতের আশা নেই। সে জ্ঞান কেবল আল্লাহর। এই অংশের লোকদেরও তখনো প্রশ্ন করে ডাকা হচ্ছিল: তারা কি ভাবে না, তারা কি তাকায় না? প্রত্যেকের শেষ আল্লাহর হাতে। মুমিনের কাজ ডাকা, দোয়া করা আর অপেক্ষা করা।"
+          },
+          {
+            "en": "Turned on oneself, the verse is both a warning and a reason to ask. Its wandering is the state of a person going back and forth, neither leaving his excess nor being guided to truth, as as-Sa'di describes it. Since guidance is Allah's to give, the believer asks for it in words the Qur'an supplies: guide us to the straight path (1:6), and our Lord, let not our hearts deviate after You have guided us, and grant us mercy from Yourself (3:8). Asking is the opposite of the turning away that at-Tabari names as their condition.",
+            "bn": "নিজের দিকে ঘোরালে আয়াতটি একাধারে সতর্কবাণী, আবার চাওয়ার কারণও। এর ঘুরপাক এমন মানুষের অবস্থা, যে আসা-যাওয়া করে, নিজের বাড়াবাড়ি ছাড়েও না, সত্যের পথও পায় না, যেমন সা'দী বর্ণনা করেছেন। হিদায়াত যেহেতু আল্লাহই দেন, মুমিন তা চায় কুরআনের শেখানো ভাষায়: আমাদের সরল পথ দেখাও (১:৬)। আর: হে আমাদের রব, হিদায়াত দেওয়ার পর আমাদের অন্তরকে বাঁকা করে দিও না, তোমার কাছ থেকে আমাদের রহমত দাও (৩:৮)। চাওয়াটা সেই মুখ ফিরিয়ে নেওয়ার ঠিক উল্টো, যাকে তাবারী তাদের অবস্থা বলে চিহ্নিত করেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an closes its comment by stepping back to the whole surah. Among its themes, it says, three are of great importance: the unity of Allah, prophethood and the life of the Hereafter, the mainstay of the whole edifice of Islam. The first two, tawhid and risala, have been set out in the foregoing verses. The next verse, 7:187, turns to the third, with a question put to the Prophet ﷺ about the Hour and when it will arrive.",
+            "bn": "মাআরিফুল কুরআন তার আলোচনা শেষ করে পুরো সূরার দিকে ফিরে তাকিয়ে। তার ভাষ্যে, সূরার বিষয়গুলোর মধ্যে তিনটি বিশেষ গুরুত্বপূর্ণ: আল্লাহর একত্ব, রিসালাত আর আখিরাতের জীবন। এগুলোই ইসলামের পুরো ইমারতের ভিত্তি। প্রথম দুটি, তাওহীদ ও রিসালাত, আগের আয়াতগুলোতে ব্যাখ্যা করা হয়েছে। পরের আয়াত, ৭:১৮৭, তৃতীয়টির দিকে যায়, নবী ﷺ-কে করা এক প্রশ্ন দিয়ে: কিয়ামত কখন আসবে?"
+          }
+        ]
+      }
+    ]
+  },
   "7:188": {
     "sections": [
       {

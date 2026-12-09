@@ -44119,6 +44119,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ease and hardship are both tests sent so that you return to Allah; meet the good with gratitude and the bad with turning back, and judge no people wholesale.",
     "lessonBn": "স্বচ্ছলতা আর কষ্ট দুটোই পরীক্ষা, পাঠানো হয় যাতে আপনি আল্লাহর দিকে ফিরে আসেন। ভালো সময়ে শোকর করুন, মন্দ সময়ে ফিরে আসুন, আর কোনো জনগোষ্ঠীকে ঢালাওভাবে বিচার করবেন না।"
+  },
+  "7:186": {
+    "reflectionEn": "Two questions come just before this verse: do they not think, and do they not look? Then comes a verdict. Whomever Allah sends astray has no guide, and He leaves them in their own transgression, wandering blindly. The word for that wandering describes someone who goes back and forth, never leaving the place and never finding the way out. The verse is not handed to me to settle anyone else's end; that belongs to Allah alone. It is a warning I can turn on myself. Which sign have I already seen and still turned away from? Where has a habit of overstepping become a circle I keep walking? And do I still ask Allah, every day, to guide me and keep me guided?",
+    "reflectionBn": "এ আয়াতের ঠিক আগে দুটি প্রশ্ন: তারা কি ভাবে না? তারা কি তাকিয়ে দেখে না? তারপর আসে রায়। আল্লাহ যাকে পথভ্রষ্ট করেন, তার কোনো পথপ্রদর্শক নেই। তিনি তাদের ছেড়ে দেন তাদের নিজেদেরই সীমালঙ্ঘনের ভেতর, দিশাহারা হয়ে ঘুরপাক খেতে। ঘুরপাকের যে শব্দ এখানে এসেছে, তা এমন মানুষের ছবি, যে একই জায়গায় আসা-যাওয়া করে, জায়গাটা ছেড়েও যায় না, বেরোনোর পথও খুঁজে পায় না। অন্য কারও শেষ পরিণতি ঠিক করে দেওয়ার জন্য এ আয়াত আমার হাতে দেওয়া হয়নি। সে ফয়সালা কেবল আল্লাহর। এ বরং এমন সতর্কবাণী, যা আমি নিজের দিকে ঘোরাতে পারি। কোন নিদর্শন আমি দেখেছি, তবু মুখ ফিরিয়ে রেখেছি? সীমা ছাড়ানোর কোন অভ্যাস আমার জন্য এমন এক বৃত্ত হয়ে গেছে, যেখানে আমি ঘুরেই চলেছি? আর আমি কি এখনো প্রতিদিন আল্লাহর কাছে চাই, তিনি যেন আমাকে পথ দেখান এবং পথের উপর ধরে রাখেন?",
+    "pointsEn": [
+      "Which reminder have I heard many times and still not acted on, and what do I tell myself instead?",
+      "Where in my life am I going back and forth, neither leaving a wrong nor settling on what is right?",
+      "When someone refuses the truth in front of me, do I keep praying for them and leave their end to Allah, or do I write them off?",
+      "If I have done my part in passing on something good and it was refused, can I leave the result with Allah without bitterness?",
+      "Do I ask for guidance as someone who needs it today, or as someone who assumes it is already his?"
+    ],
+    "pointsBn": [
+      "কোন উপদেশ আমি বহুবার শুনেছি, তবু মানিনি? আর না মানার পক্ষে নিজেকে কী বলে বুঝাই?",
+      "জীবনের কোন জায়গায় আমি আসা-যাওয়ার মধ্যে আটকে আছি, অন্যায়টাও ছাড়ছি না, সঠিকটাকেও ধরছি না?",
+      "আমার সামনে কেউ সত্য প্রত্যাখ্যান করলে আমি কি তার জন্য দোয়া করতে থাকি আর তার শেষটা আল্লাহর হাতে ছেড়ে দিই, নাকি তাকে বাতিলের খাতায় তুলে ফেলি?",
+      "ভালো কোনো কথা পৌঁছে দেওয়ার দায়িত্ব পালন করার পরও যদি তা ফিরিয়ে দেওয়া হয়, আমি কি তিক্ততা ছাড়া ফলাফল আল্লাহর হাতে ছাড়তে পারি?",
+      "হিদায়াত আমি কি চাই আজই যার দরকার এমন মানুষ হিসেবে, নাকি ধরে নিই যে তা তো আমার কাছে আছেই?"
+    ],
+    "lessonEn": "Guidance is Allah's to give: ask Him for it daily, answer the signs you are shown, and leave every other person's end to Allah alone.",
+    "lessonBn": "হিদায়াত দেওয়ার মালিক আল্লাহ। প্রতিদিন তাঁর কাছে তা চেয়ে নিন, যে নিদর্শন আপনাকে দেখানো হয় তাতে সাড়া দিন, আর অন্য প্রত্যেকের শেষ পরিণতি কেবল আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
