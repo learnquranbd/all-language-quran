@@ -2715,6 +2715,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "Whose Plot, Against Whom",
+          "bn": "কার চক্রান্ত, কার বিরুদ্ধে"
+        },
+        "p": [
+          {
+            "en": "Wa-qad makaru makrahum, wa-'inda llahi makruhum, wa-in kana makruhum li-tazula minhu l-jibal: and they had plotted their plot, and with Allah is their plot, even if their plot were such that mountains would move from it. The verse follows 14:44 and 14:45, where those who once swore they would never decline are reminded that they lived in the dwellings of peoples who wronged themselves. At-Tabari opens his comment exactly there: these who wronged themselves, in whose homes you settled after them, had plotted their plot.",
+            "bn": "ওয়া কাদ মাকারূ মাকরাহুম, ওয়া ইনদাল্লাহি মাকরুহুম, ওয়া ইন কানা মাকরুহুম লিতাযূলা মিনহুল জিবাল: তারা তাদের চক্রান্ত করেছিল, আর তাদের চক্রান্ত আল্লাহর কাছে, যদিও তাদের চক্রান্ত এমন হয় যে তাতে পাহাড় সরে যায়। আয়াতটি এসেছে ১৪:৪৪ ও ১৪:৪৫-এর পরে। সেখানে যারা একদিন কসম খেয়ে বলেছিল তাদের কোনো পতন নেই, তাদের মনে করিয়ে দেওয়া হচ্ছে: তোমরা তো নিজেদের উপর যুলমকারী জাতিগুলোর ঘরবাড়িতেই বাস করেছিলে। তাবারী তাঁর আলোচনা ঠিক সেখান থেকেই শুরু করেন। যারা নিজেদের উপর যুলম করেছিল, যাদের পরে তোমরা তাদের ঘরে এসে বসত গড়েছ, তারাই তাদের চক্রান্ত করেছিল।"
+          },
+          {
+            "en": "What was the plot? Al-Qurtubi answers from Ibn 'Abbas and others: they plotted by associating partners with Allah, denying the messengers and stubborn opposition. As-Sa'di says the plotters are those who denied the messengers, and their plot was whatever their will reached and their power allowed. Ma'arif al-Qur'an offers two possibilities without choosing: the plots of peoples destroyed in the past, such as Nimrud, Pharaoh, 'Ad and Thamud, or the far-reaching conspiracies of the idolaters of Arabia against the Prophet ﷺ, all of them foiled.",
+            "bn": "চক্রান্তটা কী ছিল? কুরতুবী ইবন আব্বাস (রাঃ) ও অন্যদের সূত্রে জবাব দেন: আল্লাহর সঙ্গে শরীক করা, রসূলদের মিথ্যা বলা আর জেদ ধরে বিরোধিতা করা, এই ছিল তাদের চক্রান্ত। সা'দী বলেন, চক্রান্তকারীরা হলো রসূলদের অস্বীকারকারীরা। তাদের ইচ্ছা যতদূর পৌঁছেছে আর সামর্থ্য যতটা দিয়েছে, ততটাই তারা করেছে। মাআরিফুল কুরআন দুটি সম্ভাবনা রাখে, কোনোটিকে বেছে নেয় না। হতে পারে এ অতীতে ধ্বংস হওয়া জাতিগুলোর চক্রান্ত, যেমন নমরূদ, ফিরআউন, আদ ও সামূদ। আবার হতে পারে নবী ﷺ-এর বিরুদ্ধে আরবের মুশরিকদের গভীর ষড়যন্ত্র, যার সবই আল্লাহ ব্যর্থ করে দিয়েছেন।"
+          },
+          {
+            "en": "Al-Muyassar is the most specific: the idolaters devised evil against the Messenger ﷺ, planning to kill him. So the commentators divide. At-Tabari, by his opening, has the past nations in view; as-Sa'di speaks of the deniers of the messengers in general; al-Muyassar points to the plot against the Prophet ﷺ; Ma'arif keeps both the past nations and the idolaters of Arabia open. The verse itself names no one. These readings are set side by side here, and this article does not choose among them.",
+            "bn": "মুয়াসসার সবচেয়ে নির্দিষ্ট করে বলে: মুশরিকরা রসূল ﷺ-কে হত্যার ফন্দি করে তাঁর বিরুদ্ধে অনিষ্টের আয়োজন করেছিল। তাহলে তাফসীরকারদের মধ্যে ভাগ আছে। তাবারীর শুরুর কথায় চোখ অতীতের জাতিগুলোর দিকে। সা'দী বলেন সাধারণভাবে রসূলদের অস্বীকারকারীদের কথা। মুয়াসসার দেখায় নবী ﷺ-এর বিরুদ্ধে ষড়যন্ত্রের দিকে। মাআরিফুল কুরআন অতীতের জাতি আর আরবের মুশরিক, দুটোই খোলা রাখে। আয়াত নিজে কারও নাম নেয় না। এখানে মতগুলো পাশাপাশি রাখা হলো, এ লেখা কোনোটির পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known, Encircled and Repaid",
+          "bn": "জানা, ঘেরা, প্রতিদানের অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "Wa-'inda llahi makruhum: and with Allah is their plot. As-Sa'di reads the phrase as encompassing: Allah surrounds their plot in knowledge and in power, and so it came back upon them. He brings in 35:43, that the evil plot encloses none but its own people. Al-Muyassar says much the same in fewer words: their plot is with Allah, He encompasses it, and it has returned on them. On this reading the phrase is not a delay but a containment: the scheme never left the space where Allah sees and rules.",
+            "bn": "ওয়া ইনদাল্লাহি মাকরুহুম: আর তাদের চক্রান্ত আল্লাহর কাছে। সা'দী কথাটা বোঝেন ঘিরে রাখার অর্থে। আল্লাহ জ্ঞানে ও ক্ষমতায় তাদের চক্রান্ত ঘিরে রেখেছেন, তাই তা ফিরে এসেছে তাদেরই উপর। এখানে তিনি ৩৫:৪৩ টেনে আনেন: মন্দ চক্রান্ত তার হোতাদেরই ঘিরে ধরে। মুয়াসসারও কম কথায় প্রায় একই কথা বলে: তাদের চক্রান্ত আল্লাহর কাছে, তিনি তা ঘিরে রেখেছেন, আর তা তাদের দিকেই ফিরে গেছে। এই পড়ায় বাক্যটি দেরির কথা বলে না, বলে আটকে রাখার কথা। ফন্দিটা কখনো সেই সীমা পেরোয়নি, যেখানে আল্লাহ দেখেন আর আল্লাহই হুকুম চালান।"
+          },
+          {
+            "en": "Others hear recompense in it. Al-Baghawi glosses the phrase in two words: the recompense of their plot. Al-Qurtubi relays two options from al-Qushayri: Allah knows it and will therefore repay them, or the recompense of their plot is with Allah, with the word recompense left unsaid. At-Tabari joins knowledge and punishment: with Allah is the knowledge of their shirk and of what they fabricated against Him, and He will punish them with the punishment they deserve. Knowledge, power and repayment are layers of one short phrase.",
+            "bn": "কেউ কেউ এতে প্রতিদানের কথা শোনেন। বাগাভী দুই শব্দে ব্যাখ্যা দেন: তাদের চক্রান্তের প্রতিফল। কুরতুবী কুশাইরীর দুটি ব্যাখ্যা উদ্ধৃত করেন। একটি হলো, আল্লাহ তা জানেন, তাই তাদের প্রতিফল দেবেন। অন্যটি হলো, তাদের চক্রান্তের প্রতিফল আল্লাহর কাছে, 'প্রতিফল' শব্দটি উহ্য। তাবারী জ্ঞান আর শাস্তি একসঙ্গে জোড়েন: তাদের শিরক আর আল্লাহর নামে বানানো মিথ্যার জ্ঞান আল্লাহর কাছে, আর তিনি তাদের প্রাপ্য শাস্তিই তাদের দেবেন। ছোট্ট এক বাক্যে তাই তিন স্তর: জ্ঞান, ক্ষমতা আর প্রতিদান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Li-Tazula or La-Tazulu",
+          "bn": "লিতাযূলা, নাকি লাতাযূলু"
+        },
+        "p": [
+          {
+            "en": "The last clause turns on the vowel of a single letter. The general body of readers of the Hijaz, Madina and Iraq, at-Tabari reports, read li-tazula, the first lam under kasra and the verb in the subjunctive. Al-Qurtubi calls it the lam of denial, and the clause then negates: their plot was not such that mountains would move from it. Al-Kisa'i read la-tazulu, opening the first lam and giving the verb damma. Al-Qurtubi names Ibn Muhaysin and Ibn Jurayj with him, and at-Tabari and Ibn Kathir report that Mujahid recited it this way.",
+            "bn": "শেষ বাক্যটির অর্থ ঘুরে যায় একটিমাত্র অক্ষরের হরকতে। তাবারী জানান, হিজায, মদীনা ও ইরাকের অধিকাংশ কারী পড়েছেন লিতাযূলা। প্রথম লামে যের, ক্রিয়াটি যবরযুক্ত। কুরতুবী একে বলেন অস্বীকারের লাম। তখন বাক্যটি না-বাচক হয়: তাদের চক্রান্ত এমন ছিল না যে তাতে পাহাড় সরে যাবে। কিসাঈ পড়েছেন লাতাযূলু, প্রথম লামে যবর আর ক্রিয়ায় পেশ দিয়ে। কুরতুবী তাঁর সঙ্গে ইবন মুহাইসিন ও ইবন জুরাইজের নাম নেন। তাবারী আর ইবন কাসীর জানান, মুজাহিদও এভাবে পড়তেন।"
+          },
+          {
+            "en": "On that second reading, al-Qurtubi explains, in is lightened from inna and the lam is a lam of emphasis, lam al-ibtida', and the sense becomes a magnifying of their plot: it grew so great that the mountains almost moved from it. At-Tabari prefers the first reading and gives two reasons. Were the first lam opened, the sentence would say their plot moved the mountains, yet had the mountains moved they would not stand firm, and their standing shows they did not. And the authoritative readers agree on the first. Al-Qurtubi and al-Baghawi, by contrast, set out both readings with their meanings and reject neither.",
+            "bn": "কুরতুবী বুঝিয়ে দেন, এই দ্বিতীয় পড়ায় 'ইন' হলো 'ইন্না'-র হালকা রূপ, আর লামটি জোর দেওয়ার লাম, লামুল ইবতিদা। তখন অর্থ দাঁড়ায় চক্রান্তের বিশালতা বোঝানো: তা এত বড় হয়ে উঠেছিল যে পাহাড় প্রায় সরে যাচ্ছিল। তাবারী প্রথম পড়াটিকে বেছে নেন, কারণ দেখান দুটি। প্রথম লামে যবর দিলে বাক্য বলবে, তাদের চক্রান্ত পাহাড় সরিয়ে দিয়েছে। কিন্তু পাহাড় সরে গেলে তা অটল থাকত না, আর পাহাড় আজও স্থির, অর্থাৎ সরেনি। দ্বিতীয় কারণ, নির্ভরযোগ্য কারীরা প্রথম পড়াতেই একমত। কুরতুবী আর বাগাভী অবশ্য দুই পড়াই অর্থসহ তুলে ধরেন, কোনোটিকে বাতিল করেন না।"
+          },
+          {
+            "en": "A third wording, wa-in kada makruhum, their plot nearly, with dal in place of nun, is reported from 'Ali and Ibn Mas'ud by al-Baghawi and from 'Umar and Ubayy by Ibn Kathir, and Qatada says it stood in Ibn Mas'ud's copy, as at-Tabari relays. It is not the text of the mushaf. At-Tabari says it may not be recited, since the mushafs are written with nun and no one may alter their script. Al-Qurtubi relays Abu Bakr al-Anbari: a report carrying it is no argument against the Muslims' mushaf. It is noted here only as a non-canonical reading.",
+            "bn": "তৃতীয় আরেকটি শব্দরূপ আছে: ওয়া ইন কাদা মাকরুহুম, অর্থাৎ তাদের চক্রান্ত প্রায়। এতে নূনের জায়গায় দাল। বাগাভী এটি আলী (রাঃ) ও ইবন মাসঊদ (রাঃ) থেকে উল্লেখ করেন, ইবন কাসীর উমর (রাঃ) ও উবাই (রাঃ) থেকে। তাবারীর বর্ণনায় কাতাদা বলেন, ইবন মাসঊদের মুসহাফে এভাবেই ছিল। তবে এটি মুসহাফের পাঠ নয়। তাবারী সাফ বলেন, এভাবে তিলাওয়াত করা জায়েয নয়, কারণ মুসহাফে লেখা আছে নূন দিয়ে, আর সেই লিপি বদলানোর অধিকার কারও নেই। কুরতুবী আবু বকর আল-আনবারীর কথা আনেন: এমন শব্দরূপ বহনকারী কোনো বর্ণনা মুসলমানদের মুসহাফের বিপক্ষে দলিল হতে পারে না। এখানে এটি শুধু মুসহাফের বাইরের এক পাঠ হিসেবে উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Frail to Shift a Hill",
+          "bn": "পাহাড় নাড়ানোর জোর নেই"
+        },
+        "p": [
+          {
+            "en": "On the majority reading, in means ma, not. Ibn Kathir reports from Ibn 'Abbas, through al-'Awfi: their plot was not such that the mountains would move from it, and he says al-Hasan al-Basri said the same. At-Tabari's chains to al-Hasan carry sharper wording: their plot was feebler and weaker than that mountains should move from it; and in another, it was too slight and small before Allah for that. Al-Muyassar: their plot would move neither mountains nor anything else, because of its weakness and frailty.",
+            "bn": "অধিকাংশের পড়ায় 'ইন' মানে 'মা', অর্থাৎ না। ইবন কাসীর আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: তাদের চক্রান্ত এমন ছিল না যে তাতে পাহাড় সরে যাবে। তিনি জানান, হাসান বসরীও একই কথা বলেছেন। হাসানের কাছে পৌঁছানো তাবারীর সনদগুলোতে কথাটা আরও ধারালো। একটিতে আছে, তাদের চক্রান্ত এতই নড়বড়ে আর দুর্বল যে তাতে পাহাড় সরার প্রশ্নই ওঠে না। আরেকটিতে আছে, আল্লাহর কাছে তা এত তুচ্ছ আর ছোট যে তাতে পাহাড় নড়ে না। মুয়াসসার বলে, দুর্বলতা আর ভঙ্গুরতার কারণে তাদের চক্রান্ত পাহাড় তো দূরের কথা, কিছুই নড়াতে পারত না।"
+          },
+          {
+            "en": "At-Tabari then reads the whole verse in this light. Those who wronged themselves associated partners with their Lord and fabricated lies against Him; with Allah is the knowledge of that, and He will punish them for it; and their shirk and fabrication were not such as to move the mountains. They harmed no one but themselves, and the evil they intended came back on them alone. Ibn Kathir sets this beside 17:37, where the arrogant walker is told he will never tear the earth apart nor reach the mountains in height.",
+            "bn": "তারপর তাবারী এই আলোয় পুরো আয়াতটি পড়েন। যারা নিজেদের উপর যুলম করেছিল, তারা তাদের রবের সঙ্গে শরীক করেছে আর তাঁর নামে মিথ্যা বানিয়েছে। আল্লাহর কাছে তার জ্ঞান আছে, আর তিনি এর শাস্তি দেবেন। তাদের শিরক আর মিথ্যা বানানো এমন কিছু ছিল না যে তাতে পাহাড় সরে যাবে। ক্ষতি তারা করেছে শুধু নিজেদেরই, আর যে অনিষ্ট তারা চেয়েছিল তা ফিরে এসেছে কেবল তাদেরই উপর। ইবন কাসীর এর পাশে রাখেন ১৭:৩৭। সেখানে দম্ভভরে হাঁটা মানুষকে বলা হয়েছে, তুমি কখনো মাটি ফাটিয়ে দিতে পারবে না, উচ্চতায় পাহাড়ের সমানও হতে পারবে না।"
+          },
+          {
+            "en": "Al-Qurtubi counts five places in the Qur'an where in carries the sense of ma: this verse, 10:94, 21:17, 43:81 and 46:26. At-Tabari carries the same list from al-Hasan, who named four, with 10:94 added in a second report through 'Amr ibn Asbat. The list matters for this reading because it shows the particle doing the same work elsewhere. Read this way, the verse does not measure the plot against the mountains so much as belittle it: the most these people could devise was never in the same scale as what Allah has set firm.",
+            "bn": "কুরতুবী গুনে দেখান, কুরআনে পাঁচটি জায়গায় 'ইন' এসেছে 'মা' অর্থে: এই আয়াত, ১০:৯৪, ২১:১৭, ৪৩:৮১ আর ৪৬:২৬। তাবারীও একই তালিকা আনেন হাসান থেকে। হাসান বলেছিলেন চারটি জায়গার কথা, আর আমর ইবন আসবাতের সূত্রে আরেক বর্ণনায় যোগ হয়েছে ১০:৯৪। এই পড়ার জন্য তালিকাটা গুরুত্বপূর্ণ, কারণ এতে দেখা যায় শব্দটি অন্য জায়গাতেও একই কাজ করছে। এভাবে পড়লে আয়াতটি চক্রান্তকে পাহাড়ের সঙ্গে মাপে না, বরং তাকে তুচ্ছ করে দেখায়। এই লোকেরা সর্বোচ্চ যা ফাঁদতে পেরেছে, আল্লাহ যা অটল করে রেখেছেন তার পাল্লায় তা কখনো ওঠেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heavy Enough to Shake Peaks",
+          "bn": "পাহাড় টলানোর মতো ভারী"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes the clause the other way. The plot of the disbelievers against the truth and against whoever brought it was, for its sheer size, such that the firmly anchored mountains would move from their places because of it. He glosses it with 71:22, they plotted a tremendous plot, one beyond measuring, and adds that Allah turned their scheming back into their own throats. Ma'arif al-Qur'an reads it in the same direction: their plots were so precise and deadly that they would have made mountains back away, yet nothing worked against Allah's perfect power.",
+            "bn": "সা'দী বাক্যটিকে নেন উল্টো দিকে। সত্যের বিরুদ্ধে আর সত্য যিনি নিয়ে এসেছেন তাঁর বিরুদ্ধে কাফিরদের চক্রান্ত এত বিশাল ছিল যে তার ধাক্কায় মাটিতে গেঁথে থাকা পাহাড়ও জায়গা থেকে সরে যেত। তিনি এর ব্যাখ্যায় আনেন ৭১:২২: তারা ভয়ানক এক চক্রান্ত করেছিল, যার মাপ করা যায় না। তারপর যোগ করেন, আল্লাহ তাদের ফন্দি তাদেরই গলায় ফিরিয়ে দিয়েছেন। মাআরিফুল কুরআনও একই দিকে পড়ে। তাদের ষড়যন্ত্র ছিল এত সূক্ষ্ম আর মারাত্মক যে পাহাড়ও জায়গা ছেড়ে পিছিয়ে যেত। তবু আল্লাহর পূর্ণ ক্ষমতার সামনে কিছুই কাজে আসেনি।"
+          },
+          {
+            "en": "Al-Baghawi gives this sense for al-Kisa'i's reading: even if their plot grew great enough to reach the point of moving mountains, they could not remove the affair of Muhammad ﷺ. Al-Qurtubi says the same, that it was a great plot by which mountains would move, but Allah protected His Messenger ﷺ. He too cites 71:22, and adds a note on the language: the mountains do not move, but this is how speech magnifies a thing. So the two readings meet. One says the plot was small; the other says it was huge and still failed. On both, it never reached its aim.",
+            "bn": "কিসাঈর পড়ার এই অর্থই দেন বাগাভী: তাদের চক্রান্ত যদি বেড়ে বেড়ে পাহাড় সরানোর পর্যায়েও পৌঁছাত, তবু মুহাম্মাদ ﷺ-এর কাজকে তারা সরাতে পারত না। কুরতুবীও বলেন, এ ছিল এমন বিশাল চক্রান্ত যাতে পাহাড় সরে যায়, কিন্তু আল্লাহ তাঁর রসূল ﷺ-কে রক্ষা করেছেন। তিনিও ৭১:২২ উদ্ধৃত করেন, আর ভাষা নিয়ে একটি কথা যোগ করেন: পাহাড় সরে না, কিন্তু কোনো কিছুর বিশালতা বোঝাতে কথা এভাবেই বলা হয়। এখানে দুই পড়া এসে মেলে। একটি বলে চক্রান্ত ছিল তুচ্ছ, অন্যটি বলে তা ছিল বিশাল, তবু ব্যর্থ। দুই পড়াতেই তা লক্ষ্যে পৌঁছায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Plot Is Shirk",
+          "bn": "চক্রান্ত যখন শিরক"
+        },
+        "p": [
+          {
+            "en": "A third line of explanation names the plot itself. Ibn Kathir reports from Ibn 'Abbas, through 'Ali ibn Abi Talha, that their plot here is their shirk, as in 19:90 and 19:91, where the heavens almost burst, the earth splits and the mountains fall in ruin because they ascribed a son to the Most Merciful. He says ad-Dahhak and Qatada said the same, and at-Tabari's report from Qatada makes it explicit: that was when they claimed a son for Allah. Al-Baghawi gives Qatada's version too: even if their shirk were such that mountains would move from it.",
+            "bn": "ব্যাখ্যার তৃতীয় ধারা চক্রান্তটির নামই বলে দেয়। ইবন কাসীর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এখানে তাদের চক্রান্ত মানে তাদের শিরক। যেমন ১৯:৯০ ও ১৯:৯১ আয়াতে আছে: দয়াময়ের সন্তান আছে বলে দাবি করায় আসমান প্রায় ফেটে পড়ে, যমীন বিদীর্ণ হয়, পাহাড় ভেঙে চুরমার হয়ে যায়। তিনি জানান, দাহহাক ও কাতাদাও একই কথা বলেছেন। তাবারীতে কাতাদার বর্ণনা আরও খোলাখুলি: এ সেই সময়ের কথা, যখন তারা আল্লাহর সন্তান আছে বলে দাবি করেছিল। বাগাভীও কাতাদার ব্যাখ্যা আনেন: যদিও তাদের শিরক এমন যে তাতে পাহাড় সরে যায়।"
+          },
+          {
+            "en": "What, then, are the mountains? Al-Qurtubi relays two views from al-Mawardi: the mountains of the earth, or Islam and the Qur'an, likened to mountains for their firmness and depth. Al-Qushayri, also in al-Qurtubi, makes the mountains a likeness for the affair of the Prophet ﷺ. Al-Baghawi reports, as one view, that their plot cannot remove the affair of Muhammad ﷺ, which stands as firm as mountains. Ma'arif al-Qur'an, on the negating reading, says the mountain here is the Prophet's ﷺ high determination, which none of their moves could shake.",
+            "bn": "তাহলে পাহাড় বলতে কী বোঝানো হয়েছে? কুরতুবী মাওয়ার্দী থেকে দুটি মত আনেন। এক, পৃথিবীর পাহাড়ই। দুই, ইসলাম ও কুরআন, যা অটলতা আর গভীরতায় পাহাড়ের মতো। কুরতুবীতেই কুশাইরী পাহাড়কে বলেন নবী ﷺ-এর কাজের উপমা। বাগাভী একটি মত হিসেবে আনেন: তাদের চক্রান্ত মুহাম্মাদ ﷺ-এর কাজকে সরাতে পারে না, যা পাহাড়ের মতোই অটল। মাআরিফুল কুরআন না-বাচক পড়া ধরে বলে, এখানে পাহাড় মানে নবী ﷺ-এর দৃঢ় সংকল্প, যা তাদের কোনো চালেই একটুও টলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report the Tafsirs Carry",
+          "bn": "তাফসীরে আসা এক বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, al-Qurtubi, al-Baghawi and at-Tabari all carry a long report, through Abu Ishaq from 'Abd ar-Rahman ibn Dabil, in which 'Ali tells of a tyrant who tried to rise towards the sky. The names attached to it differ. In Ibn Kathir's wording he is the one who disputed with Ibrahim (AS) about his Lord; he is Nimrud according to 'Ikrima in Ibn Kathir, ath-Tha'labi in al-Qurtubi, and Sa'id ibn Jubayr in at-Tabari; Mujahid makes him Bukhtnassar. Al-Mawardi, in al-Qurtubi, relays from Ibn 'Abbas a version that turns on a tower.",
+            "bn": "ইবন কাসীর, কুরতুবী, বাগাভী আর তাবারী সবাই আবু ইসহাকের সূত্রে আবদুর রহমান ইবন দাবিল থেকে একটি দীর্ঘ বর্ণনা আনেন। তাতে আলী (রাঃ) এক অত্যাচারী শাসকের কথা বলেন, যে আকাশের দিকে উঠতে চেয়েছিল। তার সঙ্গে জোড়া নামগুলো এক নয়। ইবন কাসীরের ভাষায় সে হলো সেই লোক, যে ইবরাহীম (আঃ)-এর সঙ্গে তাঁর রবকে নিয়ে তর্ক করেছিল। ইবন কাসীরে ইকরিমার মতে, কুরতুবীতে সা'লাবীর মতে আর তাবারীতে সাঈদ ইবন জুবাইরের মতে সে নমরূদ। মুজাহিদ বলেন সে বুখতনসর। কুরতুবীতে মাওয়ার্দী ইবন আব্বাস (রাঃ) থেকে একটি ভিন্ন রূপ আনেন, যার কেন্দ্রে এক উঁচু মিনার।"
+          },
+          {
+            "en": "This article tells none of its details as fact. It is a report the tafsirs carry, not a narration from the Prophet ﷺ, and the names attached to it already disagree. Al-Anbari's remark, quoted above, was made about this very report and the wording it carries. No hadith of the Prophet ﷺ is attached to this verse in any of the tafsirs read for it. What the verse itself gives is enough: a plot, its place with Allah, and the mountains that stayed where they stood.",
+            "bn": "এ লেখা বর্ণনাটির কোনো খুঁটিনাটিকে ঘটনা হিসেবে বলছে না। এটি তাফসীরে আসা একটি বর্ণনা, নবী ﷺ-এর কোনো হাদীস নয়, আর তার সঙ্গে জোড়া নামগুলোই পরস্পরের সঙ্গে মেলে না। আগে উদ্ধৃত আনবারীর মন্তব্যটি ছিল ঠিক এই বর্ণনা আর এতে থাকা শব্দরূপ নিয়েই। এ আয়াতের জন্য পড়া কোনো তাফসীরেই নবী ﷺ-এর কোনো হাদীস এ আয়াতের সঙ্গে যুক্ত নেই। আয়াত নিজে যা দেয়, তা-ই যথেষ্ট: একটি চক্রান্ত, আল্লাহর কাছে তার অবস্থান, আর যে পাহাড়গুলো যেখানে ছিল সেখানেই রয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plots That Turn Homeward",
+          "bn": "যে ফন্দি ঘরে ফেরে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di widens the circle: the verse takes in everyone among the opponents of the messengers who plots to support a falsehood or to overturn a truth, and its point is that their plotting availed them nothing. They did not harm Allah at all; they harmed only themselves. Al-Muyassar closes on almost the same words, and at-Tabari's reading ends there too. The next verse, 14:47, turns to the other side of the scale: never think that Allah will fail in His promise to His messengers.",
+            "bn": "সা'দী পরিধিটা বড় করেন। রসূলদের বিরোধীদের মধ্যে যে-ই কোনো মিথ্যাকে জেতাতে বা কোনো সত্যকে বাতিল করতে ফন্দি আঁটে, সে-ই এ আয়াতের আওতায়। আর আয়াতের মূল কথা, তাদের ফন্দি তাদের কোনো কাজে আসেনি। আল্লাহর তারা কোনো ক্ষতিই করতে পারেনি, ক্ষতি করেছে শুধু নিজেদের। মুয়াসসার প্রায় একই কথায় শেষ করে, তাবারীর ব্যাখ্যাও শেষ হয় সেখানেই। পরের আয়াত ১৪:৪৭ তাকায় পাল্লার অন্য দিকে: কখনো ভেবো না যে আল্লাহ তাঁর রসূলদের দেওয়া ওয়াদা ভঙ্গ করবেন।"
+          },
+          {
+            "en": "This verse describes what it describes: people who denied the messengers and plotted against the truth, and what became of their plotting. It names no living person, and it licenses nothing against any living person or community; no one may borrow it to brand a neighbour, a rival or a people as plotters. Its edge turns inward. A reader who believes every plan is with Allah has two things to do: make no plan he would need to hide from Him, and stop dreading the schemes of others as though they had slipped out of His knowledge.",
+            "bn": "এ আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে: যারা রসূলদের অস্বীকার করেছিল আর সত্যের বিরুদ্ধে চক্রান্ত করেছিল, তাদের চক্রান্তের পরিণতি কী হলো। আয়াতে কোনো জীবিত মানুষের নাম নেই। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো জাতিকে ষড়যন্ত্রকারী বলে দাগাতে এ আয়াত ধার করার অধিকার কারও নেই। এর ধার বরং নিজের দিকে ফেরে। যে পাঠক বিশ্বাস করেন সব পরিকল্পনাই আল্লাহর কাছে, তাঁর করণীয় দুটি। এমন কোনো পরিকল্পনা করবেন না যা তাঁর কাছে লুকাতে হয়। আর অন্যের ফন্দিকে এমনভাবে ভয় পাবেন না, যেন তা তাঁর জ্ঞানের বাইরে চলে গেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "14:48": {
     "sections": [
       {

@@ -46237,6 +46237,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer a call to the truth by weighing it, not by labelling the one who brings it: an insult is not a reply, and an inherited habit is not a proof.",
     "lessonBn": "সত্যের ডাক এলে বাহককে তকমা না লাগিয়ে কথাটা ওজন করে দেখুন। গালি কোনো জবাব নয়, আর উত্তরাধিকারে পাওয়া অভ্যাস কোনো প্রমাণ নয়।"
+  },
+  "14:46": {
+    "reflectionEn": "They plotted, and the verse does not pretend the plotting was small or idle. Yet every scheme was already with Allah: known to Him, held within His power, waiting for His reckoning. The last clause is read two ways. Some hear it saying the plot was far too frail to shift a mountain; others hear it saying the plot was heavy enough almost to shake the mountains, and still it was turned back on those who made it. Both readings arrive at the same place: scheming against the truth wounds the schemer first. The verse speaks of those who denied the messengers, not of anyone I might wish to accuse. So the question is mine. What am I arranging in private that I would not want opened before Him?",
+    "reflectionBn": "তারা চক্রান্ত করেছিল, আর আয়াতটি সেই চক্রান্তকে ছোট বা অলস কিছু বলে দেখায় না। তবু প্রতিটি ফন্দি আগে থেকেই ছিল আল্লাহর কাছে। তিনি তা জানতেন, তা ছিল তাঁর ক্ষমতার মুঠোয়, আর তার হিসাব তাঁর কাছেই জমা। শেষ বাক্যটা দুইভাবে পড়া হয়। কেউ বোঝেন, তাদের চক্রান্ত এত দুর্বল যে একটা পাহাড়ও তাতে নড়ে না। কেউ বোঝেন, চক্রান্ত এত ভারী ছিল যে পাহাড় প্রায় টলে যায়, তবু তা ফিরে গেছে তাদেরই ঘাড়ে, যারা তা বানিয়েছিল। দুই পড়াই এক জায়গায় পৌঁছায়: সত্যের বিরুদ্ধে ফন্দি সবার আগে ফন্দিবাজেরই ক্ষতি করে। আয়াতটি রসূলদের অস্বীকারকারীদের কথা বলছে, আমি যাকে দোষী বানাতে চাই তার কথা নয়। তাই প্রশ্নটা আমার নিজের। গোপনে আমি কী সাজাচ্ছি, যা তাঁর সামনে খুলে রাখা হোক তা আমি চাই না?",
+    "pointsEn": [
+      "What plan am I working on right now that I would be ashamed to see laid open before Allah?",
+      "When people seem to be scheming against what is right, do I lose heart as if their plans were hidden from Him?",
+      "Have I ever bent a situation to get my way, and then found that the harm came back to me?",
+      "Is there someone I am quick to call a schemer, when this verse asks me to examine my own arrangements first?",
+      "Which truth have I quietly tried to push aside because it stood in the way of something I wanted?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমি এমন কোন পরিকল্পনা করছি, যা আল্লাহর সামনে খুলে রাখা হলে আমি লজ্জা পাব?",
+      "সত্যের বিরুদ্ধে কেউ ফন্দি আঁটছে মনে হলে আমি কি এমনভাবে ভেঙে পড়ি, যেন তাদের পরিকল্পনা তাঁর অজানা?",
+      "নিজের সুবিধার জন্য কোনো পরিস্থিতি বাঁকিয়ে নিয়ে পরে কি দেখেছি যে ক্ষতিটা আমার দিকেই ফিরে এসেছে?",
+      "কাউকে ফন্দিবাজ বলতে আমি কি খুব তাড়াতাড়ি করি, অথচ এ আয়াত আগে আমার নিজের আয়োজন যাচাই করতে বলে?",
+      "কোন সত্যকে আমি চুপচাপ সরিয়ে রাখতে চেয়েছি, শুধু এজন্য যে তা আমার কোনো চাওয়ার পথে দাঁড়িয়ে ছিল?"
+    ],
+    "lessonEn": "Every plan you make is already with Allah, known and answerable, so make none you would hide from Him, and do not fear any scheme against the truth.",
+    "lessonBn": "আপনার প্রতিটি পরিকল্পনা আগে থেকেই আল্লাহর কাছে, তিনি তা জানেন আর তার জবাব দিতে হবে। তাই এমন কোনো পরিকল্পনা করবেন না যা তাঁর কাছে লুকাতে চান, আর সত্যের বিরুদ্ধে কোনো ফন্দিকে ভয় পাবেন না।"
   }
 };
 
