@@ -43459,6 +43459,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every deed moves you a degree up or down and none of it escapes your Lord, so stop measuring yourself against worse people and keep adding to the good.",
     "lessonBn": "প্রতিটি আমল আপনাকে এক ধাপ উপরে বা নিচে নেয়, আর এর কিছুই আপনার রবের অগোচরে নেই। তাই নিজেকে আরও খারাপ লোকের সঙ্গে মাপা বন্ধ করুন, ভালো কাজ বাড়াতে থাকুন।"
+  },
+  "7:5": {
+    "reflectionEn": "The verse uses a word, da'wa, that can mean a cry and can also mean a claim. These were people who had claimed a great deal, about their gods, their messengers and their own safety. When the might came, all of it came down to one sentence: we were wrongdoers. Another surah shows the same words repeated until nothing was left of those who said them. The sentence was true. They named the right fault and the right culprits, themselves. What they lacked was the hour. I can say those words today, quietly, with no punishment at the door, and saying them still opens onto mercy. Which of my claims would survive that moment? And which true sentence about myself am I putting off?",
+    "reflectionBn": "আয়াতে একটি শব্দ আছে, দা'ওয়া। এর মানে আর্তনাদ হতে পারে, আবার দাবিও হতে পারে। এরা ছিল অনেক দাবির মানুষ। নিজেদের উপাস্য নিয়ে দাবি, রাসূলদের নিয়ে দাবি, নিজেদের নিরাপত্তা নিয়ে দাবি। শাস্তি যখন এল, সব দাবি গুটিয়ে একটি বাক্যে এসে ঠেকল: আমরা তো যালিম ছিলাম। আরেক সূরায় দেখা যায়, এই কথাই তারা বলে যেতে থাকে, যতক্ষণ না বলার মতো কেউ আর বাকি থাকে। কথাটা সত্য ছিল। দোষটা তারা ঠিকই চিনেছিল, দোষীকেও ঠিক চিনেছিল: নিজেদের। শুধু সময়টা আর ছিল না। আমি আজই কথাটা বলতে পারি, চুপিচুপি, দরজায় কোনো শাস্তি দাঁড়িয়ে নেই এমন সময়ে। এখন বললে তা রহমতের দিকেই খুলে যায়। সেই মুহূর্তে আমার কোন দাবিগুলো টিকে থাকবে? আর নিজের সম্পর্কে কোন সত্য কথাটা আমি পিছিয়ে রাখছি?",
+    "pointsEn": [
+      "If everything I argue for were stripped away in one moment, what single sentence would be left on my tongue?",
+      "Which fault of mine can I already name exactly, and why have I named it only to myself?",
+      "Under sudden pressure, what words come out of me first, and what do they show about what fills my heart?",
+      "Is there a claim I keep making about myself that I would have to drop if I stood honestly before Allah?",
+      "When did I last tell my Lord, in a calm hour, that I had wronged myself, and then ask Him to forgive me?"
+    ],
+    "pointsBn": [
+      "যা কিছুর পক্ষে আমি তর্ক করি, এক মুহূর্তে সব কেড়ে নেওয়া হলে আমার মুখে কোন একটি বাক্য বাকি থাকবে?",
+      "আমার কোন দোষটা আমি এখনই ঠিক ঠিক নাম ধরে বলতে পারি? আর সে নাম কেবল নিজের মনে মনেই কেন বলেছি?",
+      "হঠাৎ চাপে পড়লে আমার মুখ থেকে প্রথমে কোন কথা বের হয়? আর তা থেকে আমার অন্তরে কী ভরা আছে, তা কী বোঝা যায়?",
+      "নিজের সম্পর্কে এমন কোনো দাবি কি আমি বারবার করি, যা আল্লাহর সামনে সৎভাবে দাঁড়ালে ছেড়ে দিতে হবে?",
+      "শান্ত কোনো সময়ে শেষ কবে আমি রবকে বলেছি যে আমি নিজের উপর যুলুম করেছি, তারপর তাঁর কাছে মাফ চেয়েছি?"
+    ],
+    "lessonEn": "The truth about yourself will be spoken one day either way; say it to your Lord now, in a calm hour, while saying it still opens the door.",
+    "lessonBn": "নিজের সম্পর্কে সত্য কথাটা একদিন বলতেই হবে; তাই এখনই, শান্ত সময়ে, রবের কাছে তা বলে ফেলুন, যখন বললে দরজা এখনো খোলে।"
   }
 };
 

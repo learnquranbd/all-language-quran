@@ -319,6 +319,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nothing but One Sentence",
+          "bn": "একটি বাক্য ছাড়া কিছু নয়"
+        },
+        "p": [
+          {
+            "en": "Verse 7:4 counted towns that were struck by night or in the midday rest, and the article on it has already followed at-Tabari's question of how the dying could speak. This verse gives what they said. Fa-ma kana da'wahum idh ja'ahum ba'suna illa an qalu inna kunna zalimin: their cry, when Our might came to them, was nothing but that they said, we were indeed wrongdoers. The sentence is built as an exclusion, ma ... illa, nothing ... except, and everything else they might have said is shut out of it.",
+            "bn": "৭:৪ আয়াত গুনে দেখিয়েছে সেসব জনপদ, যাদের উপর আঘাত এসেছিল রাতে কিংবা দুপুরের বিশ্রামে। মরণের মুখে মানুষ কথা বলে কীভাবে, তাবারীর সেই প্রশ্নের আলোচনাও সেখানে হয়ে গেছে। এ আয়াত জানায়, তারা কী বলেছিল। ফামা কানা দা'ওয়াহুম ইয জাআহুম বা'সুনা ইল্লা আন কালূ ইন্না কুন্না যালিমীন: আমার শাস্তি যখন তাদের উপর এল, তাদের আর্তনাদ এ কথা বলা ছাড়া আর কিছুই ছিল না যে, আমরা তো যালিম ছিলাম। বাক্যটি গড়া হয়েছে বাদ দেওয়ার ছাঁচে: মা ... ইল্লা, অর্থাৎ কিছুই না ... কেবল এটুকু ছাড়া। তারা আর যা কিছু বলতে পারত, সবই এর বাইরে পড়ে থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi puts the sense in a single line: at the moment of destruction they came out with nothing except the admission that they had been wrongdoers. His verb pictures something left over once all else has fallen away. At-Tabari pairs the might with a second word, satwa, an assault, and says he has explained elsewhere that ba's and ba'sa' mean severity. So the scene is short: a severe blow, and in answer to it, one sentence, spoken by people who had once said a great deal more.",
+            "bn": "কুরতুবী অর্থটা এক লাইনে বলে দেন: ধ্বংসের মুহূর্তে তারা যালিম ছিল, এই স্বীকারোক্তি ছাড়া আর কিছু নিয়ে বের হতে পারেনি। তাঁর ক্রিয়াপদে এমন কিছুর ছবি ফোটে, যা বাকি সব ঝরে যাওয়ার পর পড়ে থাকে। তাবারী বা'স শব্দের পাশে আরেকটি শব্দ বসান, সাতওয়া, মানে প্রবল আক্রমণ। আর বলেন, বা'স ও বা'সা মানে কঠোরতা, এ কথা তিনি আগেই ব্যাখ্যা করেছেন। দৃশ্যটা তাই ছোট। এক কঠিন আঘাত, আর তার জবাবে একটিমাত্র বাক্য। যারা বলছে, একসময় তারা এর চেয়ে অনেক বেশি কথা বলত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Da'wa in Other Mouths",
+          "bn": "অন্য মুখে দা'ওয়া"
+        },
+        "p": [
+          {
+            "en": "The article on 7:4 noted that at-Tabari reads da'wa here as their call rather than a claim. What the commentators add on this verse is the evidence for that sense. At-Tabari points to 21:15, where the same noun names a cry of woe, and to a line of poetry addressed to a woman: if my foot goes numb, I call on you, seeking a cure in calling you from the numbness, and it eases. In both, da'wa is what a person cries out, not what he asserts.",
+            "bn": "৭:৪ আয়াতের আলোচনায় এসেছে, তাবারী এখানে দা'ওয়ার অর্থ নেন ডাক, দাবি নয়। এ আয়াতে তাফসীরকারেরা যোগ করেন সেই অর্থের সাক্ষ্য। তাবারী দেখান ২১:১৫ আয়াত, যেখানে একই শব্দ হায় হায় করে ওঠার আর্তনাদ বোঝায়। সঙ্গে আনেন এক নারীকে উদ্দেশ করে লেখা কবিতার একটি চরণ: আমার পা অবশ হয়ে এলে তোমাকে ডাকি, তোমাকে ডেকে অবশ ভাব থেকে আরাম খুঁজি, আর তা হালকা হয়ে যায়। দুই জায়গাতেই দা'ওয়া মানে মানুষ যা ডেকে ওঠে, যা দাবি করে তা নয়।"
+          },
+          {
+            "en": "Al-Baghawi glosses da'wahum with three words at once: their saying, their supplication, and their humble pleading. He then cites Sibawayh, who reports that the Arabs say, O Allah, give us a share in the good da'wa of the Muslims, meaning their supplication. Al-Qurtubi reports the grammarians quoting the same phrase in another form, a share in the good da'wa of whoever has called on You. He adds a Qur'anic witness from 10:10, about the people of Paradise: the last of their da'wa is, praise be to Allah, Lord of the worlds.",
+            "bn": "বাগাভী দা'ওয়াহুম শব্দের ব্যাখ্যায় একসঙ্গে তিনটি শব্দ দেন: তাদের কথা, তাদের দুআ, আর তাদের কাকুতি-মিনতি। তারপর সীবাওয়াইহের বরাতে জানান, আরবরা বলে: হে আল্লাহ, মুসলিমদের নেক দা'ওয়ায় আমাদেরও শরিক করুন। অর্থাৎ তাদের দুআয়। কুরতুবী একই কথা ব্যাকরণবিদদের মুখে একটু অন্যভাবে আনেন: যে-ই আপনাকে ডেকেছে, তার নেক দা'ওয়ায় আমাদের শরিক করুন। সঙ্গে কুরআন থেকে সাক্ষী আনেন ১০:১০ আয়াত, জান্নাতবাসীদের কথা: তাদের শেষ দা'ওয়া হবে, সব প্রশংসা আল্লাহর, যিনি জগতসমূহের রব।"
+          },
+          {
+            "en": "Both al-Qurtubi and al-Baghawi leave the other sense of the word standing: da'wa can also mean a claim. Yet both open their gloss with supplication, and at-Tabari says plainly that in this place the word means their supplication. The second sense still explains why the word is worth pausing over. The same noun that names the last thing these people cried out is the noun for what a person asserts. The verse uses it for a cry, and the cry was an admission against themselves.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই শব্দটির অন্য অর্থটাও স্বীকার করে রাখেন: দা'ওয়া দাবিও বোঝাতে পারে। তবে দুজনেই ব্যাখ্যা শুরু করেন দুআ দিয়ে, আর তাবারী স্পষ্ট বলেন, এই জায়গায় শব্দটির মানে তাদের দুআ। তবু দ্বিতীয় অর্থটা জানা থাকলে বোঝা যায়, শব্দটায় কেন একটু থামা দরকার। এই লোকেরা শেষ যে কথাটা চিৎকার করে বলেছিল, তার নামও দা'ওয়া, আবার মানুষ যা দাবি করে তার নামও দা'ওয়া। আয়াত শব্দটা ব্যবহার করেছে আর্তনাদ অর্থে, আর সেই আর্তনাদ ছিল নিজেদের বিরুদ্ধেই এক স্বীকারোক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Subject Sits",
+          "bn": "কর্তা কোন শব্দটি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops on the grammar of kana, the verb 'was', which takes a subject and a predicate. In his first parsing, da'wahum is the predicate, in the accusative, and the subject is the clause illa an qalu, 'that they said'. The sense runs: their saying 'we were wrongdoers' was all that their cry amounted to. He gives as its parallel fa-ma kana jawaba qawmihi illa an qalu, the answer of his people was nothing but that they said, a phrase found in 27:56, 29:24 and 29:29.",
+            "bn": "কুরতুবী থামেন কানা ক্রিয়ার ব্যাকরণে। কানা মানে 'ছিল', আর তার একটি কর্তা থাকে, একটি বিধেয় থাকে। তাঁর প্রথম বিশ্লেষণে দা'ওয়াহুম হলো বিধেয়, যবরযুক্ত, আর কর্তা হলো ইল্লা আন কালূ অংশটি, মানে 'যে তারা বলল'। অর্থ দাঁড়ায়: 'আমরা যালিম ছিলাম', তাদের এই কথাটুকুই ছিল তাদের গোটা আর্তনাদ। এর নজির হিসেবে তিনি আনেন: ফামা কানা জাওয়াবা কাওমিহী ইল্লা আন কালূ, তার কওমের জবাব এ কথা বলা ছাড়া আর কিছু ছিল না। এই বাক্যাংশ পাওয়া যায় ২৭:৫৬, ২৯:২৪ ও ২৯:২৯ আয়াতে।"
+          },
+          {
+            "en": "His second parsing reverses the roles: da'wa is the subject, in the nominative, and an qalu is the predicate, so that their cry was nothing but their saying it. For this he cites laysa l-birra an tuwallu in 2:177 and thumma kana 'aqibata lladhina asa'u s-su'a an kadhdhabu in 30:10, read, he specifies, with al-birr and 'aqiba in the nominative. The mushaf text shown in this app gives both words in the accusative, so his two parallels belong to the reading with the nominative that he names.",
+            "bn": "তাঁর দ্বিতীয় বিশ্লেষণে ভূমিকা উল্টে যায়। দা'ওয়া হয় কর্তা, পেশযুক্ত, আর আন কালূ হয় বিধেয়। তখন অর্থ: তাদের আর্তনাদ কেবল এ কথা বলাই ছিল। এর পক্ষে তিনি আনেন ২:১৭৭ আয়াতের লাইসাল বিররা আন তুওয়াল্লূ, আর ৩০:১০ আয়াতের সুম্মা কানা আকিবাতাল্লাযীনা আসাউস সূআ আন কাযযাবূ। তিনি নির্দিষ্ট করে বলেন, এখানে আল-বিরর ও আকিবা পড়া হয়েছে পেশ দিয়ে। এই অ্যাপে মুসহাফের যে পাঠ দেখানো হয়, তাতে দুটো শব্দই যবরযুক্ত। কাজেই তাঁর এ দুই নজির পেশযুক্ত সেই পাঠের, যার কথা তিনি নিজেই উল্লেখ করেছেন।"
+          },
+          {
+            "en": "Both parsings are open because da'wa ends in a long a that shows no case ending, so the written word does not decide between them. Al-Qurtubi lays out both and does not choose, and this article does not choose either. The meaning barely moves between them. Read either way, the verse makes the cry and the sentence identical: there was no second cry behind the admission, no plea or argument held back, only those few words, inna kunna zalimin.",
+            "bn": "দুটো বিশ্লেষণই খোলা থাকে, কারণ দা'ওয়া শব্দটি শেষ হয়েছে এমন দীর্ঘ আ-ধ্বনিতে, যাতে কারকের কোনো চিহ্ন দেখা যায় না। লেখা শব্দ দেখে তাই কোনোটাকে বেছে নেওয়া যায় না। কুরতুবী দুটোই সাজিয়ে রাখেন, কোনোটা বেছে নেন না। এ লেখাও বেছে নিচ্ছে না। অর্থে তেমন তফাত হয় না। যেভাবেই পড়ুন, আয়াত আর্তনাদ আর বাক্যটিকে এক করে দেয়। স্বীকারোক্তির পেছনে দ্বিতীয় কোনো আর্তনাদ ছিল না, লুকিয়ে রাখা কোনো আবেদন বা যুক্তিও ছিল না। ছিল কেবল ক'টি শব্দ: ইন্না কুন্না যালিমীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Woe to Us, Until the End",
+          "bn": "হায় আফসোস, শেষ পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and as-Sa'di both set beside this verse a longer scene from Surah al-Anbiya', 21:11 to 21:15, and both quote it whole. How many a town that was doing wrong have We shattered, and raised up another people after it. When they sensed Our might, at once they were running from it. Do not run; go back to the luxury you were given and to your dwellings, so that perhaps you will be questioned. As-Sa'di adds no word of his own: his entire note on 7:5 is that quotation.",
+            "bn": "ইবন কাসীর ও সা'দী দুজনেই এ আয়াতের পাশে রাখেন সূরা আল-আম্বিয়ার একটি দীর্ঘতর দৃশ্য, ২১:১১ থেকে ২১:১৫, আর দুজনেই পুরোটা উদ্ধৃত করেন। কত জনপদ আমি চূর্ণ করেছি, যারা যুলুম করছিল, আর তাদের পরে গড়ে তুলেছি অন্য জাতি। আমার শাস্তির আভাস পেতেই তারা সেখান থেকে ছুটে পালাতে লাগল। পালিয়ো না, ফিরে যাও তোমাদের ভোগবিলাসের জায়গায় আর তোমাদের বাড়িঘরে, হয়তো তোমাদের জিজ্ঞেস করা হবে। সা'দী এখানে নিজের একটি কথাও যোগ করেন না। ৭:৫ আয়াতে তাঁর গোটা টীকা ওই উদ্ধৃতিটুকুই।"
+          },
+          {
+            "en": "Then 21:14 and 21:15: they said, woe to us, we were indeed wrongdoers; and that remained their cry until We made them a field mown down, extinguished. The words of the confession are the same as here, inna kunna zalimin, and so is the noun, da'wahum, which is why at-Tabari cites 21:15 for its meaning. What 21:15 adds is duration. Fa-ma zalat: the cry did not stop. They said it, and said it again, until there was no one left to say it.",
+            "bn": "তারপর ২১:১৪ ও ২১:১৫: তারা বলল, হায় আমাদের দুর্ভোগ, আমরা তো যালিম ছিলাম। আর তাদের এই আর্তনাদ চলতেই থাকল, যতক্ষণ না আমি তাদের কেটে ফেলা ফসলের মতো, নিভে যাওয়া আগুনের মতো করে দিলাম। স্বীকারোক্তির শব্দগুলো এখানকার মতোই, ইন্না কুন্না যালিমীন। বিশেষ্যটাও একই, দা'ওয়াহুম। এ কারণেই তাবারী শব্দটির অর্থ বোঝাতে ২১:১৫ আয়াত আনেন। ২১:১৫ যা যোগ করে, তা হলো সময়ের দৈর্ঘ্য। ফামা যালাত: আর্তনাদ থামেনি। তারা বলল, আবার বলল, যতক্ষণ না বলার মতো কেউ আর বাকি রইল।"
+          },
+          {
+            "en": "Set together, the two passages fill in each other. Here the might arrives by night or at midday rest, and the only words are the admission. There, the first response to the might is flight, yarkudun, the running of people who still think distance will save them, and only then the admission, repeated to the end. The last words of 21:15 give the end in two pictures: hasid, a crop that has been cut, and khamid, a fire that has gone out.",
+            "bn": "দুটো অংশ পাশাপাশি রাখলে একটি অন্যটির ফাঁক পূরণ করে। এখানে শাস্তি আসে রাতে বা দুপুরের বিশ্রামে, আর মুখে থাকে কেবল স্বীকারোক্তি। ওখানে শাস্তির প্রথম জবাব পালানো, ইয়ারকুদূন। এ সেই মানুষদের ছোটাছুটি, যারা তখনো ভাবছে দূরে সরে গেলেই বাঁচা যাবে। স্বীকারোক্তি আসে তার পরে, আর চলে শেষ পর্যন্ত। ২১:১৫ আয়াতের শেষ শব্দ দুটি সেই শেষকে দুটি ছবিতে আঁকে: হাসীদ, কেটে নেওয়া ফসল, আর খামিদ, নিভে যাওয়া আগুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Admission With No Gaps",
+          "bn": "ফাঁকহীন এক স্বীকারোক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari spells out what the sentence contained. Their cry, he says, was nothing but their acknowledging against themselves that they had been doing evil to their own selves, sinning against their Lord, and going against His command and His prohibition. The admission faces three ways at once: inward to the self that was harmed, upward to the Lord who was disobeyed, and outward to the command that was set aside. Al-Muyassar says it more briefly: an admission of their sins and their wrongdoing.",
+            "bn": "বাক্যটির ভেতরে কী ছিল, তাবারী তা খুলে বলেন। তাঁর ভাষায়, তাদের আর্তনাদ ছিল কেবল নিজেদের বিরুদ্ধে এই স্বীকৃতি যে, তারা নিজেদের উপর অন্যায় করে চলেছিল, রবের নাফরমানি করে গুনাহগার হয়েছিল, আর তাঁর আদেশ-নিষেধের উল্টো পথে চলেছিল। স্বীকারোক্তিটা তাই তিনটি দিকে মুখ করে আছে। ভেতরের দিকে, যে নিজের ক্ষতি হয়েছে। উপরের দিকে, যে রবের অবাধ্য হয়েছে। আর বাইরের দিকে, যে আদেশ পাশে সরিয়ে রাখা হয়েছে। মুয়াসসার কথাটা আরও সংক্ষেপে বলে: নিজেদের গুনাহ আর অন্যায়ের স্বীকৃতি।"
+          },
+          {
+            "en": "The verb looks back over a whole stretch of time. They did not say we have just done wrong, but kunna, we were wrongdoers, a description of what they had been while life went on as usual. Nothing in it was false. It named the fault and it named the culprits, themselves, with no one else blamed. What the sentence lacked was its hour. Al-Baghawi's point that the admission came when admitting no longer helped has already been drawn out in the article on 7:4.",
+            "bn": "ক্রিয়াপদটি পেছন ফিরে একটা গোটা সময়কাল দেখে। তারা বলেনি, এইমাত্র আমরা অন্যায় করে ফেলেছি। বলেছে কুন্না, আমরা যালিম ছিলাম। জীবন যখন স্বাভাবিক নিয়মে চলছিল, তখন তারা কী ছিল, এ তারই বর্ণনা। এতে মিথ্যা কিছু ছিল না। দোষটার নাম এসেছে, দোষীদের নামও এসেছে: তারা নিজেরাই। অন্য কারও ঘাড়ে দায় চাপানো হয়নি। বাক্যটির ঘাটতি ছিল কেবল সময়ের। স্বীকার করা যখন আর কাজে আসে না, তখনই স্বীকারোক্তি এসেছিল, বাগাভীর এই কথার আলোচনা ৭:৪ আয়াতের লেখায় হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Words, Another Hour",
+          "bn": "একই কথা, ভিন্ন সময়"
+        },
+        "p": [
+          {
+            "en": "The Qur'an returns to this pattern elsewhere, and the passages below are set beside the verse here from the Qur'an itself, not from the commentaries fetched for it. In 40:84 and 40:85, when they saw Our might they said, we believe in Allah alone; but their faith did not benefit them once they saw Our might, the way of Allah that has passed among His servants. At-Tabari's own phrasing on this verse, that their faith did not benefit them when Allah's threat arrived, runs very close to it.",
+            "bn": "কুরআন অন্য জায়গাতেও এই ধারায় ফিরে আসে। নিচের আয়াতগুলো এখানে পাশে রাখা হয়েছে কুরআন থেকেই, এ আয়াতের জন্য আনা তাফসীরগুলো থেকে নয়। ৪০:৮৪ ও ৪০:৮৫ আয়াতে: আমার শাস্তি দেখে তারা বলল, আমরা এক আল্লাহর উপর ঈমান আনলাম। কিন্তু শাস্তি দেখার পর তাদের ঈমান তাদের কোনো উপকারে আসেনি। এ আল্লাহর সেই নিয়ম, যা তাঁর বান্দাদের মধ্যে আগে থেকে চলে আসছে। এ আয়াতে তাবারীর নিজের ভাষাও খুব কাছাকাছি: আল্লাহর হুঁশিয়ারি এসে পড়ার পর তাদের ঈমান তাদের কাজে আসেনি।"
+          },
+          {
+            "en": "4:18 states the same limit for a single person: repentance is not for those who keep doing evil until, when death comes to one of them, he says, I repent now. And in 10:90 and 10:91 Pharaoh, as the water overtook him, said he believed, and was answered: now, when you disobeyed before and were among the corrupters? In each passage the words are correct. Belief in Allah alone, repentance, the admission of wrong: none of them is the problem. The hour they come in is.",
+            "bn": "৪:১৮ আয়াত একজন মানুষের বেলায় একই সীমা টেনে দেয়: তাওবা তাদের জন্য নয়, যারা মন্দ কাজ করেই যায়, শেষে মৃত্যু হাজির হলে বলে, এখন আমি তাওবা করলাম। আর ১০:৯০ ও ১০:৯১ আয়াতে ফিরআউন ডুবে যাওয়ার মুহূর্তে বলেছিল, সে ঈমান এনেছে। জবাব এল: এখন? অথচ আগে তো তুমি নাফরমানি করেছ, আর ছিলে ফাসাদকারীদের দলে। প্রতিটি জায়গায় কথাগুলো ঠিক। এক আল্লাহর উপর ঈমান, তাওবা, অন্যায়ের স্বীকারোক্তি, কোনোটাতেই সমস্যা নেই। সমস্যা হলো, কথাগুলো কোন সময়ে আসছে।"
+          },
+          {
+            "en": "The same surah shows the other hour. In 7:23, Adam (AS) and his wife say: our Lord, we have wronged ourselves, and if You do not forgive us and have mercy on us, we will surely be among the losers. And 2:37 tells what followed: Adam received words from his Lord, and He turned to him. The words zalamna anfusana stand very near inna kunna zalimin. They came in an open hour, carried a plea for forgiveness and mercy, and met a Lord who turned towards them.",
+            "bn": "একই সূরা অন্য সময়টাও দেখায়। ৭:২৩ আয়াতে আদম (আঃ) ও তাঁর স্ত্রী বলেন: হে আমাদের রব, আমরা নিজেদের উপর যুলুম করেছি। আপনি যদি আমাদের মাফ না করেন আর আমাদের উপর রহম না করেন, তবে আমরা অবশ্যই ক্ষতিগ্রস্তদের দলে পড়ব। আর ২:৩৭ আয়াত জানায়, এরপর কী হলো: আদম তাঁর রবের কাছ থেকে কিছু বাণী পেলেন, আর রব তাঁর তাওবা কবুল করলেন। যালামনা আনফুসানা কথাটি ইন্না কুন্না যালিমীনের খুব কাছের। তবে তা এসেছিল খোলা সময়ে, সঙ্গে ছিল মাফ ও রহমতের আবেদন, আর সামনে ছিলেন এমন রব, যিনি তাওবা কবুল করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Held at a Distance",
+          "bn": "দূরে রাখা এক বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. At-Tabari holds that the verse confirms a report raised to the Prophet ﷺ through Ibn Mas'ud (RA), on when a people meets its destruction, and Ibn Kathir copies it from him. Its chain to at-Tabari runs through 'Abd al-Malik ibn Maysara, and the article on 7:4 has already discussed that chain. It is mentioned here only, and nothing in this article is built on it.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তাবারীর মতে আয়াতটি নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনার সত্যতা প্রমাণ করে, যা ইবন মাসঊদ (রাঃ)-এর সূত্রে এসেছে, বিষয়: কোনো জাতি কখন ধ্বংস হয়। ইবন কাসীর বর্ণনাটি তাবারী থেকেই নকল করেছেন। তাবারীর কাছে এটি পৌঁছেছে আবদুল মালিক ইবন মাইসারার মাধ্যমে, আর এই সূত্রের আলোচনা ৭:৪ আয়াতের লেখায় হয়ে গেছে। এখানে শুধু উল্লেখ করা হলো। এ লেখার কোনো কথা এর উপর দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "A general narration, which no tafsir fetched here ties to this verse, speaks to the other side of the same limit. Muslim records in his Sahih (2703), from Abu Hurayra (RA), that the Messenger of Allah ﷺ said: 'Whoever repents before the sun rises from where it sets, Allah turns to him.' (our translation) Where 4:18 draws the line for a single life at the arrival of death, this narration names a limit for the world, and until it comes, the one who turns is turned to.",
+            "bn": "একটি সাধারণ বর্ণনা, যাকে এখানে আনা কোনো তাফসীর এ আয়াতের সঙ্গে যুক্ত করেনি, একই সীমার অন্য দিকটা বলে। ইমাম মুসলিম তাঁর সহীহ গ্রন্থে (২৭০৩) আবূ হুরাইরা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: 'পশ্চিম দিক থেকে সূর্য ওঠার আগে যে তাওবা করবে, আল্লাহ তার তাওবা কবুল করবেন।' ৪:১৮ আয়াত একজন মানুষের জীবনে সীমা টানে মৃত্যুর আগমনে। আর এই বর্ণনা গোটা দুনিয়ার জন্য একটি সীমার কথা বলে। সেই সীমা আসার আগ পর্যন্ত যে ফিরে আসে, আল্লাহ তার দিকে ফিরে তাকান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying It Before the Door",
+          "bn": "দরজায় আসার আগেই বলা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his note by turning the verse towards its hearers: with it Allah warned those to whom He sent Muhammad ﷺ of His assault and punishment for disbelieving in Him and denying His Messenger, the fate of the nations before them that disobeyed His messengers and followed every stubborn tyrant. The verse describes what it describes, about those towns and their last words. It licenses nothing against any living person or community, and gives no one leave to put this sentence into the mouths of people struck by a disaster today.",
+            "bn": "তাবারী তাঁর আলোচনা শেষ করেন আয়াতটিকে এর শ্রোতাদের দিকে ঘুরিয়ে দিয়ে। এর মাধ্যমে আল্লাহ সতর্ক করেছেন তাদের, যাদের কাছে তিনি মুহাম্মাদ ﷺ-কে পাঠিয়েছেন। আল্লাহকে অস্বীকার করলে আর তাঁর রাসূলকে মিথ্যা বললে তাঁর আক্রমণ ও শাস্তির ভয় দেখিয়েছেন, দেখিয়েছেন আগের জাতিগুলোর পরিণতি, যারা তাঁর রাসূলদের অবাধ্য হয়েছিল আর প্রত্যেক উদ্ধত স্বৈরাচারীর হুকুম মেনেছিল। আয়াত যা বর্ণনা করে, তা ওই জনপদগুলো আর তাদের শেষ কথার বর্ণনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজ কোনো বিপর্যয়ে আক্রান্ত মানুষের মুখে এই বাক্য বসিয়ে দেওয়ার অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "Turned inward, the verse asks a reader to find the sentence early. The passages after it move to the questioning in 7:6 and 7:7 and the weighing in 7:8, and 7:10 turns back to the earth on which people were established. Between here and there the words inna kunna zalimin can still be said in a calm hour, joined to a plea for forgiveness and mercy, as in 7:23. Said that way, they are not a last cry. They are the opening of a return.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি পাঠককে বলে, বাক্যটা আগেভাগেই খুঁজে নিন। এর পরের আয়াতগুলো চলে যায় ৭:৬ ও ৭:৭ আয়াতের জিজ্ঞাসাবাদে, আর ৭:৮ আয়াতের ওজনে। তারপর ৭:১০ আয়াত ফিরে আসে সেই যমীনে, যেখানে মানুষকে প্রতিষ্ঠিত করা হয়েছে। এখান থেকে সেখানে পৌঁছানোর আগে ইন্না কুন্না যালিমীন কথাটি এখনো বলা যায় শান্ত সময়ে, সঙ্গে মাফ আর রহমতের আবেদন জুড়ে দিয়ে, যেমন ৭:২৩ আয়াতে। এভাবে বললে তা শেষ আর্তনাদ থাকে না। হয়ে যায় ফিরে আসার শুরু।"
+          }
+        ]
+      }
+    ]
+  },
   "7:8": {
     "sections": [
       {
