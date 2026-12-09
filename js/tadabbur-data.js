@@ -45077,6 +45077,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When relief follows hardship, credit it to Allah and meet His signs with thanks, not mockery. Every plan is being written, and His is swifter.",
     "lessonBn": "কষ্টের পর স্বস্তি এলে তার কৃতিত্ব আল্লাহকে দিন, আর ঠাট্টা নয়, শুকরিয়া নিয়ে তাঁর নিদর্শনের মুখোমুখি হোন। প্রতিটি কৌশল লেখা হচ্ছে, আর তাঁর কৌশল আরও দ্রুত।"
+  },
+  "10:66": {
+    "reflectionEn": "The verse opens with a call to attention: whoever is in the heavens and whoever is on the earth belongs to Allah. Angels, people, jinn, everyone who might ever be called on for help, is already His, owned and directed. Then the turn: those who call on partners besides Him, what are they following? Nothing but a guess, and beyond the guess, words made up without knowledge. The argument is short. Worship is owed to the Owner, not to the owned. I carve no idols, yet I lean on people, on money, on my own plans, as if they could hold me up by themselves. Each of them belongs to Allah. When I hope in them, do I know, or am I only guessing?",
+    "reflectionBn": "আয়াতটি শুরু হয় সতর্ক করার ডাক দিয়ে: আসমানে যে আছে, যমীনে যে আছে, সবাই আল্লাহর। ফেরেশতা, মানুষ, জিন, বিপদে যাকেই কেউ ডাকতে পারে, সে আগে থেকেই তাঁর মালিকানায়, তাঁরই পরিচালনায়। তারপর মোড় ঘোরে: যারা আল্লাহকে ছেড়ে শরীকদের ডাকে, তারা আসলে কিসের পেছনে চলছে? আন্দাজ ছাড়া কিছুই না। আর আন্দাজের পরে আছে না জেনে বানানো কথা। যুক্তিটা ছোট। ইবাদত পাওনা মালিকের, মালিকানাধীন কারও নয়। আমি মূর্তি গড়ি না, তবু মানুষের উপর, টাকার উপর, নিজের পরিকল্পনার উপর এমনভাবে ভর দিই, যেন ওরা নিজের জোরেই আমাকে ধরে রাখতে পারে। অথচ ওদের প্রত্যেকেই আল্লাহর। ওদের কাছে আশা করার সময় আমি কি জেনে করি, নাকি শুধু আন্দাজে?",
+    "pointsEn": [
+      "Who or what do I turn to first when I am afraid, and does it own anything that Allah did not give it?",
+      "Which of my hopes rests on knowledge, and which rests on a guess I have never examined?",
+      "When I say something about Allah, His will or His religion, could I show where I learned it?",
+      "Whose approval do I chase or fear as though my harm and benefit sat in their hands?",
+      "What in my life do I treat as mine alone, when it belongs, together with me, to Allah?"
+    ],
+    "pointsBn": [
+      "ভয় পেলে আমি প্রথমে কার কাছে বা কিসের কাছে ছুটে যাই? আল্লাহ যা দেননি, এমন কিছুর মালিক কি সে আদৌ?",
+      "আমার কোন আশাগুলো জ্ঞানের উপর দাঁড়িয়ে, আর কোনগুলো এমন আন্দাজের উপর, যা কখনো যাচাই করে দেখিনি?",
+      "আল্লাহ, তাঁর ইচ্ছা বা তাঁর দ্বীন নিয়ে কিছু বললে আমি কি দেখাতে পারব, কথাটা কোথা থেকে শিখেছি?",
+      "কার সন্তুষ্টির পেছনে আমি এমনভাবে ছুটি বা কাকে এমনভাবে ভয় পাই, যেন আমার লাভ-ক্ষতি তার হাতে?",
+      "জীবনের কোন জিনিসকে আমি শুধু নিজের বলে ধরে রাখি, অথচ আমার সঙ্গে সেটাও আল্লাহরই?"
+    ],
+    "lessonEn": "Everyone you might lean on already belongs to Allah. Give your worship and your hope to the Owner, not the owned, and never build your faith on a guess.",
+    "lessonBn": "যার উপরই ভর দিতে চান, সে আগে থেকেই আল্লাহর। ইবাদত আর আশা দিন মালিককে, মালিকানাধীন কাউকে নয়, আর ঈমানকে কখনো আন্দাজের উপর দাঁড় করাবেন না।"
   }
 };
 

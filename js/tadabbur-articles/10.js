@@ -4403,6 +4403,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Honour, Before the Night",
+          "bn": "সম্মানের পরে, রাতের আগে"
+        },
+        "p": [
+          {
+            "en": "This verse sits inside a short run addressed to the Prophet ﷺ. Just before it, 10:65 tells him that honour belongs to Allah entirely; just after it, 10:67 turns to the night made for rest and the day made for seeing. Our verse stands between the two and carries the argument: whoever is in the heavens and whoever is on the earth belongs to Allah, and those who invoke partners besides Him follow nothing but assumption, and do nothing but guess.",
+            "bn": "আয়াতটি নবী ﷺ-কে সম্বোধন করা ছোট একটি অংশের ভেতরে। ঠিক আগে ১০:৬৫ তাঁকে জানায়, সব সম্মান পুরোপুরি আল্লাহর। ঠিক পরে ১০:৬৭ নিয়ে যায় রাতের দিকে, যা বিশ্রামের জন্য, আর দিনের দিকে, যা দেখার জন্য। এ দুটির মাঝখানে দাঁড়িয়ে আমাদের আয়াত মূল যুক্তিটা বহন করে। আসমানে যে আছে আর যমীনে যে আছে, সবাই আল্লাহর। আর যারা তাঁকে ছেড়ে শরীকদের ডাকে, তারা আন্দাজ ছাড়া কিছুর পেছনে চলে না, অনুমানে কথা বলা ছাড়া কিছু করে না।"
+          },
+          {
+            "en": "It opens with ala, which the English translation renders unquestionably and the Bengali as know well: a word that asks the listener to stop and attend. The same word opens 10:62 on the allies of Allah, so the passage calls for attention twice within a few verses. Ibn Kathir, in the abridged English, reads 10:65 to 10:67 as a single movement: consolation for the Messenger, then the dominion of the heavens and the earth, then the signs of night and day.",
+            "bn": "শুরু হয় আলা শব্দে। ইংরেজি অনুবাদে তা unquestionably, বাংলায় জেনে রেখ। শব্দটি শ্রোতাকে থেমে মন দিতে বলে। আল্লাহর বন্ধুদের কথা বলা ১০:৬২ আয়াতও এই শব্দেই শুরু, ফলে কয়েক আয়াতের ব্যবধানে দুবার মনোযোগের ডাক আসে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ১০:৬৫ থেকে ১০:৬৭ পর্যন্ত এক ধারায় পড়ে। প্রথমে রাসূলকে সান্ত্বনা, তারপর আসমান ও যমীনের রাজত্ব, তারপর রাত আর দিনের নিদর্শন।"
+          },
+          {
+            "en": "None of the commentaries consulted reports an occasion of revelation for this verse, and none attaches a hadith to it. The narrations that Ma'arif al-Qur'an gives in its grouped section concern the good news of 10:64, not this verse, so they are left there. What we have is the verse's wording, its placement between honour and the night, and what six Arabic commentaries say about its clauses. That is enough to follow its argument step by step.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের শানে নুযূল বর্ণনা করে না, কোনোটিই এর সঙ্গে কোনো হাদীস জোড়ে না। মাআরিফুল কুরআন তার একত্র করা অংশে যেসব বর্ণনা আনে, সেগুলো ১০:৬৪ আয়াতের সুসংবাদ নিয়ে, এ আয়াত নিয়ে নয়। তাই সেগুলো সেখানেই থাক। আমাদের হাতে আছে আয়াতের শব্দ, সম্মান আর রাতের মাঝখানে তার জায়গা, আর এর বাক্যাংশগুলো নিয়ে ছয়টি আরবি তাফসীরের ব্যাখ্যা। ধাপে ধাপে এর যুক্তি অনুসরণ করতে এটুকুই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels, Jinn and People Alike",
+          "bn": "ফেরেশতা, জিন, মানুষ সবাই"
+        },
+        "p": [
+          {
+            "en": "Ala inna li-llahi man fi s-samawati wa man fi l-ard: unquestionably, to Allah belongs whoever is in the heavens and whoever is on the earth. At-Tabari paraphrases it as addressed to the Prophet ﷺ: to Allah belongs everyone in the heavens and everyone on the earth, mulkan wa 'abidan, as His possession and as His servants, and there is no owner of any of that besides Him. The claim is about ownership before it is about anything else.",
+            "bn": "আলা ইন্না লিল্লাহি মান ফিস সামাওয়াতি ওয়া মান ফিল আরদ: জেনে রেখ, আসমানে যে আছে আর যমীনে যে আছে, সবাই আল্লাহর। তাবারী কথাটা নবী ﷺ-কে সম্বোধন হিসেবে খুলে বলেন। আসমানের প্রত্যেকে আর যমীনের প্রত্যেকে আল্লাহর, মুলকান ওয়া আবীদান, তাঁর মালিকানায় আর তাঁর বান্দা হিসেবে। এর কোনো কিছুর মালিক তিনি ছাড়া আর কেউ নেই। আয়াতের দাবি সবার আগে মালিকানা নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi draws out what that ownership means in practice: He judges among them as He wills, and does with them what He pleases. As-Sa'di gathers three grounds for it, khalqan wa mulkan wa 'abidan, by creation, by ownership and as servants, and adds that He disposes of them by whatever of His rulings He wills. In each reading the heavens and the earth are not merely places Allah made; their inhabitants are under His hand.",
+            "bn": "এ মালিকানার বাস্তব অর্থ কুরতুবী খুলে দেন: তিনি তাদের মধ্যে যেমন চান তেমন ফয়সালা করেন, তাদের নিয়ে যা চান তা-ই করেন। সা'দী এর তিনটি ভিত্তি একসঙ্গে আনেন, খালকান ওয়া মুলকান ওয়া আবীদান: সৃষ্টি হিসেবে, মালিকানা হিসেবে, বান্দা হিসেবে। সঙ্গে যোগ করেন, তিনি তাঁর বিধান থেকে যা চান তা দিয়ে তাদের পরিচালনা করেন। প্রতিটি ব্যাখ্যায় আসমান আর যমীন শুধু আল্লাহর বানানো জায়গা নয়। সেখানে যারা থাকে, তারাও তাঁর হাতের মুঠোয়।"
+          },
+          {
+            "en": "The verse says man, whoever, the word used for beings who have reason, and al-Muyassar names who is meant: the angels, humankind, the jinn and others besides. The list closes a door before the next clause opens it. Whatever angel or human anyone might call upon is already counted among those who belong to Allah. A being that is itself owned and directed cannot stand beside its Owner as a partner, however high its rank.",
+            "bn": "আয়াতে শব্দটা মান, অর্থাৎ যে বা যারা। বুদ্ধিসম্পন্ন সত্তার বেলায় এ শব্দ ব্যবহার হয়। মুয়াসসার জানিয়ে দেয় কারা উদ্দেশ্য: ফেরেশতা, মানুষ, জিন, আর আরও যারা আছে। পরের বাক্যাংশ যে দরজা খুলবে, এ তালিকা তার আগেই সেটা বন্ধ করে দেয়। কেউ যে ফেরেশতা বা মানুষকেই ডাকুক, সে আগে থেকেই আল্লাহর মালিকানাধীনদের তালিকায়। যে নিজেই মালিকানাধীন আর পরিচালিত, তার মর্যাদা যত উঁচুই হোক, সে মালিকের পাশে শরীক হয়ে দাঁড়াতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worship Belongs to the Owner",
+          "bn": "ইবাদত মালিকেরই পাওনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari turns the claim into an argument at once. How, he asks, can the idols and statues these idolaters worship be gods to be worshipped, when they are Allah's property? Worship is for the owner, not the owned, and for the Lord, ar-rabb, not for al-marbub, whoever is under His lordship. The whole verse rests on that sentence. If everything in the heavens and the earth is owned, nothing in them can be owed worship.",
+            "bn": "তাবারী দাবিটাকে সঙ্গে সঙ্গে যুক্তিতে রূপ দেন। তিনি প্রশ্ন করেন, এই মুশরিকরা যেসব মূর্তি আর প্রতিমার পূজা করে, সেগুলো তো আল্লাহর সম্পত্তি। তাহলে সেগুলো উপাস্য ইলাহ হয় কী করে? ইবাদত মালিকের জন্য, মালিকানাধীনের জন্য নয়। রবের জন্য, যার উপর রবের কর্তৃত্ব, সেই মারবূবের জন্য নয়। পুরো আয়াত এই এক কথার উপর দাঁড়িয়ে। আসমান আর যমীনে যা আছে সবই যদি মালিকানাধীন হয়, তবে সেখানকার কেউ ইবাদতের হকদার হতে পারে না।"
+          },
+          {
+            "en": "Ibn Kathir puts the same point from the side of the idols. Allah informs us that the dominion of the heavens and the earth is His, while the idolaters worship idols that own nothing, neither harm nor benefit, and they have no proof for worshipping them. Ownership is the test he applies. He who owns everything is set beside things that own nothing at all, not even the power to hurt or help the person kneeling to them.",
+            "bn": "ইবন কাসীর একই কথা বলেন মূর্তির দিক থেকে। আল্লাহ জানাচ্ছেন, আসমান ও যমীনের রাজত্ব তাঁর। অথচ মুশরিকরা এমন মূর্তির পূজা করে, যারা কিছুরই মালিক নয়, ক্ষতিরও না, উপকারেরও না। আর সেগুলোর পূজার পক্ষে তাদের কাছে কোনো প্রমাণও নেই। তিনিও মালিকানাকেই মাপকাঠি বানান। যিনি সবকিছুর মালিক, তাঁর পাশে রাখা হয়েছে এমন জিনিস, যারা কোনো কিছুরই মালিক নয়। যে তাদের সামনে মাথা নোয়ায়, তার ক্ষতি বা উপকার করার ক্ষমতাও তাদের নেই।"
+          },
+          {
+            "en": "As-Sa'di draws the conclusion in a chain of three words. All of them are mamalik li-llah, owned by Allah; musakhkharun, made to serve; mudabbarun, directed by another. Therefore they deserve nothing at all of worship, and they are not partners of Allah in any respect whatsoever. Then he adds, li-hadha qala: that is why the verse goes on to speak of those who call on partners. In his reading, the second half of the verse follows from the first.",
+            "bn": "সা'দী সিদ্ধান্তটা টানেন তিনটি শব্দের এক শিকলে। এরা সবাই আল্লাহর মামালীক, তাঁর মালিকানাধীন। মুসাখখারূন, কাজে নিয়োজিত। মুদাব্বারূন, অন্যের পরিচালনায় চালিত। তাই ইবাদতের কিছুই তাদের প্রাপ্য নয়, আর কোনো দিক থেকেই তারা আল্লাহর শরীক নয়। তারপর তিনি বলেন, লিহাযা কালা: এ কারণেই আয়াত এরপর শরীক ডাকা লোকদের কথা বলে। তাঁর পাঠে আয়াতের দ্বিতীয় অর্ধেক প্রথম অর্ধেক থেকেই বেরিয়ে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Negation or a Scornful Question",
+          "bn": "নাকচ, নাকি ভর্ৎসনার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa ma yattabi'u lladhina yad'una min duni llahi shuraka': the small word ma can be read two ways, and the commentators record both. On the first, ma asks a question: what is it that those who call on partners besides Allah are following? At-Tabari paraphrases it with ayyu shay'in, what thing: what does he follow who says that Allah has partners in His authority and dominion, saying it falsely, when Allah alone owns everything in heaven or on earth?",
+            "bn": "ওয়া মা ইয়াত্তাবিউল্লাযীনা ইয়াদঊনা মিন দূনিল্লাহি শুরাকা: ছোট্ট শব্দ মা দুই ভাবে পড়া যায়, আর তাফসীরকারেরা দুটোই লিখে রেখেছেন। প্রথম পাঠে মা প্রশ্নবোধক: যারা আল্লাহকে ছেড়ে শরীকদের ডাকে, তারা আসলে কিসের পেছনে চলছে? তাবারী আয়্যু শাইয়িন, কোন জিনিস, দিয়ে তা খুলে বলেন। যে মিথ্যা দাবি করে যে আল্লাহর রাজত্ব আর কর্তৃত্বে শরীক আছে, সে কিসের অনুসরণ করে? অথচ আসমানে হোক বা যমীনে, সবকিছুর একক মালিক আল্লাহ।"
+          },
+          {
+            "en": "Al-Baghawi gives the question reading first and names it as such, and al-Muyassar paraphrases the clause the same way. Al-Qurtubi leads with the other reading: ma is a negation, so they do not truly follow partners at all; they only suppose these will intercede or benefit. Al-Baghawi records that view second, introduced with qila, it is said: they do not follow them in reality, because they worship them supposing them partners who will intercede for them, and it is not as they suppose.",
+            "bn": "বাগাভী প্রশ্নের পাঠটি আগে আনেন এবং একে প্রশ্নই বলেন। মুয়াসসারও বাক্যাংশটি একইভাবে ব্যাখ্যা করে। কুরতুবী শুরু করেন অন্য পাঠ দিয়ে: মা এখানে নাকচবোধক। অর্থাৎ তারা আসলে শরীকদের অনুসরণই করে না, শুধু ধারণা করে যে এরা সুপারিশ করবে বা উপকার দেবে। বাগাভী এই মত দ্বিতীয়তে আনেন কীলা, বলা হয়, দিয়ে: বাস্তবে তারা এদের অনুসরণ করে না। তারা এদের পূজা করে এই ধারণায় যে এরা শরীক, এরা সুপারিশ করবে। অথচ ব্যাপারটা তাদের ধারণামতো নয়।"
+          },
+          {
+            "en": "Al-Qurtubi in turn records the question reading with qila, and says what it is for: taqbihan li-fi'lihim, to show their act as ugly. He then notes that the answer follows, in yattabi'una illa z-zann. The two translations used here divide in the same way: the English renders a negation, the Bengali asks a question, what are they following. The commentators keep both readings without ruling between them, and on either reading there is nothing real at the end of the path.",
+            "bn": "কুরতুবীও প্রশ্নের পাঠটি কীলা দিয়ে লিখে রাখেন এবং এর উদ্দেশ্যও বলেন: তাকবীহান লিফিলিহিম, তাদের কাজকে কদর্য হিসেবে দেখানো। তারপর বলেন, জবাব আসছে পরের কথায়: ইন ইয়াত্তাবিঊনা ইল্লায যান্ন। এখানে ব্যবহৃত দুটি অনুবাদও একইভাবে ভাগ হয়েছে। ইংরেজি অনুবাদ নাকচ করে, আর বাংলা অনুবাদ জিজ্ঞেস করে, তারা কিসের অনুসরণ করে? তাফসীরকারেরা কোনো পাঠকে রায় দিয়ে বাদ দেননি, দুটোই রেখেছেন। যে পাঠই ধরা হোক, পথের শেষে বাস্তব কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Supposition Was",
+          "bn": "ধারণাটা আসলে কী ছিল"
+        },
+        "p": [
+          {
+            "en": "In yattabi'una illa z-zann: they follow nothing but zann. At-Tabari explains that in this saying and this claim of theirs they follow only zann, and he glosses the word as doubt, not certainty, ash-shakk la l-yaqin. Al-Muyassar uses the same word: they follow nothing but doubt. The commentators also say what the doubt was about. Al-Qurtubi: they suppose the partners will intercede or benefit. Al-Baghawi: they suppose these bring them near to Allah the Exalted.",
+            "bn": "ইন ইয়াত্তাবিঊনা ইল্লায যান্ন: তারা যান্ন ছাড়া কিছুর অনুসরণ করে না। তাবারী ব্যাখ্যা করেন, তাদের এই কথা আর এই দাবিতে তারা কেবল যান্নের পেছনে চলে। শব্দটার অর্থ তিনি দেন সন্দেহ, নিশ্চিত জ্ঞান নয়: আশ-শাক্কু লাল ইয়াকীন। মুয়াসসারও একই শব্দ নেয়, তারা সন্দেহ ছাড়া কিছুর অনুসরণ করে না। সন্দেহটা কী নিয়ে, তাফসীরকারেরা তাও বলেন। কুরতুবীর মতে, তারা ধারণা করে শরীকেরা সুপারিশ করবে বা উপকার দেবে। বাগাভীর মতে, তারা ধারণা করে এরা তাদের মহান আল্লাহর কাছাকাছি পৌঁছে দেবে।"
+          },
+          {
+            "en": "As-Sa'di describes the zann as the kind that avails nothing against the truth, wording that this surah uses at 10:36, where supposition and truth are set against each other directly. Here the order is different. The verse first shows who owns whom, and only then names what is left to those who call on partners. Once everyone in the heavens and the earth is shown to be Allah's, the hope of intercession from any of them has nothing under it but a guess.",
+            "bn": "সা'দী এই যান্নের বর্ণনা দেন এমন ধারণা বলে, যা সত্যের বিপরীতে কোনো কাজে আসে না। এ সূরা এই শব্দগুলো ব্যবহার করেছে ১০:৩৬ আয়াতে, যেখানে ধারণা আর সত্যকে সরাসরি মুখোমুখি দাঁড় করানো হয়েছে। এখানে ক্রমটা আলাদা। আয়াত প্রথমে দেখায় কে কার মালিক, তারপর জানায় শরীক ডাকা লোকদের হাতে কী বাকি থাকে। আসমান আর যমীনের সবাই যখন আল্লাহর বলে প্রমাণিত, তখন তাদের কারও সুপারিশের আশার নিচে আন্দাজ ছাড়া আর কিছু থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guessing That Ends in Falsehood",
+          "bn": "যে আন্দাজ মিথ্যায় গিয়ে ঠেকে"
+        },
+        "p": [
+          {
+            "en": "Wa in hum illa yakhrusun: and they do nothing but yakhrusun. At-Tabari explains that they only speak falsehood, by way of conjecture that produces fabrication, without any knowledge of what they are saying. Al-Qurtubi pairs two verbs, yahdisuna wa yakdhibun, they guess and they lie, and notes that the word has been explained before. Al-Baghawi gives the single gloss yakdhibun, they lie, and al-Muyassar specifies the lie: they lie in what they attribute to Allah.",
+            "bn": "ওয়া ইন হুম ইল্লা ইয়াখরুসূন: আর তারা কেবল ইয়াখরুসূন করে। তাবারী ব্যাখ্যা করেন, তারা শুধু বাতিল কথা বলে, অনুমানের পথে মিথ্যা বানিয়ে, যা বলছে সে বিষয়ে কোনো জ্ঞান ছাড়াই। কুরতুবী দুটি ক্রিয়া পাশাপাশি রাখেন, ইয়াহদিসূনা ওয়া ইয়াকযিবূন: তারা আন্দাজ করে, আর মিথ্যা বলে। তিনি জানান, শব্দটির ব্যাখ্যা আগেই এসেছে। বাগাভী এক শব্দে বলেন ইয়াকযিবূন, তারা মিথ্যা বলে। আর মুয়াসসার মিথ্যাটা চিহ্নিত করে: আল্লাহর প্রতি তারা যা আরোপ করে, তাতেই তারা মিথ্যাবাদী।"
+          },
+          {
+            "en": "Ibn Kathir gathers four words for what they follow: their zunun, suppositions, their takharrus, conjecture, their kadhib, lies, and their ifk, fabrication. As-Sa'di calls it khars of lying, fabrication and buhtan, slander. Read together, the commentators trace a slope. A guess about Allah that is held loosely is zann; the same guess spoken as fact about Him becomes khars, and in their glosses khars is already a lie. The verse places both clauses side by side.",
+            "bn": "তারা কিসের অনুসরণ করে, ইবন কাসীর তার জন্য চারটি শব্দ একসঙ্গে আনেন: যুনূন, অর্থাৎ ধারণা; তাখাররুস, অর্থাৎ অনুমান; কাযিব, অর্থাৎ মিথ্যা; আর ইফক, অর্থাৎ বানোয়াট কথা। সা'দী একে বলেন মিথ্যা, বানোয়াট আর বুহতানের, মানে অপবাদের খারস। একসঙ্গে পড়লে তাফসীরকারদের কথায় একটা ঢাল ধরা পড়ে। আল্লাহ সম্পর্কে আলগাভাবে মনে রাখা আন্দাজ হলো যান্ন। সেই আন্দাজই তাঁর ব্যাপারে নিশ্চিত কথা হিসেবে মুখে এলে তা হয় খারস। আর তাঁদের ব্যাখ্যায় খারস তো মিথ্যারই নাম। আয়াত দুটি বাক্যাংশ পাশাপাশি রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Show One Trait That Earns It",
+          "bn": "যোগ্যতার একটি গুণ দেখাও"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes with a challenge. If they are truthful that these are partners of Allah, let them bring out from their attributes something by which they would deserve the weight of a mote of worship, mithqala dharratin. They will not be able to. Is there one of them who creates anything, or provides, or owns anything at all among created things, or directs the night and the day, which Allah has made a support, qiyam, for people?",
+            "bn": "সা'দী শেষ করেন একটা চ্যালেঞ্জ দিয়ে। এরা আল্লাহর শরীক, এ দাবিতে তারা যদি সত্যবাদী হয়, তবে এদের গুণাবলি থেকে এমন কিছু বের করে দেখাক, যার জোরে এরা অণু পরিমাণ ইবাদতও পাওয়ার যোগ্য হয়, মিসকালা যাররাতিন। তারা তা পারবে না। এদের মধ্যে একজনও কি আছে, যে কিছু সৃষ্টি করে, বা রিযিক দেয়, বা সৃষ্টির কোনো কিছুর মালিক, বা রাত আর দিন পরিচালনা করে? অথচ রাত আর দিনকে আল্লাহ মানুষের জন্য কিয়াম, অর্থাৎ জীবনের অবলম্বন বানিয়েছেন।"
+          },
+          {
+            "en": "His last item reaches into the next verse, 10:67, where the night is made for rest and the day for seeing. This verse describes those who called on partners in the Prophet's ﷺ time and says what the text says about them. It names no living person or community and licenses no verdict, label or hostility against anyone today. Its use for a reader is as a test turned inward: what do I call on, and what does it own?",
+            "bn": "তাঁর শেষ প্রশ্নটি পৌঁছে যায় পরের আয়াতে, ১০:৬৭-এ, যেখানে রাত বিশ্রামের জন্য আর দিন দেখার জন্য। এ আয়াত নবী ﷺ-এর সময়ে যারা শরীকদের ডাকত, তাদের বর্ণনা দেয়, আর তাদের সম্পর্কে পাঠ যা বলে, ততটুকুই বলে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের নাম এতে নেই। কারও বিরুদ্ধে রায়, তকমা বা শত্রুতার অনুমতিও এ আয়াত দেয় না। পাঠকের কাছে এর কাজ নিজের দিকে ফেরানো একটা পরীক্ষা: আমি কাকে ডাকি, আর সে কিসের মালিক?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaning on What Is His",
+          "bn": "যা তাঁর, তার উপর ভর"
+        },
+        "p": [
+          {
+            "en": "The argument reaches further than carved idols. Most of what I lean on is among whoever and whatever belongs to Allah: a patron, a salary, a doctor, my own health and skill. Using them is not what the verse condemns; calling on another besides Allah is. Yet the habit the commentators expose can live quietly in a believer's heart: hoping in the owned as though it owned my harm and benefit, when it owns neither, as Ibn Kathir says of the idols.",
+            "bn": "যুক্তিটা খোদাই করা মূর্তির চেয়ে অনেক দূর যায়। আমি যাদের উপর ভর দিই, তাদের প্রায় সবাই আল্লাহর মালিকানাধীন: কোনো পৃষ্ঠপোষক, বেতন, ডাক্তার, আমার নিজের স্বাস্থ্য আর দক্ষতা। এগুলো কাজে লাগানোকে আয়াত নিন্দা করে না। নিন্দা করে আল্লাহকে ছেড়ে অন্যকে ডাকাকে। তবু তাফসীরকারেরা যে অভ্যাস ধরিয়ে দেন, তা মুমিনের মনেও চুপচাপ বাসা বাঁধতে পারে। মালিকানাধীন কিছুর কাছে এমনভাবে আশা করা, যেন আমার লাভ-ক্ষতি তার হাতে। অথচ ইবন কাসীর মূর্তির বেলায় বলেন, ক্ষতি বা উপকার কোনোটারই মালিক এরা নয়।"
+          },
+          {
+            "en": "The second half of the verse gives a second test. At-Tabari's phrase for those who make up claims about partners is 'an ghayri 'ilm, without knowledge. Before I say that Allah wants this, forbids that, or will surely do something for me, I can ask whether I know it or only suppose it. A supposition shared by many, repeated often, or held with feeling is still a supposition. Turned into speech about Allah, the commentators call it by a harder name.",
+            "bn": "আয়াতের দ্বিতীয় অর্ধেক দ্বিতীয় একটা পরীক্ষা দেয়। শরীকের দাবি যারা বানায়, তাদের বেলায় তাবারীর শব্দ হলো আন গাইরি ইলম, জ্ঞান ছাড়া। আল্লাহ এটা চান, ওটা নিষেধ করেন, বা আমার জন্য অবশ্যই কিছু করবেন, এমন কথা বলার আগে নিজেকে জিজ্ঞেস করা যায়: আমি কি এটা জানি, নাকি শুধু ধারণা করি? ধারণা অনেকে মিলে করলেও, বারবার বললেও, আবেগ দিয়ে আঁকড়ে ধরলেও তা ধারণাই থাকে। সেটা আল্লাহর নামে কথা হয়ে মুখে এলে তাফসীরকারেরা তাকে আরও কঠিন নামে ডাকেন।"
+          },
+          {
+            "en": "So the verse leaves two questions to carry out of it. Before I trust: who owns this person or thing I am trusting, and could it act at all without its Owner? Before I speak about Allah: how do I know? The verse opened with ala, a call to stop and attend. Attending, here, means seeing that every helper I can name belongs to Allah, and that my worship and my hope were always owed to Him alone.",
+            "bn": "তাই আয়াতটি সঙ্গে নিয়ে যাওয়ার মতো দুটি প্রশ্ন রেখে যায়। ভরসা করার আগে: যার উপর ভরসা করছি, সে মানুষ হোক বা বস্তু, তার মালিক কে? মালিক ছাড়া সে কি আদৌ কিছু করতে পারে? আল্লাহ সম্পর্কে কিছু বলার আগে: আমি জানলাম কী করে? আয়াত শুরু হয়েছিল আলা দিয়ে, থেমে মন দেওয়ার ডাক দিয়ে। এখানে মন দেওয়া মানে এটা দেখা যে, যে সাহায্যকারীর নামই আমি নিই, সে আল্লাহর। আর আমার ইবাদত আর আশা সবসময় পাওনা ছিল একমাত্র তাঁরই।"
+          }
+        ]
+      }
+    ]
+  },
   "10:68": {
     "sections": [
       {
