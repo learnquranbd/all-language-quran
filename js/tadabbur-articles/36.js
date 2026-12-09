@@ -4887,6 +4887,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Third Proof for the Doubter",
+          "bn": "সন্দেহকারীর জন্য তৃতীয় প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "The closing page of Ya-Sin answers one question. In 36:78 a man forgets his own creation and asks who will give life to bones once they have crumbled; that scene and who the man was are weighed under 36:77 and 36:78. The next verse, 36:79, gives the answer: He who produced them the first time, who knows every creation. Our verse follows straight on. At-Tabari reads its opening word, alladhi, He who, as continuing that answer: say, He will give them life who produced them the first time, He who made for you fire out of the green tree.",
+            "bn": "সূরা ইয়াসীনের শেষ পাতা আসলে একটা প্রশ্নের জবাব। ৩৬:৭৮ আয়াতে এক লোক নিজের সৃষ্টির কথা ভুলে গিয়ে জানতে চায়, হাড় পচে গলে গেলে কে তাতে আবার প্রাণ দেবে। সেই দৃশ্য আর লোকটি কে ছিল, সে আলোচনা ৩৬:৭৭ ও ৩৬:৭৮ আয়াতের প্রবন্ধে। পরের আয়াত ৩৬:৭৯ জবাব দেয়: যিনি প্রথমবার সেগুলো বানিয়েছেন তিনিই, আর প্রতিটি সৃষ্টি তাঁর জানা। আমাদের আয়াত আসে ঠিক তার পরেই। তাবারী এর প্রথম শব্দ আল্লাযী, অর্থাৎ যিনি, পড়েন সেই জবাবেরই ধারাবাহিকতা হিসেবে: বলো, সেগুলোকে প্রাণ দেবেন তিনিই যিনি প্রথমবার বানিয়েছেন, যিনি তোমাদের জন্য সবুজ গাছ থেকে আগুন বানিয়েছেন।"
+          },
+          {
+            "en": "As-Sa'di introduces the verse with the words thumma dhakara dalilan thalithan: then He mentioned a third proof. Al-Muyassar sees in it evidence of Allah's oneness and the perfection of His power. Those first addressed were people who denied the resurrection. The verse describes what it describes, an argument put to such deniers, and it licenses nothing against any living person or community. Of the verses around it, 36:81 turns to the heavens and the earth and is only pointed to here, and the surah's last word on the matter, Be, and it is, is read under 36:82.",
+            "bn": "সা'দী তাঁর তাফসীরে আয়াতটির আগে লেখেন: সুম্মা যাকারা দালীলান সালিসান, তারপর তিনি তৃতীয় একটি প্রমাণ উল্লেখ করলেন। মুয়াসসারের মতে এতে আছে আল্লাহর একত্ব আর তাঁর পূর্ণ ক্ষমতার প্রমাণ। প্রথম যাদের উদ্দেশে কথাটা বলা হয়েছিল, তারা পুনরুত্থান অস্বীকার করত। আয়াতটি যা বর্ণনা করে কেবল তা-ই বর্ণনা করে, অর্থাৎ এমন অস্বীকারকারীদের সামনে রাখা একটি যুক্তি। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। আশপাশের আয়াতের মধ্যে ৩৬:৮১ আসমান-যমীনের দিকে ফেরে, এখানে শুধু তার দিকে ইশারা করা হলো। আর এ প্রসঙ্গে সূরার শেষ কথা, হও, আর তা হয়ে যায়, তার আলোচনা ৩৬:৮২ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fire That Burns Its Tree",
+          "bn": "যে আগুন নিজের গাছ পোড়ায়"
+        },
+        "p": [
+          {
+            "en": "Alladhi ja'ala lakum min al-shajari al-akhdari naran: He who made for you, out of the green tree, fire. At-Tabari's gloss adds a telling clause. He who brought out for you from the green tree a fire that burns the tree, he writes; nothing He wills is beyond Him, and He is not unable to give life to bones that have crumbled and to restore them as a man made whole, a new creation, as He began them the first time. He then says the people of interpretation held the same, and gives Qatada's words, which come below.",
+            "bn": "আল্লাযী জাআলা লাকুম মিনাশ শাজারিল আখদারি নারা: যিনি তোমাদের জন্য সবুজ গাছ থেকে আগুন বানিয়েছেন। তাবারীর ব্যাখ্যায় ছোট্ট একটা কথা যোগ হয়, আর সেটাই অর্থবহ। তিনি লেখেন, যিনি তোমাদের জন্য সবুজ গাছ থেকে এমন আগুন বের করেছেন যা সেই গাছকেই পুড়িয়ে দেয়। তিনি যা চান, কিছুই তাঁর সাধ্যের বাইরে নয়। পচে যাওয়া হাড়ে প্রাণ দিতে, সেগুলোকে আবার পূর্ণাঙ্গ মানুষ আর নতুন সৃষ্টি বানাতে তিনি অক্ষম নন, যেমন প্রথমবার শুরু করেছিলেন। তারপর তিনি জানান, তাফসীরকারেরাও একই কথা বলেছেন, আর কাতাদার উক্তি আনেন, যা নিচে আসছে।"
+          },
+          {
+            "en": "The fire, in other words, comes out of the very wood it then consumes. Al-Muyassar sharpens the contrast with his own additions: from the green, moist tree, a burning fire. The second half of the verse, fa-idha antum minhu tuqidun, turns to the listener's own hands. At-Tabari glosses it as: then from this tree you kindle fire. Al-Baghawi pairs the verb with another: you strike fire and kindle it from that tree. The evidence offered is not a report from far away. It is something those who heard the verse did themselves, whenever they needed a flame.",
+            "bn": "অর্থাৎ যে কাঠ থেকে আগুন বের হয়, সেই কাঠকেই আগুন খেয়ে ফেলে। মুয়াসসার নিজের শব্দ জুড়ে বৈপরীত্যটা আরও ধারালো করে: সবুজ, ভেজা গাছ থেকে পুড়িয়ে দেওয়া আগুন। আয়াতের দ্বিতীয় অংশ, ফাইযা আনতুম মিনহু তূকিদূন, শ্রোতার নিজের হাতের দিকে ফেরে। তাবারীর ব্যাখ্যা: তারপর তোমরা এই গাছ থেকেই আগুন জ্বালাও। বাগাভী ক্রিয়াটির পাশে আরেকটি ক্রিয়া বসান: তোমরা সেই গাছ থেকে আগুন ঠুকে বের করো আর জ্বালাও। প্রমাণটা দূরদেশের কোনো খবর নয়। যারা আয়াতটি শুনেছিল, আগুনের দরকার হলেই তারা নিজেরাই এ কাজ করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Fresh Branch to Firewood",
+          "bn": "তাজা ডাল থেকে শুকনো লাকড়ি"
+        },
+        "p": [
+          {
+            "en": "Which tree is meant? The commentators answer in two ways, and both are reported here. Ibn Kathir leads with the wider reading. He who made fire for you, he explains, is He who began the creation of this tree from water until it became green and fresh, bearing fruit and ripening, then turned it back until it became dry firewood with which fire is lit. So too, he concludes, He does whatever He wills and is able to do what He intends, and nothing prevents Him. On this reading the verse points to trees in general.",
+            "bn": "কোন গাছের কথা বলা হচ্ছে? তাফসীরকারদের জবাব দুই রকম, আর এখানে দুটোই রাখা হলো। ইবন কাসীর শুরু করেন বড় পরিসরের ব্যাখ্যা দিয়ে। যিনি তোমাদের জন্য আগুন বানিয়েছেন, তিনিই এই গাছকে পানি থেকে সৃষ্টি করা শুরু করেছিলেন। গাছটা সবুজ-সতেজ হলো, ফল ধরল, ফল পাকল। তারপর তিনি তাকে আবার ফিরিয়ে নিলেন, শেষে তা হয়ে গেল শুকনো লাকড়ি, যা দিয়ে আগুন জ্বালানো হয়। তাঁর উপসংহার: ঠিক তেমনই তিনি যা চান তা-ই করেন, যা ইচ্ছা করেন তা করতে সক্ষম, কিছুই তাঁকে আটকাতে পারে না। এই পাঠে আয়াতটি সাধারণভাবে সব গাছের দিকেই ইশারা করে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an allows this wider reading as well. Looking at what finally becomes of trees, it says, every green tree flourishes at first and later, once dried, becomes a source of fuel and fire; seen from that angle, every tree can be meant. It sets beside our verse the question of Surah al-Waqi'a: have you considered the fire you kindle? Was it you who produced its tree, or are We the producers? (56:71 and 56:72). Those verses, and the trees named under them, are read under 56:71 and 56:73.",
+            "bn": "মাআরিফুল কুরআনও এই বড় পরিসরের পাঠকে জায়গা দেয়। সেখানে বলা হয়েছে, গাছের শেষ পরিণতির দিকে তাকালে দেখা যায়, প্রতিটি সবুজ গাছ প্রথমে সতেজ হয়ে বেড়ে ওঠে, পরে শুকিয়ে জ্বালানি আর আগুনের উৎস হয়। সেদিক থেকে দেখলে যেকোনো গাছই উদ্দেশ্য হতে পারে। আমাদের আয়াতের পাশে মাআরিফ রাখে সূরা ওয়াকিআর প্রশ্ন: তোমরা যে আগুন জ্বালাও, ভেবে দেখেছ কি? তার গাছ কি তোমরা বানিয়েছ, নাকি আমিই বানিয়েছি? (৫৬:৭১ ও ৫৬:৭২)। ওই আয়াতগুলো আর সেখানে যে গাছগুলোর নাম আসে, সে আলোচনা ৫৬:৭১ ও ৫৬:৭৩ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sticks Dripping Water",
+          "bn": "পানি ঝরা দুটি ডাল"
+        },
+        "p": [
+          {
+            "en": "The narrower reading names two trees. Al-Baghawi gives it from Ibn 'Abbas (RA): they are two trees, one called al-markh and the other al-'afar. Whoever wanted fire cut two branches from them like tooth-sticks, green and dripping with water, and rubbed the markh on the 'afar, and fire came out of them by Allah's leave. Ibn Kathir gives the same report under the words it was said, noting it is reported from Ibn 'Abbas: the trees grow in the Hijaz, and a man with no fire-steel on him took two green sticks, struck one on the other, and fire was born between them, just as from a fire-steel.",
+            "bn": "সংকীর্ণ পাঠে দুটি নির্দিষ্ট গাছের নাম আসে। বাগাভী এটি এনেছেন ইবন আব্বাস (রাঃ) থেকে: গাছ দুটি, একটির নাম মারখ, অন্যটির আফার। কারও আগুনের দরকার হলে সে এ গাছ দুটি থেকে মিসওয়াকের মতো দুটি ডাল কেটে নিত। ডালগুলো সবুজ, তা থেকে পানি ঝরছে। মারখকে আফারের উপর ঘষলে আল্লাহর হুকুমে তা থেকে আগুন বেরিয়ে আসত। ইবন কাসীরও একই বর্ণনা আনেন 'বলা হয়েছে' বলে, আর জানান যে এটি ইবন আব্বাস থেকে বর্ণিত। তাঁর ভাষায় গাছগুলো হিজাযে জন্মায়। আগুন ঠোকার চকমকি সঙ্গে না থাকলে লোকে দুটি সবুজ কাঠি নিয়ে একটা দিয়ে আরেকটায় ঠুকত, আর দুটির মাঝখান থেকে আগুন জন্ম নিত, ঠিক চকমকির মতোই।"
+          },
+          {
+            "en": "Al-Qurtubi takes the verse to mean what is in the markh and the 'afar, which he calls the fire-sticks of the Arabs, and he adds the detail of how they were paired. The 'afar is the zand, the upper stick, and the markh the zanda, the lower; two branches like tooth-sticks, dripping water, were rubbed against each other and fire came out of them. These are the commentators' accounts of how fire was struck in their world, not words of the verse, and the article reports them as such.",
+            "bn": "কুরতুবীর মতে আয়াতের উদ্দেশ্য মারখ আর আফারের ভেতরে থাকা আগুন। এ দুটিকে তিনি বলেন আরবদের আগুন জ্বালানোর কাঠি, আর কোনটা কোথায় বসে তাও জানান। আফার হলো যান্দ, উপরের কাঠি; মারখ হলো যান্দা, নিচেরটি। মিসওয়াকের মতো দুটি ডাল নেওয়া হতো, তা থেকে পানি ঝরত। একটিকে অন্যটির সঙ্গে ঘষা হতো, আর তা থেকে আগুন বেরোত। এগুলো তাফসীরকারদের নিজেদের জগতে আগুন জ্বালানোর বিবরণ, আয়াতের শব্দ নয়। প্রবন্ধও এগুলোকে সেভাবেই তুলে ধরছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an leans to this narrower reading, and gives its reason from the wording: since the verse describes the tree as akhdar, green, the trees meant seem to be those particular ones that yielded fire though green and full of moisture. So Ibn Kathir leads with trees in general and records the markh and 'afar as something said; al-Baghawi and al-Qurtubi name the two trees; Ma'arif allows both and inclines to the second. The difference is kept here as a difference.",
+            "bn": "মাআরিফুল কুরআন এই সংকীর্ণ পাঠের দিকে ঝোঁকে, আর কারণটা নেয় আয়াতের শব্দ থেকে। আয়াতে গাছকে বলা হয়েছে আখদার, সবুজ। তাই মনে হয়, এখানে সেই বিশেষ গাছগুলোই উদ্দেশ্য, যেগুলো সবুজ আর রসে ভরা থাকা সত্ত্বেও আগুন দিত। সব মিলিয়ে দাঁড়ায় এই: ইবন কাসীর শুরু করেন সাধারণভাবে সব গাছ দিয়ে, মারখ-আফারের কথা আনেন 'বলা হয়েছে' হিসেবে। বাগাভী আর কুরতুবী দুটি গাছের নাম নেন। মাআরিফ দুটো পাঠকেই জায়গা দেয়, তবে ঝোঁকে দ্বিতীয়টির দিকে। মতভেদটা এখানে মতভেদ হিসেবেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Every Tree a Fire",
+          "bn": "প্রতিটি গাছেই আগুন"
+        },
+        "p": [
+          {
+            "en": "The commentators also record a saying about these trees, each framing it a little differently. Ibn Kathir calls it a proverb, al-Baghawi says the Arabs say it, and al-Qurtubi gives it as their saying: fi kulli shajarin nar, wa-stamjada al-markhu wa-l-'afar. In every tree there is fire, and the markh and the 'afar have taken the most of it. Its point is the narrower reading's point: these two trees were known for the fire in them. It reports how people spoke, not what the verse says, and 56:73 has already met it in al-Qurtubi.",
+            "bn": "এই গাছগুলো নিয়ে তাফসীরকারেরা একটি প্রবাদও উল্লেখ করেন, প্রত্যেকে একটু ভিন্নভাবে। ইবন কাসীর একে বলেন প্রবাদ, বাগাভী বলেন আরবরা এমন বলে, আর কুরতুবী আনেন তাদের মুখের কথা হিসেবে: ফী কুল্লি শাজারিন নার, ওয়াসতামজাদাল মারখু ওয়াল আফার। প্রতিটি গাছে আগুন আছে, তবে মারখ আর আফার তার বেশিটা নিয়ে নিয়েছে। কথাটার মর্ম সংকীর্ণ পাঠেরই মর্ম: এ দুটি গাছ পরিচিত ছিল ভেতরের আগুনের জন্য। এটি মানুষের মুখের কথা, আয়াতের বক্তব্য নয়। ৫৬:৭৩ আয়াতের প্রবন্ধে কুরতুবীর সূত্রে এর দেখা আগেই মিলেছে।"
+          },
+          {
+            "en": "A second line follows in two of the commentaries, and here they part on a single word. Al-Baghawi writes that the sages said: in every tree there is fire except al-'unnab, the jujube. The Arabic of Ibn Kathir, at the same point, reads: in every tree there is fire except al-ghab. The abridged English of Ibn Kathir leaves both the proverb and this line out. The two exceptions are not merged here or decided between; each is reported as its own commentary gives it, and neither is a claim about trees made in the article's own voice.",
+            "bn": "এরপর দুটি তাফসীরে আরেকটি বাক্য আসে, আর সেখানে মাত্র একটি শব্দে তারা আলাদা হয়ে যায়। বাগাভী লেখেন, প্রাজ্ঞজনেরা বলেছেন: উন্নাব ছাড়া প্রতিটি গাছে আগুন আছে। উন্নাব হলো এক জাতের বরই। একই জায়গায় ইবন কাসীরের আরবি পাঠে আছে: আরবি শব্দ আল-গাব যা বোঝায়, তা ছাড়া প্রতিটি গাছে আগুন আছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে প্রবাদটিও নেই, এ বাক্যটিও নেই। ব্যতিক্রম দুটিকে এখানে এক করা হয়নি, কোনোটিকে বেছেও নেওয়া হয়নি। যে তাফসীরে যেমন আছে, তেমনই তুলে দেওয়া হলো। গাছ নিয়ে এর কোনোটিই প্রবন্ধের নিজের দাবি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Opposite Drawn From Opposite",
+          "bn": "বিপরীত থেকে বিপরীত"
+        },
+        "p": [
+          {
+            "en": "Why should fire from green wood answer a question about crumbled bones? As-Sa'di states the argument in one sentence. If He brought the dry fire out of the green tree, which is at the very extreme of moisture, for all their opposition and the sharpness of their difference, then His bringing the dead out of their graves is like that. Al-Muyassar names the principle: it is He who is able to bring out the opposite from the opposite, and among that is bringing the dead out of their graves alive.",
+            "bn": "সবুজ কাঠের আগুন কেন পচা হাড়ের প্রশ্নের জবাব হবে? সা'দী যুক্তিটা একটি বাক্যেই বলে দেন। সবুজ গাছে আর্দ্রতা একেবারে চরমে, আর আগুন শুকনো। দুটো একে অন্যের বিপরীত, তফাতও প্রবল। তবু তিনি যখন সবুজ গাছ থেকে শুকনো আগুন বের করেন, তখন কবর থেকে মৃতদের বের করে আনাও তেমনই। মুয়াসসার মূল নীতিটার নাম দেয়: তিনিই বিপরীত থেকে বিপরীত বের করতে সক্ষম, আর কবর থেকে মৃতদের জীবিত করে বের করা তারই অন্তর্ভুক্ত।"
+          },
+          {
+            "en": "Al-Qurtubi opens on the same thought. Allah drew attention to His oneness, he writes, and pointed to the perfection of His power to revive the dead through what they could watch: the burning, dry thing brought out of the damp, moist stick. Later he uses the same words as al-Muyassar, opposite from opposite. Qatada, in a report at-Tabari gives with its chain through Bishr, Yazid and Sa'id, and Ibn Kathir repeats, puts the inference in a sentence: He who brought this fire out of this tree is able to raise him.",
+            "bn": "কুরতুবীও শুরু করেন একই ভাবনা দিয়ে। তিনি লেখেন, আল্লাহ এখানে নিজের একত্বের দিকে মনোযোগ টেনেছেন, আর মৃতকে জীবিত করার পূর্ণ ক্ষমতার প্রমাণ দিয়েছেন এমন জিনিস দিয়ে যা তারা চোখের সামনে দেখে: ভেজা, রসালো ডাল থেকে বেরিয়ে আসা জ্বলন্ত, শুকনো আগুন। পরে তিনি মুয়াসসারের মতো একই শব্দ ব্যবহার করেন: বিপরীত থেকে বিপরীত। কাতাদার একটি উক্তি তাবারী এনেছেন বিশর, ইয়াযীদ ও সাঈদের সনদে, ইবন কাসীরও তা উদ্ধৃত করেছেন। তাতে সিদ্ধান্তটা এক বাক্যে বলা: যিনি এই গাছ থেকে এই আগুন বের করেছেন, তিনি তাকে আবার উঠাতে সক্ষম।"
+          },
+          {
+            "en": "Al-Qurtubi also gives, with no chain and no named narrator, an account of what prompted the verse: a disbeliever's argument drawn from the natures of the sperm-drop and of bone, which, on his account, the verse came down to answer. No other commentary read here carries this report. It is not established, and nothing in this article rests on it or adopts its terms. The evidence the verse itself names is plainer: fire from the green tree, kindled by the listeners themselves.",
+            "bn": "কুরতুবী আরেকটি বিবরণও দেন, কোনো সনদ ছাড়া, কোনো বর্ণনাকারীর নাম ছাড়া। আয়াত নাযিলের প্রেক্ষাপট হিসেবে তিনি আনেন এক কাফিরের যুক্তি, যা শুক্রবিন্দু আর হাড়ের স্বভাব নিয়ে। তাঁর বিবরণে আয়াতটি সেই যুক্তির জবাবেই নাযিল হয়। এখানে পড়া আর কোনো তাফসীরে এই বর্ণনা নেই। এটি প্রতিষ্ঠিত নয়। এ প্রবন্ধের কোনো কথা এর উপর দাঁড়িয়ে নেই, এর পরিভাষাও প্রবন্ধ গ্রহণ করেনি। আয়াত নিজে যে প্রমাণের নাম নেয়, তা আরও সহজ: সবুজ গাছের আগুন, যা শ্রোতারা নিজেরাই জ্বালাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minhu, Not Minha",
+          "bn": "মিনহু, মিনহা নয়"
+        },
+        "p": [
+          {
+            "en": "Two commentators stop on the grammar. At-Tabari notes that the verse says minhu, from it, with a masculine pronoun referring to al-shajar, and not minha, though shajar is the plural of shajara, a single tree. The reason he gives is that the word follows the way of thamar, fruit, and hasa, pebbles. Minha, he adds, would also have been correct, because the Arabs make words of this kind masculine and feminine alike. The point is small, but it shows how closely the commentators weighed the wording.",
+            "bn": "দুজন তাফসীরকার ব্যাকরণের প্রশ্নে থামেন। তাবারী লক্ষ করেন, আয়াতে বলা হয়েছে মিনহু, অর্থাৎ তা থেকে। সর্বনামটি পুংলিঙ্গ, আর তা ফেরে আশ-শাজারের দিকে। মিনহা বলা হয়নি, যদিও শাজার হলো শাজারা, মানে একটি গাছের বহুবচন। তাঁর ব্যাখ্যা: শব্দটি চলে সামার (ফল) আর হাসা (নুড়ি পাথর) শব্দের ধাঁচে। তিনি আরও বলেন, মিনহা বললেও শুদ্ধ হতো, কারণ আরবরা এ ধরনের শব্দকে পুংলিঙ্গ আর স্ত্রীলিঙ্গ দুইভাবেই ব্যবহার করে। বিষয়টি ছোট, তবু এতে বোঝা যায় তাফসীরকারেরা আয়াতের শব্দ কত যত্নে ওজন করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi asks the same question of the adjective. The verse says al-akhdar, masculine, and not al-khadra', though shajar is a plural; that is because the adjective follows the form of the word. Some Arabs, he notes, do say al-shajar al-khadra', and he points to Surah al-Waqi'a, where the tree of zaqqum takes a feminine pronoun: min shajarin min zaqqum, fa-mali'una minha al-butun, eating from a tree of zaqqum and filling the bellies from it (56:52 and 56:53). Neither commentator treats the other form as a mistake.",
+            "bn": "কুরতুবী একই প্রশ্ন তোলেন বিশেষণ নিয়ে। আয়াতে আছে আল-আখদার, পুংলিঙ্গে, আল-খাদরা নয়, যদিও শাজার বহুবচন। কারণ, বিশেষণটি শব্দের বাহ্যিক রূপ অনুসরণ করেছে। তিনি জানান, কিছু আরব আশ-শাজারুল খাদরাও বলে। উদাহরণ দেন সূরা ওয়াকিআ থেকে, যেখানে যাক্কুম গাছের জন্য স্ত্রীলিঙ্গ সর্বনাম এসেছে: মিন শাজারিম মিন যাক্কুম, ফামালিউনা মিনহাল বুতূন, যাক্কুম গাছ থেকে খাবে আর তা দিয়ে পেট ভরাবে (৫৬:৫২ ও ৫৬:৫৩)। দুজনের কেউই অন্য রূপটিকে ভুল বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered at Every Hearth",
+          "bn": "প্রতিটি চুলায় জবাব"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith to it. The narration Ibn Kathir gives in the run of 36:77 to 36:79, of the man who had his body burnt and scattered, is told under 36:78 and is not repeated here. What the commentators leave the reader is an argument drawn from the hearth. At-Tabari: nothing He wills is beyond Him. Ibn Kathir: He does whatever He wills. As-Sa'di and al-Muyassar: fire from its opposite, and so the dead from their graves.",
+            "bn": "এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। ৩৬:৭৭ থেকে ৩৬:৭৯ আয়াতের আলোচনায় ইবন কাসীর যে বর্ণনা আনেন, নিজের দেহ পুড়িয়ে ছাই ছড়িয়ে দিতে বলা সেই লোকটির কথা, তা ৩৬:৭৮ আয়াতের প্রবন্ধে বলা হয়েছে। এখানে তার পুনরাবৃত্তি নেই। তাফসীরকারেরা পাঠকের হাতে তুলে দেন চুলার পাশ থেকে নেওয়া এক যুক্তি। তাবারী: তিনি যা চান, কিছুই তাঁর সাধ্যের বাইরে নয়। ইবন কাসীর: তিনি যা চান তা-ই করেন। সা'দী আর মুয়াসসার: বিপরীত থেকে আগুন, তেমনি কবর থেকে মৃত।"
+          },
+          {
+            "en": "The verse leaves the listener something to do as well as something to believe. Its evidence is not hidden in a distant event; it is the fire people kindle with their own hands. Whenever a flame catches, the listener can remember who placed fire in the green wood, and that He who did so will raise the dead and return them to Himself, as the surah closes in 36:83: and to Him you will be returned. The question asked over crumbled bones is answered at every hearth, and the answer asks for readiness, not argument.",
+            "bn": "আয়াতটি শ্রোতাকে শুধু বিশ্বাসের বিষয় দেয় না, করার মতো কাজও দেয়। এর প্রমাণ দূরের কোনো ঘটনায় লুকানো নয়। মানুষ নিজের হাতে যে আগুন জ্বালায়, প্রমাণ সেটাই। যখনই আগুন ধরে, শ্রোতা মনে করতে পারেন সবুজ কাঠে আগুন কে রেখেছেন। আর যিনি রেখেছেন, তিনিই মৃতদের উঠাবেন, নিজের কাছে ফিরিয়ে নেবেন, যেমন ৩৬:৮৩ আয়াতে সূরাটি শেষ হয়: আর তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে। পচা হাড় নিয়ে তোলা প্রশ্নের জবাব মেলে প্রতিটি চুলায়। আর সেই জবাব তর্ক চায় না, চায় প্রস্তুতি।"
+          }
+        ]
+      }
+    ]
+  },
   "36:82": {
     "sections": [
       {

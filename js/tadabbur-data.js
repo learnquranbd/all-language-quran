@@ -52009,6 +52009,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Seek help, provision and safety from Allah first and above all, and let every other means you use stay a means, never something you hope in instead of Him.",
     "lessonBn": "সাহায্য, রিযিক আর নিরাপত্তা সবার আগে এবং সবচেয়ে বেশি আল্লাহর কাছে চান। অন্য যেসব উপায় কাজে লাগান, সেগুলোকে উপায় হিসেবেই রাখুন, কখনো তাঁর বদলে আশার জায়গা বানাবেন না।"
+  },
+  "36:80": {
+    "reflectionEn": "Green branches are cut, left to dry, and one day set alight. The verse turns that ordinary act into an argument. Fire comes out of wood that was once full of sap, and then burns the very tree it came from. Moist and green on one side, dry flame on the other: opposites, and Allah draws one out of the other. The deniers asked who could give life to crumbled bones, and the answer was placed in the fire they kindled with their own hands. I light a stove or a match without a thought. What would change if every flame reminded me that He who placed it in the wood will raise me, and that I will stand before Him?",
+    "reflectionBn": "সবুজ ডাল কেটে রেখে দেওয়া হয়, তা শুকায়, তারপর একদিন তাতে আগুন ধরানো হয়। আয়াতটি এই সাধারণ কাজটাকেই একটা যুক্তি বানিয়ে দেয়। যে কাঠ একসময় রসে ভরা ছিল, তা থেকেই আগুন বেরোয়, আর সে আগুন শেষে নিজের গাছটাকেই পুড়িয়ে ফেলে। এক দিকে ভেজা সবুজ, অন্য দিকে শুকনো শিখা। দুটো একে অন্যের বিপরীত, অথচ আল্লাহ একটা থেকে আরেকটা বের করে আনেন। অস্বীকারকারীরা জানতে চেয়েছিল, পচে যাওয়া হাড়ে কে প্রাণ দেবে। জবাবটা রাখা ছিল তাদের নিজের হাতে জ্বালানো আগুনের ভেতরেই। আমি চুলা জ্বালাই, দেশলাই ঠুকি, কিছু না ভেবেই। প্রতিটি শিখা যদি মনে করিয়ে দিত যে যিনি কাঠে আগুন রেখেছেন তিনিই আমাকে আবার উঠাবেন, আর তাঁর সামনে আমাকে দাঁড়াতে হবে, তাহলে কী বদলে যেত?",
+    "pointsEn": [
+      "Which ordinary thing in my day, like a flame or a meal, have I stopped seeing as a sign from Allah?",
+      "When I doubt that something broken can be mended, am I measuring by my own power or by His?",
+      "Since I will be raised and will stand before Him, what do I want to have done before that day?",
+      "Do I hold the resurrection as an idea I agree with, or as a meeting I am preparing for?",
+      "The next time I light a stove or a fire, what words of remembrance will I say?"
+    ],
+    "pointsBn": [
+      "আমার দিনের কোন সাধারণ জিনিস, যেমন একটা শিখা বা এক বেলার খাবার, আল্লাহর নিদর্শন হিসেবে আর চোখে পড়ে না?",
+      "ভেঙে যাওয়া কিছু আবার জোড়া লাগবে কি না, এ নিয়ে সন্দেহ জাগলে আমি কি নিজের ক্ষমতা দিয়ে মাপি, নাকি তাঁর ক্ষমতা দিয়ে?",
+      "আমাকে যেহেতু আবার উঠানো হবে আর তাঁর সামনে দাঁড়াতে হবে, সেদিনের আগে আমি কী করে রাখতে চাই?",
+      "পুনরুত্থানকে আমি কি শুধু মেনে নেওয়া একটা ধারণা হিসেবে রাখি, নাকি এমন এক সাক্ষাৎ হিসেবে, যার জন্য প্রস্তুতি নিচ্ছি?",
+      "এরপর চুলা বা আগুন জ্বালানোর সময় আমি জিকিরের কোন কথাটা বলব?"
+    ],
+    "lessonEn": "He who brings fire out of green wood will raise the dead. Let every flame you kindle remind you that you will return to Him, and live ready for that meeting.",
+    "lessonBn": "যিনি সবুজ কাঠ থেকে আগুন বের করেন, তিনিই মৃতদের আবার জীবিত করে উঠাবেন। আপনার জ্বালানো প্রতিটি শিখা আপনাকে মনে করিয়ে দিক যে তাঁর কাছেই ফিরতে হবে, আর সেই সাক্ষাতের জন্য প্রস্তুত থেকে জীবন কাটান।"
   }
 };
 
