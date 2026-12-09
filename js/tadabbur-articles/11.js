@@ -7727,6 +7727,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:106": {
+    "sections": [
+      {
+        "h": {
+          "en": "The First of the Two Groups",
+          "bn": "দুই দলের প্রথম দল"
+        },
+        "p": [
+          {
+            "en": "Fa-amma alladhina shaqu fa-fi n-nar: as for those who were wretched, they are in the Fire. The verse before it, 11:105, closed on two words for the whole crowd of that Day, shaqiyy and sa'id, wretched and happy. This verse takes up the first of the pair, and 11:108 takes up the second with the same opening, wa-amma alladhina su'idu, and as for those who were made happy. The two verses read as the two halves of one answer, with the wretched given first.",
+            "bn": "ফাআম্মাল্লাযীনা শাকূ ফাফিন নার: যারা হতভাগা হয়েছে, তারা জাহান্নামে। এর আগের আয়াত ১১:১০৫ শেষ হয়েছে সেদিনের গোটা জনতার জন্য দুটি শব্দে: শাকিয়্য আর সাঈদ, হতভাগা আর সৌভাগ্যবান। এ আয়াত জোড়ার প্রথমটিকে হাতে নেয়। দ্বিতীয়টিকে নেয় ১১:১০৮, একই ভঙ্গিতে শুরু করে: ওয়া আম্মাল্লাযীনা সুইদূ, আর যাদের সৌভাগ্যবান করা হয়েছে। দুটি আয়াত মিলে যেন একটি উত্তরের দুই অর্ধেক। আর হতভাগাদের কথা আসে আগে।"
+          },
+          {
+            "en": "Al-Qurtubi parses the verse in a line. Alladhina shaqu is the subject that opens the sentence; fa-fi n-nar stands in the place of its predicate; and lahum fiha zafirun wa shahiq stands there likewise. Nine Arabic words, then, make three statements about one group: who they are, where they are, and what is heard from them there. The verse spends its last two words, and most of its weight, on sound, and the commentators spend nearly all their effort on those two words.",
+            "bn": "কুরতুবী এক লাইনে আয়াতের বাক্যগঠন খুলে দেন। আল্লাযীনা শাকূ হল বাক্যের শুরুর উদ্দেশ্য। ফাফিন নার রয়েছে তার বিধেয়ের জায়গায়। আর লাহুম ফীহা যাফীরুঁও ওয়া শাহীক, এটিও একই জায়গায়। তাহলে আরবির নয়টি শব্দ একটি দল সম্পর্কে তিনটি কথা বলছে: তারা কারা, তারা কোথায়, আর সেখানে তাদের কাছ থেকে কী শোনা যায়। আয়াতের শেষ দুটি শব্দ, আর তার ভারের বড় অংশ, খরচ হয়েছে আওয়াজের উপর। তাফসীরকারদের প্রায় সব মনোযোগও গেছে ওই দুটি শব্দেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wretched Here, Settled There",
+          "bn": "দুর্ভাগ্য এখানে, ঠিকানা সেখানে"
+        },
+        "p": [
+          {
+            "en": "Shaqu is the verb behind shaqiyy: they became wretched. How that relates to what was written for each soul was asked under 11:105 and is not reopened here. The two commentators who gloss the phrase in this verse both read it through what the people were and did. Al-Muyassar: those who were wretched in this world because of the corruption of their belief and the evil of their deeds, and the Fire is their settled abode. As-Sa'di: those on whom wretchedness came, and disgrace and exposure with it.",
+            "bn": "শাকূ ক্রিয়া, শাকিয়্য শব্দের মূলে এটিই: তারা হতভাগা হয়েছে। প্রত্যেক প্রাণের জন্য যা লেখা আছে, তার সঙ্গে এর সম্পর্ক কী, সে প্রশ্ন ১১:১০৫-এর আলোচনায় উঠেছে, এখানে তা আর খোলা হচ্ছে না। এ আয়াতে যে দুজন তাফসীরকার শব্দটির ব্যাখ্যা দেন, দুজনই তা পড়েন মানুষগুলো কেমন ছিল আর কী করেছিল, সেই দিক থেকে। মুয়াসসার বলে: যারা দুনিয়াতে হতভাগা হয়েছে আকীদার বিকৃতি আর আমলের মন্দের কারণে, জাহান্নামই তাদের স্থায়ী ঠিকানা। সা'দী বলেন: যাদের উপর দুর্ভাগ্য নেমেছে, আর তার সঙ্গে লাঞ্ছনা ও কেলেঙ্কারি।"
+          },
+          {
+            "en": "As-Sa'di then reads fa-fi n-nar as immersion: they are plunged into its punishment, and its penalty bears hard upon them. Al-Muyassar's sentence is worth noticing for its order. The wretchedness begins in this world, in belief and in deeds, and the Fire is where it comes to rest. On that reading the verse describes a road and the place it ends, and the road is walked here. That is what gives the warning a use: it is heard while the road can still be left.",
+            "bn": "এরপর সা'দী ফাফিন নার-কে পড়েন ডুবে থাকা অর্থে: তারা এর শাস্তিতে নিমজ্জিত, আর এর সাজা তাদের উপর কঠিন হয়ে চেপে বসে। মুয়াসসারের বাক্যের ক্রমটা খেয়াল করার মতো। দুর্ভাগ্যের শুরু দুনিয়াতে, বিশ্বাসে আর আমলে। জাহান্নাম শুধু সেই জায়গা, যেখানে গিয়ে তা থিতু হয়। এভাবে পড়লে আয়াত একটা পথ আর তার শেষ ঠিকানার বর্ণনা দেয়, আর পথটা হাঁটা হয় এখানেই। সতর্কবাণীর উপকার এখানেই: তা কানে আসে এমন সময়ে, যখন পথটা ছেড়ে আসা এখনও সম্ভব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bray Begun and Ended",
+          "bn": "গাধার ডাকের শুরু আর শেষ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss is the most concrete. Zafir, he says, is the first part of a donkey's braying and of sounds like it; shahiq is the last part, when the animal turns the sound back into its belly as it finishes. He supports it with a line of the poet Ru'ba ibn al-'Ajjaj, which describes a donkey rattling deep inside, with a bray or a gasp, until people say it is braying when it has not brayed at all.",
+            "bn": "সবচেয়ে বাস্তব ছবিটা দেন তাবারী নিজে। তাঁর ব্যাখ্যায় যাফীর হল গাধার ডাকের প্রথম অংশ, আর এর মতো অন্য আওয়াজেরও। শাহীক তার শেষ অংশ, ডাক শেষ করার মুহূর্তে জন্তুটি যখন আওয়াজটা পেটের ভেতরে ফিরিয়ে নেয়। এর সমর্থনে তিনি কবি রু'বা ইবনুল আজ্জাজের একটি পঙক্তি আনেন। সেখানে একটি গাধার বর্ণনা: ভেতরে ঘড়ঘড় করছে, কখনো ডাকের মতো, কখনো হাঁপানির মতো। এমনকি লোকে বলে ওঠে, ডাকছে, অথচ সে আসলে ডাকেনি।"
+          },
+          {
+            "en": "At-Tabari then says that the people of interpretation said something close to this, and cites them. Qatada: the voice of the disbeliever in the Fire is the voice of a donkey, its beginning zafir and its end shahiq. Al-Baghawi gives the same picture from ad-Dahhak and Muqatil: zafir is the first of a donkey's bray, and shahiq its last, when it turns it back inside. Al-Qurtubi reports them too, with the end of the sound placed where the donkey has finished, and quotes Ru'ba's line with no name attached.",
+            "bn": "তাবারী এরপর বলেন, ব্যাখ্যাকারেরা এর কাছাকাছি কথাই বলেছেন, আর তাঁদের উদ্ধৃত করেন। কাতাদা বলেন: জাহান্নামে কাফেরের আওয়াজ গাধার আওয়াজের মতো, তার শুরুটা যাফীর আর শেষটা শাহীক। বাগাভী একই ছবি আনেন দাহহাক ও মুকাতিল থেকে: যাফীর গাধার ডাকের শুরু, আর শাহীক তার শেষ, যখন সে আওয়াজটা ভেতরে ফিরিয়ে নেয়। কুরতুবীও তাঁদের কথা আনেন। তাঁর ভাষায় শেষ আওয়াজটা সেই মুহূর্তের, যখন গাধা ডাক শেষ করেছে। রু'বার পঙক্তিটিও তিনি উদ্ধৃত করেন, তবে কবির নাম ছাড়া।"
+          },
+          {
+            "en": "Al-Qurtubi adds that az-Zajjaj reported the same image as the claim of the language scholars of Kufa and Basra alike: zafir stands as the start of a donkey's voice in braying, shahiq as its end. The gloss therefore reaches al-Qurtubi with both schools of grammarians behind it. What it gives the listener is a sound that is forced out loud and then collapses back inward, the noise of a creature that has not finished, only run out.",
+            "bn": "কুরতুবী আরও জানান, যাজ্জাজ একই ছবিকে কূফা ও বসরা, দুই শহরের ভাষাবিদদের মত হিসেবে উল্লেখ করেছেন: ডাকের সময় গাধার আওয়াজের শুরুটা যাফীর, আর শেষটা শাহীক। ফলে ব্যাখ্যাটা কুরতুবীর কাছে পৌঁছায় দুই ঘরানার ব্যাকরণবিদদের সমর্থন নিয়ে। শ্রোতার মনে এতে যে ছবি ফোটে, তা এক আওয়াজের, যা প্রথমে জোরে ঠেলে বের হয়, তারপর ভেঙে আবার ভেতরে গুটিয়ে যায়। যেন কোনো প্রাণী কথা শেষ করেনি, শুধু দম ফুরিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Throat or Chest, and Whose Saying",
+          "bn": "গলা না বুক, কথাটা কার"
+        },
+        "p": [
+          {
+            "en": "A second line of explanation places the two sounds in the body. At-Tabari carries it from Abu l-'Aliya by two chains: zafir is in the throat, shahiq in the chest. Al-Baghawi gives the same words from Abu l-'Aliya. Ibn Kathir gives them to Ibn 'Abbas instead, and adds his own explanation: their breathing out is zafir and their taking in of breath is shahiq, because of the punishment they are in.",
+            "bn": "ব্যাখ্যার আরেকটি ধারা আওয়াজ দুটিকে শরীরের ভেতরে জায়গা দেয়। তাবারী দুটি সনদে আবুল আলিয়া থেকে তা আনেন: যাফীর গলায়, শাহীক বুকে। বাগাভীও একই কথা আনেন আবুল আলিয়া থেকে। কিন্তু ইবন কাসীর এই কথাটিকেই ইবন আব্বাস (রাঃ)-এর নামে আনেন, আর নিজের ব্যাখ্যা যোগ করেন: তারা যে শ্বাস ছাড়ে তা যাফীর, আর যে শ্বাস টেনে নেয় তা শাহীক। কারণ, তারা যে শাস্তির মধ্যে আছে।"
+          },
+          {
+            "en": "The attributions do not line up. At-Tabari, through 'Ali from Ibn 'Abbas, and al-Baghawi both report a different saying from Ibn 'Abbas: zafir is a strong sound and shahiq a weak one. Al-Qurtubi gives Ibn 'Abbas the same strong-and-weak saying and introduces it as the reverse of the gloss just before it. For Abu l-'Aliya, al-Qurtubi reports zafir from the chest and shahiq from the throat, then notes that the opposite is also reported from him.",
+            "bn": "কোন কথা কার নামে, তা এক জায়গায় মেলে না। তাবারী আলীর সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর বাগাভীও তাঁর থেকে ভিন্ন একটি কথা আনেন: যাফীর জোরালো আওয়াজ, শাহীক দুর্বল আওয়াজ। কুরতুবীও ইবন আব্বাস (রাঃ)-এর নামে এই জোরালো-দুর্বলের কথাই আনেন, আর একে বলেন ঠিক আগের ব্যাখ্যার উল্টো। আবুল আলিয়ার বেলায় কুরতুবী জানান, যাফীর বুক থেকে আর শাহীক গলা থেকে। তারপর বলেন, তাঁর কাছ থেকে এর উল্টোটাও বর্ণিত আছে।"
+          },
+          {
+            "en": "This article does not choose between them. The throat-and-chest saying is Abu l-'Aliya's in at-Tabari and al-Baghawi, Ibn 'Abbas's in Ibn Kathir, and reported both ways round from Abu l-'Aliya in al-Qurtubi. The strong-and-weak saying is Ibn 'Abbas's in at-Tabari, al-Baghawi and al-Qurtubi. What every version shares is a body labouring for breath, the sound pushed out from one place and dragged back into another.",
+            "bn": "এ লেখা এদের মধ্যে কোনোটিকে বেছে নেয় না। গলা-বুকের কথাটি তাবারী ও বাগাভীতে আবুল আলিয়ার, ইবন কাসীরে ইবন আব্বাস (রাঃ)-এর, আর কুরতুবীতে আবুল আলিয়া থেকে দুই রকম ক্রমেই বর্ণিত। জোরালো-দুর্বলের কথাটি তাবারী, বাগাভী ও কুরতুবী তিনজনের কাছেই ইবন আব্বাস (রাঃ)-এর। সব রূপের মধ্যে যা এক, তা হল দম নেওয়ার জন্য হাঁসফাঁস করা এক শরীর। আওয়াজটা একটা জায়গা থেকে ঠেলে বের হয়, আরেক জায়গায় টেনে ফেরানো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Breath Pressed Out by Grief",
+          "bn": "দুঃখে ঠেলে বেরোনো নিঃশ্বাস"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers more. Az-Zajjaj said that zafir comes from the intensity of moaning and shahiq from moaning raised very high. Others, left unnamed, said zafir is the driving out of breath, when the inside fills with grief until it is pushed out with the breath, and shahiq is the drawing of breath back. Still others said zafir is breath repeated from intense sorrow, taken from zafr, a load carried on the back, for its heaviness, and shahiq is long, drawn-out breath, from jabal shahiq, a towering mountain.",
+            "bn": "কুরতুবী আরও কিছু মত জড়ো করেন। যাজ্জাজ বলেছেন, যাফীর আসে প্রবল কাতরানি থেকে, আর শাহীক খুব উঁচু স্বরের কাতরানি থেকে। নাম না করে কারও মত আনা হয়েছে: যাফীর হল নিঃশ্বাস বের করে দেওয়া। ভেতরটা দুঃখে ভরে যায়, শেষে তা নিঃশ্বাসের সঙ্গে ঠেলে বেরিয়ে আসে। আর শাহীক হল নিঃশ্বাস ফিরিয়ে টেনে নেওয়া। আরেক মতে, যাফীর হল তীব্র দুঃখে বারবার নিঃশ্বাস ফেলা। শব্দটি এসেছে যাফর থেকে, অর্থাৎ পিঠে বয়ে নেওয়া বোঝা, তার ভারের কারণে। আর শাহীক হল লম্বা, টানা নিঃশ্বাস, জাবালুন শাহিক বা উঁচু পাহাড় কথাটি থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi closes with a sentence that holds every reading together: zafir and shahiq are among the sounds of the grief-stricken. Whichever gloss is right about the parts, the whole is clear. These are not sounds of argument or bargaining. In 11:105 no soul speaks on that Day except by His leave; in this verse, what is heard from the wretched in the Fire is breath and moaning, the noise a body makes under a weight it cannot set down.",
+            "bn": "কুরতুবী শেষ করেন এমন এক বাক্যে, যা সব ব্যাখ্যাকে এক সুতোয় বাঁধে: যাফীর আর শাহীক দুঃখে ভারাক্রান্ত মানুষের আওয়াজ। খুঁটিনাটিতে কোন ব্যাখ্যা ঠিক, তা যা-ই হোক, পুরো ছবিটা পরিষ্কার। এ তর্কের আওয়াজ নয়, দরকষাকষিরও নয়। ১১:১০৫ বলেছে, সেদিন তাঁর অনুমতি ছাড়া কেউ কথা বলবে না। আর এ আয়াতে জাহান্নামে হতভাগাদের কাছ থেকে যা শোনা যায়, তা নিঃশ্বাস আর কাতরানি। এমন এক বোঝার নিচে শরীর যে আওয়াজ করে, যে বোঝা নামিয়ে রাখার উপায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Else the Two Words Sound",
+          "bn": "শব্দ দুটি আর কোথায় বাজে"
+        },
+        "p": [
+          {
+            "en": "The two words meet only here. Zafir occurs in the Qur'an three times, in this verse, in 21:100 and in 25:12; shahiq occurs twice, here and in 67:7. Only 11:106 sets them side by side. In 21:100 the zafir belongs, as here, to the people in the Fire: for them therein is zafir, and therein they do not hear. In 25:12 and 67:7 the sound belongs to the Fire itself: its fury and its zafir, heard when it sees them from a distant place, and its shahiq, heard as they are thrown in while it boils.",
+            "bn": "শব্দ দুটি একসঙ্গে আছে শুধু এখানেই। কুরআনে যাফীর এসেছে তিনবার: এ আয়াতে, ২১:১০০ আয়াতে আর ২৫:১২ আয়াতে। শাহীক এসেছে দুবার: এখানে আর ৬৭:৭ আয়াতে। দুটিকে পাশাপাশি রেখেছে কেবল ১১:১০৬। ২১:১০০ আয়াতে যাফীর এখানকার মতোই জাহান্নামবাসীদের: সেখানে তাদের জন্য আছে যাফীর, আর সেখানে তারা কিছু শুনতে পাবে না। কিন্তু ২৫:১২ ও ৬৭:৭ আয়াতে আওয়াজটা আগুনের নিজের। দূর থেকে আগুন যখন তাদের দেখে, তখনই তার ক্রোধ আর যাফীর শোনা যায়। আর তাদের যখন তাতে ছুড়ে ফেলা হয়, তারা শোনে তার শাহীক, তখন তা টগবগ করে ফুটছে।"
+          },
+          {
+            "en": "So the same sounds are heard from both sides. Elsewhere the Fire roars and draws breath; here the people inside it do. None of the commentators consulted on this verse brings these passages together, and nothing is built on the echo beyond what the words themselves show. As-Sa'di and al-Muyassar give the plain verdict on the sound: zafir and shahiq are the most hideous and the ugliest of sounds. Al-Muyassar adds that it is breath driven out of the chest, from the severity of the punishment they are in.",
+            "bn": "তাহলে একই আওয়াজ শোনা যায় দুই দিক থেকে। অন্য আয়াতে আগুন গর্জায়, শ্বাস টানে। এখানে সে কাজ করে তার ভেতরের মানুষগুলো। এ আয়াতের যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতগুলোকে এক জায়গায় আনেনি। তাই শব্দগুলো নিজে যতটুকু দেখায়, তার বাইরে এই মিলের উপর কিছু দাঁড় করানো হচ্ছে না। আওয়াজটা নিয়ে সোজা রায় দেন সা'দী ও মুয়াসসার: যাফীর আর শাহীক সবচেয়ে বীভৎস, সবচেয়ে কুৎসিত আওয়াজ। মুয়াসসার যোগ করে, শাস্তির তীব্রতায় বুক থেকে বের হয়ে আসা নিঃশ্বাস এটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Word Forever",
+          "bn": "চিরকাল কথাটির আগে"
+        },
+        "p": [
+          {
+            "en": "The sentence does not stop at the sound. The next verse, 11:107, carries it on: abiding therein as long as the heavens and the earth endure, except what your Lord wills. Ibn Kathir treats 11:106 and 11:107 as one passage, and al-Muyassar's gloss runs straight from one into the other. The idiom of the heavens and the earth, and the exception that follows it, belong to that verse, and the article on 11:108, where the same words return for the people of the Garden, already discusses the idiom.",
+            "bn": "আওয়াজে এসে বাক্য থেমে যায় না। পরের আয়াত ১১:১০৭ তাকে টেনে নেয়: আকাশমণ্ডলী ও পৃথিবী যতদিন থাকবে, ততদিন তারা সেখানে স্থায়ী হবে, তবে তোমার রব যা চান তা ছাড়া। ইবন কাসীর ১১:১০৬ ও ১১:১০৭ একসঙ্গে আলোচনা করেন। মুয়াসসারের ব্যাখ্যাও এক আয়াত থেকে সোজা আরেক আয়াতে গড়িয়ে যায়। আকাশ-পৃথিবীর বাগধারা আর তার পরের ব্যতিক্রম, দুটোই সেই আয়াতের বিষয়। একই কথা জান্নাতবাসীদের জন্য ফিরে এসেছে ১১:১০৮ আয়াতে, আর সেই আয়াতের লেখায় বাগধারাটির আলোচনা আগেই হয়ে গেছে।"
+          },
+          {
+            "en": "At-Tabari also places under this verse a report, with his own chain, in which 'Umar asks the Prophet ﷺ about the words of 11:105. At-Tabari gives it no grading, it concerns the previous verse, and nothing here rests on it. Beyond that, no tafsir consulted attaches a hadith to 11:106 itself. The reports Ibn Kathir calls numerous and authentic, which he mentions next, concern intercession and the exception in 11:107, and they are left to that verse.",
+            "bn": "তাবারী এ আয়াতের নিচে নিজের সনদে একটি বর্ণনাও রেখেছেন। তাতে উমর (রাঃ) নবী ﷺ-কে ১১:১০৫ আয়াতের কথাগুলো নিয়ে জিজ্ঞেস করেন। তাবারী বর্ণনাটির কোনো মান উল্লেখ করেননি। এর বিষয় আগের আয়াত, আর এখানে এর উপর কিছুই দাঁড় করানো হয়নি। এর বাইরে, দেখা কোনো তাফসীরই ১১:১০৬ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীর এরপর যে বর্ণনাগুলোকে অনেক ও সহীহ বলে উল্লেখ করেন, সেগুলো শাফাআত আর ১১:১০৭ আয়াতের ব্যতিক্রম নিয়ে। সেগুলো সেই আয়াতের জন্যই রেখে দেওয়া হল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wretched Is Not a Label",
+          "bn": "হতভাগা কোনো তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a group by a word, wretched, and a place, the Fire, and names no person, family or community. It gives no one licence to call any living person wretched, to picture a relative, a neighbour or a rival among those gasping in the Fire, or to read anyone's end from the outside. The commentators consulted define the wretched by belief and deeds, and the verse holds those up as a measure for the reader's own belief and deeds.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি দলকে বর্ণনা করে একটি শব্দে, হতভাগা, আর একটি জায়গায়, জাহান্নাম। কোনো মানুষ, পরিবার বা জনগোষ্ঠীর নাম নেয় না। জীবিত কাউকে হতভাগা বলার অনুমতি এ আয়াত কাউকে দেয় না। কোনো আত্মীয়, প্রতিবেশী বা প্রতিপক্ষকে জাহান্নামে হাঁসফাঁস করা লোকদের মধ্যে কল্পনা করার অনুমতিও দেয় না, বাইরে থেকে কারও পরিণতি পড়ে ফেলার অনুমতিও না। তাফসীরকারেরা হতভাগাদের চিনিয়েছেন বিশ্বাস আর আমল দিয়ে। আয়াত সেই মাপকাঠি তুলে ধরে পাঠকের নিজের বিশ্বাস ও আমলের সামনে।"
+          },
+          {
+            "en": "The verse is no licence for despair either. Its counterpart follows two verses later, and the passage sets the warning before the promise. Ibn Kathir does not close his comment on these sounds with more description. He closes with a plea: we seek refuge with Allah from that. That is the response the commentary models, and it is where this reading should end too: not in picturing the scene for its own sake, but in turning from what leads to it while breath still comes easily.",
+            "bn": "আবার এ আয়াত হতাশ হওয়ারও অনুমতি নয়। দুই আয়াত পরেই আসে এর জোড়া আয়াত। গোটা অংশে সতর্কবাণী আগে, প্রতিশ্রুতি পরে। এই আওয়াজের ব্যাখ্যা ইবন কাসীর শেষ করেন না আরও বর্ণনা দিয়ে। শেষ করেন একটি মিনতিতে: এ থেকে আমরা আল্লাহর আশ্রয় চাই। তাফসীর যে সাড়া দিতে শেখায়, তা এটাই। আমাদের পড়াও এখানেই শেষ হওয়া উচিত। দৃশ্যটা কল্পনা করার জন্য কল্পনা নয়। বরং নিঃশ্বাস যখন এখনও সহজে আসে, তখনই যা ওদিকে নিয়ে যায়, তা থেকে মুখ ফিরিয়ে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refuge While Breath Comes Easily",
+          "bn": "সহজ নিঃশ্বাসের দিনে আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "Everyone who reads this verse is breathing as they read it. The breath goes out and comes back without effort or thought, the same two motions Ibn Kathir names, except that here they carry no grief. That ordinary ease is the time in which the warning is given. A verse that makes the Fire audible is asking for something to change before the sound could ever be one's own: a prayer kept, a wrong put right, a habit of the tongue or the eye given up.",
+            "bn": "এ আয়াত যে-ই পড়ছেন, পড়তে পড়তে নিঃশ্বাস নিচ্ছেন। শ্বাস বেরিয়ে যায়, আবার ফিরে আসে, কোনো চেষ্টা বা চিন্তা ছাড়াই। ইবন কাসীর ঠিক এই দুটি কাজেরই নাম নিয়েছেন, পার্থক্য শুধু এই যে এখানে তাতে কোনো দুঃখ নেই। এই সাধারণ স্বস্তির সময়টাতেই সতর্কবাণী দেওয়া হয়। যে আয়াত জাহান্নামকে কানে শোনায়, সে চায় আওয়াজটা কখনো নিজের হয়ে ওঠার আগেই কিছু বদলাক। সময়মতো একটি নামায, শুধরে নেওয়া একটি অন্যায়, জিহ্বা বা চোখের কোনো অভ্যাস ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "So end where Ibn Kathir ends, with refuge. O Allah, we seek refuge with You from the Fire, and from every word and deed that brings near to it. Do not make us among the wretched. Make our breath in this world a breath of remembrance and of seeking Your forgiveness, accept the little we bring, forgive what we have neglected, and let the last words we speak be the testimony that there is no god but You.",
+            "bn": "তাই শেষ করি সেখানে, যেখানে ইবন কাসীর শেষ করেন: আশ্রয় চেয়ে। হে আল্লাহ, আমরা জাহান্নাম থেকে তোমার আশ্রয় চাই, আর এমন প্রতিটি কথা ও আমল থেকে, যা তার কাছে নিয়ে যায়। আমাদের হতভাগাদের দলে রেখো না। দুনিয়াতে আমাদের প্রতিটি নিঃশ্বাসকে জিকির আর ইস্তিগফারের নিঃশ্বাস বানিয়ে দাও। আমরা যে সামান্য নিয়ে আসি, তা কবুল করো। যা অবহেলা করেছি, তা মাফ করো। আর আমাদের শেষ কথা বানিয়ে দাও এই সাক্ষ্য যে তুমি ছাড়া কোনো ইলাহ নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "11:108": {
     "sections": [
       {

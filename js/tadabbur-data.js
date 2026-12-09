@@ -45497,6 +45497,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A good name earned among people can be withdrawn the day you speak the truth to them. The truth is not lessened by that, and neither are you.",
     "lessonBn": "মানুষের মাঝে অর্জিত সুনাম ফিরিয়ে নেওয়া হতে পারে সেদিনই, যেদিন আপনি তাদের সত্য কথা বলবেন। তাতে সত্যের কিছু কমে না, আপনারও না।"
+  },
+  "11:106": {
+    "reflectionEn": "Nine Arabic words, and the last two are sounds. The verse takes the first of the two groups named just before it, the wretched, and places them in the Fire. Then it does not describe the flames. It lets you hear the people inside: a breath forced out, a breath dragged back in, again and again. The two words are read as a strong cry and a weak one, a sound in the throat and one in the chest, the start and the end of a bray, and all of them as the sounds of people in grief. The verse names no one, and gives no one leave to name anyone. It is a warning heard in time. While my breath still comes easily, what am I doing with it?",
+    "reflectionBn": "আরবিতে নয়টি শব্দ, তার শেষ দুটি শুধুই আওয়াজ। ঠিক আগের আয়াতে মানুষ দুই দলে ভাগ হয়েছে। এ আয়াত প্রথম দলটিকে, হতভাগাদের, জাহান্নামে রাখে। তারপর আগুনের বর্ণনা দেয় না। ভেতরের মানুষগুলোর আওয়াজ শোনায়: জোর করে বের করা এক নিঃশ্বাস, টেনে ফিরিয়ে আনা আরেক নিঃশ্বাস, বারবার। শব্দ দুটির অর্থ করা হয়েছে নানাভাবে। কেউ বলেছেন জোরালো চিৎকার আর দুর্বল চিৎকার, কেউ বলেছেন গলার আওয়াজ আর বুকের আওয়াজ, কেউ গাধার ডাকের শুরু আর শেষ। সবগুলোই দুঃখে ভেঙে পড়া মানুষের আওয়াজ। আয়াত কারও নাম নেয় না, কাউকে কারও নাম বসানোর অনুমতিও দেয় না। এ এমন সতর্কবাণী, যা সময় থাকতেই কানে আসে। নিঃশ্বাস যখন এখনও সহজে আসে-যায়, আমি তা দিয়ে কী করছি?",
+    "pointsEn": [
+      "When did a warning in the Qur'an last reach me as something heard, and not only as information read?",
+      "Which habit of mine, followed honestly to its end, leads toward wretchedness rather than away from it?",
+      "Do I ever read verses like this picturing someone else's end instead of my own?",
+      "With breath still easy, what do I owe Allah today that I keep putting off until later?",
+      "How often do I ask Allah for refuge from the Fire, and do I mean it when I say it?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কুরআনের কোনো সতর্কবাণী আমার কাছে শুধু পড়া তথ্য হয়ে নয়, কানে শোনা আওয়াজ হয়ে পৌঁছেছে?",
+      "আমার কোন অভ্যাসটা সৎভাবে শেষ পর্যন্ত টেনে নিলে আমাকে দুর্ভাগ্য থেকে দূরে নয়, তার দিকেই নিয়ে যায়?",
+      "এমন আয়াত পড়ার সময় আমি কি নিজের পরিণতির বদলে অন্য কারও পরিণতি কল্পনা করি?",
+      "নিঃশ্বাস এখনও সহজ। আল্লাহর কোন হক আজ আমার আদায় করার কথা, যা আমি বারবার পরে করব বলে রেখে দিচ্ছি?",
+      "জাহান্নাম থেকে আল্লাহর কাছে আশ্রয় আমি কতবার চাই? আর চাওয়ার সময় কি সত্যিই মন থেকে চাই?"
+    ],
+    "lessonEn": "The verse lets you hear the Fire through the breathing of its people. Take the warning while breath is easy, seek refuge with Allah, and call no one wretched.",
+    "lessonBn": "আয়াতটি জাহান্নামকে শোনায় তার বাসিন্দাদের নিঃশ্বাসের আওয়াজে। নিঃশ্বাস সহজ থাকতেই সতর্ক হোন, আল্লাহর কাছে আশ্রয় চান, আর কাউকে হতভাগা বলে দাগাবেন না।"
   }
 };
 
