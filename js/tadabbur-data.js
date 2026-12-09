@@ -49671,6 +49671,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Messenger's call is not like anyone else's: honour him when you name him, answer him when he summons, and do not slip away from his way behind another's back.",
     "lessonBn": "রসূলের ডাক আর কারও ডাকের মতো নয়: তাঁর নাম নিলে সম্মানের সঙ্গে নিন, তিনি ডাকলে সাড়া দিন, আর অন্যের আড়ালে লুকিয়ে তাঁর পথ থেকে সরে পড়বেন না।"
+  },
+  "25:45": {
+    "reflectionEn": "Watch a morning from its first grey light. Before the sun clears the horizon, the whole land lies under one soft, even shade, and one commentator calls it the sweetest hour of the day, a rest for the sick and the traveller. Then the sun comes up and the shade starts to move: it shortens towards noon and lengthens again towards evening. The verse asks you to look at that and see your Lord in it. He stretched the shade, and had He willed, He could have left it standing still. Because the order never fails, it is easy to stop noticing who keeps it. So the question is not whether I know how shadows work, but whether that knowledge has made me forget the One who moves them.",
+    "reflectionBn": "ভোরের প্রথম ধূসর আলো থেকে একটা সকাল খেয়াল করে দেখুন। সূর্য দিগন্তের উপরে ওঠার আগে গোটা জমিন ঢাকা থাকে এক নরম, সমান ছায়ায়। এক তাফসীরকার এই সময়টাকে দিনের সবচেয়ে মধুর সময় বলেছেন, রোগী আর মুসাফিরের জন্য আরামের সময়। তারপর সূর্য ওঠে, ছায়া নড়তে শুরু করে। দুপুরের দিকে তা ছোট হয়, বিকেলের দিকে আবার লম্বা হয়। আয়াতটি বলছে, এই দৃশ্যের দিকে তাকান আর এর মধ্যে আপনার রবকে দেখুন। তিনিই ছায়াকে বিছিয়ে দিয়েছেন, চাইলে তা চিরকাল এক জায়গায় থামিয়ে রাখতে পারতেন। নিয়মটা কখনো ভাঙে না বলেই ভুলে যাওয়া সহজ যে কে তা চালু রেখেছেন। তাই প্রশ্নটা এ নয় যে ছায়া কীভাবে চলে তা আমি জানি কি না। প্রশ্ন হলো, সেই জানা কি আমাকে ছায়া যিনি চালান, তাঁকেই ভুলিয়ে দিয়েছে?",
+    "pointsEn": [
+      "When did I last watch the first light or a lengthening evening shadow and think of the One who moves it, not only of the time on the clock?",
+      "Which steady gift in my day, light, shade or sleep, has become so regular that I no longer see it as given?",
+      "Does my knowledge of how things work lead me to the One who made them work, or has it quietly taken His place?",
+      "If the shade over my days stood still, the same hour without end, would I want it? What does the turning of my days tell me about His wisdom?",
+      "Which hour of my day comes closest to that early quiet, and how could I give more of it to prayer and remembrance?"
+    ],
+    "pointsBn": [
+      "শেষ কবে ভোরের প্রথম আলো বা বিকেলের লম্বা হতে থাকা ছায়া দেখে শুধু ঘড়ির সময় নয়, যিনি তা সরান, তাঁর কথা ভেবেছি?",
+      "আলো, ছায়া বা ঘুম, আমার দিনের কোন স্থায়ী নিয়ামত এত নিয়মিত হয়ে গেছে যে তাকে আর দান বলে চোখে পড়ে না?",
+      "জিনিসপত্র কীভাবে চলে, সে জ্ঞান কি আমাকে যিনি তা চালান তাঁর দিকে নিয়ে যায়, নাকি নিঃশব্দে তাঁর জায়গাটাই দখল করে নিয়েছে?",
+      "আমার দিনগুলোর উপরের ছায়া যদি থেমে যেত, একই সময় যদি কখনো না ফুরাত, আমি কি তা চাইতাম? দিনের এই ঘুরে আসা তাঁর হিকমত সম্পর্কে আমাকে কী বলে?",
+      "আমার দিনের কোন সময়টা ভোরের সেই নীরবতার সবচেয়ে কাছাকাছি, আর তার আরও বেশি অংশ কীভাবে নামায ও জিকিরে দিতে পারি?"
+    ],
+    "lessonEn": "Watch the shade lengthen and shrink each day, and let that steady order lead you to the Lord who keeps it, instead of hiding Him from you.",
+    "lessonBn": "প্রতিদিন ছায়ার লম্বা হওয়া আর ছোট হয়ে আসা খেয়াল করুন। এই অটল নিয়ম যেন রবকে আড়াল না করে, বরং যিনি তা ধরে রেখেছেন, আপনাকে তাঁর দিকেই নিয়ে যায়।"
   }
 };
 

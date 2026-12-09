@@ -2695,6 +2695,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "Proofs Begin With a Shadow",
+          "bn": "ছায়া দিয়ে প্রমাণের শুরু"
+        },
+        "p": [
+          {
+            "en": "Alam tara ila rabbika kayfa madda-z-zill, wa law sha'a la-ja'alahu sakinan, thumma ja'alna-sh-shamsa 'alayhi dalila: have you not seen your Lord, how He stretched the shade? Had He willed, He would have made it still. Then We made the sun a guide over it. The verses just before answer those who mocked the Messenger ﷺ and took their own desire as a god (25:41 to 25:44). Ibn Kathir marks the turn: from here, he says, Allah begins to set out the proofs of His existence and of His full power to create things that differ and things that are opposites.",
+            "bn": "আলাম তারা ইলা রাব্বিকা কাইফা মাদ্দায যিল্ল, ওয়া লাও শা-আ লাজা'আলাহু সাকিনা, সুম্মা জা'আলনাশ শামসা আলাইহি দালীলা: তুমি কি তোমার রবকে দেখোনি, তিনি কীভাবে ছায়াকে বিছিয়ে দিয়েছেন? তিনি চাইলে একে স্থির করে রাখতেন। তারপর আমি সূর্যকে করেছি তার উপর দলীল। ঠিক আগের আয়াতগুলোতে জবাব দেওয়া হয়েছে তাদের, যারা রাসূল ﷺ-কে বিদ্রূপ করত আর নিজের খেয়ালখুশিকে ইলাহ বানিয়ে নিয়েছিল (২৫:৪১ থেকে ২৫:৪৪)। ইবন কাসীর এখানে মোড় ঘোরার জায়গাটা চিহ্নিত করেন। তাঁর ভাষায়, এখান থেকেই আল্লাহ তাঁর অস্তিত্বের প্রমাণ আর ভিন্ন ভিন্ন ও পরস্পরবিরোধী জিনিস সৃষ্টির পূর্ণ ক্ষমতার প্রমাণ তুলে ধরতে শুরু করেন।"
+          },
+          {
+            "en": "Those earlier verses speak of the deniers of that moment, and they hand no one a verdict on any living person. Now the argument moves out of doors. Al-Muyassar closes its gloss by naming the aim: this is among the proofs of Allah's power and greatness, and that He alone deserves worship. Ma'arif al-Qur'an reads the run the same way, as showing His complete power and His favours to people, and as proving His Oneness. The wording itself sets shade and sun side by side as one Lord's work: He stretched, in the third person, then ja'alna, We made.",
+            "bn": "আগের আয়াতগুলো যাদের বর্ণনা দেয়, শুধু সেই অস্বীকারকারীদের কথাই বলে। আজকের কোনো জীবিত মানুষের ব্যাপারে রায় দেওয়ার অধিকার তা কাউকে দেয় না। এবার যুক্তি ঘর ছেড়ে খোলা আকাশের নিচে আসে। মুয়াসসার তার ব্যাখ্যার শেষে উদ্দেশ্যটা বলে দেয়: এটি আল্লাহর কুদরত ও মহিমার প্রমাণগুলোর একটি, আর প্রমাণ যে ইবাদত পাওয়ার যোগ্য কেবল তিনিই। মাআরিফুল কুরআনও আয়াতগুলোকে এভাবেই পড়ে। এতে তাঁর পূর্ণ ক্ষমতা আর মানুষের প্রতি তাঁর অনুগ্রহ ফুটে ওঠে, আর তাঁর একত্ব প্রমাণিত হয়। আয়াতের শব্দও ছায়া আর সূর্যকে এক রবেরই কাজ হিসেবে পাশাপাশি রাখে। প্রথমে 'তিনি বিছিয়েছেন', তারপর জা'আলনা, 'আমি করেছি'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking With Eye and Insight",
+          "bn": "চোখ আর অন্তর্দৃষ্টি দিয়ে দেখা"
+        },
+        "p": [
+          {
+            "en": "The verse opens with a question that works as an invitation: alam tara, have you not seen? Al-Qurtubi allows two senses: the seeing may be sight of the eye, or it may be knowledge. At-Tabari addresses it to the Prophet ﷺ by name: have you not seen, O Muhammad, how your Lord stretched the shade. Al-Baghawi recasts the phrase to show what is being looked at: its meaning is, have you not seen your Lord's stretching of the shade.",
+            "bn": "আয়াতের শুরু একটি প্রশ্ন দিয়ে, যা আসলে দাওয়াত: আলাম তারা, তুমি কি দেখোনি? কুরতুবী দুই অর্থেরই সুযোগ রাখেন। এ দেখা চোখের দেখা হতে পারে, আবার জানাও হতে পারে। তাবারী প্রশ্নটা নাম ধরে নবী ﷺ-এর দিকে ফেরান: হে মুহাম্মাদ, তুমি কি দেখোনি তোমার রব কীভাবে ছায়া বিছিয়ে দিয়েছেন? বাগাভী বাক্যটা একটু সাজিয়ে দেখান আসলে কোন দিকে তাকাতে বলা হচ্ছে। তাঁর মতে অর্থ দাঁড়ায়: তুমি কি তোমার রবের ছায়া বিছানোটা দেখোনি?"
+          },
+          {
+            "en": "As-Sa'di joins the two senses in one phrase. Have you not witnessed, he asks, with your sight and your insight, the perfection of your Lord's power and the breadth of His mercy, in that He stretched the shade over His servants before the sun rose? Ma'arif al-Qur'an draws the same line. Everyone sees the shadows lengthen and shorten and knows they follow the sun, it says, but who made the sun and bound it to its order the eyes cannot tell. That is perceived by the insight of heart and mind.",
+            "bn": "সা'দী দুটি অর্থকে এক কথায় জুড়ে দেন। তিনি জিজ্ঞেস করেন, তুমি কি চোখ দিয়ে আর অন্তর্দৃষ্টি দিয়ে তোমার রবের কুদরতের পূর্ণতা আর রহমতের প্রশস্ততা দেখোনি? সূর্য ওঠার আগে তিনি বান্দাদের উপর ছায়া বিছিয়ে দিয়েছেন। মাআরিফুল কুরআনও একই সীমারেখা টানে। ছায়া লম্বা হয়, ছোট হয়, সবাই দেখে, আর সবাই জানে এটা সূর্যের চলার ফল। কিন্তু সূর্যকে কে বানালেন আর কে তাকে এক নিয়মে বেঁধে দিলেন, সে প্রশ্নের জবাব চোখ দিতে পারে না। তা ধরা পড়ে অন্তর আর বুদ্ধির দৃষ্টিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between First Light and Sunrise",
+          "bn": "সুবহে সাদিক থেকে সূর্যোদয়"
+        },
+        "p": [
+          {
+            "en": "Which shade is meant? The early authorities named in these commentaries give one answer, and at-Tabari makes it his own: the shade is what lies between the break of dawn and sunrise, and the people of interpretation, he says, held the same. He reports it from Ibn 'Abbas by two chains, the second wording it as between the morning prayer and sunrise, and from Sa'id ibn Jubayr, Abu Malik and 'Ikrima. Mujahid called it the shade of early morning before the sun rises, and ad-Dahhak, from the dawn prayer until sunrise.",
+            "bn": "কোন ছায়ার কথা বলা হচ্ছে? এসব তাফসীরে আগের যুগের যাঁদের নাম এসেছে, তাঁরা একই উত্তর দেন, আর তাবারী সেটাকেই নিজের মত হিসেবে নেন: ছায়া হলো সুবহে সাদিক থেকে সূর্যোদয়ের মাঝের সময়টুকু। তিনি বলেন, তাফসীরের আলেমরাও এ কথাই বলেছেন। ইবন আব্বাস থেকে তিনি এটি দুটি সূত্রে বর্ণনা করেন। দ্বিতীয় সূত্রে কথাটা এসেছে এভাবে: ফজরের নামায থেকে সূর্যোদয় পর্যন্ত। একই মত তিনি আনেন সাঈদ ইবন জুবাইর, আবু মালিক আর ইকরিমা থেকে। মুজাহিদ বলেছেন, সূর্য ওঠার আগের সকালের ছায়া। আর দাহহাকের ভাষায়, ফজরের নামায থেকে সূর্য ওঠা পর্যন্ত।"
+          },
+          {
+            "en": "Ibn Kathir's list is longer still. He names Ibn 'Abbas, Ibn 'Umar, Abu l-'Aliya, Abu Malik, Masruq, Mujahid, Sa'id ibn Jubayr, Ibrahim an-Nakha'i, ad-Dahhak, al-Hasan al-Basri, Qatada, as-Suddi and others, all saying it is the time from the rising of the dawn to the rising of the sun. Al-Qurtubi records it from al-Hasan, Qatada and others. Al-Muyassar puts the same reading in its plain gloss, and as-Sa'di places the stretched shade before sunrise.",
+            "bn": "ইবন কাসীরের তালিকা আরও লম্বা। তিনি নাম নেন ইবন আব্বাস, ইবন উমর, আবুল আলিয়া, আবু মালিক, মাসরূক, মুজাহিদ, সাঈদ ইবন জুবাইর, ইবরাহীম নাখাঈ, দাহহাক, হাসান বসরী, কাতাদা ও সুদ্দীর, সঙ্গে আরও অনেকের। সবার কথা এক: ফজরের আলো ফোটা থেকে সূর্য ওঠা পর্যন্ত সময়টাই এই ছায়া। কুরতুবী এ মত আনেন হাসান, কাতাদা ও অন্যদের থেকে। মুয়াসসার তার সহজ ব্যাখ্যায় এ মতই রাখে, আর সা'দী বিছানো ছায়াকে রাখেন সূর্যোদয়ের আগের সময়ে।"
+          },
+          {
+            "en": "Al-Baghawi explains why such a shade is called stretched. It is made mamdud, he says, because it is a shade with no sun in it, and he compares the shade of Paradise, wa zillin mamdud, and shade extended (56:30), since no sun is with that shade either. The morning shade belongs to an hour when the light of dawn has already come but the sun itself has not, and that is the shade the reader is first asked to look at.",
+            "bn": "এমন ছায়াকে কেন বিছানো বা দীর্ঘ বলা হলো, বাগাভী তা ব্যাখ্যা করেন। তাঁর মতে একে মামদূদ বলা হয়েছে, কারণ এ এমন ছায়া যার সঙ্গে সূর্য নেই। তিনি জান্নাতের ছায়ার সঙ্গে তুলনা টানেন: ওয়া যিল্লিম মামদূদ, আর বিস্তৃত ছায়া (৫৬:৩০)। সেখানেও ছায়ার সঙ্গে কোনো সূর্য নেই। ভোরের এই ছায়া এমন এক সময়ের, যখন ফজরের আলো এসে গেছে অথচ সূর্য নিজে ওঠেনি। পাঠককে প্রথমে এই ছায়ার দিকেই তাকাতে বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Night to Morning, or All Day",
+          "bn": "সারা রাত, নাকি সারা দিন"
+        },
+        "p": [
+          {
+            "en": "Not every reading stops at dawn. Al-Qurtubi reports a second view, introduced with qila, it has been said: the stretched shade runs from the setting of the sun to its rising. He judges the first view sounder and gives his reason. There is no hour sweeter than that one, he says. In it the sick find rest, as do the traveller and everyone who suffers an ailment, and the souls of the living are refreshed, a quality missing after sunset. He then adds a word of Abu l-'Aliya: the daytime of Paradise is like this, pointing to the hour of those who pray the dawn prayer.",
+            "bn": "সব ব্যাখ্যা ভোরে এসে থামে না। কুরতুবী আরেকটি মত আনেন 'কীলা', অর্থাৎ 'বলা হয়েছে' দিয়ে: বিছানো ছায়া সূর্যাস্ত থেকে সূর্যোদয় পর্যন্ত। তিনি প্রথম মতকেই বেশি সঠিক মনে করেন, আর কারণটাও বলেন। তাঁর কথায়, ওই সময়ের চেয়ে মধুর সময় আর নেই। রোগী তখন আরাম পায়, মুসাফির আর যে কোনো কষ্টে থাকা মানুষও। জীবিতদের মনও তখন প্রশান্ত হয়। মাগরিবের পর এই গুণ পাওয়া যায় না। এরপর তিনি আবুল আলিয়ার একটি কথা যোগ করেন: জান্নাতের দিন এমনই। বলার সময় তিনি ইশারা করেছিলেন ফজরের নামায আদায়কারীদের সময়টার দিকে।"
+          },
+          {
+            "en": "That is Abu l-'Aliya's own remark, as al-Qurtubi relays it, and not a saying of the Prophet ﷺ. Ma'arif al-Qur'an takes the widest view and reads the verse over the whole day: shadows are long as the sun rises in the east, shorten until they are shortest at noon, then lengthen again until they are longest before sunset. So the commentaries name three spans: dawn to sunrise, sunset to sunrise, and the full day's course. The disagreement is over which shade the eye is sent to; all three readings send it to the same Lord.",
+            "bn": "কথাটি আবুল আলিয়ার নিজের, কুরতুবী যেভাবে উদ্ধৃত করেছেন। এটি নবী ﷺ-এর বাণী নয়। মাআরিফুল কুরআন সবচেয়ে প্রশস্ত দৃষ্টিতে আয়াতটিকে গোটা দিনের উপর পড়ে। পূর্বে সূর্য ওঠার সময় ছায়া লম্বা থাকে, তারপর ছোট হতে হতে দুপুরে সবচেয়ে ছোট হয়। তারপর আবার লম্বা হতে থাকে, সূর্য ডোবার আগে হয় সবচেয়ে লম্বা। তাহলে তাফসীরগুলোতে তিনটি সময়ের কথা এল: ফজর থেকে সূর্যোদয়, সূর্যাস্ত থেকে সূর্যোদয়, আর গোটা দিনের পরিক্রমা। মতভেদটা হলো চোখকে কোন ছায়ার দিকে পাঠানো হচ্ছে তা নিয়ে। তিনটি ব্যাখ্যাই চোখকে পাঠায় একই রবের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shade That Could Have Stayed",
+          "bn": "যে ছায়া থেমে থাকতে পারত"
+        },
+        "p": [
+          {
+            "en": "Wa law sha'a la-ja'alahu sakinan: had He willed, He would have made it still. At-Tabari explains sakin as permanent and never passing, stretched out, neither removed nor reduced by the sun. He reports permanent from Ibn 'Abbas; from Mujahid, the sun would not strike it and it would not pass; and from Ibn Zayd, permanent and never passing. Al-Baghawi and al-Muyassar say the same in their own words: fixed and settled, never taken away by the sun.",
+            "bn": "ওয়া লাও শা-আ লাজা'আলাহু সাকিনা: তিনি চাইলে একে স্থির করে রাখতেন। তাবারী সাকিনের ব্যাখ্যা দেন এভাবে: স্থায়ী, যা কখনো সরে না, বিছানো থাকে, সূর্য তাকে সরায় না, কমায়ও না। ইবন আব্বাস থেকে তিনি আনেন এক শব্দ: স্থায়ী। মুজাহিদ থেকে: সূর্য তাকে স্পর্শ করত না, আর তা সরতও না। ইবন যায়দ থেকে: স্থায়ী, কখনো সরে না। বাগাভী আর মুয়াসসারও নিজ নিজ ভাষায় একই কথা বলেন: অটল, স্থির, সূর্য যাকে সরিয়ে নেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi adds two further senses. He reports Ibn 'Abbas as saying the intent is until the Day of Resurrection, and then, under qila, another: had He willed, He would have kept the sun from rising. Ibn Kathir glosses sakin as lasting and unchanging and places beside it two verses of al-Qasas that ask what would happen if Allah made the night endless until the Day of Resurrection, or the day endless (28:71 and 28:72).",
+            "bn": "কুরতুবী আরও দুটি অর্থ যোগ করেন। ইবন আব্বাস থেকে তিনি আনেন, উদ্দেশ্য হলো কিয়ামত পর্যন্ত। তারপর 'কীলা' দিয়ে আরেকটি মত: তিনি চাইলে সূর্যকে উঠতেই দিতেন না। ইবন কাসীর সাকিনের অর্থ করেন চিরস্থায়ী, যা বদলায় না। এর পাশে তিনি রাখেন সূরা কাসাসের দুটি আয়াত, যেখানে প্রশ্ন করা হয়েছে, আল্লাহ যদি রাতকে কিয়ামত পর্যন্ত বিরামহীন করে দিতেন, কিংবা দিনকে বিরামহীন করে দিতেন, তবে কী হতো (২৮:৭১ ও ২৮:৭২)।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an spells out what such stillness would cost. Had He willed, sunlight would have stayed where it fell and shade where it lay, for ever. Light without end would trouble people and every living thing, and shade without end would leave neither people nor other creatures able to survive. In His wisdom He did not do it, and made light and shade both serve human need. The stillness that was possible and not chosen is part of the favour.",
+            "bn": "এমন স্থিরতার মূল্য কী হতো, মাআরিফুল কুরআন তা খুলে বলে। তিনি চাইলে রোদ যেখানে পড়েছে সেখানেই থেকে যেত, ছায়া যেখানে আছে সেখানেই চিরকাল থাকত। সারাক্ষণ রোদ থাকলে মানুষ আর সব প্রাণীর কষ্ট হতো। আবার সারাক্ষণ ছায়া থাকলে মানুষ বা অন্য কোনো প্রাণী টিকতেই পারত না। কিন্তু নিজের হিকমতে তিনি তা করেননি, আলো আর ছায়া দুটোকেই মানুষের প্রয়োজনে কাজে লাগিয়েছেন। যে স্থিরতা সম্ভব ছিল অথচ তিনি বেছে নেননি, সেটাও অনুগ্রহেরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Only Through Its Opposite",
+          "bn": "বিপরীত দিয়েই যাকে চেনা যায়"
+        },
+        "p": [
+          {
+            "en": "Thumma ja'alna-sh-shamsa 'alayhi dalila: then We made the sun a guide over it. The commentaries read dalil in two ways. On the first, the sun is what lets the shade be known at all. Ibn Kathir: were it not that the sun rises upon it, the shade would not be recognised, for an opposite is known only by its opposite. As-Sa'di says nearly the same: had there been no sun, the shade would not be known. Al-Baghawi widens the pair: without the sun no shade would be known, and without light no darkness.",
+            "bn": "সুম্মা জা'আলনাশ শামসা আলাইহি দালীলা: তারপর আমি সূর্যকে করেছি তার উপর দলীল। দলীল শব্দটি তাফসীরে দুইভাবে পড়া হয়েছে। প্রথম পাঠে সূর্যের কারণেই ছায়াকে চেনা যায়। ইবন কাসীর বলেন, সূর্য তার উপর না উঠলে ছায়াকে চেনা যেত না, কারণ বিপরীতকে চেনা যায় কেবল তার বিপরীত দিয়েই। সা'দীর কথাও প্রায় এক: সূর্য না থাকলে ছায়া চেনা যেত না। বাগাভী জোড়াটাকে আরও বড় করেন। সূর্য না থাকলে ছায়া চেনা যেত না, আলো না থাকলে অন্ধকারও না।"
+          },
+          {
+            "en": "At-Tabari reports this reading too, under qila, and gives homely examples of the rule: the sweet is known by the sour, the cold by the hot. Al-Qurtubi frames it in grammar. Dalil here follows the pattern fa'il with the sense of the doer, so the sun is the one that points, showing that the shade is a real thing with a meaning of its own; without the sun the shade would not be known, as darkness would not be known without light.",
+            "bn": "তাবারীও 'কীলা' দিয়ে এ ব্যাখ্যা আনেন, আর নিয়মটা বোঝাতে ঘরোয়া উদাহরণ দেন: টক দিয়ে মিষ্টি চেনা যায়, গরম দিয়ে ঠান্ডা। কুরতুবী একে ব্যাকরণের ভাষায় বলেন। এখানে দলীল শব্দটি ফাঈল ওজনে, কর্তার অর্থে। মানে সূর্য নিজেই নির্দেশ করে, আর দেখিয়ে দেয় যে ছায়া সত্যিকারের একটা জিনিস, তার নিজস্ব একটা অর্থ আছে। সূর্য না থাকলে ছায়া চেনা যেত না, যেমন আলো না থাকলে অন্ধকার চেনা যেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sun That Overtakes It",
+          "bn": "যে সূর্য ছায়াকে গুটিয়ে নেয়"
+        },
+        "p": [
+          {
+            "en": "The second reading makes the sun the shade's pursuer rather than its witness. Ibn Kathir reports Qatada and as-Suddi: a guide that follows it and comes after it until it has come over all of it. At-Tabari gives Mujahid's single word, tahwihi, it takes it in, and Ibn Zayd's: it brought that shade out and went off with it. Al-Qurtubi supplies the grammar: dalil may also carry a passive sense, like qatil, slain, and khadib, dyed, so the meaning is that We guided the sun to the shade until it took it away, We made it follow the shade.",
+            "bn": "দ্বিতীয় পাঠে সূর্য ছায়ার সাক্ষী নয়, তার পিছু ধাওয়াকারী। ইবন কাসীর কাতাদা ও সুদ্দী থেকে আনেন: এমন পথপ্রদর্শক, যে ছায়ার পেছনে পেছনে চলে, যতক্ষণ না পুরোটাকে ঢেকে ফেলে। তাবারী মুজাহিদের এক শব্দের ব্যাখ্যা আনেন, তাহবীহি, সূর্য তাকে নিজের মধ্যে টেনে নেয়। আর ইবন যায়দের কথা: সূর্য ছায়াটাকে বের করে এনেছে, তারপর তাকে নিয়ে চলে গেছে। কুরতুবী এর ব্যাকরণও দেন। দলীল শব্দে কর্মবাচ্যের অর্থও থাকতে পারে, যেমন কাতীল (নিহত) বা খাদীব (রঙে রাঙানো)। তখন অর্থ হয়: আমি সূর্যকে ছায়ার দিকে চালিয়েছি, শেষে সূর্য তাকে সরিয়ে নিয়েছে। আমি সূর্যকে ছায়ার পিছে লাগিয়ে দিয়েছি।"
+          },
+          {
+            "en": "At-Tabari's own paraphrase holds both elements: then We showed you, O people, by the sun's erasing the shade when it rises upon it, that the shade is a creation of your Lord, which He brings into being when He wills and ends when He wants. Al-Muyassar calls the sun a sign by whose states the shade's states are inferred. Each reading has weighty names behind it, and this article leaves the two side by side.",
+            "bn": "তাবারীর নিজের ব্যাখ্যায় দুটি দিকই আছে, মুছে দেওয়া আর দেখিয়ে দেওয়া। তাঁর ভাষায় অর্থ দাঁড়ায়: হে মানুষ, সূর্য উঠে ছায়াকে মুছে দেয়, আর এর মাধ্যমে আমি তোমাদের দেখিয়েছি যে ছায়া তোমাদের রবের এক সৃষ্টি। তিনি চাইলে তাকে অস্তিত্বে আনেন, চাইলে মিলিয়ে দেন। মুয়াসসার সূর্যকে বলে এমন এক নিদর্শন, যার অবস্থা দেখে ছায়ার অবস্থা বোঝা যায়। দুই পাঠের পেছনেই ভারী নাম আছে, আর এই লেখা দুটিকেই পাশাপাশি রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zill at Dawn, Fay' at Dusk",
+          "bn": "সকালের যিল্ল, বিকেলের ফাই"
+        },
+        "p": [
+          {
+            "en": "The verse says zill, and al-Qurtubi gathers the language notes on it and its partner word, fay'. Abu 'Ubayda: zill belongs to the morning and fay' to the evening, because it returns after the sun has passed its height; it is called fay' because it has returned, fa'a, from the eastern side to the western. Al-Qurtubi adds a line by the poet Humayd ibn Thawr that pairs the shade with the cool of the forenoon and the fay' with the cool of the evening.",
+            "bn": "আয়াতে শব্দটি যিল্ল। কুরতুবী এ শব্দ আর তার জোড়া শব্দ ফাই নিয়ে ভাষাবিদদের কথা জড়ো করেন। আবু উবাইদার মতে যিল্ল সকালের, ফাই বিকেলের। কারণ সূর্য মাথার উপর থেকে ঢলে পড়ার পর ছায়া ফিরে আসে। একে ফাই বলা হয়, কারণ তা পূর্ব দিক থেকে পশ্চিম দিকে ফিরে এসেছে, আরবিতে ফা-আ। কুরতুবী কবি হুমাইদ ইবন সাওরের একটি পঙক্তিও আনেন, যেখানে যিল্লের সঙ্গে জুড়ে আছে দুপুরের আগের শীতলতা, আর ফাইয়ের সঙ্গে সন্ধ্যার শীতলতা।"
+          },
+          {
+            "en": "Ibn as-Sikkit, as al-Qurtubi quotes him, draws the line by what does the erasing: zill is what the sun has erased, and fay' is what has erased the sun. Al-Baghawi gives this same distinction under Abu 'Ubayda's name, so the two books credit it differently. Abu 'Ubayda also relays a wider usage from Ru'ba: wherever the sun was and then left is both fay' and zill, and wherever it never was is zill. On the morning account, the verse's word sits well with the majority reading.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে ইবনুস সিক্কীত পার্থক্যটা টানেন কে কাকে মুছে দেয় তা দিয়ে। সূর্য যাকে মুছে দিয়েছে তা যিল্ল, আর যা সূর্যকে মুছে দিয়েছে তা ফাই। বাগাভী এই একই পার্থক্য আনেন আবু উবাইদার নামে। অর্থাৎ দুই কিতাব কথাটা দুজনের নামে দিয়েছে। আবু উবাইদা রু'বা থেকে আরও প্রশস্ত এক ব্যবহারের কথা বলেন। যেখানে সূর্য ছিল, তারপর সরে গেছে, তা ফাইও, যিল্লও। আর যেখানে সূর্য কখনো পড়েনি, তা যিল্ল। সকালের ছায়াকে যিল্ল বলার হিসাব ধরলে আয়াতের শব্দটি অধিকাংশের ব্যাখ্যার সঙ্গেই মিলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Order Hides the Orderer",
+          "bn": "শৃঙ্খলা যখন স্রষ্টাকে আড়াল করে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws the widest lesson. Allah has tied created things to causes, crops to land, water and air, light to the sun and moon, rain to clouds, and bound cause to effect so firmly that the sun and moon have kept their courses for centuries, needing no repair. That firmness was proof of His power and wisdom, it says, yet it is what made people neglectful of Him. Seeing every effect tied to a visible cause, they fixed their eyes on the causes and took them for the real makers.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে সবচেয়ে বড় শিক্ষাটা বের করে। আল্লাহ সৃষ্টিকে কার্যকারণের সঙ্গে বেঁধে দিয়েছেন। ফসল জমি, পানি আর বাতাসের সঙ্গে, আলো সূর্য আর চাঁদের সঙ্গে, বৃষ্টি মেঘের সঙ্গে। কারণ আর ফলকে তিনি এত শক্ত করে বেঁধেছেন যে শতাব্দীর পর শতাব্দী সূর্য আর চাঁদ নিজের পথে চলছে, কোনো মেরামত লাগেনি। এই দৃঢ়তা তাঁর কুদরত আর হিকমতের প্রমাণ ছিল। অথচ এটাই মানুষকে তাঁর ব্যাপারে গাফেল করে দিল। প্রতিটি ফলকে দৃশ্যমান কারণের সঙ্গে বাঁধা দেখে তারা চোখ আটকে রাখল কারণের উপর, আর সেগুলোকেই আসল স্রষ্টা ভাবতে শুরু করল।"
+          },
+          {
+            "en": "Prophets were sent and books revealed, it continues, to lift people above that shortsightedness, and these verses point to it. The next verse carries the picture on: thumma qabadnahu ilayna qabdan yasira, then We draw it in to Us, a gentle drawing in (25:46). Ma'arif adds that Allah is beyond body and direction, so the drawing in means the shade shortens by His power. None of the commentaries fetched for this verse attaches a hadith to it. The same condition, had We willed, returns a few verses on, at 25:51.",
+            "bn": "মাআরিফুল কুরআন আরও বলে, এই সংকীর্ণ দৃষ্টি থেকে মানুষকে উপরে তুলতেই নবীদের পাঠানো হয়েছে, কিতাব নাযিল হয়েছে, আর এ আয়াতগুলো সেদিকেই ইশারা করে। পরের আয়াত ছবিটাকে এগিয়ে নেয়: সুম্মা কাবাদনাহু ইলাইনা কাবদাই ইয়াসীরা, তারপর আমি তাকে নিজের দিকে গুটিয়ে আনি, ধীরে ধীরে (২৫:৪৬)। মাআরিফুল কুরআন মনে করিয়ে দেয়, আল্লাহ দেহ ও দিকের ঊর্ধ্বে, তাই গুটিয়ে আনার মানে তাঁর কুদরতে ছায়া ছোট হয়ে আসে। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। ইচ্ছার একই শর্ত, 'আমি চাইলে', কয়েক আয়াত পরে ২৫:৫১-এ আবার আসে।"
+          }
+        ]
+      }
+    ]
+  },
   "25:47": {
     "sections": [
       {
