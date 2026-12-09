@@ -743,6 +743,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Warning Right After the Hour",
+          "bn": "কিয়ামতের ঘোষণার পরপরই সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "Fa-la yasuddannaka 'anha man la yu'minu biha wa-ttaba'a hawahu fa-tarda: so let not whoever does not believe in it and follows his desire turn you away from it, or you will perish. The verse is ten Arabic words, and it is still part of the address at Tuwa, where Musa (AS) heard his Lord speak to him by the fire. It opens with fa, so, which ties it to what came just before: 20:15, where Allah says the Hour is coming, that He almost keeps it hidden, so that every soul is repaid for what it strives for.",
+            "bn": "ফালা ইয়াসুদ্দান্নাকা আনহা মান লা ইউ'মিনু বিহা ওয়াত্তাবাআ হাওয়াহু ফাতারদা: যে তাতে বিশ্বাস করে না আর নিজের খেয়ালখুশির অনুসরণ করে, সে যেন তোমাকে তা থেকে ফিরিয়ে না রাখে, নইলে তুমি ধ্বংস হয়ে যাবে। আরবিতে আয়াতটি দশটি শব্দের। তুওয়া উপত্যকায় আগুনের কাছে মূসা (আঃ) যে সম্বোধন শুনছিলেন, এটি তারই অংশ। শুরুতে আছে ফা, অর্থাৎ কাজেই। এই অব্যয় আয়াতটিকে বেঁধে দেয় ঠিক আগের ২০:১৫ আয়াতের সঙ্গে। সেখানে আল্লাহ বলেছেন, কিয়ামত আসবেই, তিনি তা প্রায় গোপন রাখেন, যাতে প্রত্যেক প্রাণ নিজের চেষ্টার প্রতিদান পায়।"
+          },
+          {
+            "en": "In 20:14 Allah names Himself and commands worship and prayer. In 20:15 He announces the Hour. Then, before the question about the staff in 20:17 and the signs that follow, comes this warning, and it is about a person. The first thing said after the Hour is announced is not a description of its terrors but a caution about who might turn a listener away from it. The verse treats the Hour as something one can be turned from, and it places the danger in another human being.",
+            "bn": "২০:১৪ আয়াতে আল্লাহ নিজের পরিচয় দিয়েছেন, ইবাদত আর নামাযের আদেশ দিয়েছেন। ২০:১৫ আয়াতে ঘোষণা করেছেন কিয়ামতের কথা। এরপর ২০:১৭ আয়াতে লাঠি নিয়ে প্রশ্ন আর তারপরের নিদর্শনগুলো আসার আগেই এসেছে এই সতর্কবাণী, আর তা একজন মানুষকে নিয়ে। কিয়ামতের ঘোষণার পর প্রথম কথাটি তার বিভীষিকার বর্ণনা নয়। প্রথম কথাটি হলো, কে শ্রোতাকে তা থেকে ফিরিয়ে দিতে পারে, সে বিষয়ে সাবধানতা। আয়াতের চোখে কিয়ামত এমন জিনিস, যা থেকে মানুষকে ফিরিয়ে রাখা যায়। আর বিপদটা সে দেখায় আরেকজন মানুষের মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hour Behind 'Anha",
+          "bn": "আনহা সর্বনামের পেছনে কিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Two feminine pronouns carry the verse: 'anha, from it, and biha, in it. At-Tabari, al-Baghawi and as-Sa'di take both to mean the Hour of the verse before. Al-Baghawi glosses the opening as: let him not divert you from belief in the Hour. The Muyassar, written as an address to Musa, has: let not whoever does not credit its occurrence and does not work for it divert you from believing in it and making ready for it. On this reading the verse completes 20:15 by naming what threatens it.",
+            "bn": "আয়াতের ভার বইছে দুটি স্ত্রীলিঙ্গ সর্বনাম: আনহা, তা থেকে, আর বিহা, তাতে। তাবারী, বাগাভী ও সা'দী দুটিকেই ধরেছেন আগের আয়াতের কিয়ামত অর্থে। বাগাভী শুরুর অংশের ব্যাখ্যা দেন এভাবে: সে যেন তোমাকে কিয়ামতের প্রতি ঈমান থেকে সরিয়ে না দেয়। মুয়াসসার মূসাকে সম্বোধন করেই লেখে: যে কিয়ামত ঘটবে বলে বিশ্বাস করে না, তার জন্য কোনো আমলও করে না, সে যেন তোমাকে তার প্রতি ঈমান আর তার প্রস্তুতি থেকে সরিয়ে না দেয়। এই পাঠে আয়াতটি ২০:১৫-এর কথাকে পূর্ণ করে, কিয়ামতের বিশ্বাসকে কী হুমকিতে ফেলে তা জানিয়ে।"
+          },
+          {
+            "en": "At-Tabari records another view, introduced with the words some of them claimed: that the pronoun in 'anha alludes to iman, belief, treated as feminine in the sense of the deed, the way 16:119 says min ba'diha, after it, pointing to an act it has not named. At-Tabari answers it directly. Belief has not been mentioned in this place for the pronoun to refer back to; the Hour has been mentioned, so the pronoun belongs to it more fittingly. The two sides are his and that unnamed group's, and the reasoning given is his.",
+            "bn": "তাবারী আরেকটি মত উল্লেখ করেন, শুরু করেন এই কথায়: তাদের কেউ কেউ দাবি করত। তাদের মতে আনহা সর্বনামটি ইঙ্গিত করছে ঈমানের দিকে। আমল অর্থে ধরে একে স্ত্রীলিঙ্গ বলা হয়েছে, যেমন ১৬:১১৯ আয়াতে মিন বা'দিহা, তার পরে, এমন এক কাজের দিকে ইঙ্গিত করে, যার নাম সেখানে নেওয়া হয়নি। তাবারী সরাসরি এর জবাব দেন। এই জায়গায় ঈমানের কোনো উল্লেখই আসেনি যে সর্বনাম তার দিকে ফিরবে। উল্লেখ এসেছে কিয়ামতের, তাই সর্বনামটি তারই হওয়া বেশি সংগত। মতভেদের দুই পক্ষ: এক পক্ষে তাবারী, অন্য পক্ষে নাম-না-জানা সেই দল। যুক্তিটি তাবারীর নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept From Belief or Readiness",
+          "bn": "ঈমান থেকে, নাকি প্রস্তুতি থেকে"
+        },
+        "p": [
+          {
+            "en": "The commentators also vary on what exactly a person is kept from. At-Tabari explains the verb yasuddannaka as yaruddannaka, let him not turn you back, and supplies its object: from at-ta'ahhub li-s-sa'a, making ready for the Hour. Al-Qurtubi has: let him not divert you from belief in it and assent to it. Al-Baghawi keeps to belief in the Hour. As-Sa'di widens it to belief in the Hour, belief in the recompense, and working for that.",
+            "bn": "ঠিক কোন জিনিস থেকে ফিরিয়ে রাখা হয়, সে ব্যাপারেও তাফসীরকারদের কথায় তারতম্য আছে। তাবারী ইয়াসুদ্দান্নাকা ক্রিয়ার ব্যাখ্যা করেন ইয়ারুদ্দান্নাকা দিয়ে, অর্থাৎ সে যেন তোমাকে ফিরিয়ে না দেয়। এর সঙ্গে তিনি জুড়ে দেন: আত-তাআহহুব লিস-সাআহ থেকে, মানে কিয়ামতের জন্য তৈরি হওয়া থেকে। কুরতুবীর ব্যাখ্যা: সে যেন তোমাকে তার প্রতি ঈমান আর তাকে সত্য বলে মানা থেকে সরিয়ে না দেয়। বাগাভী থেমেছেন কিয়ামতের প্রতি ঈমানে। সা'দী পরিধি বাড়িয়ে বলেছেন কিয়ামতে ঈমান, প্রতিদানে ঈমান আর সেজন্য আমল।"
+          },
+          {
+            "en": "The readings form a range more than a quarrel. One stresses the heart's assent; another stresses the readiness that belongs with it. At-Tabari himself, explaining fa-tarda, names both in one sentence: one perishes by being turned from preparing for the Hour and from belief in it, and in Allah raising the creation from their graves for it after they have passed away. Taken together, the glosses describe a believer who affirms the Hour and lives as one expecting it, and an obstruction that can work on either.",
+            "bn": "এই ব্যাখ্যাগুলো যতটা না বিরোধ, তার চেয়ে বেশি একটা বিস্তার। কেউ জোর দিয়েছেন অন্তরের স্বীকৃতিতে, কেউ জোর দিয়েছেন সেই স্বীকৃতির সঙ্গে যে প্রস্তুতি থাকার কথা তাতে। ফাতারদার ব্যাখ্যায় তাবারী নিজেই দুটোকে এক বাক্যে রেখেছেন। কিয়ামতের প্রস্তুতি থেকে, তার প্রতি ঈমান থেকে, আর মৃত্যুর পর আল্লাহ সৃষ্টিকে কবর থেকে তার জন্য ওঠাবেন, এই বিশ্বাস থেকে কেউ ফিরে গেলে সে ধ্বংস হয়। সব ব্যাখ্যা মিলিয়ে ছবিটা দাঁড়ায় এমন এক মুমিনের, যে কিয়ামত মানে এবং তার অপেক্ষায় থাকা মানুষের মতো জীবন কাটায়। আর বাধাটা আঘাত হানতে পারে এর যে কোনো একটিতে।"
+          },
+          {
+            "en": "Who, then, is man la yu'minu biha, the person who does not believe in it? At-Tabari describes him in four clauses: he does not affirm that the Hour will arise, does not believe in the raising after death, hopes for no reward and fears no punishment. As-Sa'di calls him a disbeliever in the Hour who does not hold that it will happen. The last two of at-Tabari's clauses matter for what follows. A person who expects nothing and dreads nothing has nothing holding him back, and his ease can make restraint look foolish to anyone beside him.",
+            "bn": "তাহলে মান লা ইউ'মিনু বিহা, যে তাতে বিশ্বাস করে না, সে কে? তাবারী চারটি কথায় তার বর্ণনা দেন। সে স্বীকার করে না যে কিয়ামত সংঘটিত হবে। মৃত্যুর পর পুনরুত্থানে বিশ্বাস করে না। কোনো সওয়াবের আশা রাখে না, কোনো শাস্তির ভয়ও করে না। সা'দী তাকে বলেন কিয়ামত অস্বীকারকারী, যে তা ঘটবে বলে বিশ্বাস রাখে না। তাবারীর শেষ দুটি কথা পরের আলোচনার জন্য জরুরি। যে কিছু আশা করে না, কিছুর ভয়ও করে না, তাকে থামানোর মতো কিছু নেই। আর তার এই নিশ্চিন্ত ভাব পাশের মানুষের চোখে সংযমকে বোকামি বানিয়ে দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken to Musa, Heard by All",
+          "bn": "মূসাকে বলা, সবার শোনার জন্য"
+        },
+        "p": [
+          {
+            "en": "Who is being addressed? The verb is second person singular, and at-Tabari and the Muyassar both insert ya Musa, O Musa, into their glosses: the words continue the conversation at Tuwa. Ibn Kathir reads it otherwise. In the Arabic he says the ones intended by this address are the individual mukallafs, the people charged with obligations, and he paraphrases: do not follow the way of whoever denies the Hour. The English abridgement of his work carries the same view, that the address is directed towards all individuals who are responsible.",
+            "bn": "কাকে সম্বোধন করা হচ্ছে? ক্রিয়াটি একবচন, সরাসরি সামনের জনকে বলা। তাবারী ও মুয়াসসার দুজনেই নিজেদের ব্যাখ্যায় ইয়া মূসা, হে মূসা, যোগ করেছেন। তাঁদের পাঠে কথাগুলো তুওয়ার সেই কথোপকথনেরই ধারাবাহিকতা। ইবন কাসীর ভিন্নভাবে পড়েন। আরবি তাফসীরে তিনি বলেন, এই সম্বোধনের উদ্দিষ্ট হলো আলাদা আলাদা মুকাল্লাফ, অর্থাৎ যাদের উপর শরীয়তের দায়িত্ব আছে। তারপর ব্যাখ্যা করেন: কিয়ামত অস্বীকারকারীর পথে চলো না। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই মত: সম্বোধনটি দায়িত্বপ্রাপ্ত প্রত্যেক মানুষের প্রতি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an holds both in view. It says Musa (AS) is cautioned by Allah lest he be led away by the disbelievers and become negligent about the Day of Judgement. It then adds that a prophet and messenger, who is impeccable, cannot commit such a lapse, and that a warning addressed to him is meant to warn his followers and mankind at large to be cautious. The sides, then, are at-Tabari and the Muyassar, who name Musa as the one spoken to, and Ibn Kathir, who names every responsible person.",
+            "bn": "মাআরিফুল কুরআন দুটো দিকই সামনে রাখে। সেখানে বলা হয়েছে, আল্লাহ মূসা (আঃ)-কে সতর্ক করছেন, যাতে তিনি কাফিরদের টানে কিয়ামত দিবসের ব্যাপারে উদাসীন না হন। এরপর যোগ করা হয়েছে, একজন নিষ্পাপ নবী ও রাসূলের পক্ষে এমন বিচ্যুতি সম্ভব নয়। তাঁকে উদ্দেশ করে এই সতর্কবাণী দেওয়ার উদ্দেশ্য হলো তাঁর অনুসারীদের এবং গোটা মানবজাতিকে সাবধান করা। তাহলে মতভেদের এক দিকে তাবারী ও মুয়াসসার, যাঁরা সম্বোধিত হিসেবে মূসার নাম বলেন। অন্য দিকে ইবন কাসীর, যিনি দায়িত্বপ্রাপ্ত প্রত্যেক মানুষকে বোঝান।"
+          },
+          {
+            "en": "Either way, the reader stands inside the warning. If the words are spoken to Musa (AS), a reader overhears what Allah chose to say to the one He had just told, in 20:13, that He had chosen him. If they are addressed to every mukallaf, the reader is spoken to directly. Neither reading lets the listener treat the warning as meant for someone else, and neither lets the reader imagine that faith in the Last Day is safe from the company one keeps.",
+            "bn": "যেভাবেই পড়া হোক, পাঠক এই সতর্কবাণীর ভেতরেই দাঁড়িয়ে। কথাগুলো যদি মূসা (আঃ)-কে বলা হয়, তবে পাঠক শুনছেন আল্লাহ এমন একজনকে কী বললেন, যাঁকে তিনি ২০:১৩ আয়াতে এইমাত্র জানিয়েছেন যে তাঁকে বেছে নিয়েছেন। আর যদি তা প্রত্যেক মুকাল্লাফের প্রতি হয়, তবে পাঠককে সরাসরিই বলা হচ্ছে। কোনো পাঠেই শ্রোতা ভাবতে পারেন না যে কথাটা অন্য কারও জন্য। কোনো পাঠেই এ ধারণার সুযোগ নেই যে সঙ্গীদের প্রভাব থেকে শেষ দিনের ঈমান আপনাআপনি নিরাপদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Desire Named Beside Denial",
+          "bn": "অস্বীকারের পাশে প্রবৃত্তি"
+        },
+        "p": [
+          {
+            "en": "The verse gives the obstructer two marks joined by wa, and: he does not believe in the Hour, and he follows his hawa, his desire. At-Tabari glosses the second: he followed the desire of his own soul and opposed Allah's command and His prohibition. Al-Baghawi says the meaning is that he opposed Allah's command. Ibn Kathir describes such people as those who have turned to their pleasures in their worldly life, disobeyed their Master and followed their desire, and he adds: whoever agrees with them in that has failed and lost.",
+            "bn": "আয়াতটি বাধাদানকারীর দুটি আলামত বলে, মাঝখানে ওয়া, অর্থাৎ এবং। সে কিয়ামতে বিশ্বাস করে না, আর সে নিজের হাওয়া, মানে প্রবৃত্তির অনুসরণ করে। দ্বিতীয়টির ব্যাখ্যায় তাবারী বলেন, সে নিজের মনের খেয়ালের পেছনে চলেছে, আর আল্লাহর আদেশ ও নিষেধের বিরোধিতা করেছে। বাগাভী বলেন, এর মানে সে আল্লাহর আদেশের বিরোধিতা করেছে। ইবন কাসীর এমন লোকদের বর্ণনা দেন এভাবে: তারা দুনিয়ার ভোগবিলাসের দিকে ঝুঁকেছে, নিজেদের মালিকের নাফরমানি করেছে আর প্রবৃত্তির পেছনে চলেছে। সঙ্গে তিনি যোগ করেন, এতে যে তাদের সঙ্গে একমত হলো, সে ব্যর্থ হলো, ক্ষতিগ্রস্ত হলো।"
+          },
+          {
+            "en": "On these glosses the second mark is not an opinion but a way of living: preferring what the self wants to what Allah has commanded and forbidden. The two marks sit together in one clause. That gives a reader a simple question to carry to any voice that argues against the Last Day. Besides what it claims about the Hour, what does denying the Hour leave its holder free to do? And what is it quietly asking the listener to give up?",
+            "bn": "এসব ব্যাখ্যা অনুযায়ী দ্বিতীয় আলামতটি কোনো মতামত নয়, একটা জীবনধারা। আল্লাহ যা আদেশ করেছেন আর যা নিষেধ করেছেন, তার চেয়ে নিজের মন যা চায় তাকে আগে রাখা। আয়াতে দুটি আলামত পাশাপাশি, একই বাক্যাংশে। এতে পাঠকের হাতে একটা সহজ প্রশ্ন আসে, যা শেষ দিনের বিরুদ্ধে কথা বলা যে কোনো কণ্ঠের সামনে রাখা যায়। কিয়ামত নিয়ে সে যা দাবি করে, তার বাইরে কিয়ামত অস্বীকার করে সে নিজে কী করার ছাড়পত্র পায়? আর শ্রোতাকে চুপচাপ কী ছেড়ে দিতে বলছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Doubter Who Recruits",
+          "bn": "যে সন্দেহ ছড়িয়ে দল ভারী করে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the verse its fullest portrait. The person to be wary of disbelieves in the Hour and does not hold that it will happen. He strives in doubting it and in making others doubt; he disputes about it with falsehood and raises whatever shubuhat, specious objections, he is able to. In all of it he follows his desire. His aim, says as-Sa'di, is not to reach the truth; the furthest he aims at is following his desire. So beware, he says, of lending an ear to anyone in this condition, or accepting anything of his words and deeds.",
+            "bn": "আয়াতটির সবচেয়ে পূর্ণ ছবি আঁকেন সা'দী। যার ব্যাপারে সাবধান থাকতে হবে, সে কিয়ামত অস্বীকার করে, তা ঘটবে বলে বিশ্বাস রাখে না। সে নিজেও সন্দেহ করে, অন্যের মনেও সন্দেহ ঢোকানোর চেষ্টা চালায়। বাতিল যুক্তি দিয়ে তর্ক করে, আর যতটা পারে শুবুহাত, মানে ধোঁকাপূর্ণ আপত্তি, দাঁড় করায়। এর সবকিছুতে সে প্রবৃত্তির অনুসরণ করে। সা'দী বলেন, তার উদ্দেশ্য সত্যে পৌঁছানো নয়। বড়জোর সে চায় নিজের খেয়ালখুশি মেনে চলতে। তাই তিনি সাবধান করেন, এমন অবস্থার মানুষের কথায় কান দেবেন না, তার কথা বা কাজের কিছুই গ্রহণ করবেন না।"
+          },
+          {
+            "en": "Why this warning? As-Sa'di answers that such a person is among the most feared dangers to the believer, through his insinuation and his deceit, and because souls are made to imitate and follow those of their own kind. The danger he names is not the force of the argument. It is the ordinary human pull toward resembling the people one sits with, joined to an obstructer who keeps talking, with doubt as his method and desire as his goal.",
+            "bn": "এই সতর্কবাণী কেন? সা'দীর উত্তর: মুমিনের জন্য যত বিপদের ভয় আছে, এমন লোক তার মধ্যে সবচেয়ে ভয়ের একটি। কারণ সে কুমন্ত্রণা দেয়, ধোঁকা দেয়। আর মানুষের মন স্বভাবগতভাবেই নিজের মতো মানুষদের অনুকরণ করে, তাদের পেছনে চলে। তিনি যে বিপদের কথা বলছেন, তা যুক্তির জোর নয়। তা হলো পাশে বসা মানুষের মতো হয়ে যাওয়ার সেই সাধারণ মানবিক টান। সঙ্গে থাকে এমন এক বাধাদানকারী, যে কথা বলেই চলে। সন্দেহ তার কৌশল, প্রবৃত্তি তার লক্ষ্য।"
+          },
+          {
+            "en": "He then draws the verse wider. In it, he says, is a tanbih and an ishara, an alert and a pointer, to beware of every caller to falsehood who turns people from the faith that is obligatory or from its completion, or who plants a doubt in the heart, and to beware of looking into books that contain such things. By calling it an alert and a pointer he marks it as an extension drawn from the verse rather than its literal statement. The verse's own subject remains the man who denies the Hour.",
+            "bn": "এরপর তিনি আয়াতের পরিসর আরও বাড়ান। তাঁর মতে এতে আছে তাম্বীহ ও ইশারা, অর্থাৎ সতর্কতা আর ইঙ্গিত। সতর্ক থাকতে হবে বাতিলের প্রতি আহ্বানকারী প্রত্যেকের ব্যাপারে, যে ফরয ঈমান থেকে বা ঈমানের পূর্ণতা থেকে মানুষকে ফিরিয়ে রাখে, কিংবা অন্তরে সন্দেহ ঢুকিয়ে দেয়। সতর্ক থাকতে হবে এমন কথায় ভরা বইপত্র ঘাঁটার ব্যাপারেও। একে সতর্কতা আর ইঙ্গিত বলে তিনি বুঝিয়ে দেন, এটা আয়াতের শাব্দিক বক্তব্য নয়, আয়াত থেকে টেনে আনা এক সম্প্রসারণ। আয়াতের নিজের বিষয় থেকে যায় কিয়ামত অস্বীকারকারী মানুষটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word for the Fall",
+          "bn": "এক শব্দে পতনের ছবি"
+        },
+        "p": [
+          {
+            "en": "The verse ends on a single word, fa-tarda, so you perish. Every commentator fetched for this verse glosses it with the verb of perishing. Ibn Kathir pairs it: tahlik wa-ta'tab, you perish and are ruined, and cites 92:11, where a man's wealth will not avail him idha taradda, when he goes down; the English abridgement renders that verse as when he goes down in destruction. As-Sa'di pairs it differently: tahlik wa-tashqa, you perish and become wretched, if you follow the path of the one who turns people from the Hour.",
+            "bn": "আয়াত শেষ হয় একটিমাত্র শব্দে, ফাতারদা, তাহলে তুমি ধ্বংস হবে। এই আয়াতের জন্য যত তাফসীর দেখা হয়েছে, সবগুলোই শব্দটির অর্থ করেছে ধ্বংস হওয়া। ইবন কাসীর জোড়া শব্দে বলেন: তাহলিকু ওয়া তা'তাবু, তুমি ধ্বংস হবে, বরবাদ হবে। সঙ্গে তিনি উদ্ধৃত করেন ৯২:১১ আয়াত, যেখানে বলা হয়েছে, ইযা তারাদ্দা, যখন সে নিচে পড়ে যাবে, তখন তার সম্পদ তার কোনো কাজে আসবে না। তাঁর তাফসীরের ইংরেজি সংস্করণ এর অর্থ করেছে, যখন সে ধ্বংসের মধ্যে নেমে যাবে। সা'দী জোড়াটা করেন অন্যভাবে: তাহলিকু ওয়া তাশকা, তুমি ধ্বংস হবে, হতভাগা হবে, যদি কিয়ামত থেকে ফিরিয়ে রাখা লোকের পথ ধরো।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note of grammar: fa-tarda stands in the position of nasb, the subjunctive mood, as the answer to the prohibition. The perishing, that is, hangs on the thing forbidden: should the turning-away happen, the ruin follows. At-Tabari spells out the same condition in his gloss, that one perishes if one is turned from preparing for the Hour and from belief in it, through the obstruction of one who disbelieves in it. The ruin is a consequence named in advance, as a warning, so that it need never arrive.",
+            "bn": "কুরতুবী একটি ব্যাকরণগত কথা যোগ করেন: ফাতারদা শব্দটি নসবের অবস্থানে আছে, নিষেধের জবাব হিসেবে। অর্থাৎ ধ্বংসটা ঝুলে আছে নিষিদ্ধ কাজটির উপর। ফিরে যাওয়াটা ঘটলে তবেই ধ্বংস আসে। তাবারীও তাঁর ব্যাখ্যায় একই শর্ত খুলে বলেন। কিয়ামত অস্বীকারকারীর বাধায় কেউ যদি কিয়ামতের প্রস্তুতি থেকে আর তার প্রতি ঈমান থেকে ফিরে যায়, তবে সে ধ্বংস হয়। এই ধ্বংস আগেভাগে জানিয়ে দেওয়া এক পরিণতি। সতর্ক করার জন্যই তা বলা, যাতে তা কখনো আসতে না পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Roots at Tuwa",
+          "bn": "তুওয়ায় ঈমানের তিন মূল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes with a wider observation. Here, he says, Allah has mentioned belief in Him, His worship, and belief in the Last Day, because these three are the roots of faith and the pillar of the religion. When they are complete, the matter of the religion is complete; it falls short, or is lost, as they fall short, or as any one of them does. Read in order, the address at Tuwa names Allah and commands His worship in 20:14, announces the Hour in 20:15, and guards belief in it here.",
+            "bn": "সা'দী শেষ করেন আরও বড় একটি পর্যবেক্ষণ দিয়ে। তিনি বলেন, এখানে আল্লাহ উল্লেখ করেছেন তাঁর প্রতি ঈমান, তাঁর ইবাদত আর আখিরাতের প্রতি ঈমান। কারণ এই তিনটিই ঈমানের মূল আর দ্বীনের খুঁটি। এগুলো পূর্ণ হলে দ্বীনের ব্যাপারটিও পূর্ণ হয়। এগুলোতে বা এর কোনো একটিতে ঘাটতি হলে দ্বীনেও ঘাটতি আসে, কিংবা দ্বীন হারিয়ে যায়। ক্রম ধরে পড়লে দেখা যায়, তুওয়ার সম্বোধন ২০:১৪ আয়াতে আল্লাহর নাম বলে তাঁর ইবাদতের আদেশ দেয়, ২০:১৫ আয়াতে কিয়ামতের ঘোষণা দেয়, আর এখানে সেই বিশ্বাসকে পাহারা দেয়।"
+          },
+          {
+            "en": "He sets this beside 2:62, which he calls the scale by which the felicity and the wretchedness of the communities given the Book are weighed, and which also joins belief in Allah, the Last Day and righteous action. None of the tafsir texts fetched for this verse attaches a hadith to it, so no narration is cited here. What the verse offers stands on its own: a warning aimed at the voices that would talk a listener out of the Hour.",
+            "bn": "এর পাশে তিনি রাখেন ২:৬২ আয়াতকে। তাঁর ভাষায়, কিতাবপ্রাপ্ত সম্প্রদায়গুলোর সৌভাগ্য আর দুর্ভাগ্য মাপার মানদণ্ড এই আয়াত, আর তাতেও একসঙ্গে এসেছে আল্লাহর প্রতি ঈমান, শেষ দিন আর নেক আমল। এই আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো বর্ণনা উদ্ধৃত হয়নি। আয়াত নিজেই যথেষ্ট বলে। তার সতর্কবাণীর লক্ষ্য সেইসব কণ্ঠ, যারা শ্রোতাকে কিয়ামতের বিশ্বাস থেকে কথার জোরে সরিয়ে নিতে চায়।"
+          },
+          {
+            "en": "The verse describes a kind of person, one who denies the Hour and follows his desire, and warns against being turned by him. It describes what the text describes and licenses nothing against any living person or community. The caution it asks for is inward, about what one listens to and lets settle in the heart. The practical question it leaves is plain. Whose doubts have I been hosting, and has my readiness for the Hour grown thinner since?",
+            "bn": "আয়াতটি এক ধরনের মানুষের বর্ণনা দেয়, যে কিয়ামত অস্বীকার করে আর প্রবৃত্তির পেছনে চলে। আর সাবধান করে, তার কারণে যেন কেউ ফিরে না যায়। আয়াত শুধু ততটুকুই বলে, যতটুকু তার শব্দে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর সতর্কতা ভেতরের দিকে: কী শুনছি, আর কী অন্তরে জায়গা পাচ্ছে। শেষে আয়াত একটা সোজা প্রশ্ন রেখে যায়। কার সন্দেহকে আমি মনে জায়গা দিয়ে চলেছি? আর তারপর থেকে কিয়ামতের জন্য আমার প্রস্তুতি কি পাতলা হয়ে গেছে?"
+          }
+        ]
+      }
+    ]
+  },
   "20:18": {
     "sections": [
       {

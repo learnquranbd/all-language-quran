@@ -48073,6 +48073,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard the prayer in its time and in its stillness, and never let an appetite walk ahead of it; losing the prayer is how the rest of the religion is lost.",
     "lessonBn": "নামাযকে তার ওয়াক্তে আর তার স্থিরতায় আগলে রাখুন, কোনো লালসাকে তার আগে হাঁটতে দেবেন না। নামায হারালেই দ্বীনের বাকি সব একে একে হারিয়ে যায়।"
+  },
+  "20:16": {
+    "reflectionEn": "Right after telling Musa (AS) that the Hour is coming, Allah warns him, and through him every listener: let no one turn you from it who does not believe in it and follows his own desire, or you will perish. The warning names a person, not an argument. Two marks identify him: he denies the Hour, and he does whatever he wants. Such a voice rarely says, leave your faith. It plants a small doubt, smiles at preparation as naive, and makes this moment feel like all there is. Hearts take on the colour of their company. So the question is not only what I believe about the Last Day, but whose voice I let decide how much it weighs on my choices.",
+    "reflectionBn": "কিয়ামত আসবেই, মূসা (আঃ)-কে এ কথা জানানোর পরপরই আল্লাহ তাঁকে সতর্ক করছেন, আর তাঁর মাধ্যমে প্রত্যেক শ্রোতাকে: যে কিয়ামতে বিশ্বাস করে না আর নিজের খেয়ালখুশির পেছনে চলে, সে যেন তোমাকে তা থেকে ফিরিয়ে না রাখে, নইলে তুমি ধ্বংস হবে। সতর্কবাণীটা কোনো যুক্তির বিরুদ্ধে নয়, একজন মানুষের বিরুদ্ধে। তাকে চেনার দুটো আলামত। সে কিয়ামত অস্বীকার করে, আর মন যা চায় তা-ই করে। এমন কণ্ঠ সাধারণত সরাসরি বলে না, ঈমান ছেড়ে দাও। সে ছোট্ট একটা সন্দেহ বুনে দেয়, আখিরাতের প্রস্তুতিকে সরলতা বলে হাসে, আর বর্তমানটাকেই সবকিছু বলে মনে করায়। মানুষের মন সঙ্গীর রং ধরে। তাই প্রশ্ন শুধু এটা নয় যে শেষ দিন নিয়ে আমি কী বিশ্বাস করি। প্রশ্ন হলো, আমার সিদ্ধান্তে সেই দিনের ওজন কতটা থাকবে, তা ঠিক করার ভার আমি কার কণ্ঠের হাতে দিয়েছি।",
+    "pointsEn": [
+      "Whose voice has made the Last Day feel less real to me lately, and did I notice it happening?",
+      "When I listen to someone who mocks faith, am I weighing an argument, or being carried along by what I already want?",
+      "What in my reading, watching or scrolling plants doubts I never went looking for?",
+      "If my readiness for the Hour were judged only by this past week, what would it show?",
+      "Whom am I slowly coming to resemble, simply because I spend my days beside them?"
+    ],
+    "pointsBn": [
+      "ইদানীং কার কথায় শেষ দিনটা আমার কাছে একটু কম বাস্তব মনে হচ্ছে? ব্যাপারটা যে ঘটছে, তা কি আমি টের পেয়েছি?",
+      "যে ঈমান নিয়ে ঠাট্টা করে, তার কথা শোনার সময় আমি কি যুক্তি যাচাই করছি, নাকি মন আগে থেকেই যা চাইছিল সেদিকে ভেসে যাচ্ছি?",
+      "আমার পড়া, দেখা আর স্ক্রল করার মধ্যে কোন জিনিস এমন সন্দেহ বুনে দেয়, যা আমি খুঁজতে যাইনি?",
+      "শুধু গত এক সপ্তাহ দিয়ে যদি কিয়ামতের জন্য আমার প্রস্তুতি মাপা হয়, তাহলে কী ধরা পড়বে?",
+      "দিনের পর দিন পাশে থাকতে থাকতে আমি ধীরে ধীরে কার মতো হয়ে যাচ্ছি?"
+    ],
+    "lessonEn": "Guard your heart from voices that deny the Last Day and live by desire; their doubts spread quietly, and losing your readiness for the Hour is the real ruin.",
+    "lessonBn": "যারা শেষ দিন অস্বীকার করে আর খেয়ালখুশিমতো চলে, তাদের কণ্ঠ থেকে নিজের মনকে আগলে রাখুন। তাদের সন্দেহ চুপিসারে ছড়ায়, আর কিয়ামতের প্রস্তুতি হারানোই আসল সর্বনাশ।"
   }
 };
 
