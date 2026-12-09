@@ -43959,6 +43959,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask for proof only if you are ready to follow it, and keep the promises you make when cornered after the pressure has lifted.",
     "lessonBn": "প্রমাণ চাইবেন তখনই, যখন তা মেনে চলতে আপনি প্রস্তুত। আর কোণঠাসা অবস্থায় যে কথা দেন, বিপদ কেটে গেলেও তা রাখুন।"
+  },
+  "7:95": {
+    "reflectionEn": "A people who had refused their prophet were struck with hardship, and it did not bring them low. Then the hardship lifted. Health came back, the fields grew, families and herds multiplied, until they had grown in every sense. Their whole explanation fitted into one sentence: our fathers had hard times and good times too. It was not quite a denial, only a shrug. Both seasons were filed under the way of the world, and nothing in either was allowed to carry a message. Then the seizure came, all at once, while they noticed nothing. The verse turns the question on me. When something hard lifts, whom do I credit? And when life goes well, do I hear anything in it at all?",
+    "reflectionBn": "নবীকে প্রত্যাখ্যান করেছিল এমন এক জাতির উপর কষ্ট নেমে এল, কিন্তু সে কষ্ট তাদের নত করতে পারল না। তারপর কষ্ট সরে গেল। শরীরে সুস্থতা ফিরল, ফসল বাড়ল, সংসার আর পশুপাল বেড়ে চলল, সবদিক দিয়ে তারা ফুলেফেঁপে উঠল। আর এ সবকিছুর ব্যাখ্যা তারা দিল এক বাক্যে: আমাদের বাপ-দাদাদেরও সুদিন-দুর্দিন গেছে। কথাটা ঠিক অস্বীকারও নয়, যেন কাঁধ ঝাঁকিয়ে বলা। দুই মৌসুমকেই তারা তুলে রাখল দুনিয়ার নিয়ম বলে, কোনোটাকেই কোনো বার্তা বহন করতে দিল না। তারপর পাকড়াও এল হঠাৎ, আর তারা টেরও পেল না। আয়াতটি প্রশ্নটা ঘুরিয়ে আমার দিকে ধরে। কোনো কঠিন সময় কেটে গেলে আমি কৃতিত্ব দিই কাকে? আর জীবন ভালো চললে, তার ভেতরে আমি কি কিছু শুনতে পাই?",
+    "pointsEn": [
+      "Think of a hardship that lifted in the last few years: did I thank Allah for the lifting, or only feel relieved that it was over?",
+      "What sentence do I use to explain my good and bad seasons, and does Allah appear anywhere in it?",
+      "Have I ever said it has always been like this to avoid asking whether something in me needs to change?",
+      "In the year that went best for me, did my prayer and my giving grow, or only my plans?",
+      "Whose comfort or trouble have I been tempted to read as a verdict on them, when this verse gives me no such right?"
+    ],
+    "pointsBn": [
+      "গত কয়েক বছরে কোন কষ্টটা কেটে গেছে, একটু ভাবুন। কষ্ট দূর করার জন্য আমি কি আল্লাহর শোকর করেছি, নাকি শুধু হাঁফ ছেড়ে বেঁচেছি যে ঝামেলা মিটল?",
+      "আমার সুদিন আর দুর্দিনের ব্যাখ্যা আমি কোন বাক্যে দিই? সে বাক্যের কোথাও কি আল্লাহর নাম আছে?",
+      "নিজের ভেতরে কিছু বদলানো দরকার কি না, এ প্রশ্ন এড়াতে আমি কি কখনো বলেছি, এমন তো সবসময়ই হয়?",
+      "যে বছরটা আমার সবচেয়ে ভালো গেছে, সে বছর কি আমার নামাজ আর দান বেড়েছিল, নাকি শুধু পরিকল্পনাগুলো?",
+      "কারও সচ্ছলতা বা বিপদকে আমি কি তার সম্পর্কে রায় বলে পড়তে চেয়েছি, অথচ এ আয়াত আমাকে সে অধিকার দেয় না?"
+    ],
+    "lessonEn": "Ease after hardship is not just the weather turning; thank the One who changed it, and never let it has always been like this stand in for listening.",
+    "lessonBn": "কষ্টের পর স্বস্তি নিছক সময়ের পালাবদল নয়। যিনি অবস্থা বদলে দিলেন তাঁর শোকর করুন, আর 'এমন তো সবসময়ই হয়' বলে শোনার দায় এড়িয়ে যাবেন না।"
   }
 };
 

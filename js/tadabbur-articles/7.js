@@ -7591,6 +7591,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:95": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Second Test Begins",
+          "bn": "দ্বিতীয় পরীক্ষার শুরু"
+        },
+        "p": [
+          {
+            "en": "Thumma baddalna makana as-sayyi'ati al-hasanah: then We put good in the place of the bad, until they grew and said, our fathers too were touched by hardship and ease; so We seized them suddenly while they did not perceive. The verse is the second half of a rule that 7:94 begins, and the 7:93 article already reads both halves together, with the main glosses and the dispute over the word 'afaw. What follows is what the fetched commentaries add on 7:95 beyond it.",
+            "bn": "ছুম্মা বাদ্দালনা মাকানাস সাইয়িআতিল হাসানাহ: তারপর আমি মন্দের জায়গায় ভালো এনে দিলাম, শেষে তারা বেড়ে উঠল আর বলল, আমাদের বাপ-দাদাদেরও দুঃখ আর সুখ ছুঁয়ে গেছে। তখন আমি তাদের হঠাৎ পাকড়াও করলাম, আর তারা টেরও পেল না। ৭:৯৪ আয়াতে যে নিয়মের শুরু, এ আয়াত তার দ্বিতীয় অংশ। ৭:৯৩ আয়াতের প্রবন্ধে দুই অংশ একসঙ্গে পড়া হয়েছে, মূল ব্যাখ্যাগুলো আর 'আফাও শব্দ নিয়ে মতভেদসহ। এ প্রবন্ধ দেখবে, সংগ্রহ করা তাফসীরগুলো ৭:৯৫ নিয়ে এর বাইরে নতুন কী বলে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an frames the verse as a second examination. The people were first made to undergo a test of hardship and suffering, so that they might repent and turn to Allah. When they took no lesson from that warning and failed it, they were put to another test of a different kind: adversity replaced by prosperity, distress by ease and comfort, until they increased in number and in strength. That prosperity, after long adversity, should have made them grateful to their Lord and brought them back to Him.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে দেখে দ্বিতীয় পরীক্ষা হিসেবে। প্রথমে তাদের ফেলা হয়েছিল অভাব আর কষ্টের পরীক্ষায়, যাতে তারা তওবা করে আল্লাহর দিকে ফেরে। সেই সতর্কবার্তা থেকে তারা কোনো শিক্ষা নিল না, পরীক্ষায় ফেল করল। তখন এল ভিন্ন ধরনের আরেক পরীক্ষা। দুর্দশার জায়গায় এল সমৃদ্ধি, কষ্টের জায়গায় আরাম আর স্বস্তি, শেষে সংখ্যায় আর শক্তিতে তারা বেড়ে গেল। মাআরিফ বলে, দীর্ঘ দুর্দিনের পর এমন সুদিন তাদের রবের প্রতি কৃতজ্ঞ করে তোলার কথা ছিল, তাঁর দিকে ফিরিয়ে আনার কথা ছিল।"
+          },
+          {
+            "en": "As-Sa'di reads the same sequence into the opening word thumma, then. It marks the point at which the hardship had done them no good, their arrogance had carried on and their transgression had grown. Then came the change, in three verbs: Allah poured provision on them, gave their bodies health, and lifted the affliction from them. The ease of 7:95 did not arrive as the reward for a lesson learned. It came after a lesson had been refused.",
+            "bn": "সা'দী একই ধারা খুঁজে পান আয়াতের প্রথম শব্দ ছুম্মা, অর্থাৎ তারপর, এর মধ্যে। শব্দটি সেই মুহূর্ত চিহ্নিত করে, যখন কষ্ট তাদের কোনো কাজে আসেনি, তাদের অহংকার চলতেই থাকল আর সীমালঙ্ঘন আরও বাড়ল। কেবল তখনই অবস্থা বদলাল। সে বদলের বর্ণনা তিনি দেন তিনটি ক্রিয়ায়: আল্লাহ তাদের উপর রিযিক ঢেলে দিলেন, তাদের শরীরে সুস্থতা দিলেন, আর বিপদ তুলে নিলেন। ৭:৯৫ আয়াতের স্বস্তি শিক্ষা নেওয়ার পুরস্কার হয়ে আসেনি। এসেছিল শিক্ষা প্রত্যাখ্যান করার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Disliked, What They Loved",
+          "bn": "অপছন্দের জায়গায় পছন্দের জিনিস"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's reports gloss the two nouns in plain pairs. Ibn Abbas (RA), in one of his chains, has the place of hardship taken by ease, and Qatada says the same. Mujahid, in one chain, makes the sayyi'ah evil and the hasanah ease, wealth and children; in another, simply evil and good. Al-Qurtubi gives a farmer's version: We exchanged their drought for fertile plenty, al-jadb for al-khisb. Al-Baghawi lists blessing, room in living, fertility and health.",
+            "bn": "তাবারীর বর্ণনাগুলো দুই বিশেষ্যের অর্থ দেয় সরল জোড়ায়। তাঁর এক সনদে ইবন আব্বাস (রাঃ) বলেন, কষ্টের জায়গা নিল স্বাচ্ছন্দ্য। কাতাদাও একই কথা বলেন। মুজাহিদের এক বর্ণনায় সাইয়িআহ মানে অনিষ্ট, আর হাসানাহ মানে স্বাচ্ছন্দ্য, সম্পদ আর সন্তান। আরেক বর্ণনায় শুধু অনিষ্ট আর কল্যাণ। কুরতুবী দেন কৃষকের ভাষায় একটি ব্যাখ্যা: খরার বদলে আমি তাদের দিলাম শস্যভরা প্রাচুর্য, জাদবের বদলে খিসব। বাগাভী গুনে দেন সেই কল্যাণ কী কী দিয়ে গড়া: নিয়ামত, জীবিকায় প্রশস্ততা, উর্বরতা আর সুস্থতা।"
+          },
+          {
+            "en": "The sharpest gloss comes from Ibn Zayd, again in at-Tabari: baddalna makana ma karihu ma ahabbu fi d-dunya, We put in the place of what they disliked what they loved, in this world. What they loved was real, and it was given to them, but it belonged to this world, and the gift is named by their own preferences. Nothing in the gloss says the change was good for them. It says only that it matched what they wanted, and the rest of the verse shows what their wanting did with it.",
+            "bn": "সবচেয়ে ধারালো ব্যাখ্যাটি ইবন যায়দের, এটিও তাবারীতে: বাদ্দালনা মাকানা মা কারিহূ মা আহাব্বূ ফিদ দুনইয়া, তারা যা অপছন্দ করত তার জায়গায় আমি দিলাম যা তারা ভালোবাসত, এই দুনিয়ায়। যা তারা ভালোবাসত তা সত্যিই ছিল, তাদের দেওয়াও হয়েছিল, কিন্তু সবই ছিল দুনিয়ার জিনিস। দানটার নামও দেওয়া হয়েছে তাদের নিজেদের পছন্দ দিয়ে। এ বদল তাদের জন্য কল্যাণকর ছিল, এমন কথা ব্যাখ্যাটিতে নেই। আছে শুধু এটুকু যে, তা তাদের চাওয়ার সঙ্গে মিলে গিয়েছিল। আর সেই চাওয়া দানটাকে নিয়ে কী করল, তা দেখায় আয়াতের বাকি অংশ।"
+          },
+          {
+            "en": "In the same report at-Tabari's text attaches to hatta 'afaw the words min dhalika al-'adhab, from that punishment, tying the growth to the lifted hardship of 7:94. In Ibn Zayd's wording, then, the hardship is called punishment, and the ease is not called anything of the kind. Al-Muyassar describes the change as a return: Allah put the first, good condition back in place of the bad one, so that they were well in their bodies and had room and plenty in their wealth.",
+            "bn": "একই বর্ণনায় তাবারীর পাঠে হাত্তা 'আফাও কথাটির সঙ্গে জুড়ে আছে মিন যালিকাল 'আযাব, সেই শাস্তি থেকে। এতে বেড়ে ওঠাটা ফিরে যুক্ত হয় ৭:৯৪ আয়াতের সেই কষ্টের সঙ্গে, যা সবে উঠে গিয়েছিল। ইবন যায়দের ভাষায় তাই কষ্টকে বলা হয়েছে শাস্তি, আর স্বস্তিকে তেমন কোনো নাম দেওয়া হয়নি। মুয়াসসার বদলটাকে দেখে ফিরে আসা হিসেবে। আল্লাহ আগের ভালো অবস্থাটা আবার মন্দ অবস্থার জায়গায় বসিয়ে দিলেন। ফলে তাদের শরীর ভালো থাকল, আর সম্পদে এল প্রশস্ততা ও স্বাচ্ছন্দ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grown Like Plants and Goods",
+          "bn": "চারাগাছ আর মালের মতো বাড়া"
+        },
+        "p": [
+          {
+            "en": "Hatta 'afaw: until they grew. Beyond the glosses the 7:93 article gives, at-Tabari's chains add a second word, jammu. Ibn Jurayj relays it from Ibn Abbas (RA), and ad-Dahhak relays it from him as well: until they jammu. Ibrahim says, until they jammu and grew many, and ad-Dahhak in his own words says the same. A note in at-Tabari's printed text explains that jamma is said of a thing that has become plentiful, as in mal jamm, abundant wealth.",
+            "bn": "হাত্তা 'আফাও: শেষে তারা বেড়ে উঠল। ৭:৯৩ আয়াতের প্রবন্ধে যে ব্যাখ্যাগুলো এসেছে, তার বাইরে তাবারীর সনদগুলো আরেকটি শব্দ যোগ করে: জাম্মূ। ইবন জুরাইজ এটি বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে, দাহহাকও তাঁর থেকে একই কথা আনেন: শেষে তারা জাম্মূ হলো। ইবরাহীম বলেন, শেষে তারা জাম্মূ হলো আর সংখ্যায় বেড়ে গেল। দাহহাক নিজের ভাষায়ও একই কথা বলেন। তাবারীর মুদ্রিত সংস্করণের এক টীকা বোঝায়, কোনো কিছু প্রচুর হয়ে গেলে তাকে জাম্মা বলা হয়, যেমন মাল জাম্ম মানে অঢেল সম্পদ।"
+          },
+          {
+            "en": "Ibn Zayd gives the word a picture of its own. They grew, he says, kama yakthuru an-nabatu wa r-rish, as plants grow and as rish grows; the printed note glosses rish as goods and wealth. Then, he adds, Allah seized them at that point, 'inda dhalika, suddenly and while they did not perceive. Plants grow without anyone watching them do it. A household's goods gather in the same way, a little each season, until one day the plenty is simply there and feels as though it had always been.",
+            "bn": "ইবন যায়দ শব্দটাকে নিজের একটা ছবি দেন। তিনি বলেন, তারা বাড়ল কামা ইয়াকছুরুন নাবাতু ওয়ার রীশ, যেভাবে চারাগাছ বাড়ে আর যেভাবে রীশ বাড়ে। মুদ্রিত টীকা রীশের অর্থ দেয় আসবাব আর সম্পদ। তারপর, তিনি যোগ করেন, ঠিক সেই সময়ে, ইনদা যালিকা, আল্লাহ তাদের হঠাৎ পাকড়াও করলেন, আর তারা টেরও পেল না। চারাগাছ বাড়ে কারও চোখের সামনে নয়। সংসারের মালপত্রও জমে একইভাবে, প্রতি মৌসুমে একটু একটু করে। তারপর একদিন দেখা যায় প্রাচুর্যটা এমনিই আছে, যেন বরাবরই ছিল।"
+          },
+          {
+            "en": "At-Tabari supports the sense of growth with a line of poetry, which the note names as Labid's: wa lakinna nu'iddu s-sayfa minha bi-aswuqi 'afiyati sh-shahmi kumi, but we set the sword to them at the shanks of high-humped camels thick with fat (our translation). 'Afiyat ash-shahm, abundant in fat, comes from the same root as 'afaw. Al-Baghawi offers a homelier usage: 'afa ash-sha'r, said when hair has grown thick. Ibn Kathir states the rule: a thing is said to have 'afa when it became many.",
+            "bn": "বেড়ে ওঠার এ অর্থের পক্ষে তাবারী কবিতার একটি চরণ আনেন, টীকা বলছে চরণটি লাবীদের: ওয়া লাকিন্না নু'ইদ্দুস সাইফা মিনহা বিআসউকি 'আফিয়াতিশ শাহমি কূমি, কিন্তু আমরা তলোয়ার চালাই চর্বিতে ভরা উঁচু কুঁজের উটগুলোর পায়ের নলায় (আমাদের অনুবাদ)। 'আফিয়াতুশ শাহম, অর্থাৎ চর্বিতে ভরপুর, আর 'আফাও একই ধাতু থেকে এসেছে। বাগাভী দেন আরও ঘরোয়া একটি প্রয়োগ: 'আফাশ শা'র, চুল ঘন হয়ে বেড়ে উঠলে এ কথা বলা হয়। ইবন কাসীর নিয়মটা সোজাসুজি বলেন: কোনো কিছু বেশি হয়ে গেলে বলা হয়, তা 'আফা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Seasons, One Shrug",
+          "bn": "দুই মৌসুম, এক উদাসীনতা"
+        },
+        "p": [
+          {
+            "en": "Wa qalu qad massa aba'ana ad-darra'u wa s-sarra': and they said, hardship and ease touched our fathers too. The 7:93 article sets out how at-Tabari, Ibn Kathir, as-Sa'di and al-Baghawi hear this. Al-Muyassar puts a proverb in their mouths: this is the custom of time with its people, a day of good and a day of evil, and it is what happened to our fathers before us. Ma'arif al-Qur'an states what the sentence implied: their suffering and prosperity had nothing to do with their deeds.",
+            "bn": "ওয়া কালূ কাদ মাস্সা আবাআনাদ দাররাউ ওয়াস সাররা: আর তারা বলল, আমাদের বাপ-দাদাদেরও দুঃখ আর সুখ ছুঁয়ে গেছে। তাবারী, ইবন কাসীর, সা'দী আর বাগাভী কথাটা কীভাবে বোঝেন, তা ৭:৯৩ আয়াতের প্রবন্ধে আছে। মুয়াসসার তাদের মুখে বসান একটা প্রবাদ: মানুষের সঙ্গে কালের এটাই রীতি, একদিন ভালো তো একদিন মন্দ, আমাদের আগে বাপ-দাদাদের সঙ্গেও তা-ই ঘটেছে। মাআরিফুল কুরআন খুলে বলে, বাক্যটির ভেতরে আসলে কী দাবি ছিল: তাদের দুর্দশা আর সমৃদ্ধির সঙ্গে তাদের আমলের কোনো সম্পর্ক নেই।"
+          },
+          {
+            "en": "Ma'arif goes on: it was just a natural course of changing phenomena. Ibn Kathir's summary of the outcome is brief. Allah tested them with this and with that, so that they would humble themselves and turn back to Him, and neither this nor that took effect in them, nor did they desist because of either. Al-Qurtubi is shorter: He seized them with hardship and with ease, and they were neither restrained nor grateful. The two tests asked for two different answers, humility and then thanks, and neither was given.",
+            "bn": "মাআরিফ আরও বলে, তাদের চোখে এ ছিল প্রকৃতির স্বাভাবিক পালাবদল, এর বেশি কিছু নয়। ইবন কাসীর ফলাফলটা বলেন সংক্ষেপে। আল্লাহ তাদের এটা দিয়েও পরীক্ষা করলেন, ওটা দিয়েও, যাতে তারা নত হয় আর তাঁর দিকে ফেরে। কিন্তু এটাও তাদের উপর কাজ করল না, ওটাও না। কোনোটার কারণেই তারা থামল না। কুরতুবী বলেন আরও কম কথায়: তিনি তাদের কষ্ট দিয়েও ধরলেন, স্বাচ্ছন্দ্য দিয়েও, কিন্তু তারা বিরতও হলো না, শোকরও করল না। দুই পরীক্ষা চেয়েছিল দুই রকম জবাব, প্রথমে বিনয়, পরে কৃতজ্ঞতা। কোনোটাই দেওয়া হয়নি।"
+          },
+          {
+            "en": "Their sentence is worth hearing slowly. Massa means to touch, a light verb for seasons that had first humbled and then raised them. Hardship comes first in the pair, as if ease were simply the next turn of the wheel. And the people named in it are their fathers: the present is explained by the past, and the past by nothing at all. None of this is a commentator's claim; it is only what their chosen words leave out. Nowhere in the sentence is there anyone who sends either season.",
+            "bn": "তাদের বাক্যটা ধীরে শোনার মতো। মাস্সা মানে ছোঁয়া। যে দুই মৌসুম তাদের একবার মাটিতে নামিয়েছে, আরেকবার উপরে তুলেছে, তার জন্য বড় হালকা একটা ক্রিয়া। জোড়ার মধ্যে কষ্ট আগে, যেন স্বাচ্ছন্দ্য চাকার পরের পাক মাত্র। আর বাক্যে যাদের কথা আছে, তারা তাদের বাপ-দাদা। বর্তমানের ব্যাখ্যা অতীত দিয়ে, আর অতীতের ব্যাখ্যা কিছুই দিয়ে নয়। এ কোনো তাফসীরকারের দাবি নয়। তাদের বেছে নেওয়া শব্দগুলো কী বাদ রেখেছে, এ শুধু সেটুকু দেখা। বাক্যের কোথাও এমন কেউ নেই, যিনি কোনো মৌসুম পাঠান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the World Pleased Them Most",
+          "bn": "দুনিয়া যখন সবচেয়ে মধুর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di dates the seizure precisely. It came, he says, when they had grown content and rejoiced in what they had been given, and the world was at its most pleasing to them, asarra ma kanat ilayhim. Then he describes the state of their minds. Destruction did not so much as cross them. They supposed that they had power over what Allah had given them, and that they would never lose it or be moved from it. The plenty had become, in their own reckoning, a possession.",
+            "bn": "সা'দী পাকড়াওয়ের সময়টা ঠিকঠাক চিহ্নিত করেন। তিনি বলেন, তা এল যখন তারা যা পেয়েছিল তাতে তৃপ্ত হয়ে আনন্দে মেতে উঠেছিল, আর দুনিয়া তাদের কাছে সবচেয়ে মধুর হয়ে উঠেছিল, আসার্রা মা কানাত ইলাইহিম। তারপর তিনি তাদের মনের অবস্থা বর্ণনা করেন। ধ্বংসের কথা তাদের মাথায়ই আসেনি। তারা ভেবেছিল, আল্লাহ যা দিয়েছেন তার উপর তাদের পূর্ণ ক্ষমতা আছে। তা কখনো তাদের হাতছাড়া হবে না, সেখান থেকে তাদের সরানোও হবে না। নিজেদের হিসাবে প্রাচুর্যটা হয়ে গিয়েছিল তাদের মালিকানা।"
+          },
+          {
+            "en": "Al-Baghawi glosses baghtatan as suddenly, amana ma kanu, at the moment they were safest. Al-Muyassar has wa hum aminun, while they felt secure, and uses the same phrase as as-Sa'di, that destruction never crossed their minds. At-Tabari explains the closing clause: the punishment came upon them in their unguardedness, 'ala ghirra, and they neither knew nor suspected that it was coming. Indeed, he says, they denied it would come at all until they saw it.",
+            "bn": "বাগাভী বাগতাতান শব্দের অর্থ দেন হঠাৎ, আমানা মা কানূ, যখন তারা সবচেয়ে নিরাপদ ছিল। মুয়াসসার বলেন ওয়া হুম আমিনূন, তারা নিশ্চিন্ত ছিল। সা'দীর মতো তিনিও বলেন, ধ্বংসের কথা তাদের মনেই আসেনি। তাবারী শেষ অংশটির ব্যাখ্যা দেন এভাবে: শাস্তি তাদের উপর এল তাদের অসতর্ক অবস্থায়, আলা গির্রা। শাস্তি যে আসছে, তারা জানতও না, আঁচও করেনি। তিনি বলেন, তার চেয়েও বড় কথা, শাস্তি আদৌ আসবে বলে তারা মানতই না, যতক্ষণ না নিজের চোখে তা দেখল।"
+          },
+          {
+            "en": "The theme of safety returns in 7:97 and 7:98, on feeling secure from a punishment by night or in the forenoon; the 7:98 article treats that, and it is not repeated here. What 7:95 adds is the soil that safety grew in. It was not the confidence of people who had never suffered. It grew in people who had suffered and been relieved, and who drew from the relief only one conclusion, that relief would last.",
+            "bn": "নিরাপদ বোধের প্রসঙ্গ আবার আসে ৭:৯৭ ও ৭:৯৮ আয়াতে। সেখানে জনপদবাসীকে জিজ্ঞেস করা হয়, রাতে বা দিনের প্রথম ভাগে শাস্তি আসা থেকে তারা কি নিজেদের নিরাপদ ভেবেছিল। ৭:৯৮ আয়াতের প্রবন্ধে সে আলোচনা আছে, এখানে আর নয়। ৭:৯৫ এর সঙ্গে যা যোগ করে, তা হলো এই নিশ্চিন্ততা কোন মাটিতে জন্মেছিল। যারা কখনো কষ্ট দেখেনি, এ তাদের আত্মবিশ্বাস নয়। এ জন্মেছিল এমন লোকদের মধ্যে, যারা কষ্ট পেয়েছিল, তারপর মুক্তি পেয়েছিল। আর মুক্তি থেকে তারা শুধু একটা সিদ্ধান্তই টেনেছিল: এ মুক্তি চিরকাল থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports, Named Not Quoted",
+          "bn": "দুটি বর্ণনা, শুধু উল্লেখ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings three narrations to this verse. The first, from the Sahih, is quoted in the 7:93 article and not repeated. The second he introduces with in the hadith and closes with aw kama qal, or as he said. Its topic is the trials that reach a believer, with a likeness drawn for the hypocrite. He names no collection for it, and its wording was not checked on any fetched page, so it is only mentioned here.",
+            "bn": "ইবন কাসীর এ আয়াতে তিনটি বর্ণনা আনেন। প্রথমটি সহীহ থেকে। ৭:৯৩ আয়াতের প্রবন্ধে তা উদ্ধৃত হয়েছে, এখানে আবার আনা হলো না। দ্বিতীয়টি তিনি শুরু করেন 'হাদীসে আছে' বলে, আর শেষ করেন আও কামা কাল, অথবা তিনি যেমন বলেছেন, এই কথায়। এর বিষয় মুমিনের উপর আসা পরীক্ষা, সঙ্গে মুনাফিকের জন্য একটি উপমা। তিনি কোনো সংকলনের নাম বলেননি, আর এর শব্দ সংগ্রহ করা কোনো পাতায় মিলিয়ে দেখা যায়নি। তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The third, which he ties to the word baghtatan, is about sudden death and what it means for a believer and for a disbeliever. Again Ibn Kathir names no collection, and no grading is reported here; it is mentioned, not quoted, and nothing in this article rests on it. No fetched commentary attaches any other hadith to 7:95. What Ibn Kathir says in his own voice can stand: the believer is whoever perceives what Allah is testing him with, in ease and in hardship alike.",
+            "bn": "তৃতীয়টি তিনি জুড়েছেন বাগতাতান শব্দের সঙ্গে। এর বিষয় আকস্মিক মৃত্যু, আর মুমিন ও কাফিরের জন্য তার অর্থ। এবারও ইবন কাসীর কোনো সংকলনের নাম বলেননি, আর এখানে এর কোনো মান জানানো হচ্ছে না। বর্ণনাটি শুধু উল্লেখ করা হলো, উদ্ধৃত নয়, আর এ প্রবন্ধের কোনো কথা এর উপর দাঁড়িয়ে নেই। সংগ্রহ করা কোনো তাফসীর ৭:৯৫ আয়াতের সঙ্গে আর কোনো হাদীস জোড়েনি। ইবন কাসীর নিজের ভাষায় যা বলেন, তা অবশ্য টিকে থাকে: মুমিন সে-ই, যে বোঝে আল্লাহ তাকে কী দিয়ে পরীক্ষা করছেন, সুখে যেমন, দুঃখেও তেমন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "History, Not a Present Verdict",
+          "bn": "রায় নয়, অতীতের বিবরণ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly, and briefly, since the 7:93 article says it at length. 7:95 describes what the text describes: a people who denied the prophet sent to them, were tested with hardship and then with ease, and were seized. It licenses nothing against any living person or community. No one may point at a nation's boom and call it the respite before ruin, or at another's drought and call it the punishment of 7:94. That reading came by revelation about peoples now gone, and it ends with them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার, তবে সংক্ষেপে, কারণ ৭:৯৩ আয়াতের প্রবন্ধে তা বিস্তারিত আছে। ৭:৯৫ আয়াত শুধু সেটুকুই বর্ণনা করে, যা এর পাঠে আছে: এক জাতি, যারা তাদের কাছে পাঠানো নবীকে অস্বীকার করেছিল, কষ্ট আর পরে স্বাচ্ছন্দ্য দিয়ে যাদের পরীক্ষা করা হয়েছিল, তারপর পাকড়াও করা হয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কোনো দেশের রমরমা দেখিয়ে কেউ বলতে পারে না, এ ধ্বংসের আগের অবকাশ। অন্য দেশের খরা দেখিয়েও বলতে পারে না, এ ৭:৯৪ আয়াতের শাস্তি। এমন পাঠ এসেছিল ওহীর মাধ্যমে, বিদায় নেওয়া জাতিগুলোর ব্যাপারে, আর তাদের সঙ্গেই তা শেষ।"
+          },
+          {
+            "en": "The next verse shows the other path. Had the people of the towns believed and been mindful of Allah, 7:96 says, blessings from the heaven and the earth would have been opened to them; but they denied, so they were seized for what they used to earn. The seizure follows the denial, then, not the plenty. 7:100 asks those who inherit the land whether this record has not made it plain to them, and 7:101 closes the run of stories.",
+            "bn": "পরের আয়াত বলে, অন্য পথটা কেমন হতো। ৭:৯৬ আয়াতে আছে, জনপদবাসী যদি ঈমান আনত আর আল্লাহকে ভয় করে চলত, তবে আসমান আর যমীনের বরকত তাদের জন্য খুলে দেওয়া হতো। কিন্তু তারা অস্বীকার করল, তাই তাদের কামাইয়ের কারণে তাদের পাকড়াও করা হলো। পাকড়াও তাহলে অস্বীকারের পরিণাম, প্রাচুর্যের নয়। ৭:১০০ আয়াত প্রশ্ন করে, যারা দেশের উত্তরাধিকারী হয়েছে, এ ইতিহাস কি তাদের কাছে স্পষ্ট হয়নি? আর ৭:১০১ আয়াতে কাহিনিগুলোর ধারা শেষ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing a Good Year",
+          "bn": "সুদিনের ভেতরের ডাক"
+        },
+        "p": [
+          {
+            "en": "Turn the verse on your own record, gently. Most of us can name a hard stretch that ended: an illness that passed, work that came after months without it, a debt finally cleared. What did we say when it lifted? If the honest answer is that things simply turned, as they always do, then the sentence of 7:95 is not foreign to us. It is ordinary speech, and that is exactly why it deserves a second look.",
+            "bn": "আয়াতটা নিজের জীবনের দিকে ঘুরিয়ে ধরুন, আলতো করে। আমাদের বেশিরভাগই এমন একটা কঠিন সময়ের কথা বলতে পারি, যা শেষ হয়েছে। হয়তো কোনো অসুখ সেরেছে, কয়েক মাস বেকার থাকার পর কাজ মিলেছে, কিংবা অবশেষে কোনো ঋণ শোধ হয়েছে। কষ্টটা যখন সরে গেল, আমরা কী বলেছিলাম? সৎ উত্তর যদি হয়, সময় ঘুরে গেছে, যেমন সবসময় ঘোরে, তাহলে ৭:৯৫ আয়াতের বাক্যটা আমাদের অচেনা নয়। এ আমাদের রোজকার কথা। আর ঠিক সে কারণেই কথাটা দ্বিতীয়বার ভেবে দেখার দাবি রাখে।"
+          },
+          {
+            "en": "Ibn Zayd's phrase makes a useful test: what they disliked, replaced with what they loved. Ask what you loved that was given back to you, and whether it brought you nearer to the Giver or only made you surer of yourself. As-Sa'di's picture of people who thought they had power over what Allah had given them fits easily into a good year. The answer the verse points toward is not a fear of good years. It is thanks, said aloud and shown in what the ease is spent on.",
+            "bn": "ইবন যায়দের কথাটা নিজেকে যাচাইয়ের ভালো মাপকাঠি: যা তারা অপছন্দ করত, তার জায়গায় এল যা তারা ভালোবাসত। নিজেকে জিজ্ঞেস করুন, ভালোবাসার কোন জিনিসটা আপনাকে ফিরিয়ে দেওয়া হয়েছে। তা কি আপনাকে দাতার কাছে নিয়ে গেছে, নাকি শুধু নিজের উপর আস্থা বাড়িয়েছে? আল্লাহর দেওয়া জিনিসের উপর নিজেদের ক্ষমতা আছে বলে যারা ভেবেছিল, সা'দীর আঁকা তাদের ছবিটা সুদিনের বছরে সহজেই খাপ খেয়ে যায়। আয়াত যে জবাবের দিকে ইশারা করে, তা সুদিনকে ভয় পাওয়া নয়। তা হলো শোকর, মুখে বলা আর স্বাচ্ছন্দ্য কোথায় খরচ হচ্ছে তাতে দেখানো।"
+          }
+        ]
+      }
+    ]
+  },
   "7:98": {
     "sections": [
       {
