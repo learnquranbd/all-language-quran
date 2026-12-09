@@ -49491,6 +49491,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let only good words leave your mouth, for evil talk belongs with those who speak it; and never use this verse to label anyone, since it came down to clear.",
     "lessonBn": "মুখ থেকে কেবল ভালো কথাই বের হতে দিন, কারণ মন্দ কথা মানায় তাকেই যে তা বলে। আর কাউকে তকমা দিতে এ আয়াত ব্যবহার করবেন না, এটি নাযিল হয়েছে নির্দোষ ঘোষণা করতে।"
+  },
+  "24:41": {
+    "reflectionEn": "Look up on a clear morning and you may see birds crossing the sky, wings held out, hardly moving. The verse asks whether I have seen what is really happening: everyone in the heavens and the earth glorifies Allah, and the birds with them. Then it adds that each has known its prayer and its glorification. Whatever that worship looks like for a bird, a tree or an angel, none of it is lost, for the verse ends: Allah knows what they do. Among all of them, I am the one creature who can forget, delay or turn away. If the birds keep their praise even in flight, what have I done today with mine?",
+    "reflectionBn": "পরিষ্কার কোনো সকালে আকাশের দিকে তাকালে হয়তো দেখবেন, পাখির সারি ডানা মেলে ভেসে যাচ্ছে, ডানা প্রায় নড়ছেই না। আয়াতটি আমাকে জিজ্ঞেস করে, আসলে কী ঘটছে তা কি আমি দেখি? আসমান ও যমীনে যারা আছে সবাই আল্লাহর তাসবীহ পড়ছে, পাখিরাও তাদের সঙ্গে। তারপর বলে, প্রত্যেকেই নিজের সালাত আর তাসবীহ জেনে নিয়েছে। পাখি, গাছ বা ফেরেশতা, কার ইবাদত দেখতে কেমন তা আমি জানি বা না জানি, তার কিছুই হারিয়ে যায় না। আয়াতের শেষ কথা: তারা যা করে আল্লাহ তা ভালো করেই জানেন। এদের সবার মধ্যে আমিই সেই সৃষ্টি, যে ভুলে যেতে পারে, দেরি করতে পারে, মুখ ফিরিয়ে নিতে পারে। উড়তে উড়তেও পাখিরা যদি তাদের প্রশংসা ধরে রাখে, আজ আমি আমার প্রশংসার কী করেছি?",
+    "pointsEn": [
+      "When did I last look at the sky, or at a bird in flight, and let it remind me of the One it glorifies?",
+      "Do I know my own prayer as well as the verse says each creature knows its own: its times, its words and what it asks of me?",
+      "Which hours of my day pass without a single word glorifying Allah, while everything around me is at it?",
+      "If Allah knows what every creature does, how do I want Him to find my prayer today: hurried, or given its due?",
+      "What would change in how I treat animals and the world around me if I saw them as worshippers of the same Lord?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আকাশের দিকে, বা উড়ন্ত কোনো পাখির দিকে তাকিয়ে মনে পড়েছে, সে কার তাসবীহ পড়ছে?",
+      "আয়াত বলছে প্রত্যেক সৃষ্টি নিজের সালাত জানে। আমি কি আমার সালাত ততটা জানি: তার সময়, তার কথাগুলো, আর সে আমার কাছে কী চায়?",
+      "চারপাশের সবকিছু যখন তাসবীহে ব্যস্ত, আমার দিনের কোন সময়গুলো আল্লাহর একটি প্রশংসার কথাও ছাড়া কেটে যায়?",
+      "প্রত্যেক সৃষ্টি যা করে আল্লাহ তা জানেন। আজ আমার সালাত তিনি কেমন দেখুন বলে আমি চাই: তাড়াহুড়োয় সারা, নাকি তার হক আদায় করা?",
+      "পশুপাখি আর চারপাশের জগৎকে যদি একই রবের ইবাদতকারী হিসেবে দেখতাম, তাদের সঙ্গে আমার আচরণে কী বদলাত?"
+    ],
+    "lessonEn": "Everything in the heavens and the earth glorifies Allah in its own way; know your own prayer and keep it, for Allah knows what every creature does.",
+    "lessonBn": "আসমান ও যমীনের সবকিছু নিজের মতো করে আল্লাহর তাসবীহ পড়ে। আপনি নিজের সালাত চিনে নিন আর তা আঁকড়ে রাখুন, কারণ প্রত্যেক সৃষ্টি যা করে আল্লাহ তা জানেন।"
   }
 };
 

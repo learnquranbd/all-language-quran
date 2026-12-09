@@ -2847,6 +2847,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Sea Floor to Sky",
+          "bn": "সমুদ্রের তলা থেকে আকাশে"
+        },
+        "p": [
+          {
+            "en": "Alam tara anna Allaha yusabbihu lahu man fi as-samawati wa al-ardi: have you not seen that Allah is glorified by whoever is in the heavens and the earth? The verse comes straight after the two parables of the disbelievers' deeds in 24:39 and 24:40, the mirage and the darkness of the deep sea, which close on the line that whoever Allah gives no light has no light. Now the surah lifts the eye from the sea floor to the open sky, to a whole creation turned towards Allah, and to birds held level in the air.",
+            "bn": "আলাম তারা আন্নাল্লাহা ইউসাব্বিহু লাহু মান ফিস সামাওয়াতি ওয়াল আরদ: তুমি কি দেখ না, আসমান ও যমীনে যারা আছে সবাই আল্লাহর তাসবীহ পড়ে? আয়াতটি এসেছে ২৪:৩৯ ও ২৪:৪০ আয়াতের ঠিক পরে। সেখানে কাফিরদের আমলের দুটি দৃষ্টান্ত: মরীচিকা আর গভীর সমুদ্রের অন্ধকার। শেষ কথা ছিল, আল্লাহ যাকে আলো দেন না তার কোনো আলো নেই। এবার সূরা চোখ তুলে নেয় সমুদ্রের তলা থেকে খোলা আকাশে। সেখানে গোটা সৃষ্টি আল্লাহর দিকে মুখ করে আছে, আর বাতাসে ডানা মেলে স্থির ভেসে আছে পাখির ঝাঁক।"
+          },
+          {
+            "en": "Al-Qurtubi reads the move as an argument that builds on itself. Having mentioned how clear the signs are, Allah added to the proof, and showed that the things He made point, by the way they change, to a Maker whose power is complete; to such a Maker belongs the sending of messengers, and He did send them, backed by miracles, telling of Paradise and the Fire. As-Sa'di frames it more simply: Allah alerts His servants to His greatness, the completeness of His authority, and the need of every creature for Him, both for its care as Lord and for its worship.",
+            "bn": "কুরতুবী এই মোড়কে দেখেন ধাপে ধাপে এগোনো যুক্তি হিসেবে। নিদর্শনগুলো কত স্পষ্ট, তা বলার পর আল্লাহ প্রমাণ আরও বাড়িয়ে দিলেন। দেখালেন, তাঁর বানানো জিনিসগুলো বদলাতে থাকে, আর সেই বদলই জানিয়ে দেয় যে এদের একজন স্রষ্টা আছেন, যাঁর ক্ষমতা পূর্ণ। এমন স্রষ্টারই অধিকার রাসূল পাঠানো। তিনি পাঠিয়েছেনও, মুজিযা দিয়ে তাঁদের শক্তি দিয়েছেন, আর তাঁরা জান্নাত ও জাহান্নামের খবর দিয়েছেন। সা'দী কথাটা বলেন আরও সহজে: আল্লাহ বান্দাদের সজাগ করছেন তাঁর মহত্ত্ব আর পূর্ণ কর্তৃত্বের দিকে। প্রতিটি সৃষ্টি তাঁর মুখাপেক্ষী, প্রতিপালনের জন্যও, ইবাদতের জন্যও।"
+          },
+          {
+            "en": "Al-Qurtubi says the question is addressed to the Prophet ﷺ and means have you not known, while the intent takes in everyone. At-Tabari glosses it: have you not looked, O Muhammad, with the eye of your heart, so that you know. The Muyassar has: do you not know, O Messenger. The gloss suits what follows, since most of this glorification is not something an eye can watch. Two verses later, 24:43 asks the same question over the clouds; here it covers all creation.",
+            "bn": "কুরতুবী বলেন, প্রশ্নটি নবী ﷺ-কে সম্বোধন করে, আর এর অর্থ: তুমি কি জানো না? তবে উদ্দেশ্য সবাই। তাবারী ব্যাখ্যা করেন এভাবে: হে মুহাম্মাদ, তুমি কি অন্তরের চোখে তাকাওনি, যাতে জানতে পারো? মুয়াসসারেও আছে: হে রাসূল, তুমি কি জানো না? পরের কথাগুলোর সঙ্গে এই ব্যাখ্যা মানানসই। কারণ এই তাসবীহের বেশির ভাগই চোখে দেখে নেওয়ার মতো জিনিস নয়। দুই আয়াত পরে ২৪:৪৩ একই প্রশ্ন দিয়ে শুরু হয়, সেখানে মেঘ নিয়ে। এখানে প্রশ্নটা গোটা সৃষ্টিকে ঘিরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide the Circle Runs",
+          "bn": "বৃত্তটা কত বড়"
+        },
+        "p": [
+          {
+            "en": "Who is meant by man fi as-samawati wa al-ardi, whoever is in the heavens and the earth? The commentators draw the circle at different widths. At-Tabari names angels, humans and jinn: Allah is prayed to by whoever is in the heavens and the earth, of angel, human and jinn. Al-Qurtubi divides the phrase between its two halves: those in the heavens are the angels, and those in the earth are the jinn and humans. On this reading the list holds angels, humans and jinn, and the birds are then added after them by name.",
+            "bn": "মান ফিস সামাওয়াতি ওয়াল আরদ, আসমান ও যমীনে যারা আছে: এরা কারা? তাফসীরকারেরা বৃত্তটা আঁকেন ভিন্ন ভিন্ন মাপে। তাবারী নাম করেন ফেরেশতা, মানুষ আর জিনের। তাঁর ভাষায়, আসমান ও যমীনে যারা আছে, ফেরেশতা, মানুষ ও জিন, সবাই আল্লাহর জন্য সালাত পড়ে। কুরতুবী শব্দগুচ্ছটা দুই ভাগে ভাগ করেন। আসমানে যারা, তারা ফেরেশতা। যমীনে যারা, তারা জিন ও মানুষ। এ পাঠে তালিকায় থাকে ফেরেশতা, মানুষ ও জিন, আর পাখিদের কথা আসে তাদের পরে, আলাদা করে নাম ধরে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di widen it. Ibn Kathir lists angels, humans, jinn and animals, then adds: even inanimate things. He cites 17:44, the seven heavens and the earth and whoever is in them glorify Him, and there is not a thing but glorifies Him with praise, but you do not understand their glorification. As-Sa'di glosses the phrase as animals and inanimate things, and closes his comment on the same verse of al-Isra'. Neither side argues against the other here: a narrower circle takes in those who are charged and addressed, a wider circle everything that exists.",
+            "bn": "ইবন কাসীর আর সা'দী বৃত্তটা আরও বড় করেন। ইবন কাসীর গোনেন ফেরেশতা, মানুষ, জিন আর প্রাণীদের, তারপর যোগ করেন: এমনকি জড় বস্তুও। তিনি উদ্ধৃত করেন ১৭:৪৪: সাতটি আসমান, যমীন আর এগুলোর মধ্যে যারা আছে সবাই তাঁর তাসবীহ পড়ে, এমন কিছু নেই যা তাঁর প্রশংসাসহ তাসবীহ পড়ে না, কিন্তু তোমরা তাদের তাসবীহ বোঝো না। সা'দী শব্দগুচ্ছের ব্যাখ্যা দেন প্রাণী ও জড় বস্তু দিয়ে, আর তাঁর আলোচনা শেষ করেন সূরা ইসরার ওই আয়াত দিয়েই। এই পাতাগুলোতে কোনো পক্ষ অন্য পক্ষের বিরুদ্ধে যুক্তি দেয় না। ছোট বৃত্তটা টানা হয় দায়িত্বপ্রাপ্ত ও সম্বোধিত সৃষ্টিকে ঘিরে, বড়টা যা কিছু আছে সবকিছু ঘিরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wings Held Level in Flight",
+          "bn": "উড়ানে মেলে রাখা ডানা"
+        },
+        "p": [
+          {
+            "en": "Wa at-tayru saffatin: and the birds, wings spread. Al-Qurtubi defines saffat as wings ranged out in the air; al-Baghawi as spreading their wings in the air; as-Sa'di adds that they glorify their Lord high in the sky. Ibn Kathir places the glorification inside the flight itself: in the very state of flying they glorify their Lord and worship Him, with a glorification He inspired in them and guided them to, and He knows what they are doing. The Muyassar reads it the same way: wings spread in the sky, glorifying their Lord.",
+            "bn": "ওয়াত তাইরু সাফফাতিন: আর পাখিরা, ডানা মেলে। কুরতুবীর সংজ্ঞায় সাফফাত মানে বাতাসে সারি বেঁধে মেলে রাখা ডানা। বাগাভী বলেন, বাতাসে ডানা বিছিয়ে দেওয়া। সা'দী যোগ করেন, আকাশের উঁচুতে তারা তাদের রবের তাসবীহ পড়ে। ইবন কাসীর তাসবীহকে রাখেন উড়ানের ভেতরেই। উড়ন্ত অবস্থাতেই তারা রবের তাসবীহ পড়ে, তাঁর ইবাদত করে, সেই তাসবীহ দিয়ে যা তিনি তাদের অন্তরে ঢেলে দিয়েছেন আর যার পথ দেখিয়েছেন। তারা কী করছে, তিনি তা জানেন। মুয়াসসারও একই কথা বলে: আকাশে ডানা মেলে তারা রবের তাসবীহ পড়ে।"
+          },
+          {
+            "en": "Why name the birds at all, if they are already among what is in the heavens and the earth? Al-Baghawi reports a view, introduced with it is said, that the birds were singled out from the animals because they are between sky and earth, and so fall outside the phrase in the heavens and the earth. On the wording, al-Qurtubi notes that the reciters as a body read wa at-tayru in the nominative, joined to man. He relays that the grammarian az-Zajjaj allowed an accusative, meaning along with the birds, but only as grammar; the transmitted reading is the nominative.",
+            "bn": "পাখিরা তো আসমান ও যমীনের বাসিন্দাদের মধ্যেই পড়ে, তাহলে আলাদা করে তাদের নাম কেন? বাগাভী 'বলা হয়' বলে একটি মত আনেন: প্রাণীদের মধ্য থেকে পাখিদের আলাদা করে বলা হয়েছে, কারণ তারা থাকে আসমান আর যমীনের মাঝখানে। ফলে 'আসমান ও যমীনে যারা আছে' কথাটির আওতার বাইরে পড়ে যায়। শব্দের দিক থেকে কুরতুবী জানান, কারীরা সবাই ওয়াত তাইরু পড়েছেন পেশ দিয়ে, মান শব্দের সঙ্গে জুড়ে। তিনি উল্লেখ করেন, ব্যাকরণবিদ যাজ্জাজ যবর দিয়ে পড়াকে জায়েয বলেছেন, তখন অর্থ হয় 'পাখিদের সঙ্গে'। তবে এটা কেবল ব্যাকরণের কথা। বর্ণনাসূত্রে চলে আসা পাঠ পেশ দিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salat for Some, Tasbih for All",
+          "bn": "কারও সালাত, সবার তাসবীহ"
+        },
+        "p": [
+          {
+            "en": "Kullun qad 'alima salatahu wa tasbihahu: each has known its prayer and its glorification. Why both words? At-Tabari records Mujahid by two chains. Through Ibn Abi Najih: prayer is for the human being, and glorification for the rest of creation. Through Ibn Jurayj: its prayer is for people, and its glorification is general, for everything. At-Tabari gives the reasoning: it is said that prayer belongs to the children of Adam and glorification to the other creatures, and that is why the verse separates the two. Al-Qurtubi and al-Baghawi also report Mujahid's view.",
+            "bn": "কুল্লুন কাদ আলিমা সালাতাহু ওয়া তাসবীহাহু: প্রত্যেকেই নিজের সালাত ও তাসবীহ জেনে নিয়েছে। দুটি শব্দ কেন? তাবারী মুজাহিদের কথা আনেন দুটি সনদে। ইবন আবী নাজীহের সূত্রে: সালাত মানুষের জন্য, আর তাসবীহ বাকি সৃষ্টির জন্য। ইবন জুরাইজের সূত্রে: এর সালাত মানুষের জন্য, আর তাসবীহ সবার জন্য, সবকিছুর জন্য। কারণটাও তাবারী বলে দেন। বলা হয়, সালাত আদম সন্তানের, আর তাসবীহ অন্যান্য সৃষ্টির। এজন্যই আয়াত দুটিকে আলাদা করে বলেছে। কুরতুবী ও বাগাভীও মুজাহিদের এই মত উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi then gathers other views. Sufyan said the birds have a prayer with no bowing and no prostration in it. An-Naqqash relays that the beating of their wings is their prayer and their voices are their glorification; al-Baghawi reports the same with an unattributed it is said. Another view in al-Qurtubi takes glorification here to mean the trace of craftsmanship that can be seen in a created thing, so that a thing glorifies by what it shows of its Maker's work.",
+            "bn": "এরপর কুরতুবী আরও কয়েকটি মত জড়ো করেন। সুফিয়ান বলেছেন, পাখিদেরও সালাত আছে, তবে তাতে রুকু নেই, সিজদাও নেই। নাক্কাশ একটি মত বর্ণনা করেন: ডানা ঝাপটানো তাদের সালাত, আর তাদের ডাক তাদের তাসবীহ। বাগাভীও একই কথা আনেন, কারও নাম না নিয়ে, 'বলা হয়' বলে। কুরতুবীতে আরেকটি মত আছে: এখানে তাসবীহ মানে সৃষ্টির গায়ে যে কারিগরির ছাপ চোখে পড়ে, সেটাই। অর্থাৎ কোনো জিনিস তার স্রষ্টার কাজের যতটুকু দেখায়, ততটুকুতেই তার তাসবীহ।"
+          },
+          {
+            "en": "Al-Qushayri, as al-Qurtubi relays him, reads salat here in the sense of glorification, repeated for emphasis, like the pairing of the secret and the whispered talk, and notes that prayer is at times called glorification. So the views part on whether the two words name two acts or one, and on whether a bird's worship lies in its movement, its sound, or in what it shows of the One who made it.",
+            "bn": "কুরতুবী কুশাইরীর মত আনেন: এখানে সালাত মানে তাসবীহ, জোর দেওয়ার জন্য দুবার বলা। যেমন গোপন কথা আর কানাকানির কথা একসঙ্গে বলা হয়। তিনি আরও বলেন, সালাতকে কখনো কখনো তাসবীহও বলা হয়। তাহলে মতভেদ দুই জায়গায়। শব্দ দুটি কি দুটি আলাদা কাজের নাম, নাকি একটিরই? আর পাখির ইবাদত কি তার নড়াচড়ায়, তার ডাকে, নাকি তার স্রষ্টার যে পরিচয় সে বহন করে তাতে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Deed or by Speech",
+          "bn": "কাজে, নাকি কথায়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sets two explanations side by side. One, which it gives from Sufyan, holds that everything in the universe, earth, heavens, sun, moon, stars, water, fire, air and sand, was made for a purpose and keeps doing the task assigned to it, unable to refuse; that obedience is its glorification, by action and not by words. The other, from az-Zamakhshari and some other commentators, holds that it is not unlikely that Allah has placed in everything enough sense to recognise its Creator and Master, and taught it a kind of speech and a glorification of its own.",
+            "bn": "মাআরিফুল কুরআন দুটি ব্যাখ্যা পাশাপাশি রাখে। প্রথমটি সুফিয়ানের নামে: যমীন, আসমান, সূর্য, চাঁদ, তারা, পানি, আগুন, বাতাস, বালু, জগতের সবকিছু একটা উদ্দেশ্য নিয়ে তৈরি। প্রত্যেকে তার ওপর দেওয়া কাজ করে চলেছে, অস্বীকার করার উপায় নেই। এই আনুগত্যই তার তাসবীহ, যা হয় কাজে, মুখের কথায় নয়। দ্বিতীয়টি যামাখশারী ও আরও কয়েকজন তাফসীরকারের: এটা অসম্ভব নয় যে আল্লাহ প্রত্যেক জিনিসে এতটুকু বোধ দিয়েছেন যাতে সে তার স্রষ্টা ও মালিককে চেনে। আর এটাও অসম্ভব নয় যে তিনি তাকে এক রকম ভাষা আর নিজস্ব এক তাসবীহ শিখিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "Ma'arif sees a pointer in the middle clause: all creatures glorify and worship, but the manner differs, angels in one way, humans in another, trees and plants in another, rocks and minerals in yet another. It reads 20:50 the same way, He who gave each thing its form and then guided it, and widens that guidance to the nests and burrows creatures build and their labour for food. Beside both explanations stands the end of 17:44, which as-Sa'di quotes: you do not understand their glorification. The two explanations stand as Ma'arif gives them; this article does not choose between them.",
+            "bn": "মাআরিফ আয়াতের মাঝের বাক্যে একটা ইঙ্গিত দেখে। সব সৃষ্টিই তাসবীহ আর ইবাদতে ব্যস্ত, তবে ধরন আলাদা। ফেরেশতাদের এক রকম, মানুষের আরেক রকম, গাছপালার আরেক রকম, পাথর আর খনিজের আবার ভিন্ন। ২০:৫০ আয়াতও সে এভাবেই পড়ে: তিনি প্রত্যেক জিনিসকে তার আকৃতি দিয়েছেন, তারপর পথ দেখিয়েছেন। এই পথ দেখানোকে সে প্রসারিত করে প্রাণীদের বাসা আর গর্ত বানানো এবং খাবারের জন্য তাদের খাটুনি পর্যন্ত। দুই ব্যাখ্যার পাশেই আছে ১৭:৪৪ আয়াতের শেষ কথা, যা সা'দী উদ্ধৃত করেন: তোমরা তাদের তাসবীহ বোঝো না। মাআরিফ যেভাবে দিয়েছে, দুটি ব্যাখ্যা সেভাবেই রইল। এ লেখা কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Has Known Whose Prayer",
+          "bn": "কে জানে, কার সালাত"
+        },
+        "p": [
+          {
+            "en": "The verb in kullun qad 'alima can be read in several ways, and at-Tabari sets out three. First, the pronoun in his prayer and his glorification goes back to each, and the knower is Allah: whoever prays and glorifies, Allah has known his prayer and glorification. Second, the pronoun again goes back to each, but the knower is each himself: he has known his own prayer and glorification, the worship he was charged with and bound to. Third, the pronoun goes back to Allah and the knowing to each: each has known the prayer to Allah that He charged it with, and its glorification of Him.",
+            "bn": "কুল্লুন কাদ আলিমা, এই ক্রিয়াপদ একাধিকভাবে পড়া যায়। তাবারী তিনটি পথ দেখান। প্রথম পথে 'তার সালাত ও তাসবীহ'-এর সর্বনাম ফেরে 'প্রত্যেক'-এর দিকে, আর জানেন আল্লাহ। অর্থাৎ যে-ই সালাত পড়ে ও তাসবীহ পড়ে, আল্লাহ তার সালাত ও তাসবীহ জানেন। দ্বিতীয় পথেও সর্বনাম ফেরে 'প্রত্যেক'-এর দিকে, তবে জানে প্রত্যেকে নিজেই। সে নিজের সালাত ও তাসবীহ চেনে, যার দায়িত্ব তাকে দেওয়া হয়েছে, যা তার ওপর বাধ্যতামূলক। তৃতীয় পথে সর্বনাম ফেরে আল্লাহর দিকে, আর জানে প্রত্যেকে। অর্থাৎ আল্লাহ যে সালাতের দায়িত্ব দিয়েছেন আর তাঁর যে তাসবীহ, প্রত্যেকে তা জেনে নিয়েছে।"
+          },
+          {
+            "en": "At-Tabari calls the first the plainest of the three: Allah has known the prayer and glorification of each. Al-Baghawi gives the same first and reports the second with it is said. Al-Qurtubi allows the first, and notes that on it kull may even take the accusative, which grammarians of Basra and Kufa permit with an implied verb. He records the second as another view: each one knows the prayer and glorification of its own that it was charged with.",
+            "bn": "তাবারী বলেন, তিনটির মধ্যে প্রথমটিই সবচেয়ে স্পষ্ট: আল্লাহ প্রত্যেকের সালাত ও তাসবীহ জানেন। বাগাভীও প্রথমে এটিই দেন, আর দ্বিতীয়টি আনেন 'বলা হয়' বলে। কুরতুবী প্রথম অর্থটিকে বৈধ বলেন। তিনি জানান, এ অর্থে কুল্ল শব্দটি যবর দিয়েও পড়া যায়, কারণ বসরা ও কুফার ব্যাকরণবিদেরা এখানে একটি উহ্য ক্রিয়া ধরে নেওয়ার অনুমতি দেন। দ্বিতীয় অর্থটিও তিনি আরেকটি মত হিসেবে উল্লেখ করেন: প্রত্যেকে নিজের সেই সালাত ও তাসবীহ জানে, যার দায়িত্ব তাকে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi goes further. Some, he says, read the verb as passive: the prayer of each is known. Some grammarians mention a reading 'ullima, taught, which could mean that Allah taught each its prayer; or that each has taught others its own prayer, teaching meaning making understood, with the sense restricted, since some people do not know; or, as al-Mahdawi said, that each has served as evidence for whoever reasons from it, the reasoning being called teaching. These are reported readings and grammar, not the recitation that is taught.",
+            "bn": "কুরতুবী অন্যদের চেয়ে আরও এগিয়ে যান। তিনি বলেন, কেউ কেউ ক্রিয়াটি কর্মবাচ্যে পড়েছেন, তখন অর্থ দাঁড়ায়: প্রত্যেকের সালাত জানা আছে। কিছু ব্যাকরণবিদ উল্লেখ করেছেন, কেউ পড়েছেন উল্লিমা, অর্থাৎ শেখানো হয়েছে। তখন অর্থ হতে পারে, আল্লাহ প্রত্যেককে তার সালাত শিখিয়েছেন। অথবা প্রত্যেকে অন্যকে নিজের সালাত বুঝিয়ে দিয়েছে, তবে কথাটা সবার বেলায় নয়, কারণ কিছু মানুষ জানেই না। অথবা মাহদাবীর ভাষায়, প্রত্যেকটি সৃষ্টি চিন্তাশীলের জন্য প্রমাণ হয়ে দাঁড়িয়েছে, আর সেই প্রমাণ খোঁজাকেই শেখানো বলা হয়েছে। এগুলো বর্ণিত পাঠ আর ব্যাকরণের আলোচনা, শেখানো তিলাওয়াত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught by Messenger or Inspiration",
+          "bn": "রাসূলের মাধ্যমে, নাকি ইলহামে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di prefers that each creature knows, and gives the knowing a source. Each has a prayer and a worship fitting its state, and Allah inspired that prayer and glorification in it: by way of the messengers, as with the jinn, humans and angels, or by direct inspiration from Him, as with every other creature. He calls this the weightier possibility because of the closing words, Allah knows what they do. The verse then joins two kinds of His knowing: His knowledge of their deeds, which came through His teaching them, and His knowledge of their deeds that carries recompense.",
+            "bn": "সা'দী সেই অর্থকে প্রাধান্য দেন, যেখানে প্রত্যেক সৃষ্টি নিজেই জানে। আর এই জানার উৎসও তিনি বলে দেন। প্রত্যেকের আছে নিজের অবস্থার উপযোগী সালাত ও ইবাদত, আর সেই সালাত ও তাসবীহ আল্লাহই তার ভেতরে ঢেলে দিয়েছেন। জিন, মানুষ ও ফেরেশতাদের বেলায় রাসূলদের মাধ্যমে, আর বাকি সব সৃষ্টির বেলায় সরাসরি ইলহাম দিয়ে। এ অর্থকে তিনি বেশি জোরালো বলেন আয়াতের শেষ কথার কারণে: তারা যা করে আল্লাহ তা জানেন। তাহলে আয়াত তাঁর দুই রকম জানাকে এক করে। একটি তাদের আমলের জ্ঞান, যা এসেছে তাঁর শিক্ষা দেওয়ার পথে। অন্যটি তাদের আমলের সেই জ্ঞান, যার সঙ্গে প্রতিদান জড়িত।"
+          },
+          {
+            "en": "He still allows the other reading: Allah has known their acts of worship, even if you, His servants, know nothing of them beyond what He has shown you. Ibn Kathir reads it as guidance: He has guided every creature to its own way and course in the worship of Allah. The Muyassar says Allah has shown every creature how to pray to Him and glorify Him. So at-Tabari prefers the reading in which Allah is the knower, and as-Sa'di the reading in which each creature knows, taught by Him. Both are kept here.",
+            "bn": "তবু অন্য অর্থটিও তিনি সম্ভব বলে রাখেন: আল্লাহ তাদের ইবাদত জানেন, যদিও তোমরা, হে বান্দারা, তার কিছুই জানো না, তিনি যতটুকু জানিয়েছেন ততটুকু ছাড়া। ইবন কাসীর একে পথ দেখানো হিসেবে পড়েন: আল্লাহর ইবাদতে প্রত্যেক সৃষ্টিকে তিনি তার নিজস্ব পথ ও ধারা দেখিয়ে দিয়েছেন। মুয়াসসার বলে, আল্লাহ প্রত্যেক সৃষ্টিকে দেখিয়ে দিয়েছেন কীভাবে তাঁর জন্য সালাত পড়তে হয় আর তাসবীহ পড়তে হয়। তাহলে তাবারী প্রাধান্য দেন সেই অর্থকে, যেখানে জানেন আল্লাহ। আর সা'দী সেটিকে, যেখানে প্রত্যেক সৃষ্টি জানে, তাঁরই শেখানো পথে। আয়াতকে এখানে দুই অর্থসহই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedience and Disobedience Alike",
+          "bn": "আনুগত্য ও নাফরমানি দুটোই"
+        },
+        "p": [
+          {
+            "en": "Wa Allahu 'alimun bima yaf'alun: and Allah knows what they do. At-Tabari explains: Allah has knowledge of what every one who prays and glorifies does; nothing of their acts is hidden from Him, their obedience and their disobedience; He encompasses all of it, and He will repay them for all of it. The Muyassar says the same: He is aware of what every worshipper does, and will repay them. Then 24:42 follows at once: and to Allah belongs the dominion of the heavens and the earth, and to Allah is the destination.",
+            "bn": "ওয়াল্লাহু আলীমুন বিমা ইয়াফআলূন: তারা যা করে আল্লাহ তা জানেন। তাবারী ব্যাখ্যা করেন: যে-ই সালাত পড়ে ও তাসবীহ পড়ে, সে কী করে তার পুরো জ্ঞান আল্লাহর আছে। তাদের কোনো কাজই তাঁর কাছে গোপন নয়, আনুগত্যও না, নাফরমানিও না। সবকিছু তিনি ঘিরে রেখেছেন, আর সবকিছুর প্রতিদান তিনি দেবেন। মুয়াসসারও একই কথা বলে: প্রত্যেক ইবাদতকারী যা করে তিনি তা দেখেন, আর এর প্রতিদান দেবেন। তারপরই আসে ২৪:৪২: আসমান ও যমীনের রাজত্ব আল্লাহরই, আর ফিরে যেতে হবে আল্লাহরই কাছে।"
+          },
+          {
+            "en": "No hadith is attached to this verse in the commentaries fetched for it. At-Tabari's pair, obedience and disobedience, shows where the verse lands for a human reader. A few verses back, 24:37 spoke of men whom neither trade nor selling distracts from the remembrance of Allah and the establishing of prayer. Set beside a whole creation at worship and birds that keep their praise in mid-flight, the opening question reads differently. The creature that can choose disobedience is asked to look at all of this, and to know its own prayer.",
+            "bn": "এ আয়াতের সঙ্গে যুক্ত কোনো হাদীস এখানে পড়া তাফসীরগুলোতে নেই। তাবারীর জোড়া শব্দ, আনুগত্য ও নাফরমানি, দেখিয়ে দেয় মানুষ পাঠকের কাছে আয়াতটি কোথায় এসে থামে। কয়েক আয়াত আগে ২৪:৩৭ বলেছে এমন পুরুষদের কথা, ব্যবসা বা বেচাকেনা যাদের আল্লাহর জিকির আর সালাত কায়েম থেকে ভুলিয়ে রাখতে পারে না। ইবাদতে মগ্ন গোটা সৃষ্টি আর উড়তে উড়তেও প্রশংসা ধরে রাখা পাখিদের পাশে রাখলে শুরুর প্রশ্নটা অন্যভাবে শোনায়। যে সৃষ্টি নাফরমানি বেছে নিতে পারে, তাকে বলা হচ্ছে এই সবকিছুর দিকে তাকাতে, আর নিজের সালাত চিনে নিতে।"
+          }
+        ]
+      }
+    ]
+  },
   "24:43": {
     "sections": [
       {
