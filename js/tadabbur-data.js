@@ -48333,6 +48333,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The reckoning comes nearer every day, and heedlessness is a turned head; turn towards what you were made for and prepare while the account is still open.",
     "lessonBn": "হিসাব প্রতিদিন আরও কাছে আসছে, আর গাফলতি মানে মুখ ফিরিয়ে রাখা; যে উদ্দেশ্যে আপনাকে সৃষ্টি করা হয়েছে সেদিকে ফিরুন, হিসাবের খাতা খোলা থাকতেই প্রস্তুত হোন।"
+  },
+  "20:129": {
+    "reflectionEn": "The deniers walked each day past the homes of peoples destroyed before them, and nothing fell on them. This verse says why. A word had already gone out from their Lord, and a term had already been named. Without those two, the punishment would have clung to them at once. The delay was not approval, and it was not forgetting. It was a respite, held to a date that only Allah knows. That changes how I read my own quiet days. When a wrong I keep doing brings no visible consequence, is that a sign all is well, or time I have been given to turn back? And when others seem to get away with harm, can I leave their term to Him?",
+    "reflectionBn": "অস্বীকারকারীরা রোজ হেঁটে যেত আগের ধ্বংস হওয়া জাতিগুলোর ঘরবাড়ির পাশ দিয়ে, অথচ তাদের উপর কিছুই নেমে আসত না। কেন আসত না, এ আয়াত সেটাই বলে। রবের পক্ষ থেকে একটি কথা আগেই স্থির হয়ে ছিল, একটি মেয়াদও আগেই ঠিক করা ছিল। এ দুটো না থাকলে শাস্তি তখনই তাদের গায়ে সেঁটে যেত। এই দেরি সম্মতি নয়, ভুলে যাওয়াও নয়। এ হলো অবকাশ, যার শেষ দিনটি কেবল আল্লাহই জানেন। কথাটা মনে রাখলে নিজের শান্ত দিনগুলোকেও অন্যভাবে দেখতে হয়। যে ভুল আমি বারবার করে যাচ্ছি, তার কোনো ফল যখন চোখে পড়ে না, তখন কি ধরে নেব সব ঠিক আছে? নাকি বুঝব, ফিরে আসার জন্য আমাকে সময় দেওয়া হয়েছে? আর কেউ অন্যের ক্ষতি করেও পার পেয়ে যাচ্ছে মনে হলে, তার মেয়াদের হিসাব কি আমি তাঁর হাতে ছেড়ে দিতে পারি?",
+    "pointsEn": [
+      "Which habit of mine have I excused only because nothing bad has come of it yet?",
+      "If the time I have now is a respite rather than a reward, what would I do differently with this week?",
+      "When someone wrongs me and seems untouched, do I want the reckoning on my timetable, or can I leave it to the term Allah has set?",
+      "The ruins and endings I pass by: do I take them as signs, or as scenery?",
+      "What would turning back look like for me today, while there is still time to do it?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাসটাকে আমি শুধু এই যুক্তিতে মেনে নিয়েছি যে, এখনো তার কোনো খারাপ ফল আসেনি?",
+      "এখন যে সময়টা হাতে আছে, সেটা যদি পুরস্কার না হয়ে অবকাশ হয়, তাহলে এ সপ্তাহটা আমি কীভাবে অন্যরকম কাটাতাম?",
+      "কেউ আমার উপর অন্যায় করে দিব্যি ভালো আছে দেখলে, আমি কি চাই হিসাবটা আমার সময়মতো হোক? নাকি আল্লাহর ঠিক করা মেয়াদের উপর ছেড়ে দিতে পারি?",
+      "চলার পথে যে ধ্বংসাবশেষ আর পরিণতি চোখে পড়ে, সেগুলোকে আমি কি নিদর্শন হিসেবে দেখি, নাকি নিছক দৃশ্য হিসেবে?",
+      "সময় থাকতে থাকতে আজ আমার ফিরে আসাটা দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Do not read Allah's delay as His approval: use the time you are given to turn back, and leave others' reckoning to the term He has named.",
+    "lessonBn": "আল্লাহর দেরিকে তাঁর সম্মতি ভাববেন না। যে সময় আপনাকে দেওয়া হয়েছে, তা ফিরে আসার কাজে লাগান, আর অন্যের হিসাব ছেড়ে দিন তাঁর ঠিক করা মেয়াদের উপর।"
   }
 };
 

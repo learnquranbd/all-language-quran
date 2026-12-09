@@ -8307,6 +8307,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:129": {
+    "sections": [
+      {
+        "h": {
+          "en": "Walking Past, Left Untouched",
+          "bn": "ধ্বংসস্তূপের পাশ দিয়ে, অক্ষত"
+        },
+        "p": [
+          {
+            "en": "The verse before, 20:128, asks whether it has not become clear to the deniers how many generations were destroyed before them, as they walk among their dwellings. Ibn Kathir, on that verse, describes those homes as emptied, their people gone without a trace, and the houses inherited by others who now move about in them. A listener could fairly ask the next question. If the earlier peoples were seized, why are these walking freely past the ruins? Verse 20:129 answers in nine Arabic words, by pointing to what Allah had already decreed.",
+            "bn": "আগের আয়াত, ২০:১২৮, প্রশ্ন তোলে: অস্বীকারকারীরা যাদের বাসস্থানের ভেতর দিয়ে চলাফেরা করে, তাদের আগে এমন কত প্রজন্ম ধ্বংস হয়েছে, এটুকুও কি তাদের চোখ খুলে দেয়নি? ইবন কাসীর সেই আয়াতের আলোচনায় ঘরগুলোর ছবি আঁকেন এভাবে: বাসিন্দারা নিশ্চিহ্ন, ঘর খালি, আর সেখানে এখন ঘুরে বেড়ায় অন্য লোক, যারা এগুলোর উত্তরাধিকারী। শ্রোতার মনে পরের প্রশ্নটা আসা স্বাভাবিক। আগের জাতিগুলোকে যদি পাকড়াও করা হয়ে থাকে, তবে এরা কেন ধ্বংসস্তূপের পাশ দিয়ে দিব্যি হেঁটে বেড়াচ্ছে? ২০:১২৯ এর জবাব দেয় আরবি নয়টি শব্দে। আল্লাহ আগেই যা স্থির করে রেখেছিলেন, আয়াত সেদিকে ইশারা করে।"
+          },
+          {
+            "en": "Wa-law la kalimatun sabaqat min rabbika la-kana lizaman wa-ajalun musamma: and were it not for a word that preceded from your Lord, it would have been binding, and a named term. The sentence is conditional. Law la names what prevents something, and la-kana states what would have followed had nothing prevented it. The verse does not say what would have been binding. The commentators supply it: the punishment, in the words of Ibn Kathir, al-Qurtubi and al-Baghawi, or destruction, in the words of at-Tabari and the Muyassar.",
+            "bn": "ওয়া লাওলা কালিমাতুন সাবাকাত মির রাব্বিকা লাকানা লিযামাও ওয়া আজালুম মুসাম্মা: তোমার রবের পক্ষ থেকে একটি কথা আগে স্থির না হলে তা অবধারিত হয়ে যেত, আর একটি নির্ধারিত মেয়াদ। বাক্যটি শর্তমূলক। লাওলা জানায় কোন জিনিস বাধা হয়ে আছে, আর লাকানা জানায় বাধা না থাকলে কী ঘটত। কী অবধারিত হয়ে যেত, আয়াত নিজে তা বলে না। তাফসীরকারেরা শূন্যস্থানটা পূরণ করেন। ইবন কাসীর, কুরতুবী আর বাগাভীর ভাষায় সেটা শাস্তি। তাবারী আর মুয়াসসারের ভাষায় সেটা ধ্বংস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Barriers, One Delay",
+          "bn": "দুই বাধা, এক অবকাশ"
+        },
+        "p": [
+          {
+            "en": "The commentators read the verse with a clause moved. Qatada, in at-Tabari's report, calls it one of the forwarded parts of speech, and Ibn Zayd says simply: this is put forward and put back. Both restore the order: were it not for a word that preceded from your Lord and a named term, it would have been binding. At-Tabari adopts it, noting that la-kana lizaman was placed before wa-ajalun musamma. Al-Baghawi and al-Qurtubi both call the verse an instance of taqdim and ta'khir, and al-Qurtubi relays az-Zajjaj: the term is joined to the word.",
+            "bn": "তাফসীরকারেরা আয়াতটি পড়েন একটি অংশ সরিয়ে নিয়ে। তাবারীর বর্ণনায় কাতাদা বলেন, এটা বাক্যের সেই অংশগুলোর একটি, যা আগে এনে বসানো হয়েছে। ইবন যায়দ সংক্ষেপে বলেন: এখানে আগে-পিছে আছে। দুজনেই আসল ক্রম ফিরিয়ে আনেন: রবের পক্ষ থেকে একটি কথা আগে স্থির না হলে এবং একটি নির্ধারিত মেয়াদ না থাকলে তা অবধারিত হয়ে যেত। তাবারী এ পাঠই গ্রহণ করেন। তিনি দেখান, লাকানা লিযামা অংশটি ওয়া আজালুম মুসাম্মার আগে বসানো হয়েছে। বাগাভী ও কুরতুবী দুজনেই একে তাকদীম ও তা'খীরের দৃষ্টান্ত বলেন। কুরতুবী যাজ্জাজের কথাও আনেন: মেয়াদের সংযোগ কথার সঙ্গে।"
+          },
+          {
+            "en": "The result matters. The named term is not a second thing that would have been binding; it is a second barrier, standing beside the word. Two things together hold the punishment back, and every commentator fetched here who treats the clause reads it so. The Muyassar writes the sentence in the restored order without comment. Ibn Kathir explains the preceding word and the named term first, then says the punishment would have come to them suddenly. As-Sa'di says outright that the named term and the carrying out of Allah's word are what deferred it.",
+            "bn": "এর ফল গুরুত্বপূর্ণ। নির্ধারিত মেয়াদ এমন কোনো দ্বিতীয় জিনিস নয় যা অবধারিত হয়ে যেত। মেয়াদও এক বাধা, কথার পাশেই দাঁড়িয়ে। দুটি জিনিস মিলে শাস্তিকে ঠেকিয়ে রেখেছে, আর এখানে যাদের তাফসীর দেখা হয়েছে, তাঁদের মধ্যে যিনিই অংশটি নিয়ে কথা বলেছেন, তিনিই এভাবে পড়েন। মুয়াসসার কোনো মন্তব্য ছাড়াই বাক্যটি ঠিক ক্রমে লিখে দেয়। ইবন কাসীর আগে স্থির হওয়া কথা আর নির্ধারিত মেয়াদের ব্যাখ্যা দেন, তারপর বলেন, নইলে শাস্তি তাদের উপর হঠাৎ এসে পড়ত। সা'দী সরাসরি বলেন, নির্ধারিত মেয়াদ আর আল্লাহর কথার কার্যকারিতাই শাস্তিকে পিছিয়ে রেখেছে।"
+          },
+          {
+            "en": "Why then does the term come last? None of the commentators fetched for this verse gives a reason, so what follows is our own reading of the text. The verses around it end on a long a: a'ma, tunsa, abqa, an-nuha, and after it tarda. Musamma ends the same way, so the verse closes in the surah's rhyme. And the sentence ends on the term itself. The last thing the listener hears is not the punishment but the appointed time it waits for, which is where the next verse picks up.",
+            "bn": "তাহলে মেয়াদের কথা শেষে এল কেন? এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই কারণ বলে না। তাই এখানে যা বলা হচ্ছে, তা আয়াতের ভাষা থেকে আমাদের নিজেদের পাঠ। আশপাশের আয়াতগুলো শেষ হয় দীর্ঘ আ-ধ্বনিতে: আ'মা, তুনসা, আবকা, আন-নুহা, আর পরের আয়াতে তারদা। মুসাম্মাও শেষ হয় একই ধ্বনিতে, ফলে আয়াতটি সূরার অন্ত্যমিলেই থামে। তা ছাড়া বাক্যের শেষ শব্দ মেয়াদ নিজেই। শ্রোতার কানে শেষে যা বাজে, তা শাস্তি নয়, বরং সেই নির্ধারিত সময়, যার অপেক্ষায় শাস্তি থেমে আছে। পরের আয়াত ঠিক সেখান থেকেই কথা শুরু করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word That Went Ahead",
+          "bn": "যে কথা আগেই স্থির"
+        },
+        "p": [
+          {
+            "en": "What was the word that preceded? The commentators fetched here give four answers, and they do not argue with one another. At-Tabari, addressing the Prophet ﷺ in the verse's own second person, says the word is that whoever has been decreed a term is not cut off before he reaches it. Ibn Kathir says it is that Allah punishes no one until the proof has been established against him. The first reading rests the delay on the term each person has been given; the second rests it on the warning that must come first.",
+            "bn": "আগে স্থির হওয়া সেই কথাটি কী? এখানে যে তাফসীরগুলো দেখা হয়েছে, সেগুলোতে চারটি উত্তর পাওয়া যায়, আর একটি আরেকটির বিরোধিতা করে না। তাবারী আয়াতের মতোই নবী ﷺ-কে সম্বোধন করে বলেন, কথাটি হলো: যার জন্য মেয়াদ ঠিক করা হয়েছে, মেয়াদে পৌঁছানোর আগে তাকে কেটে ফেলা হয় না। ইবন কাসীর বলেন, কথাটি হলো: কারও বিরুদ্ধে প্রমাণ প্রতিষ্ঠিত হওয়ার আগে আল্লাহ তাকে শাস্তি দেন না। প্রথম পাঠে দেরির ভিত্তি প্রত্যেকের জন্য ঠিক করা মেয়াদ। দ্বিতীয় পাঠে ভিত্তি হলো সেই সতর্কবাণী, যা আগে আসতেই হবে।"
+          },
+          {
+            "en": "Al-Baghawi defines the word as a ruling: a judgment that went ahead to defer the punishment from them. As-Sa'di describes it as your Lord's word, which contains their respite and their deferral. These two speak of the delay itself rather than of its ground. The four readings sit side by side without strain, and none of the commentators sets one against another. The surah itself, five verses later in 20:134, voices the complaint that a people destroyed before any messenger came would have made; Ibn Kathir does not cite it here.",
+            "bn": "বাগাভীর মতে কথাটি একটি হুকুম: তাদের থেকে শাস্তি পিছিয়ে রাখার যে সিদ্ধান্ত আগেই হয়ে গেছে। সা'দী একে বলেন রবের সেই কথা, যার ভেতরে আছে তাদের অবকাশ দেওয়া আর পিছিয়ে রাখা। এ দুজন দেরির ভিত্তি নিয়ে নয়, দেরি নিয়েই কথা বলেন। চারটি পাঠ পাশাপাশি থাকে কোনো টানাপোড়েন ছাড়া, আর কোনো তাফসীরকার একটিকে অন্যটির বিপক্ষে দাঁড় করান না। সূরাটি নিজেই পাঁচ আয়াত পরে, ২০:১৩৪-এ, সেই অভিযোগের কথা তোলে, যা রসূল আসার আগে ধ্বংস হয়ে যাওয়া কোনো জাতি তুলত। তবে ইবন কাসীর এখানে ওই আয়াত উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lizam, What Will Not Let Go",
+          "bn": "লিযাম: যা ছেড়ে যায় না"
+        },
+        "p": [
+          {
+            "en": "Lizam is a verbal noun, and at-Tabari takes it from ordinary speech: lazama fulanun fulanan, mulazamatan wa-lizaman, said of one man who sticks to another and does not leave him. His gloss is that destruction would have clung to them at once. Al-Qurtubi says the same in fewer words: lizam is mulazama, the punishment would have been cleaving to them. He adds a point of grammar. The subject of kana is not spoken; it is understood, which is why every reader has to supply the punishment for himself.",
+            "bn": "লিযাম ক্রিয়ামূলক বিশেষ্য। তাবারী শব্দটির উৎস দেখান মানুষের মুখের সাধারণ কথা থেকে: লাযিমা ফুলানুন ফুলানান, মুলাযামাতান ওয়া লিযামান। একজন যখন আরেকজনের সঙ্গে লেগে থাকে, তাকে ছাড়ে না, তখন এ কথা বলা হয়। তাবারীর ব্যাখ্যায়, ধ্বংস তখনই তাদের গায়ে সেঁটে যেত। কুরতুবী একই কথা বলেন আরও সংক্ষেপে: লিযাম মানে মুলাযামা, অর্থাৎ শাস্তি তাদের সঙ্গে লেগে থাকত। সঙ্গে তিনি ব্যাকরণের একটি কথা যোগ করেন। কানা-র কর্তা উচ্চারিত নয়, উহ্য রাখা হয়েছে। এ কারণেই প্রত্যেক পাঠককে শাস্তির কথাটি নিজে বুঝে নিতে হয়।"
+          },
+          {
+            "en": "Others add a shade. Al-Baghawi says the punishment would have clung to them as it clung to the disbelieving generations of the past, which ties the word back to the ruined dwellings of 20:128. The Muyassar says destruction would have clung to them at once, because they deserve it on account of their disbelief. Ibn Kathir, as noted, says it would have come to them suddenly. Taken together, lizam carries both speed and permanence: something that arrives without warning and, once it has arrived, does not lift.",
+            "bn": "অন্যরা অর্থে আরেকটু রং যোগ করেন। বাগাভী বলেন, অতীতের কাফির প্রজন্মগুলোর সঙ্গে শাস্তি যেভাবে লেগে গিয়েছিল, তেমনি এদের সঙ্গেও লেগে যেত। এতে শব্দটি ফিরে যায় ২০:১২৮-এর বিরান বাসস্থানগুলোর দিকে। মুয়াসসার বলে, ধ্বংস তখনই তাদের পেয়ে বসত, কারণ কুফরির দরুন তারা এর যোগ্য। আর ইবন কাসীর বলেন, আগেই যেমনটা এসেছে, শাস্তি তাদের উপর হঠাৎ এসে পড়ত। সব মিলিয়ে লিযাম শব্দে দুটো দিক আছে: দ্রুততা আর স্থায়িত্ব। আগাম জানান না দিয়ে আসে, আর একবার এলে আর সরে না।"
+          },
+          {
+            "en": "On what the clinging thing would have been, the early authorities differ, and at-Tabari reports the difference as such. Ibn 'Abbas (RA), in the narration of 'Ali ibn Abi Talha, says la-kana lizaman means it would have been death. Ibn Zayd says it means killing: al-luzum, he says, is killing. At-Tabari lists the two views under the heading that the people of interpretation differed, and states no preference between them here. Death and killing are not the same end, and the verse is left with both.",
+            "bn": "লেগে থাকা জিনিসটি আসলে কী হতো, তা নিয়ে পূর্বসূরিদের মধ্যে মতভেদ আছে, আর তাবারী মতভেদ হিসেবেই তা বর্ণনা করেন। আলী ইবন আবী তালহার বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, লাকানা লিযামা মানে মৃত্যু হতো। ইবন যায়দ বলেন, এর মানে হত্যা। তাঁর ভাষায়, লুযূম মানেই হত্যা। তাবারী দুটি মত উল্লেখ করেন এই শিরোনামে যে ব্যাখ্যাকারেরা এখানে ভিন্নমত পোষণ করেছেন। দুটির কোনোটিকে তিনি এখানে প্রাধান্য দেননি। মৃত্যু আর হত্যা এক পরিণতি নয়, আর আয়াতের ব্যাখ্যায় দুটো মতই রয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Term Was Named?",
+          "bn": "কোন মেয়াদের নাম নেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss describes the term without fixing which event it is: a time named with your Lord, which He named for them in the Mother of the Book and wrote there, and which they will reach and complete. Ibn Kathir speaks of the term Allah set for these deniers, to a fixed span. Both make the same point: the date is written, it belongs to Allah, and the people concerned cannot hasten it or escape it. Beyond that, the early authorities name three different horizons.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা মেয়াদের বর্ণনা দেয়, তবে সেটা কোন ঘটনা, তা নির্দিষ্ট করে না: তোমার রবের কাছে নির্ধারিত এক সময়, যা তিনি উম্মুল কিতাবে তাদের জন্য স্থির করে লিখে রেখেছেন, আর তারা সেখানে পৌঁছাবে, পুরোটা পূর্ণ করবে। ইবন কাসীর বলেন সেই মেয়াদের কথা, যা আল্লাহ এই অস্বীকারকারীদের জন্য একটি নির্দিষ্ট সময় পর্যন্ত ঠিক করে দিয়েছেন। দুজনের কথা একই জায়গায় মেলে: তারিখটি লেখা আছে, তা আল্লাহর হাতে, আর সংশ্লিষ্ট লোকেরা তা এগিয়ে আনতে পারে না, এড়াতেও পারে না। এর বাইরে পূর্বসূরিরা তিনটি ভিন্ন সীমার কথা বলেন।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari's report, is brief: the named term is this world. Qatada says it is the Hour, and cites 54:46: rather, the Hour is their appointment, and the Hour is more grievous and more bitter. Al-Qurtubi relays Qatada as meaning the Resurrection and adds that al-Qutabi said the same, and al-Baghawi also names the Resurrection. Al-Qurtubi then gives a third view under the words it is said: their deferral to the day of Badr. The commentators name these sides, and none is settled here.",
+            "bn": "তাবারীর বর্ণনায় মুজাহিদ কথাটি বলেন খুব সংক্ষেপে: নির্ধারিত মেয়াদ হলো দুনিয়া। কাতাদা বলেন, মেয়াদ হলো কিয়ামতের সময়, আর প্রমাণ হিসেবে আনেন ৫৪:৪৬: বরং কিয়ামতই তাদের প্রতিশ্রুত সময়, আর কিয়ামত আরও ভয়ংকর, আরও তিক্ত। কুরতুবী কাতাদার মত উদ্ধৃত করেন পুনরুত্থান অর্থে, আর যোগ করেন যে কুতাবীও একই কথা বলেছেন। বাগাভীও মেয়াদকে পুনরুত্থান বলেন। তারপর কুরতুবী 'বলা হয়' কথাটি জুড়ে তৃতীয় একটি মত আনেন: তাদেরকে বদরের দিন পর্যন্ত পিছিয়ে রাখা হয়েছিল। তাফসীরকারেরা এ মতগুলো উল্লেখ করেন, আর এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cause Already Supplied",
+          "bn": "কারণ তো আগেই ঘটে গেছে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse first as consolation. It comforts the Messenger ﷺ, he says, and steadies him against hastening the destruction of the deniers who turned away. Then he explains why the punishment had not yet fallen, and his answer is not that they had done too little. Their disbelief and denial, he says, were a fitting cause for the punishment to descend on them and cling to them, because Allah has made punishments arise from sins as their cause, inseparable from them. These people had already supplied the cause.",
+            "bn": "সা'দী আয়াতটিকে প্রথমে সান্ত্বনা হিসেবে পড়েন। তাঁর মতে, এখানে রসূল ﷺ-কে প্রবোধ দেওয়া হয়েছে, আর মুখ ফিরিয়ে নেওয়া অস্বীকারকারীদের ধ্বংস দ্রুত চাওয়ার ব্যাপারে তাঁকে ধৈর্য ধরতে বলা হয়েছে। তারপর তিনি ব্যাখ্যা করেন, শাস্তি তখনো কেন নামেনি। তাঁর উত্তর এই নয় যে তাদের অপরাধ যথেষ্ট হয়নি। তিনি বলেন, তাদের কুফরি আর মিথ্যা প্রতিপন্ন করাই শাস্তি নেমে আসা আর লেগে থাকার জন্য যথেষ্ট কারণ ছিল। কেননা আল্লাহ শাস্তিকে গুনাহ থেকে উদ্ভূত করেছেন, গুনাহকে করেছেন তার কারণ, আর শাস্তি গুনাহর সঙ্গে জড়িয়ে থাকে। এরা কারণটা আগেই ঘটিয়ে ফেলেছিল।"
+          },
+          {
+            "en": "What held the result back, as-Sa'di continues, was your Lord's word, containing their respite and deferral, and the striking of the named term. These two deferred the punishment to its proper time. And he names a purpose inside the delay: that perhaps they would return to Allah's command, so that He would turn to them and lift the punishment from them, provided the word had not become due against them. In his reading the respite is not indifference. It is time left open for a return.",
+            "bn": "সা'দী আরও বলেন, ফল আসতে দেয়নি রবের সেই কথা, যার ভেতরে আছে অবকাশ আর পিছিয়ে রাখা, আর দেয়নি নির্ধারিত মেয়াদ বেঁধে দেওয়া। এ দুটি জিনিসই শাস্তিকে তার যথাসময় পর্যন্ত পিছিয়ে রেখেছে। দেরির ভেতরে তিনি একটি উদ্দেশ্যও দেখান। হয়তো তারা আল্লাহর হুকুমের দিকে ফিরে আসবে, তখন তিনি তাদের তওবা কবুল করবেন আর শাস্তি তুলে নেবেন, যদি তাদের বিরুদ্ধে সেই কথা ইতিমধ্যে অবধারিত না হয়ে গিয়ে থাকে। তাঁর পাঠে অবকাশ মানে উদাসীনতা নয়। এ হলো ফিরে আসার জন্য খোলা রাখা সময়।"
+          },
+          {
+            "en": "The next verse opens with fa, so: so be patient over what they say. At-Tabari, after restoring the word order of this verse, runs straight on into that command, and the shipped reflection on 20:130 takes up the link between the two. Here it is enough to see what this verse gives the patience to rest on. The one told to wait is not told that the wrong is small or the deniers innocent; he is told that the reckoning has a date, and that the date is not his to set.",
+            "bn": "পরের আয়াত শুরু হয় ফা দিয়ে, অর্থাৎ কাজেই: কাজেই তারা যা বলে তাতে ধৈর্য ধরুন। তাবারী এ আয়াতের শব্দক্রম ঠিক করে দিয়েই সরাসরি সেই আদেশের সঙ্গে জুড়ে দেন। দুই আয়াতের এই সংযোগ নিয়ে ২০:১৩০-এর প্রকাশিত আলোচনায় কথা হয়েছে। এখানে এটুকু দেখাই যথেষ্ট যে ধৈর্য কিসের উপর ভর করে দাঁড়ায়। যাঁকে অপেক্ষা করতে বলা হলো, তাঁকে বলা হয়নি যে অন্যায়টা ছোট বা অস্বীকারকারীরা নির্দোষ। তাঁকে বলা হয়েছে, হিসাবের একটা তারিখ আছে, আর সেই তারিখ ঠিক করার ভার তাঁর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Respite Covered",
+          "bn": "অবকাশ কাদের জন্য ছিল"
+        },
+        "p": [
+          {
+            "en": "The verse is addressed to the Prophet ﷺ, your Lord, and at-Tabari makes the address explicit. Those held back are the deniers of his own time: Ibn Kathir calls them these deniers, and as-Sa'di the deniers who turned away. Ma'arif al-Qur'an, on the verse before, takes them to be the people of Makkah. The verse describes a respite granted to particular people who had already earned the punishment, as the text describes them. It licenses nothing against any living person or community, and it gives no one the right to name another's term.",
+            "bn": "আয়াতের সম্বোধন নবী ﷺ-এর প্রতি: তোমার রব। তাবারী সম্বোধনটি স্পষ্ট করে দেন। যাদের থেকে শাস্তি ঠেকিয়ে রাখা হয়েছিল, তারা তাঁর নিজের যুগের অস্বীকারকারী। ইবন কাসীর তাদের বলেন এই অস্বীকারকারীরা, সা'দী বলেন মুখ ফিরিয়ে নেওয়া অস্বীকারকারীরা। মাআরিফুল কুরআন আগের আয়াতের আলোচনায় তাদের মক্কার লোক বলে চিহ্নিত করে। আয়াতের বর্ণনা অনুযায়ী, যারা আগেই শাস্তির যোগ্য হয়ে গিয়েছিল, এমন নির্দিষ্ট কিছু লোককে এখানে অবকাশ দেওয়ার কথা বলা হয়েছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। অন্য কারও মেয়াদ কবে শেষ, তা ঘোষণা করার অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "None of the commentators fetched for this verse attaches a hadith to it, and none reports an occasion of revelation for it. The narrations Ibn Kathir brings at this point belong to 20:130 and are treated there. Two verses are set beside this passage. Ibn Kathir, on 20:128, cites 32:26, which asks the same question about the generations whose dwellings the deniers walk through. Qatada, as already noted, cites 54:46 for the Hour as the named term. Beyond these, the verse stands on its own nine words.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয় না, আর কোনোটিই এর নাযিল হওয়ার উপলক্ষ বর্ণনা করে না। ইবন কাসীর এ জায়গায় যে বর্ণনাগুলো আনেন, সেগুলো ২০:১৩০-এর, আর সেখানেই সেগুলোর আলোচনা হয়েছে। এ অংশের পাশে দুটি আয়াত রাখা হয়েছে। ইবন কাসীর ২০:১২৮-এর আলোচনায় আনেন ৩২:২৬, যেখানে অস্বীকারকারীরা যাদের বাসস্থানের ভেতর দিয়ে চলে, সেই প্রজন্মগুলো নিয়ে একই প্রশ্ন তোলা হয়েছে। আর কাতাদা, আগেই যেমন এসেছে, কিয়ামতকে নির্ধারিত মেয়াদ বলতে গিয়ে ৫৪:৪৬ উদ্ধৃত করেন। এর বাইরে আয়াতটি দাঁড়িয়ে আছে নিজের নয়টি শব্দের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inside the Time Given",
+          "bn": "দেওয়া সময়ের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "The verse is about others, but its logic reaches the reader. The commentators agree that the cause was already present and the punishment deserved; only the word and the term stood between. So a quiet stretch of life is not, by itself, evidence of a clean account. If a wrong I keep returning to has brought no visible consequence, the verse does not let me read that as approval. It may be the same kind of respite as-Sa'di describes, time held open for a return that has not yet happened.",
+            "bn": "আয়াতের কথা অন্যদের নিয়ে, তবে এর যুক্তি পাঠকের কাছেও পৌঁছায়। তাফসীরকারেরা একমত যে কারণ আগেই উপস্থিত ছিল, শাস্তিও প্রাপ্য ছিল। মাঝখানে দাঁড়িয়ে ছিল শুধু কথা আর মেয়াদ। কাজেই জীবনের কোনো শান্ত সময় নিজে নিজে প্রমাণ করে না যে হিসাবের খাতা পরিষ্কার। যে গুনাহর দিকে আমি বারবার ফিরে যাই, তার কোনো ফল চোখে না পড়লে আয়াত আমাকে তা সম্মতি ভাবতে দেয় না। হতে পারে এটাও সেই অবকাশ, যার কথা সা'দী বলেছেন: ফিরে আসার জন্য খোলা রাখা সময়, আর সেই ফেরা এখনো হয়নি।"
+          },
+          {
+            "en": "The verse also teaches the one who is wronged. The Prophet ﷺ was the one hurt by the deniers' words, and he was told that their reckoning had a date he did not set. If he was asked to wait, no one else is entitled to demand another's ruin on his own schedule. Patience here is not denial that wrong was done. It is trust that the word which went ahead from Allah will be kept, and the named term reached, neither sooner nor later than He wrote it.",
+            "bn": "যার উপর অন্যায় হয়েছে, আয়াত তাকেও শেখায়। অস্বীকারকারীদের কথায় কষ্ট পেয়েছিলেন নবী ﷺ নিজে। আর তাঁকেই জানানো হলো, ওদের হিসাবের একটা তারিখ আছে, যা তিনি ঠিক করেননি। তাঁকেই যদি অপেক্ষা করতে বলা হয়, তবে অন্য কারও এমন অধিকার নেই যে নিজের সময়সূচি মেনে আরেকজনের ধ্বংস দাবি করবে। এখানে ধৈর্য মানে অন্যায় হয়নি বলে চোখ বুজে থাকা নয়। ধৈর্য মানে এই ভরসা যে আল্লাহর আগে স্থির করা কথা রক্ষা হবে, আর নির্ধারিত মেয়াদ আসবে ঠিক তখনই, যখন তিনি লিখে রেখেছেন, আগেও নয়, পরেও নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "20:130": {
     "sections": [
       {
