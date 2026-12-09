@@ -48713,6 +48713,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "However long a hardship runs, keep calling on Allah and keep doing what is right; He answers, and saves with you those who share your faith.",
     "lessonBn": "কষ্ট যত দীর্ঘই হোক, আল্লাহকে ডাকতে থাকুন আর সঠিক কাজটা করে যান। তিনি সাড়া দেন, আর আপনার সঙ্গে তাদেরও বাঁচান যারা আপনার ঈমানের শরিক।"
+  },
+  "21:85": {
+    "reflectionEn": "Ayyub's long trial has just ended in rescue, and the passage names three more servants with a single shared word: each was among the patient. Isma'il, Idris and Dhul-Kifl get no story here, only that verdict. Of Dhul-Kifl the early accounts remember a promise: to pray through the night, fast through the day, and judge between people without growing angry, and a tester who came back again and again at the one hour he rested. Patience in this verse is not only surviving a disaster. It is keeping what you took on, on ordinary days, when you are tired and nobody is watching. If my life were summed up in one word, would it be this one?",
+    "reflectionBn": "আইয়ুব (আঃ)-এর দীর্ঘ পরীক্ষা সবে শেষ হয়েছে মুক্তিতে। এবার আয়াত আরও তিনজন বান্দার নাম নেয়, আর তিনজনকে একটি কথাই দেয়: প্রত্যেকেই ছিলেন ধৈর্যশীলদের একজন। ইসমাঈল, ইদরীস ও যুলকিফলের কোনো কাহিনি এখানে নেই, আছে শুধু এই রায়। যুলকিফল সম্পর্কে পূর্বসূরিদের বর্ণনায় একটা অঙ্গীকারের কথা পাওয়া যায়। রাতভর নামাজ, দিনভর রোজা, আর মানুষের মধ্যে বিচার করতে গিয়ে কখনো রাগ না করা। পরীক্ষক বারবার আসত ঠিক সেই একটি সময়ে, যখন তিনি একটু বিশ্রাম নিতেন। এ আয়াতে সবর মানে কেবল বিপদ পার করে আসা নয়। যা কাঁধে নিয়েছেন তা সাধারণ দিনেও ধরে রাখা, ক্লান্ত অবস্থায়, যখন কেউ দেখছে না। আমার জীবনটা যদি একটি শব্দে বলতে হয়, সেই শব্দ কি এটি হবে?",
+    "pointsEn": [
+      "Which commitment, to Allah or to people, do I keep only when it is convenient?",
+      "When do I lose my temper most easily: when I am tired, interrupted, or kept from rest? What would patience look like in exactly that hour?",
+      "Do I think of patience only as enduring hardship, or also as staying steady in obedience and staying away from what I should not do?",
+      "If one word had to sum up my life so far, which word would honestly fit?",
+      "Whose quiet faithfulness around me goes unpraised, and how can I honour it this week?"
+    ],
+    "pointsBn": [
+      "আল্লাহর সঙ্গে বা মানুষের সঙ্গে কোন অঙ্গীকারটা আমি কেবল সুবিধা হলে রক্ষা করি?",
+      "কখন আমি সবচেয়ে সহজে রেগে যাই: ক্লান্ত হলে, কাজে বাধা পড়লে, নাকি বিশ্রাম না পেলে? ঠিক সেই সময়টায় সবর দেখতে কেমন হতো?",
+      "সবর বলতে কি আমি শুধু কষ্ট সহ্য করাই বুঝি, নাকি আনুগত্যে অটল থাকা আর যা করা উচিত নয় তা থেকে দূরে থাকাও বুঝি?",
+      "এ পর্যন্ত আমার জীবনকে যদি একটি শব্দে বলতে হয়, সৎভাবে কোন শব্দটা খাটবে?",
+      "আমার আশপাশে কার নীরব বিশ্বস্ততার কোনো প্রশংসা হয় না, আর এ সপ্তাহে আমি কীভাবে তার কদর করতে পারি?"
+    ],
+    "lessonEn": "Patience is not only enduring hardship; it is keeping what you took on, obeying and refraining, even on tired days that no one sees.",
+    "lessonBn": "সবর কেবল কষ্ট সহ্য করা নয়; যা কাঁধে নিয়েছেন তা রক্ষা করা, আনুগত্য করা আর বিরত থাকা, এমনকি সেই ক্লান্ত দিনেও যা কেউ দেখে না।"
   }
 };
 

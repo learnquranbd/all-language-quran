@@ -6151,6 +6151,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:85": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words After Ayyub",
+          "bn": "আইয়ুবের পরে সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-Isma'ila wa-Idrisa wa-Dha l-Kifl, kullun mina s-sabirin: and Isma'il, Idris and Dhul-Kifl; each was among the patient. The verse is seven Arabic words long, and it follows straight on from Ayyub (AS), whose call in 21:83 and rescue in 21:84 have just been told. His trial came with a story: harm that touched him, a prayer, a reply. Here three more names arrive with no story at all, and one description is laid over all three together.",
+            "bn": "ওয়া ইসমাঈলা ওয়া ইদরীসা ওয়া যাল কিফল, কুল্লুম মিনাস সাবিরীন: আর ইসমাঈল, ইদরীস ও যুলকিফল; প্রত্যেকেই ছিলেন ধৈর্যশীলদের একজন। আরবিতে আয়াতটি মাত্র সাতটি শব্দের। ঠিক আগেই বলা হয়েছে আইয়ুব (আঃ)-এর কথা, ২১:৮৩ আয়াতে তাঁর ডাক আর ২১:৮৪ আয়াতে তাঁর মুক্তি। তাঁর পরীক্ষার সঙ্গে একটা কাহিনি ছিল: কষ্ট তাঁকে ছুঁয়েছিল, তিনি দোয়া করেছিলেন, জবাব এসেছিল। এখানে আরও তিনজনের নাম আসে, কোনো কাহিনি ছাড়াই। তিনজনের উপর একসঙ্গে রাখা হয় একটিমাত্র পরিচয়।"
+          },
+          {
+            "en": "The commentators supply what the Arabic leaves unsaid. Al-Qurtubi glosses it: that is, and remember them. The Muyassar reads the same command, and as-Sa'di fills it out: remember Our chosen servants and Our prophets sent as messengers with the finest mention, and praise them with the fullest praise. At-Tabari explains the grammar. The three names are in the accusative, joined to Ayyub before them, and kullun then opens a fresh sentence. Its meaning, he says, is that all of them were people of patience in whatever befell them for Allah's sake.",
+            "bn": "আরবিতে যা উহ্য, তাফসীরকারেরা তা খুলে দেন। কুরতুবী ব্যাখ্যা করেন: অর্থাৎ, তাঁদের স্মরণ করো। মুয়াসসারও একই আদেশ ধরে পড়ে। সা'দী কথাটা আরও খুলে বলেন: আমার বাছাই করা বান্দাদের আর আমার প্রেরিত নবীদের সবচেয়ে সুন্দরভাবে স্মরণ করো, তাঁদের সবচেয়ে পূর্ণ প্রশংসা করো। তাবারী ব্যাকরণের দিকটা দেখান। তিনটি নামই কর্মকারকে, আগের আইয়ুবের সঙ্গে যুক্ত। তারপর কুল্লুন শব্দ দিয়ে নতুন বাক্য শুরু হয়েছে। তাঁর ভাষায় এর অর্থ: আল্লাহর পথে যা কিছু তাঁদের উপর এসেছে, তাতে তাঁরা সবাই ছিলেন সবরকারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names Already Known",
+          "bn": "দুটি চেনা নাম"
+        },
+        "p": [
+          {
+            "en": "Two of the three need little introduction in these commentaries. At-Tabari says the Isma'il meant is the son of Ibrahim, sadiq al-wa'd, true to his promise, the Qur'an's own description of him in 19:54. Ibn Kathir agrees that he is the son of Ibrahim al-Khalil (AS), and says he has already been treated in Surat Maryam, and Idris (AS) likewise. At-Tabari, al-Qurtubi and al-Baghawi all identify Idris as Akhnukh, and 19:56 calls him a man of truth and a prophet.",
+            "bn": "তিনজনের মধ্যে দুজনকে এই তাফসীরগুলোতে আলাদা করে চেনাতে হয় না। তাবারী বলেন, এখানে ইসমাঈল মানে ইবরাহীমের পুত্র, সাদিকুল ওয়া'দ, ওয়াদা রক্ষাকারী। ১৯:৫৪ আয়াতে কুরআন নিজেই তাঁকে এভাবে বর্ণনা করেছে। ইবন কাসীরও বলেন, তিনি ইবরাহীম খলীল (আঃ)-এর পুত্র, তাঁর আলোচনা সূরা মারইয়ামে আগেই হয়ে গেছে, ইদরীস (আঃ)-এর আলোচনাও তাই। তাবারী, কুরতুবী ও বাগাভী তিনজনই বলেন, ইদরীস হলেন আখনূখ। ১৯:৫৬ আয়াত তাঁকে বলেছে সত্যনিষ্ঠ ও নবী।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notes that the prophethood of these two is beyond doubt, since the Qur'an names them as prophets more than once. Surat Maryam praised Isma'il for keeping his word and Idris for his truthfulness. Here, in a passage about servants who were tried, the quality picked out is a different one, and it is shared with a third man whose rank is far less certain. The next verse, 21:86, adds that all three were admitted into Allah's mercy and were among the righteous.",
+            "bn": "মাআরিফুল কুরআন বলে, এই দুজনের নবুওয়াত নিয়ে কোনো সন্দেহ নেই, কারণ কুরআন একাধিকবার তাঁদের নবী বলে উল্লেখ করেছে। সূরা মারইয়াম ইসমাঈলের প্রশংসা করেছে কথা রাখার জন্য, ইদরীসের প্রশংসা করেছে সত্যনিষ্ঠার জন্য। এখানে প্রসঙ্গ পরীক্ষিত বান্দাদের, তাই বেছে নেওয়া গুণটাও ভিন্ন। সেই গুণে তাঁদের সঙ্গী তৃতীয় একজন, যাঁর মর্যাদা নিয়ে নিশ্চয়তা অনেক কম। পরের আয়াত, ২১:৮৬, যোগ করে যে তিনজনকেই আল্লাহ তাঁর রহমতে প্রবেশ করিয়েছিলেন, আর তাঁরা ছিলেন সৎকর্মশীলদের অন্তর্ভুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rank Left Open",
+          "bn": "মর্যাদার প্রশ্ন খোলা"
+        },
+        "p": [
+          {
+            "en": "Was Dhul-Kifl a prophet? The commentators answer differently, and the difference is old. Ibn Kathir says the apparent sense of the context is that he was placed beside the prophets only because he was one. Others, he reports, held that he was a righteous man, a just king and a fair judge, and Ibn Jarir at-Tabari suspended judgement; Allah knows best. At-Tabari's own gloss keeps that caution: a man who took on some task for another, either a prophet or one of the righteous kings, and carried it through after him.",
+            "bn": "যুলকিফল কি নবী ছিলেন? তাফসীরকারদের উত্তর এক নয়, আর এই মতভেদ বহু পুরোনো। ইবন কাসীর বলেন, প্রসঙ্গের বাহ্যিক অর্থ হলো, তিনি নবী ছিলেন বলেই নবীদের পাশে তাঁর নাম এসেছে। তিনি এও জানান, অন্যরা বলেছেন তিনি ছিলেন একজন নেককার মানুষ, ন্যায়পরায়ণ বাদশাহ ও ইনসাফকারী বিচারক। আর ইবন জারীর তাবারী এ বিষয়ে কোনো সিদ্ধান্ত দেননি; আল্লাহই ভালো জানেন। তাবারীর নিজের ব্যাখ্যাতেও সেই সাবধানতা আছে: এমন একজন, যিনি অন্য কারও কাজের দায়িত্ব নিয়েছিলেন, হয় কোনো নবীর, নয়তো কোনো নেককার বাদশাহর, আর তাঁর পরে সেটা পালন করেছিলেন।"
+          },
+          {
+            "en": "Several early voices say he was not a prophet. Mujahid, in at-Tabari, calls him a righteous man, not a prophet, who pledged to his people's prophet to manage their affairs and judge between them justly. Abu Musa al-Ash'ari is reported saying, while addressing the people, that Dhul-Kifl was a righteous servant and not a prophet; Ibn Kathir notes that one of at-Tabari's routes for this, through Qatada, is disconnected. Al-Qurtubi states that the majority hold he was not a prophet.",
+            "bn": "পূর্বসূরিদের কয়েকজন বলেছেন, তিনি নবী ছিলেন না। তাবারীর বর্ণনায় মুজাহিদ বলেন, তিনি ছিলেন নেককার মানুষ, নবী নন। তিনি নিজ কওমের নবীর কাছে অঙ্গীকার করেছিলেন যে কওমের দেখাশোনা করবেন আর তাদের মধ্যে ন্যায়ের সঙ্গে বিচার করবেন। আবু মূসা আশআরী (রাঃ) লোকদের সামনে ভাষণ দিতে গিয়ে বলেছিলেন বলে বর্ণিত আছে, যুলকিফল নবী ছিলেন না, ছিলেন একজন নেককার বান্দা। ইবন কাসীর জানান, কাতাদার মাধ্যমে তাবারীর একটি সূত্র বিচ্ছিন্ন। কুরতুবী বলেন, অধিকাংশ আলিমের মতে তিনি নবী ছিলেন না।"
+          },
+          {
+            "en": "Others count him one. Al-Qurtubi reports al-Hasan saying he was a prophet before Ilyas (AS). Al-Baghawi relays from 'Ata that the young man who took on the pledge kept it, and Allah thanked him and made him a prophet. As-Sa'di introduces all three as Allah's chosen servants and His prophets. Some identified him with Ilyas, or with Zakariyya (AS), al-Qurtubi adding that the name came from his guardianship of Maryam. Ma'arif al-Qur'an allows a deputy who may later have been raised to prophethood. The verse does not settle it, and neither does this study.",
+            "bn": "অন্যরা তাঁকে নবীই মনে করেন। কুরতুবী হাসানের কথা উদ্ধৃত করেন: তিনি ছিলেন ইলিয়াস (আঃ)-এর আগের একজন নবী। বাগাভী আতার বর্ণনা আনেন: যে যুবক অঙ্গীকারের দায় নিয়েছিল, সে তা পূর্ণ করে, আল্লাহ তার কদর করেন আর তাকে নবুওয়াত দেন। সা'দী তিনজনকেই পরিচয় দেন আল্লাহর বাছাই করা বান্দা ও তাঁর নবী হিসেবে। কেউ কেউ তাঁকে ইলিয়াস বলেছেন, কেউ যাকারিয়া (আঃ)। কুরতুবী যোগ করেন, মারইয়ামের দায়িত্ব নেওয়া থেকেই এই নাম। মাআরিফুল কুরআন দুটোর পথই খোলা রাখে: তিনি ছিলেন প্রতিনিধি, পরে হয়তো নবুওয়াত পেয়েছিলেন। আয়াত নিজে এর মীমাংসা করে না, এই আলোচনাও করবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Pledge, Many Tellers",
+          "bn": "এক অঙ্গীকার, বহু বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The reports tie the name to one verb, takaffala: he took a charge upon himself. The best known is Mujahid's, in at-Tabari, Ibn Kathir and al-Baghawi. When al-Yasa' (AS) grew old he asked who would accept three conditions to succeed him: fast by day, stand in prayer by night, and never grow angry. A man the eye looked down on stood up, twice. Iblis then came as a wronged old man, always at the midday rest, and at last slipped in through an opening in the wall. The man knew him, and Iblis admitted he had wanted to anger him.",
+            "bn": "বর্ণনাগুলো নামটিকে একটি ক্রিয়ার সঙ্গে জুড়ে দেয়: তাকাফফালা, অর্থাৎ তিনি একটা দায় নিজের কাঁধে নিয়েছিলেন। সবচেয়ে পরিচিত বর্ণনা মুজাহিদের, যা তাবারী, ইবন কাসীর ও বাগাভী উদ্ধৃত করেছেন। আল-ইয়াসা (আঃ) বৃদ্ধ হলে জানতে চাইলেন, কে তিনটি শর্ত মেনে তাঁর স্থলাভিষিক্ত হবে: দিনে রোজা, রাতে নামাজ, আর কখনো রাগ না করা। চোখে তুচ্ছ লাগে এমন এক লোক উঠে দাঁড়াল, দুই দিনই। তারপর ইবলীস আসত মজলুম বুড়োর বেশে, প্রতিবার দুপুরের বিশ্রামের সময়। শেষে দেয়ালের একটা ফোকর দিয়ে ঘরে ঢুকে পড়ল। লোকটি তাকে চিনে ফেললেন, আর ইবলীস স্বীকার করল, সে তাঁকে রাগাতে চেয়েছিল।"
+          },
+          {
+            "en": "The report closes: so Allah named him Dhul-Kifl, because he took on a charge and fulfilled it. At-Tabari gives other tellers whose details differ. In 'Abdullah ibn al-Harith's account the one who asked was a prophet, the volunteer was a young man who stood three times, and the tempter, posing as a man in need, refused every helper sent with him, then left the judge standing in the market. In Muhammad ibn Qays's account it was a righteous king, and the visitor tugged at the judge's robe each noon: do you sleep while litigants are at your door?",
+            "bn": "বর্ণনার শেষ কথা: তাই আল্লাহ তাঁর নাম রাখলেন যুলকিফল, কারণ তিনি একটা দায় নিয়েছিলেন আর তা পূর্ণ করেছিলেন। তাবারী আরও কয়েকজন বর্ণনাকারীর কথা আনেন, যাঁদের খুঁটিনাটি আলাদা। আবদুল্লাহ ইবনুল হারিসের বর্ণনায় প্রশ্নকর্তা একজন নবী। স্বেচ্ছায় এগিয়ে আসে এক যুবক, তিনবার উঠে দাঁড়িয়ে। শয়তান আসে অভাবী মানুষের বেশে। যাকেই সঙ্গে পাঠানো হয়, তাকেই সে ফিরিয়ে দেয়। শেষে বিচারক নিজে বের হলে বাজারে নিয়ে গিয়ে তাঁকে ফেলে চলে যায়। মুহাম্মাদ ইবন কায়সের বর্ণনায় প্রশ্নকর্তা একজন নেককার বাদশাহ। আগন্তুক প্রতি দুপুরে বিচারকের কাপড় ধরে টানত: বিচারপ্রার্থীরা দরজায় দাঁড়িয়ে, আর আপনি ঘুমাচ্ছেন?"
+          },
+          {
+            "en": "Ibn Kathir adds Ibn 'Abbas, through Ibn Abi Hatim, on a judge of Bani Isra'il who, as death approached, asked who would take his place. He says similar accounts come from 'Abdullah ibn al-Harith, Muhammad ibn Qays, Ibn Hujayra the elder and others of the early generations; Allah knows best. These are reports of Companions and their successors, not words of the Prophet ﷺ. They disagree on who asked and how the tempter came. What they share is the clause that cost most, not to grow angry, and that it was tested at the hour of rest.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনাও আনেন: বনী ইসরাঈলের এক বিচারক মৃত্যুর আগে জানতে চেয়েছিলেন, কে তাঁর জায়গায় দাঁড়াবে। তিনি বলেন, আবদুল্লাহ ইবনুল হারিস, মুহাম্মাদ ইবন কায়স, বড় ইবন হুজায়রা সহ পূর্বসূরিদের আরও অনেকের কাছ থেকে এ রকম কাহিনি এসেছে; আল্লাহই ভালো জানেন। এগুলো সাহাবি ও তাবিঈদের বর্ণনা, নবী ﷺ-এর বাণী নয়। কে প্রশ্ন করেছিলেন, শয়তান কীভাবে এসেছিল, এ নিয়ে বর্ণনাগুলো মেলে না। মেলে দুটি জায়গায়: সবচেয়ে কঠিন শর্তটি ছিল রাগ না করা, আর পরীক্ষাটা এসেছিল বিশ্রামের সময়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Accounts, Another Name",
+          "bn": "আরও ব্যাখ্যা, আরেক নাম"
+        },
+        "p": [
+          {
+            "en": "Not every account ties the name to a successor's vow. Abu Musa, in at-Tabari, says he took on the prayers of a righteous man who prayed a hundred prayers each day, and kept them up. Al-Baghawi relays that he pledged a hundred rak'ahs every night until Allah took him. Al-Qurtubi gathers more, each as something said: Ka'b's story of a king who accepted Islam on a righteous man's guarantee of Paradise; a man who stood surety for anyone caught in trouble; and that Allah guaranteed him double the work of the prophets of his time.",
+            "bn": "সব বর্ণনা নামটিকে স্থলাভিষিক্তের অঙ্গীকারের সঙ্গে জোড়ে না। তাবারীর বর্ণনায় আবু মূসা (রাঃ) বলেন, এক নেককার লোক প্রতিদিন একশো নামাজ পড়তেন, যুলকিফল তাঁর সেই নামাজের দায়িত্ব নেন আর তা চালিয়ে যান। বাগাভী একটি মত উদ্ধৃত করেন: তিনি অঙ্গীকার করেছিলেন, আল্লাহ তুলে নেওয়া পর্যন্ত প্রতি রাতে একশো রাকআত পড়বেন। কুরতুবী 'বলা হয়' বলে আরও কয়েকটি মত জড়ো করেন। কা'বের কাহিনিতে এক বাদশাহ এক নেককার লোকের জান্নাতের জামিনে ইসলাম গ্রহণ করেন। আরেক মতে, তিনি বিপদে পড়া যে কারও জামিন হতেন। আরেক মতে, আল্লাহ তাঁকে তাঁর যুগের নবীদের দ্বিগুণ আমলের জিম্মা দিয়েছিলেন।"
+          },
+          {
+            "en": "A narration of the Prophet ﷺ also touches the name, though not this verse. Its subject is a man of Bani Isra'il who held back from no sin, until a woman driven to him by need wept, and he left her, repented and died forgiven that night. Al-Qurtubi gives it from at-Tirmidhi under the name Dhul-Kifl. At-Tirmidhi's text, number 2496, as fetched for this study, names the man al-Kifl and carries his own grading, hasan. Ibn Kathir gives Imam Ahmad's wording, also al-Kifl, calls its chain gharib, says none of the six books has it, and thinks another man may be meant. Ma'arif al-Qur'an follows him.",
+            "bn": "নবী ﷺ-এর একটি বর্ণনাও এই নামের সঙ্গে জড়িত, তবে এ আয়াতের সঙ্গে নয়। এর বিষয় বনী ইসরাঈলের এক লোক, যে কোনো গুনাহ থেকে বিরত থাকত না। অভাবের তাড়নায় এক নারী তার কাছে এসে কেঁদে ফেললে সে তাকে ছেড়ে দেয়, তওবা করে, আর সে রাতেই মাফ পেয়ে মারা যায়। কুরতুবী তিরমিযী থেকে এটি যুলকিফল নামে উদ্ধৃত করেন। কিন্তু এই আলোচনার জন্য আনা তিরমিযীর পাঠে, হাদীস নং ২৪৯৬, লোকটির নাম আল-কিফল, আর সেখানে তিরমিযীর নিজের মান নির্ণয়: হাসান। ইবন কাসীর ইমাম আহমাদের পাঠ আনেন, সেখানেও আল-কিফল। তিনি এর সনদকে গরীব বলেন, বলেন ছয়টি মূল গ্রন্থের কোনোটিতে এটি নেই, আর মনে করেন হয়তো অন্য কোনো লোকের কথা। মাআরিফুল কুরআন তাঁকেই অনুসরণ করে।"
+          },
+          {
+            "en": "So the sources conflict, and this study does not use the narration to describe Dhul-Kifl. The woman in it is told with compassion: need drove her, and her tears are what turned him. The story speaks of one man and one woman long ago, and licenses no judgement against any living person, least of all against anyone pressed by poverty. Nor does the verse need it. The Qur'an's own word for Dhul-Kifl is patience.",
+            "bn": "সূত্রগুলো তাই পরস্পরবিরোধী, আর এই আলোচনা যুলকিফলের পরিচয় দিতে বর্ণনাটি ব্যবহার করে না। বর্ণনায় নারীটির কথা এসেছে সহানুভূতির সঙ্গে। অভাব তাকে টেনে এনেছিল, আর তার কান্নাই লোকটিকে ফিরিয়েছিল। কাহিনিটি বহু আগের একজন পুরুষ ও একজন নারীর। জীবিত কোনো মানুষের বিরুদ্ধে রায় দেওয়ার অনুমতি এতে নেই, অভাবে পিষ্ট কারও বিরুদ্ধে তো নয়ই। আয়াতেরও এর দরকার নেই। যুলকিফলের জন্য কুরআনের নিজের শব্দ হলো সবর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience Named Three Ways",
+          "bn": "সবরের তিন দিক"
+        },
+        "p": [
+          {
+            "en": "On the last two words the commentators differ less, but each frames patience a little differently. At-Tabari, as above, speaks of patience in whatever befell them for Allah's sake. Explaining Dhul-Kifl, he also says Allah counted him among His servants alongside those whose patience in obeying Him He praised. Al-Baghawi says simply: patient upon Allah's command. Al-Qurtubi spells it out: upon Allah's command, in carrying out obedience to Him and keeping away from disobeying Him.",
+            "bn": "শেষের দুটি শব্দ নিয়ে তাফসীরকারদের মতভেদ কম, তবে প্রত্যেকে সবরকে একটু ভিন্নভাবে ধরেন। তাবারী, যেমন আগে এসেছে, বলেন আল্লাহর পথে যা কিছু তাঁদের উপর এসেছে তাতে সবরের কথা। যুলকিফলের ব্যাখ্যায় তিনি এও বলেন, আল্লাহ তাঁকে সেই বান্দাদের কাতারে গণ্য করেছেন, আনুগত্যে যাঁদের সবরের তিনি প্রশংসা করেছেন। বাগাভী সংক্ষেপে বলেন: আল্লাহর আদেশের উপর সবরকারী। কুরতুবী বিস্তারিত বলেন: আল্লাহর আদেশের উপর, তাঁর আনুগত্য পালনে আর তাঁর নাফরমানি থেকে দূরে থাকায়।"
+          },
+          {
+            "en": "As-Sa'di gives a definition. Patience is holding the self back from what it inclines to by nature, and it covers three kinds: patience in obeying Allah, patience in keeping from disobeying Him, and patience with His painful decrees. No servant earns the name of complete patience, he says, until he gives all three their due. Then he draws the inference: since Allah described these prophets with patience, they did give the three their due. The Muyassar names the same three, and adds that they thereby earned the beautiful mention.",
+            "bn": "সা'দী একটি সংজ্ঞা দেন। সবর হলো নফসকে আটকে রাখা, স্বভাবগতভাবে সে যেদিকে ঝোঁকে সেখান থেকে তাকে ফিরিয়ে রাখা। এর তিনটি ধরন: আল্লাহর আনুগত্যে সবর, তাঁর নাফরমানি থেকে বিরত থাকায় সবর, আর তাঁর কষ্টদায়ক তাকদীরে সবর। তাঁর মতে তিনটির হক আদায় না করা পর্যন্ত কোনো বান্দা পূর্ণ সবরকারী নামের যোগ্য হয় না। তারপর তিনি সিদ্ধান্ত টানেন: আল্লাহ যেহেতু এই নবীদের সবরের গুণে বর্ণনা করেছেন, বোঝা যায় তাঁরা তিনটিরই হক আদায় করেছিলেন। মুয়াসসারও একই তিনটি ধরন বলে, আর যোগ করে যে এর ফলেই তাঁরা সুন্দর প্রশংসার যোগ্য হয়েছিলেন।"
+          },
+          {
+            "en": "Set beside the stories around it, the verse widens the word. Ayyub's patience in the verses before was patience under a painful decree, the kind everyone recognises. The accounts of Dhul-Kifl, whatever their detail, show the first kind: a duty taken on and carried, day after day, with anger held in check. The passage puts both under one heading. A quiet obedience kept for years stands, here, beside an affliction borne.",
+            "bn": "আশপাশের কাহিনিগুলোর পাশে রাখলে দেখা যায়, আয়াতটি শব্দটার পরিধি বাড়িয়ে দেয়। আগের আয়াতগুলোতে আইয়ুব (আঃ)-এর সবর ছিল কষ্টদায়ক তাকদীরের উপর সবর, যেটা সবাই চেনে। যুলকিফলের বর্ণনাগুলোর খুঁটিনাটি যা-ই হোক, তাতে দেখা যায় প্রথম ধরনটি: কাঁধে নেওয়া দায়িত্ব দিনের পর দিন বয়ে চলা, রাগকে সংযত রেখে। এই অংশ দুটিকেই একই শিরোনামে রাখে। বছরের পর বছর চুপচাপ টিকিয়ে রাখা আনুগত্য এখানে দাঁড়িয়ে আছে সহ্য করা বিপদের পাশেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hour Meant for Rest",
+          "bn": "বিশ্রামের জন্য রাখা প্রহর"
+        },
+        "p": [
+          {
+            "en": "One detail repeats across the tellers and deserves attention without being made into doctrine. The test did not come in the court, where he was on guard and watched. It came at the midday rest, the only sleep Mujahid's report says he allowed himself, and it came back the next day and the next. In Muhammad ibn Qays's version the question itself was a reproach: do you sleep while litigants are at your door? The vow not to grow angry was tested where a tired person is weakest.",
+            "bn": "একটি খুঁটিনাটি সব বর্ণনাতেই ফিরে ফিরে আসে। একে আকীদা বানানো যাবে না, তবে খেয়াল করার মতো। পরীক্ষাটা আদালতে আসেনি, যেখানে তিনি সতর্ক থাকতেন আর সবাই তাঁকে দেখত। এসেছে দুপুরের বিশ্রামে। মুজাহিদের বর্ণনা বলে, সারা দিনরাতে ওই একটুখানি ঘুমই তিনি নিজেকে দিতেন। আর পরীক্ষা ফিরে এসেছে পরদিন, তার পরদিনও। মুহাম্মাদ ইবন কায়সের বর্ণনায় প্রশ্নটাই ছিল তিরস্কার: বিচারপ্রার্থীরা দরজায়, আর আপনি ঘুমাচ্ছেন? রাগ না করার অঙ্গীকার পরীক্ষিত হয়েছে ঠিক সেখানে, যেখানে ক্লান্ত মানুষ সবচেয়ে দুর্বল।"
+          },
+          {
+            "en": "Most anger in ordinary life arrives the same way. It is rarely the great injustice that undoes us. It is the knock at the wrong moment, the request repeated, the person who returns after being told when to come. These reports are not the Prophet's words, and no ruling rests on them. As a picture, though, they fit what the verse names. Patience is tested less by the dramatic hour than by the interrupted one.",
+            "bn": "রোজকার জীবনের বেশির ভাগ রাগও আসে এভাবেই। বড় কোনো অন্যায় আমাদের কমই টলায়। টলায় ভুল সময়ে দরজায় কড়া নাড়া, একই অনুরোধ বারবার, কখন আসতে হবে বলে দেওয়ার পরও ফিরে আসা মানুষটি। এই বর্ণনাগুলো নবী ﷺ-এর বাণী নয়, কোনো বিধানও এগুলোর উপর দাঁড়িয়ে নেই। তবু ছবি হিসেবে আয়াত যা বলছে তার সঙ্গে মিলে যায়। সবরের পরীক্ষা নাটকীয় মুহূর্তে যতটা হয়, তার চেয়ে বেশি হয় বাধা পড়া মুহূর্তে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Life in One Word",
+          "bn": "এক শব্দে একটি জীবন"
+        },
+        "p": [
+          {
+            "en": "The surah moves on to Dhu n-Nun in 21:87 and to Zakariyya (AS) in 21:89. For these three it spends seven words, and the word it chose was patience. A reader cannot add a story the verse did not tell, and does not need to. The question it leaves is simpler and harder: if one word were to describe a life, which word would be true of it?",
+            "bn": "সূরাটি এরপর ২১:৮৭ আয়াতে যুন-নূনের কথায় যায়, তারপর ২১:৮৯ আয়াতে যাকারিয়া (আঃ)-এর কথায়। এই তিনজনের জন্য সে খরচ করেছে সাতটি শব্দ, আর বেছে নিয়েছে সবর শব্দটি। আয়াত যে কাহিনি বলেনি, পাঠক তা জুড়ে দিতে পারেন না, দরকারও নেই। আয়াত যে প্রশ্ন রেখে যায় তা সহজ, আবার কঠিনও: একটি জীবনকে যদি একটি শব্দে বলতে হয়, কোন শব্দটা তার বেলায় সত্য হবে?"
+          },
+          {
+            "en": "Each of us has taken something on: work entrusted to us, a family to care for, a promise made in a hard moment, prayers we resolved to keep. The pledge is easy on the day we stand up and say I will. Patience, as as-Sa'di describes it, is the long holding back of the self afterwards: steady in obedience, away from disobedience, and calm under what hurts. That is the patience the verse counts, and no one is excluded from it.",
+            "bn": "আমরা প্রত্যেকে কিছু না কিছু কাঁধে নিয়েছি। আমানত হিসেবে পাওয়া কাজ, দেখাশোনার দায়িত্বে থাকা পরিবার, কঠিন মুহূর্তে দেওয়া কোনো কথা, নিয়মিত পড়ব বলে ঠিক করা নামাজ। উঠে দাঁড়িয়ে 'আমি পারব' বলার দিনে অঙ্গীকার করা সহজ। সা'দীর বর্ণনায় সবর হলো তার পরের দীর্ঘ সময় ধরে নফসকে আটকে রাখা: আনুগত্যে অটল থাকা, নাফরমানি থেকে দূরে থাকা, আর কষ্টের মধ্যে স্থির থাকা। আয়াত এই সবরকেই গণনায় ধরে, আর এর দরজা কারও জন্য বন্ধ নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "21:87": {
     "sections": [
       {
