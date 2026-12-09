@@ -44379,6 +44379,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Steadiness is given before it is felt: seek it from Allah first, then be for someone else the true word that makes their footing firm.",
     "lessonBn": "দৃঢ়তা অনুভব করার আগেই তা দেওয়া হয়: প্রথমে আল্লাহর কাছে তা চান, তারপর অন্য কারও জন্য হয়ে উঠুন সেই সত্য কথা, যা তার পা শক্ত করে দেয়।"
+  },
+  "8:20": {
+    "reflectionEn": "The fighting is over, and the verses have been counting what Allah did at Badr: the sleep, the rain, the throw, the enemy's plot made weak. Then the address turns to the winners. O you who have believed, obey Allah and His Messenger, and do not turn away from him while you hear. The victory is not treated as proof that they had arrived; it is followed at once by an order. The last clause is the hard one. Turning away is worse when the words are still in your ears and you know exactly what was asked. Most of what I leave undone, I leave undone while hearing it. Am I listening only far enough to say that I heard?",
+    "reflectionBn": "লড়াই শেষ। আগের আয়াতগুলো একে একে গুনিয়েছে বদরে আল্লাহ কী কী করেছেন: ঘুম দিয়েছেন, বৃষ্টি দিয়েছেন, নিক্ষেপটা নিজের করে নিয়েছেন, শত্রুর চক্রান্ত দুর্বল করে দিয়েছেন। এবার ডাক এল বিজয়ীদের দিকে: হে মুমিনগণ, আল্লাহ ও তাঁর রসূলের আনুগত্য কর, আর শুনতে থাকা অবস্থায় তাঁর থেকে মুখ ফিরিয়ে নিয়ো না। জয়টাকে এখানে গন্তব্যে পৌঁছে যাওয়ার সনদ বানানো হয়নি। জয়ের ঠিক পরেই এসেছে আদেশ। কঠিন কথাটা শেষ অংশে। কথা যখন এখনো কানে বাজছে, কী চাওয়া হয়েছে তা যখন পরিষ্কার জানি, তখন মুখ ফেরানো আরও ভারী অপরাধ। ভেবে দেখলে, যে আমলগুলো আমি করি না, তার বেশির ভাগই শুনেও করি না। আমি কি কেবল 'শুনেছি' বলতে পারার মতো করেই শুনছি?",
+    "pointsEn": [
+      "Which instruction do I already know well, and still step around each time it applies to me?",
+      "After something went well for me, did I take it as a reward to rest on, or as a reason to obey more carefully?",
+      "When a verse or a reminder reaches me, how far does it usually travel: my ears, my understanding, my agreement, or my hands?",
+      "Is there a command I keep only while it costs me nothing, and quietly drop when it asks for something?",
+      "Which of my habits would I be ashamed to describe in the verse's words, as something I heard and turned away from?"
+    ],
+    "pointsBn": [
+      "কোন নির্দেশটা আমি ভালোভাবেই জানি, অথচ যখনই আমার উপর এসে পড়ে, পাশ কাটিয়ে যাই?",
+      "শেষবার কোনো কাজ ভালোভাবে উতরে যাওয়ার পর আমি কি সেটাকে বিশ্রামের পুরস্কার ভেবেছি, নাকি আরও যত্ন করে আনুগত্যের কারণ?",
+      "কোনো আয়াত বা নসিহত আমার কাছে এলে সাধারণত কতদূর পৌঁছায়: কান পর্যন্ত, বোঝা পর্যন্ত, মেনে নেওয়া পর্যন্ত, নাকি হাতের কাজ পর্যন্ত?",
+      "এমন কোনো হুকুম কি আছে, যা আমি মানি কেবল যতক্ষণ তাতে কিছু খরচ হয় না, আর কিছু চাইলেই চুপচাপ ছেড়ে দিই?",
+      "আমার কোন অভ্যাসটাকে আয়াতের ভাষায় 'শুনেছি, তবু মুখ ফিরিয়েছি' বলে বর্ণনা করতে আমার লজ্জা লাগবে?"
+    ],
+    "lessonEn": "A blessing is followed by an order, not a rest: obey what you have already heard, and let the hearing go on until it reaches what you do.",
+    "lessonBn": "নিয়ামতের পরে আসে আদেশ, বিশ্রাম নয়। যা ইতিমধ্যে শুনেছেন তা মেনে চলুন, আর শোনাটাকে থামতে দেবেন না যতক্ষণ না তা আপনার কাজে গিয়ে পৌঁছায়।"
   }
 };
 

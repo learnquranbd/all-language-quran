@@ -1227,6 +1227,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Orders Straight After Badr",
+          "bn": "বদরের পরপরই হুকুম"
+        },
+        "p": [
+          {
+            "en": "The preceding verses are a debriefing of Badr. They tell the believers that Allah, not they, killed the enemy (8:17), that He weakens the plot of the disbelievers (8:18), and, at the close of 8:19, that He is with the believers. Then the address turns: O you who have believed, obey Allah and His Messenger, and do not turn away from him while you hear. The victory has been described; now comes what it asks of those who won it.",
+            "bn": "এর আগের আয়াতগুলো বদরের হিসাব-নিকাশ। মুমিনদের বলা হয়েছে, শত্রুকে তারা নয়, আল্লাহই হত্যা করেছেন (৮:১৭)। কাফিরদের চক্রান্ত তিনিই দুর্বল করে দেন (৮:১৮)। আর ৮:১৯ আয়াতের শেষে বলা হয়েছে, আল্লাহ মুমিনদের সঙ্গে আছেন। এরপর সম্বোধন ঘুরে যায়: হে মুমিনগণ, আল্লাহ ও তাঁর রসূলের আনুগত্য কর, আর শুনতে থাকা অবস্থায় তাঁর থেকে মুখ ফিরিয়ে নিয়ো না। জয়ের কথা বলা শেষ। এবার পালা সেই জয় বিজয়ীদের কাছে কী দাবি করে, তার।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as the other half of a lesson begun at 8:13, where the Makkans' defeat is explained: they were hostile to Allah and His Messenger, and their numbers and equipment did not save them. Here, it says, the same matter is taken up from the Muslims' side. Small and poorly equipped, they won only through Allah's help, and that help, in Ma'arif's words, is the outcome of their obedience. So obedience is what they must hold to firmly.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে দেখে এমন এক শিক্ষার অপর অর্ধেক হিসেবে, যার শুরু ৮:১৩ আয়াতে। সেখানে মক্কাবাসীদের পরাজয়ের কারণ বলা হয়েছে: তারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করেছিল, আর সংখ্যা ও অস্ত্রশস্ত্র তাদের বাঁচাতে পারেনি। মাআরিফের মতে এখানে একই বিষয় দেখা হচ্ছে মুসলমানদের দিক থেকে। সংখ্যায় কম, সরঞ্জামে দুর্বল একটি বাহিনী জিতেছিল কেবল আল্লাহর সাহায্যে। আর মাআরিফের ভাষায়, সেই সাহায্য তাদের আনুগত্যেরই ফল। তাই আনুগত্যই সেই জিনিস, যা তাদের শক্ত করে আঁকড়ে থাকতে হবে।"
+          },
+          {
+            "en": "As-Sa'di draws the link from the verse just before. Having told them that He is with the believers, Allah commands them to carry out what faith requires, the faith through which they come to have His being with them. On this reading the command is not a new subject but follows from the promise that closed 8:19, and the verse itself names what faith requires: obedience to Allah and His Messenger.",
+            "bn": "সা'দী যোগসূত্রটা টানেন ঠিক আগের আয়াত থেকে। আল্লাহ জানিয়েছেন যে তিনি মুমিনদের সঙ্গে আছেন। তারপর তাদের হুকুম দিয়েছেন ঈমানের দাবি পূরণ করতে, যে ঈমানের মাধ্যমে তারা আল্লাহর সঙ্গ লাভ করে। এভাবে পড়লে হুকুমটা নতুন কোনো প্রসঙ্গ নয়। ৮:১৯ আয়াত যে প্রতিশ্রুতি দিয়ে শেষ হয়েছে, এটা তারই ধারাবাহিকতা। আর ঈমানের সেই দাবি কী, আয়াত নিজেই বলে দেয়: আল্লাহ ও তাঁর রসূলের আনুগত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believers, or Believers by Tongue",
+          "bn": "মুমিন, নাকি কেবল মুখের মুমিন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens with the question of who is being spoken to. The address, he says, is to the believers who affirm the truth. Allah singles them out with it, leaving the hypocrites aside, as a mark of honour, and renews for them the command to obey Allah and the Messenger and the prohibition on turning away from him. This, he records, is the view of the majority. At-Tabari's paraphrase of the opening points the same way: O you who have affirmed Allah and His Messenger as true.",
+            "bn": "কুরতুবী শুরু করেন এই প্রশ্ন দিয়ে: কাদের সম্বোধন করা হচ্ছে? তাঁর মতে সম্বোধন সেই মুমিনদের প্রতি, যারা সত্যকে সত্য বলে মেনে নিয়েছে। মুনাফিকদের বাদ রেখে আল্লাহ তাদের আলাদা করে ডেকেছেন সম্মান দেখাতে। আল্লাহ ও রসূলের আনুগত্যের আদেশ তাদের জন্য নতুন করে দিয়েছেন, আর তাঁর থেকে মুখ ফেরাতে নিষেধ করেছেন। কুরতুবী বলেন, এটাই অধিকাংশ আলেমের মত। তাবারীর ব্যাখ্যাও একই দিকে যায়। আয়াতের শুরুটা তিনি খুলে বলেন এভাবে: হে তোমরা যারা আল্লাহ ও তাঁর রসূলকে সত্য বলে মেনেছ।"
+          },
+          {
+            "en": "A group took the other side: the address is to the hypocrites, meaning, O you who have believed with your tongues only. Al-Qurtubi quotes Ibn 'Atiyya's answer: possible, though remote, and very weak, because Allah describes those He addresses here with iman, and iman is affirmation, of which the hypocrites have no share. Further off still, al-Qurtubi adds, is the view that the address is to the Children of Israel, which he calls foreign to the verse.",
+            "bn": "একদল আলেম উল্টো কথা বলেছেন: এখানে সম্বোধন মুনাফিকদের প্রতি, আর অর্থ হলো, হে তোমরা যারা শুধু মুখে ঈমান এনেছ। কুরতুবী এর জবাবে ইবন আতিয়্যার কথা উদ্ধৃত করেন। এমন পড়া দূরবর্তী হলেও সম্ভব, তবে খুবই দুর্বল। কারণ আল্লাহ এখানে যাদের ডেকেছেন, তাদের পরিচয় দিয়েছেন ঈমান দিয়ে। আর ঈমান মানে সত্য বলে মেনে নেওয়া, যার ছিটেফোঁটাও মুনাফিকদের মধ্যে নেই। কুরতুবী যোগ করেন, এর চেয়েও দূরের মত হলো সম্বোধনটা বনী ইসরাইলের প্রতি। এ মতকে তিনি আয়াতের সঙ্গে সম্পর্কহীন বলেছেন।"
+          },
+          {
+            "en": "Ibn Ishaq's gloss, which at-Tabari carries (no. 15852), sharpens the command without taking up who is addressed: do not oppose his command while you are hearing his word and you claim to be of him. The hearer is measured against what he says of himself: he claims to belong to the Messenger, and he hears him. Ibn Kathir reports that Ibn Ishaq took the next verse, 8:21, to be about the hypocrites, who pretend to hear and obey and do neither.",
+            "bn": "তাবারী ইবন ইসহাকের যে ব্যাখ্যা বর্ণনা করেছেন (নং ১৫৮৫২), তা কাদের সম্বোধন করা হয়েছে সে প্রশ্নে যায় না, তবে আদেশটাকে আরও ধারালো করে: তাঁর আদেশের বিরোধিতা কোরো না, যখন তোমরা তাঁর কথা শুনছ, আর দাবি করছ যে তোমরা তাঁরই লোক। শ্রোতাকে মাপা হচ্ছে তার নিজের দাবি দিয়েই। সে বলে সে রসূলের লোক, আর রসূলের কথা সে শুনছেও। ইবন কাসীর জানান, ইবন ইসহাক পরের আয়াত ৮:২১-কে মুনাফিকদের সম্পর্কে বলে মনে করতেন, যারা শোনার আর মানার ভান করে, অথচ কোনোটাই করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Back Turned Off the Field",
+          "bn": "ময়দানের বাইরেও পিঠ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Ati'u Allaha wa rasulah: obey Allah and His Messenger. At-Tabari gives the command two sides: obey in what He has commanded you and in what He has forbidden you. As-Sa'di and the Muyassar say the same. Ibn Kathir adds a second edge: Allah commands His believing servants to obey Him and His Messenger, and rebukes them for opposing him and for imitating the disbelievers who reject him and set themselves against him.",
+            "bn": "আতীউল্লাহা ওয়া রসূলাহু: আল্লাহ ও তাঁর রসূলের আনুগত্য কর। তাবারী আদেশটির দুটি দিক খুলে দেখান: তিনি যা করতে বলেছেন তাতে আনুগত্য, আর যা থেকে নিষেধ করেছেন তাতেও আনুগত্য। সা'দী ও মুয়াসসারও একই কথা বলেন। ইবন কাসীর আরেকটা দিক যোগ করেন। আল্লাহ তাঁর মুমিন বান্দাদের নিজের ও রসূলের আনুগত্যের আদেশ দিচ্ছেন। সেই সঙ্গে ধমক দিচ্ছেন রসূলের বিরোধিতা করার জন্য, আর সেই কাফিরদের অনুকরণ করার জন্য, যারা তাঁকে অস্বীকার করে এবং জেদ ধরে তাঁর বিরুদ্ধে দাঁড়ায়।"
+          },
+          {
+            "en": "Wa la tawallaw 'anhu: and do not turn away from him. Al-Qurtubi defines tawalli as i'rad, turning aside; al-Baghawi glosses it the same way. At-Tabari's paraphrase is more bodily: do not turn your backs on the Messenger of Allah ﷺ, opposing his command and his prohibition. His verb, tudbiru, shares a root with al-adbar, the backs, in 8:15, where a verb from the root of tawallaw is used for turning one's back in flight. The battle verses forbade a back turned to the enemy; this one forbids a back turned to the Messenger.",
+            "bn": "ওয়া লা তাওয়াল্লাও আনহু: আর তাঁর থেকে মুখ ফিরিয়ে নিয়ো না। কুরতুবী তাওয়াল্লির অর্থ করেন ই'রাদ, অর্থাৎ পাশ কাটিয়ে সরে যাওয়া। বাগাভীর ব্যাখ্যাও তাই: তাঁকে উপেক্ষা কোরো না। তাবারীর ভাষা আরও শরীরী। তাঁর ব্যাখ্যায়: রসূলুল্লাহ ﷺ-এর দিকে পিঠ ফিরিয়ো না, তাঁর আদেশ-নিষেধের বিরুদ্ধে গিয়ে। তাবারী যে ক্রিয়া ব্যবহার করেছেন, তুদবিরূ, তার ধাতু আর ৮:১৫ আয়াতের আল-আদবার (পিঠ) শব্দের ধাতু একই। ওই আয়াতে শত্রুর সামনে থেকে পিঠ ফিরিয়ে পালানোর জন্য যে ক্রিয়া এসেছে, তা আর তাওয়াল্লাও একই ধাতুর। যুদ্ধের আয়াতগুলো শত্রুর দিকে পিঠ ফেরাতে নিষেধ করেছিল। এ আয়াত নিষেধ করছে রসূলের দিকে পিঠ ফেরাতে।"
+          },
+          {
+            "en": "Ibn Kathir spells out what turning away covers: leaving off obedience to him, leaving off carrying out his commands, and leaving off keeping away from what he forbade. On this gloss, turning away is not only a dramatic exit from the faith. A duty quietly left undone and a prohibition quietly crossed are both inside it, and both happen to people who would never call what they are doing turning away.",
+            "bn": "মুখ ফেরানোর মধ্যে কী কী পড়ে, ইবন কাসীর তা খুলে বলেন: তাঁর আনুগত্য ছেড়ে দেওয়া, তাঁর আদেশ পালন ছেড়ে দেওয়া, আর তিনি যা নিষেধ করেছেন তা থেকে বিরত থাকা ছেড়ে দেওয়া। এ ব্যাখ্যায় মুখ ফেরানো মানে কেবল দ্বীন ছেড়ে নাটকীয়ভাবে বেরিয়ে যাওয়া নয়। চুপচাপ বাদ পড়ে যাওয়া একটা ফরজ, চুপচাপ পেরিয়ে যাওয়া একটা নিষেধের সীমা, দুটোই এর ভেতরে পড়ে। আর দুটোই ঘটে এমন মানুষের জীবনে, যারা নিজের কাজকে কখনো মুখ ফেরানো বলে ভাববে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names, One Pronoun",
+          "bn": "দুই নাম, এক সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "The command names two, Allah and His Messenger, but the pronoun that follows is singular: 'anhu, from him, and not 'anhuma, from the two of them. Al-Qurtubi asks why and answers in a line: because obedience to the Messenger is obedience to Him. He sets beside it 9:62, where the Qur'an says that Allah and His Messenger are more worthy that they should please Him, again two names carried by one pronoun. The Qur'an's own wording at 4:80 states the equation outright: whoever obeys the Messenger has obeyed Allah.",
+            "bn": "আদেশে নাম দুটি, আল্লাহ ও তাঁর রসূল। কিন্তু পরে যে সর্বনাম এসেছে, তা একবচন: আনহু, তাঁর থেকে। আনহুমা, অর্থাৎ তাঁদের দুজনের থেকে, বলা হয়নি। কুরতুবী প্রশ্নটা তোলেন, আর এক বাক্যে উত্তর দেন: কারণ রসূলের আনুগত্যই আল্লাহর আনুগত্য। এর পাশে তিনি রাখেন ৯:৬২ আয়াত, যেখানে কুরআন বলছে, আল্লাহ ও তাঁর রসূলই সন্তুষ্ট করার বেশি হকদার। সেখানেও দুই নাম, সর্বনাম একটি। ৪:৮০ আয়াতে কুরআন কথাটা সরাসরিই বলে দিয়েছে: যে রসূলের আনুগত্য করল, সে আল্লাহরই আনুগত্য করল।"
+          },
+          {
+            "en": "The other commentators point the singular elsewhere. At-Tabari takes it to mean the Messenger. As-Sa'di takes it to mean the command itself: do not turn away from this matter, which is obedience to Allah and to His Messenger. The readings differ over what the pronoun refers to. On al-Qurtubi's reasoning and as-Sa'di's alike, what the believers may not leave is one obedience, not two to be weighed against each other; at-Tabari's gloss keeps the eye on the Messenger, through whom it is given.",
+            "bn": "অন্য তাফসীরকারেরা একবচন সর্বনামটিকে অন্য দিকে নিয়ে যান। তাবারীর মতে এর অর্থ রসূল। সা'দীর মতে এটি কোনো ব্যক্তিকে নয়, আদেশটিকেই বোঝায়: এই বিষয় থেকে মুখ ফিরিয়ো না, যা হলো আল্লাহর আনুগত্য ও তাঁর রসূলের আনুগত্য। সর্বনামটি কার দিকে ফিরছে, তা নিয়ে মতগুলো আলাদা। কুরতুবীর যুক্তিতে আর সা'দীর ব্যাখ্যায়, দুই জায়গাতেই মুমিনদের যা ছাড়তে নিষেধ করা হচ্ছে তা একটিই আনুগত্য, দুটি আলাদা আনুগত্য নয় যে একটাকে অন্যটার বিপরীতে মাপা যাবে। তাবারীর ব্যাখ্যা নজর রাখে রসূলের উপর, যাঁর মাধ্যমে সেই আনুগত্য আদায় হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Words Still Sound",
+          "bn": "কথা যখন কানে বাজছে"
+        },
+        "p": [
+          {
+            "en": "Wa antum tasma'un: while you hear. Al-Qurtubi parses it as a subject and predicate standing in the place of a hal, a clause describing the state in which an act is done. So the verse forbids turning away in a particular condition, with the words reaching the ears of the one who turns. What exactly is heard, the commentators answer in several ways.",
+            "bn": "ওয়া আনতুম তাসমাঊন: যখন তোমরা শুনছ। কুরতুবীর ব্যাকরণ-বিশ্লেষণে এটি উদ্দেশ্য-বিধেয় মিলে একটি বাক্য, যা হাল-এর জায়গায় বসেছে। হাল মানে এমন অংশ, যা বলে দেয় কাজটা কোন অবস্থায় হচ্ছে। তাই আয়াত নিষেধ করছে একটা বিশেষ অবস্থায় মুখ ফেরাতে, যখন যে মুখ ফেরাচ্ছে তার কানে কথাগুলো পৌঁছাচ্ছে। ঠিক কী শোনা হচ্ছে, তাফসীরকারেরা তার উত্তর দেন কয়েক রকমে।"
+          },
+          {
+            "en": "At-Tabari: you hear his command to you and his prohibition, and you believe in it. Al-Qurtubi and the Muyassar: you hear the proofs and clear evidences of the Qur'an recited to you; al-Baghawi: the Qur'an and its admonitions. As-Sa'di gathers the Qur'an's contents: what is recited to you from Allah's Book, its commands, its charges and its counsels. Ibn Kathir puts it in terms of knowledge rather than sound: after you have come to know what he called you to. On every reading, the people addressed are people the message has already reached.",
+            "bn": "তাবারী বলেন: তোমরা শুনছ তোমাদের প্রতি তাঁর আদেশ ও নিষেধ, আর তাতে তোমরা ঈমানও রাখ। কুরতুবী ও মুয়াসসারের মতে: কুরআনের যে দলিল-প্রমাণ তোমাদের তিলাওয়াত করে শোনানো হচ্ছে, তা তোমরা শুনছ। বাগাভীর ভাষায়: কুরআন ও তার নসিহত। সা'দী কুরআনের ভেতরের সবকিছু একসঙ্গে ধরেন: আল্লাহর কিতাব থেকে যা তোমাদের পড়ে শোনানো হয়, তার আদেশ, তার অসিয়ত আর তার উপদেশ। ইবন কাসীর কথাটা বলেন আওয়াজের বদলে জ্ঞানের ভাষায়: তিনি তোমাদের কিসের দিকে ডেকেছেন, তা জেনে যাওয়ার পর। যে ব্যাখ্যাই ধরা হোক, সম্বোধিত মানুষেরা এমন লোক, যাদের কাছে বার্তা আগেই পৌঁছে গেছে।"
+          },
+          {
+            "en": "As-Sa'di then gives the clause its weight: to turn away in this state, he writes, is among the ugliest of states. The reason is plain once said. Someone who turns from a thing he never heard can plead that he did not know it. Someone who turns while hearing has no such plea left. As-Sa'di's judgement falls on the timing as much as on the act: it is the turning away with the words still in the ear that he calls ugly.",
+            "bn": "এরপর সা'দী অংশটির ভার বুঝিয়ে দেন। তাঁর ভাষায়, এই অবস্থায় মুখ ফেরানো সবচেয়ে কুৎসিত অবস্থাগুলোর একটি। কারণটা বলে দিলেই পরিষ্কার। যে কথা কেউ কখনো শোনেনি, তা থেকে মুখ ফেরালে সে বলতে পারে, আমি জানতাম না। কিন্তু শুনতে শুনতে যে মুখ ফেরায়, তার হাতে এ অজুহাত আর থাকে না। সা'দীর রায় যতটা কাজের উপর, ততটাই সময়ের উপর। কথা যখন এখনো কানে, তখনকার মুখ ফেরানোকেই তিনি কুৎসিত বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Degrees of Listening",
+          "bn": "শোনার চার স্তর"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an offers its own frame for the clause, best read as Ma'arif's frame rather than a settled classical position. Listening to the truth, it says, has four degrees of effective response. In the first, a person hears a voice but neither tries to understand it, nor believes it, nor acts on it. In the second he hears and understands, but neither believes nor acts. In the third he hears, understands and believes, but does not act. In the fourth he hears, understands, believes and acts.",
+            "bn": "মাআরিফুল কুরআন এ অংশের জন্য নিজস্ব একটা কাঠামো দেয়। একে পুরোনো আলেমদের সর্বসম্মত মত না ভেবে মাআরিফের নিজের কাঠামো হিসেবে পড়াই ঠিক। সেখানে বলা হয়েছে, সত্য কথা শোনার পর সাড়া দেওয়ার চারটি স্তর আছে। প্রথম স্তরে মানুষ কানে আওয়াজ শোনে, কিন্তু বোঝার চেষ্টা করে না, বিশ্বাস করে না, আমলও করে না। দ্বিতীয় স্তরে সে শোনে, বোঝেও, কিন্তু বিশ্বাস করে না, আমলও করে না। তৃতীয় স্তরে সে শোনে, বোঝে, বিশ্বাসও করে, কিন্তু আমল করে না। চতুর্থ স্তরে সে শোনে, বোঝে, বিশ্বাস করে, আর সে অনুযায়ী আমলও করে।"
+          },
+          {
+            "en": "Only the fourth, Ma'arif says, fully realises the purpose of listening; it is the station of perfect believers. The listening of the other three is incomplete and could, in a manner of speaking, be set aside as not listening, as the verses that follow indicate. The first degree it gives to polytheists and disbelievers, who heard and were never moved to think; the second to the hypocrites; the third to sinning Muslims, adding that belief there has its own importance and cannot be dismissed as useless.",
+            "bn": "মাআরিফ বলে, শোনার উদ্দেশ্য পুরোপুরি পূরণ হয় কেবল চতুর্থ স্তরে, আর এটাই পরিপূর্ণ মুমিনদের মর্যাদা। বাকি তিনটি স্তরের শোনা অসম্পূর্ণ। এক অর্থে তাকে না-শোনা বলেই বাদ দেওয়া যায়, পরের আয়াতগুলো যেদিকে ইঙ্গিত করে। প্রথম স্তরটি মাআরিফ দেয় মুশরিক ও কাফিরদের, যারা শুনেছে কিন্তু ভেবে দেখার তাগিদ কখনো পায়নি। দ্বিতীয়টি মুনাফিকদের। তৃতীয়টি গুনাহগার মুসলমানদের। সঙ্গে মাআরিফ যোগ করে, এই স্তরের ঈমানেরও নিজস্ব গুরুত্ব আছে, একে অকেজো বলে ফেলে দেওয়া যায় না।"
+          },
+          {
+            "en": "The address of 8:20, on Ma'arif's reading, is to Muslims who already hear, understand and believe, and who are told to do more: to act, fully and faithfully, and to do nothing that takes them off the path of obedience. Used as it is offered, the frame does not tell a reader where anyone else stands. It is a ladder for measuring one's own listening, and the verse's demand sits on its top rung.",
+            "bn": "মাআরিফের পাঠে ৮:২০ আয়াতের সম্বোধন সেই মুসলমানদের প্রতি, যারা আগে থেকেই শোনে, বোঝে আর বিশ্বাস করে। তাদের বলা হচ্ছে আরও এগোতে: পুরোপুরি ও বিশ্বস্তভাবে আমল করতে, আর এমন কিছু না করতে যা তাদের আনুগত্যের পথ থেকে সরিয়ে দেয়। কাঠামোটা যেভাবে দেওয়া হয়েছে সেভাবে ব্যবহার করলে, অন্য কে কোথায় দাঁড়িয়ে আছে তা এ দিয়ে মাপা যায় না। এটা একটা সিঁড়ি, যাতে মানুষ নিজের শোনাটা মেপে দেখে। আর আয়াতের দাবি দাঁড়িয়ে আছে তার সবচেয়ে উঁচু ধাপে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim of Hearing Next Door",
+          "bn": "পাশের আয়াতে শোনার দাবি"
+        },
+        "p": [
+          {
+            "en": "The next verse completes the command with a picture: and do not be like those who say, we have heard, while they do not hear (8:21). Ibn Kathir reads the two together as a warning against defying the Messenger and imitating the disbelievers who reject him, and reports that Ibn Ishaq took 8:21 to mean the hypocrites. The deaf and the dumb of the following verses, with Ibn Kathir's parallels at 2:171 and 7:179, have their own article at 8:22.",
+            "bn": "পরের আয়াত একটা ছবি দিয়ে আদেশটা পূর্ণ করে: তোমরা তাদের মতো হয়ো না, যারা বলে আমরা শুনেছি, অথচ তারা শোনে না (৮:২১)। ইবন কাসীর দুটি আয়াত একসঙ্গে পড়েন, রসূলের বিরোধিতা আর তাঁকে অস্বীকারকারী কাফিরদের অনুকরণের বিরুদ্ধে সতর্কবাণী হিসেবে। তিনি জানান, ইবন ইসহাকের মতে ৮:২১ আয়াতে মুনাফিকদের কথা বলা হয়েছে। পরের আয়াতগুলোর বধির ও বোবাদের কথা, ২:১৭১ ও ৭:১৭৯ আয়াত থেকে ইবন কাসীরের তুলনাসহ, আলাদা লেখায় আছে ৮:২২ আয়াতে।"
+          },
+          {
+            "en": "This needs saying plainly. The verses describe what the text describes: people of the Prophet's ﷺ own time who claimed a hearing they did not give, the hypocrites or the disbelievers who rejected the Messenger, as the commentators name them. They license nothing against any living person or community, and give no reader the right to label anyone else as having said we heard without hearing. The warning of 8:21 sits inside a call to believers; its first target is the person reading it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতগুলো তা-ই বর্ণনা করে, যা তাদের পাঠে আছে: এমন কিছু মানুষ, যারা শোনার দাবি করেছিল কিন্তু আসলে শোনেনি। তাফসীরকারদের বর্ণনায় তারা নবী ﷺ-এর সময়ের মুনাফিক, অথবা রসূলকে অস্বীকারকারী সেকালের কাফিররা। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কাউকে 'শুনেছি বলেছে, অথচ শোনেনি' বলে দাগিয়ে দেওয়ার অধিকারও কোনো পাঠককে দেয় না। ৮:২১ আয়াতের সতর্কবাণী এসেছে মুমিনদের প্রতি এক ডাকের ভেতরে। তার প্রথম লক্ষ্য সেই মানুষটিই, যে এখন এটা পড়ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing That Reaches the Hands",
+          "bn": "যে শোনা হাত পর্যন্ত পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith or an occasion of revelation to it, and none is brought in here. The commentators' glosses are enough to carry the command into practice, and three uses follow, each tied to a word of the verse. The call of 8:24, to respond when the Messenger calls to what gives life, has its own article and is not retold here.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদিস বা শানে নুযূল যুক্ত করেনি, তাই এখানেও কিছু আনা হয়নি। আদেশটাকে আমলে নামিয়ে আনতে তাফসীরকারদের ব্যাখ্যাই যথেষ্ট। নিচে তিনটি ব্যবহার, প্রতিটি আয়াতের একেকটি শব্দের সঙ্গে বাঁধা। রসূল যখন জীবনদায়ী বিষয়ের দিকে ডাকেন, তখন সাড়া দেওয়ার যে ডাক ৮:২৪ আয়াতে এসেছে, তা নিয়ে আলাদা লেখা আছে। এখানে সে কথা আর বলা হচ্ছে না।"
+          },
+          {
+            "en": "Ati'u, obey. At-Tabari and as-Sa'di give it two sides, doing what is commanded and keeping off what is forbidden. Someone who prays while still crossing a known line, or avoids the forbidden while a duty sits undone, has obeyed half of what the verb asks. Ibn Kathir's account of turning away makes a fair list to check against: obedience left off, a command not carried out, a prohibition not kept. Choose one item from it and close it this week.",
+            "bn": "আতীঊ, আনুগত্য কর। তাবারী ও সা'দী এর দুটি দিক দেখান: যা আদেশ করা হয়েছে তা করা, আর যা নিষেধ করা হয়েছে তা থেকে দূরে থাকা। যে মুমিন একটা দিক ধরে রাখে, অন্যটা ছেড়ে দেয়, সে ক্রিয়াটির দাবির অর্ধেক পূরণ করেছে। যেমন, নামাজ পড়ছে অথচ জানা একটা সীমা পার হচ্ছে। কিংবা হারাম থেকে বাঁচছে অথচ একটা ফরজ পড়ে আছে। মুখ ফেরানোর মধ্যে কী কী পড়ে, ইবন কাসীরের সে তালিকা মিলিয়ে দেখার জন্য ভালো: আনুগত্য ছেড়ে দেওয়া, আদেশ পালন না করা, নিষেধ না মানা। তালিকা থেকে একটা বেছে নিন, আর এ সপ্তাহেই সেই ফাঁকটা বন্ধ করুন।"
+          },
+          {
+            "en": "Wa antum tasma'un, while you hear. The moments the clause describes are ordinary ones: a verse heard in prayer, a Friday sermon, a reminder from someone who knows. As-Sa'di calls turning away at such a time the ugliest of states, so the minutes after a reminder deserve some care. Ma'arif's ladder offers the last use. After hearing something true, ask which rung it reached: the ear, the understanding, belief, or the hands. Only the last finishes the hearing this verse asks for.",
+            "bn": "ওয়া আনতুম তাসমাঊন, যখন তোমরা শুনছ। এ অংশ যে মুহূর্তগুলোর কথা বলে, সেগুলো খুবই সাধারণ: নামাজে শোনা একটা আয়াত, জুমার খুতবা, জানাশোনা কারও দেওয়া একটা নসিহত। এমন সময়ে মুখ ফেরানোকে সা'দী সবচেয়ে কুৎসিত অবস্থাগুলোর একটি বলেছেন। তাই নসিহত শোনার পরের মিনিটগুলো একটু যত্ন দাবি করে। শেষ ব্যবহারটা মাআরিফের সিঁড়ি থেকে। সত্য কোনো কথা শোনার পর নিজেকে জিজ্ঞেস করুন, তা কোন ধাপ পর্যন্ত পৌঁছেছে: কান, বোঝা, বিশ্বাস, নাকি হাতের কাজ। এ আয়াত যে শোনা চায়, তা পূর্ণ হয় কেবল শেষ ধাপে গিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "8:22": {
     "sections": [
       {
