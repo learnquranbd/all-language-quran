@@ -2031,6 +2031,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Angels Keep Speaking",
+          "bn": "ফেরেশতাদের কথা চলতেই থাকে"
+        },
+        "p": [
+          {
+            "en": "Nahnu awliya'ukum fi l-hayati d-dunya wa fi l-akhirah: we are your allies in the life of this world and in the Hereafter. The verse before ended on the angels' message to those who said our Lord is Allah and then held to it: do not fear, do not grieve, and receive good news of the Garden. The speech does not stop there. As-Sa'di opens his comment on this verse with the link: and they say to them also, steadying them and giving them good news. The same voice goes on.",
+            "bn": "নাহনু আওলিয়াউকুম ফিল হায়াতিদ দুনইয়া ওয়া ফিল আখিরাহ: দুনিয়ার জীবনে আর আখিরাতে আমরাই তোমাদের বন্ধু। আগের আয়াত শেষ হয়েছিল ফেরেশতাদের বার্তায়। যারা বলেছে আমাদের রব আল্লাহ, তারপর তাতে অটল থেকেছে, তাদের তাঁরা বলেছিলেন: তোমরা ভয় কোরো না, দুঃখ কোরো না, আর জান্নাতের সুসংবাদ নাও। কথা সেখানে থামেনি। সা'দী এ আয়াতের ব্যাখ্যা শুরু করেন এই যোগসূত্র দিয়েই: তাঁরা তাদের আরও বলেন, তাদের দৃঢ় রাখতে আর সুসংবাদ দিতে। একই কণ্ঠ কথা বলে চলেছে।"
+          },
+          {
+            "en": "At-Tabari frames the verse as Allah reporting what His angels say when they descend on these believers, those who were upright in obeying Him, at their death. Ibn Kathir places the words at the deathbed as well. In Arabic the verse runs to sixteen words and falls into two halves. The first is a declaration of alliance across two lives. The second is a pair of matching clauses, each opening wa lakum fiha, and for you therein. Nor does the sentence end here: 41:32 adds four words naming what all this is and who gives it.",
+            "bn": "তাবারী আয়াতটিকে দেখেন এভাবে: আল্লাহ জানাচ্ছেন তাঁর ফেরেশতাদের কথা, যাঁরা মৃত্যুর সময় এই মুমিনদের কাছে নেমে আসেন, যারা তাঁর আনুগত্যে অবিচল ছিল। ইবন কাসীরও কথাগুলোকে মৃত্যুশয্যার সঙ্গে যুক্ত করেন। আরবিতে আয়াতটি ষোলো শব্দের, আর তা দুই ভাগে বিভক্ত। প্রথম ভাগে দুই জীবনজুড়ে বন্ধুত্বের ঘোষণা। দ্বিতীয় ভাগে একই ধাঁচের দুটি বাক্য, দুটিরই শুরু ওয়া লাকুম ফীহা দিয়ে, অর্থাৎ আর সেখানে তোমাদের জন্য। বাক্যটি এখানে শেষও হয় না। ৪১:৩২ আয়াত আরও চারটি শব্দ যোগ করে, যা বলে দেয় এসব আসলে কী, আর কে দিচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Voice, or His?",
+          "bn": "ফেরেশতার কণ্ঠ, নাকি আল্লাহর?"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators fetched for this verse hear the angels speaking. At-Tabari, Ibn Kathir, al-Baghawi, as-Sa'di and the Muyassar all put the words in their mouths, and al-Qurtubi begins the same way: the angels who descend on them with good news say to them, we are your allies. Ibn Kathir and the Muyassar add a phrase that governs everything the angels claim to do. They set the believers right and guard them, both say, bi-amri Llah, by the command of Allah.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার বেশিরভাগই এখানে ফেরেশতাদের কণ্ঠ শোনে। তাবারী, ইবন কাসীর, বাগাভী, সা'দী আর মুয়াসসার সবাই কথাগুলো ফেরেশতাদের মুখে রাখেন। কুরতুবীও শুরু করেন একইভাবে: সুসংবাদ নিয়ে যে ফেরেশতারা নেমে আসেন, তাঁরা তাদের বলেন, আমরা তোমাদের বন্ধু। ইবন কাসীর আর মুয়াসসার এর সঙ্গে একটি কথা জুড়ে দেন, যা ফেরেশতাদের সব কাজের উপর খাটে। দুজনেই বলেন, তাঁরা মুমিনদের সঠিক পথে রাখেন আর রক্ষা করেন বি-আমরিল্লাহ, অর্থাৎ আল্লাহর হুকুমে।"
+          },
+          {
+            "en": "Al-Qurtubi then opens a second possibility in a single sentence. It may be, he says, that these are the words of Allah Himself, and he gives the ground for it: Allah is the wali and the mawla of the believers, their ally and their protector. On that reading the verse turns from the angels' message to a direct address. He does not choose between the two, and none of the other commentators fetched takes up his alternative. The difference is kept here as he left it, the majority reading and his possibility side by side.",
+            "bn": "তারপর কুরতুবী এক বাক্যে দ্বিতীয় একটি সম্ভাবনার কথা বলেন। হতে পারে, কথাগুলো স্বয়ং আল্লাহর। এর ভিত্তিও তিনি বলে দেন: আল্লাহই মুমিনদের ওলি ও মাওলা, তাদের বন্ধু আর অভিভাবক। এই পাঠে আয়াতটি ফেরেশতাদের বার্তা থেকে সরাসরি সম্বোধনে চলে যায়। দুটির কোনোটিকে তিনি বেছে নেন না। আর যেসব তাফসীর দেখা হয়েছে, তার আর কোনোটি তাঁর এ বিকল্প নিয়ে কথা বলে না। মতপার্থক্যটি তাই এখানে সেভাবেই রইল, যেভাবে তিনি রেখে গেছেন: বেশিরভাগের পাঠ আর তাঁর সম্ভাবনা পাশাপাশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recorders, Companions, Helpers",
+          "bn": "লেখক, সঙ্গী, সহায়"
+        },
+        "p": [
+          {
+            "en": "If the angels speak, which angels, and what does awliya' mean on their lips? The Arabic sentence has no verb, and so no tense of its own. At-Tabari glosses the worldly half in the past: kunna natawallakum, we used to take you into our care there. He then adds that they are said to be the hafaza, the guardians who used to write down the believers' deeds, and gives the report from as-Suddi: we are the guardians who were with you in the world, and we are your allies in the Hereafter.",
+            "bn": "ফেরেশতারাই যদি বলেন, তবে কোন ফেরেশতা? আর তাঁদের মুখে আওলিয়া শব্দের মানে কী? আরবি বাক্যটিতে কোনো ক্রিয়া নেই, তাই এর নিজস্ব কোনো কালও নেই। তাবারী দুনিয়ার অংশটুকু ব্যাখ্যা করেন অতীত কালে: কুন্না নাতাওয়াল্লাকুম, সেখানে আমরা তোমাদের দেখাশোনা করতাম। তারপর তিনি জানান, বলা হয় এঁরা হাফাযা, সেই রক্ষী ফেরেশতা যাঁরা মুমিনদের আমল লিখে রাখতেন। সঙ্গে আনেন সুদ্দীর বর্ণনা: আমরা সেই রক্ষী, যারা দুনিয়ায় তোমাদের সঙ্গে ছিলাম, আর আখিরাতেও আমরা তোমাদের বন্ধু।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both carry as-Suddi's words. Al-Qurtubi also gives Mujahid a different picture: we are your qurana', your companions, who were with you in the world, and when the Day of Resurrection comes they say, we will not leave you until we bring you into the Garden. Al-Baghawi has a close line without naming Mujahid: they say, we will not part from you until you enter the Garden. Ibn Kathir's own gloss uses Mujahid's word: awliya'ukum, he says, means qurana'ukum, your companions.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই সুদ্দীর কথাটি এনেছেন। কুরতুবী মুজাহিদের নামে ভিন্ন একটি ছবিও দেন: আমরা তোমাদের কুরানা, সেই সঙ্গী যারা দুনিয়ায় তোমাদের সাথে ছিলাম। কিয়ামতের দিন এলে তাঁরা বলবেন, তোমাদের জান্নাতে না পৌঁছানো পর্যন্ত আমরা তোমাদের ছাড়ব না। বাগাভীর কাছেও কাছাকাছি একটি বাক্য আছে, তবে মুজাহিদের নাম ছাড়া: তাঁরা বলেন, জান্নাতে প্রবেশ না করা পর্যন্ত আমরা তোমাদের থেকে আলাদা হব না। ইবন কাসীরের নিজের ব্যাখ্যায় মুজাহিদের শব্দটিই আছে: আওলিয়াউকুম মানে কুরানাউকুম, তোমাদের সঙ্গী।"
+          },
+          {
+            "en": "The word itself is given different shades. Al-Baghawi glosses awliya' as ansarukum wa ahibba'ukum, your helpers and your beloved. The Muyassar keeps only helpers. At-Tabari's verb speaks of guardianship and care. On who these angels are, the sources leave two answers standing side by side: as-Suddi's guardians who recorded the deeds, and Mujahid's companions who were with the believers in the world and will not leave them at the Rising. None of the commentators fetched decides between the two, and this article does not either.",
+            "bn": "শব্দটির অর্থেও ভিন্ন ভিন্ন ছায়া। বাগাভী আওলিয়ার ব্যাখ্যা দেন আনসারুকুম ওয়া আহিব্বাউকুম দিয়ে: তোমাদের সাহায্যকারী, তোমাদের প্রিয়জন। মুয়াসসার শুধু সাহায্যকারী কথাটি রাখে। তাবারীর ক্রিয়াটি কাউকে নিজের তত্ত্বাবধানে নেওয়ার কথা বলে। এঁরা কারা, সে প্রশ্নে সূত্রগুলো দুটি উত্তর পাশাপাশি রেখে দেয়। সুদ্দীর মতে আমল লেখার রক্ষী ফেরেশতা। মুজাহিদের মতে সেই সঙ্গী, যাঁরা দুনিয়ায় মুমিনদের সাথে ছিলেন আর পুনরুত্থানের দিন তাদের ছেড়ে যাবেন না। দেখা তাফসীরগুলোর কোনোটি এ দুইয়ের মধ্যে ফয়সালা করে না, এ লেখাও করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Making the Good Look Good",
+          "bn": "ভালোকে সুন্দর করে দেখানো"
+        },
+        "p": [
+          {
+            "en": "What does this alliance do in the present life? Ibn Kathir answers with three verbs: nusaddidukum, nuwaffiqukum, nahfazukum, we keep you on the right course, we grant you success, and we guard you, by Allah's command. The Muyassar gives two of the three, keeping on course and guarding, again by Allah's command. As-Sa'di draws the fullest picture. The angels urge the believers toward good and make it attractive to them, deter them from evil and make it ugly in their hearts, pray to Allah for them, and steady them in calamities and fears.",
+            "bn": "দুনিয়ার জীবনে এ বন্ধুত্ব কী করে? ইবন কাসীর উত্তর দেন তিনটি ক্রিয়ায়: নুসাদ্দিদুকুম, নুওয়াফফিকুকুম, নাহফাযুকুম। আমরা তোমাদের সঠিক পথে রাখি, তাওফীক দিই, আর রক্ষা করি, আল্লাহর হুকুমে। মুয়াসসার এর দুটি রাখে, সঠিক পথে রাখা আর রক্ষা করা, তাও আল্লাহর হুকুমে। সবচেয়ে পূর্ণ ছবি আঁকেন সা'দী। ফেরেশতারা মুমিনদের ভালো কাজে উৎসাহ দেন আর তা তাদের চোখে সুন্দর করে তোলেন। মন্দ থেকে ভয় দেখিয়ে দূরে রাখেন, অন্তরে তাকে কুৎসিত করে দেন। তাদের জন্য আল্লাহর কাছে দোয়া করেন। বিপদে আর ভয়ের মুহূর্তে তাদের স্থির রাখেন।"
+          },
+          {
+            "en": "That list matters for a reason inside this surah. Ibn Kathir's word for the angels here, qurana', companions, is the word 41:25 uses for another kind: the companions assigned to the deniers, who made attractive to them what was before them and behind them. As-Sa'di's verb for what the angels do with good, yuzayyinunahu, they make it attractive, is the verb 41:25 uses of those companions, fa-zayyanu. Two kinds of company, both at work on what a person finds beautiful, pulling in opposite directions.",
+            "bn": "এই তালিকার গুরুত্ব এই সূরার ভেতরেই। ইবন কাসীর এখানে ফেরেশতাদের যে শব্দে ডাকেন, কুরানা বা সঙ্গী, সেই শব্দই ৪১:২৫ আয়াতে এসেছে অন্য ধরনের সঙ্গীদের বেলায়। তারা অস্বীকারকারীদের জন্য নির্ধারিত সঙ্গী, যারা তাদের সামনের আর পেছনের সবকিছু চাকচিক্যময় করে দেখাত। ভালো কাজের বেলায় ফেরেশতারা যা করেন, তার জন্য সা'দী যে ক্রিয়া ব্যবহার করেন, ইউযাইয়িনূনাহু, অর্থাৎ তা সুন্দর করে দেখান, সেটিও ৪১:২৫ আয়াতের ক্রিয়া: ফাযাইয়ানূ। দুই রকম সঙ্গ। দুটিই কাজ করে মানুষের চোখে কী সুন্দর লাগবে তা নিয়ে, কিন্তু টানে বিপরীত দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grave, Trumpet and Bridge",
+          "bn": "কবর, শিঙা আর পুলসিরাত"
+        },
+        "p": [
+          {
+            "en": "Wa fi l-akhirah: and in the Hereafter. At-Tabari reads it plainly: in the Hereafter too we are your allies, as we were your allies in the world. Ibn Kathir lays it out as a journey with stations. We will be with you in the Hereafter, the angels say in his gloss, easing your loneliness in the graves and when the Trumpet is blown, making you safe on the day the dead are raised, taking you across the Sirat, and bringing you to the Gardens of bliss.",
+            "bn": "ওয়া ফিল আখিরাহ: আর আখিরাতে। তাবারী এ অংশ সরলভাবে পড়েন: দুনিয়ায় যেমন তোমাদের বন্ধু ছিলাম, আখিরাতেও আমরা তোমাদের বন্ধু। ইবন কাসীর একে সাজান কয়েকটি মঞ্জিলের সফর হিসেবে। তাঁর ব্যাখ্যায় ফেরেশতারা বলেন, আখিরাতেও আমরা তোমাদের সাথে থাকব। কবরে তোমাদের একাকীত্ব দূর করব, শিঙায় ফুঁ দেওয়ার সময়ও। মৃতদের যেদিন ওঠানো হবে, সেদিন তোমাদের নিরাপদ রাখব, পুলসিরাত পার করিয়ে দেব, আর পৌঁছে দেব নিয়ামতে ভরা জান্নাতে।"
+          },
+          {
+            "en": "As-Sa'di's stations overlap with these. The angels steady the believers, he says, above all at death and its hardship, in the grave and its darkness, at the Resurrection and its terrors, and on the Sirat. Then he carries the alliance through the gate. In the Garden they congratulate the believers on their Lord's honour and come in on them from every door, and he quotes their greeting from 13:24: peace be upon you for what you patiently endured. Patience, named in that greeting, returns a few verses on, in 41:35.",
+            "bn": "সা'দীর মঞ্জিলগুলোও প্রায় একই। তিনি বলেন, ফেরেশতারা মুমিনদের স্থির রাখেন, বিশেষ করে মৃত্যু আর তার কষ্টের সময়, কবর আর তার অন্ধকারে, কিয়ামত আর তার বিভীষিকায়, আর পুলসিরাতের উপর। তারপর তিনি এ বন্ধুত্বকে নিয়ে যান জান্নাতের দরজা পেরিয়ে। সেখানে ফেরেশতারা তাদের রবের দেওয়া সম্মানের জন্য তাদের অভিনন্দন জানান, প্রতিটি দরজা দিয়ে তাদের কাছে আসেন। তাঁদের সালাম সা'দী উদ্ধৃত করেন ১৩:২৪ আয়াত থেকে: তোমরা ধৈর্য ধরেছিলে, তাই তোমাদের উপর শান্তি। সালামে যে ধৈর্যের কথা, তা কয়েক আয়াত পরে ৪১:৩৫ আয়াতে আবার আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whatever the Soul Desires",
+          "bn": "মন যা কিছু চায়"
+        },
+        "p": [
+          {
+            "en": "Wa lakum fiha ma tashtahi anfusukum: and for you therein is whatever your souls desire. Where is fiha, therein? At-Tabari reads it as in the Hereafter, with Allah, 'inda Llah. Ibn Kathir, al-Baghawi, as-Sa'di and the Muyassar all say in the Garden. The difference is small but real. At-Tabari ties the pronoun to the word the verse has just used, the Hereafter, and adds that it is with Allah. The others name the place outright: the Garden.",
+            "bn": "ওয়া লাকুম ফীহা মা তাশতাহী আনফুসুকুম: আর সেখানে তোমাদের জন্য আছে যা তোমাদের মন চায়। ফীহা, সেখানে, বলতে কোথায়? তাবারীর মতে আখিরাতে, আল্লাহর কাছে, ইনদাল্লাহ। ইবন কাসীর, বাগাভী, সা'দী আর মুয়াসসার সবাই বলেন জান্নাতে। পার্থক্য ছোট, তবে আছে। তাবারী সর্বনামটিকে বেঁধে রাখেন আয়াতে ঠিক আগে আসা শব্দের সঙ্গে, অর্থাৎ আখিরাত, আর যোগ করেন যে তা আল্লাহর কাছে। বাকিরা জায়গাটির নাম সরাসরি বলে দেন: জান্নাত।"
+          },
+          {
+            "en": "What is desired is glossed by its kind. At-Tabari: of pleasures and desires. Al-Qurtubi: of delights. Al-Baghawi: of honours and pleasures. Ibn Kathir widens it to all that you choose of what souls desire and what gladdens the eyes, and the Muyassar keeps that same pairing. As-Sa'di adds a note on time: qad u'idda wa huyyi'a, it has already been prepared and made ready. On his wording, what the soul reaches for in the Garden is not made at the moment of wanting; it is already there.",
+            "bn": "মন কী চায়, তা তাঁরা ব্যাখ্যা করেন জিনিসের ধরন দিয়ে। তাবারী: স্বাদ আর কামনার জিনিস। কুরতুবী: আনন্দের উপকরণ। বাগাভী: সম্মান আর আনন্দ। ইবন কাসীর পরিধি বাড়িয়ে বলেন, তোমরা যা কিছু বেছে নাও, যা মন চায় আর যাতে চোখ জুড়ায়। মুয়াসসারও এই জোড়াটি ধরে রাখে। সা'দী সময়ের একটি কথা যোগ করেন: কাদ উইদ্দা ওয়া হুইয়িআ, তা আগে থেকেই প্রস্তুত, সাজিয়ে রাখা। তাঁর কথা অনুযায়ী জান্নাতে মন যা চায়, তা চাওয়ার মুহূর্তে তৈরি হয় না। আগে থেকেই সেখানে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wished For, or Called For",
+          "bn": "মনের কামনা, মুখের চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa lakum fiha ma tadda'un: and for you therein is whatever you call for. The second clause keeps the frame of the first and changes the verb, and the commentators read the change differently. For al-Baghawi tadda'un is tatamannawn, you wish. Al-Qurtubi gives two verbs: you ask, and you wish. Ibn Kathir and the Muyassar turn it into a picture: whatever you ask for, you find, present before you, and Ibn Kathir adds, just as you chose. At-Tabari simply restates it: and for you in the Hereafter is whatever you call for.",
+            "bn": "ওয়া লাকুম ফীহা মা তাদ্দাঊন: আর সেখানে তোমাদের জন্য আছে যা তোমরা চাইবে। দ্বিতীয় বাক্যটি প্রথমটির কাঠামো রেখে শুধু ক্রিয়াটি বদলায়। এই বদলকে তাফসীরকারেরা পড়েন ভিন্ন ভিন্নভাবে। বাগাভীর কাছে তাদ্দাঊন মানে তাতামান্নাওন, তোমরা কামনা করো। কুরতুবী দুটি ক্রিয়া দেন: তোমরা চাও, আর আকাঙ্ক্ষা করো। ইবন কাসীর ও মুয়াসসার একে ছবিতে রূপ দেন: যা-ই চাইবে, তা পাবে, তোমাদের সামনে হাজির। ইবন কাসীর যোগ করেন, ঠিক যেমনটি তোমরা বেছে নিয়েছ। তাবারী কেবল কথাটি আবার বলেন: আখিরাতে তোমাদের জন্য আছে যা তোমরা চাইবে।"
+          },
+          {
+            "en": "As-Sa'di's gloss on this clause is his fullest: whatever you ask, of every kind of pleasure and desired thing your will attaches to, of what no eye has seen, no ear has heard, and has not occurred to a human heart. Those closing words are his own wording here, with no source named. Ma'arif al-Qur'an, drawing on Tafsir Mazhari, reads the pair together: all your desires would be fulfilled, whether you request or not. The verse names a desire and a call; where one ends and the other begins, the commentators place differently, and none is settled here.",
+            "bn": "এ বাক্যে সা'দীর ব্যাখ্যা সবচেয়ে বিস্তৃত। তোমাদের ইচ্ছা যেসব স্বাদ আর কাম্য জিনিসের দিকে যায়, তার সব রকমই তোমরা চাইবে, এমন জিনিস যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের মনে কখনো উদয় হয়নি। শেষের কথাগুলো এখানে তাঁর নিজের ভাষায়, কোনো সূত্রের নাম তিনি দেন না। মাআরিফুল কুরআন তাফসীরে মাযহারী থেকে দুটি বাক্য একসঙ্গে পড়ে: তোমরা চাও বা না চাও, তোমাদের সব আকাঙ্ক্ষা পূরণ হবে। আয়াত একটি কামনা আর একটি চাওয়ার কথা বলে। একটি কোথায় শেষ, অন্যটি কোথায় শুরু, তাফসীরকারেরা তা ভিন্ন ভিন্ন জায়গায় টানেন। এখানে কোনোটিকে চূড়ান্ত বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Host's First Offering",
+          "bn": "মেজবানের প্রথম আপ্যায়ন"
+        },
+        "p": [
+          {
+            "en": "The sentence closes in 41:32 with nuzulan min ghafurin rahim, a welcome from One Forgiving, Merciful. The Muyassar folds it into its paraphrase: whatever you ask for you find before you, as hospitality and favour from One who forgives your sins and is merciful to you. Ibn Kathir's abridged English calls it a welcoming gift. Ma'arif al-Qur'an explains nuzul as what a host prepares for a guest soon after he arrives, and draws more from it: many delights there will be things whose desire never entered the heart, as a great host sets before his guest what the guest never imagined.",
+            "bn": "বাক্যটি শেষ হয় ৪১:৩২ আয়াতে: নুযুলান মিন গাফূরির রাহীম, পরম ক্ষমাশীল, পরম দয়ালুর পক্ষ থেকে আপ্যায়ন। মুয়াসসার একে নিজের ব্যাখ্যার ভেতরেই জুড়ে দেয়: যা চাইবে, সামনে পাবে, মেহমানদারি আর অনুগ্রহ হিসেবে, এমন একজনের পক্ষ থেকে যিনি তোমাদের গুনাহ মাফ করেন আর তোমাদের প্রতি দয়ালু। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ একে বলে স্বাগত উপহার। মাআরিফুল কুরআনের ব্যাখ্যায় নুযুল হলো মেহমান পৌঁছানোর পরপরই মেজবান তার জন্য যা প্রস্তুত রাখেন। এ থেকে সে আরও একটি কথা টানে: সেখানকার অনেক নিয়ামত এমন হবে, যার চাওয়াও কখনো মনে জাগেনি। কোনো মহান মেজবানের মেহমানের সামনে যেমন এমন সব জিনিস আসে, যা সে কল্পনাও করেনি।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. Ma'arif al-Qur'an, through Tafsir Mazhari, relays two reports raised to the Prophet ﷺ. The first, on the food of Paradise answering a wish, it credits to al-Bazzar and al-Bayhaqi from Ibn Mas'ud, with no grading, and it could not be confirmed here. The second, on a believer who wishes for a child in Paradise, it credits to at-Tirmidhi and al-Bayhaqi. At-Tirmidhi does record a report on that topic from Abu Sa'id al-Khudri (no. 2563) and grades it hasan gharib, noting that scholars differed on the question. Nothing here is built on either.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। মাআরিফুল কুরআন তাফসীরে মাযহারীর সূত্রে নবী ﷺ-এর নামে দুটি বর্ণনা উল্লেখ করে। প্রথমটি জান্নাতের খাবার মনের ইচ্ছায় হাজির হওয়া প্রসঙ্গে। এটি সে বাযযার ও বায়হাকীর বরাতে ইবন মাসউদ (রাঃ) থেকে আনে, কোনো মান উল্লেখ করে না, আর এখানে তা যাচাই করা যায়নি। দ্বিতীয়টি জান্নাতে মুমিনের সন্তান কামনা প্রসঙ্গে, যা সে তিরমিযী ও বায়হাকীর বরাতে দেয়। তিরমিযী সত্যিই এ বিষয়ে আবু সাঈদ খুদরী (রাঃ) থেকে একটি বর্ণনা এনেছেন (নং ২৫৬৩), আর একে হাসান গারীব বলেছেন। সঙ্গে তিনি জানান, এ প্রশ্নে আলেমদের মধ্যে মতভেদ আছে। এ দুটির কোনোটির উপর এখানে কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promised to the Upright",
+          "bn": "প্রতিশ্রুতি অবিচলদের জন্য"
+        },
+        "p": [
+          {
+            "en": "The alliance and the promise are addressed to a described group: those who said our Lord is Allah and then held to it, in 41:30. The verse states what is promised to whoever fits that description. It certifies no living person as one of them and places no one outside them; that verdict belongs to Allah alone. What a reader can take from it is the description itself, and a question about his own life measured against it. Two verses on, 41:33 turns to those who call others to Allah.",
+            "bn": "এই বন্ধুত্ব আর এই প্রতিশ্রুতি একটি বর্ণিত দলের জন্য: যারা বলেছে আমাদের রব আল্লাহ, তারপর তাতে অটল থেকেছে (৪১:৩০)। এ বর্ণনার সঙ্গে যে মেলে, তার জন্য কী প্রতিশ্রুত, আয়াত সেটুকুই জানায়। আজকের কোনো জীবিত মানুষকে সে তাদের একজন বলে সনদ দেয় না, কাউকে তাদের বাইরেও ফেলে দেয় না। সে ফয়সালা কেবল আল্লাহর। পাঠক এখান থেকে নিতে পারেন বর্ণনাটুকু, আর সেই মাপে নিজের জীবন নিয়ে একটি প্রশ্ন। দুই আয়াত পরে ৪১:৩৩ কথা বলে তাদের নিয়ে, যারা অন্যদের আল্লাহর দিকে ডাকে।"
+          },
+          {
+            "en": "Read with its neighbours, the verse sets two kinds of company side by side. In this surah some are given companions who dress up wrong, and others hear from angels at the end that they were never left alone: guardians, companions, helpers, beloved, as the commentators variously put it, who made good look good and steadied them in fear. The promise that follows speaks to desire as well as to fear. A reader may ask which company is shaping what he wants now, and whether those wants lean toward what is promised there.",
+            "bn": "আশপাশের আয়াতসহ পড়লে দুই রকম সঙ্গ পাশাপাশি চোখে পড়ে। এই সূরায় কারও জন্য এমন সঙ্গী নির্ধারিত হয়, যারা অন্যায়কে সাজিয়ে দেখায়। আর অন্যরা শেষ মুহূর্তে ফেরেশতাদের মুখে শোনে, তাদের কখনো একা ছেড়ে দেওয়া হয়নি। তাফসীরকারদের নানা ভাষায় এঁরা রক্ষী, সঙ্গী, সাহায্যকারী, প্রিয়জন, যাঁরা ভালোকে সুন্দর করে দেখিয়েছেন আর ভয়ের সময় স্থির রেখেছেন। এরপর যে প্রতিশ্রুতি আসে, তা ভয়ের পাশাপাশি চাওয়ার কথাও বলে। পাঠক নিজেকে জিজ্ঞেস করতে পারেন: আজ কোন সঙ্গ আমার চাওয়াগুলো গড়ে দিচ্ছে? আর সেই চাওয়াগুলো কি ওখানকার প্রতিশ্রুতির দিকে ঝুঁকে আছে?"
+          }
+        ]
+      }
+    ]
+  },
   "41:33": {
     "sections": [
       {

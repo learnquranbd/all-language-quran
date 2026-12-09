@@ -53209,6 +53209,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The signs of Allah's making come first and the warning after them; when a warning reaches you, heed it while it is still words, before it becomes an event.",
     "lessonBn": "আল্লাহর সৃষ্টির নিদর্শন আগে আসে, সতর্কবাণী আসে তার পরে। সতর্কবাণী যখন আপনার কাছে পৌঁছায়, তা কথা থাকতে থাকতেই মেনে নিন, ঘটনা হয়ে ওঠার আগে।"
+  },
+  "41:31": {
+    "reflectionEn": "The angels who came down saying do not fear and do not grieve have more to say, and it is personal: we are your allies, in this life and in the next. Some hear in it the guardians who recorded every deed and were never far off. The help described is quiet. Good is made to look attractive, wrong is made to look ugly, a heart is steadied when fear arrives. Then the promise opens onto a Garden where what the soul desires is there and what is asked for is found. It is spoken to those who said our Lord is Allah and held to it. Who is shaping what I find beautiful now, and toward which company am I being drawn?",
+    "reflectionBn": "যে ফেরেশতারা নেমে এসে বলেছিলেন, তোমরা ভয় কোরো না, দুঃখ কোরো না, তাঁদের কথা সেখানেই শেষ হয়নি। এবার কথাটা একেবারে আপন: দুনিয়ার জীবনে আর আখিরাতে আমরাই তোমাদের বন্ধু। কেউ কেউ এখানে সেই রক্ষী ফেরেশতাদের কথা শোনেন, যাঁরা প্রতিটি আমল লিখে রাখতেন আর কখনো দূরে থাকতেন না। যে সাহায্যের কথা আসে, তা নিঃশব্দ। ভালো কাজ মনের কাছে সুন্দর হয়ে ওঠে, মন্দ কাজ কুৎসিত লাগে, ভয়ের মুহূর্তে অন্তর স্থির থাকে। তারপর প্রতিশ্রুতি খুলে যায় জান্নাতের দিকে, যেখানে মন যা চায় তা আছে, আর যা চাওয়া হয় তা মেলে। কথাগুলো তাদের জন্য, যারা বলেছে আমাদের রব আল্লাহ, তারপর তাতে অটল থেকেছে। আজ আমার চোখে কোন জিনিস সুন্দর লাগবে, তা কে ঠিক করে দিচ্ছে? আর আমাকে টানছে কোন সঙ্গের দিকে?",
+    "pointsEn": [
+      "When a good deed suddenly looks attractive to me, or a sin suddenly looks ugly, do I act on that moment or let it pass?",
+      "Which of my companions make good look beautiful to me, and which make wrong look fair?",
+      "When fear or loss arrives, where do I look first for steadiness?",
+      "Saying 'our Lord is Allah' is the start; what in my ordinary days is testing whether I hold to it?",
+      "What do I desire most right now, and would I be glad to find it set before me in the Garden?"
+    ],
+    "pointsBn": [
+      "হঠাৎ কোনো ভালো কাজ যখন মনের কাছে সুন্দর লাগে, কিংবা কোনো গুনাহ হঠাৎ কুৎসিত মনে হয়, আমি কি সেই মুহূর্তে কাজে নামি, নাকি তা পার হয়ে যেতে দিই?",
+      "আমার সঙ্গীদের মধ্যে কারা ভালোকে আমার চোখে সুন্দর করে তোলে, আর কারা অন্যায়কে সাজিয়ে দেখায়?",
+      "ভয় বা কোনো ক্ষতি যখন এসে পড়ে, স্থির থাকার জন্য আমি প্রথমে কোথায় তাকাই?",
+      "‘আমাদের রব আল্লাহ’ বলা তো শুরু মাত্র। আমার সাধারণ দিনগুলোতে কোন জিনিস পরীক্ষা নিচ্ছে, আমি সে কথায় অটল আছি কি না?",
+      "এই মুহূর্তে আমি সবচেয়ে বেশি কী চাই? জান্নাতে সেটি আমার সামনে সাজানো পেলে কি আমি খুশি হব?"
+    ],
+    "lessonEn": "Stay firm on 'our Lord is Allah', keep company that makes good look beautiful, and let your desires lean toward what is promised in the Garden.",
+    "lessonBn": "‘আমাদের রব আল্লাহ’ কথাটায় অটল থাকুন, এমন সঙ্গ বেছে নিন যা ভালোকে সুন্দর করে দেখায়, আর আপনার চাওয়াগুলোকে জান্নাতের প্রতিশ্রুতির দিকে ঝুঁকিয়ে দিন।"
   }
 };
 
