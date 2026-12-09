@@ -46717,6 +46717,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Worship Allah alone and fear Him alone: let no person, loss or desire become a second god whose displeasure you dread more than His.",
     "lessonBn": "ইবাদত করুন কেবল আল্লাহর, ভয়ও করুন কেবল তাঁকে। কোনো মানুষ, ক্ষতি বা কামনাকে এমন দ্বিতীয় ইলাহ বানাবেন না, যার অসন্তুষ্টি আপনি তাঁর অসন্তুষ্টির চেয়ে বেশি ভয় পান।"
+  },
+  "16:20": {
+    "reflectionEn": "Read the opening of an-Nahl and one verb keeps coming back: He created the heavens and the earth, He created man from a drop, He created the cattle, He creates what you do not know. Then this verse turns to whatever people call on besides Him and says two things about it. It creates nothing. It was itself created. The first takes away any share in giving. The second puts it in the same queue as the one calling, waiting on the same Creator to exist at all. Most of what I lean on is not carved from stone. It is a person, a salary, a plan, a habit. Each was made, and each needs Him as much as I do. So whom do I call first?",
+    "reflectionBn": "সূরা নাহলের শুরুটা পড়ুন, একটা ক্রিয়া বারবার ফিরে আসে। তিনি আসমান-যমীন সৃষ্টি করেছেন, মানুষকে এক ফোঁটা থেকে সৃষ্টি করেছেন, গবাদি পশু সৃষ্টি করেছেন, আর এমন কিছু সৃষ্টি করেন যা তোমরা জানো না। তারপর এই আয়াত ফিরে তাকায় তাদের দিকে, আল্লাহকে বাদ দিয়ে মানুষ যাদের ডাকে। তাদের সম্পর্কে দুটি কথা বলে। তারা কিছুই সৃষ্টি করে না। তারা নিজেরাই সৃষ্ট। প্রথম কথায় দেওয়ার ক্ষমতায় তাদের কোনো ভাগ থাকে না। দ্বিতীয় কথায় তারা দাঁড়িয়ে যায় ডাকনেওয়ালার পাশেই, একই লাইনে, অস্তিত্বের জন্যই একই স্রষ্টার মুখাপেক্ষী হয়ে। আমি যাদের উপর ভর করি, তাদের বেশিরভাগ পাথর কেটে বানানো নয়। কেউ মানুষ, কেউ বেতন, কেউ পরিকল্পনা, কেউ অভ্যাস। প্রত্যেকটিই বানানো, প্রত্যেকটিই আমার মতোই তাঁর মুখাপেক্ষী। তাহলে বিপদে আমি আগে কাকে ডাকি?",
+    "pointsEn": [
+      "When something goes wrong, whose name reaches my lips first, and did that one ever create anything?",
+      "What do I treat as if it could give on its own: money, a person, a plan, a connection?",
+      "Do I thank the hands that brought me something good and then forget the One who made both the hands and the thing?",
+      "When I make du'a, do I ask as someone who believes Allah alone brings the outcome into being, or as someone going through a formality?",
+      "If everything I call on besides Allah needs Him in order to exist, what would change if I took my request to Him first?"
+    ],
+    "pointsBn": [
+      "কিছু খারাপ হলে প্রথমে কার নাম আমার মুখে আসে? সে কি কখনো কিছু সৃষ্টি করেছে?",
+      "কোন জিনিসকে আমি এমনভাবে দেখি যেন নিজের ক্ষমতাতেই দিতে পারে: টাকা, কোনো মানুষ, কোনো পরিকল্পনা, নাকি কোনো যোগাযোগ?",
+      "যে হাত আমার কাছে ভালো কিছু পৌঁছে দিল, তাকে ধন্যবাদ দিয়ে কি আমি সেই সত্তাকে ভুলে যাই, যিনি হাত আর জিনিস দুটোই বানিয়েছেন?",
+      "দোয়া করার সময় আমি কি এই বিশ্বাস নিয়ে চাই যে ফলাফল কেবল আল্লাহই অস্তিত্বে আনেন, নাকি নিছক নিয়ম রক্ষা করি?",
+      "আল্লাহ ছাড়া যাদের আমি ডাকি, তারা সবাই যদি টিকে থাকার জন্যই তাঁর মুখাপেক্ষী হয়, তবে চাওয়াটা আগে তাঁর কাছে নিয়ে গেলে কী বদলাবে?"
+    ],
+    "lessonEn": "Call on the One who creates. Whatever else you are tempted to rely on was itself made, and needs Him in order to exist just as you do.",
+    "lessonBn": "যিনি সৃষ্টি করেন, তাঁকেই ডাকুন। আর যার উপর ভরসা করতে মন চায়, সে নিজেও বানানো, আপনার মতোই টিকে থাকার জন্য তাঁর মুখাপেক্ষী।"
   }
 };
 

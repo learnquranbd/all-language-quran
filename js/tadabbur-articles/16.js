@@ -1359,6 +1359,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verb, Eight Times",
+          "bn": "এক ক্রিয়া, আট বার"
+        },
+        "p": [
+          {
+            "en": "The opening of an-Nahl is built around one verb. Khalaqa, He created, comes in 16:3, 16:4 and 16:5, and 16:8 closes its list of mounts with yakhluqu ma la ta'lamun, He creates what you do not know. By our count from the word-by-word data, the root kh-l-q stands eight times in the surah's first twenty verses, with Allah the subject in the first four. Then 16:17 sets He who creates beside one who does not, and this verse spends the last two uses on those called on besides Allah: one denied, one made passive.",
+            "bn": "সূরা নাহলের শুরুটা দাঁড়িয়ে আছে একটি ক্রিয়ার উপর। খালাকা, তিনি সৃষ্টি করেছেন: শব্দটি আসে ১৬:৩, ১৬:৪ ও ১৬:৫ আয়াতে। বাহনের তালিকা শেষ হয় ১৬:৮ আয়াতে ইয়াখলুকু মা লা তা'লামূন দিয়ে, তিনি এমন কিছু সৃষ্টি করেন যা তোমরা জানো না। শব্দভিত্তিক তথ্য থেকে আমাদের গণনায় সূরার প্রথম বিশ আয়াতে খ-ল-ক ধাতু এসেছে আটটি জায়গায়, আর প্রথম চারটি জায়গায় কর্তা আল্লাহ। এরপর ১৬:১৭ আয়াত যিনি সৃষ্টি করেন তাঁকে পাশে রাখে তার, যে সৃষ্টি করে না। আর এই আয়াত শেষ দুটি ব্যবহার খরচ করে আল্লাহকে বাদ দিয়ে যাদের ডাকা হয় তাদের জন্য। একটিতে সৃষ্টি অস্বীকার, অন্যটিতে কর্মবাচ্য।"
+          },
+          {
+            "en": "As-Sa'di comments on 16:19 and 16:20 together, and that gives the verse a second partner besides the list of things created. Just as Allah's mercy is wide, His generosity reaches all and His forgiveness covers His servants, he writes, so His knowledge encompasses them: He knows what you conceal and what you declare. Then comes the contrast, in his words bi-khilafi man 'ubida min dunihi, unlike whoever is worshipped besides Him. Because he sets it straight after the clause on knowledge, the verse in his reading stands against 16:19 as much as against the catalogue of creation.",
+            "bn": "সা'দী ১৬:১৯ ও ১৬:২০ আয়াতের তাফসীর করেন একসঙ্গে। এতে আয়াতটি সৃষ্টির তালিকার বাইরে আরেকটি সঙ্গী পায়। তিনি লেখেন, আল্লাহর রহমত যেমন প্রশস্ত, তাঁর দান যেমন সবার কাছে পৌঁছায়, তাঁর মাগফিরাত যেমন বান্দাদের ঘিরে রাখে, তেমনি তাঁর জ্ঞানও তাদের পরিবেষ্টন করে আছে। তোমরা যা গোপন কর আর যা প্রকাশ কর, সবই তিনি জানেন। এরপর আসে বৈপরীত্য, তাঁর ভাষায় বিখিলাফি মান উবিদা মিন দূনিহি: তাঁকে বাদ দিয়ে যার ইবাদত করা হয়, সে এর বিপরীত। জ্ঞানের বাক্যের ঠিক পরেই তিনি কথাটা বসান। তাই তাঁর পাঠে আয়াতটি সৃষ্টির তালিকার মতোই ১৬:১৯ আয়াতের বিপরীতেও দাঁড়িয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ta' or Ya' Before the Verb",
+          "bn": "ক্রিয়ার শুরুতে তা নাকি ইয়া"
+        },
+        "p": [
+          {
+            "en": "The verse opens wa-lladhina yad'una, and those whom they call on. Al-Qurtubi reports that the generality of readers read tad'una with ta', those whom you call on, and gives their reason: what comes before it is address. He then reports that Abu Bakr transmitted from 'Asim, and Hubayrah from Hafs, yad'una with ya', and that this is the reading of Ya'qub. Al-Baghawi puts it in one line: 'Asim and Ya'qub read yad'una with ya'. The two report the same ya' reading in different shapes, one naming transmissions and the other naming readers.",
+            "bn": "আয়াতের শুরু ওয়াল্লাযীনা ইয়াদ'ঊনা: আর তারা যাদের ডাকে। কুরতুবী জানান, অধিকাংশ কারী পড়েছেন তাদ'ঊনা, তা দিয়ে, অর্থাৎ তোমরা যাদের ডাক। কারণও তিনি বলেন: আগের কথাগুলো সম্বোধনের ভঙ্গিতে। তারপর তিনি উল্লেখ করেন, আবু বকর আসিম থেকে এবং হুবাইরা হাফস থেকে ইয়া দিয়ে ইয়াদ'ঊনা বর্ণনা করেছেন, আর এটিই ইয়াকুবের কিরাআত। বাগাভী এক বাক্যে বলেন: আসিম ও ইয়াকুব ইয়া দিয়ে ইয়াদ'ঊনা পড়েছেন। একই ইয়া-পাঠের খবর দুজন দেন দুই আকারে। একজন বর্ণনাসূত্রের নাম বলেন, অন্যজন কারীদের নাম।"
+          },
+          {
+            "en": "The mushaf in this app follows the transmission of Hafs from 'Asim, and it prints yad'una with ya'. Al-Qurtubi gives a reason for ta' but calls neither reading wrong, al-Baghawi gives no reason at all, and we leave them as they give them. What changes between them is the voice. With ta', the listeners of 16:19 are still being spoken to: those whom you call on. With ya', the verse turns aside and speaks about the callers. In both, what is said of the ones called on does not change by a letter: they create nothing, and they are created.",
+            "bn": "এই অ্যাপের মুসহাফ আসিম থেকে হাফসের বর্ণনা অনুসরণ করে, আর তাতে ছাপা আছে ইয়া দিয়ে ইয়াদ'ঊনা। কুরতুবী তা-পাঠের কারণ বলেছেন, কিন্তু কোনো পাঠকে ভুল বলেননি। বাগাভী কোনো কারণই দেননি। আমরাও পাঠ দুটি তাঁদের দেওয়া রূপেই রাখছি। দুই পাঠে বদলায় শুধু কথার ভঙ্গি। তা দিয়ে পড়লে ১৬:১৯ আয়াতের শ্রোতাদের সঙ্গেই কথা চলতে থাকে: তোমরা যাদের ডাক। ইয়া দিয়ে পড়লে আয়াতটি মুখ ফিরিয়ে ডাকনেওয়ালাদের সম্পর্কে বলে। কিন্তু যাদের ডাকা হয়, তাদের সম্পর্কে কথাটা দুই পাঠেই এক অক্ষরও বদলায় না। তারা কিছুই সৃষ্টি করে না, আর তারা নিজেরাই সৃষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on the verse before. In 16:19, ma tusirruna wa ma tu'linun, what you conceal and what you declare, all read with ta' as address, he says, except for what Hubayrah reported from Hafs from 'Asim, that he read it with ya'. He gives no explanation, and we only record it as his report. At-Tabari does not discuss the reading in the text fetched here, but his own paraphrase of 16:20 is in the second person: your idols, whom you call on besides Allah as gods, O people.",
+            "bn": "আগের আয়াত নিয়েও কুরতুবী একটি কথা যোগ করেন। ১৬:১৯ আয়াতের মা তুসিররূনা ওয়া মা তু'লিনূন, তোমরা যা গোপন কর আর যা প্রকাশ কর, তাঁর ভাষ্যে সবাই সম্বোধন হিসেবে তা দিয়ে পড়েছেন। ব্যতিক্রম কেবল হুবাইরা, যিনি হাফস থেকে, তিনি আসিম থেকে, ইয়া দিয়ে পড়ার কথা বর্ণনা করেছেন। এর কোনো ব্যাখ্যা তিনি দেননি, আমরাও কেবল তাঁর বর্ণনা হিসেবে কথাটা রাখলাম। এখানে সংগৃহীত লেখায় তাবারী কিরাআত নিয়ে আলোচনা করেননি। তবে ১৬:২০ আয়াতের যে ব্যাখ্যা তিনি নিজের ভাষায় দেন, সেটি সম্বোধনের ভঙ্গিতে: হে মানুষ, আল্লাহকে বাদ দিয়ে তোমরা যাদের ইলাহ হিসেবে ডাক, তোমাদের সেই মূর্তিগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling Glossed as Worship",
+          "bn": "ডাকার ব্যাখ্যায় ইবাদত"
+        },
+        "p": [
+          {
+            "en": "The verb the verse chooses is da'a, to call on or invoke, and the commentators restate it with the vocabulary of worship. Al-Muyassar: the gods which the polytheists worship. As-Sa'di: whoever is worshipped besides Him. At-Tabari keeps the verb but adds a word: those you call on as gods, aliha. Al-Baghawi and Ibn Kathir name what is meant, al-asnam, the idols. None of them stops to argue that calling and worshipping are the same act; they pass from the one to the other as though no argument were needed.",
+            "bn": "আয়াত যে ক্রিয়াটি বেছে নিয়েছে তা দাআ, ডাকা বা আহ্বান করা। আর তাফসীরকারেরা তা নতুন করে বলেন ইবাদতের শব্দ দিয়ে। মুয়াসসার: মুশরিকরা যেসব ইলাহের ইবাদত করে। সা'দী: তাঁকে বাদ দিয়ে যার ইবাদত করা হয়। তাবারী ক্রিয়াটি রাখেন, তবে একটি শব্দ জুড়ে দেন: তোমরা যাদের ডাক ইলাহ হিসেবে, আলিহা। বাগাভী ও ইবন কাসীর জানিয়ে দেন কাদের কথা বলা হচ্ছে: আল-আসনাম, মূর্তিগুলো। ডাকা আর ইবাদত করা যে একই কাজ, তা প্রমাণে তাঁদের কেউ থামেন না। যেন যুক্তির দরকারই নেই, এমনভাবে তাঁরা একটি থেকে অন্যটিতে চলে যান।"
+          },
+          {
+            "en": "None of the tafsir files fetched for this verse attaches a hadith to it. A general narration, not attached to the verse, sits beside their glosses. At-Tirmidhi, number 2969, from an-Nu'man ibn Bashir, reports the Prophet ﷺ: \"The supplication is the worship.\" And he recited: 'Your Lord said: Invoke Me, I shall respond to you.' up to His saying: 'in humiliation.' At-Tirmidhi grades it hasan sahih. The verse he recited is 40:60. The act this verse finds misdirected is the act Allah asks to be turned to Himself.",
+            "bn": "এই আয়াতের জন্য সংগৃহীত কোনো তাফসীরে এর সঙ্গে যুক্ত কোনো হাদীস নেই। তবে একটি সাধারণ বর্ণনা, যা এই আয়াতের সঙ্গে যুক্ত নয়, তাঁদের ব্যাখ্যার পাশে রাখা যায়। তিরমিযী, ২৯৬৯ নম্বরে, নু'মান ইবন বাশীর (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"দোয়াই ইবাদত।\" আর তিনি তিলাওয়াত করলেন: 'তোমাদের রব বলেছেন: আমাকে ডাক, আমি তোমাদের ডাকে সাড়া দেব।' 'লাঞ্ছিত হয়ে' পর্যন্ত (আমাদের অনুবাদ)। তিরমিযী একে হাসান সহীহ বলেছেন। তিনি যে আয়াত তিলাওয়াত করেছিলেন তা ৪০:৬০। এই আয়াত যে কাজটিকে ভুল ঠিকানায় যেতে দেখে, আল্লাহ সেই কাজটিই নিজের দিকে ফেরাতে বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing, However Small",
+          "bn": "যত ছোটই হোক, কিছুই না"
+        },
+        "p": [
+          {
+            "en": "La yakhluquna shay'an: they create nothing. Each commentator widens the word in his own direction. Al-Muyassar widens it by size: they create nothing, wa in sughura, even if it is small. As-Sa'di widens it by amount: nothing, qalilan wa la kathiran, little or much. Al-Qurtubi moves it from fact to ability: la yaqdiruna 'ala khalqi shay', they have no power to create anything. At-Tabari keeps the bare statement, la takhluqu shay'an. Together they leave no gap: nothing small, nothing partial, nothing even in principle.",
+            "bn": "লা ইয়াখলুকূনা শাই'আন: তারা কিছুই সৃষ্টি করে না। প্রত্যেক তাফসীরকার শব্দটিকে নিজের দিক থেকে প্রশস্ত করেন। মুয়াসসার প্রশস্ত করেন আকারে: তারা কিছুই সৃষ্টি করে না, ওয়া ইন সুগুরা, তা ছোট হলেও। সা'দী প্রশস্ত করেন পরিমাণে: কালীলান ওয়া লা কাসীরান, অল্পও না, বেশিও না। কুরতুবী কথাটাকে ঘটনা থেকে সামর্থ্যে নিয়ে যান: লা ইয়াকদিরূনা আলা খালকি শাই', কোনো কিছু সৃষ্টির ক্ষমতাই তাদের নেই। তাবারী সাদামাটা কথাটাই রাখেন, লা তাখলুকু শাই'আন। সব মিলিয়ে কোনো ফাঁক থাকে না। ছোট কিছুও নয়, আংশিক কিছুও নয়, এমনকি সম্ভাবনা হিসেবেও নয়।"
+          },
+          {
+            "en": "The Qur'an joins the phrase those whom you call on besides Allah to a challenge to create in more than one place; this is our reading of the text, not a commentator's. In 22:73 they will never create a fly, even if they gathered together for it. In 46:4 and 35:40 the Prophet ﷺ is told to say: show me what they have created of the earth. Each time the phrase is spoken with ta', as address. 46:4 and 35:40 put the point as a dare and 22:73 as a likeness; our verse states it as a plain finding.",
+            "bn": "আল্লাহকে বাদ দিয়ে তোমরা যাদের ডাক, এই বাক্যাংশকে কুরআন একাধিক জায়গায় সৃষ্টির চ্যালেঞ্জের সঙ্গে জুড়ে দিয়েছে। এটি আয়াতের পাঠ থেকে আমাদের পর্যবেক্ষণ, কোনো তাফসীরকারের নয়। ২২:৭৩ আয়াতে তারা সবাই মিলে চেষ্টা করলেও একটা মাছিও সৃষ্টি করতে পারবে না। ৪৬:৪ ও ৩৫:৪০ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে: আমাকে দেখাও, যমীনের কোন অংশ তারা সৃষ্টি করেছে। প্রতিবারই বাক্যাংশটি এসেছে তা দিয়ে, সম্বোধন হিসেবে। ৪৬:৪ ও ৩৫:৪০ কথাটা রেখেছে চ্যালেঞ্জ হিসেবে, ২২:৭৩ রেখেছে দৃষ্টান্ত হিসেবে। আর আমাদের আয়াত তা জানিয়ে দিয়েছে সোজাসাপ্টা সিদ্ধান্ত হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made, and Managed by Another",
+          "bn": "বানানো, আর অন্যের হাতে চালিত"
+        },
+        "p": [
+          {
+            "en": "Wa hum yukhlaqun: and they are created. At-Tabari draws the conclusion in a question of his own: fa-kayfa yakunu ilahan ma kana masnu'an mudabbaran, how can something be a god that is made and managed? In their plain sense the two participles carry different loads. Masnu' is what someone has crafted; mudabbar is what has its affairs arranged by another. The first looks at how the thing came to be, the second at how it carries on. He adds a third lack: they own for themselves neither benefit nor harm.",
+            "bn": "ওয়া হুম ইউখলাকূন: আর তারা নিজেরাই সৃষ্ট। তাবারী সিদ্ধান্তটা টানেন নিজের একটি প্রশ্নে: ফাকাইফা ইয়াকূনু ইলাহান মা কানা মাসনূ'আন মুদাব্বারান, যা বানানো আর যাকে অন্য কেউ চালায়, সে ইলাহ হয় কী করে? সাধারণ অর্থে শব্দ দুটি দুই রকম ভার বহন করে। মাসনূ' হলো যাকে কেউ গড়েছে। মুদাব্বার হলো যার সব ব্যাপার অন্য কেউ সামলায়। প্রথমটি দেখে জিনিসটা কীভাবে অস্তিত্বে এল, দ্বিতীয়টি দেখে কীভাবে টিকে আছে। তিনি তৃতীয় একটি অভাবও যোগ করেন: নিজেদের কোনো উপকার বা ক্ষতির মালিকও তারা নয়।"
+          },
+          {
+            "en": "Al-Muyassar describes their being created in two layers. They are makhluqat, created things, and they are things san'aha al-kuffar bi-aydihim, which the disbelievers made with their own hands; then it asks, so how do they worship them? Ibn Kathir, in the Arabic and in the abridged English alike, sets the verse beside the words of al-Khalil, Ibrahim (AS), in 37:95 and 37:96: \"Do you worship that which you (yourselves) carve While Allah has created you and what you make!\" He cites the two verses and adds no comment of his own.",
+            "bn": "মুয়াসসার তাদের সৃষ্ট হওয়াকে দেখান দুই স্তরে। তারা মাখলূকাত, সৃষ্ট বস্তু। আবার তারা এমন জিনিস যা কাফিররা নিজেদের হাতে বানিয়েছে, সানা'আহাল কুফফারু বিআইদীহিম। তারপর প্রশ্ন: তাহলে তারা এদের ইবাদত করে কীভাবে? ইবন কাসীর, আরবি মূল আর সংক্ষিপ্ত ইংরেজি দুটিতেই, আয়াতটিকে পাশে রাখেন খলীল ইবরাহীম (আঃ)-এর কথার সঙ্গে, ৩৭:৯৫ ও ৩৭:৯৬ আয়াতে: \"তোমরা কি তারই ইবাদত কর যা তোমরা নিজেরা খোদাই কর, অথচ আল্লাহ সৃষ্টি করেছেন তোমাদের আর তোমরা যা বানাও তাকেও!\" তিনি আয়াত দুটি উদ্ধৃত করেন, নিজের কোনো মন্তব্য যোগ করেন না।"
+          },
+          {
+            "en": "As-Sa'di turns the passive into an argument from need: fa-kayfa yakhluquna shay'an ma'a iftiqarihim fi ijadihim ila Allah, how could they create anything when they depend on Allah for their very existence? What had to be brought into being cannot be the source of being for anything else. Ma'arif al-Qur'an makes the same contrast from the other side. Since Allah alone made the heavens and the earth, the mountains and rivers, the plants and animals, how can that most sacred Being become, for no reason, like idols and icons which cannot create anything? \"Why would you not understand something so elementary?\"",
+            "bn": "সা'দী কর্মবাচ্যটিকে মুখাপেক্ষিতার যুক্তিতে পরিণত করেন: ফাকাইফা ইয়াখলুকূনা শাই'আন মা'আ ইফতিকারিহিম ফী ঈজাদিহিম ইলাল্লাহ। অস্তিত্বে আসার জন্যই যারা আল্লাহর মুখাপেক্ষী, তারা কিছু সৃষ্টি করবে কীভাবে? যাকে অস্তিত্বে আনতে হয়েছে, সে অন্য কিছুর অস্তিত্বের উৎস হতে পারে না। মাআরিফুল কুরআন একই বৈপরীত্য দেখায় উল্টো দিক থেকে। আসমান-যমীন, পাহাড়-নদী, গাছপালা আর প্রাণী যখন একমাত্র আল্লাহই বানিয়েছেন, তখন সেই পবিত্রতম সত্তা অকারণে কীভাবে এমন মূর্তি আর প্রতিমার মতো হয়ে যান, যারা কিছুই সৃষ্টি করতে পারে না? \"এত সাধারণ কথাটা তোমরা বোঝো না কেন?\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Words, Three Surahs",
+          "bn": "পাঁচ শব্দ, তিন সূরা"
+        },
+        "p": [
+          {
+            "en": "The five Arabic words la yakhluquna shay'an wa hum yukhlaqun occur word for word in 25:3, and 7:191 has them with the first verb in the singular, ma la yakhluqu shay'an. What differs is the verb that introduces them. 7:191 asks whether they associate, yushrikuna, such things with Him. 25:3 says they took, ittakhadhu, gods besides Him. Our verse says they call on them, yad'una. Association, adoption and invocation: the same verdict lands on each way of turning to other than Allah. The comparison is ours, made from the text of the three verses.",
+            "bn": "লা ইয়াখলুকূনা শাই'আন ওয়া হুম ইউখলাকূন, এই পাঁচটি আরবি শব্দ হুবহু আছে ২৫:৩ আয়াতে। ৭:১৯১ আয়াতেও আছে, তবে প্রথম ক্রিয়াটি একবচনে: মা লা ইয়াখলুকু শাই'আন। পার্থক্য শুধু সেই ক্রিয়ায়, যা বাক্যাংশটিকে সামনে আনে। ৭:১৯১ জিজ্ঞেস করে, তারা কি এমন কিছুকে তাঁর শরীক করে, ইউশরিকূন? ২৫:৩ বলে, তারা তাঁকে ছাড়া ইলাহ গ্রহণ করেছে, ইত্তাখাযূ। আর আমাদের আয়াত বলে, তারা তাদের ডাকে, ইয়াদ'ঊন। শরীক করা, গ্রহণ করা, ডাকা: আল্লাহ ছাড়া অন্যের দিকে ফেরার প্রতিটি পথে একই রায় এসে পড়ে। তুলনাটি আমাদের, তিনটি আয়াতের পাঠ থেকে করা।"
+          },
+          {
+            "en": "What follows the clause differs as well. In 7:192 those things cannot help the people who worship them, nor help themselves. In 25:3 they own for themselves no harm and no benefit, and have no power over death, life or raising. Here the next verse, 16:21, says they are dead, not alive, and do not perceive when they will be raised; that verse is only pointed to here. At-Tabari's gloss on our verse, quoted above, already uses nearly the words of 25:3: they own for themselves neither benefit nor harm.",
+            "bn": "বাক্যাংশের পরে যা আসে, তাতেও পার্থক্য আছে। ৭:১৯২ আয়াতে ওরা না পারে তাদের উপাসকদের সাহায্য করতে, না পারে নিজেদের। ২৫:৩ আয়াতে ওরা নিজেদের ক্ষতি বা উপকারের মালিক নয়, মৃত্যু, জীবন বা পুনরুত্থানের উপরও ওদের কোনো ক্ষমতা নেই। আর এখানে পরের আয়াত, ১৬:২১, বলে তারা মৃত, জীবিত নয়, কবে তাদের ওঠানো হবে তাও তারা টের পায় না। সে আয়াতের দিকে এখানে কেবল ইঙ্গিত করা হলো। আমাদের আয়াতের যে ব্যাখ্যা তাবারী দেন, তা আগেই উদ্ধৃত হয়েছে। সেখানে প্রায় ২৫:৩ আয়াতের শব্দগুলোই আছে: নিজেদের কোনো উপকার বা ক্ষতির মালিক তারা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Describing, Not Pointing",
+          "bn": "বর্ণনা, কারও দিকে আঙুল নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those who call on others besides Allah, and the commentators fetched here name idols made by hands. It describes what the text describes and licenses nothing against any living person or community. No one is given leave to fix the verse on a neighbour, or to treat it as a verdict on anyone's standing before Allah. The passage is spoken to listeners so that they think again, as 16:17 puts it at the end of its own question: will you not then be reminded?",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আল্লাহকে বাদ দিয়ে যারা অন্যকে ডাকে, আয়াতটি তাদের বর্ণনা দেয়। আর এখানে সংগৃহীত তাফসীরগুলো নাম নেয় হাতে বানানো মূর্তির। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। প্রতিবেশীর গায়ে আয়াতটি সেঁটে দেওয়ার অধিকার কাউকে দেওয়া হয়নি। আল্লাহর কাছে কার কী অবস্থান, সে বিষয়ে রায় হিসেবে একে ব্যবহারের অধিকারও কারও নেই। অংশটি শ্রোতাদের বলা হয়েছে যেন তারা নতুন করে ভাবে, যেমন ১৬:১৭ নিজের প্রশ্নের শেষে বলে: তবুও কি তোমরা উপদেশ নেবে না?"
+          },
+          {
+            "en": "Look at how the commentators end their own sentences. Al-Muyassar closes with a question: how then do they worship them? As-Sa'di closes with one: how could they create anything? At-Tabari's paraphrase turns on a question too, and Ma'arif's last line asks why something so elementary is not understood. A question puts its weight on the one who hears it and asks him to answer for himself. The first person it belongs to is the reader, not the reader's neighbour.",
+            "bn": "লক্ষ করুন, তাফসীরকারেরা নিজেদের বাক্য কীভাবে শেষ করেন। মুয়াসসার শেষ করে প্রশ্নে: তাহলে তারা এদের ইবাদত করে কীভাবে? সা'দীও শেষ করেন প্রশ্নে: তারা কিছু সৃষ্টি করবে কীভাবে? তাবারীর ব্যাখ্যাও ঘোরে একটি প্রশ্নকে ঘিরে। আর মাআরিফের শেষ বাক্য জানতে চায়, এত সাধারণ কথা বোঝা যায় না কেন। প্রশ্নের ভার পড়ে শ্রোতার কাঁধে, উত্তরটা তাকে নিজেকেই দিতে হয়। এই প্রশ্ন প্রথমে পাঠকের নিজের, তার প্রতিবেশীর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Name I Reach For",
+          "bn": "কোন নামের দিকে হাত বাড়াই"
+        },
+        "p": [
+          {
+            "en": "The passage that ends here has already listed means Allah placed for people to use: the sea and its ships in 16:14, roads and landmarks in 16:15 and 16:16, and the stars to steer by. Using them is not what this verse is about. It is about calling on something besides Allah, and its test can be carried into an ordinary day without pointing at anyone. A salary, a patron, a doctor, a plan: each is real, and each was made. None of them made itself, and none of them creates the outcome I am hoping for.",
+            "bn": "যে অংশ এখানে শেষ হচ্ছে, সেখানে আগেই এসেছে মানুষের ব্যবহারের জন্য আল্লাহর রাখা নানা উপায়ের কথা: ১৬:১৪ আয়াতে সমুদ্র আর তার জাহাজ, ১৬:১৫ ও ১৬:১৬ আয়াতে পথ আর দিকচিহ্ন, আর পথ চেনার জন্য তারকা। এগুলো ব্যবহার করা এই আয়াতের বিষয় নয়। বিষয় হলো আল্লাহকে বাদ দিয়ে অন্য কিছুকে ডাকা। আর এর পরীক্ষাটা কারও দিকে আঙুল না তুলেই সাধারণ একটা দিনে নিয়ে যাওয়া যায়। বেতন, পৃষ্ঠপোষক, ডাক্তার, পরিকল্পনা: সবই বাস্তব, আর সবই বানানো। কেউ নিজেকে নিজে বানায়নি, আর আমি যে ফলের আশা করছি, তা কেউই সৃষ্টি করে না।"
+          },
+          {
+            "en": "So the order inside the heart matters. The call goes first to the One who creates, and then the hand reaches for the means He made, with thanks travelling back the same way. The narration in at-Tirmidhi names supplication as the worship itself, and the verse the Prophet ﷺ recited with it, 40:60, carries a promise: invoke Me, I shall respond to you. Nothing on the created side of the line can make that promise, because nothing there can bring into being what it would be promising to give.",
+            "bn": "তাই অন্তরের ভেতরের ক্রমটা গুরুত্বপূর্ণ। ডাক আগে যায় তাঁর কাছে, যিনি সৃষ্টি করেন। তারপর হাত বাড়ায় তাঁরই বানানো উপায়ের দিকে, আর শোকর ফিরে যায় একই পথ ধরে। তিরমিযীর বর্ণনা দোয়াকেই ইবাদত বলে। আর তার সঙ্গে নবী ﷺ যে আয়াত তিলাওয়াত করেছিলেন, সেই ৪০:৬০ আয়াতে আছে প্রতিশ্রুতি: আমাকে ডাক, আমি সাড়া দেব। সৃষ্ট জগতের কেউ এই প্রতিশ্রুতি দিতে পারে না। কারণ যা দেওয়ার কথা দেবে, তা অস্তিত্বে আনার ক্ষমতাই তার নেই।"
+          },
+          {
+            "en": "As-Sa'di set this verse against the verse before it: Allah knows what you conceal and what you declare. That pairing is a comfort as well as an argument. The need I never put into words is already known to Him whom I am calling, while whatever else I might turn to has to be told, and even then can create nothing of what I ask. When something goes wrong this week, the verse asks only that I notice which name I reach for first, and that I let it be His.",
+            "bn": "সা'দী এই আয়াতকে দাঁড় করিয়েছিলেন আগের আয়াতের বিপরীতে: তোমরা যা গোপন কর আর যা প্রকাশ কর, আল্লাহ তা জানেন। এই জোড় শুধু যুক্তি নয়, সান্ত্বনাও। যে প্রয়োজনের কথা আমি কখনো মুখে আনিনি, যাঁকে ডাকছি তিনি তা আগেই জানেন। অথচ অন্য যার দিকেই ফিরি, তাকে খুলে বলতে হয়। বলার পরও আমার চাওয়ার কিছুই সে সৃষ্টি করতে পারে না। এ সপ্তাহে কিছু খারাপ হলে আয়াতটি শুধু এটুকু চায়: আমি যেন খেয়াল করি, প্রথমে কোন নামের দিকে হাত বাড়াই। আর সেই নাম যেন হয় তাঁর।"
+          }
+        ]
+      }
+    ]
+  },
   "16:22": {
     "sections": [
       {
