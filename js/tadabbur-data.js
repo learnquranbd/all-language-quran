@@ -47353,6 +47353,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stop setting terms for Allah before you will believe or obey; His Messenger claimed no power of his own, and every sign is Allah's alone to give or withhold.",
     "lessonBn": "ঈমান আনা বা আনুগত্য করার আগে আল্লাহর উপর শর্ত চাপানো বন্ধ করুন। তাঁর রসূল নিজের কোনো ক্ষমতার দাবি করেননি, আর কোনো নিদর্শন দেওয়া বা না দেওয়া একমাত্র আল্লাহর হাতে।"
+  },
+  "18:11": {
+    "reflectionEn": "They asked for mercy and for right guidance in their affair. The very next word is fa, so: so We struck upon their ears in the cave for years counted out. The answer was not an army, a sign in the street or a debate won. It was sleep. Their hearing was closed so that nothing could wake them, and the years passed over them unnoticed by them and counted by Him. They had done only what they could: taken one step and asked. Sometimes what I need most from Allah is not to see everything at once, but to be kept from hearing what would shake me until He has set my affair in order. Can I accept a quiet answer to an urgent prayer?",
+    "reflectionBn": "তারা চেয়েছিল রহমত, চেয়েছিল নিজেদের ব্যাপারে সঠিক পথ। ঠিক পরের শব্দটি 'ফা', মানে অতঃপর। অতঃপর আমি গুহায় তাদের কানের উপর আবরণ ফেলে দিলাম, গোনা কয়েক বছরের জন্য। জবাবটা কোনো সেনাদল ছিল না, রাস্তায় ঘটা কোনো নিদর্শনও না, তর্কে জেতাও না। জবাব ছিল ঘুম। তাদের শোনার পথ বন্ধ হলো, কোনো শব্দ আর তাদের জাগাতে পারল না। বছরের পর বছর কেটে গেল। তারা টেরও পায়নি, অথচ তিনি প্রতিটি বছর গুনে রেখেছেন। তারা শুধু সাধ্যের কাজটুকু করেছিল: এক কদম এগিয়েছিল আর দোয়া করেছিল। আমারও হয়তো আল্লাহর কাছে সবচেয়ে বেশি দরকার সবকিছু একসঙ্গে দেখে ফেলা নয়। দরকার এমন কথা না শোনা, যা মনকে নাড়িয়ে দেয়, যতক্ষণ না তিনি আমার ব্যাপারটা গুছিয়ে দেন। ব্যাকুল দোয়ার নীরব জবাব কি আমি মেনে নিতে পারি?",
+    "pointsEn": [
+      "When I ask Allah for help, do I leave room for an answer that looks like stillness rather than action?",
+      "What noise around me keeps my heart unsettled, and what would it take to shut some of it out for a while?",
+      "Are my nights the rest of someone who will rise for what matters, or a sleep that simply swallows the morning?",
+      "Do I chase the details the Qur'an left out, such as places and dates, more eagerly than the lesson it chose to tell?",
+      "Have I taken the step I can take, as they took theirs to the cave, before asking Allah to see to the rest?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছে সাহায্য চাইলে আমি কি এমন জবাবের জন্যও জায়গা রাখি, যা দেখতে কাজের মতো নয়, বরং স্থিরতার মতো?",
+      "আমার চারপাশের কোন কোলাহল মনকে অস্থির করে রাখে? কিছুদিনের জন্য তার খানিকটা বন্ধ করতে আমার কী লাগবে?",
+      "আমার রাতগুলো কি এমন মানুষের বিশ্রাম, যে জরুরি কাজের জন্য জেগে উঠবে? নাকি এমন ঘুম, যা সকালটাকেই গিলে খায়?",
+      "কুরআন যে খুঁটিনাটি বাদ রেখেছে, যেমন জায়গা আর সন-তারিখ, সেগুলোর পেছনে কি আমি তার বেছে নেওয়া শিক্ষার চেয়ে বেশি আগ্রহে ছুটি?",
+      "তারা যেমন গুহার দিকে নিজেদের কদমটা ফেলেছিল, আমি কি সাধ্যের কদমটা ফেলেছি, তারপর বাকিটা আল্লাহর হাতে ছেড়েছি?"
+    ],
+    "lessonEn": "When you have done what you can and asked Allah for mercy, trust that His answer may come as rest and shelter rather than the outcome you pictured.",
+    "lessonBn": "সাধ্যমতো চেষ্টা করে আল্লাহর কাছে রহমত চাওয়ার পর ভরসা রাখুন, তাঁর জবাব হয়তো আসবে বিশ্রাম আর আশ্রয় হয়ে, আপনার কল্পনার ফল হয়ে নয়।"
   }
 };
 

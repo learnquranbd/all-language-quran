@@ -595,6 +595,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words of Answer",
+          "bn": "সাত শব্দের জবাব"
+        },
+        "p": [
+          {
+            "en": "Fa-darabna 'ala adhanihim fi l-kahfi sinina 'adada: so We struck upon their ears in the cave for a number of years. The verse is seven Arabic words, and it opens with fa, the particle of sequence. The youths' prayer for mercy and right guidance stands in 18:10; this verse reports what came after it, in Allah's own voice and in the plural of majesty. No act of theirs is narrated between the prayer and the sleep.",
+            "bn": "ফাদারাবনা 'আলা আযানিহিম ফিল কাহফি সিনীনা 'আদাদা: অতঃপর আমি গুহায় তাদের কানের উপর আঘাত করলাম, গোনা কয়েক বছর। আরবিতে আয়াতটি মাত্র সাতটি শব্দের। শুরু হয়েছে 'ফা' দিয়ে, যা একটার পর আরেকটা ঘটার কথা বোঝায়। রহমত আর সঠিক পথের জন্য যুবকদের দোয়া আছে ১৮:১০ আয়াতে। এ আয়াত জানায় তার পরে কী হলো। বলছেন আল্লাহ নিজে, মর্যাদার বহুবচনে। দোয়া আর ঘুমের মাঝখানে যুবকদের নিজেদের কোনো কাজের কথা বলা হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir's abridged commentary reads 18:9 to 18:12 as one unit: Allah first tells the story of the people of the cave in brief and general terms, and then explains it in more detail. Ma'arif al-Qur'an closes its long note on 18:11 and 18:12 the same way, saying that up to this point the Qur'an had mentioned the story in brief, and the details follow. In that outline this verse is the whole sleep told in one line, and 18:12 is the waking.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত তাফসীর ১৮:৯ থেকে ১৮:১২ পর্যন্ত আয়াতগুলোকে এক সঙ্গে পড়ে। তাঁর ভাষায়, আল্লাহ আগে গুহাবাসীদের কাহিনি সংক্ষেপে মোটা দাগে বলেছেন, তারপর বিস্তারিত ব্যাখ্যা করেছেন। মাআরিফুল কুরআনও ১৮:১১ ও ১৮:১২ আয়াতের দীর্ঘ আলোচনা একইভাবে শেষ করে: এ পর্যন্ত কুরআন কাহিনিটি সংক্ষেপে বলেছে, বিস্তারিত আসছে পরে। এই কাঠামোয় পুরো ঘুমটাই এ আয়াতের এক লাইনে বলা হয়ে গেছে। আর জেগে ওঠার কথা ১৮:১২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sleep Cast Over Them",
+          "bn": "তাদের উপর নামানো ঘুম"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators read the phrase simply as sleep. At-Tabari glosses it: We struck upon their ears with sleep in the cave, that is, We cast sleep upon them. He explains the verb by an ordinary turn of speech, as when one man says to another, Allah has struck you with palsy, meaning Allah has afflicted him with it and sent it upon him. Struck, on this reading, is not a blow. It is something sent down upon a person and laid over him.",
+            "bn": "বেশির ভাগ তাফসীরকার বাক্যটিকে সোজাসুজি ঘুম অর্থে পড়েন। তাবারীর ব্যাখ্যা: আমি গুহায় ঘুম দিয়ে তাদের কানের উপর আঘাত করলাম, মানে তাদের উপর ঘুম ঢেলে দিলাম। ক্রিয়াটি বোঝাতে তিনি লোকমুখের একটা কথা আনেন। কেউ কাউকে বলে, আল্লাহ তোমাকে পক্ষাঘাত দিয়ে আঘাত করেছেন। অর্থাৎ আল্লাহ তাকে এতে আক্রান্ত করেছেন, তার উপর এটা পাঠিয়েছেন। এই পাঠে 'আঘাত' মানে মার নয়। মানে উপর থেকে কিছু পাঠিয়ে কারও উপর বিছিয়ে দেওয়া।"
+          },
+          {
+            "en": "The others say much the same in fewer words. Ibn Kathir writes that Allah cast sleep upon them when they entered the cave, and they slept for many years. The Muyassar adds one adjective: We cast deep sleep upon them, and they remained in the cave many years. As-Sa'di says only, We made them sleep, and al-Baghawi joins both phrasings as his first explanation: We made them sleep and cast sleep upon them. On this first reading five commentaries agree.",
+            "bn": "অন্যরাও প্রায় একই কথা বলেন, আরও কম শব্দে। ইবন কাসীর লেখেন, তারা গুহায় ঢোকার সময় আল্লাহ তাদের উপর ঘুম ঢেলে দিলেন, আর তারা বহু বছর ঘুমিয়ে থাকল। মুয়াসসার একটি বিশেষণ যোগ করে: আমি তাদের উপর গভীর ঘুম ঢেলে দিলাম, ফলে তারা বহু বছর গুহায় রইল। সা'দী শুধু বলেন, আমি তাদের ঘুম পাড়িয়ে দিলাম। বাগাভী তাঁর প্রথম ব্যাখ্যায় দুটো কথাই এক করেন: আমি তাদের ঘুম পাড়ালাম, তাদের উপর ঘুম ঢেলে দিলাম। এই প্রথম পাঠে পাঁচটি তাফসীর একমত।"
+          },
+          {
+            "en": "Ibn Kathir's wording carries a detail worth noticing: the sleep came when they entered the cave. The verse itself places it fi l-kahf, in the cave, the same cave named in 18:10. None of these glosses describes the youths lying down or choosing to rest. The sleep is described from Allah's side only, as something He did to them, and that is how the verse frames it as well, with its first word after fa: We struck.",
+            "bn": "ইবন কাসীরের কথায় একটা খুঁটিনাটি চোখে পড়ার মতো: ঘুম এসেছিল গুহায় ঢোকার সময়েই। আয়াত নিজেও ঘুমের জায়গা বলে 'ফিল কাহফ', গুহার ভেতরে, ১৮:১০ আয়াতে যে গুহার নাম এসেছে সেখানেই। এসব ব্যাখ্যার কোনোটিতেই যুবকদের শুয়ে পড়া বা বিশ্রাম নেওয়ার সিদ্ধান্তের কথা নেই। ঘুমের বর্ণনা কেবল আল্লাহর দিক থেকে, তিনি তাদের সঙ্গে যা করেছেন সেভাবে। আয়াতের গড়নও তাই। 'ফা'-র পরের প্রথম শব্দই হলো: আমি আঘাত করলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Sound Getting Through",
+          "bn": "কোনো আওয়াজ পৌঁছাল না"
+        },
+        "p": [
+          {
+            "en": "A second reading stays closer to the word ears. Al-Qurtubi reports az-Zajjaj: We prevented them from hearing, because a sleeper who hears wakes up. He reports Ibn 'Abbas: We struck upon their ears with sleep, that is, We blocked their ears so that sounds could not pass into them. Al-Baghawi gives the same view under it was said: We stopped sounds from reaching their hearing, for a sleeper who hears a sound wakes. On this reading the striking is a seal over the ears, and the sleep lasts because nothing reaches them.",
+            "bn": "দ্বিতীয় পাঠটি 'কান' শব্দের আরও কাছাকাছি থাকে। কুরতুবী যাজ্জাজের কথা আনেন: আমি তাদের শোনা থেকে আটকে দিলাম, কারণ ঘুমন্ত মানুষ কিছু শুনলে জেগে যায়। ইবন আব্বাস (রাঃ)-এর কথাও আনেন: আমি ঘুম দিয়ে তাদের কানের উপর আঘাত করলাম, মানে তাদের কান বন্ধ করে দিলাম, যাতে কোনো আওয়াজ ভেতরে ঢুকতে না পারে। বাগাভী 'বলা হয়' বলে একই মত আনেন: আমি তাদের শ্রবণে আওয়াজ পৌঁছানো বন্ধ করলাম, কারণ ঘুমন্ত মানুষ আওয়াজ শুনলে জেগে ওঠে। এই পাঠে আঘাত মানে কানের উপর সিলমোহর। কিছুই পৌঁছায় না বলেই ঘুম টিকে থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi records a third reading, also under it was said: We answered their prayer, turned the harm of their people away from them, and put them to sleep. That reading hears the whole verse as the reply to 18:10. He then sets the three side by side and gives his judgement briefly: the meaning, all of it, is close. He does not choose between them, and neither does this article. Sleep sent down, hearing sealed and a prayer answered can all be true of the same event.",
+            "bn": "কুরতুবী তৃতীয় একটি পাঠও আনেন, সেটাও 'বলা হয়' বলে: আমি তাদের দোয়া কবুল করলাম, তাদের জাতির অনিষ্ট তাদের থেকে সরিয়ে দিলাম, আর তাদের ঘুম পাড়িয়ে দিলাম। এই পাঠ গোটা আয়াতকে ১৮:১০ আয়াতের দোয়ার জবাব হিসেবে শোনে। তারপর তিনি তিনটি মত পাশাপাশি রেখে ছোট্ট একটা রায় দেন: সব অর্থই কাছাকাছি। তিনি কোনোটিকে বেছে নেননি, এ লেখাও নেবে না। উপর থেকে নামানো ঘুম, বন্ধ করা শ্রবণ আর কবুল হওয়া দোয়া, তিনটিই একই ঘটনার সত্য হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Struck on the Hand",
+          "bn": "হাত আটকে দেওয়ার ভাষা"
+        },
+        "p": [
+          {
+            "en": "Why struck? Al-Qurtubi relays Qutrub, who hears the phrase as an idiom of the Arabs. They say the emir struck on the hand of his subjects, when he restrained them from corruption, and the master struck on the hand of his slave who had been permitted to trade, when he stopped him from dealing. To strike on something, in this usage, is to stop it from acting. Struck on their ears would then mean that their hearing was stopped, and the sleep and the seal meet in a single image.",
+            "bn": "'আঘাত' শব্দটাই কেন? কুরতুবী কুতরুবের ব্যাখ্যা আনেন। তাঁর মতে এটা আরবদের প্রচলিত বাগধারা। আমীর যখন প্রজাদের বিশৃঙ্খলা থেকে ঠেকিয়ে রাখেন, আরবরা বলে, আমীর প্রজাদের হাতের উপর আঘাত করেছেন। যে গোলামকে ব্যবসার অনুমতি দেওয়া ছিল, মালিক যখন তাকে লেনদেন থেকে থামিয়ে দেয়, তখনও বলে, মালিক তার হাতের উপর আঘাত করেছে। এই ব্যবহারে কোনো কিছুর উপর আঘাত মানে তাকে কাজ থেকে থামিয়ে দেওয়া। তাহলে কানের উপর আঘাত মানে শোনা থামিয়ে দেওয়া। এখানে ঘুম আর সিলমোহর, দুটো ছবি একই ছবিতে মিলে যায়।"
+          },
+          {
+            "en": "Qutrub supports it with a line by al-Aswad ibn Ya'fur, who, al-Qurtubi notes, was blind: among the calamities, may you have no father, is that the earth has been struck shut upon me with barriers (our translation). A blind poet speaks of the world closed to him with the same verb. Al-Qurtubi counts the phrase among the eloquent expressions of the Qur'an that the Arabs admitted they could not match. One concrete verb carries what an explanation would need a sentence to say.",
+            "bn": "কুতরুব এর পক্ষে আসওয়াদ ইবন ইয়া'ফুরের একটি পঙ্‌ক্তি আনেন। কুরতুবী জানান, এই কবি ছিলেন অন্ধ। পঙ্‌ক্তিটি এরকম: দুর্ঘটনাগুলোর মধ্যে, তোমার বাপ না থাকুক, এও এক যে, পৃথিবী আমার উপর বাধার দেয়াল দিয়ে আঘাত হেনে বন্ধ হয়ে গেছে (আমাদের অনুবাদ)। দৃষ্টিহীন কবি নিজের কাছে বন্ধ হয়ে যাওয়া দুনিয়ার কথা বলছেন সেই একই ক্রিয়া দিয়ে। কুরতুবী বাক্যটিকে কুরআনের সেই অলংকারপূর্ণ প্রকাশভঙ্গির মধ্যে গণ্য করেন, যার সমকক্ষ কিছু আনতে আরবরা নিজেদের অক্ষমতা স্বীকার করেছিল। একটি মাত্র মূর্ত ক্রিয়া সেই কথা বলে দেয়, যা ব্যাখ্যা করতে গোটা একটা বাক্য লাগত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Ears Are Named",
+          "bn": "কেন কানের কথা এল"
+        },
+        "p": [
+          {
+            "en": "Why name the ears at all? Al-Qurtubi answers from common experience. The ear, he says, is the organ from which the greatest spoiling of sleep comes; seldom is a sleeper's sleep broken except from the side of his ear, and sleep only becomes firm when hearing has stopped working. To keep sleepers asleep for years, the ear is the gate that has to be closed. What their eyes looked like through that sleep is the subject of 18:18, not of this verse.",
+            "bn": "কানের কথাই আলাদা করে কেন? কুরতুবী উত্তর দেন রোজকার অভিজ্ঞতা থেকে। তাঁর ভাষায়, কান সেই অঙ্গ, যেদিক থেকে ঘুম সবচেয়ে বেশি নষ্ট হয়। ঘুমন্ত মানুষের ঘুম কান ছাড়া অন্য দিক থেকে কমই ভাঙে। আর শোনা বন্ধ না হলে ঘুম গাঢ় হয় না। তাই কাউকে বছরের পর বছর ঘুম পাড়িয়ে রাখতে হলে কানের দরজাটাই বন্ধ করতে হয়। সেই ঘুমের মধ্যে তাদের চোখ দেখতে কেমন ছিল, তা ১৮:১৮ আয়াতের বিষয়, এ আয়াতের নয়।"
+          },
+          {
+            "en": "He then gives another place where the ear and sleep meet: the Prophet's saying, that is a man in whose ear Shaytan urinated, which he says the Sahih records, pointing to a man who sleeps long and does not stand at night. Sahih al-Bukhari 3270 gives it from 'Abdullah: It was mentioned before the Prophet (ﷺ) that there was a man who slept the night till morning (after sunrise). The Prophet (ﷺ) said, \"He is a man in whose ears (or ear) Satan had urinated.\"",
+            "bn": "তারপর তিনি আরেকটি জায়গা দেখান, যেখানে কান আর ঘুম একসঙ্গে এসেছে। নবী ﷺ-এর কথা: সে এমন লোক, যার কানে শয়তান প্রস্রাব করেছে। কুরতুবী বলেন, সহীহ গ্রন্থে এটি আছে, আর এতে ইঙ্গিত সেই লোকের দিকে, যে লম্বা ঘুম দেয়, রাতে নামাজে দাঁড়ায় না। সহীহ বুখারী ৩২৭০-এ আবদুল্লাহ (রাঃ) থেকে বর্ণনাটি এরকম: নবী ﷺ-এর সামনে এক লোকের কথা উঠল, যে সারা রাত ঘুমিয়ে সকাল করে ফেলেছে। তিনি বললেন: \"সে এমন লোক, যার দুই কানে, অথবা বললেন, যার কানে শয়তান প্রস্রাব করেছে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The report is in Sahih al-Bukhari, and Sahih Muslim 774 carries the same report from 'Abdullah. It is a general narration and is not attached to this verse; al-Qurtubi brings it only as a parallel use of the ear. No commentary fetched for 18:11 attaches a sound hadith to the verse itself. The parallel also marks a contrast. One sleep is blamed because it swallowed the time of prayer; the other was sent by Allah as shelter. What separates them is whose doing the sleep was.",
+            "bn": "বর্ণনাটি সহীহ বুখারীতে আছে, আর সহীহ মুসলিম ৭৭৪-এও আবদুল্লাহ (রাঃ) থেকে একই বর্ণনা এসেছে। এটি সাধারণ একটি হাদীস, এ আয়াতের সঙ্গে যুক্ত নয়। কুরতুবী এনেছেন কেবল কানের আরেকটি ব্যবহার দেখাতে। ১৮:১১ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তুলনাটা একটা পার্থক্যও ধরিয়ে দেয়। এক ঘুম নিন্দিত, কারণ তা নামাজের সময় গিলে খেয়েছে। অন্য ঘুম আল্লাহ পাঠিয়েছেন আশ্রয় হিসেবে। তফাতটা এখানে: ঘুমটা কার কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted, and So Many",
+          "bn": "গোনা বছর, অনেক বছর"
+        },
+        "p": [
+          {
+            "en": "Sinina 'adada: years, a number. At-Tabari reads 'adada as counted years, and parses it as an accusative governed by the verb darabna, We struck. Al-Qurtubi makes it an adjective of the years, meaning counted, and draws a sense from the choice: the purpose is to express a great many, because a small number does not need counting, since it is already known. He adds that al-'add is the verbal noun, while al-'adad is the name of the thing counted.",
+            "bn": "সিনীনা 'আদাদা: বছর, এক সংখ্যা। তাবারী 'আদাদা' পড়েন গোনা বছর অর্থে। ব্যাকরণে তাঁর মতে শব্দটি যবরযুক্ত হয়েছে 'দারাবনা', আমি আঘাত করলাম, ক্রিয়াটির কারণে। কুরতুবী একে বছরের বিশেষণ ধরেন, অর্থাৎ গোনা বছর। আর এই শব্দ বাছাই থেকে একটা অর্থও বের করেন: উদ্দেশ্য অনেক বোঝানো। কারণ অল্প জিনিস গুনতে হয় না, সেটা এমনিতেই জানা। তিনি আরও বলেন, 'আদ্দ' হলো ক্রিয়াবাচক বিশেষ্য, আর 'আদাদ' হলো যা গোনা হয় তার নাম।"
+          },
+          {
+            "en": "Others parse it differently. Al-Qurtubi relays Abu 'Ubayda, for whom 'adada is in the accusative as a verbal noun. Al-Baghawi gives two explanations without choosing: the number is mentioned for emphasis, or, as it was said, its mention points to many, since a few are not usually counted. Ibn Kathir and the Muyassar simply write many years. The grammarians differ on how the word stands in the sentence, while several of the glosses land on the same sense: a long stretch, long enough to be counted.",
+            "bn": "অন্যরা ব্যাকরণ ভিন্নভাবে করেন। কুরতুবী আবু উবাইদার মত আনেন: তাঁর কাছে 'আদাদা' ক্রিয়াবাচক বিশেষ্য হিসেবে যবরযুক্ত। বাগাভী দুটো ব্যাখ্যা দেন, কোনোটি বেছে না নিয়ে। এক, সংখ্যার কথা এসেছে জোর দেওয়ার জন্য। দুই, 'বলা হয়', সংখ্যার উল্লেখ অনেক বোঝায়, কারণ সাধারণত অল্প জিনিস কেউ গোনে না। ইবন কাসীর আর মুয়াসসার সোজা লেখেন, বহু বছর। শব্দটি বাক্যে কীভাবে বসেছে, তা নিয়ে ব্যাকরণবিদদের মতভেদ আছে। তবে কয়েকটি ব্যাখ্যা একই অর্থে গিয়ে থামে: লম্বা এক সময়, যা গুনে রাখার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sleep That Sheltered",
+          "bn": "আশ্রয় হয়ে আসা ঘুম"
+        },
+        "p": [
+          {
+            "en": "How many years? As-Sa'di answers directly: 309 years. Al-Qurtubi reports that a group said Allah made the number of those years clear afterwards, when He said: and they remained in their cave 300 years and exceeded by nine. That is 18:25, which this article only points to. Here the verse says no more than that the years were counted, and leaves the figure for later in the surah.",
+            "bn": "কত বছর? সা'দী সরাসরি উত্তর দেন: ৩০৯ বছর। কুরতুবী জানান, একদল বলেছেন, আল্লাহ পরে এই বছরগুলোর সংখ্যা স্পষ্ট করে দিয়েছেন, যখন তিনি বললেন: আর তারা তাদের গুহায় ছিল ৩০০ বছর, আর তার সঙ্গে আরও ৯ বছর। সেটা ১৮:২৫ আয়াত, এ লেখা শুধু সেদিকে ইশারা করে রাখছে। এখানে আয়াত এটুকুই বলে যে বছরগুলো গোনা ছিল। আসল সংখ্যাটা রেখে দেয় সূরার পরের অংশের জন্য।"
+          },
+          {
+            "en": "As-Sa'di also asks what the sleep was for, and he names three things. In that sleep, he says, was protection for their hearts from agitation and fear, protection for them from their people, and a purpose: that it might be a clear sign. The first is inward, a calm for hearts that had reason to be afraid. The second is outward, a shelter from those they had withdrawn from. The third looks past the youths to everyone who would later hear their story.",
+            "bn": "ঘুমটা কেন, এ প্রশ্নও তুলেছেন সা'দী। তিনি তিনটি কথা বলেন। তাঁর মতে, সেই ঘুমে ছিল তাদের অন্তরের হেফাজত, অস্থিরতা আর ভয় থেকে। ছিল তাদের জাতির হাত থেকে তাদের হেফাজত। আর উদ্দেশ্য ছিল, যেন এটা এক স্পষ্ট নিদর্শন হয়। প্রথমটা ভেতরের: ভয় পাওয়ার কারণ ছিল যে অন্তরের, তার জন্য প্রশান্তি। দ্বিতীয়টা বাইরের: যাদের ছেড়ে এসেছিল, তাদের থেকে আড়াল। তৃতীয়টা যুবকদের ছাড়িয়ে যায়, পৌঁছায় তাদের সবার কাছে, যারা পরে এ কাহিনি শুনবে।"
+          },
+          {
+            "en": "His three reasons meet the third reading al-Qurtubi recorded, in which the striking is itself the answer to their prayer and the turning away of their people's harm. Whether the words mean sleep, a seal on the ears or an answered prayer, the commentators describe one mercy from different sides. Why they were raised again, and what the waking was meant to show, is the subject of 18:12, which comes straight after and is left to its place.",
+            "bn": "সা'দীর তিনটি কারণ গিয়ে মেলে কুরতুবীর আনা তৃতীয় পাঠের সঙ্গে। সেখানে আঘাতটাই ছিল তাদের দোয়ার জবাব, তাদের জাতির অনিষ্ট দূর করে দেওয়া। শব্দগুলোর মানে ঘুম হোক, কানের সিলমোহর হোক, বা কবুল হওয়া দোয়া, তাফসীরকারেরা একই রহমত দেখছেন ভিন্ন ভিন্ন দিক থেকে। তাদের আবার কেন জাগানো হলো, জাগরণ দিয়ে কী দেখানো উদ্দেশ্য ছিল, সেটা ঠিক পরের আয়াত ১৮:১২-এর বিষয়। সে কথা সেখানেই থাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cave Without an Address",
+          "bn": "ঠিকানাহীন এক গুহা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an fills its note on these verses with reports of where the cave was and when the youths lived, and then gives its own verdict on that material: the understanding of no verse of the Qur'an depends on it, the reports differ so much that no categorical decision is possible, and there is no need to fix an exact location. It quotes Ibn Kathir: Allah told us of the cave and wanted us to understand it and reflect on it, and did not tell us where on earth it lies, because there is no benefit for us in that and no religious purpose.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতগুলোর আলোচনা ভরিয়ে তোলে গুহাটা কোথায় ছিল আর যুবকেরা কোন যুগে ছিল, সেসব বর্ণনা দিয়ে। তারপর ওই সব তথ্য নিয়ে নিজের রায় দেয়। কুরআনের কোনো আয়াতের অর্থ এর উপর নির্ভর করে না। বর্ণনাগুলোর মধ্যে এত অমিল যে নিশ্চিত কোনো সিদ্ধান্তে পৌঁছানো সম্ভব নয়। আর সঠিক জায়গা ঠিক করার কোনো প্রয়োজনও নেই। এরপর ইবন কাসীরের কথা উদ্ধৃত করে: আল্লাহ আমাদের গুহার কথা জানিয়েছেন, চেয়েছেন আমরা তা বুঝি আর তা নিয়ে ভাবি। পৃথিবীর কোন দেশে গুহাটা, তা জানাননি, কারণ এতে আমাদের কোনো উপকার নেই, কোনো দ্বীনি উদ্দেশ্যও নেই।"
+          },
+          {
+            "en": "It also quotes Abu Hayyan: the narrators differ in their stories, and how the youths gathered and set out is described neither in an authentic hadith nor in the Qur'an. Ma'arif relays as well, from Ibn Kathir through Qatadah, a report in which Ibn 'Abbas speaks of bones seen in a cave in Byzantine lands; it is mentioned here and nothing is built on it. The verse itself says fi l-kahf, in the cave, and goes no further.",
+            "bn": "আবু হাইয়ানের কথাও উদ্ধৃত হয়েছে: বর্ণনাকারীরা তাদের কাহিনি নিয়ে নানা কথা বলেন। কিন্তু তারা কীভাবে একত্র হলো, কীভাবে বের হলো, তা কোনো সহীহ হাদীসেও নেই, কুরআনেও নেই। মাআরিফ ইবন কাসীর থেকে কাতাদার সূত্রে একটি বর্ণনাও আনে, যেখানে ইবন আব্বাস (রাঃ) রোমান এলাকার এক গুহায় দেখা হাড়গোড় নিয়ে কথা বলেন। এখানে বর্ণনাটির শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। আয়াত নিজে বলে 'ফিল কাহফ', গুহার ভেতরে, আর এর বেশি যায় না।"
+          },
+          {
+            "en": "That restraint is itself a lesson in reading. The verse gives what the reader needs: that Allah acted, what He did, where, and for how long in the one sense that matters, a long count. The youths are praised, and the verse keeps its attention on them and on their Lord. A believer who has done what he can and called on Allah may be answered with a stillness he did not plan, and the years of it, counted by Allah, are not lost.",
+            "bn": "এই সংযমটাই পড়ার একটা শিক্ষা। পাঠকের যা দরকার, আয়াত তা দিয়ে দেয়: আল্লাহ কাজটা করেছেন, কী করেছেন, কোথায় করেছেন, আর কতদিন, সেই একমাত্র অর্থে যা গুরুত্বপূর্ণ: লম্বা এক গোনা সময়। যুবকেরা প্রশংসিত, আয়াতের মনোযোগ তাদের উপর আর তাদের রবের উপর। যে মুমিন সাধ্যমতো চেষ্টা করে আল্লাহকে ডেকেছে, তার জবাব হয়তো আসবে এমন এক স্থিরতা হয়ে, যা সে পরিকল্পনা করেনি। আর আল্লাহর গুনে রাখা সেই বছরগুলো বৃথা যায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "18:13": {
     "sections": [
       {
