@@ -611,6 +611,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Favours After the Scales",
+          "bn": "পাল্লার পরে নিয়ামতের কথা"
+        },
+        "p": [
+          {
+            "en": "The verses just before this set up the scales of the Last Day: those whose scales are heavy are the successful, and those whose scales are light have lost themselves (7:8 and 7:9). Then the address turns. Wa-laqad makkannakum fi al-ard: and We have certainly established you on the earth. Ma'arif al-Qur'an describes the turn. After two verses warning of disgrace on the plain of Resurrection and the punishment that follows it, the third mentions the blessings of Allah and urges people to accept the truth and act on it.",
+            "bn": "ঠিক আগের আয়াতগুলোতে কিয়ামতের দাঁড়িপাল্লা বসানো হয়েছে। যাদের পাল্লা ভারী, তারাই সফল, আর যাদের পাল্লা হালকা, তারা নিজেদেরই হারিয়েছে (৭:৮ ও ৭:৯)। এরপর কথার মোড় ঘোরে। ওয়া লাকাদ মাক্কান্নাকুম ফিল আরদ: নিশ্চয়ই আমি তোমাদের যমীনে প্রতিষ্ঠিত করেছি। মাআরিফুল কুরআন এই মোড়টা ধরিয়ে দেয়। দুই আয়াতে হাশরের ময়দানের লাঞ্ছনা আর তার পরের শাস্তির কথা বলে সতর্ক করা হয়েছে। তৃতীয় আয়াতে আসে আল্লাহর নিয়ামতের কথা, যাতে মানুষ সত্য মেনে নেয় আর সে অনুযায়ী চলে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di open their comments with the same word: Allah speaks here mumtannan, recounting His favour to His servants. As-Sa'di names the two favours as the dwelling and the livelihood, al-maskan wa al-ma'isha. The verse is built in three parts: a favour of place, a favour of provision, and a closing clause that measures the human answer to both. Eleven Arabic words carry the whole of it, and the last three, qalilan ma tashkurun, turn a list of gifts into a complaint.",
+            "bn": "ইবন কাসীর আর সা'দী দুজনেই একই শব্দে আলোচনা শুরু করেন: আল্লাহ এখানে কথা বলছেন মুমতান্নান হয়ে, অর্থাৎ বান্দাদের সামনে নিজের অনুগ্রহের কথা তুলে ধরে। সা'দী দুটি অনুগ্রহের নাম দেন: বাসস্থান আর জীবিকা, আল-মাসকান ওয়াল মাঈশা। আয়াতের গড়ন তিন ভাগে। প্রথমে ঠাঁইয়ের নিয়ামত, তারপর রিজিকের নিয়ামত, শেষে ছোট্ট একটি বাক্য, যা দুটোর জবাবে মানুষের সাড়া মেপে দেখায়। পুরো কথাটা মাত্র ১১টি আরবি শব্দে। শেষ তিনটি, কালীলাম মা তাশকুরূন, দানের তালিকাকে অনুযোগে বদলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground Made Ready for You",
+          "bn": "আপনার জন্য প্রস্তুত মাটি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses makkannakum with watta'na lakum: We smoothed the ground for you, O people. He then gives three images for what that means. We made the earth a qarar for you, a settled place you rest in; a mihad you spread out like a cradle; and a firash you lay out like a bed. Al-Qurtubi keeps two of these, qarar and mihad, and adds that Allah prepared in it the means of living. The Muyassar keeps only the first: We made it a settled place for you.",
+            "bn": "তাবারী মাক্কান্নাকুম শব্দের ব্যাখ্যা দেন ওয়াত্তা'না লাকুম দিয়ে: হে মানুষ, আমি তোমাদের জন্য মাটি সমান করে বিছিয়ে দিয়েছি। এর মানে বোঝাতে তিনি তিনটি ছবি আনেন। যমীনকে করেছি কারার, এমন ঠাঁই যেখানে তোমরা স্থির হয়ে থাকো। করেছি মিহাদ, দোলনার মতো যা বিছিয়ে নাও। আর ফিরাশ, বিছানার মতো যা পেতে নাও। কুরতুবী এর দুটি রাখেন, কারার আর মিহাদ, আর যোগ করেন যে আল্লাহ সেখানে জীবনধারণের উপকরণ প্রস্তুত করে রেখেছেন। মুয়াসসার শুধু প্রথমটিতে থামে: যমীনকে তোমাদের জন্য স্থির ঠাঁই বানিয়েছি।"
+          },
+          {
+            "en": "Al-Baghawi gives a definition rather than an image: what is meant by tamkin is tamlik wa qudra, giving ownership and the power to act. As-Sa'di reads the word practically. Hayya'naha lakum: We made it ready for you, so that you are able to build on it, till it, and draw every kind of benefit from it. Ma'arif al-Qur'an stands close to al-Baghawi, saying that Allah has given human beings full ownership and control on the earth and opened thousands of avenues of comfort for them.",
+            "bn": "বাগাভী ছবি না দিয়ে সংজ্ঞা দেন: তামকীন মানে তামলীক ওয়া কুদরাহ, মালিকানা দেওয়া আর কাজে লাগানোর ক্ষমতা দেওয়া। সা'দী শব্দটাকে পড়েন হাতে-কলমে। হাইয়া'নাহা লাকুম: তোমাদের জন্য একে উপযোগী করে দিয়েছি, যাতে তোমরা এর ওপর ঘর তুলতে পারো, চাষ করতে পারো, নানাভাবে এর থেকে উপকার নিতে পারো। মাআরিফুল কুরআন বাগাভীর কাছাকাছি থাকে। তার ভাষায়, আল্লাহ মানুষকে যমীনের ওপর পূর্ণ মালিকানা আর কর্তৃত্ব দিয়েছেন, আর তাদের জন্য আরামের হাজারো পথ খুলে দিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir gathers the details. Allah made the earth a settled place, set firm mountains and rivers on it, gave people dwellings and houses in it, made its benefits lawful to them, and put the clouds to work to bring their provision out of it. These glosses sit together rather than compete: a bed to rest on, a field to work, a power to use. Each commentator turned the gift a little so the reader could see a different face of it.",
+            "bn": "ইবন কাসীর খুঁটিনাটি এক জায়গায় জড়ো করেন। আল্লাহ যমীনকে স্থির ঠাঁই বানিয়েছেন, তাতে মজবুত পাহাড় আর নদী রেখেছেন, মানুষকে সেখানে ঘরবাড়ি দিয়েছেন, এর উপকারিতা তাদের জন্য হালাল করেছেন, আর মেঘকে কাজে লাগিয়েছেন যাতে মাটি থেকে তাদের রিজিক বের হয়ে আসে। এসব ব্যাখ্যা একে অন্যের প্রতিদ্বন্দ্বী নয়, পাশাপাশি বসে। কোথাও বিশ্রামের বিছানা, কোথাও কাজের খেত, কোথাও ব্যবহারের ক্ষমতা। প্রত্যেক মুফাসসির দানটাকে একটু ঘুরিয়ে ধরেছেন, যাতে পাঠক তার আলাদা একটা দিক দেখতে পান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Life Runs On",
+          "bn": "জীবন যা দিয়ে চলে"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alna lakum fiha ma'ayish: and We made for you in it means of living. Ma'ayish is the plural of ma'isha. At-Tabari explains it as what you live by in the days of your life, of food and drink, a favour from Me to you and a kindness from Me towards you. The Muyassar says the same in fewer words. Al-Qurtubi gives the same sense, what one lives by of food and drink and whatever life is sustained by, and lists the verb's other forms: 'aysh, ma'ash, ma'ish and 'isha.",
+            "bn": "ওয়া জাআলনা লাকুম ফীহা মাআয়িশ: আর সেখানে তোমাদের জন্য রেখেছি জীবিকার উপকরণ। মাআয়িশ হলো মাঈশা শব্দের বহুবচন। তাবারীর ব্যাখ্যায় এর মানে, জীবনের দিনগুলোতে তোমরা যা দিয়ে বেঁচে থাকো, খাবার আর পানীয়, আমার পক্ষ থেকে তোমাদের ওপর অনুগ্রহ আর তোমাদের প্রতি দয়া। মুয়াসসার একই কথা বলে আরও কম শব্দে। কুরতুবীর ব্যাখ্যাও তাই: খাবার, পানীয় আর যা কিছু দিয়ে জীবন টিকে থাকে। সঙ্গে তিনি ক্রিয়াটির অন্য রূপগুলোও গুনিয়ে দেন: আইশ, মাআশ, মাঈশ আর ঈশাহ।"
+          },
+          {
+            "en": "Az-Zajjaj, as al-Qurtubi reports him, widens the word: al-ma'isha is that by which a person reaches a living. Al-Baghawi then names its contents: means you live by in the days of your life, from trades and earnings, foods and drinks. Ibn Kathir has earnings and means by which people trade and seek out every kind of means. As-Sa'di goes furthest: what comes out of trees and plants, the minerals of the earth, and every kind of craft and trade, adding that it was He who prepared them and put their causes to work.",
+            "bn": "কুরতুবী যাজ্জাজের যে কথা উদ্ধৃত করেন, তাতে শব্দটার পরিধি বাড়ে: মাঈশা হলো সেই জিনিস, যার মাধ্যমে মানুষ জীবনধারণ পর্যন্ত পৌঁছায়। বাগাভী এর ভেতরের জিনিসগুলোর নাম বলেন: ব্যবসা-বাণিজ্য, রোজগার, খাবার আর পানীয়, যা দিয়ে জীবনের দিনগুলো চলে। ইবন কাসীরের কাছে এ হলো উপার্জন আর এমন সব উপায়, যা দিয়ে মানুষ ব্যবসা করে আর নানা রকম উপায় খুঁজে বের করে। সবচেয়ে বিস্তারে যান সা'দী: গাছপালা থেকে যা বের হয়, মাটির খনিজ, আর সব রকমের কারিগরি ও বাণিজ্য। তিনি যোগ করেন, এসব তিনিই প্রস্তুত করেছেন আর এর কার্যকারণগুলো বশ করে দিয়েছেন।"
+          },
+          {
+            "en": "The list grows from the table to the workshop, yet one thing stays fixed. In every gloss the one who acts is Allah: We made. As-Sa'di's last clause says it outright, that He prepared these means and set their causes working. A trade learnt, a field planted, a seam of ore dug out: the labour is human, and the verse still files what it yields under His giving. That is the ground on which the complaint at the end stands.",
+            "bn": "তালিকাটা খাবারের থালা থেকে কারখানা পর্যন্ত বড় হয়, কিন্তু একটা জিনিস বদলায় না। প্রতিটি ব্যাখ্যায় কাজটা আল্লাহর: আমি করেছি। সা'দীর শেষ কথাটা তা খোলাখুলি বলে দেয়, উপকরণগুলো তিনিই প্রস্তুত করেছেন আর তাদের কার্যকারণ চালু করেছেন। শেখা পেশা, বোনা খেত, খুঁড়ে তোলা খনিজ, পরিশ্রমটা মানুষের। তবু তা থেকে যা আসে, আয়াত তাকে তাঁর দানের খাতাতেই রাখে। শেষের অনুযোগটা এই ভিতের ওপরই দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ma'ayish, With or Without Hamza",
+          "bn": "মাআয়িশ, হামযা সহ না ছাড়া"
+        },
+        "p": [
+          {
+            "en": "The reading of the word was itself discussed. At-Tabari reports that the general body of readers in the cities read ma'ayish without a hamza, while 'Abd ar-Rahman al-A'raj read ma'a'ish with a hamza. Ibn Kathir says that all read it without hamza except 'Abd ar-Rahman ibn Hurmuz al-A'raj. Al-Qurtubi also names al-A'raj, and adds that Kharija ibn Mus'ab related the hamzated form from Nafi'. At-Tabari calls the reading without hamza the correct reading, and Ibn Kathir says the same, adding that it is the reading of the majority.",
+            "bn": "শব্দটা কীভাবে পড়া হবে, তা নিয়েও আলোচনা হয়েছে। তাবারী জানান, বিভিন্ন নগরের কারীদের সাধারণ দল মাআয়িশ পড়েছেন হামযা ছাড়া, আর আবদুর রহমান আল-আ'রাজ পড়েছেন হামযা দিয়ে, মাআইশ। ইবন কাসীর বলেন, আবদুর রহমান ইবন হুরমুয আল-আ'রাজ ছাড়া সবাই এটি হামযা ছাড়াই পড়েছেন। কুরতুবীও আ'রাজের নাম নেন, আর যোগ করেন যে খারিজা ইবন মুসআব নাফে' থেকে হামযাযুক্ত রূপটি বর্ণনা করেছেন। তাবারী হামযা ছাড়া পড়াকেই সঠিক বলেন। ইবন কাসীরও তাই বলেন, সঙ্গে জানান যে অধিকাংশের পড়াও এটাই।"
+          },
+          {
+            "en": "Their reason is one of word-shape. In ma'isha the ya belongs to the root, from 'asha, ya'ishu, to live, so the plural keeps it as a ya; in madina and sahifa the ya is an extra letter, which is why their plurals mada'in and saha'if take a hamza. An-Nahhas, as al-Qurtubi reports him, calls the hamza here a solecism that is not allowed. Al-Akhfash had allowed the parallel form masa'ib, and az-Zajjaj answered that this was an error. At-Tabari closes with a principle: the Book of Allah is best read in the most eloquent and best-known form of the language.",
+            "bn": "তাঁদের যুক্তি শব্দের গঠন নিয়ে। মাঈশা শব্দের ইয়া মূল ধাতুরই অংশ, আশা-ইয়াঈশু অর্থাৎ বেঁচে থাকা থেকে, তাই বহুবচনেও তা ইয়া হয়েই থাকে। মাদীনা আর সাহীফা শব্দে ইয়া বাড়তি অক্ষর, সে কারণে তাদের বহুবচন মাদাইন আর সাহাইফ-এ হামযা আসে। কুরতুবী নাহহাসের কথা উদ্ধৃত করেন, তাঁর মতে এখানে হামযা দেওয়া ভাষার ভুল, যা জায়েয নয়। আখফাশ এর সমতুল্য রূপ মাসাইবকে বৈধ বলেছিলেন, আর যাজ্জাজ জবাবে বলেছেন, এটা ভুল। তাবারী একটা নীতি দিয়ে কথা শেষ করেন: আল্লাহর কিতাব পড়া উচিত ভাষার সবচেয়ে বিশুদ্ধ আর সবচেয়ে পরিচিত রূপে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks Measured and Found Small",
+          "bn": "মেপে দেখা গেল, শোকর অল্প"
+        },
+        "p": [
+          {
+            "en": "Qalilan ma tashkurun: little are you grateful. The Muyassar puts it plainly: with all of that, your thanks for the favours of Allah is little. Al-Baghawi names what the thanks was owed for: for what I have done for you. As-Sa'di names to whom it was owed: Allah, who favoured you with every kind of blessing and turned harms away from you. Ibn Kathir reads the clause as a description of the many: most of them, with all of this, give little thanks for it.",
+            "bn": "কালীলাম মা তাশকুরূন: তোমরা খুব কমই কৃতজ্ঞ হও। মুয়াসসার সোজা কথায় বলে: এত কিছুর পরও আল্লাহর নিয়ামতের জন্য তোমাদের শোকর সামান্য। বাগাভী বলেন শোকরটা কিসের জন্য প্রাপ্য ছিল: আমি তোমাদের জন্য যা করেছি, তার জন্য। সা'দী বলেন শোকরটা কার প্রাপ্য: সেই আল্লাহর, যিনি তোমাদের নানা রকম নিয়ামত দিয়েছেন আর বিপদ-আপদ তোমাদের থেকে সরিয়ে রেখেছেন। ইবন কাসীর বাক্যটিকে পড়েন বেশির ভাগ মানুষের বর্ণনা হিসেবে: এত কিছুর পরও তাদের অধিকাংশ এর জন্য খুব কমই শোকর করে।"
+          },
+          {
+            "en": "At-Tabari gives the sharpest reading. Your thanks for these favours I bestowed on you is little, he paraphrases, because you worship other than Me and take a god besides Me. In his reading the thin thanks is not forgetfulness alone. It has a cause: the gift is received from One while the worship goes elsewhere. He and the Muyassar both gloss the address as ayyuha al-nas, O people, so the complaint is spoken to humankind at large and not to one community.",
+            "bn": "সবচেয়ে তীক্ষ্ণ ব্যাখ্যা তাবারীর। তাঁর ভাষ্যে কথাটা এমন: আমি তোমাদের যেসব নিয়ামত দিয়েছি, তার জন্য তোমাদের শোকর সামান্য, কারণ তোমরা আমাকে ছেড়ে অন্যের ইবাদত করো আর আমাকে বাদ দিয়ে অন্যকে ইলাহ বানাও। তাঁর পাঠে শোকরের এই কমতি নিছক ভুলে যাওয়া নয়। এর একটা কারণ আছে: দান আসে একজনের কাছ থেকে, আর ইবাদত যায় অন্য দিকে। তাবারী আর মুয়াসসার দুজনেই সম্বোধনটা ব্যাখ্যা করেন আইয়ুহান নাস, হে মানুষ বলে। অর্থাৎ অনুযোগটা গোটা মানবজাতির প্রতি, কোনো এক সম্প্রদায়ের প্রতি নয়।"
+          },
+          {
+            "en": "Ibn Kathir sets the clause beside another verse: and if you should count the favour of Allah, you could not number it; indeed, man is most unjust and most ungrateful (14:34). He cites it and moves on. Ma'arif al-Qur'an explains the tone. Allah has placed in the earth all that human beings need, which calls for thanks at all times and in every condition; but people are prone to heedlessness, soon forget the favours of their Creator and return to the world of things. So the verse ends, it says, in a mode of complaint.",
+            "bn": "ইবন কাসীর বাক্যটির পাশে আরেকটি আয়াত রাখেন: তোমরা যদি আল্লাহর নিয়ামত গুনতে চাও, গুনে শেষ করতে পারবে না; মানুষ নিশ্চয়ই বড় জালিম, বড় অকৃতজ্ঞ (১৪:৩৪)। আয়াতটি উল্লেখ করেই তিনি এগিয়ে যান। সুরটা কেমন, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। মানুষের যা দরকার, আল্লাহ সবই যমীনে রেখে দিয়েছেন, তাই সব সময় আর সব অবস্থায় তাঁর শোকর করা উচিত। কিন্তু মানুষ সহজেই গাফিল হয়, স্রষ্টার নিয়ামত ভুলে গিয়ে আবার জিনিসপত্রের দুনিয়ায় ফিরে যায়। তাই, মাআরিফের ভাষায়, আয়াতের শেষটা এসেছে অনুযোগের সুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Mould in Al-A'raf",
+          "bn": "আরাফে একই ছাঁচ"
+        },
+        "p": [
+          {
+            "en": "The closing clause has a twin seven verses earlier. In 7:3 the command is to follow what has been sent down to you from your Lord and not to follow other patrons besides Him, and that verse ends qalilan ma tadhakkarun, little do you take heed. The two endings share one shape in the Arabic: qalilan, then ma, then a verb addressed to all of you. One measures how little the warning is heeded, the other how little the favour is thanked.",
+            "bn": "শেষ বাক্যটির একটি জোড়া আছে ঠিক সাতটি আয়াত আগে। ৭:৩ আয়াতের আদেশ: তোমাদের রবের কাছ থেকে যা নাযিল হয়েছে তা মেনে চলো, তাঁকে ছেড়ে অন্য অভিভাবকদের অনুসরণ কোরো না। আর আয়াতটি শেষ হয় কালীলাম মা তাযাক্কারূন দিয়ে, তোমরা খুব কমই উপদেশ নাও। আরবিতে দুটি সমাপ্তির গড়ন এক: প্রথমে কালীলান, তারপর মা, তারপর সবাইকে সম্বোধন করা একটি ক্রিয়া। একটি মাপে সতর্কবাণী কত কম মানা হয়, অন্যটি মাপে নিয়ামতের শোকর কত কম করা হয়।"
+          },
+          {
+            "en": "A third measure of gratitude comes a few verses later, from the other side. In 7:17 Iblis, granted his respite, vows to come at people from in front and behind, from their right and their left, and ends: and You will not find most of them grateful. Here the measure is stated in Allah's words as a complaint; there the enemy states it as his aim. The account that begins in 7:11, with the creation of Adam (AS), is where the two meet. None of the commentaries consulted here attaches a hadith to this verse.",
+            "bn": "কৃতজ্ঞতার তৃতীয় একটি মাপ আসে কয়েক আয়াত পরে, উল্টো দিক থেকে। ৭:১৭ আয়াতে অবকাশ পাওয়ার পর ইবলিস কসম করে বলে, সে মানুষের কাছে আসবে সামনে থেকে, পেছন থেকে, ডান দিক থেকে, বাম দিক থেকে। তারপর বলে: আর আপনি তাদের অধিকাংশকে কৃতজ্ঞ পাবেন না। এখানে মাপটা আল্লাহর কথায়, অনুযোগ হিসেবে। সেখানে শত্রু একই মাপকে নিজের লক্ষ্য বানায়। দুটি কথা মিলেছে ৭:১১ থেকে শুরু হওয়া আদম (আঃ)-এর সৃষ্টির বিবরণে। এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Storehouse and Its Use",
+          "bn": "ভাণ্ডার আর তার ব্যবহার"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an offers an image for the two favours together. It is as if the Master of the universe has made the whole earth and all it holds a giant warehouse of human needs and comforts, with a full inventory inside. What is left for people is to learn to go in, take out what they need and use it. Science and technology, it says, are in essence no more than trained ways of drawing out what the Creator stored there, and using it soundly and to benefit.",
+            "bn": "মাআরিফুল কুরআন দুটি নিয়ামতকে একসঙ্গে বোঝাতে একটি ছবি আঁকে। যেন বিশ্বজগতের মালিক গোটা যমীন আর তার ভেতরের সবকিছুকে মানুষের প্রয়োজন আর আরামের এক বিশাল গুদাম বানিয়ে দিয়েছেন, ভেতরে সব জিনিসের পূর্ণ তালিকা সাজানো। মানুষের কাজ শুধু ভেতরে ঢুকতে শেখা, দরকারি জিনিস বের করে আনা আর তা কাজে লাগানো। তার মতে বিজ্ঞান আর প্রযুক্তি আসলে এর বেশি কিছু নয়: স্রষ্টা যা সেখানে জমা রেখেছেন, তা ঠিকভাবে বের করে এনে সুষ্ঠু ও উপকারী কাজে লাগানোর প্রশিক্ষিত কৌশল।"
+          },
+          {
+            "en": "The same commentary marks two ways of missing the benefit. One who lacks the sense and the manners to take things out, or does not understand how to use what he has taken, stays deprived of their benefit; an intelligent person draws on both. The image is about use and loss, and it leads straight back to the verse's last clause. A storehouse that is entered every day, by people who never ask who filled it, is the picture of thanks that is little.",
+            "bn": "একই তাফসীর উপকার হারানোর দুটি পথের কথা বলে। যার বুদ্ধি আর আদব কোনোটাই নেই যে গুদাম থেকে জিনিস বের করবে, কিংবা যা বের করেছে তা কীভাবে কাজে লাগাতে হয় বোঝে না, সে এর উপকার থেকে বঞ্চিত থাকে। বুদ্ধিমান মানুষ দুটো থেকেই উপকার নেয়। ছবিটা ব্যবহার আর বঞ্চনার, আর তা সোজা ফিরিয়ে আনে আয়াতের শেষ বাক্যে। যে গুদামে রোজ লোকে ঢোকে অথচ কেউ জিজ্ঞেস করে না কে এটা ভরে রেখেছে, অল্প শোকরের চেহারা ঠিক এমনই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Ground Beneath You",
+          "bn": "পায়ের নিচের নিয়ামত চেনা"
+        },
+        "p": [
+          {
+            "en": "The verse works on things too ordinary to notice. Ground that holds still, a house that stands, a meal, a wage: they arrive so regularly that they stop feeling like gifts. The commentators' glosses make a useful list for a reader who wants to answer the complaint. At-Tabari's resting place and cradle, as-Sa'di's building and tilling, al-Baghawi's trades and earnings, Ibn Kathir's clouds put to work: each names something a person used today without asking where it came from.",
+            "bn": "আয়াতটি কাজ করে এমন সব জিনিস নিয়ে, যা এত সাধারণ যে চোখেই পড়ে না। স্থির মাটি, দাঁড়িয়ে থাকা ঘর, এক বেলার খাবার, মাসের বেতন। এগুলো এত নিয়মিত আসে যে আর দানের মতো মনে হয় না। যে পাঠক অনুযোগটার জবাব দিতে চান, তাঁর জন্য তাফসীরকারদের ব্যাখ্যাগুলো কাজের একটা তালিকা। তাবারীর স্থির ঠাঁই আর দোলনা, সা'দীর ঘর তোলা আর চাষ, বাগাভীর ব্যবসা আর রোজগার, ইবন কাসীরের কাজে লাগানো মেঘ। প্রত্যেকটা এমন কিছুর নাম, যা মানুষ আজই ব্যবহার করেছে, কোথা থেকে এল তা একবারও না ভেবে।"
+          },
+          {
+            "en": "At-Tabari's reading gives the thanks a direction as well as a size. Thanks is little, in his gloss, when the gift is taken from One and the worship given to another. That puts the first step of gratitude in the heart and on the tongue: knowing who provided, and saying so to Him. As-Sa'di widens the account further, since he counts among the favours the harms that were turned away, and those are by their nature things a person never sees arrive.",
+            "bn": "তাবারীর ব্যাখ্যা শোকরকে শুধু মাপ দেয় না, দিকও দেয়। তাঁর ভাষ্যে শোকর তখনই অল্প, যখন দান নেওয়া হয় একজনের কাছ থেকে আর ইবাদত দেওয়া হয় আরেকজনকে। তাহলে কৃতজ্ঞতার প্রথম ধাপ অন্তরে আর মুখে: কে দিলেন তা জানা, আর তাঁকেই তা বলা। সা'দী হিসাবটা আরও বড় করেন। তিনি নিয়ামতের মধ্যে গোনেন সেই বিপদগুলোকেও, যা সরিয়ে রাখা হয়েছে। আর সেগুলো এমন জিনিস, যা আসতে মানুষ কখনো দেখেই না।"
+          },
+          {
+            "en": "None of this asks a reader to stop working, trading or building; the verse names those very things as gifts. It asks that whoever sleeps on the earth, eats from it and earns on it should not be among the many whose thanks is small. The scales of 7:8 and 7:9 stand just above this verse. The favours are recounted after them, while there is still time to make the thanks a little larger.",
+            "bn": "এর কোনো কিছুই পাঠককে কাজ, ব্যবসা বা নির্মাণ ছেড়ে দিতে বলে না। আয়াত তো ঠিক এগুলোকেই দান বলে গুনেছে। চাওয়া শুধু এটুকু: যে মাটিতে ঘুমায়, মাটি থেকে খায়, মাটির ওপর রোজগার করে, সে যেন সেই অনেকের দলে না পড়ে, যাদের শোকর সামান্য। ৭:৮ ও ৭:৯ আয়াতের দাঁড়িপাল্লা এই আয়াতের ঠিক ওপরেই। নিয়ামতের কথা এসেছে তার পরে, যখন শোকর একটু বাড়ানোর সময় এখনো হাতে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "7:11": {
     "sections": [
       {

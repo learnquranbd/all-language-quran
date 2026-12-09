@@ -43579,6 +43579,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Time granted is not approval: even Iblis was given his respite, so spend the days you are lent on returning to Allah before the fixed end arrives.",
     "lessonBn": "সময় পাওয়া মানেই সন্তুষ্টি নয়। ইবলিসও অবকাশ পেয়েছিল। তাই যে দিনগুলো ধার পেয়েছেন, নির্দিষ্ট শেষটা আসার আগেই সেগুলো আল্লাহর দিকে ফেরায় খরচ করুন।"
+  },
+  "7:10": {
+    "reflectionEn": "Two verses earlier, scales were set up for a Day still to come. This verse turns from that Day to the ground under your feet. We established you on the earth, Allah says, and made for you in it the means of living. Firm ground to build on and sleep on, food and drink, trades and earnings: all of it was in place before anyone asked. Then one short sentence follows, more complaint than threat: little are you grateful. It does not say that no one is grateful. It says the thanks is small next to what was given. Where in my day am I standing on a gift I have never once named?",
+    "reflectionBn": "দুই আয়াত আগে এমন এক দিনের দাঁড়িপাল্লার কথা এসেছে, যে দিন এখনো আসেনি। এ আয়াত সেই দিন থেকে চোখ ফিরিয়ে আনে আপনার পায়ের নিচের মাটিতে। আল্লাহ বলছেন, আমি তোমাদের যমীনে ঠাঁই দিয়েছি, আর সেখানে তোমাদের জন্য জীবিকার উপকরণ রেখেছি। ঘর তোলার আর শোয়ার মতো শক্ত মাটি, খাবার আর পানীয়, ব্যবসা আর রোজগারের পথ, কেউ চাওয়ার আগেই সব সাজানো ছিল। তারপর ছোট্ট একটি বাক্য, যাতে হুমকির চেয়ে অনুযোগই বেশি: তোমরা খুব কমই কৃতজ্ঞ হও। বলা হয়নি যে কেউই কৃতজ্ঞ নয়। বলা হয়েছে, যা দেওয়া হয়েছে তার তুলনায় শোকর সামান্য। আমার দিনের কোন জায়গায় আমি এমন এক নিয়ামতের ওপর দাঁড়িয়ে আছি, যার নাম একবারও মুখে আনিনি?",
+    "pointsEn": [
+      "What did I eat, drink or earn today that I treated as simply mine, without a thought for where it came from?",
+      "Is my thanks anywhere near the size of what I was given, or is it a word I say only when something unusual happens?",
+      "Where do I lean on a job, a trade or a skill as if it were the one that provides?",
+      "Which ordinary blessing, the roof over me, the ground I build on, the body I work with, have I never once thanked Allah for by name?",
+      "When I count what I lack, do I ever count, even roughly, what I already have?"
+    ],
+    "pointsBn": [
+      "আজ যা খেয়েছি, পান করেছি বা রোজগার করেছি, তার কোনটাকে আমি নিছক নিজের বলে ধরে নিয়েছি, কোথা থেকে এল একবারও না ভেবে?",
+      "যা পেয়েছি তার মাপে আমার শোকর কি আদৌ পৌঁছায়? নাকি অস্বাভাবিক কিছু ঘটলে তবেই মুখে একটা শব্দ আসে?",
+      "চাকরি, ব্যবসা বা কোনো দক্ষতার ওপর আমি কোথায় এমনভাবে ভর দিই, যেন রিজিক ওটাই দেয়?",
+      "মাথার ওপরের ছাদ, যে মাটিতে ঘর তুলি, যে শরীর দিয়ে কাজ করি, এমন কোন সাধারণ নিয়ামতের জন্য আমি আজও নাম ধরে আল্লাহর শোকর করিনি?",
+      "যা নেই তার হিসাব যখন করি, যা আছে তার হিসাব কি কখনো মোটামুটি হলেও করি?"
+    ],
+    "lessonEn": "The ground you stand on and the means you live by were placed there for you; let your thanks grow toward the size of the gift, and give it to the One who gave.",
+    "lessonBn": "যে মাটিতে দাঁড়িয়ে আছেন আর যে উপকরণে জীবন চলে, সবই আপনার জন্য রাখা হয়েছে। শোকরকে নিয়ামতের মাপের দিকে বাড়াতে থাকুন, আর তা দিন সেই একজনকে, যিনি দিয়েছেন।"
   }
 };
 
