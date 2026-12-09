@@ -49911,6 +49911,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A powerful person's favour often waits on a condition; before taking a seat near anyone, ask what it requires you to defeat, and seek the nearness to Allah that no defeat withdraws.",
     "lessonBn": "ক্ষমতাবানের অনুগ্রহ প্রায়ই কোনো শর্তে ঝুলে থাকে। কারও পাশে আসন নেওয়ার আগে জেনে নিন, তার বিনিময়ে কীসের বিরুদ্ধে লড়তে হবে। আর খুঁজুন আল্লাহর নৈকট্য, কোনো পরাজয় যা কেড়ে নিতে পারে না।"
+  },
+  "25:68": {
+    "reflectionEn": "After the night prayer and the measured purse, the portrait of the Most Merciful's servants turns to what they will not do. They call on no god beside Allah. They take no life that He has made sacred, except by right. They do not commit zina. Three walls stand here: one around worship, one around another person's blood, one around the family. The verse names them plainly and attaches a heavy penalty, and the lines that follow open a way back for whoever repents. Avoidance is part of the description, not an afterthought. What I refuse to do says as much about whose servant I am as what I do. Which of these walls have I let grow thin, in thought, in a glance, in anger?",
+    "reflectionBn": "রাতের নামাজ আর মাপা খরচের কথা শেষ হলে রহমানের বান্দাদের ছবিটা এবার ঘুরে যায় তারা কী করে না, সেদিকে। তারা আল্লাহর সঙ্গে আর কোনো ইলাহকে ডাকে না। আল্লাহ যে প্রাণকে হারাম করেছেন, ন্যায্য কারণ ছাড়া তা হত্যা করে না। আর তারা জিনা করে না। এখানে তিনটি প্রাচীর দাঁড়িয়ে আছে: একটি ইবাদতকে ঘিরে, একটি অন্যের রক্তকে ঘিরে, একটি পরিবারকে ঘিরে। আয়াত এগুলোর নাম সোজাসুজি বলে দেয়, সঙ্গে জুড়ে দেয় কঠিন শাস্তির কথা। আবার ঠিক পরের আয়াতগুলোই তওবাকারীর জন্য ফেরার পথ খুলে রাখে। কী থেকে বেঁচে থাকি, সেটাও বান্দার পরিচয়ের অংশ, পরে জুড়ে দেওয়া কোনো কথা নয়। আমি কী করি না, তা থেকেও বোঝা যায় আমি কার বান্দা, ঠিক যেমন বোঝা যায় আমি কী করি তা থেকে। এই প্রাচীরগুলোর কোনটা আমি পাতলা হতে দিয়েছি, চিন্তায়, এক পলকের দৃষ্টিতে, নাকি রাগের মাথায়?",
+    "pointsEn": [
+      "Is there anything I lean on, fear or hope in as though it could act apart from Allah?",
+      "When anger rises against someone, do I remember that Allah Himself made that person's life sacred?",
+      "Which screens, doors or friendships draw me nearer to zina, and which of them can I close today?",
+      "Do I count what I keep away from as part of my worship, or only what I do?",
+      "If I have already fallen into one of these, do I believe the verses that keep the door of repentance open?"
+    ],
+    "pointsBn": [
+      "এমন কিছু কি আছে, যার উপর আমি ভরসা করি, যাকে ভয় পাই বা যার কাছে আশা রাখি, যেন সে আল্লাহ থেকে আলাদা হয়ে নিজেই কিছু করতে পারে?",
+      "কারও উপর রাগ চড়ে গেলে আমি কি মনে রাখি, তার প্রাণকে আল্লাহ নিজেই হারাম করে দিয়েছেন?",
+      "কোন পর্দা, কোন দরজা বা কোন বন্ধুত্ব আমাকে জিনার কাছাকাছি টেনে নেয়? তার কোনটা আমি আজই বন্ধ করতে পারি?",
+      "যা থেকে দূরে থাকি, তাকেও কি আমি ইবাদতের অংশ বলে গুনি, নাকি শুধু যা করি তাকেই?",
+      "এর কোনোটায় যদি আগেই পড়ে গিয়ে থাকি, তওবার দরজা খোলা রাখা আয়াতগুলোকে কি আমি সত্যিই বিশ্বাস করি?"
+    ],
+    "lessonEn": "Keep your worship free of any rival to Allah, never touch a life He made sacred, and guard your chastity, for what you refuse marks you as His servant.",
+    "lessonBn": "ইবাদতে আল্লাহর কোনো শরিক রাখবেন না, তিনি যে প্রাণকে হারাম করেছেন তাতে হাত দেবেন না, আর নিজের চরিত্র হেফাজত করুন। কারণ আপনি কী প্রত্যাখ্যান করেন, তা থেকেই চেনা যায় আপনি তাঁর বান্দা।"
   }
 };
 

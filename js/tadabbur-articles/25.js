@@ -4771,6 +4771,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "Walls After the Virtues",
+          "bn": "গুণের পরে তিন প্রাচীর"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina la yad'una ma'a Allahi ilahan akhar: and those who do not call on another god along with Allah. The verses before it, 25:63 to 25:67, describe what the servants of the Most Merciful do: they walk gently, answer the ignorant with peace, pass the night standing and prostrating, ask to be spared Hell, and spend without waste or tightness. Ma'arif al-Qur'an marks the turn: the first six traits laid down the principles of obedience, and the traits of keeping away from disobedience now begin, counted as the seventh, eighth and ninth.",
+            "bn": "ওয়াল্লাযীনা লা ইয়াদঊনা মাআল্লাহি ইলাহান আখার: আর যারা আল্লাহর সঙ্গে অন্য কোনো ইলাহকে ডাকে না। আগের আয়াতগুলো, ২৫:৬৩ থেকে ২৫:৬৭, বলেছে রহমানের বান্দারা কী করে। তারা নম্রভাবে চলে, অজ্ঞদের কথার জবাবে সালাম বলে, দাঁড়িয়ে আর সাজদায় রাত কাটায়, জাহান্নাম থেকে বাঁচার দোয়া করে, আর খরচ করে অপচয় ও কৃপণতা ছাড়া। মাআরিফুল কুরআন মোড়টা চিহ্নিত করে দেয়। প্রথম ছয়টি গুণে এসেছে আনুগত্যের মূলনীতি। এখান থেকে শুরু হল নাফরমানি থেকে দূরে থাকার গুণ, যাদের গোনা হয় সপ্তম, অষ্টম ও নবম হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi reads the verse as setting the believing servants apart from the ways of the disbelievers of that time: their worship of idols, their killing of souls by burying daughters alive, other wrongs such as killing by stealth and raiding, and the zina that they held to be permitted. Ma'arif adds a note on the order: the first avoidance concerns belief, which it takes to show that shirk is the gravest sin of all, and the next two are the major sins of deeds.",
+            "bn": "কুরতুবীর পাঠে আয়াতটি মুমিন বান্দাদের আলাদা করে দেয় সে যুগের কাফিরদের রীতি থেকে। তারা মূর্তির পূজা করত, কন্যাশিশুকে জীবন্ত পুঁতে প্রাণ নিত, গোপনে হত্যা আর লুটতরাজের মতো আরও নানা জুলুম করত, আর জিনাকে নিজেদের মধ্যে বৈধ মনে করত। মাআরিফ ক্রম নিয়েও একটি কথা বলে। প্রথম বর্জনটি আকীদার, আর তা থেকে বোঝা যায় শিরকই সবচেয়ে বড় গুনাহ। পরের দুটি আমলের ক্ষেত্রে কবীরা গুনাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Mas'ud's Question",
+          "bn": "ইবন মাসউদ (রাঃ)-এর প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari reports the exchange tied to this verse in his Sahih, number 4761, in his chapter on this surah: Narrated `Abdullah: I or somebody, asked Allah's Messenger (ﷺ) \"Which is the biggest sin in the Sight of Allah?\" He said, \"That you set up a rival (in worship) to Allah though He Alone created you.\" I asked, \"What is next?\" He said, \"Then, that you kill your son, being afraid that he may share your meals with you.\" I asked, \"What is next?\" He said, \"That you commit illegal sexual intercourse with the wife of your neighbor.\"",
+            "bn": "এ আয়াতের সঙ্গে জড়িত প্রশ্নোত্তরটি বুখারী তাঁর সহীহ গ্রন্থে এই সূরার অধ্যায়ে এনেছেন, নম্বর ৪৭৬১। আবদুল্লাহ (রাঃ) বলেন, আমি অথবা অন্য কেউ রসূলুল্লাহ ﷺ-কে জিজ্ঞেস করল: আল্লাহর কাছে সবচেয়ে বড় গুনাহ কোনটি? তিনি বললেন: \"আল্লাহর সমকক্ষ দাঁড় করানো, অথচ তিনিই তোমাকে সৃষ্টি করেছেন।\" আমি বললাম: তারপর কোনটি? তিনি বললেন: \"তারপর তোমার সন্তানকে হত্যা করা, এই ভয়ে যে সে তোমার সঙ্গে খাবে।\" আমি বললাম: তারপর কোনটি? তিনি বললেন: \"তোমার প্রতিবেশীর স্ত্রীর সঙ্গে জিনা করা।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The report closes on the verse: \"Then the following Verse was revealed to confirm the statement of Allah's Messenger (ﷺ): \"Those who invoke not with Allah, any other god, nor kill life as Allah has forbidden except for just cause, nor commit illegal sexual intercourse.\"\" Al-Bukhari's chain runs through Mansur and Sulayman, from Abu Wa'il, from Abu Maysara, from 'Abdullah, and a second line through Wasil, from Abu Wa'il, from 'Abdullah.",
+            "bn": "হাদীসটি শেষ হয় আয়াত দিয়ে: \"তখন রসূলুল্লাহ ﷺ-এর কথার সত্যায়ন করে এই আয়াত নাযিল হল: যারা আল্লাহর সঙ্গে অন্য কোনো ইলাহকে ডাকে না, আল্লাহ যে প্রাণকে হারাম করেছেন ন্যায্য কারণ ছাড়া তা হত্যা করে না, আর জিনা করে না।\" (আমাদের অনুবাদ) বুখারীর সনদ গেছে মানসূর ও সুলাইমান থেকে আবূ ওয়াইল, তাঁর থেকে আবূ মাইসারা, তাঁর থেকে আবদুল্লাহ (রাঃ) পর্যন্ত। দ্বিতীয় একটি ধারা ওয়াসিল থেকে আবূ ওয়াইল হয়ে আবদুল্লাহ (রাঃ) পর্যন্ত পৌঁছেছে।"
+          },
+          {
+            "en": "Ibn Kathir opens with the same exchange through Imam Ahmad's chain, notes that an-Nasa'i has it the same way, and says al-Bukhari and Muslim both record it through al-A'mash and Mansur, al-Bukhari adding Wasil. Al-Qurtubi cites it from Muslim, and al-Baghawi brings it through al-Bukhari's own chain. At-Tabari gives several chains, among them one through Masruq set in a different scene; Ibn Kathir heads that one a strange path, and it is only mentioned here.",
+            "bn": "ইবন কাসীর একই প্রশ্নোত্তর দিয়ে শুরু করেন, ইমাম আহমাদের সনদে। তিনি জানান, নাসাঈও এটি একইভাবে এনেছেন, আর বুখারী ও মুসলিম দুজনেই আ'মাশ ও মানসূরের সূত্রে এটি বর্ণনা করেছেন। বুখারী সঙ্গে ওয়াসিলের সূত্রও যোগ করেছেন। কুরতুবী হাদীসটি উদ্ধৃত করেন মুসলিম থেকে, আর বাগাভী আনেন বুখারীর নিজস্ব সনদে। তাবারী কয়েকটি সনদ দেন, তার একটি মাসরূকের সূত্রে, যেখানে ঘটনাটি অন্য এক দৃশ্যে ঘটে। ইবন কাসীর ওই সূত্রকে বলেছেন 'গরীব পথ', তাই এখানে কেবল তার উল্লেখ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Sin Made Heavier",
+          "bn": "প্রতিটি গুনাহ আরও ভারী"
+        },
+        "p": [
+          {
+            "en": "Set beside the verse, each sin in the answer carries a detail that makes it heavier: a rival set up to the One who created you, a child killed for fear he will share your food, zina with a neighbour's wife. The verse then names the same three in their general form: no other god, no sacred life taken, no zina. Al-Qurtubi draws a ranking from it. The verse shows, he says, that after disbelief nothing is graver than killing a soul without right, and after that zina.",
+            "bn": "আয়াতের পাশে রাখলে দেখা যায়, উত্তরের প্রতিটি গুনাহের সঙ্গে এমন একটি খুঁটিনাটি জুড়ে আছে, যা তাকে আরও ভারী করে। যিনি তোমাকে সৃষ্টি করেছেন, তাঁরই সমকক্ষ দাঁড় করানো। খাবারে ভাগ বসাবে, এই ভয়ে নিজের সন্তানকে হত্যা। প্রতিবেশীর স্ত্রীর সঙ্গে জিনা। আয়াত সেই তিনটিকেই সাধারণ রূপে বলে: অন্য কোনো ইলাহ নয়, হারাম প্রাণ হত্যা নয়, জিনা নয়। কুরতুবী এখান থেকে একটি ক্রম বের করেন। তাঁর মতে আয়াতটি দেখায়, কুফরের পরে অন্যায়ভাবে প্রাণ হত্যার চেয়ে বড় গুনাহ নেই, আর তার পরেই জিনা।"
+          },
+          {
+            "en": "Ibn Kathir gathers more reports around the verse, and none is quoted here. From an-Nasa'i he relays one through Salama ibn Qays on prohibitions announced at the Farewell Pilgrimage, which could not be confirmed on a fetched page. From Ahmad he has one through al-Miqdad on the neighbour's wife, from Ibn Abi d-Dunya one through al-Haytham ibn Malik on the gravity of zina, and from Ibn Abi Hatim one through Abu Fakhita. The text grades none of them, so each is only named.",
+            "bn": "ইবন কাসীর আয়াতটির চারপাশে আরও কয়েকটি বর্ণনা জড়ো করেন, এখানে তার কোনোটিই উদ্ধৃত হচ্ছে না। নাসাঈ থেকে তিনি আনেন সালামা ইবন কায়স (রাঃ)-এর সূত্রে বিদায় হজ্জে ঘোষিত কিছু নিষেধের একটি বর্ণনা। আমাদের দেখা কোনো পৃষ্ঠায় এটি যাচাই করা যায়নি। আহমাদ থেকে আনেন মিকদাদ (রাঃ)-এর সূত্রে প্রতিবেশীর স্ত্রী বিষয়ে একটি বর্ণনা, ইবন আবিদ দুনইয়া থেকে হাইসাম ইবন মালিকের সূত্রে জিনার গুরুত্ব বিষয়ে একটি, আর ইবন আবী হাতিম থেকে আবূ ফাখিতার সূত্রে একটি। পাঠে এগুলোর কোনোটির মান বলা নেই, তাই শুধু নাম উল্লেখ করা হল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Soul Made Inviolable",
+          "bn": "যে প্রাণ আল্লাহ হারাম করেছেন"
+        },
+        "p": [
+          {
+            "en": "Wa la yaqtuluna an-nafsa allati harrama Allahu illa bil-haqq: nor do they kill the soul which Allah has made sacred, except by right. As-Sa'di says whose soul is meant: the soul of the Muslim, and of the disbeliever who lives under a covenant. For the exception, at-Tabari and al-Muyassar give the same three cases: disbelief after faith, zina after marriage, or the killing of another soul. Al-Qurtubi names the first two and refers back to his fuller discussion under al-An'am.",
+            "bn": "ওয়ালা ইয়াকতুলূনান নাফসাল্লাতী হাররামাল্লাহু ইল্লা বিলহাক্ক: আর আল্লাহ যে প্রাণকে হারাম করেছেন, ন্যায্য কারণ ছাড়া তা হত্যা করে না। কার প্রাণের কথা বলা হচ্ছে, সা'দী তা বলে দেন: মুসলিমের প্রাণ, আর চুক্তির অধীনে বসবাসকারী কাফিরের প্রাণ। ব্যতিক্রমের ব্যাখ্যায় তাবারী ও মুয়াসসার একই তিনটি অবস্থার কথা বলেন: ঈমানের পরে কুফরি, বিয়ের পরে জিনা, অথবা অন্য কারও প্রাণ হত্যা। কুরতুবী প্রথম দুটির নাম নেন, আর বিস্তারিত আলোচনার জন্য সূরা আনআমে নিজের আগের ব্যাখ্যার দিকে ফিরিয়ে দেন।"
+          },
+          {
+            "en": "These are the commentators' glosses on the phrase, reported here as theirs; the article draws no instruction from them and applies them to no one. Then wa la yaznun: nor do they commit zina. At-Tabari glosses it as not going to the intimacy Allah has forbidden them. Al-Qurtubi: they do not make intimacy lawful for themselves without marriage or ownership. As-Sa'di and al-Muyassar both answer it with the wording of 23:6: they guard their private parts except from their spouses or those their right hands possess.",
+            "bn": "এগুলো আয়াতের এই অংশের উপর তাফসীরকারদের ব্যাখ্যা, তাঁদের কথা হিসেবেই এখানে তুলে ধরা হল। এ লেখা এগুলো থেকে পাঠকের জন্য কোনো নির্দেশ বের করে না, কারও উপর প্রয়োগও করে না। তারপর ওয়ালা ইয়াযনূন: আর তারা জিনা করে না। তাবারীর ব্যাখ্যায়, আল্লাহ যে মিলন তাদের জন্য হারাম করেছেন, তার কাছে তারা যায় না। কুরতুবী বলেন, বিয়ে বা মালিকানা ছাড়া তারা কোনো মিলনকে নিজেদের জন্য হালাল করে নেয় না। সা'দী ও মুয়াসসার দুজনেই এর জবাব দেন ২৩:৬ আয়াতের ভাষায়: তারা নিজেদের লজ্জাস্থান হেফাজত করে, কেবল নিজেদের স্ত্রী বা ডান হাতের মালিকানাধীনদের ক্ষেত্রে ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reading Turned Inward",
+          "bn": "ভেতরের দিকে ঘোরানো পাঠ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a reading he did not accept. Some of ahl al-ma'ani, he says, turned the verse away from its plain sense. Their reasoning: it does not befit those whom the Merciful has drawn to Himself by name, and described with knowledge and honour, that such ugly deeds should even occur among them, so as to be praised for not doing them. So they read it inwardly: they do not take desire as a god, and they do not abase themselves with sins, which would be a killing of the self.",
+            "bn": "কুরতুবী এমন একটি ব্যাখ্যা উল্লেখ করেন, যা তিনি গ্রহণ করেননি। তাঁর ভাষায়, আহলুল মাআনীর কেউ কেউ আয়াতটিকে তার বাহ্যিক অর্থ থেকে সরিয়ে নিয়েছেন। তাঁদের যুক্তি: রহমান যাদেরকে নিজের নামের সঙ্গে জুড়ে বিশেষ মর্যাদা দিয়েছেন, মারিফত ও সম্মানের গুণে বর্ণনা করেছেন, তাদের মধ্যে এমন কদর্য কাজ ঘটাই মানায় না। তাহলে সেগুলো না করার জন্য আবার প্রশংসা কেন? তাই তাঁরা আয়াতটি ভেতরের অর্থে পড়েন। তারা প্রবৃত্তিকে ইলাহ বানায় না, আর গুনাহ করে নিজেকে লাঞ্ছিত করে না, কারণ সেটা নিজেকেই হত্যা করার শামিল।"
+          },
+          {
+            "en": "On this reading, except by right means except with the knife of patience and the sword of striving, and the clause on zina means they do not look with desire at women who are not mahram to them, which would be fornication, but only out of need, which would be like marriage. Al-Qurtubi's shaykh Abu l-'Abbas answered it in a phrase: pleasing to hear, yet foolish when tested. The servants, he said, earned the honour of being called His only after they put on the praised traits and stripped off the blameworthy ones.",
+            "bn": "এই পাঠে ইল্লা বিলহাক্ক মানে সবরের ছুরি আর মুজাহাদার তলোয়ার দিয়ে ছাড়া। আর জিনার অংশের অর্থ দাঁড়ায়: যে নারীরা তাদের মাহরাম নয়, তাদের দিকে তারা কামনার দৃষ্টিতে তাকায় না, কারণ সেটা হবে ব্যভিচার। তাকায় কেবল প্রয়োজনে, যা বিয়ের মতোই গণ্য। কুরতুবীর শায়খ আবুল আব্বাস এক কথায় এর জবাব দেন: শুনতে সুন্দর, কিন্তু যাচাই করলে নির্বোধ। তাঁর মতে বান্দারা আল্লাহর নামের সঙ্গে যুক্ত হওয়ার মর্যাদা পেয়েছে তখনই, যখন প্রশংসিত গুণে নিজেদের সাজিয়েছে আর নিন্দিত গুণগুলো ঝেড়ে ফেলেছে।"
+          },
+          {
+            "en": "So, in his account, the passage opens with the traits the servants take on, to honour them, and follows with the traits they leave behind, to put those far from them. Al-Qurtubi then adds his own proof that the three acts are meant literally: Ibn Mas'ud's report from Muslim, in which the verse comes down confirming what the Prophet ﷺ had named. Read this way, the praise is for people who stripped these deeds from their lives.",
+            "bn": "তাই তাঁর বর্ণনায় আয়াতগুলোর ধারা এমন: শুরুতে আসে সেই গুণ যা বান্দারা ধারণ করে, তাদের সম্মান জানাতে। তারপর আসে সেই গুণ যা তারা ছেড়ে দেয়, সেগুলোকে তাদের থেকে দূরে রাখতে। কুরতুবী এরপর নিজের প্রমাণ যোগ করেন যে তিনটি কাজ আক্ষরিক অর্থেই বোঝানো হয়েছে। সে প্রমাণ মুসলিমে বর্ণিত ইবন মাসউদ (রাঃ)-এর হাদীস, যেখানে নবী ﷺ যা বলেছিলেন তার সত্যায়ন করে আয়াত নাযিল হয়। এভাবে পড়লে প্রশংসাটা সেই মানুষদের, যারা সত্যিই এসব কাজ নিজেদের জীবন থেকে ঝেড়ে ফেলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Athama: Penalty or Valley",
+          "bn": "আসামা: শাস্তি, নাকি উপত্যকা"
+        },
+        "p": [
+          {
+            "en": "Wa man yaf'al dhalika yalqa athama: and whoever does that will meet athama. One group takes the word as a penalty. At-Tabari: he will meet from Allah a punishment and an exemplary penalty, as his Lord describes it in the next verse. He cites a line of Bal'a' ibn Qays al-Kinani, May Allah repay Ibn 'Urwa wherever he has come to be, undutiful, and undutifulness has its athama, and says athama there means punishment. Al-Qurtubi quotes the same line, saying that in the speech of the Arabs athama is punishment, and that Ibn Zayd and Qatada read the verse so.",
+            "bn": "ওয়া মাই ইয়াফআল যালিকা ইয়ালকা আসামা: আর যে তা করে, সে আসামার মুখোমুখি হবে। একদল শব্দটিকে শাস্তি অর্থে নেন। তাবারী বলেন, সে আল্লাহর কাছ থেকে এমন শাস্তি ও দৃষ্টান্তমূলক সাজা পাবে, যার বর্ণনা তার রব পরের আয়াতে দিয়েছেন। তিনি বালআ ইবন কায়স আল-কিনানীর একটি পঙ্‌ক্তি আনেন: আল্লাহ ইবন উরওয়াকে প্রতিফল দিন, যেখানেই সে থাকুক, সে অবাধ্য সন্তান, আর অবাধ্যতার আছে আসামা। তাবারী বলেন, সেখানে আসামা মানে শাস্তি। কুরতুবীও একই পঙ্‌ক্তি আনেন এবং বলেন, আরবদের ভাষায় আসামা মানে শাস্তি, আর ইবন যায়দ ও কাতাদা আয়াতটি এ অর্থেই পড়েছেন।"
+          },
+          {
+            "en": "Al-Baghawi adds Ibn 'Abbas, he means the recompense of sin, and Abu 'Ubayda, the punishment; Ma'arif al-Qur'an gives his sense first, then the valley. At-Tabari has Ibn Zayd say athama is evil, and that what comes after will tell you the rest. Ibn Kathir reports as-Suddi as glossing it recompense, and calls this the closest to the verse's plain sense, since the next verse explains athama by standing in its place: Multiplied for him is the punishment on the Day of Resurrection, and he will abide therein humiliated (25:69).",
+            "bn": "বাগাভী যোগ করেন ইবন আব্বাস (রাঃ)-এর কথা: এর দ্বারা গুনাহের প্রতিফল বোঝানো হয়েছে। আর আবূ উবায়দার কথা: শাস্তি। মাআরিফুল কুরআন আগে তাঁর অর্থটি দেয়, পরে উপত্যকার মত। তাবারী ইবন যায়দের কথা আনেন: আসামা মানে অনিষ্ট, আর এরপর যা আসছে তা-ই বাকিটা বলে দেবে। ইবন কাসীর সুদ্দীর ব্যাখ্যা দেন প্রতিফল হিসেবে। তাঁর মতে আয়াতের বাহ্যিক অর্থের সঙ্গে এটিই সবচেয়ে বেশি মেলে, কারণ পরের আয়াত আসামার জায়গায় বসে তার ব্যাখ্যা দিয়েছে: কিয়ামতের দিন তার শাস্তি দ্বিগুণ করা হবে, আর সে সেখানে লাঞ্ছিত হয়ে চিরকাল থাকবে (২৫:৬৯)।"
+          },
+          {
+            "en": "The other group takes athama as a place. 'Abdullah ibn 'Amr: a valley in Jahannam; Mujahid says the same, and Ibn Kathir adds Sa'id ibn Jubayr. 'Ikrima, in Ibn Kathir's wording, speaks of valleys in Jahannam where those who commit zina are punished. Qatada stands between the two: a penalty, and we used to be told it is a valley in Jahannam. At-Tabari says the people of interpretation agree with him on punishment, except that they place it in a valley called athama.",
+            "bn": "অন্য দলটি আসামাকে একটি স্থান হিসেবে নেন। আবদুল্লাহ ইবন আমর (রাঃ) বলেন: জাহান্নামের একটি উপত্যকা। মুজাহিদও তাই বলেন, আর ইবন কাসীর সঙ্গে সাঈদ ইবন জুবাইরের নামও যোগ করেন। ইবন কাসীরের ভাষায় ইকরিমা বলেন জাহান্নামের এমন সব উপত্যকার কথা, যেখানে জিনাকারীদের শাস্তি দেওয়া হয়। কাতাদা দুইয়ের মাঝখানে দাঁড়ান: এক দৃষ্টান্তমূলক সাজা, আর আমাদের বলা হত, এটি জাহান্নামের একটি উপত্যকা। তাবারী বলেন, ব্যাখ্যাকারেরা শাস্তির অর্থে তাঁর সঙ্গে একমত, শুধু তাঁরা সেই শাস্তিকে আসামা নামের এক উপত্যকায় স্থাপন করেন।"
+          },
+          {
+            "en": "One name comes out two ways: al-Qurtubi gives as-Suddi's view as a mountain in Jahannam, Ibn Kathir as recompense, and each stays with its reporter. A report through Abu Umama linking athama with the ghayy of 19:59 is carried by at-Tabari both as Abu Umama's own words and raised to the Prophet ﷺ, and Ibn Kathir notes both forms. No fetched source grades it, so it is only named.",
+            "bn": "একই নাম দুইভাবে এসেছে। কুরতুবী সুদ্দীর মত দেন জাহান্নামের একটি পাহাড় হিসেবে, আর ইবন কাসীর দেন প্রতিফল হিসেবে। প্রতিটি মত যার বর্ণনা, তার নামেই থাকুক। আবূ উমামা (রাঃ)-এর সূত্রে একটি বর্ণনা আসামাকে ১৯:৫৯ আয়াতের গাই-এর সঙ্গে জুড়ে দেয়। তাবারী এটি আবূ উমামার নিজের কথা হিসেবেও এনেছেন, নবী ﷺ পর্যন্ত পৌঁছানো বর্ণনা হিসেবেও। ইবন কাসীরও দুই রূপের কথা বলেন। আমাদের দেখা কোনো সূত্র এর মান নির্ণয় করেনি, তাই কেবল নাম উল্লেখ করা হল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any One, or All Three",
+          "bn": "যেকোনো একটি, নাকি তিনটিই"
+        },
+        "p": [
+          {
+            "en": "Who is meant by whoever does that? Al-Baghawi: whoever does something of these acts. As-Sa'di spells it out with or: shirk with Allah, or killing the sacred soul without right, or zina. At-Tabari's paraphrase joins the three with and. Al-Muyassar says whoever commits any of these major sins meets punishment in the hereafter, then adds a bracketed note on the next verse: the threat of remaining in it forever is for whoever does all of them, or for whoever associates partners with Allah.",
+            "bn": "যে তা করে, এখানে কার কথা বলা হচ্ছে? বাগাভী বলেন: যে এই কাজগুলোর কোনো একটি করে। সা'দী 'অথবা' দিয়ে খুলে বলেন: আল্লাহর সঙ্গে শিরক, অথবা অন্যায়ভাবে হারাম প্রাণ হত্যা, অথবা জিনা। তাবারীর ব্যাখ্যায় তিনটি কাজ 'এবং' দিয়ে জোড়া। মুয়াসসার বলেন, যে এই কবীরা গুনাহগুলোর যেকোনোটি করে, সে আখিরাতে শাস্তি পাবে। তারপর পরের আয়াত নিয়ে বন্ধনীর ভেতরে একটি টীকা যোগ করেন: চিরকাল থাকার হুমকি তার জন্য, যে সবগুলো করে, অথবা যে আল্লাহর সঙ্গে শিরক করে।"
+          },
+          {
+            "en": "On the threat, then, al-Baghawi and as-Sa'di tie it to any single act, and al-Muyassar narrows only its eternity to the one who does all three or commits shirk. The article leaves the matter where they leave it. At-Tabari also relays, through his own chains, a story from Abu Hurayra about a woman who asked whether she could repent, and a saying of Abu l-Jawza' on forgiveness; the text grades neither, and both belong to the exception of 25:70.",
+            "bn": "হুমকির প্রশ্নে তাহলে বাগাভী ও সা'দী একে যেকোনো একটি কাজের সঙ্গে যুক্ত করেন। মুয়াসসার শুধু চিরস্থায়িত্বের অংশটুকু সীমিত করেন সেই ব্যক্তির মধ্যে, যে তিনটিই করে বা শিরক করে। বিষয়টি এ লেখা সেখানেই রেখে দেয়, যেখানে তাঁরা রেখেছেন। তাবারী নিজের সনদে আবূ হুরায়রা (রাঃ) থেকে এক নারীর ঘটনা আনেন, যে জানতে চেয়েছিল তার তওবা হবে কি না। আবুল জাওযার একটি উক্তিও আনেন মাগফিরাত বিষয়ে। পাঠে কোনোটির মান বলা নেই, আর দুটিই ২৫:৭০ আয়াতের ব্যতিক্রমের সঙ্গে সম্পর্কিত।"
+          },
+          {
+            "en": "That exception follows at once. The article on 25:70 gives Ibn 'Abbas's report about the polytheists who had killed and committed zina and asked whether their past could be expiated, and the separate question of the deliberate killer under 4:93; neither is retold here. What this verse adds is the weight that makes the exception matter: the sins are named, the penalty is named, and only then is the door named.",
+            "bn": "সেই ব্যতিক্রম আসে ঠিক পরেই। ২৫:৭০ আয়াতের লেখায় আছে ইবন আব্বাস (রাঃ)-এর বর্ণনা: যে মুশরিকরা হত্যা ও জিনা করেছিল, তারা জানতে চেয়েছিল তাদের অতীতের কোনো কাফফারা আছে কি না। সেখানে ৪:৯৩ আয়াতের অধীনে ইচ্ছাকৃত হত্যাকারীর আলাদা প্রশ্নটিও আছে। এখানে তার কোনোটিই নতুন করে বলা হচ্ছে না। এ আয়াত যা যোগ করে তা হল সেই ভার, যার কারণে ব্যতিক্রমটির এত মূল্য। আগে গুনাহের নাম বলা হয়, তারপর শাস্তির নাম, আর তারপরেই দরজার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Described, Never Licensed",
+          "bn": "বর্ণনা আছে, অনুমতি নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the servants of the Most Merciful by what they avoid, and names the penalty that awaits whoever does these things. It licenses nothing against any living person: not against someone who has killed, someone who has committed zina, or someone who worships other than Allah. It makes no reader a judge or an executor. Its first work is on the reader, who must ask whether these walls stand in his own life.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি রহমানের বান্দাদের পরিচয় দেয় তারা কী থেকে বেঁচে থাকে তা দিয়ে, আর যে এসব করে তার জন্য অপেক্ষমাণ শাস্তির কথা বলে। কোনো জীবিত মানুষের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যে হত্যা করেছে, যে জিনা করেছে, কিংবা যে আল্লাহ ছাড়া অন্যের ইবাদত করে, কারও বিরুদ্ধেই নয়। কোনো পাঠককে এ আয়াত বিচারক বা দণ্ডদাতা বানায় না। এর প্রথম কাজ যে পড়ছে তার নিজের উপর। তাকেই জিজ্ঞেস করা হচ্ছে, এই প্রাচীরগুলো তার নিজের জীবনে দাঁড়িয়ে আছে কি না।"
+          },
+          {
+            "en": "The placement says the rest. Before the warning come the night prayer and the plea to be spared Hell. After it come the exception of 25:70 and then 25:71: And he who repents and does righteousness does indeed turn to Allah with accepted repentance. The servant of the Most Merciful is not pictured as someone never tempted. He is pictured as someone who keeps these lines, and the verses that follow leave a way back for whoever has crossed one.",
+            "bn": "বাকিটা বলে দেয় আয়াতের অবস্থান। সতর্কবাণীর আগে আছে রাতের নামাজ আর জাহান্নাম থেকে বাঁচার দোয়া। তার পরে আসে ২৫:৭০ আয়াতের ব্যতিক্রম, তারপর ২৫:৭১: আর যে তওবা করে ও সৎকাজ করে, সে সত্যিই আল্লাহর দিকে ফিরে আসে, কবুল হওয়া তওবা নিয়ে। রহমানের বান্দার ছবি এমন কারও নয়, যার কখনো প্রলোভন আসেনি। ছবিটা এমন কারও, যে এই সীমাগুলো মেনে চলে। আর যে কোনো একটি সীমা পেরিয়ে গেছে, তার জন্যও পরের আয়াতগুলো ফেরার পথ খোলা রাখে।"
+          }
+        ]
+      }
+    ]
+  },
   "25:70": {
     "sections": [
       {
