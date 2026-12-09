@@ -4407,6 +4407,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words Close the Picture",
+          "bn": "নয় শব্দে ছবির ইতি"
+        },
+        "p": [
+          {
+            "en": "Tilka l-jannatu llati nurithu min 'ibadina man kana taqiyya: that is the Garden which We give as an inheritance to those of Our servants who were God-fearing. The verse is nine Arabic words, and it closes a passage. In 19:60 those who repent, believe and do righteous deeds enter the Garden. In 19:61 it is named, gardens of 'Adn that the Most Merciful promised His servants in the unseen. In 19:62 we hear what is heard and eaten there. This verse turns back, points at all of it, and says who receives it.",
+            "bn": "তিলকাল জান্নাতুল্লাতী নূরিসু মিন ইবাদিনা মান কানা তাকিয়্যা: এই সেই জান্নাত, আমার বান্দাদের মধ্যে যারা মুত্তাকী ছিল, যার উত্তরাধিকারী আমি তাদের করি। আরবিতে আয়াতটি নয়টি শব্দের, আর এতে একটি অংশের সমাপ্তি। ১৯:৬০ আয়াতে যারা তওবা করে, ঈমান আনে আর নেক আমল করে, তারা জান্নাতে প্রবেশ করে। ১৯:৬১ আয়াতে তার নাম আসে: আদনের বাগান, যার ওয়াদা দয়াময় তাঁর বান্দাদের দিয়েছেন অদেখা অবস্থায়। ১৯:৬২ আয়াতে শোনা যায় সেখানে কী শোনা যায় আর কী খাওয়া হয়। এ আয়াত পেছনে ফিরে পুরো ছবিটার দিকে ইশারা করে, তারপর বলে দেয় কে তা পাবে।"
+          },
+          {
+            "en": "Five of the commentators read here tie the pointing word to that description. At-Tabari has Allah say: this Garden whose description I gave you, O people. Ibn Kathir: this Garden that We described with these magnificent attributes. Al-Qurtubi: this Garden whose people's states We described. Those three render the Arabic tilka, that, as this; as-Sa'di and the Muyassar keep that, the Garden described by what was mentioned. For the description itself the reader can turn to 19:62. Here the weight falls on two things the verse adds: the verb, and the condition.",
+            "bn": "এখানে পড়া পাঁচজন তাফসীরকার ইশারার শব্দটিকে ওই বর্ণনার সঙ্গেই জুড়ে দেন। তাবারীর ভাষ্যে আল্লাহ বলছেন: হে মানুষ, এই সেই জান্নাত, যার গুণাবলি আমি তোমাদের শুনিয়েছি। ইবন কাসীর বলেন: এই জান্নাত, যাকে আমি এসব মহান গুণে বর্ণনা করেছি। কুরতুবী বলেন: এই জান্নাত, যার অধিবাসীদের অবস্থা আমি বর্ণনা করেছি। আরবিতে শব্দটা তিলকা, অর্থাৎ ওই। এ তিনজন তার ব্যাখ্যা করেছেন 'এই' দিয়ে। সা'দী আর মুয়াসসার 'ওই'-ই রেখেছেন: আগে যে গুণের কথা এসেছে, সেই গুণের জান্নাত। বর্ণনাটা পাঠক ১৯:৬২ আয়াতে পাবেন। এখানে মনোযোগ আয়াতের নতুন দুটি জিনিসে: ক্রিয়াপদটি আর শর্তটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Inheritance Thread in Maryam",
+          "bn": "মারইয়াম সূরায় উত্তরাধিকারের সুতো"
+        },
+        "p": [
+          {
+            "en": "The root of nurithu, w-r-th, runs through this sura. Zakariyya (AS) asks in 19:5 and 19:6 for an heir who will inherit from him and from the family of Ya'qub. In 19:40 Allah says that it is He who inherits the earth and whoever is on it, and in 19:80 that He will inherit from the boaster what he speaks of. In those verses the verb is plain: someone inherits. Here alone it is causative. He who inherits everything is He who makes others inherit the Garden.",
+            "bn": "নূরিসু শব্দের ধাতু ও-র-স, আর এ ধাতু গোটা সূরা জুড়ে ফিরে ফিরে আসে। ১৯:৫ ও ১৯:৬ আয়াতে যাকারিয়া (আঃ) এমন এক ওয়ারিস চান, যে তাঁর এবং ইয়াকুবের বংশের উত্তরাধিকার পাবে। ১৯:৪০ আয়াতে আল্লাহ বলেন, পৃথিবী আর তার উপর যারা আছে, সবকিছুর উত্তরাধিকারী তিনিই। ১৯:৮০ আয়াতে বলেন, দাম্ভিক লোকটি যার কথা বলে বেড়ায়, তার উত্তরাধিকারী হবেন তিনি। ওসব আয়াতে ক্রিয়াটি সরল: কেউ উত্তরাধিকার পায়। কেবল এখানে তা অন্যকে উত্তরাধিকারী বানানোর অর্থে। যিনি সবকিছুর উত্তরাধিকারী, তিনিই অন্যদের জান্নাতের উত্তরাধিকারী করেন।"
+          },
+          {
+            "en": "The adjective in the condition, taqiyy, has its own short history in the sura. It is said of Yahya (AS) in 19:13, wa kana taqiyya, and he was God-fearing: the heir Zakariyya had prayed for. Maryam uses it in 19:18 when she seeks refuge in the Most Merciful from the one who appeared before her, in kunta taqiyya, if you are God-fearing. Then it returns here as the mark of the Garden's heirs. The articles on 19:5 and 19:13 treat those verses; read in sequence, a word that first described a prophet now describes whoever among Allah's servants shares it.",
+            "bn": "শর্তের বিশেষণ তাকী শব্দটিরও এ সূরায় ছোট্ট একটা ইতিহাস আছে। ১৯:১৩ আয়াতে ইয়াহইয়া (আঃ) সম্পর্কে বলা হয়েছে, ওয়া কানা তাকিয়্যা, তিনি ছিলেন মুত্তাকী। ইনিই সেই ওয়ারিস, যার জন্য যাকারিয়া (আঃ) দোয়া করেছিলেন। ১৯:১৮ আয়াতে মারইয়াম শব্দটি বলেন, যখন সামনে আসা লোকটির থেকে তিনি দয়াময়ের আশ্রয় চান: ইন কুনতা তাকিয়্যা, যদি তুমি মুত্তাকী হও। তারপর শব্দটি এখানে ফিরে আসে জান্নাতের ওয়ারিসদের পরিচয় হয়ে। ১৯:৫ ও ১৯:১৩ আয়াতের আলোচনা নিজ নিজ জায়গায় আছে। ক্রমানুসারে পড়লে দেখা যায়, যে শব্দ প্রথমে এক নবীর গুণ ছিল, তা এখন আল্লাহর বান্দাদের মধ্যে যে কেউ ওই গুণ ধারণ করে, তার পরিচয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dwellings, or the Gift Itself",
+          "bn": "বাসস্থান, নাকি দানটাই"
+        },
+        "p": [
+          {
+            "en": "What does it mean to be given the Garden as an inheritance? The commentators answer in two ways. At-Tabari reads the verb concretely: nurithu means We give as an inheritance the dwellings in it that belonged to the people of the Fire. Al-Baghawi keeps that picture as a second reading, introduced with it is said: Allah gives His believing servants as an inheritance the dwellings that would have belonged to the people of the Fire, had they believed. On this reading the places were real and prepared; others lost them, and the heirs take them up.",
+            "bn": "জান্নাতকে উত্তরাধিকার হিসেবে দেওয়ার মানে কী? তাফসীরকারদের উত্তর দুই রকম। তাবারী ক্রিয়াটিকে নেন বাস্তব অর্থে: নূরিসু মানে, জাহান্নামবাসীদের জন্য জান্নাতে যে বাসস্থান ছিল, তার উত্তরাধিকারী আমি এদের করি। বাগাভী এ ছবিটি রাখেন দ্বিতীয় মত হিসেবে, 'বলা হয়েছে' কথাটি দিয়ে: আল্লাহ তাঁর মুমিন বান্দাদের সেই বাসস্থানের উত্তরাধিকারী করবেন, যা জাহান্নামবাসীদের হতো, যদি তারা ঈমান আনত। এ পাঠে জায়গাগুলো সত্যিই ছিল, প্রস্তুত করা ছিল। অন্যরা তা হারিয়েছে, আর ওয়ারিসরা তা বুঝে নেয়।"
+          },
+          {
+            "en": "Al-Baghawi's first gloss is plainer: na'ti wa nunzil, We give and We settle them in it. The Muyassar is plainer still: We give it to Our God-fearing servants as an inheritance, and grant it to them. As-Sa'di draws out what the word holds of permanence: We make it their lasting home, which they do not leave and from which they seek no change. These three say nothing of anyone else's dwellings. On their reading the word says two things only: the Garden is given, and once given it is kept.",
+            "bn": "বাগাভীর প্রথম ব্যাখ্যা আরও সোজা: না'তী ওয়া নুনযিল, আমি দিই আর সেখানে বসিয়ে দিই। মুয়াসসার আরও সাদামাটা: আমার মুত্তাকী বান্দাদের আমি তা উত্তরাধিকার হিসেবে দিই, তাদের হাতে তুলে দিই। সা'দী শব্দটির ভেতরের স্থায়িত্বটুকু বের করে আনেন: আমি তা তাদের চিরস্থায়ী নিবাস বানিয়ে দিই। সেখান থেকে তারা কোথাও যায় না, অন্য কিছুতে বদলাতেও চায় না। এ তিনটি ব্যাখ্যায় অন্য কারও বাসস্থানের কোনো কথা নেই। তাঁদের পাঠে শব্দটি কেবল দুটি কথা বলে: জান্নাত দেওয়া হয়, আর একবার দেওয়া হলে তা আর হাতছাড়া হয় না।"
+          },
+          {
+            "en": "Both readings are in the sources, and neither is set aside here. The dwellings reading has its narration, and it is treated elsewhere: the 19:39 article gives at-Tabari's picture of it, and the 23:11 article quotes the report on the two dwellings that every person has. None of the commentaries read for this verse attaches a hadith to it. The reports Ibn Kathir brings in this passage, on the first group to enter the Garden and on the martyrs' provision, concern 19:62 and are discussed there.",
+            "bn": "দুটি পাঠই উৎসে আছে, আর এখানে কোনোটিকেই বাদ দেওয়া হচ্ছে না। বাসস্থানের পাঠের পেছনে একটি বর্ণনা আছে, যার আলোচনা অন্য জায়গায় হয়েছে। ১৯:৩৯ আয়াতের প্রবন্ধে আছে তাবারীর আঁকা ছবিটি, আর ২৩:১১ আয়াতের প্রবন্ধে উদ্ধৃত হয়েছে সেই বর্ণনা, যাতে বলা হয়েছে প্রত্যেক মানুষের দুটি বাসস্থান থাকে। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। এ অংশে ইবন কাসীর যে বর্ণনাগুলো আনেন, জান্নাতে প্রবেশকারী প্রথম দল আর শহীদদের রিযিক নিয়ে, সেগুলো ১৯:৬২ আয়াতের বিষয়, আলোচনাও সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya'qub's Doubled Ra",
+          "bn": "ইয়াকুবের তাশদীদওয়ালা রা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records how the verb is read. He gives nurithu, with the ra light, and reports that Ya'qub read nuwarrithu, with the waw carrying a fatha and the ra doubled. Al-Qurtubi prefers the light reading and gives his reason in a single verse: thumma awrathna l-kitab, then We gave the Book as an inheritance (35:32). The light form is the one the Qur'an uses there, and he reads this verse to match it. On either reading the subject is the same: it is Allah who makes the heirs inherit.",
+            "bn": "ক্রিয়াটি কীভাবে পড়া হয়, কুরতুবী তা লিখে রেখেছেন। তিনি পড়েন নূরিসু, রা হালকা রেখে। আর জানান, ইয়াকুব পড়েছেন নুওয়াররিসু, ওয়াও-এ যবর আর রা-তে তাশদীদ দিয়ে। কুরতুবী হালকা পাঠটিকেই বেছে নেন, আর কারণ হিসেবে একটি আয়াত আনেন: সুম্মা আওরাসনাল কিতাব, তারপর আমি কিতাবের উত্তরাধিকারী করলাম (৩৫:৩২)। সেখানে কুরআন হালকা রূপটিই ব্যবহার করেছে, আর কুরতুবী এ আয়াতকেও তার সঙ্গে মিলিয়ে পড়েন। যে পাঠই ধরা হোক, কর্তা একই: আল্লাহই ওয়ারিসদের উত্তরাধিকার দেন।"
+          },
+          {
+            "en": "That verse is worth setting beside ours, as al-Qurtubi does. In 35:32 the inheritance is the Book, given to those We chose min 'ibadina, of Our servants. Here it is the Garden, given min 'ibadina, of Our servants, to whoever was God-fearing. Al-Qurtubi also reports, under it is said, that the clause has its order reversed, and that its sense is nurithu man kana taqiyyan min 'ibadina: We give it as an inheritance to whoever was God-fearing, of Our servants. In that arrangement the heir is named by his quality first.",
+            "bn": "কুরতুবী যেমন করেছেন, ওই আয়াতটি এ আয়াতের পাশে রেখে দেখার মতো। ৩৫:৩২ আয়াতে উত্তরাধিকার হলো কিতাব, যা দেওয়া হয়েছে তাদের, যাদের আমি বেছে নিয়েছি মিন ইবাদিনা, আমার বান্দাদের মধ্য থেকে। এখানে উত্তরাধিকার জান্নাত, যা দেওয়া হয় মিন ইবাদিনা, আমার বান্দাদের মধ্য থেকে তাকে, যে মুত্তাকী ছিল। কুরতুবী 'বলা হয়েছে' বলে আরেকটি মতও জানান: বাক্যটিতে আগে-পিছে করা হয়েছে, আর আসল বিন্যাস হলো নূরিসু মান কানা তাকিয়্যান মিন ইবাদিনা। অর্থাৎ, যে মুত্তাকী ছিল, আমার বান্দাদের মধ্যে তাকেই আমি উত্তরাধিকারী করি। এ বিন্যাসে ওয়ারিসের পরিচয় আসে আগে তার গুণ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes Someone Taqiyy",
+          "bn": "কাকে বলে তাকী"
+        },
+        "p": [
+          {
+            "en": "Man kana taqiyya: whoever was God-fearing. At-Tabari defines it as having guarded against Allah's punishment by performing what He made obligatory and avoiding disobedience to Him. The Muyassar describes the heirs as Our servants who fear Us, by carrying out Our commands and keeping away from what We forbade. Al-Qurtubi gives the words of Ibn 'Abbas (RA): whoever feared Me and acted in obedience to Me. Al-Baghawi says only: the God-fearing among His servants. Each definition joins an inner fear to an outward deed.",
+            "bn": "মান কানা তাকিয়্যা: যে মুত্তাকী ছিল। তাবারীর সংজ্ঞায় তাকী সে, যে আল্লাহর ফরজগুলো আদায় করে আর তাঁর নাফরমানি থেকে দূরে থেকে তাঁর আযাব থেকে নিজেকে বাঁচিয়েছে। মুয়াসসার ওয়ারিসদের বর্ণনা দেয় এভাবে: আমার সেই বান্দারা, যারা আমার হুকুম মেনে আর আমার নিষেধ এড়িয়ে আমাকে ভয় করে চলে। কুরতুবী আনেন ইবন আব্বাস (রাঃ)-এর কথা: যে আমাকে ভয় করেছে আর আমার আনুগত্যে আমল করেছে। বাগাভী শুধু বলেন: তাঁর বান্দাদের মধ্যে যারা মুত্তাকী। প্রতিটি সংজ্ঞাই ভেতরের ভয়কে বাইরের আমলের সঙ্গে জুড়ে দেয়।"
+          },
+          {
+            "en": "So the definitions agree: taqwa is a fear that shows in conduct, in what is done and what is left. The 19:72 article sets out at length who counts as having feared, and that need not be repeated. What this verse adds is in its verb. The condition is worded with kana, was: the heirs are described as they had been. The description looks at a life from its far end, and a life still being lived has not yet finished answering to it.",
+            "bn": "তাহলে সংজ্ঞাগুলো এক জায়গায় মেলে: তাকওয়া এমন ভয়, যা আচরণে ধরা পড়ে। কী করা হলো আর কী ছেড়ে দেওয়া হলো, তাতেই তার পরিচয়। কারা ভয় করেছে বলে গণ্য, ১৯:৭২ আয়াতের প্রবন্ধে তা বিস্তারিত এসেছে, এখানে আর পুনরাবৃত্তির দরকার নেই। এ আয়াত নতুন যা যোগ করে, তা তার ক্রিয়ায়। শর্তটা বলা হয়েছে কানা দিয়ে, অর্থাৎ 'ছিল'। ওয়ারিসদের বর্ণনা দেওয়া হয়েছে তারা যেমন ছিল তেমনভাবে। বর্ণনাটা জীবনকে দেখে তার শেষ প্রান্ত থেকে। যে জীবন এখনো চলছে, তার জবাব দেওয়া এখনো শেষ হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedient in Ease and Hardship",
+          "bn": "সুদিনে-দুর্দিনে অনুগত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir fills in the definition with a portrait. The God-fearing heirs, he says, are those who obey Allah, mighty and majestic, in ease and in hardship, who restrain their anger and pardon people. His wording echoes 3:134, which describes those who spend in ease and in hardship, restrain anger and pardon people. Where that verse speaks of spending, his gloss speaks of obedience. As-Sa'di reaches the same passage from the verse before it, citing 3:133: a Garden as wide as the heavens and the earth, prepared for the God-fearing.",
+            "bn": "ইবন কাসীর সংজ্ঞাটিকে একটি পূর্ণ ছবিতে রূপ দেন। তাঁর ভাষায় মুত্তাকী ওয়ারিসরা হলো তারা, যারা সচ্ছলতায় ও সংকটে মহামহিম আল্লাহর আনুগত্য করে, রাগ চেপে রাখে আর মানুষকে মাফ করে দেয়। তাঁর কথায় ৩:১৩৪ আয়াতের প্রতিধ্বনি শোনা যায়। সেখানে বলা হয়েছে তাদের কথা, যারা সচ্ছলতায় ও সংকটে খরচ করে, রাগ সংবরণ করে আর মানুষকে ক্ষমা করে। আয়াতে যেখানে খরচের কথা, তাঁর ব্যাখ্যায় সেখানে আনুগত্যের কথা। সা'দী একই অংশে পৌঁছান তার আগের আয়াত থেকে। তিনি আনেন ৩:১৩৩: আসমান-জমিনের মতো প্রশস্ত এক জান্নাত, যা প্রস্তুত করা হয়েছে মুত্তাকীদের জন্য।"
+          },
+          {
+            "en": "So two commentators, each on his own line, point to adjoining verses: one to the Garden prepared for the God-fearing, the other to the description of who they are. Read together, they tie the single word taqiyy here to that fuller passage in Al 'Imran. Taqwa there is not only worship and abstaining. It is also how a person behaves when wronged: the anger held back, the offence forgiven, and the same obedience whether the day is easy or hard.",
+            "bn": "দুই তাফসীরকার নিজ নিজ পথে পাশাপাশি দুটি আয়াতের দিকে ইশারা করেন। একজন দেখান মুত্তাকীদের জন্য প্রস্তুত জান্নাত, অন্যজন দেখান তারা কেমন মানুষ। দুটি একসঙ্গে পড়লে এখানকার তাকী শব্দটি জুড়ে যায় আলে ইমরানের সেই বিস্তারিত অংশের সঙ্গে। সেখানে তাকওয়া শুধু ইবাদত আর বিরত থাকা নয়। অন্যায়ের শিকার হলে মানুষ কেমন আচরণ করে, তাও তাকওয়ার অংশ: রাগ সামলে রাখা, অপরাধ মাফ করে দেওয়া, আর দিন সহজ হোক বা কঠিন, আনুগত্য একই রকম রাখা।"
+          },
+          {
+            "en": "Ibn Kathir then gives the parallel that shares this verse's word. At the opening of Surat al-Mu'minun the believers are described, beginning with those humble in their prayer, until the verdict: those are the heirs, who inherit al-Firdaws and abide in it for ever (23:1 to 23:11). He sets that passage beside this verse with the words: as Allah said. The 23:11 article treats those verses and their word inherit at length; here it is enough that Ibn Kathir reads the qualities listed there as the qualities of the taqiyy.",
+            "bn": "এরপর ইবন কাসীর এমন একটি সমান্তরাল আয়াত আনেন, যাতে এ আয়াতের শব্দটিই আছে। সূরা মুমিনূনের শুরুতে মুমিনদের বর্ণনা দেওয়া হয়েছে, নামাযে বিনয়ীদের কথা দিয়ে শুরু করে শেষ রায় পর্যন্ত: তারাই ওয়ারিস, যারা ফিরদাউসের উত্তরাধিকার পাবে, সেখানে তারা চিরকাল থাকবে (২৩:১ থেকে ২৩:১১)। 'যেমন আল্লাহ বলেছেন' কথাটি দিয়ে তিনি ওই অংশকে এ আয়াতের পাশে বসান। ২৩:১১ আয়াতের প্রবন্ধে ওই আয়াতগুলো আর তাদের 'উত্তরাধিকার' শব্দের বিস্তারিত আলোচনা আছে। এখানে এটুকুই যথেষ্ট যে, ইবন কাসীর সেখানে বলা গুণগুলোকে তাকী মানুষের গুণ হিসেবেই পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Estate No One Buys",
+          "bn": "যে সম্পত্তি কেউ কেনে না"
+        },
+        "p": [
+          {
+            "en": "Why inheritance, and not wage or price? In the verse the speaker is Allah and the verb is His: We give as an inheritance. Every gloss keeps Him as the giver. The Muyassar adds We grant it; al-Baghawi, We settle them in it; as-Sa'di, We make it their lasting home. An heir does not purchase an estate. It reaches him from whoever leaves it, through a bond between them, and he receives what he did not build. That is the picture the word brings, whatever else is said about it.",
+            "bn": "মজুরি বা দাম নয়, কেন উত্তরাধিকার? আয়াতে বক্তা আল্লাহ, ক্রিয়াটিও তাঁর: আমি উত্তরাধিকারী করি। প্রতিটি ব্যাখ্যায় দাতা তিনিই থাকেন। মুয়াসসার যোগ করে, আমি তা দান করি। বাগাভী বলেন, আমি সেখানে তাদের বসিয়ে দিই। সা'দী বলেন, আমি তা তাদের স্থায়ী নিবাস বানাই। ওয়ারিস সম্পত্তি কিনে নেয় না। যিনি রেখে যান, তাঁর সঙ্গে এক বন্ধনের সূত্রে তা তার কাছে আসে, আর সে পায় এমন কিছু, যা সে নিজে গড়েনি। শব্দটা নিয়ে আর যা-ই বলা হোক, এ ছবিটা শব্দটির সঙ্গেই আসে।"
+          },
+          {
+            "en": "The Qur'an does not leave deeds out. Two other verses use the same verb for the Garden and add a phrase. In 43:72: that is the Garden you have been given as an inheritance for what you used to do. In 7:43 the same words are called out to the people of the Garden. Yet in 7:43 those people first say: praise be to Allah, who guided us to this; we would never have been guided had Allah not guided us. The deeds are named, and the guidance that led to them is credited to Him.",
+            "bn": "কুরআন আমলকে বাদ দেয় না। আরও দুটি আয়াত জান্নাতের বেলায় এই একই ক্রিয়া ব্যবহার করে, সঙ্গে একটি কথা যোগ করে। ৪৩:৭২ আয়াতে: এই সেই জান্নাত, তোমরা যা করতে তার বিনিময়ে যার উত্তরাধিকারী তোমাদের করা হয়েছে। ৭:৪৩ আয়াতে জান্নাতবাসীদের ডেকে একই কথা শোনানো হয়। কিন্তু ৭:৪৩ আয়াতেই তার আগে তারা নিজেরা বলে: সব প্রশংসা আল্লাহর, যিনি আমাদের এ পর্যন্ত পথ দেখিয়েছেন। আল্লাহ পথ না দেখালে আমরা কখনো পথ পেতাম না। আমলের কথা বলা হয়েছে, আর যে হিদায়াত সেই আমল পর্যন্ত পৌঁছে দিয়েছে, তার কৃতিত্ব দেওয়া হয়েছে তাঁকে।"
+          },
+          {
+            "en": "Set beside 19:60 and 19:61, the verse completes a line. Those who repent, believe and act are told they will enter and not be wronged in the least. The gardens are a promise the Most Merciful made to His servants, and His promise comes to pass. Here the promise is fulfilled in the form of an inheritance. Every step of that line is spoken by Allah about His servants. The verse names no price. It names a relation, Our servants, and a quality, taqwa.",
+            "bn": "১৯:৬০ ও ১৯:৬১ আয়াতের পাশে রাখলে এ আয়াত একটি ধারা পূর্ণ করে। যারা তওবা করে, ঈমান আনে আর আমল করে, তাদের বলা হয় তারা প্রবেশ করবে, আর তাদের উপর বিন্দুমাত্র জুলুম হবে না। বাগানগুলো দয়াময়ের ওয়াদা, যা তিনি তাঁর বান্দাদের দিয়েছেন, আর তাঁর ওয়াদা পূর্ণ হবেই। এখানে সেই ওয়াদা পূরণ হয় উত্তরাধিকারের রূপে। এ ধারার প্রতিটি কথা আল্লাহ বলছেন তাঁর বান্দাদের সম্পর্কে। আয়াতে কোনো দামের উল্লেখ নেই। আছে একটি সম্পর্ক, আমার বান্দা, আর একটি গুণ, তাকওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Condition Stays in Front",
+          "bn": "শর্তটা থাকে সবার আগে"
+        },
+        "p": [
+          {
+            "en": "The passage began with another succession. In 19:59 a later generation came after the prophets and their line, lost the prayer and followed their desires, and 19:60 at once leaves the door open for whoever repents. Read in order, the verse on heirs follows a verse on successors who wasted what they had been left. Descent from the prophets named in 19:58 does not decide who inherits the Garden; this verse decides it by a quality, and gives it to whoever among Allah's servants was God-fearing.",
+            "bn": "এ অংশের শুরু আরেক রকম উত্তরসূরিদের কথা দিয়ে। ১৯:৫৯ আয়াতে নবীদের ও তাঁদের বংশের পরে আসে এক প্রজন্ম, যারা নামায হারায় আর প্রবৃত্তির পেছনে চলে। আর ১৯:৬০ আয়াত সঙ্গে সঙ্গেই তওবাকারীর জন্য দরজা খোলা রাখে। ক্রমানুসারে পড়লে দেখা যায়, ওয়ারিসদের আয়াত আসে এমন উত্তরসূরিদের আয়াতের পরে, যারা হাতে পাওয়া জিনিস নষ্ট করেছিল। ১৯:৫৮ আয়াতে নাম আসা নবীদের বংশধারা ঠিক করে না কে জান্নাতের ওয়ারিস হবে। এ আয়াত তা ঠিক করে একটি গুণ দিয়ে: আল্লাহর বান্দাদের মধ্যে যে মুত্তাকী ছিল, সে-ই।"
+          },
+          {
+            "en": "That shapes how the verse may be used. It does not tell any reader that he is an heir, and it gives no one the standing to name others as heirs or as disinherited. Man kana taqiyya stands in front of the gift, worded as a life seen whole, and only Allah, who knows how each life ends, knows who answered to it. What the verse hands the living is the description, and beside it the door of 19:60, still open to whoever repents, believes and does good.",
+            "bn": "আয়াতটি কীভাবে কাজে লাগানো যায়, তাও এখান থেকে ঠিক হয়। কোনো পাঠককে এ আয়াত বলে না যে সে ওয়ারিস। অন্য কাউকে ওয়ারিস বা বঞ্চিত বলে ঘোষণা করার অধিকারও কাউকে দেয় না। মান কানা তাকিয়্যা কথাটি দানের সামনে দাঁড়িয়ে আছে, আর তা বলা হয়েছে গোটা জীবনকে সামনে রেখে। কার জীবন কীভাবে শেষ হবে, তা জানেন কেবল আল্লাহ। তাই কে এ বর্ণনার জবাব দিতে পেরেছে, তাও তিনিই জানেন। জীবিতদের হাতে আয়াত তুলে দেয় বর্ণনাটুকু, আর পাশে ১৯:৬০ আয়াতের দরজা, যা তওবা করা, ঈমান আনা আর নেক আমল করা মানুষের জন্য এখনো খোলা।"
+          },
+          {
+            "en": "For the reader, then, the verse is less an announcement than a measure. The question it leaves is the one Ibn Kathir's portrait sharpens: does my obedience hold in ease and in hardship alike, and what do I do with my anger when I am wronged? The Garden is described in 19:61 and 19:62 so that it may be longed for; this verse tells whoever longs for it what to become. The giving, from first to last, remains with Allah.",
+            "bn": "পাঠকের কাছে তাই আয়াতটি ঘোষণার চেয়ে বেশি একটি মাপকাঠি। ইবন কাসীরের আঁকা ছবি যে প্রশ্নটাকে আরও ধারালো করে, আয়াত সেটাই রেখে যায়: সুদিনে আর দুর্দিনে আমার আনুগত্য কি একই রকম টিকে থাকে? অন্যায়ের শিকার হলে আমার রাগ নিয়ে আমি কী করি? ১৯:৬১ ও ১৯:৬২ আয়াতে জান্নাতের বর্ণনা এসেছে, যাতে মানুষ তা পেতে চায়। আর যে তা পেতে চায়, এ আয়াত তাকে বলে দেয় তাকে কেমন হতে হবে। দেওয়ার কাজটা শুরু থেকে শেষ পর্যন্ত আল্লাহরই হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:65": {
     "sections": [
       {

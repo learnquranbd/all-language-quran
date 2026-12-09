@@ -47953,6 +47953,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever you speak of as yours will pass back to Allah, and you will come to Him alone; invest now in the deeds that do not stay behind.",
     "lessonBn": "যা কিছুকে আপনি নিজের বলেন, সবই আল্লাহর কাছে ফিরে যাবে, আর আপনি তাঁর কাছে আসবেন একা। তাই এখনই এমন আমলে মন দিন যা পেছনে পড়ে থাকে না।"
+  },
+  "19:63": {
+    "reflectionEn": "Nine words close the picture of the Garden: that is the Garden which We give as an inheritance to those of Our servants who were God-fearing. The word chosen is inheritance. An heir does not buy the estate; it comes to him from the one who leaves it. Here the giver is Allah, the heirs are named first as His servants, and one condition stands in front of the gift: whoever was taqiyy, guarding against His displeasure by doing what He commanded and leaving what He forbade. The verse follows a generation who let the prayer go, and a door left open for whoever repents. It does not tell me that I am an heir. It tells me what an heir was.",
+    "reflectionBn": "নয়টি শব্দে জান্নাতের ছবি শেষ হয়: এই সেই জান্নাত, আমার বান্দাদের মধ্যে যারা মুত্তাকী ছিল, যার উত্তরাধিকারী আমি তাদের করি। শব্দটা বেছে নেওয়া হয়েছে উত্তরাধিকার। ওয়ারিস সম্পত্তি কিনে নেয় না, যিনি রেখে যান তাঁর কাছ থেকে তা তার হাতে আসে। এখানে দাতা আল্লাহ। উত্তরাধিকারীদের প্রথমে পরিচয় দেওয়া হয়েছে তাঁর বান্দা বলে। আর দানের সামনে দাঁড়িয়ে আছে একটিই শর্ত: যে তাকী ছিল, তাঁর হুকুম পালন করে আর নিষেধ ছেড়ে তাঁর অসন্তুষ্টি থেকে নিজেকে বাঁচিয়ে চলেছে। আয়াতটি আসে এমন এক প্রজন্মের পরে, যারা নামায হারিয়েছিল, আর তওবাকারীর জন্য খোলা রাখা এক দরজার পরে। আয়াত আমাকে বলে না যে আমি ওয়ারিস। বলে, ওয়ারিস কেমন মানুষ ছিল।",
+    "pointsEn": [
+      "If the Garden is given as an inheritance, what in my life right now matches the description of an heir, and what does not?",
+      "Does my obedience look the same when things are easy as it does when they are hard?",
+      "Whose wrong against me am I still holding, when holding back anger and pardoning people are part of what taqwa looks like?",
+      "When I speak of the Garden, do I speak of something I am owed, or of something my Lord gives?",
+      "The verse says the heirs were God-fearing. Read back from its end, what would I want my life to have been?"
+    ],
+    "pointsBn": [
+      "জান্নাত যদি উত্তরাধিকার হিসেবে দেওয়া হয়, তবে আমার এখনকার জীবনের কোন অংশ ওয়ারিসের বর্ণনার সঙ্গে মেলে, আর কোন অংশ মেলে না?",
+      "সুসময়ে আমার আনুগত্য যেমন থাকে, দুঃসময়েও কি তেমনই থাকে?",
+      "রাগ সামলানো আর মানুষকে মাফ করা তাকওয়ারই চেহারা। তবু কার অন্যায় আমি এখনো মনে পুষে রেখেছি?",
+      "জান্নাতের কথা বলার সময় আমি কি এমনভাবে বলি যেন তা আমার পাওনা, নাকি আমার রবের দান হিসেবে?",
+      "আয়াত বলছে, ওয়ারিসরা মুত্তাকী ছিল। জীবনের শেষ থেকে ফিরে তাকালে আমার জীবনটা কেমন হয়েছে বলে দেখতে চাইব?"
+    ],
+    "lessonEn": "The Garden reaches its heirs as Allah's gift, and one condition stands before it: taqwa, kept in ease and in hardship. Work at the description, and leave the verdict with Him.",
+    "lessonBn": "জান্নাত ওয়ারিসদের কাছে পৌঁছায় আল্লাহর দান হয়ে, আর তার সামনে একটিই শর্ত: সুসময়ে ও দুঃসময়ে ধরে রাখা তাকওয়া। বর্ণনাটা নিজের মধ্যে গড়ে তুলুন, আর রায় তাঁর হাতে ছেড়ে দিন।"
   }
 };
 
