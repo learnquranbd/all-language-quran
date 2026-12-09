@@ -911,6 +911,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Link in the Chain",
+          "bn": "শিকলের শেষ কড়া"
+        },
+        "p": [
+          {
+            "en": "The surah opened with the believers who will inherit Firdaus (23:10 and 23:11). Then 23:12 turned to the making of a human being, and since then its main steps have been fastened to one another by a single word, thumma, then. Then We placed him as a drop in a firm lodging (23:13). Then We made the drop a clot, and then brought him into being as another creation (23:14). Then, after that, you will surely die (23:15). And then this verse, the last link: thumma innakum yawma l-qiyamati tub'athun, then on the Day of Resurrection you will be raised.",
+            "bn": "সূরার শুরু হয়েছিল সেই মুমিনদের কথা দিয়ে, যারা ফিরদাউসের উত্তরাধিকারী হবে (২৩:১০ ও ২৩:১১)। তারপর ২৩:১২ আয়াত মানুষ বানানোর কথায় ফিরল। সেখান থেকে বড় ধাপগুলো একটা আরেকটার সঙ্গে জোড়া লেগেছে একটিমাত্র শব্দে: সুম্মা, তারপর। তারপর আমি তাকে শুক্রবিন্দু করে রাখলাম এক নিরাপদ আধারে (২৩:১৩)। তারপর শুক্রবিন্দুকে বানালাম জমাট রক্ত, আর শেষে তাকে গড়ে তুললাম আরেক সৃষ্টিতে (২৩:১৪)। এরপর আসে মৃত্যু: তারপর তোমরা অবশ্যই মরবে (২৩:১৫)। আর তারপর এই আয়াত, শিকলের শেষ কড়া: সুম্মা ইন্নাকুম ইয়াওমাল কিয়ামাতি তুব'আসূন, তারপর কিয়ামতের দিন তোমাদের ওঠানো হবে।"
+          },
+          {
+            "en": "The commentators say little about the verse itself, and what they say shows where it sits. Al-Qurtubi's whole note is one line: then He told of the raising after death, and said, then on the Day of Resurrection you will be raised. Al-Baghawi simply repeats the verse. Both treat it as news, a report of what is coming, placed straight after the report of death. The stages in the womb belong to 23:14, and the deniers' question about crumbled bones comes later, at 23:35. This verse's own work is the step after the grave.",
+            "bn": "আয়াতটি নিয়ে তাফসীরকারেরা কথা বলেছেন অল্প, তবে সেই অল্প কথাতেই বোঝা যায় এর জায়গা কোথায়। কুরতুবীর পুরো টীকা একটিমাত্র লাইনের: তারপর তিনি মৃত্যুর পরের পুনরুত্থানের খবর দিলেন এবং বললেন, তারপর কিয়ামতের দিন তোমাদের ওঠানো হবে। বাগাভী শুধু আয়াতটি আবার উল্লেখ করেন। দুজনেই একে দেখেন খবর হিসেবে, সামনে যা আসছে তার সংবাদ, যা বসানো হয়েছে মৃত্যুর সংবাদের ঠিক পরে। মাতৃগর্ভের ধাপগুলোর আলোচনা ২৩:১৪ আয়াতের। আর চূর্ণ হাড় নিয়ে অস্বীকারকারীদের প্রশ্ন আসবে পরে, ২৩:৩৫ আয়াতে। এ আয়াতের নিজের কাজ কবরের পরের ধাপটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sentences Cut Alike",
+          "bn": "একই ছাঁচের দুই বাক্য"
+        },
+        "p": [
+          {
+            "en": "Set the last two verses side by side. Thumma innakum ba'da dhalika la-mayyitun: then after that you will surely die. Thumma innakum yawma l-qiyamati tub'athun: then on the Day of Resurrection you will be raised. Both open with the same two words, then, indeed you. Both name a time, and both close on what will happen to you. Each is five Arabic words long. And both speak to you directly, after three verses that described the making of a human being from the outside, as him: We placed him, We brought him into being.",
+            "bn": "শেষ দুটি আয়াত পাশাপাশি রেখে দেখুন। সুম্মা ইন্নাকুম বা'দা যালিকা লামাইয়িতূন: তারপর, এর পরে তোমরা অবশ্যই মরবে। সুম্মা ইন্নাকুম ইয়াওমাল কিয়ামাতি তুব'আসূন: তারপর কিয়ামতের দিন তোমাদের ওঠানো হবে। দুটিই শুরু হয় একই দুই শব্দে, তারপর নিশ্চয়ই তোমরা। দুটিতেই একটা সময়ের নাম আছে, আর দুটিই শেষ হয় তোমাদের সঙ্গে কী ঘটবে তা দিয়ে। আরবিতে প্রতিটি আয়াত পাঁচ শব্দের। আরেকটা মিল আছে। আগের তিনটি আয়াতে মানুষ তৈরির বর্ণনা এসেছিল বাইরে থেকে, তাকে বলে: আমি তাকে রাখলাম, আমি তাকে গড়লাম। এ দুই আয়াতে কথা সরাসরি আপনাকে।"
+          },
+          {
+            "en": "Two differences are visible in the Arabic. The verse on death puts an emphatic la- on its last word, and that word, mayyitun, describes a state: you are ones who will die. The verse on the raising has no la-, and it ends on a verb in the passive, tub'athun, you will be raised, without naming who raises. None of the commentaries fetched for this verse remarks on either difference, so they are noted here as features of the text and left unexplained. What the grammar does show is that the raising is done to them, not by them.",
+            "bn": "আরবিতে দুটি পার্থক্য চোখে পড়ে। মৃত্যুর আয়াতে শেষ শব্দের শুরুতে জোর দেওয়ার 'লা' বসেছে, আর সেই শব্দ, মাইয়িতূন, একটা অবস্থা বোঝায়: তোমরা মরণশীল, মরবেই। পুনরুত্থানের আয়াতে কোনো 'লা' নেই। সেটা শেষ হয় কর্মবাচ্যের এক ক্রিয়ায়, তুব'আসূন, তোমাদের ওঠানো হবে। কে ওঠাবেন, তা বলা হয়নি। এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই এ দুই পার্থক্য নিয়ে কিছু বলে না। তাই এখানে এগুলো শুধু পাঠের বৈশিষ্ট্য হিসেবে উল্লেখ থাকল, ব্যাখ্যা ছাড়া। তবে ব্যাকরণ এটুকু দেখায়: ওঠানোটা তাদের সঙ্গে ঘটবে, তারা নিজেরা উঠবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Dying While Still Alive",
+          "bn": "বেঁচে থেকেই মরণশীল"
+        },
+        "p": [
+          {
+            "en": "The text filed under this verse in at-Tabari's commentary is in fact his note on 23:15, and it explains that verse's word for the dying. Mayyitun was said, he writes, because it is news of a state that will come upon them and has not yet come. The Arabs say of a man who has not died that he is ma'it, and mayyit before long, but they do not call a man who has already died ma'it. In the same way, he adds, the Arabs use that form of a man who will covet what you have tomorrow, before he has done so.",
+            "bn": "তাবারীর তাফসীরে এ আয়াতের জায়গায় যে লেখা রাখা আছে, তা আসলে ২৩:১৫ আয়াত নিয়ে তাঁর টীকা। সেখানে তিনি ওই আয়াতের মরণশীল শব্দটির ব্যাখ্যা দেন। তাঁর ভাষায়, মাইয়িতূন বলা হয়েছে কারণ এটা এমন এক অবস্থার খবর, যা তাদের উপর আসবে, কিন্তু এখনো আসেনি। আরবরা যে মরেনি তার সম্পর্কে বলে, সে মা'ইত, অল্প দিনের মধ্যেই মাইয়িত। কিন্তু যে মারা গেছে, তাকে তারা মা'ইত বলে না। তিনি আরও বলেন, যে লোক আগামীকাল আপনার জিনিসের প্রতি লোভ করবে কিন্তু এখনো করেনি, তার বেলাতেও আরবরা শব্দের ওই রূপটাই ব্যবহার করে।"
+          },
+          {
+            "en": "Read with at-Tabari's note, the two verses speak to the living about what they are about to become. You, who are alive and listening, are already called the dying, and in the next breath you are told you will be raised, though you have not yet died. Both pieces of news arrive early, which is the only time news of this kind is of any use. The dead cannot act on being told they will die, and on the Day itself nobody needs telling that they have been raised.",
+            "bn": "তাবারীর টীকা মাথায় রেখে পড়লে দেখা যায়, দুই আয়াতই জীবিত মানুষকে বলছে তারা কী হতে চলেছে। আপনি বেঁচে আছেন, শুনছেন, অথচ আপনাকে এখনই মরণশীল বলা হচ্ছে। পরের নিঃশ্বাসেই বলা হচ্ছে, আপনাকে ওঠানো হবে, যদিও আপনি এখনো মারাই যাননি। দুটি খবরই আসছে আগেভাগে। আর এমন খবর কাজে লাগে কেবল আগেভাগে পেলেই। মৃত মানুষকে তার মৃত্যুর খবর দিলে সে আর কিছু করতে পারে না। আর কিয়ামতের দিন কাউকে বলে দিতে হবে না যে তাকে ওঠানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day Named for Standing",
+          "bn": "দাঁড়ানোর নামে যে দিন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the Day of Resurrection with three phrases in a row. It is the later bringing-into-being; it is yawm al-ma'ad, the Day of Return; and it is qiyam al-arwah wa-l-ajsad, the standing up of souls and bodies. His word qiyam, standing, comes from the same root as qiyama, and set beside it, his gloss lets the name of the Day be read by what happens on it. The abridged English rendering of his commentary puts it as the day when souls are restored to their bodies. Either way, the raising he describes is of the whole person.",
+            "bn": "কিয়ামতের দিনের ব্যাখ্যায় ইবন কাসীর পরপর তিনটি কথা বলেন। এটা পরবর্তী সৃষ্টি। এটা ইয়াওমুল মা'আদ, ফিরে আসার দিন। আর এটা কিয়ামুল আরওয়াহি ওয়াল আজসাদ, রূহ ও দেহের উঠে দাঁড়ানো। তাঁর শব্দ কিয়াম, মানে দাঁড়ানো, এসেছে কিয়ামাহ শব্দের একই ধাতু থেকে। তাই তাঁর ব্যাখ্যা পাশে রাখলে দিনটির নাম পড়া যায় সেদিন যা ঘটবে তা দিয়ে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি রূপে কথাটা এসেছে এভাবে: যেদিন রূহগুলো দেহে ফিরিয়ে দেওয়া হবে। যেভাবেই পড়ুন, তিনি যে ওঠানোর কথা বলছেন তা গোটা মানুষের।"
+          },
+          {
+            "en": "Al-Muyassar fills in the distance between the two verses: then you, after death and the passing away of this world, will be raised on the Day of Resurrection, alive, from your graves, for the reckoning and the recompense. Two things are added there. The world itself comes to an end before the raising, and those raised come out of their graves alive. The verse crosses all of that with one word, thumma. A reader who pauses on it can feel how much ground that small word covers: every grave from the first to the last, and the end of the world.",
+            "bn": "দুই আয়াতের মাঝের দূরত্বটা মুয়াসসার ভরে দেয়: তারপর মৃত্যু আর দুনিয়ার অবসানের পরে কিয়ামতের দিন তোমাদের কবর থেকে জীবিত ওঠানো হবে, হিসাব ও প্রতিদানের জন্য। এখানে দুটি কথা যোগ হলো। ওঠানোর আগে দুনিয়াটাই শেষ হয়ে যাবে। আর যাদের ওঠানো হবে, তারা কবর থেকে বের হবে জীবিত অবস্থায়। আয়াত এই পুরো পথ পার হয়েছে একটিমাত্র শব্দে, সুম্মা। এখানে একটু থামলে টের পাওয়া যায়, ছোট্ট শব্দটা কত দূর জুড়ে আছে: প্রথম কবর থেকে শেষ কবর পর্যন্ত, আর দুনিয়ার শেষ পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Into Being Twice",
+          "bn": "দুবার অস্তিত্বে আনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's first word for the raising is an-nash'a al-akhira, the later bringing-into-being, and he supports it with 29:20, a verse that uses the same phrase. The abridged English version of his commentary spells out the sequence it sees in 23:15 and 23:16: after first being created from nothing, you will eventually die, and then you will be created anew. In his reading the raising is itself a making, the second of two, and 29:20 says it is Allah who brings it forth, as He brought forth the first.",
+            "bn": "পুনরুত্থান বোঝাতে ইবন কাসীরের প্রথম শব্দ আন-নাশআতুল আখিরাহ, পরবর্তী সৃষ্টি। এর সমর্থনে তিনি আনেন ২৯:২০ আয়াত, যেখানে ঠিক এই শব্দবন্ধটিই আছে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি রূপ ২৩:১৫ ও ২৩:১৬ আয়াতের ধারাটা খুলে বলে: প্রথমে শূন্য থেকে সৃষ্টি, তারপর একসময় মৃত্যু, তারপর নতুন করে সৃষ্টি। তাঁর পাঠে পুনরুত্থান নিজেই এক নতুন বানানো, দুটির মধ্যে দ্বিতীয়টি। আর ২৯:২০ আয়াত বলে, এটা অস্তিত্বে আনবেন আল্লাহ, যেমন প্রথমটিও তিনিই এনেছিলেন।"
+          },
+          {
+            "en": "His word is worth a second look. Nash'a comes from the same root as ansha'nahu in 23:14: then We brought him into being as another creation. Ibn Kathir does not draw that connection himself in the text fetched for this verse, but it is plain in the Arabic. One family of words names what 23:14 calls another creation, the turn that makes a formed body into a person, and names the making again of the dead. A reader who holds the two together sees one kind of act at the start of a life and again after its end.",
+            "bn": "তাঁর শব্দটা আরেকবার দেখার মতো। নাশআহ এসেছে ২৩:১৪ আয়াতের আনশা'নাহু শব্দের একই ধাতু থেকে: তারপর আমি তাকে গড়ে তুললাম আরেক সৃষ্টিতে। এ আয়াতের জন্য আনা লেখায় ইবন কাসীর নিজে এ যোগসূত্র টানেননি। কিন্তু আরবিতে তা স্পষ্ট। একই শব্দ-পরিবার দুটি জিনিসের নাম দেয়। একটি হলো ২৩:১৪ আয়াতে যাকে আরেক সৃষ্টি বলা হয়েছে, গড়া দেহের মানুষ হয়ে ওঠার সেই মোড়। অন্যটি মৃতদের আবার বানানো। দুটোকে একসঙ্গে ধরলে দেখা যায়, একই ধরনের কাজ আছে জীবনের শুরুতে, আবার জীবন শেষ হওয়ার পরেও।"
+          },
+          {
+            "en": "There is also a difference of proportion. The first making took three verses, stage after stage: drop, clot, lump, bones, flesh, and then another creation. The second making takes five words and offers no stages at all. The passage does not argue for it at length, and it does not need to. It has just shown, in detail the listener can recognise from his own life, the same Maker doing the first; the second is stated on the strength of the first, and the reader is left to see the connection.",
+            "bn": "অনুপাতেও একটা পার্থক্য আছে। প্রথম সৃষ্টির বর্ণনায় লেগেছে তিনটি আয়াত, ধাপের পর ধাপ: শুক্রবিন্দু, জমাট রক্ত, মাংসপিণ্ড, হাড়, মাংস, তারপর আরেক সৃষ্টি। দ্বিতীয় সৃষ্টির জন্য পাঁচটি শব্দ, কোনো ধাপের উল্লেখ নেই। আয়াত এর পক্ষে লম্বা যুক্তি দেয় না, দেওয়ার দরকারও নেই। এইমাত্র সে দেখিয়েছে, একই স্রষ্টা প্রথমটি করেছেন, আর তার খুঁটিনাটি শ্রোতা নিজের জীবন থেকেই চেনে। দ্বিতীয়টির কথা বলা হয়েছে প্রথমটির জোরে। যোগসূত্রটা খুঁজে নেওয়ার দায় পাঠকের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised in Order to Be Repaid",
+          "bn": "ওঠানো হবে প্রতিদানের জন্য"
+        },
+        "p": [
+          {
+            "en": "The verse says only that you will be raised. Every commentator who says more says what for, and they say it in nearly the same words. Ibn Kathir: He will bring all creatures to account and pay every doer his deed in full, if good then good, and if evil then evil. Al-Muyassar: for the reckoning and the recompense. As-Sa'di: and you will be recompensed for your deeds, the good of them and the bad. Ma'arif al-Qur'an: so that his deeds in this world may be weighed, and he sent to Paradise or Hell as he deserves.",
+            "bn": "আয়াত শুধু বলে, তোমাদের ওঠানো হবে। যে তাফসীরকারই এর বেশি বলেছেন, তিনি বলেছেন কেন ওঠানো হবে, আর প্রায় একই ভাষায়। ইবন কাসীর: তিনি সব সৃষ্টির হিসাব নেবেন এবং প্রত্যেক আমলকারীকে তার আমলের পুরো প্রতিদান দেবেন, ভালো হলে ভালো, মন্দ হলে মন্দ। মুয়াসসার: হিসাব ও প্রতিদানের জন্য। সা'দী: তোমাদের আমলের প্রতিদান দেওয়া হবে, ভালোগুলোর এবং মন্দগুলোর। মাআরিফুল কুরআন: যাতে দুনিয়ায় করা তার আমল ওজন করা হয়, আর যার যা প্রাপ্য, সে অনুযায়ী তাকে জান্নাতে বা জাহান্নামে পাঠানো হয়।"
+          },
+          {
+            "en": "There is no disagreement here to report. The commentators differ only in what they lean on. Ibn Kathir's verb is yuwaffi, to pay in full, a word that leaves no part of the deed out of the payment, however long the grave lies between the two. As-Sa'di names the good and the bad side by side, so that neither is forgotten. Ma'arif speaks of weighing and of the two destinations. And Ma'arif closes its note with a plain sentence about the whole passage: this is how a man's life would end.",
+            "bn": "এখানে কোনো মতভেদ নেই। পার্থক্য শুধু কে কোন দিকে জোর দেন তাতে। ইবন কাসীরের ক্রিয়া ইউওয়াফফী, পুরোপুরি পরিশোধ করা। শব্দটা আমলের কোনো অংশকে প্রতিদানের বাইরে রাখে না, আমল আর প্রতিদানের মাঝে কবরে যত দিনই কাটুক। সা'দী ভালো আর মন্দকে পাশাপাশি রাখেন, যাতে কোনোটাই বাদ না পড়ে। মাআরিফ বলে ওজনের কথা আর দুই গন্তব্যের কথা। আর পুরো বর্ণনা নিয়ে মাআরিফ তার টীকা শেষ করে এক সাদামাটা বাক্যে: মানুষের জীবন এভাবেই শেষ হবে।"
+          },
+          {
+            "en": "Put together, the commentators turn the verse from a fact about bodies into an appointment. Death closes a life but not its record. What a person did, and what he left undone, stays owed until the Day it is weighed. The verse itself is addressed to you rather than described from outside. A report that the dead will rise could be filed away; a sentence that says you will be raised, followed at once by the reckoning, asks the listener what he is bringing.",
+            "bn": "সব মিলিয়ে তাফসীরকারেরা আয়াতটিকে দেহ নিয়ে একটা তথ্য থেকে বদলে দেন এক নির্ধারিত সাক্ষাতে। মৃত্যু জীবনকে শেষ করে, কিন্তু জীবনের হিসাবের খাতা বন্ধ করে না। মানুষ যা করেছে, আর যা করেনি, তা পাওনা হয়ে থাকে, যতদিন না সেদিন ওজন করা হয়। আয়াতও বাইরে থেকে বর্ণনা না দিয়ে সরাসরি আপনাকে বলছে। মৃতেরা উঠবে, এমন খবর শুনে তুলে রাখা যায়। কিন্তু যে বাক্য বলে, আপনাকে ওঠানো হবে, আর তার পরেই আসে হিসাব, সে বাক্য শ্রোতাকে জিজ্ঞেস করে: সঙ্গে কী নিয়ে যাচ্ছেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As-Sa'di's Companion Passage",
+          "bn": "সা'দীর পাশে রাখা আয়াতগুলো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at the recompense. Beside this verse he sets a passage from Surat al-Qiyama, 75:36 to 75:40. It asks whether man supposes he will be left suda, without purpose; recalls that he was a drop of emitted fluid, then a clot, which was then formed and proportioned and made into the two sexes, male and female; and ends by asking whether He who did that is not able to give life to the dead. He quotes it whole and adds no comment of his own.",
+            "bn": "সা'দী প্রতিদানের কথায় থামেন না। এ আয়াতের পাশে তিনি রাখেন সূরা কিয়ামাহর ৭৫:৩৬ থেকে ৭৫:৪০ আয়াত। সেখানে প্রশ্ন করা হয়েছে, মানুষ কি ভাবে তাকে সুদা, উদ্দেশ্যহীন অবস্থায় ছেড়ে দেওয়া হবে? তারপর মনে করিয়ে দেওয়া হয়েছে, সে ছিল নিক্ষিপ্ত বীর্যের এক ফোঁটা, তারপর জমাট রক্ত, তারপর তাকে গড়া হলো, সুঠাম করা হলো, তা থেকে বানানো হলো দুই জোড়া, নর ও নারী। শেষে প্রশ্ন: যিনি এসব করেছেন, তিনি কি মৃতকে জীবিত করতে সক্ষম নন? সা'দী আয়াতগুলো পুরো উদ্ধৃত করেন, নিজের কোনো মন্তব্য যোগ করেন না।"
+          },
+          {
+            "en": "The pairing speaks for itself. The passage in Surat al-Qiyama runs in the same order as this surah, drop, clot, forming, and arrives at the same place, the dead given life. Placed here without comment, it lets 23:12 to 23:16 be read as one argument: the first making, which no listener can deny, is the evidence for the second. And the opening question of 75:36 names what the alternative would mean. A life that ends in the grave with nothing after it would be a life left without purpose, its good unrewarded and its wrongs unanswered.",
+            "bn": "এই জোড়া নিজেই কথা বলে। সূরা কিয়ামাহর আয়াতগুলো চলে এ সূরার একই ক্রমে: শুক্রবিন্দু, জমাট রক্ত, গড়ন। আর পৌঁছায় একই জায়গায়: মৃতকে জীবন দেওয়া। মন্তব্য ছাড়াই আয়াতগুলো এখানে বসানোয় ২৩:১২ থেকে ২৩:১৬ আয়াতকে একটি যুক্তি হিসেবে পড়া যায়। প্রথম সৃষ্টি, যা কোনো শ্রোতা অস্বীকার করতে পারে না, সেটাই দ্বিতীয় সৃষ্টির প্রমাণ। আর ৭৫:৩৬ আয়াতের শুরুর প্রশ্নটি দেখিয়ে দেয় বিকল্পটা কী দাঁড়াত। যে জীবন কবরে গিয়ে শেষ, তার পরে আর কিছু নেই, সে জীবন হতো উদ্দেশ্যহীন। তার ভালোর কোনো পুরস্কার নেই, অন্যায়ের কোনো জবাব নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Barefoot on That Day",
+          "bn": "সেদিন খালি পায়ে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it; the narrations in Ibn Kathir's grouped passage belong to the earlier verses on Adam and the womb. A sound narration about that Day, not attached to this verse, is in Sahih al-Bukhari (6527): Narrated `Aisha: Allah's Messenger (ﷺ) said, \"The people will be gathered barefooted, naked, and uncircumcised.\" I said, \"O Allah's Messenger (ﷺ)! Will the men and the women look at each other?\" He said, \"The situation will be too hard for them to pay attention to that.\"",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীরের একত্রে আলোচিত অংশে যে বর্ণনাগুলো আছে, সেগুলো আদম (আঃ) ও মাতৃগর্ভ নিয়ে আগের আয়াতগুলোর। সেই দিন নিয়ে একটি সহীহ বর্ণনা আছে সহীহ বুখারীতে (৬৫২৭), তবে তা এ আয়াতের সঙ্গে যুক্ত নয়। আয়েশা (রাঃ) বলেন, আল্লাহর রাসূল ﷺ বললেন, \"তোমাদের একত্র করা হবে খালি পায়ে, বস্ত্রহীন, খতনাবিহীন অবস্থায়।\" আমি বললাম, \"হে আল্লাহর রাসূল, নারী আর পুরুষ কি একে অপরের দিকে তাকাবে?\" তিনি বললেন, \"ব্যাপারটা তখন এত কঠিন হবে যে সেদিকে মন দেওয়ার কারও অবস্থা থাকবে না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Her question is the question of someone who lives in this world, where being seen matters a great deal. His answer measures the Day by what it pushes out of people's minds. What fills a life here, how we look, who is watching, will not even be noticed there. The verse said you will be raised; the narration shows what the raised will not be busy with, and it is each other.",
+            "bn": "আয়েশা (রাঃ)-এর প্রশ্নটা এই দুনিয়ার মানুষের প্রশ্ন, যেখানে কে কাকে দেখছে, তা অনেক বড় ব্যাপার। নবী ﷺ-এর জবাব দিনটাকে মাপে এই দিয়ে যে, মানুষের মন থেকে সেদিন কী কী সরে যাবে। এখানে যা দিয়ে জীবন ভরে থাকে, কেমন দেখাচ্ছি, কে তাকিয়ে আছে, সেদিন তা চোখেই পড়বে না। আয়াত বলেছে, তোমাদের ওঠানো হবে। আর বর্ণনাটি দেখায়, যাদের ওঠানো হবে তারা কী নিয়ে ব্যস্ত থাকবে না: একে অপরকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back to Sky and Rain",
+          "bn": "আবার আকাশ আর বৃষ্টির কাছে"
+        },
+        "p": [
+          {
+            "en": "Then the surah turns. Ma'arif al-Qur'an notes that what follows is prefaced by a reference to the creation of the skies, and 23:17 speaks of seven paths above you and of a Lord never heedless of His creation. Rain, gardens and livestock follow. The listener who has just been told of his death and his raising is sent back to the world he lives in, to read it again. Every ordinary gift after this verse is a gift to someone who will be raised and asked what he did with it.",
+            "bn": "এরপর সূরা মোড় নেয়। মাআরিফুল কুরআন উল্লেখ করে, সামনের আলোচনার আগে আসে আকাশ সৃষ্টির কথা। ২৩:১৭ আয়াত বলে তোমাদের উপরের সাতটি স্তরের কথা, আর এমন রবের কথা, যিনি নিজের সৃষ্টি সম্পর্কে কখনো অমনোযোগী নন। তারপর আসে বৃষ্টি, বাগান আর গবাদি পশু। যে শ্রোতা এইমাত্র নিজের মৃত্যু আর পুনরুত্থানের খবর শুনল, তাকে ফেরত পাঠানো হয় তার চেনা দুনিয়ায়, নতুন চোখে পড়ার জন্য। এ আয়াতের পরে আসা প্রতিটি সাধারণ নিয়ামত এমন একজনকে দেওয়া, যাকে আবার ওঠানো হবে আর জিজ্ঞেস করা হবে, সে নিয়ামত দিয়ে সে কী করেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "23:18": {
     "sections": [
       {

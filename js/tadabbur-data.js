@@ -49073,6 +49073,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are refused for the truth, carry the wrong to your Lord and ask His help instead of trading insults; a prophet's plea is not yours to aim at anyone.",
     "lessonBn": "সত্যের জন্য প্রত্যাখ্যাত হলে গালির বদলে গালি না দিয়ে অন্যায়ের কথা রবের কাছে নিয়ে যান আর তাঁর সাহায্য চান। নবীর ফরিয়াদ কারও দিকে তাক করার জিনিস নয়।"
+  },
+  "23:16": {
+    "reflectionEn": "The passage has walked you from clay to a drop, from a drop to bones dressed in flesh, and on to a person who can hear and think. Then it named one more step: after that you will die. It would be easy to stop reading there, as if the grave were the last word. It is not. Five short Arabic words add the step after it: then on the Day of Resurrection you will be raised. The One who made you once will make you again, and not for show. The raising is for an account, each deed met with what it earned. If I truly believed my story does not end at the grave, what would I stop putting off?",
+    "reflectionBn": "আয়াতগুলো আপনাকে হাত ধরে নিয়ে এসেছে মাটি থেকে শুক্রবিন্দুতে, শুক্রবিন্দু থেকে মাংসে ঢাকা হাড়ে, তারপর এমন এক মানুষে, যে শোনে আর ভাবে। এরপর আরেকটা ধাপের কথা এল: এরপর তোমরা অবশ্যই মরবে। এখানেই থেমে যাওয়া সহজ, যেন কবরই শেষ কথা। কিন্তু তা নয়। আরবিতে ছোট্ট পাঁচটি শব্দ তার পরের ধাপটা জুড়ে দেয়: তারপর কিয়ামতের দিন তোমাদের ওঠানো হবে। যিনি একবার বানিয়েছেন, তিনিই আবার বানাবেন। আর এ ওঠানো লোক দেখানোর জন্য নয়। এ হলো হিসাবের জন্য, যেখানে প্রতিটি আমল তার প্রাপ্য পাবে। আমি যদি সত্যিই বিশ্বাস করতাম যে আমার কাহিনি কবরে গিয়ে শেষ হয় না, তাহলে কোন কাজগুলো আমি আর ফেলে রাখতাম না?",
+    "pointsEn": [
+      "If my story does not end at the grave, which of my plans quietly assume that it does?",
+      "Which deed from this past week would I be glad to meet again on the Day I am raised, and which would I rather never see?",
+      "When I think about death, do I stop the thought there, or let it carry on to the raising that comes after?",
+      "The One who made me once from a drop will make me again. Which of my doubts or worries does that answer?"
+    ],
+    "pointsBn": [
+      "আমার কাহিনি যদি কবরে গিয়ে শেষ না হয়, তবে আমার কোন পরিকল্পনাগুলো চুপচাপ ধরে নিয়েছে যে সেখানেই শেষ?",
+      "গত এক সপ্তাহের কোন আমলটা কিয়ামতের দিন আবার সামনে পেলে আমি খুশি হব, আর কোনটা কখনো দেখতে চাইব না?",
+      "মৃত্যুর কথা ভাবলে আমি কি সেখানেই ভাবনা থামিয়ে দিই, নাকি তার পরে যে ওঠানো আসছে, সে পর্যন্ত ভাবনাকে যেতে দিই?",
+      "যিনি আমাকে একবার এক ফোঁটা পানি থেকে বানিয়েছেন, তিনিই আবার বানাবেন। আমার কোন সংশয় বা দুশ্চিন্তার জবাব এতে মিলে যায়?"
+    ],
+    "lessonEn": "Death is not the last step of your story. You will be raised and repaid for what you did, so live today as someone who will be asked.",
+    "lessonBn": "মৃত্যু আপনার কাহিনির শেষ ধাপ নয়। আপনাকে আবার ওঠানো হবে আর যা করেছেন তার প্রতিদান দেওয়া হবে। তাই আজকের দিনটা কাটান এমন মানুষের মতো, যাকে জিজ্ঞেস করা হবে।"
   }
 };
 
