@@ -43799,6 +43799,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Worship Allah with justice, a face set towards Him and a sincere call, and live knowing you will return to Him as He first made you.",
     "lessonBn": "ইনসাফ, তাঁর দিকে স্থির মুখ আর খাঁটি ডাক নিয়ে আল্লাহর ইবাদত করুন, আর মনে রেখে বাঁচুন যে তিনি যেভাবে প্রথম বানিয়েছেন, সেভাবেই তাঁর কাছে ফিরবেন।"
+  },
+  "7:71": {
+    "reflectionEn": "They had dared him: bring what you threaten, if you are truthful. His answer does not take up the dare. He tells them that displeasure and anger from their Lord have already come down on them, and then he asks what they are really defending: names. Names they and their fathers gave to things, with no proof from Allah behind any of them. A name can be inherited, repeated and fought for long after anyone has checked what stands behind it. Then he says: wait, and I am waiting with you. Both sides wait, but not for the same thing. So I look at what I defend most fiercely. Have I ever asked what proof it rests on? And when I wait on Allah's decision, what am I waiting for?",
+    "reflectionBn": "তারা তাঁকে চ্যালেঞ্জ ছুড়েছিল: সত্যবাদী হলে যে শাস্তির ভয় দেখাচ্ছ, তা নিয়ে এসো। তাঁর জবাব সেই চ্যালেঞ্জের পেছনে ছোটে না। তিনি জানিয়ে দেন, তাদের রবের অসন্তোষ আর ক্রোধ তাদের উপর নেমে এসেছে। তারপর প্রশ্ন করেন, আসলে তারা কিসের পক্ষে লড়ছে? কতগুলো নামের পক্ষে। নামগুলো তারা আর তাদের বাপ-দাদারা কিছু জিনিসের গায়ে বসিয়েছে, অথচ একটির পেছনেও আল্লাহর পাঠানো কোনো প্রমাণ নেই। নাম উত্তরাধিকারে পাওয়া যায়, বারবার মুখে আওড়ানো যায়, তার জন্য ঝগড়াও করা যায়, পেছনে আসলে কী আছে তা কেউ যাচাই না করলেও। তারপর তিনি বলেন: অপেক্ষা কর, আমিও তোমাদের সঙ্গে অপেক্ষা করছি। দুই পক্ষই অপেক্ষায়, কিন্তু একই জিনিসের জন্য নয়। তাই নিজের দিকে তাকাই। যে জিনিসের পক্ষে আমি সবচেয়ে জোরে লড়ি, তার প্রমাণ কী, কখনো কি জিজ্ঞেস করেছি? আর আল্লাহর ফয়সালার অপেক্ষায় যখন থাকি, আমি আসলে কিসের অপেক্ষা করি?",
+    "pointsEn": [
+      "Which belief or habit do I defend mainly because my family always held it, and have I ever asked what proof stands behind it?",
+      "When someone dares me to prove what I warn about, do I chase the taunt, or bring the talk back to what matters?",
+      "Which of the labels I use for people, for things or for success has a name but nothing real behind it?",
+      "Have I ever argued hardest for something exactly where I had the least evidence for it?",
+      "When I wait for an outcome only Allah can decide, is my waiting closer to dread or to hope, and what would move it?"
+    ],
+    "pointsBn": [
+      "কোন বিশ্বাস বা অভ্যাসের পক্ষে আমি লড়ি মূলত এই কারণে যে আমার পরিবার বরাবর তা মেনে এসেছে? তার পেছনে কোন প্রমাণ আছে, কখনো কি খুঁজে দেখেছি?",
+      "কেউ যখন আমার সতর্কবাণী প্রমাণ করে দেখাতে চ্যালেঞ্জ করে, আমি কি খোঁচার পেছনে ছুটি, নাকি আলোচনাকে আসল কথায় ফিরিয়ে আনি?",
+      "মানুষ, জিনিসপত্র বা সাফল্যের গায়ে আমি যেসব তকমা লাগাই, তার কোনগুলোর নাম আছে, কিন্তু পেছনে সত্যিকারের কিছু নেই?",
+      "যে বিষয়ে আমার প্রমাণ সবচেয়ে কম, ঠিক সেখানেই কি কখনো সবচেয়ে জোরে তর্ক করেছি?",
+      "যে ফলাফল কেবল আল্লাহই ঠিক করবেন, তার অপেক্ষায় থাকার সময় আমার মনে ভয় বেশি, না আশা? কী করলে পাল্লাটা বদলাবে?"
+    ],
+    "lessonEn": "Before you defend an inherited name, ask what proof Allah sent down for it; and when only His decision remains, wait for it as one who hopes for His help.",
+    "lessonBn": "উত্তরাধিকারে পাওয়া কোনো নামের পক্ষে লড়ার আগে জিজ্ঞেস করুন, আল্লাহ তার পক্ষে কী প্রমাণ নাযিল করেছেন; আর যখন শুধু তাঁর ফয়সালা বাকি থাকে, তখন তাঁর সাহায্যের আশা নিয়ে অপেক্ষা করুন।"
   }
 };
 

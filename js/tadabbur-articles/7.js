@@ -5679,6 +5679,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply to a Dare",
+          "bn": "এক চ্যালেঞ্জের জবাব"
+        },
+        "p": [
+          {
+            "en": "The exchange between Hud (AS) and the chiefs of 'Ad has gone back and forth since 7:65. In 7:70 they give their last word: have you come to us so that we worship Allah alone and leave what our fathers used to worship? Then bring us what you promise us, if you are of the truthful. It is a refusal and a dare in one breath, and 7:71 is the prophet's answer to it. 7:72 moves straight to the rescue of him and those with him, and the cutting off of those who denied.",
+            "bn": "হূদ (আঃ) আর আদ জাতির নেতাদের কথা চালাচালি চলছে ৭:৬৫ থেকে। ৭:৭০ আয়াতে তারা শেষ কথা বলে দেয়: তুমি কি এজন্য এসেছ যে আমরা এক আল্লাহর ইবাদত করব আর বাপ-দাদারা যাদের ইবাদত করত তাদের ছেড়ে দেব? সত্যবাদী হলে যে জিনিসের ভয় দেখাচ্ছ, তা নিয়ে এসো। একই নিঃশ্বাসে প্রত্যাখ্যানও, চ্যালেঞ্জও। ৭:৭১ সেই কথারই জবাব। ৭:৭২ সরাসরি চলে যায় তাঁকে ও তাঁর সঙ্গীদের রক্ষা করার কথায়, আর যারা অস্বীকার করেছিল তাদের মূলোৎপাটনের কথায়।"
+          },
+          {
+            "en": "The verse moves in four steps within twenty-five Arabic words. First a statement: rijs and anger have come upon you from your Lord. Then a question: do you dispute with me about names you have named, you and your fathers? Then a judgement on those names: Allah has sent down no authority for them. Then a closing instruction: so wait, I am with you among those who wait. The dare in 7:70 rested on what their fathers worshipped, and the answer picks up the same word. The inheritance they appealed to is exactly what he now puts in question.",
+            "bn": "আরবিতে পঁচিশটি শব্দ, তার ভেতরে চারটি ধাপ। প্রথমে এক ঘোষণা: তোমাদের রবের পক্ষ থেকে তোমাদের উপর রিজস ও ক্রোধ এসে পড়েছে। তারপর এক প্রশ্ন: তোমরা কি আমার সঙ্গে এমন কিছু নাম নিয়ে তর্ক করছ, যা তোমরা আর তোমাদের বাপ-দাদারা রেখেছ? তারপর সেই নামগুলোর উপর রায়: আল্লাহ এগুলোর পক্ষে কোনো দলিল নাযিল করেননি। শেষে এক নির্দেশ: অতএব অপেক্ষা কর, আমিও তোমাদের সঙ্গে অপেক্ষায় আছি। ৭:৭০-এর চ্যালেঞ্জ দাঁড়িয়ে ছিল বাপ-দাদার ইবাদতের উপর। জবাবেও ফিরে এসেছে সেই বাপ-দাদার কথা। যে উত্তরাধিকারের দোহাই তারা দিয়েছিল, তিনি ঠিক সেটাকেই প্রশ্নের মুখে দাঁড় করান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Due, or Already Fallen",
+          "bn": "অবধারিত, নাকি নেমে এসেছে"
+        },
+        "p": [
+          {
+            "en": "Qad waqa'a 'alaykum: the verb is in the past tense, yet the wind that ended 'Ad comes only in the verse after. Ibn Kathir reads waqa'a as wajaba, has become due: rijs and anger from your Lord have become due on you because of this saying of yours. Al-Qurtubi gives the same sense, wajaba, and notes that Arabs say waqa'a al-qawl wa al-hukm, the word and the ruling have fallen, meaning they have become binding. Al-Baghawi joins the two senses in one gloss: wajaba wa nazala, it became due and came down.",
+            "bn": "কাদ ওয়াকাআ আলাইকুম: ক্রিয়াটি অতীত কালের, অথচ যে বাতাস আদ জাতিকে শেষ করে দিল, তার কথা আসে পরের আয়াতে। ইবন কাসীর ওয়াকাআর অর্থ করেন ওয়াজাবা, অর্থাৎ অবধারিত হয়ে গেছে: তোমাদের এই কথার কারণে তোমাদের রবের পক্ষ থেকে রিজস ও ক্রোধ তোমাদের উপর অবধারিত হয়ে গেছে। কুরতুবীও একই অর্থ দেন। তিনি জানান, আরবরা বলে ওয়াকাআল কাওলু ওয়াল হুকমু, অর্থাৎ কথা ও বিধান বাধ্যতামূলক হয়ে গেছে। বাগাভী দুই অর্থ এক জায়গায় জুড়ে দেন: ওয়াজাবা ওয়া নাযালা, অবধারিত হয়েছে এবং নেমে এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi supports this with two parallels where the same verb appears: 7:134, when the rijz fell upon Pharaoh's people, and 27:82, when the word falls upon them and a creature is brought out of the earth. As-Sa'di explains the past tense from the side of causes. It must certainly happen, he says, because its causes have been bound together and the time of ruin has arrived. On this reading the verb treats the outcome as already settled, though the wind itself had not yet come. The sentence had been passed; only its carrying out remained.",
+            "bn": "কুরতুবী এর পক্ষে দুটি সমান্তরাল আয়াত দেখান, যেখানে একই ক্রিয়া এসেছে: ৭:১৩৪, যখন ফিরআউনের লোকদের উপর রিজয নেমে এসেছিল, আর ২৭:৮২, যখন তাদের উপর বাণী সত্য হবে আর মাটি থেকে এক প্রাণী বের করা হবে। সা'দী অতীত কালের ব্যাখ্যা দেন কারণের দিক থেকে। তাঁর কথায়, এটা ঘটবেই, কারণ এর সব কারণ জোট বেঁধে গেছে আর ধ্বংসের সময় এসে গেছে। এই পাঠে ক্রিয়াটি ফলাফলকে মীমাংসিত ধরে নেয়, যদিও বাতাস তখনো আসেনি। রায় ঘোষণা হয়ে গেছে, শুধু কার্যকর হওয়াটা বাকি।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar take the verb more directly. At-Tabari paraphrases Hud's words as: punishment and anger from Allah have come down upon you, using halla, to alight and settle. Al-Muyassar uses the same verb: punishment and anger from your Lord have come down on you. The two readings agree on the outcome, since both end with the punishment of 7:72. They differ over what the past tense is doing in Hud's mouth: announcing a sentence already passed, or describing something already present among them. Both readings are left standing here.",
+            "bn": "তাবারী আর মুয়াসসার ক্রিয়াটিকে আরও সরাসরি নিয়েছেন। তাবারী হূদ (আঃ)-এর কথাকে নিজের ভাষায় বলেন: আল্লাহর পক্ষ থেকে শাস্তি ও ক্রোধ তোমাদের উপর নেমে এসেছে। এখানে তিনি ব্যবহার করেন হাল্লা, যার অর্থ এসে নামা, এসে বসে যাওয়া। মুয়াসসারও একই ক্রিয়া ব্যবহার করে। দুই পাঠ পরিণতির ব্যাপারে একমত, কারণ দুটোই শেষ হয় ৭:৭২-এর শাস্তিতে। মতভেদ শুধু এখানে যে হূদ (আঃ)-এর মুখে অতীত কাল কী কাজ করছে। আগেই ঘোষিত রায়ের খবর দিচ্ছে, নাকি এমন কিছুর বর্ণনা দিচ্ছে যা ইতিমধ্যে তাদের মাঝে উপস্থিত? এখানে দুটো পাঠই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rijs, Rijz and Displeasure",
+          "bn": "রিজস, রিজয ও অসন্তোষ"
+        },
+        "p": [
+          {
+            "en": "What came upon them was rijs wa ghadab. Ghadab is anger, and al-Baghawi glosses it as sakhat, displeasure. Rijs has a wider spread of meanings in the commentaries. Al-Baghawi and al-Qurtubi both say plainly that rijs here is 'adhab, punishment, and the paraphrases of at-Tabari and al-Muyassar also put punishment in its place. On this reading Hud (AS) names two things together, the punishment and the anger, and both are said to come min rabbikum, from your Lord: the same Lord whose worship, alone, they had just refused in 7:70.",
+            "bn": "তাদের উপর এসেছিল রিজস ওয়া গাদাব। গাদাব মানে ক্রোধ, বাগাভী তার ব্যাখ্যা দেন সাখাত, অর্থাৎ অসন্তোষ। রিজস শব্দের অর্থ তাফসীরগুলোতে আরও ছড়ানো। বাগাভী আর কুরতুবী দুজনেই সোজা বলেন, এখানে রিজস মানে আযাব, শাস্তি। তাবারী আর মুয়াসসারের ভাষ্যেও এর জায়গায় শাস্তি শব্দটাই বসেছে। এই পাঠে হূদ (আঃ) একসঙ্গে দুটি জিনিসের নাম নেন: শাস্তি আর ক্রোধ। দুটোই আসছে মিন রব্বিকুম, তোমাদের রবের পক্ষ থেকে। সেই রব, যাঁর একক ইবাদত তারা এইমাত্র ৭:৭০-এ প্রত্যাখ্যান করেছে।"
+          },
+          {
+            "en": "A second view treats rijs as another form of rijz, the word al-Qurtubi's parallel in 7:134 uses for the punishment that fell on Pharaoh's people. At-Tabari reports, from what was related to him about Abu 'Amr ibn al-'Ala', that rijz and rijs carry one meaning, the s and the z having been exchanged, and he lists other words in which the Arabs swapped one letter for another. Al-Baghawi states it in a line: the sin here stands in place of the zay. Ibn Kathir mentions the same view under the words it is said.",
+            "bn": "দ্বিতীয় মতে রিজস হলো রিজয শব্দেরই আরেক রূপ। কুরতুবী যে ৭:১৩৪ আয়াতের উল্লেখ করেছেন, সেখানে ফিরআউনের লোকদের উপর নেমে আসা শাস্তিকে এই রিজযই বলা হয়েছে। তাবারী আবু আমর ইবনুল আলা সম্পর্কে তাঁর কাছে পৌঁছানো বর্ণনা থেকে জানান, রিজয আর রিজস একই অর্থের, শুধু স আর য অক্ষর অদলবদল হয়েছে। আরবরা আরও কোন কোন শব্দে এক অক্ষরের জায়গায় আরেক অক্ষর বসিয়েছে, তিনি তার তালিকাও দেন। বাগাভী এক লাইনে বলেন: এখানে সীন এসেছে যায়-এর বদলে। ইবন কাসীর 'বলা হয়' কথাটি জুড়ে একই মত উল্লেখ করেন।"
+          },
+          {
+            "en": "A third view comes from Ibn 'Abbas (RA). At-Tabari relays it through 'Ali ibn Abi Talha in his report numbered 14808: rijs here means sakhat, displeasure. Ibn Kathir carries the same from Ibn 'Abbas as displeasure and anger. Al-Qurtubi adds a fourth view, again under it is said: that rijs here is the rayn on the heart, the covering that grows over it with the increase of disbelief. The sources lay these four views side by side without ruling between them, and so does this article.",
+            "bn": "তৃতীয় মত ইবন আব্বাস (রাঃ)-এর। তাবারী তাঁর ১৪৮০৮ নম্বর বর্ণনায় আলী ইবন আবী তালহার সূত্রে তা উল্লেখ করেন: এখানে রিজস মানে সাখাত, অসন্তোষ। ইবন কাসীরও ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন, অসন্তোষ ও ক্রোধ অর্থে। কুরতুবী 'বলা হয়' বলে চতুর্থ একটি মত যোগ করেন। সে মতে রিজস হলো অন্তরের উপর জমা রাইন, কুফর বাড়ার সঙ্গে সঙ্গে যে আবরণ মোটা হতে থাকে। সূত্রগুলো এই চারটি মত পাশাপাশি রেখেছে, কোনোটির পক্ষে রায় দেয়নি। এখানেও তা-ই করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names With Nothing Inside",
+          "bn": "ভেতরে ফাঁকা নামগুলো"
+        },
+        "p": [
+          {
+            "en": "Atujadilunani fi asma'in sammaytumuha: do you dispute with me about names you have named? At-Tabari takes jidal as quarrelling: do you contend with me over names you gave to idols that neither harm nor benefit? Al-Baghawi glosses sammaytumuha as wada'tumuha, you set them up, you coined them, and records from the people of tafsir that 'Ad had idols they worshipped and called by different names. Al-Qurtubi agrees that the names belong to the idols they worshipped, which bore various names.",
+            "bn": "আতুজাদিলূনানী ফী আসমাইন সাম্মাইতুমূহা: তোমরা কি আমার সঙ্গে এমন কিছু নাম নিয়ে তর্ক করছ যা তোমরা নিজেরা রেখেছ? তাবারী জিদালের অর্থ ধরেন ঝগড়া: যে মূর্তিগুলো কোনো ক্ষতিও করতে পারে না, উপকারও না, তাদের গায়ে বসানো নাম নিয়ে কি তোমরা আমার সঙ্গে বিবাদ করছ? বাগাভী সাম্মাইতুমূহার ব্যাখ্যা দেন ওয়াদা'তুমূহা, অর্থাৎ তোমরা নিজেরাই এগুলো বানিয়েছ। তাফসীরবিদদের থেকে তিনি জানান, আদ জাতির কিছু মূর্তি ছিল, যাদের তারা পূজা করত আর ভিন্ন ভিন্ন নামে ডাকত। কুরতুবীও বলেন, নামগুলো তাদের পূজিত মূর্তিরই, যাদের নানা নাম ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi then makes the observation the phrase turns on: the name here means the thing named. Hud (AS) is saying the things behind the labels were empty. Al-Qurtubi points to the same wording in 53:23, they are but names you have named, and gives an Arabian example: al-'Uzza is taken from 'izz, might, yet there was no might in it and nothing of divinity. As-Sa'di puts it more sharply. They were arguing over matters with no reality behind them, over idols they had called gods, in which there was not an atom's weight of divinity.",
+            "bn": "এরপর কুরতুবী সেই কথাটি বলেন, যার উপর পুরো বাক্যাংশ দাঁড়িয়ে: এখানে নাম মানে নামের বস্তুটি। হূদ (আঃ) বলছেন, নামের পেছনে যা আছে তা ফাঁকা। কুরতুবী ৫৩:২৩ আয়াতের একই শব্দের দিকে ইশারা করেন: এগুলো কেবল কিছু নাম, যা তোমরা রেখেছ। আরবের একটি উদাহরণও দেন। উয্যা নামটি এসেছে ইয্যু থেকে, যার অর্থ শক্তি ও মর্যাদা। অথচ তার ভেতরে না ছিল শক্তি, না ছিল উলূহিয়্যাতের কিছু। সা'দী আরও ধারালো ভাষায় বলেন, তারা তর্ক করছিল এমন বিষয় নিয়ে যার কোনো বাস্তবতা নেই। যে মূর্তিগুলোকে তারা ইলাহ বলেছে, তাদের মধ্যে উলূহিয়্যাতের এক অণু পরিমাণও ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir, in the English abridgement, relays from Muhammad ibn Ishaq that 'Ad worshipped several idols, naming Suda', Samud and al-Haba'. These names are Ibn Ishaq's report and nothing is built on them here. What the verse itself adds is antum wa aba'ukum, you and your fathers. In 7:70 the chiefs had appealed to what their fathers worshipped as if that settled the matter. The answer turns the appeal around. The fathers named, the sons repeated, and along the whole line no authority had come down from Allah. A name does not grow truer by being handed down.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ মুহাম্মাদ ইবন ইসহাক থেকে জানায়, আদ জাতি কয়েকটি মূর্তির পূজা করত, যেমন সুদা, সামূদ আর হাবা। নামগুলো ইবন ইসহাকের বর্ণনা, এখানে এগুলোর উপর কিছু দাঁড় করানো হচ্ছে না। আয়াত নিজে যা যোগ করে তা হলো আনতুম ওয়া আবাউকুম, তোমরা আর তোমাদের বাপ-দাদারা। ৭:৭০-এ নেতারা বাপ-দাদার ইবাদতের দোহাই দিয়েছিল, যেন তাতেই সব মীমাংসা হয়ে যায়। জবাব সেই দোহাইকেই উল্টে দেয়। বাপেরা নাম রেখেছে, ছেলেরা তা আওড়েছে, অথচ পুরো ধারায় আল্লাহর কাছ থেকে কোনো দলিল নামেনি। হাতবদল হতে হতে কোনো নাম বেশি সত্য হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Authority Never Sent",
+          "bn": "যে দলিল কখনো আসেনি"
+        },
+        "p": [
+          {
+            "en": "Ma nazzala Allahu biha min sultan: Allah has sent down no authority for them. The commentators agree that sultan here is proof. Al-Qurtubi: no proof for you in worshipping them. Al-Baghawi: proof and evidence. Al-Muyassar gives the reason: they are created things that neither harm nor benefit, while the one truly worshipped is the Creator alone. At-Tabari builds the fullest argument. Worship belongs only to the one who harms and benefits, who rewards obedience and punishes disobedience, who provides and withholds. Stone, iron and copper do none of this, except when made into a tool.",
+            "bn": "মা নায্যালাল্লাহু বিহা মিন সুলতান: আল্লাহ এগুলোর পক্ষে কোনো দলিল নাযিল করেননি। তাফসীরকারেরা একমত, এখানে সুলতান মানে প্রমাণ। কুরতুবী বলেন, এগুলোর ইবাদতের পক্ষে তোমাদের কোনো প্রমাণ নেই। বাগাভী বলেন, দলিল ও প্রমাণ। মুয়াসসার কারণটাও বলে দেয়: এগুলো সৃষ্ট বস্তু, ক্ষতিও করতে পারে না, উপকারও না, আর সত্যিকারের মা'বুদ একমাত্র স্রষ্টা। সবচেয়ে পূর্ণ যুক্তি দাঁড় করান তাবারী। ইবাদত পাওয়ার যোগ্য কেবল তিনি, যিনি ক্ষতি ও উপকার করেন, আনুগত্যের প্রতিদান দেন আর নাফরমানির শাস্তি দেন, রিযিক দেন আবার আটকেও রাখেন। পাথর, লোহা বা তামা এর কিছুই করে না, যদি না তা দিয়ে কোনো হাতিয়ার বানানো হয়।"
+          },
+          {
+            "en": "So, at-Tabari concludes, the worshipper of such a thing has no excuse to plead. He cannot say he was following Allah's command, since Allah never permitted it, and he cannot say he hoped for its benefit or feared its harm, now or later. As-Sa'di turns the absence itself into the argument. Had these gods been real, Allah would have sent down an authority for them, so the fact that He sent none is evidence that they are false. For no matter that is sought, he adds, above all the great matters, is left without proofs from Allah that make it plain.",
+            "bn": "তাবারীর উপসংহার তাই এই: এমন বস্তুর পূজারি কোনো অজুহাত দেখাতে পারে না। সে বলতে পারে না যে আল্লাহর হুকুম মেনে এ কাজ করছে, কারণ আল্লাহ এর অনুমতিই দেননি। আবার বলতেও পারে না যে এখন বা পরে এর কাছে উপকারের আশা করেছে বা ক্ষতির ভয় পেয়েছে। সা'দী দলিল না থাকাটাকেই যুক্তি বানিয়ে দেন। এই ইলাহগুলো সত্য হলে আল্লাহ এদের পক্ষে দলিল নাযিল করতেন। কোনো দলিল নাযিল না করাটাই প্রমাণ যে এগুলো বাতিল। তিনি যোগ করেন, মানুষ যা খোঁজে, বিশেষ করে বড় বড় বিষয়, তার কোনোটিই আল্লাহ স্পষ্ট প্রমাণ ছাড়া রেখে দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Two Waitings",
+          "bn": "এক শব্দে দুই অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Fa-ntaziru inni ma'akum mina l-muntazirin: so wait, I am with you among those who wait. Ibn Kathir calls this a threat and a warning from the messenger to his people. Al-Muyassar fills in the object, wait for the punishment to come down on you, for I am waiting with you for its coming, and calls it the utmost in threat. At-Tabari reads it differently: wait for Allah's judgement concerning us and you, for I am waiting with you for His judgement and His final decision between us. Here the waiting is for a verdict, and Hud (AS) stands under it too.",
+            "bn": "ফানতাযিরূ ইন্নী মাআকুম মিনাল মুনতাযিরীন: অতএব অপেক্ষা কর, আমিও তোমাদের সঙ্গে অপেক্ষাকারীদের একজন। ইবন কাসীর একে বলেন রাসূলের পক্ষ থেকে তাঁর জাতির প্রতি হুমকি ও সতর্কবাণী। মুয়াসসার অপেক্ষার বিষয়টি খুলে বলে: তোমাদের উপর শাস্তি নামার অপেক্ষা কর, আমিও তোমাদের সঙ্গে তার অপেক্ষায় আছি। তার মতে এ হুমকির চূড়ান্ত রূপ। তাবারী পড়েন অন্যভাবে: আমাদের আর তোমাদের ব্যাপারে আল্লাহর ফয়সালার অপেক্ষা কর, আমিও তোমাদের সঙ্গে তাঁর ফয়সালা আর চূড়ান্ত মীমাংসার অপেক্ষায় আছি। এখানে অপেক্ষা একটি রায়ের, আর হূদ (আঃ) নিজেও সেই রায়ের অধীনে দাঁড়িয়ে।"
+          },
+          {
+            "en": "As-Sa'di keeps the punishment as the object but adds a distinction that changes how the sentence sounds: there is a difference between the two waitings, the waiting of one who fears the punishment will fall, and the waiting of one who hopes from Allah for help and reward. Ma'arif al-Qur'an hears care beneath the warning. He was a prophet, it says, and his fatherly affection and wish for their good led him to regret, within the same reply, that they had taken lifeless things as objects of worship without proof from reason or revelation.",
+            "bn": "সা'দী শাস্তিকেই অপেক্ষার বিষয় রাখেন, তবে এমন এক পার্থক্য যোগ করেন যাতে বাক্যটির সুর বদলে যায়। দুই অপেক্ষা এক নয়। একজন অপেক্ষা করে শাস্তি নেমে আসার ভয়ে, আরেকজন অপেক্ষা করে আল্লাহর কাছে সাহায্য ও সওয়াবের আশায়। মাআরিফুল কুরআন হুঁশিয়ারির নিচে মমতার সুর শুনতে পায়। সেখানে বলা হয়েছে, তিনি ছিলেন নবী। পিতৃসুলভ স্নেহ আর জাতির কল্যাণের আকাঙ্ক্ষা থেকে একই জবাবের মধ্যে তিনি আক্ষেপ করেছেন যে তারা যুক্তি বা ওহীর কোনো প্রমাণ ছাড়াই প্রাণহীন জিনিসকে উপাস্য বানিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Answer Was Given",
+          "bn": "জবাবের পরে যা ঘটল"
+        },
+        "p": [
+          {
+            "en": "7:72 closes the account: Allah saved Hud (AS) and those with him by His mercy and cut off the last of those who denied His signs. Ibn Kathir, in the English abridgement, sets beside it the wind of 69:6 to 69:8, and 11:53 to 11:56, where 'Ad say he has brought no clear proof and Hud (AS) answers that he relies on Allah, his Lord and theirs. Ibn Kathir also sets the dare of 7:70 beside a later dare, the request in 8:32 for stones from the sky.",
+            "bn": "৭:৭২ বিবরণ শেষ করে: আল্লাহ নিজ রহমতে হূদ (আঃ) ও তাঁর সঙ্গীদের রক্ষা করলেন, আর যারা তাঁর নিদর্শন অস্বীকার করেছিল তাদের শেষ চিহ্নটুকুও মুছে দিলেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এর পাশে রাখে ৬৯:৬ থেকে ৬৯:৮ আয়াতের ঝড়ো বাতাসের কথা। আরও রাখে ১১:৫৩ থেকে ১১:৫৬ আয়াত, যেখানে আদ জাতি বলে, তুমি কোনো স্পষ্ট প্রমাণ আনোনি। হূদ (আঃ) জবাব দেন, তিনি ভরসা করেন আল্লাহর উপর, যিনি তাঁরও রব, তাদেরও রব। ৭:৭০-এর চ্যালেঞ্জের পাশে ইবন কাসীর পরের যুগের আরেক চ্যালেঞ্জও রাখেন, ৮:৩২ আয়াতে আকাশ থেকে পাথর বর্ষণের দাবি।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it; a long report Ibn Kathir relays from Ahmad about an emissary of 'Ad concerns the destruction in 7:72 and is not used here. And this needs saying plainly. The verse describes what the text describes: one people, the prophet sent to them, and a sentence their Lord passed on them. It licenses nothing against any living person or community. No one today may say of a neighbour, a nation or a family that the rijs and anger of 7:71 have fallen on them.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। আদ জাতির এক দূত সম্পর্কে আহমাদ থেকে ইবন কাসীর যে দীর্ঘ বর্ণনা আনেন, তা ৭:৭২-এর ধ্বংসের প্রসঙ্গে, এখানে তা নেওয়া হয়নি। আর একটি কথা সোজাসুজি বলা দরকার। আয়াতটি কেবল সেটুকুই বর্ণনা করে যা পাঠে আছে: একটি জাতি, তাদের কাছে পাঠানো নবী, আর তাদের রবের দেওয়া রায়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ কেউ কোনো প্রতিবেশী, জাতি বা পরিবার সম্পর্কে বলতে পারে না যে ৭:৭১-এর রিজস আর ক্রোধ তাদের উপর নেমে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Testing the Names We Carry",
+          "bn": "নিজের বয়ে বেড়ানো নাম"
+        },
+        "p": [
+          {
+            "en": "Every person inherits names: of what success means, of who deserves respect, of where safety comes from, of what will protect them. Some came with proof. Others were simply handed down, and are often defended hardest exactly where they are least examined. The verse supplies a test that can be run on any of them: what authority has Allah sent down for this? Not whether it is old, or whether our elders held it, or whether letting it go would cost us standing, but whether there is a proof from Him behind it.",
+            "bn": "প্রত্যেক মানুষ উত্তরাধিকারে কিছু নাম পায়। সাফল্য কাকে বলে, সম্মান কার প্রাপ্য, নিরাপত্তা আসে কোথা থেকে, কী তাকে রক্ষা করবে, এসবের নাম। কোনো কোনোটার সঙ্গে প্রমাণ এসেছে। বাকিগুলো স্রেফ হাতে হাতে চলে এসেছে, আর প্রায়ই যেখানে যাচাই সবচেয়ে কম, সেখানেই তাদের পক্ষে লড়াই সবচেয়ে জোরালো। আয়াতটি এমন এক পরীক্ষা দেয় যা এর যেকোনোটির উপর চালানো যায়: আল্লাহ এর পক্ষে কোন দলিল নাযিল করেছেন? প্রশ্ন এটা নয় যে জিনিসটা পুরোনো কি না, মুরব্বিরা মানতেন কি না, ছেড়ে দিলে মান-সম্মান যাবে কি না। প্রশ্ন একটাই: এর পেছনে তাঁর কাছ থেকে আসা প্রমাণ আছে কি?"
+          },
+          {
+            "en": "And the verse teaches a way of waiting. Once the argument has been made, Hud (AS) does not chase the dare; he hands the outcome to Allah and waits alongside the people who had called him a fool. As-Sa'di's distinction leaves a question: when I wait for something only Allah can decide, is mine the waiting of one who fears what is coming, or of one who hopes from Allah for help and reward? Asking Him for the second, and living in a way that makes that hope honest, is where the verse leaves us.",
+            "bn": "আয়াতটি অপেক্ষার এক ধরনও শেখায়। যুক্তি বলা শেষ হলে হূদ (আঃ) চ্যালেঞ্জের পেছনে ছোটেননি। তিনি পরিণতি আল্লাহর হাতে ছেড়ে দিয়ে যারা তাঁকে নির্বোধ বলেছিল, তাদের পাশেই অপেক্ষায় থেকেছেন। সা'দীর পার্থক্যটি পাঠকের সামনে একটি প্রশ্ন রাখে। যে বিষয়ের ফয়সালা কেবল আল্লাহ করবেন, তার অপেক্ষায় আমি কোন দলে? যে সামনের বিপদের ভয়ে অপেক্ষা করে, নাকি যে আল্লাহর কাছে সাহায্য ও সওয়াবের আশায় অপেক্ষা করে? দ্বিতীয়টি তাঁর কাছে চাওয়া, আর এমনভাবে বাঁচা যাতে সেই আশা খাঁটি হয়, আয়াত আমাদের এখানেই রেখে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "7:74": {
     "sections": [
       {
