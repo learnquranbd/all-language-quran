@@ -52789,6 +52789,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Begin reading even what you cannot explain: the surah that opens with two letters names Allah, two verses later, the Forgiver of sin and Acceptor of repentance.",
     "lessonBn": "যা ব্যাখ্যা করতে পারেন না, তা দিয়েও পড়া শুরু করুন। দুটি হরফে খোলা এ সূরা দুই আয়াত পরেই আল্লাহকে ডাকে গুনাহ মাফকারী, তওবা কবুলকারী নামে।"
+  },
+  "40:7": {
+    "reflectionEn": "At the Throne of the Most Merciful, the angels who carry it, and those who circle it, are glorifying their Lord. In the same breath they are praying for people on earth: forgive those who repented and followed Your way, and shield them from the Fire. Those people may be asleep, or at work, or distracted, and they know nothing of it. The angels have no sins of their own to ask about, yet they ask for others, and they begin by reminding their Lord that His mercy and knowledge already hold everything. The prayer names no tribe and no family. It names a turning back and a following. Am I among those it describes? And do I pray for others, unseen, as I am prayed for?",
+    "reflectionBn": "পরম দয়াময়ের আরশের কাছে, যারা তা বহন করে আর যারা তার চারপাশে ঘোরে, সেই ফেরেশতারা তাদের রবের তাসবীহ পড়ছে। একই সঙ্গে তারা দুনিয়ার কিছু মানুষের জন্য দোয়া করছে: যারা তওবা করেছে আর তোমার পথ ধরে চলেছে, তাদের মাফ করে দাও, জাহান্নামের আযাব থেকে তাদের বাঁচাও। সেই মানুষগুলো হয়তো তখন ঘুমিয়ে, নয়তো কাজে ডুবে, নয়তো অন্যমনস্ক। তারা কিছুই জানে না। ফেরেশতাদের নিজেদের কোনো গুনাহ নেই, তবু তারা মাফ চাইছে অন্যদের জন্য। আর চাওয়ার আগে রবকে মনে করিয়ে দিচ্ছে, তাঁর রহমত আর জ্ঞান আগে থেকেই সবকিছু ঘিরে রেখেছে। এ দোয়ায় কোনো গোত্র বা বংশের নাম নেই। আছে শুধু ফিরে আসা আর পথ ধরে চলার কথা। আমি কি সেই মানুষদের একজন? আর আমার জন্য যেমন আড়ালে দোয়া হচ্ছে, আমিও কি অন্যদের জন্য তাদের অগোচরে দোয়া করি?",
+    "pointsEn": [
+      "If I learned tonight that angels near the Throne were asking forgiveness for me, what would I most want to have repented of first?",
+      "Their prayer opens with who Allah is, mercy and knowledge wide enough for everything, before it asks for anything. Do my prayers begin with Him, or only with my list?",
+      "The request is for those who repented and followed His way. Which do I find harder: turning back, or keeping to the way after I have turned?",
+      "Whom can I pray for this week who will never know that I did?",
+      "When I say subhan Allah wa-bi-hamdih, do I mean both halves: that He is free of every flaw, and that all praise is His?"
+    ],
+    "pointsBn": [
+      "আজ রাতে যদি জানতে পারি, আরশের কাছের ফেরেশতারা আমার জন্য মাফ চাইছে, তাহলে সবার আগে কোন গুনাহ থেকে তওবা করা হয়ে থাকলে আমি খুশি হতাম?",
+      "তাদের দোয়া কিছু চাওয়ার আগে শুরু হয় আল্লাহ কেমন, সেই কথা দিয়ে: তাঁর রহমত আর জ্ঞান সবকিছু জুড়ে আছে। আমার দোয়া কি তাঁকে দিয়ে শুরু হয়, নাকি সোজা আমার চাওয়ার তালিকা দিয়ে?",
+      "দোয়াটা তাদের জন্য, যারা তওবা করেছে আর তাঁর পথ ধরে চলেছে। আমার কাছে কোনটা বেশি কঠিন: ফিরে আসা, নাকি ফিরে আসার পর পথে টিকে থাকা?",
+      "এ সপ্তাহে কার জন্য এমনভাবে দোয়া করতে পারি, যে কোনোদিন জানবেই না যে আমি তার জন্য দোয়া করেছি?",
+      "সুবহানাল্লাহি ওয়া বিহামদিহি বলার সময় আমি কি দুটো কথাই মনে রাখি: তিনি সব দোষ থেকে পবিত্র, আর সব প্রশংসা শুধু তাঁরই?"
+    ],
+    "lessonEn": "Repent and keep to Allah's way, for the angels nearest His Throne ask forgiveness for such people; and begin your own prayers as they do, with His mercy and knowledge.",
+    "lessonBn": "তওবা করুন আর আল্লাহর পথে অটল থাকুন, কারণ তাঁর আরশের সবচেয়ে কাছের ফেরেশতারা এমন মানুষদের জন্যই মাফ চায়। আর নিজের দোয়াও তাদের মতো শুরু করুন তাঁর রহমত ও জ্ঞানের কথা দিয়ে।"
   }
 };
 

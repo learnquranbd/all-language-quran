@@ -459,6 +459,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Deniers to the Throne",
+          "bn": "অস্বীকারকারীদের পর আরশের দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "The preceding verse closes on a hard sentence: the word of your Lord has come due on those who disbelieved, that they are the people of the Fire. Then, with no linking word, the scene lifts to the Throne. Its subject is alladhina yahmiluna al-'arsha wa-man hawlahu, those who carry the Throne and those around it. Three verbs follow: they glorify with praise, believe in Him, and ask forgiveness for those who believe. Then come their own words, a prayer running on through 40:8 and 40:9.",
+            "bn": "আগের আয়াত শেষ হয়েছে কঠিন এক ঘোষণায়: যারা কুফরি করেছে, তাদের ব্যাপারে তোমার রবের কথা সত্য হয়ে গেছে যে তারা জাহান্নামের বাসিন্দা। এরপর কোনো সংযোগ-শব্দ ছাড়াই দৃশ্যটা উঠে যায় আরশের দিকে। বাক্যের কর্তা: আল্লাযীনা ইয়াহমিলূনাল আরশা ওয়া মান হাওলাহু, যারা আরশ বহন করে আর যারা তার চারপাশে আছে। এরপর তিনটি ক্রিয়া। তারা প্রশংসাসহ তাসবীহ পড়ে, তাঁর প্রতি ঈমান রাখে, আর মুমিনদের জন্য মাফ চায়। তারপর তাদের নিজেদের মুখের কথা, এক দোয়া, যা গড়িয়ে চলে ৪০:৮ আর ৪০:৯ পর্যন্ত।"
+          },
+          {
+            "en": "Al-Qurtubi records, under 'it is said', how the two verses meet: the bearers of the Throne and those around it declare Allah free of what the disbelievers say, and ask forgiveness for those who believe. As-Sa'di reads it from the believers' side: Allah is telling, he says, of His perfect kindness to His believing servants, and of the causes of their happiness He has arranged from outside their own power: the near angels asking forgiveness for them, and praying for what sets right their religion and their hereafter. The angels around the Throne also close the previous surah, in 39:75.",
+            "bn": "দুই আয়াত কীভাবে জোড়া লাগে, কুরতুবী 'বলা হয়' বলে তার একটা ব্যাখ্যা আনেন। কাফিররা আল্লাহ সম্পর্কে যা বলে, আরশবাহী আর তার চারপাশের ফেরেশতারা তা থেকে তাঁকে পবিত্র ঘোষণা করে, আর মুমিনদের জন্য মাফ চায়। সা'দী আয়াতটি দেখেন মুমিনদের দিক থেকে। তাঁর কথায়, আল্লাহ এখানে তাঁর মুমিন বান্দাদের প্রতি নিজের পরিপূর্ণ মমতার খবর দিচ্ছেন। তাদের সৌভাগ্যের এমন কিছু উপায় তিনি ঠিক করে রেখেছেন, যা তাদের নিজেদের সাধ্যের বাইরে: নিকটবর্তী ফেরেশতারা তাদের জন্য ইস্তিগফার করে, আর তাদের দ্বীন ও আখিরাত যাতে ঠিক থাকে সেই দোয়া করে। আরশের চারপাশের ফেরেশতাদের দেখা যায় আগের সূরার শেষেও, ৩৯:৭৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Carries, Who Circles",
+          "bn": "কারা বহন করে, কারা ঘিরে থাকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the two groups plainly: those of His angels who carry Allah's Throne, and the angels who surround it. Ibn Kathir names them: the angels brought near, the four bearers of the Throne, and around it the Karubiyyun. Al-Baghawi gives that name to both, the bearers and those who circle the Throne, and calls them the chiefs of the angels. Ma'arif al-Qur'an likewise calls them Karrubi, angels close to Allah, and adds that only Allah knows how many are around the Throne.",
+            "bn": "তাবারী দুই দলের ব্যাখ্যা দেন সহজ কথায়: তাঁর ফেরেশতাদের মধ্যে যারা আল্লাহর আরশ বহন করে, আর যারা আরশ ঘিরে আছে। ইবন কাসীর তাদের পরিচয় দেন। তারা নিকটবর্তী ফেরেশতা: আরশের চারজন বাহক, আর চারপাশে কারূবী ফেরেশতারা। বাগাভী এ নাম দেন দুই দলকেই, বাহক ও প্রদক্ষিণকারী উভয়কে, আর বলেন তারা ফেরেশতাদের নেতা। মাআরিফুল কুরআনও তাদের কারূবী বলে, আল্লাহর নিকটবর্তী ফেরেশতা। সঙ্গে যোগ করে, আরশের চারপাশে কতজন আছে তা শুধু আল্লাহই জানেন।"
+          },
+          {
+            "en": "As-Sa'di dwells first on the Throne. It is the Throne of the Most Merciful, he says, the roof of created things, the greatest, widest and finest of them, the nearest to Allah, and it takes in the earth, the heavens and the Kursi. The angels charged with carrying it are without doubt among the greatest and strongest of angels; Allah's choosing them for it, naming them first, and their nearness to Him show, in his words, that they are the best kind of angels. Those around it he describes as near in rank and merit.",
+            "bn": "সা'দী আগে আরশের কথা বলেন। তাঁর ভাষায়, এ পরম দয়াময়ের আরশ, সৃষ্টিজগতের ছাদ। সৃষ্টির মধ্যে সবচেয়ে বড়, সবচেয়ে প্রশস্ত, সবচেয়ে সুন্দর, আর আল্লাহর সবচেয়ে কাছের। জমিন, আসমান আর কুরসি সবই তার ভেতরে ধরা। যে ফেরেশতাদের এটি বহনের দায়িত্ব দেওয়া হয়েছে, তারা নিঃসন্দেহে সবচেয়ে বড় ও শক্তিশালী ফেরেশতাদের অন্তর্ভুক্ত। আল্লাহ তাদের এ কাজের জন্য বেছে নিয়েছেন, আয়াতে তাদের নাম আগে এনেছেন, আর তারা তাঁর কাছাকাছি থাকে। সা'দীর মতে এসবই প্রমাণ করে, ফেরেশতাদের মধ্যে তারাই শ্রেষ্ঠ শ্রেণি। আর চারপাশের দলটিকে তিনি বলেন মর্যাদা ও ফজিলতে নিকটবর্তী।"
+          },
+          {
+            "en": "Al-Qurtubi reports what he calls the statements of the people of tafsir: the Throne is the sarir, a throne, a created body that Allah made. He commanded angels to carry it, and made honouring it and circling it their worship, just as He created a House on earth and commanded the children of Adam to circle it and to face it in prayer. On this account the Throne, like the House, is something Allah created and then told those who serve Him to honour.",
+            "bn": "কুরতুবী জানান, তাফসীরকারদের বক্তব্য হলো: আরশ মানে সারীর, অর্থাৎ সিংহাসন। এ এক দেহবিশিষ্ট সৃষ্টি, আল্লাহ যাকে সৃষ্টি করেছেন। তিনি একদল ফেরেশতাকে তা বহনের হুকুম দিয়েছেন, আর তার সম্মান করা ও তাকে প্রদক্ষিণ করাকে তাদের ইবাদত বানিয়েছেন। ঠিক যেমন তিনি জমিনে একটি ঘর বানিয়ে আদম সন্তানদের হুকুম দিয়েছেন তা তাওয়াফ করতে আর নামাযে তার দিকে মুখ ফেরাতে। এ ব্যাখ্যায় আরশও সেই ঘরের মতো আল্লাহর এক সৃষ্টি, যার সম্মান করতে তিনি নিজের বান্দাদের বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Bearers, or Eight",
+          "bn": "বাহক চারজন, নাকি আটজন"
+        },
+        "p": [
+          {
+            "en": "How many carry the Throne now? Ibn Kathir raises the question and leaves it open. He brings a report from Imam Ahmad, through 'Ikrima from Ibn 'Abbas, concerning some lines of the poet Umayya ibn Abi as-Salt, and judges its chain good. He reads it as requiring that the bearers are four today and will be eight on the Day of Resurrection, and cites 69:17. Ma'arif al-Qur'an gives the same count: four now, eight on the Day.",
+            "bn": "এখন আরশ বহন করছে কতজন? প্রশ্নটা ইবন কাসীর তোলেন, কিন্তু মীমাংসা করেন না। তিনি ইমাম আহমাদের সূত্রে ইকরিমা থেকে, ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন। বর্ণনাটি কবি উমাইয়া ইবন আবিস সালতের কয়েকটি পঙক্তি নিয়ে। ইবন কাসীর এর সনদকে ভালো বলেন। তাঁর মতে এ থেকে বোঝা যায়, আজ বাহক চারজন, আর কিয়ামতের দিন হবে আটজন। সঙ্গে তিনি ৬৯:১৭ আয়াতের উল্লেখ করেন। মাআরিফুল কুরআনও একই সংখ্যা দেয়: এখন ৪, সেদিন ৮।"
+          },
+          {
+            "en": "Then he sets a question beside it: how does this fit with a report Abu Dawud narrates from al-'Abbas ibn 'Abd al-Muttalib, which at-Tirmidhi and Ibn Majah also carry? At-Tirmidhi grades it hasan gharib (Jami' at-Tirmidhi 3320). It speaks of eight beings carrying the Throne, and that, Ibn Kathir notes, requires the bearers to be eight, as Shahr ibn Hawshab said: the bearers of the Throne are eight. Ibn Kathir sets out both sides and the question. This article settles neither, and takes neither report as a description of the unseen.",
+            "bn": "এরপর তিনি পাশে আরেকটি প্রশ্ন রাখেন। আবু দাউদ আব্বাস ইবন আবদুল মুত্তালিব (রাঃ) থেকে একটি বর্ণনা এনেছেন, তিরমিযী আর ইবন মাজাহও তা এনেছেন। এর সঙ্গে আগেরটির মিল কীভাবে হবে? তিরমিযী একে হাসান গরীব বলেছেন (জামি আত-তিরমিযী ৩৩২০)। এ বর্ণনায় আরশ বহনকারী আটটি সত্তার কথা আছে। ইবন কাসীর বলেন, এ থেকে বাহকের সংখ্যা দাঁড়ায় আট, যেমন শাহর ইবন হাওশাব বলেছেন: আরশের বাহক আটজন। ইবন কাসীর দুই দিক আর প্রশ্নটা সামনে রাখেন। এ লেখা কোনো পক্ষেই রায় দেয় না, আর কোনো বর্ণনাকেই গায়েবের বিবরণ হিসেবে গ্রহণ করে না।"
+          },
+          {
+            "en": "Around these, the commentators gather reports of size and number. Al-Qurtubi and al-Baghawi bring a narration from Jabir on the size of one Throne-bearer, which al-Qurtubi says al-Bayhaqi recorded; neither grades it. Al-Qurtubi adds an unsourced report on angels greeting the bearers. Between them they relay accounts of the distance between the Throne's legs, Wahb ibn Munabbih's rows of angels and veils, Mujahid's veils, and four faces for each angel; al-Qurtubi adds Ka'b al-Ahbar's serpent coiled about the Throne, and a reading of Ibn 'Abbas, al-'urush, taken from az-Zamakhshari. They are noted here, and nothing is built on them.",
+            "bn": "এর চারপাশে তাফসীরকারেরা আকার আর সংখ্যা নিয়ে অনেক বর্ণনা জড়ো করেছেন। কুরতুবী ও বাগাভী জাবির (রাঃ) থেকে একজন আরশবাহীর আকার নিয়ে একটি বর্ণনা আনেন। কুরতুবী বলেন, বাইহাকী তা উল্লেখ করেছেন। কেউই এর মান বলেননি। কুরতুবী আরও আনেন সূত্রহীন একটি বর্ণনা, ফেরেশতারা কীভাবে বাহকদের সালাম দেয় সে বিষয়ে। দুজনের বর্ণনা মিলিয়ে পাওয়া যায় আরশের পায়াগুলোর মধ্যবর্তী দূরত্ব, ওয়াহব ইবন মুনাব্বিহের বর্ণিত ফেরেশতাদের সারি ও পর্দা, মুজাহিদের পর্দা, আর প্রত্যেক ফেরেশতার চারটি চেহারার কথা। কুরতুবী এর সঙ্গে যোগ করেন আরশ পেঁচিয়ে থাকা সাপ নিয়ে কা'ব আল-আহবারের কথা, আর যামাখশারী থেকে ইবন আব্বাস (রাঃ)-এর একটি কিরাআত, আল-উরুশ। এগুলোর কথা শুধু জানিয়ে রাখা হলো, এর উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glory Joined to Praise",
+          "bn": "তাসবীহর সঙ্গে হামদ"
+        },
+        "p": [
+          {
+            "en": "Yusabbihuna bi-hamdi rabbihim: they glorify with the praise of their Lord. At-Tabari reads it as prayer: they pray to their Lord with His praise and thanks. Ibn Kathir reads the pairing: they join tasbih, which denies any deficiency in Him, to tahmid, which affirms His praiseworthy attributes. As-Sa'di widens it. Every act of worship falls under glorifying and praising Him, he says, since worship declares Him above the servant's turning it to another, and is praise of Him. On wa-yu'minuna bihi, at-Tabari says they affirm they have no god but Him; Ibn Kathir, they are humble before Him; al-Baghawi, they affirm His oneness, with no partner.",
+            "bn": "ইউসাব্বিহূনা বিহামদি রব্বিহিম: তারা রবের প্রশংসাসহ তাঁর তাসবীহ পড়ে। তাবারী এর অর্থ করেন সালাত দিয়ে: তারা রবের প্রশংসা আর শোকরসহ তাঁর উদ্দেশে সালাত আদায় করে। ইবন কাসীর দেখেন দুটি শব্দের জোড়। তাসবীহ তাঁর থেকে সব ত্রুটি নাকচ করে, আর তাহমীদ তাঁর প্রশংসনীয় গুণাবলি সাব্যস্ত করে। ফেরেশতারা দুটোকে একসঙ্গে মেলায়। সা'দী কথাটা আরও বড় করে দেখেন। তাঁর মতে সব ইবাদতই আল্লাহর তাসবীহ আর হামদের ভেতরে পড়ে। কারণ বান্দা ইবাদত অন্য কারও দিকে ফেরায় না, এতেই তাঁর পবিত্রতা ঘোষণা হয়, আর ইবাদত নিজেই তাঁর প্রশংসা। ওয়া ইউ'মিনূনা বিহি প্রসঙ্গে তাবারী বলেন, তারা স্বীকার করে তিনি ছাড়া তাদের কোনো ইলাহ নেই। ইবন কাসীরের মতে, তারা তাঁর সামনে বিনীত। বাগাভীর মতে, তারা তাঁর একত্বকে সত্য বলে মেনে নেয়, তাঁর কোনো শরিক নেই।"
+          },
+          {
+            "en": "Al-Baghawi, with his own chain, and Ibn Kathir carry a saying of Shahr ibn Hawshab. Four of the bearers say: Glory be to You, O Allah, and with Your praise; to You be praise for Your forbearance after Your knowledge. Four say: Glory be to You, O Allah, and with Your praise; to You be praise for Your pardon after Your power. Al-Baghawi adds Shahr's remark that it is as though they see the sins of the children of Adam. In Ibn Kathir it runs straight into the verse: that is why, asking forgiveness for the believers, they say, Our Lord, You encompass all things in mercy and knowledge.",
+            "bn": "বাগাভী নিজের সনদে, আর ইবন কাসীরও, শাহর ইবন হাওশাবের একটি কথা আনেন। বাহকদের চারজন বলে: সুবহানাকাল্লাহুম্মা ওয়া বিহামদিকা, জানার পরও তুমি যে সহনশীল থাকো, সেজন্য তোমারই প্রশংসা। আর চারজন বলে: সুবহানাকাল্লাহুম্মা ওয়া বিহামদিকা, ক্ষমতা থাকার পরও তুমি যে মাফ করো, সেজন্য তোমারই প্রশংসা। বাগাভী শাহরের আরেকটি কথা যোগ করেন: যেন তারা আদম সন্তানদের গুনাহগুলো দেখতে পাচ্ছে। ইবন কাসীরের লেখায় কথাটা সরাসরি আয়াতে গিয়ে মেশে। এ কারণেই, তারা যখন মুমিনদের জন্য মাফ চায়, তখন বলে: হে আমাদের রব, তুমি রহমত ও জ্ঞানে সবকিছু ঘিরে রেখেছ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for Those Who Believe",
+          "bn": "মুমিনদের জন্য মাগফিরাত চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-yastaghfiruna li-lladhina amanu: and they ask forgiveness for those who believe. At-Tabari defines them by what they share with the angels: they affirm what the angels affirm, Allah's oneness and freedom from everything worshipped besides Him. He brings Qatada's short gloss: for the people of la ilaha illa llah. Ibn Kathir says they are those of the people of the earth who believe in the unseen, and that Allah appointed His near angels to pray for the believers in their absence. The Sahih Muslim report he brings here belongs to the whole passage, not this verse, and is treated with 40:8.",
+            "bn": "ওয়া ইয়াস্তাগফিরূনা লিল্লাযীনা আমানূ: আর তারা মুমিনদের জন্য মাফ চায়। তাবারী মুমিনদের পরিচয় দেন ফেরেশতাদের সঙ্গে তাদের মিলের জায়গা থেকে। ফেরেশতারা যা স্বীকার করে, এরাও তা স্বীকার করেছে: আল্লাহর একত্ব, আর তিনি ছাড়া যার ইবাদত করা হয় তার সবকিছু থেকে সম্পর্কচ্ছেদ। তিনি কাতাদার ছোট্ট ব্যাখ্যাটি আনেন: লা ইলাহা ইল্লাল্লাহর মানুষদের জন্য। ইবন কাসীর বলেন, এরা জমিনের সেইসব মানুষ, যারা গায়েবের প্রতি ঈমান এনেছে। আল্লাহ তাঁর নিকটবর্তী ফেরেশতাদের এ কাজে নিয়োজিত করেছেন যে তারা মুমিনদের অগোচরে তাদের জন্য দোয়া করবে। এখানে তিনি সহীহ মুসলিমের যে বর্ণনা আনেন, তা পুরো অংশের সঙ্গে সম্পর্কিত, শুধু এ আয়াতের সঙ্গে নয়। সেটি ৪০:৮ আয়াতের আলোচনায় এসেছে।"
+          },
+          {
+            "en": "As-Sa'di counts it among the very many benefits of faith: angels who carry no sins ask forgiveness for the people of faith, and the believer, by his faith, has become the cause of this great favour. The asking goes up for people who do not hear it. In 42:5 too the angels ask forgiveness, there for those on earth. One thing must be said plainly. 'Those who believe' describes the people the angels pray for; it is not a verdict on anyone, and hands no one a list for deciding who on earth is inside that prayer.",
+            "bn": "সা'দী একে ঈমানের অসংখ্য উপকারের একটি বলে গণ্য করেন। যে ফেরেশতাদের কোনো গুনাহ নেই, তারা ঈমানদারদের জন্য মাফ চায়। আর মুমিন নিজের ঈমান দিয়েই এই বিরাট অনুগ্রহের কারণ হয়ে উঠেছে। দোয়াটা উঠে যায় এমন মানুষদের জন্য, যারা তা শুনতেও পায় না। ৪২:৫ আয়াতেও ফেরেশতারা মাফ চায়, সেখানে জমিনে যারা আছে তাদের জন্য। একটা কথা সোজাসুজি বলা দরকার। 'যারা ঈমান এনেছে' কথাটি সেই মানুষদের বর্ণনা, যাদের জন্য ফেরেশতারা দোয়া করে। এটা কারও ব্যাপারে রায় নয়। জমিনে কে এ দোয়ার ভেতরে আছে আর কে নেই, তা ঠিক করার কোনো তালিকাও এটা কারও হাতে তুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy and Knowledge Before the Request",
+          "bn": "চাওয়ার আগে রহমত আর জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Rabbana, Our Lord. At-Tabari, al-Qurtubi and al-Baghawi each note a word left unspoken before it: they say, Our Lord. The angels then open, not with their request, but with who their Lord is: wasi'ta kulla shay'in rahmatan wa-'ilman, You have encompassed all things in mercy and knowledge. At-Tabari spells it out: Your mercy and Your knowledge have encompassed everything You created, so You know everything and nothing is hidden from You, and You have had mercy on Your creation and taken them in with it. On the breadth of His mercy, compare 7:156.",
+            "bn": "রব্বানা, হে আমাদের রব। তাবারী, কুরতুবী আর বাগাভী তিনজনই বলেন, এর আগে একটি শব্দ উহ্য আছে: তারা বলে, হে আমাদের রব। এরপর ফেরেশতারা শুরু করে নিজেদের চাওয়া দিয়ে নয়, তাদের রব কেমন সে কথা দিয়ে: ওয়াসি'তা কুল্লা শাই'ইন রহমাতাওঁ ওয়া ইলমা, তুমি রহমত ও জ্ঞানে সবকিছু ঘিরে রেখেছ। তাবারী খুলে বলেন: তোমার রহমত আর তোমার জ্ঞান তোমার সৃষ্টির সবকিছুকে ঘিরে আছে। তাই তুমি সব জানো, কিছুই তোমার কাছে গোপন নেই। আর তুমি তোমার সৃষ্টির উপর দয়া করেছ, নিজের রহমতে তাদের ঘিরে নিয়েছ। তাঁর রহমতের প্রশস্ততা নিয়ে দেখুন ৭:১৫৬ আয়াত।"
+          },
+          {
+            "en": "Why are rahmatan and 'ilman in the accusative? At-Tabari records two views. A Basran grammarian likened it to laka mithluhu 'abdan, you have his like as a slave: the verb already has its object, all things, so mercy and knowledge come as an explanation. Another called it transferred: at root the sentence was Your mercy and knowledge encompassed, and the verb was moved onto You, as one says tibtu bihi nafsan, I was pleased with it in soul. Al-Baghawi lists both labels side by side. Al-Qurtubi gives the transfer account, with the nouns then set as an explanation.",
+            "bn": "রহমাতান আর ইলমান শব্দ দুটি যবরযুক্ত কেন? তাবারী দুটি মত উল্লেখ করেন। বসরার এক ব্যাকরণবিদ একে তুলনা করেছেন 'লাকা মিসলুহু আবদান' বাক্যের সঙ্গে, অর্থাৎ গোলাম হিসেবে তোমার আছে তার মতো একজন। তাঁর মতে ক্রিয়াটি আগেই তার কর্ম পেয়ে গেছে, সেটা হলো 'সবকিছু'। তাই রহমত আর জ্ঞান এসেছে ব্যাখ্যা হিসেবে। আরেকজন বলেছেন, এটা স্থানান্তরিত গঠন। মূল বাক্য ছিল, তোমার রহমত ও জ্ঞান ঘিরে রেখেছে। পরে ক্রিয়াটিকে 'তুমি'-র উপর নিয়ে আসা হয়েছে, যেমন আরবরা বলে 'তিবতু বিহি নাফসান', মন থেকে আমি এতে খুশি হলাম। বাগাভী দুটি মতই পাশাপাশি উল্লেখ করেন। কুরতুবী স্থানান্তরের ব্যাখ্যা দেন, আর বলেন তারপর শব্দ দুটি ব্যাখ্যা হিসেবে যবর পেয়েছে।"
+          },
+          {
+            "en": "Why name mercy and knowledge at all? As-Sa'di answers that forgiveness has requisites without which it is not complete, unlike what comes to many minds, that asking for it aims only at sins being wiped away. So Allah described the angels' prayer by naming what forgiveness cannot be complete without, and the prayer goes past the bare request. Ibn Kathir gives each word its object: Your mercy is wide enough for their sins and wrongs, and Your knowledge takes in all their deeds and words, their movements and their stillness.",
+            "bn": "রহমত আর জ্ঞানের কথা আলাদা করে বলা হলো কেন? সা'দীর উত্তর: মাগফিরাতের কিছু আনুষঙ্গিক শর্ত আছে, যেগুলো ছাড়া তা পূর্ণ হয় না। অনেকে ভাবেন, মাগফিরাত চাওয়ার লক্ষ্য শুধু গুনাহ মুছে যাওয়া। ব্যাপারটা তেমন নয়। তাই আল্লাহ ফেরেশতাদের দোয়ার বিবরণ দিয়েছেন সেইসব জিনিসের উল্লেখসহ, যা ছাড়া মাগফিরাত পূর্ণ হয় না। ফলে দোয়াটি শুধু 'মাফ করো' বলে থেমে যায়নি। ইবন কাসীর প্রতিটি শব্দকে তার বিষয়ের সঙ্গে জুড়ে দেন। তোমার রহমত তাদের গুনাহ আর ভুলত্রুটির চেয়েও প্রশস্ত, আর তোমার জ্ঞান তাদের সব কাজ, সব কথা, তাদের চলা আর থেমে থাকা, সবকিছু ঘিরে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Back From What",
+          "bn": "তওবা কোন জিনিস থেকে"
+        },
+        "p": [
+          {
+            "en": "Fa-ghfir li-lladhina tabu wa-ttaba'u sabilaka: so forgive those who repented and followed Your way. Repented from what? At-Tabari, with Qatada, says from shirk: pardon the offence of those of Your servants who turned from associating partners with You back to Your oneness. Al-Qurtubi, the Muyassar and as-Sa'di say from shirk and from sins. Ibn Kathir names no starting point; his gloss is: pardon wrongdoers when they repent, turn back and leave what they were in. Both readings stand in the sources, and the article keeps them as two.",
+            "bn": "ফাগফির লিল্লাযীনা তাবূ ওয়াত্তাবা'ঊ সাবীলাকা: তাই যারা তওবা করেছে আর তোমার পথ অনুসরণ করেছে, তাদের মাফ করে দাও। তওবা কী থেকে? তাবারী, কাতাদার সঙ্গে মিলে, বলেন শিরক থেকে। তাঁর ব্যাখ্যায় দোয়াটা এমন: তোমার যে বান্দারা তোমার সঙ্গে শরিক করা ছেড়ে তোমার তাওহীদে ফিরে এসেছে, তাদের অপরাধ মাফ করো। কুরতুবী, মুয়াসসার আর সা'দী বলেন, শিরক আর গুনাহ দুটো থেকেই। ইবন কাসীর শুরুর জায়গাটা নির্দিষ্ট করেন না। তাঁর ব্যাখ্যা: অন্যায়কারীরা যখন তওবা করে, ফিরে আসে আর আগের পথ ছেড়ে দেয়, তখন তাদের মাফ করো। দুটি পাঠই উৎসগুলোতে আছে, আর এ লেখা দুটিকে আলাদা মত হিসেবেই রাখছে।"
+          },
+          {
+            "en": "Your way is glossed in several words. At-Tabari: the road You commanded them to take, which is entering Islam; Qatada: obedience to You. Al-Qurtubi and the Muyassar say Islam, al-Baghawi Your religion, as-Sa'di following Your messengers, in Your oneness and obedience to You. Then wa-qihim 'adhaba al-jahim, and protect them from the punishment of the Blaze. At-Tabari: turn the Fire's punishment away from them on the Day of Resurrection; al-Qurtubi: turn it away so that it never reaches them. As-Sa'di asks more: protect them from the punishment itself, and from its causes.",
+            "bn": "'তোমার পথ' কথাটির ব্যাখ্যা নানা শব্দে এসেছে। তাবারীর মতে, যে রাস্তায় চলতে তুমি তাদের হুকুম দিয়েছ, আর তা হলো ইসলামে প্রবেশ। কাতাদার মতে, তোমার আনুগত্য। কুরতুবী আর মুয়াসসার বলেন ইসলাম, বাগাভী বলেন তোমার দ্বীন। সা'দীর মতে, তোমার রসূলদের অনুসরণ, তোমার তাওহীদ আর আনুগত্যের মধ্য দিয়ে। এরপর ওয়া কিহিম আযাবাল জাহীম: আর জাহান্নামের আযাব থেকে তাদের রক্ষা করো। তাবারী বলেন, কিয়ামতের দিন জাহান্নামের আযাব তাদের থেকে সরিয়ে দাও। কুরতুবী বলেন, এমনভাবে সরিয়ে দাও যাতে তা তাদের কাছে পৌঁছাতেই না পারে। সা'দী আরও বেশি চান: আযাব থেকেও বাঁচাও, আযাবের কারণগুলো থেকেও বাঁচাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asleep While the Angels Ask",
+          "bn": "মুমিন ঘুমায়, ফেরেশতারা মাফ চায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays Ibrahim an-Nakha'i: the companions of 'Abdullah ibn Mas'ud used to say the angels are better than Ibn al-Kawwa', for they ask forgiveness for those on earth while he testifies that they are disbelievers. They used to say too that the angels withhold their asking of forgiveness from no one of the people of the qibla. Yahya ibn Mu'adh ar-Razi told his companions to grasp this verse, for nothing in the world gives more hope: if one angel asked Allah to forgive all the believers, He would forgive them; how then, when all the angels and the Throne-bearers ask?",
+            "bn": "কুরতুবী ইবরাহীম নাখঈর সূত্রে জানান, আবদুল্লাহ ইবন মাসঊদ (রাঃ)-এর সঙ্গীরা বলতেন: ফেরেশতারা ইবনুল কাওয়ার চেয়ে ভালো। তারা জমিনের মানুষদের জন্য মাফ চায়, আর ইবনুল কাওয়া তাদের বিরুদ্ধে কুফরির সাক্ষ্য দেয়। তাঁরা আরও বলতেন, কিবলার অনুসারী কারও জন্যই ফেরেশতারা ইস্তিগফার আটকে রাখে না। ইয়াহইয়া ইবন মুআয রাযী তাঁর সঙ্গীদের বলেছিলেন, এ আয়াতটা বুঝে নাও, দুনিয়ায় এর চেয়ে বেশি আশা জাগানো কিছু নেই। একজন ফেরেশতাও যদি আল্লাহর কাছে সব মুমিনের জন্য মাফ চাইত, তিনি তাদের মাফ করে দিতেন। আর এখানে তো সব ফেরেশতা আর আরশের বাহকেরা মিলে মাফ চাইছে।"
+          },
+          {
+            "en": "Khalaf ibn Hisham al-Bazzar, the reciter, was reading to Sulaym ibn 'Isa. When he reached and they ask forgiveness for those who believe, Sulaym wept and said: Khalaf, how honoured the believer is with Allah, asleep on his bed while the angels ask forgiveness for him. Mutarrif's remark on the angels' sincerity is told at 40:8 and 40:9. The tafsirs consulted attach no other hadith to this verse, and give no occasion of its revelation. The asking does not wait for us to notice it; the repenting and the following are ours to do.",
+            "bn": "কারী খালাফ ইবন হিশাম আল-বাযযার একবার সুলাইম ইবন ঈসার কাছে কুরআন পড়ছিলেন। 'আর তারা মুমিনদের জন্য মাফ চায়' পর্যন্ত আসতেই সুলাইম কেঁদে ফেললেন। বললেন: খালাফ, আল্লাহর কাছে মুমিনের কত সম্মান! সে বিছানায় ঘুমিয়ে থাকে, আর ফেরেশতারা তার জন্য মাফ চাইতে থাকে। ফেরেশতাদের আন্তরিকতা নিয়ে মুতাররিফের কথাটি এসেছে ৪০:৮ ও ৪০:৯ আয়াতের আলোচনায়। তাফসীরগুলো এ আয়াতের সঙ্গে আর কোনো হাদীস জোড়েনি, নাযিলের কোনো প্রেক্ষাপটও দেয়নি। দোয়াটা আমাদের টের পাওয়ার অপেক্ষায় থাকে না। তওবা করা আর পথ ধরে চলা, এ দুটো কাজ আমাদের নিজেদের।"
+          }
+        ]
+      }
+    ]
+  },
   "40:8": {
     "sections": [
       {
