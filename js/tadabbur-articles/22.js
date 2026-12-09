@@ -3907,6 +3907,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words After the Towns",
+          "bn": "জনপদের কথার পর আট শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qul ya ayyuha-n-nasu, innama ana lakum nadhirun mubin: say, O people, I am only a clear warner to you. In Arabic it is eight words, and it opens with a command. The Prophet ﷺ is not speaking on his own initiative here; he is told what to say. The verse comes straight after two verses about a punishment that was being demanded. In 22:47 the deniers urge him to hasten it, and in 22:48 Allah speaks of towns He gave respite while they did wrong, and then seized.",
+            "bn": "কুল ইয়া আইয়ুহান নাসু, ইন্নামা আনা লাকুম নাযীরুম মুবীন: বলো, হে মানুষ, আমি তোমাদের জন্য কেবল এক সুস্পষ্ট সতর্ককারী। আরবিতে আটটি শব্দ, আর শুরুটা একটি আদেশ দিয়ে। নবী ﷺ এখানে নিজে থেকে কথা বলছেন না, কী বলতে হবে তা তাঁকে বলে দেওয়া হচ্ছে। আয়াতটি আসে এমন দুটি আয়াতের ঠিক পরে, যেখানে এক শাস্তির দাবি উঠেছিল। ২২:৪৭ আয়াতে অস্বীকারকারীরা তাঁকে শাস্তি তাড়াতাড়ি আনতে বলে। ২২:৪৮ আয়াতে আল্লাহ সেই জনপদগুলোর কথা বলেন, যাদের তিনি জুলুমের মধ্যেই অবকাশ দিয়েছিলেন, তারপর পাকড়াও করেছিলেন।"
+          },
+          {
+            "en": "Ibn Kathir places the command at exactly that point. Allah says this to His Prophet, he writes, when the disbelievers demanded that the punishment fall on them and pressed him to hasten it. At-Tabari reaches the same occasion from inside the reply: in his paraphrase the Prophet ﷺ speaks of the hastening which you press me for, so the demand is already present when the words are spoken. So the passage turns from the towns of the past to the people standing in front of him.",
+            "bn": "ইবন কাসীর আদেশটিকে ঠিক এই জায়গাতেই বসান। তিনি লেখেন, কাফিররা যখন দাবি করল যে শাস্তি তাদের উপর নেমে আসুক, আর তা তাড়াতাড়ি আনার জন্য তাঁকে চাপ দিল, তখন আল্লাহ তাঁর নবীকে এ কথা বলতে বলেন। তাবারী একই প্রেক্ষাপটে পৌঁছান জবাবের ভেতর থেকে। তাঁর ভাষ্যে নবী ﷺ নিজেই উল্লেখ করেন সেই তাড়াহুড়োর কথা, যার জন্য তোমরা আমাকে চাপ দিচ্ছ। অর্থাৎ কথাগুলো যখন বলা হচ্ছে, দাবিটা তখন সামনেই আছে। এভাবে আলোচনা অতীতের জনপদ ছেড়ে ঘুরে দাঁড়ায় তাঁর সামনে উপস্থিত মানুষগুলোর দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makka, Disputers, or Everyone",
+          "bn": "মক্কাবাসী, তর্কবাজ, না সবাই"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha-n-nas, O people: whom does the call reach? Al-Qurtubi answers in a short phrase, ya'ni ahla Makka, meaning the people of Makka. At-Tabari gives the addressees a description. Say, O Muhammad, he writes, to the idolaters of your people who dispute with you about Allah without knowledge, following every rebellious devil. Those last words echo the opening of the surah. Verse 22:3 reads: and of the people is he who disputes about Allah without knowledge and follows every rebellious devil. For at-Tabari, the people addressed here are the ones the surah began by describing.",
+            "bn": "ইয়া আইয়ুহান নাস, হে মানুষ: ডাকটা কার কাছে পৌঁছায়? কুরতুবী জবাব দেন ছোট্ট এক কথায়, ইয়া'নী আহলা মাক্কা, অর্থাৎ মক্কার অধিবাসীরা। তাবারী শ্রোতাদের একটা পরিচয় দেন। তিনি লেখেন, হে মুহাম্মাদ, তোমার কওমের সেই মুশরিকদের বলো, যারা জ্ঞান ছাড়াই আল্লাহ সম্পর্কে তোমার সঙ্গে তর্ক করে আর প্রত্যেক অবাধ্য শয়তানের পেছনে চলে। শেষ কথাগুলো সূরার শুরুর দিকের প্রতিধ্বনি। ২২:৩ আয়াতে আছে: মানুষের মধ্যে এমন লোক আছে যে জ্ঞান ছাড়াই আল্লাহ সম্পর্কে তর্ক করে আর প্রত্যেক অবাধ্য শয়তানের অনুসরণ করে। তাবারীর কাছে এখানে যাদের ডাকা হচ্ছে, তারা সেই লোকেরাই, যাদের বর্ণনা দিয়ে সূরাটি শুরু হয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di reads the same call at its widest. Allah commands His servant and Messenger Muhammad, he writes, to address the people all together: that he is truly the Messenger of Allah, giving good news of Allah's reward to the believers and warning the disbelievers and the wrongdoers of His punishment. On this reading the call is not limited to one city or one party of opponents. The surah itself uses the call more than once: it opens with O people, fear your Lord in 22:1, and returns to it in 22:5 and 22:73.",
+            "bn": "সা'দী একই ডাককে পড়েন সবচেয়ে বড় পরিসরে। তিনি লেখেন, আল্লাহ তাঁর বান্দা ও রাসূল মুহাম্মাদকে আদেশ দিচ্ছেন সব মানুষকে একসঙ্গে সম্বোধন করতে। বলতে, তিনি সত্যিই আল্লাহর রাসূল। মুমিনদের তিনি আল্লাহর প্রতিদানের সুসংবাদ দেন, আর কাফির ও জালিমদের সতর্ক করেন তাঁর শাস্তি সম্পর্কে। এই পাঠে ডাকটা কোনো এক শহর বা এক দল বিরোধীর মধ্যে আটকে থাকে না। সূরাটি নিজেও এই ডাক একাধিকবার ব্যবহার করেছে। শুরুই হয়েছে ২২:১ আয়াতে, হে মানুষ, তোমাদের রবকে ভয় করো দিয়ে। এরপর আবার ফিরে এসেছে ২২:৫ ও ২২:৭৩ আয়াতে।"
+          },
+          {
+            "en": "The three answers stand side by side, and none of the three argues against the others. Al-Qurtubi names a city, at-Tabari a party within it, and as-Sa'di everyone. On the first two readings the verse is a reply given to a particular crowd at a particular moment; on the third it is also a statement of the Messenger's role for all who hear it. This article does not choose between them.",
+            "bn": "তিনটি জবাব পাশাপাশি দাঁড়িয়ে আছে, কেউ অন্যের বিরুদ্ধে যুক্তি দেননি। কুরতুবী বলেন একটি শহরের কথা, তাবারী সেই শহরের ভেতরের একটি দলের কথা, আর সা'দী সবার কথা। প্রথম দুই পাঠে আয়াতটি নির্দিষ্ট মুহূর্তে নির্দিষ্ট জনতার প্রতি দেওয়া জবাব। তৃতীয় পাঠে তা সেই সঙ্গে রাসূলের দায়িত্বের ঘোষণা, যে-ই তা শুনুক না কেন। এ লেখা তিনটির কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only, and Nothing Further",
+          "bn": "কেবল এটুকুই, এর বেশি নয়"
+        },
+        "p": [
+          {
+            "en": "Innama ana: I am only. The particle restricts. It does not say that he is a warner among other things; it says that in this matter warning is the whole of his part. Ibn Kathir spells out what lies inside that restriction. Allah sent me to you, he paraphrases, as a warner ahead of a severe punishment, and nothing of your reckoning is mine. Your affair belongs to Allah. If He wills, He hastens the punishment for you, and if He wills, He delays it.",
+            "bn": "ইন্নামা আনা: আমি কেবল। শব্দটি সীমা টেনে দেয়। এ কথা বলে না যে তিনি অনেক কিছুর পাশাপাশি সতর্ককারীও। বলে, এই ব্যাপারে সতর্ক করাই তাঁর পুরো ভূমিকা। এই সীমার ভেতরে কী আছে, ইবন কাসীর তা খুলে বলেন। তাঁর ভাষ্যে নবী ﷺ বলছেন: আল্লাহ আমাকে তোমাদের কাছে পাঠিয়েছেন এক কঠিন শাস্তির আগে সতর্ককারী করে। তোমাদের হিসাবের কোনো কিছুই আমার দায়িত্বে নয়। তোমাদের ব্যাপার আল্লাহর হাতে। তিনি চাইলে শাস্তি তাড়াতাড়ি আনবেন, চাইলে পিছিয়ে দেবেন।"
+          },
+          {
+            "en": "He goes on in the same voice. If He wills, He accepts the repentance of whoever turns to Him, and if He wills, He sends astray the one for whom wretchedness has been written. He is the One who does what He wills, wants and chooses. Then he closes with a verse of Surat ar-Ra'd: there is none to reverse His judgment, and He is swift in reckoning (13:41). Read this way, the restriction in innama is no admission of weakness. It hands the timing, the outcome and the reckoning to the One they belong to.",
+            "bn": "একই ভঙ্গিতে তিনি আরও বলেন: তিনি চাইলে যে তাঁর দিকে ফেরে তার তওবা কবুল করেন, আর চাইলে যার ভাগ্যে দুর্ভাগ্য লেখা হয়েছে তাকে পথভ্রষ্ট করেন। তিনিই সেই সত্তা, যিনি যা চান, যা ইচ্ছা করেন আর যা বেছে নেন, তা-ই করেন। শেষে তিনি সূরা রা'দের একটি আয়াত আনেন: তাঁর ফয়সালা উল্টে দেওয়ার কেউ নেই, আর তিনি দ্রুত হিসাব গ্রহণকারী (১৩:৪১)। এভাবে পড়লে ইন্নামার সীমা দুর্বলতার স্বীকারোক্তি নয়। সময়, পরিণতি আর হিসাব, এই তিনটিকে তা তুলে দেয় তাঁর হাতে, যাঁর এগুলো প্রাপ্য।"
+          },
+          {
+            "en": "Ibn Kathir does not quote it, but the verse just before the one he cites draws the same division in plain terms: upon you is only the notification, and upon Us is the account (13:40). The Muyassar glosses 22:49 in the same spirit: say, O Messenger, O people, I am nothing but a warner to you, conveying from Allah His message. Its ma ana illa, nothing but, does the work of the verse's innama. One task is named, and the sentence leaves no room for a second one.",
+            "bn": "ইবন কাসীর আয়াতটি উদ্ধৃত করেননি, তবে তাঁর আনা আয়াতের ঠিক আগের আয়াতে একই ভাগাভাগি সরল ভাষায় আছে: তোমার দায়িত্ব শুধু পৌঁছে দেওয়া, আর হিসাব নেওয়ার কাজ আমার (১৩:৪০)। মুয়াসসার ২২:৪৯ আয়াতের ব্যাখ্যা দেয় একই সুরে: হে রাসূল, বলুন, হে মানুষ, আমি তোমাদের জন্য একজন সতর্ককারী ছাড়া কিছু নই, আল্লাহর পক্ষ থেকে তাঁর বার্তা পৌঁছে দিই। মুয়াসসারের মা আনা ইল্লা, অর্থাৎ ছাড়া কিছু নই, আয়াতের ইন্নামার কাজটাই করে। একটি দায়িত্বের নাম আসে, দ্বিতীয় কোনোটির জায়গা বাক্যে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Timing Is Not His",
+          "bn": "সময় ঠিক করা তাঁর কাজ নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss sets out what the warning covers and what it does not. I warn you, the Prophet ﷺ says in his paraphrase, that Allah's punishment may come down on you in this world, and that you may burn in His torment in the next. Then the limit is drawn: I have no power for you beyond that. As for hastening the punishment or delaying it, which you press me for, that belongs to Allah and not to me, and I have no power over it.",
+            "bn": "তাবারীর ব্যাখ্যা দেখিয়ে দেয়, সতর্কবাণী কোন পর্যন্ত যায় আর কোথায় থামে। তাঁর ভাষ্যে নবী ﷺ বলছেন: আমি তোমাদের সতর্ক করছি, আল্লাহর শাস্তি দুনিয়াতেই তোমাদের উপর নেমে আসতে পারে, আর আখিরাতে তাঁর আযাবে তোমরা গিয়ে পড়তে পারো। তারপর সীমাটা টানা হয়: এর বাইরে তোমাদের জন্য আমার হাতে কিছু নেই। শাস্তি আগে আনা বা পিছিয়ে দেওয়া, যার জন্য তোমরা আমাকে তাড়া দিচ্ছ, তা আল্লাহর কাছে, আমার কাছে নয়। সে ক্ষমতাও আমার নেই।"
+          },
+          {
+            "en": "As-Sa'di, writing on 22:47, names what drove the demand: ignorance, wrongdoing and stubbornness, an attempt to declare Allah incapable, and denial of His messengers. Then he turns to the Prophet ﷺ himself. Its hastening and the rushing of it, he writes, are not your affair, O Muhammad, and do not let their haste and their challenge unsettle you. Set beside 22:49, his words read as the inner side of the public reply. Aloud, the Messenger says the timing is not his; within, he is told not to let the taunt move him.",
+            "bn": "২২:৪৭ আয়াতের আলোচনায় সা'দী বলেন, দাবিটার পেছনে কী কাজ করছিল: অজ্ঞতা, জুলুম আর হঠকারিতা, আল্লাহকে অক্ষম প্রমাণের চেষ্টা, আর তাঁর রাসূলদের অস্বীকার। তারপর তিনি সরাসরি নবী ﷺ-এর দিকে ফেরেন। লেখেন, শাস্তি তাড়াতাড়ি আনা বা আগেভাগে নামানো, হে মুহাম্মাদ, আপনার কাজ নয়। তাদের তাড়াহুড়ো আর চ্যালেঞ্জ যেন আপনাকে অস্থির করে না তোলে। ২২:৪৯ আয়াতের পাশে রাখলে তাঁর কথাগুলো প্রকাশ্য জবাবের ভেতরের দিক হয়ে ওঠে। প্রকাশ্যে রাসূল বলছেন, সময় তাঁর হাতে নয়। আর ভেতরে তাঁকে বলা হচ্ছে, খোঁচাটা যেন তাঁকে নাড়াতে না পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Time Enough to Take Care",
+          "bn": "সাবধান হওয়ার মতো সময়"
+        },
+        "p": [
+          {
+            "en": "What is a nadhir? Al-Qurtubi's gloss on this verse is brief: mundhir mukhawwif, one who warns and makes afraid. He adds that indhar was already treated at the start of Surat al-Baqarah, and there, on 2:6, he gives the definition. Indhar, he writes, is conveying and informing, and the word is hardly ever used except of a frightening whose time is wide enough for taking precautions. If the time is not wide enough to guard oneself, it is a notification, ish'ar, and not a warning.",
+            "bn": "নাযীর কাকে বলে? এ আয়াতে কুরতুবীর ব্যাখ্যা ছোট: মুনযির মুখাওয়িফ, এমন একজন যে সতর্ক করে আর ভয় দেখায়। তিনি জানান, ইনযার নিয়ে আলোচনা সূরা বাকারার শুরুতেই হয়ে গেছে। সেখানে, ২:৬ আয়াতে, তিনি সংজ্ঞাটা দেন। তাঁর ভাষায় ইনযার মানে পৌঁছে দেওয়া ও জানিয়ে দেওয়া। আর শব্দটি প্রায় কখনোই ব্যবহার হয় না এমন ভয় দেখানো ছাড়া, যার পরে সাবধান হওয়ার মতো যথেষ্ট সময় থাকে। আত্মরক্ষার সময় যদি না থাকে, তবে তা ইশ'আর, নিছক খবর দেওয়া, ইনযার নয়।"
+          },
+          {
+            "en": "He supports it with a line of poetry: I warned 'Amr while he still had time, before the morning, but 'Amr disobeyed (our translation). The line holds the definition in small: the warning came while there was respite, and the fault lay in ignoring it. As-Sa'di's gloss of the word, given on 22:49 itself, matches the first half of al-Qurtubi's: indhar is frightening together with informing of the thing that is feared. A warner does not only alarm; he tells you exactly what there is to fear.",
+            "bn": "কথাটির সমর্থনে তিনি একটি কবিতার চরণ আনেন: আমি আমরকে সতর্ক করেছিলাম যখন তার হাতে সময় ছিল, ভোর হওয়ার আগে, তবু আমর অমান্য করল (আমাদের অনুবাদ)। ছোট্ট চরণটিতেই গোটা সংজ্ঞা ধরা আছে। সতর্কবাণী এসেছিল অবকাশ থাকতেই, দোষ ছিল তা উপেক্ষা করায়। ২২:৪৯ আয়াতেই সা'দী শব্দটির যে ব্যাখ্যা দেন, তা কুরতুবীর সংজ্ঞার প্রথম অংশের সঙ্গে মেলে: ইনযার মানে ভয় দেখানো, সঙ্গে যে জিনিসের ভয় তা জানিয়ে দেওয়া। সতর্ককারী শুধু আতঙ্ক ছড়ান না, ঠিক কিসের ভয় তা-ও বলে দেন।"
+          },
+          {
+            "en": "Placed beside 22:48, the definition lights up the passage. That verse speaks of towns given respite while they did wrong. If al-Qurtubi's account of the word holds, the respite is part of what makes a warning a warning: a word of danger spoken when there is no longer time to act on it would only be news. Read with that definition, the demand to hasten the punishment asked for the very interval in which a warning does its work to be closed. The reply leaves that interval open.",
+            "bn": "২২:৪৮ আয়াতের পাশে রাখলে সংজ্ঞাটা গোটা অংশে আলো ফেলে। সে আয়াত বলে সেই জনপদগুলোর কথা, যাদের জুলুমের মধ্যেই অবকাশ দেওয়া হয়েছিল। শব্দটির ব্যাপারে কুরতুবীর বিবরণ যদি মেনে নিই, তবে এই অবকাশও সতর্কবাণীকে সতর্কবাণী বানানোর অংশ। কাজ করার সময় ফুরিয়ে যাওয়ার পর বিপদের কথা বললে তা শুধু খবরই হয়। এই সংজ্ঞা মাথায় রেখে পড়লে, শাস্তি তাড়াতাড়ি আনার দাবি আসলে চাইছিল ঠিক সেই সময়টুকু বন্ধ করে দিতে, যার মধ্যে সতর্কবাণী কাজ করে। জবাবটি সে সময় খোলা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Readings of Mubin",
+          "bn": "মুবীনের তিন রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "Mubin, clear, is read three ways in the commentaries fetched for this verse. At-Tabari takes it as the act of the warner: I make my warning plain to you and show it openly, so that you turn back from your shirk and beware of what I warn you of. Al-Qurtubi takes it as the content: I make plain to you what you need in the matter of your religion. As-Sa'di takes it as the proof behind it: the warning is plain because he set up shining proofs of the truth of what he warned them of.",
+            "bn": "মুবীন, অর্থাৎ সুস্পষ্ট, শব্দটি এ আয়াতের তাফসীরগুলোতে তিনটি ভিন্ন ভাবে পড়া হয়েছে। তাবারী একে দেখেন সতর্ককারীর কাজ হিসেবে: আমি আমার সতর্কবাণী তোমাদের কাছে পরিষ্কার করে খুলে বলি, যাতে তোমরা শিরক থেকে ফিরে আসো আর যে বিষয়ে সতর্ক করছি তা থেকে বাঁচো। কুরতুবী দেখেন বিষয়বস্তুর দিক থেকে: তোমাদের দ্বীনের ব্যাপারে যা কিছু দরকার, তা আমি স্পষ্ট করে দিই। সা'দী দেখেন পেছনের প্রমাণের দিক থেকে: সতর্কবাণী স্পষ্ট, কারণ যা নিয়ে তিনি সতর্ক করেছেন তার সত্যতার উপর তিনি উজ্জ্বল প্রমাণ দাঁড় করিয়েছেন।"
+          },
+          {
+            "en": "The three are not set against each other by anyone. One concerns how the warning is delivered, one what it contains, one what stands behind it. Taken together they describe a warning that leaves no hearer the excuse of not having understood. At-Tabari's wording also names a purpose: the plainness is there so that the listeners turn, tunibu, from their shirk. On his reading, a clear warning is not given to win an argument. It is given for the sake of the one who is being warned.",
+            "bn": "তিনটি ব্যাখ্যাকে কেউ পরস্পরের বিরুদ্ধে দাঁড় করাননি। একটি বলে সতর্কবাণী কীভাবে পৌঁছে দেওয়া হয়, একটি বলে তাতে কী থাকে, আরেকটি বলে তার পেছনে কী দাঁড়িয়ে আছে। তিনটি মিলিয়ে এমন এক সতর্কবাণীর ছবি পাওয়া যায়, যা শোনার পর না বোঝার অজুহাত কারও থাকে না। তাবারীর ভাষায় একটা উদ্দেশ্যও আছে: স্পষ্ট করা হয়েছে যাতে শ্রোতারা শিরক থেকে ফিরে আসে, তুনীবূ। তাঁর পাঠে স্পষ্ট সতর্কবাণী তর্কে জেতার জন্য নয়। তা দেওয়া হয় যাকে সতর্ক করা হচ্ছে, তারই কল্যাণে।"
+          },
+          {
+            "en": "The phrase nadhirun mubin returns elsewhere at moments much like this. When the deniers ask why signs are not sent down to him, the reply is: the signs are only with Allah, and I am only a clear warner (29:50). When they ask when the promise will come, in 67:25, the reply is: the knowledge is only with Allah, and I am only a clear warner (67:26). Each time, what they demand is placed with Allah, and what is left with the Messenger ﷺ is the plain warning.",
+            "bn": "নাযীরুম মুবীন কথাটি কুরআনের অন্য জায়গাতেও ফিরে আসে, ঠিক এমনই মুহূর্তে। অস্বীকারকারীরা যখন জিজ্ঞেস করে, তাঁর কাছে নিদর্শন নামে না কেন, জবাব আসে: নিদর্শন তো আল্লাহর কাছে, আমি কেবল এক সুস্পষ্ট সতর্ককারী (২৯:৫০)। ৬৭:২৫ আয়াতে তারা যখন জানতে চায়, ওয়াদা কবে আসবে, জবাব আসে: সে জ্ঞান কেবল আল্লাহর কাছে, আমি কেবল এক সুস্পষ্ট সতর্ককারী (৬৭:২৬)। প্রতিবারই তারা যা দাবি করে, তা রাখা হয় আল্লাহর কাছে। আর রাসূল ﷺ-এর কাছে থাকে কেবল স্পষ্ট সতর্কবাণী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good News Left Unspoken",
+          "bn": "না-বলা সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "The verse names only one role, the warner. Yet the very next verse speaks of reward. At-Tabari notices the gap and explains it. Then He described his warning and his good news, he writes, though no mention had been made of the good news, because once the warning was tied to a deed, it was known that the good news belongs to its opposite. Verse 22:50 supplies it: and those who believed and did righteous deeds, for them is forgiveness and noble provision.",
+            "bn": "আয়াতটি একটিমাত্র ভূমিকার নাম বলে, সতর্ককারী। অথচ ঠিক পরের আয়াতেই প্রতিদানের কথা। তাবারী ফাঁকটা লক্ষ করেন এবং ব্যাখ্যা দেন। তিনি লেখেন, এরপর আল্লাহ তাঁর সতর্কবাণী আর সুসংবাদ দুটোরই বিবরণ দিলেন, যদিও সুসংবাদের কোনো উল্লেখ আগে আসেনি। কারণ সতর্কবাণী যখন একটি আমলের সঙ্গে জুড়ে বলা হলো, তখন বোঝা গেল যে সুসংবাদ তার উল্টো আমলের জন্য। ২২:৫০ আয়াত সেটাই এনে দেয়: যারা ঈমান এনেছে আর নেক আমল করেছে, তাদের জন্য আছে মাগফিরাত আর সম্মানজনক রিজিক।"
+          },
+          {
+            "en": "At-Tabari's gloss on 22:50 keeps the promise open wide: those who believe in Allah and His Messenger and do righteous deeds, from among you, O people, and from others besides you. As-Sa'di had already placed both roles in his reading of 22:49: good news of Allah's reward for the believers, and warning of His punishment for the disbelievers and the wrongdoers. The Qur'an joins the two words elsewhere: and We have not sent you except to all people as a bringer of good tidings and a warner (34:28).",
+            "bn": "২২:৫০ আয়াতের ব্যাখ্যায় তাবারী প্রতিশ্রুতিটা সবার জন্য খোলা রাখেন। তাঁর ভাষায় এরা তারা, যারা আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনে আর নেক আমল করে, হে মানুষ, তোমাদের মধ্য থেকে এবং তোমাদের বাইরের লোকদের মধ্য থেকেও। সা'দী ২২:৪৯ আয়াতের পাঠেই দুটি ভূমিকা একসঙ্গে রেখেছিলেন: মুমিনদের জন্য আল্লাহর প্রতিদানের সুসংবাদ, আর কাফির ও জালিমদের জন্য তাঁর শাস্তির সতর্কবাণী। কুরআন অন্য জায়গাতেও শব্দ দুটি একসঙ্গে এনেছে: আমি তোমাকে সমগ্র মানবজাতির জন্য সুসংবাদদাতা ও সতর্ককারী হিসেবেই পাঠিয়েছি (৩৪:২৮)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Warning Still Stands",
+          "bn": "সতর্কবাণী যতক্ষণ বহাল থাকে"
+        },
+        "p": [
+          {
+            "en": "Three limits apply to what this verse can carry. No commentator fetched for it attaches a hadith to it or names a person behind it; Ma'arif al-Qur'an's comment under the grouped slot is entirely about the thousand years of 22:47, with a narration it relays from Ahmad and at-Tirmidhi on that subject, so it is not used here. And the verse records a reply given to deniers who demanded their own punishment, which at-Tabari and al-Baghawi, on 22:47, say was fulfilled at Badr. It licenses nothing against any living person or community.",
+            "bn": "এ আয়াত থেকে কতটুকু টানা যায়, তার তিনটি সীমা আছে। এর জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এর পেছনে কোনো ব্যক্তির নামও বলেনি। মাআরিফুল কুরআন গোটা আয়াতগুচ্ছের নিচে যে আলোচনা রেখেছে, তার পুরোটাই ২২:৪৭ আয়াতের হাজার বছর নিয়ে। সেখানে ওই বিষয়েই আহমাদ ও তিরমিযী থেকে একটি বর্ণনা উল্লেখ আছে, তাই এখানে তা আনা হয়নি। আর আয়াতটি সেই অস্বীকারকারীদের প্রতি দেওয়া এক জবাবের বিবরণ, যারা নিজেদের শাস্তি নিজেরাই চেয়েছিল। ২২:৪৭ আয়াতে তাবারী ও বাগাভী বলেন, সে শাস্তি পূর্ণ হয়েছিল বদরে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না।"
+          },
+          {
+            "en": "Nor does the restriction in innama describe a shortfall. The Messenger ﷺ said these words because he was told to say them, and Ibn Kathir's paraphrase hands the timing and the reckoning to Allah, to whom they belong. What the verse leaves the reader is the warner's gift as al-Qurtubi defines it: news of danger that arrives while there is still time to take care. The delay the deniers wanted cut short was that time. The question it puts to anyone who hears it is whether the time is being used.",
+            "bn": "ইন্নামার সীমা কোনো ঘাটতির বর্ণনাও নয়। রাসূল ﷺ কথাগুলো বলেছেন, কারণ তাঁকে বলতে আদেশ দেওয়া হয়েছিল। আর ইবন কাসীরের ভাষ্য সময় ও হিসাব দুটোই তুলে দেয় আল্লাহর হাতে, যাঁর এগুলো প্রাপ্য। পাঠকের জন্য আয়াতটি রেখে যায় সতর্ককারীর সেই দান, কুরতুবী যার সংজ্ঞা দিয়েছেন: বিপদের খবর, যা আসে সাবধান হওয়ার সময় থাকতেই। অস্বীকারকারীরা যে দেরি ছেঁটে ফেলতে চেয়েছিল, সেটাই ছিল সেই সময়। যে-ই আয়াতটি শোনে, তার সামনে প্রশ্ন একটাই: সময়টা কি কাজে লাগানো হচ্ছে?"
+          }
+        ]
+      }
+    ]
+  },
   "22:51": {
     "sections": [
       {

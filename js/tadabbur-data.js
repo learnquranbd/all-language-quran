@@ -48973,6 +48973,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Go to worship to witness its good, mention Allah's name over what He gives you, then let the benefit reach those worn down by need.",
     "lessonBn": "ইবাদতে যান তার কল্যাণ দেখতে, আল্লাহ যা দিয়েছেন তার উপর তাঁর নাম নিন, তারপর সে কল্যাণ পৌঁছে দিন অভাবে জীর্ণ মানুষের কাছে।"
+  },
+  "22:49": {
+    "reflectionEn": "They had asked for the punishment to come now, as if a threat that had not yet arrived could not be real. He was told to answer in eight words: O people, I am only a clear warner to you. He neither sets its hour nor brings it. His task is to make the danger plain while there is still time to act on it, because a warning that comes too late is only news. The verse after it gives the other half: forgiveness and noble provision for those who believe and do good. So I ask what I do with a warning I have already heard. Do I take the delay as proof that nothing is coming, or as the time I was given to turn?",
+    "reflectionBn": "তারা দাবি করেছিল, শাস্তি এখনই আসুক। যেন যে হুমকি এখনো এসে পৌঁছায়নি, তা সত্যি হতেই পারে না। জবাবে তাঁকে আট শব্দের একটি কথা বলতে বলা হলো: হে মানুষ, আমি তোমাদের জন্য কেবল এক সুস্পষ্ট সতর্ককারী। শাস্তির সময় তিনি ঠিক করেন না, শাস্তি তিনি নামিয়েও আনেন না। তাঁর কাজ বিপদটা খোলাখুলি দেখিয়ে দেওয়া, এমন সময়ে যখন তা থেকে বাঁচার সুযোগ এখনো হাতে আছে। সময় পেরিয়ে গেলে সতর্কবাণী আর সতর্কবাণী থাকে না, নিছক খবর হয়ে যায়। পরের আয়াত বাকি অর্ধেকটা শোনায়: যারা ঈমান আনে আর নেক আমল করে, তাদের জন্য মাগফিরাত আর সম্মানের রিজিক। তাই নিজেকে জিজ্ঞেস করি, যে সতর্কবাণী আমি আগেই শুনেছি, তা নিয়ে কী করছি? দেরি দেখে কি ভাবছি কিছুই আসবে না, নাকি বুঝছি এ দেরি আমাকে ফিরে আসার জন্য দেওয়া সময়?",
+    "pointsEn": [
+      "Which warning have I already heard clearly, and what am I waiting for before I act on it?",
+      "Do I read Allah's delay as a sign that nothing is coming, or as time given to me to turn back?",
+      "When I remind someone of the truth, do I stay a clear messenger, or do I try to take charge of their reckoning as well?",
+      "When I hear the Qur'an's warnings, do I also hear the promise of forgiveness that stands right beside them?",
+      "If this warning were spoken to me by name today, what would I change before tonight?"
+    ],
+    "pointsBn": [
+      "কোন সতর্কবাণী আমি এর মধ্যেই পরিষ্কার শুনেছি? সে অনুযায়ী কাজ শুরু করতে আমি আর কিসের অপেক্ষায় আছি?",
+      "আল্লাহর দেরিকে কি আমি ধরে নিই যে কিছুই আসছে না? নাকি বুঝি, এ সময়টা আমাকে ফিরে আসার জন্য দেওয়া হয়েছে?",
+      "কাউকে সত্যের কথা মনে করিয়ে দেওয়ার সময় আমি কি শুধু স্পষ্ট করে পৌঁছে দিই, নাকি তার হিসাবের ভারও নিজের হাতে তুলে নিতে চাই?",
+      "কুরআনের সতর্কবাণী শোনার সময় ঠিক তার পাশে দাঁড়ানো মাগফিরাতের ওয়াদাটাও কি আমার কানে পৌঁছায়?",
+      "আজ যদি এ সতর্কবাণী আমার নাম ধরে শোনানো হতো, আজ রাতের আগেই আমি কী বদলাতাম?"
+    ],
+    "lessonEn": "A warning is a mercy that comes with time to act. Do not take Allah's delay for safety; turn back while the warning is still a warning.",
+    "lessonBn": "সতর্কবাণী এক রহমত, যা আসে কাজ করার সময় সঙ্গে নিয়ে। আল্লাহর দেরিকে নিরাপত্তা ভাববেন না; সতর্কবাণী যতক্ষণ সতর্কবাণী আছে, ততক্ষণে ফিরে আসুন।"
   }
 };
 
