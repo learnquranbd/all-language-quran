@@ -46317,6 +46317,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah placed your living in the earth, and He provides for everyone who depends on you: earn with thanks, and treat your dependants as His, not as yours to feed.",
     "lessonBn": "আপনার রুজি আল্লাহই পৃথিবীতে রেখেছেন, আর আপনার উপর যারা নির্ভর করে তাদের রিযিকও তিনিই দেন। শোকরের সঙ্গে উপার্জন করুন, আর নির্ভরশীলদের নিজের পোষ্য নয়, তাঁর বান্দা ও সৃষ্টি হিসেবে দেখুন।"
+  },
+  "14:27": {
+    "reflectionEn": "Three verses back, the good word was a tree whose root is thabit, fixed deep. Here the same word returns, and now Allah is the one who fixes: He keeps firm those who believe, with the firm word, in this life and in the Hereafter. What I root now is what has to hold when the wind is hardest: when a doubt arrives, when a desire pulls, at the hour of death, and in the grave, where a question comes that no one can rehearse for. The verse does not say that believers hold themselves up. It says Allah holds them. My part is to keep returning to the word while there is time, and to ask Him for a firmness I cannot make on my own.",
+    "reflectionBn": "তিন আয়াত আগে উত্তম বাক্যকে বলা হয়েছিল এমন এক গাছ, যার মূল সাবিত, মাটির গভীরে গাঁথা। এখানে সেই শব্দটাই ফিরে এসেছে, তবে এবার গেঁথে দিচ্ছেন আল্লাহ নিজে: যারা ঈমান এনেছে, তিনি তাদের দৃঢ় বাণী দিয়ে অটল রাখেন, দুনিয়ার জীবনে ও আখিরাতে। আজ আমি যে শিকড় গাঁথছি, ঝড় যখন সবচেয়ে জোরে আসবে তখন সেটাকেই টিকে থাকতে হবে। সংশয় এলে, কামনা টানলে, মৃত্যুর মুহূর্তে, আর কবরে, যেখানে এমন প্রশ্ন আসবে যার মহড়া কেউ দিয়ে রাখতে পারে না। আয়াতটি বলছে না যে মুমিনেরা নিজেরাই নিজেদের ধরে রাখে। বলছে, আল্লাহ তাদের ধরে রাখেন। আমার কাজ হলো সময় থাকতে বারবার সেই বাণীর কাছে ফিরে আসা, আর যে দৃঢ়তা নিজে বানাতে পারি না, তা তাঁর কাছে চাওয়া।",
+    "pointsEn": [
+      "Which doubt or desire has shaken me most this year, and did I meet it with the word I say I believe?",
+      "If I were asked tonight who my Lord is, what my religion is and who my Prophet is, would the way I live back up my answer?",
+      "Do I ask Allah for firmness, or do I assume my faith will hold by itself?",
+      "When I stand at a believer's grave after the burial, do I remember to pray for his firmness at the moment he is questioned?",
+      "What am I doing today that roots the word deeper, and what is slowly loosening it?"
+    ],
+    "pointsBn": [
+      "এ বছর কোন সংশয় বা কোন কামনা আমাকে সবচেয়ে বেশি নাড়া দিয়েছে? যে বাণীতে বিশ্বাসের কথা বলি, সেটা দিয়েই কি তার মোকাবিলা করেছি?",
+      "আজ রাতেই যদি জিজ্ঞেস করা হয়, আমার রব কে, আমার দীন কী, আমার নবী কে, তবে আমার জীবনযাপন কি সেই জবাবের পক্ষে সাক্ষ্য দেবে?",
+      "আমি কি আল্লাহর কাছে দৃঢ়তা চাই, নাকি ধরে নিই যে ঈমান আপনা-আপনিই টিকে থাকবে?",
+      "দাফনের পর কোনো মুমিনের কবরের পাশে দাঁড়ালে কি মনে থাকে যে ঠিক এখন তাকে প্রশ্ন করা হচ্ছে, তার দৃঢ়তার জন্য দোয়া করা দরকার?",
+      "আজ আমি এমন কী করছি যা বাণীর শিকড় আরও গভীরে নেয়, আর কী সেটাকে ধীরে ধীরে আলগা করে দিচ্ছে?"
+    ],
+    "lessonEn": "Ask Allah every day for firmness, and live by la ilaha illa llah now, so that the word holds you at death and in the grave.",
+    "lessonBn": "প্রতিদিন আল্লাহর কাছে দৃঢ়তা চান, আর এখনই লা ইলাহা ইল্লাল্লাহর ওপর জীবন গড়ুন, যাতে মৃত্যুর সময় ও কবরে এ বাণী আপনাকে ধরে রাখে।"
   }
 };
 

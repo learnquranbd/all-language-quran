@@ -1935,6 +1935,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Likeness Was Heading",
+          "bn": "দৃষ্টান্ত যেখানে গিয়ে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Yuthabbitu llahu lladhina amanu bi-l-qawli th-thabit: Allah keeps firm those who believe, with the firm word. The verse comes straight after the two likenesses of 14:24 to 14:26: the good word as a tree whose root is thabit, firmly fixed, and the bad word as a tree torn up, with no qarar, nowhere to settle. The adjective that described the tree's root now describes the word itself, and a verb from the same root, th-b-t, names what Allah does with those who hold it.",
+            "bn": "ইউসাব্বিতুল্লাহুল্লাযীনা আমানূ বিল-কাওলিস সাবিত: যারা ঈমান এনেছে, আল্লাহ তাদের দৃঢ় বাণী দিয়ে অটল রাখেন। আয়াতটি এসেছে ১৪:২৪ থেকে ১৪:২৬ আয়াতের দুটি দৃষ্টান্তের ঠিক পরেই। সেখানে উত্তম বাক্য এমন এক গাছ, যার মূল সাবিত, মাটিতে শক্ত করে গাঁথা। আর মন্দ বাক্য এমন গাছ, যাকে মাটি থেকে উপড়ে ফেলা হয়েছে, যার কোনো কারার নেই, থিতু হওয়ার জায়গা নেই। যে বিশেষণ দিয়ে গাছের মূলকে বোঝানো হয়েছিল, এখানে সেটাই বাণীর বিশেষণ। আর একই ধাতু স-ব-ত থেকে আসা একটি ক্রিয়া জানিয়ে দিচ্ছে, যারা এ বাণী আঁকড়ে থাকে, আল্লাহ তাদের সঙ্গে কী করেন।"
+          },
+          {
+            "en": "What is narrated on the good word and its tree belongs to the verses before and is not retold here. This verse is where the likeness was leading: what becomes of those who hold the word, and of those who do not, in a life that ends and in what follows it. Then 14:28 and 14:29 turn to those who exchanged Allah's favour for disbelief and settled their people in the home of ruin.",
+            "bn": "উত্তম বাক্য আর তার গাছ নিয়ে যা বর্ণিত আছে, তা আগের আয়াতগুলোর আলোচনা। এখানে তার পুনরাবৃত্তি হবে না। দৃষ্টান্তটি এগোচ্ছিল এ আয়াতের দিকেই। যারা বাণীটি ধরে রাখে আর যারা রাখে না, শেষ হয়ে যাওয়া এই জীবনে আর তার পরে যা আসে সেখানে, তাদের পরিণতি কী হয়। এরপর ১৪:২৮ ও ১৪:২৯ আয়াত বলে তাদের কথা, যারা আল্লাহর নিয়ামতের বদলে কুফর বেছে নিয়েছে আর নিজের জাতিকে নামিয়ে এনেছে ধ্বংসের ঘরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Word Is the Firm One",
+          "bn": "দৃঢ় বাণী কোনটি"
+        },
+        "p": [
+          {
+            "en": "Al-qawl ath-thabit, the firm word, is named almost with one voice. Al-Qurtubi opens with Ibn 'Abbas (RA): it is la ilaha illa llah. Al-Baghawi calls it the word of tawhid, the saying la ilaha illa llah, and Ibn Kathir relays the same from Tawus through 'Abd ar-Razzaq. The Muyassar widens it: the true, deep-rooted word, the testimony that there is no god but Allah and that Muhammad is the Messenger of Allah, together with the true religion he brought.",
+            "bn": "আল-কাওলুস সাবিত, অর্থাৎ দৃঢ় বাণী কোনটি, এ নিয়ে প্রায় সবাই একমত। কুরতুবী শুরুতেই ইবন আব্বাস (রাঃ)-এর কথা আনেন: এটি লা ইলাহা ইল্লাল্লাহ। বাগাভী একে বলেন তাওহীদের কালিমা, অর্থাৎ লা ইলাহা ইল্লাল্লাহ বলা। ইবন কাসীর আবদুর রাযযাকের সূত্রে তাউসের কাছ থেকেও একই কথা উদ্ধৃত করেন। মুয়াসসার পরিধিটা বাড়িয়ে দেয়: সত্য ও গভীরে প্রোথিত বাণী: এই সাক্ষ্য যে আল্লাহ ছাড়া কোনো ইলাহ নেই আর মুহাম্মাদ আল্লাহর রাসূল, সেই সঙ্গে তিনি যে সত্য দীন নিয়ে এসেছেন, তা-ও।"
+          },
+          {
+            "en": "As-Sa'di looks first at the people who receive the firmness. Those who believe, he says, are those who have carried out what is owed of complete faith in the heart, a faith that requires the deeds of the limbs and bears them as its fruit. On his reading the promise is for a word rooted in the heart and visible in what a person does.",
+            "bn": "সা'দী আগে দেখেন, দৃঢ়তা কারা পায়। তাঁর মতে ঈমানদার তারা, যারা অন্তরের পূর্ণ ঈমানের দায় আদায় করেছে। সে ঈমান অঙ্গপ্রত্যঙ্গের আমল দাবি করে, আর সেই আমলই তার ফল। তাঁর ব্যাখ্যায় প্রতিশ্রুতিটা সেই বাণীর জন্য, যা অন্তরে শিকড় গেড়েছে আর মানুষের কাজে যার চেহারা দেখা যায়।"
+          },
+          {
+            "en": "Al-Qurtubi then records two ways of taking the verb, both under the words it is said. In the first, yuthabbitu means that Allah keeps them constantly on the firm word, and he cites a line of 'Abd Allah ibn Rawaha that uses the verb in this sense. In the second, Allah makes them firm in both abodes as a reward for the firm word. One reading makes the word the place they are kept; the other makes it the reason they are kept.",
+            "bn": "এরপর কুরতুবী ক্রিয়াটি বোঝার দুটি ধরন উল্লেখ করেন, দুটোই 'বলা হয়' কথাটি দিয়ে। প্রথমটিতে ইউসাব্বিতু মানে, আল্লাহ তাদের দৃঢ় বাণীর ওপর স্থায়ীভাবে টিকিয়ে রাখেন। এর সমর্থনে তিনি আবদুল্লাহ ইবন রাওয়াহার একটি পঙক্তি আনেন, যেখানে ক্রিয়াটি এ অর্থেই এসেছে। দ্বিতীয়টিতে অর্থ হলো, দৃঢ় বাণীর প্রতিদান হিসেবে আল্লাহ তাদের দুই জগতেই অটল রাখেন। এক ব্যাখ্যায় বাণী হলো সেই জায়গা, যেখানে তাদের ধরে রাখা হয়। অন্য ব্যাখ্যায় বাণী হলো ধরে রাখার কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways to Divide the Firmness",
+          "bn": "দৃঢ়তার দুই রকম ভাগ"
+        },
+        "p": [
+          {
+            "en": "Fi l-hayati d-dunya wa fi l-akhira: in the life of this world and in the Hereafter. Al-Baghawi gives the first division as the view of most of the commentators: in this world means before death, and in the Hereafter means in the grave. Ibn Kathir relays the same from Tawus, who said the Hereafter here is the questioning in the grave, and from Qatada: in this life Allah makes them firm with good and with righteous deeds, and in the Hereafter, in the grave.",
+            "bn": "ফিল-হায়াতিদ দুনইয়া ওয়া ফিল-আখিরাহ: দুনিয়ার জীবনে ও আখিরাতে। বাগাভী প্রথম ভাগটিকে বলেন অধিকাংশ তাফসীরকারের মত। দুনিয়ায় মানে মৃত্যুর আগে, আর আখিরাতে মানে কবরে। ইবন কাসীর তাউস থেকেও একই কথা আনেন। তাঁর মতে এখানে আখিরাত হলো কবরের প্রশ্নোত্তর। কাতাদা থেকেও আনেন: দুনিয়ার জীবনে আল্লাহ তাদের অটল রাখেন কল্যাণ ও নেক আমল দিয়ে, আর আখিরাতে, অর্থাৎ কবরে।"
+          },
+          {
+            "en": "The second division moves both halves later. Al-Qurtubi reports it from al-Qaffal and a group: in this world means in the grave, because the dead remain in the world until they are raised, and in the Hereafter means at the reckoning. Al-Mawardi, he adds, relates it from al-Bara': the worldly life is the questioning in the grave, and the Hereafter the questioning on the Day of Resurrection. Al-Baghawi lists this view under it is said, and judges the first sounder. The verse's wording carries either.",
+            "bn": "দ্বিতীয় ভাগে দুটো অংশই পরের দিকে সরে যায়। কুরতুবী এ মত উদ্ধৃত করেন কাফফাল ও একদল আলেমের কাছ থেকে। দুনিয়ায় মানে কবরে, কারণ পুনরুত্থান পর্যন্ত মৃতেরা দুনিয়াতেই থাকে। আর আখিরাতে মানে হিসাবের সময়। তিনি আরও বলেন, মাওয়ার্দী এটি বারা (রাঃ)-এর কাছ থেকে বর্ণনা করেছেন: দুনিয়ার জীবন মানে কবরের জিজ্ঞাসাবাদ, আর আখিরাত মানে কিয়ামতের দিনের জিজ্ঞাসাবাদ। বাগাভী এ মত 'বলা হয়' দিয়ে উল্লেখ করেন, আর প্রথমটিকে বেশি সঠিক বলেন। আয়াতের শব্দে দুটোরই জায়গা আছে।"
+          },
+          {
+            "en": "As-Sa'di draws the fullest map. In this life, he says, when doubts arrive Allah makes the believers firm by guiding them to certainty, and when desires present themselves, by a resolute will to put what Allah loves ahead of the self's whims and wants. In the Hereafter He makes them firm at death, by steadfastness on Islam and a good end, and in the grave at the questioning of the two angels, by guiding them to the right answer. The Muyassar places the good end at death and the questioning in the grave side by side.",
+            "bn": "সবচেয়ে বিস্তারিত ছবি আঁকেন সা'দী। তাঁর কথায়, দুনিয়ার জীবনে সংশয় এলে আল্লাহ মুমিনদের অটল রাখেন ইয়াকীনের পথ দেখিয়ে। আর কামনা-বাসনা সামনে এলে অটল রাখেন দৃঢ় সংকল্প দিয়ে, যাতে তারা নফসের খেয়ালখুশির আগে আল্লাহর পছন্দকে রাখে। আখিরাতে তিনি তাদের অটল রাখেন মৃত্যুর সময়, ইসলামের ওপর স্থির রেখে আর শেষটা ভালো করে দিয়ে। আর কবরে দুই ফেরেশতার প্রশ্নের সময়, সঠিক জবাবের পথ দেখিয়ে। মুয়াসসারও মৃত্যুর সময়ের উত্তম সমাপ্তি আর কবরের প্রশ্নোত্তর পাশাপাশি রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Muslim Is Questioned",
+          "bn": "মুসলিমকে যখন প্রশ্ন করা হয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens his commentary on the verse with a narration from al-Bara' ibn 'Azib (RA). In Sahih al-Bukhari (4699) it reads: Allah's Messenger (ﷺ) said, 'When a Muslim is questioned in his grave, he will testify that none has the right to be worshipped but Allah and that Muhammad is Allah's Messenger (ﷺ), and that is what is meant by Allah's Statement:-- \"Allah will keep firm those who believe with a Word that stands firm in this world and in the Hereafter.\" (14.27)' Ibn Kathir adds that Muslim and the rest of the Group narrated it from Shu'ba.",
+            "bn": "ইবন কাসীর এ আয়াতের তাফসীর শুরু করেন বারা ইবন আযিব (রাঃ)-এর একটি বর্ণনা দিয়ে। সহীহ বুখারীতে (৪৬৯৯) তা এভাবে এসেছে: আল্লাহর রাসূল ﷺ বলেছেন, \"মুসলিমকে যখন তার কবরে প্রশ্ন করা হয়, সে সাক্ষ্য দেয় যে আল্লাহ ছাড়া ইবাদতের যোগ্য কেউ নেই এবং মুহাম্মাদ আল্লাহর রাসূল ﷺ। আল্লাহর এ বাণীর অর্থ এটাই: 'যারা ঈমান এনেছে, আল্লাহ তাদের দৃঢ় বাণী দিয়ে অটল রাখেন, দুনিয়ার জীবনে ও আখিরাতে।' (১৪.২৭)\" ইবন কাসীর জানান, মুসলিম এবং সিহাহ সংকলকদের বাকি সবাই শু'বার সূত্রে এটি বর্ণনা করেছেন।"
+          },
+          {
+            "en": "Al-Bukhari gives it a second time (1369) through another chain. There Shu'ba's added words are: 'Allah will keep firm those who believe... (14.27) was revealed concerning the punishment of the grave.' Al-Qurtubi notes that some routes in Muslim stop the report at al-Bara' as his own words, but says the sound version raises it to the Prophet ﷺ, as in Sahih Muslim and in an-Nasa'i, Abu Dawud and Ibn Majah. Al-Baghawi brings it with his own chains through both al-Bukhari and Muslim.",
+            "bn": "বুখারী আরেকটি সনদে হাদীসটি দ্বিতীয়বার এনেছেন (১৩৬৯)। সেখানে শু'বার বাড়তি কথাটি এই: \"'যারা ঈমান এনেছে আল্লাহ তাদের অটল রাখেন...' (১৪.২৭) আয়াতটি নাযিল হয়েছে কবরের আযাব সম্পর্কে।\" কুরতুবী লক্ষ করেন, মুসলিমের কিছু সূত্রে বর্ণনাটি বারা (রাঃ)-এর নিজের কথা হিসেবে তাঁর কাছেই থেমে গেছে। তবে তাঁর মতে সঠিক হলো, এটি নবী ﷺ পর্যন্ত পৌঁছায়, যেমন আছে সহীহ মুসলিমে এবং নাসাঈ, আবূ দাঊদ ও ইবন মাজাহর গ্রন্থে। বাগাভী নিজের সনদে বুখারী ও মুসলিম দুজনের সূত্রেই এটি এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Footsteps Leaving the Graveside",
+          "bn": "ফিরে যাওয়া পায়ের শব্দ"
+        },
+        "p": [
+          {
+            "en": "A second narration fills in the scene. Al-Baghawi brings it through al-Bukhari, and Ibn Kathir through 'Abd ibn Humayd, noting that Muslim collected it. In Sahih al-Bukhari (1374) Anas ibn Malik (RA) reports the Prophet ﷺ describing the servant laid in his grave as his companions turn away, close enough still to hear their footsteps. Two angels come, sit him up and ask what he used to say about this man, meaning Muhammad ﷺ. The believer testifies that he is Allah's servant and His Messenger, and he is shown two seats, one in the Fire that Allah has exchanged for one in Paradise, and sees both.",
+            "bn": "দ্বিতীয় একটি বর্ণনা দৃশ্যটা আরও স্পষ্ট করে। বাগাভী এটি এনেছেন বুখারীর সূত্রে, আর ইবন কাসীর আবদ ইবন হুমাইদের সূত্রে, সঙ্গে জানিয়েছেন যে মুসলিমও এটি সংকলন করেছেন। সহীহ বুখারীতে (১৩৭৪) আনাস ইবন মালিক (রাঃ) জানান, নবী ﷺ বর্ণনা দিয়েছেন: বান্দাকে কবরে রেখে সঙ্গীরা যখন ফিরে যায়, তখনো সে তাদের পায়ের শব্দ শুনতে পায়। দুই ফেরেশতা এসে তাকে বসান আর জিজ্ঞেস করেন, এই মানুষটি, অর্থাৎ মুহাম্মাদ ﷺ সম্পর্কে সে কী বলত। মুমিন সাক্ষ্য দেয়, তিনি আল্লাহর বান্দা ও তাঁর রাসূল। তখন তাকে দুটি আসন দেখানো হয়। একটি জাহান্নামে, যার বদলে আল্লাহ তাকে জান্নাতে আসন দিয়েছেন। সে দুটোই দেখে।"
+          },
+          {
+            "en": "The hypocrite or the disbeliever, asked the same question, answers that he does not know: he used to say what the people said. He is told that he neither knew nor took guidance, and is struck once with iron hammers, and his cry is heard by everything near him except jinn and humans. What fails him is a borrowed answer, a word that never took root in him.",
+            "bn": "মুনাফিক বা কাফিরকে একই প্রশ্ন করা হলে সে বলে, জানি না, লোকে যা বলত আমিও তা-ই বলতাম। তাকে বলা হয়, তুমি জানোনি, পথনির্দেশও নাওনি। তারপর লোহার হাতুড়ি দিয়ে তাকে একবার আঘাত করা হয়। সে এমন চিৎকার দেয়, যা জিন আর মানুষ ছাড়া কাছের সবকিছু শুনতে পায়। তাকে ডুবিয়েছে ধার করা জবাব, এমন বাণী যা কখনো তার ভেতরে শিকড় গাড়েনি।"
+          },
+          {
+            "en": "The commentators carry more reports, mentioned here only. Ibn Kathir relays from Imam Ahmad a long narration of al-Bara' on the taking of the soul and the questioning, and says Abu Dawud, an-Nasa'i and Ibn Majah also have it; we did not confirm it on a page we fetched. At-Tirmidhi (1071) records a report from Abu Hurayra naming the two angels and grades it hasan gharib himself. Ibn Kathir adds an ungraded report from Abu Qatada through Ibn Abi Hatim, and one through Yazid ar-Raqashi that he calls very strange, its narrator weak.",
+            "bn": "তাফসীরকারেরা আরও কিছু বর্ণনা আনেন, এখানে সেগুলোর শুধু উল্লেখ থাকছে। ইবন কাসীর ইমাম আহমাদ থেকে বারা (রাঃ)-এর একটি দীর্ঘ বর্ণনা আনেন, যার বিষয় রূহ কবজ ও কবরের প্রশ্ন। তিনি বলেন, আবূ দাঊদ, নাসাঈ ও ইবন মাজাহতেও এটি আছে। তবে আমাদের সংগ্রহ করা কোনো পৃষ্ঠায় আমরা তা যাচাই করতে পারিনি। তিরমিযী (১০৭১) আবূ হুরায়রা (রাঃ) থেকে একটি বর্ণনা এনেছেন, যাতে দুই ফেরেশতার নাম আছে। তিনি নিজেই একে হাসান গরীব বলেছেন। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আবূ কাতাদা (রাঃ) থেকেও একটি বর্ণনা দেন, যার কোনো মান উল্লেখ নেই। আর ইয়াযীদ আর-রাকাশীর সূত্রে একটি বর্ণনা দেন, যাকে তিনি নিজেই খুবই অদ্ভুত বলেন, আর তার বর্ণনাকারীকে দুর্বল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ask Firmness for Your Brother",
+          "bn": "ভাইয়ের জন্য দৃঢ়তা চান"
+        },
+        "p": [
+          {
+            "en": "The living are given something to do at that hour. Sunan Abi Dawud (3221) records from 'Uthman ibn 'Affan (RA): 'Whenever the Prophet (ﷺ) became free from burying the dead, he used to stay at him (i.e. his grave) and say: Seek forgiveness for your brother, and beg steadfastness for him, for he will be questioned now.' Abu Dawud adds no grading of his own; his only note names a narrator. Ibn Kathir says Abu Dawud alone has it, and al-Baghawi gives it through his own chain from Hani', the freedman of 'Uthman.",
+            "bn": "সেই মুহূর্তে জীবিতদেরও কিছু করার আছে। সুনান আবী দাঊদে (৩২২১) উসমান ইবন আফফান (রাঃ) থেকে বর্ণিত: \"নবী ﷺ মৃতকে দাফন করে অবসর হলে তার (অর্থাৎ তার কবরের) কাছে দাঁড়াতেন এবং বলতেন: তোমাদের ভাইয়ের জন্য ক্ষমা চাও, আর তার জন্য দৃঢ়তা প্রার্থনা করো, কারণ এখনই তাকে প্রশ্ন করা হবে।\" আবূ দাঊদ এখানে নিজে কোনো মান উল্লেখ করেননি, শুধু একজন বর্ণনাকারীর পুরো নাম জানিয়েছেন। ইবন কাসীর বলেন, এটি কেবল আবূ দাঊদেই আছে। বাগাভী নিজের সনদে উসমানের মুক্ত দাস হানির সূত্রে এটি এনেছেন।"
+          },
+          {
+            "en": "The word in the Arabic is at-tathbit, the verse's own verb made into a request. Two further reports touch the hour but are only mentioned. Al-Qurtubi notes, under it is said and with no source, a report making a question from 'Umar about the grave's questioning the occasion of the verse; al-Baghawi relays, again without a source, a deathbed request of 'Amr ibn al-'As about his burial. We found no established occasion of revelation for this verse, and al-Bukhari's narrations above are enough to show what it addresses.",
+            "bn": "আরবিতে শব্দটি আত-তাসবীত, অর্থাৎ আয়াতের নিজের ক্রিয়াটিই এখানে প্রার্থনা হয়ে এসেছে। এই মুহূর্ত নিয়ে আরও দুটি বর্ণনা আছে, যেগুলোর শুধু উল্লেখ থাকছে। কুরতুবী 'বলা হয়' দিয়ে, কোনো সূত্র ছাড়া, একটি বর্ণনা উল্লেখ করেন, যাতে কবরের প্রশ্ন নিয়ে উমার (রাঃ)-এর এক প্রশ্নকে আয়াত নাযিলের কারণ বলা হয়েছে। বাগাভীও কোনো সূত্র ছাড়া আমর ইবনুল আস (রাঃ)-এর মৃত্যুশয্যার একটি অনুরোধের কথা আনেন, তাঁর দাফন সম্পর্কে। এ আয়াতের কোনো প্রতিষ্ঠিত শানে নুযূল আমরা পাইনি। আয়াতটি কী নিয়ে, তা বোঝাতে ওপরে উদ্ধৃত বুখারীর বর্ণনাগুলোই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Astray From Their Own Answer",
+          "bn": "নিজের জবাব থেকেই বিভ্রান্ত"
+        },
+        "p": [
+          {
+            "en": "Wa yudillu llahu z-zalimin: and Allah leaves the wrongdoers astray. Al-Qurtubi reads it of the grave: astray from their argument in their graves, as they went astray in this world by their disbelief, so that He does not prompt them with the word of truth, and when asked they say, we do not know. He adds a second view under it is said: Allah gives them respite, so that they go further astray in this world. Al-Baghawi keeps to the grave: He does not guide those who associated partners to the right answer there.",
+            "bn": "ওয়া ইউদিল্লুল্লাহুয যালিমীন: আর আল্লাহ যালিমদের বিভ্রান্ত অবস্থায় ছেড়ে দেন। কুরতুবী এটিকে কবরের সঙ্গে যুক্ত করেন। দুনিয়ায় তারা যেমন কুফরের কারণে পথ হারিয়েছিল, তেমনি কবরে তারা নিজেদের যুক্তি হারিয়ে ফেলে। আল্লাহ তাদের মুখে সত্য কথা তুলে দেন না। প্রশ্ন করা হলে তারা বলে, আমরা জানি না। 'বলা হয়' দিয়ে তিনি আরেকটি মতও আনেন: আল্লাহ তাদের অবকাশ দেন, যাতে দুনিয়াতে তারা আরও পথভ্রষ্ট হয়। বাগাভী কবরেই থাকেন: যারা শিরক করেছে, সেখানে আল্লাহ তাদের সঠিক জবাবের পথ দেখান না।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar take it wider: astray from what is right, in this world and the next. As-Sa'di adds a clause that keeps the blame where it belongs: Allah did not wrong them, but they wronged themselves. Ma'arif al-Qur'an reads the wrongdoers as the disbelievers and polytheists, who cannot answer Munkar and Nakir. Ibn Kathir relays from Ibn 'Abbas, through al-'Awfi, that the disbeliever asked in his grave returns them no answer, and Allah has made him forget it; that, he says, is how Allah leaves the wrongdoers astray.",
+            "bn": "সা'দী ও মুয়াসসার অর্থটা আরও বিস্তৃত করেন: দুনিয়া ও আখিরাতে সঠিক পথ থেকে বিভ্রান্ত। সা'দী এক বাক্যে দায়টা যথাস্থানে রেখে দেন: আল্লাহ তাদের ওপর জুলুম করেননি, তারাই নিজেদের ওপর জুলুম করেছে। মাআরিফুল কুরআন এখানে যালিম বলতে কাফির ও মুশরিকদের বোঝে, যারা মুনকার ও নাকীরের প্রশ্নের সঠিক জবাব দিতে পারে না। ইবন কাসীর আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: কবরে কাফিরকে প্রশ্ন করা হলে সে কোনো জবাব ফিরিয়ে দিতে পারে না, আর আল্লাহ তাকে তা ভুলিয়ে দেন। তাঁর কথায়, আল্লাহ এভাবেই যালিমদের বিভ্রান্ত রাখেন।"
+          },
+          {
+            "en": "The verse describes what it describes: the wrongdoers left astray, which these commentators read as those who disbelieve and associate partners with Allah, in the grave and beyond it. It licenses nothing against any living person or community. It tells no reader who will fail that question, and gives nobody a warrant to say it of anyone. The warning faces inward, towards the reader's own word and how deep it has gone.",
+            "bn": "আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: বিভ্রান্ত অবস্থায় ছেড়ে দেওয়া যালিমদের কথা, যাদের এই তাফসীরকারেরা বুঝেছেন কাফির ও মুশরিক হিসেবে, কবরে ও তার পরে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কে সেই প্রশ্নে ব্যর্থ হবে, তা আয়াত কোনো পাঠককে জানায় না। কারও ব্যাপারে সে রায় দেওয়ার অধিকারও কাউকে দেয় না। সতর্কবাণীটা ভেতরের দিকে, পাঠকের নিজের বাণী আর তা কতটা গভীরে গেছে, সেদিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Blocks What He Wills",
+          "bn": "তাঁর ইচ্ছার পথে কোনো বাধা নেই"
+        },
+        "p": [
+          {
+            "en": "Wa yaf'alu llahu ma yasha': and Allah does what He wills. Al-Qurtubi: punishing some and leaving others astray. Al-Baghawi: granting success and forsaking, making firm and leaving without firmness. The Muyassar: granting success to the people of faith and forsaking the people of disbelief and tyranny. Ma'arif al-Qur'an reads the clause as saying that no power can block His intention and His will. The firmness in the verse's opening is His to give, and so is its withholding.",
+            "bn": "ওয়া ইয়াফ'আলুল্লাহু মা ইয়াশা: আর আল্লাহ যা চান তা-ই করেন। কুরতুবীর মতে, কাউকে শাস্তি দেওয়া আর কাউকে বিভ্রান্ত রাখা। বাগাভীর মতে, তাওফীক দেওয়া ও সাহায্য তুলে নেওয়া, অটল রাখা ও অটল না রাখা। মুয়াসসারের মতে, ঈমানদারদের তাওফীক দেওয়া আর কুফর ও সীমালঙ্ঘনকারীদের সাহায্য থেকে বঞ্চিত করা। মাআরিফুল কুরআন বলে, তাঁর ইচ্ছা ও সংকল্পের পথ আটকাতে পারে এমন কোনো শক্তি নেই। আয়াতের শুরুতে যে দৃঢ়তার কথা, তা দেওয়ার মালিক তিনিই, না দেওয়ারও।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an quotes Ubayy ibn Ka'b, 'Abd Allah ibn Mas'ud and Hudhayfa ibn al-Yaman (RA): a believer must believe that whatever reached him came by Allah's will and could not have missed him, and whatever missed him could not have reached him. As-Sa'di, for his part, says the verse points to the trial of the grave, its punishment and its bliss, as the texts from the Prophet ﷺ on them have come mutawatir.",
+            "bn": "মাআরিফুল কুরআন উবাই ইবন কা'ব, আবদুল্লাহ ইবন মাসঊদ ও হুযাইফা ইবনুল ইয়ামান (রাঃ)-এর কথা উদ্ধৃত করে: মুমিনকে বিশ্বাস করতে হবে, যা কিছু তার কাছে পৌঁছেছে, তা আল্লাহর ইচ্ছায় পৌঁছেছে, না পৌঁছানো অসম্ভব ছিল। আর যা পৌঁছায়নি, তা পৌঁছানোও সম্ভব ছিল না। সা'দী অন্যদিকে বলেন, আয়াতটি কবরের পরীক্ষা, কবরের আযাব ও কবরের নিয়ামতের প্রমাণ বহন করে। কারণ এ বিষয়ে নবী ﷺ থেকে বর্ণনাগুলো মুতাওয়াতির।"
+          },
+          {
+            "en": "So the verse leaves the believer two tasks. Firmness is given, not manufactured, so it is asked for, as the Prophet ﷺ taught the living to ask it for the brother just buried. And it comes with the word, so the word is lived now, against the doubt and the desire of an ordinary day, long before the question at the graveside that nobody can rehearse.",
+            "bn": "তাই আয়াতটি মুমিনের হাতে দুটি কাজ তুলে দেয়। দৃঢ়তা বানিয়ে নেওয়া যায় না, দেওয়া হয়। তাই তা চাইতে হয়, যেমন নবী ﷺ জীবিতদের শিখিয়েছেন সদ্য দাফন করা ভাইয়ের জন্য তা চাইতে। আর দৃঢ়তা আসে বাণীর সঙ্গে, তাই বাণীটাকে এখনই জীবনে ধারণ করতে হয়, সাধারণ দিনের সংশয় আর কামনার মোকাবিলায়। কবরের পাশের সেই প্রশ্নের অনেক আগে, যার মহড়া কেউ দিতে পারে না।"
+          }
+        ]
+      }
+    ]
+  },
   "14:30": {
     "sections": [
       {
