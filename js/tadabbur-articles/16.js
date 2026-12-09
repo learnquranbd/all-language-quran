@@ -1947,6 +1947,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Home Given Its Name",
+          "bn": "আবাসের নাম ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "Jannatu 'adnin yadkhulunaha: Gardens of 'Adn, which they enter. The verse before closed on praise, wa-la-ni'ma daru al-muttaqin, and how excellent is the home of the mindful, and left that home unnamed. This verse opens on the name itself, with no verb and no particle to bring it in. Al-Baghawi marks the move in two words, thumma fassaraha, then He explained it, and then quotes the verse as that explanation. The excellent home is not left to the imagination; it is described.",
+            "bn": "জান্নাতু আদনিন ইয়াদখুলূনাহা: আদনের বাগানসমূহ, যাতে তারা প্রবেশ করবে। আগের আয়াত শেষ হয়েছিল প্রশংসায়, ওয়া লানি'মা দারুল মুত্তাকীন: মুত্তাকীদের আবাস কতই না উত্তম! কিন্তু সে আবাসের নাম সেখানে বলা হয়নি। এ আয়াত শুরুই হয় সেই নাম দিয়ে, আগে কোনো ক্রিয়াপদ নেই, কোনো অব্যয়ও নেই। বাগাভী দুই শব্দে ব্যাপারটা ধরিয়ে দেন: সুম্মা ফাসসারাহা, তারপর তিনি তা ব্যাখ্যা করলেন। এরপর তিনি পুরো আয়াতটিই সেই ব্যাখ্যা হিসেবে উদ্ধৃত করেন। উত্তম আবাসকে কল্পনার হাতে ছেড়ে দেওয়া হয়নি, তার বর্ণনা দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The verse is fifteen Arabic words, and it moves in five steps: the name of the place, the entering, the rivers, the wish, and a closing line that turns the description into a rule, kadhalika yajzi Allahu al-muttaqin, thus does Allah reward the mindful. This reflection follows the commentators through each step. Who the mindful are at the moment of death is the subject of 16:32, which opens by describing them; here it is enough that the gardens are theirs.",
+            "bn": "আরবিতে আয়াতটি পনেরো শব্দের, আর এগোয় পাঁচ ধাপে। প্রথমে জায়গার নাম, তারপর প্রবেশ, তারপর নদী, তারপর চাওয়া। শেষে এক সমাপনী বাক্য বর্ণনাটাকে নিয়মে পরিণত করে: কাযালিকা ইয়াজযিল্লাহুল মুত্তাকীন, এভাবেই আল্লাহ মুত্তাকীদের প্রতিদান দেন। প্রতিটি ধাপ নিয়ে তাফসীরকারেরা আলাদা করে কথা বলেছেন, এ আলোচনা সে ক্রম ধরেই এগোবে। মৃত্যুর মুহূর্তে মুত্তাকীরা কেমন থাকে, সেটা ১৬:৩২ আয়াতের বিষয়, যা শুরুই হয় তাদের বর্ণনা দিয়ে। এখানে এটুকু জানাই যথেষ্ট যে বাগানগুলো তাদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Noun, Several Parsings",
+          "bn": "এক শব্দ, কয়েক রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "Why is jannatu in the nominative? The commentators give several answers, and none of them pushes the others out. Ibn Kathir takes it as a substitute, a badal, for dar al-muttaqin in 16:30: in the Hereafter they have Gardens of 'Adn. Al-Qurtubi gives the same substitute reading and ties it to the view he had just recorded on 16:30, that the excellent home is the Hereafter. He also allows an implied 'they are': they are Gardens of 'Adn, a phrase that makes plain what the home of the mindful is.",
+            "bn": "জান্নাতু শব্দটি কেন পেশযুক্ত? তাফসীরকারেরা কয়েকটি উত্তর দেন, কোনোটিই অন্যটিকে বাতিল করে না। ইবন কাসীর একে ১৬:৩০ আয়াতের দারুল মুত্তাকীন-এর বদল বা স্থলাভিষিক্ত শব্দ ধরেন: আখিরাতে তাদের জন্য আছে আদনের বাগানসমূহ। কুরতুবীও এই বদলের পাঠ দেন। তিনি একে জুড়ে দেন ১৬:৩০ আয়াতে সদ্য উল্লেখ করা সেই মতের সঙ্গে, যে উত্তম আবাস মানে আখিরাত। আরেকটি সম্ভাবনাও তিনি রাখেন: শুরুতে 'তা হলো' কথাটি উহ্য। অর্থাৎ তা হলো আদনের বাগানসমূহ, আর এ বাক্যই খুলে বলে মুত্তাকীদের আবাস কী।"
+          },
+          {
+            "en": "At-Tabari lists three ways. The noun may stand as the subject of its own sentence; it may be raised by the pronoun in yadkhulunaha that returns to it; or it may be the thing praised by ni'ma, so that the sense runs: and excellent is the home of the mindful, Gardens of 'Adn. On that third reading, he says, yadkhulunaha describes their state, as in the saying, excellent is the house, a house you live in. He allows that the verb could instead be joined to Gardens of 'Adn as its completion.",
+            "bn": "তাবারী তিনটি পথ দেখান। এক, শব্দটি নিজস্ব বাক্যের উদ্দেশ্য হতে পারে। দুই, ইয়াদখুলূনাহা-র ভেতরে যে সর্বনাম তার দিকে ফিরে যায়, সেটিই একে পেশ দিতে পারে। তিন, এটি হতে পারে নি'মা দিয়ে যার প্রশংসা করা হচ্ছে সেই জিনিস। তখন অর্থ দাঁড়ায়: মুত্তাকীদের আবাস কতই না উত্তম, তা হলো আদনের বাগানসমূহ। এই তৃতীয় পাঠে, তিনি বলেন, ইয়াদখুলূনাহা তাদের অবস্থার বর্ণনা, যেমন বলা হয়: কী চমৎকার ঘর, এমন ঘর যাতে তুমি থাকো। তিনি এটাও সম্ভব বলেন যে ক্রিয়াটি 'আদনের বাগানসমূহ'-এর সঙ্গেই জুড়ে তার পরিপূরক হয়ে আছে।"
+          },
+          {
+            "en": "Al-Qurtubi adds one more: jannatu as a subject whose predicate is yadkhulunaha, they enter them, and he remarks that the view of al-Hasan comes out on this reading. On 16:30 he had recorded al-Hasan's view that the excellent home is this world, where the mindful earned the reward of the Hereafter by their deeds. If the gardens begin a new sentence, the home of 16:30 is free to be this world, and the gardens are where it leads. The commentators lay these readings side by side; this reflection does the same and settles none.",
+            "bn": "কুরতুবী আরও একটি যোগ করেন: জান্নাতু উদ্দেশ্য, আর তার বিধেয় ইয়াদখুলূনাহা, তারা তাতে প্রবেশ করবে। তিনি মন্তব্য করেন, হাসানের মত এই পাঠ থেকেই বেরিয়ে আসে। ১৬:৩০ আয়াতে তিনি হাসানের মত উল্লেখ করেছিলেন যে উত্তম আবাস হলো দুনিয়া, কারণ সেখানে আমল করেই মুত্তাকীরা আখিরাতের প্রতিদান পেয়েছে। বাগানগুলো দিয়ে যদি নতুন বাক্য শুরু হয়, তবে ১৬:৩০ আয়াতের আবাস দুনিয়া হতে বাধা থাকে না, আর বাগানগুলো হয় সেই আবাসের গন্তব্য। তাফসীরকারেরা এ পাঠগুলো পাশাপাশি রেখেছেন। এ আলোচনাও তা-ই করে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gardens Meant for Staying",
+          "bn": "থাকার জন্যই বাগান"
+        },
+        "p": [
+          {
+            "en": "'Adn itself is a word about staying. At-Tabari glosses the phrase as basatin li-l-maqam, gardens for staying, and notes that he set out the commentators' disagreement over the meaning of 'adn in an earlier place, so he does not repeat it here. Ibn Kathir gives one word, iqama, residence. Al-Muyassar spells it out: gardens of residence for them, in which they settle and from which they never leave. The name of the place already answers the fear that shadows every good thing in this world: that it will end.",
+            "bn": "আদন শব্দটাই থেকে যাওয়ার কথা বলে। তাবারী এর অর্থ করেন বাসাতীন লিল-মাকাম, থাকার জন্য বাগান। তিনি জানিয়ে দেন, আদন শব্দের অর্থ নিয়ে তাফসীরকারদের মতভেদ তিনি আগে এক জায়গায় বলে এসেছেন, তাই এখানে আর পুনরাবৃত্তি করছেন না। ইবন কাসীর এক শব্দে বলেন: ইকামা, স্থায়ী বসবাস। মুয়াসসার খুলে বলে: তাদের জন্য স্থায়ী বসবাসের বাগান, যেখানে তারা স্থির হয়ে থাকবে, আর সেখান থেকে কখনো বের হবে না। দুনিয়ার প্রতিটি ভালো জিনিসের পেছনে একটা ভয় লেগে থাকে, যে এটা একদিন শেষ হয়ে যাবে। জায়গাটার নামই সে ভয়ের জবাব দিয়ে দেয়।"
+          },
+          {
+            "en": "Yadkhulunaha, they enter them, is an imperfect verb, and the commentators differ over the work it does in the sentence. Al-Qurtubi gives it the place of a description, madkhula, gardens that are entered; on his other reading it is the predicate. At-Tabari's third reading makes it a state. Whatever its role, the verb keeps the reader at the threshold for a moment. Before rivers or wishes, the first thing said of the gardens is that the mindful go in. Entry is itself the gift, and the rest of the verse describes what lies inside.",
+            "bn": "ইয়াদখুলূনাহা, তারা তাতে প্রবেশ করবে: ক্রিয়াটি অসমাপ্ত কালের। বাক্যে এর ভূমিকা কী, তা নিয়ে তাফসীরকারদের মত আলাদা। কুরতুবী একে বিশেষণের জায়গায় বসান, মাদখূলা, অর্থাৎ এমন বাগান যাতে প্রবেশ করা হয়। তাঁর আরেক পাঠে এটি বিধেয়। তাবারীর তৃতীয় পাঠে এটি অবস্থার বর্ণনা। ভূমিকা যা-ই হোক, ক্রিয়াটি পাঠককে কিছুক্ষণ দরজার মুখে দাঁড় করিয়ে রাখে। নদী বা চাওয়ার কথা আসার আগে বাগান সম্পর্কে প্রথম কথাটাই হলো, মুত্তাকীরা ভেতরে যাবে। প্রবেশটাই এক দান, আর আয়াতের বাকি অংশ বলে ভেতরে কী আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivers Under the Trees",
+          "bn": "গাছের তলায় নদী"
+        },
+        "p": [
+          {
+            "en": "Tajri min tahtiha al-anhar: beneath it rivers flow. Beneath what, exactly? At-Tabari says beneath its trees. Al-Muyassar says beneath its trees and its palaces, and Ibn Kathir names both, saying the rivers run between them. Al-Qurtubi explains why the trees go unmentioned in the verse: the word gardens already points to them, so the pronoun can rest on them without their being named. The verse leaves the trees for the reader to supply.",
+            "bn": "তাজরী মিন তাহতিহাল আনহার: তার তলা দিয়ে নদী বয়ে চলে। ঠিক কিসের তলা দিয়ে? তাবারী বলেন, তার গাছপালার তলা দিয়ে। মুয়াসসার বলে, তার গাছপালা ও প্রাসাদের তলা দিয়ে। ইবন কাসীরও এ দুটোর নাম নেন, তবে বলেন নদী বয়ে যায় এদের মাঝখান দিয়ে। আয়াতে গাছের উল্লেখ নেই কেন, কুরতুবী তার কারণ বলেন। 'বাগান' শব্দটাই গাছের দিকে ইঙ্গিত করে, তাই নাম না নিয়েও সর্বনামটি গাছকেই বোঝাতে পারে। গাছগুলো মনে এঁকে নেওয়ার কাজটা আয়াত পাঠকের হাতেই ছেড়ে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds a point of language. Strictly, it is water that flows, not the river, so al-anhar here means the water of the rivers; the verse ascribes the flowing to the rivers by extension and drops the word water for brevity. He compares wa-s'ali al-qaryata, ask the town (12:82), where the town stands for its people, and a line of poetry addressed to Kulayb in which, after his death, the gathering place traded insults, meaning the people gathered in it.",
+            "bn": "কুরতুবী ভাষার একটা দিকও দেখান। আসলে বয়ে চলে পানি, নদী নিজে নয়। তাই এখানে আল-আনহার মানে নদীর পানি। প্রবাহকে নদীর দিকে সম্বন্ধ করা হয়েছে প্রসারিত অর্থে, আর সংক্ষেপের জন্য 'পানি' শব্দটি বাদ পড়েছে। তিনি তুলনা টানেন ওয়াসআলিল কারইয়াতা-র সঙ্গে, জনপদকে জিজ্ঞেস করো (১২:৮২), যেখানে জনপদ মানে তার বাসিন্দারা। আরও তুলনা দেন কুলাইবকে সম্বোধন করা এক কবিতার পঙ্‌ক্তির সঙ্গে। সেখানে বলা হয়েছে, তার মৃত্যুর পর মজলিস গালাগালিতে মেতেছে, অর্থাৎ মজলিসের লোকেরা।"
+          },
+          {
+            "en": "Two smaller notes from al-Qurtubi close his comment on this clause. He records, under the word ruwiya, it is narrated, a report about how the rivers of Paradise run, without naming any source for it; this reflection only notes that it is there and builds nothing on it. And he marks the reciter's pause: stopping on al-anhar is good, he says, but not complete, because the verse still has its wish and its closing line to come.",
+            "bn": "এ অংশের আলোচনা কুরতুবী শেষ করেন আরও দুটি ছোট কথায়। রুওয়িয়া, অর্থাৎ 'বর্ণিত আছে' বলে তিনি জান্নাতের নদীগুলো কীভাবে বয়ে চলে সে বিষয়ে একটা বর্ণনা আনেন, কিন্তু তার কোনো সূত্র উল্লেখ করেন না। তাই এ আলোচনা শুধু জানিয়ে রাখে যে বর্ণনাটি সেখানে আছে, এর উপর কিছু দাঁড় করায় না। আর তিলাওয়াতের থামার জায়গাও তিনি চিহ্নিত করেন। আল-আনহার শব্দে থামা ভালো, তিনি বলেন, তবে পূর্ণ থামা নয়। কারণ আয়াতের চাওয়ার অংশ আর সমাপনী বাক্য তখনো বাকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Nahr Gets Its Width",
+          "bn": "নাহর শব্দের প্রশস্ততা"
+        },
+        "p": [
+          {
+            "en": "The word nahr itself, al-Qurtubi says, comes from anhartu, I widened. He cites Qays ibn al-Khatim describing a spear thrust whose wound he widened until a man standing in front of it could see what lay behind it. Then he cites words of the Prophet ﷺ on slaughter, ma anhara ad-dama, whatever makes the blood run, and explains them: whatever widens the cut until the blood flows like a river. A river, on this account, is water that has been given room.",
+            "bn": "কুরতুবী বলেন, নাহর শব্দটাই এসেছে আনহারতু থেকে, যার মানে আমি প্রশস্ত করলাম। তিনি কায়স ইবনুল খাতীমের কবিতা উদ্ধৃত করেন। সেখানে কবি বর্শার এমন আঘাতের বর্ণনা দেন, যার ক্ষত তিনি এত চওড়া করেছিলেন যে সামনে দাঁড়ানো লোক তার ভেতর দিয়ে ওপাশ দেখতে পেত। তারপর তিনি জবাই প্রসঙ্গে নবী ﷺ-এর কথা আনেন, মা আনহারাদ দামা, যা রক্ত প্রবাহিত করে, আর ব্যাখ্যা করেন: যা কাটাকে এতটা চওড়া করে যে রক্ত নদীর মতো বয়ে যায়। এ হিসাবে নদী মানে এমন পানি, যাকে জায়গা করে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi gives no source for those words. They are in al-Bukhari's Sahih (5503) from Rafi' ibn Khadij, who told the Prophet ﷺ that they had no knife. The reply: \"if the killing tool causes blood to gush out, and if Allah's Name is mentioned, eat (of the slaughtered animal). But do not slaughter with a nail or a tooth, for the nail is the knife of Ethiopians and a tooth is a bone.\" Muslim records it from Rafi' too (1968). Here it serves only the meaning of a word; it is a ruling on slaughter and says nothing about Paradise.",
+            "bn": "কথাগুলোর কোনো সূত্র কুরতুবী দেননি। এগুলো আছে বুখারীর সহীহ গ্রন্থে (৫৫০৩), রাফি' ইবন খাদীজ (রাঃ) থেকে। তিনি নবী ﷺ-কে জানিয়েছিলেন, তাঁদের কাছে কোনো ছুরি নেই। জবাবে তিনি বলেন: \"যা রক্ত প্রবাহিত করে আর যাতে আল্লাহর নাম নেওয়া হয়েছে, তা খাও। তবে নখ বা দাঁত দিয়ে নয়। নখ হলো হাবশীদের ছুরি, আর দাঁত তো হাড়।\" (আমাদের অনুবাদ) মুসলিমও রাফি' (রাঃ) থেকে এটি বর্ণনা করেছেন (১৯৬৮)। এখানে হাদীসটি কাজে লাগছে শুধু একটি শব্দের অর্থ বোঝাতে। এটি জবাইয়ের বিধান, জান্নাত নিয়ে এতে কোনো কথা নেই।"
+          },
+          {
+            "en": "No commentary consulted for this verse attaches a sound hadith to its meaning. Ibn Kathir does bring a report under the words fi al-hadith, in the hadith, about a cloud and the people of Paradise; he names no collection and gives no grading, so it is mentioned here and not relied on. His firmer support for the next clause is a verse, 43:71, and the commentators carry the rest.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর অর্থের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। ইবন কাসীর অবশ্য 'হাদীসে আছে' বলে মেঘ আর জান্নাতবাসীদের নিয়ে একটি বর্ণনা আনেন। তিনি কোনো গ্রন্থের নাম বলেন না, মানও উল্লেখ করেন না। তাই এখানে শুধু তার উল্লেখ রইল, এর উপর ভরসা করা হয়নি। পরের অংশের জন্য তাঁর জোরালো সমর্থন একটি আয়াত, ৪৩:৭১। বাকিটা দাঁড়িয়ে আছে তাফসীরকারদের ব্যাখ্যার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Wish, and Gifts Unwished",
+          "bn": "প্রতিটি চাওয়া, আর না-চাওয়া দান"
+        },
+        "p": [
+          {
+            "en": "Lahum fiha ma yasha'un: they have in it whatever they wish. At-Tabari reads they as those who did good in this world, the people of 16:30, and the wish as whatever their souls desire and their eyes delight in. Al-Qurtubi says: whatever they longed for and wanted. Ibn Kathir sets beside it 43:71, where Paradise holds what souls desire and what eyes delight in. The verse lists no foods and no garments. It hands the list to the people themselves.",
+            "bn": "লাহুম ফীহা মা ইয়াশাউন: সেখানে তাদের জন্য আছে যা তারা চায়। তাবারীর মতে 'তারা' হলো যারা দুনিয়ায় সৎকর্ম করেছে, অর্থাৎ ১৬:৩০ আয়াতের লোকেরা। আর চাওয়া মানে তাদের মন যা কামনা করে আর চোখ যাতে তৃপ্তি পায়। কুরতুবী বলেন: যা তারা আকাঙ্ক্ষা করেছে ও চেয়েছে। ইবন কাসীর পাশে রাখেন ৪৩:৭১, যেখানে জান্নাতে আছে মন যা চায় আর চোখ যাতে তৃপ্তি পায়। আয়াতে খাবার বা পোশাকের কোনো তালিকা নেই। তালিকাটা আয়াত তুলে দিয়েছে জান্নাতবাসীদের নিজেদের হাতে।"
+          },
+          {
+            "en": "As-Sa'di presses the phrase further. Whatever their souls long for and their will attaches to, he says, comes to them in the most complete and perfect way, so that they cannot seek any kind of bliss that delights hearts and gladdens spirits without its being present. Then he goes beyond the wish: Allah gives the people of Paradise all they hoped for from Him, until He reminds them of kinds of bliss that had never crossed their hearts. He closes with praise of Him whose generosity has no end.",
+            "bn": "সা'দী কথাটাকে আরও গভীরে নিয়ে যান। তিনি বলেন, তাদের মন যা আকাঙ্ক্ষা করে আর ইচ্ছা যার সঙ্গে জুড়ে যায়, তা তারা পায় সবচেয়ে পূর্ণ ও নিখুঁতভাবে। অন্তরের তৃপ্তি আর রূহের আনন্দ দেয় এমন কোনো নিয়ামত তারা চাইলে তা হাজির না থেকে পারে না। তারপর তিনি চাওয়ার সীমা পেরিয়ে যান। আল্লাহ জান্নাতবাসীদের তাদের সব আকাঙ্ক্ষা পূরণ করেন, এমনকি এমন সব নিয়ামতের কথা তাদের মনে করিয়ে দেন, যা কখনো তাদের অন্তরে উদয়ই হয়নি। শেষে তিনি সেই সত্তার প্রশংসা করেন, যাঁর দানশীলতার কোনো শেষ নেই।"
+          },
+          {
+            "en": "That last turn matters. A wish is bounded by what a person can imagine, and imagination is formed here, by what a person has seen and wanted. As-Sa'di's reading says the gift there is not held to the size of the wisher's imagination: the Giver adds what they did not know to ask for. The verse promises the wish; the commentator observes that the Giver does not stop there.",
+            "bn": "শেষ কথাটার গুরুত্ব আছে। মানুষ যতটুকু কল্পনা করতে পারে, তার চাওয়াও ততটুকুতে আটকে থাকে। আর কল্পনা গড়ে ওঠে এখানেই, যা দেখেছে আর যা চেয়েছে তা দিয়ে। সা'দীর ব্যাখ্যা বলে, সেখানকার দান চাওয়া মানুষের কল্পনার মাপে বাঁধা নয়। যা চাইতে হয় তারা জানতই না, দাতা তা-ও যোগ করে দেন। আয়াত চাওয়া পূরণের ওয়াদা দেয়। আর তাফসীরকার দেখিয়ে দেন, দাতা চাওয়াতেই থেমে যান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thus, for Every Mindful One",
+          "bn": "এভাবেই, প্রত্যেক মুত্তাকীর জন্য"
+        },
+        "p": [
+          {
+            "en": "Kadhalika yajzi Allahu al-muttaqin: thus does Allah reward the mindful. At-Tabari reads kadhalika as a comparison: as Allah rewards these who did good in this world with what He has described, in this world and the next, so He rewards those mindful of Him by performing His obligations and avoiding disobedience to Him. Al-Qurtubi reads it as: with the like of this reward Allah rewards the mindful. Ibn Kathir widens it: this is how Allah rewards everyone who believes in Him, guards against Him and does good deeds.",
+            "bn": "কাযালিকা ইয়াজযিল্লাহুল মুত্তাকীন: এভাবেই আল্লাহ মুত্তাকীদের প্রতিদান দেন। তাবারী কাযালিকা-কে তুলনা হিসেবে পড়েন। দুনিয়ায় যারা সৎকর্ম করেছে, আল্লাহ তাদের দুনিয়া ও আখিরাতে যে প্রতিদান দেন বলে বর্ণনা করেছেন, ঠিক তেমনি তিনি প্রতিদান দেন তাদের, যারা তাঁর ফরজগুলো আদায় করে আর তাঁর নাফরমানি থেকে দূরে থেকে তাঁকে ভয় করে চলে। কুরতুবী পড়েন: এ রকম প্রতিদানই আল্লাহ মুত্তাকীদের দেন। ইবন কাসীর পরিধিটা বড় করেন: যে-ই তাঁর উপর ঈমান আনে, তাঁকে ভয় করে চলে আর ভালো আমল করে, আল্লাহ তাকে এভাবেই প্রতিদান দেন।"
+          },
+          {
+            "en": "As-Sa'di asks what the mindful guard against, and answers: Allah's displeasure and His punishment. They guard by doing what He made obligatory, the duties that belong to the heart, the body and the tongue, owed both to His right and to the rights of His servants, and by leaving what He forbade. Taqwa in his account is not a mood. It has an inward part, a spoken part and a part done with the limbs, and it faces both Allah and the people around us.",
+            "bn": "মুত্তাকীরা কিসের থেকে বেঁচে চলে? সা'দীর জবাব: আল্লাহর অসন্তুষ্টি আর তাঁর শাস্তি থেকে। বেঁচে চলে তিনি যা ফরজ করেছেন তা আদায় করে। এসব দায়িত্ব অন্তরের, শরীরের আর জিহ্বার, যার কিছু আল্লাহর হক, কিছু তাঁর বান্দাদের হক। সঙ্গে আল্লাহ যা নিষেধ করেছেন তা ছেড়ে দিয়ে। তাঁর ব্যাখ্যায় তাকওয়া কোনো মনের অবস্থা মাত্র নয়। এর একটা ভেতরের দিক আছে, একটা মুখের দিক, আর একটা হাত-পায়ের কাজের দিক। আর এর মুখ একদিকে আল্লাহর দিকে, অন্যদিকে আশপাশের মানুষের দিকে।"
+          },
+          {
+            "en": "Al-Muyassar runs the phrase straight into the next verse: with the like of this good reward Allah rewards the people of fear and taqwa of Him, whose souls the angels take while their hearts are clean of disbelief. That scene, with the angels' greeting of peace and their word to enter, is the subject of 16:32 and is left to it. 16:33, after it, turns back to those still waiting.",
+            "bn": "মুয়াসসার কথাটাকে সরাসরি পরের আয়াতের সঙ্গে জুড়ে দেয়: এ রকম উত্তম প্রতিদান আল্লাহ দেন তাদের, যারা তাঁকে ভয় করে ও তাকওয়া অবলম্বন করে। ফেরেশতারা তাদের রূহ কবজ করে এমন অবস্থায় যে তাদের অন্তর কুফর থেকে পবিত্র। ফেরেশতাদের সালাম আর প্রবেশ করার আহ্বানের সে দৃশ্য ১৬:৩২ আয়াতের বিষয়, সেখানেই তার আলোচনা। তার পরের আয়াত, ১৬:৩৩, ফিরে যায় তাদের দিকে যারা এখনো অপেক্ষায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Learning What to Wish For",
+          "bn": "কী চাইব, তা শেখা"
+        },
+        "p": [
+          {
+            "en": "The verse is a description of reward and holds no warning, yet it carries a question. If the mindful there have whatever they wish, then the training of wishes is part of the road. The taqwa that as-Sa'di describes, duties kept in the heart, on the tongue and with the body, and what is forbidden left alone, is in large part a practice of wanting rightly: wanting Allah's pleasure more than a forbidden pleasure, and wanting the lasting home more than a passing one.",
+            "bn": "আয়াতটি প্রতিদানের বর্ণনা, এতে কোনো সতর্কবাণী নেই। তবু এর ভেতরে একটা প্রশ্ন আছে। সেখানে মুত্তাকীরা যদি যা চায় তা-ই পায়, তবে চাওয়াকে গড়ে তোলাও এ পথেরই অংশ। সা'দী যে তাকওয়ার কথা বলেন, অন্তরে, মুখে আর শরীরে দায়িত্ব পালন, আর নিষিদ্ধ জিনিস ছেড়ে দেওয়া, তার অনেকটাই আসলে ঠিক জিনিস চাইতে শেখার অনুশীলন। নিষিদ্ধ আনন্দের চেয়ে আল্লাহর সন্তুষ্টিকে বেশি চাওয়া। ক্ষণিকের ঘরের চেয়ে স্থায়ী আবাসকে বেশি চাওয়া।"
+          },
+          {
+            "en": "The gardens are given two qualities, and both answer a worry of this world. They are for staying, so nothing in them is lost. They hold whatever is wished, so nothing in them is withheld. Here every good thing is sooner or later left behind, or else stays out of reach. Kadhalika promises that the pattern holds for anyone who keeps to taqwa, and the verse invites the reader to take that pattern seriously today, in the next duty kept and the next forbidden thing left alone.",
+            "bn": "বাগানগুলোর দুটি গুণের কথা বলা হয়েছে, আর দুটিই দুনিয়ার একেকটা দুশ্চিন্তার জবাব। সেগুলো থাকার জন্য, তাই সেখানে কিছুই হারায় না। সেখানে আছে যা চাওয়া হয়, তাই সেখানে কিছুই আটকে রাখা হয় না। এখানে প্রতিটি ভালো জিনিস হয় একদিন ছেড়ে যেতে হয়, নয়তো নাগালের বাইরেই থেকে যায়। কাযালিকা শব্দটি ওয়াদা দেয়, যে-ই তাকওয়া আঁকড়ে থাকে তার বেলায় এ নিয়ম খাটবে। আয়াত পাঠককে ডাকে, আজই এ নিয়মকে গুরুত্ব দিতে, পরের ফরজটা আদায় করে আর পরের নিষিদ্ধ জিনিসটা ছেড়ে দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "16:35": {
     "sections": [
       {

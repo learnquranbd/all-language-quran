@@ -46677,6 +46677,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When people's words tighten your chest, remember that Allah already knows; let that steady you, then turn to praise and prayer and keep doing what you were given to do.",
     "lessonBn": "মানুষের কথায় বুক সংকুচিত হলে মনে রাখুন, আল্লাহ আগেই জানেন। এই জানা আপনাকে স্থির রাখুক। তারপর তাসবীহ আর সালাতে ফিরুন, আর যে দায়িত্ব পেয়েছেন তা চালিয়ে যান।"
+  },
+  "16:31": {
+    "reflectionEn": "The verse before ended in praise: how excellent is the home of the mindful. This one names that home without a verb, as if pointing to it: Gardens of 'Adn. Gardens for staying, which they enter and never have to leave, with rivers running beneath the trees, and in them whatever they wish. Then a short closing line: thus does Allah reward the mindful. The word thus turns a description into a rule. It is not a gift for one lucky group but the way He rewards anyone who guards against His displeasure. So the verse asks me something about my wishes. If there I will have whatever I wish, what am I learning to wish for here?",
+    "reflectionBn": "আগের আয়াত শেষ হয়েছিল প্রশংসায়: মুত্তাকীদের আবাস কতই না উত্তম! এ আয়াত কোনো ক্রিয়াপদ ছাড়াই সেই আবাসের নাম বলে দেয়, যেন আঙুল তুলে দেখানো: আদনের বাগানসমূহ। থাকার জন্যই বানানো বাগান। তারা সেখানে ঢুকবে, আর কখনো ছেড়ে যেতে হবে না। গাছের তলা দিয়ে বয়ে চলে নদী, আর সেখানে তাদের জন্য আছে যা তারা চায়। তারপর ছোট্ট এক সমাপ্তি: এভাবেই আল্লাহ মুত্তাকীদের প্রতিদান দেন। 'এভাবেই' শব্দটা বর্ণনাকে নিয়মে পরিণত করে। এ কোনো ভাগ্যবান দলের জন্য একবারের উপহার নয়। যে-ই তাঁর অসন্তুষ্টি থেকে বেঁচে চলে, তাকেই তিনি এভাবে প্রতিদান দেন। তাই আয়াতটি আমার চাওয়া নিয়ে একটা প্রশ্ন রাখে। সেখানে যদি যা চাই তা-ই পাই, তবে এখানে আমি কী চাইতে শিখছি?",
+    "pointsEn": [
+      "When I picture the home of the Hereafter, is it a vague hope, or a place the Qur'an has described that I actually stop to think about?",
+      "The reward is promised to the mindful. Which duty am I keeping today, and which forbidden thing am I leaving, for His sake alone?",
+      "What do I wish for most often in an ordinary day, and would I be glad to have that wish granted forever?",
+      "When losing something here weighs on me, do I remember that a home for staying is promised, where nothing has to be left behind?",
+      "Thus does Allah reward: do I treat His promise as a rule I can lean on, or as something too far away to count today?"
+    ],
+    "pointsBn": [
+      "আখিরাতের আবাসের কথা ভাবলে আমার মনে কি শুধু একটা আবছা আশা জাগে, নাকি কুরআন যে জায়গার বর্ণনা দিয়েছে, আমি থেমে সত্যিই তা নিয়ে ভাবি?",
+      "প্রতিদানের ওয়াদা মুত্তাকীদের জন্য। আজ কোন ফরজটা আমি শুধু তাঁর জন্য পালন করছি, আর কোন নিষিদ্ধ জিনিস তাঁর জন্যই ছেড়ে দিচ্ছি?",
+      "সাধারণ একটা দিনে আমি সবচেয়ে বেশি কী চাই? সে চাওয়া চিরকালের জন্য পূরণ হলে কি আমি খুশি হতাম?",
+      "এখানে কিছু হারানোর কষ্ট যখন ভারী হয়ে ওঠে, তখন কি মনে পড়ে যে থাকার জন্য এক আবাসের ওয়াদা আছে, যেখানে কিছুই ছেড়ে যেতে হয় না?",
+      "এভাবেই আল্লাহ প্রতিদান দেন: তাঁর ওয়াদাকে কি আমি ভরসা করার মতো নিয়ম হিসেবে দেখি, নাকি এত দূরের কিছু ভাবি যে আজকের হিসাবে তা আসেই না?"
+    ],
+    "lessonEn": "Work now for the home that lasts: Allah rewards the mindful with gardens they never leave and whatever they wish, so train your wishes toward what pleases Him.",
+    "lessonBn": "যে আবাস টিকে থাকে, তার জন্য এখনই কাজ করুন। আল্লাহ মুত্তাকীদের এমন বাগান দেন যা ছেড়ে যেতে হয় না, আর দেন যা তারা চায়। তাই নিজের চাওয়াগুলোকে তাঁর সন্তুষ্টির দিকে গড়ে তুলুন।"
   }
 };
 
