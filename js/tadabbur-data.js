@@ -45317,6 +45317,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an's verses were made firm and then set out in detail by One Wise and Aware: read it as a whole, trust its rulings, and learn its details.",
     "lessonBn": "কুরআনের আয়াতগুলো সুদৃঢ় করে তারপর বিশদভাবে খুলে বলেছেন প্রজ্ঞাময়, সর্বজ্ঞ আল্লাহ। তাই একে পূর্ণ গ্রন্থ হিসেবে পড়ুন, এর বিধানে ভরসা রাখুন, আর এর খুঁটিনাটি শিখুন।"
+  },
+  "11:8": {
+    "reflectionEn": "They were warned of a punishment, and it did not come. So they turned the waiting into an argument: what is holding it back? The verse answers without giving a date. The delay has a measure, a span already counted, and on the day it ends nothing will turn it away from them, and the very thing they laughed at will close around them. Their mistake is not only theirs. I too can read a quiet stretch after a wrong as a sign that nothing follows, and grow easy with what once troubled me. A respite is not a proof. It is time given, and the counting has not stopped. What am I doing with the time I am being given?",
+    "reflectionBn": "তাদের এক শাস্তির ব্যাপারে সতর্ক করা হয়েছিল, কিন্তু তা এল না। অপেক্ষাটাকেই তারা যুক্তি বানিয়ে ফেলল: কিসে ওটাকে আটকে রেখেছে? আয়াত কোনো তারিখ বলে জবাব দেয় না। বিলম্বের একটা মাপ আছে, গুনে রাখা একটা মেয়াদ। যেদিন সে মেয়াদ ফুরোবে, সেদিন কেউ তা তাদের থেকে ফেরাতে পারবে না, আর যা নিয়ে তারা হাসত তা-ই তাদের ঘিরে ধরবে। ভুলটা কেবল তাদের নয়। কোনো অন্যায়ের পর সব চুপচাপ থাকলে আমিও ভাবতে পারি, কিছুই হবে না। যে কাজ একসময় মনে খচখচ করত, তাতেই অভ্যস্ত হয়ে যেতে পারি। অবকাশ মানে প্রমাণ নয়। এ হলো দেওয়া সময়, আর গোনা এখনো থামেনি। যে সময়টুকু আমাকে দেওয়া হচ্ছে, তা দিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "Is there a warning I have stopped taking seriously only because nothing has happened yet?",
+      "When a wrong I did carried no visible cost, did I take that as permission to do it again?",
+      "Is there something the Qur'an treats as grave that I have learned to joke about?",
+      "If the span I have been given is already counted, what would I begin today instead of later?",
+      "When someone asks me mockingly where the promised reckoning is, can I answer with calm truth instead of a threat?"
+    ],
+    "pointsBn": [
+      "এমন কোনো সতর্কবাণী কি আছে, যাকে আমি শুধু এ কারণে হালকাভাবে নিতে শুরু করেছি যে এখনো কিছু ঘটেনি?",
+      "কোনো অন্যায়ের পর চোখে পড়ার মতো কোনো ক্ষতি না হলে আমি কি সেটাকে আবার করার অনুমতি ধরে নিয়েছি?",
+      "কুরআন যে বিষয়কে গুরুতর বলে, এমন কিছু নিয়ে কি আমি ঠাট্টা করতে শিখে গেছি?",
+      "আমাকে দেওয়া মেয়াদ যদি আগেই গোনা থাকে, তবে কোন কাজটা পরে না রেখে আজই শুরু করব?",
+      "কেউ যখন বিদ্রূপ করে জিজ্ঞেস করে, প্রতিশ্রুত হিসাবের দিন কোথায়, আমি কি হুমকি না দিয়ে শান্তভাবে সত্যটা বলতে পারি?"
+    ],
+    "lessonEn": "A delay is not a disproof. Use the time you are given to turn back, before what you took lightly arrives and cannot be turned away.",
+    "lessonBn": "বিলম্ব মানে মিথ্যা প্রমাণ হওয়া নয়। যে সময় দেওয়া হয়েছে তা কাজে লাগিয়ে ফিরে আসুন, যাকে হালকা ভেবেছিলেন তা এসে পড়ার আগেই, কারণ তখন তা আর ফেরানো যাবে না।"
   }
 };
 

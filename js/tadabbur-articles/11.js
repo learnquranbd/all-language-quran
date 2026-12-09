@@ -759,6 +759,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Magic, a Second Taunt",
+          "bn": "জাদুর অপবাদের পর দ্বিতীয় খোঁচা"
+        },
+        "p": [
+          {
+            "en": "The preceding verse closed on a taunt: told that they would be raised after death, those who disbelieved called it plain magic (11:7). Here a second retort follows, this time about the punishment. At-Tabari reads the verse as Allah speaking to the Prophet ﷺ about the idolaters of his own people: if We hold the punishment back from them and do not hasten it, and lengthen their terms to a counted span, they will surely say, what is holding it back?",
+            "bn": "আগের আয়াতটি শেষ হয়েছিল এক বিদ্রূপে। মৃত্যুর পর আবার উঠানো হবে, এ কথা শুনে কাফিররা বলেছিল, এ তো স্পষ্ট জাদু (১১:৭)। এখানে আসছে তাদের দ্বিতীয় জবাব, এবার শাস্তি নিয়ে। তাবারীর ব্যাখ্যায় আল্লাহ এখানে নবী ﷺ-কে তাঁর নিজের কওমের মুশরিকদের কথা বলছেন। আমি যদি তাদের থেকে শাস্তি পিছিয়ে দিই, তাড়াতাড়ি না আনি, গুনে রাখা এক মেয়াদ পর্যন্ত তাদের আয়ু বাড়িয়ে দিই, তাহলে তারা অবশ্যই বলবে: কিসে ওটাকে আটকে রেখেছে?"
+          },
+          {
+            "en": "Ma'arif al-Qur'an pairs the two verses. The seventh, it says, describes those who denied a Last Day and a Hereafter; the eighth answers people who doubted the prophets' warnings of punishment and asked, if those warnings were true, why the punishment did not come. So the passage moves from denying the return to denying the threatened punishment.",
+            "bn": "মাআরিফুল কুরআন দুটি আয়াতকে পাশাপাশি রেখে পড়ে। তার ভাষায়, সপ্তম আয়াতে আছে শেষ দিন ও আখিরাত অস্বীকারকারীদের অবস্থা। অষ্টম আয়াত জবাব দিচ্ছে তাদের, যারা নবীদের দেওয়া শাস্তির সতর্কবাণীতে সন্দেহ করত আর জিজ্ঞেস করত, কথা সত্য হলে শাস্তি আসছে না কেন? তাই আলোচনা এগোয় পুনরুত্থান অস্বীকার থেকে প্রতিশ্রুত শাস্তি অস্বীকারের দিকে।"
+          },
+          {
+            "en": "The sentence is built as a sworn conditional. Al-Qurtubi notes that the lam of la-in is the lam of an oath, and that its answer is la-yaqulunna, they will surely say. What is sworn to is their reply: before they have said a word, the Qur'an states what they will say once the delay comes. The same frame, wa-la-in followed by a sworn la-yaqulunna, opens the closing clause of 11:7 and returns in 11:10.",
+            "bn": "বাক্যটি শপথ-জড়ানো শর্তবাক্য। কুরতুবী বলেন, লা-ইন শব্দের লাম শপথের লাম, আর তার জবাব লা-ইয়াকূলুন্না: তারা অবশ্যই বলবে। শপথ এখানে তাদের জবাবের উপর। তারা মুখ খোলার আগেই কুরআন জানিয়ে দিচ্ছে, বিলম্ব দেখলে তারা কী বলবে। ওয়া লা-ইন, তারপর শপথ-জড়ানো লা-ইয়াকূলুন্না: এই একই কাঠামোয় ১১:৭ আয়াতের শেষ অংশ শুরু হয়েছে, আবার ১১:১০ আয়াতেও তা ফিরে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Span Already Counted",
+          "bn": "আগে থেকে গোনা মেয়াদ"
+        },
+        "p": [
+          {
+            "en": "Ila ummatin ma'duda: literally, until a counted umma. At-Tabari glosses it as a limited time and known years, and says this is how the people of interpretation took it. He gives the reports. Ibn 'Abbas, through Abu Razin, says: to a limited term; through a second chain, to a known term. Qatada says: a counted term, and ad-Dahhak says the same. Mujahid, in several chains including one through Ibn Jurayj, says: for a while.",
+            "bn": "ইলা উম্মাতিম মা'দূদা: শব্দে শব্দে, গোনা এক উম্মাহ পর্যন্ত। তাবারী এর ব্যাখ্যা করেন সীমিত সময় আর জানা কিছু বছর বলে, এবং বলেন, তাফসীরকারেরা এভাবেই বুঝেছেন। বর্ণনাগুলোও তিনি তুলে আনেন। আবূ রাযীনের সূত্রে ইবন আব্বাস (রাঃ) বলেন: সীমিত মেয়াদ পর্যন্ত। আরেক সূত্রে তাঁর কথা: জানা মেয়াদ পর্যন্ত। কাতাদা বলেন: গোনা মেয়াদ। দাহহাকও তা-ই বলেন। মুজাহিদ থেকে কয়েকটি সূত্রে, তার একটি ইবন জুরাইজের মাধ্যমে, এসেছে: কিছুকাল পর্যন্ত।"
+          },
+          {
+            "en": "The other commentators agree on the sense. Al-Qurtubi says umma here means the period, a counted term and a known while, and attributes this to Ibn 'Abbas, Mujahid, Qatada and the majority of commentators. Ibn Kathir writes of a counted term and a bounded span, a period set for them. As-Sa'di says a time already measured out; al-Baghawi, a limited term; al-Muyassar, a known term. None of them puts a length on it.",
+            "bn": "বাকি তাফসীরকারেরাও অর্থের ব্যাপারে একমত। কুরতুবী বলেন, এখানে উম্মাহ মানে সময়কাল, গোনা মেয়াদ আর জানা সময়। এ মত তিনি ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা এবং অধিকাংশ মুফাসসিরের বলে উল্লেখ করেন। ইবন কাসীর লেখেন গোনা মেয়াদ আর ঘেরা সময়সীমার কথা, তাদের জন্য বেঁধে দেওয়া এক কাল। সা'দীর ভাষায়, আগে থেকে নির্ধারিত সময়। বাগাভী বলেন সীমিত মেয়াদ, মুয়াসসার বলে জানা মেয়াদ। কেউই এর দৈর্ঘ্য বলেননি।"
+          },
+          {
+            "en": "The deniers want a date, and the verse withholds one while still giving a measure. Ma'duda is a passive participle: counted, numbered. Something counted is not open-ended; it has a last unit. The respite is real, but it is a respite with an edge, and the edge is in Allah's keeping. Their question treats the delay as a gap in the warning. The word chosen for it says the delay belongs to the warning.",
+            "bn": "অস্বীকারকারীরা তারিখ চায়। আয়াত তারিখ দেয় না, কিন্তু একটা মাপ ঠিকই দেয়। মা'দূদা কর্মবাচক বিশেষণ: গোনা, গুনে রাখা। যা গোনা, তা সীমাহীন নয়, তার শেষ একক আছে। অবকাশ সত্যি, তবে সে অবকাশের একটা কিনারা আছে, আর সে কিনারা আল্লাহর হাতে। তাদের প্রশ্ন বিলম্বকে ধরে সতর্কবাণীর ফাঁক হিসেবে। অথচ বিলম্বের জন্য বেছে নেওয়া শব্দটাই বলছে, বিলম্বও সতর্কবাণীরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a People Measures Time",
+          "bn": "যখন জনগোষ্ঠী হয় সময়ের মাপ"
+        },
+        "p": [
+          {
+            "en": "Why should a word for a people stand for time? At-Tabari answers from the root. An umma is a group of people gathered on one way and religion, and the word is then used in many senses that all go back to that root. Years and a stretch of time are called an umma here because an umma lives in them. So the sentence means: if We delay the punishment until one umma comes and another before it passes away.",
+            "bn": "মানুষের দলের নাম কেন সময় বোঝাবে? তাবারী এর জবাব দেন মূল অর্থ থেকে। উম্মাহ হলো এক পথ ও এক দীনের উপর জড়ো হওয়া মানুষের দল। পরে শব্দটা নানা অর্থে ব্যবহৃত হয়েছে, তবে সব অর্থ ফিরে যায় ওই মূলেই। এখানে বছর আর সময়কালকে উম্মাহ বলা হয়েছে, কারণ ওই সময়ের ভেতরেই একটা উম্মাহ বাস করে। তাই বাক্যের অর্থ দাঁড়ায়: শাস্তি যদি পিছিয়ে দিই ততদিন পর্যন্ত, যতদিনে এক উম্মাহ আসে আর তার আগেরটি বিলুপ্ত হয়।"
+          },
+          {
+            "en": "Al-Baghawi says the same in a line: the root of umma is the group, so it is as if He said, until one umma passes and another comes. Al-Qurtubi gives this too, then adds, under the words it is said, that a word has dropped out: until the coming of an umma in which no one believes, so that they deserve destruction; or until the passing of an umma that has believers in it, after which no believer is left.",
+            "bn": "বাগাভী এক লাইনে একই কথা বলেন: উম্মাহর মূল অর্থ দল, তাই যেন আল্লাহ বলছেন, যতদিনে এক উম্মাহ বিলুপ্ত হয়ে আরেক উম্মাহ আসে। কুরতুবীও এ ব্যাখ্যা দেন, তারপর 'বলা হয়' বলে যোগ করেন যে বাক্যে একটি শব্দ উহ্য। অর্থ তখন, এমন এক উম্মাহ আসা পর্যন্ত যার মধ্যে ঈমান আনার মতো কেউ নেই, ফলে তারা ধ্বংসের যোগ্য হয়ে যায়। কিংবা ঈমানদার-সংবলিত এক উম্মাহ বিলুপ্ত হওয়া পর্যন্ত, যার পর আর কোনো ঈমানদার অবশিষ্ট থাকে না।"
+          },
+          {
+            "en": "The first reading measures the delay by generations; the second measures it by whether faith is still to be found. Al-Qurtubi keeps both, and so does this page. The word's range is wide: al-Qurtubi calls umma a shared noun with eight senses, and Ibn Kathir lists the Qur'an's uses, among them a term (here and 12:45), a leader followed (16:120), a creed (43:23), a group of people (28:23), the followers of the messengers (3:110) and a party (7:159).",
+            "bn": "প্রথম ব্যাখ্যা বিলম্ব মাপে প্রজন্ম দিয়ে। দ্বিতীয়টি মাপে ঈমান তখনো কোথাও টিকে আছে কি না, তা দিয়ে। কুরতুবী দুটিই রেখেছেন, এখানেও দুটিই রইল। শব্দটির পরিসর বিস্তৃত। কুরতুবী উম্মাহকে বলেন আটটি অর্থের যৌথ শব্দ। ইবন কাসীর কুরআনে এর ব্যবহারগুলো গুনিয়ে দেন: মেয়াদ (এই আয়াতে এবং ১২:৪৫), অনুসরণীয় নেতা (১৬:১২০), দীন ও মিল্লাত (৪৩:২৩), মানুষের দল (২৮:২৩), রাসূলদের অনুসারী (৩:১১০) এবং একটি দল বা ফিরকা (৭:১৫৯)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Holding It Back",
+          "bn": "কিসে ওটাকে আটকে রেখেছে"
+        },
+        "p": [
+          {
+            "en": "Ma yahbisuhu: what holds it back? At-Tabari spells out the question: what thing is stopping the punishment he threatens us with from being hastened? They asked it, he says, in denial, supposing the punishment had been delayed only because the threatener was lying. He then cites Ibn Jurayj, who says they said it to deny the punishment, or to say that it was nothing at all.",
+            "bn": "মা ইয়াহবিসুহু: কিসে ওটাকে আটকে রেখেছে? তাবারী প্রশ্নটা খুলে বলেন: যে শাস্তির ভয় সে আমাদের দেখায়, কোন জিনিস তা তাড়াতাড়ি আসতে দিচ্ছে না? তাঁর মতে কথাটা তারা বলত অস্বীকার করে। তাদের ধারণা ছিল, হুমকিদাতা মিথ্যা বলছে বলেই শাস্তি পিছিয়ে গেছে। তারপর তিনি ইবন জুরাইজের কথা আনেন। তাঁর মতে তারা এ কথা বলত শাস্তিকে মিথ্যা বলার জন্য, কিংবা এ কথা বোঝাতে যে ওটা আসলে কিছুই না।"
+          },
+          {
+            "en": "Al-Baghawi hears a different tone: they say it hastening the punishment and mocking, meaning that it is nothing. Al-Qurtubi sets the two side by side as alternatives: they said it either in denial of the punishment because it was late, or in haste and mockery, as if asking what is keeping it from us. Ibn Kathir and al-Muyassar join the two, the first writing in denial and haste, the second in mockery and denial.",
+            "bn": "বাগাভী এতে শোনেন অন্য সুর: তারা কথাটা বলে শাস্তির জন্য তাড়াহুড়া করে আর ঠাট্টা করে, বোঝাতে চায় যে ওটা কিছুই না। কুরতুবী দুটিকে বিকল্প হিসেবে পাশাপাশি রাখেন। হয় তারা বলেছিল দেরি দেখে শাস্তিকে মিথ্যা মনে করে, নয়তো তাড়াহুড়া আর বিদ্রূপ করে, যেন জিজ্ঞেস করছে, আমাদের থেকে কোন জিনিস ওটাকে আটকে রেখেছে? ইবন কাসীর আর মুয়াসসার দুটোকে একসঙ্গে রাখেন। ইবন কাসীর বলেন অস্বীকার ও তাড়াহুড়া, মুয়াসসার বলে বিদ্রূপ ও অস্বীকার।"
+          },
+          {
+            "en": "So there are two readings, and both have names behind them: denial, with at-Tabari and as-Sa'di, and mocking haste, with al-Baghawi. Al-Muyassar's version of the question shows how they meet: what prevents this punishment from happening, if it is true? Ibn Kathir adds why the question came so easily. Denial and doubt, he writes, had become second nature to them, so that no way out of it was left to them.",
+            "bn": "তাহলে ব্যাখ্যা দুটি, আর দুটির পেছনেই নাম আছে। একদিকে অস্বীকার, তাবারী ও সা'দীর মতে। অন্যদিকে বিদ্রূপভরা তাড়াহুড়া, বাগাভীর মতে। মুয়াসসার প্রশ্নটা যেভাবে সাজায়, তাতে দুটো মিলে যায়: এ শাস্তি সত্য হলে ঘটতে বাধা কোথায়? প্রশ্নটা তাদের মুখে এত সহজে কেন এল, ইবন কাসীর তার কারণও বলেন। অস্বীকার আর সন্দেহ তাদের স্বভাবে পরিণত হয়েছিল, ফলে তা থেকে বেরোনোর পথ তাদের আর ছিল না।"
+          },
+          {
+            "en": "As-Sa'di names the flaw in the reasoning. They said it out of ignorance and wrongdoing, he writes, and its content is denial: they took the fact that the punishment had not fallen on them at once as proof that the messenger who told of it was lying. Then he adds a short exclamation: how far-fetched that reasoning is. A warning that has not yet arrived has not thereby been shown false.",
+            "bn": "যুক্তির ত্রুটিটা সা'দী ধরিয়ে দেন। তাঁর ভাষায়, তারা কথাটা বলেছিল অজ্ঞতা আর জুলুম থেকে, আর এর মর্ম হলো অস্বীকার। শাস্তি সঙ্গে সঙ্গে তাদের উপর নামেনি, এটাকেই তারা দলিল বানাল যে খবরদাতা রাসূল মিথ্যাবাদী। তারপর তিনি ছোট্ট একটা বিস্ময় জুড়ে দেন: কত দূরের এই যুক্তি! যে সতর্কবাণী এখনো এসে পৌঁছায়নি, শুধু সে কারণে তা মিথ্যা প্রমাণিত হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day Not Turned Aside",
+          "bn": "যে দিন ফেরানো যাবে না"
+        },
+        "p": [
+          {
+            "en": "Ala yawma ya'tihim laysa masrufan 'anhum: truly, on the day it comes to them, it will not be turned away from them. At-Tabari says Allah says this to make His threat good and to confirm His report. On the day the punishment they deny comes, no one will turn it away from them and nothing will push it back; it will come down on them and destroy them. Al-Muyassar repeats the pair almost word for word: no averter will avert it and no repeller repel it.",
+            "bn": "আলা ইয়াওমা ইয়া'তীহিম লাইসা মাসরূফান আনহুম: জেনে রাখো, যেদিন তা তাদের কাছে আসবে, সেদিন তা তাদের থেকে ফিরিয়ে নেওয়া হবে না। তাবারী বলেন, আল্লাহ এ কথা বলছেন তাঁর হুমকিকে বাস্তব করে দেখাতে আর তাঁর দেওয়া খবরকে সত্য প্রমাণ করতে। যে শাস্তিকে তারা মিথ্যা বলে, তা যেদিন আসবে, কেউ তা তাদের থেকে সরাতে পারবে না, কিছুই তা ঠেকাতে পারবে না। তা নেমে আসবে আর তাদের ধ্বংস করবে। মুয়াসসার প্রায় একই ভাষায় জোড়াটা বলে: কোনো ফেরানেওয়ালা তা ফেরাতে পারবে না, কোনো ঠেকানেওয়ালা ঠেকাতে পারবে না।"
+          },
+          {
+            "en": "As-Sa'di adds a clause that turns the verse back on the delay. It will not be turned away from them, he writes, so that they might still be able to look into their affair. The time for looking was the respite itself. They spent it asking why the punishment was late; when it comes, the chance to reconsider that the delay held out is gone.",
+            "bn": "সা'দী একটি কথা যোগ করেন, যা আয়াতকে আবার বিলম্বের দিকে ফিরিয়ে আনে। তাঁর ভাষায়, তা তাদের থেকে এমনভাবে সরানো হবে না যে তারা তখনো নিজেদের ব্যাপারটা ভেবে দেখার সুযোগ পায়। ভেবে দেখার সময় ছিল অবকাশটাই। সে সময় তারা খরচ করেছে শাস্তি দেরি করছে কেন, এই প্রশ্নে। শাস্তি এসে গেলে বিলম্ব যে সুযোগ খুলে রেখেছিল, তা আর থাকে না।"
+          },
+          {
+            "en": "Which day is meant? Al-Qurtubi records, under the words it is said, that it is the killing of the idolaters at Badr, and Jibril's killing of the mockers, a matter he says he will come to later. At-Tabari, al-Baghawi, as-Sa'di and al-Muyassar name no particular day; they speak only of the punishment coming and not being averted. The verse itself leaves the day unnamed, and this page leaves it there too.",
+            "bn": "কোন দিনের কথা বলা হচ্ছে? কুরতুবী 'বলা হয়' বলে উল্লেখ করেন, এটি বদরে মুশরিকদের নিহত হওয়া, এবং জিবরীল (আঃ)-এর হাতে বিদ্রূপকারীদের নিহত হওয়া। বিষয়টি পরে আসবে বলে তিনি জানান। তাবারী, বাগাভী, সা'দী ও মুয়াসসার কোনো নির্দিষ্ট দিনের নাম বলেন না। তাঁরা শুধু বলেন, শাস্তি আসবে আর তা ফেরানো যাবে না। আয়াত নিজেও দিনটির নাম বলেনি, এখানেও তা খোলা রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ringed by What They Mocked",
+          "bn": "বিদ্রূপের বস্তুই যখন ঘিরে ধরে"
+        },
+        "p": [
+          {
+            "en": "Wa-haqa bihim ma kanu bihi yastahzi'un: and there will close around them what they used to mock. The commentators give the verb two shades. Al-Qurtubi says it came down and surrounded; at-Tabari, it came down on them and struck them; al-Baghawi and as-Sa'di, simply that it came down. Al-Muyassar draws the picture fully: it surrounded them from every side.",
+            "bn": "ওয়া হাকা বিহিম মা কানূ বিহী ইয়াসতাহযিঊন: আর যা নিয়ে তারা ঠাট্টা করত, তা-ই তাদের ঘিরে ফেলবে। ক্রিয়াটির দুটি আভাস তাফসীরকারেরা দেন। কুরতুবী বলেন, নেমে এসে চারদিক থেকে ঘিরে ধরল। তাবারী বলেন, তাদের উপর নেমে এল আর তাদের আঘাত করল। বাগাভী আর সা'দী শুধু বলেন, নেমে এল। মুয়াসসার ছবিটা পুরো আঁকে: সবদিক থেকে তাদের ঘিরে ফেলল।"
+          },
+          {
+            "en": "What surrounds them? At-Tabari says it is the punishment of Allah that they used to ridicule, and then names the ridicule: it was their saying, before the punishment came, what is holding it back, and why does it not come to us? Read that way, the question in the first half of the verse is the very mockery named at its end. The words they used to wave the warning away become the description of what overtakes them.",
+            "bn": "কী তাদের ঘিরে ধরে? তাবারী বলেন, আল্লাহর সেই শাস্তি, যা নিয়ে তারা উপহাস করত। তারপর তিনি উপহাসটার পরিচয়ও দেন। শাস্তি নামার আগে তাদের এ কথাই ছিল সেই উপহাস: কিসে ওটাকে আটকে রেখেছে, আমাদের কাছে আসে না কেন? এভাবে পড়লে আয়াতের প্রথম অর্ধেকের প্রশ্নটাই শেষে বলা বিদ্রূপ। সতর্কবাণী উড়িয়ে দিতে তারা যে কথাগুলো বলত, সেগুলো দিয়েই বর্ণনা হলো যা তাদের পেয়ে বসবে।"
+          },
+          {
+            "en": "Others name what surrounds them differently. Al-Qurtubi reads an elided word: the recompense of what they mocked. Al-Baghawi says it is the ill consequence of their mockery. As-Sa'di says it is the punishment, since they made light of it until they were certain the one who brought it was lying. Mujahid, in at-Tabari, gives the object a wider reach: what they mocked was the truth their prophets brought them.",
+            "bn": "অন্যরা ঘিরে ধরা জিনিসটার পরিচয় দেন ভিন্নভাবে। কুরতুবী এখানে একটি উহ্য শব্দ ধরেন: যা নিয়ে তারা ঠাট্টা করত, তার প্রতিফল। বাগাভী বলেন, তাদের বিদ্রূপের মন্দ পরিণাম। সা'দী বলেন, সেই শাস্তি, কারণ তারা তাকে তুচ্ছ ভেবেছিল, এমনকি নিশ্চিত হয়ে গিয়েছিল যে এর খবরদাতা মিথ্যাবাদী। তাবারীর উদ্ধৃতিতে মুজাহিদ বিষয়টাকে আরও বড় করে দেখেন: তারা উপহাস করত সেই সত্যকে, যা তাদের নবীরা নিয়ে এসেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The People Meant Here",
+          "bn": "এখানে উদ্দিষ্ট কারা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read for this verse attaches a sound hadith to it, and none gives an occasion of revelation. Ibn Kathir's excursus on the word umma quotes two reports from the Sahih, but they illustrate other senses of the word, the community a messenger is sent to and the community of his followers. They are not about this verse, so they are not used here.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, শানে নুযূলও বলেনি। উম্মাহ শব্দ নিয়ে ইবন কাসীরের দীর্ঘ আলোচনায় সহীহ থেকে দুটি বর্ণনা আছে। তবে সেগুলো শব্দটির অন্য অর্থের উদাহরণ: যে জনগোষ্ঠীর কাছে রাসূল প্রেরিত হন, আর যারা তাঁর অনুসারী। এ আয়াতের সঙ্গে সেগুলোর সম্পর্ক নেই, তাই এখানে আনা হয়নি।"
+          },
+          {
+            "en": "At-Tabari names the people meant: the idolaters of the Prophet's own people, who were warned of a punishment and asked why it had not come. The verse describes what it describes, and it licenses nothing against any living person or community. No reader may point at a people today and call their punishment merely postponed, or treat Allah's punishment as something to wish on opponents. The verse keeps the day with Allah, and that is where it stays.",
+            "bn": "কাদের কথা বলা হচ্ছে, তাবারী তা বলে দেন: নবী ﷺ-এর নিজের কওমের সেই মুশরিকরা, যাদের শাস্তির ভয় দেখানো হয়েছিল আর যারা জিজ্ঞেস করত, ওটা আসছে না কেন। আয়াত কেবল তাদেরই বর্ণনা দেয়, যাদের কথা এতে আছে। আজকের কোনো ব্যক্তি বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো পাঠক আজ কোনো জাতির দিকে আঙুল তুলে বলতে পারেন না যে তাদের শাস্তি শুধু পিছিয়ে আছে। প্রতিপক্ষের উপর আল্লাহর শাস্তি কামনা করার জিনিস হিসেবেও একে দেখা চলে না। দিনটি আয়াত আল্লাহর হাতেই রেখেছে, সেখানেই তা থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading Your Own Respite",
+          "bn": "নিজের অবকাশ কীভাবে পড়বেন"
+        },
+        "p": [
+          {
+            "en": "The mockers' argument was simple: if it were true, it would have happened by now. It rarely sounds like that anymore, but it survives. A habit that has cost nothing yet begins to feel permitted. A wrong that brought no consequence is quietly filed as no wrong. Each time, a delay is being read as a verdict, and as-Sa'di's short exclamation applies to the reader as much as to them: how far-fetched that reasoning is.",
+            "bn": "বিদ্রূপকারীদের যুক্তি ছিল সোজা: সত্য হলে এতদিনে ঘটে যেত। আজ যুক্তিটা আর এভাবে শোনা যায় না, তবে টিকে আছে। যে অভ্যাসের এখনো কোনো দাম দিতে হয়নি, তাকে জায়েয মনে হতে থাকে। যে অন্যায়ের কোনো ফল দেখা যায়নি, মনে মনে তাকে অন্যায়ের খাতা থেকেই বাদ দিয়ে দিই। প্রতিবার বিলম্বকে রায় বলে পড়া হচ্ছে। সা'দীর সেই ছোট্ট বিস্ময় তাই পাঠকের বেলায়ও খাটে: কত দূরের এই যুক্তি!"
+          },
+          {
+            "en": "The surah has already set the other side of the picture. In 11:3 the call was to seek forgiveness and turn back, with good enjoyment promised until a named term. Here a counted span is given to those who deny. Both speak of time with a measure on it; what differs is what is done inside it. In 11:4 the warner had already told them where every span ends: to Allah is your return.",
+            "bn": "সূরাটি ছবির অন্য দিকটা আগেই দেখিয়ে দিয়েছে। ১১:৩ আয়াতে ডাক ছিল ইস্তিগফার আর তওবার, সঙ্গে প্রতিশ্রুতি: নির্দিষ্ট মেয়াদ পর্যন্ত উত্তম জীবনসামগ্রী। এখানে অস্বীকারকারীদের দেওয়া হয়েছে গোনা এক মেয়াদ। দুই জায়গাতেই সময়ের একটা মাপ আছে। পার্থক্য শুধু সে সময়ের ভেতরে কী করা হয়, তাতে। ১১:৪ আয়াতে সতর্ককারী আগেই বলে দিয়েছিলেন প্রতিটি মেয়াদ কোথায় গিয়ে শেষ হয়: আল্লাহর কাছেই তোমাদের ফিরে যাওয়া।"
+          },
+          {
+            "en": "So the verse asks its question back. What is holding it back? For the reader, the verse gave the answer in its opening words: We hold it back, and only until a counted span. That span is not evidence that nothing is coming; it is the room in which to look into your own affair, to use as-Sa'di's phrase, while looking can still change something. The day the delay ends will not be turned aside. The time before it can still be turned toward Allah.",
+            "bn": "আয়াতের প্রশ্নটা তাই উল্টে আমাদের দিকেই ফেরে। কিসে ওটাকে আটকে রেখেছে? পাঠকের জন্য জবাব আয়াতের শুরুতেই আছে: আমিই তা পিছিয়ে রাখি, আর কেবল গোনা এক মেয়াদ পর্যন্ত। এ মেয়াদ প্রমাণ করে না যে কিছুই আসছে না। সা'দীর ভাষা ধার করে বললে, এ হলো নিজের ব্যাপারটা ভেবে দেখার সময়, যখন ভেবে দেখলে এখনো কিছু বদলানো যায়। বিলম্ব যেদিন শেষ হবে, সেদিন তা আর ফেরানো যাবে না। কিন্তু তার আগের সময়টুকু এখনো আল্লাহর দিকে ফেরানো যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "11:10": {
     "sections": [
       {
