@@ -53669,6 +53669,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Noise is not an answer: when a point seems to win, or a truth unsettles you, stop and weigh what was actually said before you cheer or protest.",
     "lessonBn": "শোরগোল কোনো জবাব নয়। কোনো কথা জিতে গেছে মনে হলে, কিংবা কোনো সত্য আপনাকে অস্থির করলে, হাততালি বা প্রতিবাদের আগে থেমে দেখুন আসলে কী বলা হয়েছিল।"
+  },
+  "43:78": {
+    "reflectionEn": "The scene is the Fire. Its people begged for an end and were told they will remain. Then one sentence gives the reason: We had certainly brought you the truth, but most of you, to the truth, were averse. The charge is not that the truth never reached them, or that it reached them unclear. It came, and it was made plain. What failed was the welcome. This verse describes those it describes, and it passes no verdict on anyone I know. Its question is for me. Truth does not always arrive as something I want; it can ask me to change, to admit a fault, to let something go. When a true word reaches me and costs me something, do I weigh it, or do I simply dislike it?",
+    "reflectionBn": "দৃশ্যটা জাহান্নামের। সেখানকার মানুষেরা শেষ হয়ে যেতে চেয়ে আকুতি জানিয়েছে, জবাব এসেছে: তোমরা এখানেই থাকবে। তারপর এক বাক্যে কারণটা জানানো হয়: আমি তো তোমাদের কাছে সত্য নিয়ে এসেছিলাম, কিন্তু তোমাদের অধিকাংশই সত্যকে অপছন্দ করতে। অভিযোগটা এই নয় যে সত্য তাদের কাছে পৌঁছায়নি, কিংবা ঘোলাটে হয়ে পৌঁছেছে। সত্য এসেছিল, খুলে বলাও হয়েছিল। গলদ ছিল গ্রহণ করায়। আয়াতটি যাদের কথা বলে, শুধু তাদেরই কথা বলে, আমার চেনা কারও বিরুদ্ধে রায় দেয় না। এর প্রশ্নটা আমার নিজের জন্য। সত্য সবসময় মনের মতো হয়ে আসে না। কখনো সে বলে নিজেকে বদলাতে, দোষ স্বীকার করতে, প্রিয় কিছু ছেড়ে দিতে। সত্য কথা যখন আমার কাছে আসে আর তার জন্য কিছু ছাড়তে হয়, তখন আমি কি তা মেপে দেখি, নাকি শুধু অপছন্দ করেই থেমে যাই?",
+    "pointsEn": [
+      "Which true word have I heard more than once and still pushed away because of what it would ask of me?",
+      "When I dislike something I am told, do I first ask whether it is true, or only whether it is comfortable?",
+      "Have I ever held the person who brought me a truth against the truth itself?",
+      "What would following the truth I already know cost me this week, and what is refusing it already costing me?",
+      "Is there anyone whose sincere correction I have stopped listening to altogether?"
+    ],
+    "pointsBn": [
+      "কোন সত্য কথা আমি একাধিকবার শুনেছি, তবু সরিয়ে রেখেছি শুধু এই কারণে যে মানলে আমাকে কিছু বদলাতে হবে?",
+      "কোনো কথা শুনে খারাপ লাগলে আমি আগে কী খুঁজি: কথাটা সত্য কি না, নাকি শুধু আরামের কি না?",
+      "যে মানুষটি আমার কাছে সত্য নিয়ে এসেছে, তার উপর বিরক্ত হয়ে আমি কি কখনো সত্যটাকেই ফিরিয়ে দিয়েছি?",
+      "যে সত্য আমি আগে থেকেই জানি, এ সপ্তাহে তা মেনে চললে আমার কী খরচ হবে? আর না মানায় এখনই কী হারাচ্ছি?",
+      "এমন কেউ কি আছেন, যাঁর আন্তরিক শুধরে দেওয়া কথা আমি একেবারেই শোনা বন্ধ করে দিয়েছি?"
+    ],
+    "lessonEn": "Dislike is not proof. When a truth made plain reaches you, weigh it and follow it now, before turning away from it hardens into who you are.",
+    "lessonBn": "অপছন্দ কোনো প্রমাণ নয়। স্পষ্ট করে বলা সত্য যখন আপনার কাছে পৌঁছায়, তা মেপে দেখুন আর এখনই মেনে নিন, মুখ ফিরিয়ে নেওয়াটা আপনার স্বভাব হয়ে যাওয়ার আগেই।"
   }
 };
 

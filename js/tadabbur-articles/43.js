@@ -5487,6 +5487,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:78": {
+    "sections": [
+      {
+        "h": {
+          "en": "Why They Will Remain",
+          "bn": "কেন তারা থেকেই যাবে"
+        },
+        "p": [
+          {
+            "en": "The passage has turned from the Garden to the Fire. In 43:74 the criminals are in the punishment of Hell, abiding in it, and in 43:75 it is not lightened for them and they are in despair. The next verse, 43:76, studied in its own place, says that Allah did not wrong them. Then 43:77 gives their cry: O Malik, let your Lord put an end to us. The answer is short: you will remain. Our verse follows at once, seven Arabic words that give the reason.",
+            "bn": "আলোচনা জান্নাত থেকে সরে এসেছে জাহান্নামে। ৪৩:৭৪ আয়াতে অপরাধীরা জাহান্নামের আযাবে, সেখানেই চিরকাল। ৪৩:৭৫ বলছে, সে আযাব তাদের জন্য হালকা করা হবে না, আর তারা সেখানে হতাশায় ডুবে থাকবে। পরের আয়াত ৪৩:৭৬, যার আলোচনা তার নিজের জায়গায় আছে, জানায় যে আল্লাহ তাদের উপর যুলম করেননি। তারপর ৪৩:৭৭ আয়াতে তাদের আর্তনাদ: হে মালিক, তোমার রব যেন আমাদের শেষ করে দেন। জবাব ছোট্ট: তোমরা থেকেই যাবে। ঠিক এর পরেই আমাদের আয়াত, আরবিতে সাতটি শব্দ, যা কারণটা বলে দেয়।"
+          },
+          {
+            "en": "Al-Muyassar retells the exchange without pausing. These criminals, after Allah has made them enter Hell, call on Malik, the keeper of Hell: let your Lord make us die, so that we may rest from what we are in. Malik answers: you will remain, with no way out of it for you and no escape from it. Then, with no break, the paraphrase runs on: We brought you the truth and made it plain to you, but most of you disliked the truth the messengers brought.",
+            "bn": "মুয়াসসার পুরো কথোপকথনটা এক টানে বলে যায়। আল্লাহ এই অপরাধীদের জাহান্নামে ঢোকানোর পর তারা জাহান্নামের রক্ষী মালিককে ডাকে: তোমার রব যেন আমাদের মৃত্যু দেন, যাতে এই অবস্থা থেকে একটু রেহাই পাই। মালিক জবাব দেন: তোমরা থেকেই যাবে, এখান থেকে বের হওয়ার কোনো পথ নেই, পালানোর কোনো জায়গাও নেই। তারপর কোনো বিরতি ছাড়াই ব্যাখ্যা এগিয়ে চলে: আমি তোমাদের কাছে সত্য নিয়ে এসেছিলাম, তা স্পষ্ট করেও দিয়েছিলাম। কিন্তু রাসূলগণ যে সত্য এনেছিলেন, তোমাদের অধিকাংশই তা অপছন্দ করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Malik's Words, or Allah's?",
+          "bn": "মালিকের কথা, নাকি আল্লাহর?"
+        },
+        "p": [
+          {
+            "en": "Who says We had certainly brought you the truth? Al-Qurtubi sets out two possibilities and leaves both standing. It may be part of Malik's speech to them: you will remain in the Fire, because we brought you the truth in the world and you did not accept it. Or it may be Allah's own speech to them, meaning: We made the proofs plain to you and sent the messengers to you. On the first reading, the keeper of Hell completes his answer with its cause; on the second, the voice changes and Allah addresses them Himself.",
+            "bn": "আমি তো তোমাদের কাছে সত্য নিয়ে এসেছিলাম, কথাটা কে বলছেন? কুরতুবী দুটি সম্ভাবনা তুলে ধরেন, কোনোটাকেই বাদ দেন না। হতে পারে এটি মালিকেরই কথার অংশ: তোমরা আগুনে থেকে যাবে, কারণ দুনিয়াতে আমরা তোমাদের কাছে সত্য নিয়ে এসেছিলাম, আর তোমরা তা গ্রহণ করোনি। আবার হতে পারে এটি তাদের প্রতি আল্লাহর নিজের বাণী। তখন অর্থ দাঁড়ায়: আমি তোমাদের সামনে দলিল-প্রমাণ স্পষ্ট করেছিলাম, তোমাদের কাছে রাসূলদের পাঠিয়েছিলাম। প্রথম পাঠে জাহান্নামের রক্ষী নিজের জবাবের সঙ্গে তার কারণটাও জুড়ে দেন। দ্বিতীয় পাঠে কণ্ঠ বদলে যায়, আল্লাহ নিজেই তাদের সম্বোধন করেন।"
+          },
+          {
+            "en": "The other commentaries do not argue the point. Ibn Kathir's English abridgement says the reason for their doom is now given, their stubborn resistance to the truth, and introduces the verse with Allah says. As-Sa'di opens with a rebuke for what they had done and does not stop to name the speaker. At-Tabari and al-Baghawi gloss the verse as: We sent to you, O company of Quraysh, Our Messenger with the truth; at-Tabari names him, Muhammad ﷺ. For these two, those addressed are the Quraysh. Al-Qurtubi gives no preference, and neither do we.",
+            "bn": "বাকি তাফসীরগুলো প্রশ্নটা নিয়ে তর্কে যায় না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, এবার তাদের দুর্ভাগ্যের কারণ জানানো হচ্ছে: সত্যের বিরুদ্ধে তাদের একগুঁয়ে প্রতিরোধ। তারপর আয়াতটি আনে 'আল্লাহ বলেন' কথাটি দিয়ে। সা'দী শুরু করেন তাদের কৃতকর্মের জন্য ভর্ৎসনা দিয়ে, বক্তা কে তা আলাদা করে বলেন না। তাবারী ও বাগাভী আয়াতের ব্যাখ্যা দেন এভাবে: হে কুরাইশ সম্প্রদায়, আমি তোমাদের কাছে আমার রাসূলকে সত্যসহ পাঠিয়েছি। তাবারী তাঁর নামও বলেন: মুহাম্মাদ ﷺ। এ দুজনের ব্যাখ্যায় সম্বোধিত লোকেরা কুরাইশ। কুরতুবী কোনো একটিকে প্রাধান্য দেননি, আমরাও দিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought, and Then Made Plain",
+          "bn": "নিয়ে আসা, তারপর খুলে বলা"
+        },
+        "p": [
+          {
+            "en": "Ji'nakum bil-haqq, literally We came to you with the truth, is glossed in two directions. At-Tabari and al-Baghawi read the coming as a sending: arsalna ilaykum rasulana, We sent Our Messenger to you. At-Tabari supports this with a report from as-Suddi, who says the truth meant is what Muhammad ﷺ brought. Al-Muyassar speaks of the truth the messengers brought, in the plural, so his gloss reaches past a single prophet. Al-Qurtubi's second reading holds both senses together: the proofs made plain, and the messengers sent.",
+            "bn": "জি'নাকুম বিল-হাক্ক, শব্দে শব্দে: আমি তোমাদের কাছে সত্য নিয়ে এসেছি। এর ব্যাখ্যা গেছে দুই দিকে। তাবারী ও বাগাভী এখানে 'আসা'-কে পড়েন 'পাঠানো' অর্থে: আরসালনা ইলাইকুম রাসূলানা, আমি তোমাদের কাছে আমার রাসূলকে পাঠিয়েছি। তাবারী এর সমর্থনে সুদ্দীর একটি বর্ণনা আনেন। সুদ্দী বলেন, এখানে সত্য মানে মুহাম্মাদ ﷺ যা নিয়ে এসেছিলেন। মুয়াসসার বলে রাসূলগণের আনা সত্যের কথা, বহুবচনে, ফলে তার ব্যাখ্যা কোনো এক নবীতে আটকে থাকে না। কুরতুবীর দ্বিতীয় পাঠ দুটো অর্থই একসঙ্গে ধরে রাখে: প্রমাণ স্পষ্ট করা আর রাসূল পাঠানো।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic commentary takes the other direction and stacks three verbs: bayyannahu lakum wa waddahnahu wa fassarnahu, We made it clear to you, made it plain and explained it. His English abridgement gives the sense as explained clearly and in detail. The weight falls on clarity. What reached them was not a hint or a riddle. As-Sa'di adds what kind of truth it was: the truth that obliges you to follow it. Al-Qurtubi, on the word's second mention in the verse, names it as Islam and the religion of Allah.",
+            "bn": "ইবন কাসীর তাঁর আরবি তাফসীরে অন্য দিকটা ধরেন, পরপর তিনটি ক্রিয়া সাজিয়ে: বাইয়ান্নাহু লাকুম ওয়া ওয়াদ্দাহনাহু ওয়া ফাসসারনাহু, আমি তোমাদের জন্য তা পরিষ্কার করেছি, স্পষ্ট করেছি, ব্যাখ্যা করেছি। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে একই অর্থ: স্পষ্ট করে, বিস্তারিতভাবে বুঝিয়ে দেওয়া। জোরটা পড়ে স্পষ্টতার উপর। তাদের কাছে যা পৌঁছেছিল, তা কোনো ইঙ্গিত বা ধাঁধা ছিল না। সা'দী জানান সত্যটা কেমন: এমন সত্য, যা মেনে চলা তোমাদের উপর আবশ্যক করে দেয়। আর আয়াতে শব্দটি দ্বিতীয়বার যেখানে এসেছে, কুরতুবী সেখানে বলেন, এর মানে ইসলাম, আল্লাহর দীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aktharakum: All, or the Leaders",
+          "bn": "আকসারাকুম: সবাই, নাকি নেতারা"
+        },
+        "p": [
+          {
+            "en": "The second half opens with a word the commentators read differently: aktharakum, most of you. Al-Qurtubi reports from Ibn Abbas (RA) that it means but all of you, so that most here covers everyone addressed. He then records a second view, introduced only with it is said: that the many intended are the chiefs and leaders among them, and that as for the followers, they had no effect. On that reading the aversion the verse names is the aversion of those who led.",
+            "bn": "দ্বিতীয় ভাগ শুরু হয় এমন এক শব্দে, যা তাফসীরকারেরা ভিন্ন ভিন্নভাবে পড়েছেন: আকসারাকুম, তোমাদের অধিকাংশ। কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এর মানে: বরং তোমরা সবাই। অর্থাৎ এখানে 'অধিকাংশ' সম্বোধিত সবাইকেই ঘিরে নেয়। এরপর তিনি আরেকটি মত উল্লেখ করেন, শুধু 'বলা হয়েছে' কথাটি দিয়ে: এখানে অধিকাংশ বলতে বোঝানো হয়েছে তাদের সর্দার ও নেতাদের, আর অনুসারীদের ব্যাপারে বলা হয়েছে, তাদের কোনো প্রভাব ছিল না। সেই পাঠে আয়াত যে অপছন্দের কথা বলে, তা নেতৃত্বে থাকা লোকদের অপছন্দ।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar keep the word as it stands, most. Ibn Kathir does not pause on it and goes straight to the natures of those addressed. The sources fetched for this verse do not settle between Ibn Abbas and the other view, so both stay. The closing words recur almost unchanged in 23:70, rather, he brought them the truth, but most of them, to the truth, are averse; there the Messenger brings it, here it is We, and the question of most or all is weighed in that verse's own study.",
+            "bn": "তাবারী ও মুয়াসসার শব্দটি যেমন আছে তেমনই রাখেন: অধিকাংশ। ইবন কাসীর শব্দটিতে না থেমে সোজা চলে যান সম্বোধিত লোকদের স্বভাবের কথায়। এই আয়াতের জন্য সংগৃহীত সূত্রগুলো ইবন আব্বাস (রাঃ)-এর মত আর অন্য মতটির মধ্যে মীমাংসা করে না, তাই দুটিই রইল। শেষের কথাগুলো প্রায় হুবহু ফিরে আসে ২৩:৭০ আয়াতে: বরং সে তাদের কাছে সত্য নিয়ে এসেছে, কিন্তু তাদের অধিকাংশই সত্যকে অপছন্দ করে। সেখানে সত্য নিয়ে আসেন রাসূল, এখানে 'আমি'। আর অধিকাংশ নাকি সবাই, সে প্রশ্নের বিচার হয়েছে সেই আয়াতের নিজের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Natures That Would Not Accept",
+          "bn": "যে স্বভাব মেনে নেয়নি"
+        },
+        "p": [
+          {
+            "en": "Karihun, averse, is the verse's last word, and Ibn Kathir unfolds it slowly. But your natures, he writes, did not accept it and did not turn towards it. His word is sajaya, which his English abridgement renders as your nature. What he describes is not one bad decision but a settled bent of character, so that the truth, though explained clearly and in detail, found nowhere to settle. His gloss moves the problem away from the message and onto those who heard it.",
+            "bn": "আয়াতের শেষ শব্দ কারিহূন, অপছন্দকারী। ইবন কাসীর ধীরে ধীরে এর ভাঁজ খোলেন। তিনি লেখেন: বরং তোমাদের স্বভাব তা গ্রহণ করত না, তার দিকে এগিয়েও যেত না। তাঁর শব্দটি সাজায়া, তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে যার অনুবাদ 'তোমাদের স্বভাব'। তিনি যা বর্ণনা করছেন, তা একটা ভুল সিদ্ধান্ত নয়। চরিত্রের গভীরে বসে যাওয়া এক ঝোঁক, যার কারণে সত্য যতই স্পষ্ট আর বিস্তারিতভাবে বোঝানো হোক, দাঁড়ানোর জায়গা পায়নি। তাঁর ব্যাখ্যা সমস্যাটাকে বার্তা থেকে সরিয়ে শ্রোতাদের উপর রাখে।"
+          },
+          {
+            "en": "Then the gloss turns from what those natures failed to do to what they did instead, in three clauses. They yielded to falsehood and held it in honour. They stood in the way of the truth and refused it. And they hated its people. The order repays slow reading. Yielding to falsehood comes before obstructing the truth, and dislike of the truth ends as hatred of those who carry it. In his description an aversion that began inside a person does not stay there; it becomes a stance towards others.",
+            "bn": "এরপর ব্যাখ্যাটা ঘুরে যায়। সেই স্বভাব কী করেনি, তা ছেড়ে এবার আসে সে কী করেছে, তিনটি বাক্যাংশে। বাতিলের সামনে মাথা নুইয়েছে, তাকে সম্মানের আসনে বসিয়েছে। সত্যের পথ আগলে দাঁড়িয়েছে, সত্যকে প্রত্যাখ্যান করেছে। আর সত্যের অনুসারীদের ঘৃণা করেছে। ক্রমটা ধীরে পড়ার মতো। বাতিলের কাছে নতি স্বীকার আগে, সত্যের পথে বাধা তার পরে। আর সত্যের প্রতি অপছন্দ শেষ হয় সত্য বহনকারী মানুষের প্রতি ঘৃণায়। তাঁর বর্ণনায় যে অপছন্দ মনের ভেতরে জন্মায়, তা ভেতরে থেমে থাকে না, অন্যদের প্রতি একটা অবস্থান হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had You Followed It",
+          "bn": "যদি মেনে চলতে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the two halves of the verse into one conditional. The truth that came obliged them to follow it, and fa-law tabi'tumuhu, had you followed it, la-fuztum wa sa'idtum, you would have succeeded and been happy. But most of you were averse to the truth, he goes on, and for that reason you became wretched, shaqitum, with a wretchedness after which there is no happiness. Two outcomes stood open, and what divided them was how the truth was received when it came.",
+            "bn": "সা'দী আয়াতের দুই ভাগকে একটি শর্তবাক্যে বেঁধে দেন। যে সত্য এসেছিল, তা মেনে চলা তাদের উপর আবশ্যক ছিল। ফালাও তাবি'তুমূহু, যদি তোমরা তা মেনে চলতে, লাফুযতুম ওয়া সাইদতুম, তবে সফল হতে, সুখী হতে। কিন্তু তোমাদের অধিকাংশই সত্যকে অপছন্দ করতে, তিনি লেখেন, আর সে কারণেই তোমরা হতভাগা হয়েছ, শাকীতুম, এমন দুর্ভাগ্যে যার পরে আর কোনো সুখ নেই। দুটি পরিণতিই খোলা ছিল। তাদের আলাদা করেছে একটাই জিনিস: সত্য যখন এল, তাকে কীভাবে গ্রহণ করা হলো।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic ends on the other outcome, and speaks to them directly: fa-'udu 'ala anfusikum bil-malama, so turn the blame back on yourselves, wa-ndamu haythu la tanfa'ukum an-nadama, and regret where regret will not benefit you. His English abridgement puts this as a report of what they will do. Placed beside as-Sa'di's conditional, the line shows the same moment from its far side. The blame at last lands where it belongs, but it lands, with the regret, where neither can change anything.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর শেষ হয় অন্য পরিণতিটার কথায়, আর সরাসরি তাদের উদ্দেশ করে: ফা'ঊদূ আলা আনফুসিকুম বিল-মালামা, এবার দোষ নিজেদের ঘাড়েই ফিরিয়ে নাও; ওয়ানদামূ হাইসু লা তানফা'উকুমুন-নাদামা, আর আফসোস করো সেখানে, যেখানে আফসোস কোনো কাজে আসবে না। সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা আসে তাদের সম্পর্কে বিবরণ হিসেবে: তারা নিজেদের দোষ দেবে, আফসোস করবে। সা'দীর শর্তবাক্যের পাশে রাখলে এ লাইন একই মুহূর্তকে দেখায় উল্টো দিক থেকে। দোষ শেষ পর্যন্ত ঠিক জায়গাতেই পড়ে, কিন্তু আফসোসের সঙ্গে সে পড়ে এমন জায়গায়, যেখানে কোনোটাই আর কিছু বদলাতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Garden Ringed by Dislikes",
+          "bn": "অপছন্দের বেড়ায় ঘেরা জান্নাত"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. Ibn Kathir's English abridgement does cite a report from al-Bukhari in this passage, but under 43:77 and about that verse, so it is left to its own place. There is a general narration that speaks to the theme. No commentator fetched here attaches it to this verse, and it is brought only for what it shares with it. Al-Bukhari records it in his Sahih, number 6487, from Abu Hurayrah (RA).",
+            "bn": "এই আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে এই অংশে বুখারীর একটি বর্ণনা আছে ঠিকই, তবে তা ৪৩:৭৭ আয়াতের অধীনে, সেই আয়াত নিয়েই। তাই সেটা তার নিজের জায়গাতেই থাকুক। বিষয়ের দিক থেকে কাছাকাছি একটি সাধারণ বর্ণনা অবশ্য আছে। এখানে সংগৃহীত কোনো তাফসীরকার একে এ আয়াতের সঙ্গে যুক্ত করেননি, আনা হলো শুধু বিষয়ের মিলের কারণে। বুখারী তাঁর সহীহ গ্রন্থে আবু হুরায়রা (রাঃ) থেকে এটি বর্ণনা করেছেন, নম্বর ৬৪৮৭।"
+          },
+          {
+            "en": "Allah's Messenger ﷺ said, “The (Hell) Fire is surrounded by all kinds of desires and passions, while Paradise is surrounded by all kinds of disliked undesirable things.” The Arabic word for those disliked things is al-makarih, from the same root, k-r-h, as karihun, the last word of our verse. That link is our own observation; the commentators do not make it. It is there in the letters, and it changes how the verse can be read.",
+            "bn": "আল্লাহর রাসূল ﷺ বলেছেন, “জাহান্নাম ঘিরে রাখা হয়েছে নানা রকম কামনা-বাসনা দিয়ে, আর জান্নাত ঘিরে রাখা হয়েছে নানা রকম অপছন্দের, অপ্রিয় জিনিস দিয়ে।” ওই অপছন্দের জিনিসগুলোর আরবি শব্দ আল-মাকারিহ। এর ধাতু ক-র-হ, আর আমাদের আয়াতের শেষ শব্দ কারিহূনের ধাতুও সেটাই। এই যোগসূত্র আমাদের নিজেদের পর্যবেক্ষণ, তাফসীরকারদের কথা নয়। তবে অক্ষরগুলোর মধ্যেই তা আছে, আর আয়াতটি পড়ার ধরন এতে বদলে যেতে পারে।"
+          },
+          {
+            "en": "Set beside the verse, the narration shows why dislike is a poor guide. The way to the Garden is lined with what the self would rather avoid, and the way to the Fire with what it wants. Whoever lets dislike decide will keep finding the truth on the side they turn from. The verse describes people for whom that habit became a nature. The narration tells everyone that the habit is possible, and that the road runs through the dislike, not around it.",
+            "bn": "আয়াতের পাশে রাখলে বর্ণনাটি বুঝিয়ে দেয়, অপছন্দ কেন ভালো পথপ্রদর্শক নয়। জান্নাতের পথের দুপাশে সেসব জিনিস, যা থেকে মন দূরে থাকতে চায়। আর জাহান্নামের পথের দুপাশে সেসব, যা মন চায়। যে অপছন্দকে সিদ্ধান্ত নিতে দেয়, সে বারবার সত্যকে পাবে ঠিক সেই দিকে, যেদিক থেকে সে মুখ ফেরায়। আয়াতটি এমন মানুষের কথা বলে, যাদের কাছে এই অভ্যাস স্বভাব হয়ে গিয়েছিল। আর বর্ণনাটি সবাইকে জানিয়ে দেয়, এই অভ্যাস যে কারও হতে পারে, আর পথটা অপছন্দকে পাশ কাটিয়ে নয়, তার ভেতর দিয়েই এগোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Scene That Licenses Nothing",
+          "bn": "যে দৃশ্য কোনো ছাড়পত্র দেয় না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: people in the Fire being told why they are there, or, in at-Tabari's and al-Baghawi's framing, the Quraysh to whom the Messenger was sent, most of whom disliked what he brought. It licenses nothing against any living person or community. It gives no one the right to call an opponent averse to the truth, or to treat disagreement with oneself as aversion to Allah's truth. The verdict on hearts is Allah's alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: জাহান্নামের অধিবাসীদের জানানো হচ্ছে তারা কেন সেখানে। অথবা তাবারী ও বাগাভীর ব্যাখ্যায়, সেই কুরাইশদের কথা, যাদের কাছে রাসূল প্রেরিত হয়েছিলেন আর যাদের অধিকাংশ তাঁর আনা বার্তা অপছন্দ করেছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রতিপক্ষকে সত্য-অপছন্দকারী বলে দাগিয়ে দেওয়ার, কিংবা নিজের সঙ্গে দ্বিমতকে আল্লাহর সত্যের প্রতি বিরাগ বলে ধরে নেওয়ার অধিকারও কাউকে দেয় না। অন্তরের বিচার কেবল আল্লাহর।"
+          },
+          {
+            "en": "The Qur'an itself shows how the averse are to be met. In 11:28 Nuh (AS) asks his people: should we force it upon you while you are averse to it? The word there is the same, karihun. The truth is set out, made clear and argued for, but it is not forced on a heart that refuses it. That is why 43:78 is an account of what people did with what reached them, and why its verdict belongs to Allah, not to us.",
+            "bn": "যারা অপছন্দ করে, তাদের সামনে কীভাবে দাঁড়াতে হয়, কুরআন নিজেই তা দেখায়। ১১:২৮ আয়াতে নূহ (আঃ) তাঁর কওমকে বলেন: তোমরা যখন তা অপছন্দ করছ, তখন কি আমরা তা তোমাদের উপর চাপিয়ে দেব? সেখানেও শব্দটি একই, কারিহূন। সত্য তুলে ধরা হয়, স্পষ্ট করা হয়, যুক্তি দিয়ে বোঝানো হয়, কিন্তু যে মন তা ফিরিয়ে দেয়, তার উপর জোর করে চাপানো হয় না। তাই ৪৩:৭৮ হলো মানুষ নিজের কাছে পৌঁছানো সত্য নিয়ে কী করেছে তার বিবরণ। আর এর রায় আল্লাহর, আমাদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a True Word Stings",
+          "bn": "সত্য কথা যখন গায়ে লাগে"
+        },
+        "p": [
+          {
+            "en": "What the verse leaves with its reader is a question about the self. The people it describes were not short of information. On every gloss fetched here the truth came, and came clearly; Ibn Kathir's three verbs leave no room for a plea of confusion. The failure lay in the welcome. That is uncomfortable to read, because the same failure is open to anyone who has heard a true word and found it unwelcome: a correction, a reminder, a duty that interrupts a plan.",
+            "bn": "আয়াতটি পাঠকের হাতে যা রেখে যায়, তা নিজেকে নিয়ে একটা প্রশ্ন। যাদের কথা এখানে, তাদের জানার কোনো ঘাটতি ছিল না। এখানে সংগৃহীত প্রতিটি ব্যাখ্যায় সত্য এসেছিল, আর স্পষ্ট হয়েই এসেছিল। ইবন কাসীরের তিনটি ক্রিয়ার পর 'বুঝিনি' বলার কোনো সুযোগ থাকে না। গলদ ছিল গ্রহণ করায়। পড়তে অস্বস্তি লাগে, কারণ একই গলদ হতে পারে যে কারও, যে কোনো সত্য কথা শুনে তাকে অপ্রিয় মনে করেছে: কোনো সংশোধন, কোনো উপদেশ, কিংবা এমন কোনো দায়িত্ব যা নিজের পরিকল্পনায় বাধা দেয়।"
+          },
+          {
+            "en": "Ibn Kathir's sequence is also a warning about how such dislike grows. It begins as not accepting and not turning towards, which can pass for indifference. Left alone, it becomes honouring what is false, standing in the way of what is true, and at last resenting those who speak it. When a true word stings, the question is not whether I like it but whether it is true. As-Sa'di's conditional, had you followed it, is still open for the living. The verse is read now, while following is still possible.",
+            "bn": "ইবন কাসীরের ক্রমটা আরেকটা সতর্কবার্তাও দেয়: এমন অপছন্দ কীভাবে বেড়ে ওঠে। শুরুতে তা শুধু গ্রহণ না করা, সত্যের দিকে না এগোনো, যা দেখতে নিছক উদাসীনতার মতো। ফেলে রাখলে তা হয়ে দাঁড়ায় বাতিলকে সম্মান করা, সত্যের পথ আটকানো, আর শেষে সত্য যারা বলে তাদের প্রতি বিদ্বেষ। সত্য কথা যখন গায়ে লাগে, প্রশ্নটা তখন এই নয় যে আমার ভালো লাগছে কি না, বরং কথাটা সত্য কি না। সা'দীর শর্তবাক্য, যদি তোমরা মেনে চলতে, জীবিতদের জন্য এখনো খোলা। আয়াতটি পড়া হচ্ছে এখন, যখন মেনে চলার সুযোগ এখনো আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "43:80": {
     "sections": [
       {
