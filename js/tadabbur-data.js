@@ -49191,6 +49191,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Messengers came one after another and were denied until their nations became mere stories. Answer the reminder while the time is yours, and live so that your story is a good one.",
     "lessonBn": "একের পর এক রসূল এসেছেন, প্রত্যাখ্যাত হয়েছেন, আর তাদের জাতিগুলো শুধু কাহিনি হয়ে রয়ে গেছে। সময় থাকতেই উপদেশে সাড়া দিন, আর এমনভাবে বাঁচুন যেন আপনার কাহিনিটা সুন্দর হয়।"
+  },
+  "23:51": {
+    "reflectionEn": "After a run of stories about messengers who were denied, the address turns to the messengers themselves, and the first thing they are told concerns food: eat from what is good, and do good. Food is named before the deed, as if the plate in front of me already belonged to my worship. Then a closing line: I know what you do. If those who were sent received this command, I cannot treat what I eat, and how it was paid for, as a private matter. A prayer can be sincere and loud and still have to pass through what the body was fed. So before I ask why an answer is slow, I can ask what I am made of. What did I buy today, and with what?",
+    "reflectionBn": "অস্বীকৃত রসূলদের একের পর এক কাহিনির পর এবার সম্বোধন যায় রসূলদের দিকেই। আর তাঁদের প্রথম যে কথা বলা হলো, তা খাবার নিয়ে: পবিত্র জিনিস খাও, আর নেক আমল করো। আমলের আগে খাবারের নাম এসেছে। যেন আমার সামনের থালাটাও ইবাদতেরই অংশ। তারপর শেষ বাক্য: তোমরা যা করো, আমি তা জানি। যাঁদের পাঠানো হয়েছিল, তাঁরাই যদি এ আদেশ পেয়ে থাকেন, তবে আমি কী খাই আর কোন টাকায় কিনি, তাকে নিজের একান্ত ব্যাপার বলে সরিয়ে রাখতে পারি না। দোয়া আন্তরিক হতে পারে, জোরালো হতে পারে, তবু তাকে পেরোতে হয় শরীরকে যা খাওয়ানো হয়েছে তার ভেতর দিয়ে। তাই সাড়া দেরিতে আসছে কেন, সে প্রশ্নের আগে নিজেকে জিজ্ঞেস করা যায়: আমি কী দিয়ে গড়া? আজ কী কিনেছি, আর কী দিয়ে?",
+    "pointsEn": [
+      "Do I know where the money for my last meal came from, and would I be at ease explaining it to someone I respect?",
+      "Which part of my income am I least willing to look at closely, and what am I afraid I would find?",
+      "When a prayer of mine seems unanswered, do I ever examine what I eat, wear and earn, or do I only complain about the delay?",
+      "If even the messengers were told to eat what is lawful and to act well, what makes me think the command sits lighter on me?",
+      "What one good deed will my lawful food carry this week, so that eating becomes a start and not an end?"
+    ],
+    "pointsBn": [
+      "শেষ যে খাবারটা খেয়েছি, তার টাকা কোথা থেকে এসেছে আমি কি জানি? যাঁকে সম্মান করি, তাঁর কাছে কি স্বচ্ছন্দে সেটা খুলে বলতে পারব?",
+      "আমার আয়ের কোন অংশটার দিকে খুঁটিয়ে তাকাতে আমার সবচেয়ে অনীহা? সেখানে কী পাওয়ার ভয় পাই?",
+      "কোনো দোয়ার সাড়া না পেলে আমি কি কখনো নিজের খাবার, পোশাক আর উপার্জন যাচাই করে দেখি, নাকি শুধু দেরি নিয়ে অভিযোগ করি?",
+      "রসূলদেরকেও যদি হালাল খেতে আর নেক আমল করতে বলা হয়ে থাকে, তবে আমি কেন ভাবি আদেশটা আমার বেলায় হালকা?",
+      "এ সপ্তাহে আমার হালাল খাবার কোন একটি নেক আমলের শক্তি জোগাবে, যাতে খাওয়াটা শেষ নয়, শুরু হয়ে ওঠে?"
+    ],
+    "lessonEn": "Eat only what is lawful and good, and let it carry you into good deeds; what feeds you shapes what you do and how your prayers rise.",
+    "lessonBn": "শুধু হালাল ও পবিত্র জিনিস খান, আর সেই খাবারের শক্তি নেক আমলে লাগান। যা আপনাকে পুষ্ট করে, তা-ই গড়ে দেয় আপনার আমল আর আপনার দোয়ার পথ।"
   }
 };
 

@@ -3835,6 +3835,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Turning From Stories to Command",
+          "bn": "কাহিনি থেকে আদেশের দিকে"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha r-rusulu: O messengers. Surat al-Mu'minun has just passed through a line of sendings: Nuh at 23:23, a messenger raised from a later generation at 23:32, messengers in succession at 23:44, Musa and Harun at 23:45, and the son of Maryam with his mother at 23:50. Each of those passages told of a sending and of how people answered it. Here the narration pauses, and the speech turns to the sent ones themselves. What they hear is not a story but a command, set out in two halves and a closing line.",
+            "bn": "ইয়া আইয়ুহার রুসুল: হে রসূলগণ। সূরা মুমিনূন এর আগে পর পর কয়েকজন প্রেরিতের কথা বলে এসেছে। ২৩:২৩ আয়াতে নূহ (আঃ), ২৩:৩২ আয়াতে পরের এক প্রজন্মের মধ্য থেকে পাঠানো এক রসূল, ২৩:৪৪ আয়াতে একের পর এক রসূল, ২৩:৪৫ আয়াতে মূসা ও হারূন (আঃ), আর ২৩:৫০ আয়াতে মারইয়ামের পুত্র ও তাঁর মা। প্রতিটি অংশে ছিল একটি প্রেরণের খবর, আর মানুষ তাতে কী জবাব দিয়েছিল তার বিবরণ। এখানে এসে বর্ণনা থামে। কথা এবার সরাসরি প্রেরিতদের উদ্দেশে। তাঁরা যা শোনেন তা কাহিনি নয়, আদেশ। তার দুটি অংশ, আর শেষে একটি বাক্য।"
+          },
+          {
+            "en": "Kulu mina t-tayyibati: eat from the good things. Wa'malu salihan: and do righteous work. Inni bima ta'maluna 'alim: indeed, I know well what you do. At-Tabari opens his comment with wa-qulna, and We said, which makes the verse a report of words Allah once spoke; to whom, the commentators answer differently, as the next section shows. The verse after it, 23:52, carries the same address on, declaring their religion one religion; that verse is its own, and we only point to it. The matching command to believers stands at 2:172.",
+            "bn": "কুলূ মিনাত তাইয়িবাত: পবিত্র জিনিস থেকে খাও। ওয়া'মালূ সালিহা: আর নেক আমল করো। ইন্নী বিমা তা'মালূনা আলীম: তোমরা যা করো, আমি তা ভালোভাবেই জানি। তাবারী তাঁর ব্যাখ্যা শুরু করেন ওয়া কুলনা দিয়ে, মানে আর আমি বলেছিলাম। তাতে আয়াতটি হয়ে যায় আল্লাহর একসময় বলা কথার বিবরণ। কাকে বলেছিলেন, সে প্রশ্নে তাফসীরকারদের উত্তর আলাদা, পরের অংশে তা আসছে। পরের আয়াত ২৩:৫২ একই সম্বোধন ধরে রেখে ঘোষণা করে, তাঁদের দ্বীন একটিই দ্বীন। সেটি আলাদা আয়াত, এখানে শুধু তার দিকে ইঙ্গিত করে রাখছি। মুমিনদের প্রতি একই ধাঁচের আদেশ আছে ২:১৭২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, Addressed as Many",
+          "bn": "একজনকে বহুবচনে ডাকা"
+        },
+        "p": [
+          {
+            "en": "Whom does the plural address? Al-Baghawi reports that al-Hasan, Mujahid, Qatada, as-Suddi, al-Kalbi and a group held it meant Muhammad ﷺ alone, in the Arabs' way of addressing one person with a plural word. Some, he adds, said it meant 'Isa (AS), and it was also said to mean all the messengers. At-Tabari takes the 'Isa reading: and We said to 'Isa. He defends the plural from ordinary speech, where one tells a single man, O people, keep your harm from us, and from 3:173, where the people who spoke were one man.",
+            "bn": "বহুবচনের এই সম্বোধন কাকে? বাগাভী জানান, হাসান, মুজাহিদ, কাতাদা, সুদ্দী, কালবী ও আরও একদলের মতে এখানে উদ্দেশ্য শুধু মুহাম্মাদ ﷺ। একজনকে বহুবচনে সম্বোধন করা আরবদের রীতি, কথাটা সেই রীতিতে এসেছে। তিনি আরও উল্লেখ করেন, কেউ কেউ বলেছেন উদ্দেশ্য ঈসা (আঃ), আবার এ কথাও বলা হয়েছে যে উদ্দেশ্য সকল রসূল। তাবারী ঈসা (আঃ)-এর মতটি নেন: আর আমি ঈসাকে বলেছিলাম। বহুবচনের পক্ষে তিনি সাধারণ কথাবার্তার নজির দেন। একজন লোককেও বলা হয়: হে লোকেরা, আমাদের কষ্ট দেওয়া বন্ধ করো। আর ৩:১৭৩ আয়াতে যে 'লোকেরা' কথা বলেছিল, তারা ছিল একজন মানুষ।"
+          },
+          {
+            "en": "For this reading at-Tabari gives, with its chain, a report from 'Amr ibn Shurahbil: 'Isa ibn Maryam used to eat from his mother's spinning. Ibn Kathir carries the same line from Abu Maysara ibn Shurahbil. Al-Qurtubi, recording at-Tabari's view, adds that the better-known report about 'Isa (AS) is that he ate the wild herbs of the open country. So even among those who name 'Isa (AS), the picture of his food is not one picture, and nothing in the verse waits on settling it.",
+            "bn": "এই মতের পক্ষে তাবারী সনদসহ আমর ইবন শুরাহবীলের একটি বর্ণনা আনেন: ঈসা ইবন মারইয়াম তাঁর মায়ের সুতা কাটার আয় থেকে খেতেন। ইবন কাসীর একই কথা আনেন আবু মাইসারা ইবন শুরাহবীল থেকে। কুরতুবী তাবারীর মতটি উল্লেখ করে যোগ করেন, ঈসা (আঃ) সম্পর্কে বেশি প্রসিদ্ধ বর্ণনা হলো, তিনি খোলা প্রান্তরের বুনো শাক খেতেন। ফলে যাঁরা ঈসা (আঃ)-এর নাম নেন, তাঁদের মধ্যেও তাঁর খাবারের ছবি একরকম নয়। আর আয়াতের মূল কথা এর মীমাংসার উপর নির্ভর করে না।"
+          },
+          {
+            "en": "Al-Qurtubi gathers the views in one of his three questions. Some scholars, he says, take it as addressed to the Prophet ﷺ, set in the place of the messengers, as the people of 3:173 meant Nu'aym ibn Mas'ud. Az-Zajjaj held it addressed to the Prophet ﷺ, the plural showing that every messenger was commanded likewise. It was also said that each prophet heard it in his own era, since they were never addressed together. Al-Muyassar reads the address as general, to the messengers and their followers. The sources leave it open, and so do we.",
+            "bn": "কুরতুবী তাঁর তিনটি মাসআলার একটিতে মতগুলো একসঙ্গে এনেছেন। কিছু আলেমের মতে সম্বোধন নবী ﷺ-এর প্রতি, তাঁকে রসূলদের স্থানে বসানো হয়েছে, যেমন ৩:১৭৩ আয়াতে 'লোকেরা' বলতে নুআইম ইবন মাসঊদকে বোঝানো হয়েছে। যাজ্জাজের মতেও সম্বোধন নবী ﷺ-কে, আর বহুবচন জানিয়ে দেয় যে সব রসূলকেই এমন আদেশ দেওয়া হয়েছিল। আরেকটি মত: প্রত্যেক নবী নিজের যুগে এ কথা শুনেছেন, কারণ তাঁদের কখনো একত্রে সম্বোধন করা হয়নি। মুয়াসসারের মতে সম্বোধন সাধারণ, রসূলগণ ও তাঁদের অনুসারী সবার প্রতি। সূত্রগুলো প্রশ্নটি খোলা রেখেছে, আমরাও খোলা রাখছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Sweet Nor Sour, But Lawful",
+          "bn": "টক-মিষ্টি নয়, হালাল"
+        },
+        "p": [
+          {
+            "en": "What are the tayyibat? The commentators answer almost with one voice: the lawful. At-Tabari glosses it as the lawful that Allah has made good for you, as against the unlawful. Al-Baghawi writes al-halalat, lawful things. Ibn Kathir reports the same from Sa'id ibn Jubayr and ad-Dahhak. Al-Muyassar joins the two words, the good, lawful provision, and as-Sa'di says the same. The weight falls first on how a thing was gained and whether it is permitted, not on how it tastes.",
+            "bn": "তাইয়িবাত কী? তাফসীরকারেরা প্রায় এক সুরে বলেন: হালাল। তাবারীর ব্যাখ্যা: আল্লাহ তোমাদের জন্য যে হালালকে পবিত্র করেছেন, হারামকে নয়। বাগাভী লেখেন আল-হালালাত, অর্থাৎ হালাল জিনিস। ইবন কাসীর একই কথা আনেন সাঈদ ইবন জুবাইর ও দাহহাক থেকে। মুয়াসসার দুটি শব্দ জুড়ে বলে: পবিত্র হালাল রিযিক। সা'দীও তা-ই বলেন। তাই প্রথম জোরটা স্বাদের উপর নয়। জিনিসটা কীভাবে হাতে এল আর তা বৈধ কি না, আগে সেই প্রশ্ন।"
+          },
+          {
+            "en": "Ibn Kathir records al-Hasan al-Basri making the point under oath: by Allah, they were not commanded to eat your yellow or your red, your sweet or your sour; rather, He said, end at the lawful of it. The good of the verse, on this reading, is not a menu of fine foods. Ma'arif al-Qur'an explains why one word can carry both senses: what the Shari'a forbids is neither pure nor desirable to a person of sound sense, so tayyibat means what is permitted, good in appearance and pure in its nature.",
+            "bn": "ইবন কাসীর হাসান বসরীর কসম খেয়ে বলা একটি উক্তি আনেন: আল্লাহর কসম, তাঁদেরকে তোমাদের হলুদ বা লাল, মিষ্টি বা টক খাবারের আদেশ দেওয়া হয়নি। বরং তিনি বলেছেন: তার হালাল অংশে গিয়ে থামো। এই পাঠে আয়াতের 'পবিত্র' কোনো সুস্বাদু খাবারের তালিকা নয়। একটি শব্দ কেন দুই অর্থই বহন করতে পারে, মাআরিফুল কুরআন তা বুঝিয়ে বলে। শরীয়ত যা হারাম করেছে, সুস্থ বুদ্ধির মানুষের কাছে তা পবিত্রও নয়, কাম্যও নয়। তাই তাইয়িবাত মানে শরীয়তে বৈধ জিনিস, যা দেখতে ভালো আর স্বভাবেও পবিত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Food Beneath the Deed",
+          "bn": "আমলের নিচে খাবারের ভিত"
+        },
+        "p": [
+          {
+            "en": "Why set eating beside righteous work in one breath? Ibn Kathir draws the conclusion directly: Allah commanded His messengers to eat the lawful and to do righteous deeds, and this shows that the lawful is an aid to righteous work. The prophets, he continues, carried it out in the most complete way, joining every good in word, deed, guidance and sincere counsel, and he closes with a prayer that Allah reward them on behalf of His servants. Al-Muyassar states the same conclusion in almost the same words.",
+            "bn": "খাওয়া আর নেক আমলকে এক নিঃশ্বাসে পাশাপাশি রাখা কেন? ইবন কাসীর সরাসরি সিদ্ধান্ত টানেন: আল্লাহ তাঁর রসূলদের হালাল খেতে আর নেক আমল করতে আদেশ দিয়েছেন। এতে বোঝা যায়, হালাল নেক আমলের সহায়ক। তিনি বলেন, নবীগণ এ আদেশ সবচেয়ে পূর্ণভাবে পালন করেছেন। কথা, কাজ, পথ দেখানো আর আন্তরিক উপদেশ, সব কল্যাণ তাঁরা একসঙ্গে ধরেছিলেন। শেষে তিনি দোয়া করেন, আল্লাহ বান্দাদের পক্ষ থেকে তাঁদের উত্তম প্রতিদান দিন। মুয়াসসারও প্রায় একই ভাষায় একই সিদ্ধান্ত টানে।"
+          },
+          {
+            "en": "Al-Muyassar adds the other side: the outcome of the unlawful is grievous, and part of that outcome is supplication turned back. Ma'arif al-Qur'an reports that scholars see in the pairing of the two commands a sign that lawful food bears heavily on conduct. With lawful food, it says, divine guidance carries a person's actions towards righteousness; with unlawful food, serious obstacles block good deeds despite the best intentions. Food, in this reading, is not neutral fuel.",
+            "bn": "মুয়াসসার অন্য দিকটাও যোগ করে: হারামের পরিণাম ভয়াবহ, আর সেই পরিণামের একটি হলো দোয়া ফিরিয়ে দেওয়া। মাআরিফুল কুরআন জানায়, আলেমরা দুই আদেশের এই পাশাপাশি অবস্থানে দেখেন যে মানুষের আমলে হালাল খাবারের প্রভাব খুব গভীর। হালাল খেলে আল্লাহর হিদায়াত তার কাজকে নেকির পথে চালিয়ে নেয়। হারাম খেলে সবচেয়ে ভালো নিয়ত থাকা সত্ত্বেও নেক আমলের পথে বড় বাধা দাঁড়ায়। এই পাঠে খাবার নিছক জ্বালানি নয়।"
+          },
+          {
+            "en": "The second command has its own definition. Al-Baghawi describes salah, righteousness, as steadfastness on what the Shari'a requires. As-Sa'di reads the verse as a command to eat the good provision and to thank Allah through righteous work, the work by which the heart and the body are set right, and this world and the next. Gratitude here is more than a word said after a meal. The meal becomes deeds, and 2:172 likewise closes its own command to eat with gratitude to Allah.",
+            "bn": "দ্বিতীয় আদেশেরও নিজস্ব সংজ্ঞা আছে। বাগাভী বলেন, সালাহ বা নেককারি মানে শরীয়ত যা ওয়াজিব করে তার উপর অবিচল থাকা। সা'দী আয়াতটি পড়েন এভাবে: পবিত্র রিযিক খাও, আর নেক আমল দিয়ে আল্লাহর শোকর আদায় করো। সেই আমল, যা দিয়ে অন্তর ও শরীর ঠিক হয়, ঠিক হয় দুনিয়া ও আখিরাতও। এখানে শোকর খাওয়ার পরে মুখে বলা একটি কথার চেয়ে বেশি কিছু। খাবারটাই আমলে রূপ নেয়। ২:১৭২ আয়াতও খাওয়ার আদেশ শেষ করে আল্লাহর শোকরের কথা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dusty Hands Raised to Heaven",
+          "bn": "আকাশপানে ধুলোমাখা দুই হাত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring under this verse a hadith of Abu Hurayra that quotes 23:51 word for word, with 2:172 beside it. Muslim records it in his Sahih (1015): O people, Allah is Good and He therefore, accepts only that which is good. And Allah commanded the believers as He commanded the Messengers by saying: \"O Messengers, eat of the good things, and do good deeds; verily I am aware of what you do\" (xxiii. 51). And He said: \"O those who believe, eat of the good things that We gave you\" (ii. 172).",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এ আয়াতের আলোচনায় আবু হুরায়রা (রাঃ)-এর একটি হাদীস আনেন, যার ভেতরে ২৩:৫১ আয়াত হুবহু উদ্ধৃত, পাশে ২:১৭২। মুসলিম তাঁর সহীহ গ্রন্থে (১০১৫) হাদীসটি এভাবে বর্ণনা করেছেন: হে লোকসকল, আল্লাহ পবিত্র, তিনি পবিত্র ছাড়া কিছু কবুল করেন না। আল্লাহ মুমিনদের সেই আদেশই দিয়েছেন, যা দিয়েছেন রসূলদের। তিনি বলেছেন: 'হে রসূলগণ, পবিত্র জিনিস থেকে খাও এবং নেক আমল করো, তোমরা যা করো আমি সে সম্পর্কে পূর্ণ অবগত' (সূরা ২৩, আয়াত ৫১)। আর বলেছেন: 'হে মুমিনগণ, আমি তোমাদের যে রিযিক দিয়েছি তার পবিত্র জিনিস থেকে খাও' (সূরা ২, আয়াত ১৭২)। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration goes on: He then made a mention of a person who travels widely, his hair disheveled and covered with dust. He lifts his hand towards the sky (and thus makes the supplication): \"O Lord, O Lord,\" whereas his diet is unlawful, his drink is unlawful, and his clothes are unlawful and his nourishment is unlawful. How can then his supplication be accepted? At-Tirmidhi (2989) records it too and calls it hasan gharib, known to him only through Fudayl ibn Marzuq.",
+            "bn": "বর্ণনা এগিয়ে চলে: তারপর তিনি এমন এক লোকের কথা বললেন, যে দীর্ঘ সফর করে, চুল এলোমেলো, গায়ে ধুলোবালি। সে আকাশের দিকে দুই হাত তুলে বলে: হে রব, হে রব! অথচ তার খাবার হারাম, তার পানীয় হারাম, তার পোশাক হারাম, আর হারাম দিয়েই তাকে পুষ্ট করা হয়েছে। তাহলে তার দোয়া কীভাবে কবুল হবে? (আমাদের অনুবাদ) তিরমিযীও (২৯৮৯) হাদীসটি বর্ণনা করেছেন এবং একে হাসান গরীব বলেছেন। তাঁর কথায়, ফুদাইল ইবন মারযূকের সূত্র ছাড়া হাদীসটি তাঁর জানা নেই।"
+          },
+          {
+            "en": "Read plainly, the portrait gathers much that a reader might expect to help a prayer: a long journey, the dust, the raised hands, the repeated call. Against it stand food, drink and clothing. Al-Qurtubi reads how can then as far-fetching, not a closed door: the man is not fit to have his prayer answered, yet Allah may answer him out of grace, kindness and generosity. He also takes the raised hands as evidence that lifting them in supplication is legitimate. None of this lets anyone pronounce on whose prayer is accepted; the hadith turns each listener to his own plate.",
+            "bn": "সাদামাটা চোখে দেখলে ছবিটায় এমন অনেক কিছু আছে, যা দোয়া কবুলের সহায়ক বলে মনে হয়: দীর্ঘ সফর, ধুলোমাখা শরীর, উঁচু করা হাত, বারবার ডাক। বিপরীতে দাঁড়িয়ে আছে খাবার, পানীয় আর পোশাক। কুরতুবী 'কীভাবে কবুল হবে' কথাটিকে পড়েন অসম্ভাব্যতা বোঝানোর ভাষা হিসেবে, বন্ধ দরজা হিসেবে নয়। লোকটি দোয়া কবুলের যোগ্য নয়, তবু আল্লাহ নিজ অনুগ্রহ, দয়া ও বদান্যতায় তার ডাকে সাড়া দিতে পারেন। দোয়ায় আকাশের দিকে হাত তোলা যে বৈধ, তিনি এই হাদীস থেকে তা-ও প্রমাণ করেন। কার দোয়া কবুল হবে, সে রায় দেওয়ার অধিকার এর কোনোটিই কাউকে দেয় না। হাদীসটি প্রত্যেক শ্রোতাকে নিজের থালার দিকেই ফেরায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earned by Their Own Hands",
+          "bn": "নিজের শ্রমের রিযিক"
+        },
+        "p": [
+          {
+            "en": "Beside the verse, Ibn Kathir places two reports he cites only as in the Sahih; both are confirmed in al-Bukhari. From Abu Hurayra (Sahih al-Bukhari 2262): The Prophet (ﷺ) said, \"Allah did not send any prophet but shepherded sheep.\" His companions asked him, \"Did you do the same?\" The Prophet (ﷺ) replied, \"Yes, I used to shepherd the sheep of the people of Mecca for some Qirats.\" And from Abu Hurayra again (Sahih al-Bukhari 2073): Allah's Messenger (ﷺ) said, \"The Prophet (ﷺ) David used not to eat except from the earnings of his manual labor.\"",
+            "bn": "আয়াতের পাশে ইবন কাসীর দুটি বর্ণনা রাখেন, যেগুলোর উৎস হিসেবে তিনি শুধু 'সহীহ গ্রন্থে' বলেন। দুটিই সহীহ বুখারীতে পাওয়া যায়। আবু হুরায়রা (রাঃ) থেকে (সহীহ বুখারী ২২৬২): নবী ﷺ বলেছেন, আল্লাহ এমন কোনো নবী পাঠাননি, যিনি ছাগল-ভেড়া চরাননি। সাহাবিরা জিজ্ঞেস করলেন, আপনিও? তিনি বললেন, হ্যাঁ, আমি কয়েক কীরাতের বিনিময়ে মক্কাবাসীর ছাগল-ভেড়া চরাতাম। (আমাদের অনুবাদ) আবু হুরায়রা (রাঃ) থেকেই আরেকটি (সহীহ বুখারী ২০৭৩): রাসূলুল্লাহ ﷺ বলেছেন, দাঊদ (আঃ) নিজ হাতের কাজের উপার্জন ছাড়া খেতেন না। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Ibn Kathir does not say why he places these here. Read beside the verse, they show messengers whose food came through work: a prophet herding for qirats, Dawud (AS) eating only what his hands earned, and, in the report met earlier, 'Isa (AS) eating from his mother's spinning. That connection is ours, drawn from where Ibn Kathir sets them. He also relays, through Ibn Abi Hatim's chain, a report concerning a gift of milk to the Prophet ﷺ; he gives it no grading, so we only mention it and build nothing on it.",
+            "bn": "এগুলো এখানে কেন রাখলেন, ইবন কাসীর তা বলেন না। আয়াতের পাশে পড়লে এগুলোতে এমন রসূলদের দেখা যায়, যাঁদের খাবার এসেছে পরিশ্রমের পথে। একজন নবী কয়েক কীরাতের মজুরিতে পশু চরান, দাঊদ (আঃ) নিজ হাতের উপার্জন ছাড়া খান না, আর আগের বর্ণনায় ঈসা (আঃ) মায়ের সুতা কাটার আয় থেকে খান। এই যোগসূত্র আমাদের টানা, ইবন কাসীর কোথায় এগুলো রেখেছেন তা দেখে। তিনি ইবন আবী হাতিমের সনদে নবী ﷺ-কে দুধ উপহার পাঠানো নিয়ে একটি বর্ণনাও আনেন। তার কোনো মান তিনি উল্লেখ করেননি, তাই আমরা শুধু উল্লেখ করে রাখছি, এর উপর কিছু দাঁড় করাচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Every Prophet Commanded",
+          "bn": "সব নবীর অভিন্ন আদেশ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a wider conclusion. Because the command reaches the messengers as a body, he says, it shows that all of them agree on permitting the good among foods and forbidding the foul, and that they agree on every righteous deed. Some kinds of command vary and the laws differ, yet all of them are righteous work; they differ only as the times differ. On his reading, the details move with the ages while the righteousness in them does not.",
+            "bn": "সা'দী এখান থেকে আরও বড় একটি সিদ্ধান্তে পৌঁছান। আদেশটা যেহেতু রসূলদের সবার কাছে পৌঁছেছে, তাই বোঝা যায় তাঁরা সবাই একমত: খাবারের মধ্যে যা পবিত্র তা বৈধ, যা নোংরা তা হারাম। প্রতিটি নেক আমলেও তাঁরা একমত। আদেশের কিছু ধরন বদলায়, শরীয়তও আলাদা হয়, তবু সবই নেক আমল। পার্থক্য শুধু যুগের পার্থক্যের কারণে। তাঁর পাঠে খুঁটিনাটি যুগের সঙ্গে বদলায়, কিন্তু তার ভেতরের নেককারি বদলায় না।"
+          },
+          {
+            "en": "Then he lists the righteous deeds that are good in every age, on which the prophets and their laws agree: affirming the oneness of Allah and devoting the religion sincerely to Him; loving Him, fearing Him and hoping in Him; goodness and truthfulness; keeping covenants; joining ties of kinship and honouring parents; doing good to the weak, the poor and orphans; tenderness and kindness to all creation. He adds an aside naming Heraclius, which belongs to another discussion, so we leave it at a mention. The next verse names the one religion beneath these deeds.",
+            "bn": "তারপর তিনি সেসব নেক আমলের তালিকা দেন, যা সব যুগেই কল্যাণকর এবং যাতে সব নবী ও সব শরীয়ত একমত: আল্লাহর একত্ব মানা আর দ্বীনকে খাঁটিভাবে তাঁর জন্য রাখা; তাঁকে ভালোবাসা, তাঁকে ভয় করা, তাঁর কাছে আশা রাখা; সদাচার ও সত্যবাদিতা; অঙ্গীকার রক্ষা; আত্মীয়তার বন্ধন জুড়ে রাখা ও মা-বাবার সঙ্গে সদ্ব্যবহার; দুর্বল, মিসকিন ও এতিমের প্রতি ইহসান; আর সৃষ্টির প্রতি মমতা ও সদয় আচরণ। একটি প্রাসঙ্গিক কথায় তিনি হিরাক্লিয়াসের নামও আনেন। সেটি ভিন্ন আলোচনার বিষয়, তাই শুধু উল্লেখ করে রাখলাম। এসব আমলের নিচে যে এক দ্বীন, পরের আয়াত তার কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Down to the Deed",
+          "bn": "প্রতিটি আমল তাঁর জানা"
+        },
+        "p": [
+          {
+            "en": "Inni bima ta'maluna 'alim. At-Tabari unfolds it: I have knowledge of your deeds, nothing of them is hidden from Me, I will recompense you for all of them and pay you your wages and reward in full, so take to righteous deeds and strive. As-Sa'di reads it the same way: every deed they did and every effort they made, Allah knows it and will reward it with the fullest and best recompense. For these two, the closing line is first a promise that nothing done will be lost.",
+            "bn": "ইন্নী বিমা তা'মালূনা আলীম। তাবারী কথাটি খুলে বলেন: তোমাদের আমল সম্পর্কে আমার জ্ঞান আছে, তার কিছুই আমার কাছে গোপন নয়। সবকিছুর প্রতিদান আমি দেব, তোমাদের পারিশ্রমিক ও সওয়াব পুরোপুরি বুঝিয়ে দেব। তাই নেক আমলে লেগে যাও, চেষ্টায় কসুর কোরো না। সা'দীর পাঠও একই রকম: তাঁরা যে আমলই করেছেন, যে চেষ্টাই করেছেন, আল্লাহ তা জানেন এবং তার সবচেয়ে পূর্ণ ও উত্তম প্রতিদান দেবেন। এই দুজনের কাছে শেষ বাক্যটি প্রথমত এক প্রতিশ্রুতি: করা কোনো কাজ হারাবে না।"
+          },
+          {
+            "en": "Al-Qurtubi hears a warning in the same words. Allah, he says, made the prophets and the believers equal in this address, in the duty to eat the lawful and avoid the unlawful, then included them all in the threat contained in I know well what you do. Then he asks: if this is so with them, what should all other people think of themselves? The command implies no lapse in any messenger; Ma'arif al-Qur'an notes that it was addressed to prophets who are impeccable in any case.",
+            "bn": "কুরতুবী একই কথায় সতর্কবার্তাও শোনেন। তিনি বলেন, এই সম্বোধনে আল্লাহ নবীগণ ও মুমিনদের সমান করে দিয়েছেন: হালাল খাওয়া আর হারাম এড়ানো সবার উপর ওয়াজিব। তারপর 'তোমরা যা করো আমি তা জানি' কথাটির ভেতরের হুঁশিয়ারিতে সবাইকে শামিল করেছেন। এরপর তাঁর প্রশ্ন: তাঁদের বেলায়ই যদি এমন হয়, তবে বাকি মানুষ নিজেদের সম্পর্কে কী ভাববে? এ আদেশ থেকে কোনো রসূলের কোনো ত্রুটি বোঝায় না। মাআরিফুল কুরআন মনে করিয়ে দেয়, যাঁদের এ আদেশ দেওয়া হয়েছিল, তাঁরা এমনিতেই নিষ্পাপ নবী।"
+          },
+          {
+            "en": "Ma'arif draws the consequence for everyone else. If such a command reached the prophets, their followers must strive hard to shape their lives by it, and whoever hopes that worship will win Allah's pleasure, or that a prayer will be answered, must watch closely what he eats and avoid the unlawful at all times. The verse ends on a knowledge that misses nothing. Before the plate and after it, before the raised hands and after them, He who gave the command is He who sees.",
+            "bn": "বাকি সবার জন্য পরিণতিটা মাআরিফুল কুরআন স্পষ্ট করে। নবীদের কাছেই যদি এমন আদেশ এসে থাকে, তবে তাঁদের অনুসারীদের অবশ্যই প্রাণপণ চেষ্টা করতে হবে জীবনকে এর ছাঁচে গড়তে। আর যে আশা করে তার ইবাদত আল্লাহর সন্তুষ্টি আনবে, কিংবা তার দোয়া কবুল হবে, তাকে খেয়াল রাখতে হবে সে কী খায়, আর সব সময় হারাম থেকে দূরে থাকতে হবে। আয়াত শেষ হয় এমন এক জ্ঞানের কথায়, যার কাছে কিছুই এড়ায় না। থালার আগে ও পরে, দোয়ায় হাত তোলার আগে ও পরে, যিনি আদেশ দিয়েছেন, তিনিই দেখছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "23:53": {
     "sections": [
       {
