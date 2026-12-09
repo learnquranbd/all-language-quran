@@ -52909,6 +52909,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember that the One who made you from one soul and shaped you unseen in three darknesses is your only Lord, and let nothing turn your worship away from Him.",
     "lessonBn": "যিনি আপনাকে একই মানুষ থেকে সৃষ্টি করেছেন আর তিনটি অন্ধকারে লোকচক্ষুর আড়ালে গড়েছেন, তিনিই আপনার একমাত্র রব। কোনো কিছুই যেন আপনার ইবাদতকে তাঁর দিক থেকে ফিরিয়ে নিতে না পারে।"
+  },
+  "39:19": {
+    "reflectionEn": "Two questions, and neither waits for an answer. Can someone on whom the word of punishment has come due be guided? Can you save a man who is already in the Fire? They are put to the Messenger himself, and they lift from him a weight no caller was ever meant to carry: the outcome. Guidance belongs to Allah. Yet the verse will not let me stand at the side and watch others. Just before it are those who listen and follow the best of what they hear; just after it, those who fear their Lord. Between them stands a man who kept persisting. So I ask what I keep persisting in, and where it is carrying me.",
+    "reflectionBn": "দুটি প্রশ্ন, কোনোটিই উত্তরের অপেক্ষা করে না। শাস্তির ফয়সালা যার উপর অবধারিত হয়ে গেছে, সে কি পথ পাবে? যে আগুনে আছে, তুমি কি তাকে বাঁচাতে পারবে? প্রশ্ন দুটি করা হয়েছে স্বয়ং রাসূল ﷺ-কে, আর তা তাঁর কাঁধ থেকে এমন এক বোঝা নামিয়ে দেয়, যা কোনো আহ্বানকারীর বইবার কথাই নয়: ফলাফলের বোঝা। হিদায়াত আল্লাহর হাতে। তবু আয়াতটি আমাকে এক পাশে দাঁড়িয়ে শুধু অন্যদের দেখতে দেয় না। ঠিক আগে আছে তারা, যারা কথা শোনে আর তার উত্তমটি মেনে চলে। ঠিক পরে আছে তারা, যারা রবকে ভয় করে। মাঝখানে দাঁড়িয়ে আছে এমন এক মানুষ, যে ভুলের উপর অটল থেকেছে। তাই নিজেকে জিজ্ঞেস করি, আমি কিসের উপর অটল হয়ে আছি, আর তা আমাকে কোন দিকে নিয়ে যাচ্ছে?",
+    "pointsEn": [
+      "When someone I call to the good turns away, do I keep calling with gentleness, or do I start treating the result as mine to win or lose?",
+      "Is there an error I keep returning to, telling myself there is still time, while the returning itself is hardening into a habit?",
+      "Have I ever spoken of a living person as beyond hope, as if I could read what only Allah knows?",
+      "When I hear the Qur'an, do I listen in order to follow the best of it, or only to find what confirms me?",
+      "For whom do I worry most, and have I done my own part and then left their guidance with Allah?"
+    ],
+    "pointsBn": [
+      "যাকে ভালোর দিকে ডাকি সে মুখ ফিরিয়ে নিলে আমি কি নরম সুরে ডেকেই যাই, নাকি ফলাফলটাকে নিজের জেতা-হারার ব্যাপার বানিয়ে ফেলি?",
+      "এমন কোনো ভুল কি আছে, যেখানে আমি বারবার ফিরে যাই আর নিজেকে বোঝাই যে এখনো সময় আছে, অথচ এই ফিরে যাওয়াটাই ধীরে ধীরে অভ্যাস হয়ে যাচ্ছে?",
+      "আমি কি কখনো কোনো জীবিত মানুষকে আশার বাইরে বলে ফেলেছি, যেন কেবল আল্লাহ যা জানেন তা আমিও পড়ে ফেলতে পারি?",
+      "কুরআন শোনার সময় আমি কি শুনি তার উত্তমটি মেনে চলার জন্য, নাকি কেবল নিজের পক্ষের কথা খুঁজে পেতে?",
+      "কার জন্য আমার দুশ্চিন্তা সবচেয়ে বেশি? নিজের দায়িত্বটুকু পালন করে তাদের হিদায়াতের ভার কি আমি আল্লাহর হাতে ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Call others to the good with care and leave their guidance to Allah; never pronounce anyone alive lost, and fear persisting in your own errors.",
+    "lessonBn": "যত্ন নিয়ে মানুষকে ভালোর দিকে ডাকুন, তাদের হিদায়াত আল্লাহর হাতে ছেড়ে দিন। কোনো জীবিত মানুষকে ধ্বংসপ্রাপ্ত বলে রায় দেবেন না, আর নিজের ভুলে অটল থাকাকে ভয় করুন।"
   }
 };
 

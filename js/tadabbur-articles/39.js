@@ -1391,6 +1391,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Guided and the Rewarded",
+          "bn": "পথপ্রাপ্ত আর পুরস্কৃতদের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Afa-man haqqa 'alayhi kalimatu l-'adhab, a-fa-anta tunqidhu man fi n-nar: is one on whom the word of punishment has come due...? Can you, then, save one who is in the Fire? Ten Arabic words, carrying two questions. The verse comes straight after 39:17 and 39:18, which give good news to those who kept away from false gods and turned to Allah, who listen to what is said and follow the best of it, the ones Allah has guided. Then 39:20 opens with lakin, but: those who feared their Lord have chambers built above chambers.",
+            "bn": "আফামান হাক্কা আলাইহি কালিমাতুল আযাব, আফাআনতা তুনকিযু মান ফিন নার: শাস্তির বাণী যার উপর অবধারিত হয়ে গেছে, সে কি...? তবে কি তুমি এমন একজনকে বাঁচাতে পারবে, যে আগুনে আছে? আরবিতে মাত্র দশটি শব্দ, অথচ তাতে দুটি প্রশ্ন। আয়াতটি এসেছে ৩৯:১৭ ও ৩৯:১৮ আয়াতের ঠিক পরে। সেখানে সুসংবাদ দেওয়া হয়েছে তাদের, যারা তাগূত থেকে দূরে থেকেছে আর আল্লাহর দিকে ফিরেছে, যারা কথা মন দিয়ে শোনে আর তার উত্তমটি মেনে চলে। আল্লাহ তাদেরই পথ দেখিয়েছেন। এরপর ৩৯:২০ আয়াত শুরু হয় লাকিন দিয়ে, মানে কিন্তু: যারা রবকে ভয় করেছে, তাদের জন্য আছে প্রাসাদের উপর নির্মিত প্রাসাদ।"
+          },
+          {
+            "en": "The verse therefore stands between the guided and the rewarded, and turns to the man who belongs to neither. The question shape afa-man, is one who..., returns twice more in this passage, at 39:22 and 39:24, and in both the second half of the comparison is left unsaid, so translators supply it in brackets. Here too the first question has no stated answer; the English rendering adds '[to be guided]'. And 39:16 has just pictured layers of fire above people and below them, so the words 'one who is in the Fire' arrive straight after that image.",
+            "bn": "তাহলে আয়াতটির জায়গা পথপ্রাপ্ত আর পুরস্কৃতদের মাঝখানে, আর তার দৃষ্টি সেই মানুষটির দিকে, যে এ দুই দলের কোনোটিতেই নেই। আফামান, অর্থাৎ 'যে ব্যক্তি... সে কি', প্রশ্নের এই ছাঁচ এই অংশে আরও দুবার ফিরে আসে, ৩৯:২২ ও ৩৯:২৪ আয়াতে। দুই জায়গাতেই তুলনার দ্বিতীয় অর্ধেক উহ্য, তাই অনুবাদকেরা তা বন্ধনীতে জুড়ে দেন। এখানেও প্রথম প্রশ্নের উত্তর মুখে বলা হয়নি, ইংরেজি অনুবাদ বন্ধনীতে যোগ করেছে '[হিদায়াত পাবে]'। তার আগে ৩৯:১৬ আয়াত মানুষের উপরে আর নিচে আগুনের স্তরের ছবি এঁকেছে। তাই 'আগুনে আছে এমন একজন' কথাটি আসে ঠিক সেই ছবির পরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Sent Ahead",
+          "bn": "আগেভাগে চলে আসা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari first glosses haqqa as wajabat, became binding, and then shows the second question completing the first. Allah, he says, is telling His Prophet ﷺ: will you, Muhammad, save the one who is in the Fire, the one on whom the word of punishment has come due, and so you save him? Spelled out, the sentence needs fa-anta tunqidhuhu, so you save him; the words tunqidhu man fi n-nar, save one who is in the Fire, made that unnecessary. In his reading, the man of the first half and the one in the Fire are a single person.",
+            "bn": "তাবারী প্রথমে হাক্কা শব্দের অর্থ করেন ওয়াজাবাত, অর্থাৎ বাধ্যতামূলক হয়ে গেল। তারপর দেখান, প্রথম প্রশ্নের অসমাপ্ত কথাটা দ্বিতীয় প্রশ্নই পূরণ করে দিয়েছে। তাঁর ব্যাখ্যায় আল্লাহ তাঁর নবী ﷺ-কে বলছেন: হে মুহাম্মাদ, যে আগুনে আছে, যার উপর শাস্তির বাণী অবধারিত হয়ে গেছে, তুমি কি তাকে বাঁচাবে? পুরো বাক্য খুলে বললে লাগত ফাআনতা তুনকিযুহু, 'তবে তুমি তাকে বাঁচাবে'। কিন্তু তুনকিযু মান ফিন নার, 'আগুনে থাকা কাউকে বাঁচাবে', এটুকুতেই সে কাজ হয়ে গেছে। তাঁর পাঠে আয়াতের প্রথম অর্ধেকের মানুষ আর আগুনে থাকা মানুষ আসলে একজনই।"
+          },
+          {
+            "en": "He then reports a Kufan grammarian who explained it as a single question: the interrogative ran ahead of its place and was then brought back to where it belongs. The meaning, and Allah knows best, is: can you save one in the Fire on whom the word of punishment has come due? He found the same pattern, with a word that is not a question, in 23:35, where annakum is said twice: does he promise you that when you have died and become dust and bones, that you will be brought out? The sense, he said, is: does he promise you that you will be brought out when you die?",
+            "bn": "এরপর তিনি কূফার এক ব্যাকরণবিদের মত আনেন। তাঁর মতে এখানে প্রশ্ন একটিই। প্রশ্নবোধক শব্দটি নিজের জায়গার আগে চলে এসেছিল, পরে তাকে আবার আসল জায়গায় ফিরিয়ে আনা হয়েছে। অর্থ দাঁড়ায়, আর আল্লাহই ভালো জানেন: যার উপর শাস্তির বাণী অবধারিত হয়ে গেছে, আগুনে থাকা সেই একজনকে কি তুমি বাঁচাতে পারবে? এই ব্যাকরণবিদ একই ধরন দেখান এমন একটি শব্দে, যা প্রশ্নবোধক নয়। ২৩:৩৫ আয়াতে আন্নাকুম, 'যে তোমরা', দুবার এসেছে: সে কি তোমাদের প্রতিশ্রুতি দেয় যে তোমরা মরে মাটি আর হাড় হয়ে গেলে, যে তোমরা আবার বের হবে? তাঁর মতে অর্থ হলো: সে কি প্রতিশ্রুতি দেয় যে মরার পর তোমাদের বের করা হবে?"
+          },
+          {
+            "en": "His second example is 3:188, where 'do not think', la tahsabanna, comes at the start and returns as fa-la tahsabannahum: do not think that those who rejoice in what they have brought about and love to be praised for what they did not do, do not think them safe from the punishment. In both verses a word is said twice while the sentence means it once. Whichever of the two accounts is followed, both halves of 39:19 describe the same man, and the question put to the Prophet ﷺ is about him.",
+            "bn": "তাঁর দ্বিতীয় দৃষ্টান্ত ৩:১৮৮ আয়াত। সেখানে লা তাহসাবান্না, 'মনে কোরো না', শুরুতে একবার আসে, তারপর আবার আসে ফালা তাহসাবান্নাহুম রূপে: যারা নিজেদের কাজে উল্লসিত হয় আর যা করেনি তার জন্য প্রশংসা পেতে ভালোবাসে, তাদের মনে কোরো না, তাদের শাস্তি থেকে নিরাপদ মনে কোরো না। দুই আয়াতেই শব্দ দুবার বলা হয়েছে, অথচ বাক্যের অর্থে তা একবারই। দুই ব্যাখ্যার যেটিই ধরা হোক, ৩৯:১৯ আয়াতের দুই অর্ধেক একই মানুষের কথা বলে, আর নবী ﷺ-কে করা প্রশ্নটি তাকে নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repeated Because the Sentence Runs Long",
+          "bn": "দীর্ঘ বাক্যে প্রশ্নের পুনরাবৃত্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi accounts for the doubled question another way. The question is repeated in afa-anta, he says, for emphasis, because the speech is long, and Sibawayh said the same of 23:35. The meaning: is one on whom the word of punishment has come due, are you then to save him? The sentence, he adds, is a condition and its answer, and the question form was brought in to signal tawqif and taqrir: making the hearer stop at the matter and confirm it. Read that way, the question seeks the hearer's assent, not information.",
+            "bn": "কুরতুবী দ্বিগুণ প্রশ্নের ব্যাখ্যা দেন অন্যভাবে। তাঁর মতে আফাআনতা অংশে প্রশ্ন আবার আনা হয়েছে জোর দেওয়ার জন্য, কারণ বাক্যটি দীর্ঘ। ২৩:৩৫ আয়াত সম্পর্কে সীবাওয়াইহও একই কথা বলেছেন। অর্থ: যার উপর শাস্তির বাণী অবধারিত হয়ে গেছে, তবে কি তুমি তাকে বাঁচাবে? কুরতুবী আরও বলেন, বাক্যটি শর্ত আর তার জবাব। প্রশ্নের রূপ এখানে এসেছে তাওকীফ আর তাকরীর বোঝাতে: শ্রোতাকে বিষয়টির সামনে থামিয়ে দেওয়া, আর তাকে দিয়েই তা স্বীকার করিয়ে নেওয়া। এভাবে পড়লে প্রশ্নটি তথ্য চায় না, চায় শ্রোতার সম্মতি।"
+          },
+          {
+            "en": "He then quotes al-Farra': the meaning is, can you save one on whom the word of punishment has come due? And he adds that the meaning is the same. That paraphrase is close to the one at-Tabari reports from his unnamed Kufan grammarian. A last view al-Qurtubi gives under 'it is said': there is an ellipsis, and the sentence runs, is one on whom the word of punishment has come due going to escape it?, with what follows a fresh sentence. On that reading the verse holds two separate questions, the first ending on an unspoken 'will he escape it?'",
+            "bn": "এরপর তিনি ফাররার কথা আনেন: অর্থ হলো, যার উপর শাস্তির বাণী অবধারিত হয়ে গেছে, তুমি কি তাকে বাঁচাতে পারবে? আর কুরতুবী যোগ করেন, অর্থ একই। ফাররার এই ব্যাখ্যা তাবারীর উদ্ধৃত নামহীন কূফী ব্যাকরণবিদের ব্যাখ্যার কাছাকাছি। শেষে কুরতুবী 'বলা হয়' দিয়ে আরেকটি মত দেন: এখানে কিছু কথা উহ্য আছে। বাক্যটি আসলে এমন: যার উপর শাস্তির বাণী অবধারিত হয়ে গেছে, সে কি তা থেকে রেহাই পাবে? এর পরের অংশ নতুন বাক্য। এ পাঠে আয়াতে দুটি আলাদা প্রশ্ন, আর প্রথমটি শেষ হয় না-বলা 'সে কি রেহাই পাবে?' কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Haqqa Where Haqqat Might Stand",
+          "bn": "হাক্কাত নয়, হাক্কা কেন"
+        },
+        "p": [
+          {
+            "en": "Haqqa is glossed by at-Tabari, al-Muyassar and as-Sa'di with one verb, wajabat: the word became binding on him. Al-Qurtubi looks at the verb's form. Here it is haqqa, masculine, while elsewhere, he notes, the Qur'an says haqqat kalimatu l-'adhab with the feminine; that wording stands at 39:71, later in this surah. Both are allowed, he explains, when the verb comes first and something separates it from its subject, as 'alayhi, on him, does here. Besides, kalima is not truly feminine: it means speech, qawl, so the verse amounts to: is one on whom the saying of punishment has come due?",
+            "bn": "তাবারী, মুয়াসসার আর সা'দী তিনজনই হাক্কা শব্দের অর্থ করেন একই ক্রিয়া দিয়ে, ওয়াজাবাত: বাণীটি তার উপর বাধ্যতামূলক হয়ে গেল। কুরতুবী নজর দেন ক্রিয়ার রূপের দিকে। এখানে আছে হাক্কা, পুংলিঙ্গে। অথচ অন্য জায়গায়, তিনি বলেন, কুরআনে আছে হাক্কাত কালিমাতুল আযাব, স্ত্রীলিঙ্গে। সে শব্দগুলো আছে এই সূরারই ৩৯:৭১ আয়াতে। তাঁর ব্যাখ্যা: ক্রিয়া আগে এলে আর ক্রিয়া ও কর্তার মাঝে কিছু ব্যবধান থাকলে দুই রূপই চলে। এখানে মাঝখানে আছে আলাইহি, 'তার উপর'। তা ছাড়া কালিমা শব্দের স্ত্রীলিঙ্গ প্রকৃত নয়, এর মানে কথা, কাওল। তাই আয়াতের অর্থ দাঁড়ায়: শাস্তির কথা যার উপর অবধারিত হয়ে গেছে, সে কি...?"
+          },
+          {
+            "en": "Which word is meant? Al-Baghawi gives Ibn 'Abbas's answer first, taken up below, and then two views under 'it is said'. In one, the word of punishment is Allah's saying la-amla'anna jahannam, I will surely fill Hell. In the other, it is a different saying ascribed to Allah about the people of the Fire, which al-Baghawi records with no source and no grading; it is mentioned here and not quoted. The articles on 39:71 and 32:13 already discuss the word of punishment and that saying about filling Hell, so they are pointed to here rather than repeated.",
+            "bn": "কোন বাণীর কথা বলা হচ্ছে? বাগাভী প্রথমে ইবন আব্বাস (রাঃ)-এর জবাব দেন, যা নিচে আসছে। তারপর 'বলা হয়' দিয়ে দুটি মত আনেন। একটি মতে শাস্তির বাণী হলো আল্লাহর এই কথা: লাআমলাআন্না জাহান্নাম, আমি অবশ্যই জাহান্নাম পূর্ণ করব। অন্য মতে তা আল্লাহর দিকে সম্পর্কিত ভিন্ন একটি কথা, জাহান্নামবাসীদের নিয়ে। বাগাভী সেটি এনেছেন কোনো সূত্র বা মান উল্লেখ না করে, তাই এখানে কেবল তার উল্লেখ থাকল, উদ্ধৃতি নয়। শাস্তির বাণী আর জাহান্নাম পূর্ণ করার সেই কথা নিয়ে ৩৯:৭১ ও ৩২:১৩ আয়াতের প্রবন্ধে আগেই আলোচনা আছে। তাই এখানে সেদিকে শুধু ইঙ্গিত করা হলো, পুনরাবৃত্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Foreknowledge Beside His Persisting",
+          "bn": "পূর্বজ্ঞানের পাশে তার অটলতা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi's first answer is from Ibn 'Abbas: the one on whom the word has come due is the one of whom it went before in Allah's knowledge that he is of the people of the Fire. At-Tabari puts two things into one line: the word of punishment became binding on him in the prior knowledge of your Lord, O Muhammad, bi-kufrihi bihi, because of his disbelief in Him. His report from Qatada, through Bishr, Yazid and Sa'id, gives only that last part: bi-kufrihi, by his disbelief. Ibn Kathir says it differently again: one of whom Allah wrote that he is wretched.",
+            "bn": "বাগাভীর প্রথম জবাব ইবন আব্বাস (রাঃ) থেকে: যার উপর বাণী অবধারিত হয়েছে, সে সেই ব্যক্তি, যার সম্পর্কে আল্লাহর জ্ঞানে আগে থেকেই ছিল যে সে জাহান্নামবাসী। তাবারী দুটি কথা একটি বাক্যে রাখেন: হে মুহাম্মাদ, তোমার রবের পূর্বজ্ঞানে তার উপর শাস্তির বাণী বাধ্যতামূলক হয়ে গেছে, বিকুফরিহি বিহি, তাঁকে অস্বীকার করার কারণে। বিশর, ইয়াযীদ ও সাঈদের সূত্রে কাতাদা থেকে তিনি যা আনেন, তাতে আছে কেবল শেষ অংশটুকু: বিকুফরিহি, তার কুফরের কারণে। ইবন কাসীর কথাটা বলেন আরেকভাবে: যার সম্পর্কে আল্লাহ লিখে রেখেছেন যে সে হতভাগা।"
+          },
+          {
+            "en": "Al-Muyassar names the cause in the man himself: the word became binding on him by his persisting in his error and his obstinacy. As-Sa'di uses the same words and adds a third, his disbelief. So at-Tabari, Qatada, al-Muyassar and as-Sa'di all name the man's own conduct, while Ibn 'Abbas and Ibn Kathir speak only of what Allah knew and wrote. None of them plays one against the other, and this article does not settle how the two meet. The persisting that two of them name is something any reader can recognise, and fear, in himself.",
+            "bn": "মুয়াসসার কারণটা দেখান মানুষটির নিজের মধ্যেই: নিজের ভ্রান্তি আর হঠকারিতায় অটল থাকার কারণে বাণীটি তার উপর বাধ্যতামূলক হয়ে গেছে। সা'দী একই শব্দ ব্যবহার করেন, আর তৃতীয় একটি যোগ করেন: তার কুফর। অর্থাৎ তাবারী, কাতাদা, মুয়াসসার ও সা'দী সবাই মানুষটির নিজের আচরণের কথা বলেন, আর ইবন আব্বাস (রাঃ) ও ইবন কাসীর বলেন কেবল আল্লাহর জ্ঞান আর লিখে রাখার কথা। তাঁদের কেউ একটিকে অন্যটির বিপরীতে দাঁড় করান না, আর দুটি কীভাবে মেলে, এ প্রবন্ধ তার মীমাংসায় যায় না। তবে দুজন যে অটল থাকার কথা বলেছেন, যেকোনো পাঠক নিজের মধ্যে তা চিনে নিতে পারেন, আর তাকে ভয়ও করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saved Only by Being Guided",
+          "bn": "উদ্ধার মানে হিদায়াত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives what he takes the phrase to mean: can you, Muhammad, guide to faith one of whom it has already gone before in Allah's knowledge that he is of the people of the Fire, and so save him from the Fire by faith? You are not able to do that. In his reading, saving is guiding: the only rescue on offer is faith, and the Fire is where the man is headed. The verse calls him one who is in the Fire, yet the question is about guiding him while he still lives.",
+            "bn": "এরপর তাবারী বলেন, তাঁর মতে কথাটির অর্থ কী: হে মুহাম্মাদ, আল্লাহর জ্ঞানে যার সম্পর্কে আগে থেকেই আছে যে সে জাহান্নামবাসী, তাকে কি তুমি ঈমানের পথ দেখিয়ে ঈমানের মাধ্যমে আগুন থেকে বাঁচাতে পারবে? তুমি তা পারবে না। তাঁর পাঠে উদ্ধার মানেই হিদায়াত। বাঁচার একমাত্র পথ ঈমান, আর আগুন হলো সেই গন্তব্য, যেদিকে মানুষটি চলেছে। আয়াত তাকে বলছে আগুনে থাকা একজন, অথচ প্রশ্নটা তাকে জীবিত অবস্থায় পথ দেখানো নিয়েই।"
+          },
+          {
+            "en": "Ibn Kathir reads the same words with another emphasis. Can you save one of whom Allah wrote that he is wretched, he asks, from what he is in, of misguidance and ruin? Here what the man would be saved from is his present state. Ibn Kathir then gives the reason: none guides him after Allah, because whomever Allah sends astray has no guide, and whomever He guides has none to lead him astray. The two readings sit side by side: at-Tabari looks to where the road ends, Ibn Kathir to where the man now stands, and both leave the guiding with Allah.",
+            "bn": "ইবন কাসীর একই শব্দ পড়েন ভিন্ন দিকে জোর দিয়ে। তাঁর প্রশ্ন: আল্লাহ যার সম্পর্কে লিখে রেখেছেন যে সে হতভাগা, সে যে গোমরাহি আর ধ্বংসের মধ্যে আছে, তা থেকে কি তুমি তাকে বাঁচাতে পারবে? এখানে মানুষটিকে বাঁচানোর কথা তার বর্তমান অবস্থা থেকে। তারপর ইবন কাসীর কারণ বলেন: আল্লাহর পরে কেউ তাকে পথ দেখাতে পারে না, কারণ আল্লাহ যাকে পথহারা করেন তার কোনো পথপ্রদর্শক নেই, আর তিনি যাকে পথ দেখান তাকে পথহারা করার কেউ নেই। দুটি পাঠ পাশাপাশি থাকে। তাবারীর দৃষ্টি পথের শেষে, ইবন কাসীরের দৃষ্টি মানুষটি এখন যেখানে দাঁড়িয়ে সেখানে, আর দুজনেই হিদায়াতের ভার রাখেন আল্লাহর হাতে।"
+          },
+          {
+            "en": "Al-Muyassar turns to the Messenger directly: there is no stratagem for you, O Messenger, in guiding him. Can you save one who is in the Fire? You are not able to do that. That last clause is almost word for word at-Tabari's. As-Sa'di keeps 'no stratagem for you in guiding him' and ends more firmly: you cannot save one who is in the Fire, la mahala, without question. Hila is a means or a contrivance, and the word rules out any device by which the Messenger ﷺ could bring a man to faith on his own.",
+            "bn": "মুয়াসসার সরাসরি রাসূল ﷺ-কে সম্বোধন করেন: হে রাসূল, তার হিদায়াতের ব্যাপারে তোমার কোনো কৌশল নেই। আগুনে থাকা কাউকে কি তুমি বাঁচাতে পারবে? তুমি তা পারবে না। শেষ বাক্যটি প্রায় হুবহু তাবারীর কথা। সা'দীও বলেন, তার হিদায়াতে তোমার কোনো কৌশল নেই, তবে শেষ করেন আরও জোর দিয়ে: আগুনে থাকা একজনকে তুমি কিছুতেই বাঁচাতে পারবে না, লা মাহালা। হীলা মানে উপায় বা কৌশল। শব্দটি এমন সব উপায়ের সম্ভাবনা নাকচ করে দেয়, যা দিয়ে রাসূল ﷺ নিজের ক্ষমতায় কাউকে ঈমানে আনতে পারতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Eagerness It Answered",
+          "bn": "যে আকুলতার জবাবে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his comment with the occasion: the Prophet ﷺ was eager for the faith of a people for whom wretchedness had already gone before from Allah, and this verse came down. He gives no chain and names no collection, so it stands here as his report. Ibn 'Abbas, as both al-Qurtubi and al-Baghawi relay him, said the verse means Abu Lahab and his offspring; al-Qurtubi's version adds those of the Prophet's clan who held back from faith. Neither gives a chain for this either. No hadith on 39:19 appears in any of the commentaries fetched for it.",
+            "bn": "কুরতুবী তাঁর আলোচনা শুরু করেন নাযিলের প্রেক্ষাপট দিয়ে: নবী ﷺ এমন কিছু মানুষের ঈমানের জন্য আকুল ছিলেন, যাদের বেলায় আল্লাহর পক্ষ থেকে দুর্ভাগ্যের কথা আগেই স্থির হয়ে ছিল। তখন এ আয়াত নাযিল হয়। তিনি এর কোনো সনদ দেন না, কোনো হাদীসগ্রন্থের নামও নেন না, তাই এটি এখানে তাঁর বর্ণনা হিসেবেই থাকল। কুরতুবী ও বাগাভী দুজনেই ইবন আব্বাস (রাঃ) থেকে আনেন যে আয়াতের উদ্দেশ্য আবু লাহাব আর তার সন্তান। কুরতুবীর বর্ণনায় আরও আছে: নবী ﷺ-এর গোত্রের যারা ঈমান থেকে পিছিয়ে ছিল তারাও। এরও কোনো সনদ তাঁরা দেননি। এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিতে ৩৯:১৯ আয়াতের সঙ্গে যুক্ত কোনো হাদীস নেই।"
+          },
+          {
+            "en": "Read with that occasion, the question is not a rebuke. The eagerness it answers was eagerness for people's guidance, and the verse does not fault it. It tells the Prophet ﷺ where the outcome lies, so that his care for them need not become a burden of results he was never given. Al-Muyassar's words, there is no stratagem for you, O Messenger, read in that light as relief. Calling people remained his task; whether anyone came to believe was never placed on him. The verse lifts a weight from him without lessening his care.",
+            "bn": "এই প্রেক্ষাপটে পড়লে প্রশ্নটি তিরস্কার নয়। যে আকুলতার জবাবে এটি এসেছে, তা ছিল মানুষের হিদায়াতের জন্য আকুলতা, আর আয়াত তাতে কোনো দোষ ধরে না। আয়াত নবী ﷺ-কে জানিয়ে দেয় ফলাফল কার হাতে, যাতে মানুষের জন্য তাঁর মমতা এমন কোনো ফলাফলের বোঝা হয়ে না দাঁড়ায়, যা তাঁকে দেওয়াই হয়নি। মুয়াসসারের কথা, 'হে রাসূল, তোমার কোনো কৌশল নেই', এ আলোয় শোনায় সান্ত্বনার মতো। মানুষকে ডাকা তাঁর কাজ হিসেবেই থাকল, কে ঈমান আনবে তার দায় তাঁর উপর রাখা হয়নি। আয়াত তাঁর বোঝা হালকা করে, মমতা কমায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Verdict on the Living",
+          "bn": "জীবিত মানুষের পরিণতি ঘোষণা নয়"
+        },
+        "p": [
+          {
+            "en": "Two limits follow. The reports name Abu Lahab and his offspring; that naming is theirs, and it is not this article's verdict on any family, clan or people. And since the commentators place the matter in the prior knowledge of Allah, no reader has access to it, so no reader may say of anyone alive that the word of punishment has come due on him. The verse describes what it describes, those the reports name and whoever fits its words in Allah's knowledge, and it licenses nothing against any living person or community.",
+            "bn": "এখান থেকে দুটি সীমা বেরিয়ে আসে। বর্ণনাগুলো আবু লাহাব ও তার সন্তানের নাম নেয়। নামটা বর্ণনাগুলোর, কোনো পরিবার, গোত্র বা জনগোষ্ঠী সম্পর্কে এ প্রবন্ধের রায় নয়। আর তাফসীরকারেরা বিষয়টিকে রেখেছেন আল্লাহর পূর্বজ্ঞানে, যেখানে কোনো পাঠকের প্রবেশ নেই। তাই কোনো জীবিত মানুষ সম্পর্কে কোনো পাঠক বলতে পারেন না যে তার উপর শাস্তির বাণী অবধারিত হয়ে গেছে। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে: বর্ণনায় যাদের নাম এসেছে তাদের, আর আল্লাহর জ্ঞানে যারা এর কথার সঙ্গে মেলে তাদের। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না।"
+          },
+          {
+            "en": "What the verse gives a reader comes from where it stands. Just before it are those who listen and follow the best of what they hear; just after it, those who fear their Lord. Between them is a man on whom the word came due, in two of the glosses through persisting in error. A reader cannot see anyone else's end, but can notice what he himself keeps persisting in. And whoever calls others to the good can take the consolation given to the Prophet ﷺ: calling is his part, and guiding belongs to Allah.",
+            "bn": "পাঠকের জন্য আয়াতের শিক্ষা আসে তার অবস্থান থেকে। ঠিক আগে আছে তারা, যারা কথা শোনে আর তার উত্তমটি মেনে চলে। ঠিক পরে আছে তারা, যারা রবকে ভয় করে। মাঝখানে এমন এক মানুষ, যার উপর বাণী অবধারিত হয়েছে, আর দুটি ব্যাখ্যায় তা হয়েছে ভ্রান্তিতে অটল থাকার কারণে। অন্য কারও পরিণতি আপনি দেখতে পান না, কিন্তু নিজে কিসের উপর অটল হয়ে আছেন, তা খেয়াল করতে পারেন। আর যিনি মানুষকে ভালোর দিকে ডাকেন, তিনি নবী ﷺ-কে দেওয়া সান্ত্বনাটুকু নিজের করে নিতে পারেন: ডাকা তাঁর কাজ, হিদায়াত আল্লাহর হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "39:21": {
     "sections": [
       {
