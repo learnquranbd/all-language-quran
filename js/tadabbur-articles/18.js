@@ -2079,6 +2079,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Through the Gate, Already Wronged",
+          "bn": "ঢোকার মুহূর্তেই জুলুম"
+        },
+        "p": [
+          {
+            "en": "Wa dakhala jannatahu wa huwa zalimun li-nafsihi: and he entered his garden while wronging himself. The verse follows straight on from the boast of 18:34, where the owner told his companion that he had more wealth and mightier men. Who the two men were, and why the parable was struck, is taken up at 18:32. Here the scene moves from talk to a walk. At-Tabari names the subject plainly, this man to whom We gave two gardens of grapevines, and glosses the garden as his bustan, his orchard.",
+            "bn": "ওয়া দাখালা জান্নাতাহু ওয়া হুয়া যালিমুল লিনাফসিহী: আর সে নিজের উপর জুলুম করা অবস্থায় তার বাগানে ঢুকল। আয়াতটি এসেছে ১৮:৩৪-এর বড়াইয়ের ঠিক পরে। সেখানে মালিক তার সঙ্গীকে বলেছিল, ধনে সে বেশি, লোকবলেও বেশি শক্তিশালী। দুজন কারা ছিল, আর দৃষ্টান্তটি কেন দেওয়া হল, সে আলোচনা ১৮:৩২-এ। এখানে দৃশ্য কথা থেকে হাঁটায় গিয়ে পৌঁছায়। তাবারী কর্তাকে সোজাসুজি চিনিয়ে দেন: যাকে আমি আঙুরের দুটি বাগান দিয়েছিলাম, এই সেই লোক। আর বাগান শব্দের অর্থ দেন বুস্তান, অর্থাৎ ফলের বাগান।"
+          },
+          {
+            "en": "The Muyassar says the same with another word, hadiqa, a walled garden. One detail deserves notice. In 18:32 and 18:33 there are two gardens, jannatayn, and here the noun is singular: jannatahu, his garden. None of the commentaries fetched for this verse remarks on the change, so this article offers no reason for it. The owner went into what was his, and what he said there is the real subject.",
+            "bn": "মুয়াসসার একই কথা বলে অন্য শব্দে: হাদীকা, ঘেরা বাগান। একটা খুঁটিনাটি চোখে পড়ার মতো। ১৮:৩২ ও ১৮:৩৩ আয়াতে বাগান দুটি, জান্নাতাইন। আর এখানে শব্দটি একবচন: জান্নাতাহু, তার বাগান। এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এই বদল নিয়ে কিছু বলে না। তাই এ লেখাও এর কোনো কারণ দাঁড় করাবে না। মালিক নিজের সম্পত্তির ভেতরে ঢুকেছিল, আর সেখানে সে কী বলল, আয়াতের আসল বিষয় সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Led Round by the Hand",
+          "bn": "হাত ধরে ঘুরিয়ে দেখানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his comment on dakhala jannatahu with a report he introduces as qila, it is said: the owner took his believing brother by the hand, walking him round inside it and showing it to him. Al-Baghawi gives the same picture as his own gloss: the disbeliever took his Muslim brother by the hand, went round the garden with him and showed him its fruits. Neither names a source, and al-Qurtubi's qila marks it as a report rather than something the verse itself states.",
+            "bn": "দাখালা জান্নাতাহু-র আলোচনা কুরতুবী শুরু করেন একটি বর্ণনা দিয়ে, আর সেটির আগে বসান 'কীলা', অর্থাৎ বলা হয়। বর্ণনাটি এই: মালিক তার মুমিন ভাইয়ের হাত ধরে বাগানের ভেতরে ঘুরিয়ে ঘুরিয়ে তাকে সব দেখাচ্ছিল। বাগাভী একই ছবি দেন নিজের ব্যাখ্যা হিসেবে। কাফির লোকটি তার মুসলিম ভাইয়ের হাত ধরে বাগানে ঘুরল আর তাকে ফলগুলো দেখাল। খুঁটিনাটিটা কোথা থেকে এল, দুজনের কেউই তা বলেননি। আর কুরতুবীর 'কীলা' শব্দটি জানিয়ে দেয়, এটা একটা বর্ণনা, আয়াত নিজে এ কথা বলেনি।"
+          },
+          {
+            "en": "If the detail holds, the walk was itself part of the boast: he had just claimed more wealth, and now he showed it row by row. The verse records one line from that walk, and it concerns time, not fruit. His companion's answer begins at 18:37 and is treated there, but one phrase of it reaches straight back to this moment. In 18:39 he asks why, when you entered your garden, dakhalta jannataka, you did not say ma sha' Allah. The Qur'an sets two possible sentences at one gate. This verse lets us hear the one he chose.",
+            "bn": "বর্ণনাটি ঠিক হলে হাঁটাটাই ছিল বড়াইয়ের অংশ। একটু আগে সে দাবি করেছে তার ধন বেশি, এখন সারি ধরে ধরে তা দেখিয়ে দিচ্ছে। সেই ঘোরাঘুরি থেকে আয়াত মাত্র একটি বাক্য তুলে রেখেছে, আর সেটা ফল নিয়ে নয়, সময় নিয়ে। সঙ্গীর জবাব শুরু হয় ১৮:৩৭-এ, আলোচনাও সেখানে। তবে সেই জবাবের একটি কথা সোজা এই মুহূর্তে ফিরে আসে। ১৮:৩৯-এ সঙ্গী জিজ্ঞেস করে: দাখালতা জান্নাতাকা, যখন তুমি তোমার বাগানে ঢুকলে, তখন কেন মা শা আল্লাহ বললে না? একই দরজায় দাঁড়িয়ে দুটি বাক্য বলা যেত। কোনটা সে বেছে নিল, এ আয়াত আমাদের তা শোনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Injury Turned Inward",
+          "bn": "আঘাতটা নিজের দিকেই"
+        },
+        "p": [
+          {
+            "en": "What was his wrong? The commentators largely agree. At-Tabari: his wronging himself was his disbelief in the resurrection, his doubt that the Hour would come, and his forgetting the return to Allah, and by that he made Allah's displeasure and painful punishment due upon himself. The Muyassar names the same two things, disbelief in the resurrection and doubt about the Hour. Al-Baghawi says only: by his kufr. Ibn Kathir widens the list: his disbelief, his rebellion, his arrogance, his high-handedness and his denial of the Return.",
+            "bn": "তার জুলুমটা কী ছিল? তাফসীরকারেরা প্রায় এক সুরে উত্তর দেন। তাবারীর ভাষায়, নিজের উপর তার জুলুম হল পুনরুত্থানে অবিশ্বাস, কিয়ামত আসবে কি না তা নিয়ে সন্দেহ, আর আল্লাহর কাছে ফিরে যাওয়ার কথা ভুলে থাকা। এর দ্বারা সে নিজের উপর আল্লাহর অসন্তুষ্টি ও যন্ত্রণাদায়ক শাস্তি অবধারিত করে নিল। মুয়াসসারও একই দুটি কথা বলে: পুনরুত্থানে অবিশ্বাস আর কিয়ামত নিয়ে সন্দেহ। বাগাভী শুধু বলেন, তার কুফরের কারণে। ইবন কাসীর তালিকাটা বড় করেন: তার কুফর, অবাধ্যতা, অহংকার, দাপট আর আখিরাতে ফেরাকে অস্বীকার।"
+          },
+          {
+            "en": "Al-Qurtubi also says the wrong was his kufr, and then gives a sentence that explains the phrase li-nafsihi, to himself: whoever brings himself into the Fire by his kufr is wronging himself. The man thought he had won the conversation. The verse calls him the loser before he says a word, and names the one who carries the loss. On this reading his thought did not harm the garden, and it did not harm his companion. The one it injured was the man himself.",
+            "bn": "কুরতুবীও বলেন, জুলুমটা ছিল তার কুফর। তারপর এমন একটি বাক্য যোগ করেন, যাতে লিনাফসিহী, নিজের উপর, কথাটার মানে খুলে যায়: যে নিজের কুফরের দ্বারা নিজেকে আগুনে ঢোকায়, সে নিজের উপরই জুলুম করে। লোকটা ভেবেছিল তর্কে সে জিতে গেছে। অথচ মুখ খোলার আগেই আয়াত তাকে হেরে যাওয়া মানুষ বলে চিনিয়ে দেয়, আর ক্ষতিটা কার ঘাড়ে পড়ছে তাও বলে দেয়। এই পাঠ অনুযায়ী তার ধারণায় বাগানের কোনো ক্ষতি হয়নি, সঙ্গীরও না। ক্ষতি হয়েছে কেবল তার নিজের।"
+          },
+          {
+            "en": "These readings do not compete. At-Tabari and the Muyassar fix on what he believed about the Hour, al-Baghawi on unbelief as a whole, Ibn Kathir on the temper that went with it. All of them place the wrong in the man's heart and on his tongue, not in the orchard. Nothing here faults the vines or the river. The gardens were given by Allah, as 18:32 says in its own words: We made for one of them two gardens.",
+            "bn": "এই ব্যাখ্যাগুলোর মধ্যে কোনো বিরোধ নেই। তাবারী আর মুয়াসসারের নজর কিয়ামত নিয়ে তার বিশ্বাসের দিকে। বাগাভীর নজর সামগ্রিক কুফরের দিকে, আর ইবন কাসীরের নজর সেই কুফরের সঙ্গে আসা মেজাজের দিকে। সবাই দোষটা খুঁজে পান লোকটার অন্তরে আর জবানে, বাগানে নয়। আঙুরলতা বা নহরের কোনো দোষ এখানে ধরা হয়নি। বাগান দুটি আল্লাহরই দেওয়া। ১৮:৩২ নিজেই বলে: তাদের একজনকে আমি দিয়েছিলাম দুটি বাগান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A State, Not a Sequel",
+          "bn": "পরের ঘটনা নয়, তখনকার অবস্থা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a point of grammar: wa huwa zalimun li-nafsihi is a clause standing in the position of a hal, a circumstantial clause. It describes the man's condition at the moment he entered, not something he became afterwards. The verse does not say he went in and then wronged himself; he went in already in that state, and the sentence he spoke inside came out of it.",
+            "bn": "কুরতুবী একটা ব্যাকরণগত কথা যোগ করেন। ওয়া হুয়া যালিমুল লিনাফসিহী বাক্যাংশটি হাল-এর জায়গায় বসেছে, অর্থাৎ অবস্থা বোঝানো বাক্য। ঢোকার মুহূর্তে লোকটা কেমন ছিল, তা এতে বলা হচ্ছে। পরে সে কী হয়ে গেল, তা নয়। আয়াত বলছে না যে সে ঢুকল, তারপর নিজের উপর জুলুম করল। সে ঢুকেছিলই ওই অবস্থায়, আর ভেতরে গিয়ে যে কথা বলল, তা সেই অবস্থা থেকেই বেরিয়ে এসেছে।"
+          },
+          {
+            "en": "As-Sa'di builds a larger argument on the same placement. Reading 18:34 to 18:36 together, he says the man's later claim, that he would find something better with his Lord, can only be one of two things. Either he knew the reality of the matter and spoke in mockery and ridicule, which would add kufr to his kufr. Or this truly was what he thought, and then he was among the most ignorant of people and the poorest in understanding.",
+            "bn": "একই জায়গা থেকে সা'দী আরও বড় একটা যুক্তি দাঁড় করান। ১৮:৩৪ থেকে ১৮:৩৬ পর্যন্ত একসঙ্গে পড়ে তিনি বলেন, রবের কাছে গেলে এর চেয়ে ভালো কিছু পাবে, লোকটার এই পরের দাবির দুটি ছাড়া আর কোনো অর্থ হতে পারে না। হয় সে আসল ব্যাপারটা জানত, আর ঠাট্টা-বিদ্রূপ করে কথাটা বলেছে। তাহলে তার কুফরের উপর আরও কুফর যোগ হল। নয়তো সত্যিই সে এমনটা ভাবত। তাহলে সে মানুষের মধ্যে সবচেয়ে অজ্ঞদের একজন, বুদ্ধিতে সবচেয়ে দেউলিয়া।"
+          },
+          {
+            "en": "Which was it? As-Sa'di says the apparent sense, al-zahir, is that he knew and spoke in mockery. His evidence is this verse: that his description as a wrongdoer is fixed at the moment of entering, the moment from which those words came, shows his defiance and stubbornness. That is as-Sa'di's inference from the wording. The others fetched here describe a man deceived and doubting, and do not take up the question. Both pictures stand in the commentaries, and the verse is not made to choose between them here.",
+            "bn": "তাহলে কোনটা? সা'দী বলেন, বাহ্যিক অর্থ, আয-যাহির, হল সে জানত, আর বিদ্রূপ করেই বলেছে। প্রমাণ হিসেবে তিনি এই আয়াতটাই আনেন। ঢোকার মুহূর্তেই তাকে জালিম বলা হয়েছে, আর সেই মুহূর্ত থেকেই কথাগুলো বেরিয়েছে। এতে তার ঔদ্ধত্য আর জেদ ধরা পড়ে। এটা আয়াতের শব্দ থেকে সা'দীর নিজের সিদ্ধান্ত। এখানে আনা বাকি তাফসীরগুলো লোকটাকে দেখায় প্রতারিত আর সন্দেহগ্রস্ত হিসেবে, প্রশ্নটা তারা তোলেনইনি। দুটো ছবিই তাফসীরে আছে, আর এ লেখা কোনো একটাকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Kind of Ending Refused",
+          "bn": "সব রকম শেষকে অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Ma azunnu an tabida hadhihi abadan: I do not think this will ever perish. Al-Baghawi glosses tabida with a single word, tahlika, be destroyed. As-Sa'di gives two: be cut off and dwindle away. At-Tabari draws the sentence out: I do not think this garden will ever perish, nor pass away, nor fall into ruin. Ibn Kathir has the man thinking that it would not pass away, would not run empty, would not be destroyed and would not go to waste.",
+            "bn": "মা আযুন্নু আন তাবীদা হাযিহী আবাদা: আমার মনে হয় না এটা কখনো ধ্বংস হবে। তাবীদা শব্দের অর্থ বাগাভী দেন এক শব্দে, তাহলিকা, ধ্বংস হবে। সা'দী দেন দুই শব্দে: ছিন্ন হবে, মিলিয়ে যাবে। তাবারী বাক্যটাকে খুলে বলেন: আমার মনে হয় না এ বাগান কখনো ধ্বংস হবে, ফুরিয়ে যাবে বা উজাড় হবে। ইবন কাসীরের বর্ণনায় লোকটা ভেবেছিল, এ বাগান শেষ হবে না, খালি হবে না, ধ্বংস হবে না, নষ্টও হবে না।"
+          },
+          {
+            "en": "The verbs widen the claim. The man spoke as though no kind of ending could reach the garden at all: not decay, not emptiness, not ruin. The Muyassar renders his words with ma a'taqidu, I do not believe, and gives abadan as mada l-hayat, for as long as life lasts. On that wording the boast covers the span of his own life. The other glosses leave abadan, ever, without any limit.",
+            "bn": "ক্রিয়াগুলো দাবিটাকে আরও চওড়া করে দেয়। লোকটা এমনভাবে কথা বলেছিল, যেন কোনো রকম শেষই বাগানটাকে ছুঁতে পারবে না: না পচন, না শূন্যতা, না উজাড় হওয়া। মুয়াসসার তার কথাকে প্রকাশ করে মা আ'তাকিদু দিয়ে, আমি বিশ্বাস করি না। আর আবাদা-র অর্থ দেয় মাদাল হায়াত, যতদিন জীবন আছে। এই শব্দ ধরলে বড়াইটা তার নিজের জীবদ্দশা জুড়ে। বাকি ব্যাখ্যাগুলো আবাদা, কখনো, শব্দটিকে কোনো সীমা ছাড়াই রেখে দেয়।"
+          },
+          {
+            "en": "At-Tabari adds how the sentence was said. The man spoke, he writes, doubting the return to Allah, and the wish that follows in 18:36 he calls a wish made in doubt, from a man not certain that he would be returned. A whole future was closed off by a man who, in at-Tabari's reading, was not sure of it either way.",
+            "bn": "বাক্যটা কোন মনে বলা হয়েছিল, তাবারী সেটাও জানান। তিনি লেখেন, লোকটা কথাটা বলেছিল আল্লাহর কাছে ফেরা নিয়ে সন্দেহ নিয়ে। ১৮:৩৬-এ তার পরের আশাটাকে তিনি বলেন সন্দেহ থেকে করা আশা, এমন মানুষের আশা যে নিশ্চিত নয় তাকে ফিরিয়ে নেওয়া হবে কি না। তাবারীর পাঠে, যে মানুষ নিজেই কোনো দিকে নিশ্চিত ছিল না, সে-ই গোটা ভবিষ্যৎকে এক কথায় বন্ধ করে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Orchard to the Hour",
+          "bn": "বাগান থেকে কিয়ামতের প্রশ্নে"
+        },
+        "p": [
+          {
+            "en": "What did the sentence really deny? On its surface it concerns one garden, but the commentators hear more. At-Tabari, in the same breath, adds the man's next thought: nor do I think the Hour, in which Allah promised His creation the gathering, will come. Al-Baghawi ends his gloss with: and he denied the resurrection. The Muyassar runs the two verses together in one paraphrase. Al-Qurtubi puts it most sharply: ankara fana' ad-dar, he denied that the abode would pass away.",
+            "bn": "বাক্যটা আসলে কী অস্বীকার করছিল? বাইরে থেকে দেখলে কথা একটা বাগান নিয়ে। কিন্তু তাফসীরকারেরা এর ভেতরে আরও কিছু শোনেন। তাবারী এক নিঃশ্বাসে লোকটার পরের ভাবনাটাও জুড়ে দেন: আমার মনে হয় না সেই কিয়ামত আসবে, যেদিন সবাইকে একত্র করার ওয়াদা আল্লাহ তাঁর সৃষ্টিকে দিয়েছেন। বাগাভী তাঁর ব্যাখ্যা শেষ করেন এভাবে: আর সে পুনরুত্থান অস্বীকার করল। মুয়াসসার দুই আয়াতকে এক ব্যাখ্যায় জুড়ে দেয়। কুরতুবী বলেন সবচেয়ে ধারালো ভাষায়: আনকারা ফানাআদ দার, সে অস্বীকার করল যে এই আবাস একদিন বিলীন হবে।"
+          },
+          {
+            "en": "As-Sa'di describes the same slide as a settling of the heart: he grew at ease with this world, content with it, and denied the resurrection. A garden that can never end needs no Hereafter to follow it. That is why the next verse, 18:36, moves at once from this will never perish to I do not think the Hour will come. That verse has its own place; his second sentence grows out of his first.",
+            "bn": "সা'দী একই পিছলে পড়াকে দেখান অন্তরের থিতিয়ে যাওয়া হিসেবে। সে দুনিয়াতে নিশ্চিন্ত হয়ে বসল, দুনিয়া নিয়েই সন্তুষ্ট হল, আর পুনরুত্থান অস্বীকার করল। যে বাগান কখনো শেষ হবে না, তার পরে আখিরাতের দরকার পড়ে না। এ কারণেই পরের আয়াত ১৮:৩৬ এক লাফে চলে যায় 'এটা কখনো ধ্বংস হবে না' থেকে 'আমার মনে হয় না কিয়ামত আসবে'-তে। সে আয়াতের আলোচনা তার নিজের জায়গায়। তার দ্বিতীয় কথাটা প্রথম কথা থেকেই জন্ম নিয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English on 18:32 to 18:36, sets the man beside two other speakers in the Qur'an. One says in 41:50 that if he is returned to his Lord, the best awaits him there. The other, in 19:77, disbelieved in Allah's signs and said he would surely be given wealth and children. The cause of revelation he then mentions belongs to 19:77, not to this verse.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ১৮:৩২ থেকে ১৮:৩৬-এর আলোচনায় এই লোকটাকে কুরআনের আরও দুজন বক্তার পাশে রাখা হয়েছে। একজন ৪১:৫০-এ বলে, রবের কাছে ফিরিয়ে নেওয়া হলে সেখানে তার জন্য সবচেয়ে ভালোটাই থাকবে। অন্যজন ১৯:৭৭-এ আল্লাহর আয়াতকে অস্বীকার করে বলেছিল, তাকে অবশ্যই ধন আর সন্তান দেওয়া হবে। এরপর তিনি যে শানে নুযূলের কথা বলেন, তা ১৯:৭৭-এর, এ আয়াতের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deceived by What Was Real",
+          "bn": "সত্যিকারের সৌন্দর্যেই ধোঁকা"
+        },
+        "p": [
+          {
+            "en": "Why would a man think such a thing? Ibn Kathir calls it ightirar, being taken in. When he saw the crops, the fruit and the trees, and the rivers running along its sides and corners, he thought it would never end. Then Ibn Kathir names the causes: the smallness of his intelligence, the weakness of his certainty in Allah, his infatuation with the life of this world and its adornment, and his disbelief in the Hereafter.",
+            "bn": "মানুষ এমন কথা ভাবে কেন? ইবন কাসীর এর নাম দেন ইগতিরার, অর্থাৎ ধোঁকায় পড়া। ফসল, ফল আর গাছপালা দেখে, বাগানের কিনারে কিনারে বয়ে চলা নহর দেখে লোকটা ভেবেছিল এর কোনো শেষ নেই। তারপর ইবন কাসীর কারণগুলো গুনে দেন: তার বুদ্ধির স্বল্পতা, আল্লাহর প্রতি তার ইয়াকীনের দুর্বলতা, দুনিয়ার জীবন আর তার সাজসজ্জায় মুগ্ধ হয়ে থাকা, আর আখিরাতকে অস্বীকার।"
+          },
+          {
+            "en": "Al-Baghawi relays the explanation of ahl al-ma'ani, the scholars of meaning: its beauty delighted him and its bloom deceived him, so he imagined it would never pass away. The Muyassar is shorter still: its fruits pleased him. At-Tabari places the sentence at the moment he set eyes on his garden and saw the trees, fruits, crops and flowing rivers within it. Each of them ties the words to something seen.",
+            "bn": "বাগাভী আহলুল মাআনী, অর্থাৎ অর্থবিশারদ আলেমদের ব্যাখ্যা তুলে দেন। বাগানের সৌন্দর্য তাকে মুগ্ধ করেছিল, তার চাকচিক্য তাকে ধোঁকা দিয়েছিল, তাই সে কল্পনা করে নিয়েছিল এ কখনো ফুরাবে না। মুয়াসসার আরও সংক্ষেপে বলে: বাগানের ফল তার ভালো লেগেছিল। তাবারী বাক্যটাকে বসান সেই মুহূর্তে, যখন সে নিজের বাগান চোখে দেখল, ভেতরের গাছ, ফল, ফসল আর বয়ে চলা নহর দেখল। প্রত্যেকেই কথাটাকে বাঁধেন একটা দৃশ্যের সঙ্গে।"
+          },
+          {
+            "en": "What deceived him was real. The fruit was no mirage, and the river did run. The commentators do not blame the beauty. Ibn Kathir finds the failure in the eye that looked at it: weak certainty and a heart infatuated with the world. The same sight that could have drawn ma sha' Allah from him drew a claim of permanence instead. As these glosses read it, the difference lay in the man looking, not in what he saw.",
+            "bn": "যা তাকে ধোঁকা দিয়েছিল, তা সত্যিই ছিল। ফলগুলো মরীচিকা ছিল না, নহরও সত্যি বইছিল। তাফসীরকারেরা সৌন্দর্যকে দোষ দেন না। ইবন কাসীর ত্রুটি খুঁজে পান সেই চোখে, যা তাকিয়ে ছিল: দুর্বল ইয়াকীন আর দুনিয়ার মোহে মুগ্ধ মন। যে দৃশ্য তার মুখ থেকে মা শা আল্লাহ বের করে আনতে পারত, তা-ই বের করে আনল চিরস্থায়িত্বের দাবি। এই ব্যাখ্যাগুলোর আলোকে পার্থক্যটা ছিল দর্শকের মধ্যে, দৃশ্যের মধ্যে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plenty Is Not Approval",
+          "bn": "প্রাচুর্য সন্তুষ্টির সনদ নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, on 18:34 to 18:39, gives Maulana Ashraf Ali Thanavi's summary: the rich man held that if Allah were not pleased with him, he would not have so much. Worldly goods, Thanavi answers, reach disbelievers and sinners, even snakes, scorpions and beasts. Neither one man's wealth proves approval nor another's want proves disapproval; that turns on faith and deeds alone. As-Sa'di, on 18:34 to 18:36, adds that there is no necessary link between what is given here and what is given hereafter.",
+            "bn": "মাআরিফুল কুরআন ১৮:৩৪ থেকে ১৮:৩৯-এর আলোচনায় মাওলানা আশরাফ আলী থানভীর সারকথা তুলে ধরে। ধনী লোকটার যুক্তি ছিল, আল্লাহ খুশি না থাকলে তাকে এত কিছু দিতেন না। থানভীর জবাব: দুনিয়ার সম্পদ কাফির আর গুনাহগারও পায়, এমনকি সাপ, বিছা আর বন্য প্রাণীও পায়। তাই একজনের ধন আল্লাহর সন্তুষ্টির প্রমাণ নয়, আরেকজনের অভাবও অসন্তুষ্টির প্রমাণ নয়। সেটা নির্ভর করে কেবল ঈমান আর আমলের উপর। সা'দী ১৮:৩৪ থেকে ১৮:৩৬-এর আলোচনায় যোগ করেন, দুনিয়াতে যা দেওয়া হয় আর আখিরাতে যা দেওয়া হবে, এ দুইয়ের মধ্যে কোনো অনিবার্য সম্পর্ক নেই।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. This needs saying plainly too. The proud owner is a figure in a parable that Allah struck, and the verse describes what the text describes: one man's state as he entered one garden. It licenses nothing against any living person, family or community, and it does not make the wealthy as a class its target. What it warns against is a thought, and that thought can live in any heart.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। আরেকটা কথাও সোজাসুজি বলা দরকার। অহংকারী মালিক আল্লাহর দেওয়া এক দৃষ্টান্তের চরিত্র। আয়াত কেবল তা-ই বলে যা আয়াতে আছে: একটা বাগানে ঢোকার সময় একজন মানুষের অবস্থা। জীবিত কোনো মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। ধনীদেরকে একটা শ্রেণি হিসেবে নিশানা বানায় না। আয়াত সাবধান করছে একটা ভাবনা থেকে, আর সে ভাবনা যে কারও অন্তরে বাসা বাঁধতে পারে।"
+          },
+          {
+            "en": "So the verse turns back on its reader. Few people ever say this will never perish. They simply plan as though it were true, of their health, their work, their home and their years. The man in the garden said aloud what others only assume. Before the next blessing is admired, the verse leaves a quieter question than his: not whether it will last for ever, but who gave it, and to whom we are returning.",
+            "bn": "তাই আয়াতটা ঘুরে পাঠকের দিকেই তাকায়। 'এটা কখনো ধ্বংস হবে না', এমন কথা খুব কম মানুষই মুখে বলে। তবে অনেকেই এমনভাবে পরিকল্পনা করে যেন কথাটা সত্যি: নিজের স্বাস্থ্য, কাজ, ঘর আর জীবনের বছরগুলো নিয়ে। বাগানের লোকটা জোরে বলে ফেলেছিল, যা অন্যরা কেবল মনে মনে ধরে নেয়। পরের নিয়ামতটা দেখে মুগ্ধ হওয়ার আগে আয়াত তার প্রশ্নের চেয়ে শান্ত একটা প্রশ্ন রেখে যায়। এটা চিরকাল থাকবে কি না, সে প্রশ্ন নয়। প্রশ্ন হল, কে এটা দিয়েছেন, আর আমরা কার কাছে ফিরে যাচ্ছি।"
+          }
+        ]
+      }
+    ]
+  },
   "18:37": {
     "sections": [
       {

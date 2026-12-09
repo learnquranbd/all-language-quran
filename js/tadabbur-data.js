@@ -47453,6 +47453,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh every sentence you say about Allah: the first warning this surah addresses by name is aimed at a claim made about Him, not at a deed.",
     "lessonBn": "আল্লাহ সম্পর্কে বলা প্রতিটি বাক্য ওজন করে বলুন। এ সূরার প্রথম যে সতর্কবাণী নির্দিষ্ট করে কাউকে ধরে, তা কোনো কাজের বিরুদ্ধে নয়, তাঁর সম্পর্কে করা একটি দাবির বিরুদ্ধে।"
+  },
+  "18:35": {
+    "reflectionEn": "He walks into his garden and looks around: vines heavy with fruit, palms along the edges, water running between the rows. Then he says it: I do not think this will ever perish. Before he speaks, the verse has already named his state. He went in wronging himself. Nothing in the garden was false. The fruit was real, and so was the river. The wrong lay in what he concluded from them. A good season became, in his mind, a season without end, and a garden without end left no room for a day of return. I would never say his sentence aloud. But do I live by it? What have I quietly decided will always be there?",
+    "reflectionBn": "সে বাগানে ঢোকে, চারদিকে তাকায়। লতায় ঝুলছে ভারী আঙুর, কিনারে সারি সারি খেজুরগাছ, গাছের সারির ফাঁকে বইছে পানি। তারপর মুখ ফুটে বলে ফেলে: আমার মনে হয় না এ কোনোদিন ধ্বংস হবে। সে কথা বলার আগেই আয়াত তার অবস্থা জানিয়ে দিয়েছে। সে ঢুকেছিল নিজের উপর জুলুম করা অবস্থায়। বাগানে মিথ্যা কিছু ছিল না। ফল ছিল সত্যিকারের, নহরও। ভুলটা ছিল এসব দেখে সে যে সিদ্ধান্তে পৌঁছাল, সেখানে। একটা ভালো মৌসুম তার মনে হয়ে গেল চিরকালের মৌসুম। আর যে বাগান চিরকাল থাকবে, তার পরে ফিরে যাওয়ার দিনের জায়গা থাকে না। তার কথাটা আমি কখনো মুখে বলব না। কিন্তু জীবনটা কি সেভাবেই চালাচ্ছি? কোন জিনিসকে আমি মনে মনে ধরে নিয়েছি যে ওটা সবসময় থাকবে?",
+    "pointsEn": [
+      "Which blessing in my life do I plan around as though it could never end?",
+      "When something I own pleases me, does my first thought go to the One who gave it, or to my own hold on it?",
+      "Where might I be wronging myself while telling myself I am only enjoying what I have?",
+      "How often does the thought of my return to Allah cross my mind on an ordinary good day, not only on a hard one?",
+      "If what I value most were gone by tomorrow, what would still be left in my hands?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন নিয়ামতকে ঘিরে আমি এমনভাবে পরিকল্পনা করি, যেন তা কখনো শেষ হবে না?",
+      "নিজের কোনো জিনিস ভালো লাগলে আমার প্রথম ভাবনা কোথায় যায়? যিনি দিয়েছেন তাঁর দিকে, নাকি জিনিসটার উপর আমার নিজের দখলের দিকে?",
+      "শুধু যা আছে তা উপভোগ করছি বলে নিজেকে বুঝিয়ে কোথায় আমি আসলে নিজের উপর জুলুম করে চলেছি?",
+      "কঠিন দিনে তো বটেই, কিন্তু সাধারণ একটা ভালো দিনে আল্লাহর কাছে ফিরে যাওয়ার কথা আমার মনে কতবার আসে?",
+      "আমার সবচেয়ে প্রিয় জিনিসটা যদি কাল সকালের মধ্যে চলে যায়, তবে আমার হাতে কী থেকে যাবে?"
+    ],
+    "lessonEn": "Enjoy what you have been given, but never tell yourself it will last forever. The belief that a blessing cannot end is where forgetting the return to Allah begins.",
+    "lessonBn": "যা পেয়েছেন তা উপভোগ করুন, কিন্তু নিজেকে কখনো বোঝাবেন না যে এটা চিরকাল থাকবে। নিয়ামত কখনো ফুরাবে না, এই বিশ্বাস থেকেই আল্লাহর কাছে ফিরে যাওয়ার কথা ভুলে যাওয়া শুরু হয়।"
   }
 };
 
