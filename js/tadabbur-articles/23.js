@@ -7183,6 +7183,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "Our Lord, a Second Time",
+          "bn": "দ্বিতীয়বার, হে আমাদের রব"
+        },
+        "p": [
+          {
+            "en": "The verse belongs to an exchange that begins in 23:103 and 23:104, with those whose scales are light and whose faces the Fire sears. In 23:105 they are asked whether My verses were not recited to them while they denied them. In 23:106 they answer with a confession of their own wretchedness and straying, which has its own page. Our verse is what they say next, without any new speaker being introduced: the same voices, still addressing the same Lord.",
+            "bn": "আয়াতটি একটি কথোপকথনের অংশ, যা শুরু হয় ২৩:১০৩ ও ২৩:১০৪ আয়াতে। সেখানে আছে তাদের কথা, যাদের পাল্লা হালকা আর যাদের মুখ আগুন ঝলসে দেয়। ২৩:১০৫ আয়াতে তাদের জিজ্ঞেস করা হয়, আমার আয়াত কি তোমাদের পড়ে শোনানো হতো না, আর তোমরা তা মিথ্যা বলতে না? ২৩:১০৬ আয়াতে তারা নিজেদের দুর্ভাগ্য আর পথভ্রষ্টতার কথা স্বীকার করে। সে আয়াতের আলাদা পাতা আছে। আমাদের আয়াত তার পরের কথা। নতুন কোনো বক্তা আসেনি। একই কণ্ঠ, একই রবকে ডেকে চলেছে।"
+          },
+          {
+            "en": "In Arabic it is seven words: rabbana akhrijna minha fa-in 'udna fa-inna zalimun, our Lord, bring us out of it, and if we return, then we are wrongdoers. Their words in 23:106 also began with rabbana, our Lord, so the call is now made a second time in a row. The verse has three parts: a plea, a condition, and a verdict the speakers pass on themselves. The commentators fetched for this verse comment on each part briefly, and their comments set the order of this page.",
+            "bn": "আরবিতে আয়াতটি সাতটি শব্দের: রাব্বানা আখরিজনা মিনহা ফাইন উদনা ফাইন্না যালিমূন, হে আমাদের রব, আমাদের এখান থেকে বের করে দাও, আর যদি আমরা ফিরে যাই, তবে আমরা যালিম। ২৩:১০৬ আয়াতে তাদের কথাও শুরু হয়েছিল রাব্বানা, হে আমাদের রব, এই ডাক দিয়ে। ফলে পরপর দ্বিতীয়বার ডাকটা আসছে। আয়াতের তিনটি অংশ: একটি মিনতি, একটি শর্ত, আর নিজেদের বিরুদ্ধে নিজেদের দেওয়া একটি রায়। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, সেগুলো প্রতিটি অংশ নিয়ে সংক্ষেপে কথা বলে। এ পাতার ক্রমও সেভাবেই সাজানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of It, Back to Earth",
+          "bn": "আগুন থেকে বের, দুনিয়ায় ফেরত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the speakers before he explains the words: those whose scales of righteous deeds are light on the Day of Resurrection, speaking in Hell. His paraphrase then fills in the pronoun of minha, out of it: our Lord, bring us out of the Fire. Al-Baghawi glosses the same word the same way, min an-nar, from the Fire, and says nothing more about it. For these two the plea is exactly what it says: to leave the place they are in.",
+            "bn": "শব্দ ব্যাখ্যার আগে তাবারী বক্তাদের পরিচয় দেন: কিয়ামতের দিন যাদের নেক আমলের পাল্লা হালকা হয়েছে, তারা জাহান্নামের ভেতর থেকে এ কথা বলছে। তারপর তাঁর ব্যাখ্যায় মিনহা, এখান থেকে, শব্দের সর্বনামটি খুলে যায়: হে আমাদের রব, আমাদের আগুন থেকে বের করে দাও। বাগাভীও শব্দটির একই অর্থ করেন, মিনান নার, আগুন থেকে। এ নিয়ে আর কিছু বলেন না। এ দুজনের কাছে মিনতিটা ঠিক যা বলছে তা-ই: যেখানে আছে, সেখান থেকে বেরিয়ে যাওয়া।"
+          },
+          {
+            "en": "Others read a destination into the request. Ibn Kathir's paraphrase is: return us to the worldly abode, and his English abridgement keeps it as send us back to the world. Al-Muyassar joins the two in one line: our Lord, bring us out of the Fire and return us to the world. On this reading, leaving the Fire is only half of what is asked. The other half is a second life on earth, a place where the condition that follows could actually be tested.",
+            "bn": "অন্যরা আবেদনের মধ্যে একটা গন্তব্যও পড়েন। ইবন কাসীরের ব্যাখ্যা: আমাদের দুনিয়ার ঘরে ফিরিয়ে দাও। তাঁর ইংরেজি সংক্ষেপেও একই কথা: আমাদের দুনিয়ায় ফেরত পাঠাও। মুয়াসসার দুটি কথা একসাথে বলে: হে আমাদের রব, আমাদের আগুন থেকে বের করো আর দুনিয়ায় ফিরিয়ে দাও। এ পাঠে আগুন থেকে বের হওয়া আবেদনের অর্ধেক মাত্র। বাকি অর্ধেক দুনিয়ায় আরেকটা জীবন। সেখানেই পরের শর্তটা সত্যিই যাচাই হতে পারত।"
+          },
+          {
+            "en": "The two readings do not pull against each other. The words name only the leaving, and the condition that follows, if we return, makes sense only if the speakers expect to be somewhere they could return to their old ways. Al-Qurtubi states the point outright: they asked for the return to the world. None of the fetched commentators rejects either reading, so this page reports both without choosing.",
+            "bn": "দুই পাঠে কোনো টানাপোড়েন নেই। শব্দে আছে শুধু বেরিয়ে যাওয়ার কথা। কিন্তু পরের শর্ত, যদি আমরা ফিরে যাই, তখনই অর্থবহ, যখন বক্তারা এমন কোথাও থাকার আশা করে, যেখানে পুরোনো পথে ফেরা সম্ভব। কুরতুবী কথাটা সরাসরি বলেন: তারা দুনিয়ায় ফেরত যেতে চেয়েছিল। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এক পাঠকে অন্য পাঠের বিরুদ্ধে দাঁড় করায় না। তাই এ পাতা কোনোটি বেছে না নিয়ে দুটোই জানিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Request Made at Death",
+          "bn": "মৃত্যুর সময়ের সেই আবেদন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's comment adds a link backwards: they asked for the return to the world as they had asked for it at death. The surah has already recorded that earlier request. In 23:99, when death comes to one of them, he says: my Lord, send me back. Verse 23:100 gives his reason and the reply to it, and that verse has its own page. Al-Qurtubi's point is simply that the plea in the Fire is not new. It is the deathbed request, made a second time.",
+            "bn": "কুরতুবীর মন্তব্য পেছনের দিকে একটা যোগসূত্র টানে: মৃত্যুর সময় তারা যেভাবে দুনিয়ায় ফেরত চেয়েছিল, এখনো সেভাবেই চাইছে। আগের সেই আবেদন সূরাটি আগেই উল্লেখ করেছে। ২৩:৯৯ আয়াতে, তাদের কারও কাছে মৃত্যু এলে সে বলে: হে আমার রব, আমাকে ফেরত পাঠাও। ২৩:১০০ আয়াতে আছে তার কারণ আর তার জবাব, সে আয়াতের আলাদা পাতা আছে। কুরতুবীর কথা শুধু এটুকু: আগুনের ভেতরের এই মিনতি নতুন নয়। মৃত্যুশয্যার আবেদনটাই দ্বিতীয়বার করা হচ্ছে।"
+          },
+          {
+            "en": "The Qur'an records the same request in other places too, each time at a point where it can no longer be granted. In 6:27, made to stand before the Fire, they say: would that we could be returned and not deny the signs of our Lord. In 32:12 the criminals, heads hanging before their Lord, say: we have seen and heard, so return us; we will work righteousness. In 35:37 they cry out from within the Fire itself: our Lord, remove us; we will do righteousness, other than what we were doing.",
+            "bn": "একই আবেদনের কথা কুরআন আরও কয়েক জায়গায় বলেছে, আর প্রতিবারই এমন সময়ে, যখন তা আর মঞ্জুর হওয়ার নয়। ৬:২৭ আয়াতে, আগুনের সামনে দাঁড় করানো অবস্থায় তারা বলে: হায়, যদি আমাদের ফেরত পাঠানো হতো, তাহলে আমরা রবের নিদর্শনকে মিথ্যা বলতাম না। ৩২:১২ আয়াতে অপরাধীরা রবের সামনে মাথা নিচু করে বলে: আমরা দেখলাম আর শুনলাম, তাই আমাদের ফেরত পাঠাও, আমরা নেক কাজ করব। ৩৫:৩৭ আয়াতে খোদ আগুনের ভেতর থেকে তারা চিৎকার করে: হে আমাদের রব, বের করো আমাদের, আগে যা করতাম তা নয়, এবার আমরা নেক কাজ করব।"
+          },
+          {
+            "en": "Set side by side, these verses make one plea in several places: at the moment of death, standing before the Fire, before the Lord, and inside the Fire. The wording changes, but what is asked for stays the same, a way back to a life that is over. In our verse the plea takes its shortest form, with no list of good deeds promised, only the promise not to return to what came before.",
+            "bn": "পাশাপাশি রাখলে এই আয়াতগুলো একটাই মিনতি, শুধু জায়গা আলাদা: মৃত্যুর মুহূর্তে, আগুনের সামনে, রবের সামনে, আর আগুনের ভেতরে। ভাষা বদলায়, কিন্তু চাওয়াটা বদলায় না। যে জীবন শেষ হয়ে গেছে, সেখানে ফেরার একটা পথ। আমাদের আয়াতে মিনতিটা সবচেয়ে ছোট আকারে এসেছে। নেক কাজের কোনো তালিকা নেই, আছে শুধু আগের পথে আর না ফেরার ওয়াদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If We Go Back, to What",
+          "bn": "ফিরে গেলে, কীসের দিকে"
+        },
+        "p": [
+          {
+            "en": "Fa-in 'udna, and if we return. The verb leaves unsaid what they would return to, and the commentators each supply it. At-Tabari and al-Baghawi: to what You dislike from us, at-Tabari adding of deeds. Al-Muyassar: to misguidance. Al-Qurtubi: to disbelief. Ibn Kathir: to what came before from us, which his English abridgement renders as what we used to do before. Five commentators, four ways of naming one thing: the life that brought them to the Fire.",
+            "bn": "ফাইন উদনা, আর যদি আমরা ফিরে যাই। কীসের দিকে ফিরবে, ক্রিয়াটি তা বলে না। তাফসীরকারেরা প্রত্যেকে নিজের মতো সেটা পূরণ করেন। তাবারী ও বাগাভী বলেন: তুমি আমাদের যা অপছন্দ করো, তার দিকে। তাবারী যোগ করেন, আমলের মধ্যে যা। মুয়াসসার বলে: গোমরাহির দিকে। কুরতুবী বলেন: কুফরের দিকে। ইবন কাসীর বলেন: আমাদের থেকে আগে যা ঘটেছে, তার দিকে। তাঁর ইংরেজি সংক্ষেপে এর অর্থ, আগে আমরা যা করতাম। পাঁচজন তাফসীরকার, নাম চারটি, অথচ জিনিস একটাই: যে জীবন তাদের আগুনে এনেছে।"
+          },
+          {
+            "en": "The differences are differences of emphasis, not of meaning. At-Tabari and al-Baghawi frame it by what Allah dislikes, al-Muyassar by the path, al-Qurtubi by belief, Ibn Kathir by their own record. None of the fetched commentators argues against another here, and the words can carry all of these at once, since a life of disbelief is also a life of disliked deeds and straying from the path.",
+            "bn": "পার্থক্যটা জোরের জায়গায়, অর্থে নয়। তাবারী ও বাগাভী মাপেন আল্লাহ কী অপছন্দ করেন তা দিয়ে। মুয়াসসার দেখে পথের দিক থেকে, কুরতুবী ঈমানের দিক থেকে, আর ইবন কাসীর তাদের নিজেদের অতীত আমলের দিক থেকে। এখানে কোনো তাফসীরকার অন্যজনের বিরুদ্ধে যুক্তি দেন না। আর শব্দগুলো একসাথে সবই ধারণ করতে পারে। কুফরের জীবন তো অপছন্দনীয় আমল আর পথ হারানোরও জীবন।"
+          },
+          {
+            "en": "Then the verdict: fa-inna zalimun, then we are wrongdoers. Al-Qurtubi adds the object the word leaves out: wrongdoers against ourselves, by going back to it. Ibn Kathir and al-Muyassar add a consequence: wrongdoers who deserve the punishment. The speakers, in other words, pass sentence on themselves in advance. Should they ever go back, they agree, no one could call what follows unjust. It is the strongest guarantee they can offer, and it is offered by people who have nothing else left to give.",
+            "bn": "তারপর রায়: ফাইন্না যালিমূন, তবে আমরা যালিম। শব্দটি কার উপর জুলুম তা বলে না, কুরতুবী তা যোগ করেন: আবার সেদিকে ফিরে গিয়ে নিজেদের উপর জুলুমকারী। ইবন কাসীর ও মুয়াসসার যোগ করেন পরিণতি: এমন যালিম, যারা শাস্তির যোগ্য। অর্থাৎ বক্তারা আগেভাগেই নিজেদের সাজা ঘোষণা করে রাখছে। তারা মেনে নিচ্ছে, আবার ফিরলে এরপর যা হবে, তাকে কেউ অন্যায় বলতে পারবে না। এটাই তাদের দেওয়া সবচেয়ে বড় জামিন। আর তা দিচ্ছে এমন লোকেরা, যাদের হাতে দেওয়ার মতো আর কিছুই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Known in Advance",
+          "bn": "যে ওয়াদার পরিণতি জানা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di is the one fetched commentator who weighs the promise itself, and his verdict is blunt: they are lying in this promise of theirs. His proof is a verse, not a guess. He quotes 6:28: and even if they were returned, they would return to that which they were forbidden. That verse closes with the words: and indeed, they are liars. The condition they offer in our verse, if we return, is the very thing the Qur'an says they would do.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার মধ্যে ওয়াদাটাকেই যাচাই করেন শুধু সাদী। তাঁর রায় স্পষ্ট: এ ওয়াদায় তারা মিথ্যাবাদী। প্রমাণ হিসেবে তিনি অনুমান নয়, একটা আয়াত আনেন। ৬:২৮ উদ্ধৃত করে তিনি বলেন: তাদের ফেরত পাঠানো হলেও তারা আবার তা-ই করত, যা থেকে তাদের নিষেধ করা হয়েছিল। ওই আয়াত শেষ হয় এই কথায়: নিশ্চয় তারা মিথ্যাবাদী। আমাদের আয়াতে তারা যে শর্ত দিচ্ছে, যদি আমরা ফিরে যাই, কুরআন বলছে ঠিক সেটাই তারা করত।"
+          },
+          {
+            "en": "The order matters here. In 6:27 they wish to be returned and promise not to deny; in 6:28 the answer is that they would go back to the same thing. So the self-imposed verdict of our verse, then we are wrongdoers, is not a hypothetical that might never be tested. On as-Sa'di's reading, the Qur'an has already stated how the test would turn out, and the speakers' own sentence would fall on them.",
+            "bn": "এখানে ক্রমটা গুরুত্বপূর্ণ। ৬:২৭ আয়াতে তারা ফেরত যেতে চায় আর ওয়াদা করে, আর মিথ্যা বলবে না। ৬:২৮ আয়াতে জবাব আসে: তারা আবার সেদিকেই ফিরে যেত। ফলে আমাদের আয়াতে নিজেদের উপর দেওয়া রায়, তবে আমরা যালিম, এমন কোনো কল্পিত শর্ত নয়, যার পরীক্ষা কখনো হবে না। সাদীর পাঠে পরীক্ষার ফল কুরআন আগেই জানিয়ে দিয়েছে। আর তাতে বক্তাদের নিজেদের রায় তাদেরই উপর এসে পড়ত।"
+          },
+          {
+            "en": "His second point concerns the past, not the future. Allah left them no plea, as-Sa'di says; He cut off their excuses and gave them a lifetime in the world in which whoever would take heed could take heed and the criminal could be held back. His wording echoes 35:37, where the plea to be removed is answered: did We not grant you life enough for whoever would remember therein to remember, and the warner had come to you?",
+            "bn": "তাঁর দ্বিতীয় কথা ভবিষ্যৎ নিয়ে নয়, অতীত নিয়ে। সাদী বলেন, আল্লাহ তাদের হাতে কোনো যুক্তি রাখেননি। তিনি তাদের সব অজুহাত কেটে দিয়েছেন। দুনিয়ায় তাদের এমন আয়ু দিয়েছেন, যাতে উপদেশ নিতে চাইলে যে কেউ উপদেশ নিতে পারত, আর অপরাধী বিরত হতে পারত। তাঁর ভাষায় ৩৫:৩৭ আয়াতের প্রতিধ্বনি আছে। সেখানে বের করে আনার মিনতির জবাব আসে এভাবে: আমি কি তোমাদের এতটা আয়ু দিইনি, যাতে কেউ উপদেশ নিতে চাইলে নিতে পারত? আর তোমাদের কাছে সতর্ককারীও তো এসেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is There Any Way Out",
+          "bn": "বের হওয়ার কোনো পথ আছে কি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets beside our verse a passage from Surat Ghafir, in both his Arabic and the English abridgement. In 40:11 the people of the Fire say: our Lord, You made us lifeless twice and gave us life twice, and we have confessed our sins, so is there to an exit any way? The shape is the same as here. First comes the confession, as in 23:106, then the request to leave, as in our verse. The two passages put the same two steps in the same order.",
+            "bn": "আমাদের আয়াতের পাশে ইবন কাসীর সূরা গাফিরের একটি অংশ রাখেন, আরবি তাফসীরে আর ইংরেজি সংক্ষেপে দুটোতেই। ৪০:১১ আয়াতে জাহান্নামীরা বলে: হে আমাদের রব, তুমি আমাদের দুবার মৃত্যু দিয়েছ আর দুবার জীবন দিয়েছ। আমরা আমাদের গুনাহ স্বীকার করছি। বের হওয়ার কোনো পথ আছে কি? গড়ন এখানকার মতোই। প্রথমে স্বীকারোক্তি, যেমন ২৩:১০৬ আয়াতে। তারপর বেরিয়ে যাওয়ার আবেদন, যেমন আমাদের আয়াতে। দুই জায়গাতেই একই দুটি ধাপ, একই ক্রমে।"
+          },
+          {
+            "en": "The reply in 40:12 gives the reason: that is because, when Allah was called upon alone, you disbelieved, but if others were associated with Him, you believed; so the judgement is with Allah, the Most High, the Grand. Ibn Kathir draws the conclusion in one clause: there is no way to the exit, because you used to associate partners with Allah when the believers declared Him one. The request is turned down by pointing back to what they did, not to anything they say now.",
+            "bn": "৪০:১২ আয়াতের জবাবে কারণটাও আছে: এর কারণ, যখন এক আল্লাহকে ডাকা হতো, তোমরা অস্বীকার করতে, আর তাঁর সাথে শরিক করা হলে তোমরা বিশ্বাস করতে। তাই হুকুম আল্লাহর, যিনি সর্বোচ্চ, সর্বশ্রেষ্ঠ। ইবন কাসীর একটি বাক্যে সিদ্ধান্ত টানেন: বের হওয়ার কোনো পথ নেই, কারণ মুমিনরা যখন আল্লাহকে এক বলে মানত, তোমরা তখন তাঁর সাথে শরিক করতে। আবেদন নাকচ হয় তারা এখন কী বলছে তা দিয়ে নয়, আগে কী করেছে তা দেখিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remain Therein, Do Not Speak",
+          "bn": "ভেতরেই থাকো, কথা বোলো না"
+        },
+        "p": [
+          {
+            "en": "The plea receives its reply at once in the text. Verse 23:108: He will say, remain despised therein and do not speak to Me. Our verse asked to be brought out of it; the answer keeps them fiha, therein, in the very place they asked to leave. Al-Qurtubi's comment on our verse ends by saying that they are answered after a thousand years. That is his statement, and the fetched text attaches no hadith to it, so the length of the silence remains his report.",
+            "bn": "লেখায় মিনতির উত্তর আসে সঙ্গে সঙ্গে। ২৩:১০৮ আয়াত: তিনি বলবেন, লাঞ্ছিত অবস্থায় এর ভেতরেই পড়ে থাকো, আর আমার সাথে কথা বোলো না। আমাদের আয়াতে তারা এখান থেকে বের হতে চেয়েছিল। উত্তর তাদের রেখে দেয় ফীহা, এর ভেতরেই, ঠিক যে জায়গা থেকে তারা বের হতে চেয়েছিল। কুরতুবী আমাদের আয়াতের ব্যাখ্যা শেষ করেন এই বলে যে, হাজার বছর পরে তাদের উত্তর দেওয়া হবে। এটা তাঁর বক্তব্য। সংগৃহীত লেখায় এর পক্ষে কোনো হাদীস নেই, তাই নীরবতার এই দৈর্ঘ্য তাঁরই বর্ণনা হয়ে থাকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 23:108, relays two early views about what follows. From al-Hasan al-Basri: that these are the last words of the people of the Fire, and that afterwards they make only sounds like animals. From Muhammad ibn Ka'b, through al-Bayhaqi and others, by way of Tafsir Mazhari: that the Qur'an records five requests of the people of the Fire, four of them answered, and the fifth met with do not speak to Me. Both are early figures' words, not raised to the Prophet ﷺ.",
+            "bn": "মাআরিফুল কুরআন ২৩:১০৮ আয়াতের আলোচনায় এর পরে কী ঘটবে, তা নিয়ে প্রথম যুগের দুটি মত আনে। হাসান বসরী থেকে: এগুলোই জাহান্নামীদের শেষ কথা, এরপর তারা কেবল পশুর মতো আওয়াজ করবে। মুহাম্মাদ ইবন কা‘ব থেকে, বাইহাকী ও অন্যদের সূত্রে, তাফসীরে মাযহারীর বরাতে: কুরআনে জাহান্নামীদের পাঁচটি আবেদনের কথা আছে। চারটির জবাব দেওয়া হয়েছে, আর পঞ্চমটির জবাবে এসেছে, আমার সাথে কথা বোলো না। দুটিই প্রথম যুগের ব্যক্তিদের কথা, নবী ﷺ পর্যন্ত পৌঁছানো নয়।"
+          },
+          {
+            "en": "These reports are mentioned, not built on. Ma'arif gives no grading and no chain, and nothing on this page rests on their details. No fetched tafsir attaches a hadith to this verse. What the text itself settles is enough: a plea made with every part of repentance except the time to carry it out, and an answer that refuses it in the next verse.",
+            "bn": "বর্ণনাগুলো শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। মাআরিফ কোনো সনদ দেয় না, কোনো মানও বলে না। এ পাতার কোনো কথা এগুলোর খুঁটিনাটির উপর নির্ভর করে না। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সাথে কোনো হাদীস যুক্ত করেনি। লেখা নিজে যা নিশ্চিত করে, তা-ই যথেষ্ট। তওবার সব উপাদান নিয়ে একটা মিনতি, শুধু তা পালনের সময়টুকু নেই। আর পরের আয়াতেই সে মিনতি ফিরিয়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bring Me Out, While It Counts",
+          "bn": "বের করো, যতক্ষণ তা কাজে আসে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: the words of people in the Fire, those whose scales were light and who had denied the verses recited to them. It names no one, and it licenses nothing against any living person or community. None of the fetched commentators uses it to point at anyone. A reader who reaches for it to say who will end up speaking these words has taken a warning addressed to himself and turned it against someone else.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: আগুনের ভেতরের কিছু মানুষের কথা, যাদের পাল্লা হালকা হয়েছিল আর যারা পড়ে শোনানো আয়াতকে মিথ্যা বলেছিল। আয়াতটি কারও নাম নেয় না। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু বলার অনুমতিও দেয় না। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ দিয়ে কাউকে চিহ্নিত করে না। কে এ কথা বলবে, তা ঘোষণা করতে কেউ যদি আয়াতটি টেনে আনে, তবে নিজের জন্য আসা সতর্কবাণীকে সে অন্যের দিকে ঘুরিয়ে দিল।"
+          },
+          {
+            "en": "What the verse holds out to a living reader is its own shape. Every part of it is something a believer can say today: calling on the Lord, asking to be brought out of what is burning him, admitting that going back would be wrongdoing. In the Fire these words fail because, as as-Sa'di put it, the lifetime in which one could take heed has already been given. Here that lifetime is still running. The plea is the same; only the hour has changed.",
+            "bn": "জীবিত পাঠকের সামনে আয়াতটি তুলে ধরে তার নিজের গড়নটাই। এর প্রতিটি অংশ একজন মুমিন আজও বলতে পারেন: রবকে ডাকা, যা তাকে পোড়াচ্ছে তা থেকে বের করে আনার আবেদন, আর এই স্বীকারোক্তি যে আবার ফিরে গেলে তা জুলুম হবে। আগুনের ভেতরে এই কথাগুলো কাজে আসে না। কারণ সাদীর ভাষায়, উপদেশ নেওয়ার মতো আয়ু আগেই দেওয়া হয়ে গেছে। এখানে সেই আয়ু এখনো চলছে। মিনতি একই, বদলেছে শুধু সময়।"
+          },
+          {
+            "en": "As-Sa'di's charge against the speakers is that the promise was a lie, and 6:28 says why: given the chance, they would have gone back. The living reader's task is the reverse. A promise not to return is worth what is done after it is made. The same words that are refused in 23:108 can still be spoken now, and kept, while speaking still reaches the One who hears.",
+            "bn": "বক্তাদের বিরুদ্ধে সাদীর অভিযোগ, ওয়াদাটা ছিল মিথ্যা। আর ৬:২৮ তার কারণ বলে দেয়: সুযোগ পেলে তারা আবার ফিরে যেত। জীবিত পাঠকের কাজ ঠিক উল্টো। আর না ফেরার ওয়াদার দাম ততটুকু, ওয়াদার পরে যতটুকু করা হয়। ২৩:১০৮ আয়াতে যে কথা ফিরিয়ে দেওয়া হয়, সেই একই কথা এখনো বলা যায়, আর রাখাও যায়, যতক্ষণ বলা কথা সেই সত্তার কাছে পৌঁছায়, যিনি শোনেন।"
+          }
+        ]
+      }
+    ]
+  },
   "23:110": {
     "sections": [
       {

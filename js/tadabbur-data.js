@@ -49231,6 +49231,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do your good deeds fully, then hold them with humble fear about their acceptance, and let that fear drive you towards more good rather than into despair.",
     "lessonBn": "নেক আমল পুরোপুরি করুন, তারপর তা কবুল হলো কি না, সে বিষয়ে বিনয়ী ভয় মনে রাখুন। আর সেই ভয় যেন আপনাকে হতাশায় না ডুবিয়ে আরও নেক কাজের দিকে এগিয়ে দেয়।"
+  },
+  "23:107": {
+    "reflectionEn": "Seven Arabic words from inside the Fire: our Lord, bring us out of it, and if we go back, then we are wrongdoers. It sounds like repentance. There is the call on the Lord, the plea to leave, the promise, even the verdict passed on themselves. What is missing is the one thing a plea needs: time. The life in which a person could take heed has already been given and spent. The Qur'an records this same request in several places, and the answer comes in the next verse. Every part of these words is still open to me today. I can still ask to be brought out of what is burning me, and I can still keep the promise I make.",
+    "reflectionBn": "আগুনের ভেতর থেকে আরবিতে সাতটি শব্দ: হে আমাদের রব, আমাদের এখান থেকে বের করে দাও, আবার যদি ফিরে যাই, তবে আমরাই যালিম। শুনতে তওবার মতো লাগে। রবকে ডাকা আছে, বের হওয়ার মিনতি আছে, ওয়াদা আছে, এমনকি নিজেদের বিরুদ্ধে রায়ও আছে। শুধু একটা জিনিস নেই, যা ছাড়া মিনতির কোনো দাম থাকে না: সময়। যে জীবনে মানুষ উপদেশ নিতে পারত, সে জীবন দেওয়া হয়েছিল, আর তা খরচ হয়ে গেছে। কুরআন এই একই আবেদনের কথা কয়েক জায়গায় বলেছে, আর জবাব আসে ঠিক পরের আয়াতে। অথচ এই কথাগুলোর প্রতিটি আজ আমার জন্য খোলা। যা আমাকে পোড়াচ্ছে, তা থেকে বের করে আনার দোয়া আমি এখনো করতে পারি। আর যে ওয়াদা করি, তা রাখার সুযোগও এখনো আমার হাতে।",
+    "pointsEn": [
+      "What is the thing I keep promising to leave \"next time\", and what would it take to leave it today?",
+      "When I say I will not go back to a sin, do I change anything around me that makes going back easy?",
+      "How much of the life I have been given so far have I used for taking heed, and how much have I let pass?",
+      "Have I ever called something I did a mistake only after it stopped being possible to undo it?",
+      "Which promise to Allah have I made more than once and broken, and what is one small step toward keeping it this week?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটা আমি বারবার 'পরের বার' ছেড়ে দেব বলে ওয়াদা করি? আজই ছাড়তে হলে আমার কী লাগবে?",
+      "কোনো গুনাহে আর ফিরব না বলার পর আমি কি আশপাশের এমন কিছু বদলাই, যা ফিরে যাওয়াকে সহজ করে রাখে?",
+      "এ পর্যন্ত যে জীবন পেয়েছি, তার কতটুকু উপদেশ নেওয়ায় লাগিয়েছি, আর কতটুকু এমনি চলে যেতে দিয়েছি?",
+      "নিজের কোনো কাজকে কি আমি ভুল বলে মেনেছি কেবল তখন, যখন তা আর শোধরানোর উপায় ছিল না?",
+      "আল্লাহর কাছে কোন ওয়াদা আমি একাধিকবার করে ভেঙেছি? এ সপ্তাহে তা রাখার দিকে ছোট একটা পদক্ষেপ কী হতে পারে?"
+    ],
+    "lessonEn": "The plea to be brought out and the promise not to return are heard now; make them while your life still holds time to keep them.",
+    "lessonBn": "বের করে আনার মিনতি আর না ফেরার ওয়াদা এখনই কাজে আসে। জীবনে তা রাখার সময় থাকতে থাকতেই সেগুলো করুন।"
   }
 };
 
