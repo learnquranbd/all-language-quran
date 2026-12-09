@@ -47653,6 +47653,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you seek may already be marked in what you carry. Watch for it where you stand, and when a shared task slips, own it together instead of hunting for one to blame.",
     "lessonBn": "আপনি যা খুঁজছেন, তার চিহ্ন হয়তো আপনার সঙ্গেই আছে। যেখানে দাঁড়িয়ে আছেন সেখানেই তা খেয়াল করুন, আর যৌথ কাজে কিছু ফসকে গেলে দোষী খোঁজার বদলে সবাই মিলে দায় নিন।"
+  },
+  "18:28": {
+    "reflectionEn": "Some people make a gathering look impressive, and some make it worth attending. This verse tells the Prophet ﷺ to keep himself, patiently, beside those who call on their Lord morning and evening wanting only His face, and not to let his eyes pass over them toward the adornment of this life. Then it describes the other kind: a heart grown heedless of remembrance, a life steered by desire, an affair that runs to waste. The word for patience shows that this company is not always comfortable. It has to be chosen again and again. Whose company do I seek when I want to feel important? And whose company do I quietly avoid because sitting with them adds nothing to how I look?",
+    "reflectionBn": "কিছু মানুষ মজলিসকে জাঁকালো দেখায়, আর কিছু মানুষ মজলিসকে সার্থক করে। এ আয়াত নবী ﷺ-কে বলছে, যারা সকাল-সন্ধ্যা শুধু তাঁর সন্তুষ্টি চেয়ে রবকে ডাকে, ধৈর্য ধরে নিজেকে তাদের পাশে ধরে রাখুন। দুনিয়ার চাকচিক্যের খোঁজে চোখ যেন তাদের ছাড়িয়ে অন্যদিকে না যায়। তারপর আয়াতটি অন্য ধরনের মানুষের ছবি আঁকে। তার অন্তর জিকির থেকে উদাসীন, জীবন চলে খেয়ালখুশির টানে, আর তার সব কাজ শেষে নষ্ট হয়। ধৈর্যের শব্দটাই বলে দেয়, এ সঙ্গ সবসময় আরামের নয়। বারবার বেছে নিতে হয়। নিজেকে বড় মনে করতে চাইলে আমি কার সঙ্গ খুঁজি? আর কার সঙ্গ নীরবে এড়িয়ে চলি, শুধু এই কারণে যে তাদের পাশে বসলে আমার চেহারা উজ্জ্বল হয় না?",
+    "pointsEn": [
+      "When I choose whom to sit with, do I weigh what they remember or what they own?",
+      "Is there a sincere person in my life whose company I keep putting off because it brings me no standing?",
+      "Where do my eyes drift when I walk into a room, and what are they looking for?",
+      "Whose advice am I following that comes from a heart busy with everything except Allah?",
+      "What would change if my mornings and evenings began and ended with calling on my Lord?"
+    ],
+    "pointsBn": [
+      "কার সঙ্গে বসব, তা ঠিক করার সময় আমি কী মাপি: সে আল্লাহকে কতটা স্মরণ করে, নাকি তার কাছে কী আছে?",
+      "আমার জীবনে কি এমন কোনো খাঁটি মানুষ আছেন, যাঁর সঙ্গ আমি বারবার পিছিয়ে দিই, কারণ তাতে আমার মর্যাদা বাড়ে না?",
+      "কোনো ঘরে ঢুকলে আমার চোখ কোন দিকে ছুটে যায়, আর সে আসলে কী খোঁজে?",
+      "আমি কার পরামর্শে চলছি, যার অন্তর আল্লাহ ছাড়া আর সব কিছু নিয়েই ব্যস্ত?",
+      "আমার সকাল আর সন্ধ্যা যদি রবকে ডাকার মধ্য দিয়ে শুরু ও শেষ হতো, তবে কী বদলে যেত?"
+    ],
+    "lessonEn": "Keep company with those who call on Allah for His sake alone, however little the world thinks of them, and do not trade them for people whose only shine is worldly.",
+    "lessonBn": "যারা শুধু আল্লাহর সন্তুষ্টির জন্য তাঁকে ডাকে, দুনিয়া তাদের যত তুচ্ছই ভাবুক, তাদের সঙ্গে থাকুন। যাদের ঝলক শুধু দুনিয়ার, তাদের জন্য এদের ছেড়ে দেবেন না।"
   }
 };
 

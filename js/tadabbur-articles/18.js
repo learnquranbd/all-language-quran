@@ -1931,6 +1931,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Holding Yourself Beside Them",
+          "bn": "নিজেকে তাদের পাশে ধরে রাখা"
+        },
+        "p": [
+          {
+            "en": "Wa-sbir nafsaka ma'a: and keep yourself patiently with. The verse follows the command to recite what has been revealed from the Book of your Lord (18:27), and it turns from the Book to the people who should sit around its reciter. Al-Baghawi glosses the verb as ihbis: hold yourself, O Muhammad, with them. Ma'arif al-Qur'an notes that taken literally it could mean keep yourself tied to them; not that he should never leave them, it says, but that he should attend to these very people, seek their counsel and work alongside them.",
+            "bn": "ওয়াসবির নাফসাকা মাআ: আর ধৈর্য ধরে নিজেকে রাখুন তাদের সঙ্গে। এর আগের আয়াতে (১৮:২৭) আদেশ ছিল, রবের কিতাব থেকে যা ওহি হয়েছে তা পাঠ করুন। এবার আয়াতটি কিতাব থেকে চোখ ফেরায় সেই মানুষদের দিকে, যারা এর পাঠকের চারপাশে বসবে। বাগাভী ক্রিয়াটির ব্যাখ্যা দেন ইহবিস দিয়ে: হে মুহাম্মাদ, নিজেকে আটকে রাখুন তাদের সঙ্গে। মাআরিফুল কুরআন বলে, আক্ষরিক অর্থে এটা হতে পারে নিজেকে তাদের সঙ্গে বেঁধে রাখুন। তবে এর মানে এই নয় যে কখনো তাদের ছেড়ে যাওয়া যাবে না। মানে হলো, এই মানুষগুলোকেই গুরুত্ব দিন, জরুরি কাজে তাদের পরামর্শ নিন, তাদের সঙ্গে মিলে কাজ করুন।"
+          },
+          {
+            "en": "Ibn Kathir reads it as a command to sit: sit with those who remember Allah, declare His oneness, praise Him, glorify Him, magnify Him and ask of Him morning and evening, whoever they are among His servants, poor or rich, strong or weak. Al-Muyassar adds: sit with them and mix with them. As-Sa'di says Allah commands His Prophet ﷺ, and with him whoever follows his example, to keep himself with the believers who worship and turn to Him. The patience meant here, he says, is patience in obeying Allah, the highest kind, by whose completion the other kinds are completed.",
+            "bn": "ইবন কাসীরের কাছে আদেশটা বসার আদেশ। যারা সকাল-সন্ধ্যা আল্লাহর জিকির করে, তাঁর একত্ব ঘোষণা করে, প্রশংসা করে, পবিত্রতা বর্ণনা করে, বড়ত্ব ঘোষণা করে আর তাঁর কাছে চায়, তাদের সঙ্গে বসুন। তারা আল্লাহর যে বান্দাই হোক, গরিব বা ধনী, সবল বা দুর্বল। মুয়াসসার যোগ করে: তাদের সঙ্গে বসুন, তাদের সঙ্গে মিশুন। সা'দী বলেন, আল্লাহ তাঁর নবী ﷺ-কে আদেশ দিচ্ছেন, সঙ্গে তাঁদেরও, যারা তাঁকে আদর্শ মানে: ইবাদতগুজার, আল্লাহমুখী মুমিনদের সঙ্গে নিজেকে ধরে রাখুন। তাঁর মতে এখানকার সবর হলো আল্লাহর আনুগত্যে সবর। এটাই সবরের সবচেয়ে উঁচু স্তর, আর এটা পূর্ণ হলে সবরের বাকি প্রকারগুলোও পূর্ণ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At the Day's Two Edges",
+          "bn": "সকাল-সন্ধ্যার দুই প্রান্ত"
+        },
+        "p": [
+          {
+            "en": "Yad'una rabbahum bil-ghadati wal-'ashiyy: they call upon their Lord morning and evening. At-Tabari explains the calling as their remembrance of Him with tasbih, tahmid, tahlil and supplication, and with righteous deeds, the obligatory prayers among them; for the differing views on the phrase he refers back to Surat al-An'am. As-Sa'di reads the two times as the first and last of the day, and draws a ruling from the praise: remembrance, supplication and worship at both ends of the day are recommended, because Allah praised those who do them, and what He praises He loves.",
+            "bn": "ইয়াদঊনা রব্বাহুম বিলগাদাতি ওয়াল আশিয়্যি: তারা সকালে ও সন্ধ্যায় তাদের রবকে ডাকে। তাবারীর ব্যাখ্যায় এ ডাকা হলো তাসবীহ, তাহমীদ, তাহলীল ও দুআর মাধ্যমে তাঁকে স্মরণ করা, আর ফরজ নামাজসহ নেক আমল করা। বাক্যাংশটি নিয়ে মতভেদের বিস্তারিত তিনি সূরা আনআমে দিয়েছেন, এখানে সেদিকেই ইঙ্গিত করেন। সা'দী দুই সময়কে ধরেন দিনের শুরু ও শেষ হিসেবে। প্রশংসা থেকে তিনি একটি বিধানও বের করেন: দিনের দুই প্রান্তে জিকির, দুআ ও ইবাদত মুস্তাহাব। কারণ যারা এগুলো করে, আল্লাহ তাদের প্রশংসা করেছেন। আর আল্লাহ যে কাজের প্রশংসা করেন, সে কাজ তিনি ভালোবাসেন।"
+          },
+          {
+            "en": "Yuriduna wajhahu: wanting His face. At-Tabari says they want it by what they do, not any passing good of this world, and al-Baghawi says the same: they want Allah, not some worldly gain. As-Sa'di observes that the verse describes them by two things, worship and sincerity in it. One variant reading is also recorded. At-Tabari mentions that Ibn 'Amir and Abu 'Abd ar-Rahman as-Sulami read bil-ghudwati, and rejects it on grammar, since ghudwa is already definite and takes no article; al-Qurtubi gives an-Nahhas's answer to the argument that the word is written with a waw.",
+            "bn": "ইউরীদূনা ওয়াজহাহু: তারা তাঁর সন্তুষ্টি চায়। তাবারী বলেন, এসব আমলের মধ্য দিয়ে তারা তাঁকেই চায়, দুনিয়ার ক্ষণস্থায়ী কোনো লাভ নয়। বাগাভীর কথাও একই: তারা আল্লাহকে চায়, দুনিয়ার কোনো স্বার্থ নয়। সা'দী লক্ষ করেন, আয়াতটি তাদের পরিচয় দিয়েছে দুটি গুণে: ইবাদত, আর ইবাদতে ইখলাস। এখানে একটি ভিন্ন কিরাআতের কথাও আছে। তাবারী উল্লেখ করেন, ইবন আমির ও আবু আবদির রহমান সুলামী পড়তেন বিলগুদওয়াতি। ব্যাকরণের যুক্তিতে তিনি এ পাঠ গ্রহণ করেন না। গুদওয়া শব্দটি নিজেই নির্দিষ্ট, তাতে আলিফ-লাম বসে না। শব্দটি ওয়াও দিয়ে লেখা, এ যুক্তির জবাবে কুরতুবী নাহহাসের উত্তর উদ্ধৃত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Accounts of a Request",
+          "bn": "এক দাবির চার বিবরণ"
+        },
+        "p": [
+          {
+            "en": "Whose request does the verse answer? The commentators give several accounts, and these texts settle none of them. Ibn Kathir opens with 'it is said': the nobles of Quraysh asked the Prophet ﷺ to sit with them alone, without his weak companions such as Bilal, 'Ammar, Suhayb, Khabbab and Ibn Mas'ud, who would have a sitting of their own. At-Tabari, naming no one, speaks of great men of the idolaters, or by another account of the Arab tribes, who found him sitting with Khabbab, Suhayb and Bilal. Ibn Zayd's version has them say they were ashamed to sit with so-and-so.",
+            "bn": "আয়াতটি কার দাবির জবাব? তাফসীরকারেরা কয়েকটি বিবরণ দেন, আর এসব লেখায় কোনোটিকেই চূড়ান্ত করা হয়নি। ইবন কাসীর শুরু করেন 'বলা হয়' দিয়ে: কুরাইশের নেতারা নবী ﷺ-কে বলেছিল, তিনি যেন শুধু তাদের নিয়ে আলাদা বসেন। বিলাল, আম্মার, সুহাইব, খাব্বাব ও ইবন মাসঊদের মতো দুর্বল সাহাবিরা সেখানে থাকবেন না, তাদের জন্য হবে আলাদা মজলিস। তাবারী কারও নাম নেন না। তিনি বলেন মুশরিকদের বড় বড় লোকের কথা, অন্য এক বিবরণে আরব গোত্রগুলোর নেতাদের কথা। তারা তাঁকে খাব্বাব, সুহাইব ও বিলালের সঙ্গে বসা দেখেছিল। ইবন যায়দের বিবরণে তারা বলেছিল, অমুক অমুকের সঙ্গে বসতে তাদের লজ্জা হয়।"
+          },
+          {
+            "en": "A second account names 'Uyaynah ibn Hisn and al-Aqra' ibn Habis. At-Tabari carries it with a chain to Salman al-Farisi (RA), and al-Qurtubi relays it: those whose hearts were being won over asked him to remove Salman, Abu Dharr and the poor Muslims in their woollen cloaks, so that they could sit and talk with him. In this report the revelation runs from 18:27 to the threat of fire in 18:29. Al-Baghawi tells it of 'Uyaynah alone, before he accepted Islam, and at-Tabari has a short form from Ibn Jurayj, who says he was told it.",
+            "bn": "দ্বিতীয় বিবরণে নাম আসে উয়াইনা ইবন হিসন ও আকরা ইবন হাবিসের। তাবারী এটি এনেছেন সালমান ফারসী (রাঃ) পর্যন্ত সনদসহ, আর কুরতুবী তা উদ্ধৃত করেন। যাদের মন ইসলামের দিকে টানার চেষ্টা চলছিল, তারা চেয়েছিল সালমান, আবু যার আর পশমি জুব্বা পরা গরিব মুসলমানদের সরিয়ে দেওয়া হোক, তাহলে তারা এসে বসবে, কথা বলবে। এ বিবরণে নাযিল হওয়া অংশ শুরু হয় ১৮:২৭ থেকে, শেষ হয় ১৮:২৯ আয়াতে আগুনের হুঁশিয়ারিতে। বাগাভী ঘটনাটি বলেন শুধু উয়াইনার নামে, তার ইসলাম গ্রহণের আগের সময়ের কথা হিসেবে। তাবারীর কাছে ইবন জুরাইজের একটি সংক্ষিপ্ত রূপও আছে, যিনি বলেন কথাটি তাঁকে জানানো হয়েছে।"
+          },
+          {
+            "en": "A third account names Umayyah ibn Khalaf al-Jumahi: al-Qurtubi relays it from Ibn 'Abbas through Juwaybir from ad-Dahhak, and Ma'arif al-Qur'an from Ibn Marduwayh, again from Ibn 'Abbas. A fourth, Qatadah's in al-Baghawi, is wider: the verse came down about the people of the Suffah, 700 poor men in the Prophet's mosque who went back to no trade or crop, praying a prayer and then waiting for the next. Ma'arif al-Qur'an suggests that all these events may together have been the cause. No chain is graded here.",
+            "bn": "তৃতীয় বিবরণে নাম আসে উমাইয়া ইবন খালাফ জুমাহীর। কুরতুবী তা উদ্ধৃত করেন ইবন আব্বাস থেকে, জুওয়াইবির ও দাহহাকের সূত্রে। মাআরিফুল কুরআন আনে ইবন মারদুওয়াইহ থেকে, সেটিও ইবন আব্বাসের বরাতে। চতুর্থটি কাতাদার, বাগাভীর কাছে পাওয়া, আর এর পরিসর আরও বড়। তাঁর মতে আয়াতটি নাযিল হয়েছিল আসহাবে সুফফা সম্পর্কে। নবীর মসজিদে তাঁরা ছিলেন ৭০০ গরিব মানুষ। ব্যবসা বা খেতখামারে ফিরে যেতেন না। এক নামাজ পড়ে পরের নামাজের অপেক্ষায় থাকতেন। মাআরিফুল কুরআনের ধারণা, এসব ঘটনা মিলেই হয়তো আয়াতটির উপলক্ষ হয়েছে। এখানে কোনো সনদের মান নির্ণয় করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sa'd's Six, and 6:52",
+          "bn": "সা'দের ছয়জন ও ৬:৫২"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ties the verse to 6:52, where Allah forbade the Prophet ﷺ to drive such people away. The sound hadith he cites belongs to that earlier verse. Muslim records it from Sa'd ibn Abi Waqqas (RA) in two wordings (2413), and the shorter reads: \"Sa'd reported: This verse was revealed in relation to six persons and I and Ibn Mas'ud were amongst them. The polytheists said to him (the Holy Prophet): Do not keep such persons near you. It was upon this that (this verse was revealed):\" Drive not away those who call upon their Lord morning and evening desiring only His pleasure\" (vi. 52).\"",
+            "bn": "ইবন কাসীর আয়াতটিকে যুক্ত করেন ৬:৫২-এর সঙ্গে। সেখানে আল্লাহ নবী ﷺ-কে এমন মানুষদের তাড়িয়ে দিতে নিষেধ করেছেন। তিনি যে সহীহ হাদীস আনেন, তা ওই আগের আয়াতটির সঙ্গে সম্পর্কিত। মুসলিম সা'দ ইবন আবী ওয়াক্কাস (রাঃ) থেকে দুটি শব্দরূপে এটি বর্ণনা করেছেন (২৪১৩)। ছোটটি এমন: \"সা'দ বলেন, এ আয়াত নাযিল হয়েছে ছয়জনের ব্যাপারে, আমি আর ইবন মাসঊদ তাদের মধ্যে ছিলাম। মুশরিকরা তাঁকে বলেছিল, এমন লোকদের কাছে রেখো না। এরই প্রেক্ষিতে নাযিল হয়: যারা সকাল-সন্ধ্যা তাদের রবকে ডাকে, শুধু তাঁর সন্তুষ্টি চেয়ে, তাদের তাড়িয়ে দিও না (সূরা ৬, আয়াত ৫২)।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Muslim's longer wording, which Ibn Kathir quotes, names Bilal and a man of Hudhayl as well, and Ibn Kathir notes that al-Bukhari does not have it. At-Tabari tells a sequence, introduced with 'as was mentioned': asked to make the poor rise when the great men came, he considered it, they say, and 6:52 came down; afterwards he would rise when he wished and leave them seated, and this verse followed. Al-Qurtubi, who calls this verse like 6:52, is plain: the Prophet ﷺ did not intend to do it; Allah forbade it, no more than in 39:65, If you associate others, though Allah had protected him from that.",
+            "bn": "মুসলিমের দীর্ঘ শব্দরূপটি ইবন কাসীর উদ্ধৃত করেন। তাতে বিলাল আর হুযাইল গোত্রের এক ব্যক্তির নামও আছে। ইবন কাসীর জানান, বুখারীতে এটি নেই। তাবারী 'যেমন উল্লেখ করা হয়েছে' বলে একটি ধারাবাহিক বিবরণ দেন: বড় লোকেরা এলে গরিবদের উঠিয়ে দেওয়ার অনুরোধ করা হয়েছিল। বর্ণনাকারীরা বলেন, তিনি তা ভেবেছিলেন, তখন ৬:৫২ নাযিল হয়। এরপর তিনি ইচ্ছেমতো উঠে যেতেন আর তাঁরা বসে থাকতেন, তখন এ আয়াত নাযিল হয়। কুরতুবী এ আয়াতকে ৬:৫২-এর মতো বলেন, আর তাঁর কথা স্পষ্ট: নবী ﷺ এমন কিছু করতে চাননি। আল্লাহ শুধু তা নিষেধ করেছেন, যেমন ৩৯:৬৫-এ বলা হয়েছে, যদি আপনি শিরক করেন, অথচ আল্লাহ তাঁকে শিরক থেকে রক্ষা করেছিলেন।"
+          },
+          {
+            "en": "Other reports put words of the Prophet ﷺ on this verse, and none is confirmed here from a graded collection, so they are only mentioned. At-Tabari relays from 'Abd ar-Rahman ibn Sahl ibn Hunayf, and Ibn Kathir from at-Tabarani, an account of his going out after it came down and words of praise he spoke; Qatadah gives the praise as 'it was mentioned to us', al-Baghawi attaches it to the Suffah, and Salman's report closes with a similar saying. Ibn Kathir's narrations on such gatherings, from Ahmad, at-Tayalisi and al-Bazzar, carry no grading. No sound hadith here reports this verse's own revelation.",
+            "bn": "আরও কিছু বর্ণনায় এ আয়াতের সঙ্গে নবী ﷺ-এর কথা জুড়ে দেওয়া হয়েছে। এখানে কোনো মান-নির্ণীত সংকলন থেকে সেগুলো নিশ্চিত হয়নি, তাই শুধু উল্লেখ করা হচ্ছে। তাবারী আবদুর রহমান ইবন সাহল ইবন হুনাইফ থেকে, আর ইবন কাসীর তাবারানী থেকে একটি বিবরণ আনেন: আয়াত নাযিলের পর তাঁর বের হওয়া আর প্রশংসার কিছু কথা। কাতাদা সেই প্রশংসাবাক্য আনেন 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে। বাগাভী তা জুড়েছেন আসহাবে সুফফার সঙ্গে, আর সালমানের বিবরণও শেষ হয় একই রকম এক কথায়। এমন মজলিসের ফজিলত নিয়ে আহমাদ, তায়ালিসী ও বাযযারের যে বর্ণনা ইবন কাসীর আনেন, তাতে মানের উল্লেখ নেই। এ আয়াতের নিজের নাযিল হওয়ার ঘটনা কোনো সহীহ হাদীসে এখানে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes That Pass Beyond Them",
+          "bn": "যে দৃষ্টি তাদের ছাড়িয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Wa-la ta'du 'aynaka 'anhum: and let not your eyes pass beyond them. At-Tabari takes the verb from 'adawtu, I passed beyond it: do not turn your eyes from those you were told to keep yourself with toward others among the disbelievers. He gives Ibn 'Abbas through two chains: do not pass beyond them to others. Ibn Kathir's Ibn 'Abbas names the others: seeking in their place people of rank and wealth. Al-Qurtubi has al-Hasan, through al-Yazidi: toward the children of this world, seeking its adornment; and, as a further view, do not let your eyes look down on them.",
+            "bn": "ওয়ালা তা'দু আইনাকা আনহুম: আপনার দৃষ্টি যেন তাদের ছাড়িয়ে না যায়। তাবারী ক্রিয়াটি নেন আদাওতু থেকে, যার মানে কোনো কিছু পেরিয়ে যাওয়া। অর্থাৎ যাদের সঙ্গে নিজেকে ধরে রাখতে বলা হয়েছে, তাদের থেকে চোখ সরিয়ে কাফেরদের অন্য কারও দিকে নেবেন না। দুই সনদে তিনি ইবন আব্বাসের কথা আনেন: তাদের পেরিয়ে অন্যদের দিকে যাবেন না। ইবন কাসীরের বর্ণনায় ইবন আব্বাস সেই অন্যদের পরিচয়ও দেন: তাদের বদলে মর্যাদা ও সম্পদের মালিকদের খোঁজা। কুরতুবী ইয়াযীদীর সূত্রে হাসানের ব্যাখ্যা আনেন: দুনিয়ার চাকচিক্যের খোঁজে দুনিয়াদারদের দিকে চোখ ফেরানো। আরেকটি মতও তিনি দেন: আপনার চোখ যেন তাদের তুচ্ছ না ভাবে।"
+          },
+          {
+            "en": "Al-Qurtubi also settles a point of grammar. The eyes are the verb's subject, yet the address is to the Prophet ﷺ, as in let not their wealth impress you (9:55), where the wealth is the subject and the person is meant; az-Zajjaj gives the sense: do not turn your sight from them to people of fine appearance and adornment. Turidu zinata l-hayati d-dunya names the pull, which at-Tabari makes the honour of sitting with the idolaters' nobles. As-Sa'di explains why a glance matters: the world's adornment charms the eye and bewitches the mind until the heart forgets Allah's remembrance. Ibn Kathir sets 20:131 beside it.",
+            "bn": "কুরতুবী একটি ব্যাকরণগত প্রশ্নেরও মীমাংসা করেন। বাক্যে ক্রিয়ার কর্তা চোখ, অথচ সম্বোধন নবী ﷺ-এর প্রতি। এ যেন ৯:৫৫-এর মতো: তাদের ধনসম্পদ যেন আপনাকে মুগ্ধ না করে। সেখানে কর্তা ধনসম্পদ, কিন্তু উদ্দেশ্য মানুষটি। যাজ্জাজ অর্থটা খুলে বলেন: তাদের থেকে দৃষ্টি সরিয়ে জাঁকজমক আর সাজসজ্জার লোকদের দিকে নেবেন না। তুরীদু যীনাতাল হায়াতিদ দুনিয়া বলে দেয় টানটা কীসের। তাবারীর মতে তা মুশরিক নেতাদের সঙ্গে বসার সম্মান। এক পলকের দৃষ্টি কেন এত গুরুত্বপূর্ণ, সা'দী তা বোঝান। দুনিয়ার শোভা চোখকে মুগ্ধ করে, বুদ্ধিকে জাদু করে, শেষে অন্তর আল্লাহর জিকির ভুলে যায়। ইবন কাসীর এর পাশে রাখেন ২০:১৩১।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Heedless, or Found So",
+          "bn": "উদাসীন করা, নাকি উদাসীন পাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-la tuti' man aghfalna qalbahu 'an dhikrina: and do not obey him whose heart We have made heedless of Our remembrance. At-Tabari explains it as the man whose heart We occupied, away from Our remembrance, with disbelief and the dominance of wretchedness, who followed his desire and preferred it to obeying his Lord; these, he says, were by report 'Uyaynah, al-Aqra' and their like. Ibn Kathir has a man whom the world has occupied away from religion and the worship of his Lord. Al-Qurtubi's report from Ibn 'Abbas reads it as: whose heart We sealed against tawhid.",
+            "bn": "ওয়ালা তুতি' মান আগফালনা কালবাহু আন যিকরিনা: যার অন্তরকে আমি আমার স্মরণ থেকে উদাসীন করেছি, তার আনুগত্য করবেন না। তাবারীর ব্যাখ্যা: যার অন্তরকে আমি কুফর আর দুর্ভাগ্যের প্রাবল্যে ব্যস্ত রেখে আমার স্মরণ থেকে সরিয়ে দিয়েছি। সে নিজের খেয়ালখুশির পেছনে চলেছে, রবের আনুগত্যের চেয়ে তাকেই বড় করেছে। তিনি বলেন, বর্ণনা অনুযায়ী এরা ছিল উয়াইনা, আকরা ও তাদের মতো লোকেরা। ইবন কাসীরের ব্যাখ্যায় সে এমন লোক, দুনিয়া যাকে দীন আর রবের ইবাদত থেকে ব্যস্ত করে রেখেছে। কুরতুবীর উদ্ধৃত ইবন আব্বাসের বর্ণনায় অর্থ: যার অন্তরে আমি তাওহীদের বিরুদ্ধে মোহর এঁটে দিয়েছি।"
+          },
+          {
+            "en": "Two further readings stand beside these. Al-Qurtubi gives, as a reported view, that aghfalna means We found him heedless, as one says I met him and found him praiseworthy, and cites 'Amr ibn Ma'dikarib telling a tribe: we asked of you and did not find you miserly. As-Sa'di frames it as cause and consequence: the man was heedless of Allah, so Allah punished him by making him heedless of His remembrance. On following desire, as-Sa'di says such a man does whatever his self craves even when it ruins him, having taken his desire as his god (45:23).",
+            "bn": "এর পাশে আরও দুটি ব্যাখ্যা আছে। কুরতুবী একটি মত উদ্ধৃত করেন: আগফালনা মানে আমি তাকে উদাসীন পেয়েছি। যেমন বলা হয়, তার সঙ্গে দেখা হলো আর তাকে প্রশংসার যোগ্য পেলাম। প্রমাণ হিসেবে তিনি আনেন আমর ইবন মা'দিকারিবের কথা, এক গোত্রকে তিনি বলেছিলেন: আমরা তোমাদের কাছে চেয়েছি, তোমাদের কৃপণ পাইনি। সা'দী বিষয়টি দেখেন কারণ আর ফল হিসেবে। লোকটি আল্লাহ থেকে উদাসীন হয়েছিল, তাই আল্লাহ শাস্তি হিসেবে তাকে নিজের জিকির থেকে উদাসীন করে দিয়েছেন। প্রবৃত্তির অনুসরণ প্রসঙ্গে সা'দী বলেন, এমন লোক মন যা চায় তা-ই করে, তাতে নিজের সর্বনাশ হলেও। সে নিজের খেয়ালখুশিকেই ইলাহ বানিয়ে নিয়েছে (৪৫:২৩)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Affair Run Past Its Bounds",
+          "bn": "সীমা ছাড়ানো এক জীবন"
+        },
+        "p": [
+          {
+            "en": "Wa-kana amruhu furuta: and his affair was furut. At-Tabari records the disagreement: lost, said Mujahid; regret, said Dawud; ruin, said Khabbab through as-Suddi; contrary to the truth, said Ibn Zayd. Al-Baghawi puts Qatadah beside Mujahid and adds Muqatil ibn Hayyan's extravagance, al-Farra''s abandoned and al-Akhfash's beyond the limit. Al-Qurtubi offers falling short, going to excess, and going ahead in evil. As-Sa'di reads the affair as the interests of his religion and his world, lost and idle. Ibn Kathir calls his deeds folly, neglect and waste: so do not obey him, love his way or envy him what he has.",
+            "bn": "ওয়া কানা আমরুহু ফুরুতা: আর তার কাজকর্ম ছিল ফুরুত। তাবারী মতভেদটা লিপিবদ্ধ করেন। মুজাহিদের মতে এর মানে বিনষ্ট, দাউদের মতে অনুশোচনা, সুদ্দীর সূত্রে খাব্বাবের মতে ধ্বংস, আর ইবন যায়দের মতে সত্যের বিরোধী। বাগাভী মুজাহিদের পাশে কাতাদাকে রাখেন। সঙ্গে যোগ করেন মুকাতিল ইবন হাইয়ানের মত অপচয়, ফাররার মত পরিত্যক্ত, আর আখফাশের মত সীমালঙ্ঘন। কুরতুবীর কাছে অর্থগুলো হলো: ত্রুটি করা, বাড়াবাড়ি করা, আর মন্দের দিকে আগে বেড়ে যাওয়া। সা'দীর কাছে কাজকর্ম মানে দীন-দুনিয়ার সব স্বার্থ, যা নষ্ট ও অকেজো হয়ে পড়েছে। ইবন কাসীর তার আমলকে বলেন নির্বুদ্ধিতা, অবহেলা আর অপচয়। তাই তার আনুগত্য করবেন না, তার পথ ভালোবাসবেন না, তার যা আছে তা দেখে ঈর্ষাও করবেন না।"
+          },
+          {
+            "en": "At-Tabari's preference joins two of these, loss and ruin, from afrata, to exceed and pass one's measure. The affair of the man made heedless, in showing off, pride and contempt for the believers, was an excess beyond its limit, so he lost the truth and perished. Al-Baghawi, as a reported view, and al-Qurtubi tie the excess to a sentence from the reports: if we accept Islam, the people will. At-Tabari closes with Abu Bakr ibn 'Ayyash: 'Uyaynah ibn Hisn used to boast, saying I, and I.",
+            "bn": "তাবারী এর মধ্যে দুটি অর্থ মিলিয়ে গ্রহণ করেন: বিনষ্ট ও ধ্বংস। শব্দটি তিনি নেন আফরাতা থেকে, মানে মাত্রা ছাড়িয়ে বাড়াবাড়ি করা। যার অন্তর উদাসীন করা হয়েছে, লোক দেখানো, অহংকার আর মুমিনদের তুচ্ছ করায় তার কাজ সীমা ছাড়িয়ে গিয়েছিল। ফলে সত্য তার হাতছাড়া হয়েছে, সে নিজেও ধ্বংস হয়েছে। বাগাভী একটি মত হিসেবে, আর কুরতুবীও, এই বাড়াবাড়িকে জুড়ে দেন বর্ণনার একটি বাক্যের সঙ্গে: আমরা ইসলাম গ্রহণ করলে সব মানুষ ইসলাম গ্রহণ করবে। তাবারী শেষ করেন আবু বকর ইবন আইয়াশের কথায়: উয়াইনা ইবন হিসন 'আমি, আমি' বলে গর্ব করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Company Kept for His Sake",
+          "bn": "শুধু তাঁর জন্য যে সঙ্গ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the verse together. It commands keeping company with the good and struggling with oneself to keep it, even if they are poor, for in their company are benefits beyond counting. The person fit to be obeyed and taken as an imam, he says, is the reverse of the heedless man: his heart is filled with love of Allah, it overflows onto his tongue in remembrance, and he puts his Lord's pleasure before his desire. Ma'arif al-Qur'an heads its comment with a principle, that da'wah and tabligh admit no discrimination, and says such people draw Allah's help.",
+            "bn": "সা'দী আয়াতের শিক্ষাগুলো একসঙ্গে গুছিয়ে দেন। এতে আদেশ আছে ভালো মানুষের সঙ্গ ধরে রাখার, আর সে সঙ্গ টিকিয়ে রাখতে নিজের মনের সঙ্গে লড়াই করার, তারা গরিব হলেও। কারণ তাদের সঙ্গে থাকার উপকার গুনে শেষ করা যায় না। তাঁর মতে যার আনুগত্য করা যায়, যাকে মানুষের ইমাম বানানো যায়, সে ওই উদাসীন লোকের ঠিক উল্টো। তার অন্তর আল্লাহর মহব্বতে ভরা, আর সে মহব্বত জিভে উপচে পড়ে জিকির হয়ে। নিজের খেয়ালের আগে সে রাখে রবের সন্তুষ্টি। মাআরিফুল কুরআন এ আয়াতের আলোচনা শুরু করে একটি নীতি দিয়ে: দাওয়াত ও তাবলীগে কোনো বৈষম্য চলে না। তার মতে এমন মানুষদের দিকেই আল্লাহর সাহায্য আসে।"
+          },
+          {
+            "en": "The reports name men of Quraysh and of the Arab tribes, and al-Baghawi places 'Uyaynah's request before he accepted Islam. The verse itself names no one. It describes the heedless heart in those it rebuked, and it licenses nothing against any living person or community; it gives no reader the right to call a neighbour heedless or to rank believers by their clothes. What the Prophet ﷺ is told to say to such people comes next, at 18:29, and the parable of the two men at 18:32 shows the same pride in another setting.",
+            "bn": "বর্ণনাগুলোতে কুরাইশ আর আরব গোত্রের কিছু লোকের নাম আসে, আর বাগাভী উয়াইনার দাবিটিকে রাখেন তার ইসলাম গ্রহণের আগের সময়ে। আয়াত নিজে কারও নাম নেয় না। যাদের তিরস্কার করা হয়েছে, তাদের উদাসীন অন্তরের বর্ণনা দেয় মাত্র। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীকে উদাসীন বলে দাগানোর, কিংবা পোশাক দেখে মুমিনদের ছোট-বড় করার অধিকারও কোনো পাঠককে দেয় না। এমন লোকদের নবী ﷺ কী বলবেন, তা আসে পরের আয়াতে, ১৮:২৯-এ। আর ১৮:৩২-এ দুই ব্যক্তির দৃষ্টান্তে একই অহংকার দেখা যায় অন্য এক পটভূমিতে।"
+          }
+        ]
+      }
+    ]
+  },
   "18:29": {
     "sections": [
       {
