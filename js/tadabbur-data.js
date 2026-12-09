@@ -51609,6 +51609,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your appointment with Allah is fixed and will not move by an hour. Do not let its delay deceive you; use the time still given to repent and prepare.",
     "lessonBn": "আল্লাহর ঠিক করে দেওয়া আপনার সময় স্থির হয়ে আছে, এক মুহূর্তও নড়বে না। তার দেরি দেখে ধোঁকায় পড়বেন না। যে সময়টুকু এখনো হাতে আছে, তাতে তওবা করুন, প্রস্তুতি নিন।"
+  },
+  "34:18": {
+    "reflectionEn": "Between Saba' and the land that was blessed, the road ran through town after town, each one in sight as the last fell behind. A traveller rested at midday in one and slept the night in the next. He carried no food and no waterskin, and he feared neither hunger nor anyone's wrong. Nothing here is a wonder. It is an ordinary road made easy, a journey measured to a person's need, and then a word: travel it, by night or by day, in safety. The next verse tells what they did with it. They asked for the distances to be made longer. So I look at my own road. How many easy stages do I pass each day without asking who placed them there?",
+    "reflectionBn": "সাবা আর বরকতময় ভূমির মাঝখানে পথটা চলে গিয়েছিল এক জনপদ থেকে আরেক জনপদে। পেছনেরটা চোখের আড়াল হতেই সামনেরটা দেখা যেত। মুসাফির দুপুরে জিরিয়ে নিত এক গ্রামে, রাত কাটাত পরেরটায়। সঙ্গে খাবার নিতে হতো না, পানির মশকও না। ক্ষুধার ভয় ছিল না, কারও জুলুমের ভয়ও না। এর মধ্যে অলৌকিক কিছু নেই। আছে একটা সাধারণ পথ, যাকে সহজ করে দেওয়া হয়েছে, মানুষের প্রয়োজন মেপে সাজানো একটা সফর, তারপর একটা কথা: রাতে হোক বা দিনে, নিরাপদে চলো। পরের আয়াত বলে, তারা এর বদলে কী চাইল। তারা চাইল দূরত্বগুলো আরও লম্বা হোক। তাই নিজের পথের দিকে তাকাই। প্রতিদিন কত সহজ মনজিল পার হয়ে যাই, অথচ একবারও ভাবি না, কে এগুলো সেখানে বসিয়ে রেখেছেন?",
+    "pointsEn": [
+      "Which everyday ease, a safe street, food within reach, water that simply runs, have I stopped counting as a blessing?",
+      "When something in my life is measured exactly to my need, do I thank the One who measured it, or start wanting it harder and grander?",
+      "Have I ever, in my own way, asked for the distances to be lengthened, turning from what is near and easy because it no longer impressed me?",
+      "If I were asked what my safety and my provision are for, what would my days say in answer?",
+      "Whose road could I make a little safer or easier this week, as mine has been made for me?"
+    ],
+    "pointsBn": [
+      "নিরাপদ রাস্তা, হাতের কাছে খাবার, কল খুললেই পানি: রোজকার কোন সহজ জিনিসকে আমি আর নিয়ামত বলে গুনি না?",
+      "জীবনের কোনো কিছু যখন ঠিক আমার প্রয়োজন মেপে আসে, আমি কি যিনি মেপে দিয়েছেন তাঁর শোকর করি, নাকি সেটাকে আরও কঠিন, আরও জাঁকালো চাইতে শুরু করি?",
+      "কাছের আর সহজ জিনিস আর মুগ্ধ করে না বলে মুখ ফিরিয়ে নিয়ে আমি কি কখনো নিজের মতো করে দূরত্ব বাড়িয়ে দেওয়ার দোয়া করেছি?",
+      "কেউ যদি জিজ্ঞেস করে আমার নিরাপত্তা আর রিযিক কীসের জন্য, আমার দিনগুলো কী উত্তর দেবে?",
+      "আমার পথ যেমন আমার জন্য সহজ করে দেওয়া হয়েছে, এ সপ্তাহে কার পথ আমি একটু নিরাপদ বা সহজ করে দিতে পারি?"
+    ],
+    "lessonEn": "Safety, provision and an easy road are blessings in themselves; notice them and thank Allah for them before you grow tired of them.",
+    "lessonBn": "নিরাপত্তা, রিযিক আর সহজ পথ নিজেরাই একেকটা নিয়ামত। এগুলোর প্রতি বিরক্তি আসার আগেই এগুলো খেয়াল করুন আর এর জন্য আল্লাহর শোকর আদায় করুন।"
   }
 };
 

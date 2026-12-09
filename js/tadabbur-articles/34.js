@@ -1055,6 +1055,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Further Gift, Told Late",
+          "bn": "পরে বলা আরেক নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "The story of Saba' has already reached its ruin. Verse 34:15 set out the two gardens and the command to eat and give thanks; 34:16 sent the flood of the dam; 34:17 closed with a question: and do We repay any but the ungrateful? Then the account steps back. Wa ja'alna bainahum wa baina l-qura llati barakna fiha qura zahiratan: and We placed between them and the towns We had blessed towns that could be seen. The verse does not move the story on. It adds to the list of what had been given.",
+            "bn": "সাবার কাহিনি ততক্ষণে ধ্বংস পর্যন্ত পৌঁছে গেছে। ৩৪:১৫ আয়াতে এসেছে দুই বাগান আর খাওয়া ও শোকর করার আদেশ। ৩৪:১৬ আয়াতে নেমেছে বাঁধভাঙা বন্যা। ৩৪:১৭ আয়াত শেষ হয়েছে একটি প্রশ্নে: অকৃতজ্ঞ ছাড়া আর কাকে আমি এমন প্রতিদান দিই? এরপর বর্ণনা এক কদম পিছিয়ে যায়। ওয়া জাআলনা বাইনাহুম ওয়া বাইনাল কুরাল্লাতী বারাকনা ফীহা কুরা যাহিরাহ: তাদের আর আমার বরকত দেওয়া জনপদগুলোর মাঝে আমি এমন সব জনপদ বসিয়েছিলাম, যা চোখে পড়ত। আয়াতটি কাহিনিকে সামনে নেয় না। যা দেওয়া হয়েছিল, তার তালিকায় আরেকটি যোগ করে।"
+          },
+          {
+            "en": "At-Tabari introduces it as Allah telling of the blessing He had given these people who wronged themselves. Ma'arif al-Qur'an calls it yet another blessing given to Saba'. Ibn Kathir opens with a picture of the life they had: comfort and plenty, easy lands and safe places, villages close together and joined, with many trees, crops and fruits, so that their traveller needed to carry neither provision nor water. The verse has four parts: the blessed towns, the visible towns between, the measured journey, and the command to travel in safety.",
+            "bn": "তাবারী শুরুতেই বলেন, যে লোকেরা নিজেদের উপর যুলম করেছিল, তাদের দেওয়া নিয়ামতের খবর আল্লাহ এখানে দিচ্ছেন। মাআরিফুল কুরআনের ভাষায়, সাবার লোকদের উপর এ আরেকটি নিয়ামত। ইবন কাসীর তাদের জীবনের একটা ছবি এঁকে শুরু করেন: সুখ আর প্রাচুর্য, সহজ দেশ আর নিরাপদ জায়গা, কাছাকাছি গায়ে গায়ে লাগা গ্রাম, তাতে প্রচুর গাছ, ফসল আর ফল। ফলে তাদের মুসাফিরকে খাবার বা পানি বয়ে নিতে হতো না। আয়াতের চারটি অংশ: বরকতময় জনপদ, মাঝের দৃশ্যমান জনপদ, মেপে দেওয়া সফর, আর নিরাপদে চলার আদেশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ash-Sham, the Holy Land, or San'a",
+          "bn": "শাম, পবিত্র ভূমি, নাকি সানআ"
+        },
+        "p": [
+          {
+            "en": "Which were the towns We had blessed? Most early authorities named one land. Ibn Kathir lists Mujahid, al-Hasan, Sa'id ibn Jubayr, Zayd ibn Aslam through Malik, Qatada, ad-Dahhak, as-Suddi, Ibn Zayd and others as saying: the towns of ash-Sham, meaning that Saba' travelled from Yemen to ash-Sham through visible, connected villages. At-Tabari gives this as his own reading and supports it with chains to Mujahid and Qatada. Al-Baghawi says the same and names the blessing: water and trees. The Muyassar marks both ends: the people of Saba', in Yemen, and the blessed towns, ash-Sham.",
+            "bn": "বরকত দেওয়া জনপদগুলো কোথায়? প্রথম যুগের বেশির ভাগ আলিম একটি ভূমির নাম নিয়েছেন। ইবন কাসীর মুজাহিদ, হাসান, সাঈদ ইবন জুবাইর, মালিকের সূত্রে যায়দ ইবন আসলাম, কাতাদা, দাহহাক, সুদ্দী, ইবন যায়দ ও আরও অনেকের নাম দিয়ে বলেন, তাঁদের মতে এগুলো শামের জনপদ। অর্থাৎ সাবার লোকেরা ইয়েমেন থেকে শামে যেত চোখে পড়া, গায়ে গায়ে লাগা গ্রামের ভেতর দিয়ে। তাবারী এটিকেই নিজের ব্যাখ্যা হিসেবে নেন এবং মুজাহিদ ও কাতাদা পর্যন্ত সনদ দিয়ে তা সমর্থন করেন। বাগাভীও শামের কথা বলেন, আর বরকতের নামও দেন: পানি আর গাছ। মুয়াসসার দুই মাথাই চিহ্নিত করে: এক দিকে ইয়েমেনের সাবাবাসী, অন্য দিকে বরকতময় জনপদ শাম।"
+          },
+          {
+            "en": "Al-Qurtubi opens with al-Hasan, who said the verse means between Yemen and ash-Sham; in al-Qurtubi's text the blessed towns are then given as ash-Sham, al-Urdunn and Filastin. Ma'arif al-Qur'an says the phrase probably means the countryside of Syria, because in several verses of the Qur'an the descent of mercy is tied to that land; it names none of those verses, and neither does this page. It places the road between the city of Ma'arib and Syria, a long and uneven way in the conditions of that time.",
+            "bn": "কুরতুবী শুরু করেন হাসানের কথা দিয়ে: আয়াতের অর্থ ইয়েমেন আর শামের মাঝখান। এরপর কুরতুবীর লেখায় বরকতময় জনপদের নাম আসে শাম, উরদুন আর ফিলিস্তিন। মাআরিফুল কুরআন বলে, কথাটি সম্ভবত সিরিয়ার গ্রামাঞ্চল বোঝায়, কারণ কুরআনের একাধিক আয়াতে রহমত নেমে আসার কথা বিশেষভাবে ওই দেশের সঙ্গে জোড়া। কোন কোন আয়াত, মাআরিফ তা বলেনি, এ লেখাও বলছে না। মাআরিফের হিসাবে পথটা ছিল মাআরিব শহর থেকে সিরিয়া পর্যন্ত। সে যুগের অবস্থায় এ পথ ছিল লম্বা আর উঁচুনিচু।"
+          },
+          {
+            "en": "Two other answers stand beside it. At-Tabari records, as said by some, that the blessed towns meant Bayt al-Maqdis, and gives a chain to Ibn 'Abbas (RA): the land We blessed is the holy land. Ibn Kathir has it from Ibn 'Abbas through al-'Awfi in the words Bayt al-Maqdis. The third moves the towns south: Ibn Kathir reports Wahb ibn Munabbih saying they were villages in San'a, and Abu Malik the same. As-Sa'di leans this way: the apparent meaning, he says, is the villages of San'a, said by more than one of the early generations; and it is said, ash-Sham. At-Tabari and as-Sa'di lean opposite ways; the question stays open.",
+            "bn": "এর পাশে আরও দুটি উত্তর আছে। তাবারী কারও কারও মত হিসেবে উল্লেখ করেন যে বরকতময় জনপদ মানে বাইতুল মাকদিস, আর ইবন আব্বাস (রাঃ) পর্যন্ত সনদ দেন: যে ভূমিতে আমি বরকত দিয়েছি, তা পবিত্র ভূমি। ইবন কাসীর আওফীর সূত্রে ইবন আব্বাস থেকে একই কথা আনেন, শব্দটা সেখানে বাইতুল মাকদিস। তৃতীয় উত্তর জনপদগুলোকে দক্ষিণে নিয়ে যায়। ইবন কাসীর জানান, ওয়াহব ইবন মুনাব্বিহ বলেছেন এগুলো সানআর গ্রাম, আবু মালিকও তা-ই বলেছেন। সা'দী এ দিকেই ঝোঁকেন। তাঁর কথায়, বাহ্যত এগুলো সানআর গ্রাম, সালাফের একাধিকজন তা বলেছেন, আর বলা হয়, এ হলো শাম। তাবারী আর সা'দী দুই দিকে ঝুঁকেছেন। প্রশ্নটা এখানে খোলাই থাকছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Next Town in View",
+          "bn": "সামনের গ্রাম চোখের সামনেই"
+        },
+        "p": [
+          {
+            "en": "Then qura zahiratan, towns that were zahira. Each reading of the word comes with a name. Qatada, in at-Tabari, says: connected. Al-Hasan says: villages joined to one another, and he pictures the traveller setting out in the morning, taking his midday rest in one village, then moving on in the afternoon to lodge for the night in another. Ibn 'Abbas, through al-'Awfi, says they were Arab villages between al-Madina and ash-Sham, and ad-Dahhak says the same. Mujahid, in at-Tabari's chain, answers with a single word, as-sarawat, which at-Tabari records without explaining.",
+            "bn": "এরপর কুরা যাহিরাহ, অর্থাৎ যাহির জনপদ। শব্দটির প্রতিটি ব্যাখ্যার সঙ্গে একজনের নাম জড়িয়ে আছে। তাবারীতে কাতাদা বলেন: পরস্পর যুক্ত। হাসান বলেন: একটার সঙ্গে আরেকটা লাগোয়া গ্রাম। তিনি মুসাফিরের ছবিও আঁকেন। সকালে বের হয়ে সে দুপুরের বিশ্রাম নেয় এক গ্রামে, বিকেলে আবার রওনা দিয়ে রাতের আশ্রয় নেয় আরেক গ্রামে। আওফীর সূত্রে ইবন আব্বাস বলেন, এগুলো মদীনা আর শামের মাঝের আরব গ্রাম, দাহহাকও একই কথা বলেন। তাবারীর সনদে মুজাহিদের উত্তর একটিমাত্র শব্দ: আস-সারাওয়াত। তাবারী শব্দটি উদ্ধৃত করেছেন, কোনো ব্যাখ্যা দেননি।"
+          },
+          {
+            "en": "Al-Qurtubi adds two more. Al-Mubarrad took zahira to mean raised. Others said the towns were called zahira because they showed themselves: when you left one, the next appeared to you, so they were known, as one says of a matter that it is zahir, meaning known. Al-Baghawi has the same sense: connected, the second showing from the first because it was so near. Ibn Kathir: plain and clear, known to travellers. The Muyassar: towns joined together, each seen from the next.",
+            "bn": "কুরতুবী আরও দুটি অর্থ যোগ করেন। মুবাররাদের মতে যাহিরাহ মানে উঁচু। অন্যরা বলেছেন, জনপদগুলোকে যাহিরাহ বলা হয়েছে কারণ সেগুলো নিজেরাই দেখা দিত। একটা থেকে বের হলেই পরেরটা চোখে পড়ত, তাই সেগুলো ছিল চেনা। আরবিতে কোনো বিষয়কে যাহির বললে বোঝায় তা জানা। বাগাভীর অর্থও কাছাকাছি: পরস্পর যুক্ত, এত কাছে যে প্রথমটা থেকেই দ্বিতীয়টা দেখা যেত। ইবন কাসীর বলেন: স্পষ্ট, পরিষ্কার, মুসাফিরদের চেনা। মুয়াসসার বলে: গায়ে গায়ে লাগা শহর, একটা থেকে আরেকটা দেখা যায়।"
+          },
+          {
+            "en": "The commentators also relay figures, marked as reports. Al-Qurtubi, explaining the blessing, gives under 'it was said' 4,700 villages, blessed with trees, fruit and water, and adds that the blessing may instead lie in their great number. Al-Baghawi gives the same count, also as something said, of connected villages from Saba' to ash-Sham. Al-Qurtubi relays a further report: a village with a market at every mile, and that this was the cause of the road's safety. Nothing on this page rests on the figures.",
+            "bn": "তাফসীরকারেরা কিছু সংখ্যাও আনেন, তবে বর্ণনা হিসেবে চিহ্নিত করেই। কুরতুবী বরকতের ব্যাখ্যায় 'বলা হয়েছে' বলে আনেন ৪,৭০০ গ্রামের কথা, যেগুলোতে গাছ, ফল আর পানির বরকত ছিল। সঙ্গে যোগ করেন, বরকত হয়তো ছিল এদের বিপুল সংখ্যাতেই। বাগাভীও 'বলা হয়েছে' বলে একই সংখ্যা দেন, সাবা থেকে শাম পর্যন্ত গায়ে গায়ে লাগা গ্রাম। কুরতুবী আরেকটি বর্ণনাও আনেন: প্রতি মাইলে বাজারসহ একটা করে গ্রাম ছিল, আর এটাই ছিল পথের নিরাপত্তার কারণ। এ লেখার কোনো কথা এসব সংখ্যার উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Half a Day Between Stops",
+          "bn": "দুই মনজিলের মাঝে আধা দিন"
+        },
+        "p": [
+          {
+            "en": "Wa qaddarna fiha s-sayr: and We measured out the journey in them. At-Tabari explains it as travel set in measure, from stopping-place to stopping-place and village to village, so that they halted only in a village and set out only from a village. Al-Qurtubi gives the measure: half a day between every two villages, so that the midday rest fell in one and the night in the next. Al-Baghawi has the same half day. Ma'arif al-Qur'an fills in the day: leave in the morning, stop to eat or rest, set off after Zuhr, and reach the next stage by sundown.",
+            "bn": "ওয়া কাদ্দারনা ফীহাস সাইর: আর আমি সেগুলোর মাঝে সফর মেপে দিয়েছিলাম। তাবারী বোঝান, সফরটা ছিল মাপা, এক মনজিল থেকে আরেক মনজিল, এক গ্রাম থেকে আরেক গ্রাম। তারা থামত কেবল কোনো গ্রামে, রওনাও দিত কোনো গ্রাম থেকেই। কুরতুবী মাপটা বলে দেন: প্রতি দুই গ্রামের মাঝে আধা দিনের পথ, যাতে দুপুরের বিশ্রাম হয় এক গ্রামে আর রাত কাটে পরেরটায়। বাগাভীতেও একই আধা দিন। মাআরিফুল কুরআন পুরো দিনটা সাজিয়ে দেখায়: সকালে বের হওয়া, পথে থেমে খাওয়া বা জিরিয়ে নেওয়া, যোহরের পর আবার রওনা, আর সূর্য ডোবার আগে পরের মনজিলে পৌঁছানো।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a line about people. A person pushes hard on a journey, he says, only for lack of provision and water and for fear of the road; when he finds provision and safety, he does not burden himself, and halts where he likes. As-Sa'di reads the measure from the traveller's side: a set journey that they knew and could judge by, so that they did not lose their way through nights and days. His reason: Allah knew their need, in their trade and their earnings, for the blessed land, and prepared the means that made reaching it easy.",
+            "bn": "এরপর কুরতুবী মানুষের স্বভাব নিয়ে একটি কথা যোগ করেন। তাঁর কথায়, সফরে মানুষ প্রাণপণে ছোটে কেবল তখনই, যখন খাবার আর পানি থাকে না, কিংবা পথের ভয় থাকে। খাবার আর নিরাপত্তা পেলে সে নিজের উপর কষ্ট চাপায় না, যেখানে ইচ্ছা থেমে যায়। সা'দী মাপটাকে দেখেন মুসাফিরের দিক থেকে। এমন নির্দিষ্ট সফর, যা তারা চিনত আর যার হিসাব ধরে চলতে পারত, ফলে রাতে-দিনে পথ হারাত না। তাঁর দেওয়া কারণ: আল্লাহ জানতেন, ব্যবসা আর রোজগারের জন্য বরকতময় ভূমিতে যাওয়া তাদের দরকার। তাই সেখানে পৌঁছানো সহজ করার সব উপায় তিনি তাদের জন্য তৈরি করে দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Basket and a Spindle",
+          "bn": "মাথায় ঝুড়ি, হাতে চরকা"
+        },
+        "p": [
+          {
+            "en": "The early commentators fixed the plenty in one image. At-Tabari has it from al-Hasan, through Abu Raja': a woman would set her basket on her head and busy her hands with her spindle, and she would not reach her house before the basket was full of every kind of fruit. Qatada gives it with 'it was mentioned to us': it filled with fruit before she returned to her family, without her picking anything. Ibn Zayd adds that she spent the night in a village carrying neither provision nor water for the way to ash-Sham.",
+            "bn": "প্রাচুর্যের কথাটা প্রথম যুগের মুফাসসিরেরা একটি ছবিতে ধরে রেখেছেন। তাবারী আবু রাজার মাধ্যমে হাসান থেকে আনেন: এক নারী মাথায় ঝুড়ি রেখে হাতে চরকা কাটতে কাটতে চলত। ঘরে পৌঁছার আগেই ঝুড়িটা নানা রকম ফলে ভরে যেত। কাতাদা কথাটা বলেন 'আমাদের কাছে বলা হয়েছে' দিয়ে শুরু করে: পরিবারের কাছে ফেরার আগেই ঝুড়ি ফলে ভরে যেত, অথচ সে নিজে একটা ফলও পাড়েনি। ইবন যায়দ যোগ করেন, সে রাত কাটাত কোনো গ্রামে, আর শাম পর্যন্ত পথের জন্য খাবার বা পানি কিছুই বয়ে নিত না।"
+          },
+          {
+            "en": "Qatada adds the traveller: a man would set out carrying neither provision nor waterskin, because of what had been spread out for that people. Al-Qurtubi relays the woman and her basket from al-Hasan, and al-Baghawi from Qatada, each adding that the whole way between Yemen and ash-Sham was like that. These are reports from the early generations, not hadith, and the image is theirs. Its point holds without pressing the details: the fruit came to the traveller rather than the traveller going in search of it, and the road carried its own food.",
+            "bn": "কাতাদা মুসাফিরের কথাও যোগ করেন: কোনো পুরুষ সফরে বের হতো খাবার বা পানির মশক ছাড়াই, কারণ সে জাতির জন্য সবকিছু বিছিয়ে রাখা ছিল। কুরতুবী ঝুড়ির কাহিনিটা আনেন হাসান থেকে, বাগাভী কাতাদা থেকে। দুজনেই যোগ করেন, ইয়েমেন থেকে শাম পর্যন্ত গোটা পথটাই ছিল এমন। এগুলো প্রথম যুগের আলিমদের বর্ণনা, হাদীস নয়। ছবিটাও তাঁদের আঁকা। খুঁটিনাটি নিয়ে টানাটানি না করলেও মূল কথাটা ঠিক থাকে: মুসাফিরকে ফল খুঁজতে যেতে হতো না, ফলই তার কাছে আসত। পথ নিজেই নিজের খাবার বয়ে চলত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command That Reports",
+          "bn": "যে আদেশ আসলে খবর"
+        },
+        "p": [
+          {
+            "en": "Siru fiha layaliya wa ayyaman aminin: travel in them, nights and days, in safety. Who says this? At-Tabari supplies the missing words: and We said to them, travel in these villages between your towns and the blessed towns. Al-Qurtubi agrees that 'We said' is implied, then names the kind of command: a command of enabling. They travelled where and when they wished, so it is a command in the sense of a report. Al-Baghawi gives both, the second under 'it was said': We enabled them to travel, and they travelled.",
+            "bn": "সীরূ ফীহা লায়ালিয়া ওয়া আইয়ামান আমিনীন: সেগুলোর মাঝে রাতে ও দিনে নিরাপদে চলো। কথাটা কে বলছে? তাবারী উহ্য শব্দগুলো জুড়ে দেন: আর আমি তাদের বলেছিলাম, তোমাদের জনপদ আর বরকতময় জনপদের মাঝের এসব গ্রামে চলাফেরা করো। কুরতুবীও মানেন যে 'আমি বলেছিলাম' কথাটা উহ্য আছে। এরপর তিনি আদেশের ধরনটা চিনিয়ে দেন: এ হলো সুযোগ করে দেওয়ার আদেশ। তারা যেখানে ও যখন ইচ্ছা, নিরাপদে চলে যেত। তাই এটি এমন আদেশ, যার অর্থ আসলে খবর। বাগাভী দুটিই রাখেন, দ্বিতীয়টি 'বলা হয়েছে' বলে: আমি তাদের চলার সামর্থ্য দিয়েছিলাম, আর তারা চলত।"
+          },
+          {
+            "en": "The two nouns carry no article: nights and days, not the nights and the days. Al-Qurtubi says the indefinite form points to the shortness of their journeys, since they had no need of long travel when what they needed was along the way. The Muyassar and al-Baghawi both read the phrase as at any time you wish, by night or by day. A road safe only in daylight is half a road. This road was open at every hour, and the hour was the traveller's to choose.",
+            "bn": "লায়ালী আর আইয়াম, দুটি শব্দই অনির্দিষ্ট রূপে এসেছে, নির্দিষ্ট রাত বা নির্দিষ্ট দিন বোঝায়নি। কুরতুবী বলেন, এই অনির্দিষ্ট রূপ তাদের সফর যে ছোট ছিল সেদিকে ইঙ্গিত করে। যা দরকার তা পথেই পাওয়া যেত, তাই লম্বা সফরের প্রয়োজন পড়ত না। মুয়াসসার আর বাগাভী দুজনেই অর্থ করেন: রাতে হোক বা দিনে, যখন ইচ্ছা। যে পথ শুধু দিনের আলোয় নিরাপদ, সে পথ অর্ধেক পথ। এ পথ খোলা ছিল প্রতিটি প্রহরে, আর কোন প্রহরে চলবে, সেটা মুসাফির নিজেই ঠিক করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe From Hunger and Wrong",
+          "bn": "ক্ষুধা আর জুলুমের ভয় নেই"
+        },
+        "p": [
+          {
+            "en": "Aminin, in safety. At-Tabari names what they did not fear: hunger, thirst, or wrong from anyone. Qatada, in his chain, says they feared neither wrong nor hunger, setting out in the morning to rest at midday and in the afternoon to spend the night in a village of gardens and a river. The Muyassar adds the enemy: they feared no enemy, and no hunger or thirst. Ibn Zayd says simply that there was no fear in it. Ibn Kathir: safety was theirs on the road by night and by day.",
+            "bn": "আমিনীন, নিরাপদে। তাবারী বলে দেন, তারা কীসের ভয় পেত না: ক্ষুধা, তৃষ্ণা, কিংবা কারও জুলুম। তাঁর সনদে কাতাদা বলেন, তারা জুলুম বা ক্ষুধার ভয় করত না। সকালে বের হয়ে দুপুরে জিরোত, বিকেলে বের হয়ে রাত কাটাত বাগান আর নদীওয়ালা কোনো গ্রামে। মুয়াসসার শত্রুর কথা যোগ করে: শত্রুর ভয় ছিল না, ক্ষুধা-তৃষ্ণার ভয়ও না। ইবন যায়দ সংক্ষেপে বলেন, সেখানে কোনো ভয় ছিল না। ইবন কাসীরের কথায়, রাতে-দিনে সফরে নিরাপত্তা তাদের জন্য নিশ্চিত ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi relays from Qatada a stronger picture: they travelled four months' journey in safety, none disturbing another, and if a man met his father's killer he would not stir against him. Ma'arif al-Qur'an counts the security as a third blessing: theft and highway robbery were unknown, and one could travel at any hour without concern. As-Sa'di: this is of the completeness of Allah's blessing on them, that He made them safe from fear. Provision without safety would still have left a hard road.",
+            "bn": "কুরতুবী কাতাদা থেকে আরও জোরালো একটি ছবি আনেন: তারা ৪ মাসের পথ নিরাপদে পাড়ি দিত, কেউ কাউকে উত্যক্ত করত না। কেউ বাবার হত্যাকারীর মুখোমুখি হলেও তার দিকে হাত বাড়াত না। মাআরিফুল কুরআন এই নিরাপত্তাকে তৃতীয় নিয়ামত হিসেবে গোনে: চুরি আর রাহাজানি সেখানে অজানা ছিল, যে কোনো সময় নিশ্চিন্তে সফর করা যেত। সা'দীর কথায়, আল্লাহ যে তাদের ভয় থেকে নিরাপদ রেখেছিলেন, এ তাদের উপর তাঁর নিয়ামতের পরিপূর্ণতার অংশ। নিরাপত্তা না থাকলে খাবার থাকা সত্ত্বেও পথটা কঠিনই থেকে যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then They Asked for Distance",
+          "bn": "তবু তারা চাইল দূরত্ব"
+        },
+        "p": [
+          {
+            "en": "The next verse tells what followed: and they said, our Lord, lengthen the distance between our journeys, and they wronged themselves, so We made them tales and scattered them utterly (34:19). Ibn Kathir, taking the two verses together, reports from Ibn 'Abbas, Mujahid, al-Hasan and others that they wanted long stretches of empty wilderness, carrying provisions through heat and fear. Al-Baghawi, on this verse, says they grew insolent and did not bear well-being with patience. The page on 34:16 already points here, and 34:20 follows the thread.",
+            "bn": "পরের আয়াত বলে এরপর কী হলো: তারা বলল, হে আমাদের রব, আমাদের সফরের মাঝের দূরত্ব বাড়িয়ে দিন। তারা নিজেদের উপর যুলম করল। ফলে আমি তাদের বানিয়ে দিলাম লোকের মুখের গল্প, আর তাদের পুরোপুরি ছিন্নভিন্ন করে দিলাম (৩৪:১৯)। ইবন কাসীর দুটি আয়াত একসঙ্গে আলোচনা করে ইবন আব্বাস, মুজাহিদ, হাসান ও অন্যদের থেকে জানান: তারা চেয়েছিল জনমানবহীন লম্বা প্রান্তর, যেখানে খাবার বয়ে নিতে হয়, যেতে হয় গরমে আর ভয়ে। বাগাভী এ আয়াতেই বলেন, তারা অহংকারী হয়ে উঠল, সুখ-শান্তিতে ধৈর্য রাখতে পারল না। ৩৪:১৬ আয়াতের লেখা আগেই এদিকে ইশারা করেছে, আর ৩৪:২০ আয়াত সূত্রটা এগিয়ে নেয়।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it. Under the next verse, Ibn Kathir relays from Imam Ahmad a narration of Sa'd ibn Abi Waqqas (RA) on the believer's thanks and patience, without a grading; it is only noted here. He also records the saying of Mutarrif: 'How blessed is the grateful, patient servant. If he is given something, he gives thanks, and if he is tested, he bears it with patience.' The passage itself closes on the same two words: signs for everyone patient and grateful.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। পরের আয়াতের আলোচনায় ইবন কাসীর ইমাম আহমাদ থেকে সা'দ ইবন আবী ওয়াক্কাস (রাঃ)-এর একটি বর্ণনা আনেন, বিষয় মুমিনের শোকর আর সবর। সেখানে এর কোনো মান উল্লেখ নেই, তাই এখানে শুধু তার উল্লেখটুকুই থাকল। তিনি মুতাররিফের একটি কথাও এনেছেন: 'কতই না সৌভাগ্যবান সেই কৃতজ্ঞ, ধৈর্যশীল বান্দা! তাকে কিছু দেওয়া হলে সে শোকর করে, আর পরীক্ষায় ফেলা হলে সবর করে।' সাবার কাহিনিও শেষ হয় এই দুই শব্দে: প্রত্যেক ধৈর্যশীল, কৃতজ্ঞের জন্য নিদর্শন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a past people, Saba', given a safe and easy road. It sets no penalty and licenses nothing against any living person or community. Yemen, San'a, ash-Sham, Bayt al-Maqdis, al-Urdunn and Filastin stand here as the commentators name them, points on an old trade road, with no bearing on any land or state today; the page on 34:16 says the same of Saba's descendants. The question left is mine: which easy stages carry my days, and do I thank the One who set them?",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: অতীতের এক জাতি, সাবা, যাদের নিরাপদ আর সহজ একটা পথ দেওয়া হয়েছিল। এতে কোনো শাস্তির বিধান নেই, আর আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। ইয়েমেন, সানআ, শাম, বাইতুল মাকদিস, উরদুন আর ফিলিস্তিন, এ নামগুলো এখানে এসেছে তাফসীরকারেরা যেভাবে বলেছেন সেভাবে, এক পুরোনো বাণিজ্যপথের ঠিকানা হিসেবে। আজকের কোনো দেশ বা রাষ্ট্রের সঙ্গে এর সম্পর্ক নেই। ৩৪:১৬ আয়াতের লেখা সাবার বংশধরদের ব্যাপারেও একই কথা বলে। প্রশ্নটা থেকে যায় আমার কাছে: কোন সহজ মনজিলগুলো আমার দিনগুলোকে বয়ে নিয়ে যায়, আর যিনি সেগুলো বসিয়েছেন, আমি কি তাঁর শোকর করি?"
+          }
+        ]
+      }
+    ]
+  },
   "34:21": {
     "sections": [
       {
