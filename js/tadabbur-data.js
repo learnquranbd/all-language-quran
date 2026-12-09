@@ -46637,6 +46637,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count beauty among Allah's gifts: notice the delight He placed in ordinary things, morning and evening, and thank Him for it without turning it into pride.",
     "lessonBn": "সৌন্দর্যকেও আল্লাহর দানের মধ্যে গুনুন। সকাল-সন্ধ্যার সাধারণ জিনিসে তিনি যে আনন্দ রেখেছেন তা খেয়াল করুন, আর অহংকারে না গিয়ে তার জন্য তাঁর শুকরিয়া আদায় করুন।"
+  },
+  "15:92": {
+    "reflectionEn": "Three Arabic words, and the first is an oath: so by your Lord, We will surely question them all. It comes straight after those who cut the Book into pieces, and the next verse names the subject: what they used to do. Not what they said about it, not what they meant to do, but what they did. The question is put by the One who already knows every answer, so it is not asked to find anything out. It is asked so that a person stands face to face with their own record. I prepare with care for the questions people put to me: the interview, the exam, the difficult conversation. How much have I prepared for this one?",
+    "reflectionBn": "আরবিতে মাত্র তিনটি শব্দ, আর প্রথম শব্দটাই শপথ: অতএব তোমার রবের কসম, আমি অবশ্যই তাদের সবাইকে জিজ্ঞেস করব। ঠিক আগেই এসেছে তাদের কথা, যারা কিতাবকে টুকরো টুকরো করেছিল। পরের আয়াত বলে দেয় প্রশ্নটা কী নিয়ে: তারা যা করত। তারা কী বলত তা নয়, কী করার ইচ্ছা ছিল তাও নয়, তারা আসলে কী করেছে। প্রশ্ন করবেন সেই সত্তা, যিনি প্রতিটি উত্তর আগে থেকেই জানেন। তাই কিছু জানার জন্য এ প্রশ্ন নয়। এ প্রশ্ন মানুষকে তার নিজের আমলনামার মুখোমুখি দাঁড় করায়। মানুষের প্রশ্নের জন্য আমি কত যত্ন নিয়ে তৈরি হই: চাকরির সাক্ষাৎকার, পরীক্ষা, কঠিন কোনো আলাপ। এই প্রশ্নটার জন্য আমার প্রস্তুতি কতটুকু?",
+    "pointsEn": [
+      "If I were asked today what I did with what I know, which part of my answer would I be glad to give, and which would I hope to skip?",
+      "Which verses do I keep close because they comfort me, and which do I walk past because they ask something of me?",
+      "Where in my life do the right words stand in for the deeds those words require?",
+      "The question on that Day is why, not whether. What reasons do I give myself now that I would not want to repeat before my Lord?",
+      "Which questions from people do I rehearse for, and how much of that care have I given to the question that will surely come?"
+    ],
+    "pointsBn": [
+      "আজ যদি জিজ্ঞেস করা হয়, যা জানি তা দিয়ে আমি কী করেছি, উত্তরের কোন অংশটা বলতে পেরে আমি খুশি হব, আর কোন অংশটা এড়িয়ে যেতে চাইব?",
+      "কোন আয়াতগুলো সান্ত্বনা দেয় বলে কাছে রাখি, আর কোনগুলো আমার কাছে কিছু দাবি করে বলে পাশ কাটিয়ে যাই?",
+      "জীবনের কোথায় ঠিক কথাগুলো মুখে বলাই আমার কাছে সেই কথার দাবি পূরণের বদলি হয়ে গেছে?",
+      "সেদিনের প্রশ্ন হবে কেন করেছ, করেছ কি না তা নয়। কোন কোন অজুহাত আজ নিজেকে শোনাই, যা রবের সামনে আবার বলতে চাইব না?",
+      "মানুষের কোন প্রশ্নের জন্য আমি আগে থেকে মহড়া দিই? আর যে প্রশ্ন নিশ্চিত আসবে, তার জন্য সেই যত্নের কতটুকু দিয়েছি?"
+    ],
+    "lessonEn": "Live as one who will be asked, by a Lord who already knows the answer, about what you did, and let your deeds make your words of faith true.",
+    "lessonBn": "এমনভাবে বাঁচুন যেন আপনাকে জিজ্ঞেস করা হবে আপনি কী করেছেন, আর প্রশ্নকর্তা রব উত্তরটা আগেই জানেন। আপনার আমল যেন আপনার ঈমানের কথাকে সত্য প্রমাণ করে।"
   }
 };
 

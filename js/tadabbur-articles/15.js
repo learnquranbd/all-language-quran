@@ -6935,6 +6935,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:92": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Oath by the Prophet's Lord",
+          "bn": "নবীর রবের নামে কসম"
+        },
+        "p": [
+          {
+            "en": "Fa-wa-rabbika la-nas'alannahum ajma'in: so by your Lord, We will surely question them all. In Arabic it is three words, and the sentence does not end with them; it runs on into 15:93, about what they used to do. The opening fa ties it to what came just before. In 15:89 the Prophet ﷺ was told to say that he is the clear warner, and 15:90 and 15:91 named those who made the Qur'an into portions. The warning they brushed aside is now sealed with an oath.",
+            "bn": "ফাওয়া রব্বিকা লানাসআলান্নাহুম আজমাঈন: অতএব তোমার রবের কসম, আমি অবশ্যই তাদের সবাইকে জিজ্ঞেস করব। আরবিতে তিনটি শব্দ, তবে বাক্যটা এখানে থামে না, গড়িয়ে যায় ১৫:৯৩ পর্যন্ত: তারা যা করত সে সম্পর্কে। শুরুর 'ফা' অক্ষরটি আয়াতটিকে ঠিক আগের কথার সঙ্গে বেঁধে দেয়। ১৫:৮৯ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছিল, তিনি স্পষ্ট সতর্ককারী। ১৫:৯০ ও ১৫:৯১ আয়াতে এসেছে তাদের কথা, যারা কুরআনকে ভাগ ভাগ করে ফেলেছিল। যে সতর্কবাণী তারা উড়িয়ে দিয়েছিল, এবার তার উপর কসমের সিলমোহর পড়ল।"
+          },
+          {
+            "en": "The oath is by your Lord, spoken to the Prophet ﷺ. Ma'arif al-Qur'an describes it as Allah swearing by His own sacred Being. Earlier in the surah, at 15:72, an oath was taken by the Prophet's life; here it is taken by his Lord. The verb carries two marks of emphasis, the lam of the oath and the doubled nun at its end, and ajma'in, all of them together, leaves no one outside the pronoun. Who that pronoun gathers is where the commentators begin.",
+            "bn": "কসমটা 'তোমার রবের', আর সম্বোধন নবী ﷺ-কে। মাআরিফুল কুরআন বলে, এখানে আল্লাহ নিজের পবিত্র সত্তার কসম খাচ্ছেন। এ সূরারই আগে ১৫:৭২ আয়াতে কসম এসেছিল নবীর জীবনের নামে। এখানে কসম তাঁর রবের নামে। ক্রিয়াপদটিতে জোর দেওয়ার দুটি চিহ্ন আছে: শুরুতে কসমের 'লাম', শেষে দ্বিত্ব 'নূন'। আর 'আজমাঈন', মানে তাদের সবাই একসঙ্গে, কাউকেই সর্বনামের বাইরে রাখে না। এই সর্বনাম ঠিক কাদের ধরে, তাফসীরকারদের আলোচনা শুরু হয় সেখান থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Cut It Apart",
+          "bn": "যারা কিতাব কেটে ভাগ করল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the oath as addressed to the Prophet ﷺ about the people of the verse before: by your Lord, O Muhammad, We will question those who made the Qur'an into portions in this world, in the Hereafter, about what they did in this world. He then spells out what the questioning covers: what We commanded them, the verses of My Book that We sent you to them with, and what We called them to, acknowledging the Book, affirming My oneness, and disowning rivals and idols.",
+            "bn": "তাবারী কসমটিকে পড়েন নবী ﷺ-এর প্রতি সম্বোধন হিসেবে, আগের আয়াতের লোকদের সম্পর্কে। তাঁর ব্যাখ্যায়: হে মুহাম্মাদ, তোমার রবের কসম, দুনিয়ায় যারা কুরআনকে ভাগ ভাগ করেছিল, আখিরাতে তাদের জিজ্ঞেস করব দুনিয়ায় তারা কী করেছিল। প্রশ্ন কোন কোন বিষয়ে হবে, তাও তিনি খুলে বলেন। আমি তাদের যা আদেশ করেছিলাম, আমার কিতাবের যে আয়াতগুলো দিয়ে তোমাকে তাদের কাছে পাঠিয়েছিলাম, আর যে দিকে তাদের ডেকেছিলাম: কিতাবকে মেনে নেওয়া, আমার একত্ব স্বীকার করা, আর সব শরিক ও মূর্তি থেকে সম্পর্ক ছিন্ন করা।"
+          },
+          {
+            "en": "As-Sa'di names the pronoun briefly: all who disparaged the Book, found fault with it, distorted it and altered it. Al-Muyassar turns the question into a reckoning: We will call them all to account on the Day of Resurrection and repay them for splitting the Qur'an with their fabrications, for distorting and altering it, and for the rest of what they did, the worship of idols, sins and wrongs. It adds that the verse is meant to frighten them and deter them from persisting in such deeds.",
+            "bn": "সা'দী সংক্ষেপে বলে দেন সর্বনামটি কাদের বোঝায়: যারাই এ কিতাবের নিন্দা করেছে, দোষ খুঁজেছে, বিকৃত করেছে আর বদলে দিয়েছে, তারা সবাই। মুয়াসসার প্রশ্নটাকে দেখে হিসাব হিসেবে। কিয়ামতের দিন আমি তাদের সবার হিসাব নেব এবং প্রতিফল দেব। মনগড়া কথা দিয়ে কুরআনকে ভাগ করা, তা বিকৃত করা ও বদলে দেওয়া, আর তাদের বাকি সব কাজ, মানে মূর্তিপূজা, গুনাহ ও অন্যায়, সবকিছুর জন্য। মুয়াসসার আরও বলে, এ আয়াতে আছে ভয় দেখানো আর ধমক, যাতে তারা এসব জঘন্য কাজে লেগে না থাকে।"
+          },
+          {
+            "en": "Al-Baghawi, in the text fetched for this verse, adds only the time: on the Day of Resurrection. Ibn Kathir closes the report he gives under 15:91 by saying that these were the group who said those things about the Messenger of Allah ﷺ. That report, and the question of who the dividers were, belong to the article on 15:91 and are not retold here. Whatever their identity, the commentators who name the pronoun agree that the oath is first of all about those who split and slandered the Book.",
+            "bn": "এ আয়াতের যে পাঠ আনা হয়েছে, তাতে বাগাভী শুধু সময়টা যোগ করেন: কিয়ামতের দিন। ইবন কাসীর ১৫:৯১ প্রসঙ্গে যে বর্ণনা আনেন, তার শেষে বলেন: এরাই সেই দল, যারা আল্লাহর রাসূল ﷺ সম্পর্কে ওসব কথা বলেছিল। সেই বর্ণনা আর বিভক্তকারীরা আসলে কারা, সে প্রশ্ন ১৫:৯১ আয়াতের প্রবন্ধে আলোচিত হয়েছে, এখানে আবার বলা হচ্ছে না। তারা যে-ই হোক, যে তাফসীরকারেরা সর্বনামটির ব্যাখ্যা দেন, তাঁরা একমত যে কসমটি প্রথমত তাদেরই সম্পর্কে, যারা কিতাবকে টুকরো করেছিল আর তার নামে কুৎসা রটিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Widened to Every Soul",
+          "bn": "পরিধি বাড়ল সবার দিকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens the same way: We will question those whose mention has just gone before about what they did in the world. Then he widens it. The verse, he says, by its generality shows that all will be questioned and called to account, disbeliever and believer alike, except those who enter the Garden without reckoning, a point he says he set out in his book at-Tadhkira. Ma'arif al-Qur'an also reads it broadly: all such people, whether they came earlier or later, will be questioned.",
+            "bn": "কুরতুবীও শুরু করেন একইভাবে: যাদের কথা এইমাত্র এল, দুনিয়ায় তারা কী করেছে, তা তাদের জিজ্ঞেস করব। তারপর তিনি পরিধিটা বাড়িয়ে দেন। তাঁর মতে আয়াতের ব্যাপক ভাষা দেখায়, সবাইকেই জিজ্ঞেস করা হবে এবং সবার হিসাব নেওয়া হবে, কাফির ও মু'মিন উভয়ের। ব্যতিক্রম শুধু তারা, যারা বিনা হিসাবে জান্নাতে যাবে। তিনি বলেন, এ বিষয়টি তিনি তাঁর 'আত-তাযকিরা' গ্রন্থে খুলে বলেছেন। মাআরিফুল কুরআনও আয়াতটিকে ব্যাপক অর্থে পড়ে: আগের হোক বা পরের, এমন সব মানুষকেই জিজ্ঞেস করা হবে।"
+          },
+          {
+            "en": "Al-Qurtubi also records, under 'it is said', a narrower reading: them all means the believers who bear obligation, and its support is 102:8, then you will surely be asked that Day about pleasure. He answers that the general reading is more fitting and ends with 'Allah knows best'. Ibn Kathir relays from Abu al-'Aliya, through ar-Rabi', a statement that runs in the general direction: all people will be asked about two things on the Day of Resurrection, what they used to worship and how they answered the Messengers.",
+            "bn": "কুরতুবী 'বলা হয়েছে' বলে একটি সংকীর্ণ ব্যাখ্যাও উল্লেখ করেন: 'তাদের সবাই' মানে দায়িত্বপ্রাপ্ত মু'মিনরা। এর পক্ষে দলিল হিসেবে আনা হয় ১০২:৮: তারপর সেদিন তোমাদের অবশ্যই নিয়ামত সম্পর্কে জিজ্ঞেস করা হবে। কুরতুবীর জবাব, ব্যাপক অর্থটাই বেশি সংগত, আর তিনি শেষ করেন 'আল্লাহই ভালো জানেন' বলে। ইবন কাসীর রাবী'র সূত্রে আবুল আলিয়ার একটি কথা আনেন, যা ব্যাপক অর্থের দিকেই যায়। কিয়ামতের দিন সব মানুষকে দুটি বিষয়ে জিজ্ঞেস করা হবে: তারা কিসের ইবাদত করত, আর রাসূলদের ডাকে কী জবাব দিয়েছিল।"
+          },
+          {
+            "en": "So three scopes stand side by side. In one, the pronoun holds the dividers of 15:91, as at-Tabari and as-Sa'di give it. In another, it holds every accountable person, as al-Qurtubi prefers and Abu al-'Aliya states. In the third, which al-Qurtubi records without a name, it holds the believers in particular. The commentators set these out; the wording itself, them all with its double emphasis, is what every reader is left holding.",
+            "bn": "তাহলে তিনটি পরিধি পাশাপাশি দাঁড়াল। একটিতে সর্বনামটি ধরে ১৫:৯১ আয়াতের বিভক্তকারীদের, যেমন তাবারী ও সা'দী বলেন। আরেকটিতে ধরে দায়িত্বপ্রাপ্ত প্রত্যেক মানুষকে, যে মত কুরতুবী বেছে নেন আর আবুল আলিয়ার কথাতেও যা আছে। তৃতীয়টিতে, যা কুরতুবী কারও নাম ছাড়া উল্লেখ করেন, বিশেষভাবে মু'মিনদের। তাফসীরকারেরা মতগুলো সামনে রাখেন। আর প্রত্যেক পাঠকের হাতে থেকে যায় আয়াতের নিজের শব্দ: 'তাদের সবাই', দ্বিগুণ জোর দিয়ে বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Verses Where None Is Asked",
+          "bn": "যেখানে বলা হলো জিজ্ঞাসা নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises a difficulty himself. Is the disbeliever questioned and reckoned at all? There is a disagreement on it, he says, which he sets out in at-Tadhkira. What appears to him is that he is questioned, because of this verse, because of 37:24, stop them, indeed they are to be questioned, and because of 88:25 and 88:26, indeed to Us is their return, then indeed upon Us is their account. Then he lays out the verses that seem to point the other way.",
+            "bn": "কুরতুবী নিজেই একটি প্রশ্ন তোলেন। কাফিরকে কি আদৌ জিজ্ঞেস করা হবে, তার হিসাব নেওয়া হবে? তিনি বলেন, এ নিয়ে মতভেদ আছে, যা তিনি 'আত-তাযকিরা'য় আলোচনা করেছেন। তাঁর কাছে যা স্পষ্ট মনে হয়, তা হলো তাকেও জিজ্ঞেস করা হবে। দলিল এই আয়াত, আর ৩৭:২৪: ওদের থামাও, ওদের অবশ্যই প্রশ্ন করা হবে। আর ৮৮:২৫ ও ৮৮:২৬: আমার কাছেই তাদের ফিরে আসা, তারপর তাদের হিসাব নেওয়া আমারই দায়িত্ব। এরপর তিনি সেই আয়াতগুলো সামনে আনেন, যেগুলো উল্টো দিকে ইঙ্গিত করে বলে মনে হয়।"
+          },
+          {
+            "en": "In 28:78 the criminals will not be asked about their sins. In 55:39, on that Day neither man nor jinn will be asked about his sin. Of some sinners the Qur'an says Allah will not speak to them, words found in both 2:174 and 3:77, and 83:15 says that on that Day they will be veiled from their Lord. If no question is put, and no word is spoken, what does la-nas'alannahum promise? Al-Qurtubi gives two answers, one after the other, and does not set them against each other.",
+            "bn": "২৮:৭৮ আয়াতে বলা হয়েছে, অপরাধীদের তাদের গুনাহ সম্পর্কে জিজ্ঞেস করা হবে না। ৫৫:৩৯ আয়াতে, সেদিন কোনো মানুষ বা জিনকে তার গুনাহ সম্পর্কে জিজ্ঞেস করা হবে না। কিছু গুনাহগার সম্পর্কে কুরআন বলে, আল্লাহ তাদের সঙ্গে কথা বলবেন না। এ কথা আছে ২:১৭৪ ও ৩:৭৭ দুই আয়াতেই। আর ৮৩:১৫ বলে, সেদিন তারা তাদের রব থেকে আড়ালে থাকবে। প্রশ্নই যদি না হয়, কথাই যদি না বলা হয়, তবে 'লানাসআলান্নাহুম' কিসের প্রতিশ্রুতি? কুরতুবী একের পর এক দুটি জবাব দেন, একটিকে অন্যটির বিপক্ষে দাঁড় করান না।"
+          },
+          {
+            "en": "The first answer is about time. The Resurrection, he says, has stations: in one there is questioning and speech, and in another there is none. He relays the same from 'Ikrima: the Resurrection has stations, in some of which people are asked and in some of which they are not. On this answer the verses do not collide. Each speaks of a different part of one long Day, and the oath here belongs to the part in which the question is put.",
+            "bn": "প্রথম জবাবটি সময় নিয়ে। তিনি বলেন, কিয়ামতের অনেকগুলো পর্ব আছে। এক পর্বে প্রশ্ন হবে, কথা হবে। আরেক পর্বে তা হবে না। ইকরিমা থেকেও তিনি একই কথা আনেন: কিয়ামতের নানা পর্ব আছে, কোনোটিতে জিজ্ঞেস করা হবে, কোনোটিতে হবে না। এই জবাব অনুযায়ী আয়াতগুলোর মধ্যে কোনো সংঘাত নেই। প্রতিটি আয়াত এক দীর্ঘ দিনের ভিন্ন ভিন্ন অংশের কথা বলে। আর এখানকার কসম সেই অংশের, যেখানে প্রশ্ন করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Whether, but Why",
+          "bn": "করেছ কি না নয়, কেন করেছ"
+        },
+        "p": [
+          {
+            "en": "The second answer is about the kind of question. Al-Qurtubi relays from Ibn Abbas that Allah will not question them as one asks for news and information, whether they did this or that, because Allah knows everything. He will question them to rebuke and reproach, saying: why did you disobey the Qur'an, and what is your argument for it? Al-Qurtubi adds that Qutrub relied on this view. Ibn Kathir relays the same from Ibn Abbas through 'Ali ibn Abi Talha, and pairs it with 55:39.",
+            "bn": "দ্বিতীয় জবাবটি প্রশ্নের ধরন নিয়ে। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন: আল্লাহ তাদের এমনভাবে জিজ্ঞেস করবেন না, যেভাবে কেউ খবর জানতে চায়, তোমরা অমুক কাজ করেছ কি না। কারণ আল্লাহ সবকিছু জানেন। তিনি জিজ্ঞেস করবেন তিরস্কার আর ভর্ৎসনা করতে: তোমরা কেন কুরআন অমান্য করলে, এর পক্ষে তোমাদের যুক্তি কী? কুরতুবী জানান, কুতরুব এই মতের উপরই ভরসা করেছেন। ইবন কাসীরও আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন এবং একে ৫৫:৩৯ আয়াতের সঙ্গে মিলিয়ে পড়েন।"
+          },
+          {
+            "en": "In Ibn Kathir's wording, they will not be asked, 'Did you do such and such?', because Allah knows better than they do about that; He will say, 'Why did you do such and such?' Read this way, the oath does not promise an inquiry to find out what happened, since nothing is hidden from the Questioner. It promises that no one in the verse will be spared the moment of having to account for it. The question is not a search; it is a confrontation with a person's own record.",
+            "bn": "ইবন কাসীরের ভাষায়, তাদের জিজ্ঞেস করা হবে না, 'তুমি কি অমুক কাজ করেছিলে?' কারণ সে বিষয়ে আল্লাহ তাদের চেয়ে ভালো জানেন। বরং তিনি বলবেন, 'অমুক কাজ কেন করেছিলে?' এভাবে পড়লে কসমটি কোনো তদন্তের প্রতিশ্রুতি নয়, যাতে জানা যাবে কী ঘটেছিল। প্রশ্নকর্তার কাছে তো কিছুই গোপন নেই। প্রতিশ্রুতিটা হলো, আয়াতে যাদের কথা, তাদের কেউই জবাবদিহির সেই মুহূর্ত এড়াতে পারবে না। প্রশ্নটা খোঁজাখুঁজি নয়, নিজের আমলনামার মুখোমুখি হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Testimony Deeds Confirm",
+          "bn": "যে সাক্ষ্য আমলে সত্য হয়"
+        },
+        "p": [
+          {
+            "en": "Another line of comment names the subject of the question. Al-Qurtubi notes that al-Bukhari wrote: several of the people of knowledge said about this verse, about la ilaha illa llah. That is a remark about the verse which al-Bukhari records, not a hadith. At-Tabari gives the same explanation from Anas as his own words, and in two further chains raises it to the Prophet ﷺ, all through Layth from Bashir ibn Nahik; al-Qurtubi gives the raised form through al-Hakim at-Tirmidhi's chain. Neither grades them, so we only mention them.",
+            "bn": "আরেক ধারার ব্যাখ্যা প্রশ্নের বিষয়টির নাম বলে দেয়। কুরতুবী জানান, বুখারী লিখেছেন: আলিমদের কয়েকজন এ আয়াত সম্পর্কে বলেছেন, প্রশ্ন হবে লা ইলাহা ইল্লাল্লাহ নিয়ে। এটি আয়াত সম্পর্কে একটি মন্তব্য, যা বুখারী উল্লেখ করেছেন, কোনো হাদীস নয়। তাবারী একই ব্যাখ্যা আনাস (রাঃ)-এর নিজের কথা হিসেবে আনেন। আরও দুটি সনদে তিনি কথাটিকে নবী ﷺ পর্যন্ত পৌঁছান। সবগুলো সনদই লাইস হয়ে বাশীর ইবন নাহীক থেকে। কুরতুবীও হাকীম তিরমিযীর সনদে এমন একটি রূপ আনেন। তাঁদের কেউই এগুলোর মান উল্লেখ করেননি, তাই আমরা শুধু এগুলোর অস্তিত্বের কথা বলছি।"
+          },
+          {
+            "en": "Al-Qurtubi then quotes al-Hakim at-Tirmidhi on what that explanation means: about being true to la ilaha illa llah and fulfilling it. His reason lies in the next verse's wording. Allah named deeds, about what they used to do, and did not say about what they used to say. Speech, he grants, may be called the work of the tongue, but people who know the language know saying as saying and doing as doing. So a question about the testimony becomes a question about whether a life kept faith with it.",
+            "bn": "এরপর কুরতুবী হাকীম তিরমিযীর ব্যাখ্যা উদ্ধৃত করেন: এর অর্থ লা ইলাহা ইল্লাল্লাহর প্রতি সত্যনিষ্ঠ থাকা আর তার দাবি পূরণ করা। তাঁর যুক্তি পরের আয়াতের শব্দে। আল্লাহ আমলের কথা বলেছেন: তারা যা করত সে সম্পর্কে। বলেননি, তারা যা বলত সে সম্পর্কে। তিনি মানেন, কথাকেও জিহ্বার কাজ বলা যায়। কিন্তু ভাষা যাঁরা জানেন, তাঁদের কাছে বলা হলো বলা, আর করা হলো করা। তাই কালিমার সাক্ষ্য নিয়ে প্রশ্ন আসলে এই প্রশ্ন: একটা গোটা জীবন সেই সাক্ষ্যের প্রতি বিশ্বস্ত থেকেছে কি না।"
+          },
+          {
+            "en": "To illustrate, al-Qurtubi quotes al-Hasan al-Basri: faith is not by adornment, nor religion by wishing; it is what settles in the hearts and what deeds confirm. Ma'arif al-Qur'an repeats al-Hasan's words under this verse. Al-Qurtubi follows them with three narrations raised to the Prophet ﷺ, two through Zayd ibn Arqam and one through Anas, on what sincerity in the testimony requires. He says their chains are in Nawadir al-Usul and grades none of them, so we note them without quoting them.",
+            "bn": "উদাহরণ হিসেবে কুরতুবী হাসান বসরীর কথা আনেন: ঈমান সাজসজ্জার নাম নয়, দ্বীন শুধু আশা করার নাম নয়। ঈমান হলো যা অন্তরে বসে যায় আর আমল যাকে সত্য প্রমাণ করে। মাআরিফুল কুরআনও এ আয়াতের আলোচনায় হাসান বসরীর এই কথা উল্লেখ করে। এরপর কুরতুবী নবী ﷺ পর্যন্ত পৌঁছানো তিনটি বর্ণনা আনেন, দুটি যায়দ ইবন আরকাম (রাঃ) থেকে, একটি আনাস (রাঃ) থেকে। বিষয় হলো, কালিমার সাক্ষ্যে ইখলাস কী দাবি করে। তিনি বলেন, এগুলোর সনদ 'নাওয়াদিরুল উসূল'-এ আছে, কিন্তু কোনোটির মান উল্লেখ করেন না। তাই আমরা এগুলোর উল্লেখ করছি, উদ্ধৃতি দিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Soul Questioned Alone",
+          "bn": "প্রত্যেকের একান্ত জবাবদিহি"
+        },
+        "p": [
+          {
+            "en": "In his Arabic commentary on this verse, Ibn Kathir also relays a sworn statement of 'Abdullah ibn Mas'ud on the same theme: that on the Day of Resurrection each person will be questioned by Allah alone. It is a Companion's saying, and the text fetched here gives it without a chain. Because it reports what Allah will say on that Day, we mention it only, without quoting or summarising it, and build nothing on it.",
+            "bn": "এ আয়াতের আরবি তাফসীরে ইবন কাসীর একই বিষয়ে আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর কসম করে বলা একটি কথাও আনেন: কিয়ামতের দিন আল্লাহ প্রত্যেক মানুষকে একান্তে জিজ্ঞেস করবেন। এটি একজন সাহাবীর কথা, আর এখানে যে পাঠ আনা হয়েছে তাতে কোনো সনদ নেই। কথাটিতে সেদিন আল্লাহ কী বলবেন তার বর্ণনা আছে, তাই আমরা শুধু এর উল্লেখ করছি। এর শব্দ উদ্ধৃত করছি না, সারসংক্ষেপও দিচ্ছি না, আর এর উপর কিছু দাঁড় করাচ্ছি না।"
+          },
+          {
+            "en": "None of the commentators fetched here attaches a sound hadith of the Prophet ﷺ to this verse. A general narration, not tied to it, speaks of the same Day. At-Tirmidhi (2417) records from Abu Barza al-Aslami that the Messenger of Allah ﷺ said: 'The feet of a servant will not move on the Day of Resurrection until he is asked about his life, how he spent it; about his knowledge, what he did with it; about his wealth, where he earned it and on what he spent it; and about his body, how he wore it out' (our translation). At-Tirmidhi grades it hasan sahih.",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস যুক্ত করেনি। তবে এ আয়াতের সঙ্গে সরাসরি যুক্ত নয়, এমন একটি সাধারণ বর্ণনা একই দিনের কথা বলে। তিরমিযী (২৪১৭) আবূ বারযা আসলামী (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: 'কিয়ামতের দিন বান্দার পা নড়বে না, যতক্ষণ না তাকে জিজ্ঞেস করা হবে তার আয়ু সম্পর্কে, কিসে তা শেষ করেছে; তার জ্ঞান সম্পর্কে, তা দিয়ে কী করেছে; তার সম্পদ সম্পর্কে, কোথা থেকে উপার্জন করেছে আর কোথায় খরচ করেছে; আর তার দেহ সম্পর্কে, কিসে তা ক্ষয় করেছে' (আমাদের অনুবাদ)। তিরমিযী একে হাসান সহীহ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering Before the Asking",
+          "bn": "প্রশ্নের আগেই জবাবের প্রস্তুতি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse swears about people the commentators identify: those who cut the Qur'an into portions and slandered it, in a passage that goes on to name the mockers. It describes what the text describes. It licenses nothing against any living person or community, and gives no one the right to label any group today as the people sworn about here. Al-Qurtubi's own preferred reading turns the question back on every reader, the believer included, and that is where a reader should let it land.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরকারেরা যাদের চিহ্নিত করেছেন, আয়াতের কসম তাদের সম্পর্কে: যারা কুরআনকে ভাগ ভাগ করেছিল আর তার নামে কুৎসা রটিয়েছিল। এ অংশটিই একটু পরে বিদ্রূপকারীদের কথা বলে। আয়াতটি সেটুকুই বর্ণনা করে, যা তার শব্দে আছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজকের কোনো দলকে এখানকার সেই লোক বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। কুরতুবীর নিজের পছন্দের ব্যাখ্যা প্রশ্নটাকে প্রত্যেক পাঠকের দিকে ফিরিয়ে দেয়, মু'মিনও তার বাইরে নয়। পাঠকের উচিত প্রশ্নটাকে সেখানেই নামতে দেওয়া।"
+          },
+          {
+            "en": "What the oath leaves with a reader is a question known in advance. He who will ask already knows the answer, so the asking is for the person asked, to stand before what he did. Al-Hakim at-Tirmidhi's reading sharpens it: the testimony that counts is the testimony kept, not only the testimony spoken. And unlike the question on that Day, the answer can still be changed today, by what is done with what is known, and by how the message is received when it comes.",
+            "bn": "কসমটি পাঠকের হাতে রেখে যায় এমন এক প্রশ্ন, যা আগে থেকেই জানা। যিনি জিজ্ঞেস করবেন, তিনি উত্তর আগেই জানেন। তাই প্রশ্নটা যাকে করা হবে তারই জন্য, যাতে সে নিজের কাজের সামনে দাঁড়ায়। হাকীম তিরমিযীর ব্যাখ্যা কথাটাকে আরও ধারালো করে: যে সাক্ষ্য গণ্য হয়, তা শুধু মুখে বলা সাক্ষ্য নয়, জীবনে রক্ষা করা সাক্ষ্য। সেদিনের প্রশ্ন বদলানো যাবে না, কিন্তু উত্তরটা আজও বদলানো যায়। জানা কথা দিয়ে কী করছি, আর বার্তা যখন আসে তখন তাকে কীভাবে গ্রহণ করছি, তা দিয়েই।"
+          }
+        ]
+      }
+    ]
+  },
   "15:94": {
     "sections": [
       {
