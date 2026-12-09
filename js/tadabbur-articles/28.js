@@ -1771,6 +1771,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Called Out of the Shade",
+          "bn": "ছায়া থেকে ডাক এল"
+        },
+        "p": [
+          {
+            "en": "Fa-ja'athu ihdahuma tamshi 'ala stihya': then one of the two came to him, walking with shyness. In twenty-six Arabic words it carries the story from a well to a house. At its start Musa (AS) is where 28:24 left him, in the shade, having told his Lord that he is in need of whatever good He sends down. By its end he has a host who has heard him out and a word of safety. Much in between is left unsaid.",
+            "bn": "ফাজাআতহু ইহদাহুমা তামশী আলাস্তিহইয়া: তখন সেই দুজনের একজন তাঁর কাছে এল, লাজুক পায়ে হেঁটে। আরবিতে আয়াতটি ছাব্বিশ শব্দের। এটুকু পরিসরেই কাহিনি কূপের ধার থেকে পৌঁছে যায় এক ঘরে। শুরুতে মূসা (আঃ) আছেন সেখানেই, যেখানে ২৮:২৪ তাঁকে রেখে গেছে। ছায়ায় বসে রবকে জানিয়েছেন, তিনি যে কল্যাণই পাঠান, তিনি তার মুখাপেক্ষী। আয়াত শেষ হতে হতে তিনি পেয়ে যান এমন এক আশ্রয়দাতা, যিনি তাঁর সব কথা শুনেছেন, আর পান নিরাপত্তার আশ্বাস। মাঝখানের অনেক কথাই আয়াত বলে না।"
+          },
+          {
+            "en": "Al-Qurtubi names the gap: in this speech there is ikhtisar, a compression the plain wording itself points to. He fills it from Ibn Ishaq: the two went back to their father quickly, though their habit was to be slow at the watering; they told him about the man who had watered for them; he told the elder of his daughters, and it is also said the younger, to call him; and she came as this verse describes. Ma'arif al-Qur'an makes the same observation: in accordance with Qur'anic practice the story has been summarized here.",
+            "bn": "ফাঁকটার নাম দেন কুরতুবী। তাঁর ভাষায়, এই কথার ভেতরে আছে ইখতিসার, এমন এক সংক্ষেপ, যার দিকে আয়াতের বাহ্যিক শব্দই ইঙ্গিত করে। সংক্ষেপে বাদ পড়া কথাগুলো তিনি সাজান ইবন ইসহাকের বর্ণনা থেকে। পানি পান করাতে সাধারণত দেরি হত, অথচ সেদিন দুই বোন তাড়াতাড়ি বাবার কাছে ফিরল। যে লোকটি তাদের হয়ে পানি তুলে দিয়েছে, তার কথা বাবাকে জানাল। বাবা বড় মেয়েকে বললেন তাঁকে ডেকে আনতে। কারও মতে ছোট মেয়েকে। তারপর সে এল, যেভাবে এ আয়াত বলছে। মাআরিফুল কুরআনও একই কথা বলে: কুরআনের রীতি অনুযায়ী কাহিনিটি এখানে সংক্ষেপে বলা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari supplies the missing step through two chains. From Ibn 'Abbas, through Sa'id ibn Jubayr: the father of the two girls found it strange how quickly they had come back with their flock, udders full and bellies full, and said that the two of them had some matter today. From Ibn Ishaq: they returned at an hour when they did not usually return, he asked, they told him, and he said to one of them, hurry him to me. The page on 28:24 has already followed al-Baghawi's telling of that return.",
+            "bn": "বাদ পড়া ধাপটা তাবারী পূরণ করেন দুটি সূত্রে। সাঈদ ইবন জুবাইরের মাধ্যমে ইবন আব্বাস থেকে: মেয়ে দুটির বাবা অবাক হলেন, এত তাড়াতাড়ি তারা পশু নিয়ে ফিরেছে, পশুর ওলান ভরা, পেটও ভরা। তিনি বললেন, আজ তোমাদের দুজনের নিশ্চয়ই কোনো ব্যাপার আছে। ইবন ইসহাক থেকে: তারা এমন সময়ে ফিরল, যে সময়ে সাধারণত ফেরে না। বাবা জিজ্ঞেস করলেন, তারা ঘটনা খুলে বলল, আর তিনি তাদের একজনকে বললেন, তাকে জলদি আমার কাছে নিয়ে এসো। সেই ফেরার কথা বাগাভীর বর্ণনায় ২৮:২৪-এর পাতায় আগেই এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Walk Wrapped in Shyness",
+          "bn": "লজ্জায় মোড়া পথচলা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own reading is that she came walking with shyness of Musa, having covered her face with her garment, and says the people of interpretation agree. The first name on his list is 'Umar ibn al-Khattab. Through Ibn Abi l-Hudhayl, 'Umar said she came covered by the sleeve of her shift, or the sleeve of her shirt; through another chain from the same man, with her hand over her face. Ibn Kathir and al-Baghawi carry the sleeve too, and Ibn Kathir's gloss on the phrase is: the walk of free women.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা হল, সে মূসার সামনে লজ্জা নিয়ে হেঁটে এসেছিল, কাপড় দিয়ে মুখ ঢেকে। তিনি বলেন, ব্যাখ্যাকারেরাও এমনই বলেছেন। তাঁর তালিকায় প্রথম নাম উমর ইবনুল খাত্তাব (রাঃ)। ইবন আবিল হুযাইলের মাধ্যমে উমর (রাঃ) বলেন, সে এসেছিল জামার হাতা দিয়ে নিজেকে আড়াল করে। একই বর্ণনাকারী থেকে আরেক সূত্রে আছে: মুখের উপর হাত রেখে। হাতার কথা ইবন কাসীর আর বাগাভীও আনেন। আর শব্দটির ব্যাখ্যায় ইবন কাসীর বলেন, এ হল সম্ভ্রান্ত স্বাধীন নারীদের চলন।"
+          },
+          {
+            "en": "The fullest wording comes through 'Amr ibn Maymun. Ibn Kathir quotes it from Ibn Abi Hatim: 'Umar said, she came walking with shyness, holding her garment over her face, not a sal'fa', one who goes out and comes in as she pleases. Ibn Kathir adds: this isnad is sahih. That is his grading of the chain of a Companion's report, not of a saying of the Prophet ﷺ. He then gives al-Jawhari's definition: among men a sal'fa' is the bold one, among women the bold woman sharp of tongue.",
+            "bn": "সবচেয়ে পূর্ণ বর্ণনা এসেছে আমর ইবন মাইমূনের সূত্রে। ইবন কাসীর তা উদ্ধৃত করেন ইবন আবী হাতিম থেকে। উমর (রাঃ) বলেন, সে লাজুক পায়ে হেঁটে এল, কাপড় দিয়ে মুখ ঢেকে। সে সালফা ছিল না, যে যখন খুশি ঘর থেকে বের হয় আর ঢোকে। ইবন কাসীর যোগ করেন, এই সনদ সহীহ। এ রায় একজন সাহাবীর বক্তব্যের সনদ নিয়ে, নবী ﷺ-এর কোনো বাণী নিয়ে নয়। এরপর তিনি জাওহারীর সংজ্ঞা দেন: পুরুষের বেলায় সালফা মানে দুঃসাহসী, আর নারীর বেলায় দুঃসাহসী ও কড়া জিভের নারী।"
+          },
+          {
+            "en": "Others in at-Tabari's list picture it a little differently. Nawf says she had covered her face with her hands, and in one chain a narrator, passing the words on, put his own hand over his face to show how. Al-Hasan says: far from coarseness. As-Suddi says she came shy of him. Ibn Ishaq says: with her hand on her forehead. Sleeve, hand, garment, forehead: the details differ, but they agree on what the verse itself states. Her shyness showed in the way she walked, before she had said a word.",
+            "bn": "তাবারীর তালিকায় আরও কয়েকজন দৃশ্যটা আঁকেন একটু ভিন্নভাবে। নাওফ বলেন, সে দুই হাতে মুখ ঢেকে রেখেছিল। এক সূত্রে একজন বর্ণনাকারী কথাটা বলতে বলতে নিজের হাত নিজের মুখের উপর রেখে দেখিয়ে দেন। হাসান বলেন, অশালীনতা থেকে বহু দূরে। সুদ্দী বলেন, সে তাঁর সামনে লজ্জা নিয়ে এসেছিল। ইবন ইসহাক বলেন, কপালে হাত রেখে। কারও বর্ণনায় হাতা, কারও হাত, কারও কাপড়, কারও কপাল। খুঁটিনাটি আলাদা, তবে আয়াত নিজে যা বলে, তাতে সবাই একমত। মুখে কোনো কথা বলার আগেই তার চলনে লজ্জা ফুটে উঠেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Her Shyness Says of Him",
+          "bn": "তার লজ্জা তাঁর পরিচয় দেয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the phrase in two directions. First, it points to the nobility of her stock and her good character, because shyness, haya', is among the virtuous traits, especially in women. Then he turns it toward Musa (AS). Her shyness shows that in watering the flock he had not stood in the place of a hired hand or a servant, before whom people are not usually shy. He was a man of noble self, and she had seen in his fine character and generous conduct what made her shy of him.",
+            "bn": "সা'দী শব্দটিকে পড়েন দুই দিক থেকে। প্রথমত, এতে মেয়েটির বংশের আভিজাত্য আর সুন্দর চরিত্র ফুটে ওঠে, কারণ হায়া বা লজ্জাশীলতা উত্তম চরিত্রগুণের অন্যতম, বিশেষ করে নারীদের বেলায়। তারপর তিনি দৃষ্টি ফেরান মূসা (আঃ)-এর দিকে। মেয়েটির লজ্জা জানিয়ে দেয়, পশুকে পানি পান করানোর সময় তিনি ভাড়াটে মজুর বা চাকরের জায়গায় ছিলেন না, যাদের সামনে সাধারণত কেউ লজ্জা পায় না। তিনি ছিলেন আত্মমর্যাদাসম্পন্ন মানুষ। তাঁর সুন্দর আচরণ আর মহৎ চরিত্রে সে এমন কিছু দেখেছিল, যা তাকে তাঁর সামনে লাজুক করে তুলেছিল।"
+          },
+          {
+            "en": "A hungry stranger who, by the reports, had nothing with him had just done a shepherd's work at a public well, yet he was met with the shyness people show to someone they respect. What he was, rather than what he owned, set the tone of the meeting. The verse 28:24 records no word of bargaining at the well, and here the first mention of a wage comes from the other side.",
+            "bn": "এক ক্ষুধার্ত আগন্তুক, বর্ণনা অনুযায়ী যাঁর কাছে কিছুই ছিল না, এইমাত্র খোলা কূপে রাখালের কাজ সেরেছেন। তবু মেয়েটি তাঁর সামনে সেই লজ্জা নিয়ে এল, যা মানুষ শ্রদ্ধার পাত্রের সামনে অনুভব করে। সাক্ষাতের সুর বেঁধে দিল তাঁর চরিত্র, তাঁর সম্বল নয়। ২৮:২৪ আয়াতে কূপের ধারে দর কষাকষির কোনো কথা নেই। আর এখানে মজুরির প্রথম কথাটা আসে অপর পক্ষ থেকে।"
+          },
+          {
+            "en": "No tafsir read for this verse attaches a hadith of the Prophet ﷺ to it. A general narration on shyness, not tied to this verse, is in Sahih al-Bukhari, 6117 in the Dar-us-Salam numbering: \"Narrated Abu As-Sawar Al-Adawi: `Imran bin Husain said: The Prophet (ﷺ) said, \"Haya' (pious shyness from committing religeous indiscretions) does not bring anything except good.\" Thereupon Bashir bin Ka`b said, 'It is written in the wisdom paper: Haya' leads to solemnity; Haya' leads to tranquility (peace of mind).\" `Imran said to him, \"I am narrating to you the saying of Allah's Messenger (ﷺ) and you are speaking about your paper (wisdom book)?\"\"",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। লজ্জা নিয়ে একটি সাধারণ বর্ণনা আছে সহীহ বুখারীতে, দারুস সালাম ক্রমিকে ৬১১৭ নম্বরে। তবে এটি এ আয়াতের সঙ্গে যুক্ত নয়: আবুস সাওয়ার আদাওয়ী বলেন, আমি ইমরান ইবন হুসাইন (রাঃ)-কে বলতে শুনেছি, নবী ﷺ বলেছেন, লজ্জা কল্যাণ ছাড়া আর কিছুই বয়ে আনে না। তখন বুশাইর ইবন কা'ব বললেন, হিকমতের গ্রন্থে লেখা আছে, লজ্জার মধ্যে আছে গাম্ভীর্য, লজ্জার মধ্যে আছে প্রশান্তি। ইমরান (রাঃ) তাঁকে বললেন, আমি তোমাকে আল্লাহর রাসূল ﷺ-এর কথা শোনাচ্ছি, আর তুমি আমাকে শোনাচ্ছ তোমার পুস্তিকার কথা? (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Invitation in Her Father's Name",
+          "bn": "বাবার নামে দাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Qalat inna abi yad'uka li-yajziyaka ajra ma saqayta lana: she said, my father invites you, so that he may reward you for watering for us. Ibn Kathir calls this courtesy of phrasing. She did not ask him to come outright, lest it suggest anything doubtful; she named her father and his purpose. Ma'arif al-Qur'an makes a similar point: she could have invited him herself, but she conveyed her father's message, because inviting a stranger home herself would have been against modesty.",
+            "bn": "কালাত ইন্না আবী ইয়াদঊকা লিইয়াজযিয়াকা আজরা মা সাকাইতা লানা: সে বলল, আমার বাবা আপনাকে ডাকছেন, আমাদের পশুকে পানি পান করানোর প্রতিদান দিতে। ইবন কাসীর একে বলেন কথার আদব। সে তাঁকে সরাসরি আসতে বলেনি, পাছে কোনো সন্দেহের অবকাশ তৈরি হয়। সে নাম নিয়েছে বাবার, আর জানিয়েছে ডাকার কারণ। মাআরিফুল কুরআনও প্রায় একই কথা বলে। মেয়েটি নিজেও দাওয়াত দিতে পারত, কিন্তু সে পৌঁছে দিয়েছে বাবার বার্তা, কারণ অচেনা পুরুষকে নিজে ঘরে ডাকা লজ্জাশীলতার পরিপন্থী।"
+          },
+          {
+            "en": "As-Sa'di hears another care in the same words: not to put you under obligation, since it was you who began us with kindness, and his aim is only to repay it. At-Tabari glosses yajziyaka as to reward you, and al-Muyassar as to give you the wage of what you watered. The noun ajr, a wage, brings in a root the next verses build on: ista'jirhu, hire him, in 28:26, and ta'jurani, that you work for me, in 28:27. A meeting that begins as repayment ends in a contract and a marriage.",
+            "bn": "একই কথার ভেতরে সা'দী আরেকটি সৌজন্য শুনতে পান। আপনাকে ঋণী করার জন্য ডাকা নয়। আপনিই তো আগে আমাদের উপকার করেছেন, বাবা কেবল তার প্রতিদান দিতে চান। তাবারী লিইয়াজযিয়াকা-র অর্থ করেন, আপনাকে পুরস্কৃত করতে। মুয়াসসার বলে, আপনি যে পানি পান করিয়েছেন তার মজুরি দিতে। আজর বা মজুরি শব্দের ধাতুটি এখান থেকেই কাহিনিতে ঢোকে, আর পরের আয়াতগুলো এর উপর দাঁড়ায়। ২৮:২৬ আয়াতে আছে ইসতা'জিরহু, তাঁকে কাজে রাখুন, আর ২৮:২৭ আয়াতে তা'জুরানী, তুমি আমার কাজ করবে। প্রতিদান দিয়ে যে সাক্ষাৎ শুরু, তা শেষ হয় চুক্তি আর বিয়েতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hungry, Yet Wary of Wages",
+          "bn": "ক্ষুধার্ত, তবু মজুরিতে দ্বিধা"
+        },
+        "p": [
+          {
+            "en": "The offer creates a quiet tension, and the reports dwell on it. At-Tabari, through Qatada, carries Mutarrif's word: by Allah, had the Prophet of Allah had anything with him, he would not have followed after their two servings of watered milk; it was hardship alone that brought him to it. Al-Baghawi relays from Abu Hazim Salama ibn Dinar that when Musa heard the invitation he wanted not to go, but he was hungry and found no way except to go. The verse itself mentions no meal; the reports do.",
+            "bn": "প্রতিদানের এই প্রস্তাব এক নীরব টানাপোড়েন তৈরি করে, আর বর্ণনাগুলো সেখানে একটু থামে। তাবারী কাতাদার সূত্রে মুতাররিফের কথা আনেন: আল্লাহর কসম, আল্লাহর নবীর কাছে যদি কিছু থাকত, তবে তিনি ওদের দুই পেয়ালা পানিমেশানো দুধের পেছনে যেতেন না। কষ্টই তাঁকে সেদিকে নিয়ে গিয়েছিল। বাগাভী আবু হাযিম সালামা ইবন দীনার থেকে বর্ণনা করেন, দাওয়াতের কথা শুনে মূসা (আঃ) যেতে চাননি। কিন্তু তিনি ক্ষুধার্ত ছিলেন, যাওয়া ছাড়া উপায় পেলেন না। আয়াতে খাবারের কোনো উল্লেখ নেই, আছে বর্ণনায়।"
+          },
+          {
+            "en": "In al-Baghawi's telling, supper was ready when he arrived, and the old man said, sit, young man, and eat. Musa said: I seek refuge in Allah. Hungry as he was, he feared this was a recompense for his watering, and we are of a household, he said, that seeks no worldly recompense for a deed of the Hereafter. The old man answered that hosting the guest and feeding people was his custom and his fathers'. So he sat and ate. Al-Qurtubi words the refusal as: we do not sell our religion for the earth's fill of gold.",
+            "bn": "বাগাভীর বর্ণনায়, তিনি পৌঁছে দেখেন রাতের খাবার তৈরি। বৃদ্ধ বললেন, বসো যুবক, খেয়ে নাও। মূসা (আঃ) বললেন, আল্লাহর কাছে আশ্রয় চাই। ক্ষুধা যে আছে তা স্বীকার করলেন, তবে আশঙ্কা করলেন, এ খাবার হয়তো পানি পান করানোর বিনিময়। বললেন, আমরা এমন পরিবারের লোক, যারা আখিরাতের কোনো আমলের বদলে দুনিয়ার কিছু চাই না। বৃদ্ধ জানালেন, অতিথির আপ্যায়ন আর মানুষকে খাওয়ানো তাঁর ও তাঁর বাপদাদার রীতি। তখন তিনি বসে খেলেন। কুরতুবীর বর্ণনায় অস্বীকারের ভাষা এমন: পৃথিবী-ভরা সোনার বিনিময়েও আমরা আমাদের দীন বিক্রি করি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walk Behind Me and Guide",
+          "bn": "পেছনে থেকে পথ দেখাও"
+        },
+        "p": [
+          {
+            "en": "In the reports, Musa (AS) ends up walking ahead on the way to the house. At-Tabari gives Ibn Ishaq's version: he rose with her, as it was told to me, and said, walk behind me and describe the road to me, and I will walk ahead of you, for we do not look at the backs of women; and she later told her father of that word. Al-Qurtubi relays, with the words it is said, that Musa said this from the start, asking her to guide him right or left.",
+            "bn": "বর্ণনাগুলো অনুযায়ী, ঘরের পথে শেষ পর্যন্ত মূসা (আঃ) হেঁটেছিলেন সামনে। তাবারী আনেন ইবন ইসহাকের ভাষ্য: আমাকে যেমন বলা হয়েছে, তিনি মেয়েটির সঙ্গে উঠে দাঁড়ালেন আর বললেন, তুমি আমার পেছনে হাঁটো, আমাকে পথ বলে দাও, আমি তোমার সামনে হাঁটব, কারণ আমরা নারীদের পেছন দিকে তাকাই না। পরে মেয়েটি এ কথা তার বাবাকে জানিয়েছিল। কুরতুবী 'বলা হয়' কথাটি জুড়ে বর্ণনা করেন, মূসা (আঃ) শুরুতেই এ কথা বলেছিলেন, আর বলেছিলেন, ডানে না বাঁয়ে, সে যেন তাঁকে বলে দেয়।"
+          },
+          {
+            "en": "Al-Baghawi's report from Abu Hazim gives the reason as the wind: it blew against her garment and showed her shape, and Musa disliked to see that, so he asked her to walk behind him and guide him if he went wrong. Ma'arif al-Qur'an sums up the narrations: he asked her to walk behind him so that his eye would not fall on her, and perhaps for this reason she told her father he was trustworthy. That word belongs to 28:26, where she says it.",
+            "bn": "বাগাভী আবু হাযিমের বর্ণনায় কারণ হিসেবে আনেন বাতাসকে। বাতাস মেয়েটির কাপড়ে লেগে তার দেহের গড়ন ফুটিয়ে তুলছিল, আর মূসা (আঃ) তা দেখা অপছন্দ করলেন। তাই তিনি তাকে পেছনে হাঁটতে বললেন, ভুল পথে গেলে যেন সে দেখিয়ে দেয়। মাআরিফুল কুরআন বর্ণনাগুলোর সারকথা দেয় এভাবে: তিনি তাকে পেছনে হাঁটতে বলেছিলেন, যাতে তাঁর চোখ তার উপর না পড়ে। হয়তো এ কারণেই মেয়েটি বাবাকে বলেছিল, তিনি বিশ্বস্ত। সেই শব্দের জায়গা ২৮:২৬ আয়াতে, যেখানে সে কথাটা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe Beyond Pharaoh's Rule",
+          "bn": "ফেরাউনের শাসনের বাইরে"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma ja'ahu wa qassa 'alayhi l-qasas: so when he came to him and related to him the story. Al-Baghawi says it was his whole affair, his killing of the Copt and Pharaoh's intent to kill him. As-Sa'di: from the first cause that made him flee until he reached the old man. Ibn Kathir: the cause for which he had left his land. Al-Qurtubi relays from Ibn 'Abbas: his affair from its beginning to its end. A fugitive told his host everything, the killing included, before he heard a word of shelter.",
+            "bn": "ফালাম্মা জাআহু ওয়া কাসসা আলাইহিল কাসাস: যখন তিনি তাঁর কাছে এলেন আর তাঁকে সব ঘটনা শোনালেন। বাগাভী বলেন, তা ছিল তাঁর পুরো বৃত্তান্ত: কিবতীকে হত্যা, আর তাঁকে হত্যা করতে ফেরাউনের সংকল্প। সা'দী বলেন, পালানোর প্রথম কারণ থেকে বৃদ্ধের কাছে পৌঁছানো পর্যন্ত। ইবন কাসীর বলেন, যে কারণে তিনি দেশ ছেড়েছিলেন। কুরতুবী ইবন আব্বাস থেকে আনেন: শুরু থেকে শেষ পর্যন্ত তাঁর সব কথা। আশ্রয়ের কোনো আশ্বাস শোনার আগেই পলাতক মানুষটি আশ্রয়দাতাকে সব খুলে বললেন, হত্যার ঘটনাসহ।"
+          },
+          {
+            "en": "Then the old man's answer: la takhaf, najawta mina l-qawmi z-zalimin, do not fear; you have escaped the wrongdoing people. Ibn Kathir paraphrases: be at ease and let your eye be cool, for you have left their kingdom and they have no rule in our land. At-Tabari, Ibn 'Abbas through Sa'id ibn Jubayr, al-Muyassar, al-Baghawi and al-Qurtubi give the same ground: Madyan lay outside Pharaoh's rule. As-Sa'di names who did the saving. The old man spoke to calm his fright and mend his heart: let your fear go, for Allah has saved you from them.",
+            "bn": "তারপর বৃদ্ধের জবাব: লা তাখাফ, নাজাওতা মিনাল কাওমিয যালিমীন, ভয় পেয়ো না, যালিম সম্প্রদায়ের হাত থেকে তুমি বেঁচে গেছ। ইবন কাসীর এর ব্যাখ্যা দেন: মন শান্ত করো, চোখ জুড়াও, তুমি তাদের রাজ্য ছেড়ে এসেছ, আমাদের দেশে তাদের হুকুম চলে না। তাবারী, সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস, মুয়াসসার, বাগাভী আর কুরতুবী একই কারণ দেখান: মাদইয়ান ছিল ফেরাউনের শাসনের বাইরে। সা'দী বলে দেন, বাঁচালেন কে। বৃদ্ধ কথাটা বলেছিলেন তাঁর আতঙ্ক থামাতে আর ভাঙা মন জোড়া দিতে: তোমার ভয় দূর হোক, আল্লাহ তোমাকে ওদের হাত থেকে বাঁচিয়েছেন।"
+          },
+          {
+            "en": "The words also answer a prayer. As Musa (AS) left the city in 28:21, fearful and watchful, he said: rabbi najjini mina l-qawmi z-zalimin, my Lord, save me from the wrongdoing people. Here the same root and the same three closing words come back from the old man's mouth: najawta mina l-qawmi z-zalimin, you have escaped the wrongdoing people. The prayer was spoken on the road out; the answer came in a stranger's house, once the whole story had been told.",
+            "bn": "কথাটা একটি দোয়ারও জবাব। ২৮:২১ আয়াতে মূসা (আঃ) ভয়ে ভয়ে, সতর্ক চোখে শহর ছেড়ে বেরোনোর সময় বলেছিলেন: রাব্বি নাজ্জিনী মিনাল কাওমিয যালিমীন, হে আমার রব, যালিম সম্প্রদায় থেকে আমাকে বাঁচাও। এখানে বৃদ্ধের মুখে ফিরে আসে একই ধাতু, আর শেষের সেই তিনটি শব্দ: নাজাওতা মিনাল কাওমিয যালিমীন, যালিম সম্প্রদায় থেকে তুমি বেঁচে গেছ। দোয়াটি ছিল বেরিয়ে আসার পথে। জবাব এল এক অচেনা মানুষের ঘরে, পুরো কাহিনি শোনানোর পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Woman in One Story",
+          "bn": "এক কাহিনির একজন নারী"
+        },
+        "p": [
+          {
+            "en": "Who the old man was, whom many held to be Shu'ayb (AS), is taken up on the page for 28:27. Something else needs saying plainly here. 'Umar's report and the others describe one woman in one story, and the tafsirs carry them to honour her. This page draws from them no rule on how women today must dress, walk or speak. The reports admire her; they do not legislate for anyone else.",
+            "bn": "বৃদ্ধ লোকটি কে ছিলেন, অনেকের মতে শুআইব (আঃ), সে আলোচনা আছে ২৮:২৭ আয়াতের পাতায়। এখানে সোজাসুজি বলা দরকার অন্য একটি কথা। উমর (রাঃ) ও অন্যদের বর্ণনা একটি কাহিনির একজন নারীকে নিয়ে, আর তাফসীরগুলো সেগুলো এনেছে তাঁর সম্মানে। আজকের নারী কীভাবে পোশাক পরবেন, কীভাবে হাঁটবেন বা কথা বলবেন, এ লেখা ওই বর্ণনাগুলো থেকে তার কোনো বিধান বের করে না। বর্ণনাগুলো তাঁর প্রশংসা করে, অন্য কারও জন্য আইন বানায় না।"
+          },
+          {
+            "en": "The same care applies to the other side of the verse. The wrongdoing people are, in at-Tabari's words, Pharaoh and his people, and the safety meant is safety from their rule in one land, in one age. The verse describes what it describes. It licenses nothing against any living person or community, and it says nothing about Egypt or the lands of Madyan today. What it hands the reader is a host's first word to a frightened guest.",
+            "bn": "আয়াতের অন্য দিকটার বেলায়ও একই সতর্কতা দরকার। তাবারীর ভাষায় এখানে যালিম সম্প্রদায় মানে ফেরাউন ও তার লোকজন। আর নিরাপত্তা মানে একটি দেশে, একটি যুগে তাদের শাসন থেকে মুক্তি। আয়াত যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, আজকের মিসর বা মাদইয়ানের ভূখণ্ড নিয়েও কিছু বলে না। পাঠকের হাতে এটি তুলে দেয় ভীত অতিথির প্রতি আশ্রয়দাতার প্রথম কথাটি।"
+          }
+        ]
+      }
+    ]
+  },
   "28:27": {
     "sections": [
       {

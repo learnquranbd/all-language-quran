@@ -50751,6 +50751,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Strength comes with the years, but judgement and knowledge are Allah's gift to those who do good. Do good, and ask Him for understanding to match your strength.",
     "lessonBn": "বয়সের সঙ্গে শক্তি আসে, কিন্তু বিচারবোধ আর জ্ঞান আল্লাহর দান, যা তিনি দেন সৎকর্মশীলদের। ভালো কাজ করুন, আর শক্তির সমান বুঝ তাঁর কাছে চেয়ে নিন।"
+  },
+  "28:25": {
+    "reflectionEn": "A hungry fugitive sits in the shade, having just told his Lord that he needs whatever good He sends down. The answer walks toward him, shyly. One of the two women he helped comes with a message, and she frames it with care: my father invites you, to repay you for the watering. He had asked them for nothing. He goes, tells the old man everything that drove him out of his land, and hears the words his fear has been waiting for: do not be afraid, you are safe from the wrongdoing people. The prayer he made while leaving the city comes back almost word for word. Sometimes Allah's answer knocks quietly, through a stranger's door.",
+    "reflectionBn": "ক্ষুধার্ত এক পলাতক মানুষ ছায়ায় বসে আছেন। এইমাত্র রবকে বলেছেন, তুমি যে কল্যাণই পাঠাও, আমি তার মুখাপেক্ষী। জবাবটা হেঁটে আসে তাঁর দিকে, লাজুক পায়ে। যে দুই নারীকে তিনি সাহায্য করেছিলেন, তাদের একজন খবর নিয়ে আসে। কথাটা সে বলে মেপে মেপে: আমার বাবা আপনাকে ডাকছেন, পানি পান করানোর প্রতিদান দিতে। অথচ তিনি তাদের কাছে কিছুই চাননি। তিনি যান, বৃদ্ধকে খুলে বলেন কোন ঘটনা তাঁকে নিজের দেশ ছাড়া করেছে। তারপর শোনেন সেই কথা, যার অপেক্ষায় ছিল তাঁর ভয়: ভয় পেয়ো না, যালিম সম্প্রদায়ের হাত থেকে তুমি বেঁচে গেছ। শহর ছেড়ে আসার সময় যে দোয়া করেছিলেন, প্রায় সেই শব্দগুলোই ফিরে আসে জবাব হয়ে। আল্লাহর জবাব কখনো কখনো আসে নিঃশব্দে, অচেনা কারও দরজা দিয়ে।",
+    "pointsEn": [
+      "When I help someone, can I let the deed rest with Allah, without waiting for thanks or payment?",
+      "When I must go to someone with a need or a message, do I carry myself with dignity and modesty?",
+      "Is there someone I owe thanks to whom I could invite or repay in a way that leaves them no awkwardness?",
+      "When someone frightened tells me their whole story, are my first words ones that calm them?",
+      "Which of my prayers might already have been answered in a form I did not recognise?"
+    ],
+    "pointsBn": [
+      "কাউকে সাহায্য করার পর আমি কি কাজটা আল্লাহর কাছে রেখে দিতে পারি, ধন্যবাদ বা বিনিময়ের অপেক্ষা না করে?",
+      "প্রয়োজন বা কোনো খবর নিয়ে যখন কারও কাছে যেতে হয়, আমার চলাফেরা আর কথায় কি মর্যাদা ও লজ্জাশীলতা থাকে?",
+      "যার কাছে আমি কৃতজ্ঞ, তাকে কি এমনভাবে ডাকতে বা প্রতিদান দিতে পারি, যাতে সে একটুও বিব্রত না হয়?",
+      "ভীত কেউ যখন আমাকে তার পুরো কাহিনি শোনায়, আমার প্রথম কথাগুলো কি তাকে শান্ত করে?",
+      "আমার কোন দোয়া হয়তো এমন চেহারায় কবুল হয়ে গেছে, যা আমি চিনতেই পারিনি?"
+    ],
+    "lessonEn": "Do good without bargaining, carry yourself with modesty and dignity, and when a frightened person tells you their story, let your first words bring them calm.",
+    "lessonBn": "দর কষাকষি ছাড়াই ভালো কাজ করুন, চলাফেরায় লজ্জা আর মর্যাদা ধরে রাখুন, আর ভীত কেউ নিজের কথা খুলে বললে আপনার প্রথম কথাটা যেন তাকে স্বস্তি দেয়।"
   }
 };
 
