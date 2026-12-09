@@ -5615,6 +5615,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "Right After the Last Fruit",
+          "bn": "শেষ ফলটির ঠিক পরেই"
+        },
+        "p": [
+          {
+            "en": "From 43:68 to 43:73 the passage is a welcome spoken by Allah to His servants: no fear on you this Day and no grief; enter the Garden, made glad; vessels of gold go round, with all that souls desire, and you will abide in it; this is the Garden you inherited for what you used to do; much fruit is there for you. The study of 43:73 follows that welcome to its last line. Then, with no pause, comes 43:74: the criminals will be in the punishment of Hell, abiding.",
+            "bn": "৪৩:৬৮ থেকে ৪৩:৭৩ পর্যন্ত পুরো অংশটাই এক স্বাগত সম্ভাষণ। আল্লাহ তাঁর বান্দাদের বলছেন: আজ তোমাদের কোনো ভয় নেই, কোনো দুঃখও নেই। আনন্দিত মনে জান্নাতে প্রবেশ করো। সোনার পাত্র ঘুরে ঘুরে আসবে, মন যা চায় সবই সেখানে, আর তোমরা সেখানে চিরকাল থাকবে। এই সেই জান্নাত, তোমাদের আমলের বিনিময়ে যার উত্তরাধিকারী তোমরা হয়েছ। সেখানে তোমাদের জন্য আছে প্রচুর ফল। ৪৩:৭৩ আয়াতের আলোচনা এই স্বাগতকে শেষ লাইন পর্যন্ত অনুসরণ করেছে। তারপর কোনো বিরতি ছাড়াই আসে ৪৩:৭৪: অপরাধীরা জাহান্নামের আযাবে চিরকাল থাকবে।"
+          },
+          {
+            "en": "Ibn Kathir names the move in a single line. Having mentioned the state of the su'ada', the fortunate, he writes, Allah follows it, thanna, with mention of the ashqiya', the wretched. Thanna means to make something the second of a pair. His two words are a pair the Qur'an itself uses: in 11:105 it says of the people on that Day that among them will be the wretched and the fortunate, shaqiyy and sa'id. His verb makes 43:74 the second member of a pair rather than a new subject.",
+            "bn": "ইবন কাসীর এই মোড়টাকে এক লাইনে ধরেন। তিনি লেখেন, সুআদা অর্থাৎ সৌভাগ্যবানদের অবস্থা বলার পর আল্লাহ সান্না করেছেন, মানে দ্বিতীয় করে এনেছেন আশকিয়া অর্থাৎ হতভাগাদের কথা। সান্না মানে কোনো কিছুকে জোড়ার দ্বিতীয়টি বানানো। তাঁর দুটি শব্দ কুরআনেরই জোড়া। ১১:১০৫ আয়াতে সেদিনের মানুষদের সম্পর্কে বলা হয়েছে, তাদের কেউ হবে হতভাগা আর কেউ সৌভাগ্যবান, শাকিয়্যুন ওয়া সাঈদ। ইবন কাসীরের ক্রিয়াপদটি ৪৩:৭৪-কে নতুন কোনো প্রসঙ্গ বানায় না, বানায় একই জোড়ার দ্বিতীয় অংশ।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same turn a purpose. Once the states of the people of the Garden had been mentioned, he writes, the states of the people of the Fire were mentioned too, to make clear the excellence of the obedient over the disobedient, fadl al-muti' 'ala al-'asi. Ibn Kathir describes an order; al-Qurtubi names what the order is for. Nothing in either text sets one against the other. Read together, they say the verse is meant to be heard with the welcome before it, not apart from it.",
+            "bn": "কুরতুবী এই মোড়ের একটা উদ্দেশ্য বলেন। তাঁর কথায়, জান্নাতবাসীদের অবস্থা বলার পর জাহান্নামবাসীদের অবস্থাও বলা হয়েছে, যাতে অবাধ্যের উপর অনুগতের মর্যাদা স্পষ্ট হয়: ফাদলুল মুতী' আলাল আসী। ইবন কাসীর একটা ক্রম দেখান, কুরতুবী বলেন সেই ক্রম কীসের জন্য। দুজনের লেখায় এমন কিছু নেই যা একজনকে অন্যজনের বিপক্ষে দাঁড় করায়। দুটো কথা মিলিয়ে পড়লে বোঝা যায়, আয়াতটি আগের স্বাগতের সঙ্গে মিলিয়েই শোনার কথা, আলাদা করে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Words, No Verb",
+          "bn": "ছয়টি শব্দ, ক্রিয়া নেই"
+        },
+        "p": [
+          {
+            "en": "The Arabic is six words: inna al-mujrimina fi 'adhabi jahannama khalidun. Inna, indeed, opens with emphasis. Al-mujrimun, the criminals, carries the definite article. Fi 'adhabi jahannam, in the punishment of Hell, places them. Khalidun, abiding, is a participle, not a verb, so the sentence names no time and no act; it states a condition. Jahannam is named once in Surat az-Zukhruf, and this is the place. Al-mujrimun, too, occurs nowhere else in the surah.",
+            "bn": "আরবিতে আয়াতটি ছয়টি শব্দের: ইন্নাল মুজরিমীনা ফী আযাবি জাহান্নামা খালিদূন। ইন্না, নিশ্চয়, কথাটা শুরু করে জোর দিয়ে। আল-মুজরিমূন, অপরাধীরা, শব্দটি এসেছে নির্দিষ্টবাচক 'আল' সহ। ফী আযাবি জাহান্নাম, জাহান্নামের আযাবে, তাদের অবস্থান জানায়। খালিদূন, চিরকাল অবস্থানকারী, কোনো ক্রিয়াপদ নয়, একটা অবস্থা বোঝানো শব্দ। তাই বাক্যে কোনো কাল নেই, কোনো ঘটনা নেই, আছে শুধু একটা অবস্থার বিবরণ। সূরা যুখরুফে জাহান্নামের নাম এসেছে মাত্র একবার, এখানেই। আল-মুজরিমূন শব্দটিও সূরার আর কোথাও নেই।"
+          },
+          {
+            "en": "Only two verses in the Qur'an open with inna al-mujrimina: this verse and 54:47, which says the criminals are in error and madness, before 54:48 turns to the Day they are dragged into the Fire on their faces. The phrase 'adhab jahannam, the punishment of Hell, occurs in three other verses. In 67:6 it is for those who disbelieved in their Lord. In 85:10 it is for those who tormented the believing men and women and then did not repent. In 25:65 it is what the servants of the Most Merciful ask their Lord to avert from them.",
+            "bn": "পুরো কুরআনে মাত্র দুটি আয়াত ইন্নাল মুজরিমীনা দিয়ে শুরু হয়েছে: এটি আর ৫৪:৪৭। সেখানে বলা হয়েছে, অপরাধীরা আছে গোমরাহি আর উন্মত্ততায়। তার পরের আয়াত ৫৪:৪৮ চলে যায় সেই দিনে, যেদিন তাদের মুখের ভরে আগুনে হিঁচড়ে টানা হবে। আযাবু জাহান্নাম, অর্থাৎ জাহান্নামের আযাব কথাটি আরও তিনটি আয়াতে আছে। ৬৭:৬ আয়াতে তা তাদের জন্য, যারা নিজেদের রবকে অস্বীকার করেছে। ৮৫:১০ আয়াতে তাদের জন্য, যারা মুমিন নারী-পুরুষকে নির্যাতন করেছে, তারপর তওবা করেনি। আর ২৫:৬৫ আয়াতে রহমানের বান্দারা রবের কাছে দোয়া করে, এ আযাব যেন তাদের থেকে ফিরিয়ে রাখা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Glosses Call Mujrim",
+          "bn": "তাফসীরে মুজরিম কারা"
+        },
+        "p": [
+          {
+            "en": "Four of the commentaries fetched for this verse gloss the word, and all four tie it to disbelief. At-Tabari: they are those who committed, ijtaramu, disbelief in Allah in this world. His next clause repeats the verb with by it in the Hereafter, so that one root spans the deed here and its outcome there. Al-Baghawi gives a single word: al-mushrikin, those who associate partners with Allah. As-Sa'di: those who committed crime by their disbelief and their denial, bi-kufrihim wa takdhibihim. Al-Muyassar: those who earned sins through their disbelief.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার চারটি মুজরিম শব্দের ব্যাখ্যা দেয়, আর চারটিই একে কুফরের সঙ্গে বাঁধে। তাবারী বলেন, এরা তারা, যারা দুনিয়ায় আল্লাহর প্রতি কুফরির অপরাধ করেছে, ইজতারামূ। পরের বাক্যে একই ক্রিয়া আবার আসে, 'তা দিয়ে আখিরাতে'। ফলে একটি ধাতুই দুই জগৎ জুড়ে থাকে: এখানে অপরাধ, ওখানে তার পরিণাম। বাগাভী একটি শব্দেই বলেন: আল-মুশরিকীন, যারা আল্লাহর সঙ্গে শরিক করে। সা'দী বলেন: যারা অপরাধ করেছে নিজেদের কুফর আর সত্যকে মিথ্যা বলার মাধ্যমে, বিকুফরিহিম ওয়া তাকযীবিহিম। মুয়াসসার বলে: যারা কুফরের পথে গুনাহ কামিয়েছে।"
+          },
+          {
+            "en": "The differences are of wording and scope. Al-Baghawi names shirk alone. At-Tabari names disbelief in Allah. As-Sa'di pairs disbelief with denial, calling the truth a lie. Al-Muyassar speaks of sins, but sins earned by way of disbelief, so disbelief stays at the root. None of the four argues against another in the text fetched, and none widens the word here to every wrongdoer. Al-Qurtubi and Ibn Kathir do not gloss the word at all; their lines are about the turn.",
+            "bn": "পার্থক্যগুলো শব্দচয়নে আর পরিধিতে। বাগাভী শুধু শিরকের কথা বলেন। তাবারী বলেন আল্লাহর প্রতি কুফরির কথা। সা'দী কুফরের সঙ্গে জুড়ে দেন তাকযীব, অর্থাৎ সত্যকে মিথ্যা বলা। মুয়াসসার গুনাহর কথা বলে, তবে সে গুনাহ কুফরের পথ ধরে কামানো, ফলে মূলে থাকে কুফরই। আনা পাঠে চারজনের কেউ অন্যজনের বিরোধিতা করেন না, আর কেউই এখানে শব্দটিকে সব অন্যায়কারী পর্যন্ত ছড়িয়ে দেন না। কুরতুবী আর ইবন কাসীর শব্দটির ব্যাখ্যাই দেননি, তাঁদের কথা শুধু মোড়টা নিয়ে।"
+          },
+          {
+            "en": "That matters for a reader of the translation. Criminals, in ordinary use, suggests anyone who breaks a law, and the Bengali aparadhi carries the same range. The fetched glosses point narrower: the crime they name is disbelief, whether as shirk or as denial. The study of 43:76 follows al-Muyassar's longer gloss into what that wrong consisted of. Here it is enough to let the glosses set the word's range, and not to carry the everyday sense of criminal back into the verse.",
+            "bn": "অনুবাদের পাঠকের জন্য কথাটা জরুরি। সাধারণ ব্যবহারে ইংরেজি 'ক্রিমিনাল' মানে যে-কোনো আইনভঙ্গকারী, বাংলা 'অপরাধী' শব্দের পরিধিও তেমনই। কিন্তু আনা তাফসীরগুলোর ইঙ্গিত আরও সংকীর্ণ: তারা যে অপরাধের নাম নেয়, তা কুফর, শিরকের রূপে হোক বা সত্যকে অস্বীকারের রূপে। মুয়াসসারের দীর্ঘতর ব্যাখ্যা ধরে সেই অন্যায় আসলে কী ছিল, তা ৪৩:৭৬ আয়াতের আলোচনায় আছে। এখানে এটুকুই যথেষ্ট: শব্দটির পরিধি ঠিক করবে তাফসীর। দৈনন্দিন অর্থের 'অপরাধী' আয়াতের ভেতরে টেনে আনা ঠিক হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muslimin Set Against Mujrimin",
+          "bn": "মুসলিমীনের বিপরীতে মুজরিমীন"
+        },
+        "p": [
+          {
+            "en": "The welcome named its guests. In 43:69 they are those who believed in Our verses and were muslimin, submitting. In the whole surah, muslimin occurs only there, and mujrimin only here. Five verses apart, the two words stand on either side of the passage's turn. The Qur'an sets the same two words side by side elsewhere, as a question: Then will We treat the Muslims like the criminals? That is 68:35, and the next verse, 68:36, presses it: What is the matter with you? How do you judge?",
+            "bn": "স্বাগতের আয়াতগুলো অতিথিদের পরিচয়ও দিয়েছিল। ৪৩:৬৯ বলে, তারা আমার আয়াতে ঈমান এনেছিল এবং ছিল মুসলিমীন, অনুগত। পুরো সূরায় মুসলিমীন শব্দটি আছে শুধু সেখানে, আর মুজরিমীন শুধু এখানে। পাঁচ আয়াতের ব্যবধানে শব্দ দুটি অংশটির মোড়ের দুই পাশে দাঁড়িয়ে আছে। কুরআন অন্য জায়গায় এ দুটি শব্দকে পাশাপাশি রেখেছে প্রশ্নের আকারে: আমি কি মুসলিমদের অপরাধীদের মতো গণ্য করব? এটি ৬৮:৩৫, আর পরের আয়াত ৬৮:৩৬ প্রশ্নটাকে আরও চেপে ধরে: তোমাদের কী হলো? তোমরা কেমন বিচার করছ?"
+          },
+          {
+            "en": "Al-Qurtubi's phrase, the excellence of the obedient over the disobedient, is a statement; 68:35 puts the same contrast as a question that expects the answer no. A further symmetry can be read off the texts. The welcome of 43:69 names two traits: belief in His verses, and submission. As-Sa'di's gloss of al-mujrimun names two as well: disbelief, and denial. Disbelief answers belief, and denial answers the very verses the others believed in. The pairing is an observation on the texts; no commentator fetched here makes it.",
+            "bn": "কুরতুবীর কথা, অবাধ্যের উপর অনুগতের মর্যাদা, একটি বিবৃতি। ৬৮:৩৫ সেই একই তুলনাকে প্রশ্নের রূপ দেয়, যার উত্তর একটাই: না। লেখাগুলো পাশাপাশি রাখলে আরেকটা মিলও চোখে পড়ে। ৪৩:৬৯ স্বাগতপ্রাপ্তদের দুটি গুণ বলে: তাঁর আয়াতে ঈমান, আর আনুগত্য। সা'দীর ব্যাখ্যাও মুজরিমদের দুটি বৈশিষ্ট্য বলে: কুফর, আর সত্যকে মিথ্যা বলা। কুফর ঈমানের বিপরীত। আর মিথ্যা বলা হয়েছে ঠিক সেই আয়াতগুলোকেই, যেগুলোতে অন্যরা ঈমান এনেছিল। এই মিলটা লেখাগুলো থেকে আমাদের নিজেদের পর্যবেক্ষণ, আনা তাফসীরগুলোর কেউ এ কথা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Immersed, and Surrounded",
+          "bn": "ডুবে আছে, ঘেরাও হয়ে আছে"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries repeat the preposition fi, in, without comment. As-Sa'di stops on it. In the punishment of Hell, he writes, means munghamirun fihi: immersed in it. Then he adds a second picture: the punishment surrounds them from every side, muhit bihim al-'adhab min kulli janib. The first image is depth and the second is enclosure, and both read fi as more than a location. In his gloss they are not beside the punishment or near it; it is the element they are in.",
+            "bn": "বেশির ভাগ তাফসীর ফী, অর্থাৎ 'মধ্যে', শব্দটা কোনো মন্তব্য ছাড়াই পার হয়ে যায়। সা'দী এখানে থামেন। তাঁর কথায়, জাহান্নামের আযাবে থাকা মানে মুনগামিরূনা ফীহি: তাতে ডুবে থাকা। তারপর তিনি আরেকটা ছবি যোগ করেন: আযাব তাদের চারদিক থেকে ঘিরে রেখেছে, মুহীতুন বিহিমুল আযাবু মিন কুল্লি জানিব। প্রথম ছবিটা গভীরতার, দ্বিতীয়টা বেষ্টনের। দুটোতেই ফী শুধু জায়গা বোঝায় না। তাঁর ব্যাখ্যায় তারা আযাবের পাশে বা কাছে নেই, আযাবই তাদের চারপাশের সবকিছু।"
+          },
+          {
+            "en": "His word muhit comes from the root h-w-t, to encircle. The same root appears in 2:81, which speaks of whoever earns evil and is encompassed by his sin, ahatat bihi khati'atuhu; those, it says, are the companions of the Fire, abiding in it. The pairing is ours, not as-Sa'di's, but the two texts sit naturally together. In 2:81 the sin closes round a person during life. In as-Sa'di's gloss the punishment closes round them in the next. The second encircling answers the first.",
+            "bn": "তাঁর শব্দ মুহীত এসেছে হ-ও-ত ধাতু থেকে, যার অর্থ ঘিরে ফেলা। একই ধাতু আছে ২:৮১ আয়াতে। সেখানে বলা হয়েছে, যে মন্দ কামাই করে আর তার গুনাহ তাকে ঘিরে ফেলে, আহাতাত বিহী খাতীআতুহু, তারাই আগুনের অধিবাসী, সেখানে তারা চিরকাল থাকবে। এ দুটি লেখাকে মেলানো আমাদের কাজ, সা'দীর নয়। তবু লেখা দুটি স্বাভাবিকভাবেই পাশাপাশি বসে। ২:৮১ আয়াতে জীবদ্দশায় গুনাহ মানুষকে ঘিরে ধরে। সা'দীর ব্যাখ্যায় পরকালে আযাব তাদের ঘিরে ধরে। দ্বিতীয় বেষ্টনটা যেন প্রথমটারই জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khalidun in Both Abodes",
+          "bn": "দুই ঠিকানায় একই খালিদূন"
+        },
+        "p": [
+          {
+            "en": "The last word, khalidun, has appeared once already in this surah, three verses earlier. In 43:71 the welcome said wa antum fiha khalidun: and you will abide in it. Those are the surah's only two uses of the word, and the same participle closes the description of each abode. What changes is the address. In 43:71 the people of the Garden are spoken to, antum, you. In 43:74 the criminals are spoken about, as people under description.",
+            "bn": "শেষ শব্দ খালিদূন এই সূরায় আগেও একবার এসেছে, তিনটি আয়াত আগে। ৪৩:৭১ আয়াতে স্বাগতের ভাষা ছিল ওয়া আনতুম ফীহা খালিদূন: আর তোমরা সেখানে চিরকাল থাকবে। পুরো সূরায় শব্দটির ব্যবহার এই দুটিই, আর দুই ঠিকানার বর্ণনাই শেষ হয়েছে একই শব্দে। বদলেছে শুধু সম্বোধন। ৪৩:৭১ আয়াতে জান্নাতবাসীদের সরাসরি বলা হচ্ছে, আনতুম, তোমরা। আর ৪৩:৭৪ আয়াতে অপরাধীদের সম্পর্কে বলা হচ্ছে, তারা কেবল বর্ণনার বিষয়।"
+          },
+          {
+            "en": "At-Tabari glosses khalidun in three words: hum fihi makithun, they remain in it. Al-Muyassar uses the same word, makithun. As-Sa'di spells it out: abiding in it, they will not come out of it, ever, la yakhrujuna minhu abadan. The three differ in how much they say, not in what they say, and nothing in at-Tabari's or al-Muyassar's lines narrows the word. Three verses on, in 43:77, the criminals call to Malik to have their Lord put an end to them, and he answers: innakum makithun, you will remain.",
+            "bn": "তাবারী খালিদূনের ব্যাখ্যা দেন তিনটি শব্দে: হুম ফীহি মাকিসূন, তারা তাতে থেকে যাবে। মুয়াসসারও একই শব্দ নেয়, মাকিসূন। সা'দী খুলে বলেন: তারা তাতে চিরকাল থাকবে, কখনোই সেখান থেকে বের হবে না, লা ইয়াখরুজূনা মিনহু আবাদা। তিনজনের পার্থক্য কতটুকু বলেছেন তাতে, কী বলেছেন তাতে নয়। তাবারী বা মুয়াসসারের লাইনে এমন কিছু নেই যা শব্দটির অর্থ সংকুচিত করে। তিনটি আয়াত পরে, ৪৩:৭৭ আয়াতে, অপরাধীরা মালিককে ডেকে বলে, তোমার রব যেন আমাদের শেষ করে দেন। জবাব আসে: ইন্নাকুম মাকিসূন, তোমরা থেকেই যাবে।"
+          },
+          {
+            "en": "That is the surah's only use of makithun. The word two commentators chose to explain khalidun is the word the Qur'an itself puts in Malik's mouth when the plea for an end is refused. Neither draws the link in the lines fetched; it can be read straight off the text. What 43:74 states as a condition, 43:77 shows being said to their faces, and the plea for an ending is answered with the very word the glosses used for abiding.",
+            "bn": "পুরো সূরায় মাকিসূন শব্দটি আছে কেবল সেখানেই। খালিদূন বোঝাতে দুজন তাফসীরকার যে শব্দ বেছে নিয়েছেন, সেই শব্দই কুরআন মালিকের মুখে দিয়েছে, যখন শেষ করে দেওয়ার আবেদন ফিরিয়ে দেওয়া হয়। আনা পাঠে তাঁদের কেউ এই যোগসূত্রের কথা বলেননি, সূত্রটা সরাসরি আয়াত থেকেই পড়া যায়। ৪৩:৭৪ যা একটা অবস্থা হিসেবে জানায়, ৪৩:৭৭ তা-ই দেখায় তাদের মুখের উপর বলা অবস্থায়। শেষ হওয়ার আকুতির জবাব আসে ঠিক সেই শব্দে, যা দিয়ে তাফসীর চিরকাল থাকার মানে বুঝিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Calls After the Ram",
+          "bn": "মেষের পরে দুই ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation; the verse is read through its place in the passage. There is, however, a general narration on khulud, abiding, said of both abodes. It is not attached to this verse and is brought here only because it speaks to the same word. Al-Bukhari records it in his Sahih, number 4730, from Abu Sa'id al-Khudri. In it the Prophet ﷺ says that Death will be brought forward in the shape of a black and white ram.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না, শানে নুযূলও বলে না। আয়াতটি বোঝা হয় অংশটির ভেতরে তার অবস্থান দিয়ে। তবে খুলূদ, অর্থাৎ চিরস্থায়িত্ব নিয়ে একটি সাধারণ বর্ণনা আছে, যেখানে কথাটা দুই ঠিকানার জন্যই বলা হয়েছে। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়, একই শব্দের কথা বলে বলেই এখানে আনা হলো। বুখারী তাঁর সহীহ গ্রন্থে, ৪৭৩০ নম্বরে, আবু সাঈদ খুদরী (রাঃ) থেকে এটি বর্ণনা করেছেন। তাতে নবী ﷺ বলেন, মৃত্যুকে সাদা-কালো মেশানো একটি মেষের আকৃতিতে আনা হবে।"
+          },
+          {
+            "en": "A call goes out to the people of Paradise and to the people of Hell, and each recognises it as Death. It is slaughtered, and the caller says: “O people of Paradise! Eternity for you and no death O people of Hell! Eternity for you and no death.” The word rendered eternity is khulud, from the same root as khalidun. The report ends with the Prophet ﷺ reciting 19:39, on the Day of Regret when the matter is decided, so its own attachment is to that verse. Beside 43:71 and 43:74 it shows one root spoken to both abodes.",
+            "bn": "জান্নাতবাসী আর জাহান্নামবাসী, দুই দলকেই ডাকা হবে, আর প্রত্যেকেই চিনবে, এ হলো মৃত্যু। তারপর সেটিকে জবাই করা হবে, আর ঘোষক বলবে: “হে জান্নাতবাসীরা, চিরস্থায়িত্ব, আর মৃত্যু নেই। হে জাহান্নামবাসীরা, চিরস্থায়িত্ব, আর মৃত্যু নেই।” (আমাদের অনুবাদ) চিরস্থায়িত্বের আরবি শব্দ এখানে খুলূদ, খালিদূনের একই ধাতু থেকে। বর্ণনার শেষে নবী ﷺ ১৯:৩৯ তিলাওয়াত করেন, আফসোসের সেই দিনের কথা, যখন সব ফয়সালা হয়ে যাবে। তাই বর্ণনাটির নিজের যোগ সেই আয়াতের সঙ্গে। ৪৩:৭১ আর ৪৩:৭৪-এর পাশে রাখলে দেখা যায়, একই ধাতুর শব্দ দুই ঠিকানাকেই বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning Read in Time",
+          "bn": "সময় থাকতে পড়া সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the criminals as the text describes them, on that Day, and its glosses tie the description to disbelief. It names no living person, group or community, and it licenses nothing against anyone alive: not contempt, not harm, not a verdict on who will end where. Who will be among them is known to Allah alone. The verse hands the reader no list to fill in about others; the only name a reader can hold up against it is his own.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অপরাধীদের বর্ণনা দেয় ঠিক ততটুকু, যতটুকু পাঠে আছে, সেদিনের অবস্থায়। আর তাফসীরগুলো সেই বর্ণনাকে কুফরের সঙ্গে বাঁধে। আয়াতটি কোনো জীবিত মানুষ, দল বা সম্প্রদায়ের নাম নেয় না। কোনো জীবিত মানুষের বিরুদ্ধে কিছুরই অনুমতি দেয় না: না তুচ্ছতাচ্ছিল্য, না ক্ষতি, না কে কোথায় যাবে সেই রায়। কারা তাদের মধ্যে থাকবে, তা কেবল আল্লাহই জানেন। অন্যদের নাম বসানোর কোনো তালিকা আয়াতটি পাঠকের হাতে দেয় না। এর সামনে যাচাই করার মতো নাম পাঠকের একটাই, নিজের নাম।"
+          },
+          {
+            "en": "Read where it stands, the verse is a warning given while it can still be heeded. At-Tabari places the crime in this world, fi ad-dunya; the Hereafter receives what was done here. The welcome of 43:72 says the Garden is inherited for what you used to do. Both ends are settled by deeds done on this side of death. A reader who meets 43:74 is still on this side, and that is the reason to meet it now, with the welcome still sounding just before it.",
+            "bn": "যেখানে আছে সেখানেই পড়লে আয়াতটি এমন এক সতর্কবাণী, যা মানার সময় এখনো আছে। তাবারী অপরাধটিকে রাখেন দুনিয়ায়, ফিদ দুনিয়া। আখিরাত শুধু গ্রহণ করে এখানে যা করা হয়েছে। ৪৩:৭২ আয়াতের স্বাগত বলে, জান্নাতের উত্তরাধিকার মিলেছে তোমাদের আমলের বিনিময়ে। দুই পরিণতিই ঠিক হয় মৃত্যুর এপারের আমলে। যে পাঠক ৪৩:৭৪ পড়ছেন, তিনি এখনো এপারেই আছেন। এখনই আয়াতটির মুখোমুখি হওয়ার কারণ সেটাই, যখন ঠিক আগের স্বাগতবাণী কানে বাজছে।"
+          },
+          {
+            "en": "The Qur'an supplies a response in the verse's own words. In 25:65 the servants of the Most Merciful say: Our Lord, avert from us the punishment of Hell, 'adhab jahannam, the same phrase. They do not discuss who else will be there. They ask for themselves, and the asking is one of the traits by which they are described. Al-Qurtubi said the two scenes were set together to show the excellence of the obedient. The reader's answer is to choose obedience, and to ask.",
+            "bn": "এর জবাব কুরআন দিয়েছে আয়াতটির নিজের শব্দেই। ২৫:৬৫ আয়াতে রহমানের বান্দারা বলে: হে আমাদের রব, জাহান্নামের আযাব আমাদের থেকে ফিরিয়ে দাও। আযাবু জাহান্নাম, হুবহু একই কথা। আর কে কে সেখানে যাবে, তা নিয়ে তারা আলোচনা করে না। তারা চায় নিজেদের জন্য, আর এই চাওয়াটাই তাদের পরিচয়ের একটি গুণ। কুরতুবী বলেছেন, দুটি দৃশ্য পাশাপাশি রাখা হয়েছে অনুগতের মর্যাদা দেখাতে। পাঠকের জবাব তাই আনুগত্য বেছে নেওয়া, আর চাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "43:76": {
     "sections": [
       {

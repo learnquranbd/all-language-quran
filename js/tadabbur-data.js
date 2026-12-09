@@ -53729,6 +53729,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "On that Day the God-fearing are told their fear and grief are over; seek a place among them now, through belief in His signs and real submission to Him.",
     "lessonBn": "সেদিন মুত্তাকীদের বলা হবে, তাদের ভয় আর দুঃখের দিন শেষ। তাঁর আয়াতে ঈমান আর তাঁর প্রতি সত্যিকারের আনুগত্যের মধ্য দিয়ে এখনই তাদের মধ্যে নিজের জায়গা খুঁজে নিন।"
+  },
+  "43:74": {
+    "reflectionEn": "The welcome has just been spoken: no fear and no grief, the Garden entered with gladness, vessels of gold going round, fruit in plenty. Then, with no pause, six words: the criminals will be in the punishment of Hell, abiding. The word for abiding is the one that promised the Garden three verses earlier. The welcomed were named as people who believed in His verses and submitted; the others are named by what they committed. The verse names no one alive, and it hands me no list to fill in about others. It sets both ends side by side while I still stand before either. Which way are my days walking, and would I want to be named by what I am doing with them?",
+    "reflectionBn": "স্বাগত জানানো সবে শেষ হয়েছে: কোনো ভয় নেই, কোনো দুঃখ নেই, আনন্দের সঙ্গে জান্নাতে প্রবেশ, ঘুরে ঘুরে আসছে সোনার পাত্র, ফল অফুরন্ত। তারপর কোনো বিরতি ছাড়াই ছয়টি শব্দ: অপরাধীরা জাহান্নামের আযাবে চিরকাল থাকবে। চিরকাল থাকার এই শব্দটিই তিন আয়াত আগে জান্নাতের প্রতিশ্রুতি দিয়েছিল। যাদের স্বাগত জানানো হলো, তাদের পরিচয় ছিল ঈমান আর আনুগত্য: তারা তাঁর আয়াতে বিশ্বাস করেছিল, তাঁর কাছে নিজেদের সঁপে দিয়েছিল। অন্যদের পরিচয় দেওয়া হলো তাদের অপরাধ দিয়ে। আয়াতটি কোনো জীবিত মানুষের নাম নেয় না, অন্যদের নাম বসানোর মতো কোনো তালিকাও আমার হাতে তুলে দেয় না। দুই পরিণতিকে পাশাপাশি রাখে, আর আমি এখনো কোনোটিতেই পৌঁছাইনি। আমার দিনগুলো কোন দিকে হাঁটছে? দিনগুলো দিয়ে যা করছি, সেটাই কি হবে আমার পরিচয়, আর তা কি আমি চাই?",
+    "pointsEn": [
+      "When I read about the Garden, do I let the next verse in as well, or only the part that comforts me?",
+      "What am I doing this week that I would not want to be named by on that Day?",
+      "Have I ever read a warning like this one and thought first of someone else instead of myself?",
+      "Belief in His verses and submission to Him: which of the two is weaker in me now, and what would strengthen it?",
+      "When did I last ask Allah, for myself and in my own words, to turn the punishment of Hell away from me?"
+    ],
+    "pointsBn": [
+      "জান্নাতের বর্ণনা পড়ার সময় আমি কি পরের আয়াতটাকেও মনে জায়গা দিই, নাকি শুধু সান্ত্বনার অংশটুকু নিই?",
+      "এ সপ্তাহে আমি এমন কী করছি, যা দিয়ে সেদিন পরিচিত হতে আমি চাইব না?",
+      "এমন কোনো সতর্কবাণী পড়ে কখনো কি নিজের আগে অন্য কারও কথা মনে পড়েছে?",
+      "তাঁর আয়াতে ঈমান আর তাঁর প্রতি আনুগত্য, এ দুয়ের মধ্যে কোনটা এখন আমার ভেতরে দুর্বল? কী করলে সেটা মজবুত হবে?",
+      "শেষ কবে আমি নিজের জন্য, নিজের ভাষায়, আল্লাহর কাছে চেয়েছি যেন তিনি জাহান্নামের আযাব আমার থেকে ফিরিয়ে রাখেন?"
+    ],
+    "lessonEn": "Read the promise and the warning together; let the warning steer your own deeds while you can still choose, and never use it to name who others will be.",
+    "lessonBn": "প্রতিশ্রুতি আর সতর্কবাণী একসঙ্গে পড়ুন। বেছে নেওয়ার সময় থাকতে থাকতে সতর্কবাণী দিয়ে নিজের আমল ঠিক করুন, আর তা দিয়ে কখনো ঠিক করে দেবেন না অন্যেরা কোথায় যাবে।"
   }
 };
 
