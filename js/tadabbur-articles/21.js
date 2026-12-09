@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "21:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah Opening on a Clock",
+          "bn": "ঘড়ির কাঁটায় খোলা সূরা"
+        },
+        "p": [
+          {
+            "en": "Iqtaraba li-n-nasi hisabuhum wa hum fi ghaflatin mu'ridun: the reckoning of the people has drawn near, while they are in heedlessness, turning away. In Arabic it is seven words. Al-Qurtubi records that Surat al-Anbiya' is Makkan by the word of all the scholars, and that it has 112 verses. It opens with no oath, no story and no separated letters. Its first sentence is a notice of time, and the next verse carries the portrait on: whenever a fresh reminder comes from their Lord, they listen to it while they play (21:2).",
+            "bn": "ইকতারাবা লিন্নাসি হিসাবুহুম ওয়াহুম ফী গাফলাতিম মু'রিদূন: মানুষের হিসাব ঘনিয়ে এসেছে, অথচ তারা গাফলতিতে ডুবে মুখ ফিরিয়ে আছে। আরবিতে মাত্র সাতটি শব্দ। কুরতুবী লেখেন, সূরা আল-আম্বিয়া সব আলেমের কথাতেই মক্কী, আর এর আয়াত ১১২টি। শুরুতে কোনো শপথ নেই, কোনো কাহিনি নেই, বিচ্ছিন্ন হরফও নেই। প্রথম বাক্যটাই সময়ের এক নোটিশ। পরের আয়াত ছবিটা আরেকটু এগিয়ে নেয়: তাদের রবের কাছ থেকে যখনই নতুন কোনো উপদেশ আসে, তারা তা শোনে খেলায় মেতে থেকে (২১:২)।"
+          },
+          {
+            "en": "The surah itself was dear to one Companion. Ibn Kathir opens his commentary with a report he cites from al-Bukhari, and in al-Bukhari's Sahih (4739) 'Abdullah ibn Mas'ud says: \"The Suras of Bani Israel, Al-Kahf, Mariyam, Taha and Al-Anbiya are from the very old Suras which I learnt by heart, and they are my first property.\" Al-Qurtubi explains the word tilad: he means among the oldest of what he gained and kept by heart of the Qur'an, like long-held wealth. This is a virtue of the whole surah, not a comment on the words of this verse.",
+            "bn": "এই সূরাটি একজন সাহাবীর কাছে ছিল খুব প্রিয়। ইবন কাসীর তাঁর তাফসীর শুরু করেন বুখারী থেকে একটি বর্ণনা দিয়ে। সহীহ বুখারীতে (৪৭৩৯) আবদুল্লাহ ইবন মাসঊদ (রাঃ) বলেন: \"বনী ইসরাঈল, কাহফ, মারইয়াম, ত্বাহা ও আম্বিয়া প্রথম যুগের উৎকৃষ্ট সূরাগুলোর অন্তর্ভুক্ত, আর এগুলো আমার পুরোনো সঞ্চয়।\" (আমাদের অনুবাদ) কুরতুবী তিলাদ শব্দটি বুঝিয়ে দেন: কুরআন থেকে তিনি যা সবার আগে অর্জন করেছেন আর মুখস্থ রেখেছেন, এগুলো তার মধ্যে পড়ে, ঠিক বহুদিনের জমানো সম্পদের মতো। তবে এটা পুরো সূরার ফজিলত, এই আয়াতের শব্দের ব্যাখ্যা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Gift Brought to Account",
+          "bn": "প্রতিটি নিয়ামতের হিসাব"
+        },
+        "p": [
+          {
+            "en": "What has drawn near? Al-Qurtubi answers: the time in which they will be reckoned for their deeds. Al-Baghawi notes a view that the lam of li-n-nas carries the sense of min, so that the reckoning has drawn near from the people, and he names it the time of Allah's taking account of them for their deeds, meaning the Day of Resurrection. Al-Muyassar keeps it plain: the time of the people's reckoning for the deeds they sent ahead has come close. Ma'arif al-Qur'an says the same, and names the Day of Judgment.",
+            "bn": "কী ঘনিয়ে এসেছে? কুরতুবীর উত্তর: সেই সময়, যখন আমলের জন্য তাদের হিসাব নেওয়া হবে। বাগাভী একটি মত উল্লেখ করেন যে লিন্নাস শব্দের লাম এখানে মিন অর্থে, অর্থাৎ হিসাব মানুষের কাছে এগিয়ে এসেছে। তিনি একে বলেন আমলের জন্য আল্লাহর হিসাব নেওয়ার সময়, মানে কিয়ামতের দিন। মুয়াসসার সাদামাটা কথায় বলে: মানুষ আগে যে আমল পাঠিয়েছে, তার হিসাবের সময় কাছে চলে এসেছে। মাআরিফুল কুরআনও একই কথা বলে, আর দিনটির নাম নেয় বিচার দিবস।"
+          },
+          {
+            "en": "Al-Qurtubi also relays a point of grammar from an-Nahhas. One may not say iqtaraba hisabuhum li-n-nas, with the reckoning before the people, because the pronoun in hisabuhum would then come before the noun it points back to, and that order cannot be meant as delayed. So the people stand first in the sentence by necessity, and the account named after them follows as their own: hisabuhum, their reckoning. The verse does not speak of a reckoning in general. It speaks of one that belongs to the people it addresses, already on its way to them.",
+            "bn": "কুরতুবী নাহহাস থেকে ব্যাকরণের একটি কথা উদ্ধৃত করেন। ইকতারাবা হিসাবুহুম লিন্নাস, অর্থাৎ মানুষের আগে হিসাব বসিয়ে বাক্যটা বলা যায় না। কারণ তাহলে হিসাবুহুম শব্দের সর্বনাম এমন বিশেষ্যের আগে চলে আসে, যার দিকে সে ইঙ্গিত করে, আর সেই ক্রমকে পিছিয়ে পড়া হিসেবে ধরে নেওয়ার সুযোগ নেই। তাই বাক্যে মানুষ আগে আসে প্রয়োজনের তাগিদে, তারপর আসে তাদের নিজেদের হিসাব: হিসাবুহুম। আয়াতটি সাধারণ কোনো হিসাবের কথা বলছে না। বলছে সেই হিসাবের কথা, যা সম্বোধিত মানুষদেরই নিজের, আর যা ইতিমধ্যে তাদের দিকে রওনা দিয়েছে।"
+          },
+          {
+            "en": "At-Tabari spells out what the account will cover. The people's reckoning, he says, is for the deeds they did in their world, and for the blessings Allah gave them there: in their bodies and frames, their food, their drink, their clothing, and His other favours besides. It is His asking them what they did with all of it: whether they obeyed Him and stopped at His command and prohibition in every part, or disobeyed Him and went against it. As-Sa'di adds the other side of the ledger: their recompense for their deeds, the righteous and the corrupt alike.",
+            "bn": "হিসাবের আওতায় কী কী আসবে, তাবারী তা খুলে বলেন। তাঁর ভাষায়, দুনিয়ায় মানুষ যে আমল করেছে তার হিসাব হবে। হিসাব হবে সেই নিয়ামতগুলোরও, যা আল্লাহ সেখানে তাদের দিয়েছিলেন: শরীরে ও দেহে, খাবারে, পানীয়তে, পোশাকে, আরও নানা অনুগ্রহে। আল্লাহ তাদের জিজ্ঞেস করবেন এসব দিয়ে তারা কী করেছে। তারা কি তাঁর আনুগত্য করেছে, প্রতিটি ক্ষেত্রে তাঁর আদেশ-নিষেধের সীমায় থেমেছে, নাকি নাফরমানি করে তার উল্টো পথে গেছে? সা'দী হিসাবের অন্য দিকটাও যোগ করেন: ভালো-মন্দ সব আমলের প্রতিদান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near Beside the Time Gone",
+          "bn": "পেরোনো সময়ের পাশে নিকট"
+        },
+        "p": [
+          {
+            "en": "Near, when the Prophet's own generation has long since passed? Al-Qurtubi gives the measure: the Resurrection is also near in proportion to the time that has already gone, for what remains of the world is less than what has passed. Ma'arif al-Qur'an says the approach is reckoned against the bygone ages, since the ummah of Muhammad ﷺ is the last of them all. Ibn Kathir reads the verse as a warning from Allah of the Hour's approach, and sets it beside two others: 16:1, and the opening of al-Qamar, 54:1 and 54:2.",
+            "bn": "নবী ﷺ-এর নিজের প্রজন্ম তো কবেই চলে গেছে, তবু নিকট কীভাবে? কুরতুবী মাপকাঠিটা দেন: যে সময় পেরিয়ে গেছে তার তুলনায় কিয়ামতও কাছে, কারণ দুনিয়ার যতটুকু বাকি আছে তা পেরোনো অংশের চেয়ে কম। মাআরিফুল কুরআন বলে, এই নৈকট্য মাপা হয় অতীত যুগগুলোর তুলনায়, কারণ মুহাম্মাদ ﷺ-এর উম্মত সবার শেষে এসেছে। ইবন কাসীর আয়াতটিকে পড়েন কিয়ামত ঘনিয়ে আসার ব্যাপারে আল্লাহর সতর্কবাণী হিসেবে, আর এর পাশে রাখেন আরও দুটি জায়গা: ১৬:১, আর সূরা আল-কামারের শুরু, ৫৪:১ ও ৫৪:২।"
+          },
+          {
+            "en": "There is a nearer measure too. Al-Qurtubi writes that whatever has gone is as though it never was, that everything coming is near, that death is certainly coming, and that the death of each person is the standing of his own Hour. Ma'arif al-Qur'an widens the word hisab to include the reckoning in the grave, which each person meets straight after death, and quotes a saying that whoever has died, his own resurrection has come. It is a saying Ma'arif uses, not a hadith. Its point is the one Ma'arif states: death is certain, and no one knows when it will come.",
+            "bn": "আরও কাছের একটা মাপও আছে। কুরতুবী লেখেন, যা চলে গেছে তা যেন কখনো ছিলই না, যা আসছে তার সবই কাছে, মৃত্যু নিশ্চিতভাবে আসছে, আর প্রত্যেক মানুষের মৃত্যুই তার নিজের কিয়ামত শুরু হওয়া। মাআরিফুল কুরআন হিসাব শব্দটিকে আরও প্রশস্ত করে কবরের হিসাবকেও এর ভেতরে আনে, যার মুখোমুখি প্রত্যেকে হয় মৃত্যুর ঠিক পরেই। সেখানে একটি প্রবাদও উদ্ধৃত হয়েছে: যে মারা গেল, তার কিয়ামত শুরু হয়ে গেল। এটা মাআরিফের ব্যবহৃত একটি কথা, হাদিস নয়। এর মূল কথা মাআরিফ নিজেই বলে দেয়: মৃত্যু নিশ্চিত, আর কখন আসবে কেউ জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which People Are Meant?",
+          "bn": "মানুষ বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "The verse says li-n-nas, to the people, and the commentators do not agree on how wide the word reaches. Al-Qurtubi gives Ibn 'Abbas's view that the people here are the idolaters, and the proof he cites is what follows: they listen to it while they play, down to the words would you come to magic while you can see (21:2 and 21:3). Al-Baghawi says the verse came down about those who deny the resurrection. Al-Muyassar, explaining the heedlessness, names the disbelievers as the ones living distracted from this truth.",
+            "bn": "আয়াতে আছে লিন্নাস, মানুষের জন্য। শব্দটি কতদূর বিস্তৃত, তা নিয়ে তাফসীরকারেরা একমত নন। কুরতুবী ইবন আব্বাসের (রাঃ) মত উল্লেখ করেন: এখানে মানুষ মানে মুশরিকরা। প্রমাণ হিসেবে তিনি পরের আয়াতগুলো দেখান: তারা তা শোনে খেলায় মেতে থেকে, আর শেষে: তোমরা কি দেখেশুনে জাদুর কাছে যাবে (২১:২ ও ২১:৩)। বাগাভী বলেন, আয়াতটি নাযিল হয়েছে পুনরুত্থান অস্বীকারকারীদের ব্যাপারে। মুয়াসসার গাফলতির ব্যাখ্যায় কাফিরদের কথা বলে, যারা এই সত্য ভুলে খেলাচ্ছলে দিন কাটায়।"
+          },
+          {
+            "en": "Ad-Dahhak, as al-Qurtubi relays him, reads the reckoning as their punishment and the people as the people of Makkah: they thought the punishment they had been promised was slow in coming, out of denial, and their killing came on the day of Badr. Ibn Kathir, turning to the verses that follow, says the address there is to Quraysh and to the disbelievers who resemble them. On these readings the verse looks first at a particular audience in Makkah, who heard the warning and turned from it.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে দাহহাক হিসাব বলতে বোঝেন তাদের শাস্তি, আর মানুষ বলতে মক্কাবাসী। প্রতিশ্রুত শাস্তিকে তারা অবিশ্বাস থেকে দেরি মনে করছিল, আর বদরের দিনে তাদের হত্যার ঘটনা ঘটে। ইবন কাসীর পরের আয়াতগুলোর আলোচনায় গিয়ে বলেন, সেখানে সম্বোধন কুরাইশ আর তাদের মতো কাফিরদের প্রতি। এসব ব্যাখ্যায় আয়াতটির প্রথম লক্ষ্য মক্কার একটি নির্দিষ্ট শ্রোতাগোষ্ঠী, যারা সতর্কবাণী শুনেছিল আর মুখ ফিরিয়ে নিয়েছিল।"
+          },
+          {
+            "en": "The other side is stated just as clearly. Al-Qurtubi reports, with the words it is said, that al-nas is general, even though those pointed at in that hour were the disbelievers of Quraysh, as the verses after it show. Ma'arif al-Qur'an takes the warning to reach people whether believers or non-believers, whoever slumbers in worldly affairs. Ibn Kathir's own opening gloss also speaks broadly: people are heedless of the Hour, not working for it and not preparing. The two readings stand side by side here, and this article does not choose between them.",
+            "bn": "অন্য পক্ষের কথাও সমান স্পষ্ট। কুরতুবী 'বলা হয়' শব্দে একটি মত আনেন: আন-নাস শব্দটি ব্যাপক, যদিও সে সময় ইঙ্গিত ছিল কুরাইশের কাফিরদের দিকে, যা পরের আয়াতগুলো থেকে বোঝা যায়। মাআরিফুল কুরআনের মতে সতর্কবাণী পৌঁছায় মুমিন-অমুমিন সবার কাছে, যে-ই দুনিয়ার ব্যস্ততায় ঘুমিয়ে আছে। ইবন কাসীরের নিজের শুরুর ব্যাখ্যাও ব্যাপক: মানুষ কিয়ামত নিয়ে গাফিল, তার জন্য আমলও করে না, প্রস্তুতিও নেয় না। দুটি ব্যাখ্যাই এখানে পাশাপাশি থাকল, এই লেখা কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heedless of What, Turned From What",
+          "bn": "কিসে গাফিল, কোথা থেকে বিমুখ"
+        },
+        "p": [
+          {
+            "en": "Wa hum fi ghaflatin mu'ridun. Al-Qurtubi parses it as a subject and its predicate, and cites Sibawayh that this waw has the sense of idh, the waw the grammarians call the waw of state: the account draws near while they are in this condition, at the same moment. He then gives two faces of the meaning. The first: they are heedless, taken up by the world, away from the Hereafter. The second: they are heedless of making ready for the reckoning, and turned away from what Muhammad ﷺ brought.",
+            "bn": "ওয়াহুম ফী গাফলাতিম মু'রিদূন। কুরতুবী একে উদ্দেশ্য ও বিধেয় হিসেবে বিশ্লেষণ করেন। সীবাওয়াইহ থেকে তিনি উদ্ধৃত করেন যে এই ওয়াও ইয, অর্থাৎ 'যখন' অর্থে। ব্যাকরণবিদেরা একে বলেন অবস্থাসূচক ওয়াও। মানে, হিসাব কাছে আসছে ঠিক সেই মুহূর্তে, যখন তারা এই অবস্থায় আছে। এরপর তিনি অর্থের দুটি দিক দেখান। এক: তারা দুনিয়া নিয়ে মেতে থেকে আখিরাত থেকে গাফিল। দুই: তারা হিসাবের প্রস্তুতি থেকে গাফিল, আর মুহাম্মাদ ﷺ যা নিয়ে এসেছেন তা থেকে মুখ ফিরিয়ে আছে।"
+          },
+          {
+            "en": "At-Tabari draws the picture at length. They are, he says, in forgetfulness and heedlessness about what Allah will do with them on the Day of Resurrection, and about how near His reckoning of them has come. They have turned away from it: they have left off thinking about it, preparing for it and making ready, out of ignorance of what they will meet there of great trial and severe terrors. Ibn Kathir says the same in fewer words: they do not work for the Hour and do not prepare for it. Al-Baghawi: they turn away from making ready for it.",
+            "bn": "তাবারী ছবিটা বিস্তারিত আঁকেন। তাঁর কথায়, তারা ভুলে আছে, গাফিল হয়ে আছে: কিয়ামতের দিন আল্লাহ তাদের সঙ্গে কী করবেন, আর তাঁর হিসাব নেওয়া কতটা কাছে এসে গেছে, সে ব্যাপারে। তারা এ থেকে মুখ ফিরিয়েছে। এ নিয়ে ভাবা ছেড়ে দিয়েছে, প্রস্তুতি আর তোড়জোড়ও ছেড়ে দিয়েছে। কারণ সেখানে কী ভয়াবহ বিপদ আর কঠিন আতঙ্ক তাদের অপেক্ষায়, তা তারা জানে না। ইবন কাসীর একই কথা অল্পে বলেন: তারা কিয়ামতের জন্য আমল করে না, প্রস্তুতিও নেয় না। বাগাভীর কথায়: তারা এর প্রস্তুতি থেকে মুখ ফিরিয়ে আছে।"
+          },
+          {
+            "en": "As-Sa'di hears the verse as an expression of wonder at the state of people: no reminder does them good and they pay no heed to a warner, though their reckoning and recompense have come near. Their heedlessness, he says, is heedlessness of what they were created for, and their turning away is a turning from what they were warned with, as though they had been created for the world and born only to enjoy it. Ma'arif al-Qur'an names this disregard of the Day of Judgment as the root cause of all ills.",
+            "bn": "সা'দী আয়াতটিকে শোনেন মানুষের অবস্থা দেখে বিস্ময় প্রকাশ হিসেবে। কোনো উপদেশ তাদের কাজে আসে না, কোনো সতর্ককারীর দিকে তারা কান দেয় না, অথচ তাদের হিসাব আর প্রতিদান কাছে এসে গেছে। তাঁর মতে তাদের গাফলতি হলো যে উদ্দেশ্যে তাদের সৃষ্টি, সে ব্যাপারে গাফলতি। আর তাদের মুখ ফেরানো হলো যা দিয়ে তাদের সাবধান করা হয়েছে, তা থেকে মুখ ফেরানো। যেন দুনিয়ার জন্যই তাদের সৃষ্টি, ভোগ করার জন্যই তাদের জন্ম। মাআরিফুল কুরআন বিচার দিবসের প্রতি এই উদাসীনতাকে সব অনিষ্টের মূল বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Around the Opening",
+          "bn": "সূচনাকে ঘিরে বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Two commentators relay a short narration raised to the Prophet ﷺ on the words in heedlessness, turning away. Ibn Kathir gives it from an-Nasa'i through Abu Sa'id; at-Tabari gives it through the same chain of al-A'mash and Abu Salih, but names Abu Hurayra as the Companion. We could not confirm it on a fetched page of a canonical collection, the two relays differ on the Companion, and no grading of it reaches us. So it is mentioned here and not quoted, and nothing in this article rests on it. No sound hadith we could confirm attaches to the words of 21:1.",
+            "bn": "দুজন তাফসীরকার 'গাফলতিতে মুখ ফিরিয়ে আছে' কথাটির ওপর নবী ﷺ পর্যন্ত পৌঁছানো একটি ছোট বর্ণনা উদ্ধৃত করেন। ইবন কাসীর এটি আনেন নাসাঈ থেকে, আবু সাঈদের (রাঃ) সূত্রে। তাবারী আনেন আ'মাশ ও আবু সালিহের একই সনদে, তবে সাহাবী হিসেবে নাম নেন আবু হুরায়রার (রাঃ)। কোনো প্রামাণিক হাদিস গ্রন্থের পাতায় আমরা এটি যাচাই করতে পারিনি। দুই বর্ণনায় সাহাবীর নামও আলাদা, আর এর কোনো মান নির্ণয়ও আমাদের হাতে নেই। তাই এখানে শুধু উল্লেখ থাকল, উদ্ধৃতি নয়। এই লেখার কোনো কথা এর ওপর দাঁড়িয়ে নেই। যাচাই করা যায় এমন কোনো সহীহ হাদিস ২১:১ আয়াতের শব্দের সঙ্গে যুক্ত পাওয়া যায়নি।"
+          },
+          {
+            "en": "Other reports gather around the surah's arrival and are mentioned only. Ibn Kathir relays from Ibn 'Asakir, through Musa ibn 'Ubayda, a story of 'Amir ibn Rabi'a declining a share of a land grant on the day this surah came down. Al-Qurtubi brings, with the words it is reported and no chain, a story of a Companion who was building a wall when the verse was recited to him. Ibn 'Asakir also records Abu Nuwas praising a line of the poet Abu l-'Atahiya and tracing it to this verse. None of these is a graded hadith, and none is built on here.",
+            "bn": "সূরা নাযিলের দিনকে ঘিরে আরও কিছু বর্ণনা আছে, সেগুলো শুধু উল্লেখ করা হচ্ছে। ইবন কাসীর ইবন আসাকির থেকে, মূসা ইবন উবায়দার সূত্রে, আমির ইবন রাবীআর (রাঃ) একটি ঘটনা আনেন: এই সূরা নাযিলের দিনে তিনি এক খণ্ড জমির প্রস্তাব ফিরিয়ে দেন। কুরতুবী কোনো সনদ ছাড়া 'বর্ণিত আছে' বলে এক সাহাবীর ঘটনা আনেন, যিনি আয়াতটি শোনার সময় একটা দেয়াল গাঁথছিলেন। ইবন আসাকির আরও লেখেন, আবু নুওয়াস কবি আবুল আতাহিয়ার একটি পঙক্তির প্রশংসা করে সেটিকে এই আয়াতের সঙ্গে মিলিয়েছিলেন। এগুলোর কোনোটিই মান নির্ণয় করা হাদিস নয়, আর এখানে কোনোটির ওপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Label Not to Hand Out",
+          "bn": "তকমা লাগানোর অনুমতি নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes people who are heedless of a reckoning drawing near, and the commentators themselves disagree over who those people are: the idolaters of Makkah, the deniers of the resurrection, or mankind at large with Quraysh first in view. It describes a state of the heart, as the text describes it. It licenses nothing against any living person or community, and it gives no one the right to point at a neighbour, a rival or a group and call them the heedless of this verse.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন মানুষের বর্ণনা দেয়, যারা ঘনিয়ে আসা হিসাব নিয়ে গাফিল। আর তারা কারা, তা নিয়ে তাফসীরকারেরা নিজেরাই একমত নন: মক্কার মুশরিকরা, পুনরুত্থান অস্বীকারকারীরা, নাকি সব মানুষ, যাদের মধ্যে প্রথমে কুরাইশ। আয়াতে যেমন আছে, এটা অন্তরের একটা অবস্থার বর্ণনা। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো দলের দিকে আঙুল তুলে তাদের এ আয়াতের গাফিল বলে চিহ্নিত করার অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "The verse also cuts the other way. If al-nas is general, as one reading holds and as Ma'arif al-Qur'an takes it, then the reader is inside the word, not standing outside it. Heedlessness, on as-Sa'di's account, is forgetting what one was created for, and that can settle on a believer's day as easily as on anyone's. The verse is a mirror held up to the one reading it. Whoever uses it as a stick for others has already turned away from what it asks of him.",
+            "bn": "আয়াতটি উল্টো দিকেও কাটে। আন-নাস যদি ব্যাপক হয়, যেমন একটি মত বলে আর মাআরিফুল কুরআনও যেভাবে নেয়, তাহলে পাঠক নিজেই এই শব্দের ভেতরে আছেন, বাইরে দাঁড়িয়ে নেই। সা'দীর ব্যাখ্যায় গাফলতি মানে যে উদ্দেশ্যে সৃষ্টি তা ভুলে যাওয়া। আর এটা অন্য যে কারও মতো একজন মুমিনের দিনেও সহজেই নেমে আসতে পারে। আয়াতটি পাঠকের সামনে ধরা এক আয়না। যে একে অন্যকে পেটানোর লাঠি বানায়, আয়াত তার কাছে যা চায় তা থেকে সে আগেই মুখ ফিরিয়ে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Facing the Account Again",
+          "bn": "আবার হিসাবের দিকে ফেরা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws the practical line himself. Whoever knows that the Hour has drawn near, he writes, shortens his hopes, his soul becomes content to repent, and he does not lean upon the world. That is the turn the verse invites: from a head turned away to a face turned back. At-Tabari's list can serve as the inventory: the body, the food, the drink, the clothing, and every other favour, each with its question of whether it was spent in obedience. Taking that inventory now is the opposite of the heedlessness the verse describes.",
+            "bn": "কাজের কথাটা কুরতুবী নিজেই বলে দেন। তাঁর ভাষায়, যে জানে কিয়ামত ঘনিয়ে এসেছে, তার আশা-আকাঙ্ক্ষা ছোট হয়ে আসে, তওবার দিকে তার মন খুশি হয়ে এগোয়, আর সে দুনিয়ার ওপর ভর দেয় না। আয়াত এই বাঁকটাই চায়: ফিরিয়ে রাখা মুখ আবার সামনে ফেরানো। তাবারীর তালিকাটা এখানে হিসাবের খাতা হতে পারে: শরীর, খাবার, পানীয়, পোশাক, আর বাকি সব অনুগ্রহ। প্রতিটির সঙ্গে একটাই প্রশ্ন, এটা আনুগত্যে খরচ হয়েছে কি না। এখনই সেই হিসাব মিলিয়ে নেওয়া মানে আয়াতে বর্ণিত গাফলতির ঠিক উল্টো পথে হাঁটা।"
+          },
+          {
+            "en": "The next verse shows how the turning away happens in practice: a fresh reminder arrives, and it is heard while the listener is at play (21:2). The cure is not a different reminder but a different way of hearing. The reckoning is nearer today than it was yesterday, for the world and for each of us. The account is still open, and the deeds still being written. That is the mercy inside the warning: it comes while there is time to answer it.",
+            "bn": "পরের আয়াত দেখায় মুখ ফেরানোটা বাস্তবে কীভাবে ঘটে: নতুন উপদেশ আসে, আর শ্রোতা তা শোনে খেলায় মেতে থেকে (২১:২)। প্রতিকার অন্য কোনো উপদেশ নয়, বরং শোনার ধরনটা বদলানো। দুনিয়ার জন্যও, আমাদের প্রত্যেকের জন্যও, হিসাব গতকালের চেয়ে আজ আরও কাছে। খাতা এখনো খোলা, আমল এখনো লেখা হচ্ছে। সতর্কবাণীর ভেতরের রহমত এখানেই: তা আসে এমন সময়ে, যখন সাড়া দেওয়ার সুযোগ এখনো আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "21:3": {
     "sections": [
       {

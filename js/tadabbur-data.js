@@ -48313,6 +48313,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Measure your life by the state in which you will meet your Lord, not by the threats around you, and change what needs changing while that meeting is still ahead.",
     "lessonBn": "চারপাশের হুমকি দিয়ে নয়, যে অবস্থায় রবের সঙ্গে সাক্ষাৎ হবে তা দিয়ে নিজের জীবন মাপুন, আর সেই সাক্ষাৎ সামনে থাকতেই যা বদলানোর তা বদলে নিন।"
+  },
+  "21:1": {
+    "reflectionEn": "The surah opens with no oath and no story. It opens on a clock: the reckoning of the people has drawn near, while they are in heedlessness, turning away. Near is measured against all the time already gone, and for each person against a death whose hour no one is told. The account will ask about deeds, and about the body, the food, the drink and the clothing that were given. What makes the verse a wonder is not that the account is coming, but that it is met with a turned head. The question is not whether other people are heedless. It is where my own attention points today, and what I am getting ready for.",
+    "reflectionBn": "সূরাটি কোনো শপথ দিয়ে শুরু হয়নি, কোনো কাহিনি দিয়েও না। শুরু হয়েছে ঘড়ির কাঁটা দিয়ে: মানুষের হিসাব ঘনিয়ে এসেছে, অথচ তারা গাফলতিতে ডুবে মুখ ফিরিয়ে আছে। এই নৈকট্য মাপা হয় পেরিয়ে যাওয়া সময়ের তুলনায়। আর প্রত্যেক মানুষের বেলায় মাপা হয় এমন এক মৃত্যুর তুলনায়, যার সময় কাউকে জানানো হয়নি। হিসাবের দিনে প্রশ্ন হবে আমল নিয়ে, আর দেওয়া নিয়ামত নিয়ে: শরীর, খাবার, পানীয়, পোশাক। আয়াতটিকে বিস্ময়কর করে তোলে হিসাবের আগমন নয়, বরং তার সামনে মুখ ফিরিয়ে রাখা। আসল প্রশ্ন এটা নয় যে অন্যরা গাফিল কি না। প্রশ্ন হলো, আজ আমার মনোযোগ কোন দিকে, আর আমি কিসের জন্য তৈরি হচ্ছি।",
+    "pointsEn": [
+      "If my account were opened tonight, which blessing would I least want to be asked about?",
+      "What fills the place in my day that getting ready for the meeting with Allah ought to hold?",
+      "When a reminder reaches me, do I turn towards it, or do I find a reason to turn my head?",
+      "Do I read \"the people\" in this verse as someone else, or do I let the word include me?",
+      "What one thing will I do this week only because the reckoning is nearer than it was yesterday?"
+    ],
+    "pointsBn": [
+      "আজ রাতেই যদি আমার হিসাব খোলা হয়, কোন নিয়ামত নিয়ে প্রশ্নের মুখোমুখি হতে আমার সবচেয়ে বেশি ভয়?",
+      "আল্লাহর সঙ্গে সাক্ষাতের প্রস্তুতির যে জায়গা আমার দিনে থাকার কথা, সেখানে এখন কী বসে আছে?",
+      "কোনো উপদেশ কানে এলে আমি কি তার দিকে ফিরি, নাকি মুখ ফেরানোর কোনো অজুহাত খুঁজে নিই?",
+      "এ আয়াতের 'মানুষ' শব্দটি কি আমি অন্যদের জন্য রেখে দিই, নাকি নিজেকেও তার ভেতরে রাখি?",
+      "হিসাব গতকালের চেয়ে আজ আরও কাছে, শুধু এই কারণে এ সপ্তাহে আমি কোন একটি কাজ করব?"
+    ],
+    "lessonEn": "The reckoning comes nearer every day, and heedlessness is a turned head; turn towards what you were made for and prepare while the account is still open.",
+    "lessonBn": "হিসাব প্রতিদিন আরও কাছে আসছে, আর গাফলতি মানে মুখ ফিরিয়ে রাখা; যে উদ্দেশ্যে আপনাকে সৃষ্টি করা হয়েছে সেদিকে ফিরুন, হিসাবের খাতা খোলা থাকতেই প্রস্তুত হোন।"
   }
 };
 
