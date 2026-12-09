@@ -1175,6 +1175,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Out of Pharaoh's City",
+          "bn": "ফেরাউনের শহর ছেড়ে"
+        },
+        "p": [
+          {
+            "en": "Fa-kharaja minha kha'ifan yataraqqab: so he went out of it, afraid, on the watch. The verse is ten words long in Arabic, and its first word answers the verse before it. In 28:20 a man had come with one command, fa-khruj, so leave; here the same verb returns as the deed, fa-kharaja, so he left. The story puts nothing between the advice and the going: no reply, no delay, no second opinion sought. The runner and his warning have their own page; this verse begins where his words ended.",
+            "bn": "ফাখারাজা মিনহা খায়িফান ইয়াতারাক্কাব: তখন তিনি সেখান থেকে বেরিয়ে পড়লেন, ভীত অবস্থায়, সজাগ চোখে। আরবিতে আয়াতটি মাত্র ১০টি শব্দের, আর এর প্রথম শব্দটিই আগের আয়াতের জবাব। ২৮:২০ আয়াতে এক লোক এসে একটাই নির্দেশ দিয়েছিল: ফাখরুজ, অতএব বেরিয়ে যাও। এখানে সেই ক্রিয়াই ফিরে আসে কাজ হয়ে: ফাখারাজা, অতএব তিনি বেরিয়ে গেলেন। উপদেশ আর রওনা হওয়ার মাঝে কাহিনি কিছুই রাখেনি। কোনো জবাব নেই, দেরি নেই, অন্য কারও মত নেওয়াও নেই। ছুটে আসা লোকটি আর তার সতর্কবাণী নিয়ে আলাদা আলোচনা আছে। এই আয়াত শুরু হয় ঠিক সেখান থেকে, যেখানে তার কথা শেষ হয়েছিল।"
+          },
+          {
+            "en": "Minha, out of it, points back to the city of 28:18 and 28:20. At-Tabari names it: Musa went out min madinati Fir'awn, from Pharaoh's city, and the Muyassar uses the same words. Ibn Kathir draws the frame wider and says he went out min Misr, from Egypt. The difference is one of scale more than substance, a city left for the road or a land left for another. The verses ahead show where the road led: toward Madyan in 28:22, and to its water in 28:23.",
+            "bn": "মিনহা, অর্থাৎ সেখান থেকে। শব্দটি ফিরে ইঙ্গিত করে ২৮:১৮ ও ২৮:২০ আয়াতের সেই শহরের দিকে। তাবারী শহরটির নাম বলে দেন: মূসা বেরিয়ে গেলেন মিন মাদীনাতি ফিরআউন, ফেরাউনের শহর থেকে। মুয়াসসারও একই শব্দ ব্যবহার করে। ইবন কাসীর ছবিটা আরও বড় করে আঁকেন: তিনি বেরিয়ে গেলেন মিন মিসর, মিসর থেকে। পার্থক্যটা মূলত পরিসরের, মর্মের নয়। হয় একটি শহর ছেড়ে পথে নামা, নয়তো একটি দেশ ছেড়ে অন্য দেশের দিকে যাত্রা। পথ কোথায় গিয়ে পৌঁছাল, সামনের আয়াতগুলো তা দেখায়: ২৮:২২ আয়াতে মাদইয়ানের দিকে, আর ২৮:২৩ আয়াতে সেখানকার পানির ধারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words, a Second Time",
+          "bn": "একই দুই শব্দ, দ্বিতীয়বার"
+        },
+        "p": [
+          {
+            "en": "Kha'ifan yataraqqab, afraid and on the watch, is not new in this passage. The same two words described Musa (AS) in 28:18, on the morning after the death of 28:15, while he was still inside the city: fa-asbaha fi l-madinati kha'ifan yataraqqab. That verse has its own page, with what the commentators say there about the fear and the watching, and it is not repeated here. What this verse adds is placement. The pair that described a man staying in the city now describes a man leaving it.",
+            "bn": "খায়িফান ইয়াতারাক্কাব, ভীত ও সজাগ: এই জোড়া শব্দ এ অংশে নতুন নয়। ২৮:১৮ আয়াতেও মূসা (আঃ)-এর বর্ণনায় হুবহু এ দুটি শব্দ এসেছিল। সেটা ২৮:১৫ আয়াতের মৃত্যুর পরদিন সকালের কথা, তিনি তখনো শহরের ভেতরে: ফাআসবাহা ফিল মাদীনাতি খায়িফান ইয়াতারাক্কাব। সে আয়াতের আলাদা আলোচনা আছে, ভয় আর সজাগ থাকা নিয়ে তাফসীরকারদের কথাও সেখানে আছে, তাই এখানে আর বলা হচ্ছে না। এই আয়াত যোগ করে জায়গার বদল। যে দুটি শব্দ আগে বর্ণনা করেছিল শহরে থেকে যাওয়া এক মানুষকে, এখন সেগুলোই বর্ণনা করছে শহর ছেড়ে চলে যাওয়া মানুষটিকে।"
+          },
+          {
+            "en": "Between the two verses the danger changed shape. In 28:18 nothing was out yet, and the watching was for whatever might come. In 28:19 it came out in a single sentence, spoken aloud: do you intend to kill me as you killed a soul yesterday? In 28:20 a man arrived to say the chiefs were conferring to kill him. So the same words now carry a fear with a plan behind it. The Qur'an repeats the phrase without comment, and the repetition is the comment: leaving the city did not leave the fear behind.",
+            "bn": "দুই আয়াতের মাঝখানে বিপদের চেহারা বদলে গেছে। ২৮:১৮ আয়াতে তখনো কিছুই ফাঁস হয়নি, সজাগ থাকাটা ছিল অজানা কোনো কিছুর অপেক্ষা। ২৮:১৯ আয়াতে মুখ ফুটে বলা এক বাক্যেই সব বেরিয়ে এল: তুমি কি আমাকে হত্যা করতে চাও, যেভাবে গতকাল একজনকে হত্যা করেছ? ২৮:২০ আয়াতে এক লোক এসে জানাল, সভাসদেরা তাঁকে হত্যার পরামর্শ করছে। ফলে সেই একই শব্দ এখন এমন এক ভয় বহন করছে, যার পেছনে আছে একটা পরিকল্পনা। কুরআন কোনো মন্তব্য ছাড়াই শব্দ দুটি আবার বলে। পুনরাবৃত্তিটাই এখানে মন্তব্য: শহর ছেড়ে এলেও ভয় পেছনে পড়ে থাকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid of a Known Danger",
+          "bn": "জানা বিপদের ভয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the fear its object at once. Musa went out of Pharaoh's city, he says, kha'ifan min qatlihi n-nafsa an yuqtala bihi: afraid, because of the soul he had killed, that he would be killed for it. He then cites Qatada through two separate chains. In the first, through Sa'id, Qatada says: afraid on account of his killing the soul, watching for the pursuit. In the second, through Ma'mar, he says: afraid on account of killing the soul, watching lest the pursuit seize him. The wordings differ by a phrase and agree on the point.",
+            "bn": "তাবারী শুরুতেই ভয়ের কারণটা বলে দেন। তাঁর ভাষায়, মূসা ফেরাউনের শহর থেকে বেরিয়ে গেলেন খায়িফান মিন কাতলিহিন নাফসা আন ইউকতালা বিহী: যে প্রাণটি তাঁর হাতে গেছে, তার বদলায় নিজেই নিহত হওয়ার ভয়ে। এরপর তিনি দুটি আলাদা সনদে কাতাদার কথা আনেন। প্রথমটিতে, সাঈদের সূত্রে, কাতাদা বলেন: একটি প্রাণ হাতে যাওয়ার কারণে ভীত, ধাওয়াকারীদের অপেক্ষায় সজাগ। দ্বিতীয়টিতে, মা'মারের সূত্রে, তিনি বলেন: প্রাণ যাওয়ার কারণে ভীত, সজাগ, কখন ধাওয়াকারীরা এসে তাঁকে ধরে ফেলে। দুই ভাষ্যে পার্থক্য এক-আধটা শব্দের, বক্তব্য একই।"
+          },
+          {
+            "en": "As-Sa'di completes the phrase with what was feared: he went out watchful an yuqa'a bihi l-qatl, lest killing be dealt to him. None of them softens what was at stake. This was not the general unease of a man who has lost his place in the world. It was the fear of a man who knew that a council had met about his life and, as 28:20 reports, was conferring to kill him. The commentators read the word plainly, and the plain reading is the heavy one.",
+            "bn": "সা'দী বাক্যটি শেষ করেন ভয়ের বিষয় দিয়ে: তিনি সজাগ অবস্থায় বেরোলেন, আন ইউকাআ বিহিল কাতল, পাছে তাঁকে হত্যা করা হয়। কেউই ঝুঁকিটাকে হালকা করে দেখান না। জীবনের চেনা জায়গা হারানো মানুষের সাধারণ অস্বস্তি এটা নয়। এ ভয় এমন মানুষের, যিনি জানেন তাঁর জীবন নিয়ে একটি সভা বসেছে, আর ২৮:২০ আয়াত যেমন জানায়, সেখানে পরামর্শ চলছে তাঁকে হত্যার। তাফসীরকারেরা শব্দটি সরাসরি অর্থে পড়েন, আর সেই সরাসরি অর্থটাই সবচেয়ে ভারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting, or Looking Back",
+          "bn": "অপেক্ষা, নাকি পেছন ফিরে দেখা"
+        },
+        "p": [
+          {
+            "en": "Yataraqqab is the word the commentators spend most of their few lines on. At-Tabari reads it as waiting: yantaziru t-talaba an yudrikahu fa-ya'khudhahu, he was waiting for the pursuit to catch up with him and take him. At-talab is the search, the men who would come looking. Ibn Zayd, in at-Tabari, says: he watched out of fear of the pursuit. The Muyassar repeats at-Tabari's sentence almost word for word, and al-Qurtubi and al-Baghawi both reduce it to two words, yantaziru t-talab, awaiting the pursuit.",
+            "bn": "ইয়াতারাক্কাব শব্দটি নিয়েই তাফসীরকারেরা তাঁদের অল্প কয়েক লাইনের বেশিটা খরচ করেন। তাবারী একে পড়েন অপেক্ষা হিসেবে: ইয়ানতাযিরুত তালাবা আন ইউদরিকাহু ফাইয়া'খুযাহু, তিনি অপেক্ষায় ছিলেন, কখন ধাওয়াকারীরা তাঁর নাগাল পেয়ে তাঁকে ধরে ফেলে। আত-তালাব মানে খোঁজ, অর্থাৎ যারা তাঁকে খুঁজতে আসবে। তাবারীর বর্ণনায় ইবন যায়দ বলেন: ধাওয়ার ভয়ে তিনি সজাগ ছিলেন। মুয়াসসার তাবারীর বাক্যটি প্রায় হুবহু তুলে দেয়। কুরতুবী আর বাগাভী দুজনেই একে নামিয়ে আনেন দুই শব্দে: ইয়ানতাযিরুত তালাব, ধাওয়ার অপেক্ষায়।"
+          },
+          {
+            "en": "Ibn Kathir gives a different kind of gloss: yataraqqab, ay yaltafit, that is, he kept turning to look. The abridged English Ibn Kathir has turning around and watching. The others describe what was in his mind, an expectation; Ibn Kathir describes what his body did, a head turning back over the shoulder. Neither excludes the other, and a man on a road with pursuers somewhere behind him would do both. Together the glosses show two sides of one state: the fear that waits, and the fear that keeps checking.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা অন্য ধরনের: ইয়াতারাক্কাব, আই ইয়ালতাফিত, অর্থাৎ তিনি বারবার ঘাড় ফিরিয়ে দেখছিলেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও আছে পেছন ফিরে তাকানো আর নজর রাখার কথা। অন্যরা বলেন মনের ভেতরের কথা, একটা প্রতীক্ষা। ইবন কাসীর বলেন শরীরের কথা, কাঁধের ওপর দিয়ে বারবার পেছনে তাকানো। একটি অন্যটিকে বাদ দেয় না। পেছনে কোথাও ধাওয়াকারী আছে জেনে যে মানুষ পথ চলছে, সে দুটোই করবে। দুই ব্যাখ্যা মিলে একই অবস্থার দুটি দিক দেখায়: যে ভয় অপেক্ষা করে, আর যে ভয় বারবার যাচাই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Knowing Which Way",
+          "bn": "কোন পথে, জানা নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds one report that reaches the road itself. Ibn Ishaq says: dhukira li, it was mentioned to me, that he went out 'ala wajhihi, afraid and watching, ma yadri ayya wajhin yasluk, not knowing which way to take, and saying: my Lord, save me from the wrongdoing people. 'Ala wajhihi, literally on his face, is a phrase Ibn Ishaq explains himself in the next breath: he did not know which way to go. He does not name who mentioned it to him, so it stays a report, given here as he gives it.",
+            "bn": "তাবারী একটি বর্ণনা যোগ করেন, যা পৌঁছে যায় খোদ পথের কথায়। ইবন ইসহাক বলেন: যুকিরা লী, আমাকে বলা হয়েছে যে তিনি বেরিয়েছিলেন আলা ওয়াজহিহী, ভীত ও সজাগ অবস্থায়। মা ইয়াদরী আইয়া ওয়াজহিন ইয়াসলুক: কোন দিকে যাবেন, জানতেন না। আর মুখে বলছিলেন: হে আমার রব, আমাকে জালিম সম্প্রদায়ের হাত থেকে বাঁচাও। আলা ওয়াজহিহী কথাটির আক্ষরিক অর্থ মুখের ওপর, আর ইবন ইসহাক পরের কথাতেই এর ব্যাখ্যা দিয়ে দেন: কোন পথ ধরবেন, তা তাঁর জানা ছিল না। কে তাঁকে এ কথা বলেছিল, ইবন ইসহাক তার নাম বলেন না। তাই এটি বর্ণনাই থাকে, আর এখানে তা আনা হলো ঠিক যেভাবে তিনি এনেছেন।"
+          },
+          {
+            "en": "The verse itself names no direction, and none of the commentators fetched for it supplies any at this point. The next verse does: when he directed himself toward Madyan, he said, Perhaps my Lord will guide me to the sound way. Read in order, the two verses move from a prayer about people to a hope about a road. First he asks to be saved from what is behind him. Then, once he has a direction, he asks to be led well along what lies ahead. Rescue comes first, guidance second.",
+            "bn": "আয়াত নিজে কোনো দিকের নাম বলে না, আর এ আয়াতের জন্য দেখা তাফসীরগুলোও এখানে কোনো দিক জানায় না। দিকের কথা আসে পরের আয়াতে: যখন তিনি মাদইয়ানের দিকে মুখ ফেরালেন, বললেন, আশা করি আমার রব আমাকে সঠিক পথ দেখাবেন। ক্রম ধরে পড়লে দেখা যায়, দুই আয়াত এগোয় মানুষ নিয়ে এক দোয়া থেকে পথ নিয়ে এক আশার দিকে। প্রথমে তিনি চান পেছনে যা আছে, তা থেকে রক্ষা। তারপর দিক খুঁজে পেলে চান সামনের পথে ঠিকঠাক চলার দিশা। আগে উদ্ধার, পরে পথনির্দেশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prayed With the City Behind",
+          "bn": "শহর পেছনে রেখে দোয়া"
+        },
+        "p": [
+          {
+            "en": "Qala rabbi najjini mina l-qawmi z-zalimin: he said, my Lord, save me from the wrongdoing people. At-Tabari places the words in time. Musa said them, he writes, wa-huwa shakhisun 'an madinati Fir'awna kha'ifan, while he was setting out from Pharaoh's city, afraid. Ibn Ishaq's report has the same timing, the prayer on his lips as he went. The Muyassar and as-Sa'di both describe it with one verb, da'a, he called on Allah, and the Muyassar adds the request: an yunqidhahu, that He rescue him. Nothing in the prayer is said from a place of safety.",
+            "bn": "কালা রাব্বি নাজ্জিনী মিনাল কাওমিয যালিমীন: তিনি বললেন, হে আমার রব, আমাকে জালিম সম্প্রদায়ের হাত থেকে বাঁচাও। কথাগুলো কখন বলা, তাবারী তা জানিয়ে দেন। মূসা এ কথা বলেছিলেন ওয়া হুয়া শাখিসুন আন মাদীনাতি ফিরআউনা খায়িফা, অর্থাৎ ভয় বুকে নিয়ে ফেরাউনের শহর ছেড়ে যখন রওনা হচ্ছেন। ইবন ইসহাকের বর্ণনাতেও সময়টা একই: পথ চলতে চলতে মুখে এই দোয়া। মুয়াসসার আর সা'দী দুজনেই একে বর্ণনা করেন একটি ক্রিয়া দিয়ে, দাআ, তিনি আল্লাহকে ডাকলেন। মুয়াসসার চাওয়াটাও বলে দেয়: আন ইউনকিযাহু, যেন তিনি তাঁকে উদ্ধার করেন। দোয়াটার কোনো অংশই নিরাপদ জায়গায় বসে বলা নয়।"
+          },
+          {
+            "en": "Read with its neighbours, the prayer is one of a series, each opening with the same address. In 28:16 he says, My Lord, indeed I have wronged myself, so forgive me. In 28:17, My Lord, for the favour You bestowed upon me. Here, My Lord, save me. In 28:24, My Lord, indeed I am in need. At each turn of the story, the plea for forgiveness, the vow, the flight and the need, his first word is rabbi. The passage shows a man whose first move in each new trouble is to speak to his Lord.",
+            "bn": "পাশের আয়াতগুলোর সঙ্গে মিলিয়ে পড়লে দেখা যায়, এ দোয়া একটা ধারার অংশ, আর প্রতিটির শুরু একই সম্বোধনে। ২৮:১৬ আয়াতে তিনি বলেন: হে আমার রব, আমি নিজের ওপর জুলুম করেছি, আমাকে ক্ষমা করো। ২৮:১৭ আয়াতে: হে আমার রব, তুমি যেহেতু আমার ওপর অনুগ্রহ করেছ। এখানে: হে আমার রব, আমাকে বাঁচাও। ২৮:২৪ আয়াতে: হে আমার রব, আমি মুখাপেক্ষী। কাহিনির প্রতিটি মোড়ে, ক্ষমা চাওয়া, অঙ্গীকার, পালিয়ে যাওয়া আর অভাব, তাঁর প্রথম শব্দ রাব্বি। নতুন প্রতিটি সংকটে এ মানুষটির প্রথম কাজ রবের সঙ্গে কথা বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrong Against Whom",
+          "bn": "জুলুম কার বিরুদ্ধে"
+        },
+        "p": [
+          {
+            "en": "Al-qawm az-zalimun, the wrongdoing people: the commentators name them in different ways. Ibn Kathir is the most concrete: min Fir'awna wa mala'ihi, from Pharaoh and his chiefs, the same mala' whom 28:20 showed conferring to kill him. At-Tabari reads the prayer as: save me from these disbelieving people, alladhina zalamu anfusahum bi-kufrihim bik, who have wronged themselves by their disbelief in You. Al-Baghawi glosses az-zalimin with a single word, al-kafirin, the disbelievers.",
+            "bn": "আল-কাওমুয যালিমূন, জালিম সম্প্রদায়: তাফসীরকারেরা এদের পরিচয় দেন ভিন্ন ভিন্নভাবে। ইবন কাসীর সবচেয়ে নির্দিষ্ট: মিন ফিরআউনা ওয়া মালাইহী, ফেরাউন ও তার সভাসদদের থেকে। এরাই সেই মালা, ২৮:২০ আয়াতে যাদের দেখা গেছে তাঁকে হত্যার পরামর্শ করতে। তাবারী দোয়াটিকে পড়েন এভাবে: আমাকে এই কাফির সম্প্রদায় থেকে বাঁচাও, আল্লাযীনা যালামূ আনফুসাহুম বিকুফরিহিম বিক, যারা তোমাকে অস্বীকার করে নিজেদের ওপরই জুলুম করেছে। বাগাভী যালিমীন শব্দের অর্থ দেন একটি শব্দে: আল-কাফিরীন, কাফিররা।"
+          },
+          {
+            "en": "As-Sa'di reads the word from the other side: the wrong in view is the wrong being done to Musa. He had repented of his sin, as-Sa'di writes, and had acted in anger, with no intention of killing; so their threat against him, tawa''uduhum lahu, was zulmun minhum wa-jur'a, wrongdoing on their part and audacity. At-Tabari's wrongdoers wrong themselves, by their disbelief; as-Sa'di's wrong the man they mean to kill. The two readings sit side by side, and none of the commentaries fetched here weighs one against the other.",
+            "bn": "সা'দী শব্দটি পড়েন উল্টো দিক থেকে: এখানে যে জুলুমের কথা, তা মূসার ওপর করা জুলুম। সা'দীর ভাষায়, তিনি তাঁর গুনাহ থেকে তওবা করেছিলেন, আর কাজটি করেছিলেন রাগের মাথায়, হত্যার কোনো ইচ্ছা ছাড়াই। কাজেই তাঁকে দেওয়া তাদের হুমকি, তাওয়াউদুহুম লাহু, ছিল যুলমুন মিনহুম ওয়া জুরআ: তাদের দিক থেকে জুলুম আর ঔদ্ধত্য। তাবারীর জালিমেরা জুলুম করে নিজেদের ওপর, কুফরির মাধ্যমে। সা'দীর জালিমেরা জুলুম করে সেই মানুষটির ওপর, যাকে তারা হত্যা করতে চায়। দুই ব্যাখ্যা পাশাপাশি থাকে। এখানে দেখা কোনো তাফসীরই একটিকে অন্যটির ওপর প্রাধান্য দেয় না।"
+          },
+          {
+            "en": "The words 'repented of his sin' are as-Sa'di's own, and they look back to 28:15, which the surah has already settled: in 28:16 Musa (AS) asked forgiveness, and the verse says, fa-ghafara lahu, so He forgave him. What as-Sa'di draws from it for this verse is a judgement on the pursuers. A man who had turned to his Lord, and who by as-Sa'di's account had not meant the death, was being hunted to be killed for it. The prayer names that hunt for what it was.",
+            "bn": "তওবার কথাটি সা'দীর নিজের ভাষা। তা ফিরে তাকায় ২৮:১৫ আয়াতের দিকে, যার মীমাংসা সূরা আগেই করে দিয়েছে: ২৮:১৬ আয়াতে মূসা (আঃ) ক্ষমা চেয়েছেন, আর আয়াত বলছে, ফাগাফারা লাহু, অতঃপর তিনি তাঁকে ক্ষমা করলেন। সা'দী এ থেকে এই আয়াতের জন্য যা টানেন, তা ধাওয়াকারীদের সম্পর্কে একটি রায়। যে মানুষ তাঁর রবের দিকে ফিরে এসেছেন, আর সা'দীর বিবরণ অনুযায়ী যিনি মৃত্যু ঘটাতে চাননি, তাঁকেই খোঁজা হচ্ছিল হত্যার জন্য। দোয়াটি সেই ধাওয়াকে তার আসল নামেই ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scenes the Reports Add",
+          "bn": "বর্ণনায় যোগ হওয়া দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Two commentators add scenes from the road, and each marks them as reports. Ibn Kathir writes fa-dhakaru, they mentioned, that Allah sent him an angel on a horse who showed him the way, and he closes the sentence with fa-llahu a'lam, and Allah knows best. Al-Baghawi opens his with wa fi l-qissa, and in the story: when Pharaoh was told of the flight, he sent men after him and said, take the by-roads, for he does not know the way. Neither names a source or gives a chain.",
+            "bn": "দুজন তাফসীরকার পথের কিছু দৃশ্য যোগ করেন, আর দুজনেই সেগুলোকে বর্ণনা বলে চিহ্নিত করে দেন। ইবন কাসীর লেখেন ফাযাকারূ, তাঁরা উল্লেখ করেছেন যে আল্লাহ তাঁর কাছে ঘোড়সওয়ার এক ফেরেশতা পাঠিয়েছিলেন, যিনি তাঁকে পথ দেখিয়ে দেন। বাক্যটি তিনি শেষ করেন ফাল্লাহু আ'লাম বলে, আল্লাহই ভালো জানেন। বাগাভী তাঁর বর্ণনা শুরু করেন ওয়া ফিল কিসসা বলে, অর্থাৎ কাহিনিতে আছে: পালানোর খবর পেয়ে ফেরাউন তাঁর পেছনে লোক পাঠায় আর বলে, পথের শাখাপথগুলো ধরে যাও, কারণ সে পথ চেনে না। কেউই কোনো সূত্রের নাম বা সনদ দেন না।"
+          },
+          {
+            "en": "They are given here as they are given there, with their caveats, and nothing in this article is built on them. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it. The verse itself keeps to what happened inside the man: he went out, afraid and watchful, and he prayed. The riders on the by-roads and the guide on the horse belong to the reports; the fear and the prayer belong to the Qur'an, and those are what it chose to tell.",
+            "bn": "এখানে বর্ণনাগুলো আনা হলো ঠিক যেভাবে সেখানে আছে, তাদের সতর্কবাণীসহ, আর এ আলোচনার কোনো কথাই এগুলোর ওপর দাঁড় করানো হয়নি। এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। আয়াত নিজে থাকে মানুষটির ভেতরের ঘটনায়: তিনি বেরোলেন, ভীত ও সজাগ, আর দোয়া করলেন। শাখাপথে ধাওয়াকারী আর ঘোড়ার পিঠে পথপ্রদর্শক, এসব বর্ণনার অংশ। ভয় আর দোয়া কুরআনের অংশ, আর কুরআন বলার জন্য এ দুটিকেই বেছে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer, Not a Label",
+          "bn": "দোয়া, কারও গায়ের তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "One thing should be said plainly. The wrongdoing people of this verse are named by the commentators: Pharaoh and his chiefs, in one history, plotting against one man. The verse describes what the account describes, and it licenses nothing against any living person or community. It gives no ground for casting Egypt, any government or any people today as Pharaoh's council. The prayer asks to be rescued from wrong; it hands no one a label to pin on others, and its first claim is on the one who prays it.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এ আয়াতের জালিম সম্প্রদায় কারা, তাফসীরকারেরা তা বলে দিয়েছেন: ফেরাউন ও তার সভাসদেরা, একটি নির্দিষ্ট ইতিহাসে, একজন মানুষের বিরুদ্ধে ষড়যন্ত্রে লিপ্ত। বর্ণনা যা বলে, আয়াতও কেবল তা-ই বলে। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের মিসর, কোনো সরকার বা কোনো জাতিকে ফেরাউনের সভা বানিয়ে দেওয়ার ভিত্তিও এখানে নেই। দোয়াটি অন্যায় থেকে উদ্ধার চায়। কারও গায়ে লাগানোর তকমা এটি কাউকে দেয় না, আর এর প্রথম দাবি যে দোয়া করছে, তার নিজের ওপর।"
+          },
+          {
+            "en": "What the verse holds out is a shape a frightened believer can follow. He took the way out that was open to him, at once, on a sincere warning. He did not pretend to be unafraid; the Qur'an records his fear twice, in the same two words. And he spoke to his Lord while still on the road, with no sign yet of how it would end. How the prayer was met the story tells a few verses on, in 28:25, which returns to these same people. Until then the reader is left where Musa (AS) was: walking, watching and asking.",
+            "bn": "আয়াতটি সামনে রাখে এমন একটি ধরন, যা ভয় পাওয়া যেকোনো মুমিন অনুসরণ করতে পারেন। বেরোনোর যে পথ খোলা ছিল, আন্তরিক এক সতর্কবাণী শুনে তিনি সঙ্গে সঙ্গে সে পথ ধরলেন। ভয় নেই, এমন ভানও করেননি। কুরআন তাঁর ভয়ের কথা লিখে রেখেছে দুবার, একই দুই শব্দে। আর পথে থাকতেই, শেষটা কী হবে তার কোনো আভাস না পেয়েই, তিনি রবের সঙ্গে কথা বলেছেন। দোয়ার জবাব কীভাবে এল, কাহিনি তা বলে কয়েক আয়াত পরে, ২৮:২৫ আয়াতে, যেখানে এই একই সম্প্রদায়ের কথা আবার আসে। ততক্ষণ পাঠক থাকেন সেখানেই, যেখানে ছিলেন মূসা (আঃ): পথ চলছেন, সজাগ আছেন, আর চেয়ে যাচ্ছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "28:24": {
     "sections": [
       {

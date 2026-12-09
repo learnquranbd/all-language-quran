@@ -50691,6 +50691,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fear that drives you to crush others cannot shield you from Allah's decree. Trust His plan when you are weak, and never oppress anyone to guard what you dread losing.",
     "lessonBn": "যে ভয় আপনাকে অন্যকে পিষে ফেলতে ঠেলে দেয়, তা আল্লাহর ফয়সালা থেকে আপনাকে বাঁচাতে পারে না। দুর্বল অবস্থায় তাঁর পরিকল্পনায় ভরসা রাখুন, আর যা হারানোর ভয় পান তা আগলাতে কখনো কারও উপর জুলুম করবেন না।"
+  },
+  "28:21": {
+    "reflectionEn": "A warning had just reached him, and he did not argue with it. Musa (AS) left the city where he had been raised, afraid and on the watch, listening for anyone coming after him. The verse names no destination yet. It gives him a fear, stated plainly, and one sentence: my Lord, save me from the wrongdoing people. Nothing here scolds the fear or hides it. It is named, and then handed to the One who can answer it, while he is still walking and no rescue is in sight. When fear takes hold of me, do I freeze where I stand, or take the step in front of me and ask as I go?",
+    "reflectionBn": "সতর্কবাণী সবে এসে পৌঁছেছে, আর মূসা (আঃ) তা নিয়ে তর্কে যাননি। যে শহরে তিনি বড় হয়েছেন, ভয় বুকে চেপে সেখান থেকে বেরিয়ে পড়লেন। চোখ সজাগ, কান পেছনের দিকে, কেউ ধাওয়া করে আসছে কি না। আয়াত এখনো কোনো গন্তব্যের নাম বলে না। বলে শুধু একটা ভয়ের কথা, কোনো আড়াল ছাড়াই, আর একটি বাক্য: হে আমার রব, আমাকে জালিম সম্প্রদায়ের হাত থেকে বাঁচাও। ভয়টাকে আয়াত ধমকও দেয় না, লুকিয়েও রাখে না। ভয়ের নাম নেওয়া হয়, তারপর তা তুলে দেওয়া হয় তাঁর হাতে, যিনি এর জবাব দিতে পারেন। আর সেটা ঘটে পথে হাঁটতে হাঁটতেই, উদ্ধারের কোনো চিহ্ন যখন চোখে পড়ছে না। ভয় যখন আমাকে চেপে ধরে, আমি কি যেখানে আছি সেখানেই জমে যাই, নাকি সামনের পা-টা ফেলি আর চলতে চলতেই চাই?",
+    "pointsEn": [
+      "The last time someone warned me sincerely, did I act on it, or argue until the moment had passed?",
+      "What fear am I carrying right now that I have not yet named honestly before Allah?",
+      "Do I wait to feel safe before I pray, or can I ask while I am still afraid and on the road?",
+      "Which people, or which habits, do I need to be rescued from, and am I actually walking away from them or only wishing I were?",
+      "When I ask Allah to save me from wrongdoers, do I also check that I am not becoming one?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কেউ আন্তরিকভাবে আমাকে সতর্ক করেছিল, আমি কি সে অনুযায়ী কাজ করেছি, নাকি তর্ক করতে করতে সময়টাই পার করে দিয়েছি?",
+      "এই মুহূর্তে কোন ভয় আমি বয়ে বেড়াচ্ছি, যার কথা আল্লাহর সামনে এখনো খোলাখুলি বলিনি?",
+      "দোয়া করার আগে কি আমি নিরাপদ বোধ করার অপেক্ষায় থাকি, নাকি ভয় নিয়েই, পথে থাকতেই চাইতে পারি?",
+      "কোন মানুষ বা কোন অভ্যাস থেকে আমার রক্ষা পাওয়া দরকার? আমি কি সত্যিই তাদের থেকে সরে যাচ্ছি, নাকি শুধু মনে মনে চাইছি?",
+      "জালিমদের থেকে রক্ষা চাওয়ার সময় আমি কি নিজেকেও যাচাই করি, আমি নিজেই তাদের একজন হয়ে উঠছি কি না?"
+    ],
+    "lessonEn": "Take the step away from harm that is open to you, name your fear honestly, and carry it to Allah in prayer while you are still on the road.",
+    "lessonBn": "ক্ষতি থেকে সরে যাওয়ার যে পথ খোলা আছে, সে পথে পা বাড়ান। নিজের ভয় সৎভাবে স্বীকার করুন, আর পথে থাকতেই দোয়ায় তা আল্লাহর কাছে তুলে দিন।"
   }
 };
 
