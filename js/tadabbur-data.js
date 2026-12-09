@@ -47413,6 +47413,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what you know of the Qur'an bring you lower before Allah, not higher above others; read and listen until its words humble you, then come back for more.",
     "lessonBn": "কুরআনের যতটুকু জানেন, তা যেন আপনাকে অন্যের উপরে না তুলে আল্লাহর সামনে আরও নত করে। এর কথা আপনাকে বিনীত না করা পর্যন্ত পড়ুন ও শুনুন, তারপর আবার ফিরে আসুন।"
+  },
+  "18:76": {
+    "reflectionEn": "Twice Musa has objected, and twice al-Khidr has reminded him of the warning he gave at the start. Now Musa does not plead for one more chance on open terms. He draws the line himself: if I ask you about anything after this, do not keep me with you; you have reached the full limit of excuse in my regard. There is no anger in it and no blaming of the teacher. He names his own limit honestly and hands his companion a clean right to part. The Prophet ﷺ, recalling this moment, began by asking mercy for himself before Musa. When I have let someone down more than once, do I set honest terms, or ask for endless room?",
+    "reflectionBn": "দুবার মূসা (আঃ) আপত্তি তুলেছেন, আর দুবারই খিযির তাঁকে শুরুর সতর্কবাণী মনে করিয়ে দিয়েছেন। এবার তিনি খোলা শর্তে আরেকটা সুযোগ চেয়ে অনুনয় করেন না। সীমাটা নিজেই টেনে দেন: এরপর যদি কোনো বিষয়ে আপনাকে জিজ্ঞেস করি, আমাকে আর সঙ্গে রাখবেন না; আমার দিক থেকে আপনার ওজর পুরোপুরি পূর্ণ হয়েছে। এতে রাগ নেই, শিক্ষকের ঘাড়ে দোষ চাপানোও নেই। নিজের সীমা তিনি সৎভাবে স্বীকার করেন, আর সঙ্গীকে দিয়ে দেন বিনা দোষে আলাদা হওয়ার পরিষ্কার অধিকার। এই মুহূর্তের কথা বলতে গিয়ে নবী ﷺ মূসার আগে নিজের জন্য রহমত চেয়েছেন। কাউকে একাধিকবার হতাশ করার পর আমি কি সৎ শর্ত বেঁধে দিই, নাকি সীমাহীন ছাড় চাইতে থাকি?",
+    "pointsEn": [
+      "When I have failed someone twice, do I set myself a clear limit, or keep asking for room I have not earned?",
+      "If I break the terms I agreed with a teacher, a partner or a friend, do I leave them free to part from me without blame?",
+      "When I speak of another person's lapse, do I first ask mercy for myself, as the Prophet ﷺ did when he spoke of Musa?",
+      "Is there a promise I keep renewing without changing anything, until my word has lost its weight?",
+      "Can I feel shame before someone I respect without letting it harden into resentment or a stream of excuses?"
+    ],
+    "pointsBn": [
+      "কাউকে দুবার হতাশ করার পর আমি কি নিজের জন্য স্পষ্ট সীমা টেনে দিই, নাকি যে ছাড় আমার প্রাপ্য নয় তা চাইতেই থাকি?",
+      "শিক্ষক, অংশীদার বা বন্ধুর সঙ্গে করা শর্ত ভাঙলে আমি কি তাকে বিনা দোষে আমার কাছ থেকে আলাদা হওয়ার সুযোগ দিই?",
+      "অন্যের ভুলের কথা বলার সময় আমি কি আগে নিজের জন্য রহমত চাই, যেমন নবী ﷺ মূসার কথা বলতে গিয়ে চেয়েছেন?",
+      "এমন কোনো ওয়াদা কি আছে যা আমি কিছুই না বদলে বারবার নতুন করে দিই, যতদিন না আমার কথার আর কোনো ওজন থাকে না?",
+      "যাকে শ্রদ্ধা করি তার সামনে লজ্জা পেলে সেই লজ্জাকে কি আমি ক্ষোভ বা অজুহাতের স্রোতে পরিণত হতে না দিয়ে ধরে রাখতে পারি?"
+    ],
+    "lessonEn": "When you have fallen short more than once, own it honestly and set yourself a clear limit, and leave others free to part from you without blame.",
+    "lessonBn": "একাধিকবার ঘাটতি হলে সৎভাবে তা স্বীকার করুন, নিজের জন্য স্পষ্ট সীমা বেঁধে দিন, আর অন্যকে বিনা দোষে আপনার কাছ থেকে আলাদা হওয়ার সুযোগ দিন।"
   }
 };
 

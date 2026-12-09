@@ -4155,6 +4155,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:76": {
+    "sections": [
+      {
+        "h": {
+          "en": "Terms He Set for Himself",
+          "bn": "নিজের জন্য নিজেই শর্ত"
+        },
+        "p": [
+          {
+            "en": "Two objections have now been made and two reminders given. After the ship, Musa (AS) asked not to be blamed for what he forgot (18:73); after the boy, al-Khidr repeated his warning, this time adding the pointed word laka, to you (18:75). This verse is Musa's answer: in sa'altuka 'an shay'in ba'daha fa-la tusahibni, qad balaghta min ladunni 'udhra, if I ask you about anything after this, then do not keep me as a companion; you have reached from my side an excuse. He asks for no fresh start on open terms. He writes the penalty himself.",
+            "bn": "দুটি আপত্তি হয়ে গেছে, দুটি স্মরণও করিয়ে দেওয়া হয়েছে। নৌকার পর মূসা (আঃ) অনুরোধ করেছিলেন, ভুলে যাওয়ার জন্য যেন তাঁকে পাকড়াও করা না হয় (১৮:৭৩)। বালকের ঘটনার পর খিযির আবার সতর্ক করলেন, এবার বাড়তি একটি শব্দ জুড়ে: লাকা, আপনাকেই (১৮:৭৫)। এ আয়াত মূসার জবাব: ইন সাআলতুকা আন শাইইন বা'দাহা ফালা তুসাহিবনী, কাদ বালাগতা মিন লাদুন্নী উযরা। এরপর যদি কোনো বিষয়ে আপনাকে জিজ্ঞেস করি, তবে আমাকে আর সঙ্গী রাখবেন না; আমার দিক থেকে আপনি ওজরের শেষ সীমায় পৌঁছে গেছেন। খোলা শর্তে নতুন করে শুরুর কোনো আবদার নেই। শাস্তিটা তিনি নিজের হাতেই লিখে দেন।"
+          },
+          {
+            "en": "At-Tabari glosses each part. Ba'daha means after this time, and fa-la tusahibni he explains as part from me, do not be a companion to me. Al-Baghawi likewise adds wa fariqni, and leave me. Ibn Kathir, in the Arabic, gives the asking its real content: if I object to you about anything after this time. On that reading the condition is about protest rather than a pupil's curiosity. The questions Musa (AS) had asked so far were objections to what he saw, and the limit he now sets is drawn around exactly that.",
+            "bn": "তাবারী প্রতিটি অংশের ব্যাখ্যা দেন। বা'দাহা মানে এবারের পর। ফালা তুসাহিবনীর অর্থ তাঁর ভাষায়: আমাকে ছেড়ে দিন, আমার সঙ্গী হয়ে থাকবেন না। বাগাভীও যোগ করেন ওয়া ফারিকনী, আমার থেকে আলাদা হয়ে যান। ইবন কাসীর আরবিতে প্রশ্নটার আসল চেহারা দেখিয়ে দেন: এবারের পর যদি আপনার কোনো কাজে আপত্তি তুলি। এই পাঠে শর্তটা ছাত্রের কৌতূহল নিয়ে নয়, প্রতিবাদ নিয়ে। মূসা (আঃ) এ পর্যন্ত যা জিজ্ঞেস করেছেন, সবই ছিল চোখের সামনে ঘটা কাজের বিরুদ্ধে আপত্তি। এখন যে সীমা টানছেন, তা ঠিক সেটাকে ঘিরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reaching the Limit of Excuse",
+          "bn": "ওজরের শেষ সীমায়"
+        },
+        "p": [
+          {
+            "en": "The closing clause carries the verse's weight. At-Tabari puts it simply: you have reached the excuse in my regard. To reach it, on this gloss, is to have done everything fairness asks, so that nothing remains to reproach. The Muyassar says how the teacher reached it: you have reached the excuse in my regard and did not fall short, since you told me that I would not be able to have patience with you. The warning al-Khidr gave before the journey began has done its work, and Musa (AS) says so.",
+            "bn": "আয়াতের ভার শেষ বাক্যটিতে। তাবারী সোজা কথায় বলেন: আমার ব্যাপারে আপনি ওজরের শেষ সীমায় পৌঁছেছেন। এই ব্যাখ্যায় সেখানে পৌঁছানো মানে, ন্যায্যতা যা দাবি করে তার সবটুকু করা হয়ে গেছে, তিরস্কারের আর কিছু বাকি নেই। শিক্ষক কীভাবে সেখানে পৌঁছালেন, মুয়াসসার তা খুলে বলে: আমার ব্যাপারে আপনি ওজর পূর্ণ করেছেন, কোনো ত্রুটি রাখেননি, কারণ আপনি আগেই বলে দিয়েছিলেন যে আমি আপনার সঙ্গে ধৈর্য ধরতে পারব না। যাত্রা শুরুর আগে খিযির যে সতর্কবাণী দিয়েছিলেন, তা কাজ করেছে। মূসা (আঃ) নিজের মুখে সেটা স্বীকার করছেন।"
+          },
+          {
+            "en": "As-Sa'di reads it the same way: you have been fully excused by me and have not fallen short. He carries the thought back into the middle clause as well. Fa-la tusahibni, he explains, means that you are then excused in that, and in leaving my company. The excuse, in all three readings, belongs to al-Khidr. If the two part, the fault will not be laid at the teacher's door. Musa (AS) speaks as a man clearing his companion in advance of a parting that has not yet come.",
+            "bn": "সা'দীর পাঠও একই রকম: আমার দিক থেকে আপনি পুরো ওজর পেয়ে গেছেন, কোনো ঘাটতি রাখেননি। মাঝের বাক্যেও তিনি একই ভাবনা টেনে আনেন। ফালা তুসাহিবনীর ব্যাখ্যায় বলেন, তখন সে ব্যাপারে আপনি ওজরপ্রাপ্ত, আমার সঙ্গ ছেড়ে দেওয়ার ব্যাপারেও। তিনটি ব্যাখ্যাতেই ওজরটা খিযিরের। দুজন আলাদা হলে দোষ শিক্ষকের ঘাড়ে পড়বে না। যে বিচ্ছেদ এখনো আসেনি, তার আগেই মূসা (আঃ) সঙ্গীকে দায়মুক্ত করে দিচ্ছেন।"
+          },
+          {
+            "en": "Notice what Musa (AS) does not say. He does not say that the teacher has been too hard on him, or that the next act had better be explained first. The condition of 18:70 was plain: ask about nothing until I mention it to you. Musa keeps to what was agreed and takes the cost of it on himself. The verse records a man who, having twice spoken out, chooses honesty about his own limit over a request for endless room.",
+            "bn": "মূসা (আঃ) কী বলেননি, সেটাও লক্ষ করার মতো। তিনি বলেননি যে শিক্ষক তাঁর সঙ্গে বেশি কড়াকড়ি করছেন। এ কথাও বলেননি যে পরের কাজের ব্যাখ্যা আগে দিতে হবে। ১৮:৭০ আয়াতের শর্ত ছিল পরিষ্কার: আমি নিজে না বলা পর্যন্ত কোনো বিষয়ে প্রশ্ন করবেন না। যা ঠিক হয়েছিল মূসা তাতেই অটল থাকেন, আর তার দায় নিজের কাঁধে নেন। দুবার মুখ খোলার পর সীমাহীন ছাড় না চেয়ে তিনি নিজের সীমা নিয়ে সৎ থাকাকেই বেছে নেন। আয়াত সেই মানুষটির ছবিই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Excused Time After Time",
+          "bn": "একবার নয়, বারবার"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic gloss adds a count: you have excused yourself to me time after time. Two warnings, two chances, and the second excuse completes the first. The abridged English edition of Ibn Kathir words the clause differently, as you have accepted my apology twice, which turns the excuse toward Musa's apologies rather than al-Khidr's warnings. Both keep the count at two, and both make this the moment at which the account between them is closed.",
+            "bn": "ইবন কাসীরের আরবি ব্যাখ্যায় একটা গণনা যোগ হয়: আপনি আমার কাছে বারবার ওজর পেশ করেছেন। দুটি সতর্কবাণী, দুটি সুযোগ। দ্বিতীয় ওজর প্রথমটিকে পূর্ণ করেছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বাক্যটি অন্যভাবে বলে: আপনি দুবার আমার মাফ চাওয়া মেনে নিয়েছেন। সেখানে ওজরের ভার খিযিরের সতর্কবাণী থেকে সরে মূসার ক্ষমা চাওয়ার দিকে যায়। তবে দুই ভাষ্যেই সংখ্যাটা দুই, আর দুটিতেই এই মুহূর্তে এসে দুজনের হিসাব মিটে যায়।"
+          },
+          {
+            "en": "Al-Baghawi lists three readings. From Ibn 'Abbas: you have given full excuse in what is between me and you. It is said: you warned me that I would not be able to have patience with you. And it is said: the excuse for parting from me has become clear to you. Al-Qurtubi gives a fourth phrasing: you have reached a point at which you are excused in leaving my company. Read together, these agree more than they differ. Each places the excuse with al-Khidr, and each makes the parting, when it comes, his clean right.",
+            "bn": "বাগাভী তিনটি ব্যাখ্যা উল্লেখ করেন। ইবন আব্বাস (রাঃ) থেকে: আমার আর আপনার মধ্যে যা আছে, তাতে আপনি ওজর পূর্ণ করেছেন। কারও মতে: আপনি আমাকে সতর্ক করেছিলেন যে আমি আপনার সঙ্গে ধৈর্য রাখতে পারব না। আবার কারও মতে: আমাকে ছেড়ে যাওয়ার ওজর আপনার কাছে স্পষ্ট হয়ে গেছে। কুরতুবী আরেকভাবে বলেন: আপনি এমন জায়গায় পৌঁছেছেন যেখানে আমার সঙ্গ ছাড়লে আপনাকে ওজরপ্রাপ্ত ধরা হবে। পাশাপাশি রাখলে এগুলোর মিলই বেশি। প্রতিটিতে ওজর খিযিরের, আর বিচ্ছেদ এলে সেটা তাঁর পরিষ্কার অধিকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ladunni, From My Side",
+          "bn": "লাদুন্নী: আমার দিক থেকে"
+        },
+        "p": [
+          {
+            "en": "Min ladunni means from my side, from me, and at-Tabari's gloss turns it into in my regard. Al-Qurtubi explains the form: it is ladun with the speaker's ya joined to it, the same ya as in ghulami, my boy, and farasi, my horse, with the letter before it taking a kasra. On this wording the excuse comes from Musa's side. He grants it himself, and before anyone has asked.",
+            "bn": "মিন লাদুন্নী মানে আমার দিক থেকে, আমার কাছ থেকে। তাবারী একে বলেন আমার ব্যাপারে। কুরতুবী শব্দের গঠন বুঝিয়ে দেন: এটি লাদুন, তার সঙ্গে বক্তার নিজের ইয়া যুক্ত হয়েছে। গুলামী (আমার বালক) বা ফারাসী (আমার ঘোড়া) শব্দে যে ইয়া থাকে, এটিও সেই ইয়া, আর তার আগের অক্ষরে কাসরা বসে। এই শব্দচয়নে ওজর আসছে মূসার দিক থেকে। তিনিই তা দিচ্ছেন, আর কেউ চাওয়ার আগেই দিচ্ছেন।"
+          },
+          {
+            "en": "At-Tabari reports that most Madinan reciters read ladunī with a light nun, most of Kufa and Basra with it doubled, and some Kufans with a trace of u on the lam and a silent dal. He holds both main readings sound, but prefers the doubled nun as the better known usage and because of a report he narrates through Ubayy ibn Ka'b that the Prophet ﷺ recited it doubled. Al-Baghawi names Abu Ja'far, Nafi' and Abu Bakr among those who read it light. For tusahibni, al-Baghawi and al-Qurtubi note Ya'qub's reading without the long a, tushibni in al-Qurtubi's vowelling, which al-Kisa'i explains as do not let me accompany you.",
+            "bn": "শব্দটির পাঠ নিয়ে কারীদের মধ্যে ভিন্নতা আছে। তাবারী জানান, মদীনার অধিকাংশ কারী নূন হালকা করে লাদুনী পড়েন, কুফা ও বসরার অধিকাংশ পড়েন নূনে তাশদীদ দিয়ে, আর কুফার কেউ কেউ লামে পেশের আভাস রেখে ও দাল সাকিন করে। তাঁর মতে প্রধান দুটি পাঠই বিশুদ্ধ। তবু তিনি তাশদীদওয়ালা পাঠকে বেশি পছন্দ করেন, কারণ সেটাই বেশি প্রচলিত, আর উবাই ইবন কা'ব (রাঃ) সূত্রে তাঁর বর্ণিত এক রেওয়ায়েতে আছে যে নবী ﷺ এটি তাশদীদ দিয়ে পড়েছেন। বাগাভী হালকা পাঠের কারীদের মধ্যে আবু জা'ফর, নাফি' ও আবু বকরের নাম করেন। তুসাহিবনী শব্দে বাগাভী ও কুরতুবী ইয়াকুবের আলিফবিহীন পাঠ উল্লেখ করেন, কুরতুবীর হরকতে যা তুসহিবনী। কিসাঈ এর অর্থ করেন: আমাকে আপনার সঙ্গে থাকতে দেবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy on Us, Then on Musa",
+          "bn": "আগে আমাদের উপর রহমত"
+        },
+        "p": [
+          {
+            "en": "A narration speaks to this very moment. Al-Baghawi relates it with his own chain running through Muslim, and al-Qurtubi quotes it as the wording in Sahih Muslim. It stands in Sahih Muslim 2380, in Ubayy ibn Ka'b's long account of the journey. After the boy's killing the text says: 'Thereupon Allah's Messenger (ﷺ) said: May Allah have mercy upon us and Moses. Had he shown patience he would have seen wonderful things, but fear of blame, with respect to his companion, seized him and he said: If I ask anything after this, keep not company with me.'",
+            "bn": "ঠিক এই মুহূর্ত নিয়ে একটি রেওয়ায়েত আছে। বাগাভী নিজের সনদে মুসলিমের সূত্র ধরে তা বর্ণনা করেন, আর কুরতুবী একে সহীহ মুসলিমের ভাষ্য বলে উদ্ধৃত করেন। সহীহ মুসলিমের ২৩৮০ নম্বরে, উবাই ইবন কা'ব (রাঃ)-এর বর্ণিত সফরের দীর্ঘ বিবরণে এটি আছে। বালকটিকে হত্যার পর সেখানে বলা হয়েছে: 'তখন রাসূলুল্লাহ ﷺ বললেন: আল্লাহর রহমত আমাদের উপর এবং মূসার উপর। তিনি তাড়াহুড়ো না করলে বিস্ময়কর জিনিস দেখতেন। কিন্তু সঙ্গীর সামনে এক লজ্জা তাঁকে পেয়ে বসল, তাই বললেন: এরপর যদি কোনো বিষয়ে আপনাকে জিজ্ঞেস করি, তবে আমাকে আর সঙ্গী রাখবেন না।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The quotation continues without a break: 'You will then have a valid excuse in my case, and had he (Moses) shown patience he would have seen many wonderful things. He (the narrator) said: Whenever he (the Holy Prophet) made mention of any Prophet, he always said: May there be mercy of Allah upon us and upon my brother so and so.' Muslim places the report in his Sahih. In the Arabic the remark opens with lawla annahu 'ajjala, had he not been in a hurry (our translation), and the word the English gives as fear of blame is dhamama.",
+            "bn": "উদ্ধৃতিটি সেখান থেকেই চলতে থাকে: 'আমার ব্যাপারে আপনি ওজরের শেষ সীমায় পৌঁছে গেছেন। আর তিনি ধৈর্য ধরলে বিস্ময়কর জিনিস দেখতেন। বর্ণনাকারী বলেন: নবীদের কারও কথা উল্লেখ করলে তিনি নিজেকে দিয়ে শুরু করতেন: আল্লাহর রহমত আমাদের উপর এবং আমার অমুক ভাইয়ের উপর, আল্লাহর রহমত আমাদের উপর।' (আমাদের অনুবাদ) মুসলিম রেওয়ায়েতটি তাঁর সহীহ গ্রন্থে রেখেছেন। আরবিতে কথাটি শুরু হয় লাওলা আন্নাহু আজ্জালা দিয়ে, অর্থাৎ তিনি তাড়াহুড়ো না করলে। আর সঙ্গীর সামনে যে লজ্জার কথা এসেছে, আরবিতে সে শব্দ যামামা।"
+          },
+          {
+            "en": "The order of the Prophet's ﷺ words matters as much as their content. Before he speaks of what Musa (AS) missed, he asks mercy for himself and only then for Musa, and the narrator adds that this was his habit whenever he mentioned a prophet. The wish for wonders unseen is set inside a prayer. Whatever the reader takes from the narration, it is offered from beside Musa, never from above him, and the first person it is applied to is the speaker himself.",
+            "bn": "নবী ﷺ-এর কথার ক্রমটাও তার বিষয়বস্তুর মতোই গুরুত্বপূর্ণ। মূসা (আঃ) কী দেখা থেকে বঞ্চিত হলেন, সে কথা বলার আগে তিনি রহমত চান নিজের জন্য, তারপর মূসার জন্য। বর্ণনাকারী জানান, কোনো নবীর কথা উল্লেখ করলে এটাই ছিল তাঁর অভ্যাস। না-দেখা বিস্ময়ের আকাঙ্ক্ষাটা তাই রাখা আছে এক দোয়ার ভেতরে। পাঠক এ রেওয়ায়েত থেকে যা-ই নিন, তা নিতে হবে মূসার পাশে দাঁড়িয়ে, তাঁর উপরে দাঁড়িয়ে কখনো নয়। আর কথাটা প্রথম যাঁর উপর প্রযোজ্য, তিনি বক্তা নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shame Before a Companion",
+          "bn": "সঙ্গীর সামনে লজ্জা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops on the word dhamama. It has the same sense, he says, as madhamma, and it means tenderness and shame arising from the respect owed in a bond; the Arabs say, a madhamma took hold of me on your account. Then he gives its sense here: it is as if Musa (AS) felt ashamed of repeating his opposition, and of the sharpness with which his objection had come out. On this gloss the condition in the verse grows not from weariness with the teacher but from regard for him.",
+            "bn": "কুরতুবী যামামা শব্দে এসে থামেন। তাঁর মতে এর অর্থ মাযাম্মার মতোই: কোনো সম্পর্কের মর্যাদা থেকে জন্মানো কোমলতা ও লজ্জা। আরবরা বলে, তোমার কারণে আমাকে মাযাম্মা পেয়ে বসেছে। এখানে এর অর্থ তিনি এভাবে দেন: মূসা (আঃ) যেন বারবার বিরোধিতা করায় লজ্জা পেলেন, আর আপত্তিটা যে কড়া ভাষায় বেরিয়ে এসেছিল, তাতেও। এই ব্যাখ্যায় আয়াতের শর্তটি শিক্ষকের প্রতি বিরক্তি থেকে আসেনি, এসেছে তাঁর প্রতি শ্রদ্ধা থেকে।"
+          },
+          {
+            "en": "That is how this article reads Musa's words: as honesty about his own limit and as shame before a companion he respected. He had promised patience. He knew he had twice spoken against what he saw. Rather than ask to be borne with indefinitely, he named a limit and gave his companion the right to act on it. The Prophet ﷺ framed the moment with mercy for both, himself first, and nothing in the verse or the narration invites a reader to stand over Musa (AS) as his judge.",
+            "bn": "এই লেখায় মূসার কথাগুলো পড়া হচ্ছে সেভাবেই: নিজের সীমা নিয়ে সততা, আর শ্রদ্ধেয় সঙ্গীর সামনে লজ্জা। তিনি ধৈর্যের কথা দিয়েছিলেন। জানতেন, দুবার চোখের দেখা নিয়ে মুখ খুলেছেন। অনির্দিষ্টকাল সহ্য করে যাওয়ার অনুরোধ না করে তিনি একটা সীমা ঠিক করলেন, আর সঙ্গীর হাতে দিলেন তা কার্যকর করার অধিকার। নবী ﷺ মুহূর্তটিকে বেঁধেছেন দুজনের জন্য রহমতের দোয়ায়, আগে নিজের জন্য। মূসা (আঃ)-এর বিচারক হয়ে দাঁড়ানোর কোনো আমন্ত্রণ আয়াতে নেই, রেওয়ায়েতেও নেই।"
+          },
+          {
+            "en": "Two further reports circulate at this verse and are only noted here. At-Tabari, and Ibn Kathir after him, carry a shorter wording of the mercy remark through a chain that includes Hamza az-Zayyat. At-Tabari also relays, through two chains, a brief saying about what Musa (AS) felt at this point; one of the two ends with a Dawud who names no Companion. Neither is graded in the texts fetched for this verse, and nothing in this article rests on them. The wording quoted above is Muslim's.",
+            "bn": "এ আয়াত প্রসঙ্গে আরও দুটি বর্ণনা পাওয়া যায়, এখানে শুধু তাদের উল্লেখ রইল। তাবারী, এবং তাঁর সূত্রে ইবন কাসীর, রহমতের ওই উক্তির একটি সংক্ষিপ্ত ভাষ্য এনেছেন এমন সনদে, যাতে হামযা আয-যাইয়াত আছেন। তাবারী আরও দুটি সনদে এ মুহূর্তে মূসা (আঃ)-এর মনের অবস্থা নিয়ে একটি ছোট উক্তি বর্ণনা করেন। তার একটি শেষ হয়েছে দাউদ নামের এক বর্ণনাকারীতে, যিনি কোনো সাহাবীর নাম নেননি। এ আয়াতের জন্য সংগৃহীত তাফসীরগুলোতে এর কোনোটির মান উল্লেখ নেই, আর এই লেখার কিছুই এগুলোর উপর দাঁড়িয়ে নেই। উপরে উদ্ধৃত ভাষ্যটি মুসলিমের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hinge Between Two Tests",
+          "bn": "দুই পরীক্ষার মাঝের কবজা"
+        },
+        "p": [
+          {
+            "en": "This verse sits between the second incident and the third. It looks back to the first promise of patience in 18:69 and to the plea not to be blamed in 18:73. It looks forward to the wall in 18:77, where the article on that verse reads the remark about a wage as the after-this that Musa (AS) speaks of here. The parting itself comes in 18:78, together with al-Khidr's promise to explain. Those belong to their own verses; here the terms of the parting are fixed in advance.",
+            "bn": "আয়াতটি দ্বিতীয় আর তৃতীয় ঘটনার মাঝখানে দাঁড়িয়ে। পেছনে তাকালে দেখা যায় ১৮:৬৯ আয়াতে ধৈর্যের প্রথম প্রতিশ্রুতি, আর ১৮:৭৩ আয়াতে পাকড়াও না করার অনুরোধ। সামনে আছে ১৮:৭৭ আয়াতের দেয়াল। সে আয়াতের প্রবন্ধে পারিশ্রমিকের কথাটিকেই পড়া হয়েছে সেই 'এরপর' হিসেবে, যার কথা মূসা (আঃ) এখানে বলছেন। বিচ্ছেদ নিজে আসে ১৮:৭৮ আয়াতে, সঙ্গে খিযিরের ব্যাখ্যা দেওয়ার প্রতিশ্রুতি। সেগুলো নিজ নিজ আয়াতের আলোচ্য। এ আয়াত শুধু ঠিক করে দেয়, বিচ্ছেদ কোন শর্তে আসবে।"
+          },
+          {
+            "en": "Al-Qurtubi also cites the shorter narration in al-Bukhari in which the Prophet ﷺ wishes that Musa had been patient so that more of their story might have been told; it is discussed at 18:77 and not repeated here. What this verse adds is the condition itself, spoken before the third test. Musa (AS) does not discover his limit after crossing it. He names it in advance, in words his companion can hold him to, and the verses that follow show the terms being kept.",
+            "bn": "কুরতুবী বুখারীর ছোট রেওয়ায়েতটিও উল্লেখ করেন, যেখানে নবী ﷺ আকাঙ্ক্ষা করেছেন, মূসা যদি ধৈর্য ধরতেন, তবে তাঁদের কাহিনির আরও অনেক কিছু আমাদের শোনানো হতো। ১৮:৭৭ আয়াতের আলোচনায় সেটি এসেছে, এখানে আবার আনা হলো না। এ আয়াত যা যোগ করে, তা হলো শর্তটি নিজে, যা উচ্চারিত হয়েছে তৃতীয় পরীক্ষার আগেই। মূসা (আঃ) সীমা পেরিয়ে তবে নিজের সীমা আবিষ্কার করেননি। আগেই তা ঘোষণা করেছেন, এমন ভাষায় যা দিয়ে সঙ্গী তাঁকে ধরতে পারেন। পরের আয়াতগুলোতে দেখা যায়, শর্তটি রক্ষা করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honest About One's Own Limit",
+          "bn": "নিজের সীমা নিয়ে সৎ থাকা"
+        },
+        "p": [
+          {
+            "en": "The verse is short, and its lesson is practical. Musa (AS) had asked to learn, accepted conditions, and found them harder to keep than he expected. He did not renegotiate the terms in his own favour or argue that the teacher was being unreasonable. He set a limit on himself, clear enough that both could see when it had been reached, and he cleared his companion in advance of any blame for parting. That is a form of respect: the other person is not left to carry the awkwardness of ending things.",
+            "bn": "আয়াতটি ছোট, শিক্ষাটা হাতে-কলমে। মূসা (আঃ) শিখতে চেয়েছিলেন, শর্ত মেনে নিয়েছিলেন, আর দেখলেন শর্তগুলো রাখা যতটা ভেবেছিলেন তার চেয়ে কঠিন। তিনি নিজের সুবিধামতো শর্ত বদলাতে চাননি, শিক্ষক অযৌক্তিক আচরণ করছেন এমন তর্কও তোলেননি। নিজের উপর একটা সীমা বেঁধে দিলেন, এতটা স্পষ্ট যে কখন তা পূর্ণ হলো দুজনেই দেখতে পাবেন। আর বিচ্ছেদের যেকোনো দোষ থেকে সঙ্গীকে আগেভাগেই মুক্ত করে দিলেন। এটাও এক ধরনের শ্রদ্ধা। সম্পর্ক শেষ করার অস্বস্তির বোঝা অন্যজনের কাঁধে চাপানো হয় না।"
+          },
+          {
+            "en": "Everyone who sets out to learn, or to keep company with someone wiser, meets the moment when patience runs thin. The verse shows one way to meet it: admit the limit, name the terms honestly, and accept what follows without resentment. The narration places the reader beside Musa (AS), under the same prayer for mercy, rather than above him. The wish for what might have been seen is the Prophet's ﷺ; the honesty, and the shame that kept it clean, are Musa's.",
+            "bn": "যে-ই শিখতে বের হন, কিংবা নিজের চেয়ে জ্ঞানী কারও সঙ্গ নেন, একসময় দেখেন ধৈর্য ফুরিয়ে আসছে। সে মুহূর্তের মোকাবিলার একটা পথ এ আয়াত দেখায়: সীমা স্বীকার করুন, শর্ত সৎভাবে বলে দিন, আর পরিণাম বিনা ক্ষোভে মেনে নিন। রেওয়ায়েতটি পাঠককে মূসা (আঃ)-এর উপরে নয়, তাঁর পাশে দাঁড় করায়, একই রহমতের দোয়ার নিচে। কী দেখা যেত, সে আকাঙ্ক্ষা নবী ﷺ-এর। আর সততা, সঙ্গে যে লজ্জা সেই সততাকে নির্মল রেখেছিল, তা মূসার।"
+          }
+        ]
+      }
+    ]
+  },
   "18:77": {
     "sections": [
       {
