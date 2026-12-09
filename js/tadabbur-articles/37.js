@@ -5707,6 +5707,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:84": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Heart Named Before a Deed",
+          "bn": "কাজের আগে অন্তরের কথা"
+        },
+        "p": [
+          {
+            "en": "The story of Nuh (AS) closes at 37:82, and 37:83 opens the next one: among his kind was Ibrahim (AS). The first thing then said about Ibrahim is neither a deed nor a speech. It is five words about a heart: idh ja'a rabbahu bi-qalbin salim, when he came to his Lord with a sound heart. The very next verse begins with the same idh, when, and this time the subject is his tongue: when he said to his father and his people, what is it you worship? One when looks inward, the other outward.",
+            "bn": "নূহ (আঃ)-এর কাহিনি শেষ হয় ৩৭:৮২-তে। ৩৭:৮৩ শুরু করে পরের কাহিনি: তাঁর দলেরই একজন ছিলেন ইবরাহীম (আঃ)। এরপর ইবরাহীম (আঃ) সম্পর্কে প্রথম যে কথা আসে, তা কোনো কাজের বিবরণ নয়, কোনো ভাষণও নয়। পাঁচ শব্দে একটি অন্তরের কথা: ইয জাআ রব্বাহু বিকালবিন সালীম, যখন তিনি তাঁর রবের কাছে এলেন সুস্থ অন্তর নিয়ে। পরের আয়াতটিও শুরু হয় সেই ইয দিয়ে, অর্থাৎ 'যখন'। তবে এবার কথা তাঁর মুখের: যখন তিনি বাবা ও কওমকে বললেন, তোমরা কিসের ইবাদত কর? প্রথম 'যখন' তাকায় ভেতরে, দ্বিতীয়টি বাইরে।"
+          },
+          {
+            "en": "As-Sa'di draws the line between the two whens himself. When a servant's heart is sound, he writes, it is safe from every evil and gains every good; and part of its soundness is being clear of cheating people and envying them, and of other ugly traits. Then comes his link, wa li-hadha, and for this reason: he gave people sincere counsel for Allah's sake, and began with his father and his people. On this reading the argument of 37:85 is not a separate episode. It is what a sound heart does when it meets error close to home.",
+            "bn": "দুই 'যখন'-এর মাঝের সুতোটা সা'দী নিজেই টেনে দেন। তাঁর কথায়, বান্দার অন্তর সুস্থ হলে তা সব মন্দ থেকে নিরাপদ থাকে, আর সব কল্যাণ তার ভাগে আসে। এই সুস্থতার একটা দিক হলো মানুষকে ঠকানো ও হিংসা করা থেকে মুক্ত থাকা, অন্য সব কুস্বভাব থেকেও। তারপর তাঁর যোগসূত্র, ওয়া লিহাযা, এ কারণেই: তিনি আল্লাহর জন্য মানুষকে নসিহত করেছেন, আর শুরু করেছেন বাবা ও কওমকে দিয়ে। এ পাঠে ৩৭:৮৫-এর তর্ক আলাদা কোনো ঘটনা নয়। ঘরের কাছেই ভুল চোখে পড়লে সুস্থ অন্তর যা করে, এ তা-ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sound, but From What?",
+          "bn": "সুস্থ, তবে কিসের থেকে?"
+        },
+        "p": [
+          {
+            "en": "After salim the commentators keep supplying a preposition: min, from. A heart is sound from something, and the question each of them answers is from what. At-Tabari answers first in his own voice, paraphrasing the verse: when Ibrahim came to his Lord with a heart sound from shirk, devoting his affirmation of Allah's oneness purely to Him. The two halves of his sentence work as a pair. One removes any partner from worship; the other gives worship a single direction. Neither half is enough without the other.",
+            "bn": "সালীম শব্দের পরে তাফসীরকারেরা বারবার একটি অব্যয় জুড়ে দেন: মিন, অর্থাৎ থেকে। অন্তরটা কোনো কিছু থেকে সুস্থ। তাই প্রত্যেকে আসলে একই প্রশ্নের জবাব দেন: কিসের থেকে? তাবারী প্রথমে নিজের ভাষায় আয়াতটি খুলে বলেন: ইবরাহীম যখন রবের কাছে এলেন, তাঁর অন্তর ছিল শিরক থেকে সুস্থ, আর তাওহীদ ছিল খাঁটিভাবে শুধু আল্লাহর জন্য। তাঁর বাক্যের দুই অংশ একে অপরকে পূর্ণ করে। একটি ইবাদত থেকে সব শরিক সরিয়ে দেয়, অন্যটি ইবাদতকে দেয় একটাই দিক। একটি ছাড়া অন্যটি যথেষ্ট নয়।"
+          },
+          {
+            "en": "He then brings his witnesses. Qatada, in at-Tabari's chain, says it with an oath: wallahi, by Allah, from shirk. As-Suddi, through Asbat, says the same in plain words: sound from shirk. Neither adds a list. For these early readers, the first thing a sound heart is safe from is the very wrong the surrounding verses confront, the worship of something besides Allah, which Ibrahim (AS) is about to challenge in 37:85 and 37:86. The heart is described by what is absent from it before anything is said about what fills it.",
+            "bn": "এরপর তিনি সাক্ষী হিসেবে বর্ণনাগুলো আনেন। তাবারীর সনদে কাতাদা কথাটা বলেন কসম খেয়ে: ওয়াল্লাহি, আল্লাহর কসম, শিরক থেকে। আসবাতের সূত্রে সুদ্দীও একই কথা বলেন সাদামাটা ভাষায়: শিরক থেকে সুস্থ। কেউই কোনো তালিকা জুড়ে দেননি। প্রথম যুগের এই ব্যাখ্যাকারদের কাছে সুস্থ অন্তর সবার আগে নিরাপদ সেই অন্যায় থেকে, যার মোকাবিলা করছে আশপাশের আয়াতগুলো: আল্লাহ ছাড়া অন্য কিছুর ইবাদত। ৩৭:৮৫ ও ৩৭:৮৬ আয়াতে ইবরাহীম (আঃ) ঠিক এটাকেই প্রশ্ন করতে যাচ্ছেন। অন্তরে কী আছে, তা বলার আগে বলা হলো কী নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Partner Nor Wavering",
+          "bn": "শিরকও নয়, দোলাচলও নয়"
+        },
+        "p": [
+          {
+            "en": "Mujahid, in at-Tabari's next report, names a different danger: la shakka fihi, there is no doubt in it. Shirk sets something beside Allah; doubt leaves the heart unsettled. Mujahid's sound heart is one that has come to rest. Two later commentators join the two answers in one phrase. Al-Qurtubi and al-Baghawi gloss the words in the same Arabic: a heart kept clear min ash-shirki wa-sh-shakk, of shirk and of doubt. Al-Baghawi says nothing further on the verse, while al-Qurtubi goes on to gather the reports discussed below.",
+            "bn": "তাবারীর পরের বর্ণনায় মুজাহিদ আরেকটি বিপদের নাম নেন: লা শাক্কা ফীহি, তাতে কোনো সংশয় নেই। শিরক আল্লাহর পাশে কিছু একটা দাঁড় করায়। সংশয় অন্তরকে অস্থির রাখে। মুজাহিদের কাছে সুস্থ অন্তর মানে যে অন্তর থিতু হয়েছে। পরের যুগের দুই মুফাসসির এ দুই জবাবকে এক বাক্যে জুড়ে দেন। কুরতুবী ও বাগাভী হুবহু একই আরবিতে আয়াতটির ব্যাখ্যা দেন: মিনাশ শিরকি ওয়াশ শাক্ক, শিরক ও সংশয় থেকে মুক্ত অন্তর। বাগাভী এ আয়াতে এর বেশি কিছু বলেননি। কুরতুবী অবশ্য এরপর কয়েকটি বর্ণনা জড়ো করেন, সেগুলো সামনে আসছে।"
+          },
+          {
+            "en": "As-Sa'di lengthens the list to three. The heart is sound from shirk, from shubah, doubts and confusions, and from shahawat, desires, that keep a person from conceiving the truth and from acting on it. The third item changes the picture. A person can hold a correct creed, free of partners and free of doubt, and still carry wants that blur what he sees or stop him from doing it. By as-Sa'di's list, that heart is not yet wholly sound. Soundness, for him, reaches the will as well as the mind.",
+            "bn": "সা'দী তালিকাটা বাড়িয়ে তিনটি করেন। অন্তর সুস্থ শিরক থেকে, শুবাহ অর্থাৎ সংশয় ও বিভ্রান্তি থেকে, আর সেই শাহাওয়াত বা কামনা থেকে, যা মানুষকে সত্য বুঝতে দেয় না, সে অনুযায়ী আমলও করতে দেয় না। তৃতীয়টিতে এসেই ছবিটা বদলে যায়। কারও আকীদা ঠিক থাকতে পারে, শিরকও নেই, সংশয়ও নেই। তবু ভেতরের চাওয়া হয়তো তার দেখাকে ঝাপসা করে দেয়, কিংবা যা দেখেছে তা করতে দেয় না। সা'দীর তালিকা ধরলে সে অন্তর এখনো পুরোপুরি সুস্থ নয়। তাঁর কাছে সুস্থতা শুধু বুদ্ধির ব্যাপার নয়, ইচ্ছারও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Sirin's Other Answer",
+          "bn": "ইবন সীরীনের আরেক জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records that 'Awf al-A'rabi asked Muhammad ibn Sirin what the sound heart is, and he answered: an-nasihu lillahi 'azza wa jalla fi khalqihi, he who is sincere to Allah, Mighty and Majestic, in the matter of His creation. Nasih comes from nasiha, counsel that is honest and meant for the other person's good. This answer says nothing about creed. It places the sound heart in the way a person deals with Allah's creatures, while being true to Allah Himself.",
+            "bn": "কুরতুবী জানান, আওফ আল-আ'রাবী মুহাম্মাদ ইবন সীরীনকে জিজ্ঞেস করেছিলেন, সুস্থ অন্তর কী? তিনি বললেন: আন-নাসিহু লিল্লাহি আযযা ওয়া জাল্লা ফী খালকিহি, যে আল্লাহর সৃষ্টির ব্যাপারে মহিমাময় আল্লাহর প্রতি আন্তরিক। নাসিহ শব্দটি নসিহতের সঙ্গে জড়িত: খাঁটি পরামর্শ, যা দেওয়া হয় অন্যের ভালোর জন্য। লক্ষ করার মতো ব্যাপার, এ জবাবে আকীদার কোনো কথাই নেই। সুস্থ অন্তরকে তিনি খুঁজেছেন আল্লাহর সৃষ্টির সঙ্গে মানুষের আচরণে। আর সে আচরণে মানুষ সৎ থাকে আল্লাহর কাছে।"
+          },
+          {
+            "en": "Al-Qurtubi then gives a second exchange in which Ibn Sirin answers in terms of what the heart knows about Allah, the Hour and the raising of the dead; that answer was set out under 37:86 and is not repeated here. What is new is that the same questioner asked the same question and the same man gave both answers. One faces Allah and the unseen; the other faces His creatures. Al-Qurtubi sets them side by side and does not choose between them, and a reader need not choose either.",
+            "bn": "এরপর কুরতুবী আরেকটি কথোপকথন আনেন। সেখানে ইবন সীরীন জবাব দেন অন্তরের জানার দিক থেকে: আল্লাহ, কিয়ামত আর মৃতদের পুনরুত্থান সম্পর্কে অন্তর কী জানে। সে জবাব ৩৭:৮৬-এর আলোচনায় এসেছে, এখানে আর তোলা হলো না। নতুন কথা হলো, প্রশ্নকারী একই, প্রশ্নও একই, আর একই মানুষ দুটো জবাবই দিয়েছেন। একটি জবাবের মুখ আল্লাহ ও অদৃশ্য জগতের দিকে, অন্যটির মুখ তাঁর সৃষ্টির দিকে। কুরতুবী দুটোকে পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না। পাঠকেরও বেছে নেওয়ার দরকার নেই।"
+          },
+          {
+            "en": "Ibn Sirin's first answer and as-Sa'di's link to 37:85 share a root. Ibn Sirin calls the sound heart an-nasih, the sincere well-wisher; as-Sa'di says Ibrahim (AS) nasaha al-khalqa fi-llah, counselled people for Allah's sake, beginning with his father. Read this way, the next verse illustrates the definition. A heart that is sound toward Allah does not keep its certainty locked inside, and it does not use that certainty to look down on others. It turns to the nearest people who need it, and it speaks.",
+            "bn": "ইবন সীরীনের প্রথম জবাব আর ৩৭:৮৫-এর সঙ্গে সা'দীর যোগসূত্রের শব্দ এসেছে একই ধাতু থেকে। ইবন সীরীন সুস্থ অন্তরকে বলেন আন-নাসিহ, আন্তরিক কল্যাণকামী। সা'দী বলেন, ইবরাহীম (আঃ) আল্লাহর জন্য মানুষকে নসিহত করেছেন, শুরু করেছেন বাবাকে দিয়ে। এভাবে পড়লে পরের আয়াতটি যেন এ সংজ্ঞারই উদাহরণ। আল্লাহর ব্যাপারে যে অন্তর সুস্থ, সে নিজের দৃঢ় বিশ্বাস ভেতরে আটকে রাখে না, তা দিয়ে অন্যকে ছোটও করে না। কাছের যে মানুষদের তা দরকার, তাদের দিকে সে ফেরে, আর কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pity Instead of a Verdict",
+          "bn": "রায়ের বদলে আফসোস"
+        },
+        "p": [
+          {
+            "en": "That second exchange comes with a setting. Al-Qurtubi, citing at-Tabari, reports from Ghalib al-Qattan, 'Awf and others that Ibn Sirin used to say of al-Hajjaj: miskin Abu Muhammad, poor Abu Muhammad! If Allah punishes him, it is for his sin; if He forgives him, good for him; and if his heart is sound, then people better than he have committed sins. It was then, 'Awf says, that he asked Ibn Sirin what the sound heart is, and received the answer about knowing Allah, the Hour and the resurrection.",
+            "bn": "সেই দ্বিতীয় কথোপকথনের একটা প্রেক্ষাপট আছে। কুরতুবী তাবারীর বরাতে গালিব আল-কাত্তান, আওফ ও অন্যদের সূত্রে জানান, ইবন সীরীন হাজ্জাজ সম্পর্কে বলতেন: মিসকীন আবু মুহাম্মাদ, বেচারা আবু মুহাম্মাদ! আল্লাহ তাকে শাস্তি দিলে তা তার গুনাহের কারণে। মাফ করে দিলে তার জন্য সুখবর। আর তার অন্তর যদি সুস্থ হয়, তবে তার চেয়ে উত্তম মানুষও তো গুনাহ করেছে। আওফ বলেন, তখনই তিনি ইবন সীরীনকে জিজ্ঞেস করেন, সুস্থ অন্তর কী? জবাবে আসে আল্লাহ, কিয়ামত ও পুনরুত্থান সম্পর্কে জানার সেই কথা।"
+          },
+          {
+            "en": "The report records Ibn Sirin's restraint, not a verdict on al-Hajjaj, and this article offers none. He leaves the outcome with Allah in both directions, and he does not treat sins as proof that a heart has lost its soundness. On his definition, a heart can be sound in what it knows while its owner still sins. That is no licence to take sin lightly. It is a reason to leave every heart's final state with Allah, and the report licenses no judgement on any living person.",
+            "bn": "বর্ণনাটি ইবন সীরীনের সংযমের সাক্ষী, হাজ্জাজ সম্পর্কে কোনো রায় নয়। এই লেখাও কোনো রায় দিচ্ছে না। পরিণাম তিনি দুই দিকেই আল্লাহর হাতে ছেড়ে দেন। গুনাহকে তিনি এ কথার প্রমাণ ধরেন না যে অন্তরের সুস্থতা চলে গেছে। তাঁর সংজ্ঞা অনুযায়ী, যা জানা দরকার তা জানার দিক থেকে অন্তর সুস্থ থাকতে পারে, অথচ মানুষটি গুনাহও করে। এতে গুনাহকে হালকা করে দেখার কোনো সুযোগ নেই। বরং এতে কারণ আছে প্রত্যেক অন্তরের শেষ অবস্থা আল্লাহর হাতে ছেড়ে দেওয়ার। জীবিত কোনো মানুষের ব্যাপারে রায় দেওয়ার অনুমতিও এ বর্ণনা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Once Cursing Anything",
+          "bn": "কখনো কিছুকে লানত করেননি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his reports on the verse with one he introduces with wa qala akharun, and others said. Hisham ibn 'Urwa relates from his father: ya baniyya, la takunu la''anin, my sons, do not be cursers. Have you not seen that Ibrahim never cursed anything at all? And Allah said: when he came to his Lord with a sound heart. Al-Qurtubi carries the same words through Hisham, framed as kana abi yaqulu lana, my father used to say to us. It was counsel repeated at home, not a single remark.",
+            "bn": "এ আয়াতে তাবারীর শেষ বর্ণনাটি আসে ওয়া কালা আখারূন, 'আর অন্যরা বলেছেন' কথাটি দিয়ে। হিশাম ইবন উরওয়া তাঁর বাবার কথা বর্ণনা করেন: ইয়া বুনাইয়্যা, লা তাকূনূ লাআনীন, হে আমার ছেলেরা, তোমরা লানতকারী হয়ো না। তোমরা কি দেখোনি, ইবরাহীম কখনো কোনো কিছুকে লানত করেননি? আর আল্লাহ বলেছেন: যখন তিনি তাঁর রবের কাছে এলেন সুস্থ অন্তর নিয়ে। কুরতুবীও হিশামের সূত্রে একই কথা আনেন, শুরুতে আছে: কানা আবী ইয়াকূলু লানা, আমার বাবা আমাদের বলতেন। অর্থাৎ ঘরে বারবার দেওয়া উপদেশ, একবারের মন্তব্য নয়।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic compresses 'Urwa's point into three words: la yakunu la''anan, that one not be given to cursing. La''an is the intensive form, someone who curses much, and at-Tabari's and al-Qurtubi's wording uses its plural. Nothing in 'Urwa's words denies the readings about shirk and doubt; he looks at the same heart from the place where it shows. The word in his report is shay', anything at all. A sound heart, on his reading, does not keep sending the tongue out to call down curses.",
+            "bn": "ইবন কাসীরের আরবি পাঠে উরওয়ার কথাটি এসেছে তিনটি শব্দে: লা ইয়াকূনু লাআনান, লানতে অভ্যস্ত না হওয়া। লাআন শব্দটি আধিক্য বোঝানোর রূপ, অর্থাৎ যে বেশি বেশি লানত করে। তাবারী ও কুরতুবীর বর্ণনায় এসেছে এরই বহুবচন। উরওয়ার কথায় এমন কিছু নেই, যা শিরক বা সংশয়ের ব্যাখ্যাগুলোকে নাকচ করে। একই অন্তরকে তিনি দেখেছেন সেই জায়গা থেকে, যেখানে তা প্রকাশ পায়। তাঁর বর্ণনার শব্দটি শাই, অর্থাৎ যে কোনো কিছু। তাঁর পাঠে সুস্থ অন্তর জিহ্বাকে বারবার অভিশাপ দেওয়ার কাজে পাঠায় না।"
+          },
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it. A general narration, not about this verse, uses 'Urwa's very word. Anas ibn Malik describes the Prophet ﷺ in a report in Sahih al-Bukhari (6031): \"The Prophet (ﷺ) was not one who would abuse (others) or say obscene words, or curse (others), and if he wanted to admonish anyone of us, he used to say: 'What is wrong with him, his forehead be dusted!'\" In the Arabic, the word behind curse (others) is la''an. The report also keeps the words he did use when a rebuke was needed.",
+            "bn": "এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস জুড়ে দেয়নি। একটি সাধারণ বর্ণনা আছে, যা এ আয়াত নিয়ে নয়, তবে তাতে উরওয়ার শব্দটিই এসেছে। সহীহ বুখারীর (৬০৩১) এক বর্ণনায় আনাস ইবন মালিক (রাঃ) নবী ﷺ-এর বিবরণ দেন: “নবী ﷺ গালমন্দকারী ছিলেন না, অশ্লীলভাষী ছিলেন না, লানতকারীও ছিলেন না। আমাদের কাউকে তিরস্কার করতে চাইলে বলতেন: ‘তার কী হলো, তার কপাল ধুলোমলিন হোক!’” (আমাদের অনুবাদ)। আরবিতে লানতকারীর জায়গায় শব্দটি লাআন। ভর্ৎসনার দরকার হলে তিনি কোন কথা বলতেন, বর্ণনাটি তাও ধরে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Did He Come?",
+          "bn": "কখন তিনি এলেন?"
+        },
+        "p": [
+          {
+            "en": "Ja'a rabbahu, he came to his Lord: when? Al-Qurtubi says the words allow two possibilities. The first is the time when he called people to Allah's oneness and to obeying Him. The second is the time when he was thrown into the fire. He sets both down without weighing one against the other, and this article leaves them as he left them. The fire belongs to the verses ahead, at 37:97, and this verse only points toward it. Neither of al-Qurtubi's options places the coming at the Resurrection.",
+            "bn": "জাআ রব্বাহু, তিনি তাঁর রবের কাছে এলেন। কিন্তু কখন? কুরতুবী বলেন, শব্দগুলোতে দুটো সম্ভাবনা আছে। এক, যখন তিনি মানুষকে আল্লাহর একত্ব ও তাঁর আনুগত্যের দিকে ডাকছিলেন। দুই, যখন তাঁকে আগুনে নিক্ষেপ করা হয়। দুটোই তিনি লিখে রাখেন, একটিকে অন্যটির উপর প্রাধান্য দেন না। এই লেখাও দুটোকে সেভাবেই রেখে দিচ্ছে। আগুনের ঘটনা সামনের আয়াতগুলোর বিষয়, ৩৭:৯৭-এ। এ আয়াত কেবল সেদিকে ইশারা করে। কুরতুবীর কোনো সম্ভাবনাই এ আগমনকে কিয়ামতের দিনে নিয়ে যায় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the phrase a sense rather than a moment: coming to his Lord means turning to Allah, directing one's whole attention toward Him and worshipping Him. It adds that when a devotee's main purpose is not Allah's pleasure alone but showing off or some material gain, the act of devotion is not praiseworthy, and that the passion with which Ibrahim (AS) turned to Allah was free of all such adulterations. On this reading the coming is a turning of the whole self, not tied to a single day.",
+            "bn": "মাআরিফুল কুরআন শব্দগুলোকে কোনো মুহূর্তের সঙ্গে বাঁধে না, বরং একটা অর্থ দেয়: রবের কাছে আসা মানে আল্লাহর দিকে ফেরা, পুরো মনোযোগ তাঁর দিকে নিবদ্ধ করা আর তাঁর ইবাদত করা। মাআরিফ আরও বলে, ইবাদতকারীর মূল উদ্দেশ্য যদি শুধু আল্লাহর সন্তুষ্টি না হয়ে লোক দেখানো বা দুনিয়াবি লাভ হয়, তবে সে ইবাদত প্রশংসার যোগ্য নয়। আর ইবরাহীম (আঃ) যে আকুলতা নিয়ে আল্লাহর দিকে ফিরেছিলেন, তা এমন সব ভেজাল থেকে মুক্ত ছিল। এ পাঠে আগমন মানে গোটা সত্তা নিয়ে ফেরা, কোনো এক দিনের সঙ্গে বাঁধা নয়।"
+          },
+          {
+            "en": "The same two words, bi-qalbin salim, close the passage of Ibrahim's prayer in Surat ash-Shu'ara. In 26:87 to 26:89 he asks not to be disgraced on the Day people are raised, a Day when wealth and sons do not benefit, except whoever comes to Allah with a sound heart. There the verb is ata; here it is ja'a, and the speaker is Allah. The words that, in that passage, name the one thing that helps on that Day are the words Allah uses about him here.",
+            "bn": "বিকালবিন সালীম, এই দুই শব্দ সূরা শুআরায় ইবরাহীম (আঃ)-এর দোয়ার অংশটির শেষেও আছে। ২৬:৮৭ থেকে ২৬:৮৯ আয়াতে তিনি চান, পুনরুত্থানের দিনে যেন তাঁকে লাঞ্ছিত করা না হয়। সেদিন ধনসম্পদ ও সন্তান কোনো কাজে আসবে না, তবে যে আল্লাহর কাছে সুস্থ অন্তর নিয়ে আসবে, তার কথা আলাদা। সেখানে ক্রিয়াটি আতা, এখানে জাআ, আর এখানে বক্তা আল্লাহ। সেখানে সেদিনের একমাত্র কাজের জিনিসটির যে নাম, এখানে আল্লাহ ঠিক সে নামেই তাঁর বর্ণনা দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Heart Checked From Outside",
+          "bn": "বাইরে থেকে অন্তর যাচাই"
+        },
+        "p": [
+          {
+            "en": "Put the reports side by side and the sound heart has more than one test. Is anything set beside Allah? Is there a doubt left unsettled? Are there desires that keep the truth out of focus or out of practice? Does the tongue curse? Do the hands cheat, and does the chest envy? Does the heart counsel the people nearest it, for Allah's sake? At-Tabari marks 'Urwa's as a different saying, but none of these sources argues against another, and a reader can hold them all together.",
+            "bn": "বর্ণনাগুলো পাশাপাশি রাখলে দেখা যায়, সুস্থ অন্তরের পরীক্ষা একটা নয়, অনেকগুলো। আল্লাহর পাশে কি কিছু বসানো আছে? এমন কোনো সংশয় কি আছে, যা কখনো মেটানো হয়নি? এমন কোনো কামনা কি আছে, যা সত্যকে চোখের আড়ালে রাখে, কিংবা আমলে আসতে দেয় না? জিহ্বা কি লানত করে? হাত কি ঠকায়, বুকে কি হিংসা জ্বলে? অন্তর কি আল্লাহর জন্য কাছের মানুষদের নসিহত করে? তাবারী উরওয়ার কথাকে আলাদা মত হিসেবে চিহ্নিত করেন। তবু এ উৎসগুলোর কোনোটি অন্যটির বিরুদ্ধে যুক্তি দেয় না। পাঠক সবগুলোকে একসঙ্গে ধরে রাখতে পারেন।"
+          },
+          {
+            "en": "Of all these, the cursing test is the easiest to run today. Anger at a late bus, at a stubborn child, at a tool that breaks in the hand: what does the tongue reach for? 'Urwa taught his sons to measure themselves against a man who never cursed anything. The verse describes Ibrahim (AS); it gives no one a way to pronounce on another person's heart, a matter Ibn Sirin left with Allah. What it does invite is an honest look at our own.",
+            "bn": "এসব পরীক্ষার মধ্যে লানতের পরীক্ষাটাই আজ সবচেয়ে সহজে করে দেখা যায়। দেরি করা বাস, জেদি শিশু, হাতের মধ্যে ভেঙে যাওয়া যন্ত্র: রাগের মুহূর্তে জিহ্বা কী খুঁজে নেয়? উরওয়া ছেলেদের শিখিয়েছিলেন নিজেদের মাপতে এমন এক মানুষের সঙ্গে, যিনি কখনো কোনো কিছুকে লানত করেননি। আয়াতটি ইবরাহীম (আঃ)-এর বর্ণনা দেয়। অন্য কারও অন্তর নিয়ে রায় দেওয়ার পথ এটি কাউকে খুলে দেয় না, সে বিচার ইবন সীরীন আল্লাহর হাতেই রেখেছিলেন। আয়াতটি বরং ডাকে নিজের অন্তরের দিকে সৎভাবে তাকাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "37:86": {
     "sections": [
       {

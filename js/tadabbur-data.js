@@ -52189,6 +52189,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the obvious question with your choices now: work for the welcome Allah prepares for His guests, not for a meal forced down against the will.",
     "lessonBn": "স্পষ্ট প্রশ্নটার জবাব দিন এখনকার সিদ্ধান্ত দিয়ে। আল্লাহ তাঁর মেহমানদের জন্য যে আপ্যায়ন প্রস্তুত রাখেন, সেদিকে আমল করুন, জোর করে গেলানো খাবারের দিকে নয়।"
+  },
+  "37:84": {
+    "reflectionEn": "Before Ibrahim says a word to his father, the Qur'an names what he brought to his Lord: a sound heart. Sound from what? From giving Allah partners, and from doubt. From the desires that stop a person seeing the truth and acting on it. Some early readers looked at his tongue too: he never cursed anything. Others looked at his dealings: a heart clear of cheating people and envying them, which is why he counselled them, starting with his father. I tend to check my beliefs and stop there. This verse asks me to check more. What comes out of my mouth when I am angry? What stirs in me when someone else is given more? And do I counsel the people closest to me, or only judge them?",
+    "reflectionBn": "বাবার সঙ্গে একটি কথা বলার আগেই কুরআন জানিয়ে দেয়, ইবরাহীম (আঃ) রবের কাছে কী নিয়ে এসেছিলেন: সুস্থ অন্তর। কিসের থেকে সুস্থ? আল্লাহর সঙ্গে শরিক করা থেকে, সংশয় থেকে। আর সেই কামনা থেকে, যা মানুষকে সত্য চিনতে দেয় না, চিনলেও সে পথে চলতে দেয় না। আগের যুগের কেউ কেউ নজর দিয়েছেন তাঁর জিহ্বার দিকে: তিনি কখনো কোনো কিছুকে লানত করেননি। কেউ নজর দিয়েছেন মানুষের সঙ্গে তাঁর লেনদেনের দিকে: মানুষকে ঠকানো আর হিংসা থেকে মুক্ত অন্তর। সেজন্যই তিনি মানুষকে নসিহত করেছেন, শুরু করেছেন নিজের বাবাকে দিয়ে। আমি সাধারণত নিজের আকীদা যাচাই করেই থেমে যাই। এ আয়াত আরও গভীরে দেখতে বলে। রাগের মাথায় আমার মুখ থেকে কী বের হয়? অন্য কেউ বেশি পেলে আমার ভেতরে কী জাগে? আর কাছের মানুষদের আমি কি নসিহত করি, নাকি শুধু বিচার করে যাই?",
+    "pointsEn": [
+      "Which is hardest for me to keep out of my heart: something I set beside Allah, a doubt I never settle, or a desire that keeps me from doing what I already know?",
+      "When I am angry with a person, an animal or even a thing, what comes out of my mouth, and what does it say about the heart behind it?",
+      "Is there someone whose good fortune I quietly resent, or someone I have short-changed and called it just business?",
+      "Have I counselled the people nearest to me, gently and for Allah's sake, or have I only judged them from a distance?",
+      "When I hear of someone's sins, do I hurry to pronounce on the state of their heart, or leave that to Allah?"
+    ],
+    "pointsBn": [
+      "অন্তর থেকে কোনটা দূরে রাখা আমার জন্য সবচেয়ে কঠিন: আল্লাহর পাশে বসানো কিছু, কখনো না মেটানো কোনো সংশয়, নাকি এমন কোনো কামনা যা জানা কাজটাও করতে দেয় না?",
+      "কোনো মানুষ, পশু, এমনকি কোনো জিনিসের উপর রেগে গেলে আমার মুখ থেকে কী বের হয়? আর সে কথা পেছনের অন্তর সম্পর্কে কী জানায়?",
+      "কারও সৌভাগ্যে কি আমি মনে মনে জ্বলি? কাউকে কি কম দিয়ে ঠকিয়েছি, আর নাম দিয়েছি নিছক ব্যবসা?",
+      "কাছের মানুষদের কি আমি আল্লাহর জন্য, নরম ভাষায় নসিহত করেছি, নাকি দূর থেকে শুধু তাদের বিচার করেছি?",
+      "কারও গুনাহের কথা শুনলে আমি কি তার অন্তরের অবস্থা নিয়ে রায় দিতে তাড়াহুড়া করি, নাকি সেটা আল্লাহর হাতে ছেড়ে দিই?"
+    ],
+    "lessonEn": "A sound heart shows beyond itself: no partner or doubt within, no cursing on the tongue, no cheating or envy in dealings, and sincere counsel for those nearest.",
+    "lessonBn": "সুস্থ অন্তর নিজের বাইরেও ধরা পড়ে: ভেতরে শিরক বা সংশয় নেই, জিহ্বায় লানত নেই, লেনদেনে ঠকানো বা হিংসা নেই, আর কাছের মানুষদের জন্য আছে আন্তরিক নসিহত।"
   }
 };
 
