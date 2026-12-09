@@ -43419,6 +43419,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take every question about your faith to Allah's Book, which He set out in detail, before anyone else's opinion, and let His word be the verdict you wait for.",
     "lessonBn": "দ্বীনের প্রতিটি প্রশ্ন আর কারও মতামতের আগে নিয়ে যান আল্লাহর কিতাবের কাছে, যা তিনি খুলে খুলে বর্ণনা করেছেন, আর তাঁর কথাকেই সেই রায় মানুন যার অপেক্ষায় আপনি থাকেন।"
+  },
+  "6:127": {
+    "reflectionEn": "After a chest opened to Islam and a path laid out straight, the promise comes in ten Arabic words: for them is the Home of Peace with their Lord, and He is their protecting friend because of what they used to do. \"For them\" looks back to a people who remember, who hear the signs set out in detail and let those signs change their direction. The home is named for peace: no grief enters it, no fear, no harm, and its people are greeted there with peace. It is kept with their Lord, not handed over in this world. Yet before anyone reaches it, He is already their protector. Am I among those who remember? And whose care am I walking under today?",
+    "reflectionBn": "ইসলামের জন্য খুলে দেওয়া বুক আর সোজা করে বিছানো পথের কথার পর প্রতিশ্রুতিটা আসে আরবিতে মাত্র দশ শব্দে: তাদের জন্য রবের কাছে আছে শান্তির ঘর, আর তাদের আমলের কারণে তিনিই তাদের অভিভাবক। 'তাদের জন্য' কথাটা ফিরে তাকায় সেই লোকদের দিকে, যারা উপদেশ নেয়। বিশদ করে বলা নিদর্শন শুনে যারা নিজেদের চলার দিক বদলে ফেলে। ঘরটার নাম রাখা হয়েছে শান্তি দিয়ে। সেখানে দুঃখ ঢোকে না, ভয় ঢোকে না, কোনো ক্ষতি পৌঁছায় না, আর সেখানকার বাসিন্দাদের অভ্যর্থনা হয় সালামে। ঘরটা জমা আছে রবের কাছে, এই দুনিয়ায় হাতে তুলে দেওয়া হয়নি। তবু সেখানে পৌঁছানোর আগেই তিনি তাদের অভিভাবক। আমি কি উপদেশ নেওয়া লোকদের একজন? আজ আমি কার তত্ত্বাবধানে পথ চলছি?",
+    "pointsEn": [
+      "When a verse reminds me of something, do I let it change my direction, or do I only agree with it and carry on?",
+      "What am I hoping this world will give me that only the Home of Peace can give?",
+      "Where in my life am I walking crooked, and what would keeping to the straight path look like there this week?",
+      "Do I live as someone whose protector is Allah, turning to Him for help before I turn to anyone else?",
+      "When I say salam to someone, do I remember that the same word names the home I am asking for?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত যখন আমাকে কিছু মনে করিয়ে দেয়, আমি কি সে অনুযায়ী দিক বদলাই, নাকি শুধু মাথা নেড়ে আগের মতোই চলতে থাকি?",
+      "দুনিয়ার কাছে আমি এমন কী আশা করে বসে আছি, যা কেবল শান্তির ঘরই দিতে পারে?",
+      "জীবনের কোন জায়গায় আমি বাঁকা পথে হাঁটছি? এ সপ্তাহে সেখানে সরল পথে থাকা দেখতে কেমন হবে?",
+      "আমি কি এমন মানুষের মতো বাঁচি, যার অভিভাবক আল্লাহ? অন্য কারও কাছে যাওয়ার আগে কি তাঁর কাছেই সাহায্য চাই?",
+      "কাউকে সালাম দেওয়ার সময় কি মনে পড়ে, এই একই শব্দে সেই ঘরের নাম, যা আমি চেয়ে যাচ্ছি?"
+    ],
+    "lessonEn": "Remember the signs and walk the straight path with them, take Allah as your protector now, and look for full peace only in the home He keeps for you.",
+    "lessonBn": "নিদর্শন থেকে উপদেশ নিন আর সেই আলোয় সরল পথে চলুন, এখনই আল্লাহকে অভিভাবক বলে আঁকড়ে ধরুন, আর পূর্ণ শান্তি খুঁজুন কেবল সেই ঘরে, যা তিনি আপনার জন্য রেখে দিয়েছেন।"
   }
 };
 

@@ -9171,6 +9171,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:127": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Straight Path Leads",
+          "bn": "সরল পথ যেখানে নিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Two verses earlier, Allah describes the chest He opens to Islam and the chest He makes tight. Then 6:126 says: this is the path of your Lord, straight, and We have set out the signs in detail for a people who remember. This verse names where that path leads, in ten Arabic words: for them is the Home of Peace with their Lord, and He is their Wali because of what they used to do.",
+            "bn": "দুই আয়াত আগে আল্লাহ বলেছেন, কারও বুক তিনি ইসলামের জন্য খুলে দেন, কারও বুক করে দেন সংকীর্ণ। এরপর ৬:১২৬ আয়াত বলে: এটাই তোমার রবের পথ, একেবারে সোজা, আর যারা উপদেশ নেয় তাদের জন্য আমি নিদর্শনগুলো বিশদ করে বলে দিয়েছি। এ আয়াত জানিয়ে দেয় পথটা কোথায় গিয়ে পৌঁছায়। আরবিতে মাত্র দশটি শব্দ: তাদের জন্য তাদের রবের কাছে আছে শান্তির ঘর, আর তাদের আমলের কারণে তিনিই তাদের ওয়ালী।"
+          },
+          {
+            "en": "Lahum, for them, points back to someone, and the commentators name the same people. At-Tabari says it means those who remember Allah's signs, take lesson from them and are certain of what they point to, His oneness and the prophethood of Muhammad ﷺ, and so believe. Al-Qurtubi and the Muyassar both write: for those who remember. Ma'arif al-Qur'an describes them as people who hear the Qur'an's advice with an open mind and accept it.",
+            "bn": "লাহুম, অর্থাৎ তাদের জন্য। কাদের জন্য, তাফসীরকারেরা একই লোকদের কথা বলেন। তাবারীর ব্যাখ্যায় এরা সেই মানুষ, যারা আল্লাহর নিদর্শন মনে রাখে, তা থেকে শিক্ষা নেয়, আর নিদর্শনগুলো যে দিকে ইশারা করে তাতে দৃঢ় বিশ্বাস রাখে: আল্লাহর একত্ব আর মুহাম্মাদ ﷺ-এর নবুওয়াত। ফলে তারা ঈমান আনে। কুরতুবী ও মুয়াসসার দুজনেই লেখেন: উপদেশ গ্রহণকারীদের জন্য। মাআরিফুল কুরআনের বর্ণনায় এরা খোলা মনে কুরআনের নসীহত শোনে এবং তা মেনে নেয়।"
+          },
+          {
+            "en": "So the promise is tied to a quality that 6:126 has just named, not to a lineage or a name. The surah also keeps the two outcomes close. Verse 6:122 has already set the one given light against the one left in darkness, and straight after this verse, 6:128 turns to the Day of Gathering and the Fire. Here the home is described first, and the warning follows it.",
+            "bn": "প্রতিশ্রুতিটা তাই বাঁধা একটা গুণের সঙ্গে, যার কথা ৬:১২৬ আয়াত এইমাত্র বলেছে। কোনো বংশ বা নামের সঙ্গে নয়। সূরাটি দুই পরিণতিকে পাশাপাশি রাখে। ৬:১২২ আয়াতে আলো পাওয়া মানুষ আর অন্ধকারে আটকে থাকা মানুষকে আগেই মুখোমুখি দাঁড় করানো হয়েছে। আর এ আয়াতের ঠিক পরে ৬:১২৮ চলে যায় হাশরের দিন আর জাহান্নামের কথায়। এখানে আগে ঘরের বর্ণনা, তারপর সতর্কবাণী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dar, Salam and a Wali",
+          "bn": "দার, সালাম আর ওয়ালী"
+        },
+        "p": [
+          {
+            "en": "Dar is a home or abode, the place where a person settles; Ma'arif al-Qur'an glosses it that way. Salam carries both peace and safety, and the commentators divide over which is meant here. 'Inda rabbihim, with their Lord, places the home with Him rather than in the world the first listeners stood in. Then wa-huwa waliyyuhum: and He is their Wali, a word the commentators render as helper, protector, keeper and the guardian who takes charge.",
+            "bn": "দার মানে ঘর বা আবাস, যেখানে মানুষ থিতু হয়। মাআরিফুল কুরআন শব্দটির অর্থ এভাবেই দিয়েছে। সালাম শব্দে শান্তি আর নিরাপত্তা দুটোই আছে। এখানে কোনটি উদ্দেশ্য, তা নিয়ে তাফসীরকারদের মত আলাদা। ইনদা রাব্বিহিম, তাদের রবের কাছে: ঘরটা রাখা আছে তাঁর কাছে, প্রথম শ্রোতারা যে দুনিয়ায় দাঁড়িয়ে ছিল সেখানে নয়। তারপর ওয়া হুয়া ওয়ালিয়্যুহুম: আর তিনিই তাদের ওয়ালী। তাফসীরকারেরা শব্দটির অর্থ করেন সাহায্যকারী, রক্ষাকারী, হেফাজতকারী আর দায়িত্ব কাঁধে নেওয়া অভিভাবক।"
+          },
+          {
+            "en": "The root of wali runs through this stretch of the surah. In 6:121 the devils inspire their awliya', their allies, to dispute with the believers. In 6:128 the allies of the jinn from among mankind speak on the Day of Gathering, and in 6:129 Allah makes some wrongdoers allies of others for what they used to earn, a close echo of this verse's ending. Between them stands this verse, where Allah Himself is the Wali. The passage keeps asking whose protection a person lives under.",
+            "bn": "ওয়ালী শব্দের মূল ধাতু এ অংশজুড়ে বারবার ফিরে আসে। ৬:১২১ আয়াতে শয়তানেরা তাদের আউলিয়া, অর্থাৎ দোসরদের মনে কথা ঢেলে দেয়, যাতে তারা মুমিনদের সঙ্গে তর্ক করে। ৬:১২৮ আয়াতে হাশরের দিন জিনদের মানুষ দোসরেরা কথা বলে। ৬:১২৯ আয়াতে আল্লাহ বলেন, জালিমদের উপার্জনের কারণে তিনি তাদের একদলকে আরেক দলের দোসর বানিয়ে দেন। এর শেষ অংশ এ আয়াতের শেষ অংশেরই কাছাকাছি প্রতিধ্বনি। এদের মাঝখানে এ আয়াত, যেখানে স্বয়ং আল্লাহ ওয়ালী। গোটা অংশ ঘুরে ফিরে একটাই প্রশ্ন করে: মানুষ কার আশ্রয়ে বাঁচছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Peace Names the Home",
+          "bn": "ঘরের নামে কার সালাম"
+        },
+        "p": [
+          {
+            "en": "The first reading takes as-Salam as a name of Allah. At-Tabari says so in his own voice, then cites as-Suddi with his chain: Allah is as-Salam, and the dar is Paradise. Al-Baghawi reports it as the view of most of the mufassirun. Ma'arif al-Qur'an records it from Ibn Abbas (RA): Salam is a name of Allah, and Dar as-Salam is His abode. Al-Qurtubi explains the phrase with a comparison: Paradise is the abode of Allah, as the Ka'ba is called the House of Allah.",
+            "bn": "প্রথম ব্যাখ্যায় আস-সালাম আল্লাহর একটি নাম। তাবারী নিজের কথায় তা বলেন, তারপর সনদসহ সুদ্দীর বক্তব্য আনেন: আল্লাহই আস-সালাম, আর দার মানে জান্নাত। বাগাভী এটিকে অধিকাংশ মুফাসসিরের মত বলে উল্লেখ করেন। মাআরিফুল কুরআন মতটি ইবন আব্বাস (রাঃ) থেকে আনে: সালাম আল্লাহর নাম, আর দারুস সালাম মানে তাঁর ঘর। কুরতুবী একটা তুলনা দিয়ে বিষয়টা বোঝান। কাবাকে যেমন বায়তুল্লাহ, আল্লাহর ঘর বলা হয়, জান্নাতও তেমনি আল্লাহর ঘর।"
+          },
+          {
+            "en": "The second reading takes salam as salama, safety. Al-Qurtubi allows it as a second meaning: the abode in which a person is safe from every harm. Al-Baghawi gives it under \"it is said\": the abode of safety from harms, so called because whoever enters it is safe from trials and calamities. The Muyassar writes it into its paraphrase, the abode of safety and security from everything disliked, and as-Sa'di explains the name the same way. The Qur'an itself lists as-Salam among Allah's names in 59:23.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় সালাম মানে সালামা, অর্থাৎ নিরাপত্তা। কুরতুবী একে দ্বিতীয় সম্ভাব্য অর্থ হিসেবে রাখেন: এমন ঘর, যেখানে সব বিপদ থেকে নিরাপদ থাকা যায়। বাগাভী 'বলা হয়' কথাটি দিয়ে এ মত আনেন: বিপদ থেকে নিরাপত্তার ঘর। এমন নামের কারণ, যে সেখানে ঢোকে সে সব পরীক্ষা আর মুসিবত থেকে বেঁচে যায়। মুয়াসসার তার সরল ব্যাখ্যাতেই এ অর্থ বসিয়ে দেয়: সব অপছন্দনীয় জিনিস থেকে নিরাপত্তা ও নিশ্চিন্ততার ঘর। সা'দীও নামটির ব্যাখ্যা দেন এভাবেই। আর আস-সালাম যে আল্লাহর নাম, কুরআন নিজেই ৫৯:২৩ আয়াতে তা জানিয়েছে।"
+          },
+          {
+            "en": "A third explanation, also given by al-Baghawi under \"it is said\", holds that the home is named for a greeting: every state in it is joined to salam. Al-Baghawi reports the first view as the majority's and adds the other two without choosing; at-Tabari gives only the first. Ma'arif al-Qur'an, having set out both of the first two, remarks that the sense comes to the same: the abode of the One who is Peace is a place of peace.",
+            "bn": "তৃতীয় একটি ব্যাখ্যাও বাগাভী 'বলা হয়' দিয়ে আনেন। এ মতে ঘরের নাম এসেছে এক অভিবাদন থেকে, কারণ সেখানকার প্রতিটি অবস্থার সঙ্গে সালাম জড়িয়ে আছে। বাগাভী প্রথম মতকে অধিকাংশের মত বলে জানান, বাকি দুটি আনেন কোনোটিকে বেছে না নিয়ে। তাবারী আনেন শুধু প্রথমটি। মাআরিফুল কুরআন প্রথম দুটি মত উল্লেখ করে মন্তব্য করে, শেষ পর্যন্ত অর্থ একই দাঁড়ায়। যিনি নিজেই সালাম, তাঁর ঘর তো শান্তিরই জায়গা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe on the Road, Safe Inside",
+          "bn": "পথে নিরাপদ, ঘরেও নিরাপদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ties the name to the verse before. Allah called Paradise the Home of Peace here, he says, because of their safety on the road they travelled, the straight path that follows the footsteps and ways of the prophets. Just as they were kept safe from the harms of crookedness, they arrived at the abode of safety. Verse 6:126 had just called the path of your Lord mustaqim, straight, and he reads the destination's name as matching the road.",
+            "bn": "ইবন কাসীর নামটিকে আগের আয়াতের সঙ্গে জুড়ে দেন। তাঁর ব্যাখ্যায় আল্লাহ এখানে জান্নাতকে শান্তির ঘর বলেছেন, কারণ যে পথে তারা চলেছে সে পথে তারা নিরাপদ ছিল। সেটা সিরাতুল মুস্তাকীম, যা নবীদের পদচিহ্ন আর তাঁদের রীতি ধরে চলে। বাঁকা পথের বিপদ থেকে তারা যেমন বেঁচে ছিল, তেমনি গিয়ে পৌঁছেছে নিরাপত্তার ঘরে। ৬:১২৬ আয়াত এইমাত্র রবের পথকে মুস্তাকীম, সোজা বলেছে। ইবন কাসীর গন্তব্যের নামে সেই পথেরই মিল দেখেন।"
+          },
+          {
+            "en": "He does not drop the other reading. On wa-huwa waliyyuhum his gloss runs: and as-Salam, who is Allah, is their Wali, their keeper, helper and supporter. So the commentator who explains the home's name by the travellers' safety still takes as-Salam to be Allah in the very next clause. Readings that other books list as alternatives sit side by side in his few lines, and a reader need not feel forced to give up either one.",
+            "bn": "অন্য ব্যাখ্যাটিও তিনি ফেলে দেন না। ওয়া হুয়া ওয়ালিয়্যুহুম অংশের ব্যাখ্যায় তিনি লেখেন: আর আস-সালাম, যিনি আল্লাহ, তিনিই তাদের ওয়ালী, তাদের হেফাজতকারী, সাহায্যকারী ও সহায়। অর্থাৎ যে তাফসীরকার ঘরের নাম ব্যাখ্যা করলেন পথিকদের নিরাপত্তা দিয়ে, তিনিই পরের বাক্যে আস-সালাম বলতে আল্লাহকে বোঝালেন। অন্য কিতাবে যে দুটি মত বিকল্প হিসেবে আসে, তাঁর কয়েক লাইনে তারা পাশাপাশি বসে আছে। পাঠককে তাই কোনো একটি ছেড়ে দিতে বাধ্য মনে করার দরকার নেই।"
+          },
+          {
+            "en": "As-Sa'di dwells on what the name implies. Paradise is called the Home of Peace, he writes, because it is free of every fault, harm and murkiness, of worry, grief and everything else that spoils enjoyment. It follows that its bliss is complete beyond what describers can describe, with nothing above it left for a wisher to wish for, a bliss of spirit, heart and body, where they have what souls desire and eyes delight in, and where they remain for ever.",
+            "bn": "নামটির ভেতরে কী আছে, সা'দী তা নিয়ে থামেন। তিনি লেখেন, জান্নাতকে শান্তির ঘর বলা হয়েছে, কারণ সেখানে কোনো খুঁত নেই, বিপদ নেই, ঘোলাটে কিছু নেই। দুশ্চিন্তা নেই, দুঃখ নেই, আনন্দ নষ্ট করার মতো কিছুই নেই। এর অনিবার্য ফল, সেখানকার নিয়ামত পরিপূর্ণতার শেষ সীমায়। বর্ণনাকারীরা তা বর্ণনা করতে পারে না, আকাঙ্ক্ষাকারীরা এর বেশি কিছু চাইতেও পারে না। এ নিয়ামত রূহের, অন্তরের আর দেহের। মন যা চায় আর চোখ যাতে জুড়ায় সবই সেখানে তাদের জন্য, আর সেখানে তারা থাকবে চিরকাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Peace Spoken at Every Threshold",
+          "bn": "প্রতিটি দুয়ারে সালামের ধ্বনি"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi supports the third explanation with the Qur'an's own descriptions, and they are worth reading in order. At the entrance: enter it in peace, secure (15:46). The angels come in to them from every gate: peace be upon you (13:23 and 13:24). Inside they hear no idle talk, only the word peace, peace (56:25 and 56:26). Their greeting there is peace (14:23). And peace, a word from a merciful Lord (36:58). The Book attaches salam to the home at every stage.",
+            "bn": "তৃতীয় ব্যাখ্যার পক্ষে বাগাভী কুরআনেরই কয়েকটি বর্ণনা আনেন। ক্রম ধরে পড়লে ছবিটা পরিষ্কার হয়। প্রবেশের মুহূর্তে বলা হবে: শান্তি ও নিরাপত্তার সঙ্গে এতে প্রবেশ করো (১৫:৪৬)। ফেরেশতারা প্রতিটি দরজা দিয়ে এসে বলবেন: তোমাদের উপর সালাম (১৩:২৩ ও ১৩:২৪)। ভেতরে তারা কোনো অনর্থক কথা শুনবে না, শুনবে কেবল সালাম আর সালাম (৫৬:২৫ ও ৫৬:২৬)। সেখানে তাদের অভিবাদন সালাম (১৪:২৩)। আর দয়াময় রবের পক্ষ থেকে বাণী: সালাম (৩৬:৫৮)। প্রতিটি ধাপে কুরআন এ ঘরের সঙ্গে সালাম জুড়ে দেয়।"
+          },
+          {
+            "en": "The same name occurs once more in the Book, in 10:25: Allah invites to the Home of Peace and guides whom He wills to a straight path. There too the home and the straight path are named in one breath, as they are here across 6:126 and 6:127. In one verse the invitation goes out to everyone; in the other the home is promised to those who answered it by remembering. Read together, they describe one journey from its call to its end.",
+            "bn": "কুরআনে এই নাম আরেকবার এসেছে, ১০:২৫ আয়াতে: আল্লাহ শান্তির ঘরের দিকে ডাকেন, আর যাকে চান সরল পথে চালান। সেখানেও ঘর আর সরল পথের কথা এক নিঃশ্বাসে, যেমন এখানে ৬:১২৬ ও ৬:১২৭ আয়াতে। এক আয়াতে দাওয়াত সবার জন্য খোলা। অন্য আয়াতে ঘরের প্রতিশ্রুতি তাদের জন্য, যারা উপদেশ নিয়ে সে ডাকে সাড়া দিয়েছে। দুটো মিলিয়ে পড়লে একটাই সফরের ছবি পাওয়া যায়, ডাক থেকে শুরু করে গন্তব্য পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Safe With Their Lord",
+          "bn": "রবের কাছে নিরাপদে রাখা"
+        },
+        "p": [
+          {
+            "en": "'Inda rabbihim, with their Lord, is read in two ways. Ibn Kathir and the Muyassar take it as time: with their Lord on the Day of Resurrection, when the promise is delivered. Al-Qurtubi takes it as a guarantee: the home is madmuna lahum 'indahu, assured for them with Him, and He brings them to it by His favour. The first reading tells the believer when, and the second tells him how secure the promise is while he waits.",
+            "bn": "ইনদা রাব্বিহিম, তাদের রবের কাছে: কথাটার দুই রকম পাঠ আছে। ইবন কাসীর ও মুয়াসসার একে সময় হিসেবে পড়েন: কিয়ামতের দিন, রবের কাছে, যখন প্রতিশ্রুতি পূরণ হবে। কুরতুবী একে পড়েন নিশ্চয়তা হিসেবে: ঘরটা মাদমূনা লাহুম ইনদাহু, তাঁর কাছে তাদের জন্য জামানত হয়ে আছে, আর নিজের অনুগ্রহে তিনিই তাদের সেখানে পৌঁছে দেবেন। প্রথম পাঠ মুমিনকে জানায় কখন। দ্বিতীয়টি জানায়, অপেক্ষার এই সময়টায় প্রতিশ্রুতিটা কতটা নিরাপদ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives both. The phrase may mean that this home cannot be cashed at once in this world and will be received on the Day of Qiyamah, or that the promise cannot be false, because the Lord is its guarantor and it lies safe with Him. It adds that only the Lord, with whom this treasure is kept, knows its blessings. Total peace, it says, is never reached in this passing world, not even by the greatest of the prophets.",
+            "bn": "মাআরিফুল কুরআন দুটোই রাখে। এর অর্থ হতে পারে, এই ঘর দুনিয়াতে নগদ হাতে আসে না, পাওয়া যাবে কিয়ামতের দিন। আবার অর্থ হতে পারে, প্রতিশ্রুতিটা মিথ্যা হতে পারে না, কারণ রব নিজেই এর জামিন, আর তা তাঁর কাছে নিরাপদে রাখা আছে। সঙ্গে আরেকটা কথা যোগ করে: যাঁর কাছে এ ভান্ডার রাখা, এর নিয়ামতের খবর কেবল সেই রবই জানেন। তার মতে পূর্ণ শান্তি এই নশ্বর দুনিয়ায় কেউ পায় না, সবচেয়ে বড় নবীরাও নন।"
+          },
+          {
+            "en": "Ma'arif then goes further, and the suggestion is its own. On the second meaning, it says, receiving the home need not wait for the Last Day: Allah may give whom He wills a taste of it in this life, by shielding them from hardship or by setting the next life's blessings so clearly before them that worldly pain seems small. It links this to one possible explanation of 55:46, two gardens for whoever fears standing before his Lord, and keeps the promise itself fixed in the Hereafter.",
+            "bn": "এরপর মাআরিফুল কুরআন আরেক ধাপ এগোয়, আর এ ইঙ্গিতটা তার নিজের। দ্বিতীয় অর্থ ধরলে, তার কথায়, এ ঘরের স্বাদ পেতে কিয়ামত পর্যন্ত অপেক্ষা জরুরি নয়। আল্লাহ যাকে চান দুনিয়াতেই এর কিছু স্বাদ দিতে পারেন। হয় কষ্ট থেকে তাকে আগলে রেখে, নয়তো আখিরাতের নিয়ামত তার চোখের সামনে এত স্পষ্ট করে দিয়ে যে দুনিয়ার কষ্ট তুচ্ছ মনে হয়। এর সঙ্গে সে ৫৫:৪৬ আয়াতের একটি সম্ভাব্য ব্যাখ্যা জোড়ে: যে রবের সামনে দাঁড়ানোর ভয় রাখে, তার জন্য দুটি বাগান। তবে মূল প্রতিশ্রুতিকে সে আখিরাতেই স্থির রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Takes Charge",
+          "bn": "যিনি দায়িত্ব কাঁধে নেন"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa waliyyuhum. At-Tabari glosses it with a single word, nasir: Allah is the helper of these people who remember His signs. Al-Qurtubi gives helper and aider, Ibn Kathir keeper, helper and supporter, and the Muyassar helper and keeper. As-Sa'di reads more into it: the Wali is He who takes charge of managing and nurturing them, is gentle with them in all their affairs, helps them to obey Him, and eases every means that leads to His love.",
+            "bn": "ওয়া হুয়া ওয়ালিয়্যুহুম। তাবারী এক শব্দে এর অর্থ দেন: নাসির, সাহায্যকারী। অর্থাৎ যারা আল্লাহর নিদর্শন মনে রাখে, আল্লাহ তাদের সাহায্যকারী। কুরতুবী বলেন সাহায্যকারী ও সহায়ক, ইবন কাসীর বলেন হেফাজতকারী, সাহায্যকারী ও সহায়, আর মুয়াসসার বলে সাহায্যকারী ও হেফাজতকারী। সা'দী আরও গভীরে যান। তাঁর মতে ওয়ালী তিনি, যিনি তাদের সব বিষয় সামলানো আর লালন করার দায়িত্ব নেন। সব কাজে তাদের প্রতি কোমল থাকেন, নিজের আনুগত্যে তাদের সাহায্য করেন, আর তাঁর ভালোবাসার দিকে নিয়ে যায় এমন প্রতিটি উপায় তাদের জন্য সহজ করে দেন।"
+          },
+          {
+            "en": "As-Sa'di then sets the opposite case beside it. Whoever turns away from his Master and follows his own desire, he writes, has the devil given power over him; the devil takes charge of him and ruins his religion and his world. That is the other wilaya this passage keeps naming. Al-Baghawi records from al-Husayn ibn al-Fadl a reading that spreads the care over two worlds: Allah takes charge of them here by tawfiq, granting success in doing right, and in the next world by recompense.",
+            "bn": "এরপর সা'দী উল্টো ছবিটা পাশে রাখেন। তিনি লেখেন, যে নিজের মাওলা থেকে মুখ ফিরিয়ে নিজের খেয়ালখুশির পেছনে ছোটে, শয়তানকে তার উপর চাপিয়ে দেওয়া হয়। শয়তান তার দায়িত্ব নিয়ে নেয়, আর তার দ্বীন ও দুনিয়া দুটোই নষ্ট করে দেয়। এ অংশ বারবার যে অন্য অভিভাবকত্বের কথা বলছে, এটাই সেই অভিভাবকত্ব। বাগাভী হুসাইন ইবনুল ফাদল থেকে একটি ব্যাখ্যা আনেন, যেখানে এ তত্ত্বাবধান দুই জগতে ছড়ানো। দুনিয়াতে আল্লাহ তাদের দায়িত্ব নেন তাওফীক দিয়ে, অর্থাৎ ভালো কাজের সামর্থ্য দিয়ে, আর আখিরাতে প্রতিদান দিয়ে।"
+          },
+          {
+            "en": "Bima kanu ya'malun, because of what they used to do. At-Tabari reads it as recompense for the obedience they did and the pleasure of Allah they pursued. The Muyassar and as-Sa'di both say: because of their righteous deeds. Ibn Kathir says the same, then completes the sentence: as recompense for their righteous deeds He took charge of them and gave them Paradise, by His favour and generosity. The verse names the deeds, and the commentators name the favour as well; both halves belong together.",
+            "bn": "বিমা কানূ ইয়া'মালূন, তারা যা করত তার কারণে। তাবারীর ব্যাখ্যায় এটা তাদের আনুগত্যের প্রতিদান, আর আল্লাহর সন্তুষ্টির খোঁজে তারা যে পথ ধরেছিল তার বিনিময়। মুয়াসসার ও সা'দী দুজনেই বলেন: তাদের নেক আমলের কারণে। ইবন কাসীরও একই কথা বলেন, তারপর বাক্যটা পূর্ণ করেন: তাদের নেক আমলের প্রতিদান হিসেবে তিনি তাদের দায়িত্ব নিয়েছেন আর জান্নাত দিয়েছেন, নিজের অনুগ্রহ ও দানশীলতায়। আয়াত আমলের কথা বলে, তাফসীরকারেরা সঙ্গে অনুগ্রহের কথাও বলেন। দুটো অংশ একসঙ্গেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living as Those Who Remember",
+          "bn": "উপদেশ নেওয়া মানুষের পথচলা"
+        },
+        "p": [
+          {
+            "en": "The verse attaches its promise to a description, and the description can be lived. The people of 6:126 are those who remember: they hear the signs set out in detail and let them change where they walk. Ibn Kathir's reading adds a measure for the road itself. Of each habit and each choice a person can ask whether it keeps to the way the prophets walked or bends from it, since on his reading the safety of the home answers the safety of the road.",
+            "bn": "আয়াতটি প্রতিশ্রুতিকে বেঁধেছে একটা বর্ণনার সঙ্গে, আর সে বর্ণনা জীবনে আনা যায়। ৬:১২৬ আয়াতের মানুষেরা উপদেশ নেয়। বিশদ করে বলা নিদর্শন তারা শোনে, আর সে অনুযায়ী নিজেদের চলার পথ বদলায়। ইবন কাসীরের ব্যাখ্যা পথটা মাপার একটা মানদণ্ডও দেয়। প্রতিটি অভ্যাস, প্রতিটি সিদ্ধান্তের বেলায় নিজেকে জিজ্ঞেস করা যায়: এটা কি নবীদের হাঁটা পথে আছে, নাকি সেখান থেকে বেঁকে গেছে? কারণ তাঁর ব্যাখ্যায় ঘরের নিরাপত্তা আসলে পথের নিরাপত্তারই জবাব।"
+          },
+          {
+            "en": "The verse also names no person. It promises the home to a description, not to a list, so no one may assign the Home of Peace to a particular living person, and no one is told here who will miss it. The reader's work is to make the description true of himself, and to leave everyone else's end with the Lord who keeps the home and knows who will enter it.",
+            "bn": "আয়াতে কারও নামও নেই। ঘরের প্রতিশ্রুতি দেওয়া হয়েছে একটা বর্ণনাকে, কোনো তালিকাকে নয়। তাই জীবিত কোনো নির্দিষ্ট মানুষের নামে শান্তির ঘর লিখে দেওয়ার অধিকার কারও নেই। কে সেখানে পৌঁছাবে না, সে খবরও এখানে কাউকে দেওয়া হয়নি। পাঠকের কাজ বর্ণনাটা নিজের জীবনে সত্য করে তোলা। বাকি সবার পরিণতি ছেড়ে দিতে হবে সেই রবের হাতে, যাঁর কাছে ঘরটা রাখা, আর যিনি জানেন কে তাতে প্রবেশ করবে।"
+          },
+          {
+            "en": "None of the tafsirs consulted on this verse brings a hadith on it. A general narration, not attached to the verse, shares its key word. Thawban (RA) reported in Sahih Muslim (591) that when the Messenger of Allah ﷺ finished his prayer, he asked forgiveness three times and said: O Allah, You are as-Salam and from You is peace; blessed are You, Possessor of majesty and honour. (our translation) The dua calls on Allah by the name as-Salam, whichever reading of this verse a reader prefers.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস আনেনি। তবে একটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়, কিন্তু আয়াতের মূল শব্দটি তাতে আছে। সহীহ মুসলিমে (৫৯১) সাওবান (রাঃ) বর্ণনা করেছেন, রাসূলুল্লাহ ﷺ সালাত শেষ করে তিনবার ইস্তিগফার করতেন, তারপর বলতেন: হে আল্লাহ, তুমিই আস-সালাম, তোমার কাছ থেকেই শান্তি। তুমি বরকতময়, হে মহিমা ও সম্মানের অধিকারী। আয়াতের যে ব্যাখ্যাই পাঠক বেছে নিন, এ দোয়ায় আল্লাহকে ডাকা হয় আস-সালাম নামে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:128": {
     "sections": [
       {
