@@ -50111,6 +50111,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who created you is the One who guides you; look to Him for direction in every part of life, and credit Him, not yourself, when you find the way.",
     "lessonBn": "যিনি আপনাকে সৃষ্টি করেছেন, তিনিই আপনাকে পথ দেখান। জীবনের প্রতিটি ক্ষেত্রে দিশার জন্য তাঁর দিকে তাকান, আর পথ খুঁজে পেলে কৃতিত্ব নিজেকে নয়, তাঁকেই দিন।"
+  },
+  "26:113": {
+    "reflectionEn": "The chiefs had their objection ready: the people following Nuh were the lowest, men of humble trades and no standing. He does not defend their pasts or vouch for their hearts. He says something shorter: their account is only upon my Lord, if you could perceive. What they did and what they carry inside is for the One who sees what is hidden. His own task is to deliver the message; each of them will answer for his own deeds. The sentence closes a ledger the chiefs wanted opened, and it hands a question back to me. When I size someone up by their work or their past, whose account am I trying to settle, and how much attention is left for mine?",
+    "reflectionBn": "সর্দারদের আপত্তি তৈরিই ছিল: নূহের অনুসারীরা সমাজের সবচেয়ে নিচু লোক, সামান্য পেশার মানুষ, কোনো মর্যাদা নেই। তিনি তাদের অতীতের পক্ষে সাফাই গান না, তাদের অন্তরের জামিনও হন না। তিনি আরও ছোট একটা কথা বলেন: তাদের হিসাব তো কেবল আমার রবের দায়িত্বে, যদি তোমরা বুঝতে! তারা কী করেছে আর ভেতরে কী লুকিয়ে রাখে, তা গোপন সবকিছু যিনি দেখেন তাঁর কাছে। নূহের নিজের কাজ বার্তা পৌঁছে দেওয়া। আর প্রত্যেকে জবাব দেবে নিজের আমলের। এক বাক্যে তিনি সেই খাতা বন্ধ করে দেন, যা সর্দাররা খুলতে চাইছিল। আর প্রশ্নটা ফিরে আসে আমার দিকে। কারও পেশা বা অতীত দেখে যখন তাকে মেপে ফেলি, তখন কার হিসাব মেটাতে বসেছি? আর নিজের হিসাবের জন্য কতটুকু মনোযোগ বাকি থাকে?",
+    "pointsEn": [
+      "Whose past have I held against them recently, as if their account were mine to close?",
+      "When someone new turns toward the good, is my first thought to welcome them or to look into where they came from?",
+      "What might I be failing to perceive about the people I look down on?",
+      "Which person's trade, income or standing have I quietly treated as a verdict on their worth?",
+      "If my own deeds were set beside the faults I notice in others, which would I be readier to answer for?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কার অতীতকে আমি তার বিরুদ্ধে ধরে রেখেছি, যেন তার হিসাব মিটিয়ে দেওয়ার ভার আমার?",
+      "নতুন কেউ ভালোর দিকে ফিরলে আমার প্রথম ভাবনা কী হয়: তাকে কাছে টেনে নেওয়া, নাকি সে কোথা থেকে এসেছে তা খুঁজে দেখা?",
+      "যাদের আমি ছোট চোখে দেখি, তাদের সম্পর্কে কোন জিনিসটা হয়তো আমি বুঝতেই পারছি না?",
+      "কার পেশা, আয় বা সামাজিক অবস্থানকে আমি নিঃশব্দে তার মূল্যের রায় বানিয়ে ফেলেছি?",
+      "অন্যের যে দোষগুলো আমার চোখে পড়ে, তার পাশে যদি আমার নিজের আমল রাখা হয়, কোনটার জবাব দিতে আমি বেশি প্রস্তুত?"
+    ],
+    "lessonEn": "Leave other people's reckoning with Allah. Welcome those who answer the truth without auditing their pasts, and keep your attention on the account you yourself will give.",
+    "lessonBn": "অন্যের হিসাবের ভার আল্লাহর হাতে ছেড়ে দিন। যারা সত্যের ডাকে সাড়া দেয়, তাদের অতীত ঘাঁটাঘাঁটি না করে কাছে টেনে নিন, আর মনোযোগ রাখুন সেই হিসাবে, যা আপনাকে নিজেকে দিতে হবে।"
   }
 };
 

@@ -7843,6 +7843,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:113": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reply in Seven Words",
+          "bn": "সাতটি শব্দে পুরো জবাব"
+        },
+        "p": [
+          {
+            "en": "In hisabuhum illa 'ala rabbi, law tash'urun: their account is only upon my Lord, if you could perceive. The verse is seven Arabic words, and it is the second half of a reply. In 26:111 the chiefs of Nuh's people said they would not believe in him while the lowest were following him. Nuh (AS) answered in 26:112 with a disclaimer, and what is my knowledge of what they used to do? Then comes this verse, which names who does hold the account he has just declined to open.",
+            "bn": "ইন হিসাবুহুম ইল্লা আলা রাব্বী, লাও তাশউরূন: তাদের হিসাব তো কেবল আমার রবের দায়িত্বে, যদি তোমরা বুঝতে! আরবিতে আয়াতটি সাতটি শব্দের, আর এটি একটি জবাবের দ্বিতীয় অর্ধেক। ২৬:১১১ আয়াতে নূহ (আঃ)-এর কওমের সর্দাররা বলেছিল, সবচেয়ে নিচু লোকেরা যখন তোমার অনুসরণ করছে, তখন আমরা তোমার উপর ঈমান আনব কী করে? ২৬:১১২ আয়াতে নূহ (আঃ) প্রথমে নিজের জ্ঞানের সীমা টেনে দেন: তারা কী করত, সে খবর আমি কী করে জানব? তারপর এই আয়াত। যে হিসাব তিনি খুলতে রাজি হননি, তা কার হাতে আছে, সেটা এখানে তিনি জানিয়ে দেন।"
+          },
+          {
+            "en": "Al-Baghawi and al-Muyassar both open by turning in into ma, the plain negative: their account is not, except upon my Lord. A negative followed by illa leaves the account in a single place. Ibn Kathir's Arabic quotes this verse together with 26:114, and I am not one to drive away the believers, as a single reply, and adds that it is as though the chiefs had asked Nuh to send the believers away so that they could follow him, and he refused. That refusal belongs to 26:114.",
+            "bn": "বাগাভী ও মুয়াসসার দুজনেই শুরুতে 'ইন'-কে সাধারণ না-বোধক 'মা' দিয়ে ব্যাখ্যা করেন: তাদের হিসাব আর কারও উপর নয়, কেবল আমার রবের উপর। না-বোধক শব্দের পরে 'ইল্লা' এলে হিসাবটা একটিমাত্র জায়গায় গিয়ে আটকে যায়। ইবন কাসীরের আরবি তাফসীরে এ আয়াত আর ২৬:১১৪ আয়াত, অর্থাৎ 'মুমিনদের তাড়িয়ে দেওয়া আমার কাজ নয়', একসঙ্গে একটিমাত্র জবাব হিসেবে এসেছে। তিনি যোগ করেন, মনে হয় সর্দাররা চেয়েছিল নূহ মুমিনদের দূরে সরিয়ে দিন, তাহলে তারা তাঁর অনুসরণ করবে। তিনি তা মানেননি। সেই প্রত্যাখ্যান ২৬:১১৪ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds, Faith and the Hidden",
+          "bn": "আমল, ঈমান আর অন্তরের গোপন"
+        },
+        "p": [
+          {
+            "en": "What does the account contain? Al-Muyassar answers in one line. Their reckoning for recompense, on their deeds and their inner selves, a'malihim wa bawatinihim, rests only upon my Lord, al-muttali' 'ala as-sara'ir, the One acquainted with what is kept secret. He names two things. The first is what a person did, which others sometimes see. The second is what a person is inside, which nobody else sees at all. The chiefs had sorted the believers into the lowest, and al-Muyassar places both halves of that judgement beyond their reach.",
+            "bn": "এই হিসাবে কী কী আছে? মুয়াসসার এক কথায় উত্তর দেন। প্রতিদানের জন্য তাদের আমল আর তাদের ভেতরের অবস্থা, আ'মালিহিম ওয়া বাওয়াতিনিহিম, এর হিসাব নেওয়া কেবল আমার রবের কাজ, যিনি আল-মুত্তালি' আলাস সারাইর, সব গোপন বিষয় যাঁর জানা। এখানে তিনি দুটি জিনিসের নাম নেন। একটি হলো মানুষ কী করেছে, যা অন্যরা কখনো কখনো দেখতে পায়। অন্যটি হলো মানুষ ভেতরে কেমন, যা আর কেউ একেবারেই দেখে না। সর্দাররা মুমিনদের ফেলে দিয়েছিল সবচেয়ে নিচু লোকের কাতারে। মুয়াসসার সেই রায়ের দুটি অংশকেই তাদের নাগালের বাইরে সরিয়ে দেন।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss is close to it but not the same: in their deeds and their faith, fi a'malihim wa imanihim. At-Tabari's whole comment on the verse is a short report through Hajjaj from Ibn Jurayj: huwa a'lamu bima fi nufusihim, He knows best what is in their souls. The three are not at odds. Al-Qurtubi sets faith beside deeds. Ibn Jurayj leaves deeds aside and speaks only of what lies within. Al-Muyassar joins the outward and the inward under a single reckoning, and gives it to the One who sees both.",
+            "bn": "কুরতুবীর ব্যাখ্যা এর কাছাকাছি, তবে হুবহু এক নয়: তাদের আমল ও তাদের ঈমানের ব্যাপারে, ফী আ'মালিহিম ওয়া ঈমানিহিম। এ আয়াতে তাবারীর পুরো আলোচনা একটি ছোট বর্ণনা, হাজ্জাজের সূত্রে ইবন জুরাইজ থেকে: হুয়া আ'লামু বিমা ফী নুফূসিহিম, তাদের অন্তরে কী আছে তা তিনিই সবচেয়ে ভালো জানেন। তিনটি ব্যাখ্যার মধ্যে বিরোধ নেই। কুরতুবী আমলের পাশে ঈমানকে রাখেন। ইবন জুরাইজ আমলের কথা না তুলে শুধু ভেতরের কথা বলেন। মুয়াসসার বাইরের আর ভেতরের দুটিকেই একই হিসাবের মধ্যে আনেন, আর সে হিসাব তুলে দেন তাঁর হাতে, যিনি দুটিই দেখেন।"
+          },
+          {
+            "en": "As-Sa'di puts it most briefly of all: a'maluhum wa hisabuhum 'ala Allah, their deeds and their reckoning are upon Allah. Then, without a pause, he writes the other half of the division: innama 'alayya at-tabligh, upon me is only the conveying. In his reading the verse sorts two loads and assigns each to its bearer. The reckoning of every believer is carried by Allah. The delivery of the message is carried by Nuh (AS). He does not take up the first, and the second is the whole of his task.",
+            "bn": "সা'দী সবচেয়ে সংক্ষেপে বলেন: আ'মালুহুম ওয়া হিসাবুহুম আলাল্লাহ, তাদের আমল আর তাদের হিসাব আল্লাহর উপর। তারপর না থেমেই তিনি ভাগের বাকি অর্ধেকটা লেখেন: ইন্নামা আলাইয়াত তাবলীগ, আমার উপর কেবল পৌঁছে দেওয়ার দায়িত্ব। তাঁর পাঠে আয়াতটি দুটি বোঝা আলাদা করে প্রত্যেকটি তার বাহকের কাঁধে তুলে দেয়। প্রত্যেক মুমিনের হিসাবের ভার আল্লাহর। বার্তা পৌঁছানোর ভার নূহ (আঃ)-এর। প্রথমটি তিনি নিজের কাঁধে তোলেন না, আর দ্বিতীয়টিই তাঁর পুরো দায়িত্ব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Wage, Their Account",
+          "bn": "তাঁর পারিশ্রমিক, তাদের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Read the speech from its start and the same construction appears twice. In 26:109 Nuh (AS) said, in ajriya illa 'ala rabbi l-'alamin, my wage is only upon the Lord of the worlds. In 26:113 he says, in hisabuhum illa 'ala rabbi, their account is only upon my Lord. The negative, the exception and the preposition 'ala all return; only the thing placed upon the Lord has changed. First it was what he himself was owed for his work. Now it is the reckoning of what his followers did.",
+            "bn": "ভাষণটি শুরু থেকে পড়লে একই গঠন দুবার চোখে পড়ে। ২৬:১০৯ আয়াতে নূহ (আঃ) বলেছিলেন, ইন আজরিয়া ইল্লা আলা রাব্বিল আলামীন, আমার পারিশ্রমিক কেবল বিশ্বজগতের রবের কাছে। ২৬:১১৩ আয়াতে বলছেন, ইন হিসাবুহুম ইল্লা আলা রাব্বী, তাদের হিসাব কেবল আমার রবের দায়িত্বে। না-বোধক 'ইন', ব্যতিক্রমের 'ইল্লা' আর 'আলা' অব্যয়, সবই ফিরে এসেছে। বদলেছে শুধু রবের উপর রাখা জিনিসটা। আগে ছিল নিজের কাজের বিনিময়ে তাঁর প্রাপ্য। এবার তাঁর অনুসারীদের আমলের হিসাব।"
+          },
+          {
+            "en": "Surah Hud keeps the same pairing inside a single verse. In 11:29 Nuh (AS) says, my reward is not but from Allah, in ajriya illa 'ala Allah, and goes straight on: and I am not one to drive away those who have believed; indeed, they will meet their Lord. No commentary fetched for 26:113 draws this parallel; it rests on the wording alone. Read side by side, the verses show a messenger who hands both matters to his Lord: what he might take from people, and what he might hold against them.",
+            "bn": "সূরা হূদ একই জোড়া একটিমাত্র আয়াতের ভেতরে রেখেছে। ১১:২৯ আয়াতে নূহ (আঃ) বলেন, আমার পারিশ্রমিক কেবল আল্লাহর কাছে, ইন আজরিয়া ইল্লা আলাল্লাহ। তারপর সঙ্গে সঙ্গে বলেন: যারা ঈমান এনেছে তাদের আমি তাড়িয়ে দেব না, তারা অবশ্যই তাদের রবের সাক্ষাৎ পাবে। ২৬:১১৩ আয়াতের জন্য দেখা কোনো তাফসীর এই মিল দেখায়নি। মিলটা কেবল শব্দের। দুটি আয়াত পাশাপাশি পড়লে দেখা যায়, একজন রাসূল দুটি বিষয়ই তাঁর রবের হাতে তুলে দিচ্ছেন: মানুষের কাছ থেকে তিনি কী পেতে পারতেন, আর মানুষের বিরুদ্ধে কী ধরে রাখতে পারতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition Left Hanging",
+          "bn": "ঝুলিয়ে রাখা শর্ত"
+        },
+        "p": [
+          {
+            "en": "Law tash'urun: if you could perceive. A sentence that opens with law, if, normally goes on to say what would then follow. This one stops. Al-Qurtubi says so in as many words: the answer of law is left out, wa jawab law mahdhuf. Then he supplies it. Had you perceived that their account is with their Lord, you would not have faulted them for their trades, lama 'abtumuhum bi-sana'i'ihim. Al-Baghawi fills the gap with almost the same words, and glosses tash'urun as ta'lamun: if you knew that.",
+            "bn": "লাও তাশউরূন: যদি তোমরা বুঝতে! 'লাও', অর্থাৎ 'যদি' দিয়ে যে বাক্য শুরু হয়, সাধারণত তার পরে বলা থাকে তাহলে কী হতো। এ বাক্য সেখানেই থেমে যায়। কুরতুবী সরাসরি বলেন: 'লাও'-এর জবাব উহ্য, ওয়া জাওয়াবু লাও মাহযূফ। তারপর তিনি নিজেই সেটা পূরণ করেন। তোমরা যদি বুঝতে যে তাদের হিসাব তাদের রবের কাছে, তাহলে তাদের পেশা নিয়ে তাদের দোষ ধরতে না, লামা আবতুমূহুম বিসানাইয়িহিম। বাগাভী প্রায় একই কথায় ফাঁকটা ভরাট করেন। আর 'তাশউরূন'-এর অর্থ করেন 'তা'লামূন': যদি তোমরা তা জানতে।"
+          },
+          {
+            "en": "Al-Muyassar completes the sentence another way. Had you perceived that, he writes, you would not have said this speech, lama qultum hadha al-kalam. Al-Qurtubi and al-Baghawi point to something the chiefs had done, which was to find fault with the believers for the work they did. Al-Muyassar points to what the chiefs had said, the whole objection of 26:111. The two completions do not compete. The answer is left unspoken, and each commentator supplies it from the part of the chiefs' conduct he has in view.",
+            "bn": "মুয়াসসার বাক্যটা পূরণ করেন অন্যভাবে। তিনি লেখেন, তোমরা যদি এটা বুঝতে, তাহলে এ কথা বলতে না, লামা কুলতুম হাযাল কালাম। কুরতুবী ও বাগাভী আঙুল তোলেন সর্দারদের একটি কাজের দিকে: তারা মুমিনদের পেশা নিয়ে তাদের দোষ ধরছিল। মুয়াসসার আঙুল তোলেন সর্দারদের মুখের কথার দিকে, অর্থাৎ ২৬:১১১ আয়াতের পুরো আপত্তিটার দিকে। দুটি পূরণের মধ্যে কোনো টানাটানি নেই। জবাবটা না বলেই রেখে দেওয়া হয়েছে। সর্দারদের আচরণের যে দিকটা যাঁর চোখে পড়েছে, তিনি সেখান থেকেই তা পূরণ করেছেন।"
+          },
+          {
+            "en": "Al-Baghawi then records a further explanation, introduced with wa qila, and it is said: its meaning is, I did not know that Allah would guide them and send you astray, grant them success and forsake you. This explanation does not finish a missing clause. It speaks of what Nuh (AS) himself did not know, and the matter it names, guidance and its outcome, it places with Allah. Al-Baghawi gives both explanations and chooses neither, and they are left side by side here, as he leaves them.",
+            "bn": "এরপর বাগাভী আরেকটি ব্যাখ্যা উল্লেখ করেন, শুরুতে 'ওয়া কীলা', অর্থাৎ 'বলা হয়' জুড়ে দিয়ে। সে ব্যাখ্যায় অর্থ দাঁড়ায়: আমি জানতাম না যে আল্লাহ তাদের হিদায়াত দেবেন আর তোমাদের পথভ্রষ্ট করবেন, তাদের তাওফীক দেবেন আর তোমাদের সাহায্য থেকে বঞ্চিত করবেন। এ ব্যাখ্যা কোনো উহ্য অংশ পূরণ করে না। এখানে কথা হচ্ছে নূহ (আঃ) নিজে কী জানতেন না তা নিয়ে, আর যে বিষয়ের নাম আসে, অর্থাৎ হিদায়াত ও তার পরিণতি, তা রাখা হয় আল্লাহর হাতে। বাগাভী দুটি ব্যাখ্যাই দেন, কোনোটিকে বেছে নেন না। এখানেও দুটি পাশাপাশি রাখা হলো, যেমন তিনি রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tash'urun or Yash'urun",
+          "bn": "তাশউরূন, না ইয়াশউরূন"
+        },
+        "p": [
+          {
+            "en": "The verb was read in two ways. Al-Qurtubi gives tash'urun, with the letter ta, as the reading of the generality of readers, qira'at al-'amma, addressed to the disbelievers, and adds wa huwa az-zahir: it is the plain reading. It is the wording of the verse as quoted above. He then reports that Ibn Abi 'Abla and Muhammad ibn as-Samayfa' read law yash'urun, with the letter ya: if they could perceive. On that reading, he explains, it is as though Nuh (AS) were reporting about the disbelievers, having left off addressing them.",
+            "bn": "ক্রিয়াটি দুইভাবে পড়া হয়েছে। কুরতুবী 'তা' অক্ষর দিয়ে 'তাশউরূন' পাঠকে বলেন সাধারণ পাঠকদের পাঠ, কিরাআতুল আম্মা। এতে কাফিরদের সরাসরি সম্বোধন করা হচ্ছে। তিনি যোগ করেন, ওয়া হুয়ায যাহির: এটাই স্পষ্ট পাঠ। উপরে উদ্ধৃত আয়াতের শব্দও এটাই। এরপর তিনি জানান, ইবন আবী আবলা ও মুহাম্মাদ ইবনুস সামাইফা' পড়েছেন 'লাও ইয়াশউরূন', 'ইয়া' অক্ষর দিয়ে: যদি তারা বুঝত। তাঁর ব্যাখ্যায়, এ পাঠে মনে হয় নূহ (আঃ) কাফিরদের সম্বোধন ছেড়ে দিয়ে তাদের সম্পর্কে খবর দিচ্ছেন।"
+          },
+          {
+            "en": "For such a turn al-Qurtubi cites a parallel from 10:22: hatta idha kuntum fi l-fulki wa jarayna bihim, until, when you are in the ships and they sail with them. That sentence begins with you and moves to them before it ends. It is given here as al-Qurtubi gives it: a reported reading, not the recited text. On either reading the clause names the same lack. On the first the chiefs are told it to their faces; on the second it is said of them.",
+            "bn": "এমন মোড় ঘোরানোর নজির হিসেবে কুরতুবী ১০:২২ আয়াত উল্লেখ করেন: হাত্তা ইযা কুনতুম ফিল ফুলকি ওয়া জারাইনা বিহিম, এমনকি যখন তোমরা নৌযানে থাকো আর সেগুলো তাদের নিয়ে চলতে থাকে। বাক্যটা শুরু হয় 'তোমরা' দিয়ে, শেষ হওয়ার আগেই চলে যায় 'তারা'-তে। ভিন্ন পাঠটি এখানে কুরতুবীর মতোই রাখা হলো: বর্ণিত একটি পাঠ হিসেবে, তিলাওয়াতের পাঠ হিসেবে নয়। যে পাঠই ধরা হোক, বাক্যাংশটি একই ঘাটতির কথা বলে। প্রথম পাঠে সর্দারদের মুখের উপর তা বলা হচ্ছে, দ্বিতীয় পাঠে বলা হচ্ছে তাদের সম্পর্কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sufyan Answers With the Verse",
+          "bn": "আয়াত দিয়েই সুফিয়ানের জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes his note with a report introduced only by ruwiya, it is reported, and given without a chain or a source. A man asked Sufyan about a woman who had committed zina and killed her child, while she was a Muslim: is she to be declared, with certainty, of the Fire? Sufyan's whole reply was this verse: in hisabuhum illa 'ala rabbi, law tash'urun. Al-Qurtubi does not say which Sufyan is meant, and he gives nothing more about the exchange than the question and the answer.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন একটি বর্ণনা দিয়ে। শুরুতে শুধু 'রুউইয়া', অর্থাৎ 'বর্ণিত আছে', কোনো সনদ বা উৎসের উল্লেখ নেই। এক ব্যক্তি সুফিয়ানকে এক নারী সম্পর্কে জিজ্ঞেস করল, যে মুসলিম অবস্থায় যিনা করেছে এবং নিজের সন্তানকে হত্যা করেছে: তার ব্যাপারে কি নিশ্চিতভাবে বলা যায় যে সে জাহান্নামি? সুফিয়ানের পুরো জবাব ছিল এই আয়াত: ইন হিসাবুহুম ইল্লা আলা রাব্বী, লাও তাশউরূন। কোন সুফিয়ান, কুরতুবী তা বলেন না। প্রশ্ন আর জবাবের বাইরে এই কথোপকথনের আর কিছুই তিনি জানান না।"
+          },
+          {
+            "en": "It is a scholar's answer, not a hadith, and it is passed on here exactly as al-Qurtubi gives it. Its point is narrow. The question put to Sufyan was not whether what she had done was grave. It was whether anyone could pronounce on her final end, and Sufyan declined to pronounce. He declined by quoting a prophet's words about his own followers, and so the account of a Muslim woman became, in his answer, one more account that rests with the Lord and not with the person asked.",
+            "bn": "এটি একজন আলিমের জবাব, হাদীস নয়। কুরতুবী যেভাবে দিয়েছেন, এখানে হুবহু সেভাবেই রাখা হলো। এর বক্তব্য খুব সীমিত। সুফিয়ানকে জিজ্ঞেস করা হয়নি যে মহিলার কাজ গুরুতর কি না। জিজ্ঞেস করা হয়েছিল, তার শেষ পরিণতি নিয়ে কেউ চূড়ান্ত রায় দিতে পারে কি না। সুফিয়ান সে রায় দিতে রাজি হননি। আর রাজি না হওয়ার কথাটা বলেছেন একজন নবীর মুখের কথা দিয়ে, যা তিনি নিজের অনুসারীদের সম্পর্কে বলেছিলেন। এভাবে তাঁর জবাবে একজন মুসলিম নারীর হিসাবও হয়ে গেল আরেকটি হিসাব, যা রবের কাছে থাকে, প্রশ্নের জবাব যাঁকে দিতে হচ্ছে তাঁর কাছে নয়।"
+          },
+          {
+            "en": "The limits of the report need stating plainly. It does not make the deeds it names light, and it says nothing about any ruling attached to them in this world. It does not license anyone to pronounce on another person's final end. What Sufyan withheld from his questioner, he withholds from every reader. The verse he recited was first spoken about believers whom the chiefs called the lowest, and al-Qurtubi's report shows it being carried over to a believer whose sins were grave.",
+            "bn": "এ বর্ণনার সীমাটাও সোজাসুজি বলা দরকার। এতে উল্লেখ করা কাজগুলো হালকা হয়ে যায় না। দুনিয়াতে সেগুলোর সঙ্গে কোনো বিধান যুক্ত থাকলে সে বিষয়েও বর্ণনাটি কিছু বলে না। অন্য কারও শেষ পরিণতি নিয়ে রায় দেওয়ার অনুমতিও এটি কাউকে দেয় না। প্রশ্নকারীকে সুফিয়ান যে রায় দেননি, বর্ণনার প্রত্যেক পাঠকের কাছ থেকেও তিনি সেটা সরিয়ে রেখেছেন। তিনি যে আয়াত পড়েছিলেন, তা প্রথমে বলা হয়েছিল সেই মুমিনদের সম্পর্কে, যাদের সর্দাররা সবচেয়ে নিচু লোক বলেছিল। আর কুরতুবীর বর্ণনায় দেখা যায়, সেই আয়াতই টেনে আনা হয়েছে এমন এক মুমিনের ক্ষেত্রে, যার গুনাহ ছিল গুরুতর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hisab in Other Surahs",
+          "bn": "অন্য সূরায় 'হিসাব'"
+        },
+        "p": [
+          {
+            "en": "The Qur'an makes the same claim with the same word elsewhere. Surah al-Ghashiya ends at 88:26 with thumma inna 'alayna hisabahum: then indeed, upon Us is their account. In 6:52 the address is to the Prophet ﷺ: do not send away those who call upon their Lord morning and afternoon, seeking His face. The reason follows in the language of account: not upon you is anything of their account, and not upon them is anything of yours; so were you to send them away, you would be of the wrongdoers.",
+            "bn": "কুরআন অন্য জায়গাতেও একই শব্দে একই কথা বলে। সূরা গাশিয়া শেষ হয় ৮৮:২৬ আয়াতে: সুম্মা ইন্না আলাইনা হিসাবাহুম, তারপর তাদের হিসাব নেওয়া তো আমারই দায়িত্ব। ৬:৫২ আয়াতে সম্বোধন নবী ﷺ-কে: যারা সকাল-সন্ধ্যা তাদের রবকে ডাকে, তাঁর সন্তুষ্টি চায়, তাদের দূরে সরিয়ে দেবেন না। কারণটাও আসে হিসাবের ভাষায়: তাদের হিসাবের কিছুই আপনার উপর নয়, আর আপনার হিসাবের কিছুই তাদের উপর নয়। তাদের সরিয়ে দিলে আপনি জালিমদের মধ্যে গণ্য হবেন।"
+          },
+          {
+            "en": "Read together, 26:113, 6:52 and 88:26 hold to one line: the account rests upon Allah, and 6:52 adds in so many words that it does not rest upon the messenger. The commentaries fetched for 26:113 do not cite these verses, so they are joined here by their wording alone and by nothing a commentator said. None of those commentaries attaches a hadith to this verse either, and none is offered here.",
+            "bn": "২৬:১১৩, ৬:৫২ আর ৮৮:২৬ একসঙ্গে পড়লে একই কথা পাওয়া যায়: হিসাবের ভার আল্লাহর উপর। আর ৬:৫২ আয়াত স্পষ্ট করে যোগ করে, সে ভার রাসূলের উপর নয়। ২৬:১১৩ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলো এ আয়াতগুলোর উল্লেখ করেনি। তাই এখানে আয়াতগুলোকে জোড়া হয়েছে কেবল শব্দের মিল দেখে, কোনো মুফাসসিরের কথার ভিত্তিতে নয়। ওই তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Soul and Its Deed",
+          "bn": "প্রত্যেকের নিজের আমল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's gloss does not end with the division of loads. He has Nuh (AS) turn to the chiefs: wa antum da'uhum 'ankum, and you, leave them be. In kana ma ji'tukum bihi al-haqq fa-nqadu lahu: if what I have brought you is the truth, then submit to it. Wa kullun lahu 'amaluh: and each has his own deed. The objection about the followers is set aside, and the chiefs are handed back their own questions: what to do with the message, and with their own deeds.",
+            "bn": "সা'দীর ব্যাখ্যা বোঝা ভাগ করে দিয়েই থামে না। তাঁর ভাষ্যে নূহ (আঃ) সর্দারদের দিকে ফিরে বলেন: ওয়া আনতুম দাঊহুম আনকুম, আর তোমরা, তাদের নিয়ে মাথা ঘামিয়ো না। ইন কানা মা জি'তুকুম বিহিল হাক্ক ফানকাদূ লাহু: আমি যা নিয়ে এসেছি তা যদি সত্য হয়, তাহলে তার সামনে মাথা নত করো। ওয়া কুল্লুন লাহু আমালুহু: আর প্রত্যেকের জন্য তার নিজের আমল। অনুসারীদের নিয়ে আপত্তিটা এভাবে একপাশে সরে যায়। সর্দারদের হাতে ফিরিয়ে দেওয়া হয় সেই প্রশ্নগুলো, যার জবাব আসলে তাদেরই দেওয়ার কথা: বার্তাটা নিয়ে তারা কী করবে, আর নিজেদের আমল নিয়ে কী করবে।"
+          },
+          {
+            "en": "One limit must be stated plainly. The verse describes what the chiefs of Nuh's people said and how he answered them, in a story whose end the Qur'an itself tells. It licenses nothing against any living person or community. It does not make anyone today the heir of those chiefs, nor anyone the heir of the followers they looked down on, and it gives no one a phrase to throw at others. It offers the reader a question to put to oneself.",
+            "bn": "একটি সীমা সোজাসুজি বলে রাখা দরকার। আয়াতটি বর্ণনা করে নূহ (আঃ)-এর কওমের সর্দাররা কী বলেছিল আর তিনি কী জবাব দিয়েছিলেন, এমন এক কাহিনিতে যার শেষটা কুরআন নিজেই জানিয়েছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কাউকে এটি সেই সর্দারদের উত্তরসূরি বানায় না, আবার কাউকে সেই অবহেলিত অনুসারীদের উত্তরসূরিও বানায় না। অন্যের দিকে ছুড়ে মারার মতো কোনো বুলিও এটি কারও হাতে তুলে দেয় না। পাঠককে এটি দেয় নিজেকে করার মতো একটি প্রশ্ন।"
+          },
+          {
+            "en": "So put the question. When contempt for someone rises in you, for their work, their past or the company they keep, the verse says there is something you have not perceived: whose account you are trying to open. The account you can actually read is your own, and as-Sa'di's last words leave it in your hands. Leave the rest of the ledger closed. Welcome whoever answers the call, without first auditing where they came from, and spend the attention you save on the deeds you will be asked about.",
+            "bn": "তাহলে প্রশ্নটা করুন। কারও পেশা, অতীত বা সঙ্গীদের দেখে যখন তার প্রতি তাচ্ছিল্য জাগে, আয়াতটি বলে, এমন কিছু আছে যা আপনি বুঝতে পারছেন না: আপনি কার হিসাবের খাতা খুলতে বসেছেন। যে হিসাব আপনি সত্যিই পড়তে পারেন, তা আপনার নিজের। সা'দীর শেষ কথাগুলো সেটা আপনার হাতেই রেখে যায়। খাতার বাকিটা বন্ধ থাকুক। যে-ই সত্যের ডাকে সাড়া দিক, আগে সে কোথা থেকে এল তা খুঁটিয়ে না দেখে তাকে কাছে টেনে নিন। আর যে মনোযোগ বাঁচল, তা খরচ করুন সেই আমলের পেছনে, যার কথা আপনাকে জিজ্ঞেস করা হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "26:115": {
     "sections": [
       {
