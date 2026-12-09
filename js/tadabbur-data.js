@@ -47933,6 +47933,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Musa (AS) sought a brand from a fire and was called and drawn near by his Lord. Hear His recited words as speech addressed to you, and ask Him for nearness.",
     "lessonBn": "মূসা (আঃ) আগুন থেকে একটা জ্বলন্ত কাঠ আনতে গিয়েছিলেন, আর তাঁর রব তাঁকে ডেকে কাছে টেনে নিলেন। তাঁর তিলাওয়াত করা কালাম নিজের প্রতি সম্বোধন হিসেবে শুনুন, আর তাঁর কাছে নৈকট্য চেয়ে নিন।"
+  },
+  "19:80": {
+    "reflectionEn": "A man was sure of what he would be given after death: wealth and children, more than he had here. The reply takes the very things he spoke of and says Allah will inherit them. What he counted as his will pass on, as everything passes on, and he will arrive alone, with nothing walking beside him. The verb is gentle in sound and final in meaning. An heir receives what the owner could not keep. I also speak of things as mine: my money, my children, my name, my plans. Which of them do I talk about as if they will follow me? And what am I building that will still be with me when all of it has been handed back?",
+    "reflectionBn": "এক লোক নিশ্চিত ছিল, মৃত্যুর পরেও তাকে সম্পদ আর সন্তান দেওয়া হবে, এখানে যা আছে তার চেয়েও বেশি। জবাবে ঠিক সেই জিনিসগুলোই ধরা হলো যেগুলোর কথা সে বলেছিল, আর বলা হলো, আল্লাহই সেগুলোর উত্তরাধিকারী হবেন। যা সে নিজের বলে গুনত, তা হাতবদল হবে, যেমন সবকিছুই হয়। আর সে আসবে একা, পাশে কেউ থাকবে না। শব্দটা শুনতে নরম, অর্থে শেষ কথা। মালিক যা ধরে রাখতে পারেনি, ওয়ারিসের হাতে তা-ই যায়। আমিও তো অনেক কিছুকে আমার বলি: আমার টাকা, আমার সন্তান, আমার নাম, আমার পরিকল্পনা। এর কোনটার কথা আমি এমনভাবে বলি যেন তা আমার সঙ্গে যাবে? আর সব ফিরিয়ে দেওয়ার পরেও যা আমার সঙ্গে থাকবে, তেমন কী আমি গড়ছি?",
+    "pointsEn": [
+      "Which of my possessions do I speak about most, and do I speak of them as a trust or as something that is simply mine?",
+      "What claim about my own future, in this life or the next, have I made with more confidence than I have grounds for?",
+      "If everything I own passed to an heir tomorrow, what of my own would still be with me?",
+      "Do I measure my standing, or other people's, by wealth and children, the very things this verse says stay behind?",
+      "What one deed can I begin this week that I would want to bring with me when I come alone?"
+    ],
+    "pointsBn": [
+      "আমার কোন জিনিসের কথা আমি সবচেয়ে বেশি বলি? সেটাকে কি আমানত হিসেবে দেখি, নাকি শুধুই নিজের সম্পত্তি ভাবি?",
+      "এ দুনিয়া বা আখিরাতে নিজের ভবিষ্যৎ নিয়ে এমন কোন দাবি আমি করেছি, যার ভিত্তির চেয়ে আমার আত্মবিশ্বাস বেশি?",
+      "কাল যদি আমার সব সম্পদ ওয়ারিসের হাতে চলে যায়, তবু আমার নিজের বলতে কী থেকে যাবে?",
+      "নিজের বা অন্যের মর্যাদা কি আমি সম্পদ আর সন্তান দিয়ে মাপি, যে দুটো জিনিস এ আয়াতের কথায় পেছনে পড়ে থাকে?",
+      "একা যখন হাজির হব, তখন সঙ্গে রাখতে চাইব এমন কোন একটি আমল এ সপ্তাহেই শুরু করতে পারি?"
+    ],
+    "lessonEn": "Whatever you speak of as yours will pass back to Allah, and you will come to Him alone; invest now in the deeds that do not stay behind.",
+    "lessonBn": "যা কিছুকে আপনি নিজের বলেন, সবই আল্লাহর কাছে ফিরে যাবে, আর আপনি তাঁর কাছে আসবেন একা। তাই এখনই এমন আমলে মন দিন যা পেছনে পড়ে থাকে না।"
   }
 };
 

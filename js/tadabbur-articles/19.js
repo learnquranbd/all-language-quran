@@ -5399,6 +5399,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply Reaches Its End",
+          "bn": "জবাবের শেষ ধাপ"
+        },
+        "p": [
+          {
+            "en": "Wa narithuhu ma yaqulu wa ya'tina farda: and We will inherit from him what he speaks of, and he will come to Us alone. Five Arabic words close a reply that began at 19:77, where a man who disbelieved in Allah's verses said he would surely be given wealth and children. 19:78 put two questions to him. 19:79 answered with kalla, no, and promised that his words would be recorded and his punishment extended. This verse takes the substance of his claim and turns it the other way.",
+            "bn": "ওয়া নারিসুহু মা ইয়াকূলু ওয়া ইয়া'তীনা ফারদা: সে যা নিয়ে কথা বলে, আমি তার উত্তরাধিকারী হব, আর সে আমার কাছে আসবে একা। আরবিতে মাত্র পাঁচ শব্দ, অথচ এগুলো দিয়েই শেষ হচ্ছে সেই জবাব, যার শুরু ১৯:৭৭ আয়াতে। সেখানে আল্লাহর আয়াত অস্বীকারকারী এক লোক বলেছিল, তাকে অবশ্যই সম্পদ আর সন্তান দেওয়া হবে। ১৯:৭৮ আয়াত তাকে দুটি প্রশ্ন করেছে। ১৯:৭৯ আয়াত কাল্লা, অর্থাৎ কক্ষনো না, বলে জানিয়েছে, তার কথা লিখে রাখা হবে আর তার শাস্তি বাড়ানো হবে। এ আয়াত তার দাবির মূল বিষয়টাকেই ধরে উল্টো দিকে ঘুরিয়ে দেয়।"
+          },
+          {
+            "en": "The occasion is told at 19:78: Khabbab's report, in al-Bukhari, of a sword made for al-'As ibn Wa'il and never paid for. Ibn Kathir, in the abridged English, gives Imam Ahmad's wording of it, with the revelation running as far as the words he shall come to Us alone, and says the two Sahihs record it too. It is not retold here. What concerns this article is the verb chosen for the reply. The verse does not say We will take; it says We will inherit, narithu, and the commentators work to say what is inherited.",
+            "bn": "আয়াত নাযিলের প্রেক্ষাপট বলা হয়েছে ১৯:৭৮ আয়াতের আলোচনায়: বুখারীতে খাব্বাব (রাঃ)-এর বর্ণনা, আস ইবন ওয়াইলের জন্য একটি তলোয়ার বানানো হয়েছিল, যার দাম সে কখনো দেয়নি। ইবন কাসীর, সংক্ষিপ্ত ইংরেজি সংস্করণে, ইমাম আহমাদের শব্দে বর্ণনাটি এনে দেখান যে নাযিল হওয়া অংশ গিয়ে থেমেছে 'সে আমার কাছে আসবে একা' কথাটিতে, আর বলেন দুই সহীহ গ্রন্থেও এটি আছে। ঘটনাটা এখানে আবার বলা হবে না। এ লেখার বিষয় জবাবে বেছে নেওয়া ক্রিয়াটি। আয়াত বলেনি 'আমি নিয়ে নেব', বলেছে 'আমি উত্তরাধিকারী হব', নারিসু। কী উত্তরাধিকারে যায়, তাফসীরকারেরা সেটাই খুলে বলতে চেষ্টা করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glossed as Stripping Away",
+          "bn": "ছিনিয়ে নেওয়া অর্থে ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases the verse in Allah's voice: We strip this man, who said I will be given wealth and children in the Hereafter, of his wealth and his children; his wealth and his children become Ours and not his; and he comes to Us on the Day of Resurrection alone, with no wealth and no child. He adds that the people of interpretation said the same, and lists them. The verb in his gloss is naslubu, we strip, and its result is a transfer: yasiru lana, it becomes Ours.",
+            "bn": "তাবারী আয়াতটিকে আল্লাহর জবানিতেই খুলে বলেন: যে লোক বলেছিল 'আখিরাতে আমাকে সম্পদ আর সন্তান দেওয়া হবে', আমি তার কাছ থেকে তার সম্পদ আর সন্তান ছিনিয়ে নেব। তার সম্পদ আর সন্তান তার থাকবে না, আমার হয়ে যাবে। আর কিয়ামতের দিন সে আমার কাছে আসবে একা, সঙ্গে না থাকবে সম্পদ, না সন্তান। তিনি যোগ করেন, তাফসীরের আলেমরাও এমনটাই বলেছেন, তারপর তাঁদের বর্ণনাগুলো সাজিয়ে দেন। তাঁর ব্যাখ্যায় মূল ক্রিয়া নাসলুবু, আমরা ছিনিয়ে নিই। আর তার ফল হাতবদল: ইয়াসীরু লানা, তা আমাদের হয়ে যায়।"
+          },
+          {
+            "en": "Ibn Kathir uses the same verb. Of wealth and children, he writes, We strip him of it, the reverse of what he said. He claimed he would be given wealth and children in the Hereafter on top of what he had in this world; instead, in the Hereafter he is stripped of what he did have. Al-Qurtubi's first gloss is close, with one phrase added: We strip him of what We gave him in this world, of wealth and children. Before it was anything he could lose, it was something he had been given.",
+            "bn": "ইবন কাসীরও একই ক্রিয়া ব্যবহার করেন। তিনি লেখেন, সম্পদ আর সন্তান, আমি তার কাছ থেকে সেগুলো ছিনিয়ে নেব, যা সে বলেছিল ঠিক তার উল্টো। তার দাবি ছিল, দুনিয়াতে যা আছে তার ওপর আখিরাতে আরও সম্পদ ও সন্তান পাবে। বাস্তবে আখিরাতে দুনিয়ার সেই সম্পদটুকুও তার কাছ থেকে নিয়ে নেওয়া হবে। কুরতুবীর প্রথম ব্যাখ্যা প্রায় একই, শুধু একটি কথা বেশি: দুনিয়াতে আমি তাকে সম্পদ ও সন্তানের যা দিয়েছিলাম, তা ছিনিয়ে নেব। হারানোর আগে জিনিসগুলো ছিল তাকে দেওয়া দান।"
+          },
+          {
+            "en": "Al-Muyassar puts it in one line: We inherit his wealth and his child, and he comes to Us on the Day of Resurrection alone, with no wealth and no child. As-Sa'di reads the verb in the same way, and then has the man pass out of this world alone. Ma'arif al-Qur'an draws out the irony: it is foolish of him to talk of keeping his wealth and children in the Hereafter, since he must leave behind even what he has in this world, and all of it will revert to Allah.",
+            "bn": "মুয়াসসার একটি বাক্যেই বলে দেয়: আমি তার সম্পদ আর সন্তানের উত্তরাধিকারী হব, আর কিয়ামতের দিন সে আমার কাছে আসবে একা, সঙ্গে সম্পদও থাকবে না, সন্তানও না। সা'দীও ক্রিয়াটি এভাবেই বোঝেন, তারপর বলেন, লোকটি দুনিয়া ছেড়ে যাবে একা। মাআরিফুল কুরআন এর ভেতরের বিদ্রূপটা স্পষ্ট করে দেয়। আখিরাতে সম্পদ আর সন্তান ধরে রাখার কথা বলা তার বোকামি, কারণ দুনিয়াতে যা তার হাতে আছে তাও তাকে রেখে যেতে হবে। আর এর সবই ফিরে যাবে আল্লাহর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inherited Once He Is Gone",
+          "bn": "সে চলে গেলে যা হাতবদল হয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then sets a second reading beside his own, from Ibn 'Abbas and others: We inherit the wealth and the child after We have destroyed him. Here the inheritance happens as inheritance ordinarily does, at a death; what the man held passes on when he passes. Al-Baghawi frames it the same way: what he has of wealth and children, by Our destroying him and voiding his ownership. In this reading the inheriting comes at his death. His ownership simply ends, and what he spoke of goes on without him.",
+            "bn": "কুরতুবী এরপর নিজের ব্যাখ্যার পাশে আরেকটি ব্যাখ্যা রাখেন, ইবন আব্বাস (রাঃ) ও অন্যদের সূত্রে: তাকে ধ্বংস করার পর আমি তার সম্পদ আর সন্তানের উত্তরাধিকারী হব। এখানে উত্তরাধিকার ঘটে সাধারণ উত্তরাধিকারের মতোই, মৃত্যুর সময়। মানুষটা চলে গেলে তার হাতের জিনিসও হাতবদল হয়। বাগাভীও একই ভঙ্গিতে বলেন: তার কাছে যে সম্পদ ও সন্তান আছে, তাকে ধ্বংস করে আর তার মালিকানা বাতিল করে আমি সেগুলোর উত্তরাধিকারী হব। এ ব্যাখ্যায় উত্তরাধিকার ঘটে তার মৃত্যুতেই। তার মালিকানা স্রেফ ফুরিয়ে যায়, আর যা নিয়ে সে গর্ব করত, তা থেকে যায় তাকে ছাড়াই।"
+          },
+          {
+            "en": "Two reports under Ibn 'Abbas's name should be kept apart. At-Tabari and Ibn Kathir both carry one, through 'Ali ibn Abi Talha, that gives only the word narithuhu, We inherit from him, with nothing after it. A gloss that repeats the verse settles nothing, and nothing is built on it here. The fuller line, after We have destroyed him, is the one al-Qurtubi relays from Ibn 'Abbas and others, and he gives no chain for it. It is reported here as al-Qurtubi gives it, and no further.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর নামে আসা দুটি বর্ণনা আলাদা রাখা দরকার। তাবারী আর ইবন কাসীর দুজনেই আলী ইবন আবী তালহার সূত্রে একটি বর্ণনা আনেন, যাতে আছে শুধু নারিসুহু শব্দটি, অর্থাৎ আমি তার উত্তরাধিকারী হব, এর পরে আর কিছু নেই। আয়াতের শব্দই যে ব্যাখ্যায় ফিরে আসে, তা কিছুই মীমাংসা করে না, তাই এখানে তার ওপর কিছু দাঁড় করানো হয়নি। পূর্ণতর কথাটি, অর্থাৎ ধ্বংস করার পর, কুরতুবী আনেন ইবন আব্বাস (রাঃ) ও অন্যদের নামে, কোনো সনদ ছাড়া। এখানে কথাটি ঠিক ততটুকুই বলা হলো, যতটুকু কুরতুবী বলেছেন।"
+          },
+          {
+            "en": "The verb is not new to the surah. At 19:40 Allah says: Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned. The same verb, in the same first person plural, there takes in the whole earth and everyone on it. Here it is narrowed to one man and the things he named. Whichever reading of the timing is taken, what he spoke of as his own sat all along inside what was always going to be inherited.",
+            "bn": "এ সূরায় ক্রিয়াটি নতুন নয়। ১৯:৪০ আয়াতে আল্লাহ বলেছেন: পৃথিবী আর তার ওপর যারা আছে, সবার উত্তরাধিকারী তো আমিই, আর আমার কাছেই তাদের ফিরিয়ে আনা হবে। সেখানে একই ক্রিয়া, একই 'আমরা' রূপে, গোটা পৃথিবী আর তার সব বাসিন্দাকে ধরে নেয়। এখানে তা এসে ঠেকেছে একজন মানুষ আর তার মুখে বলা জিনিসগুলোতে। সময়ের ব্যাপারে যে ব্যাখ্যাই নেওয়া হোক, সে যাকে নিজের বলত, তা গোড়া থেকেই ছিল সেই বিশাল উত্তরাধিকারের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Talk, or What It Named",
+          "bn": "কথা, নাকি কথার বিষয়"
+        },
+        "p": [
+          {
+            "en": "The object of the verb is unexpected: not his wealth, but ma yaqulu, what he says. Mujahid, in two chains in at-Tabari and again in Ibn Kathir, answers directly: his wealth and his children, and that is what al-'As ibn Wa'il said. Qatada, through Ma'mar, gives ma 'indahu, what he has, and explains that this is his saying, I will surely be given wealth and children. Through another chain at-Tabari has Qatada gloss the whole verse briefly: no wealth for him and no child.",
+            "bn": "ক্রিয়াটির কর্ম এখানে অপ্রত্যাশিত। বলা হয়নি তার সম্পদ, বলা হয়েছে মা ইয়াকূলু, সে যা বলে। তাবারীর দুটি সনদে আর ইবন কাসীরে মুজাহিদ সরাসরি উত্তর দেন: তার সম্পদ আর তার সন্তান, আর এ কথাই বলেছিল আস ইবন ওয়াইল। কাতাদা, মা'মারের সূত্রে, বলেন মা ইন্দাহু, তার কাছে যা আছে। তিনি ব্যাখ্যা করেন, এটাই তার সেই কথা: 'আমাকে অবশ্যই সম্পদ আর সন্তান দেওয়া হবে।' আরেক সনদে তাবারী কাতাদার মুখে গোটা আয়াতের ছোট্ট ব্যাখ্যা আনেন: তার না থাকবে সম্পদ, না সন্তান।"
+          },
+          {
+            "en": "Qatada adds a note on wording: in the harf of Ibn Mas'ud the verse runs wa narithuhu ma 'indahu, and We inherit from him what he has. At-Tabari and Ibn Kathir both carry the note, and neither says more about it. It is reported as Ibn Mas'ud's harf, a wording recorded from his reading, and it is cited here only for the sense it gives, not as a recitation to follow. What it shows is how early readers took ma yaqulu: as the things he talked about, not the talk.",
+            "bn": "কাতাদা শব্দ নিয়ে একটি তথ্যও যোগ করেন: ইবন মাসউদ (রাঃ)-এর হারফে আয়াতটি এভাবে আছে, ওয়া নারিসুহু মা ইন্দাহু, তার কাছে যা আছে আমি তার উত্তরাধিকারী হব। তাবারী আর ইবন কাসীর দুজনেই তথ্যটি এনেছেন, কেউই এ নিয়ে আর কিছু বলেননি। এটি ইবন মাসউদ (রাঃ)-এর হারফ হিসেবে বর্ণিত, অর্থাৎ তাঁর পাঠ থেকে লিপিবদ্ধ একটি শব্দরূপ। এখানে তা আনা হলো কেবল অর্থ বোঝার জন্য, তিলাওয়াতে অনুসরণের পাঠ হিসেবে নয়। এ থেকে বোঝা যায়, আগের যুগের পাঠকেরা মা ইয়াকূলু বলতে বুঝতেন তার মুখে বলা জিনিসগুলো, মুখের কথাটা নয়।"
+          },
+          {
+            "en": "Al-Baghawi explains why the verse says what he says rather than naming the wealth. The man claimed he would have wealth and children in the Hereafter; Allah will not give them to him, and will give them to another. So, he writes, the inheriting goes back to what lies under the saying, not to the saying itself. The words are only a label, and what is inherited is what the label pointed at. A boast is answered not by refuting the sentence but by disposing of its contents.",
+            "bn": "আয়াতে সম্পদের নাম না নিয়ে কেন 'সে যা বলে' বলা হলো, বাগাভী তার ব্যাখ্যা দেন। লোকটির দাবি ছিল, আখিরাতে তার সম্পদ আর সন্তান থাকবে। আল্লাহ সেগুলো তাকে দেবেন না, দেবেন অন্য কাউকে। তাই, বাগাভীর ভাষায়, উত্তরাধিকার গিয়ে পড়ে কথার আড়ালে থাকা জিনিসের ওপর, কথাটার ওপর নয়। শব্দগুলো কেবল একটা নাম, আর উত্তরাধিকারে যায় সেই নাম যা বোঝাত। গর্বের জবাব তাই বাক্যটা খণ্ডন করে নয়, বাক্যের ভেতরের জিনিসগুলোর ব্যবস্থা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Accounts, None Settled",
+          "bn": "পাঁচ ব্যাখ্যা, মীমাংসা ছাড়াই"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the commentators fetched for this verse give five accounts of the phrase. First, the wealth and children he had are stripped from him and become Allah's: at-Tabari, Mujahid, Ibn Kathir, al-Muyassar, as-Sa'di. Second, they are inherited after Allah destroys him: Ibn 'Abbas and others in al-Qurtubi, and al-Baghawi. Third, what he wished for in the Hereafter is withheld from him and given to others; al-Qurtubi records this under the words it is said, naming the others as Muslims, and al-Baghawi's reasoning about the saying runs the same way.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, পাশাপাশি রাখলে কথাটির পাঁচটি ব্যাখ্যা পাওয়া যায়। প্রথমটি: তার হাতে থাকা সম্পদ আর সন্তান ছিনিয়ে নেওয়া হবে, সেগুলো আল্লাহর হয়ে যাবে। এ মত তাবারী, মুজাহিদ, ইবন কাসীর, মুয়াসসার আর সা'দীর। দ্বিতীয়টি: আল্লাহ তাকে ধ্বংস করার পর সেগুলোর উত্তরাধিকারী হবেন। কুরতুবীতে এটি ইবন আব্বাস (রাঃ) ও অন্যদের মত, আর বাগাভীরও। তৃতীয়টি: আখিরাতে সে যা চেয়েছিল, তা তাকে না দিয়ে অন্যদের দেওয়া হবে। কুরতুবী এটি আনেন 'বলা হয়' বলে, আর অন্যরা বলতে মুসলিমদের বোঝান। বাগাভীর 'কথা'-সংক্রান্ত যুক্তিও একই দিকে যায়।"
+          },
+          {
+            "en": "Fourth, al-Baghawi records, again under it is said, that the phrase means We preserve what he says until We requite him for it. The preceding verse also has ma yaqulu, with the verb We will record; al-Baghawi does not connect the two, and gives this view only second place. Fifth, Ibn Zayd, in at-Tabari and Ibn Kathir, widens the object: what he gathered of the world and what he did in it. On this reading not only his possessions but his works are taken in.",
+            "bn": "চতুর্থটি: বাগাভী আবারও 'বলা হয়' বলে আনেন, কথাটির অর্থ হলো, সে যা বলে আমি তা সংরক্ষণ করব, যতক্ষণ না এর প্রতিফল তাকে দিই। আগের আয়াতেও মা ইয়াকূলু আছে, সেখানে ক্রিয়া 'আমি লিখে রাখব'। তবে বাগাভী দুটিকে জোড়া দেননি, আর এ মতকে রেখেছেন দ্বিতীয় স্থানে। পঞ্চমটি: তাবারী আর ইবন কাসীরে ইবন যায়দ কর্মের পরিধি বাড়িয়ে দেন: দুনিয়াতে সে যা জমিয়েছে আর সেখানে যা করেছে। এ ব্যাখ্যায় শুধু তার সম্পত্তি নয়, তার কাজকর্মও এর ভেতরে পড়ে।"
+          },
+          {
+            "en": "These accounts are not ranked here. At-Tabari says the people of interpretation said as he did, and his chains bear that out for the first. Al-Qurtubi and al-Baghawi each give their own gloss before the others; al-Qurtubi marks the third with it is said, and al-Baghawi the fourth. Ibn Zayd's account widens rather than contradicts. The real difference lies between taking away what the man had and withholding what he hoped for, and the sources keep both, as this article does.",
+            "bn": "এখানে ব্যাখ্যাগুলোর কোনো ক্রম ঠিক করে দেওয়া হচ্ছে না। তাবারী বলেন, তাফসীরের আলেমরা তাঁর মতোই বলেছেন, আর প্রথম ব্যাখ্যার বেলায় তাঁর সনদগুলো সে কথার সাক্ষ্য দেয়। কুরতুবী আর বাগাভী দুজনেই আগে নিজের ব্যাখ্যা দেন, তারপর অন্যগুলো। কুরতুবী তৃতীয়টির গায়ে লাগান 'বলা হয়', বাগাভী লাগান চতুর্থটির গায়ে। ইবন যায়দের ব্যাখ্যা অন্যগুলোর বিরোধী নয়, বরং পরিসর বাড়ায়। আসল পার্থক্য দুটি কথার মাঝে: লোকটির যা ছিল তা কেড়ে নেওয়া, নাকি সে যা আশা করেছিল তা না দেওয়া। তাফসীরগুলো দুটোই রেখেছে, এ লেখাও তাই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arriving Without an Escort",
+          "bn": "সঙ্গীহীন হাজিরা"
+        },
+        "p": [
+          {
+            "en": "Wa ya'tina farda: and he will come to Us alone. At-Tabari has him alone, with no wealth with him and no child; Qatada and al-Muyassar say the same, and al-Baghawi places it on the Day of Resurrection, without wealth or child. Al-Qurtubi adds a third absence: munfaridan, by himself, with no wealth, no child and no clan to help him. As-Sa'di lists no wealth, no family, no supporters and no aides, and then names what he will meet: grievous torment and painful punishment, the requital of his like among the wrongdoers.",
+            "bn": "ওয়া ইয়া'তীনা ফারদা: আর সে আমার কাছে আসবে একা। তাবারীর ব্যাখ্যায় সে একা, সঙ্গে না সম্পদ, না সন্তান। কাতাদা আর মুয়াসসারও একই কথা বলেন, আর বাগাভী একে কিয়ামতের দিনের সঙ্গে জুড়ে দেন: সম্পদও নেই, সন্তানও নেই। কুরতুবী তৃতীয় একটি শূন্যতা যোগ করেন: মুনফারিদান, নিঃসঙ্গ, না সম্পদ, না সন্তান, না এমন গোষ্ঠী যারা তাকে সাহায্য করবে। সা'দী তালিকা দেন: সম্পদ নেই, পরিবার নেই, সমর্থক নেই, সহযোগী নেই। তারপর বলেন কী তার সামনে আসবে: কঠিন আযাব আর যন্ত্রণাদায়ক শাস্তি, তার মতো জালিমদের যা প্রাপ্য।"
+          },
+          {
+            "en": "Ibn Zayd's gloss, in at-Tabari and Ibn Kathir, is the most complete: alone from all of that, with not a little and not a lot following him. The word farda returns at 19:95, said there of everyone in the heavens and the earth, and is explored at that verse alongside 6:94 and 26:88 and 26:89. Here it is said of one man, and its edge is the contrast with what he expected. He expected to be given more than he had. He arrives with nothing he can call his.",
+            "bn": "তাবারী আর ইবন কাসীরে ইবন যায়দের ব্যাখ্যাই সবচেয়ে পূর্ণ: এ সবকিছু থেকে বিচ্ছিন্ন, একা, অল্প বা বেশি কিছুই তার পিছু নেবে না। ফারদা শব্দটি আবার আসে ১৯:৯৫ আয়াতে, সেখানে আসমান ও যমীনের সবার সম্পর্কে। সে আয়াতের আলোচনায় শব্দটি দেখা হয়েছে ৬:৯৪, ২৬:৮৮ ও ২৬:৮৯ আয়াতের পাশে রেখে। এখানে কথাটা একজন মানুষকে নিয়ে, আর এর ধার আসে তার প্রত্যাশার সঙ্গে বৈপরীত্য থেকে। সে আশা করেছিল যা আছে তার চেয়েও বেশি পাবে। অথচ সে হাজির হয় এমন অবস্থায় যে নিজের বলার মতো কিছুই তার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Claim, One Answer",
+          "bn": "একটি দাবি, একটি জবাব"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs fetched for this verse attaches a hadith to it beyond the occasion already given at 19:78, so no further narration is offered here. Mujahid names the man as al-'As ibn Wa'il, and the report from Khabbab names him too; the commentators fetched here name no one else under this verse and widen it to no group. What the verse says, it says about a claim one man made about the next life, and about the answer that the Qur'an gave to it.",
+            "bn": "এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই, ১৯:৭৮ আয়াতে বলা প্রেক্ষাপটের বাইরে, এর সঙ্গে আর কোনো হাদীস যুক্ত করেনি। তাই এখানে আর কোনো বর্ণনা আনা হচ্ছে না। মুজাহিদ লোকটির নাম বলেছেন আস ইবন ওয়াইল, খাব্বাব (রাঃ)-এর বর্ণনাতেও তার নাম আছে। এখানে দেখা তাফসীরকারেরা এ আয়াতের অধীনে আর কারও নাম নেননি, কোনো দলের ওপরও কথাটা ছড়িয়ে দেননি। আয়াতটি যা বলে, তা বলে একজন মানুষের আখিরাত নিয়ে করা একটিমাত্র দাবি আর তার জবাবে কুরআনের কথা নিয়ে।"
+          },
+          {
+            "en": "So this should be said plainly. The verse describes what the text describes: one man's boast about the Hereafter and Allah's reply to it. It licenses nothing against any living person or any community, nor against anyone descended from him, and it gives no one the right to say of another that his wealth will be stripped from him or that he will arrive alone into punishment. That verdict belongs to Allah, spoken about one claim. A reader's share in the verse is the question it puts to his own claims.",
+            "bn": "কথাটা তাই সোজাসুজি বলা দরকার। আয়াতটি শুধু তা-ই বর্ণনা করে যা এর শব্দে আছে: আখিরাত নিয়ে এক ব্যক্তির অহংকারী দাবি আর তার জবাবে আল্লাহর কথা। এ আয়াত কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না, তার কোনো বংশধরের বিরুদ্ধেও নয়। কারও সম্পর্কে এ কথা বলার অধিকারও কাউকে দেয় না যে তার সম্পদ কেড়ে নেওয়া হবে বা সে একা শাস্তির দিকে যাবে। সেই রায় আল্লাহর, আর তা একটিমাত্র দাবি সম্পর্কে। পাঠকের ভাগে আছে কেবল সেই প্রশ্নটা, যা আয়াতটি তার নিজের দাবিগুলোর সামনে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Things I Speak of as Mine",
+          "bn": "যাকে আমি আমার বলি"
+        },
+        "p": [
+          {
+            "en": "The phrase ma yaqulu turns the verse toward the reader. Most of what any of us owns, we also talk about: my house, my savings, my sons, my plans. The man in these verses went further and spoke for the next life as well. The answer did not deny that he had wealth and children; it said where they were going. And al-Qurtubi's phrasing, what We gave him in this world, says where they had come from. Between the giving and the inheriting lies the whole of a life.",
+            "bn": "মা ইয়াকূলু কথাটি আয়াতটিকে পাঠকের দিকে ঘুরিয়ে দেয়। আমাদের যা কিছু আছে, তার বেশিরভাগ নিয়েই আমরা কথা বলি: আমার বাড়ি, আমার সঞ্চয়, আমার ছেলেরা, আমার পরিকল্পনা। এ আয়াতগুলোর লোকটি আরও এক ধাপ এগিয়ে আখিরাতের হয়েও কথা বলেছিল। জবাবে অস্বীকার করা হয়নি যে তার সম্পদ আর সন্তান ছিল। বলা হয়েছে, সেগুলো কোথায় যাচ্ছে। আর কুরতুবীর ভাষা, 'দুনিয়াতে আমি তাকে যা দিয়েছিলাম', বলে দেয় সেগুলো এসেছিল কোথা থেকে। দেওয়া আর উত্তরাধিকারে ফিরে যাওয়ার মাঝখানেই গোটা একটা জীবন।"
+          },
+          {
+            "en": "The verse names no remedy, but the passage around it does. Four verses earlier, 19:76 says that the enduring good deeds are better with your Lord in reward and better in return. Read beside 19:80, the contrast is plain: some of what we hold is inherited from us, and some stays to be rewarded. The man of 19:77 spoke confidently about what he would be given. A reader who wants to come before Allah with something can start by speaking more humbly about what he has now.",
+            "bn": "আয়াতটি কোনো প্রতিকারের নাম বলে না, তবে আশপাশের আয়াত বলে। চারটি আয়াত আগে, ১৯:৭৬ আয়াতে আছে, স্থায়ী নেক আমল তোমার রবের কাছে প্রতিদানে উত্তম, পরিণামেও উত্তম। ১৯:৮০ আয়াতের পাশে রেখে পড়লে বৈপরীত্যটা স্পষ্ট। আমাদের হাতের কিছু জিনিস উত্তরাধিকারে চলে যায়, আর কিছু থেকে যায় প্রতিদান পাওয়ার জন্য। ১৯:৭৭ আয়াতের লোকটি খুব আত্মবিশ্বাসের সঙ্গে বলেছিল তাকে কী দেওয়া হবে। যে পাঠক কিছু নিয়ে আল্লাহর সামনে হাজির হতে চায়, সে শুরু করতে পারে আজ নিজের হাতে যা আছে তা নিয়ে আরও বিনয়ের সঙ্গে কথা বলে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:82": {
     "sections": [
       {
