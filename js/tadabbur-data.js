@@ -51469,6 +51469,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep the promises you made to Allah in calm when fear arrives; each will be asked about, and no flight moves the appointed end or buys more than a little.",
     "lessonBn": "শান্ত সময়ে আল্লাহকে যে কথা দিয়েছেন, ভয় এলেও তা রাখুন। প্রতিটি কথার হিসাব চাওয়া হবে। আর পালিয়ে নির্ধারিত সময় সরানো যায় না, সামান্যর বেশি কিছু কেনাও যায় না।"
+  },
+  "33:31": {
+    "reflectionEn": "The verse before this one warns of a doubled punishment; this one answers with a doubled reward. Both are spoken to the women in whose homes revelation came down, who had just chosen Allah and His Messenger over the comforts of the world. The promise asks two things: an obedience that keeps going, and a deed that is good. It does not ask for a large deed, only a real one, kept up. The nearer someone stands to the light, the more each act of theirs weighs. I do not stand where they stood, and nothing here hands me a rule to hold over anyone else. But I can still ask: what have I been given, and what does it ask of me?",
+    "reflectionBn": "আগের আয়াতে দ্বিগুণ শাস্তির সতর্কবাণী, আর এই আয়াত তার জবাব দেয় দ্বিগুণ প্রতিদানের ওয়াদায়। দুটো কথাই সেই নারীদের উদ্দেশে, যাঁদের ঘরে ওহি নামত, আর যাঁরা সবে দুনিয়ার আরাম-আয়েশ ছেড়ে আল্লাহ ও তাঁর রাসূলকে বেছে নিয়েছেন। ওয়াদার শর্ত দুটি: এমন আনুগত্য যা থেমে যায় না, আর এমন আমল যা নেক। বড় আমলের দাবি এখানে নেই। দাবি খাঁটি আমলের, যা চালু থাকে। আলোর যত কাছে কেউ দাঁড়ায়, তার প্রতিটি কাজের ওজন তত বাড়ে। আমি তাঁদের জায়গায় দাঁড়িয়ে নেই। অন্য কারও উপর খাটানোর মতো কোনো নিয়মও এ আয়াত আমার হাতে তুলে দেয় না। তবু নিজেকে প্রশ্ন করা যায়: আমাকে কী দেওয়া হয়েছে, আর তা আমার কাছে কী চায়?",
+    "pointsEn": [
+      "Is my obedience to Allah steady, or does it rise and fall with my mood and my circumstances?",
+      "Which good deed, small but real, could I keep up this month without letting it lapse?",
+      "What knowledge, nearness or trust have I been given, and do I feel the weight it adds to what I do?",
+      "When I read of the honour Allah gave the Prophet's ﷺ household, does it stir love and respect in me, or only curiosity?",
+      "Do I hope in Allah's generosity as much as I fear His justice?"
+    ],
+    "pointsBn": [
+      "আল্লাহর প্রতি আমার আনুগত্য কি স্থির, নাকি মেজাজ আর পরিস্থিতির সঙ্গে ওঠানামা করে?",
+      "ছোট কিন্তু খাঁটি কোন নেক আমলটা এ মাসে আমি না থামিয়ে চালু রাখতে পারি?",
+      "আমাকে কোন জ্ঞান, কোন নৈকট্য বা কোন আমানত দেওয়া হয়েছে? আমার কাজের উপর তা যে বাড়তি ওজন চাপায়, আমি কি তা টের পাই?",
+      "নবী ﷺ-এর পরিবারকে আল্লাহ যে মর্যাদা দিয়েছেন, তার কথা পড়ে আমার মনে কি ভালোবাসা আর শ্রদ্ধা জাগে, নাকি শুধু কৌতূহল?",
+      "আল্লাহর ইনসাফকে আমি যতটা ভয় করি, তাঁর দয়ার উপর কি ততটাই আশা রাখি?"
+    ],
+    "lessonEn": "Keep your obedience steady and join it to good deeds, however small; the more you have been given, the more each of your deeds weighs.",
+    "lessonBn": "আনুগত্যে অটল থাকুন আর তার সঙ্গে নেক আমল জুড়ে দিন, তা যত ছোটই হোক। আপনাকে যত বেশি দেওয়া হয়েছে, আপনার প্রতিটি আমলের ওজন তত বেশি।"
   }
 };
 

@@ -2095,6 +2095,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Justice First, Then Bounty",
+          "bn": "আগে ইনসাফ, তারপর অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Wa-man yaqnut minkunna lillahi wa-rasulihi wa-ta'mal salihan nu'tiha ajraha marratayn: and whoever of you devoutly obeys Allah and His Messenger and does righteousness, We will give her her reward twice. The verse completes a pair. Just before it, 33:30 addresses the wives of the Prophet ﷺ directly: whoever of you should commit a clear immorality, the punishment would be doubled for her, and that is easy for Allah. Ibn Kathir introduces this verse with a single line: then He mentioned His justice and His bounty.",
+            "bn": "ওয়া মাঁই ইয়াকনুত মিনকুন্না লিল্লাহি ওয়া রাসূলিহী ওয়া তা'মাল সালিহান নু'তিহা আজরাহা মাররাতাইন: তোমাদের মধ্যে যে আল্লাহ ও তাঁর রাসূলের অনুগত থাকবে আর নেক আমল করবে, আমি তাকে তার প্রতিদান দুবার দেব। আয়াতটি জোড়ার দ্বিতীয় অংশ। ঠিক আগে ৩৩:৩০ আয়াত নবী ﷺ-এর স্ত্রীদের সরাসরি সম্বোধন করে বলে: তোমাদের কেউ প্রকাশ্য অশ্লীল কাজ করলে তার শাস্তি দ্বিগুণ করা হবে, আর আল্লাহর পক্ষে তা সহজ। ইবন কাসীর এ আয়াতের সূচনা করেন ছোট্ট এক বাক্যে: তারপর আল্লাহ তাঁর ইনসাফ আর তাঁর অনুগ্রহের কথা বললেন।"
+          },
+          {
+            "en": "The pair follows the Verse of Choice in 33:28 and 33:29. Ibn Kathir opens his comment on 33:30 by saying it is addressed to the wives who chose Allah, His Messenger and the home of the Hereafter, and remained married to the Messenger ﷺ. Of the warning itself he says it is a conditional sentence and does not imply that what it names would actually happen. He sets it beside 39:65, where the Prophet ﷺ is told that if he associated anything with Allah his work would become worthless, and beside 6:88, 43:81 and 39:4, framed the same way.",
+            "bn": "জোড়াটি এসেছে বেছে নেওয়ার আয়াত, অর্থাৎ ৩৩:২৮ ও ৩৩:২৯-এর পরপরই। ৩৩:৩০ আয়াতের আলোচনা ইবন কাসীর শুরু করেন এই বলে যে, এর সম্বোধন সেই স্ত্রীদের প্রতি, যাঁরা আল্লাহ, তাঁর রাসূল ও আখিরাতের ঘর বেছে নিয়েছিলেন এবং রাসূল ﷺ-এর সংসারেই থেকে গিয়েছিলেন। সতর্কবাণীটি সম্পর্কে তিনি বলেন, এটি শর্তযুক্ত বাক্য। যার কথা এতে বলা হয়েছে, তা সত্যিই ঘটবে, এমন কিছু এ থেকে বোঝায় না। তিনি এর পাশে রাখেন ৩৯:৬৫ আয়াত, যেখানে নবী ﷺ-কে বলা হয়েছে, আল্লাহর সঙ্গে কিছু শরীক করলে তাঁর আমল নিষ্ফল হয়ে যেত। একই ধাঁচের আরও তিনটি আয়াত তিনি আনেন: ৬:৮৮, ৪৩:৮১ ও ৩৯:৪।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qunut Read as Obedience",
+          "bn": "কুনূত মানে আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "Yaqnut, from qunut, carries the verse's first condition, and the commentators read it with one word. Ibn Kathir: she obeys Allah and His Messenger and responds. At-Tabari, al-Baghawi, as-Sa'di and al-Muyassar all gloss it as obedience, and al-Qurtubi, whose comment on this verse sits under 33:30, says plainly that qunut is obedience, as he has explained before. Qatada, in at-Tabari, says the same. The word carries other senses elsewhere, which 2:238, 3:43 and 66:12 bring out; on this verse the commentators keep to one.",
+            "bn": "ইয়াকনুত এসেছে কুনূত থেকে, আর এতেই আয়াতের প্রথম শর্ত। তাফসীরকারেরা একে একটি শব্দেই ব্যাখ্যা করেন। ইবন কাসীর বলেন: সে আল্লাহ ও তাঁর রাসূলের আনুগত্য করে এবং ডাকে সাড়া দেয়। তাবারী, বাগভী, সা'দী ও মুয়াসসার সবাই এর অর্থ করেন আনুগত্য। কুরতুবীর এ আয়াতের আলোচনা রাখা আছে ৩৩:৩০-এর অধীনে, আর সেখানে তিনি সোজাসুজি বলেন, কুনূত মানে আনুগত্য, যা আগেও ব্যাখ্যা করা হয়েছে। তাবারীর বর্ণনায় কাতাদাও একই কথা বলেন। অন্য জায়গায় শব্দটির আরও অর্থ আছে, ২:২৩৮, ৩:৪৩ ও ৬৬:১২ আয়াতে তা খুলে যায়। এ আয়াতে তাফসীরকারেরা একটি অর্থেই থাকেন।"
+          },
+          {
+            "en": "At-Tabari keeps a short exchange that shows the gloss being handed on. Ibn 'Awn asked 'Amir about qunut, and 'Amir asked: and what is that? Ibn 'Awn recited 2:238, wa-qumu lillahi qanitin, stand before Allah devoutly obedient, and 'Amir said: obedient. Then he recited this verse, and 'Amir said: they obey. Ma'arif al-Qur'an renders the verb as staying obedient, which makes the condition something kept over time rather than met once, at the moment of choosing.",
+            "bn": "তাবারী একটি ছোট্ট কথোপকথন ধরে রেখেছেন, তাতে দেখা যায় ব্যাখ্যাটা কীভাবে এক প্রজন্ম থেকে আরেক প্রজন্মে গেছে। ইবন আওন আমিরকে কুনূত সম্পর্কে জিজ্ঞেস করলেন। আমির পাল্টা জানতে চাইলেন: সেটা আবার কী? ইবন আওন পড়লেন ২:২৩৮: ওয়া কূমূ লিল্লাহি কানিতীন, আল্লাহর সামনে বিনীত অনুগত হয়ে দাঁড়াও। আমির বললেন: অর্থাৎ অনুগত হয়ে। এরপর তিনি এই আয়াত পড়লেন। আমির বললেন: অর্থাৎ তাঁরা আনুগত্য করবেন। মাআরিফুল কুরআন ক্রিয়াটির অনুবাদ করেছে 'অনুগত থাকে'। এতে শর্তটা দাঁড়ায় এমন কিছু, যা বেছে নেওয়ার মুহূর্তে একবার পূরণ করলেই শেষ হয় না, ধরে রাখতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Conditions, One Promise",
+          "bn": "দুই শর্ত, এক প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "Wa-ta'mal salihan, and does righteousness, adds a second condition, and Ma'arif al-Qur'an notices the imbalance this creates between the two verses. The doubled punishment in 33:30 is tied to one thing only, a clear fahisha. The doubled reward is tied to two: qunut, staying obedient to Allah and His Messenger ﷺ, and then acting righteously. Ma'arif gives the reason in a single sentence: reward comes only when obedience is perfect, while for punishment even a single sin is enough.",
+            "bn": "ওয়া তা'মাল সালিহান, আর নেক আমল করবে: এখানে যুক্ত হলো দ্বিতীয় শর্ত। মাআরিফুল কুরআন দুই আয়াতের মধ্যে এতে একটা অসমতা লক্ষ করে। ৩৩:৩০ আয়াতে দ্বিগুণ শাস্তি নির্ভর করে মাত্র একটি জিনিসের উপর: প্রকাশ্য ফাহিশা। কিন্তু দ্বিগুণ প্রতিদানের শর্ত দুটি। প্রথমটি কুনূত, অর্থাৎ আল্লাহ ও তাঁর রাসূল ﷺ-এর অনুগত থাকা। দ্বিতীয়টি নেক আমল। কারণটা মাআরিফ এক বাক্যে বলে দেয়: আনুগত্য পূর্ণ হলেই কেবল প্রতিদান আসে, অথচ শাস্তির জন্য একটা গুনাহই যথেষ্ট।"
+          },
+          {
+            "en": "The commentators also say what the righteous deed is. At-Tabari and al-Muyassar: she acts on what Allah has commanded. As-Sa'di adds two words that change its feel: salihan, little or much. On his reading the condition is a deed of the right kind, not a deed of great size. Read beside Ma'arif's point, the verse looks for obedience made whole in practice, and yet it does not ask that the practice be large.",
+            "bn": "নেক আমল বলতে কী বোঝায়, তাফসীরকারেরা তাও বলেন। তাবারী ও মুয়াসসার: আল্লাহ যা আদেশ করেছেন, সে অনুযায়ী আমল করা। সা'দী দুটি শব্দ যোগ করেন, আর তাতেই কথাটার স্বাদ বদলে যায়: সালিহান, অল্প হোক বা বেশি। তাঁর পাঠে শর্তটা আমলের আকার নিয়ে নয়, আমলের ধরন নিয়ে। মাআরিফের কথার পাশে রাখলে দাঁড়ায়: আয়াত চায় এমন আনুগত্য, যা বাস্তব আমলে পূর্ণতা পায়। কিন্তু সেই আমল বড় মাপের হতেই হবে, এমন দাবি করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya or Ta: Two Readings",
+          "bn": "ইয়া না তা: দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "A small turn in the language runs through the verse. Man, whoever, is masculine and singular in form, whoever it refers to. Yaqnut follows that form; ta'mal, with ta, follows the sense, since minkunna, of you women, has just said who is meant. At-Tabari reports that the readers differed over it. Most readers of the Hijaz and Basra read wa-ta'mal with ta, taking man by its sense after minkunna; most readers of Kufa read wa-ya'mal with ya, joining it to yaqnut so that the whole runs on ya.",
+            "bn": "আয়াতের ভাষায় একটা ছোট্ট মোড় আছে। মান, অর্থাৎ 'যে', শব্দটির গড়ন পুরুষের এবং একজনের, সে যাকেই বোঝাক। ইয়াকনুত চলেছে সেই গড়ন ধরে। কিন্তু তা দিয়ে শুরু তা'মাল চলেছে অর্থ ধরে, কারণ ঠিক আগে মিনকুন্না, 'তোমাদের মধ্য থেকে', জানিয়ে দিয়েছে যে কথা নারীদের নিয়ে। তাবারী জানান, এখানে কারীদের মধ্যে মতভেদ আছে। হিজায ও বসরার অধিকাংশ কারী পড়েছেন ওয়া তা'মাল, তা দিয়ে, মিনকুন্নার পরে মান-কে অর্থ ধরে। কূফার অধিকাংশ কারী পড়েছেন ওয়া ইয়া'মাল, ইয়া দিয়ে, ইয়াকনুতের সঙ্গে মিলিয়ে, যাতে পুরোটা ইয়া-তেই চলে।"
+          },
+          {
+            "en": "At-Tabari will not choose between them. Both are well-known readings and both are sound Arabic, he says, so whichever a reader recites is right, because the Arabs make what follows man agree sometimes with its form, singular and masculine, and sometimes with its meaning. He finds both in one passage: wa-minhum man yastami'una ilayk, among them are those who listen to you, in the plural (10:42), and wa-minhum man yanzuru ilayk, among them are those who look at you, in the singular (10:43).",
+            "bn": "তাবারী কোনোটিকে বাদ দেন না। তাঁর মতে দুটোই সুপরিচিত পাঠ, দুটোই আরবদের চেনা ভাষা, তাই কারী যেটাই পড়ুন, ঠিক পড়েছেন। কারণ আরবরা মান-এর পরের শব্দকে কখনো মেলায় তার গড়নের সঙ্গে, একজন ও পুরুষ ধরে, আবার কখনো তার অর্থের সঙ্গে। একই প্রসঙ্গে তিনি দুটোরই নজির দেখান: ওয়া মিনহুম মাঁই ইয়াসতামিঊনা ইলাইক, তাদের মধ্যে কেউ কেউ তোমার কথা শোনে, এখানে বহুবচন (১০:৪২); আর ওয়া মিনহুম মাঁই ইয়ানযুরু ইলাইক, তাদের মধ্যে কেউ কেউ তোমার দিকে তাকায়, এখানে একবচন (১০:৪৩)।"
+          },
+          {
+            "en": "Al-Baghawi names readers. Hamza and al-Kisa'i read ya'mal and yu'tiha, both with ya, carrying on from wa-man ya'ti and yaqnut; the rest read ta'mal with ta. Ya'qub went the other way and read man ta'ti and taqnut, with ta in both. Al-Qurtubi gives the same picture: the majority read yaqnut by the form of man, Ya'qub taqnut by its sense. The text printed in this app reads wa-ta'mal with ta and nu'tiha with nun, so that the promise comes in Allah's own voice: We will give.",
+            "bn": "বাগভী কারীদের নাম বলেন। হামযা ও কিসাঈ পড়েছেন ইয়া'মাল ও ইউ'তিহা, দুটোই ইয়া দিয়ে, আগের ওয়া মাঁই ইয়া'তি ও ইয়াকনুতের ধারা ধরে। বাকিরা তা'মাল পড়েছেন তা দিয়ে। ইয়াকুব গেছেন উল্টো পথে: তিনি পড়েছেন মান তা'তি ও তাকনুত, দুটোতেই তা। কুরতুবীও একই ছবি দেন: অধিকাংশ কারী মান-এর গড়ন ধরে পড়েছেন ইয়াকনুত, আর ইয়াকুব অর্থ ধরে তাকনুত। এই অ্যাপে ছাপা পাঠে আছে ওয়া তা'মাল, তা দিয়ে, আর নু'তিহা, নূন দিয়ে। ফলে ওয়াদাটি আসে সরাসরি আল্লাহর নিজের মুখে: আমি দেব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much Is Twice?",
+          "bn": "দ্বিগুণ মানে কতখানি"
+        },
+        "p": [
+          {
+            "en": "Nu'tiha ajraha marratayn: We will give her her reward twice. Most of the commentators measure the doubling against other women. At-Tabari: Allah gives her the reward of her deed, twice the reward of the deed of the rest of women. Al-Muyassar says the same, and al-Baghawi puts it in three words, mithlay ajri ghayriha, twice the reward of others. As-Sa'di: like what We give others, twice. Ma'arif al-Qur'an makes it concrete: one good deed done by them will stand for two.",
+            "bn": "নু'তিহা আজরাহা মাররাতাইন: আমি তাকে তার প্রতিদান দুবার দেব। বেশির ভাগ তাফসীরকার এই দ্বিগুণকে মাপেন অন্য নারীদের সঙ্গে তুলনা করে। তাবারী: আল্লাহ তাকে তার আমলের সওয়াব দেবেন, বাকি সব নারীর আমলের সওয়াবের দ্বিগুণ। মুয়াসসারও তাই বলে। বাগভী বলেন তিনটি শব্দে: মিসলাই আজরি গাইরিহা, অন্যদের প্রতিদানের দ্বিগুণ। সা'দী: অন্যদের যা দিই, তার দুবার। মাআরিফুল কুরআন কথাটা হাতে-কলমে বুঝিয়ে দেয়: তাঁদের একটি নেক আমল গণ্য হবে দুটির সমান।"
+          },
+          {
+            "en": "Al-Baghawi then relays a sharper figure from Muqatil: in place of every good deed, twenty good deeds. Muqatil does not show how he reached it. Read beside 6:160, where a good deed is repaid tenfold, twenty is that tenfold measure doubled; but that link is ours, not his. The verse also helped settle a word in the verse before it. Al-Qurtubi reports that Abu 'Ubayda, and Abu 'Amr as at-Tabari relates, took di'fayn in 33:30 to mean three punishments, and that at-Tabari judged the view weak.",
+            "bn": "এরপর বাগভী মুকাতিলের সূত্রে আরও নির্দিষ্ট একটা হিসাব দেন: প্রতিটি নেকির বদলে বিশটি নেকি। মুকাতিল বলেননি এই সংখ্যায় তিনি কীভাবে পৌঁছালেন। ৬:১৬০ আয়াতের পাশে রাখলে, যেখানে একটি নেকির প্রতিদান দশ গুণ, বিশ হলো সেই দশ গুণের দ্বিগুণ। তবে এই যোগসূত্র আমাদের, মুকাতিলের নয়। আগের আয়াতের একটি শব্দের অর্থ ঠিক করতেও এই আয়াত কাজে লেগেছে। কুরতুবী জানান, আবু উবাইদা, আর তাবারীর বর্ণনামতে আবু আমর, ৩৩:৩০ আয়াতের দি'ফাইন শব্দকে ধরেছিলেন তিনটি শাস্তি অর্থে। কুরতুবী এও জানান যে তাবারী এ মতকে দুর্বল বলেছেন।"
+          },
+          {
+            "en": "Against that, al-Qurtubi gathers those who read the doubling through this verse. Ibn 'Atiyya says the reward being twice is what undoes the threefold view, since the punishment for a fahisha stands opposite the reward for obedience. An-Nahhas says the verb means made two-fold, and that nu'tiha ajraha marratayn points to it, for the punishment is not greater than the reward. Al-Qushayri reaches the same view from the same words. On this reading the promise in 33:31 is the measure by which the warning in 33:30 is understood.",
+            "bn": "এর বিপরীতে কুরতুবী তাঁদের কথা জড়ো করেন, যাঁরা দ্বিগুণ শাস্তিকে এই আয়াতের আলোয় পড়েছেন। ইবন আতিয়্যা বলেন, প্রতিদান দুবার হওয়াই তিন গুণের মতকে বাতিল করে দেয়, কারণ ফাহিশার শাস্তি আনুগত্যের প্রতিদানের মুখোমুখি দাঁড়িয়ে। নাহহাস বলেন, ক্রিয়াটির অর্থ দ্বিগুণ করা, আর নু'তিহা আজরাহা মাররাতাইন সে দিকেই ইঙ্গিত করে, কেননা শাস্তি প্রতিদানের চেয়ে বেশি হয় না। কুশাইরীও একই শব্দ থেকে একই সিদ্ধান্তে পৌঁছান। এই পাঠে ৩৩:৩১-এর ওয়াদাই সেই মাপকাঠি, যা দিয়ে ৩৩:৩০-এর সতর্কবাণী বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Theirs Was Doubled",
+          "bn": "তাঁদের প্রতিদান কেন দ্বিগুণ"
+        },
+        "p": [
+          {
+            "en": "Why should their reward be doubled at all? Ma'arif al-Qur'an reads the verse as a recompense. When the Verse of Choice came down, the wives chose to remain married to the Prophet ﷺ and gave up whatever worldly benefit lay the other way, and in return Allah gave each good deed of theirs the standing of two. Al-Qurtubi relays the scholars' account in the same direction: when the wives chose the Messenger ﷺ, Allah thanked them, and He made the reward for their obedience greater than other women's. That thanks is traced at 33:29.",
+            "bn": "তাঁদের প্রতিদান দ্বিগুণ হবে কেন? মাআরিফুল কুরআন আয়াতটিকে দেখে বিনিময় হিসেবে। বেছে নেওয়ার আয়াত নাজিল হলে নবীপত্নীরা নবী ﷺ-এর সংসারেই থেকে যাওয়া বেছে নেন, আর অন্য পথে দুনিয়ার যত সুবিধা ছিল, তা ছেড়ে দেন। তার বদলে আল্লাহ তাঁদের প্রতিটি নেক আমলকে দুটির মর্যাদা দেন। কুরতুবী আলেমদের বরাতে একই দিকের কথা আনেন: নবীপত্নীরা যখন রাসূল ﷺ-কে বেছে নিলেন, আল্লাহ তার কদর করলেন, আর তাঁদের আনুগত্যের সওয়াব অন্য নারীদের চেয়ে বাড়িয়ে দিলেন। সেই কদরের কথা এসেছে ৩৩:২৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A second reason looks at where they lived. Al-Qurtubi gives it under the words it was said: the Prophet's wives lived where revelation came down, in the house of Allah's commands and prohibitions, so more was required of them, and reward and punishment were both doubled. Ma'arif says much the same in its own way: revelation kept descending in their homes, and 33:34 points to it, remember what is recited in your houses. Ibn Kathir, on 33:30, ties the weight of the warning to their high standing, as a protection for them.",
+            "bn": "দ্বিতীয় কারণটি তাঁদের বসবাসের জায়গা ঘিরে। কুরতুবী তা আনেন 'বলা হয়েছে' বলে: নবীপত্নীরা থাকতেন যেখানে ওহি নামত, যেখানে আল্লাহর আদেশ-নিষেধ আসত। তাই তাঁদের উপর দায় ছিল বেশি, আর সওয়াব ও শাস্তি দুটোই দ্বিগুণ হলো। মাআরিফও নিজের ভাষায় প্রায় একই কথা বলে: তাঁদের ঘরে ওহি নামতেই থাকত, আর ৩৩:৩৪ আয়াত সে দিকেই ইঙ্গিত করে: তোমাদের ঘরে যা পাঠ করা হয়, তা স্মরণ রাখো। ইবন কাসীরও ৩৩:৩০ আয়াতে সতর্কবাণীর ভারকে জুড়ে দেন তাঁদের উঁচু মর্যাদার সঙ্গে, তাঁদের সুরক্ষার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Provision Called Noble",
+          "bn": "সম্মানিত রিযকের ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Wa-a'tadna laha rizqan kariman: and We have prepared for her a noble provision. Here the commentators agree. Qatada, in at-Tabari, says it is the Garden; al-Muyassar and as-Sa'di say the same, and al-Baghawi glosses kariman as good, meaning the Garden. At-Tabari adds a touch of his own: a pleasant life in the Garden, in the Hereafter. Al-Qurtubi notes that the people of tafsir hold the noble provision to be the Garden, as an-Nahhas mentioned. None of them reads it as provision in this world.",
+            "bn": "ওয়া আ'তাদনা লাহা রিযকান কারীমা: আর আমি তার জন্য সম্মানজনক রিযক প্রস্তুত রেখেছি। এখানে তাফসীরকারেরা একমত। তাবারীর বর্ণনায় কাতাদা বলেন, এটা জান্নাত। মুয়াসসার ও সা'দীও তাই বলেন। বাগভী কারীমের অর্থ করেন উত্তম, অর্থাৎ জান্নাত। তাবারী নিজে একটু রং যোগ করেন: আখিরাতে জান্নাতের সুখের জীবন। কুরতুবী জানান, তাফসীরবিদদের মত হলো সম্মানজনক রিযক মানে জান্নাত, যেমনটি নাহহাস উল্লেখ করেছেন। তাঁদের কেউই একে দুনিয়ার রিযক হিসেবে পড়েননি।"
+          },
+          {
+            "en": "Ibn Kathir goes further and names a place. They will be in the dwellings of the Messenger of Allah ﷺ, he says, in the highest 'Illiyyin, above the dwellings of all creation, in al-Wasila, the station of the Garden nearest to the Throne. These are his own words; he gives no hadith for them at this verse, and al-Wasila itself is taken up at 5:35. None of the commentaries fetched for this verse attaches a sound hadith to it, so none is brought here.",
+            "bn": "ইবন কাসীর আরও এগিয়ে একটি ঠিকানার নাম বলেন। তাঁর কথায়, তাঁরা থাকবেন রাসূলুল্লাহ ﷺ-এর আবাসে, সর্বোচ্চ ইল্লিয়্যীনে, সমস্ত সৃষ্টির আবাসের উপরে, ওয়াসীলায়, জান্নাতের যে আবাস আরশের সবচেয়ে কাছে। কথাগুলো তাঁর নিজের। এ আয়াতে তিনি এর পক্ষে কোনো হাদীস আনেননি, আর ওয়াসীলা নিয়ে আলোচনা আছে ৫:৩৫ আয়াতে। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তাই এখানে কোনো বর্ণনা আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Theirs Alone",
+          "bn": "শুধু তাঁদের জন্য নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an adds a note: the wives' twofold reward does not mean that no one else can receive one. The Qur'an says of those of the People of the Book who believed, ula'ika yu'tawna ajrahum marratayn, those will be given their reward twice (28:54), and the reflection on that verse already sets it beside this one. Ma'arif adds the Prophet's ﷺ letter to the Byzantine emperor. Al-Bukhari (7) records it within Abu Sufyan's long account; it says that if he accepts Islam he will be safe, and Allah will double his reward.",
+            "bn": "মাআরিফুল কুরআন এখানে একটি টীকা যোগ করে: নবীপত্নীরা দ্বিগুণ প্রতিদান পাবেন বলে আর কেউ পাবে না, ব্যাপারটা এমন নয়। আহলে কিতাবের যারা ঈমান এনেছিল, তাদের সম্পর্কে কুরআন বলে: উলাইকা ইউ'তাওনা আজরাহুম মাররাতাইন, তাদের প্রতিদান দুবার দেওয়া হবে (২৮:৫৪)। সেই আয়াতের আলোচনায় এ আয়াতকে পাশাপাশি রাখা হয়েছে। মাআরিফ আরও উল্লেখ করে বাইজান্টাইন সম্রাটের কাছে নবী ﷺ-এর চিঠির কথা। বুখারী (৭) চিঠিটি এনেছেন আবু সুফিয়ানের দীর্ঘ বিবরণের ভেতরে। তাতে আছে, তিনি ইসলাম গ্রহণ করলে নিরাপদ থাকবেন, আর আল্লাহ তাঁর প্রতিদান দ্বিগুণ করবেন।"
+          },
+          {
+            "en": "Ma'arif then relays an inference from Abu Bakr al-Jassas. The wives' deeds weigh double, he argues, because they received the Prophet's knowledge and the revelation at first hand, and that reason is present in a scholar of the religion as well: one whose practice matches his knowledge will find his reward greater than others', and if he sins, his punishment greater too. That is al-Jassas's reasoning by analogy, not a ruling the verse states. The Qur'an itself, in 57:28, promises believers who fear Allah and believe in His Messenger a double portion of His mercy.",
+            "bn": "এরপর মাআরিফ আবু বকর জাসসাসের একটি সিদ্ধান্ত তুলে ধরে। জাসসাসের যুক্তি: নবীপত্নীদের আমলের ওজন দ্বিগুণ, কারণ তাঁরা নবুওয়াতের জ্ঞান আর ওহি পেয়েছিলেন সরাসরি। এই কারণ দ্বীনের আলেমের মধ্যেও আছে। যে আলেমের আমল তাঁর ইলমের সঙ্গে মেলে, তাঁর সওয়াব অন্যদের চেয়ে বেশি হবে, আর তিনি গুনাহ করলে শাস্তিও হবে বেশি। এটি জাসসাসের কিয়াস, আয়াতের ঘোষিত কোনো বিধান নয়। কুরআন নিজেও ৫৭:২৮ আয়াতে ওয়াদা করেছে, যে মু'মিনরা আল্লাহকে ভয় করে আর তাঁর রাসূলের প্রতি ঈমান আনে, আল্লাহ তাদের নিজ রহমতের দ্বিগুণ অংশ দেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Honour, Our Mirror",
+          "bn": "তাঁদের মর্যাদা, আমাদের আয়না"
+        },
+        "p": [
+          {
+            "en": "This verse was spoken to particular women at a particular moment, and that needs saying plainly. Ibn Kathir says these rulings applied to the Prophet's wives and not to other women, so the verse sets no ruling for women today, gives no doubled scale for anyone to apply, and licenses nothing against anyone living. Nor does the warning before it imply any fault in them. Ma'arif says fahisha there cannot mean an act of shame, since Allah kept the wives of every prophet from it; it means ordinary sins or causing the Prophet ﷺ pain. Al-Qurtubi relays Ibn 'Abbas: no prophet's wife ever committed adultery.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার: আয়াতটি নির্দিষ্ট কয়েকজন নারীকে বলা হয়েছিল, নির্দিষ্ট এক সময়ে। ইবন কাসীর বলেন, এই বিধানগুলো ছিল কেবল নবীপত্নীদের জন্য, অন্য নারীদের জন্য নয়। তাই আজকের নারীদের জন্য আয়াতটি কোনো বিধান দেয় না, অন্যের উপর খাটানোর মতো দ্বিগুণের কোনো মাপকাঠি দেয় না, আর জীবিত কারও বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। আগের আয়াতের সতর্কবাণীও তাঁদের কোনো দোষের ইঙ্গিত নয়। মাআরিফ বলে, সেখানে ফাহিশা মানে লজ্জাজনক কাজ হতে পারে না, কারণ আল্লাহ প্রত্যেক নবীর স্ত্রীকে তা থেকে রক্ষা করেছেন। এর অর্থ সাধারণ গুনাহ, কিংবা নবী ﷺ-কে কষ্ট দেওয়া। কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা আনেন: কোনো নবীর স্ত্রী কখনো ব্যভিচার করেননি।"
+          },
+          {
+            "en": "For the reader the verse leaves a measure rather than a rule. As-Sa'di ends his comment by saying what became of the condition: so they obeyed Allah and His Messenger and did good, and by that their reward was known. The wives met it. What carries over to anyone else is the shape of the promise: an obedience that keeps going, joined to deeds that may be small, answered by a Lord who gives beyond the measure of the deed. And the nearer one stands to what Allah has sent, the more each act weighs, in either direction.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় একটি মাপকাঠি, কোনো বিধান নয়। সা'দী তাঁর আলোচনা শেষ করেন শর্তটির পরিণতি জানিয়ে: তাঁরা আল্লাহ ও তাঁর রাসূলের আনুগত্য করেছেন, নেক আমল করেছেন, আর তাতেই তাঁদের প্রতিদান জানা হয়ে গেছে। নবীপত্নীরা শর্ত পূরণ করেছিলেন। অন্যদের জন্য যা থেকে যায়, তা ওয়াদার গড়ন: থেমে না যাওয়া আনুগত্য, তার সঙ্গে আমল, তা ছোট হলেও, আর এমন এক রব, যিনি আমলের মাপ ছাড়িয়ে দেন। আর আল্লাহ যা পাঠিয়েছেন, তার যত কাছে কেউ দাঁড়ায়, ভালো-মন্দ দুই দিকেই তার প্রতিটি কাজের ওজন তত বাড়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "33:33": {
     "sections": [
       {
