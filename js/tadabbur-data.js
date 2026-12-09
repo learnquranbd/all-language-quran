@@ -43619,6 +43619,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Receive what Allah provides as His gift, and never say He forbade or required something unless you can bring the knowledge for it.",
     "lessonBn": "আল্লাহর দেওয়া রিযিককে তাঁর উপহার হিসেবে গ্রহণ করুন, আর জ্ঞানের প্রমাণ হাজির করতে না পারলে কখনো বলবেন না যে তিনি কিছু হারাম বা জরুরি করেছেন।"
+  },
+  "6:159": {
+    "reflectionEn": "The surah has just drawn one straight road and warned against the side tracks. Now it names what happens when people take a single religion and cut it into pieces, each party holding its share and calling it the whole. The Prophet ﷺ is told he has nothing to do with them, and that their affair rests with Allah, who will tell them what they used to do. Two things stand out. The dividing is described, but no one is handed the task of sorting the parties. And the verdict stays with Allah. So the verse turns back on the one reading it. Have I taken one part of the religion as though it were all of it? And do I heal division, or only point at it?",
+    "reflectionBn": "সূরাটি এইমাত্র একটি সরল পথ এঁকে দেখিয়েছে, আর পাশের সরু পথগুলো থেকে সাবধান করেছে। এবার বলছে, মানুষ যখন একটি দ্বীনকে কেটে টুকরো টুকরো করে, তখন কী হয়। প্রত্যেক দল নিজের ভাগটুকু আঁকড়ে ধরে আর সেটাকেই পুরো দ্বীন বলে দাবি করে। নবী ﷺ-কে জানিয়ে দেওয়া হয়, তাদের সঙ্গে তাঁর কোনো সম্পর্ক নেই। তাদের ব্যাপার আল্লাহর হাতে, তিনিই তাদের জানিয়ে দেবেন তারা কী করত। দুটি জিনিস চোখে পড়ে। ভাগ হওয়ার বর্ণনা আছে, কিন্তু দলগুলোকে বাছাই করার দায়িত্ব কাউকে দেওয়া হয়নি। আর রায় দেওয়ার অধিকার আল্লাহ নিজের কাছেই রেখেছেন। তাই আয়াতটি ফিরে আসে পাঠকের দিকেই। দ্বীনের একটা অংশকে কি আমি পুরো দ্বীন বানিয়ে নিয়েছি? আর আমি কি বিভেদ সারাই, নাকি শুধু আঙুল তুলে দেখাই?",
+    "pointsEn": [
+      "Which part of the religion do I hold tightly while quietly letting go of another part that asks more of me?",
+      "When I disagree with another believer, does the disagreement pull me toward the Book and the Sunnah, or toward my own side?",
+      "Have I been quick to pin this verse on other people while never asking whether it touches me?",
+      "What matter am I trying to settle about someone that this verse says is Allah's to settle?",
+      "What one thing can I do this week that draws people together around the religion instead of apart?"
+    ],
+    "pointsBn": [
+      "দ্বীনের কোন অংশটা আমি শক্ত করে ধরে আছি, আর কোন অংশটা বেশি দাবি করে বলে চুপচাপ ছেড়ে দিচ্ছি?",
+      "অন্য কোনো মুমিনের সঙ্গে মতভেদ হলে সেটা কি আমাকে কিতাব ও সুন্নাহর দিকে টানে, নাকি নিজের দলের দিকে?",
+      "এ আয়াত অন্যের গায়ে লাগাতে আমি কি খুব তৎপর, অথচ কখনো জিজ্ঞেস করিনি এটা আমাকেও ছোঁয় কি না?",
+      "কারও ব্যাপারে কোন ফয়সালা আমি নিজে করতে বসেছি, যা এ আয়াতের ভাষায় আল্লাহর কাছে সোপর্দ?",
+      "এ সপ্তাহে এমন কোন একটা কাজ করতে পারি, যা মানুষকে দ্বীনের চারপাশে কাছাকাছি আনে, দূরে ঠেলে না?"
+    ],
+    "lessonEn": "Hold the religion whole, as one, and leave the verdict on those who split it to Allah, who will tell each of us what we did.",
+    "lessonBn": "দ্বীনকে অখণ্ড এক দ্বীন হিসেবেই ধরে রাখুন, আর যারা তা ভাগ করেছে তাদের ফয়সালা আল্লাহর উপর ছেড়ে দিন। আমরা প্রত্যেকে কী করেছি, তিনিই জানিয়ে দেবেন।"
   }
 };
 

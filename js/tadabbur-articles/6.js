@@ -12015,6 +12015,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:159": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Side Tracks Lead",
+          "bn": "সরু পথগুলো শেষে কোথায়"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina farraqu dinahum wa-kanu shiya'a: those who divided their religion and became sects. The verse comes after a stretch of Surat al-An'am that Ma'arif al-Qur'an reads as addressed largely to the disbelievers of Makkah. They had been told that the straight path to Allah was the Qur'an and the Prophet ﷺ, and warned that the side ways would carry them far from it. Here the warning becomes a statement about people who have already taken those ways, and about where the Prophet ﷺ stands in relation to them.",
+            "bn": "ইন্নাল্লাযীনা ফাররাকূ দীনাহুম ওয়া কানূ শিয়াআ: যারা নিজেদের দ্বীনকে ভাগ করেছে আর দলে দলে বিভক্ত হয়েছে। সূরা আনআমের যে অংশের পরে আয়াতটি এসেছে, মাআরিফুল কুরআনের মতে তার বড় অংশের সম্বোধন মক্কার কাফিরদের প্রতি। তাদের বলা হয়েছিল, আল্লাহর কাছে পৌঁছানোর সরল পথ হলো কুরআন আর নবী ﷺ-এর অনুসরণ। সাবধানও করা হয়েছিল, পাশের পথগুলো তাদের সেই পথ থেকে বহু দূরে নিয়ে যাবে। এখানে সেই সতর্কবাণী রূপ নেয় এক ঘোষণায়: যারা ইতিমধ্যে ওই পথ ধরেছে, তাদের কথা, আর তাদের ব্যাপারে নবী ﷺ-এর অবস্থান কোথায়।"
+          },
+          {
+            "en": "The verse moves in four steps. They divided their religion and became parties; you are not of them in anything; their affair rests only with Allah; then He will inform them of what they used to do. The Muyassar supplies what came before the dividing: they had been gathered on the oneness of Allah and on acting by His law, and then became groups and factions. At-Tabari reads the verse together with 6:161, two verses on, where the Prophet ﷺ is told to say that his Lord has guided him to a straight path, the upright way of Ibrahim (AS).",
+            "bn": "আয়াতটি এগোয় চারটি ধাপে। তারা দ্বীনকে ভাগ করেছে আর দলে দলে বিভক্ত হয়েছে; তাদের সঙ্গে আপনার কোনো সম্পর্ক নেই; তাদের ব্যাপার কেবল আল্লাহর কাছে; তারপর তিনি তাদের জানিয়ে দেবেন তারা কী করত। ভাগ হওয়ার আগের অবস্থাটা মুয়াসসার জানিয়ে দেয়। তারা একসময় আল্লাহর একত্ব আর তাঁর শরীয়ত মেনে চলার উপর একতাবদ্ধ ছিল, পরে নানা দল ও গোষ্ঠীতে ভাগ হয়ে গেছে। তাবারী আয়াতটি পড়েন দুই আয়াত পরের ৬:১৬১-এর সঙ্গে মিলিয়ে। সেখানে নবী ﷺ-কে বলতে বলা হয়েছে, তাঁর রব তাঁকে সরল পথ দেখিয়েছেন, ইবরাহীম (আঃ)-এর একনিষ্ঠ দ্বীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parted From It or Cut Apart",
+          "bn": "ছেড়ে গেছে, নাকি টুকরো করেছে"
+        },
+        "p": [
+          {
+            "en": "The first word was read two ways. Al-Qurtubi reports that Hamza and al-Kisa'i read faraqu with a long a, and that this was the reading of Ali ibn Abi Talib: from mufaraqa, parting, meaning that they abandoned their religion and went out of it. Ali used to say: by Allah, they did not divide it, they left it. The rest read farraqu, with the doubled r, they divided it. An-Nakha'i alone read faraqu short and light, which al-Qurtubi explains as believing in part of it and disbelieving in part.",
+            "bn": "প্রথম শব্দটি দুইভাবে পড়া হয়েছে। কুরতুবী জানান, হামযা ও কিসাঈ পড়েছেন ফা-রাকূ, আলিফসহ দীর্ঘ করে। আলী ইবন আবী তালিব (রাঃ)-এর কিরাআতও ছিল এটাই। শব্দটি এসেছে মুফারাকা থেকে, যার মানে বিচ্ছেদ: তারা নিজেদের দ্বীন ছেড়ে দিয়েছে, তা থেকে বেরিয়ে গেছে। আলী (রাঃ) বলতেন, আল্লাহর কসম, তারা দ্বীনকে ভাগ করেনি, তারা দ্বীন ছেড়ে গেছে। বাকিরা পড়েছেন ফাররাকূ, রা-তে তাশদীদ দিয়ে, অর্থাৎ ভাগ করেছে। কেবল নাখঈ পড়েছেন হালকা করে ফারাকূ। কুরতুবীর ব্যাখ্যায় এর অর্থ, কিছু অংশে ঈমান এনেছে আর কিছু অংশ অস্বীকার করেছে।"
+          },
+          {
+            "en": "At-Tabari reports Ali's reading with its chains, and that Ibn Mas'ud read farraqu, as did the readers of Madinah and Basrah and most of those of Kufah. His verdict is that both are known readings, each recited by leading imams of recitation, and that they agree in meaning. Everyone who goes astray has parted from his religion, and the parties have split the religion Allah approved for His servants, some becoming Jews, others Christians, others Magians. Whichever a reader recites, he is right, though at-Tabari himself chooses the doubled r of most readers.",
+            "bn": "আলী (রাঃ)-এর কিরাআতের সনদগুলো তাবারী উল্লেখ করেন। তিনি জানান, ইবন মাসঊদ (রাঃ) পড়তেন ফাররাকূ, আর মদীনা ও বসরার কারীরা এবং কূফার বেশির ভাগ কারীও তা-ই পড়েছেন। তাঁর সিদ্ধান্ত হলো, দুটিই পরিচিত কিরাআত, দুটিই কিরাআতের ইমামরা পড়েছেন, আর দুটির অর্থ এক। যে-ই পথভ্রষ্ট হয়, সে নিজের দ্বীন থেকে বিচ্ছিন্ন হয়। আবার দলগুলো আল্লাহর মনোনীত দ্বীনকে ভাগও করেছে: কেউ ইয়াহূদী হয়েছে, কেউ খ্রিস্টান, কেউ অগ্নিপূজক। যে কিরাআতেই পড়া হোক, পাঠক ঠিক আছেন। তবে তাবারী নিজে বেছে নেন বেশির ভাগ কারীর তাশদীদওয়ালা পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Dividers Were",
+          "bn": "বিভক্তকারী কারা ছিল"
+        },
+        "p": [
+          {
+            "en": "Who are they? The first answer is the Jews and Christians. At-Tabari gives it with chains from Mujahid, Qatada, ad-Dahhak and as-Suddi, and Ibn Kathir names the same four. Through al-Awfi, Ibn Abbas explains why: the Jews and Christians had differed and split before Muhammad ﷺ was sent, and when he was sent, Allah revealed this verse. Al-Qurtubi, who gives the same view from the same four, adds that the Qur'an describes them by their dividing elsewhere too, and cites 98:4 and 4:150.",
+            "bn": "এরা কারা? প্রথম উত্তর: ইয়াহূদী ও খ্রিস্টানরা। তাবারী এ মত সনদসহ এনেছেন মুজাহিদ, কাতাদা, দাহহাক ও সুদ্দী থেকে, আর ইবন কাসীরও এই চারজনের নাম নেন। আওফীর সূত্রে ইবন আব্বাস (রাঃ) কারণটা বলেন। মুহাম্মাদ ﷺ প্রেরিত হওয়ার আগেই ইয়াহূদী ও খ্রিস্টানরা মতভেদ করে ভাগ হয়ে গিয়েছিল। তিনি প্রেরিত হলে আল্লাহ এ আয়াত নাযিল করেন। কুরতুবীও এ মত একই চারজন থেকে আনেন। তিনি যোগ করেন, কুরআন অন্য জায়গাতেও তাদের বিভক্তির কথা বলেছে, আর প্রমাণ হিসেবে উল্লেখ করেন ৯৮:৪ ও ৪:১৫০।"
+          },
+          {
+            "en": "Al-Qurtubi then records two more views under the words it is said. One is that the mushrikun are meant, some of whom worshipped idols and some the angels. The other is that the verse is general to all disbelievers, and he adds that whoever innovates and brings what Allah did not command has divided his religion. Al-Baghawi records, also as it is said, that they are the people of innovations and doubtful matters in this Umma. At-Tabari reports others who held that it meant the innovators of this Umma, who followed the ambiguous parts of the Qur'an and left its decisive parts.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে আরও দুটি মত আনেন। একটি হলো, এখানে মুশরিকদের কথা বলা হয়েছে, যাদের কেউ মূর্তির পূজা করত, কেউ ফেরেশতাদের। অন্যটি হলো, আয়াতটি সব কাফিরের জন্য সাধারণ। তিনি সঙ্গে যোগ করেন, যে-ই নতুন কিছু উদ্ভাবন করে আর এমন কিছু আনে যার আদেশ আল্লাহ দেননি, সে-ও নিজের দ্বীনকে ভাগ করল। বাগাভীও 'বলা হয়' বলে আনেন, এরা এই উম্মাহর বিদআত ও সংশয়ের লোক। তাবারী আরেক দলের মত উল্লেখ করেন: এরা এই উম্মাহর বিদআতপন্থী, যারা কুরআনের মুহকাম আয়াত ছেড়ে মুতাশাবিহের পেছনে ছুটেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brothers of One Father",
+          "bn": "এক পিতার সন্তান সব নবী"
+        },
+        "p": [
+          {
+            "en": "Two commentators settle the question by widening it. Ibn Kathir says the apparent meaning is that the verse is general, covering everyone who leaves Allah's religion and opposes it, since Allah sent His Messenger with guidance and the religion of truth, and His law is one, without difference or division. At-Tabari's own judgement is that the Prophet ﷺ is clear of everyone who left the true religion he was sent with: the mushrik and the idol-worshipper, the Jew and the Christian, and the innovator who brought into the religion something that led him away from the straight path.",
+            "bn": "দুজন মুফাসসির প্রশ্নটির মীমাংসা করেন পরিসর বড় করে। ইবন কাসীর বলেন, বাহ্যিক অর্থ হলো আয়াতটি সাধারণ। যে-ই আল্লাহর দ্বীন ছেড়ে তার বিরোধিতা করে, সবাই এর আওতায়। কারণ আল্লাহ তাঁর রাসূলকে পাঠিয়েছেন হিদায়াত ও সত্য দ্বীন দিয়ে, আর তাঁর শরীয়ত একটিই, তাতে কোনো বিরোধ বা বিভক্তি নেই। তাবারীর নিজের সিদ্ধান্ত: নবী ﷺ যে সত্য দ্বীন নিয়ে প্রেরিত, তা যে-ই ছেড়েছে, তার থেকে তিনি মুক্ত। মুশরিক ও মূর্তিপূজক, ইয়াহূদী ও খ্রিস্টান, আর সেই বিদআতি, যে দ্বীনে এমন কিছু উদ্ভাবন করেছে যা তাকে সরল পথ থেকে সরিয়ে দিয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir sets the verse beside 42:13, where Allah ordains for this Umma what He enjoined on Nuh, Ibrahim, Musa and Isa (AS): establish the religion and do not split in it. He then cites, without naming a source, a hadith that the prophets are brothers with one religion. Al-Bukhari (3443) has it from Abu Hurayra: the Messenger of Allah ﷺ said, 'Both in this world and in the Hereafter, I am the nearest of all the people to Jesus, the son of Mary. The prophets are paternal brothers; their mothers are different, but their religion is one.'",
+            "bn": "ইবন কাসীর আয়াতটি রাখেন ৪২:১৩-এর পাশে। সেখানে আল্লাহ এই উম্মাহর জন্য সেই দ্বীনই নির্ধারণ করেছেন, যার নির্দেশ দিয়েছিলেন নূহ, ইবরাহীম, মূসা ও ঈসা (আঃ)-কে: দ্বীন কায়েম করো, আর তাতে বিভক্ত হয়ো না। এরপর তিনি সূত্র না জানিয়ে একটি হাদীস আনেন: নবীরা ভাই ভাই, তাঁদের দ্বীন এক। বুখারী (৩৪৪৩) এটি এনেছেন আবূ হুরায়রা (রাঃ) থেকে। রাসূলুল্লাহ ﷺ বলেছেন: 'দুনিয়া ও আখিরাতে মারইয়ামের পুত্র ঈসার সবচেয়ে নিকটজন আমি। নবীরা বৈমাত্রেয় ভাই: তাঁদের মা ভিন্ন ভিন্ন, কিন্তু দ্বীন এক।'"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing to Do With Them",
+          "bn": "তাদের সঙ্গে কোনো সম্পর্ক নেই"
+        },
+        "p": [
+          {
+            "en": "Lasta minhum fi shay': you are not of them in anything. The first dispute is whether this was a lasting word or a passing one. At-Tabari records from as-Suddi that the Prophet ﷺ had not yet been commanded to fight them, and that the verse was abrogated when fighting was commanded in Surat Bara'a, at 9:5. Al-Baghawi gives the same view under the words it is said, glossing the phrase as you have nothing to do with fighting them, and ties it to those who take the verse to mean the Jews and Christians.",
+            "bn": "লাসতা মিনহুম ফী শাইয়: তাদের সঙ্গে আপনার কোনো কিছুতেই সম্পর্ক নেই। প্রথম মতভেদ হলো, কথাটি স্থায়ী, নাকি সাময়িক। তাবারী সুদ্দী থেকে বর্ণনা করেন, তখনো নবী ﷺ-কে তাদের সঙ্গে লড়াইয়ের আদেশ দেওয়া হয়নি। পরে সূরা বারাআতে, ৯:৫ আয়াতে লড়াইয়ের আদেশ এলে এ আয়াত মানসূখ হয়ে যায়। বাগাভীও 'বলা হয়' বলে একই মত আনেন। তাঁর ব্যাখ্যায় কথাটির মানে, তাদের সঙ্গে লড়াইয়ের ব্যাপারে আপনার কিছু করার নেই। তিনি জানান, এ মত তাঁদের, যাঁরা আয়াতটিকে ইয়াহূদী ও খ্রিস্টানদের ব্যাপারে ধরেন।"
+          },
+          {
+            "en": "Others in at-Tabari hold that the verse is not abrogated: it is a report, not a command, and abrogation touches only commands and prohibitions. Allah was telling His Prophet that some of his Umma would introduce things into his religion after him. Abu l-Ahwas would recite it and say: your Prophet ﷺ is clear of them. At-Tabari sides with this. The words announce the Prophet's distance from the innovators of his Umma, the mushrik parties, and the Jews and Christians. They do not forbid fighting them, and with no clear proof or report of abrogation, they cannot be ruled abrogated.",
+            "bn": "তাবারী আরেক দলের মত আনেন: আয়াতটি মানসূখ নয়। কারণ এটি সংবাদ, আদেশ নয়, আর নাসখ ঘটে কেবল আদেশ ও নিষেধে। আল্লাহ তাঁর নবীকে জানাচ্ছিলেন, তাঁর পরে তাঁর উম্মাহর কেউ কেউ দ্বীনে নতুন কিছু ঢোকাবে। আবুল আহওয়াস আয়াতটি তিলাওয়াত করে বলতেন: তোমাদের নবী ﷺ তাদের থেকে মুক্ত। তাবারী এ মতের পক্ষেই। তাঁর মতে কথাটি ঘোষণা করে, নবী ﷺ তাঁর উম্মাহর বিদআতিদের থেকে, মুশরিক দলগুলো থেকে, আর ইয়াহূদী ও খ্রিস্টানদের থেকে মুক্ত। এতে লড়াই নিষেধ করার কিছু নেই। নাসখের স্পষ্ট প্রমাণ বা বর্ণনাও নেই, তাই একে মানসূখ বলে রায় দেওয়া যায় না।"
+          },
+          {
+            "en": "Al-Qurtubi takes the phrase as a disavowal made binding on the Prophet ﷺ, and compares his saying on whoever cheats, which Muslim (101) gives from Abu Hurayra: 'He who took up arms against us is not of us and he who acted dishonestly towards us is not of us.' That is, we are clear of him. As-Sa'di reads the phrase the same way: you are not of them and they are not of you, because they opposed and defied you. Al-Farra', quoted by al-Qurtubi, supplies an elided word instead: you bear nothing of their punishment; your task is only to warn.",
+            "bn": "কুরতুবী কথাটিকে দেখেন এমন এক সম্পর্কচ্ছেদ হিসেবে, যা নবী ﷺ-এর উপর আবশ্যক করা হয়েছে। তিনি তুলনা করেন প্রতারকের ব্যাপারে নবী ﷺ-এর বাণীর সঙ্গে। মুসলিম (১০১) সেটি এনেছেন আবূ হুরায়রা (রাঃ) থেকে: 'যে আমাদের বিরুদ্ধে অস্ত্র ধরে, সে আমাদের দলভুক্ত নয়, আর যে আমাদের সঙ্গে প্রতারণা করে, সে-ও আমাদের দলভুক্ত নয়।' অর্থাৎ আমরা তার থেকে মুক্ত। সা'দীও একইভাবে পড়েন: আপনি তাদের কেউ নন, তারাও আপনার কেউ নয়, কারণ তারা আপনার বিরোধিতা করেছে, জেদ ধরেছে। কুরতুবীর উদ্ধৃতিতে ফাররা অবশ্য একটি উহ্য শব্দ ধরে নেন: তাদের শাস্তির কোনো ভার আপনার উপর নেই, আপনার কাজ কেবল সতর্ক করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Affair Kept by Allah",
+          "bn": "তাদের ব্যাপার আল্লাহর কাছে"
+        },
+        "p": [
+          {
+            "en": "Innama amruhum ila Allah: their affair rests only with Allah. Al-Qurtubi calls this a consolation for the Prophet ﷺ. At-Tabari voices it as Allah's own words: I am the One to whom their affair belongs, not you and not anyone else. Either I punish them, if they hold to their straying and their dividing of the religion, or I pardon them, turning to them in their repentance by My favour. The Muyassar keeps the same two doors open: He will repay whoever of them repented and did good, and punish whoever did wrong.",
+            "bn": "ইন্নামা আমরুহুম ইলাল্লাহ: তাদের ব্যাপার কেবল আল্লাহর কাছে। কুরতুবী একে বলেন নবী ﷺ-এর জন্য সান্ত্বনা। তাবারী কথাটি তুলে ধরেন আল্লাহর নিজের জবানিতে: তাদের ব্যাপার একমাত্র আমার হাতে, আপনার হাতে নয়, আর কারও হাতেও নয়। তারা যদি পথভ্রষ্টতা আর দ্বীন ভাগ করায় অটল থাকে, আমি শাস্তি দেব। নইলে তাদের তওবা কবুল করে নিজ অনুগ্রহে মাফ করে দেব। মুয়াসসারও এই দুটি দরজাই খোলা রাখে: তাদের মধ্যে যে তওবা করে ভালো কাজ করেছে, তাকে তিনি প্রতিদান দেবেন, আর যে মন্দ করেছে, তাকে শাস্তি দেবেন।"
+          },
+          {
+            "en": "Then He will inform them of what they used to do. Al-Baghawi places this at their arrival on the Day of Resurrection; at-Tabari has Allah tell them in the Hereafter and repay each for what he did in this world. Ibn Kathir compares 22:17, where Allah will judge on that Day between the believers, the Jews, the Sabians, the Christians, the Magians and those who associate partners with Him. The next verse, 6:160, then sets out the measure of that repayment, and 6:164 returns to the informing, about what people used to differ over.",
+            "bn": "তারপর তিনি তাদের জানিয়ে দেবেন তারা কী করত। বাগাভীর মতে এটা ঘটবে কিয়ামতের দিন, যখন তারা হাজির হবে। তাবারীর ভাষায় আল্লাহ আখিরাতে তাদের জানাবেন, আর দুনিয়াতে যে যা করেছে, তার প্রতিদান দেবেন। ইবন কাসীর তুলনা করেন ২২:১৭-এর সঙ্গে। সেখানে বলা হয়েছে, মুমিন, ইয়াহূদী, সাবিঈ, খ্রিস্টান, অগ্নিপূজক আর মুশরিকদের মধ্যে আল্লাহ কিয়ামতের দিন ফয়সালা করবেন। পরের আয়াত ৬:১৬০ সেই প্রতিদানের মাপ জানিয়ে দেয়। আর ৬:১৬৪ আবার ফিরে আসে এই জানিয়ে দেওয়ার কথায়, এবার মানুষ যা নিয়ে মতভেদ করত সে বিষয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports That Do Not Hold",
+          "bn": "যে বর্ণনাগুলো টেকে না"
+        },
+        "p": [
+          {
+            "en": "No sound hadith that names this verse appears in the sources read here. At-Tabari relays a report through Abu Hurayra, raised to the Prophet ﷺ, naming whom the verse means. Ibn Kathir says its chain is not sound, since Abbad ibn Kathir is abandoned as a narrator, and that he erred in raising it: Sufyan ath-Thawri has it from Abu Hurayra as his own words, that the verse was revealed about this Umma. At-Tabari gives that unraised form too. The raised wording is not quoted here.",
+            "bn": "এ আয়াতের নাম ধরে কোনো সহীহ হাদীস এখানে পড়া সূত্রগুলোতে পাওয়া যায়নি। তাবারী আবূ হুরায়রা (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন, যাতে আয়াতটি কাদের বোঝায় তা বলা আছে। ইবন কাসীর বলেন, এর সনদ সহীহ নয়। কারণ এর এক বর্ণনাকারী আব্বাদ ইবন কাসীর পরিত্যক্ত। তিনি কথাটিকে নবী ﷺ-এর বাণী বানিয়ে ভুল করেছেন। সুফয়ান সাওরী এটি এনেছেন আবূ হুরায়রা (রাঃ)-এর নিজের কথা হিসেবে: আয়াতটি এই উম্মাহর ব্যাপারে নাযিল হয়েছে। তাবারীও এই রূপটি আনেন। নবী ﷺ-এর নামে বর্ণিত রূপটির ভাষা এখানে উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "A second report has Umar relay words of the Prophet ﷺ to A'isha about the verse. Ibn Kathir notes that Ibn Mardawayh records it and calls it gharib, not sound as the Prophet's words; al-Qurtubi and al-Baghawi bring it too, and it is mentioned here only. Al-Baghawi and Ma'arif al-Qur'an also cite the report of earlier communities and this Umma splitting into numbered sects. At-Tirmidhi's version (2641) is from Abdullah ibn Amr, and he grades it hasan gharib. It is not tied to this verse, and nothing here rests on it.",
+            "bn": "দ্বিতীয় বর্ণনায় উমর (রাঃ) আয়াতটি সম্পর্কে আয়েশা (রাঃ)-কে বলা নবী ﷺ-এর কথা জানান। ইবন কাসীর বলেন, ইবন মারদাওয়াইহ এটি বর্ণনা করেছেন, আর তিনি একে গারীব বলেন, নবী ﷺ-এর বাণী হিসেবে সহীহ নয়। কুরতুবী ও বাগাভীও এটি আনেন। তাই এখানে শুধু এর উল্লেখ রইল। আগের উম্মতগুলো আর এই উম্মাহ নির্দিষ্ট সংখ্যক দলে ভাগ হওয়ার বর্ণনাটিও বাগাভী ও মাআরিফুল কুরআন আনে। তিরমিযীর বর্ণনা (২৬৪১) আবদুল্লাহ ইবন আমর (রাঃ) থেকে, আর তিরমিযী একে হাসান গারীব বলেছেন। এটি এ আয়াতের সঙ্গে যুক্ত নয়, আর এখানে কিছুই এর উপর দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counsel Given at Parting",
+          "bn": "বিদায়ের সুরে উপদেশ"
+        },
+        "p": [
+          {
+            "en": "A narration that al-Baghawi brings here with his own chain speaks to the subject without naming the verse. In at-Tirmidhi (2676), al-Irbad ibn Sariya says the Prophet ﷺ gave an exhortation after the dawn prayer that sounded like a farewell, and said: 'I order you to have Taqwa of Allah, and to listen and obey, even in the case of an Ethiopian slave. Indeed, whomever among you lives, he will see much difference. Beware of the newly invented matters, for indeed they are astray. Whoever among you sees that, then he must stick to my Sunnah and the Sunnah of the rightly guided Khulafa', cling to it with the molars.'",
+            "bn": "একটি বর্ণনা বিষয়টির সঙ্গে মেলে, যদিও তার ভাষায় এ আয়াতের উল্লেখ নেই। বাগাভী নিজের সনদে এটি এখানে এনেছেন। তিরমিযীর বর্ণনায় (২৬৭৬) ইরবায ইবন সারিয়া (রাঃ) বলেন, ফজরের সালাতের পর নবী ﷺ এমন এক নসীহত করলেন, যা শুনে মনে হলো বিদায়ী উপদেশ। তিনি বললেন: 'আমি তোমাদের আল্লাহর তাকওয়ার আদেশ দিচ্ছি, আর শোনা ও মানার, যদিও সে একজন হাবশী গোলাম হয়। তোমাদের মধ্যে যে বেঁচে থাকবে, সে অনেক মতভেদ দেখবে। নবউদ্ভাবিত বিষয় থেকে সাবধান থেকো, কারণ সেগুলো পথভ্রষ্টতা। তোমাদের কেউ তা পেলে সে যেন আমার সুন্নাহ আর হিদায়াতপ্রাপ্ত খুলাফায়ে রাশিদীনের সুন্নাহ আঁকড়ে ধরে, মাড়ির দাঁত দিয়ে কামড়ে ধরে রাখে।'"
+          },
+          {
+            "en": "At-Tirmidhi grades it hasan sahih. It foretells difference and answers it by holding to a Sunnah, not to a side. As-Sa'di draws a general lesson from the verse in the same direction: the religion commands gathering and concord, and forbids splitting and disputing among its people, in its foundations and in its branches. He describes the dividers as people who each took one part of the law as their whole religion and left its like, or what was more deserving.",
+            "bn": "তিরমিযী একে হাসান সহীহ বলেছেন। বর্ণনাটি মতভেদের ভবিষ্যদ্বাণী করে, আর তার জবাব দেয় সুন্নাহ আঁকড়ে ধরার কথা বলে, কোনো পক্ষ আঁকড়ে ধরার কথা বলে নয়। সা'দী আয়াতটি থেকে একই দিকে একটি সাধারণ শিক্ষা টানেন। দ্বীন একতা ও সম্প্রীতির আদেশ দেয়, আর দ্বীনের লোকদের মধ্যে বিভক্তি ও বিবাদ নিষেধ করে, মূল বিষয়ে যেমন, শাখা-প্রশাখার বিষয়েও তেমন। বিভক্তকারীদের বর্ণনা তিনি দেন এভাবে: প্রত্যেকে শরীয়তের একটা অংশ নিয়ে সেটাকেই পুরো দ্বীন বানিয়েছে, আর তার সমান গুরুত্বের, কিংবা তার চেয়েও বেশি জরুরি অংশ ছেড়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Pointing Elsewhere",
+          "bn": "অন্যের দিকে আঙুল তোলার আগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those who divided Allah's religion, whom the commentators identify as the People of the Book, or the mushrikun, or the innovators of this Umma, and it declares the Prophet ﷺ clear of them. It licenses nothing against any living person or community. It gives no one the right to name a present-day group, school, movement or state as the sects it means, and the verse itself takes the verdict out of human hands.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে তাদের কথা, যারা আল্লাহর দ্বীনকে ভাগ করেছে। মুফাসসিররা তাদের চিহ্নিত করেছেন আহলে কিতাব হিসেবে, কিংবা মুশরিক হিসেবে, কিংবা এই উম্মাহর বিদআতিদের হিসেবে। আর আয়াতটি ঘোষণা করে, নবী ﷺ তাদের থেকে মুক্ত। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজকের কোনো দল, মাযহাব, আন্দোলন বা রাষ্ট্রকে এ আয়াতের দল বলে চিহ্নিত করার অধিকার কাউকে দেয় না। আর রায় দেওয়ার ভার আয়াত নিজেই মানুষের হাত থেকে সরিয়ে নিয়েছে।"
+          },
+          {
+            "en": "What the verse leaves its reader is a question about himself. At-Tabari relays, through Amr ibn Qays, words attributed to Umm Salama, and says that Murra at-Tayyib spoke them too: let a person take care not to be one with whom the Messenger of Allah ﷺ has nothing to do. Then this verse was recited. The fear is not of other people's dividing but of one's own. Do I hold the religion whole, or keep the part that suits me, and leave the judging of others to Allah?",
+            "bn": "আয়াতটি পাঠকের হাতে রেখে যায় নিজেকে নিয়ে একটি প্রশ্ন। তাবারী আমর ইবন কায়সের সূত্রে উম্মে সালামা (রাঃ)-এর নামে একটি কথা আনেন, আর জানান মুররা আত-তাইয়িবও কথাটি বলেছেন: প্রত্যেকে যেন সাবধান থাকে, যাতে সে এমন কেউ না হয়ে যায় যার সঙ্গে রাসূলুল্লাহ ﷺ-এর কোনো সম্পর্ক নেই। তারপর এ আয়াত তিলাওয়াত করা হয়। ভয়টা অন্যের বিভক্তি নিয়ে নয়, নিজের বিভক্তি নিয়ে। আমি কি দ্বীনকে পুরোটা ধরে রাখি, নাকি যে অংশ আমার সুবিধামতো সেটুকুই রাখি? আর অন্যের বিচার কি আল্লাহর উপর ছেড়ে দিই?"
+          }
+        ]
+      }
+    ]
+  },
   "6:160": {
     "sections": [
       {
