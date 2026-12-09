@@ -53309,6 +53309,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answering wrong with good is granted to the patient: practise holding back your anger in small things, and ask Allah for the trait, since it is given to those of a great portion.",
     "lessonBn": "মন্দের জবাবে ভালো করার গুণ পায় ধৈর্যশীলেরা। ছোটখাটো ব্যাপারে রাগ চেপে রাখার অভ্যাস করুন, আর আল্লাহর কাছে গুণটি চান, কারণ তা দেওয়া হয় মহা ভাগ্যবানদেরই।"
+  },
+  "40:77": {
+    "reflectionEn": "The verses before this one end at the gates of Hell, closing on the arrogant. Then the address turns to the Messenger ﷺ, still living among people who mock him: be patient, Allah's promise is true. What follows is honest about time. Perhaps you will see some of what they are promised; perhaps you will die first. Either way, to Us they return. He is not promised a seat from which to watch the outcome, only the certainty that the outcome belongs to Allah. Everything else in the verse is Allah's doing: He shows, He takes, to Him they go back. The one task left to the Messenger is patience. How much of my steadiness depends on seeing results, and would it survive not seeing them?",
+    "reflectionBn": "এর আগের আয়াতগুলো শেষ হয়েছে জাহান্নামের দরজায়, অহংকারীদের পেছনে যা বন্ধ হয়ে যায়। তারপর কথা ঘুরে যায় রাসূল ﷺ-এর দিকে। তিনি তখনো সেই মানুষদের মাঝেই আছেন, যারা তাঁকে নিয়ে ঠাট্টা করে। তাঁকে বলা হয়: ধৈর্য ধরো, আল্লাহর ওয়াদা সত্য। এর পরের কথাটা সময়ের ব্যাপারে খুবই খোলামেলা। হয়তো তাদের যা বলা হয়েছে তার কিছু তুমি দেখে যাবে, হয়তো তার আগেই তোমার মৃত্যু হবে। যেটাই হোক, তারা ফিরবে আমারই কাছে। পরিণতি নিজের চোখে দেখার কোনো নিশ্চয়তা তাঁকে দেওয়া হয়নি। নিশ্চয়তা শুধু এটুকু যে পরিণতির মালিক আল্লাহ। আয়াতের বাকি সবকিছুই আল্লাহর কাজ: তিনি দেখান, তিনি তুলে নেন, তাঁর কাছেই সবাই ফেরে। রাসূলের ভাগে থাকে কেবল ধৈর্য। আমার অবিচল থাকাটা কতখানি ফল দেখতে পাওয়ার উপর নির্ভর করে? ফল না দেখলেও কি তা টিকে থাকবে?",
+    "pointsEn": [
+      "Where am I doing something good while quietly demanding to see the result before I am willing to keep going?",
+      "If I never saw what came of my effort for the truth, would the effort still feel worth making?",
+      "When people mock what I believe, do I answer with patience, or with a wish to see them humbled?",
+      "Which outcome am I trying to manage that this verse places in Allah's hands and not in mine?",
+      "What would change this week if I counted the work itself as my share and left the timing to Allah?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটা আমি করছি অথচ মনে মনে শর্ত দিয়ে রেখেছি যে ফল না দেখলে আর এগোব না?",
+      "সত্যের পক্ষে আমার চেষ্টার ফল যদি কোনোদিন চোখে না দেখি, তবু কি সে চেষ্টা করার মতো মনে হবে?",
+      "আমার বিশ্বাস নিয়ে কেউ ঠাট্টা করলে আমি কি ধৈর্য দিয়ে জবাব দিই, নাকি মনে মনে চাই তারা অপদস্থ হোক?",
+      "কোন পরিণতিটা আমি নিজের হাতে সামলাতে চাইছি, যা এ আয়াত আল্লাহর হাতে রেখেছে, আমার হাতে নয়?",
+      "কাজটাকেই যদি আমার ভাগ ধরি আর সময়ের হিসাব আল্লাহর উপর ছেড়ে দিই, এ সপ্তাহে আমার মধ্যে কী বদলাবে?"
+    ],
+    "lessonEn": "Keep doing what is right with patience, whether or not you live to see where it leads; the promise is Allah's, and so are its timing and its fulfilment.",
+    "lessonBn": "ফল নিজের চোখে দেখে যান বা না যান, ধৈর্য ধরে সঠিক কাজ চালিয়ে যান। ওয়াদা আল্লাহর, আর তা পূরণের সময় ও পদ্ধতিও তাঁরই হাতে।"
   }
 };
 

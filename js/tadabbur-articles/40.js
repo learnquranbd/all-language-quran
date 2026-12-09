@@ -6007,6 +6007,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "Right After the Gates of Hell",
+          "bn": "জাহান্নামের দরজার ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "The verses just before this one follow the disputers of 40:69 to their end: dragged in chains, asked where their partners have gone, and told in 40:76 to enter the gates of Hell, a wretched abode for the arrogant. Then the address turns. Fa-sbir: so be patient. The one spoken to is the Prophet ﷺ, still living among the people who deny him. Al-Qurtubi names the purpose of the verse in one word, tasliya: it is a consolation for the Prophet.",
+            "bn": "এর ঠিক আগের আয়াতগুলো ৪০:৬৯-এর সেই বিতর্ককারীদের শেষ পরিণতি পর্যন্ত দেখিয়ে দেয়। শিকলে বেঁধে তাদের টেনে নেওয়া হয়, জিজ্ঞেস করা হয় তাদের শরীকেরা কোথায় গেল, আর ৪০:৭৬-এ বলা হয়: জাহান্নামের দরজাগুলো দিয়ে ঢুকে পড়ো, অহংকারীদের আবাস কত নিকৃষ্ট! তারপর কথার মোড় ঘোরে। ফাসবির: অতএব ধৈর্য ধরো। যাঁকে বলা হচ্ছে তিনি নবী ﷺ, যিনি তখনো তাঁকে অস্বীকারকারী মানুষদের মাঝেই বাস করছেন। কুরতুবী আয়াতটির উদ্দেশ্য একটি শব্দে বলে দেন: তাসলিয়া, অর্থাৎ নবীর জন্য সান্ত্বনা।"
+          },
+          {
+            "en": "Each commentator names what the patience is to bear. For Ibn Kathir it is the denial of those among his people who called him a liar. At-Tabari names two burdens: the idolaters' arguing with him over the signs of Allah sent down to him, and their denial of him. As-Sa'di widens it to his calling of his people and whatever harm reached him from them. Al-Muyassar gives the patience a direction as well: be patient, and carry on along the path of the call.",
+            "bn": "ধৈর্যটা কিসের উপর, প্রত্যেক মুফাসসির তা নিজের মতো করে বলেন। ইবন কাসীরের কাছে তা হলো তাঁর কওমের যারা তাঁকে মিথ্যাবাদী বলেছিল, তাদের অস্বীকার। তাবারী দুটি বোঝার কথা বলেন: আল্লাহর নাজিল করা আয়াত নিয়ে মুশরিকদের তাঁর সঙ্গে তর্ক, আর তাঁকে মিথ্যা বলা। সা'দী পরিধিটা বাড়িয়ে দেন: কওমকে দাওয়াত দেওয়ার কাজ, আর সে কাজে তাদের কাছ থেকে যত কষ্ট তাঁর উপর এসেছে। মুয়াসসার ধৈর্যকে একটা দিকও দেখিয়ে দেয়: হে রাসূল, ধৈর্য ধরুন আর দাওয়াতের পথে এগিয়ে চলুন।"
+          },
+          {
+            "en": "The first five words are not new to the surah. Fa-sbir inna wa'd Allahi haqq stands word for word at the start of 40:55, just after the story of Musa (AS), and there the command led on to seeking forgiveness and glorifying Allah with praise at evening and morning. Here, after the scene at the gates of Hell, it leads on to a conditional about time: what the Prophet ﷺ might live to see, and what he might not. That second half is the ground this verse holds as its own.",
+            "bn": "প্রথম পাঁচটি শব্দ এ সূরায় নতুন নয়। ফাসবির ইন্না ওয়া'দাল্লাহি হাক্ক, হুবহু এ কথা দিয়েই ৪০:৫৫ শুরু হয়েছিল, মূসা (আঃ)-এর কাহিনির ঠিক পরে। সেখানে আদেশের পর এসেছিল ইস্তিগফার, আর সকাল-সন্ধ্যা প্রশংসাসহ আল্লাহর তাসবীহ। এখানে জাহান্নামের দরজার দৃশ্যের পর আদেশের সঙ্গে জুড়েছে সময় নিয়ে একটি শর্ত: নবী ﷺ জীবদ্দশায় কী দেখে যেতে পারেন, আর কী না-ও দেখতে পারেন। আয়াতের এই দ্বিতীয় অর্ধেকটাই তার নিজস্ব জমি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Help for Him, Punishment for Them",
+          "bn": "তাঁর জন্য সাহায্য, তাদের জন্য শাস্তি"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of promising twice, and the commentators read the two promises as facing different ways. The first, wa'd Allah, is the promise made to the Prophet ﷺ. Al-Baghawi glosses it in a word, bi-nasrika: the promise of your help. At-Tabari spells out three parts: victory over them, ascendancy over them, and punishment brought down on them. Ibn Kathir adds the outcome, that the good end will be his and his followers'. As-Sa'di reads it more widely: Allah will help His religion, raise His word and help His messengers. Both say it holds in this world and the next.",
+            "bn": "আয়াতে ওয়াদার কথা দুবার এসেছে, আর মুফাসসিরদের পাঠে দুটি ওয়াদার মুখ দুই দিকে। প্রথমটি ওয়া'দাল্লাহ, যা নবী ﷺ-কে দেওয়া হয়েছে। বাগাভী এক কথায় এর ব্যাখ্যা দেন: বিনাসরিকা, অর্থাৎ আপনাকে সাহায্য করার ওয়াদা। তাবারী এর তিনটি অংশ খুলে বলেন: তাদের উপর বিজয়, তাদের উপর প্রাধান্য, আর তাদের উপর শাস্তি নামিয়ে আনা। ইবন কাসীর যোগ করেন শেষ ফলের কথা: শুভ পরিণাম হবে তাঁর আর তাঁর অনুসারীদের। সা'দী আরও প্রশস্ত করে পড়েন: আল্লাহ তাঁর দ্বীনকে সাহায্য করবেন, তাঁর বাণীকে উঁচু করবেন, তাঁর রাসূলদের সাহায্য করবেন। দুজনেই বলেন, এ ওয়াদা দুনিয়াতেও খাটে, আখিরাতেও।"
+          },
+          {
+            "en": "As-Sa'di's wording comes close to 40:51 in this same surah: We will surely help Our messengers and those who believe, in the life of this world and on the Day the witnesses stand. The second promise sits in the verb na'iduhum, what We promise them, and there the promised thing is punishment. At-Tabari: the punishment and vengeance We promise these idolaters, that it should come down on them. Al-Baghawi and al-Muyassar gloss it the same way, of the punishment. The Arabic verb here is in the present tense; 43:42, voicing the same thought, uses the past, wa'adnahum.",
+            "bn": "সা'দীর এ কথা এই সূরারই ৪০:৫১-এর খুব কাছাকাছি: আমি অবশ্যই আমার রাসূলদের ও মুমিনদের সাহায্য করব দুনিয়ার জীবনে, আর সেদিনও, যেদিন সাক্ষীরা দাঁড়াবে। দ্বিতীয় ওয়াদাটি আছে না'ইদুহুম ক্রিয়ায়, যা আমি তাদের ওয়াদা দিই, আর সেখানে ওয়াদার বিষয় শাস্তি। তাবারী বলেন: এই মুশরিকদের আমি যে শাস্তি ও প্রতিশোধের ওয়াদা দিই, যেন তা তাদের উপর নেমে আসে। বাগাভী আর মুয়াসসারও একই ব্যাখ্যা দেন: শাস্তির ওয়াদা। আরবি ক্রিয়াটি এখানে বর্তমান কালের। ৪৩:৪২ একই কথা বলতে গিয়ে অতীত কাল ব্যবহার করে: ওয়া'আদনাহুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Condition Is Built",
+          "bn": "শর্তবাক্যের গাঁথুনি"
+        },
+        "p": [
+          {
+            "en": "Fa-imma nuriyannaka: whether We show you. Al-Qurtubi parses it in a few lines. The verb stands in the jussive position that a condition gives it. The ma inside imma is za'ida, extra, added for emphasis, and so is the nun on the verb, the doubled -anna of nuriyannaka. With that nun, he says, the jussive marking goes and the verb is fixed on a fatha. Aw natawaffayannaka, or We take you, is joined to it, and fa-ilayna yurja'un, to Us they will be returned, is the answer to the condition.",
+            "bn": "ফাইম্মা নুরিয়ান্নাকা: যদি আমি তোমাকে দেখাই। কুরতুবী কয়েক লাইনে এর ব্যাকরণ বলে দেন। শর্তের কারণে ক্রিয়াটি জযমের অবস্থানে আছে। ইম্মার ভেতরের মা হলো যায়িদা, অর্থাৎ অতিরিক্ত, জোর দেওয়ার জন্য যোগ করা। ক্রিয়ার শেষের নূনও তাই, নুরিয়ান্নাকা শব্দের তাশদীদওয়ালা আন্না। তাঁর কথায়, এই নূনের সঙ্গে জযমের চিহ্ন সরে যায়, আর ক্রিয়াটি ফাতহার উপর স্থির হয়ে যায়। আও নাতাওয়াফফায়ান্নাকা, অথবা তোমাকে তুলে নিই, অংশটি প্রথম ক্রিয়ার সঙ্গে যুক্ত। আর ফাইলাইনা ইউরজা'ঊন, আমার কাছেই তাদের ফিরিয়ে আনা হবে, এটি শর্তের জবাব।"
+          },
+          {
+            "en": "As-Sa'di sets the sentence out another way. After whether We show you some of what We promise them he adds, in this world, then fa-dhaka: then that is that. The first branch gets a short answer of its own, and the words to Us they will be returned follow the second branch, before their punishment, glossed as We will recompense them for their deeds. Al-Qurtubi names the return as the answer, al-jawab; as-Sa'di supplies an unspoken answer for the first branch. The two readings are set down here side by side, and neither is preferred.",
+            "bn": "সা'দী বাক্যটা সাজান অন্যভাবে। যদি আমি তাদের যা ওয়াদা দিই তার কিছু তোমাকে দেখাই, এ অংশের পর তিনি যোগ করেন: দুনিয়াতে, ফাযাক, অর্থাৎ তাহলে তো হলোই। প্রথম শাখা এভাবে নিজের একটা ছোট জবাব পেয়ে যায়। আর আমার কাছেই তারা ফিরবে কথাটি আসে দ্বিতীয় শাখার পরে, তাদের শাস্তির আগে, আর তিনি এর ব্যাখ্যা দেন: আমি তাদের আমলের প্রতিদান দেব। কুরতুবী ফেরার অংশটিকে বলেন জবাব, আল-জাওয়াব। সা'দী প্রথম শাখার জন্য একটা না-বলা জবাব জুড়ে দেন। দুটি পাঠই এখানে পাশাপাশি রাখা হলো, কোনোটিকে প্রাধান্য দেওয়া হয়নি।"
+          },
+          {
+            "en": "The mushaf itself shows the two pieces that al-Qurtubi names. In 13:40 the same opening is written apart, wa-in ma nuriyannaka, while here it is joined, fa-imma. In both places the verbs carry the doubled nun. However the sentence is parsed, the added emphasis falls on verbs whose actor is Allah, and the condition leaves open which of the two branches will come true.",
+            "bn": "কুরতুবী যে দুটি অংশের কথা বলেন, মুসহাফ নিজেই তা দেখিয়ে দেয়। ১৩:৪০-এ একই শুরুটা আলাদা করে লেখা, ওয়া ইন মা নুরিয়ান্নাকা। আর এখানে লেখা জুড়ে দিয়ে, ফাইম্মা। দুই জায়গাতেই ক্রিয়াগুলোর শেষে তাশদীদওয়ালা নূন। বাক্যটা যেভাবেই বিশ্লেষণ করা হোক, বাড়তি জোরটা পড়ে এমন ক্রিয়ার উপর, যার কর্তা আল্লাহ। আর দুটি শাখার কোনটি সত্য হবে, শর্তটি তা খোলা রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Lived to See",
+          "bn": "জীবদ্দশায় যা তিনি দেখলেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads whether We show you some of what We promise them as fi al-dunya, in this world, and adds at once, wa-kadhalika waqa': and so it happened. The great men and leaders among those deniers were wiped out on the day of Badr, and in that Allah cooled the eyes of the believers. Then Allah opened Makkah to him, and the rest of the Arabian Peninsula, in the days of his life ﷺ. The abridged English edition of his tafsir names those leaders as the leaders and nobles of Quraysh.",
+            "bn": "যদি আমি তাদের যা ওয়াদা দিই তার কিছু তোমাকে দেখাই, ইবন কাসীর এর অর্থ করেন ফিদ-দুনইয়া, দুনিয়াতেই। সঙ্গে সঙ্গে যোগ করেন: ওয়া কাযালিকা ওয়াকা'আ, আর তা-ই ঘটেছে। ওই অস্বীকারকারীদের বড় বড় নেতা আর গণ্যমান্যরা বদরের দিন নিশ্চিহ্ন হয়ে যায়, আর তাতে আল্লাহ মুমিনদের চোখ জুড়িয়ে দেন। তারপর আল্লাহ তাঁর জীবদ্দশাতেই তাঁর জন্য মক্কা খুলে দেন, আর আরব উপদ্বীপের বাকি অংশও। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ সেই নেতাদের পরিচয় দেয় কুরাইশের নেতা ও অভিজাত হিসেবে।"
+          },
+          {
+            "en": "At-Tabari also keeps the first branch inside the Prophet's lifetime: whether We show you, O Muhammad, in your life, some of the punishment and vengeance We promise these idolaters. Al-Baghawi and al-Muyassar say it in fewer words, in your life, naming no event. At-Tabari, though, frames the promise with a precedent, ka-sunnatina fi Musa ibn 'Imran wa-man kadhdhabah: as was Our way with Musa (AS), son of 'Imran, and those who denied him. This surah tells that story from 40:23, and in 40:45 the people of Pharaoh are enveloped by the worst of punishment.",
+            "bn": "তাবারীও প্রথম শাখাটিকে নবীর জীবদ্দশার মধ্যেই রাখেন: হে মুহাম্মাদ, এই মুশরিকদের আমি যে শাস্তি ও প্রতিশোধের ওয়াদা দিই, তার কিছু যদি তোমার জীবদ্দশায় তোমাকে দেখাই। বাগাভী আর মুয়াসসার আরও সংক্ষেপে বলেন, তোমার জীবদ্দশায়, কোনো ঘটনার নাম না নিয়ে। তবে তাবারী ওয়াদাটিকে একটা নজিরের সঙ্গে মিলিয়ে দেখান: কাসুন্নাতিনা ফী মূসাবনি ইমরান ওয়া মান কায্যাবাহু, মূসা (আঃ) ইবন ইমরান আর তাঁকে যারা মিথ্যা বলেছিল, তাদের ব্যাপারে যেমন ছিল আমার রীতি। এ সূরা সে কাহিনি বলে ৪০:২৩ থেকে, আর ৪০:৪৫-এ ফিরআউনের লোকদের ঘিরে ধরে নিকৃষ্টতম শাস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Death Comes First",
+          "bn": "মৃত্যু যদি আগে আসে"
+        },
+        "p": [
+          {
+            "en": "Aw natawaffayannaka: or We take you in death. At-Tabari, al-Baghawi and al-Muyassar complete it with one clause, qabla an yahilla dhalika bihim: before that comes down on them. As-Sa'di says, before their punishment. Al-Qurtubi gives the two possibilities as two times: We will avenge you on them either in your life or in the Hereafter. In this branch, then, the Prophet ﷺ dies before he sees it reach them, and in al-Qurtubi's wording the matter waits for the Hereafter.",
+            "bn": "আও নাতাওয়াফফায়ান্নাকা: অথবা যদি তোমাকে মৃত্যু দিয়ে তুলে নিই। তাবারী, বাগাভী ও মুয়াসসার এটি একই বাক্যাংশ দিয়ে পূর্ণ করেন: কাবলা আন ইয়াহিল্লা যালিকা বিহিম, তাদের উপর তা নেমে আসার আগে। সা'দী বলেন, তাদের শাস্তির আগে। কুরতুবী দুটি সম্ভাবনাকে দুটি সময় হিসেবে দেখান: আমি তোমার হয়ে তাদের থেকে প্রতিশোধ নেব, হয় তোমার জীবদ্দশায়, নয়তো আখিরাতে। এ শাখায় তাই নবী ﷺ দুনিয়া ছেড়ে যান তাদের উপর তা পড়তে দেখার আগেই, আর কুরতুবীর ভাষায় বিষয়টি অপেক্ষা করে আখিরাতের জন্য।"
+          },
+          {
+            "en": "The Qur'an here speaks to its Messenger about his own death, in a clause whose verb is Allah's: We take you. It names no time, and it does not make the truth of his message wait on his seeing the result. The promise was declared true before the condition began, inna wa'd Allahi haqq, so it stands under either branch. The verse also says ba'd, some of what We promise them. Even the first branch offers a part, not the whole, and the rest is left to the return with which the verse closes.",
+            "bn": "কুরআন এখানে তার রাসূলকে তাঁর নিজের মৃত্যুর কথা বলছে, এমন এক বাক্যাংশে যার ক্রিয়া আল্লাহর: আমি তোমাকে তুলে নিই। কোনো সময় বলা হয়নি। আর তাঁর বার্তা সত্য কি না, তা তাঁর ফল দেখতে পাওয়ার উপর ঝুলিয়েও রাখা হয়নি। শর্ত শুরু হওয়ার আগেই ঘোষণা এসে গেছে, ইন্না ওয়া'দাল্লাহি হাক্ক, আল্লাহর ওয়াদা সত্য। তাই দুই শাখার যেটাই ঘটুক, ওয়াদা সত্যই থাকে। আয়াতে আরও আছে বা'দ, অর্থাৎ তাদের যা ওয়াদা দিই তার কিছু অংশ। প্রথম শাখাতেও তাই পুরোটা নয়, একটা অংশের কথা। বাকিটা রাখা আছে সেই ফেরার জন্য, যা দিয়ে আয়াত শেষ হয়।"
+          },
+          {
+            "en": "The same frame appears in other surahs with other endings. In 10:46: to Us is their return, then Allah is witness over what they do. In 13:40: upon you is only the conveying, and upon Us is the reckoning. In 43:41 and 43:42 the order is reversed, the taking away before the showing, and the endings are: We will take retribution on them, and We have full power over them. Here the ending is the shortest of them, two words in Arabic: to Us they will be returned.",
+            "bn": "একই কাঠামো অন্য সূরাতেও এসেছে, ভিন্ন ভিন্ন সমাপ্তি নিয়ে। ১০:৪৬-এ: আমার কাছেই তাদের ফেরা, তারপর তারা যা করে আল্লাহ তার সাক্ষী। ১৩:৪০-এ: তোমার দায়িত্ব শুধু পৌঁছে দেওয়া, আর হিসাব নেওয়া আমার কাজ। ৪৩:৪১ ও ৪৩:৪২-এ ক্রম উল্টো, দেখানোর আগে তুলে নেওয়ার কথা। সেখানে সমাপ্তি হলো: আমি তাদের থেকে প্রতিশোধ নেবই, আর তাদের উপর আমার পূর্ণ ক্ষমতা আছে। এখানকার সমাপ্তিই সবচেয়ে ছোট, আরবিতে মাত্র দুটি শব্দ: আমার কাছেই তাদের ফিরিয়ে আনা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Returned, Then Judged Between",
+          "bn": "ফেরা, তারপর মীমাংসা"
+        },
+        "p": [
+          {
+            "en": "Fa-ilayna yurja'un: to Us they will be returned. The verb is passive, and those returned are the deniers. Ibn Kathir reads the clause as the other outcome: We will make them taste severe punishment in the Hereafter. Al-Muyassar gives both time and cause: their destination is to Us on the Day of Resurrection, and We will make them taste the severe punishment for their disbelief. As-Sa'di gives the principle, We will recompense them for their deeds, then quotes 14:42 without comment: never think Allah unaware of what the wrongdoers do.",
+            "bn": "ফাইলাইনা ইউরজা'ঊন: আমার কাছেই তাদের ফিরিয়ে আনা হবে। কে ফিরিয়ে আনবেন, ক্রিয়াটি তা সরাসরি বলে না। বলে কারা ফিরবে: অস্বীকারকারীরা। ইবন কাসীর বাক্যাংশটিকে পড়েন অপর পরিণতি হিসেবে: আখিরাতে আমি তাদের কঠিন শাস্তির স্বাদ দেব। মুয়াসসার সময় ও কারণ দুটোই বলে দেয়: কিয়ামতের দিন তাদের গন্তব্য আমারই কাছে, আর তাদের কুফরির কারণে আমি তাদের কঠিন শাস্তির স্বাদ দেব। সা'দী মূল কথাটা বলেন, আমি তাদের আমলের প্রতিদান দেব, তারপর কোনো মন্তব্য ছাড়াই ১৪:৪২ উদ্ধৃত করেন: জালিমরা যা করে সে বিষয়ে আল্লাহকে কখনো উদাসীন ভেবো না।"
+          },
+          {
+            "en": "At-Tabari widens the pronoun. Fa-ilayna masiruka wa-masiruhum: to Us is your destination and theirs, and there We will judge between you and them with the truth, by keeping them forever in the Fire and honouring you with Our nearness in the Gardens of Bliss. In his paraphrase the return brings both parties before Allah, the Messenger and those who called him a liar, and the judgment between them is His. The patience asked of the Messenger in this world waits on a verdict that is not his to give.",
+            "bn": "তাবারী সর্বনামটাকে প্রশস্ত করেন। ফাইলাইনা মাসীরুকা ওয়া মাসীরুহুম: আমার কাছেই তোমার গন্তব্য, তাদেরও। তখন আমি তোমার ও তাদের মাঝে সত্যের সঙ্গে মীমাংসা করব: তাদের চিরকাল আগুনে রেখে, আর তোমাকে নিয়ামতের জান্নাতে আমার সান্নিধ্যে সম্মানিত করে। তাঁর ব্যাখ্যায় ফেরাটা দুই পক্ষকেই আল্লাহর সামনে দাঁড় করায়, রাসূলকে আর যারা তাঁকে মিথ্যাবাদী বলেছিল তাদের। মীমাংসা আল্লাহর। দুনিয়ায় রাসূলের কাছে যে ধৈর্য চাওয়া হয়েছে, তা এমন এক রায়ের অপেক্ষা, যে রায় দেওয়ার ভার তাঁর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting, and the Question of Mercy",
+          "bn": "অপেক্ষা আর রহমতের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di finds two supports for the patience in this verse. The first is faith: seek help for your patience through your iman. The second is expectation: seek help for it also by anticipating the punishment of your enemies in this world and the next, and that, he says, is why the verse goes on, whether We show you. In his reading, knowing that wrong will be answered is part of what lets patience hold.",
+            "bn": "সা'দী এ আয়াতে ধৈর্যের দুটি অবলম্বন খুঁজে পান। প্রথমটি ঈমান: নিজের ঈমান দিয়ে ধৈর্যের জন্য সাহায্য নিন। দ্বিতীয়টি প্রত্যাশা: দুনিয়া ও আখিরাতে আপনার শত্রুদের উপর শাস্তি আসবে, এই প্রত্যাশা দিয়েও ধৈর্যের সাহায্য নিন। তিনি বলেন, এ কারণেই আয়াত এরপর বলে: যদি আমি তোমাকে দেখাই। তাঁর পাঠে, অন্যায়ের জবাব একদিন আসবেই, এই জানাটাও ধৈর্যকে টিকিয়ে রাখে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an goes further and then qualifies itself. From this verse, it says, it appears that the Prophet ﷺ was hopefully waiting for the disbelievers to be punished, and so he was asked to be somewhat patient about it. It then raises the objection: waiting for punishment seems contrary to the dignity of one sent with universal mercy. Its answer is that when punishing criminals brings comfort to innocent believers who were oppressed, the punishment is not contrary to compassion and mercy. That is the reading of Ma'arif al-Qur'an, set out here in its own terms.",
+            "bn": "মাআরিফুল কুরআন আরও এক ধাপ এগোয়, তারপর নিজেই কথাটার সীমা টানে। তার ভাষায়, এ আয়াত থেকে মনে হয় নবী ﷺ কাফিরদের শাস্তির আশায় অপেক্ষা করছিলেন, তাই তাঁকে এ বিষয়ে কিছুটা ধৈর্য ধরতে বলা হয়েছে। এরপর সে নিজেই আপত্তি তোলে: গোটা জগতের জন্য রহমত করে যাঁকে পাঠানো হয়েছে, এমন একজনের মর্যাদার সঙ্গে শাস্তির অপেক্ষা যেন মেলে না। তার জবাব: অপরাধীর শাস্তি যখন নির্দোষ নির্যাতিত মুমিনদের সান্ত্বনা দেয়, তখন সে শাস্তি দয়া ও রহমতের বিরোধী নয়। এ পাঠ মাআরিফুল কুরআনের, এখানে তার নিজের ভাষাতেই তুলে ধরা হলো।"
+          },
+          {
+            "en": "Whatever is said about the waiting, the verse's own wording keeps every outcome out of human hands. We show you, We take you, We promise them, to Us they are returned: in each clause Allah is the actor or the destination, and the only command given to the Prophet ﷺ is patience. Al-Qurtubi's gloss, We will avenge you on them, keeps the vengeance with Allah. Nothing in the verse turns its promise into a task for anyone to carry out on Allah's behalf.",
+            "bn": "অপেক্ষা নিয়ে যা-ই বলা হোক, আয়াতের নিজের শব্দগুলো প্রতিটি পরিণতিকে মানুষের হাতের বাইরে রাখে। আমি তোমাকে দেখাই, আমি তোমাকে তুলে নিই, আমি তাদের ওয়াদা দিই, আমার কাছেই তারা ফেরে: প্রতিটি অংশে হয় কাজটা আল্লাহর, নয়তো গন্তব্য আল্লাহ। নবী ﷺ-কে দেওয়া একমাত্র আদেশ ধৈর্য। কুরতুবীর ব্যাখ্যা, আমি তোমার হয়ে তাদের থেকে প্রতিশোধ নেব, প্রতিশোধকেও আল্লাহর হাতেই রাখে। আয়াতের ওয়াদাকে আল্লাহর পক্ষ হয়ে কারও পালন করার দায়িত্বে পরিণত করার মতো কিছুই আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience Without Seeing the End",
+          "bn": "শেষ না দেখেও ধৈর্য"
+        },
+        "p": [
+          {
+            "en": "As the commentators read it, the verse speaks of the idolaters who disputed the signs of Allah and denied the Prophet ﷺ in his own time. It describes what the text describes and licenses nothing against any living person or community; the outcome it announces is Allah's alone, in this world or at the return. None of the commentaries consulted here attaches a hadith to the verse or reports an occasion of its revelation. What they give instead is its place, straight after the scene at the gates of Hell.",
+            "bn": "মুফাসসিরদের পাঠে আয়াতটি সেই মুশরিকদের কথা বলে, যারা নবী ﷺ-এর নিজের যুগে আল্লাহর আয়াত নিয়ে বিতর্ক করেছিল আর তাঁকে অস্বীকার করেছিল। পাঠে যা বর্ণিত, আয়াত শুধু সেটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি সে দেয় না। যে পরিণতির ঘোষণা আয়াত দেয়, তা কেবল আল্লাহর, দুনিয়ায় হোক বা ফেরার দিনে। এখানে দেখা তাফসীরগুলোর কোনোটি আয়াতের সঙ্গে কোনো হাদীস যুক্ত করে না, কোনো শানে নুযূলও বলে না। বরং তারা দেখায় আয়াতের অবস্থান: জাহান্নামের দরজার দৃশ্যের ঠিক পরেই।"
+          },
+          {
+            "en": "For a reader the verse holds two things together: certainty that Allah's promise is true, and no promise of seeing it fulfilled. Those who work for what is right, teaching, raising children, calling to good, often do not see where their work ends; the verse asks them for patience at the work and leaves the ending to the return. It also asks for honesty about motive. If my patience with those who oppose me lives only on the hope of seeing them humbled, it rests on something this verse never promised.",
+            "bn": "পাঠকের জন্য আয়াতটি দুটি কথা একসঙ্গে ধরে রাখে। আল্লাহর ওয়াদা সত্য, এ বিষয়ে পূর্ণ নিশ্চয়তা আছে। কিন্তু সে ওয়াদা পূরণ হতে নিজের চোখে দেখার কোনো নিশ্চয়তা নেই। যাঁরা সঠিক কাজে লেগে থাকেন, শেখান, সন্তান মানুষ করেন, ভালোর দিকে ডাকেন, তাঁরা প্রায়ই নিজের কাজের শেষটা দেখে যান না। আয়াত তাঁদের কাছে চায় কাজে লেগে থাকার ধৈর্য, আর শেষটা রেখে দেয় ফেরার দিনের জন্য। আয়াত নিয়তের সততাও দাবি করে। বিরোধীদের সঙ্গে আমার ধৈর্য যদি শুধু তাদের অপদস্থ হতে দেখার আশায় বেঁচে থাকে, তবে তা দাঁড়িয়ে আছে এমন কিছুর উপর, যার ওয়াদা এ আয়াত কখনো দেয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "40:78-79": {
     "sections": [
       {
