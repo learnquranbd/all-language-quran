@@ -2651,6 +2651,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "The First Voice to Answer",
+          "bn": "প্রথম যে জবাব দিল"
+        },
+        "p": [
+          {
+            "en": "Qala 'ifritun mina l-jinn: an 'ifrit of the jinn said. The verse answers a question put in the verse before, when Sulayman (AS) asked his assembly, \"which of you will bring me her throne before they come to me in submission?\" (27:38). The first reply comes from the jinn, and it has three parts: a promise, ana atika bihi, I will bring it to you; a deadline, before you rise from your place; and a description of the speaker himself, strong and trustworthy for the task.",
+            "bn": "কালা ইফরীতুম মিনাল জিন্ন: জ্বিনদের এক ইফরীত বলল। প্রশ্নটা এসেছিল ঠিক আগের আয়াতে। সুলাইমান (আঃ) সভাসদদের কাছে জানতে চেয়েছিলেন: \"তারা আমার কাছে আত্মসমর্পণ করে আসার আগে তোমাদের মধ্যে কে তার সিংহাসন আমার নিকট নিয়ে আসবে?\" (২৭:৩৮)। প্রথম জবাবটা এল জ্বিনদের দিক থেকে, আর তাতে তিনটি অংশ। এক, প্রতিশ্রুতি: আনা আতীকা বিহী, আমি তা আপনার কাছে এনে দেব। দুই, সময়সীমা: আপনি নিজের জায়গা থেকে ওঠার আগেই। তিন, প্রস্তাবদাতার নিজের পরিচয়: এ কাজে সে শক্তিমান ও বিশ্বস্ত।"
+          },
+          {
+            "en": "What happened next has its own verse. Sulayman's (AS) reply and the second offer, measured by the return of a glance, belong to 27:40, where the purpose behind bringing the throne is also discussed. This article stays with the speaker of 27:39: what the commentators say an 'ifrit is, how long the sitting he named would have lasted, and what his two claims about himself were understood to cover. On each point the sources keep differing views, and they are kept here as they stand.",
+            "bn": "এরপর কী ঘটল, তার জন্য আলাদা আয়াত আছে। সুলাইমান (আঃ)-এর জবাব, আর চোখের পলক ফেরার মাপে দেওয়া দ্বিতীয় প্রস্তাব, দুটোই ২৭:৪০ আয়াতের বিষয়। সিংহাসন আনানোর উদ্দেশ্য নিয়ে আলোচনাও সেখানেই। এই লেখা থাকছে ২৭:৩৯ আয়াতের বক্তাকে ঘিরে। তাফসীরকারদের মতে ইফরীত কে, যে বৈঠকের কথা সে বলল তা কতক্ষণ চলত, আর নিজের সম্পর্কে তার দুটি দাবি কী কী বোঝায়। প্রতিটি প্রশ্নে সূত্রগুলো ভিন্ন ভিন্ন মত রেখেছে। সেগুলো এখানেও যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rebellious, Cunning or Coarse",
+          "bn": "অবাধ্য, ধূর্ত, না রূঢ়"
+        },
+        "p": [
+          {
+            "en": "The early authorities gloss the word 'ifrit in differing ways. At-Tabari gives Mujahid's reading with its chain: a marid of the jinn, a rebellious one. He adds, through Ma'mar, that Qatada and others said the same, and Ibn Kathir also opens with Mujahid's marid. Then, through Ma'mar again, at-Tabari reports that some of Ma'mar's own companions said dahiya, a cunning one. Al-Qurtubi gives that same word, dahiya, to Qatada himself, so the two books do not report Qatada alike.",
+            "bn": "ইফরীত শব্দের ব্যাখ্যা আগের যুগের আলেমরা একেকজন একেকভাবে দিয়েছেন। তাবারী সনদসহ মুজাহিদের ব্যাখ্যা আনেন: জ্বিনদের এক মারিদ, মানে অবাধ্য। মা'মারের সূত্রে তিনি যোগ করেন, কাতাদা ও আরও কেউ কেউ একই কথা বলেছেন। ইবন কাসীরও শুরু করেন মুজাহিদের 'মারিদ' দিয়ে। এরপর মা'মারের সূত্রেই তাবারী জানান, মা'মারের কয়েকজন সঙ্গী বলেছেন দাহিয়া, মানে ধূর্ত। কুরতুবী আবার এই দাহিয়া শব্দটাই দিয়েছেন খোদ কাতাদার নামে। ফলে দুই কিতাবে কাতাদার বক্তব্য এক রকম আসেনি।"
+          },
+          {
+            "en": "Al-Baghawi gathers the widest range. In his own words the 'ifrit is al-marid al-qawi, the strong rebel. He then reports Ibn 'Abbas (RA): the 'ifrit is the dahiya; ad-Dahhak: the vile one, al-khabith; ar-Rabi': the coarse one, al-ghaliz; and al-Farra': the strong and severe one. As-Sa'di keeps to force alone, the very strong and very energetic one. The Muyassar folds three words together: a rebellious, strong and severe one of the jinn.",
+            "bn": "সবচেয়ে বেশি মত জড়ো করেছেন বাগাভী। তাঁর নিজের ভাষায় ইফরীত হলো আল-মারিদুল কাবী, শক্তিশালী অবাধ্য। এরপর তিনি ইবন আব্বাস (রাঃ)-এর মত আনেন: ইফরীত মানে দাহিয়া। দাহহাক বলেন, সে খাবীস, মানে নিকৃষ্ট। রাবী' বলেন, গালীয, মানে রূঢ়। আর ফাররা বলেন, শক্তিশালী ও কঠোর। সা'দী শুধু শক্তির দিকটাই রাখেন: যে খুব শক্তিশালী, খুব উদ্যমী। মুয়াসসার তিনটি শব্দ একসঙ্গে জুড়ে দেয়: জ্বিনদের একজন অবাধ্য, শক্তিশালী ও কঠোর সদস্য।"
+          },
+          {
+            "en": "The glosses fall into two families. One describes force: strong, severe, energetic, coarse. The other describes disposition: rebellious, cunning, vile. Some hold the two together, as al-Baghawi's strong rebel does. That matters, because this same speaker goes on to call himself trustworthy. The verse records his claim, the commentators describe the kind of creature making it, and the story never puts his offer to the test.",
+            "bn": "ব্যাখ্যাগুলো মোটামুটি দুই ভাগে পড়ে। এক ভাগ শক্তির কথা বলে: শক্তিশালী, কঠোর, উদ্যমী, রূঢ়। অন্য ভাগ স্বভাবের কথা বলে: অবাধ্য, ধূর্ত, নিকৃষ্ট। কেউ কেউ দুটোকে একসঙ্গে ধরেছেন, যেমন বাগাভীর 'শক্তিশালী অবাধ্য'। কথাটা জরুরি, কারণ এই একই বক্তা এরপর নিজেকে বিশ্বস্ত বলে দাবি করছে। আয়াত তার দাবিটা লিখে রেখেছে, আর তাফসীরকারেরা বলেছেন সে কেমন প্রকৃতির। কাহিনিতে তার প্রস্তাব কখনো যাচাইয়ের সুযোগই পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Malice Built Into the Word",
+          "bn": "শব্দের ভেতরেই অনিষ্ট"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings in the lexicographers. He cites an-Nahhas: a strong person is called 'ifr, 'ifriya or 'ifrit, among other forms, when malice and cunning go along with the strength. Among the devils, al-Qurtubi says, the 'ifrit is the strong and rebellious kind, and the final ta' of the word is an added letter, not part of the root. People say ta'affara r-rajul of a man who takes on a character given to harming others. After the words it is said, he also records that 'ifrit means a chief.",
+            "bn": "কুরতুবী এখানে ভাষাবিদদের কথা টেনে আনেন। নাহহাসের বরাতে তিনি বলেন, শক্তিশালী কারও সঙ্গে যখন অনিষ্ট আর ধূর্ততা থাকে, তখন তাকে বলা হয় ইফর, ইফরিয়া, ইফরীত, এ রকম আরও কিছু রূপে। কুরতুবীর মতে শয়তানদের মধ্যে ইফরীত সে-ই, যে শক্তিশালী ও অবাধ্য। শব্দের শেষের 'তা' বর্ণটি বাড়তি, মূল ধাতুর অংশ নয়। কেউ অন্যকে কষ্ট দেওয়ার স্বভাব রপ্ত করলে আরবরা বলে, তা'আফফারার রাজুল। 'বলা হয়' কথাটি জুড়ে তিনি আরেকটি মতও আনেন: ইফরীত মানে নেতা।"
+          },
+          {
+            "en": "The reading varies too. Al-Qurtubi notes that most read 'ifrit, while Abu Raja' and 'Isa ath-Thaqafi read 'ifriya, a reading also reported from Abu Bakr (RA); through Ibn 'Atiyya he records a group who read 'ifr. He adds a report, introduced only as being in the hadith, in which the word 'ifriya occurs; he names no collection and gives no grading, so it is only mentioned here. He also quotes two lines of verse, one by Dhu r-Rumma: as though it were a star in pursuit of an 'ifriya, swooping through the black of night (our translation).",
+            "bn": "পাঠও এক রকম নয়। কুরতুবী জানান, অধিকাংশ কারী পড়েছেন ইফরীত। আবু রাজা ও ঈসা সাকাফী পড়েছেন ইফরিয়া, আর এই পাঠ আবু বকর (রাঃ) থেকেও বর্ণিত। ইবন আতিয়্যার বরাতে তিনি একদল কারীর পাঠ আনেন: ইফর। এরপর শুধু 'হাদীসে আছে' বলে তিনি একটি বর্ণনা আনেন, যাতে ইফরিয়া শব্দটি এসেছে। কোন সংকলনের বা কোন মানের, কিছুই বলেননি, তাই এখানে কেবল উল্লেখটুকু থাকল। অর্থ বোঝাতে তিনি কবিতার দুটি পঙক্তিও আনেন। যুর রুম্মার একটি পঙক্তি এমন: যেন সে এক তারা, এক ইফরিয়ার পিছু ধেয়ে রাতের কালো অন্ধকার চিরে নেমে আসছে (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mountain-Sized, Variously Named",
+          "bn": "পাহাড়সম দেহ, নানা নাম"
+        },
+        "p": [
+          {
+            "en": "The verse gives no size, but some reports do. Ibn Kathir cites Abu Salih: it was as if he were a mountain. Al-Baghawi, in a report he introduces with it is said, has an image of the same kind: he was like a mountain, setting his foot down at the furthest point his eye could reach. Neither description is traced to the Prophet ﷺ in the texts fetched here. Both are what the commentators pass on, and the verse itself supplies neither.",
+            "bn": "আয়াত তার আকারের কথা বলে না, কিছু বর্ণনা বলে। ইবন কাসীর আবু সালিহের কথা আনেন: সে ছিল যেন একটা পাহাড়। বাগাভী 'বলা হয়' কথাটি জুড়ে একটি বর্ণনা আনেন, সেখানেও একই রকম ছবি: সে ছিল পাহাড়ের মতো, চোখ যতদূর যায় সেখানে গিয়ে পা ফেলত। এখানে সংগৃহীত লেখাগুলোতে এই দুই বর্ণনার কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায়নি। দুটোই তাফসীরকারদের বয়ে আনা কথা। আয়াত নিজে এর কোনোটিই বলে না।"
+          },
+          {
+            "en": "The reports also give him a name, and they do not agree. Ibn Kathir and at-Tabari have Kawzan, from Shu'ayb al-Jaba'i and Ibn Ishaq among others. Al-Qurtubi has Kawdan from Wahb ibn Munabbih, Da'wan from Shu'ayb, Dhakwan from as-Suhayli and Sakhr from Ibn 'Abbas; al-Baghawi has Kawdha from Wahb. The same narrators carry different names, so the name stays a report, and nothing here rests on it.",
+            "bn": "বর্ণনাগুলো তার একটা নামও দেয়, কিন্তু নাম নিয়ে মিল নেই। ইবন কাসীর ও তাবারী আনেন কাওযান, অন্যদের পাশাপাশি শুআইব আল-জাবাঈ ও ইবন ইসহাকের বরাতে। কুরতুবীতে ওয়াহব ইবন মুনাব্বিহ থেকে কাওদান, শুআইব থেকে দা'ওয়ান, সুহাইলী থেকে যাকওয়ান, আর ইবন আব্বাস থেকে সাখর। বাগাভীতে ওয়াহব থেকে কাওযা। একই বর্ণনাকারীর নামে ভিন্ন ভিন্ন নাম আসছে। তাই নামটা বর্ণনা হয়েই থাকে, এখানে কোনো কথা তার উপর দাঁড়ায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Session Held From Morning",
+          "bn": "সকাল থেকে বসা বিচারসভা"
+        },
+        "p": [
+          {
+            "en": "Before you rise from your place: most of the commentators make the place the session in which Sulayman (AS) judged. At-Tabari explains it as the sitting he held to judge between people, adding that, as is mentioned, he used to sit until midday; he reports Qatada and others to the same effect, and Wahb as saying simply his sitting. Ibn Kathir gives Mujahid's word maq'ad, a seat. Al-Qurtubi, al-Baghawi and the Muyassar likewise make it the sitting in which he judged.",
+            "bn": "আপনি নিজের জায়গা থেকে ওঠার আগে: অধিকাংশ তাফসীরকারের মতে এই জায়গা মানে সেই বৈঠক, যেখানে সুলাইমান (আঃ) বিচার করতেন। তাবারী বলেন, এটা মানুষের মাঝে ফয়সালা করার জন্য তাঁর বসার আসর। সঙ্গে যোগ করেন, বর্ণনা অনুযায়ী তিনি দুপুর পর্যন্ত বসতেন। কাতাদা ও আরও কয়েকজনের কাছ থেকেও তিনি একই কথা আনেন, আর ওয়াহবের কাছ থেকে শুধু 'তাঁর বৈঠক'। ইবন কাসীর মুজাহিদের শব্দটি আনেন: মাক'আদ, মানে বসার জায়গা। কুরতুবী, বাগাভী ও মুয়াসসারও একে বিচারের বৈঠকই বলেছেন।"
+          },
+          {
+            "en": "How long such a session lasted is reported in differing ways. Ibn Kathir cites as-Suddi and others: Sulayman (AS) sat for the people, for judgements, rulings and meals, from the start of the day until the sun passed its height. At-Tabari's midday agrees with that. Al-Baghawi, however, reports from Ibn 'Abbas (RA) that every morning he held a sitting in which he judged until the end of the day. Noon and the day's end are not the same measure, and the sources leave the difference standing.",
+            "bn": "এমন বৈঠক কতক্ষণ চলত, সে বিষয়ে বর্ণনা ভিন্ন ভিন্ন। ইবন কাসীর সুদ্দী ও অন্যদের কথা আনেন: দিনের শুরু থেকে সূর্য মাথার উপর থেকে হেলে পড়া পর্যন্ত সুলাইমান (আঃ) মানুষের জন্য বসতেন, বিচার, ফয়সালা আর খাবারের জন্য। তাবারীর 'দুপুর পর্যন্ত' এর সঙ্গে মিলে যায়। কিন্তু বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, প্রতিদিন সকালে তাঁর একটি বৈঠক বসত, আর তাতে তিনি দিনের শেষ পর্যন্ত বিচার করতেন। দুপুর আর দিনের শেষ এক মাপ নয়। সূত্রগুলো এই পার্থক্য যেমন আছে তেমনই রেখে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Months Against a Morning",
+          "bn": "চার মাসের পথ, এক সকালে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di measures the offer against the distance. It appears, he says, that Sulayman (AS) was then in Sham, so that between him and Saba' lay a journey of about four months, two going and two returning. Even so, this 'ifrit binds himself to bring the throne, for all its size, its weight and its distance, before Sulayman rises from the sitting he is in. As-Sa'di adds that long sittings usually take up most of the forenoon, around a third of a day; that is the usual limit, though it may be shorter or longer.",
+            "bn": "সা'দী প্রস্তাবটাকে দূরত্বের সঙ্গে মেপে দেখেন। তাঁর ভাষায়, বাহ্যত সুলাইমান (আঃ) তখন শামে ছিলেন। তাহলে তাঁর আর সাবার মাঝে প্রায় ৪ মাসের পথ: যেতে ২ মাস, ফিরতে ২ মাস। তবু এই ইফরীত দায় নিচ্ছে, সিংহাসনটা যত বড়, যত ভারী, যত দূরেই থাকুক, সুলাইমান (আঃ) যে বৈঠকে বসে আছেন সেখান থেকে ওঠার আগেই এনে দেবে। সা'দী যোগ করেন, লম্বা বৈঠক সাধারণত সকালের বেশির ভাগ সময় জুড়ে চলে, মোটামুটি দিনের তিন ভাগের এক ভাগ। সাধারণ নিয়মে এটাই শেষ সীমা, যদিও কখনো কম বা বেশিও হয়।"
+          },
+          {
+            "en": "The reckoning shows the size of the promise: a journey of months, to be covered within a single sitting. As-Sa'di does not say how the 'ifrit would have done it, and the verse does not either; it reports only what he undertook. What was in fact done, and by whom, is the matter of the next verse, and this article leaves the throne's journey there. Here the interest is the scale of the undertaking and the two words he chose to back it.",
+            "bn": "হিসাবটা দেখায় প্রতিশ্রুতি কত বড়। কয়েক মাসের পথ, পেরোতে হবে একটিমাত্র বৈঠকের মধ্যে। ইফরীত কীভাবে তা করত, সা'দী বলেননি, আয়াতও বলেনি। আয়াত শুধু জানায় সে কী দায় নিয়েছিল। আসলে কী ঘটেছিল আর কে ঘটিয়েছিল, সেটা পরের আয়াতের বিষয়, তাই সিংহাসনের যাত্রা সেখানেই রইল। এখানে দেখার বিষয় দায়টা কত বড়, আর তা কাঁধে নিতে সে কোন দুটি শব্দ বেছে নিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength to Carry, Trust Within",
+          "bn": "বইবার শক্তি, ভেতরের আমানত"
+        },
+        "p": [
+          {
+            "en": "Wa inni 'alayhi la-qawiyyun amin: and I am, for it, strong and trustworthy. The commentators divide the two words between two jobs. Ibn Kathir reports Ibn 'Abbas (RA): strong enough to carry it, trustworthy over the jewels it holds. At-Tabari reads amin the same way, over the jewels in it, and puts the meaning in the 'ifrit's own voice: I will not betray anything of it. Al-Baghawi makes 'alayhi refer to the carrying and the trust to the jewels, and al-Qurtubi has trustworthy over what is in it.",
+            "bn": "ওয়া ইন্নী আলাইহি লাকাবিয়্যুন আমীন: আর এ কাজে আমি শক্তিমান, বিশ্বস্ত। তাফসীরকারেরা শব্দ দুটিকে দুই কাজে ভাগ করে দেন। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন: বয়ে আনার শক্তি তার আছে, আর সিংহাসনের রত্নের ব্যাপারে সে বিশ্বস্ত। তাবারীও আমীন শব্দটি একইভাবে বোঝেন, ভেতরের রত্নের ব্যাপারে বিশ্বস্ত। অর্থটা তিনি ইফরীতের নিজের মুখে বসিয়ে দেন: এর কিছুতেই আমি খিয়ানত করব না। বাগাভীর মতে 'আলাইহি' মানে বয়ে আনার কাজ, আর বিশ্বস্ততা রত্নের ব্যাপারে। কুরতুবী বলেন, ভেতরে যা আছে তার ব্যাপারে বিশ্বস্ত।"
+          },
+          {
+            "en": "The Muyassar spells out what that trust means in practice: I will bring it as it is, neither reducing anything of it nor altering it. There is also a second gloss. At-Tabari gives the jewels first, as his own explanation, and then, after the words it has been said, the reading that the trust concerned the woman's honour, citing his chain to Ibn 'Abbas (RA). Al-Qurtubi relays the same from Ibn 'Abbas through al-Mahdawi. So Ibn 'Abbas is reported with both readings, and the books keep them side by side.",
+            "bn": "মুয়াসসার এই বিশ্বস্ততার বাস্তব মানে খুলে বলে: যেমন আছে তেমনই এনে দেব, এর কিছুই কমাব না, কিছুই বদলাব না। এর পাশে আরেকটি ব্যাখ্যাও আছে। তাবারী প্রথমে নিজের ব্যাখ্যা হিসেবে রত্নের কথাই বলেন। তারপর 'বলা হয়েছে' কথাটি জুড়ে আনেন সেই মত, যাতে বিশ্বস্ততা ওই নারীর সম্ভ্রমের ব্যাপারে, আর নিজের সনদে তা পৌঁছান ইবন আব্বাস (রাঃ) পর্যন্ত। কুরতুবীও মাহদাভীর মাধ্যমে ইবন আব্বাস থেকে একই কথা আনেন। ফলে ইবন আব্বাসের নামে দুটি ব্যাখ্যাই এসেছে, আর কিতাবগুলো দুটোকে পাশাপাশি রেখেছে।"
+          },
+          {
+            "en": "Read through these glosses, the two words answer two separate questions about any errand. Strength answers whether the load can be carried at all. Trust answers whether it will arrive as it left, nothing taken and nothing changed, and the speaker claims both. The same pair, al-qawiyy al-amin, appears at 28:26, said of Musa (AS) by one of the two women. Here the speaker says it of himself, and the verse keeps his claim exactly as he made it.",
+            "bn": "এই ব্যাখ্যাগুলোর আলোয় দেখলে শব্দ দুটি যেকোনো দায়িত্বের দুটি আলাদা প্রশ্নের জবাব দেয়। শক্তি জবাব দেয়, বোঝাটা আদৌ বওয়া যাবে কি না। বিশ্বস্ততা জবাব দেয়, যেমন রওনা হয়েছিল তেমনই পৌঁছাবে কি না, কিছু না সরিয়ে, কিছু না বদলে। বক্তা দুটোরই দাবি করছে। এই একই জোড়া শব্দ, আল-কাবিয়্যুল আমীন, এসেছে ২৮:২৬ আয়াতেও। সেখানে দুই নারীর একজন কথাটা বলেছিলেন মূসা (আঃ) সম্পর্কে। এখানে বক্তা বলছে নিজের সম্পর্কে, আর আয়াত তার দাবিটা ঠিক যেভাবে সে করেছিল সেভাবেই রেখে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An 'Ifrit at the Prophet's Prayer",
+          "bn": "নবী ﷺ-এর নামাযে এক ইফরীত"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched here attaches a hadith to this verse itself. Al-Qurtubi, explaining the word, cites a narration of Abu Hurayra (RA) from the Sahih and notes that al-Bukhari's wording has tafallata, broke loose upon me. It speaks of an 'ifrit, not of this verse or this story, and it is given here whole in al-Bukhari's wording, as it stands in his Sahih (Sahih al-Bukhari 461).",
+            "bn": "এখানে সংগৃহীত কোনো তাফসীরই এ আয়াতের সঙ্গে সরাসরি কোনো হাদীস যুক্ত করেনি। কুরতুবী শব্দটি ব্যাখ্যা করতে গিয়ে সহীহ থেকে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আনেন, আর জানান যে বুখারীর ভাষায় শব্দটি তাফাল্লাতা, মানে হঠাৎ ঝাঁপিয়ে পড়ল। হাদীসটি এক ইফরীতের কথা বলে, এ আয়াত বা এ কাহিনির কথা নয়। এখানে তা পুরোটা দেওয়া হলো বুখারীর ভাষায়, তাঁর সহীহ গ্রন্থে যেমন আছে (সহীহ বুখারী ৪৬১)।"
+          },
+          {
+            "en": "Abu Hurayra (RA) narrates: \"The Prophet (ﷺ) said, 'Last night a big demon (afreet) from the Jinns came to me and wanted to interrupt my prayers (or said something similar) but Allah enabled me to overpower him. I wanted to fasten him to one of the pillars of the mosque so that all of you could See him in the morning but I remembered the statement of my brother Solomon (as stated in Quran): My Lord! Forgive me and bestow on me a kingdom such as shall not belong to anybody after me (38.35).' The sub narrator Rauh said, 'He (the demon) was dismissed humiliated.'\"",
+            "bn": "আবু হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"গত রাতে জ্বিনদের এক ইফরীত হঠাৎ আমার উপর ঝাঁপিয়ে পড়ল (অথবা এর কাছাকাছি কোনো শব্দ বললেন), যাতে আমার নামায ভেঙে দিতে পারে। আল্লাহ আমাকে তার উপর ক্ষমতা দিলেন। আমি চাইলাম তাকে মসজিদের একটি খুঁটির সঙ্গে বেঁধে রাখি, যাতে সকালে তোমরা সবাই তাকে দেখতে পাও। তখন আমার ভাই সুলাইমানের কথা মনে পড়ল: 'হে আমার রব, আমাকে এমন রাজত্ব দান করুন, যা আমার পরে আর কারও জন্য শোভা পায় না' (সূরা ৩৮, আয়াত ৩৫)।\" বর্ণনাকারী রাওহ বলেন, তিনি তাকে লাঞ্ছিত করে ফিরিয়ে দিলেন। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration is quoted for the word, yet it belongs to the same world as the story: an 'ifrit of the jinn whom Allah enabled the Prophet ﷺ to overpower, and the Prophet ﷺ letting him go when he remembered the prayer of Sulayman (AS) at 38:35. Al-Qurtubi also cites from the Muwatta' a report of Yahya ibn Sa'id, given without a Companion's name, about an 'ifrit on the Night Journey and words of refuge. It is mentioned here only, and nothing is built on it.",
+            "bn": "হাদীসটি আনা হয়েছে শব্দটির জন্য, তবু কাহিনির জগতের সঙ্গে এর মিল আছে। জ্বিনদের এক ইফরীত, যাকে কাবু করার ক্ষমতা আল্লাহ নবী ﷺ-কে দিয়েছিলেন। আর ৩৮:৩৫ আয়াতে সুলাইমান (আঃ)-এর দোয়ার কথা মনে পড়তেই নবী ﷺ তাকে ছেড়ে দিলেন। কুরতুবী মুয়াত্তা থেকে ইয়াহইয়া ইবন সাঈদের একটি বর্ণনাও আনেন, যাতে কোনো সাহাবীর নাম নেই। বিষয়: ইসরার রাতে এক ইফরীত, আর আশ্রয় চাওয়ার কিছু বাক্য। এখানে শুধু উল্লেখটুকু থাকল, এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Questions Before Volunteering",
+          "bn": "এগিয়ে যাওয়ার আগে দুই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse describes what one jinni offered in Sulayman's (AS) court, and the commentators describe his kind. It licenses nothing against any living person or community, and it opens no door to guessing about the jinn beyond what the texts carry. The offer is recorded as he made it. Whether he could have kept it, the story does not say, and the sources fetched here do not claim to know. What remains for the reader is the shape of what he promised.",
+            "bn": "আয়াতটি বলছে সুলাইমান (আঃ)-এর দরবারে জ্বিনদের একজন কী প্রস্তাব দিয়েছিল, আর তাফসীরকারেরা বলছেন সে কোন প্রকৃতির। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। সূত্রের বাইরে গিয়ে জ্বিনদের নিয়ে অনুমান করারও কোনো দরজা খোলে না। প্রস্তাবটা যেমন ছিল তেমনই লেখা আছে। সে তা রাখতে পারত কি না, কাহিনি বলে না, আর এখানে সংগৃহীত সূত্রগুলোও তা জানার দাবি করে না। পাঠকের জন্য থেকে যায় তার প্রতিশ্রুতির গড়নটুকু।"
+          },
+          {
+            "en": "Read through the glosses, anyone who puts themselves forward for a task makes two promises at once: that they can carry it, and that what arrives will be what was entrusted, nothing reduced and nothing altered. The first is the easier to display. The second shows only when the load is set down and checked against what was sent. Before saying I can, it is worth putting the second question to oneself as honestly as the first.",
+            "bn": "ব্যাখ্যাগুলোর আলোয় দেখলে, কেউ কোনো দায়িত্ব নিতে এগিয়ে এলে একসঙ্গে দুটি কথা দেয়। এক, সে তা বইতে পারবে। দুই, যা হাতে তুলে দেওয়া হলো ঠিক তা-ই পৌঁছাবে, কিছু না কমিয়ে, কিছু না বদলে। প্রথমটা দেখানো সহজ। দ্বিতীয়টা ধরা পড়ে কেবল তখন, যখন বোঝা নামিয়ে পাঠানো জিনিসের সঙ্গে মিলিয়ে দেখা হয়। তাই 'পারব' বলার আগে দ্বিতীয় প্রশ্নটাও প্রথমটার মতোই সততার সঙ্গে নিজেকে করা ভালো।"
+          }
+        ]
+      }
+    ]
+  },
   "27:40": {
     "sections": [
       {

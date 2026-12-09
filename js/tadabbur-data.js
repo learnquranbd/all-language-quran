@@ -50491,6 +50491,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being afraid is human. Answer the fear by turning back to Allah, the Mighty and the Wise, and let your fear of Him outweigh every other fear.",
     "lessonBn": "ভয় পাওয়া মানুষের স্বভাব। সেই ভয়ের জবাবে মহাপরাক্রমশালী, প্রজ্ঞাময় আল্লাহর দিকে ফিরে আসুন, আর তাঁর ভয়কে বাকি সব ভয়ের চেয়ে ভারী হতে দিন।"
+  },
+  "27:39": {
+    "reflectionEn": "Sulayman asks his court who will bring him the queen's throne, and the first to answer is an 'ifrit of the jinn. He sets himself a deadline, before you rise from your place, and then describes himself in two words: strong and trustworthy. Strength would answer for the carrying. Trust would answer for what the throne held, so that it arrived whole, nothing taken and nothing changed. The verse records his offer and passes no verdict on anyone living. But its two words reach me. When I put myself forward for a task, I usually ask whether I can carry it. Do I ask as often whether I can be trusted with it, and whether what reaches the other end will be exactly what was handed to me?",
+    "reflectionBn": "সুলাইমান (আঃ) তাঁর দরবারে জানতে চাইলেন, রানির সিংহাসন কে এনে দেবে। প্রথম জবাব এল জ্বিনদের এক ইফরীতের কাছ থেকে। সে নিজেই সময় বেঁধে দিল: আপনি নিজের জায়গা থেকে ওঠার আগেই। তারপর দুটি শব্দে নিজের পরিচয় দিল: শক্তিমান আর বিশ্বস্ত। শক্তি লাগবে বোঝা বয়ে আনতে। বিশ্বস্ততা লাগবে সিংহাসনে যা আছে তা অক্ষত পৌঁছে দিতে, কিছু না সরিয়ে, কিছু না বদলে। আয়াতটি তার প্রস্তাব লিখে রেখেছে, আজকের কোনো মানুষের বিরুদ্ধে কোনো রায় দেয়নি। তবু শব্দ দুটি আমার কাছে এসে থামে। কোনো দায়িত্ব নিতে এগিয়ে গেলে আমি সাধারণত ভাবি, এটা বইতে পারব তো? কিন্তু ততটাই কি ভাবি, এ দায়িত্বে আমাকে ভরসা করা যায় কি না? যা হাতে দেওয়া হয়েছিল, অন্য প্রান্তে কি ঠিক সেটাই পৌঁছায়?",
+    "pointsEn": [
+      "When I offer to take something on, do I weigh only my ability to carry it, or also my honesty with what it contains?",
+      "Is there a task in my hands now where something could be quietly reduced or altered on the way, and no one would notice?",
+      "Do the deadlines I promise come from an honest measure of myself, or from wanting to sound impressive?",
+      "Whom have I trusted mainly because they were strong, capable or quick, without asking whether they were also trustworthy?",
+      "When I call myself reliable, would the people who have worked with me choose the same word?"
+    ],
+    "pointsBn": [
+      "কোনো কাজের দায় নিতে চাইলে আমি কি শুধু বইবার সামর্থ্যই মাপি, নাকি ভেতরে যা আছে তার ব্যাপারে নিজের সততাও মাপি?",
+      "এখন আমার হাতে কি এমন কোনো কাজ আছে, যেখানে পথে চুপচাপ কিছু কমিয়ে বা বদলে দিলে কেউ টেরও পাবে না?",
+      "যে সময়সীমার কথা দিই, তা কি নিজের সৎ হিসাব থেকে আসে, নাকি চমক দেখানোর ইচ্ছা থেকে?",
+      "কাকে আমি ভরসা করেছি শুধু তার শক্তি, দক্ষতা বা ক্ষিপ্রতা দেখে, অথচ সে বিশ্বস্ত কি না সে প্রশ্ন তুলিনি?",
+      "নিজেকে যখন নির্ভরযোগ্য বলি, আমার সঙ্গে যারা কাজ করেছে তারাও কি আমার বেলায় এই শব্দটাই বেছে নেবে?"
+    ],
+    "lessonEn": "Before you put yourself forward for a task, ask not only whether you can carry it, but whether you will deliver it whole, nothing taken and nothing changed.",
+    "lessonBn": "কোনো দায়িত্ব নিতে এগোনোর আগে শুধু এটুকু ভাববেন না যে বইতে পারবেন কি না। ভাবুন, তা অক্ষত পৌঁছে দেবেন কি না, কিছু না সরিয়ে, কিছু না বদলে।"
   }
 };
 
