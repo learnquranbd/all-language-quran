@@ -51989,6 +51989,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What Allah keeps hidden is guarded, and whoever snatches at it is pursued. Do not keep returning to what you know ends in loss, hoping that this time you will escape.",
     "lessonBn": "আল্লাহ যা গোপন রেখেছেন তা পাহারায় ঘেরা, যে ছোঁ মেরে নিতে চায় তার পিছু ধাওয়া করা হয়। যা ক্ষতিতে শেষ হয় বলে জানেন, এবার বেঁচে যাবেন এই আশায় বারবার তার কাছে ফিরে যাবেন না।"
+  },
+  "36:74": {
+    "reflectionEn": "The verse before asks whether they will give thanks, and this verse reports what they did instead: they took gods besides Allah, hoping to be helped. What they hoped for was rescue from punishment, provision, and nearness to Allah. Each of those is Allah's to give, and they went looking for it at other doors. The hope was real; its address was wrong. A person can hope sincerely and still place that hope where nothing can answer. Few of us keep statues, but the pull this verse describes has not gone away. When I am frightened or in need, where does my mind run first? And when help comes, do I thank the Giver, or only the door it came through?",
+    "reflectionBn": "আগের আয়াত প্রশ্ন করেছে, তারা কি শুকরিয়া আদায় করবে না? এ আয়াত জানায়, শুকরিয়ার বদলে তারা কী করল: আল্লাহকে ছেড়ে তারা অনেক ইলাহ ধরল, এই আশায় যে সাহায্য পাবে। তারা চেয়েছিল শাস্তি থেকে রেহাই, রিযিক আর আল্লাহর নৈকট্য। এর প্রতিটিই দেওয়ার মালিক আল্লাহ, অথচ তারা সেগুলো খুঁজতে গেল অন্য দরজায়। আশাটা ছিল সত্যিকারের, ঠিকানাটা ছিল ভুল। মানুষ মন থেকে আশা করেও তা এমন জায়গায় রাখতে পারে, যেখান থেকে কোনো জবাব আসে না। আমাদের অনেকের ঘরে মূর্তি নেই, তবু আয়াতটি যে টানের কথা বলে, তা হারিয়ে যায়নি। ভয় পেলে বা অভাবে পড়লে আমার মন সবার আগে কোথায় ছোটে? আর সাহায্য এলে আমি কাকে ধন্যবাদ দিই: যিনি দিলেন তাঁকে, নাকি শুধু যে দরজা দিয়ে এল সেটাকে?",
+    "pointsEn": [
+      "When trouble comes, whose help do I picture first, and how long is it before I think of asking Allah?",
+      "Is there a person, a job or a connection that I treat as if my provision came from it rather than through it?",
+      "Do I ask Allah for help with the same hope and urgency that I bring to the people and plans I lean on?",
+      "When help reaches me through someone, do I thank them and also remember the One who sent it?",
+      "What would change in my week if I asked Allah first, before knocking on any other door?"
+    ],
+    "pointsBn": [
+      "বিপদ এলে কার সাহায্যের ছবি আমার মনে সবার আগে ভাসে? আল্লাহর কাছে চাওয়ার কথা মনে পড়তে কতক্ষণ লাগে?",
+      "এমন কোনো মানুষ, চাকরি বা চেনাজানা সূত্র কি আছে, যাকে আমি এমনভাবে দেখি যেন আমার রিযিক তার হাত দিয়ে নয়, তার কাছ থেকেই আসে?",
+      "যেসব মানুষ আর পরিকল্পনার উপর আমি ভর দিই, তাদের কাছে যতটা আশা আর তাড়া নিয়ে যাই, আল্লাহর কাছে কি ততটা নিয়েই সাহায্য চাই?",
+      "কারও হাত দিয়ে সাহায্য পৌঁছালে আমি কি তাকে ধন্যবাদ দিই, আর সেই সঙ্গে তাঁকেও মনে রাখি, যিনি তা পাঠিয়েছেন?",
+      "অন্য কোনো দরজায় কড়া নাড়ার আগে যদি আল্লাহর কাছে চাইতাম, তাহলে আমার এই সপ্তাহে কী বদলে যেত?"
+    ],
+    "lessonEn": "Seek help, provision and safety from Allah first and above all, and let every other means you use stay a means, never something you hope in instead of Him.",
+    "lessonBn": "সাহায্য, রিযিক আর নিরাপত্তা সবার আগে এবং সবচেয়ে বেশি আল্লাহর কাছে চান। অন্য যেসব উপায় কাজে লাগান, সেগুলোকে উপায় হিসেবেই রাখুন, কখনো তাঁর বদলে আশার জায়গা বানাবেন না।"
   }
 };
 

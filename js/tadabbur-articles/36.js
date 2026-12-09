@@ -4435,6 +4435,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Thanks to Other Gods",
+          "bn": "শুকরিয়ার জায়গায় অন্য ইলাহ"
+        },
+        "p": [
+          {
+            "en": "The verse opens with wa, and, straight after the question that closes 36:73: so will they not give thanks? No answer in words follows. What follows is a report of conduct: and they took, besides Allah, gods, that perhaps they would be helped. Seven Arabic words, with no oath and no threat inside them. The verses before set out what Allah had given these people; this verse shows where they carried their hope. Those gifts are treated on their own pages, and this page keeps to the turn itself.",
+            "bn": "আয়াতটি শুরু হয়েছে ওয়া, অর্থাৎ 'আর' দিয়ে, ঠিক ৩৬:৭৩-এর শেষ প্রশ্নটির পরে: তবুও কি তারা শুকরিয়া আদায় করবে না? এর কোনো মুখের জবাব আসে না। আসে তাদের আচরণের খবর: আর তারা আল্লাহকে ছেড়ে অনেক ইলাহ গ্রহণ করল, এই আশায় যে হয়তো সাহায্য পাবে। আরবিতে মাত্র সাতটি শব্দ, তাতে কোনো শপথ নেই, হুমকিও নেই। আগের আয়াতগুলো জানিয়েছে, আল্লাহ এই মানুষদের কী কী দিয়েছিলেন। এ আয়াত দেখায়, তারা নিজেদের আশা নিয়ে গেল কোথায়। সেই নিয়ামতগুলোর আলোচনা আছে তাদের নিজ নিজ পাতায়। এ পাতা থাকবে শুধু এই মোড় ঘোরার জায়গাটুকু নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi reads the verse against that setting. His gloss runs: they had seen these signs of Our power, then they took, besides Us, gods that have no power to do anything. The same root stands at both ends of his sentence, qudra, power: power seen in what Allah made, and power absent in what they chose. The order in his wording also matters. The seeing comes first and the taking comes after it, joined by thumma, then. The choice he describes was made with the signs already in view.",
+            "bn": "কুরতুবী আয়াতটি পড়েন এই প্রেক্ষাপটেই। তাঁর ব্যাখ্যা: তারা আমার কুদরতের এই নিদর্শনগুলো দেখেছিল, তারপর আমাকে ছেড়ে এমন সব ইলাহ ধরল, যাদের কিছুই করার ক্ষমতা নেই। তাঁর বাক্যের দুই মাথায় একই ধাতুর শব্দ, কুদরত বা ক্ষমতা। এক মাথায় আল্লাহর সৃষ্টিতে দেখা ক্ষমতা, অন্য মাথায় তাদের বেছে নেওয়া ইলাহদের ক্ষমতাহীনতা। কথার ক্রমটাও লক্ষ করার মতো। দেখা আগে, গ্রহণ পরে, মাঝখানে সুম্মা, অর্থাৎ 'তারপর'। তাঁর ভাষ্যে বাছাইটা হয়েছিল নিদর্শনগুলো চোখের সামনে থাকা অবস্থাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gods Taken and Worshipped",
+          "bn": "বেছে নেওয়া ইলাহ, তাদেরই ইবাদত"
+        },
+        "p": [
+          {
+            "en": "Ittakhadhu: they took, they adopted for themselves. At-Tabari and al-Muyassar both supply the clause the verb carries: gods that they worship, ya'budunaha. In their paraphrase, taking a god is not an opinion held about it; it is worship turned towards it. Min duni Allah: besides Allah, other than Him. Alihatan is plural and indefinite, gods, unnamed and uncounted. The verse lists none of them, and none of the commentaries consulted here names them either. What the verse records is the act and the reason the takers had for it.",
+            "bn": "ইত্তাখাযূ: তারা গ্রহণ করল, নিজেদের জন্য বানিয়ে নিল। তাবারী ও মুয়াসসার দুজনেই ক্রিয়াটির ভেতরে লুকানো কথাটা খুলে বলেন: এমন ইলাহ, যাদের তারা ইবাদত করে, ইয়াবুদূনাহা। তাঁদের ব্যাখ্যায় কোনো ইলাহ গ্রহণ করা মানে তার সম্পর্কে মনে মনে কোনো ধারণা পোষণ করা নয়। এর মানে তার দিকে ইবাদত ফেরানো। মিন দূনিল্লাহ: আল্লাহকে ছেড়ে, তিনি ছাড়া অন্য কাউকে। আলিহাতান শব্দটি বহু ইলাহ বোঝায়, কোনো নাম বা সংখ্যা ছাড়াই। আয়াত তাদের কারও নাম বলে না, আর এখানে দেখা কোনো তাফসীরও তাদের নাম নেয় না। আয়াত শুধু কাজটা লিখে রাখে, আর কাজের পেছনে তাদের নিজেদের কারণটা।"
+          },
+          {
+            "en": "Ibn Kathir's paraphrase moves a preposition. He speaks of their taking the andad, rivals, as gods ma'a Allah, with Allah, and as-Sa'di likewise writes of gods they took with Allah. The verse says besides Him; they say with Him. Ibn Kathir's own clause shows how both fit: these worshippers hoped their gods would bring them near to Allah, so Allah had not dropped out of their reckoning. They set others beside Him, and whatever is set beside Him to be hoped in has, for that hope, been put in His place.",
+            "bn": "ইবন কাসীর তাঁর ব্যাখ্যায় ছোট একটি শব্দ বদলে দেন। তিনি বলেন, তারা আনদাদ, অর্থাৎ প্রতিদ্বন্দ্বীদের, ইলাহ বানিয়েছে মাআল্লাহ, আল্লাহর সঙ্গে। সা'দীও লেখেন, এসব ইলাহ তারা গ্রহণ করেছে আল্লাহর সঙ্গে। আয়াত বলে 'আল্লাহকে ছেড়ে', তাঁরা বলেন 'আল্লাহর সঙ্গে'। দুটো কথা কীভাবে মেলে, ইবন কাসীরের নিজের বাক্যেই তা ধরা পড়ে। এই উপাসকেরা আশা করত, তাদের ইলাহরা তাদের আল্লাহর কাছে পৌঁছে দেবে। অর্থাৎ আল্লাহ তাদের হিসাব থেকে হারিয়ে যাননি। তারা অন্যদের তাঁর পাশে বসিয়েছিল। আর আশা রাখার জন্য যাকেই তাঁর পাশে বসানো হোক, সেই আশার বেলায় তাকে আসলে বসানো হয় তাঁরই জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope in the Passive Voice",
+          "bn": "অন্যের হাতে সাহায্য পাওয়ার আশা"
+        },
+        "p": [
+          {
+            "en": "La'allahum yunsarun: that perhaps they would be helped. La'alla is the particle of hope and expectation, and here the hope is theirs; nobody in the verse promises them anything. The verb yunsarun is passive. They do not picture themselves standing firm by their own strength; they picture being helped, carried by something stronger. The commentators each pick a word for that hope. At-Tabari and al-Muyassar say tama'an, in eager hope. Al-Qurtubi speaks of what they yarjuna, hope for, from their gods, and as-Sa'di says they rajaw, hoped for, the gods' help.",
+            "bn": "লাআল্লাহুম ইউনসারূন: এই আশায় যে, হয়তো তারা সাহায্য পাবে। লাআল্লা শব্দটি আশা আর প্রত্যাশা বোঝায়। এখানে আশাটা তাদের নিজেদের, আয়াতে কেউ তাদের কোনো প্রতিশ্রুতি দেয়নি। ইউনসারূন ক্রিয়ায় তারা নিজেরা কিছু করে না, কাজটা তাদের প্রতি করা হয়। নিজের জোরে টিকে থাকার ছবি তারা আঁকে না। তারা ভাবে, কেউ তাদের সাহায্য করবে, তাদের চেয়ে শক্তিশালী কেউ তাদের বয়ে নেবে। এই আশার জন্য মুফাসসিররা প্রত্যেকে একটি করে শব্দ বেছে নেন। তাবারী ও মুয়াসসার বলেন তামাআন, অর্থাৎ প্রবল আশায়। কুরতুবী বলেন, ইলাহদের কাছ থেকে তারা যা ইয়ারজূন, যা আশা করত। আর সা'দী বলেন, তারা ইলাহদের সাহায্য রাজাও, অর্থাৎ আশা করেছিল।"
+          },
+          {
+            "en": "Al-Qurtubi adds a short note on usage. Among the Arabs, he says, are some who say la'allahu an yaf'ala, placing an before the verb that follows la'alla. The verse has no an: the verb follows the pronoun directly. He states the point as a matter of how the language is spoken and draws nothing further from it, and this page draws nothing further either. What the wording keeps fixed, whichever way it is said, is whose hope this is. It belongs to the people who took the gods.",
+            "bn": "কুরতুবী ভাষার ব্যবহার নিয়ে ছোট্ট একটি টীকা যোগ করেন। তিনি বলেন, আরবদের মধ্যে কেউ কেউ বলে লাআল্লাহু আন ইয়াফআলা, অর্থাৎ লাআল্লার পরের ক্রিয়ার আগে 'আন' বসায়। আয়াতে 'আন' নেই, 'হুম'-এর পরেই সরাসরি ক্রিয়াটি এসেছে। তিনি কথাটা বলেন আরবি বলার একটি রীতি হিসেবে, এ থেকে আর কিছু বের করেন না। এ পাতাও এ থেকে বাড়তি কিছু টানবে না। যেভাবেই বলা হোক, শব্দগুলো একটা জিনিস স্থির রাখে: আশাটা কার। আশাটা সেই লোকদের, যারা ইলাহ গ্রহণ করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shelter From Allah's Punishment",
+          "bn": "আল্লাহর শাস্তি থেকে আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "Helped against what? Four of the commentaries consulted here answer with Allah's punishment. At-Tabari: in eager hope that those gods would help them against Allah's punishment, 'iqab, and His torment, 'adhab. Al-Muyassar: hoping for their help and for rescue, inqadh, from Allah's torment. Al-Baghawi: that they would shield them, tamna'ahum, from Allah's torment. Al-Qurtubi: for the help they hoped from them if torment came down on them. The wording differs, help, rescue, shielding, but the threat in view is the same in all four.",
+            "bn": "সাহায্য, কিন্তু কিসের বিরুদ্ধে? এখানে দেখা চারটি তাফসীর এর উত্তরে আল্লাহর শাস্তির কথা বলে। তাবারী: এই প্রবল আশায় যে, ঐ ইলাহরা আল্লাহর শাস্তি, ইকাব, আর তাঁর আযাবের বিরুদ্ধে তাদের সাহায্য করবে। মুয়াসসার: তাদের সাহায্যের আশায়, আর আল্লাহর আযাব থেকে উদ্ধার, ইনকায, পাওয়ার আশায়। বাগাভী: যাতে ঐ ইলাহরা তাদের আল্লাহর আযাব থেকে আগলে রাখে, তামনাআহুম। কুরতুবী: তাদের উপর আযাব নেমে এলে ইলাহদের কাছ থেকে যে সাহায্যের আশা তারা করত। শব্দ আলাদা, কোথাও সাহায্য, কোথাও উদ্ধার, কোথাও আগলে রাখা। কিন্তু চারজনের চোখেই বিপদটা একই।"
+          },
+          {
+            "en": "Set side by side, these glosses show a strange shape of hope. The punishment feared is Allah's, and the shelter sought from it is something other than Allah. Protection is wanted against the very Lord whose punishment it is, and it is wanted from beings al-Qurtubi has just described as having no power to do anything. None of these short glosses stops to say whether the punishment they mean falls in this world or the next. They name it as Allah's and leave it there, and this page does the same.",
+            "bn": "পাশাপাশি রাখলে এই ব্যাখ্যাগুলোতে আশার একটা অদ্ভুত চেহারা ফুটে ওঠে। ভয়টা আল্লাহর শাস্তির। অথচ তা থেকে আশ্রয় খোঁজা হচ্ছে আল্লাহ ছাড়া অন্য কিছুর কাছে। যে রবের শাস্তি, সেই রবেরই বিরুদ্ধে রক্ষা চাওয়া হচ্ছে। আর চাওয়া হচ্ছে এমন সত্তাদের কাছে, যাদের সম্পর্কে কুরতুবী একটু আগেই বলেছেন, তাদের কিছুই করার ক্ষমতা নেই। শাস্তিটা দুনিয়ার, নাকি আখিরাতের, এই সংক্ষিপ্ত ব্যাখ্যাগুলোর কোনোটিই থেমে তা বলে না। তারা শুধু বলে, শাস্তিটা আল্লাহর। এ পাতাও সেখানেই থামছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision, Nearness, Intercession",
+          "bn": "রিযিক, নৈকট্য আর শাফাআত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir draws the hope wider. Allah speaks, he says, in disapproval of the idolaters for taking rivals as gods alongside Him, seeking by it that those gods would help them, provide for them, and bring them near to Allah, zulfa. That last word is the word of 39:3. On his reading the hope covered provision and a nearness to Allah that the gods were meant to win for them, as well as help. The English abridgement of his tafsir carries the same three: help, provision, and bringing them closer to Allah.",
+            "bn": "ইবন কাসীর আশাটাকে আরও বড় পরিসরে দেখেন। তাঁর ভাষায়, আল্লাহ মুশরিকদের ভর্ৎসনা করছেন, কারণ তারা প্রতিদ্বন্দ্বীদের তাঁর সঙ্গে ইলাহ বানিয়েছে। এর মাধ্যমে তারা চাইত, ঐ ইলাহরা তাদের সাহায্য করবে, রিযিক দেবে, আর তাদের আল্লাহর কাছে পৌঁছে দেবে, যুলফা। শেষ শব্দটি ৩৯:৩ আয়াতের শব্দ। তাঁর ব্যাখ্যায় আশাটা শুধু সাহায্যে থেমে থাকেনি। তাতে ছিল রিযিক, আর ছিল আল্লাহর নৈকট্য, যা ইলাহরা তাদের এনে দেবে বলে তারা ভাবত। ইবন কাসীরের তাফসীরের ইংরেজি সংক্ষিপ্ত রূপেও একই তিনটি কথা আছে: সাহায্য, রিযিক আর আল্লাহর আরও কাছে নিয়ে যাওয়া।"
+          },
+          {
+            "en": "As-Sa'di names a different pair. They hoped, he writes, for the gods' help, nasr, and their intercession, shaf'. So the sides stand like this. At-Tabari, al-Muyassar, al-Baghawi and al-Qurtubi read the help as shelter from Allah's punishment. Ibn Kathir widens it to help, provision and nearness to Allah. As-Sa'di joins help to intercession. None of these commentators argues with another on this verse. This page sets each reading beside its author's name and chooses none of them.",
+            "bn": "সা'দী অন্য একজোড়া জিনিসের কথা বলেন। তাঁর মতে, তারা ইলাহদের কাছে আশা করেছিল সাহায্য, নাসর, আর সুপারিশ, শাফ'। তাহলে পক্ষগুলো দাঁড়ায় এভাবে। তাবারী, মুয়াসসার, বাগাভী ও কুরতুবীর কাছে এই সাহায্য মানে আল্লাহর শাস্তি থেকে আশ্রয়। ইবন কাসীর একে বাড়িয়ে নেন সাহায্য, রিযিক ও আল্লাহর নৈকট্য পর্যন্ত। সা'দী সাহায্যের সঙ্গে জুড়ে দেন শাফাআত। এ আয়াতে এঁদের কেউ অন্যের সঙ্গে তর্কে যান না। এ পাতা প্রতিটি মত তার বক্তার নামের পাশে রাখে, কোনোটিকেই বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "And That Never Happens",
+          "bn": "আর তা কখনো ঘটে না"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi ends his single line with four words: wa-la yakunu dhalika qattu, and that never happens. He gives the outcome before the next verse does. Al-Qurtubi's description of the gods points the same way, since gods with no power to do anything can shield no one. Ibn Kathir names the tone of the whole verse in his first line: Allah says it munkiran, in disapproval. The verse reports a hope, and it reports it as a hope to be refused, not as an option laid out for the listener to weigh.",
+            "bn": "বাগাভী তাঁর এক লাইনের ব্যাখ্যা শেষ করেন চারটি শব্দে: ওয়ালা ইয়াকূনু যালিকা কাত্তু, আর তা কখনোই ঘটে না। পরের আয়াত বলার আগেই তিনি পরিণতিটা জানিয়ে দেন। কুরতুবী ইলাহদের যে বর্ণনা দিয়েছেন, তাও একই দিকে ইঙ্গিত করে। যাদের কিছুই করার ক্ষমতা নেই, তারা কাউকে আগলে রাখবে কীভাবে? পুরো আয়াতের সুর কেমন, ইবন কাসীর তা বলে দেন প্রথম লাইনেই: আল্লাহ কথাটা বলছেন মুনকিরান, অর্থাৎ অসন্তোষ আর ভর্ৎসনার সুরে। আয়াত একটি আশার খবর দেয়, তবে সেই আশা নাকচ করার জন্যই। শ্রোতার সামনে ভেবে দেখার মতো কোনো বিকল্প হিসেবে তা রাখা হয়নি।"
+          },
+          {
+            "en": "The next verse, 36:75, gives the answer in its own words, they are not able to help them, and as-Sa'di, writing on it, says that help needs both the ability and the will to help, so that denying the ability denies both. That verse, and what the commentators make of the rest of it, belongs to its own page. None of the commentaries consulted here attaches a hadith to this verse or reports an occasion of revelation for it. The verse is read in its place in the surah, after the gifts and the question of thanks.",
+            "bn": "পরের আয়াত, ৩৬:৭৫, নিজের ভাষাতেই জবাব দেয়: তারা তাদের সাহায্য করতে সক্ষম নয়। সেই আয়াতের ব্যাখ্যায় সা'দী বলেন, সাহায্যের জন্য সামর্থ্য আর সাহায্য করার ইচ্ছা দুটোই লাগে, তাই সামর্থ্য না থাকলে দুটোই বাদ পড়ে যায়। ঐ আয়াত, আর তার বাকি অংশ নিয়ে মুফাসসিররা যা বলেন, তার আলোচনা তার নিজের পাতায়। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, কোনো শানে নুযূলও বর্ণনা করেনি। তাই আয়াতটি পড়া হয় সূরার ভেতরে তার নিজের জায়গায়: নিয়ামতের বর্ণনা আর শুকরিয়ার প্রশ্নের পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Words Shared With Maryam",
+          "bn": "মারইয়ামের আয়াতে একই পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "The first five words of this verse appear unchanged in 19:81: wa-ttakhadhu min duni llahi alihatan, and they took besides Allah gods. There the sentence ends li-yakunu lahum 'izza, that they might be a source of strength and honour for them. Here it ends la'allahum yunsarun, that perhaps they would be helped. The same act is given its motive twice, in two surahs: honour in the first, help in the second. 19:82 answers its own verse at once with kalla, no, and says those gods will deny the worship once given to them.",
+            "bn": "এ আয়াতের প্রথম পাঁচটি শব্দ হুবহু আছে ১৯:৮১ আয়াতে: ওয়াত্তাখাযূ মিন দূনিল্লাহি আলিহাতান, আর তারা আল্লাহকে ছেড়ে অনেক ইলাহ গ্রহণ করল। সেখানে বাক্য শেষ হয় লিইয়াকূনূ লাহুম ইযযা দিয়ে: যাতে তারা তাদের জন্য শক্তি ও সম্মানের উৎস হয়। এখানে শেষ হয় লাআল্লাহুম ইউনসারূন দিয়ে: এই আশায় যে, হয়তো তারা সাহায্য পাবে। কাজ একই, কিন্তু দুটি সূরায় তার দুটি উদ্দেশ্য বলা হয়েছে: প্রথমটিতে সম্মান, দ্বিতীয়টিতে সাহায্য। ১৯:৮২ সঙ্গে সঙ্গেই নিজের আগের আয়াতের জবাব দেয় কাল্লা, অর্থাৎ কক্ষনো না, বলে। আর জানায়, ঐ ইলাহরা তাদের প্রতি করা ইবাদত অস্বীকার করবে।"
+          },
+          {
+            "en": "46:28 asks the question that both verses lead towards: why then did those they took as gods besides Allah, as a means of nearness, not help them? The verb there is nasarahum, from the same root as yunsarun. Its answer is short: rather, they were lost to them. Read in sequence, the verses trace a single hope from start to finish. It begins as an expectation of help, honour and nearness, and it ends as a question about where the helpers went.",
+            "bn": "৪৬:২৮ সেই প্রশ্নটি করে, যার দিকে দুটি আয়াতই এগিয়ে যায়: আল্লাহর নৈকট্যের মাধ্যম ভেবে আল্লাহকে ছেড়ে যাদের তারা ইলাহ বানিয়েছিল, তারা তাদের সাহায্য করল না কেন? সেখানে ক্রিয়াটি নাসারাহুম, ইউনসারূন যে ধাতু থেকে, এটিও সেই ধাতু থেকেই। জবাবও সংক্ষিপ্ত: বরং তারা তাদের কাছ থেকে হারিয়ে গেল। আয়াতগুলো পরপর পড়লে একটি আশার শুরু থেকে শেষ পর্যন্ত পুরো পথটা দেখা যায়। শুরুতে তা সাহায্য, সম্মান আর নৈকট্যের প্রত্যাশা। শেষে তা শুধু একটি প্রশ্ন: সাহায্যকারীরা গেল কোথায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Inward, Not Outward",
+          "bn": "অন্যের দিকে নয়, নিজের দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse describes the idolaters of its first audience, the mushrikun, as most of the commentators here call them. It describes what it describes, and it licenses nothing against any living person or community. It gives no one the right to name a present-day group as idol-takers, or to look at a neighbour and see the people of this verse. The commentators read it as Allah's disapproval of a specific act, gods taken and worshipped. For a reader today its use runs inward, towards the places where his own hope settles.",
+            "bn": "আয়াতটি বর্ণনা করে তার প্রথম শ্রোতাদের মধ্যকার মূর্তিপূজারীদের কথা। এখানকার বেশিরভাগ মুফাসসির তাদের বলেছেন মুশরিক। আয়াত যা বর্ণনা করে, ঠিক ততটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। আজকের কোনো দলকে মূর্তিপূজারী বলে দাগিয়ে দেওয়ার অধিকার এটি কাউকে দেয় না। প্রতিবেশীর দিকে তাকিয়ে তার মধ্যে এ আয়াতের লোকদের দেখার অধিকারও দেয় না। মুফাসসিররা আয়াতটি পড়েছেন একটি নির্দিষ্ট কাজের প্রতি আল্লাহর অসন্তোষ হিসেবে: ইলাহ গ্রহণ করা আর তাদের ইবাদত করা। আজকের পাঠকের জন্য এর কাজ ভেতরের দিকে, নিজের আশা কোথায় গিয়ে থিতু হয় সেদিকে তাকানো।"
+          },
+          {
+            "en": "Ordinary help between people is not the verse's subject; at-Tabari's gloss keeps the focus on gods that are worshipped. But the shape of the hope it describes can survive without any statue. When trouble comes, the mind runs somewhere first: to a person, a wage, a connection, a plan. Ibn Kathir's three verbs, help, provide and bring near, still name what people go looking for. The verse asks the reader to notice where he looks, and whether Allah comes first in that search or only after the other doors have shut.",
+            "bn": "মানুষে মানুষে সাধারণ সাহায্যের লেনদেন এ আয়াতের বিষয় নয়। তাবারীর ব্যাখ্যা নজর রাখে সেই ইলাহদের উপর, যাদের ইবাদত করা হয়। তবু আয়াত যে আশার ছবি আঁকে, কোনো মূর্তি ছাড়াও তা টিকে থাকতে পারে। বিপদ এলে মন সবার আগে কোথাও না কোথাও ছুটে যায়: কোনো মানুষের কাছে, বেতনের দিকে, চেনাজানা কোনো সূত্রে, কোনো পরিকল্পনায়। ইবন কাসীরের তিনটি কথা, সাহায্য করা, রিযিক দেওয়া আর কাছে পৌঁছে দেওয়া, আজও মানুষ যা খোঁজে তারই নাম। আয়াত পাঠককে দেখতে বলে, তিনি কোথায় খোঁজেন। আল্লাহ কি সেই খোঁজের শুরুতে আসেন, নাকি অন্য সব দরজা বন্ধ হওয়ার পরে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking at the Right Door",
+          "bn": "ঠিক দরজায় গিয়ে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Fatiha puts worship and asking for help into a single verse: iyyaka na'budu wa-iyyaka nasta'in, You we worship and You we ask for help, as 1:5 reads. This verse shows the same pair turned elsewhere: gods taken to be worshipped, in the hope of being helped. In 1:5 worship and the request for help go to the same address; here they went together to gods that could not answer. 3:160 states the other side plainly: if Allah should aid you, no one can overcome you, and if He should forsake you, who is there that can aid you after Him?",
+            "bn": "সূরা ফাতিহা ইবাদত আর সাহায্য চাওয়াকে এক আয়াতে বেঁধে দিয়েছে: ইয়্যাকা নাবুদু ওয়া ইয়্যাকা নাসতাঈন, আমরা কেবল তোমারই ইবাদত করি এবং কেবল তোমারই কাছে সাহায্য চাই, যেমনটি ১:৫ আয়াতে আছে। এ আয়াত দেখায়, সেই একই জোড়া অন্য দিকে ফিরে গেছে: ইবাদতের জন্য ইলাহ ধরা হয়েছে, সাহায্য পাওয়ার আশায়। ১:৫ আয়াতে ইবাদত আর সাহায্য চাওয়া দুটোই যায় একই ঠিকানায়। এখানে দুটো একসঙ্গে গেছে এমন ইলাহদের কাছে, যারা সাড়া দিতে পারে না। ৩:১৬০ আয়াত অন্য দিকটা সোজা কথায় বলে দেয়: আল্লাহ যদি তোমাদের সাহায্য করেন, কেউ তোমাদের উপর জয়ী হতে পারবে না, আর তিনি যদি সাহায্য না করেন, তাঁর পরে কে আছে যে তোমাদের সাহায্য করবে?"
+          },
+          {
+            "en": "A small practice follows from the verse and from the question before it. When help is needed, ask Allah before any other door, even if you then go on to knock at those doors as well. When help arrives through a person, thank that person, and remember who sent it. The idolaters of this verse were not short of hope; they placed it where nothing could answer. The remedy is not to hope less. It is to place the whole of that hope where 36:73 already pointed, with the Giver of the gifts.",
+            "bn": "এ আয়াত আর তার আগের প্রশ্ন থেকে একটা ছোট অভ্যাস বেরিয়ে আসে। সাহায্যের দরকার হলে অন্য যেকোনো দরজার আগে আল্লাহর কাছে চান, পরে সেসব দরজায় কড়া নাড়লেও। কোনো মানুষের হাত দিয়ে সাহায্য এলে তাকে ধন্যবাদ দিন, আর মনে রাখুন কে তা পাঠিয়েছেন। এ আয়াতের মুশরিকদের আশার কমতি ছিল না। তারা আশাটা রেখেছিল এমন জায়গায়, যেখান থেকে কোনো জবাব আসে না। তাই প্রতিকার কম আশা করা নয়। প্রতিকার হলো পুরো আশাটা সেখানে রাখা, যেদিকে ৩৬:৭৩ আগেই ইশারা করেছে: নিয়ামতগুলো যিনি দিয়েছেন, তাঁর কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "36:77": {
     "sections": [
       {
