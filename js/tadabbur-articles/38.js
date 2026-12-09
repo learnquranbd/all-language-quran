@@ -887,6 +887,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Six Peoples, These",
+          "bn": "ছয় জাতির পরে এরা"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yanzuru ha'ula'i illa sayhatan wahidatan ma laha min fawaq: and these await nothing but a single cry, which has no fawaq. The verse follows a roll of six peoples who denied their messengers, a roll that 38:14 closes with the words 'so My punishment was due'. Each of those peoples was taken in its turn. The verse now turns from them to 'these', whoever the word points to, and names what is left waiting on their horizon: one cry, and a closing word that the commentators read in more than one way.",
+            "bn": "ওয়ামা ইয়ানযুরু হা-উলা-ই ইল্লা সাইহাতান ওয়াহিদাতান মা লাহা মিন ফাওয়াক: আর এরা অপেক্ষা করছে কেবল একটিমাত্র বিকট আওয়াজের, যার কোনো ফাওয়াক নেই। আয়াতটির আগে এসেছে ছয়টি জাতির তালিকা, যারা নিজেদের রসূলদের অস্বীকার করেছিল। ৩৮:১৪ আয়াত সেই তালিকা শেষ করে এই কথায়: ফলে আমার শাস্তি অবধারিত হলো। ওই জাতিগুলো একে একে পাকড়াও হয়েছে। এবার আয়াত তাদের ছেড়ে তাকায় 'এদের' দিকে, শব্দটা যাদেরই বোঝাক। এদের সামনে কী অপেক্ষা করছে, তা-ও জানিয়ে দেয়: একটিমাত্র আওয়াজ, আর শেষে এমন এক শব্দ, যার অর্থ তাফসীরকারেরা একাধিকভাবে করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi starts with the verb. Yanzuru here has the sense of yantaziru, to wait for, and he supports it with 57:13, where the hypocrites call to the believers, unzuruna naqtabis min nurikum: wait for us, so that we may take some of your light. Al-Baghawi and the Muyassar gloss the verb the same way, and as-Sa'di turns it into a command: then let them wait. So the verse is not describing what these people look at. It names what they are waiting on, whether they know it or not.",
+            "bn": "কুরতুবী শুরু করেন ক্রিয়াপদটি দিয়ে। এখানে ইয়ানযুরু মানে ইয়ানতাযিরু, অর্থাৎ অপেক্ষা করা। প্রমাণ হিসেবে তিনি আনেন ৫৭:১৩ আয়াত, যেখানে মুনাফিকরা মুমিনদের ডেকে বলবে, উনযুরূনা নাকতাবিস মিন নূরিকুম: আমাদের জন্য একটু অপেক্ষা করো, তোমাদের আলো থেকে কিছুটা নিয়ে নিই। বাগাভী ও মুয়াসসারও ক্রিয়াটির একই ব্যাখ্যা দেন। আর সা'দী কথাটাকে আদেশের রূপ দেন: তাহলে তারা অপেক্ষা করুক। কাজেই আয়াতটি এরা কী দেখছে তার বর্ণনা নয়। এরা কিসের অপেক্ষায় আছে, জানুক বা না জানুক, আয়াত সেটাই বলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Meant by These",
+          "bn": "এরা বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names 'these' as the polytheists of Quraysh, and al-Qurtubi and al-Baghawi as the disbelievers of Makkah. At-Tabari then lists, among the reports that agree with him, a narration from Qatada whose wording is wider: ha'ula'i, 'meaning the umma of Muhammad'. He files it as agreement and does not explain how the two fit, and we leave them side by side. Either way, the address has moved from the past to the present, from peoples already taken to people still listening.",
+            "bn": "তাবারীর মতে 'এরা' হলো কুরাইশের মুশরিকরা। কুরতুবী ও বাগাভী বলেন, মক্কার কাফিররা। এরপর তাবারী তাঁর মতের সমর্থক বর্ণনাগুলোর মধ্যে কাতাদার একটি বর্ণনা আনেন, যার ভাষা আরও প্রশস্ত: হা-উলা-ই, 'অর্থাৎ মুহাম্মাদের উম্মত'। তিনি বর্ণনাটিকে সমর্থন হিসেবেই রেখেছেন, দুটি কীভাবে মেলে তা খুলে বলেননি। আমরাও দুটিকে পাশাপাশি রেখে দিচ্ছি। যেভাবেই পড়া হোক, কথার মুখ ঘুরে গেছে অতীত থেকে বর্তমানে। যে জাতিগুলো পাকড়াও হয়ে গেছে, তাদের থেকে এখনো যারা শুনছে তাদের দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi sets out three ways of hearing the verse in time. His own gloss comes first: the disbelievers of Makkah, after what struck them at Badr, have nothing left to wait for but the cry of the Resurrection. The second he gives with 'it is said': their living now await only the cry that is the blowing in the Sur, as in 36:49 and 36:50, where people await one cry that seizes them while they dispute, and they cannot even make a bequest. He calls this a report of how near the Resurrection and death are.",
+            "bn": "কুরতুবী সময়ের দিক থেকে আয়াতটি বোঝার তিনটি ধারা তুলে ধরেন। প্রথমটি তাঁর নিজের ব্যাখ্যা: বদরে যে আঘাত এসেছিল, তারপর মক্কার কাফিরদের সামনে কিয়ামতের আওয়াজ ছাড়া অপেক্ষার আর কিছু বাকি নেই। দ্বিতীয়টি তিনি আনেন 'বলা হয়' দিয়ে: তাদের মধ্যে এখন যারা বেঁচে আছে, তারা অপেক্ষা করছে কেবল সেই আওয়াজের, যা শিঙ্গায় ফুঁ। এর সঙ্গে তিনি মেলান ৩৬:৪৯ ও ৩৬:৫০ আয়াত। সেখানে মানুষ একটি আওয়াজের অপেক্ষায়, যা তাদের পাকড়াও করবে ঝগড়ায় ব্যস্ত অবস্থায়, আর তারা ওসিয়ত করারও সুযোগ পাবে না। কুরতুবী বলেন, এ হলো কিয়ামত ও মৃত্যু কত কাছে, তার খবর।"
+          },
+          {
+            "en": "The third view, also under 'it is said', looks forward: the disbelievers at the end of this umma who hold to their religion await only one cry, the blowing. Al-Qurtubi refutes neither of the last two, and this article settles none of the three. What they share is the shape of the verse. Six peoples were taken one after another, each by its own punishment; for 'these', the verse names no further list, only a single cry. Who exactly stands under the word is a question the commentators leave open.",
+            "bn": "তৃতীয় মতটিও 'বলা হয়' দিয়ে, আর এর চোখ ভবিষ্যতের দিকে: এই উম্মতের শেষ দিকের কাফিররা, যারা তাদের ধর্ম আঁকড়ে থাকবে, তারাও অপেক্ষা করছে কেবল একটি আওয়াজের, শিঙ্গার ফুঁয়ের। শেষ দুটি মতের কোনোটিই কুরতুবী খণ্ডন করেননি। এ লেখাও তিনটির কোনোটির পক্ষে রায় দিচ্ছে না। তিনটির মধ্যে মিল আয়াতের গড়নে। ছয়টি জাতি পাকড়াও হয়েছে একের পর এক, প্রত্যেকে নিজ নিজ শাস্তিতে। 'এদের' বেলায় আয়াত আর কোনো তালিকা দেয় না, দেয় কেবল একটি আওয়াজের কথা। শব্দটার নিচে ঠিক কারা পড়ে, সে প্রশ্ন তাফসীরকারেরা খোলা রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trumpet Blast or Destroying Punishment",
+          "bn": "শিঙ্গার ফুঁ, নাকি ধ্বংসের আযাব"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators read here take the cry to be the Trumpet. At-Tabari calls it the first blowing in the Sur. Al-Baghawi says it is the blowing of the Sur, and al-Qurtubi the blowing of the Resurrection. Ibn Kathir is more specific: this is the blast of terror, which Allah commands Israfil to prolong, so that no one among the people of the heavens and the earth remains unterrified except those Allah excepts. Ma'arif al-Qur'an, drawing on al-Qurtubi, also speaks of the Sur blown by Israfil.",
+            "bn": "এখানে যাঁদের তাফসীর পড়া হয়েছে, তাঁদের বেশিরভাগের মতে এই আওয়াজ শিঙ্গার ফুঁ। তাবারী বলেন, শিঙ্গায় প্রথম ফুঁ। বাগাভী বলেন শিঙ্গার ফুঁ, আর কুরতুবী বলেন কিয়ামতের ফুঁ। ইবন কাসীর আরও নির্দিষ্ট করে বলেন: এটি ভীতির ফুঁ। আল্লাহ ইসরাফীল (আঃ)-কে তা দীর্ঘ করার আদেশ দেবেন। তখন আসমান ও জমিনের বাসিন্দাদের কেউ আতঙ্ক থেকে রেহাই পাবে না, কেবল আল্লাহ যাদের বাদ রাখেন তারা ছাড়া। মাআরিফুল কুরআনও কুরতুবীর বরাতে ইসরাফীল (আঃ)-এর শিঙ্গায় ফুঁ দেওয়ার কথা বলে।"
+          },
+          {
+            "en": "At-Tabari records a different reading from Ibn Zayd: the cry in this place is the punishment. On that account these polytheists await only a punishment that destroys them, one they will not come round from as a man who has fainted, or a sick man, comes round. The Muyassar keeps the word blowing but ties it to the punishment falling on them if they remain on their shirk, and as-Sa'di says the cry would destroy and uproot them if they persisted. Across these readings the cry stays single and final; they differ on whether it is the Hour's blast or a destroying punishment.",
+            "bn": "তাবারী ইবন যায়দের একটি ভিন্ন মতও উল্লেখ করেন। সেই মতে এখানে আওয়াজ মানে আযাব। তখন অর্থ দাঁড়ায়: এই মুশরিকরা অপেক্ষা করছে কেবল এমন এক আযাবের, যা তাদের ধ্বংস করে দেবে। বেহুঁশ মানুষ বা রোগী যেভাবে হুঁশ ফিরে পায়, এ থেকে তারা সেভাবে আর হুঁশ ফিরে পাবে না। মুয়াসসার 'ফুঁ' শব্দটাই রাখে, তবে একে জুড়ে দেয় আযাব নেমে আসার সঙ্গে, যদি তারা শিরকের উপর অটল থাকে। সা'দীও বলেন, যে অবস্থায় আছে তাতে অটল থাকলে এই আওয়াজ তাদের ধ্বংস করবে, সমূলে উপড়ে ফেলবে। সব মতেই আওয়াজ একটিই, আর তা চূড়ান্ত। মতভেদ কেবল এ নিয়ে যে এটা কিয়ামতের ফুঁ, নাকি ধ্বংসের আযাব।"
+          },
+          {
+            "en": "Ibn Kathir explains the waiting through the Hour: they await only the Hour, that it should come upon them suddenly, and its signs have already come, meaning it has drawn near and close. Al-Qurtubi adds, with no chain, a saying of 'Abdullah ibn 'Amr: there has never been a cry in the sky except from Allah's anger at the people of the earth. It reaches us as a Companion's word relayed by al-Qurtubi, not as a report from the Prophet ﷺ, and it is given here as his saying and nothing more.",
+            "bn": "ইবন কাসীর অপেক্ষাটা ব্যাখ্যা করেন কিয়ামত দিয়ে: তারা অপেক্ষা করছে কেবল কিয়ামতের, যা তাদের উপর আসবে আচমকা। আর তার আলামত তো এসেই গেছে, অর্থাৎ তা ঘনিয়ে এসেছে, একেবারে কাছে চলে এসেছে। কুরতুবী কোনো সনদ ছাড়া আবদুল্লাহ ইবন আমর (রাঃ)-এর একটি উক্তি যোগ করেন: আকাশে যখনই কোনো আওয়াজ হয়েছে, তা হয়েছে জমিনের বাসিন্দাদের উপর আল্লাহর ক্রোধ থেকে। কথাটা আমাদের কাছে পৌঁছেছে কুরতুবীর বরাতে একজন সাহাবীর উক্তি হিসেবে, নবী ﷺ-এর বাণী হিসেবে নয়। এখানে একে তাঁর উক্তি হিসেবেই রাখা হলো, এর বেশি কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Return, No Respite",
+          "bn": "ফেরানো নেই, অবকাশও নেই"
+        },
+        "p": [
+          {
+            "en": "Then the closing words, ma laha min fawaq. At-Tabari's own gloss is that the cry has no fiqa, meaning no slackening and no break. He then reports that the interpreters differed, and his first group read the phrase as no reversal and no return. Ibn 'Abbas, by one chain, says 'no repetition', tardad; by another, 'no coming back', raj'a. Mujahid says 'no return', and Qatada says the Hour has no return and no reversal. Al-Qurtubi also carries Ibn 'Abbas's 'no repetition'.",
+            "bn": "এরপর আয়াতের শেষ কথাগুলো: মা লাহা মিন ফাওয়াক। তাবারীর নিজের ব্যাখ্যা হলো, সেই আওয়াজের কোনো ফীকা নেই, অর্থাৎ তাতে কোনো ঢিলেমি নেই, কোনো ছেদ নেই। তারপর তিনি জানান, ব্যাখ্যাকারীরা এখানে ভিন্নমত পোষণ করেছেন। তাঁর বর্ণিত প্রথম দলের মতে অর্থ: এর পিছু ফেরা নেই, ফিরে আসাও নেই। ইবন আব্বাস (রাঃ) একটি সনদে বলেন, 'তারদাদ' নেই, মানে পুনরাবৃত্তি নেই। আরেক সনদে বলেন, 'রাজআ' নেই, মানে ফিরে আসা নেই। মুজাহিদ বলেন, ফেরা নেই। কাতাদা বলেন, কিয়ামতের কোনো ফেরা নেই, পিছু হটাও নেই। কুরতুবীও ইবন আব্বাস (রাঃ)-এর 'পুনরাবৃত্তি নেই' কথাটি এনেছেন।"
+          },
+          {
+            "en": "The same early names do not always arrive with the same word. Al-Qurtubi has Mujahid say 'it has no return', as at-Tabari does, but al-Baghawi reports Mujahid as saying nazra, a respite. Al-Qurtubi gives Qatada's word as mathnawiyya, where at-Tabari's Qatada speaks of return and reversal, and al-Baghawi pairs Qatada with Ibn 'Abbas on 'no return'. Al-Baghawi has ad-Dahhak say mathnawiyya too, and explains it as averting and turning back. Ibn Kathir relays the same word from Malik, from Zayd ibn Aslam: it has no mathnawiyya.",
+            "bn": "একই প্রাচীন নামগুলো সব সময় একই শব্দ নিয়ে আসে না। কুরতুবীর বর্ণনায় মুজাহিদ বলেন, এর কোনো ফেরা নেই, তাবারীতেও তাই। কিন্তু বাগাভীর বর্ণনায় মুজাহিদের শব্দ 'নাযরা', মানে অবকাশ। কুরতুবী কাতাদার শব্দ দেন 'মাছনাওয়িয়্যা', অথচ তাবারীর বর্ণনায় কাতাদা বলেন ফেরা আর পিছু হটার কথা। বাগাভী আবার কাতাদাকে ইবন আব্বাস (রাঃ)-এর সঙ্গে রাখেন 'ফেরা নেই' অর্থে। বাগাভীর বর্ণনায় দাহহাকও বলেন 'মাছনাওয়িয়্যা', আর বাগাভী শব্দটির ব্যাখ্যা দেন: সরিয়ে দেওয়া ও ফিরিয়ে দেওয়া। ইবন কাসীর এই শব্দটিই আনেন মালিক থেকে, তিনি যায়দ ইবন আসলাম থেকে: এর কোনো মাছনাওয়িয়্যা নেই।"
+          },
+          {
+            "en": "At-Tabari's second group turns the phrase from the cry to the people. As-Suddi says there will be for them after it no recovery, and no return to the world. Al-Qurtubi relays as-Suddi more briefly: it has no ifaqa, no coming round. Al-Baghawi states the meaning in his own words: that cry is the appointed time of their punishment, and when it comes it will not be turned back or averted. Al-Qurtubi's own verdict, marked 'I say', is that the intended meaning is that the cry is drawn out, with no break in it.",
+            "bn": "তাবারীর বর্ণিত দ্বিতীয় দল কথাটিকে আওয়াজ থেকে সরিয়ে মানুষের দিকে নিয়ে যায়। সুদ্দী বলেন, এরপর তাদের আর হুঁশ ফেরা নেই, দুনিয়ায় ফিরে আসাও নেই। কুরতুবী সুদ্দীর কথা আরও সংক্ষেপে আনেন: এর কোনো 'ইফাকা' নেই, অর্থাৎ হুঁশ ফেরার সুযোগ নেই। বাগাভী নিজের ভাষায় অর্থটা বলেন: সেই আওয়াজই তাদের আযাবের নির্ধারিত সময়। যখন তা আসবে, তাকে ফেরানো যাবে না, সরানোও যাবে না। কুরতুবীর নিজের রায় আসে 'আমি বলি' দিয়ে: উদ্দিষ্ট অর্থ হলো, আওয়াজটি টানা চলতে থাকবে, তাতে কোনো ছেদ পড়বে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fawaq and Fuwaq Weighed",
+          "bn": "ফাওয়াক, নাকি ফুওয়াক"
+        },
+        "p": [
+          {
+            "en": "The word itself is read two ways. At-Tabari reports fawaq, with an open first vowel, from most of the readers of Madina and Basra and some of Kufa, and fuwaq, with u, from most of the Kufans. Al-Baghawi and al-Qurtubi name Hamza and al-Kisa'i for fuwaq and the other readers for fawaq. Al-Baghawi adds that the two are simply dialects: the open vowel is the speech of Quraysh, the u that of Tamim. So far the difference lies in sound and tribe, not yet in meaning.",
+            "bn": "শব্দটি দুইভাবে পড়া হয়। তাবারী জানান, মদীনা ও বসরার বেশিরভাগ কারী আর কুফার কিছু কারী পড়েন 'ফাওয়াক', প্রথম অক্ষরে যবর দিয়ে। আর কুফার বেশিরভাগ কারী পড়েন 'ফুওয়াক', পেশ দিয়ে। বাগাভী ও কুরতুবী নাম ধরে বলেন, হামযা ও কিসাঈ পড়েন ফুওয়াক, বাকিরা ফাওয়াক। বাগাভী আরও বলেন, দুটো আসলে দুই গোত্রের উচ্চারণ: যবর কুরাইশের, পেশ তামীমের। এ পর্যন্ত পার্থক্যটা উচ্চারণ আর গোত্রের, অর্থের নয়।"
+          },
+          {
+            "en": "Some linguists did separate the two. Al-Baghawi reports al-Farra' and Abu 'Ubayda as saying that fawaq means rest and recovery, as a sick man recovers from his illness, while fuwaq is the interval between two milkings, so that the punishment will not grant them even that much time. Al-Qurtubi names the same two 'and others', but glosses fuwaq as waiting. At-Tabari reports the split from some Basran grammarians, and from some Kufans that the meaning is one. His verdict is that they are two dialects of one meaning, since he found no early authority who separated them, and either reading is correct.",
+            "bn": "কিছু ভাষাবিদ অবশ্য দুটোর অর্থ আলাদা করেছেন। বাগাভী ফাররা ও আবু উবাইদার বরাতে বলেন: ফাওয়াক মানে বিশ্রাম আর সেরে ওঠা, যেমন রোগী অসুখ থেকে সেরে ওঠে। আর ফুওয়াক হলো দুই দোহনের মাঝের সময়। অর্থাৎ আযাব তাদের এতটুকু সময়ও দেবে না। কুরতুবীও এই দুজনের নাম নেন, সঙ্গে 'আরও অনেকে', তবে ফুওয়াকের অর্থ দেন অপেক্ষা। তাবারী জানান, বসরার কিছু ব্যাকরণবিদ অর্থ আলাদা করেছেন, আর কুফার কিছু ব্যাকরণবিদ বলেছেন অর্থ একই। তাঁর রায়: দুটো একই অর্থের দুই ভাষারূপ, কারণ পূর্বসূরিদের কাউকে তিনি দুটোর অর্থে পার্থক্য করতে দেখেননি। কাজেই যে পাঠেই পড়া হোক, তা সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Two Milkings",
+          "bn": "দুই দোহনের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Behind both readings stands a picture from the herd. Al-Qurtubi quotes al-Jawhari: fawaq and fuwaq are the time between two milkings, because the she-camel is milked, then left a short while for her young to suckle so that the milk comes down, then milked again. So one says of a short visit that he stayed only a fawaq. At-Tabari roots the word in afaqat an-naqa: the young suckles, then leaves its mother until some milk comes down, and what gathers in the udder is called the fiqa. He cites a line of al-A'sha in which the fiqa gathers in an udder.",
+            "bn": "দুই পাঠের পেছনেই আছে পশুপালনের একটি ছবি। কুরতুবী জাওহারীর কথা উদ্ধৃত করেন: ফাওয়াক ও ফুওয়াক হলো দুই দোহনের মাঝের সময়। উটনীকে একবার দোহন করা হয়, তারপর অল্প কিছুক্ষণ ছেড়ে রাখা হয়, যাতে বাচ্চা দুধ খায় আর দুধ নেমে আসে। তারপর আবার দোহন করা হয়। তাই কেউ অল্পক্ষণ কোথাও থাকলে বলা হয়, সে এক ফাওয়াকের বেশি থাকেনি। তাবারী শব্দটির মূল খোঁজেন 'আফাকাতিন নাকা' কথায়: বাচ্চা দুধ খেয়ে মাকে ছেড়ে দেয়, যতক্ষণ না আবার কিছু দুধ নামে। ওলানে যা জমে, তার নাম ফীকা। সাক্ষী হিসেবে তিনি আ'শার একটি পঙক্তি আনেন, যেখানে ওলানে ফীকা জমে ওঠে।"
+          },
+          {
+            "en": "Al-Baghawi notes that some found one idea under both senses: return. Milk returns to the udder between two milkings, and a sick man's recovery is his return to health. Seen that way, the readings sit close together. The cry leaves room for nothing to come back: no pause for anything to gather again, no coming round for the one struck, no return to the world, no turning the sound away. Ma'arif al-Qur'an, following al-Qurtubi, gives fawaq both the milking sense and the sense of comfort, and concludes that the Sur will be so continuous that it has no pause.",
+            "bn": "বাগাভী জানান, কেউ কেউ দুই অর্থের নিচে একটিই ভাব খুঁজে পেয়েছেন: ফিরে আসা। দুই দোহনের মাঝে দুধ ওলানে ফিরে আসে, আর রোগীর সেরে ওঠা মানে সুস্থতায় ফিরে আসা। এভাবে দেখলে পাঠগুলো একে অন্যের কাছাকাছি চলে আসে। সেই আওয়াজ কোনো কিছু ফিরে আসার ফাঁক রাখে না। আবার কিছু জমে ওঠার বিরতি নেই, আঘাত পাওয়া মানুষের হুঁশ ফেরা নেই, দুনিয়ায় ফেরা নেই, আওয়াজটিকে ফিরিয়ে দেওয়ারও উপায় নেই। মাআরিফুল কুরআন কুরতুবীর বরাতে ফাওয়াকের দুটো অর্থই দেয়, দোহনের বিরতি আর স্বস্তি। তারপর বলে, শিঙ্গার ফুঁ এমন টানা হবে যে তাতে কোনো বিরতি থাকবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unquoted Report, Undated Hour",
+          "bn": "উদ্ধৃতিহীন বর্ণনা, তারিখহীন কিয়ামত"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. At-Tabari, with his own chain, and al-Qurtubi, who says 'Ali ibn Ma'bad and others transmitted it, both relay a long report from Abu Hurayra about the Sur that names this verse. At-Tabari's chain includes a man of the Ansar who is left unnamed, and neither commentator places the report in one of the six well-known collections or grades it. It is mentioned here as their report, and nothing in this article is built on it.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তাবারী নিজের সনদে, আর কুরতুবী 'আলী ইবন মা'বাদ ও অন্যরা বর্ণনা করেছেন' বলে, আবু হুরায়রা (রাঃ) থেকে শিঙ্গা সম্পর্কে একটি দীর্ঘ বর্ণনা আনেন, যাতে এই আয়াতের উল্লেখ আছে। তাবারীর সনদে আনসারের এক ব্যক্তি আছেন, যাঁর নাম বলা হয়নি। দুই তাফসীরকারের কেউই বর্ণনাটিকে ছয়টি প্রসিদ্ধ হাদীসগ্রন্থের কোনোটিতে দেখাননি, এর মানও নির্ধারণ করেননি। তাই এখানে এটি কেবল তাঁদের বর্ণনা হিসেবে উল্লেখ করা হলো। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Two limits follow from the text itself. The verse describes what it describes: the deniers it addresses, and the peoples before them who were taken. It licenses nothing against any living person or community, and gives no one the right to name who today is waiting for that cry. Nor does it set a date. Ibn Kathir's remark that the Hour's signs have already come is his comment on its nearness; it is no warrant for reading present-day events as signs or for counting down to the Hour. The verse names the cry, not its time.",
+            "bn": "আয়াতের ভাষা থেকেই দুটি সীমা বেরিয়ে আসে। আয়াতটি যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে: যাদের সম্বোধন করা হয়েছে সেই অস্বীকারকারীরা, আর তাদের আগের পাকড়াও হওয়া জাতিগুলো। আজকের কোনো মানুষ বা কোনো গোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ কারা সেই আওয়াজের অপেক্ষায়, নাম ধরে তা বলার অধিকারও কাউকে দেয় না। আয়াতটি কোনো তারিখও দেয় না। আলামত এসে গেছে, ইবন কাসীরের এ কথা কিয়ামতের নৈকট্য নিয়ে তাঁর মন্তব্য। এ দিয়ে আজকের ঘটনাকে আলামত বলে পড়া বা কিয়ামতের দিন গোনার কোনো ভিত্তি মেলে না। আয়াত আওয়াজের কথা বলে, তার সময়ের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Interval Still Given",
+          "bn": "হাতে থাকা বিরতিটুকু"
+        },
+        "p": [
+          {
+            "en": "Read in its place, the verse is a hinge. Before it, 38:14 closes the roll of six peoples: each denied the messengers, so the punishment was due. After it, 38:16 reports the deniers asking for their share to be hastened before the Day of Account, a request that belongs to its own verse, and 38:17 turns to the Prophet ﷺ with the command to be patient. Between them, this verse turns from what happened to those peoples to what lies ahead for 'these', and says it in a few words: one cry, with no fawaq.",
+            "bn": "নিজের জায়গায় রেখে পড়লে আয়াতটি দুই অংশের জোড়ার মতো। আগে ৩৮:১৪ আয়াত ছয়টি জাতির তালিকা শেষ করে: তারা প্রত্যেকে রসূলদের অস্বীকার করেছিল, ফলে শাস্তি অবধারিত হয়েছিল। পরে ৩৮:১৬ আয়াতে আসে অস্বীকারকারীদের দাবি, হিসাবের দিনের আগেই তাদের প্রাপ্য তাড়াতাড়ি দিয়ে দেওয়া হোক। সে দাবির আলোচনা তার নিজের আয়াতে। ৩৮:১৭ আয়াত নবী ﷺ-কে ধৈর্য ধরার আদেশ দেয়। এ দুইয়ের মাঝখানে এই আয়াত ওই জাতিগুলোর পরিণতি থেকে চোখ ফেরায় 'এদের' সামনের দিকে, আর তা বলে অল্প কথায়: একটিমাত্র আওয়াজ, যার কোনো ফাওয়াক নেই।"
+          },
+          {
+            "en": "Al-Qurtubi, explaining the plural afawiq, quotes a line of Ibn Hammam as-Saluli: they blamed the world to us while suckling it, afawiq, again and again, until not even its smallest teat would yield. The line is a witness for the word, not a comment on this verse, yet it sits well beside it. A person can draw on the world in intervals, coming back each time something gathers again. The cry ends the intervals. Until then each one is still given: a time to hear the reminder, to set right what can still be set right, and to turn back to Allah.",
+            "bn": "কুরতুবী বহুবচন 'আফাওয়ীক' বোঝাতে ইবন হাম্মাম সালূলীর একটি পঙক্তি আনেন: তারা আমাদের কাছে দুনিয়ার নিন্দা করে, অথচ নিজেরা বারবার, আফাওয়ীক, তার দুধ টেনে খায়, যতক্ষণ না তার ছোট্ট বাড়তি বাঁটটাও শুকিয়ে যায়। পঙক্তিটি শব্দের সাক্ষী হিসেবে আনা, এ আয়াতের ব্যাখ্যা হিসেবে নয়। তবু আয়াতের পাশে এটি বেশ মানায়। মানুষ দুনিয়া থেকে নেয় বিরতি দিয়ে দিয়ে, কিছু জমলেই আবার ফিরে আসে। সেই আওয়াজ এই বিরতিগুলোর ইতি টানবে। তার আগ পর্যন্ত প্রতিটি বিরতি এখনো হাতে: উপদেশ শোনার সময়, যা এখনো শোধরানো যায় তা শোধরানোর সময়, আল্লাহর দিকে ফিরে আসার সময়।"
+          }
+        ]
+      }
+    ]
+  },
   "38:18": {
     "sections": [
       {

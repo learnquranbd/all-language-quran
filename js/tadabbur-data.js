@@ -52469,6 +52469,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever you hold is Allah's gift first; give from it and hold it back as one who will be asked, since only one prophet was told he would not be.",
     "lessonBn": "আপনার হাতে যা আছে, তা সবার আগে আল্লাহর দান। তা থেকে দিন বা রেখে দিন এমনভাবে, যেন জিজ্ঞেস করা হবে। হিসাব থেকে ছাড়ের কথা বলা হয়েছিল কেবল একজন নবীকে।"
+  },
+  "38:15": {
+    "reflectionEn": "The verse comes straight after a roll of six peoples who denied their messengers and were taken, one after another. Then it turns to 'these', the people hearing it, and says they are waiting for one thing only: a single cry that has no fawaq. The word can mean the pause a she-camel is given between two milkings, the moment a sick man comes round, or a turning back. That cry allows none of them. Everything before it is still an interval, a space in which a person can hear the reminder and turn back to Allah. The verse does not tell me when the cry will come. It asks what I am doing with the interval I still have.",
+    "reflectionBn": "আয়াতটি আসে ছয়টি জাতির তালিকার ঠিক পরে। তারা রসূলদের অস্বীকার করেছিল, আর একে একে পাকড়াও হয়েছিল। তারপর আয়াত মুখ ফেরায় 'এদের' দিকে, যারা কথাটা শুনছে। বলে, তারা অপেক্ষা করছে শুধু একটি জিনিসের: একটিমাত্র বিকট আওয়াজ, যার কোনো ফাওয়াক নেই। শব্দটার অর্থ হতে পারে দুই দোহনের মাঝে উটনীকে দেওয়া বিরতি, অসুস্থ মানুষের জ্ঞান ফিরে পাওয়ার মুহূর্ত, কিংবা ফিরে আসা। সেই আওয়াজ এর কোনোটারই সুযোগ দেবে না। তার আগের সবটুকু সময় এখনো বিরতি। এই ফাঁকেই মানুষ উপদেশ শুনতে পারে, আল্লাহর দিকে ফিরতে পারে। আওয়াজটা কবে আসবে, আয়াত তা বলে না। সে শুধু জানতে চায়, হাতে যে বিরতিটুকু আছে, তা দিয়ে আমি কী করছি।",
+    "pointsEn": [
+      "If the one cry came today, what would I most wish I had already set right?",
+      "Which reminder have I been treating as something I can always come back to later?",
+      "When I read about peoples who were taken, do I hear it as history about others or as words addressed to me?",
+      "What is one turning back to Allah I could make inside this week's interval, before intervals run out?",
+      "Do I spend the pauses I am given gathering more of the world, or preparing for what has no pause?"
+    ],
+    "pointsBn": [
+      "সেই এক আওয়াজ যদি আজই আসে, কোন জিনিসটা আগেভাগে ঠিক করে না রাখার জন্য সবচেয়ে বেশি আফসোস হবে?",
+      "কোন উপদেশটাকে আমি এমনভাবে ফেলে রেখেছি, যেন পরে যখন খুশি তার কাছে ফেরা যাবে?",
+      "পাকড়াও হওয়া জাতিগুলোর কথা যখন পড়ি, তা কি অন্যদের ইতিহাস মনে হয়, নাকি মনে হয় কথাগুলো আমাকেই বলা?",
+      "বিরতির সময় ফুরিয়ে যাওয়ার আগে, এ সপ্তাহের ফাঁকটুকুতে আল্লাহর দিকে কোন একটা ফেরা আমি ফিরতে পারি?",
+      "যে বিরতিগুলো পাই, সেগুলো কি দুনিয়া আরও জমাতে খরচ করি, নাকি যার কোনো বিরতি নেই তার প্রস্তুতিতে?"
+    ],
+    "lessonEn": "Life now is the interval; the final cry will grant no pause and will not be turned back. Use the time you are given to hear the reminder and turn to Allah.",
+    "lessonBn": "এখনকার জীবনটাই বিরতি। শেষ আওয়াজ কোনো বিরতি দেবে না, তাকে ফেরানোও যাবে না। তাই হাতে পাওয়া সময়ে উপদেশ শুনুন আর আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 
