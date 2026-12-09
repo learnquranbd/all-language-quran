@@ -52869,6 +52869,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Settle your doubts about the truth while it is in front of you. Doubt nursed too long hardens into refusal, and on that Day nothing shields anyone from Allah.",
     "lessonBn": "সত্য যখন সামনে আছে, তখনই সন্দেহের মীমাংসা করে নিন। দীর্ঘদিন লালন করা সন্দেহ একসময় অস্বীকারে জমাট বাঁধে, আর সেদিন আল্লাহর হাত থেকে কেউ কাউকে আড়াল করতে পারবে না।"
+  },
+  "41:23": {
+    "reflectionEn": "The thought had seemed so small: He does not know much of what I do. Perhaps it was never even said aloud. Now it is named and handed back: that thought you held about your Lord is what brought you down, and today you stand among the losers. The words are spoken to the enemies of Allah at the edge of the Fire, and they license no verdict on anyone living. But they show that a thought about Allah never stays only a thought. It decides what the hands dare to do. So I ask what I really think of Him, not in my words but in my habits. And when I say I hope for His mercy, does that hope move me to act, or keep me still?",
+    "reflectionBn": "ধারণাটা ছোটই মনে হয়েছিল: আমি যা করি, তার অনেক কিছুই তিনি জানেন না। হয়তো কখনো মুখেও আনা হয়নি। এখন সেটারই নাম ধরে তা ফিরিয়ে দেওয়া হচ্ছে: রবের ব্যাপারে তোমাদের ওই ধারণাই তোমাদের ডুবিয়েছে, আর আজ তোমরা ক্ষতিগ্রস্তদের দলে। কথাগুলো বলা হচ্ছে জাহান্নামের কিনারায় দাঁড়ানো আল্লাহর দুশমনদের। জীবিত কারও ব্যাপারে রায় দেওয়ার কোনো অনুমতি এতে নেই। তবে আয়াতটি দেখিয়ে দেয়, আল্লাহ সম্পর্কে ধারণা কখনো শুধু ধারণা হয়ে বসে থাকে না। হাত কতটা সাহস করবে, তা ঠিক করে দেয় সে-ই। তাই নিজেকে জিজ্ঞেস করি, আমি আসলে তাঁকে কী মনে করি, মুখের কথায় নয়, রোজকার অভ্যাসে। আর যখন বলি তাঁর রহমতের আশা রাখি, সে আশা কি আমাকে আমলের দিকে এগিয়ে দেয়, নাকি বসিয়ে রাখে?",
+    "pointsEn": [
+      "If this week were the only evidence, what would it say I believe about Allah's knowledge of me?",
+      "Which of my private habits only makes sense on the assumption that no one is watching?",
+      "Is there a sin I keep returning to while telling myself that He is forgiving, without ever turning back from it?",
+      "When I think of meeting my Lord, does the thought move me to act, or only make me comfortable?",
+      "What good do I expect from Allah, and what am I doing today that shows I really expect it?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহটাই যদি একমাত্র সাক্ষী হয়, তবে আমার সম্পর্কে আল্লাহর জানা নিয়ে আমি কী বিশ্বাস করি বলে সে সাক্ষ্য দেবে?",
+      "আমার গোপন অভ্যাসগুলোর কোনটা কেবল তখনই অর্থবহ, যখন ধরে নিই কেউ দেখছে না?",
+      "এমন কোনো গুনাহ কি আছে, যেখানে আমি বারবার ফিরে যাই আর নিজেকে বলি তিনি তো ক্ষমাশীল, অথচ কখনো তওবা করে সরে আসি না?",
+      "রবের সঙ্গে সাক্ষাতের কথা ভাবলে সে ভাবনা কি আমাকে আমলে নামায়, নাকি শুধু নিশ্চিন্ত করে রাখে?",
+      "আল্লাহর কাছে আমি কোন কল্যাণ আশা করি, আর আজ এমন কী করছি যা দেখায় যে সত্যিই তা আশা করি?"
+    ],
+    "lessonEn": "What you truly think of Allah shows in how you live; a hope in His mercy that never turns into repentance and good deeds is a wish, not a good opinion of Him.",
+    "lessonBn": "আল্লাহ সম্পর্কে আপনার আসল ধারণা ধরা পড়ে আপনার জীবনযাপনে। তাঁর রহমতের যে আশা কখনো তওবা আর নেক আমলে রূপ নেয় না, তা নিছক কামনা, তাঁর প্রতি ভালো ধারণা নয়।"
   }
 };
 

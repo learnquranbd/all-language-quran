@@ -1323,6 +1323,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Thought Handed Back",
+          "bn": "ফিরিয়ে দেওয়া ধারণা"
+        },
+        "p": [
+          {
+            "en": "Wa dhalikum zannukumu-lladhi zanantum bi-rabbikum ardakum fa-asbahtum mina-l-khasirin: and that thought of yours, which you thought about your Lord, has ruined you, and you have become among the losers. It is nine words in Arabic, and they close a scene that began at 41:19, where the enemies of Allah are driven to the Fire and their hearing, eyes and skins testify against them. The verse before ended on a thought: you assumed that Allah does not know much of what you do. This verse names that thought once more and says what it did.",
+            "bn": "ওয়া যালিকুম যান্নুকুমুল্লাযী যানানতুম বিরাব্বিকুম আরদাকুম ফাআসবাহতুম মিনাল খাসিরীন: তোমাদের রব সম্পর্কে তোমরা যে ধারণা পোষণ করতে, তোমাদের সেই ধারণাই তোমাদের ধ্বংস করেছে, ফলে তোমরা ক্ষতিগ্রস্তদের দলে শামিল হয়ে গেছ। আরবিতে মাত্র নয়টি শব্দ। এগুলো দিয়ে শেষ হচ্ছে সেই দৃশ্য, যার শুরু ৪১:১৯ আয়াতে। সেখানে আল্লাহর দুশমনদের জাহান্নামের দিকে হাঁকিয়ে নেওয়া হয়, আর তাদের কান, চোখ ও চামড়া তাদের বিরুদ্ধে সাক্ষ্য দেয়। আগের আয়াত থেমেছিল এক ধারণায়: তোমরা ভাবতে, তোমরা যা কর তার অনেক কিছুই আল্লাহ জানেন না। এ আয়াত সেই ধারণার নাম আবার মুখে আনে, আর জানিয়ে দেয় তা কী করেছে।"
+          },
+          {
+            "en": "The people addressed are those whom 41:19 names, a'da' Allah, the enemies of Allah, in a scene on the Day of Judgement. The verse describes what it describes and licenses nothing against any living person or community; no one may take its words and aim them at a neighbour, a rival or any group. What it gives a reader is a question about himself, since everyone holds some thought of his Lord. The commentators below spend most of their effort on what makes such a thought save or ruin.",
+            "bn": "যাদের সম্বোধন করা হচ্ছে, ৪১:১৯ আয়াত তাদের নাম দিয়েছে আ'দাউল্লাহ, আল্লাহর দুশমন। দৃশ্যটি কিয়ামতের দিনের। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর কথাগুলো তুলে নিয়ে কোনো প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো দলের দিকে তাক করার অধিকারও কারও নেই। পাঠকের হাতে আয়াতটি তুলে দেয় নিজের সম্পর্কে একটি প্রশ্ন, কারণ রব সম্পর্কে কোনো না কোনো ধারণা সবার মনেই থাকে। নিচের তাফসীরকারেরা বেশির ভাগ মনোযোগ দিয়েছেন এই প্রশ্নে: কোন ধারণা মানুষকে বাঁচায়, আর কোনটি ডোবায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Thought Under Charge",
+          "bn": "যে ধারণার বিচার হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators fetched here read dhalikum, that, as pointing straight back to 41:22. At-Tabari paraphrases: this that came from you in the world, your thinking that Allah does not know much of what you do of your foul and evil deeds, is the thought you thought about your Lord, and it ruined you. Al-Baghawi says it in fewer words: your thinking that Allah does not know much of what you do, that ruined you. Ibn Kathir, in the English abridgement, calls it this evil thought: your belief that Allah did not know much of what you were doing.",
+            "bn": "এখানে সংগৃহীত তাফসীরকারদের বেশির ভাগের মতে যালিকুম, অর্থাৎ 'ওই', সোজা ইঙ্গিত করছে ৪১:২২ আয়াতের দিকে। তাবারী ব্যাখ্যা করেন এভাবে: দুনিয়ায় তোমাদের পক্ষ থেকে যা ছিল, মানে তোমাদের কুৎসিত ও মন্দ কাজের অনেকটাই আল্লাহ জানেন না বলে যে ধারণা, সেটাই রব সম্পর্কে তোমাদের সেই ধারণা, আর তা-ই তোমাদের ধ্বংস করেছে। বাগাভী বলেন আরও সংক্ষেপে: তোমরা যা কর তার অনেক কিছুই আল্লাহ জানেন না, তোমাদের এই ধারণাই তোমাদের ধ্বংস করেছে। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ একে বলে মন্দ ধারণা: তোমরা যা করতে তার অনেক কিছুই আল্লাহ জানতেন না, তোমাদের এই বিশ্বাস।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, reading 41:22 to 41:25 together, says that this false assumption encouraged them to commit shirk and kufr, and that this is the meaning of verse 23. The Muyassar calls it simply your evil thought. As-Sa'di draws the circle wider. For him it is the bad thought, in that you thought of Him what does not befit His majesty. That takes in the assumption of 41:22 without stopping there: on his wording, the charge covers any thought of Allah that is unworthy of Him.",
+            "bn": "মাআরিফুল কুরআন ৪১:২২ থেকে ৪১:২৫ পর্যন্ত আয়াত একসঙ্গে পড়ে বলে, এই ভুল ধারণাই তাদের শিরক ও কুফরে সাহস জুগিয়েছিল, আর ২৩ নম্বর আয়াতের অর্থ এটাই। মুয়াসসার একে শুধু বলে তোমাদের মন্দ ধারণা। সা'দী বৃত্তটা আরও বড় করে আঁকেন। তাঁর মতে এ হলো মন্দ ধারণা, কারণ তোমরা তাঁর সম্পর্কে এমন কিছু ভেবেছ যা তাঁর মহিমার উপযুক্ত নয়। ৪১:২২ আয়াতের ধারণাটি এর ভেতরে পড়ে, তবে কথা সেখানেই শেষ নয়। তাঁর ভাষা অনুযায়ী অভিযোগটি আল্লাহ সম্পর্কে এমন যেকোনো ধারণার বেলায় খাটে, যা তাঁর শান অনুযায়ী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb of Perishing",
+          "bn": "বিনাশের ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Ardakum is the verb on which the verse turns. At-Tabari glosses it as ahlakakum, it destroyed you, and sets out the usage: arda fulanan, he brought so-and-so down, when he destroyed him; radiya, he perished, and from it rada, perishing. He cites a line of al-A'sha in which rada has that sense and explains its second half: how many a man has perished whose family never stirred from home. Then he gives as-Suddi's gloss, ahlakakum, and says the people of interpretation said the same.",
+            "bn": "আরদাকুম, এ আয়াতের কেন্দ্রের ক্রিয়া। তাবারী এর অর্থ করেন আহলাকাকুম, তোমাদের ধ্বংস করেছে। ব্যবহারটাও তিনি দেখান: আরদা ফুলানান, অমুককে ধ্বংস করল। আর রাদিয়া মানে সে ধ্বংস হলো, এ থেকেই রাদা, বিনাশ। এরপর তিনি কবি আ'শার একটি চরণ আনেন, যেখানে রাদা এই অর্থেই এসেছে। চরণের দ্বিতীয় অংশের ব্যাখ্যা তিনি দেন এভাবে: কত মানুষ ধ্বংস হয়ে গেছে, অথচ তার পরিবার ঘর ছেড়ে কোথাও যায়নি। তারপর তিনি সুদ্দীর ব্যাখ্যা আনেন, আহলাকাকুম, আর বলেন তাফসীরের আলেমরাও এমনই বলেছেন।"
+          },
+          {
+            "en": "Some add where the ruin led. Al-Qurtubi reads ardakum as: it destroyed you and brought you into the Fire. The Muyassar has the same pair: your evil thought destroyed you and brought you into the Fire. Al-Baghawi gives ahlakakum and then records from Ibn 'Abbas: it cast you into the Fire. As-Sa'di keeps to the bare gloss, ahlakakum. So the verb is read either as ruin itself or as ruin together with its destination, and none of them sets the two readings against each other.",
+            "bn": "কেউ কেউ যোগ করেন, এই ধ্বংস তাদের কোথায় নিয়ে গেল। কুরতুবী আরদাকুম পড়েন এভাবে: তোমাদের ধ্বংস করেছে, আর জাহান্নামে পৌঁছে দিয়েছে। মুয়াসসারেও একই জোড়া: তোমাদের মন্দ ধারণা তোমাদের ধ্বংস করেছে, তোমাদের জাহান্নামে নিয়ে গেছে। বাগাভী আহলাকাকুম বলার পর ইবন আব্বাস (রাঃ) থেকে উল্লেখ করেন: তোমাদের জাহান্নামে ছুঁড়ে ফেলেছে। সা'দী থাকেন শুধু আহলাকাকুম অর্থে। তাহলে ক্রিয়াটির পাঠ দুই রকম: কেবল ধ্বংস, অথবা ধ্বংস আর তার গন্তব্য একসঙ্গে। তাঁদের কেউ এ দুটিকে পরস্পরের বিপক্ষে দাঁড় করাননি।"
+          },
+          {
+            "en": "At-Tabari also parses the sentence. Dhalikum is the subject and zannukum its predicate: that is your thought. Ardakum can then stand in the place of an accusative, meaning ruining you; or it can open a fresh clause in the nominative, meaning: it is what ruins you. For the second he compares tilka ayatu-l-kitabi-l-hakim, hudan wa rahmatun (31:2 and 31:3), in the reading of those who put those words in the nominative. Then he gives the sense of the whole: this thought you held of your Lord, that He does not know much of what you do, is what destroyed you.",
+            "bn": "তাবারী বাক্যটির গঠনও খুলে দেখান। যালিকুম উদ্দেশ্য, যান্নুকুম বিধেয়: ওই হলো তোমাদের ধারণা। এরপর আরদাকুম নসবের জায়গায় বসতে পারে, তখন অর্থ 'তোমাদের ধ্বংস করে'। আবার রফা নিয়ে নতুন বাক্যও শুরু করতে পারে, তখন অর্থ 'যা তোমাদের ধ্বংসকারী'। দ্বিতীয়টির নজির হিসেবে তিনি আনেন তিলকা আয়াতুল কিতাবিল হাকীম, হুদান ওয়া রাহমাতুন (৩১:২ ও ৩১:৩), যাঁরা শেষ শব্দগুলো রফা দিয়ে পড়েন তাঁদের পাঠে। শেষে তিনি পুরো কথার অর্থ বলেন: রব সম্পর্কে তোমাদের এই ধারণা, যে তোমরা যা কর তার অনেক কিছু তিনি জানেন না, এটাই তোমাদের ধ্বংস করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Losers Gave Up",
+          "bn": "ক্ষতিগ্রস্তরা কী হারাল"
+        },
+        "p": [
+          {
+            "en": "Fa-asbahtum mina-l-khasirin: and you have become among the losers. At-Tabari reads it as: so today you have become among those who perished. Then he names the loss as an exchange gone wrong. You were cheated, he says, by selling your places in Paradise for the places in the Fire that belonged to the people of Paradise. On his reading a dwelling in the Garden was there for them, and they gave it away for one in the Fire. The loss is not only what they now suffer, but what they had and traded.",
+            "bn": "ফাআসবাহতুম মিনাল খাসিরীন: ফলে তোমরা ক্ষতিগ্রস্তদের দলে শামিল হয়ে গেছ। তাবারী এর অর্থ করেন: আজ তোমরা ধ্বংসপ্রাপ্তদের অন্তর্ভুক্ত। তারপর তিনি ক্ষতিটাকে বলেন এক ঠকে যাওয়া লেনদেন। তাঁর কথায়, তোমরা ঠকেছ, কারণ জান্নাতে তোমাদের যে ঠিকানা ছিল, তা তোমরা বেচে দিয়েছ জাহান্নামে জান্নাতবাসীদের জন্য রাখা ঠিকানার বদলে। তাঁর পাঠে জান্নাতে তাদের জন্য একটি বাসস্থান তৈরি ছিল, আর তারা তা দিয়ে দিল জাহান্নামের একটি জায়গার বিনিময়ে। তাই ক্ষতি শুধু এখনকার কষ্ট নয়, বরং যা তাদের হাতে ছিল আর যা তারা হাতছাড়া করেছে।"
+          },
+          {
+            "en": "Others say what was lost lay nearer home. The Muyassar: you have become today among the losers, who lost themselves and their families. Ibn Kathir, in the English abridgement, places it at the scene of Resurrection: you have lost your own selves and your families. As-Sa'di adds a third thing, their religion: losers of themselves, their families and their religions, because of the deeds that their ugly thought of their Lord made binding on them. Then, he says, the word of punishment and misery became due, with lasting abode in a punishment that does not ease for a single hour.",
+            "bn": "অন্যরা বলেন, হারানো জিনিসটা আরও কাছের। মুয়াসসার: আজ তোমরা সেই ক্ষতিগ্রস্তদের দলে, যারা নিজেদের ও নিজেদের পরিবারকে হারিয়েছে। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ কথাটা রাখে পুনরুত্থানের ময়দানে: তোমরা নিজেদের হারিয়েছ, হারিয়েছ নিজেদের পরিবার। সা'দী যোগ করেন তৃতীয় একটি জিনিস, দ্বীন। তাঁর মতে তারা নিজেদের, পরিবারের আর দ্বীনের দিক থেকে ক্ষতিগ্রস্ত। কারণ সেইসব আমল, যা রব সম্পর্কে তাদের কুৎসিত ধারণা তাদের ওপর অবধারিত করে দিয়েছিল। তারপর, তিনি বলেন, শাস্তি ও দুর্ভাগ্যের ফয়সালা তাদের ওপর সাব্যস্ত হলো, আর অবধারিত হলো এমন আযাবে চিরকাল থাকা, যা এক ঘণ্টার জন্যও হালকা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Two Thoughts",
+          "bn": "এক শব্দ, দুই ধারণা"
+        },
+        "p": [
+          {
+            "en": "Qatada is reported on the word zann twice, and the two reports point different ways. In at-Tabari he says: thought is of two kinds, a thought that saves and a thought that ruins. The saving kind he finds in alladhina yazunnuna annahum mulaqu rabbihim, those who are certain they will meet their Lord (2:46), and in inni zanantu anni mulaqin hisabiyah, I was certain I would meet my account (69:20). That, he says, is the saving thought, a thought of certainty; here, in this verse, is the ruining one. The report then sets beside it the deniers' words in 45:32: we only assume, and we are not convinced.",
+            "bn": "যান্ন শব্দটি নিয়ে কাতাদা থেকে দুটি বর্ণনা আছে, আর দুটির দিক আলাদা। তাবারীর বর্ণনায় তিনি বলেন: ধারণা দুই রকম, একটি বাঁচায়, আরেকটি ধ্বংস করে। বাঁচানোর ধারণা তিনি খুঁজে পান আল্লাযীনা ইয়াযুন্নূনা আন্নাহুম মুলাকূ রাব্বিহিম আয়াতে: যারা নিশ্চিত জানে, তারা তাদের রবের সঙ্গে সাক্ষাৎ করবে (২:৪৬)। আর ইন্নী যানানতু আন্নী মুলাকিন হিসাবিয়াহ আয়াতে: আমি নিশ্চিত জানতাম, আমার হিসাবের মুখোমুখি হব (৬৯:২০)। তাঁর মতে এটাই বাঁচানোর ধারণা, নিশ্চিত বিশ্বাসের ধারণা। আর এখানে, এ আয়াতে, আছে ধ্বংসের ধারণা। বর্ণনাটি এর পাশে রাখে ৪৫:৩২ আয়াতে অস্বীকারকারীদের কথা: আমরা কেবল অনুমান করি, আমরা নিশ্চিত নই।"
+          },
+          {
+            "en": "Al-Qurtubi gives Qatada in another form. Early in his comment: az-zann here means knowledge, 'ilm. Later he gives the two kinds again, a thought that saves and one that ruins, together with Qatada's urging to die thinking well of Allah, which the page on 41:22 has already given. How 'knowledge' fits a thought that ruined is not explained in what was fetched. Both lines are kept here as al-Qurtubi and at-Tabari give them, with no ruling between them. What they share is that zann in the Qur'an is not always a guess.",
+            "bn": "কুরতুবী কাতাদার কথা আনেন অন্যভাবে। তাঁর আলোচনার শুরুতে আছে: এখানে যান্ন মানে ইলম, জানা। পরে তিনি আবার দুই রকম ধারণার কথা আনেন, একটি বাঁচায়, একটি ধ্বংস করে। সঙ্গে আনেন আল্লাহর প্রতি ভালো ধারণা নিয়ে মৃত্যুবরণের ব্যাপারে কাতাদার উৎসাহ, যা ৪১:২২ আয়াতের পাতায় আগেই এসেছে। যে ধারণা ধ্বংস ডেকে আনল, তার সঙ্গে 'জানা' অর্থটি কীভাবে মেলে, সংগৃহীত লেখায় তার ব্যাখ্যা নেই। কুরতুবী আর তাবারী যেভাবে দিয়েছেন, দুটি কথাই এখানে সেভাবে রাখা হলো, কোনোটির পক্ষে রায় না দিয়ে। দুটির মধ্যে মিল এটুকু: কুরআনে যান্ন সব সময় আন্দাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Belief to Daring",
+          "bn": "ধারণা থেকে দুঃসাহস"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's paraphrase also shows how a thought ruins. This thought, he says, destroyed you because for its sake you grew bold against what Allah had made sacred, went ahead into it, and committed what He had forbidden you. The thought did not ruin them on its own. It took away the restraint, and the deeds came after. That is the link between the private assumption of 41:22 and the ruin announced here.",
+            "bn": "তাবারীর ব্যাখ্যা এটাও দেখায়, একটি ধারণা কীভাবে ধ্বংস ডেকে আনে। তাঁর কথায়, এই ধারণা তোমাদের ধ্বংস করেছে, কারণ এরই ভরসায় তোমরা আল্লাহর ঘোষিত হারামের ব্যাপারে দুঃসাহসী হয়েছিলে, সেদিকে এগিয়ে গিয়েছিলে, আর তিনি যা নিষেধ করেছিলেন তাতে লিপ্ত হয়েছিলে। ধারণা একা তাদের ডোবায়নি। ধারণাটা লাগাম খুলে দিয়েছিল, আমল এসেছে তার পরে। ৪১:২২ আয়াতের গোপন অনুমান আর এ আয়াতে ঘোষিত ধ্বংসের মাঝে যোগসূত্র এটাই।"
+          },
+          {
+            "en": "Al-Hasan al-Basri drew the general rule. Ma'mar reports, in at-Tabari and in Ibn Kathir, that al-Hasan recited this verse and said: people act only in proportion to their thoughts of their Lord. The believer thought well of Allah and so acted well; the disbeliever and the hypocrite thought ill and so acted ill. Then he recited 41:22 and this verse. In Ibn Kathir's telling, he had first cited from the Prophet ﷺ a saying of Allah about being with His servant at his thought of Him.",
+            "bn": "হাসান বসরী এ থেকে একটি সাধারণ নিয়ম টানেন। তাবারী ও ইবন কাসীরে মা'মারের বর্ণনা: হাসান এ আয়াত তিলাওয়াত করে বললেন, মানুষ তার রব সম্পর্কে যেমন ধারণা রাখে, ঠিক সেই মাপেই আমল করে। মুমিন আল্লাহর প্রতি ভালো ধারণা রেখেছে, তাই ভালো আমল করেছে। কাফির আর মুনাফিক মন্দ ধারণা রেখেছে, তাই মন্দ আমল করেছে। তারপর তিনি ৪১:২২ আর এ আয়াত তিলাওয়াত করলেন। ইবন কাসীরের বর্ণনায়, এর আগে তিনি নবী ﷺ থেকে আল্লাহর একটি বাণী উল্লেখ করেছিলেন, যার বিষয়: বান্দা তাঁর সম্পর্কে যেমন ধারণা রাখে, তিনি সেখানেই তার সঙ্গে আছেন।"
+          },
+          {
+            "en": "In at-Tabari, Qatada gives the saying with only 'it was mentioned to us'; neither tafsir grades either form. Sahih Muslim (2675d) has it from Abu Huraira, that Allah's Messenger ﷺ said Allah stated: \"I live in the thought of My servant as he thinks of Me and with him as he calls Me.\" That is the whole narration in this chain; Muslim gives no grading beyond placing it in his Sahih, and does not attach it to this verse. Ma'mar also passes on, from an unnamed man, a report of someone led to the Fire who appeals to his thought of his Lord; it is ungraded and only noted.",
+            "bn": "তাবারীতে কাতাদাও বাণীটি আনেন, শুধু 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে। কোনো তাফসীরই কোনো রূপের মান উল্লেখ করেনি। সহীহ মুসলিমে (২৬৭৫d) বাণীটি আছে আবু হুরায়রা (রাঃ) থেকে: রাসূলুল্লাহ ﷺ বলেছেন, আল্লাহ বলেন, \"আমার বান্দা আমার সম্পর্কে যেমন ধারণা করে, আমি তার সেই ধারণার কাছেই থাকি; আর সে যখন আমাকে ডাকে, আমি তার সঙ্গে থাকি।\" এই সনদে বর্ণনাটি এতটুকুই। সহীহ গ্রন্থে রাখার বাইরে মুসলিম আলাদা কোনো মান বলেননি, আর এ আয়াতের সঙ্গেও একে জুড়ে দেননি। মা'মার এক অনামা ব্যক্তির কাছ থেকে আরেকটি বর্ণনাও দেন: জাহান্নামের দিকে নিয়ে যাওয়া এক ব্যক্তি রব সম্পর্কে নিজের ধারণার দোহাই দেয়। এর কোনো মান উল্লেখ নেই, তাই এখানে কেবল নামটুকু নেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope With Empty Hands",
+          "bn": "খালি হাতে আশা"
+        },
+        "p": [
+          {
+            "en": "If thinking ill of Allah ruins, is any good thought enough? Al-Qurtubi gives al-Hasan's answer. A people, al-Hasan said, were kept busy by wishful hopes until they left the world with no good deed to their name, and one of them says: I think well of my Lord. He lied; had he thought well of Him, he would have acted well. Then he recited this verse. On this account, a good opinion that leaves no trace in conduct has only borrowed the name.",
+            "bn": "আল্লাহ সম্পর্কে মন্দ ধারণা যদি ধ্বংস ডেকে আনে, তবে যেকোনো ভালো ধারণাই কি যথেষ্ট? কুরতুবী হাসান বসরীর জবাব আনেন। হাসান বলেন, একদল মানুষকে মিছে আশা এমনভাবে ভুলিয়ে রাখল যে তারা দুনিয়া ছেড়ে গেল একটি নেক আমলও সঙ্গে না নিয়ে। আর তাদের কেউ বলে, আমি আমার রবের প্রতি ভালো ধারণা রাখি। সে মিথ্যা বলেছে। সত্যিই ভালো ধারণা রাখলে সে ভালো আমলও করত। তারপর তিনি এ আয়াত তিলাওয়াত করেন। এ হিসাবে, যে ভালো ধারণার কোনো ছাপ আমলে পড়ে না, সে কেবল নামটা ধার করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi also records, without a chain, words of 'Umar ibn al-Khattab on this verse: these were people who kept up their sins, did not repent of them and leaned on forgiveness, until they left the world bankrupt. Then he recited the verse. 'Umar does not describe them as doubting Allah's knowledge, as in 41:22; they counted on His forgiveness, yet he reads the same words over them. Beside al-Hasan, the verse warns against two thoughts that look like opposites: that Allah will not see, and that He will pass over sins never repented of.",
+            "bn": "কুরতুবী এ আয়াত প্রসঙ্গে উমর ইবনুল খাত্তাব (রাঃ)-এর একটি কথাও আনেন, কোনো সনদ ছাড়া: এরা এমন লোক, যারা গুনাহে লেগে থাকত, তা থেকে তওবা করত না, আর মাগফিরাতের ভরসায় বসে থাকত। শেষে দুনিয়া থেকে বিদায় নিল দেউলিয়া হয়ে। তারপর তিনি আয়াতটি পড়েন। ৪১:২২ আয়াতের মতো আল্লাহর জানায় সন্দেহের কথা উমর (রাঃ) তাদের ব্যাপারে বলেননি। তারা ভরসা করেছিল তাঁর ক্ষমার ওপর, তবু তিনি তাদের ওপর একই কথা পড়েন। হাসানের কথার পাশে রাখলে আয়াতটি এমন দুটি ধারণা থেকে সাবধান করে, যা বাইরে থেকে উল্টো মনে হয়: আল্লাহ দেখবেন না, আর তওবা ছাড়া গুনাহও তিনি এমনিই ছেড়ে দেবেন।"
+          },
+          {
+            "en": "The command to think well of Allah stands in Sahih Muslim (2877c): \"Jabir b. 'Abdullah al-Ansari reported: I heard Allah's Messenger (ﷺ) say three days before his death: None of you should die but hoping only good from Allah, the Exalted and Glorious.\" That is the whole narration in this chain, and Muslim gives it with no mention of this verse. Ibn Kathir relays from Ahmad a longer form, through Abu z-Zubayr from Jabir, that joins it to this verse; al-Qurtubi has a similar form without a chain. Neither grades it, so nothing here rests on the addition.",
+            "bn": "আল্লাহর প্রতি ভালো ধারণা রাখার নির্দেশ সহীহ মুসলিমে আছে (২৮৭৭c): \"জাবির ইবন আবদুল্লাহ আল-আনসারী (রাঃ) বলেন, আমি রাসূলুল্লাহ ﷺ-কে তাঁর ইন্তেকালের ৩ দিন আগে বলতে শুনেছি: তোমাদের কেউ যেন মৃত্যুবরণ না করে, যদি না সে মহান ও মহিমান্বিত আল্লাহর কাছে কেবল কল্যাণেরই আশা রাখে।\" এই সনদে বর্ণনাটি এতটুকুই, আর মুসলিম এতে এ আয়াতের কোনো উল্লেখ আনেননি। ইবন কাসীর আহমাদ থেকে একটি দীর্ঘতর রূপ আনেন, আবুয যুবাইর হয়ে জাবির (রাঃ) থেকে, যা নির্দেশটিকে এ আয়াতের সঙ্গে জুড়ে দেয়। কুরতুবীতেও কাছাকাছি একটি রূপ আছে, সনদ ছাড়া। কেউই এর মান উল্লেখ করেননি, তাই এখানে কোনো কথা সেই বাড়তি অংশের ওপর দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thinking Well, Acting Well",
+          "bn": "ভালো ধারণা, ভালো আমল"
+        },
+        "p": [
+          {
+            "en": "The verse is spoken to others, at the edge of the Fire, and settles nothing about anyone a reader knows. Nor is it a tool for sorting the people around me into those who think well of Allah and those who think ill. Turned inward, it asks a plain question: what do I actually think of my Lord, and where does it show? Al-Hasan's rule says it shows in conduct. If my private habits only make sense on the assumption that He does not see much, then 41:22 names a thought I hold, whatever I say aloud.",
+            "bn": "আয়াতের কথা অন্যদের উদ্দেশে, জাহান্নামের কিনারায়। পাঠক যাদের চেনেন, তাদের কারও ব্যাপারে এটি কিছুই মীমাংসা করে না। আশপাশের মানুষকে আল্লাহর প্রতি ভালো ধারণাওয়ালা আর মন্দ ধারণাওয়ালা, এই দুই দলে ভাগ করার হাতিয়ারও এটি নয়। তবে নিজের দিকে ফেরালে আয়াতটি একটি সোজা প্রশ্ন রাখে: আমার রব সম্পর্কে আমি আসলে কী ভাবি, আর তা কোথায় দেখা যায়? হাসানের নিয়ম বলে, দেখা যায় আমলে। আমার গোপন অভ্যাসগুলো যদি কেবল এই ধরে নিলেই অর্থবহ হয় যে তিনি অনেক কিছু দেখেন না, তবে মুখে যা-ই বলি, ৪১:২২ আয়াত আমার মনের একটি ধারণারই নাম নিচ্ছে।"
+          },
+          {
+            "en": "If my sins sit unrepented because He is forgiving, 'Umar's words name that thought. Neither warning makes the good thought suspect. The Prophet ﷺ said that none should die except hoping only good from Allah, and the saying al-Hasan recited ties Allah's being with His servant to how he thinks of Him and calls on Him. The thought that saves, in Qatada's terms, carries certainty: the servant expects to meet his Lord and his account. Such a thought does not sit still; it repents and calls on Him. The thought that ruins leaves the hands free.",
+            "bn": "আর তিনি ক্ষমাশীল বলে যদি আমার গুনাহগুলো তওবা ছাড়াই পড়ে থাকে, তবে উমর (রাঃ)-এর কথা সেটারই নাম নেয়। এই দুই সতর্কবাণীর কোনোটিই ভালো ধারণাকে সন্দেহের পাত্র বানায় না। নবী ﷺ বলেছেন, কেউ যেন আল্লাহর কাছে কেবল কল্যাণের আশা রেখেই মারা যায়। আর হাসান যে বাণী পড়েছিলেন, তাতে বান্দার সঙ্গে আল্লাহর থাকাকে জুড়ে দেওয়া হয়েছে তাঁর প্রতি বান্দার ধারণা আর তাঁকে ডাকার সঙ্গে। কাতাদার ভাষায় বাঁচানোর ধারণায় থাকে নিশ্চয়তা: বান্দা জানে, সে তার রবের আর নিজের হিসাবের মুখোমুখি হবে। এমন ধারণা বসে থাকে না, তওবা করে, তাঁকে ডাকে। ধ্বংসের ধারণা হাত দুটোকে লাগামহীন ছেড়ে দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "41:25": {
     "sections": [
       {
