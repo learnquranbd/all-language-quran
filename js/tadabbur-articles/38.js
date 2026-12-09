@@ -1515,6 +1515,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thirteen Words, Two Questions",
+          "bn": "তেরো শব্দে দুটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Am naj'alu alladhina amanu wa 'amilu s-salihati ka-l-mufsidina fi l-ard, am naj'alu l-muttaqina ka-l-fujjar: or should We treat those who believe and do righteous deeds like the corrupters in the land? Or should We treat the God-fearing like the wicked? Thirteen Arabic words hold two questions, and both open with the same two words, am naj'alu, or shall We make. The speaker is Allah and the verb is His. What is asked about is not how people rank each other but how He will deal with them.",
+            "bn": "আম নাজআলুল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি কাল মুফসিদীনা ফিল আরদি, আম নাজআলুল মুত্তাকীনা কাল ফুজ্জার: যারা ঈমান এনেছে ও সৎকাজ করেছে, তাদের কি আমি দুনিয়ায় বিপর্যয় সৃষ্টিকারীদের মতো করে দেব? নাকি মুত্তাকীদের করে দেব পাপাচারীদের মতো? আরবিতে মাত্র ১৩টি শব্দ, তার ভেতরে দুটি প্রশ্ন। দুটোই শুরু হয়েছে একই দুটি শব্দে: আম নাজআলু, নাকি আমি করে দেব। কথা বলছেন আল্লাহ, ক্রিয়াটিও তাঁর। মানুষ একে অপরকে কোন আসনে বসায়, প্রশ্ন তা নিয়ে নয়। প্রশ্ন হলো, তিনি নিজে তাদের সঙ্গে কেমন আচরণ করবেন।"
+          },
+          {
+            "en": "Al-Qurtubi introduces the verse with thumma wabbakhahum, then He rebuked them, so for him the questions are reproach, not enquiry. He also explains the particle. The mim of am, he says, is sila, a connective, and the sense is a-naj'alu, shall We make, with the plain interrogative. At-Tabari's paraphrase begins with that same a-naj'alu, and so does the Muyassar's. In all three commentators the verse is a question; al-Qurtubi alone names its tone, and the tone he names is rebuke.",
+            "bn": "কুরতুবী আয়াতটির সূচনা করেন এই কথায়: সুম্মা ওয়াব্বাখাহুম, তারপর তিনি তাদের ভর্ৎসনা করলেন। তাঁর কাছে তাই প্রশ্ন দুটি কিছু জানতে চাওয়ার জন্য নয়, তিরস্কারের জন্য। 'আম' শব্দটির ব্যাখ্যাও তিনি দেন। তাঁর মতে এর মীম অক্ষরটি সিলা, অর্থাৎ বাড়তি সংযোজক। আসল অর্থ দাঁড়ায় আ-নাজআলু, আমি কি করে দেব, সাধারণ প্রশ্নের রূপে। তাবারীর ব্যাখ্যাও শুরু হয় ঠিক এই আ-নাজআলু দিয়ে, মুয়াসসারেরটাও। তিনজনের কাছেই আয়াতটি প্রশ্ন। তবে এর সুর কী, তা আলাদা করে বলেছেন কেবল কুরতুবী, আর সেই সুর ভর্ৎসনার।"
+          },
+          {
+            "en": "The two questions are built alike, but they are not one question said twice. In the first pair each side is known by what it does: believing and doing righteous deeds, against spreading corruption in the land. The second pair is given single names, al-muttaqin and al-fujjar, the God-fearing and the wicked. None of the commentaries fetched for this verse remarks on the arrangement, so it is noted here simply as the wording. How the commentators define each of the four names is set out in the sections below.",
+            "bn": "দুটি প্রশ্নের গড়ন এক রকম, তবু একই প্রশ্ন দুবার বলা হয়নি। প্রথম জোড়ায় দুই পক্ষকে চেনা যায় তাদের কাজে: একদিকে ঈমান আনা আর সৎকাজ করা, অন্যদিকে দুনিয়ায় বিপর্যয় ছড়ানো। দ্বিতীয় জোড়া এসেছে এক শব্দের নামে: আল-মুত্তাকীন আর আল-ফুজ্জার, আল্লাহভীরু আর পাপাচারী। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এই বিন্যাস নিয়ে কিছু বলেনি, তাই এখানে শব্দগুলো শুধু যেমন আছে তেমন দেখানো হলো। চারটি নামের প্রত্যেকটি তাফসীরকারেরা কীভাবে ব্যাখ্যা করেছেন, তা আসছে পরের অংশগুলোতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between the Judge and the Book",
+          "bn": "বিচারক আর কিতাবের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "The verse stands inside the story of Dawud (AS). The phrase those who believe and do righteous deeds has already been heard in 38:24, in the scene of the two disputants: many partners wrong each other, except those who believe and do righteous deeds, and how few they are. In 38:26 Dawud is told to judge between people with truth and not to follow desire, and that verse closes on those who stray from Allah's way for having forgotten the Day of Account. Then 38:27 says the heaven, the earth and what lies between them were not created aimlessly.",
+            "bn": "আয়াতটি দাঊদ (আঃ)-এর কাহিনির ভেতরে। 'যারা ঈমান এনেছে ও সৎকাজ করেছে' কথাটা পাঠক আগেই শুনেছেন ৩৮:২৪ আয়াতে, দুই বিবাদীর ঘটনায়: শরীকদের অনেকেই একে অপরের উপর যুলম করে, তবে যারা ঈমান এনেছে ও সৎকাজ করেছে তারা ছাড়া, আর তারা কতই না কম। ৩৮:২৬ আয়াতে দাঊদ (আঃ)-কে বলা হয় মানুষের মাঝে সত্য দিয়ে বিচার করতে, প্রবৃত্তির পেছনে না চলতে। সে আয়াত শেষ হয় তাদের কথায়, যারা হিসাবের দিনকে ভুলে গিয়ে আল্লাহর পথ থেকে সরে যায়। এরপর ৩৮:২৭ বলে, আকাশ, পৃথিবী আর এ দুয়ের মাঝে যা আছে, কিছুই অনর্থক সৃষ্টি হয়নি।"
+          },
+          {
+            "en": "In that order the passage moves from a human ruler charged to judge with truth, to the purpose of creation, to this verse, which asks how Allah Himself will deal with two kinds of people. 38:29 follows with the blessed Book sent down to be pondered, and 38:30 returns to the story with Sulayman (AS). The article on 38:29 has already traced Ibn Kathir's argument from these verses to a coming realm of recompense, and it is not repeated here. This article stays with the wording of 38:28.",
+            "bn": "এই ক্রমে পড়লে অংশটি এগোয় এভাবে: প্রথমে একজন মানুষ-শাসক, যাঁকে সত্য দিয়ে বিচারের দায়িত্ব দেওয়া হয়েছে; তারপর সৃষ্টির উদ্দেশ্য; তারপর এই আয়াত, যা জানতে চায় আল্লাহ নিজে দুই ধরনের মানুষের সঙ্গে কেমন আচরণ করবেন। এরপর ৩৮:২৯ আয়াতে আসে সেই বরকতময় কিতাবের কথা, যা নাযিল হয়েছে গভীরভাবে ভাবার জন্য। ৩৮:৩০ আয়াতে কাহিনি আবার ফেরে সুলাইমান (আঃ)-কে নিয়ে। এসব আয়াত থেকে ইবন কাসীর যে যুক্তি টেনে প্রতিদানের আরেক জগতের কথা বলেন, ৩৮:২৯-এর প্রবন্ধে তা আগেই এসেছে, এখানে আর ফেরানো হলো না। এ প্রবন্ধ থাকবে ৩৮:২৮-এর শব্দগুলোর সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Written Out",
+          "bn": "যে উত্তর লিখে দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "A question like this carries its answer, and the commentators write it out. Ibn Kathir: la naf'alu dhalika, We do not do that, and they are not equal before Allah. Al-Baghawi ends his note with nearly the same words: la naj'alu dhalika, We do not make it so. The Muyassar: fa-la yastawuna 'inda Allah, they are not equal before Allah; rather Allah rewards the believers who fear Him and punishes the corrupters, whom it calls al-ashqiya', the wretched. Ma'arif al-Qur'an puts it shortly: this can never be.",
+            "bn": "এমন প্রশ্নের ভেতরেই উত্তর থাকে, আর তাফসীরকারেরা সেই উত্তর লিখে দিয়েছেন। ইবন কাসীর বলেন: লা নাফআলু যালিকা, আমি তা করি না; আল্লাহর কাছে তারা সমান নয়। বাগাভী তাঁর ব্যাখ্যা শেষ করেন প্রায় একই কথায়: লা নাজআলু যালিকা, আমি তেমন করি না। মুয়াসসার বলে: ফালা ইয়াসতাওয়ূনা ইনদাল্লাহ, আল্লাহর কাছে তারা সমান নয়। বরং আল্লাহ তাঁকে ভয় করে চলা মুমিনদের প্রতিদান দেন আর শাস্তি দেন বিপর্যয়কারীদের, যাদের মুয়াসসার বলে আল-আশকিয়া, হতভাগার দল। মাআরিফুল কুরআন কথাটা বলে সংক্ষেপে: এ কখনো হতে পারে না।"
+          },
+          {
+            "en": "As-Sa'di frames the verse by the thought it is meant to stop. Let no one ignorant of Allah's wisdom suppose, he writes, that Allah would make the two equal in His judgement; then, paraphrasing the verse in Allah's own voice, he says such a thing is not fitting to Our wisdom and Our judgement. The Muyassar uses the same pair of nouns: this equalising is not fitting to the hikma of Allah and to His hukm. The two words are built on the same letters, h-k-m: hikma is wisdom, and hukm is judgement.",
+            "bn": "সা'দী আয়াতটিকে দেখেন একটি ভুল ধারণা ঠেকানোর দিক থেকে। তিনি লেখেন: আল্লাহর হিকমত সম্পর্কে অজ্ঞ কেউ যেন এমন ধারণা না করে যে আল্লাহ তাঁর বিচারে এ দুই দলকে সমান করে দেবেন। তারপর আল্লাহর জবানিতেই আয়াতের মর্ম তুলে ধরে বলেন: এটা আমার হিকমত ও আমার হুকুমের উপযুক্ত নয়। মুয়াসসারও একই জোড়া শব্দ ব্যবহার করে: এমন সমতা আল্লাহর হিকমত ও তাঁর হুকুমের সঙ্গে মানায় না। শব্দ দুটি একই অক্ষর হা-কাফ-মীম থেকে গড়া। হিকমত মানে প্রজ্ঞা, আর হুকুম মানে বিচার বা ফয়সালা।"
+          },
+          {
+            "en": "Neither as-Sa'di nor the Muyassar separates the two nouns further, and nothing here is built on the difference. What as-Sa'di and al-Qurtubi make plain, each in a word, is that the supposition is not a neutral opinion. As-Sa'di's name for the one who holds it is al-jahil bi-hikmat Allah, the one ignorant of Allah's wisdom, and al-Qurtubi's word for the verse's tone is rebuke. One names where the thought comes from, the other how the verse meets it. The verse corrects the thought by asking it aloud, and leaves the listener to hear the answer.",
+            "bn": "দুই শব্দের পার্থক্য সা'দী বা মুয়াসসার কেউই আর খুলে বলেননি, তাই এখানেও তার উপর কিছু দাঁড় করানো হলো না। তবে সা'দী আর কুরতুবী, দুজনেই এক শব্দে পরিষ্কার করে দেন যে এমন ধারণা নিরীহ কোনো মত নয়। যে এ ধারণা পোষণ করে, সা'দী তাকে বলেন আল-জাহিল বিহিকমাতিল্লাহ, আল্লাহর হিকমত সম্পর্কে অজ্ঞ। আর কুরতুবী আয়াতের সুরকে বলেন ভর্ৎসনা। একজন দেখান ধারণাটা কোথা থেকে আসে, অন্যজন দেখান আয়াত কীভাবে তার মোকাবিলা করে। আয়াতটি ধারণাটাকে প্রশ্নের আকারে জোরে উচ্চারণ করেই শুধরে দেয়, আর উত্তরটা শুনে নেওয়ার ভার ছেড়ে দেয় শ্রোতার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Affirming, Doing, Refraining",
+          "bn": "মেনে নেওয়া, আমল, বিরত থাকা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses all four names, and his glosses for the first pair can be read clause against clause. Those who believe and do righteous deeds are those who affirmed the truth of Allah and His Messenger, acted on what Allah commanded and stopped at what He forbade. The corrupters in the land are those who associate partners with Allah, disobey Him and oppose His command and His prohibition. Set side by side, affirmation faces shirk, acting on the command faces disobedience, and stopping at the prohibition faces opposing it.",
+            "bn": "চারটি নামেরই ব্যাখ্যা দিয়েছেন তাবারী, আর প্রথম জোড়ার ব্যাখ্যা দুটি পাশাপাশি রাখলে অংশ ধরে ধরে মিলিয়ে পড়া যায়। যারা ঈমান এনেছে ও সৎকাজ করেছে, তারা সেই লোক যারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে, আল্লাহর আদেশ মতো আমল করেছে আর তাঁর নিষেধের সামনে থেমেছে। দুনিয়ায় বিপর্যয় সৃষ্টিকারী তারা, যারা আল্লাহর সঙ্গে শরিক করে, তাঁর নাফরমানি করে আর তাঁর আদেশ-নিষেধের বিরোধিতা করে। মিলিয়ে দেখলে সত্য বলে মানার মুখোমুখি দাঁড়ায় শিরক, আদেশ পালনের মুখোমুখি নাফরমানি, আর নিষেধে থেমে যাওয়ার মুখোমুখি নিষেধের বিরোধিতা।"
+          },
+          {
+            "en": "Two things stand out in his wording. Belief, for at-Tabari, is not assent alone: the believing side is defined by what it did and by what it left undone. And the first item in his account of corruption in the land is associating partners with Allah; disobedience and opposition come after it. Read in that order, his list begins with a person's stance toward Allah and only then reaches conduct. The Muyassar keeps the first pair in the verse's own words and saves its gloss for the second.",
+            "bn": "তাঁর ভাষা থেকে দুটি কথা চোখে পড়ে। তাবারীর কাছে ঈমান শুধু মনে মেনে নেওয়া নয়। ঈমানদার পক্ষকে তিনি চিনিয়েছেন তারা কী করেছে আর কী ছেড়ে দিয়েছে, তা দিয়ে। আবার দুনিয়ায় বিপর্যয়ের যে বিবরণ তিনি দেন, তার শুরুতেই আল্লাহর সঙ্গে শরিক করা; নাফরমানি আর বিরোধিতা আসে তার পরে। এই ক্রমে পড়লে তালিকাটা শুরু হয় আল্লাহর প্রতি মানুষের অবস্থান দিয়ে, তারপর পৌঁছায় তার আচরণে। মুয়াসসার প্রথম জোড়াকে আয়াতের নিজের শব্দেই রেখে দেয়, তার ব্যাখ্যা তুলে রাখে দ্বিতীয় জোড়ার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obeying Him, Watching Him",
+          "bn": "আনুগত্য আর সজাগ মন"
+        },
+        "p": [
+          {
+            "en": "For the second pair at-Tabari's gloss turns inward. The muttaqin are those who guarded against Allah by obeying Him, and raqabuhu, kept watch toward Him, so that they were wary of disobeying Him. The order in his sentence is obedience, then watchfulness, then wariness of sin. The fujjar, he says, are the disbelievers, al-muntahikin hurumat Allah, those who violate the sanctities of Allah, what He has made inviolable. His two glosses thus set those who guard themselves against those who violate.",
+            "bn": "দ্বিতীয় জোড়ায় এসে তাবারীর ব্যাখ্যা ভেতরের দিকে মোড় নেয়। মুত্তাকী তারা, যারা আনুগত্যের মাধ্যমে আল্লাহকে ভয় করে চলেছে, আর রাকাবূহু, তাঁর ব্যাপারে সজাগ থেকেছে, ফলে তাঁর নাফরমানি থেকে সাবধান থেকেছে। তাঁর বাক্যের ক্রম এমন: প্রথমে আনুগত্য, তারপর সজাগ থাকা, তারপর গুনাহ থেকে সাবধানতা। আর ফুজ্জার, তাবারী বলেন, হলো কাফিররা, আল-মুনতাহিকীনা হুরুমাতিল্লাহ, যারা আল্লাহর মর্যাদাপূর্ণ সীমাগুলো লঙ্ঘন করে, যা তিনি অলঙ্ঘনীয় করেছেন। এভাবে তাঁর দুই ব্যাখ্যায় একদিকে আত্মরক্ষা, অন্যদিকে সীমা ভাঙা।"
+          },
+          {
+            "en": "The Muyassar adds a noun to each side so that the second pair cannot be misread: ahl at-taqwa al-mu'minin, the people of taqwa who are believers, against ashab al-fujur al-kafirin, the people of wickedness who are disbelievers. Al-Baghawi's gloss is shorter still: the believers like the disbelievers. In at-Tabari, the Muyassar and al-Baghawi alike, the fujjar of this verse are disbelievers. None of them glosses the word here as a believer who has sinned, and the sections that follow keep to that.",
+            "bn": "দ্বিতীয় জোড়া যেন ভুল বোঝা না যায়, সে জন্য মুয়াসসার দুই পক্ষের সঙ্গে একটি করে শব্দ জুড়ে দেয়: আহলুত তাকওয়া আল-মুমিনীন, তাকওয়ার অধিকারী মুমিনরা; আর আসহাবুল ফুজূর আল-কাফিরীন, পাপাচারে লিপ্ত কাফিররা। বাগাভীর ব্যাখ্যা আরও ছোট: মুমিনদের কাফিরদের মতো করা। তাবারী, মুয়াসসার আর বাগাভী, তিনজনের কাছেই এ আয়াতের ফুজ্জার মানে কাফির। এখানে কেউই শব্দটির ব্যাখ্যা দেননি গুনাহে জড়িয়ে পড়া কোনো মুমিন হিসেবে, আর পরের অংশগুলোও সে কথাই মেনে চলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Companions, or All Who Fear",
+          "bn": "সাহাবীরা, নাকি সব মুত্তাকী"
+        },
+        "p": [
+          {
+            "en": "On whom the second question names, al-Qurtubi reports two views. Ibn 'Abbas (RA), he says, read it as: shall We make the Companions of Muhammad ﷺ like the disbelievers? The other view, introduced with qila, it is said, takes the verse as general: the God-fearing among the Muslims on one side, the wicked who are disbelievers on the other. Al-Qurtubi calls the general reading ahsan, the better, and gives a reason: it answers those who denied the resurrection and made the end of the obedient and the disobedient one and the same.",
+            "bn": "দ্বিতীয় প্রশ্নে কাদের কথা বলা হয়েছে, এ নিয়ে কুরতুবী দুটি মত উল্লেখ করেন। তিনি জানান, ইবন আব্বাস (রাঃ) এর অর্থ করেছেন এভাবে: আমি কি মুহাম্মাদ ﷺ-এর সাহাবীদের কাফিরদের মতো করে দেব? অন্য মতটি তিনি আনেন কীলা, অর্থাৎ 'বলা হয়' শব্দ দিয়ে। এ মতে আয়াতটি ব্যাপক: একদিকে মুসলিমদের মধ্যে যারা মুত্তাকী, অন্যদিকে কাফির পাপাচারীরা। কুরতুবী এই ব্যাপক অর্থকে বলেন আহসান, অপেক্ষাকৃত উত্তম। কারণও দেন: এ অর্থ তাদের জবাব, যারা পুনরুত্থান অস্বীকার করত এবং আনুগত্যকারী ও নাফরমানের পরিণতিকে একই বলে ধরে নিত।"
+          },
+          {
+            "en": "Al-Baghawi carries the Companions reading too, but with no name attached: qila, it is said, by the muttaqin He meant the Companions of Muhammad ﷺ. His own gloss before it is the general reading, the believers like the disbelievers. So the narrower reading reaches al-Qurtubi with Ibn 'Abbas's name and al-Baghawi without it, and al-Qurtubi himself prefers the wider. Both readings are kept here as the commentators give them, and this article does not choose between them.",
+            "bn": "সাহাবীদের অর্থটি বাগাভীতেও আছে, তবে কারও নাম ছাড়া: কীলা, বলা হয়, মুত্তাকী বলতে এখানে মুহাম্মাদ ﷺ-এর সাহাবীদের বোঝানো হয়েছে। তার আগে তাঁর নিজের ব্যাখ্যাটি ব্যাপক অর্থের: মুমিনদের কাফিরদের মতো করা। ফলে সংকীর্ণ অর্থটি কুরতুবীর কাছে পৌঁছেছে ইবন আব্বাস (রাঃ)-এর নামসহ, বাগাভীর কাছে নাম ছাড়া, আর কুরতুবী নিজে বেছে নেন ব্যাপক অর্থটি। তাফসীরকারেরা যেভাবে দিয়েছেন, দুটি অর্থই এখানে সেভাবে রাখা হলো। এ প্রবন্ধ এদের কোনোটির পক্ষ নিচ্ছে না।"
+          },
+          {
+            "en": "Al-Baghawi also relays an occasion of revelation from Muqatil: a claim the disbelievers of Quraysh made to the believers about their own share of good in the Hereafter. It comes from Muqatil alone, with no chain or collection given, and no other commentary fetched for this verse mentions it, so it is recorded here as a report and nothing is built on it. None of the commentaries fetched for this verse attaches a hadith to it either. What the verse means is drawn here from its wording and the glosses above.",
+            "bn": "বাগাভী মুকাতিলের সূত্রে আয়াত নাযিলের একটি প্রেক্ষাপটও উল্লেখ করেন: আখিরাতে নিজেদের কল্যাণের ভাগ নিয়ে কুরাইশের কাফিরদের একটি দাবি, যা তারা মুমিনদের সামনে করেছিল। বর্ণনাটি কেবল মুকাতিলের, কোনো সনদ বা হাদীসগ্রন্থের উল্লেখ সেখানে নেই। এ আয়াতের জন্য সংগ্রহ করা অন্য কোনো তাফসীরেও এর উল্লেখ নেই। তাই এটি শুধু একটি বর্ণনা হিসেবে এখানে রাখা হলো, এর উপর কিছু গড়া হলো না। সংগৃহীত তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে কোনো হাদীসও যুক্ত করেনি। আয়াতের অর্থ তাই এখানে নেওয়া হয়েছে এর শব্দ আর উপরের ব্যাখ্যাগুলো থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Thoughts the Verse Refuses",
+          "bn": "দুটি ধারণার জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi finds a second target in the first question. He reports a group who held that the corrupter could be like the righteous, or even of higher rank, and he reads shall We make those who believe and do righteous deeds like the corrupters as a reply to them. He names the group; this article keeps only the claim. Beside his note on those who denied the resurrection, that gives two thoughts the verse answers in his reading: that the end of the obedient and the disobedient is one, and that the corrupter may stand level with the righteous or above.",
+            "bn": "প্রথম প্রশ্নে কুরতুবী আরেকটি লক্ষ্যও দেখতে পান। তিনি একদল লোকের কথা বলেন, যারা মনে করত বিপর্যয় সৃষ্টিকারী সৎকর্মশীলের সমান হতে পারে, এমনকি তার চেয়ে উঁচু মর্যাদারও হতে পারে। 'যারা ঈমান এনেছে ও সৎকাজ করেছে, তাদের কি বিপর্যয়কারীদের মতো করব', এই প্রশ্নকে তিনি তাদের জবাব হিসেবে পড়েন। দলটির নাম তিনি বলেছেন; এ প্রবন্ধ শুধু তাদের দাবিটুকু রাখছে। পুনরুত্থান অস্বীকারকারীদের নিয়ে তাঁর কথাটা পাশে রাখলে কুরতুবীর পাঠে আয়াতটি দুটি ধারণার জবাব দেয়: আনুগত্যকারী আর নাফরমানের পরিণতি একই, আর বিপর্যয়কারী সৎকর্মশীলের সমান বা তার উপরেও দাঁড়াতে পারে।"
+          },
+          {
+            "en": "The two thoughts differ. The first erases the difference after death; the second erases it in rank. Neither needs a school to hold it, and both can live quietly in a habit: the sense that a wrong hidden well enough will never be weighed, or that faith once professed is enough whatever one goes on to do. Against the first stands at-Tabari's taqwa, obedience kept by watching Allah and wary of what He forbids. Against the second stands the verse's own joining of belief with righteous deeds.",
+            "bn": "দুই ধারণা আলাদা। প্রথমটি পার্থক্য মুছে দেয় মৃত্যুর পরে, দ্বিতীয়টি মুছে দেয় মর্যাদায়। কোনোটির জন্যই কোনো মতবাদের দরকার হয় না। দুটোই চুপচাপ বাসা বাঁধতে পারে অভ্যাসের ভেতরে। একটা হলো এই অনুভূতি যে ভালো করে লুকানো অন্যায় কখনো ওজন হবে না। আরেকটা হলো এই ভাবনা যে একবার মুখে ঈমানের কথা বললেই যথেষ্ট, পরে যা-ই করি না কেন। প্রথমটির বিপরীতে দাঁড়ায় তাবারীর তাকওয়া: আল্লাহর ব্যাপারে সজাগ থেকে করা আনুগত্য, যা তাঁর নিষেধ থেকে সাবধান থাকে। দ্বিতীয়টির বিপরীতে দাঁড়ায় আয়াতের নিজের কথা, যেখানে ঈমানের সঙ্গে জুড়ে আছে সৎকাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names for Kinds, Not Neighbours",
+          "bn": "শ্রেণির নাম, প্রতিবেশীর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "The corrupters in the land and the wicked are named in this verse as kinds of people, and the commentators fetched for it define them as kinds: those who associate partners with Allah, disobey Him and oppose His command; the disbelievers who violate His sanctities. The verse describes what the text describes. It licenses nothing against any living person or community: no one is given leave by it to brand a neighbour a mufsid, a corrupter, or to count a colleague among the fujjar. The question is Allah's, and so is the treatment it asks about.",
+            "bn": "এ আয়াতে দুনিয়ায় বিপর্যয় সৃষ্টিকারী আর পাপাচারী, দুটিই মানুষের শ্রেণির নাম। এ আয়াতের জন্য সংগৃহীত তাফসীরগুলোও এদের ব্যাখ্যা দিয়েছে শ্রেণি হিসেবেই: যারা আল্লাহর সঙ্গে শরিক করে, তাঁর নাফরমানি করে ও তাঁর আদেশের বিরোধিতা করে; আর সেই কাফিররা, যারা তাঁর মর্যাদাপূর্ণ সীমা লঙ্ঘন করে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। প্রতিবেশীকে মুফসিদ, অর্থাৎ বিপর্যয়কারী বলা বা সহকর্মীকে ফুজ্জারের দলে ফেলার ছাড়পত্রও এখানে নেই। প্রশ্নটা আল্লাহর, আর যে আচরণের কথা প্রশ্নে আছে, তা-ও তাঁরই।"
+          },
+          {
+            "en": "Where the verse does reach the reader, it reaches him from inside. Its question is how Allah will deal with each kind, and the one person whose kind a reader can examine is himself. The God-fearing in at-Tabari's gloss are known by obedience, by keeping watch toward Allah and by wariness of disobeying Him, and none of these can be measured from across a street. A reader who uses the verse to sort others has turned its question around, away from the person it was facing.",
+            "bn": "আয়াতটি পাঠকের কাছে পৌঁছায় ভেতর দিয়ে। এর প্রশ্ন হলো, আল্লাহ প্রত্যেক শ্রেণির সঙ্গে কেমন আচরণ করবেন। আর পাঠক যার শ্রেণি সত্যিই যাচাই করতে পারেন, সে একমাত্র মানুষ তিনি নিজে। তাবারীর ব্যাখ্যায় মুত্তাকীকে চেনা যায় আনুগত্যে, আল্লাহর ব্যাপারে সজাগ থাকায় আর তাঁর নাফরমানি থেকে সাবধানতায়। রাস্তার ওপার থেকে এর কোনোটাই মাপা যায় না। যে পাঠক অন্যদের ভাগ করতে আয়াতটি কাজে লাগান, তিনি প্রশ্নের মুখ ঘুরিয়ে দিয়েছেন। প্রশ্নটা যার দিকে তাকিয়ে ছিল, তার দিক থেকে সরে গেছে অন্যের দিকে।"
+          },
+          {
+            "en": "What the verse gives such a reader is steadiness. Believing and doing right in places no one sees can feel like effort that counts for nothing, since the honest and the careless seem to pass the same kind of days. The verse answers that feeling with a question whose answer Ibn Kathir and the Muyassar spell out in the same words: they are not equal before Allah. As-Sa'di's warning applies here too. To suppose otherwise is not realism about the world; the one who supposes it is, in his words, ignorant of Allah's wisdom.",
+            "bn": "এমন পাঠককে আয়াতটি দেয় স্থিরতা। লোকচক্ষুর আড়ালে ঈমান ধরে রাখা আর ঠিক কাজ করে যাওয়াকে কখনো কখনো মনে হয় বৃথা খাটুনি, কারণ সৎ আর বেপরোয়া মানুষের দিন তো একই রকম কাটে বলে মনে হয়। আয়াত এ অনুভূতির জবাব দেয় এমন এক প্রশ্নে, যার উত্তর ইবন কাসীর আর মুয়াসসার একই কথায় লিখে দিয়েছেন: আল্লাহর কাছে তারা সমান নয়। সা'দীর সতর্কবাণীও এখানে খাটে। অন্য কিছু ভাবা দুনিয়াকে বাস্তব চোখে দেখা নয়। যে এমন ভাবে, তাঁর ভাষায় সে আল্লাহর হিকমত সম্পর্কে অজ্ঞ।"
+          }
+        ]
+      }
+    ]
+  },
   "38:29": {
     "sections": [
       {

@@ -52429,6 +52429,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Spend your body's strength in worship and your heart's sight on understanding the faith; Allah praises His chosen servants for knowledge and deeds held together.",
     "lessonBn": "শরীরের শক্তি খরচ করুন ইবাদতে, আর অন্তরের দৃষ্টি লাগান দ্বীন বোঝায়। আল্লাহ তাঁর বাছাই করা বান্দাদের প্রশংসা করেন জ্ঞান আর আমল একসাথে ধরে রাখার জন্য।"
+  },
+  "38:28": {
+    "reflectionEn": "Two questions, and the answer is left to me. Should those who believe and do good be treated like those who spread corruption in the land? Should the God-fearing be treated like the wicked? No one says yes aloud. But the verse comes straight after a reminder that the heaven and the earth were not made aimlessly, and a life can say yes without words: when honesty and cheating feel the same because nobody is checking, when prayer and neglect seem to lead to the same place. The question asks me to find where my habits quietly assume that the good and the bad I do will never be told apart. In the places no one sees, do I live as though they will be?",
+    "reflectionBn": "দুটি প্রশ্ন, আর উত্তরটা ছেড়ে দেওয়া হয়েছে আমার উপর। যারা ঈমান আনে আর ভালো কাজ করে, তাদের কি দুনিয়ায় বিপর্যয় ছড়ানো লোকদের মতো গণ্য করা হবে? আল্লাহভীরুদের কি পাপাচারীদের সমান ধরা হবে? মুখে কেউ হ্যাঁ বলে না। কিন্তু আয়াতটি আসে ঠিক সেই কথার পরে যে আকাশ আর পৃথিবী অনর্থক সৃষ্টি হয়নি। আর একটা জীবন মুখে কিছু না বলেও হ্যাঁ বলে ফেলতে পারে: কেউ দেখছে না বলে সততা আর প্রতারণা যখন একই রকম লাগে, নামাজ পড়া আর না পড়া যখন একই জায়গায় গিয়ে থামে বলে মনে হয়। প্রশ্নটা আমাকে খুঁজে বের করতে বলে, আমার কোন অভ্যাস চুপচাপ ধরে নিয়েছে যে আমার ভালো আর মন্দের হিসাব কখনো আলাদা হবে না। যেখানে কেউ দেখে না, সেখানে কি আমি এমনভাবে চলি যেন সে হিসাব হবেই?",
+    "pointsEn": [
+      "Where in my week do I act as though doing right and doing wrong will end up in the same place?",
+      "If no one would ever find out, which of my habits would I keep, and which would I quietly drop?",
+      "The verse joins believing with doing righteous deeds. Is my faith something I only hold, or also something I do?",
+      "When someone who cuts corners seems to get ahead, do I start to think that doing right was pointless?",
+      "Do I use words like corrupter and wicked to sort the people around me, or to examine myself?"
+    ],
+    "pointsBn": [
+      "আমার সপ্তাহের কোথায় আমি এমনভাবে চলি, যেন ঠিক কাজ আর ভুল কাজ শেষে একই জায়গায় গিয়ে দাঁড়াবে?",
+      "কেউ কোনোদিন জানতে পারবে না, এমন হলে আমার কোন অভ্যাসগুলো রাখতাম, আর কোনগুলো চুপচাপ ছেড়ে দিতাম?",
+      "আয়াতটি ঈমান আনার সঙ্গে সৎকাজকে জুড়ে দিয়েছে। আমার ঈমান কি শুধু মনে ধরে রাখার জিনিস, নাকি আমলেও তার দেখা মেলে?",
+      "নিয়ম ভেঙে চলা কাউকে যখন এগিয়ে যেতে দেখি, তখন কি মনে হতে থাকে যে ঠিক পথে চলা বৃথা ছিল?",
+      "বিপর্যয়কারী আর পাপাচারী, এই শব্দগুলো আমি কি আশপাশের মানুষকে ভাগ করতে ব্যবহার করি, নাকি নিজেকে যাচাই করতে?"
+    ],
+    "lessonEn": "Allah will not treat those who believe and do good like those who corrupt, so live as someone whose deeds will be told apart, even where no one else sees them.",
+    "lessonBn": "যারা ঈমান আনে আর ভালো কাজ করে, আল্লাহ তাদের বিপর্যয়কারীদের মতো গণ্য করবেন না। তাই এমনভাবে চলুন যেন আপনার আমলের হিসাব আলাদা করে হবে, যেখানে কেউ দেখে না সেখানেও।"
   }
 };
 
