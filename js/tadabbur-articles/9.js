@@ -4187,6 +4187,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:57-58": {
+    "sections": [
+      {
+        "h": {
+          "en": "Afraid, Then Ready to Bolt",
+          "bn": "ভয়, তারপর পালানোর তাড়া"
+        },
+        "p": [
+          {
+            "en": "These two verses sit inside a long run of portraits of the hypocrites in at-Tawbah. Just before them, 9:56 says that they swear by Allah that they are of the believers, while they are not, but are a people who are afraid. Ibn Kathir reads 9:56 and 9:57 together: fear is what made them swear, and 9:57 shows where that same fear would carry them if a way out ever opened.",
+            "bn": "সূরা তাওবা মুনাফিকদের একের পর এক ছবি আঁকে, আর এই দুটি আয়াত সেই সারিরই অংশ। ঠিক আগে ৯:৫৬ জানায়: তারা আল্লাহর নামে কসম খেয়ে বলে, তারা মু'মিনদেরই লোক। অথচ তারা তা নয়, তারা আসলে ভয়ে কাঁপা এক সম্প্রদায়। ইবন কাসীর ৯:৫৬ আর ৯:৫৭ একসাথে পড়েন। ভয়ই তাদের কসম খাওয়ায়। আর বেরোনোর কোনো পথ খুললে সেই ভয় তাদের কোথায় নিয়ে যেত, ৯:৫৭ তা দেখিয়ে দেয়।"
+          },
+          {
+            "en": "9:58 then opens with wa minhum, and among them, the same opening 9:61 uses for another group. The portrait moves from the fear that would empty their places to the complaint they voiced while they stayed. The verses after it finish the thought: 9:59 says what they should have said instead, and 9:60 sets out who the charities are for. The pair shows two pulls of a divided heart, the urge to leave and the urge to take.",
+            "bn": "এরপর ৯:৫৮ শুরু হয় ওয়া মিনহুম দিয়ে, মানে তাদের মধ্যে কেউ কেউ। ৯:৬১ আরেক দলের কথা শুরু করে ঠিক একই শব্দে। ছবিটা এবার সরে আসে সেই ভয় থেকে, যা তাদের জায়গা খালি করে দিত, সেই অভিযোগের দিকে, যা তারা থেকে যাওয়ার সময় মুখে আনত। পরের আয়াতগুলো কথাটা শেষ করে। ৯:৫৯ বলে, তাদের আসলে কী বলা উচিত ছিল। ৯:৬০ জানিয়ে দেয়, সদাকা কাদের প্রাপ্য। এই জোড়া আয়াতে তাই দ্বিধায় ভরা মনের দুটি টান: ছেড়ে যাওয়ার টান, আর নিয়ে নেওয়ার টান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fort, Cave and Burrow",
+          "bn": "দুর্গ, গুহা আর গর্ত"
+        },
+        "p": [
+          {
+            "en": "The verse names three places a person might hide in. Malja' is a refuge. At-Tabari glosses it as a shelter to hold out in, a fortress, a stronghold where they could shut themselves away from the believers. Al-Qurtubi reports from Qatada and others that it is a fort, and from Ibn Abbas (RA) that it is a place of safekeeping, adding that the two are the same. Al-Baghawi lists both, records from 'Ata' a place to flee to, and adds under 'it is said' a people among whom they would be safe.",
+            "bn": "আয়াতে লুকানোর তিনটি জায়গার নাম আছে। প্রথমটি মালজা, অর্থাৎ আশ্রয়। তাবারীর ব্যাখ্যায় এটি এমন আশ্রয়, যেখানে আটকে থেকে টিকে থাকা যায়: দুর্গ, কেল্লা, যেখানে মু'মিনদের থেকে নিজেদের আলাদা করে বন্ধ রাখা যায়। কুরতুবী কাতাদা ও অন্যদের থেকে আনেন, মালজা মানে দুর্গ। ইবন আব্বাস (রাঃ) থেকে আনেন, নিরাপদে রাখার জায়গা। তারপর বলেন, দুই কথা আসলে একই। বাগাভী দুটোই রাখেন, আতা থেকে আনেন পালিয়ে যাওয়ার জায়গা, আর 'বলা হয়' বলে যোগ করেন: এমন কোনো গোষ্ঠী, যাদের মাঝে তারা নিরাপদে থাকত।"
+          },
+          {
+            "en": "Magharat are caves in the mountains, the plural of maghara. At-Tabari derives the word from ghara, to go into something, and gives the everyday parallel gharat al-'ayn, said when an eye sinks into its socket. Al-Qurtubi reports Ibn Abbas (RA) as saying caves and saradib, underground passages, places of concealment, and al-Baghawi has 'Ata' saying saradib as well. The Muyassar pictures a cave in a mountain that would give them shelter.",
+            "bn": "মাগারাত হলো পাহাড়ের গুহা, মাগারার বহুবচন। তাবারী শব্দটিকে নিয়ে যান গারা ধাতুতে, যার মানে কোনো কিছুর ভেতরে ঢুকে যাওয়া। রোজকার ভাষা থেকে উদাহরণও দেন: চোখ কোটরে বসে গেলে আরবরা বলে গারাতিল আইন। কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা আনেন: গুহা আর সারাদীব, মানে মাটির নিচের পথ, লুকিয়ে থাকার জায়গা। বাগাভী আতার মুখেও সারাদীব শব্দটি আনেন। মুয়াসসার ছবিটা আঁকে পাহাড়ের এমন এক গুহার, যা তাদের আশ্রয় দিত।"
+          },
+          {
+            "en": "Muddakhal is a place to go into. At-Tabari makes it a sarab, a passage in the ground, and reports the same from Ibn Abbas (RA) and Qatada, with Ibn Abbas also calling it a nafaq, a tunnel. Mujahid says a place that keeps them safe. Al-Baghawi adds al-Kalbi's image, a tunnel like the jerboa's burrow, and al-Hasan's different reading, a way in that they would take against the Messenger ﷺ. Al-Qurtubi counts six readings of the word, among them that of Ubayy (RA), mutadakhkhalan, which he explains as a people they would go in with.",
+            "bn": "মুদ্দাখাল মানে ঢোকার জায়গা। তাবারী একে বলেন সারাব, মাটির ভেতরের পথ। ইবন আব্বাস (রাঃ) আর কাতাদা থেকেও তিনি একই কথা আনেন, আর ইবন আব্বাস একে নাফাকও বলেছেন, মানে সুড়ঙ্গ। মুজাহিদের ভাষায়, এমন জায়গা যা তাদের নিরাপদ রাখত। বাগাভী কালবীর দেওয়া ছবিটা যোগ করেন: জারবোয়া ইঁদুরের গর্তের মতো সুড়ঙ্গ। হাসানের ভিন্ন ব্যাখ্যাও আনেন: রসূল ﷺ-এর বিরোধিতায় তারা যে পথে ঢুকত। কুরতুবী শব্দটির ছয়টি কিরাআত গোনেন। তার মধ্যে উবাই (রাঃ)-এর কিরাআত মুতাদাখখালান, যার ব্যাখ্যা তিনি দেন এভাবে: এমন লোকজন, যাদের সাথে তারা ভেতরে ঢুকে পড়ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Horse Past the Bridle",
+          "bn": "লাগাম না মানা ঘোড়া"
+        },
+        "p": [
+          {
+            "en": "La-wallaw ilayhi: they would turn to it. At-Tabari and al-Baghawi both read the verb as turning their backs, fleeing from the believers toward the hiding place. Then wa hum yajmahun, while they rush. Al-Qurtubi takes the verb from jamaha al-faras, said of a horse when the bridle cannot hold it back, and so explains the phrase as hurrying with nothing able to turn their faces back. Al-Baghawi says the same and adds the inner state that goes with it: they hurry in refusal and aversion.",
+            "bn": "লাওয়াল্লাও ইলাইহি: তারা সেদিকে ফিরে যেত। তাবারী ও বাগাভী দুজনেই ক্রিয়াটির অর্থ করেন পিঠ ফিরিয়ে চলে যাওয়া, মু'মিনদের কাছ থেকে পালিয়ে সেই লুকানোর জায়গার দিকে। তারপর ওয়া হুম ইয়াজমাহূন, আর তারা ছুটে যেত। কুরতুবী শব্দটি নেন জামাহাল ফারাস থেকে। লাগাম যখন ঘোড়াকে আর ফেরাতে পারে না, তখন আরবরা এ কথা বলে। তাই তাঁর ব্যাখ্যায় তারা এমনভাবে ছুটত যে কোনো কিছুই তাদের মুখ ফেরাতে পারত না। বাগাভীও তাই বলেন, সাথে ভেতরের অবস্থাটাও যোগ করেন: তারা ছুটত অনীহা আর বিতৃষ্ণা নিয়ে।"
+          },
+          {
+            "en": "At-Tabari keeps it to speed, they hurry in their walking, and then records under 'it is said' a rarer sense, a gait between two gaits, with a line from the poet Muhalhil. As-Sa'di gives the plainest version: they hurry and rush, because they have no settled strength in them by which to stand firm. The picture is of people already leaning toward the exit, held in place by nothing but the lack of a door.",
+            "bn": "তাবারী অর্থটা গতির মধ্যেই রাখেন: তারা দ্রুত হাঁটত। তারপর 'বলা হয়' বলে একটি বিরল অর্থ আনেন, দুই চালের মাঝামাঝি এক চাল, সাথে কবি মুহালহিলের একটি পঙক্তি। সা'দী সবচেয়ে সহজ করে বলেন: তারা দ্রুত ছোটে, হুড়মুড় করে ছোটে, কারণ অবিচল থাকার মতো কোনো স্থির শক্তি তাদের ভেতরে নেই। ছবিটা এমন মানুষের, যারা আগে থেকেই দরজার দিকে ঝুঁকে আছে। তাদের আটকে রেখেছে কেবল একটা জিনিস: দরজা এখনো মেলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kept Them There",
+          "bn": "কী তাদের আটকে রেখেছিল"
+        },
+        "p": [
+          {
+            "en": "Why would anyone flee a community they had sworn they belonged to? At-Tabari's answer: they stayed among the Companions of the Messenger ﷺ while holding to their disbelief, hypocrisy and enmity, because their people, their clans, their homes and their wealth were there, and they could not bring themselves to leave all that. So they humoured the believers with hypocrisy and defended themselves, their property and their children with a claim of faith, while hatred sat in their hearts. Allah, he says, described them here by what they concealed.",
+            "bn": "যে সমাজের লোক বলে কসম খেয়েছে, কেউ সেখান থেকে পালাতে চাইবে কেন? তাবারীর উত্তর তাদের অবস্থা থেকে। কুফর, নিফাক আর শত্রুতা মনে পুষে রেখেই তারা রসূল ﷺ-এর সাহাবিদের মাঝে থেকে গিয়েছিল। কারণ তাদের গোত্র, আত্মীয়স্বজন, ঘরবাড়ি আর সম্পদ সবই ছিল সেখানে, আর এসব ছেড়ে যাওয়ার সাধ্য তাদের ছিল না। তাই নিফাক দিয়ে তারা মু'মিনদের মন রাখত, আর ঈমানের দাবি দিয়ে নিজেদের জান, মাল ও সন্তান বাঁচাত। অথচ অন্তরে ছিল বিদ্বেষ। তাবারী বলেন, আল্লাহ এখানে তাদের বর্ণনা দিয়েছেন তাদের মনের লুকানো কথা দিয়েই।"
+          },
+          {
+            "en": "Ibn Kathir puts the same point as necessity. They mix with you unwillingly, not out of love, and wish they did not have to, but necessity has its rulings. So they live in worry and grief, because Islam and its people keep rising in honour and victory, and whatever gladdens the believers pains them. As-Sa'di opens his comment on the verse by naming its cause: their intense cowardice. The three agree in substance: the bond was held by circumstance rather than conviction, and would have snapped the moment circumstance allowed.",
+            "bn": "ইবন কাসীর একই কথা বলেন প্রয়োজনের ভাষায়। তারা তোমাদের সাথে মেশে বাধ্য হয়ে, ভালোবেসে নয়। না মিশতে হলেই তারা খুশি হতো, কিন্তু প্রয়োজনের নিজস্ব বিধান আছে। তাই তারা দুশ্চিন্তা আর দুঃখে ডুবে থাকে, কারণ ইসলাম ও তার অনুসারীরা মর্যাদা আর বিজয়ে এগিয়েই চলেছে। মু'মিনদের যা আনন্দ দেয়, তা-ই তাদের কষ্ট দেয়। সা'দী আয়াতের আলোচনা শুরু করেন কারণটির নাম দিয়ে: তাদের প্রচণ্ড কাপুরুষতা। তিনজনের মূল কথা এক। বন্ধনটা টিকে ছিল পরিস্থিতির জোরে, বিশ্বাসের জোরে নয়। পরিস্থিতি সুযোগ দিলেই তা ছিঁড়ে যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faulting the Share-Out",
+          "bn": "বণ্টন নিয়ে খোঁটা"
+        },
+        "p": [
+          {
+            "en": "Wa minhum man yalmizuka fi s-sadaqat: and among them is one who faults you over the charities. At-Tabari explains yalmizuka as finding fault with you over them and attacking you in the matter, and notes that the verb is said both yalmizu and yalmuzu, meaning to fault someone and pinch at him, as hamaza does. Al-Qurtubi reports from Qatada that it means attacks you, from al-Hasan that it means faults you, and from an-Nahhas that the language scholars hold the view of these two.",
+            "bn": "ওয়া মিনহুম মাঁই ইয়ালমিযুকা ফিস সাদাকাত: আর তাদের মধ্যে এমন লোকও আছে, যে সদাকা নিয়ে তোমার দোষ ধরে। তাবারী ইয়ালমিযুকার ব্যাখ্যা দেন: সদাকার ব্যাপারে তোমার খুঁত ধরে, এ নিয়ে তোমাকে আক্রমণ করে। তিনি জানান, ক্রিয়াটি ইয়ালমিযু ও ইয়ালমুযু দুইভাবেই বলা হয়, অর্থ কারও দোষ ধরা, খোঁচা দেওয়া। হামাযা শব্দেরও একই অর্থ। কুরতুবী কাতাদা থেকে আনেন, এর মানে তোমাকে আক্রমণ করে। হাসান থেকে আনেন, তোমার দোষ ধরে। আর নাহহাস থেকে আনেন, ভাষাবিদদের মত এই দুজনেরই মত।"
+          },
+          {
+            "en": "Mujahid read it differently. In at-Tabari he says yaruzuka, and in Ibn Jurayj's version, yaruzuka wa yas'aluka, tests you and asks of you; al-Baghawi explains yaruzuka as testing you. So the sides are fault-finding, held by Qatada and al-Hasan, and probing, held by Mujahid. Al-Qurtubi gathers further notes on the word: lamz in the language is fault-finding in secret, al-Jawhari traces it to signalling with the eye, and then, under 'it is said', lamz is to the face while hamz is behind the back.",
+            "bn": "মুজাহিদ অর্থ করেন ভিন্নভাবে। তাবারীর বর্ণনায় তিনি বলেন ইয়ারূযুকা, আর ইবন জুরাইজের বর্ণনায় ইয়ারূযুকা ওয়া ইয়াসআলুকা: তোমাকে পরখ করে, তোমার কাছে চায়। বাগাভী ইয়ারূযুকার অর্থ বলেন, তোমাকে যাচাই করে। তাহলে মত দাঁড়াল দুই দিকে। কাতাদা ও হাসানের মতে দোষ ধরা, মুজাহিদের মতে পরখ করে দেখা। কুরতুবী শব্দটি নিয়ে আরও কিছু কথা জড়ো করেন। ভাষায় লাময মানে গোপনে দোষ ধরা। জাওহারী এর মূল খুঁজে পান চোখ দিয়ে ইশারা করায়। তারপর 'বলা হয়' বলে আনেন: লাময মুখের ওপর, আর হাময পেছনে।"
+          },
+          {
+            "en": "At-Tabari cites a line of poetry that catches the word's sense: when I meet you, you show me a grin, and when I am absent, you are the fault-finder. Al-Baghawi records that Ya'qub read yalmuzuka wherever the word occurs. Al-Qurtubi also reports what the fault-finders claimed for themselves: that they were poor, so that he would give to them.",
+            "bn": "তাবারী একটি কবিতার পঙক্তি আনেন, যা শব্দটির ভাব ধরে রাখে: সামনে পড়লে তুমি আমাকে দাঁত বের করে হাসি দেখাও, আর আমি আড়ালে গেলেই তুমি দোষ খোঁজো। বাগাভী জানান, ইয়াকুব যেখানেই শব্দটি এসেছে সেখানেই পড়েছেন ইয়ালমুযুকা। কুরতুবী আরও জানান, দোষ ধরা লোকেরা নিজেদের সম্পর্কে কী দাবি করত: তারা গরিব, যাতে তিনি তাদের দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Man of Banu Tamim",
+          "bn": "বনু তামীমের এক লোক"
+        },
+        "p": [
+          {
+            "en": "The occasion the tafsirs lean on most is preserved in Sahih al-Bukhari 6933, from Abu Sa'id al-Khudri (RA). While the Prophet ﷺ was distributing something, ‘`Abdullah bin Dhil Khawaisira at-Tamimi came and said, \"Be just, O Allah's Messenger (ﷺ)!\" The Prophet (ﷺ) said, \"Woe to you! Who would be just if I were not?\" `Umar bin Al-Khattab said, \"Allow me to cut off his neck! \" The Prophet (ﷺ) said, \"Leave him, for he has companions, and if you compare your prayers with their prayers and your fasting with theirs, you will look down upon your prayers and fasting, in comparison to theirs.’",
+            "bn": "তাফসীরগুলো যে উপলক্ষের ওপর সবচেয়ে বেশি ভর দেয়, তা আছে সহীহ বুখারী ৬৯৩৩-এ, আবু সাঈদ খুদরী (রাঃ)-এর বর্ণনায়। নবী ﷺ কিছু একটা বণ্টন করছিলেন, তখন আবদুল্লাহ ইবন যিল খুওয়াইসিরা আত-তামীমী এসে বলল: ‘ইনসাফ করুন, হে আল্লাহর রসূল!’ তিনি বললেন: ‘তোমার সর্বনাশ হোক! আমি যদি ইনসাফ না করি, তবে কে করবে?’ উমর ইবনুল খাত্তাব বললেন: ‘আমাকে ছাড়ুন, ওর গর্দান উড়িয়ে দিই।’ তিনি বললেন: ‘ওকে ছেড়ে দাও। ওর কিছু সঙ্গী আছে, তাদের সলাতের পাশে তোমাদের কেউ নিজের সলাতকে তুচ্ছ ভাববে, তাদের সিয়ামের পাশে নিজের সিয়ামকে।’ (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The report goes on to describe those companions and their swift exit from the religion, and Abu Sa'id closes it by saying the verse came down about that very man. At-Tabari carries the same report through az-Zuhri, and al-Baghawi's chain runs through al-Bukhari. The names vary: another chain in al-Bukhari, 3610, calls the man Dhu l-Khuwaysira himself, and al-Qurtubi and al-Baghawi give his name as Hurqus ibn Zuhayr. Ibn Kathir says the Two Shaykhs, al-Bukhari and Muslim, narrated it, and places it at the sharing of the spoils of Hunayn.",
+            "bn": "বর্ণনাটি এরপর সেই সঙ্গীদের বিবরণ দেয়, দ্বীন থেকে তাদের দ্রুত বেরিয়ে যাওয়ার কথা বলে। শেষে আবু সাঈদ (রাঃ) জানান, আয়াতটি নাযিল হয়েছিল ঠিক ওই লোকটিকে নিয়েই। তাবারী একই বর্ণনা আনেন যুহরীর সূত্রে। বাগাভীর সনদ গেছে বুখারীর মধ্য দিয়েই। নাম নিয়ে অবশ্য ভিন্নতা আছে। বুখারীর আরেক সূত্রে, ৩৬১০ নম্বরে, লোকটিকে বলা হয়েছে স্বয়ং যুল খুওয়াইসিরা। কুরতুবী ও বাগাভী তার নাম বলেন হুরকূস ইবন যুহাইর। ইবন কাসীর বলেন, দুই শায়খ, বুখারী ও মুসলিম, ঘটনাটি বর্ণনা করেছেন। তিনি ঘটনাটিকে রাখেন হুনাইনের গনীমত বণ্টনের সময়ে।"
+          },
+          {
+            "en": "Other reports name someone else, and none has the connected chain of the Sahih report, so they are only mentioned here. Ibn Jurayj relays from Dawud ibn Abi 'Asim that a man of the Ansar objected; at-Tabari and Ibn Kathir carry it, but it names no Companion as its source. Qatada passes on, as something 'we were told', a bedouin's protest and sayings of the Prophet ﷺ that he does not trace; Al-Baghawi gives, from al-Kalbi and without a chain, a hypocrite named Abu l-Jawaz.",
+            "bn": "অন্য কিছু বর্ণনায় ভিন্ন লোকের নাম আছে। সহীহ বর্ণনার মতো অবিচ্ছিন্ন সনদ এগুলোর কোনোটির নেই, তাই এখানে কেবল উল্লেখ রইল। ইবন জুরাইজ দাউদ ইবন আবী আসিম থেকে আনেন, আপত্তি তুলেছিল আনসারের এক লোক। তাবারী ও ইবন কাসীর এটি এনেছেন, তবে এতে কোনো সাহাবির নাম সূত্র হিসেবে নেই। কাতাদা 'আমাদের জানানো হয়েছে' বলে এক বেদুইনের প্রতিবাদ আর নবী ﷺ-এর কিছু কথা আনেন, যার সূত্র তিনি দেখান না। বাগাভী কালবী থেকে, কোনো সনদ ছাড়াই, আবুল জাওয়ায নামে এক মুনাফিকের কথা আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Content Only When Given",
+          "bn": "পেলে খুশি, না পেলে রাগ"
+        },
+        "p": [
+          {
+            "en": "The second half of 9:58 carries the verdict. If they are given from it they are pleased, and if not, at once they are angry. At-Tabari draws the conclusion: what drove their faulting of you was not religion but anger on their own behalf, so if you gave them what pleased them they were pleased with you, and if not they were angry and found fault. Ibn Kathir says it in nearly the same words: they object not for the religion but for their own share, and their anger is for themselves.",
+            "bn": "৯:৫৮-এর দ্বিতীয় ভাগেই আসল রায়। সদাকা থেকে দেওয়া হলে তারা খুশি, না দেওয়া হলে সাথে সাথে রাগ। তাবারী এখান থেকে উপসংহার টানেন। তোমার দোষ ধরার পেছনে দ্বীন ছিল না, ছিল নিজেদের জন্য রাগ। খুশি হওয়ার মতো কিছু দিলে তারা তোমার উপর খুশি, না দিলে নারাজ, আর তখনই দোষ ধরা শুরু। ইবন কাসীর প্রায় একই ভাষায় বলেন: তারা আপত্তি তোলে দ্বীনের জন্য নয়, নিজের ভাগের জন্য, আর রাগও করে নিজেদেরই জন্য।"
+          },
+          {
+            "en": "As-Sa'di names what the objection lacked: it came from no sound purpose and no weighty opinion, and their only aim was to be given. The Muyassar draws the two moods: if a portion reached them they were pleased and fell silent; if none did, they grew angry with you and found fault. Al-Baghawi adds, under 'it is said', a finer cut of the same: given much, they rejoiced; given little, they were angry. Ibn Kathir also turns the charge around: those who cast suspicion on him were themselves the ones open to it.",
+            "bn": "আপত্তিটায় কী ছিল না, সা'দী তা বলে দেন: কোনো সৎ উদ্দেশ্য ছিল না, কোনো ভারী যুক্তিও না। তাদের একমাত্র লক্ষ্য ছিল কিছু পাওয়া। মুয়াসসার দুই মেজাজের ছবি আঁকে: ভাগ জুটলে খুশি হয়ে চুপ, না জুটলে তোমার উপর নারাজ আর দোষারোপ। বাগাভী 'বলা হয়' বলে এরই আরেকটু সূক্ষ্ম রূপ আনেন: বেশি পেলে আনন্দ, কম পেলে রাগ। ইবন কাসীর অভিযোগটা উল্টে দেন: যারা তাঁর উপর সন্দেহ ছড়াত, সন্দেহের যোগ্য আসলে ছিল তারাই।"
+          },
+          {
+            "en": "At-Tabari records from Ibn Zayd that the hypocrites said Muhammad gives it only to those he loves and favours nothing but his own wishes, and that Allah then told His Prophet and them, in 9:60, that the charity came from Allah and not from Muhammad. Between them, 9:59 shows what contentment would have sounded like, and Ibn Kathir calls it a verse of honourable conduct. As-Sa'di ends his comment with a saying he attributes to the Prophet ﷺ on the same theme, naming no collection; it is mentioned here, not quoted.",
+            "bn": "তাবারী ইবন যায়দ থেকে আনেন: মুনাফিকরা বলত, মুহাম্মাদ যাকে ভালোবাসে কেবল তাকেই দেয়, নিজের খেয়ালখুশি ছাড়া আর কিছু দেখে না। তখন আল্লাহ ৯:৬০ আয়াতে তাঁর নবীকে ও তাদেরকে জানিয়ে দিলেন, সদাকা আসে আল্লাহর পক্ষ থেকে, মুহাম্মাদের পক্ষ থেকে নয়। মাঝখানে ৯:৫৯ দেখায়, সন্তুষ্টির ভাষা কেমন হতো। ইবন কাসীর সেটিকে বলেন সম্মানজনক আদবের আয়াত। সা'দী তাঁর আলোচনা শেষ করেন নবী ﷺ-এর নামে বর্ণিত একটি কথা দিয়ে, একই বিষয়ে, কোনো সংকলনের নাম ছাড়া। কথাটির এখানে উল্লেখ রইল, উদ্ধৃতি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Share Sets the Verdict",
+          "bn": "ভাগ যখন রায় ঠিক করে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The two verses describe the hypocrites of the Prophet's ﷺ own time and name no one alive. They license nothing against any living person or community, and no one may be branded a hypocrite on their strength. In the Sahih report the Prophet ﷺ himself told 'Umar (RA) to leave the man alone. Al-Qurtubi and al-Baghawi call the objector the root of a later breakaway movement; that is a note of history about one man, not a label for anyone today.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এই দুই আয়াত নবী ﷺ-এর সময়ের মুনাফিকদের বর্ণনা দেয়। কোনো জীবিত মানুষের নাম এখানে নেই। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না, এর জোরে কাউকে মুনাফিক বলে দাগিয়ে দেওয়াও চলে না। সহীহ বর্ণনায় নবী ﷺ নিজেই উমর (রাঃ)-কে বলেছিলেন লোকটাকে ছেড়ে দিতে। কুরতুবী ও বাগাভী আপত্তিকারীকে পরের এক বিচ্ছিন্ন দলের মূল বলেছেন। এটা একজন মানুষকে নিয়ে ইতিহাসের একটি তথ্য, আজকের কারও গায়ে লাগানোর তকমা নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an raises a practical question: how could people whose disbelief was hidden receive charity at all? It answers that voluntary charity may go to a non-Muslim in any case, and that if obligatory zakah is meant, the hypocrites were given from it because they claimed to be Muslims and, their disbelief being hidden in their hearts, were treated as Muslims in this world.",
+            "bn": "মাআরিফুল কুরআন একটি বাস্তব প্রশ্ন তোলে: যাদের কুফর গোপন ছিল, তারা সদাকা পেত কী করে? উত্তর দেয় এভাবে: নফল সদাকা অমুসলিমকেও দেওয়া যায়। আর যদি ফরজ যাকাত বোঝানো হয়, তবু মুনাফিকরা তা পেত, কারণ তারা নিজেদের মুসলিম দাবি করত। কুফর তাদের অন্তরে লুকানো ছিল, তাই দুনিয়ার বিচারে তাদের সাথে মুসলিমের মতোই আচরণ করা হতো।"
+          },
+          {
+            "en": "The turn for the reader is as-Sa'di's. It is a state unfitting for a servant, he says, that his pleasure and anger should follow his worldly desire and corrupt aim; his desire ought rather to follow what pleases his Lord. The test is simple and uncomfortable. When I call a decision unjust, would the word survive if the decision had gone my way? And 9:57 adds its own question: where am I staying only because no door has opened yet?",
+            "bn": "পাঠকের জন্য মোড়টা সা'দীর কথায়। তিনি বলেন, বান্দার জন্য এটা মানায় না যে তার খুশি আর রাগ চলবে দুনিয়াবি খেয়াল আর খারাপ উদ্দেশ্যের পেছনে পেছনে। বরং তার খেয়ালই চলা উচিত রবের সন্তুষ্টির পেছনে। পরীক্ষাটা সহজ, তবে অস্বস্তিকর। কোনো সিদ্ধান্তকে যখন অন্যায় বলি, সিদ্ধান্তটা আমার পক্ষে গেলেও কি শব্দটা মুখে থাকত? আর ৯:৫৭ নিজের প্রশ্নটাও যোগ করে: কোথায় আমি শুধু এজন্য টিকে আছি যে কোনো দরজা এখনো খোলেনি?"
+          }
+        ]
+      }
+    ]
+  },
   "9:60": {
     "sections": [
       {

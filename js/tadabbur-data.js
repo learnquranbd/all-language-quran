@@ -44857,6 +44857,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What lasts is what is founded on fear of Allah and the search for His pleasure. Check the ground beneath your deeds before you build higher on them.",
     "lessonBn": "যা টিকে থাকে, তার ভিত আল্লাহর ভয় আর তাঁর সন্তুষ্টির খোঁজ। আমলের উপর আরও কিছু গড়ার আগে তার নিচের মাটিটা যাচাই করে নিন।"
+  },
+  "9:57-58": {
+    "reflectionEn": "Two portraits sit side by side. In the first, people living among the believers would bolt the moment they found a fort, a cave or any hole to crawl into, running like a horse that no bridle can turn. In the second, some of them fault the Messenger ﷺ over how the charity is shared: handed something, they are content; passed over, they are angry at once. The verse credits them with no principle they were defending. Their verdict on fairness rose and fell with their own portion. That is worth testing in myself. When I call a decision unjust, would I still call it so if it had gone my way? And where am I staying only because I have not yet found the door?",
+    "reflectionBn": "দুটি ছবি পাশাপাশি রাখা। প্রথম ছবিতে কিছু লোক মু'মিনদের মাঝেই থাকে, অথচ একটা দুর্গ, একটা গুহা বা ঢুকে পড়ার মতো কোনো গর্ত পেলেই সেদিকে ছুটত, লাগাম মানে না এমন ঘোড়ার মতো। দ্বিতীয় ছবিতে তাদেরই কেউ কেউ সদাকা বণ্টন নিয়ে রসূল ﷺ-এর দোষ ধরে। হাতে কিছু এলে খুশি, না এলে সাথে সাথে রাগ। তারা কোনো নীতি রক্ষা করছিল, এমন কথা আয়াতে নেই। ইনসাফ নিয়ে তাদের রায় ওঠানামা করত নিজের ভাগের সাথে সাথে। নিজেকে এখানে একবার যাচাই করে নেওয়া দরকার। কোনো সিদ্ধান্তকে যখন অন্যায় বলি, সেটা আমার পক্ষে গেলেও কি একই কথা বলতাম? আর কোথায় আমি শুধু এ কারণে টিকে আছি যে বেরোনোর দরজাটা এখনো খুঁজে পাইনি?",
+    "pointsEn": [
+      "The last time I called something unfair, was I the one who had lost out by it?",
+      "Would my opinion of someone's fairness change if their decision had gone my way?",
+      "When I criticise how something was shared out, am I asking for a principle or for a larger portion?",
+      "Where am I present in body only, staying in a place or a commitment because I have not yet found a way out?",
+      "Can I be content with what Allah has given me before I look at what others were given?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কোনো কিছুকে অন্যায় বলেছি, ক্ষতিটা কি আমারই হয়েছিল?",
+      "কারও সিদ্ধান্ত আমার পক্ষে গেলে কি তার ইনসাফ নিয়ে আমার ধারণাও বদলে যেত?",
+      "কোনো বণ্টনের সমালোচনা যখন করি, আমি কি একটা নীতি চাইছি, নাকি নিজের জন্য বড় ভাগ?",
+      "কোথায় আমি শুধু শরীরটা নিয়ে হাজির আছি? কোন জায়গা বা কোন দায়িত্বে টিকে আছি কেবল এজন্য যে বেরোনোর পথ এখনো পাইনি?",
+      "অন্যরা কী পেল তা দেখার আগেই আল্লাহ আমাকে যা দিয়েছেন, তাতে কি আমি সন্তুষ্ট থাকতে পারি?"
+    ],
+    "lessonEn": "Test your sense of fairness by asking whether it would survive getting what you wanted; contentment that depends on your own share was never about justice.",
+    "lessonBn": "নিজের ইনসাফবোধকে যাচাই করুন এই প্রশ্নে: যা চেয়েছিলেন তা পেয়ে গেলেও কি অভিযোগটা থাকত? যে সন্তুষ্টি কেবল নিজের ভাগের উপর ঝোলে, তা কখনো ইনসাফের প্রশ্ন ছিল না।"
   }
 };
 
