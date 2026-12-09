@@ -4195,6 +4195,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:60": {
+    "sections": [
+      {
+        "h": {
+          "en": "Turning to Those Who Harm",
+          "bn": "এবার যারা কষ্ট দেয় তাদের কথা"
+        },
+        "p": [
+          {
+            "en": "The verses just before this one are about harm: harm aimed at Allah and His Messenger in 33:57, harm done to believing men and women in 33:58, and in 33:59 the outer garment by which believing women would be known and not harmed. This verse turns to those doing the harming. As-Sa'di marks the turn: 'as for the people of evil, He has threatened them' with this verse. Ibn Kathir opens the same way: here Allah threatens the hypocrites, who show faith and hide disbelief.",
+            "bn": "এর ঠিক আগের আয়াতগুলোর বিষয় কষ্ট দেওয়া। ৩৩:৫৭ আয়াতে আল্লাহ ও তাঁর রসূলকে কষ্ট দেওয়ার কথা। ৩৩:৫৮ আয়াতে মুমিন নারী-পুরুষকে কষ্ট দেওয়ার কথা। আর ৩৩:৫৯ আয়াতে চাদরের কথা, যাতে মুমিন নারীদের চেনা যায় এবং কেউ তাদের উত্যক্ত না করে। এ আয়াত এবার মুখ ফেরায় যারা কষ্ট দিচ্ছে তাদের দিকে। সা'দী মোড়টা স্পষ্ট করে দেন: আর মন্দ লোকদের ব্যাপারে বলতে গেলে, আল্লাহ এ আয়াত দিয়ে তাদের হুমকি দিয়েছেন। ইবন কাসীরও শুরু করেন একইভাবে: এখানে আল্লাহ মুনাফিকদের সতর্ক করছেন, যারা ঈমান দেখায় আর কুফর লুকিয়ে রাখে।"
+          },
+          {
+            "en": "The verse names three: al-munafiqun, the hypocrites; alladhina fi qulubihim marad, those in whose hearts is disease; and, from the word irjaf, those who spread alarm fi l-madina, in the city. It sets a condition, la-in lam yantahi, if they do not cease, and answers it with a promise to the Prophet ﷺ, bound by an oath, and then: they will not be your neighbours in it except a little. The warning runs on into 33:61 and 33:62, and the commentators discuss what it entailed; this article stays with the words of this verse.",
+            "bn": "আয়াতটিতে তিনটি দলের নাম আছে: আল-মুনাফিকূন, অর্থাৎ মুনাফিকরা; আল্লাযীনা ফী কুলূবিহিম মারাদ, যাদের অন্তরে রোগ আছে; আর ইরজাফ শব্দ থেকে আসা নামটি, যারা ফিল মাদীনা, অর্থাৎ শহরে আতঙ্ক ছড়ায়। শর্তটি হলো লাইন লাম ইয়ানতাহি, যদি তারা বিরত না হয়। এর জবাবে আসে নবী ﷺ-এর প্রতি কসমে বাঁধা এক প্রতিশ্রুতি, তারপর: তারা সেখানে তোমার প্রতিবেশী হয়ে থাকতে পারবে না, অল্প কিছু ছাড়া। সতর্কবাণীটি ৩৩:৬১ ও ৩৩:৬২ পর্যন্ত গড়িয়েছে, আর তার তাৎপর্য নিয়ে তাফসীরকারেরা আলোচনা করেছেন। এ লেখা থাকছে এই আয়াতের শব্দগুলোর ভেতরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Names, One Company?",
+          "bn": "তিন নাম, একই দল?"
+        },
+        "p": [
+          {
+            "en": "Are these three groups or one? Al-Qurtubi reports that the people of tafsir hold the three descriptions to belong to a single thing. He brings Abu Razin's words: the hypocrites, those with disease in their hearts and the alarm-spreaders 'are one thing', that is, the same people combined all these traits. On this reading the 'and' between the names adds no new group. Al-Qurtubi calls it muqhama, inserted, and cites a line of verse in which four titles joined by 'and' all name one man.",
+            "bn": "এরা কি তিনটি আলাদা দল, নাকি একটিই? কুরতুবী জানান, তাফসীরবিদদের মত হলো, তিনটি বিশেষণই একই লোকদের। তিনি আবু রাযীনের কথা আনেন: মুনাফিকরা, যাদের অন্তরে রোগ আছে তারা, আর শহরে আতঙ্ক ছড়ানো লোকেরা, 'এরা একই'। অর্থাৎ এসব স্বভাব একই লোকেরা নিজেদের মধ্যে জড়ো করেছিল। এভাবে পড়লে নামগুলোর মাঝের 'ওয়া' (এবং) নতুন কোনো দল যোগ করে না। কুরতুবী একে বলেন মুকহামা, বাড়তি বসানো। প্রমাণে তিনি একটি কবিতার চরণ আনেন, যেখানে 'এবং' দিয়ে জোড়া চারটি উপাধি একজন মানুষেরই।"
+          },
+          {
+            "en": "Al-Qurtubi then gives the other view, introduced with 'it is said': among them were some who spread alarm, some who followed women for suspicion, and some who sowed doubt among the Muslims. That makes three kinds, not one. A further view he records joins only the first two: the hypocrites and those with disease are one thing named with two words. For this he points to the passage on the hypocrites at the opening of al-Baqara; within it, 2:10 speaks of a disease in their hearts.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' দিয়ে অন্য মতটি আনেন: তাদের কেউ আতঙ্ক ছড়াত, কেউ সন্দেহজনক মতলবে নারীদের পিছু নিত, আর কেউ মুসলিমদের মনে সংশয় ঢোকাত। তাহলে দল তিনটি, একটি নয়। আরেকটি মত তিনি উল্লেখ করেন, যা কেবল প্রথম দুটিকে এক করে: মুনাফিক আর যাদের অন্তরে রোগ, তারা একই লোক, শুধু দুই শব্দে বলা। এর সমর্থনে তিনি দেখান সূরা বাকারার শুরুতে মুনাফিকদের নিয়ে আলোচনাটি। তার মধ্যে ২:১০ আয়াতে তাদের অন্তরের রোগের কথাই এসেছে।"
+          },
+          {
+            "en": "At-Tabari relays from Ibn Zayd a reading close to the first: 'these are a kind of the hypocrites.' Those with disease, he says, are the people of zina among the hypocrites, who pursue women. He recited 33:32, which warns of 'he in whose heart is disease'. 'The hypocrites are ten kinds in Bara'a,' Ibn Zayd added, and this was one kind, with a disease 'concerning women'. The alarm-spreaders, he says, 'are the people of hypocrisy too'.",
+            "bn": "তাবারী ইবন যায়দ থেকে প্রথম মতের কাছাকাছি একটি ব্যাখ্যা আনেন: 'এরা মুনাফিকদেরই এক শ্রেণি।' তাঁর মতে যাদের অন্তরে রোগ, তারা মুনাফিকদের মধ্যে যিনায় আসক্ত লোক, যারা নারীদের পিছু নেয়। তিনি পড়েন ৩৩:৩২, যেখানে 'যার অন্তরে রোগ আছে' তার ব্যাপারে সতর্ক করা হয়েছে। ইবন যায়দ যোগ করেন, 'সূরা বারাআতে মুনাফিকরা দশটি শ্রেণিতে বিভক্ত।' এরা তাদের একটি শ্রেণি, যাদের রোগ 'নারীদের ব্যাপারে'। আর আতঙ্ক ছড়ানো লোকেরাও, তাঁর ভাষায়, 'মুনাফিকদেরই দল'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sickness of Doubt or Desire",
+          "bn": "সংশয়ের রোগ, না লালসার?"
+        },
+        "p": [
+          {
+            "en": "What is the disease? At-Tabari's own gloss is riba, an uneasy suspicion, 'from the desire for zina and the love of fujur', licentiousness,. His chains bring 'Ikrima: 'they are the zunat', those given to zina; Qatada: 'the desire for zina'; Abu Salih: 'the zunat'. Ibn Kathir gives 'Ikrima and others: they are the zunat 'here'. Al-Baghawi glosses fujur. In al-Qurtubi, 'Ikrima and Shahr ibn Hawshab say the same; Tawus says the verse came down 'concerning the matter of women'; Salama ibn Kuhayl, concerning 'the people of indecencies'. The meaning, al-Qurtubi notes, is close.",
+            "bn": "রোগটা কী? তাবারীর নিজের ব্যাখ্যা: রীবা, এক অস্বস্তিকর সন্দেহ, যা জন্মায় 'যিনার কামনা আর ফুজূরের প্রতি ভালোবাসা থেকে'। তাঁর সনদে ইকরিমা বলেন, 'এরা যিনাকারী'; কাতাদা বলেন, 'যিনার কামনা'; আবু সালিহ বলেন, 'যিনাকারী'। ইবন কাসীর ইকরিমা ও অন্যদের কথা আনেন: 'এখানে' এরা যিনাকারী। বাগাভী এর ব্যাখ্যা করেন ফুজূর, অর্থাৎ অনাচার। কুরতুবীতে ইকরিমা ও শাহর ইবন হাওশাব একই কথা বলেন। তাউস বলেন, আয়াতটি নাযিল হয়েছে 'নারীদের ব্যাপারে', আর সালামা ইবন কুহাইল বলেন, 'অশ্লীল কাজে লিপ্ত লোকদের ব্যাপারে'। কুরতুবী মন্তব্য করেন, অর্থগুলো কাছাকাছি।"
+          },
+          {
+            "en": "Other tafsirs read the word more widely. Al-Muyassar has shakk wa riba, doubt and suspicion, with nothing about desire. As-Sa'di joins the two: 'a disease of doubt or desire.' The word can hold a sickness of belief or of appetite; most of the early names above heard the second. None of these tafsirs offers a profile by which a reader could pick out the sick of heart in a crowd. The disease they describe sits in hearts, and no reader can see into a heart.",
+            "bn": "অন্য তাফসীরগুলো শব্দটিকে আরও বিস্তৃত করে পড়ে। মুয়াসসার বলে শাক্ক ও রীবা, সংশয় আর সন্দেহ, কামনার কোনো উল্লেখ সেখানে নেই। সা'দী দুটিকে মিলিয়ে বলেন, 'সংশয়ের রোগ অথবা কামনার রোগ'। ফলে শব্দটি বিশ্বাসের রোগও হতে পারে, প্রবৃত্তির রোগও। উপরে যে প্রথম যুগের নামগুলো এসেছে, তাঁদের বেশির ভাগ দ্বিতীয় অর্থটাই বুঝেছেন। তবে এ তাফসীরগুলোর কোনোটিই এমন কোনো ছক দেয় না, যা দিয়ে ভিড়ের মধ্যে কার অন্তরে রোগ তা চিনে ফেলা যায়। যে রোগের কথা তারা বলে, তার জায়গা অন্তরে, আর কারও অন্তরে উঁকি দেওয়ার সাধ্য কোনো পাঠকের নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground That Will Not Stay Still",
+          "bn": "যে মাটি স্থির থাকে না"
+        },
+        "p": [
+          {
+            "en": "The third name comes from irjaf, and al-Qurtubi traces it to rajafa. The earth rajafat when it moved and quaked; rajafan is violent agitation; and ar-rajjaf is a name for the sea, 'named for its agitation'. He quotes a poet on hosts who served meat each evening 'until the sun sets in the rajjaf'. One view he records calls irjaf 'the stirring of hearts'. The image is of news that does to a community what a tremor does to the ground: nothing is struck, yet nothing stays still.",
+            "bn": "তৃতীয় নামটি এসেছে ইরজাফ থেকে, আর কুরতুবী এর মূল খুঁজে পান রাজাফা ক্রিয়ায়। মাটি নড়ে উঠলে, কেঁপে উঠলে আরবরা বলে রাজাফাতিল আরদ। রাজাফান মানে প্রচণ্ড অস্থিরতা। আর আর-রাজ্জাফ সাগরের একটি নাম, 'তার অস্থিরতার কারণেই এ নাম'। এক কবির পঙক্তিও তিনি আনেন, যেখানে এমন অতিথিপরায়ণদের প্রশংসা আছে যারা প্রতি সন্ধ্যায় মাংস খাওয়াত, 'যতক্ষণ না সূর্য রাজ্জাফে ডুবে যায়'। একটি মতে ইরজাফ মানে 'অন্তরকে নাড়িয়ে দেওয়া'। ছবিটা এমন খবরের, যা একটি সমাজের সঙ্গে তাই করে যা ভূকম্পন করে মাটির সঙ্গে: কিছুই ভাঙে না, তবু কিছুই স্থির থাকে না।"
+          },
+          {
+            "en": "Al-Qurtubi gives two definitions. Ibn 'Abbas: irjaf is iltimas al-fitna, seeking out trial and discord. And: irjaf is spreading lies and falsehood so that people are grieved by them. Irjaf, he adds, is the singular of arajif, items of news, and 'they did irjaf in a matter' means they plunged into it. At-Tabari glosses the phrase as 'the people of irjaf in the city, with lies and falsehood'; al-Baghawi adds only 'with lies'. Between them they name both the falsehood and the aim of unsettling.",
+            "bn": "কুরতুবী দুটি সংজ্ঞা দেন। ইবন আব্বাস (রাঃ) বলেন, ইরজাফ হলো ইলতিমাসুল ফিতনা, অর্থাৎ ফিতনা খুঁজে বেড়ানো। আরেক সংজ্ঞায় ইরজাফ মানে মিথ্যা আর বাতিল কথা ছড়ানো, যাতে মানুষ দুশ্চিন্তায় পড়ে। তিনি আরও বলেন, ইরজাফ হলো আরাজীফের একবচন, অর্থাৎ খবরাখবর, আর 'কোনো বিষয়ে ইরজাফ করল' মানে তাতে মেতে উঠল। তাবারী অংশটির ব্যাখ্যা করেন 'শহরে মিথ্যা ও বাতিল কথা নিয়ে ইরজাফকারী লোকেরা'; বাগাভী শুধু যোগ করেন 'মিথ্যা দিয়ে'। সব মিলিয়ে সংজ্ঞাগুলো দুটো দিকই ধরে: খবরটা মিথ্যা, আর উদ্দেশ্য শ্রোতাকে অস্থির করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Raiding Parties Left",
+          "bn": "বাহিনী অভিযানে বেরোলে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi, and al-Qurtubi citing Qatada and others, give the same picture. When the Messenger's ﷺ raiding parties went out, some would put it about that the men had been killed or routed, and say, 'the enemy has come upon you.' In at-Tabari, Qatada calls irjaf 'the lie the people of hypocrisy used to spread', and quotes their line, 'numbers and arms have come against you.' Ibn Kathir has 'the enemies have come' and 'wars have come', and calls it 'a lie and a fabrication'. As-Sa'di describes them as those who frighten people with the enemy, talking of its numbers and strength and of the Muslims' weakness.",
+            "bn": "বাগাভী, আর কাতাদা ও অন্যদের বরাতে কুরতুবী, একই ছবি আঁকেন। রসূল ﷺ-এর ছোট ছোট বাহিনী অভিযানে বেরোলে কিছু লোক মানুষের মধ্যে রটিয়ে দিত, ওরা নিহত হয়েছে কিংবা হেরে গেছে। তারা বলত, 'শত্রু তোমাদের ঘাড়ের উপর এসে পড়েছে।' তাবারীর বর্ণনায় কাতাদা ইরজাফকে বলেন 'সেই মিথ্যা, যা মুনাফিকরা ছড়াত', আর তাদের বুলিও তুলে ধরেন: 'বিশাল লোকবল আর অস্ত্রশস্ত্র তোমাদের দিকে আসছে।' ইবন কাসীরের ভাষায় তারা বলত 'শত্রুরা এসে গেছে', 'যুদ্ধ এসে গেছে', আর তিনি একে বলেন 'মিথ্যা ও বানোয়াট'। সা'দী তাদের পরিচয় দেন এভাবে: যারা শত্রুর ভয় দেখায়, শত্রুর সংখ্যা আর শক্তির গল্প শোনায়, আর মুসলিমদের দুর্বলতার কথা বলে।"
+          },
+          {
+            "en": "Others add motives. Al-Baghawi brings al-Kalbi: they loved that indecency should spread among those who believe, and they broadcast the news, words drawn from 24:19. Under 'it is said', al-Qurtubi records that some said the people of the Suffa were unmarried men and were the ones who accosted women. He also records that some were Muslims who repeated false news out of love of fitna, and notes that among those who took part in the ifk there were Muslims who 'plunged in out of love of fitna'. On these reports the habit was not confined to hypocrites.",
+            "bn": "অন্যরা উদ্দেশ্যের কথাও যোগ করেন। বাগাভী কালবীর কথা আনেন: তারা চাইত মুমিনদের মধ্যে অশ্লীলতা ছড়িয়ে পড়ুক, আর খবর রটিয়ে বেড়াত। কথাটি নেওয়া ২৪:১৯ আয়াতের ভাষা থেকে। 'বলা হয়' দিয়ে কুরতুবী জানান, কেউ কেউ বলত সুফফাবাসীরা অবিবাহিত পুরুষ, নারীদের উত্যক্ত করে তারাই। তিনি এ-ও উল্লেখ করেন যে তাদের কেউ কেউ ছিল মুসলিম, যারা ফিতনার প্রতি ভালোবাসা থেকে মিথ্যা খবর বলে বেড়াত। তিনি আরও বলেন, ইফকের ঘটনায় যারা জড়িয়েছিল তাদের মধ্যেও কিছু মুসলিম ছিল, যারা 'ফিতনার প্রতি ভালোবাসা থেকে তাতে মেতে উঠেছিল'। এসব বর্ণনা অনুযায়ী অভ্যাসটা কেবল মুনাফিকদের মধ্যে সীমাবদ্ধ ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cease From What, Exactly?",
+          "bn": "বিরত হবে কিসের থেকে?"
+        },
+        "p": [
+          {
+            "en": "The verse says 'if they do not cease' and never says from what. As-Sa'di reads the silence as deliberate: the object is left unstated 'so that it takes in' every evil their own selves suggest, whisper and call them to. He lists some of it: hinting insults at Islam and its people, irjaf against the Muslims, weakening their strength, and accosting believing women with evil and indecency. Others supply an object. Al-Baghawi: if the hypocrites do not cease 'from their hypocrisy'. Ibn Kathir: if they do not cease 'from that, and return to the truth'.",
+            "bn": "আয়াত বলে 'যদি তারা বিরত না হয়', কিন্তু কিসের থেকে, তা বলে না। সা'দী এই নীরবতাকে উদ্দেশ্যমূলক বলে পড়েন। যে কাজ থেকে বিরত হতে হবে, তার উল্লেখ বাদ রাখা হয়েছে 'যাতে তা সবকিছুকে শামিল করে', যে মন্দের দিকে তাদের নফস তাদের ইঙ্গিত দেয়, কুমন্ত্রণা দেয় আর ডাকে। তার কিছু তিনি গুনিয়েও দেন: ইশারা-ইঙ্গিতে ইসলাম ও মুসলিমদের গালমন্দ, মুসলিমদের নিয়ে ইরজাফ, তাদের শক্তি দুর্বল করা, আর মুমিন নারীদের মন্দ ও অশ্লীল উদ্দেশ্যে উত্যক্ত করা। অন্যরা উহ্য অংশটি পূরণ করে দেন। বাগাভীর মতে, মুনাফিকরা যদি 'তাদের নিফাক থেকে' বিরত না হয়। ইবন কাসীরের মতে, যদি তারা 'এসব থেকে বিরত না হয় আর সত্যের দিকে ফিরে না আসে'।"
+          },
+          {
+            "en": "Al-Qurtubi draws a direct lesson: irjaf is haram, he says, because it involves idha'a, harm, so the verse shows that harming people by irjaf is forbidden. His word for harm shares its root with yu'dhuna, the verb for harming in 33:57 and 33:58. Ibn Kathir's 'and return to the truth' sets the other side beside it. The condition is a warning, and it is also a way back: whoever stops before the threat falls has done exactly what the verse asked of him.",
+            "bn": "কুরতুবী এখান থেকে সরাসরি একটি শিক্ষা বের করেন: ইরজাফ হারাম, কারণ তাতে ইযাআ, অর্থাৎ কষ্ট দেওয়া আছে। তাই আয়াতটি দেখায়, ইরজাফ দিয়ে মানুষকে কষ্ট দেওয়া নিষিদ্ধ। কষ্টের জন্য তিনি যে শব্দ ব্যবহার করেন, তার ধাতু আর ৩৩:৫৭ ও ৩৩:৫৮ আয়াতে কষ্ট দেওয়ার ক্রিয়া ইউযূনা-র ধাতু একই। ইবন কাসীরের 'সত্যের দিকে ফিরে আসা' কথাটি এর পাশে অন্য দিকটা তুলে ধরে। শর্তটি একদিকে সতর্কবাণী, অন্যদিকে ফেরার পথও। হুমকি নেমে আসার আগে যে থেমে যায়, আয়াত তার কাছে যা চেয়েছে সে ঠিক তাই করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Bound by Oath",
+          "bn": "কসমে বাঁধা প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "Lanughriyannaka bihim opens with an oath. Al-Qurtubi explains that its lam is the lam of an oath, the oath falling on it, and that the lam on in, 'if', at the head of the verse was added to prepare for it. Ibn 'Abbas, through 'Ali ibn Abi Talha, in at-Tabari and Ibn Kathir: 'We will surely give you power over them'; al-Muyassar says the same. Qatada: 'We will surely urge you against them', and in at-Tabari also, 'We will surely set you against them'.",
+            "bn": "লানুগরিয়ান্নাকা বিহিম কথাটি শুরু হয় কসম দিয়ে। কুরতুবী বুঝিয়ে বলেন, এর লাম হলো কসমের লাম, কসমটি এর উপরই পড়েছে। আর আয়াতের শুরুতে 'ইন' (যদি)-এর সঙ্গে যে লাম জুড়েছে, তা এই কসমের জন্য জমি তৈরি করতে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, তাবারী ও ইবন কাসীর দুজনের বর্ণনাতেই: 'আমি অবশ্যই তোমাকে তাদের উপর ক্ষমতা দেব।' মুয়াসসারও একই কথা বলে। কাতাদা বলেন, 'আমি অবশ্যই তোমাকে তাদের বিরুদ্ধে উসকে দেব', আর তাবারীতে তিনি এ-ও বলেন, 'আমি অবশ্যই তোমাকে তাদের বিরুদ্ধে দাঁড় করাব'।"
+          },
+          {
+            "en": "As-Suddi, in Ibn Kathir, reads the verb differently: 'We will surely inform you about them.' On his reading what is promised first is knowledge, so that what they hid would be made known to the Prophet ﷺ. The tafsirs record both senses without settling between them. Either way the speaker is Allah and the addressee is His Messenger. The promise is made to him directly, and it hands the reader no share in it.",
+            "bn": "সুদ্দী, ইবন কাসীরের বর্ণনায়, ক্রিয়াটি পড়েন অন্যভাবে: 'আমি অবশ্যই তোমাকে তাদের সম্পর্কে জানিয়ে দেব।' তাঁর পাঠে প্রথম প্রতিশ্রুতি জ্ঞানের, অর্থাৎ তারা যা লুকিয়ে রাখত, তা নবী ﷺ-কে জানিয়ে দেওয়া হবে। তাফসীরগুলো দুটি অর্থই লিখে রেখেছে, কোনোটির পক্ষে রায় দেয়নি। যেভাবেই পড়া হোক, বক্তা আল্লাহ আর সম্বোধিত তাঁর রসূল। প্রতিশ্রুতিটি সরাসরি তাঁকেই দেওয়া। এতে কোনো পাঠকের কোনো ভাগ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neighbours for a Little While",
+          "bn": "অল্প দিনের প্রতিবেশী"
+        },
+        "p": [
+          {
+            "en": "Thumma la yujawirunaka fiha: then they will not be your neighbours in it. 'In it', Qatada says in at-Tabari, means in Madinah, and Ibn Kathir and al-Qurtubi say the same. The verb shares its root with jar, neighbour, and al-Qurtubi draws from it that whoever lives with you in Madinah is your jar. The verse speaks of those it warns as neighbours of the Prophet ﷺ, a reminder that the alarm came from inside the city, not from the enemy outside it.",
+            "bn": "সুম্মা লা ইউজাবিরূনাকা ফীহা: তারপর তারা সেখানে তোমার প্রতিবেশী হয়ে থাকতে পারবে না। তাবারীর বর্ণনায় কাতাদা বলেন, 'সেখানে' মানে মদীনায়। ইবন কাসীর ও কুরতুবীও তাই বলেন। ক্রিয়াটির ধাতু আর জার (প্রতিবেশী) শব্দের ধাতু একই। কুরতুবী এখান থেকে বের করেন, মদীনায় যে তোমার সঙ্গে বাস করে, সে তোমার জার, তোমার প্রতিবেশী। আয়াতটি যাদের সতর্ক করছে, তাদের নবী ﷺ-এর প্রতিবেশী বলেই উল্লেখ করে। এতে মনে পড়ে, আতঙ্কটা এসেছিল শহরের ভেতর থেকে, বাইরের শত্রুর কাছ থেকে নয়।"
+          },
+          {
+            "en": "Illa qalila, 'except a little', is read two ways, and al-Qurtubi gives both as answers of al-Farra'. The first, which al-Farra' preferred, takes the word as a hal, describing their state: they will not be your neighbours except while few. Al-Qurtubi's text comments, 'and the matter was as He said, for they were only few.' The second reads it as time, a short while, qualifying a word left unstated. At-Tabari takes it as time, 'a little of the span and term', and al-Muyassar as 'a short time'.",
+            "bn": "ইল্লা কালীলা, 'অল্প ছাড়া', দুভাবে পড়া হয়, আর কুরতুবী দুটিকেই ফাররার দুই জবাব হিসেবে আনেন। প্রথমটি ফাররার নিজের কাছে বেশি পছন্দের। এতে শব্দটি 'হাল', অর্থাৎ তাদের অবস্থার বর্ণনা: তারা তোমার প্রতিবেশী থাকবে কেবল সংখ্যায় অল্প অবস্থায়। কুরতুবীর লেখায় মন্তব্যও আছে: 'আর ব্যাপারটা তেমনই হয়েছিল যেমন তিনি বলেছেন, কারণ তারা অল্পই ছিল।' দ্বিতীয় জবাবে শব্দটি সময় বোঝায়, অল্প কিছুকাল, আর তা একটি উহ্য শব্দের বিশেষণ। তাবারী একে সময় হিসেবেই নেন, 'মেয়াদ ও সময়ের অল্প কিছু', আর মুয়াসসার বলে 'অল্প সময়'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Warning Was Heard",
+          "bn": "সতর্কবাণী যখন কানে গেল"
+        },
+        "p": [
+          {
+            "en": "What came of the warning? Two reports suggest it did its work. Al-Qurtubi records, under 'it is said', that they did stop the irjaf, 'so he was not set against them'. At-Tabari relays from Qatada that the hypocrites had wanted to bring out the hypocrisy in their hearts; Allah threatened them with this verse, 'and when Allah threatened them with this verse, they concealed it and kept it secret.' On both reports the opening condition, if they do not cease, was met by ceasing.",
+            "bn": "সতর্কবাণীর ফল কী হলো? দুটি বর্ণনা বলে, তা কাজ করেছিল। কুরতুবী 'বলা হয়' দিয়ে উল্লেখ করেন, তারা ইরজাফ থেকে বিরত হয়েছিল, 'তাই তাঁকে তাদের বিরুদ্ধে লাগানো হয়নি'। তাবারী কাতাদা থেকে আনেন: মুনাফিকরা অন্তরের নিফাক প্রকাশ্যে আনতে চেয়েছিল, আল্লাহ এ আয়াত দিয়ে তাদের হুমকি দিলেন, 'আর আল্লাহ যখন এ আয়াত দিয়ে তাদের হুমকি দিলেন, তারা তা চেপে গেল, গোপন করে রাখল।' দুটি বর্ণনাতেই শুরুর শর্ত, যদি তারা বিরত না হয়, পূরণ হয়েছে বিরত হওয়ার মধ্য দিয়ে।"
+          },
+          {
+            "en": "This verse describes particular people in Madinah in the Prophet's ﷺ lifetime, and the warning in it was Allah's, addressed to His Messenger. It licenses nothing against any living person or community. It gives no reader the right to call a neighbour, a group, a party or a newspaper 'hypocrites' or 'rumour-mongers', and no warrant for any action against anyone. Hypocrisy and a diseased heart are hidden things. The tafsirs describe them, and none of them hands the reader a test to apply to other people.",
+            "bn": "এ আয়াত নবী ﷺ-এর জীবদ্দশায় মদীনার নির্দিষ্ট কিছু মানুষের বর্ণনা দেয়, আর এর সতর্কবাণী আল্লাহর, তাঁর রসূলকে উদ্দেশ করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো প্রতিবেশী, দল, রাজনৈতিক সংগঠন বা পত্রিকাকে 'মুনাফিক' বা 'গুজব রটনাকারী' বলার অধিকার এ আয়াত কোনো পাঠককে দেয় না, কারও বিরুদ্ধে কোনো পদক্ষেপ নেওয়ার ছাড়পত্রও দেয় না। নিফাক আর অন্তরের রোগ গোপন জিনিস। তাফসীরগুলো এদের বর্ণনা দেয়, কিন্তু অন্যের উপর খাটানোর মতো কোনো মাপকাঠি পাঠকের হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it, so none is quoted here. Before passing on news that frightens or shames, ask whether it is true and why you want to share it; al-Qurtubi's statement that irjaf is forbidden applies first to the reader's own tongue. A few verses on, 33:70 asks the believers for words that are straight. And when the word 'cease' reaches you, hear in it the chance to stop while stopping is all that is asked.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস জোড়েনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। ভয় ধরানো বা কাউকে লজ্জায় ফেলা খবর আরেকজনকে দেওয়ার আগে নিজেকে জিজ্ঞেস করুন: এটা কি সত্য, আর আমি কেন এটা ছড়াতে চাই? ইরজাফ হারাম, কুরতুবীর এ কথা সবার আগে খাটে নিজের জিভের উপর। কয়েক আয়াত পরে ৩৩:৭০ মুমিনদের কাছে চায় সোজা, সঠিক কথা। আর 'বিরত হও' ডাকটি যখন আপনার কানে পৌঁছায়, তখন তাতে শুনুন থামার সুযোগ, যতক্ষণ থামাটুকুই কেবল চাওয়া হচ্ছে।"
+          }
+        ]
+      }
+    ]
+  },
   "33:63": {
     "sections": [
       {

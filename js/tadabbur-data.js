@@ -51569,6 +51569,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard your tongue about Allah, His decree and His Messenger ﷺ, never belittle what they honour, and let the blessings you send on the Prophet ﷺ show in how you speak of him.",
     "lessonBn": "আল্লাহ, তাঁর ফয়সালা আর তাঁর রাসূল ﷺ সম্পর্কে জিহ্বা সামলে রাখুন। তাঁরা যা সম্মানিত করেছেন তা কখনো তুচ্ছ করবেন না। আর নবী ﷺ-এর উপর পড়া দরুদ যেন তাঁর সম্পর্কে আপনার কথাবার্তায় ফুটে ওঠে।"
+  },
+  "33:60": {
+    "reflectionEn": "Picture a city with its fighters away on campaign. At home a few voices go round the streets: they have been killed, they have been routed, the enemy is on its way. The verse names such voices alongside the hypocrites and those whose hearts are sick, and it opens with a condition rather than a verdict: if they do not cease. Stopping is the first thing it asks. It speaks of particular people in Madinah in its own time, and hands nobody a label to pin on others now. The mirror is mine. When frightening news reaches me unchecked, do I pass it along? And when I am told to stop, do I hear a door still open?",
+    "reflectionBn": "এমন এক শহরের কথা ভাবুন, যার যোদ্ধারা অভিযানে বাইরে গেছে। ঘরে থেকে যাওয়া কয়েকজন পথে পথে কথা ছড়ায়: ওরা মারা পড়েছে, ওরা হেরে পালিয়েছে, শত্রু এই এল বলে। আয়াতটি এমন লোকদের কথা বলে মুনাফিকদের সঙ্গে, আর যাদের অন্তরে রোগ আছে তাদের সঙ্গে। তবে শুরুতে সে রায় শোনায় না, শোনায় একটা শর্ত: যদি তারা বিরত না হয়। প্রথম দাবিটাই তাই থামা। আয়াতটি তার নিজের সময়ের মদীনার নির্দিষ্ট কিছু মানুষের কথা বলে। আজ কারও গায়ে এ তকমা সেঁটে দেওয়ার অধিকার সে কাউকে দেয় না। আয়নাটা আমার নিজের সামনে। যাচাই না হওয়া ভয়ের খবর হাতে এলে আমি কি তা আরেকজনের দিকে বাড়িয়ে দিই? আর থামতে বলা হলে আমি কি টের পাই যে দরজাটা এখনো খোলা?",
+    "pointsEn": [
+      "When alarming news reaches me before anyone has checked it, what do I do with it, and how quickly?",
+      "Is there a story I have enjoyed repeating because it frightened people or shamed someone?",
+      "What has my conscience, or Allah's word, told me to stop, and what am I still waiting for?",
+      "When I read about the hypocrites, do I first look for them among others, or for their traits in myself?",
+      "What kind of neighbour am I to the people whose streets and gatherings I share?"
+    ],
+    "pointsBn": [
+      "কেউ যাচাই করার আগেই ভয়ের খবর আমার কাছে পৌঁছালে আমি তা নিয়ে কী করি, আর কত তাড়াতাড়ি করি?",
+      "এমন কোনো কাহিনি কি আছে, যা আমি বারবার বলে মজা পেয়েছি, কারণ তা মানুষকে ভয় পাইয়েছে বা কাউকে লজ্জায় ফেলেছে?",
+      "আমার বিবেক কিংবা আল্লাহর কালাম আমাকে কোন জিনিসটা থামাতে বলেছে, আর আমি এখনো কিসের অপেক্ষায় আছি?",
+      "মুনাফিকদের কথা পড়ার সময় আমি কি আগে অন্যদের মধ্যে তাদের খুঁজি, নাকি নিজের ভেতরে তাদের স্বভাব খুঁজি?",
+      "যাদের সঙ্গে একই পথ আর একই মজলিস ভাগ করে নিই, তাদের কাছে আমি কেমন প্রতিবেশী?"
+    ],
+    "lessonEn": "Stop spreading news that frightens or shames before it is checked, and while the call to cease still stands, answer it; look for these traits in yourself, never pin them on others.",
+    "lessonBn": "যাচাইয়ের আগে ভয় ধরানো বা কাউকে লজ্জায় ফেলা খবর ছড়ানো বন্ধ করুন। থামার ডাক যতক্ষণ খোলা, ততক্ষণে সাড়া দিন। এসব স্বভাব নিজের ভেতরে খুঁজুন, কখনো অন্যের গায়ে সেঁটে দেবেন না।"
   }
 };
 
