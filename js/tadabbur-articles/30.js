@@ -1483,6 +1483,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:24-25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Signs, Then Their Sum",
+          "bn": "পাঁচ নিদর্শন, তারপর সারকথা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an counts the lightning and the rain of 30:24 as the fifth sign of divine omnipotence in this passage, and the standing of heaven and earth in 30:25 as the sixth. The run opened at 30:20 and went on through 30:21 and 30:22. Just before these verses, 30:23 named your sleep by night and day and your seeking of His bounty, signs for a people who listen. Right after them, 30:26 gathers everything in: to Him belongs whoever is in the heavens and the earth, and all are devoutly obedient to Him.",
+            "bn": "মাআরিফুল কুরআন এই অংশে আল্লাহর কুদরতের নিদর্শনগুলো গুনে গুনে দেখায়। তার হিসাবে ৩০:২৪ আয়াতের বিদ্যুৎ আর বৃষ্টি পঞ্চম নিদর্শন, আর ৩০:২৫ আয়াতে আসমান ও জমিনের টিকে থাকা ষষ্ঠ। ধারাটা শুরু হয়েছিল ৩০:২০ আয়াতে, তারপর এগিয়েছে ৩০:২১ ও ৩০:২২ আয়াত হয়ে। ঠিক আগে ৩০:২৩ বলেছে রাতে ও দিনে তোমাদের ঘুম আর তাঁর অনুগ্রহ তালাশের কথা, যারা শোনে তাদের জন্য নিদর্শন। আর ঠিক পরে ৩০:২৬ সবকিছু এক জায়গায় এনে দেয়: আসমান ও জমিনে যে আছে সবাই তাঁর, সবাই তাঁর অনুগত।"
+          },
+          {
+            "en": "Ma'arif makes a further claim about the shape of the whole run: the sixth sign is in fact the sum and substance of the five before it, and those five were revealed to explain and elaborate it. On that reading, the passage moves from the body, the home, the tongue, the night and the weather toward one conclusion: everything that stands, stands by a command, and that command will one day call. The closings shift as well. The listening of 30:23 gives way here to ya'qilun, a people who use reason.",
+            "bn": "গোটা ধারাটা নিয়ে মাআরিফুল কুরআন আরও একটা কথা বলে। ষষ্ঠ নিদর্শনটি আসলে আগের পাঁচটির সারকথা, আর ওই পাঁচটি নাযিল হয়েছে এটিকেই ব্যাখ্যা করতে, খুলে বলতে। এভাবে পড়লে ধারাটা মানুষের দেহ, ঘর, ভাষা, রাত আর আবহাওয়া পেরিয়ে একটি সিদ্ধান্তে গিয়ে থামে। যা কিছু টিকে আছে, একটি হুকুমেই টিকে আছে, আর সেই হুকুম একদিন ডাক দেবে। আয়াতের শেষ কথাগুলোও বদলায়। ৩০:২৩ শেষ হয়েছিল শোনার কথায়, আর এখানে আসে ইয়া'কিলূন: যারা বুদ্ধি খাটায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Shows You First",
+          "bn": "আগে তিনি দেখান"
+        },
+        "p": [
+          {
+            "en": "The opening is unusual. Earlier in the run, of His signs leads into a noun or into an, that; here it runs straight into a verb, yurikum, He shows you. At-Tabari reports the grammarians' views. A Basran held that an is left out because the sense shows it; a Kufan made min stand for an omitted noun, of His signs is a sign He shows you, or read the order as He shows you the lightning, of His signs. His own verdict: min here means some of, so it points to the missing noun and the Arabs drop the noun with it.",
+            "bn": "আয়াতের শুরুটা একটু ব্যতিক্রমী। এ ধারায় এতক্ষণ 'ওয়া মিন আয়াতিহী'র পরে এসেছে কোনো নাম-শব্দ, নয়তো 'আন' (যে)। এখানে সরাসরি একটি ক্রিয়া: ইউরীকুম, তিনি তোমাদের দেখান। তাবারী ব্যাকরণবিদদের মত তুলে ধরেন। বসরার এক ব্যাকরণবিদের মতে 'আন' বাদ পড়েছে, কারণ অর্থ থেকেই তা বোঝা যায়। কূফার এক ব্যাকরণবিদের মতে 'মিন' একটি উহ্য নাম-শব্দের জায়গা নিয়েছে: তাঁর নিদর্শনের মধ্যে একটি নিদর্শন, যা দিয়ে তিনি দেখান। অথবা বাক্যটা এভাবে সাজানো: তিনি তোমাদের বিদ্যুৎ দেখান, তাঁর নিদর্শনের মধ্য থেকে। তাবারীর নিজের রায়: 'মিন' এখানে অংশ বোঝায়, তাই উহ্য শব্দের দিকে ইঙ্গিত সে নিজেই করে, আর আরবরা তার সঙ্গে শব্দটি ফেলে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi lists the same possibilities, cites a line by Tarafa that drops an in the same way, and adds az-Zajjaj's reading, which makes the verse one sentence joined to another. As-Sa'di then reads the verse in the order the weather keeps. Of His signs, he says, is that He sends down on you the rain by which lands and servants live, and before it falls He shows you its forerunners, thunder and lightning, which are feared and hoped in. The verse keeps the same order: the showing comes before the sending down.",
+            "bn": "কুরতুবীও একই সম্ভাবনাগুলো উল্লেখ করেন। 'আন' এভাবে বাদ দেওয়ার নজির হিসেবে তিনি তারাফার একটি পঙক্তি আনেন, আর যাজ্জাজের মতটি যোগ করেন: এখানে এক বাক্যের সঙ্গে আরেক বাক্য জুড়ে দেওয়া হয়েছে। সা'দী আবার আয়াতটি পড়েন আবহাওয়ার নিজের ক্রমে। তাঁর ভাষায়, তাঁর নিদর্শনের মধ্যে আছে এই যে তিনি তোমাদের উপর বৃষ্টি নামান, যাতে জনপদ আর বান্দারা প্রাণ পায়। আর নামার আগে দেখান তার অগ্রদূত, মেঘের গর্জন আর বিদ্যুৎ, যা দেখে ভয়ও হয়, আশাও জাগে। আয়াতের ক্রমও তাই: আগে দেখানো, পরে নামানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Fear, Whose Hope",
+          "bn": "কার ভয়, কার আশা"
+        },
+        "p": [
+          {
+            "en": "Khawfan wa-tama'an, in fear and in hope: the commentators name the objects of the two feelings in several ways. Qatada, whose reading at-Tabari makes his own and al-Qurtubi and al-Baghawi also carry, splits them between people, fear for the traveller and hope for the resident. Ad-Dahhak, in al-Qurtubi, splits them by outcome: fear of thunderbolts, hope of rain, and the Muyassar says the same. Yahya ibn Sallam, also in al-Qurtubi, places both in the field: fear that hail will ruin the crops, hope that rain will bring the crops to life.",
+            "bn": "খাওফান ওয়া তামাআন, ভয় আর আশা। এই দুই অনুভূতি ঠিক কী নিয়ে, তাফসীরকারেরা তা কয়েকভাবে বলেছেন। কাতাদা দুটোকে ভাগ করেন মানুষ ধরে: ভয় মুসাফিরের জন্য, আশা ঘরে থাকা মানুষের জন্য। তাবারী এই ব্যাখ্যাকেই নিজের করে নিয়েছেন, কুরতুবী আর বাগাভীও এটি এনেছেন। দাহহাকের কথা কুরতুবী আনেন, তিনি ভাগ করেন পরিণতি ধরে: ভয় বজ্রপাতের, আশা বৃষ্টির। মুয়াসসারও তা-ই বলে। কুরতুবীতেই ইয়াহইয়া ইবন সাল্লামের মত আছে, যিনি দুটোকেই ক্ষেতে নিয়ে যান: ভয়, শিলা পড়ে ফসল নষ্ট হবে। আশা, বৃষ্টি এসে ফসলে প্রাণ ফেরাবে।"
+          },
+          {
+            "en": "Ibn Kathir reads the fear as fear of what may follow the flash, rains that do harm or thunderbolts that destroy, and the hope as hope in its gleam and in the rain people need. Ma'arif al-Qur'an keeps both inside one flash: a risk of its striking, and so of destruction, and at the same moment hope of the rain that follows. Traveller or farmer, thunderbolt or hail, the verse itself names only the two feelings and leaves their objects open. The readings are best held side by side, none of them ranked above the others.",
+            "bn": "ইবন কাসীরের মতে ভয়টা চমকের পরে যা আসতে পারে তার: ক্ষতি করা বৃষ্টি, কিংবা ধ্বংস করা বজ্রপাত। আর আশাটা তার ঝলকে, আর মানুষের যে বৃষ্টির দরকার তাতে। মাআরিফুল কুরআন দুটোকেই একটি চমকের ভেতরে রাখে। তাতে আঘাত হানার ঝুঁকি আছে, তাই ধ্বংসেরও। আবার একই মুহূর্তে পরে বৃষ্টি আসার আশাও আছে। মুসাফির হোক বা কৃষক, বজ্রপাত হোক বা শিলা, আয়াত নিজে শুধু দুই অনুভূতির নাম নেয়, কিসের ভয় আর কিসের আশা তা খোলা রাখে। তাই এ ব্যাখ্যাগুলো পাশাপাশি রাখাই ভালো, কোনোটাকে অন্যগুলোর উপরে না তুলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lightning That Brings No Rain",
+          "bn": "যে বিদ্যুতে বৃষ্টি নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi keeps one more reading, from Ibn Bahr, and it moves the fear somewhere new. The fear is that the lightning is barq khullab, a flash that brings no rain; the hope is that it does rain. He cites a poet: let your lightning not be a barren lightning, for the best lightning is the one that has rain with it. Another poet says he went down to the watering places with no provision except his reckoning on the lightning of the clouds. On this reading the danger is not the bolt but the disappointment.",
+            "bn": "কুরতুবী আরও একটি ব্যাখ্যা রেখেছেন ইবন বাহরের কাছ থেকে, আর তাতে ভয়টা সরে যায় নতুন জায়গায়। ভয় এই যে, বিদ্যুৎটা হয়তো 'বারকুন খুল্লাব', এমন চমক যার পেছনে বৃষ্টি নেই। আশা এই যে, এবার বৃষ্টি হবে। তিনি এক কবির পঙক্তি আনেন: তোমার বিদ্যুৎ যেন ফাঁকা বিদ্যুৎ না হয়, সেরা বিদ্যুৎ তো সেটাই যার সঙ্গে বৃষ্টি আছে। আরেক কবি বলেন, তিনি পানির ঘাটে গেছেন কোনো পাথেয় ছাড়াই, সম্বল শুধু মেঘের বিদ্যুৎ দেখে গুনে রাখা ভরসা। এ পাঠে বিপদটা বজ্রপাতে নয়, আশাভঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi explains the word. Khullab lightning is the kind with no rain in it, as if it deceives, and so a person who promises and does not deliver is told: you are nothing but khullab lightning. The word is also used, he notes, for a cloud with no rain in it. On this reading the sign says something about hope itself. A flash can promise, but only the One who sends down water from the sky fulfils. Hope that rests on the flash can be let down; hope that rests on Him rests where it belongs.",
+            "bn": "শব্দটার মানে কুরতুবী খুলে বলেন। খুল্লাব বিদ্যুৎ মানে যাতে বৃষ্টি নেই, যেন সে ধোঁকা দেয়। তাই কেউ কথা দিয়ে কথা না রাখলে তাকে বলা হয়: তুমি তো খুল্লাব বিদ্যুৎ ছাড়া কিছু নও। তিনি এটাও জানান, বৃষ্টিহীন মেঘকেও খুল্লাব বলা হয়। এ পাঠে নিদর্শনটি আশা সম্পর্কেই কিছু শেখায়। চমক কথা দিতে পারে, কিন্তু কথা রাখেন একমাত্র তিনিই, যিনি আকাশ থেকে পানি নামান। চমকের উপর রাখা আশা ভেঙে যেতে পারে। তাঁর উপর রাখা আশা ঠিক জায়গাতেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain on Worn-Out Ground",
+          "bn": "জীর্ণ মাটিতে বৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "Then wa-yunazzilu mina s-sama'i ma'an, and He sends down water from the sky, fa-yuhyi bihi l-arda ba'da mawtiha, and by it gives life to the earth after its death. At-Tabari explains the earth's death as its drought and its wearing away: the rain brings the dead land to life, so it sprouts and its crops come out. Al-Baghawi has after its dryness and barrenness, and the Muyassar after its drought and parching. The same words, giving life to the earth after its death, already stood in 30:19, followed there by and thus you will be brought out.",
+            "bn": "তারপর: ওয়া ইউনাযযিলু মিনাস সামায়ি মাআন, তিনি আকাশ থেকে পানি নামান, ফা ইউহয়ী বিহিল আরদা বা'দা মাওতিহা, আর তা দিয়ে জমিনকে তার মৃত্যুর পর জীবিত করেন। তাবারীর ব্যাখ্যায় জমিনের মৃত্যু মানে খরা আর ক্ষয়ে যাওয়া। বৃষ্টি মরা মাটিকে বাঁচিয়ে তোলে, তাতে অঙ্কুর গজায়, ফসল বেরিয়ে আসে। বাগাভী বলেন শুকিয়ে যাওয়া আর অনুর্বর হয়ে পড়ার পর, মুয়াসসার বলে খরা আর শুষ্কতার পর। জমিনকে তার মৃত্যুর পর জীবিত করার এই কথাটা ৩০:১৯ আয়াতেও এসেছে, আর সেখানে পরের কথাটি ছিল: এভাবেই তোমাদের বের করা হবে।"
+          },
+          {
+            "en": "Ibn Kathir draws that conclusion here too. The earth was lifeless, with nothing growing in it; then the water reached it, and he quotes 22:5: it stirs and swells and puts forth every lovely kind. In that, he says, is a clear sign and proof of the Return and of the Hour's coming. As-Sa'di finds several things shown at once: His goodness reaching everyone, the breadth of His knowledge, the perfection of His making, the greatness of His wisdom, and that He gives life to the dead as He gave life to the earth after its death.",
+            "bn": "ইবন কাসীর এখানেও সেই সিদ্ধান্তই টানেন। জমিন ছিল প্রাণহীন, কিছুই জন্মাত না। তারপর পানি পৌঁছাল, আর তিনি ২২:৫ উদ্ধৃত করেন: তা আন্দোলিত হয়, ফুলে ওঠে, আর সব রকমের সুন্দর উদ্ভিদ উৎপন্ন করে। তাঁর মতে এতে পুনরুত্থান আর কিয়ামত কায়েম হওয়ার স্পষ্ট নিদর্শন ও প্রমাণ আছে। সা'দী এখানে একসঙ্গে কয়েকটি জিনিস দেখতে পান: সবার কাছে পৌঁছানো তাঁর অনুগ্রহ, তাঁর জ্ঞানের বিস্তার, তাঁর সৃষ্টির নিখুঁত গড়ন, তাঁর হিকমতের মহত্ত্ব। আর এটাও যে, তিনি মৃতকে জীবিত করেন, যেমন জমিনকে তার মৃত্যুর পর জীবিত করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping What the Eye Saw",
+          "bn": "দেখাটুকু ধরে রাখা"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayatin li-qawmin ya'qilun: in that are signs for a people who use reason. At-Tabari calls them lessons and evidences for those who understand from Allah His proofs. The Muyassar names what they prove, His complete power, His great wisdom and His kindness, for everyone with a mind that guides him. Ma'arif al-Qur'an says the mysteries of lightning and rain, and of the growth that follows, are grasped by those with intellect. As-Sa'di gives the fullest account: minds that grasp what they hear and see, keep it, and infer from it what it was made to point to.",
+            "bn": "ইন্না ফী যালিকা লা আয়াতিল লি কাওমিই ইয়া'কিলূন: যারা বুদ্ধি খাটায়, তাদের জন্য এতে অবশ্যই নিদর্শন আছে। তাবারী এগুলোকে বলেন শিক্ষা আর প্রমাণ, তাদের জন্য যারা আল্লাহর কাছ থেকে তাঁর দলিলগুলো বোঝে। মুয়াসসার জানায় এগুলো কী প্রমাণ করে: তাঁর পূর্ণ কুদরত, তাঁর মহান হিকমত আর তাঁর অনুগ্রহ, যার এমন বুদ্ধি আছে যা তাকে পথ দেখায় তার জন্য। মাআরিফুল কুরআন বলে, বিদ্যুৎ আর বৃষ্টির রহস্য, আর তার পরে গজিয়ে ওঠা সবুজের রহস্য, বুদ্ধিমানরাই বোঝে। সবচেয়ে পূর্ণ বিবরণ সা'দীর: এমন বুদ্ধি, যা শোনা ও দেখা জিনিস বোঝে, মনে ধরে রাখে, আর তা থেকে সেই সত্যে পৌঁছায় যার দিকে ইশারা করতেই জিনিসটা বানানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held in Place by a Command",
+          "bn": "এক হুকুমে স্থির"
+        },
+        "p": [
+          {
+            "en": "Wa-min ayatihi an taquma s-sama'u wa-l-ardu bi-amrihi: and of His signs is that the heaven and the earth stand by His command. At-Tabari reads it as one of His proofs of His power over whatever He wills: heaven and earth stand by His command, in submission and obedience to Him, without pillars that you see. Qatada, in at-Tabari, says they stood by His command without pillars, and al-Baghawi reports the same from Ibn Mas'ud. Al-Baghawi adds, under it is said, that their standing continues by His command.",
+            "bn": "ওয়া মিন আয়াতিহী আন তাকূমাস সামাউ ওয়াল আরদু বি আমরিহী: তাঁর নিদর্শনের মধ্যে আছে এই যে, আসমান ও জমিন তাঁর হুকুমে দাঁড়িয়ে আছে। তাবারীর পাঠে এটি তাঁর একটি দলিল, যা দেখায় তিনি যা চান তা-ই করতে পারেন। আসমান আর জমিন তাঁর হুকুমে দাঁড়িয়ে, তাঁর প্রতি বিনীত ও অনুগত হয়ে, এমন কোনো খুঁটি ছাড়া যা তোমরা দেখো। তাবারীতে কাতাদা বলেন, দুটোই তাঁর হুকুমে খুঁটি ছাড়া দাঁড়িয়েছে। বাগাভী একই কথা আনেন ইবন মাসঊদ (রাঃ) থেকে। বাগাভী 'বলা হয়' বলে আরও যোগ করেন: তাদের এই দাঁড়িয়ে থাকা টিকে আছে তাঁর হুকুমেই।"
+          },
+          {
+            "en": "Al-Qurtubi gives three glosses of bi-amrihi: by His power, holding them without pillars; by His management and wisdom, holding them for the good of creation; or by His leave. Then he adds: and the meaning is one. The Muyassar and as-Sa'di describe the standing as settled and firm: the earth has not quaked and the sky has not fallen on the earth. Ibn Kathir sets the verse beside 22:65 and 35:41 and glosses it as standing firm by His command to them and His subjecting of them. He also relays, without a chain, that 'Umar (RA) used this verse's wording in his emphatic oaths.",
+            "bn": "বি আমরিহী কথাটির তিনটি ব্যাখ্যা দেন কুরতুবী: তাঁর কুদরতে, যা দিয়ে তিনি খুঁটি ছাড়াই এ দুটোকে ধরে রাখেন। অথবা তাঁর পরিচালনা আর হিকমতে, সৃষ্টির কল্যাণের জন্য ধরে রাখেন। অথবা তাঁর অনুমতিতে। তারপর বলেন: অর্থ একই। মুয়াসসার আর সা'দী এই দাঁড়িয়ে থাকাকে বলেন স্থির ও অটল থাকা: জমিন কেঁপে ওঠেনি, আকাশ জমিনের উপর ভেঙে পড়েনি। ইবন কাসীর আয়াতটিকে ২২:৬৫ ও ৩৫:৪১ আয়াতের পাশে রাখেন, আর বলেন, এ দুটো তাঁর হুকুমে আর তাঁর বশে রাখায় অটল দাঁড়িয়ে আছে। তিনি কোনো সনদ ছাড়া এটাও জানান যে উমর (রাঃ) জোর দিয়ে কসম খাওয়ার সময় এই আয়াতের শব্দ ব্যবহার করতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Once, Out at Once",
+          "bn": "এক ডাকেই বেরিয়ে আসা"
+        },
+        "p": [
+          {
+            "en": "Thumma idha da'akum da'watan mina l-ardi idha antum takhrujun: then when He calls you with one call from the earth, at once you come out. The words from the earth can attach to the call or to the coming out, and the sources name both. Ibn 'Abbas, in al-Baghawi, glosses them as from the graves, set beside the call. Al-Baghawi then says most scholars take the meaning as: when He calls you with one call, you come out from the earth. At-Tabari's wording runs that way, and he cites ad-Dahhak saying of you come out: from the earth.",
+            "bn": "সুম্মা ইযা দাআকুম দা'ওয়াতাম মিনাল আরদি ইযা আনতুম তাখরুজূন: তারপর যখন তিনি তোমাদের মাটি থেকে একটি ডাক দেবেন, তখনই তোমরা বেরিয়ে আসবে। 'মাটি থেকে' কথাটা ডাকের সঙ্গেও যুক্ত হতে পারে, বেরিয়ে আসার সঙ্গেও। দুটো মতই সূত্রগুলোতে আছে। বাগাভীতে ইবন আব্বাস (রাঃ) ডাকের পাশে এর অর্থ করেন 'কবর থেকে'। তারপর বাগাভী জানান, বেশির ভাগ আলিমের মতে অর্থটা এই: তিনি যখন তোমাদের একটি ডাক দেবেন, তোমরা মাটি থেকে বেরিয়ে আসবে। তাবারীর ভাষাও এ পথে চলে, আর তিনি দাহহাকের কথা আনেন, যিনি 'তোমরা বেরিয়ে আসবে' প্রসঙ্গে বলেছেন: মাটি থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi reads the verse for its speed. He who did all these things can raise you from your graves, and what is meant is how fast it happens, with no pause and no lingering, as whoever is called by a caller who must be obeyed answers him. He quotes a poet: I called Kulayb by his name, and it was as if I had called the top of a mountain, or quicker still, meaning the echo, or a rock set rolling. Of the two idhas, he notes, the first is conditional and the second marks a sudden arrival. The Muyassar: you come out of the graves, hastening.",
+            "bn": "কুরতুবী আয়াতটি পড়েন তার গতির দিক থেকে। যিনি এসব করেছেন, তিনি তোমাদের কবর থেকে উঠাতে পারেন, আর বলার উদ্দেশ্য হলো তা কত দ্রুত ঘটবে: কোনো বিরতি নেই, কোনো দেরি নেই, যেমন যাকে মানতেই হয় এমন কেউ ডাকলে ডাক শোনামাত্র মানুষ সাড়া দেয়। তিনি এক কবির পঙক্তি আনেন: আমি কুলাইবকে নাম ধরে ডাকলাম, যেন পাহাড়ের চূড়াকে ডাকলাম, কিংবা তারও চেয়ে দ্রুত। অর্থাৎ প্রতিধ্বনি, কিংবা গড়িয়ে পড়া পাথর। দুই 'ইযা' নিয়েও তিনি বলেন: প্রথমটি শর্ত বোঝায়, দ্বিতীয়টি হঠাৎ এসে পড়া। মুয়াসসারের ভাষায়: তোমরা কবর থেকে বেরিয়ে আসবে দ্রুত ছুটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming Out, Not Brought Out",
+          "bn": "বের হওয়া, বের করা নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a point of reading. The readers, he says, agreed on takhrujun here, active: you come out. In 7:25 the Madinans read tukhrajun, you will be brought out, while the Iraqis read the active, which Abu 'Ubayd favoured. The meanings are close, but the Madinans told the two apart by the flow of each passage: the passive suits al-A'raf, since dying is not their own act and neither is being brought out; the active suits this verse, when He calls you, you come out, that is, you obey. He adds that az-Zamakhshari reports takhrujun read both ways, without that distinction.",
+            "bn": "কুরতুবী এখানে কিরাআতের একটি বিষয় লিখে রাখেন। তাঁর ভাষায়, কারীরা এখানে একমত হয়ে পড়েছেন 'তাখরুজূন', কর্তৃবাচ্যে: তোমরা বেরিয়ে আসবে। ৭:২৫ আয়াতে মদীনার কারীরা পড়েছেন 'তুখরাজূন', তোমাদের বের করা হবে, আর ইরাকের কারীরা পড়েছেন কর্তৃবাচ্যে, আবু উবাইদের ঝোঁকও সেদিকে। অর্থ কাছাকাছি, তবু মদীনার কারীরা দুই জায়গায় পার্থক্য করেছেন কথার ধারা দেখে। আ'রাফে কর্মবাচ্য মানায়, কারণ মরে যাওয়া তাদের নিজের কাজ নয়, বের করে আনাও নয়। আর এ আয়াতে কর্তৃবাচ্য মানায়: তিনি ডাকলে তোমরা বেরিয়ে আসবে, মানে হুকুম মানবে। তিনি এটাও জানান, যামাখশারী লিখেছেন 'তাখরুজূন' দুইভাবেই পড়া হয়েছে, তবে এই পার্থক্যের কথা বলেননি।"
+          },
+          {
+            "en": "Why thumma, then? Al-Qurtubi says the call is joined to the standing of heaven and earth with thumma because of how great that event is: He says, O people of the graves, rise, and not one soul of the first and the last remains but stands looking, as in 39:68. This coming out, he adds, is at the last blowing of Israfil. Ibn Kathir sets the verse beside 17:52, 79:13 and 36:53. As-Sa'di joins the two halves: the power that holds heaven and earth lest they cease is the power that calls creation out of the earth with a single call. He then cites 40:57.",
+            "bn": "তাহলে 'সুম্মা' কেন? কুরতুবী বলেন, আসমান-জমিনের দাঁড়িয়ে থাকার কথার সঙ্গে ডাকের কথা 'সুম্মা' দিয়ে জোড়া হয়েছে সেই ঘটনার বিশালতার জন্য। তিনি বলবেন: হে কবরবাসীরা, ওঠো। আগের ও পরের এমন একটি প্রাণও বাকি থাকবে না, যে উঠে দাঁড়িয়ে তাকিয়ে থাকবে না, যেমন ৩৯:৬৮ আয়াতে আছে। তিনি আরও বলেন, এই বেরিয়ে আসা ঘটবে ইসরাফীলের শেষ ফুঁয়ের সময়। ইবন কাসীর আয়াতটিকে ১৭:৫২, ৭৯:১৩ ও ৩৬:৫৩ আয়াতের পাশে রাখেন। সা'দী আয়াতের দুই অংশ জুড়ে দেন: যে কুদরত আসমান আর জমিনকে টলে যাওয়া থেকে ধরে রেখেছে, সেই কুদরতই একটিমাত্র ডাকে সৃষ্টিকে মাটি থেকে বের করে আনবে। তারপর তিনি ৪০:৫৭ উল্লেখ করেন।"
+          },
+          {
+            "en": "None of the tafsirs fetched for these two verses attaches a hadith to them, and none is needed for the point they make. The same sky sends the flash that frightens and the flash that raises hope, and the reader is asked to hold both before the One who sends it. The ground that looked finished was not beyond Him. The sky overhead keeps its place because He commands it to, and the same command will one day be a single call. A people who use reason, in as-Sa'di's sense, keep each sign and follow it to where it points.",
+            "bn": "এ দুই আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই এগুলোর সঙ্গে কোনো হাদীস যুক্ত করেনি, আর আয়াতের মূল কথার জন্য তার দরকারও পড়ে না। একই আকাশ থেকে আসে ভয় জাগানো চমক, আশা জাগানো চমকও। পাঠককে বলা হচ্ছে দুটোকেই ধরে রাখতে, যিনি পাঠান তাঁর সামনে। যে মাটিকে শেষ মনে হচ্ছিল, তা তাঁর সাধ্যের বাইরে ছিল না। মাথার উপরের আকাশ জায়গায় আছে, কারণ তিনি হুকুম দিয়েছেন। আর সেই হুকুমই একদিন হবে একটিমাত্র ডাক। সা'দীর অর্থে বুদ্ধি খাটানো মানুষ প্রতিটি নিদর্শন ধরে রাখে, আর তা যেদিকে ইশারা করে সেদিকে এগিয়ে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "30:27": {
     "sections": [
       {

@@ -51171,6 +51171,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Think within yourself: the One who made you from nothing, and made the heavens with truth to a named term, will bring you to meet Him, so prepare for that meeting.",
     "lessonBn": "নিজের মনে ভেবে দেখুন: যিনি আপনাকে শূন্য থেকে বানিয়েছেন, আর আকাশ ও পৃথিবীকে হক দিয়ে এক নির্ধারিত মেয়াদের জন্য গড়েছেন, তাঁর সঙ্গে আপনার সাক্ষাৎ হবেই। তাই সে সাক্ষাতের প্রস্তুতি নিন।"
+  },
+  "30:24-25": {
+    "reflectionEn": "A flash crosses the sky, and two feelings arrive with it at once: fear of what it may strike, and hope for the rain it may bring. The verse does not cancel either one. It shows you both and calls the showing a sign. Then rain falls on ground that looked finished, and the ground lives again. Above you the sky keeps its place and under you the earth stays still, by His command and nothing else. One day that same command will come as a single call, and those under the earth will come out at once. Do I treat the weather as only weather? Or does each storm remind me that the One who revives dry land will raise me too?",
+    "reflectionBn": "আকাশে বিদ্যুৎ চমকায়, আর সঙ্গে সঙ্গে মনে দুটো অনুভূতি জাগে। ভয় হয়, কোথাও পড়ে কি না। আশাও জাগে, এবার বুঝি বৃষ্টি নামবে। আয়াত এর কোনোটাকেই বাতিল করে না। দুটোই দেখায়, আর এই দেখানোকেই বলে নিদর্শন। তারপর বৃষ্টি নামে এমন মাটিতে, যাকে দেখে মনে হচ্ছিল সব শেষ, আর সেই মাটি আবার বেঁচে ওঠে। মাথার উপরের আকাশ নিজের জায়গায় থাকে, পায়ের নিচের জমিন স্থির থাকে, শুধু তাঁর হুকুমে। একদিন সেই হুকুমই আসবে একটিমাত্র ডাক হয়ে, আর মাটির নিচে যারা আছে, সঙ্গে সঙ্গে বেরিয়ে আসবে। আমি কি আবহাওয়াকে শুধু আবহাওয়া হিসেবেই দেখি? নাকি প্রতিটি ঝড় আমাকে মনে করিয়ে দেয়, যিনি শুকনো জমিনকে জীবিত করেন, তিনি আমাকেও একদিন উঠাবেন?",
+    "pointsEn": [
+      "When something frightening and something hopeful arrive together in my life, do I bring both to Allah, or let one of them take over?",
+      "Where have I hung my hope on a flash that promised rain and brought none, and on whom should that hope have rested?",
+      "Which part of my life looks like dead ground right now, and do I believe He can bring it back as He brings the earth back after rain?",
+      "When did I last notice that the sky stays up and the ground stays still, and thank the One who holds them?",
+      "If the call came today, would I rise from the earth glad to answer it, or wishing I had used my time differently?"
+    ],
+    "pointsBn": [
+      "জীবনে যখন ভয়ের কিছু আর আশার কিছু একসঙ্গে আসে, আমি কি দুটোই আল্লাহর কাছে নিয়ে যাই, নাকি একটা অন্যটাকে ঢেকে দেয়?",
+      "কোথায় আমি এমন চমকের উপর ভরসা করেছি, যা বৃষ্টির আশা দেখিয়ে কিছুই দেয়নি? সেই ভরসা আসলে কার উপর থাকা উচিত ছিল?",
+      "আমার জীবনের কোন অংশটা এখন মরা মাটির মতো লাগে? বৃষ্টির পর তিনি যেভাবে জমিন ফিরিয়ে আনেন, সেভাবে ওটাকেও ফিরিয়ে আনতে পারেন, এ বিশ্বাস কি আমার আছে?",
+      "শেষ কবে খেয়াল করেছি যে আকাশ উপরে টিকে আছে আর মাটি পায়ের নিচে স্থির, আর যিনি এ দুটোকে ধরে রেখেছেন তাঁর শুকরিয়া আদায় করেছি?",
+      "ডাকটা যদি আজই আসে, আমি কি খুশি মনে সাড়া দিয়ে মাটি থেকে উঠব, নাকি আফসোস করব যে সময়টা অন্যভাবে কাজে লাগাইনি?"
+    ],
+    "lessonEn": "Read every storm as a sign: fear and hope held together, dead earth revived, a sky held up by His command, and one call that will raise you from the earth.",
+    "lessonBn": "প্রতিটি ঝড়কে নিদর্শন হিসেবে পড়ুন: ভয় আর আশা একসঙ্গে ধরে রাখা, মরা জমিনের জীবন ফিরে পাওয়া, তাঁর হুকুমে টিকে থাকা আকাশ, আর সেই একটিমাত্র ডাক, যা আপনাকে মাটি থেকে উঠিয়ে আনবে।"
   }
 };
 
