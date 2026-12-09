@@ -2819,6 +2819,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verb, Two Aims",
+          "bn": "এক ক্রিয়া, দুই লক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Wa ma ataytum min riban li-yarbuwa fi amwali n-nasi fa-la yarbu 'inda llah: whatever you give of riba so that it may grow in people's wealth does not grow with Allah. The second half answers with the same verb: wa ma ataytum min zakatin turiduna wajha llah, and whatever you give of zakat, wanting the Face of Allah, fa-ula'ika humu l-mud'ifun, those are the multipliers. Both things leave the hand in the same way. What separates them is where the giver is looking as he gives.",
+            "bn": "ওয়া মা আতাইতুম মিন রিবান লিয়ারবুওয়া ফী আমওয়ালিন নাসি ফালা ইয়ারবু ইনদাল্লাহ: মানুষের সম্পদের ভেতরে বাড়বে বলে তোমরা রিবা হিসেবে যা দাও, আল্লাহর কাছে তা বাড়ে না। দ্বিতীয় অর্ধেক জবাব দেয় সেই একই ক্রিয়া দিয়ে: ওয়া মা আতাইতুম মিন যাকাতিন তুরীদূনা ওয়াজহাল্লাহ, আল্লাহর চেহারা চেয়ে যাকাত হিসেবে যা দাও, ফা উলাইকা হুমুল মুদইফূন, তারাই বহুগুণকারী। দুটো জিনিসই হাত থেকে বেরোয় একইভাবে। তফাত গড়ে দেয় একটাই কথা: দেওয়ার সময় দাতার চোখ কোন দিকে।"
+          },
+          {
+            "en": "As-Sa'di reads the pair from the verse before. Having named, in 30:38, the spending by which His Face is sought, Allah now names the deed done for a worldly aim. The root of growth, r-b-w, runs through the first half three times: riba itself, li-yarbuwa for the giver's hope, and la yarbu for the answer. The next verse, 30:40, turns from the gift to its source: Allah is He who created you, then provided for you, then will cause you to die, and then will give you life.",
+            "bn": "সা'দী জোড়াটা পড়েন আগের আয়াতের সূত্র ধরে। ৩০:৩৮-এ আল্লাহ সেই খরচের কথা বলেছেন, যাতে তাঁর চেহারা চাওয়া হয়। এবার তিনি আনেন সেই কাজ, যা করা হয় দুনিয়ার কোনো উদ্দেশ্যে। বাড়ার ধাতু র-ব-ও প্রথম অর্ধেকে এসেছে তিনবার: খোদ রিবা শব্দে, দাতার আশায় লিয়ারবুওয়া, আর জবাবে লা ইয়ারবু। পরের আয়াত ৩০:৪০ দান থেকে চোখ ফেরায় তার উৎসের দিকে: আল্লাহই তোমাদের সৃষ্টি করেছেন, তারপর রিযক দিয়েছেন, তারপর মৃত্যু ঘটাবেন, তারপর আবার জীবিত করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving to Get More Back",
+          "bn": "বেশি ফেরত পেতে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What is the riba here? Most early authorities answer: a gift. At-Tabari: whatever you give each other so that it comes back to you with increase does not grow with Allah, because the giver did not seek His Face. His witnesses follow. Ibn 'Abbas (RA): a man gives another a gift wanting to be given more. Sa'id ibn Jubayr: a man gives so that he will be repaid. Mujahid, in a word: the presents. Ibrahim: a present sent so that the other repays it with better. Tawus: there is no reward in it and no sin.",
+            "bn": "এখানে রিবা মানে কী? প্রথম যুগের বেশির ভাগ আলেমের জবাব: উপহার। তাবারী: তোমরা একে অন্যকে যা দাও, যাতে তা বাড়তি নিয়ে তোমার কাছে ফিরে আসে, আল্লাহর কাছে তা বাড়ে না, কারণ দাতা এতে তাঁর চেহারা চায়নি। তারপর তিনি সাক্ষীদের কথা আনেন। ইবন আব্বাস (রাঃ): মানুষ আরেকজনকে উপহার দেয়, চায় বিনিময়ে আরও বেশি পেতে। সাঈদ ইবন জুবাইর: মানুষ দেয়, যাতে তাকে প্রতিদান দেওয়া হয়। মুজাহিদ এক কথায়: হাদিয়াগুলো। ইবরাহীম: হাদিয়া পাঠায়, যাতে অন্যজন তার চেয়ে ভালো কিছু দিয়ে শোধ করে। তাউস: এতে না আছে সওয়াব, না গুনাহ।"
+          },
+          {
+            "en": "Qatada sharpens it: whatever you give wanting a worldly return and people's repayment is the riba Allah does not accept and does not reward. At-Tabari chooses this view, he says, because it is the most apparent of the verse's meanings. Ibn Kathir names Ibn 'Abbas, Mujahid, ad-Dahhak, Qatada, 'Ikrima, Muhammad ibn Ka'b and ash-Sha'bi for it, and calls the practice permitted though unrewarded; al-Baghawi credits it to most of the commentators.",
+            "bn": "কাতাদা কথাটা আরও ধারালো করেন: দুনিয়ার বিনিময় আর মানুষের প্রতিদান চেয়ে যা-ই দাও, সেটাই সেই রিবা, যা আল্লাহ কবুল করেন না, যার প্রতিদানও দেন না। তাবারী এ মতটিই বেছে নেন, কারণ তাঁর ভাষায় আয়াতের অর্থগুলোর মধ্যে এটাই সবচেয়ে স্পষ্ট। ইবন কাসীর এ মতের পক্ষে ইবন আব্বাস, মুজাহিদ, দাহহাক, কাতাদা, ইকরিমা, মুহাম্মাদ ইবন কা'ব ও শা'বীর নাম আনেন। তাঁর মতে কাজটি জায়েয, যদিও এতে সওয়াব নেই। বাগাভী একে বেশির ভাগ মুফাসসিরের মত বলেন।"
+          },
+          {
+            "en": "Two reports split the word itself. Ibn Kathir relays Ibn 'Abbas: riba is of two kinds, one not valid, the riba of sale, and one with no harm in it, a man's gift by which he wants its surplus and multiples. Al-Qurtubi has the same from 'Ikrima, and concludes that riba is forbidden in al-Baqara and lawful here. He adds Ibn 'Atiyya, with Ibn al-'Arabi agreeing: whatever is done to be repaid, a greeting included, carries no sin, but no reward and no increase with Allah. For these commentators the verse forbids nothing to people at large; it weighs.",
+            "bn": "দুটি বর্ণনা শব্দটিকেই দুই ভাগ করে। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথা আনেন: রিবা দুই রকম। একটি বৈধ নয়, তা বেচাকেনার রিবা। অন্যটিতে দোষ নেই, তা মানুষের এমন উপহার, যার বদলে সে বাড়তি আর বহুগুণ ফেরত চায়। কুরতুবী একই কথা আনেন ইকরিমার কাছ থেকে, আর সিদ্ধান্ত টানেন: সূরা বাকারায় রিবা হারাম, এখানে হালাল। তিনি ইবন আতিয়্যার কথাও আনেন, ইবনুল আরাবীও তাতে একমত: প্রতিদান পাওয়ার জন্য যা-ই করা হয়, এমনকি সালাম দেওয়াও, তাতে গুনাহ নেই, তবে সওয়াবও নেই, আল্লাহর কাছে কোনো বৃদ্ধিও নেই। এই মুফাসসিরদের কাছে তাই সাধারণ মানুষের জন্য আয়াতটি কিছুই নিষেধ করে না, শুধু ওজন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Service Paid, Kin Enriched",
+          "bn": "সেবার দাম, আত্মীয়ের ধন"
+        },
+        "p": [
+          {
+            "en": "Others drew the line elsewhere. Ash-Sha'bi, in at-Tabari's chain, pictures a man who attaches himself to another, runs his errands, serves him and travels with him, and is given part of the profit on the other's wealth to repay him. The other gave only to secure his help, not wanting the Face of Allah. Al-Qurtubi reports ash-Sha'bi from the side of the service: the benefit that repays such worldly service does not grow with Allah. Ibn Kathir, by contrast, lists ash-Sha'bi with the gift view.",
+            "bn": "অন্যেরা সীমারেখা টেনেছেন অন্য জায়গায়। তাবারীর সনদে শা'বী এক লোকের ছবি আঁকেন, যে আরেকজনের সঙ্গে লেগে থাকে, তার ফাইফরমাশ খাটে, সেবা করে, সফরে সঙ্গ দেয়। বিনিময়ে অন্যজন তাকে নিজের সম্পদের কিছু অংশের মুনাফা দিয়ে দেয়। সে দিয়েছে কেবল তার সাহায্য পাওয়ার আশায়, আল্লাহর চেহারা চেয়ে নয়। কুরতুবী শা'বীর কথা আনেন সেবার দিক থেকে: দুনিয়াবি এমন সেবার বদলে যে উপকার মেলে, আল্লাহর কাছে তা বাড়ে না। ইবন কাসীর অবশ্য শা'বীকে রাখেন উপহারের মতের দলে।"
+          },
+          {
+            "en": "A further reading moves the gift into the family. At-Tabari relays Ibn 'Abbas, through Abu Husayn: a man says to another, I will make you wealthy, and gives to him; that does not grow with Allah, being given for other than Allah. Ibrahim an-Nakha'i said this was in the Jahiliyya, when one would give a relative wealth to swell it. Al-Qurtubi adds a caution. Helping a relative stand on his own is judged by intention: done for worldly show, it is not for Allah; done for the right of kinship, it is for His Face.",
+            "bn": "আরেকটি পাঠ উপহারকে নিয়ে আসে পরিবারের ভেতরে। তাবারী আবু হুসাইনের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: লোকে আরেকজনকে বলে, আমি তোমাকে ধনী বানিয়ে দেব, তারপর তাকে দেয়। আল্লাহর কাছে তা বাড়ে না, কারণ দেওয়া হয়েছে আল্লাহ ছাড়া অন্য কিছুর জন্য। ইবরাহীম নাখঈ বলেন, এ ছিল জাহিলিয়্যাতের প্রথা: কেউ আত্মীয়কে সম্পদ দিত, যাতে তার সম্পদ বাড়ে। কুরতুবী এখানে একটা সতর্কতা জুড়ে দেন। আত্মীয়কে নিজের পায়ে দাঁড়াতে সাহায্য করার বিচার হয় নিয়ত দিয়ে। দুনিয়ার লোক-দেখানোর জন্য হলে তা আল্লাহর জন্য নয়। আত্মীয়তার হকের জন্য হলে তা তাঁরই চেহারার জন্য।"
+          },
+          {
+            "en": "Ad-Dahhak narrowed the verse to one man. In at-Tabari's reports from him, the gift exchange is lawful for people generally, while wa la tamnun tastakthir (74:6) binds the Prophet ﷺ alone, who was to give only for Allah. Ibn Kathir glosses 74:6 for this view: do not give a gift wanting more than it. Al-Baghawi adds the same restriction to the majority reading, and al-Qurtubi records it under 'it has been said'.",
+            "bn": "দাহহাক আয়াতটিকে একজন মানুষের মধ্যে সীমিত করেছেন। তাবারীর আনা তাঁর বর্ণনাগুলোতে উপহার দেওয়া-নেওয়া সাধারণ মানুষের জন্য হালাল, আর ওয়ালা তামনুন তাসতাকসির (৭৪:৬) কেবল নবী ﷺ-এর জন্য বাঁধা নিয়ম, যিনি দিতেন শুধু আল্লাহর জন্য। এ মতের জন্য ইবন কাসীর ৭৪:৬-এর অর্থ করেন: বেশি পাওয়ার আশায় কিছু দিয়ো না। বাগাভী সংখ্যাগরিষ্ঠের পাঠের সঙ্গেই এই সীমাবদ্ধতা জুড়ে দেন, আর কুরতুবী একে আনেন 'বলা হয়' শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Forbidden Kind Itself",
+          "bn": "নাকি নিষিদ্ধ রিবাই"
+        },
+        "p": [
+          {
+            "en": "A last reading takes the word at its usual weight. Al-Qurtubi records, under 'it has been said', that this is the forbidden riba, and that fa-la yarbu 'inda llah then means it is not judged to belong to its taker but to its owner. He adds as-Suddi: the verse came down about the riba of Thaqif, who practised it, as Quraysh did among them. Of the commentaries read here, al-Muyassar alone glosses the verse plainly as a loan given for riba, which Allah effaces; its verb, yamhaqu, is the verb of 2:276.",
+            "bn": "শেষ পাঠটি শব্দটিকে নেয় তার চেনা ওজনেই। কুরতুবী 'বলা হয়' শব্দে উল্লেখ করেন, এ হলো নিষিদ্ধ রিবা। তখন ফালা ইয়ারবু ইনদাল্লাহর অর্থ দাঁড়ায়: যে নিয়েছে, তার নামে এ সম্পদের ফয়সালা হয় না, তা থাকে যার কাছ থেকে নেওয়া হয়েছে তারই। তিনি সুদ্দীর কথাও আনেন: আয়াতটি নাযিল হয়েছিল সাকীফের রিবা নিয়ে, তারা রিবার কারবার করত, আর কুরাইশও তাদের সঙ্গে তা করত। এখানে পড়া তাফসীরগুলোর মধ্যে কেবল মুয়াসসার সোজাসুজি বলে, এ হলো রিবার উদ্দেশ্যে দেওয়া ঋণ, যা আল্লাহ মুছে দেন। তার ক্রিয়াটি, ইয়ামহাকু, ২:২৭৬ আয়াতেরই ক্রিয়া।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as aimed at gifts given to get more back, and a footnote by Muhammad Taqi 'Usmani gives the background. Many scholars hold that usury was forbidden in Madinah, and this verse is Makkan, so some read riba here as a gift to a relative made to get a costlier gift back. Others take it in al-Baqara's sense: usury was forbidden in Makkah too, and enforced as law in Madinah. The author, the footnote says, reconciled the two: the verse aims at the gift custom, and calls it riba to mark it as akin to usury.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে পড়ে বেশি ফেরত পাওয়ার আশায় দেওয়া উপহারের প্রসঙ্গে, আর মুহাম্মাদ তাকী উসমানীর এক পাদটীকা পেছনের প্রশ্নটা খুলে বলে। বহু আলেমের মতে সুদ নিষিদ্ধ হয়েছে মদীনায়, অথচ এ আয়াত মক্কী। তাই কেউ কেউ এখানে রিবা বলতে বোঝেন আত্মীয়কে দেওয়া এমন উপহার, যার বদলে আরও দামি উপহার পাওয়ার আশা থাকে। অন্যেরা শব্দটিকে নেন সূরা বাকারার অর্থেই। তাঁদের মতে সুদ মক্কাতেও নিষিদ্ধ ছিল, রাষ্ট্রীয় আইন হিসেবে কার্যকর হয়েছে মদীনায়। পাদটীকা জানায়, লেখক দুই মত মিলিয়েছেন এভাবে: আয়াতের সরাসরি লক্ষ্য উপহারের ওই প্রথা, আর রিবা নাম দিয়ে বোঝানো হয়েছে, প্রথাটি সুদেরই সমতুল্য।"
+          },
+          {
+            "en": "The commentators leave the matter divided, and so does this page: at-Tabari's preference and al-Baghawi's majority on the gift side, al-Qurtubi's unnamed view, as-Suddi and al-Muyassar on the side of forbidden riba, and narrower lines between. On every reading the contrast holds: what is given to grow among people, and what is given for His Face.",
+            "bn": "তাফসীরকারেরা বিষয়টি বিভক্তই রেখেছেন, এ লেখাও তাই রাখছে। উপহারের পক্ষে তাবারীর পছন্দ আর বাগাভীর সংখ্যাগরিষ্ঠ। নিষিদ্ধ রিবার পক্ষে কুরতুবীর নামহীন মত, সুদ্দী আর মুয়াসসার। মাঝখানে আরও সরু কয়েকটি রেখা। তবে যে পাঠই ধরা হোক, তুলনাটা টিকে থাকে: মানুষের মাঝে বাড়ার জন্য যা দেওয়া হয়, আর তাঁর চেহারার জন্য যা দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Reciters Part",
+          "bn": "কারীরা যেখানে আলাদা"
+        },
+        "p": [
+          {
+            "en": "The reciters differ on two words. Most read ataytum, with the long vowel: what you gave. Ibn Kathir, here the Makkan reciter and not the commentator, read atitum without it, and al-Qurtubi adds Mujahid and Humayd: what you did of riba, as one says atayta sawaban, you did right. Al-Baghawi says the meaning comes back to the same. In the second clause, al-Qurtubi notes, all read the long vowel.",
+            "bn": "দুটি শব্দে কারীদের পড়া আলাদা। বেশির ভাগ পড়েন আতাইতুম, দীর্ঘ স্বরে: তোমরা যা দিয়েছ। ইবন কাসীর, এখানে যিনি মক্কার কারী, তাফসীরকার নন, পড়েছেন আতীতুম, দীর্ঘ স্বর ছাড়া। কুরতুবী তাঁর সঙ্গে যোগ করেন মুজাহিদ ও হুমাইদকে। তখন অর্থ হয়: রিবার যে কাজ তোমরা করেছ, যেমন বলা হয় আতাইতা সাওয়াবান, তুমি ঠিক কাজ করেছ। বাগাভী বলেন, ঘুরে অর্থ একই জায়গায় দাঁড়ায়। কুরতুবী জানান, দ্বিতীয় বাক্যে সবাই দীর্ঘ স্বরেই পড়েন।"
+          },
+          {
+            "en": "The other word is li-yarbuwa, so that the riba grows. At-Tabari gives it to the reciters of Kufa, Basra and some of Makkah, and li-turbu, so that you grow, to those of Madinah. Al-Baghawi adds Ya'qub, and al-Qurtubi names Nafi' alone of the seven, with Ibn 'Abbas, al-Hasan, Qatada and ash-Sha'bi. At-Tabari accepts both readings, their meanings being close: when owners grow wealth, the wealth grows. The mushaf this app shows reads ataytum and li-yarbuwa.",
+            "bn": "অন্য শব্দটি লিয়ারবুওয়া, যাতে রিবা বাড়ে। তাবারী এ পড়া দেন কুফা, বসরা আর মক্কার কিছু কারীর নামে। মদীনার কারীরা পড়েন লিতুরবু, যাতে তোমরা বাড়ো। বাগাভী এঁদের সঙ্গে ইয়াকূবকে যোগ করেন, আর কুরতুবীর হিসাবে সাতজন কারীর মধ্যে কেবল নাফে' এভাবে পড়েছেন, সঙ্গে ইবন আব্বাস, হাসান, কাতাদা ও শা'বী। তাবারী দুটি পড়াই গ্রহণ করেন, কারণ অর্থ কাছাকাছি: মালিকেরা সম্পদ বাড়ালে সম্পদই বাড়ে। এই অ্যাপের মুসহাফে আছে আতাইতুম আর লিয়ারবুওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The People of Multiples",
+          "bn": "বহুগুণের মালিকেরা"
+        },
+        "p": [
+          {
+            "en": "Al-mud'ifun has a wide reach. At-Tabari: those with the double of reward, on the pattern of the Arabs calling a people musminin when their camels have fattened. Al-Baghawi: the mud'if owns multiples of good deeds, ten for each. Al-Qurtubi gives two views, deeds multiplied, or people of multiples in good and bliss, and cites 2:245 and 2:265. He also notes the turn from you to those, fa-ula'ika, as in 10:22. As-Sa'di: those whose spending grows with Allah, and He grows it until it becomes a great deal.",
+            "bn": "আল-মুদইফূন শব্দের পরিধি বড়। তাবারী: যাদের জন্য আছে দ্বিগুণ সওয়াব। উট মোটাতাজা হলে আরবরা কোনো গোত্রকে বলে মুসমিনীন, শব্দটির গড়ন সেরকম। বাগাভী: মুদইফ মানে বহুগুণ নেকির মালিক, প্রতিটি নেকির বদলে দশটি। কুরতুবী দুই মত আনেন: তাদের আমল বহুগুণ করা হয়, অথবা কল্যাণ আর নিয়ামতে তারা বহুগুণের অধিকারী। সঙ্গে তিনি ২:২৪৫ ও ২:২৬৫ উল্লেখ করেন। তিনি এটাও দেখান, আয়াত 'তোমরা' থেকে সরে বলে 'তারা', ফা উলাইকা, যেমন ১০:২২-এ। সা'দী: যাদের খরচ আল্লাহর কাছে বাড়ে, আর তিনি তা বাড়াতে থাকেন, শেষে তা অনেক হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "Ibn Kathir cites a narration 'in the Sahih', without a number. Muslim records it (1014) from Abu Huraira (RA) in several wordings, one of which reads: \"If anyone gives as Sadaqa the equivalent of a date from that (earning) earned honestly, for Allah accepts that which is lawful, the Lord would accept it with His Right Hand, and even if it is a date, it would foster in the Hand of the lord, as one of you fosters his colt, till it becomes bigger than a mountain.\" Muslim gives it no separate grading. Its Arabic verb for fostering, tarbu, is this verse's verb.",
+            "bn": "ইবন কাসীর এখানে একটি বর্ণনা জুড়ে দেন, বলেন তা 'সহীহে' আছে, তবে নম্বর দেন না। মুসলিম (১০১৪) আবু হুরাইরা (রাঃ) থেকে এটি কয়েকটি ভাষ্যে এনেছেন, তার একটি এরকম: “কেউ যদি হালাল উপার্জন থেকে একটি খেজুরের সমান সাদাকা করে, আর আল্লাহ তো হালাল ছাড়া কবুল করেন না, তবে রব তা ডান হাতে গ্রহণ করেন। একটি খেজুর হলেও তা রবের হাতে বাড়তে থাকে, যেমন তোমাদের কেউ তার ঘোড়ার বাচ্চা লালন করে, শেষে তা পাহাড়ের চেয়েও বড় হয়ে যায়।” মুসলিম এর আলাদা কোনো মান উল্লেখ করেননি। 'বাড়তে থাকে' কথাটির আরবি ক্রিয়া তারবু, এ আয়াতেরই ক্রিয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Gift Expects Payment",
+          "bn": "যে উপহার দাম চায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also treats the verse as law. Ibn al-'Arabi says its plain subject is the one who gives seeking more from people's wealth in return. Al-Muhallab records the scholars' difference over a giver who says afterwards that he wanted a return. Malik: if someone like him would seek one from such a recipient, as the poor from the rich or a servant from his master, he has it; this is one of ash-Shafi'i's two views. Abu Hanifa: none unless stipulated, ash-Shafi'i's other view; on that side a gift for return is void, a sale at an unknown price.",
+            "bn": "কুরতুবী আয়াতটিকে আইনের প্রশ্ন হিসেবেও দেখেন। ইবনুল আরাবী বলেন, আয়াতের সরাসরি বিষয় সেই ব্যক্তি, যে প্রতিদানে মানুষের সম্পদ থেকে বাড়তি চেয়ে দান করে। মুহাল্লাব আলেমদের মতভেদ তুলে ধরেন এমন দাতাকে নিয়ে, যে পরে বলে, আমি আসলে বিনিময় চেয়েছিলাম। মালিক বলেন, তার মতো লোক যদি এমন গ্রহীতার কাছে বিনিময় আশা করে, যেমন গরিব ধনীর কাছে বা খাদেম মনিবের কাছে, তবে সে তা পাবে। শাফেয়ীর দুই মতের একটি এটাই। আবু হানীফা বলেন, শর্ত না করলে কিছুই পাবে না, শাফেয়ীর অন্য মতও তাই। এ পক্ষের মতে বিনিময়ের আশায় দেওয়া উপহার বাতিল, কারণ তা অজানা দামের বেচাকেনা।"
+          },
+          {
+            "en": "Al-Qurtubi calls Malik's side 'ours' and cites the Muwatta': 'Umar (RA) held that whoever gives a gift he means for a return keeps his claim on it until he is satisfied. 'Ali (RA) divided gifts into three: for the Face of Allah, for people's faces, and for a return. From these al-Qurtubi draws three states. The giver seeking Allah's Face has his reward by Allah's grace, citing this verse; the giver seeking show gains nothing in either world, citing 2:264; the giver seeking a return gets what he sought. He grounds this in the hadith on intentions (al-Bukhari 1).",
+            "bn": "কুরতুবী মালিকের মতকে বলেন 'আমাদের' মত, আর মুয়াত্তা থেকে উমার (রাঃ)-এর কথা আনেন: যে বিনিময়ের উদ্দেশ্যে উপহার দেয়, সন্তুষ্ট না হওয়া পর্যন্ত উপহারের উপর তার দাবি থেকে যায়। আলী (রাঃ) উপহারকে তিনটি ভাগে ভাগ করেছেন: আল্লাহর চেহারার জন্য, মানুষের চেহারার জন্য, আর বিনিময়ের জন্য। এ থেকে কুরতুবী দাতার তিন অবস্থা বের করেন। যে আল্লাহর চেহারা চায়, আল্লাহর অনুগ্রহে সে সওয়াব পায়, প্রমাণ হিসেবে তিনি এ আয়াতই আনেন। যে লোক দেখাতে দেয়, দুনিয়া-আখিরাত কোথাও সে কিছু পায় না, আর এখানে তিনি ২:২৬৪ আনেন। যে বিনিময় চায়, সে যা চেয়েছে তা-ই পায়। এর ভিত্তি তিনি দেন নিয়তের হাদীসে (বুখারী ১)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gift or Sadaqa?",
+          "bn": "হাদিয়া, নাকি সাদাকা?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also places here a report in an-Nasa'i's Sunan (3758) from 'Abdur-Rahman bin 'Alqamah Ath-Thaqafi: \"The delegation of Thaqif came to the Messenger of Allah, bringing a gift with them. He said: 'Is it a gift or charity?' If it was a gift it would be for the sake of the Messenger of Allah and to have their needs met, and if it was charity then it would be in the cause of Allah. They said: 'It is a gift.' So he accepted it from them, and sat with them, and they asked questions, until he prayed Zuhr with 'Asr.\" An-Nasa'i gives it no grading.",
+            "bn": "কুরতুবী এখানে নাসাঈর সুনান (৩৭৫৮) থেকে আব্দুর রহমান ইবন আলকামা সাকাফীর একটি বর্ণনাও আনেন: “সাকীফের প্রতিনিধিদল আল্লাহর রাসূল ﷺ-এর কাছে এল, সঙ্গে একটি উপহার। তিনি জিজ্ঞেস করলেন: এটা কি হাদিয়া, নাকি সাদাকা? হাদিয়া হলে তা আল্লাহর রাসূলের সন্তুষ্টি আর প্রয়োজন পূরণের জন্য, আর সাদাকা হলে তা আল্লাহর পথে। তারা বলল: হাদিয়া। তিনি তা গ্রহণ করলেন, তাদের সঙ্গে বসলেন, তারা প্রশ্ন করল, এভাবে তিনি যোহর আর আসর একসঙ্গে পড়লেন।” নাসাঈ এর কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives an example of its own: the custom, at weddings especially, of noting what one gave a relative in the hope of an equal or larger gift back when one's own turn comes. For a giver to expect a return, it says, is contemptible and forbidden in this verse, a harder word than Tawus's 'no sin'. The receiver, though, should give back of his own accord when an occasion comes, without making it look like repayment, as the Prophet ﷺ did; that report is quoted at 12:62.",
+            "bn": "মাআরিফুল কুরআন নিজের একটা উদাহরণ দেয়: বিশেষ করে বিয়েশাদিতে আত্মীয়কে কে কী দিল তা টুকে রাখার প্রথা, এই আশায় যে নিজের পালা এলে সমান বা আরও বড় উপহার ফেরত আসবে। তার মতে দাতার বিনিময় আশা করা ঘৃণ্য, আর এ আয়াতে তা নিষিদ্ধ। তাউসের 'গুনাহ নেই' কথার চেয়ে এ অনেক কড়া। তবে যে উপহার পেল, সুযোগ এলে নিজে থেকেই তার কিছু ফিরিয়ে দেওয়া উচিত, এমনভাবে যেন তা শোধ বলে মনে না হয়। নবী ﷺ এমনই করতেন, সে বর্ণনা ১২:৬২-এ উদ্ধৃত আছে।"
+          },
+          {
+            "en": "As-Sa'di reads zakat here as giving that purifies the giver of base traits and his wealth of stinginess, and adds that giving for rank or show does not grow with Allah either, lacking sincerity; his rule on debts and dependants is discussed at 92:18. The verse weighs intentions, which only Allah sees, and licenses no one to judge why another gave. Before a gift leaves the hand, the question is what it is meant to bring back. If the answer is the Face of Allah, even a date may outgrow a mountain.",
+            "bn": "সা'দী এখানে যাকাত বোঝেন এমন দান হিসেবে, যা দাতাকে হীন স্বভাব থেকে আর তার সম্পদকে কৃপণতা থেকে পবিত্র করে। তিনি যোগ করেন, পদমর্যাদা বা লোক দেখানোর জন্য দেওয়াও আল্লাহর কাছে বাড়ে না, কারণ তাতে ইখলাস নেই। দেনা আর পোষ্যদের নিয়ে তাঁর নিয়মটির আলোচনা আছে ৯২:১৮-এ। আয়াত ওজন করে নিয়ত, যা দেখেন কেবল আল্লাহ। অন্য কেউ কেন দিল, তার বিচার করার অনুমতি এ আয়াত কাউকে দেয় না। উপহার হাত থেকে বেরোনোর আগে প্রশ্ন একটাই: এটা ফেরত কী আনবে বলে দিচ্ছি? জবাব যদি হয় আল্লাহর চেহারা, তবে একটি খেজুরও পাহাড়কে ছাড়িয়ে যেতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "30:41": {
     "sections": [
       {

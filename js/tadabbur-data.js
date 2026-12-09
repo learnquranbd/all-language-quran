@@ -51389,6 +51389,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah could have guided every soul; ask Him for guidance and act on what you have already seen and heard, before a plea to be sent back comes too late.",
     "lessonBn": "আল্লাহ চাইলে প্রত্যেক প্রাণকে হিদায়াত দিতে পারতেন। তাই তাঁর কাছে হিদায়াত চান, আর যা দেখেছেন ও শুনেছেন তার উপর এখনই আমল করুন, ফিরে যাওয়ার আকুতি অর্থহীন হয়ে পড়ার আগেই।"
+  },
+  "30:39": {
+    "reflectionEn": "Two people hand the same thing to someone else as a gift. One is already counting what will come back, and how much more. The other wants nothing from the hand that takes it, only the Face of Allah. From outside the two gifts look identical. The verse sees the difference and says where each one ends: the first may swell in people's wealth, but it does not grow with Allah; the second is the one that multiplies. The gift is not the problem here. The quiet ledger behind it is. When I give at a wedding, to a relative, or to someone who may be useful to me later, whose face am I looking at, and what am I waiting for?",
+    "reflectionBn": "দুজন মানুষ একই জিনিস অন্যের হাতে তুলে দিচ্ছে, উপহার হিসেবে। একজন মনে মনে হিসাব কষছে, কী ফেরত আসবে, কতটা বেশি আসবে। অন্যজন যার হাতে দিল তার কাছে কিছুই চায় না, চায় শুধু আল্লাহর চেহারা। বাইরে থেকে দুটো উপহার হুবহু এক। আয়াত ফারাকটা দেখে, আর বলে দেয় কোনটা কোথায় গিয়ে থামে। প্রথমটা মানুষের সম্পদের ভেতরে হয়তো ফুলে ওঠে, কিন্তু আল্লাহর কাছে বাড়ে না। বহুগুণ হয় দ্বিতীয়টাই। দোষ উপহারের নয়, তার পেছনে চুপচাপ খুলে রাখা খাতার। বিয়েবাড়িতে, আত্মীয়কে, কিংবা পরে কাজে লাগতে পারে এমন কাউকে যখন কিছু দিই, তখন আমি কার চেহারার দিকে তাকিয়ে থাকি, আর অপেক্ষা করি কিসের?",
+    "pointsEn": [
+      "Which gift I gave this year am I still quietly waiting to see returned, and how would I feel if it never was?",
+      "Do I keep a mental record of what I gave at weddings and family occasions, so that I know what I am owed?",
+      "When I help someone who can help me back, how much of it is for Allah and how much is an investment?",
+      "When someone gives to me, do I answer their kindness freely, without making it feel like a debt being settled?",
+      "What could I give this week that no one but Allah will ever know about?"
+    ],
+    "pointsBn": [
+      "এ বছর দেওয়া কোন উপহারটা ফেরত আসবে বলে আমি এখনো চুপচাপ অপেক্ষা করছি? কোনোদিন ফেরত না এলে আমার কেমন লাগবে?",
+      "বিয়েশাদি আর পারিবারিক অনুষ্ঠানে কাকে কী দিয়েছি, সেই হিসাব কি মনে মনে টুকে রাখি, যাতে জানি কার কাছে কী পাওনা?",
+      "যে আমাকে পরে সাহায্য করতে পারবে, তাকে যখন সাহায্য করি, তার কতটুকু আল্লাহর জন্য আর কতটুকু লগ্নি?",
+      "কেউ আমাকে কিছু দিলে আমি কি খোলা মনে তার জবাব দিই, নাকি এমনভাবে দিই যেন একটা দেনা শোধ হলো?",
+      "এ সপ্তাহে এমন কী দিতে পারি, যার খবর আল্লাহ ছাড়া কেউ কোনোদিন পাবে না?"
+    ],
+    "lessonEn": "Give wanting Allah's Face, not a larger gift in return: what is meant to swell in people's wealth does not grow with Allah, and what is given for Him is what multiplies.",
+    "lessonBn": "বড় কোনো ফেরত উপহারের আশায় নয়, আল্লাহর চেহারা চেয়ে দিন। মানুষের সম্পদে ফুলে ওঠার জন্য যা দেওয়া হয়, তা আল্লাহর কাছে বাড়ে না। তাঁর জন্য যা দেওয়া হয়, বহুগুণ হয় সেটাই।"
   }
 };
 
