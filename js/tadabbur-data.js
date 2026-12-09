@@ -51629,6 +51629,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Safety, provision and an easy road are blessings in themselves; notice them and thank Allah for them before you grow tired of them.",
     "lessonBn": "নিরাপত্তা, রিযিক আর সহজ পথ নিজেরাই একেকটা নিয়ামত। এগুলোর প্রতি বিরক্তি আসার আগেই এগুলো খেয়াল করুন আর এর জন্য আল্লাহর শোকর আদায় করুন।"
+  },
+  "34:24": {
+    "reflectionEn": "Who sends down your rain and brings up the grain you eat? The verse asks, then hands the Prophet ﷺ the answer to give: Allah. Then comes a sentence that surprises. Holding the stronger case, he is told to say: either we or you are upon guidance or in clear error. He is not unsure which, and the listener can tell. Yet he leaves the verdict for them to reach, because a label thrown at someone closes the ears that a fair question might open. The proofs had already been laid out. When I speak about faith, do I let the evidence do the work, or do I reach first for a name for the other side's error?",
+    "reflectionBn": "আপনার বৃষ্টি কে নামান, যে শস্য আপনি খান তা মাটি থেকে কে বের করে আনেন? আয়াতটি প্রশ্ন তোলে, তারপর নবী ﷺ-কে উত্তরটাও বলে দেয়: আল্লাহ। এরপর আসে এক অবাক করা বাক্য। যুক্তি পুরোপুরি তাঁর পক্ষে, তবু তাঁকে বলতে বলা হয়: হয় আমরা, নয় তোমরা, সৎপথে আছি অথবা স্পষ্ট গোমরাহিতে। কোন পক্ষ কোথায়, তা নিয়ে তাঁর মনে সংশয় নেই, শ্রোতাও তা টের পায়। তবু রায়টা তিনি শ্রোতার হাতেই ছেড়ে দেন। কারও গায়ে তকমা ছুড়ে দিলে কান বন্ধ হয়ে যায়, আর ন্যায্য প্রশ্ন সেই কান খুলে দিতে পারে। প্রমাণ তো আগেই সামনে রাখা হয়েছে। ঈমান নিয়ে কথা বলার সময় আমি কি প্রমাণকে কাজ করতে দিই, নাকি আগেই অন্য পক্ষের ভুলের একটা নাম খুঁজে নিই?",
+    "pointsEn": [
+      "When I eat today, will I pause once to ask who sent down the rain that grew it?",
+      "In my last conversation about faith, did I lay out the evidence, or hurry to call the other person astray?",
+      "Am I sure enough of the truth to speak of it calmly, without needing to win loudly?",
+      "Is there someone I pushed further from the truth by the way I spoke to them?",
+      "If I asked honestly which of the two roads I walk, what would my days answer?"
+    ],
+    "pointsBn": [
+      "আজ খেতে বসে একবার কি থামব, ভাবব এই খাবার যে বৃষ্টিতে জন্মেছে তা কে নামিয়েছেন?",
+      "ঈমান নিয়ে শেষ যে আলাপটা করেছি, সেখানে কি প্রমাণ সাজিয়ে দিয়েছি, নাকি তাড়াহুড়ো করে অন্যজনকে পথভ্রষ্ট বলে ফেলেছি?",
+      "সত্যের ব্যাপারে আমি কি এতটা নিশ্চিত যে শান্তভাবে কথা বলতে পারি, গলা চড়িয়ে জেতার দরকার পড়ে না?",
+      "এমন কেউ কি আছে, যাকে আমার কথা বলার ধরন সত্য থেকে আরও দূরে ঠেলে দিয়েছে?",
+      "দুই পথের কোনটায় আমি হাঁটছি, সৎভাবে এ প্রশ্ন করলে আমার দিনগুলো কী উত্তর দেবে?"
+    ],
+    "lessonEn": "Allah alone provides for you from the sky and the earth; when you call others to Him, set out the proof gently and let the listener reach the verdict.",
+    "lessonBn": "আকাশ ও জমিন থেকে আপনাকে রিযিক দেন একমাত্র আল্লাহ। অন্যকে তাঁর দিকে ডাকার সময় নরম ভাষায় প্রমাণ সামনে রাখুন, আর রায়ে পৌঁছানোর ভার শ্রোতাকেই দিন।"
   }
 };
 

@@ -1499,6 +1499,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Claimed Partners",
+          "bn": "দাবি করা শরিকদের পরে"
+        },
+        "p": [
+          {
+            "en": "Qul man yarzuqukum mina s-samawati wa-l-ard: say, who provides for you from the heavens and the earth? The question comes at the end of a sustained challenge. In 34:22 the Prophet ﷺ is told to say: call on those you claim beside Allah. They own not an atom's weight in the heavens or on the earth, hold no share in either and are no helper of His. In 34:23 intercession with Him benefits no one except whom He permits. Now the argument turns from what the partners lack to what Allah gives.",
+            "bn": "কুল মাই ইয়ারযুকুকুম মিনাস সামাওয়াতি ওয়াল আরদ: বলো, আসমান ও জমিন থেকে কে তোমাদের রিযিক দেন? প্রশ্নটা আসে টানা এক চ্যালেঞ্জের শেষে। ৩৪:২২ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছিল: আল্লাহকে বাদ দিয়ে যাদের তোমরা দাবি করো, তাদের ডাকো। আসমানে বা জমিনে তারা অণু পরিমাণেরও মালিক নয়, দুটির কোনোটিতে তাদের অংশ নেই, তারা তাঁর সাহায্যকারীও নয়। ৩৪:২৩ আয়াতে বলা হলো, তাঁর কাছে সুপারিশ কারও কাজে আসবে না, তিনি যাকে অনুমতি দেন সে ছাড়া। এবার যুক্তির মুখ ঘুরে যায়। শরিকদের কী নেই, সে কথা শেষ। এখন কথা, আল্লাহ কী দেন।"
+          },
+          {
+            "en": "Al-Qurtubi makes the link explicit. Having said that their gods own not an atom's weight of what the Lord has power over, He affirms the point, and the affirmation is this question. As-Sa'di frames it as a command to the Prophet ﷺ: say this to whoever associates partners with Allah, and ask him for the proof of his shirk. The atom's weight itself is worked through in the shipped article on 34:22. This verse takes its conclusion and presses it into the daily bread of its hearers.",
+            "bn": "যোগসূত্রটা কুরতুবী খোলাখুলি দেখান। রব যা কিছুর উপর ক্ষমতা রাখেন, তার অণু পরিমাণেরও মালিক ওদের উপাস্যরা নয়, এ কথা বলার পর আল্লাহ বিষয়টা পাকা করেন, আর সেই পাকা করাটাই এই প্রশ্ন। সা'দী একে দেখেন নবী ﷺ-এর প্রতি এক আদেশ হিসেবে: যে আল্লাহর সঙ্গে শরিক করে তাকে এ কথা বলো, আর তার শিরকের পক্ষে প্রমাণ কী, তা জিজ্ঞেস করো। অণুর ওজনের আলোচনা ৩৪:২২ আয়াতের প্রকাশিত প্রবন্ধে আছে। এ আয়াত সেখানকার সিদ্ধান্তটা তুলে এনে রাখে প্রত্যেক শ্রোতার রোজকার খাবারের সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everything That Feeds You",
+          "bn": "যা কিছু আপনাকে খাওয়ায়"
+        },
+        "p": [
+          {
+            "en": "What comes from the heavens? At-Tabari names it: Allah's sending down rain upon them, life for their tilled land and soundness for their livelihoods, and His subjecting the sun, the moon and the stars to their benefit and to the benefit of their food. From the earth He brings out their food and the food of their livestock. Al-Qurtubi gives the heavenly share as rain, the sun, the moon and the stars and the benefits in them, and the earthly share as the water and plants that come out of the ground.",
+            "bn": "আসমান থেকে কী আসে? তাবারী তা গুনে দেন। আল্লাহ সেখান থেকে বৃষ্টি নামান, তাতে চাষের জমি প্রাণ পায়, জীবিকা ঠিক থাকে। সূর্য, চাঁদ আর তারাকে তিনি কাজে লাগিয়ে দেন মানুষের উপকারে, তাদের খাবারের উপকারে। আর জমিন থেকে তিনি বের করে আনেন মানুষের খাবার, তাদের গবাদিপশুর খাবারও। কুরতুবীর হিসাবে আসমানের ভাগে আছে বৃষ্টি, সূর্য, চাঁদ, তারা আর এসবের ভেতরে থাকা নানা উপকার। জমিনের ভাগে আছে মাটি থেকে বেরিয়ে আসা পানি আর উদ্ভিদ।"
+          },
+          {
+            "en": "The shorter commentaries keep to the bare pair. Al-Baghawi: from the heavens, rain; from the earth, plants. The Muyassar adds that the earth also gives minerals and other things. As-Sa'di opens the list wider: the rain sent down, the plants made to grow, the rivers made to burst forth, the fruit brought out of the trees and every kind of animal, all of it made for their benefit and their provision. The shipped article on 27:64 works through the rain-and-crop argument at length; here it serves a single question.",
+            "bn": "সংক্ষিপ্ত তাফসীরগুলো শুধু জোড়াটুকু রাখে। বাগাভী বলেন, আসমানের রিযিক বৃষ্টি, জমিনের রিযিক উদ্ভিদ। মুয়াসসার যোগ করে, জমিন থেকে আসে খনিজ আর আরও নানা কিছু। সা'দী তালিকাটা আরও বড় করেন। তিনি বৃষ্টি নামান, উদ্ভিদ গজান, নদী বইয়ে দেন, গাছ থেকে ফল বের করে আনেন। সব রকমের প্রাণীও তিনি বানিয়েছেন মানুষের উপকার আর রিযিকের জন্য। বৃষ্টি আর ফসলের এই যুক্তি নিয়ে বিস্তারিত আলোচনা আছে ২৭:৬৪ আয়াতের প্রকাশিত প্রবন্ধে। এখানে তা কাজ করে একটিমাত্র প্রশ্নের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Placed in His Mouth",
+          "bn": "উত্তরটাও তাঁর মুখে"
+        },
+        "p": [
+          {
+            "en": "Then comes the turn in the verse: qul Allah, say: Allah. The questioner is told to answer too. At-Tabari explains that the people's own reply has been left out, because the speech already points to it, and he supplies it: if they say, we do not know, then say: the One who provides that for you is Allah. Al-Qurtubi gives the reason: They could not say, this is the work of our gods, so they would say, we do not know. If they said instead that Allah provides for them, the proof that He alone should be worshipped would stand.",
+            "bn": "এরপর আয়াতের মোড়: কুলিল্লাহ, বলো: আল্লাহ। যিনি প্রশ্ন করছেন, উত্তরটাও তাঁকেই দিতে বলা হচ্ছে। তাবারী বুঝিয়ে বলেন, লোকদের নিজেদের উত্তর এখানে বাদ রাখা হয়েছে, কারণ বাক্যটাই সেদিকে ইশারা করে। তারপর তিনি সেটা পূরণ করে দেন: তারা যদি বলে, আমরা জানি না, তবে বলো, যিনি তোমাদের এসব রিযিক দেন তিনি আল্লাহ। এমন উত্তরের কারণ দেখান কুরতুবী। এ তো আমাদের উপাস্যদের কাজ, এ কথা বলার উপায় তাদের ছিল না, তাই তারা বলত, আমরা জানি না। আর যদি বলত, আল্লাহই আমাদের রিযিক দেন, তাহলে প্রমাণ দাঁড়িয়ে যেত যে ইবাদত একমাত্র তাঁরই প্রাপ্য।"
+          },
+          {
+            "en": "Others picture the gap differently. As-Sa'di and the Muyassar say they must admit that it is Allah, and if they will not, the Prophet ﷺ is to say it for them; as-Sa'di adds that you will find no one to push this saying back. Ibn Kathir draws the conclusion. They used to admit that none but Allah provided for them, so let them know likewise that there is no god but Him. As-Sa'di asks the question this leaves: why then worship beside Him what provides you nothing?",
+            "bn": "অন্যরা ফাঁকটা দেখেন অন্যভাবে। সা'দী আর মুয়াসসার বলেন, আল্লাহর কথা তাদের মানতেই হবে। না মানলে নবী ﷺ নিজেই তা বলে দেবেন। সা'দী আরও বলেন, এ কথা ঠেকিয়ে দেওয়ার মতো কাউকে আপনি পাবেন না। ইবন কাসীর এখান থেকে সিদ্ধান্ত টানেন। আল্লাহ ছাড়া কেউ তাদের রিযিক দেয় না, এ কথা তারা মানত। তাহলে এটাও জেনে নিক যে তিনি ছাড়া কোনো ইলাহ নেই। সা'দী সেই প্রশ্নটা তোলেন, যা এরপর বাকি থাকে: তাহলে যে কিছুই রিযিক দেয় না, তাঁর পাশাপাশি তার ইবাদত কেন করো?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Party on Each Road",
+          "bn": "দুই পথে দুই দল"
+        },
+        "p": [
+          {
+            "en": "Wa-inna aw iyyakum la-'ala hudan aw fi dalalin mubin: and indeed, either we or you are upon guidance or in clear error. At-Tabari's paraphrase keeps both options open: say to them, we are upon guidance or in error, or you are in error or upon guidance. Ibn Kathir calls it laff wa nashr and explains: One of the two parties is in falsehood and the other in the right; there is no way for both to be on guidance, or both in error. One of us is correct, and we have set up the proof of tawhid, which shows your shirk to be false.",
+            "bn": "ওয়া ইন্না আও ইয়্যাকুম লাআলা হুদান আও ফী দালালিম মুবীন: আর নিশ্চয়ই আমরা অথবা তোমরা, হয় হিদায়াতের উপর, নয় স্পষ্ট গোমরাহিতে। তাবারীর ব্যাখ্যায় দুই সম্ভাবনাই খোলা থাকে: তাদের বলো, আমরা হিদায়াতে আছি বা গোমরাহিতে, অথবা তোমরা গোমরাহিতে আছ বা হিদায়াতে। ইবন কাসীর একে বলেন লাফ ওয়া নাশর, তারপর বুঝিয়ে দেন। দুই দলের একটি বাতিলের উপর, অন্যটি হকের উপর। দুই দলই হিদায়াতে থাকবে বা দুই দলই গোমরাহিতে, তা হওয়ার কোনো পথ নেই। আমাদের একজনই ঠিক পথে। আর আমরা তাওহীদের প্রমাণ দাঁড় করিয়েছি, যা দেখিয়ে দেয় তোমাদের শিরক বাতিল।"
+          },
+          {
+            "en": "The early reports read the sentence the same way. Qatada, in at-Tabari's chain and in Ibn Kathir, says that the Companions of Muhammad ﷺ said this to the idolaters: by Allah, we and you are not on one affair; one of the two parties is guided. 'Ikrima and Ziyad ibn Abi Maryam, in at-Tabari (through Khusayf) and Ibn Kathir, give the meaning flatly: we are upon guidance and you are in clear error. These are reports from early commentators, not words of the Prophet ﷺ. None of the commentaries fetched for this verse attaches a hadith to it.",
+            "bn": "প্রথম যুগের বর্ণনাগুলোও বাক্যটা একইভাবে পড়ে। কাতাদা বলেন, তাবারী সনদসহ এবং ইবন কাসীরও তা এনেছেন: মুহাম্মাদ ﷺ-এর সাহাবিরা মুশরিকদের এ কথা বলতেন, আল্লাহর কসম, আমরা আর তোমরা একই অবস্থানে নেই, দুই দলের একটিই হিদায়াতপ্রাপ্ত। ইকরিমা আর যিয়াদ ইবন আবী মারইয়াম অর্থটা বলেন সোজাসুজি: আমরা হিদায়াতের উপর, আর তোমরা স্পষ্ট গোমরাহিতে। তাবারী তাঁদের কথা আনেন খুসাইফের সূত্রে, ইবন কাসীরও তাঁদের নাম নেন। এগুলো প্রথম যুগের তাফসীরকারদের বর্ণনা, নবী ﷺ-এর বাণী নয়। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটি এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fairness Inside the Argument",
+          "bn": "যুক্তির ভেতরে ইনসাফ"
+        },
+        "p": [
+          {
+            "en": "Why put it as a choice at all? Al-Qurtubi and al-Baghawi answer in nearly the same words. This is not doubt; it is insaf fi l-hujja, fairness in argument. A man says to another, one of us is lying, while he knows that he himself is truthful and his companion is the liar. Al-Qurtubi spells out the sense: we and you are not on one affair but on two opposed affairs. One party is guided, and that is us; the other is astray, and that is you.",
+            "bn": "তাহলে বিষয়টাকে দুই বিকল্পের আকারে রাখা কেন? কুরতুবী আর বাগাভী প্রায় একই ভাষায় উত্তর দেন। এটা সন্দেহ নয়। এ হলো ইনসাফ ফিল হুজ্জাহ, যুক্তিতর্কে ন্যায্যতা। কেউ অন্যজনকে বলে, আমাদের একজন মিথ্যা বলছে। অথচ সে জানে, সে নিজে সত্যবাদী আর তার সঙ্গীই মিথ্যুক। কুরতুবী অর্থটা খুলে বলেন: আমরা আর তোমরা একই অবস্থানে নেই, আছি পরস্পরবিরোধী দুই অবস্থানে। এক দল হিদায়াতপ্রাপ্ত, সে আমরা। অন্য দল পথভ্রষ্ট, সে তোমরা।"
+          },
+          {
+            "en": "The result, in al-Qurtubi's words, is that He gave them the lie in a way finer than stating it outright, and the meaning is: you are the ones astray, since you associated partners with Him who provides for you from the heavens and the earth. Al-Baghawi says He gave them the lie without stating it, and he names the two sides: the Prophet ﷺ and those who follow him are upon guidance, and whoever opposes him is in error. The fairness lies in the form of the sentence, not in any uncertainty about its answer.",
+            "bn": "কুরতুবীর ভাষায় ফলটা দাঁড়ায় এই: আল্লাহ তাদের মিথ্যাকে মিথ্যা বললেন, তবে সরাসরি মিথ্যাবাদী বলার চেয়ে সুন্দর ভঙ্গিতে। অর্থ হলো, পথভ্রষ্ট তোমরাই, কারণ যিনি আসমান ও জমিন থেকে তোমাদের রিযিক দেন, তাঁর সঙ্গে তোমরা শরিক করেছ। বাগাভী বলেন, আল্লাহ তাদের মিথ্যাবাদী বললেন খোলাখুলি না বলেই। দুই পক্ষের নামও তিনি দেন: নবী ﷺ আর তাঁর অনুসারীরা হিদায়াতের উপর, আর যে তাঁর বিরোধিতা করে সে গোমরাহিতে। ন্যায্যতাটা বাক্যের গড়নে। উত্তর নিয়ে কোনো অনিশ্চয়তা এখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Weighs the Or",
+          "bn": "তাবারীর পাল্লায় ‘আও’"
+        },
+        "p": [
+          {
+            "en": "The small word aw, or, divided the grammarians, as at-Tabari reports. One Basran says it is not doubt: a master may tell his slave, one of us will beat the other, and no hearer is unsure who will do the beating. Another Basran reads aw as wa, meaning and, and cites a line of Jarir in which aw joins two clans, Tha'laba and Riyah, and means both. A Kufan grammarian grants that the meaning is and, but holds that aw is not wa: it serves a choice left to the hearer, as in take a dirham or two if you like.",
+            "bn": "ছোট্ট শব্দ ‘আও’, অর্থাৎ অথবা, নিয়ে ব্যাকরণবিদেরা একমত হননি। তাবারী তাঁদের মতগুলো সাজিয়ে দেন। বসরার একজন বলেন, এখানে সন্দেহের কিছু নেই। মনিব তার দাসকে বলতে পারে, আমাদের একজন অন্যজনকে মারবে। মারবে কে, তা নিয়ে কোনো শ্রোতার মনে খটকা থাকে না। বসরার আরেকজন ‘আও’-কে নেন ‘ওয়া’, অর্থাৎ এবং, অর্থে। প্রমাণ হিসেবে আনেন জারীরের একটি পঙক্তি, যেখানে ‘আও’ দুই গোত্র সা'লাবা আর রিয়াহকে জুড়েছে, আর বোঝাচ্ছে দুটোকেই। কুফার এক ব্যাকরণবিদ মানেন, অর্থটা ‘এবং’-এরই। তবে তাঁর মতে ‘আও’ ‘ওয়া’ নয়। ‘আও’ আসে শ্রোতার হাতে ছেড়ে দেওয়া বাছাইয়ের জন্য, যেমন: চাইলে এক দিরহাম নাও বা দুই।"
+          },
+          {
+            "en": "Al-Qurtubi reports a similar split. For the Basrans aw keeps its own sense and is not for doubt; it is how Arabs speak when the speaker knows the meaning and chooses not to spell it out. Al-Mubarrad, as al-Qurtubi reports him, likens it to a clear-sighted man saying to his companion, one of us is lying, the meaning already known. Abu 'Ubayda and al-Farra', al-Qurtubi says, took aw to mean and; al-Baghawi gives that reading to some. All of them agree on who is guided; they differ over how the word carries it.",
+            "bn": "কুরতুবীও প্রায় একই রকম মতভেদের কথা বলেন। বসরার ব্যাকরণবিদদের মতে ‘আও’ নিজের অর্থেই আছে, সন্দেহ বোঝাতে আসেনি। আরবরা এভাবেই কথা বলে, যখন বক্তা অর্থটা জানে কিন্তু খুলে বলতে চায় না। কুরতুবীর বর্ণনায় মুবাররাদ এর তুলনা দেন এমন একজন দূরদর্শী মানুষের সঙ্গে, যে সঙ্গীকে বলে, আমাদের একজন মিথ্যা বলছে, আর অর্থটা দুজনেরই জানা। কুরতুবী বলেন, আবু উবাইদা আর ফাররা ‘আও’-কে নিয়েছেন ‘এবং’ অর্থে। বাগাভী এই মত দেন ‘কারও কারও’ নামে। হিদায়াতপ্রাপ্ত কে, সে ব্যাপারে এই ব্যাকরণবিদদের প্রত্যেকেই একমত। মতভেদ শুধু শব্দটা সে অর্থ কীভাবে বহন করে, তা নিয়ে।"
+          },
+          {
+            "en": "At-Tabari then gives his own judgement. The correct view, he says, is that this is a command from Allah to His Prophet to give the lie to those he was told to address, in the most beautiful way of giving the lie, as a man says to a companion whose report he means to reject: one of us is a liar, meaning his companion and not himself. For that meaning, at-Tabari says, the sentence was built with aw. The Kufan he cites gives a daily example: to a man swearing to a false report, one says, say: if Allah wills, or: as far as I think.",
+            "bn": "এরপর তাবারী নিজের রায় দেন। তাঁর মতে সঠিক কথা হলো, এটা নবীর প্রতি আল্লাহর আদেশ: যাদের সম্বোধন করতে বলা হয়েছে, তাদের মিথ্যাকে মিথ্যা বলো, তবে সবচেয়ে সুন্দর ভঙ্গিতে। যেমন কেউ সঙ্গীর কোনো খবর নাকচ করতে চাইলে বলে, আমাদের একজন মিথ্যাবাদী। বলছে সে সঙ্গীকেই, নিজেকে নয়। তাবারী বলেন, এই অর্থের জন্যই বাক্যটা ‘আও’ দিয়ে গড়া। তিনি যে কুফী ব্যাকরণবিদের কথা আনেন, তিনি রোজকার কথাবার্তা থেকে একটি নজির দেন। কেউ কসম খেয়ে মিথ্যা খবর দিলে তাকে বলা হয়: বলো, ইনশাআল্লাহ, অথবা বলো, আমার ধারণামতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised Upon It, Sunk in It",
+          "bn": "উপরে আসীন, ভেতরে নিমজ্জিত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the two prepositions of the verse. One of the two groups, of us and of you, is upon guidance, raised above it, or in clear error, sunk in it. The Muyassar says much the same: upon guidance and firmly settled in it, or in plain error and immersed in it. The shipped article on 2:4 and 2:5 sets out this contrast of 'ala and fi. Here it is enough to notice that the guided stand on something, while the astray are inside something.",
+            "bn": "আয়াতের দুটি অব্যয় নিয়ে সা'দী ভাবেন। আমাদের আর তোমাদের দুই দলের একটি হিদায়াতের উপর, তার উপরে আসীন। নয়তো স্পষ্ট গোমরাহিতে, তার ভেতরে ডুবে আছে। মুয়াসসারের কথাও প্রায় এক: হিদায়াতের উপর, তাতে মজবুতভাবে প্রতিষ্ঠিত, নয়তো প্রকাশ্য গোমরাহিতে, তাতে নিমজ্জিত। ‘আলা’ (উপরে) আর ‘ফী’ (ভেতরে), এই দুইয়ের তফাত নিয়ে আলোচনা আছে ২:৪ ও ২:৫ আয়াতের প্রকাশিত প্রবন্ধে। এখানে শুধু এটুকু খেয়াল রাখাই যথেষ্ট: হিদায়াতপ্রাপ্ত দাঁড়িয়ে আছে কিছুর উপর, আর পথভ্রষ্ট আটকে আছে কিছুর ভেতরে।"
+          },
+          {
+            "en": "As-Sa'di then turns to the speaker. This, he says, is speech spoken by someone to whom the truth has become clear, the right course plain, and who is certain of the truth he holds and of the falsity of his opponent's position. We have laid out proofs, clear to us and to you, by which it is known with certainty who is right and who is wrong, who is guided and who astray, so that naming the side after that has no benefit.",
+            "bn": "এরপর সা'দী নজর দেন বক্তার দিকে। তাঁর মতে এ কথা বলে সেই মানুষ, যার কাছে সত্য পরিষ্কার হয়ে গেছে, সঠিক পথ স্পষ্ট। নিজে যে সত্যের উপর আছে তা নিয়ে সে নিশ্চিত, প্রতিপক্ষের অবস্থান যে বাতিল তা নিয়েও। আমরা এমন সব প্রমাণ খুলে দেখিয়েছি, যা আমাদের কাছেও স্পষ্ট, তোমাদের কাছেও। তা থেকে সন্দেহাতীতভাবে জানা যায়, আমাদের মধ্যে কে হকের উপর আর কে বাতিলের উপর, কে হিদায়াতপ্রাপ্ত আর কে পথভ্রষ্ট। এরপর আর নাম ধরে বলে দেওয়ার কোনো ফায়দা থাকে না।"
+          },
+          {
+            "en": "His closing image is a weighing. Set whoever calls to the worship of the Creator, who gave every blessing and turned away every harm, beside whoever draws near to what can neither create nor provide. It becomes clear which party is guided and which astray, and the verse does not need to name it, because, in as-Sa'di's closing words, the description of the state is clearer than the tongue of speech.",
+            "bn": "শেষে সা'দী দুই পাল্লায় মাপেন। এক দিকে সেই মানুষ, যে ডাকে স্রষ্টার ইবাদতের দিকে, যিনি সব নিয়ামত দিয়েছেন, সব বিপদ সরিয়ে দিয়েছেন। অন্য দিকে সেই মানুষ, যে নৈকট্য খোঁজে এমন কিছুর, যা সৃষ্টিও করতে পারে না, রিযিকও দিতে পারে না। কোন দল হিদায়াতপ্রাপ্ত আর কোন দল পথভ্রষ্ট, তখন পরিষ্কার হয়ে যায়। আয়াতকে আর নাম বলে দিতে হয় না। কারণ সা'দীর শেষ কথায়: অবস্থার বর্ণনা মুখের কথার চেয়ে বেশি স্পষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Label Unspoken",
+          "bn": "তকমাটা মুখে না এনে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, drawing on al-Qurtubi and Bayan al-Qur'an, reads the verse as a lesson in address. By this point the proofs were complete, and the occasion seemed to call for telling the idolaters plainly that they were astray. Yet they are not called kafirs or the misguided here. The choice is put to them instead: one of the two sides is on the path of truth, and now it is up to you to think and decide which. A direct label could have made the hearer angry; the gentler form leaves even a hardened opponent considering what is proposed.",
+            "bn": "মাআরিফুল কুরআন, কুরতুবী আর বায়ানুল কুরআনের সূত্রে, আয়াতটিকে সম্বোধনের এক শিক্ষা হিসেবে পড়ে। প্রমাণ ততক্ষণে পূর্ণ হয়ে গেছে। পরিস্থিতি যেন দাবি করছিল মুশরিকদের সোজাসুজি পথভ্রষ্ট বলে দেওয়ার। তবু এখানে তাদের কাফির বা গোমরাহ বলা হয়নি। বরং বিকল্পটা তাদের সামনে রাখা হয়েছে: দুই পক্ষের একটি সত্যের পথে, এবার তোমরা ভেবে ঠিক করো সেটা কোনটি। সরাসরি তকমা দিলে শ্রোতা রেগে যেতে পারত। নরম এই ধরন কট্টর প্রতিপক্ষকেও প্রস্তাবটা নিয়ে ভাবতে বাধ্য করে।"
+          },
+          {
+            "en": "Ma'arif ties this to 16:125, argue with them in the way that is best, and warns that when the method is ignored, opponents turn adamant and cling to their error more firmly. That command has its own shipped article. The surah keeps the same manner in the next verse, 34:25: you will not be asked about what we committed, and we will not be asked about what you do. Ibn Kathir, in the English abridgement, reads it with 10:41 and with Surat al-Kafirun as a disowning. Then 34:26 says their Lord will gather both sides and judge between them in truth.",
+            "bn": "মাআরিফ এর সঙ্গে জুড়ে দেয় ১৬:১২৫ আয়াত, তাদের সঙ্গে বিতর্ক করো সর্বোত্তম পন্থায়। সতর্কও করে: এ পদ্ধতি উপেক্ষা করলে প্রতিপক্ষ জেদি হয়ে ওঠে, নিজের ভুল আরও শক্ত করে আঁকড়ে ধরে। সে আদেশ নিয়ে আলাদা প্রকাশিত প্রবন্ধ আছে। পরের আয়াত ৩৪:২৫-এও সূরাটি একই ধরন ধরে রাখে: আমাদের অপরাধের জন্য তোমাদের জিজ্ঞেস করা হবে না, আর তোমাদের কাজের জন্য আমাদেরও জিজ্ঞেস করা হবে না। ইবন কাসীর, ইংরেজি সংক্ষিপ্ত সংস্করণে, একে ১০:৪১ আয়াত আর সূরা কাফিরূনের সঙ্গে মিলিয়ে সম্পর্কচ্ছেদের ঘোষণা হিসেবে পড়েন। তারপর ৩৪:২৬ জানায়, তাদের রব দুই পক্ষকে একত্র করবেন এবং তাদের মধ্যে সত্যের সঙ্গে ফয়সালা করবেন।"
+          },
+          {
+            "en": "The verse was spoken to the idolaters of Makkah, and it declines even to name them astray, though the case against their worship had been made. It records one argument at one moment of the call. It names no present-day group, licenses nothing against any living person or community, and sets out no ruling or penalty. What it hands the reader is a question to ask at every meal, and a manner of speaking about the truth that trusts the evidence to do its work.",
+            "bn": "আয়াতটি বলা হয়েছিল মক্কার মুশরিকদের উদ্দেশে। তাদের উপাসনার বিরুদ্ধে যুক্তি পুরো হয়ে যাওয়ার পরও আয়াত তাদের পথভ্রষ্ট বলে নাম ধরে ডাকেনি। দাওয়াতের একটি সময়ের একটি বিতর্কের কথা এখানে লেখা আছে। আজকের কোনো দলের নাম এতে নেই। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না, কোনো বিধান বা শাস্তিও এতে নেই। পাঠকের হাতে আয়াতটি তুলে দেয় এমন এক প্রশ্ন, যা প্রতিবার খেতে বসে করা যায়। আর দেয় সত্য নিয়ে কথা বলার এমন এক ধরন, যা প্রমাণের উপর ভরসা রাখে।"
+          }
+        ]
+      }
+    ]
+  },
   "34:27": {
     "sections": [
       {
