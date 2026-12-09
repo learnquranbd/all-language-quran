@@ -6055,6 +6055,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:88": {
+    "sections": [
+      {
+        "h": {
+          "en": "Out of the Fire, a Calf",
+          "bn": "আগুন থেকে উঠে এল বাছুর"
+        },
+        "p": [
+          {
+            "en": "Fa-akhraja lahum: so he brought out for them. The verse completes the sentence the people began in 20:87, whose excuse ended on the words, and likewise the Samiri cast. Now the Samiri's casting bears its fruit. At-Tabari spells out the clause: the Samiri brought out for them, from what they had cast and from what he himself had cast, a calf, a body, with a khuwar. Khuwar, he says, is a sound, the sound of cattle, and al-Qurtubi gives the same gloss in a short phrase.",
+            "bn": "ফাআখরাজা লাহুম: অতঃপর সে তাদের জন্য বের করে আনল। ২০:৮৭ আয়াতে লোকেরা যে বাক্য শুরু করেছিল, এ আয়াত সেটাই শেষ করে। তাদের অজুহাত থেমেছিল এই কথায়: আর এভাবেই সামিরীও নিক্ষেপ করল। এবার সেই নিক্ষেপের ফল দেখা দিল। তাবারী বাক্যটা খুলে বলেন: তারা যা ফেলেছিল আর সামিরী নিজে যা ফেলেছিল, তা থেকে সামিরী তাদের জন্য বের করল একটা বাছুর, একটা দেহ, যার আছে খুওয়ার। খুওয়ার মানে আওয়াজ, তাঁর ভাষায় গরুর ডাক। কুরতুবীও ছোট্ট এক বাক্যে একই অর্থ দেন।"
+          },
+          {
+            "en": "The Muyassar puts the scene in one line: the Samiri made for the Children of Israel, out of gold, a calf, a body that lowed as cattle low. Al-Qurtubi notes that he has already treated all of this under al-A'raf, where the same calf appears at 7:148. Nothing in the verse calls the thing a god until the people speak. The object comes first, silent in its making; the claim about it comes second, in human mouths. The whole verse turns on the distance between what the thing was and what was said about it.",
+            "bn": "মুয়াসসার পুরো দৃশ্যটা এক লাইনে বলে দেয়: সামিরী বনী ইসরাঈলের জন্য সোনা দিয়ে বানাল একটা বাছুর, একটা দেহ, যা গরুর মতো হাম্বা ডাকত। কুরতুবী জানান, এসব আলোচনা তিনি আগেই সূরা আরাফে সেরে এসেছেন। সেখানে ৭:১৪৮ আয়াতে এই বাছুরেরই উল্লেখ আছে। লোকেরা মুখ খোলার আগে আয়াতের কোথাও জিনিসটাকে ইলাহ বলা হয়নি। আগে আসে বস্তুটা, তৈরির সময় সে নীরব। তার সম্পর্কে দাবিটা আসে পরে, মানুষের মুখ থেকে। জিনিসটা আসলে কী ছিল আর তাকে নিয়ে কী বলা হলো, পুরো আয়াত ঘোরে এই দুইয়ের ফারাক নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Handful Thrown on Gold",
+          "bn": "সোনার ওপর এক মুঠো মাটি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records that the scholars differed over how the Samiri brought the calf out. In his first report, Qatada says that once thirty nights had passed, the Samiri told the people that what had befallen them was a punishment for the ornaments they held. They threw the ornaments to him and he shaped them into the form of a cow. He had tied up in his turban or his garment a handful from the track of Jibril's horse, and he threw it in with the ornaments and the form. Then it began to low as cattle low.",
+            "bn": "তাবারী জানান, সামিরী কীভাবে বাছুরটা বের করেছিল, তা নিয়ে আলেমদের মধ্যে মতভেদ আছে। তাঁর প্রথম বর্ণনায় কাতাদা বলেন, ত্রিশ রাত পেরিয়ে গেলে সামিরী লোকদের বলল, তোমাদের ওপর যা নেমেছে, তা তোমাদের কাছে থাকা অলংকারের শাস্তি। তারা অলংকারগুলো তার দিকে ছুড়ে দিল, আর সে সেগুলো দিয়ে গরুর আকৃতি গড়ল। জিবরাঈল (আঃ)-এর ঘোড়ার পায়ের ছাপ থেকে এক মুঠো মাটি সে আগেই পাগড়িতে বা কাপড়ে বেঁধে রেখেছিল। সেটা সে অলংকার আর আকৃতিটার সঙ্গে ছুড়ে দিল। তখন সেটা গরুর মতো হাম্বা ডাকতে লাগল।"
+          },
+          {
+            "en": "As-Suddi, in at-Tabari, tells it differently. Harun (AS) told them the Copts' ornaments were spoils, not lawful to them, and had them buried in a pit until Musa (AS) returned. The Samiri threw his handful into it, and, in as-Suddi's wording, Allah brought out of the ornaments a calf. As-Sa'di adds the Samiri's own thought: that whatever he threw the handful on would come to life, as a trial and a test. The Samiri's own account of that handful comes in 20:96.",
+            "bn": "তাবারীর কাছে সুদ্দীর বর্ণনা একটু আলাদা। হারূন (আঃ) তাদের বলেছিলেন, কিবতীদের অলংকার গনীমতের মাল, তোমাদের জন্য হালাল নয়। মূসা (আঃ) ফেরা পর্যন্ত সেগুলো একটা গর্তে পুঁতে রাখার ব্যবস্থাও তিনি করেন। সামিরী সেই গর্তে তার মুঠোর মাটি ছুড়ে দিল। সুদ্দীর ভাষায়, এরপর আল্লাহ অলংকার থেকে একটা বাছুর বের করলেন। সাদী যোগ করেন সামিরীর মনের ভাবনাটা: এই মাটি যার ওপর ফেলবে, তা জীবন্ত হয়ে উঠবে। আর এটা ছিল ফিতনা ও পরীক্ষা। মুঠোভর মাটির কথা সামিরী নিজের মুখে বলেছে ২০:৯৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Flesh and Blood, or Wind",
+          "bn": "রক্তমাংস, নাকি বাতাস"
+        },
+        "p": [
+          {
+            "en": "Jasad, a body, is the word the commentators pull in two directions, and al-Qurtubi sets out both. In the first view the calf became flesh and blood once the handful was thrown on it; he names al-Hasan, Qatada and as-Suddi for this. In the second, its lowing came from the wind. Holes had been worked into it, and when the wind entered its hollow it lowed, with no life in it at all. That, he says, is the view of Mujahid.",
+            "bn": "জাসাদ, অর্থাৎ দেহ। এই শব্দটাকে তাফসীরকারেরা দুই দিকে টানেন, আর কুরতুবী দুটো মতই সাজিয়ে দেন। প্রথম মতে মুঠোর মাটি পড়ার পর বাছুরটা রক্তমাংসের হয়ে যায়। এ মতের পক্ষে তিনি হাসান, কাতাদা ও সুদ্দীর নাম নেন। দ্বিতীয় মতে তার হাম্বা ডাক আসত বাতাস থেকে। তার গায়ে কিছু ছিদ্র করা হয়েছিল। ভেতরের ফাঁপা জায়গায় বাতাস ঢুকলে সেটা ডেকে উঠত, অথচ তাতে প্রাণের লেশমাত্র ছিল না। কুরতুবী বলেন, এটা মুজাহিদের মত।"
+          },
+          {
+            "en": "The reports from Ibn 'Abbas (RA) fall on both sides. Al-Qurtubi relays from him that it lowed as a living calf lows. The English abridgment of Ibn Kathir relays from him the opposite picture: by Allah, the sound was nothing but wind that entered from behind and came out of its mouth. As-Suddi, in both Ibn Kathir and at-Tabari, says it used to low and to walk. As-Sa'di likewise says that it moved and had a voice after it had been inert.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে আসা বর্ণনা দুই দিকেই পড়ে। কুরতুবী তাঁর সূত্রে আনেন, জীবন্ত বাছুর যেভাবে ডাকে, এটাও সেভাবে ডেকেছিল। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ তাঁর সূত্রে আনে উল্টো ছবি: আল্লাহর কসম, আওয়াজটা ছিল নিছক বাতাস, পেছন দিয়ে ঢুকে মুখ দিয়ে বেরোত। ইবন কাসীর ও তাবারী দুজনের কাছেই সুদ্দী বলেন, সেটা ডাকত আর হাঁটত। সাদীও বলেন, নিষ্প্রাণ থাকার পর সেটা নড়ে উঠল, তার আওয়াজও হলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an weighs the two by number: some commentators held it was only a lifeless body whose sound came from a contrivance, while the majority held that it showed signs of life. The verse itself settles neither. It gives a body and a sound and leaves the mechanism unsaid, and what it says next makes the dispute matter less than it seems. Breath or wind, the thing could not return a word (20:89). A calf that walked was no more a god than a calf that whistled.",
+            "bn": "মাআরিফুল কুরআন সংখ্যা দিয়ে দুই মতের ওজন মাপে। কিছু তাফসীরকারের মতে এটা ছিল প্রাণহীন দেহ, আওয়াজটা তৈরি হতো বিশেষ কৌশলে। আর অধিকাংশের মতে তাতে প্রাণের লক্ষণ ছিল। আয়াত নিজে কোনোটার মীমাংসা করে না। দেহ আর আওয়াজের কথা বলে, কলকব্জার কথা বলে না। তার পরের কথাটা শুনলে বিতর্কটা আর তত বড় মনে হয় না। নিঃশ্বাস হোক বা বাতাস, জিনিসটা একটা কথারও জবাব দিতে পারত না (২০:৮৯)। হাঁটা বাছুর যতটুকু ইলাহ, শিস দেওয়া বাছুরও ঠিক ততটুকু, অর্থাৎ একেবারেই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mentioned, Not Relied On",
+          "bn": "উল্লেখ আছে, ভরসা নেই"
+        },
+        "p": [
+          {
+            "en": "Around this sound the commentators gather reports that need weighing before use. Ibn Kathir, through Ibn Abi Hatim, and al-Qurtubi both relay a report traced to Ibn 'Abbas by way of Hammad, Simak and Sa'id ibn Jubayr, which ties the lowing to a prayer of Harun (AS) when he passed the Samiri at work. Neither grades it, and Ibn Kathir notes a second version from Hammad with a phrase reversed. Al-Qurtubi also relays, under 'it is narrated' and with no chain, an exchange between Musa (AS) and his Lord about the calf. Both are mentioned here and nothing is built on them.",
+            "bn": "এই আওয়াজকে ঘিরে তাফসীরকারেরা কিছু বর্ণনা জড়ো করেন, যেগুলো কাজে লাগানোর আগে যাচাই দরকার। ইবন কাসীর ইবন আবী হাতিমের সূত্রে, আর কুরতুবীও, ইবন আব্বাস পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন। সনদে আছেন হাম্মাদ, সিমাক ও সাঈদ ইবন জুবাইর। বর্ণনাটি হাম্বা ডাককে জুড়ে দেয় হারূন (আঃ)-এর এক দোয়ার সঙ্গে, যখন তিনি কাজে ব্যস্ত সামিরীর পাশ দিয়ে যাচ্ছিলেন। দুজনের কেউই এর মান বলেননি। ইবন কাসীর হাম্মাদ থেকে আরেকটি পাঠও উল্লেখ করেন, যেখানে একটি বাক্যাংশ উল্টে গেছে। কুরতুবী 'বর্ণিত আছে' বলে, কোনো সনদ ছাড়া, বাছুর নিয়ে মূসা (আঃ) ও তাঁর রবের এক কথোপকথনও আনেন। দুটোই এখানে শুধু উল্লেখ করা হলো, এর ওপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir notes that the Futun report from al-Hasan al-Basri gives the calf a name; nothing rests on it either. No tafsir fetched for this verse attaches a sound hadith of the Prophet ﷺ to it. Ibn Kathir does draw a comparison: they claimed to be ridding themselves of the Copts' ornaments and ended up worshipping a calf, fleeing something detestable into something far worse. He likens it to Ibn 'Umar (RA), whom al-Bukhari records (5994) answering an Iraqi's question on mosquito blood by recalling the killing of the Prophet's grandson. That narration is not about this verse, and licenses nothing against any people today.",
+            "bn": "ইবন কাসীর জানান, হাসান বসরী থেকে আসা ফুতূনের বর্ণনায় বাছুরটার একটা নাম আছে। এর ওপরও কিছু নির্ভর করে না। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর নবী ﷺ-এর কোনো সহীহ হাদীস এর সঙ্গে যুক্ত করেনি। তবে ইবন কাসীর একটা তুলনা টানেন। তারা দাবি করেছিল কিবতীদের অলংকার থেকে মুক্ত হচ্ছে, আর শেষে বাছুরের পূজায় গিয়ে পড়ল। ঘৃণ্য এক জিনিস থেকে পালিয়ে ঢুকল তার চেয়ে ঢের খারাপ জিনিসে। তিনি একে মেলান ইবন উমার (রাঃ)-এর ঘটনার সঙ্গে। বুখারী (৫৯৯৪) বর্ণনা করেছেন, ইরাকের এক লোক তাঁকে মশার রক্তের বিধান জিজ্ঞেস করলে তিনি নবী ﷺ-এর নাতিকে হত্যার কথা মনে করিয়ে দেন। বর্ণনাটি এ আয়াত নিয়ে নয়, আর আজকের কোনো জনগোষ্ঠীর বিরুদ্ধে কিছুর অনুমতিও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "And the God of Musa",
+          "bn": "মূসারও ইলাহ, দাবি তাদের"
+        },
+        "p": [
+          {
+            "en": "Then the speech: fa-qalu hadha ilahukum wa-ilahu Musa, so they said, this is your god and the god of Musa. Who said it? At-Tabari reads the plural plainly: the people of Musa who worshipped the calf said, this is what you worship and what Musa worships. As-Suddi, in at-Tabari, puts the first words in the Samiri's mouth, the moment the people saw the calf. Al-Qurtubi gives the words to the Samiri and those who followed him.",
+            "bn": "এরপর আসে কথাটা: ফাকালূ হাযা ইলাহুকুম ওয়া ইলাহু মূসা, তারা বলল, এটাই তোমাদের ইলাহ আর মূসারও ইলাহ। কে বলেছিল? তাবারী বহুবচনটা সোজাসুজি পড়েন: মূসার জাতির যারা বাছুরের পূজা করেছিল, তারাই বলেছিল, এটাই তোমাদের মাবুদ, মূসারও মাবুদ। তাবারীর কাছে সুদ্দীর বর্ণনায় প্রথম কথাটা সামিরীর মুখে, লোকেরা বাছুরটা দেখামাত্র। কুরতুবী কথাটা দেন সামিরী আর তার অনুসারীদের মুখে।"
+          },
+          {
+            "en": "The Muyassar and Ibn Kathir narrow the speakers. The Muyassar says those among them who were tempted by it said it to the others; Ibn Kathir says it was the misguided among them, who were tempted by the calf and worshipped it. Ma'arif al-Qur'an has the Samiri and his friends say it to the Children of Israel. The verse describes what a faction among the Children of Israel said and did in that hour. It licenses nothing against any Jewish person or community living now, or against anyone else.",
+            "bn": "মুয়াসসার আর ইবন কাসীর বক্তাদের পরিসর ছোট করে আনেন। মুয়াসসার বলে, তাদের মধ্যে যারা এর ফিতনায় পড়েছিল, তারা বাকিদের এ কথা বলেছিল। ইবন কাসীরের ভাষায়, বলেছিল তাদের মধ্যকার পথভ্রষ্টরা, যারা বাছুরের ফিতনায় পড়ে তার পূজা করেছিল। মাআরিফুল কুরআনে সামিরী ও তার সঙ্গীরা কথাটা বলে বনী ইসরাঈলকে। আয়াতটি সেই সময়ে বনী ইসরাঈলের একটি দল যা বলেছিল ও করেছিল, তারই বর্ণনা দেয়। আজকের কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে, কিংবা অন্য কারও বিরুদ্ধে, এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "The striking word is the second ilah. The claim is not that the calf rivals the God of Musa; it is that the calf is the God of Musa. Al-Qurtubi links this to an old leaning among them toward likening God to created things, as when they had asked, make for us a god as they have gods (7:138). Ibn Kathir, through Ibn Ishaq from Ibn 'Abbas, records what followed: they devoted themselves to it and loved it with a love they had never given to anything.",
+            "bn": "চমকে দেওয়ার মতো শব্দ হলো দ্বিতীয় ইলাহ। দাবিটা এই নয় যে বাছুর মূসার ইলাহর প্রতিদ্বন্দ্বী। দাবিটা হলো, বাছুরই মূসার ইলাহ। কুরতুবী একে মেলান তাদের পুরোনো এক ঝোঁকের সঙ্গে: আল্লাহকে সৃষ্টির মতো করে ভাবা। যেমন তারা একবার বলেছিল, আমাদের জন্যও একটা ইলাহ বানিয়ে দিন, যেমন ওদের ইলাহ আছে (৭:১৩৮)। ইবন কাসীর ইবন ইসহাকের সূত্রে ইবন আব্বাস থেকে জানান এর পরে কী হলো: তারা এর পূজায় লেগে রইল, আর একে এমন ভালোবাসল, যেমন আর কোনো কিছুকে কখনো ভালোবাসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fa-Nasiya, Read Three Ways",
+          "bn": "ফানাসিয়া: তিন রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "The verse ends on one verb, fa-nasiya, and at-Tabari lays out the dispute over it: who said it, who is described by it, and what it means. His own gloss of the word is: he strayed and left. The most widely carried reading keeps it in the calf-worshippers' speech about Musa (AS): he forgot his god here and went off to look for him. Ibn Kathir gives it from the Futun report of Ibn 'Abbas and from Mujahid. Al-Baghawi, as-Sa'di, the Muyassar and Ma'arif al-Qur'an read it so, and at-Tabari brings it from Ibn 'Abbas, Qatada, Mujahid, as-Suddi, Ibn Zayd and ad-Dahhak.",
+            "bn": "আয়াত শেষ হয় একটিমাত্র ক্রিয়ায়: ফানাসিয়া। তাবারী এর মতভেদটা খুলে দেখান: কথাটা কার, কার বৈশিষ্ট্য বোঝানো হচ্ছে, আর এর অর্থ কী। শব্দটার নিজস্ব ব্যাখ্যা তিনি দেন এভাবে: সে পথ হারাল আর ছেড়ে গেল। সবচেয়ে বেশি প্রচলিত পাঠে এটা মূসা (আঃ) সম্পর্কে বাছুর-পূজারিদেরই কথা: সে তার ইলাহকে এখানে ভুলে রেখে তাঁকে খুঁজতে চলে গেছে। ইবন কাসীর এটা আনেন ইবন আব্বাসের ফুতূন বর্ণনা ও মুজাহিদ থেকে। বাগাভী, সাদী, মুয়াসসার ও মাআরিফুল কুরআনও এভাবে পড়ে। তাবারী এ মত আনেন ইবন আব্বাস, কাতাদা, মুজাহিদ, সুদ্দী, ইবন যায়দ ও দাহহাক থেকে।"
+          },
+          {
+            "en": "A second reading, which Ibn Kathir and al-Qurtubi both relay through Simak from 'Ikrima from Ibn 'Abbas, keeps the word in their mouths but changes its object: Musa forgot to tell you that this is your god. A third takes the verb out of their mouths altogether. Through Ibn Ishaq, from Sa'id ibn Jubayr, from Ibn 'Abbas, at-Tabari and Ibn Kathir report that this is Allah speaking about the Samiri: he forgot, meaning he abandoned the Islam he had been following. Al-Qurtubi gives the same sense from Ibn al-A'rabi.",
+            "bn": "দ্বিতীয় পাঠটি ইবন কাসীর ও কুরতুবী দুজনেই আনেন সিমাকের মাধ্যমে, ইকরিমা থেকে, ইবন আব্বাস থেকে। এতেও কথাটা তাদের মুখেই থাকে, শুধু ভুলে যাওয়ার বিষয়টা বদলায়: মূসা তোমাদের জানাতে ভুলে গেছে যে এটাই তোমাদের ইলাহ। তৃতীয় পাঠ ক্রিয়াটাকে তাদের মুখ থেকে পুরোপুরি সরিয়ে নেয়। ইবন ইসহাকের মাধ্যমে, সাঈদ ইবন জুবাইর থেকে, ইবন আব্বাস থেকে তাবারী ও ইবন কাসীর জানান, এটা সামিরী সম্পর্কে আল্লাহর কথা। সে ভুলে গেল, মানে যে ইসলামের ওপর সে ছিল, তা ছেড়ে দিল। কুরতুবী একই অর্থ আনেন ইবনুল আরাবী থেকে।"
+          },
+          {
+            "en": "At-Tabari states his preference: the clause is Allah's report of what the Samiri said, describing Musa as having forgotten his Lord, with the Lord he went seeking being the calf. He gives two reasons, the agreement of the authorities of interpretation, and the verb's place directly after the mention of Musa. The English abridgment of Ibn Kathir keeps only the third reading. The disagreement stands. On either of the first two readings, the words are the calf-worshippers' accusation, not a description of Musa (AS).",
+            "bn": "তাবারী নিজের পছন্দ জানান: বাক্যটা সামিরীর কথার ব্যাপারে আল্লাহর খবর। সামিরী মূসাকে বর্ণনা করেছিল এমনভাবে যেন তিনি তাঁর রবকে ভুলে গেছেন, আর যে রবকে খুঁজতে তিনি গেছেন, সেটা নাকি এই বাছুর। দুটি কারণ তিনি দেখান। প্রথমত তাফসীর-বিশেষজ্ঞদের ঐকমত্য। দ্বিতীয়ত ক্রিয়াটা বসেছে মূসার উল্লেখের ঠিক পরেই। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ শুধু তৃতীয় পাঠটা রেখেছে। মতভেদটা মতভেদই থাকছে। তবে প্রথম দুই পাঠের যেকোনোটায় কথাগুলো বাছুর-পূজারিদের অভিযোগ, মূসা (আঃ)-এর বর্ণনা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blaming the Man on the Mountain",
+          "bn": "পাহাড়ে থাকা মানুষটির ঘাড়ে দোষ"
+        },
+        "p": [
+          {
+            "en": "Set the two readings that keep the word in their mouths side by side and a single move appears. The one man who could have answered was away at his appointment. In his absence they made his name carry their idol and made his memory carry the fault. Al-Qurtubi spells the accusation out: that Musa went astray in his search, did not know where his Lord was, and missed the road to Him. Every word of that is what they said, and the Qur'an gives it no assent; its answer follows in 20:89.",
+            "bn": "যে দুই পাঠে কথাটা তাদের মুখে থাকে, সে দুটো পাশাপাশি রাখলে একটা চাল চোখে পড়ে। জবাব দিতে পারতেন যে একজন মানুষ, তিনি তখন নির্ধারিত সাক্ষাতে দূরে। তাঁর অনুপস্থিতিতে তারা তাঁর নামের ওপর চাপাল নিজেদের মূর্তি, আর তাঁর স্মৃতির ওপর চাপাল দোষ। কুরতুবী অভিযোগটা খুলে বলেন: মূসা খুঁজতে গিয়ে পথ হারিয়েছে, তার রব কোথায় তা জানে না, রবের কাছে যাওয়ার রাস্তা ভুল করেছে। এর প্রতিটি কথা তাদের মুখের কথা। কুরআন এতে কোনো সায় দেয় না, তার জবাব আসে ২০:৮৯ আয়াতে।"
+          },
+          {
+            "en": "The truth ran the other way. Allah had already told Musa (AS) on the mountain that his people had been tried in his absence and that the Samiri had led them astray (20:85). Ibn Zayd's gloss in at-Tabari shows how the accusation was dressed: he forgot that his Lord had made the appointment with him here. The lie borrows the words of devotion, a promise, a meeting place, a Lord, and turns them on the man who taught them all three. Slander of the absent rarely sounds like slander; it usually sounds like piety.",
+            "bn": "আসল ঘটনা ছিল উল্টো। পাহাড়েই আল্লাহ মূসা (আঃ)-কে জানিয়ে দিয়েছিলেন, তাঁর অনুপস্থিতিতে তাঁর জাতিকে পরীক্ষায় ফেলা হয়েছে আর সামিরী তাদের পথভ্রষ্ট করেছে (২০:৮৫)। তাবারীর কাছে ইবন যায়দের ব্যাখ্যা দেখায় অভিযোগটাকে কী পোশাক পরানো হয়েছিল: সে ভুলে গেছে যে তার রব তার সঙ্গে সাক্ষাতের জায়গা ঠিক করেছিলেন এখানেই। মিথ্যাটা ধার করে ইবাদতের শব্দগুলো: ওয়াদা, সাক্ষাতের স্থান, রব। তারপর সেগুলোই তাক করে সেই মানুষটার দিকে, যিনি তাদের এই তিনটিই শিখিয়েছিলেন। অনুপস্থিত মানুষের নামে অপবাদ সাধারণত অপবাদের মতো শোনায় না, শোনায় দ্বীনদারির মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question They Skipped",
+          "bn": "যে প্রশ্ন তারা এড়িয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir introduces the next verse as Allah's reply: a rebuke, and an exposure of the folly of what they had gone after. As-Sa'di names that folly as dullness: they saw a strange thing that lowed after it had been inert, and took it for the God of the earth and the heavens. The reply is a question they could have asked themselves: did they not see that it returned no word to them and held for them neither harm nor benefit (20:89)? The calf had a sound, and the commentators argue over that sound. It never had speech.",
+            "bn": "ইবন কাসীর পরের আয়াতটাকে পরিচয় করান আল্লাহর জবাব হিসেবে: ধমক, আর তারা যার পেছনে ছুটেছিল তার নির্বুদ্ধিতা ফাঁস করে দেওয়া। সাদী এই নির্বুদ্ধিতার নাম দেন বোধহীনতা। নিষ্প্রাণ থাকার পর হাম্বা ডাকা এক অদ্ভুত জিনিস দেখে তারা ভেবে বসল, এটাই আসমান-জমিনের ইলাহ। জবাবটা এমন এক প্রশ্ন, যা তারা নিজেরাই নিজেদের করতে পারত: তারা কি দেখে না, এটা তাদের কোনো কথার জবাব দেয় না, আর তাদের ক্ষতি বা উপকারের কোনো ক্ষমতাও রাখে না (২০:৮৯)? বাছুরটার আওয়াজ ছিল, তাফসীরকারেরা তর্ক করেন সেই আওয়াজ নিয়েই। কিন্তু কথা তার কখনো ছিল না।"
+          },
+          {
+            "en": "For a reader now, the verse is less about gold than about how a claim gets made. Something impressive appears, it makes a sound, and someone says: this is what your teacher meant; he forgot. The Qur'an's test is short. Does it answer? Can it harm or help? Does it fit what the absent teacher actually left behind, which Harun (AS) was still among them to repeat (20:90)? A faith that needs its object in the hand will always be offered one. A faith in the Lord who is not seen keeps its patience, holds to the word left with it, and refuses to fill a teacher's silence with blame.",
+            "bn": "আজকের পাঠকের কাছে আয়াতটা সোনার গল্পের চেয়ে বেশি, একটা দাবি কীভাবে দাঁড় করানো হয় তার গল্প। চোখধাঁধানো কিছু হাজির হয়, তা থেকে আওয়াজ বেরোয়, আর কেউ বলে: তোমাদের শিক্ষক এটাই বোঝাতে চেয়েছিলেন, তিনি ভুলে গেছেন। কুরআনের যাচাই ছোট্ট। এটা কি জবাব দেয়? এর কি ক্ষতি বা উপকারের ক্ষমতা আছে? অনুপস্থিত শিক্ষক আসলে যা রেখে গেছেন, তার সঙ্গে কি এটা মেলে? সে কথা মনে করিয়ে দিতে হারূন (আঃ) তখনো তাদের মাঝেই ছিলেন (২০:৯০)। যে ঈমানের মাবুদকে হাতে ধরা চাই, তার সামনে কেউ না কেউ একটা মাবুদ এনে হাজির করবেই। আর যে ঈমান না-দেখা রবের ওপর, সে ধৈর্য ধরে, তার কাছে রেখে যাওয়া কথা আঁকড়ে থাকে, আর শিক্ষকের নীরবতাকে দোষারোপ দিয়ে ভরায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "20:90": {
     "sections": [
       {

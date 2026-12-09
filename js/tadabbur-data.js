@@ -48473,6 +48473,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah is far above taking a wife, a child or anything for amusement; keep your thoughts and words about Him free of every creaturely measure.",
     "lessonBn": "স্ত্রী, সন্তান বা খেলার কোনো বস্তু গ্রহণ করা থেকে আল্লাহ বহু ঊর্ধ্বে। তাঁকে নিয়ে আপনার ভাবনা ও কথাকে সৃষ্টির সব মাপ থেকে মুক্ত রাখুন।"
+  },
+  "20:88": {
+    "reflectionEn": "The ornaments went into the fire and a calf came out, a body that made a sound like cattle. Then came the sentence that did the real damage: this is your god, and the god of Musa; he forgot. The idol was not set up as a rival to the prophet. It was presented as his, with his name on it. He was away on the mountain, so he could not answer, and the absent man was made to carry the blame. The very next verse asks what they never asked: does it return a word? Can it harm or help? What have I accepted because a respected name was attached to it, without once asking whether it can answer?",
+    "reflectionBn": "অলংকারগুলো আগুনে পড়ল, আর বেরিয়ে এল একটা বাছুর। একটা দেহ, যা গরুর মতো হাম্বা ডাকে। আসল সর্বনাশটা ঘটাল এর পরের কথাটা: এটাই তোমাদের ইলাহ, মূসারও ইলাহ, সে ভুলে গেছে। মূর্তিটাকে নবীর প্রতিদ্বন্দ্বী বানিয়ে দাঁড় করানো হয়নি। দেখানো হলো তাঁরই জিনিস বলে, গায়ে তাঁর নাম সেঁটে। তিনি তখন পাহাড়ে, জবাব দেওয়ার উপায় নেই। যে মানুষটা সেখানে নেই, দোষের বোঝা চাপল তাঁরই কাঁধে। ঠিক পরের আয়াত সেই প্রশ্নটা তোলে, যা তারা কখনো করেনি: এটা কি একটা কথারও জবাব দেয়? এর কি ক্ষতি বা উপকার করার সাধ্য আছে? সম্মানিত কারও নাম জুড়ে দেওয়া হয়েছে বলেই আমি কী কী মেনে নিয়েছি, অথচ একবারও যাচাই করিনি সেটা জবাব দিতে পারে কি না?",
+    "pointsEn": [
+      "What have I accepted mainly because a trusted name was attached to it, and what would remain if the name were taken away?",
+      "When something impressive appears suddenly, do I ask what it can actually do, or only notice how it looks and sounds?",
+      "When a teacher or a guide is away, do I hold to what he left with me, or to whoever speaks loudest in his absence?",
+      "Have I ever filled someone's silence with blame, the way the crowd said of Musa that he forgot?",
+      "What do I love with a love I give to nothing else, and has it earned that place?"
+    ],
+    "pointsBn": [
+      "বিশ্বস্ত কারও নাম জুড়ে আছে বলেই আমি কী কী মেনে নিয়েছি? নামটা সরিয়ে নিলে তার কতটুকু টিকে থাকে?",
+      "হঠাৎ চোখধাঁধানো কিছু সামনে এলে আমি কি জানতে চাই সেটা আসলে কী করতে পারে, নাকি শুধু তার চেহারা আর আওয়াজেই আটকে যাই?",
+      "শিক্ষক বা পথপ্রদর্শক কাছে না থাকলে আমি কি তাঁর রেখে যাওয়া কথা আঁকড়ে থাকি, নাকি তাঁর অনুপস্থিতিতে যার গলা সবচেয়ে চড়া, তার পেছনে চলি?",
+      "কারও চুপ থাকা বা দূরে থাকার ফাঁকটা কি কখনো দোষারোপ দিয়ে ভরিয়েছি, যেমন ভিড়ের লোকেরা মূসা (আঃ) সম্পর্কে বলেছিল, সে ভুলে গেছে?",
+      "কোন জিনিসকে আমি এমন ভালোবাসা দিই, যা আর কাউকে দিই না? সে জায়গা কি তার প্রাপ্য?"
+    ],
+    "lessonEn": "Test every claim to the sacred by what it can truly do, not by the name attached to it, and never fill an absent teacher's silence with blame.",
+    "lessonBn": "পবিত্রতার যেকোনো দাবি যাচাই করুন সেটা আসলে কী করতে পারে তা দিয়ে, গায়ে কার নাম লাগানো তা দিয়ে নয়। আর অনুপস্থিত শিক্ষকের নীরবতা কখনো দোষারোপ দিয়ে ভরাবেন না।"
   }
 };
 
