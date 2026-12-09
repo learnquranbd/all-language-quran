@@ -8431,6 +8431,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:114": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked After the Gilded Speech",
+          "bn": "সাজানো কথার পরে একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse arrives at the end of a hard run. 6:109 reported their strongest oaths that a sign would bring them to belief; 6:111 said that angels sent down, the dead speaking and everything gathered before them would not move them unless Allah willed; 6:112 and 6:113 named the enemies every prophet is given and the gilded speech they pass to one another. Ma'arif al-Qur'an sums up what came before: the people of Makkah demanded miracles of their own choosing, and the Prophet ﷺ asked them to ponder the signs and proofs they had already seen.",
+            "bn": "আয়াতটি আসে একটানা কঠিন কয়েকটি আয়াতের শেষে। ৬:১০৯ জানিয়েছে, তারা কঠিন কসম খেয়ে বলত, নিদর্শন এলেই ঈমান আনবে। ৬:১১১ বলেছে, ফেরেশতা নামলেও, মৃতেরা কথা বললেও, সবকিছু চোখের সামনে জড়ো করা হলেও আল্লাহ না চাইলে তারা ঈমান আনত না। ৬:১১২ ও ৬:১১৩ জানিয়েছে, প্রত্যেক নবীর জন্য শত্রু ঠিক করা আছে, আর তারা একে অন্যকে চটকদার কথা জোগায়। মাআরিফুল কুরআন আগের অংশের সারকথা দেয় এভাবে: মক্কার লোকেরা নিজেদের পছন্দমতো মুজিযা দাবি করছিল, আর নবী ﷺ তাদের বলেছিলেন, যে নিদর্শন আর প্রমাণ তারা আগেই দেখেছে সেগুলো নিয়ে ভাবতে।"
+          },
+          {
+            "en": "Then comes a question: afa-ghayra Allahi abtaghi hakaman, then is it other than Allah I should seek as judge? Al-Baghawi notes that a word is left unspoken at the start, the command to say: say to them, O Muhammad. Ibn Kathir and at-Tabari open the same way, with Allah telling His Prophet to put the question to those who worship others beside Him. The Prophet ﷺ is not left to find his own reply to the quarrel. He is handed the words, and the words are a question rather than a speech.",
+            "bn": "তারপর আসে একটি প্রশ্ন: আফাগাইরাল্লাহি আবতাগী হাকামান, তবে কি আমি আল্লাহ ছাড়া অন্য কাউকে বিচারক খুঁজব? বাগাভী বলেন, শুরুতে একটি শব্দ উহ্য আছে, বলার আদেশ: হে মুহাম্মাদ, তাদের বলুন। ইবন কাসীর আর তাবারীও একইভাবে শুরু করেন। আল্লাহ তাঁর নবীকে বলছেন, যারা তাঁকে ছেড়ে অন্যের ইবাদত করে তাদের সামনে প্রশ্নটা রাখতে। বিবাদের জবাব নবী ﷺ-কে নিজে খুঁজে নিতে হয়নি। কথাগুলো তাঁর হাতে তুলে দেওয়া হয়েছে, আর সে কথা কোনো বক্তৃতা নয়, একটি প্রশ্ন।"
+          },
+          {
+            "en": "Al-Qurtubi parses the opening. Ghayr is the object of abtaghi, I seek, and hakaman stands in the accusative as a specification or, if preferred, as a state. In the Arabic, other than Allah comes before its verb, so the question is built around the very thing it refuses. The verse never states the answer, because the asking already carries it: before a single reason is given, the listener has been told what is being weighed and has heard how unthinkable it is.",
+            "bn": "কুরতুবী শুরুর অংশের ব্যাকরণ খুলে বলেন। গাইর হলো আবতাগী, অর্থাৎ আমি খুঁজব, ক্রিয়ার কর্ম। আর হাকামান কর্মকারকে এসেছে ব্যাখ্যা হিসেবে, চাইলে অবস্থা হিসেবেও ধরা যায়। আরবিতে আল্লাহ ছাড়া অন্য কাউকে কথাটি ক্রিয়ার আগে বসেছে। ফলে যে জিনিসটা প্রশ্ন প্রত্যাখ্যান করছে, প্রশ্ন দাঁড়িয়েই আছে তাকে ঘিরে। উত্তর আয়াত মুখে বলে না, কারণ প্রশ্নের ভেতরেই উত্তর আছে। কোনো যুক্তি আসার আগেই শ্রোতা জেনে যায় কোন বিষয়টা মাপা হচ্ছে, আর বুঝে যায় সেটা কতটা অকল্পনীয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Quarrel Was About",
+          "bn": "বিবাদটা ছিল কী নিয়ে"
+        },
+        "p": [
+          {
+            "en": "The commentators do not tell one story about what prompted the question. At-Tabari has those who set up idols as equals to Allah saying to the Prophet ﷺ: hold back from our gods and we will hold back from your God. The reply he is told to give is that Allah has already ruled that their gods be spoken of in a way that turns people from worshipping them. So, at-Tabari paraphrases, I may not step past His ruling, for there is no judge more just than He and no speaker more truthful.",
+            "bn": "প্রশ্নটা কেন এল, সে বিষয়ে তাফসীরকারেরা একটিমাত্র কাহিনি বলেন না। তাবারীর বর্ণনায় যারা মূর্তিকে আল্লাহর সমকক্ষ বানাত, তারা নবী ﷺ-কে বলেছিল: আপনি আমাদের দেবতাদের ব্যাপারে চুপ থাকুন, আমরাও আপনার ইলাহের ব্যাপারে চুপ থাকব। তাঁকে যে জবাব দিতে বলা হলো তা এই: আল্লাহ আগেই ফয়সালা দিয়েছেন, তাদের দেবতাদের কথা এমনভাবে বলতে হবে যাতে মানুষ তাদের পূজা থেকে ফিরে আসে। তাবারীর ভাষায় কথাটা দাঁড়ায়: তাঁর ফয়সালা ডিঙিয়ে যাওয়ার অধিকার আমার নেই। কারণ তাঁর চেয়ে ন্যায়বান কোনো বিচারক নেই, তাঁর চেয়ে সত্যবাদী কোনো বক্তাও নেই।"
+          },
+          {
+            "en": "Al-Baghawi gives a different occasion. The idolaters, he says, used to tell the Prophet ﷺ: appoint a judge between us and you; and the verse was the answer given to them. Al-Muyassar keeps to the general sense: shall I seek, as judge between me and you, someone other than Allah, my God and your God? Neither occasion comes with a chain of narration in the texts read for this verse, so each is set down as its commentator gives it, and neither is chosen over the other.",
+            "bn": "বাগাভী ভিন্ন এক প্রেক্ষাপট দেন। তাঁর বর্ণনায় মুশরিকরা নবী ﷺ-কে বলত: আমাদের আর আপনার মাঝে একজন বিচারক ঠিক করুন। এ আয়াত ছিল তাদের সেই কথার জবাব। মুয়াসসার সাধারণ অর্থেই থাকে: আল্লাহ, যিনি আমার আর তোমাদের ইলাহ, তাঁকে ছেড়ে কি আমি অন্য কাউকে আমার আর তোমাদের মাঝে বিচারক বানাব? এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিতেই এ দুই প্রেক্ষাপটের সঙ্গে বর্ণনাসূত্র নেই। তাই প্রত্যেকটি এখানে রাখা হলো তার তাফসীরকারের নামে, কোনোটিকে অন্যটির ওপর প্রাধান্য না দিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an frames the dispute as a case about prophethood itself: I claim to be Allah's messenger and you deny it. That case, it says, has already been decided in his favour by the Judge of all judges, because the Qur'an challenged anyone who doubted it to bring even a small surah like it, and the eloquent Arabs could not. On this reading the question means: after Allah has given that decision by sending down the Book to me, do you want me to go looking for another judge?",
+            "bn": "মাআরিফুল কুরআন বিবাদটাকে দেখে খোদ নবুওয়াতের মামলা হিসেবে। আমি দাবি করি আমি আল্লাহর রাসূল, তোমরা তা অস্বীকার করো। মাআরিফের ভাষ্যে এ মামলার রায় সব বিচারকের বিচারক আগেই তাঁর পক্ষে দিয়ে দিয়েছেন। কুরআন সন্দেহকারীদের চ্যালেঞ্জ দিয়েছিল, এর মতো একটি ছোট সূরা হলেও বানিয়ে আনো, আর ভাষার দক্ষ আরবেরা তা পারেনি। এ ব্যাখ্যায় প্রশ্নের মানে দাঁড়ায়: আমার কাছে কিতাব নাযিল করে আল্লাহ যখন রায় দিয়েই দিয়েছেন, তখন কি তোমরা চাও আমি আরেকজন বিচারক খুঁজতে বের হই?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Judge Worthy of the Name",
+          "bn": "নামের যোগ্য বিচারক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the sense as: shall I seek for you a ruler other than Allah, when He has spared you the burden of asking for signs by what He sent down to you, the Book set out, that is, made plain? The demand for another sign, which ran through the verses before, is answered by pointing at what is already in their hands. A further sign is not what settles the matter. A ruling has already been delivered, and it has been delivered in writing.",
+            "bn": "কুরতুবী অর্থটা দেন এভাবে: আমি কি তোমাদের জন্য আল্লাহ ছাড়া অন্য কোনো বিচারক খুঁজব? অথচ তিনি তোমাদের কাছে যে কিতাব নাযিল করেছেন, যা বিশদ ও সুস্পষ্ট, তা দিয়েই নিদর্শন চেয়ে বেড়ানোর ঝামেলা থেকে তোমাদের রেহাই দিয়েছেন। আগের আয়াতগুলো জুড়ে যে আরেকটা নিদর্শনের দাবি চলছিল, তার জবাব এখানে আসে তাদের হাতে যা আগেই আছে সেদিকে ইশারা করে। বিষয়টার মীমাংসা নতুন কোনো নিদর্শনে হবে না। রায় আগেই দেওয়া হয়ে গেছে, আর সে রায় লিখিত।"
+          },
+          {
+            "en": "He then relays, under the words it has been said, a distinction between two words for a judge. Hakam, the word in the verse, is more emphatic than hakim, because no one deserves to be called a hakam except someone who judges by the truth: it is a description given in praise and honour. Hakim describes someone simply from the act of judging, so it can be used even of someone who judges without the truth. On this explanation, the verse's own word already says what kind of judge is meant.",
+            "bn": "এরপর কুরতুবী 'বলা হয়েছে' কথাটি দিয়ে বিচারক অর্থের দুটি শব্দের পার্থক্য তুলে আনেন। আয়াতের শব্দ হাকাম, আর হাকাম শব্দটি হাকিমের চেয়ে জোরালো। কারণ যে সত্য অনুযায়ী ফয়সালা করে, কেবল সে-ই হাকাম নামের যোগ্য। এ নাম প্রশংসা আর মর্যাদার গুণ। হাকিম শব্দটি শুধু ফয়সালা করার কাজ থেকে আসে, তাই যে সত্য ছাড়া ফয়সালা করে তাকেও হাকিম বলা যায়। এ ব্যাখ্যা মানলে আয়াতের শব্দটিই জানিয়ে দেয়, কেমন বিচারকের কথা বলা হচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di reads the question as a refusal to take any other arbiter, or to bind oneself to anyone else's commands and prohibitions. Whatever is other than Allah, he says, is ruled over and is not a ruler. Every arrangement and ruling made by a created being carries some deficiency, fault and injustice. The One who must be taken as judge is Allah alone, without partner, to whom belong the creation and the command. Of the Book he adds that no ruling is better than its ruling, since its rulings contain wisdom and mercy.",
+            "bn": "সা'দী প্রশ্নটাকে পড়েন অন্য কাউকে মীমাংসাকারী না মানার ঘোষণা হিসেবে, অন্য কারও আদেশ-নিষেধে নিজেকে না বাঁধার ঘোষণা হিসেবে। তাঁর কথায়, আল্লাহ ছাড়া যা কিছু আছে, সবই অন্যের ফয়সালার অধীন, নিজে ফয়সালাকারী নয়। সৃষ্টির প্রতিটি ব্যবস্থা আর প্রতিটি ফয়সালায় কিছু না কিছু ঘাটতি, খুঁত আর অবিচার থাকে। বিচারক হিসেবে যাঁকে মানতে হবে, তিনি একমাত্র আল্লাহ, যাঁর কোনো শরিক নেই, সৃষ্টি আর আদেশ যাঁর হাতে। কিতাব সম্পর্কে সা'দী আরও বলেন, এর ফয়সালার চেয়ে উত্তম কোনো ফয়সালা নেই, কারণ এর বিধানে হিকমত আর রহমত দুটোই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mufassal: Detailed, or Staged",
+          "bn": "মুফাসসাল: বিশদ, নাকি ধাপে ধাপে"
+        },
+        "p": [
+          {
+            "en": "Wa huwa alladhi anzala ilaykumu al-kitaba mufassalan: and it is He who sent down to you the Book, set out in detail. At-Tabari takes the Book to be the Qur'an, and mufassal to mean that in it the ruling is made plain on everything they were disputing about the Prophet's affair and their own. Ibn Kathir glosses it in a single word, mubayyan, made clear. Al-Baghawi says its command and its prohibition are made plain in it. As-Sa'di widens the list: the lawful and the unlawful, the legal rulings, the roots of the religion and its branches.",
+            "bn": "ওয়া হুওয়াল্লাযী আনযালা ইলাইকুমুল কিতাবা মুফাসসালা: তিনিই তো তোমাদের কাছে কিতাব নাযিল করেছেন, বিশদভাবে বর্ণিত। তাবারীর মতে কিতাব মানে কুরআন। আর মুফাসসাল মানে, নবী ﷺ-এর বিষয় আর তাদের নিজেদের বিষয় নিয়ে তারা যা কিছুতে বিবাদ করছিল, তার প্রতিটির ফয়সালা এতে পরিষ্কার করে বলা আছে। ইবন কাসীর এক শব্দে অর্থ দেন: মুবাইয়ান, সুস্পষ্ট। বাগাভী বলেন, এতে আল্লাহর আদেশ আর নিষেধ খুলে বলা হয়েছে। সা'দী তালিকাটা আরও বড় করেন: হালাল ও হারাম, শরীয়তের বিধান, দ্বীনের মূলনীতি আর তার শাখা-প্রশাখা।"
+          },
+          {
+            "en": "Al-Baghawi records a second reading under the words it has been said. Mufassal, on this view, describes how the Book came down rather than how its contents are arranged: in fives and in tens, a few verses at a time. He supports it with 25:32, where the Book is sent down in stages so that the Prophet's heart may be made firm by it. He sets the two side by side without ruling between them, the first given as his own gloss and the second as a view others held.",
+            "bn": "বাগাভী 'বলা হয়েছে' কথাটি দিয়ে দ্বিতীয় একটি ব্যাখ্যাও আনেন। এ মতে মুফাসসাল শব্দ কিতাবের বিষয়বস্তু সাজানোর কথা বলছে না, বলছে কিতাব কীভাবে নাযিল হয়েছে সেই কথা: পাঁচ পাঁচ আয়াত, দশ দশ আয়াত করে, অল্প অল্প করে। এর পক্ষে তিনি আনেন ২৫:৩২, যেখানে বলা হয়েছে কিতাব ধাপে ধাপে নাযিল হয়েছে, যাতে এর মাধ্যমে নবী ﷺ-এর অন্তর দৃঢ় করা হয়। দুটি মত তিনি পাশাপাশি রাখেন, কোনোটির পক্ষে রায় দেন না। প্রথমটি তাঁর নিজের ব্যাখ্যা, দ্বিতীয়টি অন্যদের মত হিসেবে উল্লেখিত।"
+          },
+          {
+            "en": "The same idea returns later in the verse with munazzal, sent down. Al-Baghawi reports that Ibn 'Amir and Hafs read it with a doubled z, munazzalun, from tanzil, because the Qur'an came down in separate portions, while the other readers read munzalun, from inzal, in keeping with anzala earlier in the same verse. The Arabic text shown with this verse carries the doubled letter. Notice also the address: the Book is sent down to you in the plural, to the people of the quarrel, before the verse turns to the singular, your Lord.",
+            "bn": "একই ভাবনা আয়াতের শেষ দিকে আবার আসে মুনাযযাল শব্দে, অর্থাৎ নাযিলকৃত। বাগাভী জানান, ইবন আমির আর হাফস যা-কে তাশদীদ দিয়ে পড়েছেন, মুনাযযালুন, তানযীল থেকে, কারণ কুরআন নাযিল হয়েছে আলাদা আলাদা অংশে। বাকি কারীরা পড়েছেন তাশদীদ ছাড়া, মুনযালুন, ইনযাল থেকে, একই আয়াতের আগের আনযালা শব্দের সঙ্গে মিল রেখে। এ আয়াতের সঙ্গে যে আরবি পাঠ দেখানো হয়, তাতে তাশদীদ আছে। সম্বোধনটাও খেয়াল করার মতো। কিতাব নাযিল হয়েছে তোমাদের কাছে, বহুবচনে, বিবাদে লিপ্ত লোকদের কাছে। তারপর আয়াত চলে যায় একবচনে: তোমার রব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Were Given the Book",
+          "bn": "আগের কিতাবের অধিকারী কারা"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina ataynahumu al-kitaba ya'lamuna annahu munazzalun min rabbika bil-haqq: and those to whom We gave the Book know that it is sent down from your Lord in truth. Ibn Kathir says these are the Jews and the Christians, who know it from the glad tidings of him they hold from the earlier prophets. At-Tabari names their Book as the Torah and the Injil. As-Sa'di says the people of the earlier books acknowledge it. On in truth, at-Tabari reads a clear separation between truth and falsehood; al-Qurtubi, that all its promise and threat is true.",
+            "bn": "ওয়াল্লাযীনা আতাইনাহুমুল কিতাবা ইয়া'লামূনা আন্নাহু মুনাযযালুম মির রাব্বিকা বিল হাক্ক: আমি যাদের কিতাব দিয়েছিলাম, তারা জানে এটা তোমার রবের পক্ষ থেকে সত্যসহ নাযিল হয়েছে। ইবন কাসীর বলেন, এরা ইহুদি ও খ্রিস্টান। আগের নবীদের কাছ থেকে তাঁর আগমনের যে সুসংবাদ তাদের কাছে আছে, তা থেকেই তারা জানে। তাবারী তাদের কিতাবের নাম বলেন তাওরাত আর ইনজীল। সা'দী বলেন, আগের কিতাবের অনুসারীরা এ কথা স্বীকার করে। বিল হাক্ক, অর্থাৎ সত্যসহ, কথাটির ব্যাখ্যায় তাবারী বলেন, এ কিতাব সত্য আর মিথ্যার মাঝে স্পষ্ট পার্থক্য টানে। কুরতুবী বলেন, এর প্রতিটি প্রতিশ্রুতি আর সতর্কবাণী সত্য।"
+          },
+          {
+            "en": "Al-Qurtubi gives that view first, then relays a second with it has been said: those of them who accepted Islam, such as Salman, Suhayb and 'Abdullah ibn Salam. Al-Baghawi has the same second view, the believers among the People of the Book, without names. A third both attribute to 'Ata': these are the leading Companions of the Prophet ﷺ, whom al-Qurtubi names as Abu Bakr, 'Umar, 'Uthman and 'Ali, and on this view, al-Baghawi adds, the Book meant is the Qur'an. The three views are left here as the commentators leave them.",
+            "bn": "কুরতুবী প্রথমে এ মতটি দেন। তারপর 'বলা হয়েছে' কথাটি দিয়ে দ্বিতীয় একটি মত আনেন: তাদের মধ্যে যারা ইসলাম গ্রহণ করেছিলেন, যেমন সালমান, সুহাইব আর আবদুল্লাহ ইবন সালাম (রাঃ)। বাগাভীও দ্বিতীয় মতটি আনেন, আহলে কিতাবের মুমিনরা, তবে কারও নাম বলেন না। তৃতীয় মতটি দুজনেই আতার নামে উল্লেখ করেন: এরা নবী ﷺ-এর প্রধান সাহাবিগণ। কুরতুবী তাঁদের নাম বলেন আবু বকর, উমর, উসমান ও আলী (রাঃ)। বাগাভী যোগ করেন, এ মতে কিতাব বলতে কুরআনকেই বোঝানো হয়েছে। তিনটি মতই এখানে রইল যেভাবে তাফসীরকারেরা রেখেছেন, কোনোটির পক্ষে রায় না দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition, Not an Event",
+          "bn": "শর্ত, ঘটে যাওয়া কিছু নয়"
+        },
+        "p": [
+          {
+            "en": "Fa-la takunanna mina al-mumtarin: so never be among the doubters. Ibn Kathir sets it beside 10:94, where the Prophet ﷺ is told: if you are in doubt about what We sent down to you, ask those who read the Book before you. This, Ibn Kathir says, is a condition, and a condition does not require that what it supposes ever happens. He follows it with a short saying he ascribes to the Prophet ﷺ on this point, naming no collection and giving no grading. It is mentioned here, not quoted.",
+            "bn": "ফালা তাকূনান্না মিনাল মুমতারীন: কাজেই কিছুতেই সন্দেহকারীদের অন্তর্ভুক্ত হয়ো না। ইবন কাসীর এর পাশে রাখেন ১০:৯৪, যেখানে নবী ﷺ-কে বলা হয়েছে: আমি তোমার কাছে যা নাযিল করেছি তা নিয়ে যদি তুমি সন্দেহে থাকো, তবে তোমার আগে যারা কিতাব পড়ে তাদের জিজ্ঞেস করো। ইবন কাসীর বলেন, এটা শর্ত, আর শর্ত থাকলেই শর্তের বিষয়টা ঘটে যায় না। এরপর তিনি এ প্রসঙ্গে নবী ﷺ-এর নামে একটি ছোট উক্তি আনেন, কোনো হাদীসগ্রন্থের নাম না দিয়ে, কোনো মান উল্লেখ না করে। এখানে শুধু উক্তিটির উল্লেখ রইল, উদ্ধৃতি নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the form of the address: in words it is spoken to the Prophet ﷺ, but its purpose is that others hear it, for if this is said to him, who could dare to entertain a doubt? What the doubt would concern is read differently. Al-Qurtubi and al-Baghawi take it as doubting that the People of the Book know it is from Allah. At-Tabari takes it as doubting the truth of the reports in this Book, and relays a gloss from ar-Rabi': do not be in doubt about what We have narrated to you.",
+            "bn": "মাআরিফুল কুরআন সম্বোধনের ধরনটা ব্যাখ্যা করে। শব্দে কথাটা নবী ﷺ-কে বলা, কিন্তু উদ্দেশ্য হলো অন্যরা শুনুক। কারণ এ কথা যখন তাঁকেই বলা হচ্ছে, তখন আর কার সাহস হবে সন্দেহ মনে ঠাঁই দেওয়ার? সন্দেহটা কোন বিষয়ে, তা নিয়ে ব্যাখ্যা ভিন্ন। কুরতুবী আর বাগাভীর মতে, আহলে কিতাব যে জানে এটা আল্লাহর কাছ থেকে এসেছে, সে বিষয়ে সন্দেহ। তাবারীর মতে, এ কিতাবে আল্লাহর কাছ থেকে আসা সংবাদগুলোর সত্যতা নিয়ে সন্দেহ। তিনি রাবী'র ব্যাখ্যাও আনেন: আমি তোমাকে যা শুনিয়েছি, তা নিয়ে সন্দেহে থেকো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Within Its Setting",
+          "bn": "নিজের প্রেক্ষাপটের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a dispute between the Prophet ﷺ and the idolaters of Makkah, and a claim about what holders of the earlier scriptures knew, read in the ways set out above. It describes what the text describes and licenses nothing against any living person or community, whether those who worship other than Allah, Jews, Christians or anyone else. No present-day group is cast by it as the other side of that Makkan quarrel.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে নবী ﷺ আর মক্কার মুশরিকদের মধ্যকার একটি বিবাদ। সঙ্গে আছে আগের কিতাবধারীরা কী জানত সে বিষয়ে একটি বক্তব্য, যার ব্যাখ্যা ওপরে বলা হয়েছে। আয়াতটি কেবল সেটুকুই বর্ণনা করে যা পাঠে আছে। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে সে কোনো অনুমতি দেয় না, তারা আল্লাহ ছাড়া অন্যের ইবাদতকারী হোক, ইহুদি হোক, খ্রিস্টান হোক বা অন্য কেউ। আজকের কোনো দলকে এ আয়াত মক্কার সেই বিবাদের প্রতিপক্ষ বানিয়ে দেয় না।"
+          },
+          {
+            "en": "Nor does the verse stand alone. Ibn Kathir reads it together with 6:115, the word of your Lord completed in truth and in justice, and relays Qatada's gloss there: truth in what He stated, justice in what He decided. That verse and 6:116 are read on their own pages. Here the point is narrower: a question asked, a Book named, and the judgement placed where the verse places it.",
+            "bn": "আয়াতটি একা দাঁড়িয়েও নেই। ইবন কাসীর একে পড়েন ৬:১১৫-এর সঙ্গে মিলিয়ে, যেখানে বলা হয়েছে তোমার রবের বাণী সত্য ও ন্যায়ে পূর্ণ। সেখানে তিনি কাতাদার ব্যাখ্যা আনেন: যা তিনি বলেছেন তাতে সত্য, যা ফয়সালা করেছেন তাতে ন্যায়। ওই আয়াত আর ৬:১১৬ নিজ নিজ পাতায় আলোচিত। এখানকার কথা আরও সীমিত। একটি প্রশ্ন করা হলো, একটি কিতাবের নাম নেওয়া হলো, আর ফয়সালার জায়গা ঠিক করা হলো সেখানে, যেখানে আয়াত নিজে তা রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To You I Bring My Case",
+          "bn": "তোমার কাছেই আমার ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read for this verse attaches a sound hadith to it. A general narration, not connected to this verse, shows the same turning in prayer. Ibn 'Abbas reports, in Sahih al-Bukhari (1120), that when the Prophet ﷺ rose at night for tahajjud, his praise of Allah included these words: O Allah, to You I have submitted, in You I have believed, upon You I have relied, to You I have turned, by You I have argued, and to You I have brought my case for judgement.",
+            "bn": "এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে সম্পর্কিত নয়, কিন্তু নামাযের ভেতরে একই দিকে ফেরার ছবি দেখায়। ইবন আব্বাস (রাঃ) বর্ণনা করেন, সহীহ বুখারী (১১২০): নবী ﷺ রাতে তাহাজ্জুদের জন্য উঠলে আল্লাহর প্রশংসায় এ কথাগুলোও বলতেন: হে আল্লাহ, তোমার কাছেই আত্মসমর্পণ করেছি, তোমার প্রতিই ঈমান এনেছি, তোমার ওপরই ভরসা করেছি, তোমার দিকেই ফিরেছি, তোমার সাহায্যেই বিতর্ক করেছি, আর তোমার কাছেই ফয়সালা চেয়েছি।"
+          },
+          {
+            "en": "Wa ilayka hakamtu, to You I have brought my case, sits close to the question of the verse. Read beside it, the verse becomes something each reader carries into their own life rather than a slogan aimed at others. When a matter of faith is unsettled, the first place to take it is the Book Allah sent down set out in detail, read with care and with people who know it. And when the heart wavers, the closing words are there to hold: so never be among the doubters.",
+            "bn": "ওয়া ইলাইকা হাকামতু, তোমার কাছেই ফয়সালা চেয়েছি, কথাটি আয়াতের প্রশ্নের খুব কাছাকাছি। পাশাপাশি পড়লে আয়াতটি অন্যের দিকে তাক করা স্লোগান থাকে না, হয়ে ওঠে নিজের জীবনে বয়ে নেওয়ার মতো কিছু। দ্বীনের কোনো বিষয়ে মন স্থির না হলে প্রথমে তা নিয়ে যেতে হবে আল্লাহর নাযিল করা সেই কিতাবের কাছে, যা তিনি খুলে খুলে বর্ণনা করেছেন। পড়তে হবে যত্ন নিয়ে, আর যাঁরা কিতাব জানেন তাঁদের সঙ্গে নিয়ে। আর অন্তর যখন দোলে, আয়াতের শেষ কথাগুলো আঁকড়ে ধরার জন্য আছে: কাজেই কিছুতেই সন্দেহকারীদের অন্তর্ভুক্ত হয়ো না।"
+          }
+        ]
+      }
+    ]
+  },
   "6:116": {
     "sections": [
       {

@@ -43399,6 +43399,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold to Allah's message whether or not others accept it, and ask Him to count you among the people to whom He has entrusted it.",
     "lessonBn": "অন্যরা মানুক বা না মানুক, আল্লাহর বাণী আঁকড়ে ধরে থাকুন, আর তাঁর কাছে চান যেন তিনি আপনাকে সেই সম্প্রদায়ের মধ্যে গণ্য করেন, যাদের হাতে তিনি এর ভার দিয়েছেন।"
+  },
+  "6:114": {
+    "reflectionEn": "The quarrel has run on for verses: demands for one more sign, oaths that come to nothing, speech gilded to deceive. Then the Prophet ﷺ is handed a question to put back to them: shall I seek a judge other than Allah, when He is the One who sent down to you the Book, set out in detail? The question does not argue more loudly. It carries the dispute to the one court whose ruling is already written, and it names people who held earlier scripture as knowing that this Book comes from his Lord. It asks me something as well. When I disagree, or when my own heart wavers, where do I take the case first, and whose verdict am I really waiting for?",
+    "reflectionBn": "কয়েক আয়াত ধরে বিবাদ চলছে। আরেকটা নিদর্শনের দাবি, কাজে না-লাগা কসম, ধোঁকা দেওয়ার জন্য সাজানো কথা। তারপর নবী ﷺ-কে একটা প্রশ্ন দেওয়া হলো, যা তিনি তাদের দিকেই ফিরিয়ে দেবেন: আমি কি আল্লাহ ছাড়া অন্য কাউকে বিচারক খুঁজব, অথচ তিনিই তো তোমাদের কাছে খুলে খুলে বর্ণিত কিতাব নাযিল করেছেন? প্রশ্নটা গলা চড়িয়ে তর্ক করে না। বিবাদটাকে সে নিয়ে যায় এমন এক আদালতে, যার রায় আগেই লেখা হয়ে আছে। সঙ্গে সাক্ষী হিসেবে আনে তাদের, যাদের হাতে আগের কিতাব ছিল এবং যারা জানে এ কিতাব তাঁর রবের কাছ থেকে এসেছে। প্রশ্নটা আমাকেও কিছু জিজ্ঞেস করে। আমি যখন কারও সঙ্গে দ্বিমত করি, কিংবা আমার নিজের মন যখন দোলে, মামলাটা আমি প্রথমে কোথায় নিয়ে যাই? আসলে কার রায়ের অপেক্ষায় থাকি?",
+    "pointsEn": [
+      "When I am unsure what is right in a matter of faith, do I open the Book first, or do I first check what the people around me think?",
+      "Is there a voice I quietly treat as the final word, while what Allah has said waits for its approval?",
+      "How much of the Qur'an have I read as a Book set out in detail, rather than in fragments I happen to hear?",
+      "When I speak up for the truth, do I raise my voice, or do I bring the matter back to what Allah has sent down?",
+      "Which doubt have I been carrying quietly that I could take to the Book, and to people who know it, this week?"
+    ],
+    "pointsBn": [
+      "দ্বীনের কোনো বিষয়ে কোনটা ঠিক তা নিয়ে দ্বিধায় পড়লে আমি কি আগে কিতাব খুলি, নাকি আগে দেখি আশপাশের লোকেরা কী ভাবে?",
+      "এমন কোনো কণ্ঠ কি আছে যাকে আমি চুপচাপ শেষ কথা ধরে নিই, আর আল্লাহর কথা তার সম্মতির অপেক্ষায় পড়ে থাকে?",
+      "কুরআনের কতটুকু আমি খুলে খুলে বর্ণিত পূর্ণ কিতাব হিসেবে পড়েছি, আর কতটুকু শুধু টুকরো টুকরো কানে এসেছে?",
+      "সত্যের পক্ষে কথা বলার সময় আমি কি গলা চড়াই, নাকি বিষয়টাকে ফিরিয়ে আনি আল্লাহ যা নাযিল করেছেন তার কাছে?",
+      "কোন সংশয় আমি চুপচাপ বয়ে বেড়াচ্ছি, যা এ সপ্তাহেই কিতাবের কাছে আর কিতাব-জানা মানুষের কাছে নিয়ে যেতে পারি?"
+    ],
+    "lessonEn": "Take every question about your faith to Allah's Book, which He set out in detail, before anyone else's opinion, and let His word be the verdict you wait for.",
+    "lessonBn": "দ্বীনের প্রতিটি প্রশ্ন আর কারও মতামতের আগে নিয়ে যান আল্লাহর কিতাবের কাছে, যা তিনি খুলে খুলে বর্ণনা করেছেন, আর তাঁর কথাকেই সেই রায় মানুন যার অপেক্ষায় আপনি থাকেন।"
   }
 };
 
