@@ -883,6 +883,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words, Two Clauses",
+          "bn": "সাত শব্দে দুই বাক্যাংশ"
+        },
+        "p": [
+          {
+            "en": "La yu'minuna bihi wa-qad khalat sunnatu l-awwalin: they will not believe in it, and the way of the earlier peoples has already passed. The verse is seven words long and falls into two parts. The first, three words, says what these people will not do. The second, four words, opens with wa-qad, and already, and points to something finished in the past. The verse does not stand alone. At-Tabari's paraphrase and the Muyassar's grouped comment both read it as the completion of 15:12, so its they are the criminals named there.",
+            "bn": "লা ইউ'মিনূনা বিহী ওয়া কাদ খালাত সুন্নাতুল আওয়ালীন: তারা এর প্রতি ঈমান আনবে না, আর পূর্ববর্তীদের নিয়ম তো আগেই পার হয়ে গেছে। আয়াতটি সাতটি শব্দের, ভাগ দুটি। প্রথম তিনটি শব্দ জানায়, এরা কী করবে না। পরের চারটি শব্দ শুরু হয় ওয়া কাদ দিয়ে, মানে 'আর তো আগেই', আর ইশারা করে অতীতে শেষ হয়ে যাওয়া কোনো কিছুর দিকে। আয়াতটি একা দাঁড়িয়ে নেই। তাবারীর ব্যাখ্যা আর মুয়াসসারের যৌথ আলোচনা, দুটোই একে ১৫:১২-এর পূর্ণতা হিসেবে পড়ে। তাই এখানে 'তারা' মানে সেখানে উল্লিখিত অপরাধীরা।"
+          },
+          {
+            "en": "The passage around it moves in a clear order. In 15:6 the deniers call the Prophet ﷺ mad, and in 15:7 they demand angels. Verses 15:8 and 15:9 answer them. Verses 15:10 and 15:11 tell him that messengers were sent before him among earlier groups and were mocked, and 15:12 says what was made to enter the hearts of the criminals. This verse then draws the conclusion about belief. After it, 15:14 and 15:15 press the point further still. This article stays with the seven words in between.",
+            "bn": "চারপাশের আয়াতগুলো একটা স্পষ্ট ধারা মেনে এগোয়। ১৫:৬-এ অস্বীকারকারীরা নবী ﷺ-কে পাগল বলে, ১৫:৭-এ ফেরেশতা হাজির করার দাবি তোলে। ১৫:৮ ও ১৫:৯ তাদের জবাব দেয়। ১৫:১০ ও ১৫:১১ তাঁকে জানায়, তাঁর আগেও পূর্বের দলগুলোর কাছে রসূল এসেছিলেন, আর তাঁদের নিয়েও ঠাট্টা হয়েছিল। ১৫:১২ বলে অপরাধীদের অন্তরে কী ঢুকিয়ে দেওয়া হয়। এরপর এই আয়াত ঈমানের প্রশ্নে সিদ্ধান্ত টানে। পরে ১৫:১৪ ও ১৫:১৫ কথাটাকে আরও এগিয়ে নেয়। এ লেখা থাকবে মাঝখানের এই সাতটি শব্দের সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Object of Their Refusal",
+          "bn": "প্রত্যাখ্যানটা কীসের"
+        },
+        "p": [
+          {
+            "en": "Bihi, in it: the pronoun needs a referent, and the commentators fetched here do not all supply the same one. At-Tabari's paraphrase makes it the Qur'an: your people, he writes, will not believe in this Qur'an. The Muyassar calls it the Dhikr sent down to you, the word the surrounding passage itself uses. In 15:6 the deniers mock the one on whom the dhikr was sent down, and in 15:9 Allah says that He sent down the dhikr and will guard it. Al-Baghawi widens the object: they will not believe in Muhammad ﷺ and in the Qur'an.",
+            "bn": "বিহী, অর্থাৎ 'এর প্রতি'। সর্বনামটা কাকে বোঝায়, এখানকার সব তাফসীর একই উত্তর দেয় না। তাবারী একে কুরআন ধরেন। তাঁর ভাষায়: তোমার কওম এই কুরআনের প্রতি ঈমান আনবে না। মুয়াসসার বলে, তোমার প্রতি নাযিল হওয়া যিকর। শব্দটা আশপাশের আয়াতেরই। ১৫:৬-এ অস্বীকারকারীরা বিদ্রূপ করে সেই ব্যক্তিকে, যার উপর যিকর নাযিল হয়েছে। ১৫:৯-এ আল্লাহ বলেন, তিনিই যিকর নাযিল করেছেন এবং তিনিই তার হেফাজতকারী। বাগাভী পরিধিটা আরও বড় করেন: তারা ঈমান আনবে না মুহাম্মাদ ﷺ-এর প্রতি, কুরআনের প্রতিও না।"
+          },
+          {
+            "en": "The answers are close but not the same. In the first, the refusal is aimed at a text: the reminder whose bearer they had called mad. In the second, it is aimed at the messenger and the message together. The sources fetched for this verse do not argue the point against each other, and this article does not decide it. Both readings agree on what matters most for a reader: what was refused had already been sent down and had already been heard. The refusal in this verse is a refusal of something already within reach.",
+            "bn": "দুটি উত্তর কাছাকাছি, তবে এক নয়। প্রথমটায় প্রত্যাখ্যান একটি কিতাবের বিরুদ্ধে: সেই উপদেশবাণী, যার বাহককে তারা পাগল বলেছিল। দ্বিতীয়টায় প্রত্যাখ্যান রসূল আর বাণী দুটোরই বিরুদ্ধে। এ আয়াতের জন্য আনা তাফসীরগুলো এ নিয়ে পরস্পরের সঙ্গে তর্কে যায় না, এ লেখাও কোনো পক্ষ বেছে নেয় না। পাঠকের জন্য যা সবচেয়ে জরুরি, তাতে দুই ব্যাখ্যাই একমত। যা প্রত্যাখ্যাত হয়েছে, তা আগেই নাযিল হয়েছিল, আগেই তাদের কানে পৌঁছেছিল। এখানে প্রত্যাখ্যান এমন কিছুর, যা হাতের নাগালেই ছিল।"
+          },
+          {
+            "en": "The verse before it leaves a related question open: what is the it that Allah makes enter the hearts of the criminals in 15:12? The fetched commentaries answer differently. Ibn Kathir, in the abridged English edition, reports from Anas and al-Hasan al-Basri that it is shirk. The Muyassar speaks of disbelief, made to enter the hearts of earlier nations through their mocking and denial of the messengers. At-Tabari, commenting on this verse, calls it denial. Since 15:12 is not the verse of this article, the difference is only noted here and left where the commentators left it.",
+            "bn": "আগের আয়াত একটা সম্পর্কিত প্রশ্ন খোলা রাখে। ১৫:১২-এ আল্লাহ অপরাধীদের অন্তরে যা ঢুকিয়ে দেন, সেটা আসলে কী? তাফসীরগুলোর উত্তর ভিন্ন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ আনাস (রাঃ) ও হাসান বসরীর বরাতে বলে, সেটা শিরক। মুয়াসসার বলে কুফরের কথা: আগের জাতিগুলোর অন্তরে তা ঢুকেছিল রসূলদের নিয়ে ঠাট্টা আর তাঁদের মিথ্যাবাদী বলার পথ ধরে। তাবারী এ আয়াতের আলোচনায় একে বলেন তাকযীব, মানে মিথ্যা বলে উড়িয়ে দেওয়া। ১৫:১২ এ লেখার আয়াত নয়, তাই মতভেদটা শুধু উল্লেখ করে রাখা হলো। তাফসীরকারেরা যেখানে রেখেছেন, সেখানেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence Heard Twice",
+          "bn": "একই কথা দুই সূরায়"
+        },
+        "p": [
+          {
+            "en": "The same three opening words occur again in Surat ash-Shu'ara'. There 26:200 says kadhalika salaknahu fi qulubi l-mujrimin, thus have We made it enter the hearts of the criminals, and 26:201 continues la yu'minuna bihi hatta yarawu l-'adhaba l-alim, they will not believe in it until they see the painful punishment. The pairing is almost exact: the same verb salaka, in the past there and the present here, the same criminals, the same refusal. What differs is the ending. Ash-Shu'ara' sets a limit, until they see. Al-Hijr closes with a precedent, the way of the earlier peoples.",
+            "bn": "শুরুর এই তিনটি শব্দ সূরা শুআরায় আবার আসে। সেখানে ২৬:২০০ বলে, কাযালিকা সালাকনাহু ফী কুলূবিল মুজরিমীন: এভাবেই আমি তা অপরাধীদের অন্তরে ঢুকিয়ে দিয়েছি। তারপর ২৬:২০১: লা ইউ'মিনূনা বিহী হাত্তা ইয়ারাউল আযাবাল আলীম, তারা এর প্রতি ঈমান আনবে না, যতক্ষণ না যন্ত্রণাদায়ক শাস্তি দেখে। জোড়াটা প্রায় হুবহু মেলে। একই ক্রিয়া সালাকা, সেখানে অতীত কালে, এখানে বর্তমানে। একই অপরাধী, একই প্রত্যাখ্যান। তফাত শুধু শেষ অংশে। শুআরা একটা সীমা টেনে দেয়: যতক্ষণ না দেখে। হিজর শেষ করে একটা নজির দিয়ে: পূর্ববর্তীদের নিয়ম।"
+          },
+          {
+            "en": "At-Tabari carries the one into the other. His paraphrase of 15:13 says that the Prophet's people, into whose hearts denial was made to enter, would not believe in this Qur'an hatta yarawu l-'adhaba l-alim, until they see the painful punishment. Those are the words of 26:201, set inside a comment on al-Hijr. Read that way, the limit in ash-Shu'ara' and the precedent in al-Hijr meet, since his next clause says the earlier peoples too did not believe until Allah's displeasure fell on them. Neither verse gives a date, and neither names a person.",
+            "bn": "তাবারী একটিকে অন্যটির ভেতরে বসিয়ে দেন। ১৫:১৩-এর ব্যাখ্যায় তিনি লেখেন, নবী ﷺ-এর কওম, যাদের অন্তরে তাকযীব ঢুকিয়ে দেওয়া হয়েছে, এই কুরআনের প্রতি ঈমান আনবে না 'হাত্তা ইয়ারাউল আযাবাল আলীম', যতক্ষণ না যন্ত্রণাদায়ক শাস্তি দেখে। শব্দগুলো ২৬:২০১-এর, অথচ বসেছে হিজরের ব্যাখ্যায়। এভাবে পড়লে শুআরার সীমা আর হিজরের নজির এক জায়গায় এসে মেলে, কারণ তাঁর পরের বাক্যই বলে, আগের জাতিগুলোও আল্লাহর অসন্তোষ নেমে আসার আগ পর্যন্ত ঈমান আনেনি। দুই আয়াতের কোনোটিতেই কোনো তারিখ নেই, কোনো ব্যক্তির নামও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Done to Them, or by Them",
+          "bn": "তাদের উপর, নাকি তাদের হাতে"
+        },
+        "p": [
+          {
+            "en": "Khalat means passed, gone by. Al-Qurtubi and al-Baghawi gloss it with madat, and the Muyassar uses that verb too. The harder word is sunna, a way or a precedent. The commentators read the phrase sunnatu l-awwalin, the sunna of the earlier peoples, in two directions. In the first, the earlier peoples are the ones the sunna was applied to: it is Allah's way with them. In the second, they are the ones who set it: it is their own way, which later deniers copy. The whole difference turns on a small link, and the fetched sources keep both readings alive.",
+            "bn": "খালাত মানে অতিক্রান্ত হয়েছে, পার হয়ে গেছে। কুরতুবী ও বাগাভী এর অর্থ দেন মাদাত দিয়ে, মুয়াসসারও সেই ক্রিয়াই ব্যবহার করে। কঠিন শব্দটা হলো সুন্নাহ: পথ, রীতি বা নজির। সুন্নাতুল আওয়ালীন, পূর্ববর্তীদের সুন্নাহ, কথাটিকে তাফসীরকারেরা দুই দিক থেকে পড়েন। প্রথম পাঠে পূর্ববর্তীরা সেই লোক, যাদের উপর নিয়মটা কার্যকর হয়েছে। মানে তাদের ব্যাপারে আল্লাহর রীতি। দ্বিতীয় পাঠে তারাই নিয়মটা চালু করেছে। মানে তাদের নিজেদের রীতি, যা পরের অস্বীকারকারীরা নকল করে। পুরো মতভেদটা এই একটুখানি সম্পর্ক নিয়েই: নিয়মটা কার, আর কার উপর। তাফসীরগুলো দুটো পাঠই বাঁচিয়ে রাখে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the first reading first: Allah's sunna of destroying the disbelievers has passed, so how near these people are to destruction. As-Sa'di calls it Allah's custom among them, of destroying whoever did not believe in His signs. The Muyassar says that the sunna of the earlier peoples has passed with the destruction of the disbelievers, that these are like them, and that those of them who persist in disbelief and denial will be destroyed. Qatada, in at-Tabari, calls it Allah's waqa'i', His decisive dealings, with the nations before. Al-Baghawi uses the same word and adds that the verse warns the people of Makkah.",
+            "bn": "কুরতুবী প্রথম পাঠটাই আগে আনেন: কাফিরদের ধ্বংস করার ব্যাপারে আল্লাহর সুন্নাহ আগেই চলে গেছে, কাজেই এরা ধ্বংসের কত কাছে! সা'দী একে বলেন তাদের ব্যাপারে আল্লাহর আদত, অর্থাৎ যারা তাঁর আয়াতে ঈমান আনেনি তাদের ধ্বংস করা। মুয়াসসার বলে, কাফিরদের ধ্বংসের মধ্য দিয়ে পূর্ববর্তীদের নিয়ম পার হয়ে গেছে। এরাও তাদেরই মতো, আর এদের মধ্যে যারা কুফর ও তাকযীবে লেগে থাকবে, তারা ধ্বংস হবে। তাবারীর বর্ণনায় কাতাদা একে বলেন আগের জাতিগুলোর সঙ্গে আল্লাহর ওয়াকায়ে', মানে তাঁর চূড়ান্ত আচরণ। বাগাভীও একই শব্দ ব্যবহার করেন, আর যোগ করেন যে এ কথা মক্কাবাসীকে সতর্ক করছে।"
+          },
+          {
+            "en": "The second reading comes in al-Qurtubi under the words it is said: the sunna of the earlier peoples passed in the same denial and disbelief these people now show, so they are following those before them. At-Tabari's own paraphrase gives the forebears' conduct a central place. The Prophet's people, he says, would not believe, taking up the way of their idolatrous forebears, 'Ad, Thamud and nations like them, who did not believe in what came from Allah until His displeasure fell on them and they perished. On this reading the verse names an inheritance before an outcome. This article leaves the two readings side by side.",
+            "bn": "দ্বিতীয় পাঠ কুরতুবী আনেন 'বলা হয়' কথাটি দিয়ে: এরা এখন যে তাকযীব আর কুফর করছে, পূর্ববর্তীদের মধ্যেও ঠিক তেমনটাই চলে এসেছে। কাজেই এরা আগের লোকদেরই অনুসরণ করছে। তাবারীর নিজের ব্যাখ্যাতেও পূর্বপুরুষদের আচরণ বড় জায়গা পায়। তিনি বলেন, নবী ﷺ-এর কওম ঈমান আনবে না, তারা তো নিজেদের মুশরিক পূর্বপুরুষদের পথ ধরেই চলছে। সেই আদ, সামূদ ও তাদের মতো জাতি, যারা আল্লাহর কাছ থেকে আসা বাণীতে ঈমান আনেনি, যতক্ষণ না তাঁর অসন্তোষ নেমে এসে তাদের ধ্বংস করে দেয়। এ পাঠে আয়াত পরিণামের আগে একটা উত্তরাধিকারের কথা বলে। এ লেখা দুই পাঠই পাশাপাশি রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruin and Rescue Together",
+          "bn": "ধ্বংস আর মুক্তি একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the precedent as something already known, and he gives it two halves. What is known, he writes, is what Allah did to those who denied His messengers, the ruin and destruction, and how Allah rescued the prophets and their followers in this world and the next. The abridged English edition keeps both halves. Most of the other fetched comments stop at the first, the fate of the deniers. Ibn Kathir's addition means that the sunna is not only a record of how things ended for the people who refused. It also records who came through.",
+            "bn": "ইবন কাসীর এই নজিরকে জানা কথা হিসেবে পড়েন, আর তার দুটি দিক দেখান। তাঁর ভাষায়, জানা আছে, যারা আল্লাহর রসূলদের মিথ্যাবাদী বলেছিল তাদের সঙ্গে তিনি কী করেছেন: সেই বিনাশ আর ধ্বংস। আর এটাও জানা, দুনিয়া ও আখিরাতে তিনি নবীদের ও তাঁদের অনুসারীদের কীভাবে রক্ষা করেছেন। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণেও দুটো দিকই আছে। অন্য তাফসীরগুলো বেশির ভাগই প্রথম দিকে থেমে যায়, অস্বীকারকারীদের পরিণামে। ইবন কাসীরের সংযোজনে সুন্নাহ আর শুধু প্রত্যাখ্যানকারীদের শেষ পরিণতির খতিয়ান থাকে না। কারা রক্ষা পেল, সে হিসাবও তাতে থাকে।"
+          },
+          {
+            "en": "That second half changes how the verse sounds. A sentence about people who will not believe could be heard as nothing but loss. Al-Baghawi hears in it a warning to the people of Makkah, and al-Qurtubi exclaims how near they are to ruin. Ibn Kathir's reading lets the same four words carry a second message for the other side: the messengers before were saved, and so were those who followed them. The past that warns the one who refuses also keeps a place for the one who follows. The precedent is a record of two roads, not one.",
+            "bn": "দ্বিতীয় দিকটা আয়াতের সুরই বদলে দেয়। যারা ঈমান আনবে না তাদের নিয়ে একটা বাক্য কেবল ক্ষতির খবর হিসেবেও শোনা যেতে পারত। বাগাভী এতে মক্কাবাসীর জন্য সতর্কবাণী শোনেন, কুরতুবী বিস্ময়ে বলেন, এরা ধ্বংসের কত কাছে! ইবন কাসীরের পাঠে সেই চারটি শব্দই অন্য পক্ষের জন্য আরেকটা বার্তা বয়ে আনে: আগের রসূলরা রক্ষা পেয়েছিলেন, তাঁদের অনুসারীরাও। যে অতীত প্রত্যাখ্যানকারীকে সতর্ক করে, সেই অতীতই অনুসারীর জন্য জায়গা রেখে দেয়। নজিরটা একটা পথের নয়, দুটি পথের খতিয়ান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Phrase, an Open Door",
+          "bn": "একই কথা, খোলা দরজা"
+        },
+        "p": [
+          {
+            "en": "The phrase recurs. In 8:38 the Prophet ﷺ is told to say to those who disbelieved that if they stop, what has passed will be forgiven them, and if they return, fa-qad madat sunnatu l-awwalin, the precedent of the earlier peoples has already passed. The wording is close to this verse, and madat is the verb the commentators use to explain khalat. Yet in 8:38 the precedent comes after an offer of forgiveness. 35:43 says the sunna of Allah does not change; 40:85 speaks of His sunna that has passed among His servants. Neither is commentary on 15:13, and neither settles its reading here.",
+            "bn": "কথাটা কুরআনের অন্য জায়গায়ও আসে। ৮:৩৮-এ নবী ﷺ-কে বলা হয়েছে কাফিরদের জানিয়ে দিতে: তারা যদি বিরত হয়, আগে যা করেছে তা মাফ করা হবে। আর যদি আবার ফিরে যায়, 'ফাকাদ মাদাত সুন্নাতুল আওয়ালীন', তবে পূর্ববর্তীদের নজির তো আগেই পার হয়ে গেছে। শব্দগুলো এ আয়াতের খুব কাছাকাছি, আর মাদাত সেই ক্রিয়া, যা দিয়ে তাফসীরকারেরা খালাত বুঝিয়েছেন। তবু ৮:৩৮-এ নজিরের কথা আসে মাফের প্রস্তাবের পরে। ৩৫:৪৩ বলে, আল্লাহর সুন্নাহয় কোনো বদল পাওয়া যাবে না। ৪০:৮৫ বলে আল্লাহর সেই সুন্নাহর কথা, যা তাঁর বান্দাদের মধ্যে চলে এসেছে। এ দুটি আয়াতের কোনোটিই ১৫:১৩-এর ব্যাখ্যা নয়, এখানকার মতভেদের মীমাংসাও এরা করে না।"
+          },
+          {
+            "en": "That offer matters for how 15:12 and 15:13 are heard. The verses say that Allah makes something enter the hearts of the criminals and that they will not believe. The commentators fetched here do not leave that bare. Ibn Kathir's abridged edition describes these as sinners too stubborn and too arrogant to follow His guidance. The Muyassar names them as those of the Prophet's people who committed the crime of disbelief in Allah and denial of His Messenger, and its warning of ruin falls on those of them who persist. This article takes no side in the wider theological questions of decree and choice that such verses raise.",
+            "bn": "১৫:১২ ও ১৫:১৩ কীভাবে শোনা হবে, তাতে এই প্রস্তাবের গুরুত্ব আছে। আয়াতে আছে, আল্লাহ অপরাধীদের অন্তরে কিছু একটা ঢুকিয়ে দেন, আর তারা ঈমান আনবে না। এখানকার তাফসীরগুলো কথাটাকে খালি রেখে দেয় না। ইবন কাসীরের সংক্ষিপ্ত সংস্করণ বলে, এরা সেই পাপী, যারা এতটা জেদি আর অহংকারী যে তাঁর হিদায়াত মানতে রাজি নয়। মুয়াসসার এদের চিহ্নিত করে নবী ﷺ-এর কওমের সেই লোক হিসেবে, যারা আল্লাহর প্রতি কুফর আর তাঁর রসূলকে মিথ্যাবাদী বলার অপরাধ করেছে। আর তার ধ্বংসের সতর্কবাণী এদের মধ্যে কেবল তাদের জন্য, যারা তাতে অটল থাকে। তাকদীর আর মানুষের ইচ্ছা নিয়ে এমন আয়াত যে বড় প্রশ্নগুলো তোলে, এ লেখা তাতে কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Register of Names",
+          "bn": "কারও নামের তালিকা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the criminals of 15:12, read by the commentators as the idolaters among the Prophet's people who denied him, and the earlier peoples, 'Ad, Thamud and others, whose denial ended in destruction. It licenses nothing against any living person or community. It gives no one the right to call a neighbour, a critic or a relative a criminal, to declare that someone will never believe, or to announce that a particular people's ruin is due. Who comes to faith, and when, is with Allah alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। একদিকে ১৫:১২-এর অপরাধীরা, তাফসীরকারদের পাঠে যারা নবী ﷺ-এর কওমের সেই মুশরিক, যারা তাঁকে অস্বীকার করেছিল। অন্যদিকে পূর্ববর্তী জাতিগুলো, আদ, সামূদ ও অন্যরা, যাদের অস্বীকার শেষ হয়েছিল ধ্বংসে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রতিবেশী, সমালোচক বা আত্মীয়কে অপরাধী বলার, কেউ কখনো ঈমান আনবে না বলে ঘোষণা দেওয়ার, কিংবা কোনো জাতির ধ্বংস আসন্ন বলে রায় দেওয়ার অধিকার এটি কাউকে দেয় না। কে কখন ঈমান আনবে, তা কেবল আল্লাহর হাতে।"
+          },
+          {
+            "en": "Nor do the sources hang more on the verse than it carries. None of the commentaries fetched for 15:13 attaches a hadith to it, so this article quotes none. The fetched pages give no report of a particular occasion for its revelation either, so its setting is its place in the reply to the deniers that runs from 15:6 onwards. Ma'arif al-Qur'an, whose comment covers this whole group of verses, gives only a note on the word shiya' in 15:10 and says nothing particular about this verse.",
+            "bn": "তাফসীরগুলোও আয়াতের উপর তার বহনক্ষমতার বেশি কিছু চাপায় না। ১৫:১৩-এর জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এ লেখাতেও কোনো হাদীস উদ্ধৃত হয়নি। আয়াতটি নাযিলের কোনো নির্দিষ্ট উপলক্ষের বর্ণনাও সেখানে নেই। কাজেই এর প্রেক্ষাপট এর অবস্থান: ১৫:৬ থেকে শুরু হওয়া অস্বীকারকারীদের জবাবের ধারা। মাআরিফুল কুরআনের আলোচনা পুরো আয়াতগুচ্ছ জুড়ে, তবে সেখানে আছে শুধু ১৫:১০-এর শিয়া' শব্দ নিয়ে একটি টীকা। এ আয়াত নিয়ে আলাদা কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Precedent I Walk In",
+          "bn": "আমি কার নজির ধরে হাঁটি"
+        },
+        "p": [
+          {
+            "en": "The verse can be read from a safe distance, as a sentence about people long gone. It reads differently from inside. Every refusal has a history. Few people meet a truth for the first time with no habit already shaping their answer. We inherit ways of hearing: a family's contempt for religion, a circle's easy mockery, or a pious-sounding dismissal of anything that would ask us to change. On al-Qurtubi's second reading, and in at-Tabari's account of the forebears, the deniers did not invent their refusal. They took it up from those before them.",
+            "bn": "আয়াতটা নিরাপদ দূরত্ব থেকেও পড়া যায়, বহু আগে চলে যাওয়া মানুষদের নিয়ে একটা বাক্য হিসেবে। ভেতর থেকে পড়লে অন্যরকম লাগে। প্রতিটি প্রত্যাখ্যানের পেছনে একটা ইতিহাস থাকে। খুব কম মানুষই কোনো সত্যের মুখোমুখি হয় এমন অবস্থায়, যখন কোনো অভ্যাস আগে থেকে তার উত্তর গড়ে দেয়নি। শোনার ধরনও আমরা উত্তরাধিকারে পাই। কোনো পরিবারের দ্বীনের প্রতি তাচ্ছিল্য, কোনো আড্ডার সহজ ঠাট্টা, কিংবা দ্বীনদারির সুরে এমন সবকিছু উড়িয়ে দেওয়া, যা আমাদের বদলাতে বলে। কুরতুবীর দ্বিতীয় পাঠে আর তাবারীর পূর্বপুরুষদের বর্ণনায়, অস্বীকারকারীরা প্রত্যাখ্যান নিজেরা আবিষ্কার করেনি। আগের লোকদের কাছ থেকে তুলে নিয়েছিল।"
+          },
+          {
+            "en": "On the first reading, the end of that inherited road is already on record among the nations. Both readings press the same question on the reader. Which precedent am I walking in? When a verse corrects me, do I answer the way the deniers answered, with a dismissal ready before the reminder finishes, or the way those who were saved answered, by following? The verse writes no verdict on the one reading it, and 8:38 keeps forgiveness on offer to whoever stops. What it removes is the excuse that I did not know where the road leads. That precedent has passed, and it is set before me.",
+            "bn": "প্রথম পাঠ অনুযায়ী উত্তরাধিকারে পাওয়া সেই পথের শেষটা জাতিগুলোর ইতিহাসে আগেই লেখা আছে। দুই পাঠই পাঠকের সামনে একই প্রশ্ন রাখে: আমি কার নজির ধরে হাঁটছি? কোনো আয়াত যখন আমার ভুল ধরিয়ে দেয়, আমি কি অস্বীকারকারীদের মতো জবাব দিই, উপদেশ শেষ হওয়ার আগেই প্রত্যাখ্যান তৈরি রেখে? নাকি যারা রক্ষা পেয়েছিল তাদের মতো, মেনে নিয়ে পিছু পিছু চলি? যে পড়ছে, তার উপর আয়াত কোনো রায় লিখে দেয় না, আর ৮:৩৮ বিরত হওয়া যে-কারও জন্য মাফের প্রস্তাব খোলা রাখে। আয়াত যা কেড়ে নেয়, তা হলো এই অজুহাত যে পথটা কোথায় গিয়ে শেষ হয় আমি জানতাম না। সে নজির পার হয়ে গেছে, আর আমার সামনেই রাখা আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "15:15": {
     "sections": [
       {

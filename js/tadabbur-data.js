@@ -46377,6 +46377,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your Lord, who knows everyone who came first and everyone still to come, will gather them all for a reckoning: live today as one who will be called.",
     "lessonBn": "যিনি আগে চলে যাওয়া আর পরে আসা সবাইকে জানেন, আপনার সেই রব হিসাবের জন্য সবাইকে একত্র করবেন। আজ এমনভাবে বাঁচুন, যেন জানেন আপনাকে ডাকা হবে।"
+  },
+  "15:13": {
+    "reflectionEn": "Seven words, and the first three sound like a shut door: they will not believe in it. Then the verse does not argue. It points backwards: a way has already passed among the earlier peoples. Read one way, that way is what Allah did with those who denied, and how He saved His messengers and those who followed them. Read another, it is the deniers' own habit, handed down and copied. Either way, nothing about this refusal is new. The road is old and its end is already known. So the verse turns to me and asks which precedent I am walking in. Is it a refusal I inherited, or the way of those who were saved?",
+    "reflectionBn": "মাত্র সাতটি শব্দ। শুরুর কথাটা শুনলে মনে হয় দরজা বন্ধ: তারা এর প্রতি ঈমান আনবে না। এরপর আয়াত কোনো তর্কে যায় না, পেছনের দিকে আঙুল তোলে। আগের জাতিগুলোর মধ্যে একটা নিয়ম তো আগেই পার হয়ে গেছে। এক ব্যাখ্যায় সে নিয়ম হলো অস্বীকারকারীদের সঙ্গে আল্লাহর আচরণ, আর রসূলদের ও তাঁদের অনুসারীদের তিনি কীভাবে বাঁচিয়েছেন। আরেক ব্যাখ্যায় তা অস্বীকারকারীদের নিজেদেরই অভ্যাস, যা পূর্বপুরুষ থেকে উত্তরপুরুষে নেমে আসে আর পরের লোকেরা তা নকল করে। যেভাবেই পড়ি, এই অস্বীকারে নতুন কিছু নেই। পথটা পুরনো, তার শেষটাও জানা। তাই আয়াত শেষে প্রশ্নটা আমার দিকেই ফেরে: আমি কার দৃষ্টান্ত ধরে হাঁটছি? উত্তরাধিকারে পাওয়া কোনো অস্বীকার, নাকি যারা রক্ষা পেয়েছিল তাদের পথ?",
+    "pointsEn": [
+      "When a reminder reaches me that I have already decided against, do I listen to it, or only wait for it to finish?",
+      "Which of my habits of refusal did I inherit, and have I ever asked where that road ended for those who walked it before me?",
+      "What do I already know about where denial ends, and where in my life do I still act as if it does not apply to me?",
+      "Do I read 'they will not believe' only as a sentence about others, or also as a warning to a heart that hardens one refusal at a time?",
+      "Whom have I quietly written off as someone who will never believe, when the verse gave me no such list?"
+    ],
+    "pointsBn": [
+      "যে উপদেশের বিরুদ্ধে আগেই মন ঠিক করে ফেলেছি, তা কানে এলে আমি কি সত্যিই শুনি, নাকি শুধু শেষ হওয়ার অপেক্ষায় থাকি?",
+      "আমার কোন কোন অস্বীকারের অভ্যাস উত্তরাধিকারে পাওয়া? আমার আগে যারা সে পথে হেঁটেছে, পথটা তাদের কোথায় নিয়ে থেমেছিল, সে প্রশ্ন কি কখনো করেছি?",
+      "অস্বীকারের পরিণাম কী হয়, তা তো আমি জানি। তবু জীবনের কোন জায়গায় এমনভাবে চলছি, যেন সে নিয়ম আমার বেলায় খাটে না?",
+      "'তারা ঈমান আনবে না' কথাটা কি আমি শুধু অন্যদের নিয়ে পড়ি? নাকি সেই অন্তরের জন্য সতর্কবাণী হিসেবেও পড়ি, যা একেকটা প্রত্যাখ্যানে একটু একটু করে শক্ত হয়?",
+      "মনে মনে কাকে আমি বাতিলের খাতায় তুলে রেখেছি, যেন সে কখনো ঈমান আনবে না, অথচ আয়াত আমাকে এমন কোনো তালিকা দেয়নি?"
+    ],
+    "lessonEn": "The end of those who denied before you is already known: do not walk a road of refusal whose end you have been shown, and follow the way of those who were saved.",
+    "lessonBn": "আগে যারা অস্বীকার করেছিল, তাদের পরিণাম তো জানা। যে প্রত্যাখ্যানের পথের শেষ আপনাকে দেখানো হয়েছে, সে পথে হাঁটবেন না, যারা রক্ষা পেয়েছিল তাদের পথ ধরুন।"
   }
 };
 
