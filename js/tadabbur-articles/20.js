@@ -6663,6 +6663,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:100": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Calf Was Scattered",
+          "bn": "বাছুরের ছাই ছড়ানোর পরে"
+        },
+        "p": [
+          {
+            "en": "Man a'rada 'anhu fa-innahu yahmilu yawma l-qiyamati wizra: whoever turns away from it, he will surely carry a burden on the Day of Resurrection. Eight Arabic words, and they come straight after the story of Musa (AS) and the calf. The calf has been burned and scattered, the Samiri sent off, and 20:98 has closed the scene with the declaration that your god is only Allah. Then 20:99 turns to the Prophet ﷺ: thus We relate to you news of what has gone before, and We have given you from Us a reminder.",
+            "bn": "মান আ‘রাদা আনহু ফাইন্নাহু ইয়াহমিলু ইয়াওমাল কিয়ামাতি উইযরা: যে এ থেকে মুখ ফিরিয়ে নেবে, কিয়ামতের দিন সে নিশ্চয়ই বোঝা বইবে। আরবিতে মাত্র আটটি শব্দ। এগুলো আসে মূসা (আঃ) ও বাছুরের কাহিনির ঠিক পরে। বাছুরটি পোড়ানো হয়েছে, ছাই সাগরে ছড়ানো হয়েছে, সামিরীকে দূর করে দেওয়া হয়েছে। ২০:৯৮ দৃশ্যটি শেষ করেছে এই ঘোষণায় যে তোমাদের ইলাহ একমাত্র আল্লাহ। তারপর ২০:৯৯ নবী ﷺ-কে সম্বোধন করে: এভাবে আগে যা ঘটে গেছে তার খবর আমি তোমাকে শোনাই, আর আমার কাছ থেকে তোমাকে দিয়েছি এক উপদেশ।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English, reads 20:99 as Allah telling the Prophet ﷺ that the story of Musa, Pharaoh and his armies has been related just as it happened, without increase or decrease, and that the reminder is the Qur'an. As-Sa'di links the two verses by gratitude. The Qur'an is a blessing; meeting it with turning away, or with what is worse than that, outright denial, is ingratitude for that blessing, and whoever does so has earned punishment. That, he says, is why the next words are: whoever turns away from it.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ২০:৯৯ পড়া হয়েছে এভাবে: মূসা, ফেরাউন ও তার বাহিনীর কাহিনি যেমন ঘটেছিল তেমনই নবী ﷺ-কে শোনানো হয়েছে, কিছু বাড়ানো হয়নি, কমানোও হয়নি। আর উপদেশ বলতে কুরআন। সা'দী দুই আয়াতকে জোড়েন কৃতজ্ঞতার সুতোয়। কুরআন এক নিয়ামত। তাকে মুখ ফিরিয়ে নিয়ে, কিংবা তার চেয়েও বড় কিছু দিয়ে, মানে সরাসরি অস্বীকার করে গ্রহণ করা সেই নিয়ামতের নাশুকরি। যে এমন করে, সে শাস্তির যোগ্য হয়। তাঁর মতে ঠিক এ কারণেই পরের কথা: যে এ থেকে মুখ ফিরিয়ে নেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Anhu Points Back To",
+          "bn": "আনহু বলতে কোন জিনিস"
+        },
+        "p": [
+          {
+            "en": "The verse never names what is turned from. It says only 'anhu, from it, and leaves the reader to look back one verse. Al-Qurtubi settles it in two words: ay al-Qur'an, meaning the Qur'an. Al-Baghawi says the same, 'an al-Qur'an, and the Muyassar writes it out in full, 'an hadha l-Qur'an, from this Qur'an. The reminder of 20:99 and the thing turned from in 20:100 are one. Ibn Kathir's abridged English heads the passage with the line that the entire Qur'an is the remembrance of Allah.",
+            "bn": "কোন জিনিস থেকে মুখ ফেরানো, আয়াতটি তার নাম নেয় না। শুধু বলে আনহু, এ থেকে। পাঠককে এক আয়াত পেছনে তাকাতে হয়। কুরতুবী দুই শব্দে মীমাংসা করেন: আই আল-কুরআন, অর্থাৎ কুরআন। বাগাভীও একই কথা বলেন, আনিল কুরআন। আর মুয়াসসার পুরোটা লিখে দেয়: আন হাযাল কুরআন, এই কুরআন থেকে। তাহলে ২০:৯৯-এর উপদেশ আর ২০:১০০-এর যা থেকে মুখ ফেরানো হয়, দুটো একই জিনিস। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ অংশটির শিরোনামই দিয়েছে এই কথায় যে গোটা কুরআনই আল্লাহর জিকির।"
+          },
+          {
+            "en": "The verb a'rada, to turn away, is given a body by at-Tabari. He glosses man a'rada 'anhu as man walla 'anhu fa-adbara: whoever turned from it and showed it his back. Notice too the grammar the verse itself sets out. It opens in the singular, man, whoever, and fa-innahu, he indeed. The very next verse, 20:101, continues in the plural, khalidina fiha, wa-sa'a lahum: the single case becomes a whole company.",
+            "bn": "আ‘রাদা মানে মুখ ফিরিয়ে নেওয়া। তাবারী এর সঙ্গে গোটা শরীর জুড়ে দেন। মান আ‘রাদা আনহু-র ব্যাখ্যায় তিনি লেখেন মান ওয়াল্লা আনহু ফাআদবারা: যে এ থেকে ঘুরে দাঁড়াল আর পিঠ দেখিয়ে চলে গেল। আয়াতের নিজের গঠনেও একটা জিনিস চোখে পড়ে। শুরু একবচনে: মান, যে কেউ, আর ফাইন্নাহু, সে নিশ্চয়ই। ঠিক পরের আয়াত ২০:১০১ চলে বহুবচনে, খালিদীনা ফীহি, ওয়া সা-আ লাহুম। একজনের কথা থেকে কথাটা গোটা দলের হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Turning Is Defined",
+          "bn": "মুখ ফেরানোর সংজ্ঞা কী"
+        },
+        "p": [
+          {
+            "en": "On what counts as turning away, the commentators do not use one formula. At-Tabari ties it to belief: the one who turned his back did not hold it true and did not affirm it, lam yusaddiq bihi wa-lam yuqirr. Ibn Kathir's Arabic sets out three steps. The man denied it, kadhdhaba bihi; he turned from following it in what it commands and what it asks, amran wa-talaban; and he sought guidance somewhere else, wa-btagha l-huda fi ghayrihi. Then, Ibn Kathir says, Allah sends him astray and leads him into the midst of Hell, sawa' al-jahim.",
+            "bn": "কোন কাজকে মুখ ফেরানো বলা হবে, এ নিয়ে তাফসীরকারেরা একটিমাত্র সূত্র ব্যবহার করেন না। তাবারী একে বিশ্বাসের সঙ্গে বাঁধেন: যে পিঠ ফিরিয়েছে, সে একে সত্য বলে মানেনি, স্বীকারও করেনি, লাম ইউসাদ্দিক বিহি ওয়া লাম ইউকিররা। ইবন কাসীরের আরবি তাফসীরে তিনটি ধাপ আছে। লোকটি একে মিথ্যা বলেছে, কাযযাবা বিহি। এর আদেশ আর এর দাবি মানা থেকে সরে গেছে, আমরান ওয়া তালাবান। আর হিদায়াত খুঁজেছে অন্য কোথাও, ওয়াবতাগাল হুদা ফী গাইরিহি। ইবন কাসীর বলেন, তখন আল্লাহ তাকে পথভ্রষ্ট করেন আর জাহান্নামের মাঝখানে পৌঁছে দেন, সাওয়াউল জাহীম।"
+          },
+          {
+            "en": "Al-Qurtubi, al-Baghawi and the Muyassar pair two things instead: belief and practice. For al-Qurtubi and al-Baghawi the one who turns away is the one who did not believe in it and did not act on what is in it, fa-lam yu'min bihi wa-lam ya'mal bi-ma fihi. The Muyassar puts the same two halves in its own words: he did not hold it true and did not act on what it contains. Here turning away has a second face. It is not only a matter of what a person says about the Book; it is also what he does with it.",
+            "bn": "কুরতুবী, বাগাভী আর মুয়াসসার জোড়া বাঁধেন অন্য দুটি জিনিসের: ঈমান আর আমল। কুরতুবী ও বাগাভীর কাছে মুখ ফেরানো লোক সে, যে এতে ঈমান আনেনি আর এর ভেতরের কথা অনুযায়ী আমল করেনি, ফালাম ইউ'মিন বিহি ওয়া লাম ইয়া‘মাল বিমা ফীহি। মুয়াসসার নিজের ভাষায় সেই দুটি অংশই বলে: সে একে সত্য বলে মানেনি, আর এতে যা আছে তার ওপর আমল করেনি। এখানে মুখ ফেরানোর দ্বিতীয় একটা চেহারা দেখা দেয়। কিতাব সম্পর্কে মানুষ মুখে কী বলে, শুধু তা-ই নয়। কিতাব নিয়ে সে কী করে, সেটাও।"
+          },
+          {
+            "en": "Set side by side, the readings agree on a core and differ in emphasis. At-Tabari keeps to the heart's assent. Ibn Kathir adds the search for guidance elsewhere, the replacing of the Book with something else. Al-Qurtubi, al-Baghawi and the Muyassar add the act. None of them contradicts another; each names a part of the same refusal. What they share is that the person faced the Qur'an and declined it, in belief, in obedience, or in both.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, মূল কথায় তাঁরা একমত, ঝোঁকে ভিন্ন। তাবারী থাকেন অন্তরের সায়ের মধ্যে। ইবন কাসীর যোগ করেন অন্য কোথাও হিদায়াত খোঁজার কথা, অর্থাৎ কিতাবের জায়গায় অন্য কিছু বসিয়ে নেওয়া। কুরতুবী, বাগাভী ও মুয়াসসার যোগ করেন আমলের দিকটা। কেউ কারও বিরোধিতা করেন না। প্রত্যেকে একই প্রত্যাখ্যানের একেকটা অংশের নাম দেন। সবার মধ্যে মিল এখানে: লোকটি কুরআনের মুখোমুখি হয়েছিল আর তা ফিরিয়ে দিয়েছিল, বিশ্বাসে, আনুগত্যে, কিংবা দুটোতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Neglect to Denial",
+          "bn": "অবহেলা থেকে অস্বীকার পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di widens the circle with the word aw, or. The man who turns away is he who did not believe in it, fa-lam yu'min bihi; or who treated its commands and prohibitions lightly, aw tahawana bi-awamirihi wa-nawahihi; or who treated lightly the learning of those of its meanings that are obligatory to know, aw bi-ta'allumi ma'anihi l-wajiba. Each of these, joined by or, falls under the turning that the verse warns of. Then as-Sa'di ranks them. The foremost of that sin, he writes, is disbelief and desertion, wa-awlahu l-kufru wa-l-hijran.",
+            "bn": "সা'দী আও শব্দ দিয়ে, মানে অথবা দিয়ে, বৃত্তটা বড় করেন। মুখ ফেরানো লোক সে, যে এতে ঈমান আনেনি, ফালাম ইউ'মিন বিহি। অথবা যে এর আদেশ-নিষেধকে হালকাভাবে নিয়েছে, আও তাহাওয়ানা বিআওয়ামিরিহি ওয়া নাওয়াহীহি। অথবা এর যে অর্থগুলো জানা ফরয, সেগুলো শেখার ব্যাপারে গা-ছাড়া ভাব দেখিয়েছে, আও বিতাআল্লুমি মাআনীহিল ওয়াজিবা। অথবা দিয়ে জোড়া এর প্রতিটিই সেই মুখ ফেরানোর ভেতরে পড়ে, যার ব্যাপারে আয়াত সতর্ক করে। তারপর সা'দী এগুলোর মধ্যে ক্রম টানেন। তিনি লেখেন, এ গুনাহের শীর্ষে আছে কুফর আর কুরআন পরিত্যাগ, ওয়া আওলাহুল কুফরু ওয়াল হিজরান।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an goes further still, into the habits of people who hold the Book in their hands. Turning aside, it says, can take different forms: not giving the Qur'an proper attention and respect while it is recited; showing scant desire to learn to read it or to grasp its meaning; reading it incorrectly, without regard to correct pronunciation; reading it without full concentration; and reading it not for God's goodwill but for worldly returns such as wealth and fame. These are the quiet forms, the ones that can sit beside belief.",
+            "bn": "মাআরিফুল কুরআন আরও এগিয়ে যায়, তাদের অভ্যাসের ভেতরে, কিতাব যাদের হাতেই আছে। সেখানে বলা হয়েছে, মুখ ফেরানোর নানা রূপ হতে পারে। তিলাওয়াতের সময় কুরআনের প্রতি যথাযথ মনোযোগ ও সম্মান না দেখানো। কুরআন পড়তে শেখা বা এর অর্থ বোঝার ব্যাপারে আগ্রহ কম থাকা। সঠিক উচ্চারণের তোয়াক্কা না করে ভুল পড়া। পূর্ণ মনোযোগ ছাড়া পড়া। আর আল্লাহর সন্তুষ্টির জন্য নয়, সম্পদ বা খ্যাতির মতো দুনিয়ার লাভের জন্য পড়া। এগুলো নিঃশব্দ রূপ। ঈমানের পাশাপাশিও এগুলো বসে থাকতে পারে।"
+          },
+          {
+            "en": "Ma'arif then names what it calls extreme forms of disregard: not striving to understand the laws the Qur'an lays down, or, having understood them, not complying with them, or acting in their defiance. It closes with a general judgement in its own words: any neglect of the rights and claims of the Qur'an is a great sin, and the guilty person will bear it on the Day of Judgment as a heavy load. So the five who define turning away by denial, or by belief and practice, and the two who widen it, together describe a ladder that runs from carelessness up to denial.",
+            "bn": "এরপর মাআরিফুল কুরআন উল্লেখ করে যেগুলোকে সে উপেক্ষার চরম রূপ বলে। কুরআনের দেওয়া বিধান বোঝার চেষ্টা না করা। কিংবা বুঝেও তা না মানা, বা তার বিরুদ্ধে কাজ করা। শেষে নিজের ভাষায় একটি সাধারণ রায় দেয়: কুরআনের হক ও দাবির যে কোনো অবহেলাই বড় গুনাহ, আর দোষী ব্যক্তি কিয়ামতের দিন ভারী বোঝা হিসেবে তা বহন করবে। তাহলে অস্বীকার দিয়ে, কিংবা ঈমান ও আমল দিয়ে মুখ ফেরানোর সংজ্ঞা দেওয়া পাঁচজন, আর যে দুজন বৃত্তটা বড় করেন, সবাই মিলে একটা সিঁড়ির ছবি আঁকেন। সিঁড়িটা উঠে গেছে অবহেলা থেকে অস্বীকার পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rungs Not Merged Into One",
+          "bn": "সব ধাপ এক পাল্লায় নয়"
+        },
+        "p": [
+          {
+            "en": "The ladder raises a question that the next verse makes sharp. Of those who carry the load, 20:101 says khalidina fiha, abiding in it, and evil it is for them as a load on the Day of Resurrection. Ibn Kathir reads the two verses as one sentence about the man he has already described: the one who denies the Qur'an and seeks guidance elsewhere. Whoever opposes it and turns from it, he says, is misguided, wretched in this life, and promised the Fire, and such people will not be able to avoid it or escape it.",
+            "bn": "এই সিঁড়ি একটা প্রশ্ন তোলে, আর পরের আয়াত প্রশ্নটাকে ধারালো করে। যারা বোঝা বইবে, তাদের সম্পর্কে ২০:১০১ বলে খালিদীনা ফীহি, তারা তাতে চিরকাল থাকবে, আর কিয়ামতের দিন সে বোঝা তাদের জন্য কতই না মন্দ। ইবন কাসীর দুই আয়াতকে পড়েন একটানা এক বাক্যের মতো, আর বাক্যটা সেই লোকের, যার বর্ণনা তিনি আগেই দিয়েছেন: যে কুরআনকে মিথ্যা বলে আর হিদায়াত খোঁজে অন্য কোথাও। তিনি বলেন, যে এর বিরোধিতা করে আর এ থেকে মুখ ফিরিয়ে নেয়, সে পথভ্রষ্ট, দুনিয়াতেও হতভাগা, আর আগুন তার প্রতিশ্রুত ঠিকানা। এ থেকে তারা সরে যেতে বা পালাতে পারবে না।"
+          },
+          {
+            "en": "The sources do not lay every rung under that same sentence. As-Sa'di ranks the forms and puts disbelief and desertion at the top. Ma'arif calls any neglect of the Qur'an's rights a great sin and a heavy load. In the passages fetched for this verse, none of the seven says that a believer who reads carelessly or learns too little abides in the Fire forever. This article draws no line of its own between the rungs and the eternal words of 20:101. Who stands where on that Day is Allah's judgement, not the reader's.",
+            "bn": "সূত্রগুলো প্রতিটি ধাপকে ওই একই বাক্যের নিচে রাখে না। সা'দী রূপগুলোর মধ্যে ক্রম টানেন, আর শীর্ষে রাখেন কুফর ও কুরআন পরিত্যাগকে। মাআরিফুল কুরআন কুরআনের হকের যে কোনো অবহেলাকে বড় গুনাহ ও ভারী বোঝা বলে। এ আয়াতের জন্য যে অংশগুলো সংগ্রহ করা হয়েছে, তাতে সাতজনের কেউই বলেননি যে অমনোযোগে পড়া বা কম শেখা কোনো মুমিন চিরকাল আগুনে থাকবে। এ লেখা নিজের পক্ষ থেকে ধাপগুলো আর ২০:১০১-এর চিরস্থায়িত্বের কথার মাঝে কোনো রেখা টানে না। সেদিন কে কোথায় দাঁড়াবে, সে বিচার আল্লাহর, পাঠকের নয়।"
+          },
+          {
+            "en": "Two easy readings are closed by this. One says the lower rungs are harmless, since only denial is really meant. As-Sa'di answers that: he counts treating the commands lightly as part of the turning that earns a burden, and Ma'arif calls it sin. The other says every careless reader is already among the lost. No fetched source says that either. What remains, on as-Sa'di's and Ma'arif's reading, is a warning that reaches the believer as well as the denier, and its natural use is not to measure how safe one is, but to stop sliding down.",
+            "bn": "এতে দুটি সহজ পাঠ বন্ধ হয়ে যায়। একটি বলে, নিচের ধাপগুলোতে কোনো ক্ষতি নেই, কারণ আসলে শুধু অস্বীকারের কথাই বলা হয়েছে। সা'দী এর জবাব দেন: আদেশকে হালকাভাবে নেওয়াকেও তিনি সেই মুখ ফেরানোর মধ্যে গোনেন, যা বোঝা বয়ে আনে। মাআরিফুল কুরআনও একে গুনাহ বলে। অন্য পাঠটি বলে, প্রত্যেক অমনোযোগী পাঠক ইতিমধ্যেই ধ্বংসপ্রাপ্তদের দলে। সংগৃহীত কোনো সূত্র এ কথাও বলে না। সা'দী ও মাআরিফুল কুরআনের পাঠে বাকি থাকে এক সতর্কবাণী, যা অস্বীকারকারীর মতো মুমিনের কাছেও পৌঁছায়। এর স্বাভাবিক কাজ নিজেকে কতটা নিরাপদ তা মাপা নয়, বরং নিচে নামা থামানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Load With a Name",
+          "bn": "যে বোঝার নাম উইযর"
+        },
+        "p": [
+          {
+            "en": "Then the verse names what is carried. Fa-innahu yahmilu yawma l-qiyamati wizra: he will surely carry, on the Day of Resurrection, a wizr. At-Tabari explains it as a man coming to his Lord on that Day carrying a heavy load, and that load is the great sin, al-ithm al-'azim. He supports the word with Mujahid, by two chains, one through Ibn Abi Najih and one through Ibn Jurayj: wizr, Mujahid said, means ithm, sin. Ibn Kathir gives the same single word, ithman.",
+            "bn": "তারপর আয়াত বলে দেয় কী বহন করতে হবে। ফাইন্নাহু ইয়াহমিলু ইয়াওমাল কিয়ামাতি উইযরা: কিয়ামতের দিন সে নিশ্চয়ই এক উইযর বইবে। তাবারী ব্যাখ্যা করেন: সেদিন লোকটি তার রবের কাছে আসবে ভারী বোঝা কাঁধে নিয়ে, আর সেই বোঝা হলো বড় গুনাহ, আল-ইসমুল আযীম। শব্দটির পক্ষে তিনি মুজাহিদের কথা আনেন, দুটি সনদে। একটি ইবন আবী নাজীহের মাধ্যমে, অন্যটি ইবন জুরাইজের মাধ্যমে। মুজাহিদ বলেছেন, উইযর মানে ইসম, গুনাহ। ইবন কাসীরও একই একটি শব্দ দেন, ইসমান।"
+          },
+          {
+            "en": "Al-Qurtubi joins the two ideas at-Tabari kept side by side: ithman 'aziman wa-himlan thaqilan, a great sin and a heavy load. Al-Baghawi folds them together, himlan thaqilan mina l-ithm, a heavy load made of sin. The Muyassar says he comes to his Lord carrying great sin. Only the Ma'arif adds the picture of where the load sits: the guilty person will bear it on his head. As-Sa'di asks a different question, not how heavy the load is but what it is made of.",
+            "bn": "তাবারী যে দুটি ভাবনা পাশাপাশি রেখেছিলেন, কুরতুবী সেগুলো জুড়ে দেন: ইসমান আযীমান ওয়া হিমলান সাকীলান, বড় গুনাহ আর ভারী বোঝা। বাগাভী দুটিকে এক কথায় গুটিয়ে আনেন, হিমলান সাকীলান মিনাল ইসম, গুনাহ দিয়ে তৈরি ভারী বোঝা। মুয়াসসার বলে, সে তার রবের কাছে আসবে বড় গুনাহ বয়ে নিয়ে। বোঝাটা কোথায় থাকবে, সেই ছবি যোগ করে শুধু মাআরিফুল কুরআন: দোষী ব্যক্তি তা বইবে মাথায়। সা'দী অন্য প্রশ্ন তোলেন। বোঝা কত ভারী তা নয়, বোঝাটা কী দিয়ে তৈরি।"
+          },
+          {
+            "en": "His answer: wa-huwa dhanbuhu, alladhi bi-sababihi a'rada 'ani l-Qur'an, it is his sin, the very one on account of which he turned away from the Qur'an. In as-Sa'di's reading, then, what the man carries on that Day is no stranger to him. It is the same sin for whose sake he turned away from the Book in the first place, now carried into the presence of his Lord. The verse's own wording keeps the weight in view: yahmilu here and himlan in 20:101 come from the same root, h-m-l, to carry.",
+            "bn": "তাঁর উত্তর: ওয়া হুয়া যানবুহু, আল্লাযী বিসাবাবিহী আ‘রাদা আনিল কুরআন, এটা তার সেই গুনাহ, যার কারণে সে কুরআন থেকে মুখ ফিরিয়েছিল। সা'দীর পাঠে তাহলে সেদিনের বোঝা লোকটির অচেনা কিছু নয়। এটা সেই গুনাহ, যার কারণে সে শুরুতে কিতাব থেকে মুখ ফিরিয়েছিল। সেটাই এখন বয়ে নিয়ে যেতে হবে রবের সামনে। আয়াতের নিজের শব্দও ভারটাকে চোখের সামনে রাখে: এখানকার ইয়াহমিলু আর ২০:১০১-এর হিমলান একই ধাতু থেকে এসেছে, হা-মীম-লাম, অর্থাৎ বহন করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whoever It Reaches, Arab or Not",
+          "bn": "যার কাছেই পৌঁছায়, আরব বা অনারব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir refuses to read the verse as a word about one audience. It is general, he says, for everyone the Qur'an reaches, Arabs and non-Arabs, the People of the Book and others. He cites 6:19, that I may warn you by it and whomever it reaches, and 11:17, whoever of the factions disbelieves in it, the Fire is his appointed place. For every person it reaches, in his words, the Qur'an is a warner and a caller: whoever follows it is guided.",
+            "bn": "ইবন কাসীর আয়াতটিকে কোনো একটি শ্রোতাগোষ্ঠীর কথা হিসেবে পড়তে রাজি নন। তিনি বলেন, কুরআন যার কাছেই পৌঁছায়, আরব হোক বা অনারব, আহলে কিতাব হোক বা অন্য কেউ, আয়াতটি সবার জন্য সাধারণ। তিনি ৬:১৯ উদ্ধৃত করেন: যাতে এর দ্বারা আমি তোমাদের সতর্ক করি এবং যার কাছে এটা পৌঁছায় তাকেও। আর ১১:১৭: দলগুলোর মধ্যে যে এটা অস্বীকার করে, আগুনই তার প্রতিশ্রুত স্থান। তাঁর ভাষায়, কুরআন যার কাছে পৌঁছায়, তার জন্য এটা সতর্ককারী ও আহ্বানকারী। যে এর অনুসরণ করে, সে হিদায়াত পায়।"
+          },
+          {
+            "en": "No commentator fetched for this verse attaches a hadith to it, and none of them gives a cause of revelation. Ma'arif mentions several traditions about sins placed on a person's head as a burden on the Day of Resurrection, but names no source and gives no grading, so nothing here rests on them. The neighbouring verses carry the scene on: 20:102 the Horn, 20:105 and 20:106 the mountains. And 20:124 takes up whoever turns away from My remembrance.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও কেউ উল্লেখ করেনি। মাআরিফুল কুরআন কয়েকটি বর্ণনার কথা উল্লেখ করে, যেগুলোর বিষয় কিয়ামতের দিন মানুষের গুনাহ বোঝা হয়ে মাথায় চাপানো। কিন্তু কোনো উৎসের নাম নেয় না, মানও জানায় না, তাই এখানে কিছুই সেগুলোর ওপর দাঁড়িয়ে নেই। পাশের আয়াতগুলো দৃশ্যটাকে এগিয়ে নেয়: ২০:১০২-এ শিঙ্গা, ২০:১০৫ ও ২০:১০৬-এ পাহাড়। আর ২০:১২৪ আলোচনা করে আমার জিকির থেকে যে মুখ ফেরায় তার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning One's Own Face Back",
+          "bn": "নিজের মুখ আবার ফেরানো"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes those who turn away from the Qur'an and the load they will carry; it licenses nothing against any living person or community. It hands no reader the right to name a neighbour, a group or a nation as the ones who turned away, or to treat them as such. The rungs that as-Sa'di and Ma'arif list are for examining oneself.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে কুরআন থেকে যারা মুখ ফিরিয়ে নেয় তাদের, আর তারা যে বোঝা বইবে তার কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো প্রতিবেশী, দল বা জাতিকে মুখ ফেরানো লোক বলে চিহ্নিত করার, কিংবা তাদের সঙ্গে সেভাবে আচরণ করার অধিকার এটা কোনো পাঠককে দেয় না। সা'দী ও মাআরিফুল কুরআন যে ধাপগুলোর তালিকা দেন, সেগুলো নিজেকে যাচাই করার জন্য।"
+          },
+          {
+            "en": "Read that way, the verse turns into a set of quiet questions. Do I listen when it is recited near me? Have I learned the meanings I am obliged to know? Is there a command I know and keep setting aside? The verb a'rada names a turning away, and whoever has turned away can still turn back. The reminder of 20:99 is still in the reader's hands, and the Day of 20:100 has not yet come.",
+            "bn": "এভাবে পড়লে আয়াতটি কয়েকটা নিঃশব্দ প্রশ্নে পরিণত হয়। আশেপাশে তিলাওয়াত হলে আমি কি কান পাতি? যে অর্থগুলো জানা আমার জন্য ফরয, সেগুলো কি শিখেছি? এমন কোনো হুকুম কি আছে, যা আমি জানি অথচ বারবার পাশে সরিয়ে রাখি? আ‘রাদা ক্রিয়াটি মুখ ফিরিয়ে নেওয়ার কথা বলে, আর যে মুখ ফিরিয়েছে, সে এখনো ফিরে আসতে পারে। ২০:৯৯-এর উপদেশ এখনো পাঠকের হাতে, আর ২০:১০০-এর সেই দিন এখনো আসেনি।"
+          }
+        ]
+      }
+    ]
+  },
   "20:102": {
     "sections": [
       {

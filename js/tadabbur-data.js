@@ -48393,6 +48393,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count the water and shade you already have as gifts from Allah, and weigh what you hold before you listen to any voice that says you lack something.",
     "lessonBn": "যে পানি আর ছায়া আপনার আছে, তা আল্লাহর দান বলে গুনে রাখুন। আর কেউ বলুক আপনার কিছু নেই, তার কথা শোনার আগে মেপে দেখুন আপনার হাতে কী আছে।"
+  },
+  "20:100": {
+    "reflectionEn": "The story of Musa (AS) and the calf has just been told, and the verse before this one says why: so the Prophet ﷺ would have news of what came before, and a reminder given from Allah Himself. Then comes the warning. Whoever turns away from it will carry a load on the Day of Resurrection. The load is named wizr, the weight of sin. Turning away can be loud, a flat denial. It can also be quiet: a mushaf that gathers dust, a verse heard without listening, a command known and set aside. The verse does not ask me to measure anyone else's distance from the Book. It asks how far my own face has turned, and whether I am still turning back.",
+    "reflectionBn": "মূসা (আঃ) ও বাছুরের কাহিনি এইমাত্র শেষ হলো। আগের আয়াত জানিয়ে দেয় কেন বলা হলো: যাতে নবী ﷺ আগে ঘটে যাওয়া খবর জানেন, আর আল্লাহর নিজের কাছ থেকে আসা এক উপদেশ তাঁর হাতে থাকে। তারপরই সতর্কবাণী। যে এ থেকে মুখ ফিরিয়ে নেবে, কিয়ামতের দিন তাকে বোঝা বইতে হবে। বোঝাটার নাম উইযর, গুনাহের ভার। মুখ ফেরানো কখনো সশব্দ, সোজা অস্বীকার। আবার কখনো নিঃশব্দ: তাকে পড়ে থাকা মুসহাফে ধুলো জমে, আয়াত কানে আসে কিন্তু মন শোনে না, হুকুম জানা থাকে অথচ পাশে সরিয়ে রাখা হয়। অন্য কেউ কিতাব থেকে কত দূরে, তা মাপতে আয়াতটি আমাকে বলে না। সে জানতে চায়, আমার নিজের মুখ কতটা ঘুরে গেছে, আর আমি এখনো ফিরছি কি না।",
+    "pointsEn": [
+      "When did I last read a passage of the Qur'an slowly enough to understand what it asked of me?",
+      "Which command of the Qur'an do I already know, yet keep setting aside for later?",
+      "When the Qur'an is recited near me, does my attention turn towards it or away from it?",
+      "Do I read it for Allah, or for how my reading sounds to the people around me?",
+      "What one small step this week would turn my face back towards the Book?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কুরআনের কোনো অংশ এতটা ধীরে পড়েছি যে বুঝতে পেরেছি তা আমার কাছে কী চায়?",
+      "কুরআনের কোন হুকুমটা আমি জানি, তবু বারবার পরে করব বলে সরিয়ে রাখছি?",
+      "আশেপাশে কুরআন তিলাওয়াত হলে আমার মনোযোগ কি সেদিকে যায়, নাকি অন্যদিকে সরে যায়?",
+      "আমি কি আল্লাহর জন্য পড়ি, নাকি লোকে আমার পড়া কেমন শুনছে সেই চিন্তায়?",
+      "এ সপ্তাহে ছোট কোন পদক্ষেপটা আমার মুখ আবার কিতাবের দিকে ফিরিয়ে দেবে?"
+    ],
+    "lessonEn": "Turning from the Qur'an becomes a load carried on the Last Day; check how far your own face has turned from it, and turn back while turning still helps.",
+    "lessonBn": "কুরআন থেকে মুখ ফেরানো কিয়ামতের দিন বোঝা হয়ে দাঁড়ায়। নিজের মুখ এ থেকে কতটা ঘুরে গেছে তা দেখে নিন, আর ফেরার সময় থাকতেই ফিরে আসুন।"
   }
 };
 
