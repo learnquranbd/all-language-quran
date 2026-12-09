@@ -159,6 +159,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence Begun in 22:3",
+          "bn": "আগের আয়াতে শুরু হওয়া বাক্য"
+        },
+        "p": [
+          {
+            "en": "Kutiba 'alayhi annahu man tawallahu fa-annahu yudilluhu wa-yahdihi ila 'adhabi-s-sa'ir: it has been written against him that whoever takes him as a patron, he will lead him astray and guide him to the punishment of the Blaze. The verse cannot stand on its own. Its him points back to 22:3: and of the people is he who disputes about Allah without knowledge and follows every rebellious devil. That verse names the follower. This verse tells what has been settled about the leader he follows.",
+            "bn": "কুতিবা আলাইহি আন্নাহু মান তাওয়াল্লাহু ফাআন্নাহু ইউদিল্লুহু ওয়া ইয়াহদীহি ইলা আযাবিস সাঈর: তার ব্যাপারে লিখে রাখা হয়েছে, যে কেউ তাকে অভিভাবক বানাবে, সে তাকে পথভ্রষ্ট করবে আর পথ দেখিয়ে নিয়ে যাবে জ্বলন্ত আগুনের শাস্তির দিকে। আয়াতটি একা দাঁড়াতে পারে না। এর 'তার' শব্দটি ফিরে যায় ২২:৩-এর দিকে: মানুষের মধ্যে কেউ কেউ না জেনে আল্লাহকে নিয়ে তর্ক করে, আর প্রত্যেক অবাধ্য শয়তানের অনুসরণ করে। সেখানে অনুসারীর পরিচয়। এখানে জানানো হচ্ছে, যার অনুসরণ সে করে, তার ব্যাপারে কী ফয়সালা হয়ে আছে।"
+          },
+          {
+            "en": "The setting matters. The surah opened in 22:1 and 22:2 with the convulsion of the Hour, a day when a nursing mother forgets the child at her breast. Against that warning, 22:3 sets a man who argues instead of preparing, and 22:4 shows where his chosen leader takes him. Al-Baghawi marks what follows in one clause: then He bound the proof upon those who deny the resurrection. He moves on to 22:5, with its argument from the womb and the rain-quickened earth. The verse stands between a warning and a proof.",
+            "bn": "প্রেক্ষাপটটা গুরুত্বপূর্ণ। সূরার শুরু ২২:১ ও ২২:২-এ, কিয়ামাতের কম্পন দিয়ে। সেদিন দুধ খাওয়ানো মা কোলের শিশুকেও ভুলে যাবে। এমন সতর্কবাণীর পরে ২২:৩ দেখায় এক মানুষকে, যে প্রস্তুতি না নিয়ে তর্কে নেমেছে। আর ২২:৪ দেখায়, নিজের বেছে নেওয়া নেতা তাকে কোথায় নিয়ে যায়। এরপর কী আসছে, বাগাভী তা একটি বাক্যে চিহ্নিত করেন: তারপর তিনি পুনরুত্থান অস্বীকারকারীদের উপর প্রমাণ অকাট্য করলেন। তিনি চলে যান ২২:৫-এ, যেখানে মাতৃগর্ভ আর বৃষ্টিতে জেগে ওঠা মাটি থেকে যুক্তি। আয়াতটির জায়গা তাই এক সতর্কবাণী আর এক প্রমাণের মাঝখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Quarreller the Reports Name",
+          "bn": "বর্ণনায় নাম আসা এক তার্কিক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir records an occasion. As-Suddi reported from Abu Malik that this verse came down about an-Nadr ibn al-Harith, and Ibn Kathir adds that Ibn Jurayj said the same. Ma'arif al-Qur'an, commenting on 22:3 and 22:4 together, also names an-Nadr and calls him a very quarrelsome man: he claimed the angels were Allah's daughters, called the Qur'an a book of fables about earlier peoples, and denied the Judgment and the raising of the dead. The articles on 22:7 and 22:9 take up the same man and his manner.",
+            "bn": "ইবন কাসীর একটি শানে নুযূল উল্লেখ করেন। সুদ্দী আবু মালিক থেকে বর্ণনা করেছেন, আয়াতটি নাযিল হয়েছিল নাদর ইবনুল হারিস সম্পর্কে। ইবন কাসীর যোগ করেন, ইবন জুরাইজও একই কথা বলেছেন। মাআরিফুল কুরআন ২২:৩ ও ২২:৪ একসঙ্গে আলোচনা করতে গিয়ে নাদরেরই নাম নেয়। তার বর্ণনায় লোকটা ছিল ভীষণ ঝগড়াটে। সে দাবি করত, ফেরেশতারা আল্লাহর কন্যা। কুরআনকে বলত আগের জাতিদের উপকথার বই। বিচার দিবস আর মৃতদের পুনরুত্থান সে মানত না। ২২:৭ ও ২২:৯-এর প্রবন্ধে এই লোক আর তার ধরন নিয়ে আলোচনা আছে।"
+          },
+          {
+            "en": "Ma'arif adds the rule that keeps the name from becoming a fence: although the verse relates to a particular person, its message applies to all who are in a similar situation. Ibn Kathir also relays two short stories, one through a chain of Ibn Abi Hatim and one from Layth ibn Abi Sulaym from Mujahid, about men who mocked Allah and were struck down. He grades neither, and nothing here is built on them. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it.",
+            "bn": "নামটা যেন বেড়া হয়ে না দাঁড়ায়, মাআরিফ সে নিয়মও জুড়ে দেয়: আয়াতটি একজন নির্দিষ্ট মানুষকে ঘিরে এলেও এর বার্তা খাটে একই অবস্থায় থাকা সবার উপর। ইবন কাসীর দুটি ছোট কাহিনিও আনেন। একটি ইবন আবী হাতিমের সনদে, অন্যটি লাইস ইবন আবী সুলাইমের মাধ্যমে মুজাহিদ থেকে। দুটিই এমন লোকের কথা, যারা আল্লাহকে নিয়ে ঠাট্টা করেছিল আর আঘাতে ধ্বংস হয়েছিল। তিনি কোনোটিরই মান উল্লেখ করেননি, আর এখানে সেগুলোর উপর কিছু দাঁড় করানো হয়নি। এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই নবী ﷺ-এর কোনো হাদীস এর সঙ্গে যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Decreed Concerning the Devil",
+          "bn": "শয়তানের ব্যাপারে ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "Kutiba 'alayhi: it has been written against him. At-Tabari states the meaning plainly: kutiba here means qudiya, it has been decreed, and the pronoun in 'alayhi refers to the devil. He supports it from Qatada, who said it was written against the devil that whoever of Allah's creation follows him, and from Mujahid, through two chains, whose gloss is the devil, followed him. Al-Qurtubi relays from Qatada and Mujahid that the patron meant is the devil, and al-Baghawi opens with the words at-Tabari used: decreed against the devil.",
+            "bn": "কুতিবা আলাইহি: তার ব্যাপারে লিখে রাখা হয়েছে। তাবারী অর্থটা সোজাসুজি বলেন: এখানে কুতিবা মানে কুদিয়া, ফয়সালা করা হয়েছে। আর আলাইহি-র সর্বনাম শয়তানকে বোঝায়। প্রমাণ হিসেবে তিনি কাতাদার কথা আনেন: শয়তানের ব্যাপারে লিখে রাখা হয়েছে যে আল্লাহর সৃষ্টির মধ্যে যে কেউ তার অনুসরণ করবে। মুজাহিদের কথাও আনেন দুটি সনদে, যার ব্যাখ্যা সংক্ষিপ্ত: শয়তান, তার অনুসরণ করল। কুরতুবী কাতাদা ও মুজাহিদ থেকে বর্ণনা করেন যে যাকে অভিভাবক বানানো হয়, সে শয়তান। বাগাভীও শুরু করেন তাবারীর শব্দেই: শয়তানের ব্যাপারে ফয়সালা হয়েছে।"
+          },
+          {
+            "en": "The others use the vocabulary of decree. The Muyassar says Allah decreed and ordained concerning this devil that he leads astray everyone who follows him. As-Sa'di glosses kutiba with a verb of decree: it was ordained for this rebellious devil. Ibn Kathir, after citing Mujahid, calls it a writing of decree. On who the him is and what written means, the commentaries fetched here agree. What they describe as settled is the devil's part and its end: what he does to those who follow him, and where he takes them.",
+            "bn": "বাকিরাও তাকদীরের ভাষায় কথা বলেন। মুয়াসসার বলে, আল্লাহ এই শয়তানের ব্যাপারে ফয়সালা ও নির্ধারণ করেছেন যে, যে-ই তার অনুসরণ করবে, তাকে সে পথভ্রষ্ট করবে। সা'দী কুতিবার ব্যাখ্যা করেন তাকদীরের একটি ক্রিয়া দিয়ে: এই অবাধ্য শয়তানের জন্য তা নির্ধারিত হয়েছে। ইবন কাসীর মুজাহিদের কথা উদ্ধৃত করে একে বলেন তাকদীরের লেখা। 'তার' বলতে কে, আর 'লেখা' মানে কী, এ দুই প্রশ্নে এখানে আনা তাফসীরগুলো একমত। তাঁদের বর্ণনায় যা স্থির হয়ে আছে, তা শয়তানের ভূমিকা আর তার পরিণতি: অনুসারীদের সঙ্গে সে কী করে, আর তাদের কোথায় নিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking Him as Patron",
+          "bn": "শয়তানকে অভিভাবক বানানো"
+        },
+        "p": [
+          {
+            "en": "Man tawallahu: whoever takes him as a wali, a patron and close ally. Mujahid, in at-Tabari's chains, glosses it with a plainer verb: ittaba'ahu, he followed him. Al-Baghawi and as-Sa'di give the same gloss. Ibn Kathir adds a second verb that sharpens it: ittaba'ahu wa-qalladahu, he followed him and imitated him. On these readings, taking the devil as patron is no formal oath of loyalty. It is following, and copying what one follows, which is the very act 22:3 named in wa-yattabi'u: and he follows every rebellious devil.",
+            "bn": "মান তাওয়াল্লাহু: যে তাকে ওলী বানায়, অর্থাৎ অভিভাবক ও ঘনিষ্ঠ বন্ধু। তাবারীর সনদে মুজাহিদ এর ব্যাখ্যা দেন আরও সহজ এক ক্রিয়া দিয়ে: ইত্তাবাআহু, তার অনুসরণ করল। বাগাভী ও সা'দীও একই ব্যাখ্যা দেন। ইবন কাসীর আরেকটি ক্রিয়া জুড়ে অর্থটা আরও ধারালো করেন: ইত্তাবাআহু ওয়া কাল্লাদাহু, তার অনুসরণ করল আর তার অন্ধ অনুকরণ করল। এই ব্যাখ্যায় শয়তানকে অভিভাবক বানানো মানে আনুষ্ঠানিক কোনো আনুগত্যের শপথ নয়। মানে হলো পেছনে চলা, আর যার পেছনে চলা হয় তাকে নকল করা। ২২:৩ ঠিক এই কাজটারই নাম দিয়েছিল ওয়া ইয়াত্তাবিউ শব্দে: আর সে প্রত্যেক অবাধ্য শয়তানের অনুসরণ করে।"
+          },
+          {
+            "en": "The same verb returns elsewhere with the same weight. In 16:99 and 16:100 the Qur'an says of the devil that he has no authority over those who have believed and rely upon their Lord; his authority is only over those who take him as an ally, alladhina yatawallawnahu, and those who through him associate others with Allah. Read beside 22:4, the two passages fit together. The devil's reach is measured by who turns to him. The man in 22:3 was not captured; he chose a leader, and the decree describes what that leader does.",
+            "bn": "একই ক্রিয়া অন্য জায়গায়ও ফিরে আসে, একই ভার নিয়ে। ১৬:৯৯ ও ১৬:১০০ আয়াতে কুরআন শয়তান সম্পর্কে বলে: যারা ঈমান এনেছে আর নিজেদের রবের উপর ভরসা রাখে, তাদের উপর তার কোনো ক্ষমতা নেই। তার ক্ষমতা কেবল তাদের উপর, যারা তাকে অভিভাবক বানায়, আল্লাযীনা ইয়াতাওয়াল্লাওনাহু, আর যারা তার কারণে আল্লাহর সঙ্গে শরীক করে। ২২:৪-এর পাশে রেখে পড়লে দুটি অংশ মিলে যায়। শয়তানের নাগাল কতদূর, তা ঠিক হয় কে তার দিকে ফেরে তা দিয়ে। ২২:৩-এর লোকটিকে কেউ বন্দি করে আনেনি। সে নিজেই নেতা বেছে নিয়েছে, আর ফয়সালাটি বলে দেয় সেই নেতা কী করে।"
+          },
+          {
+            "en": "The conditional matters too. Man tawallahu is open: whoever turns to him, of any people and any age. Qatada's wording in at-Tabari says as much: whoever of Allah's creation follows the devil. So the verse does not draw a line around one man of Makkah. It describes a road and everyone who takes it. The reports about a single quarreller, set out above, are where some commentators begin the verse's story, not where its meaning ends, as Ma'arif itself says.",
+            "bn": "শর্তবাচক গঠনটাও লক্ষ করার মতো। মান তাওয়াল্লাহু খোলা কথা: যে-ই তার দিকে ফেরে, যে জাতিরই হোক, যে যুগেরই হোক। তাবারীতে কাতাদার শব্দও তাই বলে: আল্লাহর সৃষ্টির মধ্যে যে কেউ শয়তানের অনুসরণ করে। কাজেই আয়াতটি মক্কার একজন মানুষকে ঘিরে কোনো সীমারেখা টানে না। এ এক পথের বর্ণনা, আর সেই পথে যে-ই হাঁটে তার বর্ণনা। এক তার্কিককে নিয়ে যে বর্ণনাগুলো ওপরে এসেছে, সেখান থেকে কোনো কোনো মুফাসসির আয়াতের কাহিনি শুরু করেন। কিন্তু অর্থ সেখানে থেমে যায় না, মাআরিফ নিজেই তা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Pronouns, Two People",
+          "bn": "দুই সর্বনাম, দুই মানুষ"
+        },
+        "p": [
+          {
+            "en": "Fa-annahu yudilluhu: then he leads him astray. Two people are folded into two small pronouns, and at-Tabari sorts them out. The misleader is the devil; the attached hu, him, goes back to man, whoever took him as patron. So the clause runs: the devil misleads whoever follows him. At-Tabari then paraphrases the whole: it was decreed against the devil that he leads his followers astray and does not guide them to the truth. The Muyassar repeats that last phrase almost word for word.",
+            "bn": "ফাআন্নাহু ইউদিল্লুহু: তবে সে তাকে পথভ্রষ্ট করবে। ছোট দুটি সর্বনামের ভেতরে দুজন মানুষ ভাঁজ হয়ে আছে, আর তাবারী তাদের আলাদা করে দেখান। পথভ্রষ্ট করে শয়তান। আর শেষের 'হু', অর্থাৎ তাকে, ফিরে যায় 'মান'-এর দিকে, মানে যে তাকে অভিভাবক বানিয়েছে। তাহলে বাক্যটা দাঁড়ায়: যে শয়তানের অনুসরণ করে, শয়তান তাকে পথভ্রষ্ট করে। এরপর তাবারী গোটা কথাটা নিজের ভাষায় বলেন: শয়তানের ব্যাপারে ফয়সালা হয়েছে যে সে তার অনুসারীদের পথভ্রষ্ট করবে, তাদের সত্যের দিকে পথ দেখাবে না। মুয়াসসার শেষ কথাটা প্রায় হুবহু দোহরায়।"
+          },
+          {
+            "en": "As-Sa'di fills out yudilluhu with two clauses: he leads him astray from the truth, and he keeps him away from the straight path. The negative half matters as much as the positive. At-Tabari, the Muyassar and as-Sa'di agree on what the devil never gives: arrival at the truth. A follower may still feel led, even certain of the case he began to argue in 22:3. The Qur'an names that condition in 43:37: the devils avert them from the way, while they think that they are rightly guided.",
+            "bn": "সা'দী ইউদিল্লুহু-র ব্যাখ্যা দেন দুটি বাক্যাংশে: সে তাকে সত্য থেকে বিপথে নেয়, আর সিরাতুল মুস্তাকীম থেকে দূরে সরিয়ে রাখে। না-বাচক দিকটাও হ্যাঁ-বাচক দিকের মতোই জরুরি। তাবারী, মুয়াসসার আর সা'দী একমত, শয়তান কখনো যা দেয় না তা হলো সত্যে পৌঁছানো। তবু অনুসারী নিজেকে পথপ্রাপ্ত মনে করতে পারে। ২২:৩-এ যে তর্ক সে শুরু করেছিল, তার ব্যাপারে নিশ্চিতও থাকতে পারে। ৪৩:৩৭ আয়াতে কুরআন এই অবস্থার কথাই বলে: শয়তানরা তাদের পথ থেকে ফিরিয়ে রাখে, অথচ তারা ভাবে তারা সঠিক পথেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance That Runs Downhill",
+          "bn": "যে পথ দেখানো নিচে নামায়"
+        },
+        "p": [
+          {
+            "en": "Then the verse uses a word no one expects of a devil: wa-yahdihi, and he guides him. Hidaya is the Qur'an's word for being shown the right way, and here its destination is 'adhabi-s-sa'ir, the punishment of the Blaze. The irony is deliberate and bitter. At-Tabari explains how the devil guides: he drives whoever follows him to the punishment of Jahannam, the kindled fire, and that driving is done by calling him to obey the devil and disobey ar-Rahman, the Most Merciful. That, he says, is the devil's guidance of his follower.",
+            "bn": "তারপর আয়াতটি এমন এক শব্দ ব্যবহার করে, যা শয়তানের বেলায় কেউ আশা করে না: ওয়া ইয়াহদীহি, আর সে তাকে পথ দেখাবে। হিদায়াত কুরআনের শব্দ, সঠিক পথ দেখানোর জন্য। অথচ এখানে তার গন্তব্য আযাবিস সাঈর, জ্বলন্ত আগুনের শাস্তি। এই বিদ্রূপ ইচ্ছাকৃত, আর তিক্ত। শয়তান কীভাবে পথ দেখায়, তাবারী তা ব্যাখ্যা করেন। যে তার অনুসরণ করে, তাকে সে হাঁকিয়ে নিয়ে যায় প্রজ্বলিত জাহান্নামের শাস্তির দিকে। আর এই হাঁকিয়ে নেওয়াটা ঘটে ডাক দিয়ে: নিজের আনুগত্যের দিকে আর রহমানের নাফরমানির দিকে। তাবারী বলেন, অনুসারীকে শয়তানের পথ দেখানো এটাই।"
+          },
+          {
+            "en": "Ibn Kathir divides the verse between two worlds: he misleads him in this world, and in the Hereafter he leads him to the punishment of the Blaze. The same verb is used of the damned elsewhere. In 37:23 the command on the Day is fa-hduhum ila sirati-l-jahim, and guide them to the path of Hellfire. And in 14:22 the devil himself, once the matter is decided, admits the only tool he ever had: I had no authority over you except that I invited you, and you responded to me. At-Tabari's by calling him and that confession meet.",
+            "bn": "ইবন কাসীর আয়াতটিকে দুই জগতে ভাগ করেন: দুনিয়ায় সে তাকে পথভ্রষ্ট করে, আর আখিরাতে টেনে নিয়ে যায় জ্বলন্ত আগুনের শাস্তির দিকে। জাহান্নামীদের বেলায় একই ক্রিয়া অন্যত্রও এসেছে। ৩৭:২৩ আয়াতে সেদিনের হুকুম: ফাহদূহুম ইলা সিরাতিল জাহীম, তাদের জাহান্নামের পথ দেখাও। আর ১৪:২২ আয়াতে সব ফয়সালা হয়ে যাওয়ার পর শয়তান নিজেই স্বীকার করে, তার হাতে একটাই উপায় ছিল: তোমাদের উপর আমার কোনো ক্ষমতা ছিল না, আমি শুধু তোমাদের ডেকেছিলাম, আর তোমরা আমার ডাকে সাড়া দিয়েছিলে। তাবারীর 'ডাক দিয়ে' কথাটা আর শয়তানের এই স্বীকারোক্তি এক জায়গায় এসে মেলে।"
+          },
+          {
+            "en": "As-sa'ir is glossed by at-Tabari and the Muyassar alike as Jahannam al-mawqada, Hell that has been kindled. Ibn Kathir gathers four words to describe it: hot, painful, harrowing and unsettling. The Muyassar adds the reason in a short phrase, jaza'a ittiba'ihi iyyahu, as the recompense for his following him. The end is not pictured as an accident that befalls the follower on the way. It is where the road he chose was always heading, and the verse names the end in the same breath as the choice.",
+            "bn": "তাবারী ও মুয়াসসার দুজনেই আস-সাঈরের ব্যাখ্যা দেন জাহান্নাম আল-মাওকাদা, প্রজ্বলিত জাহান্নাম। ইবন কাসীর এর বর্ণনায় চারটি শব্দ জড়ো করেন: উত্তপ্ত, যন্ত্রণাদায়ক, অস্থির করে তোলা আর বিচলিত করা। মুয়াসসার ছোট্ট এক কথায় কারণটাও বলে দেয়: জাযাআ ইত্তিবাইহি ইয়্যাহু, তার অনুসরণ করার প্রতিফল হিসেবে। পরিণতিটাকে এখানে পথে হঠাৎ ঘটে যাওয়া দুর্ঘটনা হিসেবে দেখানো হয়নি। বেছে নেওয়া পথটা শুরু থেকেই ওদিকে যাচ্ছিল। আয়াতটিও বেছে নেওয়ার কথা আর পরিণতির কথা এক নিঃশ্বাসে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Deputy of Iblis",
+          "bn": "ইবলীসের খাঁটি প্রতিনিধি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns from the devil back to the man of 22:3 and gives him a hard title: this is truly a deputy of Iblis. His proof is another verse about the devil and the Blaze, 35:6: he only invites his party to be among the companions of the Blaze. The disputer, as-Sa'di explains, has combined his own going astray with setting out to lead people astray, while he is himself a follower and imitator of every rebellious devil. He calls the result darknesses, some of them upon others, in the words of 24:40.",
+            "bn": "সা'দী শয়তান থেকে আবার ২২:৩-এর মানুষটির দিকে ফেরেন, আর তাকে এক কঠিন উপাধি দেন: এ সত্যিই ইবলীসের প্রতিনিধি। প্রমাণ হিসেবে আনেন শয়তান আর জ্বলন্ত আগুন নিয়ে আরেকটি আয়াত, ৩৫:৬: সে তো তার দলকে কেবল এজন্যই ডাকে, যেন তারা জ্বলন্ত আগুনের বাসিন্দা হয়। সা'দীর ব্যাখ্যায় এই তার্কিক নিজের পথভ্রষ্টতার সঙ্গে মানুষকে পথভ্রষ্ট করার চেষ্টাও যোগ করেছে। অথচ সে নিজেই প্রত্যেক অবাধ্য শয়তানের অনুসারী ও অন্ধ অনুকারী। ফলটাকে তিনি ২৪:৪০-এর ভাষায় বলেন: অন্ধকারের উপর অন্ধকার, স্তরে স্তরে।"
+          },
+          {
+            "en": "He then widens the verse. Most of those who argue for disbelief and for innovation in religion, he says, are imitators, disputing without knowledge. Ibn Kathir's abridged English, on 22:3 and 22:4 together, reads the same way: these are people who turn from the truth and follow the words of leaders of misguidance, who call people to their own desires and opinions. 22:8 and 22:9 then describe the caller himself, the one who turns aside in pride to mislead others, and the article on 22:9 traces that second figure.",
+            "bn": "এরপর তিনি আয়াতটির পরিধি বাড়ান। তাঁর মতে কুফর আর দ্বীনের মধ্যে নতুন উদ্ভাবনের পক্ষে যারা তর্ক করে, তাদের বেশিরভাগই অন্ধ অনুকারী, না জেনে তর্ক করে। ২২:৩ ও ২২:৪-এর ওপর ইবন কাসীরের সংক্ষিপ্ত ইংরেজি ভাষ্যও একই দিকে যায়: এরা সত্য থেকে মুখ ফিরিয়ে গোমরাহির নেতাদের কথা মেনে চলে, আর সেই নেতারা মানুষকে ডাকে নিজেদের খেয়ালখুশি আর মতামতের দিকে। এরপর ২২:৮ ও ২২:৯ বর্ণনা করে খোদ সেই আহ্বানকারীকে, যে অহংকারে ঘাড় বাঁকিয়ে অন্যদের বিপথে নেয়। ২২:৯-এর প্রবন্ধে এই দ্বিতীয় চরিত্রের আলোচনা আছে।"
+          },
+          {
+            "en": "This needs stating plainly. The verse describes what the text describes: a devil, those who follow him and where he takes them. It licenses nothing against any living person or community, and it hands no reader a title like as-Sa'di's to fasten on an opponent. Its warning faces inward. Each reader is asked whom he follows when he speaks about Allah, and the verse's own measure is knowledge: the disputer of 22:3 is faulted for arguing bi-ghayri 'ilm, without it.",
+            "bn": "কথাটা পরিষ্কার করে বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এক শয়তান, তার অনুসারীরা, আর সে তাদের কোথায় নিয়ে যায়। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। সা'দীর দেওয়া উপাধির মতো কোনো তকমা প্রতিপক্ষের গায়ে সেঁটে দেওয়ার অধিকারও কোনো পাঠককে দেয় না। এর সতর্কবাণী ভেতরের দিকে তাকায়। প্রত্যেক পাঠককে জিজ্ঞেস করে, আল্লাহকে নিয়ে কথা বলার সময় সে কার পেছনে চলে। আর আয়াতের নিজের মাপকাঠি জ্ঞান। ২২:৩-এর তার্কিকের দোষ এটাই যে সে তর্ক করে বিগাইরি ইলম, জ্ঞান ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Voice You Answer",
+          "bn": "যার ডাকে আপনি সাড়া দেন"
+        },
+        "p": [
+          {
+            "en": "Put together, the commentaries give the verse a clear shape. What was written is the devil's part: to mislead those who follow him and to lead them to the Blaze. What is left open is the person in the conditional, whoever takes him as patron. The devil's tool, in at-Tabari's account and in the confession of 14:22, is the call. That makes the verse a question about listening. Before it is a warning about the Fire, it asks whose invitation a person keeps answering.",
+            "bn": "তাফসীরগুলো একসঙ্গে রাখলে আয়াতটির চেহারা পরিষ্কার হয়ে যায়। যা লিখে রাখা হয়েছে, তা শয়তানের ভূমিকা: অনুসারীদের পথভ্রষ্ট করা আর জ্বলন্ত আগুনের দিকে নিয়ে যাওয়া। যা খোলা রাখা হয়েছে, তা শর্তবাক্যের সেই মানুষ, যে-ই তাকে অভিভাবক বানায়। তাবারীর ব্যাখ্যায় আর ১৪:২২-এর স্বীকারোক্তিতে শয়তানের হাতিয়ার একটাই: ডাক। তাই আয়াতটি আসলে শোনার প্রশ্ন। আগুনের সতর্কবাণী হওয়ার আগে এটি জিজ্ঞেস করে, মানুষ বারবার কার আহ্বানে সাড়া দিচ্ছে।"
+          },
+          {
+            "en": "The way out lies inside the passage itself. The fault in 22:3 is disputing about Allah without knowledge, so the remedy begins with learning before speaking. 16:99 names those over whom the devil has no authority: those who have believed and rely upon their Lord. And straight after this verse, 22:5 addresses the doubter not with scorn but with evidence: O people, if you should be in doubt about the Resurrection. The Qur'an answers the argument with proof, and asks the reader to follow that, not the voice calling him downhill.",
+            "bn": "বেরোনোর পথও এই অংশের ভেতরেই আছে। ২২:৩-এর দোষ হলো না জেনে আল্লাহকে নিয়ে তর্ক করা। তাই প্রতিকারের শুরু বলার আগে শেখা দিয়ে। ১৬:৯৯ আয়াত জানায়, কাদের উপর শয়তানের কোনো ক্ষমতা নেই: যারা ঈমান এনেছে আর নিজেদের রবের উপর ভরসা রাখে। আর এ আয়াতের ঠিক পরেই ২২:৫ সন্দেহকারীর সঙ্গে কথা বলে তাচ্ছিল্য দিয়ে নয়, প্রমাণ দিয়ে: হে মানুষ, পুনরুত্থান নিয়ে যদি তোমাদের সন্দেহ থাকে। কুরআন তর্কের জবাব দেয় প্রমাণ দিয়ে। পাঠককে সে প্রমাণের পেছনে চলতে বলে, নিচের দিকে ডেকে নেওয়া কণ্ঠের পেছনে নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "22:5": {
     "sections": [
       {
@@ -3730,6 +3874,162 @@ Object.assign(TADABBUR_ARTICLES, {
           {
             "en": "For a reader, the verse is a measure to carry into small quarrels as much as large ones. A wrong may be answered, but only with its equal, and the equal is harder to keep than it sounds, because hurt always feels larger from the inside. Above that line the verse opens a higher door, the quality by which Allah Himself is described. The question it leaves is not whether I may answer, but whether I need to, and whether I can stop where the like ends.",
             "bn": "পাঠকের জন্য আয়াতটি এক মাপকাঠি, যা বড় বিবাদের মতো ছোট ঝগড়াতেও কাজে লাগে। অন্যায়ের জবাব দেওয়া যায়, তবে কেবল তার সমান দিয়ে। আর এই সমান ধরে রাখা যত সহজ শোনায়, আসলে তত সহজ নয়। ভেতর থেকে আঘাত সবসময় বড় মনে হয়। সেই রেখার উপরে আয়াত খুলে দেয় আরও উঁচু এক দরজা, যে গুণে আল্লাহ নিজেকে পরিচয় দিয়েছেন। আয়াত যে প্রশ্ন রেখে যায়, তা এই নয় যে আমি জবাব দিতে পারি কি না। প্রশ্ন হলো, জবাব দেওয়া আদৌ দরকার কি না, আর সমান যেখানে শেষ, সেখানে আমি থামতে পারি কি না।"
+          }
+        ]
+      }
+    ]
+  },
+  "22:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Reasons Under One Bi",
+          "bn": "এক বি-এর নিচে দুই কারণ"
+        },
+        "p": [
+          {
+            "en": "Dhalika bi-anna Allaha: that is because Allah. The verse opens on a pointer and a reason. Dhalika, that, looks back at something already said; bi-anna, because, gives what it rests on. The verse before it, 22:60, ended with a promise that Allah will surely help the one who is wronged, and closed on two names of pardon. It stops to explain, and it draws the explanation from the sky over every reader's head and from Allah's own names.",
+            "bn": "যালিকা বিআন্নাল্লাহ: এটা এজন্য যে আল্লাহ। আয়াতের শুরুতে একটি ইশারা, তারপর একটি কারণ। যালিকা মানে 'ওটা', আগে বলা কোনো কথার দিকে সে ফিরে তাকায়। বিআন্না মানে 'এজন্য যে', সেই কথা কিসের উপর দাঁড়িয়ে আছে তা জানায়। আগের আয়াত ২২:৬০ শেষ হয়েছে এক ওয়াদায়: যার উপর জুলুম হয়, আল্লাহ অবশ্যই তাকে সাহায্য করবেন। তার পরে এসেছে মাফের দুটি নাম। সে থেমে ব্যাখ্যা দেয়। আর সেই ব্যাখ্যা নেয় প্রত্যেক পাঠকের মাথার উপরের আকাশ থেকে, আর আল্লাহর নিজের নাম থেকে।"
+          },
+          {
+            "en": "The one particle bi governs two clauses, joined by wa-anna: because Allah makes the night enter the day and the day enter the night, and because Allah is Hearing, Seeing. So the pair of names at the end is not a refrain added after the point is made. It is the second half of the reason. The next verse, 22:62, opens the same way, dhalika bi-anna Allaha huwa al-haqq, that is because Allah is the Truth, and the passage then turns to rain and green earth in 22:63.",
+            "bn": "একটিমাত্র বি অব্যয় দুটি বাক্যাংশকে ধরে রেখেছে, আর দুটিকে জুড়েছে ওয়া আন্না। এক, আল্লাহ রাতকে দিনের ভেতর আর দিনকে রাতের ভেতর ঢুকিয়ে দেন। দুই, আল্লাহ সব শোনেন, সব দেখেন। তাই শেষের নাম দুটি কথা শেষ হওয়ার পরে জুড়ে দেওয়া কোনো ধুয়া নয়। এগুলো কারণেরই দ্বিতীয় অর্ধেক। পরের আয়াত ২২:৬২ শুরু হয় ঠিক এভাবেই, যালিকা বিআন্নাল্লাহা হুয়াল হাক্ক: এটা এজন্য যে আল্লাহই সত্য। তারপর ২২:৬৩ আয়াতে প্রসঙ্গ চলে যায় বৃষ্টি আর সবুজ হয়ে ওঠা মাটির দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Pointer Looks Back To",
+          "bn": "ইশারাটা কোথায় গিয়ে থামে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads dhalika as the help itself. Allah, he paraphrases, is saying: this help that I give the one who was wronged, against the one who wronged him, I give because I am able to do whatever I will. Then he draws a line from the hours of the clock to history. By the very power that does this, he writes, Allah helps Muhammad ﷺ and his companions against those who wronged them and drove them out of their homes and their wealth. Al-Baghawi says only: that help, from Allah who is able to do what He wills.",
+            "bn": "তাবারী যালিকাকে পড়েন খোদ সাহায্য হিসেবে। তাঁর ভাষ্যে আল্লাহ যেন বলছেন: যার উপর বাড়াবাড়ি হয়েছে, বাড়াবাড়িকারীর বিরুদ্ধে তাকে আমি যে সাহায্য করি, তা এজন্য যে আমি যা চাই তা-ই করতে সক্ষম। তারপর তিনি ঘণ্টার হিসাব থেকে ইতিহাস পর্যন্ত একটা রেখা টানেন। যে কুদরত দিয়ে এটা ঘটে, সেই কুদরত দিয়েই আল্লাহ মুহাম্মাদ ﷺ ও তাঁর সাহাবীদের সাহায্য করেন তাদের বিরুদ্ধে, যারা তাঁদের উপর বাড়াবাড়ি করেছিল আর তাঁদের ঘরবাড়ি ও সম্পদ থেকে বের করে দিয়েছিল। বাগাভী শুধু এটুকু বলেন: ওই সাহায্য, সেই আল্লাহর পক্ষ থেকে, যিনি যা চান তা-ই করতে পারেন।"
+          },
+          {
+            "en": "Al-Qurtubi keeps the same pointer and states the argument as a condition. That which I have related to you, the help of the wronged, rests on My being the One who makes the night enter the day, and no one is able to do what I am able to do. In his words: whoever is able to do this is able to help His servant. For the meaning of the merging itself he sends the reader back to his commentary on Al 'Imran, the sura where the same words occur, at 3:27.",
+            "bn": "কুরতুবীও ইশারাটাকে একই জায়গায় রাখেন, তবে যুক্তিটা দেন শর্তের আকারে। আল্লাহর ভাষায় তিনি বলেন: মজলুমকে সাহায্যের যে কথা তোমাকে শোনালাম, তার ভিত্তি হলো, আমিই সেই সত্তা যিনি রাতকে দিনের ভেতর ঢুকিয়ে দেন। আমি যা পারি, অন্য কেউ তা পারে না। তাঁর নিজের কথায়: যে এটা করতে পারে, সে নিজের বান্দাকে সাহায্যও করতে পারে। রাতকে দিনে ঢোকানোর অর্থ কী, সেটা জানতে তিনি পাঠককে পাঠিয়ে দেন সূরা আলে ইমরানের আলোচনায়। এই একই শব্দগুলো সেখানে এসেছে ৩:২৭ আয়াতে।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di point dhalika somewhere else: at the rulings just laid down. For al-Muyassar, He who legislated those just rulings for you is the Truth, and is able to do what He wills. As-Sa'di calls the rulings good and just, and says their Legislator is excellent in His disposal, in what He decrees and how He manages it. Ibn Kathir does not gloss the pointer. He reads the verse as Allah drawing attention to His being the Creator who disposes His creation as He wills, and cites 3:26 and 3:27. The texts leave all three readings standing.",
+            "bn": "মুয়াসসার ও সা'দী যালিকার ইশারা দেখেন অন্য দিকে: এইমাত্র দেওয়া বিধানগুলোর দিকে। মুয়াসসারের ভাষায়, যিনি তোমাদের জন্য সেই ন্যায্য বিধানগুলো দিয়েছেন, তিনিই সত্য, আর যা চান তা করতে সক্ষম। সা'দী বিধানগুলোকে বলেন সুন্দর ও ন্যায্য। তাঁর মতে এর বিধানদাতা তাকদীর নির্ধারণে আর সবকিছুর ব্যবস্থাপনায় চমৎকারভাবে কাজ করেন। ইবন কাসীর ইশারাটার কোনো ব্যাখ্যা দেন না। তিনি আয়াতটিকে পড়েন এভাবে: আল্লাহ মনে করিয়ে দিচ্ছেন যে তিনিই স্রষ্টা, নিজের সৃষ্টিকে যেভাবে ইচ্ছা পরিচালনা করেন। সঙ্গে আনেন ৩:২৬ ও ৩:২৭। তাফসীরগুলো তিনটি পাঠকেই দাঁড়িয়ে থাকতে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hours Passed Across the Line",
+          "bn": "সীমানা পেরিয়ে যাওয়া ঘণ্টা"
+        },
+        "p": [
+          {
+            "en": "Yuliju al-layla fi an-nahar: He makes the night enter the day. The verb is from the root w-l-j, to go in, and Ibn Kathir glosses the merging with a plain word, idkhal, putting in: putting some of this into that, and some of that into this. At-Tabari makes the picture exact. What is lost from the hours of the night He puts into the hours of the day, so whatever this one loses, that one gains. The same runs the other way, from the day into the night.",
+            "bn": "ইউলিজুল লাইলা ফিন নাহার: তিনি রাতকে দিনের ভেতর ঢুকিয়ে দেন। ক্রিয়াটি এসেছে ও-ল-জ ধাতু থেকে, যার অর্থ ভেতরে ঢোকা। ইবন কাসীর এই ঢোকানোর ব্যাখ্যা দেন এক সাদামাটা শব্দে, ইদখাল, অর্থাৎ ভেতরে পুরে দেওয়া। এর কিছুটা ওর ভেতরে, ওর কিছুটা এর ভেতরে। তাবারী ছবিটা একেবারে মেপে দেখান। রাতের ঘণ্টা থেকে যা কমে, আল্লাহ তা দিনের ঘণ্টায় ঢুকিয়ে দেন। ফলে একটি যা হারায়, অন্যটি তা পায়। উল্টো দিকেও একই কথা, দিন থেকে রাতের ভেতর।"
+          },
+          {
+            "en": "Al-Muyassar repeats at-Tabari's sentence almost word for word. Ibn Kathir then gives the reader something to check against the year: sometimes the night grows long and the day short, as in winter, and sometimes the day grows long and the night short, as in summer. None of these commentators goes further into how it happens. What interests them is what it shows, and at-Tabari, al-Muyassar and al-Baghawi each name that in one word, qudra, power. Among His power, they write, is that He makes the night enter the day.",
+            "bn": "মুয়াসসার তাবারীর বাক্যটিই প্রায় হুবহু আবার বলেন। ইবন কাসীর এরপর পাঠকের হাতে এমন কিছু দেন, যা বছরের সঙ্গে মিলিয়ে দেখা যায়। কখনো রাত লম্বা হয়, দিন ছোট, যেমন শীতকালে। কখনো দিন লম্বা হয়, রাত ছোট, যেমন গ্রীষ্মকালে। এটা কীভাবে ঘটে, সে আলোচনায় এই তাফসীরকারদের কেউ যান না। তাঁদের আগ্রহ এটা কী দেখিয়ে দেয় তাতে। তাবারী, মুয়াসসার ও বাগাভী তিনজনই সেটার নাম দেন এক শব্দে: কুদরত, ক্ষমতা। তাঁরা লেখেন, তাঁর কুদরতেরই একটি নিদর্শন হলো, তিনি রাতকে দিনের ভেতর ঢুকিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seasons Counted Among Gifts",
+          "bn": "নিয়ামতের তালিকায় ঋতু"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di describes the same exchange in two movements. First the succession: He brings the night after the day, and the day after the night. Then the measure: He adds to one what He takes from the other, and then the reverse. From that, he says, follow the establishment of the seasons, the benefits of night and day, and the benefits of the sun and the moon. He counts these among the greatest of Allah's blessings on His servants, and among the necessities they cannot live without.",
+            "bn": "সা'দী একই অদলবদলকে দেখান দুই ধাপে। প্রথমে পালাক্রম: তিনি দিনের পরে রাত আনেন, রাতের পরে দিন। তারপর মাপ: একটি থেকে যা কমান, অন্যটিতে তা বাড়িয়ে দেন, পরে আবার উল্টোটা। তিনি বলেন, এর উপরই দাঁড়িয়ে আছে ঋতুর পালাবদল, রাত ও দিনের উপকার, আর সূর্য ও চাঁদের উপকার। এগুলোকে তিনি গণ্য করেন বান্দাদের প্রতি আল্লাহর সবচেয়ে বড় নিয়ামতের মধ্যে। তাঁর ভাষায়, এগুলো মানুষের জন্য এমন প্রয়োজন, যা ছাড়া তাদের চলে না।"
+          },
+          {
+            "en": "The words of this clause, yuliju al-layla fi an-nahari wa-yuliju an-nahara fi al-layl, occur five times in the Qur'an. At 3:27 they address Allah directly, tulij, You make enter. At 22:61, 31:29, 35:13 and 57:6 they speak of Him. In 31:29 and 35:13 the next clause is the sun and the moon made subservient, each running for a set term, which is where as-Sa'di's own comment travels. In 57:6 the next clause is His knowing what lies in the breasts. Here the clause is followed by hearing and seeing.",
+            "bn": "এই বাক্যাংশ, ইউলিজুল লাইলা ফিন নাহারি ওয়া ইউলিজুন নাহারা ফিল লাইল, কুরআনে এসেছে পাঁচবার। ৩:২৭ আয়াতে শব্দগুলো সরাসরি আল্লাহকে সম্বোধন করে: তুলিজু, তুমি ঢুকিয়ে দাও। ২২:৬১, ৩১:২৯, ৩৫:১৩ ও ৫৭:৬ আয়াতে বলা হয়েছে তাঁর সম্পর্কে। ৩১:২৯ ও ৩৫:১৩ আয়াতে এর পরের কথাটি হলো সূর্য ও চাঁদকে বশীভূত করে রাখা, প্রত্যেকে চলছে নির্দিষ্ট মেয়াদ পর্যন্ত। সা'দীর মন্তব্যও ঠিক সেদিকেই যায়। ৫৭:৬ আয়াতে পরের কথা হলো, অন্তরের ভেতরে যা আছে তিনি তা জানেন। আর এখানে বাক্যাংশটির পরে এসেছে শোনা ও দেখা।"
+          },
+          {
+            "en": "So the commentators read the clause at two levels at once. On the surface it is the plainest fact of any day, there for anyone who has watched a winter evening come early. Underneath it is an argument, the one al-Qurtubi put as a condition. A person cannot watch the help promised in 22:60 arrive, but he can watch the hours move, and on that reading the One who moves them is the One who promised. The verse sets the visible beside the unseen and lets the first speak for the second.",
+            "bn": "তাফসীরকাররা তাই বাক্যাংশটিকে একসঙ্গে দুই স্তরে পড়েন। উপরের স্তরে এটা যে কোনো দিনের সবচেয়ে সাধারণ সত্য। শীতের সন্ধ্যা আগে আগে নেমে আসতে যে দেখেছে, সে-ই এটা জানে। নিচের স্তরে এটা একটা যুক্তি, যেটা কুরতুবী শর্তের আকারে বলেছেন। ২২:৬০ আয়াতে ওয়াদা করা সাহায্য এসে পৌঁছাতে মানুষ চোখে দেখতে পায় না। কিন্তু ঘণ্টাগুলো সরে যেতে সে দেখতে পায়। আর সেই পাঠ অনুযায়ী, যিনি এগুলো সরান, তিনিই ওয়াদা দিয়েছেন। আয়াত দৃশ্যমানকে অদৃশ্যের পাশে বসিয়ে দেয়, যাতে প্রথমটি দ্বিতীয়টির পক্ষে সাক্ষ্য দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Voice, Every Tongue",
+          "bn": "সব কণ্ঠ, সব ভাষা"
+        },
+        "p": [
+          {
+            "en": "Wa-anna Allaha sami'un basir: and because Allah is Hearing, Seeing. The commentators give each name an object. At-Tabari: He has hearing for whatever they say, and nothing of it is hidden from Him. Al-Qurtubi: He hears the sayings. Al-Muyassar: Hearing every voice. Ibn Kathir: Hearing the words of His servants. Read across them, the object widens, from what they say, in at-Tabari, to every sound whatever, in al-Muyassar.",
+            "bn": "ওয়া আন্নাল্লাহা সামী'উন বাসীর: আর এজন্য যে আল্লাহ সব শোনেন, সব দেখেন। তাফসীরকাররা প্রতিটি নামের সঙ্গে জুড়ে দেন তার বিষয়। তাবারী বলেন, তারা যা-ই বলে তা তিনি শোনেন, তার কিছুই তাঁর কাছে গোপন থাকে না। কুরতুবী বলেন, তিনি কথাগুলো শোনেন। মুয়াসসার বলেন, প্রতিটি আওয়াজ তিনি শোনেন। ইবন কাসীর বলেন, বান্দাদের কথা তিনি শোনেন। পাশাপাশি পড়লে বিষয়টা ক্রমে বড় হয়। তাবারীতে 'তারা যা বলে', মুয়াসসারে যে কোনো আওয়াজ।"
+          },
+          {
+            "en": "As-Sa'di turns the name into a scene. He hears the clamour of voices, in all their different languages, across every variety of need. The point is not loudness but distinction. Countless people speak at once, in tongues strange to one another, each asking for something different, and nothing blurs. Read beside the promise in 22:60, that is the comfort in the word. The person who was wronged did not lose his complaint in the noise of everyone else's, and he did not need to raise his voice to be heard.",
+            "bn": "সা'দী নামটিকে একটি দৃশ্যে পরিণত করেন। ভাষা যত রকমই হোক, প্রয়োজন যত বিচিত্রই হোক, আওয়াজের সমস্ত কোলাহল তিনি শোনেন। কথাটা জোরের নয়, আলাদা করে চেনার। অগণিত মানুষ একসঙ্গে কথা বলছে, একে অন্যের অচেনা ভাষায়। প্রত্যেকে চাইছে আলাদা কিছু। তবু কিছুই গুলিয়ে যায় না। ২২:৬০ আয়াতের ওয়াদার পাশে রেখে পড়লে শব্দটির সান্ত্বনা এখানেই। যার উপর জুলুম হয়েছে, তার ফরিয়াদ আর সবার শোরগোলে হারিয়ে যায়নি। শোনানোর জন্য তাকে গলা চড়াতেও হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Ant Beneath Solid Rock",
+          "bn": "নিরেট পাথরের নিচে পিঁপড়া"
+        },
+        "p": [
+          {
+            "en": "Basir, Seeing, gets the same treatment. At-Tabari: He sees what they do, and none of it is absent from Him. Ibn Kathir: He sees them, and nothing of them is hidden from Him, in their states, their movements and their stillness. Al-Qurtubi joins the two names and takes them down to the smallest scale. Since He hears the sayings and sees the deeds, he writes, not an atom's weight escapes Him, nor the creeping of an ant, but that He knows it, hears it and sees it.",
+            "bn": "বাসীর, অর্থাৎ যিনি সব দেখেন, এই নামটিরও একই রকম ব্যাখ্যা আসে। তাবারী বলেন, তারা যা করে তিনি দেখেন, তার কিছুই তাঁর অগোচরে থাকে না। ইবন কাসীর বলেন, তিনি তাদের দেখেন। তাদের অবস্থা, তাদের নড়াচড়া, তাদের স্থির থাকা, কিছুই তাঁর কাছে লুকানো নেই। কুরতুবী নাম দুটিকে একসঙ্গে ধরে একেবারে ক্ষুদ্রতম মাত্রায় নামিয়ে আনেন। তিনি লেখেন, যেহেতু আল্লাহ কথা শোনেন আর কাজ দেখেন, তাই অণু পরিমাণ কিছুও তাঁর কাছ থেকে সরে যায় না। একটা পিঁপড়ার চলাও না। সবকিছুই তিনি জানেন, শোনেন ও দেখেন।"
+          },
+          {
+            "en": "As-Sa'di gives the name its own picture, built from three layers of hiding. He sees the creeping of the black ant, beneath the solid rock, in the pitch-dark night: a small dark thing, under something that cannot be seen through, at the hour when nothing can be seen at all. He then closes his comment with a verse, given without a reference, that comes from 13:10: alike of you is the one who conceals his speech and the one who speaks it openly, the one who hides by night and the one who goes about by day.",
+            "bn": "সা'দী এই নামটির জন্য আলাদা একটা ছবি আঁকেন, যেখানে লুকানোর তিনটি স্তর। ঘোর অন্ধকার রাতে নিরেট পাথরের নিচে কালো পিঁপড়ার চলা তিনি দেখেন। ছোট একটা কালো জিনিস, এমন কিছুর নিচে যার ভেতর দিয়ে দেখা যায় না, আর এমন সময়ে যখন কিছুই চোখে পড়ে না। তারপর তিনি মন্তব্য শেষ করেন একটি আয়াত দিয়ে। সূত্র উল্লেখ করেননি, আয়াতটি ১৩:১০: তোমাদের মধ্যে যে কথা গোপন রাখে আর যে তা প্রকাশ্যে বলে, যে রাতে লুকিয়ে থাকে আর যে দিনে প্রকাশ্যে চলাফেরা করে, সবাই তাঁর কাছে সমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard, Seen and Kept",
+          "bn": "শোনা, দেখা, তুলে রাখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does something with the two names that the others leave unsaid. He reads them as a further reason for the same help: He does that also, he says, because He has hearing for what they say and sight of what they do. All of it lies before His sight and within His hearing, and He is the keeper of all of it, until He repays every one of them for what they said and did. On this reading, hearing and seeing are more than knowledge. They are a record kept for a reckoning.",
+            "bn": "নাম দুটি নিয়ে তাবারী এমন একটা কথা বলেন, যা অন্যরা মুখে আনেন না। তিনি এগুলোকে পড়েন সেই একই সাহায্যের আরেকটি কারণ হিসেবে। তাঁর ভাষায়, আল্লাহ এটা করেন এজন্যও যে তারা যা বলে তিনি শোনেন, আর যা করে তা দেখেন। সবকিছুই তাঁর চোখের সামনে আর কানের নাগালে। তিনিই এর সবকিছু সংরক্ষণ করেন, যতক্ষণ না প্রত্যেককে তার কথা ও কাজের প্রতিদান দেন। এই পাঠে শোনা ও দেখা শুধু জানা নয়। এটা হিসাবের দিনের জন্য রেখে দেওয়া এক খাতা।"
+          },
+          {
+            "en": "That gives the closing pair two edges. For the one who was wronged, it means the wrong was witnessed. For the one who did the wrong, it means exactly the same. At-Tabari names the wrongdoers of his reading as those who wronged Muhammad ﷺ and his companions and drove them from their homes. This needs saying plainly. The verse describes what its text describes, a promise of help and a reminder that Allah hears and sees, and it licenses nothing against any living person or community. It hands no reader a verdict on anyone.",
+            "bn": "এতে শেষের নাম দুটির দুই দিকেই ধার আসে। যার উপর জুলুম হয়েছে, তার জন্য এর মানে, জুলুমটার একজন সাক্ষী আছেন। যে জুলুম করেছে, তার জন্যও এর মানে হুবহু একই। তাবারী তাঁর পাঠে জালিমদের পরিচয় দেন এভাবে: যারা মুহাম্মাদ ﷺ ও তাঁর সাহাবীদের উপর বাড়াবাড়ি করেছিল আর তাঁদের ঘরবাড়ি থেকে বের করে দিয়েছিল। কথাটা সোজাসুজি বলা দরকার। আয়াত বর্ণনা করে কেবল তা-ই, যা তার ভাষায় আছে: সাহায্যের একটি ওয়াদা, আর এই স্মরণ যে আল্লাহ শোনেন ও দেখেন। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে আয়াত কিছুরই অনুমতি দেয় না। কোনো পাঠকের হাতে কারও বিরুদ্ধে রায় তুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pair of Names Per Verse",
+          "bn": "প্রতি আয়াতে নামের জোড়া"
+        },
+        "p": [
+          {
+            "en": "The verse sits in a run where nearly every verse closes on a pair of Allah's names. 22:59 ends on 'Alim, Halim, Knowing, Forbearing; 22:60 on 'Afuww, Ghafur, Pardoning, Forgiving; 22:61 on Sami', Basir; 22:62 on al-'Aliyy, al-Kabir, the Most High, the Great; 22:63 on Latif, Khabir, Subtle, Aware; 22:64 on al-Ghaniyy, al-Hamid, the Free of need, the Praiseworthy; 22:65 on Ra'uf, Rahim, Kind, Merciful. A promise to the wronged is followed by the names of Him who hears the wronged and sees the wrong.",
+            "bn": "আয়াতটি এমন এক ধারার ভেতরে, যেখানে প্রায় প্রতিটি আয়াত শেষ হয় আল্লাহর দুটি নাম দিয়ে। ২২:৫৯ শেষ হয় আলীম ও হালীমে, সর্বজ্ঞ ও সহনশীল। ২২:৬০ আফুউ ও গাফূরে, মাফকারী ও ক্ষমাশীল। ২২:৬১ সামী ও বাসীরে। ২২:৬২ আল-আলিয়্য ও আল-কাবীরে, সর্বোচ্চ ও মহান। ২২:৬৩ লাতীফ ও খাবীরে, সূক্ষ্মদর্শী ও সব খবর রাখেন যিনি। ২২:৬৪ আল-গানিয়্য ও আল-হামীদে, অভাবমুক্ত ও প্রশংসিত। ২২:৬৫ রাঊফ ও রাহীমে, স্নেহশীল ও দয়ালু। মজলুমকে দেওয়া ওয়াদার পরে আসে তাঁর নাম, যিনি মজলুমের কথা শোনেন আর জুলুম দেখেন।"
+          },
+          {
+            "en": "The same pair returns at 22:75, where Allah chooses messengers from the angels and from people, and that verse too closes, inna Allaha sami'un basir. The next verse here keeps the chain of reasons going: dhalika bi-anna Allaha huwa al-haqq, that is because Allah is the Truth, and what they call on besides Him is falsehood, and Allah is the Most High, the Great. As for reports, none of the commentaries fetched for this verse attaches a hadith to it, and none of them gives an occasion for its revelation.",
+            "bn": "একই জোড়া আবার আসে ২২:৭৫ আয়াতে, যেখানে আল্লাহ ফেরেশতাদের মধ্য থেকে আর মানুষের মধ্য থেকে রাসূল বেছে নেন। সে আয়াতও শেষ হয় ইন্নাল্লাহা সামী'উন বাসীর দিয়ে। আর এখানে পরের আয়াত কারণের ধারাটা চালিয়ে যায়: যালিকা বিআন্নাল্লাহা হুয়াল হাক্ক। এটা এজন্য যে আল্লাহই সত্য, তাঁকে বাদ দিয়ে তারা যাকে ডাকে তা অসত্য, আর আল্লাহই সর্বোচ্চ, মহান। বর্ণনার কথা বললে, এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। কোনোটিই এর নাযিলের কোনো উপলক্ষও উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Night Runs Long",
+          "bn": "রাত যখন দীর্ঘ হয়"
+        },
+        "p": [
+          {
+            "en": "The commentators keep the night and the day literal. None of the texts fetched for this verse reads the night as a figure for hardship or the day as a figure for relief. Yet the argument they draw from the literal sight is close enough to carry into a life. The hours of a long winter night are handed back to the day a little at a time, and no one sees the hand that moves them. The help promised in 22:60 rests on that same power, whether or not anyone can see it working.",
+            "bn": "তাফসীরকাররা রাত ও দিনকে আক্ষরিক অর্থেই রাখেন। এ আয়াতের জন্য দেখা কোনো তাফসীরে রাতকে কষ্টের প্রতীক বা দিনকে স্বস্তির প্রতীক হিসেবে পড়া হয়নি। তবু আক্ষরিক দৃশ্যটি থেকে তাঁরা যে যুক্তি টানেন, তা জীবনের ভেতরে বয়ে নেওয়ার মতো কাছের। শীতের লম্বা রাতের ঘণ্টাগুলো অল্প অল্প করে দিনের কাছে ফিরিয়ে দেওয়া হয়। যে হাত এগুলো সরায়, কেউ তা দেখে না। ২২:৬০ আয়াতে ওয়াদা করা সাহায্যও দাঁড়িয়ে আছে সেই একই কুদরতের উপর, কেউ তাকে কাজ করতে দেখুক বা না দেখুক।"
+          },
+          {
+            "en": "The two names then close the gap from the other side. A complaint made to people may go unheard, and a wrong done in private may never come to light among them. Neither is true before the Hearing, the Seeing. So the verse asks two things of a reader. Keep bringing the complaint to Allah, however long the night feels, rather than settling it past what is fair. And keep watch over your own words and deeds, since by at-Tabari's account both are being kept until they are repaid.",
+            "bn": "এরপর নাম দুটি অন্য দিক থেকে ফাঁকটা বন্ধ করে দেয়। মানুষের কাছে করা ফরিয়াদ না শোনা থেকে যেতে পারে। গোপনে করা জুলুম মানুষের সামনে কখনো ধরা না-ও পড়তে পারে। যিনি শোনেন ও দেখেন, তাঁর সামনে এর কোনোটাই খাটে না। তাই আয়াত পাঠকের কাছে দুটি জিনিস চায়। রাত যত দীর্ঘই মনে হোক, ফরিয়াদটা আল্লাহর কাছেই নিয়ে যান, ন্যায্য সীমা পেরিয়ে নিজে শোধ নিতে যাবেন না। আর নিজের কথা ও কাজের উপর নজর রাখুন। কারণ তাবারীর বর্ণনায়, দুটোই সংরক্ষিত থাকছে, যতক্ষণ না এর প্রতিদান দেওয়া হয়।"
           }
         ]
       }

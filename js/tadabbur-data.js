@@ -48813,6 +48813,46 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Rejection is old and proves nothing against the truth. When what is right in your hands is refused, remember those who came before, be patient, and keep going.",
     "lessonBn": "প্রত্যাখ্যান নতুন কিছু নয়, আর তা সত্যকে মিথ্যা প্রমাণ করে না। আপনার হাতের সঠিক জিনিসটি কেউ না মানলে আগের মানুষদের কথা মনে করুন, ধৈর্য ধরুন, আর চলতে থাকুন।"
+  },
+  "22:4": {
+    "reflectionEn": "The verse before this one describes a person who argues about Allah without knowledge and follows every rebellious devil. This verse says what has been written about that devil: whoever takes him as a patron, he will lead astray, and he will guide him, to the punishment of the Blaze. The word for guidance is used, and the road it marks runs downward. The devil drags no one by force; he calls, and the one who answers does the walking. So the real question is not whether I hold views about Allah, but where they came from. Did I learn before I argued? Whose voice am I repeating, and where is that voice going?",
+    "reflectionBn": "আগের আয়াতে এমন এক মানুষের কথা, যে না জেনে আল্লাহকে নিয়ে তর্ক করে আর প্রত্যেক অবাধ্য শয়তানের পেছনে চলে। এ আয়াত জানায়, সেই শয়তানের ব্যাপারে কী লিখে রাখা হয়েছে: যে তাকে অভিভাবক বানাবে, সে তাকে পথভ্রষ্ট করবে, আর তাকে পথ দেখিয়ে নিয়ে যাবে জ্বলন্ত আগুনের শাস্তির দিকে। শব্দটা পথ দেখানোর, অথচ পথটা নেমে গেছে নিচে। শয়তান কাউকে জোর করে টেনে নেয় না। সে ডাকে, আর যে সাড়া দেয়, হাঁটে সে নিজেই। তাই আসল প্রশ্ন এটা নয় যে আল্লাহ সম্পর্কে আমার কোনো মত আছে কি না। প্রশ্ন হলো, মতটা এল কোথা থেকে? তর্কের আগে কি আমি শিখেছি? আমি কার কথা আওড়াচ্ছি, আর সেই কণ্ঠ কোন দিকে যাচ্ছে?",
+    "pointsEn": [
+      "The last time I argued about a matter of faith, was I speaking from what I had learned, or from what I had only heard repeated?",
+      "Whose voice, among what I read, watch and follow, most shapes how I think about Allah, and where is that voice heading?",
+      "Is there a habit I keep only because the people around me keep it, without ever asking where it ends?",
+      "When a call to disobey Allah arrives dressed as good advice, how do I tell it apart from real guidance?",
+      "On one question I care about this week, what would it look like to learn first and speak second?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন দ্বীনের কোনো বিষয়ে তর্ক করেছি, তখন কি শেখা জ্ঞান থেকে বলছিলাম, নাকি শুধু শোনা কথা আওড়াচ্ছিলাম?",
+      "যা পড়ি, দেখি আর অনুসরণ করি, তার মধ্যে কার কণ্ঠ আল্লাহ সম্পর্কে আমার ভাবনাকে সবচেয়ে বেশি গড়ে দিচ্ছে? সেই কণ্ঠ যাচ্ছে কোন দিকে?",
+      "এমন কোনো অভ্যাস কি আছে, যা শুধু আশপাশের লোকেরা করে বলেই আমি করি, অথচ কখনো ভাবিনি এর শেষ কোথায়?",
+      "আল্লাহর নাফরমানির ডাক যখন ভালো পরামর্শের চেহারা নিয়ে আসে, তখন সত্যিকারের হিদায়াত থেকে তাকে আমি আলাদা করে চিনি কীভাবে?",
+      "এ সপ্তাহে যে প্রশ্নটা আমার কাছে জরুরি, সেখানে আগে শেখা আর পরে বলা, এটা বাস্তবে কেমন হবে?"
+    ],
+    "lessonEn": "Whoever takes the devil as a patron is led to the Blaze. Learn before you argue about Allah, and ask where every voice you follow is going.",
+    "lessonBn": "যে শয়তানকে অভিভাবক বানায়, তাকে নিয়ে যাওয়া হয় জ্বলন্ত আগুনের দিকে। আল্লাহকে নিয়ে তর্কের আগে শিখুন, আর যার কথা মানছেন, সে কোথায় যাচ্ছে তা জিজ্ঞেস করুন।"
+  },
+  "22:61": {
+    "reflectionEn": "Every evening the light fades a little earlier or a little later, and most of us never notice the trade. Hours leave the night and pass into the day, then come back, and the seasons turn on that exchange. This verse names it straight after a promise of help to someone who was wronged, and many read it as the reason for that promise: the One who moves the hours can turn a wrong around. Then it adds that He hears and He sees. No complaint is too faint to reach Him, and no deed is too hidden. When I feel unheard, do I remember who is listening? And when I slip in the dark, do I remember who is watching?",
+    "reflectionBn": "প্রতি সন্ধ্যায় আলো নিভে আসে একটু আগে কিংবা একটু পরে। এই লেনদেন আমরা বেশির ভাগ মানুষ খেয়ালই করি না। রাতের কিছু সময় চলে যায় দিনের ভেতর, আবার ফিরে আসে, আর এই অদলবদলের উপরই ঋতু ঘোরে। আয়াতটি এ কথা বলে মজলুমকে সাহায্যের ওয়াদার ঠিক পরেই। অনেকে একে সেই ওয়াদার কারণ হিসেবে পড়েন: যিনি ঘণ্টাগুলো সরিয়ে দেন, অন্যায়ের মোড়ও তিনি ঘুরিয়ে দিতে পারেন। তারপর আয়াত জুড়ে দেয়, তিনি শোনেন, তিনি দেখেন। কোনো ফরিয়াদ এত ক্ষীণ নয় যে তাঁর কাছে পৌঁছায় না। কোনো কাজ এত গোপন নয় যে তাঁর চোখ এড়ায়। কেউ শুনছে না মনে হলে আমার কি মনে পড়ে, কে শুনছেন? আর অন্ধকারে পা পিছলে গেলে আমার কি মনে থাকে, কে দেখছেন?",
+    "pointsEn": [
+      "When did I last notice the days lengthening or shortening, and did it turn my thoughts to the One who moves them?",
+      "Is there a wrong done to me that I have stopped bringing to Allah because I assume nothing will change?",
+      "If every word I say is heard, which of my words this week would I want unsaid?",
+      "What do I do when no one is around that I would stop if I truly felt that He sees it?",
+      "When someone wrongs me, do I trust the Hearing, the Seeing to keep the account, or do I try to settle it beyond what is fair?"
+    ],
+    "pointsBn": [
+      "দিন বড় হওয়া বা ছোট হওয়া শেষ কবে খেয়াল করেছি? তখন কি মন গেছে তাঁর দিকে, যিনি এগুলো সরিয়ে দেন?",
+      "আমার উপর হওয়া এমন কোনো অন্যায় কি আছে, যা নিয়ে আল্লাহর কাছে বলা ছেড়ে দিয়েছি, কারণ ধরে নিয়েছি কিছুই বদলাবে না?",
+      "আমার প্রতিটি কথাই যদি শোনা হয়, তবে এ সপ্তাহের কোন কথাগুলো না বললেই ভালো হতো?",
+      "আশপাশে কেউ না থাকলে আমি এমন কী করি, যা ছেড়ে দিতাম যদি সত্যিই টের পেতাম যে তিনি দেখছেন?",
+      "কেউ আমার উপর অন্যায় করলে আমি কি ভরসা করি যে, যিনি শোনেন ও দেখেন, হিসাব তাঁর কাছে রাখা আছে? নাকি ন্যায্য সীমা ছাড়িয়ে নিজেই শোধ নিতে চাই?"
+    ],
+    "lessonEn": "The One who trades hours between night and day can turn a wrong around, and He hears and sees everything; bring Him your complaint, and guard what you say and do.",
+    "lessonBn": "যিনি রাত ও দিনের মধ্যে সময় অদলবদল করেন, অন্যায়ের মোড়ও তিনি ঘোরাতে পারেন, আর তিনি সবকিছু শোনেন ও দেখেন। ফরিয়াদ তাঁর কাছেই নিন, আর নিজের কথা ও কাজ সামলে রাখুন।"
   }
 };
 
