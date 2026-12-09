@@ -4863,6 +4863,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply to Nuh's Challenge",
+          "bn": "নূহের আহ্বানের জবাব"
+        },
+        "p": [
+          {
+            "en": "Surat Yunus tells the story of Nuh (AS) in three verses, and this is the third. 10:71 opens with the command to recite his news: he told his people that if his standing among them and his reminding them of Allah's signs had become too heavy for them, he had put his trust in Allah, so let them gather their plan and their partners and carry it out without delay. 10:72 adds that he had asked them for no wage. 10:73 gives their answer in one word, fa-kadhdhabuhu: and they denied him.",
+            "bn": "সূরা ইউনুস নূহ (আঃ)-এর কাহিনি বলেছে তিনটি আয়াতে, আর এটি তার শেষটি। ১০:৭১ আয়াত শুরু হয় তাঁর খবর পড়ে শোনানোর আদেশ দিয়ে। তিনি নিজের কওমকে বলেছিলেন: তোমাদের মাঝে আমার থাকা আর আল্লাহর আয়াত দিয়ে আমার উপদেশ যদি তোমাদের কাছে অসহ্য হয়ে থাকে, তবে আমি আল্লাহর উপর ভরসা করেছি। তোমরা তোমাদের শরীকদের নিয়ে পরিকল্পনা পাকা করো, তারপর দেরি না করে আমার উপর তা চালাও। ১০:৭২ আয়াত যোগ করে, তিনি তাদের কাছে কোনো পারিশ্রমিক চাননি। ১০:৭৩ আয়াতে তাদের জবাব আসে একটিমাত্র শব্দে, ফাকাযযাবূহু: তারা তাঁকে মিথ্যাবাদী বলল।"
+          },
+          {
+            "en": "Ibn Kathir, who comments on the three verses as one group, reads the command to recite as addressed to the Prophet ﷺ about the Quraysh who denied and rejected him: tell them how Allah destroyed Nuh's people and drowned every last one of them, and let it be a lesson for your people lest they be destroyed as they were. The story is told, then, to listeners already standing where Nuh's people stood. After its opening verb the verse moves quickly: a rescue, a succession, a drowning, and an instruction to look.",
+            "bn": "ইবন কাসীর তিনটি আয়াতকে একটি গুচ্ছ হিসেবে ব্যাখ্যা করেন। তাঁর মতে পড়ে শোনানোর আদেশটি নবী ﷺ-কে দেওয়া, আর শ্রোতা কুরাইশ, যারা তাঁকে মিথ্যাবাদী বলেছিল আর প্রত্যাখ্যান করেছিল। তাদের বলো, আল্লাহ কীভাবে নূহের কওমকে ধ্বংস করলেন, তাদের প্রত্যেককে ডুবিয়ে দিলেন। এটা তোমার কওমের জন্য শিক্ষা হোক, যেন তারাও ওভাবে ধ্বংস না হয়। অর্থাৎ কাহিনিটা শোনানো হচ্ছে এমন শ্রোতাদের, যারা তখন ঠিক নূহের কওমের জায়গায় দাঁড়িয়ে। প্রথম ক্রিয়ার পর আয়াতটি দ্রুত এগোয়: উদ্ধার, উত্তরাধিকার, ডুবিয়ে দেওয়া, তারপর তাকিয়ে দেখার নির্দেশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denying Him, Denying the Signs",
+          "bn": "রাসূলকে অস্বীকার, আয়াতকে অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "The verb kadhdhaba appears twice in the verse. First the people deny him, fa-kadhdhabuhu; then the drowned are described as alladhina kadhdhabu bi-ayatina, those who denied Our signs. At-Tabari explains the first: Nuh's people denied him in what he told them from Allah of the message and the revelation, and the Muyassar reads it the same way. On the second, at-Tabari says the ayat here are Our proofs and evidences of Our oneness and of the messengership of Our messenger Nuh. The two denials are one act seen from two sides.",
+            "bn": "আয়াতে কাযযাবা ক্রিয়াটি দুবার এসেছে। প্রথমে কওম তাঁকে মিথ্যাবাদী বলে, ফাকাযযাবূহু। পরে যারা ডুবল তাদের পরিচয় দেওয়া হয় আল্লাযীনা কাযযাবূ বিআয়াতিনা বলে: যারা আমার আয়াতকে মিথ্যা বলেছিল। প্রথমটির ব্যাখ্যায় তাবারী বলেন, আল্লাহর পক্ষ থেকে রিসালাত আর ওহির যে খবর নূহ তাদের দিয়েছিলেন, সে ব্যাপারেই তারা তাঁকে মিথ্যাবাদী বলেছিল। মুয়াসসারও একই কথা বলে। দ্বিতীয়টির বেলায় তাবারী বলেন, এখানে আয়াত মানে আমার তাওহীদ আর আমার রাসূল নূহের রিসালাতের পক্ষে আমার দলিল-প্রমাণ। তাহলে দুটো অস্বীকার আসলে একই কাজ, দুই দিক থেকে দেখা।"
+          },
+          {
+            "en": "As-Sa'di places the denial at the end of a long effort. They denied him, he writes, after he had called them night and day, secretly and openly, and his calling only added to their flight. Each phrase is the Qur'an's own wording from Surat Nuh: night and day in 71:5, increasing them only in flight in 71:6, openly and in private in 71:8 and 71:9. Of the drowning he says it came after that clear exposition and the establishing of the proof. The Muyassar names the drowned as those who rejected Our proofs.",
+            "bn": "সা'দী দেখান, এই অস্বীকার এসেছিল দীর্ঘ চেষ্টার শেষে। তিনি লেখেন, নূহ তাদের ডেকেছিলেন রাতে ও দিনে, গোপনে ও প্রকাশ্যে, আর তাঁর ডাক তাদের পালানোই কেবল বাড়িয়েছিল। তারপরেই তারা তাঁকে মিথ্যাবাদী বলে। প্রতিটি কথা সূরা নূহের নিজস্ব শব্দ: রাতে ও দিনে ৭১:৫ আয়াতে, পালানো ছাড়া আর কিছু না বাড়ার কথা ৭১:৬ আয়াতে, প্রকাশ্যে ও গোপনে ডাকার কথা ৭১:৮ ও ৭১:৯ আয়াতে। ডুবিয়ে দেওয়ার বেলায় সা'দী বলেন, তা এসেছিল স্পষ্ট বর্ণনা আর প্রমাণ কায়েম হওয়ার পরে। মুয়াসসার ডুবে যাওয়াদের বলে, যারা আমার দলিল অস্বীকার করেছিল।"
+          },
+          {
+            "en": "Nothing in the verse suggests a people caught unawares. Nuh's challenge in 10:71 assumes they knew exactly who he was and what he was saying; it was his presence and his reminding that had grown heavy for them. Denial here is a decision taken by people who heard, and that is why the verse closes by naming them al-mundharin, the warned, a word taken up below.",
+            "bn": "আয়াতের কোথাও এমন ইঙ্গিত নেই যে লোকগুলো অজান্তে ধরা পড়েছিল। ১০:৭১ আয়াতে নূহের চ্যালেঞ্জ থেকেই বোঝা যায়, তিনি কে আর কী বলছেন, তা তারা ভালো করেই জানত। তাদের কাছে ভারী লাগছিল তাঁর উপস্থিতি আর তাঁর উপদেশ। এখানে অস্বীকার মানে শুনে নেওয়ার পরের সিদ্ধান্ত। এ কারণেই আয়াতের শেষে তাদের নাম দেওয়া হয়েছে আল-মুনযারীন, যাদের সতর্ক করা হয়েছিল। শব্দটি নিয়ে সামনে কথা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Carried in the Fulk",
+          "bn": "নৌকায় যাঁরা উঠেছিলেন"
+        },
+        "p": [
+          {
+            "en": "Fa-najjaynahu wa man ma'ahu fi l-fulk: so We saved him and whoever was with him in the ship. The commentators fill the phrase man ma'ahu, whoever was with him, in slightly different ways. At-Tabari reads it as those whom he carried with him. Al-Qurtubi says, of the believers. Ibn Kathir says, those who were on his religion. The three readings fit together: the people in the ship were those who shared his faith, and the verse tells us nothing else about them. Al-fulk, in every gloss that explains it, is the ship, as-safina.",
+            "bn": "ফানাজ্জাইনাহু ওয়া মান মাআহু ফিল ফুলক: অতঃপর আমি তাঁকে আর নৌকায় তাঁর সঙ্গে যারা ছিল তাদের বাঁচালাম। মান মাআহু, যারা তাঁর সঙ্গে ছিল, এই কথাটির ব্যাখ্যায় তাফসীরকারদের ভাষা একটু আলাদা। তাবারী বলেন, যাদের তিনি নিজের সঙ্গে তুলে নিয়েছিলেন। কুরতুবী বলেন, মুমিনদের মধ্য থেকে। ইবন কাসীর বলেন, যারা তাঁর দীনের উপর ছিল। তিনটি ব্যাখ্যা একে অপরের সঙ্গে মেলে। নৌকায় ছিল তারাই, যারা তাঁর ঈমানে শরিক ছিল। এর বাইরে আয়াত তাদের সম্পর্কে আর কিছু বলে না। আর যাঁরাই আল-ফুলকের ব্যাখ্যা দিয়েছেন, সবার কাছে এর মানে নৌকা, আস-সাফীনা।"
+          },
+          {
+            "en": "Al-Qurtubi stops there and says the ship will be discussed later in his commentary. As-Sa'di instead tells the rescue in the Qur'an's words from other surahs. It is the ship We commanded him to build under Our eyes, the phrase of 11:37 and 23:27. When the oven gushed, he was told to carry in it two of every kind, with his family and those who believed, the command of 11:40. Then Allah ordered the sky to pour down torrential water and split the earth with springs, and the waters met for a matter already decreed, as 54:11 and 54:12 say.",
+            "bn": "কুরতুবী এখানে থেমে যান, বলেন নৌকার আলোচনা তাঁর তাফসীরে সামনে আসবে। সা'দী বরং উদ্ধারের কাহিনিটা বলেন অন্য সূরার কুরআনি শব্দে। এটা সেই নৌকা, যা আমার চোখের সামনে বানাতে আমি তাঁকে আদেশ দিয়েছিলাম। কথাটি ১১:৩৭ ও ২৩:২৭ আয়াতের। যখন চুলা উথলে উঠল, তাঁকে বলা হলো প্রত্যেক প্রকারের এক জোড়া, তাঁর পরিবার আর যারা ঈমান এনেছে তাদের তুলে নিতে। এই আদেশ ১১:৪০ আয়াতের। তারপর আল্লাহ আকাশকে মুষলধারে পানি ঢালার আদেশ দিলেন, জমিন ফাটিয়ে ঝরনা বইয়ে দিলেন। আর নির্ধারিত এক বিষয়ের জন্য দুই পানি মিলে গেল, যেমন ৫৪:১১ ও ৫৪:১২ আয়াতে আছে।"
+          },
+          {
+            "en": "He closes with 54:13 and 54:14: wa hamalnahu 'ala dhati alwahin wa dusur, and We carried him on a vessel of planks and nails, running under Our eyes. As-Sa'di adds no number, measurement or name; every detail he gives is already in a verse, and that restraint is worth keeping. Our verse itself says only fi l-fulk, in the ship. Surat Hud supplies one more fact in 11:40, the verse quoted above: wa ma amana ma'ahu illa qalil, and none believed with him except a few.",
+            "bn": "সা'দী শেষ করেন ৫৪:১৩ ও ৫৪:১৪ আয়াত দিয়ে: ওয়া হামালনাহু আলা যাতি আলওয়াহিন ওয়া দুসুর, আর আমি তাঁকে তুলে নিলাম তক্তা আর পেরেকের তৈরি এক নৌযানে, যা চলছিল আমার চোখের সামনে। সা'দী কোনো সংখ্যা, মাপ বা নাম যোগ করেন না। তাঁর দেওয়া প্রতিটি খুঁটিনাটি কোনো না কোনো আয়াতে আগে থেকেই আছে। এই সংযম মনে রাখার মতো। আমাদের আয়াত শুধু বলে ফিল ফুলক, নৌকায়। সূরা হূদ উপরে বলা ১১:৪০ আয়াতেই আরও একটি তথ্য যোগ করে: ওয়া মা আমানা মাআহু ইল্লা কালীল, তাঁর সঙ্গে অল্প কয়েকজন ছাড়া কেউ ঈমান আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Successors on an Emptied Earth",
+          "bn": "শূন্য জমিনের উত্তরসূরি"
+        },
+        "p": [
+          {
+            "en": "Wa ja'alnahum khala'if: and We made them successors. At-Tabari spells out whose place they took: We made those We saved with Nuh in the ship successors in the land to his people who had denied him. The Muyassar says the same in fewer words: We made them succeed the deniers in the land. Al-Qurtubi and al-Baghawi both read khala'if as the inhabitants of the earth, put in the place of those who drowned. Ibn Kathir glosses it with a single phrase, in the land.",
+            "bn": "ওয়া জাআলনাহুম খালাইফ: আর আমি তাদের উত্তরসূরি বানালাম। কাদের জায়গা তারা নিল, তাবারী তা খুলে বলেন: নৌকায় নূহের সঙ্গে যাদের আমি বাঁচিয়েছিলাম, তাদেরকে আমি জমিনে তাঁর সেই কওমের উত্তরসূরি বানালাম, যারা তাঁকে মিথ্যাবাদী বলেছিল। মুয়াসসার কম কথায় একই কথা বলে: জমিনে তারা অস্বীকারকারীদের স্থলাভিষিক্ত হলো। কুরতুবী আর বাগাভী দুজনেই খালাইফ বলতে বোঝেন পৃথিবীর বাসিন্দা, যাদের বসানো হয়েছে ডুবে যাওয়া লোকদের জায়গায়। ইবন কাসীর শুধু এক কথায় ব্যাখ্যা করেন: জমিনে।"
+          },
+          {
+            "en": "One detail in at-Tabari's wording deserves notice. The verse mentions the succession before the drowning, yet he explains it as coming after: successors in the land after We had drowned those who denied Our signs. As-Sa'di likewise says, successors in the land after the deniers were destroyed. The verse lists what Allah did, and the commentators supply the order in which it happened. As-Sa'di then goes a step further: Allah blessed Nuh's offspring, made them the ones who remained, and spread them through the regions of the earth.",
+            "bn": "তাবারীর শব্দচয়নে একটা খুঁটিনাটি খেয়াল করার মতো। আয়াতে উত্তরাধিকারের কথা এসেছে ডুবিয়ে দেওয়ার আগে। অথচ তিনি ব্যাখ্যা করেন পরের ঘটনা হিসেবে: যারা আমার আয়াতকে মিথ্যা বলেছিল তাদের ডুবিয়ে দেওয়ার পরে জমিনে উত্তরসূরি। সা'দীও বলেন, মিথ্যাবাদীদের ধ্বংসের পরে জমিনে উত্তরসূরি। আয়াত আল্লাহর কাজগুলোর তালিকা দেয়, আর কোনটা কখন ঘটেছে, সেই ক্রম জুড়ে দেন তাফসীরকারেরা। সা'দী আরও এক ধাপ এগোন। আল্লাহ নূহের বংশধরদের মধ্যে বরকত দিলেন, তাদেরকেই টিকে থাকা মানুষ বানালেন আর পৃথিবীর নানা প্রান্তে ছড়িয়ে দিলেন।"
+          },
+          {
+            "en": "That last phrase echoes the wording of another surah, 37:77: wa ja'alna dhurriyyatahu humu l-baqin, and We made his offspring the ones who remained. As-Sa'di lets the successors of this verse widen into that lasting line. The other commentators, keeping closer to the verse's own words, speak of the company of the ship. The two are not in conflict. One describes the first generation after the flood, and the other what grew from it across the earth.",
+            "bn": "শেষ কথাটিতে অন্য এক সূরার শব্দের প্রতিধ্বনি আছে, ৩৭:৭৭ আয়াতের: ওয়া জাআলনা যুররিয়্যাতাহু হুমুল বাকীন, আর আমি তাঁর বংশধরদেরকেই টিকে থাকা মানুষ বানালাম। সা'দী এ আয়াতের উত্তরসূরিদের সেই দীর্ঘ বংশধারা পর্যন্ত বিস্তৃত করেন। অন্য তাফসীরকারেরা আয়াতের নিজের শব্দের কাছাকাছি থেকে নৌকার সঙ্গীদের কথাই বলেন। দুই ব্যাখ্যায় কোনো বিরোধ নেই। একটি বলে প্লাবনের পরের প্রথম প্রজন্মের কথা, অন্যটি বলে সেখান থেকে পৃথিবীজুড়ে যা বেড়ে উঠল তার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warned by Nuh, or by Messengers",
+          "bn": "নূহের সতর্কবাণী, নাকি রাসূলদের"
+        },
+        "p": [
+          {
+            "en": "Fa-nzur kayfa kana 'aqibatu l-mundharin: so see how was the end of those who were warned. Al-mundharin is a passive participle. The people are named by what was done to them, the warning they received, and not by anything they claimed about themselves. The commentators differ lightly over who did the warning. At-Tabari says they are those whom Nuh warned of Allah's punishment for denying him and for worshipping idols. The Muyassar speaks of the people whom their messenger warned of Allah's punishment and His might.",
+            "bn": "ফানযুর কাইফা কানা আকিবাতুল মুনযারীন: অতএব দেখো, যাদের সতর্ক করা হয়েছিল তাদের পরিণাম কেমন হলো। আল-মুনযারীন কর্মবাচ্য শব্দ। লোকগুলোর পরিচয় দেওয়া হয়েছে তাদের প্রতি যা করা হয়েছিল তা দিয়ে, অর্থাৎ তারা যে সতর্কবাণী পেয়েছিল তা দিয়ে, নিজেদের সম্পর্কে তাদের কোনো দাবি দিয়ে নয়। সতর্ক কে করেছিলেন, এ নিয়ে তাফসীরকারদের মধ্যে হালকা ভিন্নতা আছে। তাবারী বলেন, এরা তারা, যাদের নূহ সতর্ক করেছিলেন আল্লাহর শাস্তির ব্যাপারে, কারণ তারা তাঁকে মিথ্যাবাদী বলেছিল আর মূর্তিপূজা করেছিল। মুয়াসসার বলে সেই কওমের কথা, যাদের রাসূল তাদেরকে আল্লাহর আযাব আর তাঁর পাকড়াও সম্পর্কে সতর্ক করেছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi phrase it more broadly, in almost the same words: the final state of those whom the messengers warned and who did not believe. On their reading the phrase looks past Nuh to every people that was warned and refused, which suits a verse spoken to the Prophet ﷺ about his own deniers. On at-Tabari's reading, it keeps to the story just told. The two readings sit side by side, and the verse's wording carries either of them.",
+            "bn": "কুরতুবী আর বাগাভী প্রায় একই শব্দে কথাটিকে আরও বিস্তৃত করেন: রাসূলগণ যাদের সতর্ক করেছিলেন আর যারা ঈমান আনেনি, তাদের শেষ অবস্থা। তাঁদের পাঠে শব্দটি নূহকে ছাড়িয়ে এমন প্রত্যেক জাতির দিকে তাকায়, যাদের সতর্ক করা হয়েছিল আর যারা ফিরিয়ে দিয়েছিল। নবী ﷺ-কে তাঁর নিজের অস্বীকারকারীদের প্রসঙ্গে বলা এক আয়াতের সঙ্গে এ অর্থ বেশ মানায়। তাবারীর পাঠে শব্দটি সদ্য বলা কাহিনির ভেতরেই থাকে। দুটি পাঠ পাশাপাশি থাকে, আর আয়াতের শব্দ দুটোকেই ধারণ করে।"
+          },
+          {
+            "en": "As for 'aqiba, the end, al-Qurtubi and al-Baghawi gloss it as akhir amr, how the affair finally turned out. At-Tabari puts it as what their denial of their messenger brought upon them in its wake. As-Sa'di names it outright: a shameful destruction, and a curse that follows them in every generation that comes after them, so that you hear nothing about them except blame and see nothing except reproach and censure. The end, on his reading, did not stop at the water.",
+            "bn": "আর আকিবা, অর্থাৎ পরিণাম। কুরতুবী আর বাগাভী এর ব্যাখ্যা দেন আখিরু আমর বলে: ব্যাপারটা শেষ পর্যন্ত কোথায় গিয়ে দাঁড়াল। তাবারীর ভাষায়, রাসূলকে মিথ্যাবাদী বলার ফলে পেছন পেছন যা তাদের উপর নেমে এল। সা'দী সরাসরি নাম ধরে বলেন: লাঞ্ছনাময় ধ্বংস, আর তাদের পরে আসা প্রতিটি যুগে তাদের পিছু নেওয়া অভিশাপ। তাদের সম্পর্কে নিন্দা ছাড়া কিছু শোনা যায় না, তিরস্কার আর দোষারোপ ছাড়া কিছু চোখে পড়ে না। তাঁর পাঠে পরিণাম পানিতে এসে থেমে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fa-nzur, Spoken to the Prophet",
+          "bn": "ফানযুর: নবী ﷺ-এর প্রতি"
+        },
+        "p": [
+          {
+            "en": "Who is told to look? Ibn Kathir answers in a line: O Muhammad, see how We saved the believers and destroyed the deniers. The Muyassar addresses the same person: reflect, O Messenger. At-Tabari draws out the lesson the Prophet ﷺ is to take: look at what their denial of their messenger brought them, for the end of those of your own people who deny you, if they persist in their disbelief and their transgression against their Lord, will be like the end of Nuh's people when they denied him.",
+            "bn": "দেখতে বলা হলো কাকে? ইবন কাসীর এক লাইনে উত্তর দেন: হে মুহাম্মাদ, দেখো, আমি কীভাবে মুমিনদের বাঁচালাম আর মিথ্যাবাদীদের ধ্বংস করলাম। মুয়াসসারও একই জনকে সম্বোধন করে: হে রাসূল, ভেবে দেখো। নবী ﷺ এখান থেকে কী শিক্ষা নেবেন, তাবারী তা খুলে বলেন। দেখো, রাসূলকে মিথ্যাবাদী বলার ফলে তাদের উপর কী এল। তোমার কওমের যারা তোমাকে মিথ্যাবাদী বলে, তারা যদি কুফরিতে আর রবের বিরুদ্ধে সীমালঙ্ঘনে অটল থাকে, তবে তাদের পরিণামও হবে নূহের কওমের পরিণামের মতো, যখন তারা তাঁকে মিথ্যাবাদী বলেছিল।"
+          },
+          {
+            "en": "At-Tabari then adds a sentence about the Prophet's deniers: let them beware lest there come down on them the like of what came down on Nuh's people, if they do not repent. As-Sa'di closes in almost the same way: let these deniers beware of being struck by the destruction, disgrace and exemplary punishment that struck the denying peoples before them. Both warnings carry a condition. The like is threatened for those who persist, and at-Tabari names repentance as the way out of it.",
+            "bn": "তারপর তাবারী নবী ﷺ-এর অস্বীকারকারীদের নিয়ে আরেকটি বাক্য যোগ করেন: তারা যেন সাবধান হয়, তওবা না করলে নূহের কওমের উপর যা নেমেছিল, তাদের উপরও তেমন কিছু নেমে আসতে পারে। সা'দীও প্রায় একইভাবে শেষ করেন: এই মিথ্যাবাদীরা সাবধান হোক, আগের মিথ্যাবাদী জাতিগুলোর উপর যে ধ্বংস, লাঞ্ছনা আর দৃষ্টান্তমূলক শাস্তি নেমেছিল, তা যেন তাদের উপরও না নামে। দুটো সতর্কবাণীতেই একটা শর্ত আছে। একই পরিণামের হুমকি তাদের জন্য, যারা অটল থাকে। আর তাবারী বের হওয়ার পথের নামও বলে দেন: তওবা।"
+          },
+          {
+            "en": "Set the verse beside 7:64, which tells the same moment in nearly the same words: fa-kadhdhabuhu fa-anjaynahu wa-lladhina ma'ahu fi l-fulk wa aghraqna lladhina kadhdhabu bi-ayatina. There the account ends by describing the drowned, innahum kanu qawman 'amin, they were a blind people, and says nothing of successors. Yunus adds the succession and ends by turning to the listener. Its closing phrase returns word for word in 37:73, and this surah has already used the pattern in 10:39, with the wrongdoers in place of the warned.",
+            "bn": "আয়াতটিকে ৭:৬৪ আয়াতের পাশে রাখুন। সেখানেও প্রায় একই শব্দে একই মুহূর্তের বর্ণনা: ফাকাযযাবূহু ফাআনজাইনাহু ওয়াল্লাযীনা মাআহু ফিল ফুলকি ওয়া আগরাকনাল্লাযীনা কাযযাবূ বিআয়াতিনা। তবে সেখানে বর্ণনা শেষ হয় ডুবে যাওয়া লোকদের পরিচয় দিয়ে, ইন্নাহুম কানূ কাওমান আমীন, তারা ছিল এক অন্ধ সম্প্রদায়। উত্তরসূরিদের কথা সেখানে নেই। সূরা ইউনুস উত্তরাধিকারের কথা যোগ করে, আর শেষে শ্রোতার দিকে ফেরে। এর শেষ বাক্যাংশ হুবহু ফিরে আসে ৩৭:৭৩ আয়াতে। আর এই সূরাই ১০:৩৯ আয়াতে একই ছাঁচ ব্যবহার করেছে, সেখানে সতর্কপ্রাপ্তদের জায়গায় জালিমরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Flood, Not a Licence",
+          "bn": "প্লাবনের কাহিনি, ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation. Ibn Kathir, writing on the same group of verses, cites a narration on the prophets' shared religion that he calls authentic without naming a collection. He brings it for Nuh's words in 10:72, I have been commanded to be of the Muslims, so it belongs to that verse's point, and it is only mentioned here. The Ma'arif al-Qur'an text filed for this group of verses discusses 10:64 and has nothing on this one.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করেনি, আর কোনোটিই নাযিলের প্রেক্ষাপট বলেনি। ইবন কাসীর এই আয়াতগুচ্ছের আলোচনায় নবীদের অভিন্ন দীন বিষয়ে একটি বর্ণনা আনেন, সেটিকে সহীহ বলেন, তবে কোনো হাদীসগ্রন্থের নাম বলেন না। তিনি তা এনেছেন ১০:৭২ আয়াতে নূহের কথার প্রসঙ্গে: আমাকে মুসলিমদের অন্তর্ভুক্ত হওয়ার আদেশ দেওয়া হয়েছে। তাই বর্ণনাটি ওই আয়াতের বিষয়, এখানে শুধু উল্লেখ করা হলো। এই আয়াতগুচ্ছের জন্য মাআরিফুল কুরআনের যে অংশ রাখা আছে, তার আলোচনা ১০:৬৪ আয়াত নিয়ে, এ আয়াত নিয়ে কিছু নেই।"
+          },
+          {
+            "en": "The drowned in this verse are Nuh's own people, described exactly as the text describes them: they heard, they denied, and they had been warned. The verse tells of them and of no one else. It licenses nothing against any living person or community, and it gives no one the right to name a present-day people as the next to drown. Even the warning that at-Tabari and as-Sa'di draw from it is held open by a condition, persistence without repentance, and the verdict on that belongs to Allah alone.",
+            "bn": "এ আয়াতে যারা ডুবেছিল, তারা নূহের নিজের কওম। আয়াত তাদের যেভাবে বর্ণনা করেছে, ঠিক সেভাবেই: তারা শুনেছিল, অস্বীকার করেছিল, আর তাদের সতর্ক করা হয়েছিল। আয়াতটি তাদের কথাই বলে, আর কারও নয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতিকে পরবর্তী ডুবে যাওয়াদের তালিকায় তোলার অধিকারও কাউকে দেয় না। তাবারী আর সা'দী এখান থেকে যে সতর্কবাণী বের করেন, সেটিও একটা শর্তে বাঁধা: তওবা ছাড়া অটল থাকা। আর সে বিষয়ে ফয়সালা একমাত্র আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Successors Who Are Being Watched",
+          "bn": "যে উত্তরসূরিদের দেখা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "This surah used the word khala'if once before, in 10:14, speaking to those who came after the destroyed generations of 10:13: thumma ja'alnakum khala'ifa fi l-ardi min ba'dihim li-nanzura kayfa ta'malun, then We made you successors in the land after them, to see how you would act. There Allah looks at the successors. Here, in 10:73, the Prophet ﷺ is told to look, fa-nzur, at those who went before.",
+            "bn": "এই সূরা খালাইফ শব্দটি আগেও একবার ব্যবহার করেছে, ১০:১৪ আয়াতে। সেখানে সম্বোধন তাদের প্রতি, যারা ১০:১৩ আয়াতে বলা ধ্বংসপ্রাপ্ত প্রজন্মগুলোর পরে এসেছে: সুম্মা জাআলনাকুম খালাইফা ফিল আরদি মিম বা'দিহিম লিনানযুরা কাইফা তা'মালূন, তারপর আমি তাদের পরে তোমাদের জমিনে উত্তরসূরি বানালাম, যেন দেখি তোমরা কেমন আমল করো। সেখানে আল্লাহ উত্তরসূরিদের দেখছেন। আর এখানে, ১০:৭৩ আয়াতে, নবী ﷺ-কে বলা হচ্ছে আগে যারা গেছে তাদের দিকে তাকাতে, ফানযুর।"
+          },
+          {
+            "en": "Being a successor, then, does not close the account. Everyone who reads this verse lives on ground that others held first, and has received some warning of his own. The verse has already said how the drowned ended. What it leaves open is what whoever outlives them will do with the time given, and it asks that question while there is still time to answer it with deeds.",
+            "bn": "তাহলে উত্তরসূরি হওয়া মানে হিসাব মিটে যাওয়া নয়। যে-ই এ আয়াত পড়ে, সে এমন মাটিতে থাকে যা আগে অন্যদের হাতে ছিল। আর কোনো না কোনো সতর্কবাণী তার কাছেও পৌঁছেছে। ডুবে যাওয়াদের পরিণাম কী হয়েছিল, আয়াত তা বলেই দিয়েছে। খোলা রেখেছে শুধু এই প্রশ্ন: যে তাদের পরেও বেঁচে আছে, সে নিজের সময় দিয়ে কী করবে? প্রশ্নটা আসে এমন সময়ে, যখন আমল দিয়ে তার জবাব দেওয়ার সুযোগ এখনো আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "10:75": {
     "sections": [
       {

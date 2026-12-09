@@ -45097,6 +45097,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everyone you might lean on already belongs to Allah. Give your worship and your hope to the Owner, not the owned, and never build your faith on a guess.",
     "lessonBn": "যার উপরই ভর দিতে চান, সে আগে থেকেই আল্লাহর। ইবাদত আর আশা দিন মালিককে, মালিকানাধীন কাউকে নয়, আর ঈমানকে কখনো আন্দাজের উপর দাঁড় করাবেন না।"
+  },
+  "10:73": {
+    "reflectionEn": "Seventeen words close a long story. They denied him. We saved him and those with him in the ship, and made them successors. We drowned those who denied Our signs. Then one more word turns toward the listener: look. Look how it ended for those who had been warned. The drowned are not called people who never heard; they are named by the warning they received. The saved are not praised for strength or numbers; they were simply with him. I also live on ground that others held before me, and a warning has reached me too. So what have I done with it, and whose company am I keeping on the day the water rises?",
+    "reflectionBn": "সতেরো শব্দে একটা দীর্ঘ কাহিনির শেষ। তারা তাঁকে মিথ্যাবাদী বলল। আমি তাঁকে আর নৌকায় তাঁর সঙ্গীদের বাঁচালাম, তাদেরকেই পরে জমিনের উত্তরসূরি বানালাম। আর যারা আমার আয়াতকে মিথ্যা বলেছিল, তাদের ডুবিয়ে দিলাম। তারপর একটি শব্দ শ্রোতার দিকে ফেরে: দেখো। দেখো, যাদের সতর্ক করা হয়েছিল তাদের পরিণাম কী হলো। যারা ডুবল, তাদের পরিচয় এই নয় যে তারা কিছু শোনেনি। তাদের নাম দেওয়া হয়েছে সেই সতর্কবাণী দিয়ে, যা তাদের কাছে পৌঁছেছিল। আর যারা বাঁচল, তাদের শক্তি বা সংখ্যার প্রশংসা নেই। তারা শুধু তাঁর সঙ্গে ছিল। আমিও এমন মাটিতে থাকি, যেখানে আমার আগে অন্যেরা ছিল। সতর্কবাণী আমার কাছেও এসেছে। আমি তা দিয়ে কী করেছি? আর পানি যেদিন উঠবে, সেদিন আমি কাদের দলে থাকব?",
+    "pointsEn": [
+      "Which warning has already reached me that I still treat as if it had never been given?",
+      "The saved are described only as those with him. Whose company am I in, and would it carry me through a hard day?",
+      "The home, work and place I have were held by others before me. Do I remember that I am being watched in how I use them?",
+      "When I read about a people who were destroyed, do I look at them, or do I look at myself?",
+      "Is there a truth I have argued against for so long that refusing it has become a habit?"
+    ],
+    "pointsBn": [
+      "কোন সতর্কবাণী আমার কাছে অনেক আগেই পৌঁছে গেছে, অথচ আমি এমনভাবে চলি যেন তা কখনো আসেনি?",
+      "যারা বেঁচেছিল, তাদের পরিচয় শুধু এটুকু: তারা তাঁর সঙ্গে ছিল। আমি কাদের সঙ্গে আছি? কঠিন দিনে সেই সঙ্গ কি আমাকে পার করে নেবে?",
+      "আমার ঘর, কাজ আর জায়গা আমার আগে অন্যদের হাতে ছিল। আমি কি মনে রাখি যে এগুলো কীভাবে ব্যবহার করছি, তা দেখা হচ্ছে?",
+      "ধ্বংস হয়ে যাওয়া কোনো জাতির কথা পড়লে আমি কি শুধু তাদের দিকে তাকাই, নাকি নিজের দিকেও তাকাই?",
+      "এমন কোনো সত্য কি আছে, যার বিরুদ্ধে এত দিন তর্ক করেছি যে অস্বীকার করাটাই অভ্যাস হয়ে গেছে?"
+    ],
+    "lessonEn": "Their end is told so that you heed your own warning now. Stay in the company of those who follow the truth, and hold what you inherit as a trust.",
+    "lessonBn": "তাদের পরিণামের কথা বলা হয়েছে, যেন আপনি এখনই নিজের সতর্কবাণীতে কান দেন। সত্যের অনুসারীদের সঙ্গে থাকুন, আর যা উত্তরাধিকার সূত্রে পেয়েছেন তাকে আমানত হিসেবে ধরে রাখুন।"
   }
 };
 
