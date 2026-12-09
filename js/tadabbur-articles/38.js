@@ -2243,6 +2243,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words That Name a Gift",
+          "bn": "সাত শব্দে দানের নাম"
+        },
+        "p": [
+          {
+            "en": "Hadha 'ata'una fa-mnun aw amsik bi-ghayri hisab: this is Our gift, so grant or withhold, without account. In Arabic the verse is seven words. It closes a run that began with the trial of Sulayman (AS) in 38:34 and his prayer in 38:35, for forgiveness and for a kingdom fit for no one after him. The wind follows in 38:36, the builders and divers among the devils in 38:37, and others bound in fetters in 38:38. This verse gathers all of it into one word, hadha, this.",
+            "bn": "হাযা আতাউনা ফামনুন আও আমসিক বিগাইরি হিসাব: এ আমার দান, অতএব দাও বা রেখে দাও, কোনো হিসাব ছাড়াই। আরবিতে আয়াতটি সাতটি শব্দের। এর আগে একটা ধারাবাহিক বর্ণনা চলেছে। শুরু ৩৮:৩৪-এ সুলাইমান (আঃ)-এর পরীক্ষা দিয়ে, তারপর ৩৮:৩৫-এ তাঁর দোয়া। সেখানে তিনি ক্ষমা চান, আর এমন রাজত্ব চান যা তাঁর পরে আর কারও জন্য শোভা পায় না। ৩৮:৩৬-এ আসে বাতাস, ৩৮:৩৭-এ শয়তানদের মধ্যকার নির্মাতা ও ডুবুরিরা, ৩৮:৩৮-এ শিকলে বাঁধা আরও একদল। এ আয়াত সবকিছু ধরে ফেলে একটি শব্দে: হাযা, এই।"
+          },
+          {
+            "en": "Who is speaking, and to whom? Al-Baghawi supplies the unspoken frame: qulna lahu, We said to him, this is Our gift. As-Sa'di supplies the same words and adds a phrase of his own, fa-qarra bihi 'aynan: so let your eye be cooled by it, be glad of it. The verse is Allah's address to His prophet once the gift has been given. It has three parts: a gift named and claimed by the Giver, a command in two verbs, and a closing phrase about reckoning that the commentators read in more than one way.",
+            "bn": "কে বলছেন, কাকে বলছেন? বাগাভী না-বলা অংশটা জুড়ে দেন: কুলনা লাহু, আমি তাকে বললাম, এ আমার দান। সা'দীও একই কথা জোড়েন, সঙ্গে দেন নিজের একটি বাক্যাংশ: ফাকাররা বিহি আইনান, এতে তোমার চোখ জুড়াক, এ নিয়ে খুশি থাকো। তাহলে দান দেওয়া হয়ে যাওয়ার পর এ হলো নবীর প্রতি আল্লাহর সম্বোধন। এর তিনটি অংশ। প্রথমে দানের নাম, যাকে দাতা নিজের দান বলে ঘোষণা করেন। তারপর দুই ক্রিয়ার একটি আদেশ। শেষে হিসাব নিয়ে একটি বাক্যাংশ, যা তাফসীরকারেরা একাধিকভাবে বুঝেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Gift the Word Points To",
+          "bn": "ইশারা কোন দানের দিকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by recording that the authorities of interpretation differed over what hadha points to, and which gift 'ata'una means. Some said it is the kingdom Allah gave him. Qatada reports al-Hasan: the kingdom We gave you, so give what you will and withhold what you will. Ad-Dahhak says only: hadha mulkuna, this is Our kingdom. Al-Qurtubi takes the same line in his first sentence on the verse, that the pointing is to the kingdom, and credits it to al-Hasan, ad-Dahhak and others.",
+            "bn": "তাবারী শুরুতেই জানান, হাযা কোন দিকে ইশারা করছে আর আতাউনা বলতে কোন দান বোঝানো হয়েছে, তা নিয়ে তাফসীরবিদদের মধ্যে মতভেদ আছে। কেউ বলেছেন, এ হলো আল্লাহর দেওয়া রাজত্ব। কাতাদা হাসান থেকে বর্ণনা করেন: যে রাজত্ব তোমাকে দিয়েছি, তা থেকে যা ইচ্ছা দাও, যা ইচ্ছা আটকে রাখো। দাহহাক শুধু বলেন: হাযা মুলকুনা, এ আমার রাজত্ব। কুরতুবীও আয়াতের প্রথম বাক্যেই একই পথ ধরেন। তাঁর কথায় ইশারাটা রাজত্বের দিকে, আর মতটি তিনি হাসান, দাহহাক ও অন্যদের নামে উল্লেখ করেন।"
+          },
+          {
+            "en": "Ibn Kathir reads it the same way and ties it to the prayer: this that We have given you of the complete kingdom and perfect authority, as you asked Us. Others in at-Tabari's account read hadha as the subjected devils. On their view, he says, the sentence means: this that We gave you, every builder and diver among the devils and others besides, is Our gift. He cites Qatada for it. Coming straight after 38:37 and 38:38, where the builders, the divers and the bound were just named, this reading is easy to follow.",
+            "bn": "ইবন কাসীরও একইভাবে পড়েন এবং একে দোয়ার সঙ্গে যুক্ত করেন: পূর্ণ রাজত্ব আর পরিপূর্ণ ক্ষমতা, যা তোমাকে দিয়েছি, যেমন তুমি চেয়েছিলে। তাবারীর বর্ণনায় আরেক দল হাযা বলতে বুঝেছেন বশীভূত শয়তানদের। তাঁদের মতে বাক্যের অর্থ দাঁড়ায়: শয়তানদের মধ্যকার প্রত্যেক নির্মাতা ও ডুবুরি, আর অন্য যা কিছু তোমাকে দিয়েছি, তা আমার দান। এ মতের পক্ষে তিনি কাতাদার উল্লেখ করেন। ৩৮:৩৭ ও ৩৮:৩৮ আয়াতে নির্মাতা, ডুবুরি আর শিকলে বাঁধাদের কথা এইমাত্র এসেছে। ঠিক তার পরে আসায় পাঠটা সহজেই বোঝা যায়।"
+          },
+          {
+            "en": "Then at-Tabari chooses. The soundest view to him is that of al-Hasan and ad-Dahhak, that the gift is the kingdom, and his reason is the order of the verses: Allah mentioned it straight after Sulayman's request for a kingdom fit for no one after him. He had subjected to him what He subjected to no other child of Adam, the wind and the devils. So the sentence means: this kingdom We gave you, and Our subjecting to you what We subjected, is Our gift, what you asked Us to grant. His choice folds the devils into the kingdom instead of setting them against it.",
+            "bn": "এরপর তাবারী নিজের মত বেছে নেন। তাঁর কাছে সবচেয়ে সঠিক হাসান ও দাহহাকের মত, অর্থাৎ দানটা হলো রাজত্ব। কারণ হিসেবে তিনি দেখান আয়াতের ক্রম। সুলাইমান (আঃ) চেয়েছিলেন এমন রাজত্ব, যা তাঁর পরে আর কারও জন্য শোভা পায় না, আর আল্লাহ ঠিক তার পরেই এ কথা বলেছেন। আদমসন্তানদের আর কারও বশে যা দেননি, তা তিনি তাঁর বশে দিয়েছিলেন: বাতাস আর শয়তানদের। তাই অর্থ দাঁড়ায়: যে রাজত্ব দিয়েছি আর যা কিছু তোমার বশে এনেছি, এ আমার দান, যা তুমি চেয়েছিলে। তাবারীর বাছাই তাই শয়তানদের রাজত্বের বিপরীতে দাঁড় করায় না, রাজত্বের ভেতরেই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving, or Setting Free",
+          "bn": "দান করা, নাকি ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The command fa-mnun aw amsik divides the commentators along the same line. One group reads it as giving: give from the kingdom to whom you will and withhold from whom you will. At-Tabari cites it from al-Hasan through Qatada, from ad-Dahhak, from Mujahid, and from 'Ikrima: give or hold back, there is no reckoning on you. Ibn Kathir has: give to whom you will and deny whom you will. As-Sa'di and al-Baghawi read it the same way, and al-Baghawi defines al-mann as doing good to another.",
+            "bn": "ফামনুন আও আমসিক, এই আদেশ নিয়েও তাফসীরকারেরা একই রেখায় দুই ভাগ। এক দল একে দান অর্থে পড়েন: রাজত্ব থেকে যাকে ইচ্ছা দাও, যাকে ইচ্ছা দিয়ো না। তাবারী এ মত আনেন কাতাদার সূত্রে হাসান থেকে, দাহহাক থেকে, মুজাহিদ থেকে আর ইকরিমা থেকে। ইকরিমার কথা: দাও বা রেখে দাও, তোমার উপর কোনো হিসাব নেই। ইবন কাসীর বলেন: যাকে ইচ্ছা দাও, যাকে ইচ্ছা বঞ্চিত করো। সা'দী ও বাগাভীও একইভাবে পড়েন। বাগাভী আল-মান্নের সংজ্ঞা দেন অন্যের প্রতি ইহসান, অর্থাৎ উপকার করা।"
+          },
+          {
+            "en": "The other group reads it of the devils. Qatada, in at-Tabari: these devils, confine whom you will of them in your bonds and your punishment, or release whom you will and so earn a favour with him. Ibn 'Abbas (RA), in a report at-Tabari carries through a family chain: free whom you will of the jinn and keep whom you will. As-Suddi: you favour whom you will of them and set him free, and keep whom you will and put him to work, with no reckoning on you. Al-Baghawi relays the same from Muqatil, and al-Qurtubi from Qatada and as-Suddi.",
+            "bn": "অন্য দল একে শয়তানদের ব্যাপারে পড়েন। তাবারীতে কাতাদার কথা: এই শয়তানদের মধ্যে যাকে ইচ্ছা তোমার শিকলে আর শাস্তিতে আটকে রাখো, যাকে ইচ্ছা ছেড়ে দাও, তাতে তার উপর তোমার একটা অনুগ্রহ থাকবে। ইবন আব্বাস (রাঃ) থেকে তাবারী একটি পারিবারিক সনদে আনেন: জিনদের মধ্যে যাকে ইচ্ছা মুক্ত করো, যাকে ইচ্ছা রেখে দাও। সুদ্দীর কথা: যাকে ইচ্ছা অনুগ্রহ করে মুক্তি দেবে, যাকে ইচ্ছা রেখে কাজে লাগাবে, এতে তোমার কোনো হিসাব নেই। বাগাভী একই কথা আনেন মুকাতিল থেকে, আর কুরতুবী কাতাদা ও সুদ্দী থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on the verb's shape. For those who take it from al-minna, a favour bestowed, the verb is manna 'alayhi, he did him a favour, and its root is doubled; put into the command form, the two letters nun come apart, and so the verse says umnun. On either reading the two verbs keep their pairing: an open hand that gives or releases, set beside amsik, hold back. Neither side treats the holding back as a fault. In al-Baghawi's words, there is no blame on him in what he gave or in what he held.",
+            "bn": "কুরতুবী ক্রিয়ার গঠন নিয়ে একটি টীকা দেন। যাঁরা একে আল-মিন্নাহ, অর্থাৎ অনুগ্রহ থেকে নেন, তাঁদের কাছে মূল ক্রিয়া মান্না আলাইহি, সে তার প্রতি অনুগ্রহ করল। এর ধাতুতে নূন দুবার আছে। আদেশের রূপে আনলে দুই নূন আলাদা হয়ে যায়, তাই আয়াতে এসেছে উমনুন। যে পাঠই নেওয়া হোক, দুই ক্রিয়ার জোড়া অটুট থাকে। একদিকে খোলা হাত, যা দেয় বা ছেড়ে দেয়, পাশে আমসিক, ধরে রাখো। কোনো পক্ষই ধরে রাখাকে দোষ বলে না। বাগাভীর ভাষায়, যা দিয়েছে আর যা রেখেছে, কোনোটাতেই তার উপর দোষ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Heard in Another Order",
+          "bn": "অন্য ক্রমে শোনা বাক্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records one more way of hearing the sentence. Some said it is of the kind called al-muqaddam wal-mu'akhkhar, words brought forward and words put back, so that the sense runs: this is Our gift without reckoning, so grant or withhold. Bi-ghayri hisab then describes the gift, not the granting. He notes that this order is reported as the reading of 'Abdullah: hadha fa-mnun aw amsik 'ata'una bi-ghayri hisab. It is a reported reading set beside the recited text, and it does not replace it.",
+            "bn": "তাবারী বাক্যটি শোনার আরও একটি ধরন উল্লেখ করেন। কেউ কেউ বলেছেন, এটা আল-মুকাদ্দাম ওয়াল-মুআখখার শ্রেণির, অর্থাৎ কিছু শব্দ আগে আর কিছু পরে সরিয়ে অর্থ বুঝতে হয়। তখন অর্থ দাঁড়ায়: এ আমার হিসাবহীন দান, অতএব দাও বা রেখে দাও। বিগাইরি হিসাব তখন দানের বিশেষণ, দেওয়ার নয়। তাবারী জানান, এই ক্রম আবদুল্লাহর কিরাআত হিসেবে বর্ণিত: হাযা ফামনুন আও আমসিক আতাউনা বিগাইরি হিসাব। এটা পঠিত মূল পাঠের পাশে বর্ণিত একটি কিরাআত, মূল পাঠের জায়গা নেয় না।"
+          },
+          {
+            "en": "The phrase bi-ghayri hisab had several glosses of its own. At-Tabari cites some of the Basran scholars of Arabic for two senses: without recompense or reward, or without minna and without qilla, words for a favour held over someone and for scantiness. Then he gives his own judgment. The right meaning, he says, is that given by the authorities of interpretation: Sulayman is not called to account for what he gives of that kingdom and authority. He calls it right because those authorities agree on it, and he rests his choice on that agreement.",
+            "bn": "বিগাইরি হিসাব কথাটিরও একাধিক ব্যাখ্যা আছে। তাবারী বসরার কয়েকজন আরবি ভাষাবিদের নামে দুটি অর্থ উল্লেখ করেন। এক, প্রতিদান বা পুরস্কার ছাড়া। দুই, মিন্নাহ আর কিল্লাহ ছাড়া, অর্থাৎ কারও উপর চাপিয়ে রাখা অনুগ্রহ ছাড়া, আর কমতি ছাড়া। তারপর তিনি নিজের রায় দেন। তাঁর মতে সঠিক অর্থ সেটাই, যা তাফসীরবিদেরা দিয়েছেন: সেই রাজত্ব ও ক্ষমতা থেকে সুলাইমান (আঃ) যা দেবেন, তার জন্য তাঁকে হিসাব দিতে হবে না। একে সঠিক বলার কারণ, তাফসীরের নির্ভরযোগ্য আলেমরা এ ব্যাপারে একমত। তাবারী তাঁর বাছাই দাঁড় করান এই ঐকমত্যের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Blessing but One, Owed",
+          "bn": "একটি ছাড়া সব নিয়ামতে দায়"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan put the point most sharply. Al-Qurtubi relays it: Allah has given no one a blessing without a tabi'a in it, a liability still to answer for, except Sulayman (AS), for Allah says, this is Our gift, so grant or withhold without account. Al-Baghawi gives the same saying with its consequence spelled out: if he gave, he was rewarded, and if he did not give, no liability fell on him. In at-Tabari's chain from al-Hasan the same pair of words appears: there is on you neither tabi'a nor hisab.",
+            "bn": "হাসান কথাটা সবচেয়ে তীক্ষ্ণভাবে বলেছেন। কুরতুবী তা বর্ণনা করেন: আল্লাহ কাউকে এমন কোনো নিয়ামত দেননি যাতে তাবিআহ নেই, অর্থাৎ পরে জবাব দেওয়ার মতো দায় নেই, শুধু সুলাইমান (আঃ) ছাড়া। কারণ আল্লাহ বলেছেন: এ আমার দান, অতএব দাও বা রেখে দাও, কোনো হিসাব ছাড়াই। বাগাভী একই উক্তি আনেন, তার ফলসহ: তিনি দিলে সওয়াব পেতেন, আর না দিলে তাঁর উপর কোনো দায় পড়ত না। তাবারীতে হাসান থেকে আসা সনদেও একই দুটি শব্দ পাওয়া যায়: তোমার উপর তাবিআহও নেই, হিসাবও নেই।"
+          },
+          {
+            "en": "Ad-Dahhak, in at-Tabari, gives the request behind the verse: Sulayman asked for a hani' kingdom, pleasant and untroubled, for which he would not be called to account on the Day of Resurrection, and he was told that in what he gave and what he held back there was no blame on him. As-Sa'di gives the reason for the freedom, and his reason matters: no blame and no reckoning, because Allah knew the perfection of his justice and the excellence of his judgments. The latitude rests on what Allah knew of the man.",
+            "bn": "তাবারীতে দাহহাক আয়াতের পেছনের চাওয়াটা বলেন। সুলাইমান (আঃ) চেয়েছিলেন হানী রাজত্ব, এমন স্বস্তির রাজত্ব যার জন্য কিয়ামতের দিন হিসাব দিতে হবে না। তাঁকে বলা হলো: যা দিয়েছ আর যা রেখেছ, কোনোটাতেই তোমার দোষ নেই। এই স্বাধীনতার কারণ দেন সা'দী, আর তাঁর কারণটাই আসল কথা। কোনো দোষও নেই, হিসাবও নেই, কারণ আল্লাহ জানতেন তাঁর ন্যায়বিচার কত পূর্ণ আর তাঁর ফয়সালা কত সুন্দর। ছাড়টা দাঁড়িয়ে আছে মানুষটি সম্পর্কে আল্লাহর জ্ঞানের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not His in This World Only",
+          "bn": "শুধু দুনিয়ার জন্য নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di follows the verse with a warning against a misreading: do not suppose this was Sulayman's in this world and not in the next; in the Hereafter he has great good. Ibn Kathir makes the same move. Having told what He gave Sulayman in this world, Allah points out that he will also have a great share with Him on the Day of Resurrection, and Ibn Kathir reads 38:40 as that pointer. In both commentators, the gift without account and the promise that follows it belong together.",
+            "bn": "সা'দী আয়াতের পরেই একটি ভুল বোঝা থেকে সাবধান করেন: মনে করো না এ সবকিছু সুলাইমান (আঃ)-এর কেবল দুনিয়ার জন্য, আখিরাতের জন্য নয়। বরং আখিরাতে তাঁর জন্য আছে বিরাট কল্যাণ। ইবন কাসীরও একই দিকে যান। দুনিয়ায় সুলাইমান (আঃ)-কে কী দিয়েছেন, তা বলার পর আল্লাহ জানিয়ে দেন যে কিয়ামতের দিন তাঁর কাছে সুলাইমানের বড় অংশ আছে। ইবন কাসীর ৩৮:৪০ আয়াতকে সেই ইঙ্গিত হিসেবেই পড়েন। দুই তাফসীরকারের কাছেই হিসাবহীন দান আর তার পরের প্রতিশ্রুতি একসঙ্গে চলে।"
+          },
+          {
+            "en": "Al-Qurtubi, writing on 38:35, uses al-Hasan's saying to answer a report about when Sulayman (AS) enters Paradise, which he traces to the author of al-Qut. He calls it a hadith with no basis and argues from the verses themselves: Allah's gift here carries no liability, since it comes by way of grace, and 38:40 promises him nearness and a good return. The report is mentioned here only as one that al-Qurtubi rejects, and its content is not repeated or relied on.",
+            "bn": "কুরতুবী ৩৮:৩৫-এর আলোচনায় হাসানের উক্তি দিয়ে একটি বর্ণনার জবাব দেন। বর্ণনাটি সুলাইমান (আঃ) কখন জান্নাতে প্রবেশ করবেন সে সম্পর্কে, আর কুরতুবী একে 'আল-কূত' গ্রন্থের লেখকের বরাতে উল্লেখ করেন। তিনি একে ভিত্তিহীন হাদীস বলেন, আর যুক্তি দেন আয়াত থেকেই। এখানে আল্লাহর দানে কোনো দায় নেই, কারণ তা এসেছে অনুগ্রহ হিসেবে। আর ৩৮:৪০ তাঁকে নৈকট্য ও উত্তম প্রত্যাবর্তনের প্রতিশ্রুতি দেয়। বর্ণনাটি এখানে শুধু কুরতুবীর প্রত্যাখ্যাত বর্ণনা হিসেবে উল্লেখ করা হলো। এর বিষয়বস্তু পুনরাবৃত্তি করা হলো না, এর উপর নির্ভরও করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken to One Prophet Alone",
+          "bn": "কেবল একজন নবীকে বলা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's gloss is strong: whatever you do is permitted to you; judge as you will, and it is right. It has to be read for whom it was said. The Muyassar's gloss ends on laka ya Sulayman, yours, O Sulayman. The address is to one prophet, after a prayer for a kingdom that would suit no one after him, and as-Sa'di grounds the freedom in Allah's knowledge of that prophet's justice. No ruler, official or head of a household today can claim that knowledge about himself.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা জোরালো: তুমি যা-ই করো, তোমার জন্য তা বৈধ; যেভাবে ইচ্ছা ফয়সালা করো, তা-ই সঠিক। কথাটা কাকে বলা হয়েছে, তা মাথায় রেখে পড়তে হবে। মুয়াসসারের ব্যাখ্যা শেষ হয় লাকা ইয়া সুলাইমান দিয়ে: এ তোমার জন্য, হে সুলাইমান। সম্বোধন একজন নবীর প্রতি, এমন দোয়ার পরে, যেখানে তিনি চেয়েছিলেন তাঁর পরে আর কারও জন্য শোভা পায় না এমন রাজত্ব। আর সা'দী এ স্বাধীনতার ভিত্তি রাখেন সেই নবীর ন্যায়বিচার সম্পর্কে আল্লাহর জ্ঞানের উপর। আজকের কোনো শাসক, কর্মকর্তা বা পরিবারের কর্তা নিজের সম্পর্কে সে জ্ঞানের দাবি করতে পারে না।"
+          },
+          {
+            "en": "So this must be said plainly. The verse grants an unaccounted hand to Sulayman (AS) alone, by Allah's word, and licenses no ruler or person today to give or withhold as if no one will ask. The reflection on 38:26 has already set Dawud's charge, judge between people with truth, beside such power. The devils freed or kept in bonds are described only as the text describes them, subjected to one prophet; the verse licenses nothing against any living person or community.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। হিসাবহীন হাতের অনুমতি আল্লাহর কথায় দেওয়া হয়েছে কেবল সুলাইমান (আঃ)-কে। আজকের কোনো শাসক বা কোনো মানুষকে এ আয়াত এমনভাবে দেওয়ার বা আটকে রাখার অনুমতি দেয় না, যেন কেউ জিজ্ঞেস করবে না। ৩৮:২৬ আয়াতের আলোচনায় আগেই দেখা গেছে, এমন ক্ষমতার পাশে দাউদ (আঃ)-কে বলা হয়েছিল মানুষের মধ্যে সত্য দিয়ে ফয়সালা করতে। আর যে শয়তানদের মুক্ত করা বা শিকলে রাখার কথা এসেছে, আয়াত কেবল তাদের কথাই বলে, যারা একজন নবীর বশে ছিল। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked How We Gave",
+          "bn": "কীভাবে দিলাম, সে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse says hadha 'ata'una before it says anything about Sulayman's freedom. Before the kingdom is his to use, it is Allah's to name as a gift. That order holds for every reader. What anyone holds, a wage, a house, a voice in other people's affairs, comes under the same first word. What does not carry over is the last phrase. The latitude of bi-ghayri hisab was spoken to one prophet; for everyone else, al-Hasan's saying stands, and every blessing comes with something to answer for.",
+            "bn": "সুলাইমান (আঃ)-এর স্বাধীনতার কথা বলার আগে আয়াত বলে: হাযা আতাউনা, এ আমার দান। রাজত্ব তাঁর ব্যবহারের জিনিস হওয়ার আগে তা আল্লাহর দান, আর আল্লাহই তা বলে দেন। এই ক্রম প্রত্যেক পাঠকের বেলায় খাটে। যার হাতে যা আছে, বেতন, বাড়ি, অন্যের ব্যাপারে কিছু বলার অধিকার, সবই পড়ে সেই প্রথম কথার আওতায়। যা খাটে না, তা শেষ বাক্যাংশ। বিগাইরি হিসাবের ছাড় দেওয়া হয়েছিল একজন নবীকে। বাকি সবার জন্য হাসানের কথাই খাটে: প্রতিটি নিয়ামতের সঙ্গে জবাবদিহির কিছু থাকে।"
+          },
+          {
+            "en": "The verb carries a second lesson. Read from al-minna, a favour, as al-Qurtubi explains it, fa-mnun shares its root with al-mann in 2:264: do not invalidate your charities with reminders or injury. Sulayman was told to bestow favour; the believers are told not to spoil their giving by holding it over others. Giving and holding back are both choices made with what was given, and for us both are asked about. The question is whether we give as people who received, and hold back as people who will be asked.",
+            "bn": "ক্রিয়াটি আরেকটি শিক্ষাও বহন করে। কুরতুবীর ব্যাখ্যামতো আল-মিন্নাহ, অর্থাৎ অনুগ্রহ থেকে পড়লে ফামনুন আর ২:২৬৪ আয়াতের আল-মান্ন একই ধাতুর। সেখানে বলা হয়েছে: খোঁটা দিয়ে আর কষ্ট দিয়ে তোমাদের দান-সদকা নষ্ট করো না। সুলাইমান (আঃ)-কে বলা হলো অনুগ্রহ করতে, আর মুমিনদের বলা হলো দান করে খোঁটা দিয়ে তা নষ্ট না করতে। দেওয়া আর না দেওয়া, দুটোই পাওয়া জিনিস নিয়ে নেওয়া সিদ্ধান্ত, আর আমাদের দুটোরই জবাব দিতে হবে। প্রশ্ন হলো, আমরা কি দিই পাওয়া মানুষের মতো, আর আটকে রাখি এমন মানুষের মতো, যাকে জিজ্ঞেস করা হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "38:41": {
     "sections": [
       {

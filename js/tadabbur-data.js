@@ -52449,6 +52449,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah will not treat those who believe and do good like those who corrupt, so live as someone whose deeds will be told apart, even where no one else sees them.",
     "lessonBn": "যারা ঈমান আনে আর ভালো কাজ করে, আল্লাহ তাদের বিপর্যয়কারীদের মতো গণ্য করবেন না। তাই এমনভাবে চলুন যেন আপনার আমলের হিসাব আলাদা করে হবে, যেখানে কেউ দেখে না সেখানেও।"
+  },
+  "38:39": {
+    "reflectionEn": "A king has just been given more than anyone after him would hold: the wind at his command, builders and divers from among the jinn, others bound in fetters. Then one sentence gathers it all up: this is Our gift. Before it is his power, it is a gift, and the Giver says so first. Then comes the freedom: grant or withhold, without account. That freedom was spoken to one prophet. What I hold, a wage, a home, a say over other people, comes under the first word and not the last. It is a gift, and I will be asked how I gave from it and how I held it back. When I give, do I remember whose it was? When I refuse, could I explain it to Him?",
+    "reflectionBn": "এক বাদশাহকে এইমাত্র এমন কিছু দেওয়া হয়েছে, যা তাঁর পরে আর কেউ পাবে না। বাতাস চলে তাঁর হুকুমে, জিনদের মধ্যে আছে নির্মাতা আর ডুবুরি, আরও কিছু আছে শিকলে বাঁধা। তারপর একটি বাক্য সবকিছু এক জায়গায় জড়ো করে: এ আমার দান। ক্ষমতা হওয়ার আগে এটা দান, আর দাতা নিজেই সে কথা আগে বলে দেন। এরপর আসে স্বাধীনতা: দাও বা রেখে দাও, কোনো হিসাব নেই। এ স্বাধীনতার কথা বলা হয়েছিল একজন নবীকে। আমার হাতে যা আছে, বেতন, ঘর, অন্যদের ব্যাপারে কিছু বলার অধিকার, তা পড়ে প্রথম কথাটার আওতায়, শেষ কথাটার নয়। এটা দান। আমাকে জিজ্ঞেস করা হবে, এ থেকে কীভাবে দিয়েছি আর কীভাবে আটকে রেখেছি। দেওয়ার সময় কি মনে রাখি জিনিসটা কার ছিল? আর না দেওয়ার সময় কারণটা কি তাঁর সামনে বলতে পারব?",
+    "pointsEn": [
+      "Which of the things I call mine would I describe differently if I began with the words: this is His gift?",
+      "The last time I gave something, did I give to be thanked, or because it was never mine to keep?",
+      "When I hold something back from someone, is my reason one I could explain to Allah?",
+      "Over whom do I hold a small authority, at home or at work, and do I act as though no one will ever ask me about it?",
+      "If I were told there would be no reckoning, what would I do differently, and what does that say about what I do now?"
+    ],
+    "pointsBn": [
+      "যেসব জিনিসকে আমি নিজের বলি, 'এ তাঁর দান' কথাটা দিয়ে শুরু করলে তার কোনটার বর্ণনা বদলে যেত?",
+      "শেষবার যখন কিছু দিয়েছি, ধন্যবাদ পাওয়ার আশায় দিয়েছি, নাকি এজন্য যে জিনিসটা কখনো আমার আঁকড়ে রাখার জন্য ছিল না?",
+      "কাউকে কিছু না দিলে আমার যে কারণ, তা কি আল্লাহর সামনে বলার মতো?",
+      "ঘরে বা কাজের জায়গায় কাদের উপর আমার সামান্য কর্তৃত্ব আছে? সেখানে কি আমি এমনভাবে চলি, যেন কেউ কোনোদিন জিজ্ঞেস করবে না?",
+      "যদি বলা হতো কোনো হিসাব হবে না, আমি কী কী অন্যভাবে করতাম? আর তা থেকে আমার আজকের চলাফেরা সম্পর্কে কী বোঝা যায়?"
+    ],
+    "lessonEn": "Whatever you hold is Allah's gift first; give from it and hold it back as one who will be asked, since only one prophet was told he would not be.",
+    "lessonBn": "আপনার হাতে যা আছে, তা সবার আগে আল্লাহর দান। তা থেকে দিন বা রেখে দিন এমনভাবে, যেন জিজ্ঞেস করা হবে। হিসাব থেকে ছাড়ের কথা বলা হয়েছিল কেবল একজন নবীকে।"
   }
 };
 
