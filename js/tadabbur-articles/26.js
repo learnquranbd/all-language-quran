@@ -303,6 +303,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sign Held Back",
+          "bn": "যে নিদর্শন আটকে রাখা হলো"
+        },
+        "p": [
+          {
+            "en": "In nasha' nunazzil 'alayhim mina s-sama'i ayatan fa-zallat a'naquhum laha khadi'in: if We willed, We could send down on them from the sky a sign, and their necks would stay bowed before it. Eleven Arabic words, a condition and its result, and no third clause saying the sign was sent. The verse comes straight after 26:3, which is read in its own place, and as-Sa'di opens his comment with wa-li-hadha qala, and for this reason He said, tying the two together.",
+            "bn": "ইন নাশা' নুনাযযিল আলাইহিম মিনাস সামাই আয়াতান ফাযাল্লাত আ'নাকুহুম লাহা খাদিঈন: আমি চাইলে আকাশ থেকে তাদের উপর এমন নিদর্শন নামাতে পারতাম, যার সামনে তাদের ঘাড় নুয়েই থাকত। আরবিতে মোট ১১টি শব্দ। প্রথমে শর্ত, তারপর তার ফল। নিদর্শনটা যে পাঠানো হয়েছিল, এমন কোনো তৃতীয় কথা নেই। আয়াতটি এসেছে ঠিক ২৬:৩-এর পরে, যার আলোচনা তার নিজের জায়গায় আছে। সা'দী তাঁর ব্যাখ্যা শুরু করেন ওয়া লিহাযা কালা দিয়ে, অর্থাৎ এ কারণেই তিনি বললেন। এভাবে তিনি দুটি আয়াতকে এক সুতোয় বাঁধেন।"
+          },
+          {
+            "en": "Ibn Kathir's reading has already been met at 26:3 and 26:6, so a sentence will do: had He willed, He would have sent a sign compelling them to faith by force, but He does not, because He wants from no one anything but faith chosen freely, and he cites 10:99, 11:118 and 11:119. What follows builds on the other commentators: what kind of sign is meant, why forced knowledge is not the knowledge asked for, what the humbling would look like, and whose necks the verse has in view.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা ২৬:৩ ও ২৬:৬-এর আলোচনায় আগেই এসেছে, তাই এখানে এক বাক্যই যথেষ্ট। আল্লাহ চাইলে এমন নিদর্শন পাঠাতেন যা তাদের জোর করে ঈমানে টেনে আনত, কিন্তু তিনি তা করেন না। কারণ, ইবন কাসীরের ভাষায়, আল্লাহ কারও কাছে স্বেচ্ছায় আনা ঈমান ছাড়া আর কিছু চান না। এর সমর্থনে তিনি ১০:৯৯ এবং ১১:১১৮ ও ১১:১১৯ উল্লেখ করেন। এরপরের আলোচনা অন্য তাফসীরকারদের কথার উপর দাঁড়িয়ে। নিদর্শনটা কেমন, জোর করে চাপানো জ্ঞান কেন কাঙ্ক্ষিত জ্ঞান নয়, সেই অবনত হওয়া দেখতে কেমন হতো, আর আয়াতে কাদের ঘাড়ের কথা বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brilliant, Frightening, or Demanded",
+          "bn": "উজ্জ্বল, ভীতিকর, নাকি দাবি করা"
+        },
+        "p": [
+          {
+            "en": "The commentators do not draw the sign the same way. Al-Qurtubi calls it mu'jiza zahira wa-qudra bahira, a manifest miracle and a dazzling display of power. Al-Muyassar calls it mu'jiza mukhawwifa, a miracle that frightens, one that would tulji'uhum ila l-iman, drive them into faith with nowhere else to go. As-Sa'di narrows it another way: min ayat al-iqtirah, one of the signs of demand, the kind the deniers themselves proposed. One commentator stresses its brilliance, one its terror, and one the fact that it was asked for.",
+            "bn": "নিদর্শনটার ছবি তাফসীরকারেরা একভাবে আঁকেন না। কুরতুবী একে বলেন মু'জিযা যাহিরা ওয়া কুদরা বাহিরা, অর্থাৎ প্রকাশ্য মু'জিযা আর চোখ ধাঁধানো কুদরত। মুয়াসসারের ভাষায় এটি মু'জিযা মুখাওয়িফা, ভয় ধরানো মু'জিযা, যা তাদের ঈমানের দিকে ঠেলে দিত, অন্য কোনো আশ্রয় রাখত না। সা'দী একে অন্যভাবে চিহ্নিত করেন: আয়াতুল ইকতিরাহ, মানে সেই নিদর্শন যা অস্বীকারকারীরা নিজেরাই দাবি করেছিল। একজন জোর দেন এর ঔজ্জ্বল্যে, একজন এর ভয়াবহতায়, আর একজন এই কথায় যে এটা তাদেরই চেয়ে নেওয়া।"
+          },
+          {
+            "en": "Al-Muyassar names the audience as al-mukadhdhibin min qawmika, the deniers among your own people, and al-Qurtubi says al-murad Quraysh, Quraysh is meant and no one else. The verse describes what it describes, those deniers and the sign they asked for, and it licenses nothing against any living person or community. None of the fetched commentaries attaches a hadith or an occasion of revelation to this verse, and none is brought in here. The verse is read from its words and its neighbours.",
+            "bn": "মুয়াসসার শ্রোতাদের চিনিয়ে দেন আল-মুকাযযিবীন মিন কাওমিকা বলে, অর্থাৎ আপনার নিজের কওমের অস্বীকারকারীরা। কুরতুবী বলেন আল-মুরাদ কুরাইশ: উদ্দেশ্য কুরাইশ, অন্য কেউ নয়। আয়াতটি সেই অস্বীকারকারীদের আর তাদের চেয়ে নেওয়া নিদর্শনের কথাই বলে, এর বেশি কিছু নয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল জুড়ে দেয়নি, তাই এখানেও কিছু আনা হয়নি। আয়াতটি পড়া হচ্ছে তার নিজের শব্দ আর আশপাশের আয়াতের আলোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge Forced, Knowledge Reached",
+          "bn": "চাপানো জ্ঞান আর অর্জিত জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives his reason in terms of knowledge rather than will. Such a sign, he says, would make their ma'arif, what they come to know, daruriyya: necessary, imposed on the mind without any reasoning of their own. Wa-lakin sabaqa l-qada'u bi-an takuna l-ma'arifu nazariyya: but the decree went before, that this knowledge be reached by looking and reflecting. The verse's own condition already grants the power; al-Qurtubi's sentence explains the withholding as a matter of which kind of knowing was decreed, the kind a person arrives at.",
+            "bn": "কুরতুবী কারণটা ব্যাখ্যা করেন ইচ্ছার ভাষায় নয়, জ্ঞানের ভাষায়। তাঁর মতে এমন নিদর্শন এলে তাদের জানাটা হয়ে যেত দারূরী, মানে এমন জ্ঞান যা নিজের কোনো চিন্তা ছাড়াই মনের উপর চেপে বসে। তারপর তিনি বলেন: ওয়া লাকিন সাবাকাল কাদাউ বিআন তাকূনাল মাআরিফু নাযারিয়্যা। কিন্তু তাকদীর আগেই স্থির হয়ে আছে যে এই জ্ঞান আসবে দেখে, ভেবে, বিচার করে। ক্ষমতা যে আছে, তা আয়াতের শর্তেই স্বীকৃত। কুরতুবীর বাক্য বুঝিয়ে দেয়, নিদর্শন আটকে রাখার কারণ কোন ধরনের জানা নির্ধারিত হয়েছে তা-ই। সেটা এমন জানা, যেখানে মানুষ নিজে পৌঁছায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing al-Qurtubi, carries the thought a step further: 'Acceptance of self-evident things is a natural and involuntary phenomenon which lacks the quality of deliberate obedience.' That is why a forced bow would be worth so little. A person who sees what cannot be denied and gives way has done what anyone in his place would do. Reflection leaves room for the decision that the overwhelming sign would have taken away, and the decision is where obedience lives.",
+            "bn": "মাআরিফুল কুরআন কুরতুবীর বরাতে কথাটা আরেক ধাপ এগিয়ে নেয়। স্বতঃসিদ্ধ জিনিস মেনে নেওয়া স্বভাবগত ও অনিচ্ছাকৃত ব্যাপার। তাতে জেনেবুঝে আনুগত্যের গুণ থাকে না। এ কারণেই জোর করে মাথা নোয়ানোর দাম এত কম। যা অস্বীকার করার উপায় নেই, তা দেখে কেউ মেনে নিলে সে শুধু তা-ই করল যা তার জায়গায় যে কেউ করত। চিন্তা ও বিবেচনা সিদ্ধান্তের জন্য জায়গা খোলা রাখে। প্রবল নিদর্শন সেই জায়গাটুকু কেড়ে নিত। আর আনুগত্যের আসল ঠিকানা ওই সিদ্ধান্তেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Belief No Longer Profits",
+          "bn": "দেরিতে আসা ঈমানের দাম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's reason runs along a third line. After glossing the verse he adds: wa-lakin la hajata ila dhalik, wa-la maslahata fihi, but there is no need for that and no benefit in it. At that moment, he explains, faith would be ghayr nafi', of no use to the person who holds it, because the faith that benefits is al-iman bi-l-ghayb, belief in the unseen. He cites 6:158 for this. On his reading the sign would not fail to produce belief; it would produce a belief that no longer counts.",
+            "bn": "সা'দীর যুক্তি চলে তৃতীয় এক পথে। আয়াতের ব্যাখ্যার পর তিনি যোগ করেন: ওয়া লাকিন লা হাজাতা ইলা যালিক, ওয়া লা মাসলাহাতা ফীহি। কিন্তু এর কোনো প্রয়োজন নেই, এতে কোনো কল্যাণও নেই। তাঁর ব্যাখ্যায়, সেই মুহূর্তের ঈমান হতো গাইরু নাফি', অর্থাৎ ঈমানদারের কোনো কাজেই আসত না। কারণ যে ঈমান উপকারে আসে, তা হলো আল-ঈমান বিল-গাইব, না দেখা বিষয়ে বিশ্বাস। এর দলিল হিসেবে তিনি ৬:১৫৮ উল্লেখ করেন। তাঁর পাঠে নিদর্শনটা বিশ্বাস জাগাতে ব্যর্থ হতো না। বরং এমন বিশ্বাস জাগাত, যার আর কোনো হিসাব থাকে না।"
+          },
+          {
+            "en": "Al-Muyassar uses nearly the same formula and adds one word: fa-inna l-imana n-nafi'a huwa l-imanu bi-l-ghaybi ikhtiyaran, the faith that benefits is faith in the unseen, by choice. Before that it states plainly, wa-lakinnana lam nasha' dhalik, but We did not will that. Set side by side, the reasons come from different directions. Ibn Kathir speaks of what God wants, al-Qurtubi of the kind of knowledge He decreed, and as-Sa'di and al-Muyassar of what faith is worth once nothing is left unseen.",
+            "bn": "মুয়াসসার প্রায় একই সূত্র ব্যবহার করে, সঙ্গে একটি শব্দ জুড়ে দেয়: ফাইন্নাল ঈমানান নাফিআ হুওয়াল ঈমানু বিল-গাইবি ইখতিয়ারান। অর্থাৎ উপকারী ঈমান হলো না দেখা বিষয়ে বিশ্বাস, নিজের ইচ্ছায়। তার আগে মুয়াসসার সোজাসুজি বলে: ওয়া লাকিন্নানা লাম নাশা' যালিক, কিন্তু আমি তা চাইনি। পাশাপাশি রাখলে দেখা যায়, কারণগুলো আসছে ভিন্ন ভিন্ন দিক থেকে। ইবন কাসীর বলেন আল্লাহ কী চান সে কথা। কুরতুবী বলেন তিনি কোন ধরনের জ্ঞান নির্ধারণ করেছেন। আর সা'দী ও মুয়াসসার বলেন, সবকিছু চোখের সামনে এসে গেলে ঈমানের দাম কী থাকে।"
+          },
+          {
+            "en": "The verse itself states only the condition and its result. It is the commentators who supply the reason, each from his own side, and their wording is kept here rather than one being chosen over the others. What they share is simpler than what divides them. Each reads the sign that would bend every neck as one that was not sent, and each ties the withholding to a faith or a knowledge that a person reaches for himself, by looking, by choosing, by trusting what he has not seen, rather than one pressed on him from the sky.",
+            "bn": "আয়াত নিজে শুধু শর্ত আর তার ফলটুকু বলে। কারণ জোগান তাফসীরকারেরা, প্রত্যেকে নিজের দিক থেকে। এখানে কারও একজনের কথা বেছে নেওয়া হয়নি, প্রত্যেকের ভাষাই রাখা হয়েছে। তাঁদের অমিলের চেয়ে মিলটা সহজ। প্রত্যেকের পাঠেই যে নিদর্শন সব ঘাড় নুইয়ে দিত, তা পাঠানো হয়নি। আর প্রত্যেকেই না পাঠানোর কারণ বাঁধেন এমন ঈমান বা জ্ঞানের সঙ্গে, যেখানে মানুষ নিজে পৌঁছায়। দেখে ভেবে পৌঁছায়, বেছে নিয়ে পৌঁছায়, না দেখা বিষয়ে আস্থা রেখে পৌঁছায়। আকাশ থেকে নেমে এসে তা তার উপর চেপে বসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One Neck Turned Away",
+          "bn": "একটি ঘাড়ও ফিরত না"
+        },
+        "p": [
+          {
+            "en": "What would the humbling have looked like? Qatada, in both at-Tabari and al-Baghawi, answers with an image: had God willed, He would have sent down a sign by which they would be abased, fa-la yalwi ahadun 'unuqahu ila ma'siyati llah, so that not one of them would turn his neck towards disobeying God. Ibn Jurayj, in the same two books, says it without the image: God would have shown them amran min amrihi, a matter of His, after which not one of them would commit an act of disobedience.",
+            "bn": "সেই অবনত হওয়া দেখতে কেমন হতো? তাবারী ও বাগাভী দুজনের কিতাবেই কাতাদা উত্তর দেন ছবি এঁকে। আল্লাহ চাইলে এমন নিদর্শন নামাতেন যাতে তারা লাঞ্ছিত হয়ে যেত, ফালা ইয়ালউই আহাদুন উনুকাহু ইলা মা'সিয়াতিল্লাহ। অর্থাৎ তাদের কেউ আল্লাহর নাফরমানির দিকে নিজের ঘাড়টুকুও ঘোরাত না। ইবন জুরাইজ একই দুই কিতাবে কথাটা বলেন ছবি ছাড়া। আল্লাহ তাদের দেখাতেন আমরান মিন আমরিহি, তাঁর নিজের এক বিষয়, যার পর তাদের কেউ আর একটিও নাফরমানি করত না।"
+          },
+          {
+            "en": "At-Tabari adds two short glosses. From Ibn 'Abbas he carries mulqina a'naqahum, casting down their necks. From Ibn Zayd he carries a definition: al-khadi' adh-dhalil, the one who is khadi' is the one brought low. Together they give a picture of heads hanging and wills with nothing left to say. Read beside al-Qurtubi and as-Sa'di, the 'not one of them would disobey' of Qatada and Ibn Jurayj describes an obedience with the choosing taken out of it, total, permanent, and empty of the decision that gives obedience its worth.",
+            "bn": "তাবারী আরও দুটি ছোট ব্যাখ্যা যোগ করেন। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন মুলকীনা আ'নাকাহুম, অর্থাৎ ঘাড় নামিয়ে ফেলে রাখা অবস্থায়। ইবন যায়দ থেকে আনেন একটি সংজ্ঞা: আল-খাদি' আয-যালীল, খাদি' মানে যে লাঞ্ছিত, নিচু হয়ে গেছে। দুটো মিলিয়ে ছবিটা দাঁড়ায় এমন: মাথা ঝুলে আছে, ইচ্ছার আর বলার কিছু নেই। কুরতুবী ও সা'দীর কথার পাশে রাখলে কাতাদা ও ইবন জুরাইজের 'কেউ আর নাফরমানি করত না' কথাটার অর্থ পরিষ্কার হয়। সেটা এমন আনুগত্য, যা থেকে বেছে নেওয়ার অংশটুকু তুলে ফেলা হয়েছে। পূর্ণ, স্থায়ী, অথচ যে সিদ্ধান্ত আনুগত্যকে মূল্য দেয়, তা থেকে শূন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Necks, Chiefs, or Crowds",
+          "bn": "ঘাড়, নেতা, নাকি দল"
+        },
+        "p": [
+          {
+            "en": "The word a'naquhum, their necks, was read three ways. The first takes the necks as the men's own. At-Tabari reports Mujahid this way, through Ibn Jurayj: fa-zallu khadi'atan a'naquhum laha, they would remain with their necks bowed to it. The second takes a'naq to mean chiefs and great men. Al-Qurtubi and al-Baghawi both give this to Mujahid, in al-Qurtubi's wording a'naquhum kubara'uhum, their necks are their great ones, while at-Tabari assigns it only to unnamed others. An-Nahhas, in al-Qurtubi, says the usage is known in the language.",
+            "bn": "আ'নাকুহুম, তাদের ঘাড়, শব্দটির তিনটি পাঠ পাওয়া যায়। প্রথম পাঠে ঘাড় মানে মানুষগুলোর নিজেদের ঘাড়। তাবারী ইবন জুরাইজের সূত্রে মুজাহিদের কথা এভাবেই আনেন: ফাযাল্লূ খাদিআতান আ'নাকুহুম লাহা, তারা থেকে যেত, ঘাড় তার সামনে নোয়ানো। দ্বিতীয় পাঠে আ'নাক মানে নেতা ও বড় মানুষেরা। কুরতুবী ও বাগাভী দুজনেই এ মত মুজাহিদের বলে উল্লেখ করেন। কুরতুবীর ভাষায়: আ'নাকুহুম কুবারাউহুম, তাদের ঘাড় মানে তাদের বড়রা। অথচ তাবারী এ মত দেন শুধু নাম না জানানো 'অন্যদের' নামে। কুরতুবীর কিতাবে নাহহাস বলেন, ভাষায় এই ব্যবহার পরিচিত।"
+          },
+          {
+            "en": "The third takes a'naq as groups. Al-Qurtubi gives it to Abu Zayd and al-Akhfash, and al-Baghawi cites the phrase ja'a l-qawmu 'unuqan 'unuqan, the people came in bands. Al-Qurtubi's text shows the overlap: the same phrase, ja'ani 'unuqun mina n-nas, is glossed by an-Nahhas as heads among the people and by Abu Zayd and al-Akhfash as a band of people. So Mujahid is reported in two directions, one in at-Tabari's chain and one in al-Qurtubi and al-Baghawi, and both reports stand here side by side.",
+            "bn": "তৃতীয় পাঠে আ'নাক মানে দল। কুরতুবী এ মত আবু যায়দ ও আখফাশের বলে উল্লেখ করেন। বাগাভী উদাহরণ আনেন জাআল কাওমু উনুকান উনুকান, লোকেরা দলে দলে এল। কুরতুবীর লেখায় একটা লক্ষ করার মতো মিল আছে। জাআনী উনুকুন মিনান নাস, এই একই বাক্যকে নাহহাস ব্যাখ্যা করেন লোকদের মধ্যকার নেতারা বলে, আর আবু যায়দ ও আখফাশ ব্যাখ্যা করেন একদল লোক বলে। ফলে মুজাহিদের মত দুই দিকে বর্ণিত হয়েছে। একটি তাবারীর সনদে, অন্যটি কুরতুবী ও বাগাভীর কিতাবে। এখানে দুটোই পাশাপাশি রাখা হলো।"
+          },
+          {
+            "en": "At-Tabari then gives his own verdict, and he gives it for the first side. Awla l-aqwal bi-s-sawab, the most correct of the views, and the view most like what the interpreters said, is that the necks are the necks of the men, and that the sense is: their necks would remain abased before the sign God sends down on them from the sky. He does not strike out the other readings as impossible; he ranks them below his choice, and argues for his ranking from the way Arabic is used.",
+            "bn": "এরপর তাবারী নিজের রায় দেন, আর তা প্রথম পাঠের পক্ষে। তাঁর ভাষায় আওলাল আকওয়ালি বিস-সাওয়াব: মতগুলোর মধ্যে সবচেয়ে সঠিক, আর মুফাসসিরদের কথার সবচেয়ে কাছাকাছি হলো এই যে, ঘাড় মানে মানুষগুলোরই ঘাড়। অর্থ দাঁড়ায়, আল্লাহ আকাশ থেকে যে নিদর্শন নামাবেন, তার সামনে তাদের ঘাড় লাঞ্ছিত হয়ে নুয়ে থাকত। অন্য পাঠগুলোকে তিনি অসম্ভব বলে বাতিল করেন না। শুধু এটির নিচে স্থান দেন। আর নিজের এই বিচারের পক্ষে যুক্তি আনেন আরবি ভাষার ব্যবহার থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Humility First Shows",
+          "bn": "বিনয় প্রথম ফোটে ঘাড়ে"
+        },
+        "p": [
+          {
+            "en": "His argument runs through a line of Jarir: ara marra s-sinina akhadhna minni, I see the passing of years has taken from me, where the verb agrees with the years and not with their passing. Drop marra and the line still says what it said. In the same way, khadi'in is a report about the hum, them, in a'naquhum. Drop a'naq and the verse still reads fa-zallu laha khadi'in, they would remain bowed to it. For, at-Tabari says, when men are abased their necks are abased, and when their necks are abased, they are.",
+            "bn": "তাঁর যুক্তি চলে কবি জারীরের এক চরণ ধরে: আরা মাররাস সিনীনা আখাযনা মিন্নী, দেখি, বছরের পর বছর পেরিয়ে যাওয়া আমার কাছ থেকে কেড়ে নিয়েছে। এখানে ক্রিয়া মিলেছে বছরগুলোর সঙ্গে, পেরিয়ে যাওয়ার সঙ্গে নয়। 'পেরিয়ে যাওয়া' শব্দটা বাদ দিলেও চরণের অর্থ বদলায় না। তাবারীর মতে খাদিঈন শব্দটাও তেমনি আ'নাকুহুম-এর ভেতরের 'হুম', অর্থাৎ 'তারা', সম্পর্কে খবর দিচ্ছে। আ'নাক বাদ দিলেও আয়াত দাঁড়ায় ফাযাল্লূ লাহা খাদিঈন, তারা তার সামনে নত হয়ে থাকত। কারণ, তাবারী বলেন, মানুষ লাঞ্ছিত হলে তার ঘাড়ও লাঞ্ছিত হয়, আর ঘাড় লাঞ্ছিত হলে মানুষটাই লাঞ্ছিত হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an cites az-Zamakhshari for the same conclusion from the side of the body. The ones in submission are the disbelievers themselves, but the act is attributed to their necks 'so that the initial object of submission is pinpointed, because yielding or bowing in humility initially appears on the neck.' Al-Baghawi records a related view: the neck stands for the whole body, as the hands are in dhalika bima qaddamat yadak, 22:10, and as the neck is in alzamnahu ta'irahu fi 'unuqih, 17:13.",
+            "bn": "মাআরিফুল কুরআন যামাখশারীর বরাতে একই সিদ্ধান্তে পৌঁছায় শরীরের দিক থেকে। নত হওয়া মানুষগুলো আসলে অস্বীকারকারীরা নিজেরাই। তবু কাজটা জুড়ে দেওয়া হয়েছে তাদের ঘাড়ের সঙ্গে, যাতে নত হওয়ার প্রথম জায়গাটা চিহ্নিত হয়। কারণ বিনয়ে নুয়ে পড়ার চিহ্ন প্রথম ফুটে ওঠে ঘাড়ে। বাগাভী কাছাকাছি আরেকটি মত উল্লেখ করেন। পুরো দেহকে বোঝাতে ঘাড়ের নাম নেওয়া হয়েছে, যেমন ২২:১০-এ যালিকা বিমা কাদ্দামাত ইয়াদাকা আয়াতে হাতের কথা বলে পুরো মানুষকে বোঝানো হয়েছে। তেমনি ১৭:১৩-এর আলযামনাহু তাইরাহু ফী উনুকিহি আয়াতে এসেছে ঘাড়ের কথা।"
+          },
+          {
+            "en": "The masculine khadi'in, where the feminine khadi'a might be expected after necks, drew more explanations, and they get one paragraph here. Al-Baghawi lists further views: that the owners of the necks are meant and the word for them dropped; that the adjective took the masculine from the masculine hum beside it; and that the form matches the verse-endings. Al-Qurtubi reports from 'Isa ibn 'Umar, followed by al-Mubarrad, that the two forms are equal here. He notes that the Basrans and al-Farra' reject al-Kisa'i's khadi'iha hum, and an-Nahhas says such an ellipsis occurs nowhere in speech.",
+            "bn": "ঘাড়ের পরে স্ত্রীলিঙ্গ খাদিআ আসার কথা, অথচ এসেছে পুংলিঙ্গ খাদিঈন। এ নিয়ে আরও কয়েকটি ব্যাখ্যা আছে, এখানে সেগুলো একটি অনুচ্ছেদেই থাকছে। বাগাভী আরও কয়েকটি মত তুলে ধরেন। এক মতে উদ্দেশ্য ঘাড়ের মালিকেরা, তাদের বোঝানো শব্দটি উহ্য রাখা হয়েছে। আরেক মতে পাশের পুংলিঙ্গ 'হুম' থেকে বিশেষণটি পুংলিঙ্গ রূপ নিয়েছে। আরেক মতে রূপটি আয়াতের শেষ ধ্বনির সঙ্গে মিল রাখার জন্য। কুরতুবী ঈসা ইবন উমর থেকে বর্ণনা করেন, আর মুবাররাদও তা গ্রহণ করেছেন, যে এখানে দুটি রূপই সমান। তিনি আরও জানান, কিসাঈর খাদিঈহা হুম ব্যাখ্যা বসরার ব্যাকরণবিদ ও ফাররা ভুল মনে করেন। আর নাহহাস বলেন, এমন উহ্য রাখা কোনো কথাতেই ঘটে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reminder Sent Instead",
+          "bn": "নিদর্শনের বদলে উপদেশ"
+        },
+        "p": [
+          {
+            "en": "The next verse, read here only for its contrast, says what does come: wa-ma ya'tihim min dhikrin mina r-Rahmani muhdathin illa kanu 'anhu mu'ridin, and no new reminder comes to them from the Most Merciful but they turn away from it. The two verses face each other. The sign that would bend every neck is held back; the reminder that can be refused keeps arriving. Ibn Kathir ends his note on 26:4 in the same direction: His proof stands over His creation through the sending of messengers and the sending down of books.",
+            "bn": "পরের আয়াতটি এখানে আনা হলো শুধু তুলনার জন্য। সে আয়াত বলে দেয় আসলে কী আসে: ওয়ামা ইয়া'তীহিম মিন যিকরিম মিনার রাহমানি মুহদাসিন ইল্লা কানূ আনহু মু'রিদীন। দয়াময়ের কাছ থেকে তাদের কাছে যখনই নতুন কোনো উপদেশ আসে, তারা তা থেকে মুখ ফিরিয়ে নেয়। দুটি আয়াত যেন মুখোমুখি দাঁড়িয়ে। যে নিদর্শন সব ঘাড় নুইয়ে দিত, তা আটকে রাখা হয়েছে। আর যে উপদেশ চাইলে ফিরিয়ে দেওয়া যায়, তা আসতেই থাকে। ইবন কাসীর ২৬:৪-এর আলোচনা শেষ করেন একই দিকে ইঙ্গিত করে। রাসূল পাঠিয়ে আর কিতাব নাযিল করে আল্লাহ তাঁর সৃষ্টির উপর নিজের প্রমাণ প্রতিষ্ঠা করেছেন।"
+          },
+          {
+            "en": "For a reader today, the verse takes away a familiar excuse. The wish for a sign so overwhelming that doubt becomes impossible is, on this verse, a wish for something God could grant and, in the commentators' reading, has not granted. What is offered instead is the Book and its reminders, which ask to be weighed and reflected on, and which can be turned from. The verses that follow carry this opening passage on to 26:9, which is read in its own place.",
+            "bn": "আজকের পাঠকের হাত থেকে আয়াতটি একটা চেনা অজুহাত কেড়ে নেয়। মন চায় এমন প্রবল নিদর্শন, যার পর সন্দেহের আর কোনো সুযোগ থাকবে না। এ আয়াত বলে, আল্লাহ চাইলে তা দিতে পারতেন। আর তাফসীরকারদের পাঠে, তিনি তা দেননি। তার বদলে দিয়েছেন কিতাব আর তার উপদেশ। সেগুলো চায় মানুষ ওজন করে দেখুক, ভেবে দেখুক। চাইলে সেগুলো থেকে মুখ ফেরানোও যায়। পরের আয়াতগুলো এই প্রারম্ভিক অংশটিকে ২৬:৯ পর্যন্ত নিয়ে যায়, যার আলোচনা তার নিজের জায়গায়।"
+          },
+          {
+            "en": "There is also an invitation in Qatada's image. A neck that never turns towards disobedience is what the forced sign would have produced in everyone at once. Read this way, the verse withholds the force and leaves the bowing itself to be reached slowly and by choice, through reminder after reminder. That bowing is never finished. It is chosen again each time a reminder comes, which is exactly what the deniers of 26:5 would not do.",
+            "bn": "কাতাদার ছবিটায় একটা আমন্ত্রণও লুকিয়ে আছে। যে ঘাড় কখনো নাফরমানির দিকে ফেরে না, জোর করা নিদর্শন এক নিমেষে সবার মধ্যে ঠিক সেটাই তৈরি করত। এভাবে পড়লে দেখা যায়, আয়াতটি জোরটুকু সরিয়ে রেখেছে। মাথা নোয়ানোটা রেখে দিয়েছে ধীরে ধীরে, নিজের ইচ্ছায়, একের পর এক উপদেশের ভেতর দিয়ে পৌঁছানোর জন্য। এই নোয়ানো কখনো শেষ হয় না। প্রতিবার নতুন উপদেশ এলে আবার তা বেছে নিতে হয়। ২৬:৫-এর অস্বীকারকারীরা ঠিক এ কাজটিই করেনি।"
+          }
+        ]
+      }
+    ]
+  },
   "26:6": {
     "sections": [
       {

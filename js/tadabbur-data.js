@@ -49851,6 +49851,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tell God plainly what you fear, even the old matter others hold against you; knowing He alone acts does not remove fear, but His answer lets you go forward with it.",
     "lessonBn": "যা নিয়ে ভয় পাচ্ছেন, আল্লাহকে তা খুলে বলুন, অন্যরা আপনার বিরুদ্ধে যে পুরনো বিষয় ধরে রেখেছে সেটাও। একমাত্র তিনিই সব করেন, এ জানা ভয় মুছে দেয় না, কিন্তু তাঁর জবাব ভয় সঙ্গে নিয়েই আপনাকে সামনে এগোতে দেয়।"
+  },
+  "26:4": {
+    "reflectionEn": "Eleven words say what God could do, and by stopping there they say what He has not done. One sign from the sky, and every neck in the crowd would bend and stay bent. No one would argue; no one would walk away. Yet the next verse shows what actually comes: a fresh reminder from the Most Merciful, which people are free to turn from, and do. So the bowing that counts is not the bowing of someone with no way out. It is a bowing I could refuse. That makes faith a decision I keep making, not a reflex. Am I waiting for a sign that would leave me no choice, while the reminder already in my hands goes unanswered?",
+    "reflectionBn": "এগারোটি শব্দে আল্লাহ জানিয়ে দেন তিনি কী করতে পারতেন। আর ওখানেই থেমে গিয়ে বুঝিয়ে দেন, কী তিনি করেননি। আকাশ থেকে একটিমাত্র নিদর্শন নামলেই ভিড়ের প্রতিটি ঘাড় নুয়ে পড়ত, আর নুয়েই থাকত। কেউ তর্ক করত না, কেউ মুখ ফিরিয়ে চলে যেত না। অথচ পরের আয়াতেই দেখা যায় আসলে কী আসে: দয়াময়ের কাছ থেকে নতুন নতুন উপদেশ। মানুষ চাইলে তা থেকে মুখ ফেরাতে পারে, আর ফেরায়ও। তাহলে যে মাথা নোয়ানো কাজে আসে, তা নিরুপায় মানুষের মাথা নোয়ানো নয়। সেটা এমন নোয়ানো, যা আমি চাইলে না-ও করতে পারতাম। তাই ঈমান আপনা-আপনি ঘটে যাওয়া কিছু নয়, বারবার নিতে থাকা এক সিদ্ধান্ত। আমি কি এমন নিদর্শনের অপেক্ষায় বসে আছি, যা আমার সামনে আর কোনো পথ খোলা রাখবে না? আর হাতে যে উপদেশ আছে, তার জবাব কি এখনো দিইনি?",
+    "pointsEn": [
+      "Is there a sign I keep telling myself would settle my doubts, and what have I done with the reminders I already have?",
+      "When I obey a command of God, is it a choice I own, or do I give way only when I feel I have no way out?",
+      "Do I turn to God mainly when something overwhelms me, and how long does that humility last once it lifts?",
+      "Have I tried to force someone I love into faith or practice, when God Himself chose not to force it?",
+      "Which reminder reached me this week, fresh, that I turned my face away from?"
+    ],
+    "pointsBn": [
+      "এমন কোনো নিদর্শনের কথা কি নিজেকে বারবার বলি, যা এলে আমার সব সন্দেহ মিটে যেত? আর যে উপদেশগুলো ইতিমধ্যে হাতে আছে, সেগুলো নিয়ে আমি কী করেছি?",
+      "আল্লাহর কোনো হুকুম মানার সময় সেটা কি আমার নিজের বেছে নেওয়া, নাকি কোনো উপায় না দেখলে তবেই মাথা নোয়াই?",
+      "আমি কি মূলত তখনই আল্লাহর দিকে ফিরি, যখন কিছু একটা আমাকে কাবু করে ফেলে? বিপদ কেটে গেলে সেই বিনয় কতদিন টেকে?",
+      "প্রিয় কাউকে কি জোর করে ঈমান বা আমলের পথে আনতে চেয়েছি, অথচ আল্লাহ নিজেই জোর না খাটানো বেছে নিয়েছেন?",
+      "এ সপ্তাহে কোন উপদেশ নতুন হয়ে আমার কাছে এসেছিল, আর আমি তা থেকে মুখ ফিরিয়ে নিয়েছি?"
+    ],
+    "lessonEn": "God could have forced every neck to bow, but the faith that counts is chosen; answer the reminders you already have rather than waiting for a sign that leaves no choice.",
+    "lessonBn": "আল্লাহ চাইলে প্রতিটি ঘাড় জোর করে নুইয়ে দিতে পারতেন, কিন্তু কাজে আসে বেছে নেওয়া ঈমান। কোনো উপায় না রাখা নিদর্শনের অপেক্ষা না করে, হাতে থাকা উপদেশগুলোর জবাব দিন।"
   }
 };
 
