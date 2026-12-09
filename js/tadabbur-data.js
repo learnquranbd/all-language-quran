@@ -49971,6 +49971,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pass on good without asking anything back, and when a path to your Lord is opened to you, take it freely, knowing every step profits you.",
     "lessonBn": "ভালো কথা পৌঁছে দিন বিনিময়ে কিছু না চেয়ে। আর রবের দিকে পথ খুলে গেলে স্বেচ্ছায় সে পথ ধরুন, কারণ প্রতিটি কদমের লাভ আপনারই।"
+  },
+  "26:64": {
+    "reflectionEn": "Three words sit between the parting of the sea and the rescue: and We brought the others near, there. The army had chosen its own chase. Yet the verse gives the approach to God. They were advancing, and they were being advanced, to the very spot where another people had just walked out of danger. Same water, same road, opposite ends. Some read the verb as brought near, some as gathered, some as destroyed, and on every reading the army ends at the water. An old line of poetry says that with each passing day and night, souls draw nearer to their appointed ends. So I too am being brought near to something. Every step closes a distance. What is mine closing on?",
+    "reflectionBn": "সমুদ্র ভাগ হওয়া আর উদ্ধারের মাঝখানে মাত্র তিনটি শব্দ: আর আমি অপর দলটিকে সেখানে কাছে এনে দিলাম। ধাওয়াটা সেনাদল নিজের ইচ্ছাতেই করেছিল। অথচ আয়াত এই এগিয়ে আসাকে আল্লাহর কাজ বলে। তারা এগোচ্ছিল, আবার তাদের এগিয়েও আনা হচ্ছিল, ঠিক সেই জায়গায়, যেখান দিয়ে একটু আগে আরেকটি জাতি বিপদ পার হয়ে বেরিয়ে গেছে। একই পানি, একই পথ, কিন্তু পরিণতি উল্টো। কেউ ক্রিয়াটির অর্থ করেন কাছে আনা, কেউ একত্র করা, কেউ ধ্বংস করা। যে অর্থই নিন, সেনাদলের পথ শেষ হয় পানির কাছে গিয়ে। পুরোনো এক কবিতার লাইন বলে, প্রতিটি দিন আর রাত পার হওয়ার সঙ্গে প্রাণগুলো নিজ নিজ নির্ধারিত সময়ের দিকে আরও কাছে সরে আসে। তাহলে আমাকেও কোনো কিছুর কাছে এনে দেওয়া হচ্ছে। প্রতিটি পদক্ষেপে দূরত্ব কমছে। আমারটা কিসের দিকে কমছে?",
+    "pointsEn": [
+      "When I press on with something I have already been warned against, do I notice that each step is also bringing me nearer to where it ends?",
+      "The same road carried one people to safety and another to ruin; what made the difference, and onto which road are my choices placing me?",
+      "Where in my life do I feel I am the one doing the chasing, when I may really be the one being led?",
+      "If every day and night brings me nearer to my appointed end, what would I stop, start or settle today?",
+      "Can I take the end of the pursuers as a warning to myself, without turning it into a verdict on someone I dislike?"
+    ],
+    "pointsBn": [
+      "যে কাজ থেকে আমাকে আগেই সাবধান করা হয়েছে, তাতে যখন জেদ করে এগিয়ে যাই, তখন কি খেয়াল করি যে প্রতিটি পদক্ষেপ আমাকে তার পরিণতির দিকেও টেনে নিচ্ছে?",
+      "একই পথ এক জাতিকে নিরাপদে পৌঁছে দিল, আরেক জাতিকে ধ্বংসে। তফাতটা গড়ল কী? আর আমার সিদ্ধান্তগুলো আমাকে কোন পথে তুলে দিচ্ছে?",
+      "জীবনের কোথায় আমার মনে হয় ধাওয়াটা আমিই করছি, অথচ হয়তো আমাকেই কোথাও নিয়ে যাওয়া হচ্ছে?",
+      "প্রতিটি দিন আর রাত যদি আমাকে নির্ধারিত সময়ের আরও কাছে নিয়ে আসে, তবে আজ কোন কাজ ছাড়ব, কোনটা শুরু করব, কোন হিসাব মিটিয়ে ফেলব?",
+      "ধাওয়াকারীদের পরিণতিকে কি আমি নিজের জন্য সতর্কবাণী হিসেবে নিতে পারি, অপছন্দের কোনো মানুষের উপর রায় বানিয়ে না ফেলে?"
+    ],
+    "lessonEn": "Every step you take brings you nearer to some end; make sure the road you are pressing along leads somewhere you would want to arrive.",
+    "lessonBn": "প্রতিটি পদক্ষেপ আপনাকে কোনো না কোনো পরিণতির কাছে নিয়ে যাচ্ছে। খেয়াল রাখুন, যে পথে জোর দিয়ে এগোচ্ছেন, তা যেন এমন জায়গায় পৌঁছায় যেখানে আপনি সত্যিই পৌঁছাতে চান।"
   }
 };
 

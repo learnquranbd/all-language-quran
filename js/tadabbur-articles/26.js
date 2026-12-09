@@ -4487,6 +4487,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words at the Shoreline",
+          "bn": "তীরে দাঁড়ানো তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-azlafna thamma al-akharin: and We brought the others near, there. In Arabic the verse is three words, and it stands between two acts of rescue. The verse before it has the sea split at the stroke of the staff, each part like a great mountain (26:63). The verse after it has Musa (AS) and all who were with him saved together (26:65). In the middle, almost in passing, the pursuers arrive. They are not named, and in this sentence they do nothing at all. They are its object.",
+            "bn": "ওয়া আযলাফনা সাম্মাল আখিরীন: আর আমি অপর দলটিকে সেখানে কাছে এনে দিলাম। আরবিতে আয়াতটি মাত্র তিনটি শব্দের, আর এর দুই পাশে দুটি উদ্ধারের ঘটনা। আগের আয়াতে লাঠির আঘাতে সমুদ্র ভাগ হয়ে যায়, প্রতিটি ভাগ বিশাল পাহাড়ের মতো দাঁড়িয়ে থাকে (২৬:৬৩)। পরের আয়াতে মূসা (আঃ) ও তাঁর সঙ্গী সবাই একসাথে রক্ষা পান (২৬:৬৫)। মাঝখানে, প্রায় চলতি কথার মতো, ধাওয়াকারীরা এসে পড়ে। তাদের নাম নেই। এ বাক্যে তারা নিজেরা কিছুই করে না, যা ঘটে তা ঘটে তাদের উপর।"
+          },
+          {
+            "en": "That last point is the verse's quiet surprise. Four verses earlier the same army was the subject of its own verb: fa-atba'uhum, so they pursued them (26:60). The chase was theirs, chosen and set in motion by them. Here the grammar turns. The approach to the water is no longer something the army does but something done to it, and the doer is the divine We, the same We that inspired Musa (AS) to strike the sea and that saves the believers in the very next verse.",
+            "bn": "শেষ কথাটাই আয়াতের নিঃশব্দ চমক। চারটি আয়াত আগে কাজটা ছিল এই সেনাদলের নিজের: ফাআতবাঊহুম, তারা তাদের পিছু ধাওয়া করল (২৬:৬০)। ধাওয়াটা ছিল তাদের নিজেদের, তারাই বেছে নিয়েছিল, তারাই শুরু করেছিল। এখানে এসে বাক্যের গড়ন উল্টে যায়। পানির দিকে এগিয়ে আসা এখন আর সেনাদলের নিজের কাজ নয়, তাদের উপর ঘটানো কাজ। আর যিনি ঘটাচ্ছেন, তিনি সেই আল্লাহ, যিনি 'আমি' বলে কথা বলছেন। এই 'আমি'-ই মূসা (আঃ)-কে সমুদ্রে আঘাত করার ওহী দিয়েছেন, আর ঠিক পরের আয়াতে মুমিনদের রক্ষা করছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Root That Measures Nearness",
+          "bn": "নৈকট্য মাপার এক ধাতু"
+        },
+        "p": [
+          {
+            "en": "Azlafna comes from the root z-l-f. At-Tabari explains it as qarrabna hunalika, We brought near there, and adds qaddamnahum ilayhi, We advanced them towards it, meaning the sea; those advanced are Pharaoh's people. He supports the sense from the Qur'an itself with wa-uzlifat al-jannatu lil-muttaqin, and the Garden will be brought near to the God-fearing (26:90), which he glosses as brought close and made near. The same verb that draws an army to the water here will, later in this sura, draw a garden to the righteous.",
+            "bn": "আযলাফনা শব্দটি এসেছে য-ল-ফ ধাতু থেকে। তাবারী এর ব্যাখ্যা দেন কাররাবনা হুনালিকা, অর্থাৎ সেখানে কাছে আনলাম। সঙ্গে যোগ করেন কাদ্দামনাহুম ইলাইহি, তাদের সেদিকে এগিয়ে দিলাম, আর সেদিক মানে সমুদ্র। যাদের এগিয়ে দেওয়া হলো, তারা ফেরাউনের লোকজন। অর্থটির পক্ষে তিনি কুরআন থেকেই প্রমাণ আনেন: ওয়া উযলিফাতিল জান্নাতু লিলমুত্তাকীন, আর জান্নাতকে মুত্তাকীদের কাছে এনে দেওয়া হবে (২৬:৯০)। সেখানে তিনি অর্থ করেন কাছে আনা, নিকটে পৌঁছে দেওয়া। এখানে যে ক্রিয়া একটি সেনাদলকে পানির কাছে টেনে আনে, এই সূরারই সামনের দিকে সেই ক্রিয়া জান্নাতকে নেককারদের কাছে টেনে আনবে।"
+          },
+          {
+            "en": "At-Tabari also quotes a line of the rajaz poet al-'Ajjaj, in which the nights fold the high arc of the crescent zulafan fa-zulafan, nearing upon nearing, until it bends (our rendering). Al-Qurtubi, giving the same gloss from Ibn Abbas and others, quotes an unnamed poet whose line turns the word towards mortality: every day that has passed and every night gone by, souls in it draw nearer to their appointed ends (our rendering). In both lines the root measures an approach made in small stages, each one bringing the end a little closer.",
+            "bn": "তাবারী রাজায কবি আজ্জাজের একটি লাইনও উদ্ধৃত করেন। সেখানে রাতগুলো চাঁদের উঁচু বাঁকটিকে যুলাফান ফাযুলাফান, অর্থাৎ ধাপে ধাপে কাছে টেনে, ভাঁজ করতে থাকে, শেষে তা বেঁকে যায় (আমাদের অনুবাদ)। কুরতুবী একই অর্থ দেন ইবন আব্বাস ও অন্যদের সূত্রে, আর নাম না জানা এক কবির লাইন উদ্ধৃত করেন, যা শব্দটিকে মৃত্যুর দিকে ঘুরিয়ে দেয়: যে দিন চলে গেছে, যে রাত পেরিয়ে গেছে, তার প্রতিটিতে প্রাণগুলো নিজ নিজ নির্ধারিত সময়ের দিকে আরও এগিয়ে যায় (আমাদের অনুবাদ)। দুই লাইনেই ধাতুটি এমন এক এগিয়ে আসার মাপ দেয়, যা ঘটে ছোট ছোট ধাপে, আর প্রতিটি ধাপ শেষটাকে একটু একটু করে কাছে আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Near, but to What",
+          "bn": "কাছে আনা, কিন্তু কিসের কাছে"
+        },
+        "p": [
+          {
+            "en": "The early reports converge on one sense, and at-Tabari gives them with chains. From Ibn Abbas, through Ata' al-Khurasani and Ibn Jurayj, comes the single word qarrabna, We brought near. From Qatada, through Ma'mar, comes a fuller line: they are Pharaoh's people, whom God brought near until He drowned them in the sea. Ibn Kathir names four, Ibn Abbas, Ata' al-Khurasani, Qatada and as-Suddi, for the reading that God brought Pharaoh and his troops near to the sea. Al-Qurtubi also has brought them near to the sea, from Ibn Abbas and others.",
+            "bn": "প্রথম যুগের বর্ণনাগুলো একটি অর্থে এসে মেলে, আর তাবারী সেগুলো আনেন সনদসহ। ইবন আব্বাস থেকে, আতা আল-খুরাসানী ও ইবন জুরাইজের মাধ্যমে, আসে একটিমাত্র শব্দ: কাররাবনা, কাছে আনলাম। কাতাদা থেকে, মা'মারের মাধ্যমে, আসে আরেকটু বিস্তারিত কথা: এরা ফেরাউনের সম্প্রদায়, আল্লাহ তাদের কাছে আনলেন, শেষে সমুদ্রে ডুবিয়ে দিলেন। ইবন কাসীর চারজনের নাম নেন, ইবন আব্বাস, আতা আল-খুরাসানী, কাতাদা ও সুদ্দী। তাঁদের মতে আল্লাহ ফেরাউন ও তার সৈন্যদের সমুদ্রের কাছে এনে দিয়েছিলেন। কুরতুবীও ইবন আব্বাস ও অন্যদের সূত্রে একই কথা বলেন: তাদের সমুদ্রের কাছে আনলাম।"
+          },
+          {
+            "en": "Where they differ is on how far the nearing goes. For at-Tabari and Ibn Kathir its end point is the sea. Al-Baghawi doubles it: We advanced them to the sea, and brought them near to destruction. As-Sa'di carries it a step further, saying God brought them near and made them enter that very road which Musa (AS) and his people had taken. The Muyassar ends the approach inside the water: We brought Pharaoh and his people near there until they entered the sea. Qatada's line in at-Tabari had already tied the nearing to the drowning.",
+            "bn": "তফাত দেখা দেয় এই কাছে আনা কতদূর গিয়ে থামে, সেখানে। তাবারী আর ইবন কাসীরের কাছে এর শেষ বিন্দু সমুদ্র। বাগাভী একে দুই স্তরে বলেন: তাদের সমুদ্রের দিকে এগিয়ে দিলাম, আর ধ্বংসের কাছে নিয়ে এলাম। সা'দী আরেক ধাপ এগিয়ে বলেন, আল্লাহ তাদের কাছে আনলেন এবং ঠিক সেই পথেই ঢুকিয়ে দিলেন, যে পথ ধরে মূসা (আঃ) ও তাঁর লোকেরা গিয়েছিলেন। মুয়াসসার এগিয়ে আসাকে শেষ করে পানির ভেতরে: ফেরাউন ও তার লোকদের সেখানে কাছে আনলাম, শেষে তারা সমুদ্রে ঢুকে পড়ল। তাবারীর বর্ণনায় কাতাদার কথাতেই কাছে আনা আর ডুবিয়ে দেওয়া এক সুতোয় গাঁথা ছিল।"
+          },
+          {
+            "en": "Read together, the glosses mark points along one line: the shore, the road through the sea, the water, the ruin. What the verse itself fixes is that the line was drawn by God. The army believed it was closing on its quarry. On every one of these readings it was being drawn, stage by stage, to the one place where its pursuit would end, and each commentator simply stops the camera at a different frame of the same movement.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি রাখলে একটি রেখার কয়েকটি বিন্দু চোখে পড়ে: তীর, সমুদ্রের ভেতরের পথ, পানি, তারপর ধ্বংস। আয়াত নিজে যা নিশ্চিত করে দেয় তা হলো, রেখাটা টেনেছেন আল্লাহ। সেনাদল ভেবেছিল তারা শিকারের দিকে এগিয়ে যাচ্ছে। অথচ প্রতিটি ব্যাখ্যাতেই তাদের ধাপে ধাপে টেনে আনা হচ্ছিল সেই এক জায়গায়, যেখানে তাদের ধাওয়া শেষ হবে। প্রত্যেক তাফসীরকার একই চলার ভিন্ন ভিন্ন মুহূর্তে এসে থেমেছেন, এটুকুই তফাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered, or Brought to Ruin",
+          "bn": "একত্র করা, নাকি বিনাশ"
+        },
+        "p": [
+          {
+            "en": "Not everyone took azlafna as bringing near. Abu Ubayda reads it as jama'na, We gathered, and points to the night of Muzdalifa, which is called the night of Jam', of gathering; al-Qurtubi and al-Baghawi both relay his view. At-Tabari reports the same reading at a distance, introducing it as what some have claimed. He then records a further sense in a single line: some said that wa-azlafna thamma means and We destroyed there.",
+            "bn": "সবাই আযলাফনাকে কাছে আনা অর্থে নেননি। আবু উবায়দা এর অর্থ করেন জামা'না, আমি একত্র করলাম। প্রমাণ হিসেবে তিনি মুযদালিফার রাতের কথা বলেন, যাকে বলা হয় লাইলাতু জাম', একত্র হওয়ার রাত। কুরতুবী ও বাগাভী দুজনেই তাঁর মত উদ্ধৃত করেন। তাবারীও এই অর্থ আনেন, তবে একটু দূরত্ব রেখে, 'কেউ কেউ দাবি করেছেন' বলে। এরপর এক লাইনে আরেকটি অর্থের কথা লিখে রাখেন: কেউ বলেছেন, ওয়া আযলাফনা সাম্মা মানে, আর সেখানে আমি ধ্বংস করলাম।"
+          },
+          {
+            "en": "A note printed with at-Tabari's text, quoting the dictionary Lisan al-Arab, gives az-Zajjaj's view of the first two senses: azlafna means We gathered, and it has also been said that it means We brought the others near to drowning, and both are good, since gathering them is bringing them near to one another. Al-Qurtubi then adds a different reading altogether. He reports that Abu Abdillah ibn al-Harith, Ubayy ibn Ka'b and Ibn Abbas read wa-azlaqna, with a qaf, in the sense We destroyed them, from a word said of a she-camel that miscarries.",
+            "bn": "তাবারীর ছাপা কিতাবের সঙ্গে দেওয়া একটি টীকা অভিধান লিসানুল আরব থেকে যাজ্জাজের মত উদ্ধৃত করে। প্রথম দুই অর্থ নিয়ে তিনি বলেন: আযলাফনা মানে একত্র করলাম, আবার এ-ও বলা হয়েছে যে অপর দলটিকে ডুবে মরার কাছে আনলাম। দুটিই সুন্দর, কারণ তাদের একত্র করা মানেই তাদের একে অন্যের কাছে আনা। কুরতুবী এরপর সম্পূর্ণ ভিন্ন এক পাঠের খবর দেন। তিনি জানান, আবু আবদিল্লাহ ইবনুল হারিস, উবাই ইবন কা'ব ও ইবন আব্বাস পড়েছেন ওয়া আযলাকনা, কাফ দিয়ে, অর্থ তাদের ধ্বংস করলাম। শব্দটি এসেছে এমন এক কথা থেকে, যা বলা হয় উটনীর গর্ভপাত হলে।"
+          },
+          {
+            "en": "The text recited and written in the mushaf has the fa: wa-azlafna. Al-Qurtubi's qaf reading is a report of how some early readers are said to have read, not the recited text. So the senses on the table are brought near, gathered and destroyed, with the reported qaf reading leaning towards the last. At-Tabari plainly prefers brought near, which he says is how the people of interpretation took it; az-Zajjaj, in the note, accepts both of the first two. The difference is real, and it is kept here as a difference.",
+            "bn": "মুসহাফে লেখা ও তিলাওয়াত করা পাঠে আছে ফা: ওয়া আযলাফনা। কুরতুবীর কাফ-যুক্ত পাঠ হলো প্রথম যুগের কয়েকজন কারী এভাবে পড়েছেন বলে একটি বর্ণনা, তিলাওয়াতের পাঠ নয়। তাহলে সামনে আছে তিনটি অর্থ: কাছে আনা, একত্র করা আর ধ্বংস করা। বর্ণিত কাফ-পাঠটি ঝোঁকে শেষটির দিকে। তাবারী স্পষ্টতই কাছে আনা অর্থটিকে অগ্রাধিকার দেন, আর বলেন তাফসীরকারেরা এভাবেই বুঝেছেন। টীকায় যাজ্জাজ প্রথম দুটিকেই গ্রহণ করেন। মতভেদটা সত্যিকারের, আর এখানে তাকে মতভেদ হিসেবেই রেখে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thamma, the Same Ground",
+          "bn": "সাম্মা, একই মাটি"
+        },
+        "p": [
+          {
+            "en": "The middle word is small and easily missed. Thamma, with a fatha, points to a place: there. At-Tabari and Ibn Kathir render it hunalika, the Muyassar hunaka, and as-Sa'di spells it out as fi dhalika al-makan, in that place. The place is the one the previous verse has just opened, the sea split into standing walls. The others were not brought near to some other shore. They were brought to the exact spot where, a little earlier, a people had walked out of danger.",
+            "bn": "মাঝের শব্দটি ছোট, সহজেই চোখ এড়িয়ে যায়। সাম্মা, যবর দিয়ে, একটি জায়গার দিকে ইশারা করে: সেখানে। তাবারী আর ইবন কাসীর এর অর্থ করেন হুনালিকা, মুয়াসসার হুনাকা, আর সা'দী খুলে বলেন ফী যালিকাল মাকান, সেই জায়গায়। জায়গাটা সেটাই, যা আগের আয়াত সবে খুলে দিয়েছে: দুই পাশে খাড়া দেয়াল হয়ে দাঁড়ানো বিভক্ত সমুদ্র। অপর দলটিকে অন্য কোনো তীরে আনা হয়নি। আনা হয়েছিল ঠিক সেই জায়গায়, যেখান দিয়ে একটু আগে একটি জাতি বিপদ থেকে বেরিয়ে গেছে।"
+          },
+          {
+            "en": "As-Sa'di makes the point sharp: God brought them near and made them enter the very road along which Musa (AS) and his people had gone. One opening served two crossings. The word in 26:66 looks almost the same on the page, thumma, with a damma, and means then. One word marks where, the other when, and this verse asks the reader to fix the place first. The ground that carried some out of danger was the same ground onto which the others were led.",
+            "bn": "সা'দী কথাটা ধারালো করে বলেন: আল্লাহ তাদের কাছে আনলেন, আর ঢুকিয়ে দিলেন ঠিক সেই পথে, যে পথ ধরে মূসা (আঃ) ও তাঁর লোকেরা পার হয়েছিলেন। একই খোলা পথ, দুই দলের পারাপার। ২৬:৬৬ আয়াতের শব্দটি লেখায় প্রায় একই রকম দেখায়, ছুম্মা, পেশ দিয়ে, যার অর্থ তারপর। একটি বলে কোথায়, অন্যটি বলে কখন। এই আয়াত পাঠককে আগে জায়গাটা চিনে নিতে বলে। যে মাটি একদলকে বিপদ থেকে পার করে দিল, সেই একই মাটিতেই অপর দলটিকে নামিয়ে আনা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Accounts Built Around the Crossing",
+          "bn": "পারাপার ঘিরে গড়া বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Under this verse at-Tabari carries two long narratives about how Pharaoh's host came to enter the sea, one from as-Suddi and one from Abu Bakr ibn Abdillah. Both picture Pharaoh at the edge of the parted water and give Jibril (AS) a part in how his cavalry went in. Al-Baghawi adds an account introduced only as what is in the story, of Jibril between the two hosts. None of these comes with a chain reaching the Prophet ﷺ, no collector grades them, and this article builds nothing on them.",
+            "bn": "এই আয়াতের অধীনে তাবারী দুটি লম্বা বর্ণনা আনেন, ফেরাউনের বাহিনী কীভাবে সমুদ্রে ঢুকল তা নিয়ে। একটি সুদ্দী থেকে, অন্যটি আবু বকর ইবন আবদিল্লাহ থেকে। দুটিতেই ফেরাউনকে দেখা যায় বিভক্ত পানির কিনারে, আর তার অশ্বারোহীরা কীভাবে ভেতরে ঢুকল, তাতে জিবরীল (আঃ)-এর একটি ভূমিকা দেখানো হয়। বাগাভী আরেকটি বর্ণনা আনেন শুধু 'কাহিনিতে আছে' বলে, যেখানে জিবরীল দুই বাহিনীর মাঝখানে। এগুলোর কোনোটির সনদ নবী ﷺ পর্যন্ত পৌঁছায় না, কোনো হাদীস সংকলক এগুলোর মান নির্ধারণ করেননি, আর এই লেখা এগুলোর উপর কিছুই দাঁড় করায় না।"
+          },
+          {
+            "en": "The second of at-Tabari's reports also draws in 44:24 and the moment recorded in 10:90 and 10:91; those verses are best read in their own places. No tafsir consulted here attaches a hadith to this verse, and none gives a cause of revelation for it; it sits inside a continuous narrative and is read with it. That leaves the reader with what the verse actually says, which is enough: the pursuers' approach to the water is set down as God's own act.",
+            "bn": "তাবারীর দ্বিতীয় বর্ণনাটি ৪৪:২৪ আয়াত এবং ১০:৯০ ও ১০:৯১ আয়াতে বর্ণিত মুহূর্তটিকেও টেনে আনে। সেই আয়াতগুলো নিজ নিজ জায়গায় পড়াই ভালো। এখানে দেখা কোনো তাফসীর এই আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, কোনো শানে নুযূলও দেয়নি। আয়াতটি একটি চলমান কাহিনির ভেতরের অংশ, আর সেভাবেই পড়তে হয়। ফলে পাঠকের হাতে থাকে আয়াত নিজে যা বলে, আর সেটুকুই যথেষ্ট: পানির দিকে ধাওয়াকারীদের এগিয়ে আসাকে আয়াত আল্লাহর নিজের কাজ বলেই জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Chase, His Verb",
+          "bn": "ধাওয়া তাদের, কাজ তাঁর"
+        },
+        "p": [
+          {
+            "en": "Set 26:60 beside 26:64 and the reading turns inward. They pursued; We brought them near. The text does not take the army's choice away from it. Pharaoh and his host set out of their own will, and the sura has already shown Pharaoh meeting sign after sign with refusal. Yet the same movement, told from above, is God's. The verse holds the two together without explaining the join, and a reader need not settle that to feel its force: what a person presses towards in defiance may be exactly the place where he is being brought to his end.",
+            "bn": "২৬:৬০ আর ২৬:৬৪ পাশাপাশি রাখলে পাঠ নিজের ভেতরের দিকে ফেরে। তারা ধাওয়া করল; আমি তাদের কাছে আনলাম। কুরআন সেনাদলের নিজের বেছে নেওয়াকে অস্বীকার করে না। ফেরাউন ও তার বাহিনী নিজেদের ইচ্ছাতেই বেরিয়েছিল, আর সূরাটি আগেই দেখিয়েছে, একের পর এক নিদর্শনের জবাবে ফেরাউন শুধু অস্বীকারই করেছে। তবু একই চলাকে উপর থেকে দেখলে তা আল্লাহর কাজ। আয়াত দুটিকে একসাথে ধরে রাখে, জোড়াটা কীভাবে লাগে তা ব্যাখ্যা করে না। এর ভার টের পেতে পাঠককে সে প্রশ্নের মীমাংসা করতে হয় না। মানুষ জেদ করে যেদিকে ছুটে যায়, হতে পারে ঠিক সেখানেই তাকে তার শেষের দিকে নিয়ে যাওয়া হচ্ছে।"
+          },
+          {
+            "en": "Read from the other bank, the same verse is a comfort. Those who had stood at the sea with an army behind them had seen only what was coming at them. The verse shows that what was coming was being brought, by a power they could not see, to a place already chosen. Qatada's gloss in at-Tabari, that God brought them near until He drowned them, says it in a breath. The approach that looked like the believers' danger was in truth the pursuers' undoing, and every yard the army gained was carrying it to its own end.",
+            "bn": "অন্য তীর থেকে পড়লে একই আয়াত সান্ত্বনা হয়ে ওঠে। পেছনে সেনাবাহিনী নিয়ে যাঁরা সমুদ্রের ধারে দাঁড়িয়ে ছিলেন, তাঁরা দেখেছিলেন কেবল যা তাঁদের দিকে ধেয়ে আসছে। আয়াত দেখায়, যা ধেয়ে আসছিল, তাকে আসলে আনা হচ্ছিল এমন এক কুদরতে যা তাঁরা দেখতে পাচ্ছিলেন না, আগে থেকেই ঠিক করা এক জায়গায়। তাবারীর বর্ণনায় কাতাদার ব্যাখ্যা, আল্লাহ তাদের কাছে আনলেন, শেষে ডুবিয়ে দিলেন, পুরো কথাটা এক নিঃশ্বাসে বলে দেয়। মুমিনদের কাছে যে এগিয়ে আসা বিপদ মনে হয়েছিল, সেটাই ছিল ধাওয়াকারীদের সর্বনাশ। সেনাদল যত এগোচ্ছিল, ততই নিজের পরিণতির দিকে পৌঁছে যাচ্ছিল।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: one tyrant and his army, at one sea, brought to their end by God's own act. It licenses nothing against any living person or community. No reader may cast a present-day enemy as the others of this verse, or take it as permission to draw anyone towards harm. The We of azlafna belongs to God alone. What the verse hands a reader is a warning to examine in himself, not a role to play against anyone else.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কেবল তা-ই বর্ণনা করে, যা এর ভাষায় আছে: একজন জালিম শাসক আর তার সেনাদল, একটি সমুদ্রের ধারে, আল্লাহর নিজের কাজে তাদের পরিণতিতে পৌঁছে যাওয়া। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো শত্রুকে এ আয়াতের 'অপর দল' বানিয়ে নেওয়ার, কিংবা কাউকে ক্ষতির দিকে টেনে নেওয়ার ছাড়পত্র হিসেবে একে ব্যবহার করার অধিকার কোনো পাঠকের নেই। আযলাফনার 'আমি' একমাত্র আল্লাহর। আয়াত পাঠকের হাতে তুলে দেয় নিজের ভেতরে খুঁজে দেখার এক সতর্কবাণী, অন্যের উপর বিচারক সেজে বসার অনুমতি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What My Steps Are Nearing",
+          "bn": "আমার পা কিসের দিকে এগোয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's unnamed poet supplies the turn the verse invites. Souls, he says, draw nearer to their appointed ends with every day and night that passes. The army in this verse covered its last stretch in a single morning; most people cover theirs over years, and notice it as little as anyone notices the crescent of al-'Ajjaj's line bending night by night. Yet the word is the same. Each of us is being brought near to something, and the question is never whether the distance is closing, only what lies at the end of it.",
+            "bn": "কুরতুবীর উদ্ধৃত নাম না জানা কবি সেই মোড়টা দেখিয়ে দেন, যেদিকে আয়াত ডাকে। তিনি বলেন, প্রতিটি দিন আর রাত পেরোনোর সঙ্গে প্রাণগুলো নিজ নিজ নির্ধারিত সময়ের আরও কাছে সরে আসে। এ আয়াতের সেনাদল তাদের শেষ পথটুকু পেরিয়েছিল এক সকালেই। বেশির ভাগ মানুষ নিজের পথটুকু পেরোয় বছরের পর বছর ধরে, আর আজ্জাজের লাইনের চাঁদ রাতে রাতে বেঁকে যাওয়া যেমন কেউ খেয়াল করে না, তেমনি এই এগিয়ে যাওয়াও তারা খুব একটা টের পায় না। তবু শব্দটা একই। আমাদের প্রত্যেককেই কোনো কিছুর কাছে এনে দেওয়া হচ্ছে। প্রশ্নটা কখনোই দূরত্ব কমছে কি না তা নয়, প্রশ্ন হলো পথের শেষে কী আছে।"
+          },
+          {
+            "en": "The same verb, in the verse at-Tabari cites as his proof, brings the Garden near to the God-fearing (26:90). Nearness is not itself the threat; everything depends on what one is being brought near to, and along which road. The pursuers pressed on in pride and the water closed over them; the believers had walked the same seabed in trust and reached dry land. The verse leaves a quiet question with anyone who reads it: if I keep going the way I am going, what is this road bringing me near to?",
+            "bn": "তাবারী যে আয়াতকে প্রমাণ হিসেবে আনেন, সেখানে একই ক্রিয়া জান্নাতকে মুত্তাকীদের কাছে এনে দেয় (২৬:৯০)। কাছে আসাটা নিজে কোনো ভয়ের ব্যাপার নয়। সবকিছু নির্ভর করে কিসের কাছে আনা হচ্ছে, আর কোন পথ ধরে। ধাওয়াকারীরা অহংকারে এগিয়ে গেল, আর পানি তাদের উপর বন্ধ হয়ে গেল। মুমিনরা একই সমুদ্রতল ধরে ভরসা নিয়ে হেঁটেছিলেন, আর পৌঁছেছিলেন শুকনো মাটিতে। আয়াত পাঠকের কাছে একটি শান্ত প্রশ্ন রেখে যায়: যেভাবে চলছি সেভাবেই যদি চলতে থাকি, এই পথ আমাকে কিসের কাছে নিয়ে যাচ্ছে?"
+          }
+        ]
+      }
+    ]
+  },
   "26:66": {
     "sections": [
       {
