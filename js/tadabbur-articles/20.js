@@ -7407,6 +7407,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:112": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Scale Turns",
+          "bn": "যেখানে পাল্লা ঘোরে"
+        },
+        "p": [
+          {
+            "en": "Wa-man ya'mal mina s-salihati wa-huwa mu'minun fa-la yakhafu zulman wa-la hadma: whoever does of the righteous deeds while he is a believer will fear neither wrong nor curtailment. The verse follows straight on 20:111, where faces are humbled before the Ever-Living and whoever carried wrong has failed. Ibn Kathir reads the order as deliberate: having mentioned the wrongdoers and the threat against them, Allah turns next to the God-fearing and the judgement given them. The article on 20:111 traces that pairing; this article stays with the verse's own words.",
+            "bn": "ওয়া মাই ইয়া'মাল মিনাস সালিহাতি ওয়া হুয়া মু'মিনুন ফালা ইয়াখাফু যুলমান ওয়ালা হাদমা: যে মুমিন অবস্থায় নেক আমলের কিছু করে, সে না অবিচারের ভয় করবে, না কমতির। আয়াতটি আসে ঠিক ২০:১১১-এর পরে। সেখানে চিরঞ্জীবের সামনে সব মুখ অবনত, আর যে যুলম বয়ে এনেছে সে ব্যর্থ। ইবন কাসীর এই ক্রমকে ইচ্ছাকৃত হিসেবে পড়েন। যালিমদের আর তাদের প্রতি হুমকির কথা বলার পর আল্লাহ মুত্তাকীদের দিকে ফেরেন, জানিয়ে দেন তাদের ফয়সালা। এই জোড়ের কথা ২০:১১১-এর প্রবন্ধে বলা হয়েছে। এখানে আমরা থাকব আয়াতের নিজের শব্দগুলোর সঙ্গেই।"
+          },
+          {
+            "en": "As-Sa'di explains 20:110 to 20:112 together, and he sees the people at that Standing divided into two groups. The first are wrongdoers by their disbelief and their evil, and their share is failure, deprivation and a painful punishment. The second believed with the faith they were commanded to hold and did righteous deeds, both obligatory and recommended. This verse is about the second group. What it gives them, in these words, is not a description of a reward but a guarantee: the reckoning will not be tilted against them.",
+            "bn": "সা'দী ২০:১১০ থেকে ২০:১১২ পর্যন্ত একসঙ্গে ব্যাখ্যা করেন। তাঁর চোখে সেই অবস্থানস্থলে মানুষ দুই ভাগ। প্রথম দল কুফর আর মন্দ কাজের কারণে যালিম। তাদের ভাগে আছে ব্যর্থতা, বঞ্চনা আর যন্ত্রণাদায়ক শাস্তি। দ্বিতীয় দল যে ঈমানের আদেশ পেয়েছিল সেই ঈমান এনেছে, আর ফরজ ও সুন্নত দুই ধরনের নেক আমলই করেছে। এ আয়াত দ্বিতীয় দলের কথা বলে। এ শব্দগুলোয় তাদের জন্য পুরস্কারের বর্ণনা নেই, আছে এক নিশ্চয়তা: হিসাবের পাল্লা তাদের বিরুদ্ধে হেলানো হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some Deeds, or Their Kind",
+          "bn": "আমলের কিছু, নাকি আমলের ধরন"
+        },
+        "p": [
+          {
+            "en": "The verse does not say whoever does the righteous deeds, but mina s-salihat, of the righteous deeds. Al-Qurtubi gives two readings of that min. First he calls it partitive: shay'an mina s-salihat, something of the righteous deeds, some of them. Then, under the words it is said, he gives the second: min marks the genus, so the phrase means whoever does deeds of the righteous kind. The partitive reading asks for some righteous deeds, not all of them. Al-Qurtubi states both and does not choose, and neither does this article.",
+            "bn": "আয়াত বলেনি, যে সব নেক আমল করে। বলেছে মিনাস সালিহাত, নেক আমলের মধ্য থেকে। এই মিন শব্দের দুটি ব্যাখ্যা দেন কুরতুবী। প্রথমে বলেন, এটি অংশবাচক: নেক আমলের কিছু, তার একটা অংশ। তারপর 'বলা হয়' কথাটি দিয়ে দ্বিতীয় ব্যাখ্যা আনেন: মিন এখানে জাত বোঝায়। তখন অর্থ দাঁড়ায়, যে নেক ধরনের আমল করে। অংশবাচক পাঠে সব নেক আমল চাওয়া হচ্ছে না, চাওয়া হচ্ছে তার কিছু। কুরতুবী দুটিই উল্লেখ করেন, কোনোটি বেছে নেন না। এ প্রবন্ধও বেছে নেবে না।"
+          },
+          {
+            "en": "Which deeds are meant? At-Tabari glosses the phrase as the righteous among actions, and adds that this is, fima qila, as it has been said, performing the obligations Allah laid on His servants. He supports it with Ibn Jurayj, whose wording is just as careful: za'amu annaha l-fara'id, they claimed it is the obligations. Neither man states the narrower reading in his own voice; each reports it as something said. As-Sa'di reads more widely: righteous deeds of what is obligatory and of what is recommended. Al-Muyassar keeps to the plain phrase, righteous deeds.",
+            "bn": "কোন আমলের কথা বলা হচ্ছে? তাবারী অর্থ করেন: কাজের মধ্যে যেগুলো নেক। তারপর যোগ করেন, 'যেমনটা বলা হয়েছে', এর মানে আল্লাহ বান্দাদের উপর যেসব ফরজ দিয়েছেন সেগুলো আদায় করা। সমর্থনে তিনি ইবন জুরাইজের কথা আনেন, আর তাঁর ভাষাও সমান সাবধানী: লোকেরা দাবি করে, এগুলো হলো ফরজসমূহ। লক্ষ করার মতো, এই সংকীর্ণ অর্থটি দুজনের কেউই নিজের মত হিসেবে বলেননি। দুজনেই এনেছেন অন্যের কথা হিসেবে। সা'দী আরও প্রশস্ত অর্থ নেন: ফরজ আর সুন্নত দুই ধরনের নেক আমলই। মুয়াসসার সাধারণ শব্দেই থাকে: নেক আমল।"
+          },
+          {
+            "en": "So two positions sit side by side in the sources. One limits the deeds to the obligations, and both at-Tabari and Ibn Jurayj give it with a hedge. The other, as-Sa'di's, takes in the recommended deeds as well. They are left here as the sources give them. On one thing all of these commentators agree, and the verse says it outright in its next clause: whatever the deeds are, they stand under a single condition, that the one who does them is a believer.",
+            "bn": "সূত্রগুলোতে তাহলে দুটি মত পাশাপাশি আছে। একটি আমলকে ফরজের মধ্যে সীমিত রাখে, আর তাবারী ও ইবন জুরাইজ দুজনেই সেটি এনেছেন সংশয়ের সুরে। অন্যটি সা'দীর মত, যাতে সুন্নত আমলও শামিল। দুটি মতই এখানে যেমন পাওয়া গেছে তেমন রাখা হলো। তবে এক জায়গায় এই তাফসীরকারেরা সবাই একমত, আর আয়াতের পরের অংশ নিজেই তা স্পষ্ট বলে দেয়। আমল যা-ই হোক, তার একটি শর্ত আছে: যে করছে, তাকে মুমিন হতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While He Believes",
+          "bn": "ঈমান থাকা অবস্থায়"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa mu'min: while he is a believer. The clause names the state in which the deeds are done, and the sources treat it as a condition. Qatada, in at-Tabari's report, puts the point in one line: Allah accepts of deeds only what was done in faith. Al-Qurtubi gives the same reason for the clause in his first sentence on the verse: because a deed is not accepted without faith. Al-Muyassar glosses it as believing in his Lord, and as-Sa'di as holding the faith that was commanded.",
+            "bn": "ওয়া হুয়া মু'মিন: আর সে মুমিন। কোন অবস্থায় আমল হচ্ছে, এ অংশ তা জানিয়ে দেয়। তাফসীরকারেরা একে শর্ত হিসেবেই পড়েন। তাবারীর বর্ণনায় কাতাদা এক বাক্যে কথাটা বলেন: আল্লাহ শুধু সেই আমলই কবুল করেন, যা ঈমানের সঙ্গে করা হয়েছে। আয়াত নিয়ে কুরতুবীর প্রথম বাক্যেও একই কারণ: ঈমান ছাড়া আমল কবুল হয় না। মুয়াসসার অর্থ করে, সে তার রবের উপর ঈমান রাখে। সা'দী বলেন, সে সেই ঈমান এনেছে যার আদেশ দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "At-Tabari's gloss has two parts. The believer here believes in Allah, and he believes that Allah requites the people who obey Him and the people who disobey Him, each for what they did. The second part sits close to the verse itself, since its promise concerns the recompense, and the person who receives it already believed a recompense was coming. At this verse the sources state the condition and go no further; they do not open the theologians' debates on how faith and deeds relate, and this article leaves those debates where the sources leave them.",
+            "bn": "তাবারীর ব্যাখ্যার দুটি অংশ। এখানে মুমিন সে, যে আল্লাহর উপর ঈমান রাখে। আর বিশ্বাস রাখে যে আল্লাহ অনুগতদের তাদের আনুগত্যের আর নাফরমানদের তাদের নাফরমানির প্রতিদান দেবেন। দ্বিতীয় অংশটি আয়াতের খুব কাছের কথা। আয়াতের প্রতিশ্রুতি প্রতিদান নিয়েই। আর যে তা পাচ্ছে, প্রতিদান যে আসবে তা সে আগে থেকেই বিশ্বাস করত। এ আয়াতে তাফসীরকারেরা শর্তটুকু বলেই থামেন। ঈমান আর আমলের সম্পর্ক নিয়ে ধর্মতাত্ত্বিকদের বিতর্কে তাঁরা এখানে ঢোকেন না, এ প্রবন্ধও ঢুকবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told, or Bidden Not to Fear",
+          "bn": "খবর, নাকি নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Fa-la yakhafu: so he will not fear. Al-Qurtubi says the rest of the readers recite the verb in the indicative, as a statement, and he spells out what it means: fa-huwa la yakhafu, so he does not fear, or fa-innahu la yakhafu, for he does not fear. Al-Baghawi also calls the common reading a statement, recited by the others. On this reading the verse tells the listener a fact about the believer on that Day: fear of being wronged has no place in him.",
+            "bn": "ফালা ইয়াখাফু: তাহলে সে ভয় করবে না। কুরতুবী বলেন, বাকি কারীরা ক্রিয়াটি পড়েন সাধারণ রূপে, খবর হিসেবে। এর অর্থও তিনি খুলে বলেন: ফাহুয়া লা ইয়াখাফু, অর্থাৎ সে ভয় করে না। অথবা ফাইন্নাহু লা ইয়াখাফু, কেননা সে ভয় করে না। বাগাবীও বলেন, অন্যরা এটি পড়েন খবর হিসেবে। এই পাঠে আয়াত শ্রোতাকে সেই দিনের মুমিন সম্পর্কে একটি সত্য জানায়: অবিচারের ভয়ের কোনো জায়গা তার ভেতরে নেই।"
+          },
+          {
+            "en": "Ibn Kathir the reader, with Mujahid and Ibn Muhaysin, recited fa-la yakhaf, with the verb in the jussive. That list is al-Qurtubi's; al-Baghawi names Ibn Kathir alone. This Ibn Kathir is the reader of the Qur'an, not the commentator Ibn Kathir cited elsewhere in this article. The two commentators explain the jussive differently. Al-Qurtubi takes it as the answer to the condition, man ya'mal, whoever does. Al-Baghawi, answering the same clause, calls it a prohibition: then let him not fear. On that reading the statement becomes a command to the believer. Both commentators record both readings.",
+            "bn": "কারী ইবন কাসীর, সঙ্গে মুজাহিদ ও ইবন মুহাইসিন, পড়েছেন ফালা ইয়াখাফ, ক্রিয়াটি জযম অবস্থায়। এই তালিকা কুরতুবীর। বাগাবী শুধু ইবন কাসীরের নাম নেন। মনে রাখা দরকার, এই ইবন কাসীর কুরআনের কারী, এ প্রবন্ধের অন্য জায়গায় যে মুফাসসির ইবন কাসীরের কথা এসেছে তিনি নন। জযমের ব্যাখ্যা দুজন দুভাবে করেন। কুরতুবীর মতে এটি শর্তের জবাব, অর্থাৎ মাই ইয়া'মাল, যে আমল করে, তার জবাব। বাগাবীও একে একই শর্তের জবাব ধরেন, তবে বলেন এটি নিষেধ: তাহলে সে যেন ভয় না করে। এ পাঠে খবরটি মুমিনের প্রতি এক আদেশে পরিণত হয়। দুজনেই দুটি পাঠ উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Paring Down",
+          "bn": "যা ভেঙে কমে যায়"
+        },
+        "p": [
+          {
+            "en": "Hadm is the rarer of the two words, and the commentators stop on its root. At-Tabari says its origin is reduction: people say hadamani fulanun haqqi, so-and-so cut down my right. Al-Qurtubi and al-Baghawi give reduction and breaking, naqs and kasr. From the same root comes the hadm of food, which at-Tabari explains as its going away and al-Qurtubi as its heaviness being lessened. A woman called hadim al-kashh is slender at the waist, her belly drawn in. At-Tabari adds hadamtu laka min haqqi: I lowered some of my due for you.",
+            "bn": "দুটি শব্দের মধ্যে হাদম কম প্রচলিত, তাই তাফসীরকারেরা এর মূল নিয়ে থামেন। তাবারী বলেন, এর মূল অর্থ কমানো। বলা হয়, হাদামানী ফুলানুন হাক্কী: অমুক আমার হক কেটে কমিয়ে দিয়েছে। কুরতুবী ও বাগাবী দুটি অর্থ দেন: কমানো আর ভাঙা। খাবারের হাদমও এই মূল থেকে। তাবারীর মতে এর মানে খাবার চলে যাওয়া, কুরতুবীর মতে তার ভার হালকা হওয়া। যে নারীর কোমর সরু, পেট ভেতরে বসা, তাকে বলা হয় হাদীমুল কাশহ। তাবারী আরেকটি ব্যবহার যোগ করেন, হাদামতু লাকা মিন হাক্কী: তোমার জন্য আমার পাওনা থেকে কিছু ছেড়ে দিলাম।"
+          },
+          {
+            "en": "Al-Qurtubi also brings al-Jawhari: a man who is hadim or muhtadam is a wronged man, and ihtadamahu means he wronged him and broke his right on him. He quotes a line of al-Mutawakkil al-Laythi that sets al-mutahaddam beside al-mazlum, the one pared down beside the one wronged. The two words of the verse are close neighbours in the language, then, which is why the commentators work to say how they differ. Habib ibn Abi Thabit, in at-Tabari, keeps it simplest: al-hadm is reduction.",
+            "bn": "কুরতুবী জাওহারীর কথাও আনেন। যে মানুষ হাদীম বা মুহতাদাম, সে মযলুম। আর ইহতাদামাহু মানে, সে তার উপর যুলম করেছে, তার হক ভেঙে দিয়েছে। কুরতুবী মুতাওয়াক্কিল আল-লাইসীর একটি কবিতার চরণও উদ্ধৃত করেন। সেখানে আল-মুতাহাদ্দাম আর আল-মাযলূম পাশাপাশি বসেছে: যার হক ভেঙে কমানো হয়েছে, আর যার উপর যুলম হয়েছে। বোঝা যায়, আয়াতের শব্দ দুটি ভাষায় খুব কাছাকাছি। তাই দুটির পার্থক্য বোঝাতে তাফসীরকারদের খাটতে হয়। তাবারীর বর্ণনায় হাবীব ইবন আবী সাবিত কথাটা সবচেয়ে সহজ করে বলেন: হাদম মানে কমানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Added, Nothing Docked",
+          "bn": "কিছু চাপানো নয়, কাটাও নয়"
+        },
+        "p": [
+          {
+            "en": "The common reading takes the two words as the two ways a reckoning could be bent. Zulm would add to a person's evil deeds; hadm would take from his good ones. Ibn Kathir names Ibn 'Abbas, Mujahid, ad-Dahhak, al-Hasan and Qatada for this, and al-Muyassar and as-Sa'di give the same pair. At-Tabari's own gloss is the fullest: he will not fear that Allah wrongs him by loading on him the evil deeds of someone else and punishing him for them, nor that Allah pares down his good deeds and so reduces their reward.",
+            "bn": "প্রচলিত ব্যাখ্যায় শব্দ দুটি হিসাব বাঁকা হওয়ার দুই পথ। যুলম মানে কারও গুনাহ বাড়িয়ে দেওয়া, হাদম মানে তার নেকি থেকে কেটে নেওয়া। ইবন কাসীর এ ব্যাখ্যার জন্য ইবন আব্বাস (রাঃ), মুজাহিদ, দাহহাক, হাসান ও কাতাদার নাম নেন। মুয়াসসার আর সা'দীও একই জোড় দেন। সবচেয়ে বিস্তারিত তাবারীর নিজের ব্যাখ্যা। সে এ ভয় করবে না যে আল্লাহ তার উপর যুলম করবেন, অন্যের গুনাহ তার ঘাড়ে চাপিয়ে সেজন্য তাকে শাস্তি দেবেন। এ ভয়ও করবে না যে আল্লাহ তার নেকি কমিয়ে দেবেন, ফলে তার সওয়াবও কমে যাবে।"
+          },
+          {
+            "en": "The reports at-Tabari gathers say the same in their own words. Ibn 'Abbas, in one of his chains: the son of Adam will not fear, on the Day of Resurrection, being wronged by an increase in his evil deeds, nor being wronged by a cut in his good ones. Al-Hasan: Allah will reduce nothing from his good deeds and will lay on him no wrongdoer's sin. Al-Baghawi brings ad-Dahhak: he will not be seized for a sin he did not commit, and no good deed he did will be voided. Mujahid's hadm is the loss of something of what his deed was owed.",
+            "bn": "তাবারী যেসব বর্ণনা একত্র করেন, সেগুলো একই কথা নিজের ভাষায় বলে। এক সনদে ইবন আব্বাস (রাঃ) বলেন: কিয়ামতের দিন আদমসন্তান এ ভয় করবে না যে গুনাহ বাড়িয়ে তার উপর যুলম করা হবে, কিংবা নেকি কেটে তার উপর যুলম করা হবে। হাসান বলেন: আল্লাহ তার নেকি থেকে কিছুই কমাবেন না, কোনো অপরাধীর গুনাহও তার উপর চাপাবেন না। বাগাবী দাহহাকের কথা আনেন: যে গুনাহ সে করেনি, তার জন্য তাকে ধরা হবে না। আর যে নেকি সে করেছে, তার কোনোটা বাতিল হবে না। মুজাহিদের কাছে হাদম মানে আমলের প্রাপ্য থেকে কিছু কমে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Line Between Them Falls",
+          "bn": "দুই শব্দের সীমানা কোথায়"
+        },
+        "p": [
+          {
+            "en": "Not every source draws the line between the two words in the same place. Qatada himself appears twice in at-Tabari. In the report through Ma'mar he gives the common reading: zulm is an increase in his evil deeds, and his good deeds are not pared down. In the report through Sa'id the line moves: he will not fear being wronged so that he goes unrewarded for his deed, nor his due being reduced so that his deed is not paid in full. There both words concern the good deed and its reward.",
+            "bn": "সব সূত্র দুই শব্দের সীমানা একই জায়গায় টানে না। তাবারীর কাছে কাতাদার কথাই দুবার আসে। মা'মারের সূত্রে তিনি প্রচলিত ব্যাখ্যাই দেন: যুলম মানে গুনাহ বাড়ানো, আর তার নেকি কাটা হবে না। সাঈদের সূত্রে সীমানা সরে যায়। সেখানে তিনি বলেন, সে এ ভয় করবে না যে তার উপর যুলম হবে আর আমলের কোনো প্রতিদানই সে পাবে না। এ ভয়ও করবে না যে তার প্রাপ্য কমানো হবে আর আমলের পুরো বিনিময় মিলবে না। এখানে দুটি শব্দই নেক আমল আর তার প্রতিদান নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi moves zulm in the same direction. In his gloss, zulman means a reduction in the reward of his obedience, and no increase on him in his evil deeds; hadman is the curtailing of his due. He then brings al-Mawardi's distinction: zulm is withholding a right entirely, and hadm is withholding part of it. Hadm is still a form of zulm, al-Mawardi adds, though the two differ in one respect. Qatada's second report reads much the same way: a deed left wholly unrewarded, and a deed paid short.",
+            "bn": "কুরতুবীও যুলমকে একই দিকে সরিয়ে নেন। তাঁর ব্যাখ্যায় যুলমান মানে আনুগত্যের সওয়াব কমিয়ে দেওয়া, সঙ্গে গুনাহ না বাড়ানোর কথাও আছে। আর হাদমান মানে তার প্রাপ্য হক থেকে কেটে নেওয়া। এরপর তিনি মাওয়ারদীর পার্থক্যটি আনেন। যুলম হলো পুরো হক আটকে রাখা, হাদম হলো তার একটা অংশ আটকে রাখা। মাওয়ারদী যোগ করেন, হাদমও যুলমেরই এক রূপ, যদিও এক দিক থেকে দুটি আলাদা। কাতাদার দ্বিতীয় বর্ণনাও প্রায় এভাবেই পড়া যায়: এক আমলের কোনো প্রতিদানই না পাওয়া, আরেক আমলের প্রতিদান কম পাওয়া।"
+          },
+          {
+            "en": "These readings are kept as the sources give them. A sin of someone else laid on a person, a good deed voided outright, a reward trimmed at the edges: the commentators differ on which word names which harm, and none of them settles the question for the others. What they share is the shape of the verse. Two words, joined by wa-la, close off the reckoning on two sides, and on each reading the believer is told that neither side will be breached.",
+            "bn": "ব্যাখ্যাগুলো সূত্রে যেমন আছে তেমনই রাখা হলো। অন্যের গুনাহ কারও ঘাড়ে চাপানো, কোনো নেকি পুরোপুরি বাতিল করা, কিংবা প্রতিদান থেকে একটু একটু ছেঁটে ফেলা, কোন শব্দ কোন ক্ষতির নাম, তা নিয়ে তাফসীরকারদের মত আলাদা। কেউ অন্যদের উপর নিজের মত চাপিয়ে দেননি। তবে আয়াতের গড়ন সবাই একইভাবে দেখেন। ওয়ালা দিয়ে জোড়া দুটি শব্দ হিসাবের দুই দিক বন্ধ করে দেয়। আর প্রতিটি পাঠেই মুমিনকে জানানো হয়, কোনো দিক থেকেই ফাটল ধরবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Justice, Not Might",
+          "bn": "শক্তি নয়, ইনসাফ"
+        },
+        "p": [
+          {
+            "en": "A last group of reports reads hadm through force. Ibn 'Abbas, in at-Tabari's chain through 'Ikrima, glosses hadman with a single word: ghasban, seizure, taking by force. Ad-Dahhak, also in at-Tabari, describes hadm as one man overpowering another by his strength. In both, hadm is not only a smaller share. It is a right taken by the stronger from the weaker, and the verse says that the believer will not fear it.",
+            "bn": "শেষ একদল বর্ণনা হাদমকে পড়ে জবরদস্তির অর্থে। তাবারীর বর্ণনায় ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) হাদমান-এর অর্থ দেন এক শব্দে: গাসবান, অর্থাৎ জোর করে ছিনিয়ে নেওয়া। তাবারীর কাছেই দাহহাক হাদমের বর্ণনা দেন এভাবে: একজন মানুষ শক্তির জোরে আরেকজনকে দমিয়ে ফেলে। দুই ব্যাখ্যাতেই হাদম শুধু কম ভাগ পাওয়া নয়। এ হলো দুর্বলের হক, যা সবল কেড়ে নেয়। আয়াত বলছে, মুমিন এ ভয়ও করবে না।"
+          },
+          {
+            "en": "Two reports carry this to the Day itself. In one, which at-Tabari gives from Ibn 'Abbas through a different chain, the verse is explained as an assurance: Allah has full power to overpower people and take them by His strength and severity, yet on that Day what stands between Him and them is justice. Ad-Dahhak explains it the same way: not might, but justice, and no wrong done to them. Both are explanations of the verse's meaning by a Companion and a Successor, not separate words of Allah or sayings of the Prophet ﷺ.",
+            "bn": "দুটি বর্ণনা কথাটাকে সেই দিন পর্যন্ত নিয়ে যায়। একটি তাবারী আনেন ইবন আব্বাস (রাঃ) থেকে, ভিন্ন এক সনদে। সেখানে আয়াতকে ব্যাখ্যা করা হয়েছে এক আশ্বাস হিসেবে। মানুষকে দমন করার, শক্তি আর কঠোরতা দিয়ে পাকড়াও করার পূর্ণ ক্ষমতা আল্লাহর আছে। তবু সেদিন তাঁর আর তাদের মাঝে থাকবে শুধু ইনসাফ। দাহহাকও একইভাবে ব্যাখ্যা করেন: শক্তি নয়, ইনসাফ, আর তাদের উপর কোনো যুলম নেই। দুটিই আয়াতের অর্থ নিয়ে একজন সাহাবী ও একজন তাবেয়ীর ব্যাখ্যা। এগুলো আল্লাহর আলাদা কোনো বাণী নয়, নবী ﷺ-এর হাদীসও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fear Taken Away",
+          "bn": "যে ভয় তুলে নেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it. The narrations Ibn Kathir brings in this passage belong to the intercession of 20:109 and the wrong carried in 20:111, not to this verse. As-Sa'di closes with a verse instead of a report. The believer's sins are forgiven, he says, his faults cleansed and his good deeds multiplied, and he cites 4:40: if it is a good deed, He multiplies it. Beyond fairness, then, as-Sa'di finds generosity, but he draws it from that other verse.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। এ অংশে ইবন কাসীর যেসব বর্ণনা আনেন, সেগুলো ২০:১০৯-এর সুপারিশ আর ২০:১১১-এর যুলমের বোঝা নিয়ে, এ আয়াত নিয়ে নয়। সা'দী শেষ করেন কোনো বর্ণনা দিয়ে নয়, আরেকটি আয়াত দিয়ে। তিনি বলেন, মুমিনের গুনাহ মাফ হবে, দোষত্রুটি ধুয়ে যাবে, নেকি বহুগুণ হবে। প্রমাণ হিসেবে আনেন ৪:৪০: নেকি হলে তিনি তা বহুগুণ করে দেন। ইনসাফের উপরে সা'দী তাই দয়াও দেখতে পান, তবে তা নেন ওই অন্য আয়াত থেকে।"
+          },
+          {
+            "en": "What this verse removes is one particular fear. It is not the fear of Allah, which the warnings of the very next verse are sent to stir, in the hope that they may be God-conscious. It is the fear of being cheated. A person may hold back from good because he doubts it will count, or because he thinks the account will be tilted by what was never his. Here the account is described in advance. What remains for the reader is the part the verse lays on him: the deeds, and the faith they are done in.",
+            "bn": "এ আয়াত একটি নির্দিষ্ট ভয় সরিয়ে দেয়। সেটা আল্লাহর ভয় নয়। ঠিক পরের আয়াতের সতর্কবাণীগুলো তো সেই ভয় জাগাতেই এসেছে, যাতে তারা তাকওয়া অবলম্বন করে। সরানো হয়েছে ঠকে যাওয়ার ভয়। অনেকে ভালো কাজ থেকে পিছিয়ে থাকে এ সন্দেহে যে তা গোনাতেই আসবে না। কেউ ভাবে, যা তার নয় তা দিয়েই তার হিসাব ভারী করা হবে। এখানে হিসাবের ধরন আগেভাগেই জানিয়ে দেওয়া হলো। পাঠকের জন্য বাকি থাকে আয়াত যে অংশটুকু তার উপর রেখেছে: আমল, আর যে ঈমান নিয়ে তা করা হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "20:114": {
     "sections": [
       {

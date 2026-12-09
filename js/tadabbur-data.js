@@ -48353,6 +48353,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not read Allah's delay as His approval: use the time you are given to turn back, and leave others' reckoning to the term He has named.",
     "lessonBn": "আল্লাহর দেরিকে তাঁর সম্মতি ভাববেন না। যে সময় আপনাকে দেওয়া হয়েছে, তা ফিরে আসার কাজে লাগান, আর অন্যের হিসাব ছেড়ে দিন তাঁর ঠিক করা মেয়াদের উপর।"
+  },
+  "20:112": {
+    "reflectionEn": "One verse earlier, a man reaches the Day carrying wrong, and he fails. Now the scale turns: whoever does righteous deeds while he believes. Of him the verse says only this: he will not fear wrong, and he will not fear having anything shaved off. His sins will not be swollen with what others did, and his good deeds will not be quietly docked. No promise of a large reward is made in these words; the promise is fairness, exact and complete. Yet that is the fear that keeps many people from beginning: that the small good they manage will not count. The verse removes it. I am the one who must do the deeds, and do them in faith. The counting is not mine to worry over.",
+    "reflectionBn": "এক আয়াত আগে একজন মানুষ যুলমের বোঝা মাথায় নিয়ে সেই দিনে পৌঁছায়, আর ব্যর্থ হয়। এবার পাল্লা ঘোরে আরেকজনের দিকে: যে ঈমান রেখে নেক আমল করে। তার সম্পর্কে আয়াত শুধু এটুকু বলে: সে অবিচারের ভয় করবে না, কিছু কেটে নেওয়ারও ভয় করবে না। অন্যের করা গুনাহ তার ঘাড়ে চেপে তার গুনাহ ফুলে উঠবে না। তার নেকি থেকেও চুপিচুপি কিছু বাদ যাবে না। এ কথাগুলোয় বড় পুরস্কারের ঘোষণা নেই। ঘোষণা আছে ইনসাফের, নিখুঁত আর পূর্ণ। অথচ অনেকেই শুরু করতে পারে না ঠিক এই ভয়ে: আমার সামান্য ভালো কাজ হয়তো গোনাতেই আসবে না। আয়াতটি সেই ভয় সরিয়ে দেয়। আমল করার দায় আমার, আর তা করতে হবে ঈমানের সঙ্গে। হিসাব নিয়ে দুশ্চিন্তা আমার কাজ নয়।",
+    "pointsEn": [
+      "Which good deed have I put off because I doubted it would count for much?",
+      "Do I treat my faith as the ground my deeds stand on, or as something separate from what I do each day?",
+      "When I picture the reckoning, is my first feeling fear of injustice, or fear of my own record?",
+      "If I trust that nothing of my good will be docked, how should I treat the people whose rights I could quietly reduce?",
+      "What would change in my week if I stopped measuring my deeds and simply did them well?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটা আমি ফেলে রেখেছি শুধু এই সন্দেহে যে তার তেমন কোনো দাম হবে না?",
+      "আমার ঈমানকে কি আমি আমলের ভিত হিসেবে দেখি, নাকি রোজকার কাজকর্ম থেকে আলাদা কিছু ভাবি?",
+      "হিসাবের দিনের কথা মনে এলে আমার প্রথম ভয়টা কী: অবিচারের ভয়, নাকি নিজের আমলনামার ভয়?",
+      "আমার নেকি থেকে কিছুই কাটা যাবে না, এ ভরসা যদি থাকে, তবে যাদের হক আমি চুপিচুপি কমিয়ে দিতে পারি, তাদের সঙ্গে আমার আচরণ কেমন হওয়া উচিত?",
+      "আমল মাপামাপি ছেড়ে শুধু সুন্দর করে করতে থাকলে এ সপ্তাহে আমার জীবনে কী বদলাত?"
+    ],
+    "lessonEn": "Do righteous deeds with faith and leave the counting to Allah: nothing will be added to your sins that is not yours, and nothing taken from your good.",
+    "lessonBn": "ঈমানের সঙ্গে নেক আমল করুন, হিসাব আল্লাহর হাতে ছেড়ে দিন। আপনার নয় এমন গুনাহ আপনার ঘাড়ে চাপবে না, আর আপনার নেকি থেকেও কিছু কমবে না।"
   }
 };
 
