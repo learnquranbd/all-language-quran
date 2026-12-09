@@ -11635,6 +11635,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:153": {
+    "sections": [
+      {
+        "h": {
+          "en": "Straight After the Sentence",
+          "bn": "রায়ের ঠিক পরের আয়াত"
+        },
+        "p": [
+          {
+            "en": "The verse before this one passes sentence on those who took the calf: anger from their Lord and humiliation in the life of this world. Verse 153 follows it without a break. The article on 7:152 has already set out what Ibn Kathir says here about repentance from any sin, and how the people repented in 2:54, so neither is retold here. At-Tabari puts the link in one line: just as Allah accepted the calf-worshippers' repentance after their disbelief, this verse tells that He accepts it from every penitent.",
+            "bn": "আগের আয়াতে বাছুর-পূজারিদের উপর রায় এসেছে: তাদের রবের পক্ষ থেকে ক্রোধ, আর দুনিয়ার জীবনে লাঞ্ছনা। ১৫৩ নম্বর আয়াত আসে তার পরপরই, কোনো বিরতি ছাড়া। যেকোনো গুনাহ থেকে তওবা নিয়ে ইবন কাসীর এখানে যা বলেন, আর ২:৫৪ আয়াতে লোকেরা কীভাবে তওবা করেছিল, ৭:১৫২-এর প্রবন্ধে তা আগেই এসেছে। তাই এখানে আবার বলা হচ্ছে না। তাবারী যোগসূত্রটা একটি বাক্যে বেঁধে দেন: বাছুর-পূজারিদের কুফরির পরও আল্লাহ যেমন তাদের তওবা কবুল করেছিলেন, এ আয়াত জানাচ্ছে, তেমনি তিনি প্রত্যেক তওবাকারীর তওবাই কবুল করেন।"
+          },
+          {
+            "en": "Read the story's own words beside it. In 7:149, once regret had overcome them, the people said that if their Lord did not have mercy on them and forgive them, they would be among the losers. In 7:151 Musa (AS) asked forgiveness for himself and his brother, and entry into Allah's mercy, calling Him the most merciful of the merciful. Verse 153 closes on the same pair, forgiveness and mercy, now as two names: Ghafur, Rahim. The commentaries fetched here do not draw this line; it is visible in the passage itself.",
+            "bn": "কাহিনির নিজের কথাগুলো পাশে রেখে পড়ুন। ৭:১৪৯ আয়াতে আফসোস যখন তাদের ঘিরে ধরল, লোকেরা বলল: আমাদের রব যদি আমাদের উপর দয়া না করেন আর ক্ষমা না করেন, তবে আমরা ক্ষতিগ্রস্তদের দলে পড়ে যাব। ৭:১৫১ আয়াতে মূসা (আঃ) নিজের আর ভাইয়ের জন্য ক্ষমা চাইলেন, চাইলেন আল্লাহর রহমতে প্রবেশ, আর তাঁকে ডাকলেন দয়ালুদের মধ্যে সবচেয়ে বড় দয়ালু বলে। ১৫৩ নম্বর আয়াত শেষ হয় সেই একই জোড়ায়, ক্ষমা আর রহমত, এবার দুটি নাম হয়ে: গাফূর, রাহীম। এখানে পড়া তাফসীরগুলো এই রেখাটা টানেনি। অনুচ্ছেদটার ভেতরেই তা চোখে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Misdeeds Left Unnarrowed",
+          "bn": "যে মন্দ কাজের সীমা টানা নেই"
+        },
+        "p": [
+          {
+            "en": "Al-sayyi'at, the misdeeds: plural, with the article, and the verse puts no limit on them. The commentators fill the word in their own ways. At-Tabari: any sin a person committed, whether the disobedience was small or great, disbelief or something other than disbelief. Al-Qurtubi and the Muyassar gloss it with the same two words, disbelief and sins. As-Sa'di lists three tiers: shirk, the major sins and the minor ones. None of them leaves the gravest wrong out of the word.",
+            "bn": "আস-সাইয়িআত, মানে মন্দ কাজগুলো। শব্দটা বহুবচন, সঙ্গে নির্দিষ্টবাচক আল, আর আয়াত এর কোনো সীমা টানেনি। তাফসীরকারেরা শব্দটা ভরেছেন যার যার মতো। তাবারীর কথায়: মানুষ যে গুনাহই করুক, নাফরমানি ছোট হোক বা বড়, কুফরি হোক বা কুফরি ছাড়া অন্য কিছু। কুরতুবী আর মুয়াসসার একই দুটি শব্দে ব্যাখ্যা দেন: কুফরি আর গুনাহ। সা'দী তিনটি স্তর গুনে দেন: শিরক, কবীরা গুনাহ আর সগীরা গুনাহ। সবচেয়ে গুরুতর অন্যায়কে তাঁদের কেউই শব্দটার বাইরে রাখেননি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reaches the same breadth in its own phrasing: those who fall into sin, if they repent and correct their belief, Allah forgives in His mercy, with no regard to the gravity of the act. The breadth is not a promise to the one who stays where he is. Every reading above hangs it on two conditions the verse itself names, repenting and believing. What it rules out is the private verdict a person passes on himself, that his own deed is the one too large to bring back.",
+            "bn": "মাআরিফুল কুরআনও নিজের ভাষায় একই প্রশস্ততায় পৌঁছায়: যারা গুনাহে জড়িয়ে পড়ে, তারা তওবা করলে আর নিজেদের ঈমান শুধরে নিলে আল্লাহ রহমত করে তাদের ক্ষমা করেন, কাজটা যত গুরুতরই হোক। তবে যে যেখানে আছে সেখানেই থেকে যায়, তার জন্য এ প্রশস্ততা কোনো প্রতিশ্রুতি নয়। উপরের প্রতিটি ব্যাখ্যা একে ঝুলিয়ে রেখেছে দুটি শর্তে, আর শর্ত দুটির নাম আয়াত নিজেই দিয়েছে: তওবা আর ঈমান। এ আয়াত যা নাকচ করে, তা হলো মানুষের নিজের উপর দেওয়া গোপন রায়। সেই রায় বলে, আমার এই কাজটাই এত বড় যে ফিরিয়ে নেওয়া যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After It, Said Twice",
+          "bn": "দুবার বলা 'এরপর'"
+        },
+        "p": [
+          {
+            "en": "The phrase min ba'diha, after it, comes twice in fourteen words: once after then they repented, and again after your Lord, right before the two names. The pronoun is feminine, and the commentators differ over what it points to. Al-Qurtubi takes the first as after doing the misdeeds and the second as after the repentance. The Muyassar reads them the same way: they returned after doing them, and your Lord is forgiving after sincere repentance. On this reading the two phrases mark two moments, one behind the other.",
+            "bn": "মিন বা'দিহা, মানে এরপর। কথাটা চৌদ্দ শব্দের ভেতরে আসে দুবার: একবার 'তারপর তারা তওবা করল'-এর পরে, আরেকবার 'তোমার রব'-এর পরে, ঠিক দুই নামের আগে। সর্বনামটি স্ত্রীলিঙ্গ। কোন জিনিসের দিকে তা ইঙ্গিত করে, তা নিয়ে তাফসীরকারদের মত আলাদা। কুরতুবী প্রথমটিকে ধরেন মন্দ কাজগুলো করার পরে, আর দ্বিতীয়টিকে তওবার পরে। মুয়াসসারও একইভাবে পড়েন: কাজগুলো করার পর তারা ফিরে এসেছে, আর খাঁটি তওবার পর তোমার রব ক্ষমাশীল। এ পাঠে দুই 'এরপর' দুটি আলাদা মুহূর্ত, একটির পেছনে আরেকটি।"
+          },
+          {
+            "en": "As-Sa'di explains only the second, and lands with al-Qurtubi: after this state, the state of repenting from misdeeds and returning to acts of obedience. Ibn Kathir explains the second differently. In the Arabic of his tafsir, the min ba'diha that follows your Lord means after that deed. On his reading both phrases look back to the same point, the misdeed itself; on al-Qurtubi's, the Muyassar's and as-Sa'di's, the second looks back to the repentance. The texts fetched here record both and settle nothing between them.",
+            "bn": "সা'দী শুধু দ্বিতীয়টির ব্যাখ্যা দেন, আর তাঁর ব্যাখ্যা কুরতুবীর সঙ্গে মেলে: এই অবস্থার পরে, মানে মন্দ কাজ থেকে তওবা করে আনুগত্যের দিকে ফিরে আসার অবস্থার পরে। ইবন কাসীর দ্বিতীয়টির ব্যাখ্যা দেন অন্যভাবে। তাঁর আরবি তাফসীরে 'তোমার রব'-এর পরের মিন বা'দিহা মানে সেই কাজটির পরে। তাঁর পাঠে দুটি কথাই ফিরে তাকায় একই বিন্দুর দিকে, মানে গুনাহর কাজটির দিকে। কুরতুবী, মুয়াসসার আর সা'দীর পাঠে দ্বিতীয়টি ফিরে তাকায় তওবার দিকে। এখানে পড়া লেখাগুলো দুটি মতই রেখেছে, কোনোটির পক্ষে রায় দেয়নি।"
+          },
+          {
+            "en": "Each reading lets the reader hear something. With Ibn Kathir, the stress falls on what is forgiven: even after that deed, your Lord is Forgiving. With al-Qurtubi and as-Sa'di, it falls on the order of things: the forgiveness is found on the far side of the turning, not before it. Whichever way the phrase points, the verse's own wording holds two things together: a misdeed that does not close the way, and a way that runs through repentance. Holding the two together is safer than choosing one to suit one's mood.",
+            "bn": "দুটি পাঠই পাঠককে কিছু একটা শোনায়। ইবন কাসীরের পাঠে জোরটা পড়ে কী ক্ষমা হচ্ছে তার উপর: সেই কাজটির পরেও তোমার রব ক্ষমাশীল। কুরতুবী আর সা'দীর পাঠে জোরটা পড়ে ক্রমের উপর: ক্ষমা মেলে ফিরে আসার ওপারে, তার আগে নয়। কথাটা যেদিকেই ইঙ্গিত করুক, আয়াতের নিজের শব্দ দুটি জিনিস একসঙ্গে ধরে রাখে: এমন গুনাহ যা পথ বন্ধ করে না, আর এমন পথ যা তওবার ভেতর দিয়ে যায়। মেজাজ বুঝে একটা বেছে নেওয়ার চেয়ে দুটোকে একসঙ্গে ধরে রাখাই নিরাপদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repented, and Then Believed",
+          "bn": "তওবা, তারপর ঈমান"
+        },
+        "p": [
+          {
+            "en": "The verse orders its verbs: thumma tabu, then they repented, wa amanu, and believed. At-Tabari spells out the first. They went back to seeking Allah's pleasure by turning to what He loves from what He dislikes, and to what pleases Him from what angers Him, after their bad deeds. Repentance, for him, is a change of direction more than a feeling. A person leaves the thing that displeases and moves towards the thing that pleases, and the turning is measured by where he now stands.",
+            "bn": "আয়াত ক্রিয়াগুলোকে একটা ক্রমে সাজিয়েছে: সুম্মা তাবূ, তারপর তারা তওবা করল, ওয়া আমানূ, আর ঈমান আনল। প্রথমটির ব্যাখ্যা তাবারী খুলে বলেন। মন্দ কাজের পর তারা আবার আল্লাহর সন্তুষ্টির খোঁজে ফিরে গেল। যা তিনি অপছন্দ করেন তা ছেড়ে গেল যা তিনি ভালোবাসেন তার দিকে, যাতে তিনি অসন্তুষ্ট হন তা ছেড়ে গেল যাতে তিনি সন্তুষ্ট হন তার দিকে। তাঁর কাছে তওবা যতটা অনুভূতি, তার চেয়ে বেশি দিক বদলানো। মানুষ অপছন্দের জিনিস ছেড়ে পছন্দের জিনিসের দিকে এগোয়। আর ফেরাটা মাপা হয় সে এখন কোথায় দাঁড়িয়ে আছে তা দিয়ে।"
+          },
+          {
+            "en": "Then what does wa amanu add, after the turning? At-Tabari gives it a pointed object. They believed that Allah accepts the repentance of sinners and turns to those who come back, and they believed it with sincere hearts and with certainty. Belief here, on his reading, is trust in the acceptance itself. A person can stop a sin and still doubt that he has been received, and at-Tabari places that doubt inside the verse's condition: the penitent is asked to believe that the door he knocked on was opened.",
+            "bn": "তওবার পর ওয়া আমানূ তাহলে নতুন কী যোগ করে? তাবারী এর একটা নির্দিষ্ট বিষয় বলে দেন। তারা বিশ্বাস করল যে আল্লাহ গুনাহগারের তওবা কবুল করেন আর যারা ফিরে আসে তাদের দিকে ফিরে তাকান। আর এ বিশ্বাস ছিল খাঁটি অন্তর আর দৃঢ় প্রত্যয় নিয়ে। তাঁর পাঠে এখানে ঈমান মানে কবুল হওয়ার উপরই ভরসা। মানুষ গুনাহ ছেড়ে দিয়েও সন্দেহে থাকতে পারে, আমাকে কি আদৌ গ্রহণ করা হলো? তাবারী এই সন্দেহের জবাবটাকে আয়াতের শর্তের ভেতরেই বসিয়ে দেন। তওবাকারীর কাছে চাওয়া হচ্ছে, সে যেন বিশ্বাস করে যে দরজায় সে কড়া নেড়েছে তা খুলে গেছে।"
+          },
+          {
+            "en": "The others place the weight elsewhere. The Muyassar, which counts disbelief among the misdeeds, says they returned after doing them to faith and righteous deeds; belief here is the way back into faith itself. As-Sa'di says they believed in Allah and in what He made obligatory of belief in Him, and adds that belief is not complete except with the deeds of the heart and the deeds of the limbs that follow from it. Three readings, three weights: trust in acceptance, a return to faith, and faith made whole by action.",
+            "bn": "বাকিরা ভারটা রাখেন অন্য জায়গায়। মুয়াসসার মন্দ কাজের মধ্যে কুফরিকেও গোনেন। তিনি বলেন, সেসব কাজ করার পর তারা ফিরে এল ঈমান আর নেক আমলের দিকে। এখানে ঈমান মানে ঈমানের ভেতরেই ফিরে আসা। সা'দী বলেন, তারা ঈমান আনল আল্লাহর উপর, আর তাঁর প্রতি ঈমানের যা কিছু তিনি ফরজ করেছেন তার উপর। সঙ্গে যোগ করেন, অন্তরের আমল আর অঙ্গপ্রত্যঙ্গের আমল ছাড়া ঈমান পূর্ণ হয় না, যে আমলগুলো ঈমান থেকেই জন্ম নেয়। তিনটি পাঠ, তিন জায়গায় ভার: কবুলের উপর ভরসা, ঈমানে ফিরে আসা, আর আমলে পূর্ণ হওয়া ঈমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Regret, Quitting, Resolve",
+          "bn": "আফসোস, ছেড়ে দেওয়া, সংকল্প"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives repentance a shape in three parts. They repented, he says, by regretting what had passed, by quitting the misdeeds, and by resolving not to return to them. Each part faces a different way: regret looks back, quitting holds the present, and resolve looks ahead. The Muyassar names the whole with one phrase, tawba nasuh, sincere repentance, and makes it the moment after which your Lord is Forgiving. Neither text asks for anything dramatic. Both ask for something whole: a turning that covers past, present and future.",
+            "bn": "সা'দী তওবাকে তিন ভাগে একটা চেহারা দেন। তাঁর কথায়, তারা তওবা করল যা হয়ে গেছে তার জন্য আফসোস করে, মন্দ কাজগুলো ছেড়ে দিয়ে, আর সেদিকে আর না ফেরার সংকল্প করে। প্রতিটি ভাগের মুখ ভিন্ন দিকে। আফসোস পেছনে তাকায়, ছেড়ে দেওয়া বর্তমানকে আঁকড়ে রাখে, আর সংকল্প সামনে তাকায়। মুয়াসসার পুরোটার নাম দেন এক কথায়, তওবা নাসূহ, মানে খাঁটি তওবা। এর পরেই, তাঁর পাঠে, তোমার রব ক্ষমাশীল। কোনো লেখাই নাটকীয় কিছু চায় না। দুটোই চায় পূর্ণ কিছু: এমন ফেরা যা অতীত, বর্তমান আর ভবিষ্যৎ তিনটিকেই ঢেকে নেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds a point of timing. It is wise, it says, to turn to Allah in repentance instantly after every sinful act. The advice fits the verse's thumma, then: repentance follows the misdeed, and nothing in the verse suggests the gap should be long. Delay has its own cost, because a sin left standing becomes a habit and then a part of how a person sees himself. Turning at once keeps the misdeed a thing done, rather than a thing one has become.",
+            "bn": "মাআরিফুল কুরআন সময়ের একটা কথা যোগ করে। সেখানে বলা হয়েছে, প্রতিটি গুনাহর পর সঙ্গে সঙ্গে তওবা করে আল্লাহর দিকে ফিরে আসাই বুদ্ধিমানের কাজ। পরামর্শটা আয়াতের সুম্মা, মানে 'তারপর', শব্দের সঙ্গে খাপ খায়। তওবা আসে মন্দ কাজের পরে, আর মাঝের ফাঁকটা লম্বা হওয়া উচিত, এমন কোনো ইঙ্গিত আয়াতে নেই। দেরি করারও একটা দাম আছে। যে গুনাহ ফেলে রাখা হয়, তা অভ্যাসে পরিণত হয়, তারপর মানুষ নিজেকে সেভাবেই দেখতে শুরু করে। সঙ্গে সঙ্গে ফিরে এলে গুনাহটা থেকে যায় একটা করা কাজ হয়ে, মানুষের পরিচয় হয়ে ওঠে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covered, Not Put on Show",
+          "bn": "ঢেকে রাখা, ফাঁস করা নয়"
+        },
+        "p": [
+          {
+            "en": "La-ghafurun, surely Forgiving. At-Tabari's gloss is concrete: covering their bad deeds over them, and not exposing them by them. The Muyassar uses nearly the same words: forgiving of their deeds, not exposing them by them. For both, forgiveness has a public side as well as a private one. The penitent is not only released from the deed; he is not made to wear it. Whatever he did, the One who saw it all chooses not to put it on show once he has turned.",
+            "bn": "লা-গাফূর, অবশ্যই ক্ষমাশীল। তাবারীর ব্যাখ্যা খুব স্পষ্ট: তাদের মন্দ কাজগুলো তাদের উপর ঢেকে রাখেন, সেগুলো দিয়ে তাদের লাঞ্ছিত করেন না, ফাঁস করেন না। মুয়াসসারের ভাষাও প্রায় একই: তাদের আমল ক্ষমা করেন, সেগুলো দিয়ে তাদের ফাঁস করেন না। দুজনের কাছেই ক্ষমার একটা প্রকাশ্য দিক আছে, শুধু গোপন দিক নয়। তওবাকারী কেবল কাজটা থেকে মুক্তিই পায় না, কাজটাকে গায়ে চাপিয়ে তাকে ঘুরতেও হয় না। সে যা-ই করে থাকুক, যিনি সবই দেখেছেন, সে ফিরে আসার পর তিনিই তা প্রকাশ না করার পথ বেছে নেন।"
+          },
+          {
+            "en": "As-Sa'di adds the measure. He forgives the misdeeds and erases them, he says, even if they were the earth's fill. The phrase is his, written as his own comment on this word, and it is read here as his, with nothing attached to it. Set beside at-Tabari's covering, it gives two sides of one act: the deed is hidden from others and erased altogether. A reader who weighs his past by its size has been told, by a commentator, that size does not set the limit here.",
+            "bn": "সা'দী এর সঙ্গে মাপের কথা যোগ করেন। তিনি বলেন, আল্লাহ মন্দ কাজগুলো ক্ষমা করেন আর মুছে দেন, সেগুলো পৃথিবী-ভরা হলেও। কথাটা তাঁর নিজের, এই শব্দের উপর তাঁর নিজের মন্তব্য হিসেবে লেখা। এখানেও তা তাঁর কথা হিসেবেই পড়া হচ্ছে, সঙ্গে আর কিছু জোড়া হচ্ছে না। তাবারীর 'ঢেকে রাখা'-র পাশে রাখলে একই কাজের দুটি দিক দেখা যায়: অন্যদের চোখ থেকে কাজটা লুকানো, আর তা একেবারে মুছে ফেলা। যে পাঠক নিজের অতীতকে তার আকার দিয়ে মাপে, একজন তাফসীরকার তাকে জানিয়ে দিলেন, আকার এখানে সীমা টানে না।"
+          },
+          {
+            "en": "Rahim, Merciful, then carries the account past forgiveness. As-Sa'di explains it three ways: merciful by accepting the repentance, by granting success in good deeds, and by accepting those deeds too. On his reading mercy does not stop at wiping the slate. It goes on into the days after, helping the penitent do good and receiving what he does. At-Tabari, as the next section shows, widens the same name in another direction, from the people of the calf to everyone who repents as they did.",
+            "bn": "রাহীম, দয়ালু, এ নাম হিসাবটাকে ক্ষমার পরেও টেনে নিয়ে যায়। সা'দী একে তিনটি দিক থেকে ব্যাখ্যা করেন: তওবা কবুল করে দয়া, নেক কাজের তাওফীক দিয়ে দয়া, আর সেই কাজগুলোও কবুল করে দয়া। তাঁর পাঠে রহমত পুরোনো হিসাব মুছে দিয়েই থেমে যায় না। তা চলতে থাকে পরের দিনগুলোতেও, তওবাকারীকে ভালো কাজে সাহায্য করে, আর সে যা করে তা গ্রহণ করে। তাবারী একই নামকে প্রশস্ত করেন অন্য দিকে, বাছুরের লোকদের থেকে তাদের মতো তওবা করা প্রত্যেকের দিকে। পরের অংশে সে কথা আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone Who Repents Like Them",
+          "bn": "তাদের মতো যে-ই তওবা করে"
+        },
+        "p": [
+          {
+            "en": "Inna rabbaka, indeed your Lord: the address has turned. Ibn Kathir, in the Arabic of his tafsir, glosses it as O Muhammad, O Messenger of mercy and Prophet of light; the abridged English renders the titles as Messenger of Repentance and Prophet of Mercy. He frames the verse as Allah alerting His servants and guiding them, and says that for this reason the story was followed by it. The story of Musa's (AS) people has been told, and the closing word about it is spoken to the Prophet ﷺ.",
+            "bn": "ইন্না রাব্বাকা, নিশ্চয়ই তোমার রব: সম্বোধনটা এখানে ঘুরে গেছে। ইবন কাসীর তাঁর আরবি তাফসীরে এর ব্যাখ্যা দেন, হে মুহাম্মাদ, হে রহমতের রাসূল আর নূরের নবী। সংক্ষিপ্ত ইংরেজি সংস্করণে উপাধি দুটি এসেছে তওবার রাসূল আর রহমতের নবী হিসেবে। তিনি আয়াতটিকে দেখেন এভাবে: আল্লাহ তাঁর বান্দাদের সতর্ক করছেন আর পথ দেখাচ্ছেন। তিনি বলেন, এ কারণেই কাহিনির পরপর এ আয়াত আনা হয়েছে। মূসা (আঃ)-এর জাতির কাহিনি বলা শেষ, আর সে বিষয়ে শেষ কথাটা বলা হচ্ছে নবী ﷺ-কে উদ্দেশ করে।"
+          },
+          {
+            "en": "At-Tabari then widens the name Rahim in so many words: merciful to them, and to everyone like them among the penitent. The Muyassar ends with the same phrase. The widening is theirs, stated in their own commentary, and it is what lets a later reader stand inside the verse. Ma'arif al-Qur'an draws the same line from the story outward: this implies that those who repent and correct their belief are forgiven. The verse that began with a people of Musa's (AS) time closes, in their hands, on every penitent.",
+            "bn": "এরপর তাবারী রাহীম নামটিকে স্পষ্ট কথায় প্রশস্ত করেন: তাদের প্রতি দয়ালু, আর তওবাকারীদের মধ্যে তাদের মতো প্রত্যেকের প্রতিও। মুয়াসসারও শেষ করেন একই কথায়। এই প্রশস্ত করাটা তাঁদের নিজেদের, তাঁদের তাফসীরে নিজেদের ভাষায় বলা। এর জোরেই পরের যুগের পাঠক আয়াতের ভেতরে নিজের জায়গা খুঁজে পান। মাআরিফুল কুরআনও কাহিনি থেকে বাইরের দিকে একই রেখা টানে: এ থেকে বোঝা যায়, যারা তওবা করে আর ঈমান শুধরে নেয়, তাদের ক্ষমা করা হয়। মূসা (আঃ)-এর যুগের এক জাতিকে দিয়ে শুরু হওয়া আয়াত তাঁদের হাতে শেষ হয় প্রত্যেক তওবাকারীর কথায়।"
+          },
+          {
+            "en": "One report belongs here, mentioned only. Ibn Kathir relays, through Ibn Abi Hatim's chain, that 'Abdullah ibn Mas'ud (RA) was asked about a man who commits zina with a woman and then marries her; he recited this verse ten times and neither permitted it nor forbade it. Ibn Kathir gives no grading, and this article draws no legal ruling from it. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, and none is brought here.",
+            "bn": "একটি বর্ণনা এখানে আসে, শুধু উল্লেখ হিসেবে। ইবন কাসীর ইবন আবী হাতিমের সনদে বর্ণনা করেন: আবদুল্লাহ ইবন মাসউদ (রাঃ)-কে এমন লোক সম্পর্কে জিজ্ঞেস করা হয়েছিল, যে কোনো নারীর সঙ্গে যিনা করে, তারপর তাকে বিয়ে করে। তিনি এ আয়াত মোট ১০ বার তিলাওয়াত করলেন, তা করার আদেশও দিলেন না, নিষেধও করলেন না। ইবন কাসীর এর কোনো মান উল্লেখ করেননি, আর এ প্রবন্ধ এ থেকে কোনো ফিকহি বিধান টানছে না। এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A People of History",
+          "bn": "ইতিহাসের এক জাতি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The calf-worshippers are a people of history, and the verse describes what the text describes: a wrong they did, and a repentance accepted. Ma'arif al-Qur'an notes that those killed in that repentance were given martyrdom and the survivors were forgiven; the article on 7:152 gives al-Qurtubi's account of the same. The verse licenses nothing against any living person or community. Those who did misdeeds is not a label for any group today. It describes anyone who has sinned, and it opens the same way to each.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। বাছুর-পূজারিরা ইতিহাসের এক জাতি। আয়াত সেটুকুই বলে যা পাঠে আছে: তাদের করা একটা অন্যায়, আর কবুল হওয়া একটা তওবা। মাআরিফুল কুরআন জানায়, সেই তওবায় যারা নিহত হয়েছিল তারা শাহাদাত পেয়েছিল, আর যারা বেঁচে ছিল তাদের ক্ষমা করা হয়েছিল। ৭:১৫২-এর প্রবন্ধে একই বিষয়ে কুরতুবীর বর্ণনা এসেছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। 'যারা মন্দ কাজ করেছে' কথাটা আজকের কোনো দলের গায়ে লাগানোর তকমা নয়। এ কথা গুনাহ করা যে কারও বেলায় খাটে, আর প্রত্যেকের জন্য পথটা একইভাবে খোলা।"
+          },
+          {
+            "en": "The story moves on at once. In 7:154 the anger in Musa (AS) subsides and he takes up the tablets, whose writing holds guidance and mercy for those who fear their Lord, and 7:157 will name those who follow the unlettered Prophet. Between them this verse stands as the hinge. It does not ask the reader who else has sinned. It asks what he himself has done, whether he has turned from it, and whether he believes, with the certainty at-Tabari names, that he was received.",
+            "bn": "কাহিনি সঙ্গে সঙ্গে সামনে এগোয়। ৭:১৫৪ আয়াতে মূসা (আঃ)-এর ক্রোধ থেমে আসে, আর তিনি ফলকগুলো তুলে নেন। সেগুলোর লেখায় ছিল পথনির্দেশ আর রহমত, তাদের জন্য যারা তাদের রবকে ভয় করে। আর ৭:১৫৭ আয়াত পরিচয় দেবে তাদের, যারা উম্মী নবীর অনুসরণ করে। এ দুয়ের মাঝে এ আয়াত দাঁড়িয়ে আছে কব্জার মতো। আর কে গুনাহ করেছে, তা পাঠককে জিজ্ঞেস করে না। জিজ্ঞেস করে সে নিজে কী করেছে, সেখান থেকে ফিরেছে কি না। আর তাবারী যে দৃঢ় প্রত্যয়ের কথা বলেন, সেই প্রত্যয় নিয়ে সে কি বিশ্বাস করে যে তাকে গ্রহণ করা হয়েছে?"
+          }
+        ]
+      }
+    ]
+  },
   "7:155": {
     "sections": [
       {

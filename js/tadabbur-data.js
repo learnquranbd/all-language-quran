@@ -44019,6 +44019,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer falsehood when Allah's command comes, and with what He has already put in your hand; the truth does not need to match the lie rope for rope.",
     "lessonBn": "আল্লাহর হুকুম এলে মিথ্যার জবাব দিন, আর দিন তা দিয়ে যা তিনি আগেই আপনার হাতে দিয়ে রেখেছেন। মিথ্যার সঙ্গে রশি গুনে গুনে পাল্লা দেওয়ার দরকার সত্যের পড়ে না।"
+  },
+  "7:153": {
+    "reflectionEn": "A people had worshipped a calf cast from their own jewellery, and the verse before this one passed sentence on them. Then, without a pause, comes this: those who did misdeeds, then repented after them and believed, will find their Lord, after it, Forgiving and Merciful. The words 'after it' come twice in fourteen Arabic words, and the second time they stand right before the two names, as if the misdeed is not allowed the last word. Repentance here has a shape: a turning back, and then a belief that holds. Nothing in the verse makes the door narrow. So I ask what I am still waiting for. Is there something I have told myself is too large to bring back to Him?",
+    "reflectionBn": "নিজেদের অলঙ্কার গলিয়ে বানানো বাছুরের পূজা করেছিল একদল মানুষ। আগের আয়াতে তাদের উপর রায় এসে গেছে। তারপর কোনো বিরতি ছাড়াই এ আয়াত: যারা মন্দ কাজ করেছে, তারপর তওবা করেছে আর ঈমান এনেছে, তাদের রব এরপর অবশ্যই ক্ষমাশীল, দয়ালু। আরবির চৌদ্দটি শব্দের ভেতরে 'এরপর' কথাটা আসে দুবার। দ্বিতীয়বার সেটা বসে ঠিক দুই নামের আগে, যেন শেষ কথাটা গুনাহর হাতে থাকতে দেওয়া হচ্ছে না। তওবার এখানে একটা চেহারা আছে: ফিরে আসা, তারপর এমন ঈমান যা টিকে থাকে। দরজাটা সরু, এমন কোনো কথা আয়াতে নেই। তাই নিজেকে জিজ্ঞেস করি, আমি আর কিসের অপেক্ষায় আছি? এমন কিছু কি আছে, যাকে আমি মনে মনে তাঁর কাছে ফিরিয়ে নেওয়ার পক্ষে বেশি বড় বলে রেখে দিয়েছি?",
+    "pointsEn": [
+      "Is there a sin I have quietly decided is too large to bring back to Allah, and what has that decision cost me?",
+      "When I turn back, do I only feel regret, or do I also leave the act and resolve not to return to it?",
+      "How long do I usually let pass between a slip and my repentance, and what fills that gap?",
+      "Allah covers the penitent instead of exposing them; do I cover the faults others have already turned away from, or keep bringing them up?",
+      "After I have repented, do I live as someone forgiven, or do I still carry the sin as if the door had stayed shut?"
+    ],
+    "pointsBn": [
+      "এমন কোনো গুনাহ কি আছে, যাকে আমি চুপচাপ ঠিক করে ফেলেছি আল্লাহর কাছে নিয়ে যাওয়ার পক্ষে বেশি বড়? এই সিদ্ধান্তের দাম আমাকে কতটা দিতে হয়েছে?",
+      "ফিরে আসার সময় আমি কি শুধু আফসোস করি, নাকি কাজটা ছেড়েও দিই আর আর কখনো না ফেরার সংকল্প করি?",
+      "পা পিছলানো আর তওবার মাঝে আমি সাধারণত কতটা সময় যেতে দিই? সেই ফাঁকটা কী দিয়ে ভরে থাকে?",
+      "তওবাকারীর দোষ আল্লাহ ফাঁস করেন না, ঢেকে রাখেন। অন্যরা যে দোষ থেকে ফিরে এসেছে, আমি কি তা ঢেকে রাখি, নাকি বারবার টেনে আনি?",
+      "তওবার পর আমি কি ক্ষমাপ্রাপ্ত মানুষের মতো বাঁচি, নাকি দরজা বন্ধই আছে ভেবে গুনাহর বোঝা এখনো কাঁধে বয়ে বেড়াই?"
+    ],
+    "lessonEn": "Turn back to Allah as soon as you slip, with regret, leaving the act and resolving not to return, and call no sin too great: after repentance your Lord is Forgiving, Merciful.",
+    "lessonBn": "পা পিছলালেই আল্লাহর দিকে ফিরে আসুন: আফসোস করুন, কাজটা ছাড়ুন, আর না ফেরার সংকল্প করুন। কোনো গুনাহকে বেশি বড় ভাববেন না। তওবার পর আপনার রব ক্ষমাশীল, দয়ালু।"
   }
 };
 
