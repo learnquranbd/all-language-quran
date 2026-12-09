@@ -47713,6 +47713,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your eyes and ears open to Allah's Reminder now; a cover can grow unnoticed in this life and is only seen for what it was on the Day.",
     "lessonBn": "আল্লাহর জিকিরের দিকে এখনই চোখ-কান খোলা রাখুন। আবরণ এই জীবনে নিঃশব্দে জমে ওঠে, আর তার আসল চেহারা দেখা যায় কেবল সেই দিনে।"
+  },
+  "18:107": {
+    "reflectionEn": "The verses just before describe people who laboured all their lives and arrive to find their deeds weigh nothing. Then the scene turns. Those who believed and did righteous deeds have the gardens of al-Firdaws as a nuzul, the word for what a host makes ready for an arriving guest. Five verses earlier the same word was used for Hell, made ready for those who refused. Every soul is travelling towards a place already prepared. What separates the two welcomes is not effort alone, but faith joined to deeds that answer it. So I ask myself: which welcome is the way I live today preparing me for? And do I long for that hospitality enough to let it shape my hours?",
+    "reflectionBn": "আগের আয়াতগুলোতে এমন মানুষের কথা, যারা সারা জীবন খেটেছে, অথচ পৌঁছে দেখে তাদের আমলের কোনো ওজনই নেই। তারপর দৃশ্য বদলে যায়। যারা ঈমান এনেছে আর সৎকাজ করেছে, তাদের জন্য ফিরদাউসের বাগানগুলো নুযুল। নুযুল মানে আগত মেহমানের জন্য মেজবান যা সাজিয়ে রাখেন। পাঁচ আয়াত আগে এই একই শব্দ এসেছে জাহান্নামের বেলায়, যা অস্বীকারকারীদের জন্য প্রস্তুত। প্রতিটি মানুষ এগিয়ে চলেছে এমন এক ঠিকানার দিকে, যা আগে থেকেই তৈরি। দুই আপ্যায়নের তফাত শুধু পরিশ্রমে নয়। তফাত হলো ঈমান, আর সেই ঈমানের জবাবে করা আমল। তাই নিজেকে জিজ্ঞেস করি: আজ আমি যেভাবে বাঁচছি, তা আমাকে কোন আপ্যায়নের জন্য তৈরি করছে? আর সেই মেহমানদারির জন্য আমার মনে কি এতটা টান আছে যে তা আমার দিনের ঘণ্টাগুলোকে বদলে দেয়?",
+    "pointsEn": [
+      "If the place I am heading to is already being made ready, which of this week's choices is deciding which place it will be?",
+      "Where do I lean on belief that never reaches my hands, or on busy deeds whose belief I have never checked?",
+      "When I picture the Garden, do I picture a wage I have earned or a welcome from a Host, and how would the second change my prayers?",
+      "What passing pleasure am I still choosing over a hospitality that does not end?",
+      "Do I ever ask Allah for the highest of the Garden, or have I settled for hoping to scrape in?"
+    ],
+    "pointsBn": [
+      "আমার ঠিকানা যদি আগে থেকেই সাজানো হতে থাকে, তবে এ সপ্তাহের কোন সিদ্ধান্তগুলো ঠিক করে দিচ্ছে ঠিকানাটা কোনটা হবে?",
+      "কোথায় আমি এমন ঈমানের উপর ভর করি, যা কখনো হাতের কাজে নামে না? আর কোথায় এমন ব্যস্ত আমলের উপর, যার পেছনের ঈমান কখনো যাচাই করিনি?",
+      "জান্নাতের কথা ভাবলে আমি কি নিজের কামাই করা মজুরির ছবি দেখি, নাকি এক মেজবানের আপ্যায়ন? দ্বিতীয়টা ভাবলে আমার দোয়া কীভাবে বদলে যেত?",
+      "কোন ক্ষণিকের স্বাদকে আমি এখনো বেছে নিচ্ছি এমন এক মেহমানদারির বদলে, যা কখনো শেষ হয় না?",
+      "আমি কি কখনো আল্লাহর কাছে জান্নাতের সবচেয়ে উঁচু স্থান চাই, নাকি কোনোমতে ঢুকতে পারলেই হলো ভেবে বসে আছি?"
+    ],
+    "lessonEn": "Faith in the heart joined to righteous deeds is what Allah welcomes as His guests; live today as one expected at a feast prepared long before you arrive.",
+    "lessonBn": "অন্তরের ঈমান আর তার সঙ্গে সৎ আমল, এরাই আল্লাহর মেহমান হয়। আজ এমনভাবে বাঁচুন, যেন আপনার পৌঁছানোর বহু আগে থেকে সাজানো এক ভোজে আপনার অপেক্ষা চলছে।"
   }
 };
 

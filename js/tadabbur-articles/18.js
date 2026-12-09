@@ -8003,6 +8003,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Deeds That Weighed Nothing",
+          "bn": "ওজনহীন আমলের পরে"
+        },
+        "p": [
+          {
+            "en": "Inna l-ladhina amanu wa-'amilu s-salihati kanat lahum jannatu l-firdawsi nuzula: those who believed and did righteous deeds, theirs were the gardens of al-Firdaws as a welcome. Ten Arabic words, and they come straight after a hard passage. Verses 18:103 to 18:106 describe the greatest losers as to deeds: people whose striving was lost in this world while they reckoned they were doing well, whose deeds came to nothing, and for whom no weight will be set up on the Day of Resurrection.",
+            "bn": "ইন্নাল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি কানাত লাহুম জান্নাতুল ফিরদাউসি নুযুলা: যারা ঈমান এনেছে আর সৎকাজ করেছে, তাদের জন্য ছিল ফিরদাউসের বাগানগুলো, আপ্যায়ন হিসেবে। আরবিতে মাত্র দশটি শব্দ। আর এগুলো আসে এক কঠিন অংশের ঠিক পরে। ১৮:১০৩ থেকে ১৮:১০৬ আয়াতে আছে আমলের দিক থেকে সবচেয়ে বড় ক্ষতিগ্রস্তদের কথা। দুনিয়ার জীবনে তাদের সব চেষ্টা বৃথা গেছে, অথচ তারা ভেবেছে ভালো কাজই করছে। তাদের আমল নিষ্ফল হয়েছে, আর কিয়ামাতের দিন তাদের জন্য কোনো ওজনই দাঁড় করানো হবে না।"
+          },
+          {
+            "en": "This verse turns to the other company. Ibn Kathir opens on it by saying that Allah here tells of His fortunate servants, 'ibadihi s-su'ada'. The passage has just shown deeds that weighed nothing because faith in the signs of their Lord and in the meeting with Him was missing (18:105). Now it shows deeds joined to faith, and where they lead. The contrast is the verse's own frame, and the reader is meant to hold both pictures together and ask which of them his own work resembles.",
+            "bn": "এ আয়াত মুখ ফেরায় অন্য দলের দিকে। ইবন কাসীর শুরুতেই বলেন, আল্লাহ এখানে তাঁর সৌভাগ্যবান বান্দাদের খবর দিচ্ছেন, ইবাদিহিস সুআদা। আগের আয়াতগুলো দেখিয়েছে এমন আমল, যার কোনো ওজন হয়নি। কারণ তাতে রবের নিদর্শন আর তাঁর সাক্ষাতের প্রতি ঈমান ছিল না (১৮:১০৫)। এবার দেখানো হচ্ছে ঈমানের সঙ্গে যুক্ত আমল, আর তার শেষ ঠিকানা। এই বৈপরীত্য আয়াতের নিজেরই কাঠামো। পাঠকের কাজ দুটো ছবি পাশাপাশি রেখে দেখা, আর নিজেকে জিজ্ঞেস করা: আমার আমল কোনটার মতো?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearts Believing, Limbs at Work",
+          "bn": "অন্তরে ঈমান, অঙ্গে আমল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the pair as two organs of one life: they believed with their hearts and did righteous deeds with their limbs. This description, he says, takes in the whole of the religion, its beliefs and its practices, its roots and its branches, the outward and the inward. Then he adds a phrase that keeps the promise wide: these people differ in their ranks of faith and righteous deeds, 'ala ikhtilafi tabaqatihim, and still the gardens of al-Firdaws are theirs.",
+            "bn": "সা'দী জোড়াটাকে পড়েন একই জীবনের দুই অঙ্গ হিসেবে। তারা ঈমান এনেছে অন্তর দিয়ে, আর সৎকাজ করেছে অঙ্গপ্রত্যঙ্গ দিয়ে। তাঁর মতে এই বর্ণনা গোটা দীনকে ধারণ করে: তার আকীদা আর আমল, মূল আর শাখা, বাহ্যিক আর অভ্যন্তরীণ সবকিছু। তারপর তিনি এমন একটি কথা জুড়ে দেন, যা প্রতিশ্রুতিকে প্রশস্ত রাখে। ঈমান ও সৎ আমলে এদের স্তর আলাদা আলাদা, আলা ইখতিলাফি তাবাকাতিহিম। তবু ফিরদাউসের বাগানগুলো তাদেরই।"
+          },
+          {
+            "en": "Others name what was believed. Ibn Kathir: those who believed in Allah and His messengers, and affirmed them as truthful in what they brought. At-Tabari: those who affirmed Allah and His Messenger, acknowledged the oneness of Allah and the books He sent down, and worked in obedience to Him. The Muyassar voices it in the first person: those who believed in Me, affirmed My messengers and did righteous deeds. Every gloss keeps belief and deed side by side, and neither is allowed to stand in for the other.",
+            "bn": "অন্যরা স্পষ্ট করেন, কীসের প্রতি ঈমান। ইবন কাসীর বলেন: যারা আল্লাহ ও তাঁর রাসূলদের প্রতি ঈমান এনেছে, আর রাসূলরা যা নিয়ে এসেছেন তাতে তাঁদের সত্য বলে মেনেছে। তাবারী বলেন: যারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে, আল্লাহর তাওহীদ আর তাঁর নাযিল করা কিতাবগুলো স্বীকার করেছে, আর তাঁর আনুগত্যে আমল করেছে। মুয়াসসার কথাটা বলে আল্লাহর নিজের জবানিতে: যারা আমার প্রতি ঈমান এনেছে, আমার রাসূলদের সত্য বলে মেনেছে আর সৎকাজ করেছে। প্রতিটি ব্যাখ্যায় ঈমান আর আমল পাশাপাশি থাকে। কোনোটাই অন্যটার জায়গা নেয় না।"
+          },
+          {
+            "en": "Read beside the losers, the pairing explains itself. They had striving without the faith that gives it weight: they disbelieved in the signs of their Lord and the meeting with Him, so their deeds became void (18:105). Work alone did not save them, and the company of this verse is not described by belief alone. The surah's last verse, 18:110, joins the same pair in a single command: whoever hopes for the meeting with his Lord, let him do righteous work and associate no one in the worship of his Lord.",
+            "bn": "ক্ষতিগ্রস্তদের পাশে রেখে পড়লে জোড়াটার অর্থ নিজেই খুলে যায়। তাদের চেষ্টা ছিল, কিন্তু যে ঈমান চেষ্টাকে ওজন দেয়, তা ছিল না। তারা রবের নিদর্শন আর তাঁর সাক্ষাৎকে অস্বীকার করেছিল, তাই তাদের আমল নিষ্ফল হয়ে গেছে (১৮:১০৫)। শুধু কাজ তাদের বাঁচাতে পারেনি। আবার এ আয়াতের দলকেও শুধু ঈমান দিয়ে চেনানো হয়নি। সূরার শেষ আয়াত ১৮:১১০ এই দুটোকে এক আদেশে বেঁধে দেয়: যে তার রবের সাক্ষাৎ আশা করে, সে যেন সৎ আমল করে আর রবের ইবাদাতে কাউকে শরীক না করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Theirs Before They Were Made",
+          "bn": "সৃষ্টির আগেই তাদের নামে"
+        },
+        "p": [
+          {
+            "en": "The verb is in the past: kanat lahum, theirs were the gardens. The verse speaks of a future its listeners have not reached, yet tells it as something already settled. Al-Baghawi gives the sense of the phrase in a single line: kanat lahum means in the knowledge of Allah, before they were created. On his reading, the gardens belonged to these people in Allah's knowledge before the people themselves existed, and the verse reports what was known and fixed long before anyone believed or worked.",
+            "bn": "ক্রিয়াটি অতীত কালের: কানাত লাহুম, বাগানগুলো তাদের ছিল। আয়াত এমন এক ভবিষ্যতের কথা বলছে, যেখানে শ্রোতারা এখনো পৌঁছায়নি। অথচ বলছে এমনভাবে, যেন তা আগেই স্থির হয়ে আছে। বাগাভী এক লাইনে এর অর্থ বলে দেন: কানাত লাহুম মানে আল্লাহর জ্ঞানে, তাদের সৃষ্টির আগেই। তাঁর ব্যাখ্যায় এই মানুষগুলো অস্তিত্বে আসার আগেই আল্লাহর জ্ঞানে বাগানগুলো তাদের হয়ে ছিল। কেউ ঈমান আনার বা আমল করার বহু আগে যা জানা ও স্থির ছিল, আয়াত সেটারই খবর দিচ্ছে।"
+          },
+          {
+            "en": "That reading does not make the deeds idle, for the verse names belief and righteous work as the very description of those whose gardens these are. What a reader can take from it is that the welcome is not improvised at the last moment. It was known and made ready, and the believer's task is to become the person it was made ready for. The opposite company is met by the same kind of past verb in 18:102, a'tadna, We have prepared, which leads to the verse's last word.",
+            "bn": "এ ব্যাখ্যা আমলকে অর্থহীন করে না। কারণ যাদের জন্য এই বাগান, তাদের পরিচয়ই আয়াত দিয়েছে ঈমান আর সৎকাজ দিয়ে। পাঠক এখান থেকে যা নিতে পারেন তা হলো, এই আপ্যায়ন শেষ মুহূর্তে হঠাৎ করে সাজানো নয়। আগে থেকেই জানা, আগে থেকেই প্রস্তুত। মুমিনের কাজ হলো সেই মানুষ হয়ে ওঠা, যার জন্য এটা প্রস্তুত করা হয়েছে। বিপরীত দলের বেলাতেও ১৮:১০২ আয়াতে একই ধরনের অতীত ক্রিয়া আছে: আ'তাদনা, আমি প্রস্তুত করে রেখেছি। আর সেটাই আমাদের নিয়ে যায় আয়াতের শেষ শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Food Set Before the Guest",
+          "bn": "মেহমানের সামনে সাজানো খাবার"
+        },
+        "p": [
+          {
+            "en": "The last word carries the verse: nuzulan. Ibn Kathir glosses it as diyafa, hospitality, and gives his reason in a clause: for the nuzul is hospitality. His abridged English version renders it entertainment, offered to them as hospitality. The gardens are not described here as wages handed over at the end of a contract. They are described as what a host sets out for a guest who has just arrived, and the guests are those named at the start of the verse.",
+            "bn": "আয়াতের ভার বহন করে শেষ শব্দটি: নুযুলা। ইবন কাসীর এর ব্যাখ্যা দেন দিয়াফা, অর্থাৎ মেহমানদারি। কারণটাও এক বাক্যে বলেন: নুযুল মানেই মেহমানদারি। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণেও শব্দটির অর্থ আপ্যায়ন, যা তাদের সামনে মেহমানদারি হিসেবে পেশ করা হবে। এখানে বাগানগুলোকে চুক্তি শেষে হাতে তুলে দেওয়া মজুরি হিসেবে দেখানো হয়নি। দেখানো হয়েছে এমন কিছু হিসেবে, যা মেজবান সদ্য আসা মেহমানের সামনে সাজিয়ে দেন। আর মেহমান তারাই, যাদের কথা আয়াতের শুরুতে বলা হয়েছে।"
+          },
+          {
+            "en": "Al-Baghawi records two readings, each introduced with \"it is said\" and neither preferred. On the first, nuzul means manzil, a place to stay: the gardens are their lodging. On the second, it means what is made ready for whoever arrives, li-n-nazil, and the sense becomes: the fruits of the gardens of al-Firdaws and their bliss were theirs as a nuzul. The first reading looks at the house; the second at the table set inside it. Both make the believers arrivals who are expected.",
+            "bn": "বাগাভী দুটি ব্যাখ্যা উল্লেখ করেন। দুটোই শুরু করেন 'বলা হয়' দিয়ে, আর কোনোটাকে প্রাধান্য দেন না। প্রথম ব্যাখ্যায় নুযুল মানে মানযিল, থাকার জায়গা। অর্থাৎ বাগানগুলোই তাদের আবাস। দ্বিতীয় ব্যাখ্যায় এর অর্থ আগন্তুকের জন্য যা প্রস্তুত রাখা হয়, লিন নাযিল। তখন অর্থ দাঁড়ায়: ফিরদাউসের বাগানের ফলমূল আর নিয়ামত ছিল তাদের আপ্যায়ন। প্রথম ব্যাখ্যার চোখ ঘরের দিকে, দ্বিতীয়টির চোখ ঘরের ভেতরে সাজানো দস্তরখানের দিকে। দুই ব্যাখ্যাতেই মুমিনরা এমন অতিথি, যাদের জন্য অপেক্ষা চলছে।"
+          },
+          {
+            "en": "The word has already been heard once in this passage. 18:102 closes: inna a'tadna jahannama lil-kafirina nuzula, indeed We have prepared Hell for the disbelievers as a nuzul. Five verses apart, one noun names two opposite receptions, and both are made ready in advance. Heard against that earlier verse, the word of welcome names, for one company, the Fire that receives them. For the other it names a hospitality that as-Sa'di asks the reader to measure: what hospitality is greater, grander and more tremendous than this one?",
+            "bn": "এই অংশে শব্দটি আগেও একবার এসেছে। ১৮:১০২ আয়াত শেষ হয় এভাবে: ইন্না আ'তাদনা জাহান্নামা লিলকাফিরীনা নুযুলা, নিশ্চয় আমি কাফিরদের আপ্যায়নের জন্য জাহান্নাম প্রস্তুত করে রেখেছি। পাঁচ আয়াতের ব্যবধানে একই শব্দ দুটি বিপরীত অভ্যর্থনার নাম। আর দুটোই আগে থেকে প্রস্তুত। আগের আয়াতের পাশে রেখে শুনলে শব্দটি দুবার বাজে। স্বাগত জানানোর এই শব্দ এক দলের বেলায় নাম দেয় সেই আগুনের, যা তাদের গ্রহণ করবে। অন্য দলের বেলায় নাম দেয় এমন মেহমানদারির, যা মেপে দেখতে সা'দী পাঠককে ডাকেন: এর চেয়ে বড়, এর চেয়ে মহৎ, এর চেয়ে বিশাল মেহমানদারি আর কী হতে পারে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Host Sets Out",
+          "bn": "মেজবান যা সাজিয়ে রাখেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then lays out the table. This hospitality, he says, holds every bliss for hearts, souls and bodies, and in it is whatever souls desire and eyes delight in. He names them: elegant dwellings and flourishing meadows, trees heavy with fruit and birds whose song moves the listener, delicious food and pleasant drink, beautiful women, servants and youths, flowing rivers and pleasing views, beauty both of the senses and of meaning, and a bliss that lasts. The list runs on like a host who keeps bringing dishes.",
+            "bn": "এরপর সা'দী দস্তরখান সাজিয়ে দেখান। তাঁর ভাষায়, এই মেহমানদারিতে আছে অন্তর, রূহ আর দেহের জন্য সব রকম নিয়ামত। মন যা চায় আর চোখ যাতে তৃপ্তি পায়, সবই সেখানে। তিনি একে একে নাম বলেন: সুন্দর বাসস্থান, সবুজ বাগিচা, ফলভরা গাছ, এমন পাখি যার গান হৃদয় ছুঁয়ে যায়। সুস্বাদু খাবার আর মনোরম পানীয়। সুন্দরী নারী, সেবক আর কিশোর পরিচারক। বয়ে চলা নদী আর চোখজুড়ানো দৃশ্য। ইন্দ্রিয়ের সৌন্দর্য আর অন্তরের সৌন্দর্য, আর এমন নিয়ামত যা কখনো ফুরায় না। তালিকাটা এগোয় এমন মেজবানের মতো, যিনি একের পর এক খাবার এনেই চলেছেন।"
+          },
+          {
+            "en": "Then he names what stands above it all. The highest, best and most exalted of it is the bliss of nearness to the Most Merciful and attaining His pleasure, the greatest bliss of the gardens, with the joy of seeing His noble face and hearing the speech of the Kind, the Merciful. Such hospitality, he adds, is greater than any creature can describe or any heart can imagine. His list climbs from the body to the soul, and it ends not with a dish but with the Host Himself.",
+            "bn": "তারপর তিনি বলেন, এসবের উপরে কী আছে। সবচেয়ে উঁচু, সবচেয়ে উত্তম আর সবচেয়ে মহান নিয়ামত হলো দয়াময় রহমানের নৈকট্য আর তাঁর সন্তুষ্টি লাভ। জান্নাতের নিয়ামতগুলোর মধ্যে এটাই সবচেয়ে বড়। সঙ্গে আছে তাঁর মহিমান্বিত চেহারা দেখার আনন্দ, আর পরম দয়ালু, পরম করুণাময়ের কথা শোনার স্বাদ। তিনি যোগ করেন, এই মেহমানদারি এত বড় যে কোনো সৃষ্টির বর্ণনা তাকে ধরতে পারে না, কোনো হৃদয়ে তার কল্পনাও আসে না। তাঁর তালিকা দেহ থেকে রূহের দিকে ওঠে, আর শেষ হয় কোনো খাবারে নয়, স্বয়ং মেজবানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Highest Rank or Every Rank",
+          "bn": "সর্বোচ্চ স্তর, নাকি সব স্তর"
+        },
+        "p": [
+          {
+            "en": "What are the gardens of al-Firdaws? The debate over the word's origin, Roman, Abyssinian or Arabic, with its vines and orchards, is set out at 23:11, the only other verse where the noun occurs, and is not repeated here. On this verse the commentators turn to a different question: does the promise point to the top of the Garden, or to the Garden as a whole? The Muyassar takes the first: theirs are the highest dwellings of the Garden and its middle, the best of it in station.",
+            "bn": "ফিরদাউসের বাগান আসলে কী? শব্দটি রোমান, হাবশি নাকি আরবি, আঙুরলতা আর বাগিচার সঙ্গে তার সম্পর্ক কী, এই আলোচনা আছে ২৩:১১ আয়াতে। এ শব্দ কুরআনে আর কেবল সেখানেই এসেছে, তাই এখানে তার পুনরাবৃত্তি নেই। এই আয়াতে তাফসীরকারেরা অন্য একটি প্রশ্নে যান: প্রতিশ্রুতিটি কি জান্নাতের চূড়ার কথা বলছে, নাকি গোটা জান্নাতের? মুয়াসসার প্রথমটা নেয়: তাদের জন্য জান্নাতের সবচেয়ে উঁচু ও মাঝখানের বাসস্থান, মর্যাদায় যা সবচেয়ে উত্তম।"
+          },
+          {
+            "en": "At-Tabari first glosses al-firdaws as mu'zam al-janna, the main body of the Garden, with a line of poetry by Umayya. He then records the scholars' disagreement and says the correct view is the one on which the reports from the Messenger of Allah ﷺ concur. The reports he means, raised to the Prophet ﷺ through 'Ubada ibn as-Samit, Abu Hurayrah and Mu'adh, are given with his own chains and no collection named. They concern al-Firdaws as the highest level, the subject of the sound hadith quoted at 23:11.",
+            "bn": "তাবারী প্রথমে আল-ফিরদাউসের ব্যাখ্যা দেন মু'যামুল জান্নাহ, অর্থাৎ জান্নাতের মূল অংশ। সঙ্গে উমাইয়ার একটি কবিতার পঙ্‌ক্তি আনেন। তারপর আলিমদের মতভেদ উল্লেখ করে বলেন, সঠিক মত সেটাই, যার পক্ষে আল্লাহর রাসূল ﷺ থেকে আসা বর্ণনাগুলো একমত। এ বর্ণনাগুলো উবাদা ইবন সামিত, আবু হুরায়রা ও মুআয (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো। তাবারী এগুলো এনেছেন নিজের সনদে, কোনো হাদীসগ্রন্থের নাম উল্লেখ না করে। এগুলোর বিষয় সর্বোচ্চ স্তর হিসেবে ফিরদাউস, যা নিয়ে সহীহ হাদীসটি ২৩:১১ আয়াতে উদ্ধৃত হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di weighs both readings and, on this verse, prefers the wider. It may mean the highest, middle and best of the Garden, a reward for those complete in faith and righteous deeds, the prophets and those brought near. Or it may mean all the stations of the Garden, taking in every rank of believers, each by his state. This, he says, is the more fitting meaning: it is more general, gardens comes in the plural joined to al-Firdaws, and firdaws is said of any orchard of vines or dense trees, which is true of the whole Garden. Both readings are kept here, and neither is settled.",
+            "bn": "সা'দী দুটো মতই ওজন করেন, আর এ আয়াতে প্রশস্তটিকে প্রাধান্য দেন। এর অর্থ হতে পারে জান্নাতের সবচেয়ে উঁচু, মাঝখানের ও উত্তম অংশ। তখন এই প্রতিদান তাদের জন্য, যাদের ঈমান ও সৎ আমল পূর্ণ হয়েছে: নবীগণ আর নৈকট্যপ্রাপ্তরা। আবার এর অর্থ হতে পারে জান্নাতের সব স্তর। তখন মুমিনদের প্রতিটি শ্রেণি এর মধ্যে পড়ে, প্রত্যেকে নিজ অবস্থা অনুযায়ী। তাঁর মতে এটাই বেশি সংগত। কারণ এতে ব্যাপকতা বেশি। বাগান শব্দটি বহুবচনে এসে ফিরদাউসের সঙ্গে যুক্ত হয়েছে। আর আঙুরলতা বা ঘন গাছের যেকোনো বাগিচাকেই ফিরদাউস বলা হয়, যা গোটা জান্নাতের বেলাতেই খাটে। দুটো মতই এখানে রাখা হলো, কোনোটার পক্ষে রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sayings Beside the Verse",
+          "bn": "আয়াতের পাশে কিছু উক্তি"
+        },
+        "p": [
+          {
+            "en": "Alongside these readings the commentators gather short sayings of the early generations, none of them words of the Prophet ﷺ. Qatada, in at-Tabari, Ibn Kathir, al-Qurtubi and al-Baghawi, calls al-Firdaws the raised ground of the Garden, its middle and its best; al-Qurtubi's wording adds its highest and loftiest, al-Baghawi's its loftiest. Abu Umama, in Ibn Kathir and al-Qurtubi, calls it the navel of the Garden. Both pictures agree: a place at the centre, lifted above what surrounds it.",
+            "bn": "এসব ব্যাখ্যার পাশাপাশি তাফসীরকারেরা পূর্বসূরিদের কিছু ছোট উক্তি জড়ো করেন। এর কোনোটিই নবী ﷺ-এর বাণী নয়। তাবারী, ইবন কাসীর, কুরতুবী ও বাগাভীর বর্ণনায় কাতাদা বলেন, ফিরদাউস হলো জান্নাতের উঁচু ভূমি, তার মাঝখান আর তার উত্তম অংশ। কুরতুবীর ভাষ্যে এর সঙ্গে যোগ হয়েছে সবচেয়ে উঁচু ও সবচেয়ে উন্নত, আর বাগাভীর ভাষ্যে সবচেয়ে উন্নত। ইবন কাসীর ও কুরতুবীর বর্ণনায় আবু উমামা (রাঃ) একে বলেন জান্নাতের নাভি। দুটো ছবিই এক কথা বলে: কেন্দ্রে অবস্থিত এমন এক স্থান, যা চারপাশের সবকিছুর উপরে উঠে আছে।"
+          },
+          {
+            "en": "Some reports go further and are raised to the Prophet ﷺ. Ibn Kathir mentions reports describing al-Firdaws from Samura, through Sa'id ibn Bashir and through Isma'il ibn Muslim, and from Anas through Qatada; he gives them no grading. At-Tabari, with his own chains and no collection named, relays reports on how many gardens of al-Firdaws there are and what they are made of, and a saying of Shamir, not raised, on how al-Firdaws was made. They are mentioned here only, and nothing in this article rests on them.",
+            "bn": "কিছু বর্ণনা আরও এগিয়ে নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। ইবন কাসীর ফিরদাউসের বর্ণনা দেওয়া কিছু রিওয়ায়াত উল্লেখ করেন: সামুরা (রাঃ) থেকে, সাঈদ ইবন বাশীর ও ইসমাঈল ইবন মুসলিমের সূত্রে, আর আনাস (রাঃ) থেকে কাতাদার সূত্রে। তিনি এগুলোর কোনো মান উল্লেখ করেননি। তাবারী নিজের সনদে, কোনো হাদীসগ্রন্থের নাম ছাড়া, এমন বর্ণনাও আনেন, যার বিষয় ফিরদাউসের বাগান কয়টি আর সেগুলো কী দিয়ে তৈরি। সঙ্গে আনেন শামিরের একটি উক্তি, ফিরদাউস কীভাবে সৃষ্টি হলো সে বিষয়ে। উক্তিটি নবী ﷺ পর্যন্ত পৌঁছানো নয়। এগুলো এখানে শুধু উল্লেখ করা হলো। এ প্রবন্ধের কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "The sound hadith on al-Firdaws, in which the Prophet ﷺ tells believers to ask Allah for it, is brought here too: al-Qurtubi quotes it from Sahih al-Bukhari, al-Baghawi and Ibn Kathir cite it, and Ma'arif al-Qur'an mentions it. Its wording, number and grading are set out at 23:11 and are not repeated. It speaks of al-Firdaws in general, and none of the commentaries fetched for this verse attaches a sound hadith to the verse's own wording.",
+            "bn": "ফিরদাউস নিয়ে সহীহ হাদীসটি, যেখানে নবী ﷺ মুমিনদের আল্লাহর কাছে ফিরদাউস চাইতে বলেছেন, এখানেও এসেছে। কুরতুবী তা উদ্ধৃত করেছেন সহীহ বুখারী থেকে, বাগাভী ও ইবন কাসীর তার উল্লেখ করেছেন, মাআরিফুল কুরআনও তা এনেছে। এর পূর্ণ ভাষ্য, নম্বর ও মান ২৩:১১ আয়াতের আলোচনায় দেওয়া আছে, এখানে আবার বলা হলো না। হাদীসটি সাধারণভাবে ফিরদাউস নিয়ে। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতের নিজস্ব শব্দের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Hearts Truly Knew",
+          "bn": "অন্তর যদি সত্যিই জানত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his comment with a lament. If the servants knew some of that bliss with a real knowledge that reached their hearts, their hearts would fly to it in longing and their souls would be torn by the pain of separation. They would set out for it in groups and alone, prefer no passing world and no spoiled, fading pleasure over it, and waste no hours, each moment of which is matched by thousands of ages of bliss. But heedlessness spread, faith weakened, knowledge grew scarce and resolve ran out.",
+            "bn": "সা'দী তাঁর আলোচনা শেষ করেন এক আক্ষেপ দিয়ে। বান্দারা যদি সেই নিয়ামতের সামান্য অংশও এমন সত্যিকার জ্ঞানে জানত, যা তাদের অন্তরে পৌঁছায়, তবে আকাঙ্ক্ষায় তাদের হৃদয় সেদিকে উড়ে যেত। বিচ্ছেদের ব্যথায় তাদের প্রাণ ছিঁড়ে যেত। তারা দলে দলে আর একা একা সেদিকে রওনা দিত। নশ্বর দুনিয়া আর তিক্ততায় ভরা, মিলিয়ে যাওয়া স্বাদকে তার উপর প্রাধান্য দিত না। এমন সময়ও নষ্ট করত না, যার প্রতিটি মুহূর্তের বিনিময়ে আছে হাজার হাজার যুগের নিয়ামত। কিন্তু গাফলতি ছড়িয়ে পড়েছে, ঈমান দুর্বল হয়েছে, জ্ঞান কমেছে, আর সংকল্প ফুরিয়ে গেছে।"
+          },
+          {
+            "en": "The next verse, 18:108, adds that they abide in it and seek no move away from it. The promise in this verse is tied to a description, not to a name. It does not say that a family, a school or a nation has al-Firdaws as its welcome; it says those who believed and did righteous deeds. No one can claim that welcome for himself, or deny it to another, on the strength of a label. What remains is the work the verse names, and the longing as-Sa'di wished the heart would feel.",
+            "bn": "পরের আয়াত ১৮:১০৮ যোগ করে, তারা সেখানে চিরকাল থাকবে, আর সেখান থেকে সরে যেতে চাইবে না। এ আয়াতের প্রতিশ্রুতি একটি বৈশিষ্ট্যের সঙ্গে বাঁধা, কোনো নামের সঙ্গে নয়। আয়াত বলে না যে কোনো বিশেষ পরিবার, মাযহাব বা জাতির জন্য ফিরদাউস আপ্যায়ন হিসেবে রাখা আছে। বলে, যারা ঈমান এনেছে আর সৎকাজ করেছে তাদের জন্য। তাই কোনো তকমার জোরে কেউ এই আপ্যায়ন নিজের বলে দাবি করতে পারে না, অন্যকে তা থেকে বাদও দিতে পারে না। বাকি থাকে আয়াতে বলা আমল, আর সেই আকাঙ্ক্ষা, যা সা'দী চেয়েছিলেন হৃদয়ে জাগুক।"
+          }
+        ]
+      }
+    ]
+  },
   "18:109-110": {
     "sections": [
       {
