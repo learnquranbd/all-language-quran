@@ -4335,6 +4335,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "Slipping Out of Sight",
+          "bn": "মানুষের চোখ এড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "Yatawara min al-qawm: he hides himself from the people. The verse follows the man of 16:58 just after the news, his face already darkened. Al-Qurtubi glosses the verb as he conceals himself and keeps out of sight; at-Tabari, that he absents himself from their eyes; Ibn Kathir, that he dislikes being seen at all. The Muyassar adds the reason: he hides from his people, unwilling to meet them while wrapped in the grief and shame the girl's birth brought him.",
+            "bn": "ইয়াতাওয়ারা মিনাল কাওম: সে মানুষের কাছ থেকে নিজেকে লুকিয়ে রাখে। ১৬:৫৮ আয়াতের যে লোকটির মুখ খবর শুনেই কালো হয়ে গিয়েছিল, এ আয়াত তার পরের মুহূর্তটি দেখায়। কুরতুবী ক্রিয়াটির ব্যাখ্যা দেন: সে আত্মগোপন করে, চোখের আড়ালে চলে যায়। তাবারী বলেন, সে তাদের দৃষ্টি থেকে দূরে থাকে। ইবন কাসীরের ভাষায়, লোকে তাকে দেখুক, এটাই সে চায় না। মুয়াসসার কারণটাও বলে দেয়: মেয়ের জন্মে যে দুঃখ আর লজ্জা তাকে ঘিরে ধরেছে, সেই অবস্থায় সমাজের মুখোমুখি হতে তার মন সায় দেয় না, তাই সে নিজের লোকদের থেকে লুকিয়ে থাকে।"
+          },
+          {
+            "en": "Min su'i ma bushshira bihi: because of the ill of what he was told. The verb of glad tidings from the verse before returns here, now with su', evil, fastened to it. Al-Qurtubi names what that ill was in the man's eyes: the grief, the shame and the embarrassment that clung to him because of the girl. Al-Baghawi lists grief and shame. The commentators describe a man ashamed of a birth, not of any wrong he had done.",
+            "bn": "মিন সূয়ি মা বুশশিরা বিহি: যে খবর তাকে দেওয়া হয়েছে, তার মন্দ দিকের কারণে। আগের আয়াতের সুসংবাদের ক্রিয়াটি এখানে ফিরে এসেছে, এবার তার সঙ্গে জুড়ে গেছে সূ', অর্থাৎ মন্দ। সেই মন্দটা লোকটির চোখে কী ছিল, কুরতুবী তা খুলে বলেন: মেয়ের কারণে তার গায়ে লেগে থাকা দুঃখ, লজ্জা আর সংকোচ। বাগাভী বলেন দুঃখ আর লজ্জার কথা। তাফসীরকারেরা যে মানুষের ছবি আঁকেন, সে কোনো অন্যায় করে লজ্জিত নয়। সে লজ্জিত একটি জন্মের কারণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hun in Two Dialects",
+          "bn": "দুই গোত্রের ভাষায় হূন"
+        },
+        "p": [
+          {
+            "en": "Ayumsikuhu 'ala hun: shall he keep it upon hun? At-Tabari reads hun as hawan, humiliation, and adds that this is how the word runs in the speech of Quraysh, 'as was mentioned to me', so he reports it rather than vouching for it himself. Al-Qurtubi gives the same equation, hun as hawan in the dialect of Quraysh, on the word of al-Yazidi, and Abu 'Ubayd relates it from al-Kisa'i. He also notes that 'Isa ath-Thaqafi read the verse 'ala hawan outright.",
+            "bn": "আ-ইউমসিকুহু আলা হূন: সে কি তাকে হূনের মধ্যে রেখে দেবে? তাবারী হূনের অর্থ করেন হাওয়ান, অর্থাৎ অপমান। তিনি যোগ করেন, কুরাইশের ভাষায় শব্দটি এভাবেই চলে, তবে সঙ্গে বলেন 'আমাকে যেমন জানানো হয়েছে'। অর্থাৎ কথাটি তিনি বর্ণনা করছেন, নিজে নিশ্চয়তা দিচ্ছেন না। কুরতুবীও একই কথা বলেন: কুরাইশের ভাষায় হূন মানে হাওয়ান। এটি ইয়াযীদীর বক্তব্য, আর আবু উবাইদ তা কিসাঈ থেকে বর্ণনা করেছেন। কুরতুবী আরও জানান, ঈসা সাকাফী আয়াতটি সরাসরি 'আলা হাওয়ান' পড়েছেন।"
+          },
+          {
+            "en": "Other voices pull the word elsewhere. At-Tabari relates from al-Kisa'i that some of Banu Tamim used hun for what is light or cheap; one of them said of his camel that nothing was wrong with it but its hawan, its low price. Al-Qurtubi records al-Farra' saying that hun means little in the dialect of Tamim, and al-Kisa'i, in a second report, saying it means trial and hardship. Neither commentator ranks these notes; read together, they give contempt, cheapness and hardship as the word's shades.",
+            "bn": "অন্যরা শব্দটিকে অন্য দিকে টানেন। তাবারী কিসাঈ থেকে বর্ণনা করেন, বনু তামীমের কেউ কেউ হালকা বা সস্তা জিনিস বোঝাতে হূন বলত। তাদের একজন নিজের উট সম্পর্কে বলেছিল: এর আর কোনো দোষ নেই, শুধু হাওয়ান, মানে দামটা কম। কুরতুবী উল্লেখ করেন, ফাররার মতে তামীমের ভাষায় হূন মানে অল্প। আর কিসাঈর আরেক বর্ণনায় এর অর্থ বিপদ ও কষ্ট। দুই তাফসীরকারের কেউই এই মতগুলোর মধ্যে একটিকে অন্যটির উপরে রাখেননি। একসঙ্গে পড়লে শব্দটির তিনটি আভা পাওয়া যায়: অবজ্ঞা, তুচ্ছতা আর কষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Disgrace, Hers or His",
+          "bn": "অপমান কার, মেয়ের না বাবার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then raises a question that translations usually settle in silence: whose humiliation is meant? He gives two answers, each introduced with qila, it has been said. On the first, it falls on the girl: shall he keep her while she is held in contempt by him. On the second, it falls on the father: shall he keep her 'ala raghm anfihi, literally against his own nose, in spite of his wounded pride. Al-Qurtubi chooses neither, and the question is left here where he left it.",
+            "bn": "এরপর কুরতুবী এমন একটি প্রশ্ন তোলেন, অনুবাদগুলো সাধারণত চুপচাপ যার মীমাংসা করে ফেলে: অপমানটা কার? তিনি দুটি জবাব দেন, দুটিই 'বলা হয়েছে' কথাটি দিয়ে শুরু। প্রথম মতে অপমান মেয়েটির: সে কি তাকে রেখে দেবে এমনভাবে যে তার চোখে মেয়েটি তুচ্ছ? দ্বিতীয় মতে অপমান বাবার: সে কি নাক কেটে যাওয়ার অনুভূতি নিয়েই মেয়েকে রেখে দেবে, নিজের অনিচ্ছা আর আহত অহংকার সত্ত্বেও? আরবিতে কথাটি 'আলা রাগমি আনফিহি', নিজের নাকের বিরুদ্ধে। কুরতুবী দুটি মতই উল্লেখ করেন, কোনোটিকে বেছে নেন না। প্রশ্নটি এখানেও সেখানেই থাকল, যেখানে তিনি রেখে গেছেন।"
+          },
+          {
+            "en": "The other commentators read the girl's side without raising the question. Ibn Kathir spells it out: if he keeps her, he keeps her despised, gives her no inheritance, takes no care of her, and prefers his sons over her. As-Sa'di has him leave her unkilled, in contempt and abasement; the Muyassar, alive in lowliness and humiliation. On their reading, keeping her was no kindness either: of the two roads laid before the man, the girl paid for both.",
+            "bn": "বাকি তাফসীরকারেরা প্রশ্নটি না তুলেই মেয়েটির দিক থেকে পড়েছেন। ইবন কাসীর ব্যাপারটা খুলে বলেন: রেখে দিলেও তাকে রাখত অবহেলায়। মিরাসে তার অংশ দিত না, তার যত্ন নিত না, ছেলেদের তার উপর প্রাধান্য দিত। সা'দীর ভাষায়, সে মেয়েকে হত্যা না করে ফেলে রাখত অপমান আর লাঞ্ছনার মধ্যে। মুয়াসসার বলে, বাঁচিয়ে রাখত হীনতা ও অপমানের ভেতরে। তাঁদের পাঠে রেখে দেওয়াটাও কোনো দয়া ছিল না। লোকটির সামনে যে দুটি পথ, দুটিরই দাম দিতে হতো মেয়েটিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Masculine Pronoun for a Girl",
+          "bn": "মেয়ের জন্য পুংলিঙ্গ সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "Readers of the Arabic notice that the pronouns are masculine, yumsikuhu and yadussuhu, though the child is a girl. Al-Qurtubi and al-Baghawi give the same answer: the pronoun refers back to ma, the 'what' in ma bushshira bihi, which takes the masculine. Al-Qurtubi also reports, through an-Nahhas, that al-A'mash read 'ala su', upon evil, in place of 'ala hun, and that al-Jahdari read yadussuha, feminine, referring to al-untha, the female, in the previous verse; the same note observes that he would then also have to read ayumsikuha.",
+            "bn": "আরবি পাঠক লক্ষ করেন, শিশুটি মেয়ে হলেও সর্বনামগুলো পুংলিঙ্গ: ইউমসিকুহু, ইয়াদুসসুহু। কুরতুবী আর বাগাভী একই উত্তর দেন। সর্বনামটি ফিরে গেছে 'মা বুশশিরা বিহি' বাক্যাংশের 'মা' শব্দের দিকে, অর্থাৎ 'যা' সংবাদ দেওয়া হয়েছে তার দিকে, আর সেটি পুংলিঙ্গে আসে। কুরতুবী নাহহাসের সূত্রে আরও জানান, আ'মাশ 'আলা হূন'-এর জায়গায় পড়েছেন 'আলা সূ', মানে মন্দের উপর। আর জাহদারী পড়েছেন স্ত্রীলিঙ্গে 'ইয়াদুসসুহা', আগের আয়াতের 'আল-উনসা' অর্থাৎ মেয়ের দিকে ফিরিয়ে। একই জায়গায় মন্তব্য আছে, তাহলে তো তাঁকে 'আ-ইউমসিকুহা'-ও পড়তে হয়।"
+          },
+          {
+            "en": "Am yadussuhu fit-turab: or press it into the dust. At-Tabari explains it as burying the child alive in the earth, the act called wa'd, and cites Ibn Jurayj on the whole phrase, keep it or press it, in two Arabic words: he buries his daughter alive. Ibn Kathir says the same and adds, as they used to do in the Jahiliyya; as-Sa'di calls it the wa'd for which Allah censured the idolaters. Al-Baghawi glosses it as hiding the child in the earth and so burying her alive.",
+            "bn": "আম ইয়াদুসসুহু ফিত তুরাব: নাকি তাকে মাটিতে পুঁতে ফেলবে? তাবারী ব্যাখ্যা করেন, শিশুটিকে জীবন্ত অবস্থায় মাটিতে কবর দেওয়া, যাকে আরবিতে বলে ওয়া'দ। পুরো বাক্যাংশটি, রেখে দেওয়া বা পুঁতে ফেলা, সম্পর্কে তিনি ইবন জুরাইজের দুই শব্দের ব্যাখ্যা আনেন: সে তার মেয়েকে জীবন্ত কবর দেয়। ইবন কাসীরও একই কথা বলেন, সঙ্গে যোগ করেন: জাহিলিয়াতের যুগে তারা এমনটাই করত। সা'দী একে বলেন সেই ওয়া'দ, যার জন্য আল্লাহ মুশরিকদের নিন্দা করেছেন। বাগাভীর ব্যাখ্যায়, সে শিশুটিকে মাটির ভেতরে লুকিয়ে ফেলে, অর্থাৎ জীবন্ত কবর দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi records a softer possibility, again under qila: that pressing her into the dust means hiding her from people so that she is not known, like something pressed into the earth to keep it from sight. 'And this is possible,' he says, without preferring it over the plain sense he has already given, the burial of girls alive that they used to practise. The Qur'an returns to that girl elsewhere and gives her a hearing of her own: at 81:8 and 81:9 she is asked for what sin she was killed.",
+            "bn": "কুরতুবী আরেকটি নরম সম্ভাবনাও উল্লেখ করেন, এটিও 'বলা হয়েছে' দিয়ে। মাটিতে পুঁতে ফেলার মানে হতে পারে মেয়েটিকে মানুষের কাছ থেকে এমনভাবে আড়াল করা, যেন কেউ তাকে চিনতে না পারে, যেমন চোখের আড়াল করতে কিছু মাটিতে গুঁজে রাখা হয়। তিনি বলেন, 'এটিও সম্ভব'। তবে আগে যে সরল অর্থ তিনি দিয়েছেন, অর্থাৎ মেয়েদের জীবন্ত কবর দেওয়ার যে প্রথা তাদের ছিল, তার উপর এটিকে প্রাধান্য দেন না। কুরআন অন্য জায়গায় সেই মেয়েটির কাছে ফিরে আসে এবং তার নিজের কথা শোনার ব্যবস্থা করে: ৮১:৮ ও ৮১:৯ আয়াতে তাকে জিজ্ঞেস করা হবে, কোন অপরাধে তাকে হত্যা করা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tribes Named, a Ransom Paid",
+          "bn": "গোত্রের নাম, উটের মুক্তিপণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relates from Qatadah that Mudar and Khuza'ah used to bury daughters alive, and that Tamim were the harshest in it. Their reason, in Qatadah's word za'amu, they claimed, was fear of being overpowered and of unworthy men coveting the girls. Al-Baghawi, naming no source, lists the same tribes and gives the motive as fear of poverty and of unfit suitors. He adds, again with no chain, an account of how such a girl was led away; being unsourced, it is not retold here.",
+            "bn": "কুরতুবী কাতাদা থেকে বর্ণনা করেন, মুদার আর খুযাআ গোত্র মেয়েদের জীবন্ত কবর দিত, আর এ কাজে সবচেয়ে কঠোর ছিল তামীম। কাতাদা তাদের কারণটি বলেছেন 'যা'আমূ' শব্দে, অর্থাৎ তারা দাবি করত। দাবিটি ছিল এই: শত্রুর হাতে পরাজিত হওয়ার ভয়, আর অযোগ্য লোকেরা মেয়েদের প্রতি লোভ করবে, সেই আশঙ্কা। বাগাভী কোনো সূত্রের নাম না দিয়ে একই গোত্রগুলোর কথা বলেন, আর কারণ হিসেবে বলেন দারিদ্র্যের ভয় ও অযোগ্য পাণিপ্রার্থীর ভয়। এরপর তিনি, এবারও কোনো সনদ ছাড়া, এমন একটি মেয়েকে কীভাবে নিয়ে যাওয়া হতো তার বিবরণ দেন। বিবরণটির কোনো সূত্র নেই, তাই এখানে তা বলা হলো না।"
+          },
+          {
+            "en": "The same two commentators keep the name of a man who refused the custom. Sa'sa'ah ibn Najiyah, an uncle of the poet al-Farazdaq, would send camels to a girl's father whenever he sensed such a thing coming, to buy her life. Both quote al-Farazdaq's line of pride: my uncle is the one who held back the buriers and gave life to the buried girl, so she was not buried (our translation). In that same society, someone paid to keep a daughter alive.",
+            "bn": "একই দুই তাফসীরকার এমন এক মানুষের নামও সংরক্ষণ করেছেন, যিনি এই প্রথা মানেননি। কবি ফারাযদাকের চাচা সা'সাআ ইবন নাজিয়া কোথাও এমন কিছু ঘটতে যাচ্ছে টের পেলেই মেয়েটির বাবার কাছে উট পাঠিয়ে দিতেন, যেন বিনিময়ে মেয়েটি বেঁচে থাকে। দুজনেই ফারাযদাকের গর্বের পঙ্‌ক্তিটি আনেন: আমার চাচা সেই মানুষ, যিনি জীবন্ত কবরদাতাদের থামিয়েছেন, কবরের জন্য রাখা মেয়েকে জীবন দিয়েছেন, ফলে তাকে আর কবর দেওয়া হয়নি (আমাদের অনুবাদ)। সেই একই সমাজে একজন মানুষ মেয়ের প্রাণ বাঁচাতে নিজের সম্পদ দিয়েছিলেন।"
+          },
+          {
+            "en": "This needs to be said plainly. The verse describes what some Arabs did before Islam, and the reports name tribes because the commentators were recording that history. It licenses nothing against any living person or community: no contempt for any people, Arab or otherwise, no reproach to anyone's descendants, and no present-day application of any kind. Al-Farazdaq's uncle, from the same world, is a reminder that no custom is the whole story of a people. The point of reading the verse is to recognise the judgement it condemns, and to look for it first in oneself.",
+            "bn": "কথাটি সোজাসুজি বলা দরকার। আয়াতটি ইসলামের আগে কিছু আরবের আচরণের বর্ণনা দেয়, আর তাফসীরকারেরা সেই ইতিহাস লিখে রাখতে গিয়েই গোত্রের নাম এনেছেন। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আরব হোক বা অন্য কেউ, কোনো জাতিকে হেয় করা চলে না, কারও বংশধরকে খোঁটা দেওয়া চলে না, আর বর্তমানের কারও উপর এটি প্রয়োগও করা চলে না। ফারাযদাকের চাচা সেই একই সমাজের মানুষ ছিলেন। তিনি মনে করিয়ে দেন, কোনো প্রথাই একটি জাতির পুরো পরিচয় নয়। আয়াতটি পড়ার উদ্দেশ্য হলো, যে সিদ্ধান্তের নিন্দা এখানে করা হয়েছে, তাকে চেনা, আর আগে নিজের ভেতরেই তা খোঁজা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings of the Verdict",
+          "bn": "শেষ রায়ের দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "Ala sa'a ma yahkumun: surely evil is what they judge. At-Tabari takes the judgement to be the whole pattern of the passage: they assigned to Allah what they would not accept for themselves, gave a share of His provision to things that neither help nor harm, and worshipped other than Him who created and favoured them. The Muyassar, al-Qurtubi and al-Baghawi narrow it to the division itself, daughters for Allah and sons for themselves; the last two cite 53:21 and 53:22, which call such a division unfair.",
+            "bn": "আলা সা-আ মা ইয়াহকুমূন: জেনে রাখো, তারা যে সিদ্ধান্ত নেয় তা কতই না মন্দ! তাবারী এই সিদ্ধান্ত বলতে পুরো অংশের ধারাটিকে বোঝেন। নিজেদের জন্য যা তারা মেনে নেয় না, তা আল্লাহর জন্য নির্ধারণ করেছে। যেসব জিনিস তাদের কোনো উপকারও করে না, ক্ষতিও করে না, আল্লাহর দেওয়া রিযিকে সেগুলোর অংশ রেখেছে। আর যিনি তাদের সৃষ্টি করেছেন ও নিয়ামত দিয়েছেন, তাঁকে ছেড়ে অন্যের ইবাদত করেছে। মুয়াসসার, কুরতুবী আর বাগাভী অর্থটিকে সীমিত রাখেন ভাগাভাগির মধ্যে: মেয়েরা আল্লাহর জন্য, ছেলেরা নিজেদের জন্য। শেষ দুজন উল্লেখ করেন ৫৩:২১ ও ৫৩:২২, যেখানে এমন ভাগকে বলা হয়েছে অন্যায় বণ্টন।"
+          },
+          {
+            "en": "Al-Baghawi then adds a second reading under qila: evil is their judgement in burying daughters. So the closing words may point back to what they said about Allah, or to what they did to their girls. As-Sa'di keeps to the first, the describing of Allah with what does not befit His majesty by ascribing a child to Him. Ibn Kathir gathers several things into one line: evil is what they said, how they divided, and what they ascribed to Him, and he cites 43:17, where the same darkened face appears again.",
+            "bn": "এরপর বাগাভী 'বলা হয়েছে' দিয়ে দ্বিতীয় একটি পাঠ যোগ করেন: মেয়েদের জীবন্ত কবর দেওয়ার যে সিদ্ধান্ত, সেটাই মন্দ। তাহলে আয়াতের শেষ কথাগুলো দুই দিকে ইঙ্গিত করতে পারে। হয় আল্লাহ সম্পর্কে তারা যা বলেছে, নয়তো নিজেদের মেয়েদের সঙ্গে তারা যা করেছে। সা'দী প্রথমটিতেই থাকেন: আল্লাহর প্রতি সন্তান আরোপ করে তারা তাঁকে এমন গুণে বর্ণনা করেছে, যা তাঁর মহিমার উপযুক্ত নয়। ইবন কাসীর এক বাক্যে কয়েকটি বিষয় একসঙ্গে ধরেন: তারা যা বলেছে, যেভাবে ভাগ করেছে, আর তাঁর প্রতি যা আরোপ করেছে, সবই মন্দ। তিনি উল্লেখ করেন ৪৩:১৭, যেখানে সেই কালো হয়ে যাওয়া মুখ আবার দেখা যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing al-Bahr al-Muhit with reference to Ibn 'Atiyyah, holds that the words take in both traits at once: their decision to regard girls as a punishment and a disgrace is itself evil, and so is ascribing to Allah the very thing they counted a disgrace for themselves. So the verdict carries two readings, one about belief and one about the home, and Ma'arif's source joins them. The next verse, 16:60, turns to those who deny the Hereafter.",
+            "bn": "মা'আরিফুল কুরআন আল-বাহরুল মুহীতের বরাতে ইবন আতিয়্যার মত উল্লেখ করে বলে, এ কথাগুলো একসঙ্গে দুটি স্বভাবকেই ধরে। মেয়েদের শাস্তি আর লজ্জার বিষয় ভাবার সিদ্ধান্তটাই মন্দ। আবার যে জিনিসকে তারা নিজেদের জন্য লজ্জা মনে করত, ঠিক সেটাই আল্লাহর প্রতি আরোপ করাও মন্দ। তাই রায়টির দুটি পাঠ দাঁড়ায়: একটি আকীদা নিয়ে, অন্যটি ঘরের ভেতরের আচরণ নিয়ে। মা'আরিফের উদ্ধৃত সূত্র দুটিকে মিলিয়েছে। পরের আয়াত, ১৬:৬০, কথা বলে আখিরাতে অবিশ্বাসীদের নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Poor Mother and Three Dates",
+          "bn": "দরিদ্র মা আর তিনটি খেজুর"
+        },
+        "p": [
+          {
+            "en": "None of the reports above is a hadith tied to this verse, and no commentary read for it gives an occasion of revelation. Al-Qurtubi instead opens a separate mas'alah, a point of conduct, under the verse, with narrations on the opposite treatment of daughters. Two come from 'A'ishah (RA) in Sahih Muslim. They are general narrations, attached to this verse by no source, and they appear here for the contrast between the man who hid from his people and the mother who gave her food away.",
+            "bn": "উপরের বর্ণনাগুলোর কোনোটিই এ আয়াতের সঙ্গে যুক্ত হাদিস নয়। এ আয়াতের জন্য পড়া কোনো তাফসীরে শানে নুযূলও নেই। কুরতুবী বরং আয়াতের অধীনে আলাদা একটি মাসআলা খোলেন, আচরণ বিষয়ক একটি আলোচনা, আর সেখানে মেয়েদের সঙ্গে ঠিক উল্টো আচরণের বর্ণনা আনেন। এর দুটি এসেছে আয়েশা (রাঃ) থেকে, সহীহ মুসলিমে। এগুলো সাধারণ হাদিস, কোনো সূত্র এগুলোকে এ আয়াতের সঙ্গে জোড়েনি। এখানে এগুলো আনা হলো তুলনার জন্য: এক দিকে লোকটি, যে মানুষের কাছ থেকে লুকিয়েছিল, অন্য দিকে এক মা, যিনি নিজের মুখের খাবার বিলিয়ে দিয়েছিলেন।"
+          },
+          {
+            "en": "Muslim records (2630): 'A'isha reported: A poor woman came to me along with her daughters. I gave her three dates. She gave a date to each of them and then she took up one date and brought that to her mouth in order to eat that, but her daughters expressed desire to eat it. She then divided the date that she intended to eat between them. This (kind) treatment of her impressed me and I mentioned that which she did to Allah's Messenger (ﷺ). Thereupon he said: Verily Allah has assured Paradise for her, because of (this act) of her, or He has rescued her from Hell-Fire.",
+            "bn": "ইমাম মুসলিম বর্ণনা করেছেন (২৬৩০): আয়েশা (রাঃ) বলেন, এক দরিদ্র নারী তাঁর মেয়েদের সঙ্গে নিয়ে আমার কাছে এলেন। আমি তাঁকে তিনটি খেজুর খেতে দিলাম। তিনি মেয়েদের প্রত্যেককে একটি করে খেজুর দিলেন, আর একটি নিজে খাওয়ার জন্য মুখের দিকে তুললেন। তখন মেয়েরা সেটিও খেতে চাইল। যে খেজুরটি তিনি নিজে খেতে যাচ্ছিলেন, সেটি ভেঙে দুজনের মধ্যে ভাগ করে দিলেন। তাঁর এ কাজ আমাকে মুগ্ধ করল। আমি রাসূলুল্লাহ ﷺ-কে তাঁর কথা বললাম। তিনি বললেন: নিশ্চয়ই আল্লাহ এর কারণে তাঁর জন্য জান্নাত অবধারিত করেছেন, অথবা এর কারণে তাঁকে জাহান্নাম থেকে মুক্তি দিয়েছেন।"
+          },
+          {
+            "en": "In the report placed just before it (2629), the woman found only a single date with 'A'ishah (RA), divided it between her two daughters and ate none, and the Prophet ﷺ said: He who is involved (in the responsibility) of (bringing up) daughters, and he accords benevolent treatment towards them, there would be protection for him against Hell-Fire. Muslim placed both in his Sahih; the pages consulted show no separate grading. Al-Qurtubi also cites Anas's report, discussed under 16:58, and an ungraded report through Abu Nu'aym from Ibn Mas'ud, which is only mentioned here.",
+            "bn": "এর ঠিক আগের বর্ণনায় (২৬২৯) সেই নারী আয়েশা (রাঃ)-এর কাছে মাত্র একটি খেজুর পেয়েছিলেন। সেটি তিনি দুই মেয়ের মধ্যে ভাগ করে দেন, নিজে কিছুই খাননি। তখন নবী ﷺ বলেন: মেয়েদের লালন-পালনের দায়িত্বে যাকে জড়ানো হয়, আর সে তাদের সঙ্গে সদাচরণ করে, তারা তার জন্য জাহান্নাম থেকে আড়াল হয়ে দাঁড়াবে। মুসলিম দুটি হাদিসই তাঁর সহীহ গ্রন্থে রেখেছেন। যে পাতাগুলো দেখা হয়েছে, সেখানে আলাদা কোনো মান উল্লেখ নেই। কুরতুবী আনাস (রাঃ)-এর হাদিসটিও আনেন, যার আলোচনা ১৬:৫৮ আয়াতে হয়েছে। আবু নুআইমের সূত্রে ইবন মাসঊদ (রাঃ) থেকে একটি বর্ণনাও তিনি আনেন। সেখানে তার কোনো মান উল্লেখ নেই, তাই এখানে শুধু উল্লেখটুকু করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed Under Whose Eyes",
+          "bn": "কার চোখের দাঁড়িপাল্লায়"
+        },
+        "p": [
+          {
+            "en": "Set the two scenes side by side. In the verse, a father hides from his people and weighs his daughter against his name. In 'A'ishah's report, a poor woman with three dates gives away her own share because her daughters wanted it. He chooses between two harms; she has almost nothing and still finds a good to do. The verse calls his judgement evil, and the Prophet ﷺ answered hers with Paradise. What separated them was not wealth but whose eyes each lived under.",
+            "bn": "দুটি দৃশ্য পাশাপাশি রাখুন। আয়াতে এক বাবা মানুষের কাছ থেকে লুকিয়ে বেড়ায়, নিজের নাম-মর্যাদার পাল্লায় মেয়েকে মাপে। আয়েশা (রাঃ)-এর বর্ণনায় এক দরিদ্র মা, যাঁর হাতে মাত্র তিনটি খেজুর, মেয়েরা চাইল বলে নিজের ভাগটুকুও দিয়ে দেন। লোকটির সামনে দুটি পথ, দুটিই ক্ষতির। মায়ের হাতে প্রায় কিছুই নেই, তবু তিনি ভালো কিছু করার পথ খুঁজে নেন। আয়াত লোকটির সিদ্ধান্তকে মন্দ বলেছে, আর নবী ﷺ মায়ের কাজের জবাবে জান্নাতের কথা শুনিয়েছেন। দুজনের পার্থক্য সম্পদে ছিল না। পার্থক্য ছিল এখানে: কে কার চোখের সামনে বাঁচছিল।"
+          },
+          {
+            "en": "For a reader today the test is usually quieter. It comes when a daughter's birth is met with a sigh, when a girl's schooling or her share of an inheritance is the first thing to be trimmed, when a family decision is shaped around what relatives will say. The verse does not ask us to hunt for culprits elsewhere. It asks each of us to notice the moment we start hiding from people over a gift from Allah, and in that moment to choose the mother's way with the date.",
+            "bn": "আজকের পাঠকের পরীক্ষা সাধারণত আরও নিঃশব্দ। মেয়ের জন্মের খবরে যখন দীর্ঘশ্বাস পড়ে, যখন খরচ কমাতে হলে প্রথমেই কাটা পড়ে মেয়ের পড়াশোনা বা মিরাসে তার হক, যখন আত্মীয়রা কী বলবে সেই ভাবনা থেকে পরিবারের সিদ্ধান্ত নেওয়া হয়, পরীক্ষা তখনই আসে। আয়াত আমাদের অন্য কোথাও দোষী খুঁজতে বলে না। আয়াত চায়, আল্লাহর দেওয়া কোনো নিয়ামত নিয়ে যে মুহূর্তে আমরা মানুষের চোখ এড়াতে শুরু করি, সেই মুহূর্তটা যেন আমরা টের পাই। আর তখনই যেন খেজুর হাতে সেই মায়ের পথটা বেছে নিই।"
+          }
+        ]
+      }
+    ]
+  },
   "16:61": {
     "sections": [
       {

@@ -46817,6 +46817,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah has promised to raise the dead, and He does not break His word. Live today as one who will stand before Him, and keep your own promises too.",
     "lessonBn": "আল্লাহ মৃতদের আবার জীবিত করার ওয়াদা দিয়েছেন, আর তিনি নিজের কথা ভাঙেন না। আজ এমনভাবে বাঁচুন যেন আপনাকে তাঁর সামনে দাঁড়াতে হবে, আর নিজের ওয়াদাগুলোও রক্ষা করুন।"
+  },
+  "16:59": {
+    "reflectionEn": "He has just been told that a daughter is born, and he slips away from people so they will not see his face. Then he sits with a choice the verse spells out: keep her in contempt, or press her into the dust. Neither option asks what is good for the child. Both ask only what others will say about him. The verse ends with its verdict: evil is what they decide. The burial has long gone, but the question that drove it is still with us. When a child, a plan or a person arrives that I did not ask for, whose eyes am I weighing it against? Does my choice protect the one placed in my care, or only my own standing?",
+    "reflectionBn": "এইমাত্র খবর এসেছে, ঘরে মেয়ে হয়েছে। লোকটি মানুষের সামনে থেকে সরে পড়ে, যেন কেউ তার মুখ না দেখে। তারপর সে বসে থাকে এমন এক দোটানায়, যা আয়াত নিজেই বলে দিয়েছে: অপমানের মধ্যে মেয়েটিকে রেখে দেবে, না মাটিতে পুঁতে ফেলবে। দুটি পথের কোনোটিতেই শিশুটির ভালোর প্রশ্ন নেই। দুটিতেই প্রশ্ন একটাই: লোকে তাকে কী বলবে। আয়াত শেষ হয় রায় দিয়ে: কত জঘন্য তাদের সিদ্ধান্ত! জীবন্ত কবর দেওয়ার যুগ বহু আগে শেষ, কিন্তু যে প্রশ্ন তাকে সেদিকে ঠেলেছিল, তা আজও আমাদের মাঝে আছে। যে সন্তান, যে পরিকল্পনা বা যে মানুষ আমার চাওয়ামতো আসেনি, তাকে আমি কার চোখ দিয়ে মাপি? আমার সিদ্ধান্ত কি আমার দায়িত্বে থাকা মানুষটিকে রক্ষা করে, নাকি শুধু আমার মান-সম্মান?",
+    "pointsEn": [
+      "When news reaches me that I did not want, is my first thought for the people it touches, or for how it makes me look?",
+      "In my family, are daughters greeted, fed, taught and remembered in the will with the same care as sons?",
+      "Which of my decisions this year were made mainly to escape what others might say?",
+      "Is there someone in my care who is kept but not welcomed, present in the house yet made to feel unwanted?",
+      "What small act this week, like sharing out what little I have, would show the people who depend on me that they are wanted?"
+    ],
+    "pointsBn": [
+      "যে খবর আমি চাইনি, তা এলে আমার প্রথম চিন্তা কি যাদের জীবনে খবরটা লাগে তাদের নিয়ে, নাকি এতে আমাকে কেমন দেখায় তা নিয়ে?",
+      "আমার পরিবারে মেয়েরা কি ছেলেদের মতোই সমান যত্নে অভ্যর্থনা পায়, খাবার পায়, শিক্ষা পায়, মিরাসে তাদের হক মনে রাখা হয়?",
+      "এ বছর আমার কোন সিদ্ধান্তগুলো মূলত লোকের কথা এড়াতে নেওয়া?",
+      "আমার দায়িত্বে কি এমন কেউ আছে, যাকে ঘরে রাখা হয়েছে ঠিকই, কিন্তু বুঝিয়ে দেওয়া হয়েছে যে তাকে কেউ চায়নি?",
+      "এ সপ্তাহে কোন ছোট কাজটি, যেমন হাতের সামান্য জিনিসটুকু ভাগ করে দেওয়া, আমার উপর নির্ভরশীলদের বুঝিয়ে দেবে যে তারা কাঙ্ক্ষিত?"
+    ],
+    "lessonEn": "Welcome every child Allah gives, and never let fear of what people will say decide how you treat the one placed in your care.",
+    "lessonBn": "আল্লাহ যে সন্তানই দেন, তাকে খুশিমনে বরণ করুন। লোকে কী বলবে, সেই ভয় যেন কখনো ঠিক না করে আপনার দায়িত্বে থাকা মানুষটির সঙ্গে আপনি কেমন আচরণ করবেন।"
   }
 };
 
