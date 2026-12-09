@@ -51191,6 +51191,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read every storm as a sign: fear and hope held together, dead earth revived, a sky held up by His command, and one call that will raise you from the earth.",
     "lessonBn": "প্রতিটি ঝড়কে নিদর্শন হিসেবে পড়ুন: ভয় আর আশা একসঙ্গে ধরে রাখা, মরা জমিনের জীবন ফিরে পাওয়া, তাঁর হুকুমে টিকে থাকা আকাশ, আর সেই একটিমাত্র ডাক, যা আপনাকে মাটি থেকে উঠিয়ে আনবে।"
+  },
+  "30:16": {
+    "reflectionEn": "The Hour parts people, and the verse before this one placed the first party in a garden. This verse turns to the second and names what they did: they disbelieved, they called Our signs lies, and they called the meeting of the Hereafter a lie. Then a place and a word: in the punishment, brought. Nothing here tells me who those people are. It tells me what denial looks like, and denial is not always a loud refusal. It can be a gift received without thanks, a sign walked past, a return to Allah that never shapes tomorrow's plans. The very next verse turns to glorifying Allah, evening and morning. Perhaps that is the answer it expects of me: not fear alone, but praise begun today.",
+    "reflectionBn": "কিয়ামতের দিন মানুষ দুই ভাগ হয়ে যাবে। আগের আয়াত প্রথম দলকে বাগানে রেখেছে। এ আয়াত দ্বিতীয় দলের দিকে ফেরে, আর জানিয়ে দেয় তারা কী করেছিল: কুফরি করেছিল, আমার নিদর্শনগুলোকে মিথ্যা বলেছিল, আখিরাতের সাক্ষাৎকেও মিথ্যা বলেছিল। তারপর শুধু একটা জায়গা আর একটা শব্দ: আযাবের মধ্যে, হাজির। এখানে কোথাও লেখা নেই সেই লোকেরা কারা। লেখা আছে অস্বীকার দেখতে কেমন। আর অস্বীকার সবসময় গলা চড়িয়ে আসে না। কখনো তা এমন দান, যা পেয়েও শুকরিয়া জানানো হয়নি। কখনো এমন নিদর্শন, যার পাশ দিয়ে হেঁটে চলে গেছি। কখনো আল্লাহর কাছে ফেরার কথা, যা আগামীকালের কোনো পরিকল্পনায় জায়গা পায় না। ঠিক পরের আয়াতই সকাল-সন্ধ্যায় আল্লাহর তাসবীহর কথা বলে। হয়তো আমার কাছে এ আয়াতের চাওয়া এটাই: শুধু ভয় নয়, আজ থেকেই প্রশংসা শুরু করা।",
+    "pointsEn": [
+      "Which of Allah's favours have I used this week without once thanking Him for it?",
+      "When a sign reaches me, a verse, a death, a recovery, do I let it change something, or do I file it away?",
+      "If I truly expected to meet the Hereafter, which plan for tomorrow would I change first?",
+      "When I read about those brought into the punishment, do I hear a warning to myself, or do I start placing other people in the list?",
+      "What would it take for me to make glorifying Allah at evening and morning a fixed part of my day?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন কোন নিয়ামত এ সপ্তাহে ব্যবহার করেছি, অথচ একবারও তাঁর শুকরিয়া আদায় করিনি?",
+      "কোনো নিদর্শন যখন সামনে আসে, হোক তা একটি আয়াত, কারও মৃত্যু বা কারও সেরে ওঠা, আমি কি তা থেকে কিছু বদলাই, নাকি তুলে রেখে ভুলে যাই?",
+      "আখিরাতের সাক্ষাৎ যদি সত্যিই আমার প্রত্যাশায় থাকত, আগামীকালের কোন পরিকল্পনাটা সবার আগে বদলাতাম?",
+      "আযাবে হাজির করা লোকদের কথা পড়ার সময় আমি কি নিজের জন্য সতর্কবাণী শুনি, নাকি অন্যদের নাম সেই তালিকায় বসাতে শুরু করি?",
+      "সকাল-সন্ধ্যায় আল্লাহর তাসবীহকে দিনের বাঁধা অংশ বানাতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Answer Allah's favours with thanks and His signs with belief, and live expecting the meeting; the verse describes denial so that you avoid it, not so that you name others.",
+    "lessonBn": "আল্লাহর নিয়ামতের জবাব দিন শুকরিয়া দিয়ে, তাঁর নিদর্শনের জবাব দিন ঈমান দিয়ে, আর সাক্ষাতের প্রত্যাশা নিয়ে বাঁচুন। আয়াতটি অস্বীকারের ছবি আঁকে যাতে আপনি তা থেকে বাঁচেন, অন্যের নাম বসানোর জন্য নয়।"
   }
 };
 

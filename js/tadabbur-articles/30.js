@@ -895,6 +895,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Party Named",
+          "bn": "দ্বিতীয় দলের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "The shipped reading of 30:14 already shows how this verse and the one before it answer that verse's single word yatafarraqun, they will be separated, and that frame is not retold here. What 30:16 adds is the second answer in full: wa-amma alladhina kafaru wa-kadhdhabu bi-ayatina wa-liqa'i l-akhirati fa-ula'ika fi l-'adhabi muhdarun, and as for those who disbelieved and denied Our signs and the meeting of the Hereafter, those will be brought into the punishment. It runs to 11 Arabic words against the garden verse's nine.",
+            "bn": "৩০:১৪ আয়াতের প্রকাশিত পাঠে দেখানো আছে, ওই আয়াতের একটিমাত্র শব্দ ইয়াতাফাররাকূন, অর্থাৎ তারা আলাদা হয়ে যাবে, তার জবাব দেয় এ আয়াত আর এর আগের আয়াত। সেই কাঠামোর কথা এখানে আবার তুলছি না। ৩০:১৬ যা যোগ করে, তা হলো দ্বিতীয় জবাবটি পুরোপুরি: ওয়া আম্মাল্লাযীনা কাফারূ ওয়া কায্যাবূ বিআয়াতিনা ওয়া লিকাইল আখিরাতি ফাউলাইকা ফিল আযাবি মুহদারূন। আর যারা কুফরি করেছে এবং আমার নিদর্শনগুলো ও আখিরাতের সাক্ষাৎকে মিথ্যা বলেছে, তাদের আযাবের মধ্যে হাজির করা হবে। আরবিতে আয়াতটি ১১ শব্দের, আর বাগানের আয়াতটি নয়টি শব্দের।"
+          },
+          {
+            "en": "Clause for clause the two verses match: each opens with amma, as for, names its party with alladhina, those who, and closes by putting that party in a place. The two extra words in this verse both fall in the description of the party. The believers of 30:15 are named by two things they did, believing and doing righteous deeds. This party is named by two refusals, disbelieving and belying, and the belying takes two objects. The verse mentions no deed of theirs beyond denial. The sections below follow each object, then the word that closes the verse.",
+            "bn": "দুটি আয়াত অংশে অংশে মিলে যায়। দুটিই শুরু হয় আম্মা শব্দ দিয়ে, দুটিই দলের পরিচয় দেয় আল্লাযীনা, অর্থাৎ 'যারা', দিয়ে, আর দুটিই শেষে দলটিকে একটি জায়গায় রাখে। এ আয়াতের বাড়তি দুটি শব্দের দুটিই পড়েছে দলের বর্ণনার ভেতরে। ৩০:১৫ আয়াত মুমিনদের চেনায় তাদের দুটি কাজ দিয়ে: ঈমান আনা আর নেক আমল করা। এ দলকে আয়াত চেনায় দুটি প্রত্যাখ্যান দিয়ে: কুফরি আর মিথ্যা বলা। আর তারা মিথ্যা বলেছে দুটি জিনিসকে। অস্বীকার ছাড়া তাদের আর কোনো কাজের উল্লেখ আয়াতে নেই। নিচের অংশগুলো একে একে সেই জিনিসগুলো ধরে এগোবে, তারপর আসবে আয়াতের শেষ শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Denials, Three Objects",
+          "bn": "তিন অস্বীকার, তিন বিষয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse as three denials, each with its own object. Those who kafaru, disbelieved, are those who jahadu tawhida llah, rejected the oneness of Allah. Wa-kadhdhabu bi-ayatina, and denied Our signs, becomes wa-kadhdhabu rusulahu, and belied His messengers. Wa-liqa'i l-akhira, and the meeting of the Hereafter, becomes wa-ankaru l-ba'tha ba'da l-mamati wa-n-nushura li-d-dari l-akhira, and rejected the raising after death and the resurrection for the abode of the Hereafter. Oneness, messengers, return: in his paraphrase the three objects stand one after another.",
+            "bn": "তাবারী আয়াতটিকে পড়েন তিনটি অস্বীকার হিসেবে, প্রতিটির নিজস্ব বিষয় আছে। কাফারূ, অর্থাৎ যারা কুফরি করেছে, তারা হলো যারা জাহাদূ তাওহীদাল্লাহ, আল্লাহর তাওহীদকে অস্বীকার করেছে। ওয়া কায্যাবূ বিআয়াতিনা, আমার নিদর্শনগুলোকে মিথ্যা বলেছে, তাঁর ভাষায় হয়ে যায় ওয়া কায্যাবূ রুসুলাহু: তারা তাঁর রাসূলদের মিথ্যাবাদী বলেছে। আর ওয়া লিকাইল আখিরাহ, আখিরাতের সাক্ষাৎ, হয়ে যায় ওয়া আনকারুল বা'সা বা'দাল মামাতি ওয়ান নুশূরা লিদ দারিল আখিরাহ: মৃত্যুর পর পুনরুত্থান আর আখিরাতের আবাসের জন্য উঠিয়ে আনাকে তারা অস্বীকার করেছে। তাওহীদ, রাসূল, ফিরে আসা: তাঁর ব্যাখ্যায় তিনটি বিষয় একটির পর একটি দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "Al-Muyassar keeps the same three in plainer words: those who kafaru bi-llah, disbelieved in Allah, kadhdhabu bima ja'at bihi r-rusul, belied what the messengers brought, and ankaru l-ba'tha ba'da l-mawt, rejected the raising after death. The two differ only at the middle term. At-Tabari has the messengers themselves belied, al-Muyassar their message. Neither reads Our signs here as the signs in creation that the surah begins to list at 30:20 with wa-min ayatihi, and of His signs; both read them through the messengers who brought them.",
+            "bn": "মুয়াসসার একই তিনটি কথা বলে আরও সহজ ভাষায়: যারা কাফারূ বিল্লাহ, আল্লাহর সঙ্গে কুফরি করেছে, কায্যাবূ বিমা জাআত বিহির রুসুল, রাসূলগণ যা নিয়ে এসেছেন তাকে মিথ্যা বলেছে, আর আনকারুল বা'সা বা'দাল মাওত, মৃত্যুর পর পুনরুত্থানকে অস্বীকার করেছে। দুজনের ফারাক শুধু মাঝের কথাটিতে। তাবারীর ভাষ্যে মিথ্যাবাদী বলা হয়েছে খোদ রাসূলদের, মুয়াসসারের ভাষ্যে তাঁদের আনা বার্তাকে। সূরাটি ৩০:২০ আয়াত থেকে ওয়া মিন আয়াতিহী, 'তাঁর নিদর্শনের মধ্যে', বলে সৃষ্টির নিদর্শন গুনতে শুরু করে। কিন্তু এখানে 'আমার নিদর্শন' বলতে কেউই সেগুলো বোঝেননি। দুজনেই নিদর্শনকে পড়েছেন সেই রাসূলদের হাত ধরে, যাঁরা তা নিয়ে এসেছিলেন।"
+          },
+          {
+            "en": "The Arabic gives the meeting no verb of its own. Liqa'i carries the same case ending as ayatina, both governed by the one preposition bi-, so the single verb kadhdhabu, they belied, reaches both. At-Tabari and al-Muyassar each supply a fresh verb for the third term, ankaru, they rejected, which gives the denial of the return its own weight in their paraphrase. The verse itself keeps it under one verb, alongside the signs.",
+            "bn": "আরবিতে সাক্ষাতের জন্য আলাদা কোনো ক্রিয়া নেই। লিকাই শব্দের শেষ স্বরচিহ্ন আয়াতিনা শব্দেরই মতো, দুটিই একই 'বি' শব্দাংশের অধীনে। ফলে একটিমাত্র ক্রিয়া কায্যাবূ, তারা মিথ্যা বলেছে, দুটিকেই ছুঁয়ে যায়। তাবারী আর মুয়াসসার দুজনেই তৃতীয় বিষয়ের জন্য নতুন একটি ক্রিয়া বসান: আনকারূ, তারা অস্বীকার করেছে। এতে তাঁদের ব্যাখ্যায় ফিরে আসাকে অস্বীকার করার কথাটি আলাদা ওজন পায়। আয়াত নিজে অবশ্য একে নিদর্শনের পাশেই, ওই একই ক্রিয়ার নিচে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favours Met With Kufr",
+          "bn": "নিয়ামতের জবাবে কুফরি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens the verse from another side. On alladhina kafaru he names no creed. He writes: wa-jahadu ni'amahu wa-qabaluha bi-l-kufr, they denied His favours and met them with kufr. In his reading the first refusal is ingratitude, a gift received and then disowned. The second clause he keeps close to the other commentators: bi-ayatina, Our signs, are those allati ja'athum biha rusuluna, which Our messengers brought them. So for him the verse moves from favours received to messages received, and both were turned back.",
+            "bn": "সা'দী আয়াতটি খোলেন অন্য দিক থেকে। আল্লাযীনা কাফারূ-র ব্যাখ্যায় তিনি কোনো আকীদার নাম নেন না। তিনি লেখেন: ওয়া জাহাদূ নিআমাহূ ওয়া কাবালূহা বিল কুফর, তারা তাঁর নিয়ামতগুলো অস্বীকার করেছে আর সেগুলোর জবাব দিয়েছে কুফরি দিয়ে। তাঁর পাঠে প্রথম প্রত্যাখ্যানটি অকৃতজ্ঞতা: দান হাতে পেয়ে তা অস্বীকার করা। দ্বিতীয় অংশে তিনি অন্য তাফসীরকারদের কাছাকাছি থাকেন। বিআয়াতিনা, আমার নিদর্শন, মানে সেগুলো, আল্লাতী জাআতহুম বিহা রুসুলুনা, যা আমার রাসূলগণ তাদের কাছে নিয়ে এসেছিলেন। তাই তাঁর পাঠে আয়াত এগোয় পাওয়া নিয়ামত থেকে পাওয়া বার্তার দিকে, আর দুটিকেই ফিরিয়ে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The surah's own vocabulary supports that pairing. At 30:33 people call on their Lord in hardship, and when He lets them taste mercy a party of them associate others with Him; 30:34 continues li-yakfuru bima ataynahum, so that they deny what We had given them. The object of that kufr is a gift. Elsewhere the Qur'an sets gratitude and kufr against each other outright: if you are grateful I will increase you, but if you deny, My punishment is severe (14:7). These links come from the wording, not from as-Sa'di.",
+            "bn": "সূরার নিজের শব্দভান্ডারও এই জোড়ার পক্ষে কথা বলে। ৩০:৩৩ আয়াতে মানুষ বিপদে পড়ে রবকে ডাকে। তারপর তিনি যখন রহমতের স্বাদ দেন, তাদের একদল রবের সঙ্গে শরীক করতে শুরু করে। ৩০:৩৪ আয়াত এগিয়ে চলে: লিয়াকফুরূ বিমা আতাইনাহুম, যাতে আমি তাদের যা দিয়েছি তা তারা অস্বীকার করে। এখানে কুফরির বিষয়টা একটা দান। অন্য জায়গায় কুরআন শুকরিয়া আর কুফরকে সরাসরি মুখোমুখি দাঁড় করায়: যদি তোমরা কৃতজ্ঞ হও, আমি অবশ্যই তোমাদের আরও দেব, আর যদি অকৃতজ্ঞ হও, আমার শাস্তি বড় কঠিন (১৪:৭)। এ যোগসূত্রগুলো আয়াতের শব্দ থেকে নেওয়া, সা'দীর কথা নয়।"
+          },
+          {
+            "en": "As-Sa'di's angle reaches a reader the creedal reading may pass by. Few readers of this page would say they reject Allah's oneness or His messengers. Many could admit to favours received and never acknowledged: health spent without a thought of its Giver, a rescue forgotten as soon as it passed. His gloss does not turn every ungrateful moment into the disbelief this verse describes. It does show the road that disbelief can travel, and a reader can check how much of that road he has already walked.",
+            "bn": "আকীদার দিক থেকে পড়লে যে পাঠক আয়াতটি পাশ কাটিয়ে যেতেন, সা'দীর দৃষ্টিভঙ্গি তাঁকেও থামিয়ে দেয়। এ পাতার খুব কম পাঠকই বলবেন যে তিনি আল্লাহর তাওহীদ বা তাঁর রাসূলদের অস্বীকার করেন। কিন্তু অনেকেই মানবেন, এমন নিয়ামত পেয়েছেন যার শুকরিয়া কখনো আদায় হয়নি। সুস্থতা খরচ হয়ে গেছে, দাতার কথা একবারও মনে আসেনি। বিপদ থেকে বেঁচে গেছেন, আর বিপদ কাটতেই সে কথা ভুলে গেছেন। সা'দীর ব্যাখ্যা প্রতিটি অকৃতজ্ঞ মুহূর্তকে এ আয়াতের কুফরি বানিয়ে দেয় না। তবে সেই কুফরি কোন পথ ধরে আসতে পারে, তা দেখিয়ে দেয়। পাঠক মিলিয়ে দেখতে পারেন, সেই পথের কতটা তিনি এরই মধ্যে হেঁটে ফেলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Meeting Called a Lie",
+          "bn": "সাক্ষাৎকেই মিথ্যা বলা"
+        },
+        "p": [
+          {
+            "en": "On liqa' al-akhira, the meeting of the Hereafter, the commentators who gloss it speak with one voice. Al-Qurtubi: bi-l-ba'th, that is, the raising. Al-Baghawi: al-ba'th yawm al-qiyama, the raising on the Day of Resurrection. At-Tabari, as quoted above, has the raising after death and the resurrection for the abode of the Hereafter, and al-Muyassar the raising after death. None reads the meeting as anything other than the return itself, and none records a disagreement over it.",
+            "bn": "লিকাউল আখিরাহ, আখিরাতের সাক্ষাৎ, যাঁরা এর ব্যাখ্যা দিয়েছেন, তাঁরা সবাই একই কথা বলেন। কুরতুবী: বিল বা'স, অর্থাৎ পুনরুত্থান। বাগাভী: আল বা'সু ইয়াওমাল কিয়ামাহ, কিয়ামতের দিনের পুনরুত্থান। তাবারীর কথা আগেই এসেছে: মৃত্যুর পর পুনরুত্থান আর আখিরাতের আবাসের জন্য উঠিয়ে আনা। মুয়াসসার বলে, মৃত্যুর পর পুনরুত্থান। সাক্ষাৎ বলতে খোদ ফিরে আসা ছাড়া অন্য কিছু কেউ বোঝেননি, আর এ নিয়ে কোনো মতভেদের কথাও কেউ আনেননি।"
+          },
+          {
+            "en": "That denial weighs heavily in this passage, because the return is what the passage has just announced. Five verses earlier comes Allahu yabda'u l-khalqa thumma yu'iduhu thumma ilayhi turja'un, Allah begins creation, then He will repeat it, then to Him you will be returned (30:11). The verses between describe the Day on which that return arrives. So this party is defined, in part, by having called a lie the very event the verse now places them in. The surah had already said, at 30:8, that many people disbelieve in the meeting with their Lord.",
+            "bn": "এ প্রসঙ্গে এই অস্বীকার আরও ভারী হয়ে ওঠে, কারণ এই ফিরে আসার ঘোষণাই অংশটি একটু আগে দিয়েছে। পাঁচ আয়াত আগে আছে: আল্লাহু ইয়াবদাউল খালকা সুম্মা ইউঈদুহূ সুম্মা ইলাইহি তুরজাঊন, আল্লাহ সৃষ্টির সূচনা করেন, তারপর আবার তা সৃষ্টি করবেন, তারপর তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে (৩০:১১)। মাঝের আয়াতগুলো সেই দিনের ছবি আঁকে, যেদিন এই ফেরা ঘটবে। তাহলে এ দলের পরিচয়ের একটা অংশ হলো, যে ঘটনার ভেতরে আয়াত এখন তাদের দাঁড় করিয়েছে, ঠিক সেটাকেই তারা মিথ্যা বলেছিল। সূরাটি ৩০:৮ আয়াতেও বলেছে, অনেক মানুষ তাদের রবের সাক্ষাৎকে অস্বীকার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought In, and Kept There",
+          "bn": "হাজির করা, সেখানেই রাখা"
+        },
+        "p": [
+          {
+            "en": "The closing word, muhdarun, those brought, is studied at length in the shipped readings of 28:61, 37:57 and 37:127, and that study is not repeated here. One difference from those verses deserves notice. There the participle ends the sentence and leaves the destination unsaid. Here the verse names the place before the word: fi l-'adhab, in the punishment, a phrase found with muhdarun again at 34:38. With the destination already given, the commentators on this verse spend their glosses on something else: what being brought there amounts to.",
+            "bn": "শেষ শব্দ মুহদারূন, অর্থাৎ যাদের হাজির করা হয়, এর বিস্তারিত আলোচনা আছে ২৮:৬১, ৩৭:৫৭ ও ৩৭:১২৭ আয়াতের প্রকাশিত পাঠে। সেই আলোচনা এখানে আর করছি না। তবে ওই আয়াতগুলোর সঙ্গে একটি পার্থক্য চোখে পড়ার মতো। সেখানে শব্দটি দিয়েই বাক্য শেষ, কোথায় হাজির করা হবে তা বলা নেই। এখানে আয়াত শব্দটির আগেই জায়গার নাম বলে দেয়: ফিল আযাব, আযাবের মধ্যে। ৩৪:৩৮ আয়াতেও মুহদারূনের সঙ্গে ঠিক এই কথাটি আছে। গন্তব্য যেহেতু আগেই জানা, এ আয়াতের তাফসীরকারেরা তাঁদের ব্যাখ্যা খরচ করেন অন্য প্রশ্নে: সেখানে হাজির হওয়ার মানে আসলে কী।"
+          },
+          {
+            "en": "At-Tabari writes: fa-ula'ika fi 'adhabi llahi muhdarun, wa-qad ahdarahumu llahu iyyaha fa-jama'ahum fiha, those will be brought into Allah's punishment; Allah has brought them into it and gathered them there. The participle leaves the one who brings unnamed; at-Tabari names Him, and adds the gathering. Al-Muyassar gives a single word of another kind: muqimun, remaining. In that reading the word describes not the moment of arrival but the stay that follows, and the gloss ends with jaza'a ma kadhdhabu bihi fi d-dunya, as recompense for what they belied in the world.",
+            "bn": "তাবারী লেখেন: ফাউলাইকা ফী আযাবিল্লাহি মুহদারূন, ওয়া কাদ আহদারাহুমুল্লাহু ইয়্যাহা ফাজামাআহুম ফীহা। তারা আল্লাহর আযাবে হাজির থাকবে; আল্লাহ তাদের সেখানে হাজির করেছেন আর সেখানে একত্র করেছেন। শব্দটি নিজে বলে না কে হাজির করে। তাবারী তাঁর নাম বলে দেন, সঙ্গে যোগ করেন একত্র করার কথা। মুয়াসসার দেয় অন্য ধরনের একটিমাত্র শব্দ: মুকীমূন, অবস্থানকারী। এ পাঠে শব্দটি পৌঁছানোর মুহূর্তের কথা বলে না, বলে তার পরে থেকে যাওয়ার কথা। আর ব্যাখ্যা শেষ হয় এ কথায়: জাযাআ মা কায্যাবূ বিহী ফিদ দুনইয়া, দুনিয়াতে তারা যা মিথ্যা বলত তার প্রতিফল হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi lists the options without choosing. Muhdarun means muqimun, remaining; it is said, majmu'un, gathered; it is said, mu'adhdhabun, punished; and it is said, nazilun, alighting, a gloss he credits to Ibn Shajara and supports with idha hadara ahadakumu l-mawt, when death comes to one of you (the wording of 2:180 and 5:106), meaning that it alights on him. He closes the list with wa-l-ma'na mutaqarib, and the meaning is close. Four glosses, one picture, and he ranks none above the others. This page leaves them as he does.",
+            "bn": "কুরতুবী বিকল্পগুলো সাজিয়ে দেন, কোনোটি বেছে নেন না। মুহদারূন মানে মুকীমূন, অবস্থানকারী। কারও মতে মাজমূঊন, একত্র করা। কারও মতে মুআযযাবূন, শাস্তিপ্রাপ্ত। আর কারও মতে নাযিলূন, এসে নামা। এই শেষ ব্যাখ্যাটি তিনি ইবন শাজারার নামে দেন, আর এর সমর্থন আনেন ইযা হাদারা আহাদাকুমুল মাওত থেকে, যখন তোমাদের কারও মৃত্যু উপস্থিত হয় (২:১৮০ ও ৫:১০৬ আয়াতের ভাষা), অর্থাৎ মৃত্যু তার উপর নেমে আসে। তালিকা শেষ করেন এ কথায়: ওয়াল মা'না মুতাকারিব, অর্থ কাছাকাছি। চারটি ব্যাখ্যা, ছবি একই, আর তিনি কোনোটিকে অন্যটির উপরে রাখেন না। এ পাতাও সেগুলো সেভাবেই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tasting What They Belied",
+          "bn": "যা মিথ্যা বলত, তারই স্বাদ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari ends his paraphrase with a purpose: li-yadhuqu l-'adhaba lladhi kanu fi d-dunya yukadhdhibun, so that they taste the punishment which in the world they used to call a lie. His verb for their worldly stance is the verse's own, kadhdhaba, now turned on the punishment itself. In his reading those who belied the signs and the meeting also belied the outcome, and the verse ends by placing them inside the thing they had dismissed. Al-Muyassar's closing phrase, recompense for what they belied in the world, draws the same link in fewer words.",
+            "bn": "তাবারী তাঁর ব্যাখ্যা শেষ করেন একটি উদ্দেশ্যের কথা বলে: লিয়াযূকুল আযাবাল্লাযী কানূ ফিদ দুনইয়া ইউকায্যিবূন, যাতে তারা সেই আযাবের স্বাদ নেয়, দুনিয়াতে যাকে তারা মিথ্যা বলত। দুনিয়ায় তাদের মনোভাব বোঝাতে তিনি আয়াতের নিজের ক্রিয়াটিই নেন, কায্যাবা, তবে এবার তা আযাবের দিকে ফেরানো। তাঁর পাঠে যারা নিদর্শন আর সাক্ষাৎকে মিথ্যা বলেছে, তারা পরিণামকেও মিথ্যা বলেছে। আর আয়াত শেষে তাদের রাখে ঠিক সেই জিনিসের ভেতরে, যাকে তারা উড়িয়ে দিয়েছিল। মুয়াসসারের শেষ কথাটি, দুনিয়াতে যা মিথ্যা বলত তার প্রতিফল, অল্প কথায় একই যোগসূত্র টানে।"
+          },
+          {
+            "en": "The surah has set that verb beside an ending once before. At 30:10 the end of those who did evil is tied to the same words: an kadhdhabu bi-ayati llah, they belied the signs of Allah, and they used to ridicule them. The same verb with the same object, kadhdhabu bi-ayat, describes the party here. The pairing is an observation from the wording, offered as such; the commentators fetched for this verse do not draw it, and the shipped reading of 30:9 covers the ruined peoples that passage looks back on.",
+            "bn": "এই ক্রিয়াকে সূরাটি আগেও একবার পরিণামের পাশে বসিয়েছে। ৩০:১০ আয়াতে যারা মন্দ কাজ করেছিল, তাদের পরিণামের সঙ্গে জুড়ে আছে এই কথা: আন কায্যাবূ বিআয়াতিল্লাহ, তারা আল্লাহর নিদর্শনগুলো মিথ্যা বলেছিল, আর সেগুলো নিয়ে ঠাট্টা করত। একই ক্রিয়া, একই বিষয়, কায্যাবূ বিআয়াত, এখানে এ দলের বর্ণনা দেয়। এই মিল শব্দ দেখে করা পর্যবেক্ষণ, তার বেশি কিছু নয়। এ আয়াতের জন্য আনা তাফসীরগুলো এ মিল টানে না। আর সেই অংশ যে ধ্বংস হওয়া জাতিগুলোর দিকে ফিরে তাকায়, তাদের কথা আছে ৩০:৯ আয়াতের প্রকাশিত পাঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Garden and Punishment Compared",
+          "bn": "বাগান আর আযাব, পাশাপাশি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di fills the word muhdarun with a scene. Qad ahatat bihim jahannamu min jami'i jihatihim: Jahannam has encompassed them from every side. The painful punishment has risen over their hearts; al-hamim, the boiling water, has scalded their faces and cut their bowels. Each clause has a counterpart in the Qur'an's own wording: Jahannam encompassing the disbelievers (29:54), a fire rising over the hearts (104:7), water that scalds the faces (18:29), boiling water that cuts the bowels (47:15). He cites none of them; the matches are noted here from the text.",
+            "bn": "সা'দী মুহদারূন শব্দটি ভরে দেন একটি দৃশ্য দিয়ে। কাদ আহাতাত বিহিম জাহান্নামু মিন জামীই জিহাতিহিম: জাহান্নাম তাদের চারদিক থেকে ঘিরে ফেলেছে। যন্ত্রণাদায়ক আযাব তাদের হৃদয় পর্যন্ত উঠে এসেছে। হামীম, অর্থাৎ ফুটন্ত পানি, তাদের মুখ ঝলসে দিয়েছে আর নাড়িভুঁড়ি ছিন্ন করেছে। তাঁর প্রতিটি বাক্যাংশের প্রতিরূপ কুরআনের ভাষাতেই আছে: জাহান্নাম কাফিরদের ঘিরে রাখবে (২৯:৫৪), আগুন যা হৃদয় পর্যন্ত উঠে যায় (১০৪:৭), পানি যা মুখ ঝলসে দেয় (১৮:২৯), ফুটন্ত পানি যা নাড়িভুঁড়ি কেটে দেয় (৪৭:১৫)। তিনি এগুলোর কোনোটির উদ্ধৃতি দেন না। মিলগুলো এখানে কুরআনের পাঠ দেখে দেখানো হলো।"
+          },
+          {
+            "en": "Then he turns the scene into a question with two halves: fa-ayna l-farqu bayna l-fariqayn, wa-ayna t-tasawi bayna l-mun'amina wa-l-mu'adhdhabin? The first half asks after the difference between the two parties. The second asks where any equality could lie between those given bliss and those punished. The question is rhetorical and needs no answer written out. It sends the reader back to 30:15 to measure the distance for himself, and of the commentators fetched for this verse he alone sets the two verses against each other.",
+            "bn": "তারপর তিনি দৃশ্যটিকে দুই ভাগের একটি প্রশ্নে বদলে দেন: ফাআইনাল ফারকু বাইনাল ফারীকাইন, ওয়া আইনাত তাসাউই বাইনাল মুনআমীনা ওয়াল মুআযযাবীন? প্রথম ভাগ জানতে চায়, দুই দলের পার্থক্য কোথায়। দ্বিতীয় ভাগ জানতে চায়, নিয়ামতপ্রাপ্ত আর শাস্তিপ্রাপ্তদের মধ্যে সমতা আসবে কোথা থেকে। প্রশ্নটা অলংকারিক, এর জবাব লিখে দিতে হয় না। এটি পাঠককে ফেরত পাঠায় ৩০:১৫ আয়াতে, যাতে দূরত্বটা তিনি নিজেই মেপে নেন। এ আয়াতের জন্য আনা তাফসীরকারদের মধ্যে শুধু তিনিই দুটি আয়াতকে মুখোমুখি দাঁড় করান।"
+          },
+          {
+            "en": "The wording invites that comparison. Fa-hum fi rawdatin yuhbarun, they will be in a garden, delighted (30:15); fa-ula'ika fi l-'adhabi muhdarun, those will be brought into the punishment. Each party is placed with fi, in, and each outcome ends on a passive form: yuhbarun, they are made glad; muhdarun, they are brought. In neither does the party act; something is done to it. Ma'arif al-Qur'an, in its note covering both verses, says the Qur'an leaves the garden's delight unspecified, and points to 32:17. The passive pairing is an observation from the wording only.",
+            "bn": "শব্দগুলোও এই তুলনার দিকে ডাকে। ফাহুম ফী রাওদাতিন ইউহবারূন, তারা থাকবে বাগানে, আনন্দিত (৩০:১৫)। ফাউলাইকা ফিল আযাবি মুহদারূন, তাদের আযাবের মধ্যে হাজির করা হবে। দুই দলকেই জায়গা দেওয়া হয় ফী, অর্থাৎ 'মধ্যে', শব্দ দিয়ে। আর দুই পরিণামের শেষ শব্দই এমন রূপে, যেখানে কাজটা অন্য কেউ করে: ইউহবারূন, তাদের আনন্দিত করা হয়; মুহদারূন, তাদের হাজির করা হয়। কোনোটিতেই দল নিজে কিছু করে না, তাদের সঙ্গে কিছু করা হয়। মাআরিফুল কুরআন দুই আয়াতের একসঙ্গে লেখা টীকায় বলে, বাগানের আনন্দ কী, কুরআন তা খুলে বলেনি, আর ৩২:১৭ আয়াতের দিকে ইঙ্গিত করে। এই মিল কেবল শব্দ দেখে করা পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Living Name Placed",
+          "bn": "কোনো জীবিত মানুষের নাম নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it or gives an occasion of revelation; its explanation rests on the paraphrases above. This also needs saying plainly. The verse describes a party on the Day, defined by what it disbelieved and denied, and it places no living person in either party. It licenses nothing against any living person or community. A living person's denials, like his gratitude, are not finished, and the sorting belongs to Allah, as the shipped reading of 30:14 already notes.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস জোড়ে না, কোনো শানে নুযূলও দেয় না। এর ব্যাখ্যা দাঁড়িয়ে আছে ওপরের ভাষ্যগুলোর উপর। আরেকটি কথাও সোজাসুজি বলা দরকার। আয়াতটি সেই দিনের একটি দলের বর্ণনা দেয়, যাদের পরিচয় তারা কী অস্বীকার করেছিল তা দিয়ে। কোনো জীবিত মানুষকে আয়াত কোনো দলেই বসায় না। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। জীবিত মানুষের অস্বীকার যেমন শেষ হয়নি, তার শুকরিয়াও তেমনি শেষ হয়নি। বাছাইয়ের কাজ আল্লাহর, যেমনটা ৩০:১৪ আয়াতের প্রকাশিত পাঠে আগেই বলা আছে।"
+          },
+          {
+            "en": "The passage does not linger here. The next verse opens with fa-: fa-subhana llahi hina tumsuna wa-hina tusbihun, so exalted is Allah when you reach the evening and when you reach the morning (30:17). After the garden and the punishment comes glorification, fixed to the hours of an ordinary day, which the shipped reading of 30:18 continues. The order is in the text itself: a reader who has just seen the two parties is turned, without a pause, toward praise.",
+            "bn": "অংশটি এখানে থেমে থাকে না। পরের আয়াত শুরু হয় 'ফা' দিয়ে: ফাসুবহানাল্লাহি হীনা তুমসূনা ওয়া হীনা তুসবিহূন, অতএব আল্লাহ পবিত্র, যখন তোমরা সন্ধ্যায় পৌঁছাও আর যখন সকালে পৌঁছাও (৩০:১৭)। বাগান আর আযাবের পর আসে তাসবীহ, সাধারণ একটা দিনের প্রহরগুলোর সঙ্গে বাঁধা। ৩০:১৮ আয়াতের প্রকাশিত পাঠ সেই কথাই এগিয়ে নেয়। এই ক্রম পাঠের ভেতরেই আছে। যে পাঠক এইমাত্র দুই দলকে দেখলেন, কোনো বিরতি ছাড়াই তাঁর মুখ ফিরিয়ে দেওয়া হয় প্রশংসার দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "30:18": {
     "sections": [
       {
