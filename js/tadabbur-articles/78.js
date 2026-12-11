@@ -2499,6 +2499,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Scene Before the Most Merciful",
+          "bn": "পরম করুণাময়ের সামনের দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Yawma yaqumu ar-ruhu wal-mala'ikatu saffan: on the Day the Spirit and the angels stand in rows. The verse runs to fourteen Arabic words, and it does not so much open a new sentence as complete the sentence before it. Al-Qurtubi reads yawma as an adverb of time tied to 78:37: they will have no power to address Him on the Day the Spirit stands. The Lord of the heavens and the earth, the Most Merciful, has just been named, and now the scene over which He presides is drawn.",
+            "bn": "ইয়াওমা ইয়াকূমুর রূহু ওয়াল মালাইকাতু সাফফা: যেদিন রূহ আর ফেরেশতারা সারিবদ্ধ হয়ে দাঁড়াবে। আয়াতটি আরবিতে চৌদ্দ শব্দের। নতুন বাক্য শুরু করার চেয়ে আগের বাক্যটাকেই সে পূর্ণ করে। কুরতুবী ইয়াওমা শব্দটিকে সময়বাচক ক্রিয়াবিশেষণ ধরে ৭৮:৩৭ আয়াতের সঙ্গে জুড়ে পড়েন: যেদিন রূহ দাঁড়াবে, সেদিন তাঁকে সম্বোধন করার ক্ষমতা কারও থাকবে না। আকাশমণ্ডলী ও পৃথিবীর রব, পরম করুণাময়ের নাম এইমাত্র এসেছে। এবার আঁকা হচ্ছে সেই দৃশ্য, যার কর্তৃত্ব তাঁরই হাতে।"
+          },
+          {
+            "en": "The Muyassar reads 78:36 to 78:39 as a single passage. The reward of the God-fearing is a gift from the Lord of the heavens and the earth, the Merciful of this world and the next. None can ask Him for anything except what He permits. On that Day Jibril (AS) and the angels stand ranged in order, and they intercede only for those the Most Merciful allows. Ibn Kathir's abridged English draws the same thread from 78:37: no one is able to begin addressing Him except by His permission.",
+            "bn": "মুয়াসসার ৭৮:৩৬ থেকে ৭৮:৩৯ পর্যন্ত আয়াতগুলোকে এক টানা অংশ হিসেবে পড়ে। মুত্তাকীদের প্রতিদান আকাশমণ্ডলী ও পৃথিবীর রবের দান, যিনি দুনিয়া ও আখিরাত দুই জায়গারই রহমান। তিনি যতটুকু অনুমতি দেন, তার বাইরে কেউ তাঁর কাছে কিছু চাইতে পারবে না। সেদিন জিবরীল (আঃ) আর ফেরেশতারা সারি বেঁধে দাঁড়াবেন, আর পরম করুণাময় যাদের জন্য অনুমতি দেবেন কেবল তাদের জন্যই সুপারিশ করবেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও ৭৮:৩৭ থেকে একই সুতো টানে: তাঁর অনুমতি ছাড়া কেউ তাঁকে সম্বোধন শুরু করতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Angel, or Jibril Himself",
+          "bn": "এক মহান ফেরেশতা, নাকি জিবরীল"
+        },
+        "p": [
+          {
+            "en": "Who is ar-ruh here? The commentators do not agree, and they say so. Ibn Kathir opens with the words \"the commentators differed over what is meant by the Spirit here\" and lists six views. Al-Qurtubi counts eight. At-Tabari gives six groups, each with its chains of narration. The sections below keep the views side by side, as the sources do.",
+            "bn": "এখানে আর-রূহ কে? তাফসীরকারেরা একমত নন, আর সে কথা তাঁরা খোলাখুলিই বলেন। ইবন কাসীর শুরু করেন এ কথা দিয়ে: এখানে রূহ বলতে কী বোঝানো হয়েছে, তা নিয়ে মুফাসসিরদের মতভেদ আছে। তারপর তিনি ছয়টি মত গোনেন। কুরতুবী গোনেন আটটি। তাবারী সনদসহ ছয়টি দলের কথা আনেন। পরের অংশগুলোতে মতগুলো পাশাপাশিই থাকবে, উৎসগুলোতে যেমন আছে।"
+          },
+          {
+            "en": "The first reading makes the Spirit a single angel. At-Tabari's chain through 'Ali ibn Abi Talha has Ibn 'Abbas (RA) say: an angel, the greatest of the angels in form. Al-Baghawi gives Ibn 'Abbas (RA) through 'Ata': Allah created nothing greater than it, and on the Day it stands alone as a row while all the angels stand as a row, so that its size equals theirs. At-Tabari also records Ibn Mas'ud (RA) placing it in the fourth heaven, greater than the heavens and the mountains, glorifying Allah twelve thousand times a day. Ibn Kathir calls that report \"a very strange saying\".",
+            "bn": "প্রথম মতে রূহ একক এক ফেরেশতা। তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: সে এক ফেরেশতা, গঠনে ফেরেশতাদের মধ্যে সবচেয়ে বড়। বাগাভী আতার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা দেন: আল্লাহ এর চেয়ে বড় কিছু সৃষ্টি করেননি। কিয়ামতের দিন সে একাই এক সারি হয়ে দাঁড়াবে, আর সব ফেরেশতা মিলে দাঁড়াবে আরেক সারিতে, তার দেহ হবে তাদের সবার সমান। তাবারী ইবন মাসউদ (রাঃ)-এর একটি বর্ণনাও আনেন: সে চতুর্থ আসমানে থাকে, আকাশমণ্ডলী আর পাহাড়ের চেয়েও বড়, দিনে ১২ হাজার বার আল্লাহর তাসবীহ পড়ে। ইবন কাসীর এ বর্ণনাকে বলেন খুবই অদ্ভুত কথা।"
+          },
+          {
+            "en": "The second reading names the Spirit as Jibril (AS). Ibn Kathir and al-Qurtubi give it from ash-Sha'bi, Sa'id ibn Jubayr and ad-Dahhak, and at-Tabari carries chains to ad-Dahhak and ash-Sha'bi. Ibn Kathir supports it with 26:193 and 26:194, where the trustworthy Spirit brings the revelation down upon the Prophet's heart. He adds Muqatil ibn Hayyan: the Spirit is the noblest of the angels, the nearest to the Lord, and the bearer of revelation. As-Sa'di and the Muyassar both adopt this reading, and Ma'arif al-Qur'an notes that Jibril (AS) is named before the angels to show the greatness of his rank.",
+            "bn": "দ্বিতীয় মতে রূহ হলেন জিবরীল (আঃ)। ইবন কাসীর ও কুরতুবী এ মত আনেন শা'বী, সাঈদ ইবন জুবাইর ও দাহহাক থেকে, আর তাবারী দাহহাক ও শা'বী পর্যন্ত সনদ দেন। ইবন কাসীর এর পক্ষে আনেন ২৬:১৯৩ ও ২৬:১৯৪ আয়াত, যেখানে বিশ্বস্ত রূহ নবীর হৃদয়ে ওহী নিয়ে নামেন। সঙ্গে দেন মুকাতিল ইবন হাইয়ানের কথা: রূহ ফেরেশতাদের মধ্যে সবচেয়ে সম্মানিত, রবের সবচেয়ে কাছের, আর ওহীর বাহক। সা'দী আর মুয়াসসার দুজনেই এ মত গ্রহণ করেছেন। মাআরিফুল কুরআন বলে, তাঁর মর্যাদার উচ্চতা বোঝাতেই ফেরেশতাদের আগে জিবরীল (আঃ)-এর নাম এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Angels Nor Humans",
+          "bn": "ফেরেশতাও নয়, মানুষও নয়"
+        },
+        "p": [
+          {
+            "en": "A third reading makes the Spirit a creation of its own. At-Tabari carries Mujahid's words through several chains: a creation in the form of the children of Adam who eat and drink; in another, a creation with hands and feet, and, the narrator thought, heads, who eat food and are not angels. Abu Salih says they resemble people but are not people. Al-A'mash adds that they are many times more than the angels. Ibn Kathir lists Ibn 'Abbas (RA) in this group, and al-Baghawi has Mujahid report from him that no angel comes down from the sky without one of them alongside.",
+            "bn": "তৃতীয় মতে রূহ আলাদা এক সৃষ্টি। তাবারী কয়েকটি সনদে মুজাহিদের কথা আনেন: আদম সন্তানের আকৃতির এক সৃষ্টি, যারা খায় ও পান করে। আরেক বর্ণনায় আছে, তাদের হাত-পা আছে, বর্ণনাকারীর ধারণা মাথাও আছে, তারা খাবার খায়, আর তারা ফেরেশতা নয়। আবু সালিহ বলেন, তারা মানুষের মতো দেখতে, কিন্তু মানুষ নয়। আ'মাশ যোগ করেন, তারা ফেরেশতাদের চেয়ে বহু গুণ বেশি। ইবন কাসীর এ দলে ইবন আব্বাস (রাঃ)-কেও গোনেন। বাগাভী মুজাহিদের সূত্রে তাঁর কথা আনেন: আসমান থেকে যে ফেরেশতাই নামে, তার সঙ্গে এদের একজন থাকে।"
+          },
+          {
+            "en": "A fourth reading makes the Spirit the children of Adam themselves. Qatada and al-Hasan say so in at-Tabari, and Qatada adds: this is something Ibn 'Abbas used to keep hidden. Al-Qurtubi explains the sense as those who possess a ruh, though he gives the keep-hidden remark from al-'Awfi and al-Qurazi and attaches it to the human-shaped creation instead. A fifth reading makes the Spirit the souls of the children of Adam. Through al-'Awfi, Ibn 'Abbas (RA) says these souls stand with the angels between the two blasts, before they are returned to their bodies. Al-Qurtubi gives this from 'Atiyya.",
+            "bn": "চতুর্থ মতে রূহ খোদ আদম সন্তানেরা। তাবারীতে কাতাদা ও হাসান বসরী এ কথা বলেন, আর কাতাদা যোগ করেন: এটা সেই কথা, যা ইবন আব্বাস গোপন রাখতেন। কুরতুবী এর অর্থ খুলে বলেন: রূহের অধিকারীরা। তবে গোপন রাখার মন্তব্যটি তিনি আনেন আওফী ও কুরাযী থেকে, আর সেটা জুড়ে দেন মানুষের আকৃতির সৃষ্টির মতের সঙ্গে। পঞ্চম মতে রূহ মানে আদম সন্তানদের আত্মা। আওফীর সূত্রে ইবন আব্বাস (রাঃ) বলেন, দুই ফুঁৎকারের মাঝে, দেহে ফিরিয়ে দেওয়ার আগে, এই আত্মাগুলো ফেরেশতাদের সঙ্গে দাঁড়াবে। কুরতুবী একই কথা আনেন আতিয়্যা থেকে।"
+          },
+          {
+            "en": "A sixth reading makes the Spirit the Qur'an. At-Tabari has Ibn Zayd say that his father used to hold this, reciting 42:52: \"And thus We have revealed to you a spirit of Our command.\" Al-Qurtubi names the father, Zayd ibn Aslam. His count reaches eight with two further views: the noblest of the angels, from Muqatil ibn Hayyan, and guardians set over the angels, from Ibn Abi Najih. Muqatil's words thus appear twice: Ibn Kathir files them under the Jibril view, as the noblest angel and the bearer of revelation, while al-Qurtubi counts the noblest angels as a view of its own.",
+            "bn": "ষষ্ঠ মতে রূহ মানে কুরআন। তাবারীতে ইবন যায়দ বলেন, তাঁর বাবা এ মত পোষণ করতেন, আর পড়তেন ৪২:৫২ আয়াত: এভাবেই আমি আমার নির্দেশে তোমার কাছে এক রূহ ওহী করেছি। কুরতুবী সেই বাবার নাম বলেন: যায়দ ইবন আসলাম। তাঁর গণনা আটটিতে পৌঁছায় আরও দুটি মত যোগ করে। একটি মুকাতিল ইবন হাইয়ানের: ফেরেশতাদের মধ্যে সবচেয়ে সম্মানিতরা। অন্যটি ইবন আবী নাজীহের: ফেরেশতাদের উপর নিযুক্ত পাহারাদারেরা। ফলে মুকাতিলের কথা দুই জায়গায় দেখা যায়। ইবন কাসীর তা রেখেছেন জিবরীলের মতের নিচে, সবচেয়ে সম্মানিত ফেরেশতা ও ওহীর বাহক হিসেবে। আর কুরতুবী সম্মানিত ফেরেশতাদের কথাকে গুনেছেন আলাদা একটি মত হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where At-Tabari Leaves It",
+          "bn": "রায় না দিয়ে থেমে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes the question this way. Allah has told us that His creation will have no power to address Him on the Day the Spirit stands, and the Spirit is a creation of His. It may be any of the things mentioned, and Allah knows which. No report specifies it in a way that obliges acceptance, no proof points to it, and not knowing it does no harm. Ibn Kathir records that Ibn Jarir suspended judgement, then leans himself: the likeliest, and Allah knows best, is the children of Adam. His abridged English edition gives only the Jibril view.",
+            "bn": "তাবারী প্রশ্নটার ইতি টানেন এভাবে। আল্লাহ জানিয়েছেন, যেদিন রূহ দাঁড়াবে, সেদিন তাঁর সৃষ্টির কেউ তাঁকে সম্বোধন করার ক্ষমতা রাখবে না। রূহ তাঁরই এক সৃষ্টি। উল্লিখিত যেকোনোটিই হতে পারে, কোনটি তা আল্লাহই জানেন। এমন কোনো বর্ণনা নেই যা নির্দিষ্ট করে বলে আর যা মেনে নেওয়া জরুরি, কোনো দলিলও সেদিকে ইশারা করে না, আর না জানলে কোনো ক্ষতিও নেই। ইবন কাসীর লেখেন, ইবন জারীর কোনো মতের পক্ষে রায় না দিয়ে থেমে গেছেন। তারপর নিজের ঝোঁক জানান: সবচেয়ে কাছাকাছি, আল্লাহই ভালো জানেন, এরা আদম সন্তান। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে কেবল জিবরীলের মত।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar hold the Jibril reading, and the translations shown with this verse add Gabriel in brackets. That is one view among several. No fetched tafsir attaches a sound hadith to the question. Ibn Kathir relays at-Tabarani's report from Ibn 'Abbas, raised to the Prophet ﷺ, about an angel of immense size, and judges it very strange: its raising is doubtful, and it may come from the Isra'iliyyat. Al-Qurtubi relays an ungraded raised report on what the Spirit is, which Ma'arif al-Qur'an alludes to, and reports about Jibril (AS) from Ibn 'Abbas and Wahb. None is quoted here.",
+            "bn": "সা'দী আর মুয়াসসার জিবরীলের মত ধরেছেন, আর এ আয়াতের সঙ্গে দেখানো অনুবাদগুলোও বন্ধনীতে জিবরাঈলের নাম জুড়ে দিয়েছে। এটা কয়েকটি মতের একটি। এখানে দেখা কোনো তাফসীর এ প্রশ্নে কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর তাবারানীর একটি বর্ণনা আনেন, ইবন আব্বাস থেকে নবী ﷺ পর্যন্ত পৌঁছানো, বিশাল আকারের এক ফেরেশতা নিয়ে। তারপর রায় দেন: খুবই অদ্ভুত, নবী ﷺ পর্যন্ত পৌঁছানোটা সন্দেহজনক, হয়তো ইসরাঈলিয়্যাত থেকে আসা। কুরতুবী রূহ কী, সে প্রশ্নে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন কোনো মান উল্লেখ না করে, মাআরিফুল কুরআনও সেদিকে ইঙ্গিত করে। জিবরীল (আঃ) সম্পর্কে ইবন আব্বাস ও ওয়াহব থেকেও কিছু বর্ণনা আনেন। এগুলোর কোনোটিই এখানে উদ্ধৃত হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Row or Two",
+          "bn": "এক সারি, নাকি দুই"
+        },
+        "p": [
+          {
+            "en": "Saffan, in rows, is a verbal noun, al-Qurtubi notes, and a verbal noun can name one or many, as 'adl, justice, and sawm, fasting, do. So the sense is ranks. He points to 89:22, \"and your Lord comes, and the angels, rank upon rank\", and says, following al-Qutabi and others, that this happens at the review and the reckoning. Then he gives two pictures, each introduced with \"it is said\": the Spirit stands as a row and the angels as a row, making two; or all of them stand together as one row.",
+            "bn": "সাফফা, অর্থাৎ সারি বেঁধে। কুরতুবী বলেন, শব্দটি মাসদার, আর মাসদার একটিকেও বোঝাতে পারে, অনেককেও। যেমন আদল (ন্যায়) আর সাওম (রোযা)। কাজেই অর্থ দাঁড়ায় সারির পর সারি। তিনি ৮৯:২২ আয়াতের দিকে ইশারা করেন: আর তোমার রব আসবেন, আর ফেরেশতারা সারিতে সারিতে। কুতাবী ও অন্যদের অনুসরণ করে তিনি বলেন, এটা ঘটবে আমল পেশ ও হিসাবের সময়। তারপর দুটি ছবি দেন, দুটোই 'বলা হয়' দিয়ে। এক: রূহ দাঁড়াবে এক সারিতে, ফেরেশতারা আরেক সারিতে, মোট দুই সারি। দুই: সবাই মিলে একটি সারিতে।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi give ash-Sha'bi's picture: two simat, two long lines, before the Lord of the worlds on the Day of Resurrection, a line of the Spirit and a line of the angels. Al-Baghawi's report from Ibn 'Abbas (RA) through 'Ata', met above, has the great angel stand alone as a row matching all the rest. Ma'arif al-Qur'an ties the two rows to the reading that makes the Spirit a creation other than the angels. As-Sa'di adds the posture: they all stand humbled before Allah, and they speak only as He permits them.",
+            "bn": "তাবারী ও বাগাভী শা'বীর ছবিটা দেন: কিয়ামতের দিন রাব্বুল আলামীনের সামনে দুটি সিমাত, দুটি লম্বা সারি। একটি রূহের, অন্যটি ফেরেশতাদের। আতার সূত্রে ইবন আব্বাস (রাঃ) থেকে বাগাভীর যে বর্ণনা আগে এসেছে, তাতে সেই মহান ফেরেশতা একাই এক সারি হয়ে দাঁড়ায়, বাকি সবার সমান। মাআরিফুল কুরআন দুই সারির কথা জোড়ে সেই মতের সঙ্গে, যেখানে রূহ ফেরেশতাদের থেকে আলাদা এক সৃষ্টি। সা'দী যোগ করেন দাঁড়ানোর ভঙ্গি: সবাই আল্লাহর সামনে বিনীত হয়ে দাঁড়াবে, আর তিনি যতটুকু অনুমতি দেন তার বাইরে কথা বলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech Only by Leave",
+          "bn": "অনুমতি মিললে তবেই মুখ খোলা"
+        },
+        "p": [
+          {
+            "en": "La yatakallamuna illa man adhina lahu ar-Rahmanu: they will not speak, except one whom the Most Merciful permits. Al-Qurtubi and the Muyassar both read this speech as intercession, but they differ over whom the exception names. In al-Qurtubi it is the intercessor: none intercedes except one given leave to intercede. In the Muyassar it is the person interceded for: they intercede only for one the Most Merciful allows. Al-Qurtubi adds, with \"it is said\", that the ranks keep silent out of awe and reverence.",
+            "bn": "লা ইয়াতাকাল্লামূনা ইল্লা মান আযিনা লাহুর রাহমান: পরম করুণাময় যাকে অনুমতি দেবেন, সে ছাড়া কেউ কথা বলবে না। কুরতুবী ও মুয়াসসার দুজনেই এ কথা বলাকে সুপারিশ অর্থে পড়েন। তবে ব্যতিক্রমটা কাকে বোঝায়, তাতে তাঁদের পার্থক্য আছে। কুরতুবীর কথায় সে সুপারিশকারী: সুপারিশের অনুমতি যে পেয়েছে, সেই একজন ছাড়া কেউ সুপারিশ করবে না। মুয়াসসারের কথায় সে যার জন্য সুপারিশ হবে: পরম করুণাময় যাকে অনুমতি দেন, কেবল তার জন্যই তারা সুপারিশ করবে। কুরতুবী 'বলা হয়' দিয়ে আরও যোগ করেন, ভয় আর সম্ভ্রমে সারিগুলো নীরব থাকবে।"
+          },
+          {
+            "en": "At-Tabari records, under \"it is said\", that leave to speak comes when each group is sent to its abode, and he gives 'Ikrima's account. People of the Fire are led past angels, who say: because of what their hands earned, and Allah did not wrong them. People of the Garden are led past, and the angels say: by the mercy of Allah you have entered the Garden. Then, 'Ikrima says, they are given leave to speak, \"or something like that\".",
+            "bn": "তাবারী 'বলা হয়' দিয়ে আনেন যে কথা বলার অনুমতি আসবে তখন, যখন প্রত্যেক দলকে তার ঠিকানায় পাঠানো হবে। সঙ্গে দেন ইকরিমার বর্ণনা। জাহান্নামীদের একদল লোককে ফেরেশতাদের পাশ দিয়ে নিয়ে যাওয়া হবে। ফেরেশতারা বলবে: নিজেদের হাতের কামাইয়ের কারণেই, আল্লাহ তাদের উপর জুলুম করেননি। জান্নাতীদের একদলকে নিয়ে যাওয়া হবে, আর ফেরেশতারা বলবে: আল্লাহর রহমতেই তোমরা জান্নাতে ঢুকেছ। ইকরিমা বলেন, তখনই তাদের কথা বলার অনুমতি দেওয়া হবে, 'কিংবা এ রকম কিছু'।"
+          },
+          {
+            "en": "Ibn Kathir sets 11:105 beside the verse, \"no soul will speak except by His leave\", and adds that it is established in the Sahih that none will speak that Day except the messengers. The wording is in Sahih al-Bukhari 806, from Abu Hurayra (RA), within a long hadith on the Bridge laid over Hell: \"and I (Muhammad) shall be the first amongst the Apostles to cross it with my followers. Nobody except the Apostles will then be able to speak and they will be saying then, 'O Allah! Save us. O Allah Save us.'\" The hadith speaks of the crossing and does not name this verse.",
+            "bn": "ইবন কাসীর আয়াতের পাশে রাখেন ১১:১০৫: তাঁর অনুমতি ছাড়া কেউ কথা বলবে না। তিনি আরও বলেন, সহীহে প্রমাণিত আছে যে সেদিন রাসূলগণ ছাড়া কেউ কথা বলবেন না। কথাটা আছে সহীহ বুখারীর ৮০৬ নম্বর হাদীসে, আবু হুরায়রা (রাঃ) থেকে, জাহান্নামের উপর স্থাপিত পুল নিয়ে দীর্ঘ এক হাদীসের ভেতরে: 'রাসূলদের মধ্যে আমিই প্রথম আমার উম্মতকে নিয়ে তা পার হব। সেদিন রাসূলগণ ছাড়া কেউ কথা বলবে না, আর সেদিন রাসূলদের কথা হবে: আল্লাহুম্মা সাল্লিম সাল্লিম, হে আল্লাহ, নিরাপদ রাখুন, নিরাপদ রাখুন।' (আমাদের অনুবাদ) হাদীসটি পুল পার হওয়ার কথা বলে, এ আয়াতের নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word That Is Right",
+          "bn": "যে কথা যথার্থ"
+        },
+        "p": [
+          {
+            "en": "Wa-qala sawaban: and he says what is right. Al-Qurtubi gives the root: sawab is soundness in speech and action, from asaba, yusibu, just as jawab, an answer, comes from ajaba. The early readings then name the right word itself. At-Tabari's chain through 'Ali ibn Abi Talha has Ibn 'Abbas (RA) say: except one whom the Lord permits through the testimony that there is no god but Allah, and that is the utmost of what is right. Abu Salih and 'Ikrima say the same: la ilaha illa Allah. Mujahid says: the truth, spoken in this world and acted on.",
+            "bn": "ওয়া কালা সাওয়াবা: আর সে যথার্থ কথা বলবে। কুরতুবী শব্দের মূল বলে দেন: সাওয়াব মানে কথায় ও কাজে সঠিকতা, এসেছে আসাবা-ইউসীবু থেকে, যেমন জাওয়াব (উত্তর) এসেছে আজাবা থেকে। এরপর প্রথম যুগের ব্যাখ্যাগুলো যথার্থ কথাটির নাম বলে দেয়। তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: রব যাকে লা ইলাহা ইল্লাল্লাহর সাক্ষ্যের কারণে অনুমতি দেবেন, সেই একজন ছাড়া। আর এটাই যথার্থ কথার চূড়া। আবু সালিহ ও ইকরিমাও একই কথা বলেন: লা ইলাহা ইল্লাল্লাহ। মুজাহিদ বলেন: দুনিয়ায় বলা সত্য কথা, যার উপর সে আমলও করেছে।"
+          },
+          {
+            "en": "The readings divide over when the right word is said. For Ibn 'Abbas in that chain, for Mujahid and for al-Baghawi, it was said in the world. Al-Hasan places it on the Day itself: the Spirit will say then that no one enters the Garden except by mercy, nor the Fire except by deeds. At-Tabari declines to choose. Allah has not told us, in His Book or through His Messenger ﷺ, that He meant one kind of right speech, and the wording bears all of it. Ibn Kathir writes that sawab is the truth, and part of the truth is la ilaha illa Allah.",
+            "bn": "যথার্থ কথাটা কখন বলা হয়, তা নিয়ে ব্যাখ্যাগুলো ভাগ হয়ে যায়। ওই সূত্রে ইবন আব্বাসের কাছে, মুজাহিদ ও বাগাভীর কাছে, কথাটা বলা হয়েছে দুনিয়ায়। হাসান বসরী একে রাখেন কিয়ামতের দিনেই: রূহ সেদিন বলবে, রহমত ছাড়া কেউ জান্নাতে ঢুকবে না, আর আমল ছাড়া কেউ জাহান্নামে যাবে না। তাবারী কোনোটিকে বেছে নেন না। আল্লাহ তাঁর কিতাবে বা তাঁর রাসূল ﷺ-এর মুখে জানাননি যে তিনি যথার্থ কথার কোনো একটি ধরনকেই বুঝিয়েছেন, আর শব্দের বাহ্যিক অর্থ সবগুলোকেই ধারণ করে। ইবন কাসীর লেখেন, সাওয়াব মানে সত্য, আর লা ইলাহা ইল্লাল্লাহ সেই সত্যেরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Speaking Needs No Leave",
+          "bn": "কথা বলতে যখন অনুমতি লাগে না"
+        },
+        "p": [
+          {
+            "en": "The verse sits between two that frame it. Before it, 78:37 says that none will have any address from Him. After it, 78:39 calls this the True Day, on which whoever wills may take a way back to his Lord. The article on 78:40, the surah's last verse, opens by recalling this scene of rows before it takes up the warning. And 78:35 has already promised a Garden where no idle talk or lying is heard.",
+            "bn": "আয়াতটির দুই পাশে দুটি আয়াত তাকে ঘিরে রেখেছে। আগে ৭৮:৩৭ বলে, তাঁকে সম্বোধন করার ক্ষমতা কারও থাকবে না। পরে ৭৮:৩৯ একে বলে সত্য দিন, যার ইচ্ছা সে যেন তার রবের দিকে ফেরার পথ ধরে। সূরার শেষ আয়াত ৭৮:৪০ নিয়ে লেখা প্রবন্ধটি সতর্কবাণীতে যাওয়ার আগে এই সারিবদ্ধ দৃশ্যের কথা মনে করিয়ে শুরু হয়। আর ৭৮:৩৫ আগেই এমন জান্নাতের কথা দিয়েছে, যেখানে কোনো অসার কথা বা মিথ্যা শোনা যাবে না।"
+          },
+          {
+            "en": "Read together, the passage turns speech from something taken into something granted. On that Day the greatest of creation stand silent, and the word that is allowed is the right word. Whichever reading of sawab a reader follows, the right word of that Day was learned before it came: the testimony said with attention, and the truth spoken and then acted on. That is work for the tongue today, while speaking still needs no leave.",
+            "bn": "আয়াতগুলো একসঙ্গে পড়লে বোঝা যায়, কথা বলা সেদিন আর নিজের ইচ্ছার ব্যাপার থাকবে না, হয়ে যাবে দান। সেদিন সৃষ্টির সবচেয়ে বড়রাও চুপ করে দাঁড়িয়ে থাকবে, আর যে কথার অনুমতি মিলবে তা হবে যথার্থ কথা। সাওয়াবের যে ব্যাখ্যাই ধরা হোক, সেদিনের যথার্থ কথা শেখা হয়েছে তার আগেই: মন দিয়ে পড়া কালেমার সাক্ষ্য, আর সত্য কথা বলে তার উপর আমল করা। এ কাজ জিহ্বার, আজকেরই কাজ, যখন কথা বলতে এখনো কারও অনুমতি লাগে না।"
+          }
+        ]
+      }
+    ]
+  },
   "78:40": {
     "sections": [
       {

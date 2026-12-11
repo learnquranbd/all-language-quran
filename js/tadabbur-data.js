@@ -57421,6 +57421,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah to bring you into His mercy rather than assuming you are inside it, and turn back to Him while your life is still open.",
     "lessonBn": "আল্লাহর রহমতের ভেতরে আছেন বলে ধরে না নিয়ে তাঁর কাছে সে রহমতে প্রবেশ চান, আর জীবন থাকতে থাকতেই তওবা করে তাঁর দিকে ফিরুন।"
+  },
+  "78:38": {
+    "reflectionEn": "Before this verse the surah fills the Garden with gifts. Now it shows the Day itself: the Spirit and the angels standing in rows, and not one voice raised. Even the greatest of creation waits for leave to speak, and the one given leave says only what is right. Much of my day is talk: opinions, excuses, quick replies, words I never weigh. Here speech is something granted, and what counts is whether the word is true. The verse's last words are read as the testimony that there is no god but Allah, or as the truth spoken and lived in this world. So I ask what my tongue is practising now, and whether it is a word I would hope to be allowed to say there.",
+    "reflectionBn": "এর আগের আয়াতগুলো জান্নাতকে নিয়ামতে ভরে দিয়েছে। এবার সূরা দেখায় সেই দিনটাকেই। রূহ আর ফেরেশতারা সারি বেঁধে দাঁড়িয়ে আছে, কারও গলা থেকে একটা শব্দও উঠছে না। সৃষ্টির সবচেয়ে বড়রাও কথা বলার অনুমতির অপেক্ষায়, আর যে অনুমতি পায় সে কেবল যথার্থ কথাই বলে। আমার দিনের অনেকটাই কেটে যায় কথায়: মতামত, অজুহাত, ঝটপট জবাব, না মেপে বলা কথা। সেখানে কথা বলাটাই দান, আর হিসাব হয় একটাই, কথাটা সত্য কি না। আয়াতের শেষ শব্দকে কেউ বুঝেছেন লা ইলাহা ইল্লাল্লাহর সাক্ষ্য হিসেবে, কেউ দুনিয়ায় বলা ও পালন করা সত্য কথা হিসেবে। তাই নিজেকে জিজ্ঞেস করি: আমার জিহ্বা এখন কোন কথার অভ্যাস করছে? সেখানে যে কথা বলার অনুমতি পেতে চাই, এটা কি সেই কথা?",
+    "pointsEn": [
+      "If speech on that Day comes only by leave, how freely do I speak today about things I do not know?",
+      "Which words do I say most often in a day, and would they count as right before the Most Merciful?",
+      "When did I last say la ilaha illa Allah with my attention on it, and not only out of habit?",
+      "Is there something true that I keep saying but have not yet acted on?",
+      "Before I speak in a gathering, do I ask whether my words are needed and whether they are right?"
+    ],
+    "pointsBn": [
+      "সেদিন যদি অনুমতি ছাড়া কেউ মুখ খুলতে না পারে, তাহলে আজ যা জানি না তা নিয়ে আমি কত অবলীলায় কথা বলি?",
+      "দিনে কোন কথাগুলো আমি সবচেয়ে বেশি বলি? পরম করুণাময়ের সামনে সেগুলো কি যথার্থ কথা বলে গণ্য হবে?",
+      "শেষ কবে লা ইলাহা ইল্লাল্লাহ মন দিয়ে বলেছি, শুধু অভ্যাসের বশে নয়?",
+      "এমন কোনো সত্য কথা কি আছে, যা আমি বারবার বলি অথচ এখনো আমল করিনি?",
+      "কোনো মজলিসে কথা বলার আগে কি নিজেকে জিজ্ঞেস করি, কথাটা দরকারি কি না, আর সঠিক কি না?"
+    ],
+    "lessonEn": "On that Day even the angels speak only by leave, and only what is right. Train your tongue now on true words, above all the testimony that there is no god but Allah.",
+    "lessonBn": "সেদিন ফেরেশতারাও অনুমতি ছাড়া কথা বলবে না, আর বলবে কেবল যথার্থ কথা। তাই এখন থেকেই জিহ্বাকে সত্য কথায় অভ্যস্ত করুন, সবার আগে লা ইলাহা ইল্লাল্লাহর সাক্ষ্যে।"
   }
 };
 
