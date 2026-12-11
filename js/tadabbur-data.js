@@ -56983,6 +56983,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Make Allah greater in your heart than every rival, need and fear, and let your words, your worship and your aim in calling others say the same.",
     "lessonBn": "প্রতিটি প্রতিদ্বন্দ্বী, প্রয়োজন আর ভয়ের চেয়ে আল্লাহকে আপনার মনে বড় করে রাখুন, আর আপনার কথা, ইবাদত ও অন্যকে ডাকার উদ্দেশ্যেও যেন সেটাই প্রকাশ পায়।"
+  },
+  "74:30": {
+    "reflectionEn": "Three Arabic words, and the description of Saqar comes to rest on a number: over it are nineteen. It does not say nineteen of what; the commentators supply it, angels set over the Fire as its keepers. A number invites sums: a scoffer can set it against his own strength and laugh, while a believer takes it as told. The number was small enough to tempt a scoffer and plain enough to test a believer, and the very next verse says that a test is what it was. Before I measure a warning against my own strength, or turn it into a puzzle, I can ask a simpler question: do I take what Allah tells me of the unseen as true, and does it change how I live today?",
+    "reflectionBn": "আরবি তিনটি শব্দ, আর সাকারের বর্ণনা গিয়ে থামে একটি সংখ্যায়: তার উপর আছে ঊনিশ। ঊনিশ কী, আয়াত তা বলেও না। তাফসীরকারেরা শূন্যস্থানটা পূরণ করেন: আগুনের উপর নিযুক্ত ফেরেশতা, তার প্রহরী। সংখ্যা হিসাব কষতে ডাকে: বিদ্রূপকারী তাকে নিজের শক্তির সঙ্গে মেপে হাসতে পারে, আর মুমিন যেমন বলা হয়েছে তেমনই মেনে নেয়। সংখ্যাটা এত ছোট যে বিদ্রূপকারীকে প্রলুব্ধ করে, আবার এত স্পষ্ট যে মুমিনকে যাচাই করে। আর ঠিক পরের আয়াতই বলে দেয়, এটা ছিল এক পরীক্ষা। কোনো সতর্কবাণীকে নিজের শক্তি দিয়ে মাপার আগে, কিংবা তাকে ধাঁধা বানিয়ে ফেলার আগে, আমি একটা সহজ প্রশ্ন করতে পারি: অদৃশ্য জগৎ সম্পর্কে আল্লাহ যা জানান, তা কি আমি সত্য বলে নিই? আর সেটা কি আজ আমার জীবনযাপনে কোনো বদল আনে?",
+    "pointsEn": [
+      "When Allah tells me of something I cannot see or check, is my first response trust, a calculation, or a joke?",
+      "Do I ever take a warning lightly because it sounds small: a number, a sentence, a single short verse?",
+      "What would change in my week if I read the description of the Fire as addressed to me rather than to other people?",
+      "When I am asked something about my faith that I do not know, can I say so and go and learn, instead of making something up?",
+      "Am I more drawn to puzzles about numbers in the Qur'an than to acting on what its verses plainly say?"
+    ],
+    "pointsBn": [
+      "আমি দেখতে বা যাচাই করতে পারি না এমন কিছুর খবর যখন আল্লাহ দেন, আমার প্রথম প্রতিক্রিয়া কী হয়: আস্থা, হিসাব, নাকি ঠাট্টা?",
+      "কোনো সতর্কবাণী ছোট শোনায় বলে কি আমি কখনো তাকে হালকাভাবে নিই, যেমন একটি সংখ্যা, একটি বাক্য, ছোট্ট একটি আয়াত?",
+      "আগুনের বর্ণনাকে যদি অন্যদের উদ্দেশে নয়, আমার উদ্দেশেই বলা কথা হিসেবে পড়ি, তাহলে এ সপ্তাহে আমার কী বদলাবে?",
+      "দ্বীন সম্পর্কে এমন কিছু জিজ্ঞেস করা হলে যা আমি জানি না, আমি কি তা স্বীকার করে শিখতে যেতে পারি, নাকি মনগড়া কিছু বলে দিই?",
+      "কুরআনের আয়াত স্পষ্ট করে যা বলে তার উপর আমল করার চেয়ে কি কুরআনের সংখ্যা নিয়ে ধাঁধাই আমাকে বেশি টানে?"
+    ],
+    "lessonEn": "Allah told of nineteen keepers and left the rest to His knowledge. Accept what He tells of the unseen as true, and let the warning shape your deeds rather than your arithmetic.",
+    "lessonBn": "আল্লাহ ঊনিশ প্রহরীর কথা জানিয়েছেন, বাকিটা রেখেছেন নিজের জ্ঞানে। অদৃশ্য জগৎ সম্পর্কে তিনি যা জানান তা সত্য বলে মেনে নিন, আর সতর্কবাণী যেন আপনার হিসাব নয়, আপনার আমলকে গড়ে তোলে।"
   }
 };
 

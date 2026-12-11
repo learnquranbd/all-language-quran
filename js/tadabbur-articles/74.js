@@ -1923,6 +1923,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Description Stops on a Number",
+          "bn": "বর্ণনা থামে এক সংখ্যায়"
+        },
+        "p": [
+          {
+            "en": "'Alayha tis'ata 'ashar: over it are nineteen. The verse is three Arabic words, and it closes the answer to the question asked in 74:27, what will make you know what Saqar is? Verse 74:28 said that it leaves nothing and spares nothing, and 74:29 calls it lawwahatun lil-bashar, rendered here as altering the skins. Then the description stops, not on heat or depth, but on a count. The nearest name the pronoun in 'alayha, over it, can reach back to is Saqar, given in 74:26.",
+            "bn": "আলাইহা তিস'আতা আশার: তার উপর আছে ঊনিশ। আয়াতটি আরবি তিনটি শব্দ। ৭৪:২৭ আয়াতে প্রশ্ন ছিল, সাকার কী, তা তোমাকে কিসে জানাবে? এ আয়াত সেই প্রশ্নের জবাবের শেষ কথা। ৭৪:২৮ বলেছে, তা কিছুই বাকি রাখে না, কিছুই রেহাই দেয় না। ৭৪:২৯ তাকে বলে লাওয়াহাতুল লিলবাশার, এখানে যার অনুবাদ চামড়া ঝলসে দেয়। তারপর বর্ণনা থেমে যায়, তাপে বা গভীরতায় নয়, একটি গণনায়। আলাইহা শব্দের সর্বনাম, অর্থাৎ 'তার উপর', সবচেয়ে কাছের যে নামের দিকে ফিরতে পারে, তা সাকার, যার উল্লেখ ৭৪:২৬ আয়াতে।"
+          },
+          {
+            "en": "Two things are missing from the verse. It does not say nineteen of what: the number stands without the noun it counts, and the reader has to be told. Nor does it say what the nineteen do. The commentators supply both, and not in the same words. The next verse, 74:31, names them angels and calls their number a trial; it has its own article, together with the reaction the number drew in Makkah. The question here is narrower: what did the commentators read into these three words?",
+            "bn": "আয়াতে দুটি জিনিস অনুপস্থিত। ঊনিশ কী, তা বলা হয়নি: সংখ্যাটি দাঁড়িয়ে আছে যে বস্তু গোনা হচ্ছে তার নাম ছাড়াই, পাঠককে তা জেনে নিতে হয়। ঊনিশজন কী করে, তাও বলা হয়নি। তাফসীরকারেরা দুটোই পূরণ করেন, তবে একই ভাষায় নয়। পরের আয়াত ৭৪:৩১ তাদের ফেরেশতা বলে নাম দেয় আর তাদের সংখ্যাকে বলে পরীক্ষা। সে আয়াতের আলাদা প্রবন্ধ আছে, মক্কায় সংখ্যাটি শুনে লোকেরা কী প্রতিক্রিয়া দেখিয়েছিল তাও সেখানে। এখানে প্রশ্নটা আরও সরু: এই তিনটি শব্দ থেকে তাফসীরকারেরা কী বুঝেছেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keepers, Zabaniya, Angels",
+          "bn": "প্রহরী, যাবানিয়া, ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari supplies the missing noun plainly: 'ala Saqar tis'ata 'ashar min al-khazana, over Saqar are nineteen of the keepers. He then relays Ibn Zayd saying the same in fewer words, khazanatuha tis'ata 'ashar, its keepers are nineteen. Al-Qurtubi's first gloss supplies angels instead and gives them a task: tis'ata 'ashar min al-mala'ika yulquna fiha ahlaha, nineteen of the angels who cast its people into it. So the earliest layer of explanation fills the gap with an office, keeping, and with a kind of being, angels.",
+            "bn": "তাবারী অনুপস্থিত শব্দটি সরাসরি পূরণ করেন: আলা সাকারা তিস'আতা আশারা মিনাল খাযানা, সাকারের উপর আছে ঊনিশজন প্রহরী। এরপর তিনি ইবন যাইদের কথা আনেন, যিনি আরও কম কথায় একই কথা বলেন: খাযানাতুহা তিস'আতা আশার, তার প্রহরী ঊনিশজন। কুরতুবীর প্রথম ব্যাখ্যা এখানে ফেরেশতার কথা বলে, সঙ্গে একটি কাজও জুড়ে দেয়: ঊনিশজন ফেরেশতা, যারা তার বাসিন্দাদের তাতে নিক্ষেপ করে। তাহলে ব্যাখ্যার প্রথম স্তরে শূন্যস্থানটা পূরণ হয় একটি দায়িত্ব দিয়ে, অর্থাৎ পাহারা, আর একটি সৃষ্টির পরিচয় দিয়ে, অর্থাৎ ফেরেশতা।"
+          },
+          {
+            "en": "As-Sa'di adds character to the office. Min al-mala'ika, khazanatun laha, ghilazun shidad: of the angels, keepers of it, harsh and severe, who do not disobey Allah in what He commands them and who do what they are commanded. The last clause carries the wording of 66:6. In his reading the nineteen are defined less by their size or number than by their obedience: whatever they are told to do, they do, and nothing in them bends away from the command.",
+            "bn": "সা'দী দায়িত্বের সঙ্গে চরিত্রও যোগ করেন। মিনাল মালাইকা, খাযানাতুন লাহা, গিলাযুন শিদাদ: ফেরেশতাদের মধ্য থেকে, তার প্রহরী, রূঢ় ও কঠোর, আল্লাহ তাদের যা আদেশ করেন তাতে তারা অবাধ্য হয় না, আর তাদের যা আদেশ করা হয় তা-ই করে। শেষ অংশটি ৬৬:৬ আয়াতের ভাষা বহন করে। তাঁর পাঠে ঊনিশজনের পরিচয় তাদের আকার বা সংখ্যায় যতটা, তার চেয়ে বেশি তাদের আনুগত্যে। যা করতে বলা হয়, তারা তা-ই করে, আদেশ থেকে তাদের ভেতরের কিছুই সরে যায় না।"
+          },
+          {
+            "en": "The Muyassar and Ibn Kathir both reach for the word zabaniya. The Muyassar: yali amraha wa yatasallatu 'ala ahliha bil-'adhab tis'ata 'ashara malakan min az-zabaniyat al-ashidda', nineteen angels of the stern zabaniya take charge of it and hold power over its people with punishment. Ibn Kathir: min muqaddami az-zabaniya, of the foremost of the zabaniya, huge and harsh in their make. His word muqaddam, foremost, already hints at more behind them, a point al-Qurtubi will make outright.",
+            "bn": "মুয়াসসার ও ইবন কাসীর দুজনই যাবানিয়া শব্দটি ব্যবহার করেন। মুয়াসসার বলে: কঠোর যাবানিয়াদের মধ্য থেকে ঊনিশজন ফেরেশতা তার দায়িত্ব নেয় আর শাস্তি দিয়ে তার বাসিন্দাদের উপর কর্তৃত্ব চালায়। ইবন কাসীর বলেন: মিন মুকাদ্দামিয যাবানিয়া, যাবানিয়াদের অগ্রভাগের মধ্য থেকে, গঠনে বিশাল ও রূঢ়। তাঁর মুকাদ্দাম শব্দটি, অর্থাৎ অগ্রভাগ, আগেই ইঙ্গিত দেয় যে তাদের পেছনে আরও আছে। কুরতুবী এ কথাটা পরে খোলাখুলি বলবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saqar Alone, or the Whole Fire",
+          "bn": "শুধু সাকার, নাকি গোটা আগুন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and al-Qurtubi's first line tie the nineteen to Saqar: 'ala Saqar. Al-Qurtubi then reports a wider view, introduced with qila, it has been said: 'ala jumlat an-nar tis'ata 'ashar min al-mala'ika hum khazanatuha, Malik wa-thamaniyata 'ashar malakan, over the Fire as a whole are nineteen angels, its keepers, Malik and eighteen angels. Al-Baghawi does not report this as a view; he gives it as his own reading: over the Fire, nineteen of the angels, and they are its keepers, Malik and with him eighteen.",
+            "bn": "তাবারী এবং কুরতুবীর প্রথম কথা ঊনিশজনকে সাকারের সঙ্গে যুক্ত করে: আলা সাকার, সাকারের উপর। এরপর কুরতুবী 'কীলা', অর্থাৎ 'বলা হয়েছে', বলে একটি বিস্তৃত মত আনেন: গোটা আগুনের উপর ঊনিশজন ফেরেশতা, তারাই তার প্রহরী, মালিক ও আরও আঠারোজন ফেরেশতা। বাগাভী এটাকে কারও মত হিসেবে উদ্ধৃত করেন না, নিজের ব্যাখ্যা হিসেবেই দেন: আগুনের উপর ফেরেশতাদের মধ্য থেকে ঊনিশজন, তারাই তার প্রহরী, মালিক আর তাঁর সঙ্গে আঠারোজন।"
+          },
+          {
+            "en": "The difference is real but narrow. If the pronoun points to Saqar, the nineteen are set over what this passage has been describing; if to the Fire as a whole, they are its keepers entire, with Malik named at their head. The Muyassar does not separate the two, since it glosses Saqar as Jahannam from its first line. Whether Saqar is a gate, a layer or the whole Fire is weighed in the article on 74:26. The sources leave this open, and so does this article.",
+            "bn": "পার্থক্যটা বাস্তব, তবে সরু। সর্বনাম যদি সাকারকে বোঝায়, তাহলে ঊনিশজন নিযুক্ত সেই জিনিসের উপর, যার বর্ণনা এই অংশে চলছে। যদি গোটা আগুনকে বোঝায়, তাহলে তারাই তার সব প্রহরী, যাদের প্রধান হিসেবে মালিকের নাম আসে। মুয়াসসার এই দুটি মতকে আলাদা করে না, কারণ প্রথম বাক্যেই সে সাকারের ব্যাখ্যা দেয় জাহান্নাম বলে। সাকার জাহান্নামের একটি দরজা, একটি স্তর, নাকি গোটা আগুন, সে আলোচনা ৭৪:২৬ আয়াতের প্রবন্ধে। সূত্রগুলো প্রশ্নটা খোলা রাখে, এই প্রবন্ধও খোলা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chiefs, or Nineteen in Person",
+          "bn": "নেতা, নাকি স্বয়ং ঊনিশজন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then sets out a second pair of readings. Yuhtamal an takuna at-tis'ata 'ashar naqiban: it may be that the nineteen are chiefs, naqib, each a head over others. Wa yuhtamal an yakuna tis'ata 'ashara malakan bi-a'yanihim: or it may be that they are nineteen angels in person, and no more. Of the second he says, wa 'ala hadha akthar al-mufassirin, and this is the view of most of the commentators. The first reading makes nineteen a count of offices, the second a count of beings.",
+            "bn": "এরপর কুরতুবী আরেক জোড়া ব্যাখ্যা সাজান। হতে পারে ঊনিশজন নকীব, অর্থাৎ নেতা, প্রত্যেকে অন্যদের প্রধান। আবার হতে পারে তারা স্বয়ং ঊনিশজন ফেরেশতা, এর বেশি নয়। দ্বিতীয়টি সম্পর্কে তিনি বলেন, ওয়া আলা হাযা আকসারুল মুফাসসিরীন, অধিকাংশ তাফসীরকারের মত এটাই। প্রথম ব্যাখ্যায় ঊনিশ হলো পদের সংখ্যা, দ্বিতীয় ব্যাখ্যায় সত্তার সংখ্যা।"
+          },
+          {
+            "en": "Ath-Tha'labi, as al-Qurtubi quotes him, defends the majority reading against the obvious objection that nineteen is too few. La yunkar hadha, this is not to be denied: if a single angel takes the souls of all creatures, it is all the more fitting that nineteen should be over the punishment of some of them. His argument does not shrink the task to fit the number; it compares the number with another task that Allah has given to fewer still.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে সা'লাবী অধিকাংশের মতের পক্ষে দাঁড়ান, স্পষ্ট আপত্তিটার বিরুদ্ধে যে ঊনিশ খুবই কম। তিনি বলেন, এটা অস্বীকার করার মতো নয়: একজন ফেরেশতা যদি সমস্ত সৃষ্টির প্রাণ কবজ করেন, তাহলে কিছু সৃষ্টির শাস্তির উপর ঊনিশজন থাকা তো আরও বেশি মানানসই। তাঁর যুক্তি কাজটাকে সংখ্যার মাপে ছোট করে না। বরং সংখ্যাটাকে তুলনা করে এমন আরেক কাজের সঙ্গে, যা আল্লাহ আরও কমজনকে দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi's own preference goes the other way. Qultu: wal-sahih in sha' Allah anna ha'ula'i at-tis'ata 'ashar hum ar-ru'asa' wan-nuqaba', wa amma jumlatuhum fal-'ibaratu ta'jizu 'anha: I say, and what is correct, if Allah wills, is that these nineteen are the heads and chiefs; as for their whole number, words fall short of it. He cites 74:31, and none knows the hosts of your Lord but Him. So the two positions stand with their names: most commentators and ath-Tha'labi hold nineteen in person, al-Qurtubi nineteen heads over a number past telling.",
+            "bn": "কুরতুবীর নিজের পছন্দ উল্টো দিকে। তিনি বলেন: আমার মতে সঠিক কথা, ইনশাআল্লাহ, এই ঊনিশজন হলেন প্রধান ও নেতা। আর তাদের মোট সংখ্যা, তা বর্ণনা করতে ভাষা অক্ষম। তিনি প্রমাণ আনেন ৭৪:৩১ আয়াত থেকে, তোমার রবের বাহিনী তিনি ছাড়া আর কেউ জানে না। তাহলে দুটি মত দাঁড়িয়ে থাকে, নিজ নিজ নামে: অধিকাংশ তাফসীরকার ও সা'লাবীর মতে তারা স্বয়ং ঊনিশজন, আর কুরতুবীর মতে ঊনিশজন প্রধান, যাদের অধীনে অগণিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventy Thousand to Each Rein",
+          "bn": "প্রতি লাগামে সত্তর হাজার"
+        },
+        "p": [
+          {
+            "en": "To support his preference al-Qurtubi brings a hadith from 'Abdullah ibn Mas'ud that he says is established in the Sahih. Muslim records it in his Sahih (2842): \"Abdullah b. Mas`ud reported Allah's Messenger (ﷺ) as saying: Hell would be brought on that day (the Day of Judgment) with seventy thousand bridles, and seventy thousand angels dragging each bridle.\" The hadith does not mention this verse or the nineteen. It describes Hell being brought on the Day, and it is attached here by al-Qurtubi's argument, not by its own wording.",
+            "bn": "নিজের মতের সমর্থনে কুরতুবী আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে একটি হাদীস আনেন, যা তাঁর ভাষায় সহীহতে প্রমাণিত। ইমাম মুসলিম তাঁর সহীহতে (২৮৪২) এটি বর্ণনা করেছেন: \"সেদিন জাহান্নামকে আনা হবে, তার থাকবে সত্তর হাজার লাগাম, প্রতিটি লাগামের সঙ্গে থাকবে সত্তর হাজার ফেরেশতা, যারা তাকে টেনে আনবে।\" (আমাদের অনুবাদ) হাদীসটিতে এই আয়াত বা ঊনিশজনের উল্লেখ নেই। এটি কিয়ামতের দিন জাহান্নামকে আনার বর্ণনা দেয়। এখানে একে যুক্ত করেছে কুরতুবীর যুক্তি, হাদীসের নিজের শব্দ নয়।"
+          },
+          {
+            "en": "Al-Qurtubi also relays, through Ibn al-Mubarak, an exchange that argues the opposite way. A man of Banu Tamim was with Abu al-'Awwam when he recited this passage and asked: nineteen thousand angels, or nineteen? The man said nineteen, and when asked how he knew, cited 74:31: and We have made their number only a trial for those who disbelieve. Abu al-'Awwam told him he was right. The argument is from the text itself: a number that was made a trial must be the number that was heard.",
+            "bn": "কুরতুবী ইবনুল মুবারকের সূত্রে একটি কথোপকথনও আনেন, যার যুক্তি উল্টো দিকে যায়। বনু তামীমের এক ব্যক্তি আবুল আওয়ামের কাছে ছিলেন। আবুল আওয়াম এই অংশটি পড়ে জিজ্ঞেস করলেন: ঊনিশ হাজার ফেরেশতা, নাকি ঊনিশজন? লোকটি বললেন, ঊনিশজন। কীভাবে জানলেন, জিজ্ঞেস করা হলে তিনি ৭৪:৩১ আয়াত পড়লেন: আর তাদের সংখ্যাকে আমি কাফিরদের জন্য শুধু পরীক্ষাই বানিয়েছি। আবুল আওয়াম বললেন, তুমি ঠিক বলেছ। যুক্তিটা পাঠ থেকেই নেওয়া: যে সংখ্যাকে পরীক্ষা বানানো হয়েছে, তা অবশ্যই সেই সংখ্যা, যা শোনা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Mentioned and Set Aside",
+          "bn": "যা শুধু উল্লেখ করে রাখা হলো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring a narration from Jabir ibn 'Abdullah that at-Tirmidhi records at this verse (Jami' at-Tirmidhi 3327). Its topic is a question some Jews put to the Companions about the number of Hell's keepers, together with a question about the soil of Paradise. At-Tirmidhi himself says of it, hadha hadithun gharib, and that he knows it only through Mujalid; Ibn Kathir reports al-Bazzar saying the same. Ibn Kathir also gives a version that Ibn Abi Hatim relays from al-Bara'. Its content is not retold here, and nothing is built on it.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনই জাবির ইবন আবদুল্লাহ (রাঃ) থেকে একটি বর্ণনা আনেন, যা ইমাম তিরমিযী এই আয়াতের অধীনে সংকলন করেছেন (জামি' তিরমিযী ৩৩২৭)। এর বিষয়: কিছু ইহুদি সাহাবীদের কাছে জাহান্নামের প্রহরীদের সংখ্যা জানতে চেয়েছিল, সঙ্গে জান্নাতের মাটি নিয়েও প্রশ্ন ছিল। তিরমিযী নিজেই একে বলেছেন হাযা হাদীসুন গরীব, আর তিনি এটি শুধু মুজালিদের সূত্রেই জানেন। ইবন কাসীর জানান, বাযযারও একই কথা বলেছেন। ইবন কাসীর এর আরেকটি রূপও আনেন, যা ইবন আবী হাতিম বারা (রাঃ) থেকে বর্ণনা করেছেন। এর বিষয়বস্তু এখানে পুনরায় বলা হলো না, এর উপর কিছু দাঁড় করানোও হলো না।"
+          },
+          {
+            "en": "The commentaries also carry descriptions of the keepers' size and strength. Al-Qurtubi relays one from Ibn Jurayj, raised to the Prophet ﷺ with no chain shown, and one through Ibn Wahb from 'Abd ar-Rahman ibn Zayd, raised to the Prophet ﷺ with no Companion named. He gives sayings of Ibn 'Abbas and of 'Amr ibn Dinar on what a single keeper can do, and al-Baghawi gives 'Amr's as well, with an athar he introduces only as something that has come down. None is graded in the sources fetched, so each is named and left there.",
+            "bn": "তাফসীরগুলোতে প্রহরীদের আকার ও শক্তির কিছু বর্ণনাও আছে। কুরতুবী একটি আনেন ইবন জুরাইজ থেকে, যা নবী ﷺ-এর দিকে সম্পৃক্ত করা হয়েছে, কিন্তু কোনো সনদ দেখানো হয়নি। আরেকটি আনেন ইবন ওয়াহবের সূত্রে আবদুর রহমান ইবন যাইদ থেকে, তাও নবী ﷺ-এর দিকে সম্পৃক্ত, কিন্তু কোনো সাহাবীর নাম নেই। একজন প্রহরী কী করতে পারে, সে বিষয়ে তিনি ইবন আব্বাস (রাঃ) ও আমর ইবন দীনারের কথা আনেন। বাগাভীও আমরের কথা আনেন, সঙ্গে একটি আসার, যার পরিচয় তিনি দেন শুধু 'বর্ণিত আছে' বলে। যে সূত্রগুলো দেখা হয়েছে তার কোনোটিতে এগুলোর মান নির্ণয় নেই, তাই প্রতিটির শুধু নাম নেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Ways to Say Nineteen",
+          "bn": "ঊনিশ পড়ার সাত রূপ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records seven readings of tis'ata 'ashar. The common reading is that of the mushaf. Abu Ja'far ibn al-Qa'qa' and Talha ibn Sulayman read the 'ayn of 'ashar without a vowel, which al-Mahdawi explains by the run of successive vowels; Ibn 'Abbas is reported with a damma on the ta' marbuta. Anas is reported with forms that join the two parts of the number with wa, which al-Mahdawi explains as the number before its two parts were fused, and with tis'atu a'shur, which Abu Hatim rejected and al-Mahdawi calls unknown.",
+            "bn": "কুরতুবী তিস'আতা আশার শব্দের সাতটি কিরাআত উল্লেখ করেন। প্রচলিত কিরাআত মুসহাফে যা আছে, সেটাই। আবু জা'ফর ইবনুল কা'কা' ও তালহা ইবন সুলাইমান আশার শব্দের আইনকে সাকিন পড়েছেন। মাহদাবী এর কারণ বলেন, পরপর কয়েকটি হরকত চলে আসা। ইবন আব্বাস (রাঃ) থেকে তা মারবূতায় পেশসহ পড়ার বর্ণনা আছে। আনাস (রাঃ) থেকে এমন রূপ বর্ণিত, যেখানে সংখ্যার দুই অংশকে ওয়া দিয়ে জোড়া হয়েছে। মাহদাবীর ব্যাখ্যায় এটি দুই অংশ মিলে এক হওয়ার আগের রূপ। আনাস থেকে তিস'আতু আ'শুর রূপও বর্ণিত, যা আবু হাতিম প্রত্যাখ্যান করেছেন, আর মাহদাবী বলেন এটি অপরিচিত।"
+          },
+          {
+            "en": "These are matters of pronunciation and grammar, and al-Qurtubi treats them as such. None of the commentators fetched for this verse builds anything on the arithmetic of nineteen, and Ibn Kathir's rebuke of those who fitted it to a philosophers' scheme is quoted in the article on 74:31 and 74:32. The verse gives a count. The verse after it says what the count was for: a trial for those who disbelieve, certainty for those given the Scripture, and more faith for those who believe. The number's work is done in hearts, not in sums.",
+            "bn": "এগুলো উচ্চারণ ও ব্যাকরণের বিষয়, আর কুরতুবীও এগুলোকে সেভাবেই দেখেন। এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই ঊনিশ সংখ্যার অঙ্কের উপর কিছু দাঁড় করায় না। যারা সংখ্যাটাকে দার্শনিকদের এক ছকে বসাতে চেয়েছিল, তাদের প্রতি ইবন কাসীরের তিরস্কার উদ্ধৃত হয়েছে ৭৪:৩১ ও ৭৪:৩২ আয়াতের প্রবন্ধে। এ আয়াত একটি গণনা দেয়। পরের আয়াত বলে, গণনাটা কিসের জন্য: কাফিরদের জন্য পরীক্ষা, কিতাবপ্রাপ্তদের জন্য দৃঢ় বিশ্বাস, আর মুমিনদের জন্য ঈমানের বৃদ্ধি। সংখ্যাটির কাজ হয় অন্তরে, হিসাবের খাতায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told Plainly, the Rest Withheld",
+          "bn": "স্পষ্ট জানানো, বাকিটা গোপন"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: angels set over the Fire, nineteen in number. It names no one who will be in it. It licenses nothing against any living person or community, and it gives no reader leave to place anyone else under those keepers. The passage it ends began with one man's verdict on the Qur'an, but the warning is worded for every reader, and every reader stands on the same side of it.",
+            "bn": "কথাটা স্পষ্ট করে বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা তার পাঠ বর্ণনা করে: আগুনের উপর নিযুক্ত ফেরেশতা, সংখ্যায় ঊনিশ। কারা তাতে থাকবে, আয়াত কারও নাম বলে না। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। কোনো পাঠককেও এ অধিকার দেয় না যে সে অন্য কাউকে ওই প্রহরীদের অধীনে বসিয়ে দেবে। এই অংশের শুরু এক ব্যক্তির কুরআন সম্পর্কে রায় দিয়ে, কিন্তু সতর্কবাণীটি প্রত্যেক পাঠকের জন্য বলা, আর প্রত্যেক পাঠক তার একই পাশে দাঁড়িয়ে।"
+          },
+          {
+            "en": "What the sources agree on is short: there are nineteen over it, and, as the next verse says outright, they are angels. What they differ on, Saqar or the whole Fire, chiefs or individuals, they leave as difference, and al-Qurtubi, who states a preference, still says that words fall short of the full number. That is a pattern a reader can keep. A fact from the unseen can be held firmly while admitting where its details stop, without filling the gap from imagination or from arithmetic.",
+            "bn": "সূত্রগুলো যে বিষয়ে একমত, তা অল্প কথায় বলা যায়: তার উপর আছে ঊনিশজন, আর পরের আয়াত যেমন খোলাখুলি বলে, তারা ফেরেশতা। যে বিষয়ে তারা ভিন্নমত, সাকার নাকি গোটা আগুন, নেতা নাকি স্বয়ং ঊনিশজন, তা তারা ভিন্নমত হিসেবেই রেখে দেন। কুরতুবী নিজের পছন্দ জানিয়েও বলেন, তাদের মোট সংখ্যা বর্ণনা করতে ভাষা অক্ষম। পাঠক এই ধরনটা ধরে রাখতে পারেন। অদৃশ্যের কোনো খবর দৃঢ়ভাবে ধরে রেখেও স্বীকার করা যায়, তার খুঁটিনাটি কোথায় গিয়ে থামে। কল্পনা বা অঙ্ক দিয়ে সেই ফাঁক ভরানোর দরকার নেই।"
+          },
+          {
+            "en": "The reader's task, then, is neither to test the number against human strength nor to mine it for codes, but to take it as told and let it do its work. A small number about a great matter asks one thing: whether the listener believes the One who gave it. If he does, the warning belongs to today, while deeds can still be changed, and whatever lies beyond what was told is left where the next verse leaves it, with the Lord whose hosts no one else knows.",
+            "bn": "তাহলে পাঠকের কাজ সংখ্যাটাকে মানুষের শক্তির সঙ্গে মেপে দেখা নয়, তার ভেতরে গুপ্ত সংকেত খোঁজাও নয়। কাজ হলো, যেমন বলা হয়েছে তেমনই মেনে নেওয়া, আর তাকে নিজের কাজ করতে দেওয়া। বড় এক বিষয়ে ছোট একটি সংখ্যা একটাই জিনিস জানতে চায়: শ্রোতা কি তাঁকে বিশ্বাস করে, যিনি সংখ্যাটি দিয়েছেন? যদি করে, তাহলে সতর্কবাণী আজকের জন্য, যখন আমল এখনো বদলানো যায়। আর যা বলা হয়নি, তা থেকে যায় সেখানেই, যেখানে পরের আয়াত তাকে রাখে: সেই রবের কাছে, যাঁর বাহিনী তিনি ছাড়া আর কেউ জানে না।"
+          }
+        ]
+      }
+    ]
+  },
   "74:31-32": {
     "sections": [
       {
