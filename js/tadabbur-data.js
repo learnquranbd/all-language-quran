@@ -57043,6 +57043,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Use every means while you have them, but settle your account with Allah now, before the hour when the room can only ask who might help.",
     "lessonBn": "যতদিন উপায় হাতে আছে, সব কাজে লাগান। তবে আল্লাহর সঙ্গে হিসাব এখনই মিটিয়ে নিন, সেই সময়ের আগে, যখন ঘরের মানুষ শুধু জিজ্ঞেস করতে পারে, কে বাঁচাবে?"
+  },
+  "74:36": {
+    "reflectionEn": "Two Arabic words: a warning to humankind. The Fire has just been called one of the greatest of things, and now its purpose is named. Who or what is the warner here is not agreed: the Fire itself, Allah speaking of Himself, the Prophet ﷺ who was told to arise and warn, or the Qur'an. Whichever it is, the warning reaches every human being, and the next verse leaves the answer with each one: go forward, or stay behind. A warning is a mercy only while there is still time to act on it. Once the thing warned of has arrived, it is no longer a warning. So I ask myself: what have I already been warned of, and still keep putting off?",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দ: মানুষের জন্য সতর্কবাণী। আগের আয়াতে আগুনকে বলা হয়েছে সবচেয়ে বড় বিষয়গুলোর একটি, এবার বলা হলো কেন তার বর্ণনা। কিন্তু এখানে সতর্ককারী কে বা কী, তা নিয়ে সবাই একমত নন। কারও মতে আগুন নিজেই, কারও মতে আল্লাহ নিজের কথা বলছেন, কারও মতে নবী ﷺ, যাঁকে বলা হয়েছিল উঠুন আর সতর্ক করুন, আবার কারও মতে কুরআন। যে-ই হোক, সতর্কবাণী পৌঁছে যায় প্রত্যেক মানুষের কাছে। আর পরের আয়াত জবাবের ভার দেয় প্রত্যেকের নিজের হাতে: এগিয়ে যাও, নয়তো পেছনে পড়ে থাকো। সতর্কবাণী রহমত ততক্ষণই, যতক্ষণ তার উপর আমল করার সময় বাকি। যে বিপদের কথা বলা হচ্ছিল, তা এসে পড়লে আর সতর্ক করার কিছু থাকে না। তাই নিজেকে জিজ্ঞেস করি: কোন বিষয়ে আমাকে আগেই সাবধান করা হয়েছে, অথচ আমি এখনো তা ফেলে রাখছি?",
+    "pointsEn": [
+      "When I read about the Fire, do I hear it as news about other people, or as a warning addressed to me?",
+      "Which warning have I already received, in the Qur'an or in my own life, that I have not yet acted on?",
+      "Do I ever turn a warning meant for every human being into a verdict on someone else?",
+      "This week, am I moving forward toward my Lord, or quietly staying behind?",
+      "Do I thank Allah for telling me before the Day, instead of leaving me to find out on it?"
+    ],
+    "pointsBn": [
+      "আগুনের বর্ণনা পড়ার সময় কি মনে হয় এ অন্যদের খবর, নাকি বুঝি এ সতর্কবাণী আমাকেই বলা হচ্ছে?",
+      "কুরআনে বা নিজের জীবনে কোন সতর্কসংকেত আমি ইতিমধ্যে পেয়েছি, অথচ এখনো তার উপর আমল করিনি?",
+      "সব মানুষের জন্য আসা সতর্কবাণীকে কি কখনো অন্য কারও বিরুদ্ধে রায় বানিয়ে ফেলি?",
+      "এ সপ্তাহে আমি কি আমার রবের দিকে এগোচ্ছি, নাকি চুপচাপ পেছনে পড়ে আছি?",
+      "সেই দিন আসার আগেই আল্লাহ আমাকে জানিয়ে দিয়েছেন, সেদিন গিয়ে টের পাওয়ার জন্য ফেলে রাখেননি, এর জন্য কি আমি তাঁর শোকর করি?"
+    ],
+    "lessonEn": "The Fire was described so that you would be warned while there is still time; take the warning as addressed to you, and step forward before the chance to choose has passed.",
+    "lessonBn": "সময় থাকতে সাবধান করার জন্যই আগুনের বর্ণনা এসেছে। সতর্কবাণীকে নিজের প্রতি বলা কথা হিসেবে নিন, আর বেছে নেওয়ার সুযোগ ফুরানোর আগেই সামনে পা বাড়ান।"
   }
 };
 

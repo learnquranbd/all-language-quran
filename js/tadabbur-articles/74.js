@@ -2351,6 +2351,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, No Named Warner",
+          "bn": "দুই শব্দ, সতর্ককারীর নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Nadhiran lil-bashar: a warning to humankind. The verse is two Arabic words, and it leans on the sentence before it. After the oaths of 74:32 to 74:34, 74:35 states what was sworn to: innaha la-ihda l-kubar, it is one of the greatest things. At-Tabari, commenting on that verse, takes the 'it' as Jahannam and cites Mujahid, Abu Razin, Ibn Zayd, Qatada, ad-Dahhak and Ibn 'Abbas for it, glossing al-kubar as the momentous matters. Then he paraphrases the next two words in one line: the Fire is one of the greatest things, a warning to the children of Adam.",
+            "bn": "নাযীরাল লিল-বাশার: মানুষের জন্য সতর্কবাণী। আরবিতে আয়াতটি মাত্র দুই শব্দের, আর তা ভর দিয়ে আছে আগের বাক্যের উপর। ৭৪:৩২ থেকে ৭৪:৩৪ আয়াতের শপথগুলোর পর ৭৪:৩৫ আয়াত বলে দেয় কীসের উপর শপথ: ইন্নাহা লা-ইহদাল কুবার, নিশ্চয়ই তা সবচেয়ে বড় বিষয়গুলোর একটি। তাবারী ওই আয়াতের ব্যাখ্যায় 'তা' বলতে জাহান্নাম বুঝিয়েছেন, আর এর পক্ষে মুজাহিদ, আবূ রাযীন, ইবন যায়দ, কাতাদা, যাহহাক ও ইবন আব্বাসের উক্তি এনেছেন। আল-কুবারের অর্থ করেছেন গুরুতর বিষয়সমূহ। তারপর পরের দুটি শব্দের ভাবার্থ এক লাইনে দিয়েছেন: আগুন সবচেয়ে বড় বিষয়গুলোর একটি, আদমসন্তানদের জন্য সতর্কবাণী।"
+          },
+          {
+            "en": "Yet the two words name no subject. Nadhir, a warner, stands indefinite and in the accusative, and nothing in the verse says who or what the warner is. At-Tabari opens his comment on the verse itself with exactly that question: the people of interpretation differed over its meaning, and over what is being described by it. The answers he and the others give reach back across the passage: to the Fire, to Allah, to the opening command of the surah, and to the Qur'an. This article sets those answers side by side, then follows the warning into 74:37, where it meets a choice.",
+            "bn": "অথচ এই দুই শব্দে কর্তার নাম নেই। নাযীর মানে সতর্ককারী। শব্দটি অনির্দিষ্ট, কর্মকারকের রূপে, আর আয়াতে কোথাও বলা নেই সতর্ককারী কে বা কী। তাবারী এ আয়াতের আলোচনা শুরুই করেছেন এই প্রশ্ন দিয়ে: এর অর্থ নিয়ে, আর এখানে কোন জিনিসের বিশেষণ দেওয়া হচ্ছে তা নিয়ে, ব্যাখ্যাকারীরা মতভেদ করেছেন। তাঁর ও অন্যদের দেওয়া উত্তরগুলো পুরো অংশ জুড়ে পেছনে ফিরে যায়। কেউ ফেরেন আগুনের কাছে, কেউ আল্লাহর কাছে, কেউ সূরার শুরুর আদেশে, কেউ কুরআনের কাছে। এ লেখা উত্তরগুলো পাশাপাশি রাখবে, তারপর সতর্কবাণীর পিছু নিয়ে যাবে ৭৪:৩৭ আয়াতে, যেখানে তা গিয়ে মেলে একটি বাছাইয়ের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fire as Its Own Warning",
+          "bn": "আগুন নিজেই সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "The first answer makes the Fire the warner. At-Tabari reports it as the view of those who said the word describes the pronoun in innaha: the Fire is the warning. Al-Baghawi opens with it: the Fire, a warning to humankind. The Muyassar paraphrases the pair of verses in the same direction: the Fire is one of the enormities, as a warning and a frightening for people. Al-Qurtubi gives the reading through az-Zajjaj: this Fire that has been described is a warning to humankind, and the word is a hal, a description of state, attached to the pronoun in innaha.",
+            "bn": "প্রথম উত্তরে সতর্ককারী আগুন নিজেই। তাবারী এটিকে তাঁদের মত বলে উল্লেখ করেছেন, যাঁরা বলেন শব্দটি ইন্নাহা-র সর্বনামের বিশেষণ, অর্থাৎ আগুনই সেই সতর্কবাণী। বাগাভী এ মত দিয়েই শুরু করেন: আগুন, মানুষের জন্য সতর্কবাণী। মুয়াসসারও দুই আয়াতের ভাবার্থ একই দিকে নিয়ে যায়: আগুন ভয়াবহ বিষয়গুলোর একটি, মানুষকে সতর্ক করা আর ভয় দেখানোর জন্য। কুরতুবী মতটি এনেছেন যাজ্জাজের সূত্রে: যে আগুনের বর্ণনা দেওয়া হলো, তা মানুষের জন্য সতর্কবাণী। তাঁর মতে শব্দটি হাল, অর্থাৎ অবস্থাবাচক, আর তা যুক্ত ইন্নাহা-র সর্বনামের সঙ্গে।"
+          },
+          {
+            "en": "For this reading at-Tabari brings a line of al-Hasan through Qatada, which al-Qurtubi and al-Baghawi also carry: 'By Allah, people were never warned of anything more calamitous than it.' At-Tabari's report adds a second wording joined by 'or', 'or of a calamity more calamitous than it'. Al-Qurtubi's version has 'creatures' where at-Tabari's has 'people', and al-Baghawi's makes Allah the one who never warned of anything worse. The point survives all three: of everything humankind has been warned about, nothing exceeds this.",
+            "bn": "এ মতের পক্ষে তাবারী কাতাদার সূত্রে হাসানের একটি উক্তি এনেছেন, যা কুরতুবী ও বাগাভীতেও আছে: 'আল্লাহর কসম, মানুষকে এর চেয়ে ভয়ংকর কোনো কিছুর ব্যাপারে কখনো সতর্ক করা হয়নি।' তাবারীর বর্ণনায় 'অথবা' দিয়ে আরেকটি শব্দরূপও জুড়ে আছে: 'অথবা এর চেয়ে ভয়ংকর কোনো বিপদের ব্যাপারে।' কুরতুবীর পাঠে 'মানুষ'-এর জায়গায় আছে 'সৃষ্টিজগৎ'। বাগাভীর পাঠে সতর্ককারী স্বয়ং আল্লাহ: এর চেয়ে ভয়ংকর কিছুর ব্যাপারে আল্লাহ কখনো সতর্ক করেননি। তিনটি পাঠেই মূল কথা এক। মানুষকে যত কিছুর ব্যাপারে সাবধান করা হয়েছে, তার কোনোটিই এর চেয়ে বড় নয়।"
+          },
+          {
+            "en": "One paragraph of grammar is needed, because nadhir is masculine and the Fire is feminine. Al-Qurtubi reports al-Khalil: nadhir is a verbal noun like nakir, and so it can describe a feminine. He adds that the masculine fits because the sense is punishment, or because it means 'possessed of warning', as Arabic says imra'atun taliq for a divorced woman. At-Tabari and al-Baghawi explain the accusative: ihda l-kubar is definite and nadhir indefinite, so it is set apart from it, 'ala l-qat'. Al-Qurtubi also records that Ibn Abi 'Abla read nadhirun, in the nominative, with 'it is' understood.",
+            "bn": "এখানে ব্যাকরণের একটি অনুচ্ছেদ দরকার, কারণ নাযীর পুংলিঙ্গ শব্দ আর আগুন আরবিতে স্ত্রীলিঙ্গ। কুরতুবী খলীলের মত উল্লেখ করেন: নাযীর হলো নাকীরের মতো একটি মাসদার, তাই তা স্ত্রীলিঙ্গেরও বিশেষণ হতে পারে। তিনি আরও বলেন, পুংলিঙ্গ মানানসই কারণ এর ভেতরের অর্থ শাস্তি। অথবা এর অর্থ 'সতর্কতার অধিকারী', যেমন আরবরা তালাকপ্রাপ্তা নারীকে বলে ইমরাআতুন তালিক। শব্দটি কেন নসব অবস্থায়, তা ব্যাখ্যা করেছেন তাবারী ও বাগাভী: ইহদাল কুবার নির্দিষ্ট, আর নাযীর অনির্দিষ্ট, তাই শব্দটি আগেরটি থেকে আলাদা হয়ে দাঁড়িয়েছে, আলাল কাত'। কুরতুবী আরও জানান, ইবন আবী আবলা পড়েছেন নাযীরুন, রফা অবস্থায়, 'তা' শব্দটি উহ্য ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warner Speaking of Himself",
+          "bn": "নিজের কথা বলছেন যে সতর্ককারী"
+        },
+        "p": [
+          {
+            "en": "The second answer, in at-Tabari's words, is that this describes Allah: His own report about Himself that He is a warner to His creation. He gives it through Abu Razin, on a chain from Abu as-Sa'ib through Abu Mu'awiya and Isma'il. On innaha la-ihda l-kubar Abu Razin said: Jahannam. On nadhiran lil-bashar he said: Allah is saying, I am a warner to you from it, so fear it. This is Abu Razin's account of what the verse itself means, not a separate report of divine speech. Al-Qurtubi carries the same line through Abu Mu'awiya ad-Darir, and al-Baghawi cites Abu Razin too.",
+            "bn": "দ্বিতীয় উত্তর, তাবারীর ভাষায়, এ হলো আল্লাহর বিশেষণ। আল্লাহ নিজের সম্পর্কে খবর দিচ্ছেন যে তিনি তাঁর সৃষ্টির জন্য সতর্ককারী। তাবারী মতটি এনেছেন আবূ রাযীনের সূত্রে, আবুস সায়িব থেকে আবূ মুআবিয়া ও ইসমাঈল হয়ে আসা সনদে। ইন্নাহা লা-ইহদাল কুবার সম্পর্কে আবূ রাযীন বলেছেন: জাহান্নাম। আর নাযীরাল লিল-বাশার সম্পর্কে বলেছেন: আল্লাহ বলছেন, আমি তোমাদেরকে এ থেকে সতর্ক করছি, অতএব এ থেকে বাঁচো। মনে রাখা দরকার, এ আবূ রাযীনের নিজের ব্যাখ্যা, আয়াতটির অর্থ কী তা নিয়ে। আল্লাহর বাণী হিসেবে আলাদা কোনো বর্ণনা নয়। কুরতুবীও একই কথা এনেছেন আবূ মুআবিয়া আদ-দারীরের সূত্রে, আর বাগাভীও আবূ রাযীনের নাম নিয়েছেন।"
+          },
+          {
+            "en": "On this reading the word must attach to something earlier, and the commentators look back past the oaths. At-Tabari reads it with 74:31: We made the keepers of the Fire only angels, as a warning to humankind, meaning indhar, a warning given to them, just as kayfa nadhir in 67:17 means how My warning was. He also allows a second shape: it is one of the greatest things, and We made it so, as a warning. Al-Qurtubi gives the first of these, and adds a view that attaches the word to huwa, He, in the clause of 74:31 that says none knows the hosts of your Lord but He.",
+            "bn": "এ পাঠে শব্দটিকে আগের কোনো কিছুর সঙ্গে যুক্ত হতে হয়, তাই তাফসীরকারেরা শপথগুলো পেরিয়ে আরও পেছনে তাকান। তাবারী একে মিলিয়ে পড়েন ৭৪:৩১ আয়াতের সঙ্গে: আমি জাহান্নামের রক্ষী বানিয়েছি কেবল ফেরেশতাদের, মানুষের জন্য সতর্কবাণী হিসেবে। এখানে নাযীর মানে ইনযার, তাদের প্রতি সতর্ক করা। যেমন ৬৭:১৭ আয়াতে কাইফা নাযীর মানে আমার সতর্কবাণী কেমন ছিল। তিনি আরেকটি গঠনও সম্ভব বলেন: তা সবচেয়ে বড় বিষয়গুলোর একটি, আর আমি তাকে এমন বানিয়েছি সতর্কবাণী হিসেবে। কুরতুবী প্রথম গঠনটি এনেছেন। সঙ্গে আরেকটি মত যোগ করেছেন, যাতে শব্দটি যুক্ত হয় ৭৪:৩১ আয়াতের সেই অংশের হুয়া, অর্থাৎ 'তিনি'-র সঙ্গে, যেখানে বলা হয়েছে তোমার রবের বাহিনী তিনি ছাড়া কেউ জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back to Arise and Warn",
+          "bn": "উঠুন ও সতর্ক করুন-এ ফেরা"
+        },
+        "p": [
+          {
+            "en": "The third answer makes the warner the Prophet ﷺ, and ties the verse to the surah's second verse, qum fa-andhir, arise and warn (74:2). At-Tabari states it: the word is a hal from the command qum, and the sense is, arise as a warner to humankind, and warn. He gives it from Ibn Zayd, who said al-bashar means the creation, the children of Adam. Ibn Zayd was then asked: is Muhammad the warner? He answered: yes, he warns them. Al-Baghawi names this as Ibn Zayd's meaning: O you wrapped in your cloak, arise as a warner to humankind.",
+            "bn": "তৃতীয় উত্তরে সতর্ককারী নবী ﷺ। এ মত আয়াতটিকে জুড়ে দেয় সূরার দ্বিতীয় আয়াতের সঙ্গে: কুম ফাআনযির, উঠুন আর সতর্ক করুন (৭৪:২)। তাবারী মতটি এভাবে বলেন: শব্দটি কুম আদেশ থেকে হাল, অর্থাৎ উঠুন মানুষের জন্য সতর্ককারী হয়ে, আর সতর্ক করুন। তিনি এটি এনেছেন ইবন যায়দের কাছ থেকে। ইবন যায়দ বলেছেন, আল-বাশার মানে সৃষ্টি, আদমসন্তানেরা। তাঁকে তখন জিজ্ঞেস করা হলো: মুহাম্মাদ কি সেই সতর্ককারী? তিনি বললেন: হ্যাঁ, তিনি তাদের সতর্ক করেন। বাগাভীও এটিকে ইবন যায়দের মত বলে উল্লেখ করেছেন: হে চাদরাবৃত, উঠুন মানুষের জন্য সতর্ককারী হয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi names more voices for it, and some against. Abu 'Ali al-Farisi held it with Ibn Zayd, and it is reported from Ibn 'Abbas. But al-Farra' rejected it, and Ibn al-Anbari, after quoting some commentators who read 'O you wrapped, arise as a warner to humankind', called that ugly, because the speech between the two places has grown long. Al-Qurtubi also reports al-Farra' allowing nadhir to mean indhar, warning, as in 67:17. On that view, al-Qurtubi says, the word still reaches back to the opening of the surah: arise and warn, a warning.",
+            "bn": "কুরতুবী এ মতের পক্ষে আরও কয়েকজনের নাম বলেছেন, বিপক্ষেও কয়েকজনের। ইবন যায়দের সঙ্গে আবূ আলী আল-ফারিসীও এ মত রাখতেন, আর ইবন আব্বাস থেকেও তা বর্ণিত আছে। তবে ফাররা এটি প্রত্যাখ্যান করেছেন। ইবনুল আনবারী কিছু তাফসীরকারের পাঠ উদ্ধৃত করেছেন, 'হে চাদরাবৃত, উঠুন মানুষের জন্য সতর্ককারী হয়ে'। তারপর বলেছেন, এ পাঠ কুৎসিত, কারণ দুই জায়গার মাঝে কথা অনেক দীর্ঘ হয়ে গেছে। কুরতুবী আরও জানান, ফাররার মতে নাযীর অর্থ ইনযার, অর্থাৎ সতর্ক করা, যেমন ৬৭:১৭ আয়াতে। কুরতুবী বলেন, এ মতেও শব্দটি গিয়ে মেলে সূরার শুরুর সঙ্গে: উঠুন আর সতর্ক করুন, পূর্ণ সতর্কতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Warners, No Verdict",
+          "bn": "চার সতর্ককারী, রায় নেই"
+        },
+        "p": [
+          {
+            "en": "A fourth answer, which al-Qurtubi gives under 'it is said', makes the warner the Qur'an, because of the promise and the threat it contains. He also records that some take the word as governed by a verb left unstated. So the commentators offer four warners for two words: the Fire, Allah, the Prophet ﷺ and the Qur'an. At-Tabari sets out three of them with their chains. His own paraphrase under 74:35 runs with the Fire, but on this verse the text fetched lays out the three views and states no preference between them.",
+            "bn": "চতুর্থ উত্তর কুরতুবী এনেছেন 'বলা হয়' কথাটি দিয়ে: সতর্ককারী হলো কুরআন, কারণ এতে আছে প্রতিশ্রুতি আর শাস্তির হুঁশিয়ারি। তিনি আরও জানান, কেউ কেউ শব্দটিকে একটি উহ্য ক্রিয়ার কর্ম ধরেছেন। তাহলে দুই শব্দের জন্য তাফসীরকারেরা চারজন সতর্ককারীর কথা বলছেন: আগুন, আল্লাহ, নবী ﷺ আর কুরআন। এর মধ্যে তিনটি মত তাবারী সনদসহ সাজিয়েছেন। ৭৪:৩৫ আয়াতের নিচে তাঁর নিজের ভাবার্থ আগুনের পথ ধরে চলে। তবে এ আয়াতের যে পাঠ হাতে আছে, তাতে তিনি তিনটি মত সাজিয়ে রেখেছেন, কোনোটিকে প্রাধান্য দেননি।"
+          },
+          {
+            "en": "The readings differ over where the warning comes from, not over whether a warning has been given. The commentators tie three of them to wording elsewhere: the Prophet ﷺ is told to warn in 74:2, Allah speaks of nadhir, His warning, in 67:17, and the Fire is called one of the greatest things one verse earlier, in 74:35. Which of these the grammar of 74:36 intends is a question the sources leave open, with named scholars on more than one side, and this article leaves it open with them. What none of them doubts is that the warning has been given.",
+            "bn": "মতগুলোর পার্থক্য সতর্কবাণী কোথা থেকে আসছে তা নিয়ে। সতর্কবাণী যে দেওয়া হয়েছে, তা নিয়ে কোনো দ্বিমত নেই। তিনটি মতকে তাফসীরকারেরা কুরআনের অন্য জায়গার শব্দের সঙ্গে মিলিয়েছেন। ৭৪:২ আয়াতে নবী ﷺ-কে সতর্ক করার আদেশ দেওয়া হয়েছে। ৬৭:১৭ আয়াতে আল্লাহ নাযীর বলেছেন নিজের সতর্কবাণী বোঝাতে। আর ঠিক আগের আয়াত, ৭৪:৩৫-এ আগুনকে বলা হয়েছে সবচেয়ে বড় বিষয়গুলোর একটি। ৭৪:৩৬ আয়াতের ব্যাকরণ এর কোনটি বোঝায়, সে প্রশ্ন সূত্রগুলো খোলা রেখেছে, একাধিক পক্ষেই পরিচিত আলিমদের নাম আছে। এ লেখাও প্রশ্নটি খোলাই রাখছে। কারও মনে সংশয় নেই কেবল এক বিষয়ে: সতর্কবাণী দেওয়া হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Child of Adam Addressed",
+          "bn": "প্রত্যেক আদমসন্তানকে সম্বোধন"
+        },
+        "p": [
+          {
+            "en": "Lil-bashar, to humankind, is the one part of the verse nobody disputes. At-Tabari glosses it as the children of Adam; Ibn Zayd, in his report, as the creation, the children of Adam; the Muyassar simply as people. The same phrase closes 74:31, wa ma hiya illa dhikra lil-bashar, it is nothing but a reminder to humankind, so the passage twice addresses its account of the Fire to all people. No one stands outside the address. The verse names a warning, not a list of the warned, and it licenses no one to point it at anyone but himself.",
+            "bn": "লিল-বাশার, মানুষের জন্য: আয়াতের এই অংশ নিয়ে কারও দ্বিমত নেই। তাবারী এর অর্থ করেছেন আদমসন্তানেরা। ইবন যায়দ তাঁর বর্ণনায় বলেছেন সৃষ্টি, আদমসন্তানেরা। মুয়াসসার সোজা বলেছে মানুষ। একই শব্দবন্ধ দিয়ে শেষ হয়েছে ৭৪:৩১ আয়াতও: ওয়া মা হিয়া ইল্লা যিকরা লিল-বাশার, এ তো মানুষের জন্য উপদেশ ছাড়া কিছু নয়। ফলে এ অংশ আগুনের বর্ণনাকে দুবার পাঠিয়েছে সব মানুষের ঠিকানায়। এ সম্বোধনের বাইরে কেউ নেই। আয়াত একটি সতর্কবাণীর কথা বলে, কারা সতর্ক হলো তার তালিকা দেয় না। নিজেকে ছাড়া অন্য কারও দিকে এ সতর্কবাণী তাক করার অনুমতিও কাউকে দেয় না।"
+          },
+          {
+            "en": "The next verse then narrows the warning, not by people but by will: li-man sha'a minkum an yataqaddama aw yata'akhkhar, to whoever among you wills to go forward or to stay behind (74:37). Ibn Kathir carries the warning straight into it: for whoever wills to accept the warning and be guided to the truth, or to hold back from it, turn his back and reject it. As-Sa'di, whose slot for this verse is empty in the source, bridges 74:35 and 74:37: once We have told you of it, and you see its matter clearly, whoever wills draws near to his Lord by deeds, or lags behind into sin.",
+            "bn": "পরের আয়াত সতর্কবাণীর পরিধি সরু করে আনে, মানুষের দল দিয়ে নয়, ইচ্ছা দিয়ে: লিমান শাআ মিনকুম আন ইয়াতাকাদ্দামা আও ইয়াতাআখখার, তোমাদের মধ্যে যে এগিয়ে যেতে চায় অথবা পেছনে পড়ে থাকতে চায় (৭৪:৩৭)। ইবন কাসীর সতর্কবাণীকে সরাসরি সেখানে নিয়ে যান: যে চায় সতর্কবাণী গ্রহণ করে সত্যের পথ পেতে, অথবা তা থেকে পিছিয়ে থাকতে, মুখ ফিরিয়ে নিতে ও প্রত্যাখ্যান করতে। এ আয়াতের জন্য সূত্রে সা'দীর অংশটি ফাঁকা। তবে তিনি ৭৪:৩৫ আর ৭৪:৩৭ আয়াতকে এক সুতোয় বেঁধেছেন: আমি যখন তোমাদের তা জানিয়ে দিলাম, আর তোমরা তার ব্যাপারে স্পষ্ট দেখতে পাচ্ছ, তখন যে চায় আমলের মাধ্যমে রবের নিকটবর্তী হোক, অথবা গুনাহের দিকে পিছিয়ে পড়ুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Warner Who Saw It Coming",
+          "bn": "বিপদ নিজ চোখে দেখা সতর্ককারী"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and that absence is reported here rather than filled. There is a sound narration about warning in general which none of them ties to 74:36, and it is worth reading beside the verse for its shape: a warner, a danger he has seen, and hearers who divide. It is given as it stands, as the Prophet's ﷺ picture of his own role, not as an explanation of this verse.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। এই না-থাকাটা এখানে সোজাসুজি জানিয়ে দেওয়া হলো, অন্য কিছু দিয়ে ফাঁক ভরানো হলো না। তবে সাধারণভাবে সতর্ক করা নিয়ে একটি সহীহ বর্ণনা আছে, যাকে তাঁদের কেউ ৭৪:৩৬ আয়াতের সঙ্গে জুড়ে দেননি। তবু আয়াতের পাশে রেখে পড়ার মতো, কারণ তার গড়ন একই: একজন সতর্ককারী, যে বিপদ সে দেখেছে, আর শ্রোতারা যারা দুই ভাগ হয়ে যায়। বর্ণনাটি যেমন আছে তেমনই দেওয়া হলো, নিজের দায়িত্ব নিয়ে নবী ﷺ-এর আঁকা ছবি হিসেবে, এ আয়াতের ব্যাখ্যা হিসেবে নয়।"
+          },
+          {
+            "en": "Al-Bukhari (6482) records from Abu Musa that Allah's Messenger ﷺ said: \"My example and the example of the message with which Allah has sent me is like that of a man who came to some people and said, \"I have seen with my own eyes the enemy forces, and I am a naked warner (to you) so save yourself, save yourself! A group of them obeyed him and went out at night, slowly and stealthily and were safe, while another group did not believe him and thus the army took them in the morning and destroyed them.\"",
+            "bn": "বুখারী (৬৪৮২) আবু মূসা থেকে বর্ণনা করেছেন, আল্লাহর রাসূল ﷺ বলেছেন: \"আমার দৃষ্টান্ত, আর আল্লাহ আমাকে যা দিয়ে পাঠিয়েছেন তার দৃষ্টান্ত, সেই লোকের মতো যে এক সম্প্রদায়ের কাছে এসে বলল: আমি নিজ চোখে শত্রুবাহিনী দেখেছি, আর আমি খোলাখুলি সতর্ককারী, অতএব বাঁচো, বাঁচো! তাদের একদল তার কথা মানল, রাতের বেলা ধীরে ধীরে চুপিসারে বেরিয়ে গেল এবং বেঁচে গেল। আরেক দল তাকে মিথ্যাবাদী ভাবল, ফলে সকালে বাহিনী এসে তাদের ধরে ফেলল এবং ধ্বংস করে দিল।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration is in Sahih al-Bukhari. It sits beside the third reading, where the warner is the Prophet ﷺ, and beside 74:37, where the hearers divide into those who go forward and those who stay behind. In the parable the warning is the same for everyone who hears it. The warner has seen what is coming and says so plainly. What differs is what each group does with his words before the morning comes.",
+            "bn": "বর্ণনাটি সহীহ বুখারীতে আছে। তা পাশে দাঁড়ায় তৃতীয় মতের, যেখানে সতর্ককারী নবী ﷺ। আর পাশে দাঁড়ায় ৭৪:৩৭ আয়াতের, যেখানে শ্রোতারা ভাগ হয়ে যায়: কেউ এগিয়ে যায়, কেউ পেছনে পড়ে থাকে। দৃষ্টান্তে যে-ই শুনুক, সতর্কবাণী সবার জন্য একই। সতর্ককারী যা আসছে তা দেখেছে, আর খোলাখুলি বলে দিয়েছে। পার্থক্য কেবল একটাই: সকাল হওয়ার আগে কোন দল তার কথা নিয়ে কী করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heeded While Still Words",
+          "bn": "কথা থাকতেই কান দেওয়া"
+        },
+        "p": [
+          {
+            "en": "A warning is an unusual kind of speech: it is only of use before the thing it warns of arrives. The verse places its description of the Fire inside that window. Abu Razin's reading ends on a command, so fear it, and al-Hasan's oath measures the warning by what it warns of: nothing more calamitous was ever named to people. Read with 74:37, the verse does not ask the reader to fear in the abstract. It asks which way the reader is moving: forward toward his Lord, as as-Sa'di and the Muyassar put it, by obedience, or back, by sin.",
+            "bn": "সতর্কবাণী এক অদ্ভুত ধরনের কথা। যে বিপদের ব্যাপারে সাবধান করা হয়, তা এসে পড়ার আগ পর্যন্তই এর কাজ। আয়াতটি আগুনের বর্ণনাকে রেখেছে ঠিক সেই সময়ের ভেতরে। আবূ রাযীনের ব্যাখ্যা শেষ হয় একটি আদেশে: অতএব এ থেকে বাঁচো। হাসানের কসম সতর্কবাণীকে মাপে তার বিষয় দিয়ে: মানুষকে এর চেয়ে ভয়ংকর কিছুর কথা কখনো বলা হয়নি। ৭৪:৩৭ আয়াতের সঙ্গে মিলিয়ে পড়লে বোঝা যায়, আয়াতটি পাঠককে কেবল ভয় পেতে বলছে না। জিজ্ঞেস করছে, আপনি কোন দিকে চলছেন? সা'দী ও মুয়াসসারের ভাষায়, আনুগত্যের পথে রবের দিকে সামনে, নাকি গুনাহের পথে পেছনে?"
+          },
+          {
+            "en": "So the two words come home as a question about this week, not a theory about the next world. Whichever warner the grammar intends, the warning has already arrived: in the Qur'an's words, in the Prophet's ﷺ call, and in the description of the Fire set out across these verses. To be one of al-bashar is to have been told. What remains is the will that 74:37 names, to go forward or to stay behind, and the time in which going forward is still possible is the time in which the warning is still only words.",
+            "bn": "তাই এই দুই শব্দ শেষে এসে দাঁড়ায় এ সপ্তাহের একটি প্রশ্ন হয়ে, পরকাল নিয়ে কোনো তত্ত্ব হয়ে নয়। ব্যাকরণ যে সতর্ককারীকেই বোঝাক, সতর্কবাণী পৌঁছে গেছে। এসেছে কুরআনের বাণীতে, নবী ﷺ-এর আহ্বানে, আর এ আয়াতগুলো জুড়ে আগুনের যে বর্ণনা, তাতে। মানুষ হওয়া মানেই জানানো হয়ে যাওয়া। বাকি থাকে শুধু ৭৪:৩৭ আয়াতে বলা সেই ইচ্ছা: এগিয়ে যাওয়া, নয়তো পেছনে পড়ে থাকা। আর এগিয়ে যাওয়ার সময় ততদিনই আছে, যতদিন সতর্কবাণী কেবল কথা হয়ে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "74:38": {
     "sections": [
       {
