@@ -56623,6 +56623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let fear of your Lord's punishment keep you from neglecting a duty or crossing a limit, and let hope in His mercy keep that fear from becoming despair.",
     "lessonBn": "রবের শাস্তির ভয় যেন আপনাকে কোনো ফরজে অবহেলা আর কোনো সীমালঙ্ঘন থেকে ফিরিয়ে রাখে, আর তাঁর রহমতের আশা যেন সেই ভয়কে হতাশায় গড়াতে না দেয়।"
+  },
+  "70:5": {
+    "reflectionEn": "Three Arabic words, addressed to a man being mocked. His people have demanded the punishment now, sure that it will never come. The answer gives no date. It says: so be patient, a beautiful patience. The commentators fill in that adjective: a patience with no panic in it, and no complaint carried to anyone but Allah. Nor is it a patience that falls silent and stops working; he is to keep calling, without weariness, whatever their refusal. Before the command lies a Day measured in fifty thousand years, and after it the reminder that what they think far is near. So I ask what my patience looks like when what I hold true is laughed at: whom do I complain to, and do I keep going?",
+    "reflectionBn": "তিনটি আরবি শব্দ, বলা হচ্ছে এমন একজনকে যাঁকে নিয়ে ঠাট্টা চলছে। তাঁর কওম এখনই শাস্তি চাইছে, কারণ তাদের বিশ্বাস, শাস্তি কোনোদিন আসবে না। জবাবে কোনো তারিখ দেওয়া হয় না। বলা হয়: সুতরাং ধৈর্য ধরো, সুন্দর ধৈর্য। এই 'সুন্দর' কথাটার ব্যাখ্যা দেন তাফসীরকারেরা: এমন ধৈর্য, যাতে অস্থিরতা নেই, আর আল্লাহ ছাড়া কারও কাছে অভিযোগ নেই। আবার এ এমন ধৈর্যও নয় যা চুপ হয়ে কাজ থামিয়ে দেয়। তারা না মানলেও তিনি ডেকে যাবেন, ক্লান্তি ছাড়া। আদেশের আগে আছে এমন এক দিনের কথা, যার পরিমাণ পঞ্চাশ হাজার বছর, আর পরে আছে এই স্মরণ যে তারা যা দূরে ভাবে, তা কাছেই। তাই নিজেকে জিজ্ঞেস করি: আমি যা সত্য বলে মানি, তা নিয়ে কেউ হাসলে আমার ধৈর্য দেখতে কেমন হয়? অভিযোগটা কার কাছে নিয়ে যাই, আর কাজটা কি চালিয়ে যাই?",
+    "pointsEn": [
+      "When someone mocks what I hold true, do I answer at once, or can I take the blow and keep doing the work?",
+      "To whom did I carry my last complaint: to Allah first, or to everyone around me?",
+      "Has my patience quietly turned into giving up, silent but no longer working?",
+      "In my last hardship, could the people sitting with me tell that I was carrying it, and did they need to?",
+      "What am I treating as far away that may be much nearer than I think?"
+    ],
+    "pointsBn": [
+      "আমি যা সত্য বলে মানি, তা নিয়ে কেউ ঠাট্টা করলে আমি কি সঙ্গে সঙ্গে পাল্টা জবাব দিই, নাকি আঘাতটা সয়ে কাজ চালিয়ে যেতে পারি?",
+      "শেষ অভিযোগটা আমি কার কাছে নিয়ে গিয়েছিলাম: আগে আল্লাহর কাছে, নাকি আশপাশের সবার কাছে?",
+      "আমার ধৈর্য কি চুপিচুপি হাল ছেড়ে দেওয়ায় পরিণত হয়েছে, মুখ বন্ধ কিন্তু কাজও বন্ধ?",
+      "শেষ বিপদের সময় আমার পাশে বসা লোকেরা কি টের পেয়েছিল আমি কী বয়ে বেড়াচ্ছি, আর তাদের টের পাওয়ার দরকার ছিল কি?",
+      "কোন জিনিসকে আমি অনেক দূরের ভাবছি, যা হয়তো আমার ধারণার চেয়ে অনেক কাছে?"
+    ],
+    "lessonEn": "When what you hold true is mocked, be patient without panic and without complaint to anyone but Allah, and do not let it stop the work He gave you.",
+    "lessonBn": "আপনি যা সত্য বলে মানেন তা নিয়ে ঠাট্টা হলে অস্থির না হয়ে, আল্লাহ ছাড়া কারও কাছে অভিযোগ না করে ধৈর্য ধরুন, আর এর কারণে তাঁর দেওয়া কাজ থামিয়ে দেবেন না।"
   }
 };
 

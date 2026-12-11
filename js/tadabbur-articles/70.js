@@ -303,6 +303,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words After a Long Day",
+          "bn": "দীর্ঘ দিনের পরে তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-sbir sabran jamila: so be patient, a beautiful patience. In Arabic it is three words, the fifth verse of Surat al-Ma'arij, and it comes straight after the surah has named a Day whose measure is fifty thousand years. The opening fa, so, ties the command to what came before. Someone has asked for a punishment bound to fall, as 70:1 put it, and the reply does not argue about when. It turns to the one being pressed and tells him how to stand while he waits.",
+            "bn": "ফাসবির সাবরান জামীলা: সুতরাং ধৈর্য ধরো, সুন্দর ধৈর্য। আরবিতে মাত্র তিনটি শব্দ, সূরা আল-মাআরিজের পঞ্চম আয়াত। ঠিক আগের আয়াতে এসেছে এমন এক দিনের কথা, যার পরিমাণ পঞ্চাশ হাজার বছর। শুরুর 'ফা' অক্ষরটি, মানে 'সুতরাং', আদেশটিকে আগের কথার সঙ্গে বেঁধে দেয়। ৭০:১ আয়াতে একজন অবধারিত শাস্তি চেয়ে বসেছিল। জবাবে শাস্তি কবে আসবে, তা নিয়ে কোনো তর্ক নেই। জবাব ফিরে যায় যাঁকে চাপ দেওয়া হচ্ছিল তাঁর দিকে, আর বলে দেয় অপেক্ষার সময়টায় তিনি কীভাবে দাঁড়িয়ে থাকবেন।"
+          },
+          {
+            "en": "The grammar is compact. Isbir is a command; sabran brings back the verb's own noun, and jamilan, beautiful, rests on that noun. The verb alone would have been enough to order patience. Restating it as a noun gives the adjective somewhere to sit, so the verse says not only be patient but what kind of patience. The commentators agree on who is addressed. Ibn Kathir and al-Baghawi both gloss it as be patient, O Muhammad; the Muyassar has, O Messenger.",
+            "bn": "ব্যাকরণটা ছোট, কিন্তু ঠাসা। ইসবির আদেশসূচক ক্রিয়া। সাবরান সেই ক্রিয়ারই নিজের বিশেষ্য, আবার ফিরে এসেছে। আর জামীলান, মানে সুন্দর, বসেছে সেই বিশেষ্যের উপর। ধৈর্যের আদেশ দিতে শুধু ক্রিয়াটাই যথেষ্ট ছিল। বিশেষ্য হয়ে ফিরে আসায় বিশেষণটি বসার জায়গা পেল। ফলে আয়াত শুধু ধৈর্য ধরতে বলে না, কেমন ধৈর্য তাও বলে দেয়। কাকে বলা হচ্ছে, তা নিয়ে তাফসীরকারেরা একমত। ইবন কাসীর ও বাগাভী দুজনেই ব্যাখ্যা করেন: হে মুহাম্মাদ, ধৈর্য ধরো। মুয়াসসারে আছে: হে রাসূল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patient Over Which Burden?",
+          "bn": "কোন বোঝার উপর ধৈর্য?"
+        },
+        "p": [
+          {
+            "en": "Patient over what? The commentators name the burden in slightly different words, and the differences are of emphasis rather than substance. Ibn Kathir: be patient with your people's denial of you and with their hastening of the punishment, since they think it will never happen. Al-Baghawi keeps only the first half: patient over their denial. The Muyassar puts mockery beside the hastening: be patient over their ridicule and their demand that the punishment be hurried on.",
+            "bn": "কিসের উপর ধৈর্য? বোঝাটার নাম তাফসীরকারেরা বলেন একটু ভিন্ন ভিন্ন শব্দে। তফাতটা জোর দেওয়ার জায়গায়, মূল কথায় নয়। ইবন কাসীর বলেন: তোমার কওম তোমাকে মিথ্যাবাদী বলছে, আর শাস্তি কখনো ঘটবে না ভেবে তা তাড়াতাড়ি চাইছে, এ দুয়ের উপর ধৈর্য ধরো। বাগাভী রাখেন শুধু প্রথম অংশটা: তাদের মিথ্যা প্রতিপন্ন করার উপর ধৈর্য। মুয়াসসার তাড়াহুড়ার পাশে বসায় বিদ্রূপকে: তাদের ঠাট্টা আর শাস্তি তাড়াতাড়ি চাওয়ার উপর ধৈর্য ধরো।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi widen it to harm in general. At-Tabari: be patient over the harm these idolaters do you, and do not let the hurt you meet from them turn you from conveying the message your Lord commanded you to convey. Al-Qurtubi: over the harm of your people. At-Tabari's second clause matters most. The patience he describes is not a retreat. It is the condition for carrying on, a way of taking the blow so that the work does not stop.",
+            "bn": "তাবারী ও কুরতুবী একে ছড়িয়ে দেন সাধারণ কষ্টের দিকে। তাবারী বলেন: এই মুশরিকরা তোমাকে যে কষ্ট দেয়, তার উপর ধৈর্য ধরো। তাদের কাছ থেকে যে অপ্রিয় আচরণ পাও, তা যেন তোমাকে রবের আদেশ করা রিসালাত পৌঁছানো থেকে ফিরিয়ে না রাখে। কুরতুবী বলেন: তোমার কওমের দেওয়া কষ্টের উপর। তাবারীর দ্বিতীয় বাক্যটাই সবচেয়ে জরুরি। তিনি যে ধৈর্যের কথা বলছেন, তা পিছু হটা নয়। এটা কাজ চালিয়ে যাওয়ার শর্ত, আঘাত সয়ে নেওয়ার এমন এক ধরন, যাতে কাজ থেমে না যায়।"
+          },
+          {
+            "en": "As-Sa'di goes furthest in that direction. For him the object of the patience is the calling itself: be patient in calling your people, a beautiful patience, with no irritation and no weariness in it. Keep to Allah's command, call His servants to His oneness, and do not let their refusal to comply, or their lack of interest, keep you away from them. He closes with a short promise: in patience over that there is much good. Ibn Kathir, for his part, sets 42:18 beside the verse.",
+            "bn": "এ দিকে সবচেয়ে দূর পর্যন্ত যান সা'দী। তাঁর মতে ধৈর্যের বিষয় খোদ দাওয়াতের কাজ: কওমকে ডাকার কাজে সুন্দর ধৈর্য ধরো, তাতে বিরক্তি থাকবে না, ক্লান্তিও না। আল্লাহর আদেশে অটল থাকো, তাঁর বান্দাদের তাওহীদের দিকে ডাকো। তারা মানছে না, আগ্রহও দেখাচ্ছে না, এ দেখে তাদের কাছ থেকে সরে যেয়ো না। শেষে তিনি ছোট্ট একটা আশ্বাস দেন: এর উপর ধৈর্যে আছে অনেক কল্যাণ। আর ইবন কাসীর আয়াতটির পাশে রাখেন ৪২:১৮ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience With No Jaza'",
+          "bn": "যে সবরে জাযা' নেই"
+        },
+        "p": [
+          {
+            "en": "Then the adjective. What makes patience beautiful? At-Tabari answers in four Arabic words: a patience with no jaza' in it. Jaza' is the opposite of steadiness: agitation, panic, losing hold of oneself under a blow. The Muyassar and al-Qurtubi both give the same clause and add a second: and no complaint about it to other than Allah. That yields two marks of the beautiful kind. Inwardly, the heart does not come apart. Outwardly, the grievance is not carried from door to door.",
+            "bn": "এবার বিশেষণটি। ধৈর্যকে সুন্দর করে কী? তাবারী উত্তর দেন আরবির চারটি শব্দে: এমন ধৈর্য, যাতে জাযা' নেই। জাযা' মানে অস্থিরতা, আঘাতের মুখে ভেঙে পড়া, নিজেকে সামলাতে না পারা। দৃঢ়তার ঠিক উল্টো। মুয়াসসার ও কুরতুবী দুজনেই এ কথাটা আনেন, সঙ্গে যোগ করেন আরেকটি: আর আল্লাহ ছাড়া অন্য কারও কাছে অভিযোগ নেই। তাহলে সুন্দর ধৈর্যের দুটি আলামত দাঁড়াল। ভেতরে মন টুকরো টুকরো হয় না। বাইরে ক্ষোভের কথা দরজায় দরজায় নিয়ে ঘোরা হয় না।"
+          },
+          {
+            "en": "The wording is exact: no complaint to other than Allah. It does not say no complaint at all. The Qur'an shows the difference in the story where the phrase sabrun jamil also appears. Ya'qub (AS) says it twice, at 12:18 and at 12:83, and soon after, at 12:86, he says: I only complain of my suffering and my grief to Allah. Read beside that, the gloss does not ask the patient person to feel nothing or to say nothing. It tells him where to take what he feels.",
+            "bn": "শব্দগুলো খুব মাপা: আল্লাহ ছাড়া অন্য কারও কাছে অভিযোগ নেই। কোনো অভিযোগই নেই, এমন বলা হয়নি। তফাতটা কুরআন নিজেই দেখায়, সেই কাহিনিতে যেখানে সাবরুন জামীল কথাটিও এসেছে। ইয়াকুব (আঃ) কথাটি বলেন দুবার, ১২:১৮ ও ১২:৮৩ আয়াতে। তার কিছু পরেই ১২:৮৬ আয়াতে তিনি বলেন: আমি আমার দুঃখ আর বেদনার অভিযোগ কেবল আল্লাহর কাছেই করি। এর পাশে রেখে পড়লে বোঝা যায়, ব্যাখ্যাটি ধৈর্যশীলকে অনুভূতিহীন হতে বলে না, চুপ থাকতেও বলে না। বলে দেয়, অনুভূতিটা কার কাছে নিয়ে যেতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mourner Nobody Can Spot",
+          "bn": "ভিড়ের মধ্যে অচেনা শোকার্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a second definition, introduced with qila, it is said, which marks it as a reported view rather than his own. Beautiful patience, on this account, is that a person struck by a calamity is among the people and nobody can tell which of them he is. Nothing in his face or manner gives the loss away. Al-Qurtubi then weighs the two definitions together: wal-ma'na mutaqarib, the meaning is close. It can be heard this way: the second describes from outside what the first describes from within.",
+            "bn": "কুরতুবী আরেকটি সংজ্ঞা আনেন 'কীলা' দিয়ে, মানে 'বলা হয়'। এতে বোঝা যায়, এটি উদ্ধৃত মত, তাঁর নিজের রায় নয়। এ মতে সুন্দর ধৈর্য হলো, বিপদে পড়া মানুষটি লোকজনের মাঝেই থাকবে, অথচ কেউ ধরতে পারবে না তাদের মধ্যে কে সে। চেহারায় বা চালচলনে ক্ষতির ছাপ পড়বে না। এরপর কুরতুবী দুটি সংজ্ঞা একসঙ্গে মেপে বলেন: ওয়াল মা'না মুতাকারিব, অর্থ কাছাকাছি। কথাটা এভাবেও শোনা যায়: প্রথম সংজ্ঞা ভেতর থেকে যা বলে, দ্বিতীয়টি তা-ই বলে বাইরে থেকে দেখে।"
+          },
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith to it. The long narration Ibn Kathir quotes in this passage, about the owner who withholds the due on his camels, belongs to the fifty-thousand-year Day of 70:4, not to this command. A general narration, not tied to this verse, sits close to the first definition. Al-Bukhari records from Anas that the Prophet ﷺ passed a woman weeping beside a grave and told her to fear Allah and be patient. Not recognising him, she sent him away.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। এ অংশে ইবন কাসীর যে দীর্ঘ বর্ণনাটি আনেন, উটের হক আদায় না করা মালিককে নিয়ে, তার জায়গা ৭০:৪ আয়াতের পঞ্চাশ হাজার বছরের দিনে, এই আদেশে নয়। তবে প্রথম সংজ্ঞার খুব কাছে আছে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারী আনাস (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ কবরের পাশে কাঁদতে থাকা এক মহিলার পাশ দিয়ে যাচ্ছিলেন। তিনি তাকে আল্লাহকে ভয় করতে আর ধৈর্য ধরতে বললেন। মহিলা তাঁকে চিনতে না পেরে ফিরিয়ে দিল।"
+          },
+          {
+            "en": "When she was told who he was, she went to his door and said she had not recognised him. In al-Bukhari's wording (1283) he replied: \"Verily, the patience is at the first stroke of a calamity.\" The narration is in al-Bukhari's Sahih. Set beside at-Tabari's gloss, it places the test of jaza' in time. The patience that counts is shown when the blow first lands, before the shock has had time to settle into calm on its own.",
+            "bn": "পরে যখন তাকে জানানো হলো তিনি কে, সে তাঁর দরজায় গিয়ে বলল, আমি আপনাকে চিনতে পারিনি। বুখারীর বর্ণনায় (১২৮৩) তিনি জবাব দিলেন: \"ধৈর্য তো কেবল প্রথম আঘাতের মুহূর্তেই।\" (আমাদের অনুবাদ) বর্ণনাটি সহীহ বুখারীতে আছে। তাবারীর ব্যাখ্যার পাশে রাখলে এটি জাযা'র পরীক্ষাকে সময়ের মধ্যে বসিয়ে দেয়। যে ধৈর্যের হিসাব হয়, তা দেখাতে হয় আঘাত প্রথম যখন নামে তখনই। ধাক্কা নিজে নিজে থিতিয়ে শান্ত হয়ে যাওয়ার পরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardon First, a Later Order",
+          "bn": "আগে ক্ষমা, পরে ভিন্ন আদেশ"
+        },
+        "p": [
+          {
+            "en": "One question divides the commentators. At-Tabari reports, through Yunus from Ibn Wahb, that Ibn Zayd said of this verse: this was when He was ordering him to pardon them and not to repay them; then, when he was commanded to strive against them and to be stern with them, he was commanded to be severe and to fight until they desisted, and this was abrogated. On Ibn Zayd's reading, then, beautiful patience means holding back from retaliation, a stage that came to an end.",
+            "bn": "একটি প্রশ্নে তাফসীরকারেরা ভাগ হয়ে যান। তাবারী ইউনুসের মাধ্যমে, তিনি ইবন ওয়াহবের মাধ্যমে বর্ণনা করেন, ইবন যায়দ এ আয়াত সম্পর্কে বলেছেন: এটা সেই সময়ের কথা, যখন আল্লাহ তাঁকে তাদের ক্ষমা করতে আর প্রতিদান না দিতে বলছিলেন। পরে যখন তাদের বিরুদ্ধে জিহাদ ও কঠোরতার আদেশ এল, তখন আদেশ হলো শক্ত হওয়ার আর লড়াই করার, যতক্ষণ না তারা বিরত হয়। আর এটি মানসূখ হয়ে গেল। ইবন যায়দের পাঠে তাই সুন্দর ধৈর্য মানে প্রতিশোধ থেকে হাত গুটিয়ে রাখা, যা ছিল একটি পর্ব, আর সে পর্ব শেষ হয়েছে।"
+          },
+          {
+            "en": "Two other commentators carry the same line, in different degrees. Al-Qurtubi reports it briefly in Ibn Zayd's name: it is abrogated by the verse of the sword. Al-Baghawi does not use the word abrogation, but he dates the command: be patient, O Muhammad, over their denial, and this was before he was commanded to fight. His note is a statement of sequence. By itself it does not say whether the command lapsed afterwards or remained in force, and it should not be read as taking a side.",
+            "bn": "আরও দুজন তাফসীরকার একই ধারার কথা আনেন, তবে ভিন্ন মাত্রায়। কুরতুবী সংক্ষেপে ইবন যায়দের নামে বলেন: এটি তরবারির আয়াত দিয়ে মানসূখ। বাগাভী 'নাসখ' শব্দটা ব্যবহার করেন না, তবে আদেশটির সময় চিহ্নিত করেন: হে মুহাম্মাদ, তাদের মিথ্যা প্রতিপন্ন করার উপর ধৈর্য ধরো, আর এটা ছিল যুদ্ধের আদেশ আসার আগে। তাঁর কথাটা শুধু সময়ের ক্রম জানায়। পরে আদেশটি উঠে গেল নাকি বহাল রইল, তা এ কথা নিজে থেকে বলে না। তাই একে কোনো পক্ষ নেওয়া হিসেবে পড়া ঠিক হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Refuses the Claim",
+          "bn": "তাবারী দাবিটি মানেন না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari quotes Ibn Zayd and then rejects him outright. That the verse commanded pardon and was later abrogated is, in at-Tabari's words, a saying with no ground to it, because nothing points to its truth by any of the ways through which claims are established. Nothing in Allah's ordering His Prophet to beautiful patience over the idolaters' harm, he argues, requires that the order was meant for some circumstances only. It was an order from Allah for every circumstance.",
+            "bn": "তাবারী ইবন যায়দের কথা উদ্ধৃত করেন, তারপর সরাসরি তা প্রত্যাখ্যান করেন। আয়াতটি ক্ষমার আদেশ দিয়েছিল আর পরে মানসূখ হয়েছে, এ কথাকে তাবারী বলেন ভিত্তিহীন। কারণ যেসব পথে কোনো দাবি প্রমাণিত হয়, তার কোনোটি দিয়েই এর সত্যতার প্রমাণ মেলে না। তাঁর যুক্তি, মুশরিকদের দেওয়া কষ্টে সুন্দর ধৈর্য ধরতে আল্লাহ তাঁর নবীকে যে আদেশ দিয়েছেন, তাতে এমন কিছু নেই যা থেকে বোঝা যায় আদেশটি কেবল কিছু অবস্থার জন্য। আদেশটি ছিল আল্লাহর পক্ষ থেকে সব অবস্থার জন্য।"
+          },
+          {
+            "en": "His proof is the Prophet's own life. From the time Allah sent him until He took him, at-Tabari says, he ﷺ was never free of harm from them, and through all of it he remained patient over what he met, both before Allah gave him leave to fight them and after. So the positions stand like this. Ibn Zayd, relayed by al-Qurtubi, holds the verse abrogated. Al-Baghawi notes only that it came before the command to fight. At-Tabari holds it a standing command. This article records the disagreement and settles none of it.",
+            "bn": "তাঁর প্রমাণ নবীর ﷺ নিজের জীবন। তাবারী বলেন, আল্লাহ তাঁকে পাঠানোর সময় থেকে তুলে নেওয়া পর্যন্ত তিনি ﷺ কখনো তাদের দেওয়া কষ্ট থেকে মুক্ত ছিলেন না। আর পুরো সময়টায় যা পেয়েছেন তার উপর ধৈর্য ধরে থেকেছেন, আল্লাহ তাদের সঙ্গে যুদ্ধের অনুমতি দেওয়ার আগেও, পরেও। তাহলে অবস্থানগুলো এমন দাঁড়ায়। ইবন যায়দের মতে আয়াতটি মানসূখ, কুরতুবী তাঁর কথা বর্ণনা করেন। বাগাভী শুধু জানান, এটি যুদ্ধের আদেশের আগের। তাবারীর মতে এটি স্থায়ী আদেশ। এ লেখা মতভেদটুকু তুলে রাখে, কোনো মীমাংসা করে না।"
+          },
+          {
+            "en": "It helps to see what each side is speaking about. On Ibn Zayd's reading the patience in question is outward: not answering harm with force. At-Tabari reads it as steadiness under harm while the message is carried, something he finds in the Prophet's conduct whether or not fighting had been permitted. Both readings leave the definitions of jamil, no panic and no complaint except to Allah, untouched. This is a classical exegetical question about a Makkan command, and nothing here applies it to any present-day conflict or community.",
+            "bn": "কোন পক্ষ কী নিয়ে কথা বলছে, তা দেখলে বোঝা সহজ হয়। ইবন যায়দের পাঠে এখানে ধৈর্য বাইরের আচরণ: কষ্টের জবাব শক্তি দিয়ে না দেওয়া। তাবারী একে পড়েন রিসালাত পৌঁছানোর পথে কষ্টের মুখে অটল থাকা হিসেবে। নবীর ﷺ আচরণে তিনি তা দেখেন, যুদ্ধের অনুমতি থাকুক বা না থাকুক। জামীলের সংজ্ঞা, অর্থাৎ অস্থিরতা নেই আর আল্লাহ ছাড়া কারও কাছে অভিযোগ নেই, দুই পাঠেই অক্ষত থাকে। এটি মক্কার একটি আদেশ নিয়ে তাফসীরের প্রাচীন প্রশ্ন। আজকের কোনো সংঘাত বা কোনো সম্প্রদায়ের উপর এখানে এর প্রয়োগ টানা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Beautiful Responses",
+          "bn": "আরও কিছু সুন্দর জবাব"
+        },
+        "p": [
+          {
+            "en": "The adjective jamil qualifies more than patience in the Qur'an, and two neighbours are worth setting beside this verse. In 15:85 the Prophet is told that the Hour is surely coming, so pardon with a beautiful pardon, as-safh al-jamil. In 73:10: be patient over what they say, and part from them with a beautiful parting, hajran jamila. In both places the beauty belongs to a response he is to make to people who reject him. And in 15:85, as in this surah, the command stands next to the certainty of the Hour.",
+            "bn": "কুরআনে জামীল বিশেষণটি শুধু ধৈর্যের সঙ্গেই আসেনি। এ আয়াতের পাশে রাখার মতো আরও দুটি জায়গা আছে। ১৫:৮৫ আয়াতে নবীকে বলা হয়েছে, কিয়ামত অবশ্যই আসছে, কাজেই সুন্দরভাবে ক্ষমা করো: আস-সাফহাল জামীল। ৭৩:১০ আয়াতে: তারা যা বলে তার উপর ধৈর্য ধরো, আর সুন্দরভাবে তাদের থেকে সরে থাকো: হাজরান জামীলা। দুই জায়গাতেই সৌন্দর্যটা সেই জবাবের, যা তাঁকে প্রত্যাখ্যানকারী লোকদের দিতে হবে। আর ১৫:৮৫ আয়াতেও, এই সূরার মতোই, আদেশটি দাঁড়িয়ে আছে কিয়ামতের নিশ্চয়তার ঠিক পাশে।"
+          },
+          {
+            "en": "The surah itself supplies the reason patience can be beautiful rather than merely endured. The next two verses, 70:6 and 70:7, set two views of the same event side by side: they see it as far, and We see it as near. Ibn Kathir explains that the deniers treat the punishment and the Hour as something that cannot happen, while the believers hold that it is near, though no one but Allah knows its time. Those verses have their own place. Here they only show what the waiting rests on.",
+            "bn": "ধৈর্য কেন শুধু কষ্ট করে সয়ে যাওয়া না হয়ে সুন্দর হতে পারে, তার কারণ সূরাটি নিজেই জোগায়। পরের দুই আয়াত, ৭০:৬ ও ৭০:৭, একই ঘটনার দুটি দৃষ্টি পাশাপাশি রাখে: তারা একে দূরে দেখে, আর আমি একে দেখি কাছে। ইবন কাসীর ব্যাখ্যা করেন, অস্বীকারকারীরা শাস্তি আর কিয়ামতকে এমন কিছু ভাবে যা ঘটতেই পারে না। আর মুমিনরা মনে করে তা কাছেই, যদিও তার সময় আল্লাহ ছাড়া কেউ জানে না। ওই আয়াতগুলোর আলোচনা নিজ নিজ জায়গায়। এখানে তারা শুধু দেখিয়ে দেয়, অপেক্ষাটা কিসের উপর দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Patience Still at Work",
+          "bn": "যে ধৈর্য কাজ থামায় না"
+        },
+        "p": [
+          {
+            "en": "It needs saying plainly what the verse does and does not do. It describes the Makkan deniers who mocked the warning and asked for the punishment to be hurried on, and it tells the Prophet ﷺ how to bear them. It licenses nothing against any living person or community, and no one is entitled to cast those he disagrees with in the role of these deniers. The command is turned inward, on whoever is being mocked. It concerns his conduct, not the fate of others.",
+            "bn": "আয়াতটি কী করে আর কী করে না, তা সোজাসুজি বলা দরকার। এটি মক্কার সেই অস্বীকারকারীদের বর্ণনা দেয়, যারা সতর্কবাণী নিয়ে ঠাট্টা করত আর শাস্তি তাড়াতাড়ি চাইত। আর নবীকে ﷺ বলে দেয়, তাদের কীভাবে সইতে হবে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। নিজের সঙ্গে যার মতের মিল নেই, তাকে এই অস্বীকারকারীদের জায়গায় বসানোর অধিকারও কারও নেই। আদেশটির মুখ ভেতরের দিকে, যাকে ঠাট্টা করা হচ্ছে তার দিকে। কথা তার আচরণ নিয়ে, অন্যদের পরিণতি নিয়ে নয়।"
+          },
+          {
+            "en": "For the reader, the glosses gathered here make a usable portrait. Beautiful patience does not panic at the first blow. It takes its complaint to Allah and not around the town. It may hide its wound so well that no one in the gathering can tell who is grieving. And, in at-Tabari's and as-Sa'di's words, it does not let rejection or weariness stop the work it was given. That last point keeps the virtue honest: a patience that has gone quiet and given up is not what this verse commands.",
+            "bn": "পাঠকের জন্য এখানে জড়ো করা ব্যাখ্যাগুলো একটা কাজে লাগার মতো ছবি আঁকে। সুন্দর ধৈর্য প্রথম আঘাতে অস্থির হয় না। অভিযোগ নিয়ে যায় আল্লাহর কাছে, মহল্লাজুড়ে নয়। ক্ষত এত ভালোভাবে ঢেকে রাখতে পারে যে মজলিসে কেউ বুঝতে পারে না কে শোকে আছে। আর তাবারী ও সা'দীর কথায়, প্রত্যাখ্যান বা ক্লান্তি তার হাতে দেওয়া কাজ থামাতে পারে না। শেষ কথাটাই গুণটিকে খাঁটি রাখে। যে ধৈর্য চুপ হয়ে হাল ছেড়ে দিয়েছে, এ আয়াত সে ধৈর্যের আদেশ দেয় না।"
+          },
+          {
+            "en": "Three words answer a demand for punishment, and they are spoken not to the man who demanded it but to the man who must live alongside him. The surah then turns to the Day itself. Between the demand and the Day lies the stretch of time in which beautiful patience is practised, today as then, in whatever shape the mockery or the delay takes.",
+            "bn": "শাস্তির দাবির জবাব এল তিনটি শব্দে, আর তা বলা হলো দাবিদারকে নয়, যাঁকে তার সঙ্গে পাশাপাশি থাকতে হবে তাঁকে। এরপর সূরা ফিরে যায় সেই দিনের বর্ণনায়। দাবি আর সেই দিনের মাঝখানে যে সময়টুকু, সেখানেই সুন্দর ধৈর্যের চর্চা। তখনও ছিল, আজও আছে, ঠাট্টা বা বিলম্ব যে চেহারাতেই আসুক।"
+          }
+        ]
+      }
+    ]
+  },
   "70:8": {
     "sections": [
       {
