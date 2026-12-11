@@ -910,5 +910,157 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "60:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pledges at Safa and Madinah",
+          "bn": "সাফা ও মদীনার বাই'আত"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha n-nabiyyu: O Prophet. The verse turns from the believers addressed in 60:10 to the Prophet ﷺ himself: when believing women come pledging allegiance on six terms, each a refusal, accept their pledge and ask Allah's forgiveness for them. The commentators name several settings. Al-Qurtubi and al-Baghawi place it at the Conquest of Makkah, after the men had pledged; al-Baghawi has the Prophet ﷺ on as-Safa with 'Umar (RA) below him relaying the terms, and Ibn Kathir cites Muqatil ibn Hayyan that the verse came down that day.",
+            "bn": "ইয়া আইয়ুহান নাবিয়্যু: হে নবী। ৬০:১০ আয়াতে কথা ছিল মুমিনদের উদ্দেশে, এখানে সরাসরি নবী ﷺ-কে বলা হচ্ছে: মুমিন নারীরা যখন ছয়টি শর্তে বাই'আত করতে আসে, যার প্রতিটিই একটা 'না', তখন তাদের বাই'আত গ্রহণ করুন আর তাদের জন্য আল্লাহর কাছে ক্ষমা চান। তাফসীরকারেরা একাধিক প্রেক্ষাপটের কথা বলেন। কুরতুবী ও বাগাভী একে রাখেন মক্কা বিজয়ের দিনে, পুরুষদের বাই'আত শেষ হওয়ার পর। বাগাভীর বর্ণনায় নবী ﷺ সাফার উপরে, উমর (রাঃ) তাঁর নিচে দাঁড়িয়ে শর্তগুলো নারীদের কাছে পৌঁছে দিচ্ছেন। ইবন কাসীর মুকাতিল ইবন হাইয়ানের কথা আনেন যে আয়াতটি সেদিনই নাযিল হয়।"
+          },
+          {
+            "en": "At-Tabari, through his own chain, relays from Umm 'Atiyyah (RA) a pledge in Madinah soon after the Prophet's ﷺ arrival, with 'Umar at the door of a house where the Ansar women had gathered. The pledge was also renewed. Ibn Kathir and al-Qurtubi cite al-Bukhari's report from Ibn 'Abbas (RA), number 4895: after the Eid al-Fitr prayer the Prophet ﷺ reached the women with Bilal (RA), recited this verse to its end and asked whether they held to it. A single woman answered yes, and he called on them to give charity. The settings stand side by side.",
+            "bn": "তাবারী নিজের সনদে উম্মু আতিয়্যা (রাঃ)-এর বর্ণনা আনেন, মদীনায় নবী ﷺ-এর আগমনের অল্প পরের এক বাই'আত নিয়ে। আনসারী নারীরা একটি ঘরে জড়ো হয়েছিলেন, আর উমর (রাঃ) দাঁড়িয়েছিলেন সেই ঘরের দরজায়। এ বাই'আত পরে নবায়নও হয়েছে। ইবন কাসীর ও কুরতুবী বুখারীর ৪৮৯৫ নম্বর বর্ণনাটি আনেন, ইবন আব্বাস (রাঃ) থেকে: ঈদুল ফিতরের সালাতের পর নবী ﷺ বিলাল (রাঃ)-কে নিয়ে নারীদের কাছে গেলেন, আয়াতটি শেষ পর্যন্ত পড়লেন, তারপর জানতে চাইলেন তারা এর উপর আছে কি না। কেবল একজন নারী বললেন, হ্যাঁ। এরপর তিনি তাদের সদকা করতে বললেন। প্রেক্ষাপটগুলো পাশাপাশিই থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pledge Without a Handshake",
+          "bn": "হাত না মিলিয়ে বাই'আত"
+        },
+        "p": [
+          {
+            "en": "How was the pledge given? 60:10 has already quoted 'A'ishah's (RA) report that it was by speech alone. A second witness is Umaymah bint Ruqayqah (RA). Ibn Majah records, number 2874: 'Muhammad bin Munkadir said that he heard Umaimah bint Ruqaiqah say: \"I came to the Prophet (ﷺ) with some other women, to offer our pledge to him. He said to us: ‘(I accept your pledge) with regard to what you are able to do. But I do not shake hands with women.’\"' Ibn Majah gives no grading; at-Tirmidhi records it, number 1597, and grades it hasan sahih.",
+            "bn": "বাই'আত নেওয়া হতো কীভাবে? আয়িশা (রাঃ)-এর বর্ণনা, যে তা হতো শুধু মুখের কথায়, ৬০:১০-এর আলোচনায় আগেই এসেছে। আরেক সাক্ষী উমাইমা বিনতে রুকাইকা (রাঃ)। ইবনে মাজাহ ২৮৭৪ নম্বরে আনেন, মুহাম্মাদ ইবনুল মুনকাদির তাঁকে বলতে শুনেছেন: 'আমি আরও কয়েকজন নারীর সঙ্গে নবী ﷺ-এর কাছে বাই'আত দিতে এলাম। তিনি আমাদের বললেন: তোমরা যতটুকু পারো, (ততটুকুতে তোমাদের বাই'আত নিলাম)। তবে আমি নারীদের সঙ্গে হাত মেলাই না।' ইবনে মাজাহ এর কোনো মান বলেননি। তিরমিযী ১৫৯৭ নম্বরে এটি এনে একে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "Other reports differ. Ibn Kathir cites ash-Sha'bi, through Ibn Abi Hatim, that the Prophet ﷺ took the women's pledge with a cloth over his hand. Al-Qurtubi relays, as things merely narrated or said, a cloth between his hands and theirs, 'Umar (RA) shaking their hands at as-Safa, and a woman on as-Safa taking the pledge from the rest. He then quotes Ibn al-'Arabi on these: weak, and what should be relied on is what is in the Sahih. Al-Qurtubi also relays an ungraded report from 'Amr ibn Shu'ayb about a bowl of water.",
+            "bn": "অন্য কিছু বর্ণনায় ছবিটা আলাদা। ইবন কাসীর ইবনে আবী হাতিমের সূত্রে শা'বীর কথা আনেন: নবী ﷺ হাতের উপর কাপড় রেখে নারীদের বাই'আত নিয়েছিলেন। কুরতুবী 'বর্ণিত আছে' বা 'বলা হয়' বলে আরও কয়েকটি কথা আনেন: তাঁর ও নারীদের হাতের মাঝে কাপড়, সাফায় উমর (রাঃ)-এর নারীদের সঙ্গে হাত মেলানো, আর সাফায় দাঁড়ানো এক নারীর মাধ্যমে বাকিদের বাই'আত। এরপর তিনি এগুলো নিয়ে ইবনুল আরাবীর রায় উদ্ধৃত করেন: দুর্বল, ভরসা করতে হবে সহীহতে যা আছে তার উপর। আমর ইবনে শুআইব থেকে পানির পেয়ালা নিয়ে মানহীন একটি বর্ণনাও কুরতুবী আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prohibitions That Never Lapse",
+          "bn": "যে নিষেধের মেয়াদ ফুরায় না"
+        },
+        "p": [
+          {
+            "en": "Why these six and not prayer or fasting? Al-Qurtubi observes that the pledge spells out the pillars of prohibition and leaves out the pillars of command, which he also counts as six: the testimony, prayer, zakah, fasting, Hajj and bathing after major impurity. His first reason is that prohibition holds at every time and in every state, so stressing what is permanent carries more weight. His second, introduced with 'it is said', is that many women of that time fell into these, and noble lineage did not hold them back.",
+            "bn": "সালাত বা সিয়াম নয়, এই ছয়টিই কেন? কুরতুবী লক্ষ করেন, বাই'আতে দ্বীনের নিষেধের মূল স্তম্ভগুলো স্পষ্ট করে বলা হয়েছে, আদেশের স্তম্ভগুলো নয়। আদেশের স্তম্ভও তাঁর হিসাবে ছয়টি: শাহাদাত, সালাত, যাকাত, সিয়াম, হজ্জ আর জানাবাতের গোসল। তাঁর প্রথম কারণ, নিষেধ সব কালে, সব অবস্থায় বহাল থাকে। তাই যা স্থায়ী, তার উপর জোর দেওয়াই বেশি জরুরি। দ্বিতীয় কারণটি তিনি আনেন 'বলা হয়' দিয়ে: সে যুগে অনেক নারী এসবে জড়িয়ে পড়ত, বংশের মর্যাদাও তাদের আটকাত না।"
+          },
+          {
+            "en": "As-Sa'di calls these terms duties shared by men and women at all times. The Sunnah shows the same. Al-Bukhari records from 'Ubadah ibn as-Samit (RA), number 4894, that the Prophet ﷺ asked those with him to pledge not to worship anything besides Allah, not to commit zina and not to steal, and recited the verse concerning the women. Whoever fulfils it has his reward from Allah; whoever commits any of these and is punished in this life, that is expiation; and whoever Allah screens, his matter is with Allah, to punish or forgive.",
+            "bn": "সা'দীর ভাষায় এ শর্তগুলো নারী-পুরুষ সবার উপর সব সময়ের অভিন্ন দায়িত্ব। সুন্নাহও একই কথা বলে। বুখারী ৪৮৯৪ নম্বরে উবাদা ইবনুস সামিত (রাঃ) থেকে বর্ণনা করেন: নবী ﷺ তাঁর সঙ্গে থাকা লোকদের কাছে বাই'আত চাইলেন যে তারা আল্লাহ ছাড়া আর কোনো কিছুর ইবাদত করবে না, যিনা করবে না, চুরি করবে না। তারপর নারীদের আয়াতটি পড়লেন। যে তা পূরণ করবে, তার প্রতিদান আল্লাহর কাছে। যে এর কোনোটিতে জড়িয়ে দুনিয়াতে শাস্তি পাবে, সেটা তার কাফফারা। আর আল্লাহ যার দোষ ঢেকে রাখবেন, তার বিষয় আল্লাহর হাতে, চাইলে শাস্তি দেবেন, চাইলে ক্ষমা করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upkeep, Need and a Lock",
+          "bn": "খোরপোশ, প্রয়োজন ও তালা"
+        },
+        "p": [
+          {
+            "en": "Wa la yasriqna: nor will they steal. Ibn Kathir reads it as others' property, then marks an exception: a wife whose husband stints on her upkeep may take from his wealth, fairly and as is customary, even without his knowledge. Al-Bukhari records from 'A'ishah (RA), number 5364: 'Hind bint `Utba said, \"O Allah's Messenger (ﷺ)! Abu Sufyan is a miser and he does not give me what is sufficient for me and my children. Can I take of his property without his knowledge?\" The Prophet (ﷺ) said, \"Take what is sufficient for you and your children, and the amount should be just and reasonable.\"'",
+            "bn": "ওয়া লা ইয়াসরিকনা: আর তারা চুরি করবে না। ইবন কাসীরের ব্যাখ্যায় এর মানে অন্যের সম্পদ। তারপর তিনি একটি ব্যতিক্রম দেখান: স্বামী যদি স্ত্রীর খরচ দিতে কার্পণ্য করে, স্ত্রী তার সম্পদ থেকে ন্যায্যভাবে, প্রচলিত পরিমাণে নিতে পারেন, স্বামীর অজান্তে হলেও। বুখারী ৫৩৬৪ নম্বরে আয়িশা (রাঃ) থেকে বর্ণনা করেন: হিন্দ বিনতে উতবা বললেন, 'হে আল্লাহর রাসূল ﷺ! আবু সুফিয়ান কৃপণ মানুষ। আমার আর আমার সন্তানদের জন্য যতটুকু যথেষ্ট, ততটুকু তিনি আমাকে দেন না। আমি কি তাঁর অজান্তে তাঁর সম্পদ থেকে নিতে পারি?' নবী ﷺ বললেন, 'তোমার ও তোমার সন্তানদের জন্য যা যথেষ্ট তা নাও, আর পরিমাণটা যেন ন্যায্য ও সংগত হয়।'"
+          },
+          {
+            "en": "Al-Qurtubi places a version of this exchange at the pledge itself and explains Hind's worry: keeping only to what he gave might leave her in want, while taking more would make her a thief who had broken the pledge. He glosses the permission as taking fairly, without reaching beyond need, and quotes Ibn al-'Arabi's limit: it covers only what is not kept from her behind a screen or a lock; if she breaks into that, she is a thief. On zina, Ibn Kathir points to 17:32, which forbids even approaching it.",
+            "bn": "কুরতুবী এই কথোপকথনের একটি রূপ বাই'আতের মজলিসেই রাখেন, আর হিন্দের দুশ্চিন্তাটা খুলে বলেন। স্বামী যা দেন শুধু তাতে সীমিত থাকলে অভাবে পড়বেন, আবার বেশি নিলে চোর হয়ে বাই'আত ভাঙবেন। কুরতুবীর ব্যাখ্যায় অনুমতিটা ন্যায্যভাবে নেওয়ার, প্রয়োজনের বাইরে হাত না বাড়িয়ে। তিনি ইবনুল আরাবীর বেঁধে দেওয়া সীমাও উদ্ধৃত করেন: এ অনুমতি কেবল সেই সম্পদে, যা আড়ালে বা তালা দিয়ে তার কাছ থেকে সরিয়ে রাখা হয়নি। সে আড়াল ভেঙে নিলে স্ত্রী চোর বলেই গণ্য। আর যিনার প্রসঙ্গে ইবন কাসীর ১৭:৩২ আয়াতের দিকে ইঙ্গিত করেন, যা এর কাছে যেতেও নিষেধ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Children, and Hind's Replies",
+          "bn": "সন্তান, আর হিন্দের জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa la yaqtulna awladahunna: nor will they kill their children. Al-Baghawi takes it as the burying alive of daughters practised in the Jahiliyyah, and as-Sa'di as what the women of that age of ignorance did. Ibn Kathir widens it: it covers killing a child after it exists, as people did fearing poverty, and killing it as a fetus, as some ignorant women do for a corrupt aim. Al-Qurtubi glosses it as neither burying girls alive nor aborting, and al-Muyassar says it plainly: after birth or before it.",
+            "bn": "ওয়া লা ইয়াকতুলনা আওলাদাহুন্না: আর তারা নিজেদের সন্তান হত্যা করবে না। বাগাভীর মতে এর উদ্দেশ্য জাহিলী যুগে কন্যাশিশুকে জীবন্ত কবর দেওয়ার প্রথা। সা'দীও একে সেই অজ্ঞতার যুগের নারীদের আচরণ বলেন। ইবন কাসীর পরিধিটা বাড়ান: জন্মের পর হত্যা, যেমন দারিদ্র্যের ভয়ে লোকে করত, আর গর্ভে থাকা অবস্থায় হত্যা, যেমন কিছু অজ্ঞ নারী কোনো অসৎ উদ্দেশ্যে করে থাকে, দুটোই এর আওতায়। কুরতুবীর ব্যাখ্যা: কন্যাকে জীবন্ত কবর দেবে না, গর্ভও নষ্ট করবে না। আর মুয়াসসার সোজা কথায় বলে: জন্মের পরে হোক বা আগে।"
+          },
+          {
+            "en": "Several commentators set Hind (RA) at this pledge, answering clause by clause. At-Tabari relays it from Ibn 'Abbas through al-'Awfi: she came disguised among the women, asked whether a free woman commits zina, and at the clause on children said that he had killed them at Badr. Muqatil, cited by Ibn Kathir and al-Qurtubi, adds that 'Umar (RA) laughed until he fell back. Ibn Kathir judges the report gharib, with something objectionable in parts, since once Abu Sufyan and his wife had accepted Islam the Prophet ﷺ did not frighten them but showed them warmth.",
+            "bn": "কয়েকজন তাফসীরকার হিন্দ (রাঃ)-কে এই বাই'আতেই দেখান, প্রতিটি শর্তে জবাব দিতে দিতে। তাবারী আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে তা আনেন: তিনি নারীদের মধ্যে পরিচয় লুকিয়ে এসেছিলেন, জিজ্ঞেস করেছিলেন স্বাধীন নারী কি যিনা করে, আর সন্তানের শর্তে বলেছিলেন, বদরে তো আপনিই তাদের হত্যা করেছেন। ইবন কাসীর ও কুরতুবী মুকাতিলের বর্ণনা আনেন, তাতে আছে উমর (রাঃ) হাসতে হাসতে চিত হয়ে পড়েছিলেন। ইবন কাসীর বর্ণনাটিকে গরীব বলেন, আর এর কিছু অংশকে আপত্তিকর। কারণ আবু সুফিয়ান ও তাঁর স্ত্রী ইসলাম গ্রহণের পর নবী ﷺ তাঁদের ভয় দেখাননি, বরং আন্তরিকতা দেখিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Child Passed Off",
+          "bn": "অন্যের সন্তান স্বামীর নামে"
+        },
+        "p": [
+          {
+            "en": "Wa la ya'tina bi-buhtanin yaftarinahu bayna aydihinna wa-arjulihinna: nor will they bring a slander they invent between their hands and feet. Most commentators read it as a woman attaching to her husband a child who is not his. At-Tabari gives this meaning and cites Ibn 'Abbas for it; Ibn Kathir adds Muqatil, and al-Muyassar says the same. Al-Baghawi argues it cannot mean zina, already forbidden, and describes a woman who takes in a foundling and tells her husband it is his; the image fits because a newborn falls between its mother's hands and feet.",
+            "bn": "ওয়া লা ইয়া'তীনা বিবুহতানিন ইয়াফতারীনাহু বাইনা আইদীহিন্না ওয়া আরজুলিহিন্না: আর তারা হাত ও পায়ের মাঝে বানানো কোনো অপবাদ নিয়ে আসবে না। অধিকাংশ তাফসীরকারের মতে এর মানে, স্বামীর নয় এমন সন্তানকে স্বামীর বলে চালিয়ে দেওয়া। তাবারী এ অর্থই নেন, আর ইবন আব্বাস (রাঃ)-এর একই কথা আনেন। ইবন কাসীর মুকাতিলের নাম যোগ করেন, মুয়াসসারও তা-ই বলে। বাগাভীর যুক্তি, এর মানে যিনা হতে পারে না, কারণ যিনার নিষেধ আগেই এসেছে। তিনি বলেন, কোনো নারী কুড়িয়ে পাওয়া শিশু এনে স্বামীকে বলে, এটা তোমার সন্তান। ছবিটা এমন, কারণ প্রসবের সময় শিশু মায়ের হাত ও পায়ের মাঝেই পড়ে।"
+          },
+          {
+            "en": "Al-Qurtubi lists the other readings. The majority view, as he states it, splits the phrase: between their hands is a foundling taken in, between their feet a child of zina, each passed off as the husband's. Others, introduced with 'it is said', make the hands the tongue in tale-bearing and the feet the private parts, or a kiss or touch against intercourse. Ibn Bahr and ad-Dahhak take buhtan as sorcery. As-Sa'di reads it most broadly: fabrication against another in any situation, whether it concerns the women and their husbands or anyone else.",
+            "bn": "কুরতুবী বাকি মতগুলোও সাজিয়ে দেন। তাঁর ভাষায় জমহুরের মতে বাক্যাংশটি দুই ভাগ: 'হাতের মাঝে' মানে কুড়িয়ে আনা শিশু, 'পায়ের মাঝে' মানে যিনায় জন্মানো শিশু, আর দুটিকেই স্বামীর বলে চালানো হয়। 'বলা হয়' দিয়ে আনা অন্য মতে হাত মানে চোগলখুরিতে জিহ্বা, পা মানে লজ্জাস্থান। কিংবা হাত মানে চুম্বন বা স্পর্শ, পা মানে সহবাস। ইবনে বাহর ও দাহহাকের মতে বুহতান এখানে জাদু। সা'দীর পাঠ সবচেয়ে বিস্তৃত: যেকোনো অবস্থায় অন্যের নামে মিথ্যা রটানো, তা নারীদের ও তাদের স্বামীদের নিয়ে হোক বা অন্য কাউকে নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir supports the majority reading with a report in Abu Dawud from Abu Hurayrah (RA), number 2263, spoken when the verse of mutual cursing came down: 'Any woman who brings to her family one who does not belong to it has nothing to do with Allah (i.e. expects no mercy from Allah), and Allah will not bring her into His Paradise. Allah, the Exalted, will veil Himself from any man who disowns his child when he looks at him, and disgrace him in the presence of all creatures, first and last.' Abu Dawud gives it no grading. Its second half warns the man.",
+            "bn": "জমহুরের মতের পক্ষে ইবন কাসীর আবু দাউদের একটি বর্ণনা আনেন, আবু হুরাইরা (রাঃ) থেকে, ২২৬৩ নম্বরে। লি'আনের আয়াত নাযিল হলে নবী ﷺ বলেন: 'যে নারী তার পরিবারে এমন একজনকে ঢোকায়, যে তাদের কেউ নয়, আল্লাহর সঙ্গে তার কোনো সম্পর্ক নেই (অর্থাৎ সে আল্লাহর রহমতের আশা রাখতে পারে না), আর আল্লাহ তাকে তাঁর জান্নাতে প্রবেশ করাবেন না। আর যে পুরুষ নিজের সন্তানের দিকে তাকিয়েও তাকে অস্বীকার করে, মহান আল্লাহ তার থেকে নিজেকে আড়াল করবেন এবং আগের ও পরের সব সৃষ্টির সামনে তাকে লাঞ্ছিত করবেন।' আবু দাউদ এর কোনো মান বলেননি। এর দ্বিতীয় অংশ সতর্ক করে পুরুষকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wailing That Was Forbidden",
+          "bn": "যে বিলাপ নিষিদ্ধ হলো"
+        },
+        "p": [
+          {
+            "en": "Wa la ya'sinaka fi ma'rufin: nor will they disobey you in what is right. At-Tabari relays from Ibn 'Abbas that they would not wail over the dead, and the same from Salim ibn Abi al-Ja'd and Abu Salih; Umm 'Atiyyah, asked by her grandson, answered: wailing. Al-Qurtubi gives the fuller list from Sa'id ibn al-Musayyab and others: no scratching faces, tearing collars, crying out woe, loosening hair, or talking with men who are not mahram. A report from Umm Salamah, which at-Tirmidhi grades hasan gharib, is only mentioned here.",
+            "bn": "ওয়া লা ইয়া'সীনাকা ফী মা'রূফ: আর ভালো কাজে তারা আপনার নাফরমানি করবে না। তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন: তারা মৃতের জন্য বিলাপ করবে না। সালিম ইবন আবিল জা'দ ও আবু সালিহ থেকেও একই কথা আনেন। উম্মু আতিয়্যা (রাঃ)-কে তাঁর নাতি জিজ্ঞেস করলে তিনি বলেন, বিলাপ। কুরতুবী সাঈদ ইবনুল মুসাইয়িব প্রমুখের কাছ থেকে তালিকাটা আরও খুলে দেন: মুখ আঁচড়াবে না, জামার গলা ছিঁড়বে না, হায় হায় করে চিৎকার করবে না, চুল এলোমেলো করবে না, মাহরাম নয় এমন পুরুষের সঙ্গে কথা বলবে না। উম্মু সালামা (রাঃ)-এর একটি বর্ণনাকে তিরমিযী হাসান গরীব বলেছেন, তাই এখানে কেবল তার উল্লেখ।"
+          },
+          {
+            "en": "Umm 'Atiyyah's own account shows what the condition cost. Al-Bukhari records, number 4892, that when the Prophet ﷺ forbade wailing, a woman withdrew her hand, saying another woman had lamented with her over a relative and she must repay it; he did not object, and she went and came back, and he accepted her pledge. In al-Bukhari 1306 she adds that only five women kept the condition. Ibn Kathir sets beside it Muslim's report from Abu Malik al-Ash'ari counting wailing among four customs of the Jahiliyyah the community would not leave.",
+            "bn": "শর্তটা কতটা কঠিন ছিল, তা উম্মু আতিয়্যা (রাঃ)-এর নিজের বর্ণনায় বোঝা যায়। বুখারী ৪৮৯২ নম্বরে আনেন: নবী ﷺ বিলাপ নিষেধ করলে এক নারী হাত গুটিয়ে নিলেন। বললেন, অমুক নারী আমার এক আত্মীয়ের জন্য আমার সঙ্গে বিলাপ করেছিল, তার প্রতিদান আমাকে দিতেই হবে। নবী ﷺ আপত্তি করলেন না। তিনি গেলেন, ফিরে এলেন, আর নবী ﷺ তাঁর বাই'আত কবুল করলেন। বুখারীর ১৩০৬ নম্বরে উম্মু আতিয়্যা যোগ করেন, মাত্র পাঁচজন নারী শর্তটি রক্ষা করতে পেরেছিলেন। ইবন কাসীর এর পাশে রাখেন মুসলিমের বর্ণনা, আবু মালিক আশআরী (রাঃ) থেকে: জাহিলিয়াতের চারটি রীতি উম্মত ছাড়বে না, বিলাপ তার একটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedience Only in the Right",
+          "bn": "আনুগত্য শুধু ভালো কাজে"
+        },
+        "p": [
+          {
+            "en": "Others read ma'ruf more widely. Al-Bukhari records Ibn 'Abbas saying it was a condition Allah set for the women. Maymun ibn Mihran said Allah gave His Prophet ﷺ obedience only in what is right; Bakr ibn 'Abdullah al-Muzani said every matter that holds their good; al-Kalbi said every right thing Allah and His Messenger command. Al-Qurtubi calls this the sound view: the phrase is general in all that the Prophet ﷺ commands and forbids, so wailing, tearing clothes, cutting hair and being alone with a non-mahram all fall within it.",
+            "bn": "অন্যরা মা'রূফকে আরও বিস্তৃত অর্থে নেন। বুখারী ইবন আব্বাস (রাঃ)-এর কথা আনেন: এটি নারীদের জন্য আল্লাহর বেঁধে দেওয়া একটি শর্ত। মাইমূন ইবন মিহরান বলেন, আল্লাহ তাঁর নবী ﷺ-এর আনুগত্যও রেখেছেন শুধু ভালো কাজে। বকর ইবন আবদুল্লাহ মুযানী বলেন, যেসব বিষয়ে তাদের কল্যাণ। কালবী বলেন, আল্লাহ ও তাঁর রাসূলের দেওয়া প্রতিটি ভালো নির্দেশ। কুরতুবী একেই সঠিক মত বলেন: শব্দটি নবী ﷺ-এর সব আদেশ-নিষেধকে শামিল করে। ফলে বিলাপ, জামা ছেঁড়া, চুল কাটা, মাহরাম ছাড়া নির্জনে থাকা, সবই এর ভেতরে পড়ে।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, draws the lesson. The Prophet ﷺ was Allah's chosen among His creation, yet Allah did not say nor disobey you and stop; He added in what is right. How then should anyone be obeyed in what is not right, when Allah set this condition even for His Prophet? Al-Qurtubi gives two reasons for the qualifier: it states the meaning for emphasis, as in My Lord, judge in truth at 21:112; or it signals that anyone else is all the more bound by it.",
+            "bn": "তাবারীতে ইবন যায়দ এখান থেকে শিক্ষাটা বের করেন। নবী ﷺ ছিলেন সৃষ্টির মধ্যে আল্লাহর বাছাই করা মানুষ। তবু আল্লাহ শুধু 'তোমার নাফরমানি করবে না' বলে থামেননি, জুড়ে দিয়েছেন 'ভালো কাজে'। তাহলে অন্যায় কাজে আর কারও আনুগত্য হয় কী করে, যখন আল্লাহ এ শর্ত তাঁর নবীর বেলাতেও রেখেছেন? কুরতুবী শর্তটির দুটি কারণ বলেন। হয় এটা জোর দেওয়ার জন্য অর্থটা স্পষ্ট করা, যেমন ২১:১১২ আয়াতে 'হে আমার রব, সত্য দিয়ে ফয়সালা করুন'। নয়তো এ ইঙ্গিত যে অন্য যে কেউ এ শর্তে আরও বেশি বাঁধা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Accept Them, Then Seek Forgiveness",
+          "bn": "বাই'আত নিন, ক্ষমা চান"
+        },
+        "p": [
+          {
+            "en": "Fa-bayi'hunna wa-staghfir lahunna Allah: then accept their pledge and ask Allah's forgiveness for them. At-Tabari explains the request: ask Allah to pardon their sins and cover them with His forgiveness, for He covers the sins of whoever turns to Him in repentance. As-Sa'di says the Prophet ﷺ would accept their pledge, comfort their hearts and seek forgiveness for whatever shortfall came from them. Al-Qurtubi adds al-Mahdawi's report of consensus that the ruler is not bound to require this pledge; it is recommended, not obligatory.",
+            "bn": "ফাবায়ি'হুন্না ওয়াসতাগফির লাহুন্নাল্লাহ: তাহলে তাদের বাই'আত গ্রহণ করুন, আর তাদের জন্য আল্লাহর কাছে ক্ষমা চান। তাবারীর ব্যাখ্যায় এ প্রার্থনার মানে: আল্লাহর কাছে চাওয়া, তিনি যেন তাদের গুনাহ মাফ করেন আর নিজের ক্ষমা দিয়ে তা ঢেকে দেন। কারণ যে তাঁর দিকে তওবা করে ফেরে, তার গুনাহ তিনি ঢেকে রাখেন। সা'দী বলেন, নবী ﷺ তাদের বাই'আত নিতেন, তাদের মনে সান্ত্বনা দিতেন, আর তাদের যেকোনো ত্রুটির জন্য ইস্তিগফার করতেন। কুরতুবী মাহদাবীর সূত্রে ঐকমত্যের কথাও আনেন: শাসকের জন্য এ বাই'আত নেওয়া বাধ্যতামূলক নয়, মুস্তাহাব।"
+          },
+          {
+            "en": "The verse records what believing women pledged, the same terms men pledged, and it should be read with that dignity. It singles out no one, gives no licence to suspect women or to dwell on their bodies, and carries no warrant for any present-day political use. Hind (RA), whatever her past, came as a believer, and the verse counts her among the believing women it names. It ends on Allah as Forgiving and Merciful, and that is where it leaves everyone who keeps returning.",
+            "bn": "আয়াতটি মুমিন নারীদের অঙ্গীকারের বিবরণ দেয়, যে অঙ্গীকার পুরুষেরাও করেছিলেন। একে সেই মর্যাদা নিয়েই পড়া উচিত। এ আয়াত কাউকে আলাদা করে দোষী বানায় না। নারীদের সন্দেহ করার, তাদের শরীর নিয়ে কথা বাড়ানোর কোনো অনুমতি এতে নেই, আর আজকের কোনো রাজনৈতিক ব্যবহারের ভিত্তিও এটি নয়। হিন্দ (রাঃ)-এর অতীত যা-ই হোক, তিনি এসেছিলেন মুমিন হয়ে, আর আয়াত তাঁকে সেই মুমিন নারীদের মধ্যেই গণ্য করে। আয়াতের শেষ কথা, আল্লাহ ক্ষমাশীল, দয়ালু। বারবার ফিরে আসা প্রতিটি মানুষকে আয়াত সেখানেই রেখে যায়।"
+          }
+        ]
+      }
+    ]
   }
 });

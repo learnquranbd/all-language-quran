@@ -56363,6 +56363,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Use the hearing and the mind Allah gave you while a warning can still help you: listen as one who seeks the truth, and think it through before regret comes too late.",
     "lessonBn": "আল্লাহ যে শোনার শক্তি আর বুদ্ধি দিয়েছেন, সতর্কবাণী কাজে আসার সময় থাকতেই তা কাজে লাগান: সত্য খোঁজে এমন মানুষের মতো শুনুন, আর আফসোস দেরিতে আসার আগেই ভেবে দেখুন।"
+  },
+  "60:12": {
+    "reflectionEn": "Six promises, and every one begins with not: not to set up a partner with Allah, not to steal, not to commit zina, not to kill their children, not to bring a slander they have invented, not to disobey the Prophet ﷺ in what is right. A promise to refrain can be kept every hour, awake or asleep, in plenty or in want. Even obedience to the Messenger is tied here to what is right. Then comes the instruction about those who make the pledge: accept it, and ask Allah's forgiveness for them. The pledge was never a claim to be faultless. It is a line drawn, with forgiveness waiting for whoever slips. Which lines have I promised to keep, and do I keep them when nobody sees?",
+    "reflectionBn": "ছয়টি অঙ্গীকার, আর প্রতিটির শুরু 'না' দিয়ে: আল্লাহর সঙ্গে কাউকে শরীক করবে না, চুরি করবে না, যিনা করবে না, নিজের সন্তানকে হত্যা করবে না, নিজেরা বানিয়ে কোনো অপবাদ আনবে না, আর ভালো কাজে নবী ﷺ-এর নাফরমানি করবে না। বিরত থাকার অঙ্গীকার দিনরাত সব সময় রাখা যায়, জেগে থাকুন বা ঘুমিয়ে, সচ্ছলতায় বা অভাবে। লক্ষ করুন, রাসূলের আনুগত্যও এখানে বাঁধা আছে ভালো কাজের সঙ্গে। তারপর নির্দেশ আসে: যারা অঙ্গীকার করে, তাদের বাই'আত কবুল করুন, আর তাদের জন্য আল্লাহর কাছে ক্ষমা চান। এ বাই'আত নির্দোষ হওয়ার দাবি নয়। এ এক সীমারেখা, আর যে পা ফসকায়, ক্ষমা তার অপেক্ষায় আছে। আমি কোন কোন সীমা মানার কথা দিয়েছি? কেউ না দেখলেও কি সেগুলো মানি?",
+    "pointsEn": [
+      "Which of the things I have promised Allah to stay away from do I avoid only when others are watching?",
+      "When I take from someone close to me, a spouse, a parent or an employer, do I stay within what is fair and known, or tell myself it does not count?",
+      "Have I let a false word about someone's family or honour pass through me, even as a rumour I only repeated?",
+      "When I grieve, do my words and actions stay within what pleases Allah, or do I let the customs around me decide?",
+      "When someone who once stood against the truth turns to the good, do I accept their word and pray for their forgiveness?"
+    ],
+    "pointsBn": [
+      "আল্লাহকে যেসব জিনিস থেকে দূরে থাকার কথা দিয়েছি, তার কোনগুলো থেকে আমি কেবল তখনই দূরে থাকি, যখন অন্যরা দেখছে?",
+      "কাছের কারও কাছ থেকে কিছু নিলে, হোক স্বামী-স্ত্রী, মা-বাবা বা মালিক, আমি কি ন্যায্য ও প্রচলিত সীমার মধ্যে থাকি, নাকি নিজেকে বুঝাই যে এটা ধরার মতো কিছু না?",
+      "কারও পরিবার বা সম্মান নিয়ে কোনো মিথ্যা কথা কি আমার মুখ দিয়ে ছড়িয়েছে, শুধু শোনা কথা আবার বলেছি বলে হলেও?",
+      "শোকের সময় আমার কথা ও আচরণ কি আল্লাহর সন্তুষ্টির সীমায় থাকে, নাকি চারপাশের রীতিনীতিই ঠিক করে দেয় আমি কী করব?",
+      "একসময় সত্যের বিরুদ্ধে দাঁড়ানো কেউ যখন ভালোর দিকে ফিরে আসে, আমি কি তার কথা মেনে নিই আর তার ক্ষমার জন্য দু'আ করি?"
+    ],
+    "lessonEn": "Promise Allah to stay away from what He forbids, obey only in what is right, and trust that His forgiveness waits for whoever keeps returning.",
+    "lessonBn": "আল্লাহ যা নিষেধ করেছেন তা থেকে দূরে থাকার অঙ্গীকার করুন, আনুগত্য করুন শুধু ভালো কাজে, আর ভরসা রাখুন যে বারবার ফিরে আসা মানুষের জন্য তাঁর ক্ষমা অপেক্ষা করে।"
   }
 };
 
