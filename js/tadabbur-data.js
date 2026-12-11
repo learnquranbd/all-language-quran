@@ -55983,6 +55983,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn to Allah while faith, spending and repentance are still accepted, because on that Day no ransom, however large, will be taken from anyone.",
     "lessonBn": "ঈমান, দান আর তওবা যতক্ষণ কবুল হয়, ততক্ষণেই আল্লাহর দিকে ফিরে আসুন, কারণ সেদিন কারও কাছ থেকে কোনো মুক্তিপণ নেওয়া হবে না, তা যত বড়ই হোক।"
+  },
+  "56:87": {
+    "reflectionEn": "A sentence that began with a breath at the throat ends here with a demand: bring it back. It is spoken to those who say that no one will be raised and no one held to account. If life is truly in your hands and nothing waits beyond it, then when the soul of someone you love is leaving, return it to its place. No one in that room ever has. The demand is aimed at a claim, not at a grieving family. Each of us will one day sit beside such a bed, and later lie in one. If I cannot keep a single breath inside a body, what am I really in charge of, and to whom will I answer?",
+    "reflectionBn": "যে বাক্য শুরু হয়েছিল কণ্ঠনালীতে আটকে থাকা শ্বাস দিয়ে, তা এখানে এসে শেষ হয় একটি চ্যালেঞ্জে: ফিরিয়ে আনো। কথাটা তাদের উদ্দেশে, যারা বলে কাউকে আবার ওঠানো হবে না, কারও কাছে হিসাবও চাওয়া হবে না। জীবন যদি সত্যিই তোমাদের হাতে থাকে, আর ওপারে যদি কিছুই না থাকে, তাহলে প্রিয়জনের প্রাণ যখন বেরিয়ে যাচ্ছে, তাকে জায়গামতো ফিরিয়ে দাও। সেই ঘরে কেউ কোনোদিন তা পারেনি। চ্যালেঞ্জটা একটা দাবির বিরুদ্ধে, শোকে ভেঙে পড়া কোনো পরিবারের বিরুদ্ধে নয়। আমরা প্রত্যেকেই একদিন এমন বিছানার পাশে বসব, পরে নিজেই শুয়ে থাকব সেখানে। একটি শ্বাসও যদি দেহের ভেতরে ধরে রাখতে না পারি, তাহলে আসলে কিসের মালিক আমি? আর জবাব দিতে হবে কার কাছে?",
+    "pointsEn": [
+      "What do I speak and act as though I control, when I could not hold on to a single breath of my own?",
+      "If I truly expect to be reckoned, which habit of mine would change first this week?",
+      "The last time I sat with someone who was dying, or heard of a death close to me, did it change how I spent the days after?",
+      "Do I ever use talk of death to frighten or blame people who are grieving, instead of turning it on myself?",
+      "Admitting that no one can bring the soul back leaves two roads: accepting the truth or resisting it. Which one am I walking on?"
+    ],
+    "pointsBn": [
+      "নিজের একটি শ্বাসও যেখানে ধরে রাখতে পারি না, সেখানে কোন কোন জিনিস নিয়ে আমি এমনভাবে কথা বলি আর চলি, যেন সব আমার নিয়ন্ত্রণে?",
+      "হিসাব দিতে হবে, এ কথা সত্যিই বিশ্বাস করলে এ সপ্তাহে আমার কোন অভ্যাসটা সবার আগে বদলাত?",
+      "শেষবার যখন কোনো মুমূর্ষুর পাশে বসেছি, বা কাছের কারও মৃত্যুর খবর পেয়েছি, তার পরের দিনগুলো কাটানোর ধরনে কি কিছু বদলেছিল?",
+      "মৃত্যুর কথা কি কখনো শোকার্ত মানুষকে ভয় দেখাতে বা দোষ দিতে ব্যবহার করি, নিজের দিকে না ফিরিয়ে?",
+      "প্রাণ ফিরিয়ে আনার সাধ্য কারও নেই, এটা মেনে নিলে সামনে থাকে দুটি পথ: সত্যকে গ্রহণ করা, নয়তো তার বিরোধিতায় অটল থাকা। আমি কোন পথে হাঁটছি?"
+    ],
+    "lessonEn": "No one can return a soul once it reaches the throat. Let that helplessness turn you to the One who owns it, and live as one who will be reckoned.",
+    "lessonBn": "প্রাণ কণ্ঠনালীতে পৌঁছে গেলে কেউ তা ফিরিয়ে আনতে পারে না। এই অসহায়ত্ব আপনাকে তাঁর দিকে ফেরাক, যিনি প্রাণের মালিক, আর এমনভাবে বাঁচুন যেন হিসাব দিতে হবে।"
   }
 };
 

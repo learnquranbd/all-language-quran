@@ -6387,6 +6387,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:87": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Close the Sentence",
+          "bn": "চারটি শব্দে বাক্যের সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "The sentence that opened at 56:83 with fa-lawla idha balaghati al-hulqum, then why, when it reaches the throat, was held open through the bedside scene of 56:84 and 56:85, treated in the article on those verses. At 56:86 a second fa-lawla takes it up again, and here it comes to rest in four words: tarji'unaha in kuntum sadiqin, you would bring it back, if you are truthful. At-Tabari, al-Qurtubi, al-Baghawi and as-Sa'di all render that lawla with halla, a word that asks why something has not been done.",
+            "bn": "বাক্যটা শুরু হয়েছিল ৫৬:৮৩ আয়াতে: ফালাওলা ইযা বালাগাতিল হুলকূম, তাহলে কেন, যখন তা কণ্ঠনালীতে পৌঁছে যায়। মাঝখানে ৫৬:৮৪ ও ৫৬:৮৫ আয়াতে মুমূর্ষুর পাশের দৃশ্য, যার আলোচনা ওই আয়াতগুলোর প্রবন্ধে হয়ে গেছে। বাক্যটা তখনো খোলা থাকে। ৫৬:৮৬ আয়াতে আরেকটি ফালাওলা তাকে আবার তুলে নেয়, আর এখানে এসে চারটি শব্দে বাক্যটি থামে: তারজিঊনাহা ইন কুনতুম সাদিকীন, তোমরা তা ফিরিয়ে আনতে, যদি সত্যবাদী হও। তাবারী, কুরতুবী, বাগাভী ও সা'দী সবাই এই লাওলার অর্থ করেন হাল্লা দিয়ে। শব্দটা জানতে চায়, কাজটা কেন করা হলো না।"
+          },
+          {
+            "en": "What is to be brought back, and to where? The verse names neither: the feminine pronoun ha refers back to the unnamed subject of balaghat. At-Tabari records Ibn Zayd's brief gloss on tarji'unaha, li-tilka an-nafs, it is for that soul. His own paraphrase: you would return those souls, after they have reached the throats, to their settled place in the bodies. Ibn Kathir: this soul that has reached the throat, back to its first place and its abode in the body. Al-Baghawi: the soul of this dead man, to his body.",
+            "bn": "কী ফিরিয়ে আনতে হবে, আর কোথায়? আয়াত কোনোটারই নাম বলে না। স্ত্রীলিঙ্গ সর্বনাম হা ফিরে যায় বালাগাত ক্রিয়ার সেই অনুক্ত কর্তার দিকে। তাবারী তারজিঊনাহা প্রসঙ্গে ইবন যাইদের ছোট্ট ব্যাখ্যা উদ্ধৃত করেন: লিতিলকান নাফস, কথাটা সেই প্রাণের জন্য। তাবারীর নিজের ভাষ্য: কণ্ঠনালী পর্যন্ত পৌঁছে যাওয়ার পর সেই প্রাণগুলোকে তোমরা দেহের ভেতরে তাদের স্থির জায়গায় ফিরিয়ে দিতে। ইবন কাসীর বলেন: কণ্ঠনালীতে পৌঁছে যাওয়া এই প্রাণকে তার আগের জায়গায়, দেহের ভেতরের আবাসে ফিরিয়ে দিতে। বাগাভী বলেন: এই মৃতের প্রাণ তার দেহে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Questions, One Reply",
+          "bn": "দুই প্রশ্ন, এক জবাব"
+        },
+        "p": [
+          {
+            "en": "Two why-nots, one demand. At-Tabari states it as a point of grammar: the answer to fa-lawla idha balaghati al-hulqum and the answer to fa-lawla in kuntum ghayra madinin are a single answer, and it is tarji'unaha. His parallel is 2:38: fa-imma ya'tiyannakum minni hudan fa-man tabi'a hudaya fa-la khawfun 'alayhim, and when guidance comes to you from Me, whoever follows My guidance, there will be no fear concerning them. There, he says, the answer of the two conditional clauses was made one answer.",
+            "bn": "দুটি 'কেন নয়', চ্যালেঞ্জ একটি। তাবারী বিষয়টা বলেন ব্যাকরণের কথা হিসেবে: ফালাওলা ইযা বালাগাতিল হুলকূম-এর জবাব আর ফালাওলা ইন কুনতুম গাইরা মাদীনীন-এর জবাব একটিই, আর তা হলো তারজিঊনাহা। তাঁর দৃষ্টান্ত ২:৩৮ আয়াত: ফাইম্মা ইয়া'তিয়ান্নাকুম মিন্নী হুদান ফামান তাবিআ হুদায়া ফালা খাওফুন আলাইহিম, আমার কাছ থেকে তোমাদের কাছে হিদায়াত এলে যে আমার হিদায়াত মেনে চলবে, তাদের কোনো ভয় নেই। তাবারী বলেন, সেখানেও শর্তবাক্য দুটি, অথচ দুটির জবাব একটিমাত্র।"
+          },
+          {
+            "en": "Al-Baghawi says the same in nearly the same words, both answered with a single answer, and he too draws the parallel from Surat al-Baqarah. Al-Qurtubi gives the analysis by name to al-Farra': the two were answered with a single answer. He adds a note on usage: the Arabs sometimes repeat the two particles while their meaning is one. Then he also brings 2:38 and says what makes it a match: the two there are conditions, and they are answered with one answer.",
+            "bn": "বাগাভীও প্রায় একই ভাষায় বলেন, দুটিরই জবাব দেওয়া হয়েছে একটি জবাবে, আর দৃষ্টান্তটা তিনিও আনেন সূরা বাকারা থেকে। কুরতুবী এই বিশ্লেষণ নাম ধরে ফাররার বলে উল্লেখ করেন: দুটিরই জবাব এসেছে একটি জবাবে। সাথে ভাষার ব্যবহার নিয়ে একটি মন্তব্য জুড়ে দেন: আরবরা কখনো কখনো দুটি অব্যয় পুনরাবৃত্তি করে, অথচ দুটির অর্থ একটাই। এরপর তিনিও ২:৩৮ আয়াত আনেন, আর মিলটা কোথায় তা বলে দেন: সেখানেও দুটি শর্ত, আর দুটিরই জবাব একটি।"
+          },
+          {
+            "en": "On this analysis the two questions are not separate. The fa-lawla of 56:83 starts from the scene, the soul at the throat. The fa-lawla of 56:86 starts from the claim, that you are not madinin. Both lead to the same demand, and the demand is one verb with a condition attached. That description of its shape is this article's own; what the three commentators state is only that the answer is one.",
+            "bn": "এ বিশ্লেষণ মানলে প্রশ্ন দুটি আর আলাদা থাকে না। ৫৬:৮৩ আয়াতের ফালাওলা শুরু হয় দৃশ্য থেকে, কণ্ঠনালীতে পৌঁছে যাওয়া প্রাণ থেকে। ৫৬:৮৬ আয়াতের ফালাওলা শুরু হয় দাবি থেকে: তোমরা মাদীন নও। দুটো পথই গিয়ে মেশে একই চ্যালেঞ্জে, আর সেই চ্যালেঞ্জ হলো একটি ক্রিয়া, সাথে একটি শর্ত। বাক্যের গড়নের এই বর্ণনা প্রবন্ধের নিজের। তিনজন তাফসীরকার যা বলেন, তা শুধু এটুকু: জবাব একটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Dropped Clause, or Reordered",
+          "bn": "উহ্য অংশ, নাকি আগপিছ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not stop at al-Farra'. He adds two further accounts, each introduced with qila, it is said. In the first, one of the two answers was dropped because the other points to it. In the second, the verses contain taqdim wa ta'khir, something placed earlier and something placed later, and he spells out the underlying order: fa-lawla, that is halla, in kuntum ghayra madinin tarji'unaha. Why do you not, if you are not madinin, return the soul of this dead man to his body when it has reached the throat?",
+            "bn": "কুরতুবী ফাররাতেই থামেন না। 'কীলা' (বলা হয়) দিয়ে তিনি আরও দুটি ব্যাখ্যা আনেন। প্রথমটিতে দুই জবাবের একটি বাদ পড়েছে, কারণ অন্যটিই তার দিকে ইঙ্গিত দেয়। দ্বিতীয়টিতে আয়াতে আছে তাকদীম ওয়া তা'খীর, অর্থাৎ কোনো অংশ আগে আর কোনো অংশ পরে বসানো। তিনি মূল বিন্যাসটা খুলে দেখান: ফালাওলা, মানে হাল্লা, ইন কুনতুম গাইরা মাদীনীন তারজিঊনাহা। তোমরা যদি মাদীন না হও, তবে এই মৃতের প্রাণ কণ্ঠনালীতে পৌঁছে গেলে তা তার দেহে ফিরিয়ে দাও না কেন?"
+          },
+          {
+            "en": "Al-Qurtubi names al-Farra' for the first account, leaves the other two unnamed, and does not say which he prefers. This article leaves all three side by side. Ibn Kathir's Arabic quotes the two verses as one clause, fa-lawla in kuntum ghayra madinin tarji'unaha, and his paraphrase places the verb before the condition: why do you not return this soul to its first place, if you are not madinin.",
+            "bn": "প্রথম ব্যাখ্যার সঙ্গে কুরতুবী ফাররার নাম নেন, বাকি দুটি রাখেন নামহীন, আর কোনটি তাঁর পছন্দ তা বলেন না। এই প্রবন্ধও তিনটি ব্যাখ্যা পাশাপাশি রেখে দেয়। ইবন কাসীরের আরবী তাফসীর দুই আয়াতকে একটি বাক্য হিসেবে একসাথে উদ্ধৃত করে: ফালাওলা ইন কুনতুম গাইরা মাদীনীন তারজিঊনাহা। তাঁর আরবী ব্যাখ্যায় ক্রিয়া বসে শর্তের আগে: তোমরা যদি মাদীন না হও, তবে এই প্রাণকে তার আগের জায়গায় ফিরিয়ে দাও না কেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reckoned, Raised or Requited",
+          "bn": "হিসাব, পুনরুত্থান, না প্রতিফল"
+        },
+        "p": [
+          {
+            "en": "Ghayra madinin in 56:86 carries the condition, and the commentators read it in different ways. At-Tabari records the difference. Some said ghayra muhasabin, not reckoned, and he gives it by chains from Ibn Abbas (RA), Mujahid, Qatada and al-Hasan. Ibn Zayd explains it through the deniers' own position: they used to deny that they would be yudanu after death, and He is Master of the Day of Din, the day people are yudanu by their deeds. Yudanun, Ibn Zayd says, means they are reckoned.",
+            "bn": "শর্তটা বহন করে ৫৬:৮৬ আয়াতের গাইরা মাদীনীন, আর তাফসীরকারেরা এর অর্থ নানাভাবে পড়েছেন। তাবারী সেই মতভেদ লিপিবদ্ধ করেন। একদল বলেছেন গাইরা মুহাসাবীন, যাদের হিসাব নেওয়া হবে না। এ মত তিনি সনদসহ আনেন ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা ও হাসান থেকে। ইবন যাইদ ব্যাখ্যা করেন অস্বীকারকারীদের নিজেদের অবস্থান দিয়ে: মৃত্যুর পর তাদের 'ইউদানূ' করা হবে, এটাই তারা অস্বীকার করত। অথচ তিনিই প্রতিদান দিবসের মালিক, যেদিন মানুষকে তাদের আমল অনুযায়ী ইউদানূ করা হবে। ইবন যাইদ বলেন, ইউদানূন মানে তাদের হিসাব নেওয়া হবে।"
+          },
+          {
+            "en": "Others, at-Tabari continues, said ghayra mab'uthin, not raised. He reports it from al-Hasan by a different chain: not raised on the Day of Resurrection. One report from Qatada joins the two: not raised, not reckoned. Still others said ghayra majziyyina bi-a'malikum, not recompensed for your deeds, and at-Tabari names no one for that view. Al-Hasan therefore stands behind two of the glosses, through two different chains, and at-Tabari records both without comment.",
+            "bn": "তাবারী আরও জানান, অন্য একদল বলেছেন গাইরা মাবঊসীন, যাদের আবার ওঠানো হবে না। এ মত তিনি হাসান থেকে আনেন ভিন্ন সনদে: কিয়ামতের দিন যাদের ওঠানো হবে না। কাতাদা থেকে আসা একটি বর্ণনায় দুটো একসাথে আছে: ওঠানো হবে না, হিসাবও নেওয়া হবে না। আরেক দলের মত গাইরা মাজযিয়্যীনা বিআ'মালিকুম, আমলের প্রতিফল যাদের দেওয়া হবে না। এ মতের পক্ষে তাবারী কারও নাম নেন না। ফলে দুটি ব্যাখ্যার পেছনেই হাসানের নাম পাওয়া যায়, দুটি আলাদা সনদে। তাবারী কোনো মন্তব্য ছাড়াই দুটোই লিপিবদ্ধ করেন।"
+          },
+          {
+            "en": "Then he chooses. The closest of the views to what is right, he says, is not reckoned and so recompensed for your deeds. He grounds it in the common saying kama tadinu tudan, as you deal, so you are dealt with, and in 1:4, maliki yawm ad-din, Sovereign of the Day of Recompense. Ibn Kathir's list for not reckoned is longer: Ibn Abbas (RA), and the same is narrated from Mujahid, 'Ikrima, al-Hasan, Qatada, ad-Dahhak, as-Suddi and Abu Hazra.",
+            "bn": "তারপর তাবারী নিজের মত বেছে নেন। তাঁর মতে সঠিকের সবচেয়ে কাছের কথা হলো: যাদের হিসাব নেওয়া হবে না, ফলে আমলের প্রতিফলও দেওয়া হবে না। এর ভিত্তি হিসেবে তিনি আনেন প্রচলিত কথাটি, কামা তাদীনু তুদান, যেমন আচরণ করবে তেমন আচরণ পাবে। আর আনেন ১:৪ আয়াত, মালিকি ইয়াওমিদ্দীন, প্রতিফল দিবসের মালিক। হিসাব না নেওয়ার অর্থের পক্ষে ইবন কাসীরের তালিকা আরও লম্বা: ইবন আব্বাস (রাঃ), আর একই কথা বর্ণিত হয়েছে মুজাহিদ, ইকরিমা, হাসান, কাতাদা, দাহহাক, সুদ্দী ও আবু হাযরা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owned, Subdued or Uncertain",
+          "bn": "মালিকানা, বশ্যতা, না সংশয়"
+        },
+        "p": [
+          {
+            "en": "A second line follows the word's other sense. Al-Qurtubi's first gloss on 56:86 agrees with at-Tabari, not reckoned and not recompensed for your deeds, and he links it to 37:53, a-inna la-madinun, which he explains as recompensed and reckoned. Then, with qila: ghayra mamlukin wa la maqhurin, not owned and not subdued. Al-Farra' and others, he reports, said dintuhu means I owned him, and he quotes a line of al-Hutay'ah in which duyyinti, he explains, means you were made owner.",
+            "bn": "শব্দটির অন্য অর্থ ধরে আরেকটি ধারা চলে। ৫৬:৮৬ আয়াতে কুরতুবীর প্রথম ব্যাখ্যা তাবারীর সঙ্গে মেলে: যাদের হিসাব নেওয়া হবে না, আমলের প্রতিফলও দেওয়া হবে না। তিনি এটাকে জোড়েন ৩৭:৫৩ আয়াতের সাথে, আইন্না লামাদীনূন, যার অর্থ তিনি করেন প্রতিফল দেওয়া ও হিসাব নেওয়া। তারপর 'কীলা' দিয়ে আনেন: গাইরা মামলূকীন ওয়ালা মাকহূরীন, তোমরা কারও মালিকানাধীন নও, কারও বশীভূতও নও। তিনি জানান, ফাররা ও অন্যরা বলেছেন, দিনতুহু মানে আমি তার মালিক হলাম। সাক্ষ্য হিসেবে তিনি কবি হুতাইআর একটি চরণ আনেন, যেখানে দুয়্যিনতি শব্দের অর্থ, তাঁর ব্যাখ্যায়, তুমি মালিক হলে।"
+          },
+          {
+            "en": "Al-Baghawi's note on 56:86 is short and puts this sense first: madinin, owned. Then he adds that most of them said reckoned and recompensed. Ibn Kathir records two further glosses. From Maymun ibn Mihran: ghayra mu'adhdhabina maqhurin, not punished and subdued. From Mujahid: ghayra muqinin, not certain. That report sits beside at-Tabari's chain from Mujahid, which gives muhasabin, reckoned. The two sources carry different words from the same man, and this article keeps both.",
+            "bn": "৫৬:৮৬ আয়াতে বাগাভীর টীকা ছোট, আর তাতে এ অর্থটাই আগে আসে: মাদীনীন মানে মালিকানাধীন। তারপর তিনি যোগ করেন, তাদের বেশিরভাগ বলেছেন হিসাব নেওয়া ও প্রতিফল দেওয়া। ইবন কাসীর আরও দুটি ব্যাখ্যা উল্লেখ করেন। মাইমূন ইবন মিহরান থেকে: গাইরা মুআযযাবীনা মাকহূরীন, যাদের শাস্তি দেওয়া হবে না, যারা কারও বশে নয়। মুজাহিদ থেকে: গাইরা মূকিনীন, যারা নিশ্চিত বিশ্বাস রাখে না। এ বর্ণনার পাশেই আছে তাবারীর সনদে মুজাহিদের বর্ণনা, যেখানে শব্দটা মুহাসাবীন, যাদের হিসাব নেওয়া হবে। একই মানুষের কাছ থেকে দুই সূত্রে দুই রকম শব্দ এসেছে। এই প্রবন্ধ দুটোই রেখে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir also gives a reading from Sa'id ibn Jubayr and al-Hasan al-Basri that turns the word towards belief: if you do not believe that you will be judged, raised and requited, then return this soul. The sides, then, are reckoning and recompense, which at-Tabari prefers and al-Baghawi says most held; being raised; ownership and subjection; and certainty. This article names the sides and settles none.",
+            "bn": "ইবন কাসীর সাঈদ ইবন জুবাইর ও হাসান বাসরী থেকে আরেকটি ব্যাখ্যা আনেন, যা শব্দটাকে বিশ্বাসের দিকে ঘুরিয়ে দেয়: তোমাদের বিচার হবে, তোমাদের ওঠানো হবে, প্রতিফল দেওয়া হবে, এ কথা যদি বিশ্বাস না করো, তাহলে এই প্রাণটা ফিরিয়ে দাও। পক্ষগুলো তাহলে এরকম। হিসাব ও প্রতিফল, যা তাবারী পছন্দ করেন আর বাগাভীর কথায় বেশিরভাগের মত। পুনরুত্থান। মালিকানা ও বশ্যতা। নিশ্চিত বিশ্বাস। প্রবন্ধ পক্ষগুলোর নাম বলে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truthful in Which Claim",
+          "bn": "কোন দাবিতে সত্যবাদী"
+        },
+        "p": [
+          {
+            "en": "In kuntum sadiqin, if you are truthful. Truthful in what? At-Tabari answers within his paraphrase: if you are able to hold yourselves back from death, from the reckoning and from the recompense. As-Sa'di, on 56:86, names the claim as theirs: if you claim, taz'umun, that you will not be raised, not reckoned and not requited. The condition puts that claim to the test.",
+            "bn": "ইন কুনতুম সাদিকীন, যদি তোমরা সত্যবাদী হও। কোন ব্যাপারে সত্যবাদী? তাবারী তাঁর ব্যাখ্যার মধ্যেই এর জবাব দেন: মৃত্যু, হিসাব আর প্রতিফল থেকে যদি তোমরা নিজেদের ঠেকিয়ে রাখতে পারো। সা'দী ৫৬:৮৬ আয়াতে দাবিটাকে তাদেরই দাবি বলে চিহ্নিত করেন: যদি তোমরা দাবি করো, তাযঊমূন, যে তোমাদের ওঠানো হবে না, হিসাব নেওয়া হবে না, প্রতিফলও দেওয়া হবে না। শর্তটা সেই দাবিকেই যাচাই করে।"
+          },
+          {
+            "en": "The commentators also state what the challenge assumes. Al-Muyassar sets the pair as a question: can you, if you are not reckoned and not recompensed for your deeds, return the ruh to the body, if you are truthful? Then it answers: lan tarji'uha, you will not return it. Al-Qurtubi gives the same answer and draws the conclusion: wa lan tarji'uha, fa-batala za'mukum, and you will not return it, so your claim that you are not owned and not reckoned is void.",
+            "bn": "চ্যালেঞ্জটা কী ধরে নিয়ে করা, তাফসীরকারেরা তাও বলে দেন। মুয়াসসার দুই আয়াতকে প্রশ্নের আকারে সাজায়: তোমাদের যদি হিসাব নেওয়া না হয়, আমলের প্রতিফলও না দেওয়া হয়, তাহলে রূহকে দেহে ফিরিয়ে দিতে পারবে কি, যদি সত্যবাদী হও? তারপর নিজেই জবাব দেয়: লান তারজিঊহা, তোমরা তা ফেরাতে পারবে না। কুরতুবীও একই জবাব দিয়ে সিদ্ধান্ত টানেন: ওয়ালান তারজিঊহা, ফাবাতালা যা'মুকুম। তোমরা তা ফেরাতে পারবে না, তাই 'আমরা কারও মালিকানাধীন নই, কারও কাছে হিসাবও দিতে হবে না', তোমাদের এই দাবি বাতিল হয়ে গেল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an's frame for the passage, an implied claim of control over life, was set out in the article on 56:84 and 56:85. It adds a detail: the disbelievers are told to restore the soul when it has reached the throat and is about to leave the body, or after it has already left. Neither is possible. The challenge is built so that its condition, if you are truthful, is never met, and its force lies exactly there.",
+            "bn": "মাআরিফুল কুরআন পুরো অংশটা যে কাঠামোয় পড়ে, অর্থাৎ জীবনের উপর নিয়ন্ত্রণের এক অঘোষিত দাবি, তা ৫৬:৮৪ ও ৫৬:৮৫ আয়াতের প্রবন্ধে আলোচিত হয়েছে। সে একটি কথা যোগ করে: কাফিরদের বলা হচ্ছে, প্রাণ কণ্ঠনালীতে পৌঁছে দেহ ছেড়ে যাওয়ার মুখে থাকলে তা ফিরিয়ে দাও, কিংবা বেরিয়ে যাওয়ার পরে। কোনোটাই সম্ভব নয়। চ্যালেঞ্জটা এমনভাবে গড়া যে তার শর্ত, যদি সত্যবাদী হও, কখনো পূরণ হয় না। এর জোর ঠিক সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Follows the Admission",
+          "bn": "অক্ষমতা মেনে নেওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "If the soul cannot be brought back, what then? As-Sa'di answers from the deniers' side. You admit, he writes, that you are unable to return it to its place. At that point there are only two ways: either you acknowledge the truth that Muhammad ﷺ brought you, or you persist in obstinacy, and then your state and the evil of your end will be known. As-Sa'di does not soften the second way, and he does not close the first. The admission itself is the turning point.",
+            "bn": "প্রাণ যদি ফেরানো না যায়, তাহলে কী? সা'দী জবাব দেন অস্বীকারকারীদের অবস্থান থেকেই। তিনি লেখেন, তোমরা তো মানো যে প্রাণকে তার জায়গায় ফিরিয়ে দিতে তোমরা অক্ষম। তখন পথ মাত্র দুটি। হয় মুহাম্মাদ ﷺ তোমাদের কাছে যে সত্য নিয়ে এসেছেন তা স্বীকার করবে, নয়তো জেদ ধরে থাকবে, আর তখন তোমাদের অবস্থা ও মন্দ পরিণতি জানা হয়ে যাবে। দ্বিতীয় পথটাকে সা'দী নরম করে বলেন না, আবার প্রথম পথটাও বন্ধ করেন না। মোড়টা ঘোরে এই স্বীকারোক্তিতেই।"
+          },
+          {
+            "en": "Al-Baghawi lays the argument out in the deniers' own terms. If the matter is as you say, that there is no raising, no reckoning and no God who requites, then why do you not bring back the soul of someone dear to you when it reaches the throat? And since you cannot, know that the matter rests with someone other than you, and He is Allah, the Mighty and Majestic; so believe in Him.",
+            "bn": "বাগাভী পুরো যুক্তিটা সাজান অস্বীকারকারীদের নিজেদের কথা ধরেই। যদি ব্যাপারটা তোমাদের কথামতো হয়, পুনরুত্থান নেই, হিসাব নেই, প্রতিফল দেওয়ার মতো কোনো ইলাহও নেই, তাহলে তোমাদের প্রিয় কারও প্রাণ যখন কণ্ঠনালীতে পৌঁছায়, তখন তা ফিরিয়ে আনো না কেন? আর যেহেতু তা পারো না, তাহলে জেনে রাখো, বিষয়টা তোমাদের ছাড়া অন্য কারও হাতে। তিনি আল্লাহ, আযযা ওয়া জাল্লা। সুতরাং তাঁর উপর ঈমান আনো।"
+          },
+          {
+            "en": "No commentary fetched for this verse or for 56:86 attaches a hadith to them, so none is quoted here. Ma'arif al-Qur'an closes its note in the same direction as al-Baghawi: if neither is possible, how illogical it is for a person to think he can escape the Divine grasp and reject life after death. The verses that follow turn from the watchers to the one who has died, in three branches beginning at 56:88, and those belong to their own articles.",
+            "bn": "এই আয়াত বা ৫৬:৮৬ আয়াতের যেসব তাফসীর সংগ্রহ করা হয়েছে, তার কোনোটিই এদের সাথে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। মাআরিফুল কুরআন তার আলোচনা শেষ করে বাগাভীর মতোই একই দিকে: কোনোটাই যদি সম্ভব না হয়, তাহলে আল্লাহর পাকড়াও এড়িয়ে যাবে আর আখিরাত অস্বীকার করবে, মানুষের এমন ভাবনা কতটা অযৌক্তিক! পরের আয়াতগুলো তাকিয়ে থাকা মানুষদের ছেড়ে ফেরে মৃত মানুষটির দিকে, ৫৬:৮৮ থেকে তিনটি ধারায়। সেগুলোর আলোচনা তাদের নিজ নিজ প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Aimed at the Mourners",
+          "bn": "শোকার্তদের দিকে তাক করা নয়"
+        },
+        "p": [
+          {
+            "en": "The you of this challenge, in the commentaries consulted here, is whoever denies the raising and the reckoning: as you say, in al-Baghawi's words, and if you claim, in as-Sa'di's. No one sitting at a real deathbed is that you merely by sitting there. The verses describe the deniers they describe and license nothing against any living person or community. They must never be turned on the grieving, as though grief or a failed effort were a sign of denial.",
+            "bn": "এখানে সংগৃহীত তাফসীরগুলোতে এই চ্যালেঞ্জের 'তোমরা' হলো তারা, যারা পুনরুত্থান আর হিসাব অস্বীকার করে। বাগাভীর ভাষায়, তোমাদের কথামতো। সা'দীর ভাষায়, যদি তোমরা দাবি করো। সত্যিকারের কোনো মৃত্যুশয্যার পাশে বসে থাকা মানুষ শুধু সেখানে বসে থাকার কারণে সেই 'তোমরা' হয়ে যায় না। আয়াতগুলো যাদের বর্ণনা দেয়, শুধু তাদেরই বর্ণনা দেয়, আর কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। শোক বা ব্যর্থ চেষ্টাকে অস্বীকারের আলামত ধরে এ আয়াত কখনো শোকার্তদের দিকে তাক করা চলবে না।"
+          },
+          {
+            "en": "Read from the believer's side, nobody can meet the challenge, the believer included. The difference lies in what follows the admission. The denier is asked why, if his account of the world is true, his hands are empty at the bed. The believer already says that the matter rests with Allah, and what remains for him is to live as someone who will be reckoned, since reckoning is what madinin holds on the reading al-Baghawi says most commentators gave.",
+            "bn": "মুমিনের দিক থেকে পড়লে দেখা যায়, এ চ্যালেঞ্জ কেউই পূরণ করতে পারে না, মুমিনও না। পার্থক্যটা স্বীকারোক্তির পরে। অস্বীকারকারীকে জিজ্ঞেস করা হয়: দুনিয়া নিয়ে তোমার হিসাব যদি ঠিকই হয়, তাহলে বিছানার পাশে তোমার হাত খালি কেন? মুমিন তো আগেই বলে, বিষয়টা আল্লাহর হাতে। তার বাকি থাকে এমনভাবে বাঁচা, যেন হিসাব দিতে হবে। কারণ বাগাভী যে ব্যাখ্যাকে বেশিরভাগ তাফসীরকারের মত বলেছেন, তাতে মাদীনীন শব্দে এই হিসাবের কথাই আছে।"
+          },
+          {
+            "en": "The verse also asks something of those who repeat it. Spoken over a grave or in a sermon, tarji'unaha is addressed to a claim, not to the people in the room. Used rightly, it moves the hearer from a picture of helplessness to a question about himself: if I cannot hold one breath, what am I relying on to hold me? The surah closes at 56:96 with fa-sabbih bi-smi rabbika al-'azim, so exalt the name of your Lord, the Most Great, and that closing has its own place.",
+            "bn": "যারা এ আয়াত মুখে আনেন, তাদের কাছেও আয়াতের একটা দাবি আছে। কবরের পাশে বা খুতবায় তারজিঊনাহা পড়া হলে মনে রাখতে হবে, কথাটা একটা দাবির জবাব, ঘরে উপস্থিত মানুষদের উদ্দেশে নয়। ঠিকভাবে পড়লে আয়াতটা শ্রোতাকে অসহায়ত্বের ছবি থেকে নিয়ে যায় নিজের সম্পর্কে একটা প্রশ্নে: একটি শ্বাসও যদি ধরে রাখতে না পারি, তাহলে আমাকে ধরে রাখবে বলে কিসের উপর ভরসা করছি? সূরাটি শেষ হয় ৫৬:৯৬ আয়াতে, ফাসাব্বিহ বিসমি রাব্বিকাল আযীম, অতএব আপনার মহান রবের নামের পবিত্রতা ঘোষণা করুন। সে সমাপ্তির আলোচনা তার নিজের জায়গায়।"
+          }
+        ]
+      }
+    ]
+  },
   "56:89": {
     "sections": [
       {
