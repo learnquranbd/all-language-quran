@@ -56503,6 +56503,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hard looks and labels may come at you for carrying the truth; keep to it, trust Allah's protection, and never turn this verse into suspicion of others.",
     "lessonBn": "সত্য বহন করার কারণে কড়া চাহনি আর অপবাদ আপনার দিকে আসতে পারে। সত্যে অটল থাকুন, আল্লাহর হেফাজতে ভরসা রাখুন, আর এ আয়াতকে কখনো অন্যকে সন্দেহ করার ছুতো বানাবেন না।"
+  },
+  "69:17": {
+    "reflectionEn": "The sky has split, and the scene does not go dark. Angels stand on its edges, on what has not yet given way, and above them that Day eight bear the Throne of your Lord. The verse gives no measurements and no account of how; it gives a place for every creature and an order to the whole scene. The angels are not idle onlookers. They stand humbled before their Lord, waiting for what they will be told to do, and the very next verse says that people will be brought forward and nothing hidden will stay hidden. If the angels stand ready on that Day, how ready am I? And do I let what I cannot picture make me humble, or only curious?",
+    "reflectionBn": "আকাশ ফেটে গেছে, তবু দৃশ্যটা অন্ধকারে ডুবে যায় না। ফেরেশতারা দাঁড়িয়ে আছেন তার কিনারায়, যে অংশ এখনো ভেঙে পড়েনি সেখানে। আর তাঁদের ঊর্ধ্বে সেদিন আটজন বহন করছেন আপনার রবের আরশ। আয়াত কোনো মাপজোখ দেয় না, কীভাবে হবে তার বিবরণও দেয় না। দেয় প্রত্যেকের জন্য একটা জায়গা, আর পুরো দৃশ্যে একটা শৃঙ্খলা। ফেরেশতারা সেখানে নিছক দর্শক নন। রবের সামনে তাঁরা বিনীত, কী আদেশ আসে তার অপেক্ষায়। ঠিক পরের আয়াতেই বলা হয়েছে, মানুষকে হাজির করা হবে, আর কোনো গোপন কথাই গোপন থাকবে না। ফেরেশতারা যদি সেদিন এভাবে প্রস্তুত থাকেন, আমি কতটা প্রস্তুত? আর যা আমি কল্পনায় আনতে পারি না, তা কি আমাকে বিনীত করে, নাকি কেবল কৌতূহলী?",
+    "pointsEn": [
+      "When I read about the Throne and its bearers, do I come away more humble before my Lord, or only full of questions about how it looks?",
+      "The angels in this verse wait for their Lord's command; which command of His am I still putting off?",
+      "If even the sky gives way on that Day, what am I counting on that I treat as though it will always hold?",
+      "The next verse says nothing hidden will stay hidden; what would I want to set right before that presentation?",
+      "Can I leave what the verse does not explain unexplained, and still let it move me to act?"
+    ],
+    "pointsBn": [
+      "আরশ আর তার বহনকারীদের কথা পড়ে আমি কি রবের সামনে আরও বিনীত হই, নাকি মাথায় শুধু প্রশ্ন জমে, দেখতে কেমন হবে?",
+      "এ আয়াতের ফেরেশতারা রবের আদেশের অপেক্ষায় দাঁড়িয়ে। তাঁর কোন আদেশ আমি এখনো ফেলে রেখেছি?",
+      "সেদিন আকাশও যদি ভেঙে পড়ে, তবে কোন জিনিসের উপর আমি এমন ভরসা করছি যেন তা চিরকাল টিকে থাকবে?",
+      "পরের আয়াত বলে, কোনো গোপন কথাই গোপন থাকবে না। সেই হাজিরার আগে আমি কোন জিনিসটা ঠিক করে নিতে চাই?",
+      "আয়াত যা ব্যাখ্যা করেনি, তা ব্যাখ্যাহীন রেখেই কি আমি তা থেকে আমলের তাগিদ নিতে পারি?"
+    ],
+    "lessonEn": "On that Day the angels stand humbled on the sky's edges and the Throne is borne above them; stand humbled before your Lord now, before you are brought forward.",
+    "lessonBn": "সেদিন ফেরেশতারা আকাশের কিনারায় বিনীত হয়ে দাঁড়াবেন, আর তাঁদের ঊর্ধ্বে বহন করা হবে আরশ। হাজির করার আগেই আজ রবের সামনে বিনীত হয়ে দাঁড়ান।"
   }
 };
 

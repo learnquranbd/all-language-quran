@@ -1159,6 +1159,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Clauses After the Split",
+          "bn": "ফাটলের পর দুটি বাক্য"
+        },
+        "p": [
+          {
+            "en": "Wa-l-malaku 'ala arja'iha, wa-yahmilu 'arsha rabbika fawqahum yawma'idhin thamaniya: and the angels are on its edges, and above them, on that Day, eight bear the Throne of your Lord. Nine Arabic words in two clauses. The sky has just split in 69:16, and this verse does not linger on the ruin; it fills the scene. The first clause places the angels, the second places the Throne. Then 69:18 turns to people, who are presented and from whom nothing hidden stays hidden.",
+            "bn": "ওয়াল মালাকু আলা আরজাইহা, ওয়া ইয়াহমিলু আরশা রাব্বিকা ফাওকাহুম ইয়াওমাইযিন সামানিয়া: ফেরেশতারা থাকবে তার কিনারায়, আর সেদিন তাদের ঊর্ধ্বে আটজন তোমার রবের আরশ বহন করবে। আরবিতে নয়টি শব্দ, দুটি বাক্য। ঠিক আগের আয়াতে, ৬৯:১৬-এ, আকাশ ফেটে গেছে। এ আয়াত সেই ধ্বংসের উপর থেমে থাকে না, বরং দৃশ্যটা ভরে তোলে। প্রথম বাক্যে ফেরেশতাদের জায়গা, দ্বিতীয় বাক্যে আরশের। তারপর ৬৯:১৮ ফেরে মানুষের দিকে: তাদের হাজির করা হবে, আর তাদের কোনো গোপন কথা গোপন থাকবে না।"
+          },
+          {
+            "en": "The word for angels is singular, al-malak, an angel. Ibn Kathir and al-Qurtubi both call it a name for the kind, so that it means the angels as a whole, and al-Baghawi and the Muyassar simply gloss it as the angels. The pronoun in arja'iha points back to the sky of the verse before, and most fetched glosses take the edges as the sky's edges; one reading, met below, moves them to the earth.",
+            "bn": "ফেরেশতার জন্য এখানে শব্দটা একবচন, আল-মালাক, অর্থাৎ একজন ফেরেশতা। ইবন কাসীর ও কুরতুবী দুজনেই একে জাতিবাচক নাম বলেন। তাই এর অর্থ গোটা ফেরেশতাকুল। বাগাভী ও মুয়াসসার সরাসরি অর্থ করেন, ফেরেশতারা। আরজাইহা শব্দের সর্বনাম ফিরে যায় আগের আয়াতের আকাশের দিকে। সংগৃহীত ব্যাখ্যাগুলোর বেশিরভাগ তাই কিনারা বলতে আকাশের কিনারাই বোঝে। একটি ব্যাখ্যা অবশ্য তাঁদের পৃথিবীর প্রান্তে নিয়ে আসে, সে কথা সামনে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arja': A Word From Hudhayl",
+          "bn": "আরজা: হুযাইলের একটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the word's pedigree. Arja', he says, means sides and regions in the dialect of Hudhayl. Its singular is raja, written short, and its dual is rajawan, on the pattern of 'asa, a staff, and 'asawan. Al-Baghawi records the same singular and dual. Al-Qurtubi quotes a line of verse that uses the dual, and adds that the word is also said of the rim of a well and of the edge of a grave: the lip of something hollow, where solid ground stops.",
+            "bn": "শব্দটার উৎস কুরতুবী জানিয়ে দেন। তাঁর মতে হুযাইল গোত্রের ভাষায় আরজা মানে দিক ও প্রান্ত। এর একবচন রাজা, শেষে হ্রস্ব স্বর, আর দ্বিবচন রাজাওয়ান। গঠনটা আসা (লাঠি) আর আসাওয়ান-এর মতো। বাগাভীও একই একবচন ও দ্বিবচন উল্লেখ করেন। কুরতুবী দ্বিবচনটি ব্যবহার করা এক কবিতার চরণ উদ্ধৃত করেন। তিনি আরও বলেন, কুয়ার কিনারা আর কবরের কিনারাকেও এ নামে ডাকা হয়। মানে ফাঁপা কিছুর মুখ, যেখানে শক্ত মাটি শেষ হয়ে যায়।"
+          },
+          {
+            "en": "That last use fits the scene. In 69:16 the sky has split open; arja' are the parts that border the opening. Al-Baghawi joins the glosses into one phrase: its sides and its regions, what has not split of it. As-Sa'di uses two words of his own, its sides and its corners. The word is plural, and the angels stand on every one of those sides.",
+            "bn": "শেষ ব্যবহারটা এ দৃশ্যের সঙ্গে মিলে যায়। ৬৯:১৬-এ আকাশ ফেটে খুলে গেছে। আরজা হলো সেই ফাটলের চারপাশের অংশগুলো। বাগাভী কয়েকটি অর্থ একটি বাক্যে জুড়ে দেন: তার দিকগুলো, তার প্রান্তগুলো, যে অংশ ফাটেনি। সা'দী নিজের ভাষায় দুটি শব্দ ব্যবহার করেন: তার পাশগুলো আর তার কোণগুলো। শব্দটা বহুবচন, আর সেসব দিকের প্রতিটিতে দাঁড়িয়ে আছেন ফেরেশতারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rims, Gates, or Thinned Places",
+          "bn": "কিনারা, দরজা, নাকি পাতলা জায়গা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers the early glosses by chain. Mujahid said atrafuha, its edges. Ad-Dahhak, asked directly what arja' means, answered hafatuha, its rims, and Qatada and Sa'id ibn al-Musayyib said the same. Sufyan said nawahiha, its regions, and Ma'mar reports Qatada with that word too, adding of his own, it has reached me that it means its quarters. Ibn Kathir adds al-Hasan al-Basri with a different picture: abwabuha, its gates. The sky, on that reading, has openings, and the angels stand at them.",
+            "bn": "প্রাথমিক যুগের ব্যাখ্যাগুলো তাবারী সনদসহ জড়ো করেন। মুজাহিদ বলেন, আতরাফুহা, তার প্রান্তগুলো। দাহহাককে সরাসরি জিজ্ঞেস করা হয়েছিল আরজা মানে কী। তিনি উত্তর দেন, হাফাতুহা, তার কিনারাগুলো। কাতাদা ও সাঈদ ইবনুল মুসাইয়্যিবও তা-ই বলেন। সুফিয়ান বলেন, নাওয়াহীহা, তার অঞ্চলগুলো। মা'মার কাতাদা থেকেও এ শব্দ বর্ণনা করেন, আর নিজের পক্ষ থেকে যোগ করেন: আমার কাছে পৌঁছেছে, এর অর্থ তার দিগন্তগুলো। ইবন কাসীর হাসান বসরীর ভিন্ন এক ছবি আনেন: আবওয়াবুহা, তার দরজাগুলো। এ পাঠে আকাশে খোলা পথ আছে, আর ফেরেশতারা দাঁড়িয়ে আছেন সেগুলোর মুখে।"
+          },
+          {
+            "en": "A second group ties the word to the verse before it. At-Tabari reports Sa'id ibn Jubayr, and through him Ibn 'Abbas, saying: 'ala ma lam yahi minha, on what has not given way of it. The verb is from the same root as wahiya in 69:16, where the sky on that Day is frail. Ibn Kathir carries the same words from Ibn 'Abbas, glosses them as its rim, and names Sa'id ibn Jubayr and al-Awza'i with him.",
+            "bn": "আরেক দল শব্দটাকে আগের আয়াতের সঙ্গে বেঁধে দেন। তাবারী সাঈদ ইবন জুবাইর থেকে, আর তাঁর মাধ্যমে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: আলা মা লাম ইয়াহি মিনহা, তার যে অংশ দুর্বল হয়ে ভেঙে পড়েনি তার উপর। ক্রিয়াটি এসেছে ৬৯:১৬-এর ওয়াহিয়া শব্দের ধাতু থেকেই, যেখানে বলা হয়েছে সেদিন আকাশ হবে দুর্বল। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন, ব্যাখ্যা করেন তার কিনারা বলে, আর তাঁর সঙ্গে সাঈদ ইবন জুবাইর ও আওযাঈর নাম উল্লেখ করেন।"
+          },
+          {
+            "en": "Ar-Rabi' ibn Anas, in Ibn Kathir's Arabic, gives the most visual gloss: on what has grown thin of the sky, looking at the people of the earth. The abridged English renders his phrase as ground to powder, but the Arabic verb istadaqqa means to become thin or narrow. Al-Qurtubi gives Ibn 'Abbas's version as on its edges when it splits, because the sky is their dwelling; al-Mawardi, he notes, thought this was perhaps the view of Mujahid and Qatada as well.",
+            "bn": "ইবন কাসীরের আরবিতে রাবী' ইবন আনাসের ব্যাখ্যাটা সবচেয়ে চোখে দেখার মতো: আকাশের যে অংশ পাতলা হয়ে গেছে তার উপর, তাঁরা তাকিয়ে আছেন পৃথিবীবাসীর দিকে। সংক্ষিপ্ত ইংরেজি অনুবাদে এর অর্থ করা হয়েছে, গুঁড়িয়ে যাওয়া অংশ। কিন্তু আরবি ক্রিয়া ইসতাদাক্কা মানে পাতলা বা সরু হয়ে যাওয়া। কুরতুবী ইবন আব্বাস (রাঃ)-এর ভাষ্য দেন এভাবে: আকাশ ফাটলে তাঁরা থাকবেন তার প্রান্তে, কারণ আকাশই তাঁদের আবাস। তিনি জানান, মাওয়ারদীর ধারণা, সম্ভবত এটা মুজাহিদ ও কাতাদারও মত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing Guard, Then Descending",
+          "bn": "পাহারায়, তারপর অবতরণে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a reading that moves the angels downward. Sa'id ibn Jubayr, he reports, took the meaning to be: the angels are on the rims of the world, that is, they come down to the earth and guard its sides. Al-Baghawi gives ad-Dahhak a version that holds both places in sequence: the angels are on the sky's rim until their Lord commands them, and then they descend and surround the earth and everyone on it.",
+            "bn": "কুরতুবী এমন এক ব্যাখ্যা উল্লেখ করেন, যেখানে ফেরেশতারা নিচে নেমে আসেন। তাঁর বর্ণনায় সাঈদ ইবন জুবাইর অর্থ নিয়েছেন: ফেরেশতারা থাকবেন দুনিয়ার কিনারায়, অর্থাৎ তাঁরা পৃথিবীতে নেমে এসে তার প্রান্তগুলো পাহারা দেবেন। বাগাভী দাহহাকের এমন এক ভাষ্য আনেন, যেখানে দুটি জায়গাই পরপর আসে। রব আদেশ না দেওয়া পর্যন্ত ফেরেশতারা থাকবেন আকাশের কিনারায়। তারপর তাঁরা নেমে এসে পৃথিবী আর তার উপরের সবাইকে ঘিরে ফেলবেন।"
+          },
+          {
+            "en": "Al-Qurtubi then lists three further views, each introduced with it is said. When the sky has broken into pieces, the angels stand on those pieces that are not themselves cracked. Or: when people see Hell it terrifies them and they bolt as camels bolt, but they come to no region of the earth without finding angels there, and turn back. Or: the angels on its edges are waiting for what they will be commanded to do, driving the people of the Fire towards it, and greeting and honouring the people of the Garden.",
+            "bn": "এরপর কুরতুবী আরও তিনটি মত উল্লেখ করেন, প্রতিটির শুরুতে 'বলা হয়'। এক: আকাশ টুকরো টুকরো হয়ে গেলে ফেরেশতারা দাঁড়াবেন সেসব টুকরোর উপর, যেগুলো নিজেরা ফাটেনি। দুই: মানুষ যখন জাহান্নাম দেখবে, আতঙ্কে উট যেমন ছুটে পালায় তেমনি ছুটবে। কিন্তু পৃথিবীর যে প্রান্তেই যাবে, সেখানেই ফেরেশতাদের দেখবে, আর ফিরে আসবে। তিন: কিনারায় দাঁড়িয়ে ফেরেশতারা অপেক্ষা করছেন কী আদেশ আসে তার জন্য। জাহান্নামীদের সেদিকে হাঁকিয়ে নেওয়া, আর জান্নাতীদের সালাম ও সম্মান জানানো।"
+          },
+          {
+            "en": "Al-Qurtubi's own judgement is that all of this returns to the meaning of Ibn Jubayr's statement. He supports it with two verses: wa-nuzzila l-mala'ikatu tanzila, and the angels are sent down in a great descent (25:25), and the challenge in 55:33 to the company of jinn and men to pass beyond the regions of the heavens and the earth if they can. As-Sa'di, without choosing between places, adds the angels' state: humbled before their Lord, abased before His greatness.",
+            "bn": "কুরতুবীর নিজের রায়: এসব কথা শেষে গিয়ে ইবন জুবাইরের কথার অর্থেই ফেরে। এর সমর্থনে তিনি দুটি আয়াত আনেন। একটি ২৫:২৫, ওয়া নুযযিলাল মালাইকাতু তানযীলা, ফেরেশতাদের দলে দলে নামিয়ে দেওয়া হবে। অন্যটি ৫৫:৩৩, যেখানে জিন ও মানুষকে চ্যালেঞ্জ দেওয়া হয়েছে, পারলে আসমান-জমিনের প্রান্ত পেরিয়ে চলে যাও। সা'দী জায়গা নিয়ে কোনো পক্ষ নেন না। তিনি যোগ করেন ফেরেশতাদের অবস্থা: রবের সামনে তাঁরা বিনীত, তাঁর মহিমার সামনে নত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eight Angels, or Eight Ranks",
+          "bn": "আটজন ফেরেশতা, নাকি আট সারি"
+        },
+        "p": [
+          {
+            "en": "The verse says thamaniya, eight, and names no noun after it. At-Tabari records a difference over what is meant. One group said: eight rows of angels, whose number only Allah knows. He gives it from Ibn 'Abbas by three routes: through Abu Malik, with those very words; through al-'Awfi's chain, as the rows behind the rows; and through 'Ikrima, as eight rows of angels. Ibn Kathir adds Sa'id ibn Jubayr with the same words, and says the like is reported from ash-Sha'bi, 'Ikrima, ad-Dahhak and Ibn Jurayj.",
+            "bn": "আয়াত বলে সামানিয়া, আট। এরপর কোনো বিশেষ্য নেই। তাবারী জানান, এর অর্থ নিয়ে মতভেদ আছে। একদল বলেন: ফেরেশতাদের আটটি সারি, যাদের সংখ্যা আল্লাহ ছাড়া কেউ জানে না। এ মত তিনি ইবন আব্বাস (রাঃ) থেকে তিনটি সূত্রে আনেন। আবু মালিকের সূত্রে হুবহু এই কথা। আওফীর সনদে: সারির পেছনে সারি। আর ইকরিমার সূত্রে: ফেরেশতাদের আট সারি। ইবন কাসীর সাঈদ ইবন জুবাইর থেকেও একই কথা আনেন। তিনি বলেন, শা'বী, ইকরিমা, দাহহাক ও ইবন জুরাইজ থেকেও এমন বর্ণিত হয়েছে।"
+          },
+          {
+            "en": "Others said: eight angels. At-Tabari gives this to Ibn Zayd, and al-Qurtubi reports him the same way. Al-Baghawi glosses the word directly as eight angels. The Muyassar says eight of the mighty angels; as-Sa'di says angels of the utmost strength; Ma'arif al-Qur'an says eight angels. Ad-Dahhak, in at-Tabari, reports both views side by side without choosing. Al-Hasan, in al-Qurtubi, declines to fix the figure at all: Allah knows how many they are, whether eight or eight thousand.",
+            "bn": "আরেক দল বলেন: আটজন ফেরেশতা। তাবারী এ মত ইবন যায়দের বলে উল্লেখ করেন, কুরতুবীও তাঁর থেকে একইভাবে বর্ণনা করেন। বাগাভী সরাসরি অর্থ করেন আটজন ফেরেশতা। মুয়াসসারে আছে, মহান ফেরেশতাদের আটজন। সা'দী বলেন, চরম শক্তিধর ফেরেশতা। মাআরিফুল কুরআনও বলে আটজন ফেরেশতা। তাবারীর বর্ণনায় দাহহাক দুটি মতই পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না। আর কুরতুবীর বর্ণনায় হাসান সংখ্যাটাই নির্দিষ্ট করতে চান না: আল্লাহই জানেন তাঁরা কতজন, আটজন নাকি আট হাজার।"
+          },
+          {
+            "en": "A third line counts in parts of the angels. Ibn Kathir reports ad-Dahhak from Ibn 'Abbas: the Karubiyyun are eight parts, each kind of them equal in measure to mankind, the jinn, the devils and the angels. Al-Qurtubi gives al-Kalbi's tafsir two ways, eight parts out of nine of the angels, and eight parts out of ten, and al-Mawardi from Ibn 'Abbas as eight parts of nine, the Karubiyyun. This article leaves these positions side by side.",
+            "bn": "তৃতীয় এক ধারা গণনা করে ফেরেশতাদের ভাগ ধরে। ইবন কাসীর দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: কারূবিয়্যূন আটটি ভাগ, তাদের প্রতিটি শ্রেণি পরিমাণে মানুষ, জিন, শয়তান ও ফেরেশতাদের সমান। কুরতুবী কালবীর তাফসীর থেকে দুইভাবে আনেন: ফেরেশতাদের নয়টি ভাগের আটটি, আবার দশটি ভাগের আটটি। মাওয়ারদীর সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: নয়টি ভাগের আটটি, আর তারাই কারূবিয়্যূন। এ লেখা মতগুলোকে পাশাপাশিই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Above Whose Heads",
+          "bn": "কাদের মাথার উপরে"
+        },
+        "p": [
+          {
+            "en": "Fawqahum, above them: but above whom? Al-Baghawi says above their heads, meaning the bearers, and al-Qurtubi also gives above their heads. Al-Qurtubi then records two alternatives, each with it is said: the bearers of the Throne are above the angels who stand on the sky's edges, or the Throne is above the people of the Resurrection. He also reports as-Suddi: the bearing angels carry the Throne above them, and none carries the bearers of the Throne except Allah.",
+            "bn": "ফাওকাহুম, তাদের ঊর্ধ্বে। কিন্তু কাদের ঊর্ধ্বে? বাগাভী বলেন, তাদের মাথার উপরে, মানে বহনকারীদের মাথার উপরে। কুরতুবীও বলেন, তাদের মাথার উপরে। তারপর তিনি দুটি বিকল্প মত আনেন, প্রতিটির শুরুতে 'বলা হয়'। এক: আরশ বহনকারীরা থাকবেন কিনারায় দাঁড়ানো ফেরেশতাদের ঊর্ধ্বে। দুই: আরশ থাকবে কিয়ামতের সমবেত মানুষের ঊর্ধ্বে। তিনি সুদ্দীর কথাও বর্ণনা করেন: বহনকারী ফেরেশতারা আরশ বহন করেন নিজেদের ঊর্ধ্বে, আর আরশ বহনকারীদের বহন করেন কেবল আল্লাহ।"
+          },
+          {
+            "en": "Which throne is meant? Ibn Kathir opens the question and closes it with humility. It may be, he says, the great Throne, or it may be a throne set down on the earth on the Day of Resurrection for the deciding of judgement, and Allah knows best what is right. As-Sa'di ties the bearing to a purpose: it is when He comes to decide between His servants and judge among them with His justice, His equity and His grace.",
+            "bn": "কোন আরশের কথা বলা হচ্ছে? ইবন কাসীর প্রশ্নটা তোলেন, আর বিনয়ের সঙ্গে শেষ করেন। তাঁর মতে এটা হতে পারে মহান আরশ, আবার হতে পারে কিয়ামতের দিন বিচার মীমাংসার জন্য পৃথিবীতে স্থাপিত এক আসন। আর সঠিক কোনটি, আল্লাহই ভালো জানেন। সা'দী বহনের সঙ্গে একটা উদ্দেশ্য যুক্ত করেন: এটা তখন, যখন তিনি বান্দাদের মধ্যে ফয়সালা করতে আসবেন, তাঁর ইনসাফ, ন্যায় ও অনুগ্রহ দিয়ে তাদের বিচার করবেন।"
+          },
+          {
+            "en": "On the Throne itself, the sources hold back. Al-Qurtubi notes that the Throne is attributed to Allah as the House is attributed to Him, and the House is not for dwelling in; so too the Throne. Ma'arif al-Qur'an says that what the Throne is, its reality, form and shape, and how the angels carry it, are matters beyond human intellect. The Companions, their pupils and the righteous elders, it says, believed in such matters and did not question them. This article takes no further position on the Throne.",
+            "bn": "আরশ নিয়ে উৎসগুলো সংযত। কুরতুবী বলেন, আরশকে আল্লাহর দিকে সম্পর্কিত করা হয়েছে যেভাবে কাবাঘরকে তাঁর ঘর বলা হয়। অথচ সে ঘর বসবাসের জন্য নয়, আরশও তেমনি। মাআরিফুল কুরআন বলে, আরশ কী, তার হাকীকত, আকার-আকৃতি কেমন, ফেরেশতারা তা কীভাবে বহন করেন, এসব মানুষের বুদ্ধির নাগালের বাইরে। সাহাবায়ে কেরাম, তাঁদের শিষ্যরা আর সালাফে সালেহীন এসব বিষয়ে ঈমান এনেছেন, প্রশ্ন তোলেননি। এ লেখা আরশ নিয়ে এর বেশি কোনো অবস্থান নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Noted, Not Relied On",
+          "bn": "উল্লেখমাত্র, ভিত্তি নয়"
+        },
+        "p": [
+          {
+            "en": "The commentaries gather many reports about the bearers, most without a chain or grading. At-Tabari carries, from Ibn Zayd and from Ibn Ishaq, words they raise to the Prophet ﷺ about how many bear the Throne now and how many on that Day; Ibn Ishaq introduces his with it has reached us. Al-Qurtubi relays the same theme from ath-Tha'labi, and from al-Mawardi through Abu Hurayra. Ma'arif al-Qur'an speaks of it as some of the Prophetic narratives. None of the fetched texts grades these, so they are mentioned here and nothing is built on them.",
+            "bn": "বহনকারীদের নিয়ে তাফসীরগুলোতে অনেক বর্ণনা জমা হয়েছে, বেশিরভাগই সনদ বা মান ছাড়া। তাবারী ইবন যায়দ ও ইবন ইসহাক থেকে এমন কথা আনেন, যা তাঁরা নবী ﷺ-এর দিকে সম্পর্কিত করেন: এখন কতজন আরশ বহন করেন আর সেদিন কতজন করবেন। ইবন ইসহাক শুরুতেই বলেন, আমাদের কাছে পৌঁছেছে। কুরতুবী একই বিষয় সা'লাবী থেকে, আর মাওয়ারদীর সূত্রে আবু হুরায়রা (রাঃ) থেকে আনেন। মাআরিফুল কুরআন একে বলে, কিছু হাদীসের বর্ণনা। সংগৃহীত কোনো লেখায় এগুলোর মান নির্ণয় নেই। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "The same holds for the rest. Ibn Zayd's long account of the bearers at their creation comes with it has reached us and no chain. Reports from al-'Abbas ibn 'Abd al-Muttalib about the bearers' form appear in Ibn Kathir, al-Baghawi and al-Qurtubi; the article on 40:7 discusses that narration and at-Tirmidhi's grading, and also the lines of Umayya ibn Abi as-Salt. Jabir's narration on the size of one bearer, which Ibn Kathir brings here, is treated there too. Four faces, 'Abdullah ibn 'Amr and Maysara are likewise noted only, and no fetched commentary gives a cause of revelation.",
+            "bn": "বাকিগুলোর বেলায়ও একই কথা। বহনকারীদের সৃষ্টির সময় নিয়ে ইবন যায়দ যে দীর্ঘ বিবরণ দেন, তা আসে 'আমাদের কাছে পৌঁছেছে' বলে, কোনো সনদ ছাড়া। বহনকারীদের আকৃতি নিয়ে আব্বাস ইবন আব্দিল মুত্তালিব (রাঃ)-এর বর্ণনা ইবন কাসীর, বাগাভী ও কুরতুবীতে আছে। ৪০:৭-এর লেখায় সে বর্ণনা, তিরমিযীর দেওয়া মান আর উমাইয়া ইবন আবিস সালতের কবিতার চরণ নিয়ে আলোচনা আছে। একজন বহনকারীর আকার নিয়ে জাবির (রাঃ)-এর যে বর্ণনা ইবন কাসীর এখানে আনেন, তার আলোচনাও সেখানে আছে। চারটি চেহারা, আব্দুল্লাহ ইবন আমর (রাঃ) আর মাইসারার বর্ণনাও একইভাবে শুধু উল্লেখ করা হলো। সংগৃহীত কোনো তাফসীর এ আয়াতের শানে নুযূলও উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Scene Set for Judgement",
+          "bn": "বিচারের জন্য সাজানো মঞ্চ"
+        },
+        "p": [
+          {
+            "en": "Read with its neighbours, the verse is a hinge. Before it, the Horn, the crushed mountains and the split sky; after it, every person brought forward with nothing hidden, and the records handed out from 69:19. Between them stands this ordered picture: angels on every side, the Throne borne above. The commentators differ over the edges, the number and the referent of above them. On one thing they agree: the scene is set for the Lord to judge.",
+            "bn": "আশপাশের আয়াতগুলোর সঙ্গে মিলিয়ে পড়লে এ আয়াত এক সংযোগস্থল। আগে সিঙ্গা, চূর্ণ পাহাড় আর ফেটে যাওয়া আকাশ। পরে প্রত্যেক মানুষকে হাজির করা, কোনো কিছু গোপন না থাকা, আর ৬৯:১৯ থেকে আমলনামা হাতে তুলে দেওয়া। মাঝখানে এই সুশৃঙ্খল ছবি: চারদিকে ফেরেশতা, উপরে বহন করা আরশ। কিনারা কী, সংখ্যাটা কী, কাদের ঊর্ধ্বে, এসব নিয়ে তাফসীরকারদের মতভেদ আছে। কিন্তু একটি বিষয়ে তাঁরা একমত: রবের বিচারের জন্যই মঞ্চ সাজানো হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di's picture of the angels on the edges, humbled before their Lord and abased before His greatness, is what a reader can carry most directly. The verse does not invite curiosity about dimensions; it shows creatures of great strength standing in submission. A reader who will be presented in that scene can begin the same posture now: obedience to what is commanded, humility before what is not explained, and readiness for the reckoning that 69:18 announces.",
+            "bn": "কিনারায় দাঁড়ানো ফেরেশতাদের যে ছবি সা'দী আঁকেন, রবের সামনে বিনীত, তাঁর মহিমার সামনে নত, পাঠক এটাই সবচেয়ে সরাসরি নিজের জীবনে নিতে পারেন। আয়াত মাপজোখ নিয়ে কৌতূহল জাগাতে আসেনি। দেখায় প্রবল শক্তিধর সৃষ্টিদের, যারা আনুগত্যে দাঁড়িয়ে আছে। যে পাঠককে এই দৃশ্যেই হাজির করা হবে, সে এখনই সেই ভঙ্গি শুরু করতে পারে। আদেশ মানা, যা ব্যাখ্যা করা হয়নি তার সামনে বিনয়, আর ৬৯:১৮ যে হিসাবের ঘোষণা দেয় তার জন্য প্রস্তুতি।"
+          }
+        ]
+      }
+    ]
+  },
   "69:19": {
     "sections": [
       {
