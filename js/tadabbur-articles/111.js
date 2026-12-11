@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "111:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verb, Said Twice",
+          "bn": "একই ক্রিয়া, দুইবার"
+        },
+        "p": [
+          {
+            "en": "Tabbat yada Abi Lahab wa-tabb: may the hands of Abu Lahab be ruined, and ruined is he. The verse has five Arabic words: tabbat, yada, Abi, Lahab and wa-tabb. The same verb comes twice. First it falls on the hands, yada, a pair of them; then on the man himself. Al-Baghawi defines the noun of the root, at-tabab, as loss and destruction, and Ma'arif al-Qur'an gives the verb's sense as to perish.",
+            "bn": "তাব্বাত ইয়াদা আবী লাহাবিওঁ ওয়া তাব্ব: আবু লাহাবের দুই হাত ধ্বংস হোক, আর ধ্বংস হয়েছে সে নিজেও। আয়াতে আরবি শব্দ পাঁচটি: তাব্বাত, ইয়াদা, আবী, লাহাব আর ওয়া-তাব্ব। একই ক্রিয়া আসে দুইবার। প্রথমবার তা পড়ে হাতের উপর, ইয়াদা মানে এক জোড়া হাত। দ্বিতীয়বার পড়ে লোকটির নিজের উপর। বাগাভী এই ধাতুর বিশেষ্য আত-তাবাবের অর্থ বলেন ক্ষতি আর ধ্বংস। মাআরিফুল কুরআন ক্রিয়াটির অর্থ দেয় বিনাশ হওয়া।"
+          },
+          {
+            "en": "At-Tabari's paraphrase keeps both verbs in the language of loss: the hands of Abu Lahab lost, and he lost. He adds what the hands stand for: what is meant is that his work came to ruin. The Muyassar ties the loss to its cause, his harming the Messenger of Allah ﷺ, and ends: the loss of Abu Lahab has come true. As-Sa'di introduces the man before the words. He was the Prophet's ﷺ uncle, fierce in enmity and harm towards him, with neither religion in him nor any zeal for his own kin.",
+            "bn": "তাবারীর ব্যাখ্যায় দুটি ক্রিয়াই ক্ষতির ভাষায়: আবু লাহাবের দুই হাত ক্ষতিগ্রস্ত হলো, আর ক্ষতিগ্রস্ত হলো সে নিজেও। হাত বলতে কী বোঝানো হয়েছে, তাও তিনি বলে দেন: উদ্দেশ্য হলো, তার আমল বরবাদ হয়ে গেল। মুয়াসসার ক্ষতির কারণটাও জুড়ে দেয়: রাসূলুল্লাহ ﷺ-কে কষ্ট দেওয়ার কারণে সে হতভাগা হলো। তারপর শেষ করে এই বলে: আবু লাহাবের ক্ষতি বাস্তবে ঘটে গেছে। সা'দী শব্দে যাওয়ার আগে লোকটির পরিচয় দেন। সে ছিল নবী ﷺ-এর চাচা, তাঁর প্রতি তীব্র শত্রুতা রাখত, তাঁকে কষ্ট দিত। তার ভেতরে দ্বীনও ছিল না, আত্মীয়ের জন্য টানও ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lost, Failed, Gone Astray",
+          "bn": "হারাল, ব্যর্থ হলো, পথ হারাল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lists what the early authorities said tabbat means, each with a name. Lost, said Qatada; failed, said Ibn 'Abbas; went astray, said 'Ata'; perished, said Sa'id ibn Jubayr. At-Tabari carries Qatada by two chains with the same word, lost, and Ibn Zayd in at-Tabari defines at-tabb outright as khusran, loss. Al-Baghawi joins two of the senses, failed and lost.",
+            "bn": "তাব্বাত শব্দের অর্থ নিয়ে পূর্বসূরিরা কে কী বলেছেন, কুরতুবী নাম ধরে ধরে তার তালিকা দেন। কাতাদা বলেন, ক্ষতিগ্রস্ত হলো। ইবন আব্বাস (রাঃ) বলেন, ব্যর্থ হলো। আতা বলেন, পথ হারাল। সাঈদ ইবন জুবাইর বলেন, ধ্বংস হলো। তাবারী দুটি সনদে কাতাদার একই শব্দ আনেন, ক্ষতিগ্রস্ত হলো। তাবারীর বর্ণনায় ইবন যায়েদ সরাসরি বলেন, তাব্ব মানে খুসরান, ক্ষতি। বাগাভী দুটি অর্থ একসঙ্গে রাখেন: ব্যর্থ হলো, ক্ষতিগ্রস্ত হলো।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic widens the loss from the hands to all they did: lost and failed, and his deeds and his striving went astray. As-Sa'di reads the two verbs as two outcomes: his hands lost and he became wretched, and then, for wa-tabb, he made no profit. The glosses do not compete. Each shows one face of the same ruin. Together they say that nothing this man set his hands to reached the end he wanted.",
+            "bn": "ইবন কাসীরের আরবি ভাষ্যে ক্ষতিটা হাত ছাড়িয়ে তার সব কাজে ছড়িয়ে যায়: ক্ষতিগ্রস্ত হলো, ব্যর্থ হলো, তার আমল আর তার চেষ্টা পথ হারাল। সা'দী দুটি ক্রিয়াকে পড়েন দুটি পরিণতি হিসেবে। প্রথমটিতে তার হাত ক্ষতিগ্রস্ত হলো আর সে হতভাগা হলো। দ্বিতীয়টি, ওয়া-তাব্ব, মানে সে কোনো লাভ পেল না। এসব ব্যাখ্যা একে অন্যের প্রতিদ্বন্দ্বী নয়। প্রতিটি একই ধ্বংসের একেকটি দিক দেখায়। সব মিলিয়ে কথা একটাই: এই লোকটি যে কাজে হাত দিয়েছিল, তার কোনোটিই সে যেখানে পৌঁছাতে চেয়েছিল সেখানে পৌঁছায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Curse and Its Answer",
+          "bn": "বদদোয়া, তারপর তার জবাব"
+        },
+        "p": [
+          {
+            "en": "Why say it twice? Al-Qurtubi and al-Baghawi both report al-Farra': the first is a prayer against him and the second is a report, as one says, may Allah destroy him, and He has done so. At-Tabari records the same view from some of the people of Arabic without naming them, and Ibn Kathir states it in his own words: the first is a supplication against him, the second information about him. At-Tabari's own paraphrase, given before that view, uses the plain past for both verbs, so the prayer reading reaches him as a report from others.",
+            "bn": "একই কথা দুইবার কেন? কুরতুবী আর বাগাভী দুজনেই ফাররার মত উল্লেখ করেন: প্রথমটি তার বিরুদ্ধে বদদোয়া, দ্বিতীয়টি সংবাদ। যেমন কেউ বলে, আল্লাহ তাকে ধ্বংস করুন, আর তিনি তা করেও ফেলেছেন। তাবারী একই মত আনেন কয়েকজন আরবি ভাষাবিদের নামে, তাঁদের নাম বলেন না। ইবন কাসীর মতটি নিজের ভাষায় বলেন: প্রথমটি তার বিরুদ্ধে দোয়া, দ্বিতীয়টি তার সম্পর্কে খবর। তবে তাবারীর নিজের ব্যাখ্যা, যা এই মতের আগে আসে, দুটি ক্রিয়াকেই সাধারণ অতীতকালে রাখে। বদদোয়ার ব্যাখ্যাটি তাই তাঁর কাছে অন্যদের মত হিসেবেই আসে।"
+          },
+          {
+            "en": "A reading supports the split. At-Tabari mentions that in 'Abd Allah's reading the verse runs wa-qad tabb, and he has indeed perished, and the argument he records is that qad marks a report. Al-Baghawi gives the same reading from 'Abd Allah, and al-Qurtubi from 'Abd Allah and Ubayy. Al-A'mash recited it so, at-Tabari and al-Qurtubi note, and the Arabic of Sahih al-Bukhari 4971 ends the same way: thus al-A'mash read it that day. The recited text is wa-tabb.",
+            "bn": "একটি পাঠ এই ভাগকে সমর্থন করে। তাবারী উল্লেখ করেন, আবদুল্লাহ (রাঃ)-এর পাঠে আয়াতটি এভাবে: ওয়া কাদ তাব্ব, আর সে সত্যিই ধ্বংস হয়ে গেছে। তাবারী যে যুক্তিটি তুলে ধরেন তা হলো, কাদ শব্দটি বোঝায় এটি সংবাদ। বাগাভীও এ পাঠ আনেন আবদুল্লাহ (রাঃ) থেকে, আর কুরতুবী আনেন আবদুল্লাহ ও উবাই (রাঃ) থেকে। তাবারী ও কুরতুবী জানান, আ'মাশ এভাবেই পড়তেন। সহীহ বুখারীর ৪৯৭১ নম্বর হাদীসের আরবিও শেষ হয় একই কথায়: সেদিন আ'মাশ এভাবেই পড়েছিলেন। তিলাওয়াতের পাঠে আছে ওয়া-তাব্ব।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains what the pairing does. The first sentence invokes destruction on Abu Lahab; the second declares the result. The prayer, it says, answered the indignation of the Muslims: Abu Lahab had called down ruin on the Prophet ﷺ, and they wished the same to be called down on him. Allah granted that wish and told them in the same breath that the invocation had taken effect. On this reading the five words hold the curse and its fulfilment together, the answer given in the same breath as the prayer.",
+            "bn": "জোড়াটা কী কাজ করছে, মাআরিফুল কুরআন তা বুঝিয়ে বলে। প্রথম বাক্য আবু লাহাবের উপর ধ্বংস কামনা করে, দ্বিতীয়টি ফলাফল ঘোষণা করে। মাআরিফ বলে, এই বদদোয়া ছিল মুসলমানদের ক্ষোভের জবাব। আবু লাহাব নবী ﷺ-এর জন্য ধ্বংস কামনা করেছিল, তাই তাঁদের মনের ইচ্ছা ছিল, তার বিরুদ্ধেও একই বদদোয়া হোক। আল্লাহ সেই ইচ্ছা পূরণ করলেন, আর একই সঙ্গে জানিয়ে দিলেন যে বদদোয়া কার্যকর হয়ে গেছে। এভাবে পড়লে পাঁচটি শব্দের মধ্যেই বদদোয়া আর তার পূর্ণতা একসঙ্গে ধরা আছে। দোয়া আর তার জবাব এসেছে একই নিঃশ্বাসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Hands Come First",
+          "bn": "আগে কেন হাতের কথা"
+        },
+        "p": [
+          {
+            "en": "Why the hands, and not the man alone? Al-Qurtubi's first answer comes from ordinary life: the hands are singled out because most work is done with them. Then, under the words it is said, he takes the hands to mean the man himself, citing bima qaddamat yadaka, for what your hands have sent ahead, which he glosses as yourself; Ma'arif al-Qur'an cites the same phrase at 22:10. This is the way of Arabic, al-Qurtubi says, to name part of a thing for the whole: the hand of time struck him, the hand of calamities and of death.",
+            "bn": "শুধু লোকটির কথা না বলে হাতের কথা কেন? কুরতুবীর প্রথম উত্তর রোজকার জীবন থেকে: মানুষের বেশির ভাগ কাজ হয় হাত দিয়ে, তাই হাতকে আলাদা করে বলা হয়েছে। তারপর 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি অর্থ আনেন: হাত মানে লোকটি নিজেই। প্রমাণ হিসেবে আনেন বিমা কাদ্দামাত ইয়াদাক, তোমার হাত যা আগে পাঠিয়েছে, আর ব্যাখ্যা করেন, অর্থাৎ তুমি নিজে। মাআরিফুল কুরআন একই বাক্যাংশ উল্লেখ করে ২২:১০ আয়াত থেকে। কুরতুবী বলেন, আরবি ভাষার রীতিই হলো অংশের নাম দিয়ে পুরোটাকে বোঝানো। যেমন বলা হয়, কালের হাত তাকে আঘাত করল, বিপদের হাত, মৃত্যুর হাত।"
+          },
+          {
+            "en": "Al-Baghawi sets out three views and does not choose. The first matches al-Qurtubi's second: the verse speaks of the hands but means the whole self, as the Arabs name a part for the whole. The second, under it is said, makes yad an extra word, a sila, as in the hand of time and the hand of calamities. The third takes the hand as wealth and possessions, as one says of a poor man that little is in his hand. So one idiom, the hand of time, serves al-Qurtubi for part and whole, and al-Baghawi for an extra word.",
+            "bn": "বাগাভী তিনটি মত সাজিয়ে দেন, কোনোটিকে বেছে নেন না। প্রথমটি কুরতুবীর দ্বিতীয় মতের সঙ্গে মেলে: আয়াত হাতের কথা বলে, কিন্তু বোঝায় পুরো মানুষটিকে, যেমন আরবরা অংশের নামে পুরোটাকে বোঝায়। দ্বিতীয়টি তিনি আনেন 'বলা হয়' দিয়ে: ইয়াদ শব্দটি এখানে বাড়তি, সিলা। যেমন বলা হয় কালের হাত, বিপদের হাত। তৃতীয় মতে হাত মানে ধন-সম্পদ আর মালিকানা। গরিব লোক সম্পর্কে যেমন বলা হয়, তার হাতে সামান্যই আছে। তাহলে একই কথা, কালের হাত, কুরতুবীর কাছে অংশ দিয়ে পুরোটা বোঝানোর উদাহরণ, আর বাগাভীর কাছে বাড়তি শব্দের উদাহরণ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also relays, through al-Bayhaqi, a report from Ibn 'Abbas that links the word hands to something Abu Lahab said about his own hands. It gives no grading for it, so it is only mentioned here, and nothing is built on it. The explanations above stand without it. On any of them the verse speaks first of what the man did and held, and only then of the man.",
+            "bn": "মাআরিফুল কুরআন বাইহাকীর সূত্রে ইবন আব্বাস (রাঃ) থেকে আরেকটি বর্ণনা আনে, যা হাত শব্দটিকে নিজের হাত নিয়ে আবু লাহাবের বলা এক কথার সঙ্গে জোড়ে। মাআরিফ এর কোনো মান উল্লেখ করেনি, তাই এখানে শুধু এর উল্লেখটুকুই থাকল, এর উপর কিছু দাঁড় করানো হলো না। ওপরের ব্যাখ্যাগুলো এটি ছাড়াই দাঁড়িয়ে থাকে। যে ব্যাখ্যাই ধরা হোক, আয়াত আগে বলে লোকটি কী করেছে আর কী ধরে রেখেছে, তারপর বলে লোকটির কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Kunya, Not a Name",
+          "bn": "নামের বদলে কুনিয়াত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, al-Baghawi and al-Qurtubi give his name as 'Abd al-'Uzza ibn 'Abd al-Muttalib, and the article on 111:3 in this series gives the background to the kunya Abu Lahab, so it is not retold. Al-Qurtubi asks a further question: why does the Qur'an use a kunya for him at all? Some, he says, thought this showed that an idolater may be given a kunya, and he calls that false. Then he gives four reasons, which he attributes to the scholars, for why Allah called him Abu Lahab.",
+            "bn": "ইবন কাসীর, বাগাভী আর কুরতুবী তার নাম বলেন আবদুল উযযা ইবন আবদুল মুত্তালিব। আবু লাহাব কুনিয়াতের পটভূমি এই সিরিজে ১১১:৩ আয়াতের লেখায় আছে, তাই এখানে আর বলা হচ্ছে না। কুরতুবী আরেকটি প্রশ্ন তোলেন: কুরআন আদৌ তার জন্য কুনিয়াত ব্যবহার করল কেন? তিনি বলেন, কেউ কেউ ভেবেছে, এ থেকে প্রমাণ হয় যে মুশরিককে কুনিয়াত দিয়ে ডাকা যায়। কুরতুবী এ ধারণাকে বাতিল বলেন। তারপর আলেমদের বরাতে চারটি কারণ দেন, কেন আল্লাহ তাকে আবু লাহাব বলে উল্লেখ করেছেন।"
+          },
+          {
+            "en": "First, his name was 'Abd al-'Uzza, servant of al-'Uzza, an idol, and Allah never in His Book joined servitude to an idol. Second, he was better known by the kunya than by his name. Third, a name is nobler than a kunya, so Allah lowered him from the nobler to the lesser, since he had to be mentioned; that, al-Qurtubi says, is why Allah calls the prophets by their names. Fourth, Allah meant to make the ascription true by putting him in the Fire, so that he would be its father in fact.",
+            "bn": "প্রথম কারণ: তার নাম ছিল আবদুল উযযা, অর্থাৎ উযযার দাস। উযযা একটি মূর্তি, আর আল্লাহ তাঁর কিতাবে কোথাও দাসত্বকে কোনো মূর্তির সঙ্গে জোড়েননি। দ্বিতীয় কারণ: নামের চেয়ে কুনিয়াতেই সে বেশি পরিচিত ছিল। তৃতীয় কারণ: কুনিয়াতের চেয়ে নাম বেশি মর্যাদার। তার উল্লেখ যখন করতেই হবে, আল্লাহ তাকে বেশি মর্যাদার জায়গা থেকে নামিয়ে কম মর্যাদায় রাখলেন। কুরতুবী বলেন, এ কারণেই আল্লাহ নবীদের ডেকেছেন তাঁদের নাম ধরে। চতুর্থ কারণ: আল্লাহ চেয়েছেন তাকে আগুনে প্রবেশ করিয়ে এই সম্বন্ধকে সত্যি করে দিতে, যাতে সে সত্যিকার অর্থেই আগুনের পিতা হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives two of these in brief: the real name smacked of paganism, and lahab links to the flame of Hell. On how the word was read, al-Baghawi reports that Ibn Kathir, the reader and not the commentator, recited Abi Lahb with the h unvoiced, and al-Qurtubi adds Mujahid, Humayd and Ibn Muhaysin. Both say that no one read dhati lahab in 111:3 that way: there the h is voiced by all, al-Baghawi says, to match the verse-endings, and al-Qurtubi says they kept to the endings of the verses.",
+            "bn": "মাআরিফুল কুরআন এর দুটি কারণ সংক্ষেপে দেয়: আসল নামে পৌত্তলিকতার গন্ধ ছিল, আর লাহাব শব্দের সঙ্গে জাহান্নামের শিখার যোগ আছে। শব্দটির উচ্চারণ নিয়ে বাগাভী জানান, ইবন কাসীর, এখানে তাফসীরকার নন, কারী ইবন কাসীর, পড়তেন আবী লাহব, হা অক্ষরে সাকিন দিয়ে। কুরতুবী এই তালিকায় মুজাহিদ, হুমাইদ আর ইবন মুহাইসিনের নাম যোগ করেন। দুজনেই বলেন, ১১১:৩ আয়াতের যাতা লাহাব কেউ এভাবে পড়েননি। সেখানে সবাই হা-তে যবর দিয়ে পড়েছেন। বাগাভীর কারণ আয়াতের শেষের মিল রক্ষা, আর কুরতুবীও বলেন, তাঁরা আয়াতের শেষগুলোর দিকে খেয়াল রেখেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Accounts of the Occasion",
+          "bn": "নাযিলের উপলক্ষ, চার বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The best-known occasion is the scene on as-Safa after 26:214 came down, which Ibn Kathir gives from al-Bukhari and al-Qurtubi from the two Sahihs in Muslim's wording; it is told in this series under 26:214 and pointed to under 111:2. Al-Bukhari's Sahih also has a short form of the same report, number 4973, which keeps only Abu Lahab's retort to the warning and the revelation that followed. Its fuller form, Sahih al-Bukhari 4971, is quoted in the article on 7:184 in this series, and the wording is left to that page.",
+            "bn": "নাযিলের সবচেয়ে পরিচিত উপলক্ষ হলো ২৬:২১৪ আয়াত নাযিলের পর সাফা পাহাড়ের ঘটনা। ইবন কাসীর এটি আনেন বুখারী থেকে, আর কুরতুবী আনেন দুই সহীহ থেকে, মুসলিমের শব্দে। এই সিরিজে ঘটনাটি বলা হয়েছে ২৬:২১৪ আয়াতের লেখায়, আর ১১১:২ আয়াতের লেখায় তার দিকে ইশারা আছে। সহীহ বুখারীতে একই বর্ণনার একটি ছোট রূপ আছে, ৪৯৭৩ নম্বরে। তাতে শুধু সতর্কবাণীর জবাবে আবু লাহাবের কটুক্তি আর তারপর আয়াত নাযিলের কথাটুকু আছে। এর পূর্ণ রূপ, সহীহ বুখারী ৪৯৭১, এই সিরিজে ৭:১৮৪ আয়াতের লেখায় উদ্ধৃত হয়েছে। হাদীসের শব্দগুলো সেখানেই দেখে নিন।"
+          },
+          {
+            "en": "Al-Qurtubi gives a second account from 'Abd al-Rahman ibn Zayd, which at-Tabari also carries from Ibn Zayd: Abu Lahab asked what he would gain by believing, and cursed a religion that would make him and the Muslims equal; so the verse came down. A third, from 'Abd al-Rahman ibn Kaysan, has him meeting the delegations who came to the Prophet ﷺ and turning them away by calling him a liar and a sorcerer, until the Prophet ﷺ was grieved by it. A fourth, introduced with it is said, has him meaning to throw a stone at the Prophet ﷺ, until Allah stopped him.",
+            "bn": "কুরতুবী দ্বিতীয় বর্ণনা আনেন আবদুর রহমান ইবন যায়েদ থেকে, তাবারীও ইবন যায়েদ থেকে এটি আনেন। তাতে আছে, ঈমান আনলে সে কী পাবে, আবু লাহাব তা জানতে চেয়েছিল। তারপর যে দ্বীন তাকে আর মুসলমানদের সমান করে দেয়, সেই দ্বীনকে সে অভিশাপ দিয়েছিল। তখন আয়াত নাযিল হয়। তৃতীয় বর্ণনা আবদুর রহমান ইবন কাইসান থেকে। নবী ﷺ-এর খোঁজে যেসব প্রতিনিধিদল আসত, আবু লাহাব তাদের সঙ্গে দেখা করে তাঁকে মিথ্যাবাদী আর জাদুকর বলত, আর তারা ফিরে যেত। এতে নবী ﷺ ব্যথিত হয়েছিলেন। চতুর্থ বর্ণনা আসে 'বলা হয়' দিয়ে: সে নবী ﷺ-এর দিকে পাথর ছুঁড়তে চেয়েছিল, আল্লাহ তাকে থামিয়ে দেন।"
+          },
+          {
+            "en": "No grading is given for these three. Ma'arif al-Qur'an puts a stone into the as-Safa scene itself, saying Abu Lahab picked one up to hit him. Al-Qurtubi also relays, with no chain, the account of Tariq ibn 'Abd Allah al-Muharibi, who saw a man calling people at the market of Dhu l-Majaz while another behind him pelted him until his legs bled and calling him a liar; he was told the second man was his uncle Abu Lahab. A similar report from Rabi'a ibn 'Abbad is noted under 111:3.",
+            "bn": "এই তিনটির কোনো মান উল্লেখ করা হয়নি। মাআরিফুল কুরআন সাফার ঘটনাতেই পাথরের কথা আনে: আবু লাহাব তাঁকে মারার জন্য পাথর তুলে নিয়েছিল। কুরতুবী সনদ ছাড়া তারিক ইবন আবদুল্লাহ আল-মুহারিবীর একটি বর্ণনাও আনেন। যুল মাজাযের বাজারে তিনি দেখেছিলেন, এক ব্যক্তি মানুষকে ডাকছেন, আর আরেকজন তাঁর পেছন থেকে তাঁকে লক্ষ্য করে ছুঁড়ে মারছে, এমনকি তাঁর পা থেকে রক্ত ঝরছে, আর বলছে, সে মিথ্যাবাদী। জিজ্ঞেস করে তিনি জানলেন, দ্বিতীয় লোকটি তাঁর চাচা আবু লাহাব। রবীআ ইবন আব্বাদের একই রকম বর্ণনার উল্লেখ আছে ১১১:৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written Before He Was Born",
+          "bn": "জন্মের আগেই লেখা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's third question concerns decree. He relays from Ibn 'Abbas a narration about the creation of the Pen that places this verse among what was written; he gives it no chain or grading, so it is only mentioned here. He then reports that al-Hasan was asked whether the verse was in the Mother of the Book, and whether Abu Lahab was able not to burn in the Fire. Al-Hasan swore that he was not able, and that it was in the Book of Allah before Abu Lahab and his parents were created.",
+            "bn": "কুরতুবীর তৃতীয় আলোচনা তাকদীর নিয়ে। তিনি ইবন আব্বাস (রাঃ) থেকে কলম সৃষ্টির একটি বর্ণনা আনেন, যা এই আয়াতকে লিখে রাখা বিষয়গুলোর মধ্যে রাখে। তিনি এর কোনো সনদ বা মান উল্লেখ করেননি, তাই এখানে শুধু উল্লেখটুকুই থাকল। এরপর তিনি জানান, হাসানকে জিজ্ঞেস করা হয়েছিল, এ আয়াত কি উম্মুল কিতাবে ছিল, আর আবু লাহাবের কি আগুনে না জ্বলার সামর্থ্য ছিল? হাসান কসম করে বললেন, সে সামর্থ্য তার ছিল না। আবু লাহাব আর তার বাবা-মাকে সৃষ্টির আগেই কথাটি আল্লাহর কিতাবে ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi supports this with the hadith of the argument between Adam (AS) and Musa (AS), which he says has passed earlier; it is named here and not quoted. This is al-Qurtubi's discussion, reported as his. It touches the question of how what Allah has written meets what a person chooses, and this article takes no side in it. What the article keeps is narrower: the commentators read the verse as a settled word about one named man, which is exactly why no reader may repeat it over anyone else.",
+            "bn": "কুরতুবী এর পক্ষে আদম (আঃ) ও মূসা (আঃ)-এর বিতর্কের হাদীসটি আনেন, আর বলেন, এর আলোচনা আগেই হয়ে গেছে। এখানে হাদীসটির শুধু নাম নেওয়া হলো, উদ্ধৃতি নয়। আলোচনাটি কুরতুবীর, আর তাঁর আলোচনা হিসেবেই তা তুলে ধরা হলো। আল্লাহর লিখে রাখা আর মানুষের বেছে নেওয়া কীভাবে মেলে, প্রশ্নটি সেদিকে যায়, আর এই লেখা সে প্রশ্নে কোনো পক্ষ নেয় না। এখান থেকে লেখাটি যা নেয় তা আরও সীমিত। তাফসীরকারেরা আয়াতটিকে পড়েন নাম ধরে বলা একজন মানুষ সম্পর্কে চূড়ান্ত কথা হিসেবে। ঠিক এ কারণেই কোনো পাঠক অন্য কারও উপর এ কথা আওড়াতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruin That Came to Pass",
+          "bn": "যে ধ্বংস সত্যি হলো"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, having said that wa-tabb announced the prayer had taken effect, gives an account of his end and names its source as Bayan ul-Qur'an, from Ruh. Seven days after the battle of Badr, it says, he fell ill with plague; people avoided him for fear of contagion and kept him in a house apart, where he died. His body lay untouched for three days, until people taunted his sons; labourers were hired, who pushed the body into a pit with a stick and covered it with stones.",
+            "bn": "মাআরিফুল কুরআন বলেছে, ওয়া-তাব্ব জানিয়ে দিয়েছে যে বদদোয়া কার্যকর হয়েছে। এরপর সে তার মৃত্যুর একটি বিবরণ দেয়, সূত্র হিসেবে লেখে: বয়ানুল কুরআন, রূহ থেকে। মাআরিফ বলে, বদর যুদ্ধের ৭ দিন পর সে প্লেগে আক্রান্ত হয়। ছোঁয়াচে রোগের ভয়ে লোকেরা তাকে এড়িয়ে চলত, তাকে আলাদা এক ঘরে রেখে দিয়েছিল, আর সেখানেই সে মারা যায়। ৩ দিন তার লাশ কেউ ছোঁয়নি। শেষে লোকেরা তার ছেলেদের খোঁটা দিতে লাগল। তখন মজুর ভাড়া করা হলো। তারা লাঠি দিয়ে লাশটি একটি গর্তে ঠেলে ফেলে পাথর দিয়ে ঢেকে দিল।"
+          },
+          {
+            "en": "This is Ma'arif's report, given with the source it names and no grading, and it is told here once. It describes one man's end as a commentator records it. It licenses nothing against any living person or community, and it gives no ground for any statement about his descendants, his relatives, or any family or clan today, the Prophet's ﷺ own clan included. The ruin the verse names is the ruin of one man's work against the message, and the Qur'an named him; no reader is given the right to pronounce it over anyone else.",
+            "bn": "এটি মাআরিফের বর্ণনা। যে সূত্রের নাম মাআরিফ নিয়েছে তা সহ এখানে দেওয়া হলো, কোনো মান উল্লেখ ছাড়া, আর একবারই বলা হলো। এতে একজন মানুষের পরিণতির কথা আছে, যেমনটা একজন তাফসীরকার লিখে রেখেছেন। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ বর্ণনা কিছুরই অনুমতি দেয় না। তার বংশধর, আত্মীয়স্বজন, কিংবা আজকের কোনো পরিবার বা গোত্র, এমনকি নবী ﷺ-এর নিজের গোত্র সম্পর্কেও কোনো কথা বলার ভিত্তি এতে নেই। আয়াত যে ধ্বংসের কথা বলে, তা বার্তার বিরুদ্ধে একজন মানুষের সব চেষ্টার ধ্বংস। তার নাম নিয়েছে কুরআন। অন্য কারও উপর সে রায় দেওয়ার অধিকার কোনো পাঠককে দেওয়া হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "111:2": {
     "sections": [
       {

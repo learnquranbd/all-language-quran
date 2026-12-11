@@ -58433,6 +58433,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What lasts is what is joined to the truth the Prophet ﷺ brought, not sons or fame; whoever hates that truth is the one cut off.",
     "lessonBn": "যা টিকে থাকে, তা নবী ﷺ-এর আনা সত্যের সঙ্গে জোড়া, সন্তান বা খ্যাতি নয়। যে ওই সত্যকে ঘৃণা করে, কাটা পড়েছে সে-ই।"
+  },
+  "111:1": {
+    "reflectionEn": "Tabbat yada Abi Lahab wa-tabb: may the hands of Abu Lahab be ruined, and ruined is he. The verse begins with the hands. They are what a person grasps with, builds with, strikes with and holds out to receive. The man it names stood very close to the Prophet ﷺ by blood, and he turned that nearness against him; the verse says his hands came away with nothing. It speaks of that man alone, and it hands me no verdict on anyone living, his family or any other. It turns my eyes to my own hands instead. What have they held this week, what have they built, and whom have they pushed away? Will there be anything in them when it counts?",
+    "reflectionBn": "তাব্বাত ইয়াদা আবী লাহাবিওঁ ওয়া তাব্ব: আবু লাহাবের দুই হাত ধ্বংস হোক, আর ধ্বংস হয়েছে সে নিজেও। আয়াত শুরু হয় হাত দিয়ে। মানুষ হাতেই আঁকড়ে ধরে, হাতেই গড়ে, হাতেই আঘাত করে, আবার হাত পেতেই নেয়। যে লোকটির নাম এখানে এসেছে, রক্তের সম্পর্কে সে নবী ﷺ-এর খুব কাছের মানুষ ছিল। সেই নৈকট্যকেই সে তাঁর বিরুদ্ধে কাজে লাগিয়েছিল। আয়াত জানায়, শেষে তার হাত খালি। কথাটা শুধু সেই লোকটির। জীবিত কারও ব্যাপারে, তার পরিবার বা অন্য কারও ব্যাপারে, আয়াত আমার হাতে কোনো রায় তুলে দেয় না। বরং আমার চোখ ফিরিয়ে দেয় আমার নিজের হাতের দিকে। এ সপ্তাহে এই হাত কী ধরেছে, কী গড়েছে, কাকে ঠেলে সরিয়েছে? যখন সত্যিই দরকার হবে, তখন এতে কিছু থাকবে তো?",
+    "pointsEn": [
+      "What have my hands built this week that I would want to show Allah, and what have they done that I would rather hide?",
+      "Is there someone close to me by family whom I have worked against instead of standing beside?",
+      "Where am I spending real effort on something that, on the last day, will leave my hands empty?",
+      "When a reminder reaches me through someone I think I know too well to learn from, do I hear it or brush it off?",
+      "When I read a verse that names a man of the past, do I look for him in others, or for his habits in myself?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার হাত এমন কী গড়েছে যা আল্লাহকে দেখাতে চাইব, আর এমন কী করেছে যা লুকাতে পারলে বাঁচি?",
+      "পরিবারের এমন কেউ কি আছে, যার পাশে দাঁড়ানোর বদলে আমি তার বিরুদ্ধে কাজ করেছি?",
+      "কোন কাজে আমি সত্যিকারের খাটুনি ঢালছি, যা শেষ দিনে আমার হাত খালি রেখে দেবে?",
+      "যাকে আমি এত ভালো চিনি যে তার কাছে শেখার কিছু নেই ভাবি, তার মুখে উপদেশ এলে আমি কি শুনি, নাকি উড়িয়ে দিই?",
+      "অতীতের কোনো লোকের নাম যে আয়াতে আসে, তা পড়ে আমি কি অন্যদের মধ্যে তাকে খুঁজি, নাকি নিজের ভেতরে তার স্বভাব খুঁজি?"
+    ],
+    "lessonEn": "Look at what your own hands are doing and gathering; nearness, name and effort spent against the truth come to nothing, and the verse licenses no judgement on anyone living.",
+    "lessonBn": "নিজের হাত কী করছে আর কী জমাচ্ছে, সেদিকে তাকান। সত্যের বিরুদ্ধে খরচ করা নৈকট্য, নাম আর খাটুনি শেষে শূন্য হয়ে যায়। আর এ আয়াত জীবিত কারও ব্যাপারে রায় দেওয়ার কোনো অনুমতি দেয় না।"
   }
 };
 
