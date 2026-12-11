@@ -2347,6 +2347,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words Naming a Day",
+          "bn": "নয় শব্দে একটি দিনের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Yawma la yughni 'anhum kayduhum shay'an wa la hum yunsarun: the Day their plot will not avail them at all, nor will they be helped. In Arabic it is nine words, and it does not open a new sentence. Its first word, yawma, leans back on 52:45, where the Prophet ﷺ is told: so leave them until they meet their Day in which they are struck senseless. That verse promised a Day. This one says what the Day will be like, by naming two things that will be missing on it.",
+            "bn": "ইয়াওমা লা ইউগনী আনহুম কাইদুহুম শাইআন ওয়া লা হুম ইউনসারূন: সেদিন তাদের চক্রান্ত তাদের কোনো কাজে আসবে না, আর তারা সাহায্যও পাবে না। আরবিতে আয়াতটি নয়টি শব্দের, আর এটি নতুন কোনো বাক্য শুরু করে না। এর প্রথম শব্দ ইয়াওমা, অর্থাৎ দিন, ভর দিয়ে আছে ৫২:৪৫-এর উপর, যেখানে নবী ﷺ-কে বলা হয়েছে: তাদের ছেড়ে দাও, যতক্ষণ না তারা তাদের সেই দিনের সাক্ষাৎ পায়, যেদিন তারা বজ্রাহত হবে। সে আয়াত একটি দিনের কথা দিয়েছিল। এ আয়াত বলে দিনটা কেমন হবে, আর বলে দুটি জিনিসের নাম ধরে, যা সেদিন থাকবে না।"
+          },
+          {
+            "en": "It comes at the close of a long run of questions. From 52:30 the surah presses the deniers with one 'or' after another: or do they say he is a poet, or have they the unseen, or do they intend a plot, or have they a god other than Allah. Then 52:44 shows a mind so settled that no sign would move it, and 52:45 turns away from argument altogether, to a Day. This verse is the first thing the surah says about that Day.",
+            "bn": "আয়াতটি আসে একটানা অনেকগুলো প্রশ্নের শেষে। ৫২:৩০ থেকে সূরাটি অস্বীকারকারীদের সামনে একের পর এক 'নাকি' রাখে: নাকি তারা বলে, সে একজন কবি? নাকি তাদের কাছে অদৃশ্যের জ্ঞান আছে? নাকি তারা চক্রান্ত করতে চায়? নাকি আল্লাহ ছাড়া তাদের অন্য কোনো ইলাহ আছে? তারপর ৫২:৪৪ দেখায় এমন এক মন, যা এতটাই স্থির হয়ে বসে আছে যে কোনো নিদর্শন তাকে নড়াতে পারে না। ৫২:৪৫ তর্ক পুরোপুরি ছেড়ে একটি দিনের দিকে ফেরে। সেই দিন সম্পর্কে সূরার প্রথম কথাটিই এ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Day Explaining Another",
+          "bn": "এক দিনের ব্যাখ্যায় আরেক দিন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the two verses as one statement. By the Day their plot avails them nothing, he says, Allah means the Day of Resurrection: having said 'until they meet their Day in which they are struck senseless', He then made clear which day that is. At-Tabari calls the second Day a tarjama of the first, a rendering that explains it. The repetition does real work. The first mention says only that they will meet the Day; the second says what they will find when they do.",
+            "bn": "তাবারী দুটি আয়াতকে একটি কথা হিসেবে পড়েন। তিনি বলেন, যেদিন তাদের চক্রান্ত কোনো কাজে আসবে না, সে দিন বলতে আল্লাহ কিয়ামতের দিন বোঝাচ্ছেন। 'যতক্ষণ না তারা তাদের সেই দিনের সাক্ষাৎ পায়, যেদিন তারা বজ্রাহত হবে' বলার পর আল্লাহ স্পষ্ট করে দিলেন সেটা কোন দিন। তাবারী দ্বিতীয় 'দিন'-কে বলেন প্রথমটির তারজামা, অর্থাৎ এমন এক ভাষ্য যা প্রথমটিকে খুলে বলে। এই পুনরাবৃত্তি অকারণ নয়। প্রথমবার শুধু জানানো হয়, দিনটির সঙ্গে তাদের দেখা হবে। দ্বিতীয়বার জানানো হয়, দেখা হলে তারা সেখানে কী পাবে।"
+          },
+          {
+            "en": "Al-Qurtubi makes the same link in a grammarian's terms. Yawma is in the accusative, he says, as a badal, a substitute, for yawmahum alladhi fihi yus'aqun, their Day in which they are struck senseless, in the verse before. The substitute stands in the place of the phrase it follows and points at the same thing. On either account, at-Tabari's or al-Qurtubi's, 52:46 brings no second day into the passage. It tells the listener what the Day already promised will hold, and what it will not.",
+            "bn": "কুরতুবী একই যোগসূত্র দেখান ব্যাকরণের ভাষায়। তাঁর কথায়, ইয়াওমা শব্দটি নসব অবস্থায় আছে, কারণ এটি বদল, অর্থাৎ বিকল্প। আগের আয়াতের 'ইয়াওমাহুমুল্লাযী ফীহি ইউসআকূন', তাদের সেই দিন যেদিন তারা বজ্রাহত হবে, তার জায়গায় এটি বসেছে। বিকল্প শব্দটি আগের শব্দের জায়গা নেয় এবং একই জিনিসের দিকে ইঙ্গিত করে। তাবারীর ব্যাখ্যা ধরুন বা কুরতুবীর, ৫২:৪৬ এখানে নতুন কোনো দিন আনে না। যে দিনের কথা আগেই দেওয়া হয়েছে, সেদিন কী থাকবে আর কী থাকবে না, শ্রোতাকে শুধু সেটাই জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Resurrection or the Day of Death",
+          "bn": "কিয়ামত, নাকি মৃত্যুর দিন"
+        },
+        "p": [
+          {
+            "en": "Which day is it? Three of the commentators fetched for this verse name the Day of Resurrection. At-Tabari says so in as many words. Ibn Kathir writes that the plotting and scheming they used in this world will not avail them anything on the Day of Resurrection, and the abridged English of his tafsir reads the Day of 52:45 the same way. As-Sa'di sets this world, where a plot may carry them a little while, against the Day of Resurrection, when it fades away.",
+            "bn": "দিনটি কোন দিন? এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার তিনটি স্পষ্ট করে বলে কিয়ামতের দিন। তাবারী কথাটা সরাসরিই বলেন। ইবন কাসীর লেখেন, দুনিয়ায় তারা যে চক্রান্ত আর ফন্দি কাজে লাগিয়েছিল, কিয়ামতের দিন তা তাদের কোনো কাজে আসবে না। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও ৫২:৪৫-এর দিনটিকে একইভাবে পড়ে। সা'দী দুটোকে পাশাপাশি রাখেন। দুনিয়ায় চক্রান্ত হয়তো কিছুদিন তাদের টিকিয়ে রাখে, আর কিয়ামতের দিন সেটা মিলিয়ে যায়।"
+          },
+          {
+            "en": "Al-Baghawi reads it differently. Their plot will not benefit them yawm al-mawt, he writes, on the day of death, and no preventer will keep the punishment from them. On his reading, the Day is the hour each denier leaves this world, when whatever he had arranged stays behind with it. The Muyassar does not choose between them. It says only fi dhalika l-yawm, on that Day, and leaves the Day as unnamed as the verse leaves it.",
+            "bn": "বাগাভী ভিন্নভাবে পড়েন। তিনি লেখেন, ইয়াওমাল মাওত, অর্থাৎ মৃত্যুর দিন তাদের চক্রান্ত তাদের কোনো উপকারে আসবে না, আর কোনো বাধাদানকারী তাদের থেকে আযাব ঠেকাতে পারবে না। তাঁর পাঠে দিনটি হলো সেই সময়, যখন প্রত্যেক অস্বীকারকারী দুনিয়া ছেড়ে যায়, আর তার সাজানো সবকিছু দুনিয়াতেই পড়ে থাকে। মুয়াসসার কোনো একটিকে বেছে নেয় না। শুধু বলে, ফী যালিকাল ইয়াওম, সেই দিনে। আয়াত যেমন দিনটির নাম বলেনি, মুয়াসসারও তেমনি নাম না বলে রেখে দেয়।"
+          },
+          {
+            "en": "Both readings are in the sources, and this article does not settle between them. They share more than divides them. On either one, the Day comes to the deniers rather than being chosen by them. On either one, the plot that served them in this world is left behind, and no helper appears to stand in its place. The difference is whether the scene is the end of one person's life or the end of every life together.",
+            "bn": "দুটো পাঠই সূত্রে আছে, আর এ লেখা এর কোনোটির পক্ষে রায় দেয় না। দুই পাঠে মিলের জায়গাই বেশি। যেটাই ধরুন, দিনটি অস্বীকারকারীদের কাছে আসে, তারা নিজেরা দিনটি বেছে নেয় না। যেটাই ধরুন, দুনিয়ায় যে চক্রান্ত তাদের কাজে লেগেছিল, তা পেছনে পড়ে থাকে, আর তার জায়গা নিতে কোনো সাহায্যকারী আসে না। পার্থক্য শুধু এখানে: দৃশ্যটা কি একজন মানুষের জীবনের শেষ, নাকি সব জীবনের একসঙ্গে শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Schemes Laid Against the Messenger",
+          "bn": "রাসূলের বিরুদ্ধে পাতা ফাঁদ"
+        },
+        "p": [
+          {
+            "en": "Kayduhum, their plot. Al-Qurtubi names what it was: ma kadu bihi an-Nabi ﷺ fi d-dunya, what they plotted against the Prophet ﷺ in this world. Ibn Kathir pairs two words for it, their kayd and their makr, the plotting and the scheming they put to use in this world. At-Tabari glosses it with the single word makr. Al-Qurtubi and Ibn Kathir agree on where it was made. It was laid here, in the life the deniers lived alongside the Prophet ﷺ, and the verse follows it to a place where it no longer works.",
+            "bn": "কাইদুহুম, তাদের চক্রান্ত। কুরতুবী বলে দেন চক্রান্তটা কী ছিল: মা কাদূ বিহিন নাবিয়্যা ﷺ ফিদ দুনইয়া, দুনিয়ায় নবী ﷺ-এর বিরুদ্ধে তারা যে চক্রান্ত করেছিল। ইবন কাসীর এর জন্য দুটি শব্দ পাশাপাশি রাখেন, কাইদ আর মাকর: দুনিয়ায় তারা যে চক্রান্ত আর ফন্দি কাজে লাগিয়েছিল। তাবারী এর ব্যাখ্যা দেন এক শব্দে, মাকর। চক্রান্ত কোথায় তৈরি হয়েছিল, তা নিয়ে কুরতুবী আর ইবন কাসীর একমত। তৈরি হয়েছিল এখানেই, নবী ﷺ-এর সময়ে অস্বীকারকারীদের জীবনে। আয়াত সেটাকে অনুসরণ করে এমন এক জায়গায় নিয়ে যায়, যেখানে সেটা আর কাজ করে না।"
+          },
+          {
+            "en": "The same word has already appeared in the passage. Earlier, 52:42 asked: or do they intend a plot? Then the disbelievers, they are the ones plotted against. That verse needs its own treatment and is not opened here. It is enough to notice that the word returns, now with a possessive attached. It is no longer a plot in general that the verse speaks of, but their plot, the plot they actually made, carried forward to the Day where its worth is shown.",
+            "bn": "এই শব্দটি অংশটিতে আগেও এসেছে। এর আগে ৫২:৪২ প্রশ্ন করেছিল: নাকি তারা চক্রান্ত করতে চায়? তাহলে কাফিররাই চক্রান্তের শিকার হবে। সে আয়াতের আলোচনা আলাদা, এখানে তা খোলা হচ্ছে না। শুধু এটুকু লক্ষ করার মতো যে শব্দটি ফিরে এসেছে, এবার সঙ্গে 'তাদের' জুড়ে। আয়াত এখন আর সাধারণ কোনো চক্রান্তের কথা বলছে না। বলছে তাদের চক্রান্তের কথা, যেটা তারা সত্যিই করেছিল, আর সেটাকে টেনে নিয়ে যাচ্ছে সেই দিনে, যেদিন তার আসল দাম দেখা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither a Little Nor Much",
+          "bn": "কমও না, বেশিও না"
+        },
+        "p": [
+          {
+            "en": "La yughni 'anhum, it will not avail them. The commentators gloss the verb three ways. Ibn Kathir uses two of them: la yanfa'uhum, it will not benefit them, and la yujdi 'anhum, it will be of no use to them. Al-Baghawi has the first. At-Tabari and the Muyassar use la yadfa', it will not push away: their plot will turn back nothing of Allah's punishment from them. Benefit, use, defence. Each gloss closes a different door, and the verse closes them all with one verb.",
+            "bn": "লা ইউগনী আনহুম, তাদের কোনো কাজে আসবে না। তাফসীরকারেরা ক্রিয়াটির ব্যাখ্যা দেন তিনটি শব্দে। ইবন কাসীর দুটি ব্যবহার করেন: লা ইয়ানফাউহুম, তাদের উপকার করবে না, আর লা ইউজদী আনহুম, তাদের কোনো কাজে লাগবে না। বাগাভী প্রথমটি নেন। তাবারী আর মুয়াসসার বলেন লা ইয়াদফা, ঠেকাবে না: তাদের চক্রান্ত আল্লাহর আযাবের কিছুই তাদের থেকে সরাতে পারবে না। উপকার, কাজে লাগা, ঠেকানো। প্রতিটি ব্যাখ্যা আলাদা একটা দরজা বন্ধ করে, আর আয়াত একটিমাত্র ক্রিয়া দিয়ে সবগুলো বন্ধ করে দেয়।"
+          },
+          {
+            "en": "Shay'an, anything, closes the clause, and as-Sa'di draws out its reach: la qalilan wa la kathiran, neither a little nor much. A plot that failed in part would still leave something to show for it. This one leaves nothing; there is no partial return to be had from it. The abridged English of Ibn Kathir puts it the same way, saying that their deceit and plots they planned in this life shall not help them in the least.",
+            "bn": "শাইআন, কিছুই, শব্দটি দিয়ে বাক্যাংশটি শেষ হয়, আর সা'দী এর বিস্তার খুলে দেখান: লা কালীলান ওয়া লা কাসীরান, কমও না, বেশিও না। কোনো চক্রান্ত আংশিক ব্যর্থ হলেও হাতে কিছু না কিছু থাকে। এখানে কিছুই থাকে না, আংশিক লাভের কোনো সুযোগ নেই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একই কথা বলে: দুনিয়ার জীবনে তারা যে প্রতারণা আর চক্রান্ত করেছিল, তা তাদের সামান্যতম সাহায্যও করবে না।"
+          },
+          {
+            "en": "As-Sa'di then sets the two worlds side by side. In this world, he says, a plot may be found among them by which they live for a short time, ya'ishuna bihi zamanan qalilan. On the Day of Resurrection their plot yadmahillu, wastes away, and their efforts tabtulu, come to nothing. His point is not that scheming never works. It does work, here, for a little while. The verse speaks of the Day when that little while is over.",
+            "bn": "এরপর সা'দী দুই জগৎকে পাশাপাশি রাখেন। তিনি বলেন, দুনিয়ায় তাদের মধ্যে এমন চক্রান্ত থাকতে পারে, যার জোরে তারা অল্প কিছুকাল টিকে থাকে, ইয়াঈশূনা বিহী যামানান কালীলা। কিয়ামতের দিন তাদের চক্রান্ত ইয়াদমাহিল্লু, ক্ষয়ে মিলিয়ে যায়, আর তাদের সব চেষ্টা তাবতুলু, নিষ্ফল হয়ে যায়। তাঁর কথা এই নয় যে ফন্দি কখনো কাজ করে না। করে, এখানে, অল্প কিছুদিনের জন্য। আয়াত কথা বলছে সেই দিনের, যেদিন সেই অল্প কিছুদিন ফুরিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Helper, No Avenger",
+          "bn": "সাহায্যকারী নেই, প্রতিশোধ নেওয়ারও কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Wa la hum yunsarun, nor will they be helped. The verb is passive, so the clause is not about what they can do but about what nobody will do for them. At-Tabari spells out what that help would have been. No helper will come to their aid, he says, fa-yastaqida lahum, and so take revenge for them on those who punished them and laid the penalty on them. On his reading, the missing help is the ally who would settle the score for them afterwards.",
+            "bn": "ওয়া লা হুম ইউনসারূন, আর তারা সাহায্যও পাবে না। ক্রিয়াটি কর্মবাচ্যে, তাই বাক্যাংশটি তারা কী করতে পারবে তা নিয়ে নয়, বরং কেউ তাদের জন্য কী করবে না তা নিয়ে। সেই সাহায্যটা কেমন হতো, তাবারী তা খুলে বলেন। তাঁর কথায়, কোনো সাহায্যকারী তাদের পাশে দাঁড়াবে না, ফা-ইয়াসতাকীদা লাহুম, যে তাদের হয়ে প্রতিশোধ নেবে তাদের কাছ থেকে, যারা তাদের আযাব দিয়েছে ও সাজা দিয়েছে। তাঁর পাঠে যে সাহায্য থাকবে না, তা হলো এমন মিত্র, যে পরে তাদের হয়ে হিসাব চুকিয়ে দিত।"
+          },
+          {
+            "en": "Al-Qurtubi adds two words, min Allah: they will not be helped against Allah. The Muyassar says no helper will help them against Allah's punishment, and as-Sa'di that they will find no help against Allah's punishment. Al-Baghawi, on his day-of-death reading, says no preventer will keep the punishment from them. These are shades of one meaning: protection before the punishment lands, or redress after it. None of the readings leaves a helper standing.",
+            "bn": "কুরতুবী দুটি শব্দ যোগ করেন, মিনাল্লাহ: আল্লাহর বিরুদ্ধে তারা কোনো সাহায্য পাবে না। মুয়াসসার বলে, আল্লাহর আযাব থেকে বাঁচাতে কোনো সাহায্যকারী তাদের সাহায্য করবে না। সা'দীও বলেন, আল্লাহর আযাবের বিরুদ্ধে তারা কোনো সাহায্য পাবে না। বাগাভী, মৃত্যুর দিন ধরে নিয়ে, বলেন কোনো বাধাদানকারী তাদের থেকে আযাব ঠেকাতে পারবে না। এগুলো একই অর্থের নানা রং। কেউ বলছেন আযাব নেমে আসার আগে রক্ষা, কেউ বলছেন পরে প্রতিকার। কোনো পাঠেই একজন সাহায্যকারীও টিকে থাকে না।"
+          },
+          {
+            "en": "So the verse names two losses. The first clause takes away what they had built for themselves; the second takes away whoever they hoped would stand with them. Someone facing a reckoning tends to reach for one or the other, his own cleverness or his own people. The verse names both and closes both, on the Day that 52:45 promised. What it leaves unsaid is that the only help that would count is help from the One they had opposed.",
+            "bn": "তাহলে আয়াত দুটি ক্ষতির কথা বলে। প্রথম বাক্যাংশ কেড়ে নেয় যা তারা নিজেরা গড়ে তুলেছিল। দ্বিতীয়টি কেড়ে নেয় তাদের, যাদের পাশে পাওয়ার আশা তারা করেছিল। হিসাবের মুখোমুখি হলে মানুষ সাধারণত এ দুটোর একটির দিকে হাত বাড়ায়: নিজের চালাকি, নয়তো নিজের লোকজন। আয়াত দুটোরই নাম নেয়, আর ৫২:৪৫-এ যে দিনের কথা দেওয়া হয়েছিল, সেদিন দুটোই বন্ধ করে দেয়। মুখে না বলেও আয়াত বুঝিয়ে দেয়, সেদিন কাজে আসত কেবল তাঁরই সাহায্য, যাঁর বিরোধিতা তারা করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations, and the Verse After",
+          "bn": "বর্ণনার খোঁজ, আর পরের আয়াত"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it, and none gives an occasion of revelation for it, so the verse is read here from its place in the passage. Ibn Kathir's abridged English for this group of verses does carry narrations, but they belong to 52:48 and 52:49, on glorifying Allah on rising and at the setting of the stars. They are not attached to this verse and are not used for it.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটি এর সঙ্গে কোনো হাদীস যুক্ত করে না, আর কোনোটি এর নাযিলের প্রেক্ষাপটও বলে না। তাই এখানে আয়াতটি পড়া হচ্ছে অংশটির ভেতরে তার অবস্থান থেকে। আয়াতগুলোর এই দলের জন্য ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে কিছু বর্ণনা আছে বটে, তবে সেগুলো ৫২:৪৮ ও ৫২:৪৯-এর, ওঠার সময় এবং তারা অস্ত যাওয়ার সময় আল্লাহর তাসবীহ নিয়ে। সেগুলো এ আয়াতের সঙ্গে যুক্ত নয়, তাই এখানে ব্যবহার করা হয়নি।"
+          },
+          {
+            "en": "The next verse, 52:47, says that for those who do wrong there is a punishment before that, and is not treated here. Two of the sources point the way. A footnote by Muhammad Taqi Usmani in Ma'arif al-Qur'an takes it as punishments met in this world, such as famines and the defeat at Badr. Ibn Kathir cites 32:21 beside it, on tasting a nearer punishment before the greater punishment. After that, 52:48 turns to the Prophet ﷺ with the command to be patient.",
+            "bn": "পরের আয়াত ৫২:৪৭ বলে, যারা যুলুম করে তাদের জন্য এর আগেও আযাব আছে। সে আয়াতের আলোচনা এখানে নয়, তবে দুটি সূত্র পথ দেখায়। মাআরিফুল কুরআনে মুহাম্মাদ তাকী উসমানীর এক টীকা একে দুনিয়াতেই পাওয়া শাস্তি হিসেবে পড়ে, যেমন দুর্ভিক্ষ আর বদরের পরাজয়। ইবন কাসীর এর পাশে ৩২:২১ উল্লেখ করেন, বড় আযাবের আগে নিকটতর আযাবের স্বাদ নিয়ে। এরপর ৫২:৪৮ নবী ﷺ-এর দিকে ফেরে সবরের নির্দেশ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Am Leaning On",
+          "bn": "আমি কিসের উপর ভর দিয়ে আছি"
+        },
+        "p": [
+          {
+            "en": "First, a plain word on what this verse does not do. It describes the deniers who schemed against the Prophet ﷺ, and what their scheming will be worth on the Day it names. It describes them and licenses nothing against any person or community living today. It hands no reader a verdict on a neighbour, a rival or an opponent. Its use for a reader now is as a warning to oneself, about what one is relying on.",
+            "bn": "আগে একটা কথা সোজাসুজি বলে রাখা দরকার, এ আয়াত কী করে না। আয়াতটি বর্ণনা দেয় সেই অস্বীকারকারীদের, যারা নবী ﷺ-এর বিরুদ্ধে চক্রান্ত করেছিল, আর বলে যে দিনের কথা এখানে এসেছে, সেদিন তাদের চক্রান্তের দাম কী হবে। এটুকুই তার বর্ণনা। আজ বেঁচে থাকা কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা বিরোধী কারও উপর রায় দেওয়ার অধিকারও কোনো পাঠককে দেয় না। আজকের পাঠকের জন্য এর কাজ হলো নিজেকে সতর্ক করা: আমি কিসের উপর ভরসা করে আছি।"
+          },
+          {
+            "en": "The question it leaves is plain. What am I relying on that only works in this world? A plan that depends on nobody noticing. A habit of getting my way through pressure or cleverness. A friend I expect to cover for me. As-Sa'di is honest about such things: they can keep a person going for a while. The verse does not deny the while. It asks what happens when the while is over and nothing I arranged comes with me.",
+            "bn": "প্রশ্নটা সহজ। আমি এমন কিসের উপর ভরসা করছি, যা শুধু এই দুনিয়াতেই কাজ করে? এমন কোনো পরিকল্পনা, যা টিকে আছে কেউ খেয়াল করবে না এই ভরসায়। চাপ দিয়ে বা চালাকি করে নিজের কাজ আদায়ের অভ্যাস। এমন কোনো বন্ধু, যে আমার দোষ ঢেকে দেবে বলে আশা করি। সা'দী এসব নিয়ে খোলাখুলি কথা বলেন: এগুলো কিছুদিন মানুষকে টিকিয়ে রাখতে পারে। আয়াত সেই কিছুদিনকে অস্বীকার করে না। শুধু জিজ্ঞেস করে, কিছুদিন ফুরিয়ে গেলে কী হবে, যখন আমার সাজানো কিছুই আমার সঙ্গে যাবে না।"
+          },
+          {
+            "en": "If the help that will be missing on that Day is help against Allah, then the only safety worth seeking is with Him, and the time to seek it is now. What is built against the truth may stand for a while, and the people who built it may look secure. The hope this verse leaves is to have built nothing that needs its scheming to succeed, and to meet the Day leaning on nothing but Him.",
+            "bn": "সেদিন যে সাহায্য থাকবে না, তা যদি হয় আল্লাহর বিরুদ্ধে সাহায্য, তাহলে নিরাপত্তা খোঁজার জায়গা একটাই, তিনি নিজে। আর খোঁজার সময় এখনই। সত্যের বিরুদ্ধে যা গড়া হয়, তা কিছুকাল দাঁড়িয়ে থাকতে পারে, আর যারা গড়ে, তাদের নিশ্চিন্তও দেখাতে পারে। এ আয়াত যে আশা রেখে যায় তা হলো, এমন কিছু না গড়া, যার টিকে থাকা কোনো চক্রান্তের সফলতার উপর নির্ভর করে। আর সেই দিনের মুখোমুখি হওয়া শুধু তাঁরই উপর ভর দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "52:48": {
     "sections": [
       {

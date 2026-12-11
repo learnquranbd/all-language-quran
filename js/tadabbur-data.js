@@ -54489,6 +54489,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Meet the Qur'an as Allah describes it, glorious and vast in good, and let its worth, not its familiarity, decide how you read it and act on it.",
     "lessonBn": "আল্লাহ কুরআনকে যেভাবে বর্ণনা করেছেন, মহিমান্বিত আর কল্যাণে বিশাল, সেভাবেই এর কাছে যান। চেনা বলে নয়, এর মূল্য বুঝেই ঠিক করুন কীভাবে পড়বেন আর কীভাবে মানবেন।"
+  },
+  "52:46": {
+    "reflectionEn": "The verse before says: leave them until they meet their Day, the Day in which they are struck senseless. This verse names that Day by what it takes away. Their plot will not avail them anything, and no one will come to help them. Everything they arranged against the Messenger ﷺ, every scheme that seemed to work for a while, is worth nothing there, not a little and not a lot. The warning is about them, but the question it leaves is about me. What am I leaning on that would vanish on that Day? Cleverness, connections, a plan for getting my way? And what will still stand for me when no helper can step in?",
+    "reflectionBn": "আগের আয়াতে বলা হয়েছে: তাদের ছেড়ে দাও, যতক্ষণ না তারা তাদের সেই দিনের সাক্ষাৎ পায়, যেদিন তারা বজ্রাহত হবে। এ আয়াত সেই দিনটির পরিচয় দেয় দুটো জিনিস কেড়ে নিয়ে। তাদের চক্রান্ত তাদের কোনো কাজে আসবে না, আর কেউ তাদের সাহায্য করতেও আসবে না। রাসূল ﷺ-এর বিরুদ্ধে তারা যত ফন্দি এঁটেছিল, কিছুদিন যা কাজ করছে বলে মনে হয়েছিল, সেদিন তার দাম শূন্য। কমও না, বেশিও না, একেবারে কিছুই না। সতর্কবাণী তাদের নিয়ে, কিন্তু প্রশ্নটা থেকে যায় আমার জন্য। আমি কিসের উপর ভর দিয়ে আছি, যা সেদিন মিলিয়ে যাবে? চালাকি, চেনাজানা, নিজের মতলব হাসিলের কৌশল? আর কোনো সাহায্যকারী যখন এগিয়ে আসতে পারবে না, তখন আমার পক্ষে কী টিকে থাকবে?",
+    "pointsEn": [
+      "Which of my plans depends on nobody finding out, and how would it look on a Day when nothing hidden helps?",
+      "When a scheme of mine works for a while, do I take that as proof that it was right?",
+      "Whom do I count on to take my side, and could any of them stand for me before Allah?",
+      "What am I doing now that would still be of use to me on the Day when every plot is worth nothing?",
+      "When I watch scheming succeed against the truth, do I remember the Day this verse names, or lose heart?"
+    ],
+    "pointsBn": [
+      "আমার কোন পরিকল্পনা টিকে আছে শুধু এই ভরসায় যে কেউ টের পাবে না? যেদিন কোনো গোপন কৌশল কাজে আসবে না, সেদিন সেটা কেমন দেখাবে?",
+      "আমার কোনো ফন্দি কিছুদিন কাজ করলে আমি কি ধরে নিই যে সেটাই ঠিক ছিল?",
+      "আমার পক্ষ নেবে বলে আমি কাদের উপর ভরসা করি? আল্লাহর সামনে তাদের কেউ কি আমার হয়ে দাঁড়াতে পারবে?",
+      "এখন আমি এমন কী করছি, যা সেদিনও আমার কাজে আসবে, যেদিন সব চক্রান্তের দাম শূন্য?",
+      "সত্যের বিরুদ্ধে কারও চক্রান্ত সফল হতে দেখলে আমি কি এ আয়াতের সেই দিনটির কথা মনে করি, নাকি হতাশ হয়ে পড়ি?"
+    ],
+    "lessonEn": "Do not trust a scheme because it works for a while; on the Day that is coming no plot avails and no helper steps in, so lean on Allah now.",
+    "lessonBn": "কোনো ফন্দি কিছুদিন কাজ করছে বলেই তার উপর ভরসা করবেন না। যে দিন আসছে, সেদিন কোনো চক্রান্ত কাজে আসবে না, কোনো সাহায্যকারীও এগিয়ে আসবে না। তাই এখনই আল্লাহর উপর ভরসা করুন।"
   }
 };
 
