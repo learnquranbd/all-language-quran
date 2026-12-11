@@ -310,5 +310,161 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "97:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Night That Fills Up",
+          "bn": "যে রাত ভরে ওঠে"
+        },
+        "p": [
+          {
+            "en": "Tanazzalu al-mala'ikatu war-ruhu fiha bi-idhni rabbihim min kulli amr: the angels and the Spirit descend in it, by the leave of their Lord, with every matter. Nine Arabic words follow three verses that named the night, asked what it is, and set it above a thousand months. Now the surah says what happens in it. Ibn Kathir reads the verb as abundance: the descent of the angels grows great in this night because its blessing is great. As-Sa'di and the Muyassar say the same in fewer words: their descent increases in it.",
+            "bn": "তানাযযালুল মালাইকাতু ওয়ার রূহু ফীহা বিইযনি রাব্বিহিম মিন কুল্লি আমর: এ রাতে ফেরেশতারা ও রূহ তাদের রবের অনুমতিতে নেমে আসে, প্রতিটি বিষয় নিয়ে। আরবিতে নয়টি শব্দ। এর আগের তিনটি আয়াতে রাতটির নাম এসেছে, প্রশ্ন উঠেছে রাতটি কী, আর রাতটিকে হাজার মাসের চেয়ে উত্তম বলা হয়েছে। এবার সূরা জানায়, সে রাতে কী ঘটে। ইবন কাসীর ক্রিয়াটিকে আধিক্যের অর্থে পড়েন। রাতটির বরকত বেশি, তাই এ রাতে ফেরেশতাদের অবতরণও বেশি। সা'দী আর মুয়াসসার আরও সংক্ষেপে একই কথা বলেন: এ রাতে তাদের নামা বেড়ে যায়।"
+          },
+          {
+            "en": "The verb stands in the present tense, they descend, which fits what 97:1 records from al-Hasan, that the night comes in every Ramadan. The readers differ slightly over it. Al-Qurtubi notes that the general reading is tanazzalu with the ta' carrying a fatha, except that al-Bazzi doubled the ta'. Talha ibn Musarrif and Ibn as-Samayqa' read it with a damma, as a passive: they are sent down. Every reading keeps the picture al-Khalil's narrowed earth drew at 97:1: a host coming down, and a night filling with it.",
+            "bn": "ক্রিয়াটি বর্তমান কালের: তারা নামে। ৯৭:১ আয়াতের আলোচনায় হাসানের যে কথা এসেছে, রাতটি প্রতি রমজানেই আসে, তার সঙ্গে এটি মিলে যায়। ক্রিয়াটির উচ্চারণে কারীদের মধ্যে সামান্য পার্থক্য আছে। কুরতুবী জানান, সাধারণ পাঠ তানাযযালু, তা-তে যবর দিয়ে। তবে বাযযী তা-টিকে তাশদীদ দিয়ে পড়েছেন। তালহা ইবন মুসাররিফ ও ইবনুস সামাইকা' পড়েছেন পেশ দিয়ে, কর্মবাচ্যে: তাদের নামানো হয়। ৯৭:১ আয়াতে খলীলের সংকীর্ণ পৃথিবীর ব্যাখ্যা যে ছবি এঁকেছিল, সব পাঠেই সেটি টিকে থাকে: একটি বাহিনী নামছে, আর রাতটা তাতে ভরে উঠছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down From the Lote Tree",
+          "bn": "সিদরা থেকে পৃথিবীতে"
+        },
+        "p": [
+          {
+            "en": "Where do they come from, and what do they do? Al-Qurtubi gives a picture. They come down from every heaven and from Sidrat al-Muntaha, the Lote Tree of the Utmost Boundary, in the middle of which Jibril has his dwelling. They descend to the earth and say amin to the people's supplications until the time when dawn breaks. That, he says, is what the verse describes. A night of asking is met by a host saying amin.",
+            "bn": "তারা আসে কোথা থেকে, আর কী করে? কুরতুবী একটি ছবি দেন। তারা নামে প্রতিটি আসমান থেকে, আর সিদরাতুল মুনতাহা থেকে, যার মাঝখানে জিবরীল (আঃ)-এর বাসস্থান। তারা পৃথিবীতে নেমে আসে এবং ফজর উদয়ের সময় পর্যন্ত মানুষের দোয়ায় আমীন বলতে থাকে। তাঁর মতে, আয়াতটি এ কথাই বলছে। চাওয়ার এই রাতে মানুষের সঙ্গে আমীন বলতে নেমে আসে এক বাহিনী।"
+          },
+          {
+            "en": "Ibn Kathir ties the descent to what comes down with it. The angels descend with the descent of blessing and mercy, he writes, just as they descend when the Qur'an is recited, surround the circles of remembrance, and lower their wings out of respect for the sincere seeker of knowledge. He cites no hadith at that point; the comparison is in his own words. On his reading the night is those familiar gatherings made larger: the angels come in great numbers because the blessing that brings them is great.",
+            "bn": "ইবন কাসীর অবতরণকে জুড়ে দেন তার সঙ্গে যা নামে তার সঙ্গে। তিনি লেখেন, বরকত ও রহমত নামলে ফেরেশতারাও নামে, যেমন তারা নামে কুরআন তিলাওয়াতের সময়। যেমন তারা জিকিরের মজলিস ঘিরে রাখে, আর আন্তরিকভাবে ইলম অন্বেষণকারীর সম্মানে নিজেদের ডানা বিছিয়ে দেয়। এ জায়গায় তিনি কোনো হাদীস উল্লেখ করেননি, তুলনাটা তাঁর নিজের ভাষায়। তাঁর পাঠে রাতটি যেন সেই চেনা মজলিসগুলোরই বড় রূপ। যে বরকত তাদের টেনে আনে তা বিশাল, তাই ফেরেশতারাও আসে দলে দলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jibril Named Among Them",
+          "bn": "তাদের মাঝে জিবরীলের নাম"
+        },
+        "p": [
+          {
+            "en": "Then war-ruh, and the Spirit. Five of the commentaries read here take it as Jibril (AS). At-Tabari's first group explains the verse this way: the angels descend, and Jibril with them, and he is the Spirit, on the Night of Decree. Al-Baghawi writes that it means Jibril (AS), with them. The Muyassar names the descent of the angels and Jibril. Al-Qurtubi, after his picture of the angels coming down, glosses the Spirit as Jibril. Ma'arif al-Qur'an states it plainly: Spirit here refers to Jibra'il.",
+            "bn": "এরপর ওয়ার রূহ, আর রূহ। এখানে পড়া তাফসীরগুলোর মধ্যে পাঁচটি একে জিবরীল (আঃ) বলে ধরে। তাবারীর প্রথম দলের ব্যাখ্যা এমন: কদরের রাতে ফেরেশতারা নামে, তাদের সঙ্গে জিবরীলও, আর তিনিই রূহ। বাগাভী লেখেন, এর অর্থ জিবরীল (আঃ), তাদের সঙ্গে। মুয়াসসার ফেরেশতাদের সঙ্গে জিবরীলের অবতরণের কথা বলে। কুরতুবী ফেরেশতাদের নেমে আসার ছবি দেওয়ার পর রূহের ব্যাখ্যা দেন জিবরীল বলে। মাআরিফুল কুরআন সোজাসুজি বলে দেয়: রূহ এখানে জিবরীল।"
+          },
+          {
+            "en": "Ibn Kathir introduces the same view more cautiously, with the words it is said, and he names its grammar. If the Spirit is Jibril, the verse joins the particular to the general: it names all the angels, then names one of them on his own. As-Sa'di does not stop on the word at all. The English translation shown with this verse adds Gabriel in brackets, which is this reading. Ibn Kathir himself places another beside it, and al-Qurtubi gathers several more.",
+            "bn": "ইবন কাসীর একই মত আনেন আরও সাবধানে, 'বলা হয়' কথাটি দিয়ে। এর ব্যাকরণও তিনি জানিয়ে দেন। রূহ যদি জিবরীল হন, তবে আয়াতটি সাধারণের পর বিশেষকে জুড়ে দিচ্ছে। আগে সব ফেরেশতার কথা বলছে, তারপর তাদের একজনের নাম আলাদা করে নিচ্ছে। সা'দী শব্দটির ব্যাখ্যায় থামেনই না। এ আয়াতের সঙ্গে দেখানো ইংরেজি অনুবাদে বন্ধনীর ভেতর জিবরীলের নাম জুড়ে দেওয়া আছে, সেটা এই পাঠ। তবে ইবন কাসীর নিজেই এর পাশে আরেকটি মত রাখেন, আর কুরতুবী জড়ো করেন আরও কয়েকটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Spirit Is Another",
+          "bn": "রূহ যদি অন্য কেউ হন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's second view is that the Spirit is a class of the angels, as he explained at an-Naba'. Al-Qurtubi fills this out from others. Al-Qushayri relates that the Spirit is a kind of angel made guardians over the rest, and that the angels do not see them, just as we do not see the angels. Muqatil said they are the noblest of the angels and the nearest of them to Allah. On these views the verse names two ranks coming down together: the angels, and a higher order among them.",
+            "bn": "ইবন কাসীরের দ্বিতীয় মত হলো, রূহ ফেরেশতাদেরই একটি শ্রেণি, যেমনটা তিনি সূরা নাবায় ব্যাখ্যা করেছেন। কুরতুবী অন্যদের কাছ থেকে বিষয়টা আরও খুলে বলেন। কুশাইরী বর্ণনা করেন, রূহ এক ধরনের ফেরেশতা, যাদের বাকি সবার উপর পাহারাদার করা হয়েছে। ফেরেশতারা তাদের দেখতে পায় না, যেমন আমরা ফেরেশতাদের দেখতে পাই না। মুকাতিল বলেছেন, তারা ফেরেশতাদের মধ্যে সবচেয়ে সম্মানিত, আল্লাহর সবচেয়ে কাছের। এসব মতে আয়াতটি একসঙ্গে নেমে আসা দুই স্তরের কথা বলছে: ফেরেশতারা, আর তাদের মধ্যকার উঁচু এক শ্রেণি।"
+          },
+          {
+            "en": "Al-Qurtubi then records, under it is said, that they are a host from among Allah's hosts who are not angels. He adds that Mujahid related this from Ibn 'Abbas as words raised to the Prophet ﷺ, and that al-Mawardi mentioned it. That report is not confirmed in any collection checked for this article, so nothing is built on it here. Al-Qushayri, in al-Qurtubi's account, also relays a description of such a creation that is not angelic. Both are recorded as reports he passes on, not as what the verse teaches.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে উল্লেখ করেন, তারা আল্লাহর বাহিনীগুলোর মধ্যে এমন এক বাহিনী, যারা ফেরেশতা নয়। তিনি যোগ করেন, মুজাহিদ এটি ইবন আব্বাস (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো বর্ণনা হিসেবে এনেছেন, আর মাওয়ারদী তা উল্লেখ করেছেন। এ লেখার জন্য যাচাই করা কোনো হাদীসগ্রন্থে বর্ণনাটি নিশ্চিত করা যায়নি, তাই এর উপর এখানে কিছু দাঁড় করানো হয়নি। কুরতুবীর বর্ণনায় কুশাইরী এমন এক সৃষ্টির বিবরণও এনেছেন, যারা ফেরেশতা নয়। দুটোই তাঁর বর্ণিত বর্ণনা হিসেবে রাখা হলো, আয়াতের শিক্ষা হিসেবে নয়।"
+          },
+          {
+            "en": "Two more views close al-Qurtubi's list, each under it is said. One makes the Spirit a great creation that stands as a row while all the angels stand as a row. The other makes it the mercy that Jibril brings down with the angels on this night to its people, and he points to 16:2, where the angels are sent down with the ruh of His command. None of the commentaries here ranks these views against one another. The views are gathered and weighed more fully at 78:38; this article leaves them side by side.",
+            "bn": "কুরতুবীর তালিকা শেষ হয় আরও দুটি মত দিয়ে, দুটিই 'বলা হয়' দিয়ে শুরু। একটি মতে রূহ এক বিশাল সৃষ্টি, যে একাই এক কাতারে দাঁড়ায়, আর সব ফেরেশতা দাঁড়ায় আরেক কাতারে। অন্য মতে রূহ হলো সেই রহমত, যা জিবরীল এ রাতে ফেরেশতাদের সঙ্গে নিয়ে রাতের মানুষদের কাছে নামিয়ে আনেন। এর প্রমাণ হিসেবে তিনি ১৬:২ আয়াতের দিকে ইশারা করেন, যেখানে ফেরেশতাদের নামানো হয় তাঁর আদেশের রূহ দিয়ে। এখানকার কোনো তাফসীর এ মতগুলোর মধ্যে একটিকে অন্যটির উপরে রাখে না। ৭৮:৩৮ আয়াতের আলোচনায় মতগুলো আরও বিস্তারিত এসেছে। এ লেখা সেগুলো পাশাপাশিই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying the Year's Decrees",
+          "bn": "বছরের ফয়সালা বয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "Min kulli amr, from every matter, is where the commentaries part ways most. At-Tabari records from Qatadah, through Ma'mar: in it is decreed what will be in the year until the same night comes again. At-Tabari spells out the sense: by the leave of their Lord, with every matter Allah has decreed in that year, of provision, term and other things. On this reading, he notes, the statement ends at min kulli amr, and that is where the reader pauses. Of the two views he records, he names this one correct.",
+            "bn": "মিন কুল্লি আমর, প্রতিটি বিষয় থেকে। এ কথাতেই তাফসীরকারদের পথ সবচেয়ে বেশি আলাদা হয়েছে। তাবারী মা'মারের সূত্রে কাতাদা থেকে বর্ণনা করেন: এ রাতে ফয়সালা হয়, সামনের বছর একই রাত ফিরে আসা পর্যন্ত কী ঘটবে। তাবারী অর্থটা খুলে বলেন: তাদের রবের অনুমতিতে, সে বছরের জন্য আল্লাহ যত বিষয় ফয়সালা করেছেন তার প্রত্যেকটি নিয়ে, রিযিক, আয়ু আর অন্য সবকিছু। তিনি জানান, এ পাঠে বক্তব্য শেষ হয় মিন কুল্লি আমর-এ, আর পাঠক সেখানেই থামবেন। তাঁর বর্ণিত দুটি মতের মধ্যে তিনি এটিকেই সঠিক বলেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same sense from Ibn 'Abbas: with every matter Allah measured out and decreed in that year until the next. He reads min as bi, with, and compares 13:11, yahfazunahu min amri Allah, which he explains as by the command of Allah. Al-Baghawi and Ma'arif al-Qur'an point to the same verse for the same use of the word. The Muyassar keeps to one line: with every matter He decreed in that year. Al-Qurtubi also explains bi-idhni rabbihim, by their Lord's leave, as by His command.",
+            "bn": "কুরতুবী একই অর্থ আনেন ইবন আব্বাস (রাঃ) থেকে: সে বছরের জন্য পরের বছর পর্যন্ত আল্লাহ যত বিষয় নির্ধারণ ও ফয়সালা করেছেন, তার প্রত্যেকটি নিয়ে। তিনি মিন শব্দটিকে পড়েন বি অর্থে, অর্থাৎ সঙ্গে নিয়ে। তুলনা হিসেবে আনেন ১৩:১১, ইয়াহফাযূনাহু মিন আমরিল্লাহ, যার ব্যাখ্যা তিনি দেন আল্লাহর আদেশে। শব্দটির এই ব্যবহারের জন্য বাগাভী আর মাআরিফুল কুরআনও একই আয়াতের দিকে ইঙ্গিত করে। মুয়াসসার এক লাইনেই থামে: সে বছরের জন্য তিনি যা কিছু ফয়সালা করেছেন তার প্রতিটি নিয়ে। বিইযনি রাব্বিহিম, তাদের রবের অনুমতিতে, এর ব্যাখ্যাও কুরতুবী দেন তাঁর আদেশে।"
+          },
+          {
+            "en": "Al-Baghawi gives the phrase a different content: with every matter of good and blessing. Ibn Kathir relays from Qatadah and others that matters are settled in it, and terms of life and provisions are measured out, and he cites 44:4, in it every wise matter is made distinct. Ma'arif al-Qur'an says the angels bring down in this night the decree for everything destined for the coming year. How that decree is written, and its link to mid-Sha'ban, are taken up at 44:4. This verse adds who carries it down.",
+            "bn": "বাগাভী কথাটিতে ভিন্ন বিষয় দেখেন: কল্যাণ ও বরকতের প্রতিটি বিষয় নিয়ে। ইবন কাসীর কাতাদা ও অন্যদের থেকে বর্ণনা করেন, এ রাতে বিষয়গুলোর মীমাংসা হয়, আয়ু ও রিযিক নির্ধারিত হয়। তিনি ৪৪:৪ আয়াত উদ্ধৃত করেন: এ রাতে প্রতিটি প্রজ্ঞাপূর্ণ বিষয় আলাদা করে স্থির করা হয়। মাআরিফুল কুরআন বলে, আগামী বছরে যা ঘটার কথা, তার প্রতিটির ফয়সালা ফেরেশতারা এ রাতে নিয়ে আসে। সেই ফয়সালা কীভাবে লেখা হয়, আর মধ্য শাবানের সঙ্গে এর সম্পর্ক কী, তা ৪৪:৪ আয়াতের আলোচনায় এসেছে। এ আয়াত যোগ করে, কারা তা বয়ে আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe From Every Harm",
+          "bn": "সব অনিষ্ট থেকে নিরাপদ"
+        },
+        "p": [
+          {
+            "en": "Mujahid reads the phrase with what follows. In Ibn Kathir he says: peace it is from every matter. So the pause moves: min kulli amr belongs to salamun hiya in 97:5, and the sense becomes a night kept safe from every harm. Ibn Kathir adds Mujahid's words through Sa'id ibn Mansur and al-A'mash: it is safe; the devil cannot do any evil or any harm in it. Ma'arif al-Qur'an gives the same reading from Mujahid and others: the night is a security from every evil, harm and calamity.",
+            "bn": "মুজাহিদ কথাটিকে পড়েন পরের অংশের সঙ্গে মিলিয়ে। ইবন কাসীরের বর্ণনায় তিনি বলেন: প্রতিটি বিষয় থেকে তা শান্তি। ফলে থামার জায়গা সরে যায়। মিন কুল্লি আমর তখন জুড়ে যায় ৯৭:৫ আয়াতের সালামুন হিয়া-র সঙ্গে, আর অর্থ দাঁড়ায়, রাতটি সব অনিষ্ট থেকে সুরক্ষিত। সাঈদ ইবন মানসূর ও আ'মাশের সূত্রে ইবন কাসীর মুজাহিদের আরেকটি কথা আনেন: রাতটি নিরাপদ, শয়তান এতে কোনো মন্দ বা কোনো কষ্ট দিতে পারে না। মাআরিফুল কুরআন মুজাহিদ ও অন্যদের থেকে একই পাঠ আনে: রাতটি সব মন্দ, ক্ষতি ও বিপদ থেকে নিরাপত্তা।"
+          },
+          {
+            "en": "So the same three words are read two ways. With at-Tabari and Qatadah, they say what the angels bring: the year's decrees. With Mujahid, they say what the night is: safe from every harm. Ibn Kathir's English abridgement adds ash-Sha'bi, reading the two verses together: the angels give the greeting of peace on the Night of Decree to the people in the mosques until Fajr comes. The peace itself is the word of 97:5; here it is enough that a descending host and a night of peace belong to one scene.",
+            "bn": "তাহলে একই তিনটি শব্দ পড়া হয় দুইভাবে। তাবারী ও কাতাদার পাঠে শব্দগুলো বলে, ফেরেশতারা কী নিয়ে আসে: বছরের ফয়সালা। মুজাহিদের পাঠে বলে, রাতটি কেমন: সব অনিষ্ট থেকে নিরাপদ। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে শা'বীর কথাও আছে, যিনি দুই আয়াত একসঙ্গে পড়েছেন। তাঁর ভাষায়, কদরের রাতে ফেরেশতারা মসজিদের মানুষদের সালাম দিতে থাকে, ফজর আসা পর্যন্ত। শান্তির কথাটি ৯৭:৫ আয়াতের। এখানে এটুকুই যথেষ্ট যে নেমে আসা বাহিনী আর শান্তির রাত একই দৃশ্যের অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reading the Mushaf Excludes",
+          "bn": "মুসহাফ যে পাঠ মানে না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records a third line. Others said the angels and the Spirit come down by their Lord's leave and meet no believing man or woman without greeting them. His chain runs, by report, from al-Farra' through Abu Bakr ibn 'Ayyash, al-Kalbi and Abu Salih to Ibn 'Abbas, who used to read min kulli mri'in salam: from every person, peace. Whoever reads it so, at-Tabari explains, takes from every person to mean from every angel: each angel that descends greets the believing men and women.",
+            "bn": "তাবারী তৃতীয় একটি মত উল্লেখ করেন। অন্যরা বলেছেন, ফেরেশতারা ও রূহ তাদের রবের অনুমতিতে নামে, আর যে মুমিন পুরুষ বা মুমিন নারীর সঙ্গে দেখা হয়, তাকেই সালাম দেয়। তাঁর সূত্রটি তাঁকে জানানো হয়েছে ফাররা থেকে। তারপর আবূ বকর ইবন আইয়াশ, কালবী ও আবূ সালিহ হয়ে তা পৌঁছেছে ইবন আব্বাস (রাঃ) পর্যন্ত, যিনি পড়তেন মিন কুল্লি মরিইন সালাম: প্রতিটি মানুষ থেকে, শান্তি। তাবারী ব্যাখ্যা করেন, যে এভাবে পড়ে, সে প্রতিটি মানুষ থেকে বলতে বোঝে প্রতিটি ফেরেশতা থেকে। অর্থাৎ নেমে আসা প্রত্যেক ফেরেশতা মুমিন নারী-পুরুষকে সালাম দেয়।"
+          },
+          {
+            "en": "At-Tabari will not allow it. He does not consider the reading permissible, because the authoritative body of readers agree against it and it differs from what is in the Muslims' copies of the Qur'an: no copy has a ya' in amr, and imri' would gain a hamza that is written as a ya'. Al-Qurtubi simply records it as the reading of 'Ali, Ibn 'Abbas, 'Ikrimah and al-Kalbi, and gives al-Kalbi's sense: Jibril descends with the angels, and they greet every Muslim, with min meaning upon.",
+            "bn": "তাবারী এ পাঠ মেনে নেন না। তাঁর মতে এভাবে পড়া জায়েয নয়। কারণ নির্ভরযোগ্য কারীদের সর্বসম্মত পাঠ এর বিপরীত, আর মুসলিমদের মুসহাফে যা লেখা আছে তার সঙ্গেও এটি মেলে না। কোনো মুসহাফে আমর শব্দে ইয়া নেই, অথচ ইমরি' পড়লে একটি হামযা যুক্ত হয়, যা লেখায় ইয়া হয়ে যায়। কুরতুবী শুধু উল্লেখ করেন যে আলী (রাঃ), ইবন আব্বাস (রাঃ), ইকরিমা ও কালবী এভাবে পড়েছেন। তিনি কালবীর ব্যাখ্যাও দেন: জিবরীল ফেরেশতাদের সঙ্গে নামেন, আর তারা প্রত্যেক মুসলিমকে সালাম দেন। এখানে মিন শব্দের অর্থ উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Weighed for This Night",
+          "bn": "এ রাতের বর্ণনাগুলো যাচাই"
+        },
+        "p": [
+          {
+            "en": "Two reports raised to the Prophet ﷺ are brought to this night. Al-Qurtubi gives one from Anas, about Jibril's descent with the angels on the Night of Decree, and Ma'arif al-Qur'an relays it through Mazhari; neither names a collection, and it was not confirmed for this article, so it is only mentioned. Ibn Kathir relays from Ahmad, who alone recorded it, a report from Abu Hurayrah about how many angels are on the earth that night; it too is only mentioned. No commentary read here attaches a sound hadith to this verse.",
+            "bn": "এ রাত প্রসঙ্গে নবী ﷺ পর্যন্ত পৌঁছানো দুটি বর্ণনা আনা হয়। কুরতুবী আনাস (রাঃ) থেকে একটি বর্ণনা আনেন, কদরের রাতে ফেরেশতাদের সঙ্গে জিবরীলের অবতরণ নিয়ে। মাআরিফুল কুরআন তা আনে মাযহারীর সূত্রে। কেউই কোনো হাদীসগ্রন্থের নাম বলেননি, আর এ লেখার জন্য তা নিশ্চিত করা যায়নি, তাই শুধু উল্লেখ করা হলো। ইবন কাসীর আহমাদ থেকে আবূ হুরাইরা (রাঃ)-এর একটি বর্ণনা আনেন, সে রাতে পৃথিবীতে কত ফেরেশতা থাকে তা নিয়ে। আহমাদ একাই এটি বর্ণনা করেছেন। এটিও শুধু উল্লেখ করা হলো। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "What can be confirmed is a general hadith, not attached to this verse by any commentary read here. Sahih Muslim (2700) records from Abu Hurayrah and Abu Sa'id al-Khudri that the Prophet ﷺ said: \"The people do not sit but they are surrounded by angels and covered by Mercy, and there descends upon them tranquillity as they remember Allah, and Allah makes a mention of them to those who are near Him.\" It describes, on any ordinary evening, the scene Ibn Kathir compares this night to.",
+            "bn": "যা নিশ্চিত করা যায়, তা একটি সাধারণ হাদীস। এখানে পড়া কোনো তাফসীর এটিকে এ আয়াতের সঙ্গে যুক্ত করেনি। সহীহ মুসলিম (২৭০০) আবূ হুরাইরা (রাঃ) ও আবূ সাঈদ খুদরী (রাঃ) থেকে বর্ণনা করে, নবী ﷺ বলেছেন: \"যে লোকেরা বসে আল্লাহর জিকির করে, ফেরেশতারা তাদের ঘিরে রাখে, রহমত তাদের ঢেকে নেয়, তাদের উপর প্রশান্তি নেমে আসে, আর আল্লাহ তাঁর কাছের সত্তাদের মাঝে তাদের কথা উল্লেখ করেন।\" (আমাদের অনুবাদ) যেকোনো সাধারণ সন্ধ্যায় ঘটতে পারে এমন সেই দৃশ্যই এটি তুলে ধরে, যার সঙ্গে ইবন কাসীর এ রাতের তুলনা করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Host Will Find You",
+          "bn": "বাহিনী আপনাকে কোথায় পাবে"
+        },
+        "p": [
+          {
+            "en": "Bi-idhni rabbihim stands in the middle of the verse. The angels do not choose the night, and they do not choose what they carry; al-Qurtubi reads the phrase as by His command. Even the Spirit, on every view of who the Spirit is, comes by leave. Whatever is decreed for the year is decreed by Allah, and the host only brings it down. The verse gives no one a way to read that decree in advance. It tells the reader that the night is full, and who fills it.",
+            "bn": "আয়াতের মাঝখানে আছে বিইযনি রাব্বিহিম। ফেরেশতারা রাতটি নিজেরা বেছে নেয় না, কী বয়ে আনবে তা-ও বেছে নেয় না। কুরতুবী কথাটির অর্থ করেন তাঁর আদেশে। রূহ কে, এ নিয়ে যে মতই ধরা হোক, রূহও আসেন অনুমতি নিয়েই। বছরের জন্য যা ফয়সালা হয়, তা ফয়সালা করেন আল্লাহ। বাহিনী শুধু তা নামিয়ে আনে। সেই ফয়সালা আগেভাগে জেনে নেওয়ার কোনো পথ আয়াতটি কাউকে দেয় না। সে শুধু জানায়, রাতটি ভরা, আর কারা তা ভরে রাখে।"
+          },
+          {
+            "en": "What a reader can choose is where the host finds them. Al-Qurtubi has the angels saying amin to people's supplications until dawn; Ibn Kathir compares their descent to their gathering around recitation and remembrance. What to do in the night, standing in prayer and asking for pardon, is set out at 97:3. This verse supplies the reason to be awake for it: the night is not empty, and those who sit with the Qur'an and with remembrance of Allah are sitting where the angels come down.",
+            "bn": "পাঠক যা বেছে নিতে পারেন, তা হলো বাহিনী তাঁকে কোথায় পাবে। কুরতুবীর বর্ণনায় ফেরেশতারা ভোর পর্যন্ত মানুষের দোয়ায় আমীন বলে। ইবন কাসীর তাদের অবতরণকে তুলনা করেন তিলাওয়াত আর জিকিরের মজলিসে তাদের জড়ো হওয়ার সঙ্গে। রাতে কী করবেন, নামাজে দাঁড়ানো আর ক্ষমা চাওয়া, তা ৯৭:৩ আয়াতের আলোচনায় এসেছে। এ আয়াত দেয় জেগে থাকার কারণ। রাতটি ফাঁকা নয়। যাঁরা কুরআন নিয়ে, আল্লাহর জিকির নিয়ে বসে থাকেন, তাঁরা বসে আছেন ঠিক সেখানে, যেখানে ফেরেশতারা নেমে আসে।"
+          }
+        ]
+      }
+    ]
   }
 });

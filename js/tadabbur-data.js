@@ -58233,6 +58233,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live as one who is returning to your Lord, and hold whatever you gather as something you will be asked about: where it came from and where it went.",
     "lessonBn": "রবের কাছে ফিরে যাচ্ছেন, এমন মানুষের মতো বাঁচুন। যা কিছু জমান, মনে রাখুন তা নিয়ে জিজ্ঞাসা হবে: কোথা থেকে এল আর কোথায় গেল।"
+  },
+  "97:4": {
+    "reflectionEn": "Nine Arabic words, and the night fills up. The angels come down in it, and the Spirit with them, by their Lord's leave, with every matter He has decreed. The verb is in the present tense: they descend, as something that keeps happening rather than a story that ended. Nothing in the scene moves on its own. Even the Spirit comes by permission. And the descent does not land on an empty world. It reaches people standing in prayer, reciting, asking and remembering. So the question is not whether that host will come down in this year's night. It will. The question is where it will find me: awake among those who remember, or asleep through a night that heaven itself has crowded.",
+    "reflectionBn": "আরবিতে মাত্র নয়টি শব্দ, আর তাতেই রাতটা ভরে ওঠে। সে রাতে ফেরেশতারা নেমে আসে, তাদের সঙ্গে রূহও। আসে তাদের রবের অনুমতিতে, তাঁর স্থির করা প্রতিটি বিষয় নিয়ে। ক্রিয়াটা বর্তমান কালের: তারা নামে। যেন শেষ হয়ে যাওয়া কোনো কাহিনি নয়, বরং যা এখনো ঘটে চলেছে। এ দৃশ্যে কেউ নিজের ইচ্ছায় নড়ে না। রূহও আসেন অনুমতি নিয়ে। আর এই অবতরণ কোনো শূন্য পৃথিবীতে নামে না। নামে নামাজে দাঁড়ানো, তিলাওয়াতরত, দোয়ায় মগ্ন আর জিকিরে ব্যস্ত মানুষের কাছে। তাই প্রশ্নটা এ নয় যে এ বছরের রাতে সেই বাহিনী নামবে কি না। নামবেই। প্রশ্ন হলো, তারা আমাকে কোথায় পাবে? জিকিরকারীদের মাঝে জেগে থাকা অবস্থায়, নাকি এমন এক রাতে ঘুমিয়ে থাকা অবস্থায়, যে রাতকে আসমান নিজেই ভিড়ে ভরে দিয়েছে?",
+    "pointsEn": [
+      "If the angels came down tonight to where I usually spend my evenings, what would they find me doing?",
+      "The angels themselves move only by their Lord's leave. Where am I acting as if my plans need no permission from Him?",
+      "Every matter of the coming year is said to come down on that night. What would I want written for me, and have I asked for it?",
+      "Have I made a habit of sitting with the Qur'an or with remembrance, or do I wait for one night of the year to start?",
+      "What will I change in my last ten nights this Ramadan so that the night does not pass me by unnoticed?"
+    ],
+    "pointsBn": [
+      "আজ রাতে ফেরেশতারা যদি সেখানে নামত, যেখানে আমি সাধারণত সন্ধ্যা কাটাই, তারা আমাকে কী করতে দেখত?",
+      "ফেরেশতারাও নড়েন শুধু তাদের রবের অনুমতিতে। কোথায় আমি এমন ভাব করছি, যেন আমার পরিকল্পনার জন্য তাঁর অনুমতির দরকারই নেই?",
+      "বলা হয়, আগামী বছরের প্রতিটি বিষয় সে রাতে নেমে আসে। আমার জন্য কী লেখা হোক বলে আমি চাই? সেটা কি তাঁর কাছে চেয়েছি?",
+      "কুরআন নিয়ে বা জিকির নিয়ে বসা কি আমার অভ্যাসে পরিণত হয়েছে, নাকি শুরু করার জন্য বছরের একটা রাতের অপেক্ষায় থাকি?",
+      "এই রমজানের শেষ দশ রাতে আমি কী বদলাব, যাতে রাতটা আমার অজান্তে পার হয়ে না যায়?"
+    ],
+    "lessonEn": "On the Night of Decree the angels descend by their Lord's leave with what He has decreed; let them find you among those who pray and remember Him.",
+    "lessonBn": "কদরের রাতে ফেরেশতারা তাদের রবের অনুমতিতে তাঁর স্থির করা বিষয় নিয়ে নামে। তারা যেন আপনাকে নামাজ ও জিকিরে মগ্নদের মাঝেই পায়।"
   }
 };
 
