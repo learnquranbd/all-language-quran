@@ -2387,6 +2387,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words, Two Inabilities",
+          "bn": "সাত শব্দে দুই অক্ষমতা"
+        },
+        "p": [
+          {
+            "en": "Fa-ma stata'u min qiyamin wa ma kanu muntasirin: so they were not able to rise, and they were not ones who could defend themselves. In Arabic it is seven words, and it closes the surah's account of Thamud. 51:43 recalled what they were told, and 51:44 how they defied the command of their Lord until the thunderbolt seized them while they looked on. That verse has its own article, and the seizing is not retold here. This verse turns from the blow to the people it struck.",
+            "bn": "ফামাসতাতা'ঊ মিন কিয়ামিও ওয়া মা কানূ মুনতাসিরীন: তারা উঠে দাঁড়াতে পারল না, আর নিজেদের রক্ষা করার সাধ্যও তাদের ছিল না। আরবিতে সাতটি শব্দ, আর এখানেই সূরায় সামূদের বর্ণনা শেষ হয়। ৫১:৪৩ আয়াত মনে করিয়েছে তাদের কী বলা হয়েছিল। ৫১:৪৪ আয়াত বলেছে, তারা রবের আদেশ অমান্য করল, শেষে তাদের চোখের সামনেই বজ্রাঘাত তাদের পাকড়াও করল। সে আয়াতের আলাদা প্রবন্ধ আছে, তাই পাকড়াওয়ের কথা এখানে আর বলা হবে না। এ আয়াতের নজর আঘাত থেকে সরে যায় সেই মানুষগুলোর দিকে, যাদের উপর আঘাতটা পড়েছিল।"
+          },
+          {
+            "en": "The verse is built from two denials, each opened by ma. The first concerns capacity: istata'u is the verb of being able to do something, so the claim is not only that they did not rise but that they could not. The second describes what they were: ma kanu muntasirin, they were not of those who defend themselves. Then the surah moves on. 51:46 names the people of Nuh (AS) before them, and the signs of heaven, earth and pairs follow in 51:47 to 51:49.",
+            "bn": "আয়াতটি দাঁড়িয়ে আছে দুটি না-বাচক কথার উপর, দুটিরই শুরু 'মা' দিয়ে। প্রথমটি সামর্থ্যের কথা। ইসতাতা'ঊ ক্রিয়ার মানে কোনো কিছু করতে পারা। তাই দাবিটা শুধু এই নয় যে তারা ওঠেনি, বরং তারা উঠতেই পারেনি। দ্বিতীয়টি তাদের অবস্থার বর্ণনা: মা কানূ মুনতাসিরীন, তারা নিজেদের রক্ষা করতে পারে এমন লোক ছিল না। এরপর সূরা সামনে এগোয়। ৫১:৪৬ আয়াতে আসে তাদের আগের নূহ (আঃ)-এর জাতির কথা, আর ৫১:৪৭ থেকে ৫১:৪৯ পর্যন্ত আসমান, জমিন ও জোড়ায় জোড়ায় সৃষ্টির নিদর্শন।"
+          },
+          {
+            "en": "None of the commentaries read for this article attaches a hadith or an occasion of revelation to this verse, so its setting is simply its place in the passage. What they offer instead is a set of short glosses on two words, qiyam and muntasirin, and they agree on neither. This article sets the glosses side by side, with a name on each, and settles none of them. It also points to a few places where the Qur'an uses the same words.",
+            "bn": "এ প্রবন্ধের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জুড়ে দেয়নি। তাই আয়াতের প্রেক্ষাপট বলতে অনুচ্ছেদের ভেতরে তার জায়গাটুকুই। তাফসীরকারেরা বরং দুটি শব্দের ছোট ছোট ব্যাখ্যা দিয়েছেন, কিয়াম আর মুনতাসিরীন, আর কোনোটিতেই তাঁরা একমত নন। এখানে ব্যাখ্যাগুলো পাশাপাশি রাখা হবে, প্রতিটির সঙ্গে বক্তার নাম থাকবে, কোনোটির পক্ষে রায় দেওয়া হবে না। কুরআন অন্য কোথায় একই শব্দ ব্যবহার করেছে, তারও কয়েকটি জায়গা দেখানো হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Up From That Fall",
+          "bn": "সেই আছাড় থেকে আর ওঠা নয়"
+        },
+        "p": [
+          {
+            "en": "The plainest reading takes qiyam as rising from where a person has fallen. At-Tabari gives it from Qatada through two chains. In the first, through Sa'id, Qatada says the people could not get up in the face of Allah's punishment, nuhudan li-'uqubati llah, using the noun nuhud, getting up. In the second, through Ma'mar, he says only: min nuhud, of getting up. Al-Baghawi brings Qatada with a sharper picture: they did not get up from that fall, lam yanhadu min tilka s-sar'a.",
+            "bn": "সবচেয়ে সরল ব্যাখ্যায় কিয়াম মানে যেখানে পড়ে গেছে সেখান থেকে উঠে দাঁড়ানো। তাবারী কাতাদা থেকে এ অর্থ এনেছেন দুটি সনদে। সাঈদের সূত্রে প্রথম বর্ণনায় কাতাদা বলেন, আল্লাহর শাস্তির মুখে লোকেরা উঠে দাঁড়াতে পারেনি, নুহূদান লি-'উকূবাতিল্লাহ। এখানে শব্দটি নুহূদ, মানে উঠে দাঁড়ানো। মা'মারের সূত্রে দ্বিতীয় বর্ণনায় তিনি শুধু বলেন: মিন নুহূদ, অর্থাৎ ওঠা। বাগাভী কাতাদার কথা আনেন আরও স্পষ্ট ছবিসহ: সেই আছাড় খেয়ে পড়ার পর তারা আর উঠতে পারেনি, লাম ইয়ানহাদূ মিন তিলকাস সার'আ।"
+          },
+          {
+            "en": "Al-Baghawi's own gloss joins two statements: fa-ma qamu, they did not stand after the punishment came down upon them, and wa la qadaru 'ala nuhud, nor were they able to get up. The first half reports what happened, and the second puts it as a matter of capacity, which is how the verse itself words it. Al-Qurtubi opens his entry with the same sense, marked with qila, it has been said: its meaning is min nuhud, of rising.",
+            "bn": "বাগাভীর নিজের ব্যাখ্যায় দুটি কথা জোড়া লাগানো। ফামা কামূ: শাস্তি নেমে আসার পর তারা আর দাঁড়ায়নি। ওয়া লা কাদারূ 'আলা নুহূদ: উঠে দাঁড়ানোর ক্ষমতাও তাদের ছিল না। প্রথম অংশে ঘটনার বিবরণ, দ্বিতীয় অংশে সেটা সামর্থ্যের প্রশ্ন, আর আয়াতের নিজের ভাষাও সামর্থ্যেরই। কুরতুবীও তাঁর আলোচনা শুরু করেন এই অর্থ দিয়ে, সামনে 'কীলা', অর্থাৎ 'বলা হয়েছে', জুড়ে দিয়ে: এর মানে মিন নুহূদ, উঠে দাঁড়ানো।"
+          },
+          {
+            "en": "At-Tabari's own wording, given before he brings Qatada, holds two ideas at once. They were not able, he says, to make any defence, difa', against the punishment of Allah that came down upon them, and they could not rise under it, wa la qadaru 'ala nuhudin bihi. So in his reading qiyam already leans toward resisting, and not only toward standing up. That shade becomes a reading of its own in al-Qurtubi, two sections below.",
+            "bn": "কাতাদার কথা আনার আগে তাবারী নিজে যে ভাষায় অর্থ করেন, তাতে দুটি ভাবনা একসঙ্গে ধরা আছে। তিনি বলেন, তাদের উপর আল্লাহর যে শাস্তি নেমেছিল, তা ঠেকানোর কোনো উপায়, দিফা', তাদের ছিল না। আর সেই ভার নিয়ে উঠে দাঁড়ানোর ক্ষমতাও ছিল না, ওয়া লা কাদারূ 'আলা নুহূদিন বিহি। অর্থাৎ তাঁর পাঠে কিয়াম শুধু দাঁড়ানোর দিকে নয়, প্রতিরোধের দিকেও ঝুঁকে আছে। এই ঝোঁকটাই কুরতুবীর কাছে আলাদা এক ব্যাখ্যা হয়ে উঠেছে, যা আসছে দুটি অংশ পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Flight Nor Footing",
+          "bn": "পালানোও নেই, দাঁড়ানোও নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, in the Arabic, glosses qiyam with two nouns: min harabin wa la nuhud, of flight and not of rising. The English abridgement of his tafsir puts it as: they were unable to escape and run away from it. Al-Muyassar uses the same pair and places it inside the punishment: it was not possible for them to flee, nor to get up, from the punishment they were in. On this reading the verse closes the door a person still tries when disaster falls, which is to run.",
+            "bn": "ইবন কাসীর আরবি তাফসীরে কিয়ামের অর্থ দেন দুটি শব্দে: মিন হারাবিন ওয়া লা নুহূদ, পালানোও না, ওঠাও না। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা এমন: তারা শাস্তি থেকে বাঁচতে বা পালিয়ে যেতে পারেনি। মুয়াসসারও একই জোড়া ব্যবহার করে, আর তা বসায় শাস্তির ভেতরে: যে শাস্তিতে তারা পড়েছিল, তা থেকে পালানো বা উঠে দাঁড়ানো তাদের পক্ষে সম্ভব হয়নি। এ পাঠে বিপদ নামলে মানুষ শেষ যে পথটা চেষ্টা করে, দৌড়ে পালানো, আয়াত সেটাও বন্ধ করে দেয়।"
+          },
+          {
+            "en": "The English abridgement also places the verse in time, as what befell Thamud when the torment overtook them after their respite; the article on 51:44 discusses that respite. As-Sa'di gives the word a purpose instead of a picture: a qiyam by which they would escape the punishment, yanjuna bihi mina l-'adhab. He does not say whether that means rising, fleeing or resisting. So Ibn Kathir, al-Muyassar and as-Sa'di put escape at the centre of the word, while Qatada keeps to getting up.",
+            "bn": "ইংরেজি সংস্করণটি আয়াতকে সময়ের ভেতরেও বসায়: অবকাশের পর শাস্তি যখন সামূদকে পাকড়াও করল, তখনকার অবস্থা এটা। সেই অবকাশের আলোচনা আছে ৫১:৪৪ আয়াতের প্রবন্ধে। সা'দী শব্দটির কোনো ছবি আঁকেন না, বলেন তার উদ্দেশ্য: এমন কিয়াম, যা দিয়ে তারা শাস্তি থেকে বাঁচতে পারত, ইয়ানজূনা বিহি মিনাল 'আযাব। এর মানে ওঠা, পালানো, নাকি প্রতিরোধ, তা তিনি বলেন না। এভাবে ইবন কাসীর, মুয়াসসার ও সা'দী শব্দের কেন্দ্রে রাখেন বাঁচার পথকে, আর কাতাদা থাকেন উঠে দাঁড়ানোর অর্থে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Heavy to Stand Up To",
+          "bn": "যে ভার সামলানো যায় না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a second reading, also marked with qila. On it, qiyam is not a movement of the body at all. They could not manage, it says, to take the punishment of Allah upon themselves, to carry it, to stand up to it and to push it away from themselves. He supports it from ordinary speech: you say la aqumu li-hadha l-amr, I cannot stand up to this matter, meaning I cannot bear it. In that idiom, standing to a matter means coping with it, not being upright.",
+            "bn": "কুরতুবী আরেকটি ব্যাখ্যা উল্লেখ করেন, সেটিও 'কীলা' দিয়ে। এ ব্যাখ্যায় কিয়াম শরীরের কোনো নড়াচড়াই নয়। আল্লাহর শাস্তি নিজেদের ঘাড়ে নেওয়া, তা বহন করা, তার মোকাবিলায় দাঁড়ানো আর নিজেদের থেকে তা সরিয়ে দেওয়া, এর কোনোটিই তাদের সাধ্যে ছিল না। এর সমর্থনে তিনি আনেন রোজকার কথাবার্তা: লোকে বলে, লা আকূমু লিহাযাল আমর, অর্থাৎ এ কাজ আমি সামলাতে পারব না। এই বাগধারায় কোনো কাজের জন্য দাঁড়ানো মানে তা সামলানো, পায়ে ভর দিয়ে খাড়া থাকা নয়।"
+          },
+          {
+            "en": "This reading changes what is being denied. On Qatada's reading, the people lay where they fell. On al-Qurtubi's second reading, they met something they could not carry, whatever their posture. At-Tabari's own gloss, with its defence and its rising under the punishment, sits between the two. The commentators list these readings without ranking them, and this article does not rank them either; the words of the verse can carry each of them.",
+            "bn": "এ ব্যাখ্যায় না-বাচক কথাটার বিষয়ই বদলে যায়। কাতাদার পাঠে লোকগুলো যেখানে পড়েছিল সেখানেই পড়ে রইল। কুরতুবীর দ্বিতীয় ব্যাখ্যায় তারা এমন কিছুর মুখোমুখি হলো, যা বহন করার ক্ষমতা তাদের ছিল না, শরীর যে অবস্থাতেই থাকুক। প্রতিরোধ আর শাস্তির ভার নিয়ে ওঠার কথা মিলিয়ে তাবারীর নিজের ব্যাখ্যা বসে আছে এই দুই পাঠের মাঝামাঝি। তাফসীরকারেরা ব্যাখ্যাগুলো পাশাপাশি রেখেছেন, কোনোটিকে এগিয়ে রাখেননি। এখানেও কোনোটিকে এগিয়ে রাখা হচ্ছে না, কারণ আয়াতের শব্দ প্রতিটি অর্থই বহন করতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a remark from Ibn 'Abbas (RA), with no chain given: their bodies went, and their souls remained in the punishment. Al-Qurtubi does not say how the remark bears on the word qiyam, and none of the other commentaries read here relays it. It is reported here as he reports it, as a comment of Ibn 'Abbas and not as words of the Prophet ﷺ, and nothing further is built on it.",
+            "bn": "এরপর কুরতুবী ইবন আব্বাস (রাঃ)-এর একটি মন্তব্য আনেন, কোনো সনদ ছাড়াই: তাদের দেহ চলে গেল, আর তাদের রূহ রয়ে গেল শাস্তির মধ্যে। কিয়াম শব্দের সঙ্গে এ মন্তব্যের সম্পর্ক কী, কুরতুবী তা বলেন না। এখানে পড়া অন্য কোনো তাফসীরেও কথাটি নেই। তাই কুরতুবী যেভাবে এনেছেন, এখানেও সেভাবেই রাখা হলো: ইবন আব্বাসের মন্তব্য হিসেবে, নবী ﷺ-এর বাণী হিসেবে নয়। এর উপর আর কিছু দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Iqama Without Its Alif",
+          "bn": "আলিফ ছাড়া ইকামা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari also reports a note on the form of the word from some of the people of Arabic, ba'd ahl al-'arabiyya, whom he does not name. Their gloss of the phrase is fa-ma qamu biha, they did not stand up to it, and they said that had the verse read min iqama, it would also have been correct. Qiyam stands in for iqama with the alif dropped, as in 71:17, anbatakum mina l-ardi nabata, where nabata follows the verb anbata in place of inbata.",
+            "bn": "শব্দের গঠন নিয়ে তাবারী আরও একটি টীকা আনেন আরবি ভাষার কিছু পণ্ডিতের কাছ থেকে, যাঁদের তিনি বলেন বা'দু আহলিল 'আরাবিয়্যা। তাঁদের নাম তিনি জানান না। তাঁদের ব্যাখ্যায় বাক্যটির মানে ফামা কামূ বিহা, তারা এর মোকাবিলায় দাঁড়াতে পারেনি। তাঁরা বলেন, আয়াতে মিন ইকামা থাকলেও তা শুদ্ধ হতো। কিয়াম এখানে আলিফ বাদ দিয়ে ইকামার জায়গা নিয়েছে, যেমন ৭১:১৭ আয়াতে, আনবাতাকুম মিনাল আরদি নাবাতা। সেখানে আনবাতা ক্রিয়ার পরে ইনবাতের জায়গায় এসেছে নাবাত।"
+          },
+          {
+            "en": "At-Tabari relays the note without weighing it against Qatada, and neither he nor the grammarians use it to settle the readings above. Their gloss is still worth noticing. Qamu biha, they did not stand up to it, is a close turn of speech to the idiom al-Qurtubi quotes, where standing to a matter means coping with it. The grammarians do not draw that link themselves, and al-Qurtubi does not cite them; the likeness lies in the wording alone.",
+            "bn": "তাবারী টীকাটি জানিয়ে দেন, কাতাদার ব্যাখ্যার পাশে রেখে তার ওজন করেন না। ওপরের ব্যাখ্যাগুলোর মীমাংসায় তিনি বা ঐ ভাষাবিদেরা কেউই টীকাটি কাজে লাগান না। তবু তাঁদের ব্যাখ্যাটি খেয়াল করার মতো। কামূ বিহা, তারা এর মোকাবিলায় দাঁড়াতে পারেনি, কথাটির ভঙ্গি কুরতুবীর উদ্ধৃত বাগধারার খুব কাছাকাছি, যেখানে কোনো কাজের জন্য দাঁড়ানো মানে তা সামলানো। এ মিল ভাষাবিদেরা নিজেরা দেখাননি, কুরতুবীও তাঁদের উদ্ধৃত করেননি। মিলটুকু কেবল শব্দের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Redress, Strength or a Helper",
+          "bn": "বদলা, শক্তি, নাকি সাহায্যকারী"
+        },
+        "p": [
+          {
+            "en": "The second clause, wa ma kanu muntasirin, has its own set of glosses. At-Tabari's turns on redress: they were not able to take retaliation, an yastaqidu, from whoever had brought down upon them the punishment that came upon them. Intisar on this gloss is taking back what is owed, the redress a wronged party seeks. Against whoever had sent the punishment, the clause says, there was no such redress to be had.",
+            "bn": "দ্বিতীয় অংশ, ওয়া মা কানূ মুনতাসিরীন, নিয়েও আলাদা আলাদা ব্যাখ্যা আছে। তাবারীর ব্যাখ্যা বদলা নেওয়াকে ঘিরে: যে তাদের উপর শাস্তি নামিয়েছিল, তার কাছ থেকে বদলা নেওয়ার, আন ইয়াসতাকীদূ, সামর্থ্য তাদের ছিল না। এ ব্যাখ্যায় ইনতিসার মানে নিজের পাওনা আদায় করে নেওয়া, যেমন জুলুমের শিকার মানুষ প্রতিকার চায়। আয়াতের এই অংশ বলে, যে শাস্তি পাঠিয়েছিল, তার বিরুদ্ধে এমন কোনো প্রতিকার পাওয়ার উপায় ছিল না।"
+          },
+          {
+            "en": "Qatada, in both at-Tabari and al-Baghawi, reads it as strength: they had no strength with which to hold themselves back from Allah, ma kanat 'indahum min quwwatin yamtani'una biha mina llah. Al-Baghawi's own gloss is mumtani'in minna, holding out against Us, in the voice of the verse. Al-Qurtubi has mumtani'in mina l-'adhab, holding out against the punishment when they were destroyed, and then he turns to a helper: that is, they had no nasir.",
+            "bn": "তাবারী আর বাগাভী দুজনের বর্ণনাতেই কাতাদা এর অর্থ করেন শক্তি দিয়ে: তাদের কাছে এমন কোনো শক্তি ছিল না, যা দিয়ে তারা আল্লাহর হাত থেকে নিজেদের ঠেকিয়ে রাখতে পারত, মা কানাত 'ইন্দাহুম মিন কুওয়াতিন ইয়ামতানি'ঊনা বিহা মিনাল্লাহ। বাগাভীর নিজের ব্যাখ্যা মুমতানি'ঈনা মিন্না, আমার কাছ থেকে নিজেদের ঠেকিয়ে রাখতে পারা, আয়াতের বক্তার জবানিতে। কুরতুবী বলেন মুমতানি'ঈনা মিনাল 'আযাব, ধ্বংসের মুহূর্তে শাস্তি থেকে নিজেদের ঠেকিয়ে রাখা। তারপর তিনি আসেন সাহায্যকারীর কথায়: অর্থাৎ তাদের কোনো নাসির ছিল না।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di keep to the reflexive sense: they were not muntasirin li-anfusihim, able to help themselves. So the commentaries fetched here give the participle three senses: taking redress, holding out by their own strength, and having someone else to help. On each of them the verse answers no. Whoever might have avenged them, whatever strength they had, and whoever might have come to their aid, none of it was there.",
+            "bn": "মুয়াসসার আর সা'দী থাকেন নিজের দিকে ফেরা অর্থে: তারা নিজেদের সাহায্য করতে পারেনি, মুনতাসিরীনা লি-আনফুসিহিম। তাহলে এখানে পড়া তাফসীরগুলো এই শব্দটিকে তিনটি অর্থ দেয়: বদলা নেওয়া, নিজের শক্তিতে টিকে থাকা, আর বাইরের কারও সাহায্য পাওয়া। প্রতিটির বেলায় আয়াতের উত্তর, না। যে তাদের হয়ে বদলা নিতে পারত, যে শক্তি তাদের ছিল, যে তাদের পাশে এসে দাঁড়াতে পারত, তার কিছুই সেদিন ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Company and No Strength",
+          "bn": "দলবলও নেই, শক্তিও নেই"
+        },
+        "p": [
+          {
+            "en": "The same participle closes two other stories of a man undone. In 18:43, of the owner of the two gardens: there was no company to help him other than Allah, wa ma kana muntasira, nor could he defend himself. In 28:81, after the earth swallowed Qarun and his house: there was no company to help him other than Allah, wa ma kana mina l-muntasirin. In both, the clause comes paired with the absence of helpers, much as al-Qurtubi's gloss pairs it here.",
+            "bn": "একই শব্দ দিয়ে শেষ হয় আরও দুটি কাহিনি, যেখানে একজন মানুষ সর্বস্ব হারায়। ১৮:৪৩ আয়াতে দুই বাগানের মালিকের কথা: আল্লাহ ছাড়া তাকে সাহায্য করার কোনো দলবল ছিল না, ওয়া মা কানা মুনতাসিরা, নিজেকে রক্ষা করার সাধ্যও তার ছিল না। ২৮:৮১ আয়াতে, কারূন আর তার বাড়িসহ মাটি ধসে যাওয়ার পর: আল্লাহ ছাড়া তাকে সাহায্য করার কোনো দল ছিল না, ওয়া মা কানা মিনাল মুনতাসিরীন। দুই জায়গাতেই কথাটি এসেছে সাহায্যকারী না থাকার কথার সঙ্গে জোড়া বেঁধে, অনেকটা কুরতুবী এখানে যেভাবে দুটিকে জুড়েছেন।"
+          },
+          {
+            "en": "86:10 puts both halves of that gloss in a single line about man on the Day when secrets are tested, which 86:9 names: fa-ma lahu min quwwatin wa la nasir, he will have no strength and no helper. Qatada's quwwa and al-Qurtubi's nasir are the two nouns of that verse. None of the commentaries fetched for 51:45 cites these verses at this place; they are set here only because the Qur'an itself uses the same words.",
+            "bn": "৮৬:১০ আয়াতে এক লাইনেই এসেছে ঐ ব্যাখ্যার দুটি দিক। কথাটা সেই দিনের মানুষের, যেদিন গোপন বিষয় যাচাই করা হবে, যার উল্লেখ ৮৬:৯ আয়াতে: ফামা লাহূ মিন কুওয়াতিও ওয়ালা নাসির, তার না থাকবে কোনো শক্তি, না কোনো সাহায্যকারী। কাতাদার কুওয়া আর কুরতুবীর নাসির, দুটি শব্দই এ আয়াতে আছে। ৫১:৪৫ আয়াতের জন্য পড়া কোনো তাফসীর এখানে এসব আয়াতের উল্লেখ করেনি। এগুলো রাখা হলো শুধু এ কারণে যে কুরআন নিজেই একই শব্দ ব্যবহার করেছে।"
+          },
+          {
+            "en": "The root is not only a word of defeat. In 54:10 Nuh (AS) calls on his Lord, anni maghlubun fa-ntasir: I am overpowered, so help. And 42:39 counts among the qualities of the believers that when wronged they defend themselves, hum yantasirun, with 42:41 adding that whoever does so after being wronged is open to no blame. The verb that marks Thamud's helplessness here carries a prophet's plea and a believer's lawful redress elsewhere. What the verse denies Thamud is that, at that hour, any of it was theirs.",
+            "bn": "শব্দমূলটি শুধু পরাজয়ের শব্দ নয়। ৫৪:১০ আয়াতে নূহ (আঃ) তাঁর রবকে ডাকেন: আন্নী মাগলূবুন ফানতাসির, আমি পরাস্ত, তুমি প্রতিবিধান করো। আর ৪২:৩৯ আয়াতে মুমিনদের গুণের তালিকায় আছে, জুলুমের শিকার হলে তারা নিজেদের রক্ষা করে, হুম ইয়ানতাসিরূন। ৪২:৪১ আয়াত যোগ করে, জুলুমের পর যে এভাবে প্রতিকার নেয়, তার বিরুদ্ধে অভিযোগের কিছু নেই। যে ক্রিয়া এখানে সামূদের অসহায়তা বোঝায়, অন্যত্র সেটিই বহন করে একজন নবীর ফরিয়াদ আর একজন মুমিনের বৈধ প্রতিকার। সামূদের বেলায় আয়াত শুধু এটুকু বলে যে সেই মুহূর্তে এর কিছুই তাদের হাতে ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning Kept for Oneself",
+          "bn": "সতর্কবাণী নিজের জন্যই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the end of Thamud, a people whose story the Qur'an tells as closed and judged. It licenses nothing against any living person or community. It is not a verdict on anyone struck by lightning, an earthquake or any other disaster today, and nobody who cannot get up after a collapse, or who has no one to help them, is being described by it. Read rightly, it is a warning to oneself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেটুকুই বর্ণনা করে, যা তার শব্দে আছে: সামূদের পরিণতি, এমন এক জাতির, যাদের কাহিনি কুরআন বলে শেষ হয়ে যাওয়া ও মীমাংসিত কাহিনি হিসেবে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ বজ্রপাত, ভূমিকম্প বা অন্য কোনো দুর্যোগে যে আক্রান্ত, তার উপর এটা কোনো রায় নয়। ধসে পড়ার পর যে উঠতে পারে না, কিংবা যার পাশে দাঁড়ানোর কেউ নেই, এ আয়াত তার বর্ণনা দিচ্ছে না। ঠিকভাবে পড়লে এটা নিজের জন্য সতর্কবাণী।"
+          },
+          {
+            "en": "The surah turns that warning into an invitation a few verses later, in 51:50: so flee to Allah, I am to you from Him a clear warner. The contrast with this verse is close. Thamud, on the reading of Ibn Kathir and al-Muyassar, had no flight left when the punishment came. The surah's command is a flight still open to whoever hears it, and the direction it names runs toward Allah, not away from Him.",
+            "bn": "কয়েক আয়াত পরে, ৫১:৫০ আয়াতে, সূরা এই সতর্কবাণীকে আহ্বানে বদলে দেয়: অতএব আল্লাহর দিকে পালিয়ে এসো, আমি তাঁর পক্ষ থেকে তোমাদের জন্য স্পষ্ট সতর্ককারী। এ আয়াতের সঙ্গে বৈপরীত্যটা চোখে পড়ার মতো। ইবন কাসীর ও মুয়াসসারের পাঠে, শাস্তি যখন এল, সামূদের পালানোর কোনো পথ আর ছিল না। সূরার আদেশে যে পালানোর কথা, সে পথ যে শোনে তার জন্য এখনো খোলা। আর সে পথের দিক আল্লাহর দিকে, তাঁর কাছ থেকে দূরে নয়।"
+          },
+          {
+            "en": "So the questions turn on the reader. What do I count as my strength, and would it hold for a moment against the command of Allah? Whom do I imagine standing with me, and have I asked Him first? And when I fall in the smaller ways, through a sin or a habit, do I get up while getting up is still possible? The verse ends on a people who could not rise. Whoever reads it still can.",
+            "bn": "তাই প্রশ্নগুলো ফেরে পাঠকের দিকে। কোন জিনিসকে আমি নিজের শক্তি বলে ধরে রেখেছি? আল্লাহর আদেশের সামনে তা কি এক মুহূর্তও টিকবে? বিপদে কাদের আমি পাশে দেখব বলে ভাবি, আর তাদের আগে কি আল্লাহর কাছে চেয়েছি? ছোটখাটো পতনে, কোনো গুনাহ বা বদভ্যাসে পড়ে গেলে, ওঠার সুযোগ থাকতে থাকতে কি উঠে দাঁড়াই? আয়াত শেষ হয় এমন এক জাতির কথায়, যারা উঠতে পারেনি। যে আয়াতটি পড়ছে, সে এখনো পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "51:47-49": {
     "sections": [
       {

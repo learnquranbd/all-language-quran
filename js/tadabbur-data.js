@@ -54669,6 +54669,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Choose your direction while the choice is yours: those who spent life playing in denial will be shoved to the Fire, so walk towards Allah willingly now.",
     "lessonBn": "বেছে নেওয়ার সুযোগ থাকতেই নিজের পথ বেছে নিন: যারা অস্বীকারের খেলায় জীবন কাটিয়েছে, তাদের ধাক্কা দিয়ে আগুনে নেওয়া হবে, তাই এখনই স্বেচ্ছায় আল্লাহর দিকে হাঁটুন।"
+  },
+  "51:45": {
+    "reflectionEn": "Seven words close Thamud's story in this surah. When the blow fell, they could not get up, and they could not hold it off or answer it. Some read the rising as getting back on their feet, some as running away, and some as being able to bear what had come. The second clause is read as having no strength of their own, no way to take redress and no helper. On every reading, all that a people might lean on in a crisis was gone at the same moment. The story is theirs, closed and judged, and it is no verdict on anyone struck by disaster today. It turns the question inward: what am I leaning on, and have I turned to Allah while turning is still possible?",
+    "reflectionBn": "সাতটি শব্দে এ সূরায় সামূদের কাহিনি শেষ হয়। আঘাত যখন নেমে এল, তারা উঠে দাঁড়াতে পারল না, আঘাত ঠেকাতেও পারল না, তার জবাবও দিতে পারল না। কেউ এই ওঠাকে পড়েন পায়ে ভর দিয়ে দাঁড়ানো হিসেবে, কেউ পালিয়ে যাওয়া হিসেবে, কেউ আবার যা নেমে এসেছে তা সইতে পারা হিসেবে। দ্বিতীয় অংশের অর্থ করা হয় এভাবে: নিজেদের কোনো শক্তি ছিল না, প্রতিশোধ নেওয়ার উপায় ছিল না, পাশে দাঁড়ানোর কেউও ছিল না। যেভাবেই পড়ি, বিপদের দিনে মানুষ যেসব জিনিসে ভর দেয়, সব একসঙ্গে হারিয়ে গিয়েছিল। কাহিনিটা তাদের, তার মীমাংসা হয়ে গেছে। আজ যারা দুর্যোগে আক্রান্ত, তাদের কারও উপর এটা কোনো রায় নয়। প্রশ্নটা বরং ফেরে নিজের দিকে: আমি কিসের উপর ভর দিয়ে আছি? ফেরার সুযোগ থাকতে থাকতে আমি কি আল্লাহর দিকে ফিরেছি?",
+    "pointsEn": [
+      "If everything I lean on were taken from me in a single moment, what would still hold me up?",
+      "Is there a warning I keep putting off, as if the strength to answer it will always be there?",
+      "When I fall in a smaller way, through a sin or a failure, do I get up and turn back, or stay where I fell?",
+      "Whom do I picture standing with me when things go wrong, and have I asked Allah before I asked them?",
+      "What strength am I spending on defending myself against the truth that I could spend on turning towards it?"
+    ],
+    "pointsBn": [
+      "যা কিছুর উপর আমি ভর দিয়ে আছি, সব যদি এক মুহূর্তে কেড়ে নেওয়া হয়, তখনও কোন জিনিস আমাকে ধরে রাখবে?",
+      "কোনো সতর্কবাণী কি আমি বারবার পিছিয়ে রাখছি, যেন তার জবাব দেওয়ার শক্তি চিরকাল থেকেই যাবে?",
+      "ছোটখাটো পতনে, কোনো গুনাহ বা ব্যর্থতায় পড়ে গেলে আমি কি উঠে দাঁড়িয়ে ফিরে আসি, নাকি যেখানে পড়েছি সেখানেই পড়ে থাকি?",
+      "বিপদ এলে কাদের আমি পাশে দাঁড়াবে বলে ভাবি? তাদের কাছে চাওয়ার আগে আমি কি আল্লাহর কাছে চেয়েছি?",
+      "সত্যের বিরুদ্ধে নিজেকে বাঁচাতে আমি যে শক্তি খরচ করছি, সেই শক্তি কি সত্যের দিকে ফেরার কাজে লাগাতে পারতাম না?"
+    ],
+    "lessonEn": "Lean on Allah rather than on your own strength while you can still turn to Him, and read Thamud's fall as a warning to yourself, never as a verdict on anyone.",
+    "lessonBn": "যতক্ষণ ফেরার সুযোগ আছে, নিজের শক্তির উপর নয়, আল্লাহর উপর ভরসা রাখুন। আর সামূদের পতনকে পড়ুন নিজের জন্য সতর্কবাণী হিসেবে, কারও উপর রায় হিসেবে কখনো নয়।"
   }
 };
 
