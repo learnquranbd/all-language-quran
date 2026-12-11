@@ -1067,6 +1067,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "89:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Kalla of Al-Fajr",
+          "bn": "সূরা ফাজরের দ্বিতীয় কাল্লা"
+        },
+        "p": [
+          {
+            "en": "Kalla, idha dukkati al-ardu dakkan dakka: no! When the earth is pounded, a pounding, a pounding. The verse is six words in the Arabic, and it opens with the same particle that opened 89:17. There, kalla answered the man of 89:15 and 89:16, who read honour into plenty and humiliation into a narrowed provision, and four charges followed it: the orphan not honoured, the poor not fed, the inheritance devoured, and wealth loved with a love that is jamm. Here the particle returns once those charges are complete, and what follows it is not a fifth charge but a scene.",
+            "bn": "কাল্লা, ইযা দুক্কাতিল আরদু দাক্কান দাক্কা: না! যখন জমিনকে চূর্ণ করা হবে, চূর্ণের পর চূর্ণ। আরবীতে আয়াতটি ছয়টি শব্দের। শুরু হয়েছে সেই অব্যয় দিয়েই, যা দিয়ে ৮৯:১৭ শুরু হয়েছিল। সেখানে কাল্লা জবাব দিয়েছিল ৮৯:১৫ ও ৮৯:১৬-এর সেই মানুষকে, যে প্রাচুর্যে সম্মান দেখে আর রিযক সংকুচিত হলে দেখে লাঞ্ছনা। তারপর এসেছিল চারটি অভিযোগ: ইয়াতীমকে সম্মান না করা, মিসকিনকে খাবার না দেওয়া, মীরাস গিলে খাওয়া, আর সম্পদকে জাম্ম ভালোবাসায় ভালোবাসা। অভিযোগগুলো শেষ হতেই অব্যয়টি ফিরে এসেছে। কিন্তু এবার তার পরে পঞ্চম কোনো অভিযোগ নেই, আছে একটি দৃশ্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an marks the turn. After describing the evil traits of the unbelievers, it says, the passage reverts to the main theme that the surah stressed in its opening with five oaths, the punishment of the Hereafter, and it first mentions the process of the end of the world before the establishment of the Day of Resurrection. Two features of the wording stand out on the page. The verb dukkat is passive: the earth is pounded, and the verse does not name who pounds it. And the sentence that idha, when, opens does not close within this verse; the reader is carried on into the next.",
+            "bn": "মাআরিফুল কুরআন এই মোড়টা ধরিয়ে দেয়। তার ভাষায়, কাফেরদের মন্দ স্বভাবগুলো বলা শেষ হলে আলোচনা ফিরে যায় মূল বিষয়ে। সূরার শুরুতে পাঁচটি কসম দিয়ে সেই বিষয়ের উপরই জোর দেওয়া হয়েছিল: আখিরাতের শাস্তি। আর কিয়ামত কায়েম হওয়ার আগে সেখানে প্রথমে আসে দুনিয়া শেষ হওয়ার প্রক্রিয়া। শব্দচয়নে দুটি জিনিস চোখে পড়ে। দুক্কাত ক্রিয়াটি কর্মবাচ্যে: জমিনকে চূর্ণ করা হবে, কিন্তু কে করবেন, আয়াত তা বলে না। আর ইযা, অর্থাৎ যখন, দিয়ে যে বাক্য শুরু, তা এই আয়াতে শেষ হয় না। পাঠককে টেনে নিয়ে যায় পরের আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not So, or Truly So",
+          "bn": "এমন নয়, নাকি সত্যিই"
+        },
+        "p": [
+          {
+            "en": "The commentators give kalla two senses here. At-Tabari explains it as ma hakadha yanbaghi an yakuna al-amr: not so ought the matter to be. Al-Qurtubi and al-Baghawi open with the same words, and the Muyassar turns them toward the listeners: not so ought your state to be. Read this way, kalla is a refusal, and it looks back at what came before it. At-Tabari also relays, through Harmala ibn 'Imran, a sharper line from 'Umar the freedman of Ghufra: when you hear Allah say kalla, He is saying, you lied.",
+            "bn": "এখানে কাল্লার দুটি অর্থ তাফসীরকারেরা দেন। তাবারী ব্যাখ্যা করেন: মা হাকাযা ইয়ামবাগী আঁই ইয়াকূনাল আমর, অর্থাৎ ব্যাপারটা এমন হওয়া উচিত নয়। কুরতুবী আর বাগাভীও শুরু করেন ঠিক এই কথা দিয়ে। মুয়াসসার কথাটা ঘুরিয়ে দেয় শ্রোতাদের দিকে: তোমাদের অবস্থা এমন হওয়া উচিত নয়। এভাবে পড়লে কাল্লা একটা প্রত্যাখ্যান, যার দৃষ্টি পেছনের কথাগুলোর দিকে। তাবারী হারমালা ইবন ইমরানের সূত্রে গুফরার মুক্ত দাস উমরের আরও কড়া একটি কথাও আনেন: আল্লাহকে কাল্লা বলতে শুনলে বুঝবে, তিনি বলছেন, তুমি মিথ্যা বলেছ।"
+          },
+          {
+            "en": "Ibn Kathir reads it differently. In the Arabic of his tafsir, kalla here means haqqan, truly, and the abridged English renders it the same way: Nay, meaning, truly. On this reading the particle leans forward, confirming what comes next rather than answering what went before, and Ibn Kathir introduces the verse as Allah informing of what will happen on the Day of Judgement of the great horrors. Both senses are held by careful commentators on this very verse. The article records the two and does not choose between them; the reader can hear the word both ways.",
+            "bn": "ইবন কাসীর পড়েন অন্যভাবে। তাঁর আরবী তাফসীরে এখানে কাল্লার অর্থ হাক্কান, অর্থাৎ সত্যিই। সংক্ষিপ্ত ইংরেজি সংস্করণও একই কথা বলে: কাল্লা, মানে সত্যিই। এই পাঠে অব্যয়টির ঝোঁক সামনের দিকে। পেছনের কথার জবাব দেওয়ার চেয়ে সে বরং পরের কথাটাকে পাকা করে। ইবন কাসীর আয়াতটির ভূমিকাও দেন এভাবে: কিয়ামতের দিন যে ভয়াবহ বিপদগুলো ঘটবে, আল্লাহ তার খবর দিচ্ছেন। দুটি অর্থই এই আয়াতেই যত্নশীল তাফসীরকারদের কাছে পাওয়া যায়। এই লেখা দুটোই লিখে রাখে, কোনোটিকে বেছে নেয় না। পাঠক শব্দটিকে দুই কানেই শুনতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Aims for One Refusal",
+          "bn": "এক প্রত্যাখ্যানের তিন লক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Those who read kalla as a refusal still differ over what it refuses. Al-Qurtubi is direct: it is a rebuttal of their bending over the world, inkibabihim 'ala ad-dunya, and of their gathering it, because whoever does that will regret it on the day the earth is pounded, and the regret will not help. On his reading the target is the posture itself, a person bent over what he collects, and the pounding of the earth is set against that very gathering.",
+            "bn": "যাঁরা কাল্লাকে প্রত্যাখ্যান হিসেবে পড়েন, তাঁরাও একমত নন যে কোন জিনিসটা প্রত্যাখ্যাত। কুরতুবী সরাসরি বলেন: এটা দুনিয়ার উপর তাদের ঝুঁকে পড়া, ইনকিবাবিহিম আলাদ দুনইয়া, আর দুনিয়া জমানোর প্রতিবাদ। কারণ যে এমন করে, জমিন যেদিন চূর্ণ করা হবে সেদিন সে আফসোস করবে, আর সেই আফসোস কোনো কাজে আসবে না। তাঁর পাঠে লক্ষ্য হলো ভঙ্গিটাই: মানুষ নিজের সংগ্রহের উপর ঝুঁকে আছে। আর জমিন চূর্ণ হওয়ার কথা আসে ঠিক সেই জমানোর বিপরীতে।"
+          },
+          {
+            "en": "As-Sa'di places the weight on a false assumption of permanence. Kalla, he says: what you have loved of wealth, and competed over of pleasures, will not last for you; rather, ahead of you is a mighty day and an immense terror. Al-Baghawi, after giving the not-so sense, relays a third angle from Muqatil: they do not do what they were ordered to do concerning the orphan and the feeding of the poor. Here the refusal points back past the love of wealth to the duties left undone in 89:17 and 89:18.",
+            "bn": "সা'দী জোর দেন একটা ভুল ধারণার উপর: যা আছে তা চিরকাল থাকবে। তিনি বলেন, কাল্লা: সম্পদের যা কিছু তোমরা ভালোবেসেছ, ভোগের যা কিছু নিয়ে পাল্লা দিয়েছ, তা তোমাদের জন্য টিকে থাকবে না। বরং তোমাদের সামনে এক মহা দিবস, এক প্রচণ্ড বিভীষিকা। বাগাভী 'এমন হওয়া উচিত নয়' অর্থটি দেওয়ার পর মুকাতিলের সূত্রে তৃতীয় একটি দিক আনেন: ইয়াতীম আর মিসকিনকে খাওয়ানোর ব্যাপারে তাদের যা আদেশ করা হয়েছিল, তারা তা করে না। এখানে প্রত্যাখ্যানের আঙুল সম্পদপ্রেম পেরিয়ে চলে যায় ৮৯:১৭ ও ৮৯:১৮-এর অবহেলিত দায়িত্বের দিকে।"
+          },
+          {
+            "en": "So three commentators give three aims: the gathering itself in al-Qurtubi, the illusion that it lasts in as-Sa'di, and the neglected orphan and poor in Muqatil's line. They do not contradict each other outright, yet each puts the weight in a different place, and none of them says the others are wrong. The article leaves each reading with the commentator who gave it and does not rank them.",
+            "bn": "তাহলে তিনজনের কাছে তিনটি লক্ষ্য। কুরতুবীর কাছে জমানোটাই, সা'দীর কাছে তা টিকে থাকার ভ্রম, আর মুকাতিলের কথায় অবহেলিত ইয়াতীম ও মিসকিন। এরা একে অন্যকে সরাসরি খণ্ডন করে না। তবু প্রত্যেকে ভার রাখেন আলাদা জায়গায়, আর কেউই অন্যদের ভুল বলেন না। এই লেখা প্রতিটি পাঠকে তার বক্তার কাছেই রেখে দেয়, কোনোটিকে উপরে বা নিচে বসায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shaken, Crushed, Pressed Flat",
+          "bn": "কম্পন, চূর্ণ, সমতল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains dukkat as rujjat wa zulzilat zalzala: the earth is shaken and quaked with a quaking, and moved movement after movement. He adds that the people of interpretation said much the same, and gives Ibn 'Abbas through the chain of 'Ali ibn Abi Talha, in one word: its moving. The Muyassar puts the quake and its effect together: the earth is quaked, and part of it breaks part. For these readers the first image is motion, the ground that people built on and walked on as if it were fixed, set trembling.",
+            "bn": "তাবারী দুক্কাতের ব্যাখ্যা দেন রুজ্জাত ওয়া যুলযিলাত যালযালা: জমিনকে ঝাঁকানো হবে, প্রবল কম্পনে কাঁপানো হবে, নাড়ার পর আবার নাড়া হবে। তিনি জানান, তাফসীরের আলেমরাও প্রায় একই কথা বলেছেন। প্রমাণ হিসেবে আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর এক শব্দের ব্যাখ্যা আনেন: তার নড়াচড়া। মুয়াসসার কম্পন আর তার ফল একসঙ্গে বলে: জমিন কেঁপে উঠবে, তার এক অংশ আরেক অংশকে ভেঙে দেবে। এঁদের কাছে প্রথম ছবিটা গতির। যে মাটির উপর মানুষ ঘর তুলেছে, হেঁটেছে, যাকে অনড় ভেবেছে, সেটাই কাঁপতে থাকবে।"
+          },
+          {
+            "en": "Al-Qurtubi starts from the root: ad-dakk is breaking and pounding, al-kasr wa-d-daqq. He then sets two grammarians side by side. Az-Zajjaj says the earth is quaked so that part of it crushes part. Al-Mubarrad says it is pressed down and its height is gone, and he points to Arabic usage: a she-camel with no hump is called naqa dakka'. Al-Qurtubi adds that the Arabs say dakka al-shay' for a thing demolished, and cites a line of verse for it. One grammarian hears crushing; the other hears flattening.",
+            "bn": "কুরতুবী শুরু করেন শব্দমূল থেকে: আদ-দাক্ক মানে ভাঙা আর পিষে ফেলা, আল-কাসর ওয়াদ-দাক্ক। তারপর পাশাপাশি রাখেন দুই ব্যাকরণবিদকে। যাজ্জাজ বলেন, জমিন এমন কাঁপবে যে তার এক অংশ আরেক অংশকে গুঁড়িয়ে দেবে। মুবাররাদ বলেন, জমিনকে চেপে বসিয়ে দেওয়া হবে, তার উচ্চতা আর থাকবে না। প্রমাণ দেন আরবদের ভাষা থেকে: যে উটনীর কুঁজ নেই, তাকে বলে নাকা দাক্কা। কুরতুবী আরও বলেন, কোনো কিছু ধসে পড়লে আরবরা বলে দাক্কাশ শাই, আর এর পক্ষে একটি কবিতার চরণও আনেন। এক ব্যাকরণবিদ শোনেন গুঁড়িয়ে যাওয়া, অন্যজন শোনেন সমান হয়ে যাওয়া।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the literal sense as to pound or crush a thing into bits and pieces, and says the verse refers to the earthquakes that will crush the mountains and grind them to dust, so that the world is dissolved. Al-Qurtubi also notes that he has already discussed the word in Surat al-A'raf and Surat al-Haqqa. In those surahs it occurs at 7:143 and 69:14, and a reader who wants the fuller treatment of the root can follow it there.",
+            "bn": "মাআরিফুল কুরআনের মতে শব্দটির আক্ষরিক অর্থ কোনো জিনিসকে পিষে টুকরো টুকরো করা। তার ব্যাখ্যায় আয়াতটি সেই ভূমিকম্পগুলোর কথা বলছে, যা পাহাড়কে চূর্ণ করে ধুলো বানিয়ে দেবে, আর এভাবে দুনিয়া বিলীন হয়ে যাবে। কুরতুবী এটাও জানান যে শব্দটি নিয়ে তিনি আগেই সূরা আরাফ আর সূরা হাক্কায় আলোচনা করেছেন। ওই দুই সূরায় শব্দটি এসেছে ৭:১৪৩ ও ৬৯:১৪ আয়াতে। শব্দমূলের পূর্ণ আলোচনা যিনি চান, তিনি সেখানে খুঁজে নিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mountains, Houses, a Stretched Hide",
+          "bn": "পাহাড়, প্রাসাদ, টানটান চামড়া"
+        },
+        "p": [
+          {
+            "en": "What, then, is levelled? Al-Qurtubi records two answers, each introduced as it was said. In one, the earth's mountains and raised places are pounded until they are even. In the other, the earth becomes level as it is spread out, so that its houses, its palaces, its mountains and all its buildings are gone; from this sense, he says, the dukkan, a flat platform, takes its name, for the way it lies level. Al-Baghawi gives a single sweep: everything on the earth's back is broken, mountain, building and tree, until nothing remains on it.",
+            "bn": "তাহলে সমান হবে কী? কুরতুবী দুটি উত্তর লিখে রাখেন, দুটোই 'বলা হয়েছে' বলে। একটিতে জমিনের পাহাড় আর উঁচু জায়গাগুলো চূর্ণ হয়ে সমান হয়ে যাবে। অন্যটিতে জমিন বিছানোর মতো সমতল হয়ে যাবে, ফলে তার ঘরবাড়ি, প্রাসাদ, পাহাড় আর সব স্থাপনা মিলিয়ে যাবে। তিনি বলেন, এই অর্থ থেকেই দুক্কান নামটি এসেছে, অর্থাৎ চাতাল, কারণ তা বিছানো আর সমান। বাগাভী এক টানে বলেন: জমিনের পিঠে যা আছে, পাহাড়, দালান, গাছ, সবই ভেঙে পড়বে, তার উপর আর কিছুই অবশিষ্ট থাকবে না।"
+          },
+          {
+            "en": "Al-Qurtubi closes with a definition: ad-dakk is bringing the raised part of the earth down to the flat. That, he says, is the meaning of the words of Ibn Mas'ud and Ibn 'Abbas, that the earth will be stretched as a hide is stretched. He gives the saying without a chain. Ibn Kathir describes the same levelling from the side of the people on it: the earth is trodden and smoothed, the mountains are made even, and the creatures rise from their graves for their Lord.",
+            "bn": "কুরতুবী শেষ করেন একটি সংজ্ঞা দিয়ে: আদ-দাক্ক মানে জমিনের উঁচু অংশকে নামিয়ে সমতলে মিশিয়ে দেওয়া। তাঁর মতে ইবন মাসঊদ ও ইবন আব্বাস (রাঃ)-এর কথার অর্থ এটাই: জমিনকে টেনে বিছানো হবে, যেমন চামড়া টেনে বিছানো হয়। কথাটি তিনি সনদ ছাড়া আনেন। ইবন কাসীর একই সমতলের বর্ণনা দেন তার উপরের মানুষের দিক থেকে: জমিনকে মাড়িয়ে মসৃণ করা হবে, পাহাড়গুলো সমান করে দেওয়া হবে, আর সৃষ্টিজগৎ কবর থেকে উঠে দাঁড়াবে তাদের রবের সামনে।"
+          },
+          {
+            "en": "As-Sa'di gathers it into one phrase. The earth, the mountains and all that is on them are pounded until they are made qa'an safsafan, la 'iwaja fiha wa la amt: a level, empty plain with no curve in it and no rise. His wording draws on the description of the mountains in 20:106 and 20:107. Nothing that stood above the ground, by any of these readings, is left standing above it.",
+            "bn": "সা'দী সবটা একটি বাক্যে গুছিয়ে দেন। জমিন, পাহাড় আর তাদের উপর যা কিছু আছে, সব চূর্ণ করে বানানো হবে কা'আন সাফসাফা, লা ইওয়াজা ফীহা ওয়া লা আমত: শূন্য সমতল ময়দান, যেখানে কোনো বাঁক নেই, কোনো উঁচু-নিচু নেই। তাঁর শব্দগুলো নেওয়া ২০:১০৬ ও ২০:১০৭ আয়াতে পাহাড়ের বর্ণনা থেকে। এর কোনো পাঠেই মাটির উপরে যা মাথা তুলে দাঁড়িয়ে ছিল, তার কিছুই আর দাঁড়িয়ে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Pounding Is Doubled",
+          "bn": "চূর্ণ কেন দুবার"
+        },
+        "p": [
+          {
+            "en": "The verse does not stop at dakkan; it says dakkan dakka, a pounding, a pounding. Al-Qurtubi explains the doubling as marratan ba'da marra, time after time: the earth is quaked, part of it breaks part, and everything on its back is broken. Al-Baghawi uses the same phrase, time after time. At-Tabari's gloss carries the repetition inside it without commenting on the doubled word: moved movement after movement. For these three the doubling is a matter of blows, one striking after another until nothing is left upright.",
+            "bn": "আয়াতটি দাক্কান বলে থামে না, বলে দাক্কান দাক্কা: চূর্ণের পর চূর্ণ। কুরতুবী এই দ্বিরুক্তির ব্যাখ্যা দেন মাররাতান বা'দা মাররা, অর্থাৎ বারবার: জমিন কাঁপবে, তার এক অংশ আরেক অংশকে ভাঙবে, আর তার পিঠের সবকিছু ভেঙে পড়বে। বাগাভীও একই কথা বলেন, বারবার। তাবারী দ্বিরুক্ত শব্দটি নিয়ে আলাদা মন্তব্য করেন না, তবে তাঁর ব্যাখ্যার ভেতরেই পুনরাবৃত্তি আছে: নাড়ার পর আবার নাড়া। এই তিনজনের কাছে দ্বিরুক্তি মানে আঘাতের পর আঘাত, যতক্ষণ না কিছুই আর খাড়া থাকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the doubling as a sequence. Dakkan is repeated, it says, to show that there will be a series of earthquakes before the dissolution of the world, and it calls this the first stage of Resurrection; when it ends, the second stage begins. Ibn Kathir's gloss, by contrast, places the levelling and the rising of the creatures from their graves in a single sentence. The commentators give the repetition these different shapes, and the article does not settle which the verse intends.",
+            "bn": "মাআরিফুল কুরআন দ্বিরুক্তিকে পড়ে ধারাবাহিকতা হিসেবে। তার ভাষায়, দাক্কান শব্দটি দুবার এসেছে এটা বোঝাতে যে দুনিয়া বিলীন হওয়ার আগে একের পর এক ভূমিকম্প হবে। একে সে বলে কিয়ামতের প্রথম পর্যায়। এই পর্যায় শেষ হলে শুরু হবে দ্বিতীয় পর্যায়। অন্যদিকে ইবন কাসীরের ব্যাখ্যায় জমিন সমান হওয়া আর কবর থেকে সৃষ্টিজগতের উঠে আসা একই বাক্যে এসেছে। পুনরাবৃত্তিকে তাফসীরকারেরা এভাবে ভিন্ন ভিন্ন রূপ দেন। আয়াতের উদ্দেশ্য কোনটি, এই লেখা তার মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day When Regret Arrives",
+          "bn": "আফসোস আসার দিন"
+        },
+        "p": [
+          {
+            "en": "Several commentators read the pounding as the opening of a scene of regret. At-Tabari says that after kalla, Allah tells of their remorse over their evil deeds in the world and their anguish over what had gone before, at a time when remorse will not help them, and he introduces this verse with those words. Al-Baghawi frames it the same way, and al-Qurtubi's line has already been met: whoever bends over the world will regret it on that day. The Muyassar carries the sentence straight on into 89:22, with your Lord coming and the angels in rows.",
+            "bn": "কয়েকজন তাফসীরকার চূর্ণ হওয়ার কথাকে আফসোসের এক দৃশ্যের সূচনা হিসেবে পড়েন। তাবারী বলেন, কাল্লার পর আল্লাহ খবর দিচ্ছেন দুনিয়ায় করা মন্দ কাজের জন্য তাদের অনুশোচনার, আর আগে যা হয়ে গেছে তার জন্য তাদের হাহাকারের, এমন সময়ে যখন অনুশোচনা আর কোনো কাজে আসবে না। এই কথা দিয়েই তিনি আয়াতটির ভূমিকা দেন। বাগাভীও একইভাবে সাজান। কুরতুবীর কথা আগেই এসেছে: দুনিয়ার উপর যে ঝুঁকে থাকে, সেদিন সে আফসোস করবে। মুয়াসসার বাক্যটিকে সোজা নিয়ে যায় ৮৯:২২-এ, যেখানে আপনার রব আসবেন আর ফেরেশতারা আসবে সারিবদ্ধ হয়ে।"
+          },
+          {
+            "en": "That scene belongs to the verses that follow, and the article on 89:23 already tells it, so it is only pointed to here. None of the commentaries consulted for this verse attaches a hadith to it. Ibn Kathir's grouped English passage does carry narrations, but they concern 89:22 onward, and they are left with those verses. What this verse gives on its own is the ground giving way, and a sentence that does not end until the remembering of 89:23 has come.",
+            "bn": "সেই দৃশ্য পরের আয়াতগুলোর অংশ। ৮৯:২৩-এর লেখায় তা আগেই বলা হয়েছে, তাই এখানে শুধু ইঙ্গিত করা হলো। এই আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না। ইবন কাসীরের ইংরেজি দলবদ্ধ অংশে কিছু বর্ণনা আছে ঠিকই, কিন্তু সেগুলো ৮৯:২২ থেকে পরের আয়াতগুলো নিয়ে, তাই সেগুলো সেখানেই থাকল। এই আয়াত নিজে যা দেয় তা হলো পায়ের নিচের মাটি সরে যাওয়া, আর এমন এক বাক্য, যা ৮৯:২৩-এর স্মরণ না আসা পর্যন্ত শেষ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground Under the Gathering",
+          "bn": "সঞ্চয়ের নিচের মাটি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The kalla answers the habits that 89:17 to 89:20 describe, love of wealth and neglect of the orphan and the poor, and the verse announces what the text announces: an earth pounded flat and a day of regret. It licenses nothing against any living person or community. It names no one today, and it gives no one a right to point at a neighbour's house or savings and count him among those whom the kalla answers. The commentators aim it at habits, not at a people.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কাল্লা জবাব দেয় ৮৯:১৭ থেকে ৮৯:২০ পর্যন্ত বর্ণিত অভ্যাসগুলোর: সম্পদপ্রেম, আর ইয়াতীম ও মিসকিনের প্রতি অবহেলা। আয়াত যা ঘোষণা করে, তা-ই ঘোষণা করে: চূর্ণ হয়ে সমান হওয়া জমিন আর আফসোসের এক দিন। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। এটি আজ কারও নাম নেয় না। প্রতিবেশীর বাড়ি বা সঞ্চয়ের দিকে আঙুল তুলে তাকে কাল্লার লক্ষ্য বলার অধিকারও কাউকে দেয় না। তাফসীরকারেরা একে তাক করেন অভ্যাসের দিকে, কোনো জাতির দিকে নয়।"
+          },
+          {
+            "en": "What follows is this article's own reading, not a claim of any commentator. The verse sets two things side by side that are rarely seen together: what a person gathers, and the ground it is gathered on. Mountains, houses, palaces and trees are all named in the commentaries as levelled, and every store of wealth rests on them somewhere. The question it leaves is less how much I hold than what that holding has kept from the orphan and the poor nearby. That question can still be answered before the ground moves.",
+            "bn": "এরপরের কথাগুলো এই লেখার নিজস্ব পাঠ, কোনো তাফসীরকারের দাবি নয়। আয়াতটি পাশাপাশি রাখে দুটি জিনিস, যাদের আমরা কমই একসঙ্গে দেখি: মানুষ যা জমায়, আর যে মাটির উপর জমায়। তাফসীরগুলোতে পাহাড়, ঘরবাড়ি, প্রাসাদ আর গাছ, সবই সমান হয়ে যাওয়ার তালিকায় আছে। আর প্রতিটি সঞ্চয় এর কোনো না কোনোটির উপরেই রাখা। তাই আয়াত যে প্রশ্ন রেখে যায়, তা এই নয় যে আমার কাছে কতটা আছে। প্রশ্ন হলো, এই ধরে রাখা কাছের ইয়াতীম আর মিসকিনের কাছ থেকে কী আটকে রেখেছে। মাটি নড়ে ওঠার আগে এই প্রশ্নের জবাব এখনো দেওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "89:23": {
     "sections": [
       {

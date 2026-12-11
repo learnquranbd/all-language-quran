@@ -58035,6 +58035,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not step around a reminder: the one who avoids it is named by the greatest Fire, so take it in while turning back is still yours to choose.",
     "lessonBn": "উপদেশ এড়িয়ে পাশ কাটাবেন না। যে তা এড়িয়ে যায়, তাকে চেনানো হয়েছে সবচেয়ে বড় আগুন দিয়ে। তাই ফিরে আসার সুযোগ হাতে থাকতেই উপদেশ গ্রহণ করুন।"
+  },
+  "89:21": {
+    "reflectionEn": "Kalla: no, not so. The passage has just named four habits: the orphan left without honour, the poor left unfed, an inheritance swallowed whole, and wealth loved without measure. Now the same short word turns the eye from the purse to the ground beneath it. The earth will be pounded, and pounded again, until its mountains, its houses and every raised thing on its back lie flat. Whatever was gathered was gathered on that earth. The verse does not argue with the love of wealth; it shows where that love is standing. When the ground itself gives way, what of mine will still be standing? And whom have I walked past on my way to more?",
+    "reflectionBn": "কাল্লা: না, এমন নয়। ঠিক আগে চারটি অভ্যাসের কথা এসেছে। ইয়াতীমকে সম্মান না করা, মিসকিনকে খাবার না দেওয়া, উত্তরাধিকার পুরোটা গিলে ফেলা, আর সম্পদকে মাত্রাছাড়া ভালোবাসা। এবার ওই ছোট্ট শব্দটাই চোখ সরিয়ে নেয় থলে থেকে, নিয়ে যায় তার নিচের মাটিতে। জমিনকে চূর্ণ করা হবে, বারবার চূর্ণ করা হবে। পাহাড়, ঘরবাড়ি, তার পিঠে যা কিছু উঁচু হয়ে আছে, সব মিশে যাবে সমতলে। যা জমানো হয়েছিল, সবই তো জমানো হয়েছিল এই মাটির উপরেই। আয়াতটি সম্পদের ভালোবাসার সঙ্গে তর্কে যায় না। শুধু দেখিয়ে দেয়, সেই ভালোবাসা দাঁড়িয়ে আছে কোথায়। মাটিই যেদিন সরে যাবে, আমার কোন জিনিসটা তখনো দাঁড়িয়ে থাকবে? আর আরও পাওয়ার পথে আমি কাকে কাকে পাশ কাটিয়ে এসেছি?",
+    "pointsEn": [
+      "What am I still piling up as though the ground under it could never move?",
+      "Which orphan, poor neighbour or waiting heir has stood aside while I was busy gathering?",
+      "When the Qur'an says a firm no, do I let it stop me, or do I hurry on to the next verse?",
+      "If every raised thing on the earth is to be levelled, which of my efforts this year was aimed at something that lasts?",
+      "What one thing can I send ahead this week that will not be flattened with the rest?"
+    ],
+    "pointsBn": [
+      "কোন জিনিস আমি এখনো এমনভাবে জমিয়ে চলেছি, যেন তার নিচের মাটি কোনোদিন নড়বে না?",
+      "আমি যখন জমাতে ব্যস্ত ছিলাম, তখন কোন ইয়াতীম, কোন গরিব প্রতিবেশী বা কোন হকদার ওয়ারিস একপাশে দাঁড়িয়ে অপেক্ষা করেছে?",
+      "কুরআন যখন দৃঢ় গলায় না বলে, আমি কি সেখানে থেমে যাই, নাকি তাড়াহুড়ো করে পরের আয়াতে চলে যাই?",
+      "জমিনের উপর উঁচু সবকিছুই যদি সমান করে দেওয়া হয়, এ বছর আমার কোন চেষ্টাটা এমন কিছুর দিকে ছিল যা টিকে থাকবে?",
+      "এ সপ্তাহে এমন কোন একটা কাজ আমি আগেভাগে পাঠিয়ে রাখতে পারি, যা বাকি সবকিছুর সঙ্গে মাটিতে মিশে যাবে না?"
+    ],
+    "lessonEn": "Hold what you gather lightly: the earth it rests on will be pounded flat. Turn the love of wealth into care for the orphan and the poor while you still can.",
+    "lessonBn": "যা জমান, আলগা হাতে ধরুন। যে মাটির উপর তা রাখা, সেই মাটিই একদিন চূর্ণ হয়ে সমান হয়ে যাবে। সময় থাকতেই সম্পদের ভালোবাসাকে ইয়াতীম আর মিসকিনের প্রতি যত্নে বদলে নিন।"
   }
 };
 
