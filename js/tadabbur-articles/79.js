@@ -1799,6 +1799,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words Among His Works",
+          "bn": "কাজের তালিকায় দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-l-jibala arsaha: and the mountains, He set them firm. In Arabic the verse is two words, the shortest in the passage that runs from 79:27 to 79:33. That passage opens with a question put to those who denied the raising, a-antum ashaddu khalqan ami as-sama', are you harder to create, or the heaven? It then lists what Allah did. He built the sky, raised its ceiling, darkened its night, brought out its forenoon, spread the earth, and brought out of it its water and its pasture. This verse adds the last item before the purpose is stated.",
+            "bn": "ওয়াল জিবালা আরসাহা: আর পাহাড়গুলো, তিনি সেগুলো দৃঢ় করে গেড়ে দিয়েছেন। আরবিতে আয়াতটি মাত্র দুই শব্দের, ৭৯:২৭ থেকে ৭৯:৩৩ পর্যন্ত অংশে সবচেয়ে ছোট। অংশটি শুরু হয় পুনরুত্থান অস্বীকারকারীদের প্রতি একটি প্রশ্ন দিয়ে: আ-আনতুম আশাদ্দু খালকান আমিস সামা, তোমাদের সৃষ্টি কি বেশি কঠিন, নাকি আকাশের? তারপর আসে আল্লাহর কাজের তালিকা। তিনি আকাশ নির্মাণ করেছেন, তার ছাদ উঁচু করেছেন, তার রাত আঁধার করেছেন, সকাল বের করে এনেছেন। জমিন বিছিয়েছেন, তার ভেতর থেকে পানি আর চারণভূমি বের করেছেন। উদ্দেশ্যের কথা আসার আগে তালিকার শেষ কাজটি যোগ হয় এ আয়াতে।"
+          },
+          {
+            "en": "The next verse, 79:33, says what the whole list was for, and its entry already covers that ground: the provision, the livestock, and as-Sa'di's argument that the Maker of all this must raise the dead and repay them. The entry on 79:29 sets out how the commentators read the passage as an answer to the deniers. This article keeps to what belongs to these two words: how they are read, what the commentators supply in them, what they say the verb means, and the reports some of them place at this verse.",
+            "bn": "পরের আয়াত ৭৯:৩৩ বলে দেয় পুরো তালিকাটা কিসের জন্য, আর সে আয়াতের লেখায় এসব কথা আগেই এসেছে: ভোগের সামগ্রী, গৃহপালিত পশু, আর সা'দীর সেই যুক্তি যে এত কিছু যিনি বানিয়েছেন তিনি মৃতদের আবার উঠাবেন ও প্রতিদান দেবেন। তাফসীরকারেরা কীভাবে পুরো অংশটিকে অস্বীকারকারীদের জবাব হিসেবে পড়েন, তা আছে ৭৯:২৯-এর লেখায়। এখানে আলোচনা থাকবে কেবল এই দুই শব্দ নিয়ে। শব্দ দুটি কীভাবে পড়া হয়, তাফসীরকারেরা এর ভেতরে কী উহ্য ধরেন, ক্রিয়াটির অর্থ কী বলেন, আর কেউ কেউ এ আয়াতে কোন বর্ণনাগুলো এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mountains Named Before the Verb",
+          "bn": "ক্রিয়ার আগে পাহাড়ের নাম"
+        },
+        "p": [
+          {
+            "en": "Most readers recite wa-l-jibala, with the noun in the accusative. Al-Qurtubi calls this the reading of the generality, qira'at al-'amma, and explains the case ending by a verb left unstated before the noun: wa arsa al-jibala arsaha, and He set the mountains firm, He set them firm. The stated verb then repeats the act with a pronoun. On this account the mountains are the object of a verb from the first word, and the doer is Allah, as He is the doer of every act in the list before it.",
+            "bn": "বেশিরভাগ কারী পড়েন ওয়াল জিবালা, বিশেষ্যটি কর্মকারকে। কুরতুবী একে বলেন সাধারণের কিরাআত, কিরাআতুল আম্মা। এই কারকের ব্যাখ্যা তিনি দেন বিশেষ্যের আগে উহ্য একটি ক্রিয়া ধরে: ওয়া আরসাল জিবালা আরসাহা, আর তিনি পাহাড়গুলো গেড়ে দিয়েছেন, সেগুলো গেড়ে দিয়েছেন। পরে উচ্চারিত ক্রিয়াটি একটি সর্বনাম জুড়ে একই কাজের কথা আবার বলে। এ ব্যাখ্যায় প্রথম শব্দ থেকেই পাহাড় হলো কাজের লক্ষ্য, আর কর্তা আল্লাহ। আগের তালিকার প্রতিটি কাজের কর্তাও তিনিই।"
+          },
+          {
+            "en": "Al-Qurtubi then names four who read wa-l-jibalu, in the nominative: al-Hasan, 'Amr ibn Maymun, 'Amr ibn 'Ubayd and Nasr ibn 'Asim. He gives the grammatical reason in two words, 'ala al-ibtida', as the subject of a nominal sentence, so that it runs: and the mountains, He set them firm. He does not say the meaning changes, and in both readings the mountains are what is set firm and Allah sets them. The variation lies in the case ending, and al-Qurtubi reports it without preferring either.",
+            "bn": "এরপর কুরতুবী চারজনের নাম দেন, যারা পড়েছেন ওয়াল জিবালু, কর্তৃকারকে: হাসান, আমর ইবন মাইমূন, আমর ইবন উবাইদ আর নাসর ইবন আসিম। ব্যাকরণগত কারণটা তিনি বলেন দুই শব্দে, আলাল ইবতিদা, অর্থাৎ নামবাচক বাক্যের উদ্দেশ্য হিসেবে। তখন দাঁড়ায়: আর পাহাড়গুলো, তিনি সেগুলো গেড়ে দিয়েছেন। অর্থ বদলায় এমন কথা তিনি বলেন না। দুই কিরাআতেই পাহাড়কে দৃঢ় করা হয়েছে, আর দৃঢ় করেছেন আল্লাহ। পার্থক্য কেবল শব্দের শেষ স্বরে, আর কুরতুবী কোনোটিকে প্রাধান্য না দিয়েই দুটি উল্লেখ করেন।"
+          },
+          {
+            "en": "The verse has a twin two verses earlier. In 79:30, wa-l-arda ba'da dhalika dahaha, the earth is named first and the verb follows with a pronoun pointing back to it, just as the mountains are named first here. Between the two stands 79:31, which opens with a verb and no and. Al-Qurtubi raises that missing conjunction under this verse and answers it, reading akhraja as a circumstantial clause with an implied qad, as in 4:90. The question belongs to 79:31 and is only noted here.",
+            "bn": "দুই আয়াত আগে এ আয়াতের একটি জোড়া আছে। ৭৯:৩০-এ, ওয়াল আরদা বা'দা যালিকা দাহাহা, আগে জমিনের নাম এসেছে, পরে ক্রিয়া, আর ক্রিয়ার সঙ্গের সর্বনাম ফিরে গেছে জমিনের দিকে। এখানেও ঠিক তেমনি আগে পাহাড়ের নাম। মাঝখানে ৭৯:৩১, যা শুরু হয় ক্রিয়া দিয়ে, আগে কোনো ওয়া ছাড়া। ওয়া কেন নেই, এ প্রশ্ন কুরতুবী তোলেন এ আয়াতের আলোচনাতেই, আর উত্তর দেন এভাবে: আখরাজা হলো অবস্থাবাচক বাক্য, আগে কাদ উহ্য, যেমন ৪:৯০-এ। প্রশ্নটা ৭৯:৩১-এর, এখানে শুধু উল্লেখ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In It, Though Never Said",
+          "bn": "না বলা শব্দ: তার ভেতরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses arsaha with athbataha, He made them firm, and then points to something missing. In the wording, he says, a word has been left out, because the sense of the sentence made stating it unnecessary: fiha, in it. The full meaning is wa-l-jibala arsaha fiha, and the mountains He fixed in it, that is, in the earth. The verse never names the earth again. The listener carries it over from 79:30 and 79:31, where every clause is about the earth, its spreading, its water and its pasture.",
+            "bn": "তাবারী আরসাহা-র অর্থ করেন আসবাতাহা, তিনি সেগুলোকে অটল করেছেন। তারপর দেখিয়ে দেন, বাক্যে একটি শব্দ বাদ পড়েছে। কথার ধারা থেকেই তা বোঝা যায় বলে উচ্চারণের দরকার পড়েনি। শব্দটি ফীহা, তার ভেতরে। পুরো অর্থ: ওয়াল জিবালা আরসাহা ফীহা, আর পাহাড়গুলো তিনি তার ভেতরে, মানে জমিনে, গেড়ে দিয়েছেন। আয়াতে জমিনের নাম আর আসেনি। শ্রোতা সেটা সঙ্গে নিয়ে আসেন ৭৯:৩০ আর ৭৯:৩১ থেকে। সেখানে প্রতিটি বাক্যই জমিন নিয়ে: তাকে বিছানো, তার পানি, তার চারণভূমি।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss makes the same word explicit and adds a purpose: athbataha fiha awtadan laha, He fixed them in it as pegs for it. The Muyassar, in its single paraphrase of 79:28 to 79:33, uses the same noun: He fixed the mountains in it as pegs for it. The image is the Qur'an's own. The surah just before this one says in 78:7, wa-l-jibala awtada, and the mountains as pegs. Both commentators bring that word to a verse that does not itself contain it.",
+            "bn": "কুরতুবীর ব্যাখ্যায় শব্দটি স্পষ্ট হয়ে আসে, সঙ্গে আসে উদ্দেশ্যও: আসবাতাহা ফীহা আওতাদান লাহা, তিনি সেগুলো তার ভেতরে গেঁথেছেন তার খুঁটি হিসেবে। মুয়াসসার ৭৯:২৮ থেকে ৭৯:৩৩ এক ব্যাখ্যায় বলতে গিয়ে একই শব্দ ব্যবহার করে: তিনি জমিনে পাহাড়গুলো গেঁথে দিয়েছেন তার খুঁটি করে। ছবিটা কুরআনেরই। ঠিক আগের সূরায় ৭৮:৭ আয়াতে আছে, ওয়াল জিবালা আওতাদা, আর পাহাড়গুলোকে খুঁটি। এ আয়াতে শব্দটি নেই, তবু দুই তাফসীরই সেটা এখানে নিয়ে এসেছে।"
+          },
+          {
+            "en": "So two short words carry more than they say. The stated pronoun in arsaha points back to the mountains. The unstated fiha points to the earth. And laha, in the two glosses, says whom the mountains are for. On this reading the mountains are not described for their own sake. They are named as something done to the earth and done for it, in a list whose every item was done by the same Maker.",
+            "bn": "ফলে ছোট্ট দুটি শব্দ যতটা বলে, বহন করে তার চেয়ে বেশি। আরসাহা-র উচ্চারিত সর্বনাম ফিরে যায় পাহাড়ের দিকে। উহ্য ফীহা নির্দেশ করে জমিনকে। আর দুই ব্যাখ্যার লাহা বলে দেয় পাহাড় কার জন্য। এভাবে পড়লে পাহাড়ের বর্ণনা পাহাড়ের নিজের খাতিরে আসেনি। জমিনের ওপর করা, জমিনের জন্য করা একটি কাজ হিসেবেই তার নাম এসেছে, এমন এক তালিকায় যার প্রতিটি কাজ একই স্রষ্টার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled, Fixed, Made Firm",
+          "bn": "থিতু, অটল, পাকাপোক্ত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the verb its fullest gloss among the commentators fetched. He uses three verbs where the verse uses one: qarraraha wa athbataha wa akkadaha fi amakiniha, He settled them, fixed them and made them firm in their places. The English abridgement of his tafsir renders the same line as He settled them, made them firm, and established them in their places. As-Sa'di is briefer: thabbataha fi al-ard, He made them firm in the earth. Al-Baghawi's text on this verse, as fetched, gives the verse's own words and nothing more.",
+            "bn": "যে তাফসীরগুলো দেখা হয়েছে, তার মধ্যে ক্রিয়াটির সবচেয়ে বিস্তারিত ব্যাখ্যা ইবন কাসীরের। আয়াতে ক্রিয়া একটি, তিনি ব্যবহার করেন তিনটি: কাররারাহা ওয়া আসবাতাহা ওয়া আক্কাদাহা ফী আমাকিনিহা, তিনি সেগুলোকে নিজ নিজ জায়গায় থিতু করেছেন, অটল করেছেন, পাকাপোক্ত করেছেন। তাঁর তাফসীরের ইংরেজি সংক্ষেপেও একই কথা। সা'দী আরও সংক্ষেপে বলেন: সাব্বাতাহা ফিল আরদ, তিনি সেগুলো জমিনে দৃঢ় করে বসিয়েছেন। এ আয়াতে বাগাভীর যে পাঠ পাওয়া গেছে, তাতে শুধু আয়াতের শব্দগুলোই আছে, আর কিছু নেই।"
+          },
+          {
+            "en": "Ibn Kathir does not stop at the verbs. He closes the gloss with four of Allah's names: wa huwa al-Hakim al-'Alim, ar-Ra'uf bi-khalqihi ar-Rahim, and He is the All-Wise, the All-Knowing, the Kind to His creation, the Merciful. He gives no explanation of the choice. Set where he sets them, the names turn a statement about rock into a statement about its Maker: the placing is wise, it is done with knowledge, and it is a kindness to those who live on the ground the mountains hold.",
+            "bn": "ইবন কাসীর শুধু ক্রিয়াগুলো বলেই থামেন না। ব্যাখ্যা শেষ করেন আল্লাহর চারটি নাম দিয়ে: ওয়া হুওয়াল হাকীমুল আলীম, আর-রাঊফু বিখালকিহির রাহীম, তিনি প্রজ্ঞাময়, সর্বজ্ঞ, সৃষ্টির প্রতি স্নেহশীল, পরম দয়ালু। নামগুলো কেন বেছে নিলেন, তা তিনি ব্যাখ্যা করেন না। কিন্তু যেখানে তিনি সেগুলো রেখেছেন, সেখানে পাথরের কথা হয়ে যায় পাথরের স্রষ্টার কথা। পাহাড় বসানো প্রজ্ঞার কাজ, জেনে-বুঝে করা কাজ। আর যারা সেই পাহাড়ে আটকে রাখা মাটিতে বাস করে, তাদের প্রতি এ এক অনুগ্রহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured by Those Who Live There",
+          "bn": "মাপকাঠি তার বাসিন্দারা"
+        },
+        "p": [
+          {
+            "en": "Qatada, in a report at-Tabari carries with its chain through Bishr, Yazid and Sa'id, glosses the verse in a short phrase: athbataha la tamidu bi-ahliha, He made it firm, so that it does not sway with its people. The swaying is the earth's, and the people named are those who live on it. Like the laha of al-Qurtubi and the Muyassar, Qatada's bi-ahliha measures the favour by those it serves. The firmness is described from the side of the ones standing on the ground, not from the side of the rock.",
+            "bn": "তাবারী বিশর, ইয়াযীদ ও সাঈদের সূত্রে কাতাদার একটি বক্তব্য এনেছেন, যেখানে তিনি ছোট্ট এক বাক্যে আয়াতের ব্যাখ্যা দেন: আসবাতাহা লা তামীদু বিআহলিহা, তিনি তাকে অটল করেছেন, যাতে তা বাসিন্দাদের নিয়ে দুলে না ওঠে। দোলার কথা জমিনের, আর যাদের কথা বলা হলো তারা জমিনের বাসিন্দা। কুরতুবী আর মুয়াসসারের লাহা-র মতোই কাতাদার বিআহলিহা অনুগ্রহটা মাপে যাদের কাজে লাগে তাদের দিয়ে। স্থিরতার বর্ণনা এসেছে মাটিতে দাঁড়ানো মানুষের দিক থেকে, পাথরের দিক থেকে নয়।"
+          },
+          {
+            "en": "Two other verses state the purpose outright, with the word rawasi, the firm ones, and the phrase an tamida, lest it sway, with you in 16:15 and with them in 21:31. Their entries work through what the commentators say about mayd, swaying, and the grammar of the phrase, and that ground is not repeated here. What 79:32 gives is the verb arsa alone, without the reason, placed in a list of works. The reason is left to the glosses, and the verse that follows names whom the whole list was for.",
+            "bn": "অন্য দুটি আয়াত উদ্দেশ্যটা সরাসরি বলে দেয়। সেখানে শব্দ রাওয়াসী, অটল পাহাড়, আর বাক্যাংশ আন তামীদা, যাতে দুলে না ওঠে: ১৬:১৫-এ তোমাদের নিয়ে, ২১:৩১-এ তাদের নিয়ে। মাইদ বা দোলা শব্দ নিয়ে তাফসীরকারেরা কী বলেন, বাক্যাংশটির ব্যাকরণ কী, সে দুই আয়াতের লেখায় তা বিস্তারিত এসেছে, এখানে আর বলা হলো না। ৭৯:৩২ দেয় শুধু আরসা ক্রিয়াটি, কারণ ছাড়াই, কাজের এক তালিকার ভেতরে। কারণটা রইল ব্যাখ্যাকারদের হাতে, আর পরের আয়াত বলে দেয় পুরো তালিকা কাদের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Created Before, Spread After",
+          "bn": "সৃষ্টি আগে, বিস্তার পরে"
+        },
+        "p": [
+          {
+            "en": "This verse stands in the stretch that 79:30 opens with ba'da dhalika, after that. As-Sa'di uses his comment on 79:32 to separate two events. Allah spread the earth, daha, after creating the sky, he says, as these verses state in plain words. The creation of the earth itself came before the sky, and he quotes 41:9 to 41:11 for it: the earth created in two days, then the turning to the sky while it was smoke, and the command to both to come, willingly or unwillingly.",
+            "bn": "এ আয়াত সেই অংশের ভেতরে, যা ৭৯:৩০ শুরু করেছে বা'দা যালিকা, তারপর, বলে। সা'দী ৭৯:৩২-এর আলোচনায় দুটি ঘটনাকে আলাদা করেন। তাঁর কথা: আকাশ সৃষ্টির পর আল্লাহ জমিন বিছিয়েছেন, দাহা, এ আয়াতগুলো স্পষ্ট ভাষায় তা-ই বলছে। কিন্তু জমিনের মূল সৃষ্টি হয়েছে আকাশের আগে। এর দলিল হিসেবে তিনি ৪১:৯ থেকে ৪১:১১ উদ্ধৃত করেন: দুই দিনে জমিনের সৃষ্টি, তারপর ধোঁয়ার আকারে থাকা আকাশের দিকে মনোনিবেশ, আর দুটিকেই আদেশ, ইচ্ছায় হোক বা অনিচ্ছায়, চলে এসো।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English, in its comment on 79:30, gives the same order and says it was set out earlier, in Surat Ha Mim as-Sajdah: the earth was created before the heaven but was spread out only after it. He presents this as the meaning of what Ibn 'Abbas and others said, and as the explanation preferred by Ibn Jarir at-Tabari. The question of order has its own full treatment in the entries on 41:10 and 41:11, and this article does not rebuild it. It notes only where this verse stands: inside the list that follows ba'da dhalika.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষেপ ৭৯:৩০-এর আলোচনায় একই ক্রম দেয়, আর বলে এ কথা আগেই এসেছে সূরা হা-মীম আস-সাজদায়: জমিন সৃষ্টি হয়েছে আকাশের আগে, কিন্তু বিছানো হয়েছে আকাশের পরে। এটাকে তিনি ইবন আব্বাস (রাঃ) ও অন্যদের কথার মর্ম বলে উল্লেখ করেন, আর জানান ইবন জারীর তাবারীও এ ব্যাখ্যাই পছন্দ করেছেন। ক্রমের প্রশ্নটি পূর্ণভাবে আলোচিত হয়েছে ৪১:১০ ও ৪১:১১-এর লেখায়, এখানে তা নতুন করে গড়া হলো না। শুধু এটুকু বলা থাকল, এ আয়াতের জায়গা বা'দা যালিকা-র পরের তালিকার ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports Set Beside It",
+          "bn": "পাশে রাখা দুটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Two commentators bring narrations to this verse. Ibn Kathir relays from Imam Ahmad a narration through Anas ibn Malik (RA), raised to the Prophet ﷺ, on the earth's swaying at its creation and the placing of the mountains. Ibn Kathir gives it no grading here. At-Tirmidhi records it through the same route from Yazid ibn Harun, in Jami' at-Tirmidhi 3369, and calls it gharib, rare, saying he knows it as raised only through this one route. For that reason this article neither quotes nor paraphrases it, and builds nothing on it.",
+            "bn": "দুজন তাফসীরকার এ আয়াতে বর্ণনা এনেছেন। ইবন কাসীর ইমাম আহমাদ থেকে আনাস ইবন মালিক (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা উল্লেখ করেন। বিষয়: সৃষ্টির সময় জমিনের দোলা আর পাহাড় বসানো। এখানে ইবন কাসীর এর কোনো মান উল্লেখ করেননি। তিরমিযী ইয়াযীদ ইবন হারূন থেকে একই সূত্রে এটি এনেছেন, জামি আত-তিরমিযী ৩৩৬৯-এ, আর একে বলেছেন গরীব, বিরল। তিনি জানান, নবী ﷺ পর্যন্ত পৌঁছানো অবস্থায় এটি কেবল এই একটি সূত্রেই তাঁর জানা। তাই এ লেখায় বর্ণনাটি উদ্ধৃত করা হয়নি, ভাবার্থও দেওয়া হয়নি, এর ওপর কিছু দাঁড় করানোও হয়নি।"
+          },
+          {
+            "en": "The second is a report from 'Ali ibn Abi Talib (RA), given as his own words and not raised to the Prophet ﷺ. At-Tabari carries it with his chain under this verse, and Ibn Kathir quotes it from him and closes with one word of his own, gharib, rare. It too concerns the earth at its creation and its anchoring. The entry on 16:15 reports the same narration where at-Tabari and others carry it under that verse. Here it is only noted, and nothing in this article rests on it.",
+            "bn": "দ্বিতীয়টি আলী ইবন আবী তালিব (রাঃ)-এর একটি বক্তব্য, তাঁর নিজের কথা হিসেবে, নবী ﷺ পর্যন্ত পৌঁছানো নয়। তাবারী নিজের সূত্রসহ এ আয়াতের অধীনে এটি এনেছেন। ইবন কাসীর তাঁর থেকে উদ্ধৃত করে শেষে নিজের একটি শব্দ জুড়ে দেন: গরীব, বিরল। এর বিষয়ও সৃষ্টির সময়ের জমিন আর তাকে স্থির করা। ১৬:১৫-এর লেখায় এই বর্ণনা এসেছে, যেখানে তাবারী ও অন্যরা সে আয়াতের অধীনে এটি এনেছেন। এখানে শুধু উল্লেখ রইল, এ লেখার কোনো কথা এর ওপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it, and none gives an occasion of revelation. That is a correct outcome for a verse like this one, whose meaning does not wait on a narration. Two words in a list of Allah's works are glossed by every commentator who comments at all with the same few verbs, to settle, to fix and to make firm, and, in Qatada's report, with a single purpose: that the ground not sway with the people on it.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি। এমন আয়াতের বেলায় এটাই সঠিক ফল, কারণ এর অর্থ কোনো বর্ণনার অপেক্ষায় নেই। আল্লাহর কাজের তালিকায় দুটি শব্দ। যাঁরাই ব্যাখ্যা দিয়েছেন, সবাই দিয়েছেন একই কয়েকটি ক্রিয়ায়: থিতু করা, অটল করা, পাকাপোক্ত করা। আর কাতাদার বক্তব্যে আছে একটিই উদ্দেশ্য: মাটি যেন তার ওপরের মানুষদের নিয়ে দুলে না ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even What Stays Put Was Put",
+          "bn": "যা অনড়, তাকেও বসানো হয়েছে"
+        },
+        "p": [
+          {
+            "en": "A mountain is the plainest picture a person has of something that does not move. Travellers steer by it, and towns are named after it. The verse takes that picture and gives it a doer: arsaha, He set them firm. In this sentence the firmness is not the mountain's own property but something done to it. Ibn Kathir's three verbs say the same thing three ways, and each has Allah as its subject. What looks like the most independent thing on the horizon is, in the verse's grammar, an object.",
+            "bn": "যা নড়ে না, তার সবচেয়ে সহজ ছবি মানুষের কাছে পাহাড়। পথিক তাকে দেখে পথ চেনে, জনপদের নাম হয় তার নামে। আয়াতটি সেই ছবিটা নিয়ে তার একজন কর্তা দেখিয়ে দেয়: আরসাহা, তিনি সেগুলো গেড়ে দিয়েছেন। এ বাক্যে দৃঢ়তা পাহাড়ের নিজের গুণ নয়, তার ওপর করা একটি কাজ। ইবন কাসীরের তিনটি ক্রিয়া একই কথা তিনভাবে বলে, আর প্রতিটির কর্তা আল্লাহ। দিগন্তে যাকে সবচেয়ে স্বাধীন মনে হয়, আয়াতের ব্যাকরণে সে কাজের লক্ষ্য মাত্র।"
+          },
+          {
+            "en": "That is where the verse meets the reader. Much of what holds a life steady is just as easy to stop noticing: a floor that stays level, a house that stands, a routine that holds, health that has not yet failed. The surah lists such works before people who doubted the raising, and the list says the same about each item: He did it. Whoever has stood on steady ground every day of his life has been living on one of the works in this list, without ever being asked to pay for it.",
+            "bn": "এখানেই আয়াতটি পাঠকের কাছে এসে দাঁড়ায়। জীবনকে যা স্থির রাখে, তার অনেক কিছুই এমনভাবে চোখের আড়ালে চলে যায়: সমান থাকা মেঝে, দাঁড়িয়ে থাকা ঘর, ঠিকঠাক চলা দিনের রুটিন, এখনো ভেঙে না পড়া সুস্থতা। পুনরুত্থানে যারা সন্দেহ করত, তাদের সামনে সূরাটি এমন কাজগুলোর তালিকা দেয়, আর প্রতিটির বেলায় একই কথা: তিনিই করেছেন। জীবনের প্রতিটি দিন যে স্থির মাটিতে দাঁড়িয়েছে, সে এ তালিকার একটি কাজের ওপরই বেঁচে আছে, অথচ তার দাম কখনো চাওয়া হয়নি।"
+          },
+          {
+            "en": "The root of arsa, r-s-w, returns ten verses later. In 79:42 they ask the Prophet ﷺ about the Hour, ayyana mursaha, and what that word means there belongs to its own verse. The surah that opened its account of the Day with ar-rajifa, the quaking, in 79:6, and that shows the mountains fixed in 79:32, comes back before it closes to the Hour. Steady ground is given, and given for a while. The verse asks the listener to notice the gift while still standing on it.",
+            "bn": "আরসা ক্রিয়ার মূল র-স-ও ফিরে আসে দশটি আয়াত পরে। ৭৯:৪২-এ লোকেরা নবী ﷺ-কে কিয়ামত সম্পর্কে জিজ্ঞেস করে, আইয়ানা মুরসাহা। সেখানে শব্দটির অর্থ কী, তা সে আয়াতেরই আলোচনা। যে সূরা ৭৯:৬-এ আর-রাজিফা, প্রকম্পনকারী, দিয়ে সেই দিনের বর্ণনা শুরু করেছিল, আর ৭৯:৩২-এ দেখিয়েছে পাহাড় গেড়ে দেওয়ার কথা, শেষ হওয়ার আগে সে আবার কিয়ামতের কথায় ফেরে। স্থির মাটি দান, তবে নির্দিষ্ট সময়ের জন্য। আয়াতটি চায়, সেই মাটিতে দাঁড়িয়ে থাকতে থাকতেই শ্রোতা দানটা চিনে নিক।"
+          }
+        ]
+      }
+    ]
+  },
   "79:33": {
     "sections": [
       {

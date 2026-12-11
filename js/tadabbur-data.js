@@ -57541,6 +57541,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you guard most closely today will one day be left untended. Give your best care now to the deeds that will stay with you.",
     "lessonBn": "আজ যা সবচেয়ে যত্নে আগলে রাখছেন, একদিন তা অযত্নে পড়ে থাকবে। তাই এখনই সবচেয়ে বেশি যত্ন দিন সেই আমলে, যা আপনার সঙ্গে থেকে যাবে।"
+  },
+  "79:32": {
+    "reflectionEn": "Two words in Arabic: and the mountains, He set them firm. The surah has been listing what Allah did with the sky and the earth, and now it names the heaviest and most unmoving things a person ever sees, and says they did not place themselves. Someone set them there and fixed them, so that the ground would hold steady under the people who live on it. I build, sleep, walk and pray on that steadiness every day, and I almost never notice it. A mountain is the very picture of what stays put, and this verse reminds me that even what stays put was put there. What in my life feels so solid that I have forgotten it was given?",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দ: আর পাহাড়গুলো, তিনি সেগুলো দৃঢ় করে গেড়ে দিয়েছেন। সূরাটি এতক্ষণ আকাশ আর জমিন নিয়ে আল্লাহর কাজের তালিকা দিচ্ছিল। এবার নাম এল মানুষের চোখে পড়া সবচেয়ে ভারী, সবচেয়ে অনড় জিনিসের। আর বলা হলো, ওরা নিজে নিজে বসে যায়নি। কেউ ওদের সেখানে বসিয়েছেন, শক্ত করে গেঁথে দিয়েছেন, যাতে জমিনের ওপর যারা থাকে তাদের পায়ের নিচের মাটি স্থির থাকে। সেই স্থিরতার ওপরই আমি রোজ ঘর বাঁধি, ঘুমাই, হাঁটি, নামাজ পড়ি, অথচ প্রায় কখনো খেয়াল করি না। অনড় জিনিসের সবচেয়ে চেনা ছবি পাহাড়। এ আয়াত মনে করিয়ে দেয়, যা অনড় তাকেও কেউ বসিয়েছেন। আমার জীবনে কোন জিনিস এতটাই মজবুত লাগে যে ভুলেই গেছি, ওটা দান হিসেবে পাওয়া?",
+    "pointsEn": [
+      "When did I last notice the ground under me holding still, and thank the One who made it hold?",
+      "Which things in my life feel so solid that I have stopped seeing them as gifts: health, home, family, faith?",
+      "Where am I leaning on something as if it held itself up, and forgetting the One who holds it?",
+      "The surah lists these works for people who doubted the raising. When I look at a mountain, does the return feel nearer to me, or do I look and see only rock?",
+      "If my steadiness was given to me, how can I pass a little of it on to someone whose ground is shaking?"
+    ],
+    "pointsBn": [
+      "পায়ের নিচের মাটি যে স্থির আছে, শেষ কবে তা খেয়াল করেছি? যিনি তাকে স্থির রেখেছেন, তাঁর শুকরিয়া কি আদায় করেছি?",
+      "জীবনের কোন জিনিসগুলো এতটা মজবুত মনে হয় যে সেগুলোকে আর দান বলে দেখি না: সুস্থতা, ঘর, পরিবার, ঈমান?",
+      "কোথায় আমি এমন কিছুর ওপর ভর দিয়ে আছি, যেন সেটা নিজের জোরেই দাঁড়িয়ে, আর যিনি তাকে ধরে রেখেছেন তাঁকে ভুলে গেছি?",
+      "যারা পুনরুত্থানে সন্দেহ করত, তাদের সামনেই সূরাটি এ কাজগুলোর তালিকা দেয়। পাহাড়ের দিকে তাকালে আখিরাতে ফেরা কি আমার কাছে আরও কাছের মনে হয়, নাকি শুধু পাথরই দেখি?",
+      "আমার স্থিরতা যদি দান হয়ে থাকে, যার পায়ের নিচের মাটি কাঁপছে, তাকে কি তার একটু ভাগ দিতে পারি?"
+    ],
+    "lessonEn": "Even the mountains did not set themselves; Allah fixed them so the earth holds steady under you. Notice the steadiness you live on, and thank the One who gives it.",
+    "lessonBn": "পাহাড়ও নিজে নিজে বসে যায়নি। আল্লাহ সেগুলো গেড়ে দিয়েছেন, যাতে আপনার পায়ের নিচের জমিন স্থির থাকে। যে স্থিরতার ওপর বেঁচে আছেন, তা খেয়াল করুন আর যিনি দিয়েছেন তাঁর শুকরিয়া আদায় করুন।"
   }
 };
 
