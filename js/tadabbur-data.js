@@ -58453,6 +58453,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at what your own hands are doing and gathering; nearness, name and effort spent against the truth come to nothing, and the verse licenses no judgement on anyone living.",
     "lessonBn": "নিজের হাত কী করছে আর কী জমাচ্ছে, সেদিকে তাকান। সত্যের বিরুদ্ধে খরচ করা নৈকট্য, নাম আর খাটুনি শেষে শূন্য হয়ে যায়। আর এ আয়াত জীবিত কারও ব্যাপারে রায় দেওয়ার কোনো অনুমতি দেয় না।"
+  },
+  "106:1": {
+    "reflectionEn": "The surah opens on two words and no verb: for the ilaf of Quraysh. Ilaf is the word for growing used to a thing until it no longer costs you. A long road in winter, another in summer, and a people so settled in the habit that neither journey felt hard. The verse does not open with what they did. It opens with what they had been given: the ease of the familiar, and a people held together in one place. That ease is easy to mistake for my own doing. The road that no longer frightens me, the work my hands now do without thinking, the people I have grown close to. Each of them was hard once. Who made it light?",
+    "reflectionBn": "সূরাটি শুরু হয় দুটি শব্দে, কোনো ক্রিয়া ছাড়াই: কুরাইশের ঈলাফের জন্য। ঈলাফ মানে কোনো কিছুতে এতটা অভ্যস্ত হয়ে যাওয়া যে তা আর গায়ে লাগে না। শীতে এক লম্বা পথ, গ্রীষ্মে আরেকটা, আর একটি জাতি এমন অভ্যস্ত যে কোনো সফরই তাদের কাছে কঠিন ঠেকে না। আয়াতটি তারা কী করেছে তা দিয়ে শুরু হয় না। শুরু হয় তারা কী পেয়েছে তা দিয়ে: চেনা জিনিসের স্বস্তি, আর এক জায়গায় একসঙ্গে বেঁধে রাখা একটি জাতি। এই স্বস্তিকে নিজের কৃতিত্ব ভেবে বসা খুব সহজ। যে পথ আর আমাকে ভয় দেখায় না, যে কাজ এখন আমার হাত না ভেবেই করে ফেলে, যাদের সঙ্গে আমি আপন হয়ে গেছি। এর প্রতিটিই একদিন কঠিন ছিল। কে সেটাকে হালকা করে দিলেন?",
+    "pointsEn": [
+      "Which hard thing in my life has become so ordinary that I have stopped seeing it as a gift?",
+      "When something now comes easily to me, do I credit my own skill, or remember who made it light?",
+      "What holds the people around me together, and am I thankful for it or merely used to it?",
+      "If a name I carry, a family or a community, is a trust, what am I passing on through it, in good and in bad?",
+      "Which of my settled habits could I turn, this week, into a habit of remembering Allah?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন কঠিন জিনিসটা এতটাই সাধারণ হয়ে গেছে যে সেটাকে আর নিয়ামত বলে দেখি না?",
+      "কোনো কাজ এখন সহজে পারলে আমি কি নিজের দক্ষতার কৃতিত্ব নিই, নাকি মনে রাখি কে তা হালকা করে দিয়েছেন?",
+      "আমার চারপাশের মানুষগুলোকে কোন জিনিস একসঙ্গে বেঁধে রেখেছে? আমি কি তার জন্য শোকরগুজার, নাকি শুধু তাতে অভ্যস্ত?",
+      "পরিবার বা সমাজের যে নাম আমি বহন করি, তা যদি আমানত হয়, তবে ভালো আর মন্দে সে নামের ভেতর দিয়ে আমি কী রেখে যাচ্ছি?",
+      "আমার কোন পাকা অভ্যাসকে এ সপ্তাহে আল্লাহকে স্মরণ করার অভ্যাসে বদলে দিতে পারি?"
+    ],
+    "lessonEn": "The ease you have grown used to was once hard; count it as a gift from Allah, not your own doing, before it becomes a habit you no longer notice.",
+    "lessonBn": "যে স্বস্তিতে আপনি অভ্যস্ত, তা একদিন কঠিন ছিল। চোখে পড়া বন্ধ হওয়ার আগেই একে নিজের কৃতিত্ব না ভেবে আল্লাহর দান বলে গণ্য করুন।"
   }
 };
 
