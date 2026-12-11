@@ -298,5 +298,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "114:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Mushaf's Closing Phrase",
+          "bn": "মুসহাফের শেষ বাক্যাংশ"
+        },
+        "p": [
+          {
+            "en": "Min al-jinnati wan-nas: of the jinn and of people. In the Arabic these are three words, and in the order of the mushaf they are the last words of the Qur'an. The sentence they close began in 114:4 with the evil of the whisperer who withdraws, and ran on in 114:5 to him who whispers in the breasts of people. Now it names where that whispering comes from. The Muyassar glosses the whole verse in four Arabic words: from the devils of the jinn and of humans.",
+            "bn": "মিনাল জিন্নাতি ওয়ান-নাস: জিনদের মধ্য থেকে এবং মানুষের মধ্য থেকে। আরবিতে মাত্র তিনটি শব্দ। মুসহাফের ক্রমে এগুলোই কুরআনের শেষ শব্দ। যে বাক্য এখানে শেষ হলো, তার শুরু ১১৪:৪ আয়াতে, সরে পড়া কুমন্ত্রণাদাতার অনিষ্ট দিয়ে। ১১৪:৫ আয়াতে তা গড়িয়ে গেছে তার কথায়, যে মানুষের বুকে কুমন্ত্রণা দেয়। এবার বাক্যটি জানায়, সেই কুমন্ত্রণা আসে কোথা থেকে। মুয়াসসার পুরো আয়াতের ব্যাখ্যা দেয় চারটি আরবি শব্দে: জিন-শয়তান ও মানুষ-শয়তানদের মধ্য থেকে।"
+          },
+          {
+            "en": "As-Sa'di puts it as a rule: the whisperer comes from humans just as he comes from jinn, and that, he writes, is why Allah said of the jinn and of people. Al-Qurtubi opens his comment the same way: Allah has told us that the whisperer may be from among people. Which phrase the verse explains is a real disagreement, and the article on 114:4 sets out its main lines: two kinds of whisperer for some, two kinds of breast whispered into for at-Tabari. This article takes up what that one leaves aside.",
+            "bn": "সা'দী কথাটা বলেন নিয়মের মতো করে: কুমন্ত্রণাদাতা যেমন জিনদের মধ্য থেকে আসে, তেমনি মানুষের মধ্য থেকেও আসে। তাঁর মতে এ কারণেই আল্লাহ বলেছেন, জিনদের মধ্য থেকে এবং মানুষের মধ্য থেকে। কুরতুবীও আলোচনা শুরু করেন একই কথায়: আল্লাহ জানিয়ে দিয়েছেন, কুমন্ত্রণাদাতা মানুষের মধ্য থেকেও হতে পারে। আয়াতটি ঠিক কোন কথার ব্যাখ্যা, তা নিয়ে সত্যিকারের মতভেদ আছে। ১১৪:৪ আয়াতের প্রবন্ধে তার মূল রেখাগুলো আছে। কারও মতে এখানে কুমন্ত্রণাদাতার দুই প্রকার, আর তাবারীর মতে যাদের বুকে কুমন্ত্রণা দেওয়া হয় তাদের দুই প্রকার। সে প্রবন্ধ যা বাকি রেখেছে, এ প্রবন্ধ সেখান থেকে শুরু করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Joint in the Sentence",
+          "bn": "বাক্যের জোড়া কোথায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi starts with the word itself. Al-jinna, he says, is the plural of jinni, just as ins has insi, and the final ha' marks the feminine of a group. The jinna, then, are the jinn taken as a company. The second word, an-nas, is the plain word for people that has closed every verse of this surah, from the Lord of people in 114:1 to the breasts of people in 114:5, and it closes this last verse too.",
+            "bn": "কুরতুবী শুরু করেন শব্দটি দিয়েই। তিনি বলেন, আল-জিন্নাহ শব্দটি জিন্নীর বহুবচন, যেমন বলা হয় ইনস ও ইনসী। শেষের হা অক্ষরটি দলবোধক স্ত্রীলিঙ্গের চিহ্ন। জিন্নাহ মানে তাই দল হিসেবে জিনেরা। দ্বিতীয় শব্দ আন-নাস, মানুষ বোঝানোর সাধারণ শব্দ। এ সূরার প্রতিটি আয়াত এই শব্দেই শেষ হয়েছে, ১১৪:১ আয়াতের মানুষের রব থেকে ১১৪:৫ আয়াতের মানুষের বুক পর্যন্ত। শেষ আয়াতটিও শেষ হয় এই শব্দে।"
+          },
+          {
+            "en": "He then records a reading that moves the joint of the sentence. On it, al-waswas is the devil, min al-jinna makes clear that he is of the jinn, and an-nas is joined not to al-jinna but back to al-waswas. The meaning becomes: say, I seek refuge in the Lord of people from the evil of the whisperer, who is of the jinn, and from the evil of people. On this reading, al-Qurtubi says, the command is to seek refuge from the evil of humans and of jinn.",
+            "bn": "এরপর তিনি এমন এক পাঠ উল্লেখ করেন, যাতে বাক্যের জোড়া সরে যায় অন্য জায়গায়। এ পাঠে আল-ওয়াসওয়াস মানে শয়তান। মিনাল জিন্নাহ স্পষ্ট করে দেয়, সে জিনদের একজন। আর আন-নাস শব্দটি জিন্নাহর সঙ্গে যুক্ত নয়, যুক্ত পেছনের আল-ওয়াসওয়াসের সঙ্গে। অর্থ দাঁড়ায়: বলুন, আমি মানুষের রবের আশ্রয় চাই সেই কুমন্ত্রণাদাতার অনিষ্ট থেকে, যে জিনদের একজন, আর মানুষের অনিষ্ট থেকে। কুরতুবী বলেন, এ পাঠ অনুযায়ী আদেশটি হলো মানুষ ও জিন দুয়েরই অনিষ্ট থেকে আশ্রয় চাওয়া।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an keeps the more familiar parsing. The phrase, it says, explains the waswas of 114:4, meaning that devils from among mankind and the jinn whisper into the breasts of mankind. Ibn Kathir notes the same reading with 6:112, as the article on 114:4 records. Whichever of these two parsings a reader follows, people stand on the whisperer's side and not only among those whispered to. The surah's final noun is a reminder that harm to the heart can come with a human face.",
+            "bn": "মাআরিফুল কুরআন বেশি পরিচিত পাঠটিই রাখে। তার মতে বাক্যাংশটি ১১৪:৪ আয়াতের ওয়াসওয়াস শব্দের ব্যাখ্যা। অর্থাৎ মানুষ ও জিনদের মধ্যকার শয়তানেরা মানুষের বুকে কুমন্ত্রণা দেয়। ইবন কাসীরও ৬:১১২ আয়াত দিয়ে এ পাঠ উল্লেখ করেন, ১১৪:৪ আয়াতের প্রবন্ধে যা আছে। এ দুই পাঠের যেটাই ধরা হোক, মানুষ কেবল কুমন্ত্রণার শিকারদের দলে নেই, কুমন্ত্রণাদাতার দলেও আছে। সূরার শেষ বিশেষ্যটি মনে করিয়ে দেয়, অন্তরের ক্ষতি মানুষের চেহারা নিয়েও আসতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whispered To, or Whispering",
+          "bn": "শিকার, নাকি কুমন্ত্রণাদাতা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi opens this verse with a picture from al-Kalbi. The devil, al-Kalbi says, enters into the jinni as he enters into the human, and whispers to the jinni as he whispers to the human. On this reading, of the jinn and of people names those who receive the whisper, and the jinn are no safer from it than humans. Al-Qurtubi, as the article on 114:4 notes, records a similar view without naming who held it, so that people in 114:5 takes in both.",
+            "bn": "বাগাভী এ আয়াতের আলোচনা শুরু করেন কালবীর দেওয়া এক ছবি দিয়ে। কালবী বলেন, শয়তান যেমন মানুষের ভেতরে ঢোকে, তেমনি জিনের ভেতরেও ঢোকে। মানুষকে যেমন কুমন্ত্রণা দেয়, জিনকেও তেমনি দেয়। এ পাঠে 'জিনদের মধ্য থেকে এবং মানুষের মধ্য থেকে' বলতে বোঝায় তাদের, যারা কুমন্ত্রণা পায়। কুমন্ত্রণা থেকে জিনেরাও মানুষের চেয়ে বেশি নিরাপদ নয়। ১১৪:৪ আয়াতের প্রবন্ধে যেমন আছে, কুরতুবীও কাছাকাছি একটি মত আনেন, তবে মতটি কার তা বলেন না। সে মতে ১১৪:৫ আয়াতের 'মানুষ' শব্দে দুই দলই পড়ে।"
+          },
+          {
+            "en": "Al-Baghawi then gives a reading from some he does not name, and it faces the other way. It establishes, they say, that whispering comes to a person from another person, just as it comes from the devil, and so it makes the whispering the work of jinn and people together, as in 6:112. It is as if, al-Baghawi concludes, the believer were commanded to seek refuge from the evil of jinn and humans alike. Al-Kalbi's reading looks at the one whispered to; this one looks at the whisperer. Al-Baghawi records both without choosing.",
+            "bn": "এরপর বাগাভী কয়েকজনের একটি পাঠ আনেন, যাদের নাম তিনি বলেন না। এ পাঠ উল্টো দিকে তাকায়। তাদের মতে আয়াতটি প্রমাণ করে, শয়তানের কাছ থেকে যেমন কুমন্ত্রণা আসে, তেমনি মানুষের কাছে মানুষের কাছ থেকেও আসে। তাই কুমন্ত্রণা এখানে জিন ও মানুষ দুয়েরই কাজ, যেমন ৬:১১২ আয়াতে আছে। বাগাভীর উপসংহার: যেন মুমিনকে আদেশ করা হয়েছে জিন ও মানুষ দুয়েরই অনিষ্ট থেকে আশ্রয় চাইতে। কালবীর পাঠ দেখে কুমন্ত্রণার শিকারকে, আর এ পাঠ দেখে কুমন্ত্রণাদাতাকে। বাগাভী দুটিই লেখেন, কোনোটিকে বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Person Whispers",
+          "bn": "মানুষ কুমন্ত্রণা দেয় কীভাবে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an raises the obvious question. A devil of the jinn can cast a prompting into the heart without a sound. A human being has to come forward and use his voice, and speech aloud is not a whisper. Its answer: human beings too often cast doubts into people's minds indirectly, without uttering them explicitly. Al-Hasan's contrast, given in the article on 114:4, has the human devil come openly. Ma'arif adds that he can also come quietly, with a question here and a hint there, until the listener finishes the thought alone.",
+            "bn": "মাআরিফুল কুরআন স্বাভাবিক প্রশ্নটাই তোলে। জিন-শয়তান কোনো আওয়াজ ছাড়াই অন্তরে কুমন্ত্রণা ফেলে দিতে পারে। কিন্তু মানুষকে সামনে আসতে হয়, মুখ খুলে কথা বলতে হয়। আর জোরে বলা কথা তো ফিসফিসানি নয়। জবাবে মাআরিফ বলে: মানুষও প্রায়ই সোজাসুজি না বলে ঘুরিয়ে অন্যের মনে সন্দেহ ঢুকিয়ে দেয়। ১১৪:৪ আয়াতের প্রবন্ধে হাসানের কথা আছে, মানুষ-শয়তান আসে প্রকাশ্যে। মাআরিফের জবাব যোগ করে, সে চুপিচুপিও আসতে পারে। এখানে একটা প্রশ্ন, ওখানে একটা ইশারা, তারপর বাকি ভাবনাটা শ্রোতা নিজেই শেষ করে।"
+          },
+          {
+            "en": "Ibn Kathir brings a report on the devils of mankind from Imam Ahmad, and notes that an-Nasa'i records it as well. It is found in Sunan an-Nasa'i (5507): Abu Dharr (RA) relates that, in the mosque, the Prophet ﷺ told him to seek refuge with Allah from the devils of the jinn and of mankind. An-Nasa'i gives no grading for it. The report is only mentioned here; its wording is not quoted, and nothing in this article is built on it.",
+            "bn": "মানুষের মধ্যকার শয়তান নিয়ে ইবন কাসীর ইমাম আহমাদ থেকে একটি বর্ণনা আনেন, আর জানান যে নাসাঈও এটি এনেছেন। বর্ণনাটি আছে সুনান নাসাঈতে (৫৫০৭)। এর বিষয়: আবু যার (রাঃ) জানান, মসজিদে নবী ﷺ তাঁকে জিন ও মানুষের মধ্যকার শয়তানদের থেকে আল্লাহর আশ্রয় চাইতে বলেছিলেন। নাসাঈ এর কোনো মান উল্লেখ করেননি। এখানে বর্ণনাটির শুধু উল্লেখ রইল। এর ভাষ্য উদ্ধৃত করা হয়নি, আর এ প্রবন্ধের কোনো কথা এর উপর দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "In Ahmad's version, as Ibn Kathir gives it, the conversation runs on into questions about prayer, fasting, charity and the prophets, left aside here; Ibn Kathir adds that Ibn Hibban has a much longer version by another route. Al-Qurtubi relates the core differently, as Abu Dharr's own words: Abu Dharr asked a man whether he had sought refuge from the devils of mankind, and when the man asked whether mankind has devils, he said yes and recited 6:112. Neither form is about this verse in particular.",
+            "bn": "ইবন কাসীর আহমাদের যে বর্ণনা দেন, তাতে আলাপটা এগিয়ে যায় নামাজ, রোজা, সদকা আর নবীদের নিয়ে প্রশ্নে। সেগুলো এখানে রাখা হলো না। ইবন কাসীর আরও জানান, ইবন হিব্বান অন্য সূত্রে এর অনেক দীর্ঘ একটি রূপ এনেছেন। কুরতুবী মূল অংশটি আনেন অন্যভাবে, আবু যার (রাঃ)-এর নিজের কথা হিসেবে। আবু যার এক লোককে জিজ্ঞেস করেন, মানুষের মধ্যকার শয়তানদের থেকে সে আল্লাহর আশ্রয় চেয়েছে কি না। লোকটি জানতে চায়, মানুষেরও কি শয়তান আছে? তিনি বলেন, হ্যাঁ, আর ৬:১১২ আয়াত পড়ে শোনান। দুটির কোনো রূপই বিশেষভাবে এই আয়াত নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Whisperer Within",
+          "bn": "ভেতরের কুমন্ত্রণাদাতা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an then cites a further answer, from Shaikh 'Izz ad-Din ibn 'Abd as-Salam in his monograph al-Fawa'id fi Mushkilat al-Qur'an: the whisperer from mankind refers to the whispering of a person's own nafs, the base self of the man himself. Just as Shaytan casts evil thoughts into a person's mind, Ma'arif explains, so the base self urges him to do evil. On this reading the human whisperer needs no second human at all. The nearest voice that hints and excuses may be our own.",
+            "bn": "মাআরিফুল কুরআন এরপর আরেকটি জবাব আনে শায়খ ইযযুদ্দীন ইবন আবদুস সালামের কাছ থেকে, তাঁর পুস্তিকা আল-ফাওয়াইদ ফী মুশকিলাতিল কুরআন থেকে। তাঁর মতে মানুষের মধ্যকার কুমন্ত্রণাদাতা মানে মানুষের নিজের নফসের কুমন্ত্রণা, তার ভেতরের নিচু প্রবৃত্তি। মাআরিফ বুঝিয়ে বলে, শয়তান যেমন মানুষের মনে মন্দ ভাবনা ফেলে দেয়, তেমনি তার নিজের নফসও তাকে মন্দ কাজের দিকে ঠেলে দেয়। এ পাঠে মানুষ-কুমন্ত্রণাদাতার জন্য দ্বিতীয় কোনো মানুষের দরকারই নেই। যে কণ্ঠ সবচেয়ে কাছ থেকে ইশারা দেয় আর অজুহাত সাজায়, তা হয়তো নিজেরই।"
+          },
+          {
+            "en": "Ma'arif supports this with a supplication it attributes to the Prophet ﷺ, on seeking refuge from the self, but it names no collection or source for it. It is therefore only mentioned here, and nothing is built on it. Al-Qurtubi, among the readings he records, also lists those who take this whisper to be the talk of the self, hadith an-nafs. Two commentaries, by different roads, arrive at the same place: the self is ground on which the whisper finds work.",
+            "bn": "এ কথার সমর্থনে মাআরিফ নফস থেকে আশ্রয় চাওয়ার একটি দোয়া আনে এবং তা নবী ﷺ-এর বলে উল্লেখ করে। কিন্তু কোন গ্রন্থে বা কোন সূত্রে তা আছে, বলে না। তাই এখানে দোয়াটির শুধু উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হলো না। কুরতুবী যে মতগুলো লেখেন, তার মধ্যেও এমন একদল আছে, যারা এ কুমন্ত্রণাকে মনের ভেতরের কথা, হাদীসুন নাফস বলে ধরে। দুটি তাফসীর দুই পথ ধরে একই জায়গায় পৌঁছায়: নফস এমন এক জমি, যেখানে কুমন্ত্রণা কাজ করার সুযোগ পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thoughts That Come Unbidden",
+          "bn": "না ডাকতেই আসা ভাবনা"
+        },
+        "p": [
+          {
+            "en": "Does every dark thought, then, count against the one who has it? Ma'arif al-Qur'an answers with a distinction. Evil thoughts are of two kinds. Voluntary ones proceed from a person's will and free choice; involuntary ones come to mind without his will or choice, and pass away. The warning here, it says, concerns the first kind. The second is neither harmful nor sinful, so long as the person does not act upon it or speak about it.",
+            "bn": "তাহলে মনে আসা প্রতিটি অন্ধকার ভাবনাই কি মানুষের বিপক্ষে গোনা হবে? মাআরিফুল কুরআন জবাব দেয় একটি পার্থক্য দেখিয়ে। মন্দ ভাবনা দুই রকম। একটি আসে মানুষের নিজের ইচ্ছা ও স্বাধীন বাছাই থেকে। অন্যটি তার ইচ্ছা বা বাছাই ছাড়াই মনে আসে, তারপর চলে যায়। মাআরিফ বলে, এখানকার সতর্কবাণী প্রথমটির জন্য। দ্বিতীয়টি ক্ষতিকরও নয়, গুনাহও নয়, যতক্ষণ না মানুষ সে অনুযায়ী কাজ করে বা তা মুখে বলে।"
+          },
+          {
+            "en": "Two narrations quoted in the article on 114:4 speak to the same worry, so they are only summarised here; their wording is in that article. In Sahih Muslim (127), Abu Hurayra (RA) reports that Allah has pardoned this community what passes through its mind, so long as it is not spoken or acted on; al-Qurtubi brings it at the close of this verse. In Sunan Abu Dawud (5112), a man ashamed of his thoughts is answered with takbir and praise that the devil's plot has been reduced to whispering. Neither is about this verse in particular.",
+            "bn": "১১৪:৪ আয়াতের প্রবন্ধে উদ্ধৃত দুটি বর্ণনা এই একই দুশ্চিন্তার জবাব দেয়। তাই এখানে শুধু সারকথা রইল, পুরো ভাষ্য সেই প্রবন্ধে। সহীহ মুসলিমে (১২৭) আবু হুরায়রা (রাঃ) জানান, এ উম্মতের মনে যা আসে আল্লাহ তা মাফ করে দিয়েছেন, যতক্ষণ না তা মুখে বলা হয় বা সে অনুযায়ী কাজ করা হয়। কুরতুবী এ আয়াতের আলোচনার শেষে বর্ণনাটি আনেন। সুনান আবু দাউদে (৫১১২) এক লোক নিজের ভাবনা নিয়ে লজ্জিত হয়ে আসে। জবাবে নবী ﷺ তাকবীর দেন এবং আল্লাহর প্রশংসা করেন যে শয়তানের চক্রান্ত নেমে এসেছে নিছক কুমন্ত্রণায়। কোনোটিই বিশেষভাবে এই আয়াত নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Enemies, Two Answers",
+          "bn": "দুই শত্রু, দুই জবাব"
+        },
+        "p": [
+          {
+            "en": "If whispering comes from jinn and from people, are the two met in the same way? Ma'arif al-Qur'an, drawing on the preface of Ibn Kathir's commentary, says the Qur'an directs us to deal with these two kinds of enemy differently, and cites three places where a pair of verses does so. In 7:199 the instruction is to take to forbearance, bid what is right and turn away from the ignorant. In 7:200, if a prompting from Shaytan strikes you, seek refuge with Allah, for He is All-Hearing, All-Knowing.",
+            "bn": "কুমন্ত্রণা যদি জিনের কাছ থেকেও আসে, মানুষের কাছ থেকেও, তবে কি দুটোর মোকাবিলা একইভাবে? মাআরিফুল কুরআন ইবন কাসীরের তাফসীরের ভূমিকা থেকে বলে, কুরআন এ দুই শত্রুর সঙ্গে দুই রকম আচরণ শিখিয়েছে। এর প্রমাণে সে তিনটি জায়গা দেখায়, যেখানে পাশাপাশি দুই আয়াত এ কাজ করে। ৭:১৯৯ আয়াতের নির্দেশ: ক্ষমার পথ ধরুন, ভালো কাজের আদেশ দিন, অজ্ঞদের এড়িয়ে চলুন। আর ৭:২০০ আয়াতে: শয়তানের কোনো প্ররোচনা আপনাকে খোঁচা দিলে আল্লাহর আশ্রয় চান, তিনি সব শোনেন, সব জানেন।"
+          },
+          {
+            "en": "The second place is 23:96 to 23:98: repel evil with that which is best, and then the plea, my Lord, I seek Your refuge from the promptings of the devils, and I seek Your refuge lest they come near me. The third is 41:34 to 41:36: repel evil with what is best, and he with whom you had enmity becomes as though a close friend; and should a prompting from Shaytan reach you, seek refuge with Allah. In each pair, Ma'arif says, the human enemy is met with kindness, patience and pardon, the devil only with refuge.",
+            "bn": "দ্বিতীয় জায়গা ২৩:৯৬ থেকে ২৩:৯৮ আয়াত। সেখানে আছে: মন্দকে প্রতিহত করুন সবচেয়ে উত্তম পন্থায়। তারপর মিনতি: হে আমার রব, শয়তানদের প্ররোচনা থেকে আমি আপনার আশ্রয় চাই, আর তারা আমার কাছে আসবে, তা থেকেও আপনার আশ্রয় চাই। তৃতীয় জায়গা ৪১:৩৪ থেকে ৪১:৩৬ আয়াত। মন্দকে উত্তম পন্থায় প্রতিহত করুন, তাহলে যার সঙ্গে শত্রুতা ছিল, সে হয়ে যাবে যেন অন্তরঙ্গ বন্ধু। আর শয়তানের কোনো প্ররোচনা এলে আল্লাহর আশ্রয় চান। মাআরিফ বলে, প্রতিটি জোড়ায় মানুষ-শত্রুর জবাব দয়া, ধৈর্য আর ক্ষমা দিয়ে, আর শয়তানের জবাব কেবল আশ্রয় চেয়ে।"
+          },
+          {
+            "en": "Ma'arif gives a reason worth keeping: human nature was created uncorrupted, so kindness and pardon can win a person over, while the devil is evil in his very nature and kindness does not reach him. This needs saying plainly. The verse names a source of whispering; it names no one. It licenses nothing against any living person or community, and calling an opponent a devil of mankind is not what it teaches, as the article on 114:4 also says. The pairs Ma'arif cites point the other way: to the human who wrongs you, answer evil with what is better.",
+            "bn": "মাআরিফ এর একটি কারণও দেয়, যা মনে রাখার মতো। মানুষকে সৃষ্টি করা হয়েছে নির্মল স্বভাবে, তাই দয়া আর ক্ষমা তার মন জয় করতে পারে। আর শয়তান স্বভাবগতভাবেই মন্দ, দয়া তার কাছে পৌঁছায় না। কথাটা সোজাসুজি বলা দরকার। আয়াতটি কুমন্ত্রণার একটি উৎসের কথা বলে, কারও নাম বলে না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। প্রতিপক্ষকে মানুষ-শয়তান বলে দাগানো এ আয়াতের শিক্ষা নয়, ১১৪:৪ আয়াতের প্রবন্ধও সে কথাই বলে। মাআরিফ যে জোড়াগুলো দেখান, সেগুলো উল্টো দিকে ইশারা করে: যে মানুষ আপনার সঙ্গে অন্যায় করে, মন্দের জবাব দিন উত্তম দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Book Comes to Rest",
+          "bn": "যেখানে কিতাব এসে থামে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an also sets this surah beside its companion. Here three attributes of Allah are invoked, Lord, King and God, against a single evil, the whispering. In al-Falaq one attribute, Lord of the daybreak, is invoked against many evils named across three verses. This shows, Ma'arif says, that the mischief of Shaytan is the worst kind of evil: worldly hardships touch the body and its affairs, but his reach extends to a person's Hereafter, and he cannot be resisted except with the protection Allah grants.",
+            "bn": "মাআরিফুল কুরআন এ সূরাকে তার সঙ্গী সূরার পাশে রেখেও দেখে। এখানে আল্লাহর তিনটি গুণের দোহাই দেওয়া হয়েছে, রব, মালিক ও ইলাহ, আর অনিষ্ট মাত্র একটি: কুমন্ত্রণা। সূরা ফালাকে গুণ একটি, ভোরের রব, আর অনিষ্ট অনেক, তিন আয়াত জুড়ে তাদের উল্লেখ। মাআরিফ বলে, এ থেকে বোঝা যায় শয়তানের অনিষ্টই সবচেয়ে ভয়ংকর। দুনিয়ার বিপদ শরীর আর পার্থিব কাজকর্মে আঘাত করে, কিন্তু শয়তানের হাত পৌঁছে যায় মানুষের আখিরাত পর্যন্ত। আল্লাহর দেওয়া সুরক্ষা ছাড়া তাকে ঠেকানো যায় না।"
+          },
+          {
+            "en": "Then it steps back to the whole Book. The Qur'an opens with al-Fatiha, which names Allah's lordship and mercy, makes worship and the asking of help His alone, and teaches a person to ask to be guided on the right path. In pursuing that, Ma'arif writes, a person is obstructed by Shaytan, who lays traps through people's weak points and desires; seeking refuge in Allah is the only effective protection, which is why the Qur'an most fittingly ends on it. The Book that begins by asking for the path ends by asking for shelter on it.",
+            "bn": "এরপর মাআরিফ পুরো কিতাবের দিকে তাকায়। কুরআন শুরু হয় সূরা ফাতিহা দিয়ে। সেখানে আল্লাহর রুবুবিয়্যাত ও রহমতের কথা আছে, ইবাদত আর সাহায্য চাওয়া কেবল তাঁরই জন্য, আর মানুষকে শেখানো হয় সঠিক পথের হিদায়াত চাইতে। মাআরিফ লেখে, এ পথে চলতে গেলে শয়তান বাধা হয়ে দাঁড়ায়। মানুষের দুর্বল জায়গা আর কামনা-বাসনা কাজে লাগিয়ে সে ফাঁদ পাতে। এর বিরুদ্ধে আল্লাহর আশ্রয়ই একমাত্র কার্যকর সুরক্ষা, তাই কুরআন খুব যথাযথভাবেই এখানে এসে শেষ হয়। যে কিতাব শুরু হয় পথ চেয়ে, তা শেষ হয় সে পথে আশ্রয় চেয়ে।"
+          },
+          {
+            "en": "As-Sa'di closes his commentary on the whole Qur'an at this verse, and he closes it with a prayer. He asks Allah to complete His favour and to pardon sins that stood between us and many of His blessings, and faults and desires that took our hearts away from reflecting on His verses. He hopes not to be denied the good that is with Allah because of the evil that is with us, since none despairs of Allah's mercy but the people who disbelieve. A last verse about the whisper, answered with a humble request.",
+            "bn": "সা'দী পুরো কুরআনের তাফসীর এ আয়াতে এসে শেষ করেন, আর শেষ করেন একটি দোয়া দিয়ে। তিনি আল্লাহর কাছে চান, তিনি যেন তাঁর নিয়ামত পূর্ণ করেন। যে গুনাহগুলো আমাদের আর তাঁর অনেক বরকতের মাঝে আড়াল হয়ে দাঁড়িয়েছে, সেগুলো যেন মাফ করেন। যে ভুল আর কামনা আমাদের অন্তরকে তাঁর আয়াত নিয়ে তাদাব্বুর থেকে সরিয়ে নিয়েছে, তাও যেন মাফ করেন। তিনি আশা করেন, আমাদের কাছে যে মন্দ আছে, তার কারণে আল্লাহ যেন তাঁর কাছের কল্যাণ থেকে বঞ্চিত না করেন। কারণ আল্লাহর রহমত থেকে কাফির সম্প্রদায় ছাড়া কেউ নিরাশ হয় না। কুমন্ত্রণা নিয়ে শেষ আয়াত, আর তার জবাবে বিনীত এক মিনতি।"
+          }
+        ]
+      }
+    ]
   }
 });

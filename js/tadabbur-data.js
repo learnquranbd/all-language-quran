@@ -58493,6 +58493,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Seek Allah's refuge from the envier whose envy turns into action, and guard your own heart: wish for another's blessing for yourself without wishing it away from them.",
     "lessonBn": "যে হিংসুকের হিংসা কাজে রূপ নেয়, তার অনিষ্ট থেকে আল্লাহর আশ্রয় চান। আর নিজের মনকেও পাহারা দিন: অন্যের নিয়ামতের মতো কিছু নিজের জন্য চান, তবে তারটা চলে যাক এমন কামনা করবেন না।"
+  },
+  "114:6": {
+    "reflectionEn": "The last words of the Qur'an say where the whisper comes from: from the jinn and from people. One voice is unseen and speaks inside the heart. The other has a face, sits beside you, and may never say the wrong thing outright; it drops a doubt, a sneer or a hint, and lets you finish the thought yourself. Some of what crosses the mind is only a thought that comes and goes, and a passing thought is not a sin. The verse does not give me a list of people to call devils. It gives me a plea to make. Whose words this week left a doubt in me that I then took for my own? And whose doubt did I plant?",
+    "reflectionBn": "কুরআনের একেবারে শেষ কথাগুলো জানিয়ে দেয়, কুমন্ত্রণা আসে কোথা থেকে: জিনদের মধ্য থেকে, মানুষের মধ্য থেকে। একটি কণ্ঠ চোখে দেখা যায় না, কথা বলে অন্তরের ভেতরে। অন্যটির চেহারা আছে, সে আপনার পাশেই বসে। হয়তো খারাপ কথাটা সে কখনো সরাসরি বলেই না। একটু সন্দেহ, একটু খোঁচা, একটু ইশারা ছেড়ে দেয়, বাকিটা আপনি নিজেই ভেবে নেন। আবার মনে যা আসে, তার কিছু নিছক ভাবনা, আসে আর চলে যায়। এমন ভাবনা গুনাহ নয়। আয়াতটি আমাকে এমন কোনো তালিকা দেয় না, কাকে কাকে শয়তান বলব। দেয় একটি মিনতি, যা আমাকে করতে হবে। এ সপ্তাহে কার কথায় মনে একটা সন্দেহ ঢুকেছে, যা পরে নিজের ভাবনা বলে ধরে নিয়েছি? আর আমি নিজে কার মনে সন্দেহের বীজ বুনেছি?",
+    "pointsEn": [
+      "Which conversation this week left a doubt in me that was never said outright, and did I examine it or simply keep it?",
+      "Have I been the human whisperer, hinting at something about someone that I would never have said plainly?",
+      "When an ugly thought passes through my mind uninvited, do I drown in guilt over it, or turn from it and seek refuge with Allah?",
+      "Towards the person who wrongs me, do I answer with what is better, and keep my seeking of refuge for the whisper itself?",
+      "Do I reach for this verse to label an opponent, or to guard my own heart?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন আলাপ থেকে মনে এমন সন্দেহ জন্মেছে, যা কেউ সরাসরি বলেনি? আমি কি সেটা যাচাই করেছি, নাকি চুপচাপ মনে রেখে দিয়েছি?",
+      "আমি নিজে কি কখনো মানুষ-কুমন্ত্রণাদাতা হয়েছি, কারও সম্পর্কে এমন ইশারা করেছি, যা খোলাখুলি কখনো বলতাম না?",
+      "না চাইতেই মনে কোনো কুৎসিত ভাবনা এলে আমি কি অপরাধবোধে ডুবে যাই, নাকি তা থেকে মুখ ফিরিয়ে আল্লাহর আশ্রয় চাই?",
+      "যে আমার সঙ্গে অন্যায় করে, তার জবাব কি আমি উত্তম আচরণ দিয়ে দিই, আর আশ্রয় চাওয়াটা রাখি কুমন্ত্রণার জন্য?",
+      "এ আয়াত আমি কি প্রতিপক্ষের গায়ে তকমা লাগাতে টেনে আনি, নাকি নিজের অন্তর পাহারা দিতে?"
+    ],
+    "lessonEn": "Whispers come from unseen jinn and from people around you. Seek refuge from both, answer people with what is better, and never use this verse to brand anyone a devil.",
+    "lessonBn": "কুমন্ত্রণা আসে অদেখা জিনের কাছ থেকে, আসে আশপাশের মানুষের কাছ থেকেও। দুটো থেকেই আল্লাহর আশ্রয় চান, মানুষের জবাব দিন উত্তম আচরণে, আর এ আয়াত দিয়ে কাউকে শয়তান বলে দাগাবেন না।"
   }
 };
 
