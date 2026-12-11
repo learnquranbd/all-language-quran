@@ -155,6 +155,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seeing, Turning, Then Speaking",
+          "bn": "দেখা, মুখ ফেরানো, তারপর কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-in yaraw ayatan yu'ridu wa-yaqulu sihrun mustamirr: and if they see a sign, they turn away and say, sihrun mustamirr. The seven Arabic words follow straight on from 54:1, where the Hour has drawn near and the moon has split. The verse is built as a condition, and three verbs carry it: they see, they turn away, they say. No verb of weighing or thinking stands between the seeing and the turning. The sentence passes from the eye to the back, and from the back to the tongue.",
+            "bn": "ওয়া ইন ইয়ারাও আয়াতাই ইউ'রিদূ ওয়া ইয়াকূলূ সিহরুম মুসতামির: আর তারা কোনো নিদর্শন দেখলে মুখ ফিরিয়ে নেয় এবং বলে, সিহরুম মুসতামির। আরবি সাতটি শব্দ সরাসরি ৫৪:১ আয়াতের পরে আসে, যেখানে কিয়ামত কাছে এসেছে আর চাঁদ ফেটে গেছে। আয়াতটি শর্তবাক্য, তাকে বহন করে তিনটি ক্রিয়া: দেখে, মুখ ফেরায়, বলে। দেখা আর মুখ ফেরানোর মাঝখানে ভাবা বা যাচাই করার কোনো ক্রিয়া নেই। বাক্যটা চোখ থেকে সোজা চলে যায় পিঠ ফেরানোয়, আর সেখান থেকে মুখের কথায়।"
+          },
+          {
+            "en": "At-Tabari opens the sentence out. If the idolaters see a mark that points them to the reality of Muhammad's ﷺ prophethood, and an indication of his truthfulness in what he brought from their Lord, they turn from it and go off denying it, refusing that it could be certain truth. Ibn Kathir glosses ayah as proof, argument and demonstration, and the turning away as this: they do not yield to it, but turn from it and leave it behind their backs. The Muyassar says they turn from believing in him and accepting him.",
+            "bn": "তাবারী বাক্যটা খুলে বলেন। মুশরিকরা যদি এমন কোনো আলামত দেখে, যা মুহাম্মাদ ﷺ-এর নবুওয়াতের বাস্তবতা দেখিয়ে দেয়, আর রবের কাছ থেকে তিনি যা এনেছেন তাতে তাঁর সত্যবাদিতার প্রমাণ দেয়, তবে তারা তা থেকে মুখ ফিরিয়ে নেয়। অস্বীকার করতে করতে চলে যায়, মানতে চায় না যে এটা নিশ্চিত সত্য হতে পারে। ইবন কাসীর আয়াত শব্দের অর্থ করেন দলিল, যুক্তি ও প্রমাণ। আর মুখ ফেরানোর ব্যাখ্যা দেন এভাবে: তারা তার কাছে নত হয় না, বরং তা থেকে সরে যায় আর পিঠের পেছনে ফেলে রাখে। মুয়াসসার বলে, তারা তাঁর প্রতি ঈমান আনা আর তাঁকে সত্য বলে মেনে নেওয়া থেকে মুখ ফেরায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof That They Saw It",
+          "bn": "তারা যে দেখেছিল, তার প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a conclusion from the first clause: this shows that they saw the moon split. The verse is then the witnesses' own answer to 54:1. At-Tabari gives that answer in their voice: this is magic with which Muhammad has bewitched us, when by his magic he made us imagine that we saw the moon cleft in two. Ibn Kathir has them say: what we witnessed of these proofs is magic worked on us. Ma'arif al-Qur'an says the Quraysh alleged that the sign they saw was an illusion and false.",
+            "bn": "প্রথম অংশ থেকে কুরতুবী একটা সিদ্ধান্ত টানেন: এ থেকে বোঝা যায়, তারা চাঁদ ফেটে যাওয়া দেখেছিল। তাহলে আয়াতটি হলো ৫৪:১ আয়াতের ঘটনার প্রত্যক্ষদর্শীদের নিজেদের জবাব। তাবারী জবাবটা তাদের মুখেই বসান: এ তো যাদু, মুহাম্মাদ আমাদের যাদু করেছে। তার যাদুর জোরে আমাদের মনে হয়েছে যে আমরা চাঁদকে দুই ভাগ হতে দেখছি। ইবন কাসীরের ভাষায় তারা বলে: যেসব প্রমাণ আমরা দেখলাম, সেগুলো আমাদের ওপর করা যাদু। মাআরিফুল কুরআন বলে, কুরাইশরা দাবি করেছিল, তারা যে নিদর্শন দেখেছে তা চোখের ভ্রম, মিথ্যা।"
+          },
+          {
+            "en": "At-Tabari also carries a short report from Sufyan: when the moon split into two pieces, one piece behind the mountain and the other gone off, the idolaters said on seeing it, sihrun mustamirr. Ibn Kathir's English abridgement records from Ibn Jarir that Ibn 'Abbas said of these two verses: this happened before the Hijra; the moon split and they saw it in two parts. The commentators read the verse as speech that followed a sight, not as a judgement on a rumour heard at second hand.",
+            "bn": "তাবারী সুফইয়ানের একটি ছোট বর্ণনাও আনেন। চাঁদ যখন দুই টুকরো হলো, এক টুকরো পাহাড়ের ওপাশে আর অন্য টুকরো সরে গেল, মুশরিকরা তা দেখে বলল: সিহরুম মুসতামির। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে ইবন জারীরের সূত্রে আছে, ইবন আব্বাস (রাঃ) এ দুই আয়াত সম্পর্কে বলেছেন: এটা হিজরতের আগের ঘটনা, চাঁদ ফেটে গিয়েছিল আর তারা তাকে দুই ভাগে দেখেছিল। তাফসীরকারেরা তাই আয়াতটিকে পড়েন চোখে দেখার পরের কথা হিসেবে। লোকমুখে শোনা কোনো গুজব নিয়ে মন্তব্য হিসেবে নয়।"
+          },
+          {
+            "en": "As-Sa'di describes the moment before the words. They witnessed something whose like they had never seen, and had not even heard had happened to any messenger before. They were dazzled by it, yet faith did not enter their hearts, and Allah did not will good for them, so they fled to their slander and their transgression. The commentator's order matters for a reader: astonishment came first, and it was real, but astonishment is not faith. Something can amaze a person and leave him exactly where he stood.",
+            "bn": "কথাগুলো বলার আগের মুহূর্তটা সা'দী বর্ণনা করেন। তারা এমন কিছু দেখল, যার মতো কিছু আগে কখনো দেখেনি। আগের কোনো রাসূলের বেলায় এমন কিছু ঘটেছে বলে শোনেওনি। তারা হতভম্ব হয়ে গেল, তবু ঈমান তাদের অন্তরে ঢুকল না। আল্লাহও তাদের কল্যাণ চাননি। তাই তারা ছুটে গেল নিজেদের অপবাদ আর সীমালঙ্ঘনের আশ্রয়ে। সা'দীর এই ক্রমটা পাঠকের জন্য গুরুত্বপূর্ণ। বিস্ময় এসেছিল আগে, আর তা সত্যিই এসেছিল। কিন্তু বিস্ময় আর ঈমান এক জিনিস নয়। কোনো কিছু মানুষকে তাক লাগিয়ে দিয়েও ঠিক যেখানে ছিল সেখানেই রেখে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Magic That Will Not Last",
+          "bn": "যে যাদু টিকবে না"
+        },
+        "p": [
+          {
+            "en": "Everything then turns on mustamirr, and the commentators read it in more than one way. The first reading is passing, soon gone. At-Tabari gives it as his own: magic that is going, from the Arabs' saying qad marra hadha s-sihr, this magic has passed, when it has gone. He says the people of interpretation said the same, and names Mujahid, through Ibn Abi Najih by two chains, with one word: dhahib, going. He gives Qatada, through Ma'mar, with the same word.",
+            "bn": "এরপর সবকিছু ঘুরছে মুসতামির শব্দটিকে ঘিরে, আর তাফসীরকারেরা একে একাধিকভাবে পড়েন। প্রথম পাঠ: চলে যাবে, শিগগিরই মিলিয়ে যাবে। তাবারী এটিকে নিজের মত হিসেবে দেন: যে যাদু চলে যাচ্ছে। আরবরা বলে কাদ মাররা হাযাস সিহর, এ যাদু পেরিয়ে গেছে, অর্থাৎ চলে গেছে। শব্দটি সেখান থেকেই। তাবারী বলেন, তাফসীরবিদেরাও একই কথা বলেছেন। প্রমাণ হিসেবে মুজাহিদের কথা আনেন, ইবন আবী নাজীহের মাধ্যমে দুটি সনদে, এক শব্দে: যাহিব, চলে যাওয়া। মা'মারের মাধ্যমে কাতাদার কাছ থেকেও একই শব্দ আনেন।"
+          },
+          {
+            "en": "A longer report from Qatada, through Sa'id, gives the shape of the whole habit: when the people of misguidance see one of the signs of Allah, they say, this is only the work of magic; it will soon pass and go. Ibn Kathir names Mujahid, Qatada and others for going, and adds his own gloss: void, fading away, with no permanence. The Muyassar has the same chain of words. Al-Baghawi gives going, it will go and come to nothing, from marra and istamarra, and he sets the pair beside qarra and istaqarra.",
+            "bn": "সাঈদের মাধ্যমে কাতাদার আরেকটি দীর্ঘ বর্ণনায় গোটা অভ্যাসটার চেহারা ধরা পড়ে। পথভ্রষ্ট লোকেরা আল্লাহর কোনো নিদর্শন দেখলে বলে: এ তো যাদুর কাজ ছাড়া কিছু নয়, শিগগিরই পেরিয়ে চলে যাবে। ইবন কাসীর চলে যাওয়া অর্থের জন্য মুজাহিদ, কাতাদা ও আরও কয়েকজনের নাম নেন। নিজের দিক থেকে যোগ করেন: বাতিল, মিলিয়ে যাওয়া, যার কোনো স্থায়িত্ব নেই। মুয়াসসারেও একই শব্দগুলো পরপর আসে। বাগাভী বলেন: চলে যাচ্ছে, চলে যাবে আর বাতিল হয়ে যাবে। শব্দটি মাররা ও ইসতামাররা থেকে, আর তিনি এ জোড়াকে কাররা ও ইসতাকাররার পাশে রাখেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same derivation, from marra sh-shay'u wa-stamarra, a thing went, and lists those who held it: Anas, Qatada, Mujahid, al-Farra', al-Kisa'i and Abu 'Ubayda; an-Nahhas, he adds, chose it. Ma'arif al-Qur'an adds a note for readers of Urdu and Persian, where the word usually means lasting or enduring. In Arabic, it says, it is sometimes used for passing away, and Mujahid and Qatada apply that sense here: the Quraysh claimed the effect of the sign would soon diminish and fade.",
+            "bn": "কুরতুবীও একই উৎস দেখান, মাররাশ শাইউ ওয়াসতামাররা, অর্থাৎ জিনিসটা চলে গেল। যাঁরা এ মত দিয়েছেন তাঁদের নাম তিনি গুনে দেন: আনাস (রাঃ), কাতাদা, মুজাহিদ, ফাররা, কিসাঈ ও আবু উবাইদা। সঙ্গে জানান, নাহহাস এ মতটিই বেছে নিয়েছেন। মাআরিফুল কুরআন উর্দু ও ফারসি পাঠকের জন্য একটা কথা যোগ করে। ওসব ভাষায় শব্দটির চলতি অর্থ স্থায়ী, টেকসই। কিন্তু আরবিতে, মাআরিফ বলে, কখনো কখনো এর মানে হয় চলে যাওয়া, শেষ হয়ে যাওয়া। মুজাহিদ ও কাতাদা এখানে সে অর্থই নিয়েছেন। কুরাইশদের দাবি ছিল, নিদর্শনটির প্রভাব শিগগিরই কমে মিলিয়ে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rope Twisted Hard",
+          "bn": "শক্ত করে পাকানো দড়ি"
+        },
+        "p": [
+          {
+            "en": "The second reading runs almost the other way: strong, firm, overpowering. Al-Qurtubi gives it from Abu l-'Aliya and ad-Dahhak: firm, strong, severe, from mirra, strength, and he cites a line of Laqit about a resolve that grew firm, hard of will, neither worn out nor feeble. Al-Baghawi has the same two names and the same sense: strong and severe, rising above every other magic. Ma'arif al-Qur'an reports Abu l-'Aliya and ad-Dahhak too, and puts it plainly: a very potent sorcery.",
+            "bn": "দ্বিতীয় পাঠ প্রায় উল্টো দিকে যায়: শক্তিশালী, মজবুত, সবকিছু ছাপিয়ে যাওয়া। কুরতুবী এটি আনেন আবুল আলিয়া ও দাহহাকের সূত্রে: সুদৃঢ়, শক্তিশালী, কঠিন। শব্দটি মির্রা থেকে, যার মানে শক্তি। সঙ্গে তিনি লাকীতের একটি কবিতার চরণ আনেন, যেখানে এক সংকল্পের কথা আছে, যা পোক্ত হয়ে উঠেছে, দৃঢ় তার ইচ্ছা, না জরাগ্রস্ত, না দুর্বল। বাগাভীও একই দুই নাম আর একই অর্থ দেন: শক্তিশালী, কঠিন, অন্য সব যাদুর ওপরে। মাআরিফুল কুরআনও আবুল আলিয়া ও দাহহাকের মত উল্লেখ করে, আর সোজা ভাষায় বলে: অত্যন্ত জোরালো যাদু।"
+          },
+          {
+            "en": "The image behind this reading is a rope. At-Tabari reports it from an unnamed Basran scholar of Arabic: mustamirr is the istif'al form from imrar, from the saying marra l-hablu, the rope hardened and grew strong, and amrartuhu, I twisted it hard. On that view the phrase means severe magic. Al-Qurtubi gives the same derivation to al-Akhfash, and al-Baghawi spells it out in the same terms. At-Tabari leads with going; the rope reading he reports after it without comment. Both senses are put in the same deniers' mouths.",
+            "bn": "এ পাঠের পেছনে আছে দড়ির ছবি। তাবারী এটি আনেন বসরার এক আরবি ভাষাবিদের সূত্রে, নাম বলেননি। তাঁর মতে মুসতামির শব্দটি ইমরার থেকে ইসতিফআল ছাঁচে গড়া। আরবরা বলে মাররাল হাবলু, অর্থাৎ দড়িটা শক্ত আর মজবুত হয়ে গেছে। আবার বলে আমরারতুহু, আমি একে কষে পাকিয়েছি। এ মতে কথাটির মানে কঠিন যাদু। কুরতুবী একই উৎস আখফাশের নামে দেন, আর বাগাভীও একই ভাষায় খুলে বলেন। তাবারী শুরু করেন চলে যাওয়ার অর্থ দিয়ে, দড়ির পাঠটি পরে কোনো মন্তব্য ছাড়াই উল্লেখ করেন। দুটো অর্থই বসানো হয়েছে একই অস্বীকারকারীদের মুখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bitter, Piercing, or All Alike",
+          "bn": "তিক্ত, ভেদকারী, নাকি সব একরকম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not stop at two. It is said, he writes, that the word comes from bitterness: amarra sh-shay'u, a thing became bitter. Ar-Rabi' said penetrating, nafidh. Yaman said proceeding, madin. Abu 'Ubayda is given again with void. And it is said, lasting, for which al-Qurtubi quotes Imru' al-Qays: wa-laysa 'ala shay'in qawimin bi-mustamirr, and nothing upright is mustamirr, that is, lasting. Each gloss pulls the same root letters towards a different picture of the charge.",
+            "bn": "কুরতুবী দুই মতে থামেন না। তিনি লেখেন, বলা হয়েছে শব্দটি তিক্ততা থেকে এসেছে: আমাররাশ শাইউ, জিনিসটা তেতো হয়ে গেল। রাবী বলেছেন নাফিয, ভেদ করে যায় এমন। ইয়ামান বলেছেন মাদিন, চলমান। আবু উবাইদার নামে আবার আসে বাতিল অর্থটি। আরও বলা হয়েছে, স্থায়ী। এর পক্ষে কুরতুবী ইমরুল কায়সের একটি চরণ আনেন: ওয়া লাইসা আলা শাইয়িন কাবীমিন বিমুসতামির, কোনো খাড়া জিনিসই মুসতামির নয়, অর্থাৎ স্থায়ী নয়। প্রতিটি ব্যাখ্যা একই মূল বর্ণগুলোকে অভিযোগটির ভিন্ন এক ছবির দিকে টেনে নেয়।"
+          },
+          {
+            "en": "Two more glosses close his list. One: it resembles itself throughout, meaning that, as the deniers put it, Muhammad's ﷺ acts have run on in this one manner, so that nothing he brings has reality and all of it is illusion. The other: it has passed from the earth to the sky. Al-Qurtubi ranks none of these beyond noting an-Nahhas's choice. The same word ends 54:19, on the day of 'Ad, where the commentators hear continuance, bitterness and tight twisting; that article lays out those readings, so they are not repeated here.",
+            "bn": "তাঁর তালিকা শেষ হয় আরও দুটি ব্যাখ্যায়। একটি: পুরোটাই একরকম, অর্থাৎ অস্বীকারকারীদের ভাষায়, মুহাম্মাদ ﷺ-এর সব কাজ এই একই ধারায় চলে আসছে, তিনি যা আনেন তার কোনো বাস্তবতা নেই, সবই চোখের ভেলকি। অন্যটি: এ যাদু জমিন থেকে আকাশ পর্যন্ত পৌঁছে গেছে। নাহহাস কোনটি বেছে নিয়েছেন সেটুকু জানানো ছাড়া কুরতুবী কোনো মতকে অন্যটির ওপরে রাখেন না। একই শব্দ ৫৪:১৯ আয়াতের শেষেও আছে, আদ জাতির দিনের বর্ণনায়। সেখানে তাফসীরকারেরা শোনেন ধারাবাহিকতা, তিক্ততা আর কষে পাকানোর অর্থ। সেই প্রবন্ধে পাঠগুলো খুলে বলা আছে, তাই এখানে আর পুনরাবৃত্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Us, and Others Besides",
+          "bn": "আমাদের, আর অন্যদেরও"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the word through what came just before it. The deniers had said, Muhammad has bewitched us, and had proposed a test: ask whoever arrives from a journey, since a man who could bewitch you could not bewitch someone who was not there. The travellers' account belongs to 54:1 and is told there. Here as-Sa'di's point is what they said once every arrival confirmed it: sihrun mustamirr, he has bewitched us and bewitched others besides us. On his reading the word stretches the charge to cover the new witnesses.",
+            "bn": "সা'দী শব্দটিকে পড়েন ঠিক আগের ঘটনার আলোয়। অস্বীকারকারীরা বলেছিল, মুহাম্মাদ আমাদের যাদু করেছে। সঙ্গে একটা পরীক্ষার কথাও বলেছিল: সফর থেকে যে-ই আসে তাকে জিজ্ঞেস করো, কারণ যে তোমাদের যাদু করতে পারে, সে অনুপস্থিত কাউকে যাদু করতে পারবে না। মুসাফিরদের সেই কাহিনি ৫৪:১ আয়াতের, সেখানেই বলা আছে। এখানে সা'দীর কথা হলো, প্রত্যেক আগন্তুক ঘটনার সত্যতা জানানোর পর তারা কী বলল: সিহরুম মুসতামির, সে আমাদেরও যাদু করেছে, অন্যদেরও। তাঁর পাঠে শব্দটি অভিযোগকে টেনে লম্বা করে নতুন সাক্ষীদেরও তার ভেতরে ঢুকিয়ে নেয়।"
+          },
+          {
+            "en": "As-Sa'di's judgement on it is blunt: this is slander that passes only with the most foolish of people and those furthest from guidance and reason. The point is not that the deniers lacked intelligence, but that the explanation they chose could no longer be tested. If every new witness is simply added to the bewitched, then no witness can count. A claim that absorbs every piece of evidence against it has stopped being a claim about the world and become a way of not looking at it.",
+            "bn": "এ নিয়ে সা'দীর রায় স্পষ্ট: এটা এমন অপবাদ, যা কেবল সবচেয়ে নির্বোধ আর হিদায়াত ও বুদ্ধি থেকে সবচেয়ে দূরের লোকদের কাছেই চলে। এখানে কথা অস্বীকারকারীদের বুদ্ধির অভাব নিয়ে নয়। কথা হলো, তারা যে ব্যাখ্যা বেছে নিল, তা আর যাচাই করার উপায় রইল না। প্রত্যেক নতুন সাক্ষীকে যদি যাদুগ্রস্তদের দলে ঢুকিয়ে দেওয়া হয়, তবে কোনো সাক্ষ্যেরই আর দাম থাকে না। যে দাবি নিজের বিরুদ্ধে আসা সব প্রমাণ গিলে ফেলে, তা আর দুনিয়া সম্পর্কে কোনো দাবি থাকে না। হয়ে যায় দুনিয়ার দিকে না তাকানোর একটা কৌশল।"
+          },
+          {
+            "en": "At-Tabari adds a comparison from ad-Dahhak: they said it as the idolaters say when the moon is eclipsed, this is the work of sorcerers. A sky that does something unexpected is handed straight to sorcery, and the question of what it might mean is never asked. Ad-Dahhak's name thus stands in two places: with the strong reading of the word in al-Qurtubi and al-Baghawi, and with this comparison in at-Tabari. The two reports concern different things, the meaning of the word and the habit behind it.",
+            "bn": "তাবারী দাহহাকের একটি তুলনা যোগ করেন: তারা কথাটা বলেছিল সেভাবেই, যেভাবে চন্দ্রগ্রহণ হলে মুশরিকরা বলে, এ তো যাদুকরদের কাজ। আকাশে অপ্রত্যাশিত কিছু ঘটলেই তা যাদুর ঘাড়ে চাপিয়ে দেওয়া হয়। এর মানে কী হতে পারে, সে প্রশ্ন আর ওঠেই না। দাহহাকের নাম তাই দুই জায়গায় আসে। কুরতুবী ও বাগাভীতে শব্দটির শক্তিশালী অর্থের সঙ্গে, আর তাবারীতে এই তুলনার সঙ্গে। দুটি বর্ণনার বিষয় আলাদা: একটি শব্দের অর্থ নিয়ে, অন্যটি তার পেছনের অভ্যাস নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Sign, Not Only This",
+          "bn": "শুধু এটি নয়, যেকোনো নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then makes a point from the wording itself. The verse does not turn its pronoun back to the splitting of the moon. It does not say wa-in yarawha, and if they see it; it says wa-in yaraw ayatan, and if they see a sign. So, he writes, this was not a denial of this one sign only: every sign that comes to them, they stand ready to meet with falsehood and rejection. Their aim was not to follow the truth and guidance, only to follow desire.",
+            "bn": "এরপর সা'দী আয়াতের শব্দচয়ন থেকেই একটি কথা বের করেন। আয়াতের সর্বনাম চাঁদ ফেটে যাওয়ার দিকে ফেরেনি। আয়াত বলেনি ওয়া ইন ইয়ারাওহা, যদি তারা সেটা দেখে। বলেছে ওয়া ইন ইয়ারাও আয়াতান, যদি তারা কোনো নিদর্শন দেখে। তাই, সা'দী লেখেন, এ অস্বীকার কেবল এই একটি নিদর্শনের বেলায় নয়। যে নিদর্শনই তাদের কাছে আসুক, তারা বাতিল কথা আর প্রত্যাখ্যান দিয়ে তার মোকাবিলা করতে তৈরি। তাদের লক্ষ্য সত্য আর হিদায়াতের অনুসরণ ছিল না, ছিল কেবল প্রবৃত্তির অনুসরণ।"
+          },
+          {
+            "en": "That last phrase looks ahead to 54:3, wa-kadhdhabu wa-ttaba'u ahwa'ahum, and they denied and followed their desires. Ibn Kathir explains it there as rejecting the truth when it came to them and following what their lusts and desires called them to. Ibn Kathir also sets the sura's opening beside 21:1, where reckoning draws near for mankind while they turn away in heedlessness, mu'ridun, from the same root as yu'ridu here, and beside 16:1, Allah's command has come, so do not seek to hasten it.",
+            "bn": "শেষ কথাটি সামনের ৫৪:৩ আয়াতের দিকে ইঙ্গিত করে: ওয়া কাযযাবূ ওয়াত্তাবাঊ আহওয়াআহুম, তারা মিথ্যা বলে উড়িয়ে দিল আর নিজেদের খেয়ালখুশির পেছনে চলল। ইবন কাসীর সেখানে ব্যাখ্যা দেন: সত্য যখন তাদের কাছে এল, তারা তা প্রত্যাখ্যান করল, আর কামনা-বাসনা তাদের যেদিকে ডাকল সেদিকেই চলল। ইবন কাসীর সূরার শুরুটাকে ২১:১ আয়াতের পাশেও রাখেন। সেখানে মানুষের হিসাব কাছে এসেছে, অথচ তারা উদাসীন হয়ে মুখ ফিরিয়ে আছে, মু'রিদূন, এখানকার ইউ'রিদূ শব্দের একই ধাতু থেকে। আর রাখেন ১৬:১ আয়াতের পাশে: আল্লাহর আদেশ এসে গেছে, তাই তা নিয়ে তাড়াহুড়া কোরো না।"
+          },
+          {
+            "en": "The narrations about the splitting, from Anas, Ibn Mas'ud, Ibn 'Abbas and others, several of which Ibn Kathir traces to al-Bukhari and Muslim, concern 54:1 and are given in its article. No tafsir read for this verse attaches a further sound narration to 54:2 itself. Two reports touch its words and are only mentioned: Jubayr ibn Mut'im's, which Ibn Kathir says only Imam Ahmad recorded with its chain, with a similar one in al-Bayhaqi's Dala'il; and one from Ibn 'Abbas in al-Qurtubi, given without a collection. Neither is quoted here.",
+            "bn": "চাঁদ ফেটে যাওয়া নিয়ে আনাস (রাঃ), ইবন মাসঊদ (রাঃ), ইবন আব্বাস (রাঃ) ও অন্যদের বর্ণনাগুলো, যার কয়েকটি ইবন কাসীর বুখারী ও মুসলিমের সূত্রে দেখান, ৫৪:১ আয়াতের বিষয়। সেগুলো সেই আয়াতের প্রবন্ধে আছে। এ আয়াতের জন্য পড়া কোনো তাফসীর ৫৪:২ আয়াতের সঙ্গে আলাদা কোনো সহীহ বর্ণনা জুড়ে দেয়নি। দুটি বর্ণনা এর শব্দ ছুঁয়ে যায়, তবে এখানে কেবল উল্লেখ করা হলো। একটি জুবাইর ইবন মুতইম (রাঃ)-এর, যার ব্যাপারে ইবন কাসীর বলেন, এই সনদে কেবল ইমাম আহমাদ এটি এনেছেন, আর বাইহাকীর দালাইলে অন্য সনদে এর কাছাকাছি একটি বর্ণনা আছে। অন্যটি কুরতুবীতে ইবন আব্বাস (রাঃ)-এর সূত্রে, কোনো গ্রন্থের নাম ছাড়া। কোনোটিই এখানে উদ্ধৃত করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Word Settles In",
+          "bn": "শব্দটা মনে বসে যাওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: how the idolaters of Quraysh met the signs set before them, at one time, in one town. It licenses nothing against any living person or community. It gives no reader the right to fasten its words on a neighbour who does not share his faith, or to call another person's doubt turning away from signs. The commentators read it as a record of a response, and the response it records is one a reader can find in himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এক সময়ে, এক শহরে, কুরাইশের মুশরিকরা তাদের সামনে রাখা নিদর্শনের মোকাবিলা কীভাবে করেছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ভিন্ন বিশ্বাসের প্রতিবেশীর গায়ে এর শব্দগুলো সেঁটে দেওয়ার, কিংবা অন্য কারও সংশয়কে নিদর্শন থেকে মুখ ফেরানো বলে দেওয়ার অধিকারও কোনো পাঠককে দেয় না। তাফসীরকারেরা একে পড়েন একটি প্রতিক্রিয়ার বিবরণ হিসেবে। আর সেই প্রতিক্রিয়া পাঠক খুঁজে পেতে পারেন নিজের ভেতরেই।"
+          },
+          {
+            "en": "Each reading of mustamirr names a way of staying unmoved. It will pass: wait out the feeling, and the sign that shook you will fade on its own. It is strong: admit the force of what you saw, and still call it a trick. Both leave the hearer where he stood. As-Sa'di's point cuts deepest, because the answer was ready before the sign arrived. A reader can ask, after a verse that stopped him or a loss that shook him, whether he let it work, or reached for a word that made it small.",
+            "bn": "মুসতামির শব্দের প্রতিটি পাঠ যেন না নড়ার একেকটা কৌশলের নাম। এ তো কেটে যাবে: অনুভূতিটা পার হতে দাও, যে নিদর্শন নাড়িয়ে দিয়েছিল তা নিজে থেকেই ফিকে হয়ে যাবে। এ তো জোরালো: যা দেখলে তার শক্তি মেনে নাও, তবু একে ভেলকি বলো। দুটোতেই শ্রোতা যেখানে ছিল সেখানেই থাকে। সা'দীর কথাটা সবচেয়ে গভীরে লাগে, কারণ নিদর্শন আসার আগেই জবাব তৈরি ছিল। তাই কোনো আয়াত থামিয়ে দিলে বা কোনো ক্ষতি নাড়িয়ে দিলে পাঠক নিজেকে জিজ্ঞেস করতে পারেন: আমি কি তাকে ভেতরে কাজ করতে দিয়েছি, নাকি এমন এক শব্দ খুঁজে নিয়েছি যা তাকে ছোট করে দেয়?"
+          }
+        ]
+      }
+    ]
+  },
   "54:4": {
     "sections": [
       {

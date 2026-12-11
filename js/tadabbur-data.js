@@ -55185,6 +55185,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even the lower gardens are deep green with water; aim for the highest, and thank Allah for every gift that keeps reaching you.",
     "lessonBn": "নিচের বাগানও পানিতে ঘন সবুজ; সবচেয়ে উঁচুটার জন্য চেষ্টা করুন, আর যে নিয়ামত অবিরাম আসছে তার প্রতিটির জন্য আল্লাহর শোকর আদায় করুন।"
+  },
+  "54:2": {
+    "reflectionEn": "They had asked for a sign, and the moon split in front of them. The verse records no argument about what they saw. It records a face turned away and one word laid over the sight: magic. A word is quicker than thought. Once a sign has a name that makes it small, nothing more is asked of the one who named it. The verse also says a sign, not this sign, as though the answer was ready before anything came. The same habit is open to me. When a warning reaches me, when a verse stops me in the middle of a recitation, when a death shakes the house, do I let it work on me? Or do I set it aside as something that will soon pass?",
+    "reflectionBn": "তারা নিদর্শন চেয়েছিল, আর চোখের সামনেই চাঁদ ফেটে গেল। তারা কী দেখেছিল, তা নিয়ে কোনো তর্কের কথা আয়াতে নেই। আছে শুধু মুখ ফিরিয়ে নেওয়া, আর চোখে দেখা জিনিসের ওপর একটা শব্দ চাপিয়ে দেওয়া: যাদু। ভাবার চেয়ে একটা নাম দিয়ে দেওয়া অনেক সহজ। নিদর্শনকে ছোট করে দেখানোর মতো নাম একবার জুটে গেলে, যে নামটা দিল তার কাছে আর কিছু চাওয়ার থাকে না। আয়াত বলছে 'কোনো নিদর্শন', 'এই নিদর্শন' নয়। যেন কিছু আসার আগেই জবাব তৈরি ছিল। এই অভ্যাস আমারও হতে পারে। কোনো সতর্কবাণী কানে এলে, তিলাওয়াতের মাঝখানে কোনো আয়াত থামিয়ে দিলে, ঘরে কারও মৃত্যু নাড়িয়ে দিলে, আমি কি তাকে ভেতরে কাজ করতে দিই? নাকি 'এ-ও কেটে যাবে' বলে সরিয়ে রাখি?",
+    "pointsEn": [
+      "Which sign in my own life have I explained away with a quick label, so that I would not have to change?",
+      "When something moves me, how long do I let it stay before I tell myself the feeling will pass?",
+      "Do I turn from a reminder as soon as I sense where it is going, before I have heard it out?",
+      "If the signs I have already been shown have not moved me, what makes me think one more would?",
+      "Which truth do I find easier to call a trick than to accept, because accepting it would cost me something?"
+    ],
+    "pointsBn": [
+      "আমার নিজের জীবনের কোন নিদর্শনকে আমি একটা চটজলদি নাম দিয়ে উড়িয়ে দিয়েছি, যাতে নিজেকে বদলাতে না হয়?",
+      "কোনো কিছু মন ছুঁয়ে গেলে কতক্ষণ তাকে থাকতে দিই, তারপর নিজেকে বলি, এ অনুভূতি কেটে যাবে?",
+      "কোনো নসিহত কোন দিকে যাচ্ছে টের পেলেই কি আমি মুখ ফিরিয়ে নিই, পুরোটা শোনার আগেই?",
+      "এ পর্যন্ত যত নিদর্শন দেখেছি, তাতেই যদি না নড়ি, তবে আরেকটা দেখলে নড়ব, এ ভরসা কোথা থেকে আসে?",
+      "কোন সত্যকে মেনে নেওয়ার চেয়ে ধোঁকা বলে দেওয়া আমার কাছে সহজ লাগে, কারণ মেনে নিলে আমাকে কিছু ছাড়তে হবে?"
+    ],
+    "lessonEn": "When a sign or a reminder reaches you, face it and let it work on you, instead of turning away and calling it something that will soon pass.",
+    "lessonBn": "কোনো নিদর্শন বা নসিহত সামনে এলে মুখ ফিরিয়ে 'এ তো কেটে যাবে' বলে দেবেন না; তার মুখোমুখি হোন, তাকে ভেতরে কাজ করতে দিন।"
   }
 };
 
