@@ -57857,6 +57857,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who made you from a drop is able to bring you back; live now with secrets you would be ready to have tested on that Day.",
     "lessonBn": "যিনি এক ফোঁটা পানি থেকে আপনাকে বানিয়েছেন, তিনি আপনাকে ফিরিয়ে আনতে সক্ষম। তাই এখনই এমনভাবে বাঁচুন, যেন সেদিন আপনার গোপন বিষয় যাচাই হলেও ভয় না থাকে।"
+  },
+  "84:15-16": {
+    "reflectionEn": "He supposed he would never return. The answer comes in one word: yes, he will. Then the ground for it, stated as a plain fact rather than a threat: his Lord was always seeing him. Seeing him before he was made, through every day he lived, and in every deed he did. His mistake was not missing information. It was living as though no one was watching and nothing would be asked. Straight after, the surah swears by the glow that lingers after sunset, light already on its way out. That thin light is also seen. So the question turns to me: do I live as someone who will be met, or as someone who expects to be left alone?",
+    "reflectionBn": "সে ভেবেছিল, কখনো ফিরে যেতে হবে না। জবাব এল এক শব্দে: অবশ্যই যাবে। তারপর এল কারণটা, হুমকির সুরে নয়, সোজা একটা সত্য হিসেবে: তার রব সবসময় তাকে দেখছিলেন। তাকে বানানোর আগেও দেখছিলেন, জীবনের প্রতিটি দিনেও দেখছিলেন, আর তার প্রতিটি আমলও দেখছিলেন। তার ভুলটা তথ্যের অভাব ছিল না। ভুল ছিল এমনভাবে বাঁচা, যেন কেউ দেখছে না, আর কিছুরই জবাব দিতে হবে না। ঠিক পরেই সূরাটি শপথ করে সূর্য ডোবার পরের সেই লালিমার, যে আলো তখন বিদায়ের পথে। সেই ক্ষীণ আলোও তাঁর দৃষ্টির বাইরে নয়। তাহলে প্রশ্নটা এবার আমার দিকে: আমি কি এমন মানুষের মতো বাঁচি, যাকে একদিন রবের সামনে দাঁড়াতে হবে? নাকি এমনভাবে, যেন আমাকে কেউ কিছু জিজ্ঞেস করবে না?",
+    "pointsEn": [
+      "If I am honest, which part of my week do I live as though no one were seeing it?",
+      "What would change in how I spend this evening if I truly expected to return to my Lord and be asked about it?",
+      "Do I think of Allah's seeing me only as a warning, or also as a care that has known me since the day I was created?",
+      "Is there a command or a prohibition I treat as if it never reached me, as if I had been left without purpose?",
+      "When I watch the light fade after sunset, do I think only of the day's work ending, or also of what I did with the day?"
+    ],
+    "pointsBn": [
+      "সত্যি করে বললে, সপ্তাহের কোন অংশটা আমি এমনভাবে কাটাই, যেন কেউ তা দেখছে না?",
+      "যদি সত্যিই বিশ্বাস করতাম যে রবের কাছে ফিরে গিয়ে এই সন্ধ্যার হিসাব দিতে হবে, তাহলে আজকের সন্ধ্যাটা কাটানোর ধরন কতটা বদলাত?",
+      "আল্লাহ আমাকে দেখছেন, এ কথাকে আমি কি শুধু সতর্কবাণী হিসেবেই নিই? নাকি এমন যত্ন হিসেবেও, যা আমাকে জন্মের দিন থেকেই চেনে?",
+      "এমন কোনো আদেশ বা নিষেধ কি আছে, যা আমি এমনভাবে এড়িয়ে চলি যেন তা আমার কাছে পৌঁছায়ইনি, যেন আমাকে উদ্দেশ্যহীন ছেড়ে দেওয়া হয়েছে?",
+      "সূর্য ডোবার পর আলো মিলিয়ে যেতে দেখলে আমি কি শুধু দিনের কাজ শেষ হওয়ার কথাই ভাবি, নাকি দিনটা কী কাজে লাগালাম, সে কথাও?"
+    ],
+    "lessonEn": "Live as one who will return to his Lord and is seen by Him at every hour, not as one who expects to be left without account.",
+    "lessonBn": "এমন মানুষের মতো বাঁচুন, যে রবের কাছে ফিরে যাবে এবং প্রতিটি মুহূর্তে যাকে তিনি দেখছেন। এমনভাবে নয়, যেন কোনো হিসাব ছাড়াই আপনাকে ছেড়ে দেওয়া হবে।"
   }
 };
 

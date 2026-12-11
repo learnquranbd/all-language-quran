@@ -611,6 +611,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "84:15-16": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Supposition Met With Bala",
+          "bn": "এক ধারণার জবাবে বালা"
+        },
+        "p": [
+          {
+            "en": "The portrait of the man handed his record behind his back closes with the thought he lived by: innahu zanna an lan yahur, he supposed he would never return (84:14). Verse 15 answers it in six Arabic words, bala inna rabbahu kana bihi basira: yes indeed, his Lord was ever seeing him. The reply has two parts. A single word overturns the supposition, and a clause about his Lord gives the ground on which the answer stood all along.",
+            "bn": "যার আমলনামা পিঠের পেছন দিক থেকে দেওয়া হবে, তার ছবি শেষ হয় এমন এক ধারণায়, যা নিয়ে সে জীবন কাটিয়েছে: ইন্নাহু যান্না আল লান ইয়াহূর, সে ভাবত কখনো ফিরে যাবে না (৮৪:১৪)। ১৫ নম্বর আয়াত ছয়টি আরবি শব্দে তার জবাব দেয়: বালা ইন্না রব্বাহু কানা বিহী বাসীরা, অবশ্যই, তার রব তাকে সবসময় দেখছিলেন। জবাবের দুটি অংশ। একটি শব্দ তার ধারণাকে উল্টে দেয়। আর রবকে নিয়ে একটি বাক্য জানিয়ে দেয়, কোন ভিত্তির উপর এই জবাব শুরু থেকেই দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "Then, with verse 16, the surah turns. Fa-la uqsimu bi-sh-shafaq: so I swear by the twilight glow. It opens a run of oaths, by the glow, by the night and what it gathers (84:17), and by the full moon, whose answer is the stages people pass through (84:19). The two verses sit at a seam, the end of one passage and the start of the next, and this article does not force a bond the commentaries do not draw.",
+            "bn": "এরপর ১৬ নম্বর আয়াতে সূরাটি মোড় নেয়। ফালা উকসিমু বিশ-শাফাক: আমি শপথ করছি সন্ধ্যার লালিমার। এখান থেকে শপথের একটি ধারা শুরু হয়। লালিমার শপথ, রাতের আর রাত যা জড়ো করে তার শপথ (৮৪:১৭), তারপর পূর্ণ চাঁদের শপথ। আর এই শপথগুলোর জবাব হলো, মানুষ এক স্তর থেকে আরেক স্তরে পার হতে থাকবে (৮৪:১৯)। আয়াত দুটি দাঁড়িয়ে আছে এক সংযোগস্থলে: একটি অংশের শেষ, আরেকটির শুরু। তাফসীরকারেরা এ দুয়ের মধ্যে যে বন্ধন টানেননি, এই প্রবন্ধ তা জোর করে টানবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yes, Back to Us, Alive",
+          "bn": "হ্যাঁ, জীবিত হয়েই ফেরা"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss bala in closely related words. Al-Qurtubi: the matter is not as he supposed; rather he will return to Us and come back. Al-Baghawi says almost the same, not as he supposed, rather he will return to Us, and adds: and be raised. At-Tabari spells out the verb the word answers: yes, he will surely return and come back to his Lord, alive as he was before his death. The denial had concerned yahur, returning, so the reply restores exactly that verb.",
+            "bn": "বালা শব্দটির ব্যাখ্যায় তাফসীরকারদের ভাষা কাছাকাছি। কুরতুবী বলেন, ব্যাপারটা তার ধারণামতো নয়, বরং সে আমাদের কাছে ফিরে আসবে। বাগাভী প্রায় একই কথা বলেন: সে যেমন ভেবেছিল তেমন নয়, বরং সে আমাদের কাছে ফিরবে। তিনি যোগ করেন, তাকে আবার ওঠানো হবে। তাবারী সেই ক্রিয়াটি খুলে বলেন, যার জবাব এই শব্দ: হ্যাঁ, সে অবশ্যই তার রবের কাছে ফিরে যাবে, মৃত্যুর আগে যেমন জীবিত ছিল, তেমনি জীবিত হয়ে। অস্বীকারটা ছিল ইয়াহূর নিয়ে, মানে ফেরা নিয়ে। জবাবও ঠিক সেই ক্রিয়াটিকেই ফিরিয়ে আনে।"
+          },
+          {
+            "en": "Ibn Kathir and the Muyassar add what the return is for, in nearly identical words: Allah will bring him back as He began him, and repay him for his deeds. Ibn Kathir names both kinds, the good of them and the bad. So the return is not a bare survival of death but a meeting with consequence. The Muyassar's paragraph also restores the context in its own wording, describing the man as one who thought he would never go back to his Creator alive for the reckoning.",
+            "bn": "ইবন কাসীর ও মুয়াসসার প্রায় হুবহু একই ভাষায় জানান, ফেরাটা কিসের জন্য: আল্লাহ তাকে আবার সৃষ্টি করবেন, যেভাবে প্রথমবার শুরু করেছিলেন, আর তার আমলের প্রতিদান দেবেন। ইবন কাসীর দুই ধরনের আমলেরই নাম নেন, ভালো ও মন্দ। তাই এই ফেরা শুধু মৃত্যুর পরে টিকে থাকা নয়। এ হলো নিজের কাজের ফলের মুখোমুখি হওয়া। মুয়াসসার নিজের ভাষায় প্রসঙ্গটাও মনে করিয়ে দেয়: লোকটি ভাবত, হিসাব দিতে সে জীবিত অবস্থায় তার স্রষ্টার কাছে আর কখনো ফিরবে না।"
+          },
+          {
+            "en": "Al-Qurtubi also records, under the words it is said, a different way of dividing the verse. On this reading bala stands for la-yahuranna wa-la-yarji'anna, he will surely return and surely come back, and the thought ends there. Then, he says, a fresh sentence begins: inna rabbahu kana bihi basira, which on this reading he glosses as seeing him from the day He created him until He raised him. The words are the same either way; what changes is where the reply to the denial stops and the new statement starts.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে আয়াতটি ভাগ করার আরেকটি পদ্ধতিও উল্লেখ করেন। এই পাঠে বালা মানে লাইয়াহূরান্না ওয়া লাইয়ারজিআন্না, সে অবশ্যই ফিরবে, অবশ্যই ফিরে আসবে। কথাটা সেখানেই শেষ। তিনি বলেন, এরপর নতুন বাক্য শুরু হয়: ইন্না রব্বাহু কানা বিহী বাসীরা। এই পাঠে তিনি এর ব্যাখ্যা দেন এভাবে: তাকে সৃষ্টির দিন থেকে আবার ওঠানো পর্যন্ত তিনি দেখছিলেন। শব্দ দুই পাঠেই এক। বদলায় শুধু এটুকু: অস্বীকারের জবাব কোথায় থামল, আর নতুন ঘোষণা কোথা থেকে শুরু হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before, Throughout, and Written",
+          "bn": "আগে, সারাজীবন, আর লিখিত"
+        },
+        "p": [
+          {
+            "en": "Kana bihi basira: He was ever seeing him. Al-Qurtubi sets out three senses for what that seeing covered, and names none as the only one. The first, which he gives without qualification, is that his Lord saw him before He created him, knowing that his return would be to Him. On this sense the man's supposition was wrong before he ever formed it; the one he expected never to meet had known his end before his beginning.",
+            "bn": "কানা বিহী বাসীরা: তিনি তাকে সবসময় দেখছিলেন। এই দেখা কতদূর বিস্তৃত, কুরতুবী তার তিনটি অর্থ উল্লেখ করেন, আর কোনোটিকেই একমাত্র অর্থ বলেন না। প্রথম অর্থটি তিনি কোনো শর্ত ছাড়াই দেন: তার রব তাকে সৃষ্টি করার আগেই তাকে দেখছিলেন, জানতেন তার ফেরা তাঁরই কাছে। এই অর্থে লোকটির ধারণা ভুল ছিল তা মনে জাগার আগেই। যার সঙ্গে কখনো দেখা হবে না বলে সে ভাবত, তিনি তার শুরুর আগেই তার শেষ জানতেন।"
+          },
+          {
+            "en": "The second sense is the one met above: seeing him from the day He created him until He raised him. Al-Baghawi gives only this sense, in the same words, and the Muyassar phrases it as knowing his state from the day He created him until He raised him. The third, which al-Qurtubi introduces with it is said, is knowing what had gone before for him of wretchedness and happiness. He relays it in one line without weighing it, and it is left so here.",
+            "bn": "দ্বিতীয় অর্থটি আগেই এসেছে: সৃষ্টির দিন থেকে আবার ওঠানো পর্যন্ত তিনি তাকে দেখছিলেন। বাগাভী শুধু এই অর্থটিই দেন, একই ভাষায়। মুয়াসসার বলে, সৃষ্টির দিন থেকে ওঠানো পর্যন্ত তার অবস্থা তিনি জানতেন। তৃতীয় অর্থটি কুরতুবী আনেন 'বলা হয়' কথাটি দিয়ে: তার জন্য দুর্ভাগ্য আর সৌভাগ্যের যা আগে থেকে নির্ধারিত হয়ে আছে, তা তিনি জানতেন। কুরতুবী এক লাইনে কথাটি উল্লেখ করেন, এর ওজন বিচার করেন না। এখানেও তা সেভাবেই রইল।"
+          },
+          {
+            "en": "At-Tabari reads the seeing as knowledge of deeds and their outcome. The Lord of this man who thought he would never return was seeing him, he says, while he was in this world, of the sins he committed in it, and of what his affair would come to in the next, knowing all of it. Ibn Kathir gives the word its plainest gloss: basir means 'alim khabir, knowing and fully aware. None of these readings cancels another, and this article sets them side by side without choosing.",
+            "bn": "তাবারী এই দেখাকে পড়েন আমল ও তার পরিণতির জ্ঞান হিসেবে। তিনি বলেন, যে লোক ভাবত কখনো ফিরবে না, তার রব তাকে দেখছিলেন। দুনিয়াতে থাকতে সে যত গুনাহ করেছে, তা দেখছিলেন। আখিরাতে তার ব্যাপারটা কোথায় গিয়ে দাঁড়াবে, তাও জানতেন। সবকিছুই তাঁর জানা ছিল। ইবন কাসীর শব্দটির সবচেয়ে সরল ব্যাখ্যা দেন: বাসীর মানে আলীম খাবীর, সব জানেন, সব খবর রাখেন। এসব ব্যাখ্যার কোনোটিই অন্যটিকে বাতিল করে না। এই প্রবন্ধও কোনোটিকে বেছে না নিয়ে সবগুলো পাশাপাশি রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Left Unattended",
+          "bn": "অযত্নে ছেড়ে রাখা নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws one consequence from the whole verse, in a single sentence. Since his Lord was ever seeing him, it does not befit Him to leave him suda, unattended: not commanded and not forbidden, not rewarded and not punished. On this reading the seeing is not idle observation. The One who saw every day of a life does not let that life end in nothing. The word suda appears again in 75:36, and 23:115 asks a related question; both are only pointed to here.",
+            "bn": "সা'দী পুরো আয়াত থেকে এক বাক্যে একটি সিদ্ধান্ত টানেন। যেহেতু তার রব তাকে সবসময় দেখছিলেন, তাই তাঁর পক্ষে শোভা পায় না তাকে সুদা ছেড়ে দেওয়া, মানে অযত্নে ফেলে রাখা: না কোনো আদেশ, না কোনো নিষেধ, না কোনো পুরস্কার, না কোনো শাস্তি। এই পাঠে দেখাটা অলস তাকিয়ে থাকা নয়। যিনি একটি জীবনের প্রতিটি দিন দেখেছেন, তিনি সেই জীবনকে শূন্যে মিলিয়ে যেতে দেন না। সুদা শব্দটি আবার এসেছে ৭৫:৩৬ আয়াতে, আর ২৩:১১৫ আয়াতে কাছাকাছি একটি প্রশ্ন আছে। এখানে শুধু সেদিকে ইঙ্গিত করা হলো।"
+          },
+          {
+            "en": "It needs saying plainly who is described. The verses portray the man handed his record behind his back, who was glad among his people and supposed he would never return; the Muyassar identifies him as the disbeliever in Allah. The verse describes what the text describes and licenses nothing against any living person or community. It hands no reader a name to fill in. What it leaves is a question turned inward: whether my own days are lived as days that will be met again.",
+            "bn": "কার কথা বলা হচ্ছে, তা সোজাসুজি বলা দরকার। আয়াতগুলো আঁকে সেই ব্যক্তির ছবি, যাকে আমলনামা দেওয়া হবে পিঠের পেছন দিক থেকে, যে নিজের লোকদের মাঝে আনন্দে মেতে ছিল আর ভাবত কখনো ফিরবে না। মুয়াসসার তাকে বলে আল্লাহকে অস্বীকারকারী। আয়াতটি শুধু তা-ই বর্ণনা করে, যা পাঠে আছে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। কোনো পাঠকের হাতে এটি কারও নাম বসানোর ফাঁকা জায়গা তুলে দেয় না। বরং প্রশ্নটা ঘুরিয়ে দেয় নিজের দিকে: আমার দিনগুলো কি এমনভাবে কাটছে, যেন সেগুলোর মুখোমুখি আবার হতে হবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Oaths Point Back",
+          "bn": "শপথগুলো যেদিকে ফেরে"
+        },
+        "p": [
+          {
+            "en": "Verse 16 begins fa-la uqsimu. How the la is read, the four changes Ma'arif al-Qur'an sees in the run of oaths, and the jurists' dispute over a red or a white glow are set out in the article on 84:18 and are not repeated here. One line from Ma'arif belongs here, though. It says these oaths reinforce what was asserted in 84:6, that man is toiling steadily towards his Lord. That link runs back to 84:6, not to the verse just before.",
+            "bn": "১৬ নম্বর আয়াতের শুরু ফালা উকসিমু দিয়ে। এখানে 'লা' কীভাবে পড়া হয়, শপথের এই ধারায় মাআরিফুল কুরআন কোন চারটি পরিবর্তন দেখে, আর লালিমা লাল না সাদা, তা নিয়ে ফকীহদের মতভেদ, এসব ৮৪:১৮-এর প্রবন্ধে বলা হয়েছে, এখানে আর বলা হচ্ছে না। তবে মাআরিফের একটি কথা এখানেই প্রাসঙ্গিক। এতে বলা হয়েছে, এই শপথগুলো ৮৪:৬ আয়াতের কথাকে জোরদার করে: মানুষ অবিরাম পরিশ্রম করে তার রবের দিকে এগিয়ে চলেছে। এই সংযোগ ফিরে যায় ৮৪:৬-এর দিকে, ঠিক আগের আয়াতের দিকে নয়।"
+          },
+          {
+            "en": "Within verse 16 itself, the Muyassar's gloss is brief: Allah swore by the reddening of the horizon at sunset. As-Sa'di calls the shafaq the remainder of the sun's light, the opening of the night. Both describe a thin margin of time between day and dark. The rest of this article stays with that single word, ash-shafaq: where it comes from in the language, and what the early generation said it meant, in reports the commentaries carry beyond those already set out under 84:18.",
+            "bn": "১৬ নম্বর আয়াতের ভেতরে মুয়াসসারের ব্যাখ্যা সংক্ষিপ্ত: আল্লাহ সূর্যাস্তের সময় দিগন্তের লাল হয়ে ওঠার শপথ করেছেন। সা'দী বলেন, শাফাক হলো সূর্যের আলোর অবশিষ্ট অংশ, রাতের সূচনা। দুজনেই দিন আর অন্ধকারের মাঝের এক সরু সময়ের কথা বলেন। প্রবন্ধের বাকি অংশ এই একটি শব্দ, আশ-শাফাক নিয়েই। ভাষায় শব্দটির উৎস কী, আর প্রথম যুগের মানুষেরা এর কী অর্থ বলেছেন, তা দেখা হবে তাফসীরে আসা এমন সব বর্ণনা থেকে, যা ৮৪:১৮-এর আলোচনায় আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Made of Thinness",
+          "bn": "পাতলা হওয়া থেকে যে শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the word's origin under it is said: the root of shafaq is the thinness of a thing, riqqa. People say shay'un shafaq, a thing that has no firmness because it is so thin. From the same root, ashfaqa 'alayhi means his heart grew tender towards someone, and shafaqa, the noun from ishfaq, is tenderness of heart; shafaq itself is used in that sense too, and he quotes a poet's line that uses shafaqan to mean tender concern for another.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে শব্দটির উৎস জানান: শাফাক ধাতুর মূলে আছে কোনো কিছুর পাতলা হওয়া, রিক্কা। লোকে বলে শাইউন শাফাক, এমন জিনিস যা এত পাতলা যে জমাট বাঁধে না। একই ধাতু থেকে আশফাকা আলাইহি, মানে কারও প্রতি তার মন নরম হলো। আর শাফাকা হলো ইশফাক থেকে আসা বিশেষ্য, মনের কোমলতা। শাফাক শব্দটিও এই অর্থে ব্যবহৃত হয়। কুরতুবী এক কবির পঙক্তি উদ্ধৃত করেন, যেখানে শাফাকান মানে অন্যের জন্য মমতাভরা দুশ্চিন্তা।"
+          },
+          {
+            "en": "From this he draws his conclusion: the shafaq is what remains of the sun's light and its redness, as though it were that thinness left over from the sun's light. On this account the glow is named for its faintness, the light that lingers once it has grown too thin to hold. Al-Qurtubi records the derivation of both senses and draws no further lesson from the overlap, and none is drawn here.",
+            "bn": "এখান থেকে তিনি সিদ্ধান্ত টানেন: শাফাক হলো সূর্যের আলো আর তার লালিমার অবশিষ্ট অংশ, যেন সূর্যের আলোর সেই পাতলা হয়ে যাওয়া রেশটুকু। এই ব্যাখ্যায় লালিমার নাম হয়েছে তার ক্ষীণতার কারণে। আলো এত পাতলা হয়ে গেছে যে আর ধরে রাখা যায় না, তবু কিছুটা রয়ে গেছে। কুরতুবী শুধু দুই অর্থের উৎসটুকু লিপিবদ্ধ করেন, এই মিল থেকে আর কোনো শিক্ষা টানেন না। এখানেও টানা হচ্ছে না।"
+          },
+          {
+            "en": "He also gathers how the Arabs used the word. Al-Farra' said he heard one of them describe a dyed garment, saying it was as if it were the shafaq, and the garment was red; al-Qurtubi counts this a witness for the redness, and adds that red ochre too is called shafaq. The word has a humbler sense as well: the poor and inferior of things. One says 'ata'un mushfaq, a scanted gift, and al-Kumayt praised a king whose hands flowed for those who asked, ghayra mushfaq, without stinting.",
+            "bn": "আরবরা শব্দটি কীভাবে ব্যবহার করত, কুরতুবী তাও জড়ো করেন। ফাররা বলেছেন, তিনি এক আরবকে রং করা একটি কাপড় সম্পর্কে বলতে শুনেছেন: যেন এটা শাফাক। আর কাপড়টি ছিল লাল। কুরতুবী এটিকে লাল অর্থের পক্ষে সাক্ষ্য ধরেন, আর যোগ করেন যে লাল গেরিমাটিকেও শাফাক বলা হয়। শব্দটির আরও একটি সাদামাটা অর্থ আছে: জিনিসের মধ্যে নিকৃষ্ট ও কম দামি যা। বলা হয় আতাউন মুশফাক, অর্থাৎ কমিয়ে দেওয়া দান। কবি কুমাইত এক রাজার প্রশংসা করেছেন, যাঁর হাত প্রার্থীদের জন্য অঝোরে দান করত, গাইরা মুশফাক, কোনো কার্পণ্য ছাড়াই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers From Mujahid",
+          "bn": "মুজাহিদের তিন জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries a short exchange through al-'Awwam ibn Hawshab: I said to Mujahid, ash-shafaq. He replied: do not say ash-shafaq; the shafaq is from the sun. Rather say: the redness of the horizon. At-Tabari places this report at the head of those he lists under the view that the shafaq is the day, though its own wording names the redness of the horizon. He does not comment on the placement.",
+            "bn": "তাবারী আওয়াম ইবন হাওশাবের সূত্রে একটি ছোট কথোপকথন বর্ণনা করেন। আওয়াম বলেন, আমি মুজাহিদকে বললাম: আশ-শাফাক। তিনি জবাব দিলেন, আশ-শাফাক বোলো না, শাফাক তো সূর্য থেকে। বরং বলো: দিগন্তের লালিমা। শাফাক মানে দিন, এই মতের অধীনে তাবারী যেসব বর্ণনা এনেছেন, এটিকে রেখেছেন সেগুলোর শুরুতে। অথচ বর্ণনাটির নিজের ভাষায় আছে দিগন্তের লালিমার কথা। এই বিন্যাস নিয়ে তাবারী কোনো মন্তব্য করেননি।"
+          },
+          {
+            "en": "Other chains in at-Tabari, through Ibn Abi Najih and through Mansur, have Mujahid say: the whole day, or simply: the day. Al-Baghawi and al-Qurtubi report the same, and al-Qurtubi adds the reason in Mujahid's voice: do you not see that He said, and the night and what it gathers? The night is named in the next verse, and Mujahid takes that as his evidence that the word before it means the day. At-Tabari's own choice on the oath is set out in the article on 84:18.",
+            "bn": "তাবারীতে ইবন আবী নাজীহ ও মানসূরের সূত্রে অন্য বর্ণনাগুলোতে মুজাহিদ বলেন: পুরো দিন, কিংবা শুধু: দিন। বাগাভী ও কুরতুবীও একই কথা বর্ণনা করেন। কুরতুবী মুজাহিদের মুখেই কারণটি জুড়ে দেন: তুমি কি দেখো না, তিনি বলেছেন, আর রাতের এবং রাত যা জড়ো করে তার শপথ? পরের আয়াতে রাতের নাম এসেছে, আর মুজাহিদ সেটাকেই প্রমাণ ধরেন যে তার আগের শব্দটির অর্থ দিন। শপথটি নিয়ে তাবারীর নিজের মত ৮৪:১৮-এর প্রবন্ধে বলা হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir, after siding with the lexicographers on the redness, adds a qualification: it is soundly reported from Mujahid that he said of this verse, it is the whole day, and in another report from him, the shafaq is the sun. Ibn Abi Hatim, he says, narrated both. So Mujahid is reported with three answers: the redness of the horizon, the whole day, and the sun. No single commentary gives all three, and none of those that give two tries to reconcile them.",
+            "bn": "লালিমার প্রশ্নে ভাষাবিদদের পক্ষ নেওয়ার পর ইবন কাসীর একটি কথা যোগ করেন: মুজাহিদ থেকে বিশুদ্ধভাবে বর্ণিত আছে, তিনি এই আয়াত সম্পর্কে বলেছেন, এটি পুরো দিন। তাঁর থেকে আরেক বর্ণনায় আছে, শাফাক হলো সূর্য। ইবন কাসীর বলেন, দুটি বর্ণনাই ইবন আবী হাতিম এনেছেন। ফলে মুজাহিদের নামে তিনটি জবাব পাওয়া যায়: দিগন্তের লালিমা, পুরো দিন, আর সূর্য। কোনো একটি তাফসীরে তিনটিই একসঙ্গে নেই। আর যেগুলোতে দুটি আছে, সেগুলোও এদের মধ্যে সমন্বয়ের চেষ্টা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Remains of the Day",
+          "bn": "দিনের যা বাকি থাকে"
+        },
+        "p": [
+          {
+            "en": "'Ikrimah is reported in two wordings. Al-Baghawi and al-Qurtubi give: what remains of the day. Ibn Kathir gives: the shafaq is what is between Maghrib and 'Isha'. Al-Baghawi then sums up the field: Ibn 'Abbas and most commentators said it is the redness that stays on the horizon after sunset, and a group said it is the whiteness that follows that redness. The verse names the glow; how far its time runs is a question for the jurists, taken up under 84:18.",
+            "bn": "ইকরিমা থেকে দুটি ভাষ্য এসেছে। বাগাভী ও কুরতুবী আনেন: দিনের যা বাকি থাকে। ইবন কাসীর আনেন: শাফাক হলো মাগরিব আর ইশার মাঝের সময়টুকু। তারপর বাগাভী পুরো মতামতের সারসংক্ষেপ দেন। ইবন আব্বাস (রাঃ) ও অধিকাংশ তাফসীরকারের মতে, এটি সূর্যাস্তের পর দিগন্তে থেকে যাওয়া লালিমা। একদল বলেছেন, এটি সেই লালিমার পরে আসা শুভ্রতা। আয়াতটি লালিমার নাম নেয়। এর সময় কতক্ষণ থাকে, সে প্রশ্ন ফকীহদের, আর তা ৮৪:১৮-এর আলোচনায় এসেছে।"
+          },
+          {
+            "en": "Abu Hurayrah appears on both sides. Ibn Kathir lists him among those reported to say the redness, then gives a chain through 'Abd ar-Razzaq, from Ma'mar, from Ibn Khuthaym, from Ibn Labibah, in which he said: the shafaq is the whiteness. As for prophetic hadith, no commentary fetched for these verses attaches a sound one to verse 15, and the prayer-time hadith Ibn Kathir cites on verse 16 is treated under 84:18. Al-Qurtubi mentions a saying on the true dawn but sends the reader to his discussion of the fasting verse in al-Baqarah, and nothing is built on it here.",
+            "bn": "আবু হুরায়রা (রাঃ)-কে দুই পক্ষেই পাওয়া যায়। ইবন কাসীর লালিমার পক্ষে যাঁদের নাম আছে, তাঁদের তালিকায় তাঁকে রাখেন। তারপর আবদুর রাযযাক থেকে, মা'মার থেকে, ইবন খুসাইম থেকে, ইবন লাবীবা থেকে একটি সনদ আনেন, যেখানে তিনি বলেছেন: শাফাক হলো শুভ্রতা। নবী ﷺ-এর হাদীসের কথা বললে, এই আয়াতগুলোর জন্য দেখা কোনো তাফসীর ১৫ নম্বর আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। ১৬ নম্বর আয়াতে ইবন কাসীর নামাযের সময় নিয়ে যে হাদীস আনেন, তা ৮৪:১৮-এর আলোচনায় এসেছে। কুরতুবী সুবহে সাদিক নিয়ে একটি বাণীর উল্লেখ করেন, তবে পাঠককে পাঠিয়ে দেন সূরা বাকারার রোযার আয়াতের আলোচনায়। এখানে তার উপর কিছু দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen as the Light Thins",
+          "bn": "আলো ক্ষীণ হতে হতে"
+        },
+        "p": [
+          {
+            "en": "What follows is a reader's reflection, not a commentator's claim. A man supposed his days would never be met again (84:14), and was answered that his Lord was ever seeing him. Then the surah swears by a light named for its thinness, the last of the day before night closes in, and Ma'arif hears in the oaths the steady toil of 84:6 towards the Lord. Each evening that glow thins and is gone. The day it closes was seen, and the supposition of never returning has already had its answer: bala.",
+            "bn": "এখান থেকে যা বলা হচ্ছে, তা পাঠকের ভাবনা, কোনো তাফসীরকারের দাবি নয়। এক লোক ভেবেছিল, তার দিনগুলোর মুখোমুখি আর কখনো হতে হবে না (৮৪:১৪)। জবাবে তাকে জানানো হলো, তার রব তাকে সবসময় দেখছিলেন। তারপর সূরাটি শপথ করে এমন এক আলোর, যার নামই হয়েছে তার ক্ষীণতা থেকে, রাত নামার আগে দিনের শেষ রেশ। মাআরিফুল কুরআন এই শপথগুলোতে শোনে ৮৪:৬-এর কথা, রবের দিকে মানুষের অবিরাম পরিশ্রম। প্রতি সন্ধ্যায় সেই লালিমা পাতলা হয়ে মিলিয়ে যায়। যে দিনটা সে বিদায় দেয়, সেটাও দেখা হয়েছে। আর কখনো না ফেরার ধারণার জবাব আগেই দেওয়া হয়ে গেছে: বালা।"
+          }
+        ]
+      }
+    ]
+  },
   "84:18": {
     "sections": [
       {
