@@ -2827,6 +2827,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Met by a Question",
+          "bn": "প্রশ্নের জবাবে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Fi-ma anta min dhikraha: in what are you, that you should mention it? The verse is four words long, and the first of them is itself a question. The verse before it, 79:42, reports the asking: they ask you about the Hour, when will be its arrival? The reply gives no date. It answers a question about time with a question about the one being asked, and with that the surah's closing passage turns away from the calendar and towards the person who will have to face the Hour.",
+            "bn": "ফীমা আনতা মিন যিকরাহা: এর আলোচনার সঙ্গে তোমার কী সম্পর্ক? আয়াতটি মাত্র চারটি শব্দের, আর তার প্রথম শব্দটাই একটা প্রশ্ন। আগের আয়াত ৭৯:৪২ প্রশ্নটা তুলে ধরে: তারা তোমাকে কিয়ামত সম্পর্কে জিজ্ঞেস করে, কখন তা ঘটবে? জবাবে কোনো তারিখ আসে না। সময় নিয়ে প্রশ্নের উত্তর আসে যাকে জিজ্ঞেস করা হচ্ছে তাঁকে নিয়ে আরেক প্রশ্নে। এখান থেকেই সূরার শেষ অংশ ক্যালেন্ডার ছেড়ে মুখ ফেরায় সেই মানুষের দিকে, যাকে একদিন কিয়ামতের মুখোমুখি হতে হবে।"
+          },
+          {
+            "en": "The verses after it complete the reply. 79:44 says that to your Lord is its finality, its end; 79:45 says that the Messenger is only a warner for whoever fears it; and 79:46, the last verse of the surah, describes how short this life will seem on the day they see it. That last verse has its own article, which covers the askers and the warner's task. This article stays with the four words in the middle: what they say to the Prophet ﷺ, and what they say to anyone who listens.",
+            "bn": "পরের আয়াতগুলো জবাবটা পূর্ণ করে। ৭৯:৪৪ বলে, এর শেষ সীমা তোমার রবের কাছে। ৭৯:৪৫ বলে, যে একে ভয় করে রাসূল কেবল তারই সতর্ককারী। আর সূরার শেষ আয়াত ৭৯:৪৬ দেখায়, যেদিন তারা কিয়ামত দেখবে, দুনিয়ার জীবনটা সেদিন কত ছোট মনে হবে। শেষ আয়াতটি নিয়ে আলাদা প্রবন্ধ আছে, প্রশ্নকারীরা কারা আর সতর্ককারীর কাজ কী, সে আলোচনা সেখানেই। এ লেখা থাকবে মাঝের চারটি শব্দ নিয়ে: নবী ﷺ-কে এগুলো কী বলে, আর যে-ই শোনে তাকে কী বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In What Thing, Mention of What",
+          "bn": "কোন ব্যাপারে, কীসের আলোচনা"
+        },
+        "p": [
+          {
+            "en": "The commentators open the interrogative in the same way. At-Tabari paraphrases the verse as fi ayyi shay'in anta, in what thing are you, of mentioning the Hour and searching into its affair. Al-Qurtubi gives the same paraphrase and adds a name: in what thing are you, O Muhammad, of mentioning the Resurrection and asking about it? The question, then, is not where the Prophet ﷺ stands. It asks what share he has in the matter, and what business the matter is of his.",
+            "bn": "প্রশ্নবোধক শব্দটা তাফসীরকারেরা একইভাবে খোলেন। তাবারী আয়াতের অর্থ করেন ফী আইয়ি শাইয়িন আনতা: তুমি কোন ব্যাপারে আছ কিয়ামতের আলোচনায় আর তার খোঁজখবরে? কুরতুবীও একই ব্যাখ্যা দেন, সঙ্গে নামটা যোগ করেন: হে মুহাম্মাদ, কিয়ামতের আলোচনা আর সে বিষয়ে প্রশ্নের সঙ্গে তোমার কী সম্পর্ক? তাহলে প্রশ্নটা এই নয় যে নবী ﷺ কোথায় দাঁড়িয়ে। প্রশ্নটা হলো, এ ব্যাপারে তাঁর ভাগ কতটুকু, বিষয়টা আদৌ তাঁর এখতিয়ারের কি না।"
+          },
+          {
+            "en": "Two small words carry the rest. Dhikra, al-Qurtubi notes, has the meaning of dhikr: mention, speaking of a thing. The pronoun at its end has a clear referent in at-Tabari's report from Mujahid, who explains min dhikraha with one word: the Hour. Al-Baghawi then turns the question into a flat statement: you are not in anything of its knowledge or its mention, that is, you do not know it. His two nouns, knowledge and mention, stand side by side, and the readings below turn on both.",
+            "bn": "বাকি অর্থ বহন করে ছোট দুটি শব্দ। কুরতুবী জানান, যিকরা মানে যিকর, অর্থাৎ কোনো কিছুর উল্লেখ, তা নিয়ে কথা বলা। শব্দের শেষের সর্বনামটি কাকে বোঝায়, তাবারীর বর্ণিত মুজাহিদের ব্যাখ্যায় তা পরিষ্কার। মিন যিকরাহা বোঝাতে তিনি একটি শব্দই বলেন: কিয়ামত। বাগাভী প্রশ্নটাকে সোজা একটা বিবৃতিতে বদলে দেন: এর জ্ঞানে বা আলোচনায় তোমার কোনো অংশ নেই, অর্থাৎ তুমি তা জানো না। জ্ঞান আর আলোচনা, এ দুটি শব্দ তিনি পাশাপাশি রাখেন। সামনের দুই ব্যাখ্যা এ দুটিকে ঘিরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken to the Messenger",
+          "bn": "রাসূলকে উদ্দেশ করে বলা"
+        },
+        "p": [
+          {
+            "en": "On the first reading the words are addressed to the Prophet ﷺ, about his own mention of the Hour. At-Tabari opens his comment with exactly that: Allah says to His Prophet, in what thing are you of mentioning the Hour. He adds, under the words it has been mentioned, that the Messenger of Allah ﷺ used to mention the Hour often until this verse came down. He then relays two reports with their chains, one ending with 'A'isha (RA) and one with Tariq ibn Shihab, on that same concern with the Hour. He gives no grading for either, and this article builds nothing further on them.",
+            "bn": "প্রথম ব্যাখ্যায় কথাগুলো বলা হয়েছে নবী ﷺ-কে, কিয়ামত নিয়ে তাঁর নিজের আলোচনা প্রসঙ্গে। তাবারী তাঁর ব্যাখ্যা শুরুই করেন এ কথায়: আল্লাহ তাঁর নবীকে বলছেন, কিয়ামতের আলোচনায় তুমি কোন ব্যাপারে আছ? এরপর 'উল্লেখ আছে' বলে তিনি জানান, এ আয়াত নাযিল হওয়া পর্যন্ত রাসূলুল্লাহ ﷺ প্রায়ই কিয়ামতের কথা বলতেন। তারপর সনদসহ দুটি বর্ণনা আনেন, একটি আয়েশা (রাঃ) পর্যন্ত, অন্যটি তারিক ইবন শিহাব পর্যন্ত। দুটিই কিয়ামত নিয়ে সেই একই ব্যস্ততার কথা। কোনোটির মান তিনি উল্লেখ করেননি, আর এ লেখা এগুলোর উপর আর কিছু দাঁড় করায় না।"
+          },
+          {
+            "en": "Al-Qurtubi gives this reading first, and states it sharply: it is not for you to ask about it. He links it to a report of az-Zuhri from 'Urwa ibn az-Zubayr, which in his text stops at 'Urwa with no Companion named, on the same frequent asking about the Hour. Then he offers his own picture of the scene, introduced with ka-annahu, as though: when people pressed him with the question, the Prophet ﷺ asked Allah to make its time known to him, and it was said to him, do not ask, for you are not in anything of that.",
+            "bn": "কুরতুবী এ ব্যাখ্যাটাই আগে আনেন, আর বলেন বেশ কড়া ভাষায়: এ নিয়ে প্রশ্ন করা তোমার কাজ নয়। এর সঙ্গে তিনি যুক্ত করেন যুহরীর একটি বর্ণনা, উরওয়া ইবনুয যুবাইর থেকে। তাঁর গ্রন্থে বর্ণনাটি উরওয়াতেই থেমে গেছে, কোনো সাহাবীর নাম নেই। বিষয় সেই একই, কিয়ামত নিয়ে বারবার প্রশ্ন। এরপর তিনি দৃশ্যটার নিজস্ব একটা ছবি আঁকেন, কা-আন্নাহু, অর্থাৎ 'যেন' শব্দ দিয়ে। লোকেরা যখন প্রশ্ন নিয়ে তাঁকে চেপে ধরল, নবী ﷺ যেন আল্লাহর কাছে চাইলেন এর সময়টা তাঁকে জানিয়ে দেওয়া হোক। তাঁকে বলা হলো, প্রশ্ন কোরো না, এর কোনো কিছুতেই তোমার অংশ নেই।"
+          },
+          {
+            "en": "Those are al-Qurtubi's words, and they deserve to be read as he frames them. In his account the asking began with others: lamma aktharu 'alayhi, when they pressed him with it. What he pictures is a Messenger carrying his people's question to his Lord, and a reply that the answer is not his to carry. This article reports that picture as al-Qurtubi's and adds no judgement of its own about the Prophet ﷺ. On any reading, the verse settles one thing only: where the knowledge of the Hour lies.",
+            "bn": "কথাগুলো কুরতুবীর, আর তিনি যেভাবে সাজিয়েছেন সেভাবেই পড়া উচিত। তাঁর বর্ণনায় প্রশ্নের শুরু অন্যদের দিক থেকে: লাম্মা আকসারূ আলাইহি, যখন তারা তাঁকে বারবার জিজ্ঞেস করছিল। তিনি যে ছবি আঁকেন তাতে রাসূল তাঁর লোকদের প্রশ্নটা নিয়ে যাচ্ছেন নিজের রবের কাছে। জবাব আসে, এ উত্তর বয়ে বেড়ানোর দায় তাঁর নয়। এ লেখা ছবিটাকে কুরতুবীর বলেই উল্লেখ করছে, নবী ﷺ সম্পর্কে নিজের পক্ষ থেকে কোনো মন্তব্য যোগ করছে না। যে ব্যাখ্যাই ধরা হোক, আয়াতটি একটি কথাই চূড়ান্ত করে: কিয়ামতের জ্ঞান কার কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or a Reply to the Askers",
+          "bn": "নাকি প্রশ্নকারীদের জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not stop at the first reading. Wa-yajuzu, he goes on: it may also be an inkar, a rebuke, aimed at the idolaters for putting the question to him. The sense then runs: in what are you of that, that they should ask you to explain it, when you are not among those who know it? He adds that this meaning is reported from Ibn Abbas (RA). On this reading the question in fi-ma is not turned on the Prophet ﷺ at all. It is turned on the people who keep demanding a date from him.",
+            "bn": "কুরতুবী প্রথম ব্যাখ্যাতেই থামেন না। ওয়া ইয়াজূযু, তিনি বলেন, এটা মুশরিকদের প্রতি ইনকারও হতে পারে, অর্থাৎ তাঁকে এ প্রশ্ন করার জন্য তাদের ভর্ৎসনা। তখন অর্থ দাঁড়ায়: এ ব্যাপারে তুমি কে যে তারা তোমার কাছে এর ব্যাখ্যা চাইবে, অথচ তুমি তো এর জ্ঞান রাখো না? তিনি যোগ করেন, এ অর্থ ইবন আব্বাস (রাঃ) থেকে বর্ণিত। এ ব্যাখ্যায় ফীমা-র প্রশ্নটা নবী ﷺ-এর দিকে তাক করা নয়। তাক করা সেই লোকদের দিকে, যারা বারবার তাঁর কাছে তারিখ দাবি করে।"
+          },
+          {
+            "en": "As-Sa'di takes the verse the same way and says so in his first words: fa-ajabahum Allah, so Allah answered them. His gloss turns the question into a question about use: what benefit is there, for you and for them, in mentioning it and knowing the time of its coming? There is no result beneath that, he says. The Muyassar also reads the passage as a reply to the idolaters, who in its words asked mockingly. The article on 79:46 sets out that gloss, so it is not repeated here.",
+            "bn": "সা'দীও আয়াতটি এভাবে পড়েন, আর তা বলে দেন প্রথম কথাতেই: ফাআজাবাহুমুল্লাহ, আল্লাহ তাদের জবাব দিলেন। তাঁর ব্যাখ্যায় প্রশ্নটা হয়ে যায় উপকারের প্রশ্ন। এর আলোচনায়, এর আগমনের সময় জানায় তোমার আর তাদের কী লাভ? তিনি বলেন, এর নিচে কোনো ফল নেই। মুয়াসসারও অংশটিকে মুশরিকদের প্রতি জবাব হিসেবে পড়ে, যারা তার ভাষায় প্রশ্ন করেছিল ঠাট্টার ছলে। ৭৯:৪৬-এর প্রবন্ধে সে ব্যাখ্যা আছে, তাই এখানে আর বলা হলো না।"
+          },
+          {
+            "en": "So the commentators divide. At-Tabari reads the words as spoken to the Prophet ﷺ about his own frequent mention of the Hour. Al-Qurtubi sets out that reading first and then allows the second, a rebuke of the askers, with Ibn Abbas behind its meaning. As-Sa'di and the Muyassar read the reply as given to those who asked. Al-Baghawi's short gloss, you do not know it, fits either. This article keeps the division as it stands and does not settle it.",
+            "bn": "তাফসীরকারেরা তাহলে দুই ভাগ। তাবারীর মতে কথাগুলো নবী ﷺ-কে বলা, কিয়ামত নিয়ে তাঁর ঘনঘন আলোচনার প্রসঙ্গে। কুরতুবী এ ব্যাখ্যা আগে আনেন, তারপর দ্বিতীয়টিকেও সম্ভব বলেন: প্রশ্নকারীদের ভর্ৎসনা, যার অর্থ ইবন আব্বাস (রাঃ) থেকে বর্ণিত। সা'দী আর মুয়াসসারের মতে জবাবটা প্রশ্নকারীদের উদ্দেশে। বাগাভীর ছোট ব্যাখ্যা, তুমি তা জানো না, দুই পাঠের সঙ্গেই মেলে। এ লেখা মতভেদটা যেমন আছে তেমনই রাখছে, কোনো পক্ষে রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Questioned and the Questioner",
+          "bn": "যাকে প্রশ্ন, আর যিনি প্রশ্নকারী"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads 79:42 to 79:44 together and draws one conclusion: its knowledge is not with you, nor with anyone of the creation; its return and its reference are to Allah, the One who knows its time exactly. He sets beside it 7:187, where they ask the Prophet ﷺ as though he were well informed about it, and he is told to say that its knowledge is with Allah. Then he adds: for this reason, when Jibril (AS) asked the Messenger of Allah ﷺ about the time of the Hour, he replied that the one asked about it knows no better than the asker.",
+            "bn": "ইবন কাসীর ৭৯:৪২ থেকে ৭৯:৪৪ একসঙ্গে পড়েন এবং একটি সিদ্ধান্তে পৌঁছান: এর জ্ঞান তোমার কাছে নেই, সৃষ্টির কারও কাছেই নেই। এর ফিরে যাওয়ার জায়গা আল্লাহ, তিনিই এর নির্দিষ্ট সময় জানেন। পাশে তিনি রাখেন ৭:১৮৭ আয়াত। সেখানে লোকেরা নবী ﷺ-কে এমনভাবে প্রশ্ন করে যেন তিনি এ বিষয়ে ভালো জানেন, আর তাঁকে বলতে বলা হয় যে এর জ্ঞান আল্লাহর কাছে। তারপর তিনি যোগ করেন: এ কারণেই জিবরীল (আঃ) যখন রাসূলুল্লাহ ﷺ-কে কিয়ামতের সময় সম্পর্কে জিজ্ঞেস করলেন, তিনি জবাব দিলেন, যাকে জিজ্ঞেস করা হচ্ছে সে প্রশ্নকারীর চেয়ে বেশি জানে না।"
+          },
+          {
+            "en": "Ibn Kathir quotes the reply without a reference. It stands in Sahih al-Bukhari 50, from Abu Huraira (RA), at the end of an exchange in which the angel first asks about faith, Islam and ihsan. Asked last about the Hour, the Prophet ﷺ answers in a few words: the one asked knows no more than the one asking. He then names some of its portents, and the Hour is counted among five things that only Allah knows. The full wording is quoted in the article on 41:47, so it is not repeated here.",
+            "bn": "ইবন কাসীর জবাবটি উদ্ধৃত করেন কোনো সূত্র ছাড়া। হাদিসটি আছে সহীহ বুখারী ৫০-এ, আবু হুরায়রা (রাঃ)-এর বর্ণনায়। সেখানে ফেরেশতা আগে ঈমান, ইসলাম ও ইহসান সম্পর্কে প্রশ্ন করেন, কিয়ামতের প্রশ্ন আসে সবার শেষে। নবী ﷺ অল্প কথায় জবাব দেন: যাকে জিজ্ঞেস করা হচ্ছে, সে প্রশ্নকারীর চেয়ে বেশি জানে না, এ ব্যাপারে দুজনের জ্ঞান একই। এরপর তিনি এর কিছু আলামত উল্লেখ করেন, আর কিয়ামতকে গণ্য করা হয় সেই পাঁচ বিষয়ের মধ্যে, যা আল্লাহ ছাড়া কেউ জানে না। পুরো বর্ণনাটি ৪১:৪৭-এর প্রবন্ধে উদ্ধৃত আছে, তাই এখানে আর তুলে দেওয়া হলো না।"
+          },
+          {
+            "en": "Al-Bukhari's Arabic for that reply matches, word for word, the wording Ibn Kathir gives. The portents belong to the hadith's own subject; no commentary fetched for this verse explains them, so this article leaves them there. What matters here is who stands on each side of the exchange. The questioner is the angel who brought the revelation, and the Messenger who received it is the person questioned. Ma'arif al-Qur'an says the same in a sentence: Allah's wisdom did not pass this knowledge to any angel or prophet.",
+            "bn": "জবাবের যে আরবি শব্দ বুখারীতে আছে, ইবন কাসীরের উদ্ধৃতি তার সঙ্গে হুবহু মেলে। আলামতগুলো হাদিসটির নিজস্ব আলোচনার বিষয়। এ আয়াতের জন্য আনা কোনো তাফসীর সেগুলোর ব্যাখ্যা দেয়নি, তাই এ লেখাও সেদিকে যাচ্ছে না। এখানে দেখার বিষয় হলো প্রশ্নোত্তরের দুই পাশে কারা। প্রশ্নকারী সেই ফেরেশতা, যিনি ওহী নিয়ে আসতেন। আর যাঁকে প্রশ্ন করা হলো, তিনি সেই রাসূল যিনি ওহী গ্রহণ করতেন। মাআরিফুল কুরআন কথাটা এক বাক্যে বলে: আল্লাহর হিকমত এ জ্ঞান কোনো ফেরেশতা বা নবীকে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Time Folded Away",
+          "bn": "ভাঁজ করে রাখা সময়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di goes further than saying that the time is unknown. He gives a reason. Knowledge of the Hour, he says, holds no maslaha for the servants, no benefit for their religion or their worldly life; the benefit lies rather in its being hidden from them. For that reason Allah tawa, folded away, its knowledge from all of creation, and kept it to Himself alone. On this reading the question when is not only unanswerable. Even if it were answered, the answer would bring nothing useful with it.",
+            "bn": "সময়টা অজানা, সা'দী শুধু এটুকু বলে থামেন না। তিনি কারণও দেন। তাঁর ভাষায়, কিয়ামতের সময় জানায় বান্দাদের কোনো মাসলাহাত নেই, দ্বীনেরও কোনো উপকার নেই, দুনিয়ারও না। উপকার বরং তা তাদের কাছে গোপন থাকায়। এ কারণেই আল্লাহ এর জ্ঞান সব সৃষ্টির কাছ থেকে তাওয়া করেছেন, ভাঁজ করে সরিয়ে রেখেছেন, আর নিজের কাছেই রেখে দিয়েছেন। এ ব্যাখ্যায় 'কবে' প্রশ্নটার উত্তর যে নেই তা-ই শুধু নয়। উত্তর মিললেও তাতে কাজের কিছু আসত না।"
+          },
+          {
+            "en": "Why would a hidden time be the benefit? What follows is this article's reflection, not as-Sa'di's words, though it follows the line he draws. A known date invites calculation: a person could reckon how long remains and plan to change in the final stretch. A hidden date leaves every day carrying the same weight. The next verse but one, 79:45, gives the Prophet ﷺ a task in place of a date: to warn whoever fears it. A warning works in the present tense, while a date pushes everything into the future.",
+            "bn": "গোপন থাকাটা উপকার হয় কীভাবে? নিচের কথাগুলো এ লেখার নিজের ভাবনা, সা'দীর ভাষ্য নয়, তবে তাঁর টানা রেখা ধরেই। তারিখ জানা থাকলে মানুষ হিসাব কষতে বসে। কত দিন বাকি, তা গুনে সে ঠিক করে নেয় শেষ দিকে গিয়ে বদলাবে। তারিখ গোপন থাকলে প্রতিটি দিনের ভার সমান থাকে। এর দুই আয়াত পরে ৭৯:৪৫ নবী ﷺ-কে তারিখের বদলে একটা দায়িত্ব দেয়: যে কিয়ামতকে ভয় করে তাকে সতর্ক করা। সতর্কবাণী কাজ করে আজকের দিনে, আর তারিখ সবকিছু ঠেলে দেয় ভবিষ্যতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Date, and No Verdict",
+          "bn": "তারিখও নেই, রায়ও নেই"
+        },
+        "p": [
+          {
+            "en": "The second reading describes people who pressed the Prophet ﷺ for a date, in the Muyassar's words mockingly, while denying the thing they asked about. The verse describes what the text describes: those askers, in that time. It licenses nothing against any living person or community. It gives no one a warrant to call a questioner today a mocker, or to point at a neighbour and place him among the deniers of the Hour. A sincere question about the Hour receives the same answer from this verse: its time is with Allah.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় বর্ণনা আছে সেই লোকদের, যারা নবী ﷺ-এর কাছে তারিখ দাবি করত, মুয়াসসারের ভাষায় ঠাট্টার ছলে, অথচ যে বিষয়ে প্রশ্ন সেটাকেই তারা অস্বীকার করত। আয়াত বর্ণনা করে কেবল সেটুকু, যা তার ভাষায় আছে: সে সময়ের সেই প্রশ্নকারীরা। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ কেউ প্রশ্ন করলে তাকে ঠাট্টাকারী বলার, কিংবা প্রতিবেশীর দিকে আঙুল তুলে তাকে কিয়ামত-অস্বীকারকারীদের দলে ফেলার কোনো অধিকারও কাউকে দেয় না। আন্তরিক প্রশ্নও এ আয়াত থেকে একই উত্তর পায়: এর সময় আল্লাহর কাছে।"
+          },
+          {
+            "en": "Nor does the first reading license a judgement about the Prophet ﷺ. Its picture of the scene is al-Qurtubi's, in his own framing, and the reports beneath it are ones that at-Tabari and al-Qurtubi relay without a grading. What both readings share is the sense on which every commentator here agrees: the knowledge of the Hour's time is not with the Messenger, nor with any creature. Whoever names a year for the end of the world claims a knowledge that the Messenger ﷺ himself, asked directly, said he did not have.",
+            "bn": "প্রথম ব্যাখ্যাও নবী ﷺ সম্পর্কে কোনো রায় দেওয়ার সুযোগ দেয় না। দৃশ্যের ছবিটা কুরতুবীর, তাঁর নিজের সাজানো। আর এর নিচে যে বর্ণনাগুলো, তাবারী ও কুরতুবী সেগুলো এনেছেন মান উল্লেখ না করে। দুই ব্যাখ্যার মিলের জায়গাটা এমন, যাতে এখানকার সব তাফসীরকার একমত: কিয়ামতের সময়ের জ্ঞান রাসূলের কাছে নেই, কোনো সৃষ্টির কাছেই নেই। কাজেই যে দুনিয়ার শেষের জন্য কোনো সাল ঠিক করে দেয়, সে এমন জ্ঞানের দাবি করে, যা সরাসরি জিজ্ঞেস করার পরও রাসূল ﷺ নিজের বলে দাবি করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From When to How Ready",
+          "bn": "কবে থেকে কতটা প্রস্তুত"
+        },
+        "p": [
+          {
+            "en": "Read slowly, the four words move the reader's attention. The askers in 79:42 wanted a date. The reply asks about the one being asked, and the verses around it supply a warner instead of a timetable. In the English abridgement of Ibn Kathir, the Messenger is sent to warn people of Allah's punishment, and whoever fears Allah, fears standing before Him and His threat, will follow him and succeed. That fear of standing before Him echoes 79:40, three verses earlier, where it marks the people whose refuge is the Garden.",
+            "bn": "ধীরে পড়লে চারটি শব্দের এ আয়াত পাঠকের মনোযোগ অন্যদিকে ঘুরিয়ে দেয়। ৭৯:৪২-এর প্রশ্নকারীরা চেয়েছিল একটা তারিখ। জবাব প্রশ্ন তোলে যাঁকে জিজ্ঞেস করা হচ্ছে তাঁকে নিয়ে, আর আশপাশের আয়াত সময়সূচির বদলে দেয় একজন সতর্ককারী। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, রাসূলকে পাঠানো হয়েছে মানুষকে আল্লাহর শাস্তি সম্পর্কে সতর্ক করতে। যে আল্লাহকে ভয় করে, তাঁর সামনে দাঁড়ানো আর তাঁর হুঁশিয়ারিকে ভয় করে, সে তাঁর অনুসরণ করবে এবং সফল হবে। তাঁর সামনে দাঁড়ানোর এ ভয় মনে করিয়ে দেয় তিনটি আয়াত আগের ৭৯:৪০-কে, যেখানে এ ভয়ই জান্নাতবাসীদের চিহ্ন।"
+          },
+          {
+            "en": "So the verse hands back a different question. Not when the Hour will come, which no angel or prophet was told, but what it would find if it came now. That question has an answer, and the answer lies in the reader's own hands today: the prayer not yet made up, the wrong not yet put right, the desire not yet held back. The time stays with Allah. The readiness was never hidden, and it was never anyone else's work to supply on our behalf.",
+            "bn": "আয়াতটি তাই হাতে তুলে দেয় অন্য এক প্রশ্ন। কিয়ামত কবে আসবে, তা কোনো ফেরেশতা বা নবীকেও জানানো হয়নি। প্রশ্ন হলো, এখনই এলে তা আমাকে কোন অবস্থায় পাবে। এ প্রশ্নের উত্তর আছে, আর সে উত্তর আজ পাঠকের নিজের হাতেই। যে নামায এখনো কাযা আদায় হয়নি, যে অন্যায়ের এখনো প্রতিকার হয়নি, যে কামনা এখনো সামলানো হয়নি। সময়টা আল্লাহর কাছেই থাকে। কিন্তু প্রস্তুতি কখনো গোপন ছিল না, আর তা অন্য কেউ আমাদের হয়ে করে দেবে, এমনও কখনো ছিল না।"
+          }
+        ]
+      }
+    ]
+  },
   "79:46": {
     "sections": [
       {

@@ -57659,6 +57659,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Olive and palm feed, give light and serve the body in many forms; let each ordinary use of them remind you who caused them to grow, and thank Him.",
     "lessonBn": "যয়তুন আর খেজুর নানা রূপে খাবার দেয়, আলো দেয়, শরীরের কাজে লাগে। এদের প্রতিটি সাধারণ ব্যবহার আপনাকে মনে করিয়ে দিক, কে এগুলো উৎপন্ন করেছেন, আর তাঁর শুকরিয়া আদায় করুন।"
+  },
+  "79:43": {
+    "reflectionEn": "They asked when the Hour would come, and the reply came back as a question: in what are you, that you should mention it? The next verse finishes the thought. Its knowledge ends with your Lord, not with any angel, not with any messenger, and so not with anyone who claims to have worked it out. The time was kept hidden, and what was given in its place is a warning. A warning helps only the one who acts before the thing arrives. Asking when can feel like seriousness, yet it can also be a way of putting things off. The question worth asking sits much closer: if it came tonight, what would it find me doing?",
+    "reflectionBn": "তারা জানতে চাইল কিয়ামত কবে আসবে। জবাব এল আরেকটা প্রশ্ন হয়ে: এর আলোচনার সঙ্গে তোমার কী সম্পর্ক? পরের আয়াত কথাটা শেষ করে দেয়: এর শেষ তোমার রবের কাছে। এর জ্ঞান কোনো ফেরেশতার কাছে নেই, কোনো রাসূলের কাছেও নেই। তাহলে যে দাবি করে সে হিসাব কষে বের করে ফেলেছে, তার কাছে তো নেই-ই। সময়টা গোপন রাখা হয়েছে, আর তার বদলে দেওয়া হয়েছে সতর্কবাণী। সতর্কবাণী কাজে লাগে কেবল তার, যে বিপদ আসার আগেই নড়েচড়ে বসে। 'কবে' প্রশ্নটা অনেক সময় গুরুত্বের মতো শোনায়, অথচ তা কাজ পিছিয়ে রাখার একটা উপায়ও হতে পারে। আসল প্রশ্নটা অনেক কাছের: আজ রাতেই যদি তা এসে পড়ে, আমাকে কী করা অবস্থায় পাবে?",
+    "pointsEn": [
+      "When talk turns to the end of the world, am I more curious about its date than concerned about my own readiness?",
+      "Have I given my attention to someone's predictions about the Hour, though its time was kept from every creature?",
+      "What would I change this week if I truly believed the Hour could come without notice?",
+      "Do I sometimes keep asking questions about the religion so that I can delay acting on what I already know?",
+      "Which warning that has already reached me am I still treating as something far away?"
+    ],
+    "pointsBn": [
+      "দুনিয়ার শেষ নিয়ে কথা উঠলে আমার কৌতূহল কি তারিখ নিয়েই বেশি থাকে, নিজের প্রস্তুতির চিন্তার চেয়ে?",
+      "কিয়ামতের সময় সব সৃষ্টির কাছ থেকে গোপন রাখা হয়েছে, তবু কারও ভবিষ্যদ্বাণীতে কি আমি কান দিয়েছি?",
+      "কিয়ামত যে কোনো জানান না দিয়েই এসে পড়তে পারে, সত্যিই এ বিশ্বাস থাকলে এ সপ্তাহে আমি কী বদলাতাম?",
+      "যা আগেই জানি তার উপর আমল পিছিয়ে দিতে আমি কি কখনো দ্বীন নিয়ে একের পর এক প্রশ্ন তুলে যাই?",
+      "যে সতর্কবাণী আমার কাছে আগেই পৌঁছে গেছে, তার কোনটাকে আমি এখনো অনেক দূরের ব্যাপার ভেবে বসে আছি?"
+    ],
+    "lessonEn": "The time of the Hour is Allah's alone to know; spend your attention not on when it comes but on how it will find you.",
+    "lessonBn": "কিয়ামত কখন আসবে, তা জানেন কেবল আল্লাহ। তাই কবে আসবে সে চিন্তায় নয়, এসে আপনাকে কোন অবস্থায় পাবে সে চিন্তায় মন দিন।"
   }
 };
 
