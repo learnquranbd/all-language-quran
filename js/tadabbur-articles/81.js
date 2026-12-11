@@ -295,6 +295,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Mountains to a Herd",
+          "bn": "পাহাড় থেকে উটের পালে"
+        },
+        "p": [
+          {
+            "en": "Wa-idha al-'isharu 'uttilat: and when the 'ishar are left idle. Three Arabic words make the fourth 'when' of the surah's opening run. The verses before it work on the largest scale there is: the sun folded up, the stars falling, the mountains set moving. Then the view drops to a herd of animals. Al-Muyassar, which reads the run as one long sentence closing on what every soul sent ahead, glosses this clause briefly: the pregnant she-camels are left and neglected. The verb is passive, and no one is named as the one who leaves them.",
+            "bn": "ওয়া ইযাল 'ইশারু 'উত্তিলাত: আর যখন 'ইশারকে অযত্নে ফেলে রাখা হবে। আরবিতে তিনটি শব্দ, সূরার শুরুর সারিতে এটি চতুর্থ 'যখন'। এর আগের আয়াতগুলো কাজ করেছে সবচেয়ে বড় পরিসরে: সূর্য গুটিয়ে নেওয়া, তারা খসে পড়া, পাহাড় চলমান হওয়া। এরপর হঠাৎ দৃষ্টি নেমে আসে এক পাল পশুর দিকে। মুয়াসসার গোটা সারিটাকে একটি দীর্ঘ বাক্য হিসেবে পড়ে, যার শেষে প্রত্যেক প্রাণ জেনে যায় সে আগে কী পাঠিয়েছে। এ অংশের ব্যাখ্যা সেখানে ছোট্ট: গর্ভবতী উটনিগুলোকে ছেড়ে রাখা হবে, অবহেলায় ফেলে রাখা হবে। ক্রিয়াটি কর্মবাচ্য। কে ছেড়ে রাখবে, আয়াত তার নাম বলে না।"
+          },
+          {
+            "en": "The change of scale is worth noticing. A herd is small beside a mountain, yet it is the thing an owner's eyes never leave. The verse does not say the camels die, run off or vanish. It says they are left. Nothing has happened to the animals; something has happened to the people who owned them. The sections below take up what the fetched commentaries say on three questions: which animals are meant by al-'ishar, what being left idle looked like, and when it is said to happen.",
+            "bn": "পরিসরের এই বদলটা খেয়াল করার মতো। পাহাড়ের পাশে এক পাল উট নিতান্ত ছোট জিনিস। অথচ মালিকের চোখ এর ওপর থেকে কখনো সরে না। আয়াত বলছে না যে উটগুলো মরে যাবে, পালিয়ে যাবে বা মিলিয়ে যাবে। বলছে, এগুলোকে ফেলে রাখা হবে। পশুগুলোর কিছু হয়নি, বদলে গেছে তাদের মালিকেরা। নিচের অংশগুলোতে আছে তিনটি প্রশ্নে সংগৃহীত তাফসীরগুলো কী বলে: 'ইশার বলতে কোন পশু বোঝানো হয়েছে, ফেলে রাখার চেহারাটা কেমন ছিল, আর কখন তা ঘটবে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Months With Young",
+          "bn": "দশ মাসের গর্ভ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari defines the word at once: al-'ishar is the plural of 'ushara', the she-camel on whom ten months of her pregnancy have passed. Al-Baghawi gives the same ten months and adds that she keeps the name until she gives birth at a full year. Ibn Kathir describes them as the pregnant ones that have reached the tenth month, calls them the best of the camels, and says the name stays with her until she delivers. Ma'arif al-Qur'an, writing in English, renders the phrase as the ten-months pregnant she-camels.",
+            "bn": "তাবারী শুরুতেই শব্দটির অর্থ বলে দেন: 'ইশার হলো 'উশারা'-এর বহুবচন, অর্থাৎ যে উটনির গর্ভের ১০ মাস পেরিয়ে গেছে। বাগাভীও ১০ মাসের কথা বলেন। সঙ্গে যোগ করেন, পুরো এক বছরে বাচ্চা প্রসব করা পর্যন্ত তার এ নামই থাকে। ইবন কাসীরের বর্ণনায় এরা সেই গর্ভবতী উটনি, যাদের গর্ভ দশম মাসে পৌঁছেছে। তিনি এদের উটের মধ্যে সেরা বলেন, আর জানান, প্রসব পর্যন্ত নামটি তার সঙ্গে থাকে। মাআরিফুল কুরআন ইংরেজিতে শব্দটির অনুবাদ করে দশ মাসের গর্ভবতী উটনি।"
+          },
+          {
+            "en": "Al-Qurtubi offers two definitions side by side: the she-camels with young in their bellies, or those that have reached ten months. He then says the name stays until she gives birth and after it too, because the Arabs call a thing by its earlier name even when it has moved past it. A man says of his full-grown horse, bring my colt, using the word muhr, and al-Qurtubi quotes lines of 'Antara that call his horse by that same word. He also records the forms: the singular 'ushara', the dual 'usharawan, the plurals 'ishar and 'usharawat.",
+            "bn": "কুরতুবী দুটি সংজ্ঞা পাশাপাশি রাখেন: যে উটনির পেটে বাচ্চা আছে, অথবা যার গর্ভ ১০ মাসে পৌঁছেছে। তারপর বলেন, প্রসব পর্যন্ত তো বটেই, প্রসবের পরেও এ নাম থেকে যায়। কারণ আরবরা কোনো জিনিসকে তার আগের নামে ডাকে, সে অবস্থা পেরিয়ে গেলেও। পূর্ণবয়স্ক ঘোড়াকেও মানুষ বলে, আমার বাছুর-ঘোড়াটা আনো, শব্দটা মুহর। কুরতুবী আনতারার কবিতা উদ্ধৃত করেন, যেখানে তিনি নিজের ঘোড়াকে ওই শব্দেই ডেকেছেন। শব্দের রূপগুলোও তিনি লিখে রাখেন: একবচনে 'উশারা', দ্বিবচনে 'উশারাওয়ান, বহুবচনে 'ইশার ও 'উশারাওয়াত।"
+          },
+          {
+            "en": "As-Sa'di's gloss leans the other way in time. He describes al-'ishar as the she-camels whose young follow them, that is, mothers after birth. Al-Qurtubi's remark that the name continues after delivery leaves room for both readings. Either way, the animal in view is a mother camel at the height of her worth, carrying or rearing the next generation of the herd. The word does not name just any camel. It names the camel an owner would least want to lose, and the rest of the verse depends on that.",
+            "bn": "সা'দীর ব্যাখ্যা সময়ের দিক থেকে উল্টো দিকে ঝোঁকে। তিনি 'ইশারকে বলেন সেই উটনি, যার পেছন পেছন তার বাচ্চারা চলে, মানে প্রসবের পরের মা-উটনি। প্রসবের পরেও নাম থেকে যায়, কুরতুবীর এ কথায় দুই পাঠেরই জায়গা থাকে। যেভাবেই পড়া হোক, চোখের সামনে এক মা-উটনি, যার দাম তখন সবচেয়ে বেশি। পালের পরের প্রজন্ম হয় তার পেটে, নয়তো তার পেছনে। শব্দটি যেকোনো উটের নাম নয়। এ সেই উটনির নাম, যাকে হারাতে মালিক সবচেয়ে কম রাজি। আয়াতের বাকি অর্থ এর ওপরই দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clouds, Houses, Unsown Fields",
+          "bn": "মেঘ, ঘরবাড়ি, অনাবাদি জমি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not stop at camels. Introducing each with 'it is said', he records three other readings of al-'ishar. One takes it as the clouds, left idle of what they hold, which is water, so that they do not rain; the Arabs, he explains, liken a cloud to a pregnant animal. Another takes it as dwellings left idle and no longer lived in. A third takes it as land whose crop is tithed, left idle and not sown. Then he gives his judgment: the first reading is the better known, and most people hold it.",
+            "bn": "কুরতুবী শুধু উটে থামেন না। 'বলা হয়' কথাটি দিয়ে শুরু করে তিনি 'ইশারের আরও তিনটি ব্যাখ্যা লিখে রাখেন। একটি মতে এ হলো মেঘ। মেঘের ভেতরে যা থাকে, অর্থাৎ পানি, তা থেকে তাকে অকেজো করে রাখা হবে, ফলে বৃষ্টি নামবে না। তিনি বুঝিয়ে দেন, আরবরা মেঘকে গর্ভবতী পশুর সঙ্গে তুলনা করে। আরেক মতে এ হলো ঘরবাড়ি, যা খালি পড়ে থাকবে, কেউ বাস করবে না। তৃতীয় মতে এ সেই জমি, যার ফসলের উশর দেওয়া হয়। তা অনাবাদি পড়ে থাকবে, কেউ চাষ করবে না। এরপর তিনি রায় দেন: প্রথম মতটিই বেশি পরিচিত, আর অধিকাংশ মানুষ সেটাই গ্রহণ করেছেন।"
+          },
+          {
+            "en": "Ibn Kathir knows these readings too, and he names his source: al-Qurtubi relayed them all in his book at-Tadhkira, preferred the camels and attributed that view to most people. Ibn Kathir's wording of the cloud reading differs slightly: the clouds are kept from moving between sky and earth because the world is in ruin. Then he goes further than al-Qurtubi. Rather, he says, nothing other than the camels is known from the early generations and the imams. That ruling is Ibn Kathir's own, and he closes it with 'and Allah knows best'.",
+            "bn": "ইবন কাসীরও এ মতগুলো জানেন, আর উৎসের নামও বলেন: কুরতুবী তাঁর আত-তাযকিরা গ্রন্থে এগুলো সব উল্লেখ করেছেন, উটের মতটিকে অগ্রাধিকার দিয়েছেন এবং সেটিকে অধিকাংশ মানুষের মত বলেছেন। মেঘের ব্যাখ্যাটা ইবন কাসীরের ভাষায় একটু আলাদা। দুনিয়া ধ্বংস হয়ে যাওয়ায় আসমান আর জমিনের মাঝে মেঘের চলাচল থামিয়ে দেওয়া হবে। তারপর তিনি কুরতুবীর চেয়ে এক ধাপ এগিয়ে যান। বলেন, বরং সালাফ ও ইমামদের কাছ থেকে উট ছাড়া অন্য কোনো মত জানাই যায় না। এ রায় ইবন কাসীরের নিজের, আর তিনি তা শেষ করেন 'আল্লাহই ভালো জানেন' বলে।"
+          },
+          {
+            "en": "So the two do not differ on which reading to follow; both take the camels. They differ on how much room to leave the others. Al-Qurtubi keeps them in his commentary as less-known readings; Ibn Kathir judges that they have no footing in the early sources. At-Tabari, al-Baghawi, as-Sa'di, al-Muyassar and Ma'arif mention only the camels. Among the early exegetes, Mujahid and 'Ikrima through Ibn Kathir, and Mujahid and Qatada through at-Tabari's chains, use the same two Arabic words, 'ishar al-ibil, the 'ishar of camels; Qatada adds 'let loose'.",
+            "bn": "কোন মত মানতে হবে, এ নিয়ে দুজনের মধ্যে কোনো মতভেদ নেই। দুজনেই উটের মত নেন। পার্থক্য হলো অন্য মতগুলোকে কতটা জায়গা দেওয়া হবে, তা নিয়ে। কুরতুবী তাঁর তাফসীরে এগুলোকে কম পরিচিত মত হিসেবে রেখে দেন। ইবন কাসীরের বিচারে প্রাচীন উৎসে এগুলোর কোনো ভিত্তি নেই। তাবারী, বাগাভী, সা'দী, মুয়াসসার আর মাআরিফুল কুরআন শুধু উটের কথাই বলে। প্রথম যুগের মুফাসসিরদের মধ্যে ইবন কাসীরের সূত্রে মুজাহিদ ও ইকরিমা, আর তাবারীর সনদে মুজাহিদ ও কাতাদা একই দুই আরবি শব্দ ব্যবহার করেন: 'ইশারুল ইবিল, উটের 'ইশার। কাতাদা সঙ্গে যোগ করেন, ছেড়ে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unmilked, Untied, Unherded",
+          "bn": "দোয়ানো হয় না, বাঁধা হয় না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own paraphrase comes first: these pregnant camels, over which their owners compete, are neglected and left, from the severity of the terror that has come down on them. He then says the people of interpretation spoke in the same way and gives their words with chains. The Companion Ubayy b. Ka'b, through Abu l-'Aliya, said: when their owners neglect them. Ar-Rabi' b. Khuthaym, by two routes, said that their owners abandoned them, and they were not milked and not tied.",
+            "bn": "প্রথমে তাবারীর নিজের ব্যাখ্যা: যে গর্ভবতী উটনিগুলো নিয়ে মালিকদের মধ্যে কাড়াকাড়ি চলত, তাদের ওপর নেমে আসা ভয়ের তীব্রতায় সেগুলোকেই অবহেলায় ফেলে রাখা হবে। এরপর তিনি বলেন, তাফসীরের আলেমরাও এভাবেই বলেছেন, আর সনদসহ তাঁদের কথা তুলে ধরেন। সাহাবি উবাই ইবন কা'ব (রাঃ) আবুল আলিয়ার সূত্রে বলেছেন: যখন মালিকেরা এগুলোকে অবহেলা করবে। রাবী' ইবন খুসাইম দুই সূত্রে বলেছেন, মালিকেরা এগুলোকে ছেড়ে চলে গেছে। কেউ এগুলোর দুধ দোয়ায়নি, কেউ বেঁধে রাখেনি।"
+          },
+          {
+            "en": "Mujahid gave a pair of verbs: suyyibat, turikat, let loose and left. Al-Hasan's gloss is the fullest: their owners let them loose, so they were not tied and not milked, and there was no wealth in the world more pleasing to them than these. Qatada, as noted above, spoke of the camels let loose, and ad-Dahhak said there is no herdsman for them. Al-Qurtubi adds a report from Ibn 'Abbas through ad-Dahhak: their owners left them idle, because they were occupied with themselves.",
+            "bn": "মুজাহিদ দুটি ক্রিয়া পাশাপাশি রাখেন: সুইয়িবাত, তুরিকাত, ছেড়ে দেওয়া হলো, ফেলে রাখা হলো। সবচেয়ে বিস্তারিত ব্যাখ্যা হাসান বসরীর। মালিকেরা এগুলোকে ছেড়ে দিয়েছে, তাই বাঁধা হয়নি, দোয়ানো হয়নি। অথচ দুনিয়াতে এর চেয়ে প্রিয় সম্পদ তাদের কাছে আর কিছু ছিল না। কাতাদা, আগেই যেমন বলা হলো, ছেড়ে দেওয়া উটের কথা বলেছেন। আর দাহহাক বলেছেন, এগুলোর কোনো রাখাল নেই। কুরতুবী দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা যোগ করেন: মালিকেরা এগুলোকে অকেজো ফেলে রেখেছে, কারণ তারা নিজেদের নিয়েই ব্যস্ত।"
+          },
+          {
+            "en": "Ibn Kathir lists most of the same names, with Ubayy and ad-Dahhak together on the owners' neglect, and sums them up: the meaning in all of this is close. Al-Baghawi folds them into one line. The camels are left neglected with no herdsman, abandoned by owners who used to cling to their tails and had no wealth more pleasing to them. Every voice gives the same picture. The camels are not slaughtered, stolen or struck down. They simply stand there, and no hand reaches for them.",
+            "bn": "ইবন কাসীর প্রায় একই নামগুলো উল্লেখ করেন। মালিকদের অবহেলার কথায় উবাই আর দাহহাককে একসঙ্গে রাখেন। তারপর সারকথা বলেন: এসব কথার অর্থ কাছাকাছি। বাগাভী সবগুলোকে এক লাইনে গেঁথে দেন। রাখালহীন অবস্থায় উটনিগুলো অবহেলায় পড়ে থাকবে। মালিকেরা ছেড়ে চলে যাবে, অথচ এরাই এদের লেজ আঁকড়ে পেছন পেছন ঘুরত, আর এর চেয়ে প্রিয় সম্পদ তাদের ছিল না। সবার কথায় ছবিটা একই। উটগুলোকে জবাই করা হয়নি, চুরি হয়নি, মারাও যায়নি। এগুলো শুধু দাঁড়িয়ে আছে, কোনো হাত এগুলোর দিকে এগোচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Dearest Wealth of Arabia",
+          "bn": "আরবের সবচেয়ে প্রিয় সম্পদ"
+        },
+        "p": [
+          {
+            "en": "Why camels, and why these camels? Al-Qurtubi answers twice. They are singled out because they are the dearest thing the Arabs had, and their owners would leave them idle only in the state of the Resurrection. And the Arabs were addressed through the 'ishar because most of their wealth and their living came from camels. Al-Baghawi calls them the most precious wealth among the Arabs. As-Sa'di says they were the most precious of the Arabs' wealth in their time.",
+            "bn": "কেন উট, আর কেন বিশেষ করে এই উটনি? কুরতুবী দুইভাবে উত্তর দেন। এগুলোর কথা আলাদা করে বলা হয়েছে, কারণ আরবদের কাছে এর চেয়ে প্রিয় কিছু ছিল না। কিয়ামতের অবস্থা ছাড়া মালিকেরা কখনো এগুলোকে অযত্নে ফেলে রাখত না। আর আরবদের সঙ্গে 'ইশারের ভাষায় কথা বলা হয়েছে, কারণ তাদের সম্পদ আর জীবিকার বেশির ভাগই আসত উট থেকে। বাগাভী এগুলোকে বলেন আরবদের কাছে সবচেয়ে দামি সম্পদ। সা'দীও বলেন, সে যুগে আরবদের সম্পদের মধ্যে এগুলোই ছিল সবচেয়ে মূল্যবান।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an spells out what that value meant in practice. The owners expected such a she-camel to give birth to more camels and to give abundant milk, so they protected her and never left her free. The verse, it says, draws on this custom of its first hearers to show a scene in which even the most favoured wealth is abandoned because of the calamity they face. Al-Qurtubi gives the same value a poet's voice: al-A'sha praises a man as the giver of a hundred chosen camels, either makhad or 'ishar.",
+            "bn": "এই দামের বাস্তব অর্থ কী ছিল, মাআরিফুল কুরআন তা খুলে বলে। মালিকেরা আশা করত, এমন উটনি আরও উটের জন্ম দেবে, আর প্রচুর দুধ দেবে। তাই তারা তাকে আগলে রাখত, কখনো খোলা ছেড়ে দিত না। আয়াতটি প্রথম শ্রোতাদের এই রীতিকেই কাজে লাগিয়ে এমন এক দৃশ্য দেখায়, যেখানে বিপদের ভারে সবচেয়ে প্রিয় সম্পদও পরিত্যক্ত হয়। কুরতুবী একই মূল্যকে কবির কণ্ঠে তুলে আনেন। কবি আ'শা এক ব্যক্তির প্রশংসা করেন এই বলে যে তিনি বাছাই করা একশো উট দান করেন, হয় মাখাদ, নয়তো 'ইশার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Hour, or Within It",
+          "bn": "কিয়ামতের আগে, নাকি সেদিনই"
+        },
+        "p": [
+          {
+            "en": "When does this happen? Ibn Kathir's main line places it in the run-up. People grow too busy to tend the camels, look after them or benefit from them, though these had been what they most desired, because of the immense and appalling matter that has burst upon them: the matter of the Hour, the gathering of its causes and the occurrence of its preliminaries. Then, under 'it is said', he records another view. It happens on the Day of Resurrection itself, when the owners see their camels in that state and have no way to reach them.",
+            "bn": "এটা কখন ঘটবে? ইবন কাসীরের মূল বক্তব্যে এ ঘটনা কিয়ামতের ঠিক আগের পর্বের। যে উটনিগুলো একসময় মানুষের সবচেয়ে কাম্য ছিল, সেগুলোর দেখাশোনা, যত্ন বা তা থেকে কোনো উপকার নেওয়ার ফুরসত তখন কারও থাকবে না। কারণ এক বিশাল ও ভয়াবহ ব্যাপার তাদের ওপর হঠাৎ ভেঙে পড়েছে। সেটা কিয়ামতের ব্যাপার: তার কারণগুলো একত্র হচ্ছে, তার পূর্বলক্ষণগুলো ঘটে চলেছে। এরপর 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি মত আনেন। এটা ঘটবে খোদ কিয়ামতের দিন। মালিকেরা নিজেদের উটগুলোকে ওই অবস্থায় দেখবে, অথচ সেগুলোর কাছে পৌঁছানোর কোনো উপায় থাকবে না।"
+          },
+          {
+            "en": "Al-Qurtubi's main line takes a different route. He reads the verse 'ala wajh al-mathal, as a likeness, since at the Resurrection there will be no pregnant camel. The meaning is that the terror of that Day is such that if a man had such a camel, he would leave it idle and be taken up with himself. His own 'it is said' gives the scene a literal form: when people rise from their graves and see each other, and see the wild beasts and the livestock gathered, their 'ishar among them, the most prized of their wealth, they pay them no heed.",
+            "bn": "কুরতুবীর মূল বক্তব্য অন্য পথে যায়। তিনি আয়াতটিকে পড়েন 'আলা ওয়াজহিল মাসাল, অর্থাৎ উপমা হিসেবে। কারণ কিয়ামতের দিন কোনো গর্ভবতী উটনি থাকবে না। অর্থ হলো, সেদিনের ভয় এত প্রচণ্ড যে কারও যদি এমন উটনি থাকত, সে তাকেও ফেলে রেখে নিজেকে নিয়েই ব্যস্ত হয়ে পড়ত। তাঁর নিজের 'বলা হয়' অংশে দৃশ্যটা আক্ষরিক রূপ পায়। মানুষ কবর থেকে উঠে একে অপরকে দেখবে। দেখবে বন্য পশু আর গৃহপালিত জন্তুদের একত্র করা হয়েছে, তাদের মধ্যে তাদের সেই 'ইশারও আছে, যা ছিল তাদের সবচেয়ে দামি সম্পদ। তবু সেদিকে তারা ফিরেও তাকাবে না।"
+          },
+          {
+            "en": "So three pictures stand side by side: owners in this world, too shaken by the Hour's onset to tend their herds; owners at the Resurrection who see their camels and cannot reach them, or do not care to; and a likeness with no actual camel in it. Each commentator states his main line and records the other, and this article settles none. At-Tabari's phrase, from the severity of the terror come down on them, fits all three. Ubayy b. Ka'b's statement on signs before the Day, already noted under 81:3, counts the neglected camels among them.",
+            "bn": "তাহলে পাশাপাশি তিনটি ছবি দাঁড়ায়। এক, এই দুনিয়ার মালিকেরা, কিয়ামতের সূচনায় এতটাই কাঁপছে যে পালের দেখাশোনা করতে পারছে না। দুই, কিয়ামতের দিনের মালিকেরা, যারা নিজেদের উট দেখছে, কিন্তু কাছে যেতে পারছে না, কিংবা যাওয়ার গরজই নেই। তিন, এক উপমা, যার ভেতরে বাস্তবে কোনো উটই নেই। প্রত্যেক মুফাসসির নিজের মূল মত বলেন, আর অন্যটিও লিখে রাখেন। এ লেখা কোনোটির পক্ষে রায় দেয় না। তাবারীর কথাটি, তাদের ওপর নেমে আসা ভয়ের তীব্রতায়, তিনটির সঙ্গেই মেলে। কিয়ামতের আগের নিদর্শন নিয়ে উবাই ইবন কা'ব (রাঃ)-এর যে বক্তব্য ৮১:৩-এর আলোচনায় এসেছে, তাতে অবহেলিত উটনিও গোনা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If These, Then What Else?",
+          "bn": "এগুলোই যদি, তবে বাকিগুলো?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari draws the inference in a short exclamation. If these pregnant camels, over which their owners compete, are neglected, fa-kayfa bi-ghayriha: then how about everything else! As-Sa'di widens the same thought. People on that Day leave idle the most precious of their possessions, which they used to care for and watch over at all times, because something has come to them that makes them forget them. By the 'ishar, he says, the verse alerts the hearer to every precious thing that shares their meaning.",
+            "bn": "তাবারী ছোট্ট এক বিস্ময়সূচক বাক্যে সিদ্ধান্ত টানেন। মালিকেরা যে গর্ভবতী উটনিগুলো নিয়ে কাড়াকাড়ি করত, সেগুলোই যদি অবহেলায় পড়ে থাকে, ফা কাইফা বিগাইরিহা: তাহলে বাকি সবকিছুর কী দশা! সা'দী একই ভাবনাকে আরও ছড়িয়ে দেন। সেদিন মানুষ তাদের সবচেয়ে দামি সম্পদ ফেলে রাখবে, যার যত্ন আর দেখভাল তারা সারাক্ষণ করত। কারণ তাদের সামনে এমন কিছু এসে পড়েছে, যা এসবের কথা ভুলিয়ে দেয়। তিনি বলেন, 'ইশারের কথা বলে আয়াতটি শ্রোতাকে সতর্ক করছে এমন প্রতিটি দামি জিনিসের ব্যাপারে, যা অর্থের দিক থেকে এর মতোই।"
+          },
+          {
+            "en": "That last clause is the bridge to a reader who owns no camels. Whatever plays the 'ishar's part in a life today, the asset checked every hour, the thing a person would never leave unguarded, falls within as-Sa'di's reading. Nothing in the fetched commentaries blames the owners for prizing their camels. The verse only shows the hour in which that care stops mattering, and leaves the hearer to ask what will matter then.",
+            "bn": "শেষ কথাটিই সেই পাঠকের জন্য সেতু, যার কোনো উট নেই। আজকের জীবনে যা 'ইশারের জায়গা নিয়েছে, যে সম্পদের খোঁজ প্রতি ঘণ্টায় নেওয়া হয়, যাকে কেউ কখনো পাহারাহীন রাখে না, সা'দীর ব্যাখ্যার আওতায় সেটাও পড়ে। সংগৃহীত তাফসীরগুলোর কোথাও উটকে মূল্যবান মনে করার জন্য মালিকদের দোষ দেওয়া হয়নি। আয়াতটি শুধু সেই মুহূর্তটা দেখায়, যখন এই যত্নের আর কোনো মূল্য থাকে না। তারপর শ্রোতার জন্য প্রশ্নটা রেখে দেয়: তখন কোন জিনিসের মূল্য থাকবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Walks Into the Account",
+          "bn": "হিসাবের দিকে যা সঙ্গে যায়"
+        },
+        "p": [
+          {
+            "en": "The verses around it carry the list on. The next, 81:5, speaks of the wild beasts gathered; al-Muyassar explains that they are gathered and mixed so that Allah may settle accounts among them, and Ibn Kathir sets 6:38 beside it. Then come the seas in 81:6 and, later, the pages of deeds spread open in 81:10. None of the fetched commentaries attaches a hadith to this verse itself, so no narration is quoted here.",
+            "bn": "আশপাশের আয়াতগুলো তালিকাটা এগিয়ে নেয়। পরের আয়াত ৮১:৫ বলে বন্য পশুদের একত্র করার কথা। মুয়াসসারের ব্যাখ্যায় এদের একত্র করে মিশিয়ে দেওয়া হবে, যাতে আল্লাহ এদের পরস্পরের মধ্যে বদলা মিটিয়ে দেন। ইবন কাসীর এর পাশে ৬:৩৮ আয়াত উল্লেখ করেন। এরপর আসে ৮১:৬-এ সমুদ্রের কথা, আর পরে ৮১:১০-এ আমলনামা খুলে ধরার কথা। সংগৃহীত তাফসীরগুলোর কোনোটিই এই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো বর্ণনা উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "The whole sentence finds its answer in 81:14: every soul will know what it has brought. Read with that answer, the abandoned camels make a quiet contrast. What a person held closest in this world stands untended, while what that person did goes with them into the account. The verse speaks of a time to come, but the choice it points to is made now: which of the two gets the better share of one's care while both are still within reach.",
+            "bn": "পুরো বাক্যের জবাব আসে ৮১:১৪-তে: প্রত্যেক প্রাণ জানবে সে কী নিয়ে এসেছে। সেই জবাবের পাশে রাখলে পরিত্যক্ত উটগুলো নিঃশব্দে একটা তুলনা দাঁড় করায়। দুনিয়াতে যা মানুষ সবচেয়ে কাছে আগলে রেখেছিল, তা পড়ে থাকে অযত্নে। আর সে যা করেছিল, তা তার সঙ্গে হিসাবের দিকে এগিয়ে যায়। আয়াতটি ভবিষ্যতের কথা বলে, কিন্তু যে বাছাইয়ের দিকে ইশারা করে, তা করতে হয় এখনই। দুটি জিনিসই যতক্ষণ হাতের নাগালে, ততক্ষণ কোনটি আপনার যত্নের বড় ভাগ পাবে?"
+          }
+        ]
+      }
+    ]
+  },
   "81:8": {
     "sections": [
       {

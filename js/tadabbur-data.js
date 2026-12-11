@@ -57521,6 +57521,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your record is being written now and will be opened before you. Write today what you would be glad to read then, and mend what you can while the page is open.",
     "lessonBn": "আপনার আমলনামা এখনই লেখা হচ্ছে, আর একদিন তা আপনার সামনে খুলে ধরা হবে। সেদিন যা পড়ে খুশি হবেন, আজ তা-ই লিখুন, আর পাতা খোলা থাকতেই যা শোধরানো যায় শুধরে নিন।"
+  },
+  "81:4": {
+    "reflectionEn": "Picture the most valued thing an Arab herder owned: a she-camel near the end of her pregnancy, carrying the next calf and the next season's milk. Her owners kept close behind her and never let her wander. Then the verse says she is left untended, unmilked, with no one beside her. Nothing has happened to the camel; something has happened to the people. A terror has come that makes the dearest possession not worth a glance. I also have things I watch over at every hour: savings, plans, a name, a screen. The verse asks me to look at them from the day my hand lets go of them. What will I wish I had tended instead, while there was still time?",
+    "reflectionBn": "আরবের এক পশুপালকের সবচেয়ে দামি সম্পদের কথা ভাবুন: পূর্ণ গর্ভের এক উটনি। তার পেটে আগামী দিনের বাচ্চা, তার ওলানে আগামী মৌসুমের দুধ। মালিকেরা তার পেছন ছাড়ত না, তাকে কখনো একা চরতে দিত না। অথচ আয়াত বলছে, সেই উটনি পড়ে থাকবে অযত্নে। কেউ দুধ দোয়াবে না, কেউ পাশে থাকবে না। উটনির কিছু হয়নি, বদলে গেছে মানুষগুলো। এমন এক ভয় নেমে এসেছে যে সবচেয়ে প্রিয় জিনিসের দিকেও আর চোখ যায় না। আমারও এমন কিছু আছে, যার খোঁজ আমি সারাক্ষণ রাখি: সঞ্চয়, পরিকল্পনা, সুনাম, হাতের স্ক্রিন। আয়াতটি বলে, এগুলোকে সেই দিনের চোখে দেখুন, যেদিন হাত এগুলো ছেড়ে দেবে। সময় থাকতে কোন জিনিসের যত্ন নিলে তখন আফসোস থাকবে না?",
+    "pointsEn": [
+      "What do I check on, guard or worry about at every hour, the way those owners watched their pregnant camels?",
+      "If that thing were suddenly worth nothing to me, what would I still want to have in my hands?",
+      "How much of my day goes to tending what I will leave behind, and how much to what I will take with me?",
+      "When a fright or a loss once made me forget my possessions for an hour, what did that hour show me, and have I kept the lesson?",
+      "What good deed have I been putting off until my affairs are in order?"
+    ],
+    "pointsBn": [
+      "ওই মালিকেরা যেমন গর্ভবতী উটনির পাহারা দিত, তেমনি কোন জিনিসের খোঁজ আমি সারাক্ষণ রাখি, কী নিয়ে সারাক্ষণ দুশ্চিন্তা করি?",
+      "হঠাৎ যদি সেই জিনিসের কোনো দাম না থাকে, তখন কোন জিনিসটা হাতে থাকুক বলে আমি চাইব?",
+      "আমার দিনের কতটা যায় সেসবের যত্নে, যা রেখে যাব? আর কতটা যায় সেসবের পেছনে, যা সঙ্গে নিয়ে যাব?",
+      "কোনো ভয় বা ক্ষতি একবার যখন ঘণ্টাখানেকের জন্য আমার সম্পদের কথা ভুলিয়ে দিয়েছিল, সেই সময়টা আমাকে কী দেখিয়েছিল? সেই শিক্ষা কি আমি ধরে রেখেছি?",
+      "কাজকর্ম গুছিয়ে নেওয়ার অপেক্ষায় কোন নেক আমল আমি পিছিয়ে রাখছি?"
+    ],
+    "lessonEn": "What you guard most closely today will one day be left untended. Give your best care now to the deeds that will stay with you.",
+    "lessonBn": "আজ যা সবচেয়ে যত্নে আগলে রাখছেন, একদিন তা অযত্নে পড়ে থাকবে। তাই এখনই সবচেয়ে বেশি যত্ন দিন সেই আমলে, যা আপনার সঙ্গে থেকে যাবে।"
   }
 };
 
