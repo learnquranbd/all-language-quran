@@ -3551,6 +3551,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply Opens With Qul",
+          "bn": "জবাবের শুরু কুল দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Qul inna l-awwalina wa-l-akhirin: say, indeed the former and the later peoples. The verse has four Arabic words: the command qul, the particle inna, and a pair of plurals joined by wa, and. It has no predicate of its own. What is said about the former and the later arrives in 56:50, which completes the sentence: they are to be gathered for the appointment of a known Day. The verse follows straight on from the deniers' words quoted in 56:47 and 56:48. Those verses have their own studies; this article stays with the four words and their completion.",
+            "bn": "কুল ইন্নাল আওয়ালীনা ওয়াল আখিরীন: বলো, নিশ্চয় পূর্ববর্তী আর পরবর্তী লোকেরা। আয়াতে আরবি শব্দ মাত্র চারটি। আদেশসূচক কুল, অব্যয় ইন্না, আর ওয়া (এবং) দিয়ে জোড়া দুটি বহুবচন। আয়াতের নিজের কোনো বিধেয় নেই। পূর্ববর্তী আর পরবর্তীদের সম্পর্কে আসল কথাটা আসে ৫৬:৫০ আয়াতে, সেখানেই বাক্য শেষ হয়: তাদের একত্র করা হবে এক জানা দিনের নির্ধারিত সময়ে। ঠিক আগে ৫৬:৪৭ ও ৫৬:৪৮ আয়াতে অস্বীকারকারীদের কথা উদ্ধৃত হয়েছে, আর এ আয়াত সরাসরি তার পরেই আসে। সেই আয়াতগুলোর আলাদা আলোচনা আছে। এখানে আলোচনা থাকবে এই চারটি শব্দ আর তাদের পূর্ণতা নিয়ে।"
+          },
+          {
+            "en": "The commentators agree on who speaks and to whom. At-Tabari opens: yaqulu Allahu li-nabiyyihi Muhammad ﷺ: qul ya Muhammad li-ha'ula', Allah says to His Prophet Muhammad ﷺ: say, O Muhammad, to these people. Al-Qurtubi writes qul lahum ya Muhammad, say to them, O Muhammad, and the Muyassar qul lahum, ayyuha r-rasul, say to them, O Messenger. As-Sa'di names the kind of speech that follows: jawaban lahum wa-raddan 'alayhim, an answer to them and a refutation of them. The command is given to the Prophet ﷺ, and its words are aimed at those just quoted.",
+            "bn": "কে বলছেন আর কাকে বলছেন, এ নিয়ে তাফসীরকারেরা একমত। তাবারী শুরু করেন এভাবে: ইয়াকূলুল্লাহু লি নাবিয়্যিহী মুহাম্মাদ ﷺ: কুল ইয়া মুহাম্মাদু লি হাউলা। অর্থাৎ আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন, হে মুহাম্মাদ, এদের বলে দাও। কুরতুবী লেখেন কুল লাহুম ইয়া মুহাম্মাদ, হে মুহাম্মাদ, তাদের বলো। মুয়াসসারে আছে কুল লাহুম আইয়ুহার রাসূল, হে রাসূল, তাদের বলুন। সা'দী জানিয়ে দেন পরের কথাটা কোন ধরনের: জাওয়াবান লাহুম ওয়া রাদ্দান আলাইহিম, তাদের জবাব, আর তাদের কথার খণ্ডন। আদেশ পেলেন নবী ﷺ, আর কথাগুলোর লক্ষ্য ঠিক আগে যাদের কথা উদ্ধৃত হলো তারাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Last Word, Given Back",
+          "bn": "তাদের শেষ শব্দটাই ফেরত এল"
+        },
+        "p": [
+          {
+            "en": "Read the two verses as one exchange and a detail of wording stands out. The deniers' words in 56:48 end a-wa-aba'una l-awwalun: and our forefathers, the former ones? Their last word is al-awwalun. The reply's first noun is the same word, al-awwalina. Only its ending has changed, from -una to -ina, because it now stands as the subject of inna, which takes that case. None of the commentaries fetched for this verse remarks on the echo. It is noted here from the wording alone, and anyone can check it against the two verses.",
+            "bn": "দুটি আয়াতকে একটানা কথোপকথন হিসেবে পড়লে শব্দের একটা খুঁটিনাটি চোখে পড়ে। ৫৬:৪৮ আয়াতে অস্বীকারকারীদের কথা শেষ হয় আওয়া আবাউনাল আওয়ালূন দিয়ে: আর আমাদের আগের বাপদাদারাও? তাদের মুখের শেষ শব্দ আল-আওয়ালূন। জবাবের প্রথম বিশেষ্যও ঠিক সেই শব্দ, আল-আওয়ালীন। বদলেছে শুধু শেষাংশ, ঊন থেকে ঈন। কারণ শব্দটা এখন ইন্নার উদ্দেশ্য, আর ইন্না তার উদ্দেশ্যকে এই রূপেই চায়। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এই প্রতিধ্বনির কথা বলেনি। কথাটা এখানে বলা হলো শুধু শব্দ দেখে। যে কেউ দুই আয়াত মিলিয়ে নিজেই যাচাই করতে পারেন।"
+          },
+          {
+            "en": "Then comes wa-l-akhirin, and the later ones, a word the deniers had not used. Their question named two parties: themselves, who expected to become dust and bones, and their fathers before them. The reply keeps their word for the fathers and sets its natural partner beside it. The first and the later together cover the whole line of people, so the reply is wider than the question. This too is a reading of the wording, not a claim any fetched mufassir makes, though their glosses, set out below, all point the same way.",
+            "bn": "তারপর আসে ওয়াল আখিরীন, আর পরবর্তীরা। এ শব্দ অস্বীকারকারীরা বলেনি। তাদের প্রশ্নে ছিল দুই পক্ষ: তারা নিজেরা, যারা ভাবত মাটি আর হাড় হয়ে যাবে, আর তাদের আগের বাপদাদারা। জবাব বাপদাদাদের জন্য তাদেরই শব্দটা রেখে দেয়, তারপর পাশে বসায় তার স্বাভাবিক জুটি। আগের আর পরের মিলে মানুষের পুরো ধারাটাই ধরা পড়ে। ফলে জবাবটা প্রশ্নের চেয়ে বড়। এটাও শব্দের ওপর দাঁড়ানো একটা পাঠ, সংগৃহীত কোনো মুফাসসিরের দাবি নয়। তবে নিচে তাঁদের যে ব্যাখ্যাগুলো আসছে, সবই একই দিকে ইঙ্গিত করে।"
+          },
+          {
+            "en": "A second echo sits in the frame of the sentence. In 56:47 the deniers asked a-inna la-mab'uthun, are we indeed to be raised: the question particle a-, then inna, then la- fixed to the predicate. The reply across 56:49 and 56:50 is built the same way, inna at the start and la- on la-majmu'un, without the question particle. Their sentence asked; the answer states, in the frame of their own question. This too is an observation from the text, offered as such, and not the view of any commentator.",
+            "bn": "বাক্যের কাঠামোতেও আরেকটা প্রতিধ্বনি আছে। ৫৬:৪৭ আয়াতে অস্বীকারকারীরা জিজ্ঞেস করেছিল আইন্না লা মাবঊসূন, আমাদের কি সত্যিই ওঠানো হবে? শুরুতে প্রশ্নবোধক আ, তারপর ইন্না, তারপর বিধেয়ের গায়ে লাগানো লা। ৫৬:৪৯ ও ৫৬:৫০ জুড়ে জবাবটাও গড়া একই ছাঁচে। শুরুতে ইন্না, আর লা মাজমূঊন শব্দে লা। শুধু প্রশ্নবোধক আ-টা নেই। তাদের বাক্য প্রশ্ন করেছিল। জবাব তাদেরই প্রশ্নের ছাঁচে সোজা ঘোষণা দেয়। এটাও পাঠ থেকে করা একটা পর্যবেক্ষণ, সেভাবেই বলা হলো। কোনো তাফসীরকারের মত হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Fathers First, Then You",
+          "bn": "আগে বাপদাদা, তারপর তোমরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and al-Qurtubi read the pair through the question it answers. At-Tabari writes: inna l-awwalina min aba'ikum wa-l-akhirina minkum wa-min ghayrikum, indeed the first of your forefathers, and the last, from you and from others. Al-Qurtubi's note is nearly the same sentence: inna l-awwalina min aba'ikum wa-l-akhirina minkum, the first of your forefathers and the last of you. In both, al-awwalin are the fathers the deniers named in 56:48, and al-akhirin begins with the speakers themselves.",
+            "bn": "তাবারী আর কুরতুবী জোড়াটা পড়েন যে প্রশ্নের জবাবে তা এসেছে, সেই প্রশ্নের আলোয়। তাবারী লেখেন: ইন্নাল আওয়ালীনা মিন আবাইকুম, ওয়াল আখিরীনা মিনকুম ওয়া মিন গাইরিকুম। অর্থাৎ তোমাদের বাপদাদাদের মধ্যে যারা প্রথম, আর তোমাদের ও অন্যদের মধ্যে যারা শেষ। কুরতুবীর টীকাও প্রায় একই বাক্য: ইন্নাল আওয়ালীনা মিন আবাইকুম ওয়াল আখিরীনা মিনকুম, তোমাদের বাপদাদাদের প্রথম জন আর তোমাদের শেষ জন। দুজনের কাছেই আল-আওয়ালীন মানে ৫৬:৪৮ আয়াতে অস্বীকারকারীরা যে বাপদাদাদের কথা তুলেছিল, তারাই। আর আল-আখিরীনের শুরু বক্তারা নিজেরা।"
+          },
+          {
+            "en": "The two glosses differ by a short phrase. At-Tabari adds wa-min ghayrikum, and from others, so his later ones reach past the circle of the questioners to people beyond them. Al-Qurtubi's sentence ends at minkum, from you. Neither writer argues the point, and nothing in the fetched text sets the two against each other. Read side by side, they show the reply meeting the deniers where they stood: the fathers they doubted would rise are counted first, and the doubters themselves are counted next.",
+            "bn": "দুই ব্যাখ্যার পার্থক্য ছোট্ট একটা বাক্যাংশে। তাবারী যোগ করেন ওয়া মিন গাইরিকুম, আর অন্যদের মধ্য থেকেও। তাই তাঁর পরবর্তীরা প্রশ্নকারীদের গণ্ডি ছাড়িয়ে আরও মানুষ পর্যন্ত পৌঁছায়। কুরতুবীর বাক্য থামে মিনকুম-এ, তোমাদের মধ্য থেকে। কেউই এ নিয়ে তর্ক তোলেননি, আর সংগৃহীত লেখায় দুটিকে পরস্পরের বিপক্ষে দাঁড় করানোর কিছু নেই। পাশাপাশি পড়লে দেখা যায়, জবাব অস্বীকারকারীদের ধরেছে ঠিক যেখানে তারা দাঁড়িয়ে ছিল। যে বাপদাদাদের ওঠা নিয়ে তাদের সন্দেহ, গোনা শুরু তাদের দিয়েই। তারপর গোনা হয় সন্দেহকারীদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Child of Adam Missing",
+          "bn": "কোনো আদমসন্তান বাদ পড়বে না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir widens the frame from the first word. His Arabic note reads: akhbirhum ya Muhammad anna l-awwalina wa-l-akhirina min bani Adam sa-yujma'una ila 'arasat al-qiyama, la nughadiru minhum ahadan. Tell them, O Muhammad, that the former and the later of the children of Adam will be gathered to the open plains of the Resurrection; We shall leave none of them out. That last clause uses the wording of 18:47, fa-lam nughadir minhum ahada, though he does not cite the verse here. His English abridgement keeps the point: none of them will be left out.",
+            "bn": "ইবন কাসীর প্রথম শব্দ থেকেই পরিসর বড় করে দেন। তাঁর আরবি টীকা: আখবিরহুম ইয়া মুহাম্মাদু আন্নাল আওয়ালীনা ওয়াল আখিরীনা মিন বানী আদামা সাইউজমাঊনা ইলা আরাসাতিল কিয়ামাহ, লা নুগাদিরু মিনহুম আহাদা। অর্থাৎ হে মুহাম্মাদ, তাদের জানিয়ে দাও, আদমসন্তানদের আগের আর পরের সবাইকে কিয়ামতের খোলা ময়দানে একত্র করা হবে। আমি তাদের কাউকেই বাদ দেব না। শেষ অংশটায় ১৮:৪৭ আয়াতের শব্দ, ফালাম নুগাদির মিনহুম আহাদা, যদিও তিনি এখানে আয়াতটির উল্লেখ করেননি। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণেও কথাটা আছে: তাদের কেউই বাদ পড়বে না।"
+          },
+          {
+            "en": "The Muyassar, whose note covers 56:49 and 56:50 together, uses the same phrase: inna l-awwalina wa-l-akhirina min bani Adam, the former and the later of the children of Adam. As-Sa'di reaches furthest in wording: inna mutaqaddima l-khalqi wa-muta'akhkhirahum, al-jami'u sa-yab'athuhumu Allahu wa-yajma'uhum. Those who came early in creation and those who came late, all of them: Allah will raise them and gather them. His word al-jami', all, leaves nothing to qualify, and creation is the widest frame any of the notes uses.",
+            "bn": "মুয়াসসারের টীকা ৫৬:৪৯ ও ৫৬:৫০ একসঙ্গে ধরে, আর সেখানেও একই শব্দ: ইন্নাল আওয়ালীনা ওয়াল আখিরীনা মিন বানী আদাম, আদমসন্তানদের আগের আর পরের লোকেরা। শব্দের দিক থেকে সবচেয়ে দূরে যান সা'দী: ইন্না মুতাকাদ্দিমাল খালকি ওয়া মুতাআখখিরাহুম, আল-জামীউ সাইয়াবআসুহুমুল্লাহু ওয়া ইয়াজমাউহুম। সৃষ্টির শুরুর দিকে যারা এসেছে আর শেষের দিকে যারা এসেছে, সবাইকে আল্লাহ ওঠাবেন এবং একত্র করবেন। তাঁর আল-জামী, অর্থাৎ সবাই, শব্দটার পর আর কোনো শর্ত জোড়ার জায়গা থাকে না। আর টীকাগুলোর মধ্যে সবচেয়ে বড় পরিসর এই সৃষ্টি শব্দটাই।"
+          },
+          {
+            "en": "As-Sa'di's gloss also adds a step the verse leaves unspoken. The verse speaks of gathering; he speaks first of raising, yab'athuhum, and then of gathering. That verb shares its root with mab'uthun, the word of the deniers' question in 56:47, so the gloss answers them in their own vocabulary; the link is drawn here from the wording, not by him. Set together, the readings overlap rather than conflict. Your fathers and you, the children of Adam, all of creation: each wider frame holds the narrower one inside it.",
+            "bn": "সা'দীর ব্যাখ্যায় এমন একটা ধাপও আছে, যা আয়াত মুখে বলেনি। আয়াত বলে একত্র করার কথা। তিনি আগে বলেন ওঠানোর কথা, ইয়াবআসুহুম, তারপর একত্র করার। এই ক্রিয়ার ধাতু আর ৫৬:৪৭ আয়াতে অস্বীকারকারীদের প্রশ্নের শব্দ মাবঊসূন একই। ফলে তাঁর ব্যাখ্যা তাদের জবাব দেয় তাদেরই শব্দে। এই যোগসূত্রটা এখানে টানা হলো শব্দ দেখে, তিনি নিজে টানেননি। সব পাঠ একসঙ্গে রাখলে দেখা যায়, এরা পরস্পরকে ঢেকে দেয়, কাটে না। তোমাদের বাপদাদা আর তোমরা, আদমসন্তান, গোটা সৃষ্টি। প্রতিটি বড় পরিসরের ভেতরে ছোটটা জায়গা পেয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Pair Without Min",
+          "bn": "মিন ছাড়া সেই একই জোড়া"
+        },
+        "p": [
+          {
+            "en": "The pair is not new to the surah. In 56:13 and 56:14 the foremost are thullatun mina l-awwalin, a large company of the former, wa-qalilun mina l-akhirin, and a few of the later. In 56:39 and 56:40 the companions of the right are thullatun mina l-awwalin wa-thullatun mina l-akhirin, a company of the former and a company of the later. In those verses the commentators ask which generations are meant, and this site takes that question up under 56:13 and 56:40. It is not retold here.",
+            "bn": "জোড়াটা এ সূরায় নতুন নয়। ৫৬:১৩ ও ৫৬:১৪ আয়াতে অগ্রগামীদের সম্পর্কে বলা হয়েছে সুল্লাতুম মিনাল আওয়ালীন, পূর্ববর্তীদের মধ্য থেকে বড় একটি দল, ওয়া কালীলুম মিনাল আখিরীন, আর পরবর্তীদের মধ্য থেকে অল্প কয়েকজন। ৫৬:৩৯ ও ৫৬:৪০ আয়াতে ডান দিকের লোকেরা সুল্লাতুম মিনাল আওয়ালীন ওয়া সুল্লাতুম মিনাল আখিরীন, পূর্ববর্তীদের একটি দল আর পরবর্তীদের একটি দল। ওই আয়াতগুলোতে তাফসীরকারেরা প্রশ্ন তোলেন, এখানে কোন প্রজন্মের কথা বলা হচ্ছে। এ সাইটে প্রশ্নটার আলোচনা আসবে ৫৬:১৩ ও ৫৬:৪০ আয়াতের অধীনে। এখানে তা আর বলা হচ্ছে না।"
+          },
+          {
+            "en": "Here none of the notes fetched for this verse divides the pair. Each reads it as everyone: fathers and sons, the children of Adam, the whole of creation. The wording differs as well. In the earlier verses the pair follows min, of, which takes a portion out of a larger whole. In 56:49 there is no min. The former and the later stand complete, as the subject of inna. The same two words that sorted people into companies earlier in the surah here bring them together into one crowd.",
+            "bn": "এখানে কিন্তু এ আয়াতের জন্য সংগৃহীত কোনো টীকা জোড়াটাকে ভাগ করে না। সবাই একে পড়ে সব মানুষ হিসেবে: বাপদাদা আর সন্তান, আদমসন্তান, গোটা সৃষ্টি। শব্দের গঠনেও তফাত আছে। আগের আয়াতগুলোতে জোড়ার আগে বসেছিল মিন, অর্থাৎ মধ্য থেকে। মিন বড় একটা সমষ্টি থেকে একটা অংশ আলাদা করে। ৫৬:৪৯ আয়াতে কোনো মিন নেই। পূর্ববর্তী আর পরবর্তীরা পুরোপুরি দাঁড়িয়ে আছে ইন্নার উদ্দেশ্য হয়ে। যে দুটি শব্দ সূরার আগের অংশে মানুষকে আলাদা আলাদা দলে ভাগ করেছিল, এখানে সেই শব্দ দুটিই সবাইকে এক ভিড়ে জড়ো করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Appointment Already Fixed",
+          "bn": "যে সময় আগেই ঠিক করা"
+        },
+        "p": [
+          {
+            "en": "The sentence is finished in 56:50: la-majmu'una ila miqati yawmin ma'lum, are to be gathered for the appointment of a known Day. The Muyassar glosses it plainly: sa-yujma'una fi yawmin mu'aqqatin bi-waqtin muhaddad, wa-huwa yawmu l-qiyama. They will be gathered on a day timed to a set time, and that is the Day of Resurrection. In its gloss the miqat is a time fixed in advance, and the known Day is named outright, with no room left for guessing which day is meant.",
+            "bn": "বাক্যটা শেষ হয় ৫৬:৫০ আয়াতে: লা মাজমূঊনা ইলা মীকাতি ইয়াওমিম মালূম, এক জানা দিনের নির্ধারিত সময়ে অবশ্যই একত্র করা হবে। মুয়াসসার সহজ কথায় ব্যাখ্যা দেয়: সাইউজমাঊনা ফী ইয়াওমিম মুআক্কাতিম বি ওয়াকতিম মুহাদ্দাদ, ওয়া হুয়া ইয়াওমুল কিয়ামাহ। তাদের একত্র করা হবে এমন এক দিনে, যার সময় বাঁধা, আর সেটাই কিয়ামতের দিন। তার ব্যাখ্যায় মীকাত মানে আগে থেকে ঠিক করে রাখা সময়। আর জানা দিনটার নামও সরাসরি বলে দেওয়া হয়েছে, কোন দিনের কথা তা নিয়ে আন্দাজের সুযোগ রাখা হয়নি।"
+          },
+          {
+            "en": "As-Sa'di says more about the Day and why it comes. It is a Day qaddarahu Allahu li-'ibadih, which Allah has decreed for His servants, hina tanqadi l-khaliqa, when creation comes to its end, wa-yuridu Allahu ta'ala jaza'ahum 'ala a'malihim allati 'amiluha fi dari t-taklif: and Allah wills to recompense them for the deeds they did in the abode of obligation. That abode is the present life, where commands are given and deeds are done. In his reading the gathering exists for the recompense.",
+            "bn": "সা'দী দিনটা সম্পর্কে, আর তা কেন আসবে সে সম্পর্কে, আরও কিছু বলেন। এটা এমন দিন, কাদ্দারাহুল্লাহু লি ইবাদিহ, যা আল্লাহ তাঁর বান্দাদের জন্য নির্ধারণ করে রেখেছেন। হীনা তানকাদিল খালীকাহ, যখন সৃষ্টির পালা শেষ হবে। ওয়া ইউরীদুল্লাহু তাআলা জাযাআহুম আলা আমালিহিমুল্লাতী আমিলূহা ফী দারিত তাকলীফ, আর আল্লাহ চাইবেন দায়িত্বের ঘরে তারা যে আমল করেছে তার প্রতিদান দিতে। দায়িত্বের ঘর মানে এই দুনিয়ার জীবন, যেখানে আদেশ-নিষেধ আসে আর আমল করা হয়। তাঁর পাঠে সমাবেশের উদ্দেশ্যই হলো প্রতিদান।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement explains the known Day by its timing: that time is precisely designated and will not come late, early, nor increase or decrease. Both his Arabic note and the abridgement cite 11:103 to 11:105 beside the verse, on a Day for which mankind will be gathered. None of these glosses gives a date. They speak of a time fixed and decreed, not of a time disclosed to people, and the verse itself says only that the Day is known and its appointment set.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ জানা দিনটাকে বোঝায় তার সময় দিয়ে: সেই সময় সুনির্দিষ্টভাবে ঠিক করা, তা দেরিতেও আসবে না, আগেও না, বাড়বেও না, কমবেও না। তাঁর আরবি টীকা আর ইংরেজি সংস্করণ দুটোই আয়াতের পাশে ১১:১০৩ থেকে ১১:১০৫ আয়াত উদ্ধৃত করে, যেখানে এমন এক দিনের কথা আছে, যেদিনের জন্য সব মানুষকে একত্র করা হবে। এসব ব্যাখ্যার কোনোটিই দিনটার তারিখ বলে না। তারা বলে এমন সময়ের কথা, যা স্থির ও নির্ধারিত। মানুষকে তা জানিয়ে দেওয়া হয়েছে, এমন কথা তারা বলে না। আয়াত নিজেও শুধু বলে, দিনটা জানা আর তার সময় ঠিক করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Fetched Notes Stop",
+          "bn": "সংগৃহীত টীকা যেখানে থেমে যায়"
+        },
+        "p": [
+          {
+            "en": "Some sources say nothing more, and that is reported as it is. Al-Baghawi's entry for this verse repeats its words, qul inna l-awwalina wa-l-akhirin, and adds no comment. Ma'arif al-Qur'an's note saved under this verse covers 56:39 to 56:48 and stops before it, so nothing from it is used. No commentary fetched for this verse attaches a hadith to it, so no narration is quoted, and none gives a cause of revelation. The verse is read in its place, as the reply to the words quoted just before it.",
+            "bn": "কিছু উৎস এর বেশি কিছু বলে না, আর সেটা যেমন আছে তেমনই জানানো হচ্ছে। এ আয়াতে বাগাভীর টীকায় শুধু আয়াতের শব্দগুলো আছে, কুল ইন্নাল আওয়ালীনা ওয়াল আখিরীন, কোনো ব্যাখ্যা নেই। এ আয়াতের ঘরে রাখা মাআরিফুল কুরআনের টীকা ৫৬:৩৯ থেকে ৫৬:৪৮ পর্যন্ত আয়াত নিয়ে, এ আয়াতের আগেই থেমে যায়। তাই সেখান থেকে কিছু নেওয়া হয়নি। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, তাই কোনো বর্ণনা উদ্ধৃত হয়নি। নাযিলের কোনো প্রেক্ষাপটও কেউ উল্লেখ করেনি। আয়াতটি পড়া হচ্ছে তার নিজের জায়গায়, ঠিক আগে উদ্ধৃত কথার জবাব হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reply That Names No One",
+          "bn": "যে জবাব কারও নাম নেয় না"
+        },
+        "p": [
+          {
+            "en": "Because the verse answers people the surah condemns, one thing must be said plainly. The deniers are the speakers quoted in 56:47 and 56:48, among the companions of the left. The verse answers what they said, and it licenses nothing against any living person or community. It names no nation, family or party, and gives no reader warrant to call anyone alive today one of those deniers. Its own reply to doubt is a sentence spoken on command: a plain statement of what will happen.",
+            "bn": "আয়াতটি যেহেতু এমন লোকদের জবাব দেয়, যাদের সূরা নিন্দা করেছে, তাই একটা কথা সোজাসুজি বলা দরকার। অস্বীকারকারী বলতে ৫৬:৪৭ ও ৫৬:৪৮ আয়াতে যাদের কথা উদ্ধৃত হয়েছে, তারাই, বাম দিকের দলের লোক। আয়াত তাদের কথার জবাব দেয়। আজ জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো জাতি, পরিবার বা দলের নাম এতে নেই। আজকের কোনো মানুষকে ওই অস্বীকারকারীদের একজন বলে দাগিয়ে দেওয়ার অধিকারও কোনো পাঠককে এ আয়াত দেয় না। সন্দেহের জবাবে আয়াত নিজে যা দিয়েছে, তা আদেশ পেয়ে বলা একটি বাক্য: কী ঘটবে, তার সোজা ঘোষণা।"
+          },
+          {
+            "en": "The content of the verse points the same way. What it announces is a gathering of everyone, the former and the later, with no group excepted. The reader who hears it is not standing apart from the deniers and looking at them. He is inside the pair, among the later ones. Whatever the verse says about the deniers' fathers, it says about his own fathers too, and about himself. A verse that leaves no one out makes a poor tool for shutting others out.",
+            "bn": "আয়াতের বক্তব্যও একই দিকে নিয়ে যায়। সে ঘোষণা দেয় সবার সমাবেশের, আগের আর পরের, কোনো দলকে বাদ না রেখে। যে পাঠক এটা শোনেন, তিনি অস্বীকারকারীদের থেকে দূরে দাঁড়িয়ে তাদের দিকে তাকিয়ে নেই। তিনি নিজেও এই জোড়ার ভেতরে, পরবর্তীদের একজন। অস্বীকারকারীদের বাপদাদা সম্পর্কে আয়াত যা বলে, তাঁর নিজের বাপদাদা সম্পর্কেও তা-ই বলে, আর বলে তাঁর নিজের সম্পর্কেও। যে আয়াত কাউকে বাদ দেয় না, অন্যকে বাইরে ঠেলে দেওয়ার কাজে তা টেনে আনা চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Among the Later Ones",
+          "bn": "পরবর্তীদের দলে আমিও"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's short addition, wa-min ghayrikum, and from others, reach every later listener. A reader today is one of al-akhirin, and his grandparents and their grandparents are among al-awwalin. The verse joins them in a single phrase and sends them to a single appointment. A grave visited, a name remembered in prayer, a family line traced back: each is a reminder that the line will be gathered whole, and that the reader will stand in it with everyone who came before him.",
+            "bn": "তাবারীর ছোট্ট সংযোজন, ওয়া মিন গাইরিকুম, আর অন্যদের মধ্য থেকেও, পরের প্রতিটি শ্রোতার কাছে পৌঁছে যায়। আজকের পাঠক আল-আখিরীনের একজন। তাঁর দাদা-নানা আর তাঁদেরও দাদা-নানা আল-আওয়ালীনের দলে। আয়াত সবাইকে এক বাক্যে বেঁধে এক নির্ধারিত সময়ের দিকে পাঠিয়ে দেয়। কবর জিয়ারত, দোয়ায় কারও নাম নেওয়া, বংশের ধারা পেছনে খুঁজে দেখা, সবই মনে করিয়ে দেয় যে পুরো ধারাটাকে একসঙ্গে জড়ো করা হবে। আর পাঠকও সেখানে দাঁড়াবেন, তাঁর আগে আসা সবার সঙ্গে।"
+          },
+          {
+            "en": "As-Sa'di's reading gives that thought its edge. The gathering is for the recompense of deeds done in dar al-taklif, and the reader is still in that abode, with deeds still possible. Ibn Kathir's abridgement says the appointed time will come neither late nor early. The question the deniers asked was whether. The verse settles that. What remains for anyone who hears it is how to arrive: with which deeds, carried out of this life and brought to the known Day.",
+            "bn": "সা'দীর পাঠ এই ভাবনাকে আরও ধারালো করে। সমাবেশ হবে দারুত তাকলীফে করা আমলের প্রতিদানের জন্য, আর পাঠক এখনো সেই ঘরেই আছেন, আমলের সুযোগ এখনো খোলা। ইবন কাসীরের সংক্ষিপ্ত সংস্করণ বলে, নির্ধারিত সময়টা দেরিতেও আসবে না, আগেও না। অস্বীকারকারীদের প্রশ্ন ছিল, আদৌ হবে কি না। আয়াত সে প্রশ্নের মীমাংসা করে দিয়েছে। যে শোনে, তার সামনে বাকি থাকে কেবল এটুকু: কীভাবে পৌঁছাবে। কোন আমল সঙ্গে নিয়ে এ জীবন থেকে বেরিয়ে সেই জানা দিনে হাজির হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "56:51": {
     "sections": [
       {

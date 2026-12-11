@@ -55583,6 +55583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an shows a shade that is only smoke while there is still time to choose; seek the shelter that truly cools, and never place a living person under that smoke.",
     "lessonBn": "বেছে নেওয়ার সময় থাকতেই কুরআন দেখায় এমন ছায়া, যা আসলে শুধু ধোঁয়া। যে আশ্রয় সত্যিই শীতল করে তা খুঁজুন, আর কোনো জীবিত মানুষকে সেই ধোঁয়ার নিচে বসাবেন না।"
+  },
+  "56:49": {
+    "reflectionEn": "They had asked about themselves, and then about their fathers, whose bones had long since turned to dust. The answer takes their last word, the former ones, and sets beside it a word they had not said: and the later ones. Nobody falls outside that pair, not the first of the line and not the last. I belong to the second word. Everyone between the oldest grave and the child born this morning is gathered to one known Day. So the question left for me is not whether I will be there. It is what I will bring with me. When I remember those who went before me, do I remember that I am walking the same road towards the same gathering?",
+    "reflectionBn": "তারা প্রশ্ন তুলেছিল নিজেদের নিয়ে, তারপর বাপদাদাদের নিয়ে, যাদের হাড় কবে মাটি হয়ে গেছে। জবাবে তাদের শেষ শব্দটাই ফিরে আসে: পূর্ববর্তীরা। আর তার পাশে বসে এমন এক শব্দ, যা তারা বলেনি: পরবর্তীরা। এই জোড়ার বাইরে কেউ নেই। বংশের প্রথম জনও না, শেষ জনও না। আমি পড়ি দ্বিতীয় শব্দটার ভেতরে। সবচেয়ে পুরনো কবর থেকে আজ সকালে জন্মানো শিশু পর্যন্ত সবাইকে একত্র করা হবে এক নির্ধারিত দিনে। তাই আমার সামনে প্রশ্নটা এ নয় যে আমি সেখানে থাকব কি না। প্রশ্ন হলো, সঙ্গে কী নিয়ে যাব। যারা আগে চলে গেছেন, তাঁদের কথা মনে পড়লে আমার কি এটাও মনে পড়ে যে আমিও একই পথ ধরে একই সমাবেশের দিকে হাঁটছি?",
+    "pointsEn": [
+      "When I visit a grave or think of a grandparent, do I also remember that we will stand together on the same Day?",
+      "If every generation is counted, which part of my day today would I be glad to have counted?",
+      "Do I live as one of the later ones who will stand with all who came before, or as if the gathering were someone else's concern?",
+      "When someone near me doubts the return, do I answer calmly and plainly, or with scorn?",
+      "A Day that is fixed comes neither early nor late: what good deed am I putting off as if there were always more time?"
+    ],
+    "pointsBn": [
+      "কবর জিয়ারতে গেলে বা দাদা-নানার কথা মনে পড়লে আমার কি এটাও মনে পড়ে যে একই দিনে আমরা একসঙ্গে দাঁড়াব?",
+      "প্রতিটি প্রজন্মের হিসাব যদি নেওয়া হয়, আজকের দিনের কোন অংশটুকু হিসাবে উঠলে আমি খুশি হব?",
+      "আমি কি নিজেকে সেই পরবর্তীদের একজন ভেবে চলি, যারা আগের সবার সঙ্গে দাঁড়াবে? নাকি এমনভাবে চলি, যেন সমাবেশটা অন্য কারও ব্যাপার?",
+      "কাছের কেউ ফিরে যাওয়ার দিন নিয়ে সন্দেহ করলে আমি কি শান্তভাবে সোজা কথায় জবাব দিই, নাকি তুচ্ছ করে উড়িয়ে দিই?",
+      "যে দিন নির্ধারিত, তা আগেও আসে না, পরেও না। তাহলে কোন নেক আমল আমি এমনভাবে ফেলে রাখছি, যেন সময় অফুরন্ত?"
+    ],
+    "lessonEn": "Everyone from the first generation to the last will be gathered to a known Day, and you are among them; live so that you are ready to be counted.",
+    "lessonBn": "প্রথম প্রজন্ম থেকে শেষ প্রজন্ম পর্যন্ত সবাইকে এক নির্ধারিত দিনে একত্র করা হবে, আর আপনিও তাদের একজন। এমনভাবে জীবন কাটান, যেন হিসাবের দিনে প্রস্তুত থাকেন।"
   }
 };
 
