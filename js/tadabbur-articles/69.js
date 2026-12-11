@@ -2663,6 +2663,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Statement the Oath Was For",
+          "bn": "যে কথার জন্য কসম"
+        },
+        "p": [
+          {
+            "en": "Surah al-Haqqah has just closed the story of the man handed his record in his left hand, ending at 69:37 with a food that only the sinners eat. It then turns to an oath in 69:38 and 69:39: so I swear by what you see and what you do not see. Our verse is the statement that oath was sworn for: innahu la-qawlu rasulin karim, it is the word of a noble messenger. At-Tabari, al-Baghawi and al-Qurtubi all supply the same referent for the pronoun: it is the Qur'an.",
+            "bn": "বাম হাতে আমলনামা পাওয়া মানুষটির কাহিনি সূরা আল-হাক্কাহ শেষ করেছে ৬৯:৩৭ আয়াতে, এমন এক খাবারের কথা বলে যা অপরাধীরা ছাড়া কেউ খায় না। এরপর ৬৯:৩৮ ও ৬৯:৩৯ আয়াতে আসে একটি কসম: আমি কসম করছি যা তোমরা দেখো আর যা দেখো না তার। আমাদের আয়াতটি সেই কথা, যার জন্য কসমটা খাওয়া হলো: ইন্নাহূ লাকাওলু রাসূলিন কারীম, নিশ্চয়ই এটি এক সম্মানিত রাসূলের বাণী। 'এটি' বলতে কী বোঝায়? তাবারী, বাগাভী ও কুরতুবী তিনজনই একই উত্তর দেন: কুরআন।"
+          },
+          {
+            "en": "Ibn Kathir names the bond between oath and statement directly. This, he writes, is an oath swearing that the Qur'an is His speech, His inspiration and His revelation to His servant and Messenger, whom He chose to convey His message, and the Messenger carried out this trust faithfully. The Muyassar reads 69:38 to 69:43 as one statement, and its paraphrase of our verse begins: the Qur'an is the speech of Allah, recited by a messenger of great honour and merit.",
+            "bn": "কসম আর বক্তব্যের মধ্যে যোগসূত্রটা ইবন কাসীর সরাসরি বলে দেন। তাঁর ভাষায়, এ কসম এই মর্মে যে কুরআন আল্লাহর কালাম, তাঁর ওহি, তাঁর বান্দা ও রাসূলের উপর নাজিল করা বাণী। সেই রাসূলকে তিনি বেছে নিয়েছিলেন তাঁর পয়গাম পৌঁছে দিতে, আর রাসূল এই আমানত বিশ্বস্তভাবে আদায় করেছেন। মুয়াসসার ৬৯:৩৮ থেকে ৬৯:৪৩ পর্যন্ত একটি বক্তব্য হিসেবে পড়ে। আমাদের আয়াতের ব্যাখ্যা সেখানে শুরু হয় এভাবে: কুরআন আল্লাহর কালাম, যা পাঠ করেন অত্যন্ত সম্মানিত ও মর্যাদাবান এক রাসূল।"
+          },
+          {
+            "en": "The sentence is built to be heard as an answer. It opens with inna, a particle of emphasis, and its predicate carries la-, a second such mark. Stressed twice and placed after an oath over everything seen and unseen, it leaves the listener no room to hear it as a passing remark. The commentators spend their effort on two of its words, rasul, messenger, and qawl, word, and on how the two fit together.",
+            "bn": "বাক্যটা এমনভাবে গড়া, যেন জবাব হিসেবেই শোনা যায়। শুরুতে ইন্না, জোর দেওয়ার একটি অব্যয়। তারপর বিধেয়ের আগে লা, আরেক দফা জোর। দুবার জোর দিয়ে বলা কথাটা বসানো এমন এক কসমের পরে, যার মধ্যে দেখা ও না-দেখা সবকিছু এসে যায়। শ্রোতা একে চলতি মন্তব্য ভেবে পাশ কাটাতে পারে না। তাফসীরকারেরা খাটেন মূলত দুটি শব্দ নিয়ে: রাসূল, অর্থাৎ বার্তাবাহক, আর কাওল, অর্থাৎ বাণী। আর এ দুটি কীভাবে একসঙ্গে খাপ খায়, সেটা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not as the Deniers Said",
+          "bn": "অস্বীকারকারীদের কথামতো নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, on 69:38, reads fa-la as a refusal: no, the matter is not as you say, you who deny the Book of Allah and His messengers; I swear by all the things you see and those you do not see. Al-Baghawi reads the la the same way, as a reply to what the polytheists had said, as if the verse ran: it is not as the polytheists say; I swear. On that reading the oath first clears away a claim, and our verse sets the true statement in its place.",
+            "bn": "৬৯:৩৮ আয়াতের ব্যাখ্যায় তাবারী ফালা শব্দটিকে পড়েন প্রত্যাখ্যান হিসেবে: না, ব্যাপারটা তেমন নয় যেমন তোমরা বলো, হে আল্লাহর কিতাব ও তাঁর রাসূলদের অস্বীকারকারীরা। আমি কসম করছি সেই সবকিছুর, যা তোমরা দেখো আর যা দেখো না। বাগাভীও লা-কে এভাবেই পড়েন, মুশরিকদের কথার জবাব হিসেবে। যেন বলা হচ্ছে: মুশরিকরা যা বলে, ব্যাপার তা নয়, আমি কসম করছি। এ পাঠে কসমটা আগে একটা দাবি সরিয়ে দেয়, তারপর আমাদের আয়াত সেখানে সত্য কথাটা বসিয়ে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi, in his comment on the oath, reports this reading and two more. The la may be an extra particle, so that the sense is simply I swear. Or it may negate the oath itself: no oath is needed here, because the truth of the matter is so plain, and on this view, he adds, what follows still stands as an oath's answer does. Which reading suits the particle is a question for 69:38. For this verse, on every reading, our four words stand where the answer stands, the thing the whole oath exists to establish.",
+            "bn": "কসমের ব্যাখ্যায় কুরতুবী এই পাঠের সঙ্গে আরও দুটি মত আনেন। এক, লা এখানে বাড়তি অব্যয়, অর্থ সোজা: আমি কসম করছি। দুই, লা খোদ কসমকেই নাকচ করে। অর্থাৎ এখানে কসমের দরকারই নেই, কারণ সত্যটা এত স্পষ্ট। তিনি যোগ করেন, এ মতেও পরের কথাটা কসমের জবাবের মতোই দাঁড়ায়। অব্যয়টির কোন পাঠ ঠিক, সে আলোচনা ৬৯:৩৮ আয়াতের। এ আয়াতের জন্য এটুকুই যথেষ্ট: যে পাঠই নিন, আমাদের চারটি শব্দ জবাবের জায়গাতেই বসে। গোটা কসমের লক্ষ্যই এ কথাটি প্রতিষ্ঠা করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pairing Wider Than Sight",
+          "bn": "দৃষ্টির চেয়ে বড় জোড়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays Ibn Zayd: He swore by things, until He swore by what you see and what you do not see. Al-Baghawi relays Qatada: He swore by all things, so every creature and every existing thing enters it. As-Sa'di says all creation enters it, and even Allah's own holy Self. And he names what the oath is sworn upon: the truthfulness of the Messenger in what he brought of this Qur'an, and that the noble Messenger conveyed it from Allah.",
+            "bn": "তাবারী ইবন যায়দের কথা আনেন: তিনি নানা জিনিসের কসম করেছেন, শেষে কসম করেছেন যা তোমরা দেখো আর যা দেখো না তার। বাগাভী আনেন কাতাদার কথা: তিনি সবকিছুর কসম করেছেন, ফলে প্রতিটি সৃষ্টি আর প্রতিটি অস্তিত্ব এর মধ্যে এসে যায়। সা'দী বলেন, গোটা সৃষ্টি এর ভেতরে পড়ে, এমনকি আল্লাহর পবিত্র সত্তাও। কসমটা কোন কথার উপর, তাও তিনি বলে দেন: এই কুরআন নিয়ে রাসূল যা এনেছেন তাতে তাঁর সত্যবাদিতা, আর সম্মানিত রাসূল যে তা আল্লাহর কাছ থেকে পৌঁছে দিয়েছেন।"
+          },
+          {
+            "en": "Al-Baghawi then lists narrower readings, each under it is said: what is on the face of the earth and what is in its belly; bodies and souls; humankind, and the angels and jinn; blessings outward and inward; what Allah showed to the angels, the Tablet and the Pen, and what He kept in His own knowledge. Those belong to 69:38 and 69:39. What they share is a pair, a visible half and a hidden half. The claim of our verse has the same shape: a messenger whom people could see and hear, and a Sender whom they could not.",
+            "bn": "এরপর বাগাভী 'বলা হয়' দিয়ে আরও কিছু সংকীর্ণ ব্যাখ্যা আনেন। মাটির উপরে যা আছে আর মাটির পেটে যা আছে। দেহ আর রূহ। মানুষ, আর ফেরেশতা ও জিন। প্রকাশ্য নিয়ামত আর গোপন নিয়ামত। আল্লাহ ফেরেশতাদের, লাওহ ও কলমকে যা দেখিয়েছেন, আর যা তিনি নিজের জ্ঞানে রেখে দিয়েছেন। এসবের বিস্তারিত আলোচনা ৬৯:৩৮ ও ৬৯:৩৯ আয়াতের। এখানে দেখার বিষয় এগুলোর মিল: প্রতিটি একটি জোড়, এক অংশ দৃশ্যমান, আরেক অংশ আড়ালে। আমাদের আয়াতের দাবিটাও এমনই। একজন রাসূল, যাঁকে মানুষ দেখত ও শুনত, আর একজন প্রেরণকারী, যাঁকে তারা দেখতে পেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makkah Could Already See",
+          "bn": "মক্কা যা আগেই দেখছিল"
+        },
+        "p": [
+          {
+            "en": "Maududi, in Tafhim al-Qur'an on 69:38 to 69:52, asks in what sense this oath was sworn and answers by listing what the people of Makkah could see. First, the word was presented by a man whose noble and gentle character was hidden from no one; everyone knew he was the best man of their nation in conduct, and such a man could not be expected to forge a lie and attribute it to Allah. Second, he had no selfish motive: he had ruined his business, given up every comfort, and was cursed by people who had once honoured him.",
+            "bn": "মওদূদী তাঁর তাফহীমুল কুরআনে ৬৯:৩৮ থেকে ৬৯:৫২ আয়াতের আলোচনায় প্রশ্ন তোলেন, এ কসম কোন অর্থে করা হয়েছে। উত্তরে তিনি গুনে গুনে দেখান, মক্কার মানুষ চোখের সামনে কী কী দেখছিল। প্রথমত, যিনি এ বাণী পেশ করছিলেন, তাঁর ভদ্র ও মহৎ চরিত্র কারও অজানা ছিল না। সবাই জানত, আচরণে তিনি তাদের জাতির সেরা মানুষ। এমন মানুষ মিথ্যা বানিয়ে আল্লাহর নামে চালাবেন, তা ভাবাও যায় না। দ্বিতীয়ত, এতে তাঁর কোনো স্বার্থ ছিল না। ব্যবসা নষ্ট হয়েছে, সব আরাম ছেড়েছেন, আর যারা একসময় তাঁকে সবচেয়ে বেশি সম্মান করত, তারাই এখন গালি দিচ্ছে।"
+          },
+          {
+            "en": "Third, they saw the lives of his followers transformed. Fourth and fifth, they knew the language of poets and soothsayers, and no one in Arabia could produce speech to match the Qur'an. Sixth, his own speech differed in literary beauty from the language of the Qur'an, so that no Arabic speaker who heard both could say they came from one person. Seventh, he had never spoken of its themes before his claim, and had no known means of learning them. Eighth, they saw the order of the universe, with no sign in it of their polytheism or denial of the Hereafter.",
+            "bn": "তৃতীয়ত, তারা দেখছিল, যারা তাঁর উপর ঈমান এনেছে, তাদের জীবন বদলে গেছে। চতুর্থ ও পঞ্চম, কবি আর গণকের ভাষা তারা চিনত, আর গোটা আরবে এমন কেউ ছিল না যে কুরআনের মতো কথা বলতে পারে। ষষ্ঠ, তাঁর নিজের কথার সাহিত্যিক সৌন্দর্য কুরআনের ভাষা থেকে আলাদা ছিল। দুটোই যে শুনেছে, এমন কোনো আরব বলতে পারত না যে দুটো একই মানুষের মুখ থেকে এসেছে। সপ্তম, দাবির আগে তিনি কখনো এসব বিষয়ে কথা বলেননি, আর এসব জানার কোনো উপায়ও তাঁর ছিল বলে জানা ছিল না। অষ্টম, তারা দেখত বিশ্বজগতের শৃঙ্খলা, যাতে তাদের শিরক বা আখিরাত অস্বীকারের পক্ষে কোনো চিহ্ন ছিল না।"
+          },
+          {
+            "en": "What they did not see, Maududi continues, was this: that Allah alone is the Creator, Master and Ruler of the universe, and all others are His creatures; that the resurrection must take place; and that Muhammad ﷺ had truly been appointed a Messenger by Allah, who was sending down the Qur'an to him. The oath, on his reading, is sworn by both kinds of truth to affirm what the passage states. This is one later commentator's account; the classical commentaries consulted here do not draw the link out this way.",
+            "bn": "আর যা তারা দেখত না, মওদূদী বলে চলেন, তা হলো: আল্লাহই একমাত্র এ বিশ্বের স্রষ্টা, মালিক ও শাসক, বাকি সবাই তাঁর সৃষ্টি। কিয়ামত অবশ্যই ঘটবে। আর মুহাম্মাদ ﷺ সত্যিই আল্লাহর নিযুক্ত রাসূল, যাঁর উপর আল্লাহ কুরআন নাজিল করছেন। তাঁর পাঠে কসমটা করা হয়েছে এই দুই ধরনের সত্যের নামে, যাতে এ অংশের বক্তব্য প্রতিষ্ঠিত হয়। এটা পরবর্তী যুগের একজন তাফসীরকারের ব্যাখ্যা। এখানে দেখা প্রাচীন তাফসীরগুলো যোগসূত্রটা এভাবে খুলে দেখায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names, Neither Settled",
+          "bn": "দুটি নাম, মীমাংসা ছাড়াই"
+        },
+        "p": [
+          {
+            "en": "Who is the noble messenger? The case is argued at 69:41; here the sides are only named. For Muhammad ﷺ: at-Tabari, who says he recites it to them; al-Baghawi, the recitation of a noble messenger, meaning Muhammad ﷺ; Ibn Kathir, for this verse; and, in al-Qurtubi's list, al-Kalbi and al-Qutabi, who argue from the next words, it is not the word of a poet. For Jibril (AS): al-Hasan, al-Kalbi and Muqatil, in al-Qurtubi's list, citing 81:19, where the same four words come first. Al-Kalbi stands on both sides there.",
+            "bn": "সম্মানিত রাসূলটি কে? পূর্ণ আলোচনা ৬৯:৪১ আয়াতে আছে, তাই এখানে শুধু দুই পক্ষের নাম। মুহাম্মাদ ﷺ, এ পক্ষে তাবারী, যিনি বলেন তিনি তাদের কাছে এটি তিলাওয়াত করেন। বাগাভী, যিনি বলেন এক সম্মানিত রাসূলের পাঠ, অর্থাৎ মুহাম্মাদ ﷺ। ইবন কাসীর, এ আয়াতের বেলায়। আর কুরতুবীর তালিকায় কালবী ও কুতাবী, যাঁদের দলিল পরের কথাটি: এটি কোনো কবির কথা নয়। জিবরীল (আঃ), এ পক্ষে কুরতুবীর তালিকায় হাসান, কালবী ও মুকাতিল। তাঁদের দলিল ৮১:১৯, যেখানে এই চারটি শব্দই প্রথমে আসে। লক্ষ করার মতো, কুরতুবীর তালিকায় কালবীর নাম দুই পক্ষেই আছে।"
+          },
+          {
+            "en": "Maududi takes the Prophet ﷺ here and Jibril (AS) in at-Takwir, arguing that the deniers of Makkah called the Prophet ﷺ a poet and a soothsayer, not Jibril. The Tanwir al-Miqbas names both figures together: the Qur'an is the word of Allah which Jibril brought down to an illustrious messenger, Muhammad ﷺ. Both views are reported here, and neither is settled.",
+            "bn": "মওদূদী এখানে নবী ﷺ-কে বোঝেন, আর সূরা তাকভীরে জিবরীল (আঃ)-কে। তাঁর যুক্তি, মক্কার অস্বীকারকারীরা নবী ﷺ-কে কবি ও গণক বলত, জিবরীলকে নয়। তানভীরুল মিকবাস দুজনের নামই একসঙ্গে আনে: কুরআন আল্লাহর কালাম, যা জিবরীল নিয়ে এসেছেন এক মর্যাদাবান রাসূল মুহাম্মাদ ﷺ-এর কাছে। দুটি মতই এখানে উল্লেখ করা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ascribed for Delivering It",
+          "bn": "পৌঁছে দেন বলেই তাঁর নামে"
+        },
+        "p": [
+          {
+            "en": "Whichever messenger is meant, the commentators agree on what word of a messenger does not mean. Al-Qurtubi says it outright: the Qur'an is not the word of the Messenger ﷺ; it is the word of Allah, Mighty and Majestic. It is ascribed to the messenger because he recites it, conveys it and acts on it, the way people say, this is the saying of Malik. Ibn Kathir: He ascribed it to him in the sense of conveying, because it is the role of a messenger to convey from the sender.",
+            "bn": "রাসূল বলতে যাঁকেই বোঝানো হোক, রাসূলের বাণী কথাটার অর্থ কী নয়, সে বিষয়ে তাফসীরকারেরা একমত। কুরতুবী সোজাসুজি বলেন: কুরআন রাসূল ﷺ-এর কথা নয়, এ মহান আল্লাহর কালাম। রাসূলের দিকে একে সম্পর্কিত করা হয়েছে, কারণ তিনি এর পাঠক, এর প্রচারক, আর এর উপর আমলকারী। মানুষ যেমন বলে, এটা মালিকের কথা। ইবন কাসীরের ভাষায়: আল্লাহ পৌঁছে দেওয়ার অর্থে একে তাঁর দিকে সম্পর্কিত করেছেন, কারণ রাসূলের কাজই হলো প্রেরকের পক্ষ থেকে পৌঁছে দেওয়া।"
+          },
+          {
+            "en": "The shorter glosses say the same in a word each. At-Tabari's verb is yatluhu, he recites it to them. Al-Baghawi turns qawl into tilawa, recitation. The Muyassar has the speech of Allah, which a messenger recites. Al-Jalalayn has he spoke it as a message from God. Each keeps the speech with Allah and gives the messenger the reciting and the delivering. Maududi draws the point from the title itself: the word Messenger shows that the Word belongs to neither the angel nor the Prophet ﷺ, who presented it as messengers of Him who sent it down.",
+            "bn": "ছোট ব্যাখ্যাগুলো একই কথা বলে একেকটি শব্দে। তাবারীর ক্রিয়া ইয়াতলূহু, তিনি তাদের কাছে তা পাঠ করেন। বাগাভী কাওলকে বলেন তিলাওয়াত, অর্থাৎ পাঠ। মুয়াসসারে আছে: আল্লাহর কালাম, যা একজন রাসূল পাঠ করেন। জালালাইনে আছে: তিনি তা বলেছেন আল্লাহর পক্ষ থেকে পয়গাম হিসেবে। প্রতিটি ব্যাখ্যায় কালাম থাকে আল্লাহর, আর রাসূলের ভাগে পড়ে পাঠ করা ও পৌঁছে দেওয়া। মওদূদী কথাটা বলেন খোদ উপাধি দিয়ে: রাসূল শব্দটিই দেখায় যে বাণীটি ফেরেশতা বা নবী ﷺ কারও নিজের নয়। তাঁরা তা পেশ করেছেন যিনি নাজিল করেছেন, তাঁর বার্তাবাহক হিসেবে।"
+          },
+          {
+            "en": "So the verse is no claim that the Qur'an was composed by whoever recited it, and this article says so in its own voice: the Qur'an is the speech of Allah, and a messenger's part is to deliver it whole. 69:43 names the source outright, a sending-down from the Lord of the worlds, and 69:44 to 69:46, which have their own place, consider what would follow had he invented sayings in Allah's name. Here the point is narrower. The word qawl, joined to rasul, already names a speech that began with someone else.",
+            "bn": "তাই এ আয়াত এমন দাবি করে না যে কুরআন রচনা করেছেন যিনি তা পাঠ করেছেন। এই লেখাও নিজের ভাষায় পরিষ্কার বলছে: কুরআন আল্লাহর কালাম, আর রাসূলের দায়িত্ব তা পুরোপুরি পৌঁছে দেওয়া। উৎসের নাম সরাসরি আসে ৬৯:৪৩ আয়াতে: বিশ্বজগতের প্রতিপালকের পক্ষ থেকে নাজিল। আর ৬৯:৪৪ থেকে ৬৯:৪৬ আয়াত দেখায়, তিনি আল্লাহর নামে কোনো কথা বানালে কী হতো। সেসবের আলোচনা নিজ নিজ জায়গায়। এখানকার কথা আরও সরু। রাসূলের সঙ্গে জুড়ে কাওল শব্দটাই বলে দেয়, বাণীটির শুরু অন্য কারও কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honoured in the Carrying",
+          "bn": "বহনেই যাঁর সম্মান"
+        },
+        "p": [
+          {
+            "en": "The messenger is called karim. The Muyassar glosses it as great in honour and merit; the English of Ibn Kathir has honoured, and the Tanwir al-Miqbas illustrious. Maududi speaks of the Messenger who is noble and gentle, and ties it to the conduct Makkah had seen. On each of these glosses, the adjective describes the bearer of the speech. It praises the carrier and makes no claim that he composed it.",
+            "bn": "রাসূলকে বলা হয়েছে কারীম। মুয়াসসার এর অর্থ করে অত্যন্ত সম্মানিত ও মর্যাদাবান। ইবন কাসীরের ইংরেজি অনুবাদে আছে সম্মানিত, আর তানভীরুল মিকবাসে মর্যাদাবান। মওদূদী বলেন ভদ্র ও মহৎ রাসূলের কথা, আর এ গুণকে জুড়ে দেন সেই আচরণের সঙ্গে, যা মক্কা আগেই দেখেছিল। এসব ব্যাখ্যার প্রতিটিতে বিশেষণটি বাণীর বাহকের পরিচয়। প্রশংসা তাঁর, যিনি বহন করেন। তিনি রচনা করেছেন, এমন কোনো দাবি এতে নেই।"
+          },
+          {
+            "en": "Ibn Kathir joins the honour to the task. Allah chose him to convey His message, and the Messenger carried out this trust faithfully. As-Sa'di has the oath affirm that the noble Messenger conveyed it from Allah. Read together, the nobility named in the verse and the conveying named by its commentators make one thought: a messenger is honoured when what reaches the listener is exactly what was sent. The next verse sets the label of poet against that honour and refuses it; that is 69:41's subject.",
+            "bn": "ইবন কাসীর সম্মানকে জুড়ে দেন দায়িত্বের সঙ্গে। আল্লাহ তাঁকে বেছে নিয়েছেন পয়গাম পৌঁছে দিতে, আর রাসূল এ আমানত বিশ্বস্তভাবে আদায় করেছেন। সা'দীর কাছে কসমটা প্রতিষ্ঠা করে যে সম্মানিত রাসূল তা আল্লাহর কাছ থেকে পৌঁছে দিয়েছেন। দুটো একসঙ্গে পড়লে আয়াতের বলা মর্যাদা আর তাফসীরকারদের বলা পৌঁছে দেওয়া মিলে একটি কথা হয়: বার্তাবাহকের সম্মান তখনই, যখন যা পাঠানো হয়েছে হুবহু তা-ই শ্রোতার কাছে পৌঁছায়। পরের আয়াত এ সম্মানের মুখোমুখি কবি উপাধিটা দাঁড় করিয়ে তা নাকচ করে। সেটা ৬৯:৪১ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering Its First Hearers",
+          "bn": "প্রথম শ্রোতাদের প্রতি জবাব"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse answers the people who first heard it, those at-Tabari calls the deniers of the Book of Allah and His messengers, and al-Baghawi the polytheists. It describes their charge and Allah's reply, and it licenses nothing against any living person or community. None of the commentaries consulted attaches a hadith to this verse, so none is quoted. Al-Qurtubi relays from Muqatil a report on who made which charge; it is left aside as unconfirmed.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জবাব দেয় তাদের, যারা প্রথম এটি শুনেছিল। তাবারী তাদের বলেন আল্লাহর কিতাব ও রাসূলদের অস্বীকারকারী, বাগাভী বলেন মুশরিক। আয়াত তাদের অভিযোগ আর আল্লাহর জবাবের কথা বলে। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত হলো না। কুরতুবী মুকাতিল থেকে একটি বর্ণনা আনেন, কে কোন অভিযোগ তুলেছিল। সেটা নিশ্চিত নয় বলে বাদ রাখা হলো।"
+          },
+          {
+            "en": "For a reader now, the verse describes the route by which the Qur'an still arrives. It is Allah's speech; on the Tanwir al-Miqbas's gloss Jibril brought it down to the Prophet ﷺ, and from his tongue it reached the people, and from them, recitation by recitation, it reaches us. Every reciter, teacher and parent in that line conveys, and none of them composes. So listen past the voice to the Speaker, and pass a verse on whole, without bending it towards a wish of your own.",
+            "bn": "আজকের পাঠকের জন্য আয়াতটি দেখিয়ে দেয়, কুরআন এখনো কোন পথে আসে। এটি আল্লাহর কালাম। তানভীরুল মিকবাসের ব্যাখ্যায় জিবরীল (আঃ) তা নিয়ে এসেছেন নবী ﷺ-এর কাছে। তাঁর মুখ থেকে তা পৌঁছেছে মানুষের কাছে, আর তাদের কাছ থেকে তিলাওয়াতের পর তিলাওয়াত পেরিয়ে আমাদের কাছে। এ ধারার প্রত্যেক কারী, উস্তাদ আর মা-বাবা পৌঁছে দেন, কেউ রচনা করেন না। তাই কণ্ঠের ওপারে যিনি বলছেন, তাঁর কথা শুনুন। আর কাউকে একটা আয়াত শোনালে পুরোটা পৌঁছে দিন, নিজের ইচ্ছার দিকে না বাঁকিয়ে।"
+          },
+          {
+            "en": "The oath also leaves a habit for the reader. It reasons from what can be seen to what cannot: on Maududi's account, a man's known character, a speech no one could match, a world in order, and behind them a Sender no eye has seen. A reader can make the same move with the page in front of them. The voice belongs to a reciter and the ink to a printer, but the word, the verse says, is carried by a noble messenger, and its source lies beyond everything we see.",
+            "bn": "কসমটা পাঠকের জন্য একটা অভ্যাসও রেখে যায়। এটি দেখা জিনিস থেকে না-দেখা জিনিসের দিকে যুক্তি টানে। মওদূদীর বিবরণে সেগুলো হলো একজন মানুষের পরিচিত চরিত্র, এমন এক বাণী যার জুড়ি কেউ আনতে পারেনি, শৃঙ্খলায় বাঁধা এক জগৎ, আর এসবের পেছনে এমন এক প্রেরণকারী, যাঁকে কোনো চোখ দেখেনি। সামনে খোলা পাতাটা নিয়ে পাঠকও একই কাজ করতে পারেন। কণ্ঠটা একজন কারীর, কালিটা ছাপাখানার। কিন্তু আয়াত বলছে, বাণীটি বহন করেছেন এক সম্মানিত রাসূল, আর এর উৎস আমাদের দেখা সবকিছুর ওপারে।"
+          }
+        ]
+      }
+    ]
+  },
   "69:41": {
     "sections": [
       {

@@ -56743,6 +56743,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep calling to the good in every hour you are given, and take your account of how it was received to Allah, who already knows it.",
     "lessonBn": "যত সময় পান, সবটুকুতে কল্যাণের দিকে ডাকতে থাকুন, আর সে ডাক কেমন সাড়া পেল, তার হিসাব নিয়ে যান আল্লাহর কাছে, যিনি তা আগেই জানেন।"
+  },
+  "69:40": {
+    "reflectionEn": "An oath by everything you see and everything you do not see, and then the thing it was sworn for: it is the word of a noble messenger. The first listeners knew the man who recited it. His conduct was no secret in his town, and still they called him a poet. The verse does not argue about his voice. It names his role. A messenger brings what someone else has sent, and his honour lies in carrying it whole. The Qur'an reaches me the same way, through a reciter, a teacher, a printed page, and none of them is its author. So whose word do I think I am hearing when I listen? And when I pass a verse on, do I carry it as it came?",
+    "reflectionBn": "যা কিছু চোখে দেখা যায় আর যা দেখা যায় না, সবকিছুর কসম। তারপর আসে সেই কথা, যার জন্য কসমটা খাওয়া হলো: এ এক সম্মানিত রসূলের বাণী। প্রথম শ্রোতারা পাঠকারী মানুষটিকে চিনত। তাঁর চালচলন শহরের কারও অজানা ছিল না, তবু তারা তাঁকে কবি বলত। আয়াতটি তাঁর কণ্ঠ নিয়ে তর্কে যায় না, তাঁর কাজের নাম বলে দেয়। রসূল তো সে-ই, যে অন্যের পাঠানো জিনিস পৌঁছে দেয়, আর তার মর্যাদা সেটা পুরোপুরি অক্ষত পৌঁছে দেওয়ায়। কুরআন আমার কাছেও আসে এভাবেই: একজন কারী, একজন উস্তাদ, ছাপা একটা পাতার হাত ঘুরে। এদের কেউই এর রচয়িতা নন। তাহলে শোনার সময় আমি কার কথা শুনছি বলে মনে করি? আর একটা আয়াত যখন অন্যকে শোনাই, যেমন এসেছে তেমনই কি পৌঁছে দিই?",
+    "pointsEn": [
+      "When I hear the Qur'an recited, do I listen as to a voice I like, or as to the speech of the One who sent it?",
+      "The first hearers knew the reciter's character and still found a label to dismiss him; what labels do I use to keep a reminder at arm's length?",
+      "What in the seen world around me today points to things I cannot see?",
+      "When I quote a verse to someone, have I ever bent it towards what I wanted it to say?",
+      "Whose recitation or teaching first brought the Qur'an to me, and have I thanked Allah for that messenger of a small kind?"
+    ],
+    "pointsBn": [
+      "কুরআন তিলাওয়াত শুনলে আমি কি শুধু পছন্দের একটা কণ্ঠ শুনি, নাকি যিনি পাঠিয়েছেন তাঁর কালাম শুনি?",
+      "প্রথম শ্রোতারা পাঠকারীর চরিত্র জানত, তবু তাঁকে উড়িয়ে দিতে একটা নাম খুঁজে নিয়েছিল। কোনো নসীহতকে দূরে সরিয়ে রাখতে আমি কোন নাম ব্যবহার করি?",
+      "আজ আমার চারপাশে চোখে দেখা কোন জিনিস আমাকে না-দেখা কোনো সত্যের দিকে ইশারা করে?",
+      "কাউকে কোনো আয়াত শোনানোর সময় আমি কি কখনো সেটাকে নিজের মনের কথার দিকে বাঁকিয়ে নিয়েছি?",
+      "কার তিলাওয়াত বা কার শিক্ষা প্রথম আমার কাছে কুরআন পৌঁছে দিয়েছিল? ছোট পরিসরের সেই বার্তাবাহকের জন্য আমি কি আল্লাহর শোকর করেছি?"
+    ],
+    "lessonEn": "The Qur'an is Allah's speech, conveyed by a noble messenger; hear it as His word, not a reciter's, and pass it on exactly as it came to you.",
+    "lessonBn": "কুরআন আল্লাহর কালাম, এক সম্মানিত রসূল তা পৌঁছে দিয়েছেন। একে কোনো পাঠকের নয়, তাঁরই বাণী হিসেবে শুনুন, আর যেমন পেয়েছেন ঠিক তেমনই অন্যের কাছে পৌঁছে দিন।"
   }
 };
 
