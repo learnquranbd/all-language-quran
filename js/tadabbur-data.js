@@ -55345,6 +55345,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your strength runs out, tell Allah so plainly and ask for His help; the One who opened the sky for Nuh (AS) is not limited to the means you can see.",
     "lessonBn": "শক্তি ফুরিয়ে গেলে সোজাসুজি আল্লাহকে তা বলুন, তাঁর সাহায্য চান; যিনি নূহ (আঃ)-এর জন্য আকাশ খুলে দিয়েছিলেন, তিনি আপনার চোখে দেখা উপায়-উপকরণে সীমাবদ্ধ নন।"
+  },
+  "55:70": {
+    "reflectionEn": "After the fruit, the palms and the pomegranates come three words: in them are good ones, beautiful. Most commentators read them as companions of Paradise, good in character and beautiful in face, and the order is worth noticing: goodness is named first, beauty second. The verse speaks of the next life and ranks no one in this one. Yet it leaves a scale I can use today. When I choose a friend or a spouse, or stand in front of a mirror, which of the two do I weigh first? How much of my effort goes into the face others see, and how much into the character only Allah fully sees? Paradise is described with both. The part open to my work now is mostly the first.",
+    "reflectionBn": "ফল, খেজুর আর ডালিমের পরে আসে তিনটি শব্দ: তাতে আছে উত্তম, সুন্দরীরা। অধিকাংশ তাফসীরকার এদের বোঝেন জান্নাতের সঙ্গিনী হিসেবে, যারা স্বভাবে উত্তম আর চেহারায় সুন্দর। ক্রমটা খেয়াল করার মতো: আগে ভালোত্ব, তারপর সৌন্দর্য। আয়াতটি আখিরাতের কথা বলছে, এ দুনিয়ার কাউকে কারও উপরে বা নিচে রাখছে না। তবু আজকের জন্য একটা মাপকাঠি সে রেখে যায়। বন্ধু বা জীবনসঙ্গী বাছতে গিয়ে, কিংবা আয়নার সামনে দাঁড়িয়ে, আমি আগে কোনটা মাপি? যে চেহারা মানুষ দেখে, আর যে চরিত্র পুরোপুরি দেখেন কেবল আল্লাহ, আমার মেহনতের কতটা যায় কোনটার পেছনে? জান্নাতের বর্ণনায় দুটোই আছে। এখন আমার হাতে যে কাজ, তার বড় অংশ প্রথমটার।",
+    "pointsEn": [
+      "When I describe someone I admire, do I begin with their character or with their looks?",
+      "How much time did I give this week to my appearance, and how much to one habit of character?",
+      "When I choose a friend or a spouse, or advise someone who is choosing, which of the two do I let decide?",
+      "Do I treat good character as a beauty in its own right, or as a consolation for those who lack the other kind?",
+      "Have I ever used talk of Paradise to compare or belittle a real person around me?"
+    ],
+    "pointsBn": [
+      "যাকে শ্রদ্ধা করি তার কথা বলতে গেলে আমি কি শুরু করি তার চরিত্র দিয়ে, নাকি তার চেহারা দিয়ে?",
+      "এ সপ্তাহে নিজের সাজসজ্জায় কতটা সময় দিয়েছি, আর চরিত্রের একটি অভ্যাস গড়তে কতটা?",
+      "বন্ধু বা জীবনসঙ্গী বাছতে গিয়ে, কিংবা কাউকে এ ব্যাপারে পরামর্শ দিতে গিয়ে, শেষ কথাটা আমি কাকে বলতে দিই, চরিত্রকে না চেহারাকে?",
+      "ভালো চরিত্রকে কি আমি নিজেই এক রকম সৌন্দর্য মনে করি, নাকি যার চেহারা সুন্দর নয় তার সান্ত্বনা হিসেবে দেখি?",
+      "জান্নাতের বর্ণনা টেনে এনে আশপাশের কোনো বাস্তব মানুষকে কি আমি কখনো তুলনা করেছি বা ছোট করেছি?"
+    ],
+    "lessonEn": "Seek goodness of character before beauty of face, in yourself and in those you choose, and never use the promises of Paradise to belittle anyone here.",
+    "lessonBn": "নিজের মধ্যে আর যাদের বেছে নেন তাদের মধ্যে চেহারার সৌন্দর্যের আগে চরিত্রের ভালোত্ব খুঁজুন, আর জান্নাতের প্রতিশ্রুতি দিয়ে এখানকার কাউকে কখনো ছোট করবেন না।"
   }
 };
 

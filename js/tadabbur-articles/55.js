@@ -4395,6 +4395,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:70": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, Four Gardens",
+          "bn": "তিন শব্দ, চার বাগান"
+        },
+        "p": [
+          {
+            "en": "Fihinna khayratun hisan: in them are good ones, beautiful. Three Arabic words stand between two refrains, after 55:68 has named the fruit, palms and pomegranates of the second, lower pair of gardens. The fruit belongs to the land; now the verse turns to those who live in it. Its first word is a plural pronoun, fihinna, in them, although the verses around it speak of two gardens in the dual. The article on 55:56 sets out how that same plural was read there, and the answer given here is a different one.",
+            "bn": "ফীহিন্না খাইরাতুন হিসান: তাতে আছে উত্তম, সুন্দরীরা। বারবার ফিরে আসা প্রশ্নের দুই উচ্চারণের মাঝখানে আরবি মাত্র তিনটি শব্দ। এর আগে ৫৫:৬৮ দ্বিতীয়, অপেক্ষাকৃত নিচের জোড়া বাগানের ফল, খেজুরগাছ আর ডালিমের নাম নিয়েছে। ফল তো জমিনের জিনিস। এবার আয়াতটি ফিরে তাকায় সেখানে যারা থাকে তাদের দিকে। প্রথম শব্দ ফীহিন্না, তাতে, বহুবচনের সর্বনাম। অথচ আশপাশের আয়াতগুলো দুই বাগানের কথা বলছে দ্বিবচনে। ৫৫:৫৬ আয়াতের প্রবন্ধে দেখানো হয়েছে, সেখানে এই একই বহুবচন কীভাবে বোঝা হয়েছিল। এখানে উত্তরটা আলাদা।"
+          },
+          {
+            "en": "At-Tabari reads the pronoun as all four gardens: in these four gardens, two of them for the one who fears the standing before his Lord, and the other two below them, the dark green pair. Al-Baghawi and the Muyassar also say the four gardens, and as-Sa'di says the gardens, all of them. Ma'arif al-Qur'an makes the same point in its own words: these qualities are common to the women of both pairs of gardens mentioned in the verses before. The verse, on this reading, describes what all four gardens share.",
+            "bn": "তাবারী সর্বনামটিকে চারটি বাগানের দিকেই ফেরান: এই চার বাগানে, যার দুটি সেই ব্যক্তির জন্য যে তার রবের সামনে দাঁড়ানোকে ভয় করে, আর বাকি দুটি সেগুলোর নিচে, ঘন সবুজ সেই জোড়া। বাগাভী আর মুয়াসসারও বলেন চার বাগান। সা'দী বলেন, সব কটি বাগানে। মাআরিফুল কুরআন নিজের ভাষায় একই কথা বলে: এ গুণগুলো আগের আয়াতে উল্লেখিত দুই জোড়া বাগানের নারীদের মধ্যে সমানভাবে থাকবে। এই পাঠে আয়াতটি বলছে চার বাগানের সবার ভাগে যা আছে তার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Things or Good Women",
+          "bn": "উত্তম জিনিস, না উত্তম নারী"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets out two readings of khayrat, each under qila, it has been said. In the first, the word means many fine and good things in the Garden, and he names Qatada for it. In the second, khayrat is the plural of khayra, a righteous woman, good in character and good in face, and this, he says, is the view of the majority. On the first reading the verse widens to every good thing the gardens hold; on the second it introduces the companions described at 55:72 and 55:74.",
+            "bn": "ইবন কাসীর খাইরাত শব্দের দুটি ব্যাখ্যা দেন, দুটিই 'বলা হয়' দিয়ে শুরু করে। প্রথমটিতে শব্দটির মানে জান্নাতের অনেক উত্তম ও সুন্দর জিনিস, আর এ মতের জন্য তিনি কাতাদার নাম নেন। দ্বিতীয়টিতে খাইরাত হলো খাইরা শব্দের বহুবচন, অর্থাৎ নেককার নারী, যার স্বভাব সুন্দর, চেহারাও সুন্দর। তাঁর ভাষায় এটিই অধিকাংশের মত। প্রথম পাঠে আয়াতটি ছড়িয়ে পড়ে বাগানের সব ভালো জিনিসের উপর। দ্বিতীয় পাঠে আয়াতটি পরিচয় করিয়ে দেয় সেই সঙ্গিনীদের, যাদের বর্ণনা আসছে ৫৫:৭২ ও ৫৫:৭৪ আয়াতে।"
+          },
+          {
+            "en": "The name Qatada needs a second look. At-Tabari relays Qatada's gloss of this verse through three separate chains, from Sa'id, from Ma'mar and from Abu al-'Awwam, and all three give nearly the same words: good in character, beautiful in faces. Al-Qurtubi also names Qatada, together with az-Zuhri, for that gloss. Ibn Kathir's text attaches Qatada's name to the wider reading of many good things. The sources differ over what Qatada said, and this page leaves the two reports side by side.",
+            "bn": "কাতাদার নামটা আরেকবার দেখা দরকার। তাবারী এ আয়াতে কাতাদার ব্যাখ্যা আনেন তিনটি আলাদা সনদে: সাঈদ, মা'মার আর আবুল আওয়ামের সূত্রে। তিনটিতেই কথাটা প্রায় হুবহু এক: স্বভাবে উত্তম, চেহারায় সুন্দর। কুরতুবীও এই ব্যাখ্যার জন্য কাতাদার নাম নেন, সঙ্গে যুহরীর। অথচ ইবন কাসীরের লেখায় কাতাদার নাম জুড়েছে অনেক উত্তম জিনিসের সেই প্রশস্ত অর্থের সঙ্গে। কাতাদা আসলে কী বলেছিলেন, তা নিয়ে সূত্রগুলো একমত নয়। এ লেখা দুটি বর্ণনাকে পাশাপাশিই রেখে দিচ্ছে।"
+          },
+          {
+            "en": "Others name the companions outright. At-Tabari gives Ibn Zayd's short gloss: al-khayrat al-hisan, they are the hur al-'in, the wide-eyed companions. The Muyassar says zawjat, wives, good in character and beautiful in face. Al-Qurtubi opens his comment with a plain statement that the verse means women. The majority view still holds a smaller question inside it: are these the hur created in the Garden, or believing women of this world? Al-Qurtubi takes that question up later, and a section near the end of this page follows him.",
+            "bn": "অন্যরা সঙ্গিনীদের কথা সরাসরি বলেন। তাবারী ইবন যায়দের ছোট্ট ব্যাখ্যা আনেন: আল-খাইরাতুল হিসান মানে হূরুল ঈন, ডাগর চোখের সঙ্গিনীরা। মুয়াসসার বলে যাওজাত, অর্থাৎ স্ত্রীগণ, যারা স্বভাবে উত্তম আর চেহারায় সুন্দর। কুরতুবী তাঁর আলোচনা শুরুই করেন এই সোজা কথায় যে আয়াতে নারীদের কথা বলা হয়েছে। তবু অধিকাংশের এই মতের ভেতরে একটা ছোট প্রশ্ন রয়ে যায়। এরা কি জান্নাতেই সৃষ্ট হূর, নাকি এ দুনিয়ার মুমিন নারী? কুরতুবী প্রশ্নটা পরে তোলেন, আর এ লেখার শেষের দিকের একটি অংশ তাঁকেই অনুসরণ করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Character Named Before Face",
+          "bn": "চেহারার আগে চরিত্র"
+        },
+        "p": [
+          {
+            "en": "Most of the glosses share one pattern with two halves: khayrat answers to character, hisan to face. At-Tabari puts it in his own voice: khayrat al-akhlaq, hisan al-wujuh, good in their manners, beautiful in their faces. The Muyassar uses the same pair with a near synonym, tayyibat al-akhlaq, pleasant in manners. Ma'arif al-Qur'an divides it the same way: the first word refers to the good character of these women, the second to their beautiful features. The two words are read as two distinct gifts, not one praise said twice.",
+            "bn": "অধিকাংশ ব্যাখ্যা একই ছকে চলে, যার দুটি ভাগ: খাইরাত মানে চরিত্র, হিসান মানে চেহারা। তাবারী নিজের ভাষায় বলেন: খাইরাতুল আখলাক, হিসানুল উজূহ, আচরণে উত্তম, মুখে সুন্দর। মুয়াসসার একই জোড়া ব্যবহার করে কাছাকাছি একটি শব্দে, তায়্যিবাতুল আখলাক, আচরণে মধুর। মাআরিফুল কুরআনও একইভাবে ভাগ করে: প্রথম শব্দ এই নারীদের সুন্দর চরিত্রের দিকে ইঙ্গিত করে, দ্বিতীয়টি তাদের সুন্দর অবয়বের দিকে। তাই দুটি শব্দকে দুটি আলাদা দান হিসেবে পড়া হয়, একই প্রশংসা দুবার বলা হিসেবে নয়।"
+          },
+          {
+            "en": "As-Sa'di draws the conclusion the others leave implicit. The women of this verse, he says, have joined the beauty of the outward and of the inward, husn al-khulq wa-l-khalq, beauty of character and beauty of form. The two Arabic words, khulq and khalq, share their letters and differ only in their vowels, so one sound carries both halves of the description. Al-Qurtubi, for his part, glosses hisan as beautiful of form, hisan al-khalq, and then adds a question: when Allah Himself says hisan, who could describe their beauty?",
+            "bn": "অন্যরা যে সিদ্ধান্তটা মুখে আনেন না, সা'দী তা বলে দেন। এ আয়াতের নারীরা, তাঁর ভাষায়, বাইরের আর ভেতরের সৌন্দর্য একসঙ্গে ধারণ করেছে: হুসনুল খুলুকি ওয়াল খালক, চরিত্রের সৌন্দর্য আর গড়নের সৌন্দর্য। আরবিতে খুলুক আর খালক শব্দ দুটির হরফ এক, তফাত কেবল স্বরচিহ্নে। ফলে প্রায় একই উচ্চারণে বর্ণনার দুটি দিকই ধরা পড়ে। কুরতুবী তাঁর দিক থেকে হিসান শব্দের ব্যাখ্যা দেন গড়নে সুন্দর, হিসানুল খালক। তারপর একটি প্রশ্ন জুড়ে দেন: আল্লাহ নিজেই যখন হিসান বলেন, তখন তাদের সৌন্দর্যের বর্ণনা দেওয়ার সাধ্য কার?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lightened From Khayyira",
+          "bn": "খাইয়িরা থেকে হালকা হয়ে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi turns to the form of the word. The singular, he says, is khayra, in the sense of dhawat khayr, women possessed of good. Then a second account under qila: khayrat stands for khayyirat and has been lightened, the way Arabic says hayyin and hin, layyin and lin, with and without the doubled letter, for easy and for soft. On that account the short form in the verse is the longer word with its doubling dropped.",
+            "bn": "কুরতুবী এবার শব্দের গঠনের দিকে যান। তাঁর মতে একবচন খাইরা, অর্থাৎ যাতুল খাইর, কল্যাণের অধিকারিণী। তারপর 'বলা হয়' দিয়ে আরেকটি ব্যাখ্যা: খাইরাত আসলে খাইয়িরাত, শুধু হালকা করে বলা হয়েছে। আরবিতে যেমন হাইয়িন আর হাইন, লাইয়িন আর লাইন, দ্বিত্বসহ ও দ্বিত্ব ছাড়া, সহজ আর কোমল অর্থে দুই রূপেই চলে। এ ব্যাখ্যায় আয়াতের ছোট রূপটি আসলে বড় শব্দটিই, শুধু দ্বিত্ব বাদ পড়েছে।"
+          },
+          {
+            "en": "Some read the doubled form itself. Al-Qurtubi names Qatada, Ibn as-Samayfa', Abu Raja' al-'Utaridi and Bakr ibn Habib as-Sahmi as reading khayyirat, with the shadda, on the original form. Ibn Kathir notes only that some read it with the shadda, and he links that reading to a report about the hur in Paradise, taken up two sections below. Both forms are named here as the sources give them, and neither is preferred.",
+            "bn": "কেউ কেউ দ্বিত্বসহ রূপটিই পড়েছেন। কুরতুবী নাম নেন কাতাদা, ইবনুস সামাইফা', আবু রাজা আল-উতারিদী আর বকর ইবন হাবীব আস-সাহমীর। তাঁরা মূল রূপ অনুযায়ী তাশদীদ দিয়ে খাইয়িরাত পড়েছেন। ইবন কাসীর শুধু বলেন, কেউ কেউ তাশদীদ দিয়ে পড়েছেন। এই কিরাআতকে তিনি জান্নাতের হূরদের নিয়ে একটি বর্ণনার সঙ্গে যুক্ত করেন, যার কথা দুই অংশ পরে আসছে। দুটি রূপই এখানে উল্লেখ করা হলো সূত্রে যেভাবে আছে, কোনোটিকে প্রাধান্য না দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi records two further explanations, each again under qila. In one, khayrat is the plural of khayr, good, so that the sense is once more possessed of good. In the other, khayrat means mukhtarat, chosen. He also relays Abu Salih, who explains the word through a different quality: because they are maidens, virgins. The glosses thus run across goodness of character, goodness as such, being chosen and being untouched, and al-Qurtubi lists them one after another without choosing between them.",
+            "bn": "কুরতুবী আরও দুটি ব্যাখ্যা আনেন, দুটিই আবার 'বলা হয়' দিয়ে। একটিতে খাইরাত হলো খাইর শব্দের বহুবচন, অর্থাৎ কল্যাণ। তাতে অর্থ আবারও দাঁড়ায় কল্যাণের অধিকারিণী। অন্যটিতে খাইরাত মানে মুখতারাত, বেছে নেওয়া। তিনি আবু সালিহের কথাও আনেন, যিনি শব্দটির ব্যাখ্যা দেন ভিন্ন এক গুণ দিয়ে: কারণ তারা কুমারী। এভাবে ব্যাখ্যাগুলো ছুঁয়ে যায় চরিত্রের ভালোত্ব, ভালোত্ব নিজে, বাছাই হওয়া আর অস্পৃষ্ট থাকা। কুরতুবী একটির পর একটি সাজিয়ে দেন, কোনোটিকে বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chosen With Allah's Choosing",
+          "bn": "আল্লাহর বাছাইয়ে বাছাই করা"
+        },
+        "p": [
+          {
+            "en": "The meaning chosen leads al-Qurtubi to a passage he introduces with the name at-Tirmidhi. The khayrat, it says, are those whom Allah chose, and whose creation He made wondrous by His choosing; and Allah's choosing does not resemble the choosing of human beings. Then He said hisan, describing them with beauty; and when the Creator of beauty describes a thing as beautiful, consider what must be there. The argument turns on who is speaking: a word of praise weighs according to the one who gives it.",
+            "bn": "বাছাই অর্থটি কুরতুবীকে নিয়ে যায় একটি উদ্ধৃতির দিকে, যা তিনি শুরু করেন তিরমিযীর নাম নিয়ে। সেখানে বলা হয়েছে, খাইরাত তারাই যাদের আল্লাহ বেছে নিয়েছেন, আর নিজের বাছাই দিয়ে যাদের সৃষ্টিকে করেছেন অনুপম। আল্লাহর বাছাই মানুষের বাছাইয়ের মতো নয়। তারপর তিনি বলেছেন হিসান, সৌন্দর্য দিয়ে তাদের বর্ণনা করেছেন। সৌন্দর্যের যিনি স্রষ্টা, তিনি যখন কোনো কিছুকে সুন্দর বলেন, তখন ভেবে দেখুন সেখানে কী আছে। যুক্তির ভরটা বক্তার উপর। প্রশংসার ওজন নির্ভর করে কে প্রশংসা করছেন তার উপর।"
+          },
+          {
+            "en": "The same passage then looks back at the first pair of gardens. There, it notes, the companions were described as qasirat at-tarf, restraining their glances, and as like rubies and coral. So look, it says, how far it is between the khayra, she who is Allah's chosen one, and qasirat at-tarf. It reads the word in the lower gardens as a high praise in its own right. Ibn Kathir, by contrast, reads the second pair of gardens feature by feature as below the first, though at this verse itself he draws no comparison. As with the similar difference set out in the article on 55:72, both readings stand.",
+            "bn": "একই উদ্ধৃতি এরপর প্রথম জোড়া বাগানের দিকে ফিরে তাকায়। সেখানে, এতে বলা হয়, সঙ্গিনীদের বর্ণনা ছিল কাসিরাতুত তারফ, দৃষ্টি সংযত রাখা নারী, আর ইয়াকুত ও মারজানের মতো। তাহলে দেখুন, এতে বলা হয়, খাইরা, অর্থাৎ আল্লাহর বেছে নেওয়া নারী, আর কাসিরাতুত তারফের মধ্যে ব্যবধান কতখানি। এ পাঠে নিচের বাগানের শব্দটি নিজেই এক উঁচু প্রশংসা। ইবন কাসীর অবশ্য দ্বিতীয় জোড়া বাগানকে একটির পর একটি বৈশিষ্ট্য ধরে প্রথম জোড়ার নিচে দেখান। তবে এই আয়াতে এসে তিনি কোনো তুলনা টানেন না। ৫৫:৭২ আয়াতের প্রবন্ধে তুলে ধরা এমনই এক মতভেদের মতো, এখানেও দুটি পাঠই থেকে যাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Not Leaned On",
+          "bn": "যে বর্ণনায় ভর রাখা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Several reports touch this verse, and none of them can carry weight on this page. At-Tabari, with his own chain, relays from Umm Salama (RA) that she asked the Prophet ﷺ about this verse and was given an answer; al-Baghawi relays it with a chain of his own, and Ibn Kathir and al-Qurtubi say only that it is reported as the Prophet's words. None of the four names a hadith collection or gives a grading, and it could not be confirmed in a collection for this page, so its wording is not quoted here.",
+            "bn": "কয়েকটি বর্ণনা এ আয়াতকে ছুঁয়ে যায়, কিন্তু এ লেখায় কোনোটির উপরই ভর দেওয়া যায় না। তাবারী নিজের সনদে উম্মে সালামা (রাঃ) থেকে বর্ণনা করেন যে তিনি নবী ﷺ-কে এ আয়াত সম্পর্কে জিজ্ঞেস করেছিলেন এবং উত্তর পেয়েছিলেন। বাগাভীও নিজের সনদে এটি আনেন। ইবন কাসীর আর কুরতুবী শুধু বলেন, এটি নবীর কথা হিসেবে বর্ণিত হয়েছে। চারজনের কেউই কোনো হাদীসগ্রন্থের নাম নেন না, মানও উল্লেখ করেন না। এ লেখার জন্য কোনো হাদীসগ্রন্থে এটি যাচাই করাও যায়নি। তাই এর ভাষা এখানে উদ্ধৃত হলো না।"
+          },
+          {
+            "en": "A second report describes the hur al-'in singing in Paradise. Al-Qurtubi gives a long wording without a chain and says at-Tirmidhi transmitted it in meaning from 'Ali (RA); Ibn Kathir calls it another hadith, to be brought at Surat al-Waqi'a, and ties the doubled reading khayyirat to it. At-Tirmidhi's own entry (Jami' at-Tirmidhi 2564) was checked for this page: its wording does not contain the phrase khayrat hisan, and at-Tirmidhi himself grades it gharib. It is mentioned here, not quoted, and nothing in this article rests on it.",
+            "bn": "দ্বিতীয় বর্ণনাটি জান্নাতে হূরুল ঈনের গান গাওয়া নিয়ে। কুরতুবী সনদ ছাড়া এর দীর্ঘ একটি ভাষ্য আনেন এবং বলেন, তিরমিযী আলী (রাঃ) থেকে এটি অর্থগতভাবে বর্ণনা করেছেন। ইবন কাসীর একে বলেন আরেকটি হাদীস, যা তিনি সূরা ওয়াকিআয় আনবেন, আর তাশদীদসহ খাইয়িরাত কিরাআতকে এর সঙ্গে যুক্ত করেন। এ লেখার জন্য তিরমিযীর নিজের বর্ণনাটি (জামি' আত-তিরমিযী 2564) মিলিয়ে দেখা হয়েছে। তার ভাষায় খাইরাতুন হিসান কথাটি নেই, আর তিরমিযী নিজেই একে গরীব বলেছেন। তাই এখানে কেবল উল্লেখ করা হলো, উদ্ধৃত নয়। এ প্রবন্ধের কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Three more statements reach this verse without a confirmed source. Al-Qurtubi reports words of 'A'isha (RA) about the believing women of this world answering the hur, and gives no source for them. He also relays, through Ibn al-Mubarak, a saying of Sa'id ibn 'Amir about the radiance of a single khayra. At-Tabari relays from 'Abdullah ibn Mas'ud (RA) a short remark that connects the verse with the tents of 55:72. Each is noted here by its topic only. No tafsir fetched for this verse attaches a sound hadith to it.",
+            "bn": "আরও তিনটি কথা এ আয়াতের সঙ্গে আসে, যার সূত্র নিশ্চিত করা যায়নি। কুরতুবী আয়িশা (রাঃ)-এর একটি কথা আনেন, যেখানে এ দুনিয়ার মুমিন নারীরা হূরদের জবাব দিচ্ছে। এর কোনো সূত্র তিনি দেন না। তিনি ইবনুল মুবারকের মাধ্যমে সাঈদ ইবন আমিরের একটি কথাও আনেন, একজন খাইরার দীপ্তি নিয়ে। তাবারী আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে ছোট একটি মন্তব্য আনেন, যা আয়াতটিকে ৫৫:৭২ আয়াতের তাঁবুর সঙ্গে জুড়ে দেয়। এখানে প্রতিটির শুধু বিষয়টুকু উল্লেখ করা হলো। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hur and This World's Women",
+          "bn": "হূর আর এ দুনিয়ার নারী"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's second question is which are greater in beauty, the hur or the women of this world, and he records a difference without settling it. One view says the hur, because of how the Qur'an and the Sunnah describe them, and because of a line in the Prophet's ﷺ funeral supplication. Muslim records that supplication from 'Awf ibn Malik (RA) (Sahih Muslim 963), and among its requests for the one who has died is a mate better than his mate. Al-Qurtubi cites only the line; the inference is the reading of those who hold the view.",
+            "bn": "কুরতুবীর দ্বিতীয় প্রশ্ন: সৌন্দর্যে কারা বেশি, হূর নাকি এ দুনিয়ার নারীরা? তিনি মতভেদটা তুলে ধরেন, মীমাংসা করেন না। এক মত বলে হূর, কারণ কুরআন ও সুন্নাহ তাদের এভাবেই বর্ণনা করেছে, আর জানাযায় নবী ﷺ-এর দোয়ার একটি বাক্যও এর পক্ষে আনা হয়। দোয়াটি মুসলিম বর্ণনা করেছেন আওফ ইবন মালিক (রাঃ) থেকে (সহীহ মুসলিম 963)। মৃত ব্যক্তির জন্য যা যা চাওয়া হয়েছে, তার একটি হলো তার সঙ্গীর চেয়ে উত্তম সঙ্গী। কুরতুবী কেবল বাক্যটি আনেন। এ থেকে সিদ্ধান্ত টানা ওই মতের লোকদের নিজস্ব পাঠ।"
+          },
+          {
+            "en": "The other view says the believing women of this world surpass the hur. Al-Qurtubi notes that this was reported as the Prophet's words, but he names no source, so that report is not repeated here. He then relays, through Ibn al-Mubarak, a saying of Hibban ibn Abi Jabala: the women of this world who enter Paradise are preferred over the hur al-'in by what they did in the world. On this view the excellence is earned.",
+            "bn": "অন্য মত বলে, এ দুনিয়ার মুমিন নারীরা হূরদের ছাড়িয়ে যায়। কুরতুবী জানান, কথাটি নবীর বাণী হিসেবেও বর্ণিত হয়েছে, কিন্তু কোনো সূত্রের নাম দেন না। তাই সেই বর্ণনা এখানে আনা হলো না। এরপর তিনি ইবনুল মুবারকের মাধ্যমে হিব্বান ইবন আবী জাবালার একটি কথা আনেন: এ দুনিয়ার যে নারীরা জান্নাতে প্রবেশ করবে, দুনিয়াতে তারা যে আমল করেছে তার কারণে তাদের হূরুল ঈনের উপর মর্যাদা দেওয়া হবে। এ মতে শ্রেষ্ঠত্বটা অর্জিত।"
+          },
+          {
+            "en": "A further thread concerns who the hur are. Al-Qurtubi relays from al-Hasan al-Basri that the hur named in the Qur'an are the believing wives of the prophets and of the believers, created in the Hereafter in the best of forms; he calls the other position, that the hur are created in the Garden and are not women of this world, the well-known one. The article on 55:56 sets out the same pair of answers from al-Baghawi. Al-Qurtubi gives both sides of each question, and this page decides neither of them.",
+            "bn": "আরেকটি সুতো হূর কারা, তা নিয়ে। কুরতুবী হাসান বসরী থেকে বর্ণনা করেন, কুরআনে যে হূরের কথা এসেছে, তারা নবীগণ ও মুমিনদের মুমিন স্ত্রীরা, যাদের আখিরাতে সবচেয়ে সুন্দর গড়নে নতুন করে সৃষ্টি করা হবে। আর অন্য মতটিকে, অর্থাৎ হূরেরা জান্নাতেই সৃষ্ট, এ দুনিয়ার নারী নয়, তিনি বলেন প্রসিদ্ধ মত। ৫৫:৫৬ আয়াতের প্রবন্ধে বাগাভী থেকে এই একই দুটি উত্তর তুলে ধরা হয়েছে। কুরতুবী প্রতিটি প্রশ্নের দুই দিকই দেন, আর এ লেখা কোনোটিরই মীমাংসা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise That Ranks No One",
+          "bn": "যে প্রতিশ্রুতি কাউকে ছোট করে না"
+        },
+        "p": [
+          {
+            "en": "This should be said plainly. The verse describes companions promised in Paradise to its people. It sets no ruling for this world, ranks no woman living now below anyone, and gives no licence to measure, compare or belittle any wife, daughter or sister by the descriptions of Paradise. The question al-Qurtubi records is about the next world, and even there he leaves it open. The Qur'an promises forgiveness and a great reward to believing women as it does to believing men (33:35), and nothing in this verse takes from that.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জান্নাতবাসীদের জন্য প্রতিশ্রুত সঙ্গিনীদের বর্ণনা দেয়, এর বেশি কিছু নয়। এ দুনিয়ার জন্য এতে কোনো বিধান নেই। আজ বেঁচে থাকা কোনো নারীকে এ আয়াত কারও নিচে রাখে না। জান্নাতের বর্ণনা দিয়ে কোনো স্ত্রী, কন্যা বা বোনকে মাপার, তুলনা করার বা ছোট করার কোনো অনুমতিও এ দেয় না। কুরতুবী যে প্রশ্নটি তুলে ধরেছেন, তা আখিরাত নিয়ে, আর সেখানেও তিনি প্রশ্নটা খোলা রেখেছেন। কুরআন মুমিন পুরুষদের মতো মুমিন নারীদেরও মাগফিরাত আর মহা প্রতিদানের প্রতিশ্রুতি দিয়েছে (৩৩:৩৫)। এ আয়াতের কিছুই তা থেকে কমায় না।"
+          },
+          {
+            "en": "Then the refrain returns at 55:71: so which of the favours of your Lord would you deny? The commentators read the verse's two words as two gifts, goodness of character first and beauty of face second. No one chooses the face they were given, but anyone can work on the first gift every day. A verse that promises the good and the beautiful in the next life leaves a quiet instruction for this one: become, and look for in others, the goodness that the verse names before beauty.",
+            "bn": "এরপর ৫৫:৭১ আয়াতে আবার সেই প্রশ্ন: তোমাদের রবের কোন কোন নি'মাতকে অস্বীকার করবে? তাফসীরকারেরা আয়াতের দুটি শব্দকে পড়েছেন দুটি দান হিসেবে: আগে চরিত্রের ভালোত্ব, পরে চেহারার সৌন্দর্য। নিজের চেহারা কেউ বেছে নেয় না। কিন্তু প্রথম দানটির জন্য মেহনত যে কেউ প্রতিদিন করতে পারে। যে আয়াত আখিরাতে উত্তম ও সুন্দরের প্রতিশ্রুতি দেয়, সে এ জীবনের জন্য চুপচাপ একটি নির্দেশ রেখে যায়: সৌন্দর্যের আগে যে ভালোত্বের নাম আয়াতটি নিয়েছে, নিজে তেমন হোন, আর অন্যের মধ্যেও সেটাই খুঁজুন।"
+          }
+        ]
+      }
+    ]
+  },
   "55:72": {
     "sections": [
       {
