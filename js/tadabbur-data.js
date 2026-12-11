@@ -54209,6 +54209,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The dead not returning now proves nothing against the Day Allah has set; live today as one who will be raised and asked.",
     "lessonBn": "মৃতরা এখন ফিরে আসছে না, এতে আল্লাহর ঠিক করা দিনের বিরুদ্ধে কিছুই প্রমাণ হয় না। আজ এমনভাবে বাঁচুন, যেন আপনাকে আবার ওঠানো হবে আর জিজ্ঞেস করা হবে।"
+  },
+  "44:26": {
+    "reflectionEn": "After the gardens and the springs, the count goes on: fields of crops, and a noble place. Some early readers took that place to be the pulpits, the seats of kings and emirs; others took it to mean simply a fine and lovely place to live. Either way, it is what people build a life around: a field that feeds them, a seat that raises them, a home they are proud of. The verse lists them only to say they were left behind. The fields still stood and the seats were still there, but the people who held them were gone. Whatever I sit in, own or preside over today, I hold for a time. Am I holding it as a trust, or as if it were mine for ever?",
+    "reflectionBn": "উদ্যান আর ঝর্ণার পরও গোনা থামে না: শস্যের খেত, আর এক সম্মানিত স্থান। আগের যুগের কেউ কেউ বলেছেন, সেই স্থান হলো মিম্বার, রাজা আর আমীরদের আসন। আবার কেউ বলেছেন, এর মানে শুধুই সুন্দর, মনোরম বাসস্থান। যে অর্থই নিন, মানুষ এসব ঘিরেই জীবন সাজায়: যে খেত তাকে খাওয়ায়, যে আসন তাকে উঁচুতে তোলে, যে ঘর নিয়ে তার গর্ব। আয়াত এগুলোর নাম নেয় শুধু এটুকু বলতে যে, সব পেছনে পড়ে রইল। খেত দাঁড়িয়ে রইল, আসনও রইল জায়গামতো, কিন্তু যারা এসবের মালিক ছিল তারা আর নেই। আজ আমি যেখানে বসি, যা আমার দখলে, যে দায়িত্বের মাথায় আছি, সবই কিছুদিনের জন্য হাতে পাওয়া। আমি কি এগুলো আমানত হিসেবে ধরে রেখেছি, নাকি এমনভাবে, যেন চিরকাল আমারই থাকবে?",
+    "pointsEn": [
+      "Which seat, title or role do I hold today that I would find hardest to leave, and what does that tell me about my heart?",
+      "Do I treat my home and my work as gifts held for a time, or as proof of what I am worth?",
+      "When I speak from any place of authority, at home, at work or in a mosque, do I remember that the seat will outlast me?",
+      "What would I want to have sent ahead before I leave the place I now stand in?",
+      "Have I looked down on anyone because their place in this world was smaller than mine?"
+    ],
+    "pointsBn": [
+      "আজ আমার কোন আসন, পদবি বা দায়িত্বটা ছেড়ে যাওয়া সবচেয়ে কঠিন লাগবে? আর তা থেকে আমার মনের কোন খবরটা বেরিয়ে আসে?",
+      "আমার ঘর আর আমার কাজকে আমি কি কিছুদিনের জন্য পাওয়া দান মনে করি, নাকি নিজের দামের প্রমাণ?",
+      "ঘরে, কাজে কিংবা মসজিদে, যেখানেই কর্তৃত্বের জায়গা থেকে কথা বলি, মনে থাকে কি যে আসনটা আমার পরেও টিকে থাকবে?",
+      "এখন যে জায়গায় দাঁড়িয়ে আছি, তা ছেড়ে যাওয়ার আগে কী আগে পাঠিয়ে রাখতে চাই?",
+      "দুনিয়ায় কারও জায়গা আমার চেয়ে ছোট বলে কি কখনো তাকে তুচ্ছ চোখে দেখেছি?"
+    ],
+    "lessonEn": "Fields, seats and fine homes are held for a time and then left; use whatever place you stand in for what will still count after you have left it.",
+    "lessonBn": "খেত, আসন আর সুন্দর ঘর কিছুদিন হাতে থাকে, তারপর ছেড়ে যেতে হয়। তাই যে জায়গাতেই দাঁড়িয়ে থাকুন, তা কাজে লাগান এমন কিছুর জন্য, যা চলে যাওয়ার পরও কাজে আসবে।"
   }
 };
 

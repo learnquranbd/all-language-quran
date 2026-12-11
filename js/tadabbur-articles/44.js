@@ -1627,6 +1627,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "44:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Continue the Count",
+          "bn": "তিন শব্দে গোনা চলতেই থাকে"
+        },
+        "p": [
+          {
+            "en": "Wa-zuruʿin wa-maqamin karim: and crops, and a noble place. In Arabic the verse is three words long, and it does not stand on its own. It carries on the count that began in 44:25 with kam, how many: how many gardens and springs they left behind. Here the list gains two more items, fields of crops and a place called karim, and in 44:27 it closes with the comfort in which they used to take delight. Each item is joined to the last by a plain wa, and, so the three verses run as one sentence.",
+            "bn": "ওয়া যুরূইন ওয়া মাকামিন কারীম: আর শস্যক্ষেত, আর এক সম্মানিত স্থান। আরবিতে আয়াতটি মাত্র তিন শব্দের, আর একা দাঁড়িয়েও নেই। ৪৪:২৫ আয়াতে কাম, অর্থাৎ কত, দিয়ে যে গোনা শুরু হয়েছিল, এ আয়াত সেটাই চালিয়ে যায়: কত উদ্যান আর ঝর্ণা তারা পেছনে ফেলে গেল। এখানে তালিকায় যোগ হয় আরও দুটি জিনিস: শস্যের খেত, আর এমন এক স্থান যাকে বলা হয়েছে কারীম। ৪৪:২৭ আয়াতে তালিকা শেষ হয় সেই বিলাসে, যাতে তারা মেতে থাকত। প্রতিটি জিনিস আগেরটির সঙ্গে জুড়েছে সাদামাটা ওয়া, অর্থাৎ আর, দিয়ে। ফলে তিনটি আয়াত মিলে একটিই বাক্য হয়ে চলে।"
+          },
+          {
+            "en": "Al-Muyassar shows how closely the three verses belong together. Its single sentence covers 44:25 to 44:27 and reads them straight through: how much Pharaoh and his people left after they were destroyed and drowned, of orchards and fresh gardens, springs of running water, crops and handsome dwellings, and a life they lived in ease and luxury. As-Saʿdi does the same, quoting the three verses as one statement of what they had been given to enjoy. The reflection on 44:25 has looked at the gardens and springs; this one stays with the crops and the place.",
+            "bn": "তিনটি আয়াত যে কতটা একসঙ্গে গাঁথা, মুয়াসসার তা দেখিয়ে দেয়। তার একটিমাত্র বাক্য ৪৪:২৫ থেকে ৪৪:২৭ পর্যন্ত ছুঁয়ে যায়, একটানা পড়ে যায় তিনটিকে। ধ্বংস হয়ে, ডুবে মরে ফেরাউন আর তার লোকেরা কত কিছু ফেলে গেল: বাগিচা আর সতেজ উদ্যান, বয়ে চলা পানির ঝর্ণা, শস্য আর সুন্দর বাসস্থান, আর আরাম-আয়েশে কাটানো এক জীবন। সা'দীও একই কাজ করেন। দুনিয়ায় তাদের যা ভোগ করতে দেওয়া হয়েছিল, তার বর্ণনা হিসেবে তিনি তিনটি আয়াত একসঙ্গে উদ্ধৃত করেন। উদ্যান আর ঝর্ণার কথা ৪৪:২৫ আয়াতের আলোচনায় এসে গেছে। এ লেখা থাকবে শস্য আর সেই স্থানটির কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fields Sown and Standing",
+          "bn": "বোনা খেত, দাঁড়ানো ফসল"
+        },
+        "p": [
+          {
+            "en": "Zuruʿ are crops, what is sown and grown in fields. None of the commentators gathered here stops over the word for long, because it needs little explaining. Al-Muyassar repeats it as it stands, zuruʿ, between the springs and the dwellings. At-Tabari, in his note on the previous verse, had already run on to it, speaking of crops standing in their fields, zuruʿ qaʾima fi mazariʿihim. His phrase uses the root twice: the crops, and the places where they were sown. Under this verse itself he goes straight to the second phrase.",
+            "bn": "যুরূ মানে শস্য, খেতে যা বোনা হয় আর বেড়ে ওঠে। এখানে সংগৃহীত তাফসীরগুলোর কোনোটিই শব্দটির কাছে বেশিক্ষণ থামে না, কারণ এর তেমন ব্যাখ্যা লাগে না। মুয়াসসার শব্দটি যেমন আছে তেমনই রাখে, ঝর্ণা আর বাসস্থানের মাঝখানে: যুরূ। তাবারী আগের আয়াতের আলোচনাতেই এ পর্যন্ত চলে এসেছিলেন। সেখানে তিনি বলেন খেতে দাঁড়িয়ে থাকা ফসলের কথা: যুরূউন কাইমাতুন ফী মাযারিইহিম। তাঁর এ বাক্যে একই ধাতু দুবার এসেছে, একবার ফসল বোঝাতে, একবার যেখানে তা বোনা হয়েছিল সেই খেত বোঝাতে। আর এ আয়াতের আলোচনায় তিনি সোজা চলে যান দ্বিতীয় অংশে।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic note sets a short gloss beside the word, but it speaks of water, and the reflection on 44:25 has already taken it up; it is not treated here as the meaning of zuruʿ. What the plain word adds to the picture is labour and season. A field has to be ploughed, sown, watered and waited on, and then sown again the next year. With this word the list moves from what was there to be enjoyed to what a people had worked for year after year, and the verse says that this too was left standing.",
+            "bn": "ইবন কাসীরের আরবি টীকায় শব্দটির পাশে ছোট একটি ব্যাখ্যা আছে। তবে সেটা পানির কথা বলে, আর ৪৪:২৫ আয়াতের আলোচনায় তা আগেই এসে গেছে। তাই এখানে সেটাকে যুরূ শব্দের অর্থ হিসেবে ধরা হচ্ছে না। সাদামাটা শব্দটা ছবিতে যা যোগ করে, তা হলো শ্রম আর মৌসুম। খেতে লাঙল দিতে হয়, বীজ বুনতে হয়, পানি দিতে হয়, তারপর অপেক্ষা করতে হয়। পরের বছর আবার নতুন করে বোনা। এ শব্দে এসে তালিকা উপভোগের জিনিস থেকে সরে যায় সেই জিনিসে, যার পেছনে একটা জাতি বছরের পর বছর খেটেছে। আর আয়াত বলে, এটাও পড়ে রইল যেমন ছিল তেমনই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Place Where One Stands",
+          "bn": "যেখানে মানুষ দাঁড়ায়"
+        },
+        "p": [
+          {
+            "en": "The second phrase is where the commentators stop. At-Tabari begins by restating it: a place they used to stand in, mawdiʿ kanu yaqumunahu, honoured and noble, sharif karim. His gloss uses a verb from the same root as maqam itself, q-w-m, to stand, so the word is heard as a place where someone stands or takes his position. At this point he does not say what sort of place it was. He says only that they occupied it, and that it was noble.",
+            "bn": "দ্বিতীয় অংশেই তাফসীরকারেরা থামেন। তাবারী শুরু করেন কথাটা নিজের ভাষায় আবার বলে: এমন এক স্থান, যেখানে তারা দাঁড়াত, মাওদিউন কানূ ইয়াকূমূনাহু, মর্যাদাপূর্ণ ও সম্মানিত, শারীফুন কারীম। তাঁর ব্যাখ্যায় যে ক্রিয়াটি এসেছে, তা মাকাম শব্দেরই ধাতু ক-ও-ম থেকে, যার অর্থ দাঁড়ানো। ফলে শব্দটি কানে আসে এমন জায়গা হিসেবে, যেখানে কেউ দাঁড়ায় বা নিজের অবস্থান নেয়। জায়গাটা কেমন ছিল, এখানে তিনি তা বলেন না। শুধু বলেন, জায়গাটা তাদের দখলে ছিল, আর তা ছিল সম্মানিত।"
+          },
+          {
+            "en": "Then he turns at once to the question that divided those before him: why Allah described the place as karim at all. A field is useful and a garden is pleasant, but noble is a word of another kind. As the two answers he records will show, it can speak of rank, the honour a thing carries, or of quality, how fine it is to look at and to live in. His own words for the dispute, ikhtalafa ahl al-taʾwil, those who explain the Qur'an differed, open the fullest comment any commentator gathered here gives on this verse.",
+            "bn": "এরপর তিনি সঙ্গে সঙ্গে চলে যান সেই প্রশ্নে, যাতে আগের যুগের আলেমরা ভিন্ন মত দিয়েছিলেন: আল্লাহ জায়গাটিকে কারীম বললেন কেন? খেত কাজের জিনিস, বাগান মনোরম, কিন্তু সম্মানিত শব্দটা অন্য জাতের। তিনি যে দুটি উত্তর তুলে ধরেন, তাতেই দেখা যাবে, শব্দটা মর্যাদার কথাও বলতে পারে, আবার মানের কথাও। মর্যাদা মানে জিনিসটির সম্মান, আর মান মানে তা দেখতে আর তাতে থাকতে কতটা সুন্দর। মতভেদের কথা তিনি বলেন নিজের ভাষায়: ইখতালাফা আহলুত তা'বীল, কুরআনের ব্যাখ্যাকারেরা ভিন্ন মত দিয়েছেন। এ বাক্য দিয়েই শুরু হয় এ আয়াতের উপর সংগৃহীত তাফসীরগুলোর সবচেয়ে বিস্তারিত আলোচনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pulpits, or Simply Fine",
+          "bn": "মিম্বার, নাকি শুধুই সুন্দর"
+        },
+        "p": [
+          {
+            "en": "On the first view, the place was called noble for its honour, sharaf, because it was the place of kings and emirs, and what was meant, they said, is the pulpits, al-manabir. At-Tabari gives this from two early authorities, each through his own chain of narrators: from Mujahid, through Ismaʿil b. Ibrahim b. Muhajir and his father, and from Saʿid b. Jubayr, through Sharik and Salim al-Aftas. Both men give the same single word, al-manabir, the raised seats that this view ties to kings and emirs.",
+            "bn": "প্রথম মতে, জায়গাটিকে সম্মানিত বলা হয়েছে তার মর্যাদার কারণে, শারাফ, কারণ তা ছিল রাজা আর আমীরদের জায়গা। তাঁদের কথায়, এর দ্বারা উদ্দেশ্য মিম্বার, আল-মানাবির। তাবারী এ মত আনেন আগের যুগের দুজন আলেম থেকে, প্রত্যেকের আলাদা বর্ণনাসূত্র সহ। একজন মুজাহিদ, ইসমাঈল ইবন ইবরাহীম ইবন মুহাজির ও তাঁর পিতার সূত্রে। অন্যজন সাঈদ ইবন জুবাইর, শারীক ও সালিম আল-আফতাসের সূত্রে। দুজনের জবাব একই, একটিমাত্র শব্দ: আল-মানাবির। অর্থাৎ সেই উঁচু আসন, যাকে এ মত রাজা আর আমীরদের সঙ্গে জুড়ে দেয়।"
+          },
+          {
+            "en": "On the second view, the place was called noble for its beauty and splendour, li-husnihi wa-bahjatihi. At-Tabari gives this from Qatada, again with a chain, and Qatada's comment is a single word: hasan, fine. Al-Baghawi carries the same line from Qatada, al-karim al-hasan, the noble one is the fine one. On this reading karim is praise for the place itself, its look and its comfort, and nothing is said about who sat there or what authority they held.",
+            "bn": "দ্বিতীয় মতে, জায়গাটিকে সম্মানিত বলা হয়েছে তার সৌন্দর্য আর জৌলুসের কারণে, লি-হুসনিহী ওয়া বাহজাতিহী। তাবারী এ মত আনেন কাতাদা থেকে, এবারও বর্ণনাসূত্র সহ। কাতাদার মন্তব্য একটিমাত্র শব্দ: হাসান, সুন্দর। বাগাভীও কাতাদা থেকে একই কথা আনেন: আল-কারীম আল-হাসান, সম্মানিত মানে সুন্দর। এ পাঠে কারীম শব্দটি জায়গাটিরই প্রশংসা, তার চেহারা আর আরামের। সেখানে কে বসত, কোন ক্ষমতা তাদের হাতে ছিল, সে বিষয়ে এ পাঠ কিছুই বলে না।"
+          },
+          {
+            "en": "At-Tabari lays out both views, names who held each, and moves on without choosing. He does not call either one weaker, and he does not blend them into one. The single word can carry either reading, but the two early answers point in different directions: one towards power and position, the other towards beauty and comfort. This article keeps them as he left them, side by side, with neither settled, and the reader can hold both in mind as the verse goes on.",
+            "bn": "তাবারী দুটি মতই তুলে ধরেন, কে কোন মত দিয়েছেন তা জানান, তারপর কোনোটিকে বেছে না নিয়েই এগিয়ে যান। কোনোটিকে তিনি দুর্বল বলেন না, দুটিকে মিশিয়ে একও করেন না। শব্দটা একাই দুটি অর্থ বহন করতে পারে। তবু আগের যুগের দুটি জবাব দুই দিকে ইশারা করে: একটি ক্ষমতা আর পদের দিকে, অন্যটি সৌন্দর্য আর আরামের দিকে। এ লেখাও দুটিকে রেখে দিচ্ছে যেভাবে তিনি রেখেছেন, পাশাপাশি, কোনোটির পক্ষে রায় না দিয়ে। আয়াত পড়ার সময় পাঠক দুটিকেই মনে রাখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dwellings, Seats and Sitting-Places",
+          "bn": "বাসস্থান, আসন আর মজলিস"
+        },
+        "p": [
+          {
+            "en": "The later commentators gathered here each give their own gloss while keeping the other view in sight. Ibn Kathir's own wording in Arabic is fine, elegant dwellings and good places, al-masakin al-karima al-aniqa wa-l-amakin al-hasana, a gloss that speaks of homes and beauty. Then he adds the other reading: Mujahid and Saʿid b. Jubayr said that maqam karim means the pulpits. He gives his own wording first and theirs second, and he does not say which he prefers.",
+            "bn": "পরের যুগের তাফসীরকারেরা প্রত্যেকে নিজের ব্যাখ্যা দেন, তবে অন্য মতটিও চোখের সামনে রাখেন। ইবন কাসীরের নিজের আরবি ভাষ্য হলো: সুন্দর, রুচিশীল বাসস্থান আর ভালো ভালো জায়গা, আল-মাসাকিনুল কারীমা আল-আনীকা ওয়াল-আমাকিনুল হাসানা। এ ব্যাখ্যা বলে ঘর আর সৌন্দর্যের কথা। তারপর তিনি অন্য পাঠটিও যোগ করেন: মুজাহিদ আর সাঈদ ইবন জুবাইর বলেছেন, মাকাম কারীম মানে মিম্বার। নিজের ভাষ্য তিনি আগে রাখেন, তাঁদের কথা পরে। কোনটি তাঁর বেশি পছন্দ, তা বলেন না।"
+          },
+          {
+            "en": "Al-Baghawi's own gloss is majlis sharif, an honoured sitting-place, before he quotes Qatada's al-karim al-hasan. Al-Muyassar renders the phrase as manazil jamila, handsome dwellings, and says nothing of pulpits. So honour, seats and homes all appear in these brief notes. One caution for English readers: the abridged English edition of Ibn Kathir renders the view of Mujahid and Saʿid as elevated places. The Arabic text has al-manabir, the pulpits, and this article follows the Arabic.",
+            "bn": "বাগাভীর নিজের ব্যাখ্যা মাজলিসুন শারীফ, অর্থাৎ সম্মানিত বসার জায়গা। এরপর তিনি কাতাদার আল-কারীম আল-হাসান উদ্ধৃত করেন। মুয়াসসার শব্দবন্ধটির অর্থ করে মানাযিলু জামীলা, সুন্দর বাসস্থান, মিম্বারের কোনো উল্লেখ তাতে নেই। এভাবে এই ছোট ছোট টীকায় মর্যাদা, আসন আর ঘর, তিনটিই উঠে আসে। ইংরেজি পাঠকদের জন্য একটা সতর্কতা আছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে মুজাহিদ আর সাঈদের মতকে লেখা হয়েছে উঁচু জায়গা। আরবি মূলে আছে আল-মানাবির, অর্থাৎ মিম্বার। এ লেখা আরবি মূলকেই অনুসরণ করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Treasures There, Crops Here",
+          "bn": "সেখানে ধনভান্ডার, এখানে শস্য"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's whole comment on this verse is a single line: its meaning has already been treated in full in al-Shuʿara. He gives no verse number. In the Qur'an the exact phrase maqam karim occurs in only two verses, this verse and 26:58, and both are about Pharaoh's people. There the passage reads: So We removed them from gardens and springs (26:57), and treasures and an honourable station (26:58). His pointer most likely leads there, though he does not name the verse, and his discussion in that surah is not retold here.",
+            "bn": "এ আয়াতে কুরতুবীর পুরো মন্তব্য এক লাইনের: এর অর্থ সূরা আশ-শুআরায় পুরোপুরি আলোচিত হয়ে গেছে। কোনো আয়াত নম্বর তিনি দেন না। পুরো কুরআনে মাকাম কারীম শব্দবন্ধটি হুবহু এসেছে মাত্র দুটি আয়াতে: এটি আর ২৬:৫৮। দুটিই ফেরাউনের লোকদের প্রসঙ্গে। সেখানে বলা হয়েছে: অতঃপর আমি তাদের বের করে দিলাম উদ্যান আর ঝর্ণা থেকে (২৬:৫৭), আর ধনভান্ডার ও সম্মানজনক অবস্থান থেকে (২৬:৫৮)। তাঁর ইঙ্গিত খুব সম্ভব সেদিকেই, যদিও আয়াতটির নাম তিনি নেন না। ওই সূরায় তাঁর আলোচনা এখানে আর টেনে আনা হচ্ছে না।"
+          },
+          {
+            "en": "Set side by side, the two lists differ in one item. In al-Shuʿara the noble place is paired with kunuz, treasures; here it is paired with zuruʿ, crops. One verse names what was stored away, the other what was growing in the open. Both name the same maqam karim, and both passages go on, in 26:59 and in 44:28, to say who came to hold what was left. That is the subject of 44:28, and this article leaves it there. What the two lists share is that rank or splendour stands beside wealth, and both are counted among the things left behind.",
+            "bn": "দুটি তালিকা পাশাপাশি রাখলে একটি জিনিসে পার্থক্য চোখে পড়ে। আশ-শুআরায় সম্মানিত স্থানের পাশে আছে কুনূয, ধনভান্ডার। এখানে তার পাশে যুরূ, শস্য। একটি আয়াত বলে জমিয়ে রাখা সম্পদের কথা, অন্যটি খোলা মাঠে বেড়ে ওঠা ফসলের কথা। তবে মাকাম কারীম দুই জায়গাতেই এক। আর দুটি বর্ণনাই, ২৬:৫৯ ও ৪৪:২৮ আয়াতে, এগিয়ে গিয়ে বলে ফেলে যাওয়া জিনিসের মালিক পরে কারা হলো। সে আলোচনা ৪৪:২৮ আয়াতের, এ লেখা তা সেখানেই রেখে দিচ্ছে। দুই তালিকার মিল এখানে: মর্যাদা বা জৌলুস দাঁড়িয়ে আছে সম্পদের পাশেই, আর দুটিই গোনা হয়েছে পেছনে ফেলে যাওয়া জিনিসের মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Companion's Nile, Held Apart",
+          "bn": "সাহাবীর বর্ণনায় নীল নদ, দূরে রাখা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds one longer report under this verse. Through Ibn Lahiʿa, from Wahb b. ʿAbd Allah al-Maʿafiri, he relays words of the Companion ʿAbd Allah b. ʿAmr (RA) praising the Nile of Egypt as the master of rivers, and, on 44:25 to 44:27, describing gardens along its banks and canals branching from it. These are a Companion's own words, not the Prophet's ﷺ. Ibn Kathir gives the report with no grading, and this article mentions it only as his.",
+            "bn": "এ আয়াতের নিচে ইবন কাসীর একটু লম্বা একটি বর্ণনা যোগ করেন। ইবন লাহীআর সূত্রে, ওয়াহব ইবন আবদুল্লাহ আল-মাআফিরী থেকে, তিনি সাহাবী আবদুল্লাহ ইবন আমর (রাঃ)-এর কথা আনেন। তাতে মিসরের নীল নদকে বলা হয়েছে নদীগুলোর সর্দার। আর ৪৪:২৫ থেকে ৪৪:২৭ আয়াত প্রসঙ্গে বর্ণনা আছে নদীর তীর ধরে বাগানের, আর নদী থেকে বেরিয়ে যাওয়া খালের। এগুলো একজন সাহাবীর নিজের কথা, নবী ﷺ-এর বাণী নয়। ইবন কাসীর বর্ণনাটির কোনো মান উল্লেখ করেননি। এ লেখা তাই এটুকুই জানাচ্ছে যে, বর্ণনাটি তাঁর বইয়ে আছে।"
+          },
+          {
+            "en": "Nothing is built on it here. The report describes a land in a way the verse does not, and the verse itself names no river, town or region. No commentary gathered on this verse attaches a hadith of the Prophet ﷺ to it, and none reports an occasion of revelation; the verse's context is its place in the story, after the promise in 44:24 that the pursuing army would be drowned. Ma'arif al-Qur'an's note on 44:24 to 44:27 is given to the stillness of the sea and says nothing about crops or places.",
+            "bn": "এ বর্ণনার উপর এখানে কিছুই দাঁড় করানো হচ্ছে না। বর্ণনাটি একটা দেশের যে ছবি আঁকে, আয়াত তা আঁকে না। আয়াত কোনো নদী, শহর বা অঞ্চলের নামও নেয় না। এ আয়াতের উপর সংগৃহীত কোনো তাফসীর নবী ﷺ-এর কোনো হাদীস এর সঙ্গে জোড়ে না, কোনো শানে নুযূলও উল্লেখ করে না। আয়াতের প্রেক্ষাপট তাই কাহিনিতে তার অবস্থান: ৪৪:২৪ আয়াতে ধাওয়াকারী বাহিনী ডুবে মরবে, এ প্রতিশ্রুতির পরেই এর জায়গা। ৪৪:২৪ থেকে ৪৪:২৭ নিয়ে মাআরিফুল কুরআনের টীকা পুরোটাই সমুদ্রের স্থির থাকা নিয়ে। শস্য বা স্থান নিয়ে সেখানে কোনো কথা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pharaoh's People, No One Else",
+          "bn": "শুধু ফেরাউনের লোকেরা, আর কেউ নয়"
+        },
+        "p": [
+          {
+            "en": "The people this verse describes are Pharaoh and his people, whom the Qur'an condemns, and the verse says only what it says: that when they were destroyed they left their crops and their noble place behind. It licenses nothing against any living person or community. It gives no ground for treating anyone alive today, in Egypt or anywhere else, as heirs to their guilt, and no ground for reading the fields or seats of any present-day land into a story the Qur'an has already closed.",
+            "bn": "এ আয়াত যাদের কথা বলে, তারা ফেরাউন আর তার লোকজন, যাদের কুরআন দোষী সাব্যস্ত করেছে। আর আয়াত ঠিক ততটুকুই বলে, যতটুকু বলে: ধ্বংস হওয়ার সময় তারা তাদের শস্য আর সম্মানিত স্থান পেছনে ফেলে গিয়েছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। মিসরে হোক বা অন্য কোথাও, আজকের কাউকে তাদের অপরাধের উত্তরাধিকারী ভাবার কোনো ভিত্তি এতে নেই। আজকের কোনো দেশের খেত বা আসনকে এমন এক কাহিনিতে টেনে আনারও সুযোগ নেই, যার হিসাব কুরআন মিটিয়ে দিয়েছে।"
+          },
+          {
+            "en": "Nor does the verse condemn crops, fine homes or positions of authority as such. The early readings name pulpits and handsome dwellings without censuring them, and as-Saʿdi speaks of what they had been given to enjoy. The surah places the fault elsewhere: Musa (AS) had told them not to exalt themselves against Allah (44:19), and he called them a criminal people (44:22). What fell was a people who had turned from the noble messenger sent to them. The fields and the seats were simply left where they stood.",
+            "bn": "শস্য, সুন্দর ঘর বা কর্তৃত্বের পদকেও আয়াত নিজে থেকে দোষ দেয় না। আগের যুগের ব্যাখ্যায় মিম্বার আর সুন্দর বাসস্থানের নাম এসেছে, কোনো নিন্দা ছাড়াই। সা'দীও বলেন, এগুলো তাদের ভোগ করতে দেওয়া হয়েছিল। দোষটা সূরা দেখায় অন্য জায়গায়। মূসা (আঃ) তাদের বলেছিলেন, আল্লাহর বিরুদ্ধে ঔদ্ধত্য দেখিও না (৪৪:১৯)। আর তিনি রবের কাছে তাদের বলেছিলেন অপরাধী জাতি (৪৪:২২)। পতন হয়েছিল এমন এক জাতির, যারা তাদের কাছে পাঠানো সম্মানিত রসূল থেকে মুখ ফিরিয়ে নিয়েছিল। খেত আর আসন যেখানে ছিল, সেখানেই পড়ে রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Noble Seat, a Secure One",
+          "bn": "সম্মানিত আসন, নিরাপদ আসন"
+        },
+        "p": [
+          {
+            "en": "The word karim comes three times in this surah. At 44:17 it describes the messenger who came to Pharaoh's people: there came to them a noble messenger. Here it describes the place they left behind. At 44:49 it is spoken to the sinner in the torment: Taste! Indeed, you are the mighty, the noble. The surah sets these three uses in its passages without comment, and the listener is left to notice them: one nobility was sent to these people as a messenger, and another they held as a place.",
+            "bn": "এ সূরায় কারীম শব্দটি এসেছে তিনবার। ৪৪:১৭ আয়াতে শব্দটি সেই রসূলের বিশেষণ, যিনি ফেরাউনের লোকদের কাছে এসেছিলেন: তাদের কাছে এসেছিলেন এক সম্মানিত রসূল। এখানে তা সেই জায়গার বিশেষণ, যা তারা পেছনে ফেলে গেল। আর ৪৪:৪৯ আয়াতে কথাটা বলা হচ্ছে আজাবের মধ্যে থাকা পাপীকে: স্বাদ গ্রহণ কর, তুমি তো ক্ষমতাশালী, সম্মানী। সূরা কোনো মন্তব্য ছাড়াই তিনটি ব্যবহার নিজের জায়গায় রেখে দিয়েছে। শ্রোতাকেই খেয়াল করতে হয়: এক সম্মান এ জাতির কাছে এসেছিল রসূলের রূপে, আরেক সম্মান তারা আঁকড়ে ছিল একটা জায়গা হিসেবে।"
+          },
+          {
+            "en": "Maqam itself returns at 44:51: Indeed, the God-conscious will be in a secure place, fi maqamin amin. Pharaoh's people left a noble place behind them; the God-conscious are promised a place described as secure. Whatever seat we hold now, at a desk, in a pulpit, at the head of a family table, or simply a home we are proud of, the verse invites a plain question: are we using this place to reach that other one? This one will still be standing when we have gone, and someone else will sit in it.",
+            "bn": "মাকাম শব্দটিও আবার ফিরে আসে ৪৪:৫১ আয়াতে: নিশ্চয়ই মুত্তাকীরা থাকবে নিরাপদ স্থানে, ফী মাকামিন আমীন। ফেরাউনের লোকেরা এক সম্মানিত স্থান পেছনে ফেলে গেল, আর মুত্তাকীদের প্রতিশ্রুতি দেওয়া হয়েছে এমন এক স্থানের, যাকে বলা হয়েছে নিরাপদ। আজ আমাদের হাতে যে আসনই থাকুক, অফিসের টেবিল, মসজিদের মিম্বার, পরিবারের মাথার জায়গা, কিংবা শুধু একটা ঘর যা নিয়ে আমাদের গর্ব, আয়াত সোজা একটা প্রশ্ন রাখে। এ জায়গাকে কি আমরা সেই অন্য জায়গায় পৌঁছানোর কাজে লাগাচ্ছি? আমরা চলে যাওয়ার পরও এ আসন দাঁড়িয়ে থাকবে, আর তাতে বসবে অন্য কেউ।"
+          }
+        ]
+      }
+    ]
+  },
   "44:29": {
     "sections": [
       {
