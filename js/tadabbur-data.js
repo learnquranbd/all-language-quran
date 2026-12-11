@@ -56643,6 +56643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When what you hold true is mocked, be patient without panic and without complaint to anyone but Allah, and do not let it stop the work He gave you.",
     "lessonBn": "আপনি যা সত্য বলে মানেন তা নিয়ে ঠাট্টা হলে অস্থির না হয়ে, আল্লাহ ছাড়া কারও কাছে অভিযোগ না করে ধৈর্য ধরুন, আর এর কারণে তাঁর দেওয়া কাজ থামিয়ে দেবেন না।"
+  },
+  "70:9": {
+    "reflectionEn": "Nothing on earth looks more settled than a mountain. People give directions by it, build in its shelter, and speak of something firm as standing like one. This verse sets the mountains beside the melting sky and says that on that Day they will be like 'ihn, wool. The commentators gloss the word as fluffed wool, as dyed wool, as red wool, the weakest kind, or as wool of many colours, and leave the readings side by side. Under every gloss the picture is the same: the hardest thing I know turned soft, light and loose. If the mountains come to that, what will become of me and the load I carry? And what am I leaning on as though it could never move?",
+    "reflectionBn": "পৃথিবীতে পাহাড়ের চেয়ে অটল আর কিছু চোখে পড়ে না। মানুষ পাহাড় দেখে পথ চেনে, তার আড়ালে ঘর বাঁধে। কাউকে মজবুত বলতে হলে বলে, পাহাড়ের মতো অটল। গলে যাওয়া আকাশের পাশে এ আয়াত পাহাড়কে দাঁড় করিয়ে বলে, সেদিন পাহাড়গুলো হবে ইহনের মতো, মানে পশমের মতো। শব্দটার মানে তাফসীরকারেরা কয়েকভাবে বলেছেন। কেউ বলেছেন ধুনা পশম, কেউ রং করা পশম, কেউ লাল পশম, যা সবচেয়ে দুর্বল পশম, কেউ নানা রঙের পশম। কোনোটা বাদ না দিয়ে তাঁরা সবগুলো পাশাপাশি রেখেছেন। তবে সব ব্যাখ্যার নিচে ছবিটা একই। আমার জানা সবচেয়ে শক্ত জিনিসটা নরম, হালকা আর আলগা হয়ে যাবে। পাহাড়েরই যদি এই দশা হয়, তবে আমার আর আমার কাঁধের বোঝার কী হবে? আর কোন জিনিসটাকে আমি এমনভাবে আঁকড়ে আছি, যেন তা কখনো নড়বে না?",
+    "pointsEn": [
+      "What in my life do I treat as a mountain, so solid that I have never pictured it giving way?",
+      "If the mountains will be like loose wool on that Day, which of my certainties about this world do I need to hold more lightly?",
+      "What load of wrongs am I carrying today that I have not yet set down through repentance?",
+      "When I read a verse about the Last Day, do I stop at its pictures, or do I let them change something I do this week?",
+      "What would I want to have done before the Day when even the mountains are shaken loose?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কোন জিনিসটাকে আমি পাহাড় ভাবি, এত মজবুত যে তা ভেঙে পড়ার কথা কখনো কল্পনাও করিনি?",
+      "সেদিন পাহাড় যদি আলগা পশমের মতো হয়ে যায়, তবে দুনিয়ার কোন নিশ্চয়তাগুলো আমার আরও আলগা করে ধরা দরকার?",
+      "গুনাহের কোন বোঝা আজও আমি বয়ে বেড়াচ্ছি, যা তওবা করে এখনো নামিয়ে রাখিনি?",
+      "আখিরাতের দিনের কোনো আয়াত পড়লে আমি কি শুধু তার ছবিতেই থেমে যাই, নাকি এ সপ্তাহের কোনো আমল তাতে বদলায়?",
+      "যেদিন পাহাড়ও নড়ে আলগা হয়ে যাবে, তার আগে কোন কাজটা আমি করে রাখতে চাইব?"
+    ],
+    "lessonEn": "On that Day the mountains will be like loose wool; lean on nothing in this world as if it cannot move, and set down your sins through repentance now.",
+    "lessonBn": "সেদিন পাহাড়গুলো আলগা পশমের মতো হয়ে যাবে। দুনিয়ার কোনো কিছুর উপর এমনভাবে ভর দেবেন না, যেন তা কখনো নড়বে না, আর এখনই তওবা করে গুনাহের বোঝা নামিয়ে রাখুন।"
   }
 };
 

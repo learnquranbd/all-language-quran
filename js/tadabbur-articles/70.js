@@ -599,6 +599,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Beneath the Sky",
+          "bn": "আকাশের নিচে তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-takunu al-jibalu ka-l-'ihn: and the mountains will be like 'ihn. The verse is three Arabic words, joined by its opening wa to the verse before it. 70:8 has set the scene on the Day the sky will be like al-muhl, and this verse adds the mountains to that same Day. The Muyassar explains the two verses together as one sentence. Ibn Kathir's abridged English heads the passage Terrors of the Day of Judgement, and opens it by restating that the torment will befall the disbelievers.",
+            "bn": "ওয়া তাকূনুল জিবালু কাল-ইহন: আর পাহাড়গুলো হবে ইহনের মতো। আয়াতটি আরবিতে মাত্র তিনটি শব্দের। শুরুর ওয়া অক্ষরটি একে আগের আয়াতের সঙ্গে জুড়ে দিয়েছে। ৭০:৮ আয়াত দৃশ্যটা শুরু করেছে সেই দিন দিয়ে, যেদিন আকাশ হবে আল-মুহলের মতো। এ আয়াত সেই একই দিনে পাহাড়কে যোগ করে। মুয়াসসার দুটি আয়াতকে একটি বাক্য ধরে একসঙ্গে ব্যাখ্যা করেছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ অংশের শিরোনাম দিয়েছে কিয়ামতের দিনের বিভীষিকা। আলোচনা শুরু হয় আগের কথাটা আবার মনে করিয়ে দিয়ে: শাস্তি কাফিরদের উপর আসবেই।"
+          },
+          {
+            "en": "The verse has a near twin. Ibn Kathir sets beside it 101:5, and the two are almost word for word the same: wa-takunu al-jibalu ka-l-'ihni al-manfush, and the mountains will be like carded wool. Surah al-Qari'ah adds one word, al-manfush, and several of the commentators below bring that word into their gloss of this shorter verse. What follows here is about the mountains alone. The sky's simile belongs to 70:8, and the friend who does not ask after his friend belongs to 70:10.",
+            "bn": "আয়াতটির প্রায় হুবহু একটি জোড়া আছে। ইবন কাসীর এর পাশে রাখেন ১০১:৫ আয়াত। দুটির শব্দ প্রায় এক: ওয়া তাকূনুল জিবালু কাল-ইহনিল মানফূশ, আর পাহাড়গুলো হবে ধুনা পশমের মতো। সূরা আল-কারিআ শুধু একটা শব্দ বেশি বলেছে, আল-মানফূশ। নিচে যেসব তাফসীরকারের কথা আসবে, তাঁদের কয়েকজন এই ছোট আয়াতের ব্যাখ্যাতেও শব্দটা টেনে এনেছেন। এ লেখা শুধু পাহাড় নিয়ে। আকাশের উপমার আলোচনা ৭০:৮ আয়াতে, আর বন্ধু যে বন্ধুর খবর নেবে না, সে কথা ৭০:১০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wool Pulled Loose",
+          "bn": "টেনে আলগা করা পশম"
+        },
+        "p": [
+          {
+            "en": "The plainest gloss of 'ihn is wool that has been fluffed. Ibn Kathir explains the phrase as ka-l-suf al-manfush, like fluffed wool, and names three early authorities who said so: Mujahid, Qatadah and as-Suddi. Al-Baghawi reports the same from Muqatil, in the same words: like fluffed wool. As-Sa'di gives it in his own voice without naming anyone: 'ihn is al-suf al-manfush. On this reading the mountains become wool already loosened and spread apart, not a packed bale but a handful pulled open.",
+            "bn": "ইহনের সবচেয়ে সরল ব্যাখ্যা হলো ধুনা পশম। ইবন কাসীর কথাটির ব্যাখ্যা দেন কাস-সূফিল মানফূশ, অর্থাৎ ধুনা পশমের মতো। সঙ্গে তিনজন প্রথম যুগের আলিমের নাম বলেন, যাঁরা এ কথা বলেছেন: মুজাহিদ, কাতাদা ও সুদ্দী। বাগাভী একই কথা আনেন মুকাতিল থেকে, হুবহু একই শব্দে: ধুনা পশমের মতো। সা'দী কারও নাম না নিয়ে নিজের ভাষায় বলেন: ইহন হলো আস-সূফুল মানফূশ। এ ব্যাখ্যায় পাহাড় হয়ে যাবে এমন পশম, যা আগেই আলগা করে ছড়িয়ে দেওয়া হয়েছে। ঠাসা গাঁটরি নয়, টেনে খুলে ফেলা এক মুঠো পশম।"
+          },
+          {
+            "en": "At-Tabari's comment is shorter still. He glosses the verse as and the mountains will be like wool, al-suf, with no further qualifier, and says that the people of interpretation said much the same. He then gives the gloss with his own chains from Mujahid, through Ibn Abi Najih, and from Qatadah, through Ma'mar: ka-l-'ihn, like wool. In at-Tabari's reports those two early authorities say simply wool, while Ibn Kathir names them for fluffed wool.",
+            "bn": "তাবারীর ব্যাখ্যা আরও সংক্ষিপ্ত। তিনি আয়াতের অর্থ বলেন, আর পাহাড়গুলো হবে পশমের মতো, আস-সূফ। এর সঙ্গে আর কোনো বিশেষণ জোড়েন না। বলেন, তাফসীরের আলিমেরাও প্রায় এ কথাই বলেছেন। তারপর নিজের সনদে কথাটা আনেন মুজাহিদ থেকে, ইবন আবী নাজীহের সূত্রে, আর কাতাদা থেকে, মা'মারের সূত্রে: কাল-ইহন, অর্থাৎ পশমের মতো। তাবারীর বর্ণনায় এই দুই প্রথম যুগের আলিম শুধু পশম বলেছেন। ইবন কাসীর আবার তাঁদের নাম আনেন ধুনা পশমের ব্যাখ্যার পক্ষে।"
+          },
+          {
+            "en": "The abridged English of Ibn Kathir renders the gloss as fluffed wool and the parallel at 101:5 as carded wool; the English translation shown with 101:5 in this app gives wool, fluffed up. Whichever English word is chosen, the picture is of fibres drawn apart, light enough to lift. The word manfush itself is not in 70:9. Glossing this verse with it reads the shorter verse alongside the longer one in al-Qari'ah, the link that Ibn Kathir makes explicit when he cites 101:5.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই ব্যাখ্যাকে বলে ফ্লাফড উল, আর ১০১:৫ আয়াতের অনুবাদে বলে কার্ডেড উল। এই অ্যাপে ১০১:৫ আয়াতের সঙ্গে যে ইংরেজি অনুবাদ দেখানো হয়, তাতেও আছে ফুলিয়ে তোলা পশম। যে শব্দই বেছে নেওয়া হোক, ছবি একটাই: আঁশগুলো টেনে আলাদা করা, এত হালকা যে তুলে ধরা যায়। মানফূশ শব্দটা কিন্তু ৭০:৯ আয়াতে নেই। এ আয়াতের ব্যাখ্যায় শব্দটা আনা মানে ছোট আয়াতটিকে আল-কারিআর বড় আয়াতের পাশে রেখে পড়া। ১০১:৫ উল্লেখ করে ইবন কাসীর এ যোগসূত্রটাই স্পষ্ট করে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only Wool That Took Colour",
+          "bn": "শুধু রং ধরা পশম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi open with a different gloss: ka-l-suf al-masbugh, like dyed wool. Both add the same note on the word, almost in the same phrasing: wool is not called 'ihn unless it has been dyed. On this reading the word is narrower than wool in general. It names one particular kind, wool that has taken colour, and the simile carries that colour with it into the picture of the mountains on that Day.",
+            "bn": "কুরতুবী ও বাগাভী শুরু করেন ভিন্ন এক ব্যাখ্যা দিয়ে: কাস-সূফিল মাসবূগ, অর্থাৎ রং করা পশমের মতো। দুজনেই শব্দটা নিয়ে একই মন্তব্য যোগ করেন, প্রায় একই ভাষায়: পশমে রং না দিলে তাকে ইহন বলা হয় না। এ ব্যাখ্যায় শব্দটির পরিধি সাধারণ পশমের চেয়ে ছোট। ইহন তখন বিশেষ এক ধরনের পশমের নাম, যে পশম রং ধরেছে। ফলে সেদিনের পাহাড়ের ছবিতে উপমাটা সেই রংও সঙ্গে নিয়ে আসে।"
+          },
+          {
+            "en": "The Muyassar does not choose between the two glosses but folds them together. Explaining 70:8 and 70:9 as one sentence, it says the mountains will be like dyed, fluffed wool that the wind has scattered. That adds something neither gloss states on its own, the wind. The wool is not only coloured and loosened, it is carried off. The Muyassar names no authority for this combined wording, and it does not say that it is preferring one gloss over the other.",
+            "bn": "মুয়াসসার দুটি ব্যাখ্যার কোনোটা বেছে নেয়নি, বরং দুটোকে এক করে দিয়েছে। ৭০:৮ ও ৭০:৯ আয়াতকে এক বাক্য ধরে সে বলে, পাহাড়গুলো হবে রং করা ধুনা পশমের মতো, যা বাতাস উড়িয়ে ছড়িয়ে দিয়েছে। এতে এমন একটা জিনিস যোগ হলো, যা আলাদাভাবে কোনো ব্যাখ্যাতেই নেই: বাতাস। পশম শুধু রঙিন আর আলগাই নয়, বাতাসে উড়েও যায়। এই মেলানো ভাষ্যের পক্ষে মুয়াসসার কারও নাম বলেনি। একটি ব্যাখ্যাকে অন্যটির উপর প্রাধান্য দিচ্ছে, এমন কথাও বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Red Wool, the Weakest Kind",
+          "bn": "লাল পশম, সবচেয়ে দুর্বল"
+        },
+        "p": [
+          {
+            "en": "A third gloss comes from al-Hasan, reported in both al-Qurtubi and al-Baghawi: the mountains will be like red wool, and red wool is the weakest of wool. Here the colour is not decoration. Al-Hasan joins it to a judgement about strength, so that the simile names the feeblest thing of its kind. The mountains, the least yielding thing a person sees on land, are likened to the least resistant wool there is.",
+            "bn": "তৃতীয় ব্যাখ্যাটি হাসানের। কুরতুবী ও বাগাভী দুজনেই তা এনেছেন: পাহাড়গুলো হবে লাল পশমের মতো, আর লাল পশম সব পশমের মধ্যে সবচেয়ে দুর্বল। এখানে রংটা শুধু সাজসজ্জা নয়। হাসান রঙের সঙ্গে শক্তির একটা বিচার জুড়ে দেন। ফলে উপমাটা তার জাতের সবচেয়ে দুর্বল জিনিসটার নাম নেয়। মানুষ মাটির উপর যা দেখে, তার মধ্যে পাহাড়ই সবচেয়ে অনড়। সেই পাহাড়কে তুলনা করা হলো সবচেয়ে কম টেকসই পশমের সঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi follows al-Hasan's gloss with an example of the word's use from the poet Zuhayr: as if the scraps of 'ihn, at every halt where they alighted, were seeds of al-fana not yet crushed (our translation). He then explains two of its words. Al-futat means the pieces, and al-'ihn is red wool, its singular 'ihna. In the line, the wool lies in scattered bits from one halting place to the next, which is close to the loosened picture the verse draws.",
+            "bn": "হাসানের ব্যাখ্যার পরেই কুরতুবী কবি যুহাইরের একটি পঙ্‌ক্তি আনেন, শব্দটা কীভাবে ব্যবহৃত হয় তার নমুনা হিসেবে: তারা যে মনজিলেই নেমেছে, সেখানে ইহনের টুকরোগুলো যেন আল-ফানার আস্ত দানা, এখনো পিষে যায়নি (আমাদের অনুবাদ)। এরপর তিনি পঙ্‌ক্তির দুটি শব্দ খুলে বলেন। আল-ফুতাত মানে টুকরোগুলো, আর আল-ইহন মানে লাল পশম, যার একবচন ইহনা। পঙ্‌ক্তিতে পশম পড়ে আছে ছেঁড়া টুকরো হয়ে, এক মনজিল থেকে আরেক মনজিলে। আয়াত যে আলগা হয়ে যাওয়ার ছবি আঁকে, তার সঙ্গে এর মিল আছে।"
+          },
+          {
+            "en": "Al-Qurtubi then reports a fourth gloss with the words it is said: al-'ihn is wool of many colours, and the mountains are likened to it in taking on colours. This reading looks at the mountains' appearance, not at the softness of the wool. Al-Qurtubi attaches no name to it and gives it no ranking against the others. He lists it, and then moves straight on to the meaning he draws from the simile as a whole.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি জুড়ে চতুর্থ একটি ব্যাখ্যা আনেন: আল-ইহন হলো নানা রঙের পশম, আর নানা রং ধারণ করায় পাহাড়কে তার সঙ্গে তুলনা করা হয়েছে। এ ব্যাখ্যার নজর পাহাড়ের চেহারার দিকে, পশমের নরম হওয়ার দিকে নয়। কুরতুবী এর সঙ্গে কারও নাম জোড়েননি। অন্য ব্যাখ্যাগুলোর তুলনায় এর কোনো মানও ঠিক করে দেননি। শুধু উল্লেখ করেছেন, তারপর সরাসরি চলে গেছেন গোটা উপমা থেকে তিনি যে অর্থ বের করেন, সেখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glosses Kept Side by Side",
+          "bn": "পাশাপাশি রাখা ব্যাখ্যাগুলো"
+        },
+        "p": [
+          {
+            "en": "Set out together, the sources divide this way. Plain wool: at-Tabari, with Mujahid and Qatadah in his chains. Fluffed wool: Ibn Kathir, from Mujahid, Qatadah and as-Suddi; al-Baghawi, from Muqatil; and as-Sa'di. Dyed wool, with the note that only dyed wool is called 'ihn: al-Qurtubi and al-Baghawi. Red wool, the weakest of wool: al-Hasan, in both al-Qurtubi and al-Baghawi. Wool of many colours: al-Qurtubi's unnamed report. The Muyassar joins dyed and fluffed, and adds the wind that scatters it.",
+            "bn": "সূত্রগুলো একসঙ্গে সাজালে ভাগটা এমন দাঁড়ায়। শুধু পশম: তাবারী, তাঁর সনদে মুজাহিদ ও কাতাদা। ধুনা পশম: ইবন কাসীর, মুজাহিদ, কাতাদা ও সুদ্দী থেকে; বাগাভী, মুকাতিল থেকে; আর সা'দী। রং করা পশম, সঙ্গে এই মন্তব্য যে রং করা পশমকেই শুধু ইহন বলা হয়: কুরতুবী ও বাগাভী। লাল পশম, যা সবচেয়ে দুর্বল পশম: হাসান, কুরতুবী ও বাগাভী দুজনের বর্ণনাতেই। নানা রঙের পশম: কুরতুবীর আনা নামহীন বর্ণনা। মুয়াসসার রং করা আর ধুনা পশমকে এক করেছে, সঙ্গে যোগ করেছে সেই বাতাস, যা পশম ছড়িয়ে দেয়।"
+          },
+          {
+            "en": "None of the commentaries consulted here declares one gloss right and the others wrong. Al-Qurtubi and al-Baghawi lead with dyed wool and then report the rest; Ibn Kathir and as-Sa'di give only fluffed wool, and at-Tabari only wool. Some of the glosses can sit together, as the Muyassar shows, while the claim that the word is used only of dyed wool describes it more narrowly than the plain gloss of fluffed wool does. This article leaves the readings where the commentators leave them.",
+            "bn": "এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই একটা ব্যাখ্যাকে ঠিক আর বাকিগুলোকে ভুল বলেনি। কুরতুবী ও বাগাভী আগে রং করা পশমের কথা বলেন, তারপর বাকিগুলো উল্লেখ করেন। ইবন কাসীর ও সা'দী শুধু ধুনা পশমের কথাই বলেন, আর তাবারী শুধু পশমের কথা। মুয়াসসার দেখিয়েছে, কিছু ব্যাখ্যা একসঙ্গে মেলানো যায়। তবে শব্দটা শুধু রং করা পশমের বেলায় বলা হয়, এই দাবি ধুনা পশমের সরল ব্যাখ্যার চেয়ে শব্দটাকে সরু করে দেখে। তাফসীরকারেরা ব্যাখ্যাগুলো যেখানে রেখে গেছেন, এ লেখাও সেগুলো সেখানেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Softened After Their Hardness",
+          "bn": "কঠিনতার পরে কোমল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not stop at the word. Having listed the glosses, he states the meaning of the simile in one sentence: the mountains will soften after their hardness, and come apart after being gathered together. That is the point the image carries whichever kind of wool is meant. A mountain is a mass held together as one; wool, above all wool pulled loose, is fibres barely holding to each other. The verse moves the mountains from the first state to the second.",
+            "bn": "কুরতুবী শুধু শব্দের ব্যাখ্যায় থেমে থাকেন না। ব্যাখ্যাগুলো উল্লেখ করার পর একটি বাক্যে উপমার অর্থটা বলে দেন: কঠিন থাকার পরে পাহাড়গুলো নরম হয়ে যাবে, আর একত্রে জমাট থাকার পরে ছড়িয়ে আলাদা হয়ে পড়বে। যে ধরনের পশমই বোঝানো হোক, ছবিটা এই কথাই বলে। পাহাড় এক জমাট স্তূপ। পশম, বিশেষ করে টেনে আলগা করা পশম, এমন সব আঁশ যারা একে অন্যকে কোনোরকমে ধরে আছে। আয়াতটি পাহাড়কে প্রথম অবস্থা থেকে দ্বিতীয় অবস্থায় নিয়ে যায়।"
+          },
+          {
+            "en": "Read with the verse before it, the scene now has two parts: above, the sky that will be like al-muhl, discussed under 70:8; below, the mountains loosened. Al-Hasan's gloss sharpens the contrast, setting the weakest of wool against the firmest of things. The commentators do not go on to say how the change will come about, and nothing in the texts consulted here describes it in the language of rock or force. The verse shows the result, not a mechanism.",
+            "bn": "আগের আয়াতের সঙ্গে মিলিয়ে পড়লে দৃশ্যের দুটি ভাগ দাঁড়ায়। উপরে আকাশ, যা হবে আল-মুহলের মতো, যার আলোচনা ৭০:৮ আয়াতে। নিচে পাহাড়, যা আলগা হয়ে গেছে। হাসানের ব্যাখ্যা বৈপরীত্যটাকে আরও তীক্ষ্ণ করে: সবচেয়ে মজবুত জিনিসের সামনে সবচেয়ে দুর্বল পশম। পরিবর্তনটা কীভাবে ঘটবে, তাফসীরকারেরা সে কথায় যান না। এখানে দেখা কোনো লেখাই পাথর বা শক্তির ভাষায় তা বর্ণনা করে না। আয়াত দেখায় পরিণতি, কৌশল নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sand, Then Wool, Then Dust",
+          "bn": "বালু, তারপর পশম, তারপর ধুলো"
+        },
+        "p": [
+          {
+            "en": "Some commentators place the wool inside a sequence. Al-Qurtubi reports, with it is said: the first change in the mountains is that they become raml mahil, sand poured loose; then 'ihn manfush, fluffed wool; then haba' munbath, scattered dust. Al-Baghawi gives the same sequence, ending with haba' manthur, dust strewn about. In his text it follows straight after al-Hasan's gloss of red wool, and the wording does not make clear whether it continues al-Hasan's words or is al-Baghawi's own.",
+            "bn": "কোনো কোনো তাফসীরকার পশমকে একটা ধারাবাহিকতার ভেতরে রাখেন। কুরতুবী 'বলা হয়' কথাটি জুড়ে আনেন: পাহাড়ের প্রথম পরিবর্তন হলো, তা হয়ে যায় রামল মাহীল, ঝুরঝুরে গড়িয়ে পড়া বালু। তারপর ইহন মানফূশ, ধুনা পশম। তারপর হাবা মুনবাস, ছড়ানো ধুলো। বাগাভীও একই ধারা দেন, শুধু শেষে বলেন হাবা মানসূর, বিক্ষিপ্ত ধুলো। তাঁর লেখায় কথাটা আসে লাল পশম নিয়ে হাসানের ব্যাখ্যার ঠিক পরেই। এটা কি হাসানেরই কথার বাকি অংশ, নাকি বাগাভীর নিজের কথা, ভাষা থেকে তা পরিষ্কার হয় না।"
+          },
+          {
+            "en": "As-Sa'di, after glossing 'ihn as fluffed wool, adds the last stage in his own voice: after that the mountains will be haba' manthur, scattered dust, and they will fade away. On this sequence the wool of 70:9 is a middle point, not the end. The mountains have already given up their solidity, and they have not yet gone altogether. Read this way, the verse catches them in between, loosened but still there to be seen.",
+            "bn": "সা'দী ইহনের ব্যাখ্যা ধুনা পশম দিয়ে করার পর নিজের ভাষায় শেষ ধাপটা যোগ করেন: এরপর পাহাড়গুলো হবে হাবা মানসূর, বিক্ষিপ্ত ধুলো, আর মিলিয়ে যাবে। এ ধারাবাহিকতায় ৭০:৯ আয়াতের পশম মাঝের একটা ধাপ, শেষ ধাপ নয়। পাহাড় তখন তার জমাট ভাব হারিয়ে ফেলেছে, কিন্তু পুরোপুরি মিলিয়ে যায়নি। এভাবে পড়লে আয়াতটি পাহাড়কে ধরে মাঝপথে, যখন তা আলগা হয়ে গেছে, তবু চোখে দেখা যায়।"
+          },
+          {
+            "en": "Each step of that sequence uses words the Qur'an itself uses of the mountains. 73:14 says the mountains will become kathiban mahila, a heap of sand pouring down. 101:5 has al-'ihn al-manfush. 56:5 and 56:6 say the mountains will be crumbled and become haba'an munbaththa, dust dispersing. The passages consulted here do not cite these verses for the sequence; the shared wording is simply there in the Qur'an's own text, for a reader to notice.",
+            "bn": "এ ধারার প্রতিটি ধাপে এমন শব্দ আছে, যা কুরআন নিজেই পাহাড়ের বেলায় ব্যবহার করেছে। ৭৩:১৪ আয়াত বলে, পাহাড়গুলো হবে কাসীবান মাহীলা, গড়িয়ে পড়া বালুর স্তূপ। ১০১:৫ আয়াতে আছে আল-ইহনুল মানফূশ। ৫৬:৫ ও ৫৬:৬ আয়াত বলে, পাহাড়গুলো চূর্ণ-বিচূর্ণ হয়ে হাবাআন মুনবাসসা, বিক্ষিপ্ত ধুলো হয়ে যাবে। এখানে দেখা তাফসীরের অংশগুলো এই ধারার পক্ষে এ আয়াতগুলো উল্লেখ করেনি। শব্দের মিলটা শুধু কুরআনের নিজের পাঠেই আছে, পাঠক চাইলে খেয়াল করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Servant Already Weighed Down",
+          "bn": "আগে থেকেই ভারাক্রান্ত বান্দা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the picture towards the reader. If such agitation and upheaval comes upon these great, hard bodies, he asks, then what do you think of the weak servant whose back is already weighed down with sins and burdens? His question takes the mountains as a measure. They carry no sins, and still they are loosened like wool. The question leaves the reader to finish the thought about a person who does carry them.",
+            "bn": "সা'দী ছবিটাকে পাঠকের দিকে ঘুরিয়ে দেন। তিনি প্রশ্ন করেন: এই বিশাল, কঠিন সৃষ্টিগুলোর উপরই যদি এমন অস্থিরতা আর আলোড়ন নেমে আসে, তবে সেই দুর্বল বান্দার কথা কী ভাবো, গুনাহ আর বোঝার ভারে যার পিঠ আগে থেকেই নুয়ে আছে? তাঁর প্রশ্ন পাহাড়কে মাপকাঠি বানায়। পাহাড়ের কোনো গুনাহ নেই, তবু তা পশমের মতো আলগা হয়ে যায়। যে মানুষ সত্যিই গুনাহের বোঝা বয়ে বেড়ায়, তার কথা প্রশ্নটা পাঠকের নিজের ভাবনার উপর ছেড়ে দেয়।"
+          },
+          {
+            "en": "As-Sa'di does not answer his own question in the passage; he leaves it standing. It is also the direction the surah takes next. 70:10 turns from the mountains to people: no close friend will ask after a close friend. That verse has its own commentary, and here it is enough to notice the order. The surah describes the sky and the mountains first, and only then the people standing among them, each taken up with his own state.",
+            "bn": "এ অংশে সা'দী নিজের প্রশ্নের জবাব দেন না, প্রশ্নটা ঝুলিয়ে রাখেন। সূরাও পরের আয়াতে এই দিকেই এগোয়। ৭০:১০ আয়াত পাহাড় থেকে মানুষের দিকে ফেরে: কোনো অন্তরঙ্গ বন্ধু তার অন্তরঙ্গ বন্ধুর খবর নেবে না। সে আয়াতের নিজস্ব আলোচনা আছে। এখানে শুধু ক্রমটা খেয়াল করাই যথেষ্ট। সূরা আগে আকাশ আর পাহাড়ের বর্ণনা দেয়, তারপর আসে তাদের মাঝে দাঁড়ানো মানুষের কথা, যারা প্রত্যেকে নিজের অবস্থা নিয়েই ব্যস্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hadith, No Mechanism",
+          "bn": "হাদীস নেই, কৌশলের বর্ণনাও নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted here attaches a hadith of the Prophet ﷺ to this verse, and they give no occasion of revelation for it; it sits within the answer to the questioner of 70:1. The early reports on the word are short glosses from Mujahid, Qatadah, as-Suddi, Muqatil and al-Hasan, not narrations from the Prophet ﷺ. Nor do the commentaries explain the change in the mountains in the terms of geology, and the article does not supply it.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি। আয়াত নাজিলের কোনো প্রেক্ষাপটও তারা বলেনি। আয়াতটি ৭০:১ আয়াতের প্রশ্নকারীকে দেওয়া জবাবেরই অংশ। শব্দটি নিয়ে প্রথম যুগের যেসব বর্ণনা আছে, সেগুলো মুজাহিদ, কাতাদা, সুদ্দী, মুকাতিল ও হাসানের সংক্ষিপ্ত ব্যাখ্যা, নবী ﷺ থেকে বর্ণিত কোনো কথা নয়। পাহাড়ের এ পরিবর্তনকে তাফসীরকারেরা ভূতত্ত্বের ভাষায় ব্যাখ্যা করেননি, এ লেখাও সে ফাঁক পূরণ করতে যায়নি।"
+          },
+          {
+            "en": "What the verse leaves is a simple measure. The mountains are the picture of what lasts. On that Day they will be like wool, whether fluffed, dyed, red or many-coloured, and in every reading loosened and light. The questioner of 70:1 asked for the Day to come. The verse answers by showing what it will do to the firmest things on earth, and as-Sa'di's question brings it home: if the mountains cannot hold, the time to set down our burdens is before that Day.",
+            "bn": "আয়াতটি যা রেখে যায়, তা এক সহজ মাপকাঠি। স্থায়িত্বের ছবি বলতে মানুষ পাহাড়ই বোঝে। সেদিন সেই পাহাড় হবে পশমের মতো, তা ধুনা হোক, রং করা হোক, লাল হোক বা নানা রঙের। প্রতিটি ব্যাখ্যাতেই তা আলগা আর হালকা। ৭০:১ আয়াতের প্রশ্নকারী চেয়েছিল দিনটা এসে পড়ুক। আয়াত জবাব দেয় দেখিয়ে যে পৃথিবীর সবচেয়ে মজবুত জিনিসগুলোর কী দশা সেদিন হবে। সা'দীর প্রশ্ন কথাটাকে পাঠকের ঘরে পৌঁছে দেয়: পাহাড়ই যদি টিকতে না পারে, তবে বোঝা নামানোর সময় সেই দিনের আগেই।"
+          }
+        ]
+      }
+    ]
+  },
   "70:11": {
     "sections": [
       {
