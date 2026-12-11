@@ -147,6 +147,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "107:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Evidence Arrives in Four Words",
+          "bn": "চার শব্দে এল প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Fa-dhalika lladhi yadu''u l-yatim: for that is the one who drives away the orphan. Four Arabic words answer the question that opened Surat al-Ma'un. 107:1 asked the listener to look at the one who denies the Recompense, and said nothing yet about him. Now the description comes, and it is not a belief he states or an argument he makes. It is one movement of the hand against a child. The particle fa joins the two verses, and the pointing word dhalika, that one, turns the eye back to the man already set before the listener.",
+            "bn": "ফাযালিকাল্লাযী ইয়াদু'উল ইয়াতীম: সে তো সেই লোক, যে ইয়াতীমকে ধাক্কা দিয়ে সরিয়ে দেয়। সূরা আল-মাঊন যে প্রশ্ন দিয়ে শুরু হয়েছিল, তার জবাব দেয় এই চারটি আরবি শব্দ। ১০৭:১ শ্রোতাকে বলেছিল কর্মফল অস্বীকারকারীর দিকে তাকাতে, কিন্তু লোকটি সম্পর্কে তখনও কিছু বলেনি। এবার তার পরিচয় আসে। সেটা তার মুখের কোনো বিশ্বাস নয়, কোনো যুক্তিও নয়। একটি শিশুর বিরুদ্ধে হাতের একটা নড়াচড়া, ব্যস। 'ফা' অব্যয়টি দুই আয়াতকে জুড়ে দেয়। আর ইশারাবাচক 'যালিকা', মানে ওই লোকটি, দৃষ্টিকে ফিরিয়ে নেয় সেই মানুষের দিকে, যাকে আগেই শ্রোতার সামনে দাঁড় করানো হয়েছে।"
+          },
+          {
+            "en": "At-Tabari spells out the link in his opening sentence. So this one who denies the Recompense, he writes, is the one who pushes the orphan away from his right and wrongs him. In his reading the man of the first verse and the man of the second are one person, seen first through what he denies and then through what he does. The surah does not ask the reader to inspect anyone's creed. It hands over a deed, and lets the deed speak for what lies beneath it.",
+            "bn": "তাবারী তাঁর প্রথম বাক্যেই সম্পর্কটা খুলে বলেন। তিনি লেখেন, কর্মফল অস্বীকারকারী এই লোকটিই সে, যে ইয়াতীমকে তার হক থেকে ঠেলে সরিয়ে দেয় আর তার ওপর জুলুম করে। তাঁর পাঠে প্রথম আয়াতের মানুষ আর দ্বিতীয় আয়াতের মানুষ একই জন। প্রথমে তাকে দেখা যায় সে কী অস্বীকার করে তা দিয়ে, তারপর সে কী করে তা দিয়ে। সূরাটি পাঠককে কারও আকিদা যাচাই করতে বলে না। হাতে তুলে দেয় একটা কাজ, আর সেই কাজকেই বলতে দেয় ভেতরে কী আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb With a Shove",
+          "bn": "যে ক্রিয়ায় ধাক্কা আছে"
+        },
+        "p": [
+          {
+            "en": "The verb is da'', with its final consonant doubled. Sufyan, in at-Tabari's report, glosses it with the plainest word: yadfa'uhu, he pushes him. At-Tabari adds how the Arabs used it. A speaker says da'a'tu fulanan 'an haqqihi, fa-ana ad'u'uhu da''an: I pushed so-and-so away from his right, I push him, a pushing. The example he chooses is worth noticing. His specimen sentence is not about a body shoved through a doorway, but about a person shoved away from what is owed to him.",
+            "bn": "ক্রিয়াটি দা'', শেষ ব্যঞ্জনটি দ্বিত্ব। তাবারীর আনা বর্ণনায় সুফিয়ান এর অর্থ দেন সবচেয়ে সহজ শব্দে: ইয়াদফা'উহু, সে তাকে ঠেলে দেয়। তাবারী সঙ্গে জুড়ে দেন আরবরা শব্দটি কীভাবে বলত। বলা হয়: দা'আ'তু ফুলানান আন হাক্কিহী, ফা-আনা আদু'উহু দা''আন। অর্থাৎ আমি অমুককে তার হক থেকে ঠেলে সরিয়েছি, আমি তাকে ঠেলি, এক ঠেলা। তাঁর বাছাই করা উদাহরণটা খেয়াল করার মতো। নমুনা বাক্যে দরজা দিয়ে কারও শরীর ঠেলে বের করার কথা নেই। আছে এমন এক মানুষের কথা, যাকে তার পাওনা থেকে ঠেলে সরানো হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same plain sense, yadu'' meaning yadfa', and points to another place where the verb appears: 52:13, the Day they are thrust towards the fire of Hell with a thrust. He notes that he has already discussed the word there. The article on 52:13 follows the verb through that verse, and it need not be repeated here. It is enough to see that the Qur'an uses this one word both for the end of the deniers and for a denier's treatment of an orphan.",
+            "bn": "কুরতুবীও একই সরল অর্থ দেন: ইয়াদু'উ মানে ইয়াদফা'উ, ঠেলে দেয়। সঙ্গে দেখিয়ে দেন ক্রিয়াটির আরেকটি জায়গা, ৫২:১৩ আয়াত: যেদিন তাদের ধাক্কাতে ধাক্কাতে জাহান্নামের আগুনের দিকে নেওয়া হবে। তিনি জানিয়ে দেন, শব্দটি নিয়ে সেখানে আগেই আলোচনা হয়েছে। ৫২:১৩ আয়াতের প্রবন্ধে সে আয়াতের ভেতর দিয়ে ক্রিয়াটির পথ ধরা হয়েছে, এখানে তা আর দোহরানোর দরকার নেই। এটুকু দেখাই যথেষ্ট: অস্বীকারকারীদের পরিণাম বোঝাতে আর ইয়াতীমের সঙ্গে এক অস্বীকারকারীর আচরণ বোঝাতে কুরআন একই শব্দ ব্যবহার করেছে।"
+          },
+          {
+            "en": "Other commentators put the force into words. Al-Baghawi defines ad-da'' as pushing with violence and jafwa, a rough harshness. The Muyassar says the man pushes the orphan bi-'unf wa shidda, with violence and severity, and as-Sa'di uses the same pair. None of them pictures a polite refusal or a door gently closed. The verb carries a shove, and the commentators keep the shove in it, so that the reader cannot shrink the deed into a small lapse of manners.",
+            "bn": "অন্য তাফসীরকারেরা এই জোরটাকে ভাষায় ধরেন। বাগাভী দা''-এর সংজ্ঞা দেন: সহিংসতা আর জাফওয়া, অর্থাৎ রূঢ় কঠোরতা নিয়ে ঠেলে দেওয়া। মুয়াসসার বলে, লোকটি ইয়াতীমকে ঠেলে বি-উনফ ওয়া শিদ্দাহ, মানে জোর খাটিয়ে আর কঠোরভাবে। সা'দীও এই দুটি শব্দই ব্যবহার করেন। তাঁদের কারও ছবিতে ভদ্রভাবে না বলা নেই, আস্তে করে দরজা বন্ধ করাও নেই। ক্রিয়াটির ভেতরে ধাক্কা আছে, আর তাফসীরকারেরা ধাক্কাটা ধরে রাখেন। ফলে পাঠক কাজটিকে ছোট্ট এক অভদ্রতা বলে হালকা করে দেখতে পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pushed Away From His Due",
+          "bn": "নিজের পাওনা থেকে হটানো"
+        },
+        "p": [
+          {
+            "en": "What exactly is pushed away? At-Tabari brings the early readings with their chains. From Ibn 'Abbas (RA), through a family chain that begins with Muhammad ibn Sa'd, he reports: he pushes away the orphan's right. Al-Qurtubi has ad-Dahhak reporting from Ibn 'Abbas in similar terms: he pushes him away from his right. In this reading the shove is aimed less at the child's body than at what belongs to him, a share or a claim that someone stronger is holding back.",
+            "bn": "ঠিক কী ঠেলে সরানো হয়? তাবারী প্রথম যুগের ব্যাখ্যাগুলো সনদসহ আনেন। মুহাম্মাদ ইবন সা'দ থেকে শুরু হওয়া এক পারিবারিক সনদে তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: সে ইয়াতীমের হক ঠেলে সরিয়ে দেয়। কুরতুবীর কাছে দাহহাক ইবন আব্বাস থেকে প্রায় একই কথা বর্ণনা করেন: সে তাকে তার হক থেকে ঠেলে সরায়। এই পাঠে ধাক্কাটা শিশুর শরীরের চেয়ে বেশি পড়ে তার পাওনার ওপর। সেটা হতে পারে কোনো অংশ, কোনো দাবি, যা আরও শক্তিশালী কেউ আটকে রেখেছে।"
+          },
+          {
+            "en": "Mujahid, in two chains that at-Tabari gives through Ibn Abi Najih, says: he pushes the orphan away and does not feed him. Here the right is concrete and daily, a meal. Qatada, also in two chains, says: he subdues him and wrongs him. Ad-Dahhak, speaking in his own name, says only: he subdues him. Sufyan, as already seen, keeps to the bare verb, he pushes him. Each early reader weights the word a little differently, towards the share, the meal or the domination.",
+            "bn": "তাবারী ইবন আবী নাজীহের মাধ্যমে দুই সনদে মুজাহিদের কথা আনেন: সে ইয়াতীমকে ঠেলে সরায় আর তাকে খেতে দেয় না। এখানে হকটা একেবারে চোখে দেখা যায়, রোজকার এক বেলার খাবার। কাতাদাও দুই সনদে বলেন: সে তাকে দাবিয়ে রাখে আর তার ওপর জুলুম করে। দাহহাক নিজের পক্ষ থেকে শুধু বলেন: সে তাকে দাবিয়ে রাখে। আর সুফিয়ান, যেমন আগেই দেখা গেল, ক্রিয়াটির মূল অর্থেই থাকেন: সে তাকে ঠেলে দেয়। প্রথম যুগের প্রত্যেকে শব্দটির ভার একটু আলাদা দিকে দেন। কেউ পাওনা অংশের দিকে, কেউ খাবারের দিকে, কেউ দমিয়ে রাখার দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi, after setting the Ibn 'Abbas report beside Qatada's, adds three words: wal-ma'na mutaqarib, the meaning is close. He does not treat the readings as a dispute to be settled, and the reader need not either. At-Tabari folds them into his own gloss, pushes him from his right and wrongs him, and says the people of interpretation spoke along the same lines. The shades complete one another. Whoever holds back an orphan's due has, in these readings, already pushed the orphan.",
+            "bn": "ইবন আব্বাসের বর্ণনার পাশে কাতাদার কথা রেখে কুরতুবী তিনটি শব্দের একটা মন্তব্য জোড়েন: ওয়াল মা'না মুতাকারিব, অর্থ কাছাকাছি। তিনি এগুলোকে মীমাংসা করার মতো কোনো মতভেদ হিসেবে দেখেন না, পাঠকেরও তা দেখার দরকার নেই। তাবারী সবগুলোকে নিজের ব্যাখ্যায় গুটিয়ে আনেন: তাকে তার হক থেকে ঠেলে সরায় আর তার ওপর জুলুম করে। তিনি জানান, ব্যাখ্যাকারেরাও এ ধারাতেই কথা বলেছেন। ছায়াগুলো একে অন্যকে পূর্ণ করে। এই পাঠগুলোর আলোয়, যে ইয়াতীমের পাওনা আটকে রাখে, সে আসলে ইয়াতীমকেই ঠেলে সরিয়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Father Died Young",
+          "bn": "ছোটবেলায় যার বাবা নেই"
+        },
+        "p": [
+          {
+            "en": "The Muyassar defines the word in passing: al-yatim is the one whose father died while he was small. The definition names exactly what the child has lost, the one who would have stood up for him. The verse does not measure the denier by how he treats a rival, a patron or an equal. It picks out the person with the least ability to push back, and lets what is done to him show what the doer believes about the Day of Recompense.",
+            "bn": "মুয়াসসার কথার ফাঁকে শব্দটির সংজ্ঞা দিয়ে দেয়: ইয়াতীম সে, যার বাবা মারা গেছে যখন সে ছোট। সংজ্ঞাটি ঠিক সেটাই বলে দেয়, যা শিশুটি হারিয়েছে: তার পক্ষে যে দাঁড়াত, সেই মানুষটিকে। প্রতিদ্বন্দ্বী, পৃষ্ঠপোষক বা সমকক্ষের সঙ্গে আচরণ দিয়ে আয়াতটি অস্বীকারকারীকে মাপে না। সে বেছে নেয় এমন একজনকে, পাল্টা ঠেলা দেওয়ার ক্ষমতা যার সবচেয়ে কম। তার সঙ্গে যা করা হয়, তা-ই দেখিয়ে দেয় প্রতিদান দিবস সম্পর্কে কর্তার ভেতরের বিশ্বাস।"
+          },
+          {
+            "en": "Several glosses use the verb qahara, to subdue or overpower: Qatada's and ad-Dahhak's in at-Tabari, al-Baghawi's, and Ibn Kathir's in his Arabic tafsir, which reads: he subdues the orphan, wrongs him of his right, does not feed him and does not treat him well. The Qur'an uses the same verb in a command at 93:9: as for the orphan, la taqhar, do not subdue him. The commentaries cited here do not draw that line themselves. It is offered as a reader's cross-reference, set beside 107:2 by the shared word alone.",
+            "bn": "কয়েকটি ব্যাখ্যায় এসেছে কাহারা ক্রিয়াটি, যার অর্থ দাবিয়ে রাখা বা পরাস্ত করা। তাবারীর কাছে কাতাদা আর দাহহাকের ব্যাখ্যায়, বাগাভীর ব্যাখ্যায়, আর ইবন কাসীরের আরবি তাফসীরে। ইবন কাসীর লেখেন: সে ইয়াতীমকে দাবিয়ে রাখে, তার হক মেরে জুলুম করে, তাকে খেতে দেয় না, তার সঙ্গে ভালো আচরণও করে না। কুরআন এই একই ক্রিয়া এক আদেশে ব্যবহার করেছে ৯৩:৯ আয়াতে: ইয়াতীমের প্রতি, লা তাকহার, কঠোর হয়ো না, তাকে দাবিয়ে রেখো না। এখানে উল্লেখ করা তাফসীরগুলো নিজেরা এই যোগসূত্র টানেনি। পাঠকের জন্য এটা শুধু একটা মিলিয়ে দেখার সূত্র, যা ১০৭:২-এর পাশে রাখা হলো কেবল শব্দটির মিলের কারণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Heart Expecting No Reckoning",
+          "bn": "হিসাবের ভয়হীন কঠিন হৃদয়"
+        },
+        "p": [
+          {
+            "en": "Why would a man do this? Two commentators name a cause inside him. The Muyassar ends its gloss with li-qasawati qalbihi, because of the hardness of his heart. As-Sa'di says much the same: he pushes the orphan with violence and severity and shows him no mercy, for the hardness of his heart. Then he adds a second reason that the Muyassar does not give: because he hopes for no reward, and fears no punishment.",
+            "bn": "মানুষ এমন করে কেন? দুজন তাফসীরকার কারণটা খুঁজে পান তার ভেতরে। মুয়াসসার ব্যাখ্যা শেষ করে এই কথায়: লি-কাসাওয়াতি কালবিহী, তার অন্তরের কাঠিন্যের কারণে। সা'দীও প্রায় একই কথা বলেন: সে জোর খাটিয়ে কঠোরভাবে ইয়াতীমকে ঠেলে সরায়, তার প্রতি কোনো দয়া দেখায় না, কারণ তার অন্তর কঠিন। তারপর তিনি আরেকটি কারণ যোগ করেন, যা মুয়াসসারে নেই: কারণ সে কোনো সওয়াবের আশা রাখে না, কোনো শাস্তির ভয়ও করে না।"
+          },
+          {
+            "en": "As-Sa'di's second clause ties the verse back to 107:1. The man denies the Recompense, so nothing lies ahead of him that could make kindness worth its cost or cruelty dangerous. An orphan has little to give back, and kindness to him rarely pays in this world. Only someone who expects a reckoning has a reason that reaches that far. In as-Sa'di's reading, the shove is what disbelief in the Recompense looks like when it meets someone weak.",
+            "bn": "সা'দীর দ্বিতীয় কথাটি আয়াতকে ফিরিয়ে নিয়ে যায় ১০৭:১-এর কাছে। লোকটি প্রতিদান অস্বীকার করে। তাই সামনে এমন কিছু নেই, যার জন্য দয়ার খরচটা পোষায়, কিংবা নিষ্ঠুরতা বিপজ্জনক মনে হয়। ইয়াতীমের ফিরিয়ে দেওয়ার মতো তেমন কিছু নেই, দুনিয়াতে তার প্রতি দয়ার বিনিময় খুব কমই মেলে। যে হিসাবের দিনে বিশ্বাস রাখে, শুধু তার কাছেই এমন কারণ আছে, যা অত দূর পর্যন্ত পৌঁছায়। সা'দীর পাঠে এই ধাক্কাই প্রতিদান দিবসে অবিশ্বাসের চেহারা, যখন তা কোনো দুর্বলের মুখোমুখি হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on the whole surah, places the threat accordingly. It counts oppressing the orphan among the deeds the surah condemns, and holds that the warning is for those who deny the religion and the Day of Judgment, and for the hypocrites. If a believer does such things, it adds, they remain grave sins, but the surah's threat does not apply to him. The article on 107:1 sets out its argument. Here it is enough that Ma'arif reads the verse as a portrait of denial.",
+            "bn": "মাআরিফুল কুরআন পুরো সূরার আলোচনায় সতর্কবাণীর জায়গাটা সেভাবেই ঠিক করে। ইয়াতীমের ওপর জুলুমকে সে গোনে সূরায় নিন্দিত কাজগুলোর মধ্যে। তার মতে সতর্কবাণীটা তাদের জন্য, যারা দ্বীন আর বিচার দিবসকে অস্বীকার করে, আর মুনাফিকদের জন্য। কোনো মুমিন এমন কাজ করলে তা কঠিন গুনাহই থাকে, তবে সূরার এই হুমকি তার ওপর প্রযোজ্য নয়। তার পুরো যুক্তি ১০৭:১ আয়াতের প্রবন্ধে আছে। এখানে এটুকুই যথেষ্ট যে মাআরিফ আয়াতটিকে পড়ে অস্বীকারের এক প্রতিচ্ছবি হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spear and Sword Inherit",
+          "bn": "বর্শা আর তলোয়ারের উত্তরাধিকার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the verse a setting in the society it first addressed. He refers the reader back to Surat an-Nisa', where, he says, it was shown that they gave no inheritance to women or to the young, saying: only the one who thrusts with the spearhead and strikes with the sword takes the wealth. In his comments on 4:7 he describes the same pre-Islamic custom: no inheritance for women, nor for a minor even if male, and nothing given except to one who fought on horseback, thrust with the lance, struck with the sword and took the spoils.",
+            "bn": "কুরতুবী আয়াতটিকে রাখেন সেই সমাজের প্রেক্ষাপটে, যাকে প্রথম সম্বোধন করা হয়েছিল। তিনি পাঠককে ফেরত পাঠান সূরা আন-নিসার আলোচনায়। তিনি বলেন, সেখানে দেখানো হয়েছে, তারা নারী আর ছোটদের মীরাস দিত না। তারা বলত: সম্পদ পায় কেবল সে, যে বর্শার ফলা দিয়ে আঘাত হানে আর তলোয়ার চালায়। ৪:৭ আয়াতের আলোচনায় তিনি একই জাহিলি প্রথার বর্ণনা দেন। নারীরা মীরাস পেত না, নাবালকও পেত না, ছেলে হলেও না। কিছুই দেওয়া হতো না তাকে ছাড়া, যে ঘোড়ার পিঠে লড়েছে, বর্শা হেনেছে, তলোয়ার চালিয়েছে আর গনিমত দখল করেছে।"
+          },
+          {
+            "en": "Read against al-Qurtubi's background, pushing the orphan from his right was not only a private cruelty. It was a rule that gave property to whoever could fight for it, and a fatherless child could not. 4:7 answers that rule in plain words: for men a share of what parents and close relatives leave, and for women a share of what they leave, be it little or much, an obligatory share. In that verse the share is fixed by Allah, not won by the spear.",
+            "bn": "কুরতুবীর এই প্রেক্ষাপটে পড়লে বোঝা যায়, ইয়াতীমকে তার হক থেকে ঠেলে সরানো শুধু কারও ব্যক্তিগত নিষ্ঠুরতা ছিল না। এটা ছিল এক নিয়ম, যা সম্পদ দিত লড়তে পারা লোককে। আর বাবাহারা শিশুর লড়ার ক্ষমতা ছিল না। ৪:৭ আয়াত সোজা ভাষায় সেই নিয়মের জবাব দেয়: মা-বাবা আর নিকটাত্মীয়দের রেখে যাওয়া সম্পদে পুরুষদের অংশ আছে, নারীদেরও অংশ আছে, তা অল্প হোক বা বেশি, এক নির্ধারিত অংশ। সে আয়াতে অংশটা ঠিক করে দেন আল্লাহ। বর্শার জোরে তা জিতে নিতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports on Taking In Orphans",
+          "bn": "ইয়াতীমকে আপন করে নেওয়ার বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a sound hadith to 107:2 itself. Al-Qurtubi closes his note with a report he introduces with ruwiya, it is narrated, and raises to the Prophet ﷺ, on the reward for taking an orphan in. He names no collection for it, and this article could not confirm his wording in one, so it is mentioned here and not quoted. At-Tirmidhi records a narration on the same theme and himself says that one of its narrators, Hanash, is weak in the view of the hadith scholars.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই ১০৭:২ আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদিস জোড়েনি। কুরতুবী তাঁর আলোচনা শেষ করেন 'রুউইয়া', অর্থাৎ বর্ণিত আছে, বলে আনা একটি বর্ণনা দিয়ে। বর্ণনাটি নবী ﷺ পর্যন্ত পৌঁছানো, বিষয় ইয়াতীমকে আপন করে নেওয়ার প্রতিদান। তিনি কোনো হাদিসগ্রন্থের নাম দেননি, আর এ প্রবন্ধ তাঁর শব্দগুলো কোনো গ্রন্থে মিলিয়ে নিশ্চিত হতে পারেনি। তাই এখানে কেবল উল্লেখ করা হলো, উদ্ধৃতি দেওয়া হলো না। ইমাম তিরমিযী একই বিষয়ের একটি বর্ণনা এনেছেন, আর তিনি নিজেই বলেছেন, এর বর্ণনাকারী হানাশ হাদিসবিশারদদের কাছে দুর্বল।"
+          },
+          {
+            "en": "A sound narration on orphans does exist, though no commentary here ties it to this verse. Al-Bukhari (5304) records from Sahl ibn Sa'd (RA) that the Prophet ﷺ said that he and the one who looks after an orphan will be in Paradise like this, and he showed his index and middle fingers, held slightly apart. Its wording is given in the article on 6:152. Set beside 107:2 by the reader, it shows the other direction of the same hand: the denier pushes the orphan away, and the one who takes charge of him is brought near.",
+            "bn": "ইয়াতীম বিষয়ে একটি সহীহ হাদিস অবশ্য আছে, যদিও এখানকার কোনো তাফসীর সেটাকে এ আয়াতের সঙ্গে জোড়েনি। ইমাম বুখারী (৫৩০৪) সাহল ইবন সা'দ (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন, তিনি আর ইয়াতীমের দেখাশোনাকারী জান্নাতে থাকবেন এভাবে। এ কথা বলে তিনি তর্জনী আর মধ্যমা আঙুল দেখালেন, দুটির মাঝে সামান্য ফাঁক রেখে। এর পুরো ভাষ্য আছে ৬:১৫২ আয়াতের প্রবন্ধে। পাঠক যদি এটাকে ১০৭:২-এর পাশে রাখেন, তবে একই হাতের উল্টো দিকটা দেখা যায়। অস্বীকারকারী ইয়াতীমকে ঠেলে দূরে সরায়, আর যে তার দায়িত্ব নেয়, তাকে কাছে টেনে নেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Shove Within Reach",
+          "bn": "নাগালের মধ্যেই সেই ধাক্কা"
+        },
+        "p": [
+          {
+            "en": "This verse describes a denier of the Recompense as the text describes him, and it licenses nothing against any living person or community. The reports gathered under 107:1 attach names to the surah, and the commentators leave those names unsettled. No reader gains from 107:2 a right to call a neighbour a denier because of how he treats a child. The verse's own measure, in at-Tabari's words, is pushing the orphan from his right and wronging him, and its first use is on oneself.",
+            "bn": "আয়াতটি কর্মফল অস্বীকারকারীর যে বর্ণনা দেয়, তা পাঠে যতটুকু আছে ততটুকুই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। ১০৭:১ আয়াতের অধীনে আসা বর্ণনাগুলো সূরার সঙ্গে কিছু নাম জুড়ে দেয়, আর তাফসীরকারেরা সেই নামগুলো অমীমাংসিতই রেখে দেন। শিশুর সঙ্গে আচরণ দেখে প্রতিবেশীকে অস্বীকারকারী বলে দেওয়ার অধিকার ১০৭:২ কোনো পাঠককে দেয় না। তাবারীর ভাষায় আয়াতটির নিজের মাপকাঠি হলো ইয়াতীমকে তার হক থেকে ঠেলে সরানো আর তার ওপর জুলুম করা। এ মাপকাঠি প্রথম খাটে নিজের ওপর।"
+          },
+          {
+            "en": "The next verse, 107:3, sets a second mark beside the first: he does not urge the feeding of the poor. Before reaching it, the reader can stay a moment with the shove. It need not look like a hand on a shoulder. In the readings gathered here it can be a share kept back, a meal not given, or a weaker person subdued because he cannot answer. Each of these is within reach of anyone who has something an orphan needs. The verse asks the reader where his own hand goes.",
+            "bn": "পরের আয়াত, ১০৭:৩, এর পাশে আরেকটি চিহ্ন রাখে: সে মিসকীনকে খাবার দিতে উৎসাহ দেয় না। সেখানে পৌঁছানোর আগে পাঠক একটু থামতে পারেন এই ধাক্কার কাছে। কাঁধে হাত দিয়ে ঠেলা দেওয়ার মতো করেই যে তা দেখাবে, এমন নয়। এখানে জড়ো করা ব্যাখ্যাগুলোর আলোয় সেটা হতে পারে আটকে রাখা কোনো অংশ, না দেওয়া এক বেলার খাবার, কিংবা জবাব দিতে পারে না বলে কোনো দুর্বলকে দাবিয়ে রাখা। ইয়াতীমের দরকারি কিছু যার হাতে আছে, এর প্রতিটিই তার নাগালের মধ্যে। আয়াতটি পাঠকের কাছে জানতে চায়, তার নিজের হাত কোন দিকে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "107:4": {
     "sections": [
       {

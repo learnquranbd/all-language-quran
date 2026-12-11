@@ -58313,6 +58313,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The surah's last two words name a Fire intensely hot; let them pull you back from what leads there as quickly as your hand pulls back from a flame.",
     "lessonBn": "সূরার শেষ দুটি শব্দ এক প্রচণ্ড উত্তপ্ত আগুনের নাম নেয়। আগুনের ছোঁয়ায় হাত যত দ্রুত সরে আসে, যা সেদিকে নিয়ে যায় তা থেকে নিজেকে তত দ্রুত সরিয়ে আনুন।"
+  },
+  "107:2": {
+    "reflectionEn": "The surah asked us to look at the one who denies the Recompense, and the answer is not a creed. It is a gesture: that is the one who shoves the orphan away. The Arabic verb is rough, a push with force behind it, and what gets pushed may be the child himself or the share that is his by right. A child whose father died young has no one to push back. That is exactly where the test lies. A man who expects no reckoning has nothing to stop his hand when the other side cannot answer. So the verse turns to me: where does my hand go when no one can hold me to account, and who is still waiting on something I owe?",
+    "reflectionBn": "সূরাটি আমাদের দেখতে বলেছিল কর্মফল অস্বীকারকারী মানুষটিকে। উত্তরে কোনো আকিদার কথা আসেনি, এসেছে একটা আচরণ: সে-ই তো ইয়াতীমকে ধাক্কা দিয়ে সরিয়ে দেয়। আরবি ক্রিয়াটি রূঢ়, এর ভেতরে জোরের ধাক্কা আছে। আর যাকে ঠেলে সরানো হয়, সে হতে পারে শিশুটি নিজে, আবার হতে পারে তার ন্যায্য হকটুকু। ছোটবেলায় যার বাবা মারা গেছে, তার হয়ে পাল্টা ঠেলা দেওয়ার কেউ নেই। পরীক্ষাটা ঠিক এখানেই। যে কোনো হিসাবের আশঙ্কা রাখে না, অপর পক্ষ জবাব দিতে না পারলে তার হাত থামানোর কিছু থাকে না। তাই আয়াতটি আমার দিকেই ফেরে: যেখানে কেউ আমাকে জবাবদিহি করাতে পারে না, সেখানে আমার হাত কোন দিকে যায়? আর কে এখনো আমার কাছে পাওনা কিছুর অপেক্ষায় বসে আছে?",
+    "pointsEn": [
+      "Who in my life has no one to speak for them, and how do I treat them when no one is watching?",
+      "Is there a share, a payment or a promise I owe someone weaker than me that I keep putting off?",
+      "When I refuse someone, is it a refusal or a shove: do I leave their dignity intact?",
+      "Does my belief in the Day of Recompense show in how I treat people who can give me nothing back?",
+      "What could I do this month for a child who has lost a parent, near me or far away?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে এমন কে আছে, যার হয়ে কথা বলার কেউ নেই? কেউ না দেখলে আমি তার সঙ্গে কেমন আচরণ করি?",
+      "আমার চেয়ে দুর্বল কারও কাছে আমার এমন কোনো দেনা, পাওনা অংশ বা দেওয়া কথা কি আছে, যা আমি বারবার পিছিয়ে দিচ্ছি?",
+      "কাউকে না বলার সময় আমি কি শুধু অস্বীকার করি, নাকি ধাক্কা দিই? তার সম্মানটুকু কি অক্ষত থাকে?",
+      "যারা আমাকে বিনিময়ে কিছুই দিতে পারে না, তাদের সঙ্গে আচরণে কি প্রতিদান দিবসের উপর আমার বিশ্বাস ফুটে ওঠে?",
+      "কাছে হোক বা দূরে, মা-বাবা হারানো কোনো শিশুর জন্য এ মাসে আমি কী করতে পারি?"
+    ],
+    "lessonEn": "Denial of the Day of Recompense shows itself in a shove: in how a person treats the fatherless child, who has no one to push back.",
+    "lessonBn": "প্রতিদান দিবসের অস্বীকার ধরা পড়ে এক ধাক্কায়: পিতৃহীন যে শিশুর হয়ে পাল্টা ঠেলা দেওয়ার কেউ নেই, তার সঙ্গে মানুষ কেমন আচরণ করে, তাতেই।"
   }
 };
 
