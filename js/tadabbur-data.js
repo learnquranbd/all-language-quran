@@ -55545,6 +55545,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden's companions are likened to guarded pearls, clear and untouched; guard what is precious in your own life, and keep your hope for the Garden tied to deeds.",
     "lessonBn": "জান্নাতের সঙ্গিনীদের তুলনা করা হয়েছে আগলে রাখা মুক্তার সঙ্গে, স্বচ্ছ আর অস্পৃষ্ট। আপনার জীবনের দামি জিনিসগুলো আগলে রাখুন, আর জান্নাতের আশাকে বেঁধে রাখুন আমলের সঙ্গে।"
+  },
+  "56:25": {
+    "reflectionEn": "The list of the Garden's gifts has been about what is drunk, eaten and seen. Then it turns to the ear. No idle talk is heard there, and nothing that carries sin: no lie, no hollow chatter, no word that wounds or accuses. The next verse says what is heard instead: peace, and peace again. The promise is not silence. It is a company whose speech holds nothing anyone will regret. I hear a great deal of the other kind every day, and I say some of it myself. If I hope to sit in that company one day, which of today's words would have no place there, and why am I still saying them?",
+    "reflectionBn": "জান্নাতের নিয়ামতের তালিকা এতক্ষণ ছিল পানীয়, খাবার আর চোখে দেখার জিনিস নিয়ে। এবার কথা ঘুরে যায় কানের দিকে। সেখানে কোনো অনর্থক কথা কানে আসবে না, গুনাহ বয়ে আনে এমন কিছুও না। মিথ্যা নেই, ফাঁপা বকবক নেই, কাউকে আঘাত করে বা দোষী বানায় এমন কথাও নেই। তার বদলে কী শোনা যাবে, পরের আয়াত তা বলে দেয়: সালাম, আবারও সালাম। প্রতিশ্রুতিটা নীরবতার নয়। এ এমন এক মজলিসের ছবি, যার কোনো কথার জন্য কাউকে পরে আফসোস করতে হয় না। অথচ অন্য ধরনের কথা আমি রোজ অনেক শুনি, নিজেও কিছু বলি। সেই মজলিসে একদিন বসার আশা যদি রাখি, তবে আজকের কোন কথাগুলোর সেখানে কোনো জায়গা নেই? আর সেগুলো আমি এখনো বলছি কেন?",
+    "pointsEn": [
+      "Which of the words I said yesterday would have been better left unsaid, because they were untrue, empty or unkind?",
+      "When talk turns against someone who is not present, do I join in, stay silent, or change the subject?",
+      "How quickly do I tell someone that they have sinned, and do I ever say it to hurt rather than to help?",
+      "When did I last greet someone with salam and mean it as a wish for their safety, not as a habit?",
+      "What do my gatherings sound like, and does anyone leave them lighter in heart than they came?"
+    ],
+    "pointsBn": [
+      "গতকাল যে কথাগুলো বলেছি, তার কোনগুলো না বললেই ভালো হতো, কারণ সেগুলো ছিল অসত্য, ফাঁপা বা রূঢ়?",
+      "অনুপস্থিত কারও বিরুদ্ধে যখন আলাপ শুরু হয়, আমি কি তাতে যোগ দিই, চুপ থাকি, নাকি কথার মোড় ঘুরিয়ে দিই?",
+      "কাউকে 'তুমি গুনাহ করেছ' বলতে আমি কত তাড়াতাড়ি মুখ খুলি? আর কখনো কি কথাটা বলি সাহায্য করতে নয়, আঘাত করতে?",
+      "শেষ কবে কাউকে সালাম দিয়েছি অভ্যাসের বশে নয়, সত্যিই তার নিরাপত্তা কামনা করে?",
+      "আমার মজলিসগুলোতে কেমন কথা চলে? সেখান থেকে কেউ কি আসার সময়ের চেয়ে হালকা মন নিয়ে ফেরে?"
+    ],
+    "lessonEn": "The Garden is free of empty and sinful speech and full of peace; guard your tongue now, and let what you say be true, useful and kind.",
+    "lessonBn": "জান্নাত অনর্থক ও গুনাহের কথা থেকে মুক্ত, সালামে ভরা; তাই এখনই জিহ্বা সামলান, আর আপনার কথা হোক সত্য, উপকারী ও কোমল।"
   }
 };
 

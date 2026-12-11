@@ -1939,6 +1939,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words Turning to the Ear",
+          "bn": "ছয় শব্দে কানের দিকে ফেরা"
+        },
+        "p": [
+          {
+            "en": "La yasma'una fiha laghwan wa la ta'thima: they will not hear therein idle talk, nor anything sinful. The verse has six words in Arabic. Until now the list of the Garden's gifts has been of things served, eaten and seen: cups from a flowing spring, fruit of their own choosing, the meat of whatever birds they desire, and companions with wide, beautiful eyes. Here the description moves to another sense. It no longer speaks of what reaches the hand or the eye, but of what reaches the ear, and what it promises is defined first by what is absent.",
+            "bn": "লা ইয়াসমা'ঊনা ফীহা লাগবান ওয়া লা তা'সীমা: সেখানে তারা শুনবে না কোনো অনর্থক কথা, গুনাহের কোনো কথাও না। আরবিতে আয়াতটি মাত্র ৬টি শব্দের। এ পর্যন্ত জান্নাতের নিয়ামতের যে তালিকা চলছিল, তার সবই পরিবেশন করার, খাওয়ার আর দেখার জিনিস: বহমান ঝরনার পানপাত্র, নিজের পছন্দমতো ফল, মন যে পাখির গোশত চায় তা, আর ডাগর সুন্দর চোখের সঙ্গিনী। এখানে এসে বর্ণনা আরেক ইন্দ্রিয়ের দিকে ঘুরে যায়। হাতে বা চোখে যা পৌঁছায়, সে কথা আর নয়। এবার কথা কানে যা পৌঁছায় তা নিয়ে, আর সেই প্রতিশ্রুতির পরিচয় শুরু হয় যা থাকবে না তা দিয়ে।"
+          },
+          {
+            "en": "Two verses frame it. Just before, 56:24 calls everything listed jaza'an bima kanu ya'malun, a reward for what they used to do. Earlier, 56:19 removed the harms of the drink; here it is the harms of speech that are removed. Just after, 56:26 completes the sentence with an exception: illa qilan salaman salama, only the saying, peace, peace. Ibn Kathir quotes the two verses together as one passage before explaining them, and the Muyassar explains both in a single sentence. This article reads 56:25 with that completion in view, while keeping its focus on the two words the verse negates.",
+            "bn": "দুটি আয়াত একে দুদিক থেকে ঘিরে রেখেছে। ঠিক আগে ৫৬:২৪ আয়াত তালিকার সবকিছুকে বলেছে জাযাআম বিমা কানূ ইয়া'মালূন, তারা যা করত তার প্রতিদান। তারও আগে ৫৬:১৯ আয়াত পানীয়ের ক্ষতিগুলো সরিয়ে দিয়েছিল। এখানে সরানো হলো কথার ক্ষতি। ঠিক পরে ৫৬:২৬ আয়াত একটি ব্যতিক্রম জুড়ে বাক্যটি পূর্ণ করে: ইল্লা কীলান সালামান সালামা, কেবল একটি কথা, সালাম, সালাম। ইবন কাসীর ব্যাখ্যার আগে দুই আয়াত একসঙ্গে উদ্ধৃত করেন, যেন একই অংশ। মুয়াসসার দুটির ব্যাখ্যা দেয় এক বাক্যে। এই লেখাও ৫৬:২৫ পড়বে সেই পূর্ণতার কথা মাথায় রেখে, তবে মনোযোগ থাকবে আয়াতে নাকচ করা দুটি শব্দের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Untrue, or Simply Worthless",
+          "bn": "অসত্য, নাকি নিছক মূল্যহীন"
+        },
+        "p": [
+          {
+            "en": "Laghw draws several glosses, and each can be traced to a named commentator. Al-Qurtubi reports from Ibn 'Abbas that the verse's pair, laghwan wa la ta'thima, means batilan wa la kadhiba: falsehood, and no lying. At-Tabari's own gloss matches the first half: they will not hear in it batil min al-qawl, falsehood in speech. The Muyassar uses the same word, saying they will not hear falsehood in the Garden. On this line of reading, laghw is speech that is untrue, and the first thing the verse removes from the Garden's company is the false word.",
+            "bn": "লাগব শব্দের ব্যাখ্যা কয়েক রকম, আর প্রতিটির পেছনে একজন নির্দিষ্ট তাফসীরকারের নাম আছে। কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আয়াতের জোড়া শব্দ লাগবান ওয়া লা তা'সীমা মানে বাতিলান ওয়া লা কাযিবা: বাতিল কথা নয়, মিথ্যাও নয়। তাবারীর নিজের ব্যাখ্যা প্রথম অংশের সঙ্গে মিলে যায়। তিনি বলেন, সেখানে তারা শুনবে না বাতিল মিনাল কাওল, অর্থাৎ বাতিল কথা। মুয়াসসারও একই শব্দ ব্যবহার করে: জান্নাতে তারা বাতিল কিছু শুনবে না। এই ধারায় লাগব মানে অসত্য কথা। জান্নাতের মজলিস থেকে আয়াতটি প্রথমেই সরিয়ে দেয় মিথ্যা কথাকে।"
+          },
+          {
+            "en": "Other commentators look less at truth than at worth. Al-Qurtubi defines laghw as ma yulgha min al-kalam, what is discarded of speech, the word that is dropped because it counts for nothing. As-Sa'di says they will not hear in the Gardens of Bliss speech that is discarded and in which there is no benefit. Ibn Kathir gives the fullest description: laghi speech is ghathth, worthless, either empty of meaning or carrying a meaning that is base or feeble. He supports it with 88:11, where no laghiya, no idle word, is heard in the Garden.",
+            "bn": "অন্য তাফসীরকারেরা সত্য-মিথ্যার চেয়ে কথার মূল্যের দিকে বেশি তাকান। কুরতুবীর সংজ্ঞায় লাগব হলো মা ইউলগা মিনাল কালাম, কথার যে অংশ ফেলে দেওয়া হয়, কারণ তার কোনো দাম নেই। সা'দী বলেন, নিয়ামতের জান্নাতে তারা এমন কথা শুনবে না যা ফেলে দেওয়ার মতো, যাতে কোনো উপকার নেই। সবচেয়ে বিস্তারিত বর্ণনা ইবন কাসীরের। তাঁর মতে লাগব কথা হলো গাছছ, অসার কথা। হয় তা অর্থশূন্য, নয়তো এমন অর্থ বহন করে যা তুচ্ছ বা দুর্বল। এর সমর্থনে তিনি ৮৮:১১ আয়াত আনেন, যেখানে বলা হয়েছে জান্নাতে কোনো লাগিয়াহ, কোনো অনর্থক কথা শোনা যাবে না।"
+          },
+          {
+            "en": "These glosses do not contradict one another, and none of the commentators sets his own against another's. Read together, they describe two ways in which speech can fail. It can fail by being false, as in the glosses of Ibn 'Abbas, at-Tabari and the Muyassar. Or it can fail by being empty, as in those of al-Qurtubi, as-Sa'di and Ibn Kathir, where the word may be true and still be worth nothing to anyone. On the commentators' account, the verse removes both kinds from the Garden: nothing heard there is untrue, and nothing heard there is wasted.",
+            "bn": "এই ব্যাখ্যাগুলো একটি আরেকটির বিরোধী নয়। কোনো তাফসীরকার নিজের ব্যাখ্যাকে অন্যের বিপরীতে দাঁড় করাননি। পাশাপাশি পড়লে বোঝা যায়, কথা দুইভাবে ব্যর্থ হতে পারে। এক, মিথ্যা হয়ে, যেমনটা ইবন আব্বাস (রাঃ), তাবারী আর মুয়াসসারের ব্যাখ্যায়। দুই, ফাঁপা হয়ে, যেমনটা কুরতুবী, সা'দী আর ইবন কাসীরের ব্যাখ্যায়। সেখানে কথাটা সত্য হলেও কারও কোনো কাজে আসে না। তাফসীরকারদের বিবরণ অনুযায়ী আয়াতটি জান্নাত থেকে দুটোকেই সরিয়ে দেয়। সেখানে যা শোনা যায় তার কিছুই অসত্য নয়, কিছুই বৃথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words That Leave a Stain",
+          "bn": "যে কথা দাগ রেখে যায়"
+        },
+        "p": [
+          {
+            "en": "Ta'thim is a verbal noun from the root of ithm, sin, and here the commentators divide into sides. The first side reads it as speech that brings sin. At-Tabari says: laysa fiha ma yu'aththimuhum, there is nothing in it that makes them sinful. As-Sa'di says they will not hear speech that makes its speaker sinful. The Muyassar places the sin on the hearer's side: they do not hear anything they would incur sin by hearing. Ibn Kathir's gloss sits close to these: wa la ta'thima means no speech in which there is qubh, ugliness.",
+            "bn": "তা'সীম শব্দটি ইসম, অর্থাৎ গুনাহ, ধাতু থেকে আসা ক্রিয়াবাচক বিশেষ্য। এখানে এসে তাফসীরকারেরা দুই দিকে ভাগ হয়ে যান। প্রথম দিকের মতে এটি এমন কথা যা গুনাহ ডেকে আনে। তাবারী বলেন: লাইসা ফীহা মা ইউআসসিমুহুম, সেখানে এমন কিছু নেই যা তাদের গুনাহগার বানায়। সা'দী বলেন, তারা এমন কথা শুনবে না যা বক্তাকে গুনাহগার করে। মুয়াসসার গুনাহটা রাখে শ্রোতার দিকে: এমন কিছু তারা শুনবে না, যা শুনলে তাদের গুনাহ হতো। ইবন কাসীরের ব্যাখ্যাও এদের কাছাকাছি। তাঁর মতে ওয়া লা তা'সীমা মানে এমন কোনো কথা নয়, যাতে আছে কুবহ, কদর্যতা।"
+          },
+          {
+            "en": "Within this side there is still a difference of angle. For as-Sa'di the sin falls on the speaker; for the Muyassar it falls on the listener; at-Tabari's wording, nothing that makes them sinful, leaves both open. In the pairing al-Qurtubi reports from Ibn 'Abbas, kadhib, lying, stands where ta'thim stands in the verse, which makes the second word a kind of false speech too. What these readings share is that the verse names the content of a word: in the Garden there is no sentence whose substance is sin, ugliness or a lie.",
+            "bn": "এই দিকের ভেতরেও দৃষ্টিকোণের পার্থক্য আছে। সা'দীর কাছে গুনাহ বর্তায় যে বলে তার উপর। মুয়াসসারের কাছে বর্তায় যে শোনে তার উপর। তাবারীর ভাষা, 'এমন কিছু নেই যা তাদের গুনাহগার বানায়', দুটোর পথই খোলা রাখে। কুরতুবী ইবন আব্বাস (রাঃ) থেকে যে জোড়া ব্যাখ্যা বর্ণনা করেন, তাতে আয়াতের তা'সীমের জায়গায় বসেছে কাযিব, মিথ্যা। তাতে দ্বিতীয় শব্দটিও হয়ে যায় একরকম অসত্য কথা। এসব ব্যাখ্যার মিল এক জায়গায়: আয়াতটি কথার বিষয়বস্তুর কথা বলছে। জান্নাতে এমন কোনো বাক্য নেই, যার সারকথা গুনাহ, কদর্যতা বা মিথ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Telling Someone, You Have Sinned",
+          "bn": "কাউকে বলা, তুমি গুনাহ করেছ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens a second side by looking at the form of the word. Ta'thim, he says, is the masdar of aththamtuhu, which means I said to him, you have sinned. On this reading the word names not sinful content but an accusation. He then quotes Muhammad ibn Ka'b: wa la ta'thima means la yu'aththimu ba'duhum ba'dan, they do not charge one another with sin. The Garden, on this view, is a company in which no one calls another a sinner, and no one hears himself called one.",
+            "bn": "কুরতুবী শব্দের গঠনের দিকে তাকিয়ে দ্বিতীয় একটি দিক খুলে দেন। তাঁর মতে তা'সীম হলো আসসামতুহু ক্রিয়ার মাসদার, যার মানে: আমি তাকে বললাম, তুমি গুনাহ করেছ। এই পাঠে শব্দটি গুনাহের কথা বোঝায় না, বোঝায় অভিযোগ। এরপর তিনি মুহাম্মাদ ইবন কা'বের কথা উদ্ধৃত করেন: ওয়া লা তা'সীমা মানে লা ইউআসসিমু বা'দুহুম বা'দা, তারা একে অন্যকে গুনাহগার বলবে না। এই মতে জান্নাতের মজলিসে কেউ কাউকে পাপী বলে ডাকে না, কেউ নিজের সম্পর্কে এমন ডাক শোনেও না।"
+          },
+          {
+            "en": "Al-Qurtubi also records Mujahid, who glosses the pair as shatman wa la ma'thaman: no abuse, and no sin. In that pairing laghw becomes reviling, speech aimed at another person to hurt him, which sits nearer the accusation reading than the falsehood one. So the sources give two sides. One, at-Tabari, as-Sa'di and the Muyassar, with Ibn Kathir close by, hears in ta'thim speech that carries sin. The other, through al-Qurtubi's account of the word and Muhammad ibn Ka'b, hears one person charging another with sin. Both are kept here, and neither is ranked.",
+            "bn": "কুরতুবী মুজাহিদের ব্যাখ্যাও লিপিবদ্ধ করেন। তাঁর ভাষায় জোড়াটির মানে শাতমান ওয়া লা মা'সামা: গালি নয়, গুনাহও নয়। এই জোড়ায় লাগব হয়ে যায় গালাগাল, অর্থাৎ অন্যকে আঘাত করার জন্য ছোড়া কথা। এটি মিথ্যার ব্যাখ্যার চেয়ে অভিযোগের ব্যাখ্যার বেশি কাছাকাছি। তাহলে সূত্রগুলো দুটি দিক দেয়। একদিকে তাবারী, সা'দী আর মুয়াসসার, কাছাকাছি ইবন কাসীরও। তাঁরা তা'সীমে শোনেন গুনাহ বহনকারী কথা। অন্যদিকে কুরতুবীর শব্দবিশ্লেষণ আর মুহাম্মাদ ইবন কা'ব। তাঁরা এতে শোনেন একজনের অন্যজনকে গুনাহগার বলার কথা। এখানে দুটোই রাখা হলো, কোনোটিকে অন্যটির উপরে তোলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bread, Milk and One Verb",
+          "bn": "রুটি, দুধ আর একটি ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records a grammatical question about the verse. An unnamed scholar of the Arabs' speech from the people of Basra pointed out that ta'thim is not something heard; only laghw is heard. The verb yasma'una, they hear, nevertheless governs both nouns. The Basran's answer was that Arabic allows this, as in the phrase akaltu khubzan wa labanan, I ate bread and milk. Milk is not eaten, yet the sentence is sound, because the verb has with it something that is eaten. At-Tabari reports the remark and adds no judgement of his own.",
+            "bn": "তাবারী আয়াতটি নিয়ে একটি ব্যাকরণগত প্রশ্নের কথা লিখে রেখেছেন। বসরার এক আরবি ভাষাবিদ, যাঁর নাম তিনি বলেননি, দেখিয়েছিলেন যে তা'সীম শোনার জিনিস নয়, শোনা যায় কেবল লাগব। তবু ইয়াসমা'ঊনা, তারা শুনবে, ক্রিয়াটি দুটো শব্দের উপরই কাজ করছে। বসরার সেই আলেমের জবাব: আরবি ভাষায় এমনটা চলে। যেমন বলা হয় আকালতু খুবযান ওয়া লাবানান, আমি রুটি আর দুধ খেলাম। দুধ তো খাওয়া হয় না, পান করা হয়। তবু বাক্যটি শুদ্ধ, কারণ ক্রিয়ার সঙ্গে খাওয়ার মতো একটা জিনিস আছে। তাবারী মন্তব্যটি উল্লেখ করেছেন, নিজের কোনো রায় যোগ করেননি।"
+          },
+          {
+            "en": "The verb carries part of the promise in its own right. The verse does not only say that the people of the Garden will not speak idly or sinfully; it says that no such speech will reach their ears at all, from anyone. In this world a person can guard his own tongue and still sit through other people's falsehood, mockery and quarrels, and go home carrying what he heard. Whichever way ta'thim is read, as sinful speech or as an accusation, the verb promises an ear that nothing said in that company will hurt.",
+            "bn": "ক্রিয়াটি নিজেও প্রতিশ্রুতির একটা অংশ বহন করে। আয়াত শুধু এটুকু বলছে না যে জান্নাতবাসীরা অনর্থক বা গুনাহের কথা বলবে না। বলছে, এমন কোনো কথা কারও মুখ থেকেই তাদের কানে পৌঁছাবে না। দুনিয়ায় মানুষ নিজের জিহ্বা সামলে রাখতে পারে, তবু অন্যের মিথ্যা, ঠাট্টা-বিদ্রূপ আর ঝগড়া বসে বসে শুনতে হয়, আর যা শুনল তার ভার নিয়ে ঘরে ফিরতে হয়। তা'সীমকে গুনাহের কথা ধরা হোক বা অভিযোগ, ক্রিয়াটি এমন এক কানের প্রতিশ্রুতি দেয়, যাকে সেই মজলিসের কোনো কথা আঘাত করবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Peace, Said and Said Again",
+          "bn": "সালাম, তারপর আবার সালাম"
+        },
+        "p": [
+          {
+            "en": "What is heard instead is given in 56:26. At-Tabari says they hear nothing of speech there except a saying that is salam, which he explains as aslam mimma takrah, the most free of anything you would dislike. The Muyassar reads the exception as speech free of these faults, together with the greeting they give each other. Ibn Kathir takes it as the greeting they give each other, citing 14:23, their greeting therein will be peace, and adds that their speech is also free of laghw and ithm, idle talk and sin.",
+            "bn": "তার বদলে কী শোনা যাবে, তা আছে ৫৬:২৬ আয়াতে। তাবারী বলেন, সেখানে তারা কোনো কথাই শুনবে না, কেবল এমন কথা ছাড়া যা সালাম। এর ব্যাখ্যায় তিনি বলেন আসলামু মিম্মা তাকরাহ: আপনার অপছন্দের সবকিছু থেকে সবচেয়ে মুক্ত। মুয়াসসারের পাঠে ব্যতিক্রমটি হলো এসব দোষ থেকে মুক্ত কথা, সঙ্গে তাদের পরস্পরকে সালাম দেওয়া। ইবন কাসীর একে ধরেন তাদের একে অন্যকে দেওয়া সালাম হিসেবে। প্রমাণ হিসেবে আনেন ১৪:২৩ আয়াত, সেখানে তাদের অভিবাদন হবে সালাম। সঙ্গে যোগ করেন, তাদের কথাও লাগব আর ইসম থেকে মুক্ত, অর্থাৎ অনর্থক কথা আর গুনাহ থেকে।"
+          },
+          {
+            "en": "Who gives the greeting is reported in more than one way. Al-Qurtubi gives Ibn 'Abbas: they greet one another. Al-Baghawi reports the same from 'Ata': they greet one another with salam. Al-Qurtubi then adds two more readings under qila, it is said: that the angels greet them, or that their Lord greets them, and he does not argue for either. He also lists the grammatical options, among them that salam describes the saying, with the second salam standing in for the first, which gives the sense of a saying in which they are safe from laghw.",
+            "bn": "সালামটা কে দেয়, সে বিষয়ে একাধিক বর্ণনা আছে। কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা আনেন: তারা একে অন্যকে সালাম দেবে। বাগাভী আতা থেকে একই কথা বর্ণনা করেন: তারা পরস্পরকে সালাম দিয়ে অভিবাদন জানাবে। এরপর কুরতুবী 'কীলা', অর্থাৎ 'বলা হয়', শব্দে আরও দুটি মত যোগ করেন: ফেরেশতারা তাদের সালাম দেবে, অথবা তাদের রব তাদের সালাম দেবেন। এর কোনোটির পক্ষে তিনি যুক্তি দেননি। ব্যাকরণের সম্ভাবনাগুলোও তিনি গুনে দেখান। তার একটি হলো, সালাম শব্দটি 'কথা'র বিশেষণ, আর দ্বিতীয় সালাম প্রথমটিরই বদল। তখন অর্থ দাঁড়ায় এমন কথা, যাতে তারা লাগব থেকে নিরাপদ।"
+          },
+          {
+            "en": "As-Sa'di draws a lesson from the exception. The saying, he says, is good speech, because the Garden is dar at-tayyibin, the abode of the good, and nothing is in it except what is good. He calls this evidence of the fine manners of the Garden's people in how they address one another: theirs is the best of speech, the most gladdening to souls and the most free of every laghw and sin. He closes with a short prayer, asking Allah of His bounty. The negation clears away the faults, and the exception says what fills their place.",
+            "bn": "সা'দী ব্যতিক্রমটি থেকে একটি শিক্ষা টানেন। তাঁর মতে এই কথা হলো উত্তম কথা, কারণ জান্নাত হলো দারুত তাইয়্যিবীন, পবিত্র মানুষের ঘর, আর সেখানে ভালো ছাড়া কিছুই নেই। তিনি একে প্রমাণ হিসেবে দেখেন যে জান্নাতবাসীরা একে অন্যের সঙ্গে কথা বলায় কত সুন্দর আদব রাখে। তাদের কথাই সেরা কথা, মনকে সবচেয়ে বেশি আনন্দ দেয়, আর সব রকম লাগব ও গুনাহ থেকে সবচেয়ে বেশি মুক্ত। শেষে ছোট্ট এক দোয়ায় তিনি আল্লাহর কাছে তাঁর অনুগ্রহ চান। নাকচের অংশ দোষগুলো সরিয়ে দেয়, আর ব্যতিক্রমের অংশ বলে দেয় তাদের জায়গা কী দিয়ে ভরবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Promise, Several Wordings",
+          "bn": "এক প্রতিশ্রুতি, নানা শব্দে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an promises the same quiet in other places, each time with a different companion word. In 52:23, of the cup the people of the Garden pass between them: la laghwun fiha wa la ta'thim, no idle talk in it and no sin, the very pair this verse uses. In 78:35: la yasma'una fiha laghwan wa la kidhdhaba, they hear in it neither idle talk nor lying. In 19:62: la yasma'una fiha laghwan illa salama, they hear in it no idle talk, only peace. And in 88:11, which Ibn Kathir cites here: la tasma'u fiha laghiya, no idle word is heard in it.",
+            "bn": "কুরআন আরও কয়েক জায়গায় একই প্রশান্তির প্রতিশ্রুতি দিয়েছে, প্রতিবার সঙ্গী শব্দটি আলাদা। ৫২:২৩ আয়াতে, জান্নাতবাসীরা যে পানপাত্র পরস্পরের হাতে তুলে দেয় তার বিষয়ে: লা লাগবুন ফীহা ওয়া লা তা'সীম, তাতে নেই অনর্থক কথা, নেই গুনাহ। এ আয়াতের জোড়াটিই সেখানে আছে। ৭৮:৩৫ আয়াতে: লা ইয়াসমা'ঊনা ফীহা লাগবান ওয়া লা কিযযাবা, সেখানে তারা শুনবে না অনর্থক কথা, মিথ্যাও না। ১৯:৬২ আয়াতে: লা ইয়াসমা'ঊনা ফীহা লাগবান ইল্লা সালামা, সেখানে তারা অনর্থক কথা শুনবে না, শুধু সালাম। আর ৮৮:১১ আয়াত, যা ইবন কাসীর এখানে উদ্ধৃত করেন: লা তাসমা'উ ফীহা লাগিয়াহ, সেখানে কোনো অনর্থক কথা শোনা যাবে না।"
+          },
+          {
+            "en": "Set side by side, these verses repeat laghw every time and vary what stands beside it: sin, lying, or the exception of peace. Idle talk is among the things the Qur'an most often names as missing from the Garden. Here in al-Waqi'ah the pattern is at its fullest: two things are negated, and the peace that takes their place is said twice. None of the commentaries fetched for this verse attaches a hadith to it or reports an occasion of revelation for it, so none is offered here.",
+            "bn": "আয়াতগুলো পাশাপাশি রাখলে দেখা যায়, লাগব প্রতিবারই আছে, বদলায় শুধু তার পাশের শব্দ: কখনো গুনাহ, কখনো মিথ্যা, কখনো সালামের ব্যতিক্রম। জান্নাতে যা থাকবে না বলে কুরআন বারবার উল্লেখ করেছে, অনর্থক কথা তার অন্যতম। আর সূরা ওয়াকিআর এই জায়গায় ছকটি সবচেয়ে পূর্ণ। এখানে দুটি জিনিস নাকচ করা হয়েছে, আর তাদের জায়গায় যে সালাম আসে, তা বলা হয়েছে দুবার। এই আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিতেই আয়াতের সঙ্গে যুক্ত কোনো হাদীস বা শানে নুযূল নেই। তাই এখানে তেমন কিছু দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tongue Trained Before Arrival",
+          "bn": "পৌঁছানোর আগেই জিহ্বার তালিম"
+        },
+        "p": [
+          {
+            "en": "The verse describes the Garden; it is not a command, and it says nothing about any person or group in this world. Still, the commentators' glosses hand a reader a practical list. Falsehood, lying, empty talk, speech of no benefit, abuse, ugliness, and charging others with sin: every one of them is named as absent there. Every one of them is also within reach of an ordinary tongue on an ordinary day, at a meal, in a message, or in a conversation about someone who is not in the room to answer.",
+            "bn": "আয়াতটি জান্নাতের বর্ণনা, কোনো হুকুম নয়। দুনিয়ার কোনো ব্যক্তি বা দল সম্পর্কে এতে কিছুই বলা হয়নি। তবু তাফসীরকারদের ব্যাখ্যা পাঠকের হাতে একটা কাজের তালিকা তুলে দেয়। বাতিল কথা, মিথ্যা, ফাঁপা আলাপ, উপকারহীন কথা, গালাগাল, কদর্যতা, অন্যকে গুনাহগার বলা: এর প্রতিটির কথা বলা হয়েছে যে সেখানে থাকবে না। আবার এর প্রতিটিই সাধারণ এক দিনে সাধারণ এক জিহ্বার নাগালের মধ্যে। খাবারের টেবিলে, কোনো মেসেজে, কিংবা এমন কারও সম্পর্কে আলাপে, যে জবাব দিতে সেখানে উপস্থিত নেই।"
+          },
+          {
+            "en": "The exception in 56:26 adds the other half. As-Sa'di reads it as a sign of the fine manners of the Garden's people towards each other, and manners are learned by practice. A salam given with its meaning, a complaint left unspoken when it would only wound, a correction offered quietly instead of a public charge of sin: these are small ways of keeping, before arrival, the customs of a company we hope to join. The hope does not secure the seat, but it can shape the tongue we hope will some day be heard there.",
+            "bn": "৫৬:২৬ আয়াতের ব্যতিক্রম বাকি অর্ধেকটা যোগ করে। সা'দী একে দেখেন জান্নাতবাসীদের পরস্পরের প্রতি সুন্দর আদবের নিদর্শন হিসেবে, আর আদব শেখা হয় চর্চায়। অর্থ বুঝে দেওয়া সালাম, যে অভিযোগ শুধু আঘাতই করবে তা মুখে না আনা, সবার সামনে কাউকে গুনাহগার না বলে নিরিবিলিতে শুধরে দেওয়া। যে মজলিসে যোগ দেওয়ার আশা রাখি, পৌঁছানোর আগেই তার রীতি মেনে চলার এগুলো ছোট ছোট উপায়। আশা থাকলেই আসন নিশ্চিত হয় না। তবে সেই আশা জিহ্বাকে গড়ে দিতে পারে, যে জিহ্বার কথা একদিন সেখানে শোনা যাবে বলে আমরা চাই।"
+          }
+        ]
+      }
+    ]
+  },
   "56:27": {
     "sections": [
       {
