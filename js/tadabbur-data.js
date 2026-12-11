@@ -54469,6 +54469,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speak of the Prophet ﷺ and listen to his words with a lowered voice and reverence, and guard against careless habits that can empty your deeds unnoticed.",
     "lessonBn": "নবী ﷺ-এর কথা বলুন আর তাঁর বাণী শুনুন নিচু গলায়, শ্রদ্ধা নিয়ে। আর সেই অসতর্ক অভ্যাসগুলো থেকে সাবধান থাকুন, যা টের না পেতেই আমল খালি করে দিতে পারে।"
+  },
+  "50:1": {
+    "reflectionEn": "Surah Qaf opens with a single letter and an oath. No argument comes first, no story and no command: only Qaf, and then, by the glorious Qur'an. The letter's meaning was never settled; the early scholars offered several readings and left the question open. The oath is plainer. Allah swears by the very Book the reader is holding, and calls it majid: vast in worth, generous in good, not a thing measured by its length. Everything the surah goes on to say, about death, the return and the record, stands under that oath. Before I weigh the arguments that follow, do I let the Book's worth register with me? Do I read it as something glorious, or only as something familiar?",
+    "reflectionBn": "সূরা ক্বাফ শুরু হয় একটি হরফ আর একটি শপথ দিয়ে। আগে কোনো যুক্তি নেই, কোনো কাহিনি নেই, কোনো হুকুম নেই। শুধু ক্বাফ, তারপর মহিমান্বিত কুরআনের শপথ। হরফটির অর্থ কখনো চূড়ান্ত হয়নি। প্রথম যুগের আলেমরা কয়েকটি ব্যাখ্যা দিয়েছেন, আর প্রশ্নটা খোলাই রেখে গেছেন। শপথটা তুলনায় সহজ। পাঠক যে কিতাব হাতে ধরে আছেন, আল্লাহ সেটিরই শপথ করছেন, আর একে বলছেন মাজীদ: মূল্যে বিশাল, কল্যাণে উদার, দৈর্ঘ্য দিয়ে যার মাপ হয় না। মৃত্যু, ফিরে আসা আর আমলনামা নিয়ে সূরাটি পরে যা বলবে, সবই দাঁড়িয়ে আছে এ শপথের নিচে। সামনের যুক্তিগুলো মাপার আগে কিতাবটির মূল্য কি আমার মনে দাগ কাটে? আমি কি একে মহিমান্বিত কিছু হিসেবে পড়ি, নাকি শুধু চেনা কিছু হিসেবে?",
+    "pointsEn": [
+      "When I open the Qur'an, do I come to it as something glorious, or as words I have heard too often to notice?",
+      "Can I sit with a letter whose meaning the scholars left open, without needing to settle it myself?",
+      "If I measured the Qur'an's place in my life by what it gives me rather than by the pages I cover, what would I change this week?",
+      "Which of this surah's warnings about death and the return have I been treating as a distant possibility?",
+      "Is there a surah I know so well by ear that I have stopped listening to it?"
+    ],
+    "pointsBn": [
+      "কুরআন খুললে আমি কি একে মহিমান্বিত কিছু হিসেবে কাছে টানি, নাকি এমন কথা হিসেবে, যা এত শুনেছি যে আর খেয়ালই করি না?",
+      "যে হরফের অর্থ আলেমরা খোলা রেখে গেছেন, নিজে চূড়ান্ত করার তাড়া ছাড়া আমি কি তার সামনে শান্ত হয়ে বসতে পারি?",
+      "কত পৃষ্ঠা পড়লাম তা দিয়ে নয়, কুরআন আমাকে কী দিল তা দিয়ে যদি জীবনে এর জায়গা মাপি, এ সপ্তাহে আমি কী বদলাব?",
+      "মৃত্যু আর ফিরে আসা নিয়ে এ সূরার কোন সতর্কবাণীকে আমি দূরের কোনো সম্ভাবনা বলে ধরে রেখেছি?",
+      "এমন কোনো সূরা কি আছে, যা কানে এত চেনা যে আমি আর মন দিয়ে শুনি না?"
+    ],
+    "lessonEn": "Meet the Qur'an as Allah describes it, glorious and vast in good, and let its worth, not its familiarity, decide how you read it and act on it.",
+    "lessonBn": "আল্লাহ কুরআনকে যেভাবে বর্ণনা করেছেন, মহিমান্বিত আর কল্যাণে বিশাল, সেভাবেই এর কাছে যান। চেনা বলে নয়, এর মূল্য বুঝেই ঠিক করুন কীভাবে পড়বেন আর কীভাবে মানবেন।"
   }
 };
 

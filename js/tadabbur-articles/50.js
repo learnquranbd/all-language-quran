@@ -11,6 +11,162 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "50:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words at the Threshold",
+          "bn": "শুরুর দরজায় তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Surah Qaf opens with three Arabic words: Qaf, wa-l-Qur'ani l-majid, Qaf, and by the glorious Qur'an. A single letter stands alone, and then comes an oath whose object is the Book itself. Nothing in the verse names what is being sworn to; that is left to the verses that follow, and the commentators differ over where it lands. The next verse, 50:2, turns at once to the deniers' surprise that a warner had come to them from among themselves.",
+            "bn": "সূরা ক্বাফ শুরু হয় আরবি তিনটি শব্দে: ক্বাফ, ওয়াল কুরআনিল মাজীদ। অর্থাৎ ক্বাফ, আর মহিমান্বিত কুরআনের শপথ। প্রথমে একটি হরফ একা দাঁড়িয়ে, তারপর শপথ, আর শপথ করা হচ্ছে কিতাবটিরই নামে। কোন কথার উপর শপথ, আয়াত নিজে তা বলে না। সে ভার পরের আয়াতগুলোর, আর জবাবটা ঠিক কোথায়, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। পরের আয়াত ৫০:২ সঙ্গে সঙ্গে চলে যায় অস্বীকারকারীদের বিস্ময়ে: তাদেরই মধ্য থেকে একজন সতর্ককারী এসেছেন!"
+          },
+          {
+            "en": "Al-Qurtubi begins with the surah's setting. It is Makki in its entirety in the view of al-Hasan, 'Ata', 'Ikrima and Jabir, while Ibn 'Abbas (RA) and Qatada except one verse, 50:38, on the creation of the heavens and the earth. He also records how the letter was voiced: most readers gave it a silent final letter, and a few gave it a kasra, a fatha or a damma instead. Ibn Kathir and al-Baghawi simply call the surah Makki.",
+            "bn": "কুরতুবী শুরু করেন সূরাটির পরিচয় দিয়ে। হাসান, আতা, ইকরিমা ও জাবিরের মতে পুরো সূরাই মক্কী। ইবন আব্বাস (রাঃ) ও কাতাদা একটি আয়াত বাদ রাখেন: ৫০:৩৮, আসমান-জমিন সৃষ্টির আয়াত। হরফটি কীভাবে উচ্চারিত হয়েছে, সে খবরও তিনি দেন। অধিকাংশ কারী শেষ হরফে সাকিন দিয়ে পড়েছেন, আর অল্প কয়েকজন পড়েছেন যের, যবর বা পেশ দিয়ে। ইবন কাসীর আর বাগাভী শুধু বলেন, সূরাটি মক্কী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Letter, or a Name",
+          "bn": "হরফ, নাকি নাম"
+        },
+        "p": [
+          {
+            "en": "What Qaf means is the first open question, and the commentators kept it open. Ibn Kathir says it is one of the letters of the alphabet that begin certain surahs, like Sad, Nun and Alif Lam Mim, as Mujahid and others said, and he calls this what is established from Mujahid. The Muyassar simply sends the reader back to what it said on the separated letters at the start of al-Baqara. On this reading Qaf stands in the row of the other opening letters, and is explained where they are explained.",
+            "bn": "ক্বাফ মানে কী, এটাই প্রথম খোলা প্রশ্ন, আর তাফসীরকারেরা প্রশ্নটা খোলাই রেখেছেন। ইবন কাসীর বলেন, এটি বর্ণমালার সেসব হরফের একটি, যা দিয়ে কিছু সূরা শুরু হয়, যেমন সোয়াদ, নূন, আলিফ লাম মীম। মুজাহিদ ও অন্যরা এ কথা বলেছেন, আর ইবন কাসীরের ভাষায় মুজাহিদ থেকে প্রমাণিত মত এটিই। মুয়াসসার সরাসরি পাঠককে পাঠিয়ে দেয় সূরা বাকারার শুরুতে, যেখানে বিচ্ছিন্ন হরফ নিয়ে কথা হয়েছে। এ মতে ক্বাফ শুরুর অন্য হরফগুলোর সারিতেই দাঁড়িয়ে, আর সেগুলোর ব্যাখ্যা যেখানে, এর ব্যাখ্যাও সেখানে।"
+          },
+          {
+            "en": "Others read the letter as a name. At-Tabari reports, through 'Ali from Ibn 'Abbas (RA), that Qaf, Nun and letters like them are an oath Allah swore, and a name among His names. Qatada, in at-Tabari, called it a name of the Qur'an, and al-Qurtubi gives that view from Ibn 'Abbas as well. Al-Baghawi adds, with it is said, that it is a name of the surah, and al-Qurtubi quotes ash-Sha'bi: the opening of the surah. Al-Qurazi took it as the first letter of His names: Qadir, Qahir, Qarib, Qadi and Qabid, in al-Qurtubi's list.",
+            "bn": "অন্যরা হরফটিকে নাম হিসেবে পড়েছেন। তাবারী আলীর সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: ক্বাফ, নূন আর এ ধরনের হরফ আল্লাহর করা শপথ, আর এটি তাঁর নামগুলোর একটি। তাবারীতে কাতাদা বলেছেন, এটি কুরআনের একটি নাম, আর কুরতুবী এ মত ইবন আব্বাস (রাঃ) থেকেও আনেন। বাগাভী 'বলা হয়' বলে যোগ করেন, এটি সূরার নাম। কুরতুবী শা'বী থেকে আনেন: সূরার সূচনা। আর কুরাযী একে ধরেছেন আল্লাহর নামগুলোর প্রথম হরফ হিসেবে। কুরতুবীর তালিকায় নামগুলো হলো কাদীর, কাহির, কারীব, কাদী ও কাবিদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Letter Standing for a Sentence",
+          "bn": "একটি হরফে গোটা বাক্য"
+        },
+        "p": [
+          {
+            "en": "A further reading treats Qaf as the first letter of a sentence left unsaid. Az-Zajjaj, in al-Qurtubi, glossed it as qudiya al-amr, the matter has been decreed, just as Ha Mim was glossed as humma al-amr. At-Tabari gives the same idea from some Kufan grammarians, qada wallahi, and al-Qurtubi names al-Farra'. Both cite a line of verse: I said to her, stop for us; she said, qaf, meaning, I have stopped. A single letter did the work of a whole word, and al-Qurtubi's text calls this a good approach.",
+            "bn": "আরেকটি মতে ক্বাফ না-বলা একটি বাক্যের প্রথম হরফ। কুরতুবীর বর্ণনায় যাজ্জাজ এর অর্থ করেছেন 'কুদিয়াল আমর', বিষয়টির ফয়সালা হয়ে গেছে, ঠিক যেমন হা-মীমের অর্থ করা হয়েছে 'হুম্মাল আমর'। একই কথা তাবারী আনেন কূফার কিছু ব্যাকরণবিদ থেকে, 'কাদা ওয়াল্লাহ', আর কুরতুবী নাম বলেন ফাররার। দুজনেই কবিতার একটি চরণ উদ্ধৃত করেন: আমি তাকে বললাম, আমাদের জন্য থামো; সে বলল, ক্বাফ। অর্থাৎ, আমি থেমেছি। একটিমাত্র হরফ পুরো শব্দের কাজ করেছে। কুরতুবীর পাঠে একে বলা হয়েছে উত্তম ব্যাখ্যা।"
+          },
+          {
+            "en": "Ibn Kathir is not persuaded. He records the reading, the matter has been decreed, by Allah, with the same line of verse, and then writes that it needs examination: words are dropped from speech only when something points to them, and from where, he asks, would anyone understand this from the mention of a single letter? Al-Qurtubi and at-Tabari keep the view without raising that objection. The disagreement is about method as much as meaning, and it stays a disagreement here.",
+            "bn": "ইবন কাসীর এ ব্যাখ্যায় সন্তুষ্ট নন। একই কবিতার চরণসহ তিনি মতটি উল্লেখ করেন, 'কুদিয়াল আমরু ওয়াল্লাহ', তারপর লেখেন, এ ব্যাখ্যা প্রশ্নসাপেক্ষ। কথার কোনো অংশ বাদ দেওয়া চলে তখনই, যখন বাদ পড়া অংশের দিকে কোনো ইঙ্গিত থাকে। তাঁর প্রশ্ন: কেবল একটি হরফ উচ্চারণ করলে এ অর্থ কোথা থেকে বোঝা যাবে? কুরতুবী আর তাবারী এ আপত্তি তোলেন না, মতটি রেখে দেন। মতভেদটা যতটা অর্থ নিয়ে, ততটাই পদ্ধতি নিয়ে, আর এখানে তা মতভেদ হিসেবেই থাকছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Mountain at the World's Edge",
+          "bn": "পৃথিবী-ঘেরা পাহাড়ের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Some early reports made Qaf the name of a mountain encircling the earth. Al-Qurtubi gives this from Ibn Zayd, 'Ikrima and ad-Dahhak, and says Abu l-Jawza' reported it from Ibn 'Abbas (RA); al-Baghawi gives it from 'Ikrima and ad-Dahhak, and at-Tabari mentions it under others said, with no name. Al-Farra', in both at-Tabari and al-Qurtubi, raised a point of grammar against it: if Qaf were the name of a mountain, it would show a case ending, since it would then be a noun and not a spelled-out letter.",
+            "bn": "প্রথম যুগের কিছু বর্ণনায় ক্বাফকে বলা হয়েছে পৃথিবী ঘিরে থাকা এক পাহাড়ের নাম। কুরতুবী এ মত আনেন ইবন যাইদ, ইকরিমা ও দাহহাক থেকে, আর বলেন, আবুল জাওযা এটি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেছেন। বাগাভী আনেন ইকরিমা ও দাহহাক থেকে। তাবারী কারও নাম না নিয়ে 'অন্যরা বলেছেন' বলে উল্লেখ করেন। তাবারী আর কুরতুবী দুজনের কিতাবেই ফাররা এর বিরুদ্ধে ব্যাকরণের যুক্তি তোলেন: ক্বাফ যদি কোনো পাহাড়ের নাম হতো, তবে শব্দটির শেষে বিভক্তির চিহ্ন দেখা যেত। কারণ তখন এটি হতো বিশেষ্য, বানান করে পড়া হরফ নয়।"
+          },
+          {
+            "en": "Ibn Kathir's verdict is the sharpest. The mountain report, he says, seems, and Allah knows best, to be among the tales of the Children of Israel that some people took from them; narrating from them was allowed only in what reason can accept. Ibn Abi Hatim's longer report from Ibn 'Abbas he calls strange, its chain not sound and broken. The established reports, he adds, point elsewhere. This is a judgement on the reliability of a report. It licenses nothing against any Jewish or Christian person or community living today.",
+            "bn": "সবচেয়ে কড়া রায় ইবন কাসীরের। তাঁর মতে, আল্লাহই ভালো জানেন, পাহাড়ের এ বর্ণনা সম্ভবত বনী ইসরাঈলের সেসব কাহিনির একটি, যা কিছু মানুষ তাদের কাছ থেকে নিয়েছে। তাদের থেকে বর্ণনার অনুমতি ছিল কেবল সেসব বিষয়ে, যা বুদ্ধি মেনে নিতে পারে। ইবন আব্বাস (রাঃ) থেকে ইবন আবী হাতিমের দীর্ঘ বর্ণনাটিকে তিনি বলেন গরীব, যার সনদ সহীহ নয়, বরং বিচ্ছিন্ন। তিনি যোগ করেন, প্রমাণিত বর্ণনাগুলো অন্য দিকে ইঙ্গিত করে। এটি একটি বর্ণনার নির্ভরযোগ্যতা নিয়ে রায়। আজকের কোনো ইহুদি বা খ্রিস্টান মানুষ বা সম্প্রদায়ের বিরুদ্ধে এখান থেকে কিছুই টানার অনুমতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glorious in Worth, Not Count",
+          "bn": "গুণে মহান, গণনায় নয়"
+        },
+        "p": [
+          {
+            "en": "Then the oath: wa-l-Qur'ani l-majid. At-Tabari glosses majid with a single word, al-karim, the noble, and supports it with Sa'id ibn Jubayr, who glossed it so. Al-Qurtubi's first gloss is rafi' al-qadr, lofty in rank, and he gives al-karim from al-Hasan. Al-Baghawi joins two senses: noble and honoured with Allah, and of much good. The Muyassar says Allah swore by the noble Qur'an, possessor of glory and honour. Ibn Kathir has the noble, the mighty, and sets beside it 41:42: falsehood cannot approach it from before it or from behind it.",
+            "bn": "তারপর শপথ: ওয়াল কুরআনিল মাজীদ। তাবারী মাজীদের অর্থ করেন এক শব্দে, আল-কারীম, সম্মানিত, আর সমর্থনে আনেন সাঈদ ইবন জুবাইরকে, যিনি একই অর্থ করেছেন। কুরতুবীর প্রথম অর্থ 'রাফীউল কদর', মর্যাদায় উঁচু। হাসান থেকে তিনি আনেন 'কারীম'। বাগাভী দুটি অর্থ মিলিয়ে বলেন: সম্মানিত, আল্লাহর কাছে মর্যাদাবান, আর অঢেল কল্যাণে ভরা। মুয়াসসার বলে, আল্লাহ শপথ করেছেন সম্মানিত কুরআনের, যা গৌরব আর মর্যাদার অধিকারী। ইবন কাসীর বলেন সম্মানিত, মহান, আর পাশে রাখেন ৪১:৪২: বাতিল এর কাছে আসতে পারে না, সামনে থেকেও না, পেছন থেকেও না।"
+          },
+          {
+            "en": "Al-Qurtubi records a third sense: much, but much in worth and standing, not in number, as one says that someone counts for much in people's hearts. Ibn Bahr explains it from a proverb of the Arabs: in every tree there is fire, and the markh and the 'afar have the most. The proverb's verb, istamjada, comes from the same root as majid. These two kinds of tree took a larger share of fire than all the others. Majid, on this reading, is not about size. It names what yields more than others of the very thing it is prized for.",
+            "bn": "কুরতুবী তৃতীয় একটি অর্থও আনেন: অনেক। তবে অনেক মানে মূল্য আর মর্যাদায়, সংখ্যায় নয়, যেমন বলা হয়, মানুষের মনে অমুকের অনেক দাম। ইবন বাহর এটি বোঝান আরবদের একটি প্রবাদ দিয়ে: প্রতিটি গাছেই আগুন আছে, তবে মারখ আর আফারে আছে সবচেয়ে বেশি। প্রবাদের ক্রিয়াপদ 'ইসতামজাদা' এসেছে মাজীদের একই ধাতু থেকে। এ দুটি গাছ অন্য সব গাছের চেয়ে আগুনের বেশি ভাগ পেয়েছে। এ অর্থে মাজীদ আকারের কথা নয়। যে গুণের জন্য কোনো জিনিসের কদর, সে গুণ যে অন্যদের চেয়ে বেশি দেয়, মাজীদ তারই নাম।"
+          },
+          {
+            "en": "As-Sa'di widens the word furthest. Majid, he says, means vast and great in meanings, many-sided, rich in blessings and abundant in kindness; majd itself is the breadth and greatness of a thing's qualities. The speech most deserving of the word, he writes, is this Qur'an, which holds the knowledge of the first and the last, the most complete eloquence, the weightiest words and the widest and finest meanings. Then he draws the consequence: this calls for following it completely, yielding to it quickly, and thanking Allah for the favour of it.",
+            "bn": "সা'দী শব্দটিকে সবচেয়ে প্রশস্ত করেন। তাঁর মতে মাজীদ মানে অর্থে বিস্তৃত ও মহান, বহু দিকসম্পন্ন, বরকতে ভরা, কল্যাণে অঢেল। মাজদ নিজেই হলো কোনো কিছুর গুণের ব্যাপ্তি আর মহত্ত্ব। তিনি লেখেন, এ গুণের সবচেয়ে যোগ্য কালাম এই কুরআন। এতে আছে আগের ও পরের মানুষের জ্ঞান, পূর্ণতম বাগ্মিতা, সবচেয়ে ওজনদার শব্দ, আর সবচেয়ে ব্যাপক ও সুন্দর অর্থ। তারপর তিনি ফলাফল টানেন: এ কারণেই একে পুরোপুরি মানা, দেরি না করে এর কাছে মাথা নোয়ানো, আর এ নিয়ামতের জন্য আল্লাহর শোকর আদায় করা জরুরি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Places for One Answer",
+          "bn": "এক জবাবের সাত ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "An oath in Arabic normally has an answer, the statement it guarantees, and here none is spelled out at once. At-Tabari reports that some Basran grammarians placed it in 50:4, We know what the earth takes away from them. He rejects this, because qad is not known to open an oath's answer: oaths are answered with la-, inna, ma or la, or the answer is dropped. He prefers the Kufan view that the sworn meaning lies within Qaf itself, decreed, by Allah. Al-Qurtubi keeps 50:4 in play by reading an understood la-: la-qad 'alimna.",
+            "bn": "আরবিতে শপথের সাধারণত একটি জবাব থাকে, অর্থাৎ যে কথার উপর শপথ। এখানে সে জবাব সঙ্গে সঙ্গে বলা হয়নি। তাবারী জানান, বসরার কিছু ব্যাকরণবিদ জবাব ধরেছেন ৫০:৪ আয়াতে: আমি জানি, মাটি তাদের কতটুকু ক্ষয় করে। তিনি এ মত নাকচ করেন, কারণ 'কাদ' দিয়ে শপথের জবাব শুরু হওয়ার নজির জানা নেই। শপথের জবাব আসে লাম, ইন্না, মা বা লা দিয়ে, নয়তো জবাবটা উহ্য থাকে। তিনি পছন্দ করেন কূফার মতটি: শপথের বিষয় ক্বাফের ভেতরেই আছে, ফয়সালা হয়ে গেছে, আল্লাহর কসম। কুরতুবী ৫০:৪-এর মতকে টিকিয়ে রাখেন একটি উহ্য লাম ধরে নিয়ে: লাকাদ আলিমনা।"
+          },
+          {
+            "en": "Other answers sit further along the surah. Al-Qurtubi and al-Baghawi report a different Kufan answer, 50:2, rather, they wondered. Al-Akhfash held that it is dropped, as if to say, you will surely be raised, which 50:3 points to. Ibn Kaysan placed it at 50:18, he utters no word. Muhammad ibn 'Ali at-Tirmidhi, in al-Qurtubi, placed it at 50:37, in that is a reminder. For him Qaf is an oath by Allah's power; the surah then recounts what that power brought out, from the heavens and the earth to the Garden and the Fire, and the oath falls on that reminder.",
+            "bn": "অন্য মতগুলো জবাব খোঁজে সূরার আরও সামনে। কুরতুবী ও বাগাভী কূফাবাসীদের ভিন্ন একটি মত আনেন: জবাব ৫০:২, বরং তারা বিস্মিত হলো। আখফাশের মতে জবাব উহ্য, যেন বলা হয়েছে, তোমাদের অবশ্যই আবার ওঠানো হবে, আর ৫০:৩ সে দিকেই ইঙ্গিত করে। ইবন কাইসান জবাব ধরেছেন ৫০:১৮ আয়াতে: সে যে কথাই উচ্চারণ করে। কুরতুবীর বর্ণনায় মুহাম্মাদ ইবন আলী তিরমিযী জবাব ধরেছেন ৫০:৩৭ আয়াতে: এতে আছে উপদেশ। তাঁর ব্যাখ্যায় ক্বাফ আল্লাহর কুদরতের নামে শপথ। এরপর সূরাটি জানায় সে কুদরত থেকে কী কী এসেছে, আসমান-জমিন থেকে জান্নাত-জাহান্নাম পর্যন্ত, আর শপথ গিয়ে পড়ে সেই উপদেশের উপর।"
+          },
+          {
+            "en": "Ibn Kathir also finds the 50:4 view weak, and gives his own: the answer is the content of what follows, the affirmation of prophethood and of the return, even where no answer is stated in words, as often in the Qur'an's oaths; he compares 38:1 and 38:2. The article on 50:2 takes that view further. Al-Baghawi lists seven particles that open an oath's answer, and qad is among them, with 91:9 as his example, while at-Tabari, as seen, says qad is not known there. Both positions stand side by side.",
+            "bn": "৫০:৪-এর মতে ইবন কাসীরও দুর্বলতা দেখেন, আর নিজের মত দেন: জবাব হলো শপথের পরের কথার সারবস্তু, অর্থাৎ নবুওয়াত আর পুনরুত্থানের প্রতিষ্ঠা, শব্দে জবাব না থাকলেও। কুরআনের শপথে এমন প্রায়ই ঘটে, আর তিনি তুলনা টানেন ৩৮:১ ও ৩৮:২ আয়াতের সঙ্গে। ৫০:২-এর আলোচনায় এ মত আরও বিস্তারিত আছে। বাগাভী শপথের জবাব শুরু করার সাতটি অব্যয়ের তালিকা দেন, আর তাতে 'কাদ'-ও আছে, উদাহরণ ৯১:৯। অথচ তাবারী, যেমন আগে এসেছে, বলেন 'কাদ' দিয়ে জবাব শুরুর নজির নেই। দুটি মতই এখানে পাশাপাশি থাকছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited at the Two Eids",
+          "bn": "দুই ঈদের তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "No tafsir consulted here attaches a hadith that explains this verse's words; the narrations concern the surah as a whole. The Friday minbar report of Umm Hisham (RA) is told in the article on 50:2. Ibn Kathir adds one from Ahmad, which he says Muslim and the four compilers of the Sunan also recorded. In Sahih Muslim, number 891: 'Umar ibn al-Khattab (RA) asked Abu Waqid al-Laythi (RA) what the Messenger of Allah ﷺ used to recite in al-Adha and al-Fitr. He said: He used to recite in them Qaf, wa-l-Qur'ani l-majid, and Iqtarabati s-sa'atu wa-nshaqqa l-qamar (our translation).",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের শব্দের ব্যাখ্যায় কোনো হাদিস যুক্ত করেনি। বর্ণনাগুলো পুরো সূরা নিয়ে। জুমার মিম্বার থেকে শোনা উম্মু হিশাম (রাঃ)-এর বর্ণনাটি ৫০:২-এর আলোচনায় আছে। ইবন কাসীর আহমাদ থেকে আরও একটি বর্ণনা আনেন, আর বলেন, মুসলিম ও সুনানের চারজন সংকলকও এটি বর্ণনা করেছেন। সহীহ মুসলিম, ৮৯১ নম্বর: উমর ইবনুল খাত্তাব (রাঃ) আবু ওয়াকিদ লাইসী (রাঃ)-কে জিজ্ঞেস করলেন, রাসূলুল্লাহ ﷺ ঈদুল আযহা ও ঈদুল ফিতরে কী তিলাওয়াত করতেন। তিনি বললেন, এ দুই ঈদে তিনি পড়তেন 'ক্বাফ, ওয়াল কুরআনিল মাজীদ' আর 'ইকতারাবাতিস সাআতু ওয়ানশাক্কাল কামার' (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Al-Qurtubi adds a report from Jabir ibn Samura (RA) without naming a collection; it is in Sahih Muslim, number 458: \"Jabir b. Samura reported: The Apostle of Allah (ﷺ) used to recite in the morning prayer 'Qaf. By the Glorious Quran.' and his prayer afterward shortened.\" Muslim gives neither narration any further grading of his own. Ibn Kathir's reason for reciting it at such large gatherings is given with 50:2.",
+            "bn": "কুরতুবী কোনো সংকলনের নাম না নিয়ে জাবির ইবন সামুরা (রাঃ)-এর একটি বর্ণনা আনেন। সেটি সহীহ মুসলিমে আছে, ৪৫৮ নম্বর: জাবির ইবন সামুরা (রাঃ) বলেন, আল্লাহর রাসূল ﷺ ফজরের নামাজে পড়তেন 'ক্বাফ, ওয়াল কুরআনিল মাজীদ', আর পরে তাঁর নামাজ হালকা হয়ে যায় (আমাদের অনুবাদ)। মুসলিম এ দুটি বর্ণনার কোনোটির আলাদা মান উল্লেখ করেননি। এমন বড় সমাবেশে এ সূরা পড়ার কারণ নিয়ে ইবন কাসীরের ব্যাখ্যা ৫০:২-এর আলোচনায় এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Mufassal Begins",
+          "bn": "মুফাসসালের শুরু কোথায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens the surah with a point about its place. On the correct view, he says, Qaf is the first surah of the Mufassal, the final section in the Companions' division of the Qur'an. It has also been said that the Mufassal begins at al-Hujurat. The claim, common among ordinary people, that it begins at 'Amma has no basis, he says, and no recognised scholar held it as far as he knows. His proof is a narration from Aws ibn Hudhayfa (RA), which he cites from Abu Dawud, Ibn Majah and Ahmad.",
+            "bn": "ইবন কাসীর সূরার শুরুতে এর অবস্থান নিয়ে একটি কথা বলেন। তাঁর মতে সঠিক কথা হলো, ক্বাফ মুফাসসালের প্রথম সূরা। মুফাসসাল হলো সাহাবিদের করা কুরআনের ভাগগুলোর শেষ ভাগ। এ কথাও বলা হয়েছে যে মুফাসসাল শুরু হয় সূরা হুজুরাত থেকে। আর সাধারণ মানুষের মধ্যে প্রচলিত কথা, এটি 'আম্মা থেকে শুরু, তিনি বলেন, তার কোনো ভিত্তি নেই, আর তাঁর জানামতে নির্ভরযোগ্য কোনো আলেম তা বলেননি। প্রমাণ হিসেবে তিনি আনেন আওস ইবন হুযাইফা (রাঃ)-এর একটি বর্ণনা, যা তিনি আবু দাউদ, ইবন মাজাহ ও আহমাদ থেকে উদ্ধৃত করেন।"
+          },
+          {
+            "en": "In it Aws asked the Companions how they divided the Qur'an into portions, and they answered, in the Arabic: three, five, seven, nine, eleven, thirteen, and the Mufassal on its own (our translation). Counting from al-Baqara, Ibn Kathir shows, those groups take 48 surahs and end at al-Hujurat, so the next, Qaf, opens the Mufassal. The narration is in Abu Dawud, number 1393, and Ibn Majah, number 1345; neither collector grades it there.",
+            "bn": "সে বর্ণনায় আওস সাহাবিদের জিজ্ঞেস করেন, তাঁরা কুরআনকে কীভাবে ভাগ করে পড়েন। আরবি পাঠে তাঁদের জবাব: ৩, ৫, ৭, ৯, ১১, ১৩টি সূরার ভাগ, আর মুফাসসাল আলাদা এক ভাগ (আমাদের অনুবাদ)। ইবন কাসীর হিসাব করে দেখান, বাকারা থেকে গুনলে এ ভাগগুলোতে পড়ে ৪৮টি সূরা, শেষ হয় হুজুরাতে। তাই পরের সূরা ক্বাফ দিয়েই মুফাসসালের শুরু। বর্ণনাটি আবু দাউদে ১৩৯৩ নম্বরে আর ইবন মাজাহতে ১৩৪৫ নম্বরে আছে। সেখানে কোনো সংকলকই এর মান উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the First Argument",
+          "bn": "প্রথম যুক্তির আগে"
+        },
+        "p": [
+          {
+            "en": "The surah will soon argue from the sky and the earth, from rain and gardens, and from the nations that came before. But it begins with a letter whose meaning the scholars never settled and an oath by the Book itself. Whatever one makes of Qaf, the reader is not asked to master it before listening. The commentators kept their readings side by side, named who said what, and turned away the reports they could not trust. That too is a small lesson in how to hold what is not yet clear.",
+            "bn": "সূরাটি একটু পরেই যুক্তি দেবে আকাশ আর জমিন থেকে, বৃষ্টি আর বাগান থেকে, আগের জাতিগুলোর পরিণতি থেকে। কিন্তু শুরু হয় এমন এক হরফ দিয়ে, যার অর্থ আলেমরা কখনো চূড়ান্ত করেননি, আর কিতাবটির নিজের নামে শপথ দিয়ে। ক্বাফের অর্থ যা-ই ধরুন, শোনার আগে তা আয়ত্ত করার শর্ত পাঠকের উপর নেই। তাফসীরকারেরা মতগুলো পাশাপাশি রেখেছেন, কে কী বলেছেন তা নাম ধরে বলেছেন, আর যে বর্ণনায় ভরসা করা যায় না তা ফিরিয়ে দিয়েছেন। যা এখনো স্পষ্ট নয়, তা কীভাবে ধরে রাখতে হয়, এটাও তার একটা ছোট শিক্ষা।"
+          },
+          {
+            "en": "The word majid puts a question to the reader. If the Qur'an's worth is measured, as Ibn Bahr's proverb has it, by what it yields and not by how much of it there is, then a verse read with attention may give more than many pages read in haste. The Messenger ﷺ recited this surah on the Friday minbar and at the two Eids. What he brought to the largest gatherings deserves more than a passing ear.",
+            "bn": "মাজীদ শব্দটি পাঠকের দিকে একটা প্রশ্ন ছুড়ে দেয়। ইবন বাহরের প্রবাদ অনুযায়ী কুরআনের মূল্য যদি মাপা হয় সে কী দেয় তা দিয়ে, কতখানি আছে তা দিয়ে নয়, তবে মন দিয়ে পড়া একটি আয়াত তাড়াহুড়োয় পড়া অনেক পৃষ্ঠার চেয়ে বেশি দিতে পারে। রাসূলুল্লাহ ﷺ এ সূরা পড়েছেন জুমার মিম্বারে আর দুই ঈদে। সবচেয়ে বড় সমাবেশে যে সূরা তিনি নিয়ে গেছেন, তা আধো মনোযোগে শোনার জিনিস নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "50:2": {
     "sections": [
       {
